@@ -38,66 +38,66 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 ### Etapa 1 · Lector y posicionamiento
 
-**Partes:** [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) y [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md)
+**Partes:** [Parte 35 · Psicología del lector](../partes/35-psicologia-del-lector.md) y [Parte 41 · Marketing del libro y comunidad](../partes/41-marketing-del-libro-y-comunidad.md)
 
-- [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
-- [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
-- [34.09 · Decisión de compra: portada, título y sinopsis](../classes/34/09/README.md)
-- [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md)
-- [34.17 · Pruebas con lectores y grupos de enfoque](../classes/34/17/README.md)
-- [34.18 · Proyecto: estudio de lector para un título](../classes/34/18/README.md)
+- [41.01 · Marketing editorial: principios](../classes/41/01/README.md)
+- [41.02 · Público objetivo y posicionamiento](../classes/41/02/README.md)
+- [35.09 · Decisión de compra: portada, título y sinopsis](../classes/35/09/README.md)
+- [35.16 · Perfil de lector: personas objetivo](../classes/35/16/README.md)
+- [35.17 · Pruebas con lectores y grupos de enfoque](../classes/35/17/README.md)
+- [35.18 · Proyecto: estudio de lector para un título](../classes/35/18/README.md)
 
 **Evidencia al cerrar la etapa:** perfil de lector objetivo con hipótesis validadas con al menos cinco lectores reales.
 
 ### Etapa 2 · Producto y textos de venta
 
-**Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md)
+**Partes:** [Parte 41](../partes/41-marketing-del-libro-y-comunidad.md)
 
-- [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md)
-- [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
-- [40.13 · Sitio web y SEO](../classes/40/13/README.md)
-- [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
-- [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md)
-- [40.20 · Marketing de no ficción y autoridad](../classes/40/20/README.md)
+- [41.03 · Título, subtítulo y portada como marketing](../classes/41/03/README.md)
+- [41.04 · Sinopsis, solapas y textos de venta](../classes/41/04/README.md)
+- [41.13 · Sitio web y SEO](../classes/41/13/README.md)
+- [41.15 · Reseñas y prelectores (ARC)](../classes/41/15/README.md)
+- [41.19 · Marketing de fondo y largo plazo](../classes/41/19/README.md)
+- [41.20 · Marketing de no ficción y autoridad](../classes/41/20/README.md)
 
 **Evidencia al cerrar la etapa:** título, subtítulo, sinopsis, solapa y texto de ficha coherentes con la cubierta y los metadatos.
 
 ### Etapa 3 · Prensa, comunidad y canales
 
-**Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md)
+**Partes:** [Parte 41](../partes/41-marketing-del-libro-y-comunidad.md)
 
-- [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
-- [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md)
-- [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md)
-- [40.11 · Redes sociales para libros](../classes/40/11/README.md)
-- [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md)
-- [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md)
-- [40.17 · Alianzas con librerías y bibliotecas](../classes/40/17/README.md)
+- [41.05 · Dossier de prensa y nota de prensa](../classes/41/05/README.md)
+- [41.06 · Relaciones con medios y reseñistas](../classes/41/06/README.md)
+- [41.10 · Booktubers, bookstagram y booktok](../classes/41/10/README.md)
+- [41.11 · Redes sociales para libros](../classes/41/11/README.md)
+- [41.12 · Newsletter y marketing de correo](../classes/41/12/README.md)
+- [41.16 · Comunidad de lectores y clubes](../classes/41/16/README.md)
+- [41.17 · Alianzas con librerías y bibliotecas](../classes/41/17/README.md)
 
 **Evidencia al cerrar la etapa:** dossier de prensa, calendario editorial de redes y newsletter, y lista de aliados (librerías, clubes, bibliotecas).
 
 ### Etapa 4 · Lanzamiento y ventas
 
-**Partes:** [Parte 40](../partes/40-marketing-del-libro-y-comunidad.md) y [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+**Partes:** [Parte 41](../partes/41-marketing-del-libro-y-comunidad.md) y [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
-- [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
-- [40.08 · Presentaciones y eventos](../classes/40/08/README.md)
-- [40.09 · Ferias, festivales y circuitos literarios](../classes/40/09/README.md)
-- [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md)
-- [39.03 · Librerías: independientes, cadenas y online](../classes/39/03/README.md)
-- [39.08 · Ferias del libro y eventos](../classes/39/08/README.md)
-- [39.11 · Comercio electrónico y marketplace](../classes/39/11/README.md)
+- [41.07 · Lanzamiento: calendario y plan](../classes/41/07/README.md)
+- [41.08 · Presentaciones y eventos](../classes/41/08/README.md)
+- [41.09 · Ferias, festivales y circuitos literarios](../classes/41/09/README.md)
+- [41.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/41/14/README.md)
+- [40.03 · Librerías: independientes, cadenas y online](../classes/40/03/README.md)
+- [40.08 · Ferias del libro y eventos](../classes/40/08/README.md)
+- [40.11 · Comercio electrónico y marketplace](../classes/40/11/README.md)
 
 **Evidencia al cerrar la etapa:** plan de lanzamiento de 12 semanas con presupuesto y responsables.
 
 ### Etapa 5 · Medición, ética y carrera de autor
 
-**Partes:** [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) y [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md)
+**Partes:** [Parte 43 · Datos, analítica y economía editorial](../partes/43-datos-analitica-y-economia-editorial.md) y [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md)
 
-- [40.25 · Medición de campañas](../classes/40/25/README.md)
-- [42.15 · Economía del autor](../classes/42/15/README.md)
-- [42.16 · Economía de plataformas y algoritmos](../classes/42/16/README.md)
-- [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+- [41.25 · Medición de campañas](../classes/41/25/README.md)
+- [43.15 · Economía del autor](../classes/43/15/README.md)
+- [43.16 · Economía de plataformas y algoritmos](../classes/43/16/README.md)
+- [41.24 · Ética del marketing: reseñas falsas y manipulación](../classes/41/24/README.md)
 - [22.02 · Marca de autor y posicionamiento](../classes/22/02/README.md)
 - [22.03 · Plataforma de autor: sitio, boletín y redes](../classes/22/03/README.md)
 - [22.20 · Plan de carrera a cinco años](../classes/22/20/README.md)
@@ -150,11 +150,11 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 40.01–40.26
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 39.01–39.16
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
+- [Parte 41 · Marketing del libro y comunidad](../partes/41-marketing-del-libro-y-comunidad.md) · clases 41.01–41.26
+- [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · clases 40.01–40.16
+- [Parte 43 · Datos, analítica y economía editorial](../partes/43-datos-analitica-y-economia-editorial.md) · clases 43.01–43.18
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 22.01–22.20
-- [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md) · clases 34.01–34.18
+- [Parte 35 · Psicología del lector](../partes/35-psicologia-del-lector.md) · clases 35.01–35.18
 <!-- partes:fin -->
 
 ---

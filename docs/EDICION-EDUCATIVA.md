@@ -72,15 +72,15 @@ Un material educativo se usa de manera distinta de un libro de lectura: se consu
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 47 · Edición educativa, técnica y especializada](../partes/47-edicion-educativa-tecnica-y-especializada.md).
-- [Parte 34 · Psicología del lector](../partes/34-psicologia-del-lector.md).
+- [Parte 48 · Edición educativa, técnica y especializada](../partes/48-edicion-educativa-tecnica-y-especializada.md).
+- [Parte 35 · Psicología del lector](../partes/35-psicologia-del-lector.md).
 - Clases recomendadas:
-  - [47.01 · Edición educativa: currículo, aula y evaluación](../classes/47/01/README.md)
-  - [47.02 · Libros de texto: estructura y didáctica](../classes/47/02/README.md)
-  - [47.03 · Material para docentes y recursos digitales](../classes/47/03/README.md)
-  - [47.04 · Edición para lectura inicial y alfabetización](../classes/47/04/README.md)
-  - [47.15 · Edición de libros para personas con discapacidad](../classes/47/15/README.md)
-  - [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md)
+  - [48.01 · Edición educativa: currículo, aula y evaluación](../classes/48/01/README.md)
+  - [48.02 · Libros de texto: estructura y didáctica](../classes/48/02/README.md)
+  - [48.03 · Material para docentes y recursos digitales](../classes/48/03/README.md)
+  - [48.04 · Edición para lectura inicial y alfabetización](../classes/48/04/README.md)
+  - [48.15 · Edición de libros para personas con discapacidad](../classes/48/15/README.md)
+  - [48.17 · Proyecto: manual técnico o texto educativo completo](../classes/48/17/README.md)
 
 ## 👥 Roles relacionados
 

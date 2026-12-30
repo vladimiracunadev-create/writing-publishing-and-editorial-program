@@ -1,434 +1,400 @@
 <div align="center">
 
-# 📗 Clase 34.16 — Perfil de lector: personas objetivo
+# 📗 Clase 34.16 — Trazabilidad: de la nota al texto final
 
-**Bloque 34 · Psicología del lector · clase 16 de 18**
+**Bloque 34 · Investigación y documentación · clase 16 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.15](../../34/15/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.17 →](../../34/17/README.md)**
+**[← Clase 34.15](../../34/15/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.17 →](../../34/17/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Investigación de lectores y encuestas diseñaste una encuesta y aprendiste a decir qué permite y qué no. En Gustos, identidad y comunidad lectora viste que los gustos se forman en contextos y que los grupos tienen normas propias. Ahora conviertes datos dispersos en retratos que ayuden a decidir sin inventar personas.
+Traes de este bloque notas con código y localizador, una biblioteca de referencias, una hoja de verificación y un dossier con hallazgos. Ahora falta el último eslabón: poder ir desde una frase del libro publicado hasta la fuente de la que salió, y volver.
 
-El caso conductor es ficticio. Nicanor Fuentes prepara una colección de divulgación científica breve. En la reunión alguien dice: «Nuestro lector es Laura, treinta y cinco años, urbana, le encanta el café y el yoga». Nadie sabe de dónde salió. Con ese retrato se quiere decidir el precio, el formato y la cubierta. Nicanor tiene seis entrevistas, una encuesta de cuarenta respuestas y los préstamos de una biblioteca. Los datos cuentan otra cosa.
+El caso conductor es el de Mario Benítez, personaje inventado, que escribe un libro sobre la historia de los mercados de su comarca. Ha reescrito el capítulo tres cuatro veces. La primera versión tenía las referencias junto a cada párrafo. La cuarta tiene párrafos fundidos, divididos y movidos. Cuando la correctora le pregunta de dónde salió que el mercado se trasladó «por las quejas del vecindario», Mario no sabe si la frase se apoya en un acta, en una entrevista o en su propia inferencia.
 
-Vas a producir `perfiles.md`: dos perfiles de lector con la evidencia de apoyo y los supuestos marcados. Necesitas datos, aunque sean pocos, de la clase anterior o de una fuente propia.
+Vas a producir `trazabilidad.md`: una tabla que enlaza veinte afirmaciones del texto con nota, fuente y página.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar qué es una persona objetivo y para qué sirve.
-2. Distinguir rasgos apoyados en datos de supuestos y de adornos.
-3. Agrupar lectores por conductas, motivos y barreras, y no solo por demografía.
-4. Redactar dos perfiles breves que orienten decisiones concretas.
-5. Detectar estereotipos y corregirlos.
-6. Planificar cómo validar y actualizar un perfil.
+1. Definir trazabilidad y explicar qué errores permite corregir.
+2. Elegir un sistema de marcas adecuado a tu manuscrito y herramientas.
+3. Construir una tabla que enlace afirmaciones, notas, fuentes y localizadores.
+4. Mantener la correspondencia tras reescrituras.
+5. Detectar notas huérfanas, frases sin apoyo y referencias desplazadas.
+6. Responder con rapidez a una duda de corrector o lector.
+7. Limpiar las marcas antes de publicar sin perder el rastro.
 
 ## Por qué importa
 
-Un equipo que no comparte una idea del lector decide por intuiciones que chocan en silencio. Un perfil bien hecho alinea esas intuiciones y las pone a prueba. Uno mal hecho hace lo contrario: da apariencia de conocimiento a prejuicios, y decisiones sobre precio, lenguaje o cubierta se justifican con un personaje que no existe.
+Una duda que llega en maqueta tiene un plazo de horas. Si buscar la fuente de una frase exige recordar y abrir archivos, se corrige a ciegas o se borra lo que era cierto. Además, las reescrituras rompen los vínculos de forma silenciosa: la referencia queda junto a otra frase y nadie lo nota.
 
-El problema auténtico es que inventar es más fácil que investigar. Una ficha con foto, nombre y aficiones se siente real, y precisamente por eso engaña.
+La trazabilidad también es una defensa. Permite demostrar que no inventaste y aislar un error sin dudar del resto del libro.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Persona objetivo | Retrato de un tipo de lector | Orienta decisiones concretas |
-| Evidencia | Cada rasgo con fuente | Permite discutir |
-| Supuestos | Lo no comprobado se marca | Evita confundirlo con dato |
-| Conductas | Qué hace y por qué | Predice mejor que la edad |
-| Barreras | Qué le impide | Señala qué resolver |
-| Revisión | El perfil caduca | Evita decidir sobre el pasado |
+| Identificador | Marca que viaja con la afirmación | No se pierde al mover |
+| Tabla | Fila por afirmación | Permite ver huecos |
+| Localizador | Punto exacto | Comprobar en segundos |
+| Actualización | Revisar tras reescribir | Evita desajustes |
+| Limpieza | Quitar marcas y conservar tabla | Publica sin ruido |
 
 ## La idea, paso a paso
 
-### Qué es y qué no es
+### Qué es la trazabilidad
 
-Una **persona objetivo** es una descripción de un lector tipo construida a partir de datos: qué busca, cómo descubre libros, en qué momentos lee, qué le frena, qué espera. El concepto viene del diseño de interacción; Alan Cooper lo popularizó en la década de 1990 para el diseño de programas. En el mundo del libro se ha adoptado para edición y comunicación.
+**Trazabilidad** es la propiedad de poder recorrer el camino de un dato en las dos direcciones. Hacia atrás: desde la frase hasta la nota, de la nota a la fuente y de la fuente al punto exacto. Hacia delante: desde una fuente hasta todas las frases que dependen de ella. La segunda dirección casi siempre se olvida y es la que importa cuando descubres que una fuente era errónea.
 
-No es un retrato de una persona real, ni un promedio de todos los compradores, ni una descripción del cliente ideal que el equipo quisiera tener. Tampoco es un segmento estadístico, aunque puede apoyarse en segmentos.
+No es lo mismo que una bibliografía. La bibliografía dice qué obras se usaron, pero no qué frase viene de cuál. La nota al pie lo dice en parte, pero no registra cuándo la frase se verificó, si es cita o inferencia ni de qué hallazgo depende.
 
-Puede haber varios para un mismo título, y conviene que sean pocos. Cada uno debe cambiar alguna decisión; si dos perfiles llevan a las mismas decisiones, fúndelos.
+### Qué necesita trazarse
 
-### Sirve para decidir
+No todo. Traza lo que un lector podría tomar como hecho: cifras, fechas, nombres, causas, citas, juicios sobre personas y afirmaciones centrales de la tesis. Las opiniones claramente propias y las transiciones no lo necesitan, aunque las inferencias sí: marca que son tuyas y en qué se basan.
 
-Antes de redactar, anota las decisiones que el perfil informará: extensión, nivel de explicación, formato, precio, dónde se anunciará, tono de la sinopsis, temas que incluir. Un rasgo que no afecta ninguna es ruido.
+Una regla útil: si alguien pudiera preguntar «¿de dónde sacas eso?», debe haber una fila.
 
-![Cuatro cuadrantes que cruzan si un rasgo tiene evidencia y si cambia alguna decisión editorial](../../../assets/diagramas/clases/34-16-3.svg)
+### Los cuatro elementos de una fila
 
-La matriz cruza evidencia y relevancia. Sostiene que los supuestos que cambian decisiones son los primeros que hay que comprobar, y que los adornos se eliminan. Deja de valer si se toma como excusa para quedarse solo con lo que ya se sabe: a veces el rasgo más decisivo es el que aún no tienes y debes buscar.
+Cada fila tiene: identificador de la afirmación; texto de la afirmación, o su resumen con la página o el párrafo; nota o hallazgo del que depende; fuente y localizador. Añade tipo (hecho, cita, inferencia), grado de apoyo, fecha de verificación y estado (verificada, pendiente, atribuida, retirada).
 
-### De dónde salen los datos
+![Secuencia de cinco eslabones desde la frase publicada hasta el punto exacto de la fuente consultada](../../../assets/diagramas/clases/34-16-1.svg)
 
-Entrevistas y conversaciones; encuestas; comportamientos observados en librerías o bibliotecas, con permiso; datos agregados de préstamos o ventas; reseñas y comunidades, con las cautelas que ya conoces; preguntas que llegan a la editorial. Cada fuente tiene un sesgo. Las entrevistas dan motivos y pocas cifras; las ventas dan cifras y pocos motivos; las reseñas, voces de quienes opinan.
+La figura muestra la cadena de cinco eslabones. Sostiene que romper cualquiera deja la frase sin respaldo demostrable, aunque sea cierta. Deja de valer si se entiende que todo eslabón exige un documento aparte: en proyectos pequeños, nota y ficha pueden estar en la misma fila.
 
-**Triangular** es comprobar si varias fuentes apuntan a lo mismo. Si las entrevistas dicen que leen en el trayecto y los préstamos muestran preferencia por libros ligeros, hay un indicio más fuerte que con una sola fuente.
+### Identificadores estables
 
-### Buscar patrones
+Un identificador no depende de la posición. No uses «página 45, línea 3», que cambia con la maqueta. Usa algo como [A017] y deja que A017 viaje con la idea. Los números no necesitan orden: una afirmación nueva puede ser A140 aunque vaya en el capítulo uno. No reutilices un número retirado.
 
-Transcribe o resume las entrevistas en fichas: una idea por ficha. Agrúpalas por afinidad: cosas que se parecen juntas, con un título para cada grupo. Este método, a veces llamado diagrama de afinidad, permite que los patrones surjan sin forzarlos a las categorías previas. No cuentes una frase brillante como patrón: pregunta cuántas personas distintas dicen algo parecido.
+Para los pasajes largos que dependen de varias fuentes, divide en afirmaciones. «El mercado se trasladó en 1954 por las quejas» contiene dos: la fecha y la causa. Cada una puede tener un apoyo distinto, y la causa suele ser la débil.
 
-Mira lo que las personas hacen, no solo lo que declaran. «Me encanta la ciencia» es actitud; «leí dos libros de ciencia el año pasado y dejé uno» es conducta.
+### Cómo marcar
 
-### Agrupar por conducta
+Hay tres maneras habituales, con ventajas y problemas. Los **comentarios** del procesador de textos son visibles al revisar, pero pueden perderse al exportar o al cambiar de programa. Los **identificadores** escritos en el propio texto, entre corchetes, viajan con la frase aunque la muevas y hay que eliminarlos antes de publicar. La **tabla externa** sola no ensucia el texto, pero se desincroniza en cuanto reescribes. Los anclajes internos de un procesador o un sistema de control de versiones pueden ayudar, según las herramientas.
 
-La edad y el sexo son fáciles de registrar y pobres para predecir lo que alguien lee. Suelen ser más informativas la motivación, la experiencia con el tema, el momento de lectura y la barrera. Una estudiante y un jubilado pueden compartir perfil si ambos leen para entender un tema nuevo y necesitan definiciones.
+![Comparación entre marcar con comentarios, con identificadores en el texto y con una tabla externa](../../../assets/diagramas/clases/34-16-2.svg)
 
-![Comparación entre un perfil basado en conductas observadas y un estereotipo basado en demografía y suposiciones](../../../assets/diagramas/clases/34-16-2.svg)
+La comparación recoge los tres métodos. Sostiene que combinar identificadores en el texto con una tabla suele ser lo más robusto para un libro. Deja de valer si tu editorial trabaja en un flujo que no admite corchetes; acuerden antes la alternativa.
 
-La comparación contrasta dos fichas. Sostiene que el estereotipo se reconoce por rasgos sin fuente que no cambian nada. Deja de valer si se interpreta como prohibición de datos demográficos: a veces importan, como la vista en lectores mayores o la franja de edad en libros infantiles, siempre que haya evidencia.
+### Del manuscrito a la maqueta
 
-### La anatomía de un perfil
+Cuando el texto pasa a maquetación, las marcas pueden mostrarse, convertirse en notas o desaparecer. Antes de enviar, guarda una versión con marcas, genera las notas y referencias definitivas y entrega una versión limpia. Conserva la versión marcada y la tabla, con la fecha, para las correcciones posteriores. Al corregir pruebas, usa el texto con marcas como referencia y aplica los cambios también allí.
 
-Un perfil útil cabe en una página y tiene:
+### Mantener la correspondencia al reescribir
 
-Un nombre ficticio o una etiqueta descriptiva, como «lectora que entiende a ratos». Una frase de situación. **Qué busca** al leer sobre este tema. **Cómo descubre** libros. **Cuándo y dónde** lee. **Qué le frena**. **Qué necesita** del libro: explicaciones, extensión, ejemplos, formato. **Evidencia** por rasgo: «entrevistas 2 y 5», «encuesta, 18 de 40». **Supuestos** marcados con una señal visible. **Qué no sabemos**. Fecha.
+Toda reescritura puede romper vínculos. Tres casos: la frase se mueve (el identificador debe ir con ella), se divide (cada parte necesita su apoyo) o se funde (la nueva necesita ambos identificadores). Cuando condenses dos afirmaciones en una, comprueba que la nueva frase no diga más que las originales. Es un fallo común: al fundir, aparece una causa que ninguna fuente tenía.
 
-Evita fotos de personas reales. Una imagen concreta sugiere rasgos que no investigaste.
+![Ciclo de cuatro pasos para que la trazabilidad siga siendo válida después de cambiar el texto](../../../assets/diagramas/clases/34-16-3.svg)
 
-![Secuencia para construir un perfil: reunir datos, hallar patrones, agrupar, redactar con evidencia, marcar supuestos y validar](../../../assets/diagramas/clases/34-16-1.svg)
+El ciclo muestra el mantenimiento. Sostiene que la trazabilidad no se termina: se repite en cada ronda. Deja de valer si el muestreo se toma como verificación completa; solo detecta problemas del sistema.
 
-La secuencia muestra reunir, buscar, agrupar, redactar, marcar y validar. Sostiene que la redacción llega a mitad del proceso y que validar es parte de él. Deja de valer si el proceso se hace una sola vez: los perfiles caducan.
+### Huérfanas y sin apoyo
 
-### Marcar supuestos
+Dos problemas opuestos. Una **nota huérfana** ya no sostiene ninguna frase. No la borres: márcala sin uso, por si el pasaje vuelve. Una **frase sin apoyo** no tiene nota: o la documentas, o la conviertes en opinión explícita, o la retiras. Busca ambas ordenando la tabla y comparando con las marcas del texto.
 
-Un supuesto no es un error: es una hipótesis a la vista. «Supuesto: compraría en formato de bolsillo». Al marcarlo, el equipo sabe qué comprobar y cuánto confiar. Lo peligroso es el supuesto disfrazado de dato.
+### La dirección hacia delante
 
-Una forma simple es usar tres etiquetas: **observado** (lo vimos o nos lo contaron varias personas), **indicio** (una fuente, pocas personas) y **supuesto** (no lo sabemos, lo creemos). Define cada una al principio.
+Cuando una fuente resulte errónea o se retire, filtra la tabla por su código y revisarás todas las frases dependientes. Sin esta dirección tendrías que releer el libro entero buscando. Vale también cuando aparece una fuente mejor: sabrás dónde sustituir.
 
-### Evitar estereotipos
+### Responder a una duda
 
-Revisa cada rasgo con tres preguntas: ¿de dónde sale?, ¿cambia alguna decisión?, ¿ofendería a alguien que encaje en esta descripción? Evita atribuir gustos por género, edad, origen o clase sin datos. Evita también que el perfil se vuelva un molde que excluya a lectores que no encajan: el perfil describe un grupo probable, no una frontera.
+Cuando un corrector o lector pregunte, responde con la frase exacta, la fuente y el punto, y con el tipo: «el documento dice esto; la causa es mi inferencia a partir de aquello». Si la fuente no sostiene la frase, dilo y corrige. La trazabilidad no sirve para defender lo indefendible.
 
-### Antiperfil
+### Versiones
 
-Puede ser útil anotar para quién **no** es el libro, por las mismas razones de evidencia. «No es para quien busque un tratado con fórmulas». Ayuda a redactar la sinopsis con honestidad. No es un juicio sobre personas.
+Guarda versiones fechadas del texto y de la tabla, y anota qué cambió. Si usas un sistema de control de versiones, el historial te dice cuándo cambió una frase y con qué justificación. Si no, un nombre con fecha y una línea de cambios bastan.
 
-### Validar
+### Cuándo empezar
 
-Enseña el perfil a dos o tres personas que crees que encajan y pregunta qué les suena ajeno. No busques aprobación. Después observa: ¿las decisiones tomadas con el perfil producen lo esperado? Si no, revisa el perfil antes que la realidad.
+La trazabilidad que se monta al final es arqueología: hay que reconstruir de dónde salió cada frase cuando ya no lo recuerdas. La que se monta mientras escribes cuesta segundos por afirmación. El mejor momento es el primer borrador: al escribir una frase que afirma algo, pon entre corchetes el código de la nota de la que sale. Si no hay nota, escribe [sin apoyo]. Esas dos marcas convierten los huecos en una lista visible y evitan que una frase sin base se integre en el texto como si la tuviera.
 
-### Privacidad
+Si empiezas tarde, no intentes trazarlo todo de golpe. Prioriza las afirmaciones que dañarían a alguien si fueran falsas, después las centrales y por último las de ambiente, igual que en la verificación.
 
-Un perfil no debe permitir reconocer a una persona entrevistada. No combines edad, barrio, oficio y afición de un participante real. Los datos originales se guardan aparte, con el consentimiento y el plazo acordados. Las leyes de protección de datos pueden aplicarse a los perfiles construidos con datos personales; consulta lo aplicable.
+### Afirmaciones compuestas y cómo cortarlas
 
-### Actualizar
+Muchas frases mezclan hecho, fecha, causa y juicio. «Aquel año, el mercado, que ya era insuficiente, se trasladó por fin gracias a la presión vecinal». Contiene al menos cuatro cosas: que era insuficiente (un juicio), la fecha, el traslado y la causa. La trazabilidad exige preguntar por cada una. El juicio puede ser tuyo y decirse así; la fecha, de un acta; la causa, de una inferencia. Cuando cortas la frase en piezas, muchas veces descubres que una palabra como «por fin» o «gracias a» introducía una valoración que nadie documentó.
 
-Pon fecha y condiciones de revisión: cuando cambie el formato principal, cuando los datos de préstamo muestren otra cosa, cuando pase un año. Un perfil antiguo dirige decisiones sobre un público que quizá ya no existe.
+Los conectores causales merecen una revisión propia. Subraya en tu capítulo «porque», «por», «gracias a», «debido a», «lo que provocó» y comprueba que cada uno tiene apoyo. Es la revisión más rentable de todas.
 
-### Entrevistar para construir perfiles
+### La tabla: columnas mínimas y columnas útiles
 
-La encuesta te dice cuántos; para un perfil necesitas entender cómo y por qué, y eso se obtiene conversando. Pide episodios concretos. «Cuéntame la última vez que quisiste saber algo sobre este tema: ¿qué hiciste primero?» revela caminos de búsqueda que ninguna lista de opciones habría anticipado, como preguntar a un familiar o ver un vídeo antes de pensar en un libro.
+Empieza con seis columnas: identificador, resumen de la afirmación, nota, fuente, localizador y estado. Añade tipo y grado cuando el libro tenga afirmaciones discutidas. Una columna de capítulo ayuda a revisar por partes, y una de «sensible» señala las que requieren asesoramiento. No metas en la tabla las citas completas ni tus reflexiones; para eso están las notas. Si la tabla es demasiado ancha, nadie la mantiene.
 
-Después pregunta por el momento de frustración: qué probaron y dejaron, y qué echaron en falta. Las barreras suelen aparecer ahí. Al final, pregunta qué le habría facilitado las cosas, sabiendo que las soluciones que la gente propone no siempre son las mejores, pero muestran qué le duele.
+Puedes llevarla en una hoja de cálculo, que permite filtrar por fuente y por estado, o en un documento de texto si es corta. Lo importante es poder filtrar y ordenar, y que la tabla y el texto se actualicen en el mismo acto.
 
-No conviertas la entrevista en presentación de tu libro. Si la persona oye tu proyecto al principio, tenderá a adaptar sus respuestas para ser amable.
+### Qué pasa con las ideas que no vienen de una fuente
 
-### Cuántas entrevistas
+Algunas frases son tuyas: interpretaciones, comparaciones, conclusiones. También se trazan cuando el lector podría confundirlas con hechos. En la columna de tipo, escribe «inferencia» y en la de fuente, los elementos en los que se apoya. Así, si una de esas piezas cae, sabrás que la inferencia tambalea. Una conclusión que depende de tres notas es vulnerable a la caída de cualquiera de ellas, y conviene que se vea.
 
-No existe un número mágico. En estudios cualitativos se habla de saturación cuando nuevas entrevistas dejan de aportar categorías distintas. Con un público homogéneo puede ocurrir pronto; con uno diverso, no. Seis entrevistas sirven para empezar y para redactar preguntas; no para afirmar que no hay otros perfiles. Di cuántas hiciste y si seguían apareciendo cosas nuevas en la última.
+### Las imágenes, tablas y cuadros
 
-Elige participantes con variedad deliberada: quien lee mucho y quien poco, quien compra y quien pide prestado, quien abandonó un libro del tema. Si todos son entusiastas, el perfil describirá a los entusiastas.
+Los pies de foto, las leyendas, las cifras de una tabla y los rótulos de un mapa son afirmaciones y necesitan filas. Se olvidan porque no están en el cuerpo del texto y porque se corrigen en otra fase, a veces por otra persona. Añade a la tabla una columna para el tipo de elemento y revisa estos con el mismo rigor. Una fecha errónea en un pie se lee antes que el capítulo.
 
-### De los segmentos a las personas
+### Lo que la trazabilidad no registra
 
-Un segmento es un grupo definido por rasgos que puedes contar, como quienes compran en librería o quienes usan audio. Puede ser útil para calcular alcance. La persona le da sentido: qué intenta, qué le cuesta. No conviene presentar la persona como si tuviera un tamaño medido; si quieres saber cuántos se parecen a ella, tendrás que diseñar una pregunta de encuesta que lo averigüe y declarar la muestra.
+La trazabilidad dice de dónde sale una frase, no si la fuente tenía razón. Una afirmación puede estar perfectamente trazada y ser falsa porque la fuente lo era. Por eso la tabla lleva un campo de grado de apoyo y otro de verificación separados del de origen. También hay conocimientos que están en tu oficio y que no puedes atribuir a un documento concreto; si son relevantes, anótalos como experiencia propia y decide si basta.
 
-### Perfiles en libros con varios lectores
+### Una ronda de actualización, paso a paso
 
-Algunas obras tienen más de un destinatario: un álbum infantil lo elige un adulto y lo escucha un niño; un manual escolar lo adopta un docente y lo usa un alumno; un libro de cuidados lo compra un familiar para quien cuida. Conviene un perfil para cada papel, con las decisiones que cada uno condiciona: quién elige, quién paga, quién lee. Confundirlos es una de las causas de libros que gustan a quien compra y no sirven a quien los usa.
+Después de una reescritura grande, dedica una sesión a ponerlo al día. Primero busca en el texto todos los identificadores y compáralos con la tabla: los que faltan en el texto pueden ser huérfanos o haber desaparecido con un párrafo cortado; los que faltan en la tabla son afirmaciones nuevas sin registrar. Segundo, lee los párrafos que cambiaron y comprueba que cada identificador sigue junto a la idea que sostiene. Tercero, busca frases nuevas que afirmen algo y no tengan marca. Cuarto, actualiza estados. Para un capítulo, suele ser cuestión de minutos si se hace pronto.
 
-### El perfil como herramienta de conversación
+Pon la fecha de la ronda en la tabla. Si más tarde aparece un desajuste, sabrás entre qué versiones se produjo.
 
-En las reuniones, usa los perfiles para hacer preguntas y no para zanjarlas. «¿Qué haría esta lectora al llegar al capítulo tres?» obliga a imaginar un uso concreto y revela suposiciones. «Ella no compraría eso» solo vale si detrás hay un dato. Cuando alguien invoque al personaje, pide la línea de evidencia. Si no existe, anótalo como supuesto y decide si vale la pena comprobarlo.
+### Muestreo con criterio
 
-### Preguntas frecuentes
+Comprobar todas las filas en cada ronda es imposible. Elige una muestra que incluya las afirmaciones nuevas, las que cambiaron y unas cuantas de las antiguas al azar. Para cada una, sigue la cadena completa hasta el punto de la fuente y compara las palabras, no solo la idea. Si encuentras un error, pregúntate si es un caso aislado o un patrón: por ejemplo, que al fundir párrafos se pierdan causas, o que las páginas de una fuente estén mal. Un patrón se corrige en todo el libro.
 
-**¿Debe el perfil tener nombre?** Ayuda a recordarlo. Una etiqueta descriptiva reduce el riesgo de inventar biografía. Elige lo que el equipo use sin caer en bromas sobre la persona.
+### La trazabilidad en equipo
 
-**¿Sirven las plantillas con cajas de gustos y marcas favoritas?** Solo si cada caja puede llenarse con datos y alguna decisión depende de ella. Las cajas vacías invitan a inventar.
+Cuando intervienen autor, editora, corrector y maquetador, cada uno puede romper vínculos sin saberlo. Acordad reglas sencillas: no se borran marcas sin avisar, toda frase nueva con un hecho lleva marca o un aviso, y las correcciones de datos se anotan en la tabla. El corrector no tiene por qué conocer las fuentes, pero sí saber que un identificador no es un error tipográfico. Explícalo en el encargo.
 
-**¿Cada libro necesita perfiles nuevos?** No necesariamente. Una colección puede compartirlos, revisándolos cuando cambie el tema o el formato.
+Cuando las correcciones llegan como cambios en un documento, revísalas con el filtro de las marcas antes de aceptarlas en bloque. Es común que una corrección de estilo cambie «se estima» por «se sabe» sin que nadie lo note.
 
-### Cómo se redacta una frase de necesidad
+### Del libro a la reedición
 
-El centro de un perfil es lo que la persona necesita del libro, y conviene escribirlo como una frase completa que una tres piezas: situación, propósito y obstáculo. «Cuando llega una noticia sobre salud y quiero entender si me afecta, necesito una explicación corta que no me obligue a saber los términos de antemano».
+Una segunda edición es el momento en que la tabla paga su coste. Filtra las afirmaciones sensibles al tiempo y compruébalas; revisa las fuentes que hayan sido corregidas o sustituidas; incorpora las correcciones de lectores y apunta en la tabla la edición en que cambiaron. Sin tabla, la revisión de una reedición suele limitarse a corregir erratas, porque nadie sabe qué comprobar.
 
-Una frase así sirve para decidir. Sugiere extensión, lugar de las definiciones y organización por preguntas. Una frase como «le interesa la ciencia» no sugiere nada de eso.
+### Qué hacer con los errores descubiertos tarde
 
-Comprueba la frase con dos preguntas. ¿Podría alguien distinto de la edad que imaginaste tener la misma necesidad? Si la respuesta es sí, tienes una necesidad y no un estereotipo. ¿Qué cambiarías en el libro si la frase fuera falsa? Si nada, no es una necesidad relevante.
+Si encuentras una afirmación mal apoyada después de publicar, no la escondas. Usa la tabla para saber si hay otras que dependen de la misma fuente, anota la corrección, comunícala a la editorial y decide la vía: fe de erratas, cambio en la siguiente impresión o nota en la edición digital. Contesta a quien te avisó con la verdad y agradece. Un libro que corrige bien gana credibilidad.
 
-### El problema de la persona única
+### Ejemplo de conversación con la correctora
 
-Con un solo perfil, el equipo tiende a optimizar para él y a olvidar a quienes leen de otro modo. Dos perfiles contrastados obligan a ver las tensiones: uno quiere brevedad y otro profundidad. Entonces hay que elegir o diseñar de modo que ambos entren, por ejemplo con un cuerpo breve y ampliaciones separadas. Las decisiones que sirven a ambos se toman primero; las que los enfrentan se discuten de forma explícita y se anota a quién se prioriza.
+Imagina que la correctora escribe: «La frase del capítulo tres sobre las quejas me parece muy categórica; ¿de dónde sale?». Buscas la marca A032 en el texto, abres la tabla, ves que dice inferencia, con la carta y la entrevista como apoyo, y respondes con las dos fuentes y con la propuesta de redacción. La conversación dura dos minutos y termina con un texto mejor. Sin marca, habría terminado con una frase borrada por precaución o mantenida por inercia.
 
-No todo se puede contentar. Declarar que el libro no es para un grupo es más honesto que prometer a todos.
+### Elegir los identificadores para no confundirse
 
-### Lectores que no compran
+Un identificador útil es corto, visible y fácil de buscar. Usar una letra y tres cifras, por ejemplo A001, permite localizarlo con la función de búsqueda sin confundirlo con años o páginas. No uses los códigos de fuente como identificadores de afirmación: son cosas distintas, y una afirmación puede tener varias fuentes. Si tu libro tiene varios capítulos escritos en paralelo, asigna a cada capítulo un bloque de números, o incluye el capítulo en el código, de modo que dos personas no generen el mismo.
 
-Algunos lectores que importan para un libro no lo pagan: quien lo toma prestado, quien lo recibe como regalo, quien lo usa en clase porque lo eligió otro. Un perfil basado solo en ventas los borra. Si tu libro va a bibliotecas o escuelas, pregunta a mediadores y docentes por estos lectores y por lo que observan al ponerlo en sus manos.
+Evita marcas que un programa pueda interpretar como formato, como asteriscos o llaves que algunas herramientas tratan de manera especial. Los corchetes suelen ser seguros, pero prueba con tu programa: inserta, exporta a otro formato y comprueba que siguen ahí.
 
-El caso inverso también existe: compradores que no leen, porque regalan o coleccionan. Su motivo merece un apartado si afecta la forma del objeto, como la encuadernación o la presentación.
+### La tabla como herramienta de escritura
 
-### Perfiles y diversidad
+La tabla no sirve solo para defenderse. Leerla por capítulos muestra dónde se concentran las pruebas y dónde hay un párrafo entero sostenido por una sola fuente o por ninguna. Puede revelar que todo el argumento de un apartado depende de una entrevista, lo cual no es un defecto si el apartado trata de esa experiencia y sí lo es si pretende generalizar. Con esa vista, puedes decidir dónde buscar más, dónde rebajar el tono y dónde acortar.
 
-Un perfil es una simplificación y las simplificaciones tienden a borrar a quienes son minoría en la muestra. Revisa quién quedó fuera: personas que leen en otra lengua, con discapacidad visual, sin conexión, de otra región. Si no hay datos sobre ellas, dilo en «qué no sabemos» y decide si hay que buscarlos.
+### Cuando la fuente no permite citar el punto
 
-Incluir una necesidad de acceso no requiere un personaje aparte que parezca de muestra. Puede ser un rasgo de cualquiera de los perfiles, siempre que tenga evidencia: una de las entrevistadas pidió letra ampliada; dos usan audio en el trayecto.
+Algunas fuentes no tienen páginas ni minutos: una web continua, un documento sin foliar, una conversación no grabada. Anota el localizador que puedas: título de sección, orden del párrafo, fecha y hora de la conversación, y guarda la copia o la nota que permita reconstruir el contexto. Di en la tabla que el localizador es aproximado. Es preferible una indicación honesta y aproximada que una precisión inventada.
 
-### De perfil a decisiones: una tabla
+### Por qué se rompe la trazabilidad y cómo verlo venir
 
-Para que el perfil no quede en un documento olvidado, tradúcelo en una tabla con tres columnas: necesidad, decisión editorial y cómo se comprobará. «Necesita definiciones sin buscarlas; se definen en el texto a la primera mención; en la prueba de lectura, se pregunta por dos términos». Cada fila se puede revisar, y si una decisión no tiene necesidad detrás, se ve a simple vista.
+Las roturas tienen causas repetidas. La primera es mover un párrafo sin mover la marca, sobre todo al reorganizar capítulos. La segunda es cortar texto y pegar en otro lugar una versión que habías guardado antes, con marcas antiguas. La tercera es que una fuente se sustituya por otra mejor y las filas sigan apuntando a la anterior. La cuarta es que dos personas editen copias distintas y una se imponga sobre la otra. La quinta es la conversión de formatos, que pierde comentarios o anclas.
 
-Vuelve a la tabla después de las pruebas con lectores. Lo que se confirmó sube de etiqueta; lo que se desmintió se corrige, no se esconde.
+Cada causa tiene un momento en que se puede vigilar: al reorganizar, al pegar desde un archivo viejo, al cambiar una fuente, al fusionar copias y al exportar. Si programas una comprobación breve en esos momentos, casi ningún fallo llega a la imprenta.
 
-### Explicar el perfil a otros
+### Indicadores sencillos
 
-Al compartirlo, di en la primera línea que es una herramienta de trabajo basada en pocos datos, con fecha. Indica qué parte es observada. Cuando alguien fuera del equipo lo lea sin contexto, podría tomarlo como descripción de «sus lectores». Evita esa lectura desde el propio documento, no esperando a que alguien pregunte.
+Puedes seguir tres números en la hoja: afirmaciones registradas, afirmaciones verificadas y afirmaciones sin apoyo o pendientes. No son una medida de calidad, pero muestran si el trabajo avanza y dónde se acumula la deuda. Una tasa de pendientes que sube cuando se acerca la entrega es una señal para hablar con la editora antes, no después. Anota además cuánto tardas en responder a una duda de muestra: si supera unos pocos minutos, algo en la estructura está fallando.
 
-### Ordenar los datos antes de agrupar
+### La relación con el dossier y la hoja de verificación
 
-Antes de buscar patrones conviene que cada dato lleve su procedencia. Usa un código corto por fuente, como E3 para la tercera entrevista o C para la encuesta, y escribe una idea por tarjeta con el código. Así, cuando un grupo tome forma, sabrás de cuántas personas distintas salió y no contarás cinco frases de la misma entrevista como cinco apoyos.
+El dossier sintetiza lo investigado y la hoja de verificación comprueba afirmaciones. La trazabilidad las enlaza con el texto: una fila puede apuntar a un hallazgo del dossier o a una línea de la hoja, además de a la fuente. Así, cuando un hallazgo cambie de grado, sabrás qué frases ajustar, y cuando una afirmación se verifique, su estado se actualiza en un solo sitio. Si los tres documentos usan los mismos códigos, moverse entre ellos es inmediato.
 
-Separa en las tarjetas lo dicho de lo que tú interpretas. «Dice que se duerme al leer» es un dato; «lee como forma de relajarse» es una interpretación que puede ser correcta y necesita otra señal. Mezclarlos es la vía por la que un supuesto se vuelve rasgo sin que nadie lo note.
+No hace falta duplicar datos. Deja que la tabla de trazabilidad contenga solo los enlaces y que cada documento conserve su contenido.
 
-Cuando dos tarjetas se contradicen, no las resuelvas promediando. Puede que señalen dos grupos distintos o dos momentos de la misma persona: lee por gusto los domingos y por necesidad entre semana. Esa observación puede cambiar más decisiones que cualquier rasgo demográfico.
+### Trazar sin ahogar la escritura
 
-### Cuando los datos no alcanzan
+El riesgo contrario es que el método paralice. Si cada frase se interrumpe para registrar, pierdes el ritmo. Alterna: escribe de corrido y, al terminar un apartado, marca las afirmaciones mientras las tienes frescas. Usa marcas provisionales rápidas, como [?] o [N], que completarás después. Lo único que no se puede dejar para mucho más tarde es el origen: recordar al día siguiente de dónde sacaste algo es fácil; recordarlo tres meses después, no.
 
-A veces, después de todo el trabajo, lo honesto es decir que todavía no hay dos perfiles claros. Puedes entregar uno bien apoyado y otro escrito entero como hipótesis, con las preguntas que lo confirmarían o lo descartarían. Es preferible a redondear con imaginación. Indica qué fuente falta, cuánto costaría conseguirla y qué decisión quedará en suspenso hasta entonces. Si el calendario obliga a decidir antes, deja escrito que la decisión se tomó sin ese dato, para revisarla cuando llegue.
+### Entregar la versión limpia
 
-### El coste de mantenerlos
+Para quitar las marcas sin dejar restos, haz la limpieza en una copia, con una búsqueda que localice el patrón exacto de tus identificadores, y revisa después que no queden dobles espacios ni signos de puntuación huérfanos. Haz una lectura de la versión limpia antes de enviarla. Guarda juntas, con la misma fecha, la versión limpia, la marcada y la tabla. Si la limpieza se hace a mano, pide que otra persona revise un capítulo al azar en busca de corchetes olvidados.
 
-Un perfil pide revisión, y la revisión pide tiempo. Más vale dos perfiles que alguien actualiza cada temporada que seis que nadie abre. Nombra a una persona responsable, fija una fecha y decide qué señal haría adelantar la revisión, como un cambio de canal, una colección nueva o una ola de preguntas que no encajan.
+### Cuando la afirmación depende de varias fuentes en desacuerdo
 
-### Ejemplo de una página de perfil
+Si una frase se apoya en fuentes que no coinciden, la fila debe mostrarlo. Escribe en la columna de fuente todas las pertinentes, marca cuál apoya y cuál contradice, y refleja la discrepancia en el estado, por ejemplo «en disputa». La redacción del texto ha de seguir ese estado: atribuir o mostrar las dos versiones. Así, si más adelante aparece un documento decisivo, sabrás exactamente qué frase revisar y en qué sentido, sin tener que reconstruir el debate desde cero.
 
-Así puede verse una ficha terminada. Todo el contenido es inventado y sirve como modelo de forma.
+La misma fila sirve para recordar las promesas hechas a las personas entrevistadas: si una cita solo puede usarse de cierta manera o bajo seudónimo, añade esa condición en una columna de restricciones. Una correctora que acorta una frase debe verla antes de cambiarla.
 
-> **Quien entiende a ratos.** Quiere saber qué significa una noticia científica para su vida.
->
-> **Busca:** una explicación corta y fiable. *Observado* (E1, E3, E4).
->
-> **Lee:** en trayectos y antes de dormir. *Observado* (encuesta, 28 de 40).
->
-> **Le frena:** los términos sin definir. *Observado* (encuesta, 19 de 40; E3).
->
-> **Descubre libros:** por conocidos. *Indicio* (E1, E4).
->
-> **Precio que aceptaría:** el de un bolsillo. *Supuesto*.
->
-> **Necesita:** capítulos de una sentada, definiciones en la frase y un caso por idea.
->
-> **No sabemos:** cómo lee quien no usa la biblioteca.
->
-> **Revisar:** tras la primera prueba de capítulo.
+### Trazar citas textuales
 
-Observa lo que no tiene: edad, barrio, mascota ni foto. Nada de eso habría cambiado una decisión con los datos disponibles. Observa también que cada etiqueta permite discutir. Si alguien duda del frenazo por los términos, puede abrir las respuestas y mirar.
+Las citas entre comillas merecen un trato propio, porque cualquier cambio las falsea. Para cada una, la fila debe decir de qué documento o grabación sale, en qué punto y si es literal, traducida o editada con consentimiento. Si recortaste palabras, anota dónde y por qué; si tradujiste, quién tradujo y dónde está el original. Antes de imprimir, compara cada cita con su origen letra por letra, no de memoria ni contra una nota copiada de otra nota. Es habitual que una cita se suavice un poco en cada versión hasta que ya no la reconocería quien la dijo.
 
-### El perfil y la tentación de vender
+Marca además las citas en la tabla para que la correctora no «mejore» su gramática. Una corrección de estilo dentro de unas comillas convierte lo que alguien dijo en lo que tú habrías querido que dijera.
 
-El mismo documento que sirve para editar mejor puede usarse para presionar: apuntar a inseguridades, fabricar urgencia, prometer lo que el lector desea oír. Define en la ficha para qué se creó y qué usos quedan fuera. Un rasgo como «se siente mal por no leer lo suficiente» puede orientar un libro amable y corto, y no debe convertirse en una campaña que alimente esa culpa. Cuando dudes, pregúntate si la persona retratada estaría de acuerdo con la forma en que vas a usar lo que sabes de ella.
+### Cifras derivadas y cálculos propios
 
-### Validar sin buscar aplausos
+Algunas cifras del texto no están en ninguna fuente: las calculaste tú, por ejemplo un porcentaje, una diferencia entre dos años o una conversión de unidades. La fila debe conservar las cifras de partida, con su fuente, y la operación realizada. Así otra persona puede repetirla y, si cambia un dato de partida, sabrás que la derivada cambia también. Sin ese registro, un porcentaje correcto se vuelve indefendible y un error de cuenta pasa inadvertido.
 
-Enseñar un perfil a alguien que encaja en él tiene una trampa: la persona puede asentir por cortesía, porque las descripciones generales se reconocen en casi cualquiera. Para evitarlo, pregunta por lo concreto y por lo que no. «¿Qué frase de aquí no te describe?», «¿qué haces tú que no aparece?», «¿cuándo fue la última vez que te pasó esto?».
+Ten cuidado con las comparaciones entre fuentes que no miden lo mismo. Si restas dos cifras que proceden de métodos distintos, el resultado puede parecer exacto y no significar nada. Anota esa advertencia en la columna de límites.
 
-Otra forma es validar las decisiones en vez del retrato. Si el perfil dice que se necesitan definiciones en la frase, da a leer una página con y sin ellas y observa. El comportamiento contesta mejor que la opinión sobre una descripción de uno mismo.
+### Qué hacer cuando no hay herramienta
 
-Si la validación contradice un rasgo observado, no lo borres de inmediato. Puede que esas personas sean de otro grupo. Anota la contradicción, mira de qué fuente venía el rasgo y decide con más datos.
+No necesitas un programa especial. Un documento con corchetes y una hoja de cálculo bastan. Lo que hace que funcione es la disciplina de tres gestos: marcar al escribir, mover la marca con la frase y revisar tras cada ronda. Una herramienta sofisticada sin esos gestos produce la misma confusión, solo que con más menús. Elige la más sencilla que tu editorial pueda abrir y que sepas mantener cansado, a las once de la noche y con la maqueta esperando.
 
-### Qué hacer cuando el equipo no lo usa
+### Cómo se presenta al lector
 
-Si nadie abre el documento, probablemente no responde a sus preguntas. Pregunta a diseño, ventas y edición qué decisiones les cuestan hoy y revisa si el perfil las toca. Lleva la ficha a la reunión impresa y úsala para una decisión concreta. Una herramienta se adopta cuando ahorra una discusión, no cuando está bien maquetada.
+El lector no ve tus identificadores, pero sí se beneficia de ellos: las notas, la lista de fuentes y las atribuciones en el texto salen de la tabla. Decide qué parte de la cadena se muestra, según el género. En un ensayo académico, casi toda afirmación relevante lleva nota; en divulgación, suele bastar una nota de fuentes por capítulo y atribuciones en la frase. En cualquier caso, la versión interna conserva el detalle, de modo que puedes publicar ligero sin haber perdido nada.
 
-### De los préstamos y las ventas al perfil, sin abusar de ellos
+### El momento de la maqueta
 
-Los datos agregados de una biblioteca o de ventas muestran movimiento: qué se pide, cuándo, en qué formato. No muestran quién lo lee ni si lo terminó. Un libro muy prestado puede ser lectura asignada; uno muy vendido, un regalo frecuente. Úsalos para sugerir preguntas: ¿por qué salen más los libros breves?, ¿es preferencia, plazo de préstamo o la forma en que están expuestos?
+La maqueta introduce su propio riesgo. El texto se vuelca en otro programa, las notas se renumeran, los pies de foto se escriben de nuevo y a veces alguien corrige directamente sobre las páginas compuestas sin tocar tu archivo. Si la corrección solo vive en la maqueta, tu versión marcada queda atrasada y la siguiente edición partirá de un texto viejo. Acordad que cada cambio de contenido hecho en pruebas se comunica y se replica en la versión marcada y, si afecta a un dato, en la tabla.
 
-Pide siempre cifras sin identificadores personales y no intentes cruzarlas para saber qué pide una persona concreta. La confidencialidad del préstamo es una de las cosas que hacen posible que la gente lea lo que quiere. Cuando cites estos datos en la ficha, anota de qué institución y periodo provienen y aclara que describen esa colección y no a los lectores en general. Si la institución prefiere no ser nombrada, respétalo y describe la fuente en términos generales.
+Al revisar pruebas, lleva la tabla abierta y comprueba tres cosas: que cada nota numerada apunta a la referencia correcta, que ningún pie de foto cambió una fecha o un nombre y que las salvedades no desaparecieron para que un párrafo cupiera en la página. Esta última es frecuente: se corta «según el acta» para ganar una línea y la afirmación pasa a sonar propia y segura. Si hay que recortar, busca otra frase.
 
-### El perfil a lo largo del proyecto
+### Qué aprendes sobre tu propia escritura
 
-Un perfil acompaña varias etapas y conviene que cada una lo ponga a prueba. En la propuesta, orienta si el libro merece hacerse. En la edición, qué explicar y qué recortar. En el diseño, formato y legibilidad. En la comunicación, dónde y con qué palabras. Al final, las reseñas y preguntas que lleguen dicen en qué se acertó.
+Tras unas rondas, la tabla devuelve información que no buscabas. Verás qué tipo de frase se te escapa sin apoyo, en qué capítulos tiendes a afirmar causas y qué fuentes usas demasiado. Apunta dos o tres de esos patrones y tenlos presentes en el siguiente borrador. Quizá descubras que las transiciones bonitas son donde nacen tus afirmaciones sin base, o que confías más en lo que te contaron de viva voz que en lo que leíste. Corregir el hábito ahorra más trabajo que corregir cada frase por separado.
 
-Deja al pie un registro breve de cambios, con fecha, rasgo modificado y motivo. Ese historial muestra que el equipo aprende, evita que alguien restaure una idea descartada y enseña a quien se incorpora que las descripciones de lectores son hipótesis que se corrigen y no verdades heredadas.
+### Una prueba antes de extender el sistema
 
-### Perfiles para colecciones y para obras únicas
+Antes de aplicar las marcas a todo el libro, pruébalas en un solo capítulo durante una ronda completa: escribir, reescribir, pasar por corrección y limpiar. Verás qué columnas no rellenas nunca, qué marcas estorban y en qué paso se pierden. Ajusta el método con esa experiencia y solo entonces extiéndelo. Cambiar de sistema con medio libro marcado es mucho más costoso que dedicar una semana a probarlo al principio. Anota las reglas que decidas en media página, para aplicarlas igual en el capítulo doce que en el primero.
 
-Una colección obliga a preguntarse qué comparten los lectores de sus títulos y qué no. Puede que compartan el momento de lectura y el nivel, pero no el tema. En ese caso, el perfil de colección describe la forma, como extensión, explicación y diseño, y cada libro añade lo suyo sobre el asunto. Separar ambas capas evita repetir el trabajo y evita también imponer a un libro un lector que no es el suyo.
+Si trabajas con una editora, enséñale el capítulo de prueba. Ella puede decirte qué formato soporta su flujo y qué necesita ver para revisar, antes de que el método esté demasiado asentado para cambiarlo.
 
-En una obra única, especialmente literaria, un perfil no debe dictar la escritura. Puede informar el paratexto, el formato y la comunicación, y dejar al autor la obra. Conviene acordar ese alcance al principio, para que nadie use la ficha como argumento para suavizar un final o quitar un personaje que no gusta a un grupo imaginado.
+Y cuando cierres una ronda, dedica un minuto a anotar qué filas quedan pendientes y quién las resolverá. Una tabla con pendientes visibles y con dueño es fiable; una que aparenta estar completa porque nadie actualizó los estados es peor que no tener ninguna, porque invita a confiar sin comprobar. Si trabajas solo, ponte a ti mismo una fecha para cada una y revísala antes de entregar.
 
-Cuando el autor pide ver los perfiles, enséñale también la evidencia y los supuestos. Entenderá mejor las propuestas y podrá aportar lo que sabe de sus propios lectores, que también habrá que marcar según su fuente.
 
-### Una revisión cruzada
-
-Antes de cerrar, intercambia tus fichas con otra persona que haya hecho el mismo ejercicio. Cada una intenta refutar la de la otra: busca un rasgo sin fuente, una generalización y una decisión que no se siga de la necesidad. Luego discutan solo esos tres puntos. La revisión de fuera encuentra lo que la familiaridad con los datos oculta, y obliga a explicar en voz alta por qué un patrón se considera patrón. Anoten qué se cambió y qué se mantuvo tras la discusión, con la razón en una línea.
+Escribe la fecha de la última ronda en un lugar visible, de modo que quien abra la tabla sepa hasta dónde llega su vigencia.
 
 ## Ejemplo guiado
 
-### Caso 1: deshacer a «Laura»
+Mario rehace el capítulo tres. Todo es inventado.
 
-Datos ficticios.
+**Pasaje.** «El mercado se trasladó a la plaza nueva en 1954, por las quejas del vecindario, y allí permaneció hasta que se construyó el pabellón».
 
-**Paso 1, revisar el perfil heredado.** Edad, ciudad, café, yoga. Sin fuentes. Ninguno cambia una decisión salvo quizá la edad.
+**Descomposición.** A031: traslado en 1954. A032: causa, quejas. A033: permanencia hasta el pabellón.
 
-**Paso 2, datos propios.** Seis entrevistas: cuatro buscan entender noticias sobre salud y clima; dos, preparar conversaciones con hijos. Encuesta: 28 de 40 leen en trayectos o antes de dormir; 19 dicen que dejan libros de ciencia por exceso de términos. Préstamos: los libros de menos de doscientas páginas salen más, en la biblioteca consultada.
+| Id | Afirmación | Nota | Fuente y punto | Tipo | Estado |
+| --- | --- | --- | --- | --- | --- |
+| A031 | Traslado en 1954 | N12 | Acta F03, folio 8 | Hecho | Verificada |
+| A032 | Por quejas | N18, N19 | Carta F07; entrevista E02 min 9 | Inferencia | Matizar |
+| A033 | Permanece hasta el pabellón | — | — | Sin apoyo | Pendiente |
 
-**Paso 3, patrones.** Un grupo quiere entender un tema de actualidad rápido. Otro quiere explicar a otros.
+**Qué aparece.** La carta menciona quejas por suciedad y el acta cita «razones de tráfico». La causa única era una fusión de Mario. A033 no tiene apoyo.
 
-**Perfil 1, «quiero entender la noticia».** Lee en trayectos (observado: entrevistas 1, 3, 4; encuesta 28 de 40). Deja libros con muchos términos sin definir (observado: encuesta 19 de 40). Necesita capítulos cortos, definiciones en el texto, un ejemplo por idea. Descubre libros por recomendación de conocidos (indicio: dos entrevistas). Precio de bolsillo (supuesto).
+**Nueva versión.** «El mercado se trasladó a la plaza nueva en 1954 [A031]. El acta habla de razones de tráfico, y una carta de vecinos se quejaba de la suciedad [A032]. Más tarde se construyó un pabellón [A034]».
 
-**Perfil 2, «quiero explicarlo en casa».** Busca respuestas que pueda repetir (observado: entrevistas 2 y 6). Necesita índice por preguntas y resúmenes. Lee en fines de semana (indicio). Compraría tapa dura para consultar (supuesto).
+A034 sustituye a A033 cuando encuentra un documento de la obra, aunque sin la fecha del traslado al pabellón, que no afirma.
 
-**Paso 4, decisiones.** Definiciones en el texto, capítulos cortos e índice por preguntas sirven a ambos. El formato se comprueba antes: se muestran dos prototipos.
+**Respuesta a la correctora.** «La fecha está en el acta, folio 8. La causa: dos motivos documentados; el texto ya no afirma que fuera uno». La respuesta tarda un minuto.
 
-**Qué no sabemos.** Quiénes no usan la biblioteca; si el precio pesa más de lo supuesto.
+**La ronda de actualización.** Tras la cuarta reescritura, Mario busca las marcas en el capítulo y compara. Encuentra dos identificadores que ya no están en el texto, porque borró un párrafo sobre horarios; marca sus filas sin uso. Encuentra tres frases nuevas con fechas y sin marca, las documenta o las convierte en preguntas. Anota la fecha de la ronda. En el muestreo de cinco filas descubre que una página del acta estaba mal copiada: el folio era el 18 y no el 8 que había puesto. Corrige la tabla y revisa las otras referencias al mismo libro de actas.
 
-### Caso 2: un estereotipo corregido
-
-Versión inicial: «Señores mayores que solo leen historia y no saben de internet». Datos: tres entrevistados mayores usan lector electrónico; uno lee poesía. Versión corregida: se elimina la generalización y se describen conductas: «busca relatos ambientados en el pasado local y aumenta la letra en su dispositivo».
-
-### Caso 3: un perfil que la realidad desmintió
-
-Celestino Mansilla publica guías de huerta. Su perfil decía «jubilados con jardín». Las preguntas que llegan al correo de la editorial hablan de macetas en balcones, de gente que trabaja todo el día y de quien tiene una sola ventana.
-
-**Qué hace.** Revisa tres meses de consultas, sin copiar datos personales, y las agrupa. Aparece un patrón que el perfil no tenía: cultivar en poco espacio y con poco tiempo. No borra el perfil anterior; lo compara con las ventas de la librería, que aún muestran interés en guías de jardín.
-
-**Decisión.** Mantiene dos perfiles y marca el nuevo como indicio, porque proviene de quienes escriben, que no representan a todos los lectores. Propone una encuesta breve en la librería para estimar cuántos cultivan en balcón.
-
-**Lección.** El perfil se había vuelto una verdad de oficina. Las preguntas de los lectores eran datos que ya tenía y no miraba.
+Segundo caso: una fuente, F07, resulta ser una copia tardía con errores. Mario filtra la columna de fuente y encuentra seis afirmaciones que dependen de ella. Las revisa una a una.
 
 ## Práctica
 
-**Materiales:** los datos de la encuesta, entrevistas o fuentes, tarjetas o una hoja, lápiz.
+**Materiales:** un capítulo o texto de dos a tres páginas y tus notas; dos horas.
 
-**Tiempo total aproximado:** tres horas.
+**Paso 1 (20 minutos).** Marca veinte afirmaciones comprobables con identificadores.
 
-**Paso 1 (30 minutos).** Lista las decisiones que el perfil informará.
+**Paso 2 (40 minutos).** Construye la tabla con nota, fuente, página, tipo y estado.
 
-**Paso 2 (60 minutos).** Fichas de una idea, agrupadas por afinidad.
+**Paso 3 (20 minutos).** Reescribe un apartado moviendo y fundiendo frases, y actualiza.
 
-**Paso 3 (30 minutos).** Elige dos grupos con decisiones distintas.
+**Paso 4 (15 minutos).** Busca huérfanas y frases sin apoyo.
 
-**Paso 4 (45 minutos).** Redacta dos perfiles de una página con etiquetas de evidencia.
+**Paso 5 (15 minutos).** Muestrea cinco filas hasta la fuente.
 
-**Paso 5 (15 minutos).** Revisa estereotipos y privacidad.
+**Paso 6 (10 minutos).** Genera una versión limpia y guarda la marcada.
 
-**Entregables:** `perfiles.md` con decisiones, dos perfiles, tabla de evidencia, supuestos y plan de validación.
+**Prueba de la pregunta.** Pide a otra persona que señale tres frases al azar del texto limpio. Cronometra cuánto tardas en mostrar la fuente y el punto de cada una. Anota dónde tropezaste y ajusta la tabla.
 
-**Antes de los ejercicios.** Ten a mano tus tarjetas con código de fuente. Todos los ejercicios se pueden hacer sobre ellas, de modo que al terminar tendrás los dos perfiles casi listos. Si aún no tienes datos, usa fichas inventadas y señálalas como tales en cada respuesta.
-
-### Antes de entregar
-
-Lee en voz alta cada perfil a una persona del equipo y pídele que interrumpa cuando algo le suene a suposición no marcada. Ese simple repaso suele encontrar dos o tres frases que habías dado por ciertas sin darte cuenta, y corregirlas lleva minutos.
+**Entregables:** `trazabilidad.md` con veinte filas, texto marcado y texto limpio.
 
 ## Ejercicios
 
-**1. Fuente por rasgo.** Toma una ficha inventada y marca cada rasgo. *Criterio de aceptación:* ninguno queda sin etiqueta. *Pista:* si no sabes de dónde sale, es supuesto.
+**Ejercicio 1.** Divide tres frases complejas en afirmaciones. Criterio: cada una con un solo hecho o relación.
 
-**2. Conducta.** Convierte «le encanta leer» en una conducta. *Criterio de aceptación:* dice qué, cuándo o cuánto. *Solución comentada:* «lee tres noches por semana antes de dormir».
+**Ejercicio 2.** Elige un método de marca para tu herramienta y justifica. Criterio: dices qué riesgo tiene y cómo lo reduces.
 
-**3. Borrar adornos.** Quita de un perfil lo que no decide nada. *Criterio de aceptación:* justificas cada borrado. *Pista:* aficiones irrelevantes.
+**Ejercicio 3.** Funde dos frases y comprueba que no nace una causa. Criterio: la nueva no dice más que las originales.
 
-**4. Antiperfil.** Escribe para quién no es tu libro. *Criterio de aceptación:* se apoya en la propuesta del libro y no juzga personas. *Pista:* nivel y propósito.
+**Ejercicio 4.** Simula que una fuente es errónea y lista las frases afectadas. Criterio: filtro por código y acción para cada una.
 
-**5. Supuesto crítico.** Elige el supuesto que más cambia una decisión y cómo comprobarlo. *Criterio de aceptación:* método y plazo. *Solución comentada:* dos prototipos de formato con diez personas.
+**Ejercicio 5.** Responde por escrito a una duda de corrector en cinco líneas. Criterio: fuente, punto, tipo y acción.
 
-**6. Privacidad.** Revisa si tu perfil delata a alguien. *Criterio de aceptación:* ninguna combinación única. *Pista:* oficio raro más barrio.
-
-**Prueba del desconocido.** Entrega el perfil a alguien que no participó y pídele que diga qué libro haría para esa persona y por qué. Si sus decisiones se parecen a las del equipo, el perfil comunica. Si propone cosas opuestas, falta precisión en la necesidad o en el obstáculo. Si solo comenta la edad o las aficiones, sobran adornos y faltan conductas. Pregúntale además qué frase le parece inventada: suele señalar justo las que no tienen fuente. Anota sus observaciones, corrige y vuelve a probar con otra persona antes de dar el documento por cerrado y compartirlo con ventas o diseño.
-
-Entrega junto a cada perfil la tabla de necesidades y decisiones, de modo que quien lo reciba vea de inmediato para qué sirve y pueda señalar la fila que no le convence. Sin esa tabla, la ficha se lee como un relato y se olvida.
-
-Revisa la tabla cada vez que cambie una necesidad, no solo cuando cambie el libro.
-
-### Cierre del trabajo
-
-Guarda los perfiles, la tabla de necesidades y el registro de cambios en el mismo lugar que el resto de los documentos del libro. Indica quién puede verlos y borra las notas originales de entrevistas cuando venza el plazo que anunciaste. Lo que permanece debe ser lo mínimo para entender las decisiones: patrones, etiquetas de evidencia y preguntas abiertas. Si más adelante alguien pide saber quién dijo qué, la respuesta correcta es que no se conserva, porque así se prometió. Deja escrito también qué pregunta te gustaría contestar la próxima vez, para que la investigación siga donde quedó.
+**Ejercicio 6.** Audita cinco filas de un compañero. Criterio: informe de fallos y una mejora.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Perfil inventado en una reunión | Se prefiere la intuición | Partir de datos y marcar supuestos |
-| Demografía como explicación | Es fácil de registrar | Describir conductas y motivos |
-| Demasiados perfiles | Miedo a excluir | Dos o tres que cambien decisiones |
-| Rasgos decorativos | Parece más real | Borrar lo que no decide |
-| No actualizar | Nadie lo revisa | Fecha y condiciones de revisión |
-| Usar fotos de personas | Se quiere humanizar | Etiqueta descriptiva |
-| Confundir perfil con la totalidad | Se olvida a los otros | Declarar quién queda fuera |
+| Referencia junto a otra frase | Reescritura sin mover marca | Identificador que viaja |
+| Causa sin fuente | Fusión de frases | Descomponer y verificar |
+| No se sabe qué depende de una fuente | Solo dirección hacia atrás | Columna de código y filtro |
+| Tabla desfasada | Se actualiza al final | Actualizar por ronda |
+| Corchetes en el libro impreso | Sin limpieza | Versión limpia comprobada |
+| Páginas de maqueta como identificador | Posición cambiante | Códigos estables |
 
-El más grave es el perfil sin evidencia que se usa como argumento de autoridad: «Laura no leería eso». Cierra la discusión con un personaje inventado. Le sigue el estereotipo que excluye lectores reales.
+El más grave es la fusión inadvertida: el texto suena más fluido y afirma más. Revisa los conectores «por», «porque» y «gracias a» después de cada reescritura.
 
-Si detectas alguno de estos errores en una ficha que ya se usó para decidir, dilo al equipo y revisa qué decisiones dependían del rasgo equivocado. Corregir el documento sin revisar sus consecuencias deja el error dentro del libro.
+El segundo es abandonar la tabla cuando aprieta el plazo, que es cuando más se necesita.
 
 ## Autoevaluación
 
-1. ¿Qué es una persona objetivo?
+1. ¿En qué dos direcciones sirve la trazabilidad?
 
 <details><summary>Respuesta</summary>
 
-Un retrato de un tipo de lector basado en datos, que orienta decisiones concretas. No es una persona real ni un promedio.
+De la frase a la fuente y de la fuente a las frases que dependen de ella.
 
 </details>
 
-2. ¿Por qué no basta la edad?
+2. ¿Qué afirmaciones se trazan?
 
 <details><summary>Respuesta</summary>
 
-Porque predice poco lo que alguien busca, cómo lee o qué le frena; las conductas y motivos informan más.
+Las que un lector pueda tomar como hecho y las inferencias relevantes.
 
 </details>
 
-3. ¿Qué es triangular?
+3. ¿Por qué el identificador no puede depender de la posición?
 
 <details><summary>Respuesta</summary>
 
-Comprobar un patrón con fuentes distintas, cuyos sesgos no son iguales.
+Porque la posición cambia con reescrituras y maqueta.
 
 </details>
 
-4. ¿Cómo se marca un supuesto?
+4. ¿Qué pasa al fundir frases?
 
 <details><summary>Respuesta</summary>
 
-Con una etiqueta visible que lo distinga de lo observado y lo indiciario, definida al principio.
+Puede aparecer una relación que ninguna fuente sostiene.
 
 </details>
 
-5. ¿Cuándo fundir dos perfiles?
+5. ¿Qué es una nota huérfana?
 
 <details><summary>Respuesta</summary>
 
-Cuando llevan a las mismas decisiones.
+Una que ya no sostiene ninguna frase; se marca y se conserva.
 
 </details>
 
-6. ¿Qué rasgos se borran?
+6. ¿Qué haces si la fuente no sostiene la frase?
 
 <details><summary>Respuesta</summary>
 
-Los que no tienen evidencia ni cambian ninguna decisión.
+Corregir, atribuir o retirar, y decirlo.
 
 </details>
 
-7. ¿Qué riesgo de privacidad tiene un perfil?
+7. ¿Qué se guarda al publicar?
 
 <details><summary>Respuesta</summary>
 
-Que la combinación de rasgos de un participante real permita reconocerlo.
+La versión marcada y la tabla, con fecha, además del texto limpio.
+
+</details>
+
+8. ¿Basta un muestreo para verificar?
+
+<details><summary>Respuesta</summary>
+
+No, sirve para detectar fallos del sistema.
 
 </details>
 
@@ -436,62 +402,67 @@ Que la combinación de rasgos de un participante real permita reconocerlo.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Persona objetivo | persona | Retrato de un tipo de lector basado en datos |
-| Segmento | segment | Grupo definido por rasgos comunes |
-| Evidencia | evidence | Dato que apoya un rasgo |
-| Supuesto | assumption | Creencia aún no comprobada |
-| Triangulación | triangulation | Contraste con varias fuentes |
-| Diagrama de afinidad | affinity diagram | Agrupación de ideas por semejanza |
-| Conducta | behaviour | Lo que la persona hace |
-| Barrera | barrier | Lo que impide o frena |
-| Antiperfil | anti-persona | Descripción de para quién no es |
-| Estereotipo | stereotype | Generalización atribuida sin datos a un grupo |
+| Trazabilidad | traceability | Seguir un dato de texto a fuente y viceversa |
+| Identificador | identifier | Código estable de una afirmación |
+| Localizador | locator | Punto exacto en la fuente |
+| Huérfana | orphan note | Nota sin uso |
+| Versión limpia | clean copy | Texto sin marcas de trabajo |
+| Inferencia | inference | Conclusión propia a partir de datos |
+| Muestreo | sampling check | Comprobación de una parte |
+| Control de versiones | version control | Registro de cambios fechados |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `perfiles.md`: dos perfiles de lector con evidencia y supuestos marcados.
+Entrega `trazabilidad.md` con veinte afirmaciones enlazadas con nota, fuente y página.
 
 Lista de verificación:
 
-- Decisiones que informan, declaradas.
-- Dos perfiles distintos en lo que deciden.
-- Evidencia por rasgo o etiqueta de supuesto.
-- Sin estereotipos ni datos identificables.
-- Fecha y plan de validación.
-- Lo que no se sabe.
+- Cada fila tiene identificador, nota, fuente, localizador y tipo.
+- Las inferencias están marcadas.
+- No quedan frases sin apoyo sin señalar.
+- La tabla refleja la última reescritura.
+- Cinco filas muestreadas llevan a la fuente.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Personajes inventados con aficiones |
-| Suficiente | Perfiles con fuentes y decisiones |
-| Sólido | Además, triangula, valida con personas y plantea revisión |
+| Insuficiente | Referencias sueltas sin identificadores. |
+| Suficiente | Veinte filas completas. |
+| Sólido | Además, actualización tras reescritura, huérfanas y dirección hacia delante probada. |
 
 ## Límites
 
-Un perfil simplifica y no predice a nadie. Con pocos datos, es una hipótesis organizada. No sustituye estudios de mercado amplios. Las obligaciones sobre datos personales dependen del país.
+No sustituye la verificación ni garantiza que las fuentes sean correctas. Las funciones de procesadores y gestores cambian; verifica su vigencia. El mercado, los documentos y las personas son inventados.
 
-Los contextos culturales cambian lo que significa leer y comprar. Si usas inteligencia artificial para redactar o imaginar un perfil, márcalo entero como supuesto: un modelo de lenguaje produce descripciones verosímiles, no datos sobre tus lectores; y no le entregues transcripciones con datos personales. En accesibilidad, incluye necesidades de acceso si hay evidencia. En ética, el perfil no debe usarse para presionar a personas vulnerables.
+No subas a servicios compartidos tablas con datos personales de testigos; los derechos y la privacidad dependen de la ley aplicable y no es asesoría legal. Las herramientas de inteligencia artificial pueden reescribir y romper vínculos o inventar causas; revisa tras usarlas. Las tablas deben ser legibles con lector de pantalla, con encabezados claros.
+
+### Preguntas frecuentes
+
+**¿Veinte filas bastan para un libro?** No; es el ejercicio. Un libro completo puede tener cientos, y conviene empezar por las centrales.
+
+**¿Puedo trazar después de terminar el libro?** Puedes, priorizando lo sensible y lo central, pero cuesta mucho más y habrá afirmaciones cuyo origen ya no recuerdes; para ellas, documenta de nuevo o retíralas.
+
+**¿Qué hago si el programa elimina las marcas al exportar?** Prueba la exportación con dos marcas antes de usar el sistema en todo el libro. Si se pierden, usa identificadores escritos como texto en lugar de comentarios o campos ocultos.
+
+**¿Se publica la tabla?** Normalmente no; sirve de respaldo interno.
 
 ## Fuentes
 
-- Alan Cooper, *The Inmates Are Running the Asylum*, 1999. Qué respalda: la popularización de las personas en diseño. (sugerida, no consultada en esta versión)
-- John Pruitt y Tamara Adlin, *The Persona Lifecycle*, 2006. Qué respalda: la construcción y mantenimiento de personas basadas en datos. (sugerida, no consultada en esta versión)
-- Kim Goodwin, *Designing for the Digital Age*, 2009. Qué respalda: patrones de conducta como base de los perfiles. (sugerida, no consultada en esta versión)
-- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: principios aplicables a datos personales en la Unión Europea. (sugerida, no consultada en esta versión)
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la relación entre afirmación y evidencia. (sugerida, no consultada en esta versión)
+- International Fact-Checking Network, Código de principios. Qué respalda: identificar las fuentes de modo que se pueda replicar la comprobación. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
+- Chicago Manual of Style, edición vigente. Qué respalda: la correspondencia entre notas y bibliografía. (sugerida, no consultada en esta versión)
+- Zotero, documentación de inicio. Qué respalda: la inserción de citas vinculadas en procesadores. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/quick_start_guide
 
 ## Conexiones y siguiente paso
 
-Retomas Investigación de lectores y encuestas y Gustos, identidad y comunidad lectora. Alimenta Marketing del libro y comunidad.
-
-Un perfil dice a quién quieres servir; falta ver si tu libro le sirve. La clase siguiente, Pruebas con lectores y grupos de enfoque, enseña a poner títulos, cubiertas, sinopsis y páginas delante de personas reales, con consentimiento, moderación cuidadosa y registro de hallazgos.
+Ya puedes seguir cada dato hasta su origen. Antes del proyecto final, la clase Revisión sistemática y estado del arte enseña a hacer lo mismo con la literatura existente sobre un tema, y el Proyecto: dossier de investigación para un libro reunirá la tabla con el dossier.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.15](../../34/15/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.17 →](../../34/17/README.md)**
+**[← Clase 34.15](../../34/15/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.17 →](../../34/17/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

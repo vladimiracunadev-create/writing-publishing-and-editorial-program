@@ -3,13 +3,13 @@
 
 # 📘 Bloque 02 — Fundamentos de escritura
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-02%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-02%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-16-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-32-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 01 Fundamentos de lectura y escucha](01-fundamentos-de-lectura-y-escucha.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [03 Lengua: gramática, ortografía y puntuación →](03-lengua-gramatica-ortografia-y-puntuacion.md)**
+**[← 01 Fundamentos de lectura y escucha](01-fundamentos-de-lectura-y-escucha.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [03 Lengua: gramática, ortografía y puntuación →](03-lengua-gramatica-ortografia-y-puntuacion.md)**
 
 </div>
 
@@ -143,7 +143,7 @@ Aborda lo que ocurre cuando no sale nada y qué hacer. Se distinguen causas frec
 
 ### 10. Escritura a mano y escritura digital
 
-Compara soportes sin dogmas. La mano ralentiza y puede favorecer la reflexión; el teclado permite velocidad, reordenar y guardar versiones. Se revisan ventajas prácticas de cada uno: cuándo conviene planificar a mano y redactar en pantalla, cómo organizar archivos y copias de seguridad. El ejemplo es escribir el mismo párrafo por ambas vías y notar las diferencias. Cuesta dejar de depender de un solo hábito. Anticipa herramientas de la parte 24, Software y producción editorial.
+Compara soportes sin dogmas. La mano ralentiza y puede favorecer la reflexión; el teclado permite velocidad, reordenar y guardar versiones. Se revisan ventajas prácticas de cada uno: cuándo conviene planificar a mano y redactar en pantalla, cómo organizar archivos y copias de seguridad. El ejemplo es escribir el mismo párrafo por ambas vías y notar las diferencias. Cuesta dejar de depender de un solo hábito. Anticipa herramientas de la parte 25, Software y producción editorial.
 
 **Evidencia:** Registro comparativo de la misma tarea hecha a mano y en pantalla · [Abrir la clase →](../classes/02/10/README.md)
 
@@ -167,19 +167,19 @@ Trata del intercambio con lectores como herramienta de mejora. Se enseña a pedi
 
 ### 14. Portafolio inicial de escritura
 
-Muestra cómo reunir tu trabajo para ver tu progreso. Un portafolio no es una carpeta de textos sueltos: incluye piezas seleccionadas, versiones, una reflexión breve sobre cada una y un criterio de selección explícito. Un ejemplo: cuatro textos de géneros distintos con una nota de media página sobre qué aprendiste. Cuesta elegir y justificar. Es el germen del Portafolio profesional del escritor de la parte 49 y reúne lo producido desde Por qué escribir y para quién.
+Muestra cómo reunir tu trabajo para ver tu progreso. Un portafolio no es una carpeta de textos sueltos: incluye piezas seleccionadas, versiones, una reflexión breve sobre cada una y un criterio de selección explícito. Un ejemplo: cuatro textos de géneros distintos con una nota de media página sobre qué aprendiste. Cuesta elegir y justificar. Es el germen del Portafolio profesional del escritor de la parte 50 y reúne lo producido desde Por qué escribir y para quién.
 
 **Evidencia:** Portafolio con cuatro piezas, sus versiones y una reflexión por pieza · [Abrir la clase →](../classes/02/14/README.md)
 
 ### 15. Ética básica: autoría, citas y plagio
 
-Define qué significa firmar un texto y cuándo hay que citar. Copiar sin decirlo es plagio; parafrasear sin fuente también puede serlo; usar ayuda de una herramienta de inteligencia artificial exige declararlo. Un ejemplo: citar entre comillas una frase ajena con autor y obra, y señalar qué parte de un resumen fue asistida. Cuesta saber dónde acaba la influencia y empieza la copia. Es la base de Propiedad intelectual y derechos (parte 36) y Ética, sostenibilidad y responsabilidad editorial (parte 48). No es asesoría legal.
+Define qué significa firmar un texto y cuándo hay que citar. Copiar sin decirlo es plagio; parafrasear sin fuente también puede serlo; usar ayuda de una herramienta de inteligencia artificial exige declararlo. Un ejemplo: citar entre comillas una frase ajena con autor y obra, y señalar qué parte de un resumen fue asistida. Cuesta saber dónde acaba la influencia y empieza la copia. Es la base de Propiedad intelectual y derechos (parte 37) y Ética, sostenibilidad y responsabilidad editorial (parte 49). No es asesoría legal.
 
 **Evidencia:** Ficha de fuentes con citas correctas y declaración de uso de ayudas · [Abrir la clase →](../classes/02/15/README.md)
 
 ### 16. Proyecto: texto breve con tres versiones
 
-Cierra el bloque con un entregable. Eliges un propósito y un lector, y escribes un texto de entre 400 y 800 palabras en tres versiones: borrador, versión revisada tras feedback y versión final. Entregas las tres, un registro de cambios y una reflexión corta. El criterio de aceptación: cada versión es claramente distinta y mejor, el cambio se justifica con ejemplos y las fuentes y ayudas están declaradas. Reúne todo lo anterior y alimenta el Portafolio de la parte 49.
+Cierra el bloque con un entregable. Eliges un propósito y un lector, y escribes un texto de entre 400 y 800 palabras en tres versiones: borrador, versión revisada tras feedback y versión final. Entregas las tres, un registro de cambios y una reflexión corta. El criterio de aceptación: cada versión es claramente distinta y mejor, el cambio se justifica con ejemplos y las fuentes y ayudas están declaradas. Reúne todo lo anterior y alimenta el Portafolio de la parte 50.
 
 **Evidencia:** Tres versiones fechadas, registro de cambios y reflexión final de una página · [Abrir la clase →](../classes/02/16/README.md)
 
@@ -339,7 +339,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 01 Fundamentos de lectura y escucha](01-fundamentos-de-lectura-y-escucha.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [03 Lengua: gramática, ortografía y puntuación →](03-lengua-gramatica-ortografia-y-puntuacion.md)**
+**[← 01 Fundamentos de lectura y escucha](01-fundamentos-de-lectura-y-escucha.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [03 Lengua: gramática, ortografía y puntuación →](03-lengua-gramatica-ortografia-y-puntuacion.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

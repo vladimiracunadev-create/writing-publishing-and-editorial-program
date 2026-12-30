@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
       - name: Currículo, roles, enlaces y codificación
         run: python scripts/audit.py
+      - name: Pruebas de las herramientas
+        run: python -m unittest discover -s tests
       - name: Los archivos generados están al día
         run: |
           python scripts/build_curriculum.py

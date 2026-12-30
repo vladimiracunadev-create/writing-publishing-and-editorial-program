@@ -1,344 +1,361 @@
 <div align="center">
 
-# 📗 Clase 33.02 — Tipos de fuente: primaria, secundaria, terciaria
+# 📗 Clase 33.02 — IA asistida vs generada
 
-**Bloque 33 · Investigación y documentación · clase 2 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 2 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.01](../../33/01/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.03 →](../../33/03/README.md)**
+**[← Clase 33.01](../../33/01/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.03 →](../../33/03/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-En la clase Preguntas de investigación convertiste un interés en una pregunta central y cinco subpreguntas, y anotaste junto a cada una qué tipo de fuente la respondería. Hiciste esa anotación con intuición. Aquí le das fundamento.
+Vienes de IA y edición: panorama y vocabulario con una frase de uso de cinco huecos: tarea, herramienta, material, salida con revisor y destino. También sabes que un modelo de lenguaje compone texto verosímil y que eso no equivale a comprobarlo. Hoy añadimos una pregunta que parece sencilla y no lo es: cuando la herramienta ha intervenido en un texto, ¿lo has escrito tú con ayuda, o lo ha producido ella?
 
-El caso conductor es el de Nora Vidal, personaje inventado, que escribe un libro sobre una huelga de lavanderas en una ciudad ficticia, Puerto Almendro, hacia 1920. Nora ha reunido diez materiales: una entrada de enciclopedia, una tesis sobre trabajo femenino, un recorte de prensa de la época, una hoja de reivindicaciones firmada, una carta de una lavandera a su hermana, una novela ambientada en la huelga, un blog, una fotografía, una estadística municipal y una entrevista grabada en los años ochenta a la nieta de una de las huelguistas. Todo le parece igual de valioso, porque todo habla del mismo asunto.
+El caso conductor es inventado. Diego Salas ha escrito una guía sobre huertos en balcones. Al subirla a una plataforma de autopublicación encuentra una casilla que pregunta si el libro contiene material generado por inteligencia artificial. Diego recuerda que pidió a un asistente que le revisara las comas, que le propusiera títulos para los capítulos, que convirtiera sus notas sobre riego en un capítulo y que le dibujara las plagas. No sabe qué responder. Si marca «no», puede estar faltando a la verdad. Si marca «sí», teme que el lector piense que no escribió nada.
 
-No todo vale lo mismo, y la razón no es que unos textos sean mejores que otros. Es que están a distinta distancia del hecho y sirven para probar cosas distintas. Vas a producir `tipos-de-fuente.md`: una tabla de diez fuentes de tu tema clasificadas por tipo, con una línea que justifique cada clasificación en relación con tu pregunta.
+Vas a producir una tabla llamada `asistida-o-generada.md` con diez usos reales o verosímiles, cada uno clasificado como asistencia o generación, con la justificación y, cuando corresponda, la marca de «dudoso» y lo que falta para resolverlo.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Definir fuente primaria, secundaria y terciaria en relación con una pregunta.
-2. Clasificar una fuente justificando la clasificación con quién la produjo, cuándo y con qué relación con el hecho.
-3. Explicar por qué una misma fuente puede ser primaria para una pregunta y secundaria para otra.
-4. Reconocer fuentes híbridas y separar en ellas qué parte es testimonio y qué parte interpretación.
-5. Remontar una afirmación desde una síntesis hasta la fuente de la que depende.
-6. Asignar a cada fuente lo que puede probar y lo que no.
-7. Distinguir la cercanía al hecho de la fiabilidad.
+1. Definir asistencia y generación a partir del origen de la expresión y no de la sensación de esfuerzo.
+2. Clasificar usos claros e intermedios justificando cada veredicto.
+3. Reconocer qué datos faltan para clasificar un caso y cómo obtenerlos.
+4. Distinguir la clasificación de oficio de la que impone una plataforma, un contrato o una institución.
+5. Explicar por qué la distinción afecta a la autoría, a la declaración y a la responsabilidad.
+6. Redactar una declaración breve y exacta del uso de IA en una obra.
+7. Acordar en un equipo una regla que se pueda aplicar antes de usar la herramienta y no solo después.
 
 ## Por qué importa
 
-Un dato viaja. Un testigo lo cuenta, un periodista lo resume, un estudioso lo cita, una enciclopedia lo condensa y un libro divulgativo lo repite con más seguridad que todos los anteriores. En cada salto se pierden condiciones: el «dicen que fueron unas doscientas» se convierte en «doscientas lavanderas». Si tu libro toma el último eslabón como si fuera el primero, hereda todos los recortes sin saberlo.
+El problema de Diego no es teórico. La política de contenidos de Kindle Direct Publishing, consultada para esta clase, pide informar del contenido generado por IA (textos, imágenes o traducciones) al publicar o republicar, y dice que no hace falta informar de la asistencia cuando el contenido lo creaste tú y usaste herramientas para editarlo, pulirlo o buscar errores. También considera generado lo que creó una herramienta aunque después se haya modificado mucho. Es la regla de una empresa en una fecha; otras pueden decidir de otro modo y esta puede cambiar, así que verifícala antes de publicar.
 
-Clasificar las fuentes te obliga a preguntarte cuántos saltos hay entre lo que lees y lo que ocurrió. No te dice si el dato es cierto. Te dice qué tendrías que comprobar y a quién tendrías que ir para comprobarlo.
+Fíjate en lo que implica. Dos autores con la misma sensación de haber trabajado muchísimo pueden tener obligaciones distintas, según de dónde salió la primera redacción. La distinción no mide mérito ni horas. Mira el origen.
+
+Importa además para la autoría, porque en varios ordenamientos la protección del derecho de autor se vincula a una aportación humana; cómo se aplica depende de la ley y del caso, y esto no es asesoría legal. Y importa para la confianza: un lector, un editor o un jurado que descubre después una generación no declarada suele sentirse engañado, aunque el texto fuera correcto.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Cercanía | Cuántas manos median entre hecho y texto | Cada mediación puede recortar o añadir |
-| Pregunta | La categoría depende de qué quieres saber | Evita etiquetas fijas que engañan |
-| Híbridos | Una fuente mezcla registro y análisis | Obliga a leer por partes |
-| Remontar | Seguir las notas hasta el origen | Detecta errores repetidos |
-| Alcance | Cada fuente prueba unas cosas y no otras | Protege de conclusiones excesivas |
+| Asistencia | La herramienta actúa sobre expresión humana existente | La autoría de las palabras sigue siendo trazable |
+| Generación | La herramienta produce expresión nueva desde una petición | Cambian declaración, verificación y derechos |
+| Casos intermedios | Reescrituras, traducciones y expansiones | Ahí se concentran los desacuerdos |
+| Origen frente a retoque | Editar mucho una salida no borra su origen en algunas reglas | Evita declarar de menos |
+| Regla aplicable | Plataforma, contrato o institución define sus categorías | La etiqueta de oficio no sustituye a la norma |
+| Registro | Guardar petición, salida y cambios | Permite justificar el veredicto |
 
 ## La idea, paso a paso
 
-### Qué es una fuente
+### Dos verbos y un criterio
 
-Llamamos **fuente** a cualquier cosa de la que puedes obtener información para responder una pregunta. No tiene por qué ser un texto. Puede ser una fotografía, una herramienta, un edificio, una grabación, una partitura, un plano o la memoria de una persona. Lo que la convierte en fuente no es su forma sino el uso que haces de ella.
+**Asistir** es ayudar a una persona a mejorar algo que ya existe y que ella produjo: señalar erratas, detectar una repetición, preguntar por una incoherencia, resumir para que la autora compruebe qué se entiende. **Generar** es producir contenido que no existía a partir de una instrucción: un capítulo, un poema, una ilustración, una traducción, un texto de contraportada.
 
-Esto tiene una consecuencia poco obvia: no hay objetos que sean fuentes en sí mismos. Una lista de la compra de 1920 es un papel sin interés hasta que alguien quiere saber qué se comía en una casa obrera. Entonces es una fuente, y bastante buena. Nora no encontró «fuentes sobre la huelga» ya hechas; convirtió materiales en fuentes al preguntarles algo.
+El criterio que separa ambos es el **origen de la expresión**: las palabras, trazos o sonidos concretos que llegan a la obra. No es el origen de la idea. Si tú pensaste que el capítulo debía tratar del riego por goteo y la herramienta escribió los párrafos, la idea es tuya y la expresión no. Tampoco es el control: haber dado instrucciones muy detalladas orienta la salida y no convierte en tuyas las frases que no escribiste.
 
-### La fuente primaria
+Este criterio es útil porque se puede comprobar. Si guardaste lo que entregaste y lo que recibiste, puedes comparar. Las ideas y la intención, en cambio, se discuten sin fin.
 
-Una **fuente primaria** es la que está en contacto directo con aquello que quieres estudiar: un testimonio de quien participó o presenció, un documento producido durante el hecho como parte de él, o un objeto que es huella de él. Para Nora y su huelga, son primarias la hoja de reivindicaciones, la carta de la lavandera y la fotografía tomada durante los días de paro.
+Tiene un coste que conviene admitir desde el principio. La expresión no se reparte en compartimentos limpios. Una frase puede ser tuya en la estructura, de la herramienta en dos palabras y de ambos en el orden. Por eso el veredicto a veces es «dudoso», y «dudoso» es una categoría legítima siempre que vaya seguida de una acción: averiguar, declarar de forma descriptiva o rehacer a mano.
 
-La palabra clave es «directo», y directo no significa verdadero. La carta puede exagerar el número de compañeras para animar a la hermana. La hoja de reivindicaciones expresa lo que las firmantes querían pedir, no necesariamente todo lo que pensaban. La fotografía muestra a un grupo delante de un lavadero; no dice qué día fue ni si las mujeres estaban en huelga o descansando. Una fuente primaria tiene la ventaja de la cercanía y los límites de su punto de vista.
+### La asistencia y sus grados
 
-Dentro de las primarias conviene distinguir dos familias, porque se leen de forma diferente. Unas son **registros**: documentos que se producen como parte de una actividad y sin pensar en la posteridad, como una nómina, un libro de cuentas, una denuncia policial o un acta. Otras son **testimonios**: alguien cuenta lo que vio o vivió, en el momento o después, con la intención de informar, justificarse o recordar, como una carta, un diario, unas memorias o una entrevista. Los registros suelen ser secos y fiables para lo que registran; los testimonios aportan sentido y experiencia, y también reconstrucción.
+La asistencia más ligera **señala**: subraya una palabra repetida, pregunta si «su» se refiere a la maceta o a la vecina. Tú decides qué hacer y escribes el arreglo. Las palabras finales son tuyas sin duda.
 
-### La memoria tardía
+Un grado más allá **sugiere cambios puntuales**: ofrece «porque» donde escribiste «debido a que», o propone mover una coma. Aceptas o rechazas uno a uno. La expresión sigue siendo básicamente tuya, aunque algunas decisiones pequeñas vengan de fuera. Es lo que hace un corrector humano, y nadie diría que el corrector es el autor.
 
-La entrevista a la nieta, grabada sesenta años después, plantea un caso delicado. La nieta no presenció la huelga. Cuenta lo que le contaron. Respecto a la huelga, no es testigo: es transmisora. Respecto a otra pregunta, como «¿qué memoria de la huelga conservó la familia?», sí es testimonio directo, porque lo que quieres estudiar es precisamente esa memoria.
+El grado siguiente **reescribe**: entregas un párrafo y recibes otro. Aquí se abre la zona intermedia. La idea y la información son tuyas; la redacción que se publica puede ser casi toda de la herramienta.
 
-Un testimonio dado mucho después de los hechos por una persona que sí estuvo tiene un estatus intermedio. Es primario porque viene de la experiencia, y a la vez está moldeado por los años, por lo que se ha contado muchas veces y por lo que se supo después. No se descarta: se lee sabiendo eso. La clase Entrevistas como fuente enseña a preguntar para separar lo vivido de lo oído.
+![Comparación de tres intervenciones sobre un párrafo propio: señalar problemas, proponer cambios puntuales y reescribirlo entero](../../../assets/diagramas/clases/33-02-3.svg)
 
-### La fuente secundaria
+La comparación muestra que las tres intervenciones parten del mismo párrafo y difieren en cuánta redacción nueva entra en la obra. Sostiene una recomendación práctica: pide señales o cambios puntuales cuando quieras conservar tu voz y poder justificar la autoría de cada frase. Deja de valer si las sugerencias puntuales se aceptan en bloque y sin leer: cientos de «cambios pequeños» aceptados a la vez pueden transformar un texto tanto como una reescritura.
 
-Una **fuente secundaria** analiza, interpreta o sintetiza fuentes primarias con la distancia de quien no formó parte del hecho. La tesis sobre trabajo femenino que Nora encontró es secundaria: su autora reunió nóminas, padrones y artículos, y propuso explicaciones.
+Esa advertencia merece atención. La función «aceptar todo» convierte un proceso de asistencia en una sustitución. Lo decisivo es si una persona juzgó cada propuesta. Si no lo hizo, la etiqueta «asistido» describe la herramienta que se usó y no lo que ocurrió.
 
-Su valor no es la cercanía, que no tiene, sino otra cosa: puede ver conjuntos que ningún testigo vio. La lavandera sabe cuánto cobraba ella; la investigadora puede comparar salarios de doscientas personas en varios años. La secundaria también aporta método, discusión con otros autores y una bibliografía que te lleva de vuelta a las primarias.
+### La generación y sus disfraces
 
-Su riesgo es doble. Puede interpretar mal, y puede quedarse anticuada porque después aparecieron documentos o enfoques nuevos. Lee siempre en una secundaria qué material usó, dónde lo encontró y qué dice que no pudo saber. Una buena fuente secundaria declara sus huecos.
+La generación evidente es pedir «escribe un capítulo sobre plagas del tomate». Hay otras formas que se disfrazan de ayuda.
 
-### La fuente terciaria
+**Expandir.** Entregas cinco notas y recibes tres páginas. Tus notas aportan el contenido principal, pero las frases, las transiciones, los ejemplos y con frecuencia datos nuevos vienen de la herramienta. Es generación, y además la de mayor riesgo factual, porque el relleno suele sonar coherente con tus notas y nadie lo distingue.
 
-Una **fuente terciaria** reúne y condensa información de otras fuentes para orientar al lector: enciclopedias, manuales, diccionarios biográficos, cronologías, resúmenes generales. La entrada sobre la historia de Puerto Almendro que menciona en dos líneas «la huelga de las lavanderas de 1920» es terciaria.
+**Completar.** Escribes medio relato y pides el final. La segunda mitad es generada.
 
-No la desprecies. Es el mejor punto de partida para situarte, aprender el vocabulario y descubrir nombres, fechas y términos de búsqueda. Su límite es que normalmente no muestra cómo llegó a lo que afirma, comprime los matices y puede repetir sin comprobar. Úsala para orientarte y después remóntate. Una terciaria rara vez debería sostener sola una afirmación importante de tu libro.
+**Convertir.** Pasas una tabla a prosa o un guion a narración. La información es tuya; la prosa es nueva. Según la regla que apliques, puede contar como generación.
 
-![Tres capas: en el centro la fuente primaria, alrededor la secundaria que la analiza y por fuera la terciaria que resume ambas](../../../assets/diagramas/clases/33-02-1.svg)
+**Traducir.** La traducción automática produce un texto nuevo en otra lengua. La política de KDP citada arriba la nombra expresamente entre los contenidos generados.
 
-La figura dibuja las tres categorías como capas de distancia, con la primaria en el centro. Sostiene una conclusión práctica: cuanto más afuera estás, más cómodo es leer y más lejos estás de la prueba. Deja de valer como escala de calidad. Una secundaria rigurosa puede ser mucho más digna de confianza que un testimonio primario interesado, y para ciertas preguntas la distancia es una ventaja.
+**Ilustrar.** Describir una imagen y recibirla es generación. Recortar el fondo de una fotografía que tú hiciste suele verse como edición, pero «ampliar» ese fondo inventando lo que no estaba ya produce contenido nuevo.
 
-### La categoría depende de la pregunta
+### La frontera difícil: reescribir
 
-Este es el punto que más confunde. Las etiquetas no van pegadas al objeto. Van pegadas a la relación entre el objeto y tu pregunta.
+Diego escribió: «Riega temprano. Si riegas al mediodía, el agua se evapora antes de llegar a la raíz, y las gotas en las hojas no ayudan». Pide: «hazlo más fluido». Recibe: «Lo ideal es regar a primera hora, cuando la evaporación es menor y el agua puede llegar hasta las raíces sin perderse por el camino».
 
-Toma el recorte de prensa de 1920. Si preguntas «¿cómo presentó la prensa local a las huelguistas?», el artículo es primario: el modo en que el periódico habla es exactamente lo que estudias. Si preguntas «¿cuántas mujeres dejaron el trabajo?», el artículo es secundario respecto de ese dato, porque el periodista probablemente no las contó: preguntó a la patronal, a un guardia o a alguien que pasaba.
+¿Asistido o generado? La información principal es la de Diego. La redacción es casi entera nueva. Además, desapareció la observación sobre las hojas y se añadió un «lo ideal» que él no dijo. Muchas políticas de oficio lo tratarían como asistencia, porque partía de su texto; una lectura estricta del origen de la expresión diría que la versión publicada contiene una redacción producida por la herramienta.
 
-![Comparación de cómo un artículo de prensa de 1920 es primario para una pregunta y secundario para otra](../../../assets/diagramas/clases/33-02-3.svg)
+No hace falta resolver la filosofía para actuar bien. Hay tres salidas honradas. Una: usar la propuesta como diagnóstico («mi frase era entrecortada») y reescribir tú, con lo que la expresión vuelve a ser tuya. Dos: aceptar la redacción, anotarlo en el registro y declararlo de forma descriptiva: «algunos pasajes se reescribieron con una herramienta a partir de mi borrador y se revisaron». Tres: si la regla aplicable es estricta o está poco clara, preguntar antes o clasificar del lado generado. Lo que no es honrado es elegir la lectura que más conviene después de ver qué casilla quieres marcar.
 
-La comparación muestra el mismo papel cambiando de función. Sostiene que antes de etiquetar hay que escribir la pregunta, y que una tabla de fuentes sin columna de pregunta está incompleta. Deja de valer si se usa para justificar cualquier cosa: que la categoría dependa de la pregunta no convierte en testigo a quien no estuvo, ni en análisis a un simple registro.
+**Contraejemplo.** Pides solo: «dime qué frase de este párrafo cuesta más leer y por qué». La herramienta responde que la segunda es larga. La divides tú. No hay discusión: es asistencia, aunque la observación te haya cambiado el párrafo.
 
-La novela ambientada en la huelga es otro caso instructivo. Sobre los hechos de 1920, no es fuente: la autora imaginó personajes y escenas. Sobre «¿cómo se ha representado la huelga en la ficción posterior?», es primaria. Muchos errores de divulgación nacen de tomar una escena novelesca por un episodio real. Si una novela te da una pista (una calle, un apodo, una canción), trátala como pista que hay que buscar en otra parte.
+### El retoque no borra el origen
 
-### Fuentes híbridas
+Una creencia extendida dice que, si cambias bastante un texto generado, pasa a ser tuyo. En términos de oficio, cuanto más transformas, más tuya es la versión final. Pero las reglas no siempre miden eso. La política de KDP consultada mantiene como generado lo creado por una herramienta aun con ediciones sustanciales. Otras normas pueden fijar otro umbral o ninguno.
 
-Muchas fuentes mezclan niveles. Unas memorias escritas treinta años después contienen recuerdos propios, anécdotas que otros contaron y juicios que el autor formó más tarde. Una biografía académica es secundaria, pero puede incluir en apéndice cartas inéditas transcritas, que son primarias. Un blog puede reproducir la foto de un documento (primario) y rodearlo de interpretación (secundaria, de calidad incierta).
+El porqué es comprensible: nadie puede medir desde fuera «cuánto» cambiaste, y un umbral basado en porcentajes invitaría a cambiar palabras para cruzarlo. Contar palabras modificadas tampoco captura lo importante: puedes cambiar la mitad de las palabras con sinónimos y dejar intactos la estructura, los argumentos y los ejemplos que propuso la herramienta.
 
-La solución es clasificar por partes. En tu ficha, en vez de «blog», escribe «imagen del acta: primaria, pendiente de localizar el original; comentario del autor: secundario sin método explícito». Así no heredas la calidad de la interpretación junto con el valor del documento, ni al contrario.
+Si de verdad quieres que un pasaje sea tuyo, el método no es retocar. Es cerrar la salida, escribir desde tu comprensión del tema con tus fuentes delante y comparar solo al final para ver si olvidaste algo. Y aun así, si la estructura del capítulo vino de la herramienta, anótalo: es parte de la historia de la obra.
 
-También las reproducciones cambian cosas. Una edición moderna de cartas antiguas moderniza la ortografía, omite pasajes o añade puntuación. Es la vía habitual de acceso y está bien usarla, pero di que citas por esa edición y, si un detalle depende de la grafía o de un corte, intenta ver el original o su imagen.
+### Quién tuvo la idea, quién puso las palabras
 
-### La cadena de transmisión
+La ideación es el caso inverso. Preguntas por posibles enfoques, eliges uno y escribes todo tú. La herramienta influyó en la dirección, pero no hay expresión suya en la obra. Con el criterio de esta clase es asistencia. Tiene sus propios riesgos, que veremos en Ideación con IA: propuestas muy comunes y la posibilidad de que se parezcan a obras existentes.
 
-Imagina que Nora lee en el blog: «Más de trescientas lavanderas paralizaron la ciudad durante nueve días». El blog cita un libro divulgativo. El libro cita la tesis. La tesis cita el recorte de prensa. El recorte dice: «según se asegura, cerca de trescientas, aunque fuentes de la patronal reducen la cifra». En cuatro saltos, «cerca de trescientas, según se asegura, discutido» se ha convertido en «más de trescientas» sin reservas, y los nueve días no aparecen en el recorte.
+Lo mismo con un resumen de fuentes para orientarte. Si no copias el resumen y compruebas en los originales, la obra no contiene salida de la herramienta. Si pegas una frase del resumen «porque estaba bien dicha», has incorporado expresión generada, y quizá también un error que no detectarás.
 
-**Remontar** es seguir esas referencias hacia atrás hasta el origen. Se hace leyendo las notas, anotando qué cita cada uno y comparando el texto de cada eslabón. Te sirve para tres cosas: recuperar las reservas perdidas, detectar datos que aparecen de la nada en algún punto y descubrir que cinco fuentes aparentemente distintas son una sola.
+El esquema merece mención aparte. Un índice propuesto por la herramienta son pocas palabras y muchas decisiones. Algunas reglas solo miran el contenido expresivo; como práctica prudente, anota que el esquema partió de una propuesta, sobre todo si lo seguiste casi intacto.
 
-Cuando la cadena se corta, porque un autor no cita o la referencia no existe, anótalo. Tienes un dato sin origen conocido. Puedes mencionarlo atribuido («una versión difundida sostiene que...») o dejarlo fuera. Lo que no puedes es afirmarlo con la seguridad de quien lo ha visto.
+### La clasificación de oficio y la regla que te obliga
 
-### Qué puede probar cada fuente
+Hasta aquí has visto un criterio de oficio. No sustituye a las reglas. Antes de clasificar para declarar, identifica quién pregunta.
 
-Junto a la etiqueta, escribe en una línea qué permite afirmar la fuente. La hoja de reivindicaciones permite afirmar qué pidieron las firmantes y en qué términos; no prueba que consiguieran nada ni que todas las lavanderas apoyaran. La carta permite afirmar lo que una mujer contó a su hermana sobre su miedo y sus esperanzas; no prueba lo que sentían las demás. La estadística municipal permite afirmar cuántas personas figuraban registradas como lavanderas; no prueba cuántas trabajaban sin registrarse.
+Una plataforma define en sus condiciones qué llama generado. Un contrato editorial puede prohibir toda generación, o también ciertas formas de asistencia, o exigir aviso previo. Una universidad o un concurso puede prohibir incluso la corrección. Una revista académica puede pedir que se describa cualquier uso. El Reglamento europeo de inteligencia artificial establece obligaciones de transparencia para determinados contenidos sintéticos y para ciertos textos sobre asuntos de interés público; a quién obligan y con qué excepciones depende del texto legal y del caso.
 
-Este ejercicio evita el salto de «una» a «las» y de «se pidió» a «se logró». Muchas exageraciones de un libro no vienen de fuentes falsas, sino de buenas fuentes usadas para más de lo que dan.
+Por eso tu tabla tendrá dos columnas de veredicto: «según mi criterio» y «según la regla aplicable». Cuando coincidan, bien. Cuando no, manda la regla para declarar, y tu criterio te sirve para decidir cómo trabajar.
 
-### Cercanía y fiabilidad son cosas distintas
+![Matriz de cuatro cuadrantes que cruza si el texto lo produjo una persona o la herramienta con si llega al lector o es trabajo interno](../../../assets/diagramas/clases/33-02-2.svg)
 
-La clasificación por cercanía no sustituye a la evaluación. Un testigo presencial puede mentir, confundirse, callar o no haber visto lo principal. Un informe oficial contemporáneo puede maquillar cifras. Una obra terciaria elaborada por especialistas con bibliografía puede ser muy fiable para datos consolidados. La pregunta «¿a qué distancia está?» y la pregunta «¿cuánto puedo confiar?» se contestan por separado. La clase Evaluación de fuentes trata la segunda.
+La matriz cruza el origen de la expresión con el destino. Lo que se ve es que el mayor control cae donde hay generación y publicación, pero que ningún cuadrante está libre de riesgo: en lo humano e interno el problema es dónde acaban los datos, y en lo generado e interno, que un borrador se cuele sin que nadie lo note. No sirve para decidir obligaciones legales, que dependen de la regla concreta y no de un cuadrante.
 
-![Cinco preguntas en secuencia para decidir si una fuente es primaria, secundaria o terciaria respecto de una pregunta concreta](../../../assets/diagramas/clases/33-02-2.svg)
+### Cómo clasificar sin engañarse
 
-El flujo ordena las preguntas para clasificar. Sostiene que la etiqueta es el resultado de un razonamiento, no un reflejo ante el formato del documento. Deja de valer cuando la fuente es híbrida: entonces recorre el flujo una vez por cada parte que vayas a usar.
+Aplica las preguntas en orden y escribe la respuesta antes de pasar a la siguiente.
 
-### Clasificaciones en otras disciplinas
+![Secuencia de cuatro preguntas: quién produjo la expresión, qué entró, qué se conservó y qué exige la regla aplicable, antes de anotar el veredicto](../../../assets/diagramas/clases/33-02-1.svg)
 
-El esquema de tres niveles viene sobre todo de la historia y la biblioteconomía, y otras áreas lo adaptan. En las ciencias experimentales, un artículo que presenta datos propios es primario, y una revisión que resume muchos artículos es secundaria. En estudios literarios, el poema o la novela estudiada es la fuente primaria, y la crítica es secundaria. En periodismo, un documento interno o una persona presente es fuente primaria, y lo publicado por otro medio es secundario.
+La secuencia pone primero el origen de las palabras y deja la regla para el cuarto lugar, de modo que los hechos se fijan antes de saber qué casilla conviene. Sostiene que un buen veredicto se apoya en material guardado: lo que entró y lo que salió. No funciona como algoritmo en los casos mezclados, donde dos personas pueden responder con honradez de modo distinto a la primera pregunta; entonces anotas el desacuerdo y declaras de forma descriptiva.
 
-No son contradicciones, sino la misma idea aplicada a objetos distintos: primaria es lo que se estudia o quien lo presenció; secundaria, lo que habla sobre ello. Si tu editor o tu disciplina usan otra terminología, adóptala y explica en tu método qué entiendes por cada categoría.
+Hay sesgos que conviene vigilar. El primero es el **sesgo del esfuerzo**: «me costó tres tardes, así que es mío». El segundo, el **de la herramienta discreta**: como la función está dentro del procesador de textos, no parece inteligencia artificial y no se anota. El tercero, el **del recuerdo amable**: una semana después, cada persona recuerda haber reescrito más de lo que reescribió. El remedio para los tres es el mismo: registrar en el momento.
 
-### Primarias que no son textos
+### Por qué la frontera no es un capricho
 
-Una herramienta de lavandería conservada en un museo, un plano de la ciudad con los lavaderos señalados o una canción recogida en una grabación son fuentes primarias para ciertas preguntas. Exigen una lectura específica. El plano muestra dónde quisieron o registraron que había lavaderos, no necesariamente dónde se lavaba de hecho. La canción puede ser anterior a la huelga y adaptada después. La herramienta prueba una técnica, no quién la usó.
+Puede parecer excesivo discutir por un párrafo reescrito. La razón se entiende si miras para qué sirve cada etiqueta a quien la recibe. Un lector que compra un libro de memorias quiere saber si la voz que le habla es la de la persona que vivió aquello. Una editora que contrata una novela necesita saber si su autor puede asegurar por contrato que la obra es suya y que no copia a nadie. Un jurado que premia un relato quiere comparar personas en igualdad de condiciones. Una plataforma que recibe miles de títulos quiere detectar la publicación masiva de contenido hecho sin cuidado.
 
-Cuando cites un objeto o una imagen, describe lo que ves antes de interpretarlo: «grupo de unas doce mujeres con delantal ante un edificio con un rótulo parcialmente legible». La interpretación («huelguistas ante el lavadero») va aparte y con su apoyo.
+Los cuatro preguntan cosas distintas con la misma palabra. Por eso una sola definición no los satisface y por eso tu registro debe guardar hechos, no etiquetas. Con los hechos puedes contestar a cada uno en sus términos; con una etiqueta decidida hace un año, solo puedes repetirla.
 
-### Cuándo basta una secundaria
+Hay además una diferencia de riesgo que la etiqueta resume mal. La asistencia tiende a fallar **cambiando** algo que estaba: una negación perdida, un regionalismo normalizado. La generación tiende a fallar **añadiendo** algo que no estaba: un dato, una cita, una recomendación. El primer fallo se caza comparando versiones; el segundo, verificando contra el mundo. Cuando clasificas un pasaje, decides también qué revisión le toca. Un capítulo generado que solo pasa por un cotejo de estilo ha recibido la revisión equivocada.
 
-No siempre hay que ir a la primaria. Para un dato de contexto bien establecido y de poco peso, una buena obra secundaria es suficiente y honesta, siempre que la cites como tal. Para una afirmación central de tu libro, sorprendente, discutida o que afecta a la reputación de alguien, intenta llegar a la primaria o di claramente que no pudiste hacerlo.
+Diego lo comprobó con su capítulo de riego. El corrector no habría señalado nunca las dos recomendaciones que no sabía justificar, porque estaban perfectamente escritas. Solo aparecieron cuando leyó cada afirmación preguntándose de dónde venía.
 
-La fórmula «citado en» sirve para eso: indica que no viste el documento original y que dependes de quien lo cita. Usarla es mucho mejor que aparentar haber consultado un archivo que no pisaste. Poner la referencia del original como si la hubieras leído es una forma de falsear tu método.
+### Qué le debes a cada persona
 
-### Primaria perdida y secundaria única
+La clasificación también ordena conversaciones entre quienes participan en un libro. Si eres autor y tu editora va a invertir en corrección y diseño, conviene que sepa desde el principio qué partes generaste, porque algunas podrían no estar protegidas como esperaba y porque exigirán verificación. Si eres corrector y recibes un texto, puedes preguntar sin ofender: «¿hay pasajes que haya que verificar de un modo especial?». Si eres ilustradora y te piden trabajar a partir de una imagen generada, tienes derecho a saberlo y a decidir en qué condiciones aceptas.
 
-A veces el documento original desapareció y solo sobrevive lo que alguien copió o resumió. En ese caso, la secundaria es tu única vía, y eso cambia cómo escribes. Di que el original no se conserva o no está localizado, nombra a quien lo vio y, si puedes, añade qué razones hay para creer que lo transcribió bien: el método que declara, otras transcripciones coincidentes, la coherencia con documentos que sí existen.
+Preguntar no es acusar. Una pregunta neutra, hecha a todo el mundo y por escrito en el encargo, funciona mucho mejor que una sospecha dirigida a una persona cuando un texto «suena a máquina». Esa impresión no es una prueba: hay quien escribe con frases muy regulares sin haber usado nunca una herramienta. La clase Detección de texto generado: límites explica por qué.
 
-Ocurre a menudo con prensa que no se conservó, con archivos destruidos por incendios o guerras y con grabaciones cuyos soportes se deterioraron. La pérdida no convierte en primaria a la copia tardía. La hace más valiosa y, a la vez, imposible de comprobar del todo.
+### Qué guardar
 
-### Las traducciones y las transcripciones
+No necesitas un sistema complejo. Para cada intervención relevante, anota fecha, herramienta, qué entregaste, qué pediste, dónde guardaste la salida y qué hiciste con ella (usada literal, modificada, descartada). Si el texto cambió, conserva la versión anterior. La clase Registro de procedencia de intervenciones convierte esta costumbre en un formato completo.
 
-Si lees una carta a través de una traducción, lees las decisiones de quien tradujo. Para saber qué pidieron las huelguistas, una buena traducción basta; para sostener que usaron una palabra concreta con una carga política, necesitas el original. Lo mismo ocurre con las transcripciones de grabaciones o de letra manuscrita: la persona que transcribe decide cómo resolver lo dudoso. Una transcripción cuidadosa marca las lagunas y las lecturas inseguras. Si no las marca, pregunta o coteja con la imagen.
+La utilidad aparece tarde. Seis meses después, cuando una plataforma, un editor o un lector pregunte, la memoria no bastará.
 
-### Leer una fuente primaria en cinco capas
+### Declarar con palabras que informen
 
-Con una primaria delante, la tentación es ir directamente al contenido. Conviene un recorrido más lento, que se puede repetir con cualquier documento.
+«Este libro usó IA» no dice casi nada: cabe desde una coma hasta el libro entero. Una buena declaración dice qué parte, qué tipo de intervención y qué revisión hubo. Por ejemplo: «El texto lo escribió el autor. Se usó un asistente para señalar erratas. Las ilustraciones de plagas se generaron con un modelo de imagen y se revisaron con una guía de identificación; dos se rehicieron». Cada frase se puede comprobar.
 
-La primera capa es la **materialidad**: qué es como objeto. Papel suelto, libro encuadernado, cartel, archivo de sonido. Tiene sellos, firmas, tachones, manchas, numeración. Una hoja impresa en serie implica cierta organización y recursos; una escrita a lápiz en el reverso de un recibo sugiere urgencia. Son indicios, no pruebas, y se anotan como indicios.
+Declarar de más también confunde. Si anuncias como «generado» un libro que solo pasó un corrector, das al lector una idea falsa y diluyes el significado de la etiqueta. La precisión protege en las dos direcciones. El repositorio tiene una plantilla de declaración de uso de IA que te servirá de base.
 
-La segunda es el **productor y el destinatario**. Quién lo hizo y para quién. Una carta privada puede decir cosas que una petición al alcalde calla, y la petición, a su vez, usa un tono respetuoso que no refleja el enfado real. Saber a quién se hablaba ayuda a entender por qué se dijo así.
+### Acordar antes, no después
 
-La tercera es el **propósito**. Informar, pedir, justificarse, convencer, registrar para cobrar. El propósito orienta lo que se incluye y lo que se omite. Una nómina no registra lo que se pagaba fuera de ella.
+En un equipo, la clasificación a posteriori genera sospechas. Conviene acordar de antemano qué usos se consideran aceptables, cuáles requieren aviso y cuáles no se permiten, con ejemplos. Una regla útil dice «quien pida reescrituras de párrafos las marca en el documento» y no «se usará la IA con responsabilidad».
 
-La cuarta es el **contenido literal**, con las palabras del documento. Transcribe las frases clave sin modernizarlas en tu nota, porque el vocabulario mismo es un dato. Si las huelguistas escriben «jornal» y el periódico «propina», esa diferencia dice algo.
+Incluye qué ocurre ante la duda: a quién se pregunta y que preguntar no tiene penalización. Si declarar un uso trae consecuencias desproporcionadas, la gente dejará de declarar, y entonces la regla habrá empeorado justo lo que quería proteger.
 
-La quinta son los **silencios**: qué esperarías encontrar y no está. La hoja de Nora no menciona a las niñas que acompañaban a sus madres al lavadero, aunque la tesis sugiere que era habitual. Puede deberse a que no formaban parte de la reclamación, o a que nadie pensó en ellas. No lo sabes, pero la pregunta abre una línea de búsqueda.
+### Casos que mezclan capas
 
-### Primarias producidas después: memorias, causas y entrevistas
+Los usos reales rara vez llegan de uno en uno. Un mismo capítulo puede empezar con un esquema propuesto, redactarse a mano, pasar por un corrector, recibir dos párrafos expandidos a partir de notas y terminar con una ilustración generada. La pregunta «¿es un libro asistido o generado?» mezcla objetos distintos. Clasifica por **unidades**: cada capítulo, cada imagen, cada paratexto. La contraportada generada no convierte en generada la novela, y la novela escrita a mano no convierte en asistida la contraportada.
 
-Entre el testimonio inmediato y el recuerdo lejano hay una escala, y conviene situar cada pieza en ella. Un parte redactado la misma tarde conserva detalles que luego se pierden, pero quien lo escribe todavía no sabe cómo acabará el asunto. Unas memorias posteriores conocen el final y lo usan para ordenar el principio: lo que entonces fue una duda aparece como un presentimiento, y lo que fue un desorden aparece como un plan.
+Después resume para quien pregunte. Si la regla solo admite sí o no a nivel de libro, basta una unidad generada de las que la regla cubre para que la respuesta sea sí. La tabla detallada te permite explicar el alcance a quien quiera saber más.
 
-Las declaraciones ante un juez o una autoridad son otro caso particular. Se produjeron cerca del hecho y por quien lo vivió, pero bajo presión, respondiendo a preguntas ajenas y a veces redactadas por un escribano con sus propias fórmulas. Son primarias muy ricas si recuerdas que la voz que lees está filtrada. Antes de atribuir a una persona una frase de una declaración, comprueba si el documento la presenta en primera persona, resumida o en la forma impersonal del que toma nota.
-
-### Fuentes digitales nacidas en la red
-
-Para temas recientes, muchas primarias son páginas web, publicaciones en redes, correos o vídeos. La lógica es la misma: quién las produjo, cuándo, con qué acceso y con qué propósito. La diferencia es que pueden cambiar o desaparecer sin aviso. Guarda la fecha de consulta, el autor visible y, cuando sea lícito, una copia o una captura. Una página editada después de tu consulta ya no es exactamente lo que viste, y tu nota debe poder demostrar qué había.
-
-También hay que desconfiar de la apariencia de primaria. Una captura de pantalla sin origen es una imagen de la que no sabes quién la hizo, si está recortada ni si fue alterada. Antes de tratarla como testimonio, localiza la publicación original o una copia conservada por un tercero.
-
-### Cómo anunciar el tipo de fuente en tu texto
-
-La clasificación no se queda en tu tabla: aparece en tu prosa a través de los verbos y las atribuciones. «Las actas registran», «la hoja pide», «la carta cuenta», «la investigadora sostiene», «según la enciclopedia». Cada fórmula informa al lector de qué clase de apoyo tiene la frase sin interrumpir la lectura con una explicación.
-
-Compara estas dos versiones de una misma idea. «Las lavanderas estaban hartas de las condiciones». «En la carta a su hermana, una lavandera escribe que ya no soportaba volver del lavadero con las manos abiertas por el frío; la tesis encuentra quejas parecidas en otras ciudades». La segunda separa la voz individual de la generalización y dice quién generaliza. Es más larga y mucho más honesta. No necesitas hacerlo en cada frase, solo en las que sostienen algo discutible.
-
-### El inventario de ausencias
-
-Cuando ordenas tus fuentes por tipo aparece un patrón que merece una mirada aparte: casi siempre hay voces con muchas fuentes y voces con ninguna. En el caso de Nora, la patronal y las autoridades solo hablan a través del periodista, y las lavanderas que no firmaron la hoja no hablan en absoluto. Esto no es casualidad. Quien sabía escribir, tenía tiempo o tenía una institución detrás dejó más rastro.
-
-Anota esas ausencias en tu tabla, en una fila propia: «no hay fuente directa de las trabajadoras que no apoyaron la huelga». Te protege de dos errores. El primero es presentar la voz que sobrevivió como la de todos. El segundo es rellenar el hueco con imaginación sin avisar. En un libro de no ficción, decir que una parte no dejó testimonio es información valiosa; en una novela, es precisamente el lugar donde puedes inventar con más libertad, siempre que no lo presentes como documentado.
+Los paratextos se olvidan con facilidad: dedicatoria, biografía, texto de contraportada, descripción de tienda, texto alternativo de las imágenes. Algunas reglas los incluyen y otras hablan solo del libro. Anótalos igual, porque el lector los lee como parte de lo que le prometes.
 
 ## Ejemplo guiado
 
-Nora ordena sus diez materiales respecto de la pregunta central: «¿Qué reclamaron las lavanderas y qué respuesta obtuvieron?». Todo es ficticio.
+### Caso 1: la casilla de Diego
 
-1. **Enciclopedia local.** Terciaria: resume sin citar documentos. Sirve para situar el año.
-2. **Tesis sobre trabajo femenino (ficticia, de Irene Lobo).** Secundaria: analiza nóminas y prensa. Sirve para el contexto salarial y para remontar referencias.
-3. **Recorte de prensa de 1920.** Híbrida respecto de la pregunta: primaria para «qué dijo la prensa», secundaria para las cifras y la respuesta patronal.
-4. **Hoja de reivindicaciones firmada.** Primaria: documento producido por las participantes. Prueba lo que pidieron.
-5. **Carta de una lavandera.** Primaria testimonial: experiencia de una persona.
-6. **Novela ambientada en la huelga.** No es fuente para los hechos; primaria para la representación posterior.
-7. **Blog.** Híbrida: foto de la hoja (primaria, falta original), texto secundario sin método.
-8. **Fotografía.** Primaria visual, fecha sin confirmar.
-9. **Estadística municipal.** Primaria de registro para lo que contó; no para trabajadoras no registradas.
-10. **Entrevista a la nieta.** Transmisión de memoria familiar: primaria solo si se pregunta por esa memoria.
+Los datos son ficticios. Diego reconstruye su proceso con lo que conserva: el historial de conversaciones y tres versiones del manuscrito.
 
-Ahora Nora se da cuenta de algo. Para «qué reclamaron», tiene una buena primaria (la hoja). Para «qué respuesta obtuvieron», no tiene ningún documento de la patronal ni del ayuntamiento; depende del periodista. Ese vacío le indica la próxima búsqueda: actas municipales y libros de la empresa, si existen.
+**Paso 1: lista de intervenciones.** Encuentra cinco: (a) revisión de comas en todo el libro; (b) propuesta de títulos de capítulo; (c) capítulo de riego creado a partir de sus notas; (d) «hazlo más fluido» en la introducción; (e) seis dibujos de plagas.
 
-Antes de clasificar, su párrafo decía:
+**Paso 2: origen de las palabras.** En (a) las frases son suyas y aceptó las comas una a una. En (b) eligió cuatro títulos propuestos tal cual y cambió tres. En (c) sus notas tenían 180 palabras y el capítulo, 1.900. En (d) comparando versiones ve que de tres párrafos sobreviven pocas frases originales. En (e) los dibujos salieron de una descripción.
 
-> «Las más de trescientas lavanderas de Puerto Almendro lograron, tras nueve días de huelga, una subida de sueldo».
+**Paso 3: regla aplicable.** La plataforma que usa distingue generado y asistido como la política citada antes. Diego abre la página vigente y anota la fecha.
 
-Después de clasificar:
+**Paso 4: veredictos.**
 
-> «La prensa local habló de cerca de trescientas huelguistas, cifra que la patronal rebajaba. La hoja firmada pide una subida por pieza lavada. No hemos localizado un documento que acredite si se concedió».
+| Uso | Mi criterio | Según la regla consultada |
+| --- | --- | --- |
+| Comas | Asistencia | No pide informar |
+| Títulos usados tal cual | Generación de piezas breves | Dudoso; se prefiere declarar |
+| Capítulo de riego | Generación | Generado, informar |
+| Introducción reescrita | Dudoso, inclinado a generado | Partía de texto propio; se decide rehacer |
+| Dibujos de plagas | Generación | Generado, informar |
 
-El segundo párrafo es menos redondo y mucho más fuerte: no hay nada en él que un lector informado pueda derribar.
+**Paso 5: actuar.** Diego decide reescribir el capítulo de riego desde sus notas y sus libros, porque al releerlo encuentra dos recomendaciones que no sabe justificar. Rehace también la introducción a mano. Conserva los dibujos, los coteja con una guía de identificación de plagas y marca «sí» en la casilla, porque las imágenes son generadas. En la nota final del libro escribe qué es generado y qué no.
 
-Segundo caso breve. Un editor revisa un manuscrito que afirma que «la enciclopedia demuestra que el papel se inventó en tal año». El editor anota: «Una obra de referencia no demuestra; informa. ¿En qué fuentes se basa esa fecha? Si es una datación discutida, decirlo». Pide una secundaria especializada y reformula la frase.
+**Antes:** «No sé qué contestar; casi todo lo hice yo». **Después:** «Contesto que sí por las ilustraciones; el texto es mío, con corrección automática aceptada caso por caso». La segunda respuesta puede defenderse frase por frase.
+
+Observa que al reescribir el capítulo cambió el veredicto de ese capítulo, porque cambió el proceso real. No se limitó a renombrar lo que ya tenía.
+
+### Caso 2: dos versiones de un mismo párrafo
+
+Texto original de Diego, ficticio:
+
+> «Las macetas pequeñas se secan antes. En julio riego las mías dos veces, y aun así la albahaca protesta».
+
+Versión devuelta por una herramienta ante «mejora el estilo»:
+
+> «Las macetas de menor tamaño pierden humedad con mayor rapidez. Durante el verano puede ser necesario regarlas dos veces al día para mantener la albahaca saludable».
+
+Se perdió la primera persona, desapareció la albahaca que «protesta», se cambió julio por «verano» y apareció «al día», que Diego no había escrito aunque quizá lo pensara. La herramienta convirtió una experiencia personal en una recomendación general.
+
+**Veredicto.** Si publica la segunda, hay redacción generada y además un cambio de contenido: la afirmación ahora es general y requiere respaldo. **Decisión.** Conserva su frase. Toma solo una idea útil de la devolución, precisar la frecuencia, y escribe: «En julio riego las mías dos veces al día, y aun así la albahaca protesta». Eso es asistencia: la herramienta le hizo notar una ambigüedad que él resolvió.
+
+### Lo que habría pasado sin registro
+
+Imagina que Diego no hubiera conservado el historial ni las versiones. Habría tenido que contestar de memoria, y su memoria decía «casi todo lo hice yo». Era cierto en horas de trabajo y falso para el capítulo de riego. Habría marcado «no» de buena fe. La diferencia entre una declaración honrada y una equivocada no estuvo en su carácter, sino en tres archivos guardados. Por eso el taller que sigue empieza por describir los hechos y deja el veredicto para después.
 
 ## Práctica
 
-**Materiales:** tu pregunta de la clase anterior, acceso a buscador o biblioteca, una hoja de cálculo o tabla en Markdown; entre una y dos horas.
+### Taller: diez usos, dos columnas
 
-**Paso 1 (20 minutos).** Reúne diez materiales sobre tu tema, procurando variedad de formatos.
+**Materiales.** Un archivo de texto o una hoja de cálculo; la página vigente sobre contenido de IA de una plataforma que uses o te interese; tu inventario de la clase anterior.
 
-**Paso 2 (5 minutos).** Escribe arriba de la tabla la pregunta o subpregunta respecto de la que clasificas.
+**Tiempo.** Unos 75 minutos.
 
-**Paso 3 (30 minutos).** Para cada material anota: quién lo produjo, cuándo, qué relación tuvo con el hecho, categoría y una línea de justificación.
+1. **Reunir (15 min).** Anota diez usos reales o verosímiles. Incluye al menos una reescritura, una traducción, una imagen, una ideación y una función integrada en otro programa.
+2. **Describir (15 min).** Para cada uno, escribe qué entró, qué salió y qué quedó en la obra.
+3. **Clasificar con tu criterio (15 min).** Asistencia, generación o dudoso, con una frase de justificación.
+4. **Consultar la regla (15 min).** Abre la política elegida, anota título de la página y fecha, y añade la segunda columna. Si la regla no resuelve un caso, escríbelo: «no lo dice».
+5. **Contraste (10 min).** Pide a otra persona que clasifique tres casos dudosos sin ver tu respuesta. Anota las diferencias y qué dato las resolvería.
+6. **Declaración (5 min).** Redacta la declaración de cinco líneas para una obra hipotética que reúna tres de tus casos.
 
-**Paso 4 (15 minutos).** Añade una columna «qué prueba / qué no prueba».
-
-**Paso 5 (20 minutos).** Elige un dato llamativo de una fuente terciaria o secundaria y remóntalo tantos eslabones como puedas. Anota cada paso y qué cambió.
-
-**Paso 6 (10 minutos).** Marca las subpreguntas sin fuente primaria y propón dónde podría haberla.
-
-**Entregables:** `tipos-de-fuente.md` (tabla de diez fuentes con categoría, justificación y alcance) y `cadena-dato.md` (el remonte de un dato).
-
-Criterio de control: cambia la pregunta por otra de tus subpreguntas y reclasifica tres fuentes. Si ninguna cambia de categoría o de función, probablemente estás etiquetando el formato.
+**Entregables.** `asistida-o-generada.md` con la tabla de diez usos y `declaracion-borrador.md`.
 
 ## Ejercicios
 
-**Ejercicio 1.** Clasifica respecto de «¿cómo se vivía en una casa minera en 1910?»: un manual de economía doméstica de 1910, una tesis actual, un inventario notarial de un minero. Criterio: cada clasificación lleva justificación. Pista: un manual de la época muestra lo que se recomendaba, que no es lo mismo que lo que se hacía.
+### 1. Cinco casos rápidos
 
-**Ejercicio 2.** Escribe dos preguntas para las que una misma guía turística de 1960 sea primaria en una y secundaria o terciaria en otra. Criterio: la diferencia se explica por lo que estudia cada pregunta. Solución: primaria para «cómo se promocionaba la ciudad»; terciaria para «cuándo se construyó su puente».
+Clasifica: (a) un corrector marca una concordancia y la arreglas; (b) pides un poema y cambias dos versos; (c) transcribes con una herramienta tu propia entrevista grabada; (d) pides sinónimos de «bonito» y usas uno; (e) traduces tu cuento con un traductor automático y lo revisas entero.
 
-**Ejercicio 3.** Toma la frase «según todos los historiadores, la ciudad fue fundada por comerciantes». Describe qué harías para remontarla. Criterio: incluye al menos tres pasos y lo que harás si la cadena se corta.
+**Criterio de aceptación:** cada caso con veredicto y una razón basada en el origen de la expresión. **Solución comentada:** (c) es asistencia, porque las palabras son las habladas por personas y la herramienta las convierte de formato; exige cotejo. (e) es generación de la versión traducida aunque la revisión sea profunda.
 
-**Ejercicio 4.** Describe una fotografía familiar antigua separando observación de interpretación. Criterio: la descripción no usa nombres ni fechas que no estén acreditados. Pista: empieza por objetos, ropa, soporte y texto visible.
+### 2. Caza el dato que falta
 
-**Ejercicio 5.** Un autor cita unas memorias publicadas cuarenta años después para fijar la hora exacta de un suceso. Redacta la nota de editor. Criterio: reconoce el valor del testimonio y pide contraste para el detalle preciso.
+Para «usé IA en el capítulo cuatro», escribe las preguntas que necesitas antes de clasificar.
 
-**Ejercicio 6.** Revisa tres notas al pie de un libro de no ficción que tengas y decide si citan primaria, secundaria o terciaria. Criterio: identificas al menos un caso de dependencia «citado en», declarada u oculta.
+**Criterio:** al menos cuatro preguntas cuyas respuestas puedan cambiar el veredicto. **Pista:** una pregunta que no cambia nada, sea cual sea la respuesta, sobra.
+
+### 3. Del retoque a la escritura
+
+Toma un párrafo generado sobre un tema que conozcas. Primero retócalo cinco minutos. Después, sin mirarlo, escribe tu propia versión cinco minutos. Compara las tres.
+
+**Criterio:** identificas al menos tres cosas que el retoque conservó (orden, ejemplos, afirmaciones) y que tu versión cambió. **Pista:** mira la estructura antes que las palabras.
+
+### 4. Dos reglas en conflicto
+
+Inventa un contrato que prohíbe «texto generado» sin definirlo y una autora que reescribió párrafos con una herramienta. Escribe los argumentos de ambas partes y redacta una definición que habría evitado el conflicto.
+
+**Criterio:** la definición resuelve reescritura, traducción y corrección, con un ejemplo de cada una. **Pista:** define por acciones, no por nombres de productos.
+
+### 5. Declaración exacta
+
+Reescribe «Parte de esta obra fue creada con ayuda de inteligencia artificial» para tres obras distintas que inventes.
+
+**Criterio:** cada versión permite saber qué parte, qué intervención y qué revisión. **Solución comentada:** si las tres declaraciones son intercambiables, ninguna informa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Una enciclopedia sostiene la tesis central | Se confunde punto de partida con prueba | Remontar hasta una secundaria especializada o una primaria |
-| «Es primaria, así que es verdad» | Se confunde cercanía con fiabilidad | Evaluar interés, posición y coherencia |
-| Una novela como prueba de un hecho | No se separa representación de registro | Usarla solo como pista o para estudiar la recepción |
-| Cinco fuentes que dicen lo mismo | Todas dependen de una | Seguir las referencias hasta la raíz |
-| Citar un documento que no se vio | Se copia la referencia del intermediario | Usar «citado en» |
-| Etiquetas por formato | Se ignora la pregunta | Añadir la columna de pregunta y justificar |
+| «Lo edité mucho, ya es mío» | Se mide el retoque y no el origen | Comprobar qué dice la regla y, si quieres autoría plena, escribir de nuevo |
+| «Solo le di mis notas» | Confundir aportar ideas con producir expresión | Comparar extensión y contenido de notas y salida |
+| Olvidar funciones integradas | No parecen herramientas de IA | Revisar ajustes del editor y anotar lo que propone texto |
+| Aceptar todos los cambios a la vez | Comodidad | Revisar uno a uno o tratar el resultado como reescritura |
+| Declaración genérica | Miedo a detallar | Decir parte, intervención y revisión |
+| Clasificar pensando en la casilla deseada | Conveniencia | Fijar hechos y veredicto antes de mirar consecuencias |
 
-El error más dañino es el de copiar la referencia original sin haberla consultado. El lector creerá que la comprobaste. Si el intermediario la transcribió mal, tu libro repetirá el error con tu nombre encima.
+El error más grave es el segundo, porque combina dos problemas. Quien cree que expandir sus notas es asistencia no declara, y además no verifica: supone que todo lo que aparece en el capítulo estaba en sus notas. Allí es donde entran recomendaciones, cifras o ejemplos que nadie comprobó.
 
-El segundo es descartar una fuente híbrida entera porque su interpretación es floja. El blog de Nora tiene opiniones sin fundamento y también la única imagen que ella ha visto de la hoja firmada. Separar las partes le permite aprovechar la pista y buscar el original.
+El de clasificar mirando la consecuencia es más sutil. Todos tendemos a leer una definición ambigua a nuestro favor. Escribir primero los hechos, y si puedes pedir a otra persona el veredicto, reduce ese margen.
 
 ## Autoevaluación
 
-1. ¿Qué convierte a un objeto en fuente?
+**1. ¿Qué criterio separa asistencia de generación en esta clase?**
 
 <details><summary>Respuesta</summary>
 
-El uso que haces de él para responder una pregunta. Cualquier objeto puede ser fuente si aporta información pertinente.
+El origen de la expresión que llega a la obra: si las palabras, trazos o sonidos los produjo una persona, con ayuda, o los produjo la herramienta a partir de una petición.
 
 </details>
 
-2. ¿Por qué la prensa de la época puede ser primaria y secundaria?
+**2. ¿Instrucciones muy detalladas convierten el resultado en texto propio?**
 
 <details><summary>Respuesta</summary>
 
-Depende de la pregunta. Para estudiar cómo se contaba un hecho es primaria; para conocer el hecho, repite a menudo información de otros y es secundaria respecto de ese dato.
+No en cuanto al origen de las frases. Orientan mucho la salida, pero las palabras concretas las compone la herramienta. Los efectos jurídicos dependen de la ley aplicable.
 
 </details>
 
-3. ¿Fuente primaria equivale a fuente fiable?
+**3. ¿Qué dice la política de KDP consultada sobre contenido generado y luego muy editado?**
 
 <details><summary>Respuesta</summary>
 
-No. Indica cercanía, no exactitud. Un testigo puede equivocarse o tener interés en deformar.
+Que sigue considerándose generado y debe informarse. Es una regla de una plataforma, en la fecha de consulta, y conviene verificar su vigencia.
 
 </details>
 
-4. ¿Para qué sirve una terciaria en una investigación?
+**4. ¿Pedir un índice y escribir tú el libro es generación?**
 
 <details><summary>Respuesta</summary>
 
-Para orientarse, aprender vocabulario y localizar nombres y fechas que buscar. Rara vez debe sostener sola una afirmación importante.
+El texto de los capítulos es humano; el esquema partió de una propuesta. Con el criterio de expresión es sobre todo asistencia, pero conviene anotarlo, especialmente si el índice se siguió casi intacto.
 
 </details>
 
-5. ¿Qué significa remontar un dato y qué puede descubrir?
+**5. ¿Por qué «aceptar todo» cambia la clasificación real?**
 
 <details><summary>Respuesta</summary>
 
-Seguir las referencias hasta el origen. Puede revelar reservas perdidas, datos añadidos sin apoyo y circularidad entre fuentes que parecían independientes.
+Porque la asistencia descansa en que una persona juzgue cada propuesta. Sin ese juicio, muchos cambios pequeños pueden sustituir la redacción sin que nadie lo haya decidido.
 
 </details>
 
-6. ¿Cómo clasificas las memorias escritas mucho después?
+**6. Si tu criterio y el de un contrato difieren, ¿cuál usas para declarar?**
 
 <details><summary>Respuesta</summary>
 
-Por partes: los recuerdos propios son testimonio primario moldeado por el tiempo; las anécdotas oídas son transmisión; los juicios posteriores son interpretación.
+El del contrato, que es la obligación asumida. Tu criterio sirve para decidir cómo trabajar. Si el contrato es ambiguo, pregunta por escrito antes.
 
 </details>
 
-7. ¿Cuándo es aceptable citar solo una secundaria?
+**7. ¿Qué tres datos debe tener una declaración informativa?**
 
 <details><summary>Respuesta</summary>
 
-Para contexto consolidado y de poco peso, citándola como tal. Para afirmaciones centrales, sorprendentes o delicadas, conviene llegar a la primaria o declarar que no fue posible.
+Qué parte de la obra, qué tipo de intervención y qué revisión humana hubo.
 
 </details>
 
-8. ¿Qué añade la columna «qué no prueba»?
+**8. ¿Por qué traducir un texto propio con una herramienta produce contenido generado?**
 
 <details><summary>Respuesta</summary>
 
-Evita extender una fuente más allá de lo que da: de una persona a un grupo, de una petición a un resultado, de un registro a la realidad completa.
+Porque la versión en la otra lengua es expresión nueva compuesta por la herramienta, aunque el original sea tuyo. La revisión la mejora y no cambia su origen.
 
 </details>
 
@@ -346,68 +363,75 @@ Evita extender una fuente más allá de lo que da: de una persona a un grupo, de
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Fuente primaria | primary source | Testimonio, registro u objeto en contacto directo con lo estudiado |
-| Fuente secundaria | secondary source | Obra que analiza o interpreta fuentes primarias |
-| Fuente terciaria | tertiary source | Obra que condensa y orienta a partir de otras |
-| Registro | record | Documento producido como parte de una actividad |
-| Testimonio | testimony | Relato de quien vio o vivió algo |
-| Remontar | trace back | Seguir las referencias hasta el origen de un dato |
-| Fuente híbrida | mixed source | Material que combina testimonio, registro y análisis |
-| Citado en | cited in | Fórmula que declara que se depende de un intermediario |
+| Asistencia | AI-assisted work | Intervención de una herramienta sobre contenido producido por una persona que decide cada cambio. |
+| Generación | AI-generated content | Producción por la herramienta de expresión que llega a la obra. |
+| Expresión | expression | Palabras, trazos o sonidos concretos que materializan una idea. |
+| Reescritura | rewriting | Nueva redacción de un texto conservando parte de su contenido. |
+| Expansión | expansion | Desarrollo de notas o esquemas en texto mucho más largo. |
+| Paratexto | paratext | Textos que acompañan la obra: cubierta, biografía, descripción. |
+| Declaración de uso de IA | AI use statement | Texto que informa qué herramientas se usaron, dónde y con qué revisión. |
+| Regla aplicable | applicable policy | Norma, contrato o política que obliga en un caso concreto. |
+| Registro | log | Anotación fechada de lo entregado, pedido, recibido y decidido. |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `tipos-de-fuente.md` con diez fuentes de tu tema, cada una con categoría y justificación en una línea, y `cadena-dato.md`.
+El artefacto es `asistida-o-generada.md`: una tabla que clasifica diez usos reales como asistencia o generación, con justificación.
 
 Lista de verificación:
 
-- La tabla declara la pregunta respecto de la que clasifica.
-- Cada fila indica quién produjo la fuente y cuándo.
-- Las híbridas están separadas por partes.
-- Hay columna de alcance: qué prueba y qué no.
-- Al menos un dato remontado dos eslabones o, si se corta, con el corte anotado.
+- Hay diez usos con material de entrada, salida y destino.
+- Cada veredicto se apoya en el origen de la expresión.
+- Los dudosos dicen qué dato o decisión falta.
+- Hay columna de regla aplicable con fecha de consulta.
+- Al menos un caso cambia de veredicto entre tu criterio y la regla, o se explica por qué ninguno.
+- La declaración de borrador nombra parte, intervención y revisión.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Etiquetas por formato, sin pregunta ni justificación. |
-| Suficiente | Diez fuentes clasificadas respecto de una pregunta con justificación. |
-| Sólido | Además, alcance de cada una, híbridas desglosadas y un remonte con hallazgos. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Justificación | Etiqueta sin razón | Razón basada en origen | Muestra antes y después en los casos intermedios |
+| Casos dudosos | Se fuerzan a una etiqueta | Se marcan | Se proponen acciones que los resuelven |
+| Regla externa | Citada de memoria | Consultada y fechada | Señala lo que la regla no dice |
 
 ## Límites
 
-La tríada primaria, secundaria y terciaria es un instrumento, no una ley natural; hay casos fronterizos que se resuelven explicando tu criterio. No sustituye a la evaluación de fiabilidad ni al conocimiento de la disciplina concreta.
+La distinción de esta clase es una herramienta de oficio. No determina quién tiene derechos sobre una obra ni si una salida está protegida: eso depende de la ley aplicable y de los hechos, y requiere asesoría legal cuando haya dinero o conflicto en juego. La Oficina del Derecho de Autor de Estados Unidos ha publicado un informe sobre la posibilidad de proteger obras hechas con IA generativa; si te afecta, léelo directamente y no te fíes de resúmenes.
 
-Los ejemplos de Puerto Almendro, las personas y los documentos son inventados. Si usas inteligencia artificial para clasificar o resumir fuentes, comprueba cada dato: puede atribuir a un documento cosas que no contiene, y no es fuente primaria de nada salvo de su propia salida. Declara su uso.
+Las políticas comerciales cambian y no son iguales entre sí. Una respuesta correcta en una plataforma puede no serlo en otra o dentro de un año.
 
-Al usar cartas, fotografías y entrevistas de personas identificables, considera la privacidad y los derechos; la regla depende de la ley aplicable y de las condiciones del archivo, y esto no es asesoría legal. Describe las imágenes para quienes no puedan verlas.
+No hemos tratado las consecuencias para quienes viven de escribir, traducir o ilustrar, ni si es aceptable generar en ciertos géneros. Son debates abiertos. En accesibilidad, una persona que dicta o usa predicción de texto porque no puede teclear con comodidad está produciendo su propia expresión; cualquier regla de equipo debe evitar tratar las ayudas técnicas como si fueran generación sin mirar qué hacen.
 
-### Preguntas frecuentes
+Sobre derechos: no uses como ejemplo textos ajenos sin permiso ni los pegues en herramientas externas para «ver qué hacen».
 
-**¿Una traducción de un testimonio es primaria?** El testimonio sigue siendo la fuente primaria; la traducción es tu vía de acceso y conviene indicarla, porque toma decisiones.
+### ¿Y si no recuerdo cómo se hizo un pasaje?
 
-**¿Puede una estadística ser primaria?** Sí, para lo que su productor contó y con las categorías que usó. Si la estadística reelabora datos de otras mediciones, para esos datos es secundaria y conviene ir a la medición de origen, leyendo antes cómo definió cada categoría y a quién dejó fuera.
+Dilo. «No consta» es un dato. Para la declaración, inclínate por lo que no exagere tu autoría, y si es posible rehaz el pasaje dejando registro.
 
-**¿Y un documento digitalizado?** La imagen fiel de un documento suele usarse como el documento, indicando dónde la viste. Si la calidad impide leer un detalle, dilo.
+### ¿Un corrector con sugerencias de frase completa es asistencia?
+
+Depende de lo que aceptes. La función puede señalar o redactar. Clasifica lo que ocurrió en tu texto, no el nombre del producto.
 
 ## Fuentes
 
-- Marc Bloch, Introducción a la historia, edición en español. Qué respalda: el uso crítico de testimonios voluntarios e involuntarios. (sugerida, no consultada en esta versión)
-- Umberto Eco, Cómo se hace una tesis, edición en español. Qué respalda: la distinción entre fuentes de primera mano y obras sobre ellas. (sugerida, no consultada en esta versión)
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la clasificación según la relación con la pregunta. (sugerida, no consultada en esta versión)
-- Library of Congress, materiales didácticos sobre fuentes primarias. Qué respalda: la lectura de documentos y objetos como fuentes. (sugerida, no consultada en esta versión)
-- Chicago Manual of Style, University of Chicago Press, edición vigente. Qué respalda: la convención de citar una fuente a través de otra. (sugerida, no consultada en esta versión)
+- Amazon Kindle Direct Publishing, ayuda «Content Guidelines», sección sobre contenido de inteligencia artificial. Qué respalda: la distinción de la plataforma entre contenido generado y asistido y la obligación de informar (oficial, consultada el 2026-12-26).
+- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: la existencia de obligaciones de transparencia para contenido sintético (oficial, consultada el 2026-12-26).
+- U.S. Copyright Office, página «Copyright and Artificial Intelligence». Qué respalda: la publicación de un informe en partes, incluida una sobre protección de obras generadas (oficial, consultada el 2026-12-26).
+- U.S. Copyright Office, *Copyright and Artificial Intelligence, Part 2: Copyrightability*, 2025. Qué respalda: el análisis de la aportación humana en obras con IA (sugerida, no consultada en esta versión).
+- Committee on Publication Ethics (COPE), declaración sobre autoría y herramientas de IA. Qué respalda: que una herramienta no puede ser autora y que el uso se declara (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2024/1689, artículo sobre obligaciones de transparencia. Qué respalda: el marco legal europeo sobre contenido sintético (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Ya sabes a qué distancia está cada fuente de lo que investigas y qué puede probar. Lo siguiente es encontrar más y mejores. La clase Búsqueda en catálogos y bases de datos te muestra dónde se registran los libros, los artículos y los documentos, y qué queda fuera de cada registro. Después, Evaluación de fuentes añadirá la pregunta que aquí dejamos aparte: cuánto confiar. Y Verificación de datos y cifras retomará el remonte para los números.
+Esta distinción reaparece en Copyright, procedencia y privacidad, donde se examina qué se protege; en Políticas de plataformas sobre IA, donde compararás reglas; y en Registro de procedencia de intervenciones, que te da el formato para probar tus veredictos. La clase Traducción + revisión humana vuelve sobre uno de los casos intermedios más frecuentes.
+
+El siguiente paso es Ideación con IA. Allí la herramienta casi nunca pone las palabras finales, pero puede poner la dirección del libro. Verás cómo usarla como interlocutor sin quedarte con la primera idea que ofrece a todo el mundo.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.01](../../33/01/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.03 →](../../33/03/README.md)**
+**[← Clase 33.01](../../33/01/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.03 →](../../33/03/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

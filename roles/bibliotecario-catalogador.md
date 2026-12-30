@@ -81,20 +81,20 @@ El presupuesto, la política general de colecciones y las prioridades institucio
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 30 · Bibliotecología, catalogación y preservación](../classes/30/01/README.md)
-  - [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md)
-  - [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md)
-  - [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md)
-  - [30.06 · Registros MARC en la práctica](../classes/30/06/README.md)
-  - [30.07 · Control de autoridades](../classes/30/07/README.md)
-  - [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md)
-  - [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md)
-  - [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md)
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)
-  - [27.07 · Registros MARC](../classes/27/07/README.md)
-  - [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md)
-  - [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md)
-  - [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [Parte 31 · Bibliotecología, catalogación y preservación](../classes/31/01/README.md)
+  - [31.01 · Qué es una biblioteca y qué hace](../classes/31/01/README.md)
+  - [31.03 · Sistemas de clasificación: Dewey y CDU](../classes/31/03/README.md)
+  - [31.05 · Catalogación descriptiva: RDA e ISBD](../classes/31/05/README.md)
+  - [31.06 · Registros MARC en la práctica](../classes/31/06/README.md)
+  - [31.07 · Control de autoridades](../classes/31/07/README.md)
+  - [31.09 · Colecciones: selección, desarrollo y expurgo](../classes/31/09/README.md)
+  - [31.23 · Proyecto: catalogar una colección pequeña](../classes/31/23/README.md)
+  - [31.24 · Simulador: auditoría de un catálogo](../classes/31/24/README.md)
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../classes/28/01/README.md)
+  - [28.07 · Registros MARC](../classes/28/07/README.md)
+  - [28.08 · BIBFRAME y datos enlazados](../classes/28/08/README.md)
+  - [28.14 · Metadatos para bibliotecas](../classes/28/14/README.md)
+  - [28.18 · Datos de autoridad y control de nombres](../classes/28/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -117,9 +117,9 @@ Empleadores típicos: bibliotecas públicas, escolares, universitarias, nacional
 - Catalogar sin controlar autoridades, generando duplicados y búsquedas fallidas.
 - Copiar registros sin revisarlos ni adaptarlos a la política local.
 - Expurgar sin criterios ni registro o por presión ajena a la política de colección.
-- Aceptar censura o restricciones arbitrarias de acceso (clase 30.22).
+- Aceptar censura o restricciones arbitrarias de acceso (clase 31.22).
 - Descuidar la privacidad de los registros de préstamo.
-- No respetar licencias de recursos electrónicos (clase 30.21).
+- No respetar licencias de recursos electrónicos (clase 31.21).
 - No documentar decisiones de catalogación ni cambios masivos.
 
 ## ✅ Señales de que estás listo/a

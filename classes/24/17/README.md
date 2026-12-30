@@ -1,366 +1,360 @@
 <div align="center">
 
-# 📗 Clase 24.17 — Photoshop, GIMP y tratamiento de imagen
+# 📗 Clase 24.17 — POD versus tirada
 
-**Bloque 24 · Software y producción editorial · clase 17 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 17 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.16](../../24/16/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.18 →](../../24/18/README.md)**
+**[← Clase 24.16](../../24/16/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.18 →](../../24/18/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-Ya has colocado imágenes en maquetas y has visto que un aviso de «resolución baja» puede detener una exportación. Esta clase explica de dónde sale ese aviso y qué hacer con él. Recordarás de clases anteriores que se trabaja sobre copias, que cada imagen necesita una ficha y un permiso, y que el archivo se comprueba fuera del programa que lo generó.
+Traes de Paperback y POD y de Hardcover y POD la idea de imprimir cada ejemplar cuando alguien lo pide, y de Precio, impresión y regalías la forma de calcular lo que queda por cada venta. Traes también de Wattpad, Substack y publicación por entregas un caso frecuente: un autor con lectores que quieren el libro en papel.
 
-El caso conductor es ficticio. Carmen Ledesma prepara un libro sobre los oficios de un pueblo. Tiene una fotografía de su abuelo en el taller de cerería: una copia en papel de trece por dieciocho centímetros, con una esquina doblada, una mancha amarillenta y poco contraste. Quiere que ocupe media página en el libro impreso y que aparezca también en la edición digital.
+La **impresión bajo demanda** (POD, por sus siglas en inglés) fabrica ejemplares de uno en uno o en cantidades muy pequeñas, normalmente con impresión digital, a medida que llegan los pedidos. Una **tirada** es una cantidad decidida de antemano que se imprime de una vez, con impresión digital u offset. El offset usa planchas y exige preparar la máquina, por eso suele convenir en cantidades mayores.
 
-Vas a producir esa imagen, o una equivalente tuya, en **dos versiones**, una para imprenta y otra para EPUB, con una ficha de parámetros que permita repetir el proceso. Como herramientas se usan Photoshop, comercial, y GIMP, de código abierto; los conceptos valen para otras. Las funciones y condiciones de ambos cambian; verifícalas en la documentación oficial y anota la fecha, porque para esta versión no se consultó.
+El caso conductor es inventado. Luis Ramírez ha escrito un libro sobre la historia de los talleres de su barrio, con fotografías. Habrá una presentación en el centro cultural, dos librerías cercanas quieren tenerlo y también quiere que se pueda comprar en línea. No sabe si encargar trescientos ejemplares o ninguno.
+
+Vas a producir `equilibrio.md` con una hoja de cálculo: un análisis de punto de equilibrio entre impresión bajo demanda y tirada para un título, con supuestos visibles y una decisión.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Calcular los píxeles necesarios para un tamaño impreso y detectar cuándo no alcanzan.
-2. Distinguir recorte, redimensionado y remuestreo, y sus efectos sobre la calidad.
-3. Corregir tono, contraste y defectos sin destruir el original.
-4. Explicar la diferencia entre RGB, CMYK y escala de grises y preguntar a la imprenta lo necesario.
-5. Elegir formato y compresión según el destino.
-6. Entregar dos versiones con una ficha de parámetros completa.
-7. Reconocer cuándo una edición altera el valor documental de una imagen.
+1. Explicar por qué el coste por ejemplar de una tirada baja con la cantidad y el de la impresión bajo demanda apenas cambia.
+2. Separar costes fijos, variables y ocultos en un presupuesto de impresión.
+3. Calcular el punto de equilibrio por ejemplares producidos y por ejemplares vendidos, y explicar por qué no coinciden.
+4. Comparar escenarios de venta, incluido el de sobrante.
+5. Valorar calidad, plazos, acceso a librerías y capacidad de corregir, además del dinero.
+6. Combinar ambos modos en un plan coherente con un mismo libro.
+7. Pedir presupuestos comparables a imprentas y servicios.
 
 ## Por qué importa
 
-Una imagen mal preparada arruina una página que por lo demás está bien. Se ve borrosa, grisácea, con bloques de compresión o con colores que no se parecen a los de la pantalla. Y suele descubrirse tarde, cuando el libro está impreso.
+Imprimir es una de las pocas decisiones de la autopublicación que puede dejar una deuda visible y con volumen: cajas en un pasillo. Y también puede ocurrir lo contrario: renunciar a una tirada y pagar de más en cada ejemplar de un libro que se vende bien, o llegar a una presentación sin libros porque los pedidos tardaban.
 
-El error también ocurre al revés. Quien incluye en un libro digital la fotografía a resolución de imprenta produce un archivo enorme que tarda en abrir, ocupa memoria en lectores modestos y puede superar límites o encarecer la distribución según las condiciones de cada tienda, que hay que verificar. Cada destino pide su versión.
+La comparación que suele hacerse, «la tirada sale más barata por unidad», es verdadera a menudo y engañosa casi siempre, porque compara el coste de libros impresos en vez del coste de libros vendidos. Un libro que no se vende no es barato a ningún precio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Píxeles y tamaño | La densidad depende del tamaño final | Determina si la imagen se verá nítida |
-| Remuestreo | Crea o elimina píxeles calculando | No recupera detalle que no existe |
-| Edición no destructiva | Los cambios se guardan aparte | Permite volver atrás y justificar |
-| Modo de color | Cómo se codifica cada color | Evita sorpresas entre pantalla y papel |
-| Formato y compresión | Cómo se guarda y cuánto se pierde | Afecta calidad, peso y compatibilidad |
+| Coste fijo | Se paga una vez, imprimas lo que imprimas | Se reparte entre más ejemplares al crecer la tirada |
+| Coste variable | Se paga por cada ejemplar | Domina en la impresión bajo demanda |
+| Inventario | Libros pagados sin vender | Ocupa espacio, inmoviliza dinero y se daña |
+| Calidad | Proceso, papel y acabado disponibles | Define qué libro es posible |
+| Plazo | Tiempo entre pedido y entrega | Condiciona lanzamientos y reposición |
+| Canal | Quién compra y en qué condiciones | Las librerías piden descuento y a veces devolución |
 
 ## La idea, paso a paso
 
-### Qué es una imagen rasterizada
+### Dos lógicas de fabricación
 
-Una imagen **rasterizada**, o de mapa de bits, es una rejilla de puntos llamados **píxeles**. Cada uno tiene un color. Una foto de 1.800 por 1.200 píxeles tiene 1.800 columnas y 1.200 filas. No hay nada más: el detalle que puede mostrar está limitado por esa rejilla.
+En impresión offset, antes de sacar el primer libro hay que preparar planchas, ajustar tintas, registrar la máquina y gastar papel en pruebas de arranque. Ese esfuerzo cuesta casi lo mismo para doscientos ejemplares que para dos mil. Una vez en marcha, cada ejemplar adicional cuesta poco: papel, tinta, encuadernación.
 
-Los píxeles no tienen tamaño físico hasta que decides dónde se mostrarán. Los mismos 1.800 píxeles pueden ocupar quince centímetros de papel o una pared entera. En el segundo caso cada píxel se ve como un cuadro.
+En impresión digital no hay planchas. La preparación es mínima y cada ejemplar cuesta aproximadamente igual que el anterior. La impresión bajo demanda lleva esa propiedad a su extremo: se fabrica uno cuando se pide. Por eso su coste por unidad es relativamente alto y casi constante, mientras que no pide inversión en existencias.
 
-La relación entre píxeles y tamaño se expresa en **píxeles por pulgada**, abreviados ppi. Una pulgada son 2,54 centímetros. En impresión se habla también de **puntos por pulgada** o dpi, que en sentido estricto se refiere a la máquina de imprimir o al escáner; en la práctica se usan a veces como sinónimos y conviene saber de qué se habla.
+Existe también la **tirada corta digital**, un punto intermedio: encargas cincuenta o doscientos ejemplares a una imprenta digital, pagas menos por unidad que en bajo demanda y asumes un inventario pequeño. No conviene tratar la elección como dos únicas cajas.
 
-### La cuenta que evita casi todos los problemas
+![Comparación entre impresión bajo demanda y tirada según coste por ejemplar, inversión inicial, inventario y capacidad de corregir](../../../assets/diagramas/clases/24-17-1.svg)
 
-Para saber cuántos píxeles necesitas:
+La comparación resume el intercambio: la impresión bajo demanda cambia inversión y riesgo por un coste unitario mayor; la tirada, al revés. Lo que sostiene es que ninguna es mejor en general. No muestra las diferencias de calidad ni de canal, que veremos después y que a veces deciden antes que el dinero.
 
-> &emsp;píxeles = tamaño impreso en pulgadas × densidad en ppi
+### Costes fijos, variables y ocultos
 
-Carmen quiere la foto a 12 centímetros de ancho. Doce entre 2,54 da 4,72 pulgadas. A 300 ppi, una cifra muy usada como referencia para fotografía impresa, salen unos 1.417 píxeles de ancho. El valor que exige tu imprenta puede ser otro: pregúntalo.
+Un **coste fijo** no depende de la cantidad: preparación de máquina, planchas, pruebas, ajustes de archivo, a veces el transporte mínimo. Un **coste variable** crece con cada ejemplar: papel, tinta, encuadernación, acabado, embalaje.
 
-La cuenta inversa sirve para saber hasta dónde llega lo que ya tienes. Si el archivo mide 900 píxeles de ancho, a 300 ppi da tres pulgadas, unos 7,6 centímetros. A doce centímetros quedaría en unos 190 ppi, probablemente blando.
+Luego están los costes que no salen en el presupuesto. El **envío** desde la imprenta, que para varias cajas puede ser relevante. El **almacenamiento**: el sitio tiene precio aunque sea tu casa, y los libros sufren con la humedad, el sol y los golpes. La **merma**: ejemplares dañados, de muestra, regalados, perdidos. El **capital inmovilizado**: el dinero convertido en libros no está disponible para corrección, portada o el siguiente proyecto. La **obsolescencia**: una errata grave, un dato desactualizado o una segunda edición dejan sin valor comercial lo que quede. Y tu **tiempo**: empaquetar, llevar a librerías, cobrar.
 
-La cifra de 300 es una convención para imágenes de tono continuo, como las fotografías. El **dibujo de línea**, negro puro sobre blanco, como un grabado, suele pedir densidades mucho mayores, porque los bordes duros delatan la rejilla. Consulta lo que pida la imprenta.
+En bajo demanda hay costes propios: el envío de ejemplares de autor y de pruebas, posibles cuotas de alta o de cambio según el servicio y la parte que se queda la plataforma al vender.
 
-Atención a un malentendido muy extendido. Cambiar el número de ppi que figura en el archivo, **sin remuestrear**, no cambia la imagen: solo cambia la etiqueta que dice a qué tamaño se imprimiría. Una foto de 900 píxeles no mejora por decir «300».
+Todo presupuesto comparable exige **especificaciones idénticas**: formato de corte, número de páginas, papel y gramaje, color o blanco y negro, encuadernación, acabado de cubierta, cantidad, destino de entrega, plazo, impuestos incluidos o no. Si una imprenta presupuesta con un papel más grueso, no estás comparando precios sino libros distintos.
 
-### Obtener el mejor original
+### El coste por ejemplar
 
-Antes de editar, consigue la mejor fuente posible. Si existe el negativo o un archivo de cámara, mejor que una copia. Si solo hay una copia en papel, escanéala con cuidado.
+Todas las cifras de esta clase son ficticias. Supón que para el libro de Luis:
 
-Para escanear, limpia el cristal, no apliques filtros automáticos agresivos y elige una resolución que dé los píxeles que necesitas con margen. La copia de Carmen mide 13 por 18 y la quiere a 12 de ancho: escanear a 600 le da unos 3.000 píxeles en el lado de 13 centímetros, de sobra para recortar y conservar un maestro amplio. Guarda el escaneo en un formato sin pérdida, como TIFF o PNG, y no lo vuelvas a tocar.
+- bajo demanda, cada ejemplar cuesta 6,00, sin coste fijo;
+- una tirada tiene un coste fijo de 400,00 y cada ejemplar cuesta 2,00.
 
-Una foto descargada de una red social o enviada por mensajería suele llegar reducida y recomprimida. Pide el archivo original. Y si la foto no es tuya, pide también el permiso.
+El coste total de producir una cantidad N es 6,00 por N en bajo demanda, y 400,00 más 2,00 por N en tirada. Con 50 ejemplares, 300,00 frente a 500,00. Con 100, 600,00 frente a 600,00. Con 300, 1.800,00 frente a 1.000,00.
 
-Si el original está impreso en una revista o un libro, al escanearlo pueden aparecer patrones de interferencia llamados **muaré**, por la trama de puntos de la impresión. Hay filtros que lo reducen a costa de detalle. Además, reproducir lo ya publicado plantea preguntas de derechos.
+El coste medio de la tirada cae porque los 400,00 fijos se reparten: 10,00 por ejemplar con 50, 6,00 con 100, 3,33 con 300, 2,40 con 1.000. Nunca baja de los 2,00 variables. Las imprentas reales suelen ofrecer escalones de precio en lugar de una línea limpia, así que pide varias cantidades.
 
-### Recortar, redimensionar y remuestrear
+### Punto de equilibrio por ejemplares producidos
 
-Son tres operaciones distintas.
+El **punto de equilibrio** es la cantidad en la que dos opciones cuestan lo mismo. Se obtiene dividiendo el coste fijo de la tirada entre la diferencia de costes variables: 400,00 dividido por 4,00 da 100 ejemplares.
 
-**Recortar** elimina parte de la imagen. Reduce los píxeles disponibles: si cortas la mitad del ancho, te queda la mitad de los píxeles. Recorta con la proporción del hueco de la maqueta en mente, y deja margen si la imagen va a sangre.
+Esta cifra responde una pregunta concreta: **si voy a necesitar y usar exactamente N ejemplares**, ¿qué es más barato? Por encima de 100, la tirada. Por debajo, bajo demanda. Sirve cuando la cantidad es segura, como un encargo pagado de 250 ejemplares para una institución.
 
-**Redimensionar sin remuestrear** cambia el tamaño impreso declarado sin tocar los píxeles.
+### Punto de equilibrio por ejemplares vendidos
 
-**Remuestrear** cambia el número de píxeles, calculando valores nuevos. Reducir suele funcionar bien. Ampliar inventa píxeles a partir de sus vecinos: la imagen se ve más suave, no más detallada. Existen métodos avanzados de ampliación, algunos basados en aprendizaje automático, que producen resultados que parecen nítidos porque **generan detalles plausibles**. En una fotografía documental, un detalle plausible puede ser falso: una letra en un cartel, un rasgo de un rostro. Si usas uno, decláralo, y no lo uses donde el detalle sea la información.
+Casi nunca la cantidad es segura. Si encargas 300, pagas 1.000,00 hoy, vendas lo que vendas. En bajo demanda solo pagas lo vendido. Entonces la pregunta correcta es: **¿cuántos tengo que vender de esos 300 para que la tirada me deje más que la impresión bajo demanda?**
 
-### Editar sin destruir
+Supón un precio de venta directa de 14,00. Con tirada, tu resultado es 14,00 por N menos 1.000,00, donde N es lo vendido. Con bajo demanda, es 8,00 por N (14,00 menos 6,00). La tirada gana cuando 6,00 por N supera 1.000,00, es decir, a partir de 167 ejemplares vendidos.
 
-La edición **destructiva** modifica los píxeles; al guardar encima, lo anterior desaparece. La **no destructiva** guarda las correcciones como instrucciones separadas que puedes ajustar o quitar.
+No son 100, son 167. La diferencia es el precio del sobrante que puedes no vender. Con 80 vendidos, la tirada deja 120,00 y la bajo demanda 640,00. Con 300 vendidos, 3.200,00 frente a 2.400,00.
 
-En Photoshop las **capas de ajuste** y los objetos inteligentes cumplen esa función. GIMP trabaja con capas y, según la versión, ofrece filtros que se pueden reeditar; comprueba lo que permite la tuya. Cuando no haya ajuste reversible, duplica la capa antes de modificarla y conserva la original oculta.
+![Secuencia de cinco pasos para calcular a partir de cuántos ejemplares una tirada resulta más conveniente que la impresión bajo demanda](../../../assets/diagramas/clases/24-17-2.svg)
 
-Guarda un **maestro** con capas en el formato nativo del programa (PSD o XCF) o en un TIFF. De él derivan las versiones finales. Nunca uses como maestro un JPEG que abres y vuelves a guardar, porque cada guardado puede degradarlo un poco más.
+La secuencia insiste en un orden: primero hacer comparables los presupuestos, luego separar lo fijo de lo variable, sumar lo que no aparece y solo entonces calcular. La conclusión es que el equilibrio depende de qué cantidad tienes en cuenta. La figura no contempla el valor del dinero en el tiempo ni la posibilidad de reimprimir; para una decisión pequeña suele bastar, para un catálogo no.
 
-![Secuencia de seis pasos: conservar el original, evaluar, corregir sin destruir, guardar un maestro y derivar una versión para imprenta y otra para EPUB](../../../assets/diagramas/clases/24-17-1.svg)
+### El tiempo y el ritmo de venta
 
-La secuencia muestra que las dos versiones finales salen del mismo maestro y no una de la otra. Si derivas la de imprenta a partir de la de pantalla, heredas su escasez de píxeles; si derivas la de pantalla a partir de la de imprenta ya convertida a cuatricromía, puedes heredar una pérdida de color. La figura no vale cuando el destino exige retoques propios: entonces cada rama tendrá sus ajustes, anotados en la ficha.
+Vender 200 ejemplares en dos meses no es lo mismo que venderlos en cuatro años. En el segundo caso, los libros ocupan espacio, se deterioran y el dinero tarda en volver. Estima ventas **por periodo** y no solo en total: cuántas en la presentación, cuántas en los tres meses siguientes, cuántas cada trimestre después.
 
-### No todas las imágenes son fotografías
+Para estimar con honestidad usa indicios: preventas pagadas, personas apuntadas a la presentación (sabiendo que no todas van ni todas compran), pedidos en firme de librerías, ventas de libros tuyos o comparables que conozcas de primera mano. Lo que te dicen con entusiasmo («yo te compro uno») vale menos que un pago.
 
-El procedimiento cambia según lo que la imagen contiene, y aplicar a todas el mismo tratamiento es una fuente frecuente de malos resultados. Conviene reconocer al menos cuatro casos.
+Una estrategia prudente es la **tirada a la medida del indicio firme** y la reposición después. Cuesta algo más por unidad que la tirada grande y reduce mucho el riesgo.
 
-El **tono continuo** es la fotografía o la pintura: transiciones suaves entre valores. Admite niveles, enfoque ligero y compresión con pérdida a calidad alta.
+### Librerías, distribución y devoluciones
 
-El **dibujo de línea** es negro sobre blanco sin grises: un grabado, un plano a tinta, una partitura escaneada. Aquí interesa que el trazo sea nítido y el fondo blanco de verdad. Se escanea en grises a densidad alta, se ajusta con niveles y, si procede, se aplica un **umbral**, que convierte cada píxel en negro o blanco según su luminosidad. Un umbral mal elegido rompe las líneas finas o engorda las sombras. Prueba varios y compara ampliando. No guardes dibujo de línea en JPEG: la compresión deja una nube gris alrededor de cada trazo.
+Vender a través de una librería cambia la cuenta. La librería pide un **descuento** sobre el precio de venta al público, que es su margen. Puede tomar libros **en firme** (los compra) o **en consignación** (los tiene a la venta y paga solo lo vendido, devolviendo el resto). En consignación el riesgo sigue siendo tuyo y hay que llevar registro escrito de lo entregado, vendido y devuelto.
 
-La **captura de pantalla** tiene bordes duros y texto pequeño. Su problema es que nace con pocos píxeles. Ampliarla con un método de suavizado emborrona las letras; a veces es mejor un remuestreo que respete los píxeles, o volver a hacer la captura con la interfaz ampliada o en una pantalla de mayor densidad. Guárdala en PNG. Antes de publicarla, revisa que no muestre nombres, correos o notificaciones ajenas.
+Con un precio de 14,00 y un descuento ficticio del 35 por ciento, recibes 9,10. Con coste bajo demanda de 6,00 quedan 3,10; con tirada a 3,33 de coste medio quedan 5,77. El canal de librería estrecha el margen de la bajo demanda hasta hacerlo, en algunos libros, casi nulo.
 
-La **imagen con transparencia**, como un adorno o una firma, necesita un formato que la conserve, como PNG o TIFF. Piensa dónde irá: un trazo negro sobre fondo transparente desaparece en un lector con modo oscuro. En la versión digital puede ser preferible un fondo claro explícito o una versión que se adapte, y siempre hay que probarlo con el fondo invertido.
+Muchas librerías no piden a servicios de impresión bajo demanda, o solo lo hacen si el libro está disponible a través de un distribuidor con condiciones habituales (descuento suficiente y posibilidad de devolución). La clase IngramSpark mostró esa vía. Si las librerías son importantes, pregúntales antes cómo compran: es la información más barata de todo el proyecto.
 
-### Metadatos escondidos
+En algunos países existen normas de precio fijo del libro y obligaciones de facturación que afectan estas ventas. Depende de la ley aplicable; no es asesoría legal.
 
-Un archivo de imagen puede llevar información que no se ve: cámara, fecha, ajustes y a veces las coordenadas del lugar donde se tomó. Se suele llamar metadatos EXIF, e IPTC o XMP para autoría y derechos. Esto es útil en tu maestro, porque documenta origen y autor. Puede ser un problema en el archivo publicado si revela el domicilio de una persona.
+### Calidad y posibilidades materiales
 
-Decide qué viaja en la versión final. Conserva autoría y aviso de derechos si corresponde; elimina ubicación y datos personales que nadie necesita. Los programas suelen ofrecer opciones de exportación para ello. Compruébalo abriendo las propiedades del archivo exportado, no confiando en la casilla.
+La impresión bajo demanda ofrece un **menú cerrado**: ciertos formatos, ciertos papeles, ciertos acabados. Para una novela en blanco y negro suele bastar. Para un libro con fotografías antiguas puede no bastar: el interior en color encarece mucho y la reproducción de grises varía según el equipo y el centro de impresión que atienda el pedido.
 
-### Muchas imágenes a la vez
+La tirada permite elegir papel, gramaje, formatos especiales, encuadernación cosida, guardas, solapas, tintas. Permite además revisar una prueba del mismo proceso y, si la imprenta lo ofrece, ver los primeros pliegos. Permite, en fin, que todos los ejemplares salgan iguales de un mismo lote.
 
-Un libro de oficios no tiene una foto, tiene sesenta. La disciplina que funciona con una se hunde si no se organiza.
+En bajo demanda puede haber variación entre ejemplares impresos en distintos momentos o centros: tono de cubierta, corte ligeramente desplazado, lomo desalineado. Diseña con tolerancias: evita marcos finos cerca del borde y texto de lomo en libros muy delgados.
 
-Usa nombres estables y ordenables que no dependan de la página, porque las páginas cambian. Por ejemplo, capítulo, número de orden y descripción breve: `c03-02-cereria-maestro.tif`. Evita espacios, tildes y nombres como «foto buena.jpg». Mantén carpetas separadas para originales, maestros, imprenta y digital.
+### Plazos, correcciones y vida del libro
 
-Lleva una hoja de cálculo o una tabla con una fila por imagen: archivo, procedencia, permiso, tamaño previsto, píxeles disponibles, estado y observaciones. La columna de píxeles disponibles, rellenada al principio, avisa de qué imágenes no podrán ir grandes antes de que el diseño cuente con ello.
+La bajo demanda permite corregir el archivo y que los siguientes ejemplares salgan bien, con el retraso de la revisión del servicio y a veces un coste. La tirada congela los errores: lo impreso está impreso. Una fe de erratas salva algunos casos, no todos.
 
-Los procesos por lotes, mediante acciones en Photoshop o mediante funciones de automatización en otros programas, pueden reducir y convertir muchas derivadas. Úsalos solo en la última etapa, sobre copias, y con un muestreo posterior. Cada imagen necesita su corrección de tono; el lote sirve para lo que es igual en todas, como el formato de salida.
+En plazos, una tirada requiere preparar, imprimir, encuadernar y transportar; cuenta semanas y pide fecha comprometida por escrito. La bajo demanda suele ser rápida para un ejemplar y puede no serlo para cien pedidos a la vez, ni en temporadas de alta carga, ni si el envío cruza fronteras y aduanas. Pide tus ejemplares de una presentación con margen amplio.
 
-### Tono y contraste
+### Lo que aprendes de cada modo
 
-Una foto vieja suele tener el blanco amarillento y el negro grisáceo. El **histograma** es un gráfico que muestra cuántos píxeles hay de cada luminosidad, de negro a la izquierda a blanco a la derecha. Si la curva ocupa solo el centro, faltan negros y blancos: poco contraste.
+Hay un valor que no aparece en el presupuesto: la información. Vender bajo demanda durante unos meses enseña cuántos ejemplares se piden sin que hayas arriesgado existencias, en qué temporadas se piden y desde dónde. Ese registro convierte la siguiente cotización en una decisión con datos. Tiene un sesgo que debes recordar: quien compra en línea no es la misma persona que compra en una presentación o en la librería del barrio, así que la demanda en un canal no predice bien la de otro.
 
-Las herramientas de **niveles** y **curvas** permiten decir qué valor debe ser negro y cuál blanco, y cómo se reparten los intermedios. Ajusta con moderación. Si empujas demasiado, las sombras se empastan y las luces se queman: zonas planas donde antes había textura. Mira el histograma y mira la foto a tamaño real.
+Una tirada corta enseña otras cosas: cómo reacciona la gente al hojear el objeto, qué librerías piden reposición, cuántos ejemplares se te van en regalos y en envíos a medios. Anota esos destinos uno por uno. Si de 100 libros regalas o cedes 18, tu cantidad vendible era 82, y la cuenta del equilibrio debió usar esa cifra. En el primer proyecto casi nadie lo prevé; en el segundo ya puedes restarlo desde el principio.
 
-En papel, la tinta tiende a expandirse un poco, fenómeno conocido como **ganancia de punto**, y las imágenes pueden imprimirse más oscuras y apagadas que en pantalla, sobre todo en papeles sin estucar. Por eso una sombra que en pantalla apenas se distingue puede desaparecer. Pide una prueba cuando la imagen importe.
+También conviene separar **ejemplares obligatorios**. En muchos países quien publica debe entregar un número de ejemplares a una biblioteca o a un organismo como depósito legal. La obligación, la cantidad y el responsable dependen de la ley aplicable; compruébalo y súmalo a las unidades que no vas a vender.
 
-Para la mancha amarillenta, convertir a escala de grises la elimina visualmente en parte. Pero piensa si el tono de la copia es información: un libro sobre objetos del pasado quizá quiera conservar el aspecto de la fotografía tal como está. Es una decisión editorial; escríbela.
+### Errores de cálculo que conviene ensayar
 
-### Defectos y retoque
+Antes de dar por buena una hoja, pruébala con casos que puedas resolver de cabeza. Con cero ventas, la impresión bajo demanda debe dar cero y la tirada debe dar su coste en negativo. Con ventas iguales al punto de equilibrio, las dos opciones deben coincidir. Si vendes más de lo que tiraste, la hoja no puede ingresar por libros que no existen: tiene que añadir reposición o limitar las ventas a las existencias. Este último fallo es frecuente y produce escenarios favorables imposibles.
 
-Las herramientas de clonado y corrección copian textura de una zona sana sobre una dañada. Sirven para polvo, rayas y dobleces pequeños. Trabaja en una capa nueva y amplía para ver lo que haces.
+Revisa además que los impuestos estén tratados igual a ambos lados. Si el precio incluye un impuesto y el coste de la imprenta no lo incluye, la comparación queda torcida. Ponlo en una columna separada y pregunta a un contador cómo corresponde registrarlo en tu caso.
 
-Con la esquina doblada de Carmen hay una frontera. Reconstruir un fondo liso de pared es razonable. Inventar la mano que la doblez tapó es crear algo que nadie fotografió. En ese caso es preferible recortar o dejar el daño visible.
+### Combinar sin duplicar
 
-![Cuatro cuadrantes que cruzan el tipo de imagen, documental o ilustrativa, con el tipo de cambio, técnico o de contenido](../../../assets/diagramas/clases/24-17-3.svg)
+No hay que elegir una sola para siempre. Un esquema habitual: tirada corta para presentación y librerías locales, y bajo demanda para venta en línea y lugares lejanos. O bajo demanda al principio, para aprender la demanda, y tirada cuando las cifras lo justifiquen.
 
-La matriz separa dos preguntas que suelen mezclarse: qué clase de imagen es y qué clase de cambio haces. En una imagen documental, el cambio de contenido compromete la confianza del lector. En una ilustración, el problema es sobre todo el derecho de su autor sobre la obra. La frontera entre técnico y contenido no siempre es nítida: un recorte que deja fuera a una persona puede cambiar lo que la foto cuenta.
+Si combinas, cuida la **coherencia**. Si las dos versiones tienen distinto formato, encuadernación o contenido, son productos distintos y pueden necesitar ISBN distintos según las reglas de la agencia. Si son el mismo producto fabricado en dos sitios, consulta esas mismas reglas. Usar un identificador que la plataforma te dio gratuitamente fuera de ella puede no estar permitido; lo viste en ISBN, ASIN, sello y ediciones.
 
-### Color: RGB, CMYK y grises
+![Matriz de cuatro cuadrantes que cruza la certeza de la demanda con la exigencia física del libro para orientar el modo de impresión](../../../assets/diagramas/clases/24-17-3.svg)
 
-**RGB** describe el color como mezcla de luz roja, verde y azul; es el modo de las pantallas. **CMYK** describe mezcla de tintas cian, magenta, amarillo y negro; es el de la impresión a color habitual. **Escala de grises** usa un solo canal de luminosidad.
+La matriz cruza lo que sabes de la demanda con lo que el libro exige materialmente. La esquina cómoda es la del libro simple con demanda incierta: empieza bajo demanda. La difícil es la del libro exigente con demanda incierta, donde conviene reunir pedidos antes de imprimir. La figura no sustituye la cuenta: dos libros del mismo cuadrante pueden tener presupuestos muy distintos.
 
-Hay colores de pantalla que las tintas no pueden reproducir: quedan fuera de la **gama** de la impresión. Al convertir, se sustituyen por otros cercanos, y los azules o verdes intensos suelen apagarse.
+### Cómo pedir una cotización que sirva
 
-La conversión a CMYK depende del **perfil**, que corresponde a una combinación de máquina, tinta y papel. No existe un CMYK universal. Muchas imprentas piden imágenes en RGB con perfil incrustado y convierten ellas; otras exigen CMYK con un perfil concreto. Pregunta antes de convertir, y si conviertes, hazlo al final, desde el maestro en RGB.
+Una cotización útil empieza por una pregunta útil. Si escribes «¿cuánto cuesta imprimir un libro?», recibirás una respuesta vaga o una lista de preguntas. Envía una ficha que no deje huecos. Este es un modelo ficticio:
 
-Photoshop permite trabajar y convertir a CMYK. En GIMP el soporte de CMYK ha sido históricamente limitado y ha ido cambiando: verifica en tu versión qué puede previsualizar y exportar. Si no alcanza, entrega en RGB o grises según acuerdo, o convierte con otra herramienta.
+> Libro en blanco y negro con cubierta a color. Formato cerrado 15 por 23 centímetros. 184 páginas interiores. Papel interior sin estucar de 80 gramos, color hueso. Cubierta en cartulina de 300 gramos con plastificado mate. Encuadernación fresada con adhesivo. Cantidades: 100, 150 y 300. Entrega en mi dirección. Indicar precio total con impuestos, plazo desde la aprobación de la prueba, coste de la prueba física y vigencia de la oferta.
 
-Para interior en una tinta, convierte a grises y ajusta el contraste **después** de convertir, porque dos colores distintos pueden volverse el mismo gris.
+Pide lo mismo a dos o tres proveedores. Pregunta además cuántos ejemplares de más o de menos pueden entregarte, porque en algunos presupuestos se admite una variación sobre la cantidad pedida que se factura; qué archivo necesitan y con qué sangrado; quién responde si el lote sale defectuoso y en qué plazo hay que reclamar; y cómo se paga, incluido el anticipo.
 
-### Enfoque
+El precio más bajo no es automáticamente la mejor oferta. Mira muestras de trabajos anteriores, abre uno de sus libros por la mitad y fíjate en si las páginas aguantan, si el texto está derecho y si la cubierta se curva. Una imprenta cercana que te permite revisar la prueba en persona puede valer una diferencia de precio.
 
-El remuestreo suaviza. Un enfoque ligero al final, sobre la versión ya en su tamaño de salida, recupera sensación de nitidez. No crea detalle y, en exceso, produce halos claros alrededor de los bordes. Aplícalo en la derivada, no en el maestro, porque cada tamaño pide un grado distinto.
+Si imprimes en otro país, suma transporte internacional, aranceles o impuestos de importación cuando existan, gestión de aduana y el riesgo del tipo de cambio. El presupuesto en otra moneda no es una cifra fija para ti hasta que pagas.
 
-### Formatos y compresión
+### Cuándo reimprimir
 
-**TIFF** admite compresión sin pérdida y es habitual para imprenta. **PNG** es sin pérdida y adecuado para capturas, gráficos y transparencias. **JPEG** comprime con pérdida: descarta información que el ojo nota menos; a calidad alta es apenas visible y a calidad baja aparecen bloques y halos. EPUB 3 admite como tipos de imagen básicos JPEG, PNG, GIF, SVG y, desde su versión 3.3, WebP, aunque conviene probar el comportamiento en los lectores a los que apuntas.
+La primera tirada no cierra la decisión. Fija antes un **punto de reposición**: el nivel de existencias en el que vuelves a decidir. Se calcula multiplicando la venta por semana por las semanas que tarda el proveedor y añadiendo un margen para retrasos y picos. Con una venta de 4 ejemplares por semana, un plazo de cuatro semanas y un margen de 8, el aviso salta cuando quedan 24.
 
-![Comparación entre la versión de una imagen para imprenta y la versión para libro digital en tamaño, color, formato y peso](../../../assets/diagramas/clases/24-17-2.svg)
+Avisar no obliga a reimprimir. En ese momento miras si las ventas se mantienen, si hay erratas que corregir, si el precio del papel cambió y si conviene ya pasar a bajo demanda lo que queda de vida del libro. Una segunda tirada de un libro cuya demanda se apaga es la forma más común de convertir un buen resultado en un sobrante.
 
-La comparación muestra que no hay una «mejor calidad» en abstracto, sino adecuación al destino. Para la versión digital, decide el ancho en píxeles según cómo se mostrará: una foto a ancho de pantalla rara vez necesita los miles de píxeles de un maestro. Las pantallas de alta densidad piden más que las antiguas, y el lector puede querer ampliar, así que deja margen sin exagerar. El esquema no cubre libros de diseño fijo con ampliación intensiva.
+### Financiar una tirada
 
-### Comprobar la imagen dentro del libro
+Si la tirada supera lo que puedes arriesgar, hay formas de repartir el riesgo: la **preventa** (cobras antes de imprimir y te obligas a entregar), el micromecenazgo, un auspicio de una institución o la compra anticipada de una cantidad por una organización. Cada una crea obligaciones: plazos, reembolsos, facturación y a veces reconocimiento público que no debe confundirse con control sobre el contenido. Escribe las condiciones antes de recibir dinero.
 
-Una imagen no está terminada cuando se ve bien en el editor, sino cuando funciona donde se va a leer. Son dos comprobaciones distintas.
+### Qué hacer con el sobrante
 
-En la maqueta, coloca la versión de imprenta al tamaño previsto y mira tres cosas. La primera, la resolución efectiva que indica el programa: confirma que tu cálculo era correcto y que nadie escaló el marco después. La segunda, la relación con la página: una foto oscura junto a texto ligero pesa más de lo que parecía aislada, y a veces pide aligerar las sombras o darle más aire. La tercera, el pie: que esté junto a su imagen, que identifique lo que se ve y que cite a quien corresponda.
-
-Después exporta el PDF y ábrelo fuera. Las opciones de exportación pueden volver a comprimir o reducir las imágenes sin que lo notes. Amplía una zona con detalle y compárala con tu derivada. Si ha perdido nitidez, revisa los ajustes de compresión y de reducción de resolución del exportador.
-
-En el libro digital, abre el EPUB en al menos dos lectores. Comprueba que la imagen no se sale de la pantalla en un teléfono, que no queda diminuta en una tableta, que el pie no se separa de ella en una página distinta y que se ve aceptable en modo oscuro y en una pantalla en grises. Activa la lectura en voz alta si tienes una a mano y escucha cómo se anuncia la imagen. Si oyes el nombre del archivo, falta el texto alternativo.
-
-Anota lo que viste en la ficha. Una frase como «probado en dos lectores; en el de tinta electrónica las sombras pierden detalle, aceptado» es suficiente y evita que alguien repita la misma investigación.
-
-### Cuando el original no alcanza
-
-A veces la cuenta dice que la imagen no puede ir al tamaño que quieres y no hay otra copia. No es un fracaso; es una decisión con varias salidas. Puedes publicarla más pequeña, que suele ser la mejor. Puedes acompañar la reducida con un detalle recortado solo si el detalle tiene píxeles suficientes para su propio tamaño. Puedes encargar un dibujo basado en ella, declarado como tal. O puedes publicarla grande y blanda, diciendo en el pie que se reproduce desde un original pequeño, cuando su valor testimonial lo justifique.
-
-Lo que no conviene es disimular. Un enfoque exagerado o una ampliación generativa producen una apariencia de calidad que engaña al lector y, si la imagen es un documento, también a quien investigue con tu libro en la mano.
-
-### Texto dentro de la imagen y texto alternativo
-
-No pongas texto importante dentro de la imagen si puede ir como texto del libro: un pie de foto compuesto se amplía, se busca y se lee en voz alta. En la versión digital, escribe **texto alternativo** que diga lo que la imagen aporta en ese punto. Para la foto de Carmen: «Un hombre con delantal sumerge mechas en un recipiente; detrás cuelgan velas en racimos». No digas «foto del abuelo», que no dice qué se ve; el parentesco puede ir en el pie.
+Toda tirada debe tener un plan para lo que no se venda en el plazo previsto: ferias, lotes para clubes de lectura, donación a bibliotecas que lo acepten, venta a precio reducido donde la ley lo permita, o conservar una reserva. Lo que no conviene es no pensar en ello y descubrirlo cuando hay que mudar las cajas.
 
 ## Ejemplo guiado
 
-El caso es inventado.
+Datos ficticios.
 
-**Paso 1. Original y ficha.** Carmen escanea la copia a 600 en color, guarda `cereria-original.tif` y abre una ficha: procedencia, álbum familiar; autor desconocido; quién la presta; permiso de la familia; daños observados.
+**Antes.** Luis razona: «Con 300 me sale a 3,33 en vez de 6,00. Ahorro 800,00. Encargo 300».
 
-**Paso 2. Evaluación.** El histograma muestra que faltan negros y blancos. La doblez toca la pared, no al hombre ni las velas.
+El «ahorro» supone que venderá los 300. Si no, parte del dinero está en cajas.
 
-**Paso 3. Maestro.** Duplica, endereza y recorta dejando margen. Añade un ajuste de niveles. Clona textura de pared sobre la doblez en una capa aparte. Guarda `cereria-maestro`.
+**Paso 1: indicios.** La presentación tiene 70 personas confirmadas. Una librería acepta 15 en consignación y otra 10 en firme. Hay 22 preventas pagadas, algunas de personas que irán a la presentación.
 
-**Antes y después.** Antes: blancos beis, negros grises, raya blanca diagonal en la esquina. Después: rango tonal completo sin sombras empastadas, esquina continua, grano conservado. No elimina el grano, porque forma parte de la copia.
+**Paso 2: escenarios de venta a doce meses.** Prudente: 90. Central: 150. Favorable: 260. Los justifica con lo anterior y marca como hipótesis lo que no es pedido.
 
-**Paso 4. Decisión de color.** El interior va a una tinta. Convierte a grises y reajusta el contraste.
+**Paso 3: opciones.** A, todo bajo demanda. B, tirada de 300. C, tirada de 100 (coste 600,00, 6,00 por ejemplar) y reposición según venta.
 
-**Paso 5. Versión imprenta.** La foto irá a 12 centímetros. Remuestrea, si hace falta, a unos 1.417 píxeles de ancho a 300 ppi, el valor que su imprenta ficticia ha confirmado. Enfoca levemente. Guarda `cereria-imprenta.tif`.
+**Paso 4: resultado con venta directa a 14,00**, sin contar otros costes. Con 90 vendidos: A deja 720,00; B deja 260,00; C deja 660,00 (90 por 14,00 menos 600,00). Con 150: A deja 1.200,00; B deja 1.100,00; C, si repone 50 bajo demanda, deja 2.100,00 menos 600,00 menos 300,00, es decir, 1.200,00. Con 260: A deja 2.080,00; B deja 2.640,00; C, con 160 bajo demanda, deja 3.640,00 menos 600,00 menos 960,00, es decir, 2.080,00.
 
-**Paso 6. Versión EPUB.** Desde el maestro, en RGB o grises según quiera el aspecto, reduce a 1.200 píxeles de ancho y guarda como JPEG de calidad alta. Mira el peso y la abre al 100 % para buscar artefactos.
+**Paso 5: lo que la cuenta no ve.** Las fotografías se ven mejor en la muestra de la imprenta que en la prueba bajo demanda. La librería en consignación no pide bajo demanda. Luis no tiene espacio para 300 libros en un lugar seco.
 
-**Paso 7. Comprobación.** Coloca la de imprenta en la maqueta: el panel de vínculos indica la resolución efectiva esperada. Abre la del EPUB en un lector con ampliación. Imprime la página en su impresora para ver las sombras, sabiendo que no sustituye una prueba de imprenta.
+**Paso 6: alternativa.** Pide a la imprenta precio por 150. Supón que responde 700,00 (coste fijo 400,00 más 150 por 2,00). Contra la bajo demanda equilibra en 117 ventas: 6,00 por N mayor que 700,00.
 
-**Ficha final.** Tamaño impreso, píxeles, ppi, modo de color, formato, calidad, correcciones, perfil, fecha y persona. Con ella, alguien puede rehacer ambas versiones desde el original.
+**Después.**
 
-### Segundo caso: un plano dibujado
+> Tirada de 150 para presentación, librerías y venta directa. Bajo demanda para envíos a otras ciudades, con el ISBN que corresponda según las reglas de mi agencia. Reimpresión solo si vendo 110 antes de seis meses. Sobrante a los doce meses: lote para el centro cultural.
 
-Carmen tiene además un plano del taller hecho por su tío con bolígrafo azul en una hoja cuadriculada. También es un caso inventado. El tratamiento es distinto del de la fotografía.
+No es la opción que maximiza el escenario favorable. Es la que aguanta el prudente y cumple la condición de calidad.
 
-Lo que importa en el plano son las líneas y los rótulos: dónde estaba la caldera, dónde los moldes. La cuadrícula es ruido. Escanea en color a densidad alta. Como el trazo es azul y la cuadrícula gris claro, mira los canales por separado: en alguno la cuadrícula casi desaparece y el trazo queda oscuro. Parte de ese canal, ajusta niveles hasta que el papel sea blanco y revisa que ninguna línea fina se haya cortado.
+**Paso 7: comprobar la opción elegida en los tres escenarios.** Con 90 vendidos, la tirada de 150 deja 560,00 (1.260,00 menos 700,00), algo menos que bajo demanda. Con 150 deja 1.400,00, más que cualquiera de las otras. Con 260, reponiendo 110 bajo demanda, deja 2.280,00 (3.640,00 menos 700,00 menos 660,00), menos que la tirada grande y más que las demás. En el escenario prudente Luis renuncia a 160,00 frente a no tirar nada: ese es el precio que acepta pagar por la calidad de las fotografías y por poder estar en la librería. Lo escribe así, para no descubrirlo después.
 
-Los rótulos manuscritos son apenas legibles al reducir el plano a media página. Hay dos opciones. Conservar la letra del tío y añadir en el pie una leyenda numerada con la transcripción, o borrar los rótulos y componerlos como texto. La primera respeta el documento; la segunda se lee mejor. Carmen conserva el dibujo y añade números pequeños en una capa aparte, con su leyenda compuesta debajo. Declara en el pie que los números fueron añadidos.
+**Seis meses después, en la ficción.** Luis ha vendido 104 ejemplares de la tirada, ha regalado 9 y le quedan 37. Su condición era vender 110 antes de reimprimir; no la cumple por poco y no reimprime todavía. La librería en consignación vendió 6 de 15 y devolvió 9, algo que su hoja inicial no contemplaba como regreso de existencias. Actualiza las columnas: vendidos, cedidos, en consignación y disponibles. Esa distinción le evita contar dos veces los mismos libros y le muestra que el disponible real es menor que lo que sugerían las cajas y la estantería de la librería juntas.
 
-El texto alternativo del plano no puede ser «plano del taller». Debe decir lo que alguien necesita saber: «Plano de una habitación rectangular; la caldera está al fondo a la izquierda, la mesa de moldes en el centro y la puerta a la calle en el lado corto derecho». Si hay más información, ofrécela en el texto del libro, donde todos la aprovechan.
+### Segundo caso: un catálogo que no puede parar
 
-Este plano también muestra un límite de la imagen rasterizada: si quisieras redibujarlo limpio y ampliable, lo harías con vectores, que es el tema de la clase siguiente.
+Una editorial ficticia tiene un manual que vende 30 ejemplares al mes todo el año. El equilibrio por producidos se supera de sobra y la demanda es estable: la tirada periódica conviene. El punto crítico es la reposición. Si la imprenta tarda cinco semanas, debe pedir cuando aún queden unos 35 ejemplares (lo que vende en cinco semanas), más un margen de seguridad. La clase Gestión de stock y reimpresiones desarrolla ese cálculo.
 
 ## Práctica
 
-**Materiales.** Una fotografía propia o de dominio público, con defectos si es posible; un escáner o el archivo original; GIMP o Photoshop con licencia legítima; una maqueta o un documento de prueba y un lector de EPUB.
+**Materiales:** hoja de cálculo, especificaciones de un libro, una calculadora de costes de un servicio bajo demanda (con fecha) y, si es posible, una cotización real de imprenta. Si no, usa cifras inventadas y decláralas.
 
-**Tiempo estimado.** Unas dos horas y media.
+**Tiempo estimado:** dos horas, sin contar la espera de cotizaciones.
 
-1. **Original y derechos (20 minutos).** Crea la carpeta `original/` y la ficha.
-2. **Cálculo (15 minutos).** Define tamaño impreso y calcula píxeles.
-3. **Maestro (50 minutos).** Recorte, tono y defectos en capas.
-4. **Derivada de imprenta (20 minutos).** Guarda `imagen-imprenta`.
-5. **Derivada digital (20 minutos).** Guarda `imagen-epub`.
-6. **Comprobación (20 minutos).** Colócalas, mídelas y amplíalas.
-7. **Ficha (15 minutos).** Completa `ficha-parametros.md` con texto alternativo.
+1. **Especificaciones (20 minutos).** En `especificaciones.md`: formato, páginas, papel, color, encuadernación, acabado, destino.
+2. **Presupuestos (20 minutos).** Registra bajo demanda y al menos tres cantidades de tirada, con fecha y condiciones.
+3. **Costes ocultos (20 minutos).** Lista y estima envío, almacén, merma, devoluciones y horas.
+4. **Cálculo (30 minutos).** En la hoja: coste total y medio por cantidad, equilibrio por producidos, equilibrio por vendidos para cada tirada.
+5. **Escenarios (20 minutos).** Tres ventas a doce meses con sus indicios, resultado de cada opción.
+6. **Decisión (10 minutos).** `equilibrio.md`: elección, condición de reimpresión y plan de sobrante.
 
-**Entregables.** Original intacto, maestro, dos derivadas y ficha.
+**Entregables:** `especificaciones.md`, la hoja y `equilibrio.md`.
 
 ## Ejercicios
 
-**1. La cuenta.** Calcula los píxeles para imprimir a 300 ppi una imagen de 8 por 10 centímetros.
+### 1. Coste medio
 
-*Criterio de aceptación:* muestra conversión y resultado.
+Coste fijo 600,00 y variable 1,50. Calcula el coste medio con 100, 400 y 1.000 ejemplares.
 
-*Solución comentada:* 8 cm son 3,15 pulgadas y 10 cm son 3,94; salen alrededor de 945 por 1.181 píxeles.
+**Criterio de aceptación:** las tres cifras y una frase sobre por qué la diferencia entre 400 y 1.000 es menor que entre 100 y 400.
 
-**2. Hasta dónde llega.** Un archivo mide 1.000 píxeles de ancho. ¿Qué ancho impreso da a 300 ppi?
+**Solución:** 7,50; 3,00; 2,10. La parte fija ya está muy repartida y el coste medio se acerca al variable, que no puede atravesar.
 
-*Criterio de aceptación:* respuesta en centímetros y alternativas si se quiere más grande.
+### 2. Los dos equilibrios
 
-*Pista:* divide, convierte y compara con la opción de pedir otro original.
+Bajo demanda 5,00; tirada de 200 con coste total de 750,00; precio 12,00. Calcula a partir de cuántos vendidos conviene la tirada.
 
-**3. Etiqueta frente a píxeles.** Cambia los ppi de un archivo con y sin remuestreo y compara dimensiones.
+**Criterio de aceptación:** planteas ambos resultados y redondeas hacia arriba.
 
-*Criterio de aceptación:* explicas por qué una operación no altera la imagen.
+**Solución:** bajo demanda deja 7,00 por N; tirada, 12,00 por N menos 750,00. La tirada gana cuando 5,00 por N supera 750,00, es decir, con más de 150. Con 150 empatan; desde 151 conviene la tirada.
 
-**4. Compresión.** Guarda una misma imagen en JPEG a calidad alta y baja. Amplía y compara peso y defectos.
+### 3. Con librería
 
-*Criterio de aceptación:* tabla con peso y defectos observados.
+En el ejercicio anterior, la venta es en librería con descuento del 40 por ciento. Recalcula y compara.
 
-*Pista:* mira bordes con texto y cielos lisos.
+**Pista:** el ingreso por ejemplar es 7,20. Observa que el descuento afecta por igual a ambas opciones en el ingreso, así que el equilibrio entre ellas no cambia, pero el resultado de cada una sí: bajo demanda deja 2,20 por ejemplar.
 
-**5. Alternativo.** Escribe tres textos alternativos para la misma foto en tres contextos: oficios, moda, historia familiar.
+**Criterio de aceptación:** explicas por qué el punto de equilibrio se mantiene y por qué aun así la decisión puede cambiar (consignación, devoluciones, si la librería pide bajo demanda).
 
-*Criterio de aceptación:* cada uno destaca lo relevante para su contexto sin inventar.
+### 4. Costes que faltan
 
-*Solución comentada:* cambia el foco: la técnica, la ropa, la persona. Si no sabes quién es, no lo digas.
+Revisa un presupuesto inventado que solo dice «200 libros: 700,00» y escribe las preguntas que harías.
 
-**6. Frontera documental.** Describe tres cambios y sitúalos en la matriz.
+**Criterio de aceptación:** al menos ocho preguntas que cambien el precio o el producto.
 
-*Criterio de aceptación:* indicas qué declararías en el pie o la nota.
+### 5. Plan mixto
 
-**7. Umbral.** Escanea un dibujo a lápiz o tinta propio y prueba tres umbrales distintos.
+Diseña para un título un reparto entre tirada y bajo demanda.
 
-*Criterio de aceptación:* comparas los tres ampliados y al tamaño impreso, señalas qué líneas se pierden y justificas tu elección, incluida la de no usar umbral.
+**Criterio de aceptación:** cada canal tiene un solo origen, se resuelve el identificador y hay condición de reimpresión.
 
-*Pista:* un trazo a lápiz con presión variable suele perder los finales suaves; puede convenir dejarlo en grises.
+**Solución comentada:** el error habitual es vender el mismo libro en la misma tienda desde dos orígenes; decide quién alimenta cada tienda antes de imprimir.
+
+### 6. Punto de reposición
+
+Vendes 6 ejemplares por semana, la imprenta tarda cinco semanas y quieres un margen de dos semanas de venta. ¿Cuándo debes volver a decidir?
+
+**Criterio de aceptación:** das la cifra y nombras dos cosas que revisarías antes de pedir.
+
+**Solución:** 6 por 5 son 30, más 12 de margen: 42. Antes de pedir conviene revisar si la venta semanal sigue siendo de 6 y si hay correcciones pendientes en el archivo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Foto borrosa impresa | Pocos píxeles para el tamaño | Original mayor o tamaño menor |
-| Pixelada pese a «300 ppi» | Se cambió solo la etiqueta o se amplió | Calcular píxeles reales |
-| Original perdido | Se guardó encima | Carpeta de originales intacta |
-| Sombras empastadas | Contraste excesivo o ganancia de punto | Suavizar sombras y pedir prueba |
-| Colores apagados | Conversión a cuatricromía no prevista | Previsualizar con el perfil acordado |
-| Bloques y halos | JPEG recomprimido o calidad baja | Derivar desde el maestro |
-| EPUB muy pesado | Se usó la versión de imprenta | Versión propia para pantalla |
+| Cajas sin vender | Se calculó con ejemplares producidos como si fueran vendidos | Calcular equilibrio por vendidos |
+| Margen negativo en librería | No se incluyó el descuento | Simular cada canal |
+| Presupuestos imposibles de comparar | Especificaciones distintas | Enviar la misma ficha a todos |
+| Libros dañados | Almacén húmedo o sin protección | Prever espacio y embalaje |
+| Presentación sin libros | Pedido tardío | Fechas con margen y compromiso escrito |
+| Toda la tirada con errata | Sin prueba física | Aprobar una prueba antes de imprimir |
 
-El más irreversible es sobrescribir el original. No hay ajuste que devuelva los píxeles perdidos, y con una fotografía familiar prestada puede no haber segunda oportunidad. La carpeta intacta y la copia de seguridad son el control más barato de todo el bloque.
+Los dos errores que más dinero cuestan son el primero y el último, y ambos tienen remedio barato: una columna más en la hoja y una prueba antes de la orden definitiva.
 
-El segundo es editar mirando solo al 25 %. A esa escala no se ven ni los halos ni los parches clonados repetidos. Revisa al 100 % y también a tamaño impreso.
+Desconfía de ti cuando el descenso del coste por unidad te empuje a pedir más. La cuenta que importa es el dinero que sale hoy y el que volverá, no la cifra bonita por ejemplar.
 
 ## Autoevaluación
 
-**1. ¿Cuántos píxeles de ancho pide una imagen de 10 cm a 300 ppi?**
+**1. ¿Por qué el coste medio de una tirada baja al aumentar la cantidad?**
 
 <details><summary>Respuesta</summary>
 
-Unos 1.181: diez entre 2,54 son 3,94 pulgadas, por 300.
+Porque el coste fijo de preparación se divide entre más ejemplares. El coste variable de cada uno no baja por esa razón, así que el promedio se acerca a él sin atravesarlo.
 
 </details>
 
-**2. ¿Por qué ampliar no recupera detalle?**
+**2. ¿En qué se diferencian los dos puntos de equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-Porque los píxeles nuevos se calculan a partir de los existentes o se generan por un modelo; no proceden de la escena fotografiada.
+El de producidos compara el coste de fabricar N libros que se usarán. El de vendidos parte de una tirada ya pagada y pregunta cuántos hay que vender para superar la alternativa de imprimir solo lo vendido. El segundo suele ser mayor.
 
 </details>
 
-**3. ¿Qué ventaja tiene un ajuste en capa aparte?**
+**3. ¿Cuándo basta el equilibrio por producidos?**
 
 <details><summary>Respuesta</summary>
 
-Puede modificarse o quitarse después y deja constancia de lo hecho.
+Cuando la cantidad es segura, por ejemplo un pedido en firme o pagado, o una entrega acordada a una institución.
 
 </details>
 
-**4. ¿Por qué no hay un único CMYK?**
+**4. Nombra cuatro costes ocultos de una tirada.**
 
 <details><summary>Respuesta</summary>
 
-Porque la conversión depende de la combinación de máquina, tinta y papel descrita en un perfil.
+Envío desde la imprenta, almacenamiento, merma, capital inmovilizado; también obsolescencia, devoluciones y tiempo de gestión.
 
 </details>
 
-**5. ¿Cuándo usar PNG en vez de JPEG?**
+**5. ¿Qué puede hacer que elijas tirada aunque las cifras estén empatadas?**
 
 <details><summary>Respuesta</summary>
 
-Con capturas, gráficos de bordes duros, texto o transparencia, donde la compresión con pérdida se nota.
+La calidad de reproducción, un formato o acabado no disponible bajo demanda, las condiciones de compra de las librerías o la necesidad de un lote homogéneo.
 
 </details>
 
-**6. ¿Qué debe llevar la ficha de parámetros?**
+**6. ¿Y bajo demanda aunque la tirada parezca más barata?**
 
 <details><summary>Respuesta</summary>
 
-Procedencia y permiso, tamaño y píxeles, modo y perfil, formato y calidad, correcciones, fecha y responsable.
+Una demanda muy incierta, un contenido que cambiará pronto, falta de espacio o de dinero para inmovilizar y lectores dispersos a quienes habría que enviar uno a uno.
 
 </details>
 
-**7. ¿Cuándo una corrección deja de ser técnica?**
+**7. ¿Qué es la consignación y quién asume el riesgo?**
 
 <details><summary>Respuesta</summary>
 
-Cuando cambia lo que la imagen afirma que ocurrió o estaba presente: añadir, quitar o combinar elementos.
+La librería exhibe los libros y paga los vendidos, devolviendo el resto. El riesgo de no venta y de deterioro sigue en buena parte en quien publica, según lo acordado.
 
 </details>
 
@@ -368,77 +362,69 @@ Cuando cambia lo que la imagen afirma que ocurrió o estaba presente: añadir, q
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| píxel | pixel | Unidad mínima de una imagen rasterizada |
-| ppi | pixels per inch | Densidad de píxeles al tamaño mostrado |
-| remuestreo | resampling | Cálculo de un nuevo número de píxeles |
-| histograma | histogram | Gráfico de distribución de luminosidad |
-| capa de ajuste | adjustment layer | Corrección que se aplica sin alterar la imagen base |
-| gama | gamut | Conjunto de colores reproducibles por un dispositivo |
-| perfil de color | color profile | Descripción del comportamiento de color de un dispositivo |
-| ganancia de punto | dot gain | Expansión de la tinta que oscurece la impresión |
-| compresión con pérdida | lossy compression | Reducción de tamaño que descarta información |
+| Impresión bajo demanda | Print on demand | Fabricar ejemplares a medida que se piden |
+| Tirada | Print run | Cantidad de ejemplares impresos en un mismo encargo |
+| Offset | Offset printing | Impresión con planchas, con preparación fija y bajo coste por unidad en volumen |
+| Coste fijo | Fixed cost | Coste que no depende de la cantidad |
+| Coste variable | Variable cost | Coste que aumenta con cada unidad |
+| Punto de equilibrio | Break-even point | Cantidad en la que dos opciones o ingreso y coste se igualan |
+| Merma | Spoilage | Ejemplares perdidos, dañados o no vendibles |
+| Consignación | Consignment | Entrega para la venta con pago solo de lo vendido |
+| Capital inmovilizado | Tied-up capital | Dinero convertido en existencias aún no vendidas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros.
+**Artefacto:** hoja de cálculo y `equilibrio.md`.
 
-Lista de verificación:
+- [ ] Especificaciones idénticas para todas las cotizaciones.
+- [ ] Costes fijos, variables y ocultos separados.
+- [ ] Ambos puntos de equilibrio calculados con fórmulas visibles.
+- [ ] Tres escenarios de venta con sus indicios.
+- [ ] Condiciones de librería consideradas si hay ese canal.
+- [ ] Decisión, condición de reimpresión y plan de sobrante.
 
-- Existe el original sin modificar.
-- El cálculo de píxeles figura y coincide con la derivada.
-- Las dos derivadas salen del maestro.
-- El modo de color responde a un acuerdo o está marcado como pendiente.
-- La ficha incluye permisos, correcciones y texto alternativo.
-- Se revisó al 100 % y en el destino.
-
-Rúbrica:
-
-- **Insuficiente:** una sola versión, sin original o sin parámetros.
-- **Suficiente:** dos versiones adecuadas y ficha completa.
-- **Sólido:** además, decisiones documentales razonadas y proceso reproducible por otra persona.
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Solo compara precio por unidad |
+| Suficiente | Equilibrios y escenarios correctos con decisión |
+| Sólido | Además, costes ocultos, canal, calidad y plan de sobrante |
 
 ## Límites
 
-No se cubre fotografía, calibración profesional ni retoque avanzado. Las cifras de densidad son referencias habituales, no requisitos universales; manda la especificación del destino. La calidad final en papel solo la demuestra una prueba impresa.
+Las cifras son inventadas y no reflejan precios de ningún país ni proveedor; pide cotizaciones y anota la fecha. No se desarrolla la gestión de stock de un catálogo, ni la elección técnica de papel y encuadernación, que tienen sus propias clases. Precio fijo, facturación, impuestos y contratos de consignación dependen de la ley aplicable; no es asesoría legal ni financiera.
 
-Las herramientas con IA que rellenan, amplían o colorean generan contenido que no estaba en la foto. En un libro documental evítalo o decláralo claramente, y no subas fotografías de personas a servicios externos sin consentimiento.
-
-En derechos, poseer la copia en papel no equivale a ser titular de los derechos sobre la imagen; la situación depende de la ley aplicable y no es asesoría legal. En ética, considera a las personas retratadas y a sus familias.
+Si usas inteligencia artificial para armar la hoja, verifica las fórmulas con un caso que puedas calcular a mano. En ética y sostenibilidad, imprimir de más consume papel y energía que acaban en desperdicio; imprimir de uno en uno y enviar lejos también tiene huella, y no hay una respuesta universal. En accesibilidad, el papel no sirve a todos los lectores: mantén una edición digital accesible.
 
 ### Preguntas frecuentes
 
-**¿Sirve una foto del móvil de una copia en papel?** A veces, si no hay otra opción, con luz difusa y sin reflejos. Un escaneo suele ser más regular.
+**¿Cuál es la tirada mínima que vale la pena?** No hay una universal: sale de tu cotización y de tu equilibrio.
 
-**¿A qué densidad debo escanear?** A la que dé los píxeles que necesitas tras el recorte, con margen. Para una copia pequeña que quieres ampliar, la densidad sube en la misma proporción que la ampliación: doblar el tamaño impreso pide doblar la densidad de escaneo. Más allá del detalle que la copia contiene, solo obtienes archivos grandes con el mismo contenido.
+**¿Puedo empezar bajo demanda y luego hacer tirada?** Sí, si las condiciones de tus identificadores y contratos lo permiten.
 
-**¿Puedo usar imágenes generadas por IA para rellenar huecos?** No en un libro que documenta hechos sin declararlo, porque el lector supondrá que son testimonios. Si las usas como ilustración, identifícalas como tales, registra la herramienta y revisa las condiciones de uso vigentes.
-
-**¿Debo colorear una foto antigua?** Es una intervención de contenido. Si lo haces, dilo en el pie y conserva la versión original.
-
-**¿Qué hago con una foto en la que aparece alguien que no puedo identificar?** Publica la duda como duda. Puedes escribir que la persona no ha sido identificada y ofrecer una vía de contacto para quien la reconozca. No le pongas un nombre por parecido, porque un pie impreso se repite después como si fuera un dato comprobado.
+**¿La tirada garantiza mejor calidad?** No la garantiza; permite especificar y controlar más. Una tirada mal supervisada puede salir peor.
 
 ## Fuentes
 
-- Documentación oficial de GIMP. Respalda capas, niveles, curvas y exportación. (ficha confirmada: https://docs.gimp.org/; consultada el 2026-12-25; contenido no consultado).
-- Documentación oficial de Adobe Photoshop. Respalda capas de ajuste, remuestreo y conversión de color. (verificada: https://helpx.adobe.com/photoshop/desktop.html; consultada el 2026-12-25).
-- W3C, EPUB 3.3. Respalda los tipos de imagen admitidos. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda el texto alternativo. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
-- Bruce Fraser, Chris Murphy y Fred Bunting, Real World Color Management. Respalda perfiles y conversión de color. (ficha confirmada: https://lccn.loc.gov/2004559374; consultada el 2026-12-25; contenido no consultado).
-- ISO 12647, control de procesos de impresión. Respalda que la reproducción depende de condiciones de impresión definidas. (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
+- Manuales y guías de especificaciones de la imprenta o servicio elegido. Qué respalda: escalones de precio, formatos, papeles y tolerancias reales. (sin confirmar: es una remisión genérica a la documentación que elija el lector, no una fuente concreta).
+- Amazon Kindle Direct Publishing, ayuda oficial sobre costes de impresión de tapa blanda y tapa dura. Qué respalda: cómo se calcula el coste bajo demanda en ese servicio. (verificada: https://kdp.amazon.com/en_US/help/topic/G201834340 , https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H; consultada el 2026-12-25).
+- IngramSpark, calculadora y guía oficial de publicación. Qué respalda: costes, descuento comercial y devoluciones bajo demanda. (verificada: https://www.ingramspark.com/pricing , https://www.ingramspark.com/blog/making-your-book-returnable; consultada el 2026-12-25).
+- ISO 12647, control de procesos de reproducción gráfica. Qué respalda: que la calidad de impresión puede especificarse y medirse. (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Thomas Woll, Publishing for Profit, Chicago Review Press. Qué respalda: análisis de costes, tiradas e inventario en editoriales pequeñas. (ficha confirmada: https://lccn.loc.gov/2003270597; consultada el 2026-12-25; contenido no consultado).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: cuándo dos versiones son productos distintos. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Se relaciona con Ilustraciones, figuras y permisos, donde se trata quién puede autorizar una imagen, y con Adobe InDesign, donde se colocan y se comprueba su resolución efectiva. Se enlaza con Pruebas de color y ploteado para confirmar el resultado en papel.
+Amplía Paperback y POD, Hardcover y POD y Precio, impresión y regalías, y usa la vía de librerías vista en IngramSpark. Se continúa en Gestión de stock y reimpresiones, de Cadena de suministro, distribución y ventas.
 
-La siguiente, Illustrator, Inkscape y vectores, presenta la otra gran familia gráfica: dibujos descritos por trazos, que no dependen de una rejilla y que para diagramas, mapas y logotipos resuelven problemas que aquí no tenían solución.
+El siguiente paso es Pruebas físicas y QA. Elijas lo que elijas, antes de vender o de ordenar cientos de ejemplares tienes que sostener uno en la mano y comprobar que es el libro que diseñaste.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.16](../../24/16/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.18 →](../../24/18/README.md)**
+**[← Clase 24.16](../../24/16/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.18 →](../../24/18/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

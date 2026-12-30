@@ -1,354 +1,337 @@
 <div align="center">
 
-# 📗 Clase 31.14 — Subtitulado y adaptación cultural
+# 📗 Clase 31.14 — Indexación automática y asistida
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 14 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 14 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.13](../../31/13/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.15 →](../../31/15/README.md)**
+**[← Clase 31.13](../../31/13/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.15 →](../../31/15/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-De las clases del bloque traes el hábito de decidir qué sobrevive en una traducción y de anotar el costo de cada decisión. De Localización de libros: más allá de traducir traes la lista de elementos localizables: referencias, unidades, imágenes, tono. En esta clase las aplicas a un medio donde el tiempo y el espacio son duros: el vídeo subtitulado, y también la viñeta y el texto gráfico, donde el globo tiene el tamaño que tiene. No hace falta que sepas editar vídeo; sí que puedas reproducir un clip y anotar tiempos.
+En la clase Indexación de libros: índices analíticos construiste a mano el índice de un capítulo: leíste, marcaste pasajes, nombraste conceptos, agrupaste variantes y verificaste páginas. Guarda ese archivo y tu hoja de marcas, porque hoy van a ser la vara de medir.
 
-El caso conductor es el de Hugo Lanza, personaje inventado. La editorial donde trabaja prepara un tráiler de un libro ilustrado y una entrevista de un minuto con la autora, hablada en inglés, para su público en español. Hugo transcribe todo, lo traduce con cuidado y lo pega como subtítulos. Cuando ve el resultado, no se puede leer: hay tres líneas en pantalla, algunas duran medio segundo y una broma sobre un programa de televisión que nadie de su público conoce deja al espectador en silencio. Hugo tradujo las palabras y olvidó el reloj.
+No necesitas saber programar. Basta con que puedas abrir un archivo de texto, usar una hoja de cálculo y, si quieres ir más allá, pedir a un programa de tu elección que te proponga una lista de términos. Si no puedes o no quieres usar ningún programa de pago, la práctica incluye un camino sin ellos.
 
-Vas a producir dos archivos: `clip-subtitulado.srt`, con los subtítulos de un clip de un minuto, y `adaptaciones.md`, con tus criterios de síntesis y una lista de las adaptaciones culturales con su razón.
+El caso conductor es ficticio y continúa el anterior. Nieves, la editora de Ediciones Marjal, recibe de un proveedor la oferta de un índice «generado en minutos» para «La imprenta en los pueblos de la sierra». La autora, Pilar Ocampo, está encantada porque la lista trae doscientas entradas. Nieves quiere saber cuánto sirve antes de aceptarla y cuánto trabajo quedará después.
+
+Vas a producir `comparacion-indices.md`: la comparación entre un índice automático y uno manual del mismo texto, con las diferencias contadas, clasificadas y explicadas, y una decisión sobre cómo usar la herramienta.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar por qué subtitular exige condensar y qué elementos se conservan primero.
-2. Segmentar y temporizar subtítulos de manera legible, con criterios declarados.
-3. Calcular la velocidad de lectura de un subtítulo y ajustar lo que la exceda.
-4. Distinguir subtítulos para personas oyentes de subtítulos para personas sordas o con dificultades auditivas.
-5. Decidir cuándo mantener, explicar, sustituir u omitir una referencia cultural.
-6. Revisar un clip terminado detectando errores que no se ven en el archivo de texto.
+1. Describir qué hace un sistema de extracción de términos y de reconocimiento de nombres, sin atribuirle comprensión que no tiene.
+2. Distinguir ruido, silencio, variantes sin unir y errores de localizador en una propuesta automática.
+3. Calcular precisión y exhaustividad frente a una referencia humana y explicar qué no miden.
+4. Diseñar un flujo de trabajo asistido con puntos de control y responsables.
+5. Redactar la declaración de uso de la herramienta y decidir qué textos pueden enviarse a un servicio externo.
+6. Comprobar localizadores y referencias de un índice mediante reglas simples.
 
 ## Por qué importa
 
-El contenido audiovisual y gráfico acompaña cada vez más a los libros: tráileres, entrevistas, clases, adaptaciones, webcómics. Un libro bien traducido presentado con subtítulos ilegibles transmite descuido. Y el problema no es solo de imagen: para muchas personas, los subtítulos son la única vía de acceso al sonido.
+Indizar consume horas y las editoriales buscan ahorrarlas. La promesa de hacerlo en minutos es atractiva y en parte cierta: un programa recorre cientos de páginas sin cansarse, no olvida una palabra y ordena en segundos. El problema es que aquello que parece un índice puede no serlo, y el fallo no salta a la vista. Una lista larga, alfabetizada y con números tiene aspecto de trabajo terminado.
+
+Quien publica responde por lo que imprime. Si una persona usa el índice de un libro de historia local y llega a páginas que solo nombran de paso lo que buscaba, o si no llega a lo que sí se trataba, no culpa al programa: culpa al libro. Saber evaluar estas propuestas es la diferencia entre ahorrar trabajo y trasladar el coste al lector.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tiempo de lectura | Se lee en la ventana que dura la imagen | Sin tiempo no hay comprensión |
-| Condensación | Se conserva sentido con menos palabras | El habla es más rápida que la lectura |
-| Segmentación | Se cortan líneas por unidades de sentido | El ojo lee por grupos |
-| Accesibilidad | Se describe lo sonoro relevante | Incluye a quien no oye |
-| Adaptación cultural | Se ajusta lo que el público no reconoce | Conserva el efecto |
+| Extracción | Se cuentan y puntúan cadenas y frases | No equivale a entender de qué trata un pasaje |
+| Nombres | El sistema detecta posibles personas y lugares | Confunde homónimos y categorías |
+| Métricas | Precisión y exhaustividad frente a una referencia | Permiten discutir con cifras y no con impresiones |
+| Revisión | Una persona decide con el texto delante | Es donde se crea la calidad |
+| Privacidad | El texto puede salir de tu control | Un original inédito es sensible |
+| Declaración | Se registra qué se usó y cómo | Permite responder por el resultado |
 
 ## La idea, paso a paso
 
-### Leer mientras miras
+### Qué hace la máquina y qué no
 
-El espectador hace tres cosas a la vez: mira la imagen, escucha o intenta escuchar y lee. Cada subtítulo compite por atención con la escena. Por eso el objetivo no es transcribir todo lo que se dice, sino entregar, en el tiempo disponible, lo que se necesita para entender y sentir la escena.
+Cuando un programa «hace un índice», suele combinar varias operaciones. Primero extrae el texto del archivo y lo parte en unidades: páginas, frases, palabras. Después busca **candidatos**: palabras o frases que podrían merecer una entrada. Más tarde los puntúa y los filtra, a veces agrupa formas parecidas y, por último, anota en qué páginas aparece cada uno.
 
-Esto explica por qué la síntesis no es traición. El habla espontánea tiene muletillas, repeticiones, reformulaciones y frases sin terminar. La imagen y el tono de voz ya comunican parte de la información. Un subtítulo que reproduce cada «bueno, o sea, yo diría que» obliga a leer mucho para saber poco.
+Ninguno de esos pasos equivale a la pregunta de la clase anterior: ¿encontraría algo útil quien llegue aquí? El programa sabe que una cadena aparece en la página 57; no sabe si allí se explica, se menciona, se niega o se usa como metáfora.
 
-Contraejemplo: condensar hasta borrar la personalidad. Si un personaje habla con rodeos porque está nervioso, eliminar todos sus titubeos cambia quién es. La regla es conservar lo que tiene función y quitar lo que no. Para saberlo, necesitas ver la escena.
+![Secuencia de cinco pasos de un sistema automático: preparar el texto, extraer candidatos, puntuarlos, agrupar variantes y revisar por una persona](../../../assets/diagramas/clases/31-14-1.svg)
 
-### Los parámetros y de dónde salen
+La secuencia de la figura muestra que la revisión humana no es un añadido final optativo, sino el paso donde aparece el criterio. La conclusión que sostiene es que el valor de una propuesta se mide por el trabajo que ahorra después de revisarla, no por su tamaño. Deja de valer como descripción de cualquier producto concreto: hay sistemas que usan modelos de lenguaje y no separan claramente las etapas. En ellos conviene ser todavía más exigente, porque no se ve cómo decidieron.
 
-El subtitulado trabaja con límites: cuántos caracteres por línea, cuántas líneas, cuánto dura cada subtítulo, cuántos caracteres por segundo se pueden leer. No hay un único número universal; cada cliente, emisora o plataforma fija los suyos, y conviene pedirlos por escrito antes de empezar.
+### Extracción por frecuencia y sus límites
 
-Como ejemplo real de una guía pública, la de Netflix para español establece un máximo de 42 caracteres por línea y dos líneas, con una velocidad de lectura de hasta 17 caracteres por segundo en programas para adultos y 13 en programas infantiles. Su guía general indica una duración mínima de cinco sextos de segundo y máxima de siete segundos por subtítulo. Son reglas de esa plataforma en la fecha consultada, no leyes de la lectura; verifica vigencia y usa las del cliente que tengas. Te sirven como punto de partida razonado para practicar.
+El método más sencillo cuenta cuántas veces aparece cada palabra o frase y se queda con las más frecuentes, después de quitar palabras funcionales como artículos y preposiciones. Es transparente y barato, y falla de forma previsible.
 
-Los números no sustituyen el juicio. Un subtítulo que cumple el límite pero parte un nombre de su apellido sigue siendo malo.
+En un libro sobre imprentas, «imprenta» aparecerá centenares de veces y encabezará la lista, pero es el tema del libro y no orienta. «Imprimir», «impreso» e «impresores» se contarán por separado si el programa no reduce las palabras a una forma base. Un concepto tratado en un solo pasaje decisivo, como la primera multa impuesta a un taller, puede no aparecer jamás en el umbral.
 
-### Calcular la velocidad de lectura
+Una mejora habitual pondera las palabras que son frecuentes en un capítulo y raras en los demás: así destaca lo característico de cada parte. Ayuda, y sigue siendo una medida de distribución de palabras, no de sentido. Un capítulo que cuenta una anécdota sobre un carro y una mula puede puntuar altísimo esas palabras sin que nadie vaya a buscarlas.
 
-La velocidad en caracteres por segundo se calcula dividiendo los caracteres del subtítulo, incluidos espacios y puntuación según la convención que hayas declarado, entre su duración en segundos.
+### Detección de nombres
 
-Ejemplo ficticio. El subtítulo «No pensé que fuera a quedarme tanto tiempo.» tiene 43 caracteres. Si dura 2 segundos, la velocidad es 21,5 caracteres por segundo: demasiado para un límite de 17. Tienes dos caminos: alargar la duración, si la imagen lo permite, hasta al menos 2,6 segundos; o condensar. «No creí que me quedaría tanto.» tiene 30 caracteres y en 2 segundos da 15. Elegiste el segundo camino porque el plano cambia a los 2 segundos.
+El **reconocimiento de entidades nombradas** intenta localizar y clasificar nombres de personas, lugares y organizaciones. Es útil porque en un libro de historia los nombres propios son muchos y es fácil olvidar alguno. Los errores son de varios tipos.
 
-Observa que la condensación conserva la idea de sorpresa ante la duración. Si escribieras «No creí quedarme», perderías «tanto tiempo», que era el punto.
+Un apellido que coincide con un nombre común, como «Peña» o «Prado», puede clasificarse mal. Un nombre de imprenta puede tomarse por persona. «Madrid» puede referirse al lugar, a una institución que actúa desde allí o a un apellido. Y dos personas distintas con el mismo nombre quedarán fundidas en una sola entrada.
 
-### Segmentar: dónde cortar
+El ejemplo de la descripción del bloque es un buen recordatorio: un programa propone «Madrid» veinte veces cuando solo en tres pasajes el lugar es relevante. El dato importante no es que veinte sea muchas, sino que el programa no puede separar las tres de las diecisiete sin que alguien lea.
 
-La segmentación decide qué va en cada línea y en cada subtítulo. La regla general es cortar en los límites naturales de la frase: después de la puntuación, antes de una conjunción, entre sujeto y predicado cuando es posible. Lo que conviene evitar es separar artículo y sustantivo, preposición y su término, verbo auxiliar y principal, nombre y apellido.
+### Variantes y agrupación
 
-Antes: «La semana pasada conocí a la / profesora que me enseñó a escribir.» Después: «La semana pasada conocí / a la profesora que me enseñó a escribir.» La segunda línea tiene 40 caracteres y está dentro del límite; la primera dejaba un artículo colgado.
+Agrupar es decidir que «la viuda Ferrán», «doña Remedios Ferrán» y «Ferrán» son la misma persona. Las reglas automáticas unen formas que se parecen por escrito, con dos riesgos opuestos. Pueden unir lo que es distinto, como padre e hijo con el mismo nombre, y pueden separar lo que es lo mismo, como un apodo y un nombre civil que no se parecen.
 
-Cuando hay dos hablantes en un mismo subtítulo, se indica con un guion por cada uno, con las convenciones que pida el cliente. En la guía citada, el guion va seguido de un espacio y solo hay un hablante por línea.
+El control de autoridades que estudiaste tiene aquí un papel inesperado: un pequeño archivo de **formas preferidas y variantes** preparado antes de pasar el texto por el programa reduce mucho el trabajo posterior. Es barato de hacer y se reutiliza en la segunda edición.
 
-![Secuencia de cinco pasos para crear un subtítulo: ver y entender la escena, segmentar, condensar, temporizar y revisar viendo el vídeo](../../../assets/diagramas/clases/31-14-1.svg)
+### Modelos de lenguaje: fluidez que no es verificación
 
-El flujo muestra por qué no basta con traducir una transcripción: primero entiendes la escena, después decides los cortes y solo al final compruebas viendo. La flecha es simplificada; en la práctica vuelves atrás muchas veces, sobre todo entre condensar y temporizar.
+Algunos servicios generan el índice completo pidiendo a un modelo de lenguaje que lo redacte. El resultado puede parecer muy natural, con subencabezamientos bien escritos. Esa naturalidad es el riesgo. Un modelo puede proponer un subencabezamiento que suena lógico y no corresponde a nada del texto, o asignar una página que no contiene lo descrito, o mezclar conocimiento general con lo que dice el libro.
 
-### Temporizar
+Por eso no basta con leer la lista y asentir. Cada entrada de un índice generado así necesita comprobarse contra la página, igual que una cita. Si el texto es largo y el sistema no conserva de dónde salió cada dato, la auditoría puede costar más que indizar.
 
-La entrada del subtítulo debe coincidir con el comienzo del habla o ligeramente después, y la salida, con un tiempo razonable de lectura que no invada la siguiente intervención. Importan también los cambios de plano: un subtítulo que se mantiene a través de un corte puede hacer que el espectador lo relea. Muchos programas permiten ajustar a los fotogramas; en una práctica, basta con décimas de segundo.
+Recuerda además que la inteligencia artificial no es una fuente primaria. Puede sugerir; no puede certificar.
 
-El formato **SRT** es de los más sencillos para practicar: un número, la línea de tiempo de entrada y salida, el texto y una línea en blanco. No guarda estilos complejos ni posiciones finas. Existen otros formatos, como WebVTT, pensado para la web, o formatos basados en XML para entornos profesionales. Pide siempre el formato que requiere el destino.
+### Tres modos de usar la herramienta
 
-### Cambios de plano, silencios y ritmo
+![Comparación de tres modos: generar el índice completo, proponer candidatos para una persona y verificar un índice ya hecho](../../../assets/diagramas/clases/31-14-3.svg)
 
-La temporización no es solo aritmética. El cine y el vídeo tienen un ritmo propio de montaje, y el subtítulo debe respetarlo. Cuando un texto permanece en pantalla mientras la imagen salta a otro plano, muchos espectadores vuelven a leerlo desde el principio, como si fuera nuevo. Por eso es habitual intentar que la salida coincida con el corte o quede claramente antes o después, según la norma del cliente.
+La comparación de la figura distingue tres usos con distinto reparto de la responsabilidad. La conclusión es que el segundo y el tercero suelen dar mejor relación entre ahorro y control, porque la persona conserva la decisión y el programa hace lo que hace bien: recorrer sin cansarse. Deja de valer como regla universal. En un catálogo de piezas o en un manual muy regular, con términos definidos y repetitivos, una generación automática revisada por muestreo puede ser razonable. Lo que no cambia es que alguien define la regla y comprueba que se cumple.
 
-Los silencios también dicen cosas. Si un personaje tarda dos segundos antes de confesar algo, adelantar el subtítulo con la confesión destruye el suspense: el espectador la lee antes de oírla. En esos casos, divide el texto y deja que la segunda parte aparezca cuando se pronuncia. La regla puede formularse así: el subtítulo no debe saber más que la escena en ese momento.
+### Medir: precisión y exhaustividad
 
-El caso contrario son los diálogos muy rápidos. Cuando dos personas se pisan las frases, no hay tiempo para todo. Elige la línea que hace avanzar la escena, conserva quién dice qué y omite las interjecciones. Si las dos líneas importan, usa un subtítulo de dos hablantes con guiones.
+Para comparar una propuesta con un índice de referencia se usan dos medidas. La **precisión** responde a la pregunta: de lo que propuso el programa, ¿qué proporción es pertinente? La **exhaustividad** responde a: de lo pertinente que hay en la referencia, ¿qué proporción encontró?
 
-### Cifras, unidades, canciones y lenguaje fuerte
+Ejemplo ficticio con números pequeños. Tu índice manual tiene 40 entradas. El programa propone 100. De esas 100, 24 coinciden con entradas pertinentes tuyas, aunque a veces con otro nombre. La precisión es 24 sobre 100, es decir, 0,24. La exhaustividad es 24 sobre 40, es decir, 0,60.
 
-Las cifras ahorran espacio frente a las palabras, pero siguen la convención del cliente. Las unidades plantean la misma decisión de localización que en un libro: convertir millas en kilómetros ayuda, salvo que la distancia sea parte de la identidad de la escena o aparezca escrita en un cartel. Las cifras redondeadas en el habla («unos cincuenta») no deben convertirse en cifras falsamente exactas.
+La lectura es: tres de cada cuatro propuestas son ruido y faltan dos de cada cinco cosas que consideraste importantes. No es un juicio moral sobre el programa; es un dato que sirve para estimar trabajo.
 
-Las canciones son un caso de permisos además de traducción. Las letras están protegidas, y subtitularlas o traducirlas puede requerir autorización específica. Si la canción es esencial para la trama, se traduce su sentido sin pretender cantarlo; si es fondo, basta con indicarlo en la versión accesible. No copies letras ajenas en tus materiales de práctica.
+![Matriz de cuatro casillas: propuesto y pertinente, propuesto e irrelevante, omitido y pertinente, omitido e irrelevante](../../../assets/diagramas/clases/31-14-2.svg)
 
-El lenguaje fuerte pide atención a la intensidad y al público. Algunos clientes piden moderarlo, otros exigen fidelidad. Escrito, un insulto suele pesar más que dicho, y esa asimetría puede justificar un término algo más suave que conserve la función. Sea cual sea la decisión, debe ser constante en todo el material y estar anotada.
+La matriz de la figura muestra las cuatro posibilidades. La conclusión que sostiene es que el silencio, lo omitido y pertinente, es el fallo más peligroso porque no deja rastro en la propuesta: para verlo necesitas la referencia. El ruido molesta, pero se ve. La figura deja de valer si la referencia misma está equivocada: tu índice manual también es un juicio. Por eso conviene que otra persona revise una muestra de los desacuerdos, porque a veces el programa acierta donde tú no miraste.
 
-### Coherencia en series y colecciones
+### Lo que las métricas no miden
 
-Si subtitulas una serie de entrevistas o varios vídeos de una colección, la coherencia vale tanto como en una novela. Mantén una ficha con nombres, cargos, títulos de libros, fórmulas de tratamiento y decisiones culturales. Un espectador que ve el segundo vídeo y encuentra el mismo título traducido de otra forma pensará que se trata de otra obra. Los títulos de libros deben coincidir con los que figuran en las ediciones publicadas en el idioma de llegada.
+Precisión y exhaustividad cuentan entradas. No miden si el encabezamiento está bien elegido, si las subentradas orientan, si las remisiones funcionan ni si las páginas son correctas. Una propuesta puede tener una coincidencia alta de nombres y localizadores mal puestos. Mide por separado al menos: entradas pertinentes, localizadores correctos en una muestra, variantes sin unir y remisiones rotas.
 
-La ficha conviene que sea la misma que usa la traductora del libro. Así, la autora habla en el vídeo de sus personajes con los mismos nombres que el lector encontrará en las páginas. Es un detalle pequeño que el público nota cuando falla.
+Tampoco miden el coste. Anota cuántos minutos tardas en revisar la propuesta y compáralos con los que tardaste en hacer el índice. Si revisar 100 entradas te lleva casi lo mismo que indizar, el ahorro es ilusorio, aunque quizá la propuesta te haya servido para encontrar dos conceptos olvidados.
 
-### Subtítulos y subtítulos para personas sordas
+### Preparar el texto
 
-Los subtítulos tradicionales para oyentes en otro idioma transmiten el diálogo y el texto relevante en pantalla. Los **subtítulos para personas sordas o con dificultades auditivas** incluyen además lo que se oye y se necesita para entender: quién habla cuando no se ve, sonidos significativos, música, risas, el tono cuando cambia el sentido. Las pautas de accesibilidad web del W3C definen los subtítulos o «captions» como alternativas sincronizadas para el habla y para la información sonora relevante, y señalan que en algunos países se les llama igualmente «subtítulos».
+Buena parte de los errores nacen antes de la extracción. Si el archivo es un PDF con dos columnas, cabeceras repetidas, guiones de partición y notas intercaladas, el texto extraído puede salir desordenado. La cabecera «La imprenta en los pueblos de la sierra» repetida en cada página inflará la frecuencia de sus palabras. Un «impren-» al final de línea puede contarse como una palabra distinta.
 
-Las consecuencias son prácticas. Un golpe en la puerta que explica por qué el personaje calla debe aparecer: «[golpes en la puerta]». Un fondo musical irrelevante no necesita descripción. El criterio es la función en la historia, no la lista de todos los ruidos.
+Antes de medir nada, revisa una muestra del texto extraído: que las páginas tengan su número correcto, que las notas no corten frases, que las tildes y la «ñ» sobrevivan. Un resultado malo por una extracción mala no dice nada sobre el método.
 
-No confundas la traducción con la accesibilidad. Un vídeo en español con subtítulos para hispanohablantes sordos no es un vídeo traducido, y un vídeo traducido con subtítulos para oyentes no es accesible para quien no oye.
+### Privacidad y derechos
 
-### Subtitular, doblar o superponer voz
+Un original inédito es un bien sensible. Antes de subirlo a un servicio externo pregunta: ¿qué hace el proveedor con el texto?, ¿lo conserva?, ¿lo usa para entrenar modelos?, ¿lo permite el contrato con la autora?, ¿hay datos personales de terceros? Las condiciones cambian con el tiempo y entre proveedores, así que verifica la vigencia y deja constancia de la fecha en que las leíste.
 
-Subtitular conserva la voz original y cuesta relativamente poco, a cambio de exigir lectura y condensación. El **doblaje** sustituye la voz y obliga a ajustar la duración, los movimientos de boca y la interpretación; su costo y complejidad son mayores. La **voz superpuesta**, frecuente en documentales y entrevistas, deja oír la voz original al fondo mientras otra la traduce.
+Si no tienes permiso para sacar el texto, hay alternativas: programas que funcionan en tu propio equipo, extracción de términos sobre un solo capítulo autorizado o, sencillamente, indizar a mano. No es un retroceso: es respetar un límite.
 
-![Comparación en tres columnas entre subtitulado, doblaje y voz superpuesta, con lo que conserva y lo que sacrifica cada una](../../../assets/diagramas/clases/31-14-3.svg)
+### Declarar el uso
 
-Las tres columnas muestran qué se pierde en cada caso; no hay un ganador. La elección depende del público, de la tradición del mercado, del presupuesto y de la finalidad. Para el tráiler de Hugo, subtitular es razonable; para un público infantil que aún no lee con fluidez, probablemente no.
+Usa la declaración de uso de IA del programa para registrar qué herramienta empleaste, en qué versión o fecha, para qué tarea, qué texto le diste, qué revisaste y quién respondió. En el libro puede bastar una línea en la nota del índice si la editorial lo decide. El propósito de registrar no es pedir perdón por usar una herramienta, sino permitir que alguien reconstruya lo que pasó cuando aparezca un error.
 
-### La hoja de encargo
+### Reglas simples que sí conviene automatizar
 
-Casi todos los problemas de un subtitulado nacen de preguntas que nadie hizo al principio. Antes de tocar el vídeo, escribe una hoja de encargo de una página. Debe decir quién verá el material y dónde, si será con sonido o en silencio, como ocurre a menudo en los móviles; qué variedad de español se espera; si hace falta una versión accesible además de la traducida; qué límites de líneas, caracteres y velocidad se aplican; qué formato de archivo pide el destino; si los subtítulos irán incrustados en la imagen o en un archivo aparte; y quién aprueba y en qué plazo.
+No todo lo automático es incierto. Comprobar que cada remisión «véase» apunta a una entrada existente, que ningún localizador supera el número total de páginas, que no hay dos entradas idénticas salvo mayúsculas, que los rangos van de menor a mayor o que no hay paréntesis sin cerrar son reglas claras. Un programa o una hoja de cálculo las verifican en segundos y sin interpretar. Si vas a automatizar algo primero, empieza por ahí: es barato, fiable y ahorra un tipo de error vergonzoso.
 
-La diferencia entre incrustados y en archivo aparte merece atención. Los incrustados se ven igual en todas partes, pero no se pueden apagar, traducir a otro idioma ni adaptar al tamaño de pantalla, y un error obliga a volver a exportar el vídeo. El archivo aparte es editable y accesible a las preferencias de cada espectador, pero depende de que la plataforma lo muestre bien. Si puedes, conserva siempre el archivo de texto aunque publiques la versión incrustada.
+Puedes hacerlo sin programar. Pon en una columna las entradas y en otra los localizadores separados. Usa una función de búsqueda para confirmar que los destinos de cada remisión existen en la columna de entradas. Ordena los localizadores y mira los extremos.
 
-En los formatos verticales de redes sociales, los botones y textos de la propia aplicación tapan parte de la imagen. Comprueba en un teléfono real que el subtítulo no queda cubierto ni se sale de la zona visible. Las proporciones y las zonas seguras varían según la plataforma y cambian con el tiempo: verifícalas al publicar.
+### El umbral y el efecto de la agrupación
 
-### Referencias culturales
+Casi todas las herramientas permiten fijar un **umbral**: cuántas veces debe aparecer un término o qué puntuación mínima necesita para entrar en la lista. Subir el umbral reduce el ruido y aumenta el silencio; bajarlo hace lo contrario. No existe un valor correcto en abstracto, y conviene probar dos o tres para ver el intercambio con tus propios datos.
 
-Una referencia cultural es cualquier elemento que se entiende porque el público comparte un contexto: un programa, un personaje, una comida, una festividad, un refrán, un sistema escolar. Las estrategias habituales son mantenerla, explicarla brevemente, sustituirla por otra de efecto similar, generalizarla («un concurso de televisión») u omitirla.
+Ejemplo ficticio. Con un umbral bajo el programa propone 180 candidatos, entre los que están 30 de tus 40 entradas. Con un umbral alto propone 45, con 18 de las tuyas. En el primer caso revisas mucho y pierdes poco; en el segundo revisas poco y pierdes bastante. Si la revisión manual de cada candidato cuesta un minuto, el umbral bajo son tres horas de repasar para rescatar doce entradas más. Quizá las doce merezcan la pena, o quizá haya un camino mejor: añadir a mano la lista de conceptos que tú ya sabes que importan.
 
-La decisión depende de dos preguntas: ¿el público la reconoce? y ¿la escena la necesita? La matriz siguiente las cruza.
+La agrupación tiene un efecto parecido. Una regla agresiva junta más variantes y confunde más homónimos; una prudente deja más duplicados que fusionarás después. Es preferible ver duplicados, que son evidentes al ordenar, que no ver una fusión de dos personas, que queda escondida detrás de una sola entrada ordenada y limpia.
 
-![Cuatro cuadrantes que cruzan si el público reconoce la referencia con si es esencial para la escena, para decidir mantener, explicar, sustituir u omitir](../../../assets/diagramas/clases/31-14-2.svg)
+### Cuando el texto no está en tu lengua dominante
 
-Úsala como primera aproximación. No capta las consideraciones políticas o éticas, por ejemplo cuando sustituir una referencia borra un contexto que importa, ni la continuidad: si la referencia reaparece más adelante o está en la imagen, sustituirla puede romper la coherencia. Si el objeto que se menciona se ve en pantalla, no puedes cambiarlo por otro.
+Las herramientas suelen funcionar mejor en unas lenguas que en otras, y también varían entre registros. Un libro con nombres en una lengua indígena, citas en latín o grafías antiguas puede producir candidatos mal cortados, nombres sin reconocer o palabras separadas donde no deben. No supongas que el rendimiento que viste en una prueba con texto periodístico se mantendrá en un ensayo histórico.
 
-### El humor
+Si tu libro cita documentos con ortografía antigua, decide una forma de entrada actual y prepara las variantes como lista de entrada. «Ympresor» e «impresor» deben ir juntos, y esa unión la decides tú.
 
-El humor es la prueba más exigente. Un juego de palabras depende de una coincidencia del idioma de origen; una broma sobre una persona famosa depende de un conocimiento compartido. La pregunta útil es qué efecto se busca: ¿una sonrisa, un alivio, una crítica? Si el efecto puede conservarse con otra broma coherente con la escena, se sustituye y se anota. Si no, una frase neutra honesta es mejor que un chiste forzado.
+### La persona en el circuito
 
-Contraejemplo: poner una referencia muy local del público de llegada en un personaje que vive en otro país. El espectador se pregunta cómo conoce ese programa. La adaptación no debe mentir sobre dónde ocurre la historia.
+Un flujo asistido razonable asigna responsabilidades. Alguien prepara el texto y las listas de variantes. Alguien ejecuta la herramienta y guarda la salida original sin modificar. Alguien revisa entrada por entrada con la página delante y añade lo que falta. Alguien distinto verifica una muestra de localizadores y remisiones. Se anotan tiempos y decisiones.
 
-### Texto en pantalla y texto gráfico
+La persona revisora necesita permiso para rechazar. Si la plantilla de trabajo asume que la propuesta es casi correcta, la revisión tenderá a confirmar. Este sesgo de aceptación es real en cualquier trabajo asistido: cuando algo llega escrito y ordenado, cuesta más borrarlo que haberlo evitado.
 
-No todo lo que hay que traducir se oye. Carteles, mensajes de teléfono, títulos de capítulo y leyendas pueden necesitar subtítulo, siempre que no solape la voz. Decide una prioridad: si el cartel es esencial y coincide con el diálogo, quizá convenga un subtítulo en otra posición, si el formato lo permite.
+Una técnica que ayuda es revisar en dos pasadas. En la primera decides solo «entra» o «sale», sin corregir redacción. En la segunda, con la lista reducida, redactas nombres y subencabezamientos. Separar las decisiones evita que una entrada defectuosa se salve porque ya te esforzaste en arreglarla.
 
-En cómics y libros ilustrados, el globo tiene un tamaño fijo y la onomatopeya forma parte del dibujo. El texto traducido suele ser más largo o más corto que el original. Puedes condensar, ajustar el cuerpo dentro de lo legible, redibujar el globo si tienes permiso y presupuesto, o añadir una nota para una onomatopeya integrada. Cambiar el dibujo requiere autorización del titular: la adaptación gráfica es también cuestión de derechos.
+### Cómo elegir la muestra para revisar
 
-### Onomatopeyas, rotulación y orden de lectura
+Rara vez podrás comprobar todos los localizadores de un libro largo antes de decidir si una herramienta merece la pena. Entonces revisas una **muestra**, y la forma de elegirla cambia lo que puedes concluir. Si escoges las entradas que te llaman la atención, encontrarás muchos errores o muy pocos según tu humor. Si tomas los primeros treinta localizadores alfabéticos, medirás lo que ocurre con las letras A y B, que quizá sean sobre todo nombres.
 
-Las onomatopeyas son lenguaje y dibujo a la vez. Un golpe, un ladrido o un timbre se representan de forma distinta en cada lengua, y a veces están pintados dentro de la imagen, con color y perspectiva. Hay tres caminos: redibujar, añadir una pequeña traducción junto al original o dejarlo tal cual si el público lo entiende. La decisión depende de cuánto pesa en la narración y de lo que permite el contrato.
+Una forma sencilla y honesta es numerar todos los localizadores y elegir uno de cada tantos, empezando en un punto al azar. Otra es estratificar: unos cuantos de nombres, otros de conceptos, otros de lugares, porque cada categoría falla de manera distinta. Anota cómo elegiste. Si después alguien repite el ejercicio, debe poder obtener una muestra comparable.
 
-La rotulación tiene sus propias reglas: el tipo de letra comunica tono, los tamaños indican volumen de voz y los globos encadenados marcan el orden. Si el nuevo texto no cabe con la letra original, no reduzcas sin medida: la lectura se vuelve incómoda, sobre todo para lectores jóvenes. Es preferible condensar con la autora o la editora, o pedir un ajuste de dibujo.
+Sé prudente al extrapolar. Seis errores en treinta comprobaciones indican que hay un problema que no puedes ignorar; no indican que el índice completo tenga exactamente un 20 % de fallos. La muestra sirve para decidir si hay que revisar todo, y en un índice casi siempre la respuesta es sí, porque un solo localizador falso es un error visible para quien lo sufre. Sirve también para estimar cuánto tiempo costará esa revisión, que es la cifra que la editora necesita para planificar.
 
-El orden de lectura también viaja. En las historietas que se leen de derecha a izquierda, como muchas japonesas, convertir el orden invirtiendo las viñetas altera la composición del dibujo: letreros al revés, personajes zurdos que no lo eran. Muchas ediciones en otros idiomas conservan el orden original y explican cómo leer. Es una decisión de editorial y de licencia, que se pacta antes.
+### Una hoja de revisión que ayuda a pensar
 
-### Probar con quien va a leer
+La hoja donde anotas la revisión no es un trámite: es la herramienta que te obliga a distinguir tipos de fallo. Con una columna de «motivo» escrita con un vocabulario cerrado puedes contar después. Un conjunto útil es: acierto; variante de una entrada propia; duplicado; mención de paso; tema general del libro; fragmento o palabra mal cortada; homónimo mezclado; categoría errónea; localizador falso.
 
-El mejor criterio final es observar a alguien que no conoce el material. Muéstrale el clip una sola vez, sin pausas, y pregúntale qué entendió, quién habló y qué le hizo gracia. Si no recuerda una información importante, quizá el subtítulo fue demasiado rápido; si se ríe en otro sitio, quizá la broma cambió de lugar.
+Con esas etiquetas, al terminar verás un patrón. Si dominan los fragmentos, el problema está en la preparación del texto y conviene rehacer la extracción antes de juzgar el método. Si dominan las menciones de paso, el método está contando apariciones y puedes anticipar que seguirá haciéndolo. Si dominan los homónimos, una lista previa de personas te ahorrará la mayor parte del trabajo. Las etiquetas transforman «la herramienta es mala» en una decisión concreta sobre qué cambiar.
 
-No confundas esta prueba con una encuesta: dos o tres personas no representan a un público. Sirve para descubrir fallos evidentes, no para certificar calidad. Para la versión accesible, lo adecuado es que participen personas sordas o con dificultades auditivas, con respeto por su tiempo y remunerándolas cuando corresponde.
+Añade además una columna para el tiempo, aunque sea aproximado por bloques de veinte entradas. Te dirá si la revisión se acelera cuando aprendes a reconocer los fallos repetidos o si cada entrada cuesta lo mismo, algo que no se intuye bien sin anotarlo.
 
-### Derechos y permisos
+### Qué cambia en una segunda edición
 
-Subtitular o doblar un contenido ajeno suele requerir autorización, igual que traducir un libro. La entrevista de una autora, la música de un tráiler o las imágenes de una adaptación tienen titulares. Confirma qué puedes usar y en qué territorios y plataformas antes de publicar. No es asesoría legal; la respuesta depende de la ley aplicable y de los contratos.
+El ahorro más claro de un flujo asistido suele aparecer en la revisión de ediciones posteriores. Si el autor añade un capítulo y corrige pasajes, hay que saber qué entradas quedan afectadas. Una herramienta puede listar en qué páginas nuevas aparecen los nombres y términos que ya estaban en el índice, y señalar formas nuevas que no existían. No decide si merecen entrada, pero reduce el trabajo de buscar.
 
-### Trabajar con la persona que habla
-
-En una entrevista, la autora puede haber usado expresiones que desea conservar, o nombres que necesitan una forma precisa. Pide la lista de nombres y términos, verifica la transcripción y, si el contenido es sensible, acuerda si puede revisar. La condensación nunca debe cambiar lo que dijo: es el límite que separa resumir de poner palabras en su boca.
-
-### Cuánto cuesta en tiempo y cómo planificarlo
-
-Un minuto de vídeo no es un minuto de trabajo. Hay que verlo varias veces, transcribir, traducir, condensar, temporizar, calcular, revisar y corregir. No existe una proporción fija, porque depende de la densidad del habla, de la calidad del sonido, de la cantidad de referencias y de tu práctica. La forma honesta de presupuestar es medir: cronometra cuánto tardas en el primer minuto de un proyecto, separa las tareas y usa tu propio dato como base, añadiendo margen para la revisión de otra persona y para los cambios que pida el cliente.
-
-Ten presente también el orden de las aprobaciones. Si la autora revisa la transcripción antes de que traduzcas, evitas traducir frases que luego cambiará. Si aprueba el texto antes de temporizar, no rehaces tiempos. Cada vuelta atrás después de la temporización cuesta más que en el papel, porque un cambio de dos palabras puede obligar a mover todo lo que viene después. Fija por escrito cuántas rondas de cambios están incluidas y qué ocurre con las siguientes.
+Para que esto funcione, el índice anterior debe estar guardado en un formato que se pueda procesar, con las decisiones anotadas y la lista de variantes. Si solo existe como páginas compuestas en un PDF, habrá que rehacer parte del trabajo. Conviene pedir al maquetador o a quien indiza la versión editable y conservarla junto al archivo del libro. Es una decisión pequeña que se toma el día de publicar y que se agradece tres años después.
 
 ## Ejemplo guiado
 
-### Caso 1: un fragmento de la entrevista
+### Caso: la oferta del índice en minutos
 
-Texto ficticio. La autora dice en inglés algo cuya traducción literal sería: «Bueno, la verdad es que, cuando empecé el libro, no tenía ni la menor idea de que me iba a llevar, no sé, casi cuatro años, ¿sabes?, y eso que yo pensaba que era un librito pequeño.»
+El caso y todas las cifras son ficticios.
 
-Paso 1: identificar lo esencial: no imaginaba que tardaría casi cuatro años; creía que era un libro pequeño. Muletillas: «bueno, la verdad es que», «no sé», «¿sabes?».
+**Paso 1. Definir la prueba.** Nieves no acepta la oferta sobre el libro entero. Elige el capítulo que ya tiene índice manual, el mismo de la clase anterior, con 38 entradas. Pide al proveedor el resultado para ese capítulo y las condiciones sobre conservación del texto. La autora autoriza por escrito el envío de un capítulo.
 
-Paso 2: dividir en dos subtítulos. Primero (00:00,000 a 00:03,000): «Cuando empecé, no imaginaba / que me llevaría casi cuatro años.» La segunda línea tiene 33 caracteres. Total: 60 caracteres, 3 segundos, 20 por segundo. Excede los 17.
+**Paso 2. Guardar la salida.** La propuesta trae 96 entradas. Nieves guarda el archivo tal como llegó, con nombre y fecha.
 
-Paso 3: ajustar. La autora tarda cuatro segundos y medio en decirlo, así que puedo dar 4 segundos al primero: 15 por segundo. Segundo (00:04,100 a 00:06,300): «Y yo creía que era un librito.» Son 30 caracteres en 2,2 segundos: unos 13,6 por segundo.
+**Paso 3. Clasificar.** Recorre las 96 con la página delante. Encuentra:
 
-Antes: un bloque de cuatro líneas. Después: dos subtítulos legibles que conservan la sorpresa y la autoironía.
+- 22 coincidencias exactas o casi exactas con entradas propias.
+- 7 que corresponden a entradas propias con otro nombre, como «permiso» frente a «impresión, licencias de».
+- 3 nuevas y válidas, que ella había pasado por alto: un impuesto sobre el papel, un taller vecino y un periódico.
+- 64 rechazadas: menciones de paso, palabras del tema general, fragmentos de frase y duplicados por mayúsculas.
 
-### Caso 2: la broma del concurso
+**Paso 4. Calcular.** Las pertinentes propuestas son 22 más 7 más 3, es decir, 32. La precisión, 32 sobre 96, es aproximadamente 0,33. Para la exhaustividad usa como referencia sus 38 entradas más las 3 nuevas, 41 en total: 32 sobre 41, aproximadamente 0,78. Faltan 9 entradas, casi todas conceptos sin palabra fija, como «aprendizaje del oficio».
 
-La autora dice que terminó el manuscrito «con menos tiempo que un concursante» de un programa que en el público español no se conoce. La imagen no muestra el programa. La referencia no es esencial, pero sirve para dar un tono ligero. Opciones: generalizar («contrarreloj, como en un concurso»), sustituir por un programa local (descartado: ella no lo conoce y sería inventar lo que dijo) u omitir. Hugo escribe «Lo terminé contrarreloj, como en un concurso.» y anota en `adaptaciones.md` que se perdió el nombre del programa y por qué.
+**Paso 5. Comprobar localizadores.** En una muestra de 30 localizadores, 6 apuntan a una página sin tratamiento y 2 a una página equivocada por un guion de partición. La muestra es pequeña; no extrapola con certeza, pero justifica revisar todos.
 
-### Caso 3: sonido relevante
+**Paso 6. Medir el tiempo.** Revisar le llevó dos horas; hacer el índice manual del capítulo, dos y media. El ahorro es modesto y vino con un beneficio real: tres entradas nuevas.
 
-En el tráiler, antes de una frase, se oye cerrarse un libro y el personaje dice «Se acabó». En la versión para personas sordas se añade «[libro que se cierra]»; en la versión traducida para oyentes, no hace falta. Hugo genera dos archivos y los nombra con claridad.
+**Paso 7. Decidir.** Nieves resuelve usar la herramienta en modo de candidatos para el libro entero, preparar antes la lista de variantes de personas y lugares, revisar entrada por entrada y declarar el uso. No acepta el índice tal cual.
 
-### Caso 4: dos hablantes que se interrumpen
+### Antes y después de una entrada
 
-Escena ficticia: la entrevistadora dice «¿Y entonces abandonaste el proyecto?» mientras la autora responde «No, no, jamás, solo lo guardé un tiempo». Hay 2,5 segundos. Todo junto no cabe con holgura. Paso 1: identificar qué hace avanzar: la pregunta sobre abandono y la corrección. Paso 2: usar un subtítulo con dos guiones: «- ¿Abandonaste el proyecto? / - No, solo lo guardé.» La primera línea tiene 27 caracteres y la segunda 21, 48 en total; en 3 segundos serían unos 16 por segundo, así que se pide prolongar medio segundo si el plano lo permite. Antes: un subtítulo de 70 caracteres ilegible. Después: el conflicto se entiende y se conserva quién dijo qué. Se pierde «jamás», que añadía énfasis, y queda anotado.
+Propuesta automática: «Imprenta, 5, 7, 8, 9, 12, 14, 15, 16, 19, 22, 23, 27, 30, 33».
 
-### Caso 5: el cartel que importa
+Después de la revisión, la entrada desaparece porque es el tema del libro, y sus pasajes se reparten en «talleres, apertura de», «prensas, compra y reparación de» y «oficiales y aprendices». La persona que busca ya no recibe catorce números sin pista, sino tres puertas.
 
-En el vídeo aparece un cartel con el nombre de una biblioteca y, a la vez, la autora habla de su infancia. Ambos textos compiten. Hugo decide que el nombre de la biblioteca solo importa porque la autora la menciona dos frases después, de modo que no subtitula el cartel en ese momento y asegura que el nombre quede claro cuando lo dice. Anota la decisión. Si el cartel fuera la única información sobre el lugar, habría que darle prioridad y condensar la voz.
+### Caso 2: un nombre que son dos personas
 
-### Lo que anota la hoja de decisiones
+El siguiente caso es igualmente ficticio. En el capítulo aparecen «Tomás Ríos, impresor de Robledal» y, treinta años después, «Tomás Ríos», que abre una papelería. El programa los funde en una entrada con doce localizadores. Nieves lee las páginas y ve que son abuelo y nieto, algo que el texto dice en una sola frase.
 
-Al final de los casos, Hugo tiene una tabla con cuatro columnas: minuto, texto de partida, solución y razón. En una fila escribe que cambió «concursante» por una fórmula general; en otra, que dejó el nombre de la biblioteca sin subtitular en su primera aparición; en otra, que alargó un subtítulo medio segundo. Esa tabla permite que la autora o la editora discutan decisiones concretas sin revisar el vídeo entero, y sirve de memoria cuando meses después alguien pida otra versión. También muestra lo que se perdió, que es parte honesta del trabajo y protege de la ilusión de que la traducción fue completa.
+La corrección tiene tres partes. Primero, separa las dos personas con aclaraciones breves y estables: «Ríos, Tomás (impresor)» y «Ríos, Tomás (papelero)». Segundo, reparte los localizadores leyendo cada uno, sin asumir que todos los anteriores a cierta página son del abuelo, porque el texto vuelve al pasado en algún momento. Tercero, añade el caso a la lista de variantes como «no unir», para que no vuelva a ocurrir en otra ejecución.
+
+La enseñanza es que la información que separa a las dos personas estaba en el libro, en una frase que ninguna medida de frecuencia habría destacado. La lectura la encontró porque buscaba sentido.
 
 ## Práctica
 
-**Taller: subtitular un minuto.** Materiales: un clip de un minuto del que tengas derecho de uso (grabado por ti o con licencia abierta), un editor de subtítulos o un editor de texto, y una hoja de cálculo. Tiempo estimado: tres horas.
+**Materiales.** El capítulo y el índice manual de la clase anterior, con texto en un formato que puedas copiar y del que tengas derecho a hacer uso para estudio; una hoja de cálculo; y, opcionalmente, una herramienta de extracción de términos o un asistente de texto.
 
-1. (20 min) Mira el clip tres veces. Anota quién habla, qué se ve y qué sonidos importan.
-2. (30 min) Transcribe el diálogo en la lengua de partida.
-3. (40 min) Traduce y condensa; marca lo que eliminas y por qué.
-4. (30 min) Segmenta y temporiza.
-5. (20 min) Calcula en la hoja los caracteres por línea y por segundo. Corrige los que excedan tus límites declarados.
-6. (20 min) Ve el clip con los subtítulos, sin sonido y después con sonido, y corrige.
-7. (20 min) Redacta la lista de adaptaciones con la razón de cada una.
+**Tiempo.** Dos a tres horas.
 
-Entregables: `clip-subtitulado.srt` y `adaptaciones.md`, con los parámetros usados y la fecha en que consultaste la guía.
+**Camino sin programa.** Toma el texto, cuenta manualmente o con la búsqueda del procesador las veinte palabras de contenido más repetidas, quita artículos y preposiciones y trata esa lista como la propuesta «automática». Es un sustituto pobre a propósito: te permite ver ruido y silencio con un método transparente.
 
-### Antes de entregar: una pasada con lista
+**Pasos.**
 
-Antes de cerrar, recorre el archivo con preguntas fijas. ¿Hay subtítulos que se solapan en el tiempo? ¿Alguno dura menos del mínimo o más del máximo declarado? ¿Algún nombre aparece escrito de dos maneras? ¿Se ha perdido una negación al condensar? Esta última merece atención especial, porque al recortar una frase es fácil que desaparezca un «no» o un «apenas» y el sentido se invierta sin que la línea suene rara. Compara cada subtítulo condensado con lo dicho, no solo con su traducción literal. Comprueba también que el archivo se abre en el reproductor de destino con los acentos y signos correctos: un fallo de codificación convierte las tildes y las aperturas de interrogación en símbolos extraños, y es un error que se ve en cada línea.
+1. Comprueba que puedes enviar el texto si usas un servicio externo; si no, usa el camino sin programa (10 minutos).
+2. Genera la propuesta y guarda el archivo original (20 minutos).
+3. Crea una hoja con columnas: entrada propuesta, pertinente (sí o no), motivo, equivalente en tu índice, localizador correcto (sí o no) (60 minutos).
+4. Lista las entradas de tu índice que no aparecen (20 minutos).
+5. Calcula precisión y exhaustividad y escribe qué no miden (15 minutos).
+6. Redacta la decisión: cómo usarías la herramienta y con qué controles (25 minutos).
+
+**Entregables.** `comparacion-indices.md`, `propuesta-original.txt`, `hoja-revision.csv` y la declaración de uso si empleaste un sistema de IA.
 
 ## Ejercicios
 
-### 1. Condensa
+**1. Calcular.** Referencia de 50 entradas, propuesta de 80, de las cuales 30 coinciden. *Criterio:* precisión y exhaustividad correctas y una frase que las interprete. *Solución comentada:* 30/80 = 0,375; 30/50 = 0,60. Más de la mitad de la propuesta es ruido y falta el 40 % de lo pertinente.
 
-Reduce a un máximo de 34 caracteres: «Yo, la verdad, es que no sé si voy a poder llegar a tiempo mañana». **Criterio:** conserva duda, plazo y primera persona. *Solución posible:* «No sé si llegaré a tiempo mañana.»
+**2. Clasificar fallos.** Inventa diez propuestas para un texto de dos páginas tuyo y etiqueta cada una: ruido, variante, silencio, página errónea o acierto. *Criterio:* cada etiqueta lleva la frase del texto que la justifica. *Pista:* para el silencio tienes que añadir lo que falta.
 
-### 2. Calcula
+**3. Lista de variantes.** Prepara una tabla de formas preferidas y variantes para cinco nombres de un texto. *Criterio:* cada variante lleva una prueba de que es la misma entidad. *Pista:* un apellido compartido no prueba identidad.
 
-Un subtítulo de 58 caracteres dura 3 segundos. Calcula la velocidad y propón dos soluciones. **Criterio:** operación correcta y soluciones distintas. *Solución:* unos 19,3 caracteres por segundo; alargar a 3,5 segundos o condensar a unos 50 caracteres.
+**4. Regla automatizable.** Escribe en lenguaje llano tres reglas que un programa pueda verificar en un índice. *Criterio:* cada una se puede comprobar sin interpretar el texto. *Solución comentada:* remisión con destino existente; localizador no mayor que la última página; rango con inicio menor que el final.
 
-### 3. Segmenta
+**5. Decisión defendible.** Tienes permiso solo para un capítulo y un plazo de una semana. Decide qué modo usar y por qué. *Criterio:* explicas riesgos, controles y qué harías si la herramienta falla.
 
-Divide en dos líneas: «Mi hermana y yo crecimos en una casa llena de libros que nadie leía». **Criterio:** no separas artículo de sustantivo ni preposición de su término. *Pista:* el relativo es un buen punto de corte.
-
-### 4. Matriz
-
-Elige cuatro referencias de una película o cómic y colócalas en los cuadrantes. **Criterio:** cada una con decisión y costo.
-
-### 5. Sonidos
-
-Escribe los subtítulos para personas sordas de una escena inventada con un teléfono que suena fuera de plano. **Criterio:** describes solo lo que tiene función.
-
-### 6. Globo fijo
-
-Tienes un globo para 28 caracteres y una frase de 41. Propón tres salidas. **Criterio:** cada una con costo y si requiere permiso.
-
-### 7. Suspense
-
-Un personaje tarda en revelar un nombre. Escribe cómo repartirías la frase «Fui yo quien escribió la carta» en el tiempo. **Criterio:** la revelación no aparece antes de pronunciarse y cada parte es legible. *Solución:* dividir en dos subtítulos y sincronizar el segundo con el momento de la confesión.
-
-### 8. Ficha de serie
-
-Construye una ficha de cinco entradas para una serie de entrevistas sobre un mismo libro. **Criterio:** incluye nombres, título publicado, tratamiento y una decisión cultural con su razón.
+**6. Muestrear con honradez.** De 240 localizadores, describe cómo elegirías 30 y qué podrías afirmar si hallas 5 errores. *Criterio:* el método de selección es reproducible y la conclusión no se presenta como porcentaje exacto del total. *Pista:* piensa en qué categorías de entrada podrían fallar de forma distinta.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tres líneas en pantalla | Transcripción completa sin condensar | Sintetizar y repartir en más subtítulos |
-| Subtítulos que desaparecen antes de leerse | No se calcula la velocidad | Alargar o condensar |
-| Cortes que rompen la frase | Ajuste por longitud, no por sentido | Cortar en límites sintácticos |
-| Referencia que nadie entiende | Se trasladó sin pensar en el público | Aplicar la matriz y documentar |
-| Personaje que cita cosas que no conoce | Adaptación excesiva | Respetar el mundo de la historia |
-| Subtítulos sin sonidos para sordos | Se confundió traducir con accesibilidad | Crear versión accesible |
+| El índice tiene entradas gigantes del tema del libro | Se aceptó la frecuencia como criterio | Descomponer en aspectos y excluir el tema general |
+| Dos personas distintas en una sola entrada | Agrupación por parecido | Revisar en contexto y separar con aclaraciones |
+| Páginas sin nada sobre la entrada | Se copió el listado de apariciones | Comprobar cada localizador |
+| Falta un concepto sin palabra fija | El método solo ve cadenas | Releer y añadir a mano |
+| No se puede reconstruir qué hizo la herramienta | No se guardó la salida | Conservar original, fecha y parámetros |
+| El original circuló sin permiso | No se leyeron las condiciones | Pedir autorización o trabajar en local |
 
-El fallo más común es el primero, y nace de una idea comprensible: que más palabras son más fidelidad. En pantalla ocurre lo contrario. El más serio, en accesibilidad, es llamar accesibles a subtítulos que solo traducen diálogos.
+El más grave es aceptar sin revisar porque la lista parece completa. El segundo, subir un texto inédito sin permiso: un índice se rehace, pero la confianza de la autora y los compromisos contractuales no siempre.
 
 ## Autoevaluación
 
-1. ¿Por qué condensar no es necesariamente traicionar?
+**1. ¿Qué es un candidato en un sistema de extracción?**
 
 <details><summary>Respuesta</summary>
 
-Porque el habla trae repeticiones y la imagen comunica parte; el objetivo es entregar en el tiempo disponible lo necesario, conservando sentido y personalidad.
+Una palabra, frase o nombre que el método considera posible entrada. No es una entrada hasta que alguien comprueba que hay un tratamiento útil.
 
 </details>
 
-2. ¿Cómo calculas la velocidad de lectura?
+**2. ¿Por qué una lista por frecuencia deja fuera asuntos importantes?**
 
 <details><summary>Respuesta</summary>
 
-Caracteres del subtítulo, con la convención declarada de espacios y puntuación, divididos entre su duración en segundos.
+Porque algunos conceptos se tratan con palabras variadas o en un solo pasaje. La frecuencia mide repetición, no relevancia.
 
 </details>
 
-3. ¿Qué límites deberías pedir al cliente?
+**3. ¿Qué es el silencio y por qué es difícil de detectar?**
 
 <details><summary>Respuesta</summary>
 
-Caracteres por línea, número de líneas, velocidad máxima, duración mínima y máxima, formato de archivo y convenciones de puntuación.
+Son las entradas pertinentes que la propuesta omite. No dejan rastro en ella, así que solo se ven comparando con una referencia o leyendo de nuevo.
 
 </details>
 
-4. ¿En qué se diferencian los subtítulos para sordos?
+**4. ¿Qué distingue precisión de exhaustividad?**
 
 <details><summary>Respuesta</summary>
 
-Incluyen la información sonora relevante y, cuando hace falta, quién habla; no solo el diálogo.
+La precisión mide cuánto de lo propuesto es pertinente; la exhaustividad, cuánto de lo pertinente fue propuesto. Una herramienta puede ser alta en una y baja en otra.
 
 </details>
 
-5. ¿Cuándo sustituirías una referencia?
+**5. ¿Qué riesgo tiene un índice redactado por un modelo de lenguaje?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el público no la reconoce, la escena la necesita, no está visible en imagen ni se repite de forma que la sustitución rompa la coherencia.
+Que suene correcto y contenga subentradas o páginas que no corresponden al texto. Cada entrada se verifica contra la página.
 
 </details>
 
-6. ¿Qué no puedes hacer al condensar una entrevista?
+**6. ¿Qué preguntarías antes de subir un original a un servicio?**
 
 <details><summary>Respuesta</summary>
 
-Cambiar lo que la persona dijo o atribuirle una opinión que no expresó.
+Si lo conserva, si lo usa para otros fines, si el contrato lo permite y si hay datos personales. Se registran las condiciones y su fecha.
 
 </details>
 
-7. ¿Por qué revisar el clip sin sonido?
+**7. ¿Cuál es el beneficio de guardar la salida original?**
 
 <details><summary>Respuesta</summary>
 
-Para comprobar que los subtítulos se leen a tiempo y se entienden por sí mismos, como los verá quien no oye.
+Permite auditar qué aportó la herramienta, qué cambió la persona y qué errores venían de origen.
 
 </details>
 
-8. ¿Qué permiso podrías necesitar para redibujar un globo?
+**8. ¿Cuándo el ahorro es ilusorio?**
 
 <details><summary>Respuesta</summary>
 
-La autorización del titular del material gráfico; depende del contrato y de la ley aplicable.
+Cuando revisar y corregir cuesta casi tanto como hacerlo a mano. Puede quedar el beneficio de haber descubierto algo, que conviene contar aparte.
 
 </details>
 
@@ -356,85 +339,84 @@ La autorización del titular del material gráfico; depende del contrato y de la
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Subtítulo | Subtitle | Texto sincronizado que traduce o transcribe lo dicho |
-| Subtítulos para sordos | SDH, captions | Texto sincronizado con diálogo y sonidos relevantes |
-| Velocidad de lectura | Reading speed | Caracteres por segundo que exige un subtítulo |
-| Segmentación | Segmentation | Reparto del texto en líneas y subtítulos |
-| Temporización | Timing, spotting | Fijación de entradas y salidas |
-| Condensación | Condensation | Reducción del texto conservando sentido |
-| Doblaje | Dubbing | Sustitución de las voces |
-| Voz superpuesta | Voice-over | Voz traducida sobre la original |
-| SRT | SubRip | Formato de texto simple para subtítulos |
-| Referencia cultural | Cultural reference | Elemento que depende de un contexto compartido |
+| extracción de términos | term extraction | Obtención automática de palabras y frases candidatas |
+| reconocimiento de entidades | named entity recognition | Detección y clasificación de nombres propios |
+| precisión | precision | Proporción de lo propuesto que es pertinente |
+| exhaustividad | recall | Proporción de lo pertinente que fue propuesto |
+| ruido | noise | Propuestas que no deberían estar |
+| silencio | silence | Entradas pertinentes que faltan |
+| referencia de evaluación | gold standard | Índice humano contra el que se compara |
+| modelo de lenguaje | language model | Sistema que genera texto a partir de patrones aprendidos |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `clip-subtitulado.srt` y `adaptaciones.md`.
+El artefacto es `comparacion-indices.md` con la hoja de revisión.
 
-Lista de verificación:
+- [ ] Se compara una propuesta automática con un índice manual del mismo texto.
+- [ ] Cada entrada propuesta está clasificada con motivo.
+- [ ] Están listadas las entradas omitidas.
+- [ ] Hay precisión y exhaustividad con sus límites explicados.
+- [ ] Se comprobó una muestra de localizadores.
+- [ ] La decisión de uso incluye controles, responsables y permiso sobre el texto.
+- [ ] La declaración de uso está completa si hubo un sistema de IA.
 
-- Declara los parámetros usados, su origen y fecha.
-- Ningún subtítulo excede los límites declarados sin justificación.
-- Las líneas no rompen unidades de sentido.
-- Existe una lista de adaptaciones con razón y pérdida.
-- El clip se revisó viéndolo, con y sin sonido.
-- Se indica si la versión es para oyentes o accesible.
-
-Rúbrica breve:
-
-- **Insuficiente:** transcripción sin síntesis, tiempos imposibles o referencias sin tratar.
-- **Suficiente:** legible, coherente y con criterios básicos.
-- **Sólido:** además, justifica cada adaptación, documenta pérdidas, separa accesibilidad de traducción y señala permisos.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comparación | Impresiones generales | Conteo con categorías | Conteo, ejemplos y causas |
+| Verificación | Sin mirar páginas | Muestra comprobada | Muestra justificada y límites de extrapolación |
+| Decisión | «Sirve» o «no sirve» | Modo de uso definido | Modo, controles, coste y responsabilidades |
 
 ## Límites
 
-Esta clase no forma a una subtituladora profesional ni a un director de doblaje. Los parámetros dependen del cliente y cambian; los citados son de una guía concreta consultada en la fecha indicada. Las convenciones de guiones, cursivas y puntuación difieren entre países y medios. Los derechos de audiovisual, música e imagen dependen de la ley aplicable y de contratos; no es asesoría legal.
+No evaluamos aquí productos concretos ni recomendamos proveedores: sus funciones y condiciones cambian, así que verifica la vigencia antes de contratar. Las cifras de los ejemplos son inventadas y no describen el rendimiento de ningún sistema. La comparación contra un único índice humano tiene límites, porque dos personas competentes no indizan igual.
 
-Las herramientas de transcripción y traducción automática producen borradores con errores de nombres, negaciones y cortes; revisa todo y declara su uso. No subas grabaciones de personas a servicios cuyas condiciones no conozcas. La accesibilidad no termina en los subtítulos: también hay audiodescripción y transcripciones, que aquí no se desarrollan.
+Ética y derechos: usa solo textos sobre los que tengas permiso y evita enviar datos personales. Accesibilidad: un índice generado puede carecer de estructura navegable, y esto se revisa como cualquier otro contenido. Uso de IA: declara y verifica; la responsabilidad del resultado sigue siendo humana.
 
-### ¿Debo traducir las groserías?
+### ¿Sirve más en libros técnicos que en literarios?
 
-Traduce su función y su intensidad, considerando que en texto escrito pueden sonar más fuertes que habladas. Sigue las normas del cliente y anota la decisión.
+Suele funcionar mejor donde los términos son estables y repetidos. En ensayo narrativo, donde un asunto se trata con imágenes y relatos, la lectura humana pesa mucho más. Pruébalo en tu material antes de suponerlo.
 
-### ¿Los subtítulos automáticos de las plataformas me sirven?
+### ¿Puede la herramienta aprender de mis correcciones?
 
-Sirven como borrador de transcripción. Fallan con nombres propios, acentos, solapamientos y puntuación, y no deciden qué condensar. Corrígelos viendo el vídeo, y nunca publiques sin esa revisión si el contenido representa a tu editorial o a una persona real.
+Depende del producto y de su configuración. No lo des por hecho; comprueba qué conserva y con qué permiso.
 
-### ¿Debo subtitular la música de fondo?
+### ¿Qué le digo a una autora entusiasmada por la lista larga?
 
-En la versión accesible, solo si tiene función: anticipa un peligro, marca un recuerdo o explica una reacción. Si no, una descripción breve al inicio puede bastar, o nada.
+Que la longitud no es una medida de calidad y que la mejor manera de saberlo es probar juntas. Elijan tres asuntos que ella considere centrales y búsquenlos en la propuesta, página por página. Si llegan a menciones de paso o no llegan, la conversación deja de ser una opinión tuya contra su ilusión y pasa a ser algo que ambas vieron. Ofrécele además un papel concreto: aportar la lista de conceptos que no puede faltar, que es justo lo que la máquina no sabe.
 
-### ¿Qué hago si no entiendo una frase del audio?
+### ¿Debo rechazar toda propuesta automática?
 
-No la adivines. Escucha con auriculares, pide el guion o pregunta a quien habló. Si sigue siendo ininteligible, márcalo en tu hoja y decide con la persona responsable si se indica como inaudible o se omite.
+No. Rechazar por principio desperdicia lo que sí hace bien: recorrer el texto sin cansarse y recordar apariciones que tú pasaste por alto. Lo que conviene rechazar es la idea de que el resultado no necesita lectura.
 
-### ¿Puedo superar el límite por un caso justificado?
+### ¿Cómo explico el resultado a quien paga?
 
-Solo si el cliente lo permite y lo documentas; mejor condensar que normalizar excepciones.
+Con tres cifras y un ejemplo. Cuántas propuestas eran útiles, cuántas entradas faltaban y cuánto tiempo costó revisar, seguidas de un caso concreto en el que la máquina falló y otro en el que ayudó. El ejemplo hace comprensible la cifra: una página citada veinte veces cuyo contenido era irrelevante dice más que un porcentaje. Termina con la decisión propuesta y con lo que se necesitaría para cambiarla, por ejemplo una lista de variantes preparada o permiso para procesar el libro completo. Así la conversación trata del trabajo y no de si la tecnología es buena o mala en general, una discusión que no ayuda a nadie a publicar un índice fiable.
 
-### ¿Sirve la misma traducción para el subtítulo y para la transcripción publicada?
+### ¿Sirve repetir la prueba con otro texto?
 
-No conviene. La transcripción para leer con calma puede conservar lo que el subtítulo tuvo que quitar, y ofrece otra vía de acceso a quien prefiere texto. Prepárala como documento propio, con los hablantes identificados, y deja claro que la versión en pantalla está condensada.
+Sí, y conviene que sea de otra clase. Un capítulo lleno de nombres y otro argumentativo ponen a prueba cosas distintas. Si la herramienta rinde bien en el primero y mal en el segundo, ya sabes dónde usarla con más control y dónde no merece la pena. Guarda ambas comparaciones con el mismo formato de hoja para poder contrastarlas sin depender de la memoria.
 
 ## Fuentes
 
-- Netflix, guía de estilo de texto temporizado para español (castellano y latinoamericano). https://partnerhelp.netflixstudios.com/hc/en-us/articles/217349997-Castilian-Latin-American-Spanish-Timed-Text-Style-Guide Qué respalda: caracteres por línea, líneas, velocidad de lectura y guiones de esa plataforma. (oficial, consultada el 2026-12-26)
-- Netflix, requisitos generales de la guía de texto temporizado. https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements Qué respalda: duración mínima y máxima. (oficial, consultada el 2026-12-26)
-- W3C, *Understanding Success Criterion 1.2.2: Captions (Prerecorded)*. https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html Qué respalda: contenido de los subtítulos accesibles. (oficial, consultada el 2026-12-26)
-- Díaz Cintas, Jorge y Remael, Aline. *Audiovisual Translation: Subtitling*, Routledge. Qué respalda: técnicas y criterios de subtitulado. (sugerida, no consultada en esta versión)
-- UNE 153010, norma española sobre subtitulado para personas sordas. Qué respalda: convenciones de accesibilidad en España. (sugerida, no consultada en esta versión)
+- ISO 999, *Information and documentation — Guidelines for the content, organization and presentation of indexes*. Qué respalda: criterios de un índice bien construido, contra los que se revisa cualquier propuesta (sugerida, no consultada en esta versión).
+- Nancy C. Mulvany, *Indexing Books*, University of Chicago Press. Qué respalda: la diferencia entre indizar ideas y listar apariciones (sugerida, no consultada en esta versión).
+- Christopher D. Manning, Prabhakar Raghavan y Hinrich Schütze, *Introduction to Information Retrieval*, Cambridge University Press. Qué respalda: definiciones de precisión y exhaustividad y ponderación de términos (sugerida, no consultada en esta versión).
+- Dan Jurafsky y James H. Martin, *Speech and Language Processing*. Qué respalda: reconocimiento de entidades y modelos de lenguaje (sugerida, no consultada en esta versión).
+- American Society for Indexing. Qué respalda: recursos profesionales sobre indización asistida (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica los criterios de Localización de libros: más allá de traducir a un medio con límites de tiempo, y se conecta con el bloque de guion, dramaturgia y escritura audiovisual, donde el diálogo se escribe para ser oído. La siguiente, Traducción asistida (TAO) y memorias de traducción, deja el vídeo y vuelve al volumen de texto: cómo las herramientas te ayudan a mantener la coherencia cuando hay miles de segmentos y muchas repeticiones.
+Esta clase se apoya en Indexación de libros: índices analíticos y prepara IA aplicada al ecosistema editorial, donde se estudian el uso, la declaración y la verificación de estos sistemas con más amplitud. La lista de variantes que preparaste es una pequeña extensión de Control de autoridades.
+
+La siguiente clase, Archivística básica para editoriales, cambia de escala: en lugar de ordenar el contenido de un libro, ordenarás los documentos que la editorial produce al hacerlo, incluidas las salidas de herramientas y las decisiones que hoy anotaste.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.13](../../31/13/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.15 →](../../31/15/README.md)**
+**[← Clase 31.13](../../31/13/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.15 →](../../31/15/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

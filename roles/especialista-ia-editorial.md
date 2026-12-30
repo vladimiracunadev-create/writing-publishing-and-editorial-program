@@ -81,24 +81,24 @@ La política final, el presupuesto y la responsabilidad legal corresponden a la 
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 32 · IA aplicada al ecosistema editorial](../classes/32/01/README.md)
-  - [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md)
-  - [32.02 · IA asistida vs generada](../classes/32/02/README.md)
-  - [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
-  - [32.15 · Pipeline multiagente + humano](../classes/32/15/README.md)
-  - [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
-  - [32.19 · Auditoría de obra asistida](../classes/32/19/README.md)
-  - [32.23 · Evaluación y métricas de calidad editorial con IA](../classes/32/23/README.md)
-  - [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md)
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/48/01/README.md)
-  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
-  - [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
-  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
-  - [48.14 · Política institucional de ética editorial](../classes/48/14/README.md)
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)
-  - [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md)
-  - [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
-  - [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md)
+- [Parte 33 · IA aplicada al ecosistema editorial](../classes/33/01/README.md)
+  - [33.01 · IA y edición: panorama y vocabulario](../classes/33/01/README.md)
+  - [33.02 · IA asistida vs generada](../classes/33/02/README.md)
+  - [33.09 · Alucinaciones y fact-checking](../classes/33/09/README.md)
+  - [33.15 · Pipeline multiagente + humano](../classes/33/15/README.md)
+  - [33.16 · Copyright, procedencia y privacidad](../classes/33/16/README.md)
+  - [33.19 · Auditoría de obra asistida](../classes/33/19/README.md)
+  - [33.23 · Evaluación y métricas de calidad editorial con IA](../classes/33/23/README.md)
+  - [33.26 · Proyecto humano+IA auditable](../classes/33/26/README.md)
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../classes/49/01/README.md)
+  - [49.01 · Ética editorial: principios](../classes/49/01/README.md)
+  - [49.08 · Transparencia en el uso de IA](../classes/49/08/README.md)
+  - [49.13 · Gestión de errores y rectificación pública](../classes/49/13/README.md)
+  - [49.14 · Política institucional de ética editorial](../classes/49/14/README.md)
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../classes/28/01/README.md)
+  - [28.11 · Sinopsis, texto de ventas y SEO](../classes/28/11/README.md)
+  - [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
+  - [28.20 · Gestión de metadatos a escala](../classes/28/20/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -118,12 +118,12 @@ Empleadores típicos: editoriales medianas y grandes, plataformas, empresas de s
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
-- Enviar manuscritos inéditos a servicios sin revisar términos de uso y confidencialidad (clase 32.24).
-- Aceptar salidas sin verificar hechos, citas y referencias (clase 32.09).
-- Ocultar el uso de IA a autores, lectores o plataformas que lo exigen declarar (clases 32.17 y 48.08).
-- Confiar en detectores de texto generado como prueba concluyente (clase 32.22).
-- Ignorar sesgos y representación en las salidas (clase 32.20).
-- Usar material con licencias dudosas o datos de entrenamiento sin base clara (clase 32.21).
+- Enviar manuscritos inéditos a servicios sin revisar términos de uso y confidencialidad (clase 33.24).
+- Aceptar salidas sin verificar hechos, citas y referencias (clase 33.09).
+- Ocultar el uso de IA a autores, lectores o plataformas que lo exigen declarar (clases 33.17 y 49.08).
+- Confiar en detectores de texto generado como prueba concluyente (clase 33.22).
+- Ignorar sesgos y representación en las salidas (clase 33.20).
+- Usar material con licencias dudosas o datos de entrenamiento sin base clara (clase 33.21).
 - Reemplazar trabajo profesional sin considerar las condiciones laborales y el impacto en la cadena editorial.
 
 ## ✅ Señales de que estás listo/a

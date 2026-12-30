@@ -50,15 +50,15 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 ### Etapa 2 · Fuentes, entrevista y verificación
 
-**Partes:** [Parte 11](../partes/11-periodismo.md), [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) y [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md)
+**Partes:** [Parte 11](../partes/11-periodismo.md), [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) y [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md)
 
 - [11.03 · Fuentes: tipos, verificación y protección](../classes/11/03/README.md)
 - [11.04 · Entrevista periodística](../classes/11/04/README.md)
 - [18.11 · Preparar una entrevista](../classes/18/11/README.md)
 - [18.12 · Tipos de pregunta y escucha en entrevista](../classes/18/12/README.md)
 - [11.12 · Verificación de hechos (fact-checking)](../classes/11/12/README.md)
-- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
-- [33.13 · Entrevistas como fuente](../classes/33/13/README.md)
+- [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
+- [34.13 · Entrevistas como fuente](../classes/34/13/README.md)
 
 **Evidencia al cerrar la etapa:** cuaderno de verificación con al menos diez afirmaciones contrastadas con dos fuentes independientes y una entrevista transcrita.
 
@@ -78,27 +78,27 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 
 ### Etapa 4 · Investigación, datos y entorno digital
 
-**Partes:** [Parte 11](../partes/11-periodismo.md) y [Parte 33](../partes/33-investigacion-y-documentacion.md)
+**Partes:** [Parte 11](../partes/11-periodismo.md) y [Parte 34](../partes/34-investigacion-y-documentacion.md)
 
 - [11.10 · Periodismo de investigación](../classes/11/10/README.md)
 - [11.11 · Periodismo de datos](../classes/11/11/README.md)
 - [11.15 · Fotografía y fotoperiodismo](../classes/11/15/README.md)
 - [11.16 · Periodismo digital y SEO](../classes/11/16/README.md)
-- [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md)
-- [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md)
+- [34.05 · Archivos, hemerotecas y fuentes orales](../classes/34/05/README.md)
+- [34.16 · Trazabilidad: de la nota al texto final](../classes/34/16/README.md)
 
 **Evidencia al cerrar la etapa:** minidossier con hipótesis, fuentes primarias, tabla de datos y cadena de trazabilidad del dato al texto.
 
 ### Etapa 5 · Ética, derecho e IA
 
-**Partes:** [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+**Partes:** [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) y [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
 - [11.18 · Ética, errores y rectificaciones](../classes/11/18/README.md)
 - [11.19 · Derecho a la información y límites legales](../classes/11/19/README.md)
-- [36.20 · Derecho a la información, difamación y privacidad](../classes/36/20/README.md)
-- [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
-- [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
-- [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+- [37.20 · Derecho a la información, difamación y privacidad](../classes/37/20/README.md)
+- [37.18 · Derechos e inteligencia artificial](../classes/37/18/README.md)
+- [49.08 · Transparencia en el uso de IA](../classes/49/08/README.md)
+- [49.13 · Gestión de errores y rectificación pública](../classes/49/13/README.md)
 - [11.22 · Proyecto: reportaje con dossier de fuentes](../classes/11/22/README.md)
 
 **Evidencia al cerrar la etapa:** reportaje con dossier de fuentes, protocolo de rectificación y declaración de uso de IA.
@@ -152,10 +152,10 @@ Más detalle de cada perfil en el [índice de roles](../roles/README.md). Esta r
 ## Partes del programa que recorre
 - [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 11.01–11.22
 - [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) · clases 34.01–34.18
 - [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md) · clases 18.01–18.18
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 49.01–49.14
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
 <!-- partes:fin -->
 
 ---

@@ -89,23 +89,23 @@ Su valor es doble: cuida el costo unitario (papel, formato, encuadernación, tir
   - [20.21 · Dossier de producción](../classes/20/21/README.md)
   - [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
   - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
-- **[Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)**
-  - [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
-  - [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
-  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
-  - [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
-  - [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md)
-  - [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md)
-- **[Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)**
-  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-  - [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
-  - [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
-  - [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
-- **[Parte 24 · Software y producción editorial](../classes/24/01/README.md)**
-  - [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
-  - [24.24 · Sistemas de gestión editorial y DAM](../classes/24/24/README.md)
-  - [24.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/24/25/README.md)
-  - [24.27 · QA digital](../classes/24/27/README.md)
+- **[Parte 26 · Tipografía, diseño y producción física](../classes/26/01/README.md)**
+  - [26.11 · Papel: tipos, gramaje y volumen](../classes/26/11/README.md)
+  - [26.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/26/13/README.md)
+  - [26.17 · Preprensa: sangrado, trazado y troquel](../classes/26/17/README.md)
+  - [26.19 · Cálculo de costos de producción](../classes/26/19/README.md)
+  - [26.20 · Cotización y trato con imprentas](../classes/26/20/README.md)
+  - [26.24 · Proyecto: especificación técnica para imprenta](../classes/26/24/README.md)
+- **[Parte 27 · Digital publishing, EPUB y accesibilidad](../classes/27/01/README.md)**
+  - [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+  - [27.07 · Validación con EPUBCheck](../classes/27/07/README.md)
+  - [27.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/27/10/README.md)
+  - [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
+- **[Parte 25 · Software y producción editorial](../classes/25/01/README.md)**
+  - [25.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/25/01/README.md)
+  - [25.24 · Sistemas de gestión editorial y DAM](../classes/25/24/README.md)
+  - [25.25 · Gestión de proyectos editoriales: Notion, Trello, Airtable](../classes/25/25/README.md)
+  - [25.27 · QA digital](../classes/25/27/README.md)
 
 ## 📈 Progresión de carrera
 

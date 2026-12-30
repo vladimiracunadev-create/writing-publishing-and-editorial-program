@@ -1,383 +1,453 @@
 <div align="center">
 
-# 📗 Clase 47.14 — Edición de libros ilustrados y álbumes
+# 📗 Clase 47.14 — Producción ejecutiva y financiamiento
 
-**Bloque 47 · Edición educativa, técnica y especializada · clase 14 de 17**
+**Bloque 47 · Escena, pantalla y producción de obras · clase 14 de 28**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 47.13](../../47/13/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.15 →](../../47/15/README.md)**
+**[← Clase 47.13](../../47/13/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.15 →](../../47/15/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
+**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Edición de diccionarios y obras de referencia buscaste uniformidad: cada entrada con el mismo esquema. En un álbum ilustrado pasa casi lo contrario: cada doble página puede ser distinta, y la coherencia está en el ritmo. Traes de Edición para lectura inicial y alfabetización la relación entre imagen y aprendizaje de lectura, de Guion de cómic y novela gráfica la idea de que el espacio entre imágenes cuenta y de Tipografía, diseño y producción física la construcción de cuadernillos.
+En Showrunner: rol y responsabilidades viste a una persona que sostiene la visión y la operación de una serie. En Dirección de producción y plan de rodaje aprendiste a calcular días y recursos. Ahora la pregunta es anterior y más incómoda: ¿quién consigue que el proyecto exista y con qué dinero?
 
-El caso conductor es inventado. Pilar Robledo entrega a la editora Tamara Solís un texto de treinta líneas sobre una niña que busca su sombra a lo largo de un día. Pide que cada frase vaya con un dibujo que muestre exactamente lo que dice. El ilustrador Ramiro Ortiz hace una prueba y responde: «Si dibujo lo que dice cada frase, sobro. ¿Puede la sombra estar haciendo otra cosa?».
+El caso conductor es ficticio. *El injerto* quiere pasar de corto casero a producción con equipo pagado. Marcela actúa como productora ejecutiva. Hay un borrador de presupuesto de un total que llamaremos 100 unidades, para no usar cifras de ningún país ni moneda. La autora de la novela, Carmen, debe autorizar la adaptación. Marcela puede aportar una parte propia; hay una convocatoria de fondo de cortometrajes cuyas bases debe leer; una plataforma local ha expresado interés en comprarlo antes de rodar, y un vivero podría patrocinar con especies y espacio.
 
-Vas a producir un archivo llamado `maqueta-album.md`: la maqueta de un álbum con paginación, texto por página y notas para ilustración, probada con un cuadernillo plegado.
+Vas a producir `plan-financiamiento.md` con fuentes, montos supuestos y calendario de entrada. Es la evidencia de la clase.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar cómo se reparte el relato entre texto, imagen, composición y paso de página.
-2. Planificar la paginación de un álbum a partir de un pliego habitual y adaptarla.
-3. Usar el giro de página para crear expectativa, sorpresa o pausa.
-4. Escribir notas para la ilustración que orienten sin dibujar por otra persona.
-5. Coordinar el trabajo entre autoría, ilustración, diseño y producción con acuerdos claros.
-6. Comprobar originales, márgenes, sangres y zonas del lomo.
-7. Probar una maqueta leyéndola en voz alta y observando dónde mira quien la escucha.
+1. Explicar las responsabilidades de la producción ejecutiva.
+2. Comparar fuentes de financiamiento por lo que exigen a cambio.
+3. Armar un plan con fuentes, montos, estado y supuestos declarados.
+4. Proyectar un calendario de cobros y pagos y detectar huecos de caja.
+5. Negociar con criterios claros sin comprometer lo que no puedes.
+6. Reconocer cómo la financiación puede condicionar el contenido.
+7. Informar a socios y financiadores con honestidad.
 
 ## Por qué importa
 
-En un álbum, un error de paginación puede arruinar el efecto que sostiene la historia: si la sorpresa se ve antes de girar la hoja, ya no hay sorpresa. Si el texto cae donde está la cara del personaje, se pierde. Si la ilustración muestra exactamente lo que el texto dice, se desperdicia la mitad del lenguaje.
+Un guion sin dinero es un texto. Un proyecto con dinero mal organizado puede quedarse a medias, dejar deudas o impagos a quienes trabajaron. La producción ejecutiva responde por ambos resultados.
 
-Además, el álbum es un trabajo de varias manos. La edición tiene que sostener la visión de la ilustración sin perder la del texto, y decirlo pronto evita discusiones cuando ya se pintó.
+Además, cada fuente tiene condiciones. Un fondo pide informes y puede exigir que el gasto ocurra en cierto lugar; una preventa compromete fechas y entregas; un patrocinador puede querer su producto en pantalla. Si no se ven antes, se descubren cuando ya se rodó.
+
+Para quien escribe, saberlo permite entender por qué un productor pide cambios. Para quien edita o adapta, muestra cuánto pesa la autorización de los derechos al inicio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Texto e imagen | Se completan, se repiten o se oponen | Define cómo lee el lector |
-| Doble página | Unidad de composición | El ojo ve las dos a la vez |
-| Giro de página | Oculta y revela | Genera tensión y ritmo |
-| Cuadernillo | Fija el número de páginas | Condiciona presupuesto y estructura |
-| Colaboración | Varias autorías | Requiere acuerdos y respeto |
+| Producción ejecutiva | Reunir dinero, equipo y decisiones | Alguien responde por el conjunto |
+| Plan de financiamiento | Fuentes, montos y estado | Muestra cuánto falta de verdad |
+| Flujo de caja | Fechas de entrada y salida | Un proyecto con fondos puede quedar sin efectivo |
+| Condiciones | Lo que cada fuente exige | Afectan contenido, plazo y derechos |
+| Derechos | Permiso para producir | Sin ellos no hay proyecto |
+| Rendición | Informes y comprobantes | Sostiene la confianza y cumple contratos |
 
 ## La idea, paso a paso
 
-### Qué es un álbum ilustrado
+### Qué hace la producción ejecutiva
 
-Un **álbum ilustrado** es un libro donde texto e imagen construyen juntos el relato, de modo que quitar uno cambia la obra. Se distingue del libro ilustrado, en que las imágenes acompañan un texto que se entiende solo. La frontera es gradual. Lo que importa a la edición es saber qué tiene entre manos: si las imágenes son adorno, se puede cambiar una sin reescribir; si son relato, cualquier cambio de una afecta a la otra.
+La **producción ejecutiva** reúne dinero, equipo y decisiones de alto nivel: define el plan de financiamiento, negocia con socios, asegura derechos, controla el presupuesto y responde por el resultado. El título se usa de formas distintas según el país y el formato: puede designar a quien aporta dinero, a quien lo consigue, a un showrunner o a una empresa. Por eso conviene escribir qué hace cada persona y qué puede firmar.
 
-El álbum no es necesariamente infantil. Hay álbumes para personas adultas sobre duelo, migración o memoria. Decidir el público cambia tema, tono, formato y circuito de venta.
+No confundas la producción ejecutiva con la dirección de producción. La primera pregunta si el proyecto puede existir y a quién se le promete qué; la segunda, cómo se rueda.
 
-### El reparto del relato
+### La base: derechos y documentos
 
-![Cuatro capas de un álbum ilustrado: el texto, la imagen, la composición de la doble página y el paso de página](../../../assets/diagramas/clases/47-14-1.svg)
+Antes de pedir dinero hay que tener derecho a hacer la obra. Para *El injerto*, Carmen debe autorizar la adaptación por escrito, con territorio, plazo, medios y lo que puede hacerse con el resultado. Sin ese acuerdo, ningún fondo ni plataforma debería comprometerse, y quien aporte dinero estaría expuesto.
 
-La figura separa las capas en que se cuenta un álbum. Lo que se ve es que el paso de página es parte del lenguaje, no un accidente de la encuadernación. La conclusión es que el texto no se escribe como un cuento corto al que luego se ponen dibujos: se escribe pensando en lo que la imagen dirá y en lo que callará. La figura deja de valer para libros que se leen en una pantalla con desplazamiento continuo, donde el giro desaparece y hay que sustituirlo por otra cosa.
+Junto a los derechos: guion, sinopsis, plan, presupuesto, currículum de quienes participan, carta de intención de quienes quieran apoyar. Una **carta de intención** expresa interés; no suele obligar a pagar. No la cuentes como dinero.
 
-### Cuatro relaciones entre texto e imagen
+![Cuatro niveles anidados de la producción ejecutiva, desde la idea y sus derechos hasta el control del dinero y los compromisos](../../../assets/diagramas/clases/47-14-1.svg)
 
-![Cuatro cuadrantes según si la imagen repite, amplía, contradice o sigue su propia línea respecto del texto](../../../assets/diagramas/clases/47-14-3.svg)
+La figura ordena las capas. Sostiene que el financiamiento descansa en los derechos y el presupuesto, de modo que un problema abajo invalida lo de arriba. Deja de valer como orden temporal estricto: a menudo se buscan apoyos mientras se negocian derechos, siempre que se declare que están en trámite.
 
-La matriz ordena las relaciones más habituales. La que repite confirma lo dicho y puede ayudar a quien empieza a leer. La que amplía añade: el texto dice que la niña sale, la imagen muestra que lleva botas de agua y el cielo está despejado. La que contradice crea ironía: «Nadie me sigue», dice la niña, y la sombra va detrás. La que sigue su línea cuenta otra historia en segundo plano, como un gato que persigue un ovillo por todo el libro. La figura no es una clasificación cerrada; una misma doble página puede combinar dos. Pilar pedía repetición; Ramiro propone contradicción, que es donde el libro gana.
+### Fuentes habituales
 
-El estudio de Perry Nodelman sobre el modo en que las palabras y las imágenes se limitan y amplían entre sí es una referencia conocida para pensar estas relaciones.
+**Aportes propios.** Dinero, equipos o trabajo de quienes producen. Flexibles, pero el riesgo recae en ellos. Decide por escrito cuánto estás dispuesto a perder.
 
-### La estructura del libro de 32 páginas
+**Fondos públicos o privados de fomento.** Concursos con bases: gastos admitidos, plazos, cofinanciación exigida, informes. Se tratan en la clase siguiente.
 
-Muchos álbumes se construyen sobre 32 páginas, un múltiplo cómodo de la impresión en pliegos de 16. No es una regla universal: hay libros de 24, 40 o 48 páginas, con otros formatos y encuadernaciones. El número de páginas disponibles para la historia depende de cuántas se usen en guardas, portada y créditos. Un reparto habitual deja alrededor de doce a catorce dobles páginas para el relato; el tuyo lo fija tu plan.
+**Preventa.** Una cadena, plataforma o distribuidor compra derechos antes de que la obra exista y paga, en todo o en parte, contra entregas. Condiciona calendario, formato y a veces contenido.
 
-Dibuja una tira con las páginas numeradas y marca qué es cada una antes de escribir. Si las guardas llevan ilustración, decide si forman parte del relato: pueden abrir y cerrar la historia, como el mismo jardín al amanecer y al anochecer.
+**Coproducción.** Dos o más productoras comparten dinero, derechos y riesgo. Exige un contrato que reparta todo y decida quién manda en qué.
 
-### El giro de página
+**Patrocinio y apoyo en especie.** Una empresa aporta dinero, bienes o servicios a cambio de visibilidad. El vivero puede prestar rosales y espacio; tiene valor, pero no paga sueldos.
 
-La doble página impar oculta lo que viene. Quien lee no sabe qué hay al otro lado. Coloca las revelaciones después del giro: en la página derecha, la frase que abre la expectativa; al girar, la imagen que la responde. Si el personaje abre una caja, no muestres lo que hay dentro en la misma doble.
+**Financiación colectiva.** Muchas personas aportan pequeñas cantidades, a menudo a cambio de recompensas. Requiere campaña, comisiones de la plataforma y entrega de lo prometido.
 
-El giro también crea pausa. Una frase que termina en «y entonces» antes de girar hace respirar. Demasiados «y entonces» cansan. La variación de ritmo, dobles llenas y páginas casi en blanco, es parte de la historia.
+**Préstamos e inversión.** El dinero se devuelve o da participación en ingresos. No asumas ingresos que no puedes justificar.
 
-### El texto: poco, pensado para la voz
+![Tres columnas que comparan aportes propios, un fondo público y una preventa según lo que exigen a cambio](../../../assets/diagramas/clases/47-14-2.svg)
 
-Un álbum suele leerse en voz alta, muchas veces por un adulto que lee al niño. El texto debe sonar bien: repeticiones con sentido, frases que caben en una respiración, puntuación que guíe la entonación. Léelo en voz alta varias veces y pide que otra persona lo haga. Donde tropiece, revisa.
+La comparación muestra tres fuentes según lo que piden a cambio. Sostiene que no hay dinero neutro: cambia la flexibilidad y las obligaciones. Deja de valer como descripción universal, porque cada acuerdo concreto puede ser más o menos estricto.
 
-Elimina lo que la imagen ya cuenta. «La niña, que llevaba un vestido rojo y dos trenzas, caminó» sobra si se ve. Conserva lo que la imagen no puede decir: un nombre, un pensamiento, un sonido, el paso del tiempo.
+### Montos supuestos y estados
 
-### Miniaturas y maqueta física
+El plan de financiamiento es una tabla. Cada fila tiene fuente, monto, tipo (dinero o especie), estado, condiciones y fecha prevista de cobro. Los estados deben ser honestos: confirmado con documento, en negociación, postulado, solo posible.
 
-![Secuencia de seis pasos: leer el texto en voz alta, dividirlo en páginas, hacer miniaturas, construir maqueta, probar lectura y afinar con la ilustración](../../../assets/diagramas/clases/47-14-2.svg)
+| Fuente | Monto (unidades) | Tipo | Estado | Condición principal |
+| --- | --- | --- | --- | --- |
+| Aporte de Marcela | 15 | Dinero | Confirmado | Límite de riesgo propio |
+| Fondo de cortos | 40 | Dinero | Postulado | Bases por leer y cumplir |
+| Preventa a plataforma local | 25 | Dinero | En negociación | Entrega y ventana exclusiva |
+| Vivero | 8 | Especie | Carta firmada | Crédito y cuidado de plantas |
+| Por cubrir | 12 | — | Sin fuente | |
 
-La secuencia muestra que antes de pintar se piensa en pequeño. Lo que sostiene es que las miniaturas permiten probar muchas soluciones baratas, y la maqueta física, comprobar el ritmo pasando hojas, algo que una pantalla no permite. Deja de valer como secuencia rígida cuando la historia nace de imágenes: entonces el texto puede llegar después.
+Las cifras son ficticias. La fila «por cubrir» es la más útil: dice cuánto falta. No la escondas sumando dinero que no tienes.
 
-La maqueta es un cuadernillo plegado con bocetos esquemáticos y el texto pegado en su sitio. No necesita estar bien dibujada. Necesita mostrar dónde va cada cosa. Imprímela al tamaño final o cercano.
+### Flujo de caja: cuándo entra y cuándo sale
 
-### Notas para ilustración
+Puedes tener financiado el proyecto y no poder pagar el rodaje. Los fondos suelen pagar en tramos, con parte al firmar y parte contra informes; una preventa puede pagar al entregar. Los sueldos, el alquiler y la comida se pagan antes.
 
-Una buena nota dice lo que el lector debe entender y deja la solución a quien ilustra. «En esta doble, la niña no sabe que la sombra la imita; el lector sí» es mejor que «dibujar niña de perfil a la izquierda con la sombra en diagonal a la derecha». Si un elemento es indispensable para la historia, señálalo: «el ovillo debe ser reconocible porque aparece de nuevo en la doble 11».
+El **flujo de caja** es la tabla por semanas o meses de cobros y pagos con el saldo acumulado. Si el saldo cae por debajo de cero, hay que adelantar dinero, renegociar fechas de pago, pedir un anticipo o cambiar el calendario. No se resuelve dejando de pagar a las personas.
 
-Separa en la nota lo obligatorio, lo sugerido y lo libre. Una autora que describe cada detalle convierte al ilustrador en ejecutor, y pierde lo que solo él puede aportar.
+| Momento | Entra | Sale | Saldo |
+| --- | --- | --- | --- |
+| Preproducción | 15 (propio) | 10 | 5 |
+| Rodaje | 0 | 45 | -40 |
+| Postproducción | 24 (primer tramo del fondo) | 20 | -36 |
+| Entrega | 25 (preventa) | 10 | -21 |
 
-### Colaboración y acuerdos
+El ejemplo muestra un hueco en el rodaje aunque al final entren más recursos. Un plan que solo mira el total no lo ve. Las cifras ficticias no incluyen el saldo restante del fondo ni lo que falta cubrir, y conviene mostrarlo así.
 
-Aclara desde el inicio quién tiene la palabra en qué. ¿Puede el ilustrador proponer cambios de texto? ¿La autora aprueba bocetos? ¿Cuántas rondas? ¿Quién paga las correcciones que nacen de un cambio de texto tardío? Los contratos, la cesión de derechos sobre las ilustraciones y las regalías se rigen por acuerdos y por la ley aplicable; esta clase no asesora. Los originales físicos tienen un propietario y un recorrido: acuerda quién los conserva y cómo se devuelven.
+![Secuencia de cinco momentos en que el dinero se confirma, entra y se gasta, con el desfase entre gasto y cobro](../../../assets/diagramas/clases/47-14-3.svg)
 
-### Originales, resolución y color
+El flujo resume el calendario: buscar, confirmar, cobrar, gastar y rendir. Sostiene que entre confirmación y cobro puede haber meses y que el gasto no espera. Deja de valer si la fuente paga por adelantado todo, algo que no conviene suponer.
 
-Pide a quien ilustra el formato de entrega al inicio: tamaño final, márgenes, sangre, zonas donde no poner elementos, resolución y perfil de color que la imprenta requiera. Si el original es físico, el escaneo se hace con calibración. Las pruebas de color sobre el papel final son imprescindibles: un amarillo suave puede desaparecer en papel poroso.
+### Contingencia y riesgo financiero
 
-### El lomo, la sangre y la zona segura
+Reserva una partida para imprevistos en el presupuesto y piensa qué pasa si una fuente cae. Para cada fila no confirmada, escribe el plan B: recortar, aplazar, buscar otra fuente o no producir. Decidir no producir con estas condiciones es una decisión legítima de la producción ejecutiva.
 
-Las dobles páginas cruzan el lomo, que puede tragar varios milímetros según la encuadernación. No pongas caras, palabras ni objetos clave en el centro. La **sangre** es la parte de la imagen que se extiende más allá del corte para que no quede borde blanco; la **zona segura**, el margen interior donde nada importante se corta. Cada imprenta tiene sus valores; pídelos, no los supongas.
+Define un **punto de decisión**: una fecha en la que, si no se han confirmado ciertos fondos, se aplaza. Así nadie firma contratos confiando en la esperanza.
 
-### La cubierta
+### Cómo condiciona el dinero
 
-La cubierta es la primera doble página del libro aunque no lo parezca. Muestra el tono sin revelar la sorpresa. El título debe leerse a distancia. Prueba cómo se ve reducida, como aparecerá en una tienda digital, y revisa que la contracubierta continúe la imagen o la rompa a propósito. El lomo lleva título y nombre si hay espacio.
+Aceptar un patrocinio puede implicar mostrar una marca; una preventa, ajustar la duración o evitar un tema; un fondo, rodar en una región. A veces es razonable y a veces cambia la obra. El criterio: ¿la condición altera lo que la historia necesita? Si sí, negocia o renuncia.
 
-### Accesibilidad y representación
+Escribe en el acuerdo quién aprueba qué y hasta dónde. «Se consultará» no es lo mismo que «requiere aprobación».
 
-Los álbumes pueden acercarse a lectores con baja visión mediante contraste, texto en zonas limpias y ediciones en formatos accesibles, como audio con descripción de imágenes. La descripción de un álbum debe transmitir la relación con el texto, sin adelantar lo que la imagen revela al giro. La representación de personas, cuerpos, familias y culturas merece revisión con lectores de esos grupos: un estereotipo dibujado persiste más que uno escrito.
+### Negociar
 
-### Lo que un adulto compra y un niño vive
+Prepara lo que necesitas, lo que puedes ceder y lo que no, y la alternativa si no hay acuerdo. No prometas lo que no controlas: fechas de un intérprete que no ha firmado, derechos que no tienes, audiencias que no puedes demostrar.
 
-El álbum suele tener un comprador y un lector distintos. La editorial no debe optimizar solo para el primero: un libro que parece correcto a un adulto puede aburrir a un niño. Probar con quienes leerán, con permisos apropiados, muestra dónde se ríen, qué señalan y qué piden volver a mirar.
+Pide todo por escrito. Antes de firmar, que alguien con conocimiento jurídico revise, especialmente exclusividad, derechos cedidos, garantías, penalidades y forma de pago. Lo que sigue depende de la ley aplicable y no es asesoría legal.
 
-### Seguir el ojo por la doble página
+### Control, rendición y confianza
 
-En una doble página el lector no lee de izquierda a derecha como en prosa: mira primero lo que más contrasta, lo que tiene una cara o lo que se mueve, y después vuelve al texto. La composición puede conducir ese recorrido. Una mirada dibujada hacia la derecha empuja a girar; una línea diagonal que baja puede sugerir caída o cansancio; un elemento pequeño en una esquina invita a buscarlo. El texto se coloca donde el ojo llegará en el momento adecuado. Si la frase dice que algo falta, quizá convenga que el ojo vea primero la ausencia y después la lea.
+Una vez que entra dinero, se registra cada gasto con comprobante, se compara con el presupuesto y se informa a los socios con la periodicidad pactada. Si algo cambia, se avisa temprano. Una mala noticia a tiempo se puede negociar; una tardía rompe la relación.
 
-Prueba a señalar con el dedo el recorrido esperado y compáralo con lo que hace alguien que mira sin instrucciones. Cuando difieren, la composición, no la persona, es lo que hay que revisar.
+Separa las cuentas del proyecto de las personales, aunque sea pequeño. Guarda contratos y recibos.
 
-### Tipografía dentro de la imagen
+### El expediente que abre puertas
 
-En el álbum, la letra es parte de la escena. Puede seguir una curva, crecer para sonar fuerte o quedar pequeña para un susurro. Cada uno de esos recursos añade sentido y estorba la lectura, así que se usan con intención y en pocos momentos. La familia elegida debe tener formas claras, sobre todo si el libro lo leerá alguien que empieza. Verifica que los textos en mayúsculas sostenidas o en cursiva no sean la única vía de una información importante.
+Casi toda fuente pide un paquete de documentos. Prepararlo una vez y actualizarlo evita empezar de cero en cada puerta. Suele incluir una sinopsis breve, la propuesta de la dirección, el guion o tratamiento, la prueba de derechos o el estado de la negociación, el plan de rodaje resumido, el presupuesto, el plan de financiamiento, los perfiles de las personas principales y cartas de apoyo. Cada convocatoria pide cosas distintas y con formatos propios; sigue las instrucciones y no entregues más de lo que piden.
 
-Las traducciones cambian el largo del texto. Si el libro puede publicarse en otra lengua, deja márgenes flexibles y mantén el texto como capa separada del arte; una palabra pintada dentro del dibujo obligará a repintar.
+Lo que se escribe para un fondo no sirve sin cambios para una plataforma. El fondo quiere saber cómo se cumplen sus objetivos y sus reglas; la plataforma, qué público verá la obra y cuándo estará lista; el patrocinador, qué obtiene y qué riesgos asume. Cambia el énfasis, no los hechos. Las cifras, fechas y compromisos deben ser coherentes en todos los documentos, porque quienes financian se comparan notas y las contradicciones destruyen la confianza.
 
-### El color y la luz como relato
+### Negociar una preventa: qué se vende exactamente
 
-La paleta puede contar el paso del día, el estado de ánimo o la distancia. En el libro de la sombra, la luz cambia de tono desde la mañana hasta la noche y la longitud de la sombra informa la hora, sin decirlo. Acuerda con quien ilustra qué colores son significativos, porque un ajuste de impresión que los altere cambia el relato. Si un color lleva información, debe existir otra señal que la sostenga para quien no lo percibe.
+Cuando una plataforma dice que quiere «la película», hay que preguntar qué derechos, en qué territorio, durante cuánto tiempo, con qué exclusividad y en qué medios. Una licencia exclusiva por varios años en todo el mundo vale cosas muy distintas de una no exclusiva por un año en un país. También importan cuándo se paga, qué se entrega, con qué especificaciones técnicas, quién paga las correcciones y qué ocurre si la plataforma decide no emitir.
 
-### Ritmo: llenas, vacías y silencios
+Comprueba que lo que vendes coincide con lo que la autoría te licenció. Si Carmen cedió la adaptación para exhibición en festivales y la plataforma pide streaming mundial, no puedes prometerlo sin ampliar el acuerdo. Esta cadena de derechos es parte del financiamiento y se vuelve a ver en Derechos musicales y de imagen en producción.
 
-Una serie de dobles igualmente densas fatiga. Alterna una escena ancha con una viñeta pequeña, una doble llena de detalles con una casi vacía. El vacío puede ser la emoción: la niña sola en un fondo sin nada. Planifica el ritmo en una sola hoja con las miniaturas juntas, para ver la curva completa de tensión. Si las tres escenas más fuertes están seguidas, ninguna respira.
+### La coproducción en breve
 
-### Revisión con el equipo de producción
+Una coproducción reparte trabajo, dinero y decisiones entre dos o más entidades. Antes de firmar conviene definir quién aporta qué, quién controla las cuentas, quién tiene la última palabra sobre el corte, cómo se reparten ingresos y derechos, qué pasa si una parte incumple y cómo se resuelven los desacuerdos. Entre países hay acuerdos de coproducción que permiten a una obra acceder a apoyos de ambos, con requisitos propios que cambian; verifícalos en las autoridades de cada país antes de planificar sobre ellos.
 
-Antes de pintar en definitivo, reúne a quien ilustra, a quien diseña y a quien imprime. Confirma formato, número de páginas, papel, encuadernación, márgenes, sangre, perfil de color y calendario. Un cambio de formato tras pintar obliga a recortar arte. Lleva la maqueta y pregunta qué del plan es costoso o imposible: un corte en la página, un desplegable o una tinta especial cambian presupuesto y plazos, y conviene saberlo antes.
+Una coproducción mal definida puede costar más que no tener socio, porque multiplica las aprobaciones y los calendarios.
 
-### Lectura acompañada y relectura
+### Financiación colectiva con cuidado
 
-Los álbumes se releen muchas veces. Esa relectura es un valor: los detalles de fondo, la segunda historia, la pista que se ve solo la tercera vez. Puede diseñarse a propósito, sembrando en las primeras páginas algo que cobra sentido después. Comprueba que esas pistas sigan existiendo después de cada corrección, porque un elemento de fondo es lo primero que se borra cuando alguien limpia una composición.
+Una campaña de este tipo es un trabajo de comunicación con fechas. Calcula las comisiones de la plataforma y del medio de pago, el coste de producir y enviar recompensas y el tiempo de atender preguntas. Promete solo recompensas que puedas cumplir y da fechas realistas. Define qué haces si no llegas a la meta, pues cada plataforma tiene su modalidad y puede devolver el dinero o no.
 
-La edición puede añadir una nota para quien lee al niño, breve y al final, con sugerencias de preguntas abiertas. No debe convertir el libro en una ficha escolar ni explicar la sorpresa.
+Quienes apoyan no son inversores salvo que el acuerdo lo establezca y la ley lo permita. No ofrezcas participación en ingresos sin asesoría, porque en muchos países las ofertas de inversión al público están reguladas.
 
-### Cómo se reciben los bocetos
+### El presupuesto como puente
 
-La revisión de bocetos es un momento delicado. Antes de opinar, pregunta qué intenta esa doble. Luego describe lo que ves y lo que entiendes, en ese orden, y no lo que habrías dibujado. «Veo a la niña de espaldas y no sé si está triste; la maqueta decía que el lector debe saber que la sombra la sigue» abre una conversación; «no me gusta la niña» la cierra. Agrupa observaciones por prioridad: lo que impide entender, lo que rompe la continuidad, y por último el gusto, que puede quedar en manos de quien ilustra.
+El financiamiento solo es creíble si el presupuesto lo es. Cada cifra debe poder explicarse: cotización, tarifa publicada o supuesto marcado. La siguiente clase detalla la construcción; aquí basta con exigir que el total incluya lo que a menudo se olvida: seguros, permisos, transporte, comidas, honorarios de contabilidad y revisión legal, copias, entrega y promoción mínima. Si estos conceptos aparecen después, el hueco por cubrir crece y la confianza baja.
 
-Envía las observaciones en una sola tanda consolidada, con un responsable. Dos personas de la editorial que mandan correcciones distintas al mismo ilustrador generan trabajo perdido y desconfianza.
+Pide a alguien que no participó que revise el presupuesto buscando olvidos. Es una tarde bien invertida.
 
-### Personajes consistentes
+### Cómo se habla con quien aporta dinero
 
-El lector reconoce al personaje por rasgos estables: forma, colores, tamaño respecto a lo que lo rodea, algún detalle propio. Antes de pintar las dobles finales, quien ilustra puede preparar una hoja de personaje con vistas y expresiones, y también de los objetos que se repiten. La edición usa esa hoja para cotejar. Los cambios inadvertidos, como una trenza que cambia de lado o una sombra que sale en la dirección contraria al sol, rompen la confianza del lector atento, que suele ser el más pequeño.
+Una conversación de financiamiento no es una súplica ni una venta a cualquier precio. Di qué es el proyecto en pocas frases, qué está resuelto y qué no, cuánto falta, qué pides y qué ofreces a cambio, y cuándo necesitas respuesta. Escucha las preocupaciones y contesta las que puedas. Si no sabes, di que lo averiguarás y cumple.
 
-La coherencia incluye la física del mundo inventado. Si las sombras se alargan al atardecer, deben hacerlo en todas las escenas de la tarde, salvo que la contradicción sea el chiste.
+No inventes apoyos, audiencias ni interés de otras entidades para crear urgencia. Se descubre y, además de romper la relación, puede tener consecuencias legales. La credibilidad de quien produce es un activo que se construye proyecto a proyecto.
 
-### Cómo se planifica el calendario
+### Cerrar: rendición final y lo que sigue
 
-La ilustración toma tiempo, mucho más que el texto, y conviene que el calendario lo diga. Un plan razonable separa texto cerrado, maqueta aprobada, bocetos, pruebas de color, arte final y correcciones, con fechas de decisión para cada uno. Lo que cambie después de una aprobación tiene coste y conviene declararlo. Reserva también margen para la prueba de color, porque una segunda tirada de prueba es frecuente.
+Al terminar, reúne comprobantes, compara lo gastado con lo presupuestado, entrega informes a quienes corresponde y conserva la documentación el tiempo que exijan los contratos y la ley. Devuelve o comunica lo que sobre según lo pactado. Informa a quienes apoyaron en especie o en campaña qué se hizo y dónde verlo.
 
-### Ediciones en varios formatos
+Revisa también qué salió distinto del plan: fuentes que tardaron, gastos olvidados, condiciones que no habías entendido. Ese aprendizaje vale para la siguiente solicitud.
 
-Un mismo álbum puede publicarse en tapa dura, en cartoné para manos pequeñas, en bolsillo o en digital. Cada uno cambia la relación entre páginas y manos. En cartoné, el número de páginas suele reducirse y habrá que decidir qué dobles se sacrifican o fusionan, lo que afecta al ritmo y a la sorpresa. En digital, decide si se conserva la doble página o se muestra una a una, y prueba en el tamaño de pantalla real. No asumas que la maqueta impresa se traslada sola.
+### Construir el flujo de caja paso a paso
 
-### Qué cambia cuando el álbum es para adultos
+Hacer un flujo de caja no requiere contabilidad. Escribe en filas los momentos del proyecto, por semanas si el calendario es corto. En una columna pon lo que entra, solo desde fuentes con fecha conocida o marcadas como supuesto. En otra, lo que sale: honorarios y sueldos con la fecha de pago pactada, alquileres y sus depósitos, comida, transporte, seguros, permisos, postproducción y entrega. La tercera columna es el saldo acumulado.
 
-Los álbumes para personas adultas suelen tratar asuntos complejos con pocas palabras. Aquí el riesgo no es la dificultad, sino la sobreexplicación: el texto que insiste en lo que la imagen ya muestra trata al lector como incapaz. La ambigüedad puede ser intencionada y conviene preservarla. A cambio, el contexto de venta y la cubierta deben orientar, para que un adulto no lo compre como libro infantil si no lo es, o al revés. Indica el público con claridad en la ficha comercial y revisa que la tienda no lo clasifique donde no corresponde.
+Luego somete la tabla a dos pruebas. La primera: retrasa cada cobro uno o dos meses y mira qué pasa. La segunda: aumenta los gastos en la contingencia que previste. Si cualquiera de las dos hunde el saldo, el plan es frágil. No es razón para abandonar, sí para buscar un anticipo, mover pagos con el acuerdo de quienes cobran o reducir el alcance antes de empezar.
 
-Si el relato nace de una experiencia real, como una migración o una pérdida, cuida a quienes puedan reconocerse: consentimiento, cambios que protejan identidades y posibilidad de retirar detalles antes de imprimir.
+Anota junto a cada fecha quién la confirma. Un «a treinta días» de una entidad cuenta desde un hecho, por ejemplo la aprobación de un informe, y esa aprobación puede tardar.
 
-### Las guardas, portada y créditos
+### Impuestos y obligaciones que no se ven
 
-Esas páginas no son relleno. Las guardas pueden presentar el escenario, repetir un motivo o cerrar la historia con un cambio. La portada interior puede mostrar la primera imagen. La página de créditos debe nombrar con exactitud a la autoría del texto y de las ilustraciones, a quienes diseñaron y a las traducciones, con los derechos y la información de edición que correspondan. El orden y la visibilidad de los nombres se acuerdan antes: quien ilustra es coautor del libro y debe figurar como tal, no como un crédito menor en letra pequeña.
+Los ingresos y los pagos pueden acarrear impuestos, retenciones, contribuciones sociales y obligaciones de facturación. Quién debe pagarlos y cuándo depende del país, de la forma jurídica de quien produce y del tipo de contrato. Si no se prevé, lo que parecía un presupuesto suficiente resulta corto, o aparecen deudas meses después. Consulta a una persona competente antes de recibir el primer cobro y añade la partida correspondiente al presupuesto y al flujo de caja. Esta clase no puede ni debe dar esa respuesta.
 
-### Cómo observar una lectura compartida
+Piensa también en la forma jurídica: producir como persona o como entidad cambia quién responde por las deudas. Es una decisión para tomar con asesoría y antes de firmar contratos de peso.
 
-Pide a una persona adulta que lea el álbum a un niño con la maqueta, con los permisos correspondientes. No intervengas. Observa quién sostiene el libro, dónde se detienen, qué señala el niño, qué pregunta, si pide volver atrás. Anota también cómo lee el adulto: dónde pierde el aliento, qué palabra cambia al leer. Esos cambios espontáneos suelen indicar que el texto se puede mejorar. Una o dos observaciones no prueban el éxito de un libro; sí encuentran fallos concretos que el equipo no veía.
+### Pagar bien y a tiempo
 
-### Escribir pensando en lo que no se dirá
+Al hablar de financiamiento es fácil tratar los sueldos como una variable más. No lo son. Acordar el pago por escrito, con importe, fecha y condiciones, protege a quien trabaja y al proyecto. Si alguien participa sin pago, debe saberlo de antemano, entender el motivo y aceptarlo libremente, y aun así pueden existir obligaciones legales, especialmente si hay relación de dependencia o menores.
 
-Una técnica para revisar el texto es escribir en una columna lo que la imagen puede contar y en otra lo que solo las palabras pueden decir. El color del vestido, la posición del perro y el tamaño de la habitación van a la primera. Un pensamiento, un recuerdo, un nombre, un olor, un sonido y el paso de una semana van a la segunda. Luego se borra del manuscrito todo lo de la primera columna que no sea indispensable por ritmo o por intención. A veces quedan diez frases donde había treinta, y la autora puede sentir que se ha perdido su trabajo. Explícale que no se ha perdido: lo llevará la imagen, y la nota para ilustración lo recoge.
+Si el dinero falta, se reduce el proyecto antes que recortar en silencio lo acordado. La reputación de una productora se construye con esas decisiones y circula rápido en un medio pequeño.
 
-Conserva sin embargo las repeticiones que forman parte del juego oral. Una fórmula que vuelve, «y la sombra, detrás», invita a quien escucha a decirla con quien lee. Eso no se ve en una columna y solo se descubre leyendo en voz alta.
+### Patrocinio y marcas en pantalla
 
-### Cuidar los originales
+El patrocinio de una empresa puede tomar la forma de dinero, productos o servicios a cambio de un agradecimiento, de una marca visible o de acciones de promoción. Acuerda qué se mostrará, en qué escena, cuánto tiempo y quién aprueba. Define qué pasa si la escena se corta en montaje, porque ocurre. En algunos lugares la publicidad integrada en una obra tiene reglas sobre identificación al público; verifícalas.
 
-Los originales en papel, acuarelas o collages, son piezas únicas. Define quién los transporta, con qué embalaje, dónde se escanean, quién responde si se dañan y cuándo se devuelven. Si se venderán o se exhibirán, el acuerdo debe decir quién puede hacerlo, porque poseer el original y poder reproducirlo son cosas distintas. Guarda además los archivos de escaneo sin recortar y sin ajustes, en un lugar con copia de seguridad: una reimpresión años después dependerá de ellos.
+Piensa en la coherencia: un producto que aparece de forma forzada puede restar credibilidad a la historia y perjudicar tanto a la obra como a la marca. A veces el mejor patrocinio es el que se ve solo en los créditos.
 
-### Presupuesto del álbum
+### Informar sin adornar
 
-El color a página completa, la encuadernación resistente, el papel grueso, los troqueles o desplegables y las tiradas cortas cambian mucho el precio por ejemplar. Pide cotizaciones antes de aprobar la maqueta, porque algunas ideas de diseño duplican el coste. Una solapa que esconde algo puede ser preciosa y también la primera parte que un niño arranca. Comprueba además si el público y el mercado exigen requisitos de seguridad para libros dirigidos a menores; depende del país y del tipo de producto, y hay que consultarlo con quien corresponda.
+Un informe periódico breve basta: qué se hizo, qué se gastó frente a lo previsto, qué fondos se confirmaron o cayeron, qué riesgos aparecieron y qué decisiones se necesitan y para cuándo. Una página, la misma estructura cada vez. Quien lee debe poder decir en un minuto si el proyecto va bien.
 
-### Troqueles, solapas y otros recursos físicos
+Evita las palabras que ocultan, como «casi asegurado». Di la etapa: conversado, propuesta enviada, acuerdo en revisión, firmado, cobrado.
 
-Un agujero que deja ver la página siguiente, una solapa que se levanta o una página desplegable convierten el objeto en parte del juego. Funcionan cuando el relato los necesita: el troquel que primero parece una luna y al girar resulta ser el ojo de un gato cuenta algo. Cuando son adorno, encarecen sin aportar. Cada recurso físico exige prototipo, porque un troquel afecta lo que se ve en dos o más páginas a la vez, y una solapa puede tapar texto o quedarse sin pegar. Hay que verificar además la resistencia con manos reales y la accesibilidad de la pieza para quien tenga dificultades motoras.
+### Cuándo decir que no
 
-### Traducir un álbum
+A veces la financiación que aparece es peor que no tenerla: exige ceder todos los derechos sin contraprestación clara, obliga a fechas imposibles, pide que se omita a la autora o condiciona el contenido de forma que destruye la obra. Rechazarla protege a las personas y al proyecto. Antes de negar, explica qué necesitarías para aceptar; a veces hay margen. Y deja constancia de la decisión y de su razón.
 
-La traducción de un álbum pide más que trasladar frases. La rima, el juego de palabras, el chiste visual ligado a una palabra o una onomatopeya dibujada pueden no existir en la otra lengua. La traducción puede recrear el efecto, y para eso necesita ver las imágenes. Entrega la maqueta completa y no solo el texto. Comprueba después que la nueva versión quepa en las zonas previstas sin reducir el cuerpo por debajo de lo legible, y revisa que un nombre o un gesto no resulte ofensivo en otra cultura.
+### Producción teatral y sonora: la misma lógica
 
-### Cuando quien escribe también ilustra
+Lo dicho vale para una obra escénica o un audiodrama, con fuentes distintas. En teatro pesan la taquilla, las cesiones de sala, los acuerdos de reparto de ingresos, las giras y las ayudas a la creación; la taquilla es incierta y no debe presentarse como dinero disponible antes de la función. En audio pueden aparecer encargos de plataformas, suscripciones, publicidad y apoyos de oyentes, cada uno con sus condiciones. En todos los casos la producción ejecutiva se pregunta lo mismo: qué se promete, a quién, cuándo entra el dinero y qué ocurre si no entra.
 
-En muchos álbumes una sola persona hace texto e imagen. La colaboración desaparece como negociación, pero no la necesidad de una mirada externa. La autora puede leer en la imagen lo que solo está en su cabeza, o repetir en palabras lo que ya pintó sin notarlo. El trabajo de edición consiste entonces en preguntar qué entiende alguien que no estuvo allí y en señalar con ejemplos dónde una capa anula a la otra. Proponer la maqueta a una persona ajena es, en este caso, todavía más útil.
+Si el proyecto nace de un libro, vale la pena distinguir qué ingresos corresponden a la obra original y cuáles a la adaptación. El contrato de cesión o licencia suele fijar el reparto, y sin verlo no se pueden proyectar cifras.
 
-### El archivo de cada decisión
+### El tiempo de quien produce
 
-Guarda las versiones de maqueta con fecha y una línea sobre por qué cambiaron, también las que parecieron un fracaso. Cuando alguien quiera recuperar una solución descartada, se sabrá por qué se dejó. Ese registro también ayuda a resolver discusiones sobre quién aportó qué, algo que importa cuando hay varias autorías.
+La producción ejecutiva consume horas de reuniones, correos, lectura de bases y seguimiento. Ese trabajo tiene valor y, si no se presupuesta, alguien lo regala o el proyecto se detiene cuando esa persona no puede más. Decide si habrá un honorario de producción, cómo se pagará y cuándo, o si se difiere y en qué condiciones. Un honorario diferido significa que se cobra solo si hay ingresos, y debe quedar escrito para evitar expectativas distintas.
 
-### Cuánto texto cabe
+### Las decisiones con sus firmantes
 
-No existe un número fijo de palabras que sirva para todo álbum. Sirve más una comprobación práctica: lee cada doble en voz alta y mide cuánto tiempo se queda el lector mirando antes de querer girar. Si el texto obliga a pasar mucho tiempo en una doble que no tiene nada que descubrir, el ritmo se cae; si una doble rica en detalles se resuelve con una palabra y el lector gira sin mirar, quizá haga falta una pausa escrita. Equilibra tiempo de lectura y tiempo de mirada, y anota los cambios con su motivo.
+Define qué decisiones puede tomar una sola persona y cuáles requieren acuerdo: gastos por encima de un umbral, cambios de guion con coste, contratación de personas clave, cesión de derechos, firma de preventas. Un documento de una página con esos niveles de aprobación evita que alguien comprometa al proyecto sin autoridad y protege a quien firma.
 
-### Un contraejemplo de maqueta que no sirve
+Guarda además un registro de decisiones con fecha, motivo y quién la tomó. Cuando meses después un socio pregunte por qué se redujo el rodaje, la respuesta estará escrita.
 
-Un documento de texto con «página 1: la niña se despierta; página 2: desayuna» parece un plan y no permite ver nada. No dice qué pasa al girar, dónde va la letra, qué ve el lector ni dónde está la sombra. Dos ilustradores lo resolverían de modos opuestos, y la autora descubriría la sorpresa arruinada cuando ya se pagó el arte. La maqueta debe mostrarse como objeto, aunque los dibujos sean monigotes.
+### Calendario de financiamiento y calendario de rodaje
+
+Los dos calendarios deben leerse juntos. Las convocatorias tienen plazos de presentación, fechas de resolución, firma y primer pago, y entre la presentación y el dinero pueden pasar muchos meses. Si planificas rodar en la estación en que florecen los rosales y el fondo resuelve después, tendrás que elegir entre rodar sin él, esperar un año o cambiar la escena. Esa elección debe hacerse con anticipación y no cuando ya se ha reservado al equipo.
+
+Marca en una sola línea de tiempo las fechas de postulación, resolución, firma, cobros, locaciones, reparto y entrega. Los cruces se ven enseguida. Revisa la línea cada vez que cambie una fecha y avisa a quienes dependen de ella.
+
+### Lo que se puede y lo que no se puede prometer
+
+A quien aporta se le puede prometer cómo se usará el dinero, con qué informes, en qué plazos estimados y qué recibirá según el acuerdo. No se puede prometer el éxito, la selección en un festival, una audiencia determinada ni beneficios. Si escribes una proyección de ingresos, preséntala como escenario con sus supuestos, incluyendo el caso en que no haya ingresos. En el cine y la escena pequeños, muchos proyectos no recuperan su coste, y decirlo al principio evita reclamaciones y decepciones después.
+
+La honestidad también protege a quien produce: nadie puede exigirte lo que no prometiste.
+
+### Guardar la evidencia
+
+Cada estado de la tabla debe poder demostrarse. Guarda en una carpeta, con nombre y fecha, las cartas, los acuerdos, los acuses de recibo de las postulaciones y los comprobantes de cobro. Si una fuente está en negociación, conserva el último intercambio escrito. Así, cuando alguien pregunte en qué situación está el dinero, la respuesta no depende de la memoria ni del optimismo de ese día, y otra persona puede hacerse cargo del proyecto si hace falta.
+
+### Seguros dentro del plan
+
+Muchas locaciones, fondos y plataformas piden un seguro como condición, y su coste debe estar en el presupuesto y en el calendario desde el principio. Qué cubre cada póliza, qué excluye y qué documentos exige la aseguradora cambia según el país y la compañía, así que se consulta con antelación. La clase sobre seguros, seguridad y gestión de riesgos retoma el asunto; aquí basta con no descubrir el requisito la semana del rodaje.
+
+### Revisar el plan cada mes
+
+Aunque no ocurra nada, fija una revisión periódica del plan de financiamiento. Actualiza estados y fechas, borra las fuentes que dejaron de ser posibles y comprueba que las cartas y bases siguen vigentes, porque las condiciones cambian entre una convocatoria y otra. Un plan con meses sin tocar describe un proyecto que ya no existe y puede llevar a comprometer dinero que no llegará.
+
+Deja la fecha de cada revisión escrita en el propio plan, junto al nombre de quien la hizo, para que cualquiera sepa hasta cuándo puede confiar en lo que lee.
+
+### Preguntas frecuentes sobre financiamiento
+
+**¿Cuánto del proyecto debo poner yo?** No hay regla. Depende de tu capacidad de perderlo y de las bases que exijan cofinanciación.
+
+**¿Puedo contar ingresos futuros como financiación?** Solo como hipótesis explícita, nunca como dinero para pagar el rodaje.
+
+**¿Una carta de interés sirve?** Para mostrar apoyo, sí; como fondo disponible, no.
 
 ## Ejemplo guiado
 
-### Caso 1: la sombra de Pilar
+### El plan de *El injerto*, de la ilusión al documento
 
-El texto es ficticio.
+**Primera versión.**
 
-**Antes:** «Lucía se levantó y vio su sombra en la pared. Lucía desayunó y la sombra desayunó. Lucía fue al parque y la sombra fue también».
+> «Tenemos el fondo (40), la plataforma está encantada (30) y el vivero pone todo (20). Me sobra.»
 
-**Después**, con reparto entre texto e imagen:
+Problemas: cuenta como seguros lo que está postulado o conversado, infla el valor del apoyo en especie, no incluye calendario ni derechos.
 
-| Doble | Texto | Nota para ilustración |
-| --- | --- | --- |
-| 1 | Esta mañana perdí a alguien. | Lucía busca bajo la cama; la sombra, detrás, estira la mano |
-| 2 | Busqué en el desayuno. | La sombra se ha servido una tostada más grande |
-| 3 | En el parque tampoco. | Mediodía: la sombra cabe bajo sus zapatos |
-| 4 | ¿Y si se fue para siempre? | Nube; no hay ninguna sombra en la doble |
-| 5 | (sin texto) | Al girar: el sol vuelve y la sombra aparece enorme |
+**Revisión.** Marcela pregunta a Carmen por el acuerdo de adaptación, que aún no está firmado: el plan queda condicionado. Lee las bases del fondo: exige que se presente el acuerdo de derechos y que parte del presupuesto venga de otra fuente. Con la plataforma, pide propuesta por escrito. El vivero firma una carta de apoyo en especie por un valor acordado, no por todo lo que imaginó.
 
-Tamara elimina las frases que la imagen puede contar. La pregunta de la doble 4 prepara el giro, y la respuesta es solo visual. Ramiro propone la sombra comiendo más, idea que la autora no había pensado y que acepta.
+**Segunda versión:** la tabla de arriba, con 12 por cubrir y un flujo de caja que muestra el hueco en rodaje.
 
-**Prueba.** Una niña de unos seis años mira la maqueta con la voz de su madre. En la doble 3 señala la sombra bajo los zapatos y dice «ahí está». El equipo se preocupa: ¿se revela demasiado pronto? Deciden que es parte del juego, porque la niña disfruta saber más que Lucía.
+**Decisiones.**
 
-### Caso 2: el personaje en el lomo
+1. Fecha límite para el acuerdo de derechos: antes de enviar la postulación.
+2. Negociar con la plataforma un anticipo al firmar, con entregas definidas.
+3. Recortar un día de rodaje, lo que baja gasto en rodaje según el plan de Dirección de producción, y revisar la historia para que no pierda escenas esenciales.
+4. Punto de decisión: si al llegar la fecha fijada no está el fondo, se aplaza.
 
-En la prueba impresa la cara de Lucía cae en la costura de la doble 2. Ramiro desplaza la composición y deja el centro para la mesa. Se añade a las notas de maqueta: «nada esencial a menos de la zona segura central indicada por la imprenta».
+**Informe a Carmen y a los socios** (extracto):
 
-### Caso 3: el ovillo que desapareció
+> «Hoy tenemos confirmado el 15 por ciento del total en dinero y 8 en especie. El resto está postulado o en negociación. No firmaremos contratos con el equipo antes de la fecha de decisión.»
 
-En la tercera ronda, Ramiro limpió el fondo de la doble 7 para que el texto respirara y borró el ovillo del gato, que era la historia secundaria. Nadie lo notó hasta que Pilar leyó la maqueta a su sobrino y el niño preguntó dónde estaba el gato. Tamara añade al registro de maqueta una lista de elementos continuos, con las dobles en que aparecen: el ovillo en la 2, 4, 7, 9 y 11. Cada ronda de arte se coteja contra esa lista. El ovillo vuelve, más pequeño y junto al texto sin competir con él.
+**Lo que se enseña.** La honestidad del estado permite pedir apoyo sin mentir y planificar qué pasa si no llega.
+
+### La condición de la plataforma
+
+La plataforma pide que la duración no supere los quince minutos y que se mantenga una escena con un adulto visible. Lo primero no afecta; lo segundo tampoco. Más adelante pide cambiar el final para que Amelia venda la casa. Carmen y Ernesto consideran que altera el sentido. Marcela responde que aceptaría ajustes de ritmo pero no el desenlace, y ofrece alternativa: una ventana de exclusividad más larga. Se anota la respuesta y lo que ocurriría si la plataforma se retira.
+
+### Cuando el fondo no sale
+
+Supón que la resolución del fondo llega y *El injerto* no es seleccionado. Marcela no lo llama fracaso ni lo oculta. Revisa el plan B que escribió: recortar a una sola locación, reducir un día, mantener el pago acordado a quienes participan y buscar de nuevo en la siguiente convocatoria. Calcula que la versión reducida cuesta menos y que el hueco sigue existiendo. Decide aplazar, informa a Carmen y a la plataforma con las nuevas fechas y no firma contratos con el equipo.
+
+El vivero mantiene la carta de apoyo, con una fecha límite que anotan. El expediente queda listo para actualizarse. Aplazar evita que personas trabajen con una promesa de pago que dependía de un resultado incierto.
+
+### El flujo de caja con retraso
+
+Marcela somete el plan a la prueba del retraso: supone que el primer tramo del fondo entra dos meses tarde. El hueco de la postproducción pasa a ser insostenible. Con la plataforma negocia que parte del anticipo llegue al inicio del rodaje, a cambio de entregar una versión previa para revisión. Pide además que las facturas de laboratorio de sonido se paguen al entregar. No hay dinero nuevo, pero el calendario se sostiene. Las dos condiciones se escriben y quedan pendientes de la firma.
+
+### Las cuatro preguntas del expediente
+
+Antes de enviar cualquier solicitud, Marcela revisa cuatro cosas. Primera: ¿puede demostrar lo que afirma? Las cartas existen y las cifras tienen origen. Segunda: ¿puede cumplir lo que promete si le dan el dinero, con las fechas actuales del reparto y la locación? Tercera: ¿sabe qué hará si le dan menos de lo pedido, y lo dice si las bases lo preguntan? Cuarta: ¿está claro quién responde de los informes y para cuándo? Cuando una respuesta es «no», corrige el expediente antes de enviarlo, aunque eso signifique esperar a la siguiente convocatoria.
+
+El caso muestra además algo sobre el orden: primero derechos, luego un presupuesto honesto, después las fuentes, y solo entonces las promesas al equipo.
+
+### Qué queda escrito al final de la semana
+
+El archivo de Marcela termina con una tabla de pendientes: acuerdo de derechos en revisión, bases del fondo leídas y con una duda enviada a la entidad, propuesta de la plataforma sin recibir por escrito, carta del vivero firmada y punto de decisión fijado. Cada línea tiene responsable y fecha. No hay nada que celebrar todavía, pero se sabe qué falta y quién lo mueve.
 
 ## Práctica
 
-### Taller: maqueta de un álbum
+### Taller: tu plan de financiamiento
 
-**Materiales.** Folios, tijeras, lápiz, un texto de veinte a treinta líneas tuyo, alguien que escuche.
+**Materiales:** un proyecto pequeño propio, una hoja de cálculo, el presupuesto estimado (aunque sea provisional), bases de una convocatoria real si la hay y papel para el calendario.
 
-**Tiempo.** Unas tres horas.
+**Tiempo orientativo:** 3 horas.
 
-1. **Leer en voz alta (15 min).** Marca las pausas.
-2. **Plan de páginas (20 min).** Numera y asigna.
-3. **Miniaturas (40 min).** Al menos tres soluciones para dos dobles.
-4. **Maqueta física (35 min).** Con texto recortado y pegado.
-5. **Notas (30 min).** Obligatorio, sugerido y libre.
-6. **Márgenes (15 min).** Sangre, zona segura y lomo.
-7. **Prueba (25 min).** Lee a otra persona y anota dónde mira.
+1. **Derechos (20 minutos).** Lista qué autorizaciones faltan.
+2. **Presupuesto resumido (30 minutos).** Partidas y contingencia, marcando supuestos.
+3. **Fuentes (40 minutos).** Al menos cuatro, con condiciones y estado.
+4. **Flujo de caja (40 minutos).** Por momentos o semanas.
+5. **Plan B (20 minutos).** Qué pasa si cae cada fuente no confirmada.
+6. **Condiciones de contenido (15 minutos).** Lo que aceptas y lo que no.
+7. **Informe (15 minutos).** Una página para un socio.
 
-**Entregables.** `maqueta-album.md`, foto de la maqueta y `notas-ilustracion.md`.
+Entregable: `plan-financiamiento.md`. Si usas bases reales, anota la fecha de consulta y no copies cifras sin verificarlas.
 
 ## Ejercicios
 
-### 1. Quita lo que se ve
+### 1. Clasifica el estado
 
-Recorta un texto dejando lo que la imagen no puede contar.
+Ordena: un correo entusiasta, un contrato firmado, una postulación y una carta de apoyo en especie.
 
-**Criterio de aceptación:** cada frase conservada aporta algo invisible. **Pista:** sonidos, pensamientos y tiempo.
+**Criterio de aceptación:** estado, qué falta y si puede pagar gastos.
 
-### 2. Gira la sorpresa
+### 2. Encuentra el hueco
 
-Reubica una revelación para que aparezca tras el giro.
+Dibuja el flujo de caja de una producción donde el fondo paga al final.
 
-**Criterio:** quien lee la maqueta no la ve antes. **Solución comentada:** comprueba que la imagen anterior no dé pistas en el borde.
+**Criterio de aceptación:** momento de saldo negativo y dos soluciones que no impliquen impago.
 
-### 3. Cuatro relaciones
+**Pista:** mueve fechas de cobro o de gasto.
 
-Escribe una nota para una misma frase en los cuatro cuadrantes.
+### 3. Condiciones
 
-**Criterio:** las cuatro cambian lo que el lector entiende. **Pista:** en la contradicción, decide quién sabe más.
+Un patrocinador pide que su producto salga en la escena final.
 
-### 4. Nota que no dibuja
+**Criterio de aceptación:** evaluación narrativa, respuesta y alternativa.
 
-Convierte una descripción detallada en una nota que dice qué debe entenderse.
+### 4. Punto de decisión
 
-**Criterio:** permite varias soluciones visuales válidas. **Pista:** evita posiciones y colores si no son relato.
+Define una fecha y un umbral para tu proyecto.
 
-### 5. Doble sin texto
+**Criterio de aceptación:** umbral en cifras, qué se hace si no se cumple y quién decide.
 
-Diseña una doble sin palabras que avance la historia.
+### 5. Informe honesto
 
-**Criterio:** quien no oyó el texto anterior percibe un cambio. **Pista:** usa la diferencia con la doble anterior.
+Redacta un mensaje a socios tras perder una fuente.
+
+**Criterio de aceptación:** hechos, efecto en calendario y presupuesto, propuesta, sin culpar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cada frase ilustrada literal | Texto escrito como cuento ilustrado | Repartir el relato |
-| Sorpresa visible antes | Sin planificación del giro | Maqueta física |
-| Cara en el lomo | Zona segura ignorada | Márgenes de la imprenta |
-| Texto sobre detalle recargado | Composición sin reservar espacio | Zonas limpias pactadas |
-| Ilustrador como ejecutor | Notas que dibujan | Decir qué se entiende |
-| Color que desaparece | Sin prueba sobre papel | Prueba de color |
+| Fuentes sumadas como seguras | Confundir interés con dinero | Columna de estado y documentos |
+| Sin efectivo en rodaje | No se miró el calendario | Flujo de caja |
+| Contratos antes de fondos | Optimismo | Punto de decisión |
+| Condiciones descubiertas tarde | No se leyeron bases y acuerdos | Revisar antes de postular |
+| Derechos sin firmar | Se pensó después | Primero la autorización |
+| Especie contada como dinero | Se infla el total | Separar tipos |
+| Socios mal informados | Se evita la mala noticia | Informes periódicos |
 
-El error más caro es descubrir un problema de paginación después de pintar: obliga a rehacer arte. Por eso se prueba la maqueta antes de encargar originales definitivos. El segundo, no acordar quién decide, porque las diferencias de gusto se vuelven bloqueos.
+El más grave es pagar a la gente con esperanzas: comprometer trabajo sin fondos es injusto y puede ser ilegal. El más común es contar lo posible como confirmado.
 
 ## Autoevaluación
 
-**1. ¿Qué distingue un álbum de un libro ilustrado?**
+**1. ¿Qué diferencia hay entre producción ejecutiva y dirección de producción?**
 
 <details><summary>Respuesta</summary>
 
-En el álbum texto e imagen construyen juntos el relato; quitar uno cambia la obra.
+La ejecutiva se ocupa de que el proyecto exista: dinero, derechos, socios y responsabilidad; la dirección de producción organiza cómo se rueda.
 
 </details>
 
-**2. ¿Por qué el giro de página es parte del lenguaje?**
+**2. ¿Qué es un flujo de caja?**
 
 <details><summary>Respuesta</summary>
 
-Oculta y revela, así que controla la expectativa y el ritmo.
+El calendario de cobros y pagos con saldo acumulado, que muestra si habrá efectivo cuando haga falta.
 
 </details>
 
-**3. ¿Cuándo conviene que la imagen repita el texto?**
+**3. ¿Por qué separar especie y dinero?**
 
 <details><summary>Respuesta</summary>
 
-Cuando ayuda a quien empieza a leer o confirma una información importante; no como opción automática.
+Porque el apoyo en especie no sirve para pagar salarios u otros gastos en efectivo.
 
 </details>
 
-**4. ¿Es obligatorio que un álbum tenga 32 páginas?**
+**4. ¿Qué es un punto de decisión?**
 
 <details><summary>Respuesta</summary>
 
-No. Es un formato habitual por razones de pliego; se usan otros según el proyecto y la imprenta.
+Una fecha con un umbral de fondos confirmados; si no se cumple, se aplaza o cambia.
 
 </details>
 
-**5. ¿Qué debe decir una nota para ilustración?**
+**5. ¿Puede una preventa cambiar el contenido?**
 
 <details><summary>Respuesta</summary>
 
-Lo que el lector debe entender, lo indispensable y lo que queda a criterio de quien ilustra.
+Sí, si el acuerdo lo permite; por eso se negocian aprobaciones y límites por escrito.
 
 </details>
 
-**6. ¿Qué pasa si hay elementos clave en el centro de la doble?**
+**6. ¿Qué va primero, los derechos o el dinero?**
 
 <details><summary>Respuesta</summary>
 
-La encuadernación puede ocultarlos o deformarlos.
+Los derechos sostienen todo; se pueden negociar en paralelo, pero sin autorización el proyecto no está listo para comprometer fondos.
 
 </details>
 
-**7. ¿Por qué probar con una maqueta física?**
+**7. ¿Qué informas a un socio si una fuente cae?**
 
 <details><summary>Respuesta</summary>
 
-Porque permite sentir el giro, el ritmo y el tamaño que la pantalla no reproduce.
+El hecho, el efecto, las opciones y la decisión propuesta, a tiempo.
 
 </details>
 
@@ -385,70 +455,62 @@ Porque permite sentir el giro, el ritmo y el tamaño que la pantalla no reproduc
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Álbum ilustrado | picture book | Libro cuyo relato se construye con texto e imagen. |
-| Doble página | double spread | Par de páginas que se ven a la vez. |
-| Giro de página | page turn | Momento en que se revela lo siguiente. |
-| Guardas | endpapers | Hojas que unen el interior con la tapa. |
-| Sangre | bleed | Imagen que sobrepasa el corte. |
-| Zona segura | safe area | Margen donde no se colocan elementos importantes. |
-| Maqueta | dummy | Modelo del libro que muestra disposición y ritmo. |
-| Miniatura | thumbnail | Boceto pequeño y rápido de una página. |
+| Producción ejecutiva | Executive production | Responsabilidad sobre financiamiento y conjunto del proyecto |
+| Plan de financiamiento | Finance plan | Fuentes, montos, estados y condiciones |
+| Preventa | Pre-sale | Venta de derechos antes de terminar la obra |
+| Coproducción | Co-production | Producción compartida entre entidades |
+| Patrocinio | Sponsorship | Apoyo a cambio de visibilidad |
+| Aporte en especie | In-kind contribution | Bienes o servicios en lugar de dinero |
+| Flujo de caja | Cash flow | Entradas y salidas en el tiempo |
+| Carta de intención | Letter of intent | Manifestación de interés, con fuerza limitada |
+| Contingencia | Contingency | Reserva para imprevistos |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `maqueta-album.md`: maqueta con paginación, texto por página y notas de ilustración.
+El artefacto es el plan de financiamiento con fuentes, montos supuestos y calendario de entrada.
 
-Lista de verificación:
+**Lista de verificación**
 
-- Todas las páginas tienen función.
-- El texto está leído en voz alta y revisado.
-- Cada giro tiene una intención o ninguna declarada.
-- Las notas distinguen obligatorio, sugerido y libre.
-- Lomo, sangre y zona segura se respetan.
-- Hay maqueta física y registro de prueba.
-- Los acuerdos sobre decisiones y originales están anotados.
+- Derechos necesarios identificados y su estado.
+- Cada fuente con tipo, estado, condición y fecha.
+- Fila de lo que falta por cubrir.
+- Flujo de caja con huecos señalados.
+- Plan B y punto de decisión.
+- Cifras marcadas como supuestos o documentadas.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Relación texto imagen | Repetición literal | Ampliación | Reparto pensado con ironía o segunda línea |
-| Paginación | Sin plan | Plan completo | Giros probados en maqueta |
-| Colaboración | Indicaciones rígidas | Notas claras | Acuerdos y revisión conjunta |
+| Honestidad | Todo seguro | Estados indicados | Documentos y plan B |
+| Calendario | Solo totales | Fechas de cobro | Caja completa y soluciones |
+| Condiciones | Ignoradas | Listadas | Evaluadas y negociadas |
+| Riesgo | Sin reserva | Contingencia | Punto de decisión definido |
 
 ## Límites
 
-No aprendes a ilustrar ni a escribir para niños en profundidad. Las convenciones varían entre editoriales y países. Probar con dos niños no demuestra nada general. Cuida los permisos y la privacidad de menores: consentimiento de sus responsables, sin fotos identificables sin autorización.
+No es un curso de finanzas, contabilidad ni impuestos. Las formas de financiar, los incentivos, las obligaciones fiscales y laborales cambian por país y época: verifica las vigentes y consulta a profesionales. Nada es asesoría legal ni de inversión.
 
-La inteligencia artificial generativa plantea dudas de derechos, coherencia de personajes y atribución; si se usa en alguna fase, se declara, se acuerda con las partes y no se presentan imágenes generadas como originales de una persona. No imites el estilo identificable de un ilustrador vivo para sustituirlo.
-
-### ¿Puede la editorial elegir al ilustrador sin consultar a la autora?
-
-Depende de lo pactado y de la práctica de cada casa. Sea cual sea el acuerdo, conviene que ambas partes sepan antes quién decide y con qué criterio, y que la autora pueda plantear dudas antes de empezar el arte.
-
-### ¿Qué pasa si el ilustrador quiere cambiar el texto?
-
-Se discute con la autora, porque el texto es suyo. Muchas propuestas mejoran el reparto. La edición acuerda el proceso y decide cuando no hay acuerdo, según lo pactado.
+Las plataformas de financiación colectiva y sus comisiones cambian; lee sus condiciones actuales. Respeta a quienes aportan: informa lo que se hará con su dinero y cumple lo prometido. Si usas inteligencia artificial para proyectar cifras, no la tomes como fuente y declara su uso.
 
 ## Fuentes
 
-- Perry Nodelman, *Words about Pictures: The Narrative Art of Children's Picture Books*, University of Georgia Press. Qué respalda: la relación entre palabras e imágenes (sugerida, no consultada en esta versión).
-- Uri Shulevitz, *Writing with Pictures*, Watson-Guptill. Qué respalda: paginación y narración visual (sugerida, no consultada en esta versión).
-- Martin Salisbury y Morag Styles, *Children's Picturebooks: The Art of Visual Storytelling*. Qué respalda: el proceso y los lenguajes del álbum (sugerida, no consultada en esta versión).
-- Maria Nikolajeva y Carole Scott, *How Picturebooks Work*. Qué respalda: las dinámicas entre texto e imagen (sugerida, no consultada en esta versión).
-- W3C Web Accessibility Initiative, tutorial de imágenes, https://www.w3.org/WAI/tutorials/images/. Qué respalda: alternativas textuales según la función de la imagen (oficial, consultada el 2026-12-27).
+- Louise Levison, *Filmmakers and Financing* — planes de negocio para producciones (sugerida, no consultada en esta versión).
+- John W. Cones, *43 Ways to Finance Your Feature Film* — formas de financiación (sugerida, no consultada en esta versión).
+- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas — autorización de adaptaciones como derecho del autor (oficial, consultada el 2026-12-26) https://www.wipo.int/wipolex/en/text/283698
+- Eve Light Honthaner, *The Complete Film Production Handbook* — control de gastos y documentación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se une a Guion de cómic y novela gráfica, a Edición para lectura inicial y alfabetización, a Literatura infantil y juvenil y a Tipografía, diseño y producción física.
+Conecta con Showrunner: rol y responsabilidades, con Fondos concursables, coproducción e incentivos, con Presupuestos audiovisuales y escénicos y con Dirección de producción y plan de rodaje.
 
-El siguiente paso es Edición de libros para personas con discapacidad, donde las preguntas sobre quién ve, oye, sostiene o comprende la página dejan de ser un apartado y pasan a ser el centro.
+La siguiente clase, Presupuestos audiovisuales y escénicos, baja al detalle de las cifras que aquí trataste como unidades: cómo se construye cada partida y cómo se justifica.
 
 ---
 
 <div align="center">
 
-**[← Clase 47.13](../../47/13/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.15 →](../../47/15/README.md)**
+**[← Clase 47.13](../../47/13/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.15 →](../../47/15/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

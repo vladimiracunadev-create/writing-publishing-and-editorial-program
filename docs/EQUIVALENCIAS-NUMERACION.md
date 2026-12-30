@@ -511,595 +511,595 @@ Hasta la versión 0.1.0 las clases se numeraban de forma acumulada (0001–1097)
 | 0503 | 22.18 | Autor híbrido: tradicional y autopublicado |
 | 0504 | 22.19 | Salud, hábitos y sostenibilidad del escritor |
 | 0505 | 22.20 | Plan de carrera a cinco años |
-| 0506 | 23.01 | Autopublicación: panorama y decisiones |
-| 0507 | 23.02 | Amazon KDP: flujo, políticas, ventajas y desventajas |
-| 0508 | 23.03 | Kindle y ebook |
-| 0509 | 23.04 | Paperback y POD |
-| 0510 | 23.05 | Hardcover y POD |
-| 0511 | 23.06 | ISBN, ASIN, sello y ediciones |
-| 0512 | 23.07 | EPUB, PDF y archivos |
-| 0513 | 23.08 | Metadatos y descubribilidad |
-| 0514 | 23.09 | Precio, impresión y regalías |
-| 0515 | 23.10 | KDP Select y exclusividad |
-| 0516 | 23.11 | IngramSpark |
-| 0517 | 23.12 | Draft2Digital |
-| 0518 | 23.13 | Apple Books, Kobo y Google Play Books |
-| 0519 | 23.14 | Smashwords, Streetlib y otros agregadores |
-| 0520 | 23.15 | Plataformas de lectura por suscripción |
-| 0521 | 23.16 | Wattpad, Substack y publicación por entregas |
-| 0522 | 23.17 | POD versus tirada |
-| 0523 | 23.18 | Pruebas físicas y QA |
-| 0524 | 23.19 | Territorios e idiomas |
-| 0525 | 23.20 | Comparativa de plataformas |
-| 0526 | 23.21 | Distribución multicanal |
-| 0527 | 23.22 | Impuestos y retenciones en plataformas |
-| 0528 | 23.23 | Reseñas, ranking y algoritmos |
-| 0529 | 23.24 | Auditoría prepublicación |
-| 0530 | 23.25 | Proyecto de autopublicación |
-| 0531 | 24.01 | Elegir herramientas: criterios y flujo de trabajo |
-| 0532 | 24.02 | Word y estilos |
-| 0533 | 24.03 | Google Docs |
-| 0534 | 24.04 | LibreOffice |
-| 0535 | 24.05 | Scrivener |
-| 0536 | 24.06 | Obsidian |
-| 0537 | 24.07 | Markdown |
-| 0538 | 24.08 | Pandoc y conversión de formatos |
-| 0539 | 24.09 | LaTeX |
-| 0540 | 24.10 | Control de versiones con Git para textos |
-| 0541 | 24.11 | Reedsy Studio |
-| 0542 | 24.12 | Atticus |
-| 0543 | 24.13 | Vellum y herramientas de maquetación sencillas |
-| 0544 | 24.14 | Adobe InDesign |
-| 0545 | 24.15 | Affinity Publisher |
-| 0546 | 24.16 | Scribus y alternativas libres |
-| 0547 | 24.17 | Photoshop, GIMP y tratamiento de imagen |
-| 0548 | 24.18 | Illustrator, Inkscape y vectores |
-| 0549 | 24.19 | Kindle Create |
-| 0550 | 24.20 | Sigil |
-| 0551 | 24.21 | Calibre |
-| 0552 | 24.22 | HTML/CSS para EPUB |
-| 0553 | 24.23 | Automatización editorial: macros, scripts y plantillas |
-| 0554 | 24.24 | Sistemas de gestión editorial y DAM |
-| 0555 | 24.25 | Gestión de proyectos editoriales: Notion, Trello, Airtable |
-| 0556 | 24.26 | Colaboración y control de cambios |
-| 0557 | 24.27 | QA digital |
-| 0558 | 24.28 | Copias de seguridad y gestión de archivos |
-| 0559 | 24.29 | Proyecto EPUB + PDF |
-| 0560 | 25.01 | Anatomía de la letra y familias tipográficas |
-| 0561 | 25.02 | Clasificación tipográfica |
-| 0562 | 25.03 | Legibilidad y lectura continua |
-| 0563 | 25.04 | Tipografía para texto, títulos y notas |
-| 0564 | 25.05 | Espaciado: interletra, interlínea, justificación |
-| 0565 | 25.06 | Retícula, mancha y márgenes |
-| 0566 | 25.07 | Jerarquías y estilos de párrafo |
-| 0567 | 25.08 | Cubierta: composición, color y lectura |
-| 0568 | 25.09 | Color: RGB, CMYK y Pantone |
-| 0569 | 25.10 | Resolución, formatos de imagen y PDF/X |
-| 0570 | 25.11 | Papel: tipos, gramaje y volumen |
-| 0571 | 25.12 | Formatos y tamaños de libro |
-| 0572 | 25.13 | Encuadernación: rústica, tapa dura, cosido, hot-melt |
-| 0573 | 25.14 | Acabados: laminado, barniz, estampado |
-| 0574 | 25.15 | Offset, digital y tirada corta |
-| 0575 | 25.16 | Impresión bajo demanda |
-| 0576 | 25.17 | Preprensa: sangrado, trazado y troquel |
-| 0577 | 25.18 | Pruebas de color y pruebas de máquina |
-| 0578 | 25.19 | Cálculo de costos de producción |
-| 0579 | 25.20 | Cotización y trato con imprentas |
-| 0580 | 25.21 | Autopsia de un libro físico defectuoso |
-| 0581 | 25.22 | Sostenibilidad: papel, tintas y logística |
-| 0582 | 25.23 | Libros accesibles impresos: braille y letra grande |
-| 0583 | 25.24 | Proyecto: especificación técnica para imprenta |
-| 0584 | 26.01 | Del libro físico al libro digital |
-| 0585 | 26.02 | EPUB: estructura y paquete |
-| 0586 | 26.03 | EPUB reflowable y fixed layout |
-| 0587 | 26.04 | CSS para ebooks y compatibilidad en lectores |
-| 0588 | 26.05 | Navegación, tabla de contenido y landmarks |
-| 0589 | 26.06 | Imágenes, fuentes y multimedia en EPUB |
-| 0590 | 26.07 | Validación con EPUBCheck |
-| 0591 | 26.08 | Ebooks en Kindle y conversión |
-| 0592 | 26.09 | PDF accesible |
-| 0593 | 26.10 | Accesibilidad: principios WCAG y EPUB Accessibility |
-| 0594 | 26.11 | Texto alternativo y descripciones de imágenes |
-| 0595 | 26.12 | Estructura semántica y orden de lectura |
-| 0596 | 26.13 | Lectores de pantalla y pruebas con usuarios |
-| 0597 | 26.14 | Dislexia, baja visión y otras necesidades |
-| 0598 | 26.15 | Metadatos de accesibilidad |
-| 0599 | 26.16 | Normativa de accesibilidad: European Accessibility Act y otras |
-| 0600 | 26.17 | Audiolibros accesibles y sincronización |
-| 0601 | 26.18 | Libros interactivos y enriquecidos |
-| 0602 | 26.19 | DRM, marca de agua y protección |
-| 0603 | 26.20 | Apps de lectura y plataformas de préstamo digital |
-| 0604 | 26.21 | Proyecto: EPUB3 accesible validado |
-| 0605 | 26.22 | Auditoría de accesibilidad de un libro existente |
-| 0606 | 27.01 | Qué son los metadatos y por qué importan |
-| 0607 | 27.02 | ISBN: estructura, asignación y errores |
-| 0608 | 27.03 | ISSN, DOI, ORCID y otros identificadores |
-| 0609 | 27.04 | ISNI, GTIN y códigos de barras |
-| 0610 | 27.05 | Clasificaciones temáticas: BISAC, Thema, CDU, Dewey |
-| 0611 | 27.06 | ONIX para libros |
-| 0612 | 27.07 | Registros MARC |
-| 0613 | 27.08 | BIBFRAME y datos enlazados |
-| 0614 | 27.09 | Dublin Core y esquemas simples |
-| 0615 | 27.10 | Palabras clave y categorías en tiendas |
-| 0616 | 27.11 | Sinopsis, texto de ventas y SEO |
-| 0617 | 27.12 | Metadatos para plataformas de autopublicación |
-| 0618 | 27.13 | Metadatos para librerías y distribuidores |
-| 0619 | 27.14 | Metadatos para bibliotecas |
-| 0620 | 27.15 | Calidad de metadatos y auditoría |
-| 0621 | 27.16 | Metadatos de accesibilidad y de derechos |
-| 0622 | 27.17 | Metadatos en EPUB y PDF |
-| 0623 | 27.18 | Datos de autoridad y control de nombres |
-| 0624 | 27.19 | Descubribilidad en buscadores y catálogos |
-| 0625 | 27.20 | Gestión de metadatos a escala |
-| 0626 | 27.21 | Proyecto: ficha de metadatos completa multicanal |
-| 0627 | 27.22 | Simulador: corregir un feed ONIX defectuoso |
-| 0628 | 28.01 | Ecosistema de la publicación científica |
-| 0629 | 28.02 | Tipos de revistas, libros y actas |
-| 0630 | 28.03 | Revisión por pares: modelos y ética |
-| 0631 | 28.04 | Acceso abierto: vías, licencias y políticas |
-| 0632 | 28.05 | Editorial universitaria y de investigación |
-| 0633 | 28.06 | Estructura de un artículo científico |
-| 0634 | 28.07 | Preparar un manuscrito para revisión |
-| 0635 | 28.08 | Cartas de respuesta a revisores |
-| 0636 | 28.09 | Gestión de revisiones y decisiones editoriales |
-| 0637 | 28.10 | Plataformas editoriales: OJS y otras |
-| 0638 | 28.11 | JATS XML: fundamentos |
-| 0639 | 28.12 | Flujo de producción con XML |
-| 0640 | 28.13 | Citas, referencias y gestores bibliográficos |
-| 0641 | 28.14 | Estilos de referencia y normalización |
-| 0642 | 28.15 | Figuras, tablas y datos suplementarios |
-| 0643 | 28.16 | Datos abiertos y reproducibilidad |
-| 0644 | 28.17 | Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc |
-| 0645 | 28.18 | Indicadores bibliométricos y su crítica |
-| 0646 | 28.19 | Integridad: plagio, fabricación y revistas depredadoras |
-| 0647 | 28.20 | Retractaciones y correcciones |
-| 0648 | 28.21 | Derechos de autor y licencias Creative Commons en ciencia |
-| 0649 | 28.22 | Repositorios institucionales |
-| 0650 | 28.23 | Preprints y ciencia abierta |
-| 0651 | 28.24 | Libros académicos: propuesta, evaluación y producción |
-| 0652 | 28.25 | Edición de actas y volúmenes colectivos |
-| 0653 | 28.26 | Edición crítica y aparato filológico |
-| 0654 | 28.27 | Humanidades digitales y edición digital académica |
-| 0655 | 28.28 | Traducción científica |
-| 0656 | 28.29 | Comunicación científica y divulgación |
-| 0657 | 28.30 | Proyecto: dossier editorial de un artículo hasta su publicación |
-| 0658 | 29.01 | Qué es una publicación seriada |
-| 0659 | 29.02 | Línea editorial y consejo editorial |
-| 0660 | 29.03 | Periodicidad, números y volúmenes |
-| 0661 | 29.04 | Convocatorias y calendarios |
-| 0662 | 29.05 | Gestión de colaboraciones y evaluación |
-| 0663 | 29.06 | Producción de un número |
-| 0664 | 29.07 | Diseño de revista |
-| 0665 | 29.08 | Revistas culturales y literarias |
-| 0666 | 29.09 | Newsletters y boletines |
-| 0667 | 29.10 | Fanzines y publicación independiente |
-| 0668 | 29.11 | Financiamiento, suscripciones y publicidad |
-| 0669 | 29.12 | Indexación y visibilidad de revistas |
-| 0670 | 29.13 | Archivo y preservación de números anteriores |
-| 0671 | 29.14 | Proyecto: plan editorial de una revista |
-| 0672 | 30.01 | Qué es una biblioteca y qué hace |
-| 0673 | 30.02 | Tipos de bibliotecas y repositorios |
-| 0674 | 30.03 | Sistemas de clasificación: Dewey y CDU |
-| 0675 | 30.04 | Encabezamientos de materia y tesauros |
-| 0676 | 30.05 | Catalogación descriptiva: RDA e ISBD |
-| 0677 | 30.06 | Registros MARC en la práctica |
-| 0678 | 30.07 | Control de autoridades |
-| 0679 | 30.08 | Catálogos en línea (OPAC) y descubrimiento |
-| 0680 | 30.09 | Colecciones: selección, desarrollo y expurgo |
-| 0681 | 30.10 | Préstamo, circulación y derechos de acceso |
-| 0682 | 30.11 | Bibliotecas digitales y repositorios |
-| 0683 | 30.12 | Depósito legal y bibliotecas nacionales |
-| 0684 | 30.13 | Indexación de libros: índices analíticos |
-| 0685 | 30.14 | Indexación automática y asistida |
-| 0686 | 30.15 | Archivística básica para editoriales |
-| 0687 | 30.16 | Preservación física: conservación y restauración |
-| 0688 | 30.17 | Preservación digital: formatos, migración y OAIS |
-| 0689 | 30.18 | Persistencia de enlaces y URN |
-| 0690 | 30.19 | Gestión de fondos editoriales históricos |
-| 0691 | 30.20 | Bibliotecas escolares y fomento lector |
-| 0692 | 30.21 | Bibliotecas y editoriales: compras y licencias |
-| 0693 | 30.22 | Ética bibliotecaria: censura y libre acceso |
-| 0694 | 30.23 | Proyecto: catalogar una colección pequeña |
-| 0695 | 30.24 | Simulador: auditoría de un catálogo |
-| 0696 | 31.01 | Traducción literaria: panorama y oficio |
-| 0697 | 31.02 | Traducir ficción |
-| 0698 | 31.03 | Traducir no ficción y textos técnicos |
-| 0699 | 31.04 | Revisión de traducción y cotejo |
-| 0700 | 31.05 | Traducción y derechos: licencias y contratos |
-| 0701 | 31.06 | Cómo vender derechos de traducción |
-| 0702 | 31.07 | Ferias internacionales de derechos |
-| 0703 | 31.08 | Localización de libros: más allá de traducir |
-| 0704 | 31.09 | Tipografía multilingüe y codificación Unicode |
-| 0705 | 31.10 | Escrituras de derecha a izquierda (RTL) |
-| 0706 | 31.11 | Escrituras CJK |
-| 0707 | 31.12 | Idiomas con alfabetos no latinos |
-| 0708 | 31.13 | Metadatos y precios internacionales |
-| 0709 | 31.14 | Subtitulado y adaptación cultural |
-| 0710 | 31.15 | Traducción asistida (TAO) y memorias de traducción |
-| 0711 | 31.16 | Traducción con IA: límites y revisión humana |
-| 0712 | 31.17 | Ética de la traducción: fidelidad y visibilidad del traductor |
-| 0713 | 31.18 | Mercados y territorios editoriales |
-| 0714 | 31.19 | Proyecto: dossier de localización |
-| 0715 | 31.20 | Simulador: lanzar un título en tres idiomas |
-| 0716 | 32.01 | IA y edición: panorama y vocabulario |
-| 0717 | 32.02 | IA asistida vs generada |
-| 0718 | 32.03 | Ideación con IA |
-| 0719 | 32.04 | Investigación con IA |
-| 0720 | 32.05 | Consistencia con IA |
-| 0721 | 32.06 | Análisis semántico con IA |
-| 0722 | 32.07 | Corrección asistida |
-| 0723 | 32.08 | Edición asistida |
-| 0724 | 32.09 | Alucinaciones y fact-checking |
-| 0725 | 32.10 | Traducción + revisión humana |
-| 0726 | 32.11 | Imagen y portada con IA |
-| 0727 | 32.12 | Voz sintética |
-| 0728 | 32.13 | Marketing con IA |
-| 0729 | 32.14 | Agentes editoriales |
-| 0730 | 32.15 | Pipeline multiagente + humano |
-| 0731 | 32.16 | Copyright, procedencia y privacidad |
-| 0732 | 32.17 | Políticas de plataformas sobre IA |
-| 0733 | 32.18 | Humano vs IA vs humano+IA |
-| 0734 | 32.19 | Auditoría de obra asistida |
-| 0735 | 32.20 | Sesgos y representación en modelos |
-| 0736 | 32.21 | Datos de entrenamiento y licencias |
-| 0737 | 32.22 | Detección de texto generado: límites |
-| 0738 | 32.23 | Evaluación y métricas de calidad editorial con IA |
-| 0739 | 32.24 | Seguridad y confidencialidad de manuscritos |
-| 0740 | 32.25 | Registro de procedencia de intervenciones |
-| 0741 | 32.26 | Proyecto humano+IA auditable |
-| 0742 | 33.01 | Preguntas de investigación |
-| 0743 | 33.02 | Tipos de fuente: primaria, secundaria, terciaria |
-| 0744 | 33.03 | Búsqueda en catálogos y bases de datos |
-| 0745 | 33.04 | Búsqueda avanzada y operadores |
-| 0746 | 33.05 | Archivos, hemerotecas y fuentes orales |
-| 0747 | 33.06 | Evaluación de fuentes |
-| 0748 | 33.07 | Gestión de notas y bibliografía |
-| 0749 | 33.08 | Zotero y gestores de referencias |
-| 0750 | 33.09 | Citas, paráfrasis y plagio |
-| 0751 | 33.10 | Verificación de datos y cifras |
-| 0752 | 33.11 | Documentación para novela histórica |
-| 0753 | 33.12 | Investigación para no ficción |
-| 0754 | 33.13 | Entrevistas como fuente |
-| 0755 | 33.14 | Derechos de uso de fuentes y archivos |
-| 0756 | 33.15 | Dossier de documentación |
-| 0757 | 33.16 | Trazabilidad: de la nota al texto final |
-| 0758 | 33.17 | Revisión sistemática y estado del arte |
-| 0759 | 33.18 | Proyecto: dossier de investigación para un libro |
-| 0760 | 34.01 | Cognición de la lectura |
-| 0761 | 34.02 | Atención, memoria y comprensión |
-| 0762 | 34.03 | Emoción y empatía en la lectura |
-| 0763 | 34.04 | Motivación y hábito lector |
-| 0764 | 34.05 | Lectura infantil y desarrollo |
-| 0765 | 34.06 | Lectura adolescente |
-| 0766 | 34.07 | Lectura adulta y de por vida |
-| 0767 | 34.08 | Neurodiversidad y lectura |
-| 0768 | 34.09 | Decisión de compra: portada, título y sinopsis |
-| 0769 | 34.10 | Gustos, identidad y comunidad lectora |
-| 0770 | 34.11 | Lectura social: reseñas y recomendaciones |
-| 0771 | 34.12 | Fatiga y abandono de lectura |
-| 0772 | 34.13 | Lectura digital: atención y pantallas |
-| 0773 | 34.14 | Bibliotecas, escuela y mediación lectora |
-| 0774 | 34.15 | Investigación de lectores y encuestas |
-| 0775 | 34.16 | Perfil de lector: personas objetivo |
-| 0776 | 34.17 | Pruebas con lectores y grupos de enfoque |
-| 0777 | 34.18 | Proyecto: estudio de lector para un título |
-| 0778 | 35.01 | Historia del audiolibro |
-| 0779 | 35.02 | Mercado y plataformas de audiolibros |
-| 0780 | 35.03 | Adaptar un texto para el oído |
-| 0781 | 35.04 | Narración: voz, interpretación y ritmo |
-| 0782 | 35.05 | Dirigir una narración |
-| 0783 | 35.06 | Guion de grabación y preparación del texto |
-| 0784 | 35.07 | Estudio, equipo y acústica |
-| 0785 | 35.08 | Grabación, edición y masterización |
-| 0786 | 35.09 | Estándares técnicos de entrega (ACX y otros) |
-| 0787 | 35.10 | Metadatos y archivos de audio |
-| 0788 | 35.11 | Podcast narrativo y ficción sonora |
-| 0789 | 35.12 | Radioteatro y dramatización |
-| 0790 | 35.13 | Voces sintéticas: ventajas, riesgos y ética |
-| 0791 | 35.14 | Derechos de audio y contratos con narradores |
-| 0792 | 35.15 | Costos y modelos de negocio |
-| 0793 | 35.16 | Accesibilidad en audio |
-| 0794 | 35.17 | Marketing de audiolibros |
-| 0795 | 35.18 | Proyecto: capítulo de audiolibro producido |
-| 0796 | 36.01 | Derecho de autor: principios |
-| 0797 | 36.02 | Derechos morales y patrimoniales |
-| 0798 | 36.03 | Obra, titularidad y obra por encargo |
-| 0799 | 36.04 | Plazos de protección y dominio público |
-| 0800 | 36.05 | Excepciones y límites: cita, parodia, educación |
-| 0801 | 36.06 | Contrato de edición: cláusulas |
-| 0802 | 36.07 | Cesión, licencia y reversión de derechos |
-| 0803 | 36.08 | Derechos subsidiarios: traducción, audio, adaptación |
-| 0804 | 36.09 | Derechos audiovisuales y derivados |
-| 0805 | 36.10 | Copyright, copyleft y Creative Commons |
-| 0806 | 36.11 | Registros de obra y depósito |
-| 0807 | 36.12 | Gestión colectiva y sociedades de autores |
-| 0808 | 36.13 | Permisos de imágenes, textos y música |
-| 0809 | 36.14 | Plagio, apropiación e inspiración |
-| 0810 | 36.15 | Marcas, títulos y nombres |
-| 0811 | 36.16 | Piratería y gestión de infracciones |
-| 0812 | 36.17 | Derechos y plataformas digitales |
-| 0813 | 36.18 | Derechos e inteligencia artificial |
-| 0814 | 36.19 | Protección de datos de autores y lectores |
-| 0815 | 36.20 | Derecho a la información, difamación y privacidad |
-| 0816 | 36.21 | Contratos modelo y negociación |
-| 0817 | 36.22 | Proyecto: matriz de derechos de un título |
-| 0818 | 37.01 | Modelo de negocio editorial |
-| 0819 | 37.02 | Plan editorial y de catálogo |
-| 0820 | 37.03 | Selección de títulos y análisis de viabilidad |
-| 0821 | 37.04 | Costos de producción de un libro |
-| 0822 | 37.05 | Precio de venta y márgenes |
-| 0823 | 37.06 | Punto de equilibrio y tirada |
-| 0824 | 37.07 | Flujo de caja editorial |
-| 0825 | 37.08 | Anticipos y regalías: impacto financiero |
-| 0826 | 37.09 | Presupuesto anual |
-| 0827 | 37.10 | Gestión de inventario y devoluciones |
-| 0828 | 37.11 | Impuestos y obligaciones legales |
-| 0829 | 37.12 | Financiamiento y fondos concursables |
-| 0830 | 37.13 | Alianzas, coediciones y distribución |
-| 0831 | 37.14 | Contratación de freelancers y proveedores |
-| 0832 | 37.15 | Gestión de proyectos y equipos |
-| 0833 | 37.16 | Indicadores clave de una editorial (KPI) |
-| 0834 | 37.17 | Gobernanza y toma de decisiones |
-| 0835 | 37.18 | Riesgo editorial y reputación |
-| 0836 | 37.19 | Crisis: errores, retiradas y fe de erratas |
-| 0837 | 37.20 | Editorial independiente: casos y modelos |
-| 0838 | 37.21 | Emprender una microeditorial |
-| 0839 | 37.22 | Formación de equipos y cultura editorial |
-| 0840 | 37.23 | Plan de negocio editorial |
-| 0841 | 37.24 | Proyecto: plan de negocio de una editorial |
-| 0842 | 38.01 | El rol del gerente editorial: mandato y alcance |
-| 0843 | 38.02 | Estrategia editorial de tres a cinco años |
-| 0844 | 38.03 | Gestión de portafolio de títulos y colecciones |
-| 0845 | 38.04 | Comité editorial: diseño, reglas y decisiones |
-| 0846 | 38.05 | Gestión de presupuestos y control de gestión |
-| 0847 | 38.06 | Liderazgo de equipos editoriales |
-| 0848 | 38.07 | Contratación, onboarding y desarrollo de talento |
-| 0849 | 38.08 | Gestión de autores clave y relaciones de largo plazo |
-| 0850 | 38.09 | Negociación con autores, agentes y distribuidores |
-| 0851 | 38.10 | Gestión de proveedores: imprentas, diseño, traducción |
-| 0852 | 38.11 | Calendario maestro y gestión de capacidad |
-| 0853 | 38.12 | Gestión de riesgos editoriales y legales |
-| 0854 | 38.13 | Indicadores de gestión y tablero directivo |
-| 0855 | 38.14 | Transformación digital de la editorial |
-| 0856 | 38.15 | Gestión del cambio y comunicación interna |
-| 0857 | 38.16 | Gestión de crisis y reputación |
-| 0858 | 38.17 | Política de calidad editorial y procesos |
-| 0859 | 38.18 | Gobernanza de datos y metadatos en la organización |
-| 0860 | 38.19 | Alianzas, coediciones y fusiones |
-| 0861 | 38.20 | Sucesión, continuidad y gestión del conocimiento |
-| 0862 | 38.21 | Ética directiva y cumplimiento |
-| 0863 | 38.22 | Proyecto: plan de dirección editorial a 12 meses |
-| 0864 | 39.01 | Cadena del libro: autor a lector |
-| 0865 | 39.02 | Distribuidores y mayoristas |
-| 0866 | 39.03 | Librerías: independientes, cadenas y online |
-| 0867 | 39.04 | Consignación, devolución y descuentos |
-| 0868 | 39.05 | Logística y almacenaje |
-| 0869 | 39.06 | Ventas directas y suscripciones |
-| 0870 | 39.07 | Ventas institucionales y compras públicas |
-| 0871 | 39.08 | Ferias del libro y eventos |
-| 0872 | 39.09 | Exportación e importación de libros |
-| 0873 | 39.10 | Ebooks y distribución digital |
-| 0874 | 39.11 | Comercio electrónico y marketplace |
-| 0875 | 39.12 | Precios fijos y políticas de descuento |
-| 0876 | 39.13 | Gestión de stock y reimpresiones |
-| 0877 | 39.14 | Datos de ventas: fuentes y uso |
-| 0878 | 39.15 | Trazabilidad y sostenibilidad logística |
-| 0879 | 39.16 | Proyecto: plan de distribución de un título |
-| 0880 | 40.01 | Marketing editorial: principios |
-| 0881 | 40.02 | Público objetivo y posicionamiento |
-| 0882 | 40.03 | Título, subtítulo y portada como marketing |
-| 0883 | 40.04 | Sinopsis, solapas y textos de venta |
-| 0884 | 40.05 | Dossier de prensa y nota de prensa |
-| 0885 | 40.06 | Relaciones con medios y reseñistas |
-| 0886 | 40.07 | Lanzamiento: calendario y plan |
-| 0887 | 40.08 | Presentaciones y eventos |
-| 0888 | 40.09 | Ferias, festivales y circuitos literarios |
-| 0889 | 40.10 | Booktubers, bookstagram y booktok |
-| 0890 | 40.11 | Redes sociales para libros |
-| 0891 | 40.12 | Newsletter y marketing de correo |
-| 0892 | 40.13 | Sitio web y SEO |
-| 0893 | 40.14 | Publicidad paga: Amazon Ads, Meta y otras |
-| 0894 | 40.15 | Reseñas y prelectores (ARC) |
-| 0895 | 40.16 | Comunidad de lectores y clubes |
-| 0896 | 40.17 | Alianzas con librerías y bibliotecas |
-| 0897 | 40.18 | Premios y reconocimientos |
-| 0898 | 40.19 | Marketing de fondo y largo plazo |
-| 0899 | 40.20 | Marketing de no ficción y autoridad |
-| 0900 | 40.21 | Marketing de literatura infantil |
-| 0901 | 40.22 | Marketing de poesía y nichos |
-| 0902 | 40.23 | Merchandising y extensiones de marca |
-| 0903 | 40.24 | Ética del marketing: reseñas falsas y manipulación |
-| 0904 | 40.25 | Medición de campañas |
-| 0905 | 40.26 | Proyecto: plan de marketing de lanzamiento |
-| 0906 | 41.01 | Orígenes: tablillas, rollos y papiros |
-| 0907 | 41.02 | Códice y libro manuscrito |
-| 0908 | 41.03 | Scriptoria, copistas y bibliotecas medievales |
-| 0909 | 41.04 | Papel y su difusión |
-| 0910 | 41.05 | Gutenberg y la imprenta de tipos móviles |
-| 0911 | 41.06 | Incunables y primeros impresores |
-| 0912 | 41.07 | Edición renacentista y Aldo Manuzio |
-| 0913 | 41.08 | Libro, Reforma y censura |
-| 0914 | 41.09 | Imprenta en América |
-| 0915 | 41.10 | Del siglo XVIII al XIX: prensa y alfabetización |
-| 0916 | 41.11 | Industrialización del libro |
-| 0917 | 41.12 | Edición moderna: colecciones y bolsillo |
-| 0918 | 41.13 | Editoriales latinoamericanas y chilenas: historia |
-| 0919 | 41.14 | Edición en el siglo XX: grandes casas |
-| 0920 | 41.15 | Libro de bolsillo y revolución del paperback |
-| 0921 | 41.16 | Edición independiente y contracultura |
-| 0922 | 41.17 | Edición digital y Kindle |
-| 0923 | 41.18 | Autopublicación y plataformas |
-| 0924 | 41.19 | Historia de la censura y del índice |
-| 0925 | 41.20 | Historia de las bibliotecas |
-| 0926 | 41.21 | Historia de los derechos de autor |
-| 0927 | 41.22 | Futuro del libro: escenarios |
-| 0928 | 42.01 | Fuentes de datos editoriales |
-| 0929 | 42.02 | Indicadores de ventas y rotación |
-| 0930 | 42.03 | Análisis de mercado del libro |
-| 0931 | 42.04 | Estudios de lectura y hábitos |
-| 0932 | 42.05 | Panel de control editorial |
-| 0933 | 42.06 | Analítica de plataformas de autopublicación |
-| 0934 | 42.07 | Analítica web y de campañas |
-| 0935 | 42.08 | Hojas de cálculo para editores |
-| 0936 | 42.09 | Visualización de datos editoriales |
-| 0937 | 42.10 | Estadística básica para decisiones editoriales |
-| 0938 | 42.11 | Pronóstico de ventas y de tirada |
-| 0939 | 42.12 | Elasticidad de precios |
-| 0940 | 42.13 | Análisis de catálogo y portafolio |
-| 0941 | 42.14 | Economía de la industria del libro |
-| 0942 | 42.15 | Economía del autor |
-| 0943 | 42.16 | Economía de plataformas y algoritmos |
-| 0944 | 42.17 | Ética y privacidad de datos |
-| 0945 | 42.18 | Proyecto: informe de analítica de un catálogo |
-| 0946 | 43.01 | Qué es la crítica literaria |
-| 0947 | 43.02 | Teoría literaria: panorama |
-| 0948 | 43.03 | Formalismo y estructuralismo |
-| 0949 | 43.04 | Narratología |
-| 0950 | 43.05 | Estilística y estilometría |
-| 0951 | 43.06 | Hermenéutica y recepción |
-| 0952 | 43.07 | Psicoanálisis y literatura |
-| 0953 | 43.08 | Crítica marxista y sociología de la literatura |
-| 0954 | 43.09 | Feminismo y estudios de género |
-| 0955 | 43.10 | Estudios poscoloniales |
-| 0956 | 43.11 | Ecocrítica |
-| 0957 | 43.12 | Literatura comparada |
-| 0958 | 43.13 | Intertextualidad y teoría del canon |
-| 0959 | 43.14 | Lingüística de corpus |
-| 0960 | 43.15 | Retórica, argumentación y falacias |
-| 0961 | 43.16 | Escribir una reseña |
-| 0962 | 43.17 | Escribir un ensayo crítico |
-| 0963 | 43.18 | Proyecto: lectura crítica de una obra con marco teórico |
-| 0964 | 44.01 | Adaptar no es copiar: fidelidad, transformación y medio |
-| 0965 | 44.02 | Del libro al cine: lenguaje audiovisual y núcleo dramático |
-| 0966 | 44.03 | Novela a largometraje: tratamiento, secuencias y guion |
-| 0967 | 44.04 | Libro a serie: biblia, piloto, episodios y temporadas |
-| 0968 | 44.05 | Libro a teatro: dramaturgia, actos, escena y espacio |
-| 0969 | 44.06 | Libro a musical, animación y formatos híbridos |
-| 0970 | 44.07 | Libro a cómic y novela gráfica |
-| 0971 | 44.08 | Libro a videojuego: narrativa interactiva y agencia |
-| 0972 | 44.09 | Libro a podcast y ficción sonora |
-| 0973 | 44.10 | Novelización: cine, serie, juego o podcast hacia libro |
-| 0974 | 44.11 | Transmedia: un universo, múltiples medios |
-| 0975 | 44.12 | Derechos audiovisuales, opción, adaptación y derivados |
-| 0976 | 44.13 | Industria y cargos de cine, TV, teatro y transmedia |
-| 0977 | 44.18 | Pitch de adaptación, dossier, tratamiento y paquete |
-| 0978 | 44.14 | Guion: formato, escena y diálogo |
-| 0979 | 44.15 | Storyboard y lenguaje visual |
-| 0980 | 44.16 | Adaptación y lengua: subtítulos y doblaje |
-| 0981 | 44.17 | Adaptar un clásico: dominio público y reescrituras |
-| 0982 | 44.19 | Simulador: adaptar una misma obra a tres medios |
-| 0983 | 44.20 | Proyecto: biblia transmedia de un universo |
-| 0984 | 45.01 | Lenguaje audiovisual para escritores |
-| 0985 | 45.02 | Formato de guion cinematográfico |
-| 0986 | 45.03 | Estructura del largometraje |
-| 0987 | 45.04 | Escena, secuencia y transiciones visuales |
-| 0988 | 45.05 | Diálogo cinematográfico y subtexto |
-| 0989 | 45.06 | Personaje y casting en el guion |
-| 0990 | 45.07 | Guion de cortometraje |
-| 0991 | 45.08 | Guion de series: biblia y arco de temporada |
-| 0992 | 45.09 | Sala de guionistas y trabajo colaborativo |
-| 0993 | 45.10 | Showrunner: rol y responsabilidades |
-| 0994 | 45.11 | Guion de animación |
-| 0995 | 45.12 | Guion documental |
-| 0996 | 45.13 | Guion publicitario y de contenido corporativo |
-| 0997 | 45.14 | Dramaturgia teatral: estructura y espacio |
-| 0998 | 45.15 | Dramaturgia para el hecho escénico contemporáneo |
-| 0999 | 45.16 | Guion radiofónico y audiodrama |
-| 1000 | 45.17 | Guion de podcast narrativo |
-| 1001 | 45.18 | Guion de cómic y novela gráfica |
-| 1002 | 45.19 | Diseño narrativo de videojuegos |
-| 1003 | 45.20 | Narrativa interactiva: ramificación, estados y agencia |
-| 1004 | 45.21 | Reescrituras, notas de producción y desarrollo |
-| 1005 | 45.22 | Registro y protección del guion |
-| 1006 | 45.23 | Pitch, logline y dossier de guion |
-| 1007 | 45.24 | Proyecto: guion de un cortometraje con carpeta de desarrollo |
-| 1008 | 46.01 | Del texto a la puesta en escena |
-| 1009 | 46.02 | Dirección teatral: concepto, ensayo y montaje |
-| 1010 | 46.03 | Dirección de actores |
-| 1011 | 46.04 | Actuación para teatro: voz, cuerpo y texto |
-| 1012 | 46.05 | Actuación para cámara |
-| 1013 | 46.06 | Actuación de voz y doblaje |
-| 1014 | 46.07 | Lectura dramatizada y recital |
-| 1015 | 46.08 | Casting y audiciones |
-| 1016 | 46.09 | Dirección cinematográfica: decupaje y puesta en cámara |
-| 1017 | 46.10 | Dirección de fotografía y arte para adaptaciones |
-| 1018 | 46.11 | Montaje y postproducción |
-| 1019 | 46.12 | Música, sonido y diseño sonoro |
-| 1020 | 46.13 | Dirección de producción y plan de rodaje |
-| 1021 | 46.14 | Producción ejecutiva y financiamiento |
-| 1022 | 46.15 | Presupuestos audiovisuales y escénicos |
-| 1023 | 46.16 | Fondos concursables, coproducción e incentivos |
-| 1024 | 46.17 | Contratos de actores, directores y equipo técnico |
-| 1025 | 46.18 | Derechos musicales y de imagen en producción |
-| 1026 | 46.19 | Seguros, seguridad y gestión de riesgos en rodaje y escena |
-| 1027 | 46.20 | Producción de teatro: sala, gira y público |
-| 1028 | 46.21 | Producción de podcast y audiodrama |
-| 1029 | 46.22 | Producción de audiolibro dirigida |
-| 1030 | 46.23 | Festivales, mercados y distribución audiovisual |
-| 1031 | 46.24 | Plataformas de streaming y ventas de formato |
-| 1032 | 46.25 | Producción transmedia: coordinación de medios |
-| 1033 | 46.26 | Accesibilidad en escena y pantalla: subtítulos y audiodescripción |
-| 1034 | 46.27 | Ética en el set y la sala de ensayo |
-| 1035 | 46.28 | Proyecto: carpeta de producción de una adaptación |
-| 1036 | 47.01 | Edición educativa: currículo, aula y evaluación |
-| 1037 | 47.02 | Libros de texto: estructura y didáctica |
-| 1038 | 47.03 | Material para docentes y recursos digitales |
-| 1039 | 47.04 | Edición para lectura inicial y alfabetización |
-| 1040 | 47.05 | Edición técnica: manuales y documentación |
-| 1041 | 47.06 | Documentación de software y APIs |
-| 1042 | 47.07 | Edición jurídica y legislativa |
-| 1043 | 47.08 | Edición médica y sanitaria |
-| 1044 | 47.09 | Edición de libros de cocina y estilo de vida |
-| 1045 | 47.10 | Edición de arte, catálogos y exposiciones |
-| 1046 | 47.11 | Edición de libros de música y partituras |
-| 1047 | 47.12 | Edición de mapas, atlas y cartografía |
-| 1048 | 47.13 | Edición de diccionarios y obras de referencia |
-| 1049 | 47.14 | Edición de libros ilustrados y álbumes |
-| 1050 | 47.15 | Edición de libros para personas con discapacidad |
-| 1051 | 47.16 | Edición institucional y corporativa |
-| 1052 | 47.17 | Proyecto: manual técnico o texto educativo completo |
-| 1053 | 48.01 | Ética editorial: principios |
-| 1054 | 48.02 | Integridad académica y autoría |
-| 1055 | 48.03 | Representación, diversidad e inclusión |
-| 1056 | 48.04 | Sensibilidad cultural y lectores sensibles |
-| 1057 | 48.05 | Censura, autocensura y libertad de expresión |
-| 1058 | 48.06 | Conflictos de interés |
-| 1059 | 48.07 | Transparencia y trato con autores |
-| 1060 | 48.08 | Transparencia en el uso de IA |
-| 1061 | 48.09 | Sostenibilidad ambiental del libro |
-| 1062 | 48.10 | Condiciones laborales en la cadena editorial |
-| 1063 | 48.11 | Bibliodiversidad y pluralidad editorial |
-| 1064 | 48.12 | Lenguas minoritarias y pueblos originarios en edición |
-| 1065 | 48.13 | Gestión de errores y rectificación pública |
-| 1066 | 48.14 | Política institucional de ética editorial |
-| 1067 | 49.01 | Evaluación por competencias L0–L10 |
-| 1068 | 49.02 | Rúbricas de evidencia |
-| 1069 | 49.03 | Portafolio profesional del editor |
-| 1070 | 49.04 | Portafolio profesional del escritor |
-| 1071 | 49.05 | Autoevaluación y coevaluación |
-| 1072 | 49.06 | Registro de errores y mejora continua |
-| 1073 | 49.07 | Simulador: dirigir una editorial por un año |
-| 1074 | 49.08 | Simulador: crisis editorial |
-| 1075 | 49.09 | Simulador: manuscrito problemático |
-| 1076 | 49.10 | Simulador: lanzamiento de un libro |
-| 1077 | 49.11 | Auditoría de proyecto editorial |
-| 1078 | 49.12 | Certificación interna de competencias |
-| 1079 | 50.01 | Mapa de carreras del sector del libro |
-| 1080 | 50.02 | Elegir una ruta de especialización |
-| 1081 | 50.03 | Currículum, portafolio y presencia profesional |
-| 1082 | 50.04 | Búsqueda de trabajo y freelance en edición |
-| 1083 | 50.05 | Redes profesionales y comunidades |
-| 1084 | 50.06 | Formación continua y certificaciones |
-| 1085 | 50.07 | Tendencias: lectura, tecnología y mercados |
-| 1086 | 50.08 | Nuevos formatos: suscripción, serialización, audio, interactivo |
-| 1087 | 50.09 | Innovación editorial y experimentación |
-| 1088 | 50.10 | Emprendimiento editorial |
-| 1089 | 50.11 | Liderazgo y gestión de equipos |
-| 1090 | 50.12 | Capstone: planificación del proyecto |
-| 1091 | 50.13 | Capstone: manuscrito, versiones y fuentes |
-| 1092 | 50.14 | Capstone: informe editorial y corrección |
-| 1093 | 50.15 | Capstone: cubierta, interior, EPUB y PDF de impresión |
-| 1094 | 50.16 | Capstone: metadatos, ISBN modelado y costos |
-| 1095 | 50.17 | Capstone: contrato modelo, plan multicanal y marketing |
-| 1096 | 50.18 | Capstone: accesibilidad, declaración de IA y derechos |
-| 1097 | 50.19 | Capstone: analítica, preservación y presentación final |
+| 0506 | 24.01 | Autopublicación: panorama y decisiones |
+| 0507 | 24.02 | Amazon KDP: flujo, políticas, ventajas y desventajas |
+| 0508 | 24.03 | Kindle y ebook |
+| 0509 | 24.04 | Paperback y POD |
+| 0510 | 24.05 | Hardcover y POD |
+| 0511 | 24.06 | ISBN, ASIN, sello y ediciones |
+| 0512 | 24.07 | EPUB, PDF y archivos |
+| 0513 | 24.08 | Metadatos y descubribilidad |
+| 0514 | 24.09 | Precio, impresión y regalías |
+| 0515 | 24.10 | KDP Select y exclusividad |
+| 0516 | 24.11 | IngramSpark |
+| 0517 | 24.12 | Draft2Digital |
+| 0518 | 24.13 | Apple Books, Kobo y Google Play Books |
+| 0519 | 24.14 | Smashwords, Streetlib y otros agregadores |
+| 0520 | 24.15 | Plataformas de lectura por suscripción |
+| 0521 | 24.16 | Wattpad, Substack y publicación por entregas |
+| 0522 | 24.17 | POD versus tirada |
+| 0523 | 24.18 | Pruebas físicas y QA |
+| 0524 | 24.19 | Territorios e idiomas |
+| 0525 | 24.20 | Comparativa de plataformas |
+| 0526 | 24.21 | Distribución multicanal |
+| 0527 | 24.22 | Impuestos y retenciones en plataformas |
+| 0528 | 24.23 | Reseñas, ranking y algoritmos |
+| 0529 | 24.24 | Auditoría prepublicación |
+| 0530 | 24.25 | Proyecto de autopublicación |
+| 0531 | 25.01 | Elegir herramientas: criterios y flujo de trabajo |
+| 0532 | 25.02 | Word y estilos |
+| 0533 | 25.03 | Google Docs |
+| 0534 | 25.04 | LibreOffice |
+| 0535 | 25.05 | Scrivener |
+| 0536 | 25.06 | Obsidian |
+| 0537 | 25.07 | Markdown |
+| 0538 | 25.08 | Pandoc y conversión de formatos |
+| 0539 | 25.09 | LaTeX |
+| 0540 | 25.10 | Control de versiones con Git para textos |
+| 0541 | 25.11 | Reedsy Studio |
+| 0542 | 25.12 | Atticus |
+| 0543 | 25.13 | Vellum y herramientas de maquetación sencillas |
+| 0544 | 25.14 | Adobe InDesign |
+| 0545 | 25.15 | Affinity Publisher |
+| 0546 | 25.16 | Scribus y alternativas libres |
+| 0547 | 25.17 | Photoshop, GIMP y tratamiento de imagen |
+| 0548 | 25.18 | Illustrator, Inkscape y vectores |
+| 0549 | 25.19 | Kindle Create |
+| 0550 | 25.20 | Sigil |
+| 0551 | 25.21 | Calibre |
+| 0552 | 25.22 | HTML/CSS para EPUB |
+| 0553 | 25.23 | Automatización editorial: macros, scripts y plantillas |
+| 0554 | 25.24 | Sistemas de gestión editorial y DAM |
+| 0555 | 25.25 | Gestión de proyectos editoriales: Notion, Trello, Airtable |
+| 0556 | 25.26 | Colaboración y control de cambios |
+| 0557 | 25.27 | QA digital |
+| 0558 | 25.28 | Copias de seguridad y gestión de archivos |
+| 0559 | 25.29 | Proyecto EPUB + PDF |
+| 0560 | 26.01 | Anatomía de la letra y familias tipográficas |
+| 0561 | 26.02 | Clasificación tipográfica |
+| 0562 | 26.03 | Legibilidad y lectura continua |
+| 0563 | 26.04 | Tipografía para texto, títulos y notas |
+| 0564 | 26.05 | Espaciado: interletra, interlínea, justificación |
+| 0565 | 26.06 | Retícula, mancha y márgenes |
+| 0566 | 26.07 | Jerarquías y estilos de párrafo |
+| 0567 | 26.08 | Cubierta: composición, color y lectura |
+| 0568 | 26.09 | Color: RGB, CMYK y Pantone |
+| 0569 | 26.10 | Resolución, formatos de imagen y PDF/X |
+| 0570 | 26.11 | Papel: tipos, gramaje y volumen |
+| 0571 | 26.12 | Formatos y tamaños de libro |
+| 0572 | 26.13 | Encuadernación: rústica, tapa dura, cosido, hot-melt |
+| 0573 | 26.14 | Acabados: laminado, barniz, estampado |
+| 0574 | 26.15 | Offset, digital y tirada corta |
+| 0575 | 26.16 | Impresión bajo demanda |
+| 0576 | 26.17 | Preprensa: sangrado, trazado y troquel |
+| 0577 | 26.18 | Pruebas de color y pruebas de máquina |
+| 0578 | 26.19 | Cálculo de costos de producción |
+| 0579 | 26.20 | Cotización y trato con imprentas |
+| 0580 | 26.21 | Autopsia de un libro físico defectuoso |
+| 0581 | 26.22 | Sostenibilidad: papel, tintas y logística |
+| 0582 | 26.23 | Libros accesibles impresos: braille y letra grande |
+| 0583 | 26.24 | Proyecto: especificación técnica para imprenta |
+| 0584 | 27.01 | Del libro físico al libro digital |
+| 0585 | 27.02 | EPUB: estructura y paquete |
+| 0586 | 27.03 | EPUB reflowable y fixed layout |
+| 0587 | 27.04 | CSS para ebooks y compatibilidad en lectores |
+| 0588 | 27.05 | Navegación, tabla de contenido y landmarks |
+| 0589 | 27.06 | Imágenes, fuentes y multimedia en EPUB |
+| 0590 | 27.07 | Validación con EPUBCheck |
+| 0591 | 27.08 | Ebooks en Kindle y conversión |
+| 0592 | 27.09 | PDF accesible |
+| 0593 | 27.10 | Accesibilidad: principios WCAG y EPUB Accessibility |
+| 0594 | 27.11 | Texto alternativo y descripciones de imágenes |
+| 0595 | 27.12 | Estructura semántica y orden de lectura |
+| 0596 | 27.13 | Lectores de pantalla y pruebas con usuarios |
+| 0597 | 27.14 | Dislexia, baja visión y otras necesidades |
+| 0598 | 27.15 | Metadatos de accesibilidad |
+| 0599 | 27.16 | Normativa de accesibilidad: European Accessibility Act y otras |
+| 0600 | 27.17 | Audiolibros accesibles y sincronización |
+| 0601 | 27.18 | Libros interactivos y enriquecidos |
+| 0602 | 27.19 | DRM, marca de agua y protección |
+| 0603 | 27.20 | Apps de lectura y plataformas de préstamo digital |
+| 0604 | 27.21 | Proyecto: EPUB3 accesible validado |
+| 0605 | 27.22 | Auditoría de accesibilidad de un libro existente |
+| 0606 | 28.01 | Qué son los metadatos y por qué importan |
+| 0607 | 28.02 | ISBN: estructura, asignación y errores |
+| 0608 | 28.03 | ISSN, DOI, ORCID y otros identificadores |
+| 0609 | 28.04 | ISNI, GTIN y códigos de barras |
+| 0610 | 28.05 | Clasificaciones temáticas: BISAC, Thema, CDU, Dewey |
+| 0611 | 28.06 | ONIX para libros |
+| 0612 | 28.07 | Registros MARC |
+| 0613 | 28.08 | BIBFRAME y datos enlazados |
+| 0614 | 28.09 | Dublin Core y esquemas simples |
+| 0615 | 28.10 | Palabras clave y categorías en tiendas |
+| 0616 | 28.11 | Sinopsis, texto de ventas y SEO |
+| 0617 | 28.12 | Metadatos para plataformas de autopublicación |
+| 0618 | 28.13 | Metadatos para librerías y distribuidores |
+| 0619 | 28.14 | Metadatos para bibliotecas |
+| 0620 | 28.15 | Calidad de metadatos y auditoría |
+| 0621 | 28.16 | Metadatos de accesibilidad y de derechos |
+| 0622 | 28.17 | Metadatos en EPUB y PDF |
+| 0623 | 28.18 | Datos de autoridad y control de nombres |
+| 0624 | 28.19 | Descubribilidad en buscadores y catálogos |
+| 0625 | 28.20 | Gestión de metadatos a escala |
+| 0626 | 28.21 | Proyecto: ficha de metadatos completa multicanal |
+| 0627 | 28.22 | Simulador: corregir un feed ONIX defectuoso |
+| 0628 | 29.01 | Ecosistema de la publicación científica |
+| 0629 | 29.02 | Tipos de revistas, libros y actas |
+| 0630 | 29.03 | Revisión por pares: modelos y ética |
+| 0631 | 29.04 | Acceso abierto: vías, licencias y políticas |
+| 0632 | 29.05 | Editorial universitaria y de investigación |
+| 0633 | 29.06 | Estructura de un artículo científico |
+| 0634 | 29.07 | Preparar un manuscrito para revisión |
+| 0635 | 29.08 | Cartas de respuesta a revisores |
+| 0636 | 29.09 | Gestión de revisiones y decisiones editoriales |
+| 0637 | 29.10 | Plataformas editoriales: OJS y otras |
+| 0638 | 29.11 | JATS XML: fundamentos |
+| 0639 | 29.12 | Flujo de producción con XML |
+| 0640 | 29.13 | Citas, referencias y gestores bibliográficos |
+| 0641 | 29.14 | Estilos de referencia y normalización |
+| 0642 | 29.15 | Figuras, tablas y datos suplementarios |
+| 0643 | 29.16 | Datos abiertos y reproducibilidad |
+| 0644 | 29.17 | Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc |
+| 0645 | 29.18 | Indicadores bibliométricos y su crítica |
+| 0646 | 29.19 | Integridad: plagio, fabricación y revistas depredadoras |
+| 0647 | 29.20 | Retractaciones y correcciones |
+| 0648 | 29.21 | Derechos de autor y licencias Creative Commons en ciencia |
+| 0649 | 29.22 | Repositorios institucionales |
+| 0650 | 29.23 | Preprints y ciencia abierta |
+| 0651 | 29.24 | Libros académicos: propuesta, evaluación y producción |
+| 0652 | 29.25 | Edición de actas y volúmenes colectivos |
+| 0653 | 29.26 | Edición crítica y aparato filológico |
+| 0654 | 29.27 | Humanidades digitales y edición digital académica |
+| 0655 | 29.28 | Traducción científica |
+| 0656 | 29.29 | Comunicación científica y divulgación |
+| 0657 | 29.30 | Proyecto: dossier editorial de un artículo hasta su publicación |
+| 0658 | 30.01 | Qué es una publicación seriada |
+| 0659 | 30.02 | Línea editorial y consejo editorial |
+| 0660 | 30.03 | Periodicidad, números y volúmenes |
+| 0661 | 30.04 | Convocatorias y calendarios |
+| 0662 | 30.05 | Gestión de colaboraciones y evaluación |
+| 0663 | 30.06 | Producción de un número |
+| 0664 | 30.07 | Diseño de revista |
+| 0665 | 30.08 | Revistas culturales y literarias |
+| 0666 | 30.09 | Newsletters y boletines |
+| 0667 | 30.10 | Fanzines y publicación independiente |
+| 0668 | 30.11 | Financiamiento, suscripciones y publicidad |
+| 0669 | 30.12 | Indexación y visibilidad de revistas |
+| 0670 | 30.13 | Archivo y preservación de números anteriores |
+| 0671 | 30.14 | Proyecto: plan editorial de una revista |
+| 0672 | 31.01 | Qué es una biblioteca y qué hace |
+| 0673 | 31.02 | Tipos de bibliotecas y repositorios |
+| 0674 | 31.03 | Sistemas de clasificación: Dewey y CDU |
+| 0675 | 31.04 | Encabezamientos de materia y tesauros |
+| 0676 | 31.05 | Catalogación descriptiva: RDA e ISBD |
+| 0677 | 31.06 | Registros MARC en la práctica |
+| 0678 | 31.07 | Control de autoridades |
+| 0679 | 31.08 | Catálogos en línea (OPAC) y descubrimiento |
+| 0680 | 31.09 | Colecciones: selección, desarrollo y expurgo |
+| 0681 | 31.10 | Préstamo, circulación y derechos de acceso |
+| 0682 | 31.11 | Bibliotecas digitales y repositorios |
+| 0683 | 31.12 | Depósito legal y bibliotecas nacionales |
+| 0684 | 31.13 | Indexación de libros: índices analíticos |
+| 0685 | 31.14 | Indexación automática y asistida |
+| 0686 | 31.15 | Archivística básica para editoriales |
+| 0687 | 31.16 | Preservación física: conservación y restauración |
+| 0688 | 31.17 | Preservación digital: formatos, migración y OAIS |
+| 0689 | 31.18 | Persistencia de enlaces y URN |
+| 0690 | 31.19 | Gestión de fondos editoriales históricos |
+| 0691 | 31.20 | Bibliotecas escolares y fomento lector |
+| 0692 | 31.21 | Bibliotecas y editoriales: compras y licencias |
+| 0693 | 31.22 | Ética bibliotecaria: censura y libre acceso |
+| 0694 | 31.23 | Proyecto: catalogar una colección pequeña |
+| 0695 | 31.24 | Simulador: auditoría de un catálogo |
+| 0696 | 32.01 | Traducción literaria: panorama y oficio |
+| 0697 | 32.02 | Traducir ficción |
+| 0698 | 32.03 | Traducir no ficción y textos técnicos |
+| 0699 | 32.04 | Revisión de traducción y cotejo |
+| 0700 | 32.05 | Traducción y derechos: licencias y contratos |
+| 0701 | 32.06 | Cómo vender derechos de traducción |
+| 0702 | 32.07 | Ferias internacionales de derechos |
+| 0703 | 32.08 | Localización de libros: más allá de traducir |
+| 0704 | 32.09 | Tipografía multilingüe y codificación Unicode |
+| 0705 | 32.10 | Escrituras de derecha a izquierda (RTL) |
+| 0706 | 32.11 | Escrituras CJK |
+| 0707 | 32.12 | Idiomas con alfabetos no latinos |
+| 0708 | 32.13 | Metadatos y precios internacionales |
+| 0709 | 32.14 | Subtitulado y adaptación cultural |
+| 0710 | 32.15 | Traducción asistida (TAO) y memorias de traducción |
+| 0711 | 32.16 | Traducción con IA: límites y revisión humana |
+| 0712 | 32.17 | Ética de la traducción: fidelidad y visibilidad del traductor |
+| 0713 | 32.18 | Mercados y territorios editoriales |
+| 0714 | 32.19 | Proyecto: dossier de localización |
+| 0715 | 32.20 | Simulador: lanzar un título en tres idiomas |
+| 0716 | 33.01 | IA y edición: panorama y vocabulario |
+| 0717 | 33.02 | IA asistida vs generada |
+| 0718 | 33.03 | Ideación con IA |
+| 0719 | 33.04 | Investigación con IA |
+| 0720 | 33.05 | Consistencia con IA |
+| 0721 | 33.06 | Análisis semántico con IA |
+| 0722 | 33.07 | Corrección asistida |
+| 0723 | 33.08 | Edición asistida |
+| 0724 | 33.09 | Alucinaciones y fact-checking |
+| 0725 | 33.10 | Traducción + revisión humana |
+| 0726 | 33.11 | Imagen y portada con IA |
+| 0727 | 33.12 | Voz sintética |
+| 0728 | 33.13 | Marketing con IA |
+| 0729 | 33.14 | Agentes editoriales |
+| 0730 | 33.15 | Pipeline multiagente + humano |
+| 0731 | 33.16 | Copyright, procedencia y privacidad |
+| 0732 | 33.17 | Políticas de plataformas sobre IA |
+| 0733 | 33.18 | Humano vs IA vs humano+IA |
+| 0734 | 33.19 | Auditoría de obra asistida |
+| 0735 | 33.20 | Sesgos y representación en modelos |
+| 0736 | 33.21 | Datos de entrenamiento y licencias |
+| 0737 | 33.22 | Detección de texto generado: límites |
+| 0738 | 33.23 | Evaluación y métricas de calidad editorial con IA |
+| 0739 | 33.24 | Seguridad y confidencialidad de manuscritos |
+| 0740 | 33.25 | Registro de procedencia de intervenciones |
+| 0741 | 33.26 | Proyecto humano+IA auditable |
+| 0742 | 34.01 | Preguntas de investigación |
+| 0743 | 34.02 | Tipos de fuente: primaria, secundaria, terciaria |
+| 0744 | 34.03 | Búsqueda en catálogos y bases de datos |
+| 0745 | 34.04 | Búsqueda avanzada y operadores |
+| 0746 | 34.05 | Archivos, hemerotecas y fuentes orales |
+| 0747 | 34.06 | Evaluación de fuentes |
+| 0748 | 34.07 | Gestión de notas y bibliografía |
+| 0749 | 34.08 | Zotero y gestores de referencias |
+| 0750 | 34.09 | Citas, paráfrasis y plagio |
+| 0751 | 34.10 | Verificación de datos y cifras |
+| 0752 | 34.11 | Documentación para novela histórica |
+| 0753 | 34.12 | Investigación para no ficción |
+| 0754 | 34.13 | Entrevistas como fuente |
+| 0755 | 34.14 | Derechos de uso de fuentes y archivos |
+| 0756 | 34.15 | Dossier de documentación |
+| 0757 | 34.16 | Trazabilidad: de la nota al texto final |
+| 0758 | 34.17 | Revisión sistemática y estado del arte |
+| 0759 | 34.18 | Proyecto: dossier de investigación para un libro |
+| 0760 | 35.01 | Cognición de la lectura |
+| 0761 | 35.02 | Atención, memoria y comprensión |
+| 0762 | 35.03 | Emoción y empatía en la lectura |
+| 0763 | 35.04 | Motivación y hábito lector |
+| 0764 | 35.05 | Lectura infantil y desarrollo |
+| 0765 | 35.06 | Lectura adolescente |
+| 0766 | 35.07 | Lectura adulta y de por vida |
+| 0767 | 35.08 | Neurodiversidad y lectura |
+| 0768 | 35.09 | Decisión de compra: portada, título y sinopsis |
+| 0769 | 35.10 | Gustos, identidad y comunidad lectora |
+| 0770 | 35.11 | Lectura social: reseñas y recomendaciones |
+| 0771 | 35.12 | Fatiga y abandono de lectura |
+| 0772 | 35.13 | Lectura digital: atención y pantallas |
+| 0773 | 35.14 | Bibliotecas, escuela y mediación lectora |
+| 0774 | 35.15 | Investigación de lectores y encuestas |
+| 0775 | 35.16 | Perfil de lector: personas objetivo |
+| 0776 | 35.17 | Pruebas con lectores y grupos de enfoque |
+| 0777 | 35.18 | Proyecto: estudio de lector para un título |
+| 0778 | 36.01 | Historia del audiolibro |
+| 0779 | 36.02 | Mercado y plataformas de audiolibros |
+| 0780 | 36.03 | Adaptar un texto para el oído |
+| 0781 | 36.04 | Narración: voz, interpretación y ritmo |
+| 0782 | 36.05 | Dirigir una narración |
+| 0783 | 36.06 | Guion de grabación y preparación del texto |
+| 0784 | 36.07 | Estudio, equipo y acústica |
+| 0785 | 36.08 | Grabación, edición y masterización |
+| 0786 | 36.09 | Estándares técnicos de entrega (ACX y otros) |
+| 0787 | 36.10 | Metadatos y archivos de audio |
+| 0788 | 36.11 | Podcast narrativo y ficción sonora |
+| 0789 | 36.12 | Radioteatro y dramatización |
+| 0790 | 36.13 | Voces sintéticas: ventajas, riesgos y ética |
+| 0791 | 36.14 | Derechos de audio y contratos con narradores |
+| 0792 | 36.15 | Costos y modelos de negocio |
+| 0793 | 36.16 | Accesibilidad en audio |
+| 0794 | 36.17 | Marketing de audiolibros |
+| 0795 | 36.18 | Proyecto: capítulo de audiolibro producido |
+| 0796 | 37.01 | Derecho de autor: principios |
+| 0797 | 37.02 | Derechos morales y patrimoniales |
+| 0798 | 37.03 | Obra, titularidad y obra por encargo |
+| 0799 | 37.04 | Plazos de protección y dominio público |
+| 0800 | 37.05 | Excepciones y límites: cita, parodia, educación |
+| 0801 | 37.06 | Contrato de edición: cláusulas |
+| 0802 | 37.07 | Cesión, licencia y reversión de derechos |
+| 0803 | 37.08 | Derechos subsidiarios: traducción, audio, adaptación |
+| 0804 | 37.09 | Derechos audiovisuales y derivados |
+| 0805 | 37.10 | Copyright, copyleft y Creative Commons |
+| 0806 | 37.11 | Registros de obra y depósito |
+| 0807 | 37.12 | Gestión colectiva y sociedades de autores |
+| 0808 | 37.13 | Permisos de imágenes, textos y música |
+| 0809 | 37.14 | Plagio, apropiación e inspiración |
+| 0810 | 37.15 | Marcas, títulos y nombres |
+| 0811 | 37.16 | Piratería y gestión de infracciones |
+| 0812 | 37.17 | Derechos y plataformas digitales |
+| 0813 | 37.18 | Derechos e inteligencia artificial |
+| 0814 | 37.19 | Protección de datos de autores y lectores |
+| 0815 | 37.20 | Derecho a la información, difamación y privacidad |
+| 0816 | 37.21 | Contratos modelo y negociación |
+| 0817 | 37.22 | Proyecto: matriz de derechos de un título |
+| 0818 | 38.01 | Modelo de negocio editorial |
+| 0819 | 38.02 | Plan editorial y de catálogo |
+| 0820 | 38.03 | Selección de títulos y análisis de viabilidad |
+| 0821 | 38.04 | Costos de producción de un libro |
+| 0822 | 38.05 | Precio de venta y márgenes |
+| 0823 | 38.06 | Punto de equilibrio y tirada |
+| 0824 | 38.07 | Flujo de caja editorial |
+| 0825 | 38.08 | Anticipos y regalías: impacto financiero |
+| 0826 | 38.09 | Presupuesto anual |
+| 0827 | 38.10 | Gestión de inventario y devoluciones |
+| 0828 | 38.11 | Impuestos y obligaciones legales |
+| 0829 | 38.12 | Financiamiento y fondos concursables |
+| 0830 | 38.13 | Alianzas, coediciones y distribución |
+| 0831 | 38.14 | Contratación de freelancers y proveedores |
+| 0832 | 38.15 | Gestión de proyectos y equipos |
+| 0833 | 38.16 | Indicadores clave de una editorial (KPI) |
+| 0834 | 38.17 | Gobernanza y toma de decisiones |
+| 0835 | 38.18 | Riesgo editorial y reputación |
+| 0836 | 38.19 | Crisis: errores, retiradas y fe de erratas |
+| 0837 | 38.20 | Editorial independiente: casos y modelos |
+| 0838 | 38.21 | Emprender una microeditorial |
+| 0839 | 38.22 | Formación de equipos y cultura editorial |
+| 0840 | 38.23 | Plan de negocio editorial |
+| 0841 | 38.24 | Proyecto: plan de negocio de una editorial |
+| 0842 | 39.01 | El rol del gerente editorial: mandato y alcance |
+| 0843 | 39.02 | Estrategia editorial de tres a cinco años |
+| 0844 | 39.03 | Gestión de portafolio de títulos y colecciones |
+| 0845 | 39.04 | Comité editorial: diseño, reglas y decisiones |
+| 0846 | 39.05 | Gestión de presupuestos y control de gestión |
+| 0847 | 39.06 | Liderazgo de equipos editoriales |
+| 0848 | 39.07 | Contratación, onboarding y desarrollo de talento |
+| 0849 | 39.08 | Gestión de autores clave y relaciones de largo plazo |
+| 0850 | 39.09 | Negociación con autores, agentes y distribuidores |
+| 0851 | 39.10 | Gestión de proveedores: imprentas, diseño, traducción |
+| 0852 | 39.11 | Calendario maestro y gestión de capacidad |
+| 0853 | 39.12 | Gestión de riesgos editoriales y legales |
+| 0854 | 39.13 | Indicadores de gestión y tablero directivo |
+| 0855 | 39.14 | Transformación digital de la editorial |
+| 0856 | 39.15 | Gestión del cambio y comunicación interna |
+| 0857 | 39.16 | Gestión de crisis y reputación |
+| 0858 | 39.17 | Política de calidad editorial y procesos |
+| 0859 | 39.18 | Gobernanza de datos y metadatos en la organización |
+| 0860 | 39.19 | Alianzas, coediciones y fusiones |
+| 0861 | 39.20 | Sucesión, continuidad y gestión del conocimiento |
+| 0862 | 39.21 | Ética directiva y cumplimiento |
+| 0863 | 39.22 | Proyecto: plan de dirección editorial a 12 meses |
+| 0864 | 40.01 | Cadena del libro: autor a lector |
+| 0865 | 40.02 | Distribuidores y mayoristas |
+| 0866 | 40.03 | Librerías: independientes, cadenas y online |
+| 0867 | 40.04 | Consignación, devolución y descuentos |
+| 0868 | 40.05 | Logística y almacenaje |
+| 0869 | 40.06 | Ventas directas y suscripciones |
+| 0870 | 40.07 | Ventas institucionales y compras públicas |
+| 0871 | 40.08 | Ferias del libro y eventos |
+| 0872 | 40.09 | Exportación e importación de libros |
+| 0873 | 40.10 | Ebooks y distribución digital |
+| 0874 | 40.11 | Comercio electrónico y marketplace |
+| 0875 | 40.12 | Precios fijos y políticas de descuento |
+| 0876 | 40.13 | Gestión de stock y reimpresiones |
+| 0877 | 40.14 | Datos de ventas: fuentes y uso |
+| 0878 | 40.15 | Trazabilidad y sostenibilidad logística |
+| 0879 | 40.16 | Proyecto: plan de distribución de un título |
+| 0880 | 41.01 | Marketing editorial: principios |
+| 0881 | 41.02 | Público objetivo y posicionamiento |
+| 0882 | 41.03 | Título, subtítulo y portada como marketing |
+| 0883 | 41.04 | Sinopsis, solapas y textos de venta |
+| 0884 | 41.05 | Dossier de prensa y nota de prensa |
+| 0885 | 41.06 | Relaciones con medios y reseñistas |
+| 0886 | 41.07 | Lanzamiento: calendario y plan |
+| 0887 | 41.08 | Presentaciones y eventos |
+| 0888 | 41.09 | Ferias, festivales y circuitos literarios |
+| 0889 | 41.10 | Booktubers, bookstagram y booktok |
+| 0890 | 41.11 | Redes sociales para libros |
+| 0891 | 41.12 | Newsletter y marketing de correo |
+| 0892 | 41.13 | Sitio web y SEO |
+| 0893 | 41.14 | Publicidad paga: Amazon Ads, Meta y otras |
+| 0894 | 41.15 | Reseñas y prelectores (ARC) |
+| 0895 | 41.16 | Comunidad de lectores y clubes |
+| 0896 | 41.17 | Alianzas con librerías y bibliotecas |
+| 0897 | 41.18 | Premios y reconocimientos |
+| 0898 | 41.19 | Marketing de fondo y largo plazo |
+| 0899 | 41.20 | Marketing de no ficción y autoridad |
+| 0900 | 41.21 | Marketing de literatura infantil |
+| 0901 | 41.22 | Marketing de poesía y nichos |
+| 0902 | 41.23 | Merchandising y extensiones de marca |
+| 0903 | 41.24 | Ética del marketing: reseñas falsas y manipulación |
+| 0904 | 41.25 | Medición de campañas |
+| 0905 | 41.26 | Proyecto: plan de marketing de lanzamiento |
+| 0906 | 42.01 | Orígenes: tablillas, rollos y papiros |
+| 0907 | 42.02 | Códice y libro manuscrito |
+| 0908 | 42.03 | Scriptoria, copistas y bibliotecas medievales |
+| 0909 | 42.04 | Papel y su difusión |
+| 0910 | 42.05 | Gutenberg y la imprenta de tipos móviles |
+| 0911 | 42.06 | Incunables y primeros impresores |
+| 0912 | 42.07 | Edición renacentista y Aldo Manuzio |
+| 0913 | 42.08 | Libro, Reforma y censura |
+| 0914 | 42.09 | Imprenta en América |
+| 0915 | 42.10 | Del siglo XVIII al XIX: prensa y alfabetización |
+| 0916 | 42.11 | Industrialización del libro |
+| 0917 | 42.12 | Edición moderna: colecciones y bolsillo |
+| 0918 | 42.13 | Editoriales latinoamericanas y chilenas: historia |
+| 0919 | 42.14 | Edición en el siglo XX: grandes casas |
+| 0920 | 42.15 | Libro de bolsillo y revolución del paperback |
+| 0921 | 42.16 | Edición independiente y contracultura |
+| 0922 | 42.17 | Edición digital y Kindle |
+| 0923 | 42.18 | Autopublicación y plataformas |
+| 0924 | 42.19 | Historia de la censura y del índice |
+| 0925 | 42.20 | Historia de las bibliotecas |
+| 0926 | 42.21 | Historia de los derechos de autor |
+| 0927 | 42.22 | Futuro del libro: escenarios |
+| 0928 | 43.01 | Fuentes de datos editoriales |
+| 0929 | 43.02 | Indicadores de ventas y rotación |
+| 0930 | 43.03 | Análisis de mercado del libro |
+| 0931 | 43.04 | Estudios de lectura y hábitos |
+| 0932 | 43.05 | Panel de control editorial |
+| 0933 | 43.06 | Analítica de plataformas de autopublicación |
+| 0934 | 43.07 | Analítica web y de campañas |
+| 0935 | 43.08 | Hojas de cálculo para editores |
+| 0936 | 43.09 | Visualización de datos editoriales |
+| 0937 | 43.10 | Estadística básica para decisiones editoriales |
+| 0938 | 43.11 | Pronóstico de ventas y de tirada |
+| 0939 | 43.12 | Elasticidad de precios |
+| 0940 | 43.13 | Análisis de catálogo y portafolio |
+| 0941 | 43.14 | Economía de la industria del libro |
+| 0942 | 43.15 | Economía del autor |
+| 0943 | 43.16 | Economía de plataformas y algoritmos |
+| 0944 | 43.17 | Ética y privacidad de datos |
+| 0945 | 43.18 | Proyecto: informe de analítica de un catálogo |
+| 0946 | 44.01 | Qué es la crítica literaria |
+| 0947 | 44.02 | Teoría literaria: panorama |
+| 0948 | 44.03 | Formalismo y estructuralismo |
+| 0949 | 44.04 | Narratología |
+| 0950 | 44.05 | Estilística y estilometría |
+| 0951 | 44.06 | Hermenéutica y recepción |
+| 0952 | 44.07 | Psicoanálisis y literatura |
+| 0953 | 44.08 | Crítica marxista y sociología de la literatura |
+| 0954 | 44.09 | Feminismo y estudios de género |
+| 0955 | 44.10 | Estudios poscoloniales |
+| 0956 | 44.11 | Ecocrítica |
+| 0957 | 44.12 | Literatura comparada |
+| 0958 | 44.13 | Intertextualidad y teoría del canon |
+| 0959 | 44.14 | Lingüística de corpus |
+| 0960 | 44.15 | Retórica, argumentación y falacias |
+| 0961 | 44.16 | Escribir una reseña |
+| 0962 | 44.17 | Escribir un ensayo crítico |
+| 0963 | 44.18 | Proyecto: lectura crítica de una obra con marco teórico |
+| 0964 | 45.01 | Adaptar no es copiar: fidelidad, transformación y medio |
+| 0965 | 45.02 | Del libro al cine: lenguaje audiovisual y núcleo dramático |
+| 0966 | 45.03 | Novela a largometraje: tratamiento, secuencias y guion |
+| 0967 | 45.04 | Libro a serie: biblia, piloto, episodios y temporadas |
+| 0968 | 45.05 | Libro a teatro: dramaturgia, actos, escena y espacio |
+| 0969 | 45.06 | Libro a musical, animación y formatos híbridos |
+| 0970 | 45.07 | Libro a cómic y novela gráfica |
+| 0971 | 45.08 | Libro a videojuego: narrativa interactiva y agencia |
+| 0972 | 45.09 | Libro a podcast y ficción sonora |
+| 0973 | 45.10 | Novelización: cine, serie, juego o podcast hacia libro |
+| 0974 | 45.11 | Transmedia: un universo, múltiples medios |
+| 0975 | 45.12 | Derechos audiovisuales, opción, adaptación y derivados |
+| 0976 | 45.13 | Industria y cargos de cine, TV, teatro y transmedia |
+| 0977 | 45.18 | Pitch de adaptación, dossier, tratamiento y paquete |
+| 0978 | 45.14 | Guion: formato, escena y diálogo |
+| 0979 | 45.15 | Storyboard y lenguaje visual |
+| 0980 | 45.16 | Adaptación y lengua: subtítulos y doblaje |
+| 0981 | 45.17 | Adaptar un clásico: dominio público y reescrituras |
+| 0982 | 45.19 | Simulador: adaptar una misma obra a tres medios |
+| 0983 | 45.20 | Proyecto: biblia transmedia de un universo |
+| 0984 | 46.01 | Lenguaje audiovisual para escritores |
+| 0985 | 46.02 | Formato de guion cinematográfico |
+| 0986 | 46.03 | Estructura del largometraje |
+| 0987 | 46.04 | Escena, secuencia y transiciones visuales |
+| 0988 | 46.05 | Diálogo cinematográfico y subtexto |
+| 0989 | 46.06 | Personaje y casting en el guion |
+| 0990 | 46.07 | Guion de cortometraje |
+| 0991 | 46.08 | Guion de series: biblia y arco de temporada |
+| 0992 | 46.09 | Sala de guionistas y trabajo colaborativo |
+| 0993 | 46.10 | Showrunner: rol y responsabilidades |
+| 0994 | 46.11 | Guion de animación |
+| 0995 | 46.12 | Guion documental |
+| 0996 | 46.13 | Guion publicitario y de contenido corporativo |
+| 0997 | 46.14 | Dramaturgia teatral: estructura y espacio |
+| 0998 | 46.15 | Dramaturgia para el hecho escénico contemporáneo |
+| 0999 | 46.16 | Guion radiofónico y audiodrama |
+| 1000 | 46.17 | Guion de podcast narrativo |
+| 1001 | 46.18 | Guion de cómic y novela gráfica |
+| 1002 | 46.19 | Diseño narrativo de videojuegos |
+| 1003 | 46.20 | Narrativa interactiva: ramificación, estados y agencia |
+| 1004 | 46.21 | Reescrituras, notas de producción y desarrollo |
+| 1005 | 46.22 | Registro y protección del guion |
+| 1006 | 46.23 | Pitch, logline y dossier de guion |
+| 1007 | 46.24 | Proyecto: guion de un cortometraje con carpeta de desarrollo |
+| 1008 | 47.01 | Del texto a la puesta en escena |
+| 1009 | 47.02 | Dirección teatral: concepto, ensayo y montaje |
+| 1010 | 47.03 | Dirección de actores |
+| 1011 | 47.04 | Actuación para teatro: voz, cuerpo y texto |
+| 1012 | 47.05 | Actuación para cámara |
+| 1013 | 47.06 | Actuación de voz y doblaje |
+| 1014 | 47.07 | Lectura dramatizada y recital |
+| 1015 | 47.08 | Casting y audiciones |
+| 1016 | 47.09 | Dirección cinematográfica: decupaje y puesta en cámara |
+| 1017 | 47.10 | Dirección de fotografía y arte para adaptaciones |
+| 1018 | 47.11 | Montaje y postproducción |
+| 1019 | 47.12 | Música, sonido y diseño sonoro |
+| 1020 | 47.13 | Dirección de producción y plan de rodaje |
+| 1021 | 47.14 | Producción ejecutiva y financiamiento |
+| 1022 | 47.15 | Presupuestos audiovisuales y escénicos |
+| 1023 | 47.16 | Fondos concursables, coproducción e incentivos |
+| 1024 | 47.17 | Contratos de actores, directores y equipo técnico |
+| 1025 | 47.18 | Derechos musicales y de imagen en producción |
+| 1026 | 47.19 | Seguros, seguridad y gestión de riesgos en rodaje y escena |
+| 1027 | 47.20 | Producción de teatro: sala, gira y público |
+| 1028 | 47.21 | Producción de podcast y audiodrama |
+| 1029 | 47.22 | Producción de audiolibro dirigida |
+| 1030 | 47.23 | Festivales, mercados y distribución audiovisual |
+| 1031 | 47.24 | Plataformas de streaming y ventas de formato |
+| 1032 | 47.25 | Producción transmedia: coordinación de medios |
+| 1033 | 47.26 | Accesibilidad en escena y pantalla: subtítulos y audiodescripción |
+| 1034 | 47.27 | Ética en el set y la sala de ensayo |
+| 1035 | 47.28 | Proyecto: carpeta de producción de una adaptación |
+| 1036 | 48.01 | Edición educativa: currículo, aula y evaluación |
+| 1037 | 48.02 | Libros de texto: estructura y didáctica |
+| 1038 | 48.03 | Material para docentes y recursos digitales |
+| 1039 | 48.04 | Edición para lectura inicial y alfabetización |
+| 1040 | 48.05 | Edición técnica: manuales y documentación |
+| 1041 | 48.06 | Documentación de software y APIs |
+| 1042 | 48.07 | Edición jurídica y legislativa |
+| 1043 | 48.08 | Edición médica y sanitaria |
+| 1044 | 48.09 | Edición de libros de cocina y estilo de vida |
+| 1045 | 48.10 | Edición de arte, catálogos y exposiciones |
+| 1046 | 48.11 | Edición de libros de música y partituras |
+| 1047 | 48.12 | Edición de mapas, atlas y cartografía |
+| 1048 | 48.13 | Edición de diccionarios y obras de referencia |
+| 1049 | 48.14 | Edición de libros ilustrados y álbumes |
+| 1050 | 48.15 | Edición de libros para personas con discapacidad |
+| 1051 | 48.16 | Edición institucional y corporativa |
+| 1052 | 48.17 | Proyecto: manual técnico o texto educativo completo |
+| 1053 | 49.01 | Ética editorial: principios |
+| 1054 | 49.02 | Integridad académica y autoría |
+| 1055 | 49.03 | Representación, diversidad e inclusión |
+| 1056 | 49.04 | Sensibilidad cultural y lectores sensibles |
+| 1057 | 49.05 | Censura, autocensura y libertad de expresión |
+| 1058 | 49.06 | Conflictos de interés |
+| 1059 | 49.07 | Transparencia y trato con autores |
+| 1060 | 49.08 | Transparencia en el uso de IA |
+| 1061 | 49.09 | Sostenibilidad ambiental del libro |
+| 1062 | 49.10 | Condiciones laborales en la cadena editorial |
+| 1063 | 49.11 | Bibliodiversidad y pluralidad editorial |
+| 1064 | 49.12 | Lenguas minoritarias y pueblos originarios en edición |
+| 1065 | 49.13 | Gestión de errores y rectificación pública |
+| 1066 | 49.14 | Política institucional de ética editorial |
+| 1067 | 50.01 | Evaluación por competencias L0–L10 |
+| 1068 | 50.02 | Rúbricas de evidencia |
+| 1069 | 50.03 | Portafolio profesional del editor |
+| 1070 | 50.04 | Portafolio profesional del escritor |
+| 1071 | 50.05 | Autoevaluación y coevaluación |
+| 1072 | 50.06 | Registro de errores y mejora continua |
+| 1073 | 50.07 | Simulador: dirigir una editorial por un año |
+| 1074 | 50.08 | Simulador: crisis editorial |
+| 1075 | 50.09 | Simulador: manuscrito problemático |
+| 1076 | 50.10 | Simulador: lanzamiento de un libro |
+| 1077 | 50.11 | Auditoría de proyecto editorial |
+| 1078 | 50.12 | Certificación interna de competencias |
+| 1079 | 51.01 | Mapa de carreras del sector del libro |
+| 1080 | 51.02 | Elegir una ruta de especialización |
+| 1081 | 51.03 | Currículum, portafolio y presencia profesional |
+| 1082 | 51.04 | Búsqueda de trabajo y freelance en edición |
+| 1083 | 51.05 | Redes profesionales y comunidades |
+| 1084 | 51.06 | Formación continua y certificaciones |
+| 1085 | 51.07 | Tendencias: lectura, tecnología y mercados |
+| 1086 | 51.08 | Nuevos formatos: suscripción, serialización, audio, interactivo |
+| 1087 | 51.09 | Innovación editorial y experimentación |
+| 1088 | 51.10 | Emprendimiento editorial |
+| 1089 | 51.11 | Liderazgo y gestión de equipos |
+| 1090 | 51.12 | Capstone: planificación del proyecto |
+| 1091 | 51.13 | Capstone: manuscrito, versiones y fuentes |
+| 1092 | 51.14 | Capstone: informe editorial y corrección |
+| 1093 | 51.15 | Capstone: cubierta, interior, EPUB y PDF de impresión |
+| 1094 | 51.16 | Capstone: metadatos, ISBN modelado y costos |
+| 1095 | 51.17 | Capstone: contrato modelo, plan multicanal y marketing |
+| 1096 | 51.18 | Capstone: accesibilidad, declaración de IA y derechos |
+| 1097 | 51.19 | Capstone: analítica, preservación y presentación final |

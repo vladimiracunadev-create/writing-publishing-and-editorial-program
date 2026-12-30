@@ -1,433 +1,387 @@
 <div align="center">
 
-# 📗 Clase 36.09 — Derechos audiovisuales y derivados
+# 📗 Clase 36.09 — Estándares técnicos de entrega (ACX y otros)
 
-**Bloque 36 · Propiedad intelectual y derechos · clase 9 de 22**
+**Bloque 36 · Audiolibro y oralidad · clase 9 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 36.08](../../36/08/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.10 →](../../36/10/README.md)**
+**[← Clase 36.08](../../36/08/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.10 →](../../36/10/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Has visto qué derechos subsidiarios puede tener una obra. Ahora nos detenemos en el más complejo y el que más expectativas genera: llevar un libro a otro medio, sea cine, televisión, teatro, o convertir sus personajes en objetos, juegos y marcas. Son usos donde intervienen muchas personas y mucho dinero, y donde casi nada ocurre en el orden que el autor imagina.
+De Grabación, edición y masterización traes un capítulo terminado con su original y su registro. De Estudio, equipo y acústica traes la medición del silencio. Aquí vas a enfrentar ese archivo a una especificación ajena, escrita por quien lo va a aceptar o rechazar.
 
-El caso conductor es ficticio. Loreto Fernández escribió una novela sobre una familia de relojeros. Una productora pequeña le envía un documento de tres páginas titulado «carta de intención» y habla de una «opción». Un grupo de teatro quiere montar una versión en una sala comunitaria. Y una empresa de juegos de mesa pregunta por los personajes. Loreto no sabe qué significa reservar un derecho sin venderlo ni si puede autorizar las tres cosas.
+El caso es inventado. Teresa sube el primer capítulo de *Oficios del muelle* a un canal. Días después llega un aviso: rechazado. El mensaje dice que el nivel no cumple y que hay ruido. Bruno recuerda haber visto en un foro que «hay que dejarlo a menos veinte» y aplica más volumen. El siguiente envío falla por picos y por ruido. Nadie ha abierto la especificación.
 
-Vas a producir `esquema-opcion.md`: un esquema de contrato de opción con plazos, pagos y derechos reservados por el autor.
+Tu producto es `informe-verificacion.md`: la verificación técnica de un archivo contra los requisitos de una plataforma, con la fecha de consulta. Usa el capítulo que editaste o cualquier grabación propia de unos minutos.
 
-Los ejemplos de leyes citados no son universales, y los contratos audiovisuales suelen requerir asesoría especializada. Nada de esto es asesoría legal.
+Una advertencia sobre esta clase. Las especificaciones cambian, y en el momento de escribirla no fue posible leer la página de requisitos de ACX, el ejemplo más citado. Las cifras que aparecen son las ampliamente difundidas y se presentan como tales. Tu trabajo incluye abrir la fuente y corregirlas si difieren.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es una opción y en qué se diferencia de una cesión.
-2. Identificar los derechos que intervienen en una adaptación audiovisual o teatral.
-3. Reconocer la titularidad sobre personajes, ilustraciones, nombres y marcas.
-4. Diseñar plazos, pagos y condiciones de ejercicio de una opción.
-5. Determinar qué derechos se reserva el autor y con qué alcance.
-6. Valorar con prudencia un derecho que aún no se explota.
-7. Formular preguntas clave antes de firmar un documento de intención.
+1. Leer una especificación de entrega y convertirla en una lista de pruebas comprobables.
+2. Explicar qué miden formato, frecuencia de muestreo, tasa de bits, canales, RMS, sonoridad, pico y ruido de fondo.
+3. Medir un archivo con un analizador y registrar método y resultado.
+4. Verificar silencios de inicio y fin y estructura de capítulos.
+5. Diagnosticar un rechazo y corregirlo en la etapa que lo produjo.
+6. Redactar un informe de verificación fechado y reproducible.
 
 ## Por qué importa
 
-La adaptación puede dar a una obra un público muy superior al de sus lectores, y con él ingresos y visibilidad. También puede bloquearla durante años si se entrega sin condiciones: una opción sin fecha, una cesión con todos los medios, personajes comprometidos para productos que nunca se hacen.
+Una especificación es la frontera entre tener un archivo y tener un producto publicable. El canal la usa para que miles de audiolibros suenen de forma parecida, se reproduzcan en sus aplicaciones y no molesten a sus clientes. No juzga si tu interpretación es buena; comprueba condiciones.
 
-La mayoría de los proyectos que se anuncian no llegan a rodarse. No es un fracaso excepcional sino una característica del sector, que obliga a diseñar contratos para el caso en que nada ocurra: que los derechos vuelvan sin trámite y que la obra siga disponible.
+Un rechazo cuesta días, a veces semanas, y puede arrastrar un lanzamiento. Peor es el archivo que pasa los controles automáticos con un defecto que oyen los clientes. Verificar con método evita ambas cosas y además te da argumentos cuando contratas a otra persona: «cumple» deja de ser una opinión.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Opción | Reserva temporal con pago | Permite desarrollar sin comprar todavía |
-| Cesión de adaptación | Autoriza transformar en otro medio | Define el control sobre la obra |
-| Autoría audiovisual | Varios creadores con reglas legales | Determina quién debe autorizar |
-| Personajes y marcas | Elementos con protección propia | Afectan juegos y productos |
-| Participación del autor | Aprobaciones y créditos | Protege el vínculo con la obra |
-| Plazos y reversión | Fechas y causas de salida | Evitan derechos dormidos |
+| Especificación | Lista de condiciones del canal | Define qué se acepta |
+| Formato | Cómo se codifica el audio | Un archivo ajeno no se procesa |
+| Niveles | Medidas de la señal | Evitan capítulos bajos, fuertes o saturados |
+| Ruido y silencios | Fondo y márgenes del archivo | Afectan comodidad y unión de pistas |
+| Estructura | Qué va en cada archivo | Permite navegar y componer el libro |
+| Fecha de consulta | Momento de lectura | Las reglas cambian |
 
 ## La idea, paso a paso
 
-### Qué cambia al adaptar
+### Qué es y qué no es una especificación
 
-Adaptar es transformar. Una novela que pasa a película deja de ser un texto: hay imágenes, voces, música, ritmo, cortes y personajes encarnados. La transformación exige autorización del titular del derecho correspondiente en la obra original y, además, dará lugar a nuevas obras con sus propios autores.
+Una **especificación de entrega** es el documento donde un canal dice qué condiciones deben cumplir los archivos, sus datos y a veces su contenido. No es un manual de calidad artística ni una ley. Puede incluir reglas sobre quién puede narrar, qué música se admite, cómo nombrar créditos y qué imagen de portada se exige.
 
-El Convenio de Berna reconoce a los autores de obras literarias el derecho exclusivo de autorizar la adaptación y reproducción cinematográficas, la distribución de las obras así adaptadas y su representación o ejecución pública. La película resultante, por su parte, se protege como obra original, sin perjuicio de los derechos del autor de la obra adaptada.
+Las especificaciones pertenecen a cada canal. ACX tiene la suya; un distribuidor tiene otra; una biblioteca puede heredar la de su proveedor; un pódcast sigue recomendaciones distintas. No hay un «estándar de audiolibro» que valga en todas partes. Existe una recomendación del W3C sobre audiolibros que describe cómo organizar una publicación de audio, pero no fija los niveles de las tiendas.
 
-De ahí se sigue una idea simple: en una adaptación nunca hay un solo permiso. Hay el permiso del libro, el de cada guionista, el de quien compone, el de intérpretes y productores, y cada uno tiene condiciones.
+### Cómo leerla
 
-### Quién es autor de una obra audiovisual
+Lee con lápiz, como un contrato. Separa lo **obligatorio** («debe») de lo **recomendado** («se sugiere»). Anota cada requisito en una fila con cuatro columnas: qué pide, sobre qué archivo, cómo lo comprobaré y qué resultado obtuve. Si un requisito no dice cómo medirse, anótalo y busca la aclaración en la ayuda del canal en lugar de suponerla.
 
-Las leyes resuelven la autoría audiovisual de maneras distintas. La española señala como autores al director o realizador, a los autores del argumento, de la adaptación, del guion y los diálogos, y a los de la música creada especialmente. La chilena dice que el derecho de autor de la obra cinematográfica corresponde a su productor, y que son autores las personas naturales que la realizan creativamente, presumiendo coautores, salvo prueba en contrario, a los autores del argumento, la adaptación, el guion, la música especialmente compuesta y el director; si la obra proviene de otra protegida, sus autores lo son también de la nueva. Berna deja que la ley del país donde se reclama determine los titulares.
+Registra la dirección de la página, la fecha de consulta y, si aparece, la de actualización. Guarda una copia. Cuando algo falle, podrás saber si cambió la regla o cambió tu archivo.
 
-**Consecuencia.** Preguntar «¿quién es el autor de la película?» no tiene una sola respuesta. Para ti, como autor del libro, importa lo que la ley y el contrato te reconozcan sobre la nueva obra.
+![Cuatro capas anidadas de requisitos: formato del archivo, medidas de señal, estructura de los archivos y contenido y derechos](../../../assets/diagramas/clases/36-09-2.svg)
 
-### La presunción a favor del productor
+Las capas ordenan los requisitos de fuera adentro. Lo que sostiene la figura es que cumplir los niveles no basta si el contenido o los permisos no son admisibles. Deja de valer como orden de comprobación: en la práctica conviene confirmar primero los permisos y la admisión del tipo de narración, porque de nada sirve medir un archivo que no se podrá publicar.
 
-Para que una película pueda explotarse sin pedir permiso a cada colaborador en cada venta, muchas leyes presumen que los autores ceden al productor derechos de explotación mediante el contrato de producción. La española presume cedidos en exclusiva al productor los derechos de reproducción, distribución y comunicación pública, y los de doblaje y subtitulado, con límites, por ejemplo la autorización expresa para ciertas explotaciones de las obras cinematográficas. La chilena indica que el contrato entre autores y productor importa la cesión de todos los derechos a favor de este, quien puede proyectar, emitir, reproducir, arrendar y transferir la obra, sin perjuicio de los derechos de los autores de obras utilizadas en ella.
+### Formato del archivo
 
-Sobre la obra preexistente, la española tiene una regla especial: el contrato de transformación presume que el autor cede al productor los derechos de explotación en los términos del contrato de producción, pero salvo pacto en contrario conserva sus derechos a explotarla en edición gráfica y representación escénica, y puede disponer de ella para otra obra audiovisual a los quince años de haber puesto su aportación a disposición del productor.
+El **formato** describe cómo está guardado el audio. WAV guarda las muestras sin comprimir; FLAC comprime sin perder; MP3 y AAC comprimen descartando información que se percibe poco. En las entregas de audiolibro es común pedir MP3.
 
-Fíjate en la lección: sin pacto, el efecto de la ley puede ser más amplio de lo que imaginas, y en unos países conserva tu derecho de teatro y de libro, mientras en otros depende de lo pactado. Escribe lo que quieres conservar.
+La **tasa de bits** es cuántos datos por segundo usa el archivo comprimido; se expresa en kbps. La **tasa constante**, CBR, usa siempre la misma; la variable cambia según el contenido, y algunos canales exigen la constante. La **frecuencia de muestreo** indica cuántas veces por segundo se midió la señal. Los **canales**: mono o estéreo, con la condición habitual de no mezclar unos capítulos y otros.
 
-### La opción: reservar sin comprar
+Para ACX se difunde que se pide MP3 de 192 kbps o más en tasa constante y 44,1 kHz. Compruébalo en la fuente.
 
-Una **opción** es un acuerdo por el que el titular concede a alguien, durante un periodo, el derecho exclusivo de decidir si adquiere los derechos de adaptación en condiciones previamente pactadas. A cambio paga una cantidad, a menudo pequeña en relación con la compra, que suele descontarse del precio final. Durante la opción, el titular no puede vender el derecho a otra persona.
+**Contraejemplo.** Cambiar la extensión de un archivo de `.wav` a `.mp3` no lo convierte. El analizador, y el canal, leen el contenido, no el nombre.
 
-La opción existe porque desarrollar un proyecto cuesta: guion, presupuesto, fondos, socios. La productora no quiere gastar y descubrir que alguien más compró el libro. El titular no quiere vender de una vez algo que quizá nunca se produzca. La opción reparte ese riesgo.
+### Nivel medio
 
-**Ejemplo.** Una productora paga una suma por dieciocho meses de opción, con posibilidad de una prórroga de doce meses con un segundo pago, y si ejerce, paga un precio pactado el primer día de rodaje.
+El nivel medio responde a la pregunta «¿cuánto suena en general?». El **RMS** es un promedio de la energía, expresado en dBFS. La cifra difundida para ACX sitúa cada archivo entre -23 y -18 dB RMS.
 
-**Contraejemplo.** «La productora podrá usar la obra cuando consiga financiación», sin plazo ni pago. Eso no es una opción: es un bloqueo sin fecha.
+La **sonoridad**, medida en LUFS o LKFS según recomendaciones de radiodifusión, intenta acercarse a la percepción humana. Se usa en pódcast y radio. Apple Podcasts recomienda una sonoridad general de alrededor de -16 LKFS, con una tolerancia de 1 dB, y un pico real no superior a -1 dB; son cifras para pódcast, no para audiolibros en una tienda.
 
-![Ciclo de una opción desde la firma hasta que se ejerce, se prorroga o vence y los derechos vuelven a ofrecerse](../../../assets/diagramas/clases/36-09-2.svg)
+No conviertas unas en otras de memoria. Mide la magnitud que pide el destino con una herramienta que la nombre.
 
-El ciclo muestra que una opción tiene cinco momentos y que todos terminan en ejercer o en recuperar. Sostiene que la fecha de vencimiento y la condición de prórroga son las cláusulas más importantes para el titular. Deja de valer si se piensa que todos los proyectos recorren el ciclo: muchos se abandonan antes y lo correcto es que expiren sin más.
+El nivel se mide sobre el archivo completo. Un capítulo con un fragmento susurrado y otro gritado puede cumplir en promedio y resultar incómodo; el promedio no garantiza uniformidad interna.
 
-### Cómo se diseña una opción
+### Picos
 
-Un esquema útil tiene: partes y titularidad garantizada; obra exacta; derechos que se reservan para el comprador; duración de la opción; pago por la opción y si se imputa al precio; prórrogas con su precio y condiciones; forma de ejercicio, por escrito y con fecha; precio y calendario de pago de la compra; contrato de adaptación anexo o sus términos esenciales; créditos; aprobaciones; participación en ingresos; derechos reservados; reversión si no se produce; confidencialidad y resolución de conflictos.
+El **pico** es el instante más alto. Se limita para dejar margen y evitar distorsión al codificar y reproducir. La cifra difundida para ACX es que los picos no superen -3 dB. Si subes el nivel medio para cumplir y los picos se pasan, no basta con bajar todo, porque el medio volvería a quedar corto: hace falta controlar los picos con limitación o compresión suave, o revisar el golpe concreto que los causa.
 
-Lo importante es que, el día en que se ejerce, no haya que negociar lo esencial. Una opción cuyo precio de compra «se acordará de buena fe» traslada la discusión al momento en que la productora ya invirtió y el autor ya esperó.
+Un caso típico: un solo golpe de mesa en un capítulo marca el pico y hace que la normalización deje todo lo demás muy bajo. Quitar el golpe resuelve más que cualquier proceso.
 
-### Plazo y prórrogas
+### Ruido de fondo
 
-El plazo debe dar tiempo real para desarrollar, y no tanto que congele la obra. Las prórrogas deben ser pocas, tener un pago y una condición, por ejemplo avance demostrable. Cuenta desde cuándo corre y cómo se prueba el ejercicio.
+El **suelo de ruido** es el nivel cuando nadie habla. La cifra difundida para ACX es no superior a -60 dB RMS. Se mide en un tramo sin voz, sin respiraciones ni chasquidos, representativo del archivo.
 
-**Decisión.** Escribe las fechas en tu calendario, con un aviso dos meses antes del vencimiento. Muchas opciones caducan sin que nadie lo note.
+La trampa es engañar a la medida: seleccionar el único medio segundo perfecto o pegar silencio digital. Lo primero deja el defecto para el oyente; lo segundo produce un salto audible y los revisores pueden detectarlo. El objetivo es que el fondo real sea bajo.
 
-### El dinero: opción, compra y participación
+Recuerda que la masterización sube el ruido junto con la voz. Un original con -62 puede quedar en -55 tras ganar 7 dB. Por eso se mide al final.
 
-Hay tres momentos de pago. La **opción** compensa por reservar. El **precio de compra o licencia** se paga al ejercer, a menudo al inicio de la producción. La **participación** en resultados se paga según la explotación, sobre una base definida.
+### Silencios, créditos y estructura
 
-Las participaciones en «beneficios netos» suelen depender de definiciones contables que deducen muchos conceptos; en la práctica pueden no generar pagos. Si tu contrato habla de ellas, pide la definición completa, ejemplos y derecho a auditar. No asumas cifras de mercado sin fuente; varían mucho.
+Muchos canales piden un breve margen de fondo al comienzo y al final de cada archivo. Se difunde para ACX que sea de entre medio y un segundo al inicio y de uno a cinco al final. Comprueba la cifra.
 
-**Ejemplo.** Un contrato inventado ofrece una cantidad fija al ejercer y un porcentaje de los ingresos de venta a terceros, definidos como lo recibido menos impuestos y una comisión de distribución explícita. Aunque sea pequeño, es verificable.
+En cuanto a la estructura, lo común es un archivo por capítulo o sección, con el encabezado leído al principio; créditos de apertura y de cierre en archivos propios; una muestra para la tienda de duración limitada; y un máximo de duración por archivo. Se difunde que ACX admite hasta 120 minutos por archivo y una muestra de hasta cinco minutos. Verifica.
 
-### Qué medios y qué alcance
+También suele exigirse que el audio corresponda al libro publicado. Saltar capítulos o añadir publicidad puede causar rechazo aunque los niveles sean perfectos.
 
-Define si la cesión es para una película, una serie, teatro, radio, podcast o videojuego. ¿Una temporada o todas? ¿Secuelas, precuelas y derivados de la serie? ¿Qué territorios y por cuánto tiempo? ¿Exclusiva? Cada respuesta cambia el valor.
+### Quién narra: una condición que no es técnica
 
-Ofrece lo que se usa, no lo que se podría imaginar. Una productora de largometraje puede no necesitar la serie; si la pide, que pague por ella y con plazo para producirla.
+Algunos canales limitan o regulan la narración sintética. Las reglas difieren: a fecha del 26 de diciembre de 2026, la ayuda de Spotify for Authors indica que acepta narración con voz digital y la señala en la descripción, mientras otros canales restringen la voz sintética a sus propios programas o exigen autorización. Lo verás en Voces sintéticas: ventajas, riesgos y ética. Para esta verificación basta con que la incluyas como requisito y lo compruebes en el canal elegido.
 
-### Reservas del autor
+### Medir
 
-Los derechos que sueles reservar son la edición en libro y el ebook, el audiolibro, el teatro (si no es parte del acuerdo), la traducción literaria, las secuelas literarias y, a veces, los juegos o productos. También conservas los derechos morales según la ley. Escribe cada reserva de forma expresa: «quedan reservados» es mejor que no decir nada.
+Puedes usar el analizador de tu editor o una herramienta dedicada. Audacity, por ejemplo, permite obtener RMS y picos y medir un tramo de silencio, y existen complementos de comprobación; el propio canal puede ofrecer una utilidad de análisis. Ninguna comprueba todo. Una utilidad puede revisar formato y niveles sin detectar un error de lectura o un ruido intermitente.
 
-![Cuatro capas que se suman en una adaptación: la obra literaria, el guion, las aportaciones de producción y los derivados comerciales](../../../assets/diagramas/clases/36-09-3.svg)
+Para cada medida anota herramienta, versión, selección y resultado. Si dos herramientas discrepan, averigua qué mide cada una antes de decidir que una falla. Deja margen: un resultado exactamente en el límite puede caer al otro lado en el analizador del canal.
 
-El cuadro ordena las capas que se suman en un proyecto. Sostiene que cada capa puede tener titulares distintos y que autorizar el libro no autoriza el resto. Deja de valer como descripción legal de la autoría, que cambia por país.
+![Seis pasos para verificar un archivo: abrir la especificación vigente, traducirla a pruebas, medir, escuchar, corregir en origen y documentar](../../../assets/diagramas/clases/36-09-1.svg)
 
-### Personajes, nombres y mundos
+El flujo coloca la escucha después de medir y la corrección en el origen. Sostiene que la conformidad tiene dos mitades, la medible y la audible. Deja de valer si el paso de corregir se hace sin repetir las medidas: cada cambio puede romper otra condición.
 
-Un personaje muy desarrollado, con rasgos, voz e historia, puede estar protegido como expresión de la obra; un nombre corto, por lo general, no. Las ilustraciones de un personaje son obras con su propio titular. Si el título o el nombre de la serie están registrados como marca, hay otra capa, que verás en Marcas, títulos y nombres. Antes de hablar de productos, revisa quién creó cada imagen y qué dice su contrato.
+### Diagnosticar un rechazo
 
-**Ejemplo.** Una empresa de juegos quiere usar los retratos de la portada y la contraportada. El diseñador los hizo por encargo y nunca cedió derechos de productos. Primero hay que tratar con él.
+Lee el mensaje completo e identifica qué archivo y qué requisito. Reproduce la medida en tu copia. Si no coincide, comprueba que sea el mismo archivo que se subió. Localiza la etapa que produjo el fallo y corrígela allí. Vuelve a medir **todo**, no solo lo señalado. Anota el antes y el después.
 
-### Teatro
+![Cuatro cuadrantes que asignan cada tipo de rechazo a la etapa donde se resuelve: captación, montaje, masterización o exportación](../../../assets/diagramas/clases/36-09-3.svg)
 
-Montar una obra requiere autorización para representar y, si se adapta, para transformar. Aunque sea en una sala comunitaria y sin ánimo de lucro, pide permiso: la pequeñez no convierte el uso en libre, aunque puede justificar una licencia modesta y con menos trámites. Define funciones, fechas, lugar, entradas, texto aprobado, crédito y grabación. Grabar la función es un uso distinto.
+La matriz recuerda que cada fallo tiene su taller. Lo que sostiene es que añadir volumen no arregla ruido ni formato. Deja de valer con fallos combinados, como el del caso de Teresa: subir el nivel agravó el ruido y disparó los picos.
 
-### Aprobaciones y créditos
+### Margen de seguridad y coherencia
 
-El autor puede pedir consulta o aprobación sobre guion, reparto o tono. Las productoras conceden con dificultad aprobaciones fuertes porque frenan la producción; una consulta con plazos y sin veto es más realista. El crédito «basada en la novela de» conviene definir: tamaño, lugar y materiales promocionales. El derecho de integridad, cuando exista, sigue en juego.
+Cumplir por una décima es frágil. Fija objetivos internos algo más estrictos, por ejemplo apuntar al centro del intervalo de nivel y dejar el pico y el fondo con holgura. Y mide todos los archivos, no una muestra: el que falla suele ser el grabado el día del camión.
 
-### Lo que la ley puede no hacer por ti
+La coherencia también cuenta. Dos capítulos pueden cumplir y diferir varios decibelios entre sí. El oyente lo nota. Una tabla con las medidas de todos los archivos revela los valores atípicos de un vistazo.
 
-No supongas que el derecho moral te dará control sobre la adaptación. Toda adaptación cambia; lo que puede discutirse es la deformación que perjudique tu reputación según la ley aplicable. Si tienes líneas que no quieres que se crucen, escríbelas en el contrato.
+### Traducir requisitos ambiguos
 
-### Intérpretes, música y producción
+No todas las especificaciones están escritas con la precisión que querrías. «Sin ruidos extraños», «sonido uniforme» o «calidad profesional» son requisitos reales que ningún analizador mide. No los ignores: conviértelos en pruebas propias. «Sin ruidos extraños» puede significar que dos personas escuchen con auriculares y no señalen ningún sonido que distraiga. «Uniforme», que los niveles medios de todos los capítulos estén en un margen estrecho y que un oyente no tenga que tocar el volumen al pasar de uno a otro.
 
-Una adaptación usa interpretaciones y música que tienen derechos propios, conexos o de autor. El autor del libro no los controla. Pero sí puede importarle saber si la música original del guion se licenciará, porque afecta a su distribución.
+Escribe tu interpretación en el informe y márcala como propia. Así quien lo lea distingue lo que exige el canal de lo que tú decidiste comprobar. Si la ambigüedad puede costar un rechazo, pregunta al soporte y conserva la respuesta.
 
-### Valorar un derecho aún no explotado
+**Límite.** Tu prueba no obliga al revisor del canal, que puede entender otra cosa. Reduce el riesgo, no lo elimina.
 
-¿Cuánto vale la opción de una novela poco conocida? Depende del interés, del comprador, de la estrategia y del alcance. Pide referencias a tu asociación o agente, pero no confíes en cifras sueltas. Valora también lo no monetario: visibilidad, control, plazo y posibilidad de recuperar.
+### La portada y otros archivos que no suenan
 
-### Reversión y abandono
+La entrega suele incluir una imagen de portada con condiciones propias: tamaño mínimo, proporción, formato, texto permitido. Es habitual que los audiolibros pidan portada cuadrada, distinta de la del libro impreso, de modo que no basta con estirar o recortar la original; hay que recomponerla, lo que puede requerir permiso del ilustrador o fotógrafo según su licencia. Para ACX se difunde un mínimo de 2400 por 2400 píxeles; verifícalo.
 
-Prevé qué pasa si la opción vence, si se ejerce pero no se produce en un plazo, si la productora quiebra o cede su contrato, y qué materiales desarrollados (guiones, diseños) se entregan o se licencian. Si el guion desarrollado queda en manos de la productora, puede impedir una nueva adaptación.
+Comprueba la portada como cualquier requisito: dimensiones reales del archivo, legibilidad del título en tamaño pequeño, coincidencia de título y nombres con los datos, y ausencia de elementos que el canal prohíbe, como precios o referencias a otras tiendas cuando así lo indique.
 
-### La carta de intención y el acuerdo verbal
+### Automatizar sin dejar de mirar
 
-Una carta de intención puede ser solo orientativa o contener obligaciones vinculantes, según su redacción y la ley. No firmes asumiendo que es informal. Pregunta: ¿es vinculante?, ¿qué concede?, ¿cuánto dura?
+Cuando son veinte o cuarenta archivos, medir a mano invita a saltarse alguno. Hay herramientas que analizan una carpeta completa y generan una tabla. Son muy útiles, con dos precauciones. Comprueba primero con un par de archivos que sus resultados coinciden con tu medida manual, para saber qué está midiendo. Y lee la tabla buscando valores raros, no solo los que marca como fallo: un capítulo con nivel correcto pero muy distinto del resto merece escucha.
 
-### El recorrido completo de una adaptación
+Guarda la salida junto al informe, con la fecha. Si después cambias un archivo, vuelve a analizarlo y actualiza la fila; una tabla de medidas de una versión anterior es peor que ninguna, porque tranquiliza sin motivo.
 
-![Secuencia de seis etapas desde que una productora muestra interés hasta que la obra audiovisual se explota, con los derechos que se activan](../../../assets/diagramas/clases/36-09-1.svg)
+### La escucha de control: qué buscar
 
-El recorrido muestra seis etapas desde el primer interés hasta la explotación. Sostiene que entre la primera llamada y el estreno hay varios momentos en que el proyecto puede detenerse, y que cada uno necesita una respuesta escrita sobre qué pasa con los derechos. Deja de valer como calendario: los proyectos pueden estar años en desarrollo, volver a una etapa anterior o cambiar de productora a mitad de camino.
+La parte no medible de la verificación necesita una guía, o se convierte en «lo oí y bien». Busca, como mínimo: que el archivo contenga lo que su nombre dice; que empiece con el encabezado previsto y termine donde debe; que no haya repeticiones, huecos, frases cortadas, instrucciones de sala ni conversaciones; que la voz no cambie bruscamente; que no aparezcan ruidos intermitentes; y que las pronunciaciones coincidan con el glosario.
 
-Verifica primero. Antes de contestar con entusiasmo, comprueba que tienes el derecho que vas a ofrecer: relee el contrato de edición, las adendas y los contratos con agentes. Si la editorial conserva el audiovisual o una participación, involúcrala. Lo peor que puede pasarle a una negociación es descubrir en la cuarta reunión que el derecho no era tuyo.
+Si no puedes escuchar todo, decláralo. Escuchar principio, final, los puntos de unión y varios tramos al azar es mejor que nada, pero el informe debe decir «muestreo», no «revisado». Para publicar, lo responsable es que cada minuto haya sido oído por alguien.
 
-Luego piensa en quién hará qué. Una productora pequeña puede tener mucho interés y poca capacidad de financiar. Pregunta por proyectos anteriores, socios y plazos. No es desconfianza, es información necesaria para decidir cuánto tiempo le darás.
+### Cuando la especificación cambia a mitad de proyecto
 
-### La preparación del material para una productora
+Un proyecto largo puede empezar con una regla y entregar con otra. Por eso conservar los originales y la cadena de procesos vale tanto: permite reexportar o remasterizar sin regrabar. Revisa la especificación al empezar, antes de la primera entrega y antes de cada envío posterior. Si cambió, anota la diferencia, evalúa qué archivos ya producidos afecta y decide. No mezcles dos criterios en el mismo libro sin saberlo.
 
-Quien evalúa una adaptación no siempre lee el libro entero al principio. Ayuda un documento breve: sinopsis, personajes, temas, tono, público y lo que la historia ofrece a la pantalla. No inventes comparaciones de mercado ni cifras. Indica qué derechos están disponibles y cuáles no, con la fecha en que lo verificaste.
+**Ejemplo ficticio.** Teresa comprueba antes del envío y ve que el canal ha añadido una condición sobre los créditos de cierre. Solo hay que regrabar un archivo de unos segundos. Lo descubre en diez minutos de relectura y evita un rechazo.
 
-Evita enviar el manuscrito inédito sin acuerdo previo. Si la obra no se ha publicado, el derecho de divulgación y la confidencialidad importan más. Un acuerdo de confidencialidad sencillo, con fecha y alcance, puede ser razonable, aunque no sustituye el registro de tus borradores.
+### Requisitos que se aplican al libro completo
 
-**Ejemplo.** Loreto envía la novela ya publicada y una ficha de dos páginas. No envía su borrador de la segunda parte, porque no está en la opción.
+Hay condiciones que ningún archivo cumple por sí solo porque se refieren al conjunto. Que estén todas las partes, sin duplicados; que el orden coincida con el del libro; que la voz sea la misma o las voces previstas; que el nivel sea parejo entre el primero y el último; que los créditos de apertura y cierre nombren lo mismo que los datos; que la muestra pertenezca a la obra y no revele lo que no se quiere revelar.
 
-### Derechos sobre lo que se desarrolla
+Para comprobarlas necesitas una tabla del libro, con una fila por archivo: orden, nombre, título hablado, duración, nivel, pico, fondo y estado de escucha. Sumando las duraciones obtienes la total, que debe ser razonable respecto del número de palabras. Una duración muy inferior a la estimada puede delatar un capítulo cortado o un archivo que falta. Es una comprobación barata y atrapa errores que el análisis individual deja pasar.
 
-Durante la opción la productora puede encargar guiones, diseños y materiales de presentación. ¿De quién son? En principio, de quienes los creen y de quien los contrate según sus acuerdos. Si la opción expira, ¿puede el autor usar esas ideas? En general, no puede tomar la expresión ajena, pero sí seguir usando su propia obra. Si otra productora compra después, podría toparse con un guion anterior.
+**Ejemplo ficticio.** En la tabla de Teresa, el capítulo siete dura nueve minutos cuando por palabras debería rondar los dieciocho. Al escucharlo, termina a mitad de una frase: la exportación usó una selección que había quedado activa.
 
-Por eso se pacta que, al vencer, los materiales se entreguen, se licencien al titular por un precio o se destruyan. Al menos, que la productora no pueda usarlos para otra adaptación sin permiso. Decide antes de que exista el material, porque después hay dinero invertido y menos voluntad.
+### Nombres y correspondencia
 
-### Las garantías que pide la producción
+Aunque los datos se estudian en la clase siguiente, la verificación ya debe mirar los nombres de archivo. Deben permitir ordenar sin ambigüedad, con números de dos cifras, sin caracteres que el canal rechace y sin restos como versiones internas, si el canal no las admite. El título que se oye al comienzo de cada archivo debe coincidir con el que se declara. Un capítulo que se anuncia como cuarto y está cargado como quinto confunde al oyente y puede provocar una devolución del envío.
 
-Un productor suele pedir al autor que garantice titularidad, originalidad y que la obra no infringe derechos ni difama a personas reales. En una adaptación, los reclamos se multiplican: una cara conocida, una historia familiar, un lugar identificable. Revisa las garantías con cuidado, limita tu responsabilidad y declara lo que sabes. Si tu novela se inspira en personas reales, dilo antes, no cuando llega el reclamo. La clase Derecho a la información, difamación y privacidad aporta una lista de verificación.
+Conserva una correspondencia entre el nombre de entrega y tu nombre interno con versión. Si el canal obliga a un formato de nombre, no pierdas por ello la trazabilidad.
 
-**Contraejemplo.** Garantizar sin reservas que «ningún hecho ni personaje puede relacionarse con nadie» cuando la historia cuenta lo que pasó en tu calle.
+### Quién firma la verificación
 
-### El contrato de adaptación que se activa
+Un informe sin autor no se puede consultar. Anota quién midió, quién escuchó y quién decidió que el archivo se envía. En un proyecto pequeño puede ser la misma persona, y entonces conviene dejar al menos un día entre editar y verificar, o pedir a otra que escuche una parte. La distancia permite oír lo que la familiaridad borra.
 
-Cuando la opción se ejerce, entra en vigor el contrato de compra o licencia. Debería estar anexo a la opción, con los términos esenciales ya resueltos: medios, territorios, duración, derechos cedidos o licenciados, exclusividad, aprobaciones, créditos, pagos y reparto, secuelas, auditoría, incumplimiento y reversión. Si el contrato anexo no existe, la opción te deja atado y sin saber a qué.
+Si contratas la producción, pide el informe como parte de la entrega y decide antes qué pasa si el canal rechaza un archivo que el proveedor dio por bueno: quién corrige, en qué plazo y con qué coste. Ese acuerdo evita discutirlo con la fecha de lanzamiento encima.
 
-Algunos contratos audiovisuales usan cesiones amplias y largas porque el comprador necesita explotar la película durante mucho tiempo. No es por fuerza abusivo, pero sí exige compensación y reservas claras. Negocia qué pasa si el proyecto queda sin explotar.
+### Qué no debe prometer un informe
 
-### Secuelas, precuelas y mundo
+Un informe de verificación dice que, en una fecha, unos archivos identificados cumplían los requisitos anotados según el método descrito. No dice que el canal los vaya a aceptar, ni que la obra sea buena, ni que los derechos estén en orden, ni que las reglas no hayan cambiado al día siguiente. Escribir esos límites al final no resta valor: hace creíble lo demás.
 
-Una película de éxito genera pedidos de continuación. ¿Puede la productora escribir una secuela con tus personajes? Si no lo previste, discutirás bajo presión. Define si el derecho de secuela está incluido, con qué pago, qué aprobaciones y si tu propia secuela literaria sigue libre. Muchos autores quieren poder seguir escribiendo sobre sus personajes: reserva ese derecho expresamente.
+### Objetivos internos: más estrictos que el mínimo
 
-**Ejemplo.** «Quedan reservadas al autor las obras literarias nuevas con los mismos personajes; la productora tendrá derecho preferente a adaptar esas obras durante un periodo determinado». **Contraejemplo.** Ceder «todos los personajes y sus desarrollos», que puede impedirte escribir la segunda novela.
+Una práctica útil es escribir, junto al límite del canal, el objetivo propio. Si el requisito fija un intervalo de nivel, tu objetivo puede ser la zona central. Si fija un máximo de ruido, tu objetivo puede quedar varios decibelios por debajo. Si exige un silencio de entre dos valores, apunta a uno intermedio. La diferencia entre objetivo y límite es el colchón frente a las variaciones de herramienta, de sesión y de exportación.
 
-### La participación del autor en el proyecto
+El colchón tiene un coste si se exagera. Perseguir un fondo mucho más bajo de lo necesario puede llevar a filtros agresivos que dañan la voz, justo lo que la especificación pretendía evitar de otra manera. Fija márgenes razonables y justifícalos en una línea. Cuando un archivo quede entre el objetivo y el límite, no lo rehagas automáticamente: anótalo, escúchalo y decide.
 
-Algunos autores quieren escribir el guion o asesorar. Es otra relación, con su contrato, pago y titularidad propios. No la des por incluida en la opción. Si eres asesor, define horas, honorarios y crédito; si escribes guion, qué pasa si reescriben tu versión y cómo se acredita.
+**Ejemplo.** Bruno anota un objetivo de -63 para el fondo con un límite difundido de -60. Un capítulo queda en -61,5, sin ruidos audibles. Lo acepta, lo marca en la tabla y revisa el montaje antes de la siguiente sesión para recuperar el margen.
 
-Recuerda que escribir un guion no garantiza control sobre el resultado. La presunción a favor del productor, según la ley, puede asignarle la explotación; el crédito y la remuneración se deben pactar.
+### Del informe a la prevención
 
-### La negativa también es una respuesta
+Cada fallo encontrado en la verificación es información para las sesiones siguientes. Si el fondo sube en las tardes, cambia el horario. Si el silencio inicial falta, añade el paso a la lista de montaje. Si la exportación salió variable, guarda un ajuste predefinido con el nombre del destino. El informe deja de ser una inspección final y se convierte en la memoria de lo que el proyecto aprendió.
 
-No todo proyecto merece una opción. Si la productora no puede explicar cómo desarrollará el libro, pide un precio simbólico por un plazo largo o exige todos los medios, decir que no puede proteger más que un sí. La obra sigue libre para una propuesta mejor.
+Conviene hacer una verificación temprana con el primer capítulo terminado, antes de grabar el resto. Es la forma más barata de descubrir que la ganancia, la sala o el formato no sirven. Algunos canales y técnicos ofrecen revisar una muestra; si es posible, aprovéchalo, y si no, hazlo tú con el mismo rigor que al final. Descubrir un problema de captación con un capítulo cuesta una tarde; descubrirlo con veinte puede costar el proyecto.
 
-### Cómo leer un documento de tres páginas
+### Verificar entregas de terceros
 
-Muchos proyectos empiezan con un documento corto. Antes de firmarlo, subraya cada verbo que comprometa al autor: reservar, conceder, ceder, no ofrecer, entregar, autorizar. Para cada uno busca tres datos: cuánto dura, qué recibe el autor y cómo termina. Si alguno falta, es una pregunta.
+Cuando recibes archivos de un estudio, de un narrador independiente o de un distribuidor que los reprocesó, verifica como si fueran tuyos. No es desconfianza: es que la responsabilidad ante el canal y ante el oyente suele ser de quien publica. Pide que la entrega venga con su propia tabla de medidas y compárala con la tuya en algunos archivos al azar. Si coinciden, ganas confianza en el resto; si no, averigua si cambió la herramienta, la versión del archivo o el método.
 
-Mira además las remisiones: «en los términos habituales», «según contrato definitivo» o «conforme a la práctica». Si lo definitivo no existe, ese documento puede estar dejando los puntos principales para después mientras ya te ata. Verifica también si dice que no es vinculante, salvo ciertas cláusulas, y cuáles son. La confidencialidad y la exclusividad suelen ser vinculantes aunque el resto no lo sea.
+Acuerda por escrito la especificación de referencia, con su fecha, antes de encargar el trabajo. «Que cumpla los requisitos de la plataforma» deja abierta la pregunta de cuál y de cuándo. Adjunta la copia que leíste y aclara qué ocurre si cambia mientras se produce. Aclara también si la entrega incluye los originales sin procesar; sin ellos, cualquier ajuste posterior dependerá del proveedor.
 
-**Ejemplo.** Una carta dice que no es vinculante «salvo las cláusulas cuatro y cinco», que imponen exclusividad y confidencialidad. Si firmas, no puedes hablar con otra productora durante el periodo aunque lo demás se caiga.
+**Contraejemplo.** Aceptar y pagar una entrega porque «suena muy bien», sin abrir la tabla ni escuchar más que el comienzo, traslada el problema al momento del envío, cuando ya no hay margen para pedir correcciones.
 
-**Contraejemplo.** Firmar porque «solo es una carta» sin haber leído la exclusividad.
+### Una lista mínima que cabe en una hoja
 
-### Radio, pódcast y formatos sonoros
+Para proyectos pequeños basta una hoja con estas preguntas, adaptadas al destino: ¿es el archivo correcto y la versión vigente?, ¿tiene el formato pedido?, ¿el nivel, el pico y el fondo están dentro y con margen?, ¿los silencios de inicio y fin son los previstos?, ¿el encabezado y el contenido coinciden?, ¿alguien lo oyó entero?, ¿quedó anotado? Si alguna respuesta es «no sé», el archivo todavía no está listo.
 
-No todo lo audiovisual es imagen. Un radioteatro o un pódcast de ficción basado en tu novela es una adaptación sonora, con guion, intérpretes y grabación. Puede confundirse con el audiolibro, que es la lectura del texto, pero no es lo mismo: la adaptación corta, dramatiza y añade. Si ya cediste el audiolibro, revisa si ese contrato incluye versiones dramatizadas. Si no lo aclara, pregúntalo antes de firmar la segunda cosa.
+### Cerrar la verificación
 
-El contrato debe decir cuántos episodios, en qué plataformas, por cuánto tiempo, si la música es original o licenciada, quién conserva la grabación y si puede convertirse luego en otra adaptación.
-
-### Videojuegos y experiencias interactivas
-
-Los juegos permiten que el usuario decida. El guion se ramifica, los personajes hacen cosas que no estaban en el libro y las actualizaciones cambian el contenido después del lanzamiento. Las aprobaciones previstas para una película no encajan bien. Define un documento de mundo o de estilo que fije los límites: qué pueden hacer los personajes, qué temas no se tocan, cómo se acredita el origen. Acuerda revisiones por hitos.
-
-Define además qué pasa con el juego si la empresa deja de darle soporte. Un título que desaparece de las tiendas no libera automáticamente tus derechos.
-
-### Edades, público y sensibilidad
-
-Una adaptación puede dirigirse a un público distinto del libro. Un relato duro puede convertirse en una serie juvenil, o uno infantil en una pieza para adultos. Si te importa, escríbelo: clasificación de público, temas excluidos, consulta sobre cambios de tono. No es censura, es acordar de antemano qué obra se está haciendo.
-
-Cuida también los datos personales cuando la adaptación usa a personas reales, y avisa a quienes aparecen si es apropiado.
-
-### El dinero que no llega
-
-Muchas opciones no se ejercen y muchos contratos ejercidos no llegan a producirse. Planifica tus finanzas sin contar con la compra. El pago de la opción es el ingreso probable; el resto es posibilidad. Si has aceptado un precio bajo por la opción a cambio de un precio alto de compra, revisa cuánto tiempo estarás atado por una posibilidad.
-
-**Ejemplo.** Una autora acepta una opción corta, sin prórroga, con un pago modesto. Cuando vence, la obra está libre y ella tiene además una ficha de adaptación más clara para la siguiente conversación.
-
-### Los acuerdos con quienes aportaron imágenes y música
-
-Si el libro lleva ilustraciones o partituras que la productora quiere usar, anota quién puede autorizarlas y en qué condiciones. Acuerda quién negocia y paga esas licencias. Una adaptación que incluye una canción citada en la novela necesita permiso para usarla en pantalla, distinto del que tuviste para imprimirla. Ese permiso no viaja solo.
-
-### Llevar un registro de conversaciones
-
-Las conversaciones sobre adaptaciones duran meses y cambian de interlocutor. Anota fecha, persona, propuesta y respuesta. Si luego hay dudas sobre qué se ofreció, tendrás huellas. Si firmaste confidencialidad, respétala al anotar y al compartir.
-
-### Cuando la editorial participa
-
-En muchos contratos de edición la editorial conserva la gestión de los derechos audiovisuales, o una parte de sus ingresos. Entonces quien negocia puede no ser el autor, o no solo. Antes de responder a una productora, confirma quién tiene la facultad de firmar y qué reparto se pactó. Si es la editorial, pide que te consulte, que te informe de cada oferta y que las aprobaciones que te importan figuren en el contrato que ella firme, porque el comprador no estará obligado por promesas que solo te hicieron a ti.
-
-Si la editorial no tiene capacidad o interés en vender el audiovisual, es un buen momento para pedir la devolución de ese derecho, con las piezas de la cláusula de reversión que ya conoces. Un derecho audiovisual bloqueado por una editorial que no lo gestiona es una oportunidad que nadie aprovecha.
-
-**Ejemplo.** «La editorial gestionará las ofertas audiovisuales, informará cada semestre y no firmará sin consulta previa del autor; si en tres años no hay oferta, el derecho revierte». Las cifras son inventadas; la estructura sirve.
-
-### Explicar la decisión a quien se ilusiona
-
-Cuando llega un interés audiovisual, el autor suele querer contarlo antes de que exista nada. Conviene esperar. Anunciar un proyecto que luego vence genera expectativas en lectores y puede contrariar cláusulas de confidencialidad. Comunica lo que esté firmado y con lo que la otra parte autorice.
-
-Con tu entorno, traduce la opción en palabras claras: «reservaron la posibilidad de decidir si la compran». Esa frase evita que nadie piense que ya hay película.
-
-### Una pregunta que ordena la negociación
-
-Cuando dudes, vuelve a una sola pregunta: si este proyecto no se hace nunca, ¿en qué situación quedo? Si la respuesta es que recuperas tu obra entera, en una fecha conocida, con el dinero ya recibido y sin materiales que te bloqueen, el acuerdo resiste el peor caso. Si no puedes responder, todavía falta una cláusula. El mejor caso, el del estreno y los aplausos, ya se cuida solo con entusiasmo; el otro necesita papel, fechas y una persona encargada de mirarlas.
-
-### Cuando la historia es de no ficción
-
-Un libro de no ficción también puede interesar a una productora, pero la opción recae sobre tu expresión, no sobre los hechos. Otra persona podrá contar los mismos sucesos a partir de sus propias fuentes, y conviene que la productora lo sepa. Lo que ofreces es tu investigación ordenada, tu estructura, tus entrevistas y tu mirada. Si hay testimonios de personas vivas, revisa qué autorizaron cuando hablaron contigo: aceptar un libro no es aceptar una dramatización de su vida.
-
-**Ejemplo.** Una cronista pide a sus entrevistados una nueva autorización antes de ofrecer su libro para una serie, y explica que habrá escenas recreadas y diálogos inventados.
-
-Acuerda también qué ocurre si una de esas personas cambia de opinión durante el desarrollo, y quién conversará con ella. Resolverlo antes evita que un proyecto avanzado se detenga de golpe y que una relación construida con confianza termine mal.
+Al terminar, anota en una línea el estado del envío: conforme en lo medido, conforme con reservas o no conforme, y qué falta. Esa línea es la que leerá quien decide publicar, y no debe obligarle a interpretar toda la tabla.
 
 ## Ejemplo guiado
 
-### Caso: las tres peticiones de Loreto
+### Caso 1: el informe de Teresa
 
-Todo es ficticio; el texto no es modelo.
+Las medidas son inventadas y las cifras límite, las difundidas, pendientes de confirmar.
 
-**La productora.** La carta dice: «La Autora reserva a la Productora en exclusiva la posibilidad de adaptar la novela mientras se busque financiamiento». Comentario: sin plazo, sin pago, sin definir medios. Loreto propone un esquema:
+**Paso 1, fuente.** Teresa abre la ayuda del canal, copia dirección y fecha y transcribe los requisitos a su tabla.
 
-> «1. Opción exclusiva por dieciocho meses para producir un largometraje. 2. Pago de opción a la firma, imputable al precio. 3. Una prórroga de doce meses, con segundo pago y guion entregado. 4. Ejercicio por escrito antes del vencimiento; el precio se paga al inicio del rodaje. 5. Crédito "basada en la novela de Loreto Fernández". 6. Consulta del guion en dos versiones, con diez días para observar. 7. Quedan reservados libro, ebook, audio, teatro, traducción y productos. 8. Si no se rueda en tres años desde el ejercicio, los derechos revierten».
+**Paso 2, medir el archivo rechazado.**
 
-Cada cifra temporal es inventada y debe negociarse.
-
-**El teatro.** Como la carta reserva teatro, puede autorizar al grupo: licencia no exclusiva para una temporada en una sala determinada, versión aprobada, crédito y sin grabación para difusión.
-
-**El juego de mesa.** Los personajes incluyen dibujos de la portada. Loreto responde que necesita confirmar con el diseñador y con la productora si la opción que negocia afecta productos; en la propuesta deja los productos reservados.
-
-| Petición | Qué se concede | Qué se reserva | Pendiente |
+| Requisito | Límite anotado | Medido | Estado |
 | --- | --- | --- | --- |
-| Productora | Opción de largometraje | Libro, audio, teatro, productos | Precio de compra |
-| Teatro | Licencia no exclusiva | Todo lo demás | Texto aprobado |
-| Juego | Nada todavía | Productos | Derechos del diseñador |
+| Formato | MP3 CBR 192 kbps o más, 44,1 kHz | MP3 variable, 44,1 kHz | No cumple |
+| RMS | entre -23 y -18 | -17,1 | No cumple |
+| Pico | -3 o menos | -0,4 | No cumple |
+| Ruido | -60 o menos | -54 | No cumple |
+| Silencio inicial | 0,5 a 1 s | 0,0 s | No cumple |
 
-### Caso 2: la segunda versión de la carta
+**Paso 3, diagnosticar.** El exceso de volumen añadido explica el RMS, el pico y en parte el ruido. El formato viene de la exportación. El silencio, del recorte en el montaje.
 
-La productora responde con un cambio. Acepta el plazo de dieciocho meses, pero pide «todos los medios conocidos y por conocer, incluidas las secuelas», a cambio del mismo pago inicial. Loreto contesta, con texto inventado:
+**Paso 4, corregir desde el montaje sin masterizar.** Restaura el margen inicial con tono de sala. Ajusta a -20,5 RMS con limitador a -3,5. Mide el fondo: -59. Todavía no.
 
-> «Puedo incluir la serie de ocho episodios como segundo medio, con un precio aparte y plazo propio para producirla. No incluyo secuelas literarias, audio ni productos. Si quieren la película y la serie, propongo que la opción sobre la serie venza a los doce meses si no hay guion».
+**Paso 5, ir al origen.** Revisa el original: -65. El ascenso de nivel de este capítulo es de 8 dB, así que el fondo queda cerca de -57 sin tratamiento. Aplica un filtro de graves y una reducción muy leve sobre una copia, compara escuchando, y obtiene -62. La voz no muestra artefactos. Anota que las próximas sesiones deben grabarse con menos fondo y más ganancia útil.
 
-Antes de este intercambio, Loreto habría aceptado o rechazado todo. Observa la técnica: no rechaza en bloque, divide el pedido en partes, pone precio y plazo a cada una y protege lo que quiere seguir haciendo. La productora puede aceptar la película sola, que era lo que de verdad pensaba producir. La respuesta sigue siendo una propuesta: cada cifra es inventada y el texto final debe revisarlo un especialista.
+**Paso 6, exportar y medir.** MP3 CBR 192, -20,4 RMS, pico -3,4, fondo -62, silencio 0,7 y 2 segundos. Escucha completa. Informe fechado.
+
+### Caso 2: pasa la medida y falla la obra
+
+Otro archivo ficticio cumple todos los números. Al escucharlo, el minuto seis repite un párrafo entero. Ningún analizador lo vio. El informe tiene por eso una fila de escucha con texto, con nombre de quien la hizo y fecha.
+
+### Caso 3: discrepancia con el canal
+
+Caso final, inventado. El canal informa de que un capítulo supera el ruido permitido. Teresa mide -63 y está convencida de que hay un error. Antes de responder, comprueba que el archivo subido es el mismo, comparando duración y fecha. Lo es. Entonces busca los tramos sin voz uno por uno y encuentra, en una pausa del minuto once, un zumbido de pocos segundos que mide -52. Ella había medido el silencio inicial, limpio.
+
+El fallo era de su método: tomó el tramo más favorable. Atenúa el zumbido sustituyéndolo por tono de sala, que puede hacer porque no coincide con voz, mide de nuevo ese punto y otros tres, y reenvía. En el informe cambia la instrucción de medida: «revisar todas las pausas de más de un segundo y anotar la peor». La discrepancia sirvió para mejorar la prueba.
 
 ## Práctica
 
-### Taller: esquema de opción
+### Taller: verificar un archivo
 
-**Materiales.** Una obra real o simulada, el inventario de subsidiarios, la ley de tu país.
+**Materiales.** Capítulo exportado, editor con medidor, especificación oficial de un canal, guion, plantilla de tabla.
 
-**Tiempo.** 100 minutos.
+**Tiempo.** Unas dos horas.
 
-1. **Verificación (20 min).** Quién tiene cada derecho de adaptación.
-2. **Alcance (15 min).** Medios, territorios, plazo, exclusividad.
-3. **Dinero (20 min).** Opción, prórroga, compra, participación y su base.
-4. **Reservas (15 min).** Lista expresa.
-5. **Salida (15 min).** Vencimiento, abandono, quiebra.
-6. **Preguntas (15 min).** Lo que llevarías al abogado.
+1. **Leer la especificación (30 minutos).** Tabla de requisitos con fuente y fecha.
+2. **Medir (30 minutos).** Cada requisito técnico, con método.
+3. **Escuchar (20 minutos).** Con el texto.
+4. **Corregir (30 minutos).** Si algo falla, en su origen; vuelve a medir todo.
+5. **Informe (10 minutos).** Veredicto y pendientes.
 
-**Entregables.** `esquema-opcion.md`.
-
-Antes de cerrar, haz una prueba de fuego: simula que han pasado veinte meses, no hay respuesta de la productora y otra quiere la obra. Según tu esquema, qué puedes hacer el primer día, qué carta envías y qué materiales conservas. Si la respuesta no está en el documento, añádela.
+**Entregables.** `informe-verificacion.md`, el archivo verificado y, si hubo cambios, el anterior.
 
 ## Ejercicios
 
-### 1. Opción o cesión
+### 1. De texto a prueba
 
-Clasifica: (a) «reserva por doce meses con pago»; (b) «cede a perpetuidad para cine y televisión»; (c) «podrá usar cuando quiera».
+Toma cinco requisitos de una especificación y escribe para cada uno cómo lo comprobarías.
 
-**Criterio:** justifica con plazo y transferencia. **Solución:** (a) opción; (b) cesión amplia; (c) ni siquiera define una opción válida para el titular.
+**Criterio:** cada prueba produce sí, no o un número. **Pista:** si no puedes, falta una definición: búscala.
 
-### 2. Reservas
+### 2. Origen del fallo
 
-Escribe la cláusula de reservas de un libro ilustrado.
+Asigna etapa a: zumbido, archivo en estéreo, pico de -1, cola de silencio de 12 segundos, nivel de -27.
 
-**Criterio:** menciona ilustraciones y sus titulares. **Pista:** separa texto de imágenes.
+**Criterio:** etapa y remedio. **Solución comentada:** captación, exportación o grabación, masterización o un golpe aislado, montaje, masterización.
 
-### 3. Base de participación
+### 3. Un golpe y el nivel
 
-Define «ingresos netos» con tres deducciones explícitas.
+Añade un golpe a una copia y normaliza por pico.
 
-**Criterio:** quien lee puede calcular. **Pista:** evita «y otros gastos».
+**Criterio:** explicas por qué el nivel medio cayó. **Pista:** compara pico y RMS antes y después.
 
-### 4. Teatro comunitario
+### 4. Dos canales
 
-Redacta una licencia breve para una temporada.
+Compara los requisitos de dos destinos.
 
-**Criterio:** sala, funciones, versión, crédito y grabación. **Pista:** pon fecha de fin.
+**Criterio:** al menos tres diferencias o la constatación de que un dato no consta. **Pista:** pódcast y audiolibro suelen medir el nivel de forma distinta.
 
-### 5. Riesgo de bloqueo
+### 5. Auditar un informe
 
-Identifica tres cláusulas que podrían inmovilizar tu obra y reescríbelas.
+Intercambia informes y busca una afirmación sin medida.
 
-**Criterio:** cada reescritura tiene plazo o condición. **Pista:** busca «mientras».
+**Criterio:** localizas al menos una o justificas que no la hay. **Pista:** «suena limpio» no es una medida.
+
+### 6. La peor pausa
+
+En un archivo de al menos cinco minutos, mide cinco pausas distintas y localiza la más ruidosa.
+
+**Criterio:** tabla con minuto y nivel de cada una y una conclusión sobre si el archivo cumple. **Pista:** no elijas las pausas que sabes limpias; recorre el archivo entero.
+
+### 7. Tabla del libro
+
+Construye la tabla completa para al menos cuatro archivos y compara la duración total con la estimada por palabras.
+
+**Criterio:** identificas cualquier valor atípico y explicas su causa o la investigas. **Pista:** una diferencia grande en un solo capítulo importa más que una pequeña repartida entre todos; comprueba el final de ese archivo y el comienzo del siguiente.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Opción sin vencimiento | Ilusión por la noticia | Fecha y prórroga condicionada |
-| Ceder todos los medios | Confiar en la promesa | Solo el medio que se producirá |
-| Precio «a negociar después» | Prisa | Pactarlo en la opción |
-| Olvidar ilustraciones | Ver solo el texto | Verificar titulares |
-| Creer que el derecho moral controla el guion | Malentendido | Escribir aprobaciones |
-| Firmar «carta» como si no obligara | Informalidad aparente | Preguntar si es vinculante |
+| Rechazo repetido | Se corrige a ciegas | Abre la especificación y mide cada fila |
+| Cifras de un foro | No se verificó | Usa la fuente oficial y fecha la consulta |
+| Cumple RMS y falla pico | Se subió volumen sin limitar | Controla picos y revisa golpes |
+| Fondo alto tras masterizar | Se midió antes | Mide el exportado |
+| Capítulos desiguales | Se verificó uno | Tabla de todos los archivos |
+| Archivo perfecto con error de texto | Solo analizador | Escucha con guion |
 
-El más frecuente en autores noveles es el primero: la noticia de un interés audiovisual nubla la lectura. Poner fecha y pago cambia la conversación sin destruirla.
+El más común es confiar en una cifra recordada. El más engañoso, maquillar el silencio para aprobar. Una verificación honesta describe el archivo tal como lo oirá el cliente.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia una opción de una cesión?**
+**1. ¿Por qué hay que fechar la consulta?**
 
 <details><summary>Respuesta</summary>
 
-La opción reserva por un tiempo la posibilidad de adquirir; la cesión transfiere los derechos pactados.
+Porque los requisitos cambian; la fecha permite saber contra qué versión se verificó.
 
 </details>
 
-**2. ¿Qué reconoce Berna al autor literario frente al cine?**
+**2. ¿Qué diferencia hay entre RMS y pico?**
 
 <details><summary>Respuesta</summary>
 
-El derecho exclusivo de autorizar adaptación y reproducción cinematográfica, distribución y representación pública de la obra adaptada.
+El RMS promedia la energía del archivo; el pico es su valor máximo. Dos archivos con igual pico pueden sonar muy distintos.
 
 </details>
 
-**3. ¿Quién es autor de una película en España?**
+**3. ¿Se puede pasar de RMS a LUFS con una resta fija?**
 
 <details><summary>Respuesta</summary>
 
-El director, los autores del argumento, la adaptación, guion y diálogos, y los de la música creada especialmente.
+No. Miden de forma distinta y su relación depende del contenido. Se mide lo que se pide.
 
 </details>
 
-**4. ¿Qué conserva el autor de la obra preexistente en España salvo pacto?**
+**4. ¿Qué hace la masterización con el ruido?**
 
 <details><summary>Respuesta</summary>
 
-La explotación en edición gráfica y representación escénica y, tras quince años, disponer para otra obra audiovisual.
+Si sube el nivel, sube también el fondo; por eso se mide tras el proceso.
 
 </details>
 
-**5. ¿Por qué desconfiar de «beneficios netos»?**
+**5. ¿Cumplir los niveles asegura la aceptación?**
 
 <details><summary>Respuesta</summary>
 
-Porque dependen de definiciones que pueden reducirlos a nada; pide la fórmula completa.
+No. Cuentan estructura, correspondencia con el libro, permisos, tipo de narración y datos.
 
 </details>
 
-**6. ¿Autorizar el libro autoriza usar sus dibujos en un juego?**
+**6. ¿Qué harías si tu medida no coincide con la del canal?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente; las ilustraciones pueden tener otro titular.
-
-</details>
-
-**7. ¿Qué pasa si la opción vence?**
-
-<details><summary>Respuesta</summary>
-
-El titular recupera la libertad de ofrecer el derecho, salvo lo que el contrato diga sobre materiales desarrollados.
+Confirmar que es el mismo archivo, revisar método y selección, dejar margen y preguntar al soporte con los datos.
 
 </details>
 
@@ -435,71 +389,83 @@ El titular recupera la libertad de ofrecer el derecho, salvo lo que el contrato 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Opción | option | Reserva temporal para adquirir derechos. |
-| Adaptación | adaptation | Transformación a otro medio. |
-| Carta de intención | letter of intent | Documento previo, vinculante o no. |
-| Guion | screenplay | Texto para la producción audiovisual. |
-| Productor | producer | Quien asume iniciativa y responsabilidad de la producción. |
-| Participación | participation | Parte de los ingresos o resultados. |
-| Derivados | merchandising | Productos basados en la obra. |
-| Reversión | reversion | Retorno de derechos al titular. |
+| Especificación de entrega | delivery specification | Condiciones que un canal exige a los archivos. |
+| Tasa de bits | bit rate | Datos por segundo de un archivo comprimido. |
+| Tasa constante | constant bit rate, CBR | Codificación con la misma tasa en todo el archivo. |
+| RMS | root mean square | Promedio de la energía de la señal. |
+| Pico | peak | Valor máximo de la señal. |
+| Suelo de ruido | noise floor | Nivel del fondo cuando no hay voz. |
+| Sonoridad | loudness | Volumen percibido según métodos normalizados. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `esquema-opcion.md`: esquema de contrato de opción con plazos, pagos y derechos reservados.
+El artefacto es un informe de verificación técnica contra los requisitos de una plataforma, con fecha.
 
 Lista de verificación:
 
-- Obra y titularidad verificadas.
-- Duración, prórroga y forma de ejercicio.
-- Precio de opción, compra y participación con su base.
-- Reservas expresas.
-- Salida y materiales desarrollados.
-- Dudas para el especialista.
+- Cita la fuente y la fecha de consulta.
+- Cada requisito tiene método y resultado.
+- Se midió el archivo exportado, identificado por nombre y versión.
+- Hubo escucha con texto.
+- Los fallos tienen etapa y corrección.
+- Las cifras no confirmadas están marcadas.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Plazos | Sin fecha | Fechas y prórroga | Alertas y abandono |
-| Dinero | Cifra suelta | Tres momentos | Base calculable |
-| Reservas | Omitidas | Lista | Con titulares de cada capa |
+| Requisitos | De memoria | De la fuente, fechados | Con obligatorios y recomendados separados |
+| Medición | Sin método | Completa | Con margen y todos los archivos |
+| Diagnóstico | Más volumen | Corrige en origen | Previene para la sesión siguiente |
 
 ## Límites
 
-No cubre coproducciones, sindicatos, seguros de errores y omisiones, ni la práctica de ventas internacionales. Las leyes citadas tienen detalles que aquí se resumen. La industria usa convenciones que cambian según país y medio.
+La verificación que aquí se propone es la de un equipo pequeño con herramientas comunes. No sustituye el control propio del canal ni una revisión profesional de masterización cuando el proyecto lo justifique. Los instrumentos domésticos no están calibrados y los programas pueden calcular una misma magnitud con ligeras diferencias, de modo que los resultados cercanos a un límite deben tratarse como dudosos. Tampoco se enseña a reparar archivos muy dañados, para los que a menudo la respuesta correcta es volver a grabar. Y ninguna tabla reemplaza la escucha: el oyente no lee medidas, oye una voz contando algo durante horas, y esa experiencia es la que finalmente hay que proteger.
 
-Con inteligencia artificial, no pidas que redacte un contrato para firmarlo sin revisión; declara el uso y no subas guiones ni datos confidenciales. Para accesibilidad, incluye requisitos de subtítulos y audiodescripción si interesan. Sobre ética, trata con cuidado obras basadas en personas reales.
+No se cubren todos los canales ni sus reglas de portada, precio o contenido. Las cifras atribuidas a ACX no se comprobaron en su página para esta versión; trátalas como hipótesis hasta leerla. Las mediciones caseras pueden diferir de las del canal.
 
-Nada de esto es asesoría legal.
+Sobre inteligencia artificial: hay servicios que ajustan archivos a una especificación automáticamente; revisa el resultado, porque cumplir números no garantiza calidad, y no envíes material sin permiso. Sobre ética: no presentes como verificado lo que solo supones. Sobre derechos: la verificación técnica no confirma que puedas publicar. Sobre accesibilidad: el orden de capítulos y nombres claros que exige la estructura ayudan también a navegar.
 
-### ¿Puedo vender la opción a dos productoras?
+### ¿Si el canal acepta, el archivo está bien?
 
-No si es exclusiva sobre el mismo derecho y periodo.
+Está admitido. Puede seguir teniendo errores de lectura, pronunciaciones o defectos que el control no mira. La responsabilidad sobre lo que oye el cliente sigue siendo tuya.
 
-### ¿La opción da derecho a filmar?
+### ¿Qué conservo cuando el envío se acepta?
 
-No; da la posibilidad de adquirir. Filmar requiere ejercer y el contrato de adaptación.
+Guarda la copia exacta de los archivos enviados, la tabla de medidas, la especificación que leíste con su fecha y el aviso de aceptación. Si meses después el canal pide cambios o un oyente reporta un defecto, podrás saber qué versión está publicada, con qué criterio se aprobó y qué hay que tocar. No sobrescribas esa copia al hacer correcciones: crea una versión nueva y deja la anterior intacta. Anota en la misma carpeta la fecha de publicación y quién tiene acceso a la cuenta del canal, porque sin ese dato una corrección urgente puede quedarse esperando.
+
+### ¿Cada cuánto debo releer la especificación?
+
+Al menos al planificar el proyecto, antes de grabar, antes del primer envío y siempre que haya pasado tiempo desde la última lectura. Si el canal envía avisos de cambios, asigna a alguien que los lea. La fecha de tu informe indica contra qué se comprobó; no promete que siga vigente después.
+
+### ¿Qué hago con un requisito que no entiendo?
+
+No lo marques como cumplido. Anótalo como pendiente, busca en la ayuda del canal, pregunta a su soporte con un ejemplo concreto y, si contratas a un técnico, pídele que te muestre cómo lo comprueba. Un requisito sin prueba es una apuesta, y conviene saber que se está apostando.
+
+### ¿Puedo confiar en una plantilla de exportación que encontré en internet?
+
+Puede servir como punto de partida, nunca como prueba. No sabes de qué fecha es, para qué canal se hizo ni con qué material se probó. Úsala, exporta un archivo y mídelo contra la especificación que leíste tú. Si cumple, guarda la plantilla con un nombre que incluya el canal y la fecha de verificación. Si no, corrige el ajuste que falla y anota el cambio para la próxima vez.
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículos 14 y 14 bis. Qué respalda: adaptación cinematográfica y protección de la obra resultante (oficial, consultada el 2026-12-26).
-- España, Real Decreto Legislativo 1/1996, artículos 86 a 90. Qué respalda: autoría audiovisual, presunciones y conservación de derechos del autor de la obra preexistente (oficial, consultada el 2026-12-26).
-- Chile, Ley N.º 17.336, artículos 25 a 29, texto en WIPO Lex. Qué respalda: productor, coautores y cesión en el contrato de producción (oficial, consultada el 2026-12-26).
-- Estados Unidos, Copyright Law, título 17, sección 101. Qué respalda: que las partes de una obra audiovisual pueden ser objeto de obra hecha por encargo (oficial, consultada el 2026-12-26).
-- OMPI, guías sobre financiación y derechos en la producción audiovisual. Qué respalda: la práctica de la cadena de derechos (sugerida, no consultada en esta versión).
+- ACX (Audible), «ACX Audio Submission Requirements». Qué respalda: requisitos de formato, nivel, ruido, silencios y estructura; las cifras de esta clase son las difundidas y deben confirmarse (sugerida, no consultada en esta versión: la página no se pudo leer).
+- Apple, requisitos de audio de Apple Podcasts. Qué respalda: sonoridad en torno a -16 LKFS, pico real de -1 dB y formatos para pódcast (oficial, consultada el 2026-12-26).
+- W3C, *Audiobooks*, recomendación de 2020. Qué respalda: estructura de una publicación de audio con orden de lectura y duraciones (oficial, consultada el 2026-12-26).
+- Spotify, ayuda de Spotify for Authors sobre narración con voz digital. Qué respalda: que la admisión de voz sintética es una condición propia de cada canal (oficial, consultada el 2026-12-26).
+- Audacity, manual y complementos de análisis. Qué respalda: la posibilidad de medir niveles y silencios con un editor gratuito (sugerida, no consultada en esta versión).
+- Unión Internacional de Telecomunicaciones, recomendación ITU-R BS.1770. Qué respalda: la medición de sonoridad y pico real (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato, donde se trabaja la creación, y con Marcas, títulos y nombres.
+El informe se apoya en Grabación, edición y masterización y en Estudio, equipo y acústica. Los datos que acompañan al archivo se ven en Metadatos y archivos de audio. La elección del canal viene de Mercado y plataformas de audiolibros, y el proyecto final del bloque pide este informe como prueba de entrega.
 
-El siguiente paso es Copyright, copyleft y Creative Commons. Hasta aquí las autorizaciones han sido bilaterales y de pago; ahora verás licencias públicas que cualquiera puede usar en condiciones fijadas de antemano. Guarda tu inventario y marca qué derechos querrías compartir.
+El siguiente paso es Metadatos y archivos de audio. El archivo ya suena y mide como debe. Falta que alguien pueda encontrarlo, saber quién lo narra y saltar al capítulo que busca.
 
 ---
 
 <div align="center">
 
-**[← Clase 36.08](../../36/08/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.10 →](../../36/10/README.md)**
+**[← Clase 36.08](../../36/08/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.10 →](../../36/10/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

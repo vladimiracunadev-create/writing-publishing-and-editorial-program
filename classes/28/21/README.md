@@ -1,347 +1,369 @@
 <div align="center">
 
-# 📗 Clase 28.21 — Derechos de autor y licencias Creative Commons en ciencia
+# 📗 Clase 28.21 — Proyecto: ficha de metadatos completa multicanal
 
-**Bloque 28 · Publicación científica y editorial académica · clase 21 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 21 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.20](../../28/20/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.22 →](../../28/22/README.md)**
+**[← Clase 28.20](../../28/20/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.22 →](../../28/22/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-Vienes de estudiar el acceso abierto, con sus vías, sus costes y sus políticas, y de recorrer la integridad científica y las retractaciones. Allí apareció varias veces una palabra que dejamos pendiente: licencia. Decir que un artículo está abierto responde a la pregunta de quién puede leerlo sin pagar. No responde a otra igual de importante: qué puede hacer con él quien lo lee.
+Este es el proyecto que integra el bloque. Ya sabes qué es un metadato, cómo se identifica un libro, cómo se clasifica, cómo viaja la información en ONIX, MARC y Dublin Core, cómo se escriben descripciones, qué pide cada tipo de canal, cómo se audita, cómo se declaran accesibilidad y derechos y cómo se mantiene todo a escala. Aquí no hay conceptos nuevos importantes: hay que hacerlos funcionar juntos sin que se contradigan.
 
-También traes de la clase sobre figuras, tablas y datos suplementarios una advertencia: un material que encuentras en línea no es por eso de uso libre. Y de Preparar un manuscrito para revisión, la costumbre de leer la guía de autores antes de firmar nada. Aquí juntas esas piezas.
+El caso es inventado y lo desarrollaremos entero. La editorial Ventana Norte publicará *Cartas desde el faro*, una novela juvenil de una autora ficticia, Lucía Arbó, en tapa blanda y en EPUB. Hay que entregar a la tienda, a la distribuidora, a la biblioteca y al archivo digital propio. Lo que falta no es voluntad, es orden: el título figura de dos maneras, nadie ha medido el ejemplar y el permiso de la ilustración de cubierta está en un correo.
 
-El caso conductor es este. Ximena Robles, investigadora inventada de una universidad también inventada, ha recibido la aceptación de su artículo sobre la lectura en bibliotecas escolares. La revista le envía un «acuerdo de publicación» de dos páginas con casillas. Su financiadora exige que el artículo pueda reutilizarse de forma amplia. Ximena quiere además usar en su futura tesis las figuras del artículo y colgar una copia en el repositorio de su universidad. No sabe si puede hacer las tres cosas a la vez. Al terminar la clase sabrás qué preguntar, qué leer y qué dejar en manos de un profesional.
-
-Vas a producir dos archivos: `cuadro-licencias.md`, con las licencias Creative Commons y sus condiciones explicadas con tus palabras, y `analisis-acuerdo.md`, donde desmontas un acuerdo de publicación cláusula por cláusula.
+Vas a producir `ficha-maestra.md`, cuatro versiones por canal, un documento de mapeo y una lista de verificación firmada.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar el proyecto podrás:
 
-1. Explicar la diferencia entre titularidad, cesión, licencia exclusiva y licencia no exclusiva con un ejemplo propio de cada una.
-2. Describir las seis licencias Creative Commons y CC0, con la condición que añade cada elemento.
-3. Separar el derecho de acceso, el de reutilización y el de depósito, que se confunden con facilidad.
-4. Elegir una licencia para un caso descrito, justificar la elección y señalar lo que pierde quien la usa.
-5. Leer un acuerdo de publicación e identificar qué conserva la autoría, qué entrega y qué plazos o condiciones aparecen.
-6. Redactar un aviso de licencia y una atribución completos, incluidos los materiales de terceros excluidos.
-7. Reconocer cuándo una duda excede lo que puede resolver una lectura informada y requiere asesoramiento jurídico.
+1. Construir una ficha maestra completa a partir de fuentes dispersas y distinguir lo verificado de lo pendiente.
+2. Verificar identificadores y código de barras y asignar el que corresponde a cada formato.
+3. Adaptar la ficha a cuatro destinos sin introducir contradicciones.
+4. Documentar el mapeo y las pérdidas de cada destino.
+5. Respaldar cada afirmación con una fuente localizable.
+6. Revisar el conjunto con una lista de verificación y firmarlo con fecha.
+
+El proyecto se evalúa por coherencia y respaldo, no por cantidad de campos ni por la elegancia de los textos.
 
 ## Por qué importa
 
-El artículo de Ximena se escribió con dinero público, con trabajo de participantes y con horas de revisores. Si las condiciones de reutilización son confusas, una profesora que quiera incluir una figura en su material de clase no sabrá si puede, un traductor no se atreverá a traducirlo y un proyecto que analiza miles de textos lo dejará fuera. Si, en cambio, la autora firma sin leer, puede descubrir años después que necesita permiso para reproducir su propio gráfico.
+En un trabajo real nadie entrega un metadato suelto. Entrega un paquete que otras personas usarán sin preguntarte, y cualquier contradicción se paga con consultas, rechazos o errores en el mercado. Integrar es la habilidad que distingue a quien conoce las piezas de quien sabe publicar.
 
-El problema no es abstracto para quien trabaja en edición. La persona que prepara el paquete de producción debe poner el aviso correcto en el PDF, en el HTML y en los metadatos, y esos tres lugares tienen que decir lo mismo. La persona que recibe una solicitud de reproducción debe saber quién puede concederla. La que coordina un número especial debe asegurarse de que las imágenes de cada autor vienen con sus permisos.
+Además, el proyecto produce algo que puedes reutilizar: una plantilla de ficha, un mapeo y una lista de comprobación que sirven para tu siguiente libro. Y deja a la vista los puntos donde tu cadena es frágil.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Titularidad | Determina quién puede autorizar | Un permiso dado por quien no puede darlo no sirve |
-| Cesión o licencia | El contrato reparte facultades | Decide qué podrás hacer con tu propio texto |
-| Licencias CC | Autorizan de antemano a cualquiera | Evitan pedir permiso caso por caso |
-| Material de terceros | Queda fuera de la licencia general | Es la fuente más común de usos indebidos |
-| Metadatos de licencia | Permiten que programas la lean | Sin ellos, la apertura no se detecta |
+| Ficha maestra | Un valor vigente por dato, con origen | Todo lo demás sale de ella |
+| Verificación | Cálculos, mediciones y documentos | Separa hechos de suposiciones |
+| Mapeo | Qué dato va a qué destino | Hace visibles las pérdidas |
+| Coherencia | Los canales no se contradicen | Es el criterio de aceptación |
+| Firma | Alguien responde con fecha | Cierra la versión y permite revisarla |
 
 ## La idea, paso a paso
 
-### El punto de partida: nace con dueño
+### El encargo, leído con cuidado
 
-En la mayoría de los ordenamientos, una obra original queda protegida desde que se expresa, sin necesidad de registrarla. El Convenio de Berna, que vincula a un número muy amplio de países, recoge que el ejercicio de los derechos no depende de formalidades. Eso significa que el silencio no libera nada: un artículo sin aviso de licencia no es de uso libre, sino protegido sin permisos explícitos.
+El criterio de aceptación tiene tres exigencias. Ningún campo contradice a otro. El ISBN y su código de barras son válidos. Cada afirmación tiene respaldo. Léelas como preguntas que te harás al final: ¿hay dos sitios que digan cosas incompatibles?, ¿el número y las barras coinciden y el dígito es correcto?, ¿puedo señalar de dónde sale cada frase?
 
-La **titularidad** es la condición de ser quien puede autorizar o prohibir ciertos usos. Suele corresponder a quien crea la obra, pero hay excepciones que dependen de la ley aplicable y de los contratos: obras hechas en el marco de un empleo, encargos, proyectos financiados con cláusulas propias, o normas universitarias sobre la producción de su personal. Por eso la primera pregunta de cualquier análisis es «¿quién es titular?» y no «¿quién escribió?». No siempre coinciden. Esta clase no evalúa tu caso y no es asesoría legal.
+El encargo pide cuatro destinos: tienda, distribuidor, biblioteca y archivo digital. Cada uno tiene un propósito: vender, mover, encontrar y conservar. No necesitas acertar con los formatos de una empresa concreta; necesitas que cada versión tenga lo que su propósito exige y que esté marcado qué es supuesto.
 
-Con varios autores, la pregunta se complica. En un artículo con seis firmas, los derechos pueden ser compartidos, y normalmente una persona de contacto firma en nombre de todas, declarando que tiene autorización para hacerlo. Si esa declaración es falsa, el problema llega después. Un editor cuidadoso pide que conste.
+![Secuencia de seis etapas del proyecto: reunir fuentes, fijar la ficha maestra, verificar, adaptar a cuatro canales, comparar y firmar](../../../assets/diagramas/clases/28-21-1.svg)
 
-Los **derechos morales**, como el de ser reconocido como autor o el de oponerse a ciertas deformaciones, se tratan de forma distinta según el país y en muchos no pueden cederse. La atribución que exigen las licencias abiertas no sustituye ese régimen; convive con él.
+La secuencia ordena el trabajo en seis etapas. Sostiene que la verificación ocurre antes de adaptar, porque un error que pasa a las cuatro versiones se corrige cuatro veces. Deja de valer si se interpreta como un recorrido sin retorno: la adaptación suele revelar datos que faltan, y entonces se vuelve a la ficha maestra, se completa y se continúa.
 
-![Secuencia de cinco pasos desde que nace la obra hasta que un tercero la reutiliza, pasando por el contrato, la licencia y las condiciones](../../../assets/diagramas/clases/28-21-1.svg)
+### Reunir las fuentes
 
-La figura recorre el camino completo, desde que la obra existe hasta que alguien ajeno la usa. Lo que sostiene es que la licencia pública no aparece de la nada: depende de quién tenía los derechos al firmar y de lo que ese acuerdo dejó libre. Si fallas en el primer eslabón, todo lo que viene después se apoya en una autorización dudosa. El dibujo simplifica en un punto: no muestra las excepciones legales, que permiten ciertos usos sin licencia ni permiso, ni los casos en que varias personas o instituciones comparten la titularidad y deben actuar juntas.
+Antes de escribir un valor, haz un inventario de las fuentes: archivo final de portada e interior, maqueta física o ejemplar, contratos, permisos, presupuesto de imprenta, asignación del ISBN, decisión de precio, calendario y notas de la autora. Cada dato de la ficha apuntará a una de ellas.
 
-### Tres verbos que se confunden: ceder, licenciar, permitir
+Cuando dos fuentes dicen cosas distintas, no elijas en silencio. Anota el conflicto, pregunta a quien decide y registra la resolución. En el caso, la portada dice «Cartas desde el faro» y el contrato «Cartas del faro». La portada final manda sobre el título público, pero el contrato puede necesitar una adenda; eso lo decide quien firma, no quien carga fichas.
 
-Cuando una revista publica tu artículo necesita facultades para reproducirlo y distribuirlo. Puede obtenerlas de varias maneras.
+### La estructura de la ficha maestra
 
-Con una **cesión** transfieres la titularidad de determinadas facultades patrimoniales a la otra parte. Desde ese momento, si quieres hacer algo que entra en lo cedido, necesitas su permiso o una excepción prevista en el contrato o en la ley. La cesión puede ser total o parcial, con límites de tiempo, territorio y formato, según lo que el ordenamiento permita.
+Organízala en bloques que ya conoces: identificación, personas, contenido, objeto, comercial, derechos, accesibilidad y gestión. El bloque de **gestión** es el que suele faltar: para cada campo, origen, estado, fecha de verificación y responsable.
 
-Con una **licencia exclusiva** sigues siendo titular, pero solo la otra parte puede ejercer lo licenciado mientras dure. En la práctica, para ti se parece mucho a una cesión, y ese parecido explica que se confundan.
+**Identificación**: título, subtítulo, serie, edición, idioma, identificadores por formato. **Personas**: autoría, ilustración y otras funciones, con la forma preferida y la de ordenación. **Contenido**: descripción larga y corta, palabras clave, materias, público y edad. **Objeto**: formato, dimensiones, peso, páginas, archivo. **Comercial**: precio por territorio, moneda, fechas, estado y disponibilidad. **Derechos**: titulares, territorios, permisos y vencimientos. **Accesibilidad**: modos, funciones, riesgos y resumen.
 
-Con una **licencia no exclusiva** autorizas a la otra parte a usar la obra y conservas la posibilidad de usarla y de autorizar a otros. Es el esquema que encaja con muchas revistas de acceso abierto: la autora retiene sus derechos y concede a la revista permiso de primera publicación, y además la obra sale con una licencia abierta.
+### Cómo se escribe una entrada de la ficha
 
-![Tres columnas que comparan qué conserva el autor tras ceder derechos, licenciar en exclusiva o licenciar sin exclusividad](../../../assets/diagramas/clases/28-21-2.svg)
+Una entrada bien escrita permite que otra persona la use sin preguntarte. Compara «peso: 310» con «peso del ejemplar: 310 g; método: maqueta en blanco pesada con balanza de cocina; estado: provisional; fecha: día de la medición; responsable: producción; revisión prevista: a la llegada de la primera tirada». La segunda es más larga y ahorra tres correos.
 
-Las tres columnas muestran lo que queda en tus manos en cada figura. La conclusión es que no basta con que el acuerdo diga «la autora conserva los derechos»: hay que ver qué concede en exclusiva, porque una licencia exclusiva amplia puede vaciar esa conservación. La comparación deja de valer cuando la ley aplicable trata estas categorías de otro modo o limita la cesión; entonces las columnas son una orientación para preguntar, no una respuesta.
+No todos los campos necesitan tanto detalle. Para los estables y evidentes, como el idioma, basta con el valor y la fuente. Para los cambiantes y los que se derivan de cálculo o medición, anota el método. Para los que dependen de una decisión, anota quién decidió. La regla es sencilla: cuanto más caro sea equivocarse, más contexto acompaña al dato.
 
-**Ejemplo.** Ximena lee: «La autora concede a la revista una licencia exclusiva, mundial, por toda la duración de los derechos, para publicar el artículo en cualquier formato». El encabezado del documento dice «usted conserva los derechos». Las dos cosas son ciertas a la vez, y el efecto práctico es que no puede autorizar a otra editorial a publicar el texto. **Contraejemplo.** «La autora concede a la revista el derecho no exclusivo de primera publicación». Aquí puede incluir el artículo en una compilación propia sin pedir nada, aunque tal vez deba citar la primera publicación.
+Usa valores normalizados dentro de la ficha y deja la presentación para cada canal. La fecha como año, mes y día; las medidas en una sola unidad; los nombres con la forma preferida y la ordenada en campos distintos; el precio como número, con moneda e impuestos aparte. Así cada salida puede transformar el dato sin interpretar texto libre.
 
-### Qué hace una licencia Creative Commons
+### Metadatos dentro de los archivos
 
-Una **licencia Creative Commons** es un permiso público estandarizado: el titular autoriza de antemano a cualquier persona a usar la obra bajo condiciones fijas. No sustituye al derecho de autor; se apoya en él. Precisamente porque eres titular puedes decir «quien quiera, puede, si cumple esto».
+El proyecto incluye el EPUB, y por tanto también sus metadatos internos. Comprueba que el paquete declare el identificador del EPUB, no el de la tapa, el título y la autoría iguales a la ficha, el idioma y la fecha de modificación. Incorpora las propiedades de accesibilidad que hayas inspeccionado y un aviso de derechos que coincida con los créditos. Pasa el comprobador y abre el archivo en un lector limpio.
 
-El mecanismo tiene tres capas que conviene conocer. El texto legal, que es la licencia propiamente dicha. El resumen para personas, que explica las condiciones con lenguaje llano y no la reemplaza. Y la información legible por máquinas, que permite a buscadores y repositorios detectar qué permisos tiene un documento. Si tu PDF dice «CC BY» pero los metadatos no dicen nada, una persona lo sabrá y un programa no.
+Esta revisión se añade a la tabla de filas: una columna más, «archivo», junto a las cuatro de canales. Muchas contradicciones aparecen ahí, porque el archivo se generó antes de que la ficha maestra fijara el título definitivo. Si lo regeneras, anota la nueva versión y repite la comprobación.
 
-Cuatro elementos se combinan. **BY** exige atribución. **SA**, de compartir igual, exige que las adaptaciones se distribuyan con la misma licencia o con una compatible. **NC** limita a usos no comerciales. **ND** impide distribuir adaptaciones. Con ellos se forman seis licencias, todas en su versión 4.0 según la propia organización: CC BY, CC BY-SA, CC BY-ND, CC BY-NC, CC BY-NC-SA y CC BY-NC-ND.
+La página de créditos es otra fuente y otro destino a la vez. Debe coincidir con la maestra en título, autoría, edición, año, editor e ISBN de cada formato. Si ya está impresa y contiene un error, la decisión de reimprimir o corregir en la siguiente tirada se toma aparte, y la ficha debe reflejar lo que el libro dice y señalar lo correcto.
 
-Aparte está **CC0**, que no es una licencia con condiciones sino una renuncia lo más amplia posible a los derechos, en la medida en que la ley lo permita. Se usa sobre todo en datos y metadatos. Con CC0 la atribución deja de ser una obligación jurídica de la licencia, aunque las normas académicas sigan pidiendo citar la fuente. Son dos sistemas distintos: uno es legal, el otro es de honestidad intelectual.
+### Los supuestos declarados
 
-Las licencias tienen dos rasgos que sorprenden. El primero es que, una vez concedidas, no se pueden retirar para quienes ya recibieron la obra bajo sus condiciones: puedes dejar de ofrecerla, pero las copias legítimas anteriores conservan sus permisos. Por eso la elección merece calma. El segundo es que si alguien incumple las condiciones, pierde los permisos, con la posibilidad de recuperarlos en ciertas circunstancias previstas en el texto de la versión 4.0.
+Un proyecto sobre un libro ficticio o sin canales reales está lleno de supuestos: qué pide la tienda, cómo pide las medidas la distribuidora, qué códigos usa la biblioteca. Declararlos es parte del trabajo. Haz una lista numerada en el documento de mapeo, por ejemplo: «se supone que la tienda admite una descripción corta», «se supone que la distribuidora pide precio con impuestos». Cada uno se comprueba cuando haya un destinatario real.
 
-### BY: atribuir bien
+La diferencia entre un supuesto y un dato inventado es la etiqueta. «Peso supuesto para el ejercicio» es legítimo; «peso: 310 g» sin más, cuando nadie lo midió, no lo es. En los códigos de clasificación y de formato, si no has abierto la lista vigente, escribe el concepto en palabras y deja el código pendiente.
 
-La atribución no es «ponga el nombre en algún sitio». Las orientaciones de Creative Commons recomiendan recordar cuatro datos: título, autor, fuente y licencia, a lo que la versión 4.0 añade indicar si se hicieron cambios. En un manual escolar, una atribución completa de una figura adaptada podría decir: «Figura adaptada de “Lectura en bibliotecas escolares” (título ficticio), de Ximena Robles, publicada en la revista inventada Cuadernos de Alfabetización, con licencia CC BY 4.0. Se tradujeron los rótulos y se simplificó la leyenda».
+### Identificadores y código de barras
 
-El enlace a la fuente y a la licencia debe acompañar al material en el formato en que sea razonable. En un libro impreso puede ir en el pie o en una lista de créditos; en una diapositiva, junto a la imagen. El criterio es que quien vea el material pueda saber de dónde viene y qué puede hacer con él.
+Asigna un ISBN distinto a cada formato. En el caso, la tapa blanda lleva 9789569990045 y el EPUB 9789569990052, ambos **ficticios**, usados solo para practicar. Comprueba el dígito de control con la regla de pesos alternos 1 y 3 sobre los doce primeros dígitos: se multiplica cada dígito por su peso, se suma, se calcula el resto de dividir entre 10 y el dígito de control es 10 menos ese resto, o 0 si el resto es 0.
 
-### ND y SA: adaptar
+Veamos el cálculo completo para la tapa blanda. Los doce primeros dígitos, en orden, son 9, 7, 8, 9, 5, 6, 9, 9, 9, 0, 0 y 4. Las posiciones impares (primera, tercera, quinta, séptima, novena y undécima) son 9, 8, 5, 9, 9 y 0, que suman 40. Las pares son 7, 9, 6, 9, 0 y 4, que suman 35 y, multiplicadas por 3, dan 105. El total es 145, el resto al dividir entre 10 es 5 y el dígito de control es 10 menos 5, es decir, 5. El número completo, 9789569990045, es coherente.
 
-Las adaptaciones son el terreno donde más se discute. Traducir, resumir en profundidad, convertir un artículo en guion o redibujar una figura con cambios creativos pueden ser adaptaciones. Cambiar el formato de un archivo, en principio, no. La frontera depende de la ley aplicable y de cuánto aporte creativo haya.
+Un error muy corriente al hacerlo a mano es copiar mal la lista de posiciones pares. Si alguien suma ahí un 9 donde había un 0, obtiene un dígito de control distinto y concluye que el ISBN está mal cuando no lo está. Por eso conviene que la comprobación la haga una fórmula en la hoja, y que, si la haces a mano, repitas el cálculo antes de acusar al número. Un dígito de control correcto, además, solo dice que el número está bien formado: no dice que sea el asignado a este libro. Esa segunda comprobación se hace contra el registro de asignación.
 
-Con **ND**, cualquiera puede copiar y distribuir el artículo entero, incluso con fines comerciales según la variante, pero no puede distribuir una traducción sin permiso. Para una revista que quiere evitar versiones deformadas, suena atractivo. El coste es que una traducción útil queda bloqueada hasta que alguien escriba pidiendo autorización, y muchas veces nadie escribe.
+El **código de barras** de la tapa blanda codifica el mismo número como EAN-13. Genera la imagen con una herramienta fiable, sin deformarla al colocarla, respeta la zona en blanco a los lados que la especificación exige y comprueba con un lector que lo que devuelve es el número de la ficha. Una prueba en pantalla no sustituye a la prueba impresa. El EPUB no necesita código de barras, porque no pasa por una caja.
 
-Con **SA**, las adaptaciones son posibles, pero deben salir abiertas con la misma licencia. Esto mantiene la apertura, a cambio de dificultar la mezcla con materiales bajo otras licencias. Un editor que quiera reunir en un volumen fragmentos con SA y fragmentos con NC descubrirá incompatibilidades. La mezcla de licencias es un problema real de producción, no una curiosidad.
+### Descripción, materias y público
 
-### NC: la palabra que más dudas crea
+Escribe una descripción larga y una corta a partir del libro, no de otras tiendas. Cada afirmación debe poder señalarse en el texto: si dice que hay un mapa, el libro tiene un mapa. Para la materia, elige un código de cada esquema que necesites y comprueba en la lista vigente que existe. El público y el rango de edad se deciden con la autora y la editora y se declaran como lo que son, una orientación.
 
-La condición NC prohíbe usos principalmente dirigidos a una ventaja comercial o una compensación monetaria. La definición existe en el texto legal, pero aplicarla a casos concretos deja márgenes. Una universidad privada que cobra matrícula, ¿usa comercialmente una figura al proyectarla? Una empresa que incluye el artículo en una formación interna, ¿y una editorial sin ánimo de lucro que vende un libro al precio de coste?
+**Contraejemplo.** «Ideal de 8 a 14 años, ganadora de varios premios». Sin premios que la respalden, la segunda frase no puede estar; la primera debe ser una decisión editorial y no un intento de abarcar más mercado.
 
-No siempre hay respuesta clara. La consecuencia práctica es que NC desanima usos que quizá el autor habría querido permitir, porque el usuario prudente evita el riesgo. Si eliges NC para impedir que una empresa venda tu artículo, piensa qué más estás bloqueando: repositorios con modelos mixtos, proyectos de educación abierta, medios con publicidad.
+### Derechos y accesibilidad
 
-### La matriz de decisión
+Haz el inventario de componentes y permisos. La ilustración de cubierta: autorizada por correo para libro impreso y electrónico. Un correo puede ser prueba, pero conviene un documento claro con alcance, territorio y duración; si tu asesoría lo recomienda, firmadlo. Declara los territorios que permiten todos los contratos.
 
-Dos preguntas simples ordenan la elección: ¿permites usos comerciales?, ¿permites que se distribuyan adaptaciones?
+La accesibilidad del EPUB se inspecciona como aprendiste: índice, encabezados, texto alternativo del mapa, orden de lectura, idioma, riesgos. No declares conformidad sin evaluación completa.
 
-![Cuatro cuadrantes que cruzan permitir usos comerciales con permitir adaptaciones y muestran qué licencia resulta en cada caso](../../../assets/diagramas/clases/28-21-3.svg)
+### Los cuatro canales y sus necesidades
 
-El cuadro cruza las dos respuestas y sitúa las seis licencias. Lo que sostiene es que elegir no es buscar «la mejor», sino decidir qué dos puertas dejas abiertas. Deja de valer cuando hay obligaciones previas: si tu financiador o tu institución exigen una licencia concreta, la matriz no decide por ti, y tampoco decide si quieres algo más abierto que una licencia, como CC0 para datos.
+La **tienda** necesita título, autoría, descripción, categorías, palabras clave, precio, formatos, fecha e imagen. La **distribuidora** necesita identificador, medidas, peso, páginas, precio con moneda e impuestos, estado, disponibilidad, fechas y condiciones aparte. La **biblioteca** necesita título y responsabilidad tal como aparecen, edición, año, editor, lugar, extensión, ISBN, materias y resumen descriptivo, sin texto de venta. El **archivo digital** necesita un conjunto de elementos tipo Dublin Core: título, creador, fecha, tema, formato, idioma, identificador, derechos y descripción, con un enlace a la versión conservada.
 
-Las políticas de acceso abierto de muchos financiadores piden CC BY para los artículos, porque permite minería de textos, traducción y reutilización sin negociaciones. Verifica siempre la política vigente que te corresponde; cambian, y algunas admiten excepciones justificadas para ciertos materiales o disciplinas, como imágenes de colecciones o entrevistas a personas.
+![Comparación entre adaptar un texto a un canal sin cambiar los hechos y reescribir cambiando lo que el texto afirma](../../../assets/diagramas/clases/28-21-2.svg)
 
-### Acceso, reutilización y depósito: tres derechos distintos
+La comparación fija la frontera que evalúa el proyecto. Sostiene que acortar, reordenar o cambiar el tono está permitido mientras los hechos sigan igual. Deja de valer en la zona de las pérdidas: si un canal no admite un dato, omitirlo no es contradicción, pero conviene anotarlo, porque su ausencia puede inducir a una suposición falsa, como que un libro sin declaración de accesibilidad no tiene barreras.
 
-Un artículo puede ser **legible gratis** sin permitir reutilizarlo: está en la web de la revista, pero con todos los derechos reservados. Puede permitir **reutilización** porque lleva una licencia abierta. Y puede tener reglas propias de **depósito**, es decir, de qué versión puedes colgar en un repositorio y cuándo.
+### El mapeo
 
-Las versiones importan. La versión enviada es la que mandaste antes de la revisión. La versión aceptada, o manuscrito aceptado, ya incorpora los cambios tras la revisión pero no lleva la maquetación de la editorial. La versión publicada, o de registro, es el PDF o la página oficial. Un acuerdo puede permitir depositar la aceptada tras un embargo y prohibir la publicada. Si la licencia CC BY se aplica a la versión publicada, normalmente ya puedes depositarla, con la atribución correcta.
+Para cada campo de la ficha, indica en qué campo de cada destino va y qué pasa: se copia, se transforma, se omite o no existe. Las transformaciones se escriben como reglas: «forma ordenada del nombre para el distribuidor», «primeros 300 caracteres de la descripción corta para la tienda», «medidas en centímetros, redondeadas, para la biblioteca». Cuando un formato es un estándar, como ONIX o MARC, anota el código o campo previsto y marca que se validará con quien lo reciba.
 
-Para consultar las condiciones generales de revistas existen servicios como el Open policy finder de Jisc, que sustituye a los antiguos servicios Sherpa. Es una guía útil, pero la autoridad es el acuerdo que tú firmaste y la política oficial de la revista en la fecha en que la consultes.
+**Ejemplo.** La autoría va a la tienda como «Lucía Arbó», a la distribuidora y al archivo como «Arbó, Lucía», y a la biblioteca tal como aparece en la portada, con la forma ordenada como punto de acceso. Cuatro presentaciones de un mismo hecho.
 
-### El acuerdo de publicación, cláusula por cláusula
+### Verificar y clasificar
 
-Un acuerdo suele recoger, en distinto orden, estas piezas. Aprender a buscarlas convierte dos páginas densas en una lista manejable.
+![Cuatro cuadrantes para clasificar los datos de la ficha según estén verificados y según puedan cambiar pronto](../../../assets/diagramas/clases/28-21-3.svg)
 
-1. **Quiénes firman** y en nombre de quién.
-2. **Qué obra**: título, versión, materiales incluidos.
-3. **Qué se transfiere o licencia**: cesión, exclusividad, ámbito, formatos, duración, territorio.
-4. **Qué retiene la autoría**: usos en tesis, docencia, depósito, presentaciones.
-5. **Licencia pública** con la que sale el artículo, si la hay.
-6. **Garantías** que da el autor: originalidad, permisos de terceros, ausencia de publicación previa, respeto a la privacidad.
-7. **Indemnidad**: quién responde si algo resulta falso o infringe derechos. Esta cláusula merece especial cuidado y, si es amplia, asesoramiento.
-8. **Costes**: cargos por publicar, color, páginas.
-9. **Correcciones y retractaciones**: cómo se gestionan.
-10. **Ley aplicable y jurisdicción**.
+El cuadro cruza si un dato está comprobado y si va a cambiar pronto. Sostiene que los pendientes no se publican y que los cambiantes necesitan fecha y dueño. Deja de valer si se usa para justificar publicar algo pendiente porque es cambiante; lo provisional solo se envía donde el destino admita esa marca.
 
-Las garantías son el punto donde la clase sobre figuras se vuelve contrato. Si incluyes un mapa de un atlas sin permiso y firmas que todo material ajeno está autorizado, la declaración es falsa y puede tener consecuencias para ti.
+### La revisión cruzada
 
-Algunas instituciones y organizaciones han propuesto anexos, llamados a veces adendas de autor, para retener derechos frente a una revista que pide cesión. Se añaden al contrato y la revista puede aceptarlos o no. Antes de usar uno, consulta a tu biblioteca, que suele conocer las opciones de tu institución.
+Antes de firmar, haz tres lecturas distintas. Una **por columnas**: cada canal entero, como lo leería su destinatario, preguntando si entendería lo que necesita. Otra **por filas**: cada dato a lo largo de los cuatro canales, buscando diferencias. Y una **contra el libro**: cada afirmación descriptiva con el texto abierto. Encuentran fallos diferentes.
 
-### Material de terceros dentro de un artículo abierto
+Pide a otra persona que intente romper el proyecto: que busque contradicciones, que verifique el ISBN por su cuenta y que pregunte «¿de dónde sale esto?» ante cinco afirmaciones al azar. Sus hallazgos se anotan, se corrigen en la maestra y se vuelve a generar.
 
-Una licencia CC BY en la portada no convierte en CC BY una fotografía ajena que reprodujiste con permiso. El permiso que te dieron seguramente cubre tu artículo, no que cualquiera la reutilice. La solución es marcarlo: en el pie de la figura, «Reproducida con permiso del archivo ficticio Archivo de Río Claro; no está cubierta por la licencia de este artículo».
+### La firma
 
-El mismo cuidado vale para escalas y cuestionarios publicados, obras de arte, capturas de pantalla, mapas con licencia propia y citas extensas. Algunos ordenamientos permiten citas con fines de crítica, comentario o docencia bajo condiciones, pero el alcance de esas excepciones varía mucho; no las supongas universales.
+La lista de verificación se firma con nombre y fecha e indica la versión de la ficha revisada. Firmar no significa que todo sea perfecto: significa que alguien se hace responsable de lo comprobado y de lo declarado como pendiente. Cuando cambie algo, habrá una versión nueva con una firma nueva.
 
-### Metadatos y aviso visible
+### Planificar el tiempo y repartir el trabajo
 
-El aviso de licencia debe aparecer en la versión publicada y, en lo posible, en los metadatos. Un aviso completo nombra al titular del derecho de autor, el año, la licencia con su versión y su dirección oficial, e indica las excepciones. En JATS, que ya conoces, existe una zona para permisos con elementos como `permissions`, `copyright-statement` y `license`, de modo que la licencia viaje dentro del XML y no solo pintada en el PDF.
+Aunque lo hagas tú solo, asigna el orden y el tiempo. Las fuentes y la ficha maestra consumen la mayor parte; si reservas una hora para adaptar y cinco minutos para verificar, el proyecto saldrá torcido. Una distribución razonable es un tercio para reunir y decidir, un tercio para verificar y adaptar y un tercio para revisar.
 
-El fallo típico es la incoherencia: el PDF dice CC BY, la página web dice «todos los derechos reservados» y el registro del indexador no dice nada. Ante la contradicción, un reutilizador prudente se abstiene. Corregirlo es trabajo editorial y debe documentarse.
+Si sois varios, una persona es dueña de la ficha maestra y solo ella escribe en ella. Las demás proponen cambios. Así evitas que dos versiones de la maestra se conviertan en la primera contradicción del proyecto.
 
-### Licencias en datos y código
+### Qué datos se quedan fuera
 
-Los datos suplementarios y el código suelen necesitar su propia decisión. CC BY o CC0 son frecuentes en datos; para software existen licencias específicas de código, y las licencias CC no se recomiendan para programas. Además, los datos pueden estar sometidos a protección de datos personales, a consentimientos firmados por participantes o a acuerdos con comunidades. Una licencia abierta no anula esas obligaciones. Si el consentimiento prometió acceso restringido, no puedes publicar el fichero con CC0.
+No todo lo que sabes pertenece a la ficha. Los datos fiscales y bancarios, los correos personales, las direcciones particulares y las notas internas sobre personas no se copian a ningún canal. Los permisos se referencian con un identificador o nombre de archivo, no se pegan. Las opiniones sobre el libro no son metadatos.
 
-### Quién gestiona los permisos cuando pasan los años
+### Gestionar los conflictos entre fuentes
 
-Un artículo sigue circulando mucho después de que la autora cambie de correo, la revista cambie de editorial o la sociedad que la publicaba se fusione con otra. La licencia abierta resiste bien ese paso del tiempo, porque no depende de que nadie conteste una solicitud: los permisos ya están dados. Los permisos caso por caso, en cambio, se vuelven frágiles. Si un profesor quiere reproducir una figura de un artículo con todos los derechos reservados y no encuentra a quién escribir, lo normal es que renuncie.
+Los conflictos no son accidentes del proyecto: son su materia principal. Cada uno sigue el mismo tratamiento. Primero se describe sin juzgar: qué dice cada fuente, en qué documento y con qué fecha. Después se identifica quién tiene autoridad para decidir, que casi nunca es quien está cargando la ficha. Luego se resuelve y se anota la resolución junto al valor. Por último, se comprueba si el conflicto revela un problema en otro documento, como el contrato con el título antiguo.
 
-Para la revista, esto se traduce en una tarea concreta: conservar los acuerdos firmados, saber qué versión de la licencia se aplicó a cada artículo y registrar qué materiales quedaron excluidos. Cuando cambia la política, los artículos antiguos no cambian con ella. Un número de hace cinco años puede tener condiciones distintas del actual, y el equipo debe poder responder con seguridad cuál es cada una. Una hoja con identificador del artículo, licencia, exclusiones y ubicación del acuerdo firmado resuelve la mayoría de las consultas en minutos y protege a quien llegue después.
+Un registro de conflictos puede ser una pestaña de la hoja con cinco columnas: dato, fuente A, fuente B, decisión y responsable. Si el proyecto termina con esa pestaña vacía, desconfía: o las fuentes eran excepcionalmente limpias o no se compararon.
 
-### Preguntas frecuentes
+Hay conflictos que no se pueden resolver antes del envío. En ese caso decide qué canales dependen del dato. Si el dato afecta a la venta, como el precio o el territorio, no se envía ese canal. Si no lo afecta, como un nombre secundario de una función, puede enviarse con el campo omitido y la omisión anotada. Nunca se envía el valor «que parece más probable».
 
-**¿Puedo cambiar de licencia después?** Puedes ofrecer la obra bajo condiciones distintas en el futuro si eres titular y no has concedido exclusividad, pero no retirar las ya otorgadas a quienes las recibieron.
+### Las cuatro versiones como plantillas
 
-**¿Una revista puede usar CC BY y cobrar por el PDF impreso?** Sí, nada impide vender copias; otras personas también podrían hacerlo dentro de las condiciones.
+Cada versión es un archivo que se genera a partir de la ficha maestra. Para que puedas regenerarlas sin improvisar, escribe en su cabecera la versión de la maestra de la que salen y la fecha. Si corriges la maestra, cambia el número de versión, regenera las cuatro y deja constancia. Una versión por canal con la versión antigua en la cabecera se detecta de un vistazo.
 
-**¿Si pago el APC ya es mío todo?** No. El pago financia el proceso; lo que puedes hacer depende del acuerdo y de la licencia.
+La versión de **tienda** es la que verá quien compra: léela en voz alta y pregunta si alguien que no conoce el libro sabría qué es. La de **distribuidora** se lee como una tabla: cada casilla llena o justificada. La de **biblioteca** no lleva adjetivos. La de **archivo digital** está pensada para alguien que la consulte dentro de muchos años: incluye de qué edición es, qué formato se conserva, dónde está y con qué derechos, sin depender de que alguien recuerde el contexto.
 
-**¿Y la inteligencia artificial?** El uso de textos licenciados para entrenar o analizar sistemas se discute de forma activa en varios países, y la respuesta depende de la ley aplicable y de las condiciones de la licencia. No la des por resuelta.
+En las cuatro, marca lo que sea supuesto sobre el destino. Si no conoces los límites de la tienda, escribe «límite no consultado» en lugar de inventar un número de caracteres.
+
+### El archivo digital y la conservación
+
+El archivo digital es el canal que se olvida porque no vende nada. Sin embargo, es el que permite reconstruir el proyecto. Guarda el archivo final de interior y portada, la versión del EPUB que se distribuyó, los permisos, la ficha maestra y la lista firmada. Para cada archivo anota qué es, a qué versión corresponde y su fecha.
+
+Elige formatos que probablemente se puedan abrir en el futuro, conserva al menos dos copias en lugares distintos y comprueba de vez en cuando que abren. Un nombre de archivo como «final2_bueno» no informa; «cartas_desde_el_faro_epub_v1_2027-05» sí. La biblioteca nacional o el depósito legal de tu país pueden pedir ejemplares; no confundas tu archivo con esa obligación.
+
+### Cómo saber que el proyecto está terminado
+
+Fija antes de empezar las condiciones de cierre y no las ajustes al final. Son estas: la maestra no tiene campos sin estado; los cuatro canales se generaron desde la misma versión; la revisión por filas no muestra diferencias sin explicación; el cálculo de cada ISBN está documentado; la prueba del código de barras devuelve el número correcto; los pendientes tienen dueño y fecha; y la lista está firmada.
+
+Si una condición no se cumple, el proyecto no está incompleto por poco: está incompleto en algo concreto, y eso es lo que debes decir a quien lo recibe. Una entrega con la frase «faltan el peso definitivo y el documento de permiso; no publicar en la tienda hasta tener el segundo» es útil y honesta. Una entrega que calla y promete terminar mañana traslada el riesgo a quien no puede verlo.
 
 ## Ejemplo guiado
 
-### El acuerdo de Ximena
+### Cartas desde el faro, de principio a fin
 
-Este acuerdo es ficticio, escrito para la clase. No es un modelo y no debe copiarse.
+Todo lo que sigue es ficticio.
 
-> «1. La Autora concede a Cuadernos de Alfabetización una licencia exclusiva, mundial y por toda la duración de los derechos para publicar el Artículo en cualquier formato. 2. El Artículo se publicará bajo CC BY-NC-ND 4.0. 3. La Autora podrá depositar la versión aceptada en el repositorio de su institución doce meses después de la publicación. 4. La Autora garantiza que posee todos los permisos necesarios sobre materiales de terceros. 5. La Autora asumirá cualquier reclamación derivada del incumplimiento de la garantía anterior».
+**Paso 1, fuentes.** Portada v4, interior final, maqueta física, correo de permiso de la ilustradora, contrato de la autora, presupuesto de imprenta.
 
-**Paso 1: quién y qué.** Ximena es la autora de contacto de un artículo con una coautora, Ana Paz. El texto solo menciona a «la Autora». Anota la primera pregunta: ¿está habilitada para firmar por Ana? Si no lo consta, pedirá una firma de ambas o una autorización escrita.
+**Paso 2, ficha maestra (extracto).**
 
-**Paso 2: transferencia.** Licencia exclusiva, mundial, por toda la duración. Aunque no use la palabra cesión, mientras dure no puede autorizar a otra editorial a publicar el artículo. Si quería incluirlo en un volumen colectivo, necesitará permiso de la revista.
+| Campo | Valor | Origen | Estado |
+| --- | --- | --- | --- |
+| Título | Cartas desde el faro | Portada v4 | Verificado |
+| Autoría | Lucía Arbó; ordenada: Arbó, Lucía | Autora | Verificado |
+| Ilustración de cubierta | Noa Serrat | Correo de permiso | Pendiente de documento |
+| Edición | Primera, 2027 | Editorial | Verificado |
+| ISBN tapa | 9789569990045 | Asignación ficticia | Verificado |
+| ISBN EPUB | 9789569990052 | Asignación ficticia | Verificado |
+| Dimensiones | 210, 140, 18 mm | Maqueta | Verificado |
+| Peso | 310 g | Maqueta | Provisional |
+| Páginas | 256, todas las del interior | Archivo | Verificado |
+| Precio | 16, impuestos incluidos, moneda local | Editorial | Verificado y cambiante |
+| Publicación | 2027-05-10 | Calendario | Verificado y cambiante |
+| Territorio | País propio | Contratos | Verificado |
 
-**Paso 3: licencia pública.** CC BY-NC-ND. Cualquiera podrá compartir el artículo íntegro sin fines comerciales, con atribución. Nadie podrá distribuir una traducción sin permiso. Su financiadora pide «reutilización amplia»; Ximena busca el texto exacto de la política y comprueba que exige CC BY para artículos. Hay un conflicto entre el acuerdo y su obligación de financiación. No puede firmar así sin preguntar.
+**Paso 3, descripción.** Antes, el borrador de la editorial:
 
-**Paso 4: depósito.** Permite la versión aceptada a los doce meses. Si la financiadora pide acceso inmediato, el embargo tampoco encaja. Además, el texto no dice nada de la tesis. Ximena anota: «¿Puedo reproducir figuras propias en mi tesis? ¿Con qué atribución?».
+> «Una historia maravillosa que ningún joven puede perderse, llena de aventura y misterio».
 
-**Paso 5: garantías e indemnidad.** La cláusula 5 le pide asumir cualquier reclamación. No hay límite ni condición. Aunque ella haya pedido los permisos, quiere saber qué cubre. Esta es la cláusula que marca para consultar a la asesoría de su universidad.
+Después:
 
-**Paso 6: responder.** Redacta un correo breve: «Estimado equipo editorial: mi financiación exige publicar con CC BY y permitir el depósito sin embargo. ¿La revista ofrece esa modalidad? Además, somos dos autoras; adjunto la autorización de mi coautora. Sobre la cláusula 5, ¿podrían precisar su alcance? Mi universidad revisará el texto antes de la firma». Nota que no acusa a nadie: informa obligaciones y pide opciones.
+> «Cuando Bruno encuentra en el desván las cartas que su abuela envió desde un faro, decide averiguar por qué dejó de escribir. Una novela juvenil sobre la memoria familiar, narrada en alternancia entre las cartas y el presente. Incluye un mapa de la costa».
 
-**Antes y después.** Antes de este análisis, Ximena habría marcado la casilla «acepto». Después tiene tres preguntas concretas, una obligación que comprobar y una persona a quien acudir. Supongamos que la revista responde que ofrece CC BY con licencia no exclusiva para autores con financiación que lo exija. El nuevo aviso podría quedar así:
+Cada hecho está en el libro: el desván, las cartas, el faro, la alternancia, el mapa.
 
-> «© 2027 Ximena Robles y Ana Paz. Este artículo se distribuye con licencia Creative Commons Atribución 4.0 Internacional. La fotografía de la figura 2 procede del archivo ficticio de Río Claro, se reproduce con permiso y no está cubierta por esta licencia».
+**Paso 4, los cuatro canales.** Tienda: título, «Lucía Arbó», descripción completa, categoría de novela juvenil, siete palabras o frases de situación y tema, precio y fecha. Distribuidora: ISBN, tapa blanda, 210 por 140 por 18 mm, 310 g marcados como provisionales, 256 páginas, 16 con impuestos, publicación el 10 de mayo, estado próximo, disponibilidad aún no disponible. Biblioteca: título, «Lucía Arbó» con punto de acceso «Arbó, Lucía», primera edición, 2027, editorial Ventana Norte, 256 páginas, 21 cm, ISBN, materias «cartas», «familias», «faros», «novela juvenil», resumen sin elogios. Archivo digital: elementos Dublin Core con el ISBN del EPUB, idioma español, derechos y enlace interno al archivo conservado.
 
-El año es ilustrativo. Fíjate en que el aviso distingue la obra propia de lo ajeno.
+**Paso 5, comparación por filas.** La tienda dice «2027» y la biblioteca «2027»; la tienda dice 256 páginas para la tapa y ninguna para el EPUB, que no tiene páginas fijas: se declara así. La fila de ilustración muestra un problema: la tienda no la menciona, la biblioteca sí. No es contradicción, pero la ficha maestra tiene el permiso pendiente. Decisión: se envía el documento a la ilustradora y no se publica ningún canal hasta recibirlo.
+
+**Paso 6, accesibilidad del EPUB.** Índice correcto; mapa con descripción que nombra el faro, el puerto y su relación; las cartas marcadas como secciones; idioma declarado. No se hace evaluación de conformidad y el resumen lo dice.
+
+**Paso 7, revisión ajena.** Una compañera verifica ambos ISBN con fórmula, escanea la prueba del código de barras y pregunta de dónde sale «alternancia». Se le muestra la estructura de capítulos. Encuentra que la descripción corta dice «un verano» y el libro transcurre en otoño. Se corrige en la maestra y se regeneran los cuatro.
+
+**Paso 8, firma.** Lista con nombre, fecha y versión 1.0, con dos pendientes declarados: peso real tras la impresión y documento de permiso.
+
+El antes y el después del paquete es claro: de dos títulos, sin medidas y un permiso en un correo, a una fuente única, cuatro salidas y dos pendientes con dueño.
+
+### Qué pasa después de entregar
+
+La entrega no cierra el trabajo. Comprueba, unos días o semanas después, cómo muestra cada canal lo que enviaste, porque algunos modifican categorías, recortan descripciones o combinan tus datos con otros. En el caso, la tienda muestra una categoría más amplia que la solicitada y la distribuidora redondea las medidas. La primera merece una reclamación; la segunda, solo una nota en el mapeo.
+
+Cuando llegue el ejemplar impreso, pésalo y mídelo: si el peso real es 318 g y declaraste 310 g provisionales, actualiza la ficha, cambia el estado a verificado, sube la versión y regenera lo afectado. Cuando llegue el documento de permiso, archívalo y marca el pendiente como cerrado con su fecha. Un proyecto con pendientes es aceptable; un pendiente que nadie vuelve a mirar, no.
+
+### Caso corto: la firma que no se debía dar
+
+Un compañero quiere firmar la lista porque «solo faltan dos detalles». Uno es el peso provisional, declarado; el otro, que la descripción menciona un faro «restaurado» que el libro no describe como restaurado. El primero puede firmarse con su pendiente; el segundo no, porque es una afirmación sin respaldo en lo que se entrega. Se corrige la palabra, se regeneran las versiones y entonces se firma. La diferencia entre un pendiente y un error es que el pendiente está a la vista y no afirma nada falso.
 
 ## Práctica
 
-### Taller: cuadro de licencias y lectura de un acuerdo
+### Proyecto: tu ficha multicanal
 
-**Materiales.** La página oficial de las licencias de Creative Commons, un acuerdo de publicación o las condiciones para autores de una revista real de tu área (solo para lectura; no firmes nada), y un archivo de texto. Si no encuentras un acuerdo, usa el ficticio de arriba.
+**Materiales.** Un libro real propio o ficticio completo, con texto suficiente para describirlo; las plantillas de las clases anteriores; una hoja de cálculo; un generador de código de barras; una persona que revise.
 
-**Tiempo.** Unos 90 minutos.
+**Tiempo.** Entre 5 y 7 horas, repartidas en varias sesiones.
 
-1. **Cuadro (25 min).** En `cuadro-licencias.md` crea una tabla con las seis licencias y CC0 y cuatro columnas: qué permite, qué exige, qué prohíbe y para qué material la usarías. Escribe con tus palabras; no copies el resumen.
-2. **Prueba de casos (15 min).** Debajo del cuadro inventa cinco usos (traducir, vender en antología, proyectar en clase, redibujar una figura, incluir en un corpus de minería) y decide para cada licencia si el uso está permitido, prohibido o dudoso.
-3. **Lectura del acuerdo (30 min).** En `analisis-acuerdo.md`, copia cada cláusula resumida con tus palabras y clasifícala según las diez piezas de la lista. Marca las que faltan.
-4. **Obligaciones externas (10 min).** Anota la política de tu institución o financiador, con la fecha de consulta. Si no tienes, escribe una ficticia.
-5. **Carta de preguntas (10 min).** Redacta un correo de no más de ciento cincuenta palabras con las preguntas que quedaron abiertas.
+1. **Fuentes (45 min).** Inventario y conflictos.
+2. **Ficha maestra (90 min).** Con origen, estado, fecha y responsable por campo. `ficha-maestra.md`.
+3. **Identificadores (30 min).** Verificación del ISBN de cada formato, a mano y con fórmula; código de barras y prueba de lectura.
+4. **Cuatro versiones (90 min).** `canal-tienda.md`, `canal-distribuidor.md`, `canal-biblioteca.md`, `canal-archivo.md`.
+5. **Mapeo (45 min).** `mapeo.md` con transformaciones y pérdidas.
+6. **Revisión cruzada (45 min).** Por columnas, por filas, contra el libro y por otra persona.
+7. **Cierre (15 min).** `lista-verificacion.md` firmada y fechada.
 
-**Entregables:** `cuadro-licencias.md`, `analisis-acuerdo.md` y `preguntas-revista.md`.
+**Entregables.** Los siete archivos citados y una nota de media página con lo que quedó pendiente y por qué.
 
 ## Ejercicios
 
-### 1. Cesión o licencia
+### 1. Caza la contradicción
 
-Clasifica tres cláusulas inventadas: «transfiere todos los derechos patrimoniales», «autoriza sin exclusividad la primera publicación», «concede en exclusiva la publicación en formato digital durante tres años».
+Tienda: «256 páginas, 2.ª edición». Biblioteca: «primera edición, 2027». Maestra: primera edición.
 
-**Criterio:** cada clasificación indica qué puede seguir haciendo el autor. **Solución comentada:** la primera es una cesión, con efectos que dependen de la ley; la segunda deja libres casi todos los usos; la tercera bloquea el formato digital para terceros, pero no el impreso.
+**Criterio:** identificas el canal erróneo, la causa probable y el orden de corrección. **Pista:** primero la fuente, luego las salidas.
 
-### 2. Elegir con razones
+### 2. Verifica
 
-Una revista de historia local quiere que las escuelas reutilicen y traduzcan sus artículos, pero teme que una empresa los venda en un libro. Recomienda una licencia.
+Comprueba el dígito de control de 978956999005 y di cuál es.
 
-**Criterio:** la respuesta compara al menos dos opciones y nombra lo que se pierde. **Pista:** CC BY-NC-SA permite traducir, pero crea dudas sobre usos comerciales y restringe mezclas.
+**Criterio:** muestras las sumas de posiciones impares y pares. **Solución comentada:** impares 9, 8, 5, 9, 9, 0 suman 40; pares 7, 9, 6, 9, 0, 5 suman 36, por tres 108; total 148, resto 8, dígito 2. El número completo es 9789569990052.
 
-### 3. La figura prestada
+### 3. Recorta sin falsear
 
-Un artículo CC BY incluye un grabado reproducido con permiso de una biblioteca. Redacta el pie de figura y la nota de licencia.
+Reduce la descripción a 200 caracteres para un canal.
 
-**Criterio:** deja claro qué no cubre la licencia y quién autorizó. **Pista:** el permiso debe mencionarse sin prometer a terceros derechos que no tienes.
+**Criterio:** conserva el conflicto y el público y no añade hechos. **Pista:** quita adjetivos antes que datos.
 
-### 4. Coherencia de metadatos
+### 4. Pérdida o contradicción
 
-Te dan un PDF con «CC BY 4.0», una web con «todos los derechos reservados» y un XML sin permisos. Escribe el plan de corrección.
+La biblioteca no recibe el precio. Clasifica y justifica.
 
-**Criterio:** identifica cuál es la licencia correcta antes de corregir, comprueba el acuerdo firmado y documenta la fecha de cada cambio. **Solución comentada:** no se elige por mayoría; se vuelve al documento firmado y, si es contradictorio, se consulta a la autoría.
+**Criterio:** es una pérdida esperada, anotada en el mapeo. **Pista:** pregunta si algún dato de la biblioteca afirma algo incompatible con el precio.
 
-### 5. Datos con consentimiento
+### 5. Cambio tardío
 
-Una base de entrevistas se quiere publicar con CC0. El formulario prometía que solo investigadores accederían. Explica qué harías.
+La fecha se retrasa una semana. Describe los pasos y los archivos que cambian.
 
-**Criterio:** reconoce que el consentimiento limita la licencia y propone acceso restringido con documentación abierta. **Pista:** FAIR no exige apertura total.
-
-### 6. Carta de respuesta
-
-Recibes la petición de una profesora que quiere traducir un artículo CC BY-ND. Contesta como coordinación editorial.
-
-**Criterio:** indica quién puede autorizar, qué información se necesita y el plazo de respuesta, sin prometer lo que no depende de la revista.
+**Criterio:** maestra, regeneración, avisos, verificación y nueva firma. **Solución comentada:** el archivo digital quizá no cambie si no usa la fecha de publicación prevista; compruébalo en el mapeo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Está en internet, se puede usar» | Se confunde acceso con permiso | Busca la licencia; sin ella, pide autorización |
-| «Puse CC BY a la foto de otra persona» | Se cree que la licencia del artículo lo cubre todo | Excluye el material ajeno de forma visible |
-| Elegir NC sin pensar | Parece prudente | Escribe qué usos quieres impedir y cuáles se bloquean de paso |
-| Firmar una cesión cuando el financiador pide CC BY | No se leyeron ambas obligaciones | Compara política y acuerdo antes de firmar |
-| Atribución sin licencia ni cambios | Se cree que basta el nombre | Incluye título, autoría, fuente, licencia y modificaciones |
-| Aviso distinto en PDF y web | Producción sin control de metadatos | Define una fuente única y revisa cada salida |
-| Querer retirar la licencia | No se sabía que era irrevocable para copias ya obtenidas | Decide antes; después solo puedes cambiar ofertas futuras |
+| Cuatro versiones distintas del título | Se escribió cada canal por separado | Generar desde la maestra |
+| ISBN de un formato en otro | Copia de ficha | Revisar por filas y por formato |
+| Afirmaciones sin respaldo en la descripción | Texto escrito de memoria | Marcar cada hecho en el libro |
+| Peso estimado presentado como medido | No se registró el estado | Columna de estado en la maestra |
+| Accesibilidad declarada sin inspección | Se rellenó para completar | Declarar solo lo comprobado |
+| Firma sin versión | Cierre informal | Indicar versión y fecha revisadas |
 
-El error más costoso es firmar sin cotejar obligaciones. La cláusula puede parecer inofensiva y chocar con una condición de financiación que afecta a tu informe final o a tu siguiente convocatoria. El segundo es el más silencioso: la figura ajena bajo una licencia abierta. Quien reutiliza actuará de buena fe y el problema acabará volviendo a la revista y a ti.
+El más frecuente en proyectos integradores es la prisa por adaptar. Las cuatro versiones se escriben mientras la ficha maestra sigue incompleta, y cada una rellena los huecos a su manera. La cura es estricta: ningún canal se redacta hasta que la maestra tenga todos sus campos con estado.
+
+El más difícil de detectar es la contradicción implícita, por ejemplo una descripción que sugiere una edad y una categoría que sugiere otra. No lo encuentra ninguna fórmula; lo encuentra quien lee cada versión como destinatario.
 
 ## Autoevaluación
 
-**1. ¿Un artículo sin aviso de licencia es de dominio público?**
+**1. ¿Cuáles son las tres condiciones del criterio de aceptación?**
 
 <details><summary>Respuesta</summary>
 
-No. En general está protegido desde que se creó y sin permisos explícitos. Para reutilizarlo necesitas autorización o una excepción aplicable, cuyo alcance depende de la ley.
+Ningún campo contradice a otro, el ISBN y su código de barras son válidos y cada afirmación tiene respaldo.
 
 </details>
 
-**2. ¿Qué diferencia una licencia exclusiva de una no exclusiva para el autor?**
+**2. ¿Por qué verificar antes de adaptar?**
 
 <details><summary>Respuesta</summary>
 
-En la exclusiva, mientras dure, solo la otra parte puede ejercer lo licenciado; el autor sigue siendo titular, pero no puede autorizar a terceros en ese ámbito. En la no exclusiva, puede usar la obra y autorizar a otros.
+Porque un error copiado a cuatro destinos se corrige cuatro veces y puede quedar sin corregir en alguno.
 
 </details>
 
-**3. ¿Qué licencia permitiría traducir y vender la traducción, citando la autoría?**
+**3. ¿Qué diferencia hay entre una pérdida y una contradicción?**
 
 <details><summary>Respuesta</summary>
 
-CC BY. También CC BY-SA, con la obligación de publicar la traducción bajo la misma licencia o una compatible. Las variantes NC y ND lo impiden o lo condicionan.
+La pérdida omite un dato que el destino no admite; la contradicción afirma algo incompatible con la maestra.
 
 </details>
 
-**4. ¿Por qué ND no es lo mismo que «no se puede copiar»?**
+**4. ¿Necesita código de barras el EPUB?**
 
 <details><summary>Respuesta</summary>
 
-Porque permite copiar y distribuir la obra íntegra. Lo que impide es distribuir adaptaciones, como una traducción o una versión modificada, sin autorización.
+No para venderlo en una caja. Sí necesita su propio identificador cuando se distribuye como producto.
 
 </details>
 
-**5. ¿Qué es CC0 y en qué se diferencia de CC BY?**
+**5. ¿Qué haces con un permiso que solo consta en un correo?**
 
 <details><summary>Respuesta</summary>
 
-CC0 es una renuncia amplia a los derechos en lo que la ley permita, sin exigir atribución como condición legal. CC BY conserva los derechos y autoriza el uso con la condición de atribuir. Citar sigue siendo una norma académica con CC0.
+Anotarlo como pendiente de formalizar, comprobar su alcance y, si es necesario, pedir un documento antes de publicar, según lo aconseje quien conozca la ley aplicable.
 
 </details>
 
-**6. Tu acuerdo permite depositar la versión aceptada tras un embargo. ¿Puedes colgar el PDF maquetado de la revista hoy?**
+**6. ¿Para qué sirven las tres lecturas de revisión?**
 
 <details><summary>Respuesta</summary>
 
-No según esa cláusula: es otra versión y antes del plazo. Habría que mirar si una licencia pública o una política posterior lo permite.
+Por columnas comprueba la utilidad de cada canal, por filas la coherencia y contra el libro la verdad de las afirmaciones.
 
 </details>
 
-**7. ¿Qué harías antes de firmar una cláusula de indemnidad muy amplia?**
+**7. ¿Qué significa firmar la lista?**
 
 <details><summary>Respuesta</summary>
 
-Pedir a la revista que precise su alcance, revisar tus permisos y consultar a la asesoría jurídica o a la biblioteca de tu institución. No es una duda que resuelva una lectura sin formación legal.
-
-</details>
-
-**8. ¿Por qué conviene que la licencia esté en los metadatos?**
-
-<details><summary>Respuesta</summary>
-
-Porque los buscadores, repositorios y programas de minería la leen ahí. Si solo está dibujada en el PDF, la apertura pasa inadvertida y puede haber contradicciones entre copias.
+Que alguien responde, en una fecha y para una versión, de lo comprobado y de lo declarado pendiente.
 
 </details>
 
@@ -349,61 +371,84 @@ Porque los buscadores, repositorios y programas de minería la leen ahí. Si sol
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Titularidad | ownership | Condición de poder autorizar o prohibir usos de una obra. |
-| Cesión | assignment | Transferencia de facultades patrimoniales a otra parte. |
-| Licencia exclusiva | exclusive license | Permiso que solo la parte licenciada puede ejercer mientras dure. |
-| Licencia no exclusiva | non-exclusive license | Permiso que no impide otros permisos sobre la misma obra. |
-| Atribución | attribution | Reconocimiento de autoría, fuente, licencia y cambios. |
-| Adaptación | adaptation | Obra derivada con transformación de la original, como una traducción. |
-| Embargo | embargo | Plazo durante el cual no puede depositarse o difundirse una versión. |
-| Versión aceptada | accepted manuscript | Texto tras la revisión por pares, sin la maquetación editorial. |
-| Renuncia CC0 | CC0 waiver | Declaración que renuncia a derechos en la medida legalmente posible. |
+| Ficha maestra | master record | Fuente única con el valor vigente de cada dato. |
+| Canal | channel | Destino que recibe y usa los metadatos para un fin. |
+| Mapeo | mapping | Correspondencia entre campos de la ficha y de cada destino. |
+| Pérdida de mapeo | mapping loss | Dato que un destino no puede recibir. |
+| EAN-13 | EAN-13 | Símbolo de barras de trece dígitos con el que se codifica el ISBN. |
+| Zona de silencio | quiet zone | Margen en blanco que rodea el código de barras. |
+| Trazabilidad | traceability | Posibilidad de saber de dónde sale cada dato. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** el cuadro de licencias CC con condiciones y un acuerdo de publicación analizado (`cuadro-licencias.md`, `analisis-acuerdo.md`, `preguntas-revista.md`).
+El artefacto es la ficha maestra más cuatro versiones por canal, con lista de verificación firmada.
 
-**Lista de verificación**
+Lista de verificación:
 
-- El cuadro incluye las seis licencias y CC0, con lo que permite, exige y prohíbe cada una.
-- Hay cinco usos probados contra las licencias, con al menos un caso marcado como dudoso y explicado.
-- El análisis identifica titular, transferencia, licencia pública, depósito, garantías e indemnidad, o señala que faltan.
-- Las obligaciones externas llevan fecha de consulta.
-- Las preguntas son concretas y no afirman conclusiones legales.
+- La ficha maestra tiene origen y estado en cada campo.
+- El ISBN de cada formato está verificado y el código de barras se lee y coincide.
+- Las cuatro versiones no contradicen la maestra ni entre sí.
+- El mapeo declara transformaciones y pérdidas.
+- Cada afirmación descriptiva tiene respaldo en el libro o en un documento.
+- Los pendientes tienen responsable y fecha.
+- La lista está firmada, con fecha y versión.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Copia resúmenes, confunde acceso con licencia o no detecta las exclusividades. |
-| Suficiente | Cuadro correcto y acuerdo recorrido con preguntas razonables. |
-| Sólido | Detecta conflictos entre acuerdo y política, separa material de terceros y propone redacción de aviso coherente con metadatos. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Coherencia | Hay contradicciones | Ninguna entre canales | Además revisada por otra persona |
+| Identificadores | Sin verificar | ISBN y barras válidos | Cálculo documentado y prueba impresa |
+| Respaldo | Afirmaciones sueltas | Cada una con fuente | Trazabilidad completa y pendientes gestionados |
 
 ## Límites
 
-Esta clase no enseña derecho de autor de ningún país ni sustituye a un profesional. La titularidad en relaciones laborales, el alcance de las excepciones de cita, la validez de ciertas cesiones y los derechos morales cambian de un ordenamiento a otro; la profundización está en la parte sobre propiedad intelectual y derechos. Las políticas de financiadores, revistas y repositorios cambian con frecuencia y debes comprobarlas con fecha.
+El proyecto no reproduce los formatos exactos de ninguna empresa ni garantiza que un canal acepte las fichas sin cambios; cada uno tiene requisitos propios que conviene consultar, con su fecha. Los ISBN del ejemplo son ficticios y no deben usarse.
 
-En ética, abrir no es la única virtud: hay datos y obras de comunidades cuyo uso requiere consentimiento y respeto que una licencia no resuelve. En accesibilidad, una licencia permisiva facilita crear versiones accesibles, pero el aviso debe escribirse como texto, no solo como un logotipo, para que un lector de pantalla lo anuncie. Si usas inteligencia artificial para resumir un acuerdo, no le confíes la interpretación: puede omitir una condición. Declara su uso y contrasta cada afirmación con la cláusula original. No subas contratos con datos personales a servicios externos sin autorización.
+Los contratos, los permisos, la regulación de precios y la accesibilidad dependen de la ley aplicable; no es asesoría legal. Las especificaciones y listas de códigos cambian.
+
+Si usas inteligencia artificial para redactar descripciones o proponer materias, revisa cada dato contra el libro, no le pidas identificadores, precios ni fechas y declara su uso con la plantilla del repositorio. En accesibilidad, entrega tus archivos con encabezados y tablas simples. En derechos y privacidad, no incluyas en las versiones por canal documentos ni datos personales.
+
+### ¿Puedo usar un libro que no es mío?
+
+Para practicar, sí, si no publicas nada y citas la fuente, sin copiar su texto de contraportada. Para entregar a canales reales, solo libros sobre los que tengas derecho a decidir.
+
+### ¿Qué hago si el criterio no se cumple a tiempo?
+
+Declara qué falta y no envíes lo afectado. Un proyecto honesto con un pendiente claro es mejor que uno completo con un dato inventado.
+
+### ¿Cuánto detalle tiene que tener el mapeo?
+
+El suficiente para que otra persona regenere una versión sin preguntarte. Una tabla con campo de origen, campo de destino, regla y pérdida cubre casi todo. Añade un ejemplo de valor transformado cuando la regla no sea evidente, como el orden de un nombre o el redondeo de una medida, y la fecha en que consultaste las exigencias del destino cuando las conozcas.
+
+### ¿Y si el destinatario pide algo que la ficha no tiene?
+
+Es una señal para mejorar la ficha, no para inventar el valor en el canal. Añade el campo a la maestra, decide quién lo aporta, verifícalo y regenera. Si el dato no puede conseguirse a tiempo, contesta que falta y cuándo estará. Anota en el mapeo la exigencia nueva para que el siguiente libro la prevea desde el principio. Con dos o tres proyectos, la ficha habrá crecido con las preguntas reales de tus destinos y las sorpresas serán cada vez menos, que es la mejor medida de que la plantilla funciona.
+
+### ¿Puedo dar el proyecto por bueno si nadie más lo revisa?
+
+Puedes entregarlo declarando que no hubo revisión ajena. Deja pasar un día, revisa por filas contra el libro y apóyate en fórmulas para lo que puedan comprobar. La revisión propia encuentra menos, y decirlo ayuda a quien recibe a decidir cuánto mirar.
 
 ## Fuentes
 
-- Creative Commons, descripción de las licencias CC y sus condiciones. Respalda la lista de las seis licencias, los elementos y la versión 4.0. (oficial, consultada el 2026-12-26)
-- Creative Commons, textos legales de las licencias 4.0 y de CC0 1.0. Respalda la irrevocabilidad, la definición de uso no comercial y la renuncia. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Respalda la protección sin formalidades. (sugerida, no consultada en esta versión)
-- Jisc, Open policy finder. Respalda que sustituye a los servicios Sherpa y resume políticas de editoriales. (sugerida, no consultada en esta versión)
-- National Information Standards Organization, ANSI/NISO Z39.96, JATS. Respalda la zona de permisos del XML. (sugerida, no consultada en esta versión)
+- Agencia Internacional del ISBN, manual del usuario del ISBN. Qué respalda: un identificador por formato y la comprobación del dígito de control (sugerida, no consultada en esta versión).
+- GS1, especificaciones generales de GS1. Qué respalda: el símbolo EAN-13 y sus zonas de silencio (sugerida, no consultada en esta versión).
+- EDItEUR, especificación ONIX para libros y listas de códigos (https://ns.editeur.org/onix/en/65). Qué respalda: la disponibilidad y los datos de producto (oficial, consultada el 2026-12-26 la lista de disponibilidad).
+- Biblioteca del Congreso de Estados Unidos, MARC 21 Format for Bibliographic Data. Qué respalda: la versión para biblioteca (sugerida, no consultada en esta versión).
+- Dublin Core Metadata Initiative, conjunto de elementos Dublin Core. Qué respalda: la versión de archivo digital (sugerida, no consultada en esta versión).
+- W3C, EPUB Accessibility 1.1 (https://www.w3.org/TR/epub-a11y-11/). Qué respalda: la declaración de accesibilidad (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Esta clase completa lo que viste en Acceso abierto: vías, licencias y políticas y da base legal introductoria a Figuras, tablas y datos suplementarios y a Datos abiertos y reproducibilidad. La profundización está en Propiedad intelectual y derechos.
+El proyecto integra ISBN: estructura, asignación y errores, ISNI, GTIN y códigos de barras, Metadatos para librerías y distribuidores, Metadatos para bibliotecas, Dublin Core y esquemas simples, Metadatos de accesibilidad y de derechos y Gestión de metadatos a escala.
 
-La siguiente es Repositorios institucionales. Ya sabes qué versión puedes depositar y bajo qué condiciones; ahora verás dónde se deposita, con qué metadatos, qué identificador la hace estable y quién la conserva.
+El siguiente paso es Simulador: corregir un feed ONIX defectuoso. Has construido una ficha correcta; ahora recibirás un archivo con errores que otra persona cometió y tendrás que encontrarlos, explicar su efecto y corregirlos.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.20](../../28/20/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.22 →](../../28/22/README.md)**
+**[← Clase 28.20](../../28/20/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.22 →](../../28/22/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

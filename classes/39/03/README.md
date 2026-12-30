@@ -1,350 +1,351 @@
 <div align="center">
 
-# 📗 Clase 39.03 — Librerías: independientes, cadenas y online
+# 📗 Clase 39.03 — Gestión de portafolio de títulos y colecciones
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 3 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 3 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.02](../../39/02/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.04 →](../../39/04/README.md)**
+**[← Clase 39.02](../../39/02/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.04 →](../../39/04/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-Ya tienes el mapa de la cadena y sabes qué hace un distribuidor. En esta clase llegas al lugar donde el libro se encuentra con su comprador. Aunque la venta pase por un intermediario, quien decide si *Huertos en poco espacio* estará en una mesa, en un estante o solo en una base de datos es la librería. Conviene entender cómo piensa cada tipo de punto de venta, porque el mismo libro, con el mismo precio, necesita cosas distintas en cada uno.
+Ya tienes un mandato y una estrategia. En el plan editorial y de catálogo aprendiste a ordenar lo que se publicará: títulos, fechas, colecciones. Aquí miras el conjunto con otros ojos, como una **cartera**: un grupo de compromisos que consumen recursos, aportan cosas distintas y tienen riesgos distintos. Dirigir la cartera es decidir qué entra, qué se sostiene y qué sale.
 
-El caso es el de la editorial ficticia Faro Chico. Su comercial improvisado, Tomás Riquelme, que también hace la maquetación, va a visitar librerías por primera vez. Lleva ejemplares, una ficha y muchas dudas: cuánto descuento ofrecer, si dejar libros en consignación, qué decir en dos minutos y qué materiales pedirán. Los personajes y las librerías de la clase son inventados.
+El caso es Puerto Aldaba, editorial inventada. Tras elegir concentrarse en ensayo breve y mantener el libro práctico como fuente estable, Inés Barahona encuentra en el almacén y en las liquidaciones ciento cuarenta títulos vivos. Algunos venden poco y todos los meses; otros no venden nada desde hace dos años; una colección de viajes lleva cinco volúmenes y nadie recuerda por qué se abrió. Un libro de poemas de poca venta es el que más menciones ha dado a la casa. Todas las cifras del caso son ficticias.
 
-Vas a producir `fichas-librerias.md`: tres fichas de librerías, reales o verosímiles, una independiente, una cadena y una tienda en línea, con política de compra, descuento esperado y materiales requeridos. Si no puedes obtener una condición, anótala como desconocida y di cómo la averiguarías.
+El artefacto de la clase es `matriz-portafolio.md`: una tabla con cada título (o una muestra justificada de al menos treinta), su clasificación, la decisión propuesta y el criterio aplicado.
+
+Necesitas una lista de títulos con ventas de los últimos dos o tres años, devoluciones, existencias y, si puedes, contratos.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Comparar la forma de decidir y de vender de una librería independiente, una cadena y una tienda en línea.
-2. Explicar qué mira un librero para pedir un título y cuántos ejemplares.
-3. Preparar los materiales y la información que cada canal necesita.
-4. Reconocer los distintos niveles de visibilidad y lo que cuesta cada uno.
-5. Conducir una visita breve y respetuosa a una librería, y registrar lo acordado.
-6. Planificar cómo repartir el esfuerzo entre canales según el público del libro.
+1. Describir un catálogo como cartera con funciones distintas: fondo, novedad y apuesta.
+2. Calcular e interpretar indicadores básicos por título sin atribuirles lo que no miden.
+3. Clasificar títulos por aporte económico y cultural con criterios escritos de antemano.
+4. Elegir entre mantener, reimprimir, cambiar de formato, pasar a impresión bajo demanda y descatalogar.
+5. Decidir sobre el futuro de una colección completa, incluyendo sus compromisos.
+6. Equilibrar el riesgo de la cartera con un tope explícito de pérdida aceptable.
+7. Comunicar una descatalogación respetando contratos y personas.
 
 ## Por qué importa
 
-Una librería tiene un espacio limitado y recibe muchas más novedades de las que puede exhibir. Elegir es su oficio. Cada libro que pone en la mesa ocupa el sitio de otro y compromete dinero, tiempo de alguien y la confianza de su clientela. Cuando una editorial llega diciendo «este libro es muy bueno», el librero oye algo que ha oído muchas veces. Lo que necesita saber es para quién es, por qué se vendería en su tienda y qué pasa si no se vende.
+Un catálogo que solo crece acumula costos silenciosos: almacenamiento, capital inmovilizado, gestión de metadatos, atención a pedidos, liquidaciones de regalías, renovación de permisos. Un catálogo que solo recorta pierde memoria, lectores y autores. El equilibrio no sale solo.
 
-Para la editorial, entender esto ahorra frustración. No todas las librerías son tu cliente, y tratar de estar en todas suele producir muchos ejemplares colocados, pocas ventas y devoluciones. Es preferible estar bien en veinte lugares donde está tu lector que mal en doscientos.
+Además, los recursos de promoción y atención son finitos. Cada título que recibe tiempo se lo quita a otro. Sin una mirada de conjunto, el tiempo va a la novedad más reciente y el fondo que sostiene la casa se queda sin reposición justo cuando lo piden.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Selección | La librería filtra según su público y su espacio | Determina si el libro llega a existir para sus clientes |
-| Modalidad de compra | Firme, consignación u otras fórmulas | Decide quién arriesga y cuándo se cobra |
-| Exhibición | El lugar en la tienda cambia la probabilidad de verlo | La disponibilidad no es visibilidad |
-| Descuento | Margen que retiene quien vende | Condiciona el precio y el interés del canal |
-| Materiales | Datos, imagen y argumento para vender | Sin ellos el personal no puede recomendar |
+| Cartera | Conjunto de títulos con funciones y riesgos distintos | Evita juzgar cada libro aislado |
+| Fondo | Ventas sostenidas de libros ya publicados | Suele pagar buena parte de los gastos fijos |
+| Aporte cultural | Valor para la misión y la identidad | No todo se ve en el margen |
+| Apuesta | Riesgo alto con posible recompensa | Renueva el catálogo si está acotada |
+| Descatalogación | Retirar un título de la oferta activa | Libera recursos y exige cumplir obligaciones |
+| Colección | Serie con identidad y lectores propios | Cerrarla o abrirla tiene efectos en cadena |
 
 ## La idea, paso a paso
 
-### Qué hace una librería además de vender
+### El catálogo es una cartera
 
-Es tentador imaginar la librería como una estantería con caja. En realidad presta servicios que el precio incluye. **Selecciona**: decide qué entra y qué no, y con eso ahorra al lector un trabajo imposible. **Exhibe**: ordena, agrupa, pone de frente. **Recomienda**: una persona pregunta, escucha y ofrece. **Guarda y encarga**: pide lo que no tiene y avisa cuando llega. **Organiza**: presentaciones, clubes, talleres. Y **asume costos**: alquiler, sueldos, inventario y libros que se estropean por hojearlos.
+Una cartera es un conjunto en el que importa la combinación, no solo cada pieza. Un título de rentabilidad baja puede justificarse si atrae a autores que traen otros libros, si completa una colección o si cumple la misión de la casa. Uno muy rentable puede ser un problema si exige tanta atención que deja sin cuidado al resto.
 
-El descuento que retiene la librería paga todo eso. Cuando lo discutas, recuerda que no es una comisión por pasar una caja registradora. También puedes reconocer que no todos los puntos de venta prestan los mismos servicios, y que por eso las condiciones pueden variar.
+De esta idea se siguen dos reglas. La primera: no descatalogues ni apruebes mirando un solo número. La segunda: cada excepción debe decir qué aporta a la cartera y con qué prueba. Sin la segunda, la primera se convierte en una puerta para conservarlo todo.
 
-### La librería independiente
+El enfoque de cartera viene de la gestión de productos y de la inversión, y se aplica con prudencia. Un libro no es un activo intercambiable: tiene un autor, un contrato y una historia. La metáfora ayuda a ver el conjunto; no autoriza a tratar las obras como fichas.
 
-Llamamos **librería independiente** a la que no pertenece a una cadena y toma sus decisiones localmente. Suele ser pequeña o mediana, tener una personalidad reconocible y una relación cercana con su clientela. Quien compra es con frecuencia quien atiende o quien dirige. Esto tiene ventajas para una editorial pequeña: puedes hablar con la persona que decide, explicarle el libro y obtener una respuesta. También tiene límites: compra pocos ejemplares, dispone de poco espacio y poco tiempo, y puede preferir pagar solo lo vendido.
+### Tres funciones: fondo, novedad y apuesta
 
-¿Qué mira una librera al evaluar *Huertos*? Si su clientela se interesa por jardinería, hogar o vida sostenible; si ya tiene algo parecido y por qué el nuevo aportaría; si el precio está en línea con su sección; si el libro aguanta el manoseo; y si podrá reponerlo o devolverlo sin complicaciones. La autora local puede ser un argumento fuerte, sobre todo si está dispuesta a una actividad en la tienda.
+El **fondo** está formado por títulos publicados que siguen vendiendo sin mucha promoción. Sus ventas pueden ser modestas, pero son predecibles. La **novedad** es lo recién publicado, con una ventana de atención corta y costos concentrados. La **apuesta** es un proyecto cuyo resultado no se puede prever con base comparable: una autora debutante, un formato nuevo, un tema aún sin público probado.
 
-**Ejemplo.** Una librería de barrio inventada, La Ventana Verde, recibe la propuesta y pide cinco ejemplares en consignación, con revisión a los sesenta días. Cinco parecen pocos. Para ella es una prueba prudente, y para Faro Chico la oportunidad de medir. Si vende los cinco en un mes y pide diez, la relación habrá empezado sobre datos.
+La función no es una etiqueta permanente. Una apuesta que encuentra lectores se convierte en fondo. Un título de fondo cuyo tema caduca deja de serlo. Revisa la función cada año.
 
-### Las cadenas
+En Puerto Aldaba, un manual de huertos urbanos publicado hace seis años vende un goteo constante en primavera. No saldrá en ningún suplemento y es un sostén. Si se agota en marzo y nadie lo reimprime, la venta se pierde y quizá el lector busque otro.
 
-Una **cadena** opera varias tiendas bajo una misma dirección. La compra suele decidirse, al menos en parte, en una central: una persona o un equipo evalúa catálogos, decide qué entra, cuántos ejemplares y en qué tiendas. Las tiendas pueden tener más o menos autonomía para pedir o destacar.
+### Los datos que necesitas por título
 
-Para el proveedor esto cambia el juego. Una sola decisión puede colocar cientos de ejemplares, y una sola negativa cierra muchas puertas. Las cadenas suelen exigir procedimientos formales: alta como proveedor, información en formatos definidos, plazos de anuncio largos, condiciones de entrega precisas, a veces un distribuidor. Pueden ofrecer acciones de exhibición pagadas o condicionadas a descuentos mayores. El que un libro esté en la mesa de entrada puede reflejar una campaña comercial y no solo un juicio literario; conviene saberlo, y preguntar qué se paga, cuánto dura y cómo se medirá.
+Antes de clasificar, reúne para cada título: ventas netas (ventas menos devoluciones) por periodo, existencias, ritmo de venta, precio, margen de contribución, costo de almacenar y gestionar, regalías pendientes, fecha y vigencia del contrato y formatos disponibles.
 
-El riesgo específico es la **devolución concentrada**. Una cadena que pide mucho y no rota puede devolver mucho de una vez, con efecto directo en la caja de la editorial. Antes de celebrar un pedido grande, calcula qué pasaría si volviera la mitad.
+El **margen de contribución** es lo que queda de los ingresos de un título después de restar los costos que dependen de venderlo y producirlo, antes de repartir los gastos fijos. Sirve para saber qué aporta un título a sostener la estructura. No confundas margen con ganancia total de la editorial.
 
-### La tienda en línea
+La **cobertura de existencias** es cuántos meses durarían los ejemplares al ritmo de venta actual. Con quinientos ejemplares y una venta media de diez al mes (cifras inventadas), hay cincuenta meses. Eso sugiere que se imprimió de más o que la demanda cayó, pero el número no dice cuál de las dos.
 
-La **tienda en línea** puede ser la web de una librería física, una librería solo digital o una plataforma generalista. No tiene límite de estante: puede listar millones de títulos. Su problema es el contrario: la abundancia. El libro se descubre por búsqueda, por categorías, por recomendaciones automáticas o porque alguien llega con un enlace.
+Atención a las trampas de los datos. Las ventas enviadas a librerías no son ventas a lectores; pueden volver como devolución. Un cero puede deberse a que el libro estaba agotado y no a que nadie lo quería. Un pico puede venir de una adopción en un curso que no se repetirá. Antes de decidir, pregunta qué pasó.
 
-Aquí los **metadatos** hacen el trabajo del librero. Título, subtítulo, autora, materia, descripción, palabras clave, cubierta, formato, páginas, precio y disponibilidad deciden si el libro aparece y si convence. Un error en la materia puede mandar un manual de huertos a una sección de paisajismo profesional donde nadie lo busca. La clase Metadatos, identificadores y descubribilidad profundiza en ello.
+### Aporte económico
 
-La tienda en línea de una librería independiente es un caso intermedio: tiene el catálogo del distribuidor, a veces sin existencias, y la confianza de su clientela. Las plataformas donde pueden vender muchos vendedores se tratan en Comercio electrónico y marketplace, con sus reglas propias.
+El aporte económico combina margen, constancia y capital inmovilizado. Define categorías sencillas y criterios que puedas aplicar igual a todos. Por ejemplo, con umbrales inventados: aporte alto si el margen anual supera cierto monto y la cobertura es menor de dieciocho meses; bajo si el margen no cubre el costo de sostenerlo; medio en el resto.
 
-![Comparación de librería independiente, cadena y tienda en línea según quién decide, cómo se descubre el libro y qué piden al proveedor](../../../assets/diagramas/clases/39-03-1.svg)
+El costo de sostener merece atención porque se olvida. Incluye espacio, seguro, inventarios, actualización de datos en distribuidoras, respuestas a pedidos y la contabilidad de la liquidación. No siempre puedes medirlo con exactitud; una estimación razonada y declarada es mejor que suponer que es cero.
 
-La comparación resume quién decide en cada caso y cómo se descubre el libro. La consecuencia es que no sirve un único discurso: con la independiente se conversa, con la cadena se sigue un procedimiento y con la tienda en línea se cuidan datos. Es una simplificación. Hay cadenas con mucha autonomía local, independientes que compran casi todo por internet y tiendas en línea con recomendaciones hechas por personas.
+### Leer una serie de ventas
 
-### Cómo decide cuánto pedir
+Una sola cifra anual aplana historias muy distintas. Tres títulos pueden vender ciento veinte ejemplares en el año y merecer decisiones opuestas. El primero vende diez cada mes, sin sobresaltos: es fondo previsible y basta con no dejarlo agotar. El segundo vende cien en dos meses, cuando empieza un curso, y casi nada el resto: su reposición debe estar lista antes de esa fecha, y su futuro depende de que siga en el programa. El tercero vendió cien el mes en que su autora apareció en televisión y cinco al mes después: el total no anticipa nada del año próximo.
 
-Un librero estima la demanda con poca información. Mira ventas anteriores de libros parecidos, la trayectoria de la autora o del sello, la época del año, las apariciones en medios y su propio olfato. Después corrige con la prudencia que le imponen el espacio y el dinero.
+Mira por eso al menos tres periodos y, si puedes, la distribución por meses y por canal. La concentración en un solo cliente es una alerta aparte: un título que depende de una institución que compra cada año puede desaparecer con un cambio de presupuesto ajeno a ti. Anota ese riesgo en la ficha, aunque el número actual sea excelente.
 
-La cantidad que pide es una apuesta. Si pide de menos, pierde ventas y tiene que reponer; si pide de más, inmoviliza capital o devuelve. La modalidad cambia la apuesta: en consignación puede pedir más porque arriesga menos, y en firme pedirá con más cuidado. Tú no deberías empujar cantidades altas para celebrar una colocación que luego volverá. Una oferta honesta es «empecemos con seis y reviso con usted en un mes».
+Cuando un título es muy reciente no hay serie que leer. Compara con libros semejantes de tu catálogo, declarando en qué se parecen y en qué no, y evita elegir como referencia solo al que más vendió. La comparación es una estimación y se escribe como tal.
 
-Importa también la **rotación**, que es la velocidad con la que el stock se vende y se repone. Un libro que se vende despacio puede seguir siendo valioso para una librería especializada, y uno que no rota ocupa dinero. No hay una cifra buena universal.
+### Aporte cultural o estratégico
 
-### Las cuentas de la librería
+El aporte cultural o estratégico pregunta qué hace ese libro por la identidad, la misión, la relación con autoras o el lugar de la casa en su campo. Si no se define, se convierte en el refugio de cualquier favorito.
 
-Comprender cómo hace sus cuentas quien te compra evita peticiones absurdas. Tomemos un caso inventado. La Ventana Verde vende un ejemplar de *Huertos* a 15.000 u.m. con un descuento del 40 %: le quedan 6.000. Esa cifra no es ganancia. De ella salen el alquiler, los sueldos, la electricidad, las comisiones por cobrar con tarjeta, los libros dañados y el transporte de lo que devuelve.
+Usa criterios observables: encaja con el posicionamiento; lo piden bibliotecas, programas o investigadores; sostiene una colección reconocible; es la puerta a una relación con un autor; recupera una voz sin otras ediciones disponibles. Marca cada criterio con la evidencia que tienes. «Es importante» no es evidencia. «Lo citan en tres programas de curso que conocemos» sí.
 
-Ahora mira el espacio. Supón que la tienda dispone de una mesa en la que caben veinte pilas de libros. Si *Huertos* ocupa una durante un mes y vende tres ejemplares, esa pila produjo 18.000 u.m. de margen bruto. Si el libro que desplaza vendía ocho, el cambio fue malo para la librería aunque el tuyo sea mejor libro. Cuando una librera retira tu título de la mesa no está emitiendo un juicio sobre su calidad: está administrando metros.
+![Cuatro cuadrantes que cruzan aporte económico alto o bajo con aporte cultural alto o bajo para orientar decisiones sobre cada título](../../../assets/diagramas/clases/39-03-1.svg)
 
-El dinero inmovilizado es la tercera cuenta. Comprar en firme diez ejemplares a 9.000 cada uno son 90.000 u.m. que no estarán disponibles para otra cosa hasta que se vendan. Una librería pequeña compra cientos de títulos; multiplica. Por eso la consignación y las devoluciones existen y por eso un sello nuevo, sin historial, rara vez consigue compra firme de entrada.
+El cuadro cruza los dos aportes y sugiere una dirección para cada cuadrante, no una sentencia. Lo que sostiene es que un número bajo de ventas y una baja relevancia juntos justifican revisar, mientras que uno solo no basta. Deja de valer si los criterios se ajustan después para colocar un libro donde alguien quiere. Por eso se escriben antes y la clasificación la revisa más de una persona.
 
-La consecuencia práctica es que tu propuesta mejora cuando reduce alguna de las tres cargas. Puedes ofrecer entrega en pedidos pequeños sin mínimo, reposición rápida desde tu propia bodega, una fecha clara de revisión o una actividad que traiga público. Ninguna de esas cosas exige subir el descuento.
+### Las decisiones posibles
 
-### Novedad y fondo
+Con cada título puedes hacer varias cosas. **Mantener** y vigilar. **Reimprimir**, en tirada que cuadre con la cobertura. **Actualizar o hacer nueva edición** cuando el contenido envejeció y el tema sigue vivo. **Cambiar de formato**, por ejemplo una versión digital o de bolsillo. **Pasar a impresión bajo demanda**, que fabrica ejemplares según se piden, con costo por unidad mayor pero sin existencias grandes; sus condiciones dependen de cada proveedor y conviene verificarlas. **Descatalogar**, retirar de la oferta activa. Y **ceder o revertir derechos** según el contrato.
 
-Las librerías trabajan con dos tipos de libros que se comportan de manera distinta. La **novedad** acaba de publicarse, tiene un periodo breve de atención y compite con todas las otras novedades del mes. El **fondo** son los títulos anteriores que se siguen vendiendo, muchas veces despacio y de forma constante.
+Ninguna decisión es gratis. Una nueva edición pide trabajo de autor y editor y puede exigir renovar permisos. La impresión bajo demanda puede cambiar la calidad del papel o el acabado, y conviene revisar muestras. Descatalogar puede activar cláusulas de reversión.
 
-Un libro práctico como *Huertos* tiene vocación de fondo: la gente seguirá queriendo sembrar en balcones el año que viene. Esto cambia lo que conviene pedirle a la librería. En el lanzamiento, visibilidad; después, permanencia en la estantería y reposición cuando se venda. Si planificas solo el lanzamiento, el libro desaparecerá de la tienda al tercer mes aunque hubiera podido venderse durante años.
+### Reimprimir sin autoengaños
 
-Para sostener el fondo hacen falta motivos periódicos. El calendario ayuda: el comienzo de la temporada de siembra, las fechas de regalos, una feria local, el inicio de un taller. Una nota breve a tus librerías antes de cada momento, con una sugerencia concreta, es un trabajo pequeño que muchas editoriales olvidan. «En dos semanas empieza la temporada de siembra; les quedan dos ejemplares según nuestro registro, ¿reponemos?» es un mensaje útil, porque informa, propone y se puede contestar con un sí o un no.
+La reimpresión es una apuesta pequeña que se repite muchas veces. El error típico es pedir una tirada grande porque el costo por unidad baja. El ahorro unitario no compensa si los ejemplares quedan años en el almacén.
 
-### Cómo compran las librerías a través de un distribuidor
+Compara dos opciones con la venta esperada a doce meses, no con el costo unitario aislado. Ejemplo ficticio: venta esperada de trescientos ejemplares al año. Tirada de mil a un costo de dos unidades cada uno cuesta dos mil. Tirada de cuatrocientos a tres unidades cuesta mil doscientos. La segunda compromete menos caja y se puede repetir. La primera solo gana si la demanda se sostiene tres años, y eso es un supuesto que debes escribir.
 
-Muchas librerías no quieren tratar directamente con editoriales. Piden a través de su distribuidor, con una sola cuenta y un solo envío. En ese caso tu visita sigue siendo útil, pero con otro fin: das a conocer el libro y la librería lo pide por su canal habitual. Es importante que sepas decir por quién se consigue, con qué identificador y si hay existencias. Un librero interesado que no encuentra el título en el sistema de su proveedor rara vez insiste.
+### Descatalogar
 
-También puede ocurrir que la librería quiera comprarte directamente aunque tengas distribuidor exclusivo. Aceptar puede incumplir tu contrato. La respuesta correcta es derivar el pedido y avisar al distribuidor, o haber pactado antes las excepciones, como se vio en Distribuidores y mayoristas.
+**Descatalogar** es dejar de ofrecer un título como disponible. No borra la obra ni su historia, y debe hacerse con orden. Primero, revisa el contrato: plazos, avisos, derecho del autor a comprar ejemplares, reversión de derechos. Los efectos dependen del texto y de la ley aplicable; no es asesoría legal. Segundo, avisa al autor antes de que se entere por una librería. Tercero, decide qué pasa con las existencias: venta a precio reducido dentro de lo permitido, ofrecer al autor, donación, reciclaje. Cuarto, actualiza metadatos para que la distribuidora y las tiendas no sigan mostrando disponibilidad.
 
-### Actividades y colaboración
+La razón más fuerte para resistirse es afectiva. Un título querido tiene defensores, y a veces tienen razones buenas. Escúchalas y pídeles que las escriban con criterios. Si después sigue sin aportar ni en lo económico ni en lo cultural, mantenerlo es una decisión de afecto que consume recursos de otros libros. Puedes permitírtela como apuesta declarada con tope; no la disfraces de cálculo.
 
-Una presentación, un taller o una firma pueden mover más ejemplares que semanas en la estantería, siempre que alguien convoque. La sala vacía es el fracaso típico: la editorial confía en que la librería llame al público y la librería confía en que lo haga la editorial. Acordad por escrito quién difunde, con qué materiales y con cuánta anticipación, cuántos ejemplares habrá, quién cobra y qué se hace con los que sobren.
+### Dar nueva vida antes de retirar
 
-Para *Huertos*, un taller de una hora para sembrar hierbas en macetas reutilizadas tiene más sentido que una presentación formal: da una razón para ir a quien no conoce a la autora. Hay costos, como tierra, semillas y tiempo de Elisa, que deben anotarse. El resultado se mide con ejemplares vendidos ese día y en las semanas siguientes, sabiendo que no podrás separar con precisión qué venta se debió al taller.
+Entre reimprimir igual y descatalogar hay un camino intermedio que la cartera debe considerar: relanzar. Un ensayo de hace ocho años puede recuperar lectores con un prólogo que lo sitúe en el presente, una portada que dialogue con la colección actual, mejores metadatos o su inclusión en una selección temática para librerías. No todo relanzamiento requiere imprimir: a veces basta corregir la descripción y las materias con que las tiendas muestran el libro.
 
-### Registrar la relación
+El criterio para intentarlo es que exista un motivo externo y un lector identificable. «Es un buen libro y nadie lo vio» puede ser cierto, pero no explica qué cambiará ahora. Define cuánto gastarás, qué resultado esperas en qué plazo y qué harás si no llega. Un relanzamiento sin fecha de evaluación se convierte en una manera elegante de aplazar la decisión.
 
-Con tres librerías la memoria alcanza; con veinte, no. Una tabla simple resuelve: nombre, persona de contacto, fecha del último contacto, condiciones, ejemplares entregados, vendidos, devueltos y próxima acción. Guarda solo los datos personales necesarios y trátalos según la normativa de protección de datos que te corresponda. El registro permite además detectar patrones, por ejemplo que las tiendas con taller reponen más, o que un barrio concreto responde mejor. Son indicios, no pruebas, mientras las cantidades sean pequeñas.
+Cuida además el contenido. Si hay datos envejecidos o afirmaciones que ya no se sostienen, cambiar la portada no basta y puede engañar al comprador. Indica qué se actualizó, identifica la edición con claridad y revisa con el autor y el contrato qué cambios están permitidos.
 
-### Niveles de visibilidad
+### Colecciones: abrir, sostener, cerrar
 
-Estar «en librerías» puede significar cosas muy distintas. En el nivel más bajo, el libro figura en el sistema y se puede **encargar**. Más arriba, hay un ejemplar en la estantería, **de lomo**, y lo encuentra quien ya busca en esa sección. Más arriba, está **de frente** en una mesa o vitrina, donde lo ve quien no lo buscaba. Y en lo más alto, alguien lo **recomienda** a una persona concreta.
+Una **colección** es un conjunto con identidad común: tema, formato, diseño, promesa al lector. Se juzga como sistema. Un volumen débil puede sostenerse porque completa la serie, y la colección entera puede estar perdiendo aunque un volumen brille.
 
-![Capas anidadas de visibilidad de un libro en una librería, desde estar en catálogo hasta ser recomendado por una persona](../../../assets/diagramas/clases/39-03-3.svg)
+Para decidir pregunta: ¿sigue encajando en la estrategia?, ¿hay lectores que compran varios volúmenes?, ¿hay una persona que la cuide?, ¿existen propuestas para los próximos volúmenes? Una colección sin editor responsable se apaga sola. Si la cierras, decide si se terminan los compromisos firmados, si los volúmenes existentes continúan disponibles y cómo se explica a librerías y lectores.
 
-Las capas muestran que cada nivel incluye al anterior y agrega un costo en espacio o en atención. La conclusión útil es que puedes planificar hacia arriba: primero que se pueda pedir, luego que esté, luego que se vea y por último que alguien lo quiera recomendar. No es una escalera garantizada. Un libro puede saltar a la vitrina por una efeméride y bajar al mes siguiente, y la recomendación nace de que alguien lo conozca, no de un pedido comercial.
+Para abrir una colección, exige más: un posicionamiento, al menos tres títulos plausibles, un responsable, un criterio de éxito y una fecha para revisarlo.
 
-### Los materiales que cada canal necesita
+### Equilibrar el riesgo
 
-Un conjunto mínimo sirve a casi todos: **ficha del producto** con identificador, título, autora, sello, formato, medidas, páginas, peso, precio, fecha y materia; **cubierta** en buena resolución; **descripción** corta y larga; **argumento de venta** de dos o tres frases; datos de **distribución** y condiciones; y una **muestra** física o digital. Para la independiente suma la disposición de la autora a una actividad. Para la cadena, los formatos que exija su alta. Para la tienda en línea, palabras clave, categorías, muestra de páginas interiores y biografía breve.
+El riesgo de una cartera no es la suma de los riesgos individuales; depende de si fallan juntos. Si todas las novedades tratan la actualidad política, un cambio en la conversación pública las afecta a la vez. Diversifica en temas, autores y ritmos dentro de tu posicionamiento, sin volver a la dispersión.
 
-Un argumento de venta bueno dice para quién, qué resuelve y en qué se distingue, sin superlativos. Compara dos versiones para *Huertos*. «Un libro imprescindible y maravilloso para todos los amantes de las plantas». No dice nada comprobable ni a quién sirve. «Para quien tiene un balcón o una ventana y quiere comer algo que cultivó: calendario por estación y veinte fichas de plantas que caben en macetas». El segundo permite al librero imaginar a la persona.
+Fija un **tope de apuesta**: cuánto puedes perder en total en proyectos inciertos sin comprometer gastos fijos y obligaciones. Con cifras inventadas, si la caja permite perder quince mil al año, no apruebes cuatro apuestas de ocho mil. El tope protege las apuestas, porque permite aceptar que una falle sin juzgarla un desastre.
 
-### La visita
+![Tres capas anidadas: fondo estable como base, novedades de riesgo conocido encima y apuestas inciertas en el centro](../../../assets/diagramas/clases/39-03-3.svg)
 
-Antes de ir, mira la tienda. ¿Tiene sección de jardinería? ¿Qué hay en ella? ¿Qué tipo de público entra? Averigua quién compra y cuál es un buen momento; aparecer un sábado a la hora punta es una manera segura de caer mal. Si puedes, pide cita.
+Las capas muestran que las apuestas descansan sobre lo que sostiene la caja. Si la base se debilita, el margen de riesgo se reduce. La imagen no dice qué proporción es correcta: depende de la liquidez, del tamaño y de la misión. Tampoco implica que el fondo sea seguro para siempre; también se erosiona si nadie lo atiende.
 
-En la conversación, presenta el libro en un minuto, muestra un ejemplar, explica por qué crees que encaja con su clientela y pregunta cómo compran. Luego escucha. Muchas respuestas útiles aparecen cuando dejas de hablar: «los de este precio se mueven poco», «en otoño no se vende jardinería», «trabajamos solo con distribuidor». No discutas la primera negativa. Pregunta qué tendría que pasar para reconsiderarlo y anótalo.
+### La cartera también consume capacidad
 
-![Secuencia de cinco pasos desde conocer la librería hasta reponer: investigar, presentar, acordar condiciones, entregar y seguir las ventas](../../../assets/diagramas/clases/39-03-2.svg)
+La clasificación económica suele mirar dinero y olvidar horas. Un libro ilustrado con decenas de permisos puede tener buen margen y ocupar durante meses a las personas más escasas del equipo. Un ensayo de texto corrido deja menos por ejemplar y pasa por la casa sin atascos. Si dos propuestas aportan lo mismo y una exige el triple de trabajo de edición, no son equivalentes.
 
-La secuencia muestra que una venta a librería no termina en la entrega. Se ve que los dos últimos pasos suelen olvidarse: confirmar que la ficha está bien en su sistema y volver a preguntar. Cada paso puede fallar por separado, y el orden puede alterarse si es la librería quien te contacta porque un cliente pidió el libro.
+Añade a la matriz una estimación gruesa de esfuerzo: bajo, medio o alto para edición, diseño, producción y promoción. Con eso aparecen preguntas útiles. ¿Cuántas reediciones de esfuerzo alto caben en un año sin desplazar novedades? ¿Hay un título de fondo que pide una puesta al día tan costosa que equivale a un libro nuevo? ¿La persona imprescindible para una colección está también en otras dos?
 
-### El acuerdo por escrito
+El esfuerzo no se convierte en un nuevo eje que complique el cuadro. Actúa como filtro de realidad: después de decidir qué conviene a cada título, comprueba que la suma de las decisiones cabe en el año. Si no cabe, ordena por urgencia y por daño de esperar. Una ruptura de existencias con demanda segura pasa antes que una portada que podría mejorar. La planificación detallada de esas horas se hace en el calendario maestro; aquí basta con no aprobar una cartera imposible.
 
-Aunque sea pequeño, deja constancia: ejemplares entregados, fecha, modalidad, descuento, plazo de pago, plazo de revisión, condiciones de devolución y quién paga el transporte. Un correo resumen basta. Sin él, a los tres meses cada parte recuerda cosas distintas. Las obligaciones de facturación y documentos de entrega dependen de la normativa de cada país; no es asesoría legal ni contable.
+### Cuando un título cambia de función
 
-La clase Consignación, devolución y descuentos explica a fondo esas modalidades.
+El paso de apuesta a fondo merece reconocerse a tiempo, porque cambia el trabajo que el libro pide. Mientras es apuesta, se vigila la acogida, se ajusta la promoción y se decide con poca información. Cuando varios periodos muestran una venta estable y aparecen comparables propios, se puede planificar la reposición con menos incertidumbre y la campaña deja de ser necesaria. En su lugar aparece una vigilancia más callada: vigencia del contenido, fechas del contrato, disponibilidad en los canales.
 
-### Lo que una librería valora de un proveedor
+El recorrido inverso también ocurre y cuesta más verlo. Un título de fondo pierde ventas despacio, sin un mes dramático que obligue a mirar. Compara cada año con el anterior y con el promedio de tres. Si la caída se repite, pregunta si cambió el tema, si apareció una alternativa mejor o si simplemente dejó de estar visible. La respuesta decide entre relanzar, mantener sin reimprimir o preparar la salida, y es mucho más barata cuando todavía no hay un almacén lleno.
 
-Además del libro, la tienda evalúa cómo es trabajar contigo. Que lo anunciado llegue en la fecha, que las cantidades coincidan con el documento, que las cajas protejan las esquinas, que haya alguien que conteste cuando falta un ejemplar y que las condiciones no cambien sin aviso. Son detalles que no aparecen en ningún catálogo y que deciden si habrá un segundo pedido.
+### El ciclo de revisión
 
-Para una editorial pequeña esta es una ventaja posible frente a proveedores enormes: puede responder rápido, entregar en mano cuando la tienda está cerca y conocer a la persona por su nombre. La ventaja existe solo si se cumple. Prometer reposición en un día y tardar tres semanas cuesta más que no haber prometido nada. Fija plazos que puedas sostener incluso en la semana en que estás cerrando otro libro.
+Revisar una vez al año suele ser suficiente para la clasificación completa, con un seguimiento trimestral de los casos vigilados: agotados con demanda, existencias excesivas, colecciones en duda. Asigna responsable y conserva la clasificación del año anterior. Ver cómo se movió cada título enseña más que una foto.
 
-Conviene además preguntar cómo prefiere la tienda que la contactes. Algunas quieren un correo mensual con novedades, otras un mensaje breve y otras la visita en un día determinado. Respetar esa preferencia es una forma de cuidar su tiempo, que es tan escaso como su espacio.
+![Secuencia de cinco pasos: reunir datos, leer el contexto, clasificar, revisar obligaciones y decidir con fecha de revisión](../../../assets/diagramas/clases/39-03-2.svg)
 
-### Cuando la librería dice que no
+La secuencia ordena la revisión de un título y coloca las obligaciones antes de la decisión final. Así evitas anunciar una descatalogación que el contrato aún no permite o una reimpresión sin derechos vigentes. No es necesario que los ciento cuarenta títulos recorran los cinco pasos con igual detalle: los claramente sanos pasan rápido y el tiempo se concentra en los dudosos.
 
-Las razones habituales son el espacio, el perfil de la clientela, la falta de un distribuidor que simplifique la compra, el precio o la saturación de la materia. Algunas tienen arreglo y otras no. Un «no» por falta de proveedor se resuelve con distribución; un «no» porque su público no cultiva nada en balcones no se resuelve con insistencia. Respeta la selección: el criterio de la librería es precisamente lo que hace valiosa su mesa.
+### Datos que guían, no deciden
 
-También puedes ofrecer algo que sirva a la tienda aunque no compre de inmediato: un taller de siembra en macetas, una hoja de calendario para su mostrador, o simplemente avisar cuando aparezca una nota de prensa. Las relaciones se construyen en plazos largos.
+Los números ordenan la conversación y obligan a justificar excepciones. No saben qué quieres ser como editorial, ni si un libro llegará a lectores dentro de cinco años. Tampoco captan causas. Pide que cada decisión diga qué dato pesó, qué juicio pesó y qué haría cambiar de opinión.
 
-### Relación entre tu venta directa y las librerías
+Cuida el sesgo de confirmación: quien quiere conservar un libro buscará el dato favorable. Acordar los criterios antes y pedir una segunda lectura de los casos límite reduce el problema, aunque no lo elimina.
 
-Si vendes en tu web más barato que en la tienda, el librero puede sentirse usado como escaparate. El conflicto es real y conviene anticiparlo: fija el mismo precio, donde la ley no obligue ya a hacerlo, y diferencia la venta directa con otros incentivos o con servicios. En la clase Precios fijos y políticas de descuento verás que en algunos países la ley limita las rebajas.
+### Cuando las colecciones compiten entre sí
 
-Puedes además enviar lectores a las librerías: publicar en tu web dónde encontrar el libro. Cuesta poco y dice que ves a la tienda como socia.
+Dos colecciones pueden disputar el mismo lector, el mismo editor y las mismas semanas de producción. No se ve al mirar cada una por separado, porque las dos pueden tener buenos números. Se ve cuando anuncias tres novedades de ensayo en un mes y las librerías eligen una, o cuando el mismo diseñador tiene dos portadas urgentes. El análisis de cartera debe preguntar también por esas interferencias: coincidencia de fechas, de públicos, de autores y de recursos.
 
-### Elegir puntos de venta según el lector
+Una forma práctica es una tabla de doce meses con las salidas previstas y una columna de «comparte lector con». Si dos títulos del mismo mes responden a la misma pregunta, uno se desplaza o se piensa cómo venderlos juntos. La decisión sobre fechas pertenece a la planificación, pero la advertencia nace aquí, al mirar el conjunto.
 
-Vuelve al lector descrito en tu diagrama de la cadena. Para *Huertos*, además de librerías generales hay viveros, tiendas de productos para el hogar y ferias de barrio. No todos son librerías, y sus condiciones se negocian distinto: pueden no tener sistema de libros, ni personal que sepa recomendarlos. La regla práctica es preguntar si el comprador del libro entra allí y si alguien podrá cuidarlo. Un estante al sol en un vivero dañará cubiertas en pocas semanas.
+### Obras con derechos de terceros dentro del fondo
+
+El fondo esconde contratos que vencen. Un libro traducido depende de la licencia del original; uno ilustrado, de los derechos sobre las imágenes; una antología, de cada permiso. Un título que vende bien puede dejar de poder venderse dentro de ocho meses sin que nadie lo tenga anotado.
+
+Añade a la matriz la fecha del primer vencimiento de cada título y el aviso que exige. Cuando una renovación cueste más de lo que el título aporta, tienes un motivo de descatalogación que ningún indicador de ventas anticipaba. Cuando cueste poco y el libro sea central, renueva con tiempo. Vender ejemplares después de vencida una licencia puede tener consecuencias según el contrato y la ley aplicable, así que verifica con la persona responsable de derechos antes de decidir sobre las existencias.
+
+### Cómo registrar una decisión de cartera
+
+Cada fila debería poder leerse sola dentro de un año. Anota título, función actual, aporte económico y cultural con sus evidencias, decisión, motivo principal, responsable, plazo y señal de revisión. Evita abreviaturas que solo entiende quien las escribió. Si la decisión contradice lo que sugiere el cuadrante, escribe por qué: esa frase es la parte más valiosa del registro. Antes de cerrar, lee la columna de decisiones de arriba abajo y pregunta si el conjunto se parece a la editorial que describe tu estrategia. Puede ocurrir que cada fila tenga una justificación razonable y que, sumadas, conserven intactas las líneas que habías decidido abandonar. Esa revisión de conjunto es la razón de usar una cartera.
+
+Guarda también las decisiones de no hacer nada. «Se mantiene sin reimprimir hasta que las existencias bajen de cien» es una instrucción. Una fila vacía es un título que nadie ha mirado.
 
 ## Ejemplo guiado
 
-### Caso 1: tres fichas para Huertos
+### Caso 1: tres títulos de Puerto Aldaba
 
-Todo es ficticio, incluidos nombres y condiciones.
+Datos ficticios. Inés toma tres casos límite para probar sus criterios.
 
-**La Ventana Verde (independiente).** Decide la dueña. Compra en consignación a editoriales nuevas, con revisión a sesenta días; espera un descuento del 40 %; pide ficha de una página y un ejemplar de muestra. Visibilidad probable: estantería de jardinería y, si hay taller, mesa de entrada una semana.
+**El manual de huertos.** Venta neta anual de trescientos ejemplares, estable; existencias para tres meses; margen positivo; encaja como fondo práctico. Decisión: reimprimir cuatrocientos antes de febrero, delegada en producción. Criterio: venta estacional constante y ruptura inminente.
 
-**Librerías Andén (cadena, 14 tiendas).** Decide una central de compras. Exige alta de proveedor y trabaja con distribuidor; anuncio de novedades con tres meses; descuento esperado del 45 %; pide datos en planilla propia y cubierta en alta resolución. Visibilidad: estantería; mesa solo con campaña acordada.
+**La guía de una ciudad.** Venta neta que cae tres años seguidos, información de horarios y direcciones desactualizada, existencias para cuatro años. Aporte cultural bajo. Decisión: no actualizar; descatalogar tras revisar contrato, avisar a la autora y ofrecerle ejemplares. Criterio: contenido perecedero y recuperación improbable.
 
-**Página y Raíz (tienda en línea).** Decide una persona de catálogo con apoyo de datos. Compra bajo pedido al distribuidor y tiene existencias solo de lo que rota; descuento del 40 %; pide metadatos completos, muestra interior y palabras clave. Visibilidad: resultados de búsqueda en jardinería urbana.
+**El libro de poemas.** Venta neta de cuarenta ejemplares al año, existencias para seis, menciones en reseñas y pedidos de dos bibliotecas. Inés duda. Aporte económico bajo, cultural medio con evidencia. Decisión: mantener sin reimpresión hasta agotar, digitalizar para tener versión disponible si el contrato lo permite y revisar en dos años. La digitalización tiene costo y requiere verificar los derechos para ese formato.
 
-**Lectura de las fichas.** Tomás descubre que solo una de las tres permite decidir en una conversación. Para la cadena necesita distribuidor y tres meses de anticipación, así que la feria de primavera no le sirve como fecha de lanzamiento en Andén si imprime en agosto. Reordena el calendario: anunciar primero y negociar consignación local mientras tanto.
+El contraste muestra que «vende poco» no decide nada por sí solo: conduce a tres respuestas distintas según función, actualidad y aporte.
 
-### Caso 2: un minuto en la librería
+### Caso 2: cerrar la colección de viajes
 
-Guion ficticio de Tomás:
+Ficticio. La colección tiene cinco volúmenes, ningún editor asignado desde hace un año, dos contratos firmados para volúmenes futuros y ventas irregulares. No encaja con el posicionamiento.
 
-> «Soy de Faro Chico, una editorial pequeña de la ciudad. Publicamos *Huertos en poco espacio*, para quien tiene un balcón y quiere cultivar algo que se come. Trae un calendario por estación y veinte fichas de plantas. Vi que tienen una sección de jardinería con libros de paisajismo y pocos para quien empieza. ¿Cómo suelen probar un título nuevo?».
+Antes, el borrador de decisión decía: «Se cierra la colección por bajo rendimiento». No decía qué pasaba con los dos contratos ni con los libros en venta.
 
-La frase final es la más importante: pregunta por el procedimiento en vez de pedir una cantidad. La dueña responde que acepta cinco en consignación y que la última vez que un proveedor no volvió a preguntar, los libros se quedaron dos años. Tomás anota una fecha de seguimiento.
+Después: «Se cierra la colección a partir del próximo ejercicio. Los dos volúmenes contratados se publican como libros independientes si sus autores lo aceptan por escrito; de lo contrario, se negocia la resolución según el contrato con asesoría. Los cinco volúmenes publicados siguen disponibles mientras la cobertura sea menor de dieciocho meses y no se reimprimen. La gerencia informa a los autores antes del día quince; comercial, a la distribuidora después. Revisión en doce meses».
 
-**Antes y después.** Antes, Tomás pensaba dejar veinte ejemplares «para que se vean». Después deja cinco, con fecha de revisión, y gana la confianza de poder volver.
+La versión revisada nombra compromisos, personas, orden de aviso y condición de disponibilidad. El cierre de una colección es un proyecto, no una frase.
 
-### Caso 3: la ficha en la tienda en línea, antes y después
+### Caso 3: la reunión de revisión anual
 
-Este caso es ficticio. Tomás revisa cómo aparece *Huertos* en Página y Raíz tras la carga de datos.
+Ficticio. Inés lleva la matriz a una reunión con producción, comercial y finanzas. Ha enviado la tabla una semana antes y pide que cada objeción llegue con un dato o con un criterio de la lista.
 
-**Antes.**
+Comercial defiende la guía de la ciudad: una cadena sigue pidiéndola. Inés pregunta cuántos ejemplares y cuántos volvieron. La respuesta es que se devolvió la mayor parte del último pedido. La decisión se mantiene, y se añade avisar a la cadena antes de retirar la disponibilidad.
 
-> Título: HUERTOS EN POCO ESPACIO FARO CHICO. Autor: no indicado. Categoría: Paisajismo. Descripción: «Un libro sobre huertos». Imagen: portada recortada.
+Finanzas propone descatalogar el libro de poemas. Edición presenta los dos pedidos de bibliotecas y las reseñas. El desacuerdo es legítimo: hay evidencia de aporte cultural y evidencia de rendimiento bajo. Inés decide mantenerlo dentro de la bolsa de títulos de misión, que tiene un tope anual, y deja escrito el voto contrario de finanzas y la fecha de revisión.
 
-Los problemas son varios. El título incluye el sello y está en mayúsculas; falta la autora, así que no aparece al buscarla; la categoría es equivocada; la descripción repite el título y la imagen impide leer. La tienda no es responsable de todo: parte vino de una planilla incompleta.
-
-**Después.**
-
-> Título: Huertos en poco espacio. Autora: Elisa Mardones. Editorial: Faro Chico. Categoría: Jardinería y horticultura urbana. Descripción: «¿Tienes un balcón o una ventana con sol? Esta guía explica qué sembrar en cada estación, cómo elegir macetas y sustrato, y cómo cuidar veinte plantas comestibles». Datos: rústica, 160 páginas, medidas y peso. Imagen: cubierta completa y tres páginas interiores.
-
-**Lo que se hizo.** Tomás corrige la planilla maestra, la envía al distribuidor y a la tienda, y anota una fecha para comprobar que el cambio se publicó. Pide además que el nombre de la autora aparezca igual en todas partes, porque dos grafías distintas dividen los resultados.
-
-**Lo que no se hizo.** No promete que la nueva ficha venderá más. Sí puede comprobar que el libro aparece al buscar por autora y por «huerto en balcón», y esa es la prueba disponible. Si las visitas o las ventas cambian después, habrá que considerar otras causas, como la temporada o una mención en un medio, antes de atribuir el efecto a la ficha.
+Producción advierte algo que la matriz no recogía: tres reimpresiones propuestas caen en las mismas dos semanas que dos novedades. Se reordenan según la fecha de ruptura de cada una. El acta termina con una lista de doce acciones con responsable y plazo. El valor de la reunión no fue confirmar la tabla, sino descubrir lo que la tabla no podía saber.
 
 ## Práctica
 
-### Taller: tres fichas de librerías
+### Taller: tu matriz de portafolio
 
-**Materiales.** Un título real o simulado; acceso a las webs de librerías; si es posible, una visita o una llamada; una plantilla de ficha.
+**Materiales.** Lista de títulos con datos, contratos o resumen de sus plazos, estrategia de la clase anterior y una hoja de cálculo.
 
-**Tiempo.** Unos 120 minutos, más la visita.
+**Paso 1, 40 minutos.** Escribe en `criterios-portafolio.md` cómo se define cada aporte y función, con umbrales. Hazlo antes de mirar los casos queridos.
 
-1. **Lector (10 min).** Describe a quién buscas y dónde compra.
-2. **Selección (20 min).** Elige una independiente, una cadena y una tienda en línea donde ese lector tenga motivos para entrar.
-3. **Observación (30 min).** Para cada una anota sección, libros parecidos, rango de precios y formas visibles de destacar.
-4. **Condiciones (20 min).** Busca en su web cómo se presentan propuestas. Si no hay información, prepara la pregunta. No inventes descuentos: marca «supuesto».
-5. **Materiales (20 min).** Arma el paquete mínimo y lo que cada una añade.
-6. **Guion (10 min).** Escribe tu minuto de presentación y dos preguntas.
-7. **Seguimiento (10 min).** Pon fechas para volver a contactar.
+**Paso 2, 60 minutos.** Completa la tabla de datos para treinta títulos como mínimo. Marca los datos estimados.
 
-**Entregables.** `fichas-librerias.md` y `paquete-librero.md` con ficha del producto y argumento.
+**Paso 3, 45 minutos.** Clasifica cada título en función y cuadrante. Marca los casos dudosos.
 
-### Visita con respeto
+**Paso 4, 45 minutos.** Propón decisión y criterio para cada uno. Para descatalogaciones, anota obligaciones pendientes.
 
-Si vas en persona, pide permiso antes de fotografiar, no interrumpas la atención a clientes y agradece aunque la respuesta sea negativa. Anota lo que te digan como experiencia de esa tienda, con fecha.
+**Paso 5, 30 minutos.** Pide a otra persona que clasifique diez casos con tus criterios y compara. Las diferencias revelan criterios ambiguos.
+
+**Paso 6, 20 minutos.** Suma el riesgo de las apuestas y compáralo con la caja disponible.
+
+**Entregables.** `criterios-portafolio.md` y `matriz-portafolio.md`, con fecha y versión.
 
 ## Ejercicios
 
-### 1. Quién decide
+### 1. Función de cada título
 
-Para cinco librerías de tu entorno, di quién decide la compra y cómo lo averiguaste.
+Asigna fondo, novedad o apuesta a diez títulos. **Criterio de aceptación:** cada asignación cita un dato o antecedente. **Pista:** una apuesta no tiene comparables claros.
 
-**Criterio de aceptación:** una fuente por cada respuesta o «no confirmado». **Pista:** el personal de tienda suele saberlo si se pregunta bien.
+### 2. Cobertura
 
-### 2. Reescribe el argumento
+Calcula la cobertura de un título con ochocientos ejemplares y una venta media de veinte al mes. **Criterio:** resultado en meses y una interpretación con al menos dos causas posibles. **Solución comentada:** son cuarenta meses. Puede deberse a sobreimpresión o a caída de demanda; revisa la historia de ventas y las devoluciones antes de concluir.
 
-Mejora: «Una obra única que no puede faltar en ninguna biblioteca».
+### 3. Tirada prudente
 
-**Criterio:** dice para quién, qué resuelve y un rasgo comprobable. **Solución comentada:** «Para lectores de balcón que empiezan: veinte plantas en maceta con fecha de siembra por estación». Sin superlativos, con algo que se puede ver en el índice.
+Con venta esperada de doscientos al año, compara mil a un precio unitario bajo con trescientos a uno más alto. **Criterio:** compara caja comprometida y supuestos, no solo el costo unitario. **Pista:** ¿cuánto tardarías en vender mil?
 
-### 3. Cuántos pedir
+### 4. Criterio cultural con evidencia
 
-Una librería vendió 4, 6 y 3 ejemplares de libros de jardinería parecidos en sus primeros dos meses. ¿Cuántos propondrías y en qué modalidad?
+Toma un libro que defiendas y escribe tres criterios con su evidencia. **Criterio:** otra persona puede comprobar cada uno. **Solución comentada:** «me marcó» es respetable, pero no comprobable para la casa.
 
-**Criterio:** justificación con el rango y un plan de reposición. **Pista:** empieza cerca del promedio y revisa pronto.
+### 5. Plan de descatalogación
 
-### 4. Calendario de cadena
+Redacta los pasos para un título sin venta. **Criterio:** contrato, aviso al autor, existencias, metadatos y fecha. **Pista:** el orden importa.
 
-Una cadena exige anuncio noventa días antes. Quieres estar en tiendas el 1 de octubre. ¿Qué fechas límite fijas para ficha, cubierta, impresión y entrega?
+### 6. Cartera concentrada
 
-**Criterio:** fechas coherentes y con margen. **Solución:** anuncio a inicios de julio, cubierta y ficha cerradas antes, impresión recibida hacia mediados de septiembre; la holgura exacta depende de la imprenta y del distribuidor.
-
-### 5. Un no útil
-
-Una librera responde: «Ya tengo tres libros de huertos y no se mueven». Escribe tu respuesta.
-
-**Criterio:** acepta el dato, pregunta algo y ofrece una prueba de bajo riesgo o se retira con cortesía. **Pista:** pregunta qué les falta a esos tres.
+Tienes seis novedades sobre el mismo debate público. Propón un reequilibrio. **Criterio:** mantiene el posicionamiento y reduce el riesgo conjunto. **Solución comentada:** escalonar fechas, mezclar temas duraderos o temas vecinos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Muchos envíos y muchas devoluciones | Se empujó cantidad en lugar de probar | Empezar pequeño y reponer |
-| La librería no sabe de qué trata | Faltó argumento breve | Escribir para quién y qué resuelve |
-| Aparece con precio o portada equivocados | Ficha sin actualizar | Revisar su sistema tras la entrega |
-| Los libros desaparecen del radar | Sin fecha de seguimiento | Agendar al acordar |
-| La cadena rechaza por forma | No se cumplió su procedimiento | Pedir requisitos antes de ofrecer |
-| La tienda física se siente traicionada | Rebaja propia en la web | Alinear precios y comunicar dónde comprar |
+| Se descataloga por ventas del último año | Falta contexto y historia | Revisa varios periodos, rupturas y estacionalidad |
+| Nada se descataloga | «Cultural» sirve para todo | Criterios observables y tope para lo que no rinde |
+| Reimpresiones que se quedan en almacén | Se decide por costo unitario | Compara caja comprometida y venta esperada |
+| Colecciones zombis | Sin responsable ni propuestas | Asigna editor o cierra con plan |
+| El autor se entera por una tienda | Aviso tardío | Avisa antes y por escrito, según contrato |
+| Cartera muy expuesta a un tema | Se aprueban títulos de uno en uno | Revisa el conjunto y fija tope de apuesta |
+| Datos de envío tomados como venta | Se olvidan devoluciones | Usa ventas netas y marca las estimadas |
 
-El error más grave es tratar a todas las librerías como una sola cosa, porque produce a la vez materiales que no sirven, plazos imposibles y ofertas inadecuadas. El más frecuente es no volver. Una consignación sin seguimiento es, en la práctica, un préstamo sin fecha: nadie cuenta, nadie cobra y el libro envejece en un rincón.
+El error más costoso suele ser no decidir: el título sin salida sigue ocupando espacio y atención durante años. El más injusto, decidir sin avisar. Entre ambos está la práctica sana: decidir con criterios, escribir el motivo y hablar con las personas.
+
+Otro error frecuente es rehacer los criterios para rescatar un caso. Si un libro merece excepción, concédela a la vista, con su costo y su fecha de revisión, y deja los criterios como estaban.
 
 ## Autoevaluación
 
-**1. ¿Qué servicios paga el descuento de una librería?**
+1. ¿Por qué no basta el margen para decidir sobre un título?
 
 <details><summary>Respuesta</summary>
 
-Selección, exhibición, recomendación, atención, encargos, espacio y el riesgo y costo de tener inventario, según lo que cada tienda ofrezca.
+El título puede cumplir una función de conjunto: completar una colección, sostener relaciones o cumplir la misión. El margen informa el aporte económico, no esos otros.
 
 </details>
 
-**2. ¿Por qué un pedido grande de una cadena puede ser un riesgo?**
+2. ¿Qué diferencia hay entre venta enviada y venta neta?
 
 <details><summary>Respuesta</summary>
 
-Porque si no rota, puede devolverse de golpe y descontarse de una liquidación, afectando la caja. Conviene calcular un escenario de retorno alto.
+La venta neta resta las devoluciones. Lo enviado a librerías puede volver, así que no equivale a lectores que compraron.
 
 </details>
 
-**3. ¿Qué reemplaza a la recomendación personal en una tienda en línea?**
+3. Un título registra cero ventas en seis meses. ¿Qué compruebas antes de descatalogar?
 
 <details><summary>Respuesta</summary>
 
-En gran parte los metadatos, las categorías, las búsquedas y los sistemas de recomendación; por eso la ficha debe ser precisa. También puede haber reseñas y selecciones hechas por personas.
+Si estaba agotado o mal catalogado, si tiene estacionalidad, qué dicen periodos anteriores y qué obliga el contrato.
 
 </details>
 
-**4. ¿Por qué «está en librerías» es una frase ambigua?**
+4. ¿Cuándo conviene la impresión bajo demanda?
 
 <details><summary>Respuesta</summary>
 
-Puede significar que se puede encargar, que hay un ejemplar de lomo, que está en una mesa o que alguien lo recomienda. Son niveles con efectos muy distintos.
+Cuando la demanda es baja y persistente y el mayor costo unitario se compensa con no inmovilizar existencias, siempre que la calidad sea aceptable y los derechos lo permitan.
 
 </details>
 
-**5. ¿Qué harías antes de presentar un libro en una librería?**
+5. ¿Para qué sirve un tope de apuesta?
 
 <details><summary>Respuesta</summary>
 
-Observar su sección y su público, averiguar quién decide y cuándo conviene hablar, y preparar un argumento y los materiales mínimos.
+Limita la pérdida total posible en proyectos inciertos, protege gastos fijos y permite que un fracaso aislado no se trate como crisis.
 
 </details>
 
-**6. ¿Qué debe quedar por escrito tras una consignación?**
+6. ¿Qué exiges antes de abrir una colección?
 
 <details><summary>Respuesta</summary>
 
-Ejemplares, fecha, descuento, plazo de revisión y pago, devoluciones, transporte y contacto. Las obligaciones documentales dependen del país.
+Posicionamiento, varios títulos plausibles, editor responsable, criterio de éxito y fecha de revisión.
 
 </details>
 
-**7. Una librería rechaza el libro por saturación de la materia. ¿Qué haces?**
+7. ¿Cómo reduces el sesgo en la clasificación?
 
 <details><summary>Respuesta</summary>
 
-Aceptar su criterio, preguntar qué falta en lo que ya tiene, ofrecer una prueba pequeña si hay motivo y, si no, retirarte sin insistir y registrar la respuesta.
+Escribiendo criterios antes, pidiendo una segunda clasificación de los casos límite y registrando qué dato haría cambiar la decisión.
 
 </details>
 
@@ -352,72 +353,77 @@ Aceptar su criterio, preguntar qué falta en lo que ya tiene, ofrecer una prueba
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Librería independiente | independent bookshop | Tienda de libros que decide localmente y no pertenece a una cadena. |
-| Cadena | bookshop chain | Grupo de tiendas bajo una misma dirección, con compra total o parcialmente centralizada. |
-| Exhibición | display | Forma y lugar en que se muestra un producto. |
-| Rotación | stock turn | Velocidad con la que se venden y reponen las existencias. |
-| Ficha de producto | product information sheet | Documento con los datos necesarios para pedir y vender un título. |
-| Encargo | special order | Pedido de un libro que la tienda no tiene, hecho para un cliente. |
-| Colocación | placement | Cantidad enviada a puntos de venta antes de saber lo vendido. |
+| Cartera | portfolio | Conjunto de compromisos gestionados como un todo |
+| Fondo | backlist | Títulos publicados que siguen en venta |
+| Novedad | frontlist | Títulos recién publicados |
+| Ventas netas | net sales | Ventas menos devoluciones |
+| Margen de contribución | contribution margin | Ingreso menos costos variables atribuibles |
+| Cobertura de existencias | stock cover | Tiempo que duraría el inventario al ritmo actual |
+| Impresión bajo demanda | print on demand | Fabricación de ejemplares conforme se piden |
+| Descatalogar | take out of print | Retirar un título de la oferta activa |
+| Reversión de derechos | rights reversion | Retorno de derechos al titular según contrato |
+| Tope de apuesta | risk limit | Pérdida máxima aceptada en proyectos inciertos |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `fichas-librerias.md`: ficha de tres librerías con política de compra, descuento esperado y materiales requeridos.
+El artefacto es `matriz-portafolio.md`, con la clasificación de cada título, la decisión propuesta y el criterio aplicado, junto a `criterios-portafolio.md`.
 
 Lista de verificación:
 
-- Hay una independiente, una cadena y una tienda en línea.
-- Cada ficha indica quién decide, modalidad, descuento, materiales y plazos.
-- Cada dato tiene origen y fecha, o dice «supuesto» o «desconocido».
-- Se anota el nivel de visibilidad esperable.
-- Cada una tiene próximo paso y fecha.
-- El argumento de venta no usa superlativos sin apoyo.
+- Los criterios se escribieron antes de clasificar.
+- Cada título tiene función, aportes, decisión y motivo.
+- Los datos estimados están señalados.
+- Las descatalogaciones revisan contrato, avisos, existencias y metadatos.
+- Las colecciones se evalúan como conjunto.
+- La pérdida máxima de las apuestas está comparada con la caja.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Comparación | Fichas casi iguales | Diferencias de decisión y condiciones | Explica cómo cambia tu plan por ellas |
-| Datos | Inventados o sin fuente | Marcados y fechados | Contrastados con una conversación |
-| Materiales | Lista genérica | Ajustada a cada canal | Incluye el guion y una prueba del argumento |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Ordena por ventas sin criterios ni obligaciones |
+| Suficiente | Clasifica con dos aportes y decide con motivo |
+| Sólido | Además, contrasta con otra persona, revisa vencimientos, riesgo conjunto y fechas |
 
 ## Límites
 
-Las prácticas de las librerías varían mucho entre países, ciudades y tamaños. Los descuentos, plazos y nombres de esta clase son ficticios y no describen ningún mercado. Cada condición debe confirmarse con la tienda y verificarse vigente. La clase no cubre la gestión de una librería, que es un oficio propio.
+La matriz simplifica. Un libro puede tener varios aportes que no caben en dos ejes y las clasificaciones cambian con el tiempo. Los umbrales del caso son inventados. La descatalogación, la reversión y las ventas de saldo dependen del contrato y de la ley aplicable; esto no es asesoría legal. En algunos países el precio de venta está regulado y limita las ofertas, así que hay que verificar la norma vigente.
 
-Las reglas sobre precio, competencia, documentos de venta y protección de datos dependen de la ley aplicable; esto no es asesoría legal. En accesibilidad, considera si el espacio y los materiales permiten a distintas personas encontrar y usar el libro, y si existe edición en formatos accesibles. Si usas inteligencia artificial para redactar argumentos, comprueba que no atribuya al libro contenidos que no tiene y declara el uso.
+No cubre el cálculo detallado de punto de equilibrio ni el flujo de caja, que se trabajan en el bloque de la editorial como empresa. La IA puede ayudar a ordenar datos o redactar borradores; no le entregues contratos o cifras confidenciales sin autorización, comprueba los cálculos y declara el uso.
 
-### ¿Qué hago si no puedo visitar en persona?
+Piensa en los lectores que necesitan versiones accesibles: antes de retirar un formato, comprueba si es el único que algunas personas pueden leer.
 
-Un correo breve y bien dirigido puede abrir la puerta: asunto claro, el argumento en dos frases, la ficha adjunta o enlazada, el modo de conseguir el libro y una sola pregunta. Evita los envíos masivos con archivos pesados. Si no hay respuesta, un segundo mensaje pasado un tiempo razonable es correcto; insistir cada semana no lo es. También puedes pedir al distribuidor que presente el título, sabiendo que lo hará junto con muchos otros.
+### Preguntas frecuentes
 
-### ¿Debo pagar por estar en una mesa?
+**¿Cada cuánto reviso todo el catálogo?** Una vez al año suele bastar, con casos vigilados cada trimestre.
 
-Depende de la oferta y del objetivo. Si se paga, define cuánto, por cuánto tiempo, en qué tiendas y cómo medirás el efecto. Sin medición no sabrás si sirvió.
+**¿Qué pasa si el contrato no dice nada sobre descatalogar?** No supongas libertad total. Consulta a quien asesore en derecho y acuerda por escrito con el autor.
 
-### ¿Y si la librería no tiene sección de mi tema?
+**¿Los autores deben ver la matriz?** No en bruto. Contiene juicios sobre otros autores y cifras internas. A cada autor corresponde la información de su obra que fije el contrato y la norma aplicable, y una explicación respetuosa de las decisiones que le afectan. Escribe las observaciones de la matriz con el cuidado de quien sabe que podrían leerse algún día.
 
-Puedes proponer un lugar afín o una mesa temporal, pero pregunta antes. Un libro sin sección suele perderse en un estante que nadie revisa.
+**¿Qué hago si no tengo datos fiables?** Empieza por los veinte títulos con más existencias o más ventas, registra lo que sepas y marca lo que falta. Ordenar las liquidaciones y conciliarlas con el inventario puede ser la primera decisión de la cartera. Clasificar con cifras inventadas para completar la tabla es peor que dejar celdas vacías y visibles.
+
+**¿Sirve la matriz si la editorial tiene veinte títulos?** Sí, y se completa en una tarde. Con pocos libros cada decisión pesa más: una sola reimpresión excesiva puede inmovilizar la caja de un semestre. No necesitas umbrales complicados; basta con escribir qué función cumple cada título, qué harás con él y cuándo volverás a mirarlo.
 
 ## Fuentes
 
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: las funciones de ventas y la relación con minoristas (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: la importancia de las cadenas y de la visibilidad en tienda en el comercio del libro (sugerida, no consultada en esta versión).
-- CERLALC, publicaciones sobre librerías y circulación del libro en Iberoamérica. Qué respalda: contexto regional del canal librero (sugerida, no consultada en esta versión).
-- Cámara Chilena del Libro, información sectorial. Qué respalda: punto de partida para identificar librerías y gremios en Chile (sugerida, no consultada en esta versión).
-- EDItEUR, ONIX for Books, versión 3.1 con revisión 3.1.3. Qué respalda: la existencia de un estándar para enviar información de producto a minoristas (oficial, consultada el 2026-12-26).
+- Robert G. Cooper, Scott J. Edgett y Elko J. Kleinschmidt, *Portfolio Management for New Products*. Respalda la gestión de cartera con criterios y equilibrio de riesgo. (sugerida, no consultada en esta versión)
+- Thomas Woll, *Publishing for Profit*. Respalda el análisis económico de catálogo y fondo. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda las nociones de fondo, novedad y colecciones. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*. Respalda el contexto sobre fondo editorial y lógica de novedades. (sugerida, no consultada en esta versión)
+- EDItEUR, norma ONIX para información de libros. Respalda que el estado de disponibilidad se comunica mediante metadatos. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Cadena del libro: autor a lector y en Distribuidores y mayoristas, que explicaron cómo llegan los libros al punto de venta. Las tiendas en línea con vendedores múltiples se amplían en Comercio electrónico y marketplace, y la reacción del lector en plataforma en Reseñas, ranking y algoritmos.
+Se apoya en Plan editorial y de catálogo, en Gestión de inventario y devoluciones y en Catálogo: planificación y rotación. Las decisiones que alteran la estrategia vuelven a Estrategia editorial de tres a cinco años, y los metadatos de disponibilidad se tratan en Gobernanza de datos y metadatos en la organización.
 
-El siguiente paso es Consignación, devolución y descuentos. En tus fichas anotaste modalidades y porcentajes; ahora aprenderás qué hacen con el dinero y cómo estimar lo que volverá. Lleva `fichas-librerias.md`: cada ficha alimentará un escenario de ingresos.
+La cartera dice qué libros conviene sostener. Falta decidir cómo se aprueban los nuevos para que la elección no dependa de la voz más fuerte. Ese es el tema de Comité editorial: diseño, reglas y decisiones.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.02](../../39/02/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.04 →](../../39/04/README.md)**
+**[← Clase 39.02](../../39/02/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.04 →](../../39/04/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

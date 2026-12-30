@@ -406,12 +406,12 @@ Los nombres de variedades y las valoraciones sociales difieren entre comunidades
 
 ## Fuentes
 
-- John M. Lipski, *El español de América*, Cátedra. Qué respalda: la historia y los rasgos de las variedades americanas (sugerida, no consultada en esta versión).
-- Francisco Moreno Fernández, *La lengua española en su geografía*, Arco Libros. Qué respalda: la distribución geográfica de rasgos (sugerida, no consultada en esta versión).
-- Juan Antonio Frago Gracia, *Historia del español de América*, Gredos. Qué respalda: los orígenes peninsulares del español americano (sugerida, no consultada en esta versión).
-- Asociación de Academias de la Lengua Española, *Diccionario de americanismos*. Qué respalda: usos léxicos por país (oficial).
-- Real Academia Española y ASALE, *Diccionario panhispánico de dudas* y *Nueva gramática de la lengua española*. Qué respalda: variantes y usos cultos (oficial).
-- Andrés Bello, *Gramática de la lengua castellana destinada al uso de los americanos*, 1847. Qué respalda: la reflexión sobre la norma en América (sugerida, no consultada en esta versión).
+- John M. Lipski, *El español de América*, Cátedra. Qué respalda: la historia y los rasgos de las variedades americanas. (ficha confirmada: https://openlibrary.org/works/OL3941197W; consultada el 2026-12-27; contenido no consultado).
+- Francisco Moreno Fernández, *La lengua española en su geografía*, Arco Libros. Qué respalda: la distribución geográfica de rasgos. (ficha confirmada: https://openlibrary.org/works/OL17855550W; consultada el 2026-12-27; contenido no consultado).
+- Juan Antonio Frago Gracia, *Historia del español de América*, Gredos. Qué respalda: los orígenes peninsulares del español americano. (ficha confirmada: https://openlibrary.org/works/OL2876051W; consultada el 2026-12-27; contenido no consultado).
+- Asociación de Academias de la Lengua Española, *Diccionario de americanismos*. Qué respalda: usos léxicos por país. (oficial; ficha confirmada: https://www.asale.org/obras-academicas/diccionarios/diccionario-de-americanismos; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y ASALE, *Diccionario panhispánico de dudas* y *Nueva gramática de la lengua española*. Qué respalda: variantes y usos cultos. (oficial; ficha confirmada: https://www.rae.es/dpd/mismo , http://catalogue.bnf.fr/ark:/12148/cb42717071c; consultada el 2026-12-27; contenido no consultado; una entrada del Diccionario panhispánico y la ficha de la gramática).
+- Andrés Bello, *Gramática de la lengua castellana destinada al uso de los americanos*, 1847. Qué respalda: la reflexión sobre la norma en América. (ficha confirmada: https://openlibrary.org/works/OL38735807W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

@@ -1,354 +1,368 @@
 <div align="center">
 
-# 📗 Clase 31.16 — Traducción con IA: límites y revisión humana
+# 📗 Clase 31.16 — Preservación física: conservación y restauración
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 16 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 16 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.15](../../31/15/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.17 →](../../31/17/README.md)**
+**[← Clase 31.15](../../31/15/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.17 →](../../31/17/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-Traes de Traducción asistida (TAO) y memorias de traducción la distinción entre lo que alguien ya tradujo y lo que una máquina propone sin que nadie lo haya revisado. De Revisión de traducción y cotejo traes el método de comparar el original y la traducción en pasadas separadas y de clasificar errores por tipo y gravedad. De Traducir ficción, la idea de que la voz es un sistema. Esta clase junta esas tres cosas para una situación cada vez más habitual: recibes un borrador que suena bien y tienes que decidir si es verdad.
+En Archivística básica para editoriales decidiste qué documentos merecen guardarse y cuánto tiempo. Esa decisión no sirve de mucho si el papel se deshace, la tinta se borra o una tubería inunda el depósito. Esta clase se ocupa de la materia: los libros, carpetas, pruebas y fotografías que existen como objetos.
 
-El caso conductor es el de Sergio Olmos, personaje inventado. Sergio coordina una colección de divulgación. Un capítulo sobre abejas urbanas llega tarde y alguien propone pasarlo por un sistema de traducción automática y «repasarlo». Sergio lee el borrador en español: fluye, no tiene faltas y los términos parecen correctos. Lo aprueba. Una semana después, una apicultora escribe: el texto recomienda usar un insecticida justo cuando el original decía que jamás se usara. La negación se había perdido. Nada en el español lo delataba.
+Conviene recordar de Tipografía, diseño y producción física que un libro es una estructura de papel, hilo, cola, cartón y tintas, y que cada material envejece a su ritmo. No necesitas química avanzada ni herramientas especiales. Sí curiosidad para mirar de cerca y humildad para reconocer cuándo no debes tocar.
 
-Vas a producir dos archivos: `informe-posedicion.md`, con la revisión de un borrador automático y sus errores clasificados, y `declaracion-uso-ia.md`, con el registro de lo que hizo la herramienta y lo que hiciste tú.
+El caso es ficticio. Ediciones Marjal guarda en un sótano doscientos ejemplares de sus primeras ediciones, cajas de pruebas y un álbum de fotografías de presentaciones. Tras un invierno lluvioso, Nieves encuentra olor a moho, dos cajas con el fondo blando y algunas portadas pegadas entre sí. Quiere saber qué hacer primero y qué no hacer nunca.
+
+Vas a producir `plan-conservacion.md`: un plan de conservación preventiva de una colección pequeña, con riesgos identificados, medidas, responsables y calendario.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar, sin tecnicismos, por qué un sistema automático puede producir texto fluido y equivocado.
-2. Reconocer y clasificar los errores típicos: omisión, adición, inversión de sentido, terminología, registro y sesgo.
-3. Revisar un borrador con un método que no se deje guiar por la fluidez.
-4. Decidir cuándo no usar traducción automática, por el tipo de texto, el riesgo o la confidencialidad.
-5. Distinguir posedición ligera de completa y acordar cuál se pide.
-6. Declarar el uso de la IA de forma precisa y asumir la responsabilidad del resultado.
+1. Distinguir conservación preventiva, conservación curativa y restauración.
+2. Identificar los principales agentes de deterioro y reconocer sus señales en un objeto.
+3. Explicar por qué la estabilidad del ambiente importa más que un valor exacto aislado.
+4. Proponer medidas de almacenamiento, manipulación y envasado adecuadas a una colección pequeña.
+5. Priorizar riesgos con un criterio de probabilidad y gravedad.
+6. Decidir cuándo detenerte y llamar a un profesional, y registrar lo que ocurre.
 
 ## Por qué importa
 
-La traducción automática ofrece algo real: borradores rápidos, útiles para entender un texto y, en algunos casos, un punto de partida razonable. También introduce un riesgo nuevo: los errores dejaron de parecer errores. Las traducciones antiguas hechas por máquina se delataban por su torpeza; las actuales pueden ser elegantes y falsas. La atención que antes dedicabas a lo que suena mal hay que dedicarla ahora a lo que suena bien.
+El daño físico suele ser silencioso y acumulativo. Una ventana que da sol sobre el mismo estante durante años decolora los lomos sin que nadie note el cambio de un día a otro. Una pared fría condensa humedad y alimenta hongos detrás de una fila que nadie mueve. Cuando se descubre, parte del daño ya no tiene vuelta.
+
+Para una editorial, lo que se pierde puede ser el único testimonio de una edición, el original corregido por una autora o las pruebas de una fotografía con valor. Para una biblioteca, ejemplares que ya no se consiguen. Y la restauración, cuando es posible, es lenta y cara. Prevenir cuesta menos, porque actúa sobre muchos objetos a la vez.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Fluidez | El sistema produce texto probable | Puede no corresponder al original |
-| Omisión y adición | Desaparece o aparece contenido | Cambia lo que dice el libro |
-| Posedición | Revisión humana de la salida | Define la calidad que se entrega |
-| Confidencialidad | El texto viaja a un servicio | Contratos e inéditos en riesgo |
-| Declaración | Registro de qué hizo cada quien | Honestidad y responsabilidad |
+| Ambiente | Humedad, temperatura y luz aceleran reacciones | Determina la velocidad del deterioro |
+| Plagas y hongos | Se alimentan de celulosa, colas y suciedad | Un foco se extiende a otros objetos |
+| Manipulación | Golpes, grasa de las manos, apertura forzada | Es el daño más evitable |
+| Envasado | Cajas y fundas frenan polvo y cambios bruscos | Protege sin intervenir el objeto |
+| Emergencias | Agua y fuego actúan en minutos | Hay que decidir antes de que ocurra |
+| Intervención | Reparar cambia el objeto | No todo es reversible |
 
 ## La idea, paso a paso
 
-### Qué hace, en pocas palabras
+### Tres niveles de intervención
 
-Los sistemas actuales de traducción automática se basan en modelos entrenados con grandes cantidades de texto. Simplificando mucho, aprenden patrones: dada una secuencia en una lengua, producen la secuencia más probable en otra. Los modelos de lenguaje de propósito general también traducen y además siguen instrucciones sobre tono o glosario.
+La **conservación preventiva** actúa sobre el entorno y los hábitos para que el daño no se produzca o se frene: controlar humedad, filtrar luz, mejorar estanterías, enseñar a manipular. La **conservación curativa** actúa directamente sobre un objeto para detener un proceso activo, por ejemplo aislar y secar un volumen mojado o eliminar un foco de insectos. La **restauración** interviene para recuperar legibilidad, estabilidad o aspecto de un objeto ya dañado, como coser de nuevo un cuaderno.
 
-La consecuencia importante es que el objetivo del sistema no es «ser fiel» en el sentido en que tú lo entiendes. Produce un texto que encaje con lo que ha visto. A menudo eso coincide con una buena traducción. Cuando el original es ambiguo, raro, irónico o contradice lo esperable, el sistema puede inclinarse hacia lo esperable. Así se explica que una frase sorprendente en el original se convierta en una frase normal en la traducción.
+La frontera entre las tres no es perfecta, pero el orden de prioridad sí es claro: primero prevenir, después detener lo que avanza y solo entonces reparar. Restaurar un libro y devolverlo a la misma pared húmeda es trabajo perdido.
 
-No hace falta saber más de su funcionamiento para revisar bien. Hace falta recordar que no comprende tu libro como una lectora y que su seguridad aparente no es una señal de acierto.
+**Contraejemplo.** Alguien pega con cinta adhesiva transparente las páginas rotas de un catálogo antiguo. Parece reparación. Con el tiempo el adhesivo amarillea, migra al papel y deja una huella difícil de retirar. La intervención empeoró lo que pretendía arreglar.
 
-### Por qué los errores se agrupan donde no miras
+### Por qué envejece el papel
 
-Conviene anticipar en qué lugares el sistema tiene más probabilidades de fallar, porque eso dirige la atención. El primero son las frases que niegan, exceptúan o condicionan: «salvo», «a menos que», «ni siquiera», «solo si». El segundo, las que dependen de algo dicho antes, como un pronombre cuyo referente está tres párrafos atrás. El tercero, las ironías, donde lo que se dice es lo contrario de lo que se quiere decir y el sistema tiende a tomarlo al pie de la letra. El cuarto, los nombres propios que parecen palabras comunes y las palabras comunes que parecen nombres. El quinto, los formatos: listas, tablas, notas y leyendas, donde el texto llega en trozos sin contexto.
+El papel es, en esencia, una red de fibras de celulosa. Con el tiempo esas cadenas se rompen y las hojas pierden resistencia, se vuelven quebradizas y amarillean. El proceso se acelera con calor, humedad, acidez y luz. Muchos papeles fabricados desde mediados del siglo XIX a partir de pasta de madera poco purificada contienen sustancias que favorecen la acidificación; por eso un periódico se amarillea tan rápido y algunos libros de bolsillo se rompen al pasar la página.
 
-También fallan los lugares donde el original está mal escrito o es ambiguo. Una persona que traduce pregunta; un sistema elige una lectura y la presenta sin avisar. Por eso una traducción automática puede esconder un defecto del original que habría valido la pena resolver antes de publicar en cualquier idioma. Cuando encuentres una frase que no sabes interpretar, no confíes en que la máquina la entendió: pregunta a la autora.
+No todos los papeles de una época se comportan igual, y no conviene deducir la calidad solo por la fecha. Se mira el objeto: color, fragilidad, olor, manchas. Un papel fabricado sin acidez y con reserva alcalina envejece mejor, razón por la que hoy se especifican papeles permanentes para obras que deben durar. La norma ISO 9706 define requisitos para papel permanente de documentos.
 
-Otra zona delicada son las variedades. El sistema puede mezclar formas de distintos países dentro del mismo párrafo, sobre todo en textos largos. Un lector de México encontrará «coger» o «zumo» y sabrá que algo no encaja. Fija la variedad al principio y búscala al final con una lista de palabras que delatan la mezcla.
+Las tintas y las encuadernaciones tienen su propia historia. Las tintas solubles en agua se corren al mojarse; algunas colas se vuelven rígidas y se desprenden; las fotografías tienen capas que se pegan entre sí con la humedad; los plásticos inadecuados liberan sustancias o retienen humedad.
 
-### Las familias de error
+### Los agentes de deterioro
 
-**Omisión.** Desaparece una frase, una cláusula o una palabra. Las negaciones y las excepciones son víctimas especialmente dañinas, porque al quitarlas la frase sigue siendo gramatical.
+Conviene pensar en causas y no en síntomas. Las principales son:
 
-**Adición.** Aparece contenido que no está en el original: una explicación, un adjetivo, una cifra. En los modelos generativos, lo inventado puede sonar muy plausible.
+**Humedad.** Demasiada alta favorece moho, insectos y corrosión; los cambios bruscos hacen que el papel se hinche y se contraiga, con ondulaciones y tensiones en la encuadernación; demasiado baja vuelve quebradizos algunos materiales.
 
-**Inversión o cambio de sentido.** «No deje de regar» se vuelve «no riegue»; «salvo» se vuelve «incluido»; «aumentó en un tercio» se vuelve «aumentó hasta un tercio».
+**Temperatura.** El calor acelera las reacciones químicas. Además, los cambios de temperatura modifican la humedad relativa y pueden producir condensación sobre superficies frías.
 
-**Terminología.** El mismo término se traduce de tres maneras o se elige la acepción de otro dominio.
+**Luz.** La luz visible y la ultravioleta decoloran tintas y debilitan fibras. El daño es acumulativo: poca intensidad durante mucho tiempo suma tanto como mucha en poco tiempo, y no se revierte.
 
-**Referencia y concordancia.** Un pronombre se asigna a la persona equivocada; el género de un personaje cambia de un párrafo a otro.
+**Contaminantes y polvo.** El polvo es abrasivo, retiene humedad y alimenta microorganismos. Ciertos gases del aire urbano y los vapores de materiales cercanos, como algunas maderas o pinturas, aceleran el deterioro.
 
-**Registro y voz.** Una narradora coloquial suena a informe; un personaje habla como otro.
+**Plagas.** Pececillos de plata, escarabajos de la madera, polillas, cucarachas y roedores comen papel, colas y tela. Dejan galerías, excrementos y bordes roídos.
 
-**Sesgo.** El sistema resuelve ambigüedades con estereotipos: atribuye género a profesiones o adjetivos sin base en el original.
+**Agua y fuego.** Actúan en minutos y son las pérdidas más graves.
 
-**Cifras, nombres y formato.** Cambian separadores, unidades, fechas o nombres propios, o se rompen etiquetas.
+**Personas.** Tirar de la cabeza del lomo para sacar un libro, forzar la apertura de un volumen, comer cerca, subrayar, apilar sin apoyo. También el robo y la pérdida.
 
-### Listas, tablas y notas: el terreno más frágil
+### Estabilidad antes que precisión
 
-Las listas y las tablas merecen una revisión propia. Llegan al sistema como fragmentos sin verbo ni contexto, y una palabra aislada puede traducirse con cualquiera de sus sentidos. En una tabla de tareas del huerto, «seed» puede ser semilla o sembrar; en una columna de materiales, «can» puede ser lata, regadera o el verbo poder. Además, una fila puede perderse al exportar o desplazarse respecto a su encabezado. Revisa las tablas comparando celda por celda contra el original, con la tabla completa a la vista, y comprueba que el número de filas coincida. En las notas al pie, verifica que cada llamada siga unida a su nota y que las referencias bibliográficas no hayan sido «traducidas»: los títulos de las obras citadas se conservan o se sustituyen por su edición publicada, nunca por una versión inventada.
+Es habitual leer intervalos recomendados de temperatura y humedad. Sirven de orientación, pero los valores concretos dependen del tipo de material, del clima y de los recursos, y distintas instituciones no coinciden en todo. Lo que sí es sólido es la lógica: más fresco envejece más lento, la humedad muy alta es peligrosa porque favorece el moho y las oscilaciones rápidas dañan.
 
-### La fluidez engaña
+Por eso, si no puedes controlar todo con equipos, busca estabilidad. Un cuarto interior sin ventanas directas suele ser mejor que un desván o un sótano. Colocar un termohigrómetro y anotar lecturas durante unas semanas te dice más que cualquier suposición. Si la humedad sube cada vez que llueve, el problema está en el edificio y no se resolverá moviendo cajas. La norma ISO 11799 trata las condiciones de almacenamiento para materiales de archivo y biblioteca, incluida la construcción de depósitos, y conviene consultarla si vas a adaptar un local con seriedad.
 
-El lector juzga la calidad de una traducción por cómo se lee. Con la salida automática, ese juicio falla. Puedes tener un texto impecable que dice lo contrario. Por eso el método de revisión debe comparar contenido antes de juzgar estilo.
+### Las barreras
 
-![Cuatro cuadrantes que cruzan si el error se nota o no con si su consecuencia es leve o grave, para priorizar la revisión](../../../assets/diagramas/clases/31-16-2.svg)
+![Cinco niveles de protección anidados: edificio, sala, estantería, caja o funda y el propio objeto](../../../assets/diagramas/clases/31-16-1.svg)
 
-La matriz ordena el esfuerzo. Lo visible se corrige casi solo. Lo invisible y grave exige cotejo sistemático, porque no hay señal en el texto de llegada. La categoría invisible y leve es traicionera a largo plazo: matices aplanados en doscientas páginas producen un libro sin voz. La matriz no sustituye el juicio sobre qué es grave: en una receta o un manual, una cifra lo es; en una novela, puede serlo una ironía.
+Las capas de la figura muestran que el objeto está protegido por varios niveles y que un fallo en los exteriores anula el cuidado de los interiores. La conclusión que sostiene es que las medidas más baratas suelen estar en las capas exteriores: limpiar un canalón, separar las cajas del suelo, cerrar una persiana. La figura deja de valer si se cree que más capas siempre protegen más: una caja cerrada con un objeto húmedo dentro atrapa el problema.
 
-Un ejercicio mental útil: lee el borrador sin el original y apunta lo que te genera confianza. Luego coteja. Verás que la confianza no predecía los errores.
+### Leer un libro como estructura
 
-### El anclaje: lo que te hace la primera versión
+Para saber dónde se rompe un libro conviene mirarlo como una máquina pequeña. Los pliegos se cosen o se pegan formando el bloque de texto; el bloque se une a las tapas mediante guardas, refuerzos y adhesivos; el lomo trabaja cada vez que se abre. Los puntos que sufren son previsibles: la articulación entre tapa y lomo, la cabeza del lomo cuando alguien tira de ella y las primeras y últimas hojas, que acompañan el movimiento de las tapas.
 
-Hay un efecto psicológico que todo quien revisa conoce aunque no lo nombre. La primera formulación que lees tiende a quedarse. Si el borrador dice «el jardinero revisó los cuadros», cuesta imaginar «al revisar los cuadros, anotó todo» porque la estructura del borrador ya ocupa el espacio. A esto se le puede llamar anclaje. Lo que produce son traducciones correctas y monótonas, con la sintaxis de la primera propuesta, aunque cada palabra esté bien cambiada.
+La encuadernación en rústica fresada, con hojas sueltas pegadas por el lomo, es barata y vulnerable a la apertura forzada y al calor, que ablanda o endurece la cola según su composición. La cosida resiste mejor los usos repetidos. Esto no significa que un libro cosido sea indestructible ni que uno fresado esté condenado, sino que el modo de manipular y almacenar debe adaptarse a la estructura que tienes delante. Cuando tú produces un libro que debe durar, puedes pensar en ello desde el pliego de condiciones: cosido, papel con reserva alcalina y una cubierta que aguante.
 
-Hay formas de contrarrestarlo. Lee el original antes que el borrador en los pasajes importantes. En las frases clave, tapa la propuesta, escribe tu versión y compara. Reescribe párrafos completos cuando la estructura te moleste, en lugar de parchear palabra a palabra. Y en literatura, plantéate seriamente traducir sin borrador: para muchas personas, partir de cero es más rápido que despegarse de una versión plana.
+Si observas un libro con hojas que se desprenden, no las pegues. Guárdalo entero en una caja ajustada, con las hojas en su orden, y anota dónde se produjo la separación. Una caja conserva la secuencia; el pegamento improvisado la puede fijar mal.
 
-### El método de revisión
+### Fotografías, mapas y otros materiales distintos
 
-Revisar un borrador no es leerlo y arreglar lo que molesta. Es un procedimiento con pasadas.
+Una colección de editorial no suele ser solo de libros. Hay copias fotográficas, negativos, diapositivas, pruebas en papel satinado, planos, carteles y, a veces, cintas o discos. Cada material falla de una manera distinta, así que no conviene meterlos juntos en la misma caja con las mismas reglas.
 
-![Secuencia de seis pasos para revisar un borrador de traducción automática, desde leer el original hasta declarar el uso](../../../assets/diagramas/clases/31-16-1.svg)
+Las fotografías en papel son sensibles a la humedad, a las huellas y al contacto entre emulsiones. Guárdalas separadas, con material interpuesto estable, manipuladas por los bordes. Los negativos y diapositivas antiguas pueden estar hechos de materiales que se degradan y, en algunos casos, que son inflamables o desprenden olores fuertes; si detectas olor a vinagre, deformación o pegajosidad en soportes plásticos viejos, sepáralos y consulta antes de seguir. Los carteles y planos grandes se guardan preferiblemente planos en carpetas o, si no queda otra, enrollados sobre un núcleo ancho con protección, nunca doblados.
 
-El flujo pone la decisión de usar la herramienta al principio, porque una revisión impecable no arregla una violación de confidencialidad. Luego separa el cotejo de la lectura en la lengua de llegada: cada pasada busca cosas distintas. Termina en la declaración, que solo puede ser verdadera si has registrado el proceso mientras lo hacías. La figura es lineal y simplifica: un hallazgo en la verificación de datos puede obligarte a volver al original.
+Las pruebas de imprenta con anotaciones a lápiz o rotulador merecen atención especial: el lápiz se borra con el roce y algunas tintas de rotulador se desvanecen con la luz. Si el valor está en las correcciones, fotografíalas pronto. La fotografía no reemplaza el original, pero protege la información.
 
-En el **cotejo**, compara segmento por segmento y marca cada diferencia con su tipo. Cuenta las frases y los párrafos: la omisión de una frase entera es más común de lo que parece. Revisa cada negación, excepción, cantidad, nombre y verbo modal. En la **lectura de llegada**, sin mirar el original, atiende a la cohesión, los referentes y la voz. En la **verificación externa**, comprueba en fuentes los nombres, las citas y los datos: si el borrador «tradujo» una cita que tiene traducción publicada, usa la publicada con su referencia.
+### Estanterías y mobiliario
 
-### Posedición ligera y completa
+El mueble importa más de lo que parece. Algunas maderas y tableros desprenden vapores ácidos y atraen insectos; las estanterías metálicas con recubrimiento estable suelen ser una elección más segura. Cuida que no haya rebabas ni bordes afilados, que las baldas soporten el peso sin curvarse y que el conjunto esté fijado si existe riesgo de vuelco.
 
-La revisión de la salida automática se llama **posedición**. Conviene distinguir niveles. Una posedición ligera corrige lo que impide entender y los errores de sentido más evidentes; puede servir para uso interno o informativo. Una completa busca que el resultado sea comparable al de una traducción humana revisada: sentido, terminología, gramática, estilo y adecuación al público.
+No llenes una balda hasta que sacar un libro exija tirar de él. Deja un margen para extraerlo por el centro del lomo, empujando antes los vecinos. Si una fila queda corta, usa un sujetalibros con superficie amplia, no uno fino que corte las tapas.
 
-![Comparación en tres columnas entre uso informativo sin revisar, posedición ligera y posedición completa, con el destino adecuado de cada una](../../../assets/diagramas/clases/31-16-3.svg)
+Deja un espacio entre la última balda y el techo, donde puede haber condensación o goteras, y entre la pared y la estantería para que el aire circule. Las cajas apiladas en el suelo detrás de una estantería son un refugio ideal para lo que no quieres ver.
 
-Las columnas muestran que el destino decide el nivel. La primera no es admisible para publicar. La segunda no debe presentarse como traducción publicable. La tercera cuesta tiempo, a veces comparable al de traducir, sobre todo si el borrador es malo o el texto es literario. Existe una norma internacional sobre posedición, la ISO 18587, referida a la posedición completa de salidas automáticas y a las competencias de quien la hace; si un encargo la menciona, consulta el texto vigente.
+### Almacenar bien
 
-Antes de empezar, pregunta: ¿qué nivel se me pide, quién lo leerá y qué pasa si algo falla? Acordarlo evita que el cliente pague una ligera y espere una completa.
+Coloca las estanterías separadas de las paredes exteriores y lo suficiente del suelo para que una pequeña inundación no alcance la primera balda. Coloca los libros verticales, apoyados unos en otros sin apretarlos ni dejarlos inclinados. Los muy grandes van horizontales, pocos apilados. No mezcles tamaños muy distintos en una misma fila, porque las tapas blandas se deforman.
 
-### Un protocolo de buscadores
+Las fotografías y documentos sueltos van en carpetas y sobres de papel o cartón apropiados para conservación, sin ácido, o en fundas de plástico estable. Evita clips metálicos, que se oxidan, gomas elásticas, que se vuelven pegajosas y quebradizas, y cintas adhesivas. Los recortes de periódico pueden separarse de otros documentos con una hoja intermedia para no transferir acidez.
 
-Además de la lectura, puedes usar búsquedas dirigidas sobre el original y sobre la traducción. Busca en el original todas las negaciones y comprueba una por una que la traducción las conserve. Busca las cifras y compara cada una, incluidas las escritas con palabras. Busca los nombres propios y confirma grafía y coherencia. Busca los términos del glosario y sus variantes prohibidas. Busca en la traducción las palabras que delatan la variedad equivocada. Y busca repeticiones exactas, porque algunos sistemas repiten una frase u omiten la siguiente cuando el texto de entrada es monótono.
+Las cajas deben tener un tamaño ajustado. Una caja enorme con documentos sueltos permite que se doblen; una demasiado llena daña al sacar. Etiqueta por fuera con código y contenido, sin pegar nada sobre el objeto.
 
-Estas búsquedas son rápidas y atrapan una parte de los errores, no todos. No te den la sensación de haber revisado: solo comprueban lo que sabías buscar. Lo inesperado, como un adjetivo añadido o un sentido cambiado sin negación de por medio, sigue requiriendo leer las dos versiones.
+### Manipular
 
-### Cuándo no usarla
+Las manos limpias y secas suelen ser suficientes y dan más control que los guantes de algodón, que pueden enganchar hojas frágiles. Para fotografías y algunos objetos sí se usan guantes adecuados. Sostén el libro con las dos manos, apóyalo al abrirlo y no fuerces el lomo. Para leer un volumen frágil usa un atril o cojines. No marques páginas con papeles ácidos ni con notas adhesivas.
 
-Hay situaciones en que no conviene o no se puede. Textos confidenciales o inéditos sin permiso. Contratos que lo prohíben. Literatura donde la voz es el valor principal y el borrador ancla decisiones: leer antes una versión plana puede contaminar la tuya, un efecto que conviene tener presente. Textos con consecuencias para la salud o la seguridad sin una revisión experta. Lenguas o variedades con las que el sistema rinde mal y que nadie del equipo puede evaluar.
+Escribe las normas y enséñalas. Un cartel en el depósito con cinco reglas ayuda más que un manual de cuarenta páginas que nadie abre.
 
-Un criterio claro: si no hay nadie capaz de cotejar el borrador con el original, no puedes publicarlo. La revisión por una persona competente no es un adorno.
+### Luz
 
-### Voz y literatura
+Si un documento se expone, limita la intensidad y el tiempo. No lo coloques frente a una ventana ni bajo focos potentes. Las exposiciones permanentes de originales conviene evitarlas: se puede mostrar una reproducción y guardar el original. En el depósito, la luz solo cuando haya alguien.
 
-En un texto literario el problema no es solo que haya errores: es que el borrador puede ser correcto y sin vida. Toma una narradora inventada que dice, en la lengua de partida, algo como «Mi tía no hablaba: dictaba sentencias desde la cocina». Un borrador puede producir «Mi tía no hablaba: dictaba frases desde la cocina», perfectamente comprensible y sin la exageración que daba el humor. Nadie marcaría un error, y sin embargo la voz se apagó.
+### Vigilar plagas y moho
 
-Este tipo de pérdida no aparece en una lista de fallos. Se detecta leyendo como lector, preguntando qué efecto produce cada párrafo y comparándolo con el del original. Para eso sirve la jerarquía que aprendiste al traducir ficción: hechos, voz, sonido, efecto. Antes de revisar un capítulo literario, anota en tres líneas cómo suena quien narra, y úsalas como criterio. Si el borrador sustituye sistemáticamente lo singular por lo corriente, conviene traducir sin él.
+La inspección regular es la herramienta principal. Mira los rincones, los bordes, el interior de las cajas, el suelo. Señales: olor a humedad, manchas peludas o polvorientas, puntos oscuros, pequeñas perforaciones, serrín, excrementos. Coloca trampas adhesivas discretas para saber qué hay, sin suponer que capturarlos resuelve la causa.
 
-También hay que mirar los patrones repetidos. Los sistemas tienden a preferir construcciones frecuentes; en un libro entero, eso se nota en que todos los personajes usan las mismas fórmulas, los mismos conectores y las mismas maneras de disculparse. Una pasada final que busque esas repeticiones puede recuperar parte de la diferencia entre voces.
+Ante un posible moho, separa el objeto en una bolsa o caja identificada, no lo abras cerca de otros, ventila la zona y protege tus vías respiratorias. No soples ni frotes: dispersa las esporas. Algunos hongos son perjudiciales para la salud y ciertas infestaciones requieren especialistas. No apliques productos químicos por tu cuenta sobre los libros.
 
-### Instrucciones y contexto
+### Respuesta ante el agua
 
-Los sistemas que aceptan instrucciones permiten dar glosario, tono, público y variedad del español. Ayuda, pero no garantiza cumplimiento. El término aprobado puede desaparecer en el capítulo cuatro. Trata las instrucciones como preferencias que debes verificar. Divide el texto en partes con contexto suficiente; fragmentos aislados producen incoherencias y bloques enormes pueden perder contenido. Compara siempre la cantidad de párrafos de entrada y salida.
+El agua exige rapidez, porque el moho puede aparecer en pocos días. Primero, asegura a las personas y corta la causa y la electricidad si hay riesgo. Segundo, documenta. Tercero, clasifica: empapados, húmedos, secos pero en zona húmeda. Los húmedos pueden secarse al aire en posición vertical y abiertos en abanico, con ventilación y sin calor directo. Los muy mojados, y los de papel estucado que se pegan, pueden congelarse para ganar tiempo, pero conviene consultar antes si tienen valor.
 
-### Confidencialidad y derechos
+No intentes separar páginas pegadas tirando de ellas. No uses secador ni horno. No apiles húmedos. Y avisa a quien pueda restaurar antes de que sea tarde.
 
-Antes de pegar un texto en un servicio, lee sus condiciones: qué conserva, para qué lo usa, quién accede y en qué país se procesa. Las condiciones cambian y dependen del plan contratado; verifica vigencia. El manuscrito inédito pertenece a alguien que quizá no autorizó ese uso, y puede haber datos personales. Los contratos pueden prohibirlo. Cuando haya duda, no lo subas y pregunta. El régimen de derechos sobre salidas automáticas y sobre textos usados para entrenar depende de la ley aplicable y está en discusión; no es asesoría legal.
+### Leer un registro ambiental sin engañarte
 
-### Lo que puedes decir al autor y al lector
+Un registro de lecturas solo sirve si sabes qué mirar. Anota siempre hora, lugar del aparato y el tiempo que hacía fuera. Después observa tres cosas: el nivel habitual, las oscilaciones en un día y los episodios que se salen de lo normal. Una humedad alta solo los días de lluvia apunta a una entrada de agua o a una ventilación mal resuelta. Una humedad alta constante en invierno, con paredes frías, apunta a condensación.
 
-La transparencia no se agota en el archivo interno. Quien escribió el libro puede querer saber si su traducción empezó en una máquina, y el contrato puede obligarte a informarle. Habla antes, explica qué herramienta, qué parte del proceso, quién revisará y qué se hará con el texto. Deja que pregunte y respeta una negativa: su obra y su nombre están en juego.
+Coloca el medidor a la altura de los objetos y lejos de radiadores, ventanas y corrientes, porque un sensor pegado a un radiador describe el radiador. Si usas dos aparatos, compáralos juntos un par de días antes: pueden diferir varios puntos entre sí. Ese margen es normal y es la razón para tomar las cifras como tendencia y no como verdad exacta.
 
-Con el lector, la práctica varía. Algunas editoriales incluyen una nota en los créditos; otras no. Si decides informar, evita fórmulas vagas. «Traducción revisada por Ana Rojas a partir de un borrador automático» es más útil que «con ayuda de tecnología». Si la traducción es enteramente humana y se usó la herramienta solo para buscar un término, decirlo en la carátula exageraría. La pregunta que ordena el caso es: ¿lo que se declara ayudaría a quien lee a entender quién responde de este texto y cómo se produjo? Si la respuesta es sí, dilo con precisión.
+Cuando presentes los datos a quien paga, muestra el periodo y los huecos. «Tres semanas de lecturas, dos días sin registro, humedad por encima de lo deseable en siete días lluviosos» convence más que «hay mucha humedad».
 
-### La declaración de uso de IA
+### Deshumidificar, ventilar, climatizar
 
-El programa propone una plantilla con obra, responsable, fecha, y un registro por intervención: herramienta y versión, propósito, entrada sin datos sensibles, salida, qué verificaste, qué descartaste y la decisión final. Incluye además datos y confidencialidad y la verificación factual, con la declaración de quién responde. Rellénala durante el trabajo, no de memoria al final.
+Las tres respuestas tienen efectos distintos. Ventilar abriendo ventanas ayuda cuando el aire exterior está más seco que el interior y empeora las cosas en días húmedos. Un deshumidificador reduce la humedad de una sala cerrada, pero hay que vaciarlo o desaguarlo, limpiarlo y comprobar que no queda apagado; instalado y olvidado no protege. La climatización controla más variables y requiere inversión, mantenimiento y electricidad continua, además de un plan para cuando falla.
 
-Una buena declaración es concreta: «Borrador del capítulo 3 generado con la herramienta X, versión consultada en tal fecha; cotejado por completo por la persona Y; sustituidas tales categorías; las citas verificadas contra sus ediciones; decisión final de Y». Una mala dice «Se usó IA como apoyo». La primera permite evaluar el riesgo; la segunda no dice nada.
+Ninguna corrige una filtración. Antes de comprar aparatos, busca la causa: tuberías, cubierta, paredes en contacto con tierra, ventanas mal selladas. El orden correcto es reparar, medir y después, si hace falta, equipar.
 
-La declaración no transfiere responsabilidad. Si el libro dice algo falso, responde quien lo publica y quien aceptó revisarlo. Atribuir la traducción a una persona cuando en realidad la mayor parte la produjo una máquina y ella la revisó requiere acordar el crédito con honestidad.
+### Plagas: prevenir antes de fumigar
 
-### Las personas que traducen
+Un depósito sin comida, cartón húmedo ni polvo acumulado atrae menos insectos. Inspecciona lo que entra: una donación de cajas guardadas años en un garaje puede traer huéspedes. Ponla en cuarentena, es decir, en un espacio aparte durante un tiempo, y revísala antes de integrarla.
 
-La llegada de estas herramientas ha cambiado condiciones de trabajo: a veces se ofrece posedición a tarifas menores con la promesa de que es más rápida. No siempre lo es. Si coordinas, mide el tiempo real, acuerda el nivel y paga el trabajo que pides. Si traduces, puedes negarte o condicionar el encargo. Esta es una discusión con posiciones distintas y no tiene una respuesta única.
+Si aparece una infestación, identifica primero qué es, porque los tratamientos dependen de la especie. Ciertos procedimientos, como la congelación controlada o las atmósferas sin oxígeno, los aplican especialistas. Un insecticida rociado sobre los libros puede manchar, dañar tintas y dejar residuos que las personas tocarán después.
 
-### Tiempo, precio y expectativas
+### Priorizar riesgos
 
-Quien encarga suele imaginar que la máquina reduce el coste en proporción a lo que acelera el primer borrador. El borrador es una parte del proceso. Quedan el cotejo completo, la verificación de datos, la lectura de llegada, las consultas y la corrección. Si el borrador es flojo, reescribir puede costar más que traducir. Si es bueno en un manual repetitivo, puede ayudar.
+![Matriz de cuatro cuadrantes que cruza probabilidad del daño con gravedad de sus consecuencias para ordenar acciones](../../../assets/diagramas/clases/31-16-2.svg)
 
-La forma justa de acordarlo es medir en una muestra representativa antes de fijar precio y plazo: traduce o revisa trescientas palabras de cada tipo de texto, anota el tiempo, el número de correcciones y su gravedad, y usa ese dato. Quien acepta un encargo de posedición debe saber qué nivel se pide, si hay material de referencia, si el borrador lo generó el cliente y con qué herramienta, y cuál es el criterio de entrega. Escríbelo. La tarifa y el tiempo por sí solos no dicen nada sin el nivel.
+La matriz ayuda a decidir con recursos limitados. Muestra que la probabilidad y la gravedad son preguntas distintas: un incendio es improbable y catastrófico y merece plan; el polvo es seguro y leve y merece rutina. Sostiene que la primera acción va a lo probable y grave. Deja de valer si los cuadrantes se rellenan por intuición sin mirar el depósito; por eso se evalúa con datos, como las lecturas de humedad y el historial de filtraciones.
 
-### Derechos sobre lo que sale
+### Preparar la emergencia antes de necesitarla
 
-La pregunta de quién es autora de un texto producido en parte por una máquina no tiene la misma respuesta en todos los países. En general, el régimen de derechos de autor protege la creación humana, y cuánta intervención hace falta para que una traducción asistida o posedida sea protegible depende de la ley aplicable y de los hechos; las reglas están en evolución. Si tu licencia exige que la traducción sea original y que quien traduce garantice su autoría, el uso de un borrador automático puede tener consecuencias contractuales. Antes de usarlo, lee las garantías del contrato y consulta.
+El plan de emergencia cabe en una página y conviene que esté colgado y también guardado fuera del local. Debe decir: teléfonos de administrador, seguro, electricista, restaurador y responsable interno; dónde se corta el agua y la electricidad; qué objetos se rescatan primero, con su ubicación; dónde están el plástico, las toallas de papel, las cajas limpias y los guantes; y cómo se registra lo afectado.
 
-Algunas editoriales añaden a sus contratos cláusulas sobre uso de IA, y algunas convocatorias o plataformas piden declarar si un texto se generó o tradujo así. Sus condiciones cambian; verifica vigencia antes de publicar. No ocultes un uso que un contrato o una política exige declarar.
+La prioridad de rescate no la decide la urgencia del momento sino la valoración hecha con calma. Por eso se marca discretamente, con un código en la caja, lo que no se puede reemplazar. Un plan que dice «salvar lo importante» sin nombrarlo obliga a decidir cuando hay menos tiempo para pensar.
 
-### Seguimiento de la calidad
+Haz un simulacro corto una vez al año: alguien lee el plan y localiza las cosas. Casi siempre aparece un teléfono viejo o una llave que nadie tiene.
 
-Si el proceso se repite, mide lo que encuentras: cuántos errores graves por capítulo, de qué tipo, dónde se concentran. No inventes umbrales universales; define los tuyos según el riesgo del texto. Si las omisiones se repiten en listas, revisa las listas con especial cuidado. Si el sistema falla con el humor, no lo uses en esas partes.
+### Cuándo llamar a un profesional
 
-### Registrar mientras trabajas
+Llama a un conservador-restaurador cuando el objeto tiene valor histórico, económico o sentimental importante, cuando hay moho extenso, cuando hay materiales que no conoces, cuando las páginas están pegadas, cuando la encuadernación se ha desarmado o cuando hay fotografías afectadas. Cuenta qué ocurrió y cuándo, envía fotografías y no repares antes de la consulta.
 
-La declaración de uso es más fácil de escribir si cada paso deja un rastro. Abre una tabla antes de empezar con estas columnas: segmento o sección, qué hizo la herramienta, qué hiciste tú, qué verificaste y con qué fuente, y qué queda dudoso. Cuando generes un borrador, anota la fecha, la herramienta y su versión si la muestra, el glosario e instrucciones que diste y el fragmento enviado. Cuando descartes algo, escribe por qué. Al final, la declaración se arma copiando la tabla y resumiéndola.
+Pide que la propuesta explique qué se hará, qué materiales se usarán, qué cambiará visiblemente, qué no podrá recuperarse y qué documentación recibirás. La **reversibilidad**, la posibilidad de deshacer una intervención, es un principio valioso pero no siempre alcanzable: el agua que lavó una tinta no vuelve. Por eso se prefiere la mínima intervención suficiente.
 
-Este hábito protege también a la persona que revisa. Si más adelante aparece un error, podrás saber si venía del borrador, de una corrección tuya o de la maquetación, y arreglar el proceso en lugar de culpar a alguien. Un registro honesto convierte cada error en información.
+### Antes de tocar
+
+![Secuencia de cinco pasos para decidir sobre un objeto dañado: detener el daño, documentar, valorar, decidir quién interviene y registrar](../../../assets/diagramas/clases/31-16-3.svg)
+
+El flujo de la figura resume un reflejo que se entrena. Sostiene que documentar va antes de intervenir porque lo que se cambia no se puede fotografiar después. Deja de valer en emergencias con riesgo para personas, donde la seguridad va primero y la documentación se hace como se pueda.
+
+### El coste y el orden de las decisiones
+
+Un plan realista elige. Con poco presupuesto se puede: mover las cajas del suelo, separar la estantería de la pared, tapar la ventana, comprar dos termohigrómetros, sustituir gomas y clips, rotular. Con algo más: cajas de conservación para lo más valioso, deshumidificador con mantenimiento, estanterías metálicas. Con mucho más: climatización y revisión del edificio. Lo que más protege por lo que cuesta suele estar en el primer grupo.
+
+### Evaluar el estado sin ser especialista
+
+Para planificar necesitas un diagnóstico sencillo. Toma una muestra de cajas y estantes y puntúa cada objeto con una escala de tres estados: bueno, con daño estable y con daño activo. «Estable» significa que hay una señal de deterioro antigua que no parece avanzar, como una mancha seca; «activo» que sigue ocurriendo, como moho, insectos o humedad presente. Anota también el tipo de daño y si el objeto puede consultarse sin empeorar.
+
+No hace falta revisar cada libro. Elige de forma sistemática, por ejemplo una caja de cada cinco en cada pared, e incluye zonas de riesgo como la parte baja y los rincones. Con esa muestra puedes estimar cuánto trabajo hay y dónde empezar. Sé prudente al extrapolar: un rincón húmedo puede concentrar casi todo el daño.
+
+### La digitalización no sustituye el cuidado
+
+Digitalizar es tentador ante un objeto frágil, y a menudo acertado: permite consultar sin manipular y compartir sin desplazar. Pero el proceso de capturar puede dañar si se fuerza la apertura de un volumen, se aplasta una hoja contra un cristal o se somete el original a una luz intensa. Antes de digitalizar, comprueba que el objeto soporta la operación y usa apoyos en forma de cuna para no abrirlo del todo.
+
+La copia digital, además, tiene sus propios riesgos y su propio plan, que verás en la clase siguiente. No tires el original porque ya está escaneado: la resolución, el color y la estructura física pueden contener información que la imagen no recoge, y un fallo de copias puede dejarte sin nada. La imagen es una forma de acceso y de respaldo, no una licencia para descuidar el objeto.
+
+### Enseñar a otras personas
+
+Las normas solo funcionan si la gente las conoce. En una editorial pequeña pasan por el depósito diseñadores, comerciales y personas de prácticas que buscan un ejemplar. Una explicación de diez minutos, con ejemplos en la mano, evita años de desgaste: cómo sacar un libro, qué no se apoya encima, por qué no se come allí, a quién avisar si algo huele raro.
+
+Invita además a informar sin miedo. Si quien derrama café teme una reprimenda, lo secará como pueda y callará. Si sabe que avisar es lo esperado, se actúa a tiempo. La cultura de avisar pronto es una medida de conservación tan real como la caja mejor diseñada.
 
 ## Ejemplo guiado
 
-### Caso 1: el párrafo de las abejas
+### Caso: el sótano de Marjal
 
-Texto original, ficticio: «Do not use insecticides near the hives, not even the ones sold as natural. If an infestation appears, contact a local beekeeper before acting.» Borrador automático ficticio: «Utilice insecticidas cerca de las colmenas, incluso los que se venden como naturales. Si aparece una infestación, contacte a un apicultor local antes de actuar.»
+El caso es ficticio.
 
-Errores. Primero, omisión de la negación: invierte la recomendación. Tipo: inversión de sentido; gravedad: crítica. Segundo, «not even» se convirtió en «incluso», que acompañó la inversión. Tercero, «contacte a» es válido en algunas variedades; según el público, puede preferirse «consulte a». Tipo: preferencia de variedad.
+**Paso 1. Seguridad y causa.** Antes de tocar las cajas, Nieves comprueba que no hay agua cerca de enchufes. Encuentra una filtración en la pared norte. Avisa al administrador del edificio: sin reparar el origen, cualquier medida es provisional.
 
-Corrección: «No use insecticidas cerca de las colmenas, ni siquiera los que se venden como naturales. Si aparece una infestación, consulte a un apicultor local antes de actuar.» Antes: fluido y peligroso. Después: fiel. Sergio añade en su informe que el resto del capítulo se cotejará buscando negaciones en el original una por una.
+**Paso 2. Separar.** Saca las cajas del suelo y aísla las dos blandas en un espacio ventilado, separadas del resto. Usa mascarilla porque hay olor a moho.
 
-### Caso 2: el género inventado
+**Paso 3. Documentar.** Fotografía cada caja, anota código, contenido y estado.
 
-Original ficticio: «The gardener checked the frames. They wrote everything down.» El borrador dice: «El jardinero revisó los cuadros. Él anotó todo.» El original usa una forma que no especifica género. Sergio busca más contexto: el capítulo anterior nombra a una jardinera, Marta. Corrige: «La jardinera revisó los cuadros y lo anotó todo.» Si no hubiera contexto, habría consultado a la autora. No habría adivinado.
+**Paso 4. Clasificar.** En una caja hay ejemplares duplicados, de los que existen muchos en otras partes. En la otra, el álbum de fotografías y pruebas con correcciones de una autora.
 
-### Caso 3: la declaración
+**Paso 5. Decidir.** Los duplicados húmedos y sin valor singular se secan al aire; los que presentan moho se descartan con registro, porque mantenerlos pone en riesgo a otros. El álbum, que no se abre, va a un profesional.
 
-Sergio completa la plantilla: herramienta genérica y versión; propósito, borrador del capítulo; entrada, texto de 3.000 palabras sin datos personales, con permiso de la autora por escrito; salida, borrador completo; verificación, cotejo frase a frase y comprobación de términos; descartado, dos párrafos retraducidos; decisión final, publicado tras revisión de una apicultora en los pasajes de manejo. Todo es ficticio, pero el nivel de detalle es el que se busca.
+**Paso 6. Mejorar.** Estanterías a 15 centímetros del suelo y separadas de la pared, termohigrómetro y lectura semanal, cajas de conservación para lo único, inspección trimestral.
 
-### Caso 4: una cita que ya tenía traducción
+**Antes y después.** Antes: cajas de cartón en el suelo, sin etiquetas, contra la pared. Después: estantería separada, cajas rotuladas, hoja de registro en la puerta y el contacto de la restauradora anotado.
 
-En el capítulo de abejas, el original cita una frase de una obra publicada en inglés hace años. El borrador ofrece su propia versión en español, elegante. Sergio se detiene: esa obra tiene edición en español. Procedimiento: localizar la edición publicada en un catálogo de biblioteca; verificar el pasaje en el ejemplar; usar la traducción publicada con su referencia y el nombre de quien la tradujo, respetando las condiciones de cita; si no puede conseguir el ejemplar, parafrasear sin comillas y decir que es paráfrasis. Antes: una cita inventada como si fuera textual. Después: una cita verificable o una paráfrasis honesta.
+### Caso 2: un catálogo para una exposición
 
-### Caso 5: cuándo parar
+Marjal quiere exhibir en una librería un ejemplar de su primera publicación. Nieves propone tres condiciones: exhibición limitada en el tiempo, lejos del escaparate y del sol, con un soporte que apoye el lomo, y un facsímil para la mesa que todos tocan. El original no se abre por la misma página durante semanas, para no fatigar la encuadernación ni exponer siempre las mismas hojas.
 
-A mitad del cotejo, Sergio lleva siete errores graves en seis páginas. Decide no seguir corrigiendo. Escribe a la persona que coordina el calendario: el borrador no es un punto de partida viable para este capítulo, y propone traducirlo sin borrador en los pasajes técnicos, con el glosario de la colección. Explica con la tabla de errores, no con impresiones. La decisión cambia el plazo, y decirlo pronto permite ajustar la publicación. Saber cuándo abandonar un borrador es parte de la revisión.
+### Caso 3: una donación con sorpresas
 
-### Lo que aprende Sergio para la colección
+El caso es ficticio. Un antiguo colaborador ofrece a Marjal cuatro cajas con primeras ediciones de la casa y correspondencia, guardadas en un cobertizo.
 
-Con el capítulo de las abejas resuelto, Sergio no archiva el asunto. Escribe una página de reglas para los siguientes: qué textos de la colección pueden partir de un borrador automático y cuáles no; quién da el permiso de usar el manuscrito en un servicio; qué nivel de revisión se pide a cada tipo de texto; que todo pasaje sobre salud, seguridad o dosis lo revisa además alguien que conozca la materia; que ninguna cita se traduce si existe edición publicada sin verificarla; y que la declaración se completa antes de enviar a maqueta. También fija que nadie aprobará un capítulo habiendo leído solo el español, que es precisamente lo que él hizo. La regla más útil de la página es la última, y la escribe en primera persona, porque el error fue suyo y decirlo así ayuda a que los demás pregunten sin miedo cuando algo suene demasiado bien.
+Nieves no las lleva directamente al depósito. Primero las revisa en un espacio separado. En una caja encuentra pececillos de plata y bordes roídos; en otra, una fotografía adherida a un sobre; las dos restantes parecen secas. Anota cada observación con fotografías, mantiene las cajas en cuarentena dos semanas, sustituye las cajas de cartón dañadas por cajas limpias y consulta antes de tocar la fotografía pegada.
+
+Después aplica el criterio de la valoración: la correspondencia, única, entra en el fondo; los ejemplares duplicados en buen estado completan el archivo de la casa; los ejemplares muy dañados y repetidos se descartan con registro. La aceptación de una donación se escribe de modo que el donante sepa que no todo se conservará y que no se le prometen plazos que la editorial no puede cumplir.
 
 ## Práctica
 
-**Taller: posedición con registro.** Materiales: un texto propio o con licencia de unas 800 palabras en otra lengua que puedas leer, un sistema de traducción automática cuyas condiciones hayas leído y aceptado para ese texto, y la plantilla de declaración. Si no puedes usar ningún servicio, pide a otra persona un borrador o usa uno escrito por ti con errores introducidos a propósito. Tiempo estimado: tres horas.
+**Materiales.** Una colección pequeña (libros, carpetas, fotos propias), un termohigrómetro si puedes, cámara del teléfono, una linterna.
 
-1. (15 min) Escribe destino, público, riesgo y nivel de posedición.
-2. (10 min) Anota condiciones del servicio y decide si puedes usarlo.
-3. (30 min) Lee el original y subraya negaciones, cifras, nombres y modales.
-4. (60 min) Coteja frase a frase y clasifica cada error.
-5. (20 min) Lee solo la traducción.
-6. (20 min) Verifica datos y citas externamente.
-7. (25 min) Redacta el informe y la declaración.
+**Tiempo.** Unas tres horas repartidas en dos semanas, por las lecturas ambientales.
 
-Entregables: `informe-posedicion.md` con tabla de errores (segmento, tipo, gravedad, corrección) y `declaracion-uso-ia.md`.
+**Pasos.**
 
-### Antes de dar por terminada la revisión
+1. Dibuja el lugar y señala ventanas, paredes exteriores, tuberías y suelo (20 minutos).
+2. Anota temperatura y humedad en varios momentos durante dos semanas, si tienes medidor. Si no, registra observaciones de condensación y olor.
+3. Revisa una muestra de objetos con la escala de tres estados y fotografía (60 minutos).
+4. Lista riesgos y colócalos en la matriz (20 minutos).
+5. Redacta medidas con coste aproximado marcado como «por cotizar», responsable y fecha (40 minutos).
+6. Escribe el protocolo de emergencia en una página (20 minutos).
 
-Haz una comprobación final distinta de las anteriores: toma al azar diez segmentos que ya diste por buenos y vuelve a cotejarlos como si fueran nuevos. Si encuentras un error grave en alguno, la revisión no está terminada, porque un fallo en una muestra al azar indica que hay más en el resto. No es una garantía estadística ni un umbral, solo una señal para decidir si haces otra pasada. Cuando todo salga limpio, comprueba que la declaración corresponde a lo que hiciste, que los archivos tienen nombre y fecha, que no queda una copia del borrador sin marcar en la carpeta de entrega y que alguien distinto de ti sabrá cuál es la versión definitiva.
+**Entregables.** `plan-conservacion.md`, `registro-ambiental.csv` y fotografías con nombre por código.
 
 ## Ejercicios
 
-### 1. Caza omisiones
+**1. Clasificar intervenciones.** Di si es preventiva, curativa o restauración: instalar persiana; secar un libro mojado; volver a coser un cuadernillo; sustituir clips. *Criterio:* con razón. *Solución comentada:* persiana y clips, preventiva; secado, curativa; costura, restauración. El secado puede prevenir daño posterior, pero actúa sobre un objeto ya afectado.
 
-Te dan un párrafo de seis frases y un borrador de cinco. **Criterio:** identificas la frase faltante y su efecto. *Pista:* cuenta frases antes de leer.
+**2. Diagnosticar.** Observa tres objetos y describe su daño y probable causa. *Criterio:* separas lo observado de lo supuesto. *Pista:* «manchas marrones en los cantos» es observación; «es humedad de hace años» es hipótesis.
 
-### 2. Clasifica
+**3. Priorizar.** Coloca seis riesgos en la matriz. *Criterio:* justifica probabilidad y gravedad con un dato. 
 
-Asigna tipo y gravedad a cinco errores. **Criterio:** justificas la gravedad por la consecuencia para el lector.
+**4. Decidir ante agua.** Una caja con fotografías y libros se mojó anoche. Ordena tus primeras cinco acciones. *Criterio:* seguridad, causa, documentación, separación y consulta. *Solución comentada:* primero personas y electricidad; luego cortar el agua; fotografiar; separar los muy mojados; llamar a un profesional por las fotografías.
 
-### 3. Sesgo
+**5. Presupuesto limitado.** Con una cantidad pequeña, elige tres medidas y explica qué dejas fuera. *Criterio:* cada elección se relaciona con un riesgo de la matriz.
 
-Escribe tres frases originales con género sin especificar y describe cómo las resolverías. **Criterio:** no inventas información; consultas cuando falta.
+**6. Cartel.** Redacta cinco reglas de manipulación. *Criterio:* concretas y comprobables, sin frases vagas como «tratar con cuidado».
 
-### 4. Elige nivel
-
-Para un boletín interno, una receta publicada y una novela, di si usarías traducción automática y con qué nivel. **Criterio:** cada decisión nombra riesgo, confidencialidad y revisión disponible. *Solución posible:* informativa o ligera en el boletín; completa y con cocinado de prueba en la receta; en la novela, normalmente no como punto de partida.
-
-### 5. Declara
-
-Escribe una declaración mala y su versión corregida. **Criterio:** la corregida permite saber qué se hizo y quién responde.
-
-### 6. Condiciones
-
-Lee las condiciones de un servicio y anota tres puntos sobre conservación y uso de textos. **Criterio:** citas la fecha de consulta y no afirmas lo que no aparece.
-
-### 7. Anclaje
-
-Traduce un párrafo sin ver el borrador y luego compáralo con la versión posedida de otra persona. **Criterio:** describes tres diferencias de estructura, no solo de palabras, y dices cuál conservarías y por qué.
-
-### 8. Buscadores
-
-Diseña una lista de cinco búsquedas para revisar un capítulo de cocina traducido automáticamente. **Criterio:** cada búsqueda apunta a un riesgo concreto del género, como cantidades, tiempos, temperaturas, negaciones y alérgenos.
+**7. Inspeccionar.** Diseña una hoja de inspección trimestral para tu depósito. *Criterio:* incluye qué mirar, dónde, qué se anota y qué hace saltar una alarma. *Pista:* un campo «sin novedad» también es información y evita olvidar zonas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Texto fluido con sentido invertido | Revisar solo la lengua de llegada | Cotejar primero, siempre con el original |
-| Párrafos desaparecidos | No se comparó la estructura | Contar párrafos y frases |
-| Términos que cambian | Sin glosario ni verificación | Aprobar términos y buscarlos todos |
-| Manuscrito subido sin permiso | No se leyeron condiciones ni contrato | Pedir autorización y usar entorno permitido |
-| Declaración vaga | Se rellenó al final | Registrar mientras se trabaja |
-| Posedición ligera publicada | No se acordó el nivel | Fijar destino y nivel por escrito |
+| Reparaciones con cinta adhesiva | Se quiere unir rápido | No reparar; guardar en carpeta y consultar |
+| Moho que reaparece | No se corrigió la humedad | Actuar sobre el edificio y el ambiente |
+| Lomos decolorados | Luz directa | Cubrir ventanas o mover los objetos |
+| Cajas en el suelo | Falta de estantería | Elevar y separar de la pared |
+| Páginas rotas al separar | Se forzó tras mojarse | Parar y consultar |
+| Nadie sabe qué pasó | No hay registro | Anotar cada incidente y acción |
 
-El peor es el primero, porque es el que no se nota. El más extendido es la declaración vaga, que parece transparencia y no informa de nada.
+El más grave es actuar por impulso sobre un objeto valioso: una intervención mal hecha es casi siempre peor que esperar. El segundo, tratar el síntoma sin buscar la causa.
 
 ## Autoevaluación
 
-1. ¿Por qué un borrador puede sonar bien y estar mal?
+**1. ¿En qué se diferencian conservación preventiva y restauración?**
 
 <details><summary>Respuesta</summary>
 
-Porque el sistema produce texto probable y fluido, no una comprensión verificada del original; la fluidez no garantiza fidelidad.
+La preventiva actúa sobre entorno y hábitos para evitar daño; la restauración interviene sobre el objeto ya dañado para recuperar estabilidad o legibilidad.
 
 </details>
 
-2. ¿Qué error es especialmente peligroso por invisible?
+**2. ¿Por qué importa la estabilidad ambiental?**
 
 <details><summary>Respuesta</summary>
 
-La pérdida de una negación o excepción y la adición de datos plausibles: el texto queda gramatical.
+Porque las oscilaciones hacen que los materiales se expandan y contraigan y pueden causar condensación, además de que los cambios rápidos dañan encuadernaciones y papel.
 
 </details>
 
-3. ¿Por qué cotejar antes de juzgar el estilo?
+**3. ¿Puede revertirse el daño por luz?**
 
 <details><summary>Respuesta</summary>
 
-Para que la buena lectura no oculte errores de contenido.
+En general no. La decoloración y el debilitamiento son acumulativos, por eso se limita la exposición.
 
 </details>
 
-4. ¿Qué distingue una posedición ligera de una completa?
+**4. ¿Qué haces ante un posible moho?**
 
 <details><summary>Respuesta</summary>
 
-La ligera asegura comprensión básica para usos acotados; la completa aspira a calidad comparable a una traducción humana revisada.
+Separar el objeto, no soplar ni frotar, ventilar, protegerte y consultar si es extenso o el objeto es importante.
 
 </details>
 
-5. Nombra dos situaciones en que no usarías el sistema.
+**5. ¿Por qué no usar clips metálicos ni gomas?**
 
 <details><summary>Respuesta</summary>
 
-Texto confidencial sin permiso, contrato que lo prohíbe, ausencia de alguien capaz de cotejar o riesgo alto sin revisión experta.
+Los clips se oxidan y marcan el papel; las gomas se degradan, se pegan y cortan.
 
 </details>
 
-6. ¿Qué debe contener una declaración útil?
+**6. ¿Qué significa reversibilidad?**
 
 <details><summary>Respuesta</summary>
 
-Herramienta y versión, propósito, qué se introdujo sin datos sensibles, qué se verificó, qué se descartó y quién decidió y responde.
+Que una intervención puede deshacerse sin dañar el objeto. Es deseable y no siempre posible.
 
 </details>
 
-7. ¿La declaración libera de responsabilidad?
+**7. ¿Cuándo es preferible exhibir un facsímil?**
 
 <details><summary>Respuesta</summary>
 
-No. Quien publica y quien revisó siguen respondiendo del contenido.
+Cuando el original es único o frágil y la exposición a luz y manipulación lo pondría en riesgo.
 
 </details>
 
-8. ¿Cómo manejarías una ambigüedad de género?
+**8. ¿Qué datos anota un registro de incidente?**
 
 <details><summary>Respuesta</summary>
 
-Buscar contexto, consultar a la autora si persiste y no resolver con estereotipos.
+Fecha, lugar, causa probable, objetos afectados, acciones, materiales usados, responsables y seguimiento.
 
 </details>
 
@@ -356,85 +370,87 @@ Buscar contexto, consultar a la autora si persiste y no resolver con estereotipo
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Traducción automática | Machine translation | Traducción producida por un sistema sin intervención en cada frase |
-| Modelo de lenguaje | Language model | Sistema que genera texto a partir de patrones aprendidos |
-| Posedición | Post-editing | Revisión humana de una salida automática |
-| Omisión | Omission | Contenido que falta respecto al original |
-| Adición | Addition | Contenido que no está en el original |
-| Alucinación | Hallucination | Información inventada con apariencia verosímil |
-| Cotejo | Comparison check | Comparación de original y traducción |
-| Sesgo | Bias | Inclinación sistemática no justificada por el texto |
-| Declaración de uso | AI use statement | Registro de intervenciones de IA y responsabilidad |
-| Confidencialidad | Confidentiality | Obligación de proteger material no público |
+| conservación preventiva | preventive conservation | Acciones sobre el entorno para evitar el deterioro |
+| restauración | restoration | Intervención sobre un objeto dañado |
+| humedad relativa | relative humidity | Vapor de agua presente frente al máximo posible a esa temperatura |
+| papel permanente | permanent paper | Papel fabricado para resistir el envejecimiento |
+| reversibilidad | reversibility | Posibilidad de deshacer una intervención |
+| agente de deterioro | agent of deterioration | Causa que daña un objeto |
+| termohigrómetro | thermo-hygrometer | Aparato que mide temperatura y humedad |
+| facsímil | facsimile | Reproducción fiel de un original |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** informe de posedición y declaración de uso de IA.
+El artefacto es `plan-conservacion.md`.
 
-Lista de verificación:
+- [ ] Describe el lugar y sus riesgos observados.
+- [ ] Incluye registro ambiental u observaciones fechadas.
+- [ ] Coloca los riesgos en la matriz con razones.
+- [ ] Propone medidas con responsable y fecha.
+- [ ] Tiene protocolo de emergencia en una página.
+- [ ] Indica cuándo se consulta a un profesional.
 
-- Declara destino, nivel y justificación de usar la herramienta.
-- Registra permiso y condiciones del servicio.
-- La tabla de errores incluye tipo, gravedad y corrección.
-- Muestra cotejo y lectura de llegada como pasos separados.
-- Verifica datos, nombres y citas.
-- La declaración es concreta y nombra a quien responde.
-
-Rúbrica breve:
-
-- **Insuficiente:** revisión solo estilística, sin cotejo ni declaración útil.
-- **Suficiente:** errores detectados y corregidos con clasificación básica y declaración completa.
-- **Sólido:** además, justifica cuándo no usar, analiza patrones de error y separa lo verificado de lo pendiente.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Diagnóstico | Impresiones | Observaciones por objeto | Muestra, escala y límites |
+| Medidas | Genéricas | Ligadas a riesgos | Priorizadas con coste y seguimiento |
+| Seguridad | Se omite | Se menciona | Separación de objetos y cuidado personal definidos |
 
 ## Límites
 
-Las capacidades de los sistemas cambian deprisa y los ejemplos aquí son ilustrativos, inventados. No afirmamos que un sistema falle en un porcentaje determinado ni que sea mejor que otro. Los términos de servicio y la legislación sobre derechos y datos varían y deben verificarse; no es asesoría legal.
+Esta clase no enseña restauración. No cubre materiales audiovisuales, pergamino, objetos museísticos especiales ni el diseño completo de un depósito. Los valores ambientales, las técnicas y los productos dependen del material y del clima; consulta a especialistas y fuentes actualizadas. El control de plagas y de hongos puede tener implicaciones sanitarias y legales.
 
-El uso de IA tiene implicaciones laborales y éticas sobre las que hay desacuerdo legítimo; este programa propone declararlo, limitarlo y revisarlo. En accesibilidad, una traducción automática de texto alternativo o de subtítulos también necesita revisión, porque de ella depende el acceso de algunas personas.
+Ética: no alteres un original sin dejar constancia. Accesibilidad: conservar y dar acceso se equilibran; las reproducciones pueden facilitar el uso a quienes no pueden manipular el objeto, siempre que los derechos lo permitan. Uso de IA: un sistema puede sugerir causas, pero no sustituye la observación ni el criterio profesional.
 
-### ¿Cómo sé si el borrador está bien sin saber el idioma original?
+### ¿Sirve plastificar un documento?
 
-No puedes saberlo. Puedes juzgar la fluidez y la coherencia interna, pero no la fidelidad. Para eso necesitas a alguien competente en ambas lenguas, o no publicar.
+No. El plastificado con calor es agresivo y difícil de deshacer. Usa fundas estables que permitan sacar el documento.
 
-### ¿Tengo que declararlo si cambié casi todo?
+### ¿Es un sótano siempre mal depósito?
 
-Sí, si usaste la herramienta en el proceso y el proyecto o el contrato lo piden. Describe lo que de verdad pasó, incluido que se reescribió la mayor parte; la declaración no penaliza la honestidad.
+No siempre, pero suele tener humedad y riesgo de inundación. Mídelo antes de decidir.
 
-### ¿Puedo usarla para entender un texto que no voy a publicar?
+### ¿Conviene limpiar los libros?
 
-Sí, si las condiciones lo permiten y el texto no es sensible, recordando que puede estar equivocada.
+Quitar polvo con suavidad puede ser útil en objetos robustos. No limpies húmedo ni con productos; ante fragilidad, detente.
 
-### ¿Una revisión por otra máquina sirve?
+### ¿Puedo guardar libros en bolsas de plástico?
 
-Puede señalar cosas, pero no sustituye a una persona competente ni asume responsabilidad.
+Con prudencia. Una bolsa cerrada puede atrapar humedad y favorecer moho, y algunos plásticos liberan sustancias. Si separas un objeto contaminado en una bolsa, es una medida temporal que se revisa pronto.
 
-### ¿La máquina reemplaza a quien traduce?
+### ¿Qué hago si no tengo ningún presupuesto?
 
-Depende de qué se entienda por traducir. Puede producir borradores; no puede asumir responsabilidad, preguntar a la autora con criterio, decidir qué efecto debe sobrevivir ni firmar. Las consecuencias para el empleo son un debate abierto, y esta clase no lo cierra.
+Hay medidas sin coste: elevar cajas, mover estantes de paredes frías, cubrir la luz, limpiar, rotular, anotar e inspeccionar. Documentar las carencias también es útil, porque permite pedir recursos con datos.
 
-### ¿Puedo pedirle al sistema que revise su propio borrador?
+### ¿Cómo convenzo a la dirección de invertir en conservación?
 
-Puedes, y a veces señala algo útil, pero también puede confirmar su error o proponer cambios innecesarios con la misma seguridad. Trata sus observaciones como preguntas que debes verificar contra el original, nunca como un segundo par de ojos independiente.
+Enseña el problema en el lugar: una caja deformada, una lectura de humedad, el precio aproximado de rehacer o de no poder rehacer lo perdido. Acompaña la petición con un orden claro de medidas, empezando por las que casi no cuestan. Di también qué riesgo seguirá existiendo si solo se aprueba una parte, sin exagerar. Una petición pequeña, concreta y con fecha suele aprobarse antes que un proyecto grande sin prioridades, y abre la puerta al siguiente paso. Fotografías fechadas del antes y del después permiten además mostrar que la primera inversión sirvió.
+
+### ¿Cuándo doy por terminado el plan?
+
+Un plan de conservación no se termina: se revisa. Lo que sí puede darse por listo es su primera versión, cuando cada riesgo importante tiene una medida, una persona y una fecha, y cuando alguien distinto de quien lo escribió entiende qué hacer ante una gotera. Pon en el calendario la primera revisión antes de cerrar el documento. Incluye en esa revisión una vuelta por el depósito con el plan en la mano, porque los muebles se mueven, las cajas cambian de sitio y lo escrito deja pronto de describir lo que hay. Anota las diferencias y corrige lo que corresponda, el plan o la sala.
 
 ## Fuentes
 
-- ISO 18587:2017, *Translation services — Post-editing of machine translation output — Requirements*. Qué respalda: posedición completa y competencias; hay una revisión en preparación, comprobar el estado. (sugerida, no consultada en esta versión)
-- ISO 17100, *Translation services — Requirements for translation services*. Qué respalda: proceso y revisión de servicios de traducción. (sugerida, no consultada en esta versión)
-- Federación Internacional de Traductores (FIT), Carta del Traductor. Qué respalda: deberes de fidelidad y responsabilidad profesional. (sugerida, no consultada en esta versión)
-- W3C, *Understanding Success Criterion 1.2.2: Captions (Prerecorded)*. https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html Qué respalda: exigencia de contenido sincronizado completo en subtítulos accesibles. (oficial, consultada el 2026-12-26)
-- Koehn, Philipp. *Neural Machine Translation*, Cambridge University Press. Qué respalda: principios de los sistemas neuronales. (sugerida, no consultada en esta versión)
+- ISO 11799:2024, *Information and documentation — Document storage requirements for archive and library materials*. Qué respalda: requisitos de depósitos para materiales de archivo y biblioteca (sugerida, no consultada en esta versión).
+- ISO 9706, *Information and documentation — Paper for documents — Requirements for permanence*. Qué respalda: la noción de papel permanente (sugerida, no consultada en esta versión).
+- Canadian Conservation Institute, materiales sobre agentes de deterioro. Qué respalda: clasificación de causas de daño (sugerida, no consultada en esta versión).
+- IFLA, *Principles for the Care and Handling of Library Material*. Qué respalda: almacenamiento y manipulación en bibliotecas (sugerida, no consultada en esta versión).
+- Northeast Document Conservation Center, hojas técnicas de preservación. Qué respalda: respuesta ante emergencias con agua y cuidado de materiales (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Revisión de traducción y cotejo y en Traducción asistida (TAO) y memorias de traducción, y se relaciona con el bloque de IA aplicada al ecosistema editorial. Sus preguntas de responsabilidad conducen a la clase siguiente, Ética de la traducción: fidelidad y visibilidad del traductor, donde discutirás qué se le debe al original, al público y a quien traduce cuando ninguna elección es neutral.
+Se apoya en Tipografía, diseño y producción física para entender los materiales y se vincula con Gestión de fondos editoriales históricos, donde decidirás qué fondo proteger primero. El registro de incidentes continúa la lógica de Archivística básica para editoriales.
+
+La siguiente clase, Preservación digital: formatos, migración y OAIS, traslada el problema a los archivos: no se mojan ni se amarillean, pero pueden dejar de abrirse.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.15](../../31/15/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.17 →](../../31/17/README.md)**
+**[← Clase 31.15](../../31/15/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.17 →](../../31/17/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

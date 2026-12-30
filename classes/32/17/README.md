@@ -1,349 +1,346 @@
 <div align="center">
 
-# 📗 Clase 32.17 — Políticas de plataformas sobre IA
+# 📗 Clase 32.17 — Ética de la traducción: fidelidad y visibilidad del traductor
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 17 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 17 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.16](../../32/16/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.18 →](../../32/18/README.md)**
+**[← Clase 32.16](../../32/16/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.18 →](../../32/18/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-De IA asistida vs generada traes la distinción entre ayudar sobre un texto humano y producir contenido nuevo. De Copyright, procedencia y privacidad traes una idea que aquí se vuelve práctica: cumplir la ley no basta, porque además aceptas las reglas de cada servicio donde publicas. Esas reglas son contratos privados, cada empresa las redacta a su manera y puede modificarlas.
+A lo largo de este bloque has tomado decisiones que parecían técnicas y eran morales: qué hacer con un chiste, si convertir unidades, cómo transliterar un nombre, qué declarar cuando una máquina ayudó. Traes de Traducción y derechos: licencias y contratos la distinción entre obra original y traducción, de Traducción con IA: límites y revisión humana la idea de que la responsabilidad no se delega y de Localización de libros: más allá de traducir el criterio de anotar lo que cambia. Ahora las miras juntas y preguntas qué se le debe a quién.
 
-El caso conductor es inventado. La editorial de Lucía Ferrer va a publicar una guía práctica de jardinería en macetas. El texto lo escribió una autora, Valeria pidió a una herramienta que señalara repeticiones y erratas, Jorge generó tres ilustraciones pequeñas que luego retocó, y el índice alfabético lo propuso una herramienta y lo corrigió Mateo. Quieren venderla en varias tiendas. En la reunión, alguien dice: «Con poner que se usó IA, listo». Nadie ha abierto todavía ninguna política.
+El caso conductor es el de Camila Duarte, personaje inventado. Camila traduce una novela juvenil escrita hace varias décadas en otro idioma. En un diálogo, un adulto respetable usa una expresión despectiva hacia un grupo de personas, y la narración no la cuestiona. La editorial, preocupada, propone «suavizarla» sin decir nada. La autora ya falleció y su heredera administra los derechos. Camila tiene que decidir, y lo que decida afectará a lectores de catorce años, a la heredera, a las personas aludidas y a su propio nombre en la portada.
 
-Vas a producir un archivo llamado `politicas-plataformas.md`: un cuadro de tres plataformas con la fecha de consulta, la dirección de la fuente, lo que exigen o prohíben en sus propios términos y las acciones que tu obra necesita en cada una. Los ejemplos de políticas que verás en esta clase se consultaron el 26 de diciembre de 2026. Léelos como ejemplos de cómo leer, no como el estado actual: verifica la vigencia antes de publicar.
+Vas a producir un archivo `posicion-etica.md`: un texto de una página con tu posición razonada sobre una decisión ética de traducción y sus alternativas.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Localizar la política oficial de una plataforma y distinguirla de resúmenes de terceros.
-2. Anotar una consulta con fecha, dirección y el texto que sostiene cada conclusión.
-3. Aplicar las definiciones de una plataforma a cada elemento de una obra.
-4. Comparar al menos tres enfoques de regulación y sus consecuencias prácticas.
-5. Convertir una política en acciones concretas, con responsable.
-6. Mantener el cuadro al día y saber qué hacer ante un rechazo o una duda.
+1. Explicar por qué la fidelidad admite varios sentidos y declarar cuál aplicas.
+2. Distinguir la adaptación legítima de la alteración que engaña.
+3. Argumentar una decisión sensible considerando a las distintas personas afectadas.
+4. Reconocer las condiciones materiales de quien traduce como cuestión ética.
+5. Saber qué derechos morales pueden estar en juego y cuándo pedir asesoría.
+6. Redactar una nota o prólogo que informe sin sermonear.
 
 ## Por qué importa
 
-Las tiendas y distribuidoras deciden qué aceptan. Un libro puede ser perfectamente legal y ser rechazado, retirado o provocar la suspensión de una cuenta por incumplir una regla de la casa. Para una editorial pequeña, perder el acceso a un canal puede pesar más que una multa.
-
-Además, las plataformas no hablan el mismo idioma. Lo que una llama «generado» otra ni lo nombra; una pide declarar imágenes y otra se fija en si el resultado es repetitivo o engañoso. Resumirlo en «se puede» o «no se puede» produce errores en las dos direcciones: declarar lo que no hace falta, con posibles efectos sobre cómo se presenta el libro, o callar lo que sí se pide.
-
-Y cambian. Un cuadro sin fecha es un rumor con formato de tabla. La competencia que vas a adquirir no es memorizar reglas, sino encontrarlas, leerlas y convertirlas en trabajo.
+Un libro traducido dice algo en nombre de otra persona. Si cambias lo que dijo sin avisar, pones palabras en su boca y engañas a quien lee. Si lo conservas sin pensar, puedes reproducir un daño que hoy sabes reconocer. Ninguna de las dos salidas es neutral. Y detrás hay una persona que hace el trabajo, muchas veces mal pagada o invisible.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Política de plataforma | Condiciones que aceptas al publicar | Se aplica aunque la ley no diga nada |
-| Definiciones propias | Cada empresa define sus términos | La misma obra se clasifica de formas distintas |
-| Declaración | Información que das al subir el libro | Omitirla puede tener consecuencias en la cuenta |
-| Reglas de calidad | Prohíben lo repetitivo, ilegible o engañoso | Alcanzan a la IA sin nombrarla |
-| Fecha de consulta | Momento en que leíste la regla | Sin ella no sabes si sigue valiendo |
-| Registro | Qué se hizo en cada elemento | Permite responder con precisión |
+| Fidelidad | Varios sentidos posibles | Define qué se promete al lector |
+| Transparencia | Avisar de lo que cambia | Evita el engaño |
+| Visibilidad | Crédito y lugar del traductor | Reconoce autoría y responsabilidad |
+| Condiciones | Pago, plazo, derechos | Sin ellas no hay buen trabajo |
+| Textos sensibles | Daño posible de una palabra | Exige razón, no reflejo |
 
 ## La idea, paso a paso
 
-### Qué es una política de plataforma
+### Qué significa ser fiel
 
-Una **plataforma**, en este contexto, es un servicio que publica, distribuye o vende tu obra: una tienda de libros electrónicos, un sistema de autopublicación, una distribuidora, un servicio de audiolibros. Su **política de contenido** es el conjunto de reglas sobre lo que admite y lo que pide al subirlo. Forma parte del contrato que aceptas al abrir la cuenta.
+«Fidelidad» parece una palabra clara y no lo es. Puede referirse a las palabras, al sentido, al tono, al efecto en el lector o a la intención de quien escribió. A menudo chocan. Un juego de palabras conservado literalmente pierde la gracia; conservado en su efecto, pierde las palabras. Ser fiel exige decidir a qué, y decirlo.
 
-Se distingue de la ley en tres cosas. La dicta una empresa, que puede cambiarla según sus condiciones. La aplica esa misma empresa, a veces con revisión automática, y los mecanismos de reclamación son los que ella ofrezca. Y se refiere a su servicio: que una tienda acepte algo no dice nada sobre otra, ni sobre su licitud.
+La fidelidad a la intención es la más resbaladiza. No siempre la conoces y, cuando la supones, corres el riesgo de atribuir a la autora lo que tú preferirías que pensara. Apóyate en el texto: qué hace ese pasaje dentro de la obra, cómo lo trata la narración, qué efecto produjo en su contexto. Si hay documentos o una persona que conozca la obra, consulta.
 
-Se distingue también de la ética editorial. Puedes decidir declarar a tus lectores más de lo que la tienda exige. Eso es una decisión tuya, legítima, que conviene tomar aparte.
+Contraejemplo: justificar cualquier cambio con «la autora habría querido». Es una frase que cierra la discusión sin razones.
 
-### Dónde está la fuente
+### El pacto con quien lee
 
-La fuente es la página oficial de ayuda, las condiciones o las normas de contenido publicadas por la propia plataforma, idealmente leídas en el idioma original si la traducción genera dudas. No son fuente una entrada de blog, un vídeo, un foro ni la respuesta de un asistente de IA, aunque acierten.
+Cuando alguien compra una novela traducida, asume un pacto implícito: que lo que lee corresponde en lo esencial a lo que escribió la autora, que los cambios inevitables están al servicio de esa correspondencia y que, si hubo una alteración de peso, se le dirá. Nadie firma ese pacto, pero su ruptura se nota cuando alguien compara las dos versiones y descubre que falta un capítulo o que un final es distinto.
 
-Los resúmenes de terceros sirven para saber que algo cambió y qué buscar. Al preparar esta clase, por ejemplo, algunos resúmenes de terceros daban versiones contradictorias sobre si cierta distribuidora tenía o no una regla sobre IA. La página oficial de la distribuidora resolvió la duda. Ese es el hábito: usar lo secundario como pista y lo primario como prueba.
+Este pacto ayuda a resolver dudas cotidianas. Convertir grados Fahrenheit a Celsius en una receta no lo rompe: el lector espera poder cocinar. Cambiar el nombre de un plato regional por otro parecido puede no romperlo si la escena no depende de ese plato. Eliminar una relación entre dos personajes porque se considera incómoda para el mercado lo rompe: el lector cree leer una historia y le están dando otra. En cada caso, la prueba es la misma: ¿qué pensaría esa persona si lo supiera?
 
-Anota la dirección exacta, la fecha, el título de la página y la frase o el apartado que respalda tu conclusión. Guarda una copia local del fragmento, para uso interno. Si la página no muestra cuándo se actualizó, tu fecha de consulta es la única referencia.
+El pacto cambia según el género. En una adaptación infantil que se anuncia como tal, se espera una versión abreviada; en una traducción de un ensayo, se espera que los argumentos lleguen completos, incluso los que el editor encuentre débiles. Presentar una versión adaptada como traducción íntegra es engañar aunque cada frase conservada sea exacta.
 
-### Primer ejemplo: distinguir generado de asistido
+### Domesticar y extrañar
 
-La guía de contenido de Kindle Direct Publishing, de Amazon, consultada el 26 de diciembre de 2026, distingue dos categorías. Llama generado a las imágenes, textos o traducciones creados por una herramienta basada en IA, y añade que siguen considerándose así aunque después se editen de forma sustancial. Pide informar de ese contenido al publicar un libro nuevo y al republicar uno existente tras editarlo. Llama asistido a lo que has creado tú y luego has editado, mejorado o revisado con herramientas de IA, e incluye el usarlas para generar ideas si el texto o las imágenes los creaste tú; ese uso no pide informarlo. En ambos casos, quien publica responde de que el contenido cumpla todas las normas, incluidas las de propiedad intelectual.
+Una vieja discusión opone dos orientaciones. **Domesticar** acerca el texto al lector de llegada: cambia referencias, suaviza la sintaxis, hace que parezca escrito aquí. **Extrañar** conserva rasgos que recuerdan que el texto viene de otra parte: nombres, costumbres, giros. El teórico Lawrence Venuti popularizó en inglés esta oposición en relación con la invisibilidad de quien traduce, defendiendo que la fluidez oculta el trabajo y la diferencia.
 
-Aplica eso a la guía de jardinería. El texto de la autora con repeticiones y erratas señaladas: asistido, según esas definiciones. Las tres ilustraciones creadas por una herramienta y retocadas por Jorge: generadas, porque la edición posterior no las reclasifica. El índice propuesto por la herramienta y corregido: es un caso que la definición no nombra expresamente. Es texto, pero derivado del libro. La lectura prudente es tratar la propuesta como generada o, mejor, preguntar a la plataforma y guardar la respuesta.
+Ninguna es moralmente superior por definición. Domesticar puede borrar una cultura; puede también permitir que un niño disfrute un cuento. Extrañar puede respetar la diferencia; puede convertirla en decorado exótico. La pregunta útil es qué se sacrifica, quién lo sacrifica y si se avisa.
 
-Fíjate en que la categoría no depende de cuánto trabajó Jorge, sino de quién creó la imagen. Quien crea que «la retoqué tanto que ya es mía» está aplicando su definición y no la de la plataforma.
+### Un caso intermedio: la marca de la época
 
-### Segundo ejemplo: restringir según el origen
+Imagina una novela antigua en la que un personaje femenino se presenta con expresiones que hoy suenan condescendientes, pero que no son insultos. La narración las da por naturales. Aquí la tentación de modernizar es fuerte y sutil: basta con elegir un sinónimo más neutro en veinte lugares para que la época parezca más amable de lo que fue. Ninguno de esos cambios merecería una nota por separado, y todos juntos alteran el retrato de una sociedad.
 
-Las normas de contenido de Draft2Digital, distribuidora de libros autopublicados, consultadas el mismo día, dicen que apoyan el contenido asistido por IA, pero no aceptan el generado enteramente por modelos sin una edición humana extensa, ni el producido solo por máquinas o procesos automáticos, que tratan junto al contenido fabricado en masa.
+Este caso muestra por qué la ética no se decide frase a frase. Conviene definir el criterio para toda la obra antes de empezar, por ejemplo: «se conserva el trato propio de la época en la voz de los personajes y en el narrador, sin añadir énfasis ni atenuar». Una vez escrito, cada decisión se contrasta con él, y la desviación visible se justifica. Sin criterio previo, el texto acaba reflejando el estado de ánimo de cada jornada de trabajo.
 
-El enfoque es distinto del anterior. No se centra en una casilla de declaración, sino en qué se admite. Y usa una expresión que requiere juicio, «edición extensa». Para la guía de jardinería, con texto humano, la distinción no parece problemática. Para un recetario armado a partir de instrucciones y publicado casi sin tocar, sí.
+### Visibilidad: quién hizo este texto
 
-Cuando una regla usa palabras de grado, no inventes un porcentaje. La política no dice que cambiar cierta proporción baste. Documenta qué hizo una persona y, si la duda es real, pregunta antes de subir.
+La persona que traduce escribe el texto que lees. Que su nombre aparezca es, ante todo, una cuestión de hecho: responde de esas frases. Su ausencia en la portada o en los créditos oculta trabajo y responsabilidad.
 
-### Tercer ejemplo: reglas que no nombran la IA
+La visibilidad tiene varias capas: nombre en portada o en portadilla, ficha en el catálogo, mención en reseñas, biografía, posibilidad de firmar un prólogo, participación en presentaciones, inclusión en metadatos. Las prácticas varían mucho entre países y editoriales. La Recomendación de Nairobi de la UNESCO sobre la protección de quienes traducen, adoptada en 1976, sugiere entre otras cosas acuerdos escritos, remuneración equitativa, derechos limitados con precisión y mención destacada del nombre. Es una recomendación, no una ley: su aplicación depende de cada país y de cada contrato.
 
-La política de contenido para editores de Google Play Libros, consultada el 26 de diciembre de 2026, no menciona la inteligencia artificial para los libros. Sí prohíbe el texto sin sentido o repetitivo que no aporte valor, el contenido disponible gratis en la red o sin profundidad, los archivos con problemas graves de formato o ilegibles, los audios narrados por máquina de baja calidad o poco claros, y los libros que induzcan a error, por ejemplo con títulos o cubiertas confundibles con otros o resúmenes presentados como la obra completa.
+Las **condiciones materiales** son parte de la ética. Un plazo imposible produce errores que luego se atribuyen a quien tradujo. Un pago que no permite revisar obliga a entregar sin releer. Si eres editora, tu decisión sobre tarifas y plazos es una decisión ética sobre el texto que publicas.
 
-La conclusión correcta no es «allí la IA está permitida». Es que no hay una regla específica en esa página y que las reglas de calidad y engaño se aplican a cualquier libro, venga de donde venga. Además, puede haber otras condiciones del mismo programa que no leíste. Anota exactamente eso: «no encontrada mención en la página consultada».
+### Plazo, corrección y el derecho a un buen texto
 
-![Comparación de tres enfoques que puede adoptar una plataforma: pedir declaración, limitar lo generado sin edición humana o juzgar por calidad sin nombrar la IA](../../../assets/diagramas/clases/32-17-2.svg)
+Hay una dimensión poco discutida: qué puede exigir quien traduce sobre su propio trabajo una vez entregado. Cuando una editorial corrige el manuscrito sin enseñar los cambios, el texto publicado puede contener decisiones que la persona firmante no tomó y que quizá rechazaría. Es razonable pedir ver las correcciones, discutirlas y tener un plazo para revisarlas. A cambio, se responde a tiempo y se argumenta con ejemplos, no con «lo dejé así porque sí».
 
-La comparación resume los tres enfoques: pedir que declares, restringir por cómo se produjo y juzgar el resultado. Sostiene que una sola estrategia interna, como «ponemos una nota y ya», no cubre los tres. No vale como clasificación permanente de ninguna empresa: una plataforma puede combinar enfoques y cambiar de uno a otro.
+Esta exigencia protege también al lector. Una corrección de estilo que no ha cotejado el original puede «mejorar» una frase y cambiar su sentido, como viste en la clase de cotejo. Que quien traduce revise las pruebas no es un privilegio: es la última barrera contra un error que aparece con su nombre. Escríbelo en el contrato o, al menos, en el calendario.
 
-### Otros canales y formatos
+Si no llegas a acuerdo sobre un cambio importante, pide que conste tu posición. Retirar el nombre es un recurso extremo que depende del contrato y de la ley, y que conviene consultar antes de amenazar con él.
 
-El audio merece atención propia. Algunos servicios de audiolibros exigen narración humana salvo autorización, otros aceptan voz sintética con aviso y algunos ofrecen sus propias voces. Las condiciones difieren y cambian; antes de producir un audio, lee las del canal donde quieres venderlo, porque el coste de equivocarte es rehacer horas de grabación. La clase Voz sintética desarrolla el formato.
+### Derechos morales
 
-También cuentan las distribuidoras que envían tu libro a muchas tiendas. Pueden aplicar sus reglas y, además, las de cada destino. Y las librerías, bibliotecas, premios, revistas o plataformas de financiación colectiva tienen a menudo sus propias condiciones sobre IA. Si el libro va a un concurso, lee las bases.
+El Convenio de Berna reconoce a los autores derechos que no se transfieren con los económicos: a reivindicar la paternidad de la obra y a oponerse a deformaciones o modificaciones que perjudiquen su honor o reputación. La misma norma atribuye al autor el derecho exclusivo de traducir y autorizar traducciones, y protege las traducciones como obras originales sin perjuicio de los derechos sobre el original. Cómo se aplican y cuánto duran depende de la legislación de cada país, y este es un terreno para asesoría legal.
 
-No olvides las promociones. Los anuncios y las publicaciones en redes pueden tener reglas sobre imágenes generadas y sobre afirmaciones engañosas, distintas de las que rigen el libro.
+Para esta clase, la consecuencia práctica es clara: alterar de forma sustancial un texto sin autorización puede ser un problema jurídico además de ético. La autorización de quien tiene los derechos, incluida una heredera, no es un trámite.
 
-### Lo que la plataforma puede hacer si no cumples
+![Comparación en tres columnas entre los deberes hacia el original y su autoría, hacia el público lector y hacia la persona que traduce](../../../assets/diagramas/clases/32-17-1.svg)
 
-Las consecuencias posibles las fija cada contrato y van desde pedir una corrección hasta rechazar el libro, retirar uno ya publicado, limitar la cuenta o cerrarla. Antes de publicar, busca en las condiciones qué ocurre con las regalías pendientes, qué proceso de reclamación existe y si una infracción en un título puede afectar a los demás. Esa última respuesta cambia la forma de arriesgar: probar suerte con un libro dudoso puede poner en juego todo el catálogo alojado en la misma cuenta.
+Las tres columnas muestran deberes que no coinciden. Un cambio que alivia a los lectores puede traicionar a la autora; uno que respeta a la autora puede exponer a un lector vulnerable; una solución rápida que ahorra costes puede recaer sobre quien traduce. No hay una columna que gane siempre. La comparación omite a las personas nombradas en el texto, que también tienen intereses.
 
-Ten presente que la revisión puede ser automática y equivocarse. Un texto escrito por una persona puede activar un filtro de repetición, por ejemplo un cuaderno de ejercicios con instrucciones idénticas en cada página. Por eso el registro protege en ambas direcciones: sirve para corregir lo que hiciste mal y para explicar lo que hiciste bien.
+### Textos sensibles
 
-Anticipa además los libros de estructura repetitiva legítima, como diarios, agendas o cuadernos para colorear. Algunas plataformas tienen reglas específicas para este tipo de publicaciones. Léelas antes de diseñar el interior, no después del rechazo.
+Un pasaje puede contener insultos, estereotipos, violencia o datos que hoy se consideran inaceptables. Las respuestas posibles van desde conservar tal cual hasta sustituir, omitir o contextualizar. Cada una tiene costos.
 
-### Clasificar la obra por elementos
+**Conservar** respeta el documento y muestra la época; puede dañar al lector que se ve aludido, sobre todo si es joven y no tiene contexto. **Conservar con contexto**, mediante nota, prólogo o advertencia, mantiene el texto e informa; la nota puede sobreexplicar o interrumpir. **Sustituir por un equivalente más suave** reduce el daño inmediato y altera la obra: el adulto de la novela de Camila dejaría de ser quien era. **Omitir** borra. **Modificar sin avisar** es la opción más problemática porque engaña a lectores y autoría.
 
-Una obra no es «con IA» o «sin IA». Es un conjunto de elementos: texto principal, traducción, ilustraciones, cubierta, índice, sinopsis, descripción comercial, palabras clave, audio. Cada uno tiene su historia. Para clasificar, haz un inventario y apunta para cada elemento quién lo creó, qué herramienta intervino y en qué momento.
+Las preguntas que ordenan la decisión son: ¿qué hace ese pasaje en la obra? ¿La narración lo critica, lo celebra o lo deja pasar? ¿Quién lee y en qué contexto, por ejemplo en un aula con mediación o a solas? ¿Qué autorización tengo? ¿Qué dirían personas pertenecientes al grupo aludido?
 
-Ese inventario sale del registro de procedencia. Si no existe, reconstruirlo meses después depende de la memoria, que no distingue bien entre «me sugirió la idea» y «me escribió el párrafo». La falta de registro lleva a dos fallos opuestos: negar lo que se usó o declarar todo por si acaso.
+Sobre esto último, algunas editoriales contratan lecturas de sensibilidad: personas que señalan problemas de representación. Puede ser útil como información; no sustituye la decisión ni representa a todo un grupo. Se debe remunerar.
 
-Incluye las herramientas que no parecen IA. Un corrector integrado, un eliminador de objetos en un programa de imagen o una función de «ampliar fondo» pueden generar contenido. Pregunta qué hace realmente cada función.
+### Autocensura y presión del mercado
 
-### Cómo leer una página de política
+No todos los cambios se piden en voz alta. Una traductora puede suavizar algo porque imagina que la editorial no lo aceptará, porque teme una reacción en redes o porque sabe que el libro se venderá a escuelas. Esto es autocensura, y es difícil de ver porque nadie dio una orden. El antídoto es escribir la duda y plantearla a la editora en lugar de resolverla a solas.
 
-Una política no se lee como un artículo, de arriba abajo y una vez. Se lee buscando cosas concretas. Empieza por las **definiciones**, porque todo lo demás depende de ellas. Sigue por las **obligaciones**, que suelen reconocerse por verbos como «debes» o «te pedimos». Luego las **prohibiciones**, las **consecuencias** del incumplimiento y, por último, las **remisiones** a otras páginas, que a menudo contienen la mitad del asunto.
+La presión también puede venir de un mercado concreto: que se eliminen referencias políticas, religiosas o sexuales para que el libro se publique. Las leyes y las normas de cada país imponen restricciones reales, y quien vende derechos puede encontrarse ante la alternativa de publicar alterado o no publicar. No hay una respuesta única. Lo que sí puede exigirse es que la autora o quien tiene sus derechos sepa lo que se cambiará y lo acepte, y que el lector no reciba como íntegro lo que no lo es cuando las condiciones lo permitan. Saber dónde está tu límite, y decirlo antes de firmar, es parte del oficio.
 
-Presta atención a tres palabras pequeñas. «Incluido» amplía una categoría: si la guía dice que el contenido generado comprende texto, imágenes y traducciones, una traducción automática queda dentro aunque tú la llames de otro modo. «Salvo» abre excepciones que hay que leer enteras. Y «puede» indica una facultad de la empresa, no un derecho tuyo: «podemos rechazar» no promete que lo harán en un caso y no en otro.
+### La relación con la autora
 
-Lee también lo que la página no define. Si pide declarar traducciones generadas, ¿qué pasa con una traducción humana que consultó una herramienta en tres frases? Según las categorías expuestas antes, parecería asistencia, pero la conclusión es tuya, y por eso la escribes como interpretación y no como cita.
+Cuando la autora está viva, muchas dudas se resuelven preguntando. Pregunta con precisión y ofrece alternativas: «este chiste depende de un sonido; puedo conservar el sentido literal y perder el chiste, o hacer otro chiste sobre el mismo tema; ¿qué es más importante para ti?». Explica lo que ella quizá no conozca de tu público, sin pedirle que traduzca.
 
-Si lees en un idioma que no es el tuyo, anota el término original junto a tu traducción. «Assisted» y «generated» se traducen sin dificultad; otras palabras de grado o de calidad pierden matices, y la duda debe quedar visible.
+Recuerda que su opinión pesa, pero no convierte en correcto un cambio que engaña a quien lee ni puede exigir que escribas en tu idioma frases que no funcionan. La colaboración no elimina el criterio. Si discrepan en algo importante, registren el desacuerdo y decidan quién tiene la última palabra según el contrato.
 
-**Contraejemplo.** Alguien lee el título del apartado, ve las palabras «inteligencia artificial» y la frase «no es necesario informar», y deja de leer. No vio que esa frase se refería solo a la categoría asistida. La página decía lo contrario para su caso dos párrafos más arriba.
+### Visibilidad de la intervención
 
-### De la política a la acción
+![Cuatro cuadrantes que cruzan intervención grande o pequeña con si se declara o no, para distinguir prácticas honestas de ocultas](../../../assets/diagramas/clases/32-17-3.svg)
 
-![Secuencia de cinco pasos para convertir la política de una plataforma en acciones: localizar la fuente, fechar, extraer definiciones, clasificar la obra y decidir y guardar](../../../assets/diagramas/clases/32-17-1.svg)
+El eje de la derecha, declarar, cambia el juicio. Un ajuste pequeño no requiere nota: traducir es ajustar. Una adaptación grande puede ser legítima si se presenta como tal. Lo problemático es el cuarto cuadrante: un cambio grande que el lector ignora. La frontera entre «pequeño» y «grande» no es exacta; si dudas, considera si el lector se sentiría engañado al enterarse.
 
-El flujo muestra que la lectura termina en una acción anotada, no en una opinión. Sostiene que la clasificación de tu obra viene después de extraer las definiciones: si clasificas primero con tus palabras, forzarás el texto de la política para que encaje. No sirve cuando la plataforma no publica reglas claras; entonces la acción es preguntar y esperar, o no publicar allí.
+### La nota de traducción
 
-Las acciones posibles son pocas: declarar en el formulario; sustituir un elemento, por ejemplo cambiar una ilustración generada por una dibujada; editar más a fondo y documentarlo; añadir un aviso al lector; consultar a la plataforma; o no publicar en ese canal. Cada una con responsable y fecha.
+Una nota puede resolver sin traicionar. Conviene que sea breve, informativa y sin tono de reproche: qué dice el original, qué se decidió y por qué. «El original usa un término que hoy se considera despectivo; se conserva porque caracteriza al personaje» informa. «Lamentamos la ignorancia de la época» juzga sin aportar. Un prólogo puede desarrollar el contexto. En literatura infantil y juvenil, una guía para docentes puede ser más útil que una nota al pie.
 
-### Varias plataformas, un solo libro
+### Ética de los datos y de las personas reales
 
-Publicar en varios canales obliga a decidir si haces una sola edición o varias. Una sola edición, que cumpla la regla más exigente de todos, es más fácil de mantener: un archivo, unos créditos, un registro. Varias ediciones permiten aprovechar lo que cada canal admite, a cambio de vigilar que no se crucen y de gestionar identificadores y metadatos distintos cuando corresponda.
+En no ficción, un texto puede nombrar a personas vivas con datos personales o afirmaciones discutibles. Traducirlo y publicarlo en otro país es volver a difundirlo, donde quizá la ley de privacidad o difamación sea distinta. Consulta antes de publicar. La responsabilidad no desaparece porque las palabras fueran de otra persona.
 
-Para una editorial pequeña, la primera opción suele ser la sensata. El criterio de la más exigente tiene, sin embargo, una trampa: no siempre hay una más exigente en todo. Una tienda puede pedir más declaración y otra más restricciones de origen. Hay que cumplir la unión de las reglas, no elegir una ganadora.
+### El reconocimiento y la remuneración como asunto de equipo
 
-Cuando no sea posible cumplirlas todas con la misma obra, la decisión es comercial: qué canales pesan más para este libro. Escríbela con su razón. Meses después alguien preguntará por qué el libro no está en cierta tienda, y «no nos aceptaron las imágenes y preferimos no cambiarlas» es una respuesta que permite revisar la decisión si la regla cambia.
+Una editorial pequeña puede pensar que no tiene margen para pagar bien. Tiene sin embargo decisiones a su alcance: plazos realistas, pagos en fechas acordadas, derechos cedidos con alcance y duración definidos en lugar de «todo, para siempre», reversión si el libro deja de estar disponible, ejemplares, y crédito completo. Ninguna de ellas es una cifra de tarifa, y todas cambian el equilibrio.
 
-Ten en cuenta también la coherencia de los metadatos. Si en una ficha figura como ilustrador quien solo retocó imágenes generadas, o si el nombre de una herramienta aparece como coautora porque el formulario tenía un campo libre, estarás diciendo algo inexacto. Los criterios de autoría y los créditos se deciden con el equipo y las reglas de cada canal, no con lo que quepa en una casilla.
+Del otro lado, quien traduce tiene obligaciones: entregar en plazo o avisar a tiempo, declarar lo que no domina, no aceptar un texto que no puede hacer con rigor, no ceder a la prisa lo que requiere verificación y señalar errores del original. La ética es recíproca. Si cada parte exige y ninguna promete, nada mejora.
 
-### Cuando la regla es ambigua
+Las asociaciones profesionales de traductores suelen publicar orientaciones de contratos y buenas prácticas, y la recomendación de la UNESCO menciona el papel de esas asociaciones para fijar estándares y ayudar a resolver disputas. Consulta la que corresponda a tu país y recuerda que no obliga por sí sola.
 
-Las políticas se escriben para millones de casos y dejan huecos. Ante un hueco, procede en este orden. Relee las definiciones y los ejemplos de la propia página. Busca las preguntas frecuentes oficiales. Pregunta a la plataforma por un canal que deje constancia, describiendo el caso con precisión. Mientras no haya respuesta, elige la interpretación que no te obligue a ocultar nada.
+### Traducción indirecta y pseudotraducción
 
-No publiques primero para «ver si pasa». Que un libro supere una revisión automática no significa que cumpla: puede revisarse después, por una queja o por un cambio de criterio.
+Traducir desde una traducción intermedia es a veces necesario; la honestidad pide decirlo en los créditos, porque los errores y decisiones de la intermedia se heredan. La pseudotraducción, un texto original presentado como traducido, puede ser un juego literario legítimo cuando el pacto con el lector lo permite, o un fraude cuando se usa para vender prestigio ajeno.
 
-### Rechazos, retiradas y reclamaciones
+### Neutralidad y conflictos de interés
 
-Si una plataforma rechaza un libro, lee el motivo tal como lo da y localiza la regla. Responde con hechos: qué elementos se crearon cómo, qué revisión hubo, qué estás dispuesto a cambiar. Un registro ordenado convierte una discusión de impresiones en una explicación.
+Quien traduce puede tener opiniones sobre el tema del libro. Traducir un texto que te parece equivocado no es endosarlo; alterar su argumento para que te convenza sí es un abuso. Si el desacuerdo es tan grande que no puedes hacerlo con rigor, puedes declinar. Si tienes un interés personal en el contenido, como ser mencionado o competir con el autor, decláralo.
 
-No vuelvas a subir el mismo archivo con otro título o desde otra cuenta. Suele estar prohibido y agrava el problema. Y si la retirada es un error, usa el proceso de apelación y guarda la correspondencia.
+### Cuando el error es del original
 
-### Comparar dos versiones de una regla
+Encuentras una fecha equivocada o una afirmación falsa. No la corrijas en silencio. Consulta a la autora o a la editorial, propón la corrección o una nota y deja constancia. Si no responden, decide con la editora y declara. Corregir en silencio puede alterar lo que se atribuye a la autora; reproducir sin avisar un error dañino, como una dosis, puede ser peor.
 
-Cuando vuelvas a consultar y el texto haya cambiado, no te limites a sustituir la copia. Pon las dos una junto a otra y marca qué frases aparecieron, cuáles desaparecieron y cuáles cambiaron una palabra. Después pregunta a cada cambio tres cosas: si modifica una definición, si añade o quita una obligación y si alcanza a libros ya publicados. La respuesta a la tercera no siempre está escrita; si no lo está, anótalo y pregunta.
+### Cómo razonar sin dogma
 
-Un cambio de una sola palabra puede importar más que un párrafo nuevo. Pasar de «recomendamos informar» a «debes informar», o añadir «traducciones» a una lista, altera tu lista de acciones. Guarda la versión anterior: es la prueba de qué regla seguiste cuando publicaste.
+![Secuencia de cinco pasos para razonar una decisión ética de traducción, desde describir el pasaje hasta registrar la decisión y su razón](../../../assets/diagramas/clases/32-17-2.svg)
 
-### Mantener el cuadro al día
+El flujo obliga a formular alternativas antes de decidir, lo que evita adoptar la primera solución cómoda. Incluye siempre la de no cambiar, porque a veces es la correcta. El paso final es registrar: una decisión escrita se puede revisar. El flujo no da la respuesta; ordena la discusión, y dos personas honestas pueden llegar a conclusiones distintas.
 
-![Ciclo de mantenimiento en cuatro momentos: consultar antes de publicar, anotar cambios, ajustar libros y procedimientos, y programar la siguiente revisión](../../../assets/diagramas/clases/32-17-3.svg)
+### Cuando las respuestas se contradicen
 
-El ciclo coloca la consulta antes de cada publicación y también antes de cada actualización de un libro ya publicado, porque algunas plataformas piden declarar al republicar. Muestra además que comparar con la copia anterior es lo que permite saber a qué libros afecta un cambio. Deja de valer si la revisión se hace solo cuando hay un lanzamiento: un catálogo vivo puede quedar fuera de norma sin que nadie toque nada.
+A veces dos deberes que parecen claros chocan sin salida limpia: una autora pide conservar una expresión que daña a un grupo, y la editorial de destino la quiere fuera. No hay algoritmo. Lo que ayuda es ordenar las preguntas: qué puedo demostrar y qué supongo; qué daño concreto es previsible y para quién; qué se puede reparar después y qué no; qué dice el contrato; quién tiene autoridad para decidir; qué puedo declarar al lector. Si la decisión final no es tuya, aun así te corresponde informar con claridad a quien decide, proponer alternativas y saber en qué punto dejarías el encargo. Un desacuerdo bien documentado es mejor que una concesión callada, y puede revisarse cuando cambie el contexto.
 
-Nombra a una persona responsable. «Todos estamos atentos» significa que nadie lo mira. Una revisión trimestral de diez minutos, con fecha anotada aunque no haya cambios, es suficiente para muchas editoriales pequeñas, y antes de cada lanzamiento se consulta de nuevo.
+### Lo que te deben a ti y lo que debes pedir
 
-### Lo que se escribe en el formulario
+La ética también protege a quien aprende. Si estás empezando, es probable que te ofrezcan traducir un libro «a cambio de visibilidad», hacer una muestra larga sin pago o entregar sin contrato porque «somos de confianza». Ninguna de estas propuestas es automáticamente un abuso, pero todas merecen una pregunta: quién usará el resultado, qué gana quien lo usa y qué queda por escrito. Una muestra breve para decidir una elección es una práctica que puede ser razonable; un capítulo completo que luego se publica sin pago es otra cosa.
 
-El momento de subir el libro es el peor para pensar. Hay prisa, el formulario ofrece opciones cerradas y quien lo rellena a veces no participó en la producción. Prepara antes una **hoja de subida** por canal con las respuestas ya decididas: cada pregunta copiada tal como aparece, la respuesta elegida, el elemento del inventario que la justifica y quién la aprobó.
+Pide lo básico sin vergüenza: alcance del encargo, plazo, forma de pago, derechos cedidos, crédito y qué ocurre si el proyecto se cancela. Si la respuesta es que no hay contrato, escribe un correo que resuma lo hablado y solicita confirmación. No sustituye un contrato ni es asesoría legal, pero deja constancia. Y si no puedes aceptar las condiciones, decir que no también es cuidar el oficio y a quienes vienen después.
 
-Si el formulario cambia y aparece una pregunta que la hoja no prevé, se detiene la subida y se resuelve. Elegir la opción que parece menos problemática para salir del paso es exactamente cómo se producen las declaraciones inexactas. Al terminar, guarda una captura o una nota de lo que se declaró, con fecha, porque tiempo después el formulario puede ser distinto y no podrás reconstruir qué contestaste.
+### Lo que puede cambiar con el tiempo
 
-### La declaración hacia los lectores
-
-Declarar a la plataforma no es lo mismo que informar al lector. La casilla del formulario puede no mostrarse al público. Si quieres que quien compra lo sepa, escríbelo en los créditos, con palabras concretas: «Las ilustraciones de los capítulos 2, 4 y 7 se generaron con una herramienta de IA y se retocaron a mano». Es más útil que «este libro puede contener IA», que no informa de nada.
-
-Usa la plantilla de declaración de uso de IA del repositorio como base interna y adapta la versión pública. Cuida que ambas sean compatibles entre sí y con lo declarado a cada tienda. Tres relatos distintos sobre el mismo libro son un problema aunque cada uno, por separado, parezca razonable.
+Una decisión ética tiene fecha. Lo que hoy parece una nota suficiente puede resultar insuficiente dentro de diez años, o excesiva; un término que se aceptaba puede volverse hiriente, y otro recuperarse con un sentido distinto. Por eso conviene escribir, junto a la decisión, el contexto en que se tomó: para qué público, en qué país, con qué autorización y con qué información. Una nueva edición puede revisar el criterio sin fingir que la anterior fue un error moral, y sin borrar el registro de lo que se publicó. Las traducciones envejecen, como viste al comienzo del bloque, y revisar el criterio ético forma parte de esa renovación. Fija en tu archivo una fecha de revisión y, cuando llegue, lee de nuevo la nota como si no la hubieras escrito tú.
 
 ## Ejemplo guiado
 
-Caso ficticio, con las políticas reales descritas arriba según la consulta del 26 de diciembre de 2026.
+### Caso 1: la expresión en la novela juvenil
 
-**Antes.** La nota de Valeria en el calendario: «Subir guía. Marcar IA: sí».
+El pasaje ficticio: un tío dice, sobre un vecino recién llegado, una expresión despectiva hacia su origen. La narración sigue sin comentario; capítulos después, el protagonista y el vecino se hacen amigos y el tío queda en ridículo por otra razón.
 
-Problemas: no dice a qué tiendas, no distingue elementos, «sí» no corresponde a ninguna pregunta concreta y no hay fecha de consulta.
+Paso 1, describir: la expresión caracteriza a un personaje cuyo prejuicio la trama no comenta directamente, aunque sí desmiente. Paso 2, afectados: lectores jóvenes, algunos del grupo aludido; la heredera; la editorial; Camila. Paso 3, alternativas: (a) conservar; (b) conservar con nota; (c) sustituir por un insulto genérico; (d) omitir la línea. Paso 4, costos: (a) posible daño sin contexto; (b) interrupción mínima y lectura informada; (c) se pierde que el prejuicio es contra un origen concreto, y la amistad posterior pierde sentido; (d) se rompe la trama. Paso 5: Camila propone (b), con una nota al final del libro y una guía breve para docentes, y pide autorización escrita a la heredera. Registra que la decisión se revisará en la próxima edición.
 
-**Después.** Primero, el inventario:
+No es la única respuesta defendible. Otra persona podría sostener (c) para un público muy joven sin mediación, siempre que la heredera autorice y se declare. Lo que no puede sostener es la sustitución oculta.
 
-| Elemento | Quién lo creó | Herramienta | Revisión |
-| --- | --- | --- | --- |
-| Texto | Autora | Señaló repeticiones y erratas | Autora y Mateo |
-| Ilustraciones (3) | Herramienta | Generación a partir de instrucción | Retocadas por Jorge |
-| Índice | Propuesta automática | Generó la lista inicial | Mateo la rehízo en parte |
-| Sinopsis | Valeria | Ninguna | Lucía |
-| Cubierta | Jorge | Ninguna | Lucía |
+### Caso 2: el crédito
 
-Después, el cuadro:
+La editorial ofrece a Camila un contrato donde su nombre solo aparece en la página de créditos, en letra pequeña. Ella pide el nombre en portadilla y en los metadatos, y una mención en las notas de prensa. Argumenta con la responsabilidad del texto y el interés del lector en saber quién traduce. La editora responde que en la portada no hay espacio por diseño de colección. Acuerdan portadilla, metadatos y prensa. Camila lo pide por escrito. La negociación es parte de la ética: no basta con tener razón.
 
-| Plataforma | Regla pertinente | Acción |
-| --- | --- | --- |
-| KDP | Informar de texto, imágenes o traducción generados; lo asistido no | Declarar las ilustraciones; consultar el caso del índice |
-| Draft2Digital | No admite lo generado sin edición humana extensa | Texto humano: sin cambios; documentar el retoque de imágenes y preguntar |
-| Google Play Libros | Sin mención de IA en la página; reglas de calidad y engaño | Revisar legibilidad en el visor y que las imágenes no confundan |
+### Caso 3: la dosis equivocada
 
-Lucía añade una decisión propia: incluir en los créditos la frase sobre las ilustraciones, con independencia de lo que cada tienda muestre.
+En un libro de divulgación ficticio, el original indica una cantidad de un preparado que Camila reconoce como peligrosa. Consulta a la autora, que confirma la errata. Camila la corrige en la traducción, añade una nota en los créditos («cantidad corregida con autorización de la autora») y avisa al editor original para la siguiente impresión. Sin autorización habría detenido la publicación de ese pasaje.
 
-Mientras preparan la subida, Jorge propone redibujar a mano las tres ilustraciones para «quitarse el problema». Calculan dos días de trabajo. Deciden hacerlo para una, la de la portadilla, y declarar las otras dos. Es una decisión de coste, imagen y calendario, y queda escrita.
+### Caso 4: traducir desde una traducción
 
-El cuadro lleva al pie: fecha de consulta, direcciones, responsable Valeria, próxima revisión antes de cualquier actualización del archivo.
+La editorial de Camila recibe una novela escrita en una lengua para la que no encuentra traductor, y propone hacerla desde la versión inglesa. Camila expone los riesgos: la versión inglesa ya eligió, recortó y adaptó. Propone alternativas: buscar a alguien con la lengua original, aunque tarde más; o traducir desde el inglés declarando la fuente en los créditos y contratar a una persona que lea el original para revisar pasajes clave. La editora acepta la segunda por plazo. Se firma con la constancia «traducido de la versión inglesa de X» y con revisión de cuarenta páginas seleccionadas contra el original. El riesgo no desaparece: queda declarado y acotado.
 
-### Segundo caso: la actualización de un libro antiguo
+### Caso 5: pedir a una lectora de sensibilidad
 
-La editorial quiere corregir un recetario publicado hace tiempo, también inventado: veinte erratas y una cubierta nueva. Las erratas las detectó una herramienta y las confirmó Mateo. La cubierta la propuso Jorge a partir de una imagen generada.
+Antes de cerrar la nota sobre la expresión despectiva, Camila consulta a Elsa, una lectora ficticia que pertenece a la comunidad aludida y a quien paga por su tiempo. Elsa dice que conservaría la palabra, pero que la nota propuesta explica demasiado y coloca al lector en posición de víctima. Camila reduce la nota a dos líneas y traslada el contexto a la guía para docentes. Registra que la opinión de Elsa es una voz informada, no la de toda la comunidad, y que la decisión final sigue siendo del equipo con autorización de la heredera.
 
-Valeria está tentada de no mirar nada: el libro ya fue aceptado. Pero la guía de KDP consultada pide informar del contenido generado también al republicar tras editar, y lo que se aceptó entonces se aceptó con las reglas y los archivos de entonces. Abre el cuadro, compara con la copia de la política guardada y revisa el inventario del libro antiguo. No existe. Lo reconstruyen para lo nuevo, que es lo que pueden saber con certeza, y preguntan a la autora por el texto original, cuya historia solo ella conoce.
+### Cómo explicar una decisión a quien no traduce
 
-Resultado: las correcciones son asistencia; la cubierta se declara como imagen generada. Para la distribuidora, el texto no cambia de naturaleza por veinte erratas corregidas. Para la tercera tienda revisan legibilidad y que la cubierta nueva no se confunda con la de otro recetario conocido, porque la primera propuesta se parecía demasiado a una colección popular en tipografía y composición. Jorge la cambia antes de subirla.
-
-El caso deja dos procedimientos nuevos: el cuadro se consulta también en las actualizaciones y todo libro nuevo abre su inventario el primer día, para no tener que reconstruirlo cuando ya nadie recuerda.
+Muchas veces quien aprueba una decisión ética no lee la lengua original ni conoce el oficio. Explica en términos que pueda juzgar. Di qué dice el pasaje en palabras claras, qué función cumple, qué opciones hay, qué pierde cada una y cuál recomiendas. Evita refugiarte en la jerga o en la autoridad: «en traducción se hace así» no es una razón. Acompaña la recomendación con una versión de muestra de cada opción, para que la persona lea el efecto en lugar de imaginarlo. Y deja un tiempo para que responda. Una decisión que la editora entiende y firma es más robusta que una que aceptó por cansancio, y le permite defenderla si llega una queja.
 
 ## Práctica
 
-**Materiales.** Acceso a internet, una obra real o inventada con al menos cuatro elementos y tres plataformas que te interesen.
+**Taller: posición razonada.** Materiales: un caso ficticio o real anonimizado, la plantilla del flujo y una persona que haga de abogada del diablo. Tiempo estimado: dos horas.
 
-**Paso 1 (15 minutos).** Haz `inventario.md` con cada elemento, su creador, las herramientas y la revisión.
+1. (15 min) Elige el caso: una expresión ofensiva, una referencia política, una errata peligrosa o un crédito negado.
+2. (20 min) Describe el pasaje y su función en la obra sin juzgar todavía.
+3. (15 min) Lista afectados y lo que cada uno se juega.
+4. (25 min) Redacta tres alternativas, incluida la de no cambiar.
+5. (20 min) Elige y argumenta, con costos aceptados.
+6. (15 min) Pide a la otra persona que ataque tu posición y responde.
+7. (10 min) Redacta la nota o la cláusula que acompañaría la decisión.
 
-**Paso 2 (30 minutos).** Localiza la página oficial de cada plataforma. Anota dirección, fecha y título. Si no la encuentras en diez minutos, anótalo y sigue.
+Entregables: `posicion-etica.md`, de una página, y `nota-al-lector.md` si tu solución la requiere.
 
-**Paso 3 (30 minutos).** Extrae en `politicas-plataformas.md` las definiciones y obligaciones con tus palabras, sin añadir nada, y marca cada hueco.
+### Antes de firmar tu posición
 
-**Paso 4 (20 minutos).** Clasifica cada elemento en cada plataforma y escribe la acción con responsable.
+Relee el texto de una página con tres preguntas. Primera: ¿alguien que sostiene lo contrario reconocería su propio argumento en tu exposición, o lo has caricaturizado? Segunda: ¿has separado lo que sabes (lo que dice el pasaje, lo que autoriza el contrato) de lo que supones (la intención de la autora, la reacción del lector)? Tercera: ¿tu solución sigue siendo defendible si se hace pública junto al original? Si alguna respuesta es no, vuelve al paso correspondiente. Una posición ética sólida no es la más segura de sí misma, sino la que muestra sus razones, admite su costo y deja abierta la puerta a corregirse si aparece información nueva, como una carta de la autora, una objeción de una persona afectada o un cambio en la ley que afecte lo que se puede publicar.
 
-**Paso 5 (15 minutos).** Redacta la frase pública de los créditos y una consulta a una plataforma sobre un hueco. No la envíes si la práctica es ficticia.
+### Una ficha para casos repetidos
 
-**Paso 6 (10 minutos).** Fija la próxima revisión.
-
-**Entregables:** `inventario.md`, `politicas-plataformas.md` con copia de los fragmentos pertinentes, `creditos.md` y `consulta.md`.
+Si la editorial traduce mucho, conviene una ficha común para estos casos: fecha, obra, pasaje, alternativas, decisión, quién autorizó y qué se declaró. Al acumularse, muestran si el criterio es constante o si cambia según la prisa, el mercado o quien esté de turno. Revisarlas una vez al año ayuda a corregir sesgos y a explicar a nuevas personas cómo se decide en la casa. La ficha no contiene datos personales innecesarios ni opiniones sobre personas reales que no puedan sostenerse.
 
 ## Ejercicios
 
-**1. Fuente o rumor.** Tienes un vídeo, una entrada de blog, la página de ayuda oficial y la respuesta de un asistente. Ordénalos y di para qué sirve cada uno.
-*Criterio de aceptación:* solo la página oficial respalda una acción; los demás orientan la búsqueda.
+### 1. Fieles a qué
 
-**2. Clasifica.** Según las definiciones de KDP expuestas: una traducción automática revisada a fondo; un prólogo tuyo al que una herramienta corrigió comas; una imagen generada y redibujada encima.
-*Criterio de aceptación:* cita la regla aplicada. *Solución comentada:* la traducción sigue siendo generada; el prólogo es asistido; la imagen creada por la herramienta es generada aunque se edite. Si el dibujo nuevo no conserva nada de ella, argumenta y consulta.
+Traduce una frase con juego de palabras de dos maneras e indica a qué es fiel cada una. **Criterio:** nombras la pérdida de cada una. *Pista:* compara efecto y palabra.
 
-**3. Silencio.** Una página no menciona la IA. Escribe la anotación correcta.
-*Criterio de aceptación:* no concluye «permitido»; dice qué se leyó, qué no se encontró y qué reglas generales aplican.
+### 2. Ubica en la matriz
 
-**4. Palabra de grado.** «Edición humana extensa.» Describe qué documentarías.
-*Criterio de aceptación:* no inventa porcentajes; enumera tipos de intervención y conserva versiones. *Pista:* reescritura, comprobación de datos, estructura.
+Sitúa cuatro intervenciones en los cuadrantes. **Criterio:** justificas «grande» o «pequeña» por cómo se sentiría el lector.
 
-**5. Respuesta a un rechazo.** Un libro se rechaza por «contenido repetitivo». Redacta la respuesta.
-*Criterio de aceptación:* reconoce el motivo, aporta hechos, propone cambios concretos y no resube sin corregir.
+### 3. Nota sin sermón
 
-**6. Mantenimiento.** Diseña el recordatorio de revisión.
-*Criterio de aceptación:* responsable, frecuencia, disparadores y dónde se anota el resultado.
+Reescribe una nota que juzga para que informe. **Criterio:** dice el original, la decisión y la razón. *Solución posible:* sustituir adjetivos de condena por hechos.
+
+### 4. Crédito
+
+Redacta una petición de crédito para una editorial. **Criterio:** concreta lugares y razones y ofrece alternativa.
+
+### 5. Errata peligrosa
+
+Describe el procedimiento ante una dosis errónea. **Criterio:** consultar, autorizar, corregir, declarar y no publicar lo dudoso.
+
+### 6. Defiende lo contrario
+
+Toma tu posición y escribe la mejor defensa de la opuesta. **Criterio:** la otra persona reconocería su argumento.
+
+### 7. Criterio previo
+
+Para una novela ficticia con expresiones condescendientes de época, escribe el criterio general en tres líneas y aplícalo a dos frases inventadas. **Criterio:** la aplicación es consistente y señala qué excepción admitiría.
+
+### 8. El pacto
+
+Elige tres cambios de un mismo libro y di cuáles romperían el pacto con el lector. **Criterio:** la respuesta usa la prueba de qué pensaría el lector al saberlo y propone cómo declararlo cuando corresponda.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El cuadro no tiene fechas | Se trata la política como fija | Fechar cada consulta y revisar |
-| Se cita un blog como regla | Era lo primero que salía | Abrir la fuente oficial |
-| «Retocado, luego asistido» | Se aplica una definición propia | Usar las palabras de la plataforma |
-| «No dice nada, luego vale todo» | Se confunde silencio con permiso | Aplicar reglas generales y preguntar |
-| Declaraciones distintas en cada sitio | No hay inventario común | Partir de un mismo registro |
-| Libros antiguos sin revisar | Solo se mira al lanzar | Revisar al actualizar y periódicamente |
+| Cambios que nadie declara | Se cree que la fidelidad la decide la editorial | Registrar y declarar, pedir autorización |
+| Nota que sermonea | Se confunde contexto con juicio | Informar hechos y decisión |
+| Decisión sin razón escrita | Se resolvió por incomodidad | Aplicar el flujo y registrar |
+| Traductor invisible | Costumbre de colección | Negociar crédito en contrato y metadatos |
+| Errata dañina reproducida | Fidelidad mal entendida | Consultar y corregir con autorización |
+| Consultar a una persona como portavoz de un grupo | Se busca una respuesta única | Tomarla como una voz informada, remunerada |
 
-El más grave es afirmar en un formulario algo que el registro desmiente. Una declaración falsa compromete la cuenta y la confianza, y suele nacer de la prisa, no de la mala fe. Se evita haciendo que quien sube el libro tenga delante el inventario y no tenga que recordar.
+El más grave es el primero: el engaño erosiona la confianza en toda la edición. El más habitual es la decisión sin razón escrita, que se vuelve indefendible cuando alguien pregunta.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia una política de plataforma de una ley?**
+1. ¿Por qué «ser fiel» no basta como criterio?
 
 <details><summary>Respuesta</summary>
 
-La dicta y aplica una empresa como parte de un contrato, puede cambiarla según sus condiciones y solo rige su servicio.
+Porque puede referirse a palabras, sentido, tono, efecto o intención, que chocan; hay que decir a cuál se prioriza y por qué.
 
 </details>
 
-**2. ¿Qué cuatro datos anotas en cada consulta?**
+2. ¿Qué diferencia una adaptación legítima de una alteración engañosa?
 
 <details><summary>Respuesta</summary>
 
-Dirección, fecha, título de la página y el fragmento o apartado que sostiene la conclusión.
+La autorización, la proporción y la transparencia: un cambio grande oculto engaña.
 
 </details>
 
-**3. En la guía de KDP consultada, ¿una imagen generada y muy editada es asistida?**
+3. ¿Qué derechos morales reconoce Berna?
 
 <details><summary>Respuesta</summary>
 
-No. Se considera generada aunque se edite de forma sustancial. Verifica que siga vigente.
+A reivindicar la paternidad y a oponerse a deformaciones o modificaciones que perjudiquen honor o reputación; su aplicación depende de la ley de cada país.
 
 </details>
 
-**4. ¿Qué admite y qué rechaza Draft2Digital según la consulta?**
+4. ¿Por qué las condiciones de pago y plazo son cuestión ética?
 
 <details><summary>Respuesta</summary>
 
-Apoya lo asistido y no admite lo generado enteramente sin edición humana extensa ni lo producido solo por máquinas.
+Porque determinan si es posible revisar y entregar un texto fiel, y si el trabajo se remunera con justicia.
 
 </details>
 
-**5. Si una política no menciona la IA, ¿qué concluyes?**
+5. ¿Qué se pierde al sustituir un insulto específico por uno genérico?
 
 <details><summary>Respuesta</summary>
 
-Que no encontraste una regla específica en esa página; las de calidad y engaño siguen aplicando y puede haber otras condiciones.
+La caracterización del personaje, el contexto de la época y a veces la coherencia de la trama.
 
 </details>
 
-**6. ¿Por qué clasificar por elementos?**
+6. ¿Cuándo conviene una nota?
 
 <details><summary>Respuesta</summary>
 
-Porque texto, imágenes, índice o audio tienen historias distintas y las reglas pueden tratarlos de forma distinta.
+Cuando el lector necesita saber una decisión o contexto para leer con justicia; debe ser breve e informativa.
 
 </details>
 
-**7. ¿Declarar a la tienda informa al lector?**
+7. ¿Qué harías con una errata que puede causar daño?
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. Si quieres informar al lector, escríbelo donde lo vea.
+Consultar, corregir con autorización y declarar; si no hay respuesta, no publicar el pasaje hasta resolver.
 
 </details>
 
-**8. ¿Cuándo vuelves a consultar?**
+8. ¿Qué es la traducción indirecta y qué pide?
 
 <details><summary>Respuesta</summary>
 
-Antes de cada publicación y actualización, ante avisos de cambio y en la fecha de revisión fijada.
+Traducir desde una traducción intermedia; pide declararlo porque se heredan decisiones y errores.
 
 </details>
 
@@ -351,83 +348,85 @@ Antes de cada publicación y actualización, ante avisos de cambio y en la fecha
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Plataforma | platform | Servicio que publica, distribuye o vende la obra |
-| Política de contenido | content guidelines | Reglas sobre qué se admite y qué debe informarse |
-| Contenido generado | AI-generated content | Según la plataforma, el creado por una herramienta de IA |
-| Contenido asistido | AI-assisted content | El creado por una persona con ayuda de herramientas |
-| Declaración | disclosure | Información sobre el uso de IA dada al publicar |
-| Fecha de consulta | access date | Día en que se leyó la fuente |
-| Distribuidora | distributor | Intermediaria que envía la obra a varias tiendas |
-| Retirada | takedown | Eliminación de una obra por la plataforma |
-| Apelación | appeal | Proceso para discutir un rechazo o retirada |
-| Contenido en masa | mass-produced content | Material producido en serie sin valor propio |
+| Fidelidad | Faithfulness | Correspondencia con el original en el aspecto que se priorice |
+| Domesticación | Domestication | Acercar el texto al lector de llegada |
+| Extrañamiento | Foreignization | Conservar rasgos de la cultura de origen |
+| Visibilidad | Visibility | Presencia y reconocimiento de quien traduce |
+| Derechos morales | Moral rights | Derechos de paternidad e integridad de la obra |
+| Nota del traductor | Translator's note | Explicación de una decisión |
+| Traducción indirecta | Relay translation | Traducción desde otra traducción |
+| Pseudotraducción | Pseudotranslation | Original presentado como traducción |
+| Lectura de sensibilidad | Sensitivity reading | Revisión sobre representación de grupos |
+| Transparencia | Transparency | Informar de lo que cambió y por qué |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `politicas-plataformas.md`, con su inventario. Verifica que:
+**Artefacto:** `posicion-etica.md`, de una página.
 
-- hay tres plataformas con fuente oficial, dirección y fecha;
-- cada obligación se apoya en un fragmento localizado;
-- los huecos aparecen como huecos;
-- cada elemento de la obra está clasificado por plataforma;
-- cada acción tiene responsable;
-- hay fecha de próxima revisión;
-- la declaración pública no contradice las privadas.
+Lista de verificación:
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Resumen de memoria o de terceros, sin fechas |
-| Suficiente | Tres fuentes oficiales fechadas y acciones por elemento |
-| Sólido | Además señala ambigüedades, redacta consultas, compara con versiones anteriores y planifica la revisión |
+- Describe el pasaje y su función sin juicio prematuro.
+- Nombra a los afectados.
+- Presenta al menos tres alternativas, incluida no cambiar.
+- Dice a qué fidelidad prioriza y qué pierde.
+- Indica autorización y transparencia.
+- Reconoce una objeción fuerte y responde.
+
+Rúbrica breve:
+
+- **Insuficiente:** opinión sin alternativas ni razones, o cambio oculto como solución.
+- **Suficiente:** posición clara, alternativas y costos.
+- **Sólido:** además, distingue hecho de valoración, considera contextos de lectura y deja claro qué requiere asesoría.
 
 ## Límites
 
-El cuadro que construyes es una fotografía tomada desde fuera. No ves cómo revisa cada empresa, qué señales usa ni cómo interpreta sus propias palabras en casos dudosos. Dos libros parecidos pueden recibir respuestas distintas y la explicación puede no llegar nunca. Planifica con esa incertidumbre: no fijes una campaña, una imprenta o un evento contando con que la aprobación sea inmediata, y conserva siempre tus archivos y metadatos fuera de cualquier plataforma, para poder publicar por otra vía si una puerta se cierra.
+Esta clase no da reglas universales. La ética de la traducción tiene debates vivos y las normas sociales cambian. Lo jurídico, incluidos derechos morales, privacidad y difamación, depende de la ley aplicable y no es asesoría legal. Las recomendaciones de organismos internacionales no son obligatorias salvo que un país las incorpore.
 
-Tampoco conviertas el cuadro en la política de tu editorial. Si mañana una tienda deja de pedir declaración, eso no obliga a dejar de informar a tus lectores ni cambia lo que acordaste con tus autoras. Las reglas ajenas marcan un mínimo para estar en su escaparate; lo que consideras correcto lo decides tú, lo escribes aparte y lo revisas con quienes crean contigo.
+Respecto a la IA, no delegues en una herramienta una decisión sensible: puede sugerir alternativas, pero no asume responsabilidad ni conoce a tus lectores; declara su uso. En accesibilidad, las notas deben ser localizables y legibles por lectores de pantalla. Las personas de los ejemplos son inventadas.
 
-Las políticas descritas aquí pueden haber cambiado desde la consulta, y algunas pueden variar según país o programa. No se leyeron todas las condiciones de cada empresa, solo las páginas citadas. No uses esta clase como referencia de vigencia.
+### ¿Puedo poner mi opinión sobre el libro en la nota?
 
-Tampoco cubre las obligaciones legales de transparencia, que pueden sumarse a las de las plataformas y dependen de la ley aplicable; no es asesoría legal. Para derechos sobre lo generado, vuelve a Copyright, procedencia y privacidad.
+La nota de traducción explica decisiones de traducción. Para opinar sobre las tesis de la obra hay otros lugares, como un prólogo firmado o un artículo, acordados con la editorial y claramente separados del texto de la autora.
 
-Usar un asistente de IA para resumir políticas es cómodo y arriesgado: puede mezclar versiones, plataformas y fechas. Si lo usas para orientarte, abre después la fuente y cita solo lo que leíste.
+### ¿Debo avisar de cada cambio?
 
-Por accesibilidad, escribe el cuadro con encabezados claros y sin depender de colores para indicar estados.
+No. Traducir es cambiar en cada frase. Avisa de lo que altera el contenido, lo que el lector no podría suponer o lo que afecta a la obra como conjunto.
 
-Hay por último una cuestión de criterio. Cumplir la regla mínima de cada tienda no responde a qué quiere la editorial ofrecer a sus lectores ni qué trato quiere dar a quienes ilustran. Esa política propia se escribe aparte y puede ser más exigente.
+### ¿Qué pasa con las obras de dominio público?
 
-### Preguntas frecuentes
+Que la obra original sea libre no hace libre una traducción ajena, que puede estar protegida, ni te exime de deberes de honestidad con el lector. Las reglas de dominio público varían por país; verifica antes de publicar.
 
-**¿Declarar perjudica las ventas?** No hay un dato general que puedas dar por cierto. Decide según tus obligaciones y tu relación con los lectores, no según rumores.
+### ¿La editorial puede imponerme un cambio?
 
-**¿Y si la tienda no permite explicar matices?** Responde a lo que pregunta con sus definiciones y explica los matices en los créditos.
+Depende del contrato y de la ley. Puedes negociar, pedir que conste tu desacuerdo o pedir que tu nombre no figure, si el acuerdo lo permite. Consulta antes de firmar.
 
-**¿Quién debe leer las políticas si hay una agencia o un prestador que sube los libros?** Quien sube actúa en tu nombre, pero tú sigues respondiendo de la obra ante tus autoras y lectores, y probablemente ante la plataforma. Acuerda por escrito quién consulta, con qué frecuencia y cómo te avisa de los cambios. Pide ver la hoja de subida antes del envío y conserva una copia propia de lo declarado; si cambias de prestador, esa información no debe irse con él. Comprueba también a nombre de quién está la cuenta, porque de eso depende quién puede responder a un rechazo.
+### ¿Traducir un texto ofensivo me hace cómplice?
 
-**¿Vale mi cuadro para otra editorial?** Sirve como modelo de trabajo, no como respuesta. Su inventario, sus canales y sus fechas serán otros.
+Traducir documenta; endosar es otra cosa. Importan el contexto, la finalidad y la transparencia. Si no puedes hacerlo con honestidad, declinar es legítimo.
 
-**¿Sirve la respuesta de soporte como permiso?** Es una evidencia útil de tu diligencia. No cambia la política publicada ni la ley; guárdala con fecha.
+### ¿Qué hago si me equivoqué y el libro ya salió?
+
+Reconócelo sin dramatizar. Informa a la editorial con el pasaje, el error y la corrección propuesta, valora el daño posible y pide que se corrija en la siguiente impresión y en la edición digital, que suele poder actualizarse antes. Si el error puede perjudicar a alguien, por ejemplo una dosis o una acusación falsa, no esperes a la reimpresión: pide una fe de erratas o una nota visible y asesórate. Guarda la fecha de cada aviso y anota en la ficha de casos qué pasó, qué falló en el proceso y qué comprobación añadirás. Un error corregido a la vista conserva más confianza que uno negado.
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, «Content Guidelines». Qué respalda: las definiciones de contenido generado y asistido, la obligación de informar y la responsabilidad de quien publica (oficial, consultada el 2026-12-26). https://kdp.amazon.com/en_US/help/topic/G200672390
-- Draft2Digital, «Content Guidelines». Qué respalda: la aceptación de contenido asistido y el rechazo del generado sin edición humana extensa (oficial, consultada el 2026-12-26). https://www.draft2digital.com/content-guidelines/
-- Google Play Books Partner Center, «Publisher Content Policies for Google Play Books». Qué respalda: las reglas de calidad, legibilidad, audio narrado por máquina y engaño, y la ausencia de mención específica de IA en esa página (oficial, consultada el 2026-12-26). https://support.google.com/books/partner/answer/1067634
-- ACX, requisitos de envío de audio. Qué respalda: que las condiciones de narración en audiolibros son propias de cada canal; no se pudo leer su texto, así que no se afirman detalles (sugerida, no consultada en esta versión).
+- OMPI, *Convenio de Berna para la Protección de las Obras Literarias y Artísticas*. https://www.wipo.int/wipolex/en/text/283698 Qué respalda: derecho de traducción (artículo 8), derechos morales (6 bis) y protección de traducciones (2.3). (oficial, consultada el 2026-12-26)
+- UNESCO, *Recomendación sobre la protección jurídica de los traductores y de las traducciones*, Nairobi, 1976. https://www.unesco.org/en/legal-affairs/recommendation-legal-protection-translators-and-translations-and-practical-means-improve-status Qué respalda: contratos, remuneración y mención del nombre. (oficial, consultada el 2026-12-26)
+- Federación Internacional de Traductores (FIT), Carta del Traductor. Qué respalda: deberes y derechos profesionales. (sugerida, no consultada en esta versión)
+- Venuti, Lawrence. *The Translator's Invisibility*, Routledge. Qué respalda: debate sobre domesticación, extrañamiento y visibilidad. (sugerida, no consultada en esta versión)
+- Berman, Antoine. *La traduction et la lettre ou l'auberge du lointain*, Seuil. Qué respalda: crítica de las tendencias que deforman el original. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica IA asistida vs generada a reglas concretas y completa Copyright, procedencia y privacidad. Se relaciona con Metadatos para plataformas de autopublicación y prepara Voz sintética, ya vista, para su publicación, así como Registro de procedencia de intervenciones, que es de donde sale el inventario.
-
-Ahora sabes qué puedes publicar y cómo declararlo. Queda una pregunta anterior a todas: para una tarea concreta, ¿conviene hacerla con una persona, con IA o con las dos? Humano vs IA vs humano+IA te enseñará a compararlo con un criterio fijado de antemano, en lugar de decidirlo por entusiasmo o por miedo.
+Esta clase retoma Traducción y derechos: licencias y contratos y se prolonga en el bloque de Ética, sostenibilidad y responsabilidad editorial. La siguiente, Mercados y territorios editoriales, baja la mirada al mapa: dónde conviene publicar un título y con qué datos, sin dejar que las cifras de un país sustituyan el conocimiento de sus lectores.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.16](../../32/16/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.18 →](../../32/18/README.md)**
+**[← Clase 32.16](../../32/16/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.18 →](../../32/18/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

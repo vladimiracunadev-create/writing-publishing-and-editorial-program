@@ -1,353 +1,423 @@
 <div align="center">
 
-# 📗 Clase 43.08 — Crítica marxista y sociología de la literatura
+# 📗 Clase 43.08 — Hojas de cálculo para editores
 
-**Bloque 43 · Crítica y teoría literaria · clase 8 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 8 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.07](../../43/07/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.09 →](../../43/09/README.md)**
+**[← Clase 43.07](../../43/07/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.09 →](../../43/09/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Psicoanálisis y literatura buscamos la causa de un silencio en la vida interior de un personaje y terminamos mirando hacia fuera: cuánto cobra un relojero, quién puede tardar tres semanas. Esta clase hace esas preguntas. De Hermenéutica y recepción traes la idea de que los lectores están situados; de Historia del libro y de la edición, que un libro es también un objeto que alguien fabrica, vende y compra.
+Hasta ahora has usado la hoja de cálculo como apoyo sin explicar cómo ordenarla. Esta clase la trata como lo que es: la herramienta diaria con la que un editor o un autor registra, comprueba y resume sus datos. De las clases de software y producción editorial traes la idea de versiones y de flujo de trabajo; de las clases anteriores, los indicadores que vas a calcular.
 
-El caso conductor es este. Carlos Riquelme, personaje inventado, prepara para un club de lectura una sesión sobre una novela por entregas, también ficticia: *La pensión de la calle Larga*, publicada en un diario a finales del siglo XIX. En ella, Rosaura, costurera, rechaza casarse con el dueño de la imprenta y al final hereda de un tío desconocido. Carlos quiere decir algo sobre la clase social en la obra. Su primer intento es «la novela refleja la sociedad de su época», frase que podría aplicarse a todo libro escrito en la historia.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. La editora ficticia Lucía Paredes recibe de la distribuidora un archivo de ventas. Las fechas están escritas como texto, el mismo libro aparece con tres nombres distintos, hay filas de subtotales en medio y celdas combinadas en la cabecera. Sumar la columna da un número que no coincide con la factura. Antes de analizar nada tiene que limpiar.
 
-Este es el fragmento central, escrito para la clase:
-
-> Rosaura contó las monedas dos veces. Para el alquiler faltaban cuatro. Arriba, don Severo tocaba la campanilla porque el café se había enfriado. Ella subió el café, bajó la taza, volvió a contar. Seguían faltando cuatro. Esa noche cosió hasta que la vela fue un charco, y pensó en la imprenta, en el olor a tinta y en la mesa puesta, y le pareció que no sería tan malo un marido que no se amaba. Por la mañana llegó la carta del notario.
-
-Vas a producir `analisis-social.md`: el análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes.
+Vas a producir `ventas.xlsx` (o su equivalente en la hoja que uses): un **libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación**. Los nombres de las funciones de esta clase son los de las versiones en español de las hojas de cálculo más comunes; cambian según el programa y el idioma, así que verifica los tuyos.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Explicar qué entiende la crítica marxista por condiciones materiales, clase e ideología, y sus matices.
-2. Distinguir la idea de reflejo directo de la de mediación.
-3. Analizar qué representa un texto, qué omite y qué resolución ofrece a un conflicto social.
-4. Describir las condiciones de producción y circulación de una obra con conceptos de la sociología de la literatura.
-5. Argumentar tres relaciones entre texto y sociedad graduando la fuerza de cada afirmación.
-6. Presentar este enfoque como una perspectiva debatida, con sus alcances y objeciones.
+1. Diseñar una tabla ordenada con una fila por hecho y una columna por atributo.
+2. Limpiar un archivo real: fechas en texto, nombres inconsistentes, duplicados y filas intrusas.
+3. Escribir y explicar fórmulas de suma, promedio, porcentaje, conteo condicional y búsqueda.
+4. Construir una tabla dinámica que resuma ventas por género y mes, e interpretar sus resultados.
+5. Aplicar validación de datos para prevenir errores de entrada.
+6. Documentar fuentes, fórmulas, versiones y decisiones para que otra persona pueda revisar el libro.
 
 ## Por qué importa
 
-Ningún libro aparece en el vacío. Alguien tuvo tiempo para escribirlo, alguien arriesgó dinero en imprimirlo, alguien pudo pagarlo o pedirlo prestado, y alguien decidió que merecía reseña. Esas condiciones no determinan qué dice la obra, pero influyen en qué se escribe, con qué extensión, para quién y qué sobrevive.
+Casi todos los errores en datos de una editorial pequeña nacen en la hoja: una fila que no entra en la suma, una fecha que se entiende al revés, un número escrito como texto que la función ignora sin avisar. La hoja no protesta: entrega un resultado con la misma apariencia de seguridad cuando está mal que cuando está bien.
 
-Para quien trabaja hoy en el sector, la pregunta no es arqueológica. El precio de un libro, el modelo de una plataforma, las condiciones de una traductora o la concentración de sellos en pocos grupos condicionan lo que llega a las librerías. Leer socialmente una novela antigua entrena para mirar el propio oficio.
+Aprender unas pocas reglas de orden evita la mayor parte de esos problemas y, además, hace que el trabajo sobreviva a quien lo hizo. Un libro documentado se puede revisar, corregir y heredar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Clase y trabajo | Posiciones desiguales respecto de bienes y tiempo | Explica qué pueden y no pueden hacer los personajes |
-| Ideología | Un orden particular presentado como natural | Se ve en lo que no necesita explicarse |
-| Mediación | Instituciones y formas entre economía y obra | Impide el reflejo mecánico |
-| Resolución | Cómo se cierra un conflicto | Revela qué soluciones se imaginan |
-| Producción | Quién financia, imprime y vende | Condiciona la forma del texto |
-| Campo literario | Lucha por el prestigio y el dinero | Explica jerarquías de valor |
+| Tabla ordenada | Una fila por hecho, una columna por dato | Permite filtrar, sumar y resumir sin trampas |
+| Limpieza | Unificar tipos, nombres y duplicados | El cálculo parte de datos sucios si no |
+| Fórmulas | Calculan a partir de referencias | Rehacen el resultado al cambiar el dato |
+| Tabla dinámica | Agrupa y resume por campos | Explora sin escribir cada suma |
+| Validación | Restringe lo que se puede escribir | Previene errores en el origen |
+| Documentación | Explica fuentes y decisiones | Permite confiar y heredar |
 
 ## La idea, paso a paso
 
-### De dónde viene este enfoque
+### Qué es una tabla ordenada
 
-La **crítica marxista** parte de la obra de Karl Marx y Friedrich Engels, pensadores del siglo XIX que no escribieron una teoría literaria sistemática, aunque dejaron observaciones sobre literatura. Su planteamiento general es que las formas de producir y repartir la riqueza condicionan las instituciones y las ideas de una sociedad. Una formulación célebre distingue una **base** económica y una **superestructura** jurídica, política y cultural.
+Una **tabla ordenada** tiene una sola fila de encabezados, una columna por atributo y una fila por hecho. En ventas, un hecho es un movimiento: «el 3 de marzo, 12 ejemplares del título X hacia la librería Y». Cada columna contiene un solo tipo de cosa: fecha, ISBN, título, canal, cantidad, precio.
 
-Esa imagen, tomada al pie de la letra, produce mala crítica: cada verso sería el eco de un precio. El propio Engels advirtió en cartas tardías contra reducir todo a lo económico, y buena parte del marxismo del siglo XX se dedicó a pensar las mediaciones. Entre los nombres que te encontrarás están György Lukács, Antonio Gramsci, Walter Benjamin, Theodor Adorno, Raymond Williams, Pierre Macherey, Fredric Jameson y Terry Eagleton. Discrepan profundamente entre sí, de modo que «la crítica marxista dice» es casi siempre una frase imprecisa.
+Lo que rompe el orden es habitual en archivos hechos para mirar y no para calcular: celdas combinadas para que «se vea bonito», filas en blanco para separar, subtotales entre los datos, dos tablas en la misma hoja, colores que significan algo sin una columna que lo diga. La regla es separar: una hoja para datos, sin adornos, y otra para presentar.
 
-No necesitas adherir a un programa político para usar sus preguntas. Tampoco conviene fingir que no lo tiene: nació unido a una voluntad de transformar la sociedad, y sus defensores y sus adversarios discuten hasta qué punto eso ilumina o distorsiona la lectura.
+El color es el ejemplo más traicionero. Si una fila amarilla significa «devolución», ninguna fórmula lo sabe y quien no vea el color tampoco. Añade una columna «tipo de movimiento» con valores «entrega» y «devolución».
 
-### Dos direcciones que no conviene mezclar
+### Claves que identifican
 
-La expresión «lectura social» abarca dos investigaciones distintas. Una entra en el texto y pregunta qué sociedad construye: sus trabajos, sus jerarquías, sus conflictos y sus puntos ciegos. La otra sale del texto y pregunta en qué sociedad existe como objeto: quién lo escribió con qué medios, quién lo imprimió, cuánto costó, dónde se vendió, quién lo enseñó o lo prohibió.
+Para unir y agrupar necesitas claves estables. El **ISBN** identifica una publicación en un formato. Para una obra con varios formatos conviene además un **código de obra** propio. El título escrito a mano es una mala clave: un acento, un espacio o una mayúscula lo convierten en otro libro para la hoja.
 
-![Comparación entre estudiar lo que la sociedad deja dentro del texto y estudiar las condiciones sociales en que el texto se produce y circula](../../../assets/diagramas/clases/43-08-1.svg)
+Guarda el ISBN como **texto**, no como número. Si la hoja lo interpreta como número puede mostrarlo en notación científica o perder ceros iniciales en otros códigos. Los identificadores no se suman.
 
-La comparación separa las dos direcciones porque exigen pruebas diferentes. Para la primera basta, en principio, el libro y una lectura atenta. Para la segunda hacen falta documentos que no están en el libro. La figura sostiene que una afirmación sobre el mercado no se prueba citando un diálogo, y que una afirmación sobre un personaje no se prueba con una tirada. Deja de valer si se entiende que son mundos separados: los trabajos más interesantes muestran cómo una condición de circulación deja huella en la forma, y para eso hay que transitar las dos, sabiendo en cada frase en cuál estás.
+### Fechas, números y el problema del idioma
 
-### Clase, trabajo y tiempo
+Una fecha puede llegar como texto: «03/04/2026». ¿Es el 3 de abril o el 4 de marzo? Depende de la convención del archivo. Las hojas de cálculo interpretan según su configuración regional y pueden convertir unas fechas y dejar otras como texto, sin aviso. Un indicio: las fechas reales se alinean por defecto de una manera y el texto de otra, y las fórmulas de mes devuelven error.
 
-Para leer una obra con esta lente, empieza por preguntas muy materiales. ¿Quién trabaja y quién es servido? ¿Quién posee la casa, la herramienta, la máquina? ¿De qué viven los personajes? ¿Cuánto cuesta lo que necesitan? ¿Quién dispone de su tiempo?
+Lo mismo ocurre con los números: «1.200» puede ser mil doscientos o uno coma dos. Antes de importar, revisa el separador decimal y de miles, y el separador de campos en archivos de texto separados por comas o por punto y coma. Importa con la opción que permita declarar el tipo de cada columna.
 
-En el fragmento, Rosaura cuenta monedas y don Severo toca una campanilla. La campanilla es un detalle perfecto: un sonido que interrumpe el recuento y reclama el tiempo de ella por una taza fría. Rosaura tiene una destreza, la costura, y ni así alcanza. La imprenta aparece como olor a tinta y mesa puesta: es propiedad, seguridad y comida antes que afecto.
+Cuando sea posible, escribe las fechas en el formato año-mes-día, que no admite confusión y se ordena bien incluso como texto.
 
-Nada de eso requiere saber qué pensaba el autor. Sí requiere cuidado con las cifras: que falten cuatro monedas está en el texto; cuánto eran cuatro monedas para una costurera de la época es un dato histórico que habría que documentar, y que en una novela ficticia como esta no existe.
+### La capa original y la copia limpia
 
-### Ideología
+Nunca edites el archivo tal como llegó. Guárdalo con un nombre que incluya la fecha y trabaja sobre una copia. Si algo sale mal, puedes volver al origen y comparar. Este hábito, que parece burocrático, resuelve las discusiones de «¿esto ya venía así?».
 
-La palabra **ideología** tiene varios usos. En el habla común es un conjunto de opiniones políticas. En la tradición que nos ocupa suele designar ideas y representaciones que hacen ver como natural, inevitable o universal un orden que es histórico y favorece a unos más que a otros. Lo más ideológico de un texto no suele ser lo que proclama, sino lo que no necesita explicar.
+![Cuatro capas de un libro de cálculo: datos originales, datos limpios, cálculos y presentación, cada una alimentada por la anterior](../../../assets/diagramas/clases/43-08-1.svg)
 
-En nuestra novela nadie se pregunta por qué don Severo tiene campanilla. Se da por sentado. También se da por sentado que las salidas de una mujer sin recursos son el matrimonio o el azar. El sociólogo y crítico Louis Althusser insistió en que la ideología no es solo un contenido en la cabeza, sino algo que se vive a través de prácticas e instituciones como la escuela. Gramsci usó el concepto de **hegemonía** para pensar cómo un grupo dirige la sociedad también mediante el consentimiento, que se construye en la cultura y puede disputarse.
+La figura muestra cuatro capas que se alimentan en una sola dirección. La conclusión que sostiene es que los datos fluyen hacia la presentación y nunca al revés. Deja de valer si alguien escribe un número a mano en la capa de presentación: desde ese momento el libro contiene dos verdades.
 
-Williams añadió una distinción útil: en un mismo momento conviven elementos culturales **dominantes**, **residuales**, heredados del pasado y aún activos, y **emergentes**. Una novela puede reunir los tres: un tío providencial de la vieja tradición, la moral dominante del matrimonio conveniente y una costurera que, por un instante, calcula por sí misma.
+### La limpieza paso a paso
 
-### Reflejo y mediación
+![Secuencia de limpieza: revisar la estructura, tipar fechas y números, unificar nombres, buscar duplicados y comprobar totales](../../../assets/diagramas/clases/43-08-2.svg)
 
-La idea de que la literatura **refleja** la sociedad es intuitiva y engañosa. Un espejo devuelve lo que tiene delante. Una obra selecciona, exagera, calla, inventa soluciones que no existen y obedece convenciones de género que tienen su propia historia. La herencia de Rosaura no refleja que las costureras heredaran. Refleja, si acaso, que el folletín disponía de ese recurso y que sus lectores lo disfrutaban.
+La secuencia propone un orden: primero la estructura, luego los tipos, después los nombres y duplicados, y al final la conciliación. Sostiene la idea de que no sirve buscar duplicados si el mismo libro se escribe de tres maneras. Deja de valer como fórmula fija: algunos archivos exigen volver atrás tras conciliar y descubrir filas mal tipadas.
 
-Lukács defendió un **realismo** capaz de mostrar, a través de personajes concretos, las fuerzas que mueven una época, y vio en Balzac un ejemplo: un escritor de opiniones conservadoras cuya obra dejaba ver las transformaciones sociales con gran penetración. La idea de que una obra puede saber más que las opiniones de quien la escribe es fecunda. Lukács fue a la vez muy severo con buena parte de la literatura experimental, y en esa discusión Bertolt Brecht y otros le respondieron que las formas nuevas también podían ser realistas y transformadoras.
+**Estructura.** Elimina filas de título, subtotales y filas en blanco de la copia; descombina celdas; deja un encabezado. **Tipos.** Convierte fechas y cantidades; revisa que ninguna celda numérica sea texto. **Nombres.** Recorta espacios sobrantes con la función de limpieza de espacios y unifica con una tabla de correspondencias: «Faros del sur», «Faros del Sur» y «FAROS DEL SUR» deben llevar al mismo código de obra. **Duplicados.** Antes de borrar, comprueba que sean duplicados y no dos entregas iguales el mismo día. **Totales.** Compara la suma limpia con el total del archivo de origen o de la factura.
 
-![Capas que muestran que entre las condiciones materiales y el texto concreto hay instituciones, géneros y decisiones de quien escribe](../../../assets/diagramas/clases/43-08-2.svg)
+Anota cada transformación: «se eliminaron 6 filas de subtotal; se convirtieron 214 fechas; se unificaron 3 variantes de un título; 2 filas marcadas como posible duplicado, confirmadas con la distribuidora».
 
-Las capas dicen que entre una condición material y una frase hay varios filtros. La conclusión que sostiene es metodológica: si saltas de la economía al verso sin nombrar los intermedios, no has explicado nada. La figura deja de valer si se entiende como una tubería de sentido único. Las obras y las instituciones culturales también actúan sobre las condiciones: un folletín vende diarios, y una campaña literaria puede contribuir a cambiar una ley o una costumbre, algo que habría que probar en cada caso.
+### Referencias: relativas y absolutas
 
-### La mercancía y la industria cultural
+Una fórmula se escribe apuntando a celdas. Al copiarla, las **referencias relativas** se desplazan: si en la fila 2 dice B2*C2, en la 3 dirá B3*C3. Las **referencias absolutas**, marcadas con el signo de dólar, no se mueven: $H$1 sigue siendo H1 en todas las filas. Usa absolutas para parámetros comunes, como el porcentaje de descuento, y colócalos en una hoja de parámetros con su nombre. Un número fijo dentro de una fórmula, como 0,5, es un parámetro escondido que nadie encontrará cuando cambie el acuerdo.
 
-Marx llamó **mercancía** a lo que se produce para el intercambio y describió cómo, en esa forma, las relaciones entre personas pueden aparecer como relaciones entre cosas; a ese efecto lo denominó fetichismo de la mercancía. Un libro es a la vez una obra que se lee y un producto que se vende, y la tensión entre ambas condiciones ha dado mucho que pensar.
+### Cinco fórmulas y para qué sirven
 
-Adorno y Max Horkheimer acuñaron la expresión **industria cultural** para describir la producción estandarizada de bienes culturales que ofrecen una apariencia de variedad y confirman lo ya conocido. La idea ayuda a preguntar por las fórmulas: qué permite reconocer un producto antes de abrirlo, qué se repite porque vende y qué se descarta por arriesgado. También se le ha criticado un desprecio por los públicos populares y la suposición de que quien consume una fórmula la recibe pasivamente.
+Supón columnas en la hoja «datos»: A fecha, B código de obra, C canal, D tipo de movimiento, E cantidad.
 
-Los estudios culturales británicos, con figuras como Stuart Hall, insistieron en que los públicos pueden aceptar, negociar o rechazar lo que un mensaje propone. Esa objeción importa para nuestro folletín. No sabemos que sus lectoras se conformaran con la herencia; alguna pudo disfrutarla y a la vez saber perfectamente que a ella no le llegaría carta ninguna. Afirmar el efecto de una obra sobre la conciencia de la gente requiere testimonios, como en toda historia de la recepción.
+**Suma condicionada.** Para las entregas de la obra FAR01: =SUMAR.SI.CONJUNTO(datos!E:E; datos!B:B; "FAR01"; datos!D:D; "entrega"). Suma E solo donde se cumplen todas las condiciones. La versión con un solo criterio es SUMAR.SI.
 
-Para el trabajo editorial, la pregunta útil no es si algo es industrial, porque casi todo libro pasa por una industria, sino qué margen dejan unas condiciones concretas para que una obra haga algo distinto, y quién asume el riesgo de publicarla.
+**Conteo condicionado.** =CONTAR.SI.CONJUNTO(datos!B:B; "FAR01"; datos!D:D; "devolución") cuenta filas de devolución, no ejemplares. Distinguir contar filas de sumar cantidades evita un error frecuente.
 
-### Autoría, oficio y dinero
+**Promedio.** =PROMEDIO.SI(datos!D:D; "entrega"; datos!E:E) calcula la cantidad media por movimiento de entrega. No es la venta media por mes; para eso necesitas agrupar por mes primero.
 
-El enfoque social ilumina también a quien escribe. Que alguien pueda dedicar años a una novela depende de rentas, de un segundo empleo, de becas, de anticipos o del trabajo de otra persona que sostiene la casa. La profesionalización de la escritura tiene historia: hubo épocas de mecenazgo, otras en que la venta de la obra a un editor por una suma fija era frecuente y otras en que se extendió el pago por porcentaje de ventas. Las modalidades conviven y varían según países y géneros.
+**Porcentaje.** Si en H2 tienes entregas y en I2 devoluciones, =SI(H2=0; "sin entregas"; I2/H2) devuelve la tasa y evita la división por cero con un mensaje. Da formato de porcentaje a la celda, sin multiplicar por 100 a mano.
 
-Lo mismo vale para quienes traducen, corrigen, ilustran o maquetan, cuyos nombres a veces figuran en los créditos y a veces no. Preguntar qué trabajos hizo posible este ejemplar es una lectura social del objeto. Sobre derechos y remuneraciones concretas no generalices: dependen de la ley aplicable y del contrato, y esta clase no asesora sobre ello.
+**Búsqueda.** Para traer el género de una obra desde la hoja «obras»: =BUSCARV(B2; obras!A:C; 3; FALSO). El FALSO exige coincidencia exacta; sin él puede devolver un valor equivocado sin avisar. En versiones recientes existe BUSCARX, que permite buscar en cualquier dirección y definir qué mostrar si no encuentra. Envuelve la búsqueda con SI.ERROR solo para mostrar un mensaje útil, nunca para ocultar silenciosamente un problema.
 
-### Lo que el texto calla y cómo resuelve
+Los separadores entre argumentos, punto y coma o coma, dependen de la configuración regional.
 
-Macherey propuso atender a los silencios y a las contradicciones de una obra: aquello que no puede decir sin que su propia construcción se resienta. Jameson sugirió leer las resoluciones narrativas como soluciones imaginarias a conflictos que en la sociedad no estaban resueltos.
+### Cuadres y controles automáticos
 
-Aplícalo. La novela plantea un dilema durísimo: casarse sin amor o no comer. Justo cuando Rosaura empieza a ceder, llega el notario. La herencia no responde al problema: lo suprime. Ninguna otra costurera tiene tío. La resolución permite al lector compartir la angustia y salir de ella sin preguntarse cómo se sostienen quienes no heredan.
+Añade una hoja de controles con fórmulas que deban dar cero o verdadero: suma de la hoja limpia menos total del original; número de filas con género no encontrado; cantidades negativas donde no deberían; fechas fuera del periodo. Cuando un control falle, se ve antes de que lo vea otra persona. Es más fiable que la buena memoria.
 
-Observa la forma: «Por la mañana llegó la carta del notario». Una sola frase, sin preparación. La brusquedad es un dato formal que apoya la lectura social mejor que cualquier declaración.
+### Tablas dinámicas
 
-Y una cautela. Buscar lo que un texto no dice puede volverse una licencia para atribuirle cualquier omisión: tampoco habla de la minería ni del comercio de ultramar. Un silencio es significativo cuando el propio texto crea el lugar donde algo debería estar. Aquí lo crea: el recuento de monedas pide una respuesta económica y recibe un golpe de suerte.
+Una **tabla dinámica** agrupa los datos por uno o más campos y calcula un resumen: suma, conteo, promedio. La ayuda de Google Sheets consultada el 2026-12-26 explica que sirve para reducir un gran conjunto de datos y examinar relaciones, que requiere encabezados en cada columna y que se actualiza cuando cambian las celdas de origen; otras hojas de cálculo ofrecen la misma idea, con diferencias en cómo se actualizan.
 
-### La forma también es social
+Para el ejemplo del temario: filas «género», columnas «mes», valores «suma de cantidad», filtro «tipo = entrega». En segundos tienes las entregas por género y mes. Con cifras inventadas, podrías ver que narrativa breve entregó 140 en marzo y 90 en abril, y divulgación 210 y 260. Antes de interpretar: ¿el filtro excluye devoluciones o las resta?, ¿los meses vienen de fechas reales?, ¿hay celdas sin género que aparecen como «(vacío)»?
 
-El enfoque no se limita a los temas. La publicación **por entregas** organiza la forma: capítulos de extensión parecida, finales que invitan a comprar el número siguiente, recordatorios para quien se perdió uno, personajes muy marcados. El corte de la campanilla y la frase final de efecto son compatibles con ese soporte.
+![Dos maneras de resumir datos: fórmulas que calculan casillas concretas y tablas dinámicas que reagrupan la información con pocos clics](../../../assets/diagramas/clases/43-08-3.svg)
 
-Lo mismo puede decirse de otros tiempos: la novela en tres volúmenes ligada a las bibliotecas de préstamo británicas del siglo XIX, o la serialidad de muchas publicaciones digitales actuales. La clase Historia del libro y de la edición da el marco. La relación entre soporte y forma es un terreno especialmente sólido porque ambos extremos se pueden observar, aunque tampoco autoriza a deducir una del otro sin mirar el caso.
+La comparación contrapone la fórmula con la tabla dinámica. Lo que se ve es que una muestra la lógica en la casilla y la otra reagrupa rápido sin escribirla. La conclusión es que se complementan: la dinámica explora, las fórmulas fijan lo que se informará. Deja de valer si la tabla dinámica no se actualiza tras añadir filas: algunas requieren ampliar el rango o refrescar.
 
-Benjamin, en su ensayo sobre la obra de arte en la época de su reproductibilidad técnica, preguntó cómo la posibilidad de copiar cambia la manera de percibir el arte. En «El autor como productor» propuso además mirar no solo qué opina una obra sobre las relaciones de producción, sino qué posición ocupa dentro de ellas.
+### Filtros y ordenar sin romper
 
-### La sociología de la literatura
+Los filtros ocultan filas para mirar un subconjunto; ojo, las fórmulas normales suman también las ocultas. Para sumar solo lo visible se usan funciones específicas como SUBTOTALES. Al ordenar, selecciona toda la tabla: ordenar una columna sola desordena la relación entre campos y es uno de los errores más difíciles de detectar después.
 
-Junto a la tradición marxista, y en diálogo con ella, la **sociología de la literatura** estudia la literatura como actividad social, con o sin teoría de las clases. Robert Escarpit analizó producción, distribución y consumo. Lucien Goldmann relacionó la estructura de las obras con la visión del mundo de grupos sociales. Pierre Bourdieu, en *Las reglas del arte*, propuso el concepto de **campo literario**: un espacio con reglas propias donde autores, editores, críticos e instituciones compiten por distintos tipos de capital, en particular el económico y el **simbólico**, el prestigio.
+### Validación de datos
 
-Con Bourdieu se entienden paradojas conocidas: que el éxito de ventas pueda restar prestigio, que una editorial pequeña acumule reconocimiento sin ganar dinero, que despreciar el mercado sea a veces una manera de ganar posición. El concepto advierte además que el gusto se aprende y que distinguir entre lo refinado y lo vulgar cumple funciones sociales. Se le ha reprochado dejar poco espacio a la experiencia estética y a la sorpresa.
+La **validación** restringe lo que una celda admite: una lista de canales, un número entero mayor que cero, una fecha dentro del periodo. Es la forma más barata de calidad, porque impide el error en el momento de escribir. Para el canal, una lista desplegable con «distribuidora», «feria», «web» evita «Feria», «ferias» y «Fería».
 
-La pregunta sociológica sobre nuestro folletín sería: quién era el diario, cuánto costaba, quién leía folletines, si la obra pasó a libro, quién la reseñó o la ignoró. Cada respuesta necesita documentos.
+Combina validación con una nota que diga qué hacer si el caso no está en la lista. Sin salida, la persona escribirá cualquier cosa para que la celda la deje avanzar.
 
-### Cuando la sociedad es la nuestra
+### Nombres, versiones y colaboración
 
-Leer socialmente una obra contemporánea parece más fácil y tiene trampas propias. Creemos conocer el contexto porque vivimos en él, y por eso documentamos menos. Además, nuestra posición nos hace ver unas desigualdades con nitidez y pasar otras por alto. Antes de afirmar que una novela actual retrata la precariedad, pregunta precariedad de quién, medida cómo y frente a qué; y observa si el relato muestra a quienes limpian, reparten o cuidan alrededor de sus protagonistas o solo a quienes se quejan de su empleo.
+Nombra los archivos con fecha en formato año-mes-día y una descripción corta: `2026-03-31_ventas_distribuidora_original.csv`. Evita «final», «final2» y «definitivo de verdad». Si trabajas en un servicio en línea, aprende a usar su historial de versiones, pero no confíes solo en él: exporta copias en fechas de cierre.
 
-Hay además personas reales cerca. Una obra reciente puede transparentar un lugar, una empresa o un conflicto concreto. Tu análisis habla del texto; las acusaciones sobre hechos y personas reales requieren otra clase de pruebas y tienen consecuencias que dependen de la ley de cada país.
+Si varias personas editan, acuerda quién carga qué. Dos personas corrigiendo nombres a la vez, con criterios distintos, deshacen el trabajo.
 
-### Fuentes: lo que sostiene la mitad social
+### La hoja de documentación
 
-Un análisis social tiene dos mitades, el texto y el mundo, y la segunda no se puede improvisar. Las fuentes útiles incluyen censos, estudios de historia social, catálogos de editoriales, contratos conservados, hemerotecas, registros de bibliotecas y trabajos académicos. Comprueba fecha, lugar y alcance: una cifra de alfabetización de un país no vale para otro, ni una de 1900 para 1850.
+La primera pestaña explica el libro: propósito, fuentes con fecha de consulta, hojas y su contenido, definiciones de cada columna, lista de transformaciones, fórmulas principales con su explicación, controles y su estado, responsable y fecha de actualización. Un párrafo de «límites»: qué datos faltan y qué no debe concluirse.
 
-Distingue tres enunciados. El dato documentado, con su fuente. La inferencia a partir de datos, que se declara como tal. Y el supuesto general, «las mujeres no podían trabajar», que suele ser falso o demasiado grueso: en muchas sociedades muchas mujeres trabajaron siempre, en condiciones y con derechos muy distintos.
+No necesita ser larga. Necesita estar al día. Una documentación que describe el libro de hace tres meses engaña más que la ausencia.
 
-Si usas economía actual del libro, aplica la misma regla y añade la fecha de consulta. Las cifras de mercado cambian, y las que circulan sin origen no deben usarse.
+### Funciones de texto y de fecha que ahorran trabajo
 
-### El verbo que gradúa
+Muchas limpiezas se resuelven con funciones de texto. **ESPACIOS** recorta espacios sobrantes al principio, al final y repetidos entre palabras. **MAYUSC**, **MINUSC** y **NOMPROPIO** ayudan a comparar variantes, aunque NOMPROPIO puede capitalizar mal preposiciones y siglas: no la uses a ciegas para títulos. **SUSTITUIR** reemplaza una cadena por otra, útil para quitar una coletilla como «(tapa)». **IZQUIERDA**, **DERECHA** y **EXTRAE** toman partes de un código.
 
-La diferencia entre un buen análisis y uno malo cabe a menudo en el verbo. «La novela coincide con» afirma simultaneidad. «Es compatible con» afirma que no hay choque. «Depende de» y «se explica por» afirman causa y exigen mucho más: mostrar el mecanismo y descartar otros.
+Con fechas, **AÑO**, **MES** y **DIA** extraen partes y **FECHA** las compone. Si MES devuelve un error, la celda es texto. Para agrupar por mes en una columna auxiliar es útil construir una clave como «2026-04», que se ordena correctamente. Escribe en la documentación qué columnas auxiliares añadiste y por qué.
 
-![Secuencia para argumentar una relación social: observar en el texto, documentar en fuentes, proponer el vínculo, buscar la excepción y graduar la afirmación](../../../assets/diagramas/clases/43-08-3.svg)
+Trabaja siempre en una columna nueva y conserva la original. Si una transformación sale mal, comparas y corriges sin haber perdido nada.
 
-El recorrido termina precisamente en la elección del verbo. Sostiene que la fuerza de la frase debe corresponder a la evidencia. No vale como garantía: se puede cumplir cada paso y elegir una condición social irrelevante. La relevancia se argumenta mostrando que ilumina algo del texto que antes no se veía.
+### Errores de la hoja y cómo leerlos
 
-### Objeciones y límites
+Los mensajes de error no son un fracaso; son pistas. **#¡DIV/0!** indica una división por cero o por celda vacía. **#N/A** dice que una búsqueda no encontró el valor, a menudo por un código mal escrito. **#¡VALOR!** aparece cuando se opera con texto. **#¡REF!** señala una referencia a una celda que se borró. **#¿NOMBRE?** suele deberse a un nombre de función mal escrito o de otro idioma.
 
-Se le objeta a este enfoque el **reduccionismo**, convertir la obra en síntoma de su contexto y perder lo que la hace singular; la tendencia a juzgar el valor literario por la posición política; la dificultad de explicar por qué una obra conmueve siglos después, problema que el propio Marx dejó apuntado a propósito del arte griego; y el peso privilegiado de la clase frente a otras diferencias, como el género o la raza, que las clases siguientes del bloque abordan.
+La tentación es envolver todo con SI.ERROR y devolver cero. Es una mala idea: un libro no encontrado se convierte en ventas cero sin que nadie lo note. Si usas SI.ERROR, haz que devuelva un texto como «código no encontrado» y cuenta esas celdas en la hoja de controles.
 
-Sus defensores responden que ignorar las condiciones materiales también es una posición, y no neutral. La discusión está abierta. En un trabajo honesto se dice: desde esta perspectiva se ve esto; no es lo único que hay.
+### Probar fórmulas con casos conocidos
+
+Antes de confiar en una fórmula, pruébala con cinco filas inventadas cuyo resultado calcules a mano. Incluye casos límite: una fila vacía, una devolución sin entregas, una fecha del último día del periodo, un título con dos formatos. Si la fórmula responde bien, extiéndela. Guarda el caso de prueba en una pestaña: servirá cuando cambies algo.
+
+Este hábito es especialmente útil con fórmulas que sugiere una herramienta automática. La sugerencia puede funcionar en el caso normal y fallar en el límite, que es donde están los errores que cuestan dinero.
+
+### Calidad de datos: medirla además de limpiarla
+
+Limpiar una vez no basta si el problema se repite. Mide la calidad en cada carga con cuatro cuentas sencillas: filas con campos obligatorios vacíos, filas con tipos inválidos, variantes nuevas de un título que no están en la tabla de correspondencias y diferencias entre totales. Anótalas en una tabla con la fecha de carga.
+
+Con el tiempo verás patrones. Si cada mes llegan variantes nuevas del mismo título, conviene pedir a quien lo envía que use el ISBN o un código fijo. Esa conversación ahorra más trabajo que cualquier fórmula. La causa de un dato sucio suele estar en el origen, y corregirla allí es más barato que repararlo después.
+
+### Unir dos archivos
+
+Con frecuencia necesitas juntar, por ejemplo, las ventas de la distribuidora con las de las ferias. La forma segura es **apilar** ambas en una tabla con las mismas columnas y una columna «fuente», no colocarlas lado a lado. Antes de apilar, alinea nombres de columnas, unidades, formatos de fecha y el significado de cada tipo de movimiento. La columna de fuente permite separar después y detectar qué archivo introdujo un problema.
+
+Para añadir atributos, como género o formato, usa una tabla de referencia de obras y una búsqueda por código. No escribas el género a mano en cada fila de ventas: terminará con tres grafías y habrá que limpiar de nuevo.
+
+### Unidades y moneda dentro de la tabla
+
+Cada columna numérica debe indicar su unidad en el encabezado: «cantidad (ejemplares)», «precio (moneda local, con impuestos)». Si hay varias monedas, añade una columna de moneda y no sumes columnas mezcladas. Si conviertes, hazlo en una columna nueva con el tipo de cambio y su fecha en la tabla de parámetros. Nunca sobrescribas el importe original con el convertido.
+
+### Ventas netas y movimientos negativos
+
+Hay dos diseños válidos para devoluciones. En el primero, la cantidad siempre es positiva y el tipo dice si es entrega o devolución; las netas se calculan como entregas menos devoluciones con dos sumas condicionadas. En el segundo, las devoluciones llevan cantidad negativa y la suma simple da las netas. El segundo es cómodo y frágil: basta que alguien ingrese una devolución positiva para inflar las ventas. Elige uno, escríbelo en la documentación y añade una validación que lo haga cumplir.
+
+En el ejemplo de Faro de Tinta se usa el primero, porque permite además contar devoluciones por cliente sin interpretar signos.
+
+### Presentar sin destruir los datos
+
+La hoja de resumen puede tener formato, títulos y notas. Puede redondear para mostrar, pero el cálculo debe conservar los decimales: redondear antes de sumar acumula diferencias. Muestra el periodo y la fecha de corte en el encabezado del resumen. Si alguien imprime o exporta a PDF, verá a qué fecha corresponde.
+
+### Compartir el libro
+
+Antes de enviar una hoja a otra persona, revisa tres cosas. Que no contenga datos personales ni confidenciales innecesarios, incluidas pestañas ocultas y comentarios. Que las fórmulas no dependan de archivos en tu computador. Y que se abra en la herramienta de quien la recibe sin perder funciones. Si solo debe leer, envía una copia en formato de solo lectura con la documentación incluida.
+
+### Gráficos dentro de la hoja y sus límites
+
+La hoja puede crear gráficos en pocos clics, y es cómodo para explorar. Antes de enviarlos, revisa que el rango incluya solo lo que quieres, que los ejes tengan unidad y que el título diga qué se ve. Un gráfico que sigue apuntando al rango antiguo puede omitir los datos nuevos sin aviso. La siguiente clase se ocupa de elegir y diseñar gráficos; aquí basta saber que un gráfico es tan bueno como los datos limpios que lo alimentan, y que no debe contener cifras que no existan en una tabla revisable.
+
+### Cuánto tiempo invertir en limpiar
+
+No todo archivo merece la misma dedicación. Si la decisión es menor y reversible, basta limpiar lo que afecta al cálculo que necesitas y declarar el resto como pendiente. Si se trata de regalías que se pagarán a una autora, la limpieza debe ser completa y revisada por una segunda persona, porque un error tiene consecuencias para alguien que confía en tu número. Ajusta el rigor al riesgo y escribe el criterio.
+
+### Proteger datos personales
+
+Una hoja con compradores de tu web contiene datos personales. Guarda solo lo que necesitas, limita quién puede abrir el archivo, no lo envíes por correo sin protección y borra lo que ya no tengas motivo para conservar, según la ley aplicable. Para analizar ventas normalmente no necesitas nombres ni correos: quítalos de la copia de análisis.
+
+### Nombrar rangos y hojas
+
+Los nombres claros ahorran errores. Llama a las hojas «original», «datos», «obras», «parametros», «calculos», «resumen», «controles» y «documentacion», sin espacios ni tildes si vas a intercambiar archivos entre programas. Si tu herramienta permite nombrar rangos, un nombre como «descuento» hace que una fórmula se lea casi como una frase. Cuando los datos crecen, usar la función de «tabla» de tu programa, que extiende fórmulas y rangos automáticamente, evita que la última fila nueva quede fuera de la suma, uno de los fallos más difíciles de notar.
+
+No cambies el nombre de una columna sin revisar las fórmulas y la documentación. Si el proveedor de los datos cambia el encabezado, ajusta la importación en un solo lugar.
+
+### El ritmo de carga y el cierre del periodo
+
+La limpieza se vuelve ligera si tiene un ritmo. Define un día de carga, por ejemplo el primer lunes del mes, y una lista corta: guardar el original, copiar a la capa limpia, aplicar las reglas, ejecutar los controles, actualizar la dinámica y anotar la fecha. Cuando un periodo esté cerrado, consérvalo sin modificaciones y trabaja el siguiente aparte. Si llega una corrección de un mes pasado, regístrala como un movimiento de ajuste con su fecha, no reescribiendo el original: así los informes ya entregados siguen siendo explicables.
+
+Escribe también quién aprueba un cierre. En una editorial de una persona es ella misma, pero la casilla la obliga a mirar los controles antes de dar el dato por bueno.
+
+### Cuándo la hoja ya no basta
+
+Con pocos miles de filas, una hoja funciona bien. Si varias personas capturan a la vez, el volumen crece mucho o necesitas permisos finos, conviene una base de datos o un sistema de gestión editorial. No es un fracaso de la hoja: es haberla superado. Migrar es más fácil si tus datos ya son tablas ordenadas con claves estables.
+
+### Fórmulas sugeridas por inteligencia artificial
+
+Un asistente puede proponer fórmulas y explicar errores. Verifica siempre: pruébala con un caso pequeño cuyo resultado conozcas a mano, mira cómo responde a celdas vacías y a texto, y no pegues datos personales ni confidenciales en servicios sin autorización. Declara el uso en la plantilla. Una fórmula plausible puede estar mal en un detalle, como el tipo de coincidencia de una búsqueda.
 
 ## Ejemplo guiado
 
-### Caso 1: las tres relaciones de Carlos
+### Caso: el archivo de la distribuidora
 
-Primer intento, ficticio:
+Datos inventados.
 
-> «La novela refleja la explotación de la mujer trabajadora en el capitalismo. El autor denuncia la injusticia.»
+**Antes.** El archivo tiene título en la primera fila, encabezados combinados, subtotales por librería y fechas como «3-abr» en unas filas y «04/03/2026» en otras. La suma de la columna de cantidades da 2.380; la factura, 1.190.
 
-Carlos reconstruye tres relaciones, cada una con texto, fuente necesaria, mediación y complicación.
+**Paso 1: copia.** Lucía guarda el original sin tocar.
 
-**Relación 1, tiempo y servicio.** Texto: la campanilla interrumpe el recuento. Vínculo: la narración hace visible que el tiempo de Rosaura está a disposición de otro. Complicación: don Severo aparece en otros capítulos como enfermo y solo; servirlo puede leerse también como cuidado.
+**Paso 2: estructura.** Elimina título, filas en blanco y subtotales. Al quitar los subtotales, la suma baja de 2.380 a 1.190: la diferencia se explicaba porque los subtotales duplicaban el total.
 
-**Relación 2, matrimonio y economía.** Texto: la imprenta como mesa puesta; la cesión ocurre tras una noche de costura. Vínculo: el matrimonio se presenta como decisión económica bajo presión. Fuente que necesitaría: un estudio sobre la situación jurídica y laboral de las mujeres en el lugar y la década de la obra. Como la novela es ficticia, anota: «pendiente; sin fuente no afirmo nada sobre la ley».
+**Paso 3: tipos.** Convierte fechas. Las ambiguas las confirma con la distribuidora, que aclara que usa día-mes-año.
 
-**Relación 3, soporte y resolución.** Texto: la carta del notario en una frase al final del capítulo. Vínculo: el golpe final es propio del folletín y sirve a la vez para suspender y para suprimir el dilema. Complicación: la herencia inesperada es un recurso muy anterior al folletín, así que el soporte lo favorece, no lo inventa.
+**Paso 4: nombres.** Crea una tabla de correspondencia:
 
-Redacción revisada:
+| Como venía | Código |
+| --- | --- |
+| Faros del sur | FAR01 |
+| Faros del Sur | FAR01 |
+| FAROS DEL SUR (tapa) | FAR01 |
 
-> «La novela hace del alquiler un problema de aritmética y de la campanilla su interrupción: el trabajo de Rosaura no basta y su tiempo no es suyo. El matrimonio con el impresor aparece, tras una noche de costura, como una solución de subsistencia. El texto no deja que la tome: una herencia llega sin preparación. Leo esa brusquedad como una solución imaginaria que el formato por entregas favorece: el lector comparte el apuro y es liberado de él sin que nada cambie para quienes no tienen tío. No puedo afirmar que la obra denuncie ese orden; también permite disfrutar de que un caso se salve.»
+**Paso 5: tipo de movimiento.** Las devoluciones venían con signo negativo y un color. Añade la columna «tipo» y deja la cantidad en positivo con su tipo.
 
-La última frase es la más importante. Una misma resolución puede leerse como crítica o como consuelo, y el texto no decide.
+**Paso 6: cuadrar.** Entregas menos devoluciones coincide con lo facturado neto. Los controles dan cero.
 
-### Caso 2: mirar la propia industria
+**Paso 7: tabla dinámica.** Entregas por género y mes, filtradas por tipo.
 
-Sandra, participante ficticia, pregunta si esto sirve para hoy. Toman una colección inventada de novelas cortas vendidas por suscripción digital con un capítulo semanal. Observan finales de suspenso cada tres mil palabras. Antes de concluir que «el algoritmo escribe las novelas», separan: lo observado en el texto; las condiciones de la plataforma, que habría que leer en sus términos vigentes con fecha de consulta; y la inferencia. La frase prudente es: «la periodicidad y el sistema de cobro dan incentivos para cortar en suspenso, y los capítulos de la muestra lo hacen; no sabemos si la autora los habría escrito igual sin ese sistema». Es menos rotunda y se sostiene.
+**Después.** La hoja de documentación anota: «Fuente: archivo de la distribuidora del periodo marzo-abril. Transformaciones: se quitaron subtotales y título; 17 fechas confirmadas; 3 variantes unificadas. Límite: los datos son entregas al canal, no ventas a lector».
 
-### Caso 3: el lugar de la obra en el campo
+### Cómo se ve la hoja de controles
 
-Ignacio propone incluir que la novela «no está en ningún manual porque era popular». Carlos pide separar el dato de la explicación. El dato sería una revisión de manuales concretos, que no han hecho. La explicación compite con otras: ediciones perdidas, poca calidad según criterios discutibles, nunca pasó a libro. La hipótesis de Bourdieu sobre el prestigio es una buena pregunta de investigación y todavía no es una conclusión. Queda en el apartado de cuestiones abiertas.
+Una muestra inventada de la pestaña de controles de Lucía:
 
-### Caso 4: leer a contrapelo sin forzar
+| Control | Fórmula resumida | Esperado | Estado |
+| --- | --- | --- | --- |
+| Total limpio menos total original | suma limpia menos 1.190 | 0 | Correcto |
+| Filas sin código de obra | contar vacíos en la columna de código | 0 | Correcto |
+| Fechas fuera del periodo | contar fechas antes o después | 0 | 2 por revisar |
+| Tipos de movimiento no válidos | contar distintos de entrega o devolución | 0 | Correcto |
 
-Benjamin propuso, en sus tesis sobre la historia, pasar el cepillo a contrapelo: mirar los documentos de la cultura preguntando por quienes no los firmaron. Fernanda lo intenta con una frase del folletín ficticio: «El impresor tenía tres aprendices que dormían bajo las cajas de tipos». La frase aparece una vez, al describir la prosperidad del pretendiente.
+Las dos fechas fuera del periodo no se borran: son devoluciones de entregas del periodo anterior, así que Lucía las mantiene con una nota y ajusta el control para que las distinga. Un control que avisa de algo legítimo no está mal; obliga a explicarlo una vez.
 
-A favor del orden que la novela propone, los aprendices son mobiliario: prueban que el taller marcha. A contrapelo, son tres personas cuyo descanso depende del mismo hombre que se ofrece como salvación de Rosaura. La mesa puesta que ella imagina se sostiene sobre esas camas improvisadas. La lectura es legítima porque parte de una frase que está y de una relación que el texto mismo establece entre propiedad y seguridad.
+### La tabla dinámica, leída
 
-Sería forzarla inventar que los aprendices estaban maltratados o que la autora lo denunciaba. El texto no lo dice. Fernanda escribe: «La prosperidad que tienta a Rosaura incluye, mencionados de pasada, a tres aprendices que duermen en el taller. La novela no se detiene en ellos; esa falta de detención es parte de lo que presenta como normal». Sabe que «normal» es una afirmación sobre la construcción del relato, no sobre las costumbres de una época que no ha documentado.
+La dinámica de entregas por género y mes podría quedar así, con cifras inventadas:
+
+| Género | Marzo | Abril | Total |
+| --- | --- | --- | --- |
+| Narrativa breve | 140 | 90 | 230 |
+| Divulgación | 210 | 260 | 470 |
+| Total | 350 | 350 | 700 |
+
+Lucía anota que el total mensual no cambió, aunque la composición sí. Esta es una buena razón para no mirar solo totales. También escribe el límite: son entregas al canal en dos meses, y dos meses no permiten hablar de tendencia.
+
+### La entrada de documentación, palabra por palabra
+
+Así queda el comienzo de la primera pestaña, como muestra inventada: «Propósito: saber las entregas netas por género y mes de marzo y abril para decidir la próxima entrega. Fuente: archivo de la distribuidora, recibido y guardado sin cambios. Columnas: fecha del movimiento, código de obra, canal, tipo, cantidad en ejemplares. Transformaciones: se quitaron título y subtotales; se confirmaron fechas ambiguas; se unificaron variantes del título. Límite: no son ventas a lector». Quien abra el libro dentro de un año sabrá qué está mirando antes de leer un solo número.
+
+### Caso breve: la planilla de un autor
+
+Ignacio Reyes, ficticio, registra sus ventas en mano en una libreta. Pasa a una hoja con cuatro columnas: fecha, lugar, cantidad, precio cobrado. Añade validación para que la cantidad sea un entero positivo. Con una tabla dinámica por lugar descubre que los talleres venden más que las ferias, con solo seis eventos, de modo que lo anota como indicio y no como regla.
 
 ## Práctica
 
-### Taller: tres relaciones documentadas
+### Taller: limpiar, calcular, documentar
 
-**Materiales.** Una obra narrativa o teatral que conozcas, preferiblemente en dominio público; dos fuentes sobre la época y el lugar (un estudio de historia social, un catálogo, una hemeroteca); una ficha de cuatro columnas.
+**Materiales.** Un archivo de ventas propio o inventado con al menos 200 filas y con defectos a propósito: fechas mixtas, nombres inconsistentes, un duplicado, un subtotal.
 
-**Tiempo.** Tres horas, parte en biblioteca.
+**Tiempo.** 150 minutos.
 
-1. **Inventario material (30 min).** Quién trabaja, posee, paga, sirve y decide. Con localizaciones.
-2. **Selección (15 min).** Tres observaciones que parezcan conectadas con condiciones sociales.
-3. **Documentación (60 min).** Una fuente para cada vínculo. Si no la encuentras, márcalo pendiente.
-4. **Mediación (30 min).** Explica por qué vía se conectan: género, soporte, institución, convención.
-5. **Contraprueba (20 min).** Un pasaje o dato que complique cada relación.
-6. **Redacción (30 min).** Entre 600 y 800 palabras, eligiendo con cuidado los verbos.
+1. **Original (5 min).** Guarda la copia intacta.
+2. **Diagnóstico (15 min).** Lista los defectos antes de corregir.
+3. **Limpieza (40 min).** Sigue el orden de la figura y anota cada transformación.
+4. **Validación (10 min).** Agrega listas y restricciones a las columnas de entrada.
+5. **Fórmulas (30 min).** Escribe las cinco y explica cada una en la documentación.
+6. **Tabla dinámica (20 min).** Género por mes, con filtro.
+7. **Controles (15 min).** Crea la hoja de cuadres.
+8. **Documentación (15 min).** Redacta la primera pestaña.
 
-**Entregables.** `analisis-social.md` y `fuentes.md`, con referencia completa y qué apoya cada una.
+**Entregables.** `ventas.xlsx` u hoja equivalente con las pestañas original, limpia, cálculos, resumen, controles y documentación.
 
-### Si trabajas con obras con derechos
+**Comprobación.** Pide a otra persona que cambie una cantidad en la hoja limpia y compruebe que el resumen se actualiza. Si algún número no cambia, busca dónde quedó escrito a mano y reemplázalo por una referencia.
 
-Cita frases breves para el análisis y describe el resto. No copies capítulos en tu documento.
+**Al terminar.** Cierra el libro, ábrelo de nuevo y lee solo la documentación y el resumen. Si desde allí no puedes decir qué se sumó, de dónde vino y qué falta, completa la documentación antes de dar el trabajo por entregado.
+
+**Si partes de cero.** Puedes generar las 200 filas con una tabla inventada de diez títulos, tres canales y seis meses. Introduce los defectos al final, a mano, y guarda una lista de ellos; después pídele a otra persona que los encuentre sin ver la lista. Comparar ambas listas enseña qué defectos se ocultan mejor.
 
 ## Ejercicios
 
-### 1. Quién sirve a quién
+### 1. Diagnóstico
 
-En una escena de cualquier relato, anota cada acción de servicio y quién la recibe.
+Ante una tabla inventada con celdas combinadas, dos formatos de fecha y un subtotal, enumera defectos y consecuencias.
 
-**Criterio de aceptación:** lista con localización y una observación sobre lo que se da por supuesto. **Pista:** mira quién tiene nombre y quién no.
+**Criterio de aceptación:** cada defecto con su efecto en un cálculo. **Pista:** piensa en sumar, filtrar y ordenar.
 
-### 2. Cuatro verbos
+### 2. Referencia absoluta
 
-Escribe la misma relación entre una novela y su época con «coincide», «es compatible», «favorece» y «explica».
+Escribe la fórmula de ingreso neto en la fila 2 con cantidad en E2, precio en F2 y descuento en la celda H1 de la hoja de parámetros, para copiar hacia abajo.
 
-**Criterio:** indicas qué prueba exigiría cada versión. **Solución comentada:** «explica» exige mecanismo y descarte de alternativas.
+**Criterio:** el descuento no se desplaza. **Solución comentada:** =E2*F2*(1-parametros!$H$1).
 
-### 3. Un silencio con lugar
+### 3. Contar o sumar
 
-Propón un silencio significativo de un texto y uno trivial, y justifica la diferencia.
+En devoluciones hay cuatro filas con cantidades 10, 5, 8 y 2. ¿Qué devuelven CONTAR y SUMA?
 
-**Criterio:** el significativo señala dónde el texto abre el hueco. **Pista:** busca una pregunta que el relato formule y no conteste.
+**Criterio:** distingues filas de ejemplares. **Solución comentada:** 4 y 25.
 
-### 4. Reescribir la resolución
+### 4. Búsqueda que miente
 
-Cambia la herencia de Rosaura por otra salida y di qué muestra el cambio sobre la original.
+Explica qué puede pasar con BUSCARV sin el argumento de coincidencia exacta y cómo lo comprobarías.
 
-**Criterio:** la nueva salida es posible dentro de la historia. **Solución comentada:** un préstamo de las vecinas desplaza la solución del azar a la comunidad.
+**Criterio:** un caso de prueba concreto. **Pista:** busca un código que no exista y observa si devuelve algo.
 
-### 5. Ficha de producción
+### 5. Documenta un libro ajeno
 
-De un libro que tengas, anota editorial, año, tirada si consta, precio si consta, colección, traductor e impresor.
+Recibe de un compañero una hoja sin documentación y escribe la primera pestaña solo a partir de lo que puedes observar, marcando lo que no sabes.
 
-**Criterio:** distingues lo que dice el libro de lo que buscas fuera. **Pista:** la página de créditos es la primera fuente.
-
-### 6. La objeción
-
-Redacta la objeción más fuerte contra tu relación principal y respóndela.
-
-**Criterio:** la objeción no es una caricatura. **Pista:** pregunta si lo mismo ocurre en obras de sociedades muy distintas.
-
-### 7. El cepillo a contrapelo
-
-Elige una mención de pasada a alguien que trabaja en una obra que conozcas y escribe un párrafo sobre lo que esa mención sostiene.
-
-**Criterio de aceptación:** citas la frase, explicas su función en la escena y distingues lo que dice de lo que conjeturas. **Pista:** fíjate en personajes sin nombre que abren puertas, traen recados o sirven mesas. **Solución comentada:** el párrafo es bueno si ilumina algo del personaje principal y no solo si denuncia algo general.
+**Criterio:** separa hechos de suposiciones. **Pista:** escribe preguntas donde no haya respuesta.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Refleja la sociedad de su época» | Frase sin contenido | Di qué, cómo y mediante qué |
-| Personajes reducidos a su clase | Etiqueta en lugar de lectura | Atiende a lo que hacen y a sus contradicciones |
-| Datos históricos de memoria | Se cree conocer la época | Documenta o marca pendiente |
-| El valor de la obra medido por su política | Confusión de criterios | Separa posición y logro, y declara ambos criterios |
-| Todo silencio es ocultación | Falta de regla | Exige que el texto abra el lugar |
-| Causa afirmada por simple coincidencia | Verbo demasiado fuerte | Gradúa o busca el mecanismo |
-| «El marxismo dice» | Tradición tratada como bloque | Nombra al autor o di «una de sus líneas» |
+| La suma no coincide con la factura | Subtotales incluidos o filas fuera del rango | Elimina subtotales y usa columnas completas o tablas |
+| Fechas que no se ordenan | Texto en lugar de fecha | Convierte declarando el formato |
+| Un libro contado tres veces | Nombres distintos | Tabla de correspondencia y código de obra |
+| Resultado cambia al copiar la fórmula | Falta referencia absoluta | Usa el signo de dólar en parámetros |
+| Datos desalineados tras ordenar | Se ordenó solo una columna | Selecciona la tabla entera |
+| Nadie entiende el archivo | Sin documentación | Primera pestaña con fuentes y reglas |
 
-El error más pernicioso es el tercero, porque se disfraza de erudición. Una frase segura sobre lo que «no se permitía entonces» pasa sin control y sostiene todo el argumento. Si no tienes la fuente, escribe la pregunta en lugar de la respuesta.
+El error más peligroso es la búsqueda aproximada que devuelve un valor verosímil y falso, porque nada avisa. El más frecuente es la mezcla de formatos al importar. Contra ambos, los controles automáticos son la mejor defensa: comparar totales y contar valores no encontrados lleva segundos.
 
 ## Autoevaluación
 
-**1. ¿Qué problema tiene la metáfora del reflejo?**
+**1. ¿Qué caracteriza una tabla ordenada?**
 
 <details><summary>Respuesta</summary>
 
-Sugiere una copia directa y olvida que la obra selecciona, calla, inventa y obedece formas e instituciones que median.
+Un encabezado, una columna por atributo, una fila por hecho y un tipo por columna, sin celdas combinadas ni subtotales intercalados.
 
 </details>
 
-**2. ¿Qué es la ideología en el sentido usado aquí?**
+**2. ¿Por qué guardar el ISBN como texto?**
 
 <details><summary>Respuesta</summary>
 
-Ideas y representaciones que presentan como natural un orden histórico que favorece a unos más que a otros. Se manifiesta a menudo en lo que no necesita explicarse.
+Porque es un identificador y no se calcula; como número puede mostrarse mal o perder caracteres.
 
 </details>
 
-**3. ¿Qué entiende Bourdieu por capital simbólico?**
+**3. ¿Qué diferencia CONTAR de SUMA en devoluciones?**
 
 <details><summary>Respuesta</summary>
 
-Prestigio y reconocimiento acumulables en un campo, que no coinciden necesariamente con el dinero.
+CONTAR cuenta filas o celdas; SUMA suma las cantidades. Cuatro filas pueden representar veinticinco ejemplares.
 
 </details>
 
-**4. ¿Por qué la herencia final puede leerse como solución imaginaria?**
+**4. ¿Qué hace una referencia absoluta?**
 
 <details><summary>Respuesta</summary>
 
-Porque suprime el dilema mediante un azar que no está al alcance de quienes comparten la situación, sin resolver el conflicto planteado.
+Mantiene fija la celda al copiar la fórmula, útil para parámetros comunes.
 
 </details>
 
-**5. ¿Cuándo es significativo un silencio?**
+**5. ¿Para qué sirve una tabla dinámica?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el propio texto crea el lugar donde algo debería estar, por ejemplo al plantear una pregunta que queda sin respuesta.
+Para agrupar y resumir datos por campos, como género y mes, sin escribir cada suma, y para explorar combinaciones.
 
 </details>
 
-**6. ¿Qué aporta atender al soporte de publicación?**
+**6. ¿Qué previene la validación de datos?**
 
 <details><summary>Respuesta</summary>
 
-Permite relacionar rasgos formales, como extensión y cortes, con condiciones observables de venta y lectura, sin deducir unos de otras automáticamente.
+Errores de entrada como valores fuera de lista, cantidades imposibles o fechas fuera de periodo.
 
 </details>
 
-**7. Nombra dos objeciones a este enfoque.**
+**7. ¿Qué debe contener la documentación?**
 
 <details><summary>Respuesta</summary>
 
-Reduccionismo de la obra a su contexto y confusión entre valor literario y posición política. También la dificultad de explicar la pervivencia estética.
-
-</details>
-
-**8. ¿Qué diferencia hay entre «favorece» y «explica»?**
-
-<details><summary>Respuesta</summary>
-
-«Favorece» afirma un incentivo o facilidad; «explica» afirma una causa suficiente o principal y exige mecanismo y descarte de alternativas.
+Propósito, fuentes con fecha, definiciones, transformaciones, fórmulas, controles, responsable y límites.
 
 </details>
 
@@ -355,85 +425,77 @@ Reduccionismo de la obra a su contexto y confusión entre valor literario y posi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Crítica marxista | Marxist criticism | Enfoque que relaciona literatura, producción, clases e ideología. |
-| Base y superestructura | base and superstructure | Imagen de la relación entre economía e instituciones e ideas. |
-| Ideología | ideology | Representaciones que naturalizan un orden social. |
-| Hegemonía | hegemony | Dirección social que incluye el consentimiento construido culturalmente. |
-| Mediación | mediation | Instancia intermedia entre condiciones sociales y obra. |
-| Realismo | realism | Modo de representación que busca mostrar la realidad social; su alcance se discute. |
-| Sociología de la literatura | sociology of literature | Estudio de la literatura como actividad social. |
-| Campo literario | literary field | Espacio con reglas propias donde se compite por dinero y prestigio. |
-| Capital simbólico | symbolic capital | Prestigio reconocido y acumulable. |
-| Folletín | serial novel | Novela publicada por entregas, a menudo en prensa. |
+| Tabla ordenada | tidy table | Una fila por hecho y una columna por atributo. |
+| Referencia absoluta | absolute reference | Celda que no cambia al copiar la fórmula. |
+| Tabla dinámica | pivot table | Resumen agrupado y reorganizable. |
+| Validación de datos | data validation | Restricción de lo que se puede ingresar. |
+| Clave | key | Campo que identifica de forma estable. |
+| Conciliación | reconciliation | Comprobar que dos totales coinciden. |
+| Duplicado | duplicate | Registro repetido por error. |
+| Control | check | Fórmula que verifica una condición esperada. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-social.md`: el análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes.
+**Artefacto:** libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación.
 
 Lista de verificación:
 
-- Tres relaciones distintas, cada una con pasaje localizado.
-- Cada condición social tiene fuente o está marcada como pendiente.
-- La mediación está explicada.
-- Cada relación incluye algo que la complica.
-- Los verbos corresponden a la evidencia.
-- El enfoque se presenta como perspectiva, con al menos un límite.
+- Original sin modificar.
+- Datos limpios como tabla ordenada con claves.
+- Cinco fórmulas explicadas en la documentación.
+- Tabla dinámica de género por mes.
+- Controles que dan cero o verdadero.
+- Documentación con fuentes, transformaciones y límites.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Texto | Solo argumento | Pasajes y rasgos formales | La forma sostiene la lectura social |
-| Fuentes | Ausentes | Una por vínculo | Contrastadas y con alcance declarado |
-| Argumento | Reflejo mecánico | Mediación explícita | Considera lecturas contrarias de la misma resolución |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Números escritos a mano y sin explicación |
+| Suficiente | Datos limpios, fórmulas y dinámica funcionando |
+| Sólido | Además, controles, validación y transformaciones rastreables |
 
 ## Límites
 
-La clase ofrece una puerta a una tradición extensa y contradictoria. No expone la economía política de Marx ni los debates internos del marxismo, ni enseña métodos de investigación sociológica como encuestas o análisis de redes. La crítica latinoamericana con orientación social, con nombres como Antonio Cornejo Polar o Ángel Rama, merece estudio propio.
+No es un curso completo de hoja de cálculo ni de bases de datos, y no cubre automatización con guiones. Los nombres de funciones, separadores y menús cambian entre programas, versiones e idiomas; verifica en la ayuda de tu herramienta. Los datos personales deben tratarse según la ley aplicable, y esto no es asesoría legal.
 
-Las categorías de clase se formularon para sociedades determinadas y no se trasladan sin más a otras épocas o regiones.
+En accesibilidad, usa encabezados reales, evita celdas combinadas, no comuniques con color solamente y describe los gráficos con texto. Respeta las licencias de los datos que te entreguen terceros. La inteligencia artificial puede ayudar, pero cada fórmula se verifica y su uso se declara.
 
-Sobre inteligencia artificial: los asistentes suelen producir datos históricos verosímiles y falsos, además de citas atribuidas a Marx que no se encuentran en sus textos. No uses ninguno sin verificar. Declara su uso. Sobre derechos y ética: al estudiar condiciones laborales actuales, no publiques información confidencial de contratos ni datos de personas sin permiso; las obligaciones dependen de la ley aplicable y esto no es asesoría legal.
+### ¿Qué hago con las filas que no entiendo?
 
-Los diagramas y tablas deben entenderse también sin color.
+No las borres ni las adivines. Márcalas con una columna de estado, por ejemplo «por confirmar», exclúyelas de la suma principal con un criterio visible y muestra cuántas son y cuánto representan. Pregunta a quien originó el dato. Si nunca obtienes respuesta, decide con una regla escrita y declárala en el informe, de modo que quien lo lea sepa que el total tiene una parte dudosa de cierto tamaño.
 
-### ¿Hay que ser marxista para usar estas preguntas?
+### ¿Excel, LibreOffice o una hoja en línea?
 
-No. Puedes preguntar quién trabaja, quién paga y qué se da por supuesto sin aceptar una filosofía de la historia. Sí debes reconocer de dónde vienen los conceptos y qué discusiones arrastran.
+Cualquiera sirve para lo de esta clase. Elige la que puedas compartir con tu equipo y mantener. Comprueba la compatibilidad de fórmulas si intercambian archivos.
 
-### ¿Todo libro es ideológico?
+### ¿Qué hago si la distribuidora cambia el formato?
 
-Si ideología significa que parte de supuestos sociales, probablemente sí, y entonces la frase aporta poco. Lo útil es decir qué supuesto concreto, dónde se ve y qué hace el texto con él.
+Guarda el archivo nuevo como original, compara columnas con el anterior, ajusta la importación y documenta el cambio con su fecha. No intentes forzar el formato nuevo en las columnas viejas sin verificar qué significa cada una; una columna con el mismo nombre puede haber cambiado de contenido.
 
-### ¿Qué hago cuando la obra no habla de dinero?
+### ¿Debo automatizar la limpieza?
 
-Casi toda obra supone unas condiciones materiales aunque no las nombre: alguien tiene ocio para pasear, casa donde conversar o viaje que emprender. Puedes preguntar qué las hace posibles. Pero si el texto no ofrece asidero y la respuesta no cambia nada en tu lectura, quizá tu pregunta es otra. Un enfoque que no encuentra nada que decir no ha fracasado si lo reconoces.
-
-### ¿Un análisis social puede ser elogioso?
-
-Sí. Puedes mostrar que una obra hace ver una relación de poder con una precisión que un informe no alcanza, o que encuentra una forma para una experiencia que no la tenía. Eso es un juicio de valor y, como todos, pide que declares el criterio.
+Si se repite cada mes con el mismo formato, puede convenir. Primero escribe los pasos a mano; automatiza cuando sean estables.
 
 ## Fuentes
 
-- Terry Eagleton, *Marxismo y crítica literaria*, 1976. Qué respalda: un panorama de base y superestructura, forma, ideología y producción (sugerida, no consultada en esta versión).
-- Raymond Williams, *Marxismo y literatura*, 1977. Qué respalda: mediación, hegemonía y elementos dominantes, residuales y emergentes (sugerida, no consultada en esta versión).
-- Pierre Bourdieu, *Las reglas del arte*, 1992. Qué respalda: campo literario y capital simbólico (sugerida, no consultada en esta versión).
-- György Lukács, *Ensayos sobre el realismo*. Qué respalda: la defensa del realismo y la lectura de Balzac (sugerida, no consultada en esta versión).
-- Fredric Jameson, *Documentos de cultura, documentos de barbarie* (*The Political Unconscious*, 1981). Qué respalda: las resoluciones narrativas como respuestas simbólicas a contradicciones (sugerida, no consultada en esta versión).
-- Walter Benjamin, «La obra de arte en la época de su reproductibilidad técnica» y «El autor como productor». Qué respalda: técnica, reproducción y posición del autor (sugerida, no consultada en esta versión).
-- Robert Escarpit, *Sociología de la literatura*. Qué respalda: el estudio de producción, distribución y consumo (sugerida, no consultada en esta versión).
+- Ayuda de Google Sheets sobre tablas dinámicas: qué hacen, requisitos de encabezados y actualización (oficial, consultada el 2026-12-26).
+- Documentación de la hoja de cálculo que uses (Microsoft Excel, LibreOffice Calc u otra): nombres y comportamiento de funciones (sugerida, no consultada en esta versión).
+- Hadley Wickham, «Tidy Data», artículo sobre la organización de datos tabulares: base de la idea de tabla ordenada (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, Manual del usuario del ISBN: el identificador por publicación y formato como clave (sugerida, no consultada en esta versión).
+- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2: criterio sobre no usar solo color, aplicable a presentaciones (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Historia del libro y de la edición y conversa con Economía de la industria del libro, que da instrumentos para hablar de precios y mercados actuales. La noción de campo volverá en Intertextualidad y teoría del canon, al preguntar quién decide qué obras permanecen. La pregunta por la recepción viene de Hermenéutica y recepción.
+Se vincula con Software y producción editorial, con Indicadores de ventas y rotación y con Panel de control editorial, que se construye sobre libros como este.
 
-El siguiente paso es Feminismo y estudios de género. Rosaura no es solo pobre: es una mujer pobre, y las salidas que el relato imagina para ella dependen de las dos cosas a la vez. Lleva tu inventario de quién sirve y quién decide: la próxima clase lo recorrerá preguntando además quién habla, quién mira y quién calla.
+La siguiente clase, Visualización de datos editoriales, toma las tablas limpias y muestra cómo convertirlas en gráficos que se entiendan y no engañen, con escalas, títulos y accesibilidad cuidados.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.07](../../43/07/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.09 →](../../43/09/README.md)**
+**[← Clase 43.07](../../43/07/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.09 →](../../43/09/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,422 +1,417 @@
 <div align="center">
 
-# 📗 Clase 34.17 — Pruebas con lectores y grupos de enfoque
+# 📗 Clase 34.17 — Revisión sistemática y estado del arte
 
-**Bloque 34 · Psicología del lector · clase 17 de 18**
+**Bloque 34 · Investigación y documentación · clase 17 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.16](../../34/16/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.18 →](../../34/18/README.md)**
+**[← Clase 34.16](../../34/16/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.18 →](../../34/18/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Investigación de lectores y encuestas aprendiste a preguntar sin inducir y a proteger datos. En Perfil de lector: personas objetivo, a marcar lo que no sabes. En Decisión de compra: portada, título y sinopsis, a probar qué se entiende antes de preguntar qué gusta. Ahora pones materiales delante de personas y observas.
+Sabes buscar con operadores, evaluar fuentes, anotar y trazar. Ahora aplicarás todo a una pregunta sobre lo que otros ya han estudiado. No es buscar hasta que te canses: es definir antes cómo vas a buscar y decidir.
 
-El caso conductor es ficticio. Ofelia Retamal tiene tres títulos para un libro de relatos sobre oficios que desaparecen. Organiza un grupo de ocho personas. El primero en hablar, un hombre con mucha seguridad, dice que el segundo título es «el único que se sostiene». Los demás asienten. Al terminar, Ofelia descubre por los mensajes privados que tres personas creían que el libro era un manual de oficios. Nadie lo dijo en la sala.
+El caso conductor es el de Teresa Olmo, personaje inventado, que escribe un libro de divulgación sobre cómo leemos en pantalla y en papel. Su primer capítulo dice que «los estudios demuestran que en papel se comprende mejor». Lo leyó en dos artículos de prensa y un libro. Su editor le pregunta: ¿qué estudios, con qué lectores, qué textos, y qué dicen los que no encontraron diferencias? Teresa no lo sabe.
 
-Vas a producir `protocolo-prueba.md`: un protocolo de prueba con lectores que incluye guía de moderación, consentimiento y registro de hallazgos. Necesitas un material concreto, como tres títulos o dos sinopsis, y algunas personas dispuestas.
+Vas a producir `protocolo.md`: un protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Distinguir lectura beta, pruebas de cubierta, título o sinopsis y grupo de enfoque.
-2. Elegir el método según la pregunta.
-3. Redactar un consentimiento comprensible y una guía de moderación neutra.
-4. Moderar evitando que una voz domine y registrando hechos.
-5. Analizar hallazgos sin convertir opiniones en verdades.
-6. Devolver resultados y reconocer el tiempo de quienes participan.
+1. Distinguir estado del arte, revisión de alcance y revisión sistemática.
+2. Formular una pregunta de revisión delimitada.
+3. Fijar criterios de inclusión y exclusión antes de buscar.
+4. Construir cadenas reproducibles y documentarlas.
+5. Cribar registros en dos pasos y anotar motivos de exclusión.
+6. Extraer datos homogéneos y sintetizar sin inflar conclusiones.
+7. Reconocer cuándo una revisión propia es insuficiente y decirlo.
 
 ## Por qué importa
 
-Publicar sin probar es apostar con el dinero de otros y con la confianza del lector. Probar mal es peor, porque produce certezas falsas. Una prueba bien planteada detecta malentendidos, lagunas, promesas confusas y barreras antes de que sea caro arreglarlas.
-
-El problema auténtico es que las personas quieren agradar, siguen a quien habla primero y opinan sobre lo que no han usado. El método sirve para proteger la información de esas fuerzas y, de paso, a las personas.
+Quien lee una afirmación como «los estudios demuestran» no puede saber si hubo selección a favor. Una revisión con método permite saber qué se buscó, qué quedó fuera y por qué, y que otra persona repita el proceso. Para un libro, evita afirmar consensos que no existen y descubre dónde hay desacuerdo interesante.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Lectura beta | Leer antes de publicar | Detecta problemas de recepción |
-| Prueba de paratexto | Mostrar título o cubierta | Revela qué se entiende |
-| Grupo de enfoque | Conversación guiada | Muestra lenguaje y debate |
-| Consentimiento | Informar y aceptar | Protege a participantes |
-| Moderación | Repartir la palabra | Evita dominancias |
-| Registro | Hechos aparte de juicios | Permite revisar |
+| Pregunta | Delimita qué entra | Evita acumular |
+| Protocolo | Reglas antes de mirar | Reduce sesgo de selección |
+| Búsqueda | Cadenas anotadas | Reproducible |
+| Cribado | Motivos de exclusión | Transparente |
+| Síntesis | Juicio con límites | No inflar |
 
 ## La idea, paso a paso
 
-### Tres formas de probar
+### Tres cosas parecidas
 
-![Comparación entre lectura beta, prueba de cubierta o título y grupo de enfoque según qué averiguan](../../../assets/diagramas/clases/34-17-2.svg)
+Un **estado del arte** es una exposición de cómo está un campo: líneas, autores, debates. Suele ser narrativo y depende del criterio de quien escribe. Una **revisión de alcance** explora qué existe sobre un tema amplio y cómo se ha estudiado. Una **revisión sistemática** responde una pregunta concreta con un método explícito y reproducible de búsqueda, selección y síntesis.
 
-La comparación separa tres métodos por lo que averiguan. Sostiene que ninguno contesta todas las preguntas. Deja de valer si se toman como excluyentes: un proyecto puede usar lectura beta, prueba de cubierta y un grupo en momentos distintos.
+![Comparación entre estado del arte, revisión de alcance y revisión sistemática según pregunta y rigor de selección](../../../assets/diagramas/clases/34-17-2.svg)
 
-La **lectura beta** consiste en que personas, a menudo del público previsto, lean un texto antes de publicarlo y comenten. Sirve para ver dónde confunde, aburre o emociona. No es corrección profesional ni valida calidad.
+La comparación sitúa las tres. Sostiene que la diferencia principal está en cuánto está fijado de antemano el método. Deja de valer como jerarquía absoluta: un estado del arte honesto puede ser muy útil, y una sistemática mal hecha no lo es.
 
-La **prueba de paratexto** muestra títulos, cubiertas o sinopsis para ver qué comprenden y esperan. Es rápida y barata.
+No uses «revisión sistemática» si no cumpliste sus requisitos. Si trabajas solo, con pocas bases y sin registro, llámala revisión narrativa o búsqueda documentada y explica sus límites. La honestidad en el nombre es parte del rigor.
 
-El **grupo de enfoque** es una conversación guiada con un grupo pequeño, frecuentemente entre seis y diez personas, para explorar cómo hablan de un tema o material. La tradición proviene de la investigación social; Robert Merton es una de sus figuras. Sirve para explorar ideas y palabras; no para medir cuántos piensan algo.
+### La pregunta
 
-### Elegir el método
+Delimita población, fenómeno o intervención, comparación y resultado cuando aplique. «¿Se lee mejor en papel?» no es respondible. «En adultos, ¿difiere la comprensión de textos expositivos leídos en pantalla frente a papel?» sí. Añade periodo y tipo de estudio. Una pregunta demasiado amplia produce miles de registros; una demasiado estrecha, ninguno.
 
-Escribe la pregunta. «¿Se entiende de qué trata?» pide mostrar de forma individual. «¿Dónde se pierde el lector?» pide lectura beta con marcas. «¿Cómo hablan los libreros de este tipo de libro?» puede pedir un grupo. Si la pregunta es de cuántos, un grupo no sirve.
+### El protocolo
 
-### Lectores beta: cómo trabajar
+Antes de buscar, escribe: pregunta, criterios de inclusión y exclusión, fuentes, cadenas, cómo se cribará, qué datos se extraerán y cómo se sintetizará. Fíjale fecha. Si cambias algo después, anótalo con motivo. Así evitas elegir las reglas según los resultados que te gustan.
 
-Define qué pides. «¿Qué te parece?» produce cortesías. Mejor: «marca dónde te detuviste, dónde no entendiste, dónde quisiste saber más y dónde sobraba». Da plazo realista. Aclara confidencialidad y que el texto no se comparte. Reconoce el trabajo: agradecimiento, ejemplar o pago, según el acuerdo. No exijas elogios.
+### Criterios
 
-Elige lectores que representen al público y alguno que conozca el tema. Evita que sean solo amigos.
+Los **criterios de inclusión** dicen qué debe cumplir un estudio: población, idioma, fechas, diseño, resultado medido. Los de **exclusión**, qué lo descarta. Deben poder aplicarse por dos personas con el mismo resultado. «De calidad» no es un criterio; «con grupo de comparación y medida de comprensión» sí. El idioma es una decisión delicada: restringirlo puede sesgar; si lo haces, dilo.
 
-### Pruebas de título, cubierta y sinopsis
+### Fuentes y cadenas
 
-Muestra una sola versión por persona o rota el orden. Primero sin explicación. Pregunta: «¿de qué crees que trata?», «¿para quién?», «¿qué esperas sentir o aprender?». Solo después: «¿cuál elegirías y por qué?». Anota las palabras exactas.
+Usa varias bases o catálogos de tu área, además de listas de referencias y citas. Construye conceptos con sinónimos unidos por OR y combina conceptos con AND, como se recomienda en guías de revisión. Evita NOT salvo que entiendas qué elimina. Anota por cada búsqueda la base, la cadena exacta, los filtros, la fecha y el número de resultados.
 
-Ofelia habría detectado el malentendido sobre el manual si hubiera pedido a cada persona escribir de qué trataba antes de hablar.
+![Secuencia de seis pasos desde la pregunta y el protocolo hasta la síntesis de los estudios incluidos](../../../assets/diagramas/clases/34-17-1.svg)
 
-### Grupo de enfoque: diseño
+El flujo ordena el proceso. Sostiene que el protocolo precede a la búsqueda y que la síntesis cierra, no abre. Deja de valer como línea estricta: la búsqueda piloto suele obligar a ajustar cadenas antes de fijar el protocolo, y eso debe registrarse.
 
-Grupos pequeños permiten que todos hablen. Personas con experiencias comparables suelen conversar con menos inhibición que si hay grandes diferencias de poder. Duración de una a dos horas como máximo, con descansos si hace falta. Más de un grupo, si puedes, porque cada uno tiene su dinámica.
+### Cribado
 
-La guía de moderación contiene: bienvenida y reglas, preguntas de apertura fáciles, preguntas centrales, preguntas de cierre y tiempos. Las preguntas van de lo general a lo específico.
+Primero quita duplicados. Después revisa título y resumen con los criterios; luego, el texto completo de los que pasan. En el segundo paso, anota un motivo de exclusión por cada uno. Si puedes, pide que otra persona revise una parte y resuelvan juntas los desacuerdos. Con una sola persona, el riesgo de error y sesgo es mayor y debe declararse.
 
-### Los riesgos del grupo
+![Capas decrecientes desde todos los registros hallados hasta los estudios incluidos en la síntesis](../../../assets/diagramas/clases/34-17-3.svg)
 
-![Cuatro cuadrantes con riesgos de un grupo de enfoque: voz dominante, acuerdo por cortesía, silencios y preguntas que inducen](../../../assets/diagramas/clases/34-17-3.svg)
+La figura muestra el estrechamiento. Sostiene que informar los números de cada paso permite juzgar la selección. Deja de valer si los números no cuadran o si se omiten los motivos.
 
-La matriz reúne cuatro riesgos. Sostiene que la moderación y el diseño pueden reducirlos, no eliminarlos. Deja de valer si se cree que un grupo bien moderado da la verdad: sigue siendo una conversación de pocas personas en una sala.
+### Extracción
 
-La voz dominante arrastra opiniones. El asentimiento por cortesía o por no quedar mal aparenta acuerdo. Algunas personas callan por timidez, idioma o porque su experiencia difiere. Y quien modera, sin querer, empuja con sus preguntas, su cara o sus reformulaciones.
+Para cada estudio incluido, anota los mismos campos: cita, país, población, texto usado, tarea, condiciones, medida, resultado principal, limitaciones declaradas y observaciones propias. Rellénalos a partir del texto, no del resumen. Lo que un estudio no informa, márcalo como «no informado».
 
-**Contramedidas.** Antes de conversar, cada persona escribe su primera impresión. Rondas donde todos responden. Intervenir con cortesía: «gracias, quiero oír otras miradas». Preguntar «¿alguien lo vio distinto?». Mantener el gesto neutro y no defender el material. Ofrecer un canal privado para lo que no quieran decir en voz alta.
+### Evaluar los estudios
 
-### Moderar
+No todos pesan igual. Pregunta por el diseño, el tamaño, el control de variables, la medida y el riesgo de sesgo. Existen listas de comprobación por tipo de diseño. No conviertas la evaluación en una suma de puntos que oculte razones: explica qué debilidad importa.
 
-Quien modera no es quien explica ni vende. Lo ideal es que no sea el autor. Escucha, repregunta con «¿qué te hace decirlo?», resume sin añadir y vigila el tiempo. Una segunda persona toma notas para que quien modera escuche.
+### Sintetizar
 
-### Consentimiento, anonimato y grabación
+La síntesis responde a la pregunta con sus límites. Si los estudios son comparables, puedes describir tendencias; combinar números requiere métodos estadísticos que no se improvisan. Agrupa por condiciones: texto corto frente a largo, lectura con límite de tiempo frente a libre. Señala los estudios que contradicen y busca explicaciones sin forzarlas. Termina con «lo que sabemos», «lo que no sabemos» y «lo que haría falta».
 
-Explica propósito, qué se hará, cuánto dura, qué se registra, quién verá los datos, cuánto tiempo se conservan, que participar es voluntario, que se puede dejar en cualquier momento sin consecuencias y a quién contactar. Si vas a grabar, pide permiso específico y ofrece participar sin grabación cuando sea posible.
+### Informar la revisión
 
-En un grupo, no puedes garantizar que otros participantes guarden silencio: pídelo y dilo con franqueza. Con menores, permiso de responsables y asentimiento del menor, además de cuidados especiales. Las leyes de datos varían; consulta lo aplicable, esto no es asesoría legal.
+Existen guías de reporte, como PRISMA, con lista de verificación y diagrama de flujo, pensadas para informar revisiones sistemáticas. Un libro de divulgación no necesita cumplirlas todas, pero son una buena referencia de qué debe poder verse: pregunta, búsqueda, selección, estudios y límites.
 
-Para las pruebas de textos inéditos, acuerda qué puede contar quien participa. Un acuerdo de confidencialidad puede ser adecuado, según el caso y la ley.
+### Actualizar
 
-### Registrar
+La literatura avanza. Pon fecha de la última búsqueda y, antes de publicar, repítela. Guarda las cadenas para hacerlo en minutos.
 
-Anota hechos: «P3 dijo que creyó que era un manual», «cuatro personas escribieron "oficios" como tema». Aparte, interpretaciones: «quizá la palabra oficios sugiere instrucciones». Usa códigos para participantes. Registra lo que no esperabas y lo que contradice tu preferencia.
+### Por qué una búsqueda corriente no basta
 
-### Analizar
+Cuando investigas como lectora, buscas hasta encontrar algo convincente y sigues escribiendo. Ese modo sirve para orientarte y es un mal método para afirmar qué dice la literatura. Tiende a encontrar lo más visible, lo más citado y lo que usa las palabras que ya tenías en la cabeza. Si crees que el papel es mejor, buscarás «ventajas de leer en papel» y hallarás ventajas. Los estudios sin diferencias suelen ser menos llamativos y más difíciles de encontrar con esa frase. Una revisión con método está diseñada para resistir ese impulso: las reglas se fijan antes, la búsqueda usa términos neutros y la selección se anota.
 
-Revisa las notas pronto. Agrupa hallazgos por tipo: comprensión, expectativa, barreras, preferencias. Di cuántas personas apoyan cada uno y en qué sesiones. Separa lo que se repite entre grupos. Los malentendidos repetidos son los hallazgos más accionables. Las preferencias son el dato más débil.
+Esto no convierte la revisión en neutral del todo. Elegir la pregunta, los idiomas y las bases ya es una decisión. Lo que hace es dejar las decisiones a la vista para que otra persona pueda discutirlas.
 
-No calcules porcentajes con ocho personas como si fueran población. Di «cinco de ocho» y añade quiénes eran.
+### La búsqueda piloto
 
-### Devolver y cerrar
+Antes de cerrar el protocolo, haz una búsqueda de prueba. Sirve para aprender el vocabulario del campo, descubrir sinónimos, medir el volumen y detectar términos ambiguos. Toma dos o tres estudios que ya conozcas y comprueba que tu cadena los encuentra. Si no aparecen, falta un sinónimo o sobra una restricción. Esos estudios conocidos funcionan como control. Anota los ajustes y, una vez fijado el protocolo, no vuelvas a tocarlo sin registrar el cambio.
 
-Agradece. Cuenta, cuando proceda, qué aprendiste y qué cambiarás. No prometas que se hará todo lo pedido. Cumple el plazo de borrado. Si ofreciste un ejemplar o un pago, entrégalo.
+No confundas la piloto con la revisión: sus resultados no entran si no pasan luego por el proceso completo.
 
-### Límites de las pruebas
+### Construir la cadena con paciencia
 
-La situación es artificial. Quien sabe que opina mira distinto que quien compra. Lo que se dice no siempre se hace. El resultado es un indicio para decidir, junto con otros datos y con el criterio editorial y del autor.
+Descompón la pregunta en conceptos, en general dos o tres. Para cada concepto, reúne sinónimos, variantes de ortografía, traducciones y términos del lenguaje de tu campo. Une dentro del concepto con OR y entre conceptos con AND. Si una base admite truncamiento o frases entre comillas, úsalo según su documentación, que cambia de una a otra: la misma cadena no siempre funciona igual en todas. Escribe la versión exacta para cada base.
 
-![Secuencia de una sesión con lectores: preparar, informar y pedir consentimiento, mostrar, preguntar, registrar, agradecer y devolver hallazgos](../../../assets/diagramas/clases/34-17-1.svg)
+No metas en la cadena el resultado que esperas. «Comprensión» está bien; «ventaja del papel» no. Ten cuidado con filtros automáticos de fecha, idioma o tipo de documento: cada uno excluye y debe justificarse.
 
-La figura ordena una sesión desde la preparación hasta la devolución. Sostiene que la comprensión precede al gusto y el consentimiento precede a todo. Deja de valer como guion rígido: si alguien se incomoda, se para; si aparece un problema grave, se cambia la guía.
+### Fuentes complementarias
 
-### Reclutar participantes
+Las bases no lo contienen todo. Revisa las listas de referencias de los estudios incluidos, busca quién los cita, consulta repositorios y tesis si tus criterios lo permiten, y pregunta a alguien que conozca el área si falta algo. Anota de dónde salió cada registro; así podrás decir cuántos vinieron de la búsqueda y cuántos por otras vías. Si un experto te sugiere un estudio, pasa por los mismos criterios que los demás.
 
-Quién participa decide qué puedes aprender. Parte del perfil y busca variedad dentro del público: quien compra y quien pide prestado, quien lee mucho y quien poco, quien conoce el tema y quien no. Define criterios de inclusión y, si los hay, de exclusión, como trabajar en la editorial o haber leído versiones anteriores.
+### El sesgo de publicación
 
-Invita con un mensaje corto que diga qué se pide, cuánto dura, qué recibirá la persona y que puede negarse. Evita invitar a través de alguien con autoridad sobre ella, como un jefe o un profesor que la evalúa. Prevé que algunas no llegarán y no sustituyas a toda prisa con quien esté a mano sin anotarlo.
+Los estudios con resultados llamativos tienen más probabilidad de publicarse y de citarse que los que no encuentran diferencias. Si solo buscas en revistas, puedes ver un efecto más claro del que existe. No puedes eliminar el problema, pero puedes buscar literatura gris cuando tus criterios lo admiten, mirar estudios registrados si el área lo usa y decir en la síntesis que el panorama puede estar inclinado.
 
-El reconocimiento del tiempo es parte del trato. Puede ser un ejemplar, una remuneración o una devolución. Explícalo antes y entrégalo aunque la persona se retire, salvo que se haya acordado otra cosa con claridad desde el inicio.
+### Cribar con reglas y con paciencia
 
-### Probar una página, no solo un título
+En el primer paso, ante la duda, incluye: es preferible leer un texto de más que perder uno pertinente. En el segundo, con el texto completo, sé estricto. Registra la decisión y el motivo en una columna con códigos cortos, por ejemplo E1 «sin comparación», E2 «población distinta», E3 «sin medida de comprensión». Con códigos se cuentan los motivos sin escribir párrafos.
 
-También se prueban interiores: una doble página con su diseño, un capítulo de un manual, las instrucciones de un ejercicio. Pide a la persona que haga algo con ella, como encontrar un dato o seguir un paso, y observa sin ayudar. Donde duda, mira atrás o pregunta, hay un problema.
+Si trabajas con otra persona, decidan por separado sobre una parte y comparen antes de discutir. Los desacuerdos suelen revelar criterios ambiguos; reescríbelos y vuelve a aplicar la regla corregida a los registros ya vistos.
 
-La técnica de pensar en voz alta, que usaste en el piloto de la encuesta, aporta mucho aquí. Algunas personas necesitan que se les recuerde hablar; pregunta «¿qué estás pensando?» sin sugerir. Acepta los silencios.
+### Cuando no puedes leer un texto
 
-### Probar en digital
+A veces no consigues el texto completo. No lo incluyas ni lo descartes en silencio: anótalo como «no recuperado», con lo que intentaste. Pregunta a una biblioteca, escribe a la autora o usa las vías legales de préstamo. Si son muchos, dilo en los límites, porque pueden cambiar el panorama. No extraigas resultados de un resumen y los presentes como si hubieras leído el estudio.
 
-Las pruebas en línea ahorran desplazamientos y amplían quién puede participar. Pierden gestos y exigen conexión. Comparte la pantalla solo lo imprescindible, pide que cierren otras ventanas si quieren y avisa de que no se grabará sin permiso. No envíes manuscritos completos inéditos sin acordar su uso y marca cada copia si temes la difusión.
+### Varios informes de un mismo estudio
 
-### Cuando los resultados incomodan
+Un mismo trabajo puede aparecer como ponencia, tesis y artículo. Contarlos tres veces infla la evidencia. Agrupa los informes por muestra y autores, elige el más completo como principal y anota los demás. La unidad de una revisión es el estudio, no la publicación.
 
-Tarde o temprano una prueba contradice al autor o al equipo. Presenta los hechos con las palabras de los participantes, sin nombres, y separa lo que se propone cambiar de lo que se discute. No uses la opinión de ocho personas como veredicto. Tampoco la descartes porque «no eran el público»: si no lo eran, el fallo fue de reclutamiento, y hay que repetir.
+### Plantilla de extracción
 
-Acuerda antes de la sesión qué hallazgo obligaría a actuar, como que la mayoría entienda que el libro es de otro género. Con ese criterio escrito, la discusión posterior es menos sobre gustos.
+Prepara la plantilla antes de leer y pruébala con dos estudios. Los campos habituales son identificación, contexto, muestra, materiales, tarea, medida, resultados con la cifra o descripción tal como se informa, limitaciones que declaran sus autores y tus observaciones, separadas. Si un resultado se describe solo en palabras, cópialo con cautela y marca que no hay dato numérico. Anota la página de cada extracción, para que puedas volver: es la trazabilidad aplicada a la revisión.
 
-### Preguntas frecuentes
+### Valorar sin puntuar a ciegas
 
-**¿Puedo probar con amigos?** Para un ensayo de la guía, sí. Para decidir, no: te quieren bien y conocen tu intención.
+Para cada estudio, contesta: ¿las condiciones comparadas son realmente equivalentes salvo en lo que se estudia? ¿La medida capta lo que dice medir? ¿La muestra permite generalizar a quienes te interesan? ¿Informan las pérdidas y lo que no salió? Resume cada respuesta en una frase. Dos estudios con la misma puntuación pueden tener debilidades muy distintas y solo una puede afectar a tu pregunta.
 
-**¿Cuántas sesiones hago?** Las que permitan ver si los hallazgos se repiten. Un solo grupo puede ser una rareza; dos o tres permiten comparar.
+### Sintetizar sin inflar
 
-**¿Debo mostrar precio?** Si la pregunta es sobre decisión de compra, puede ayudar; si es sobre comprensión, distrae. Muéstralo al final.
+Antes de escribir, ordena la tabla por condiciones y observa. Busca patrones y excepciones. Cuando varios estudios discrepen, pregunta si difieren en texto, tarea, tiempo, población o medida. Ofrece explicaciones como hipótesis, no como resultados, a menos que alguno de los estudios las haya puesto a prueba. Evita «la mayoría demuestra» cuando no sabes qué peso tiene cada uno. Di cuántos, con qué diseños y con qué límites.
 
-### Antes de la sesión: preparar los materiales
+Una buena síntesis tiene tres frases de fondo: qué parece sostenerse, en qué condiciones; qué es inconsistente; qué no se ha estudiado. Si tu libro necesita una respuesta más clara que la que hay, la respuesta honesta es que no la hay.
 
-Un material de prueba debe parecerse a lo que verá el público en lo que importa para la pregunta, y no más. Si pruebas comprensión de un título, una hoja con el título en la misma tipografía basta. Si pruebas una cubierta, muéstrala al tamaño en que se verá, también como miniatura. Si el diseño aún es un boceto, dilo, para que nadie pierda el tiempo comentando el papel.
+### Cuando el tema es de humanidades
 
-Numera las versiones y anota en qué orden se mostraron a cada persona. Imprime las tarjetas de primera impresión y la plantilla de registro. Ensaya la guía entera con alguien del equipo cronometrando: casi siempre dura más de lo previsto, y es mejor recortar antes que correr al final, cuando las respuestas suelen ser más interesantes.
+No toda revisión compara intervenciones. Sobre cómo se ha interpretado un autor o una época, el método puede ser el de un estado del arte: definir corpus y periodo, justificar la selección, agrupar por posiciones y explicar el desarrollo del debate. Aplica lo que sirve del protocolo, como criterios visibles y búsqueda anotada, sin forzar diagramas ni etiquetas que no corresponden.
 
-Revisa el lugar. Que haya sillas suficientes, que se oiga a todos, que el acceso no excluya a quien usa silla de ruedas, que quien no quiera sentarse de espaldas a la puerta pueda elegir. Ofrece agua. Son detalles de trato que también afectan a lo que las personas se atreven a decir.
+### Llevar la cuenta desde el primer minuto
 
-### Repreguntar sin empujar
+Los números de una revisión no se reconstruyen bien a posteriori. Anota en una hoja, en el momento, cuántos registros devolvió cada base, cuántos quedaron tras quitar duplicados, cuántos descartaste en cada paso y cuántos incluiste. Comprueba que las restas cuadran: registros menos duplicados es igual a cribados; cribados menos excluidos es igual a los que pasan a texto completo; y así hasta el final. Si una cifra no cuadra, encuéntralo antes de escribirla en el libro, porque un lector atento la sumará.
 
-La pregunta inicial abre; la repregunta profundiza. Las más útiles son breves y vacías de contenido propio: «¿qué quieres decir con pesado?», «¿me das un ejemplo?», «¿qué te hizo pensar eso?», «¿algo más?». Permiten que la persona explique con sus palabras.
+Usa un gestor de referencias para importar los resultados y marcar duplicados, pero revisa sus propuestas: dos ediciones o dos informes pueden parecerse mucho y no ser lo mismo, o ser lo mismo con títulos distintos.
 
-Evita «entonces te pareció confuso, ¿no?», que ofrece una etiqueta y casi siempre recibe un sí. Evita también reaccionar con entusiasmo cuando oyes lo que querías: los demás aprenderán qué respuesta agrada. Di «gracias» con el mismo tono para lo favorable y lo crítico.
+### Qué se conserva de cada exclusión
 
-Cuando alguien pregunte qué quisiste decir con una frase, devuelve la pregunta: «¿qué crees tú?». Tu explicación puede venir al final, si la sesión lo permite, pero no antes, porque borraría la lectura que viniste a observar.
+Guarda la referencia y el motivo de cada exclusión a texto completo. Sirve para responder cuando un lector o un revisor pregunte por un estudio que esperaba ver: «lo leímos y quedó fuera porque no comparaba soportes». Esa respuesta demuestra que no lo ignoraste. Sin registro, la única respuesta posible es que no lo recuerdas, lo cual es mucho peor para la confianza.
 
-### Cuando la sesión se tuerce
+### Cuando los resultados no responden
 
-A veces alguien se enfada, otro habla de una experiencia dolorosa, dos personas discuten entre sí o el material provoca malestar. La persona que modera puede hacer una pausa, recordar las reglas, cambiar de pregunta o terminar. Nadie está obligado a seguir. Si alguien revela una situación de riesgo, la sesión deja de ser lo primero: se atiende y se deriva según los protocolos del lugar.
+A veces, tras el proceso, los estudios incluidos son pocos, muy distintos entre sí o de calidad débil. Es un resultado, no un fracaso. Puedes escribir que la pregunta, tal como está planteada, no tiene respuesta suficiente, y explicar qué haría falta para tenerla. También puedes estrechar la pregunta o ampliarla, pero registrando que es un cambio posterior y por qué. No mezcles estudios heterogéneos para obtener un titular que ninguno sostiene.
 
-También puede fallar la técnica: la grabación no empezó, faltan personas, el material tiene una errata evidente. Anótalo en el informe. Los incidentes forman parte de las condiciones en que se obtuvieron los datos.
+### Cifras y gráficos en la síntesis
 
-### Ética de no prometer
+Si muestras cifras de varios estudios juntas, asegúrate de que miden lo mismo y con la misma unidad. Una tabla con puntuaciones de pruebas distintas colocadas en la misma columna invita a compararlas sin sentido. Cuando no sean comparables, describe la dirección de cada resultado y su contexto. Los métodos estadísticos que combinan resultados requieren formación y supuestos que hay que comprobar; si no los dominas, no los simules con un promedio.
 
-Quien participa a veces cree que su opinión decidirá el libro. Explica desde el principio que las respuestas informan una decisión que toman el autor y la editorial con más datos. Esa franqueza evita frustraciones y hace que la gente hable sin sentirse responsable del resultado.
+### Del protocolo al capítulo
 
-Y si el libro ya no puede cambiar, no lo pruebes como si pudiera. Probar para justificar lo decidido desperdicia la confianza de quienes acudieron.
+El protocolo y la tabla no van enteros al libro. En el texto, una frase o un párrafo pueden decir cómo se buscó y qué límites tiene la síntesis; en una nota de fuentes, la lista de estudios. El material completo se conserva y puede ofrecerse a quien lo pida o a la editorial. Cuida los verbos: si la revisión dice que los estudios son pocos y diversos, el capítulo no puede decir que está demostrado.
 
-### Diseñar la prueba hacia atrás
+### Tiempo y alcance realistas
 
-Un buen protocolo se diseña empezando por la decisión y por la forma que tendrá la respuesta. Escribe primero la tabla vacía que esperas rellenar: columnas con la interpretación que cada persona hace, el género que atribuye, lo que no entiende y su preferencia. Después escribe las preguntas que llenan cada columna. Si una pregunta no llena ninguna, sobra; si una columna no tiene pregunta, falta.
+Una revisión sistemática completa suele requerir equipo y meses. Si tu libro necesita saber qué hay sobre un punto y tienes unas semanas, haz una revisión acotada y nómbrala así. Recorta la pregunta antes que el rigor: menos preguntas, una población precisa, un periodo definido. Es preferible una respuesta limitada y sólida a un panorama enorme sin método.
 
-Define también qué resultado llevaría a cada decisión. Por ejemplo: «si más de un tercio entiende que es un manual, se cambia el título». El umbral es una convención del equipo y no una ley; lo importante es fijarlo antes y aplicarlo sin trampas. Con pocas personas, un tercio son dos o tres, así que interpreta el umbral como señal para mirar y repetir.
+### Leer un estudio para extraer, no para admirar
 
-### Recoger sin perder matices
+Lee primero la pregunta del estudio, después el método y solo al final la discusión. La discusión suele ser donde los autores generalizan más de lo que sus datos permiten. Anota el resultado tal como aparece en la sección de resultados y compara con lo que afirman el resumen y las conclusiones. Cuando no coincidan, extrae el resultado y anota la discrepancia: es información útil para tu lector.
 
-Las notas rápidas tienden a resumir: «le gustó el segundo». Se pierde el porqué y las palabras. Intenta copiar frases cortas tal como se dicen, con el código de quien las dijo. Si vas a grabar, escucha después los tramos decisivos y no transcribas lo que no vas a usar, porque cada transcripción es una copia de datos personales que hay que proteger.
+Busca también lo que no está: cuántas personas abandonaron, qué medidas no dieron efecto, si se preparó el plan de análisis antes. La ausencia no prueba nada, pero justifica una nota de cautela.
 
-Anota también lo no verbal con prudencia: «se rió al ver el título», «tardó antes de contestar». Son hechos observados. No los conviertas en «le pareció ridículo» sin preguntar.
+### Revisiones ya hechas
 
-### Probar dos veces
+Antes de empezar, busca si alguien ya revisó tu pregunta. Una revisión reciente y bien hecha puede ahorrarte mucho, siempre que la leas con los mismos criterios: cómo buscó, qué incluyó, hasta cuándo y si sus conclusiones responden tu pregunta. No la cites solo por su resumen. Si es antigua, comprueba qué se publicó después. Si discrepa de otra, investiga por qué: a menudo incluyeron estudios distintos. En tu libro puedes apoyarte en ella diciendo que te basas en la revisión de otros y sus límites.
 
-Cuando cambies algo por la primera ronda, vuelve a probar con personas nuevas. Las que vieron la versión anterior ya saben de qué trata el libro y no pueden ayudarte a comprobar la primera impresión. Compara el malentendido principal entre ambas rondas: si desaparece y no aparece otro, hay un indicio de mejora; si aparece uno distinto, el cambio resolvió una cosa y creó otra.
+### Comprender qué mide cada estudio
 
-No sigas iterando sin límite. Fija cuántas rondas caben en el calendario y qué harás al terminarlas. En algún momento hay que decidir con la información disponible y asumir la incertidumbre que quede.
+Antes de juntar resultados, pregunta qué entiende cada estudio por lo que mide. «Comprensión» puede significar recordar datos, identificar la idea principal, inferir lo no dicho o resolver un problema con lo leído. Un soporte podría no afectar al recuerdo de datos y sí a la inferencia, o al revés. Si la tabla solo dice «comprensión», escondes la diferencia más importante. Añade una columna con la tarea exacta y agrupa los resultados según ella.
 
-### La lectura beta a lo largo de un proyecto
+Lo mismo con la condición: «pantalla» puede ser un teléfono, una tableta o un monitor; el texto puede tener desplazamiento o páginas; la persona puede poder subrayar o no. Estas diferencias quizá expliquen lo que parece una contradicción. No las supongas: busca si el estudio las describe y, si no, anótalo como dato no informado.
 
-No todas las rondas de beta buscan lo mismo. Con un borrador temprano interesa la estructura: si la historia o el argumento se siguen y dónde se pierde el interés. Con una versión avanzada interesan los detalles: nombres que se confunden, datos que no cuadran, escenas que se repiten. Pedirlo todo a la vez produce comentarios sobre comas cuando aún podía desaparecer el capítulo entero.
+### Generalizar con cuidado
 
-Entrega cada ronda con una nota que diga qué está cerrado y qué no. Pide que distingan entre «me pasó esto al leer» y «yo haría esto». Lo primero es observación valiosa; lo segundo es propuesta, a veces buena y a veces del libro que esa persona escribiría. El autor decide qué toma.
+Los resultados valen para poblaciones y condiciones parecidas a las estudiadas. Si casi todos los participantes son universitarios, no puedes afirmar lo mismo para niños, personas mayores o lectores con poca práctica en pantalla. Si los textos son cortos y expositivos, no sabes nada de novelas. Escribe las fronteras en la síntesis con la misma claridad que los resultados, y en el libro usa frases que las respeten: «en adultos jóvenes leyendo textos expositivos».
 
-Hay lectores que aportan una mirada específica, llamados a veces lectores de sensibilidad, cuando el texto trata experiencias de grupos a los que el autor no pertenece. Pueden señalar errores y estereotipos. No representan a todo un colectivo, su trabajo merece remuneración y su informe se discute con respeto. Su intervención no garantiza que nadie se sienta ofendido ni sustituye la responsabilidad de quien publica.
+### Conflictos de interés y financiación
 
-### Proteger el texto y a quien lee
+Anota quién financió cada estudio y qué relación tienen sus autores con lo evaluado, si lo declaran. Un estudio pagado por un fabricante de dispositivos no es falso por eso, y merece una lectura atenta del diseño y de la medida. Incluye también tus propios intereses: si tu libro defiende el papel, dilo al describir el método y esfuérzate en buscar lo que contradice tu posición. La pregunta que te ayuda es: ¿qué encontraría alguien que quisiera demostrar lo contrario?
 
-Antes de enviar un inédito, decide el formato y las condiciones. Un archivo identificado con el nombre del destinatario desalienta la difusión sin prometer que la impida. El acuerdo, escrito y sencillo, puede incluir que no se comparta, que se borre al terminar y que no se reseñe antes de la publicación, según convenga y lo permita la ley.
+### Correcciones y retractaciones
 
-A la inversa, el lector beta confía en que sus comentarios se usarán para mejorar el libro y no para exponerlo. No reenvíes sus notas con su nombre a terceros sin permiso. Si vas a agradecerle en los créditos, pregunta si quiere figurar y con qué nombre.
+Antes de citar, comprueba que cada estudio incluido no ha sido corregido o retirado. Las revistas suelen marcarlo en la página del artículo, y algunas bases lo indican. Repite la comprobación al cierre del libro. Un estudio retractado no se borra de la lista sin más: se anota como excluido por retractación, con la fecha en que lo supiste, y se revisa la síntesis para ver si cambiaba algo.
 
-### Si nadie tiene tiempo
+### Presentar el desacuerdo sin dramatizar
 
-Cuando no puedes reunir a varias personas, hay versiones mínimas que siguen siendo mejores que nada. Enseña el título a tres desconocidos de confianza en la biblioteca y pide que digan de qué creen que trata. Da a una persona una página de instrucciones y observa si consigue seguirlas. Declara el tamaño y el tipo de la prueba sin inflarlo. Una observación modesta y bien descrita permite decidir con menos ceguera; una prueba minúscula presentada como estudio engaña a todos, empezando por quien la hizo.
+Cuando los resultados discrepan, evita dos tentaciones: declarar ganador al grupo más numeroso o concluir que «la ciencia no sabe nada». Describe qué distingue a los estudios, cuáles son más sólidos para tu pregunta y qué se mantiene incierto. Un lector agradece saber que hay condiciones en las que aparece un efecto y otras en las que no, porque eso le da algo que hacer con la información.
 
-### Probar con quien lee de otra manera
+### La trazabilidad de la síntesis
 
-Si el público incluye personas con baja visión, dislexia u otras formas de acceso, hay que probar con ellas y con sus herramientas, no suponer. Pregunta antes qué formato necesitan: letra grande, archivo para lector de pantalla, audio, más tiempo, una conversación a solas en lugar de un grupo. Envía el material con antelación si eso les permite usar su propio equipo.
+Cada frase de la síntesis debe poder apoyarse en filas concretas de la tabla. Usa los códigos de los estudios en tu borrador: «ventaja del papel en textos largos [S02, S03]». Luego quita los códigos o convértelos en notas. Si una frase no apunta a ninguna fila, es opinión tuya y conviene que se note. Es la misma técnica de la clase de trazabilidad aplicada a la literatura.
 
-En la sesión, observa la tarea y no a la persona. Si el lector de pantalla se salta un encabezado o una imagen no tiene descripción, el fallo es del material. Anota qué herramienta y qué versión usó, porque el comportamiento cambia entre ellas. Una sola participante no representa a todas las personas con la misma condición, del mismo modo que una lectora no representa a todas las lectoras.
+### Cuidar a quien lee el protocolo
 
-Remunera o reconoce este trabajo como el de cualquier especialista cuando se le pide revisar la accesibilidad, y distingue esa revisión de la prueba con lectores del público general. Las dos son útiles y responden preguntas distintas.
+El protocolo puede leerlo alguien que no conoce tu campo: tu editora, un corrector o tu yo de dentro de un año. Escribe los términos técnicos con una definición breve, numera los criterios para citarlos por código, pon fechas en formato inequívoco y explica en una línea por qué elegiste cada base. Un protocolo que solo entiendes tú no es reproducible. Antes de ejecutar la búsqueda, pide a otra persona que lea los criterios y decida sobre tres registros inventados: si duda, el criterio está mal escrito y todavía estás a tiempo de corregirlo sin contaminar la selección.
 
-### Leer las reacciones sin adivinar
+### Organizar los archivos de la revisión
 
-En la sala verás caras, risas, silencios y miradas al teléfono. Son pistas para repreguntar, no conclusiones. Una persona que frunce el ceño puede estar concentrada. Quien no habla puede haber entendido todo y no tener nada que añadir. Cuando un gesto te parezca importante, pregunta con suavidad qué estaba pensando, y acepta un «nada».
+Crea una carpeta con subcarpetas para el protocolo, las exportaciones de cada base, la lista sin duplicados, las decisiones de cribado, la extracción y la síntesis. Nombra cada exportación con la base y la fecha, y no modifiques los archivos originales: trabaja sobre copias. Así, si una cifra no cuadra, puedes volver al punto de partida. Es un trabajo de diez minutos al empezar que evita horas de reconstrucción al final. Guarda también las versiones del protocolo con su fecha, para que cualquier cambio de reglas sea visible y explicable.
 
-Tampoco leas demasiado en el entusiasmo. En una sesión amable, con café y gracias, casi todo parece bien. Compara lo que dicen con lo que hacen cuando pueden elegir sin que nadie mire, por ejemplo, qué ejemplar se llevan si les ofreces uno. Aun esa elección está influida por la situación, y conviene describirla como lo que fue.
+### Qué preguntar a un especialista
 
-### Juntar varias pruebas sin mezclarlas
+Cuando el tema está fuera de tu formación, una conversación breve con alguien del área ahorra errores de base. Llega con el protocolo y preguntas concretas: ¿qué términos usa el campo que me faltan?, ¿hay una base que no estoy consultando?, ¿qué diseño consideras más informativo para esta pregunta?, ¿qué discusión conocida debería reflejar? No pidas que te confirme tu conclusión. Anota sus sugerencias y decide si cambian criterios, con la fecha del cambio. Si te recomienda un estudio propio, trátalo como cualquier otro.
 
-A lo largo de un proyecto acumularás notas de beta, de paratexto y de grupos. Guárdalas en una misma tabla con columnas de fecha, método, versión del material, cuántas personas y hallazgo. No sumes apoyos entre métodos como si fueran votos: tres comentarios de beta y cinco respuestas sobre un título hablan de cosas distintas. Lo que sí puedes hacer es señalar cuándo dos métodos apuntan al mismo problema, como una expectativa de manual que aparece al ver el título y reaparece como decepción en la lectura del primer capítulo. Esa coincidencia merece prioridad. Cuando se contradicen, describe ambas observaciones y las condiciones de cada una, y decide qué prueba pequeña podría separarlas antes de gastar en un cambio grande.
+### Decirle al lector qué tipo de evidencia es
 
-### El calendario de una prueba
+Muchas discusiones se resuelven describiendo de dónde sale lo que se afirma. Un experimento controlado, una encuesta de hábitos, un estudio de caso y un ensayo de opinión responden a preguntas diferentes. En la síntesis y en el libro di cuál es cuál. Una encuesta sobre preferencias dice qué creen o prefieren las personas, no si comprenden mejor. Confundirlo es un error frecuente y fácil de evitar si la columna de diseño está llena.
 
-Una prueba ocupa más días que la hora de sesión. Hay que redactar la guía y el consentimiento, ensayar, reclutar, confirmar asistencia, realizar las sesiones, ordenar notas, decidir y devolver. Coloca esas tareas en el calendario del libro antes de que la cubierta vaya a imprenta o el título se registre en catálogos, porque un hallazgo que llega después solo sirve para lamentarlo.
+### Actualizar una revisión sin empezar de cero
 
-Si el plazo es corto, reduce el alcance y no el cuidado: menos variantes, menos preguntas, una sola decisión en juego. El consentimiento, la protección de datos y el registro honesto no son partes opcionales que se quitan para ganar tiempo. Anota en el informe qué dejaste fuera por falta de plazo, para que nadie lo dé por comprobado.
+Meses después, al cerrar el libro, repite las cadenas tal como las dejaste, restringidas si la base lo permite al periodo desde la última búsqueda. Quita lo que ya habías visto, criba lo nuevo con los mismos criterios y añade a la tabla lo que entre, con la fecha. Revisa si los nuevos resultados cambian la síntesis. Si la cambian, ajusta el capítulo y avisa a la editora; si no, anota que se comprobó. No amplíes los criterios en esta pasada solo porque apareció algo atractivo: si hacen falta criterios nuevos, es otra revisión y debe decirse así.
 
-### Qué no preguntar
+### Cuánto contar en el libro
 
-Evita pedir a los participantes que diseñen el libro. «¿Qué color pondrías?» invita a respuestas improvisadas que nadie sostendría mañana y desplaza la atención desde lo que entendieron hacia lo que les gustaría. Pregunta por su experiencia y deja las soluciones a quienes tienen el oficio y la responsabilidad. Si alguien propone algo, anótalo como propuesta y pregunta qué problema resolvería: esa respuesta suele valer más que la idea misma.
+La tentación de mostrar todo el trabajo es grande, sobre todo después de semanas de cribado. El lector de divulgación no necesita los códigos de exclusión; necesita saber qué se sostiene y cuánto confiar. Un párrafo honesto sobre el método, unas pocas condiciones bien explicadas y las salvedades en su sitio valen más que una tabla reproducida sin contexto. El detalle queda en tus archivos y en una nota para quien quiera comprobarlo. Si el capítulo se entiende sin las cifras de cribado, probablemente está bien escrito.
 
-Tampoco preguntes por datos personales que la prueba no necesita, ni por experiencias íntimas para animar la conversación. La curiosidad de quien modera no es una finalidad declarada. Si el tema del libro roza algo delicado, avisa antes, permite no contestar y no insistas. Una pregunta que se salta sin explicación es un derecho que acordaste al principio y que se respeta hasta el final.
+### Una lista de autocomprobación antes de afirmar
+
+Antes de escribir en el libro que algo está demostrado, contesta en voz alta: ¿busqué también lo contrario? ¿Puedo decir en qué bases, con qué palabras y en qué fecha? ¿Sé cuántos estudios quedaron fuera y por qué? ¿Leí completos los que cito? ¿La frase dice para quién y en qué condiciones vale? ¿Comprobé que ninguno fue retirado? Si alguna respuesta es no, ajusta la frase o completa el trabajo. La lista ocupa un minuto y evita la mayoría de las afirmaciones infladas que un lector informado detectaría enseguida.
+
+Guarda la respuesta junto al protocolo. Si meses después alguien discute la frase, podrás explicar no solo qué afirmaste, sino con qué cuidado llegaste a ello y dónde pusiste tú mismo los límites.
+
+### Qué hacer con el hallazgo incómodo
+
+A veces la revisión contradice la idea que dio origen al capítulo. No la escondas ni la rodees de salvedades hasta que no se note. Puede ser el mejor material del libro: contar qué creías, qué encontraste al mirar con método y por qué la respuesta depende de las condiciones es más interesante que repetir una certeza. Ajusta la promesa del libro si hace falta y habla con tu editora cuanto antes, porque cambiar una tesis a tiempo cuesta mucho menos que defender una que no se sostiene.
+
+### Aprender leyendo revisiones de otros
+
+Antes de diseñar la tuya, lee con calma una o dos revisiones publicadas sobre un tema cercano. No te fijes en las conclusiones, sino en la forma: cómo formulan la pregunta, qué criterios fijan, cómo cuentan lo que descartan y cómo escriben los límites. Copia la estructura que te sirva, adaptada a tu escala, y apunta lo que te resultó imposible de entender. Eso es lo que debes evitar en la tuya. Una hora dedicada a mirar cómo lo hacen otros ahorra decisiones improvisadas a mitad del cribado.
+
+Ten presente, además, el destino de tu síntesis: no es lo mismo apoyar una frase de un capítulo que recomendar a alguien una conducta. Cuanto más pueda influir lo que escribas en decisiones sobre salud, dinero o educación, más cuidado exigen el método, la revisión por alguien del área y la claridad sobre lo que no se sabe. Si no puedes garantizar ese cuidado, limita la afirmación a describir qué se ha estudiado.
 
 ## Ejemplo guiado
 
-### Caso 1: los tres títulos, otra vez
+Teresa rehace su capítulo. Los estudios son inventados.
 
-Datos ficticios.
+**Pregunta.** En adultos, ¿difiere la comprensión de textos expositivos en pantalla y en papel?
 
-**Protocolo.** Quince personas del público, una por una, orden rotado. Primero se muestra cada título solo con una línea neutra: «libro de relatos».
+**Criterios.** Incluye: adultos, textos expositivos, comparación de soportes, medida de comprensión, 2000 en adelante, español o inglés. Excluye: niños, textos literarios, sin grupo de comparación, opiniones.
 
-**Preguntas.** «¿De qué crees que trata?», «¿Quién lo leería?», «¿Qué esperas sentir?». Luego, preferencia.
+**Cadena.** (screen OR digital) AND (paper OR print) AND (reading comprehension); variantes en español.
 
-**Registro.** Título A, «Manos que se van»: doce de quince hablan de personas y despedida. B, «Oficios»: nueve creen que es un manual o un catálogo. C, «El último afilador»: once hablan de un personaje y una historia, tres creen que es una sola novela.
+**Selección.** 412 registros, 310 sin duplicados, 48 a texto completo, 11 incluidos. Exclusiones a texto completo: 20 sin comparación, 9 con niños, 8 sin medida de comprensión.
 
-**Decisión.** Se descarta B como único título. Entre A y C, el equipo elige A con el subtítulo «Relatos de oficios que desaparecen» y lo prueba con cinco personas nuevas.
+| Id | Muestra | Texto | Resultado declarado | Límite |
+| --- | --- | --- | --- | --- |
+| S01 | Universitarios, 80 | Expositivo corto | Sin diferencia | Poco tiempo |
+| S02 | Universitarios, 120 | Largo | Ventaja del papel | Un solo texto |
+| S03 | Adultos, 60 | Largo con límite de tiempo | Ventaja del papel | Muestra pequeña |
 
-**Límite.** Quince personas reclutadas en dos librerías no representan a los lectores de relatos.
+**Síntesis.** En estos estudios inventados, las ventajas del papel aparecen más en textos largos y con tiempo limitado, y varias comparaciones no muestran diferencias. La muestra es mayoritariamente universitaria.
 
-### Caso 2: fragmento de guía
+**Frase nueva.** «En varios estudios con adultos, el papel dio mejores resultados en textos largos y con poco tiempo; en otros no se hallaron diferencias».
 
-> «Gracias por venir. Vamos a hablar de un libro que aún no existe tal como lo ven. No hay respuestas correctas y no hemos escrito nada que necesiten defender. Pueden pasar cualquier pregunta o irse cuando quieran. Antes de hablar, escriban en la tarjeta, sin consultar a nadie, qué creen que es este libro».
+Teresa escribe además que revisó ella sola, en dos bases y dos idiomas: no es una revisión sistemática completa.
 
-El fragmento es inventado. Evita presentar el proyecto como propio y pide la impresión antes de la conversación.
+**La búsqueda piloto de Teresa.** Antes de fijar la cadena prueba con «paper» y «screen» y no aparece un estudio que ya conocía, porque usa «digital reading». Añade el sinónimo y lo anota. También descubre que «print» trae artículos sobre impresión de documentos; no los excluye con NOT, los descarta en el cribado con su motivo.
 
-### Caso 3: una beta que pidió demasiado
+**Lo que Teresa cambia en el índice.** Separa el capítulo en dos apartados, textos cortos y textos largos, porque la tabla muestra resultados distintos. Añade un recuadro que explica que las muestras son sobre todo universitarias y que no se sabe lo mismo de otras edades.
 
-Marcial Fuentes envía un manuscrito de trescientas páginas a seis personas con la instrucción «dime lo que sea». Recibe una respuesta, de tres líneas, a las dos semanas.
+**La conversación con el editor.** El editor pide una frase de titular. Teresa le muestra la tabla: la respuesta depende del tipo de texto y del tiempo, y casi todo son universitarios. Proponen un título de capítulo en forma de pregunta y una nota de fuentes que dice cómo buscó, cuándo y con qué límites. Fija además repetir la búsqueda antes de entregar la versión final.
 
-**Qué falló.** La petición no orientaba y pedía un esfuerzo grande sin reconocimiento. Nadie sabía qué era útil ni para cuándo.
-
-**Nuevo diseño.** Envía tres capítulos, con una hoja de cuatro marcas: me detuve, no entendí, quise más, sobraba. Plazo de dos semanas, recordatorio a mitad y un ejemplar dedicado como agradecimiento. Aclara que pueden dejar de leer y que eso también es un dato.
-
-**Resultado.** Cuatro devuelven la hoja. Dos se detienen en el mismo punto del capítulo dos. Marcial lo revisa y anota que las otras dos no lo señalaron: quizá el problema depende de lo que cada persona sabe del tema. No lo presenta como opinión de «los lectores», sino como lo que vieron cuatro personas.
-
-### Caso 4: la moderadora que defendía
-
-Ofelia modera su propia prueba de sinopsis. Cuando alguien dice «no sé si es de misterio», ella explica: «bueno, hay un secreto, pero no es un thriller». Las siguientes personas ya no dudan.
-
-**Análisis.** La explicación contaminó las respuestas posteriores. Además, quien habló primero se sintió corregido.
-
-**Cambio.** La guía incluye una frase preparada, «anoto esa duda», y una segunda persona modera en la sesión siguiente. Ofelia observa y escribe lo que quiere explicar en una hoja aparte, que revisará después: cada explicación que quiso dar señala algo que la sinopsis no dice sola.
-
-**Resultado.** En la nueva ronda, con personas distintas, dos vuelven a dudar del género. Se ajusta la segunda frase de la sinopsis para mostrar el tono familiar. No sabe si basta; lo probará en la siguiente.
+Segundo caso breve: un autor llama «sistemática» a una búsqueda de una tarde sin registro. Se renombra y se documenta.
 
 ## Práctica
 
-**Materiales:** tres títulos o dos sinopsis, tarjetas, hoja de consentimiento, cronómetro, de cinco a ocho personas.
+**Materiales:** acceso a dos bases o catálogos y una hoja de cálculo; cuatro a seis horas.
 
-**Tiempo total aproximado:** tres horas y media.
+**Paso 1 (30 minutos).** Redacta la pregunta.
 
-**Paso 1 (30 minutos).** Pregunta y método elegido, con razón.
+**Paso 2 (45 minutos).** Fija criterios.
 
-**Paso 2 (30 minutos).** Consentimiento en lenguaje corriente.
+**Paso 3 (45 minutos).** Escribe y prueba cadenas.
 
-**Paso 3 (40 minutos).** Guía de moderación con preguntas y tiempos.
+**Paso 4 (60 minutos).** Ejecuta y registra números.
 
-**Paso 4 (20 minutos).** Plantilla de registro con columnas de hechos e interpretaciones.
+**Paso 5 (60 minutos).** Criba por título y texto completo.
 
-**Paso 5 (60 minutos).** Prueba con personas, o ensayo con dos si no puedes más.
+**Paso 6 (60 minutos).** Extrae datos y sintetiza.
 
-**Paso 6 (30 minutos).** Análisis, decisión, límites y devolución.
+**Control de coherencia.** Antes de entregar, suma los números de cada etapa, comprueba que cada frase de la síntesis apunta a filas de la tabla y que el nombre del tipo de revisión coincide con lo que de verdad hiciste.
 
-**Entregables:** `protocolo-prueba.md` con consentimiento, guía, registro sin identificadores, hallazgos y decisiones.
-
-**Antes de los ejercicios.** Ten delante el material que vas a probar y la pregunta escrita. Cada ejercicio debe producir una pieza reutilizable del protocolo: una pregunta, una frase de moderación, un párrafo del consentimiento o una fila del registro. Al terminar solo faltará ordenar las piezas.
+**Entregables:** `protocolo.md` con pregunta, criterios, cadenas y tabla de estudios incluidos, más la lista de excluidos con motivo.
 
 ## Ejercicios
 
-**1. Método.** Asigna método a tres preguntas inventadas. *Criterio de aceptación:* justificas cada uno. *Pista:* «cuántos» no va con grupo.
+**Ejercicio 1.** Reformula tres preguntas vagas. Criterio: población, comparación y resultado.
 
-**2. Pregunta neutra.** Corrige «¿No te parece que este título suena más profundo?». *Criterio de aceptación:* no sugiere. *Solución comentada:* «¿Qué te hace pensar este título?».
+**Ejercicio 2.** Escribe cinco criterios aplicables. Criterio: otra persona obtiene las mismas decisiones en diez registros.
 
-**3. Intervenir.** Escribe dos frases para cortar con cortesía a una voz dominante. *Criterio de aceptación:* no humilla y abre la palabra. *Pista:* agradece y redirige.
+**Ejercicio 3.** Construye una cadena con sinónimos. Criterio: OR dentro de concepto, AND entre conceptos.
 
-**4. Consentimiento.** Redáctalo para una prueba con grabación. *Criterio de aceptación:* incluye negarse a grabar y retirarse. *Pista:* lo entendería alguien ajeno.
+**Ejercicio 4.** Criba veinte registros. Criterio: motivo de cada exclusión.
 
-**5. Hecho o interpretación.** Clasifica cinco notas. *Criterio de aceptación:* ninguna interpretación en la columna de hechos. *Pista:* «le aburrió» es interpretación.
+**Ejercicio 5.** Extrae datos de tres estudios. Criterio: mismos campos y «no informado» donde toque. Solución: no completes con suposiciones.
 
-**6. Informe corto.** Resume hallazgos en seis líneas. *Criterio de aceptación:* incluye cuántos, decisión y límite. *Pista:* empieza por el malentendido más repetido.
-
-### Cómo redactar el informe de la prueba
-
-Empieza por la pregunta, el método y quiénes participaron, en términos generales y sin nombres. Sigue con los hallazgos ordenados por fuerza: primero los que se repitieron en varias personas y sesiones, después los aislados, marcados como tales. Incluye lo que contradijo tu expectativa, que suele ser lo más útil. Añade las condiciones que pudieron influir, como que la sala estaba ruidosa o que dos participantes se conocían. Termina con las decisiones, quién las toma, en qué fecha y qué prueba posterior confirmará que funcionaron. Un informe de una o dos páginas que alguien pueda discutir vale más que una transcripción completa que nadie leerá, y protege mejor a las personas, porque contiene menos datos sobre ellas.
-
-**Repaso antes de convocar.** Lee la guía imaginando que eres la persona más reservada del grupo: ¿hay un momento en que puedas opinar por escrito, pasar una pregunta o hablar a solas al final? Luego léela como quien escribió el libro y marca cada frase que defienda el material. Borra esas frases o llévalas a la devolución posterior. Con esos dos repasos, la sesión protege mejor a quien participa y también la calidad de lo que vas a oír.
+**Ejercicio 6.** Escribe una síntesis de diez líneas. Criterio: incluye desacuerdos, condiciones y límites, y ninguna frase sin filas que la sostengan. Pista: empieza por lo que se sostiene, sigue con lo inconsistente y termina con lo no estudiado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Preguntar preferencia primero | Se busca un ganador | Comprensión antes que gusto |
-| Moderar el autor | Quiere oír y explicar | Otra persona modera |
-| Dejar que uno domine | Falta de técnica | Escritura previa y turnos |
-| Tomar el grupo como muestra | Parece mucho | Declarar que es exploratorio |
-| Sin consentimiento de grabación | Comodidad | Permiso específico |
-| Explicar antes de mostrar | Miedo al malentendido | Mostrar solo |
-| Obedecer cada opinión | Deseo de agradar | Decidir con varios datos |
+| Criterios cambiados sin decirlo | Se miran resultados | Protocolo fechado |
+| Solo estudios a favor | Sesgo | Buscar en contra |
+| Sin números de cribado | No se registra | Contar en cada paso |
+| «Sistemática» sin método | Prestigio | Nombrar lo hecho |
+| Extracción del resumen | Prisa | Leer texto completo |
+| Conclusión sin límites | Deseo de rotundidad | Añadir alcance |
 
-Los más graves son la falta de consentimiento y la grabación sin permiso, por el daño a las personas y los posibles problemas legales. En lo metodológico, explicar el material antes de mostrarlo, porque borra justo el malentendido que buscabas.
+El más grave es decidir los criterios después de ver los resultados.
 
-Si varias de estas situaciones se dieron en tu sesión, anótalas en el informe tal cual. No invalidan necesariamente lo aprendido, pero cambian cuánto peso puede tener, y quien lea tiene derecho a saberlo antes de decidir.
-
-Al cerrar, revisa también lo que prometiste a las personas participantes: el plazo de borrado, la devolución y el agradecimiento. Pon cada compromiso en el calendario con un responsable. Cumplirlos forma parte del método tanto como la guía, y quien confió en ti lo recordará cuando vuelvas a pedirle que lea, opine o dedique una tarde a tu próximo libro.
-
-Anota además, mientras lo recuerdas, qué pregunta abrió la mejor conversación y cuál dejó a la sala en silencio. Esas dos líneas ahorran trabajo en la siguiente guía y ayudan a quien tenga que moderar sin haber estado presente, porque muestran qué ocurrió de verdad y no solo lo que estaba planeado.
-
-Revisa la guía una vez más antes de imprimirla.
+El segundo es contar estudios como votos: once frente a tres no dice cuál es mejor.
 
 ## Autoevaluación
 
-1. ¿Qué averigua una prueba de paratexto?
+1. ¿Qué distingue una revisión sistemática?
 
 <details><summary>Respuesta</summary>
 
-Qué entiende y espera una persona al ver título, cubierta o sinopsis sin más contexto.
+Método explícito y reproducible de búsqueda, selección y síntesis, fijado de antemano.
 
 </details>
 
-2. ¿Por qué escribir antes de conversar?
+2. ¿Por qué escribir el protocolo antes?
 
 <details><summary>Respuesta</summary>
 
-Para conservar la primera impresión de cada quien antes de que la opinión de otro la modifique.
+Para no ajustar las reglas a los resultados preferidos.
 
 </details>
 
-3. ¿Cuándo no sirve un grupo de enfoque?
+3. ¿Cómo se combinan conceptos y sinónimos?
 
 <details><summary>Respuesta</summary>
 
-Cuando quieres saber cuántas personas piensan algo o tomar una decisión estadística.
+OR entre sinónimos y AND entre conceptos.
 
 </details>
 
-4. ¿Qué diferencia un hecho de una interpretación?
+4. ¿Qué se anota en cada exclusión a texto completo?
 
 <details><summary>Respuesta</summary>
 
-El hecho es lo que se vio o se dijo; la interpretación es lo que crees que significa.
+El motivo según los criterios.
 
 </details>
 
-5. ¿Qué incluye el consentimiento?
+5. ¿Qué se hace con datos no informados?
 
 <details><summary>Respuesta</summary>
 
-Propósito, qué se hará, duración, registro, acceso y plazo de datos, voluntariedad, retirada y contacto.
+Se marcan como tales, sin suponer.
 
 </details>
 
-6. ¿Por qué no debe moderar quien escribió?
+6. ¿Puedes contar estudios como votos?
 
 <details><summary>Respuesta</summary>
 
-Porque tiende a defender y explicar, y las personas suavizan lo que dicen para no herirle.
+No; importan diseño, tamaño y sesgos.
 
 </details>
 
-7. ¿Qué hallazgo suele ser más accionable?
+7. ¿Qué límite declara quien trabaja solo?
 
 <details><summary>Respuesta</summary>
 
-Los malentendidos repetidos entre varias personas, porque señalan algo concreto que cambiar.
+Mayor riesgo de error y sesgo por falta de segunda revisión.
+
+</details>
+
+8. ¿Por qué repetir la búsqueda antes de publicar?
+
+<details><summary>Respuesta</summary>
+
+La literatura cambia y puede haber estudios nuevos o correcciones.
 
 </details>
 
@@ -424,63 +419,68 @@ Los malentendidos repetidos entre varias personas, porque señalan algo concreto
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Lector beta | beta reader | Persona que lee antes de publicar y comenta |
-| Grupo de enfoque | focus group | Conversación guiada con un grupo pequeño |
-| Moderación | moderation | Guiar la conversación y repartir la palabra |
-| Guía de moderación | moderator guide | Preguntas y tiempos preparados |
-| Pensamiento grupal | groupthink | Tendencia a buscar acuerdo sacrificando juicio |
-| Consentimiento informado | informed consent | Aceptación tras conocer las condiciones |
-| Anonimización | anonymisation | Eliminar datos que identifiquen |
-| Orden rotado | counterbalancing | Cambiar el orden de presentación entre personas |
-| Hallazgo | finding | Observación relevante apoyada en datos |
-| Confidencialidad | confidentiality | Compromiso de no difundir lo compartido |
+| Estado del arte | state of the art | Panorama de un campo |
+| Revisión sistemática | systematic review | Síntesis con método explícito |
+| Revisión de alcance | scoping review | Mapa de lo estudiado |
+| Protocolo | protocol | Plan fijado antes de buscar |
+| Criterios de inclusión | inclusion criteria | Condiciones para entrar |
+| Cribado | screening | Selección por pasos |
+| Extracción de datos | data extraction | Registrar los mismos campos |
+| Sesgo | bias | Desviación sistemática |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `protocolo-prueba.md`: protocolo de prueba con guía, consentimiento y registro.
+Entrega `protocolo.md` con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos.
 
 Lista de verificación:
 
-- Pregunta y método justificados.
-- Consentimiento comprensible.
-- Guía que pregunta comprensión antes de gusto.
-- Contramedidas ante dominancia y cortesía.
-- Registro separado de hechos e interpretaciones.
-- Decisiones, límites y devolución.
+- Pregunta delimitada y fecha del protocolo.
+- Criterios aplicables.
+- Cadenas exactas con base, fecha y resultados.
+- Números de cada paso y motivos de exclusión.
+- Tabla de extracción y síntesis con límites.
+- Nombre del tipo de revisión ajustado a lo hecho.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de preguntas de opinión sin consentimiento |
-| Suficiente | Protocolo completo y coherente |
-| Sólido | Además, aplicado, con hallazgos contados y decisiones fundadas |
+| Insuficiente | Lista de lecturas sin método. |
+| Suficiente | Protocolo, cadenas y tabla. |
+| Sólido | Además, cribado contado, desacuerdos, límites y repetición posible. |
 
 ## Límites
 
-No es un estudio representativo. No prepara para moderar grupos sobre temas traumáticos, que requieren profesionales. Las obligaciones legales y éticas varían.
+No sustituye una revisión sistemática hecha por un equipo con métodos específicos ni asesoramiento estadístico. Las bases y sus sintaxis cambian; verifica su vigencia. El caso y sus estudios son inventados y no describen la investigación real sobre lectura.
 
-Las normas de participación cambian entre culturas: en algunas, discrepar en público es descortés. Si usas inteligencia artificial para transcribir o resumir, comprueba qué hace el servicio con los datos y pide permiso específico; no simules participantes. En accesibilidad, ofrece materiales en formatos legibles, espacios accesibles y tiempo suficiente. En derechos, protege el texto inédito.
+No reproduzcas artículos enteros ni compartas copias sin permiso; depende de la ley aplicable y no es asesoría legal. La inteligencia artificial puede sugerir sinónimos o resumir, pero puede inventar estudios; verifica cada referencia en su fuente y declara el uso. Presenta la tabla con encabezados claros.
+
+### Preguntas frecuentes
+
+**¿Necesito registrar el protocolo en un repositorio público?** En ámbitos como salud suele recomendarse; para un libro basta fecharlo y conservarlo.
+
+**¿Y si encuentro un estudio después de cerrar?** Aplícale los mismos criterios, anota que llegó después y actualiza la tabla y los números con su fecha; no lo metas solo porque confirma tu idea.
+
+**¿Cuántas bases son suficientes?** No hay un número fijo; depende del tema. Usa las principales de tu área y explica por qué.
+
+**¿Puedo incluir literatura gris?** Sí, si los criterios lo prevén y la evalúas.
 
 ## Fuentes
 
-- Richard Krueger y Mary Anne Casey, *Focus Groups: A Practical Guide for Applied Research*. Qué respalda: diseño y moderación de grupos. (sugerida, no consultada en esta versión)
-- Robert Merton, Marjorie Fiske y Patricia Kendall, *The Focused Interview*, 1956. Qué respalda: el origen de la entrevista focalizada. (sugerida, no consultada en esta versión)
-- Steve Krug, *Don't Make Me Think*. Qué respalda: la observación de personas usando un objeto como prueba práctica. (sugerida, no consultada en esta versión)
-- Irving Janis, *Victims of Groupthink*, 1972. Qué respalda: el concepto de pensamiento grupal. (sugerida, no consultada en esta versión)
-- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: principios de protección de datos en la Unión Europea. (sugerida, no consultada en esta versión)
+- Cochrane, Cochrane Handbook for Systematic Reviews of Interventions, capítulo sobre búsqueda y selección de estudios. Qué respalda: OR dentro de concepto, AND entre conceptos, evitar NOT y documentar la búsqueda. (oficial, consultada el 2026-12-26) https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04
+- PRISMA, guía PRISMA 2020. Qué respalda: lista de verificación y diagramas de flujo para informar revisiones. (oficial, consultada el 2026-12-26) https://www.prisma-statement.org/prisma-2020
+- Andrew Booth, Anthea Sutton y Diana Papaioannou, Systematic Approaches to a Successful Literature Review. Qué respalda: tipos de revisión y sus usos. (sugerida, no consultada en esta versión)
+- Maria J. Grant y Andrew Booth, artículo sobre tipología de revisiones, 2009. Qué respalda: distinciones entre tipos. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Decisión de compra: portada, título y sinopsis, Investigación de lectores y encuestas y Perfil de lector: personas objetivo.
-
-Ya tienes las piezas. La clase siguiente, Proyecto: estudio de lector para un título, las reúne en un informe con objetivo, método, resultados, perfiles, recomendaciones y límites.
+La revisión muestra lo que se sabe en la literatura. El Proyecto: dossier de investigación para un libro integra esta habilidad con las demás del bloque. Más adelante, Publicación científica y editorial académica profundiza en cómo se informan y evalúan los trabajos.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.16](../../34/16/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.18 →](../../34/18/README.md)**
+**[← Clase 34.16](../../34/16/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.18 →](../../34/18/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

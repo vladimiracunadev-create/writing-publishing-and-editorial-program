@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · clases 30.01–30.24
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
-- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 29.01–29.14
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · clases 31.01–31.24
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
+- [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) · clases 34.01–34.18
+- [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) · clases 30.01–30.14
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -38,77 +38,77 @@ Seis etapas, de lo conceptual a lo operativo y de ahí a la preservación.
 
 ### Etapa 1 · Qué es y cómo se organiza una biblioteca
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
-- [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md)
-- [30.02 · Tipos de bibliotecas y repositorios](../classes/30/02/README.md)
-- [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md)
-- [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md)
-- [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md)
-- [30.06 · Registros MARC en la práctica](../classes/30/06/README.md)
+- [31.01 · Qué es una biblioteca y qué hace](../classes/31/01/README.md)
+- [31.02 · Tipos de bibliotecas y repositorios](../classes/31/02/README.md)
+- [31.03 · Sistemas de clasificación: Dewey y CDU](../classes/31/03/README.md)
+- [31.04 · Encabezamientos de materia y tesauros](../classes/31/04/README.md)
+- [31.05 · Catalogación descriptiva: RDA e ISBD](../classes/31/05/README.md)
+- [31.06 · Registros MARC en la práctica](../classes/31/06/README.md)
 
 **Evidencia al cerrar la etapa:** esquema de una biblioteca real o imaginaria: tipos de colección, clasificación usada (Dewey o CDU) y política de acceso.
 
 ### Etapa 2 · Registros, esquemas y datos enlazados
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
-- [27.07 · Registros MARC](../classes/27/07/README.md)
-- [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md)
-- [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
-- [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md)
-- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
-- [30.07 · Control de autoridades](../classes/30/07/README.md)
+- [28.07 · Registros MARC](../classes/28/07/README.md)
+- [28.08 · BIBFRAME y datos enlazados](../classes/28/08/README.md)
+- [28.09 · Dublin Core y esquemas simples](../classes/28/09/README.md)
+- [28.14 · Metadatos para bibliotecas](../classes/28/14/README.md)
+- [28.18 · Datos de autoridad y control de nombres](../classes/28/18/README.md)
+- [31.07 · Control de autoridades](../classes/31/07/README.md)
 
 **Evidencia al cerrar la etapa:** tres registros del mismo recurso: Dublin Core, MARC y una descripción BIBFRAME esquemática, con diferencias comentadas.
 
 ### Etapa 3 · Descubrimiento y colecciones
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
-- [30.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/30/08/README.md)
-- [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md)
-- [30.10 · Préstamo, circulación y derechos de acceso](../classes/30/10/README.md)
-- [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md)
-- [30.21 · Bibliotecas y editoriales: compras y licencias](../classes/30/21/README.md)
-- [30.22 · Ética bibliotecaria: censura y libre acceso](../classes/30/22/README.md)
+- [31.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/31/08/README.md)
+- [31.09 · Colecciones: selección, desarrollo y expurgo](../classes/31/09/README.md)
+- [31.10 · Préstamo, circulación y derechos de acceso](../classes/31/10/README.md)
+- [31.12 · Depósito legal y bibliotecas nacionales](../classes/31/12/README.md)
+- [31.21 · Bibliotecas y editoriales: compras y licencias](../classes/31/21/README.md)
+- [31.22 · Ética bibliotecaria: censura y libre acceso](../classes/31/22/README.md)
 
 **Evidencia al cerrar la etapa:** política breve de desarrollo de colecciones y evaluación de un OPAC (búsqueda, facetas, accesibilidad).
 
 ### Etapa 4 · Indexación, investigación y documentación
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md), [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) y [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md), [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) y [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md)
 
-- [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md)
-- [30.14 · Indexación automática y asistida](../classes/30/14/README.md)
-- [30.15 · Archivística básica para editoriales](../classes/30/15/README.md)
-- [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md)
-- [33.04 · Búsqueda avanzada y operadores](../classes/33/04/README.md)
-- [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md)
+- [31.13 · Indexación de libros: índices analíticos](../classes/31/13/README.md)
+- [31.14 · Indexación automática y asistida](../classes/31/14/README.md)
+- [31.15 · Archivística básica para editoriales](../classes/31/15/README.md)
+- [34.03 · Búsqueda en catálogos y bases de datos](../classes/34/03/README.md)
+- [34.04 · Búsqueda avanzada y operadores](../classes/34/04/README.md)
+- [34.07 · Gestión de notas y bibliografía](../classes/34/07/README.md)
 
 **Evidencia al cerrar la etapa:** índice analítico de un capítulo y estrategia de búsqueda documentada en dos bases de datos.
 
 ### Etapa 5 · Repositorios y preservación
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
-- [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md)
-- [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md)
-- [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
-- [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)
-- [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md)
-- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
+- [31.11 · Bibliotecas digitales y repositorios](../classes/31/11/README.md)
+- [31.16 · Preservación física: conservación y restauración](../classes/31/16/README.md)
+- [31.17 · Preservación digital: formatos, migración y OAIS](../classes/31/17/README.md)
+- [31.18 · Persistencia de enlaces y URN](../classes/31/18/README.md)
+- [31.19 · Gestión de fondos editoriales históricos](../classes/31/19/README.md)
+- [30.13 · Archivo y preservación de números anteriores](../classes/30/13/README.md)
 
 **Evidencia al cerrar la etapa:** plan de preservación: formatos aceptados, estrategia de migración, copias y persistencia de enlaces.
 
 ### Etapa 6 · Práctica integrada
 
-**Partes:** [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md)
+**Partes:** [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
-- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
-- [30.20 · Bibliotecas escolares y fomento lector](../classes/30/20/README.md)
-- [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md)
-- [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md)
+- [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
+- [31.20 · Bibliotecas escolares y fomento lector](../classes/31/20/README.md)
+- [31.23 · Proyecto: catalogar una colección pequeña](../classes/31/23/README.md)
+- [31.24 · Simulador: auditoría de un catálogo](../classes/31/24/README.md)
 
 **Evidencia al cerrar la etapa:** catálogo de una colección pequeña y auditoría de un catálogo con errores sembrados, con informe de hallazgos.
 

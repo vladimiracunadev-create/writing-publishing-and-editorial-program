@@ -86,23 +86,23 @@ El consejo editorial y la entidad propietaria fijan la política general; el edi
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 28 · Publicación científica y editorial académica](../classes/28/01/README.md)**
-  - [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
-  - [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
-  - [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
-  - [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
-  - [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
-  - [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
-- **[Parte 29 · Revistas y publicaciones seriadas](../classes/29/01/README.md)**
-  - [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
-  - [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
-  - [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)
-  - [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
-  - [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
-  - [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
-  - [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
-  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
+- **[Parte 29 · Publicación científica y editorial académica](../classes/29/01/README.md)**
+  - [29.01 · Ecosistema de la publicación científica](../classes/29/01/README.md)
+  - [29.03 · Revisión por pares: modelos y ética](../classes/29/03/README.md)
+  - [29.04 · Acceso abierto: vías, licencias y políticas](../classes/29/04/README.md)
+  - [29.09 · Gestión de revisiones y decisiones editoriales](../classes/29/09/README.md)
+  - [29.10 · Plataformas editoriales: OJS y otras](../classes/29/10/README.md)
+  - [29.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/29/19/README.md)
+- **[Parte 30 · Revistas y publicaciones seriadas](../classes/30/01/README.md)**
+  - [30.02 · Línea editorial y consejo editorial](../classes/30/02/README.md)
+  - [30.05 · Gestión de colaboraciones y evaluación](../classes/30/05/README.md)
+  - [30.12 · Indexación y visibilidad de revistas](../classes/30/12/README.md)
+  - [30.14 · Proyecto: plan editorial de una revista](../classes/30/14/README.md)
+- **[Parte 34 · Investigación y documentación](../classes/34/01/README.md)**
+  - [34.06 · Evaluación de fuentes](../classes/34/06/README.md)
+  - [34.08 · Zotero y gestores de referencias](../classes/34/08/README.md)
+  - [34.09 · Citas, paráfrasis y plagio](../classes/34/09/README.md)
+  - [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
 
 ## 📈 Progresión de carrera
 

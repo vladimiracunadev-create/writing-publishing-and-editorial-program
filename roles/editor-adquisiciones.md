@@ -98,18 +98,18 @@ La decisión final de compra suele pertenecer al comité editorial o a la gerenc
   - [19.10 · Informe de lectura editorial](../classes/19/10/README.md)
   - [19.02 · Edición de desarrollo](../classes/19/02/README.md)
   - [19.31 · Cómo negociar cambios con el autor](../classes/19/31/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
-  - [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
-  - [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
-  - [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
-  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-  - [37.08 · Anticipos y regalías: impacto financiero](../classes/37/08/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
-  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
-  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
-  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+- **[Parte 38 · La editorial como empresa](../classes/38/01/README.md)**
+  - [38.03 · Selección de títulos y análisis de viabilidad](../classes/38/03/README.md)
+  - [38.04 · Costos de producción de un libro](../classes/38/04/README.md)
+  - [38.05 · Precio de venta y márgenes](../classes/38/05/README.md)
+  - [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+  - [38.08 · Anticipos y regalías: impacto financiero](../classes/38/08/README.md)
+- **[Parte 37 · Propiedad intelectual y derechos](../classes/37/01/README.md)**
+  - [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+  - [37.06 · Contrato de edición: cláusulas](../classes/37/06/README.md)
+  - [37.07 · Cesión, licencia y reversión de derechos](../classes/37/07/README.md)
+  - [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+  - [37.21 · Contratos modelo y negociación](../classes/37/21/README.md)
 
 ## 📈 Progresión de carrera
 

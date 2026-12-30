@@ -1,406 +1,428 @@
 <div align="center">
 
-# 📗 Clase 33.13 — Entrevistas como fuente
+# 📗 Clase 33.13 — Marketing con IA
 
-**Bloque 33 · Investigación y documentación · clase 13 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 13 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.12](../../33/12/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.14 →](../../33/14/README.md)**
+**[← Clase 33.12](../../33/12/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.14 →](../../33/14/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Vienes de Archivos, hemerotecas y fuentes orales, donde planificaste cómo llegar a documentos y personas, y de Evaluación de fuentes, donde aprendiste a preguntar por el acceso y el contraste. Una entrevista es una fuente que se construye mientras ocurre: tus preguntas forman parte de la respuesta. Por eso se prepara.
+Vienes de Voz sintética, la última de las clases sobre medios, con una costumbre ya asentada: abrir las condiciones, probar con casos difíciles y declarar lo que corresponde. De las clases sobre alucinaciones traes el circuito de verificación, y de la de corrección, la defensa de la voz propia. Si conoces algo de marketing del libro, sabrás distinguir una sinopsis de un texto de ventas y que una campaña empieza por un público y no por una herramienta.
 
-El caso conductor es el de Luis Campos, personaje inventado, que prepara un libro sobre una fábrica de vidrio cerrada, Cristales del Norte, en una ciudad ficticia. Tiene el número de teléfono de tres antiguos empleados y una lista de veinte preguntas que empiezan por «¿verdad que...?». Está convencido de que la fábrica cerró por culpa de la dirección y quiere que se lo confirmen.
+El caso es inventado. Laura Benítez lleva la promoción de un libro de relatos en una editorial pequeña. El autor, Mauro, escribe sobre oficios de barrio con humor seco. Laura pide a un asistente diez titulares para el boletín y una publicación. Recibe textos con «un viaje emocionante», «no podrás soltarlo», «el fenómeno literario del año» y una frase elogiosa atribuida a una reseña que no existe. Le proponen además enviar un correo distinto a las lectoras «mayores de cincuenta» a partir de una lista que nadie recogió para eso.
 
-Vas a producir `entrevista.md`: un guion de entrevista, un formulario de consentimiento y la transcripción anotada de un fragmento con sus verificaciones.
+El artefacto de la clase es `campana-revisada.md`: una campaña breve con textos generados, revisados y corregidos, y con el registro de cambios.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Elegir a quién entrevistar según lo que solo esa persona puede aportar.
-2. Redactar preguntas abiertas y usar las cerradas para precisar.
-3. Obtener y documentar el consentimiento informado.
-4. Conducir una conversación escuchando y sin dirigir.
-5. Transcribir sin deformar y marcar lo dudoso.
-6. Contrastar lo comprobable y tratar las discrepancias.
-7. Citar, anonimizar y devolver las citas con respeto.
+1. Preparar una ficha de hechos que limite lo que un texto promocional puede afirmar.
+2. Definir público, objetivo y canal antes de pedir borradores.
+3. Generar variantes y elegir con criterios, sin confundir cantidad con eficacia.
+4. Detectar promesas falsas, citas inventadas y el tono genérico.
+5. Distinguir las formas de segmentar y reconocer cuándo se usan datos sin base.
+6. Reescribir para conservar la voz del autor y de la editorial.
+7. Registrar cambios, aprobaciones y resultados sin atribuir causas que no puedes demostrar.
 
 ## Por qué importa
 
-Hay cosas que solo saben las personas: cómo se hacía un trabajo, qué se decía en el patio, cómo se sintió un despido. Un libro que las recoge bien gana vida y verdad. Uno que las recoge mal pone en boca de alguien lo que no dijo, hiere a terceros o transmite como hechos recuerdos imprecisos.
+El marketing es donde más textos cortos se necesitan y donde la herramienta los produce con más facilidad. Por eso es también donde más rápido se publica algo sin mirar. Un titular falso llega a miles de buzones antes de que nadie lo lea dos veces.
 
-Además, una entrevista mal dirigida confirma lo que ya pensabas. No averiguas nada, solo tienes citas.
+El lector que compra por una promesa y recibe otra cosa no vuelve, y lo cuenta. Una cita inventada puede atribuir a una persona real una opinión que no tiene. Un envío hecho con datos usados fuera de su finalidad puede incumplir la normativa de protección de datos. Y un tono intercambiable borra justamente lo que distingue a un libro pequeño de los grandes: que alguien concreto lo recomienda por razones concretas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Selección | Elegir por lo que sabe cada quien | Evita repetir la misma voz |
-| Consentimiento | Acuerdo informado y registrado | Protege a la persona y a ti |
-| Preguntas abiertas | Dejan contar | Aparece lo que no esperabas |
-| Transcripción | Fidelidad con marcas | Permite comprobar |
-| Contraste | Documentos y otras voces | Separa vivencia de dato |
+| Ficha de hechos | Acota lo afirmable | Frena invenciones |
+| Variantes | La herramienta produce muchas opciones | Ayuda a explorar, no a decidir |
+| Superlativos | El género publicitario los favorece | Prometen lo que no se puede probar |
+| Citas y reseñas | Se pueden fabricar | Engañan y dañan |
+| Segmentación | Usa datos de personas | Requiere base y finalidad |
+| Registro | Guarda versiones y aprobaciones | Permite corregir y aprender |
 
 ## La idea, paso a paso
 
-### Para qué entrevistar
+### Qué puede y qué no puede hacer aquí
 
-Antes de llamar a nadie, escribe qué quieres saber que no puedas obtener de documentos. Si la fecha del cierre está en la prensa, no gastes una pregunta en ella, salvo para anclar un relato. Pregunta por experiencias, procedimientos, relaciones, decisiones y sensaciones. Eso es lo que solo la persona tiene.
+Puede redactar borradores de textos de venta, asuntos de correo, publicaciones, guiones breves y versiones de distinta longitud. Puede adaptar un mensaje a un canal, proponer un calendario y señalar qué información falta. Puede leer como un comprador escéptico y preguntar «¿y por qué este?».
 
-### A quién elegir
+No sabe qué le gusta a tus lectores, no conoce tus ventas si no se las das, no puede predecir con fundamento qué titular funcionará y no ha leído tu libro salvo que se lo hayas entregado, y aun entonces puede contar algo que no está. Lo que presente como «buena práctica» o como dato de mercado necesita origen.
 
-Busca variedad de posiciones: quien trabajó en el horno, quien estaba en la oficina, quien era joven y quien se jubiló antes del cierre, mujeres y hombres. Cada posición ve algo y no ve otra cosa. Tres voces del mismo turno pueden coincidir y repetir un mismo relato hecho en común. Anota cómo llegaste a cada persona: un contacto a través de una asociación selecciona de cierta manera. Di en tu método quién faltó y por qué.
+### La ficha de hechos
 
-### Preparar
+Antes de pedir nada, escribe en una página lo que es cierto y se puede decir:
 
-Lee antes: la prensa de la época, los documentos disponibles, la cronología. No para sorprender a la persona, sino para hacer mejores preguntas y reconocer las discrepancias. Prepara un guion corto con temas, no un interrogatorio. Ordena de lo general a lo concreto y de lo cómodo a lo delicado.
+- título, autoría, género, extensión, formatos, precio y fecha;
+- de qué trata, en tres líneas, sin destripar;
+- dos o tres detalles concretos del libro;
+- trayectoria real de la autoría, comprobada;
+- premios, reseñas y citas que existen, con su fuente y permiso;
+- lo que no debe afirmarse;
+- la voz: tres rasgos y un ejemplo de frase que sí y otra que no.
 
-### El consentimiento
+La ficha es la única materia que se entrega. La instrucción añade: «usa solo estos datos; si para una frase te falta uno, señálalo; no inventes reseñas, cifras, premios ni opiniones de lectores». Esto reduce las invenciones y no las impide: cada texto se coteja con la ficha.
 
-El **consentimiento informado** significa que la persona sabe para qué se habla con ella, qué se grabará, quién tendrá acceso, cómo se usará, si aparecerá su nombre y que puede no contestar o retirarse dentro de los plazos acordados. Se documenta, preferentemente por escrito; la grabación del acuerdo oral es una alternativa cuando lo escrito intimida o no es posible. Las orientaciones de la Oral History Association insisten en dejar el acuerdo registrado antes de avanzar y en explicar las opciones de restricción y seudónimo. Consulta la versión vigente.
+Los detalles concretos son el antídoto contra lo genérico. «Un relato sobre el último afilador que todavía avisa con la flauta» vale más que «historias entrañables de la vida cotidiana».
 
-Un formulario breve y claro, sin lenguaje legal intimidante, contiene: nombre del proyecto y autor, finalidad, qué se graba, usos previstos, identificación o anonimato, derecho a revisar las citas si lo ofreces, conservación y contacto. La protección de datos personales y los derechos sobre la grabación dependen de la ley aplicable; no es asesoría legal.
+### Objetivo y público
 
-### Preguntas abiertas
+Un texto sirve para que alguien haga algo: saber que el libro existe, abrir un correo, asistir a una presentación, reservar un ejemplar. Di cuál. Y describe al público por lo que le interesa y dónde está, no por un estereotipo. «Personas que leen relato breve y siguen a la librería del barrio» orienta; «mujeres de mediana edad» generaliza y puede excluir.
 
-Una pregunta abierta no tiene un sí o un no: «¿Cómo era el primer día?», «¿Qué recuerda del turno de noche?», «¿Qué pasaba cuando se rompía una pieza?». Deja que la persona elija por dónde empezar y revela lo que a ella le importa. Las cerradas sirven después para precisar: «¿Fue antes o después del verano?».
+Con objetivo y canal se decide la extensión, el tono y la llamada a la acción. Sin ellos, los borradores se parecen todos.
 
-![Comparación entre una pregunta abierta que deja contar y una cerrada o sugerida que condiciona la respuesta](../../../assets/diagramas/clases/33-13-2.svg)
+### Variantes y elección
 
-La comparación muestra los tres tipos. Sostiene que la sugerida contamina la respuesta, porque la persona tiende a complacer. Deja de valer cuando quieres comprobar algo que ya oíste; incluso entonces formula la pregunta sin empujar: «Otra persona me contó que hubo una reunión; ¿usted sabe de eso?».
+Pedir veinte titulares tiene sentido si luego hay criterios. Por ejemplo: dice algo que solo vale para este libro; es verdadero; se entiende sin contexto; suena a quien firma; cabe en el canal. Elimina por el primero y casi siempre quedan dos o tres.
 
-### Escuchar
+No preguntes a la herramienta cuál rendirá más y creas la respuesta. Si quieres saberlo, pruébalo: envía dos asuntos a dos partes comparables de tu lista y mira la diferencia, sabiendo que con pocas personas una diferencia pequeña puede ser azar. No publiques como hallazgo lo que sale de un envío de sesenta correos.
 
-Deja silencios; suele venir lo más interesante después de una pausa. No interrumpas para corregir. Repite con tus palabras para confirmar: «Entonces, el horno no se apagaba nunca». Toma nota de cosas que quieras retomar sin cortar el hilo. Si la persona se desvía, a veces el desvío es la historia. Vuelve con suavidad.
+### El tono genérico
 
-Observa gestos y objetos: una foto, una herramienta, un carné. Pide permiso para fotografiarlos. Suelen disparar recuerdos y ofrecen pruebas.
+Hay un repertorio de frases que sirve para cualquier libro: «una historia que te atrapará», «imprescindible», «un viaje», «no te dejará indiferente», «más necesario que nunca». Los borradores generados recurren a él con facilidad porque es lo frecuente en el género publicitario.
 
-### Grabar
+La prueba es la sustitución: si la frase puede anunciar otro libro sin cambiar nada, no dice nada de este. La cura es el detalle y la voz. En el caso de Mauro, el humor seco no se consigue pidiendo «hazlo gracioso», que suele dar chistes ajenos a él. Se consigue partiendo de frases suyas, con su permiso, y escribiendo alrededor.
 
-Pide permiso para grabar y respeta la negativa; en ese caso toma notas y anota que no hay grabación, así las citas textuales deben confirmarse. Prueba el equipo antes, busca un lugar silencioso, abre con fecha, lugar y participantes, y al terminar pregunta si hay algo que no hayas preguntado. Haz copias en lugares distintos pronto y guárdalas protegidas.
+### Promesas, cifras y urgencias
 
-### Transcribir
+Cuatro clases de afirmaciones exigen parar.
 
-Transcribe cuanto antes, mientras recuerdas. Decide un criterio: literal con muletillas, o ligeramente limpia sin cambiar palabras ni orden. Marca lo que no se entiende [inaudible 12:04], lo dudoso con signo y las pausas o risas si cambian el sentido. No corrijas el habla de la persona para hacerla más «culta» ni exageres su acento escribiendo mal las palabras. Numera las líneas o anota los minutos.
+**Superlativos y primicias:** «el mejor», «el primero», «el fenómeno». Sin prueba, fuera.
 
-### Separar vivencia y dato
+**Resultados prometidos:** en libros prácticos, «dormirás mejor en una semana» promete un efecto que el libro no puede garantizar y que en salud o dinero puede ser además problemático.
 
-Subraya en la transcripción lo comprobable: fechas, cifras, nombres, sucesos. Lo demás es experiencia, igual de valiosa y de otra naturaleza. «Echaron a cincuenta» es comprobable; «nos sentimos vendidos» es vivencia y no necesita prueba documental para ser cierta como sentimiento.
+**Cifras sociales:** «miles de lectores», «el más pedido». Solo con un dato que puedas mostrar.
 
-### Contrastar
+**Escasez y urgencia:** «últimas unidades», «solo hoy». Si no es cierto, es un engaño, y la normativa de publicidad y consumo de muchos países lo persigue; el detalle depende de la ley aplicable.
 
-Compara lo comprobable con prensa, registros de la empresa, actas, otras entrevistas. Cuando discrepen, no descartes a la persona: pregúntate por qué. Puede haber recordado el número de un turno y no de la fábrica, haber fundido dos despidos o tener razón y el documento estar mal. La discrepancia informa de cómo se recuerda.
+![Matriz que cruza si un mensaje promocional es atractivo con si es verificable, para descartar las promesas vistosas sin respaldo](../../../assets/diagramas/clases/33-13-2.svg)
 
-![Cuatro cuadrantes que cruzan si algo es comprobable y si coincide con documentos para decidir cómo escribirlo](../../../assets/diagramas/clases/33-13-3.svg)
+La matriz cruza atractivo y verificabilidad. Sostiene que el cuadrante peligroso es el de lo vistoso sin respaldo, porque pasa la prueba del gusto. No mide el atractivo, que sigue siendo una apreciación, y no basta para aprobar: una frase verdadera puede sugerir algo falso por omisión.
 
-La matriz cruza comprobación y coherencia. Sostiene que lo dañino sin apoyo no se publica. Deja de valer cuando la coherencia se confunde con verdad: un relato ensayado puede ser muy coherente e impreciso.
+### Citas y reseñas
 
-### Entrevistar sobre temas dolorosos
+Una reseña, un testimonio o una frase de alguien conocido entra en la campaña solo si existe, si la has visto en su origen, si la reproduces sin torcerla y si tienes permiso cuando haga falta. Recortar «no es la gran novela que promete, pero tiene momentos brillantes» hasta dejar «momentos brillantes» engaña aunque las palabras sean literales.
 
-Avisa de qué temas vienen, ofrece saltarlos y parar. No presiones por detalles que no necesitas. Ten a mano recursos de apoyo si la conversación remueve algo grave. No prometas resultados ni justicia. Cuando haya terceros implicados, especialmente acusados, contrasta con más cuidado y considera ofrecerles respuesta.
+Nunca generes opiniones de lectores, ni siquiera «de ejemplo» en un borrador, porque los ejemplos terminan publicados. No pidas a la herramienta reseñas para colgar en tiendas: las plataformas prohíben las reseñas falsas y, en muchos lugares, la ley también.
 
-### Anonimato
+### Segmentar sin abusar
 
-Si la persona pide anonimato, usa un seudónimo declarado y cambia detalles que la identifiquen sin alterar lo esencial, anunciándolo. Guarda la correspondencia aparte. El anonimato no autoriza a escribir lo que no se comprobó ni a dañar a otros sin base. Ten presente que en comunidades pequeñas es difícil ocultar identidades.
+**Segmentar** es enviar mensajes distintos a grupos distintos. Puede ser útil y respetuoso: quien pidió noticias de relato no quiere las de cocina.
 
-### Devolver y citar
+![Comparación entre adaptar mensajes por intereses declarados, por comportamiento registrado y por rasgos inferidos, según el riesgo para las personas](../../../assets/diagramas/clases/33-13-3.svg)
 
-Antes de publicar, envía a la persona las citas que usarás con su contexto, para que confirme la exactitud y las condiciones. Decide antes qué podrá cambiar: errores de hecho y expresiones que no quiso publicar, sí; tus conclusiones, no necesariamente. Cita con nombre o seudónimo, fecha y lugar de la entrevista, y en el archivo guarda la grabación con su signatura.
+La comparación ordena tres bases. Sostiene que cuanto más se supone sobre la persona, mayor es el riesgo de error, molestia e incumplimiento. No sustituye el análisis legal: incluso el interés declarado exige cumplir las condiciones en que se recogió.
 
-![Secuencia de seis pasos desde elegir a la persona entrevistada hasta verificar y devolver las citas](../../../assets/diagramas/clases/33-13-1.svg)
+Las normas de protección de datos, como el Reglamento general de la Unión Europea, parten de que los datos se tratan para finalidades determinadas y con una base legítima, y de que hay derechos como oponerse a la publicidad directa. Si la lista se recogió para avisar de presentaciones, usarla para inferir edades y perfiles es otra finalidad. Consulta lo que aplique.
 
-El flujo resume el ciclo. Sostiene que la preparación y la devolución ocupan tanto como la conversación. Deja de valer en entrevistas breves a portavoces, donde la devolución puede no existir por acuerdo previo; dilo entonces.
+Y no pegues en un servicio externo la lista de suscriptores, ni nombres, ni correos. Para redactar variantes por interés basta con describir el grupo.
 
-### Entrevistas por escrito o a distancia
+### La voz de quien firma
 
-Las preguntas por correo permiten pensar y dan respuestas cuidadas, pero menos espontáneas. Una videollamada facilita el acceso y exige el mismo consentimiento, además de saber dónde se guarda el archivo. Indica en el texto el medio empleado.
+Un correo firmado por Laura debe poder haberlo escrito Laura. Un texto en primera persona del autor no se publica sin que él lo apruebe; y si cuenta una vivencia suya, tiene que ser suya. «Lloré escribiendo este cuento», generado porque quedaba bien, es una mentira con su nombre.
 
-### La entrevista es una relación desigual
+El método: el borrador como material, cerrarlo y reescribir con las propias palabras, o editarlo frase a frase. Leer en voz alta delata lo ajeno.
 
-Quien entrevista pone el tema, decide cuánto dura, guarda la grabación y escoge qué frases saldrán. La persona entrevistada pone su memoria y su confianza. Reconocer esa desigualdad cambia la manera de actuar: explicas con claridad, no presionas, das opciones reales de decir que no y cumples lo acordado. No es un detalle de cortesía; es la base para que lo que te cuente sea fiable. Quien se siente utilizada responde lo mínimo o dice lo que cree que esperas.
+### Conversaciones automáticas y respuestas
 
-Luis lo descubre pronto. Su primera llamada empieza con una explicación apresurada de que su libro «va a demostrar» lo que la dirección hizo. Esteban contesta con monosílabos. En la segunda, Luis dice que quiere entender cómo se vivió el cierre y que no sabe todavía qué pasó. La conversación dura una hora y media.
+Si usas un asistente que responde a lectores, las personas deben saber que hablan con un sistema, obligación que además recoge la normativa europea para ciertos casos. Define qué no puede hacer (prometer envíos, devoluciones, fechas) y cómo pasa a una persona. Los comentarios negativos y las reclamaciones los contesta alguien.
 
-### Antes del primer contacto
+### El circuito
 
-El primer mensaje decide muchas cosas. Di quién eres, qué escribes, por qué te diriges a esa persona, qué le pedirías, cuánto duraría y que puede negarse sin problema. Ofrece un medio para preguntar. No adjuntes el guion entero ni prometas publicación, pago o justicia si no puedes cumplirlo. Un ejemplo inventado: «Preparo un libro sobre la fábrica de vidrio. Me dijeron que usted trabajó en el horno. Me gustaría conversar con usted una hora sobre su experiencia. Puede decidir no contestar a lo que prefiera. ¿Podríamos hablarlo?».
+![Secuencia de seis pasos: reunir los hechos del libro, definir público y objetivo, generar borradores, verificar promesas y datos, revisar la voz y publicar con registro](../../../assets/diagramas/clases/33-13-1.svg)
 
-Espera la respuesta sin insistir más de una vez. Una negativa es una respuesta válida, y a veces la misma persona vuelve cuando ha oído de otros que la conversación fue respetuosa.
+La secuencia une los pasos. Sostiene que la verificación y la voz van después de generar y antes de publicar, y que el registro cierra. No es una garantía de ventas ni de buen gusto, y en una respuesta urgente puede abreviarse, sin saltar nunca la verificación.
 
-### El guion como mapa y no como cuestionario
+### Registrar y aprender
 
-Un guion útil ocupa una hoja: un saludo, dos preguntas de calentamiento, tres o cuatro bloques temáticos con preguntas posibles y una pregunta de cierre. Marca cuáles son imprescindibles y cuáles puedes abandonar. Si la persona toca el tercer tema mientras respondes el primero, síguela y vuelve después. Lo que no funciona es leer la lista en orden mientras la persona intenta contar su historia.
+Para cada pieza: versión generada, cambios con motivo, quién aprobó, canal y fecha, y después lo que se observó. Cuidado al interpretar: si tras el boletín subieron las reservas, puede deberse también a la presentación de esa semana. Anota lo que coincidió en el tiempo.
 
-Para Cristales del Norte, Luis escribe cuatro bloques: llegada a la fábrica, un día de trabajo, cambios en los últimos años y el final. Las preguntas delicadas están al final de cada bloque, no al principio de la conversación.
+El registro permite además retirar rápido: si aparece un error, sabes en qué piezas está.
 
-### Preguntas que desbloquean la memoria
+### Sinopsis y texto de ventas no son lo mismo
 
-La memoria responde mal a las fechas y bien a las situaciones. En lugar de «¿en qué año pasó?», pregunta «¿qué estaba haciendo usted cuando se enteró?», «¿quién más estaba allí?», «¿era verano o invierno?», «¿antes o después de la boda de su hija?». Los anclajes personales y los objetos ayudan a ordenar, y las respuestas resultantes son más fáciles de contrastar. Las preguntas sobre lugares («¿por dónde entraba?, ¿dónde comían?») activan detalles que una pregunta general no alcanza.
+Una **sinopsis** informa de qué trata el libro; la que se envía a una editorial o a un distribuidor puede contar el final. Un **texto de ventas** invita a un lector a leer, y por eso elige, calla el desenlace y abre una pregunta. Si pides «un resumen atractivo», obtendrás una mezcla que no sirve del todo para ninguna de las dos cosas y que a menudo revela demasiado o inventa un conflicto más vistoso que el real.
 
-Muestra con cautela fotografías o documentos. Pueden ayudar a recordar y también sugerir: si enseñas un artículo que dice «avería», es probable que la persona repita «avería». Si vas a usarlos, hazlo después de recoger su relato libre y anótalo en la transcripción.
+Para el texto de ventas, da la situación de partida, lo que está en juego y el tono, y di expresamente qué no se revela. Comprueba después que el conflicto descrito sea el del libro. En una colección de relatos, la herramienta tiende a inventar un hilo común («vidas que se cruzan») porque los textos de ventas suelen tenerlo. Si los relatos no se cruzan, esa frase decepcionará a quien compró esperando que lo hicieran.
 
-### Seguir un hilo sin perder el tema
+### Adaptar a cada canal sin multiplicar errores
 
-Las respuestas abren caminos. Tres movimientos simples mantienen la conversación viva: pedir un ejemplo («¿recuerda un día en que pasara?»), pedir aclaración («¿qué quiere decir con que se notaba el ambiente?») y volver a una frase anterior («antes dijo que Pilar avisó; ¿qué avisó?»). Son preguntas que no empujan hacia ninguna conclusión y muestran que escuchaste.
+Una de las ayudas reales es convertir un texto aprobado en versiones más cortas o más largas: el asunto, la publicación, el pie de una imagen, el guion de treinta segundos. El riesgo es que en cada conversión se deslice un cambio: «el viernes» pasa a «este fin de semana», «entrada libre» a «gratis con consumición», «un cerrajero» a «los oficios perdidos».
 
-Evita encadenar varias preguntas en una. La persona contesta la última y pierdes las demás. Evita también asentir con entusiasmo cuando dice lo que te gusta y con frialdad cuando no: el gesto enseña qué respuesta esperas.
+Trata cada versión como un texto nuevo que se coteja con la ficha. Haz una tabla con las piezas en filas y los datos críticos en columnas (fecha, hora, lugar, precio, título, nombre) y revísala de una vez. Es el control más rápido que existe y el que evita los errores más embarazosos, los que mandan a la gente a una puerta cerrada.
 
-### Cuando aparecen contradicciones dentro de la entrevista
+### Traducir o localizar una campaña
 
-Una persona puede decir una cosa al principio y otra al final. No la interrumpas para atraparla. Apúntalo y, con delicadeza, vuelve más tarde: «antes me contó que el aviso llegó en otoño y ahora menciona la primavera; ¿puede ayudarme a ordenarlo?». Muchas veces hay dos hechos distintos, o la persona corrige sola. Si no lo hace, registra ambas versiones. La contradicción no anula el testimonio; indica que ese detalle pide contraste.
+Si la campaña va a otro país u otra variedad, no basta traducir. Cambian el precio, la fecha, las tiendas, las referencias y el tono que se considera cortés o exagerado. Todo lo dicho en la clase sobre traducción vale aquí, con la dificultad añadida de que el juego de palabras de un asunto casi nunca sobrevive. Se escribe de nuevo desde la intención, y lo aprueba alguien de esa variedad.
 
-### Entrevistas de grupo
+### Lo que entra por las respuestas de la gente
 
-A veces surge la ocasión de hablar con varias personas a la vez. Los recuerdos se activan unos a otros y aparecen detalles que nadie habría dicho solo. También se produce consenso: quien tiene más autoridad fija la versión y los demás asienten. Si haces una entrevista de grupo, identifica quién habla en la grabación, pide el consentimiento de cada persona y complétala con conversaciones individuales para recoger discrepancias.
+Las reseñas, comentarios y mensajes de lectores son material valioso y delicado. Puedes querer resumirlos para saber qué gusta. Antes de pegarlos en un servicio externo, quita nombres y datos identificables, comprueba que las condiciones del espacio lo permitan y recuerda que un resumen puede borrar la crítica minoritaria o inventar un consenso. Lee una muestra tú y contrasta. Y no conviertas una frase de un mensaje privado en reclamo sin pedir permiso a quien la escribió.
 
-### Lo que la persona no dice
+Un comentario puede contener además instrucciones dirigidas a un asistente automático. Si conectas un sistema que lee mensajes y actúa, trata todo lo que llega de fuera como material y nunca como orden, y no le des capacidad de enviar ni de borrar sin aprobación.
 
-El silencio, el cambio de tema y la frase «de eso mejor no» informan sin decir nada. No los interpretes como confirmación de tus sospechas. Pueden significar dolor, miedo, lealtad, una promesa o simple cansancio. Puedes anotar que no quiso hablar del asunto, sin añadir por qué. Y no escribas en tu libro «todos callaban porque sabían», que es una inferencia sin apoyo.
+### Imágenes y video para promocionar
 
-### Nombres de terceros
+Las piezas visuales generadas arrastran las cuestiones de la clase sobre portadas: defectos, derechos, parecidos, declaración. Añaden una: una imagen de personas leyendo felices o de una sala llena puede sugerir un público o un evento que no existió. Si es una ilustración, que se vea que lo es. No simules fotografías de presentaciones, firmas de libros ni lectores con el ejemplar en la mano. Las redes y los anunciantes tienen además sus propias reglas sobre contenido sintético, que cambian y hay que abrir antes de publicar.
 
-Las entrevistas nombran a compañeros, jefes y familiares que no consintieron nada. Recoge lo que digan, pero decide con cuidado qué publicas. Una acusación contra una persona identificable exige base independiente, oportunidad de respuesta y, muchas veces, asesoramiento. Si no puedes comprobarlo, no lo publiques como hecho. Puedes contar que hubo conflicto sin atribuir conductas a alguien concreto cuando el nombre no añade nada al argumento.
+### El volumen como tentación
 
-### Organizar muchas entrevistas
+Si producir cien publicaciones cuesta minutos, aparece la idea de publicarlas. Pero la atención de tus lectores no crece con tu capacidad de escribir. Más mensajes sin nada nuevo que decir cansan, aumentan las bajas y entierran el aviso que importaba. Decide el calendario por lo que tienes que contar: el anuncio, un fragmento autorizado, la presentación, una conversación con el autor. La herramienta puede ayudarte a preparar cada pieza, no a justificar su existencia.
 
-Con tres o más, lleva una tabla: código, persona (o seudónimo), fecha, lugar, medio, consentimiento y restricciones, duración, archivo y temas tratados. Relaciona cada afirmación comprobable con la entrevista y el minuto. Una segunda tabla, por tema, muestra quién habló de qué y dónde discrepan. Así puedes ver si tu relato depende de una sola voz.
+El volumen tiene además un coste de control. Cada pieza exige verificación y aprobación. Si no puedes revisarlas, no puedes publicarlas, y eso fija un límite sensato.
 
-Las claves que unen seudónimos y nombres van aparte, con acceso restringido. Decide cuándo se destruirán o qué archivo las recibirá si hubo consentimiento para depositarlas.
+### Correos: consentimiento, baja y frecuencia
 
-### Qué escribir y qué dejar fuera
+Un boletín funciona porque alguien pidió recibirlo. Antes de mejorar asuntos, comprueba lo básico: cómo se apuntó cada persona, qué se le dijo que recibiría, si puede darse de baja en un paso y si la baja se cumple. Una herramienta puede redactar un aviso de alta claro; no puede arreglar una lista reunida sin permiso, ni decirte qué exige tu país sin que lo compruebes.
 
-Una transcripción tiene mucho más material del que cabe en un libro. Escoge las frases que aporten algo que no puedas decir con tus palabras: una manera de decir, una experiencia concreta, un dato que solo la persona posee. Resume el resto con atribución. No mezcles frases de distintos momentos para crear una declaración más redonda, ni cortes una salvedad para que suene más tajante. Si reordenas para que se entienda, indícalo en tu nota de método.
+La frecuencia prometida también es un hecho que respetar. Si al apuntarse se habló de un correo al mes, una campaña de cinco en una semana rompe el trato aunque cada texto esté impecable. Anota en el registro a cuántas personas llegó cada envío y cuántas se dieron de baja, sin construir perfiles individuales que no necesitas.
 
-### La verificación posterior
+### Descripciones para tiendas y catálogos
 
-Haz una lista de todo lo comprobable de cada entrevista y ordénala por importancia. Para lo importante, busca documentos; para lo que solo recuerda una persona, busca otra que lo haya visto. Cuando no puedas comprobar, decide si lo incluyes atribuido o lo dejas fuera, y apunta el motivo. Esta verificación puede llevar más tiempo que la conversación y es lo que separa un libro de historia oral de una colección de anécdotas.
+La descripción de un libro en una tienda dura mucho más que un correo y alimenta buscadores, catálogos y bibliotecas. Un error allí se copia a otros sitios y cuesta retirarlo. Escríbela con la ficha delante, pon lo esencial en las primeras líneas y evita listas de términos de búsqueda disfrazadas de frases, que molestan al lector y pueden incumplir las normas de la tienda.
 
-### La relación después
+No pidas a la herramienta nombres de autores famosos para «parecerse a». Comparar tu libro con otro puede orientar si es cierto y discreto, pero usar nombres ajenos como anzuelo en metadatos suele estar restringido por las plataformas y confunde a quien busca. Comprueba las reglas vigentes de cada canal.
 
-Un libro tarda y la persona quiere saber qué pasó con lo que contó. Mantén un contacto mínimo y honesto: avisa si el proyecto se retrasa o se abandona, envía las citas cuando estén, comunica la publicación y ofrece un ejemplar si puedes. Si la persona cambia de opinión dentro de lo pactado, respétalo. El siguiente investigador que llame a esa puerta heredará tu comportamiento.
+### Medir lo que importa sin engañarse
 
-### Entrevistar a alguien con poder
+Antes de enviar, di qué observarás y qué harás según el resultado. Para una presentación: cuántas personas asistieron y, si preguntas a la entrada de forma voluntaria y anónima, cómo se enteraron. Para un boletín: clics en el enlace que anunciaste. Las aperturas de correo son una señal poco fiable, porque algunos programas cargan el contenido sin que nadie lea.
 
-No todas las personas entrevistadas son testigos vulnerables. Cuando hablas con quien dirigió la fábrica, con un portavoz o con un cargo público, la relación cambia: esa persona está preparada, tiene un interés claro en cómo quedará y puede contestar sin contestar. Lleva datos concretos con su origen y pregunta por ellos: «el acta de tal fecha menciona una caída de pedidos; ¿qué recuerda de esa decisión?». Si elude, repite con otras palabras una vez y anota la elusión. No conviertas la conversación en un interrogatorio hostil; las preguntas precisas y tranquilas obtienen más que el reproche.
+No compares campañas distintas como si fueran un experimento. Cambian el libro, la fecha, el público y mil cosas más. Lo que puedes construir con el tiempo es una memoria: qué hiciste, qué pasó alrededor y qué probarías otra vez. Esa memoria, escrita por personas, vale más que la seguridad con que una herramienta afirma qué funciona en el sector.
 
-Acordad de antemano las condiciones: qué se puede citar con nombre, qué va fuera de registro y qué significa esa expresión para cada uno. Las etiquetas «fuera de registro» o «sin atribuir» se entienden de maneras distintas, así que explícalas con palabras corrientes antes de empezar y anota lo acordado.
+### Cuando algo sale mal en público
 
-### El ambiente y la hora
+Un error publicado se corrige con rapidez y sin excusas largas. Di qué estaba mal, cuál es el dato correcto y, si afectó a alguien, qué harás. No atribuyas la culpa a la herramienta: la editorial publicó la pieza y responde por ella. Si el error fue una opinión atribuida a una persona, retírala, discúlpate con ella directamente y revisa cómo llegó a publicarse. Después cambia el proceso, por ejemplo exigiendo origen y permiso en la ficha para toda cita, porque pedir «más cuidado» no modifica nada.
 
-Dónde hablas influye en lo que se dice. En la casa de la persona, hay fotografías y objetos, y también interrupciones familiares. En una cafetería, el ruido estropea la grabación y la persona baja la voz al hablar de jefes. En la antigua zona de la fábrica, los recuerdos afloran y también la emoción. Ofrece opciones y deja que la persona elija. Si hay un tercero presente, anótalo, porque lo que se cuenta delante de un hijo puede no ser lo que se contaría a solas.
+### Fragmentos de la obra como material de campaña
 
-Evita horas de cansancio. Con personas mayores, una sesión corta y otra posterior suele ser mejor que una larga. Pregunta por el estado de la persona y ofrece agua y pausas.
+A menudo la mejor promoción de un libro es un trozo del libro. Elegirlo es un trabajo de lectura que conviene no delegar del todo. Un buen fragmento se entiende sin contexto, muestra la voz y no revela lo que el lector querrá descubrir. Una herramienta puede proponer candidatos si el autor autoriza que la obra se le entregue, y cada candidato se busca en el archivo para comprobar que existe tal cual, porque una frase ligeramente distinta atribuida al autor es una invención con su firma.
 
-### Cerrar bien la conversación
+Acuerda cuánto se publica y dónde. Si el libro incluye textos ajenos, como epígrafes o versos, no des por hecho que el permiso para el libro cubre la promoción. Y si el fragmento aparece en una imagen, repítelo como texto para quien usa lector de pantalla.
 
-Los últimos minutos importan. Pregunta «¿hay algo que no le he preguntado y que le gustaría contar?»; muchas veces aparece lo más valioso ahí, cuando ya no hay guion. Agradece, recuerda qué pasará ahora, qué plazo hay para revisar las citas y cómo contactarte. Pregunta si conoce a alguien más que pueda hablar y si quiere que menciones que te envió. Escribe al terminar tus impresiones: tono, temas evitados, cosas que dijo después de apagar la grabadora (que no puedes usar sin permiso), dudas que te surgieron.
+### Aliados: librerías, bibliotecas y mediadores
 
-### Revisar tu propio papel
+Buena parte de la difusión de un libro pequeño pasa por personas concretas. Un correo a una librera o a un club de lectura no es una plantilla con el nombre cambiado: dice por qué ese libro puede interesar a su gente. La herramienta puede ayudarte a ordenar la información práctica, como distribuidor, precio, formatos y disponibilidad. La razón por la que escribes a esa persona la pones tú, a partir de lo que sabes de ella, sin recopilar datos suyos que no te ha dado.
 
-Escucha una parte de tu grabación solo para oírte. ¿Cuánto hablaste tú? ¿Interrumpiste? ¿Sugeriste respuestas? ¿Rellenaste los silencios? ¿Reíste cuando no tocaba? Es incómodo y es la forma más rápida de mejorar. Luis descubre que en la primera entrevista habló casi la mitad del tiempo y que dos veces terminó la frase de Esteban. En la siguiente se propone contar hasta cinco antes de intervenir.
+Si ofreces ejemplares a cambio de opinión, dilo con claridad, no condiciones el sentido de la opinión y pide que la relación se indique cuando se publique. Las reglas sobre reseñas incentivadas cambian según la plataforma y el país; compruébalas antes.
 
-### Cuando la persona cambia lo dicho
+### El calendario como documento de trabajo
 
-Puede ocurrir que, al ver la cita, quiera modificarla. Distingue tres casos. Si corrige un error de hecho, agradece y actualiza, conservando constancia de ambas versiones. Si quiere quitar algo que le puede perjudicar, atiéndelo dentro de lo acordado. Si quiere cambiar una opinión porque ahora piensa distinto, puedes ofrecerle añadir su postura actual, pero no reescribir lo que dijo como si nunca lo hubiera dicho. Define de antemano la regla para no improvisarla en el momento de la tensión.
+Reúne en una sola tabla la fecha de cada pieza, su canal, su estado (borrador, verificada, aprobada, enviada), quién responde y de qué datos depende. Cuando un dato cambie, filtra por él y verás qué hay que rehacer. Este calendario y la ficha de hechos forman el sistema mínimo de una campaña: la ficha dice qué es cierto y el calendario dice dónde lo has dicho.
 
-### El material que nunca usarás
+Revisa la ficha cuando aparezca algo nuevo, como una reseña publicada o un premio. Añádelo con su fuente y la fecha, y solo entonces úsalo. Retira lo que caducó, por ejemplo un precio de lanzamiento, antes de reutilizar un texto antiguo, porque los borradores guardados son el lugar favorito de los datos vencidos.
 
-Al terminar el libro quedan horas de audio. Decide según lo pactado si se conservan, se entregan a un archivo, se devuelven o se eliminan. Si piensas depositarlas en una institución, necesitas un consentimiento específico para ello, distinto del que sirvió para escribir. Muchas grabaciones de valor se pierden en un cajón porque nadie pensó en ese paso.
+### Cuándo escribir sin herramienta
 
-### Escribir el testimonio sin traicionarlo
+Hay mensajes que conviene escribir a mano desde la primera palabra: una respuesta a una queja, el anuncio de una cancelación, una nota sobre el fallecimiento de alguien del equipo, la carta a una librera que te ayudó. El destinatario espera a una persona, y un texto correcto e intercambiable se nota. También cuando tienes clarísimo lo que quieres decir: pedir un borrador y corregirlo cuesta más que escribirlo y lo que sale se te parece menos.
 
-La manera de presentar una cita puede engrandecer o ridiculizar a quien habló. Reproducir cada vacilación por fidelidad puede hacer parecer torpe a una persona elocuente; limpiarlo todo puede borrar su voz. Elige un criterio y aplícalo por igual a todos los entrevistados, incluidos los que te caen mal. Un director cuyas respuestas aparecen pulidas y un obrero cuyas frases se transcriben con cada muletilla reciben un trato desigual que el lector percibe, aunque no lo nombre.
+### Lo que el autor debe saber
 
-Introduce la cita con el contexto que necesita: quién habla, desde qué posición y sobre qué momento. No pongas adjetivos que interpreten la intención («admitió», «reconoció», «confesó») cuando lo que hizo fue decir. «Dijo» es casi siempre suficiente y no prejuzga.
+Acuerda con el autor qué se dirá en su nombre, qué herramientas se usarán, qué fragmentos de su obra pueden entregarse a un servicio y quién contesta por él. Algunas personas no quieren que su texto pase por ninguna herramienta, ni siquiera para redactar publicidad, y pueden tenerlo pactado. Envíale las piezas con tiempo para responder. Si rechaza una frase, no la sustituyas por otra equivalente sin enseñársela.
 
-### Testimonios que no coinciden entre sí
+### Declaración y reglas de cada espacio
 
-Con varias voces aparecerán versiones distintas del mismo día. No las reduzcas a una media. Muestra la que coincide con documentos, explica cuál se apoya en quién y deja ver la que no se puede comprobar. A veces la discrepancia es el tema mismo: el cierre de la fábrica se recuerda de una manera en el horno y de otra en la oficina, porque cada quien vivió un cierre distinto. Contar eso es más honesto que presentar una sola explicación limpia.
-
-### Qué hacer con lo que escuchaste y no esperabas
-
-Las mejores entrevistas cambian la pregunta. Si Esteban cuenta que el problema fue un proveedor de arena que dejó de servir, no descartes el dato porque no encaja con tu hipótesis de la dirección. Apúntalo, busca si alguien más lo menciona y si hay documentos de compras. Cambiar la línea del libro por lo que dicen las fuentes es la razón por la que se hacen entrevistas; si nada puede cambiar tu idea, no necesitas entrevistar a nadie.
-
-### Ética de la escucha
-
-Algunas historias pesan. Si la persona se emociona, para la grabación si lo pide, o ofrece hacerlo sin que tenga que pedirlo. No consueles con promesas ni transformes la conversación en terapia, porque no es tu papel. Si percibes un riesgo serio para su salud o seguridad, busca ayuda adecuada. Y cuida también tu propio descanso: escuchar relatos de pérdida durante semanas tiene un coste que conviene prever.
-
-### Entrevistar en otra lengua o a través de intérprete
-
-Si la persona habla otra lengua, decide antes quién traducirá y explica a la persona que habrá un intérprete, quién es y qué hará. Un familiar que traduce puede suavizar o censurar, sin mala intención, lo que le incomoda. Pide al intérprete que traduzca todo, incluidas las dudas y las frases incompletas, y graba la conversación completa para que alguien pueda revisar después los pasajes delicados. En el libro, indica que la entrevista fue traducida y por quién, porque el lector está leyendo palabras mediadas.
-
-Algo parecido ocurre con el habla regional o la jerga del oficio. Pregunta el significado de las palabras que no conoces en el momento, con curiosidad y sin fingir que entiendes. Cada término explicado por la propia persona es un dato valioso para tu glosario y evita que traduzcas mal una expresión meses más tarde.
-
-### El registro de la entrevista
-
-Cada conversación merece una ficha breve que acompañe al audio: código, fecha, lugar, duración, medio, participantes, quién grabó, condiciones del consentimiento, temas tratados, personas mencionadas y dudas pendientes. Escríbela el mismo día. Dentro de unos meses no recordarás si aquella sala tenía eco o si el hijo estuvo presente en la segunda mitad, y ambas cosas pueden explicar por qué una respuesta suena distinta. Guarda la ficha junto al archivo y enlázala con tus notas por el mismo código, como haces con cualquier otra fuente del libro.
-
-### Cuándo no hacer la entrevista
-
-No toda pregunta justifica molestar a una persona. Si lo que buscas ya está documentado con detalle, si el relato que pedirías exige revivir algo muy doloroso sin aportar nada nuevo al libro o si no puedes garantizar el cuidado del material, es mejor no hacerla. También conviene desistir cuando la persona parece aceptar por compromiso, por ejemplo porque se lo pide un familiar tuyo o un antiguo superior. El consentimiento vale cuando negarse no tiene coste. Antes de cada solicitud, escribe en una línea qué aportaría esa conversación y qué le costaría a quien la concede; si no sale a favor, busca otra vía y anota la decisión en tu plan.
-
-### Revisar tus primeras entrevistas
-
-Después de las dos o tres primeras conversaciones, escucha la grabación con el guion delante y fíjate en ti, no solo en la otra persona. Cuenta cuántas veces interrumpiste, cuántas preguntas llevaban la respuesta dentro y cuántos silencios llenaste. Anota una sola cosa que cambiarás en la siguiente. También verás qué preguntas no produjeron nada y cuáles abrieron asuntos que no esperabas: ajusta el guion y registra el cambio, para que se entienda por qué las últimas entrevistas preguntan de otro modo.
-
-Este repaso no es un juicio sobre tu talento. Es la manera más directa de aprender un oficio que casi nadie domina a la primera, y protege a quienes entrevistas después.
-
-Comparte con la persona, cuando se haya acordado así, lo que vas a citar y en qué contexto. Ver su frase rodeada de tu texto puede revelar que se entiende algo distinto de lo que quiso decir. Corregirlo entonces es sencillo y protege la confianza que hizo posible la conversación.
-
-
-Si no vas a devolver nada antes de publicar, explícalo al pedir el consentimiento, para que la persona decida con esa información qué quiere contar.
+No todo texto promocional revisado exige declarar la herramienta, y algunas plataformas, anunciantes o comunidades pueden pedirlo, sobre todo en imágenes, audio o video sintéticos. Mira las condiciones del canal. Con tus lectores, decide una política y cúmplela.
 
 ## Ejemplo guiado
 
-Luis rehace su plan. Todo es inventado.
+### Caso 1: el boletín de Laura
 
-**Antes.** «¿Verdad que la dirección cerró la fábrica para ganar más en otro país?».
+Todo es ficticio.
 
-**Después.** «¿Cuándo empezó a notar que las cosas iban mal? ¿Qué cambió en su trabajo? ¿Qué se comentaba entonces sobre las causas?».
+**Paso 1: ficha.** Libro: once relatos sobre oficios de barrio. Detalles: un afilador, una mujer que cose dobladillos en la trastienda de una panadería, un cerrajero que no sabe mentir. Voz: seca, concreta, sin adjetivos de entusiasmo. Reseñas: ninguna todavía. Presentación el viernes en la librería.
 
-**Selección.** Elige a Carmen, del área de acabados; a Esteban, del horno; a Pilar, de oficina. Anota que todos contactaron por la misma asociación y busca un cuarto fuera de ella.
+**Paso 2: objetivo.** Que quienes reciben el boletín de la librería vayan a la presentación.
 
-**Consentimiento.** Formulario de una página con opciones: nombre, seudónimo, restricción de fragmentos.
+**Paso 3: borrador generado.**
 
-**Fragmento de transcripción anotada.**
+> Asunto: ¡El libro que te va a emocionar!
+> «Prepárate para un viaje inolvidable. Como ha dicho la crítica, "una joya imprescindible". ¡Plazas muy limitadas!»
 
-> [12:04] Esteban: Yo recuerdo que aquel invierno [hecho: comprobar año] se apagó un horno. Y eso aquí, apagar un horno, era como [pausa] era el final. Nos dijeron que era una avería.
+**Paso 4: verificar.**
 
-Notas: comprobar el año en prensa y registros; verificar la explicación de avería; la frase «era el final» es vivencia.
+| Fragmento | Problema | Cambio |
+| --- | --- | --- |
+| «te va a emocionar» | Promesa sobre el lector | Sustituir por un detalle |
+| «viaje inolvidable» | Genérico | Eliminar |
+| Cita de «la crítica» | No existe | Eliminar |
+| «Plazas muy limitadas» | La librería no ha fijado aforo | Eliminar |
 
-**Contraste.** La prensa fecha el apagado un año antes y menciona una avería. Un acta de la comisión habla de reducción de pedidos. Luis escribe: «Esteban recuerda que el horno se apagó el invierno anterior al cierre y que se explicó como avería; la prensa lo sitúa un año antes, y un acta menciona una caída de pedidos».
+**Paso 5: voz y versión final.**
 
-**Resultado.** La tesis de la dirección culpable se convierte en una pregunta abierta con varias piezas. Luis pedirá datos de pedidos y la versión de quien dirigía.
+> Asunto: Un cerrajero que no sabe mentir
+> «Mauro escribe sobre gente que arregla cosas en el barrio: un afilador, una costurera en la trastienda de una panadería, un cerrajero con un problema de sinceridad. Los presenta el viernes a las siete en la librería. Entrada libre».
 
-**Qué anota en la hoja de verificación.** El apagado del horno: recuerdo de Esteban, fecha discrepante con la prensa, pendiente de registros. La explicación de avería: repetida por prensa y testimonio, sin documento técnico. La caída de pedidos: un acta la menciona y ningún entrevistado la citó sin ser preguntado. Cada línea lleva el código de la entrevista y el minuto, y la columna de estado queda abierta en dos de las tres, para que no pasen a la maqueta como resueltas.
+Laura confirma hora y entrada con la librería antes de enviarlo.
 
-**La segunda sesión.** Luis vuelve con Carmen, del área de acabados. En la primera ella había hablado poco del final. Lleva una fotografía que ella misma le prestó y le pregunta quién es cada persona. Entre nombres y apodos aparece una reunión en el comedor que nadie había mencionado. Pregunta abierta: «¿Qué pasó en aquella reunión?». Carmen cuenta lo que oyó y aclara que no estuvo en la primera parte. Luis lo anota como testimonio parcial y se lo comenta a Pilar, que sí estuvo, sin repetirle la versión de Carmen antes de que cuente la suya.
+**Antes:** cuatro problemas en cuatro líneas, uno de ellos una cita fabricada. **Después:** un correo que solo puede anunciar este libro y en el que cada dato se puede comprobar.
 
-**El párrafo resultante.** «Carmen recuerda una reunión en el comedor poco antes del cierre, de la que solo presenció el final; Pilar, que afirma haber estado desde el principio, la sitúa en otro lugar de la fábrica». Dos voces, dos límites y ningún veredicto que no pueda sostener.
+### Caso 2: la segmentación descartada
 
-Segundo caso breve. Una entrevistada pide que no se publique una anécdota sobre un compañero fallecido. Luis la respeta y la retira, aunque esté en la grabación.
+Ficticio. La propuesta de correo para «mayores de cincuenta» partía de adivinar edades por el dominio y el nombre. Laura la rechaza: la suposición es poco fiable, la lista no se recogió para eso y el mensaje condescendiente molestaría. En su lugar añade al formulario de alta una casilla voluntaria sobre qué géneros interesan, con una explicación de para qué se usará, y enviará por interés declarado cuando haya respuestas.
+
+### Caso 3: el dato que cambió al adaptar
+
+Ficticio. Aprobado el correo, Laura pide tres versiones cortas. En una, la presentación pasa a ser «el viernes a las 19:30», en otra la librería aparece como «centro cultural» y la tercera dice que el autor «lleva años recorriendo barrios», algo que nadie había afirmado. Las tres suenan bien.
+
+Prepara la tabla de datos críticos y detecta la hora y el lugar de inmediato. La frase sobre el autor no estaba en ninguna columna: la encuentra al releer cada pieza preguntándose de dónde sale cada afirmación. Corrige las tres, añade a su tabla una columna «afirmaciones sobre la autoría» y anota el fallo en el registro.
+
+La semana siguiente, la librería adelanta la presentación media hora. Como el registro dice qué piezas llevan la hora y dónde se publicaron, Laura las corrige todas en una mañana y envía un aviso breve a quienes recibieron el correo original.
 
 ## Práctica
 
-**Materiales:** una persona que acepte conversar (puede ser un familiar), grabadora o móvil, formulario; tres a cuatro horas.
+### Taller: una campaña de una semana
 
-**Paso 1 (30 minutos).** Escribe objetivo, perfil y guion de ocho preguntas abiertas.
+**Materiales.** Un libro real propio o ficticio; herramienta generativa; ningún dato personal real.
 
-**Paso 2 (20 minutos).** Redacta el formulario de consentimiento y léelo en voz alta.
+**Tiempo.** Unas dos horas y media.
 
-**Paso 3 (30 a 45 minutos).** Entrevista, con permiso para grabar.
+1. **Ficha de hechos (30 min).**
+2. **Objetivo, público y canales (15 min).** Tres piezas: un correo, una publicación y un texto de cartel.
+3. **Generar (20 min).** Varias variantes por pieza; guarda todo.
+4. **Seleccionar (15 min).** Con cinco criterios escritos.
+5. **Verificar (25 min).** Cada afirmación contra la ficha.
+6. **Reescribir (30 min).** Hasta que suene a quien firma.
+7. **Registro y lectura ajena (15 min).** Otra persona dice qué promete cada pieza.
 
-**Paso 4 (60 minutos).** Transcribe cinco minutos.
+**Entregables.** `campana-revisada.md` con versiones generadas y finales, `ficha-hechos.md` y `registro-cambios.csv`.
 
-**Paso 5 (30 minutos).** Marca lo comprobable y contrasta tres datos.
+### Variante en pareja: el comprador escéptico
 
-**Paso 6 (15 minutos).** Envía las citas para confirmación o prepara el mensaje.
+Una persona lee las piezas finales haciendo de lectora que ya se ha sentido engañada otras veces. Ante cada frase pregunta «¿cómo lo sabes?» y «¿qué esperaría yo al comprar por esto?». La otra contesta con la ficha y el libro en la mano. Donde no haya respuesta, se corrige. Después intercambien los papeles con las piezas de la otra persona. Anoten qué frases resistieron las dos preguntas sin dificultad: suelen ser las que nombran algo concreto del libro, y conviene guardarlas como modelo de voz para la siguiente campaña.
 
-**Autorrevisión.** Escucha cinco minutos de tu grabación y cuenta cuántas preguntas fueron abiertas, cuántas cerradas y cuántas sugeridas. Anota además cuántas veces interrumpiste. Escribe una sola cosa que cambiarás en la próxima conversación.
+### Para una editorial: una política de una página
 
-**Entregables:** `entrevista.md` con guion, consentimiento (sin datos sensibles), transcripción anotada y verificaciones.
+Con lo practicado, redacta las reglas de la casa para textos promocionales. Qué puede entregarse a un servicio y qué no, en especial datos personales y obra inédita. Quién aprueba cada tipo de pieza. Qué afirmaciones necesitan fuente. Cómo se declaran las imágenes, el audio o el video sintéticos. Qué se hace si aparece un error. Escríbela con ejemplos de la propia casa, pruébala en la siguiente campaña y corrígela después. Una política que nadie ha usado todavía es solo una intención, y la primera urgencia mostrará dónde estaba incompleta.
 
 ## Ejercicios
 
-**Ejercicio 1.** Reescribe cinco preguntas cerradas como abiertas. Criterio: ninguna admite sí o no. Pista: empieza con cómo, qué recuerda, cuénteme.
+### 1. Prueba de sustitución
 
-**Ejercicio 2.** Detecta preguntas sugeridas en un guion. Criterio: propones versión neutra.
+Toma diez frases promocionales y di cuáles valdrían para otro libro.
 
-**Ejercicio 3.** Redacta un consentimiento de una página. Criterio: finalidad, usos, anonimato, retirada y contacto. Solución orientativa: frases cortas y opciones marcables.
+**Criterio de aceptación:** reescribes las intercambiables con un detalle propio. **Pista:** si no tienes detalles, vuelve a la ficha, no a la herramienta.
 
-**Ejercicio 4.** Transcribe dos minutos con marcas. Criterio: localizador y marcas de duda.
+### 2. Caza la promesa
 
-**Ejercicio 5.** Tu entrevistado dice una fecha que contradice un documento. Redacta el párrafo. Criterio: ambas versiones con origen.
+Marca en un texto de contracubierta lo que no podrías demostrar.
 
-**Ejercicio 6.** Simula la petición de retirada de un fragmento. Criterio: respuesta respetuosa y acción concreta.
+**Criterio:** cada marca con lo que haría falta para sostenerla. **Solución comentada:** los efectos sobre el lector son los más difíciles; se sustituyen por lo que el libro contiene.
+
+### 3. La cita recortada
+
+Escribe una opinión ficticia con reservas y tres recortes: uno honrado y dos engañosos.
+
+**Criterio:** explicas qué cambia cada recorte. **Pista:** compara lo que creería quien solo ve el recorte.
+
+### 4. Tres segmentos
+
+Diseña mensajes para tres grupos definidos por interés declarado.
+
+**Criterio:** ninguno infiere edad, origen o situación personal, y dices cómo se obtuvo el interés. **Pista:** revisa qué pasaría si la persona viera la regla que la puso en el grupo.
+
+### 5. Plan de retirada
+
+Supón que una pieza publicada tiene un dato falso. Escribe qué haces en la primera hora.
+
+**Criterio:** localizas las piezas, corriges, informas a quien corresponda y anotas la causa. **Solución comentada:** el registro es lo que permite hacerlo en una hora y no en un día.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Citas que confirman tu idea | Preguntas sugeridas | Abiertas y sin empujar |
-| Relatos calcados | Mismo círculo de contactos | Buscar posiciones distintas |
-| Sin permiso claro | Consentimiento verbal vago | Documentarlo |
-| Transcripción embellecida | Se corrige el habla | Criterio fiel |
-| Fechas sin contraste | Se confía en la memoria | Verificar lo comprobable |
-| Daño a terceros | Se publica acusación sin apoyo | Contrastar y ofrecer respuesta |
+| Textos que sirven para cualquier libro | Sin detalles en la entrada | Ficha con hechos concretos |
+| Citas o premios que no existen | La herramienta completa el género | Cotejar y prohibir inventar |
+| Urgencias falsas | Plantilla publicitaria | Afirmar solo aforos y plazos reales |
+| Voz del autor irreconocible | Publicar el borrador | Reescribir y pedir su aprobación |
+| Subir la lista de correos | Comodidad | Describir grupos sin datos personales |
+| «Este titular funciona» sin prueba | Creer la predicción | Comparar en envíos reales con prudencia |
+| Atribuir las ventas a una pieza | Coincidencia temporal | Anotar otros factores |
 
-El más grave es la cita cambiada: unir dos frases de momentos distintos o quitar una condición. Puede ser la diferencia entre lo que la persona piensa y lo contrario.
+El error más grave es publicar una opinión inventada. No es una exageración de estilo: es fabricar el testimonio de alguien, y destruye la confianza en todo lo demás que dice la editorial.
 
-El segundo es olvidar que la persona sigue viviendo en su comunidad. Lo que publicas la acompaña.
+El segundo es usar datos personales para lo que nadie consintió ni esperaba. Puede tener consecuencias legales y, antes que eso, hace que la persona se dé de baja y lo cuente.
+
+### La comprobación de última hora
+
+Antes de programar un envío, mándalo a tu propia dirección y ábrelo en el teléfono. Pulsa cada enlace, comprueba que lleva donde dice, lee el asunto cortado como lo verá quien tenga una pantalla pequeña y revisa que el enlace de baja funcione. Pide a una persona que no preparó la campaña que te diga, tras diez segundos, qué se anuncia, cuándo y dónde. Si falla en cualquiera de las tres, el problema no es de estilo. Revisa también qué pasará con los mensajes programados si cambian la fecha o se agota el libro: alguien debe poder detenerlos.
+
+### Lo que Laura cambia en su forma de trabajar
+
+Después de la semana, Laura deja de pedir textos a partir del título y empieza siempre por la ficha. Guarda en ella tres frases del autor que él aprobó como ejemplo de voz y una lista corta de palabras que la casa no usa. Pide menos variantes y las lee mejor. Cuando algo le parece brillante a la primera, lo somete a la prueba de sustitución antes de enseñarlo. No concluye que la herramienta venda ni deje de vender libros: con un envío y una presentación no puede saberlo. Concluye que le ahorra la página en blanco y que el resto del trabajo, saber qué es verdad y cómo quiere sonar, seguía siendo suyo.
 
 ## Autoevaluación
 
-1. ¿Por qué preparar la entrevista con documentos?
+**1. ¿Para qué sirve la ficha de hechos?**
 
 <details><summary>Respuesta</summary>
 
-Para preguntar mejor, anclar el relato y reconocer discrepancias.
+Para acotar lo que se puede afirmar, dar detalles concretos y tener contra qué cotejar cada texto.
 
 </details>
 
-2. ¿Qué es una pregunta sugerida?
+**2. ¿En qué consiste la prueba de sustitución?**
 
 <details><summary>Respuesta</summary>
 
-La que contiene o empuja la respuesta esperada.
+Ver si la frase anunciaría otro libro sin cambios. Si es así, es genérica.
 
 </details>
 
-3. ¿Qué debe incluir el consentimiento?
+**3. ¿Puede publicarse una cita «de ejemplo» generada?**
 
 <details><summary>Respuesta</summary>
 
-Finalidad, qué se graba, usos, identificación o anonimato, posibilidad de no contestar o retirarse y contacto.
+No. Las opiniones deben existir, comprobarse en su origen y usarse sin torcerlas.
 
 </details>
 
-4. ¿Cómo se marca lo que no se entiende?
+**4. ¿Qué diferencia segmentar por interés declarado de inferir rasgos?**
 
 <details><summary>Respuesta</summary>
 
-Con una indicación y el momento, sin adivinar.
+En el primero la persona dijo qué quiere; en el segundo se supone quién es, con más riesgo de error, molestia e incumplimiento.
 
 </details>
 
-5. ¿Qué haces con una discrepancia?
+**5. ¿Sirve preguntar a la herramienta qué titular rendirá más?**
 
 <details><summary>Respuesta</summary>
 
-Mostrar ambas, investigar por qué y no descartar a la persona.
+Su respuesta es una suposición. Para saberlo hay que probar con envíos reales y leer los resultados con prudencia.
 
 </details>
 
-6. ¿El anonimato permite publicar acusaciones sin apoyo?
+**6. El autor no ha dicho que llorara al escribir. ¿Se puede poner?**
 
 <details><summary>Respuesta</summary>
 
-No. Sigue haciendo falta base y cuidado con terceros.
+No. Un texto en su voz solo cuenta lo que es suyo y ha aprobado.
 
 </details>
 
-7. ¿Para qué devolver las citas?
+**7. ¿Qué debe saber quien conversa con un asistente de la editorial?**
 
 <details><summary>Respuesta</summary>
 
-Para confirmar exactitud y condiciones antes de publicar.
+Que habla con un sistema, qué puede resolver y cómo llegar a una persona.
 
 </details>
 
-8. ¿Qué se hace si no permite grabar?
+**8. ¿Por qué no basta que cada frase sea verdadera?**
 
 <details><summary>Respuesta</summary>
 
-Tomar notas, anotar que no hay audio y confirmar citas textuales.
+Porque el conjunto puede sugerir algo falso por omisión o por recorte.
 
 </details>
 
@@ -408,68 +430,69 @@ Tomar notas, anotar que no hay audio y confirmar citas textuales.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Consentimiento informado | informed consent | Acuerdo tras conocer finalidad y usos |
-| Guion | interview guide | Temas y preguntas preparadas |
-| Pregunta abierta | open question | La que deja contar |
-| Transcripción | transcript | Versión escrita del audio |
-| Seudónimo | pseudonym | Nombre sustituto declarado |
-| Sesgo de complacencia | acquiescence bias | Tendencia a dar la razón |
-| Testimonio | testimony | Relato de quien vivió |
-| Contraste | corroboration | Comparación con otras fuentes |
+| Texto de ventas | sales copy | Texto que busca que alguien compre o actúe. |
+| Ficha de hechos | fact sheet | Datos comprobados que se pueden afirmar. |
+| Llamada a la acción | call to action | Frase que indica qué hacer. |
+| Segmentación | segmentation | División de destinatarios para enviar mensajes distintos. |
+| Base legítima | lawful basis | Fundamento legal para tratar datos personales. |
+| Finalidad | purpose | Para qué se recogieron y se usan los datos. |
+| Prueba A/B | A/B test | Comparación de dos versiones con grupos distintos. |
+| Publicidad engañosa | misleading advertising | Mensaje que induce a error sobre lo que se ofrece. |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `entrevista.md` con guion, formulario de consentimiento y transcripción anotada con verificaciones.
+El artefacto es `campana-revisada.md`: una campaña breve con textos generados, revisados, corregidos y con registro de cambios.
 
 Lista de verificación:
 
-- El guion usa preguntas abiertas.
-- El consentimiento explica usos y opciones.
-- La transcripción tiene localizadores y marcas.
-- Los datos comprobables se contrastan.
-- Está previsto devolver las citas.
+- Ficha de hechos anterior a los borradores.
+- Versiones generadas conservadas.
+- Cada afirmación cotejada.
+- Sin citas, cifras ni urgencias sin respaldo.
+- Sin datos personales en la herramienta.
+- Aprobación de quien firma y registro de cambios con motivo.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Preguntas sugeridas y sin consentimiento. |
-| Suficiente | Guion, consentimiento y fragmento anotado. |
-| Sólido | Además, contraste, devolución y reflexión sobre quién falta. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Veracidad | Promesas sin respaldo | Todo cotejado | Revisa además lo que se sugiere por omisión |
+| Voz | Genérica | Con detalles del libro | Reconocible y aprobada |
+| Registro | Solo finales | Versiones y motivos | Permite retirar y aprender sin atribuir causas |
 
 ## Límites
 
-No es formación clínica ni legal. Entrevistar a menores, personas vulnerables o sobre traumas exige protocolos y asesoramiento específicos. Las leyes sobre datos, grabación y derechos varían; no es asesoría legal. La fábrica y las personas son inventadas.
+La clase no enseña estrategia de marketing, analítica ni publicidad de pago en profundidad. No ofrece datos sobre eficacia: cualquier cifra sobre aperturas o ventas debe venir de tus envíos o de una fuente con método visible. Las normas de protección de datos, consumo y publicidad varían por país y requieren asesoría en campañas reales.
 
-Si usas herramientas de transcripción con inteligencia artificial, revisa condiciones de privacidad, pide permiso antes de subir audio y coteja siempre; pueden inventar palabras. Ofrece versiones accesibles del consentimiento (lectura en voz alta, letra grande).
+En accesibilidad, añade texto alternativo a las imágenes, no pongas información solo dentro de ellas, usa asuntos claros y no abuses de símbolos que un lector de pantalla deletrea. En ética, cuida la representación de las personas en textos e imágenes y no explotes miedos o inseguridades para vender.
 
-### Preguntas frecuentes
+### ¿Debo avisar en el correo de que usé una herramienta?
 
-**¿Y si la persona se contradice entre la grabación y el correo posterior?** Registra ambas cosas con su fecha y pregúntale con calma. No elijas por tu cuenta la versión más conveniente; si no puedes aclararlo, escribe que ofreció dos respuestas distintas.
+Depende de la regla del canal y de tu política. Lo imprescindible es que nada engañe sobre quién escribe, quién opina y qué se ofrece.
 
-**¿Puedo entrevistar a un familiar?** Sí, con el mismo cuidado y consentimiento, sabiendo que la confianza hace que se digan cosas que quizá no quieran ver impresas. Devuelve las citas con especial atención.
+### ¿Y si el autor quiere un tono más exagerado?
 
-**¿Se paga a las personas entrevistadas?** Depende del acuerdo; si pagas, dilo.
-
-**¿Cuánto dura una entrevista?** Lo que soporte la persona; una hora suele ser razonable y se puede continuar otro día.
+Explica qué se puede sostener y propón intensidad por concreción. Las afirmaciones sin respaldo no se publican aunque las pida quien firma.
 
 ## Fuentes
 
-- Oral History Association, Best Practices. Qué respalda: consentimiento, grabación, seudónimos, restricciones y conservación. (oficial, consultada el 2026-12-26) https://oralhistory.org/best-practices/
-- Alessandro Portelli, The Death of Luigi Trastulli and Other Stories. Qué respalda: la interpretación de la memoria oral y sus desajustes. (sugerida, no consultada en esta versión)
-- Studs Terkel, Working. Qué respalda: un ejemplo de libro construido con entrevistas. (sugerida, no consultada en esta versión)
-- Code of ethics de la Society of Professional Journalists. Qué respalda: exactitud y respeto en la entrevista periodística. (sugerida, no consultada en esta versión)
-- Ley de protección de datos de tu país. Qué respalda: condiciones para tratar datos personales. (sugerida, no consultada en esta versión)
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: limitación de la finalidad, base legítima y derecho de oposición a la publicidad directa (sugerida, no consultada en esta versión).
+- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: que las personas deben saber que interactúan con un sistema y que existen obligaciones de marcado y etiquetado (oficial, consultada el 2026-12-26).
+- Directiva 2005/29/CE sobre prácticas comerciales desleales. Qué respalda: el marco europeo contra reclamos engañosos y falsas urgencias (sugerida, no consultada en esta versión).
+- Ann Handley, *Everybody Writes*. Qué respalda: la claridad y la voz en textos de comunicación (sugerida, no consultada en esta versión).
+- NIST, página oficial del *AI Risk Management Framework*. Qué respalda: valorar riesgos para las personas en cada uso (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Las entrevistas producen grabaciones y citas cuyo uso depende de permisos. La clase Derechos de uso de fuentes y archivos aclara qué puedes publicar. La Oratoria y entrevista del bloque de comunicación trata cómo dar entrevistas, y el Dossier de documentación integrará tus testimonios.
+La estrategia se desarrolla en Marketing del libro y comunidad, y los textos de catálogo en Sinopsis, texto de ventas y SEO. La verificación viene de Alucinaciones y fact-checking, y los datos, de Copyright, procedencia y privacidad.
+
+El siguiente paso es Agentes editoriales. Hasta ahora pedías una cosa y revisabas una respuesta. Un agente encadena pasos y puede actuar, así que habrá que decidir de antemano qué se le permite hacer y en qué puntos tiene que detenerse a esperar a una persona.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.12](../../33/12/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.14 →](../../33/14/README.md)**
+**[← Clase 33.12](../../33/12/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.14 →](../../33/14/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

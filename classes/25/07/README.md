@@ -1,440 +1,520 @@
 <div align="center">
 
-# 📗 Clase 25.07 — Jerarquías y estilos de párrafo
+# 📗 Clase 25.07 — Markdown
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 7 de 24**
+**Bloque 25 · Software y producción editorial · clase 7 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.06](../../25/06/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.08 →](../../25/08/README.md)**
+**[← Clase 25.06](../../25/06/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.08 →](../../25/08/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-En la parte sobre software aprendiste, con Word y estilos, que un estilo es un conjunto de atributos con nombre. En Tipografía para texto, títulos y notas armaste una hoja con la letra de cada elemento. En Retícula, mancha y márgenes fijaste la página y su ritmo vertical. Esta clase une las tres cosas: transforma las decisiones en un sistema que el programa puede aplicar, revisar y cambiar.
+Traes de las clases anteriores dos ideas: que los estilos declaran la función de cada párrafo, y que un formato abierto y legible protege tu trabajo. En «Obsidian» además escribiste notas en archivos que terminan en .md sin detenerte en sus reglas. Aquí las vas a entender.
 
-La idea central es separar dos preguntas. La primera es qué es este fragmento: un título de capítulo, una cita, un paso numerado. La segunda es cómo se ve. Los estilos responden la primera al asignar un nombre y la segunda en la definición de ese nombre. Cuando las separas, puedes cambiar el aspecto sin volver a identificar nada.
+Markdown es una notación para escribir texto con estructura usando signos corrientes del teclado. Un signo de almohadilla al comienzo de una línea dice «esto es un título»; un par de asteriscos dice «esto va enfatizado». El archivo sigue siendo texto plano: letras, números y signos, sin información oculta de formato. La creó John Gruber a principios de los años dos mil, pensando en que el texto marcado se pudiera leer cómodamente tal como está y convertirse en HTML.
 
-El caso conductor es el de Palmira Antivil, personaje inventado, que recibe el manuscrito de un manual de huerta escrito por cuatro personas. Cada una formateó a su gusto. Hay títulos en negrita de 14, otros en mayúsculas de 12, advertencias en rojo, sangrías hechas con la barra espaciadora y listas numeradas a mano. Tiene que maquetarlo y, en dos semanas, llegarán cambios.
+El caso conductor es ficticio. Baltasar Irigoyen escribe un manual corto sobre cómo cuidar instrumentos de cuerda. Trabaja en un ordenador antiguo, comparte borradores con un luthier que usa el teléfono y quiere publicar el resultado como página web y como PDF. Un procesador le complica las tres cosas. Probará a escribir el capítulo sobre cuerdas en Markdown.
 
-La evidencia es una **guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos**.
+Al terminar tendrás un capítulo breve con encabezados, listas, tabla y nota, convertido a otro formato y revisado.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al finalizar podrás:
 
-1. Definir una jerarquía de niveles que refleje la estructura del contenido.
-2. Distinguir estilos de párrafo de estilos de carácter y usar cada uno para lo suyo.
-3. Organizar estilos con herencia para que un cambio se propague de forma prevista.
-4. Configurar espacios, sangrías, saltos y reglas de conservación dentro del estilo.
-5. Limpiar un original formateado a mano sin perder cursivas ni distinciones de sentido.
-6. Documentar una guía de estilos que otra persona pueda aplicar.
-7. Explicar por qué los estilos son la base de la estructura en formatos digitales accesibles.
+1. Explicar qué es un lenguaje de marcas ligero y por qué separa el contenido del aspecto.
+2. Escribir encabezados, párrafos, énfasis, listas, citas, código, enlaces, imágenes y tablas con sintaxis correcta.
+3. Distinguir la sintaxis común de las extensiones propias de ciertas herramientas.
+4. Predecir qué hará un procesador con casos ambiguos, como saltos de línea o listas anidadas.
+5. Convertir un capítulo a HTML u otro formato y comprobar que la estructura llegó.
+6. Fijar un conjunto de convenciones para un proyecto de varios archivos.
+7. Decidir cuándo Markdown es adecuado para un libro y cuándo no.
 
 ## Por qué importa
 
-Una página permite ver qué importa más porque alguien lo decidió y lo aplicó con constancia. Si el nivel dos cambia de aspecto entre capítulos, la persona no sabe si bajó o subió en la estructura. En un manual, puede no darse cuenta de que una advertencia pertenece al paso anterior.
+El problema auténtico es la fragilidad del texto formateado. Copias un capítulo de un documento a una web y aparecen fuentes extrañas, espacios dobles y títulos que no son títulos. El origen suele estar en que la estructura y el aspecto viajan mezclados y cada programa los entiende a su modo.
 
-Los estilos tienen además un efecto de producción. Un sumario se genera solo si los títulos están marcados como títulos. La cornisa puede tomar el nombre del capítulo. La exportación a un libro electrónico produce encabezados que un lector de pantalla puede recorrer. Nada de eso funciona con un párrafo que solo «parece» un título.
+Markdown propone otra cosa: escribe solo la estructura, con marcas que tú mismo puedes ver, y deja el aspecto para después. Así nada queda escondido. Si una línea es un título, hay una almohadilla delante que lo demuestra. El precio es que no ves la página final mientras escribes y que algunas necesidades editoriales no caben en la notación básica.
 
 | Tema | Mecanismo | Por qué importa |
-| --- | --- | --- |
-| Jerarquía | Niveles ordenados y distinguibles | Permite entender y navegar |
-| Estilo de párrafo | Atributos aplicados al párrafo entero | Coherencia y cambios globales |
-| Estilo de carácter | Atributos aplicados a un fragmento | Conserva énfasis y funciones internas |
-| Herencia | Un estilo se basa en otro | Cambios controlados y menos repetición |
-| Estructura | El nombre declara la función | Sumarios, exportación y accesibilidad |
+|---|---|---|
+| Texto plano | Archivo sin formato oculto | Se abre con cualquier editor y dura |
+| Marcas | Signos que declaran la función | La estructura es visible y comprobable |
+| Procesador | Programa que interpreta las marcas | Dos procesadores pueden discrepar en los bordes |
+| Extensiones | Sintaxis añadida por una herramienta | Amplían el alcance y reducen portabilidad |
+| Estilo aparte | Plantilla u hoja de estilo | Un mismo texto puede verse de varias maneras |
+| Conversión | Traducción a HTML, PDF, EPUB | Permite una fuente y varias salidas |
 
 ## La idea, paso a paso
 
-### Jerarquía: primero es estructura
+### Qué es un lenguaje de marcas
 
-Jerarquizar es ordenar por dependencia: una parte contiene capítulos, un capítulo contiene secciones, una sección puede contener subsecciones. Antes de pensar en tamaños, escribe el esquema del libro como una lista sangrada. Si ahí hay un problema, el diseño no lo resolverá.
+Marcar un texto es añadirle señales que dicen qué es cada parte. Los correctores lo hacían a mano sobre el papel. Los lenguajes de marcas informáticos hacen lo mismo dentro del archivo. HTML es uno de ellos: rodea el texto con etiquetas entre ángulos. Es muy expresivo y bastante incómodo de escribir a mano.
 
-Problemas habituales del esquema: un nivel con un solo hijo, que suele indicar que sobra; un salto del nivel uno al tres; títulos del mismo nivel que no son del mismo tipo, como «Riego», «Cómo plantar ajos» y «Advertencia», o una profundidad de cinco niveles que nadie distinguirá. Son asuntos editoriales que se consultan con la autoría.
+Markdown es un lenguaje de marcas ligero: usa menos señales y más naturales. Muchas imitan costumbres antiguas del correo electrónico, como poner asteriscos para subrayar una palabra o el signo de mayor que para citar. Por eso un archivo sin convertir ya se lee con comodidad.
 
-Una pauta razonable para muchos libros es que tres niveles de títulos dentro del capítulo ya son bastantes. No es un límite legal: una obra de referencia puede necesitar más y entonces suele numerarlos para que la posición sea evidente.
+Un archivo Markdown no tiene aspecto propio. Cuando lo ves bonito en una aplicación, esa aplicación ha decidido la fuente, los tamaños y los colores. Otra aplicación decidirá otros. Esto desconcierta al principio y es justo la ventaja: el aspecto se puede cambiar sin tocar el texto.
 
-### Cómo se hace visible un nivel
+![Cinco pasos que muestran cómo un texto con marcas se guarda como texto plano, se interpreta, se convierte en estructura y recibe un estilo](../../../assets/diagramas/clases/25-07-1.svg)
 
-La vista ordena por señales: tamaño, peso, blanco, posición, caja, estilo y color. Cada nivel debe tener una combinación distinta y la diferencia debe ir en el sentido correcto: lo que manda no puede verse menos que lo que depende de ello.
+La secuencia de la figura separa las fases. Tú intervienes en la primera y, si quieres, en la última. El paso de interpretar es donde aparecen casi todas las sorpresas, porque depende de qué reglas siga el procesador. La figura simplifica: algunas herramientas saltan directamente de las marcas a un formato de salida sin que veas la estructura intermedia.
 
-El blanco es especialmente eficaz. Un título se entiende como comienzo de lo que sigue cuando tiene más espacio por encima que por debajo. Si los dos espacios son iguales, parece flotar entre dos bloques. Si hay más debajo, se pega al texto anterior.
+### Archivos, editores y codificación
 
-Un ejemplo con texto a 10,5 sobre 14: nivel uno, 16 puntos, redonda, dos líneas de aire antes; nivel dos, 11 puntos en seminegrita, una línea antes; nivel tres, 10,5 en cursiva, media línea antes. Se distinguen aislados. El contraejemplo: 16, 15 y 14 puntos, todos en negrita, con el mismo espacio. Solo se sabe el nivel comparando, y nadie lee así.
+Un archivo Markdown suele llevar la extensión .md. Puedes escribirlo con cualquier editor de texto plano. Los hay sencillos, incluidos en el sistema, y otros que colorean las marcas, muestran una vista previa al lado o permiten moverse por los encabezados. No necesitas ninguno en particular.
 
-### Estilos de párrafo y de carácter
+Guarda siempre en la codificación UTF-8, que representa tildes, eñes, signos de apertura de interrogación y rayas. Si al abrir un archivo ves signos extraños donde había una vocal acentuada, casi siempre alguien lo leyó o guardó con otra codificación. No lo corrijas a mano letra por letra: vuelve a abrirlo indicando la codificación correcta.
 
-Un **estilo de párrafo** se aplica al párrafo completo. Controla familia, cuerpo, interlineado, alineación, sangrías, espacios anterior y posterior, tabulaciones, partición, idioma y comportamiento en los saltos de página.
+Evita escribir Markdown en un procesador de texto que sustituye las comillas rectas por tipográficas, convierte guiones en rayas o pone mayúscula al empezar línea. Esas ayudas alteran las marcas, sobre todo dentro del código.
 
-Un **estilo de carácter** se aplica a un fragmento dentro del párrafo: una palabra extranjera, el título de un libro citado, el nombre de un botón, el término que se define. Solo debe declarar lo que cambia; todo lo demás lo hereda del párrafo. Así, «énfasis» funciona igual en el texto que en una nota: se vuelve cursivo sin cambiar de tamaño.
+### Párrafos y saltos de línea
 
-La tentación es dar formato directo: seleccionar y pulsar la cursiva. Se ve igual, pero el programa no sabe si es un énfasis, un título o un nombre científico. Si mañana la norma pide otra marca para uno de esos casos, habrá que revisar todas las cursivas a ojo. No hace falta un estilo por cada matiz; hace falta uno por cada función que puedas necesitar tratar distinto.
+Un párrafo es una o varias líneas seguidas. Se separa del siguiente con una línea en blanco. Esta es la regla que más sorprende: si pulsas la tecla de nueva línea una sola vez, al convertir las dos líneas se unen en un mismo párrafo.
 
-### Nombrar por función
+```markdown
+Las cuerdas envejecen aunque no se toquen.
+Conviene revisarlas cada cierto tiempo.
 
-«Negrita 12 rojo» describe un aspecto que puede cambiar. «Advertencia» describe una función que no cambia. Usa nombres de función: Capítulo, Sección, Texto, Texto primero, Cita, Lista numerada, Advertencia, Pie de foto. Agrupa o prefija para que se encuentren: «Título 1», «Título 2», «Lista, números», «Lista, viñetas».
+Este es otro párrafo.
+```
 
-Acuerda los nombres con quienes entregan originales. Si el procesador y el maquetador usan los mismos, la importación puede asignarlos automáticamente. Si no, habrá que hacer una correspondencia.
+Las dos primeras líneas forman un párrafo; la tercera frase, tras la línea en blanco, forma otro.
 
-### Herencia
+Cuando necesitas un salto sin cambiar de párrafo, como en un poema, la especificación CommonMark admite dos espacios al final de la línea o una barra invertida al final. Los dos espacios son invisibles y algunos editores los eliminan al guardar, así que la barra invertida es más segura donde el procesador la reconoce. Ciertas aplicaciones, además, tratan cualquier salto como salto real. Por eso un poema puede verse bien en tu editor de notas y quedar en una sola línea al publicarlo. Pruébalo en el destino.
 
-La mayoría de programas permiten **basar** un estilo en otro. El hijo copia los atributos del padre y solo declara las diferencias. Si cambias la familia en el padre, los hijos la cambian, salvo que hayan fijado la suya.
+### Encabezados
 
-![Niveles anidados que muestran un estilo base del que derivan el cuerpo de texto, sus variantes y finalmente los estilos de carácter](../../../assets/diagramas/clases/25-07-1.svg)
+Los encabezados se marcan con almohadillas, de una a seis, seguidas de un espacio. Cuantas más almohadillas, más profundo el nivel. Una almohadilla es el título principal; dos, una sección; tres, un apartado dentro de ella.
 
-La primera figura muestra la cadena desde un estilo base. La conclusión es que las decisiones comunes se toman una vez y las particulares quedan a la vista. Deja de valer cuando la cadena se alarga y cruza tipos distintos: si el título se basa en el texto, subir la sangría del texto sangrará los títulos sin que nadie lo haya querido. Los títulos suelen merecer su propia rama.
+```markdown
+## Las cuerdas
+### Cuándo cambiarlas
+### Cómo guardarlas
+```
 
-Antes de cambiar un padre, mira quiénes dependen de él. Y después del cambio revisa páginas con todos los tipos de elementos, no solo la que estabas mirando.
+Usa los niveles por su función, no por su tamaño. Si saltas del segundo al cuarto porque te gusta más la letra pequeña, rompes la jerarquía y el índice generado será confuso. Decide qué representa cada nivel en tu libro, por ejemplo el primero para el título del capítulo, y mantenlo en todos los archivos.
 
-Muchos programas permiten además definir el **estilo siguiente**: al terminar un título, el párrafo nuevo toma «Texto primero», y después «Texto». Ahorra clics y evita que el primer párrafo quede con sangría.
+Algunos procesadores permiten dar a un encabezado un identificador propio entre llaves para enlazarlo. Es una extensión. Otros generan el identificador automáticamente a partir del texto, con reglas que varían, así que un enlace interno puede funcionar en un sitio y no en otro.
 
-### Cuando la jerarquía se numera
+### Énfasis
 
-Numerar títulos añade una señal que no depende de la vista: «3.2.1» dice por sí solo que se trata del tercer nivel. Es habitual en manuales, normas internas y obras académicas, donde hay remisiones del tipo «véase 3.2». En narrativa y ensayo literario suele sobrar.
+Un asterisco o un guion bajo a cada lado produce cursiva; dos producen negrita. La recomendación práctica es usar asteriscos, porque los guiones bajos dentro de una palabra se interpretan de manera distinta y suelen aparecer en nombres de archivo y direcciones.
 
-Si numeras, hazlo con la numeración automática ligada a los estilos de título, de modo que insertar un apartado renumere los siguientes. Y comprueba las remisiones: un número escrito a mano en mitad de un párrafo no se enterará del cambio. La numeración tampoco arregla una estructura confusa. Si el lector necesita «4.3.2.1.5» para situarse, el libro pide reorganizarse.
+Recuerda que la marca expresa énfasis, y el resultado habitual es la cursiva. Pero en un libro la cursiva cumple otras funciones: títulos de obras, palabras extranjeras. Markdown básico no las distingue. Si necesitas separarlas, tendrás que usar una extensión que permita asignar clases, o aceptar que ambas salgan igual.
 
-### Los comienzos y finales de bloque
+Si quieres escribir un asterisco como asterisco, precédelo de una barra invertida. Lo mismo sirve para otras marcas: la almohadilla al principio de línea, el corchete o el guion que no quieres convertir en lista. A esto se le llama escapar un signo.
 
-Muchos problemas de jerarquía aparecen en las fronteras. Un título seguido inmediatamente de otro título suma dos espacios anteriores y deja un hueco exagerado. Una lista que termina antes de un párrafo sin separación parece continuar. Una cita en bloque seguida de la explicación del autor debe dejar claro dónde vuelve su voz.
+### Cómo lee un procesador: bloques y elementos en línea
 
-Se resuelven definiendo qué ocurre en cada combinación frecuente. Algunos programas permiten ajustar el espacio entre párrafos del mismo estilo de forma distinta al de estilos diferentes; otros obligan a crear una variante, como «Sección tras capítulo». Haz variantes solo para combinaciones que se repitan. La prueba consiste en poner juntas, en una página de ensayo, todas las parejas posibles de elementos y mirar. Es una página que nadie leerá y que evita muchos disgustos.
+Para predecir el resultado conviene imaginar que el programa lee en dos pasadas. Primero divide el archivo en bloques: este es un encabezado, este un párrafo, este una lista, este un bloque de código. Para decidirlo mira sobre todo cómo empiezan las líneas y dónde hay líneas en blanco. Después, dentro de cada bloque, busca los elementos en línea: énfasis, enlaces, fragmentos de código.
 
-### El estilo como acuerdo de trabajo
+Este orden explica muchos comportamientos. Un asterisco abierto en un párrafo y cerrado en el siguiente no produce cursiva, porque el énfasis no cruza de un bloque a otro. Si quieres enfatizar dos párrafos, marcas cada uno. Un guion al principio de línea puede convertir en lista lo que tú pensabas como inciso, porque la decisión sobre bloques se toma antes de entender la frase. Y dentro de un bloque de código nada se interpreta, porque el bloque ya quedó clasificado.
 
-En un equipo, los estilos son un contrato. La autoría puede entregar con un juego reducido: título de capítulo, dos niveles de subtítulo, texto, cita, lista, nota. La edición revisa que cada párrafo tenga el correcto. La maquetación define su aspecto. La corrección señala cuando algo está mal marcado, no solo mal escrito.
+El diálogo en español merece una advertencia. La raya de diálogo es un carácter distinto del guion del teclado. Si escribes las réplicas con la raya correcta, el procesador no las confunde con una lista. Si usas el guion corto seguido de espacio, obtendrás una lista de viñetas donde querías una conversación. Aprende cómo se escribe la raya en tu sistema, o configura el editor para insertarla, y revisa que no queden guiones sustitutos.
 
-Para que funcione, entrega una plantilla y una nota de media página con tres reglas, por ejemplo: no uses la barra espaciadora para sangrar; no des formato directo a los títulos; si no encuentras el estilo que necesitas, escribe un comentario. La tercera es la más importante, porque sin ella cada persona inventa su solución. Las notas largas con cuarenta instrucciones no se leen.
+Con los espacios pasa algo parecido. Varios espacios seguidos se reducen a uno al convertir a HTML, y cuatro espacios al comienzo de una línea pueden convertirla en un bloque de código según la sintaxis clásica. Quien sangra un párrafo con espacios, por costumbre de máquina de escribir, se encuentra de pronto con letra de ancho fijo. La sangría es asunto de la hoja de estilo, nunca del archivo.
 
-Al recibir los archivos, comprueba antes de editar. Un recorrido rápido por el esquema del documento muestra en segundos si los títulos están marcados. Corregirlo en ese momento cuesta minutos; hacerlo después de la maqueta cuesta una nueva ronda de pruebas.
+### Listas
 
-### Espacios, sangrías y saltos dentro del estilo
+Las listas sin orden empiezan cada elemento con un guion, un asterisco o un signo más, seguido de espacio. Las ordenadas empiezan con un número y un punto. Elige un signo y no lo cambies.
 
-Lo que muchas personas hacen con la tecla de retorno o la barra espaciadora tiene un lugar en la definición. La sangría de primera línea es un atributo. El blanco antes y después, otro. El comienzo de capítulo en página nueva o en página impar, otro.
+```markdown
+1. Afloja la cuerda.
+2. Retira la cuerda vieja.
+3. Limpia el puente:
+   - con un paño seco;
+   - sin productos abrasivos.
+```
 
-Las reglas de conservación evitan desastres sin tocar nada a mano. «Conservar con el siguiente» impide que un título quede solo al pie. «Mantener líneas juntas» evita que un párrafo breve o una advertencia se parta. El control de líneas viudas y huérfanas fija cuántas líneas como mínimo pueden quedar separadas. Úsalas con medida: si todo debe conservarse con todo, el programa producirá páginas medio vacías.
+Para anidar, sangra el elemento hijo lo suficiente como para alinearlo con el texto del padre. La cantidad exacta de espacios que se exige cambia según el procesador, y es una fuente frecuente de listas que salen planas. Usa espacios, no tabulaciones, y sangra de forma constante.
 
-### Listas, tablas y elementos especiales
+Un caso que engaña: una línea que empieza con un año seguido de punto, como «1998. Aquel invierno», puede convertirse en una lista que empieza en ese número. Se evita escapando el punto con una barra invertida.
 
-Las listas numeradas deben usar la numeración automática vinculada al estilo. Una numeración escrita a mano se rompe cuando se inserta un paso. Define si la lista reinicia en cada sección y comprueba las referencias del tipo «ver paso 4», que no se actualizan solas salvo que sean referencias cruzadas reales.
+### Citas y separadores
 
-Las tablas pueden tener estilos propios de tabla y celda, además de los de párrafo para su contenido. Marca la fila de encabezado como tal: permite que se repita si la tabla salta de página y, en formatos accesibles, que se anuncie qué es cada columna.
+Una cita en bloque se marca con el signo de mayor que al comienzo de cada línea, seguido de un espacio. Puede contener varios párrafos, poniendo el signo también en las líneas en blanco intermedias.
 
-Los recuadros y advertencias conviene definirlos como estilo, con su filete o fondo, y con la palabra que los identifica. Si la única señal es el color rojo, se perderá en una impresión en negro y para quien no distingue bien los colores.
+```markdown
+> La madera responde a la humedad antes de que tú la notes.
+>
+> — nota del luthier (ficticio)
+```
 
-### Coherencia y modificabilidad
+Tres o más guiones solos en una línea producen un separador horizontal, que puedes usar entre escenas. Cuidado: tres guiones justo debajo de una línea de texto, sin línea en blanco, convierten esa línea en un encabezado, según una forma antigua de marcar títulos. Deja siempre una línea en blanco antes del separador. Y ten presente que un separador visual no dice nada a quien lee con lector de pantalla si la herramienta de salida lo omite; comprueba cómo se traduce.
 
-![Comparación entre aplicar atributos sueltos en cada párrafo y asignar estilos con nombre según su función](../../../assets/diagramas/clases/25-07-2.svg)
+### Código
 
-La comparación expone el costo diferido del formato manual: no se nota hasta que hay que cambiar. La conclusión es que los estilos se rentabilizan con la primera corrección global. No valen como garantía: un documento puede tener estilos y estar lleno de excepciones locales encima. Muchos programas señalan esas **sobrescrituras** con una marca; revísalas y decide si sobran o si revelan un estilo que falta.
+Para mostrar texto tal cual, sin que se interpreten sus marcas, rodéalo con acentos graves. Uno a cada lado si va dentro de la línea; tres en líneas propias, antes y después, si es un bloque. Puedes indicar el lenguaje junto a los tres primeros para que se coloree.
 
-El ejemplo típico es cambiar el cuerpo de todos los subtítulos. Con estilos, se modifica un número. Sin ellos, hay que buscar cada uno y confiar en no olvidar ninguno. Y después del ajuste, vigila la paginación: un cambio de medio punto puede mover saltos, sumario y referencias.
+En un libro que no habla de programación lo usarás poco. Aun así es la manera de enseñar la propia sintaxis, y evita que un nombre de archivo con guiones bajos aparezca medio en cursiva.
 
-### Sumarios, cornisas y referencias
+### Enlaces e imágenes
 
-Un sumario automático recoge los párrafos con ciertos estilos y sus páginas. Por eso un título sin estilo desaparece del índice, y un párrafo de texto con estilo de título aparece donde no debe. Revisar el sumario es una forma rápida de auditar la estructura. Las cornisas variables y las referencias cruzadas funcionan por el mismo principio. Actualízalos al final y vuelve a revisarlos.
+Un enlace en línea se escribe con el texto visible entre corchetes y la dirección entre paréntesis, pegados. Existe además la forma por referencia, que deja el texto limpio y reúne las direcciones abajo. La imagen se escribe igual que el enlace pero con un signo de admiración delante, y el texto entre corchetes pasa a ser el texto alternativo.
 
-### Estructura para la publicación digital y la accesibilidad
+```markdown
+Consulta la guía de [CommonMark][spec] antes de dudar.
 
-En un libro electrónico, el estilo se traduce, si la exportación está bien configurada, en marcas de estructura y reglas de presentación. En HTML, un título de nivel dos es un encabezado de nivel dos; un párrafo grande y en negrita sigue siendo un párrafo. Las tecnologías de apoyo permiten saltar de encabezado en encabezado solo si existen.
+![Puente de un violín visto de frente, con las cuatro cuerdas][puente]
 
-Por eso, muchos programas permiten asociar a cada estilo una etiqueta de exportación. Define la correspondencia: Capítulo a encabezado de nivel uno, Sección a nivel dos, Cita a cita en bloque, Lista a lista. El aspecto lo decidirá la hoja de estilos del libro digital y, en parte, la persona lectora. Lo estudiarás en la parte sobre publicación digital, EPUB y accesibilidad.
+[spec]: https://commonmark.org
+[puente]: imagenes/puente.jpg
+```
 
-### Limpiar un original ajeno
+El texto de un enlace debe decir adónde lleva. «Aquí» no sirve a quien salta de enlace en enlace con un lector de pantalla. El texto alternativo de una imagen describe lo que la imagen aporta, no su nombre de archivo. Si es puramente decorativa, su descripción puede ir vacía.
 
-![Secuencia de seis pasos para convertir un documento formateado a mano en uno estructurado con estilos sin perder información](../../../assets/diagramas/clases/25-07-3.svg)
+La imagen no se guarda dentro del archivo: solo se indica su ruta. Si mueves la carpeta de imágenes, se rompe. Usa rutas relativas al archivo, nombres sin espacios ni tildes y mantén texto e imágenes en la misma carpeta del proyecto.
 
-La secuencia protege la información antes de ordenar. La conclusión es que no se debe «borrar todo el formato» de entrada, porque con él desaparecen cursivas, superíndices o distinciones que significaban algo. El esquema deja de bastar si el documento tiene tablas complejas, ecuaciones o control de cambios pendiente; resuélvelos aparte y antes.
+### Tablas
 
-La búsqueda y sustitución por atributos ayuda: puedes buscar todo lo que esté en cursiva y aplicarle el estilo «énfasis» de una vez. Activa la visualización de caracteres ocultos para ver dobles retornos, tabulaciones y espacios repetidos. Haz cada sustitución global sobre una copia y comprueba cuántos cambios informa; una cifra inesperada es una alarma.
+Las tablas no estaban en la sintaxis original. Son una extensión muy difundida: las reconocen muchos procesadores, pero no todos. Se dibujan con barras verticales y una línea de guiones bajo el encabezado. Los dos puntos en esa línea indican la alineación.
 
-### Cuántos estilos
+```markdown
+| Cuerda | Grosor relativo | Revisión |
+|:-------|:---------------:|---------:|
+| Mi     | fina            | mensual  |
+| Sol    | gruesa          | trimestral |
+```
 
-Tan pocos como permita la estructura y tantos como funciones reales haya. Cinco estilos no alcanzan para un manual con pasos, advertencias, tablas y glosario. Sesenta, con nombres como «Texto 2 bis», indican que cada excepción se convirtió en estilo. Revisa periódicamente cuáles no se usan y cuáles son idénticos.
+No hace falta que las columnas queden perfectamente alineadas en el archivo, aunque ayuda a leerlo. Los límites son claros: en esta forma básica no hay celdas combinadas, ni varios párrafos en una celda. Si tu libro tiene tablas complejas, necesitarás otra sintaxis que ofrezca tu conversor, escribir la tabla en HTML o prepararla aparte.
 
-### Estilos de objeto, de tabla y páginas tipo
+### Notas al pie y metadatos
 
-Los programas de maquetación extienden la misma idea a otros elementos. Un **estilo de objeto** fija cómo se comporta un marco: su filete, su fondo, su margen interior, cómo lo rodea el texto. Un **estilo de tabla** reúne líneas y rellenos, y un estilo de celda, la alineación y el aire de cada casilla. Una **página maestra** o página tipo contiene lo que se repite en muchas páginas: folio, cornisa, posición de la mancha.
+Las notas al pie son otra extensión. La forma habitual coloca una llamada entre corchetes con un acento circunflejo y define la nota en cualquier parte del archivo.
 
-La lógica no cambia: se define una vez, se aplica muchas y se corrige en un solo lugar. En el manual de huerta, el recuadro de advertencia puede combinar un estilo de objeto para el marco y un estilo de párrafo para su texto. Si las fotografías llevan todas el mismo margen respecto al pie, eso también es un estilo y no una medida que alguien recuerda.
+```markdown
+Las cuerdas de tripa siguen usándose en ciertos repertorios.[^tripa]
 
-Conviene no confundir niveles. La página maestra no decide la jerarquía del texto, y el estilo de párrafo no debería simular la posición de un folio a fuerza de saltos de línea. Cada herramienta tiene su trabajo, y una maqueta ordenada se reconoce porque al preguntar dónde se cambia algo hay una sola respuesta.
+[^tripa]: Nota ficticia: el luthier las recomienda solo con control de humedad.
+```
 
-### Versiones y cambios tardíos
+El nombre de la nota no es el número que verá el lector; el procesador numera al convertir. Usa nombres descriptivos para no duplicar llamadas al unir capítulos, porque dos archivos con una nota llamada «1» chocan.
 
-El libro real cambia mientras se maqueta. Llega una sección nueva, desaparece otra, la autoría reordena capítulos. Con un sistema de estilos, lo nuevo entra ya formateado si viene marcado; sin él, cada añadido trae su propio aspecto.
+Muchos conversores leen además un bloque de metadatos al comienzo del archivo, entre líneas de tres guiones, con datos como título, autor e idioma. No forma parte del núcleo de Markdown. Cuando la herramienta no lo reconoce, puede mostrarlo como texto o como separadores extraños.
 
-Guarda una copia del archivo antes de cada cambio grande y anota en un registro breve qué se modificó: «cuerpo de Sección de 14 a 13,5; motivo, dos títulos pasaban a tres líneas». Después de modificar, repite la comprobación de sumario, referencias, saltos y páginas enfrentadas. Si el cambio llegó con las pruebas ya revisadas, avisa a quien corrigió que la paginación se movió, porque sus anotaciones de página dejarán de coincidir. Es un detalle de coordinación que ahorra confusiones caras.
+### Variantes: qué es común y qué no
 
-También conviene decidir qué no se cambia. Si el índice alfabético ya está hecho sobre páginas definitivas, un ajuste de medio punto puede invalidarlo. En esa fase, una mejora menor de diseño suele esperar a la siguiente edición; anótala para no perderla.
+La descripción original de Markdown dejaba casos sin definir, y cada programa los resolvió a su manera. Para corregirlo nació CommonMark, una especificación detallada con ejemplos de prueba. Sobre ella, la plataforma GitHub documentó su propia variante, que añade tablas, listas de tareas y tachado. Pandoc, que verás en la clase siguiente, tiene un Markdown muy ampliado.
+
+![Cuatro capas anidadas desde la sintaxis común hasta las invenciones de una sola aplicación, con portabilidad decreciente](../../../assets/diagramas/clases/25-07-2.svg)
+
+La figura sirve para decidir cuánto arriesgar. Cuanto más al centro trabajes, en el núcleo común, más fácil será mover el texto. Cada capa que añades te da posibilidades y te ata un poco. Las capas son orientativas: no hay una frontera oficial entre ellas, y una extensión puede estar tan difundida que en tu flujo no suponga ningún problema.
+
+La consecuencia práctica es declarar qué variante usa tu proyecto y con qué herramienta lo conviertes. Con eso, «funciona» deja de ser una impresión.
+
+### Un libro en varios archivos
+
+Para un libro conviene un archivo por capítulo. Los capítulos se abren rápido, se pueden repartir, el historial de cada uno se entiende y reordenarlos es renombrar o cambiar una lista. A cambio, necesitas una forma de unirlos al final. Unas herramientas aceptan varios archivos de entrada en el orden en que los nombres; otras leen un archivo de índice; en el peor caso los juntas con una instrucción del sistema. En la clase siguiente verás cómo hacerlo con un conversor.
+
+Al unir aparecen problemas que no existían por separado. Dos capítulos con un apartado llamado «Materiales» pueden generar el mismo identificador de ancla, y el enlace lleva siempre al primero. Dos notas con el mismo nombre chocan. Un capítulo que no termina en línea en blanco puede pegarse con el título del siguiente. Los tres fallos se previenen con reglas simples: nombres de nota que incluyan el capítulo, identificadores explícitos cuando haya títulos repetidos y una línea en blanco al final de cada archivo.
+
+Las imágenes exigen decidir una sola carpeta y nombres que no colisionen, por ejemplo con el número de capítulo delante. Y si el libro tiene material preliminar, como portadilla o página de derechos, dale archivos propios. Así el orden del libro queda descrito por una lista que cualquiera puede leer.
+
+### Comentarios y notas de trabajo
+
+La sintaxis común no tiene comentarios propios. Algunas personas usan comentarios de HTML, que no se muestran en la salida web pero siguen dentro del archivo y podrían aparecer al convertir a otros formatos o viajar a quien reciba el original. No escribas allí nada que no quieras que otro lea. Una alternativa más visible es marcar las dudas con una palabra convenida entre corchetes, como PENDIENTE, y buscarla antes de cada entrega. Es tosca y muy eficaz, porque una duda visible molesta hasta que se resuelve.
+
+Lo mismo vale para las versiones tachadas y los párrafos descartados. No los dejes dentro del capítulo «por si acaso»: guárdalos en un archivo aparte o confía en el control de versiones. Un archivo que mezcla libro y sobras acaba publicando sobras.
+
+### El aspecto se define en otro sitio
+
+Si en el archivo no se dice la fuente ni el tamaño, ¿quién lo dice? La salida. Para HTML y EPUB, una hoja de estilo en CSS. Para un documento de procesador, una plantilla con estilos definidos. Para PDF, un sistema de composición o una hoja de estilo, según la herramienta.
+
+Esto invierte la costumbre. No centras un título pulsando un botón: decides que los títulos de capítulo se centran y lo escribes en la hoja de estilo. Si un solo título debe ser distinto, tendrás que darle una clase, y ahí vuelves a las extensiones. Pregúntate antes si de verdad debe ser distinto.
+
+![Dos columnas que comparan escribir viendo las marcas con escribir en un procesador visual, con lo que cada uno hace fácil](../../../assets/diagramas/clases/25-07-3.svg)
+
+La comparación no dice que un método sea mejor. El editor visual también puede usarse con estilos disciplinados, como viste en clases anteriores. La diferencia es cuál de las dos cosas queda a la vista por defecto, y por tanto qué errores cometerás con más facilidad.
+
+### Convenciones para un libro
+
+Un libro es muchos archivos y muchos meses. Sin acuerdos, cada capítulo sale distinto. Escribe una hoja corta con las decisiones: un archivo por capítulo, numerado con dos cifras para que se ordenen; primer nivel para el título del capítulo; asteriscos para énfasis; guion para listas; qué signo separa escenas; dónde van las imágenes; cómo se nombran las notas; qué variante y qué conversor.
+
+Añade las normas tipográficas del español que no dependen de Markdown: comillas angulares o inglesas, raya de diálogo, espacios. La notación no las aplica por ti. Algunos conversores transforman comillas rectas y guiones dobles en signos tipográficos, con criterios pensados a veces para el inglés. Si escribes directamente los caracteres que quieres, no dependes de esa transformación.
+
+Una costumbre útil para textos que vas a revisar con control de versiones es poner cada frase en su propia línea. Como las líneas seguidas se unen al convertir, el resultado no cambia, y las diferencias entre versiones se leen mucho mejor.
+
+### Cuándo conviene y cuándo no
+
+Conviene para textos con estructura clara y diseño moderado: manuales, ensayos, documentación, novelas sin maquetación especial, contenidos que van a la web. Conviene cuando quieres una sola fuente y varias salidas.
+
+No conviene, o no basta, para libros donde el diseño es parte del contenido, como álbumes ilustrados, poesía visual, libros de texto con cajas y márgenes activos o tablas muy complejas. Tampoco si tu corrector trabaja solo en un procesador y no quiere aprender otra cosa: puedes escribir en Markdown y convertir para él, pero la vuelta de sus cambios tendrá un coste.
+
+### Revisar un archivo antes de darlo por bueno
+
+Como las marcas son texto, se pueden revisar de forma sistemática. Antes de entregar o convertir, recorre el archivo con cuatro miradas. La primera sigue solo los encabezados: léelos en orden y comprueba que forman el índice que esperas, sin niveles saltados ni dos títulos idénticos. La segunda busca marcas sin cerrar, como un asterisco suelto o un bloque de código al que le falta el cierre, porque este último se traga todo lo que viene detrás y es el fallo más aparatoso.
+
+La tercera comprueba las referencias: cada nota llamada tiene su definición, cada enlace por referencia tiene su dirección y cada ruta de imagen apunta a un archivo que existe. La cuarta es de lectura, con la vista convertida y no con la fuente, buscando lo que el ojo no ve en las marcas: espacios antes de un signo, comillas que no casan, palabras repetidas.
+
+Hay programas que revisan el estilo de las marcas y avisan de irregularidades, por ejemplo sangrías inconsistentes o líneas en blanco que faltan. Pueden ahorrar tiempo en proyectos largos. Sus reglas son preferencias configurables, no la verdad sobre Markdown, así que desactiva las que contradigan tus convenciones en lugar de cambiar el libro para contentar a la herramienta. Y recuerda que ninguna de ellas lee el sentido: un archivo impecable puede tener un capítulo equivocado.
 
 ## Ejemplo guiado
 
-El caso es ficticio. Palmira trabaja en el manual «Huerta en patio chico».
+El texto de este apartado es ficticio.
 
-**Antes.** Un fragmento del original:
+### Del borrador pegado al capítulo limpio
 
-> SEMBRAR EL AJO
-> Elija dientes firmes. No use los que estén blandos.
-> OJO: no regar en exceso el primer mes!!
-> 1) separar los dientes 2) enterrar con la punta arriba 3) cubrir
+Baltasar tiene este borrador, copiado de un mensaje:
 
-El título está en mayúsculas escritas así, la advertencia en rojo, los pasos en una sola línea y las sangrías hechas con espacios.
+```text
+CAMBIAR LAS CUERDAS
+Antes de empezar lava tus manos.
+Necesitas: un paño, el juego nuevo y un afinador.
+1998. Ese año aprendí a no soltar todas a la vez.
+*Importante* no uses alicates sobre el puente
+```
 
-**Paso 1: copia e inventario.** Guarda el original con fecha. Anota: títulos de tres niveles, texto, advertencias, pasos, nombres científicos en cursiva, tablas de siembra y pies.
+Tiene cuatro problemas: el título está en mayúsculas sin marca, las líneas se unirán en un párrafo, la enumeración va dentro de una frase y la línea del año se convertiría en lista. Lo reescribe así:
 
-**Paso 2: esquema.** Capítulo «Hortalizas de bulbo»; sección «Ajo»; subsecciones «Cuándo», «Cómo sembrar», «Cuidados». Descubre que un autor puso «Ajo» como capítulo y lo consulta.
+```markdown
+## Cambiar las cuerdas
 
-**Paso 3: definir estilos.**
+Antes de empezar, lávate las manos.
 
-| Estilo | Basado en | Parámetros principales | Siguiente |
-| --- | --- | --- | --- |
-| Base | — | Familia de texto, idioma español | — |
-| Texto | Base | 10,5/14, justificado, sangría | Texto |
-| Texto primero | Texto | Sin sangría | Texto |
-| Capítulo | Base | 20/28, página nueva | Texto primero |
-| Sección | Base | 14/14, 28 antes y 14 después, conservar con siguiente | Texto primero |
-| Subsección | Base | 10,5/14 seminegrita, 14 antes, conservar con siguiente | Texto primero |
-| Paso | Texto | Numeración automática, sin justificar | Paso |
-| Advertencia | Texto | Filete lateral, líneas juntas | Texto primero |
-| Científico (carácter) | — | Cursiva | — |
-| Atención (carácter) | — | Seminegrita | — |
+Necesitas:
 
-Comprueba el ritmo: la sección usa 28 de espacio, 14 de su línea y 14 después, que suman cuatro líneas de 14.
+- un paño seco;
+- el juego de cuerdas nuevo;
+- un afinador.
 
-**Paso 4: aplicar.** Primero los títulos, luego bloques especiales y al final el texto. Las cursivas pasan a «Científico» antes de limpiar.
+1998\. Ese año aprendí a no soltar todas las cuerdas a la vez.
 
-**Después:**
+**Importante:** no uses alicates sobre el puente.
 
-> Sembrar el ajo
-> Elija dientes firmes y descarte los blandos.
-> Atención: no riegue en exceso durante el primer mes.
-> 1. Separe los dientes. 2. Entiérrelos con la punta hacia arriba. 3. Cúbralos.
+### Orden recomendado
 
-En la maqueta, cada paso ocupa su línea. Los cambios de redacción, como unificar el tratamiento de «usted» y quitar las exclamaciones, se marcan y se envían a la autoría; no se mezclan con la limpieza de formato.
+1. Afloja una sola cuerda.
+2. Retírala y limpia la zona.
+3. Coloca la nueva sin tensarla del todo.
+4. Repite con la siguiente.
 
-**Paso 5: la corrección global.** Dos semanas después piden que las advertencias se vean más. Palmira cambia el estilo: añade la palabra «Atención» con su estilo de carácter y engruesa el filete. Las 23 advertencias del libro, cifra de este ejemplo, cambian a la vez. Después recorre las páginas y encuentra dos saltos nuevos, que resuelve ajustando un pie de foto.
+| Paso | Riesgo si se salta |
+|------|--------------------|
+| Una cuerda cada vez | El puente puede moverse |
+| Tensar poco a poco | La cuerda puede romperse |
 
-**Paso 6: comprobar.** Genera el sumario y ve que falta «Riego del ajo»: era un párrafo con formato directo. Lo asigna y vuelve a generar. Exporta un EPUB de prueba y recorre los encabezados en el lector.
+La afinación de las primeras horas es inestable.[^estira]
 
-### Segundo caso: dos voces que se confunden
+[^estira]: Nota ficticia del autor: las cuerdas nuevas ceden al principio.
+```
 
-También es un ejemplo inventado. Un libro de conversaciones reúne preguntas de una entrevistadora y respuestas de un carpintero de ribera. En el original, las preguntas van en negrita y las respuestas en redonda, todo a mano. Algunas respuestas tienen varios párrafos, y en ellos el autor de la transcripción olvidó a veces quién hablaba.
+El contenido sobre instrumentos es parte del ejemplo y no una guía técnica; un libro real debería validarlo con un profesional.
 
-Palmira define «Pregunta», «Respuesta primera» y «Respuesta continuación». La pregunta se distingue por una inicial de quien habla, cursiva y más blanco por encima. La respuesta primera lleva la inicial del carpintero. Las continuaciones van con sangría y sin inicial. Además configura «Pregunta» para conservar con el siguiente, de manera que ninguna quede al pie separada de su respuesta.
+### Convertir y mirar
 
-La decisión de no depender de la negrita tiene motivo. Con más de cien preguntas, los bloques negros convertirían cada página en un tablero, y la voz protagonista quedaría visualmente por debajo de las preguntas. La cursiva con aire distingue sin imponerse. En la prueba, una lectora abre el libro por una página cualquiera y sabe quién habla en cada párrafo, salvo en dos que empiezan en la página anterior. Palmira añade a la cornisa de la página impar el tema de la conversación, pero no intenta resolver con diseño esos dos casos: propone dividir los párrafos largos, y el autor acepta uno y rechaza el otro.
+Baltasar abre el archivo en una vista previa y después lo convierte a HTML con la herramienta que tiene. Revisa una lista de puntos: ¿hay un solo título de cada nivel donde corresponde?, ¿la línea del año es un párrafo?, ¿la tabla se ve como tabla?, ¿la nota aparece al final y enlaza de vuelta? En la primera prueba la tabla sale como texto con barras. La causa es que su conversor no activa esa extensión. Cambia de opción o de herramienta y anota en su hoja de convenciones la variante exacta que usa.
 
-El caso deja una enseñanza. El inventario de funciones encontró una tercera función, la continuación, que no se veía en el original. Los estilos obligan a preguntar qué es cada cosa, y a veces la respuesta revela un problema del texto que el formato a mano ocultaba.
+El luthier abre el archivo en el teléfono sin convertir. Lee sin dificultad y responde con una observación sobre el orden. Esa es la otra ventaja: el original se puede leer tal como está.
 
-### Revisar sin leer y leer sin revisar
+### Segundo caso: un poema y sus saltos
 
-Para aprobar un capítulo de prueba haz dos recorridos. En el primero no leas: pasa las páginas en vista reducida y comprueba que los niveles se distinguen, que los espacios se repiten igual y que no hay páginas medio vacías. En el segundo, lee como un lector que busca algo: la sección sobre riego, la advertencia de un paso, el pie de una tabla. Si tardas en encontrarlo, la jerarquía no está cumpliendo su trabajo, por ordenada que se vea.
+La amiga de Baltasar, también ficticia, le pide probar la notación con cuatro versos para el epílogo del manual:
 
-Anota cada hallazgo con su estilo afectado. «La advertencia de la página 7 se ve como nota: revisar el estilo Advertencia» es una corrección que se aplica una vez y arregla todas. «Poner más grande esto de la página 7» invita a un retoque local que dentro de un mes nadie sabrá explicar.
+```markdown
+La cuerda recuerda la mano\
+que la tensó una tarde,\
+y guarda, mientras calla,\
+el calor del aire.
+```
+
+La barra al final de cada verso pide un salto sin abrir párrafo. En la vista previa de ella salen cuatro líneas. En la herramienta de Baltasar, también. En un tercer servicio, que ella usa para compartir, las barras aparecen escritas al final de los versos, porque su procesador no sigue esa regla. Prueban entonces los bloques de líneas propios de otro conversor y descubren que tampoco funcionan allí.
+
+La salida razonable no es buscar la marca mágica. Deciden que el epílogo se prepara según el destino: con la barra en la fuente del libro, que se convierte con una herramienta conocida, y como texto pegado y revisado a mano en el servicio para compartir. Anotan la excepción en las convenciones. Una excepción escrita es manejable; una descubierta por un lector, no.
+
+El caso enseña a separar dos preguntas. ¿Qué quiero que sea el texto? Cuatro versos de una estrofa. ¿Qué entiende cada destino? Eso se averigua probando. La primera respuesta no cambia; la segunda depende de la herramienta y de su versión.
 
 ## Práctica
 
-**Materiales.** Un capítulo propio o inventado de al menos 1.500 palabras con tres niveles, una cita, una lista, una nota y alguna cursiva; un programa con estilos; la hoja tipográfica y la plantilla de las clases anteriores.
+**Materiales:** un editor de texto plano, una herramienta que muestre vista previa o convierta a HTML, una imagen propia y una página de texto tuyo.
 
-**Tiempo estimado.** Unas tres horas.
+**Tiempo orientativo:** dos horas.
 
-**Paso 1 (20 minutos).** Escribe el esquema de niveles y corrige incoherencias.
+1. **Carpeta (10 minutos).** Crea «capitulo-md» con «01-capitulo.md», «imagenes» y «convenciones.md».
+2. **Estructura (25 minutos).** Escribe el capítulo, de unas quinientas palabras, con un título, dos niveles de subtítulo y varios párrafos.
+3. **Elementos (35 minutos).** Añade una lista ordenada, una lista anidada, una cita en bloque, una tabla, una imagen con texto alternativo, un enlace descriptivo y una nota.
+4. **Trampas (15 minutos).** Incluye a propósito un año al comienzo de línea, un asterisco literal y un salto de línea dentro de una estrofa. Resuelve cada uno.
+5. **Conversión (20 minutos).** Convierte a HTML u otro formato. Abre el resultado.
+6. **Comprobación (15 minutos).** Recorre los elementos uno por uno y anota qué llegó bien y qué no.
 
-**Paso 2 (20 minutos).** Lista las funciones de párrafo y de carácter y nómbralas.
+**Entregables:** «01-capitulo.md», el archivo convertido, «convenciones.md» con la variante y la herramienta con su versión, y «verificacion.md».
 
-**Paso 3 (50 minutos).** Crea los estilos con herencia, estilo siguiente, espacios en múltiplos de línea y reglas de conservación.
-
-**Paso 4 (40 minutos).** Aplícalos al capítulo. No uses formato directo.
-
-**Paso 5 (20 minutos).** Genera un sumario y activa la señal de sobrescrituras. Corrige.
-
-**Paso 6 (20 minutos).** Simula dos cambios globales: cuerpo de subtítulos y marca de advertencias. Registra qué se movió.
-
-**Paso 7 (10 minutos).** Redacta la guía: tabla de estilos, esquema de herencia y tres reglas de uso.
-
-**Entregables.** `guia-de-estilos` y `capitulo-de-prueba` en el formato del programa y en PDF.
+Si no puedes instalar nada, muchas aplicaciones de notas muestran vista previa. Anota cuál usaste, porque su variante condiciona el resultado.
 
 ## Ejercicios
 
-**Ejercicio 1. Esquema.** Toma un libro de no ficción y reconstruye sus niveles. *Criterio de aceptación:* lista sangrada de un capítulo y cómo se distingue cada nivel. *Pista:* mira blancos además de tamaños.
+**1. Marcar.** Toma media página sin formato y márcala. *Criterio de aceptación:* al convertir, los encabezados, párrafos y listas aparecen como tales. *Pista:* empieza por las líneas en blanco.
 
-**Ejercicio 2. Función.** Renombra «azul grande», «texto chico», «cursiva», «rojo». *Criterio:* nombres de función y una pregunta cuando no puedas saber qué significaba. *Solución comentada:* «rojo» podría ser advertencia, corrección pendiente o enlace; hay que preguntar, no adivinar.
+**2. Reparar.** Este fragmento sale como un solo bloque: tres líneas que empiezan con guion justo después de una frase sin línea en blanco, en un procesador estricto. *Criterio:* propones el cambio mínimo. *Solución:* añadir una línea en blanco antes de la lista; algunos procesadores la exigen y otros no, así que ponerla siempre evita el problema.
 
-**Ejercicio 3. Herencia.** Dibuja la cadena de tus estilos y predice qué cambia si modificas la sangría del texto. *Criterio:* predicción escrita y comprobada.
+**3. Escapar.** Escribe de modo literal una línea que empiece con almohadilla y otra con un número y punto. *Criterio:* ninguna se convierte en título o lista. *Pista:* la barra invertida va delante del signo que activa la marca.
 
-**Ejercicio 4. Ritmo.** Con línea de 13 puntos, ajusta un título de dos líneas a 18 puntos de interlineado para que el conjunto sume múltiplos de 13. *Criterio:* cuenta a la vista. *Solución:* las dos líneas suman 36; con 65 como objetivo, o sea cinco líneas, quedan 29 para repartir, por ejemplo 20 antes y 9 después.
+**4. Describir imágenes.** Redacta el texto alternativo de tres imágenes: una decorativa, un diagrama y una foto que muestra un defecto. *Criterio:* cada texto corresponde a la función. *Solución comentada:* la decorativa puede quedar vacía; el diagrama resume la relación que muestra; la foto nombra el defecto visible, no solo el objeto.
 
-**Ejercicio 5. Rescate.** Limpia un párrafo inventado con sangrías de espacios, dobles retornos y dos cursivas. *Criterio:* cursivas conservadas y caracteres ocultos limpios.
+**5. Medir portabilidad.** Abre tu archivo en dos herramientas distintas. *Criterio:* listas al menos dos diferencias o confirmas elemento por elemento que no las hay. *Pista:* mira notas, tablas y saltos.
 
-**Ejercicio 6. Traspaso.** Pide a otra persona que añada una sección con tu guía. *Criterio:* cero formato directo y lista de dudas resueltas en la guía.
+**6. Decidir.** Recomienda o no Markdown para un poemario con versos sangrados a distintas alturas. *Criterio:* explicas qué puede perderse y propones una alternativa o una extensión, con la prueba que harías. *Solución comentada:* la notación básica no controla la posición del verso; habría que usar bloques de líneas de una herramienta concreta o maquetar aparte, y probar en cada destino.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-| --- | --- | --- |
-| Subtítulos distintos entre capítulos | Formato a mano | Asignar estilo y eliminar sobrescrituras |
-| Falta un título en el sumario | No tiene estilo de título | Asignarlo y regenerar |
-| Cursivas desaparecidas | Se borró el formato antes de marcarlas | Restaurar de la copia y convertir primero |
-| Título solo al pie | Falta conservar con el siguiente | Activarlo en el estilo |
-| Páginas con huecos grandes | Demasiadas reglas de conservación | Aflojar las menos necesarias |
-| Cambio que altera lo que no debía | Herencia no prevista | Revisar dependientes y separar ramas |
-| Numeración rota | Números escritos a mano | Usar lista automática |
+|---|---|---|
+| Líneas que se juntan | Falta línea en blanco o salto explícito | Separar párrafos; usar barra invertida donde proceda |
+| Título que sale como texto | Falta el espacio tras la almohadilla | Dejar un espacio |
+| Lista anidada plana | Sangría insuficiente o irregular | Alinear con el texto del elemento padre |
+| Tabla visible como barras | El procesador no admite la extensión | Activarla o cambiar de herramienta |
+| Imagen que no aparece | Ruta equivocada o carpeta movida | Usar rutas relativas y nombres simples |
+| Signos raros en vocales | Codificación distinta de UTF-8 | Abrir y guardar en UTF-8 |
+| Comillas alteradas en el código | Editor con sustituciones automáticas | Usar un editor de texto plano |
 
-El más grave es aplicar formato directo «solo por esta vez» al final de la producción. Las excepciones no se anuncian, sobreviven a la siguiente edición y aparecen en la exportación digital como rarezas. Si la excepción tiene una razón que puede repetirse, crea un estilo; si no la tiene, probablemente sobra.
+El error de fondo es usar la marca por su aspecto: un título de cuarto nivel para conseguir letra pequeña, una cita en bloque para sangrar un párrafo, una tabla para colocar dos columnas. El texto dice entonces algo falso sobre sí mismo y la conversión lo delata.
 
-El segundo es arreglar la estructura con diseño. Si hay seis niveles que confunden, el problema es del texto: propón reorganizarlo.
+El segundo error es descubrir al final que la herramienta de salida no entiende la extensión que usaste en todo el libro. Haz la prueba completa con el primer capítulo.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre estilo de párrafo y de carácter?**
+**1. ¿Qué significa que Markdown separe contenido y aspecto?**
 
 <details><summary>Respuesta</summary>
 
-El de párrafo afecta al párrafo completo, incluidos espacios y saltos; el de carácter, solo a un fragmento y solo en lo que declara.
+Que el archivo declara qué es cada parte, como título o lista, y no con qué fuente, tamaño o color se muestra. Eso lo decide la herramienta o la hoja de estilo de salida.
 
 </details>
 
-**2. ¿Por qué nombrar por función?**
+**2. Dos líneas seguidas sin línea en blanco, ¿cuántos párrafos son?**
 
 <details><summary>Respuesta</summary>
 
-Porque el aspecto puede cambiar y la función no. Permite modificar el diseño sin que los nombres mientan y facilita la exportación.
+En el comportamiento común, uno. Algunas aplicaciones muestran el salto, por eso hay que probar en el destino.
 
 </details>
 
-**3. ¿Qué es la herencia y qué riesgo tiene?**
+**3. ¿Las tablas forman parte de la sintaxis original?**
 
 <details><summary>Respuesta</summary>
 
-Un estilo toma atributos de otro. Un cambio en el padre se propaga, a veces a elementos que no se esperaba.
+No. Son una extensión muy difundida, que cada procesador admite o no.
 
 </details>
 
-**4. ¿Por qué un título necesita más blanco arriba que abajo?**
+**4. ¿Qué es CommonMark?**
 
 <details><summary>Respuesta</summary>
 
-Para que se perciba unido al contenido que encabeza.
+Una especificación detallada de Markdown con ejemplos de prueba, creada para resolver las ambigüedades de la descripción original.
 
 </details>
 
-**5. ¿Qué haces antes de borrar el formato de un original?**
+**5. ¿Cómo evitas que «2001. Volví al taller.» sea una lista?**
 
 <details><summary>Respuesta</summary>
 
-Guardar copia, inventariar qué significan las distinciones y convertir en estilos las que deben sobrevivir.
+Escapando el punto con una barra invertida delante, o reescribiendo la frase para que no empiece por el número.
 
 </details>
 
-**6. ¿Cómo auditas rápidamente la estructura?**
+**6. ¿Qué dos cosas hacen accesible una imagen y un enlace?**
 
 <details><summary>Respuesta</summary>
 
-Generando el sumario o viendo el esquema del documento y comparándolo con el previsto.
+Un texto alternativo que exprese lo que la imagen aporta y un texto de enlace que diga adónde conduce.
 
 </details>
 
-**7. ¿Basta que un título se vea grande en el libro electrónico?**
+**7. Necesitas que ciertos títulos de obra se distingan del énfasis. ¿Basta la sintaxis común?**
 
 <details><summary>Respuesta</summary>
 
-No. Debe exportarse como encabezado del nivel correcto para que se pueda navegar.
+No. Ambos salen como énfasis. Haría falta una extensión que asigne clases o usar otra notación.
+
+</details>
+
+**8. ¿Por qué poner una frase por línea puede ayudar?**
+
+<details><summary>Respuesta</summary>
+
+Porque las herramientas de comparación trabajan por líneas. Con una frase en cada una se ve qué frase cambió, sin alterar el resultado convertido.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-| --- | --- | --- |
-| Jerarquía | Hierarchy | Orden de importancia y dependencia |
-| Estilo de párrafo | Paragraph style | Atributos con nombre para párrafos |
-| Estilo de carácter | Character style | Atributos con nombre para fragmentos |
-| Herencia | Inheritance | Un estilo basado en otro |
-| Sobrescritura | Override | Cambio local sobre un estilo |
-| Estilo siguiente | Next style | Estilo del párrafo que se crea a continuación |
-| Conservar con el siguiente | Keep with next | Impide separar un párrafo del que sigue |
-| Sumario | Table of contents | Lista de títulos con su localización |
-| Referencia cruzada | Cross-reference | Remisión que puede actualizarse |
-| Etiqueta de exportación | Export tag | Marca de estructura asignada a un estilo |
-| Guía de estilos | Style guide | Documento de niveles, parámetros y reglas |
+|---|---|---|
+| Lenguaje de marcas | markup language | Sistema de señales dentro del texto que describen sus partes |
+| Texto plano | plain text | Archivo que solo contiene caracteres, sin formato oculto |
+| Procesador de Markdown | Markdown parser | Programa que interpreta las marcas y produce una estructura |
+| Extensión | extension | Sintaxis añadida a la base por una herramienta o variante |
+| Escapar | escaping | Indicar que un signo debe tomarse literalmente |
+| Bloque de código | code block | Fragmento mostrado tal cual, sin interpretar marcas |
+| Texto alternativo | alt text | Descripción que sustituye a una imagen cuando no puede verse |
+| Hoja de estilo | style sheet | Reglas que definen el aspecto de los elementos |
+| Metadatos | metadata | Datos sobre el documento, como título, autor o idioma |
+| UTF-8 | UTF-8 | Codificación de caracteres que permite representar los de casi todas las lenguas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una **guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos**.
+El artefacto es un capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- Esquema de niveles coherente.
-- Estilos de párrafo y carácter nombrados por función.
-- Parámetros y herencia documentados.
-- Capítulo sin formato directo injustificado.
-- Sumario generado correcto.
-- Cambio global probado y efectos anotados.
+- Jerarquía de encabezados sin saltos injustificados.
+- Una lista ordenada y otra anidada correctas.
+- Tabla y nota que llegan a la salida.
+- Imagen con texto alternativo y enlace con texto descriptivo.
+- Trampas de escape resueltas.
+- Variante, herramienta y versión anotadas.
+- Informe de qué se comprobó.
 
 | Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Estilos sin función o formato a mano predominante |
-| Suficiente | Sistema aplicado y documentado en un capítulo |
-| Sólido | Además, herencia razonada, exportación con estructura verificada y guía usada por otra persona |
-
-La distinción entre «guía de estilos» de maqueta y «hoja de estilo» editorial merece cuidado: la segunda recoge ortografía y convenciones de redacción. Si tu proyecto tiene ambas, que se citen y no se contradigan.
+|---|---|
+| Insuficiente | Marcas incorrectas o ningún resultado convertido |
+| Suficiente | Elementos correctos y conversión revisada |
+| Sólido | Además, documenta diferencias entre dos herramientas y fija convenciones justificadas |
 
 ## Límites
 
-Los nombres de las funciones varían entre programas y versiones; los conceptos se trasladan, los menús no. No se explica aquí la programación de hojas de estilo en cascada ni la composición automatizada desde marcado, que tienen su propio aprendizaje.
+La clase no cubre todas las extensiones ni la escritura de hojas de estilo, que aparece en «HTML/CSS para EPUB», ni la línea de órdenes, que se estudia al hablar de Pandoc. Los comportamientos descritos son los habituales; una herramienta concreta puede apartarse de ellos, y las versiones cambian.
 
-Si una herramienta de inteligencia artificial asigna estilos o reestructura un texto, coteja todo contra la copia: puede alterar palabras además del formato. No subas originales confidenciales a servicios sin permiso y declara el uso.
+Markdown no corrige, no valida normas editoriales y no garantiza accesibilidad. Te ayuda a que la estructura exista, pero un encabezado puede estar mal elegido y un texto alternativo puede no decir nada.
 
-En accesibilidad, los estilos son condición necesaria pero no suficiente: faltan textos alternativos, orden de lectura y pruebas. Sobre derechos, reorganizar la estructura o cambiar la redacción de una obra requiere acuerdo de quien corresponda según contrato y ley aplicable; no es asesoría legal.
+Sobre derechos, incluir una imagen mediante su dirección no te da permiso para usarla; la reutilización depende de la licencia y de la ley aplicable, y esto no es asesoría legal. Sobre IA, si pides a un asistente que convierta un texto a Markdown, compara el resultado con el original porque puede cambiar palabras además de marcas, no le entregues material ajeno sin permiso y declara el uso.
 
 ### Preguntas frecuentes
 
-**¿Sirven los estilos para un poemario?** Sí. Verso, verso sangrado, separación de estrofa y título son funciones. Lo que no hay que automatizar es el corte de verso, que es del autor.
+**¿Puedo mezclar HTML dentro de Markdown?** Muchos procesadores lo permiten para HTML, pero ese fragmento puede perderse al convertir a otros formatos. Úsalo como excepción y pruébalo.
 
-**¿Puedo tener estilos para correcciones pendientes?** Puedes usar uno de resaltado temporal, con nombre claro, y comprobar que no quede ninguno antes de exportar.
-
-**¿Qué hago si el programa de maquetación y el procesador no coinciden en los nombres?** Prepara una tabla de correspondencia antes de importar y prueba con un capítulo corto. Comprueba después que las cursivas, las listas y las notas llegaron como esperabas, porque son lo que más suele alterarse al pasar de un programa a otro. Si algo falla, corrige la tabla o el original y vuelve a importar, en lugar de arreglarlo a mano en la maqueta.
-
-**¿Cuándo congelar los estilos?** Cuando el capítulo de prueba está aprobado. A partir de ahí, cada cambio de definición se anota con fecha y motivo, y se revisa la paginación completa. No significa que no se pueda cambiar, sino que ya no es gratis y todos deben saberlo.
-
-**¿Los estilos sirven si el libro es muy corto?** Sí, aunque el ahorro sea menor. Un folleto de ocho páginas también se corrige, se traduce, se reedita o se convierte a otro formato. Crear cinco estilos toma pocos minutos y deja el archivo legible para quien lo abra después. Lo que puedes ahorrarte es la guía extensa: una tabla breve dentro de la carpeta del proyecto suele bastar.
-
-**¿Qué hago con un elemento que aparece una sola vez?** Si tiene una función propia, como una dedicatoria o un colofón, merece su estilo, porque así queda identificado y puede exportarse correctamente. Si es una variación caprichosa de algo que ya existe, usa el estilo existente. La pregunta que decide no es cuántas veces aparece, sino si alguien necesitará tratarlo de otra manera.
-
-**¿Debo enseñar la guía a la autoría?** Comparte la parte que le afecta: qué estilos usar al escribir y qué no tocar. Los parámetros tipográficos pueden interesarle, pero no los necesita para entregar bien, y una guía demasiado técnica desanima. Explica el motivo de cada regla en una frase; las personas respetan mejor una norma cuyo sentido entienden, y te avisarán cuando su texto tenga algo que la guía no previó.
-
-**¿Cómo sé si el sistema quedó bien?** Pide un cambio y observa cuánto trabajo cuesta. Si se resuelve en una definición y una revisión de páginas, el sistema funciona. Si obliga a recorrer el libro retocando párrafos, todavía hay formato a mano escondido.
+**¿Sirve para enviar un manuscrito a una editorial?** Depende de lo que pida. Lo habitual es convertirlo al formato solicitado y revisarlo antes de enviar.
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: jerarquías, títulos, citas y ritmo vertical (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
-- Ellen Lupton, *Thinking with Type*, Princeton Architectural Press. Qué respalda: jerarquía visual y organización del texto (ficha confirmada: https://lccn.loc.gov/2023022254; consultada el 2026-12-25; contenido no consultado; 3.ª edición, 2024).
-- WHATWG, *HTML Living Standard*. Qué respalda: semántica de encabezados, listas, citas y tablas (oficial; verificada: https://html.spec.whatwg.org/multipage/; consultada el 2026-12-25).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: que la información y las relaciones de la presentación puedan determinarse por programa, y que el color no sea el único medio (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
-- W3C, *EPUB 3.3*. Qué respalda: la base de contenido estructurado en las publicaciones electrónicas (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- John Gruber, descripción original de la sintaxis de Markdown. Qué respalda: el origen, la intención de legibilidad y las marcas básicas. (verificada: https://daringfireball.net/projects/markdown/; consultada el 2026-12-25).
+- CommonMark, especificación. Qué respalda: las reglas de párrafos, saltos, listas, énfasis y enlaces. (oficial; verificada: https://spec.commonmark.org/0.31.2/; consultada el 2026-12-25).
+- GitHub, especificación de GitHub Flavored Markdown. Qué respalda: tablas, listas de tareas y tachado como extensiones. (oficial; verificada: https://github.github.com/gfm/; consultada el 2026-12-25).
+- Pandoc, manual de usuario. Qué respalda: notas al pie, metadatos y otras extensiones de su variante. (oficial; verificada: https://pandoc.org/MANUAL.html; consultada el 2026-12-25).
+- Unicode Consortium, Unicode Standard. Qué respalda: la codificación de caracteres que UTF-8 representa. (oficial; verificada: https://www.unicode.org/standard/standard.html; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: texto alternativo y enlaces comprensibles. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Esta clase convierte en sistema lo decidido en Tipografía para texto, títulos y notas y en Retícula, mancha y márgenes, y retoma Word y estilos. Se proyecta hacia la parte sobre publicación digital, EPUB y accesibilidad, donde verás que un buen estilo se vuelve estructura navegable.
+Esta clase retoma la idea de estilos de «Word y estilos» y explica los archivos de «Obsidian». Prepara «Control de versiones con Git para textos», que aprovecha que el texto plano se compara línea a línea, y «HTML/CSS para EPUB», donde definirás el aspecto.
 
-Con el interior resuelto, falta la cara del libro. En Cubierta: composición, color y lectura aplicarás la jerarquía a un espacio pequeño que debe informar y atraer a la vez, a tamaño real y en miniatura.
+La siguiente clase es «Pandoc y conversión de formatos». Ya tienes un capítulo estructurado. Ahora aprenderás a convertirlo en varios formatos con instrucciones que puedes guardar y repetir, y a reconocer qué se pierde en el camino. Lleva contigo tu capítulo y tu hoja de convenciones.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.06](../../25/06/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.08 →](../../25/08/README.md)**
+**[← Clase 25.06](../../25/06/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.08 →](../../25/08/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

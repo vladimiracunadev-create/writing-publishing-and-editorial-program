@@ -1,337 +1,368 @@
 <div align="center">
 
-# 📗 Clase 32.18 — Humano vs IA vs humano+IA
+# 📗 Clase 32.18 — Mercados y territorios editoriales
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 18 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 18 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.17](../../32/17/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.19 →](../../32/19/README.md)**
+**[← Clase 32.17](../../32/17/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.19 →](../../32/19/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-A lo largo del bloque has visto usos de la inteligencia artificial en ideación, investigación, consistencia, corrección, edición, traducción, imagen, voz y marketing. En cada uno se repetía una advertencia: comprueba. Ahora vas a dar un paso más y preguntar si el uso compensa, comparando. Traes de Corrección asistida el registro de sugerencias aceptadas y rechazadas y de Pipeline multiagente + humano la idea de sembrar errores para probar un flujo.
+Traes de Metadatos y precios internacionales que un mismo libro puede tener precios, derechos y fechas distintos en cada país, y de Ferias internacionales de derechos que las licencias se negocian con editoriales que conocen su mercado. De Cómo vender derechos de traducción traes la idea de identificar editoriales afines. Aquí das un paso atrás y preguntas primero dónde conviene y por qué.
 
-El caso conductor es inventado. En la editorial de Lucía Ferrer, Mateo sostiene que corrige mejor solo. Valeria asegura que con una herramienta se tarda la mitad. Lucía escucha las dos cosas y nota que ninguno ha medido nada: Mateo recuerda las veces que la herramienta estropeó una frase y Valeria las veces que encontró algo que se le había pasado. Deciden hacer una prueba pequeña con capítulos de unas tres mil palabras.
+El caso conductor es el de Julián Ferreyra, personaje inventado. Julián dirige una editorial pequeña y tiene un libro de cocina regional que funciona bien en su país. «Hay que sacarlo en Japón», dice, porque leyó que allí se compran muchos libros. Su socia, Inés Lagos, contesta: «¿Muchos libros de qué, a quién, por qué canal y con qué prueba de que quieren el nuestro?». Julián no lo sabe. Ha confundido el tamaño de un mercado con la demanda de su título.
 
-La prueba no va a decidir quién tiene razón sobre la inteligencia artificial en general. Va a responder a algo mucho más estrecho: para corregir este tipo de texto, con esta herramienta, en estas condiciones, ¿qué forma de trabajo da mejor resultado y a qué coste? Vas a producir un archivo llamado `experimento.md` con tres variantes de una tarea, criterios fijados de antemano, resultados y una conclusión que declare sus límites.
+Vas a producir un archivo `analisis-mercados.md`: el análisis comparado de tres mercados para un título, con fuentes fechadas y una decisión justificada. No necesitas cifras exactas de ventas. Necesitas distinguir lo que sabes, lo que supones y lo que podrías comprobar.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular una pregunta de comparación acotada y ligada a una decisión.
-2. Definir antes de empezar criterios de calidad, daño, tiempo, coste y riesgo.
-3. Preparar material con respuestas conocidas, incluidas trampas.
-4. Controlar las ventajas injustas: orden, aprendizaje, conocimiento previo y puntuación interesada.
-5. Calcular e interpretar aciertos, omisiones y cambios indebidos.
-6. Extraer una conclusión proporcionada a una muestra pequeña y decidir cuándo repetir.
+1. Separar el tamaño de un mercado del potencial de un título concreto.
+2. Elegir indicadores observables y comparables para analizar mercados.
+3. Evaluar una fuente según quién la produce, qué mide, cuándo y con qué método.
+4. Usar comparables para estimar interés sin convertirlos en promesa.
+5. Considerar canales, reglas y requisitos de cada territorio.
+6. Decidir con supuestos explícitos y fijar qué haría cambiar la decisión.
 
 ## Por qué importa
 
-Las decisiones sobre herramientas se toman a menudo con la anécdota más vívida. Un acierto sorprendente convence a una persona; un disparate convence a otra. Ambos ocurrieron, y ninguno dice con qué frecuencia. Sin medir, gana quien habla con más seguridad.
-
-Comparar mal es casi peor que no comparar, porque produce cifras que parecen zanjar la cuestión. Si la herramienta recibe un texto fácil y la persona uno difícil, si quien puntúa quiere que gane una opción, si solo se cuenta el tiempo de generar y no el de revisar, el número será preciso y falso.
-
-Además, lo que está en juego no es solo productividad. Se decide qué hace una persona en su trabajo, qué se le paga y qué calidad recibe el lector. Una decisión así merece algo mejor que una impresión y algo más modesto que una proclama.
+Una decisión de mercado compromete dinero y tiempo: traducción, derechos, producción, envíos, promoción. Las cifras tienen un aire de certeza que no siempre merecen: pueden medir otra cosa, referirse a otro año o sumar categorías que no comparten nada. Un análisis honesto no promete éxito; reduce la posibilidad de equivocarse de forma evitable.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta acotada | Fija tarea, material y decisión | Impide conclusiones que la prueba no sostiene |
-| Criterios previos | Se escriben antes de ver resultados | Evita elegir la medida que favorece |
-| Errores sembrados | Se sabe de antemano qué hay que encontrar | Permite contar omisiones |
-| Trampas | Cosas correctas que parecen errores | Permite contar daños |
-| Puntuación a ciegas | No se sabe qué variante produjo cada salida | Reduce la preferencia de quien evalúa |
-| Coste completo | Incluye preparar, revisar y corregir | La rapidez de generar engaña |
+| Tamaño de mercado | Ventas totales, en unidades o valor | No equivale a demanda de tu libro |
+| Comparables | Libros similares y su recorrido | Indicio concreto de interés |
+| Canales | Por dónde se compra | Determinan costo y visibilidad |
+| Reglas | Impuestos, precio, contenidos | Pueden cambiar la viabilidad |
+| Fuentes | Quién mide qué y cuándo | Separa hecho de suposición |
 
 ## La idea, paso a paso
 
-### Qué se compara exactamente
+### Mercado y territorio
 
-«Humano contra IA» no es una comparación: es un eslogan. Lo comparable es una **tarea** concreta, hecha de formas concretas, sobre un material concreto. Corregir erratas y puntuación en un capítulo de divulgación es una tarea. «Editar el libro» son veinte.
+Un **territorio** es una zona geográfica para la que se conceden o ejercen derechos. Un **mercado** es el conjunto de personas, instituciones y canales que pueden comprar un tipo de libro. Coinciden a veces y no siempre: un mercado puede cruzar fronteras, como el de lectores de una lengua en varios países, y un país puede contener mercados muy distintos, por lengua o por región.
 
-Las tres variantes habituales son: una persona sola, una herramienta sola y una persona que trabaja con la herramienta. La tercera no es una sino muchas. La persona puede revisar las propuestas una a una, puede leer primero sin ayuda y consultar después, o puede partir del texto ya cambiado por la herramienta. Cada orden produce resultados distintos, así que escribe cuál pruebas.
+Esta distinción evita dos errores. Uno es tratar «el mercado en español» como uno solo, cuando las preferencias, la distribución, los precios y las palabras cambian entre países. Otro es creer que adquirir un derecho para un territorio equivale a haber llegado a sus lectores.
 
-![Comparación de tres formas de hacer la misma corrección: solo persona, solo herramienta y persona que revisa las propuestas de la herramienta](../../../assets/diagramas/clases/32-18-1.svg)
+### La pregunta antes que la búsqueda
 
-La figura recuerda que ninguna variante es pura ventaja. Lo que sostiene es que la combinación no suma automáticamente: una persona puede dejar de buscar donde la herramienta no marcó nada, o aceptar un cambio por inercia. Este efecto se suele llamar **sesgo de automatización**, la tendencia a confiar de más en la propuesta de un sistema. El cuadro no vale si se toman las tres como únicas opciones; a veces la mejor variante es persona más una comprobación mecánica sencilla, sin ningún modelo.
+La mayoría de los análisis fallan porque empiezan por los datos que aparecen con facilidad. Es más útil empezar por la decisión que hay que tomar. «¿Dónde hay mercado?» no se puede responder. «¿Merece la pena encargar una muestra traducida de este libro al alemán este año?» sí, porque dice qué se arriesga, en qué plazo y qué respuesta bastaría.
 
-### Cuatro maneras de trabajar juntos
+Escribe la pregunta en una frase y añade tres datos: cuánto cuesta equivocarte, qué harás con un resultado favorable y qué harás con uno desfavorable. Si un resultado desfavorable no cambia nada porque ya decidiste, no estás analizando: estás buscando permiso. En ese caso, di que se trata de una apuesta y fija cuánto estás dispuesto a perder.
 
-Merece la pena detenerse en la variante combinada, porque bajo ese nombre caben prácticas muy distintas y sus resultados no se trasladan de una a otra.
+La pregunta también ordena el nivel de detalle. Para decidir si asistir a una feria basta una revisión de catálogos y contactos; para abrir una distribuidora en otro país hace falta mucho más y, probablemente, asesoría profesional.
 
-En la primera, **persona primero**, se corrige sin ayuda y después se consultan las propuestas como segunda mirada. Protege la atención propia y suele costar más tiempo. En la segunda, **herramienta primero con marcas visibles**, la persona revisa cada propuesta y además lee el resto. Es rápida y corre el riesgo de que lo no marcado se lea en diagonal. En la tercera, **herramienta primero con cambios aplicados**, la persona recibe el texto ya modificado. Es la más peligrosa: lo que se borró no está a la vista, y para detectar un cambio de sentido hay que comparar con el original, cosa que la prisa suele omitir. En la cuarta, **reparto por tipo**, cada parte se ocupa de clases de error distintas, por ejemplo una comprobación automática de dobles espacios y nombres inconsistentes, y una persona para el sentido.
+### Tamaño no es demanda
 
-La cuarta no siempre requiere un modelo de lenguaje. Buscar un nombre escrito de dos formas puede hacerlo una función del procesador de textos. Antes de comparar herramientas sofisticadas, incluye en la prueba la opción más sencilla que podría resolver la misma parte del problema. Si no está, atribuirás a la inteligencia artificial un beneficio que habrías obtenido con una búsqueda.
+Que un país tenga muchos lectores o mucha venta no significa que haya demanda para un recetario regional de otro país. La pregunta es cuántas personas, entre quienes compran libros de ese tipo, podrían querer este, encontrarlo y pagarlo. El tamaño total es un techo muy lejano; rara vez dice algo sobre tu título.
 
-En todas ellas, la regla de trabajo importa tanto como la herramienta: cómo se presentan las propuestas, si se aceptan una a una o en bloque, si hay un botón para aceptarlo todo. Prueba la disposición que de verdad usarás.
+Un razonamiento por estrechamiento ayuda: población lectora en esa lengua, quienes compran libros de cocina, quienes compran cocina extranjera, quienes buscan la cocina de tu región. Cada paso reduce la cifra, y casi ninguna de esas proporciones está publicada. Puedes estimar rangos si dices que son supuestos. Lo que no debes hacer es multiplicar porcentajes inventados y presentar el resultado como dato.
 
-### La pregunta y la decisión
+![Cinco niveles anidados para analizar un mercado editorial: población y lengua, lectura y compra, canales, reglas y el título concreto](../../../assets/diagramas/clases/32-18-1.svg)
 
-Antes de diseñar, escribe qué decidirás con el resultado. «Vamos a saber si usamos la herramienta como primera pasada en las guías prácticas durante el próximo semestre.» Esa frase limita el material, el plazo y el tipo de libro, y te dice qué diferencia importaría.
+Las capas muestran que la información general está abajo y la específica arriba, y que las superiores pesan más en tu decisión aunque sean las más difíciles de obtener. El esquema no dice que la capa superior dependa matemáticamente de las inferiores; sirve para recordar no quedarse en las primeras.
 
-Añade qué resultado te haría cambiar de práctica. Por ejemplo: adoptar la variante combinada solo si detecta al menos tantos errores como la persona sola, no introduce ningún cambio de sentido sin detectar y reduce el tiempo total. Fijar el umbral antes impide moverlo después para que salga lo que ya preferías.
+### El mercado del título: segmentos
 
-### Criterios: qué es «mejor»
+Dentro de un país, los compradores no son un bloque. Un recetario regional puede interesar a quien añora esa cocina porque creció con ella, a quien viaja a la región, a quien colecciona libros de cocina, a escuelas de gastronomía y a bibliotecas. Cada segmento compra por razones distintas, en canales distintos y a precios distintos. Una sola estrategia para todos suele no servir a ninguno.
 
-La calidad de una corrección no es un número. Se descompone en criterios que se puedan observar.
+Describe dos o tres segmentos con una frase cada uno: quién es, por qué compraría, dónde busca y qué objeción tendría. La objeción es lo más útil: «no conozco los ingredientes», «las fotos parecen para turistas», «cuesta más que un libro local parecido». Cada objeción apunta a una decisión de adaptación, de cubierta, de precio o de canal. No presentes los segmentos como datos: son hipótesis que probarás.
 
-**Errores detectados**: cuántos de los que sabías que había fueron corregidos bien. **Errores omitidos**: cuántos quedaron. **Cambios indebidos**: modificaciones de algo que estaba bien. **Cambios de sentido**: el subconjunto grave de los anteriores, que merece cuenta aparte. **Tiempo total** de persona, desde que abre el material hasta que entrega, incluyendo preparar la instrucción y revisar. **Coste** del servicio, si lo hay. **Riesgo**: qué datos salieron de casa y qué pasaría si se filtraran.
+El lector institucional merece atención aparte. Bibliotecas, centros educativos u organizaciones pueden comprar en cantidad, con sus propios procesos, plazos y requisitos de accesibilidad o de formato. No los des por hechos: averigua cómo compran antes de contar con ellos.
 
-Dos medidas resumen lo principal. La **cobertura** es la proporción de errores reales que se detectaron: detectados dividido entre existentes. La **precisión** es la proporción de cambios que eran correctos: cambios acertados dividido entre cambios hechos. Una variante que cambia todo puede tener alta cobertura y pésima precisión. Una que cambia solo lo evidente, al revés. Hacen falta las dos.
+### Qué indicadores mirar
 
-No promedies cosas de distinta gravedad sin avisar. Una coma omitida y una negación borrada no valen lo mismo. Puedes dar pesos a cada tipo, siempre que los fijes antes y muestres también las cuentas sin ponderar.
+Elige pocos y observables. Ejemplos: cuántos libros de tema afín publicó el año pasado un conjunto de editoriales del país (contados en catálogos); presencia del tema en librerías y plataformas, con la fecha; precios de libros comparables; existencia de traducciones del género desde tu lengua; editoriales que han comprado derechos afines; población que habla la lengua; presencia de comunidades de tu país; tipos de impuesto y de precio; canales disponibles para ti.
 
-![Cuatro cuadrantes que cruzan errores detectados con cambios indebidos para mostrar que una variante que encuentra mucho puede también estropear mucho](../../../assets/diagramas/clases/32-18-3.svg)
+Para cada uno escribe qué mide y qué no. El número de títulos publicados mide oferta, no ventas. Las posiciones en una tienda miden un momento y un algoritmo. Las búsquedas miden curiosidad, no compra. Una comunidad de tu país en el extranjero puede no comprar libros en tu lengua.
 
-La matriz cruza las dos cuentas y muestra que detectar mucho no basta. Sostiene que la decisión sobre una variante depende de cuánto daño introduce y de si ese daño se ve. Deja de valer cuando los ejes se calculan con muy pocos casos: con cinco errores sembrados, uno de diferencia mueve la variante de cuadrante.
+### Fuentes: quién, qué, cuándo, cómo
 
-### El material: saber la respuesta
+Antes de citar, responde: quién produce la cifra y con qué interés; qué mide exactamente (unidades, valor, títulos registrados, encuesta); de qué año; con qué método y cobertura; si incluye importaciones, digital, educativo o segunda mano. Dos informes pueden discrepar porque miden cosas distintas, sin que ninguno mienta.
 
-Para contar omisiones necesitas saber qué había que encontrar. La forma práctica es **sembrar errores**: tomar un texto revisado con cuidado e introducir un número conocido de fallos de los tipos que te importan. Erratas, concordancias, puntuación que cambia el sentido, un nombre escrito de dos maneras, una fecha incompatible con otra.
+Hay fuentes con propósito institucional. La International Publishers Association es una federación de asociaciones de editores y mantiene un apartado de datos y estadísticas y de informes; las cámaras o gremios nacionales del libro suelen publicar estadísticas sectoriales; el Cerlalc ha publicado informes sobre el libro en Iberoamérica; las agencias de ISBN pueden informar títulos registrados. Las consultoras privadas venden datos de venta en algunos países. Cada una mide lo que puede: verifica antes de usar y anota la fecha de consulta.
 
-Siembra también **trampas**: cosas correctas que parecen errores. Un regionalismo legítimo, una repetición deliberada, un nombre propio poco común, una fragmentación intencionada en un diálogo. Las trampas miden la tendencia a normalizar.
+Contraejemplo: «Se venden tantos millones de libros» sin año, sin país, sin unidad y copiado de un blog. No lo uses. Mejor escribir «no encontré un dato fiable».
 
-Ten en cuenta dos límites. Los errores sembrados se parecen a lo que imaginas, no necesariamente a lo que ocurre; conviene inspirarlos en los que has visto en originales reales, sin copiar texto ajeno. Y el texto «revisado» de partida puede tener errores que nadie vio: cuando una variante encuentre algo no previsto, compruébalo y, si es real, añádelo a la lista para todas.
+### Buscar en catálogos sin engañarte
 
-**Ejemplo.** En un capítulo de divulgación inventado, se siembran: diez erratas, cinco fallos de concordancia, cinco comas que alteran el sentido y tres incoherencias de datos. Y cuatro trampas. Son veintitrés errores y cuatro cosas que no deben tocarse.
+Contar en catálogos es una fuente al alcance de cualquiera, si se hace con método. Elige un conjunto definido antes de mirar, por ejemplo cinco editoriales de cocina del país, y un periodo, por ejemplo los dos últimos años. Anota cada libro que cumpla el criterio, con su origen y precio. Si cambias el conjunto a mitad porque los resultados no gustan, el recuento ya no dice nada.
 
-**Contraejemplo.** Sembrar solo letras cambiadas. Cualquier corrector automático las encuentra y la herramienta parecerá imbatible en una tarea que no es la que te preocupaba.
+Declara lo que se escapa: editoriales pequeñas, autoediciones, ediciones solo digitales o libros sin ficha completa. Un recuento de cinco editoriales no describe el país; describe esas cinco, y eso puede bastar para una decisión limitada si lo dices así.
 
-### Condiciones justas
+Las plataformas en línea son otra ventana, con trampas propias. Las listas de «más vendidos» responden a algoritmos, promociones y momentos; los resultados dependen de dónde estés conectado; y una etiqueta mal puesta saca de la lista un libro pertinente. Guarda capturas con fecha y compara en días distintos.
 
-Una comparación es justa cuando las diferencias en el resultado se pueden atribuir a la forma de trabajo y no a otra cosa. Varias cosas la estropean.
+### Los comparables
 
-El **orden y el aprendizaje**: si Mateo corrige el capítulo primero solo y luego con la herramienta, la segunda vez ya conoce los errores. Nadie debe ver dos veces el mismo material. Usa textos distintos de dificultad parecida y alterna qué texto va con qué variante. A ese reparto cruzado se le llama a veces **contrabalanceo**.
+Un **comparable** es un libro parecido en tema, formato, público y, si es posible, origen. Te dice qué precios, portadas, extensiones y promesas funcionan en ese mercado, o al menos se ofrecen. No te dice que el tuyo venderá igual: detrás de un comparable puede haber una autora famosa, una serie de televisión o una campaña.
 
-La **diferencia entre personas**: si Mateo hace una variante y Valeria otra, comparas a Mateo con Valeria. Con dos personas y dos textos, cada una puede probar ambas formas de trabajo en textos distintos. Con una sola persona, dilo: tus resultados son sobre esa persona.
+Elige varios, incluidos algunos modestos. Elegir solo los éxitos produce una imagen optimista. Para cada uno anota editorial, año, formato, precio, si es traducción y qué señales de recorrido encontraste (reediciones, reseñas, presencia). Las señales son indicios, no ventas.
 
-La **pericia con la herramienta**: comparar a alguien con veinte años de oficio contra la primera instrucción improvisada no es justo para la herramienta, ni al contrario. Permite una práctica previa con material que no entra en la prueba y fija la instrucción antes de empezar.
+### Conversaciones con quien conoce el mercado
 
-El **tiempo disponible**: si una variante tiene una hora y otra media tarde, la diferencia es del reloj. Fija el mismo límite o deja que cada quien termine y mide cuánto tardó, pero no mezcles.
+Muchas preguntas no tienen respuesta en un catálogo y la tienen en una conversación de veinte minutos. Una librera sabe qué le piden y qué devuelve; un distribuidor sabe qué no llega a entrar; una agente sabe qué editoriales están comprando en tu género; una autora que ya publicó allí sabe qué le sorprendió. Pide conversaciones concretas, ofrece tu tiempo a cambio cuando proceda y prepara pocas preguntas abiertas: qué libro parecido recuerdan, qué fue difícil, qué harían distinto.
 
-La **variabilidad de la herramienta**: la misma instrucción puede dar salidas distintas. Ejecuta la variante automática varias veces y anota el rango, no solo la mejor.
+Trata cada respuesta como un testimonio, no como una estadística. Anota quién lo dijo en términos generales, cuándo y con qué posible interés. Si tres personas independientes coinciden en una objeción, merece una prueba; si solo una la menciona, anótala como pista. Cuando cites a alguien en tu documento, acuerda antes cómo y si puede aparecer su nombre.
 
-### El sesgo de automatización, visto de cerca
+### Canales y distribución
 
-Conviene entender por qué revisar propuestas es una tarea distinta de buscar errores. Cuando buscas, recorres el texto preguntando qué puede estar mal. Cuando revisas, vas saltando de marca en marca preguntando si esta propuesta está bien. La segunda pregunta es más estrecha, y la atención tiende a seguir su forma.
+Un libro llega por librerías físicas, plataformas en línea, bibliotecas, ventas institucionales, ventas directas, ferias o tiendas especializadas. Para cada mercado pregunta por dónde se compra ese tipo de libro, qué descuento piden, quién distribuye, cuánto cuesta enviar, cuánto tarda y qué devoluciones se admiten. Sin distribución, un mercado atractivo es inalcanzable.
 
-Dos fallos nacen de ahí. El de **omisión**: no ves un error porque el sistema no lo señaló. El de **comisión**: aceptas una propuesta equivocada porque venía bien presentada. Tu experimento puede medir los dos por separado. Para el primero, siembra errores que la herramienta probablemente no detecte, como una fecha que contradice otra tres páginas antes, y observa si la persona los encuentra igual que cuando trabaja sola. Para el segundo, mira cuántas de las propuestas malas se aceptaron.
+La vía puede ser exportar tu edición, licenciar una traducción a una editorial local o publicar directamente. Cada una reparte riesgo y control. La licencia reduce inversión y control; exportar mantiene control y suele tener menor alcance si el idioma es otro; publicar directo exige conocer y administrar todo.
 
-Si aparecen, hay remedios modestos antes que descartar la herramienta: leer una vez sin marcas, aceptar de una en una, ver siempre el texto original al lado, hacer pausas. Y cada remedio es una variante nueva, con su propio tiempo, que merece probarse en lugar de darse por eficaz.
+![Cuatro cuadrantes que cruzan atractivo del mercado para el título con capacidad real de la editorial para llegar a él](../../../assets/diagramas/clases/32-18-2.svg)
 
-### Puntuar sin saber de quién es
+La matriz separa lo atractivo de lo alcanzable, que Julián había mezclado. El cuadrante superior derecho invita a una licencia o un socio; no a invertir solo. El cuadrante del descarte merece una frase de razón, porque una decisión negativa documentada evita reabrir la discusión. Las posiciones son juicios, no mediciones.
 
-Quien puntúa tiene preferencias, aunque no lo quiera. Si sabe que una salida viene de la herramienta, puede ser más severo o más indulgente. La **puntuación a ciegas** elimina la etiqueta: las salidas se renombran con letras al azar, se les quitan rastros de formato que delaten su origen y otra persona guarda la correspondencia.
+### Idioma, variedad y lectura compartida
 
-Contar errores sembrados es casi mecánico. Juzgar si un cambio empeora una frase no lo es. Para lo segundo, escribe de antemano la regla: se considera indebido todo cambio que no corrija un error identificado según la norma consultada o el libro de estilo, o que altere el sentido o la voz. Si hay dos puntuadores, que puntúen por separado una parte y comparen; las discrepancias muestran dónde la regla es vaga.
+El mismo idioma puede exigir ediciones distintas. Un recetario en español para otro país hispanohablante quizá no necesite traducción, pero sí cambiar nombres de ingredientes, medidas y algunas expresiones, o añadir un glosario. Un libro en inglés circula en muchos países con ediciones locales o importadas según los contratos. No presupongas que el idioma compartido abre el territorio: puede haber un editor local con derechos sobre un libro similar o un precio que la importación no alcanza.
 
-### El tiempo que no se ve
+La tradición lectora también cuenta. En algunos géneros se prefieren tapas duras, en otros ediciones de bolsillo; en ciertos lugares se compra mucho en papel y en otros crece la lectura digital. Estas afirmaciones solo valen con fuente. Si no la tienes, observa las estanterías y pregunta a libreras, y preséntalo como observación.
 
-La generación dura segundos y por eso domina la impresión. El coste real incluye preparar el archivo, quitar datos sensibles, redactar y ajustar la instrucción, copiar el resultado, revisar cambio por cambio, arreglar formato perdido y registrar. Cronometra todo.
+Los acuerdos previos pesan tanto como los lectores. Puede que el derecho de un título de la misma autora ya esté en manos de otra editorial en ese país, con preferencia sobre los siguientes. Antes de evaluar el mercado, revisa tus contratos: lo que no puedes licenciar no es una oportunidad.
 
-Distingue además el **coste de arranque**, que se paga una vez, como aprender y escribir la instrucción, del **coste por unidad**, que se paga en cada capítulo. En un capítulo piloto el arranque pesa mucho; en un catálogo, poco. Informa de los dos separados.
+### Reglas del territorio
 
-Incluye el coste de los fallos que escapen. Es difícil de poner en cifras, así que descríbelo: una errata en una guía es molesta; una cantidad equivocada en una receta puede hacer daño.
+Cada país tiene normas sobre impuestos, importación, etiquetado, precio de venta, depósito legal, contenidos y protección de datos. Algunas afectan directamente a la viabilidad: un impuesto a la importación, una norma de precio fijo, requisitos de registro. No las supongas iguales a las de tu país. Para lo que afecte a dinero o legalidad, consulta una fuente oficial o a un profesional. No es asesoría legal ni fiscal, y las reglas cambian.
 
-### Cuándo se paga solo
+### Contar costos de entrar
 
-Con los dos tipos de coste puedes hacer una cuenta sencilla. Supón, con cifras inventadas, que preparar la instrucción, probarla y aprender el manejo lleva seis horas, y que después cada capítulo ahorra veinte minutos. Seis horas son 360 minutos; divididas entre 20, dan 18. A partir del capítulo dieciocho, el tiempo invertido se recupera. En un libro de doce capítulos no se recupera; en una colección de cinco libros parecidos, sí, siempre que la herramienta no cambie por el camino y la instrucción siga sirviendo.
+Antes de comparar atractivos, anota los costos de entrar en cada mercado: traducción y muestra, derechos de imágenes para otro territorio, envíos de ejemplares de prueba, viajes o ferias, asesoría, adaptación y tiempo propio. No necesitan ser exactos al comienzo; basta con rangos declarados como supuestos. Un mercado muy atractivo que exige una inversión que no puedes recuperar en el plazo previsto es, para ti, poco alcanzable.
 
-La cuenta tiene tres agujeros que debes nombrar. No incluye el precio del servicio. Supone que el ahorro es constante, cuando los capítulos difíciles pueden no ahorrar nada. Y no incluye el mantenimiento: volver a probar cuando el producto se actualiza. Aun así, es mejor que la intuición, porque obliga a preguntar cuántos capítulos así vas a tener de verdad.
+El tiempo también cuesta. Las respuestas a una oferta de derechos pueden tardar meses, y una traducción aún más. Si tu flujo de caja no resiste la espera, la vía más lenta no es una opción aunque prometa más. Pon en el análisis cuándo entraría cada ingreso y cuándo saldría cada gasto.
 
-![Secuencia de seis pasos: formular la pregunta, fijar criterios, preparar material con errores conocidos, repartir las variantes, puntuar a ciegas y decidir con límites](../../../assets/diagramas/clases/32-18-2.svg)
+### Cultura y adecuación del título
 
-El flujo ordena el experimento de la pregunta a la decisión. Sostiene que los criterios y el material se cierran antes de ejecutar y que la puntuación a ciegas va antes de saber quién gana. No pretende ser un protocolo científico completo: con una muestra tan pequeña sirve para decidir en tu casa, no para publicar un hallazgo.
+Un libro de cocina depende de ingredientes, utensilios y tradiciones. Antes de decidir, pregunta a alguien del mercado: ¿se consiguen los ingredientes?, ¿qué medidas usan?, ¿el formato encaja en sus estanterías?, ¿la cubierta comunica lo que crees? Estas respuestas son cualitativas y valiosas. No generalices a partir de una sola persona.
 
-### Leer resultados con pocas cifras
+### Las tres vías y lo que cambia cada una
 
-Con veintitrés errores y dos textos, una diferencia de uno o dos aciertos no significa nada: podría cambiar al repetir. Informa de las cuentas tal cual, «detectó 19 de 23», antes que de porcentajes con decimales que sugieren una exactitud inexistente.
+La misma pregunta sobre un mercado tiene respuestas distintas según la vía. Con una **licencia**, una editorial local invierte en traducción y producción y te paga según lo pactado; tu riesgo económico baja, pero también tu control sobre cubierta, precio y promoción. El análisis que necesitas se centra en quién publica cosas afines y cómo se comporta: su catálogo, su distribución, su forma de pagar y de informar.
 
-Mira los errores uno a uno. A menudo lo más informativo no es cuántos, sino cuáles. Si la herramienta encuentra todas las erratas y ninguna incoherencia de datos, y la persona al contrario en parte, las dos se complementan de una manera que la cifra total no muestra. Ese patrón sugiere un reparto de tareas mejor que un ganador.
+Con la **exportación**, envías tu edición. Si el idioma coincide, es la vía natural, pero los costos de envío, los descuentos, las devoluciones y los impuestos pueden comerse el margen. Aquí el análisis necesita cifras de logística y comparables de precio, y una distribuidora que conteste.
 
-Distingue lo observado de lo interpretado. Observado: la variante combinada dejó pasar dos comas que la persona sola corrigió. Interpretación posible: al revisar propuestas se leyó menos entre ellas. La interpretación es una hipótesis que la siguiente prueba puede examinar.
+Con la **publicación propia** en otro idioma, asumes todo: traducción, adaptación, producción, metadatos, distribución y promoción. Es la opción con más control y más riesgo, y solo tiene sentido si puedes sostener esa estructura o contratar quien la sostenga. En cada vía cambia qué significa «alcanzable» en la matriz, así que anota la vía junto a cada mercado.
 
-### Desviaciones y resultados que no gustan
+### Ponderar sin engañarte
 
-Casi ninguna prueba sale como se planeó. Se interrumpe un cronometraje, alguien ve la clave sin querer, la herramienta falla a mitad. Decide cuanto antes qué harás: repetir esa parte con material nuevo, excluirla diciendo por qué o conservarla marcada. Lo que no vale es excluir en silencio justo el dato que estropea la conclusión.
+Una tabla con criterios y puntuaciones ayuda a ordenar la comparación, pero sus números dan una precisión falsa si nacen de impresiones. Si la usas, define la escala, los pesos y por qué, y muestra qué pasa si cambias un peso. Si el ganador cambia con un pequeño ajuste, la decisión no está clara y conviene obtener más información. Deja visibles los huecos: «sin dato» es una respuesta, no un cero.
 
-Puede ocurrir también que las variantes queden empatadas. No es un fracaso. Significa que, con este material, no se ve una diferencia que justifique cambiar, o que la prueba era demasiado pequeña para verla. Las dos lecturas llevan a la misma decisión provisional: seguir como estabas, anotar lo aprendido sobre qué errores encuentra cada forma y volver a probar si cambia algo que haga esperar otra cosa.
+### Una estimación ficticia
 
-### Lo que la prueba no puede medir
+Ejemplo inventado, para ver el método. Para un mercado A: comparables hallados, 6; precio habitual, 24 unidades; vía de entrada, licencia; interés de editoriales, dos preguntas en una feria ficticia. Para B: comparables, 2; precio, 15; vía, exportación con envío caro. Para C: comparables, 0 encontrados; precio, sin dato; vía, desconocida.
 
-Hay efectos que no aparecen en un capítulo. Cómo evoluciona el criterio de una correctora que pasa meses aceptando propuestas. Si las voces de distintos autores se van pareciendo. Qué aprende una persona nueva que nunca corrigió sin ayuda. Cuánto confía un autor al saber cómo se corrigió su libro.
+No concluyas que A es el mejor porque tiene más comparables: muchos comparables pueden indicar competencia. Ni que C no tiene demanda porque no encontraste nada: puede faltar información o haber un hueco. La decisión razonable de Julián sería explorar A con una muestra traducida y preguntas concretas, medir envío en B antes de descartarlo y no invertir en C sin más pruebas.
 
-No los conviertas en números inventados. Escríbelos como riesgos que se observarán, con una fecha para volver sobre ellos. Y ten presente que la conclusión caduca: cambia la herramienta, cambia el tipo de texto o cambia el equipo, y hay que medir de nuevo.
+![Secuencia de cinco pasos para analizar mercados: formular la pregunta, elegir indicadores, buscar y fechar fuentes, comparar y decidir con supuestos](../../../assets/diagramas/clases/32-18-3.svg)
 
-### Calidad que solo ve el lector
+El flujo insiste en decidir qué significa que funcione antes de buscar datos, para no escoger indicadores que confirmen lo que querías. El último paso convierte la decisión en una hipótesis revisable.
 
-Los criterios de taller miran el texto como lo mira quien lo corrige. A veces la decisión depende de otra cosa: si las instrucciones se entienden, si un capítulo se sigue sin perderse, si una descripción despierta interés sin engañar. Para eso hace falta preguntar a personas parecidas a quienes leerán el libro, con una tarea concreta. En una guía de jardinería, por ejemplo, pedir que alguien diga qué haría primero después de leer el apartado sobre riego. Si la mitad entiende lo contrario, ninguna cuenta de erratas lo habría mostrado.
+### Presupuesto y plazo del análisis
 
-Es una prueba pequeña y barata, y tiene las mismas reglas que las demás: versiones sin etiqueta, la misma pregunta para todas, anotar lo que la persona hace y no solo lo que opina, y no generalizar a partir de tres lecturas.
+El análisis también cuesta. Fija cuántas horas le dedicarás y cuándo se toma la decisión, para no convertir la búsqueda en una forma de postergar. Cuando la información disponible no cambia el resultado aunque busques más, has llegado al límite útil. Si después de ese tiempo faltan datos decisivos, la respuesta puede ser una prueba pequeña y reversible en lugar de otro informe.
 
-Elige a esas personas con criterio. Quien ya conoce el tema entenderá un apartado aunque esté mal explicado, porque completa lo que falta; quien no tiene ningún interés quizá no llegue al final y no te diga nada útil. Busca lectores que se parezcan al público en lo que importa para la tarea, dales el mismo tiempo para cada versión y evita explicarles lo que quisiste decir. Si preguntan, anota la pregunta: señala el lugar donde el texto no se sostiene solo, que es justo lo que querías averiguar.
+Distingue también lo reversible de lo que no lo es. Enviar un dossier a una editorial cuesta poco y se puede repetir. Imprimir cinco mil ejemplares de una edición en otro idioma no se deshace. Cuanto más difícil de revertir, más evidencia exige la decisión y más conviene repartir el riesgo mediante una licencia o una primera tirada corta.
 
-### Informar sin trampa
+### Cuándo un mercado cambia bajo tus pies
 
-El informe debe permitir que otra persona discrepe con fundamento. Incluye la pregunta, los criterios, el material o su descripción, las instrucciones, las condiciones, las cuentas por variante, los casos graves, las desviaciones respecto al plan y la conclusión con su alcance. Si algo salió mal, por ejemplo una interrupción que estropeó un cronometraje, dilo.
+Un análisis envejece. Puede cerrar una distribuidora, cambiar una norma de impuestos, aparecer un competidor o moverse la moneda. Fija señales que te harían volver a mirar: un comparable nuevo, una oferta recibida, una variación de costos mayor que la que soportarías, el fin de un contrato. No hace falta rehacer todo; basta con actualizar las filas afectadas y decir qué cambia en la decisión. Guarda las versiones anteriores para poder explicar por qué cambiaste de parecer, sin fingir que siempre pensaste lo mismo.
 
-Y habla con las personas antes de medir. Mateo debe saber que se evalúa una forma de trabajo y no su valía, y qué se hará con los datos. Una prueba usada para vigilar a alguien produce resistencia y resultados deformados, con razón.
+### Encuestas y listas de espera: qué prueban
+
+Es tentador preguntar en redes «¿comprarían este libro en tu país?» y tomar cientos de respuestas como demanda. Quien responde suele seguirte ya, no representa al comprador medio y no paga nada por decir que sí. Una pregunta que exige un pequeño compromiso, como dejar un correo para recibir aviso o reservar un ejemplar con un pago reembolsable según las condiciones que publiques, informa más que una intención. Aun así, las reglas sobre preventas y datos personales dependen del país: explica qué harás con los correos, pide solo lo necesario y consulta si vas a cobrar.
+
+Las pruebas pequeñas también pueden engañar en sentido contrario. Que diez personas no respondan a un mensaje no demuestra que no haya lectores; puede que el mensaje, el canal o el momento fueran malos. Cuando un resultado te sorprenda, revisa el diseño de la prueba antes de concluir algo sobre el mercado, y repítela una vez con un solo cambio.
+
+### Probar antes de comprometer
+
+Muchas veces la mejor fuente es una prueba barata: enviar el dossier a algunas editoriales y ver si piden el manuscrito, ofrecer una muestra, medir interés con una preventa limitada, preguntar a libreras. Define de antemano qué respuesta consideras suficiente y en qué plazo. Sin ese umbral, cualquier señal te parecerá positiva.
+
+### Cómo presentar la decisión
+
+El documento final se lee deprisa y se discute. Ordénalo así: primero la decisión en tres líneas, con lo que se hará y cuánto se arriesga; luego la pregunta y el criterio de éxito; después la tabla de mercados con indicadores, fuentes y fechas; a continuación los supuestos y lo que no se sabe; y al final la prueba, el umbral y la fecha de revisión. Quien tiene poco tiempo debe poder leer la primera página y entender qué se le pide aprobar.
+
+Usa verbos distintos para distintas certezas. «Contamos seis comparables» es un hecho que alguien puede verificar. «Estimamos que una editorial podría interesarse» es una inferencia. «Suponemos que el envío no superará tal cifra» es una suposición pendiente. Si todo se escribe en el mismo tono afirmativo, el lector no puede distinguir qué descansa en datos y qué en deseos.
+
+Incluye también una frase sobre lo que te haría abandonar el plan. Es la parte que más cuesta redactar y la que más protege: cuando el dinero ya está comprometido, es difícil admitir que la señal esperada no llegó.
+
+### Lo que un análisis no puede darte
+
+Un buen análisis no garantiza el éxito ni exime de juicio editorial. Algunos libros funcionan donde nadie lo esperaba y otros fracasan con todos los indicadores a favor. Lo que sí consigue es que sepas por qué apostaste, cuánto arriesgaste y qué aprendiste. Esa memoria vale para el próximo título: si registras tus predicciones y lo que ocurrió, con el tiempo sabrás en qué supuestos te equivocas con más frecuencia, por ejemplo los plazos, el interés de las editoriales o el precio que aceptan los lectores, y corregirás tu forma de estimar en lugar de culpar a la suerte. Para empezar ese registro basta una tabla con la predicción, la fecha, el resultado y lo que cambiarás la próxima vez.
 
 ## Ejemplo guiado
 
-Todas las cifras de este ejemplo son inventadas para mostrar el método. No describen el rendimiento de ninguna herramienta ni de ninguna persona.
+### Caso 1: el recetario de Julián
 
-**Antes.** La prueba que Valeria propuso: «Le paso el capítulo a la herramienta y vemos si queda bien». No hay criterios, ni respuesta conocida, ni comparación, y «queda bien» lo decidirá quien ya tiene opinión.
+Título ficticio: cocina de una región de montaña. Julián escribe la pregunta: «¿En qué país, fuera del mío, hay mejor posibilidad de que una editorial licencie este libro o de que lo compremos vendiéndolo nosotros en los próximos dos años?». Define «funcionar»: una oferta de licencia o un resultado que cubra costos.
 
-**Después.** Pregunta: ¿conviene usar la herramienta como apoyo en la corrección de guías prácticas? Material: dos capítulos inventados, A y B, con veintitrés errores sembrados y cuatro trampas cada uno. Variantes: persona sola, herramienta sola y persona que primero lee y marca y después consulta las propuestas. Mateo corrige A solo y B combinado; Valeria, B sola y A combinada, para que nadie vea dos veces el mismo texto. La herramienta procesa ambos tres veces. Puntúa Lucía, con las salidas renombradas.
+Escoge tres mercados: uno hispanohablante cercano, uno de lengua distinta con comunidad de su región, y uno grande sin vínculo conocido, el que él quería. Indicadores: comparables de cocina regional extranjera, vía de entrada, precio, ingredientes disponibles, contactos. Recoge lo que puede en catálogos y librerías en línea, con fecha.
 
-Regla de decisión escrita antes: adoptar la combinada si en ambos capítulos detecta al menos tanto como la persona sola, ningún cambio de sentido llega al final y el tiempo por capítulo no aumenta.
+Resultado ficticio: el primero tiene varios comparables y distribuidora conocida; el segundo, pocas publicaciones pero una editorial especializada; el tercero, ningún comparable encontrado y ningún contacto. Decisión: licencia o exportación al primero con una prueba de cincuenta ejemplares, contacto a la editorial especializada del segundo, y el tercero queda en espera, con la condición de revisión «si aparece un interesado o un comparable reciente». Antes: «hay que sacarlo en el país más grande». Después: tres acciones distintas con criterios.
 
-| Variante (ficticia) | Detectados de 23 | Cambios indebidos | Cambios de sentido | Minutos por capítulo |
-| --- | --- | --- | --- | --- |
-| Persona, A / B | 18 / 19 | 1 / 0 | 0 / 0 | 95 / 90 |
-| Herramienta, A / B (rango) | 14-17 / 15-16 | 6-9 / 5-7 | 1-2 / 0-1 | 6 / 6 |
-| Combinada, A / B | 21 / 20 | 2 / 1 | 0 / 0 | 80 / 85 |
+### Caso 2: una cifra que no sirve
 
-Lucía no dice «gana la combinada». Escribe: en los dos capítulos la combinada detectó dos y un error más que la persona sola, con uno o dos cambios indebidos menores y sin cambios de sentido; el tiempo bajó entre cinco y quince minutos. La herramienta sola introdujo cambios de sentido en alguna ejecución y queda descartada como variante única. Al mirar cuáles, las incoherencias de datos solo las detectaron con regularidad las personas.
+Inés encuentra un artículo que dice que en cierto país «crece la venta de libros de cocina». No indica año, método ni fuente. Lo registra como «pista sin verificar», busca el informe original, no lo halla y no lo incorpora como dato. Lo que sí hace es contar en catálogos cuántos libros de cocina extranjera publicaron tres editoriales en el último año, y anota que mide oferta, no ventas.
 
-Decisión: usar la combinada, con lectura propia antes de consultar, en guías prácticas, durante seis meses, registrando los cambios rechazados. Alcance: dos personas, dos capítulos, una herramienta en una fecha. La diferencia en aciertos es pequeña y podría no repetirse. Mateo pide una condición, que se acepta: la herramienta no se usa en los libros de narrativa sin una prueba aparte.
+### Caso 3: sensibilidad de la decisión
 
-### Segundo caso: cuando no hay respuesta correcta
+En la tabla ficticia, el mercado A supera a B por un punto con peso alto en «contactos». Inés baja ese peso y B gana. Conclusión: la decisión depende de cuánto confían en sus contactos; lo escriben y deciden probar ambos a menor escala.
 
-Valeria quiere repetir la prueba con textos de contracubierta, también en la editorial inventada. Aquí no hay errores sembrados que contar: dos contracubiertas pueden ser correctas y una mejor para este libro.
+### Caso 4: segmentos y objeciones
 
-Cambian los criterios y el método. Fijan antes cuatro preguntas: ¿dice de qué trata el libro sin prometer lo que no cumple?, ¿se entiende a quién va dirigido?, ¿suena a este libro y no a cualquiera?, ¿contiene algún dato que no esté en la ficha? La última se responde con sí o no y es eliminatoria. Las otras tres las valoran dos personas que no escribieron ninguna versión, en una escala de tres grados descrita con palabras, sin saber el origen de cada texto. Además, cada una elige cuál pondría en la cubierta y explica por qué.
+Para el mercado cercano, Julián escribe tres segmentos ficticios. Primero, personas originarias de la región que viven allí y quieren recetas familiares; objeción probable: los nombres locales de ingredientes no coinciden. Segundo, aficionados a la cocina que compran libros con fotografías; objeción: ya hay muchos recetarios de montaña. Tercero, escuelas de gastronomía; objeción: necesitan cantidades precisas y técnicas explicadas. Cada objeción produce una prueba: preguntar a tres personas del primer grupo por los ingredientes, mirar cinco comparables para el segundo y escribir a dos escuelas para el tercero. Antes: un lector imaginado y único. Después: tres hipótesis con su prueba.
 
-Hay tres variantes: escrita por Valeria desde cero, generada a partir de la ficha y elegida entre cinco, y escrita por Valeria después de leer las cinco. Como Valeria no puede olvidar lo que leyó, usan dos libros distintos y alternan.
+### Caso 5: el contrato que cambiaba el mapa
 
-El resultado, inventado, es incómodo: las dos evaluadoras coinciden en eliminar una generada porque menciona una ciudad que no figura en la ficha, y discrepan sobre las demás. La conclusión honrada no es un ganador. Es que la prueba detectó un riesgo de datos añadidos, que la preferencia de dos lectoras no basta para decidir y que para hacerlo harían falta más libros y lectores del público al que se dirigen. Valeria decide conservar la escritura propia y usar la herramienta solo para buscar verbos cuando se atasca.
+Al revisar sus papeles, Julián descubre que la autora ya cedió a otra editorial el derecho de una adaptación abreviada en ese país. No impide vender su edición completa en su país, pero afecta cómo presentar la traducción allí. Procedimiento: reunir el contrato, describir el alcance exacto, pedir asesoría y marcar en el análisis que el mercado queda condicionado. No concluye por su cuenta que está prohibido ni que está permitido. El análisis cambia de «explorar» a «aclarar primero».
 
-El contraste entre los dos casos enseña a elegir el método según la tarea. Donde hay clave, cuentas. Donde hay juicio, recoges valoraciones a ciegas y dices que son valoraciones.
+### Caso 6: comparar en una sola hoja
+
+Julián resume los tres mercados ficticios en una hoja con las mismas columnas: segmentos, comparables contados, precio observado, vía, costos de entrada, contactos, reglas pendientes y fecha. Donde no hay dato escribe «sin dato», nunca un cero. Al compararlos ve que el mercado cercano tiene respuestas en casi todas las columnas, el segundo tiene un contacto pero pocos comparables y el grande está casi vacío. La hoja no decide por él, pero muestra de un vistazo dónde falta información y cuánto cuesta conseguirla. Con eso Inés y él aprueban una prueba de tres meses: muestra traducida para la editorial especializada, diez ejemplares a librerías del mercado cercano y ninguna inversión en el grande.
+
+### Lo que Julián aprende
+
+Al terminar, Julián admite que su primera frase mezclaba tres cosas: un país con muchas ventas, un deseo de prestigio y la idea de que su libro merecía leerse allí. Las tres pueden ser legítimas, pero solo la primera parecía un argumento de mercado y ni siquiera lo era. Escribe en su archivo una línea que repetirá en otros títulos: «Antes de decir dónde, decir a quién, cómo llega y qué prueba lo desmentiría». Inés le pide añadir una segunda: «Lo que no sabemos se escribe». No son reglas universales, pero le ahorran volver a confundir entusiasmo con evidencia, y le dan a su socia una forma clara de frenar una apuesta sin discutir sobre gustos.
 
 ## Práctica
 
-**Materiales.** Una tarea editorial breve, dos textos propios o inventados de extensión parecida, cronómetro, una herramienta aprobada si dispones de ella. Sin herramienta, compara dos formas humanas de trabajo, por ejemplo corregir en pantalla y en papel: el método es el mismo.
+**Taller: tres mercados comparados.** Materiales: un título real o ficticio, catálogos de editoriales y tiendas, una hoja de cálculo. Tiempo estimado: tres horas.
 
-**Paso 1 (15 minutos).** Escribe en `pregunta.md` la tarea, la decisión y la regla que la determinará.
+1. (20 min) Escribe la pregunta y qué significa funcionar.
+2. (20 min) Elige tres mercados, incluyendo uno que creas obvio y otro que no.
+3. (30 min) Define entre cinco y siete indicadores con qué mide cada uno y qué no.
+4. (60 min) Recoge datos con fuente y fecha. Marca «sin dato» donde no haya.
+5. (20 min) Busca comparables por mercado, con modestos incluidos.
+6. (20 min) Compara, prueba cambiar un peso y observa.
+7. (20 min) Escribe la decisión, los supuestos, la prueba que harás y cuándo revisarás.
 
-**Paso 2 (20 minutos).** Define criterios y cómo se cuentan. Anota pesos si los usas.
+Entregables: `analisis-mercados.md` y `comparables.csv`.
 
-**Paso 3 (40 minutos).** Prepara los dos textos con errores sembrados y trampas. Guarda la clave en `clave.md` sin mostrarla a quien corrige.
+### Antes de dar el análisis por bueno
 
-**Paso 4 (60 minutos).** Ejecuta las variantes. Cronometra todas las fases.
-
-**Paso 5 (30 minutos).** Renombra las salidas y puntúa a ciegas. Si trabajas a solas, deja pasar un día antes de puntuar y reconoce la limitación.
-
-**Paso 6 (25 minutos).** Redacta `experimento.md` con tabla, casos graves, observaciones separadas de interpretaciones, límites y decisión.
-
-**Entregables:** `pregunta.md`, `clave.md` y `experimento.md`.
+Pásale tres comprobaciones. Primera: cubre cualquier cifra y pregunta si la decisión seguiría en pie; si depende de un solo número, busca una segunda fuente o decláralo como apuesta. Segunda: pide a alguien que lea tu análisis defendiendo el mercado que descartaste; si no encuentras respuesta a sus argumentos, todavía no lo has descartado. Tercera: revisa las fechas de las fuentes y marca como pendientes las que superen el plazo que tú consideres razonable para tu sector. Ese plazo es un criterio de trabajo, no una norma; lo importante es que el lector sepa cuán reciente es lo que lee. Termina guardando las capturas y enlaces con su fecha en una carpeta del proyecto, para que dentro de un año puedas ver qué sabías cuando decidiste y qué cambió.
 
 ## Ejercicios
 
-**1. Acota la pregunta.** Reescribe «¿Es mejor la IA para hacer libros?».
-*Criterio de aceptación:* nombra tarea, material, variantes y decisión. *Pista:* elige una sola tarea.
+### 1. Tamaño o demanda
 
-**2. Calcula.** En un texto con 20 errores, una variante hizo 25 cambios, de los cuales 16 corregían errores sembrados. Halla cobertura y precisión.
-*Criterio de aceptación:* muestra las divisiones. *Solución comentada:* cobertura 16/20, o 80 %; precisión 16/25, o 64 %, suponiendo que ninguno de los otros nueve cambios era una mejora real, lo que hay que revisar uno a uno.
+Explica por qué un mercado grande puede ser una mala opción. **Criterio:** describes el estrechamiento. *Pista:* piensa en canal, competencia y adecuación cultural.
 
-**3. Detecta la ventaja injusta.** «Ana corrigió sola el capítulo 1; después, con la herramienta, el mismo capítulo, y tardó la mitad.»
-*Criterio de aceptación:* identifica el aprendizaje del material y propone un reparto cruzado.
+### 2. Evalúa una cifra
 
-**4. Diseña trampas.** Escribe cuatro fragmentos correctos que una corrección apresurada cambiaría.
-*Criterio de aceptación:* cada uno explica por qué es correcto y con qué norma o intención se sostiene.
+Te dan una cifra sin contexto. Haz las cinco preguntas. **Criterio:** decides usarla, matizarla o descartarla con razón. *Solución posible:* descartar hasta saber fuente, unidad y año.
 
-**5. Pondera.** Asigna pesos a errata, concordancia, coma que cambia sentido y dato incoherente.
-*Criterio de aceptación:* justifica por consecuencia para el lector y muestra cómo cambia el resultado respecto a la cuenta simple.
+### 3. Comparables
 
-**6. Concluye con modestia.** Redacta la conclusión de una prueba de un solo texto.
-*Criterio de aceptación:* dice qué se observó, qué no se puede afirmar y qué prueba vendría después.
+Busca cinco comparables de un título y señala qué no te dicen. **Criterio:** incluyes uno modesto y uno no traducido.
+
+### 4. Matriz
+
+Coloca tres mercados en los cuadrantes y justifica. **Criterio:** cada posición tiene evidencia o se declara suposición.
+
+### 5. Umbral
+
+Define qué respuesta a una prueba te haría invertir. **Criterio:** número o hecho y plazo.
+
+### 6. Canales
+
+Para un mercado, describe la ruta desde tu almacén al lector. **Criterio:** nombras descuento, envío, devolución y quién responde.
+
+### 7. Pregunta accionable
+
+Convierte «queremos vender en Europa» en una pregunta que se pueda responder. **Criterio:** dice qué título, qué acción, en qué plazo y con qué riesgo. *Solución posible:* «¿Encargamos una muestra al francés de tal libro este trimestre, con un costo máximo definido, para enviarla a cuatro editoriales?».
+
+### 8. Segmentos
+
+Escribe tres segmentos para un libro infantil y la objeción de cada uno. **Criterio:** las objeciones producen acciones distintas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Gana la opción que ya se prefería | Criterios elegidos después | Escribir criterios y regla antes |
-| La herramienta parece perfecta | Errores demasiado fáciles | Sembrar tipos relevantes y trampas |
-| La segunda variante siempre mejora | Se reutiliza el texto | Textos distintos y reparto cruzado |
-| La rapidez es espectacular | No se cuenta la revisión | Cronometrar todo el ciclo |
-| Porcentajes con decimales | Falsa precisión sobre pocos casos | Dar cuentas y declarar la muestra |
-| Se extiende a todo el catálogo | Generalización | Alcance explícito y nueva prueba |
+| «Es un mercado enorme» como razón | Confundir tamaño con demanda | Estrechar hasta tu título y sus canales |
+| Cifras sin año ni método | Copiar de segundas fuentes | Ir al origen o marcar como no verificado |
+| Solo comparables exitosos | Sesgo de selección | Incluir modestos y fracasos conocidos |
+| Puntuaciones con falsa precisión | Números sobre impresiones | Declarar pesos, sensibilidad y huecos |
+| Extrapolar de un país a otro | Misma lengua, se asume mismo mercado | Buscar fuentes por país |
+| Sin distribución prevista | Se pensó en lectores, no en cómo llegan | Definir canal antes de decidir |
 
-El más difícil de ver es el primero, porque nadie siente que esté haciendo trampa. Simplemente, ante los resultados, el criterio que favorece lo propio parece el importante. La única defensa es la fecha de un documento escrito antes.
+El más caro es el primero; el más difícil de detectar, el sesgo de selección, porque los comparables elegidos se ven convincentes. El más honesto remedio en ambos es escribir lo que no se sabe.
 
 ## Autoevaluación
 
-**1. ¿Por qué «humano contra IA» no es una pregunta útil?**
+1. ¿Qué diferencia hay entre territorio y mercado?
 
 <details><summary>Respuesta</summary>
 
-No fija tarea, material, forma de trabajo ni decisión. Cualquier resultado podría interpretarse como se quiera.
+El territorio es la zona de derechos; el mercado, el conjunto de compradores y canales para un tipo de libro, que puede cruzar fronteras o dividir un país.
 
 </details>
 
-**2. ¿Qué miden la cobertura y la precisión?**
+2. ¿Por qué el tamaño total dice poco sobre tu libro?
 
 <details><summary>Respuesta</summary>
 
-La cobertura, qué parte de los errores existentes se detectó. La precisión, qué parte de los cambios hechos era correcta.
+Porque hay que estrechar por tipo, interés, canal y precio; el total es un techo lejano.
 
 </details>
 
-**3. ¿Para qué sirven las trampas?**
+3. ¿Qué preguntas haces a una cifra?
 
 <details><summary>Respuesta</summary>
 
-Para medir los cambios indebidos sobre cosas correctas, como regionalismos o repeticiones intencionadas.
+Quién la produce, qué mide, de qué año, con qué método y cobertura.
 
 </details>
 
-**4. ¿Qué es puntuar a ciegas?**
+4. ¿Qué no te dice un comparable?
 
 <details><summary>Respuesta</summary>
 
-Evaluar sin saber qué variante produjo cada salida, con la correspondencia guardada por otra persona.
+Que tu libro venderá igual; puede haber fama, campaña u otra razón detrás.
 
 </details>
 
-**5. ¿Por qué la variante combinada puede rendir peor que la persona sola?**
+5. ¿Qué haces cuando no hay dato?
 
 <details><summary>Respuesta</summary>
 
-Porque las propuestas pueden orientar la atención: se lee menos donde no hay marcas y se aceptan cambios por inercia.
+Lo dices, no lo rellenas con cero ni con una suposición disfrazada, y buscas una prueba barata.
 
 </details>
 
-**6. ¿Qué incluye el tiempo real?**
+6. ¿Para qué cambiar pesos en una tabla?
 
 <details><summary>Respuesta</summary>
 
-Preparación, instrucción, generación, revisión, arreglos y registro, separando el coste de arranque del de cada unidad.
+Para ver si la decisión depende de una ponderación frágil.
 
 </details>
 
-**7. ¿Cuándo caduca la conclusión?**
+7. ¿Por qué distinguir atractivo de alcanzable?
 
 <details><summary>Respuesta</summary>
 
-Cuando cambia la herramienta, el tipo de texto, el equipo o las condiciones, y en la fecha de revisión fijada.
+Porque un mercado atractivo sin canal ni recursos pide socio o licencia, no inversión propia.
 
 </details>
 
-**8. ¿Qué haces con un efecto que no puedes medir?**
+8. ¿Cuándo revisas una decisión?
 
 <details><summary>Respuesta</summary>
 
-Describirlo como riesgo a observar, con fecha de revisión, sin inventar un número.
+En la fecha fijada o cuando cambie un supuesto: un comparable, una oferta, una norma, un costo.
 
 </details>
 
@@ -339,84 +370,76 @@ Describirlo como riesgo a observar, con fecha de revisión, sin inventar un núm
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Variante | condition | Cada forma de trabajo que se compara |
-| Error sembrado | seeded error | Fallo introducido a propósito y anotado |
-| Trampa | decoy | Elemento correcto que puede parecer erróneo |
-| Cobertura | recall | Errores detectados entre los existentes |
-| Precisión | precision | Cambios correctos entre los hechos |
-| Puntuación a ciegas | blind scoring | Evaluación sin conocer el origen de cada salida |
-| Contrabalanceo | counterbalancing | Reparto cruzado de textos, personas y variantes |
-| Sesgo de automatización | automation bias | Confiar de más en lo que propone un sistema |
-| Coste de arranque | setup cost | Esfuerzo que se paga una sola vez |
-| Umbral de decisión | decision threshold | Resultado fijado de antemano que cambia la práctica |
+| Territorio | Territory | Zona geográfica de un derecho |
+| Mercado | Market | Compradores y canales de un tipo de libro |
+| Comparable | Comparable title | Libro similar usado como referencia |
+| Canal | Channel | Vía por la que llega al comprador |
+| Indicador | Indicator | Dato observable que informa una decisión |
+| Sesgo de selección | Selection bias | Conclusión deformada por elegir casos |
+| Licencia | Licence | Permiso de publicar en idioma y territorio |
+| Exportación | Export | Venta de tu edición en otro país |
+| Depósito legal | Legal deposit | Obligación de entregar ejemplares, según país |
+| Sensibilidad | Sensitivity analysis | Cómo cambia el resultado al variar supuestos |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `experimento.md`. Debe cumplir:
+**Artefacto:** `analisis-mercados.md` y `comparables.csv`.
 
-- pregunta, variantes y decisión explícitas;
-- criterios y regla escritos antes de ejecutar;
-- material con clave y trampas;
-- ninguna persona repite un texto;
-- cuentas por variante, con casos graves descritos;
-- tiempo completo;
-- conclusión con alcance y fecha de revisión.
+Lista de verificación:
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Impresiones sobre una sola salida |
-| Suficiente | Tres variantes, criterios previos y cuentas comparables |
-| Sólido | Además puntuación ciega, reparto cruzado, análisis de cuáles errores y límites honrados |
+- Pregunta y criterio de éxito escritos.
+- Tres mercados con los mismos indicadores.
+- Cada dato con fuente y fecha, o marcado como supuesto o sin dato.
+- Comparables con límites declarados.
+- Decisión, prueba barata, umbral y fecha de revisión.
+
+Rúbrica breve:
+
+- **Insuficiente:** cifras sin fuente o elección por tamaño.
+- **Suficiente:** comparación coherente con decisión justificada.
+- **Sólido:** además, sensibilidad, huecos declarados y prueba con umbral.
 
 ## Límites
 
-Medir también cambia lo que se mide. Quien sabe que está en una prueba suele leer con más cuidado del que tendrá un viernes por la tarde con tres entregas pendientes, y ese exceso de atención afecta más a unas variantes que a otras. Por eso conviene, después de adoptar una práctica, seguir anotando durante el trabajo normal lo que se escapa y lo que se estropea: las erratas que avisa un lector, los cambios de sentido detectados en pruebas de imprenta, el tiempo real de una temporada. Si esas notas contradicen el experimento, creételas y vuelve a medir.
+Esta clase no ofrece datos de mercado ni promete resultados. Las cifras, reglas y canales cambian y varían; verifica vigencia y cita fecha. No es asesoría legal, fiscal ni de inversión. Los ejemplos son inventados.
 
-Tampoco compares una vez y cierres la conversación. Una prueba es un argumento, no una sentencia, y el equipo puede tener razones que no caben en la tabla para preferir otra forma de trabajar.
+La IA puede resumir informes, pero también inventa cifras y fuentes con seguridad: abre cada fuente y declara su uso. En accesibilidad y ética, evita generalizar sobre los lectores de un país como si fueran uno, y respeta la privacidad si haces encuestas.
 
-Una prueba de este tamaño orienta una decisión local. No mide «la capacidad de la IA» ni la de una profesión, y no permite inferencias estadísticas. Para afirmaciones generales harían falta muchas más personas, textos y repeticiones, y alguien con formación en diseño experimental.
+### ¿Necesito comprar un informe de mercado?
 
-Los errores sembrados no reproducen toda la dificultad de un original. En edición de fondo o en literatura, donde no hay una respuesta correcta conocida, el método se debilita mucho: allí puedes comparar valoraciones de lectores a ciegas, sabiendo que miden preferencias.
+Depende del riesgo. Para una primera decisión, catálogos, librerías y conversaciones pueden bastar. Si la inversión es grande, un informe puede ayudar, siempre que sepas qué mide.
 
-Si la prueba usa textos ajenos o datos personales, aplica lo visto sobre derechos y privacidad. Medir el trabajo de personas puede estar regulado por la ley laboral o de datos; depende de la ley aplicable y esto no es asesoría legal.
+### ¿Qué pasa si los tres mercados salen flojos?
 
-Sobre accesibilidad, comprueba que la forma de trabajo comparada sea utilizable por quien la va a usar. Marcas que solo se distinguen por color, paneles que un lector de pantalla no anuncia o una interfaz que obliga a usar el ratón pueden cambiar por completo el resultado para una persona concreta. Si el equipo es diverso, pruébalo con quienes lo componen y no supongas que la variante más rápida para uno lo es para todos.
+Es un resultado válido. Puedes decidir no salir, esperar un comparable o una oferta, o reformular el libro para un público que sí identificaste. Escribe la razón y la fecha de revisión; así no repetirás el mismo análisis desde cero.
 
-Y una cuestión ética: el resultado informa la decisión, no la toma. Que una forma sea más barata no dice si la editorial quiere trabajar así ni cómo repartir lo que se ahorre.
+### ¿Puedo decidir con intuición?
 
-### Preguntas frecuentes
+La intuición de quien conoce un mercado vale como hipótesis. Escríbela y busca qué la refutaría.
 
-**¿Cuántos errores hay que sembrar?** No hay un número mágico. Más casos dan cuentas menos frágiles, pero un texto lleno de fallos se corrige de otra manera. Procura que la densidad se parezca a la de tus originales y repite con otro texto.
+### ¿Debo analizar mercados si solo vendo derechos?
 
-**¿Puedo puntuar con otra IA?** Puede ayudar a comparar contra la clave, pero sus juicios habría que verificarlos. Para contar errores sembrados basta una revisión atenta.
-
-**¿Puedo reutilizar el material sembrado para la siguiente medición?** Solo con personas que no lo hayan visto. Conviene guardar varios juegos y anotar quién conoce cada uno. Con la herramienta puedes repetir el mismo material para comprobar si una versión nueva se comporta de otra manera, recordando que un texto publicado o compartido podría dejar de ser una prueba limpia.
-
-**¿Debo compartir el informe con la autora del libro?** Si la decisión afecta a cómo se trabajará su obra, sí, al menos un resumen claro: qué se probó, qué se decidió y qué revisión humana habrá. Permite que objete antes y no después.
-
-**¿Y si nadie quiere ser cronometrado?** Que cada persona anote sus tiempos y entregue solo el total por variante, sin nombres cuando sea posible.
+Sí, aunque de otra manera. Necesitas saber qué editoriales publican cosas afines, cómo suelen recibir propuestas y qué requisitos de entrega piden. El análisis te evita enviar el dossier a quien nunca publicaría tu libro, y te da argumentos concretos para quien sí podría.
 
 ## Fuentes
 
-- NIST, *Artificial Intelligence Risk Management Framework* (AI RMF 1.0). Qué respalda: medir el desempeño en el contexto de uso antes de decidir (sugerida, no consultada en esta versión).
-- NIST, *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1). Qué respalda: la atención a la configuración entre personas y sistemas como fuente de riesgo (sugerida, no consultada en esta versión).
-- Raja Parasuraman y Victor Riley, «Humans and Automation: Use, Misuse, Disuse, Abuse», *Human Factors*, 1997. Qué respalda: la confianza excesiva o escasa en sistemas automáticos (sugerida, no consultada en esta versión).
-- Donald T. Campbell y Julian C. Stanley, *Experimental and Quasi-Experimental Designs for Research*. Qué respalda: las amenazas a una comparación, como el orden y el aprendizaje, y el contrabalanceo (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: la norma contra la que se juzga un cambio de puntuación u ortografía (sugerida, no consultada en esta versión).
+- International Publishers Association, sitio institucional con apartados de datos, estadísticas e informes. https://internationalpublishers.org/ Qué respalda: existencia de la federación y de sus publicaciones; no cifras concretas. (oficial, consultada el 2026-12-26)
+- Cerlalc, boletín *El libro en cifras* y estudios sobre el libro en Iberoamérica. Qué respalda: estadísticas regionales de registro y sector; comprobar vigencia de la edición. (sugerida, no consultada en esta versión)
+- Cámaras y gremios nacionales del libro. Qué respalda: estadísticas sectoriales por país. (sugerida, no consultada en esta versión)
+- EDItEUR, esquema Thema. Qué respalda: categorías temáticas comparables entre países. (sugerida, no consultada en esta versión)
+- Thompson, John B. *Merchants of Culture*, Polity. Qué respalda: estructura y dinámica de la edición comercial. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase recoge Corrección asistida y Edición asistida y las somete a comparación. Se relaciona con Evaluación y métricas de calidad editorial con IA, que amplía los criterios y la rúbrica, y con Registro de procedencia de intervenciones, que permite reconstruir qué hizo cada variante.
-
-Medir dice qué forma de trabajo conviene. No dice qué ocurrió en una obra concreta ya terminada. Para eso está Auditoría de obra asistida: cómo revisar hacia atrás un libro en cuyo proceso intervino la IA, contrastar lo que se declaró con lo que se hizo y proponer correcciones.
+Esta clase conecta Metadatos y precios internacionales con Ferias internacionales de derechos, y anticipa el bloque de Datos, analítica y economía editorial. La siguiente, Proyecto: dossier de localización, reúne todo el bloque en un documento que otra persona podría ejecutar: tu análisis de mercado será su primer capítulo y la razón de las decisiones que siguen.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.17](../../32/17/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.19 →](../../32/19/README.md)**
+**[← Clase 32.17](../../32/17/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.19 →](../../32/19/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

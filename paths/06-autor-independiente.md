@@ -13,13 +13,13 @@ manuscrito, producción, plataformas, metadatos, precio, distribución, marketin
 <!-- partes:inicio -->
 ## Partes del programa que recorre
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md) · clases 22.01–22.20
-- [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) · clases 23.01–23.25
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 25.01–25.24
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 39.01–39.16
-- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · clases 40.01–40.26
+- [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) · clases 24.01–24.25
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
+- [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · clases 26.01–26.24
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) · clases 27.01–27.22
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
+- [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · clases 40.01–40.16
+- [Parte 41 · Marketing del libro y comunidad](../partes/41-marketing-del-libro-y-comunidad.md) · clases 41.01–41.26
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -59,69 +59,69 @@ Seis etapas: negocio del autor, plataformas, producción, calidad, metadatos y c
 **Evidencia al cerrar la etapa:** Plan de carrera a cinco años (clase 22.20) y plataforma mínima de autor (sitio y boletín).
 
 ### Etapa 2 — Plataformas y formatos
-**Partes:** [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
-- [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md)
-- [23.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/23/02/README.md)
-- [23.03 · Kindle y ebook](../classes/23/03/README.md)
-- [23.04 · Paperback y POD](../classes/23/04/README.md)
-- [23.06 · ISBN, ASIN, sello y ediciones](../classes/23/06/README.md)
-- [23.09 · Precio, impresión y regalías](../classes/23/09/README.md)
-- [23.11 · IngramSpark](../classes/23/11/README.md)
-- [23.12 · Draft2Digital](../classes/23/12/README.md)
+**Partes:** [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
+- [24.01 · Autopublicación: panorama y decisiones](../classes/24/01/README.md)
+- [24.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/24/02/README.md)
+- [24.03 · Kindle y ebook](../classes/24/03/README.md)
+- [24.04 · Paperback y POD](../classes/24/04/README.md)
+- [24.06 · ISBN, ASIN, sello y ediciones](../classes/24/06/README.md)
+- [24.09 · Precio, impresión y regalías](../classes/24/09/README.md)
+- [24.11 · IngramSpark](../classes/24/11/README.md)
+- [24.12 · Draft2Digital](../classes/24/12/README.md)
 
 **Evidencia al cerrar la etapa:** Comparativa de plataformas con costos, regalías, derechos retenidos y exclusividad, citando la fuente oficial de cada dato.
 
 ### Etapa 3 — Interior y archivos
-**Partes:** [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
-- [24.13 · Vellum y herramientas de maquetación sencillas](../classes/24/13/README.md)
-- [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-- [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md)
-- [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
-- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
-- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+**Partes:** [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) — 8 clases del itinerario (≈ 16 h).
+- [25.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/25/01/README.md)
+- [25.13 · Vellum y herramientas de maquetación sencillas](../classes/25/13/README.md)
+- [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+- [26.06 · Retícula, mancha y márgenes](../classes/26/06/README.md)
+- [26.07 · Jerarquías y estilos de párrafo](../classes/26/07/README.md)
+- [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+- [27.07 · Validación con EPUBCheck](../classes/27/07/README.md)
+- [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
 
 **Evidencia al cerrar la etapa:** Interior maquetado y EPUB3 validado con EPUBCheck.
 
 ### Etapa 4 — Cubierta y calidad de impresión
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
-- [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
-- [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-- [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
-- [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
-- [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
-- [25.16 · Impresión bajo demanda](../classes/25/16/README.md)
-- [23.18 · Pruebas físicas y QA](../classes/23/18/README.md)
-- [23.24 · Auditoría prepublicación](../classes/23/24/README.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
+- [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
+- [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+- [26.10 · Resolución, formatos de imagen y PDF/X](../classes/26/10/README.md)
+- [26.11 · Papel: tipos, gramaje y volumen](../classes/26/11/README.md)
+- [26.15 · Offset, digital y tirada corta](../classes/26/15/README.md)
+- [26.16 · Impresión bajo demanda](../classes/26/16/README.md)
+- [24.18 · Pruebas físicas y QA](../classes/24/18/README.md)
+- [24.24 · Auditoría prepublicación](../classes/24/24/README.md)
 
 **Evidencia al cerrar la etapa:** Cubierta con briefing, prueba física y auditoría prepublicación.
 
 ### Etapa 5 — Metadatos y descubribilidad
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
-- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
-- [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
-- [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md)
-- [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md)
-- [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md)
-- [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md)
-- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
-- [23.08 · Metadatos y descubribilidad](../classes/23/08/README.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
+- [28.01 · Qué son los metadatos y por qué importan](../classes/28/01/README.md)
+- [28.02 · ISBN: estructura, asignación y errores](../classes/28/02/README.md)
+- [28.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/28/05/README.md)
+- [28.10 · Palabras clave y categorías en tiendas](../classes/28/10/README.md)
+- [28.11 · Sinopsis, texto de ventas y SEO](../classes/28/11/README.md)
+- [28.12 · Metadatos para plataformas de autopublicación](../classes/28/12/README.md)
+- [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
+- [24.08 · Metadatos y descubribilidad](../classes/24/08/README.md)
 
 **Evidencia al cerrar la etapa:** Ficha de metadatos multicanal auditada, con sinopsis y palabras clave probadas.
 
 ### Etapa 6 — Distribución, marketing y lanzamiento
-**Partes:** [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md) · [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
-- [39.10 · Ebooks y distribución digital](../classes/39/10/README.md)
-- [40.01 · Marketing editorial: principios](../classes/40/01/README.md)
-- [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
-- [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
-- [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
-- [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
-- [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md)
-- [23.25 · Proyecto de autopublicación](../classes/23/25/README.md)
+**Partes:** [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Parte 41 · Marketing del libro y comunidad](../partes/41-marketing-del-libro-y-comunidad.md) · [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) — 8 clases del itinerario (≈ 16 h).
+- [40.10 · Ebooks y distribución digital](../classes/40/10/README.md)
+- [41.01 · Marketing editorial: principios](../classes/41/01/README.md)
+- [41.02 · Público objetivo y posicionamiento](../classes/41/02/README.md)
+- [41.07 · Lanzamiento: calendario y plan](../classes/41/07/README.md)
+- [41.15 · Reseñas y prelectores (ARC)](../classes/41/15/README.md)
+- [41.24 · Ética del marketing: reseñas falsas y manipulación](../classes/41/24/README.md)
+- [41.26 · Proyecto: plan de marketing de lanzamiento](../classes/41/26/README.md)
+- [24.25 · Proyecto de autopublicación](../classes/24/25/README.md)
 
-**Evidencia al cerrar la etapa:** Plan de lanzamiento con calendario y proyecto de autopublicación completo (clase 23.25).
+**Evidencia al cerrar la etapa:** Plan de lanzamiento con calendario y proyecto de autopublicación completo (clase 24.25).
 
 ## 🧪 Proyectos y evidencia
 
@@ -160,7 +160,7 @@ Registra cada entrega con la [plantilla de evidencia de clase](../templates/evid
 
 - [16-metadatos](./16-metadatos.md) — para especializarte en descubribilidad
 - [08-diseno-maquetacion](./08-diseno-maquetacion.md) — si te atrae el diseño del libro
-- [25-marketing-libro](./25-marketing-libro.md) — para profundizar en el marketing del libro
+- [26-marketing-libro](./25-marketing-libro.md) — para profundizar en el marketing del libro
 - [12-derechos-propiedad-intelectual](./12-derechos-propiedad-intelectual.md) — para contratos y licencias
 
 ---

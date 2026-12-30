@@ -15,7 +15,7 @@ tesis, investigación, estructura, ensayo, divulgación, propuesta de libro, ver
 - [Parte 02 · Fundamentos de escritura](../partes/02-fundamentos-de-escritura.md) · clases 02.01–02.16
 - [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
 - [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) · clases 34.01–34.18
 - [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
 - [Parte 17 · Escritura avanzada y voz propia](../partes/17-escritura-avanzada-y-voz-propia.md) · clases 17.01–17.18
 <!-- partes:fin -->
@@ -57,15 +57,15 @@ Cinco etapas. La investigación (Etapa 2) precede a la escritura, pero conviene 
 **Evidencia al cerrar la etapa:** Texto breve de 1.000 palabras con registro explícito y referencias bien formadas.
 
 ### Etapa 2 — Investigación y documentación
-**Partes:** [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
-- [33.01 · Preguntas de investigación](../classes/33/01/README.md)
-- [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md)
-- [33.03 · Búsqueda en catálogos y bases de datos](../classes/33/03/README.md)
-- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
-- [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
-- [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
-- [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
-- [33.15 · Dossier de documentación](../classes/33/15/README.md)
+**Partes:** [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
+- [34.01 · Preguntas de investigación](../classes/34/01/README.md)
+- [34.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/34/02/README.md)
+- [34.03 · Búsqueda en catálogos y bases de datos](../classes/34/03/README.md)
+- [34.06 · Evaluación de fuentes](../classes/34/06/README.md)
+- [34.08 · Zotero y gestores de referencias](../classes/34/08/README.md)
+- [34.09 · Citas, paráfrasis y plagio](../classes/34/09/README.md)
+- [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
+- [34.15 · Dossier de documentación](../classes/34/15/README.md)
 
 **Evidencia al cerrar la etapa:** Dossier de documentación con pregunta, fuentes clasificadas, gestor de referencias y verificación de cifras.
 
@@ -83,14 +83,14 @@ Cinco etapas. La investigación (Etapa 2) precede a la escritura, pero conviene 
 **Evidencia al cerrar la etapa:** Un ensayo y una pieza de divulgación sobre el mismo tema, con tesis y público distintos.
 
 ### Etapa 4 — Aparato crítico y propuesta de libro
-**Partes:** [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
+**Partes:** [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) — 8 clases del itinerario (≈ 16 h).
 - [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
 - [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
 - [12.13 · Notas al pie y aparato crítico](../classes/12/13/README.md)
 - [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
 - [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
-- [33.12 · Investigación para no ficción](../classes/33/12/README.md)
-- [33.16 · Trazabilidad: de la nota al texto final](../classes/33/16/README.md)
+- [34.12 · Investigación para no ficción](../classes/34/12/README.md)
+- [34.16 · Trazabilidad: de la nota al texto final](../classes/34/16/README.md)
 - [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
 
 **Evidencia al cerrar la etapa:** Ensayo de 3.000 palabras con aparato crítico (proyecto 12.16) y propuesta de libro de no ficción.
@@ -144,8 +144,8 @@ Registra cada entrega con la [plantilla de evidencia de clase](../templates/evid
 ## ➡️ Siguientes rutas
 
 - [14-publicacion-cientifica](./14-publicacion-cientifica.md) — si tu no ficción es académica
-- [24-articulos](./24-articulos.md) — para publicar artículos y ensayos
-- [23-periodismo](./23-periodismo.md) — si te inclinas al reportaje y la crónica
+- [25-articulos](./24-articulos.md) — para publicar artículos y ensayos
+- [24-periodismo](./23-periodismo.md) — si te inclinas al reportaje y la crónica
 - [06-autor-independiente](./06-autor-independiente.md) — para publicar tu libro de forma autónoma
 
 ---

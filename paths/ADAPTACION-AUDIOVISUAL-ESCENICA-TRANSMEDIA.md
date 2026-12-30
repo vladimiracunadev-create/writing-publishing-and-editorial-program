@@ -57,58 +57,58 @@ Detalle de cada perfil en el [índice de roles](../roles/README.md). El programa
 
 ### Etapa 2 · Teoría de la adaptación y lenguaje audiovisual
 
-**Partes:** [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+**Partes:** [Parte 45 · Adaptación, transmedia y narrativa multiformato](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 46 · Guion, dramaturgia y escritura audiovisual](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
-- [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
-- [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md)
-- [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
-- [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md)
-- [45.03 · Estructura del largometraje](../classes/45/03/README.md)
-- [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md)
-- [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
+- [45.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/45/01/README.md)
+- [45.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/45/02/README.md)
+- [46.01 · Lenguaje audiovisual para escritores](../classes/46/01/README.md)
+- [46.02 · Formato de guion cinematográfico](../classes/46/02/README.md)
+- [46.03 · Estructura del largometraje](../classes/46/03/README.md)
+- [46.04 · Escena, secuencia y transiciones visuales](../classes/46/04/README.md)
+- [46.05 · Diálogo cinematográfico y subtexto](../classes/46/05/README.md)
 
 **Evidencia al cerrar la etapa:** memo de adaptación que declara qué se conserva, qué se transforma y por qué.
 
 ### Etapa 3 · Cine, serie y teatro
 
-**Partes:** [Parte 44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+**Partes:** [Parte 45](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 46](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
-- [44.03 · Novela a largometraje: tratamiento, secuencias y guion](../classes/44/03/README.md)
-- [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md)
-- [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md)
-- [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md)
-- [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md)
-- [45.10 · Showrunner: rol y responsabilidades](../classes/45/10/README.md)
-- [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md)
+- [45.03 · Novela a largometraje: tratamiento, secuencias y guion](../classes/45/03/README.md)
+- [45.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/45/04/README.md)
+- [45.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/45/05/README.md)
+- [46.08 · Guion de series: biblia y arco de temporada](../classes/46/08/README.md)
+- [46.09 · Sala de guionistas y trabajo colaborativo](../classes/46/09/README.md)
+- [46.10 · Showrunner: rol y responsabilidades](../classes/46/10/README.md)
+- [46.14 · Dramaturgia teatral: estructura y espacio](../classes/46/14/README.md)
 
 **Evidencia al cerrar la etapa:** tratamiento y escaleta de largometraje, biblia de serie con piloto y estructura de dos actos teatrales.
 
 ### Etapa 4 · Otros medios y transmedia
 
-**Partes:** [Parte 44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md)
+**Partes:** [Parte 45](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) y [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md)
 
-- [44.06 · Libro a musical, animación y formatos híbridos](../classes/44/06/README.md)
-- [44.07 · Libro a cómic y novela gráfica](../classes/44/07/README.md)
-- [44.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/44/08/README.md)
-- [44.09 · Libro a podcast y ficción sonora](../classes/44/09/README.md)
-- [44.11 · Transmedia: un universo, múltiples medios](../classes/44/11/README.md)
-- [44.20 · Proyecto: biblia transmedia de un universo](../classes/44/20/README.md)
-- [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md)
+- [45.06 · Libro a musical, animación y formatos híbridos](../classes/45/06/README.md)
+- [45.07 · Libro a cómic y novela gráfica](../classes/45/07/README.md)
+- [45.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/45/08/README.md)
+- [45.09 · Libro a podcast y ficción sonora](../classes/45/09/README.md)
+- [45.11 · Transmedia: un universo, múltiples medios](../classes/45/11/README.md)
+- [45.20 · Proyecto: biblia transmedia de un universo](../classes/45/20/README.md)
+- [46.16 · Guion radiofónico y audiodrama](../classes/46/16/README.md)
 
 **Evidencia al cerrar la etapa:** una adaptación breve a cómic y otra a audio, más un mapa transmedia del universo.
 
 ### Etapa 5 · Derechos, pitch y producción
 
-**Partes:** [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) y [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md)
+**Partes:** [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) y [Parte 47 · Escena, pantalla y producción de obras](../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
-- [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
-- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-- [36.09 · Derechos audiovisuales y derivados](../classes/36/09/README.md)
-- [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md)
-- [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md)
-- [46.14 · Producción ejecutiva y financiamiento](../classes/46/14/README.md)
-- [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md)
-- [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md)
+- [45.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/45/12/README.md)
+- [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+- [37.09 · Derechos audiovisuales y derivados](../classes/37/09/README.md)
+- [45.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/45/18/README.md)
+- [46.23 · Pitch, logline y dossier de guion](../classes/46/23/README.md)
+- [47.14 · Producción ejecutiva y financiamiento](../classes/47/14/README.md)
+- [47.28 · Proyecto: carpeta de producción de una adaptación](../classes/47/28/README.md)
+- [45.19 · Simulador: adaptar una misma obra a tres medios](../classes/45/19/README.md)
 
 **Evidencia al cerrar la etapa:** matriz de derechos, pitch con dossier y carpeta de producción esbozada.
 
@@ -150,19 +150,19 @@ Detalle de cada perfil en el [índice de roles](../roles/README.md). El programa
 
 ## 📚 Documentación de apoyo
 
-[Adaptación libro-cine-serie-teatro](../docs/ADAPTACION-LIBRO-CINE-SERIE-TEATRO.md) · [Propiedad intelectual y contratos](../partes/36-propiedad-intelectual-y-derechos.md) · [Glosario](../docs/GLOSARIO.md) · [Evaluación y portafolio](../docs/EVALUACION-Y-PORTAFOLIO.md)
+[Adaptación libro-cine-serie-teatro](../docs/ADAPTACION-LIBRO-CINE-SERIE-TEATRO.md) · [Propiedad intelectual y contratos](../partes/37-propiedad-intelectual-y-derechos.md) · [Glosario](../docs/GLOSARIO.md) · [Evaluación y portafolio](../docs/EVALUACION-Y-PORTAFOLIO.md)
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
 - [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
 - [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 07.01–07.34
 - [Parte 08 · Géneros y tipos de libros](../partes/08-generos-y-tipos-de-libros.md) · clases 08.01–08.39
-- [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · clases 44.01–44.20
-- [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · clases 45.01–45.24
-- [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md) · clases 46.01–46.28
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 35.01–35.18
-- [Parte 50 · Carrera, innovación y proyecto final](../partes/50-carrera-innovacion-y-proyecto-final.md) · clases 50.01–50.19
+- [Parte 45 · Adaptación, transmedia y narrativa multiformato](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · clases 45.01–45.20
+- [Parte 46 · Guion, dramaturgia y escritura audiovisual](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · clases 46.01–46.24
+- [Parte 47 · Escena, pantalla y producción de obras](../partes/47-escena-pantalla-y-produccion-de-obras.md) · clases 47.01–47.28
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
+- [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md) · clases 36.01–36.18
+- [Parte 51 · Carrera, innovación y proyecto final](../partes/51-carrera-innovacion-y-proyecto-final.md) · clases 51.01–51.19
 <!-- partes:fin -->
 
 ---

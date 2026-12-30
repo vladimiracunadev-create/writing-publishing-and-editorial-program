@@ -1,347 +1,376 @@
 <div align="center">
 
-# 📗 Clase 28.15 — Figuras, tablas y datos suplementarios
+# 📗 Clase 28.15 — Calidad de metadatos y auditoría
 
-**Bloque 28 · Publicación científica y editorial académica · clase 15 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 15 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.14](../../28/14/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.16 →](../../28/16/README.md)**
+**[← Clase 28.14](../../28/14/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.16 →](../../28/16/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-En Estilos de referencia y normalización aprendiste a presentar de forma coherente las fuentes ajenas. Ahora toca la presentación de tus propios resultados: las figuras, las tablas y el material que no cabe en el artículo. Ya viste en JATS XML: fundamentos cómo se marcan, con etiqueta, pie, texto alternativo y archivo. Aquí preguntamos qué debe contener cada pieza para que comunique.
+Has construido fichas para tiendas, para distribución y para bibliotecas. Sabes qué es un identificador, cómo se valida un dígito de control y cómo se describe un producto en ONIX. Todo eso respondía a la pregunta «¿cómo se hace un dato?». Ahora la pregunta es otra: «¿cómo sé que los datos que ya existen están bien?».
 
-El caso conductor es ficticio. Tomasa Quilodrán ha preparado su artículo sobre vegetación de orilla con tres figuras y dos tablas. Ximena Antilef, la editora, las mira durante un minuto y le hace una pregunta: «Si alguien ve solo esta figura, ¿qué entiende?». La primera es un gráfico de barras con los ejes sin unidades. La tercera es un mapa que Tomasa copió de un informe de otra institución «porque estaba en internet».
+El caso es inventado. La distribuidora Norte Libros ha recibido tres reclamaciones en un mes: un libro que llegó con otro contenido del que decía la ficha, una preventa anunciada para una fecha que ya había pasado y una biblioteca que no encontró un título por el nombre de su autora. Inés Robledo, responsable de catálogo, administra algo más de dos mil fichas. No puede revisarlas todas esta semana. Tampoco puede contestar «creo que están bien».
 
-Aprenderás a decidir qué contar con texto, tabla o figura, a construir cada una para que se entienda por sí sola, a cuidar su calidad técnica, a gestionar derechos y a organizar los datos suplementarios. Producirás tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso.
-
-Necesitas una hoja de cálculo, algún programa que dibuje gráficos, unos datos propios o inventados y claramente señalados como tales, y la guía de una revista para consultar sus requisitos.
+Vas a producir `informe-auditoria.md`, un informe con la muestra revisada, los criterios, los errores hallados, sus causas probables y las acciones correctivas, con la hoja de revisión que lo respalda.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Elegir entre texto, tabla y figura según lo que quien lee necesita hacer con los datos.
-2. Construir títulos, leyendas y notas que permitan entender cada elemento sin el cuerpo del artículo.
-3. Detectar representaciones que engañan, aun sin mala intención.
-4. Preparar tablas estructuradas y accesibles.
-5. Aplicar requisitos técnicos de imagen y color verificando los de la revista.
-6. Gestionar la procedencia y los permisos de material ajeno.
-7. Organizar el material suplementario con nombres, descripciones y versiones claras.
+1. Definir criterios de calidad operativos para campos concretos, con ejemplos de cumplimiento y fallo.
+2. Distinguir completitud, validez, exactitud, coherencia y actualidad, y saber cómo se comprueba cada una.
+3. Elegir una muestra adecuada a la pregunta y explicar qué no permite concluir.
+4. Registrar hallazgos de modo que otra persona pueda reproducirlos.
+5. Calcular indicadores sencillos sin atribuirles más precisión de la que tienen.
+6. Priorizar correcciones por gravedad y frecuencia y proponer una causa raíz.
+
+La auditoría que aprenderás es modesta a propósito: se puede hacer con una hoja de cálculo y paciencia. Lo que la hace seria no es el instrumento, sino que cada afirmación se pueda comprobar.
 
 ## Por qué importa
 
-Muchos lectores miran las figuras antes de leer el texto. Si la figura confunde, algunos no leerán más; si engaña, se llevarán una conclusión falsa con la impresión de haberla visto con sus propios ojos. Una figura tiene una fuerza persuasiva que una frase no tiene.
+Los errores de metadatos tienen una propiedad incómoda: casi nunca se ven desde dentro. Quien cargó la ficha la mira y reconoce lo que quiso escribir. El sistema la acepta porque el formato es correcto. El fallo aparece fuera, en la pantalla de un librero o en la búsqueda de un lector, y muchas veces nadie lo reporta: simplemente no compran o no encuentran.
 
-Las figuras además viajan solas. Alguien las copia en una presentación, un periodista las reproduce, un buscador las muestra separadas. Lo que no está en la imagen y su pie desaparece en ese viaje. De ahí la exigencia de autonomía: no porque el artículo no importe, sino porque la figura llega donde el artículo no.
+Auditar es ir a buscar esos fallos antes de que los encuentre otro, y hacerlo de manera que la conclusión no dependa de la impresión de quien revisa. Además, una auditoría bien hecha cambia la conversación. «Las fichas están fatal» no permite decidir nada. «De cien fichas revisadas, dieciocho tenían la fecha contradictoria entre dos sistemas, y catorce de ellas provenían de la misma importación» permite actuar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Elegir formato | Según se busque valor exacto o patrón | Evita obligar a descifrar |
-| Autonomía | Título, ejes, leyenda y nota completos | La figura circula sola |
-| Honestidad visual | Escalas y recortes declarados | Previene conclusiones falsas |
-| Accesibilidad | Alternativas textuales y contraste | Muchas personas no perciben igual |
-| Derechos | Permiso o licencia verificada | Publicar lo ajeno sin derecho tiene consecuencias |
+| Criterios | Convierten la opinión en comprobación | Dos revisores llegan al mismo resultado |
+| Muestra | Permite estimar sin mirar todo | Ahorra tiempo y limita conclusiones |
+| Evidencia | Cada hallazgo apunta a una fuente | Hace corregible el error |
+| Causa raíz | Sitúa el origen en un proceso | Evita que el fallo vuelva |
+| Seguimiento | Se mide de nuevo | Comprueba que la corrección sirvió |
 
 ## La idea, paso a paso
 
-### Para qué sirve cada forma
+### Calidad significa adecuada para un uso
 
-El texto, la tabla y la figura no son intercambiables. El **texto** explica, relaciona y argumenta. La **tabla** ordena valores para que se puedan consultar y comparar con precisión. La **figura** hace visible una forma: una tendencia, una distribución, una relación, una disposición en el espacio o un proceso.
+Un dato no es bueno en abstracto. Es bueno para algo. El grosor del lomo es irrelevante para quien busca en un catálogo y decisivo para quien embala. La descripción de dos mil caracteres es útil en una tienda y sobra en un registro de almacén. Por eso la primera tarea de una auditoría es preguntar: ¿para qué se usan estos datos y quién sufre si fallan?
 
-La pregunta guía es qué tiene que hacer el lector. Si debe saber el número exacto, necesita una tabla o una frase. Si debe percibir que algo sube, baja o se agrupa, una figura. Si debe entender por qué, el texto.
+Con esa respuesta eliges los campos que revisarás y el nivel de exigencia. Inés responde que las reclamaciones vienen de tres usos: pedir el producto correcto, saber cuándo está disponible y encontrar el libro por su autoría. Su auditoría empezará por identificador, título, formato, fecha, disponibilidad y nombres. La materia y la descripción quedan para una segunda ronda, y lo dirá en el informe.
 
-![Cuatro cuadrantes que cruzan cantidad de datos con si importa el valor exacto o el patrón, para elegir entre frase, tabla, figura o combinación](../../../assets/diagramas/clases/28-15-1.svg)
+**Contraejemplo.** Auditar «todos los campos de todas las fichas» suena riguroso y suele terminar en una hoja inmensa que nadie lee. Lo importante queda enterrado entre comas sobrantes.
 
-La matriz cruza la cantidad de datos con el tipo de interés. Sostiene que la figura no es automáticamente mejor: dos cifras en un gráfico ocupan espacio y no aportan. Deja de valer cuando hay más de una necesidad; a veces un artículo muestra el patrón en una figura y ofrece los valores exactos en una tabla suplementaria, sin repetir lo mismo en el cuerpo.
+### Las dimensiones de la calidad
 
-Un principio de economía: no digas lo mismo tres veces. Si la tabla está, el texto no debe recitarla celda por celda; debe señalar lo que importa de ella.
+Conviene separar propiedades que se comprueban de modos distintos.
 
-**Contraejemplo.** Un gráfico circular con once porciones de tamaños parecidos. El ojo compara mal los ángulos, los colores se repiten y la leyenda obliga a ir y volver. Una tabla ordenada de mayor a menor haría el trabajo mejor.
+La **validez** pregunta si el valor tiene la forma permitida: un ISBN de trece dígitos con dígito de control correcto, una fecha que existe, un código que está en la lista. Se puede automatizar casi por completo.
 
-### Elegir el tipo de gráfico
+La **completitud** pregunta si están los campos que el uso exige. Un campo vacío es visible; uno relleno con «sin datos», «ver web» o un punto es un vacío disfrazado, y hay que contarlo como tal.
 
-Una vez decidido que habrá figura, queda escoger cuál. Cada tipo contesta una pregunta. Las **barras** comparan cantidades entre categorías. Las **líneas** muestran cómo cambia algo a lo largo de una variable ordenada, como el tiempo; unir con líneas categorías sin orden sugiere una continuidad que no existe. Los **puntos de dispersión** muestran la relación entre dos medidas y dejan ver cada caso. Los **histogramas** y los diagramas de caja describen cómo se reparten los valores. Un **mapa** muestra dónde, y un **diagrama** muestra cómo se relacionan partes o en qué orden ocurren.
+La **coherencia** pregunta si los valores no se contradicen, dentro de una ficha y entre sistemas: dos fechas distintas, un formato electrónico con peso, una edición segunda sin fecha posterior a la primera.
 
-Para Tomasa, la pregunta «¿retienen más los tramos con vegetación?» compara dos grupos y admite puntos por tramo. La pregunta «¿cambia el efecto con la intensidad de la lluvia?» pide dispersión, con la intensidad en el eje horizontal. La pregunta «¿dónde están los tramos?» pide un mapa o un esquema del río. Son tres figuras porque son tres preguntas, no porque se quiera llenar espacio.
+La **exactitud** pregunta si el dato corresponde a la realidad. Exige mirar el libro, el archivo o el contrato. Una fecha puede ser válida, completa y coherente en todos los sistemas, y falsa, porque todos la copiaron del mismo error.
 
-Desconfía de los efectos decorativos. Las barras en tres dimensiones deforman la lectura de las alturas; los fondos con textura compiten con los datos; las sombras no informan. Todo trazo que no ayuda a comprender ocupa atención que debería ir a los datos.
+La **actualidad** pregunta si el dato sigue siendo cierto. La disponibilidad de ayer no es la de hoy.
 
-### La autonomía
+![Cuatro niveles de comprobación desde la forma del dato hasta su correspondencia con el libro real](../../../assets/diagramas/clases/28-15-3.svg)
 
-Una figura o tabla es **autónoma** cuando alguien puede entender qué muestra sin buscar en el cuerpo del texto. No significa que reemplace al artículo, sino que no depende de él para ser legible.
+La figura apila cuatro de esas propiedades desde la que se comprueba con una regla hasta la que exige contrastar con el objeto. Sostiene que cada nivel superior cuesta más y aporta algo que los inferiores no pueden dar: una ficha puede superar los tres primeros y seguir siendo falsa. No vale como orden rígido de trabajo, porque a veces un fallo de exactitud se descubre antes por una reclamación que por una regla, y la actualidad atraviesa todas las capas.
 
-![Cinco capas anidadas que van del dato dibujado hasta el texto alternativo, mostrando lo que se necesita para entender una figura sin leer el artículo](../../../assets/diagramas/clases/28-15-2.svg)
+### De la propiedad al criterio
 
-Las capas van desde lo que se dibuja hasta lo que se ofrece a quien no ve. Sostienen que cada capa necesita de la anterior: una leyenda impecable no sirve sobre ejes sin unidades. La figura de capas no muestra el orden en que se diseña, solo lo que debe estar al final.
+Un **criterio** es una regla concreta que permite decir «cumple» o «no cumple». «Fecha correcta» no es un criterio. «La fecha de publicación tiene formato año, mes y día, existe en el calendario y coincide con la de la ficha maestra» sí lo es.
 
-El **título** dice qué se muestra, en qué población o lugar y en qué periodo: «Sedimento recogido por tramo tras tres lluvias, río del ejemplo, invierno». Evita «Resultados» y evita también el título que afirma la conclusión sin que los datos la sostengan.
+Cada criterio útil declara cinco cosas: el campo, la regla, la fuente contra la que se compara, la gravedad y qué hacer cuando no se puede comprobar. Esta última evita un error habitual: marcar como correcto lo que no se ha podido verificar. Si no tienes el ejemplar para comprobar el número de páginas, el resultado es «no comprobable», no «cumple».
 
-Los **ejes** llevan nombre y unidad: «Sedimento (kg por metro de orilla)». Un número sin unidad no significa nada. La escala debe leerse; si es logarítmica, debe decirlo.
+Ejemplos de la hoja de Inés:
 
-La **leyenda** explica símbolos, colores y líneas, preferiblemente junto a ellos. Rotular directamente las líneas suele ser mejor que obligar a consultar una caja aparte.
+- ISBN: trece dígitos, dígito de control correcto y asociado al mismo título en la ficha maestra. Gravedad alta.
+- Autoría: la forma coincide con la preferida registrada; las variantes se anotan aparte. Gravedad media.
+- Disponibilidad: coincide con la existencia real del almacén en la fecha de revisión. Gravedad alta.
+- Descripción: no está vacía, no contiene precios ni fechas caducas y habla de este libro. Gravedad baja en esta ronda.
 
-La **nota** completa lo que no cabe en el título: cuántas observaciones hay, qué representan las barras de error (desviación estándar, error estándar, intervalo de confianza o rango son cosas distintas), qué significan las abreviaturas, de dónde salen los datos y quién autoriza la reproducción.
+### Error o decisión
 
-### Representar sin engañar
+No todo lo que sorprende es un error. Una descripción distinta en dos canales puede ser una adaptación deliberada. Un subtítulo ausente en un sistema que no tiene ese campo es una pérdida conocida. Un precio diferente en otro país es una política.
 
-Una figura puede ser exacta en cada número y falsa en la impresión. Estas son las trampas más comunes.
+Para separarlos necesitas un sitio donde las decisiones estén escritas: la tabla de equivalencias y el registro de cambios que aprendiste a mantener. Si la diferencia está explicada allí, es una decisión. Si no está, es un hallazgo, y la respuesta puede ser corregir el dato o documentar la decisión. Ambas cierran el hallazgo; callar no.
 
-El **eje truncado**. En un gráfico de barras, la longitud de la barra representa la cantidad; si el eje empieza en un valor alto, una diferencia pequeña parece enorme. En barras, empieza en cero. En gráficos de líneas o puntos puede ser legítimo usar otro rango para ver variaciones, si se indica claramente.
+**Ejemplo.** Inés ve que un libro aparece como de 208 páginas en la distribuidora y 224 en la editorial. Antes de marcar error pregunta el criterio: una cuenta páginas numeradas y la otra todas las del interior. No hay dato falso, hay un criterio no compartido. El hallazgo es real, pero es de proceso: hay que acordar qué se cuenta.
 
-La **escala desigual** entre paneles que se comparan. Si cada uno tiene su propio eje sin avisar, el lector creerá que los valores son parecidos o distintos según convenga al dibujo.
+### La muestra
 
-El **promedio que esconde**. Una barra con la media de un grupo puede ocultar que los datos forman dos grupos separados. Mostrar los puntos individuales, cuando son pocos, es una defensa sencilla.
+Revisar dos mil fichas a mano llevaría semanas. Una **muestra** es un subconjunto que se revisa para aprender algo del conjunto. Cómo la elijas decide qué puedes afirmar.
 
-El **doble eje** con dos escalas puede sugerir una relación que se fabrica ajustando los rangos. Úsalo con extrema prudencia.
+Una **muestra aleatoria** da a cada ficha la misma posibilidad de salir; con una hoja de cálculo basta asignar un número al azar y ordenar. Sirve para estimar la proporción general de fallos. Una **muestra dirigida** elige las fichas donde sospechas problemas: las importadas en cierta fecha, las reclamadas, las de un sello. Sirve para encontrar errores y entender sus causas, pero no para decir qué porcentaje del catálogo falla.
 
-El **recorte** y el **realce** de imágenes. Ajustar brillo o contraste de manera uniforme puede ser aceptable si se declara; borrar, clonar, unir partes de fotos distintas sin señalarlo, o realzar solo una zona, altera la evidencia. En Integridad verás por qué esto se considera falsificación.
+Las dos son legítimas si no se confunden. Inés toma cien fichas al azar para medir y, aparte, las veinte relacionadas con las reclamaciones para diagnosticar. No las suma.
 
-El **orden y el color con carga**. Poner en rojo lo que se quiere que parezca peligroso orienta el juicio antes de que el lector piense.
+**Cuánto es suficiente.** Depende de la precisión que necesites y de lo raro que sea el fallo. Una muestra pequeña detecta bien lo frecuente y puede no ver un error grave que ocurre en una de cada quinientas fichas. Si algo así sería intolerable, por ejemplo un ISBN equivocado, no confíes en la muestra: revisa todo el catálogo con una regla automática.
 
-Ante cada figura, hazte una pregunta: ¿qué concluiría alguien que la mira diez segundos? Si esa conclusión no es la que los datos sostienen, cámbiala.
+### Registrar los hallazgos
 
-### Fotografías, mapas y diagramas
+Cada hallazgo es una fila con: identificador de la ficha, campo, criterio incumplido, valor encontrado, valor esperado, fuente con la que se comprobó, gravedad, quién revisó y cuándo. Con eso otra persona puede verificarlo sin preguntarte.
 
-Las imágenes que no nacen de una hoja de cálculo tienen exigencias propias. Una **fotografía** científica necesita decir qué se ve, cuándo y dónde se tomó, y con qué referencia de tamaño: una barra de escala o un objeto de dimensiones conocidas. Sin escala, una piedra y un peñasco se parecen. Si la foto es parte de la evidencia, se conserva el archivo original sin procesar y se anota cada ajuste.
+Evita dos costumbres. La primera, corregir mientras revisas: destruyes la evidencia y ya no puedes contar ni buscar la causa. Primero se registra, después se corrige. La segunda, escribir juicios en lugar de hechos: «ficha descuidada» no se puede arreglar; «el campo autor contiene el nombre de la traductora» sí.
 
-Un **mapa** necesita orientación, escala, leyenda y la fuente de sus datos geográficos, que suelen tener licencia propia. Debe mostrar lo que el argumento necesita: un mapa del río con todos los caminos de la región distrae de los ocho tramos. Cuida además que no revele ubicaciones que deban protegerse, como sitios arqueológicos o poblaciones de especies amenazadas, ni la vivienda de alguien que participó en el estudio.
+Guarda además una copia de los datos tal como estaban al empezar, con su fecha. Si el catálogo cambia durante la auditoría, sabrás de qué versión hablas.
 
-Un **diagrama** de proceso o de diseño experimental explica mejor que tres párrafos cómo se organizó un estudio. Sus flechas deben significar siempre lo mismo dentro de la figura: si una flecha indica «luego» y otra «causa», el lector lo confundirá. Cuando el diagrama representa una hipótesis, dilo, para que no se lea como un resultado comprobado.
+### Indicadores sencillos
 
-### Las tablas
+Con las filas puedes calcular proporciones. La **proporción de fichas con al menos un fallo** indica cuántos libros están afectados. La **proporción de cumplimiento por criterio** indica qué regla falla más. La **tasa de no comprobables** indica lo que no sabes.
 
-Una tabla útil tiene un título que la sitúa, encabezados claros con unidades, una disposición que facilite la comparación prevista y pocas líneas decorativas. Los valores que se comparan suelen ir en columnas, con la misma cantidad de decimales y alineados por la coma o el punto decimal. No presentes más precisión de la que tiene tu medición: tres decimales en una estimación gruesa engañan.
+**Ejemplo ficticio.** De cien fichas al azar, 23 tienen al menos un fallo. Por criterio: fecha, 14; autoría, 9; disponibilidad, 6; ISBN, 1. La suma supera 23 porque varias fichas fallan en más de un campo. Siete disponibilidades no se pudieron comprobar. Inés escribe: «23 de 100 fichas revisadas presentan algún fallo en los campos auditados». No escribe «el 23 por ciento del catálogo está mal»: la muestra estima, con un margen que no conviene ocultar, y solo sobre los campos revisados.
 
-Las celdas vacías necesitan significado. ¿No se midió, no hubo, el valor es cero? Son cosas distintas. Usa marcas definidas en la nota y explícalas.
+Un indicador único de calidad, del tipo «puntuación 87», resume y esconde. Si lo usas, acompáñalo siempre del desglose, porque diez descripciones cortas y un ISBN erróneo no son equivalentes.
 
-Para que sea accesible, la tabla debe ser texto con estructura, con celdas de encabezado identificadas. Evita las celdas combinadas en exceso y las tablas anidadas, que un lector de pantalla recorre mal. Nunca la entregues como imagen. Si es tan grande que no se entiende, quizá sean dos tablas, o su sitio es el suplemento.
+### Priorizar
 
-### Precisión, redondeo y totales
+![Cuatro cuadrantes que cruzan gravedad del error con su frecuencia para ordenar las correcciones](../../../assets/diagramas/clases/28-15-2.svg)
 
-En las tablas y los gráficos aparecen problemas de aritmética que el lector nota enseguida. Si cada porcentaje está redondeado, la suma puede dar 99 o 101; una nota lo explica y evita que parezca un error. Si hay totales, compruébalos con los datos originales y no con las cifras ya redondeadas. Si un porcentaje se calcula sobre una base pequeña, muestra también el número de casos: «50 %» puede significar uno de dos.
+El cuadro ordena las correcciones cruzando cuánto daña un error y cuántas veces aparece. Sostiene que lo grave va primero aunque sea raro, y que lo frecuente pide actuar sobre el proceso aunque sea leve. Deja de valer cuando hay dependencias: a veces un error leve, como un formato de fecha mal interpretado, es la causa de uno grave, y hay que arreglarlo antes. También cambia con el momento: antes de un lanzamiento, los campos de ese libro suben de prioridad.
 
-La coherencia entre piezas es otra revisión necesaria. El número de tramos en la figura, en la tabla y en los métodos debe coincidir; si en una pieza se excluyó un caso, se dice en cuál y por qué. El editor que cruza esas cifras encuentra a menudo más problemas que el que revisa la ortografía, y los encuentra antes de que los encuentre un lector.
+Gravedad se define por el efecto: impide vender o entrega otra cosa; cobra mal; promete una fecha falsa; reduce la visibilidad; afea. Escribe la escala antes de revisar para que no se decida según el humor.
 
-Las unidades deben ser las mismas en todo el artículo, escritas según el sistema que use la revista. Mezclar kilogramos en una tabla con gramos en una figura obliga a convertir y facilita equivocarse.
+### La causa raíz
 
-### Calidad técnica de las imágenes
+Si catorce fechas fallan del mismo modo, hay un proceso produciéndolas. Para encontrarlo, pregunta por qué varias veces y comprueba cada respuesta. ¿Por qué la fecha difiere? Porque el sistema de la distribuidora muestra día y mes cambiados. ¿Por qué? Porque una importación leyó las fechas en otro orden. ¿Por qué? Porque la hoja de origen no fijaba el formato. La acción correctiva no es arreglar catorce fichas: es exigir un formato inequívoco en la importación y añadir una comprobación que rechace lo dudoso.
 
-Hay dos grandes familias. Las imágenes **vectoriales** describen formas con instrucciones y se amplían sin perder nitidez; convienen a gráficos, diagramas y mapas dibujados. Las imágenes de **mapa de bits** están hechas de píxeles y, al ampliarlas, se ven los cuadrados; son las fotografías y capturas.
+No te quedes con «error humano». Las personas se equivocan siempre; la pregunta es qué permitió que la equivocación llegara al catálogo sin que nada la detuviera.
 
-Para las de mapa de bits, importa el número de píxeles en relación con el tamaño al que se imprimirán. Las revistas fijan resoluciones mínimas y formatos, que varían y conviene verificar en su guía. No sirve aumentar la resolución en un programa: eso añade píxeles inventados sin añadir detalle. Guarda siempre el original.
+### Corregir y comprobar
 
-Lo que se lee en la figura debe leerse al tamaño final. Un rótulo cómodo en tu pantalla puede ser ilegible cuando la figura ocupe media columna. Haz la prueba: reduce al ancho previsto e imprime.
+La corrección sigue el orden que ya conoces: se arregla la fuente maestra y desde ella se propagan los canales. Después se mira el destino. Una corrección enviada no es una corrección aplicada. Algunos sistemas conservan el dato antiguo, o una fuente de terceros lo vuelve a imponer.
 
-Sobre el **color**: parte de los lectores no distingue ciertas combinaciones, como algunos tonos de rojo y verde, y muchas impresiones son en escala de grises. No confíes solo en el color: añade formas, patrones de línea o rótulos directos.
+Cierra el ciclo midiendo de nuevo: una muestra nueva, con los mismos criterios, pasado un tiempo razonable. Si la proporción no baja, la causa no era la que creías.
 
-### Texto alternativo
+![Ciclo de cinco pasos: definir criterios, tomar muestra, revisar, analizar causas y corregir, para volver a definir](../../../assets/diagramas/clases/28-15-1.svg)
 
-El **texto alternativo** transmite a quien no ve la figura lo que la figura comunica. No es el título repetido. Para un gráfico, di el tipo, qué se compara y el patrón principal: «Barras por tramo del río. Los cuatro tramos con vegetación acumulan claramente menos sedimento que los cuatro sin ella; el tramo ocho es el más alto». Si los valores importan, ofrece también la tabla de datos. Para un mapa, describe las ubicaciones relevantes para el argumento, no cada detalle.
+El ciclo muestra la auditoría como algo que vuelve a empezar, con criterios que se afinan tras cada vuelta. Sostiene que el producto de una auditoría no es solo una lista de errores, sino una mejora del proceso. No implica revisar sin parar: la frecuencia se decide según el volumen de cambios y el riesgo, y un catálogo pequeño y estable puede necesitar una revisión anual y controles automáticos entre medias.
 
-### Numeración, llamadas y ubicación
+### Comprobaciones que puede hacer una máquina
 
-Las figuras y las tablas se numeran por separado, en orden de primera mención. Cada una debe mencionarse en el texto, y la mención debe decir por qué mirarla: «los tramos con vegetación acumulan menos sedimento (figura 2)» informa más que «ver figura 2». Comprueba tras cada cambio que los números y las llamadas coinciden.
+Muchas reglas de validez y coherencia se automatizan con fórmulas: longitud y dígito de control del ISBN, fechas posibles, precio con moneda, presencia de campos obligatorios, ISBN repetidos entre fichas distintas, títulos idénticos con identificadores diferentes. En un feed ONIX, además, existe la validación contra el esquema, que comprueba la estructura.
 
-### Derechos y procedencia
+Recuerda el límite: la validación aprueba un archivo perfectamente formado con un precio equivocado. Las máquinas descartan lo imposible; las personas comprueban lo falso. Y una regla automática mal escrita produce falsas alarmas que enseñan a ignorar las alarmas, así que pruébala primero con casos que sabes correctos e incorrectos.
 
-Que algo esté en internet no lo hace de libre uso. Una figura, un mapa o una fotografía suelen estar protegidos; reutilizarlos requiere una licencia que lo permita, una excepción prevista por la ley aplicable o el permiso del titular. Lo que la ley permite sin permiso varía entre países; esto no es asesoría legal.
+### Dos revisores
 
-![Cinco pasos para usar una figura ajena: identificar al titular, revisar la licencia, pedir permiso, registrar la respuesta y acreditar en el pie](../../../assets/diagramas/clases/28-15-3.svg)
+Si dos personas revisan la misma ficha y no coinciden, el problema suele estar en el criterio. Antes de repartir el trabajo, haz que ambas revisen las mismas diez fichas y comparen. Cada desacuerdo se resuelve reescribiendo la regla, no votando. Es la forma más barata de mejorar una auditoría.
 
-El flujo muestra el camino desde identificar al titular hasta el crédito. Sostiene que el permiso es un documento con condiciones, no una impresión. Deja de ser necesario pedirlo cuando la licencia ya autoriza el uso previsto; aun así, debes cumplir sus condiciones, como la atribución.
+### Comparar canales: emparejar antes de juzgar
 
-Atención a tres casos. Si el artículo se publicó con una licencia abierta, puede haber elementos dentro con derechos de terceros que la licencia no cubre: lee el pie de la figura. Si la figura es tuya pero cediste derechos a otra revista, puede que necesites permiso de esa revista. Si redibujas la figura de otro, tu dibujo no borra la deuda: cita la fuente, y según cuánto se parezca y la ley aplicable, puede requerir permiso.
+Muchas auditorías consisten en contrastar dos listas, por ejemplo la ficha maestra y la exportación de un distribuidor. Antes de decir que algo difiere, hay que **emparejar**: saber qué fila de una corresponde a qué fila de la otra. La llave natural es el ISBN. Si un lado no lo tiene o lo tiene mal, el emparejamiento falla y el libro parece faltar en una lista y sobrar en la otra.
 
-Las fotografías de personas añaden consentimiento y privacidad, con independencia de quién hizo la foto.
+Por eso el primer resultado de la comparación son tres grupos: fichas presentes en ambas, solo en la maestra y solo en el destino. Cada grupo cuenta una historia distinta. Las que solo están en la maestra quizá nunca se enviaron o se rechazaron. Las que solo están en el destino pueden ser libros descatalogados que nadie dio de baja, o fichas creadas a mano por un tercero, o un ISBN mal escrito. Revisa esos dos grupos antes de comparar campo a campo, porque un ISBN equivocado explica de golpe dos anomalías.
 
-### Lo que se revisa al recibir las figuras
+No emparejes por título si puedes evitarlo. Dos ediciones de la misma obra comparten título y son productos distintos; una diferencia de tildes o de subtítulo separa lo que es igual. Cuando no haya más remedio, usa el título junto con autoría y formato, marca el emparejamiento como dudoso y confírmalo a mano.
 
-Quien edita puede establecer un control de entrada que ahorra semanas. Para cada figura: que el archivo abra, que tenga el formato y la resolución pedidos, que el texto interno se lea al ancho final, que la nota explique los símbolos, que las cifras coincidan con las del texto y que la procedencia esté anotada. Para cada tabla: que sea texto y no imagen, que los encabezados tengan unidad y que las notas no queden sin llamada.
+Después de emparejar, compara valores normalizados: mismos espacios, mismo formato de fecha, misma unidad. Si no, la lista de diferencias se llena de ruido, como «24 cm» frente a «240 mm», y las verdaderas se pierden. Guarda el valor original junto al normalizado, porque el original es la evidencia.
 
-Conviene pedir los archivos originales y no capturas insertadas en el documento, por lo que se vio en el flujo de producción. Y conviene devolver las observaciones de una vez, agrupadas por figura y con la razón de cada una. Una lista de cambios sin motivo invita a discutir gustos; una con motivo, a mejorar la comunicación.
+### Estratos: asegurar que ningún grupo quede fuera
 
-Si al revisar surge una duda sobre la integridad de una imagen, como zonas repetidas o bordes extraños, no se acusa: se pide el original y una explicación, y se actúa según el procedimiento de la revista, que verás en la clase sobre integridad.
+Un catálogo no es homogéneo. Los libros electrónicos tienen campos que los impresos no, las novedades cambian más que el fondo antiguo y un sello puede usar una plantilla distinta. Si tomas cien fichas al azar y el catálogo tiene solo un tres por ciento de audiolibros, quizá salgan dos o ninguno.
 
-### Datos suplementarios
+El **muestreo estratificado** divide el catálogo en grupos, llamados estratos, y toma fichas al azar dentro de cada uno. Así sabes algo de todos. A cambio, ya no puedes promediar sin más: si elegiste a propósito muchas fichas de un grupo pequeño, el total debe ponderar cada estrato según su peso real. Para una auditoría sencilla basta presentar los resultados por estrato, sin sumar.
 
-El **material suplementario** acompaña al artículo sin caber en él: tablas extensas, imágenes adicionales, protocolos, archivos de datos, código. Su función es apoyar, no esconder. Lo necesario para entender y juzgar el argumento principal debe estar en el artículo.
+### Auditar campos de texto
 
-Trátalo con el mismo cuidado que el cuerpo. Cada archivo necesita nombre descriptivo, una breve explicación, formato preferentemente abierto y, si son datos, un diccionario de variables. «Datos_final_v3_bueno.xlsx» no es un nombre. Averigua si la revista conserva esos archivos o si conviene depositarlos en un repositorio, que es el tema de la clase siguiente.
+Los códigos y las fechas se comprueban con reglas; los textos exigen juicio, y el juicio necesita preguntas fijas. Para una descripción: ¿habla de este libro y no de otro?, ¿menciona algo que ya no es cierto, como un precio o una fecha?, ¿promete un contenido que el índice no tiene?, ¿conserva restos de formato o caracteres mal convertidos?, ¿está en el idioma que declara la ficha?
 
-### Versionar las figuras
+Las palabras clave se revisan contra las reglas del canal que anotaste con su fecha y contra el libro. La materia se revisa preguntando si alguien que busca ese tema quedaría satisfecho al abrir el libro. Ninguna de estas preguntas produce un sí o no perfecto. Puedes mejorar la consistencia con una escala de tres valores, cumple, dudoso, no cumple, y con un ejemplo escrito de cada uno. El valor «dudoso» se discute y alimenta los ejemplos.
 
-Una figura se rehace muchas veces: tras la revisión por pares, por una observación del editor, porque apareció un dato nuevo. Sin orden, acaba publicada una versión antigua. La regla práctica es que cada figura tenga un origen que permita reconstruirla, sea el archivo de la hoja de cálculo o el guion que la dibuja, y que el nombre del archivo exportado identifique la figura y no su historia sentimental. La historia va en el registro.
+### El coste de no encontrar y el de revisar
 
-Cuando la revisión pide un cambio, se modifica el origen, se exporta de nuevo y se anota qué cambió y por qué. Si la figura se retocó a mano en un programa de dibujo después de exportarla, ese retoque se pierde al regenerar; anótalo o, mejor, incorpóralo al origen. Y antes del envío final, compara la figura incluida con la que corresponde al texto: un número de figura correcto sobre una imagen vieja es un error que ningún validador detecta.
+Toda auditoría tiene un presupuesto, aunque no se escriba. Antes de empezar, estima cuántos minutos cuesta revisar una ficha con sus fuentes, probando con cinco. Si son seis minutos, cien fichas son diez horas. Esa cuenta te obliga a elegir: menos campos, muestra menor o más revisores.
 
-Guardar el origen tiene además un valor ético. Si alguien pregunta cómo se obtuvo una figura, puedes mostrar el camino desde los datos hasta la imagen, sin depender de la memoria.
+El otro lado es el daño. Un error que obliga a retirar ejemplares o a devolver dinero justifica revisar el cien por cien de ese campo. Un error estético no justifica diez horas. Decir explícitamente por qué se revisa lo que se revisa protege a quien audita cuando más tarde aparezca un fallo en un campo que quedó fuera.
 
-### Incertidumbre a la vista
+### Contar al equipo lo encontrado
 
-Mostrar un promedio sin su variación invita a creer que todos los casos se parecen a él. Cuando los datos varían mucho, la figura debe dejarlo ver: con los puntos individuales, con un rango o con un intervalo, según lo que corresponda al análisis. Dos barras de alturas distintas pueden ocultar rangos que se solapan casi por completo, y entonces la diferencia es mucho menos clara de lo que el dibujo sugiere. No conviene deducir de si dos intervalos se tocan o no un resultado estadístico: esa regla visual es engañosa y la interpretación depende de qué representa cada barra y de la prueba aplicada. Si no sabes qué contestar, pregunta a quien hizo el análisis y escribe la respuesta en la nota.
+Un informe de auditoría se lee mal cuando parece una acusación. Separa hechos, causas y propuestas. No nombres a personas como origen de los errores: nombra pasos del proceso. Empieza por lo que hay que hacer esta semana, indica quién y cuándo, y deja el detalle en un anexo. Si algo no se pudo comprobar, dilo al principio, no en una nota final.
 
-Lo mismo vale para las tablas: un promedio acompañado del número de casos y de una medida de dispersión dice mucho más que el promedio solo, y permite a quien lee juzgar cuánto puede confiar en él.
+### La línea base y la tendencia
+
+La primera auditoría no dice si estás mejor o peor: dice cómo estás. Ese primer resultado es tu **línea base**, y solo tiene valor futuro si guardas con él los criterios exactos, la forma de elegir la muestra y la fecha. Si en la segunda ronda cambias una regla, por ejemplo aceptas iniciales en los nombres cuando antes las rechazabas, la mejora aparente puede ser solo un cambio de vara.
+
+Cuando tengas que modificar un criterio, hazlo y dilo. Una opción es calcular la segunda ronda de las dos maneras, con la regla antigua y con la nueva, para separar lo que mejoró el proceso de lo que cambió la definición. Con muestras pequeñas, además, las proporciones suben y bajan por azar. Pasar de 23 fichas con fallos a 19 sobre cien no demuestra por sí solo una mejora. Mira primero si el fallo concreto que atacaste ha desaparecido, que es una señal mucho más clara que el total.
+
+Anota también lo que pasó entre medias: una migración de sistema, una campaña con muchas altas, una persona nueva en el equipo. Sin ese contexto, dentro de un año nadie sabrá por qué la cifra de marzo fue tan distinta de la de febrero.
+
+### Cuándo auditar
+
+Hay momentos en que revisar rinde más que en otros. Antes de un lanzamiento, los campos de esos títulos. Antes y después de cambiar de sistema o de distribuidor, porque las importaciones son donde nacen muchos errores masivos. Cuando cambia un estándar o una lista de códigos que usas. Cuando se acumulan reclamaciones sobre un mismo campo. Y, al margen de todo, con una periodicidad fijada de antemano, para que la calidad no dependa de que alguien se queje.
+
+Una auditoría previa a una migración merece una mención. Si trasladas datos sucios a un sistema nuevo, el sistema nuevo los heredará con apariencia de recién estrenados, y ya no podrás distinguir qué error venía de antes y cuál introdujo el traslado. Mide antes, traslada, mide después con los mismos criterios.
 
 ## Ejemplo guiado
 
-El caso es ficticio, con datos inventados. Tomasa muestra su primera figura: barras de ocho tramos, el eje vertical empieza en 40, sin unidad, los tramos ordenados por número, colores verde y rojo para con y sin vegetación, título «Figura 1. Efecto de la vegetación».
+### Caso: la auditoría de Norte Libros
 
-**Paso 1: la pregunta.** Ximena pregunta qué debe ver el lector. Tomasa contesta: que los tramos con vegetación retienen más, es decir, que llega menos sedimento. Entonces los tramos deben agruparse por condición.
+Todos los datos son ficticios.
 
-**Paso 2: el eje.** Empezar en 40 exagera la diferencia. Se pone en cero. La diferencia sigue visible, algo menos dramática, y es la real.
+**Paso 1, pregunta.** ¿Qué fallos explican las tres reclamaciones y con qué frecuencia aparecen en el catálogo activo?
 
-**Paso 3: la unidad.** El eje pasa a decir «Sedimento recogido (kg por metro de orilla)».
+**Paso 2, criterios.** Inés escribe seis reglas con gravedad y fuente: ficha maestra de la editorial para título, autoría y fecha; existencias del almacén para disponibilidad; dígito de control para el ISBN.
 
-**Paso 4: los puntos.** Hay tres lluvias por tramo. En lugar de una barra con la media, se muestran los tres puntos de cada tramo con una raya en el promedio. Aparece algo que la barra escondía: en el tramo tres, una lluvia dio un valor muy distinto.
+**Paso 3, muestra.** Cien fichas al azar de las activas, y veinte dirigidas alrededor de las reclamaciones. Guarda la exportación con fecha.
 
-**Paso 5: el color.** Se añaden formas distintas: círculos para tramos con vegetación y triángulos para tramos sin ella, además del color.
+**Paso 4, prueba entre revisoras.** Con su compañera Luz revisa diez fichas. Discrepan en dos autorías: una admitía «J. L. Vidal» y la otra exigía el nombre completo. Reescriben la regla: coincide con la forma preferida; si no hay forma preferida registrada, el resultado es «no comprobable».
 
-**Paso 6: título y nota.** Queda así:
+**Paso 5, revisión.** Extracto de la hoja:
 
-> Figura 1. Sedimento recogido por tramo en tres lluvias, río del ejemplo, invierno. Círculos: tramos con franja vegetada; triángulos: sin franja. Cada punto es una lluvia; la raya indica el promedio del tramo. El valor alto del tramo 3 corresponde a la segunda lluvia, durante la cual se registró un derrumbe aguas arriba. Datos ficticios.
+| Ficha | Campo | Encontrado | Esperado | Gravedad |
+| --- | --- | --- | --- | --- |
+| A-014 | Fecha | 2027-04-03 | 2027-03-04 | Alta |
+| A-031 | Autoría | Nombre de la traductora | Nombre de la autora | Media |
+| A-077 | Disponibilidad | En existencias | Sin existencias | Alta |
 
-**Paso 7: el texto alternativo.** «Gráfico de puntos por tramo. Los cuatro tramos vegetados muestran valores claramente más bajos que los cuatro sin vegetación, salvo una medición alta del tramo 3».
+**Paso 6, análisis.** Catorce fechas erróneas tienen día y mes intercambiados y proceden de una misma importación; el patrón solo es visible porque el día es menor que trece, así que Inés revisa además, con una regla, todas las fichas de esa importación, no solo las de la muestra. Las autorías mal puestas vienen de una plantilla donde la columna de traducción quedaba antes que la de autoría.
 
-**Antes y después.** La primera versión convencía con un efecto visual. La segunda convence con los datos, incluida la anomalía, que ahora obliga a explicarla en el texto. Eso es mejor ciencia y también mejor edición.
+**Paso 7, informe.** Antes:
 
-**El mapa.** El mapa copiado de un informe institucional no lleva licencia visible. Tomasa escribe a la institución pidiendo permiso para reproducirlo en la revista, en sus formatos impreso y digital. Mientras no haya respuesta, Ximena no lo publica. Como alternativa, Tomasa dibuja un esquema propio a partir de datos geográficos cuya licencia sí permite ese uso, y anota la fuente y las condiciones. La respuesta que llegue se archiva con fecha.
+> «Hay muchos errores de fechas y algunos nombres mal. Habría que revisar todo».
 
-### Segundo caso: una tabla que no se deja leer
+Después:
 
-La segunda tabla de Tomasa, ficticia como todo aquí, resume condiciones de cada tramo. Tiene catorce columnas: pendiente, ancho de franja, tipo de vegetación, tres lluvias con su intensidad, su caudal y su sedimento, y observaciones. Los encabezados están abreviados y dos filas ocupan celdas combinadas.
+> «En 100 fichas activas elegidas al azar, 23 presentan algún fallo en los seis campos revisados; 7 disponibilidades no pudieron comprobarse. El fallo más frecuente es la fecha (14), concentrado en una importación que leyó mal el orden de día y mes. Acciones: corregir esa importación completa en la fuente antes del viernes, exigir fechas con año, mes y día, rechazar las ambiguas y medir de nuevo en un mes».
 
-Ximena pregunta qué comparará el lector. La respuesta es: en qué difieren los tramos que afectan el sedimento. Entonces la tabla se divide. La primera, en el artículo, muestra una fila por tramo con pendiente, ancho, presencia de vegetación y sedimento promedio. La segunda, en el suplemento, contiene las mediciones por lluvia, una fila por combinación de tramo y lluvia, sin celdas combinadas, en un formato abierto que se puede abrir y analizar.
+El segundo texto permite decidir, asignar y verificar.
 
-Las abreviaturas se escriben completas en la nota; las celdas donde no hubo medición llevan «sin dato» y la nota explica la razón: el instrumento falló en la tercera lluvia en el tramo cinco. Antes, quien leía veía una cuadrícula densa. Después, ve el contraste que importa y sabe dónde está el detalle. La decisión cuesta a Tomasa mover información fuera del artículo, pero nada se esconde: la tabla suplementaria se cita y se deposita.
+**Paso 8, seguimiento.** Un mes después, otra muestra al azar. Si los fallos de fecha casi desaparecen pero la autoría se mantiene, la plantilla no se cambió o hay otra causa, y el ciclo vuelve a empezar.
+
+### Caso: auditar las descripciones antes de un lanzamiento
+
+Segundo caso, también inventado. La editorial Tres Puertas lanza en quince días una colección de ocho libros. Aquí no hace falta muestra: se revisan los ocho, en todos los canales, en los campos que verá el público.
+
+La responsable, Marcos Díaz, define cuatro preguntas para la descripción, además de las reglas de ISBN y fecha. En el quinto libro encuentra una frase que habla de «recetas de invierno» en un volumen dedicado a verano; la causa es que se partió de la ficha del cuarto como plantilla. Busca entonces en los otros siete restos de la misma plantilla y halla uno más, en las palabras clave.
+
+El hallazgo no es «dos errores», sino «copiar una ficha para crear la siguiente arrastra contenido». La acción correctiva es una plantilla en blanco con campos obligatorios y una regla que avise cuando dos descripciones compartan frases largas. Marcos registra además que la corrección se envió a los dos canales y que la comprueba cinco días después: en uno ya aparece; en el otro no, y abre una consulta con la referencia del envío. La auditoría no termina al corregir, termina al ver.
+
+El contraste con el caso de Norte Libros es útil. Allí la pregunta era cuánto falla un catálogo grande y por qué; aquí, si estos ocho libros están listos. Cambian la muestra, la prisa y el umbral: antes de un lanzamiento, una descripción equivocada en un solo libro impide darlo por cerrado.
 
 ## Práctica
 
-**Taller: tres figuras, dos tablas y un permiso.** Duración orientativa: tres a cuatro horas.
+### Taller: auditar treinta fichas
 
-**Materiales.** Datos propios o ficticios en una hoja de cálculo, un programa de gráficos, la guía de figuras de una revista (anota la fecha en que la consultaste) y un elemento ajeno cuya licencia puedas leer.
+**Materiales.** Una hoja con al menos treinta fichas de libros. Puedes crearla copiando a mano datos de libros de tu estantería e introduciendo a propósito algunos errores que otra persona ignore, o exportar tu propio catálogo sin datos personales. Una calculadora y los libros para contrastar.
 
-**Pasos.**
+**Tiempo.** Unos 100 minutos.
 
-1. (30 minutos) Haz una lista de los mensajes que quieres transmitir y decide, con la matriz, texto, tabla o figura para cada uno. Guarda `decisiones-visuales.md`.
-2. (60 minutos) Construye tres figuras: `figura1`, `figura2`, `figura3`, en formato vectorial cuando sea posible.
-3. (40 minutos) Construye `tabla1` y `tabla2` como tablas reales, no imágenes.
-4. (30 minutos) Escribe título, nota y texto alternativo para cada una en `pies.md`.
-5. (20 minutos) Reduce las figuras al ancho final y míralas en escala de grises. Corrige lo que falle.
-6. (30 minutos) Para un elemento ajeno, redacta la solicitud de permiso o documenta la licencia que lo autoriza, en `permiso.md`. No envíes el correo a una persona real sin decidirlo antes y sin que el uso sea real.
-7. (15 minutos) Prueba de autonomía: muestra cada elemento sin el artículo a otra persona y anota lo que entiende.
+1. **Uso y campos (10 min).** Escribe quién usa los datos y elige cinco campos.
+2. **Criterios (20 min).** Redacta cada regla con fuente, gravedad y qué hacer si no se puede comprobar.
+3. **Muestra (10 min).** Elige quince fichas al azar y explica cómo lo hiciste.
+4. **Revisión (30 min).** Registra cada hallazgo sin corregir nada.
+5. **Análisis (15 min).** Calcula fichas afectadas y fallos por criterio; agrupa por posible causa.
+6. **Informe (15 min).** Escribe `informe-auditoria.md` con alcance, resultados, límites y acciones.
 
-**Entregables.** Las cinco piezas, `decisiones-visuales.md`, `pies.md` y `permiso.md`.
-
-**Cierra el taller con una revisión cruzada.** Intercambia tus cinco piezas con otra persona, o déjalas reposar un día. Recorre cada una con tres preguntas: ¿qué creo que muestra?, ¿qué me falta para estar seguro?, ¿hay algo que sugiera más de lo que los datos permiten? Anota las respuestas en `revision-cruzada.md`, corrige lo que proceda y deja escrito lo que decidiste no cambiar, con su motivo. La nota de desacuerdo es tan útil como la corrección, porque muestra que la decisión fue pensada.
-
-### Preguntas para la conversación con la autora
-
-Cuando la observación sea sobre una figura, formula la pregunta desde el lector: «¿qué quiere que se vea aquí?», «¿cuántos casos hay detrás de cada barra?», «¿de dónde salió este mapa y bajo qué condiciones podemos publicarlo?». Son preguntas que la autora puede contestar y que casi siempre conducen a la mejora sin que nadie se sienta corregido. Si la respuesta es «no lo sé», ese es el hallazgo más valioso de la conversación, porque señala algo que había que averiguar antes de publicar.
+**Entregables.** `informe-auditoria.md` y `hoja-revision.csv`.
 
 ## Ejercicios
 
-**1. Elegir forma (básico).** Para cinco conjuntos de datos inventados, decide texto, tabla o figura. *Criterio:* cada elección remite a lo que el lector debe hacer. *Pista:* pregunta si se busca un número o una forma.
+### 1. Convierte opiniones en criterios
 
-**2. Pie autónomo (básico).** Reescribe tres pies pobres. *Criterio:* otra persona responde qué, dónde, cuándo y en qué unidad sin preguntar. *Solución comentada:* lo que más suele faltar son unidades y el significado de las barras de error.
+Reescribe «la descripción es mala» y «los autores están desordenados».
 
-**3. Desmontar un engaño (intermedio).** Dibuja el mismo dato dos veces, una honrada y otra engañosa. *Criterio:* explicas el mecanismo exacto del engaño. *Pista:* prueba con el eje y con el rango.
+**Criterio:** dos reglas que permitan decir cumple o no cumple. **Pista:** define longitud mínima y contenido prohibido para la primera; para la segunda, orden acordado y fuente.
 
-**4. Tabla accesible (intermedio).** Convierte una tabla con celdas combinadas en una o dos tablas simples. *Criterio:* cada celda se interpreta con su encabezado de fila y columna. *Solución comentada:* a veces conviene repetir una categoría en cada fila.
+### 2. Qué propiedad falla
 
-**5. Cadena de derechos (avanzado).** Describe el caso de una figura tuya publicada antes en otra revista y qué verificarías. *Criterio:* identificas titular actual, licencia o cesión y forma de crédito. *Pista:* el acuerdo que firmaste es el primer documento.
+Clasifica: fecha 2027-13-01; campo de peso con «-»; libro electrónico con grosor; precio antiguo igual en todos los canales.
 
-**6. Suplemento ordenado (avanzado).** Diseña la estructura de carpetas y el índice del suplemento del artículo de Tomasa. *Criterio:* un tercero sabe qué contiene cada archivo sin abrirlo. *Solución comentada:* un archivo de lectura inicial con descripciones y diccionario de variables resuelve casi todo.
+**Criterio:** validez, completitud, coherencia y actualidad o exactitud, con razón. **Solución comentada:** el último puede superar cualquier regla interna; solo se detecta comparando con la decisión de precio vigente.
+
+### 3. Lo que la muestra no dice
+
+Revisas las cincuenta fichas reclamadas y el 60 por ciento tiene errores. Redacta una conclusión correcta.
+
+**Criterio:** no extrapola al catálogo. **Pista:** las reclamadas no se eligieron al azar.
+
+### 4. Encuentra la causa
+
+Diez fichas de un mismo sello tienen el mismo peso, 300 gramos, con páginas muy distintas. Propón causas y cómo comprobarlas.
+
+**Criterio:** al menos dos hipótesis verificables. **Pista:** un valor por defecto en una plantilla y una copia de ficha como punto de partida.
+
+### 5. Prioriza
+
+Ordena: un ISBN erróneo en una ficha, cuarenta descripciones con doble espacio, ocho fechas pasadas en libros anunciados.
+
+**Criterio:** orden justificado por gravedad y frecuencia. **Solución comentada:** ISBN y fechas van antes que los espacios; entre los dos primeros depende de si el ISBN afecta a un título en venta activa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Nadie entiende la figura sin el texto | Faltan unidades, leyenda o nota | Aplica la prueba de autonomía |
-| Diferencias que parecen enormes | Eje de barras truncado | Empieza en cero o cambia de tipo de gráfico |
-| Barras de error sin explicar | Se dio por sabido | Di qué medida de dispersión es y cuántos casos hay |
-| Figura ilegible al publicar | Se diseñó a tamaño de pantalla | Prueba al ancho final |
-| Información solo por color | No se pensó en otras formas de ver | Añade forma, patrón o rótulo |
-| Imagen pixelada | Se amplió un archivo pequeño | Vuelve al original o redibuja en vectorial |
-| Mapa o foto sin permiso | Se confundió disponible con libre | Verifica licencia o pide autorización |
-| Suplemento incomprensible | Archivos sin descripción | Nombra, describe y documenta variables |
+| Cada revisor marca cosas distintas | Criterios vagos | Probar con diez fichas y reescribir las reglas |
+| No se puede contar nada | Se corrigió mientras se revisaba | Registrar primero y conservar la copia inicial |
+| Se anuncia un porcentaje del catálogo | La muestra era dirigida | Declarar cómo se eligió y limitar la conclusión |
+| Los mismos errores vuelven | Se arregló la ficha, no el proceso | Buscar la causa y añadir un control |
+| Todo aparece como correcto | Lo no comprobado se marcó como cumplido | Crear el resultado «no comprobable» |
+| Informe que nadie aplica | No dice quién ni cuándo | Asignar responsable y fecha a cada acción |
 
-El error más grave es ajustar la imagen para que diga lo que se quiere. Puede empezar como un retoque de claridad y terminar en alteración de la evidencia; la frontera se protege con el original guardado y el registro de cada cambio. El segundo es publicar material ajeno sin derecho: además del conflicto legal posible, puede obligar a retirar la figura o a corregir el artículo cuando ya circula.
+El más engañoso es el falso cumplimiento. Una hoja llena de «sí» transmite tranquilidad y puede significar solo que el revisor miró que el campo no estaba vacío. Pide, para una pequeña parte de los cumplimientos, la evidencia con la que se comprobó.
 
-Hay un error de proceso que no aparece en la tabla porque no se ve en la pieza terminada: hacer las figuras al final. Cuando se dibujan con prisa, se descubre tarde que faltan datos, que una unidad no estaba clara o que el permiso tarda semanas. Haz un borrador de las figuras principales antes de escribir los resultados. Suele ordenar el argumento, porque obliga a decidir qué es lo que se quiere mostrar.
+El segundo es corregir solo en el canal donde apareció la queja. La reclamación se cierra y el dato erróneo sigue en la fuente, listo para reaparecer en la siguiente exportación.
 
 ## Autoevaluación
 
-**1. ¿Cuándo es preferible una tabla a una figura?**
+**1. ¿Puede un dato ser válido y coherente y, aun así, falso?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el lector necesita valores exactos o comparar muchas cifras, y el patrón visual no es lo principal.
+Sí. Un precio bien formado, idéntico en todos los canales, puede no ser el decidido. La exactitud exige contrastar con la fuente real.
 
 </details>
 
-**2. ¿Qué significa que una figura sea autónoma?**
+**2. ¿Para qué sirve una muestra aleatoria y para qué una dirigida?**
 
 <details><summary>Respuesta</summary>
 
-Que se entiende qué muestra, en qué unidades, con qué símbolos y sobre qué casos sin leer el artículo.
+La aleatoria permite estimar la proporción de fallos del conjunto; la dirigida ayuda a encontrar y diagnosticar errores, pero no a estimar.
 
 </details>
 
-**3. ¿Por qué un eje truncado engaña en barras?**
+**3. ¿Qué se anota cuando no puedes verificar un campo?**
 
 <details><summary>Respuesta</summary>
 
-Porque el lector compara longitudes como si representaran cantidades completas; al cortar la base, las proporciones se distorsionan.
+«No comprobable», con el motivo. Contarlo como cumplido ocultaría una parte de lo que no se sabe.
 
 </details>
 
-**4. ¿Qué diferencia hay entre pie y texto alternativo?**
+**4. ¿Por qué no corregir mientras se revisa?**
 
 <details><summary>Respuesta</summary>
 
-El pie acompaña a quien ve la figura y la sitúa; el texto alternativo transmite lo que la imagen comunica a quien no puede verla.
+Porque se pierde la evidencia, se falsean los recuentos y se dificulta encontrar el patrón que señala la causa.
 
 </details>
 
-**5. Una figura está en un artículo con licencia abierta. ¿Puedes reutilizarla?**
+**5. Una diferencia entre dos canales, ¿siempre es un error?**
 
 <details><summary>Respuesta</summary>
 
-Solo si la licencia cubre esa figura y cumples sus condiciones; puede tener derechos de terceros indicados en su pie.
+No. Puede ser una adaptación documentada. Si no está documentada, es un hallazgo que se cierra corrigiendo o explicando.
 
 </details>
 
-**6. ¿Qué no debe ir solo en el suplemento?**
+**6. ¿Qué acompaña a un indicador global de calidad?**
 
 <details><summary>Respuesta</summary>
 
-La información necesaria para entender y juzgar el argumento principal.
+El desglose por criterio y gravedad, el tamaño y la forma de la muestra y los campos no revisados.
 
 </details>
 
-**7. ¿Sirve subir la resolución de una imagen pequeña con un programa?**
+**7. ¿Cómo sabes que la acción correctiva sirvió?**
 
 <details><summary>Respuesta</summary>
 
-No añade detalle real; conviene recuperar el original o volver a generar la imagen.
-
-</details>
-
-**8. ¿Qué escribes sobre las barras de error?**
-
-<details><summary>Respuesta</summary>
-
-Qué medida representan y cuántas observaciones hay detrás, porque desviación, error estándar e intervalo significan cosas distintas.
+Midiendo de nuevo, con los mismos criterios y una muestra nueva, y comprobando el dato en el destino.
 
 </details>
 
@@ -349,69 +378,78 @@ Qué medida representan y cuántas observaciones hay detrás, porque desviación
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Figura autónoma | self-contained figure | Que se entiende sin el cuerpo del artículo |
-| Leyenda | legend | Explicación de símbolos y colores |
-| Barra de error | error bar | Marca de dispersión o incertidumbre |
-| Vectorial | vector graphic | Imagen descrita por formas, ampliable sin pérdida |
-| Mapa de bits | raster image | Imagen formada por píxeles |
-| Resolución | resolution | Cantidad de píxeles por unidad de tamaño impreso |
-| Texto alternativo | alt text | Descripción textual equivalente de una imagen |
-| Material suplementario | supplementary material | Archivos que apoyan el artículo sin estar en él |
-| Permiso de reproducción | permission to reproduce | Autorización del titular con sus condiciones |
-| Eje truncado | truncated axis | Eje que no empieza en la base natural |
+| Auditoría de metadatos | metadata audit | Revisión sistemática de datos contra criterios declarados. |
+| Criterio | criterion | Regla que permite decidir si un valor cumple. |
+| Validez | validity | Conformidad del valor con la forma permitida. |
+| Exactitud | accuracy | Correspondencia del dato con la realidad. |
+| Coherencia | consistency | Ausencia de contradicciones entre datos o sistemas. |
+| Muestra aleatoria | random sample | Subconjunto elegido de modo que cada elemento tenga la misma posibilidad. |
+| Causa raíz | root cause | Condición del proceso que produce un fallo repetido. |
+| Hallazgo | finding | Incumplimiento registrado con su evidencia. |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia son **tres figuras y dos tablas con títulos y notas autosuficientes y un permiso de uso**.
+El artefacto es `informe-auditoria.md`: un informe de auditoría con muestra, criterios, errores hallados y acciones correctivas.
 
 Lista de verificación:
 
-- Cada elemento tiene título, unidades y nota que explica símbolos y casos.
-- Las figuras no dependen solo del color y se leen al tamaño final.
-- Las tablas son texto estructurado con encabezados.
-- Cada figura tiene texto alternativo.
-- La procedencia de cada dato o elemento ajeno está anotada, con licencia o solicitud.
-- La prueba de autonomía está documentada.
+- Declara el uso de los datos, los campos revisados y los que no.
+- Cada criterio tiene regla, fuente, gravedad y salida para lo no comprobable.
+- La forma de elegir la muestra está descrita.
+- Cada hallazgo puede reproducirse.
+- Las cifras no se extrapolan más allá de la muestra.
+- Las acciones tienen responsable, fecha y comprobación posterior.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Piezas que no se entienden solas, datos sin origen o material ajeno sin verificar |
-| Suficiente | Piezas claras y licencias anotadas, con detalles por pulir |
-| Sólido | Autónomas, accesibles, probadas con lectores y con registro de procedencia completo |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Criterios | Vagos | Aplicables por otra persona | Probados entre dos revisores |
+| Resultados | Impresiones | Recuentos con evidencia | Desglose, no comprobables y límites |
+| Acciones | Arreglar fichas sueltas | Corregir en la fuente | Atacan la causa y prevén una nueva medición |
 
 ## Límites
 
-La clase no enseña estadística: elegir la medida de dispersión correcta o el análisis adecuado exige otra formación o un especialista. Tampoco enseña diseño gráfico avanzado. Los requisitos de formato, resolución, color y número de elementos dependen de cada revista y cambian: verifica su vigencia.
+Esta clase no enseña estadística de muestreo ni permite calcular márgenes de error; si vas a tomar decisiones costosas con una estimación, pide ayuda a quien sepa de estadística. Tampoco describe normas formales de calidad de datos ni certificaciones.
 
-Las disciplinas tienen convenciones propias. Los mapas, las imágenes de microscopía, las radiografías o los geles tienen normas específicas de integridad y de escala. En humanidades, una figura puede ser un facsímil cuyo permiso depende del archivo que lo custodia.
+Los criterios, los campos obligatorios y las reglas de cada canal varían y cambian. Una auditoría vale para la fecha y los datos revisados.
 
-Los generadores de imágenes con inteligencia artificial y las herramientas que «mejoran» fotografías pueden introducir detalles inexistentes. Muchas revistas restringen su uso en figuras de datos; verifica su política y declara cualquier uso. Nunca alteres una imagen de evidencia con herramientas que inventan píxeles. La accesibilidad y los derechos se revisan antes de publicar, no después de la queja, y lo jurídico depende de la ley aplicable; no es asesoría legal.
+La inteligencia artificial puede ayudar a detectar incoherencias o redactar fórmulas, pero puede inventar valores «correctos»: nunca aceptes como esperado un dato que no provenga de una fuente tuya. Declara su uso y no subas catálogos con datos personales o condiciones comerciales confidenciales a servicios sin permiso. En accesibilidad, entrega el informe con encabezados y tablas sencillas, sin depender del color para marcar la gravedad. En ética, la auditoría evalúa procesos y datos, no la valía de las personas.
 
-### ¿Cuántas figuras debe tener un artículo?
+### ¿Vale la pena auditar un catálogo de diez libros?
 
-Las que el argumento necesita y la revista permite. Si dos figuras dicen lo mismo, sobra una. Si el lector debe imaginar algo que podría ver, falta una.
+Sí, y es más fácil: puedes revisar todos, sin muestra. El ejercicio de escribir los criterios te servirá cuando sean cien.
+
+### ¿Quién debería auditar: quien carga los datos u otra persona?
+
+Las dos cosas aportan. Quien carga conoce el origen y las excepciones, pero tiende a leer lo que quiso escribir. Otra persona lee lo que hay. Si sois dos, que revise quien no cargó la ficha; si trabajas solo, deja pasar un tiempo entre cargar y revisar, contrasta contra el libro y no contra tu memoria, y apóyate más en reglas automáticas para lo que se deje comprobar así.
+
+### ¿Qué hago si la auditoría descubre un error que ya ha causado daño?
+
+Primero detén el efecto: corrige la fuente y los destinos, y avisa a quien haya recibido el dato con el valor correcto y la fecha. Después registra lo ocurrido sin adornos. Las consecuencias comerciales o legales dependen de los acuerdos y de la ley aplicable; si las hay, consulta a quien corresponda antes de prometer compensaciones.
+
+### ¿Cuánto tiempo se guarda la evidencia?
+
+Lo suficiente para poder responder una reclamación y comparar la siguiente ronda. Conserva la exportación inicial, la hoja de hallazgos y el informe, con fecha en el nombre del archivo. Si contienen condiciones comerciales o datos de personas, limita quién puede abrirlos y bórralos cuando dejen de ser necesarios, según las obligaciones que te apliquen.
 
 ## Fuentes
 
-- Committee on Publication Ethics (COPE), materiales sobre manipulación de imágenes. Respalda que alterar imágenes puede constituir falta. (sugerida, no consultada en esta versión)
-- ICMJE, *Recommendations*, apartados sobre preparación de figuras y tablas. Respalda la exigencia de títulos y notas explicativas. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines*. Respalda el texto alternativo, el contraste y no depender solo del color. (sugerida, no consultada en esta versión)
-- Edward R. Tufte, *The Visual Display of Quantitative Information*. Respalda principios de honestidad gráfica. (sugerida, no consultada en esta versión)
-- Creative Commons, guías de las licencias. Respalda las condiciones de reutilización y el alcance sobre material de terceros. (sugerida, no consultada en esta versión)
+- Thomas R. Bruce y Diane I. Hillmann, «The Continuum of Metadata Quality: Defining, Expressing, Exploiting», 2004. Qué respalda: las dimensiones de calidad como completitud, exactitud, coherencia y actualidad (sugerida, no consultada en esta versión).
+- ISO/IEC 25012, modelo de calidad de datos. Qué respalda: la idea de que la calidad se descompone en características evaluables (sugerida, no consultada en esta versión).
+- EDItEUR, especificación ONIX para libros y sus esquemas de validación. Qué respalda: la comprobación estructural de un feed (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, manual del usuario del ISBN. Qué respalda: la comprobación del identificador y su asignación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Estructura de un artículo científico, que sitúa los resultados, y en Resolución, formatos de imagen y PDF/X, que desarrolla la parte técnica de imprenta. Se conecta con Flujo de producción con XML, donde cada figura viaja con su texto alternativo, y con Integridad: plagio, fabricación y revistas depredadoras, donde la manipulación de imágenes aparece como falta. Los permisos continúan en Derechos de autor y licencias Creative Commons en ciencia.
+Esta clase vuelve sobre Qué son los metadatos y por qué importan con un instrumento para medir. Usa ISBN: estructura, asignación y errores y Metadatos para librerías y distribuidores como fuente de criterios. Lo que aquí haces a mano se convierte en controles automáticos en Gestión de metadatos a escala, y el Simulador: corregir un feed ONIX defectuoso te pondrá a auditar un archivo con errores sembrados.
 
-La siguiente clase, Datos abiertos y reproducibilidad, se pregunta qué hay detrás de tus figuras: si otra persona podría rehacerlas con tus datos, qué se puede compartir y qué debe protegerse.
+El siguiente paso es Metadatos de accesibilidad y de derechos, dos familias de datos en las que la exactitud tiene un peso especial: declarar lo que un archivo no cumple o lo que no puedes autorizar no es un descuido menor.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.14](../../28/14/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.16 →](../../28/16/README.md)**
+**[← Clase 28.14](../../28/14/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.16 →](../../28/16/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

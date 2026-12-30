@@ -81,23 +81,23 @@ Las decisiones de negocio (precio, tirada, inversión) corresponden a la direcci
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 42 · Datos, analítica y economía editorial](../classes/42/01/README.md)
-  - [42.01 · Fuentes de datos editoriales](../classes/42/01/README.md)
-  - [42.02 · Indicadores de ventas y rotación](../classes/42/02/README.md)
-  - [42.05 · Panel de control editorial](../classes/42/05/README.md)
-  - [42.08 · Hojas de cálculo para editores](../classes/42/08/README.md)
-  - [42.10 · Estadística básica para decisiones editoriales](../classes/42/10/README.md)
-  - [42.11 · Pronóstico de ventas y de tirada](../classes/42/11/README.md)
-  - [42.17 · Ética y privacidad de datos](../classes/42/17/README.md)
-  - [42.18 · Proyecto: informe de analítica de un catálogo](../classes/42/18/README.md)
-- [Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)
-  - [40.13 · Sitio web y SEO](../classes/40/13/README.md)
-  - [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md)
-  - [40.25 · Medición de campañas](../classes/40/25/README.md)
-- [Parte 39 · Cadena de suministro, distribución y ventas](../classes/39/01/README.md)
-  - [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md)
-  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
-  - [39.14 · Datos de ventas: fuentes y uso](../classes/39/14/README.md)
+- [Parte 43 · Datos, analítica y economía editorial](../classes/43/01/README.md)
+  - [43.01 · Fuentes de datos editoriales](../classes/43/01/README.md)
+  - [43.02 · Indicadores de ventas y rotación](../classes/43/02/README.md)
+  - [43.05 · Panel de control editorial](../classes/43/05/README.md)
+  - [43.08 · Hojas de cálculo para editores](../classes/43/08/README.md)
+  - [43.10 · Estadística básica para decisiones editoriales](../classes/43/10/README.md)
+  - [43.11 · Pronóstico de ventas y de tirada](../classes/43/11/README.md)
+  - [43.17 · Ética y privacidad de datos](../classes/43/17/README.md)
+  - [43.18 · Proyecto: informe de analítica de un catálogo](../classes/43/18/README.md)
+- [Parte 41 · Marketing del libro y comunidad](../classes/41/01/README.md)
+  - [41.13 · Sitio web y SEO](../classes/41/13/README.md)
+  - [41.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/41/14/README.md)
+  - [41.25 · Medición de campañas](../classes/41/25/README.md)
+- [Parte 40 · Cadena de suministro, distribución y ventas](../classes/40/01/README.md)
+  - [40.04 · Consignación, devolución y descuentos](../classes/40/04/README.md)
+  - [40.13 · Gestión de stock y reimpresiones](../classes/40/13/README.md)
+  - [40.14 · Datos de ventas: fuentes y uso](../classes/40/14/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -120,7 +120,7 @@ Empleadores típicos: editoriales medianas y grandes, distribuidoras, plataforma
 - Presentar pronósticos como certezas sin márgenes de error.
 - Mezclar fuentes con definiciones distintas (ventas netas, brutas, consignación) sin reconciliar.
 - Confundir correlación con causalidad en campañas.
-- Usar datos personales de lectores sin consentimiento ni base legal (clase 42.17).
+- Usar datos personales de lectores sin consentimiento ni base legal (clase 43.17).
 - Compartir datos comerciales sensibles con terceros sin autorización.
 - Visualizaciones engañosas (ejes truncados, selección conveniente).
 - Depender de un único panel sin documentación ni respaldo.

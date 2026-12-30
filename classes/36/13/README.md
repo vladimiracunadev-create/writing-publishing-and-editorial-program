@@ -1,390 +1,371 @@
 <div align="center">
 
-# 📗 Clase 36.13 — Permisos de imágenes, textos y música
+# 📗 Clase 36.13 — Voces sintéticas: ventajas, riesgos y ética
 
-**Bloque 36 · Propiedad intelectual y derechos · clase 13 de 22**
+**Bloque 36 · Audiolibro y oralidad · clase 13 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 36.12](../../36/12/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.14 →](../../36/14/README.md)**
+**[← Clase 36.12](../../36/12/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.14 →](../../36/14/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Ya sabes distinguir una obra protegida de una idea, quién puede ser titular, cuánto duran los derechos, qué excepciones existen y cómo una entidad de gestión puede autorizar ciertos usos masivos. Ahora toca el caso cotidiano: quieres meter en tu libro algo que no es tuyo. Un poema al inicio, una fotografía de archivo, el estribillo de una canción, un mapa, una tabla de otro manual. ¿Cómo se pide la autorización y qué hay que guardar?
+De IA aplicada al ecosistema editorial traes la idea de que una herramienta generativa produce resultados plausibles que hay que comprobar, y la costumbre de declarar su uso. De las clases de este bloque traes criterios para juzgar una narración: exactitud, comprensión, coherencia e intención. Aquí los vas a aplicar a una voz que genera un programa.
 
-El caso conductor es ficticio. Bruno Salcedo prepara un libro sobre los mercados de su ciudad. Quiere reproducir un poema entero de una autora viva, seis fotografías de un archivo, la letra de un tema musical que se escuchaba en la plaza y una ilustración que un amigo le envió por mensaje. La editorial Puerto Claro, también inventada, le pide que entregue los permisos antes de la maquetación. Bruno descubre que «me dijeron que sí» no alcanza.
+El caso es inventado. La editorial de Teresa tiene dos títulos para audio: una guía de mantenimiento de embarcaciones pequeñas, de setenta páginas, y una novela corta narrada por una anciana. El presupuesto solo alcanza para narrar uno. Alguien propone usar voz sintética en los dos. Otra persona propone clonar la voz de Nadia «porque ya la tenemos grabada», sin haberle preguntado.
 
-Vas a producir dos archivos: `carta-permiso.md`, una solicitud completa y adaptable, y `registro-permisos.md`, una tabla con todos los materiales ajenos de un libro, su titular, su estado y lo que cubre cada autorización.
+Tu producto es `politica-voz-sintetica.md`: una política escrita con los casos permitidos, el aviso al oyente y el consentimiento requerido. Para prepararla probarás, si puedes, una voz sintética con un fragmento tuyo; cualquier lector de pantalla o función de lectura en voz alta del sistema sirve para observar tipos de error.
 
-Las leyes y las prácticas varían según el país. Esta clase enseña un método, no es asesoría legal.
+Las herramientas, las reglas de las plataformas y las normas sobre este tema cambian deprisa. Todo lo que aquí se cite como política tiene fecha, 26 de diciembre de 2026, y debes comprobarlo de nuevo.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Inventariar los materiales ajenos de un libro y decidir cuáles necesitan permiso.
-2. Rastrear al titular de un texto, una imagen o una música y documentar la búsqueda.
-3. Redactar una solicitud que defina uso, formatos, territorio, idioma, tirada y plazo.
-4. Leer una respuesta y detectar lo que no autoriza.
-5. Diferenciar el permiso del titular de los derechos sobre lo que aparece dentro de la obra.
-6. Negociar precio, crédito y alcance sin prometer lo que no puedes cumplir.
-7. Mantener un registro que permita probar, renovar o retirar materiales.
+1. Explicar qué es una voz sintética y en qué se diferencia una genérica de una clonada.
+2. Reconocer los tipos de error característicos y diseñar una prueba para encontrarlos.
+3. Valorar, obra por obra, si conviene una voz humana o sintética.
+4. Describir qué debe contener un consentimiento para clonar una voz.
+5. Informar al oyente de forma clara sobre el uso de voz sintética.
+6. Comprobar las reglas del canal y las obligaciones que puedan aplicar.
+7. Redactar una política interna con casos permitidos, prohibidos y responsables.
 
 ## Por qué importa
 
-El material ajeno es una de las fuentes más frecuentes de problemas al publicar, y es evitable. Un permiso corto aparece tarde: cuando quieres sacar el ebook, traducir el libro o reimprimir con otra tirada. Un permiso mal pedido obliga a volver a negociar con alguien que ya sabe que dependes de él. Y un material que nunca tuvo permiso puede obligar a retirar ejemplares ya impresos, con costo y daño de reputación.
+La voz sintética abarata y acelera. Para una obra que de otro modo nunca tendría audio, puede abrir un acceso real. También puede producir en masa grabaciones sin revisar, que confunden cifras o nombres; desplazar trabajo de personas; imitar a alguien sin permiso; o hacer creer al oyente que escucha a un ser humano.
 
-El permiso tiene además una función editorial. Obliga a decidir temprano qué materiales son imprescindibles. Muchas veces la búsqueda revela que una foto propia o un fragmento breve con comentario sirven mejor que la pieza prestada.
+No es una cuestión que se resuelva con estar a favor o en contra. Las decisiones son concretas: qué obra, qué voz, de quién, con qué permiso, revisada por quién, anunciada cómo y en qué canal. Una política escrita evita decidirlo cada vez con prisa y con el interés de quien tiene el plazo encima.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Inventario | Una fila por material, desde el manuscrito | Nada entra sin decisión |
-| Titular | Quien puede autorizar no siempre es quien creó | Pedir a la persona equivocada no autoriza nada |
-| Alcance | Uso, formato, territorio, idioma, plazo | Lo que no se concede queda fuera |
-| Constancia | Documento escrito y archivado | Sin prueba, el permiso es una esperanza |
-| Capas | Foto, obra retratada y personas tienen derechos distintos | Un permiso no resuelve los demás |
-| Vigilancia | Fechas y condiciones se revisan en cada edición | Los permisos vencen |
+| Síntesis de voz | Un modelo genera audio a partir de texto | No comprende; predice cómo sonar |
+| Clonación | Un modelo imita a una persona concreta | Toca su identidad y su oficio |
+| Errores | Plausibles y dispersos | Exigen escucha completa |
+| Aviso | Información al oyente | Permite elegir y confiar |
+| Reglas de canal | Cada uno admite cosas distintas | Puede impedir publicar |
+| Política | Decisiones escritas de antemano | Hace responsable a alguien |
 
 ## La idea, paso a paso
 
-### Primero, qué es un permiso
+### Qué es
 
-Un **permiso** (o autorización) es el consentimiento del titular para que hagas un uso concreto de su obra bajo condiciones concretas. No te transfiere la obra ni te convierte en titular. Suele ser una licencia no exclusiva y limitada: te dejan reproducir el poema en este libro, no reproducirlo donde quieras.
+La **síntesis de voz** convierte texto en habla. Los sistemas antiguos encadenaban fragmentos grabados o generaban el sonido con reglas, y sonaban evidentemente artificiales. Los actuales usan modelos entrenados con muchas grabaciones y pueden producir una entonación convincente durante frases enteras.
 
-La ley puede exigir que la autorización sea expresa y precise detalles. En Chile, el artículo 19 de la Ley 17.336 dispone que nadie puede usar públicamente una obra del dominio privado sin autorización expresa del titular. El artículo 20 pide que la autorización precise los derechos concedidos, el plazo, la remuneración y su forma de pago, el número de ejemplares (o si son ilimitados), el territorio y las demás limitaciones. Otros países tienen sus propias reglas. El principio práctico es universal: lo que no queda dicho, no lo des por concedido.
+Convincente no significa comprendido. El sistema no sabe que el personaje está mintiendo ni que «no» es la palabra que importa. Predice un patrón sonoro probable para una secuencia de texto. Acierta a menudo y falla de maneras que suenan seguras.
 
-De aquí se sigue una consecuencia: un «sí, claro, úsala» por mensaje no te dice ni para qué, ni dónde, ni hasta cuándo. Puede servir como prueba de buena voluntad, pero no como base segura para una edición comercial.
+Una **voz genérica** es la que ofrece un proveedor, creada a partir de personas que, se supone, autorizaron ese uso; conviene comprobarlo en sus condiciones. Una **voz clonada** imita a una persona identificable a partir de muestras suyas. La diferencia no es técnica solamente: en el segundo caso hay alguien cuyo rasgo personal se reproduce.
 
-### El inventario: buscar antes de pedir
+### Los errores que hay que buscar
 
-Antes de escribir a nadie, recorre el manuscrito página por página y anota todo lo que no hiciste tú: epígrafes, citas largas, poemas, letras de canciones, fotografías, ilustraciones, mapas, gráficos, tablas, capturas de pantalla, correos ajenos, entrevistas, logotipos, obras fotografiadas, fuentes tipográficas e incluso la imagen de la portada.
+Para revisar una voz sintética conviene una lista de sospechosos. **Pronunciación**: nombres, topónimos, extranjerismos, siglas. **Homógrafos y acentuación**: palabras que se escriben parecido y suenan distinto. **Cifras, fechas y unidades**: «1/2», rangos, decimales, abreviaturas. **Foco y entonación**: el acento en la palabra equivocada cambia lo que se entiende. **Puntuación mal interpretada**: preguntas que no suben, incisos que se funden con la frase. **Diálogo**: no distingue quién habla o lo hace sin coherencia. **Deriva**: el ritmo o el timbre cambian entre fragmentos. **Artefactos**: repeticiones, palabras omitidas, sílabas extrañas, ruidos.
 
-Los olvidos más habituales son pequeños: un epígrafe de dos versos, una captura de una aplicación, el plano de un barrio tomado de una web, la foto que mandó un familiar. Por eso el inventario conviene hacerlo desde el primer borrador y no en la corrección final.
+**Ejemplo ficticio.** En la guía de embarcaciones se lee «apriete a 5-7 Nm». La voz dice «cinco menos siete». El archivo suena impecable. Solo alguien que escucha con el texto, y sabe que es un intervalo, lo detecta.
 
-En cada fila escribe qué es, dónde está, de dónde salió, quién lo creó según lo que sabes y qué parte usas. El último dato importa: no es lo mismo un verso que el poema entero.
+La omisión es especialmente peligrosa: si desaparece un «no» de una instrucción de seguridad, el oyente recibe lo contrario sin ninguna señal de alarma.
 
-### ¿Hace falta permiso?
+### Cómo probarla
 
-Para cada fila recorre cuatro salidas, en orden.
+No juzgues con la demostración del proveedor, elegida para lucir. Construye tu fragmento de prueba con lo difícil de tu obra: nombres, cifras, un diálogo, una frase larga, una ironía. Genéralo con dos o tres voces. Haz que varias personas lo escuchen sin el texto y pregunta qué entendieron, qué les sonó raro y si seguirían diez minutos. Después, escucha con el texto y cuenta errores por cada mil palabras. Ese recuento tuyo vale más que cualquier promesa.
 
-**Dominio público.** Si el autor murió hace tiempo suficiente según la ley del país donde publicas, los derechos patrimoniales pueden haber vencido. Recuerda lo visto en Plazos de protección y dominio público: la traducción, la edición anotada, la restauración o la fotografía de la obra pueden tener derechos propios.
+La prueba larga importa: un tono agradable durante un minuto puede resultar monótono a la media hora.
 
-**Licencia abierta.** Si el material se publica con una licencia como las de Creative Commons, el permiso ya está dado bajo sus condiciones: atribución, a veces no comercial, a veces sin obras derivadas, a veces compartir igual. Lee la licencia concreta y guarda la página donde la viste con la fecha. No confundas «está en internet» con «tiene licencia abierta».
+### Qué gana y qué pierde cada obra
 
-**Excepción.** La cita y otros límites permiten ciertos usos sin autorización, con condiciones. En Chile, el artículo 71 B admite fragmentos breves de una obra lícitamente divulgada, a título de cita o con fines de crítica, ilustración, enseñanza o investigación, mencionando fuente, título y autor. No hay un número mágico de palabras, y un poema entero o una canción difícilmente son un fragmento breve.
+![Cuatro cuadrantes que cruzan la importancia de la interpretación con el riesgo de un error de pronunciación o sentido para elegir el tipo de voz](../../../assets/diagramas/clases/36-13-1.svg)
 
-**Autorización.** Si ninguna de las tres anteriores aplica con seguridad, pide permiso.
+La matriz cruza dos preguntas: cuánto depende la obra de la interpretación y cuánto daño hace un error. Lo que sostiene es que «es un texto sencillo» no basta: una guía puede ser sencilla y peligrosa. Deja de valer como veredicto. Intervienen además el presupuesto, el público, las condiciones del canal, la voluntad del autor y si existe una alternativa humana asequible.
 
-Anota la salida elegida con su razón. «Creo que es libre» no es una razón; «autor fallecido en tal año, plazo del país consultado en tal fuente» sí.
+Hay argumentos serios a favor: catálogos de fondo que no justificarían una producción, actualizaciones frecuentes, acceso para quien necesita audio. Y argumentos serios en contra: calidad desigual, pérdida de ingresos de narradoras y narradores, saturación de catálogos, desconfianza. La decisión honesta los nombra ambos y no presenta un ahorro como si fuera una mejora para el oyente.
 
-### Localizar al titular
+La accesibilidad merece precisión. Un lector de pantalla con voz sintética es una herramienta de la persona usuaria, que la controla a su gusto y velocidad. Un audiolibro sintético vendido como producto es otra cosa. Ofrecer un libro electrónico bien estructurado puede dar acceso sin producir audio.
 
-El creador no siempre es quien puede autorizar. Un poema puede estar cedido a una editorial para la reproducción en antologías. Una fotografía hecha por encargo puede pertenecer a quien la encargó: en Chile, el artículo 34 de la Ley 17.336 atribuye el derecho sobre fotografías realizadas por contrato a quien las encargó, con la salvedad que la misma norma indica. Un autor fallecido puede tener varios herederos.
+### Consentimiento para clonar
 
-Sigue la pista en este orden: créditos de la publicación donde viste la obra; la editorial y su área de derechos; el sitio del autor; agencias literarias o de imagen; archivos y bibliotecas que la custodian; entidades de gestión colectiva; registros públicos. En cada paso, anota a quién preguntaste, cuándo y qué respondió.
+La voz es un rasgo de la persona. Clonarla sin permiso puede lesionar derechos de la personalidad, de imagen, de datos personales o de intérprete, según el país; el tratamiento legal varía y está cambiando, así que hace falta asesoramiento. Con independencia de la ley, el criterio ético es claro: no sin consentimiento informado.
 
-Cuando no aparece nadie, tienes una **obra huérfana** en sentido práctico: hay derechos, pero no encuentras al titular. Algunos países tienen procedimientos específicos y otros no. En la mayoría de los casos, no encontrar al titular no te autoriza. Documentar la búsqueda reduce la apariencia de descuido, pero no elimina el riesgo. La salida más segura suele ser sustituir el material.
+Que existan grabaciones de alguien no autoriza a entrenar con ellas. El contrato por el que Nadia narró un libro autorizó, previsiblemente, esa grabación; no un modelo que diga cualquier cosa en su nombre.
 
-### Textos, tablas y gráficos ajenos
+![Cuatro capas anidadas de un consentimiento para clonar una voz: quién y qué, usos permitidos, plazo y pago, control y retirada](../../../assets/diagramas/clases/36-13-3.svg)
 
-Las fotografías llaman la atención, pero muchos problemas vienen de materiales que parecen «información». Una tabla copiada de un manual tiene dos partes: los datos, que como tales no son protegibles, y la selección y disposición, que pueden serlo cuando reflejan una elección original. Puedes usar los datos de origen y construir tu propia tabla, con otra organización y citando de dónde salieron. No puedes copiar la tabla tal cual y suponer que «son solo números».
+Las capas muestran que un «sí» no basta. Sostienen que cada uso futuro debe estar dentro de algo pactado. Deja de valer si el consentimiento se firma bajo presión, como condición para cobrar un trabajo anterior o sin posibilidad real de negarse; entonces las cláusulas existen y la libertad no.
 
-Los gráficos funcionan igual. Redibujar un diagrama ajeno cambiando colores no crea una obra nueva si conservas la composición y las soluciones expresivas. Redibujar a partir de los datos, con decisiones propias, sí se aleja. Cuando dudes, pregunta qué se perdería si quitaras tu trabajo y quedara el ajeno: si queda lo esencial de su presentación, pide permiso.
+Un consentimiento útil dice: quién consiente, qué muestras, para qué obras e idiomas, en qué canales, durante cuánto tiempo, qué se paga y cómo, si la persona revisa cada resultado, qué contenidos quedan excluidos (política, publicidad, material ofensivo), quién custodia el modelo, si puede cederse a terceros, cómo se revoca y qué pasa con lo ya publicado. La custodia importa: un modelo que se filtra puede hacer decir a alguien cualquier cosa.
 
-Las citas largas merecen una columna especial. Una cita que sostiene un argumento y va acompañada de comentario real tiene más posibilidades de encajar en la excepción que una cita usada como adorno o como sustituto de tu explicación. Un epígrafe es un buen ejemplo de uso decorativo: suele no comentar nada. No asumas que la brevedad lo vuelve libre; evalúa la obra completa de la que sale, porque dos líneas de un poema de cuatro son la mitad del poema.
+### Informar al oyente
 
-Las capturas de pantalla de redes, aplicaciones y sitios web también son ajenas. Pueden contener textos de usuarios, fotos, logotipos y datos personales, además de las condiciones de la plataforma. Antes de incluir una, pregunta si la necesitas, si puedes describirla con tus palabras o reconstruir el ejemplo con datos ficticios, y si el resto del material de la captura está cubierto.
+El oyente tiene un interés claro en saber si escucha a una persona. El aviso debe ser visible antes de comprar o escuchar, en la ficha, y conviene que también se oiga en la apertura. Debe usar palabras llanas: «Narrado con voz sintética» o «con una voz generada a partir de la de [nombre], con su autorización».
 
-Las tipografías y los elementos de diseño se licencian también. La licencia de una fuente puede permitir el uso impreso y no la incrustación en un ebook, o limitar el número de equipos. Si la maquetadora usa una fuente para la portada, anótala en el registro con su licencia.
+No inventes una persona. Un nombre humano y una biografía para una voz generada engañan. Tampoco escondas el aviso al final de una sinopsis larga.
 
-### Las capas de una imagen
+Algunos canales añaden su propio aviso. A la fecha indicada, la ayuda de Spotify for Authors dice que, al marcar que un audiolibro usa narración con voz digital, se añade a la descripción una frase que lo comunica.
 
-Una fotografía parece una sola cosa. No lo es.
+### Las reglas de los canales
 
-![Cuatro capas de derechos que pueden superponerse en una fotografía: la foto, la obra fotografiada, la persona retratada y las condiciones del archivo](../../../assets/diagramas/clases/36-13-2.svg)
+No son iguales. A fecha del 26 de diciembre de 2026: Spotify acepta audiolibros con voz digital, con el aviso mencionado. Google Play Books tiene una modalidad beta de audiolibros autonarrados, que exige tener los derechos de audio y fija condiciones de precio y disponibilidad si se distribuyen también fuera. Amazon KDP tiene una modalidad beta de audiolibros con voz virtual por invitación, con su rango de precio y porcentaje, y en sus condiciones se reserva añadir, retirar o cambiar voces. Para ACX, fuentes secundarias describen que exige narración humana salvo autorización; no fue posible leer su página, así que compruébalo.
 
-La figura muestra que un mismo archivo puede tener cuatro capas de condiciones. Sostiene una regla: cada capa puede necesitar su propio permiso o su propia base, y uno no resuelve el otro. Deja de valer como lista cerrada: también puede haber marcas visibles, bienes protegidos, restricciones de un museo o reglas sobre menores.
+La consecuencia práctica: un archivo sintético generado en un sitio puede no ser admisible en otro, y una voz de plataforma puede quedar atada a esa plataforma. Lee antes de producir.
 
-Piensa en la foto de un mural en un mercado. El fotógrafo autoriza su imagen. El muralista tiene derechos sobre el mural. Si aparece una vendedora reconocible, está su imagen. Y si la foto la sacó Bruno en un recinto privado, puede haber condiciones del lugar. Las excepciones sobre obras situadas en espacios públicos existen en algunos países y en otros no; no las supongas.
+### La norma
 
-### Los bancos de imágenes y los archivos
+En la Unión Europea, el Reglamento de Inteligencia Artificial contiene en su artículo 50 obligaciones de transparencia sobre contenidos generados o manipulados, aplicables en términos generales desde el 2 de agosto de 2026, con un calendario específico para algunas obligaciones de marcado de los proveedores que fue modificado posteriormente. Según las publicaciones de despachos consultadas en buscador, sin lectura del texto oficial para esta clase, quién debe hacer qué depende de si se es proveedor del sistema o responsable de su uso y del tipo de contenido. No deduzcas de este párrafo tus obligaciones: consulta el texto vigente y, si operas allí, asesoramiento. Otros países tienen sus propias normas o ninguna específica.
 
-Cuando compras una imagen en un banco o la descargas de un archivo, no compras la obra: aceptas una licencia. Lee las condiciones reales. Algunas permiten uso editorial pero no publicitario, limitan la tirada, excluyen la portada o la venta de productos, o exigen un crédito exacto. Las imágenes de «uso editorial» de personas reconocibles suelen no servir para publicidad.
+### Revisar antes de publicar
 
-Guarda el comprobante de compra, la licencia vigente en esa fecha y el identificador del archivo. Si el banco cambia sus términos, tu prueba es la versión que aceptaste.
+![Seis pasos: comprobar derechos y reglas del canal, elegir voz, preparar el texto, generar, escuchar todo corrigiendo y declarar el uso](../../../assets/diagramas/clases/36-13-2.svg)
 
-«Gratuita» no es lo mismo que «libre para cualquier uso». Una plataforma puede ofrecer imágenes gratis que no permiten venta comercial o que no garantizan que las personas retratadas consintieron.
+El flujo pone los permisos al principio y la declaración al final, pero la declaración se decide desde el inicio. Sostiene que la escucha completa es parte del proceso, no un lujo. Deja de valer si se confía en un muestreo: los errores de síntesis son dispersos.
 
-### Música y letras
+La revisión tiene coste. Escuchar cinco horas con el texto, corregir pronunciaciones, regenerar, volver a escuchar: súmalo antes de afirmar que la voz sintética es casi gratis. Cada regeneración puede cambiar algo que estaba bien, así que hay que comprobar el fragmento entero.
 
-La música superpone varias capas: la composición, la letra, la interpretación grabada y el fonograma, que pueden pertenecer a personas distintas. En un libro impreso, reproducir la letra afecta a quienes controlan la letra, con frecuencia una editorial musical, no al cantante ni a la discográfica. En un audiolibro que incluya un fragmento sonoro habrá que mirar además la grabación.
+Las correcciones se hacen escribiendo la palabra de otra forma, con un diccionario de pronunciación o con marcas que algunos sistemas admiten, como el lenguaje SSML del W3C. No alteres el texto publicado para engañar a la voz: conserva una versión para síntesis, separada y registrada.
 
-Las letras de canciones son material de riesgo alto: muchas son cortas, y citar dos versos ya puede ser una porción sustancial de la obra. No asumas que la cita los ampara. Las entidades de música gestionan ciertos usos, pero no todas autorizan reproducción en libros; pregunta.
+### Privacidad y confidencialidad
 
-### Titulares múltiples y coautorías
+Generar voz en un servicio externo implica enviarle el texto, y clonar implica enviar la voz de una persona. Lee qué hace el proveedor con ambos: si los conserva, si entrena con ellos, dónde y cómo se borran. No subas un manuscrito inédito sin autorización del titular.
 
-Cuando una obra tiene varios autores, una sola respuesta puede no bastar. Según el país, para ciertas obras en colaboración puede autorizar cualquiera de los coautores o hace falta el consentimiento de todos. No adivines: pregunta quién está autorizado a licenciar y pide que lo diga por escrito. Si quien responde declara que representa a los demás, pide el documento que lo acredite o, al menos, la confirmación de los otros.
+### La política
 
-En los libros ilustrados conviene separar texto e imagen: cada uno puede pertenecer a alguien distinto. Y en antologías o compilaciones, la editorial que publicó la compilación puede no controlar las piezas sueltas. El permiso de la antología no es el permiso de cada cuento.
+Una política breve y útil responde: qué tipos de obra pueden usar voz sintética y cuáles no; quién autoriza cada caso; qué voces y proveedores se admiten y con qué comprobaciones; cuándo se puede clonar y con qué documento; cómo se revisa; cómo se avisa; qué se registra; cómo se atienden quejas y retiradas; y cuándo se revisa la propia política.
 
-Con los herederos, la situación puede ser lenta. Puede haber varios, algunos sin contacto, y una persona que actúa como gestora de la herencia. Anota quién firma y en qué calidad. Con una agencia literaria, confirma que representa ese derecho y territorio: una agencia puede llevar la traducción y no la reproducción en antologías.
+Escribe también las prohibiciones con claridad. Por ejemplo: no imitar a personas sin consentimiento, no usar voz sintética en testimonios como si fuera la del testigo, no publicar sin escucha completa.
 
-### Definir el uso: el corazón de la carta
+### Cómo se preparan los textos para una voz sintética
 
-Una solicitud que dice «quisiera usar su poema en mi libro» obliga al titular a adivinar. Responderá con condiciones máximas o no responderá. Describe el uso con precisión.
+Preparar un texto para síntesis se parece a escribir un guion de grabación, con una diferencia: nadie va a preguntar. Una persona que duda se detiene; el programa elige y sigue. Por eso hay que anticipar más. Recorre el texto buscando siglas, abreviaturas, cifras, unidades, nombres y símbolos, y decide cómo deben sonar. Muchos sistemas permiten un diccionario propio donde se asocia una grafía a una pronunciación; es preferible a reescribir el texto, porque se aplica de forma constante y queda documentado.
 
-- **Material:** título, autor, extensión usada, página de origen.
-- **Obra que lo incorpora:** título provisional, autoría, editorial, género, sinopsis breve.
-- **Formatos:** tapa blanda, tapa dura, ebook, audiolibro, impresión bajo demanda.
-- **Tirada:** cantidad estimada de la primera impresión y si habrá reimpresiones.
-- **Territorio e idioma:** dónde se venderá y en qué lenguas.
-- **Plazo:** por cuántos años o por la vida de la edición.
-- **Lugar en el libro:** epígrafe, cuerpo, portada o publicidad.
-- **Crédito propuesto:** la línea exacta que pondrás.
-- **Plazo de respuesta:** una fecha razonable.
+Las pausas se controlan con la puntuación y, cuando el sistema lo admite, con marcas específicas. Divide el material en unidades moderadas, como capítulos o secciones, para poder regenerar solo lo que falla. Anota para cada archivo la voz, la versión del servicio, los ajustes y la fecha. Los proveedores actualizan sus modelos y la misma voz puede sonar distinta meses después, lo que complica corregir un fragmento sin que se note.
 
-Pide lo que necesitas, no todo por las dudas. Pedir «todos los usos, en todo el mundo, para siempre» encarece y puede provocar una negativa. Pero piensa en el futuro razonable: si prevés ebook, inclúyelo; volver a pedirlo suele costar más.
+**Ejemplo ficticio.** La guía de Teresa usa «br» y «er» para babor y estribor en sus tablas. La voz los deletrea. En el diccionario se asocia cada abreviatura a la palabra completa, y en la versión para audio las tablas se convierten en frases. Dos problemas distintos, dos remedios.
 
-![Secuencia de siete pasos para pedir un permiso: inventariar, verificar si hace falta, localizar al titular, definir el uso, solicitar, negociar y archivar](../../../assets/diagramas/clases/36-13-1.svg)
+### Voces y personajes
 
-El recorrido de la figura va del inventario al archivo. Se ve que la solicitud es solo el quinto paso: los cuatro anteriores determinan si hace falta y a quién escribir. Sostiene que el problema no empieza en la carta, sino en saber qué se pide. No vale como línea recta: una respuesta puede devolverte a localizar al titular o a redefinir el uso.
+Algunos servicios permiten asignar voces diferentes a distintos pasajes. Para un diálogo parece una solución, y conviene probarla con cuidado: cada voz se genera sin oír a la otra, de modo que no hay reacción entre ellas, los tiempos de respuesta son uniformes y el volumen puede variar. El resultado puede recordar a la lectura por turnos que ya conoces de Radioteatro y dramatización, sin la posibilidad de dirigir.
 
-### Negociar precio y condiciones
+También hay sistemas que permiten pedir un tono. Trátalo como una sugerencia cuyo resultado hay que escuchar cada vez. No prometas a un autor matices que no puedes garantizar.
 
-El precio de un permiso no tiene tabla universal. Influyen la extensión, la notoriedad de la obra, la tirada, los formatos, el territorio, el lugar en el libro (la portada suele valer más) y el presupuesto de quien pide. Algunos autores autorizan gratis a cambio de crédito y ejemplares; otros cobran una tarifa fija; otros piden una parte de ventas.
+### Lo que cambia para el equipo
 
-Negocia alcance, no solo cifra. Si el precio es alto, puedes reducir formatos, acortar el plazo, bajar la tirada o renunciar a la portada. Si el titular quiere ver la página maquetada, acéptalo cuando el calendario lo permita.
+Usar voz sintética no elimina los papeles, los desplaza. Alguien debe preparar el texto, alguien escuchar, alguien decidir qué se regenera y alguien responder ante el autor y el oyente. Si nadie tiene asignada la escucha, el proyecto la omitirá. Y la persona que escucha necesita conocer la materia: un revisor que no sabe qué significa un intervalo de apriete no detectará que se ha leído como una resta.
 
-No ofrezcas lo que no controlas. No prometas que el ebook no se copiará ni que no habrá extractos en redes si tu editorial sí los hace. Y ten autoridad para firmar: si el contrato dice que la editorial gestiona los permisos, no los firmes tú por tu cuenta.
+Considera además el efecto sobre las personas con quienes trabajas. Si la editorial decide usar voz sintética en una parte del catálogo, decirlo con claridad a sus narradoras, explicar el criterio y revisarlo periódicamente es mejor que dejar que lo descubran en una ficha.
 
-### Cómo estimar y presupuestar el costo
+### Sesgos, variedades y lenguas minoritarias
 
-El permiso entra en el presupuesto del libro como cualquier otro gasto. Antes de decidir, calcula el total: tarifas, ejemplares de cortesía, envíos, posibles honorarios de agencia y el tiempo de gestión. Con ese número puedes comparar: si el conjunto de permisos se lleva una parte grande del presupuesto de un libro de tirada pequeña, conviene reducir materiales.
+Las voces disponibles reflejan los datos con que se crearon y las decisiones comerciales de quien las ofrece. Puede haber muchas para una variedad del español y ninguna para otra, o ninguna que pronuncie bien una lengua cooficial o indígena citada en la obra. Elegir la voz «disponible» para un libro arraigado en un lugar puede borrar justo su forma de hablar.
 
-Haz el cálculo por formato. Una autorización que cuesta una cifra para papel puede pedir otra para ebook. Anota también los costos futuros: una renovación a los cinco años, o una ampliación si la tirada supera lo pactado. Un libro que se reimprime sin mirar el registro puede excederse sin darse cuenta.
+Escucha además cómo lee nombres de distintos orígenes. Que un sistema pronuncie con naturalidad unos apellidos y destroce otros no es un detalle menor para las personas que los llevan. Incluye en la prueba nombres representativos de tu obra y decide qué harás si la voz no llega: corregir con el diccionario, cambiar de voz o no usarla.
 
-Si pides un permiso gratuito, explica por qué y ofrece algo a cambio que sí esté en tu mano: crédito visible, ejemplares, un enlace en la ficha. No presentes la gratuidad como un favor que merecen; es una petición que pueden rechazar.
+### Quejas, retiradas y errores publicados
 
-### El calendario de los permisos
+La política debe prever el día en que algo salga mal. Un oyente avisa de una cifra mal leída en una guía; una persona sostiene que una voz imita la suya; un autor retira su conformidad en los términos pactados. Decide quién recibe el aviso, en cuánto tiempo se responde, cuándo se retira el archivo de forma preventiva y cómo se informa. En contenidos donde un error puede causar daño, retirar primero y revisar después es lo prudente.
 
-Los permisos tienen su propio calendario, más lento que el de la escritura. Algunas editoriales tardan semanas en responder; los herederos, meses. Empieza cuando el material ya sea firme y la estructura esté estable, no en la última semana.
+Conserva el registro de cada versión publicada para saber qué oyó cada quien y desde cuándo. Corregir sin dejar rastro puede ser cómodo, pero impide responder. Si el error afectaba a instrucciones o seguridad, comunica la corrección por los medios que tengas, además de sustituir el archivo.
 
-Fija tres fechas en tu plan: envío, recordatorio y decisión. La fecha de decisión es el día en que, sin respuesta, sustituyes el material. Si la fijas desde el comienzo, la maquetación no se detiene por una carta que nunca llega. Anota la fecha en el registro y respétala.
+### Híbridos
 
-Cuando recibas un sí con demora, verifica que la información siga siendo cierta: el calendario de publicación, el número de páginas y el título pueden haber cambiado. Si cambiaron, actualiza la autorización antes de imprimir.
+Hay proyectos que mezclan: narración humana en el cuerpo y voz sintética en apéndices, tablas o actualizaciones. Si lo haces, dilo con precisión, indicando qué partes son de cada tipo, y comprueba que el canal admite la mezcla. El salto de timbre entre ambas puede molestar; anúncialo. Una variante delicada es usar un clon autorizado de la narradora para corregir palabras sueltas: es cómodo y debe estar pactado expresamente, con su revisión de cada intervención.
 
-### La revisión final antes de imprimir
+### Calidad: qué prometer y qué no
 
-Antes de cerrar archivos, recorre el libro maquetado y compara cada material ajeno con su fila. Comprueba que la versión usada es la autorizada, que el crédito aparece donde se acordó y con las palabras acordadas, que no se recortó ni recoloreó lo que no podía cambiarse, y que no apareció en la portada algo pedido solo para el interior. Revisa también la contraportada y el material promocional: un fragmento usado en publicidad es un uso distinto.
+Es tentador describir una voz sintética como «indistinguible» de una humana. No lo escribas. Puede parecerlo en una muestra y no en una hora; puede convencer a un oyente y no a otro; puede funcionar en informativo y fallar en diálogo. Describe lo que comprobaste: qué fragmento, cuántas personas, qué errores, con qué versión. Esa descripción permite a otra persona decidir y a ti revisar la decisión cuando cambie la herramienta.
 
-Pide a otra persona que haga esta revisión. Quien buscó los permisos conoce demasiado la historia y ve lo que espera ver.
+Define además un umbral de aceptación antes de escuchar, para que no lo mueva el plazo. Por ejemplo, ningún error que cambie el sentido y ningún nombre propio mal pronunciado en la versión final. Los defectos de entonación que solo afean pueden tener un umbral distinto según la obra. Si el umbral no se alcanza tras las correcciones previstas, la salida pactada puede ser otra voz o ninguna grabación por ahora.
 
-### Leer la respuesta
+### Lo que dice el contrato con el autor
 
-Un «sí» puede esconder condiciones. Compara la respuesta con tu solicitud punto por punto. ¿Cubre todos los formatos? ¿Qué territorio? ¿Exige un crédito concreto? ¿Pide ejemplares? ¿Caduca? ¿Permite reimpresiones? ¿Impide modificar o recortar?
+La persona que escribió tiene un interés legítimo en cómo suena su obra. Que el contrato permita producir audio no significa necesariamente que haya aceptado cualquier voz. Conviene que el acuerdo diga si se admite la sintética, en qué obras o partes, con qué revisión y si puede oponerse. Cuando el contrato es anterior y no dice nada, pregunta antes de producir. La respuesta se guarda por escrito.
 
-![Comparación de las tres respuestas problemáticas a una solicitud de permiso y qué hacer en cada caso](../../../assets/diagramas/clases/36-13-3.svg)
+Del mismo modo, con traducciones hay que mirar a quién corresponden los derechos sobre el texto traducido y sus condiciones. Generar audio de una traducción sin comprobarlo repite, con otra herramienta, el viejo error de publicar sin permiso.
 
-La comparación recoge las tres respuestas difíciles. Sostiene que ninguna autoriza más de lo que dice, y que el silencio no equivale a consentimiento. Deja de valer en los pocos casos en que una ley o un sistema específico atribuya efectos al silencio; ante la duda, confirma la norma, no la supongas.
+### Revisar la política
 
-Si el permiso llega con un error (por ejemplo, el título mal escrito), pide la corrección. Un documento que identifica otra obra es un documento discutible.
+Fija una fecha de revisión, por ejemplo cada seis o doce meses, y además revisa cuando cambie una regla de canal, una norma aplicable o una herramienta. Anota qué se aprendió: errores reales, quejas, costos de revisión medidos. Una política que no cambia con la experiencia se vuelve un papel que se firma y no se usa.
 
-### Créditos, ejemplares y derechos morales
+### Comparar de verdad las alternativas
 
-El permiso no borra los derechos morales del autor donde existen: nombrar al creador y no deformar la obra siguen siendo obligatorios. Acuerda la línea de crédito exacta y colócala donde diga el permiso: al pie, en la página de créditos o en ambas. Si recortas una foto o cambias los colores, pide autorización para el cambio.
+Cuando alguien dice «o voz sintética o no hay audiolibro», comprueba la afirmación. Hay caminos intermedios: narración del propio autor con dirección, un intérprete que empieza en el oficio con un acuerdo justo, reparto de ingresos en lugar de tarifa fija, producir primero una parte, buscar apoyo de una institución cultural o publicar un libro electrónico accesible que las personas usuarias puedan escuchar con sus propias herramientas. Ninguno es automáticamente mejor, y varios tienen costos ocultos, pero la comparación cambia si la alternativa deja de ser el vacío.
 
-Los ejemplares de cortesía parecen un detalle, pero forman parte del precio. Anótalos en el registro y envíalos.
+Haz la tabla con las mismas columnas para todas: dinero, horas, calidad comprobada en una muestra, permisos necesarios, canales que lo admiten y quién asume el riesgo. Incluye en las horas de la opción sintética la preparación y la escucha completa. Comparar un presupuesto entero con la línea de «generar el archivo» es el error que más distorsiona esta decisión.
 
-### El registro de permisos
+### Explicarlo a quien escribió el libro
 
-El registro es la memoria del libro. Cada fila tiene: número, material, página, titular, contacto, fecha de solicitud, respuestas, estado (pendiente, concedido, denegado, sustituido), alcance concedido, precio, crédito, caducidad, dónde está el documento y acciones futuras.
+Lleva a la conversación muestras de su propio texto, no de la demostración del proveedor. Explica qué se enviará al servicio, qué se ha comprobado sobre su conservación, dónde podrá publicarse el resultado, cómo se anunciará y qué podrá hacer si no le convence. Deja un plazo para escuchar con calma. Una autorización obtenida con prisas, sobre una muestra de treinta segundos, suele convertirse en un desacuerdo cuando el libro completo ya está publicado.
 
-La columna de alcance es la que evita sorpresas. Cuando surja un audiolibro, filtras el registro y ves qué materiales ya lo cubren y cuáles no. Guarda junto a cada fila el documento firmado, el correo de aceptación y la licencia vigente, con nombre de archivo coherente.
+### El registro de uso
 
-Relaciona esto con la Auditoría prepublicación en Autopublicación y plataformas online: antes de subir archivos, cada material ajeno debe tener su fila cerrada. En autopublicación, la persona que sube el libro declara que tiene los derechos, y la plataforma puede pedir pruebas.
+Cada producción con voz sintética debe dejar una ficha que alguien pueda leer dentro de dos años: título, partes generadas, proveedor y servicio, voz elegida, versión o fecha de generación, condiciones consultadas y su fecha, autorizaciones recibidas, quién escuchó, qué errores se corrigieron, texto exacto del aviso y canales donde se publicó. La plantilla de declaración de uso de IA del repositorio es un buen punto de partida; añade los campos propios del audio.
 
-### Cuando el material incluye datos o personas
+El registro sirve cuando cambia una regla y hay que saber qué títulos afecta, cuando un proveedor modifica sus condiciones, cuando una persona retira un consentimiento o cuando un lector pregunta. Sin él, la respuesta a «¿cuáles de nuestros audiolibros usan esa voz?» exige escucharlos todos.
 
-Una entrevista transcrita tiene dos aspectos: la expresión de quien habla y su privacidad. Un correo ajeno puede estar protegido y además revelar datos personales. Una foto de niños exige cuidado especial con el consentimiento. Volverás a esto en Protección de datos de autores y lectores y en Derecho a la información, difamación y privacidad. Aquí anota solo que un permiso de autor no es un consentimiento sobre la persona retratada.
+### Probar la política antes de aprobarla
 
-### Qué hacer con lo que no puedes autorizar
+Toma tres casos pasados o imaginados y aplícales el borrador tal como está escrito, sin interpretar a favor. Si dos personas llegan a decisiones distintas, la redacción es ambigua. Si el documento no dice quién decide un caso intermedio, falta una línea. Corrige y vuelve a probar. Una política corta que resuelve estos tres casos sirve más que varias páginas de principios.
 
-Cuando un material no se resuelve, hay salidas honestas: sustituirlo por uno propio, encargar una ilustración original con cesión escrita, usar un fragmento amparado por cita con comentario real, buscar una obra en dominio público verificada, o eliminarlo y describirlo con tus palabras. La peor salida es publicarlo «mientras contestan».
+### Escuchar como revisor y como oyente
+
+La escucha de corrección, con el texto delante, detecta palabras y cifras. No detecta del todo el cansancio ni la sensación de que nadie está contando nada. Añade una segunda pasada de algunos tramos largos sin papel, y pide a alguien que haga lo mismo. Pregunta en qué momento dejó de atender y qué entendió de la intención, no solo de los datos. Si la respuesta es que la información llega pero la obra se pierde, ese resultado cuenta aunque el recuento de errores sea cero. Anótalo en la prueba junto a las cifras, para que la decisión no se apoye solo en lo que es fácil de contar, y compáralo con la misma prueba hecha sobre una muestra de voz humana del mismo pasaje, si la tienes.
 
 ## Ejemplo guiado
 
-### Caso: el libro de los mercados de Bruno
+### Caso 1: los dos títulos de Teresa
 
-Todo es ficticio. Bruno inventaría: el poema «Puestos al alba» de Ida Roldán, seis fotos del archivo municipal de Cerro Alto (ciudad inventada), cuatro versos de la canción «Plaza de enero» y la ilustración de su amigo Darío.
+Todo es ficticio, incluidas las cifras.
 
-**Poema.** Autora viva, obra completa: necesita autorización. Bruno encuentra que los derechos de reproducción en antologías los gestiona su editorial. Le escribe a ella, no a la autora.
+**Paso 1, la guía.** Baja interpretación, alto riesgo por valores y advertencias. Prueba con un fragmento de 600 palabras: cuatro errores, dos en medidas.
 
-**Fotos.** El archivo entrega un formulario. Dos fotos son de fotógrafo anónimo y antiguas; el archivo declara que no puede garantizar derechos. Bruno decide no asumir: usa las cuatro con titular claro y sustituye las dos.
+**Paso 2, la novela.** Alta interpretación. Tres oyentes dicen que «la abuela suena como un aviso de estación».
 
-**Canción.** Decide no reproducir los versos. Describe la escena y nombra el título y los autores. El título solo, para identificar una canción, es un uso distinto de copiar la letra.
+**Paso 3, decisión.** Novela con narradora humana. Guía con voz genérica, solo si se escucha completa con alguien que conozca embarcaciones, y si el canal elegido lo admite.
 
-**Ilustración.** Darío la envió por mensaje. Bruno le pide una autorización escrita.
+**Paso 4, coste real.** La guía dura unas tres horas. Estiman dos escuchas y correcciones, cerca de nueve horas de trabajo. Sigue siendo menos que narrarla, pero no es cero.
 
-**La carta antes.** «Hola, ¿puedo usar tu poema en mi libro? Es sobre mercados y me encanta. Gracias».
+**Paso 5, aviso.** En la ficha y en la apertura: «Esta guía está narrada con una voz sintética». Se añade: «Consulte los valores de apriete en el documento adjunto».
 
-**La carta después** (texto de muestra, ficticio):
+**Paso 6, Nadia.** No se clona su voz. Si más adelante interesa, se le propondrá por escrito, con posibilidad real de decir que no.
 
-> Estimada editorial Marea Baja: preparo el libro provisional Puestos y voces, de Bruno Salcedo, que publicará Puerto Claro. Solicito autorización no exclusiva para reproducir completo el poema «Puestos al alba» de Ida Roldán (24 versos) como apertura del capítulo tres.
->
-> Uso: tapa blanda y ebook; primera tirada estimada de 800 ejemplares y reimpresiones de la misma edición; venta en Chile y en línea para hispanohablantes; idioma original; plazo de cinco años desde la publicación. No se usará en portada ni publicidad.
->
-> Crédito propuesto: «Puestos al alba», de Ida Roldán. Reproducido con autorización de Marea Baja. ¿Qué condiciones y tarifa proponen? Agradecería respuesta antes del 15 del mes próximo.
+### Caso 2: una cláusula que no vale
 
-La segunda versión permite contestar sin ida y vuelta. Si la editorial responde con un precio por el plazo de tres años y sin ebook, Bruno no escribe «aceptado» y sigue: compara, calcula, negocia o ajusta su plan.
+Texto inventado de un contrato: «El narrador cede todos los derechos sobre su voz para cualquier tecnología presente o futura». No dice obras, plazo, pago ni límites. Se sustituye por una prohibición de entrenar o clonar sin un acuerdo separado y específico. La nueva redacción, que un profesional debe revisar, protege a ambas partes de un malentendido.
 
-**El permiso de Darío** (ficticio):
+### Caso 3: el autor pide voz sintética
 
-> Autorizo a Bruno Salcedo y a la editorial Puerto Claro a reproducir y distribuir mi ilustración «Toldo azul» en el libro Puestos y voces, en papel y ebook, sin límite de tirada de esa edición, en todos los territorios donde se venda, por diez años. Puede ajustarse el tamaño, no el color ni el encuadre. Crédito: ilustración de Darío Muñoz. Sin remuneración económica; recibiré tres ejemplares.
+Caso inventado. Un autor de la casa quiere que su ensayo salga con voz sintética porque necesita que esté disponible para un congreso. La política de Teresa permite probarlo en textos informativos con revisión completa. El ensayo, sin embargo, está lleno de ironía.
 
-La fila del registro de la ilustración pasa de «me la mandó» a concedido, con documento, alcance, crédito, ejemplares y caducidad.
+Se genera un capítulo. En la frase «un éxito rotundo, como todo lo que organiza el consejo», la voz suena entusiasta. El autor, que la oye con el texto delante, no nota nada: él ya sabe que es sarcasmo. Teresa hace escuchar el fragmento a dos personas sin el texto, y ambas creen que elogia al consejo. Con esa prueba la conversación cambia. El autor decide grabar él mismo dos capítulos breves para el congreso, presentados como adelanto, y dejar el audiolibro completo para después. La política no decidió por él; obligó a probar con oyentes antes de decidir.
 
-### Segundo caso: la foto que parecía libre
+### Qué enseñan estos casos
 
-Este caso es ficticio. Gabriela Peña quiere usar en la portada de su libro de jardinería una imagen de un patio con un mosaico y una niña regando. La descargó de un sitio que anuncia «imágenes gratis».
-
-Antes de cualquier diseño, recorre las capas. El sitio: sus términos permiten uso personal y editorial en el interior, pero excluyen el uso comercial en portadas (términos inventados para el ejemplo). El fotógrafo: el sitio no identifica de forma fiable quién hizo la imagen. El mosaico: parece una obra artística reciente y no hay ninguna información sobre su autor. La niña: se reconoce su cara y no hay constancia del consentimiento de sus responsables.
-
-Gabriela reescribe su decisión. **Antes:** «Es gratis, la pongo en la portada». **Después:** «No uso la imagen. La portada exige uso comercial, que los términos excluyen, y además tiene dos capas sin resolver: la obra fotografiada y una menor identificable. Encargo una ilustración original a partir de mi propio boceto, con cesión escrita para portada, ebook y promoción».
-
-El encargo incluye su propio permiso: la ilustradora, Valeria, firma que su obra es original, que no copia la foto y que cede los usos descritos por el plazo pactado, con crédito en la página de créditos. El registro cambia la fila de la foto a «sustituida» y conserva la razón. Si alguien pregunta por qué no se usó, hay una respuesta, y si más adelante otra persona del equipo encuentra la misma imagen, no repetirá el error.
-
-El caso muestra algo importante: el permiso no es solo para quien pide. También protege al equipo de decidir por el aspecto de un archivo.
+En estos casos la decisión no salió de una opinión general sobre la tecnología, sino de un fragmento concreto, unos oyentes y un acuerdo escrito. Repite ese orden con tu obra. Si cambia la herramienta, el canal o la condición del proveedor, vuelve a probar, porque el resultado anterior describe una versión que quizá ya no existe. Y conserva también las pruebas que llevaron a decir que no: explican la decisión a quien llegue después y evitan discutirla otra vez desde cero cada vez que aprieta un plazo.
 
 ## Práctica
 
-### Taller: carta y registro
+### Taller: prueba y política
 
-**Materiales:** un manuscrito propio o ficticio con al menos cuatro materiales ajenos, una hoja de cálculo y acceso a las páginas de los titulares. **Tiempo:** tres horas.
+**Materiales.** Un fragmento propio de unas 600 palabras con dificultades, una función de lectura en voz alta o un servicio cuyas condiciones hayas leído, dos oyentes.
 
-1. (30 minutos) Inventaría cada material, con página y procedencia.
-2. (30 minutos) Aplica las cuatro salidas y escribe la razón.
-3. (40 minutos) Localiza al titular de dos materiales y documenta la búsqueda con fecha.
-4. (30 minutos) Define formatos, tirada, territorio, idioma y plazo según tu plan real de publicación.
-5. (30 minutos) Redacta la carta con todos los campos y un plazo de respuesta.
-6. (20 minutos) Completa el registro, incluyendo una respuesta simulada corta (por ejemplo, sin ebook) y la acción que tomas.
+**Tiempo.** Unas dos horas y media.
 
-**Entregables:** `carta-permiso.md` y `registro-permisos.md`.
+1. **Condiciones (20 minutos).** Qué hace el servicio con el texto.
+2. **Generar (20 minutos).**
+3. **Escucha sin texto (20 minutos).** Preguntas a oyentes.
+4. **Escucha con texto (30 minutos).** Errores clasificados.
+5. **Corregir y regenerar (20 minutos).**
+6. **Política (40 minutos).**
 
-### Ampliación del taller: Comparar dos ofertas
-
-Vuelve a la carta de Bruno e imagina dos respuestas ficticias. La primera cobra poco y autoriza solo papel por tres años. La segunda cobra el doble e incluye ebook, reimpresiones y diez años. **Criterio de aceptación:** una tabla con formatos, plazo, territorio y costo por cada opción, y una elección argumentada según el plan de publicación. **Solución comentada:** si el ebook está en el plan, la primera oferta obliga a una segunda negociación; súmale ese costo probable antes de compararlas. Si el libro tendrá una sola tirada en papel, la primera puede bastar.
+**Entregables.** `politica-voz-sintetica.md`, `prueba-de-voz.md` con el recuento y el texto del aviso.
 
 ## Ejercicios
 
-### 1. Cuatro salidas
+### 1. Clasifica errores
 
-Clasifica: un verso de un autor muerto hace tres siglos en una traducción reciente; una tabla de un manual vigente; una foto con licencia de atribución; una captura de una aplicación. **Criterio de aceptación:** salida y razón para cada una, con una duda pendiente. **Pista:** la traducción reciente tiene derechos propios.
+Genera un párrafo con cifras, siglas y un diálogo y clasifica los fallos.
 
-### 2. Completa la carta
+**Criterio:** cada fallo con tipo y efecto en el sentido. **Pista:** separa lo que molesta de lo que engaña.
 
-Toma la frase «quiero usar su foto en mi proyecto» y conviértela en una solicitud. **Criterio:** material, obra, formatos, territorio, plazo, crédito y fecha de respuesta. **Solución comentada:** falta sobre todo saber si irá en portada, lo que suele cambiar el precio.
+### 2. Tres obras, tres decisiones
 
-### 3. Lee lo que no dice
+Un manual de cocina, un poemario y un informe anual.
 
-Respuesta ficticia: «Autorizado para la edición en papel en España». El autor planea ebook y venta en América. **Criterio:** lista de tres huecos y un correo de ampliación. **Pista:** idioma, plazo y reimpresiones tampoco aparecen.
+**Criterio:** cada decisión usa interpretación, riesgo, público y canal. **Solución comentada:** el manual pide control de cantidades; el poemario depende de la interpretación; el informe puede probarse con voz sintética si las cifras se revisan una a una.
 
-### 4. Las capas
+### 3. Consentimiento
 
-Elige una foto de una obra artística en una calle con gente. **Criterio:** identifica cuatro capas y qué permiso o base necesita cada una; señala la que depende del país.
+Redacta los puntos de un consentimiento para una persona que quiere clonar su propia voz para su libro.
 
-### 5. Búsqueda sin éxito
+**Criterio:** incluye usos, custodia, retirada y borrado. **Pista:** también ella necesita saber qué hace el proveedor con su voz.
 
-Documenta la búsqueda de un titular que no aparece, con cinco fuentes consultadas. **Criterio:** la conclusión no autoriza el uso y propone una sustitución concreta.
+### 4. El aviso
 
-### 6. Registro que predice
+Escribe dos versiones y elige.
 
-Añade a tu registro un posible audiolibro. **Criterio:** filtras qué materiales ya lo cubren y redactas la ampliación de uno.
+**Criterio:** se entiende sin conocer el tema y aparece antes de comprar. **Pista:** evita siglas y eufemismos.
+
+### 5. Abogado del diablo
+
+Escribe el mejor argumento contrario a tu política y responde.
+
+**Criterio:** el argumento es uno que su defensor firmaría. **Pista:** piensa en quien narra y en quien solo así accede a la obra.
+
+### 6. Umbral antes de escuchar
+
+Escribe qué errores harían rechazar una grabación sintética de tu obra y cuáles tolerarías.
+
+**Criterio:** cada umbral se puede comprobar escuchando y tiene una salida prevista si no se cumple. **Pista:** separa los que cambian el sentido, los que afectan a nombres y los que solo afean.
+
+### 7. Tabla de alternativas
+
+Compara al menos tres caminos para producir el audio de un título concreto.
+
+**Criterio:** todas las opciones tienen las mismas columnas, las horas de revisión están contadas y los supuestos se declaran. **Pista:** incluye una que no produzca audio y explica a quién dejaría sin acceso.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Me dijeron que sí por mensaje» | Se cree que basta la buena voluntad | Confirmar por escrito el alcance completo |
-| El ebook queda sin permiso | Se pidió solo papel | Definir formatos futuros razonables desde el inicio |
-| Se pidió al creador y el titular era otro | No se rastreó la cadena | Verificar cesiones y editorial antes de escribir |
-| Se usa porque nadie contestó | El silencio se toma como permiso | Insistir, buscar otra vía o sustituir |
-| Se compra una imagen y se usa en portada | No se leyó la licencia | Comprobar usos excluidos y guardar la licencia |
-| No se sabe cuándo vence | Sin registro de plazos | Columna de caducidad y revisión en cada reimpresión |
-| Se reproduce la letra de una canción | Se confunde brevedad con libertad | Pedir permiso o describir sin copiar |
+| Publicar sin escuchar | Se confía en que suena bien | Escucha completa con texto |
+| Clonar con grabaciones antiguas | Se cree que el archivo autoriza | Consentimiento específico |
+| Aviso escondido | Temor a vender menos | Ficha y apertura |
+| Producir y luego ver que no se admite | No se leyeron reglas | Comprobar canal antes |
+| Presupuesto de casi cero | No se cuenta la revisión | Sumar escuchas y correcciones |
+| Manuscrito en un servicio dudoso | No se leyeron condiciones | Autorización y proveedor revisado |
 
-El error más caro es el último del orden real de los hechos: pedir los permisos después de maquetar. En ese momento la negativa obliga a rehacer páginas y la negociación se hace con prisa.
+El más grave es imitar a una persona sin permiso. El más probable, publicar errores que nadie oyó. Ambos se evitan antes de generar el primer archivo.
 
 ## Autoevaluación
 
-1. ¿Quién puede autorizar un uso?
+**1. ¿Qué diferencia una voz genérica de una clonada?**
 
 <details><summary>Respuesta</summary>
 
-Quien sea titular del derecho correspondiente para ese uso, que puede no ser el creador. Puede haber cesiones, encargos, herencias o gestión por entidad.
+La clonada imita a una persona identificable y exige su consentimiento específico; la genérica la ofrece un proveedor bajo sus condiciones.
 
 </details>
 
-2. ¿Qué debe precisar una solicitud?
+**2. ¿Por qué no basta un muestreo para revisar?**
 
 <details><summary>Respuesta</summary>
 
-Material, obra que lo incorpora, extensión, formatos, tirada, territorio, idioma, plazo, lugar, crédito y fecha de respuesta.
+Porque los errores son dispersos y suenan plausibles; una omisión puede estar en cualquier punto.
 
 </details>
 
-3. ¿El silencio autoriza?
+**3. ¿Autoriza un contrato de narración a clonar la voz?**
 
 <details><summary>Respuesta</summary>
 
-No, salvo que una norma concreta diga otra cosa. Se insiste, se busca otra vía o se sustituye el material.
+No debe presumirse. Es un uso distinto que requiere acuerdo específico; el efecto legal depende del contrato y la ley.
 
 </details>
 
-4. Un permiso de foto, ¿cubre el mural que aparece en ella?
+**4. ¿Dónde se avisa?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. El mural puede tener derechos propios, y las excepciones sobre obras en lugares públicos dependen del país.
+Antes de escuchar o comprar, en la ficha, y preferiblemente también en el audio, con palabras llanas.
 
 </details>
 
-5. ¿Por qué documentar una búsqueda sin éxito?
+**5. ¿Un lector de pantalla y un audiolibro sintético son lo mismo?**
 
 <details><summary>Respuesta</summary>
 
-Muestra diligencia y orienta decisiones, aunque no elimina el riesgo ni concede autorización.
+No. El primero lo controla la persona usuaria sobre un texto; el segundo es un producto publicado del que responde quien lo publica.
 
 </details>
 
-6. ¿Qué hace un banco de imágenes cuando «vende» una foto?
+**6. ¿Qué haces si un canal no admite voz sintética?**
 
 <details><summary>Respuesta</summary>
 
-Concede una licencia con condiciones; no transfiere la obra. Hay que leer y conservar la versión aceptada.
-
-</details>
-
-7. ¿Qué columna del registro sirve más ante un audiolibro?
-
-<details><summary>Respuesta</summary>
-
-La de alcance concedido, porque muestra qué formatos ya están cubiertos.
-
-</details>
-
-8. ¿Qué cambia si la editorial gestiona los permisos según el contrato?
-
-<details><summary>Respuesta</summary>
-
-El autor no debe comprometer condiciones por su cuenta; se coordina y revisa que los permisos coincidan con la edición prevista.
+No publicarlo allí con ella: usar narración humana u otro canal, sin ocultar el tipo de voz.
 
 </details>
 
@@ -392,74 +373,87 @@ El autor no debe comprometer condiciones por su cuenta; se coordina y revisa que
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Permiso | permission | Autorización del titular para un uso concreto |
-| Licencia no exclusiva | non-exclusive licence | Autorización que no impide otras concedidas a terceros |
-| Alcance | scope | Conjunto de usos, formatos, territorios y plazo autorizados |
-| Obra huérfana | orphan work | Obra protegida cuyo titular no se localiza |
-| Crédito | credit line | Mención de autor y fuente tal como se acordó |
-| Licencia abierta | open licence | Permiso previo y público bajo condiciones |
-| Cadena de titularidad | chain of title | Serie de cesiones que explica quién puede autorizar hoy |
-| Registro de permisos | permissions log | Tabla que reúne cada material y su autorización |
+| Voz sintética | synthetic voice | Habla generada por un programa a partir de texto. |
+| Clonación de voz | voice cloning | Imitación artificial de la voz de una persona concreta. |
+| Síntesis de voz | text-to-speech | Conversión de texto en habla. |
+| SSML | Speech Synthesis Markup Language | Marcas para indicar pausas y pronunciación a un sintetizador. |
+| Consentimiento informado | informed consent | Autorización dada conociendo usos, riesgos y alternativas. |
+| Aviso de transparencia | disclosure | Información al público sobre el uso de contenido generado. |
+| Proveedor | provider | Quien ofrece el sistema que genera la voz. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefactos:** `carta-permiso.md` y `registro-permisos.md` de un libro con material ajeno.
+El artefacto es la política escrita con casos permitidos, aviso al oyente y consentimiento requerido.
 
 Lista de verificación:
 
-- Todos los materiales ajenos están en el registro, incluidos los pequeños.
-- Cada fila tiene salida elegida, razón, titular o búsqueda documentada.
-- La carta define uso, formatos, territorio, idioma, plazo, crédito y respuesta.
-- Se analiza una respuesta incompleta y se decide una acción.
-- No hay materiales «pendientes» que figuren como usables.
+- Casos permitidos y prohibidos con razones.
+- Responsable de autorizar y de revisar.
+- Texto del aviso y lugares donde aparece.
+- Contenido del consentimiento para clonar.
+- Comprobación de reglas de canal con fecha.
+- Procedimiento de queja y retirada.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Carta genérica y registro sin alcance ni estado |
-| Suficiente | Carta completa y registro con todos los materiales y su situación |
-| Sólido | Además, capas analizadas, plan de sustitución y vigilancia de plazos |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Casos | Todo o nada | Por tipo de obra | Con prueba propia y revisión prevista |
+| Consentimiento | Una casilla | Completo | Con custodia, revocación y pago |
+| Transparencia | Oculta | Visible | En ficha y audio, verificada en el canal |
 
 ## Límites
 
-No se cubren los procedimientos específicos de cada archivo, entidad musical o museo, ni los sistemas legales para obras huérfanas. Las tarifas son negociables y cambian. Las reglas sobre imagen de personas y espacios públicos difieren mucho.
+Esta clase no resuelve el debate de fondo sobre el lugar que deben ocupar las voces generadas en la cultura, ni las consecuencias laborales para quienes narran, que dependen de decisiones de empresas, gobiernos, asociaciones profesionales y públicos. Tampoco ofrece datos sobre calidad comparada o aceptación de oyentes, porque no se han consultado estudios para esta versión y las herramientas cambian más deprisa de lo que se publican. Una política de una editorial pequeña no arregla esas cuestiones; hace que sus propias decisiones sean explícitas, revisables y atribuibles a una persona.
 
-Si usas IA para redactar la carta, revisa cada dato: no puede saber quién es el titular ni inventes que te autorizaron. No envíes a una herramienta externa manuscritos o datos personales sin saber sus condiciones. En accesibilidad, las imágenes que autorices necesitan texto alternativo; prevé si el permiso permite crear una descripción. En ética, da crédito también a quien autorizó gratis.
+No se enseña a usar ninguna herramienta ni se evalúan proveedores. El panorama técnico, contractual y legal cambia con rapidez; todo dato de política lleva fecha y requiere nueva comprobación. No es asesoría legal.
 
-### ¿Qué pasa si el material ajeno ya está publicado en mi libro sin permiso?
+Sobre ética: el ahorro no justifica suplantar ni ocultar. Sobre el propio uso de IA en esta tarea: si un asistente te ayuda a redactar la política, decláralo y revisa que no invente obligaciones. Sobre accesibilidad: la voz sintética puede ampliar el acceso, y también ofrecer a quien lo necesita una experiencia peor; pregunta a las personas usuarias.
 
-Actúa pronto y con calma. Reúne lo que sabes: qué material es, desde cuándo se vende, en qué formatos y cuántos ejemplares quedan. No respondas al titular con explicaciones improvisadas ni admisiones amplias antes de consultar a tu editorial o a un abogado. Muchas veces la salida es pedir la autorización de forma retroactiva y pagar lo acordado, o retirar el material en la siguiente reimpresión y en los archivos digitales, que sí se pueden sustituir con rapidez. Registra cada paso y la fecha.
+### ¿Es obligatorio avisar si la ley de mi país no lo exige?
 
-### ¿Los permisos de una edición sirven para la traducción?
+La política puede y suele ser más exigente que la ley. El canal quizá lo exija y el oyente lo agradecerá. Ocultarlo compromete la confianza.
 
-Solo si lo dicen. Un permiso limitado al idioma original no autoriza la versión en otra lengua, y la editorial extranjera necesitará pedirlo de nuevo o recibir una ampliación. Al vender derechos de traducción, entrega la lista de materiales con su situación para que nadie dé por incluidas las imágenes.
+### ¿Puedo usar voz sintética para revisar mi propio texto?
 
-### ¿Vale un correo como permiso?
+Sí, es un uso distinto y útil: escuchar un borrador leído por el sistema ayuda a detectar repeticiones y frases largas. No publicas nada. Aun así, mira qué hace el servicio con el texto antes de pegar un manuscrito ajeno o inédito.
 
-Puede valer como prueba de un acuerdo si precisa el alcance, pero algunas leyes piden formas determinadas para ciertos actos. Para usos importantes, firma un documento claro.
+### ¿Qué hago si una voz genérica se parece a alguien conocido?
 
-### ¿Puedo citar un poema entero si lo analizo?
+No la uses hasta aclararlo. Que el proveedor la llame genérica no te protege de que el público la identifique con una persona ni de una reclamación. Elige otra y anota por qué.
 
-Depende de la ley, del propósito y de la proporción. Un poema completo suele exceder un fragmento breve; consulta antes de confiar en la excepción.
+### ¿La política sirve también para vídeos o anuncios?
+
+Puede servir de base, pero revisa los usos: la publicidad y las piezas con personas reales tienen riesgos propios y quizá reglas distintas. Di expresamente en el documento qué cubre y qué queda fuera, para que nadie extienda un permiso pensado para una guía a una campaña.
+
+### ¿Quién firma la política?
+
+La persona con responsabilidad editorial, con fecha. Comunícala a quienes producen y a quienes narran, y deja a mano el registro de excepciones con su razón.
+
+### ¿Cuándo conviene simplemente esperar?
+
+Cuando no se ha podido aclarar quién tiene los derechos, cuando no hay nadie que pueda escuchar el resultado completo, cuando las condiciones del servicio no permiten saber qué ocurre con el texto o cuando la persona cuya voz se quiere imitar no ha contestado. En ninguno de esos casos un plazo justifica seguir. Publicar audio un mes más tarde suele costar menos que retirar uno mal hecho, explicar por qué y recuperar la confianza perdida. Anota la razón de la espera y la condición concreta que la levantaría, para que no se convierta en un olvido.
 
 ## Fuentes
 
-- Chile, Ley N.º 17.336, artículos 19, 20, 34 y 71 B, texto en BCN Ley Chile (oficial, consultada el 2026-12-26). Respalda: autorización expresa y su contenido, fotografías por encargo y cita.
-- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas (sugerida, no consultada en esta versión). Respalda: marco internacional de los derechos exclusivos y de la cita.
-- Creative Commons, textos de las licencias (sugerida, no consultada en esta versión). Respalda: condiciones de atribución y demás límites.
-- Organismos de derecho de autor de cada país (sugerida, no consultada en esta versión). Respalda: procedimientos de obras huérfanas y registros.
-- CERLALC, materiales sobre derecho de autor en Iberoamérica (sugerida, no consultada en esta versión). Respalda: prácticas editoriales de la región.
+- Spotify, ayuda de Spotify for Authors sobre narración con voz digital. Qué respalda: admisión y aviso (oficial, consultada el 2026-12-26).
+- Google Play Books Partner Center, políticas de audiolibros autonarrados en beta. Qué respalda: requisito de derechos y condiciones de distribución (oficial, consultada el 2026-12-26).
+- Amazon KDP, condiciones de audiolibros con voz virtual en beta. Qué respalda: acceso por invitación, precio, porcentaje y gestión de voces (oficial, consultada el 2026-12-26).
+- Reglamento (UE) 2024/1689 de Inteligencia Artificial, artículo 50. Qué respalda: obligaciones de transparencia; las fechas citadas proceden de resúmenes vistos en buscador (sugerida, no consultada en esta versión).
+- W3C, *Speech Synthesis Markup Language (SSML)*. Qué respalda: la existencia de un lenguaje de marcas para síntesis (sugerida, no consultada en esta versión).
+- ACX (Audible), requisitos de narración. Qué respalda: que la admisión de voz no humana está restringida; debe verificarse (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Retoma Obra, titularidad y obra por encargo para saber quién puede autorizar, Excepciones y límites: cita, parodia, educación para saber cuándo no hace falta y Gestión colectiva y sociedades de autores para los usos que se licencian en bloque. La siguiente clase, Plagio, apropiación e inspiración, se ocupa del parecido entre obras cuando no hubo permiso ni cita.
+Los criterios de calidad vienen de Dirigir una narración y la verificación de Estándares técnicos de entrega (ACX y otros). La voz como interpretación protegida se trata en Derechos de audio y contratos con narradores. El marco general se desarrolla en IA aplicada al ecosistema editorial.
+
+El siguiente paso es Derechos de audio y contratos con narradores. La pregunta por la voz de Nadia ha dejado claro que detrás de un archivo hay varias personas con derechos distintos. Toca ordenarlos.
 
 ---
 
 <div align="center">
 
-**[← Clase 36.12](../../36/12/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.14 →](../../36/14/README.md)**
+**[← Clase 36.12](../../36/12/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.14 →](../../36/14/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

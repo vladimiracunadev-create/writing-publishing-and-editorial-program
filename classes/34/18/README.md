@@ -1,432 +1,410 @@
 <div align="center">
 
-# 📗 Clase 34.18 — Proyecto: estudio de lector para un título
+# 📗 Clase 34.18 — Proyecto: dossier de investigación para un libro
 
-**Bloque 34 · Psicología del lector · clase 18 de 18**
+**Bloque 34 · Investigación y documentación · clase 18 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.17](../../34/17/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.01 (otro bloque) →](../../35/01/README.md)**
+**[← Clase 34.17](../../34/17/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.01 (otro bloque) →](../../35/01/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-Este proyecto reúne todo lo que viste desde Cognición de la lectura: cómo se lee, qué carga la memoria, cómo cambia la lectura según la edad y las condiciones, cómo se decide una compra, cómo se forman gustos y comunidades, por qué se abandona y cómo se investiga. Las herramientas directas son las de Investigación de lectores y encuestas, Perfil de lector: personas objetivo y Pruebas con lectores y grupos de enfoque.
+Este es el proyecto que integra el bloque de investigación y documentación. Has aprendido a formular preguntas, buscar en catálogos y archivos, evaluar fuentes, tomar notas, citar sin plagiar, verificar, entrevistar, revisar derechos, escribir un dossier, trazar afirmaciones y revisar literatura. Ahora harás todo a la vez sobre un libro real o hipotético.
 
-El caso conductor es ficticio. Celestino Arriagada prepara una guía breve sobre huertas en balcones y quiere saber cómo llamarla, qué cubierta usar, cómo explicar la sinopsis y qué cambiar en el interior. Tiene tres semanas, poco dinero y acceso a una librería, una feria de barrio y un grupo de vecinos. Su primer impulso es preguntar a sus amistades si les gusta la cubierta.
+El caso conductor es el de Gabriel Ruiz, personaje inventado, que planea un libro sobre los antiguos lavaderos públicos de su comarca ficticia. Tiene mucha ilusión, unas fotos, el recuerdo de su abuela y ninguna idea de qué es seguro. Seguiremos su proyecto de principio a fin.
 
-Vas a producir `estudio-lector.md`: un informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones. Puedes usar un título real propio o uno simulado. Los datos pueden ser reales, obtenidos con consentimiento, o simulados y claramente etiquetados.
+Vas a producir un dossier de investigación entregable, con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Plantear un objetivo de estudio ligado a decisiones editoriales concretas.
-2. Diseñar método, muestra e instrumentos proporcionados a la pregunta y los recursos.
-3. Recoger datos con consentimiento y protección.
-4. Analizar y distinguir dato, hallazgo, interpretación y recomendación.
-5. Construir dos perfiles de lector con evidencia.
-6. Recomendar cambios en título, cubierta y sinopsis y declarar los límites.
+1. Convertir una idea de libro en preguntas de investigación.
+2. Planificar la búsqueda con alcance y calendario.
+3. Reunir, evaluar y clasificar al menos quince fuentes.
+4. Mantener notas con trazabilidad hasta el punto exacto.
+5. Verificar las cifras y afirmaciones centrales.
+6. Registrar permisos y condiciones de uso.
+7. Entregar una lista de vacíos y una declaración de uso de IA.
+8. Superar la prueba de rastreo en menos de dos minutos.
 
 ## Por qué importa
 
-Un estudio de lector es útil cuando cambia una decisión o confirma con honestidad que no hay motivo para cambiarla. Sirve para ahorrar errores, escuchar a quienes no están en la sala y dejar un registro que permita discutir. No sirve para decorar una decisión tomada ni para prometer ventas.
-
-El problema auténtico es que con pocos datos es fácil sobreinterpretar. Este proyecto te entrena a sacar lo que se puede y callar lo que no.
+Cada habilidad por separado es útil; juntas, convierten una idea en algo que se puede defender. El proyecto muestra además las fricciones entre ellas: la fuente mejor evaluada puede no permitir reproducción, la cifra más atractiva puede no resistir la verificación, la entrevista puede abrir preguntas que el plan no preveía.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Objetivo | Decisiones que se informan | Acota el trabajo |
-| Método | Encuesta, prueba, conversación | Ajusta medios a preguntas |
-| Muestra | Quién participa | Limita el alcance |
-| Análisis | Capas de dato a recomendación | Evita saltos |
-| Perfiles | Dos tipos de lector | Orientan cambios |
-| Límites | Lo que no se sabe | Protege de la confianza falsa |
+| Preguntas | Guían la búsqueda | Evitan acumular |
+| Fuentes | Evaluadas y clasificadas | Sostienen afirmaciones |
+| Trazabilidad | Camino al punto | Permite comprobar |
+| Permisos | Tabla y estado | Permite publicar |
+| Vacíos | Lista visible | Orienta lo que sigue |
 
 ## La idea, paso a paso
 
-### El recorrido
+### Qué se entrega
 
-![Secuencia del proyecto: objetivo y decisiones, método y muestra, instrumentos y consentimiento, recogida, análisis, perfiles y recomendaciones con límites](../../../assets/diagramas/clases/34-18-1.svg)
+El entregable es un dossier con siete partes: preguntas (central y subpreguntas); plan de búsqueda; al menos quince fuentes evaluadas y clasificadas; notas con trazabilidad; verificación de cifras clave; tabla de permisos; lista de vacíos. Cierra la declaración de uso de IA, con la plantilla del repositorio de materiales si trabajas en él, o con una equivalente.
 
-La secuencia une objetivo, método, instrumentos, recogida, análisis, perfiles y recomendaciones. Sostiene que las decisiones vienen primero y las recomendaciones al final, con límites. Deja de valer si se recorre una sola vez: un hallazgo importante puede obligar a volver al método.
+![Capas del proyecto final desde las preguntas hasta la declaración de uso de inteligencia artificial](../../../assets/diagramas/clases/34-18-1.svg)
 
-### Objetivo y decisiones
+La figura apila las partes. Sostiene que cada capa se apoya en las anteriores y que la declaración de uso de IA es parte del dossier y no un trámite aparte. Deja de valer como orden cronológico estricto: los permisos conviene empezarlos pronto.
 
-Escribe en una frase qué decidirás. «Elegir entre dos títulos y ajustar la sinopsis antes de enviar la cubierta a imprenta». Añade qué resultado te haría cambiar de idea. Si ninguna respuesta podría cambiar nada, no estás investigando.
+El criterio de aceptación es concreto: una persona ajena puede tomar cualquier afirmación importante del plan del libro y llegar a su fuente en menos de dos minutos.
 
-Limita las preguntas. Para tres semanas, dos o tres preguntas bastan: ¿qué entienden al ver título y cubierta?, ¿a quién le serviría y qué necesita?, ¿qué les frenaría?
+### Elegir el libro
 
-### Qué ya sabes
+Puede ser real o hipotético. Elige un tema abarcable, con fuentes a tu alcance. «La historia del agua» es demasiado; «los lavaderos públicos de una comarca entre 1900 y 1970» es abordable. Escribe la promesa en tres líneas: para quién, qué sabrá el lector y qué no tratarás.
 
-Antes de preguntar, revisa lo disponible: consultas recibidas, préstamos o ventas si tienes acceso legítimo, reseñas de libros comparables, lo que observaste en ferias. Anota de dónde sale y sus sesgos. A veces la respuesta a una pregunta ya está ahí y te deja presupuesto para otra.
+### Preguntas y plan
 
-### Método proporcionado
+Redacta una pregunta central y tres a cinco subpreguntas, cada una con lo que contaría como respuesta. Para cada subpregunta, lista dónde buscarás, con qué términos, qué idiomas y qué periodo. Asigna fechas. Fija una regla de parada: cuándo consideras suficiente la búsqueda o cuándo declaras un vacío.
 
-Combina métodos según la pregunta. Una **encuesta** breve para hábitos y barreras; **pruebas individuales** de título y cubierta para comprensión; **conversaciones** con pocas personas para motivos; **lectura beta** de un capítulo para el interior. No necesitas todos.
+![Secuencia de seis etapas desde elegir el libro hasta probar el dossier con una persona externa](../../../assets/diagramas/clases/34-18-2.svg)
 
-Para Celestino: encuesta de ocho preguntas a veinte personas en la feria; prueba de dos títulos con quince personas, una por una; cuatro conversaciones de veinte minutos.
+El flujo ordena las etapas. Sostiene que la prueba es la última y la que más cambia el dossier. Deja de valer como secuencia rígida: se vuelve atrás cuando la búsqueda modifica las preguntas, y eso se registra.
 
-### Muestra
+### Quince fuentes
 
-Define quién debería participar y quién participó. Recluta donde esté el público, no solo entre tus conocidos. Anota cómo invitaste, cuántas personas se negaron si puedes saberlo y sus características relevantes. Declara que es una muestra de conveniencia cuando lo sea.
+Quince es un mínimo de práctica, no una garantía de calidad. Deben ser variadas: catálogo, archivo, prensa de época, obra especializada, documento técnico, testimonio. Para cada una, ficha con datos, tipo, relación con la subpregunta, evaluación de una o dos líneas y acceso. Agrupa las que dependen de un mismo origen y dilo: tres recortes que copian una nota son una sola vía.
 
-### Instrumentos y ética
+### Notas y trazabilidad
 
-Prepara la encuesta, la guía de la prueba, la hoja de consentimiento y la plantilla de registro. Haz un piloto con dos personas. El consentimiento explica propósito, uso, plazo, voluntariedad y contacto. Usa códigos en lugar de nombres, guarda los datos separados de contactos y bórralos cuando lo prometiste. Aplica la ley de protección de datos que corresponda; esto no es asesoría legal.
+Cada nota tiene código, localizador, tipo y copia o enlace estable cuando sea lícito. La tabla de trazabilidad enlaza las afirmaciones importantes del plan con sus notas, con la columna de inferencia. Usa identificadores que no dependan de la página.
 
-### Recogida
+### Verificación
 
-Sigue la guía igual con todas las personas, anota cambios e incidentes y no corrijas a nadie. Rota el orden de versiones. Registra la hora y el lugar en términos generales. Si alguien quiere retirarse, elimina sus datos según lo acordado.
+Elige las cifras, fechas, nombres y causas centrales. Para cada una, busca la fuente de origen y una segunda vía independiente cuando sea posible. Marca el estado: verificada, atribuida, en disputa, no verificada. No subas el estado por deseo.
 
-### De dato a recomendación
+### Permisos y personas
 
-![Cuatro capas de un informe: dato observado, hallazgo, interpretación y recomendación, cada una apoyada en la anterior](../../../assets/diagramas/clases/34-18-2.svg)
+Para cada material que quieras reproducir, anota titular probable, situación de derechos, condiciones de acceso, personas identificables, permiso solicitado y estado. Para entrevistas, el consentimiento con alcance. Las reglas dependen de la ley aplicable; no es asesoría legal.
 
-Las capas muestran que cada recomendación descansa sobre una interpretación, esta sobre un hallazgo y este sobre datos. Sostiene que puedes aceptar el dato y discutir la interpretación. Deja de valer si se usa como escalera mecánica: no todo dato permite subir hasta una recomendación.
+### Vacíos
 
-**Dato:** «P7 dijo que "urbana" le sonaba a arquitectura». **Hallazgo:** seis de quince relacionaron el título con ciudad o edificios antes que con plantas. **Interpretación:** la palabra «urbana», sola, no comunica huerta. **Recomendación:** incluir «huerta» o «balcón» en el título y probar de nuevo.
+Cierra con lo que no sabes, clasificado: no buscado, buscado sin éxito, no accesible, no existe según las pruebas o fuera del alcance. Con impacto y siguiente acción.
 
-### Analizar
+### Declaración de uso de IA
 
-Para preguntas cerradas, conteos con totales. Para abiertas, categorías con definiciones. Para pruebas, qué entendieron antes de ver la explicación. Busca **contradicciones** y **casos que no encajan**: suelen enseñar más que la mayoría. No uses porcentajes con grupos muy pequeños.
+Indica qué herramientas usaste, para qué, qué revisaste tú y qué no se usó. No la presentes como fuente. Si no usaste ninguna, dilo también. No subas datos personales ni material con derechos sin permiso a servicios de terceros.
 
-### Perfiles
+### La prueba de dos minutos
 
-Construye dos con lo que observaste, con etiquetas de observado, indicio y supuesto. Cada uno debe cambiar alguna decisión. Si solo hay evidencia para uno, di que el segundo es una hipótesis.
+Pide a otra persona que elija tres afirmaciones del plan y llegue a la fuente. Cronometra sin ayudar. Si falla una, revisa códigos, enlaces y estructura.
 
-### Recomendaciones
+![Ciclo de cuatro pasos para probar el dossier con una persona externa y mejorar donde falle](../../../assets/diagramas/clases/34-18-3.svg)
 
-Para cada una: qué cambiar, qué hallazgo la respalda, qué riesgo hay si te equivocas y cómo comprobarla.
+El ciclo muestra la prueba y corrección. Sostiene que el dossier mejora probándolo. Deja de valer si quien prueba ya conoce el proyecto.
 
-![Cuatro cuadrantes que cruzan cuántas fuentes apoyan una conclusión y cuánto cuesta equivocarse](../../../assets/diagramas/clases/34-18-3.svg)
+### Plan de trabajo
 
-La matriz cruza cuántas fuentes apoyan y cuánto cuesta errar. Sostiene que la prudencia crece con el costo y disminuye con la convergencia. Deja de valer si se toma como regla exacta: «varias» fuentes con el mismo sesgo pesan menos que dos independientes.
+Una distribución orientativa en cuatro semanas: semana uno, preguntas y plan; dos, búsqueda, evaluación y notas; tres, verificación, entrevistas y permisos; cuatro, integración, prueba y correcciones. Ajusta según tu tiempo.
 
-### Límites
+### Empezar por el plan del libro, no por las fuentes
 
-Dedica una sección a quiénes no participaron, qué condiciones influyeron, qué se preguntó mal y qué no se puede concluir. Es parte del resultado, no una disculpa.
+El criterio de aceptación habla de las afirmaciones importantes del plan del libro. Por eso el primer documento no es una lista de enlaces sino un esquema: los capítulos previstos y, en cada uno, tres a seis afirmaciones que crees que vas a hacer. Escríbelas aunque sean provisionales y márcalas como hipótesis. Ese esquema dirige la búsqueda, muestra qué necesitas comprobar y evita que el dossier se convierta en un museo de curiosidades. A medida que avances, algunas afirmaciones cambiarán o caerán; guarda la versión anterior con su motivo, porque el cambio es parte del resultado.
 
-### Forma del informe
+Gabriel empieza con un plan de cinco capítulos. Su primera afirmación fuerte es que «los lavaderos eran el corazón social de cada pueblo». Al escribirla como hipótesis se da cuenta de que no sabe cómo comprobar la palabra «corazón». La reformula en preguntas observables: quién acudía, cuántas veces y qué contaron quienes lo vivieron.
 
-Orden sugerido: resumen de media página con decisión y recomendaciones; objetivo; método y muestra; instrumentos en anexo; resultados; perfiles; recomendaciones; límites; siguiente comprobación. Que alguien sin contexto entienda qué se hizo y pueda discutirlo.
+### Alcance y regla de parada
 
-### Planificar con pocos recursos
+El alcance protege tu tiempo. Escribe qué periodo, lugares y asuntos incluyes y cuáles dejas fuera, y por qué. La regla de parada se decide antes: por ejemplo, detenerte cuando dos nuevas fuentes consecutivas de cada subpregunta no aporten nada distinto, o en una fecha fija, lo que ocurra primero. No es una verdad universal; es una manera de evitar que la búsqueda no termine nunca y de poder explicar por qué paraste. Si al parar quedan huecos, van a la lista de vacíos.
 
-Antes de escribir instrumentos, haz la cuenta de lo que tienes: horas, dinero, lugares, personas a las que puedes llegar y fecha límite. Resta el tiempo de preparar, ensayar, ordenar y redactar, que suele superar al de recoger. Con lo que quede, elige. Es mejor contestar una pregunta con dos fuentes que cinco preguntas con respuestas sueltas.
+### Un plan de búsqueda que se puede ejecutar
 
-Escribe el plan en una tabla: pregunta, método, personas, fecha y decisión que informa. Cada fila es un compromiso. Si algo se cae, tacha la fila entera y declara que esa pregunta quedó abierta, en lugar de responderla con lo que sobró de otra.
+Un plan útil tiene filas, no intenciones. Cada fila: subpregunta, recurso, términos o tipo de documento, fecha prevista y resultado. Incluye gestiones que dependen de otros, como pedir cita en un archivo o escribir a un posible entrevistado, y ponlas primero porque tardan. Cuando algo no salga, anótalo en el resultado: «archivo cerrado por obras», «no responde», «fondo sin catalogar». Esas anotaciones son parte del método y explican vacíos que de otro modo parecerían descuido.
 
-Deja un margen para el piloto y para una segunda ronda pequeña. Un estudio sin margen convierte el primer error de redacción en el resultado.
+### Clasificar quince fuentes con criterio
 
-### Qué hacer con los libros comparables
+No basta con contar. Organízalas por subpregunta y por tipo, y dibuja cuáles dependen de cuáles. Para cada una, escribe en una línea qué aporta que ninguna otra aporta. Si no puedes, quizá sea redundante. Marca además la relación temporal: si es de la época, posterior o actual, porque cambia lo que puede decir. Un recuerdo de hoy sobre 1940 informa de la memoria; un acta de 1940, de lo que se anotó entonces. Ambos son valiosos y no son intercambiables.
 
-Las reseñas y las consultas sobre libros parecidos ayudan a formular preguntas: qué elogian, qué echan de menos, qué esperaban y no recibieron. No son tu muestra ni representan a sus compradores, como viste en Lectura social: reseñas y recomendaciones. Trabaja con temas y paráfrasis, sin copiar nombres ni textos de reseñas en tu informe, y anota la fecha y el lugar de la consulta. Los datos de ventas de otros títulos rara vez están disponibles con detalle; no los inventes ni los deduzcas de un puesto en una lista.
+Para las obras de historia local, mira sus propias notas: a veces remiten a un documento que conviene consultar directamente. Para la prensa, comprueba si la noticia es un anuncio oficial reproducido o una crónica propia.
 
-Una lista de tres comparables con lo que promete cada uno en su título y sinopsis también sirve para comprobar si tu propuesta se distingue. Pregunta en las pruebas qué diferencia perciben, sin explicársela.
+### Las notas en este proyecto
 
-### Construir la tabla de evidencia
+Reutiliza el método de la clase de notas: una nota por idea, con código de fuente, localizador exacto y marca de si es cita, resumen o comentario tuyo. En el proyecto, añade el capítulo al que podría servir. Toma copia de las páginas cuando las condiciones lo permitan, y anota la fecha de consulta de las páginas web. Si algo se consultó una sola vez y no se puede volver a ver, la nota debe ser más completa.
 
-La tabla de evidencia es el esqueleto del informe. Cada fila tiene una afirmación, las fuentes que la apoyan, cuántas personas, las que la contradicen y la fuerza que le atribuyes. Ejemplo ficticio: «el título con balcón se entiende mejor», prueba individual, trece de quince, una conversación; en contra, dos personas con experiencia; fuerza media.
+### Contradicciones que aparecerán
 
-Escribir lo que contradice en la misma fila impide olvidarlo al redactar. Si una afirmación no tiene ninguna fuente, pertenece a la columna de supuestos. Si dos filas se apoyan en las mismas personas y preguntas, no son dos apoyos independientes.
+No esperes que las fuentes coincidan. Las fechas de obras suelen variar entre la aprobación, el inicio, la inauguración y la puesta en uso. Los nombres de lugares cambian. Las memorias mezclan épocas. Anota cada discrepancia con sus versiones, busca qué tipo de hecho mide cada una y decide si la resuelves, la muestras o la omites. En el proyecto, una contradicción bien tratada vale más que tres datos limpios sin origen.
 
-### Calcular sin engañarse
+### Entrevistas dentro del proyecto
 
-Con muestras pequeñas, informa fracciones completas y el número de quienes contestaron cada pregunta, porque puede variar. Si trece de quince entienden una versión y nueve de quince la otra, la diferencia es de cuatro personas. Es una pista que merece otra prueba, no una ley. No compares grupos de tres y cinco como si fueran poblaciones.
+Si haces entrevistas, prepara el consentimiento antes, pregunta por experiencias concretas, registra el minuto y ofrece revisar citas si es lo acordado. Guarda la clave de seudónimos separada del dossier. No entrevistes a quien no pueda o no quiera consentir, y ante menores o personas en situación delicada, pide asesoramiento. El testimonio aporta lo que los documentos no contienen; no lo uses para confirmar fechas que la memoria no suele fijar con precisión.
 
-Fíjate en el orden: si todas las personas vieron primero la misma versión, la segunda se benefició de saber de qué trataba la primera. Por eso cada persona debería ver una sola, o el orden debe alternarse y analizarse por separado.
+### Permisos como parte del diseño
 
-### Devolver hallazgos a quienes participaron y al equipo
+Al escribir el esquema, marca dónde querrás imágenes, mapas o textos ajenos, y abre ya sus filas en la tabla de permisos. Así descubres temprano que la foto que imaginabas en la portada no tiene titular localizable. Para cada material, ten una alternativa. Es mejor escribir el capítulo sabiendo que habrá un dibujo que rehacer todo en la maqueta.
 
-El informe tiene dos públicos. Al equipo le interesa la decisión y sus apoyos. A quienes participaron, saber que su tiempo sirvió. Prepara para estos un párrafo sin datos identificables: qué se preguntó, qué aprendiste y qué se hará. Si no se cambiará nada, dilo y explica por qué.
+### La verificación de las cifras clave
 
-Con el equipo, reserva la reunión para discutir las dos recomendaciones más costosas. Lleva la tabla de evidencia y el criterio que fijaste antes de recoger. Si alguien propone cambiar el criterio después de ver los datos, anótalo como cambio y por qué, para que la historia de la decisión quede completa.
+Elige las cinco o seis cifras y afirmaciones de las que depende el libro y trátalas como en la clase de verificación: origen, unidad, fecha, población, cálculo y segunda vía. Registra el estado. Si solo hay una fuente, escríbelo así y decide si el texto lo atribuye. No conviertas un número aproximado de un recuerdo en una cifra exacta por comodidad.
 
-### Cuando los datos no apoyan nada claro
+### Declaración de uso de IA en la práctica
 
-Puede ocurrir que las dos versiones se entiendan igual, o que las respuestas se dispersen. Ese es un resultado. Recomienda decidir por otros criterios explícitos, como coherencia con la colección, legibilidad en miniatura o preferencia del autor, y di que el estudio no discrimina entre opciones. No fuerces un ganador para justificar el trabajo. Indica qué diseño distinto podría detectar una diferencia si la decisión lo mereciera.
+Anota el uso en el momento, no al final: herramienta, fecha, tarea, qué devolvió y qué comprobaste. Los usos habituales son proponer términos de búsqueda, resumir un documento para decidir si leerlo, ayudar a ordenar una tabla o revisar redacción. En todos, la comprobación es tuya. Declara también lo que no hiciste, por ejemplo, que no subiste transcripciones ni datos personales. La plantilla del repositorio de materiales ofrece los campos; si usas otra, incluye al menos los mismos.
 
-### Traer las lecciones del bloque al diseño
+### Integrar sin duplicar
 
-Un estudio de lector no parte de cero. Cada idea que estudiaste se convierte en una pregunta o en una precaución.
+El dossier final puede ser un documento principal corto que remite a anexos: la tabla de fuentes, la de trazabilidad, la de permisos, los vacíos y la declaración. Cada dato tiene un solo lugar principal y los demás lo citan por código. Revisa que los códigos coincidan en todos los archivos y que los enlaces abran en otro ordenador. Pon versión y fecha en cada uno.
 
-La **atención y la memoria de trabajo** recuerdan que una persona no retiene una lista larga de opciones ni un párrafo denso mientras decide. Por eso las pruebas muestran pocas variantes y las preguntas van de una en una.
+### La prueba, hecha en serio
 
-La **comprensión** depende de lo que se sabe de antemano. Si tu público incluye personas que no conocen el tema, la sinopsis que entiendes tú no es una medida. Prueba con quienes saben poco, y anota cuánto sabían.
+Pide a alguien que no conozca el proyecto que abra la carpeta sin explicaciones. Dale el plan del libro y pídele tres afirmaciones: una fácil, una sensible y una que sea inferencia. Cronometra cada una. Si tarda más de dos minutos, no lo resuelvas contestando tú: cambia la estructura hasta que lo haga solo. Con frecuencia basta con un índice inicial, una columna de enlaces o nombres de archivo coherentes. Repite con otra persona si puedes.
 
-La **motivación y el hábito** separan lo que alguien quiere leer de lo que llega a leer. Pregunta por conductas recientes y por las barreras, no solo por el interés.
+### Qué se evalúa y qué no
 
-La **edad y la etapa de vida** cambian el momento disponible, la letra que resulta cómoda y quién elige el libro. Si el título es infantil o juvenil, incluye a mediadores y cuida el consentimiento de menores.
+El proyecto no evalúa si tu libro será bueno ni si tus conclusiones son correctas. Evalúa si el camino es visible y si el nivel de seguridad que declaras corresponde a tus pruebas. Un dossier con muchos vacíos bien descritos puede ser sólido; uno sin vacíos y con afirmaciones rotundas sin punto exacto es insuficiente. Tampoco se evalúa la extensión: quince fichas útiles pesan más que cincuenta páginas de recortes pegados. Si trabajas con una persona que te revisa, dile de antemano estos criterios y pídele que juzgue el rastro, no el estilo.
 
-La **neurodiversidad** recuerda que no hay un solo modo de leer. Ofrece participar en formatos distintos y registra necesidades de acceso sin diagnosticar a nadie.
+### Semana uno: preguntas y esqueleto
 
-La **lectura digital** advierte que ver una cubierta en el teléfono no es verla impresa. Prueba en el tamaño y en el medio donde se encontrará.
+El primer objetivo es tener una promesa, cinco subpreguntas como máximo, el esquema de capítulos con afirmaciones tentativas y la carpeta creada con sus archivos vacíos. Envía también las solicitudes que tardan: la cita en el archivo, el mensaje a posibles entrevistados, las primeras consultas sobre permisos. Al terminar la semana deberías poder explicar en dos minutos qué buscas y cómo sabrás que lo has encontrado. Si no puedes, las preguntas todavía son temas.
 
-No necesitas tocar todos los puntos. Elige los que pueden cambiar tu decisión y explica por qué dejaste otros fuera.
+### Semana dos: buscar, evaluar y anotar
 
-### Redactar el objetivo y sus criterios
+Busca por subpregunta y anota cada búsqueda. Evalúa a medida que encuentras, no al final, y descarta con motivo. Cuando una fuente abra una pista nueva, escríbela en una lista de pendientes y decide después si entra en el alcance. Cierra cada jornada con diez minutos: qué aprendiste, qué falta y qué cambia en el plan. Esa costumbre produce casi solo el apartado de método del dossier.
 
-Un objetivo completo tiene cuatro piezas: la decisión, las preguntas, el público y el criterio. «Decidir el título de la guía de huerta antes de imprimir; averiguar qué entienden de cada opción y para quién la creen; personas que cultivan o quisieran cultivar en casa; se descarta la opción que más de un tercio interprete como otra cosa».
+### Semana tres: comprobar, conversar y autorizar
 
-Escribir el criterio antes protege contra la tentación de acomodar los resultados. Es una convención tuya y conviene decirlo. Si al ver los datos descubres que era un mal criterio, puedes cambiarlo, dejando constancia del anterior, del nuevo y de la razón.
+Ahora ataca las afirmaciones de riesgo. Verifica, entrevista, compara versiones y envía o renueva las solicitudes de permiso. Aparecerán contradicciones: no las resuelvas por cansancio. Actualiza los estados y la columna de grado. Si una afirmación central se queda sin apoyo, decide pronto si la reformulas, buscas en otra vía o la quitas del plan, y regístralo.
 
-### El anexo de instrumentos
+### Semana cuatro: integrar y probar
 
-El informe debe permitir que otra persona vea exactamente qué preguntaste. Incluye el texto de consentimiento, el cuestionario, la guía de la prueba con su orden de presentación, las imágenes o variantes numeradas y la plantilla de registro. Si cambiaste algo durante la recogida, indica en qué persona y por qué.
+Escribe la síntesis, limpia los códigos, comprueba los enlaces y prueba con otra persona. Reserva tiempo para corregir después de la prueba: casi siempre revela algo. La última tarea es leer el dossier entero buscando tres cosas: afirmaciones más seguras que su prueba, datos personales que no deberían viajar y promesas a terceros que no estén anotadas. Luego pon versión y fecha.
 
-No incluyas en el anexo datos de contacto, grabaciones ni respuestas que permitan reconocer a alguien. Los datos en bruto, si se conservan, se guardan aparte y con el plazo anunciado.
+### Qué hacer si el tema se desmorona
 
-### Ejemplo de resumen de media página
+Es posible que descubras que casi no hay fuentes, que las principales están inaccesibles o que la pregunta era falsa. No rellenes. El dossier puede concluir que el libro, tal como se planteó, no puede sostenerse, explicar por qué y proponer un giro: ficción documentada, ensayo sobre la memoria o un alcance menor. Esa conclusión, con su rastro, es un resultado válido del proyecto y ahorra meses de escritura sobre una base que no existe.
 
-El resumen es lo que muchas personas leerán. Este es inventado y muestra la forma.
+### La relación con la editorial
 
-> Se buscó decidir el título de la guía de huerta. Participaron veinte personas en una encuesta y quince en una prueba individual, reclutadas en una feria de barrio. «Huerta urbana» se relacionó con ciudad o proyectos comunitarios en seis de quince casos; «Verduras en tu balcón» se entendió como guía para cultivar en casa en trece de quince. Varias personas habían dejado de cultivar por falta de tiempo o por no saber regar. Se recomienda el segundo título, con un subtítulo que nombre el riego y el poco tiempo, pendiente de prueba. Límite principal: no participaron personas ajenas a la feria.
+Si el libro tiene editor, comparte la promesa y el plan antes de invertir mucho, y entrega el dossier en la fecha acordada con sus límites visibles. Explica qué afirmaciones requieren revisión legal y qué permisos están pendientes. Un editor que conoce los riesgos puede planificar; uno que los descubre en la maqueta solo puede recortar.
 
-Fíjate en lo que no dice: no anuncia que el libro venderá, no habla de «los lectores» en general y no esconde qué falta probar.
+### Ordenar la carpeta antes de tener prisa
 
-### Revisar antes de entregar
+Define la estructura el primer día. Un documento principal, una carpeta para fuentes con un archivo por código, otra para notas, otra para permisos y consentimientos con acceso restringido, y una de versiones anteriores. Nombra cada archivo empezando por su código, de modo que F07 sea evidente en el explorador, en la tabla y en el texto. Haz copia de seguridad en un segundo lugar. Si usas un servicio en línea, comprueba quién puede ver cada carpeta. La hora dedicada a esto se recupera en la prueba de dos minutos.
 
-Lee el informe tres veces con una pregunta distinta. Primera: ¿cada número tiene su total y su fuente? Segunda: ¿cada recomendación se sigue de un hallazgo, o alguna salió de tu preferencia? Tercera: ¿podría alguien reconocer a una persona participante?
+### Riesgos del proyecto y cómo reducirlos
 
-Después pide a alguien ajeno que lo lea y te diga qué decidiría. Si decide algo distinto de lo que recomiendas, mira si falta una explicación o si tu recomendación iba más lejos que los datos. Anota los cambios que hagas.
+Antes de empezar, escribe tres riesgos y qué harás con cada uno. Los habituales son no conseguir acceso a un archivo, no obtener respuesta de las personas y descubrir que una fuente central no es fiable. Para el primero, busca copias o publicaciones que reproduzcan el documento y anota que son indirectas. Para el segundo, ten un plazo y una alternativa que no dependa del testimonio. Para el tercero, busca pronto una segunda vía para lo que sea decisivo. Una tabla de tres filas, revisada cada semana, evita que el problema aparezca cuando ya no queda margen.
 
-### Simular datos sin engañarte
+### Distinguir en el texto lo que sabes de lo que supones
 
-Si no puedes reunir personas, puedes practicar con datos inventados. Para que el ejercicio enseñe algo, invéntalos antes de saber qué quieres concluir: escribe respuestas variadas, incluye quien no contesta, quien entiende otra cosa y quien contradice a la mayoría. Si todas las respuestas apoyan tu idea, no estás ensayando un análisis sino redactando un deseo.
+El proyecto prepara la escritura. En el plan de capítulos, marca cada afirmación con su estado: verificada, atribuida, inferencia o pendiente. Al redactar después, esos estados se traducen en verbos: «el acta registra», «según recuerda», «parece probable que», «no hemos hallado». El lector percibe con esa variedad cuánto puede confiar. Escribir todo en el mismo tono rotundo borra el trabajo del dossier y arriesga que una frase atribuida pase por hecho establecido.
 
-Marca cada tabla y cada cita con la palabra «simulado» y repítelo en el resumen. Las recomendaciones de un estudio simulado son ejercicios y no deben trasladarse a una decisión real. Lo que sí puedes trasladar son los instrumentos ya ensayados, que estarán listos cuando tengas acceso a participantes.
+### Fuentes digitales que cambian
 
-### Priorizar recomendaciones
+Una parte de tus fuentes estará en la web y puede moverse o desaparecer. Anota autoría, título, fecha de publicación si aparece, fecha de consulta y dirección, y guarda una copia cuando las condiciones lo permitan. Para materiales efímeros, existen servicios de archivo web que permiten conservar una instantánea de una página; no garantizan conservar todo ni sustituyen tu propia nota. Si una fuente desaparece y no tienes copia, rebaja el grado de lo que sostenía.
 
-Cuando los hallazgos sugieren diez cambios, ordénalos. Primero, los malentendidos sobre qué es el libro, porque afectan la elección y las expectativas. Después, las barreras de acceso y de comprensión en el interior. Luego, lo que ayuda a descubrirlo. Las preferencias de estilo van al final.
+### Qué pedir a quien te ayude a revisar
 
-Para cada cambio anota su costo aproximado en tiempo y dinero, si es reversible y quién decide. Un subtítulo en la ficha digital se corrige con facilidad; una tirada impresa, no. Una tabla de interior nueva puede obligar a repaginar. Esa columna evita recomendar como si todo costara lo mismo.
+Entrega a tu revisora una hoja con las preguntas: ¿llegas en dos minutos a cada afirmación que te pido?, ¿hay alguna que suene más segura que su apoyo?, ¿echas en falta una voz o una fuente?, ¿algo que no debería estar en la carpeta?, ¿qué te confundió? Pide respuestas concretas y anótalas en un registro de cambios. No discutas las observaciones en el momento; primero entiende dónde se atascó y luego decide qué modificar.
 
-Indica también lo que recomiendas **no** cambiar y por qué. Si la cubierta se entendió bien, decirlo evita que alguien la rehaga por gusto y pierda lo que funcionaba.
+### Cómo saber si las preguntas eran buenas
 
-### Coherencia entre título, cubierta y sinopsis
+Al terminar la semana dos, haz una revisión de las preguntas. Una pregunta funciona si te permitió decidir qué buscar y qué descartar, y si se puede responder, aunque sea parcialmente, con las fuentes a tu alcance. Si una pregunta atrae todo y no excluye nada, es un tema; si no atrae nada porque nadie registró eso, conviene reformularla hacia algo observable. Cambiarlas no es un fracaso: la investigación enseña a preguntar mejor. Lo que importa es que quede escrita la versión anterior, la nueva y la razón, para que se entienda por qué algunas fuentes aparecen en la carpeta aunque ya no respondan a nada.
 
-Las tres piezas se leen juntas. Un título claro con una cubierta que sugiere otro género confunde. Una sinopsis que promete lo que el interior no da genera decepción y, como viste, puede llevar al abandono. Al probarlas por separado obtienes pistas; al probarlas juntas compruebas si cuentan la misma historia. Haz al menos una prueba conjunta antes de cerrar, con personas que no hayan visto las piezas sueltas, y pregunta qué creen que recibirán al abrir el libro. Compara su respuesta con el índice real.
+### Dos minutos también sin ti
 
-### El autor y el equipo ante el informe
+La prueba de rastreo simula el momento real en que alguien necesita comprobar y tú no estás. Por eso importa que la carpeta se explique sola: un archivo de inicio de media página que diga qué es el proyecto, dónde está cada cosa, qué significan los códigos y cuál es la versión vigente. Sin ese archivo, quien revisa pierde el primer minuto averiguando por dónde empezar. Con él, el resto del tiempo se dedica a seguir el dato. Escríbelo al final, cuando la estructura ya es definitiva, y pruébalo con la primera persona que nunca haya visto el proyecto.
 
-Entrega el informe con tiempo para leerlo y no en la puerta de imprenta. Explica primero el método y los límites, después los hallazgos y al final lo que propones. Quien escribió el libro puede sentir que se juzga su obra; recuerda que se ha observado cómo se entienden unas piezas de presentación por unas personas concretas. Escucha lo que el autor sabe de sus lectores y anótalo con su fuente, como cualquier otro dato.
+### Preguntas éticas que el proyecto obliga a contestar
 
-La decisión final sigue siendo de quien tiene la responsabilidad editorial y de los acuerdos con el autor. El estudio informa; no vota. Si se decide en contra de una recomendación, registra la razón, porque será útil al revisar después cómo resultó.
+Un libro sobre personas, aunque trate de lugares, pone en juego a gente real. Antes de cerrar el dossier contesta por escrito: ¿quién puede salir perjudicado por lo que afirmas? ¿Has pedido su versión o la de su entorno cuando atribuyes una conducta? ¿Aparecen menores, enfermos o personas que no saben que figuran en una fuente? ¿Lo que cuentas se hizo con consentimiento? ¿Qué devolverás a la comunidad que te ayudó, como copias, un agradecimiento o una presentación? Estas respuestas no necesitan ser largas, pero deben existir, y a veces cambian el plan: un nombre se sustituye, una foto se retira, un capítulo suma la voz que faltaba.
 
-### Volver a mirar después
+### Accesibilidad de la entrega
 
-Fija una fecha posterior a la publicación para contrastar. Reúne preguntas recibidas, reseñas, devoluciones y lo que observen libreros o mediadores. No atribuyas el éxito ni el fracaso a una sola decisión: hay demasiadas variables, entre ellas la distribución, el precio y el momento. Sí puedes comprobar si el malentendido que quisiste evitar apareció de todos modos, o si surgió uno que no viste.
+El dossier lo puede leer una persona con lector de pantalla o con poca visión. Usa encabezados con jerarquía, tablas con fila de cabecera, enlaces con texto que describa el destino en lugar de la dirección desnuda y ningún significado transmitido solo con color. Si incluyes imágenes o capturas como evidencia, añade su texto alternativo y, cuando contengan texto, transcríbelo. Es un pequeño esfuerzo que además facilita las búsquedas dentro del propio archivo.
 
-Añade al informe una nota de media página con lo que confirmarías hoy, lo que cambiarías del método y la pregunta que harías en el próximo título. Esa nota es el puente entre un proyecto y una práctica que mejora con el tiempo.
+### Guardar el proyecto para después
 
-### Proteger los datos durante todo el proyecto
+Al terminar, archiva la carpeta con la versión entregada, una lista de lo que quedó pendiente y la fecha en que conviene revisarlo, por ejemplo antes de publicar o de reeditar. Respeta los plazos de conservación y borrado que prometiste a las personas entrevistadas: si dijiste que borrarías una grabación, hazlo y anótalo. Un proyecto bien cerrado permite volver a él sin miedo y entregar a otra persona lo que necesite, sin contraseñas pegadas en notas ni claves de seudónimos mezcladas con el resto.
 
-La protección no es un párrafo del consentimiento sino una forma de trabajar. Haz una lista de dónde habrá datos: el formulario, las hojas de papel, las notas en el teléfono, las grabaciones, el correo con las invitaciones. Cada lugar necesita un responsable y una fecha de borrado. Reducir los lugares reduce el riesgo.
+### Cómo redactar la síntesis de una página
 
-Asigna un código a cada participante desde el primer momento y guarda la correspondencia, si de verdad la necesitas, en un archivo aparte. No fotografíes a las personas. No pegues respuestas en servicios externos sin saber qué hacen con ellas y sin haberlo anunciado. Si usas una hoja compartida, revisa quién puede abrirla.
+El documento principal debe empezar con una síntesis que se lea sola. Cinco bloques cortos bastan: qué libro es y para quién; qué sabemos con seguridad; qué es discutible o solo atribuido; qué no sabemos todavía; y qué hay que hacer antes de escribir o publicar. Escríbela al final, cuando los hallazgos estén ordenados, y compárala con las tablas para que no prometa más de lo que ellas sostienen. Si un bloque queda vacío, sospecha: casi ningún proyecto carece de dudas o de tareas pendientes, y lo más probable es que falte mirarlas.
 
-Si alguien pide que borres lo suyo, hazlo en todos los lugares de la lista y confírmalo. Si ocurre una pérdida o un envío equivocado, no lo ocultes: averigua qué obligaciones de aviso establece la ley aplicable y a quién debes informar. Ante dudas, pide asesoría; esta clase no la sustituye.
+Gabriel escribe que los lavaderos existieron y en qué lugares hay prueba documental, que la vida diaria se conoce sobre todo por testimonios, que la causa del abandono es gradual y discutida, que no hay cifras de usuarias y que falta confirmar herederos de una foto. Cabe en media página y cualquiera entiende dónde está el proyecto.
 
-### Cómo saber si el estudio fue bueno
+### Qué cambia si el libro es de ficción
 
-No se juzga por haber acertado. Se juzga por si la pregunta era clara, el método ajustado a ella, las personas tratadas con respeto, el análisis trazable y las conclusiones proporcionadas. Un estudio puede recomendar algo que luego no funcione y haber sido correcto con lo que se sabía. Y puede recomendar algo que funcione por azar y haber sido pobre.
+Puedes aplicar el proyecto a una novela documentada. Las preguntas versarán sobre época, oficios, lugares y lenguaje; las fuentes, igual de evaluadas; la trazabilidad enlazará detalles del manuscrito o del plan con sus apoyos; los permisos, con los materiales reproducidos y con las personas reales que aparezcan. Lo que cambia es la sección de decisiones: separa lo documentado, lo inventado y lo alterado a propósito, para que nadie, ni tú, confunda una licencia narrativa con un hallazgo. El criterio de los dos minutos se aplica a lo que el texto presente como histórico.
 
-Hazte tres preguntas al final. ¿Aprendí algo que no sabía antes de empezar? ¿Cambió o confirmó una decisión con una razón que puedo mostrar? ¿Volverían a participar las personas que lo hicieron? Si las tres tienen respuesta afirmativa, el trabajo cumplió, aunque haya sido pequeño.
+### El registro de cambios del proyecto
 
-### Trabajar en pareja o en solitario
+Lleva un archivo con una línea por cambio relevante: fecha, qué cambió y por qué. Entran las preguntas reformuladas, los capítulos que se caen, las fuentes que bajan de grado, los permisos denegados y las decisiones sobre nombres. Quien evalúe el proyecto entenderá que la investigación evolucionó y no que se improvisó, y tú podrás responder cuando alguien pregunte por qué el libro ya no dice lo que anunciaste al principio. No necesita estilo: necesita ser constante y breve.
 
-Si puedes hacer el proyecto con otra persona, repartan los papeles para que se controlen. Una redacta los instrumentos y la otra los prueba como participante. Una modera y la otra anota. Ambas codifican por separado una parte de las respuestas abiertas y comparan. Las discrepancias muestran categorías mal definidas y conclusiones que dependían de quien leía.
+### Cuándo dar el proyecto por terminado
 
-Si trabajas en solitario, introduce distancia con el tiempo: redacta un día y revisa otro; codifica las respuestas, déjalas reposar y vuelve a clasificarlas sin mirar la primera vez. Pide a alguien ajeno al proyecto media hora para cuestionar la recomendación principal. No sustituye a un equipo, pero reduce la tendencia a ver lo que se esperaba.
+Termina cuando se cumplan cuatro condiciones: cada parte del dossier existe y tiene fecha; las afirmaciones centrales llevan estado y punto de origen; los vacíos y los permisos pendientes están a la vista con su siguiente acción; y una persona ajena superó la prueba de rastreo. No esperes a que no queden dudas, porque siempre quedará alguna. Lo que distingue un proyecto cerrado de uno abandonado es que las dudas están escritas, tienen dueño y se sabe qué haría falta para resolverlas. Guarda entonces una copia de la versión entregada y no la modifiques; las mejoras posteriores van en una versión nueva.
 
-En ambos casos, anota en el informe quién hizo qué. Si quien investiga es también quien escribió el libro, o trabaja para quien lo publica, decláralo: las personas que leen el informe deben saber desde qué lugar se miró.
+### Lo que te llevas del proyecto
 
-### Cuando el título ya está decidido
+Al cerrar, escribe media página sobre lo aprendido del método, no del tema: qué paso te costó más, qué habrías hecho antes, qué herramienta sobró y qué regla mantendrás. Incluye el tiempo real que dedicaste a cada etapa y compáralo con lo que habías previsto. En el siguiente libro, esa nota te permitirá planificar con datos propios y no con optimismo. También ayuda a explicar a una editora por qué pides un plazo concreto para documentar y qué entregarás al final de él.
 
-A veces el título no puede cambiar por contrato, por pertenecer a una colección o porque ya circula. El estudio sigue sirviendo si reorientas la pregunta: qué subtítulo, qué cubierta o qué sinopsis corrigen lo que el título deja sin decir. Escríbelo en el objetivo para que nadie espere una recomendación que no podrá aplicarse, y para que los participantes no dediquen su tiempo a discutir lo que está cerrado.
+Comparte esa nota con quien te acompañó en la revisión y pregúntale en qué discrepa. Quien te vio trabajar desde fuera suele recordar atascos que tú ya habías olvidado, y distinguir los que se debieron al tema de los que se debieron al modo de organizarte. Los primeros se aceptan; los segundos se corrigen en tu plantilla.
+
+Conserva junto a ella la plantilla de carpeta vacía, con el archivo de inicio, las tablas con sus columnas y la declaración de uso de IA sin rellenar. Empezar el próximo proyecto desde esa base te ahorra decisiones repetidas y deja más tiempo para lo que de verdad cambia de un libro a otro: las preguntas, las fuentes y las personas a las que habrá que escuchar.
 
 ## Ejemplo guiado
 
-### Caso completo: la guía de huerta
+Gabriel desarrolla su proyecto. Todo es inventado.
 
-Datos ficticios.
+**Promesa.** Un libro para vecinos y visitantes sobre cómo funcionaban los lavaderos y quién los usaba, entre 1900 y 1970; no trata la red de agua moderna.
 
-**Objetivo.** Elegir título y sinopsis antes de imprimir.
+**Preguntas.** ¿Dónde estaban y cuándo se construyeron?, ¿quién los mantenía?, ¿cómo se vivía el trabajo de lavar?, ¿por qué dejaron de usarse?
 
-**Método.** Encuesta a veinte personas en la feria, prueba de «Huerta urbana» frente a «Verduras en tu balcón» con quince, cuatro conversaciones.
+**Plan.** Archivo municipal, hemeroteca, catálogo provincial, planos, cuatro entrevistas, dos obras de historia local.
 
-**Resultados.** En la encuesta, 14 de 20 tienen balcón o ventana con sol; 11 de 20 intentaron cultivar y dejaron; de ellos, 7 mencionan falta de tiempo o no saber regar. En la prueba, ante «Huerta urbana», 6 de 15 piensan en proyectos comunitarios o arquitectura; ante «Verduras en tu balcón», 13 de 15 dicen que enseña a cultivar en casa. En las conversaciones, tres piden saber qué plantar si hay poco sol.
+**Fuentes.** Reúne dieciocho: cinco documentos de archivo, seis piezas de prensa, tres obras, cuatro testimonios. Dos recortes resultan ser el mismo texto.
 
-**Contradicción.** Dos personas con experiencia encuentran «Verduras en tu balcón» demasiado básico.
+| Código | Afirmación | Fuente y punto | Estado |
+| --- | --- | --- | --- |
+| A01 | Lavadero de la plaza terminado en 1912 | Acta F02, folio 4; prensa F07 | Verificada |
+| A02 | «Las mujeres pasaban allí todo el día» | Entrevista E02, min 11 | Atribuida |
+| A03 | Se cerraron por la red de agua en 1965 | Acta F05; entrevista E03 | En disputa |
 
-**Perfil A, «lo intenté y se secó».** Observado: cultivó y dejó; poco tiempo; necesita riego explicado y plantas resistentes. Supuesto: preferiría formato pequeño para tener a mano.
+**Permisos.** Una foto familiar pendiente; una de archivo con condición de atribución; un plano descartado por no hallar titular.
 
-**Perfil B, «tengo experiencia y poco sol».** Indicio: tres conversaciones. Necesita orientación por horas de luz.
+**Vacíos.** V1: número de usuarias (no existe registro hallado). V2: acta de cierre del lavadero del sur (no accesible).
 
-**Recomendaciones.** Título «Verduras en tu balcón»; subtítulo «Qué plantar y cuándo regar, aunque tengas poco tiempo», a probar. Sinopsis que abra con el problema de las plantas que se secan. Interior con tabla por horas de sol. Cubierta con balcón real y macetas, a probar en miniatura.
+**Declaración.** Usó una herramienta para proponer sinónimos de búsqueda; comprobó cada resultado.
 
-**Límites.** Personas de una feria de barrio; quienes no van quedan fuera. La encuesta se hizo en primavera, cuando el interés por cultivar puede ser mayor. No se preguntó precio de forma fiable.
+**Prueba.** Una amiga llega a A01 en un minuto y a A03 en cuatro: la entrevista no tenía enlace a la nota. Gabriel añade códigos de minuto y repite la prueba.
 
-**Siguiente comprobación.** Probar el subtítulo con diez personas nuevas.
+**El recorrido de una afirmación.** La frase de partida era «los lavaderos se cerraron cuando llegó el agua a las casas». Gabriel la descompone en fecha de cierre, llegada del agua y relación entre ambas. Halla un acta que aprueba la red en una fecha y un testimonio que dice que su familia siguió yendo al lavadero años después porque en casa la presión era mala. La causa única no se sostiene. El plan del capítulo cambia: ahora habla de un abandono gradual, atribuye el testimonio y deja la fecha del último uso en la lista de vacíos.
 
-### Fragmento de sinopsis antes y después
+**La tabla de permisos.** La foto familiar la cede la nieta de quien la tomó, para una edición impresa y digital, con su nombre en el pie; aún falta saber si hay otros herederos. La del archivo exige una fórmula de atribución. El plano sin titular se sustituye por un croquis propio hecho sobre datos comprobados.
 
-Antes: «Una guía completa sobre agricultura urbana». Después: «Si tus macetas se secan antes de dar nada, este libro te ayuda a elegir qué plantar según las horas de sol de tu balcón y a regar sin pasarte». Es un texto inventado. La segunda versión responde al obstáculo observado y no promete cosechas.
+**Lo que Gabriel entrega.** Un documento principal de ocho páginas con promesa, riesgos y hallazgos, y cinco anexos con nombres claros. La versión lleva fecha. En la portada escribe tres cosas que no sabe todavía.
 
-### Segundo caso: un estudio para un libro de poesía
-
-Ofelia Vargas prepara una plaquette de poemas sobre mudanzas. Quiere saber si la sinopsis aleja a quien no lee poesía. No necesita una encuesta grande.
-
-**Método.** Ocho lectores habituales de poesía y ocho que casi no la leen, uno por uno, con dos sinopsis alternadas. Primero dicen de qué trata y qué esperan; después, si leerían una página.
-
-**Resultados ficticios.** La sinopsis que habla de «indagación lírica del desarraigo» es entendida por cinco de los ocho habituales y por dos de los ocho no habituales. La que dice «poemas sobre hacer cajas y dejar una casa» la entienden siete y siete. Dos habituales prefieren la primera.
-
-**Interpretación.** La versión concreta abre la puerta sin excluir a quienes conocen el género, aunque algunos valoren el registro culto.
-
-**Recomendación.** Usar la concreta en la contracubierta y reservar el tono más elaborado para el interior de la presentación, sujeto a la opinión de la autora. El costo de cambiar es bajo.
-
-**Límite.** Dieciséis personas reclutadas en una biblioteca; el grupo de no habituales incluía personas que igualmente acuden a bibliotecas.
-
-### Tercer caso: qué no concluir
-
-Nicanor Mansilla prueba dos cubiertas con seis personas conocidas y obtiene cuatro a dos. Escribe «los lectores prefieren la verde». La revisión lo cambia: «cuatro de seis conocidos prefirieron la verde; no se preguntó qué entendían; no se decide con esto». Su siguiente paso es mostrar cada cubierta en miniatura a personas del público y preguntar de qué trata.
-
-### Ejemplo de tabla de recomendaciones
-
-Con los datos ficticios de la huerta, una tabla podría verse así, explicada en prosa. Primera fila: cambiar el título a la versión del balcón; la apoyan la prueba individual y las conversaciones; reversible antes de imprimir; la decide la editora con el autor; se comprueba con una prueba conjunta. Segunda fila: añadir una tabla por horas de sol; la apoya solo lo dicho en tres conversaciones; costo medio porque obliga a repaginar; se comprueba enseñando un boceto a cinco personas. Tercera fila: mantener las fotografías de macetas reales; nadie se confundió con ellas; no requiere trabajo.
-
-Cada fila une una acción con su apoyo y con su manera de fallar. Quien la lee puede discutir una sin rechazar las otras, y decidir por partes cuando no hay tiempo para todo. Ordena las filas por urgencia: primero lo que debe resolverse antes de imprimir.
+Segundo caso breve: un dossier con quince enlaces sin evaluar ni puntos exactos no pasa la prueba; se rehace como fichas y tabla.
 
 ## Práctica
 
-**Materiales:** un título real o simulado, dos variantes de título o sinopsis, hoja de cálculo o papel, consentimiento, al menos diez personas o datos simulados etiquetados.
+**Materiales:** tema de libro, acceso a bibliotecas o catálogos, gestor de referencias u hoja de cálculo; cuatro semanas a ritmo parcial.
 
-**Tiempo total aproximado:** de seis a diez horas en una a tres semanas.
+**Paso 1.** Escribe promesa y preguntas (2 horas).
 
-**Paso 1 (45 minutos).** Objetivo, decisiones y qué te haría cambiar.
+**Paso 2.** Redacta el plan de búsqueda (2 horas).
 
-**Paso 2 (90 minutos).** Método, muestra, instrumentos y consentimiento. Piloto.
+**Paso 3.** Reúne y evalúa quince fuentes (10 a 15 horas).
 
-**Paso 3 (180 minutos).** Recogida y registro.
+**Paso 4.** Toma notas y construye trazabilidad (5 horas).
 
-**Paso 4 (90 minutos).** Análisis con las cuatro capas.
+**Paso 5.** Verifica cifras y causas centrales (3 horas).
 
-**Paso 5 (60 minutos).** Dos perfiles.
+**Paso 6.** Completa permisos y consentimientos (3 horas).
 
-**Paso 6 (60 minutos).** Recomendaciones, límites y resumen.
+**Paso 7.** Escribe vacíos y declaración (1 hora).
 
-**Entregables:** `estudio-lector.md` con resumen, método, anexos, resultados, perfiles, recomendaciones y limitaciones; datos sin identificadores aparte si corresponde.
+**Paso 8.** Haz la prueba de dos minutos y corrige (2 horas).
 
-### Calendario de tres semanas
+**Hitos intermedios.** Al final de cada semana escribe en tres líneas qué está cerrado, qué está en duda y qué cambió en el plan. Compártelo con quien revise el proyecto y ajusta el calendario antes de que el retraso se acumule. Si un hito no se cumple, decide qué se recorta: primero el alcance, nunca la comprobación de lo central.
 
-Si te ayuda a organizarte, reparte así. La primera semana es para objetivo, criterio, instrumentos, consentimiento, piloto y primeras invitaciones. La segunda, para recoger y pasar notas el mismo día, mientras recuerdas el contexto. La tercera, para analizar, construir perfiles, redactar, pedir una lectura ajena y devolver resultados. Si la recogida se retrasa, recorta una pregunta antes que el tiempo de análisis, y deja escrito el recorte.
-
-Lleva un diario breve con fecha y decisiones. Al final te permitirá contar el método sin reconstruirlo de memoria, y mostrar qué cambió y por qué.
+**Entregables:** `dossier-investigacion.md`, `fuentes.md`, `trazabilidad.md`, `permisos.md`, `vacios.md`, `declaracion-ia.md`.
 
 ## Ejercicios
 
-**1. Objetivo.** Convierte «quiero conocer a mis lectores» en un objetivo decidible. *Criterio de aceptación:* nombra la decisión y el cambio posible. *Pista:* empieza por «decidir si».
+**Ejercicio 1.** Reescribe la promesa en tres líneas. Criterio: público, contenido y exclusión.
 
-**2. Capas.** Toma una observación y escribe hallazgo, interpretación y recomendación. *Criterio de aceptación:* cada capa dice algo distinto. *Solución comentada:* revisa que el hallazgo cuente y la interpretación dude.
+**Ejercicio 2.** Para cada subpregunta, define qué contaría como respuesta. Criterio: verificable.
 
-**3. Sesgo.** Identifica dos sesgos de tu muestra y su dirección probable. *Criterio de aceptación:* explicas cómo podrían mover los resultados. *Pista:* quién no pudo entrar.
+**Ejercicio 3.** Clasifica tus fuentes y detecta dependencias. Criterio: al menos una agrupación razonada si existe.
 
-**4. Contradicción.** Busca un caso que no encaje. *Criterio de aceptación:* lo describes sin descartarlo. *Pista:* experiencia distinta.
+**Ejercicio 4.** Elige la cifra más importante y verifícala con dos vías. Criterio: estado justificado.
 
-**5. Riesgo.** Ubica cada recomendación en la matriz. *Criterio de aceptación:* actúas según el cuadrante. *Solución comentada:* cubierta impresa es gran costo.
+**Ejercicio 5.** Redacta la declaración de uso de IA. Criterio: herramientas, usos, revisión y límites.
 
-**6. Resumen.** Escribe la media página inicial. *Criterio de aceptación:* decisión, tres hallazgos, recomendaciones y el límite principal. *Pista:* sin adjetivos de éxito.
-
-**Ante cada ejercicio.** Trabaja sobre tu propio estudio, no sobre ejemplos ajenos, de modo que cada respuesta pase directamente al informe. Cuando una respuesta revele un hueco, como una recomendación sin hallazgo, no la rellenes con redacción: vuelve a los datos o trasládala a la lista de supuestos.
-
-Guarda una copia del informe con la versión de los materiales que probaste. Dentro de un año, sin esa copia, nadie sabrá a qué cubierta o a qué frase se referían los hallazgos, y el estudio perderá casi todo su valor como punto de partida para el siguiente.
+**Ejercicio 6.** Somete el dossier a la prueba de rastreo. Criterio: tres afirmaciones en menos de dos minutos cada una, una de ellas sensible y otra una inferencia. Solución orientativa: si una falla, mejora códigos o índice y repite con otra persona.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Porcentajes con ocho personas | Parecen serios | Conteos con totales |
-| Solo conocidos | Es rápido | Reclutar donde está el público y declarar |
-| Saltar de dato a solución | Prisa | Pasar por hallazgo e interpretación |
-| Perfiles sin fuente | Se completan con imaginación | Etiquetar o quitar |
-| Ignorar contradicciones | Molestan | Informarlas |
-| Sin límites | Miedo a restar fuerza | Escribirlos junto a las conclusiones |
-| Guardar datos de más | Por si acaso | Minimizar y borrar |
+| Quince enlaces sin evaluar | Cantidad como meta | Fichas con juicio |
+| Fuentes que se copian contadas aparte | No rastrear origen | Agrupar |
+| Permisos al final | Se posterga | Empezar pronto |
+| Vacíos omitidos | Miedo | Lista con impacto |
+| Declaración genérica | Trámite | Usos concretos |
+| Prueba fallida | Códigos o enlaces rotos | Corregir estructura |
 
-El más grave es presentar como conclusión de «los lectores» lo que dijeron unas pocas personas y decidir gasto grande sobre eso. Le sigue descuidar los datos personales.
+El más grave es presentar como verificado lo que solo está atribuido.
 
-### Una última revisión de honestidad
-
-Antes de enviar, subraya en el informe todas las palabras que generalizan: lectores, siempre, nadie, demuestra, confirma. Sustitúyelas por lo que de verdad sabes: estas quince personas, en esta prueba, sugiere. Después revisa los adjetivos sobre tu propio libro y quita los que no salgan de un dato. Por último, lee la sección de límites justo antes de las recomendaciones y pregúntate si alguna cambia de fuerza al hacerlo. Si cambia, ajústala en el texto. Este repaso cuesta media hora y es la diferencia entre un estudio que ayuda a decidir y un folleto que tranquiliza.
-
-Cierra el proyecto escribiendo en cuatro líneas qué decidiste, con qué apoyo, qué sigue sin saberse y cuándo volverás a mirarlo. Si no puedes completar alguna de las cuatro, ahí está el trabajo pendiente. Léelas a alguien que no participó y comprueba que las entiende sin explicaciones tuyas. Ese resumen mínimo es también lo que recordará el equipo cuando prepare el próximo título, de modo que merece tanto cuidado como el resto del informe.
-
-Conserva junto a él la tabla de evidencia, el criterio que fijaste y la lista de lo que descartaste, porque explican el camino tanto como el destino.
+El segundo es ampliar el tema cuando aparecen fuentes atractivas, sin registrar el cambio de alcance.
 
 ## Autoevaluación
 
-1. ¿Qué hace que un objetivo sea investigable?
+1. ¿Cuál es el criterio de aceptación central?
 
 <details><summary>Respuesta</summary>
 
-Está ligado a una decisión y alguna respuesta posible la cambiaría.
+Que una persona ajena llegue de cualquier afirmación importante a su fuente en menos de dos minutos.
 
 </details>
 
-2. ¿Qué diferencia hallazgo e interpretación?
+2. ¿Quince fuentes garantizan calidad?
 
 <details><summary>Respuesta</summary>
 
-El hallazgo es un patrón contado en los datos; la interpretación es una explicación posible, con dudas.
+No; son un mínimo de práctica. Importan la evaluación y la independencia.
 
 </details>
 
-3. ¿Por qué informar las contradicciones?
+3. ¿Qué es una regla de parada?
 
 <details><summary>Respuesta</summary>
 
-Porque pueden revelar otro grupo de lectores o un fallo del método, y ocultarlas exagera la certeza.
+La condición acordada para terminar la búsqueda o declarar un vacío.
 
 </details>
 
-4. ¿Cuándo no conviene decidir todavía?
+4. ¿Qué estados puede tener una afirmación?
 
 <details><summary>Respuesta</summary>
 
-Cuando hay un solo apoyo y equivocarse cuesta mucho.
+Verificada, atribuida, en disputa o no verificada.
 
 </details>
 
-5. ¿Qué debe decir la sección de límites?
+5. ¿Qué incluye la tabla de permisos?
 
 <details><summary>Respuesta</summary>
 
-Quién no participó, qué condiciones influyeron, qué falló en el instrumento y qué no se puede concluir.
+Titular, situación, condiciones, personas, permiso solicitado y estado.
 
 </details>
 
-6. ¿Puedo usar datos simulados?
+6. ¿Qué se declara del uso de IA?
 
 <details><summary>Respuesta</summary>
 
-Sí, para practicar el método, etiquetados de forma visible; no pueden presentarse como evidencia sobre lectores reales.
+Herramientas, usos, revisión humana y límites.
 
 </details>
 
-7. ¿Qué protege el consentimiento?
+7. ¿Qué pasa si el tema crece?
 
 <details><summary>Respuesta</summary>
 
-La capacidad de las personas de decidir con información si participan y qué ocurre con lo que comparten.
+Se registra el cambio de alcance y se decide, no se deja crecer en silencio.
+
+</details>
+
+8. ¿Qué haces si la prueba falla?
+
+<details><summary>Respuesta</summary>
+
+Corregir códigos, enlaces o estructura y repetir.
 
 </details>
 
@@ -434,64 +412,72 @@ La capacidad de las personas de decidir con información si participan y qué oc
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Estudio de lector | reader study | Investigación sobre quién lee y qué necesita para decidir |
-| Objetivo | research goal | Lo que se quiere averiguar para decidir |
-| Instrumento | instrument | Cuestionario, guía o plantilla de recogida |
-| Muestra | sample | Personas que participan |
-| Dato | data point | Respuesta u observación registrada |
-| Hallazgo | finding | Patrón observado en los datos |
-| Interpretación | interpretation | Explicación posible de un hallazgo |
-| Recomendación | recommendation | Acción propuesta con comprobación |
-| Limitación | limitation | Lo que el estudio no puede sostener |
-| Anexo | appendix | Material de apoyo al final |
+| Dossier de investigación | research dossier | Entrega integrada de la documentación |
+| Plan de búsqueda | search plan | Recursos, términos y fechas previstos |
+| Regla de parada | stopping rule | Condición para dejar de buscar |
+| Afirmación central | key claim | La que sostiene el libro |
+| Atribuida | attributed | Presentada como dicho de una fuente |
+| En disputa | disputed | Con fuentes que discrepan |
+| Alcance | scope | Qué entra y qué no |
+| Declaración de uso de IA | AI use statement | Registro de ayudas automáticas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `estudio-lector.md`: informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones.
+Entrega el dossier de investigación con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA.
 
 Lista de verificación:
 
-- Objetivo ligado a decisiones.
-- Método y muestra descritos.
-- Consentimiento y protección de datos.
-- Resultados con conteos y contradicciones.
-- Dos perfiles con evidencia y supuestos.
-- Recomendaciones sobre título, cubierta o sinopsis con comprobación.
-- Límites claros.
+- Pregunta central, subpreguntas y plan.
+- Al menos quince fuentes evaluadas y clasificadas.
+- Trazabilidad hasta el punto exacto.
+- Cifras clave verificadas o marcadas.
+- Tabla de permisos.
+- Vacíos con impacto.
+- Declaración de uso de IA.
+- Prueba de dos minutos superada.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Opiniones sueltas, sin método ni límites |
-| Suficiente | Informe completo, conclusiones apoyadas en datos y supuestos declarados |
-| Sólido | Además, contrasta fuentes, pondera riesgos y diseña la siguiente comprobación |
+| Insuficiente | Faltan partes o no se puede rastrear. |
+| Suficiente | Partes completas y prueba superada en la mayoría. |
+| Sólido | Además, independencia de fuentes analizada, decisiones justificadas y prueba superada en todas. |
 
 ## Límites
 
-Es un estudio pequeño de aprendizaje, no investigación de mercado representativa ni académica. No predice ventas. Las obligaciones legales y éticas cambian según el país y la población; con menores o personas vulnerables se necesitan cuidados y posiblemente permisos adicionales.
+El proyecto es un ejercicio de formación; no garantiza que el libro sea correcto ni publicable. No sustituye asesoramiento legal ni especializado. Los lavaderos, las personas, los documentos y las cifras del caso son inventados.
 
-Los resultados dependen del idioma, la región y el momento. Si usas inteligencia artificial para ordenar respuestas, quita antes los datos personales, revisa cada categoría y decláralo; no generes participantes ficticios como si fueran reales. En accesibilidad, ofrece formas de participar que no excluyan. En derechos, protege el texto y las imágenes que pruebes.
+Protege datos personales, consentimientos y derechos según la ley aplicable. Presenta las tablas con encabezados claros y añade texto alternativo a las imágenes. La inteligencia artificial puede ayudar en tareas delimitadas; no verifica por ti y su uso se declara.
+
+### Preguntas frecuentes
+
+**¿Puedo usar un libro hipotético?** Sí, con fuentes reales que puedas consultar; no inventes resultados como si fueran reales.
+
+**¿Puedo reutilizar evidencias de clases anteriores?** Sí, y es lo esperado: protocolo, permisos, trazabilidad y hoja de verificación se integran, siempre que correspondan al mismo libro y estén actualizados.
+
+**¿Puedo hacer el proyecto en equipo?** Sí. Acordad quién es responsable de cada subpregunta y de la versión final, un solo sistema de códigos y cómo resolver desacuerdos sobre el grado de apoyo.
+
+**¿Hace falta publicar el dossier?** No; es un documento de trabajo que puede contener datos que no deben circular.
+
+**¿Qué pasa si no hay quince fuentes?** Ajusta el tema o explica con evidencia la escasez; no rellenes con fuentes irrelevantes.
 
 ## Fuentes
 
-- Sharan Merriam y Elizabeth Tisdell, *Qualitative Research: A Guide to Design and Implementation*. Qué respalda: diseño y análisis de estudios cualitativos pequeños. (sugerida, no consultada en esta versión)
-- Robert Groves y otros autores, *Survey Methodology*. Qué respalda: límites de encuestas y errores posibles. (sugerida, no consultada en esta versión)
-- Kim Goodwin, *Designing for the Digital Age*, 2009. Qué respalda: perfiles basados en patrones de conducta. (sugerida, no consultada en esta versión)
-- Richard Krueger y Mary Anne Casey, *Focus Groups: A Practical Guide for Applied Research*. Qué respalda: conversaciones y grupos con participantes. (sugerida, no consultada en esta versión)
-- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: protección de datos personales en la Unión Europea. (sugerida, no consultada en esta versión)
+- International Fact-Checking Network, Código de principios. Qué respalda: transparencia de fuentes y correcciones. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
+- Organización Mundial de la Propiedad Intelectual, resumen del Convenio de Berna. Qué respalda: la protección automática de las obras. (oficial, consultada el 2026-12-26) https://www.wipo.int/treaties/en/ip/berne/summary_berne.html
+- Oral History Association, principios y buenas prácticas. Qué respalda: consentimiento informado en entrevistas. (oficial, consultada el 2026-12-26) https://oralhistory.org/best-practices/
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: preguntas, argumentos y evidencia. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Investigación de lectores y encuestas, Perfil de lector: personas objetivo y Pruebas con lectores y grupos de enfoque, y los fundamentos desde Cognición de la lectura.
-
-Con esto cierras el estudio del lector. El siguiente paso del programa es llevar lo aprendido a las decisiones de edición, diseño y comunicación, en bloques como Marketing del libro y comunidad y Datos, analítica y economía editorial, sabiendo qué puedes sostener y qué todavía es una pregunta abierta.
+Reúne Preguntas de investigación, Evaluación de fuentes, Dossier de documentación y Trazabilidad: de la nota al texto final. El paso siguiente es escribir: con el dossier a la vista, podrás afirmar con la seguridad que tus pruebas permiten y saber dónde volver cuando algo cambie.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.17](../../34/17/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.01 (otro bloque) →](../../35/01/README.md)**
+**[← Clase 34.17](../../34/17/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.01 (otro bloque) →](../../35/01/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

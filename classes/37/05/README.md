@@ -1,383 +1,424 @@
 <div align="center">
 
-# 📗 Clase 37.05 — Precio de venta y márgenes
+# 📗 Clase 37.05 — Excepciones y límites: cita, parodia, educación
 
-**Bloque 37 · La editorial como empresa · clase 5 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 5 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.04](../../37/04/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.06 →](../../37/06/README.md)**
+**[← Clase 37.04](../../37/04/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.06 →](../../37/06/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Costos de producción de un libro construiste una tabla con los fijos del título, los variables por ejemplar y el costo unitario para tres tiradas. Ahora pasas al otro lado de la cuenta: cuánto dinero llega a la editorial por cada libro vendido. Necesitas tener esa tabla y la ficha de viabilidad de la clase anterior.
+Ya sabes que una obra protegida necesita, en principio, autorización para ser usada. Pero la ley no pretende que toda frase ajena sea intocable. Si así fuera, nadie podría hacer una reseña, estudiar un poema, ilustrar una clase o adaptar un libro para quien no puede verlo. Por eso existen **excepciones y límites**: usos que la ley permite sin permiso, y a veces sin pago, en condiciones definidas.
 
-El caso sigue siendo Editorial Arrayán, ficticia, y su ensayo «Cuadernos del estero». Tirada en estudio: 1.000 ejemplares, con 3.000 um de fijos, 2,00 um de impresión por ejemplar y 0,40 um de logística. Inés Valdés está pensando en un precio de 12 um. Todos los porcentajes de reparto son supuestos inventados para aprender el método; en la vida real los fija cada acuerdo.
+El caso conductor es ficticio. Loreto Vargas escribe un ensayo sobre la poesía de la lluvia. Quiere citar seis versos de un poema de un autor vivo en el cuerpo del texto, poner el poema entero como epígrafe del capítulo, parodiar una estrofa famosa en la contraportada, repartir fotocopias de un capítulo de otro libro en un taller que cobra inscripción y ofrecer el ensayo en un formato accesible para una lectora ciega.
 
-Vas a producir `reparto.md`: el cálculo del reparto del precio de tapa entre cuatro actores, librería, distribuidor, autor y editorial, para un título y un canal, con su margen y una comparación con otro canal.
+Vas a producir `analisis-cinco-usos.md`: cinco casos de uso con tu decisión, el fundamento en la norma y la duda que queda pendiente.
+
+La advertencia del bloque vale aquí más que en ningún sitio: las excepciones son de las partes más locales del derecho de autor. Las condiciones cambian mucho. Nada de esto es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Descomponer un precio de tapa en lo que se queda cada actor de la cadena.
-2. Calcular el precio neto que recibe la editorial y distinguirlo del precio al público.
-3. Diferenciar margen por ejemplar, margen porcentual y ganancia de un título.
-4. Comparar la rentabilidad de distintos canales con sus costos propios.
-5. Fijar un precio combinando costos, mercado y reparto, y explicar la decisión.
-6. Reconocer cómo cambian la regalía y los impuestos según la base pactada.
+1. Explicar qué es una excepción y por qué se interpreta con cuidado.
+2. Aplicar las condiciones habituales de la cita: finalidad, extensión justificada, atribución y obra divulgada.
+3. Distinguir cita de epígrafe decorativo y de reproducción sustitutiva.
+4. Explicar en qué se diferencian un sistema de excepciones enumeradas y uno de criterio abierto.
+5. Valorar parodia, enseñanza y accesibilidad con sus límites.
+6. Rechazar las reglas de «número mágico» de palabras o porcentajes.
+7. Redactar una decisión de uso con fundamento y duda pendiente.
 
 ## Por qué importa
 
-El precio es la única cifra que el lector ve, y una de las pocas que la editorial decide. Muy bajo, no cubre los costos; muy alto, se vende menos o el lector lo percibe como excesivo. Y el mismo precio produce resultados muy distintos según dónde se venda el libro.
+La escritura sobre escritura depende de poder citar. La reseña, el ensayo, la crítica, la investigación y la enseñanza se apoyan en fragmentos ajenos. Si el autor o el editor no saben dónde están los límites, o se autocensuran sin necesidad o copian de más y ponen el libro en riesgo.
 
-Muchas sorpresas vienen de pensar que si el libro cuesta 2 um imprimirlo y se vende a 12, la editorial gana 10. No es así. Entre el lector y la editorial hay personas y empresas que cobran por su trabajo: la librería que exhibe y vende, el distribuidor que coloca, factura y cobra, y el autor que escribió la obra. Entender el reparto evita promesas imposibles y permite negociar con argumentos.
+Además, los fragmentos que más a menudo generan problemas son pequeños y muy visibles: los epígrafes, las letras de canciones, los versos en la portada. Parecen inofensivos porque son breves. No lo son por eso.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Precio de tapa | Precio al público indicado | Es la base de muchos porcentajes |
-| Descuento de canal | Parte que retiene quien vende o distribuye | Define cuánto llega a la casa |
-| Precio neto | Lo que la editorial cobra | Es el ingreso real para cubrir costos |
-| Margen | Neto menos costos variables | Paga los fijos y después genera ganancia |
-| Base de la regalía | Sobre qué importe se calcula el porcentaje | Cambia mucho lo que recibe el autor |
+| Cita | Incluir un fragmento para analizar o ilustrar | Permite discutir obras ajenas |
+| Atribución | Indicar fuente, título y autor | Es condición habitual y deber ético |
+| Parodia | Transformar con intención burlesca o crítica | Admitida en varios sistemas, con límites |
+| Enseñanza | Ilustrar en la actividad docente | No equivale a copiar libros para vender |
+| Accesibilidad | Crear formatos para personas con discapacidad | Ampliado por instrumentos internacionales |
+| Regla de los tres pasos | Marco que limita las excepciones | Explica por qué ninguna es un cheque en blanco |
 
 ## La idea, paso a paso
 
-### Tres precios que se confunden
+### Qué es un límite y por qué existe
 
-El **precio de tapa**, o precio de venta al público, es el indicado para el lector. En algunos países existe un régimen de precio fijo del libro que obliga a venderlo a ese precio, con excepciones reguladas; en otros, el vendedor puede cambiarlo. Esto depende de la ley aplicable y conviene verificarlo.
+Un derecho exclusivo que no tuviera excepciones chocaría con otras libertades: la de opinar, investigar, enseñar y acceder a la cultura. La ley resuelve el choque diciendo: en estos casos, con estas condiciones, puedes usar la obra sin pedir permiso. Es una decisión de equilibrio.
 
-El **precio neto** es lo que la editorial recibe por cada ejemplar después de descuentos y comisiones de la cadena. Es la cifra con la que se pagan la impresión, la regalía y los gastos.
+Fíjate en que la excepción no es un derecho ilimitado del usuario. Suele tener condiciones acumulativas. Cumplir una no basta. Que tu uso sea educativo no significa que puedas copiar el libro entero; que sea breve no significa que esté amparado si no tiene la finalidad exigida.
 
-El **precio de costo** o costo unitario es lo que cuesta producir y entregar el ejemplar, visto en la clase anterior. Ninguno de los tres es el otro, y la mayor parte de los errores de esta clase vienen de tratarlos como si fueran intercambiables.
+### La regla de los tres pasos
 
-### Los actores de la cadena
+El Convenio de Berna permite a los países autorizar la reproducción en determinados casos especiales, con dos condiciones: que no atente a la explotación normal de la obra y que no cause un perjuicio injustificado a los intereses legítimos del autor. Se la llama a menudo prueba o regla de los tres pasos: caso especial, sin afectar la explotación normal, sin perjuicio injustificado. Otros tratados extienden una lógica parecida a otros derechos.
 
-En la venta a través de librería con distribuidor participan al menos cuatro actores que se reparten el precio.
+No es una excepción que tú puedas invocar directamente. Es un límite dirigido a las leyes y una guía para interpretarlas. Pero ayuda a razonar. Si tu uso hace que alguien ya no necesite comprar la obra, estás en terreno de la «explotación normal».
 
-La **librería** pone espacio, personal, exhibición y atención al comprador. Se queda con un porcentaje del precio, a menudo llamado descuento de librería, porque la editorial o el distribuidor le venden el libro más barato que al público.
+**Ejemplo.** Un ensayo reproduce dos versos para analizar un recurso. Nadie dejará de comprar el poemario por eso.
 
-El **distribuidor** lleva los libros a las librerías, administra pedidos, factura, cobra y gestiona devoluciones. Su parte suele ser un porcentaje del precio, a veces calculado junto con el de la librería en un solo descuento que el distribuidor reparte.
+**Contraejemplo.** Una antología comercial reúne veinte poemas completos de autores vivos con una línea de comentario cada uno. El comentario no convierte la antología en ensayo: sustituye los libros originales.
 
-El **autor** recibe una regalía, un porcentaje pactado sobre una base que puede ser el precio de tapa o el ingreso neto de la editorial.
+### La cita: el límite más usado
 
-La **editorial** recibe lo que queda del precio tras la librería y el distribuidor, y de eso paga al autor, la imprenta, la logística y sus costos fijos.
+El Convenio de Berna admite las citas tomadas de una obra ya hecha lícitamente accesible al público, siempre que se hagan conforme a los usos honrados y en la medida justificada por el fin que se persiga. Las leyes nacionales precisan más.
 
-### El reparto, paso a paso
+La ley española permite incluir en una obra propia fragmentos de obras ajenas escritas, sonoras o audiovisuales, y obras aisladas de carácter plástico o fotográfico figurativo, siempre que ya estén divulgadas y se incluyan a título de cita o para análisis, comentario o juicio crítico, con fines docentes o de investigación, en la medida justificada y con la fuente y el autor indicados. La chilena permite incluir en una obra fragmentos breves de una obra protegida y divulgada, como cita o para crítica, ilustración, enseñanza e investigación, mencionando fuente, título y autor.
 
-Para «Cuadernos del estero» supondremos, sin referencia de mercado, un precio de tapa de 12 um sin impuestos, un 35 % para la librería, un 20 % para el distribuidor y una regalía del 10 % del precio de tapa.
+Saca de ambas cuatro condiciones útiles: **obra divulgada**, **finalidad** (cita, crítica, estudio), **extensión** justificada o breve y **atribución** completa. La fórmula exacta varía, así que copia la de tu país.
 
-- Librería: 35 % de 12 = 4,20.
-- Distribuidor: 20 % de 12 = 2,40.
-- Editorial cobra: 12 − 4,20 − 2,40 = 5,40.
-- Autor: 10 % de 12 = 1,20, que la editorial paga de sus 5,40.
-- Editorial conserva: 5,40 − 1,20 = 4,20.
+### Finalidad: para qué está el fragmento
 
-![Capas que muestran el precio de tapa de doce unidades repartido entre librería, distribuidor, autor, costo del libro y margen de la editorial](../../../assets/diagramas/clases/37-05-1.svg)
+La cita exige que el fragmento trabaje. Debe ser analizado, discutido, contrastado o usado como prueba. Si puedes quitarlo sin que el argumento cambie, probablemente es decoración.
 
-Las capas muestran los cuatro actores y que la parte de la editorial no es la primera capa sino la última. Se ve que de 12 um la casa conserva 4,20 antes de pagar el libro. La figura deja de valer si se toma como norma: los porcentajes cambian con el acuerdo, el país, el tipo de libro y el volumen, y en la venta directa algunas capas desaparecen y aparecen otras.
+Los epígrafes son el ejemplo clásico. Un verso al inicio de un capítulo suele crear atmósfera, no ser objeto de análisis. En muchos sistemas es discutible ampararlo como cita. Lo prudente es pedir permiso o elegir un texto en dominio público. Lo mismo con fragmentos puestos en portada o contraportada para vender.
 
-Falta restar la impresión y la logística: 4,20 − 2,00 − 0,40 = 1,80 um. Ese es el **margen por ejemplar** vendido por librería. Todavía no es ganancia: con esos 1,80 hay que recuperar los 3.000 um de fijos. La clase Punto de equilibrio y tirada calcula cuántos ejemplares hacen falta.
+**Ejemplo.** «La estrofa repite la palabra "gota" tres veces; fíjate en cómo cada repetición alarga la pausa». Aquí el fragmento es objeto de análisis.
 
-### Margen, porcentaje y ganancia
+**Contraejemplo.** Un capítulo que abre con un poema completo y nunca vuelve a mencionarlo. No hay análisis.
 
-El **margen** se puede expresar en dinero o en porcentaje. En dinero, 1,80 um por ejemplar. En porcentaje, hay que decir sobre qué: 1,80 sobre el precio de tapa de 12 es 15 %; sobre el neto de 5,40, 33 %. Decir «tenemos un margen del 33 %» sin aclarar la base puede engañar a quien escucha y a ti.
+### Extensión: lo que el fin necesita
 
-La **ganancia** del título es otra cosa: es el resultado después de cubrir todos los costos, incluidos los fijos. Con 1.000 ejemplares vendidos, la contribución sería 1.800 um, y los fijos son 3.000: el título pierde 1.200 um, a pesar de tener un margen positivo en cada venta.
+No existe un número de palabras ni un porcentaje universal que garantice la licitud. Las editoriales a veces tienen normas internas, como pedir permiso por encima de cierto número de palabras. Son políticas de riesgo, no leyes. Útiles para decidir, engañosas si se toman por derecho.
 
-![Comparación entre el margen por ejemplar, que descuenta costos variables, y la ganancia, que además descuenta los costos fijos](../../../assets/diagramas/clases/37-05-2.svg)
+La medida depende de la finalidad, de la obra y del perjuicio. Cuatro versos de un poema de ocho son la mitad de la obra; cuatro líneas de una novela son una fracción ínfima. En poemas, canciones y obras muy breves, cualquier cita toma una parte grande, y los titulares suelen ser vigilantes, sobre todo con las letras musicales.
 
-La comparación separa dos cifras que suelen llamarse igual en la conversación. El margen por ejemplar puede ser positivo y la ganancia negativa. La distinción deja de importar solo en un caso extremo, cuando no hay costos fijos, algo que casi nunca ocurre en un libro.
+**Decisión.** Usa lo mínimo que permita entender el punto. Si citas versos para hablar de una palabra, quizá baste uno.
 
-### La base de la regalía cambia todo
+### Atribución: necesaria, no suficiente
 
-La misma cifra de «10 %» puede significar pagos muy distintos. Sobre el precio de tapa de 12 um, son 1,20 um por ejemplar. Sobre el neto de 5,40, son 0,54. Para el autor, la diferencia es grande; para la editorial también.
+Citar la fuente es exigencia legal frecuente y deber ético. Indica autor, título, y cuando puedas edición, traductor y página. Si usas una traducción, el traductor tiene derechos y merece crédito.
 
-Ninguna base es la correcta en abstracto. Algunos acuerdos usan precio de tapa porque el autor puede comprobarlo; otros usan ingreso neto porque acompaña a las condiciones reales de cada venta. Lo importante es que el contrato diga sin ambigüedad la base, qué se descuenta antes de aplicarla y cómo se tratan las ventas con descuentos especiales. La definición de «neto» varía entre contratos, y esto depende de lo pactado y de la ley aplicable; no es asesoría legal.
+Pero atribuir no convierte un uso no permitido en permitido. Poner el nombre del poeta debajo de su poema entero no lo vuelve cita.
 
-**Ejemplo.** En la venta a una biblioteca con 30 % de descuento sobre 12 um, el neto de la editorial es 8,40. Una regalía del 10 % sobre tapa sigue siendo 1,20; sobre neto, 0,84.
+### Cómo se cita bien en un libro
 
-**Contraejemplo.** Una editorial promete «10 % de regalía» en una conversación y calcula sobre neto. El autor entendió tapa. El malentendido aparece en la primera liquidación y daña la relación. El error no está en la base elegida, sino en no haberla explicado.
+Marca visualmente el fragmento, con comillas o sangrado, para que se distinga de tu texto. No lo modifiques sin señalarlo: usa corchetes para añadidos y puntos suspensivos entre corchetes para cortes. No recortes de forma que cambie el sentido, porque además de la excepción puede afectar la integridad. Verifica el texto contra una edición fiable.
 
-### Impuestos en el precio
+### Parodia
 
-En muchos países la venta de libros tributa un impuesto al consumo, a veces con una tasa reducida o exención. Cuando el precio al público incluye impuesto, esa parte no es ingreso de la editorial ni de la librería. Conviene calcular el reparto sobre el precio sin impuesto, o aclarar que se calcula con impuesto incluido. Las reglas sobre libros impresos, electrónicos y audiolibros pueden diferir. Verifica la tasa vigente con un profesional; en este ejemplo, los precios se dan sin impuestos para no inventar una tasa.
+La parodia imita una obra para burlarse o comentar. La ley española dice que no se considera transformación que exija consentimiento del autor la parodia de la obra divulgada, mientras no implique riesgo de confusión con ella ni se infiera un daño a la obra original o a su autor. La chilena admite la sátira o parodia que constituya un aporte artístico que la diferencie de la obra a que se refiere, de su interpretación o de la caracterización de su intérprete.
 
-### Cada canal reparte distinto
+Nota las diferencias: una pide que no haya confusión ni daño, otra que haya un aporte artístico distinto. En ambos casos, una parodia necesita transformar. Cambiar tres palabras de una canción para vender un producto no es, sin más, parodia protegida.
 
-El mismo libro vendido en una feria, en la web o a una institución deja cifras muy diferentes. Vale la pena ponerlas en una tabla con sus costos propios.
+**Ejemplo.** Un poema paródico que toma la estructura de una estrofa conocida y la llena de una queja sobre la cola del banco, con humor y sentido propios.
 
-| Canal | Cobra la editorial | Regalía | Impresión | Logística y venta | Margen |
-| --- | --- | --- | --- | --- | --- |
-| Librería con distribuidor | 5,40 | 1,20 | 2,00 | 0,40 | 1,80 |
-| Web propia | 12,00 | 1,20 | 2,00 | 1,90 | 6,90 |
-| Feria | 12,00 | 1,20 | 2,00 | 1,40 | 7,40 |
-| Institución, 30 % de descuento | 8,40 | 1,20 | 2,00 | 0,40 | 4,80 |
+**Contraejemplo.** Usar la melodía y la letra casi intactas de una canción en un anuncio y llamarlo parodia.
 
-Las cifras son inventadas. En la web, la logística y venta incluyen embalaje, envío asumido en parte y comisión del medio de pago. En la feria incluyen una parte del costo del puesto. Si esos costos no se anotan, la venta directa parece mejor de lo que es.
+La parodia también puede chocar con el honor o la imagen de personas; eso se estudia en Derecho a la información, difamación y privacidad.
 
-La venta directa deja más margen por ejemplar, pero exige trabajo: atender, empaquetar, enviar, llevar la caja y conseguir que el comprador llegue. Si una venta web consume una hora de una persona, hay que contarla. Además, la venta directa puede molestar a librerías si la editorial vende más barato que ellas; muchas casas evitan descuentos propios por esa razón y por las reglas de precio fijo donde existen.
+### Enseñanza e investigación
 
-### Descuentos especiales y ofertas
+Muchas leyes permiten usos para ilustrar la enseñanza. Berna admite la utilización de obras a título de ilustración de la enseñanza en la medida justificada y conforme a los usos honrados, con fuente y autor. Las condiciones nacionales varían mucho: quién puede hacerlo, con qué extensión, en aula o en línea, con o sin fin de lucro, y si hay remuneración.
 
-No todas las ventas se hacen con el mismo descuento. Las librerías grandes pueden pedir condiciones distintas, las ventas al mayor a veces exigen un precio especial y las campañas pueden incluir rebajas. Antes de aceptar, calcula el margen con ese descuento. Si es negativo, cada ejemplar vendido aumenta la pérdida, y solo tiene sentido como decisión deliberada, por ejemplo, para saldar existencias que de otro modo costarían más almacenar.
+La ley española permite al profesorado de enseñanza reglada y al personal investigador reproducir, distribuir y comunicar pequeños fragmentos de obras, y obras plásticas o fotográficas aisladas, para ilustrar sus actividades, sin autorización ni pago, cuando no haya finalidad comercial, pero excluye expresamente los libros de texto y manuales. Para copias parciales en universidades prevé condiciones y remuneración equitativa gestionada colectivamente. Estados Unidos tiene, entre otras, una exención para representaciones y exhibiciones en la enseñanza presencial en instituciones sin fines de lucro.
 
-**Ejemplo.** Una cadena pide un 50 % de descuento de librería, más el 20 % del distribuidor. La editorial cobraría 12 − 6 − 2,40 = 3,60. Menos regalía sobre tapa 1,20, impresión 2,00 y logística 0,40, el margen es 0. Cada ejemplar vendido no contribuye nada a los fijos. La oferta solo tendría sentido si eliminara riesgo, por ejemplo con compra firme, o si sirviera a otro objetivo escrito.
+Ninguna de estas reglas autoriza, sin más, a fotocopiar un capítulo entero para un taller privado y cobrado. La condición de «enseñanza» de tu actividad hay que comprobarla en la norma.
 
-### Compra firme y consignación
+**Ejemplo.** Una profesora proyecta un fragmento breve de un cuento en clase para analizarlo.
 
-Las condiciones de pago cambian el valor de un precio. En una **compra firme**, el comprador paga los ejemplares y, en principio, no los devuelve salvo lo que se pacte. En **consignación**, la librería recibe los libros y paga solo lo que venda, devolviendo el resto. Con consignación, el margen calculado solo se realiza con ventas confirmadas. Un descuento algo mayor en compra firme puede ser preferible a una consignación generosa que acaba en cajas de vuelta. La clase Gestión de inventario y devoluciones lo desarrolla.
+**Contraejemplo.** Un taller comercial entrega a cada inscrito una copia de un capítulo que sustituye comprar el libro.
 
-### Fijar el precio con tres miradas
+### Accesibilidad
 
-El precio no sale de una sola operación. Conviene mirar el costo, el mercado y el reparto.
+Las personas ciegas o con otras discapacidades para acceder al texto impreso necesitan formatos adaptados. Muchas leyes permiten prepararlos sin autorización bajo condiciones. La chilena admite usos para beneficio de personas con discapacidad visual, auditiva o de otra clase que impida el acceso normal, sin ánimo comercial, relacionados con la discapacidad y por un medio apropiado, marcando que son ejemplares de este tipo y sin distribuirlos a quien no la tenga. El Tratado de Marrakech, administrado por la OMPI, facilita el acceso a obras publicadas para personas ciegas o con dificultades de lectura e intercambio transfronterizo entre países parte.
 
-El **piso** es el precio por debajo del cual cada venta pierde. Con 2,40 de costos variables y el reparto del ejemplo, el neto de 45 % del precio menos la regalía del 10 % deja 35 % del precio para cubrirlos. El piso es 2,40 / 0,35 ≈ 6,86 um. Por debajo de eso, vender más empeora el resultado. Por encima, falta todavía cubrir los fijos.
+La accesibilidad no debería depender solo de excepciones. Un editor puede producir desde el principio ebooks accesibles, lo que sirve a más lectores sin trámites.
 
-El **mercado** marca un rango razonable según libros comparables: formato, extensión, imágenes, género y público. Para el ensayo, Inés observó libros parecidos entre 11 y 13 um. Ese dato no prueba cuánto venderías a cada precio, pero sitúa la expectativa.
+### Otros límites que pueden afectarte
 
-El **reparto** muestra qué le toca a cada canal. Un precio que funciona en la web puede no funcionar en librería.
+Según el país: copia privada, préstamo y reproducción en bibliotecas y archivos, información de actualidad, obras en la vía pública, usos en procedimientos oficiales o minería de textos y datos. La ley chilena, por ejemplo, permite a bibliotecas y archivos sin fines lucrativos copias electrónicas de obras de su colección para consulta simultánea en terminales de su propia red, con salvaguardas. No supongas que un límite de otro país existe en el tuyo.
 
-![Secuencia para fijar el precio combinando piso de costos, rango de mercado, reparto del canal y comprobación de escenarios](../../../assets/diagramas/clases/37-05-3.svg)
+### Lista cerrada o criterio abierto
 
-La secuencia combina las tres miradas y termina en una decisión escrita. Muestra que el costo solo da un límite inferior, no el precio. Deja de valer cuando la editorial no fija el precio: en un encargo, lo que se negocia es el precio total del proyecto; en algunos canales digitales, la plataforma impone rangos o condiciones que hay que verificar.
+Algunos sistemas enumeran excepciones y condiciones. Otros tienen un criterio general de uso legítimo. En Estados Unidos, el **fair use** se evalúa ponderando cuatro factores: finalidad y carácter del uso, incluido si es comercial o educativo sin lucro; naturaleza de la obra; cantidad y sustancialidad de lo usado; y efecto sobre el mercado o valor de la obra. Ningún factor decide solo.
 
-### Precio y número de ventas
+![Comparación entre sistemas de excepciones enumeradas y sistemas con un criterio abierto de uso legítimo](../../../assets/diagramas/clases/37-05-2.svg)
 
-Subir el precio suele reducir ventas, pero nadie sabe cuánto sin datos. En vez de asumirlo, prueba dos escenarios. A 12 um, el ensayo deja 1,80 por ejemplar; a 15, con el mismo reparto, la editorial cobra 6,75 y la regalía es 1,50, así que el margen es 6,75 − 1,50 − 2,40 = 2,85. Si a 12 vendes 850 y a 15 vendes 700, la contribución sería 1.530 frente a 1.995 um. Si a 15 vendes solo 500, sería 1.425. El resultado depende de una cifra que no tienes. Dilo, pregunta a libreros, mira comparables y, si puedes, prueba con una preventa.
+El cuadro compara ambos diseños. Sostiene que no debes trasladar el razonamiento de uno al otro: en un país de lista cerrada, un argumento de «uso transformador» puede no tener dónde apoyarse si no encaja en un supuesto. Deja de valer como división tajante, porque muchos países combinan lista con cláusulas interpretativas.
 
-### Precio del libro digital y el audiolibro
+### Una secuencia para decidir
 
-Los formatos digitales no tienen impresión ni almacén, pero sí comisiones de plataforma, costos de conversión y, en el audio, de narración y producción. Algunas tiendas aplican un porcentaje según el precio o el territorio y esas condiciones cambian: verifica la vigencia en la fuente oficial de cada plataforma antes de calcular. El margen se calcula igual, lo que cambia son los actores: la tienda o el agregador ocupan el lugar de librería y distribuidor.
+![Secuencia de seis preguntas para decidir si un uso de obra ajena puede ampararse en una excepción y qué riesgo queda](../../../assets/diagramas/clases/37-05-1.svg)
 
-### Qué se negocia y con quién
+La secuencia ordena las preguntas. Se ve que la excepción concreta se nombra antes de discutir extensiones, y eso sostiene una disciplina: no basta con «me parece justo». Deja de valer cuando hay contratos o licencias que restringen lo que la excepción permitiría, o condiciones de una plataforma.
 
-El reparto no es una ley natural. La editorial puede conversar el descuento de una librería según el volumen o las devoluciones permitidas, la comisión del distribuidor según los servicios que presta, y la regalía con el autor según el anticipo, el formato y las escalas. Negociar con la hoja delante permite ofrecer algo a cambio: una librería puede aceptar menos descuento si el pedido es firme y la editorial asume el envío; un autor puede aceptar un porcentaje menor en un canal de bajo margen si recibe más en los de alto margen.
+### Contratos que recortan excepciones
 
-La negociación tiene límites éticos y, en algunos países, legales. No se trata de trasladar todo el riesgo a la parte más débil, ni de presionar a proveedores pequeños con condiciones que no pueden sostener.
+Un usuario puede encontrarse con términos de servicio o licencias que prohíben copiar, incluso usos que la ley permitiría. Hasta dónde un contrato puede limitar una excepción depende de la ley: algunas declaran ciertas excepciones imperativas, otras no. Antes de usar material obtenido bajo suscripción, lee las condiciones.
 
-### Escalas de regalía
+### Transformación y sustitución
 
-Algunos contratos usan **escalas**: un porcentaje hasta cierto número de ejemplares y uno mayor después. La idea es que la editorial recupere primero sus fijos y que el autor participe más cuando el libro funciona. Por ejemplo, 8 % hasta 2.000 ejemplares y 10 % a partir de ahí. Al calcular el margen, usa la tasa que corresponde a cada tramo; promediar sin mirar puede esconder que las primeras ventas dejan más margen y las últimas menos.
+Dos preguntas simples iluminan muchos casos: ¿tu uso aporta algo nuevo? y ¿reemplaza la demanda de la obra? No son criterios legales universales, pero concentran mucho de lo que valoran las leyes.
 
-Una escala es un acuerdo que ambas partes deben entender. Explica con un ejemplo numérico qué recibirá el autor con 1.000, 3.000 y 5.000 ejemplares, y sobre qué base. Si el contrato también contempla descuentos especiales con una tasa reducida, di a partir de qué descuento se aplica y por qué, porque esa cláusula suele ser la que más sorpresas produce.
+![Cuatro cuadrantes que cruzan si el uso aporta algo nuevo y si reemplaza la demanda de la obra original](../../../assets/diagramas/clases/37-05-3.svg)
 
-### El precio y lo que comunica
+El cuadro cruza aporte y sustitución. Sostiene que el terreno más sólido es el comentario que no compite con la obra. Deja de valer como prueba jurídica: en un país de lista, aportar mucho no basta si no hay excepción aplicable.
 
-El precio no solo cubre costos: también dice algo sobre el libro. Un volumen pequeño a un precio alto puede parecer caro aunque sea difícil de producir; un libro muy barato puede sugerir que es descartable o provisional. El lector compara con lo que ya conoce, y lo que conoce son otros libros de su género, su librería habitual y su presupuesto.
+### Imágenes, mapas y gráficos
 
-Por eso conviene decidir el precio junto con el formato. Si el costo obliga a un precio por encima del rango, puedes cambiar el formato, el papel o la extensión, o puedes ofrecer algo que justifique la diferencia, como un mapa, una edición cuidada o un prólogo. Lo que no conviene es disimular: un precio alto con una edición pobre se descubre al abrir el libro.
+Citar una imagen es más difícil que citar texto, porque casi siempre usas la obra entera. La ley española menciona las obras aisladas de carácter plástico o fotográfico figurativo como citables, con sus condiciones. En otros países el tratamiento puede ser más restrictivo. Si la imagen ilustra y no se analiza, pide permiso. Reducir tamaño o resolución ayuda, pero no convierte por sí solo el uso en lícito.
 
-El precio de una colección también importa. Si los libros de «Orillas» se parecen en extensión y diseño, el lector espera precios cercanos. Un volumen que cuesta el doble que el anterior exige una explicación visible, o se percibe como error.
+**Ejemplo.** Un libro de historia del cartel reproduce una portada antigua aún protegida para analizar su composición, en tamaño reducido y con crédito. Puede haber fundamento; la decisión requiere mirar la norma.
 
-Y cuidado con el redondeo. Pasar de 12 a 11,90 o a 12,50 puede parecer un detalle, pero sobre una tirada de mil ejemplares y un neto del 45 % cada unidad monetaria de precio de tapa son 450 um de ingreso. Cambia el precio con intención y deja anotada la razón.
+**Contraejemplo.** La misma imagen ampliada en una doble página decorativa sin una línea sobre ella.
 
-### Precio de un libro de fondo
+### Letras de canciones
 
-Un título publicado hace tres años no tiene por qué conservar el mismo precio para siempre. Los costos de impresión, la moneda y los precios de los libros parecidos cambian. Al reimprimir, recalcula el reparto con la cotización nueva y compara con lo que hoy acepta el mercado.
+Merecen mención aparte porque son breves, muy conocidas y con titulares activos. La cita analítica puede existir, pero el riesgo de reclamo suele ser alto y muchos editores piden permiso incluso para dos versos. Cuando la canción solo ambienta una escena, considera escribir tu propia alternativa o aludir a la canción sin reproducirla. Nombrar un título no es lo mismo que copiar la letra.
 
-Subir el precio de un libro de fondo tiene riesgos: las librerías con existencias antiguas, las etiquetas, las fichas en tiendas y los catálogos deben actualizarse. Donde exista precio fijo, los cambios pueden requerir procedimientos o plazos determinados por la ley aplicable. Anuncia el cambio a la distribuidora con tiempo y no dejes que convivan dos precios sin explicación.
+### Usos en la promoción
 
-Bajar el precio también es una decisión. Puede servir para vender existencias paradas, pero devalúa los ejemplares ya vendidos a quien pagó el precio anterior y puede molestar a quien no lo sabe. Antes de hacerlo, calcula si el margen sigue siendo positivo y si las reglas vigentes lo permiten.
+Lo que se permite dentro de un libro de análisis puede no permitirse en la publicidad del libro. Un fragmento en redes para vender no tiene la finalidad de la cita. Revisa permisos para la promoción.
 
-### El reparto cuando el autor participa en el riesgo
+### Obras no divulgadas y cartas
 
-Hay acuerdos en los que el autor aporta dinero o compra ejemplares a precio reducido. En ese caso, los cuatro actores cambian de posición: quien arriesga y quien cobra ya no coinciden con el reparto clásico. Conviene escribir dos tablas, una para la venta ordinaria y otra para las ventas al autor, y decir con claridad si sobre estas últimas se paga regalía.
+Las excepciones de cita suelen exigir que la obra haya sido hecha accesible lícitamente. Cartas, diarios o correos privados pueden no serlo. Citarlos plantea además problemas de privacidad y de derecho de divulgación. Aunque el fragmento sea corto, la condición previa puede faltar.
 
-Si el autor compra cien ejemplares a la mitad del precio de tapa, la editorial cobra 600 um en el ejemplo del ensayo, menos la impresión y la logística, sin librería ni distribuidor. Es una venta favorable, pero no es la misma que vender cien ejemplares a lectores desconocidos: puede que el autor luego los venda él mismo y compita con las librerías. Las condiciones de esa compra deben estar en el contrato y explicarse antes de firmar.
+### Escribir la decisión
 
-### Revisar el reparto cuando ya hay ventas
+Una buena decisión de uso tiene siete líneas: qué obra y fragmento, para qué, qué excepción y artículo, cómo se cumple cada condición, qué parte del mercado podría afectarse, decisión y duda pendiente. Guardarla muestra buena fe y facilita revisar.
 
-El cálculo de antes de publicar es una hipótesis; las primeras liquidaciones la ponen a prueba. Cuando llegue la primera, compara por canal lo previsto y lo ocurrido: cuántos ejemplares pasaron por librerías y cuántos por venta directa, qué descuento se aplicó de verdad, qué comisiones adicionales aparecieron y cuánto volvió como devolución. Puede que un canal que parecía secundario aporte la mayor parte del margen, o que un descuento especial que aceptaste «por una vez» se haya repetido en varios pedidos.
+### Cómo leer una excepción en la ley
 
-Ese repaso cambia decisiones concretas: cuánto reimprimir, en qué canal poner esfuerzo y si el precio debe revisarse. Anota la diferencia en el mismo archivo del reparto, con la fecha de la liquidación. Si las cifras reales se apartan mucho de las previstas, el problema puede estar en el supuesto de descuento, en la mezcla de canales o en un costo que no contaste, y conviene saber cuál antes de repetir la cuenta en el siguiente libro.
+Una excepción se lee como una lista de requisitos, no como un permiso con adornos. Toma el artículo y divídelo en frases. Cada frase suele responder a una pregunta: quién puede usar, qué puede usar, para qué, cuánto, con qué atribución, con o sin pago y con qué excepciones a la excepción. Escribe cada respuesta en una línea y marca cuáles cumple tu caso.
 
-### Cómo presentar el precio a quien decide contigo
+Fíjate en las palabras que restringen. «Divulgadas», «fragmentos», «sin finalidad comercial», «en la medida justificada», «siempre que». Una sola de ellas puede dejar fuera tu uso. También en los excluidos expresos, como los libros de texto en la ilustración educativa española: son fáciles de saltar porque van después de la frase que te favorece.
 
-Una cifra sola invita a opinar; una cifra con su cuenta invita a revisar. Cuando lleves el precio a una reunión, muestra en una sola hoja cuánto paga el lector, cuánto retiene cada actor, cuánto cuesta el ejemplar, cuánto queda y cuántos habría que vender. Añade dos precios alternativos calculados del mismo modo, para que la conversación compare opciones en lugar de defender una. Indica qué porcentajes están confirmados por escrito y cuáles son supuestos.
+**Ejemplo.** Un docente quiere reproducir una fotografía en un manual que venderá a sus alumnos. La primera parte de la norma habla de ilustración en la enseñanza; más adelante excluye los manuales. Quien lee solo el principio concluye lo contrario de lo que dice la norma.
 
-Si la persona que escucha no está habituada a las cifras, traduce el reparto a diez ejemplares: de 120 um que pagan diez lectores, la librería retiene 42, el distribuidor 24, el autor 12 y la editorial recibe 42, de los cuales 24 pagan impresión y logística. Quedan 18 um para recuperar la edición. Dicho así, nadie necesita saber qué es un margen para entender por qué hacen falta muchos lectores.
+### La carga de justificar
+
+Cuando invocas una excepción, eres tú quien tendrá que explicar por qué se aplica. No basta con que el uso te parezca razonable. Por eso conviene que la justificación exista antes del conflicto, en una nota fechada: qué norma, qué condiciones, qué se consideró. Una decisión documentada no garantiza ganar una discusión, pero permite sostenerla y muestra que hubo diligencia.
+
+La misma nota sirve a la editorial para decidir cuánto riesgo asumir. A veces conviene pedir permiso aunque creas que podrías usar sin él, porque el costo del permiso es pequeño y el de una disputa grande. Esa es una decisión comercial, no jurídica, y debe quedar escrita como tal.
+
+### Cita de entrevistas y testimonios
+
+Quien escribe no ficción recoge palabras de personas. Reproducir lo que dijo un entrevistado, con su consentimiento, no es lo mismo que citar un libro. Además de los derechos sobre una expresión elaborada, hay compromisos de la entrevista: qué se grabó, qué se autorizó, qué quedó fuera. Pide consentimiento informado, conserva la grabación y no atribuyas entre comillas algo que la persona no dijo así.
+
+**Ejemplo.** Una cronista entrevista a una pescadora. Le explica que usará frases textuales en un libro que se venderá y le pide firmar una hoja breve. Cuando la pescadora pide retirar una anécdota familiar antes de la publicación, la cronista la retira o negocia: el consentimiento no se trata como un trámite de una vez.
+
+### Citar traducciones y ediciones
+
+Cuando citas un autor extranjero en castellano, estás usando el trabajo de dos personas: la autora y quien tradujo. Indica ambas. Si tradujiste tú el fragmento, dilo, y ten presente que traducir es una transformación: la excepción de cita cubre el fragmento en tu análisis, no una publicación aparte de tus traducciones de poemas completos.
+
+Comprueba además la fidelidad. Una cita copiada de una página web puede tener errores. Vuelve a una edición fiable y anota cuál usaste. Si el original cambió entre ediciones, di cuál citas.
+
+### Fragmentos en materiales de promoción
+
+El departamento de marketing suele querer frases llamativas. Antes de publicar en redes un verso de un autor vivo, pregunta qué excepción lo cubriría. La respuesta habitual es que ninguna con claridad, porque la finalidad es vender tu libro, no analizar el ajeno. Si el fragmento es tuyo, adelante. Si es ajeno, incluye la promoción entre los usos del permiso que solicites, en lugar de asumir que un permiso para el libro impreso la incluye.
+
+**Contraejemplo.** Un video corto lee en voz alta un poema entero de otro autor como anuncio de una antología. Comunica la obra completa al público y la usa para vender.
+
+### Obras de arte en espacios públicos
+
+Las fotografías de una escultura en una plaza o de un edificio son otro caso frecuente. La ley chilena permite reproducir obras de arquitectura por fotografía y publicar esas imágenes en libros y materiales, salvo en colección separada sin permiso, y permite reproducir monumentos y obras permanentes en sitios públicos, incluso para venderlas. En otros países la regla de «panorama» es distinta o no existe. No asumas que lo visible desde la calle se puede usar en la portada de cualquier libro en cualquier mercado.
+
+**Ejemplo.** Un libro de viajes publica una foto propia de una estatua en una plaza chilena. Puede tener amparo allí; antes de vender en otro país, comprueba la regla local.
+
+### Usos dentro de la investigación académica
+
+En tesis y artículos se cita mucho, y las revistas suelen exigir que las figuras ajenas vengan con permiso aunque la ley permitiera citar. Es una política de la revista, adicional a la ley. Si publicas en un repositorio abierto, verifica qué licencia se aplicará al conjunto: una figura con permiso limitado no puede quedar bajo una licencia abierta sin aclaración.
+
+### Qué hacer cuando el titular dice no
+
+Una negativa no cambia la ley, pero sí el terreno. Si tu uso está amparado por una excepción, el titular no puede impedirlo por decir que no. Pero haber pedido permiso y recibido una negativa puede influir en cómo se valore tu buena fe, y discutirlo cuesta. Antes de publicar contra una negativa, consulta con un profesional. Si solo querías el fragmento por comodidad, sustitúyelo.
+
+### El error de la escala
+
+Un uso aislado puede parecer inocuo y repetido deja de serlo. Citar tres versos en un ensayo es una cosa; construir un proyecto que recoja miles de fragmentos de miles de obras y los ofrezca como servicio es otra, aunque cada fragmento sea corto. El efecto agregado sobre la explotación normal pesa. Recuerda esto cuando diseñes una antología, un archivo digital o una herramienta.
+
+### Cómo preparar una plantilla de decisión para tu editorial
+
+Si publicas con frecuencia, convierte el método en una hoja de una página. Campos: título, fragmento, obra, titular conocido, país de publicación, excepción invocada, condiciones, efecto en mercado, decisión, quién decidió y fecha de revisión. Añade una columna para «sustitución posible», que suele ser la salida más barata. Úsala también cuando la respuesta es «pide permiso», para que el registro cuente la historia completa del libro.
+
+Al final de cada proyecto, revisa las decisiones: cuáles fueron claras, cuáles se resolvieron con prisa y cuáles merecen una consulta general. Con el tiempo tendrás criterios propios que no sustituyen la ley pero ahorran discusiones repetidas.
+
+### Las excepciones y la ética del reconocimiento
+
+Aun cuando la ley permita un uso, puedes hacer más: avisar al autor, enviar un ejemplar, mencionar la edición, respetar el tono del fragmento. No es obligación legal, es convivencia profesional. Los libros que hablan de otros libros forman una conversación, y quien cita bien suele ser citado bien.
+
+Del mismo modo, cuando tu obra sea citada, distingue la cita legítima de la reproducción sustitutiva antes de reaccionar. Una crítica dura que cita dos frases tuyas no es piratería. Conviene tener la misma medida para lo propio que para lo ajeno.
+
+### Tres casos en la frontera
+
+Los casos claros enseñan poco. Mira tres que no lo son, todos inventados.
+
+**El collage poético.** Una autora construye un poema nuevo recortando versos de cinco poetas vivos, sin añadir palabras propias. Hay creación en la selección y el orden, pero cada verso sigue siendo ajeno y el resultado no analiza ninguno. No encaja bien en la cita y la parodia solo entraría si hubiera intención y aporte reconocibles. Lo prudente es pedir permiso o trabajar con fuentes libres.
+
+**El manual de estilo.** Un editor reúne párrafos de novelas recientes para mostrar errores y aciertos. Cada fragmento es breve y se comenta a fondo, lo que favorece la cita. Pero el manual se vende y quizá sea un libro de texto, que algunas normas excluyen de la ilustración educativa. La finalidad de análisis ayuda; la categoría del producto puede complicar. Conviene revisar fragmento por fragmento y reducir lo que no se discute.
+
+**La cuenta de divulgación.** Alguien publica a diario un párrafo de un autor con un comentario de una línea. Cada publicación parece mínima. Sumadas, ofrecen el libro por partes y pueden competir con él. El comentario breve no transforma la reproducción en crítica. Una alternativa es publicar fragmentos más cortos con un análisis real, o pedir autorización a la editorial, que a menudo ve en la difusión un beneficio.
+
+En los tres, la conversación útil no es «cuántas palabras», sino qué función cumple el fragmento, cuánto aporta lo tuyo y qué pierde el titular.
+
+### Una lista corta antes de enviar a imprenta
+
+Cuando el manuscrito esté cerrado, haz una pasada solo para usos ajenos. Recorre epígrafes, citas largas, letras, versos, figuras, tablas tomadas de otros, portadas reproducidas y pies de foto. Para cada uno, comprueba que exista una decisión escrita o un permiso archivado. Si aparece algo sin ninguna de las dos cosas, decide ese mismo día: pedir, sustituir o retirar. Dejarlo para después significa que la decisión la tomará el calendario.
+
+Verifica además que los créditos coincidan con lo autorizado. Un permiso puede exigir una frase exacta de reconocimiento, y omitirla puede dejarte fuera de lo concedido aunque el uso estuviera pactado.
+
+### Qué pasa si te equivocas
+
+Conviene pensarlo antes. Si un uso que creías amparado no lo estaba, el titular puede pedir que cese, que se corrijan las copias, una remuneración o una indemnización, según la ley. Para un libro impreso, cesar puede significar retirar ejemplares; para uno digital, subir un archivo corregido. Cuanto más temprano se detecta, más barato resulta.
+
+Por eso, además de decidir, prepara la salida: un archivo de la versión sin el fragmento, un epígrafe alternativo y el nombre de quien responde si llega una reclamación. Responder rápido, con calma y con la nota de decisión en la mano, suele abrir más puertas que discutir de entrada.
+
+### Citar para discrepar
+
+La cita también sirve para rebatir. Cuando criticas una tesis, reproducir las palabras exactas del autor es una garantía de honradez: el lector puede juzgar si la has entendido. Elige el fragmento que contiene la idea, no el que la hace parecer peor, y explica el contexto si el corte puede cambiar su sentido.
 
 ## Ejemplo guiado
 
-### Caso 1: el reparto del ensayo
+### Caso: los cinco usos de Loreto
 
-Este caso es ficticio. Inés prepara la hoja `reparto.md` para su reunión con la autora y con el distribuidor.
+Personas y textos ficticios.
 
-**Paso 1, el precio.** 12 um sin impuestos, elegido tras observar comparables entre 11 y 13.
+**Uso 1, seis versos analizados.** Loreto explica la métrica de cada uno. Obra publicada, finalidad de análisis, atribución completa. Seis versos de un poema de cuarenta. Decisión: amparable en la cita con buena probabilidad en sistemas como los vistos. Duda: si el país exige fragmentos «breves», comprobar que seis versos lo sean.
 
-**Paso 2, el canal.** Librerías mediante distribuidor, con 35 % y 20 % como supuestos que todavía no están firmados.
+**Uso 2, poema entero como epígrafe.** No se analiza, ocupa una página, es la obra completa. Decisión: no amparable como cita con seguridad. Pedir permiso, o sustituir por un verso de dominio público. Antes: «es un homenaje». Después: «es una reproducción completa sin finalidad de análisis».
 
-**Paso 3, la tabla de actores.**
+**Uso 3, parodia en la contraportada.** La estrofa paródica es de Loreto, usa la forma conocida con contenido nuevo sobre la lluvia en un aeropuerto. Puede ampararse como parodia donde se admita, pero la contraportada es espacio comercial. Duda: efecto comercial y claridad de que no es el texto original.
 
-| Actor | Base | Porcentaje | Monto por ejemplar |
-| --- | --- | --- | --- |
-| Librería | Precio de tapa | 35 % | 4,20 |
-| Distribuidor | Precio de tapa | 20 % | 2,40 |
-| Autor | Precio de tapa | 10 % | 1,20 |
-| Editorial (antes de costos) | Resto | 35 % | 4,20 |
+**Uso 4, fotocopias en taller de pago.** Actividad privada con cobro, capítulo completo. Decisión: no amparado; pedir licencia a la entidad de gestión o al titular, o entregar referencias y fragmentos brevísimos.
 
-La suma es 12, que es la comprobación básica: si los montos no suman el precio, falta un actor o hay una base mal aplicada.
+**Uso 5, formato accesible.** Archivo para una lectora ciega, sin cobro, con medidas para no difundirlo. Decisión: probablemente amparado por la excepción de discapacidad, comprobando requisitos; además, preparar el ebook accesible.
 
-**Paso 4, costos variables.** 2,00 de impresión y 0,40 de logística. Margen: 1,80, un 15 % del precio de tapa.
+Un fragmento de la decisión escrita, inventado como muestra:
 
-**Paso 5, lectura.** Con 1.000 ejemplares vendidos, 1.800 um de contribución frente a 3.000 de fijos: pérdida de 1.200. La editorial no puede contar solo con librerías.
-
-**Paso 6, alternativas.** Añadir venta web y feria para una parte de la tirada; buscar el apoyo de 2.000 um de la ficha de viabilidad; o subir el precio a 15, sabiendo que la venta puede bajar. Inés anota que decidirá con el apoyo confirmado y revisará el precio antes de imprimir la cubierta.
-
-### Caso 2: la oferta de la cadena
-
-Una cadena de librerías, inventada, ofrece pedir 300 ejemplares a consignación con 45 % de descuento. Tomás calcula: la editorial cobraría 12 − 5,40 − 2,40 = 4,20; menos regalía 1,20, impresión 2,00 y logística 0,40, el margen es 0,60. Además, por ser consignación, solo se cobra lo vendido y los devueltos pueden volver dañados. Si vende 200 de los 300, aporta 120 um de contribución y 100 ejemplares regresan.
-
-Inés responde con una contraoferta: compra firme de 150 ejemplares al 45 %, con el mismo margen de 0,60 pero sin riesgo de devolución, o consignación al 35 %. La cadena acepta la compra firme de 120. Es menos volumen, pero es cierto. Inés registra la decisión con su razón, para no reabrirla por la tentación de «colocar más».
-
-### Caso 3: el encargo tiene otra cuenta
-
-La municipalidad pide un libro de 300 ejemplares. Aquí no se divide un precio de tapa entre cadena: se cotiza el proyecto completo. Tomás suma fijos de 3.800, impresión de 300 ejemplares a 4,50 y entrega, 200: total 5.350. Para cubrir además la estructura y el riesgo de cambios de alcance, propone 6.400 um con pagos en tres partes. El margen del encargo es 1.050 um antes de estructura. No hay regalía si la obra se produce como trabajo por encargo con derechos pactados, pero eso debe decir el contrato y la ley aplicable determina los efectos.
-
-### Caso 4: dos precios, la misma mesa
-
-En la reunión, el distribuidor propone 13 um para el ensayo y la autora prefiere 11, porque teme que sus vecinos no lo compren. Inés no vota: trae la tabla. A 11 um, la editorial cobra 4,95, paga 1,10 de regalía y conserva 3,85; menos 2,40 de impresión y logística, el margen es 1,45. A 13 um, cobra 5,85, paga 1,30 y conserva 4,55; el margen es 2,15.
-
-Para que ambos precios aporten la misma contribución total, las ventas a 13 um pueden ser cerca de un tercio menores que a 11, porque 2,15 entre 1,45 es cerca de 1,48: vender 850 ejemplares a 11 equivale en contribución a unos 573 a 13. Ese número convierte la discusión en una pregunta verificable: ¿de verdad creemos que al subir dos unidades se perdería un tercio de las ventas? La autora propone preguntar en la librería local y hacer la preventa a 12. Se acuerda 12 um, con la razón escrita y la revisión a los seis meses.
+> «Uso 2. Obra divulgada, autor vivo. No hay análisis del poema en el capítulo. No se cumple la finalidad de cita. Decisión: solicitar autorización; plan B: eliminar. Pendiente: confirmar titular actual».
 
 ## Práctica
 
-### Taller: reparto y comparación de canales
+### Taller: cinco usos, cinco decisiones
 
-**Materiales.** Tu `costos.csv`, una hoja de cálculo, precios observados de libros parecidos con fecha y, si es posible, condiciones reales de una librería o distribuidor (sin divulgar datos confidenciales).
+**Materiales.** Cinco usos reales o inventados en tu proyecto, la ley de tu país en fuente oficial, una plantilla de decisión.
 
-**Tiempo.** Unos 90 minutos.
+**Tiempo.** 90 minutos.
 
-1. **Precio inicial (10 min).** Elige un precio y anota los comparables que lo apoyan.
-2. **Actores (20 min).** Para el canal principal, anota porcentaje, base y monto de cada uno; marca cuáles son supuestos.
-3. **Margen (15 min).** Resta impresión, logística y regalía; calcula el margen en dinero y sobre precio y neto.
-4. **Segundo canal (15 min).** Repite para venta directa con sus costos de cobro y envío.
-5. **Piso y rango (10 min).** Calcula el precio piso y compáralo con el rango del mercado.
-6. **Decisión (20 min).** Elige precio y canales, escribe la razón, qué revisarías y cuándo.
+1. **Elegir (10 min).** Que haya al menos una cita, una imagen, un uso educativo y un uso comercial.
+2. **Localizar (25 min).** Artículos de excepciones aplicables; copia número y fecha de consulta.
+3. **Aplicar (35 min).** Rellena las siete líneas para cada uso.
+4. **Contrarrevisión (10 min).** Para cada uno, escribe el mejor argumento en contra.
+5. **Plan (10 min).** Permisos a pedir, sustituciones y dudas.
 
-**Entregables.** `reparto.md` con la tabla de actores, el margen y la decisión, y `canales.csv` con canal, neto, regalía, costos y margen.
+**Entregables.** `analisis-cinco-usos.md`.
 
-### Comprobaciones
-
-Verifica que los montos de los actores suman el precio. Cambia el descuento de librería en cinco puntos y observa el efecto sobre el margen: si el margen desaparece, anota qué descuento máximo puede aceptar la casa.
+Al terminar, ordena los cinco casos del más seguro al más dudoso y explica en una línea qué los separa. Si no puedes ordenarlos, probablemente te falta un dato sobre alguno: la finalidad real del fragmento, la extensión de la obra original o la existencia de una licencia que ya cubra el uso. Búscalo antes de cerrar el documento.
 
 ## Ejercicios
 
-### 1. Reparto básico
+### 1. Cita o decoración
 
-Precio 20 um, librería 30 %, distribuidor 25 %, regalía 10 % sobre tapa, impresión 4 um y logística 0,50. ¿Cuál es el margen?
+Revisa tres epígrafes de libros que tengas y decide si el texto los analiza.
 
-**Criterio:** tabla de actores y comprobación de suma. **Solución comentada:** librería 6, distribuidor 5, neto 9; regalía 2; margen 9 − 2 − 4 − 0,50 = 2,50 um.
+**Criterio:** justifica con una frase del libro o su ausencia. **Pista:** busca si el capítulo vuelve sobre el epígrafe.
 
-### 2. Base de la regalía
+### 2. Las cuatro condiciones
 
-Con los mismos datos, calcula la regalía y el margen si el 10 % fuera sobre el neto.
+Aplica obra divulgada, finalidad, extensión y atribución a una cita propia.
 
-**Criterio:** explica quién gana y quién pierde. **Solución comentada:** regalía 0,90; margen 3,60. La editorial conserva 1,10 más y el autor recibe 1,10 menos por ejemplar.
+**Criterio:** cada condición con un sí o no razonado. **Solución:** si falla una, no hay cita amparada aunque las otras tres se cumplan.
 
-### 3. Precio piso
+### 3. Desmontar el mito
 
-Costos variables 3 um, la editorial cobra el 45 % del precio y paga 8 % de regalía sobre tapa. ¿Cuál es el precio piso?
+Explica por qué «menos de diez por ciento» no es una regla.
 
-**Criterio:** plantea la desigualdad. **Solución comentada:** 3 / (0,45 − 0,08) = 3 / 0,37 ≈ 8,11 um.
+**Criterio:** menciona finalidad y obra breve. **Pista:** calcula el diez por ciento de un haiku.
 
-### 4. Oferta negativa
+### 4. Parodia
 
-Encuentra un descuento total con el que el margen del ejemplo del ensayo sea cero.
+Escribe una parodia propia de una forma poética y analiza su aporte.
 
-**Criterio:** usa 12 um, regalía 1,20 y variables 2,40. **Solución comentada:** la editorial necesita cobrar 3,60, así que el descuento total es 8,40, es decir 70 %.
+**Criterio:** se distingue claramente del original imitado. **Pista:** cambia el asunto y el tono.
 
-### 5. Explicar al autor
+### 5. Dos sistemas
 
-Escribe cinco líneas que expliquen a una autora por qué de 12 um no salen «10 um de ganancia».
+Analiza el mismo uso en un país de lista y con los cuatro factores estadounidenses.
 
-**Criterio:** menciona los actores, los costos y los fijos sin atribuir avaricia a nadie. **Pista:** usa la tabla y dilo con un ejemplo de diez ejemplares.
+**Criterio:** señala dónde divergen. **Pista:** no mezcles los argumentos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Ganamos 10 por libro» | Se resta solo la impresión | Restar descuentos, regalía, logística y fijos |
-| Margen en porcentaje sin base | No se aclara sobre qué | Indicar precio de tapa o neto |
-| Venta directa sobreestimada | No se cuentan envío, cobro y horas | Añadir costos propios del canal |
-| Descuentos aceptados sin cuenta | Se valora el volumen | Calcular margen antes de responder |
-| Precio fijado solo con costos | Se ignora al lector | Contrastar con comparables y probar |
-| Regalía malentendida | Base no escrita | Fijarla en contrato y explicarla con ejemplo |
+| «Son pocas palabras, se puede» | Creer en un número mágico | Evaluar finalidad y perjuicio |
+| Epígrafe sin permiso | Tratarlo como cita | Pedir permiso o usar dominio público |
+| «Lo cité, está bien» | Confundir atribución con autorización | Revisar las condiciones de la excepción |
+| Fotocopiar para curso pagado | Creer que enseñar basta | Comprobar la excepción docente o licenciar |
+| Importar el fair use | Extrapolar sistema ajeno | Aplicar la ley local |
+| Recortar y cambiar sentido | Editar sin marcar | Señalar cortes y conservar el sentido |
 
-El error más serio es el segundo, porque permite discutir sin darse cuenta de que se habla de cosas distintas. Dos personas pueden defender «el 30 % de margen» con bases diferentes y llegar a decisiones contrarias. Exige siempre la base junto al porcentaje.
+Los dos primeros se concentran en epígrafes y letras, donde la brevedad engaña. Ante la duda, decide antes de maquetar: cambiar un epígrafe en pruebas cuesta mucho menos que retirar ejemplares.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia el precio de tapa del neto?**
+**1. ¿Qué condiciones suele pedir la cita?**
 
 <details><summary>Respuesta</summary>
 
-El de tapa es el que paga el lector; el neto es lo que cobra la editorial tras los descuentos de la cadena. Solo el neto está disponible para pagar regalía y costos.
+Obra divulgada, finalidad de cita o análisis, extensión justificada o breve y atribución de fuente y autor, con las variaciones de cada ley.
 
 </details>
 
-**2. ¿Por qué un margen positivo puede convivir con pérdidas?**
+**2. ¿Hay un límite de palabras seguro?**
 
 <details><summary>Respuesta</summary>
 
-Porque el margen no descuenta los fijos. Si la suma de márgenes de las unidades vendidas es menor que los fijos, el título pierde.
+No de forma general. Las cifras de editoriales son políticas de prudencia.
 
 </details>
 
-**3. ¿Qué cambia si la regalía se calcula sobre neto?**
+**3. ¿Qué pide la regla de los tres pasos?**
 
 <details><summary>Respuesta</summary>
 
-El monto por ejemplar se reduce y varía con el descuento de cada venta. Debe quedar definido qué es «neto».
+Caso especial, sin atentar contra la explotación normal y sin perjuicio injustificado a los intereses legítimos del autor.
 
 </details>
 
-**4. ¿Por qué la venta directa no es automáticamente mejor?**
+**4. ¿Qué diferencia un epígrafe de una cita?**
 
 <details><summary>Respuesta</summary>
 
-Porque tiene costos de cobro, envío, embalaje y trabajo, y requiere atraer compradores. Además puede afectar la relación con librerías.
+El epígrafe suele decorar o ambientar; la cita es objeto o prueba del análisis.
 
 </details>
 
-**5. ¿Qué es el precio piso?**
+**5. ¿Qué pide la ley española a la parodia?**
 
 <details><summary>Respuesta</summary>
 
-El precio bajo el cual cada venta no cubre sus costos variables y la regalía. No garantiza cubrir los fijos.
+Que sea de obra divulgada, no genere confusión con ella y no dañe a la obra ni a su autor.
 
 </details>
 
-**6. ¿Cómo comprobarías que el reparto está bien?**
+**6. ¿Cuáles son los cuatro factores del fair use?**
 
 <details><summary>Respuesta</summary>
 
-Sumando lo de cada actor y lo que queda a la editorial: debe dar el precio de tapa sin impuestos.
+Finalidad y carácter del uso, naturaleza de la obra, cantidad y sustancialidad usada y efecto en el mercado.
 
 </details>
 
-**7. ¿Cuándo aceptarías un margen cero?**
+**7. ¿Una excepción docente permite copiar libros de texto?**
 
 <details><summary>Respuesta</summary>
 
-Solo como decisión deliberada, con una razón escrita, como liberar existencias cuyo almacenaje cuesta más, y sin que desplace ventas mejores.
-
-</details>
-
-**8. ¿Qué dato falta para saber si subir el precio conviene?**
-
-<details><summary>Respuesta</summary>
-
-Cuánto cambian las ventas. Sin datos, solo puedes probar escenarios y buscar indicios.
+No necesariamente; la española los excluye de la ilustración sin pago. Hay que leer la norma.
 
 </details>
 
@@ -385,69 +426,70 @@ Cuánto cambian las ventas. Sin datos, solo puedes probar escenarios y buscar in
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Precio de tapa | cover price | Precio de venta al público indicado para el libro. |
-| Precio neto | net receipts | Lo que la editorial cobra tras descuentos. |
-| Descuento de canal | trade discount | Parte del precio que retienen librería o distribuidor. |
-| Margen | margin | Neto menos costos variables y regalía. |
-| Regalía | royalty | Porcentaje de las ventas que corresponde al autor. |
-| Precio piso | price floor | Precio mínimo que cubre lo que cuesta vender un ejemplar más. |
-| Compra firme | firm sale | Venta en la que el comprador no puede devolver salvo pacto. |
-| Consignación | consignment | Entrega que se paga solo por lo vendido. |
+| Excepción | exception | Uso permitido sin autorización en ciertas condiciones. |
+| Cita | quotation | Fragmento ajeno incluido para analizar o ilustrar. |
+| Parodia | parody | Imitación transformadora con intención burlesca o crítica. |
+| Regla de los tres pasos | three-step test | Condiciones internacionales para las excepciones. |
+| Uso legítimo | fair use | Criterio abierto del derecho estadounidense. |
+| Usos honrados | fair practice | Estándar de Berna para citas y enseñanza. |
+| Ejemplar accesible | accessible format copy | Copia adaptada para personas con discapacidad de lectura. |
+| Atribución | attribution | Indicación del autor, la obra y la fuente. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `reparto.md`: el cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal.
+El artefacto es `analisis-cinco-usos.md`: cinco casos de uso con decisión, fundamento y duda pendiente.
 
 Lista de verificación:
 
-- Cada actor tiene porcentaje, base y monto.
-- La suma iguala el precio sin impuestos.
-- Se calculan margen en dinero y porcentaje con su base.
-- Hay un segundo canal con sus costos propios.
-- La decisión de precio incluye razón, supuestos y fecha de revisión.
+- Cada caso identifica obra, fragmento y finalidad.
+- Se nombra la excepción y el artículo con fecha de consulta.
+- Se revisa cada condición y el efecto en la explotación.
+- Hay decisión clara: usar, pedir permiso, sustituir o consultar.
+- Hay una duda pendiente real por caso.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Reparto | Faltan actores | Cuatro actores y suma correcta | Con bases explícitas y supuestos marcados |
-| Margen | Confundido con ganancia | Margen y ganancia separados | Análisis de descuento máximo aceptable |
-| Precio | Elegido por intuición | Costo y mercado | Escenarios de ventas y revisión prevista |
+| Fundamento | «Me parece justo» | Norma citada | Condiciones una a una |
+| Prudencia | Respuesta absoluta | Dudas señaladas | Argumento contrario examinado |
+| Acción | Sin plan | Permiso o sustitución | Con plazos y responsable |
 
 ## Límites
 
-Esta clase usa porcentajes inventados. Los descuentos, las comisiones y las regalías reales varían por país, tamaño de la casa, tipo de libro y acuerdo, y deben verificarse. No calcula el punto de equilibrio, que tiene su clase, ni trata en detalle la distribución, que se ve en Cadena de suministro, distribución y ventas.
+No cubre en detalle copia privada, préstamo, minería de datos, bibliotecas ni remuneraciones colectivas. Las excepciones cambian y las resoluciones judiciales las matizan. Lo que hoy parece amparado puede leerse de otro modo en otro país.
 
-El precio fijo del libro, los impuestos y las reglas de competencia dependen de la ley aplicable; no es asesoría legal ni fiscal. En particular, acordar precios entre competidores puede estar prohibido.
+Si usas inteligencia artificial para valorar usos, verifica cada norma: puede presentar el criterio estadounidense como universal. Declara su uso. Para la accesibilidad, produce archivos estructurados. Para los derechos, en tus ejercicios usa textos propios siempre que puedas.
 
-Sobre ética: explica a los autores cómo se calcula su pago y no uses bases ambiguas. Sobre accesibilidad: un formato accesible no debería cobrarse más caro por serlo sin razón, y conviene revisar las obligaciones aplicables. Sobre la inteligencia artificial: puede ayudarte a armar la hoja, pero revisa las fórmulas una a una y declara el uso.
+Nada de esto es asesoría legal.
 
-### ¿Debo publicar el mismo precio en todos los canales?
+### ¿El uso sin ánimo de lucro me protege?
 
-En muchos casos conviene, por las reglas vigentes y por la relación con librerías. Las diferencias que hagas deben ser legales y deliberadas.
+Puede pesar en algunas excepciones, pero por sí solo no hace lícito un uso.
 
-### ¿Cuánto descuento máximo puedo ofrecer?
+### ¿Puedo poner una frase de un libro en mi camiseta?
 
-El que deje margen suficiente según tu objetivo. Calcúlalo una vez por título y anótalo; así negocias con un límite claro.
+No es una cita con finalidad de análisis. Suele requerir permiso, salvo que la frase no esté protegida o sea de dominio público.
 
 ## Fuentes
 
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la formación del precio y el reparto en la cadena (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: el papel de los descuentos y las cadenas de venta en la economía editorial (sugerida, no consultada en esta versión).
-- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: el margen de contribución y su diferencia con la utilidad (sugerida, no consultada en esta versión).
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), publicaciones sobre precio del libro. Qué respalda: la existencia de distintos regímenes de precio en la región (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículos 9 y 10. Qué respalda: regla de los tres pasos, citas e ilustración en la enseñanza (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336, artículos 71 B, 71 C, 71 K y 71 P, texto en WIPO Lex. Qué respalda: cita, discapacidad, bibliotecas y parodia (oficial, consultada el 2026-12-26).
+- España, Real Decreto Legislativo 1/1996, artículos 32 y 39. Qué respalda: cita, ilustración educativa y parodia (oficial, consultada el 2026-12-26).
+- Estados Unidos, Copyright Law, título 17, secciones 107 y 110. Qué respalda: fair use y exención de enseñanza presencial (oficial, consultada el 2026-12-26).
+- OMPI, Tratado de Marrakech para facilitar el acceso a las obras publicadas a las personas ciegas, con discapacidad visual o con otras dificultades para acceder al texto impreso. Qué respalda: el marco internacional de accesibilidad (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase usa los datos de Costos de producción de un libro y se relaciona con lo que verás en Cadena de suministro, distribución y ventas. La regalía y el contrato se desarrollan en Anticipos y regalías: impacto financiero, y las devoluciones en Gestión de inventario y devoluciones.
+Se conecta con Plagio, apropiación e inspiración, donde verás que la atribución tiene además un peso académico, y con Permisos de imágenes, textos y música, para lo que no cabe en una excepción.
 
-El siguiente paso es Punto de equilibrio y tirada. Con el margen por ejemplar y los fijos en la mano, calcularás cuántos libros hay que vender para no perder y cómo elegir una tirada que no dependa de vender todo.
+El siguiente paso es Contrato de edición: cláusulas. Ya sabes qué puede usarse sin permiso; ahora verás cómo se pacta el permiso cuando el que publica es un editor. Guarda tu análisis: las garantías que firmes como autor dependerán de él.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.04](../../37/04/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.06 →](../../37/06/README.md)**
+**[← Clase 37.04](../../37/04/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.06 →](../../37/06/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

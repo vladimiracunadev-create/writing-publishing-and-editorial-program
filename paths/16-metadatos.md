@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
-- [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · clases 30.01–30.24
-- [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md) · clases 23.01–23.25
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
+- [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · clases 31.01–31.24
+- [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md) · clases 24.01–24.25
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) · clases 27.01–27.22
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -38,64 +38,64 @@ Cinco etapas: identificadores, estándares de intercambio, plataformas, calidad 
 
 ### Etapa 1 · Fundamentos e identificadores
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
-- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
-- [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
-- [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
-- [27.04 · ISNI, GTIN y códigos de barras](../classes/27/04/README.md)
-- [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md)
+- [28.01 · Qué son los metadatos y por qué importan](../classes/28/01/README.md)
+- [28.02 · ISBN: estructura, asignación y errores](../classes/28/02/README.md)
+- [28.03 · ISSN, DOI, ORCID y otros identificadores](../classes/28/03/README.md)
+- [28.04 · ISNI, GTIN y códigos de barras](../classes/28/04/README.md)
+- [28.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/28/05/README.md)
 - [20.20 · ISBN y depósito legal](../classes/20/20/README.md)
 
 **Evidencia al cerrar la etapa:** cuadro de identificadores (ISBN, ISSN, DOI, ORCID, GTIN, ISNI): qué identifica cada uno, quién lo asigna y ejemplo con error típico.
 
 ### Etapa 2 · Estándares de intercambio
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) y [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) y [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
-- [27.06 · ONIX para libros](../classes/27/06/README.md)
-- [27.07 · Registros MARC](../classes/27/07/README.md)
-- [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md)
-- [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
-- [27.13 · Metadatos para librerías y distribuidores](../classes/27/13/README.md)
-- [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md)
+- [28.06 · ONIX para libros](../classes/28/06/README.md)
+- [28.07 · Registros MARC](../classes/28/07/README.md)
+- [28.08 · BIBFRAME y datos enlazados](../classes/28/08/README.md)
+- [28.09 · Dublin Core y esquemas simples](../classes/28/09/README.md)
+- [28.13 · Metadatos para librerías y distribuidores](../classes/28/13/README.md)
+- [28.14 · Metadatos para bibliotecas](../classes/28/14/README.md)
 
 **Evidencia al cerrar la etapa:** mismo libro descrito en ONIX, Dublin Core y MARC, con tabla de equivalencias de campos.
 
 ### Etapa 3 · Plataformas, venta y descubribilidad
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) y [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) y [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md)
 
-- [23.06 · ISBN, ASIN, sello y ediciones](../classes/23/06/README.md)
-- [23.08 · Metadatos y descubribilidad](../classes/23/08/README.md)
-- [27.10 · Palabras clave y categorías en tiendas](../classes/27/10/README.md)
-- [27.11 · Sinopsis, texto de ventas y SEO](../classes/27/11/README.md)
-- [27.12 · Metadatos para plataformas de autopublicación](../classes/27/12/README.md)
-- [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md)
+- [24.06 · ISBN, ASIN, sello y ediciones](../classes/24/06/README.md)
+- [24.08 · Metadatos y descubribilidad](../classes/24/08/README.md)
+- [28.10 · Palabras clave y categorías en tiendas](../classes/28/10/README.md)
+- [28.11 · Sinopsis, texto de ventas y SEO](../classes/28/11/README.md)
+- [28.12 · Metadatos para plataformas de autopublicación](../classes/28/12/README.md)
+- [28.19 · Descubribilidad en buscadores y catálogos](../classes/28/19/README.md)
 
 **Evidencia al cerrar la etapa:** sinopsis, palabras clave y categorías optimizadas para tres canales distintos.
 
 ### Etapa 4 · Accesibilidad, derechos y archivos
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md), [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md), [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) y [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
-- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
-- [27.16 · Metadatos de accesibilidad y de derechos](../classes/27/16/README.md)
-- [27.17 · Metadatos en EPUB y PDF](../classes/27/17/README.md)
-- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
+- [27.15 · Metadatos de accesibilidad](../classes/27/15/README.md)
+- [28.16 · Metadatos de accesibilidad y de derechos](../classes/28/16/README.md)
+- [28.17 · Metadatos en EPUB y PDF](../classes/28/17/README.md)
+- [28.18 · Datos de autoridad y control de nombres](../classes/28/18/README.md)
 - [20.19 · Ficha del libro y metadatos](../classes/20/19/README.md)
-- [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)
+- [32.13 · Metadatos y precios internacionales](../classes/32/13/README.md)
 
 **Evidencia al cerrar la etapa:** metadatos de accesibilidad, derechos y territorios incrustados y declarados correctamente.
 
 ### Etapa 5 · Calidad, escala y práctica
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
-- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
-- [27.20 · Gestión de metadatos a escala](../classes/27/20/README.md)
-- [27.21 · Proyecto: ficha de metadatos completa multicanal](../classes/27/21/README.md)
-- [27.22 · Simulador: corregir un feed ONIX defectuoso](../classes/27/22/README.md)
+- [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
+- [28.20 · Gestión de metadatos a escala](../classes/28/20/README.md)
+- [28.21 · Proyecto: ficha de metadatos completa multicanal](../classes/28/21/README.md)
+- [28.22 · Simulador: corregir un feed ONIX defectuoso](../classes/28/22/README.md)
 
 **Evidencia al cerrar la etapa:** ficha multicanal terminada y feed ONIX corregido con lista de cambios.
 

@@ -74,21 +74,21 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md)
+- [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md)
 - [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md)
 - [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 - [Parte 11 · Periodismo](../partes/11-periodismo.md)
 
 Clases recomendadas:
 
-- [43.01 · Qué es la crítica literaria](../classes/43/01/README.md)
-- [43.02 · Teoría literaria: panorama](../classes/43/02/README.md)
-- [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md)
-- [43.16 · Escribir una reseña](../classes/43/16/README.md)
-- [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md)
+- [44.01 · Qué es la crítica literaria](../classes/44/01/README.md)
+- [44.02 · Teoría literaria: panorama](../classes/44/02/README.md)
+- [44.13 · Intertextualidad y teoría del canon](../classes/44/13/README.md)
+- [44.16 · Escribir una reseña](../classes/44/16/README.md)
+- [44.17 · Escribir un ensayo crítico](../classes/44/17/README.md)
 - [12.08 · Reseña de libro](../classes/12/08/README.md)
 - [11.21 · Periodismo cultural y reseña](../classes/11/21/README.md)
-- [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md)
+- [44.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/44/18/README.md)
 
 ## 👥 Roles relacionados
 

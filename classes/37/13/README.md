@@ -1,406 +1,390 @@
 <div align="center">
 
-# 📗 Clase 37.13 — Alianzas, coediciones y distribución
+# 📗 Clase 37.13 — Permisos de imágenes, textos y música
 
-**Bloque 37 · La editorial como empresa · clase 13 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 13 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.12](../../37/12/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.14 →](../../37/14/README.md)**
+**[← Clase 37.12](../../37/12/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.14 →](../../37/14/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Llegas a esta clase después de haber descrito el modelo de negocio, planificado un catálogo, calculado costos, precios, punto de equilibrio, caja, anticipos, presupuesto, inventario, obligaciones y vías de financiamiento. Todo eso lo hiciste como si la editorial trabajara sola. Ahora se abre la puerta: muchas cosas se hacen mejor, o solo se pueden hacer, con otro.
+Ya sabes distinguir una obra protegida de una idea, quién puede ser titular, cuánto duran los derechos, qué excepciones existen y cómo una entidad de gestión puede autorizar ciertos usos masivos. Ahora toca el caso cotidiano: quieres meter en tu libro algo que no es tuyo. Un poema al inicio, una fotografía de archivo, el estribillo de una canción, un mapa, una tabla de otro manual. ¿Cómo se pide la autorización y qué hay que guardar?
 
-Traes también lo visto sobre derechos y contratos, sobre las funciones de una casa editorial y sobre la traducción y los mercados de distintos territorios. No necesitas ser jurista. Necesitas saber qué preguntas responder antes de que un abogado convierta tus respuestas en un contrato.
+El caso conductor es ficticio. Bruno Salcedo prepara un libro sobre los mercados de su ciudad. Quiere reproducir un poema entero de una autora viva, seis fotografías de un archivo, la letra de un tema musical que se escuchaba en la plaza y una ilustración que un amigo le envió por mensaje. La editorial Puerto Claro, también inventada, le pide que entregue los permisos antes de la maquetación. Bruno descubre que «me dijeron que sí» no alcanza.
 
-El caso es el mismo de todo el bloque: Editorial Arrayán, ficticia, dirigida por Inés Valdés, con Tomás Rey a media jornada en producción y administración. Las cifras están inventadas y se expresan en unidades monetarias (um). En esta clase aparece una segunda casa, también inventada: Ediciones Boldo, de otro país de la misma lengua, con un catálogo de ensayo ambiental. Las dos quieren publicar en castellano un libro escrito originalmente en portugués sobre la recuperación de ríos urbanos.
+Vas a producir dos archivos: `carta-permiso.md`, una solicitud completa y adaptable, y `registro-permisos.md`, una tabla con todos los materiales ajenos de un libro, su titular, su estado y lo que cubre cada autorización.
 
-Producirás un archivo llamado `acuerdo-coedicion.md`: un borrador con costos, territorios, derechos, plazos y responsables, pensado para que un profesional lo revise. No es un contrato válido ni pretende serlo.
+Las leyes y las prácticas varían según el país. Esta clase enseña un método, no es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir una coedición de una licencia, de una coproducción puntual, de un acuerdo de distribución y de un patrocinio institucional.
-2. Identificar qué aporta cada parte de una alianza y qué recibe a cambio, incluido lo que no es dinero.
-3. Repartir costos, ingresos, territorios, formatos y lenguas sin superposiciones ni vacíos.
-4. Asignar quién decide cada asunto editorial, comercial y de producción, y qué pasa cuando no hay acuerdo.
-5. Leer las condiciones de un acuerdo de distribución (modalidad de venta, comisión, devoluciones, liquidación, exclusividad) y calcular su efecto sobre el margen.
-6. Evaluar si una alianza mejora el riesgo o solo lo disfraza.
-7. Redactar un borrador de acuerdo de coedición con cláusulas verificables y una salida prevista.
+1. Inventariar los materiales ajenos de un libro y decidir cuáles necesitan permiso.
+2. Rastrear al titular de un texto, una imagen o una música y documentar la búsqueda.
+3. Redactar una solicitud que defina uso, formatos, territorio, idioma, tirada y plazo.
+4. Leer una respuesta y detectar lo que no autoriza.
+5. Diferenciar el permiso del titular de los derechos sobre lo que aparece dentro de la obra.
+6. Negociar precio, crédito y alcance sin prometer lo que no puedes cumplir.
+7. Mantener un registro que permita probar, renovar o retirar materiales.
 
 ## Por qué importa
 
-El libro sobre los ríos le gusta mucho a Inés, pero tiene un problema de cuentas. Traducirlo, corregirlo y prepararlo cuesta, en sus estimaciones, 6.000 um antes de imprimir un solo ejemplar. En su país espera vender unos 700 ejemplares. Con un margen por ejemplar cercano a 4 um, el título apenas alcanzaría 2.800 um de contribución. Sola, la casa no puede sostenerlo sin apoyo externo.
+El material ajeno es una de las fuentes más frecuentes de problemas al publicar, y es evitable. Un permiso corto aparece tarde: cuando quieres sacar el ebook, traducir el libro o reimprimir con otra tirada. Un permiso mal pedido obliga a volver a negociar con alguien que ya sabe que dependes de él. Y un material que nunca tuvo permiso puede obligar a retirar ejemplares ya impresos, con costo y daño de reputación.
 
-Ediciones Boldo está en la misma situación en su país. Si las dos comparten la traducción y la preparación, cada una carga unas 3.000 um y el proyecto pasa a ser viable para ambas. El libro que ninguna podía hacer se puede hacer entre dos.
-
-Esa es la promesa. El problema es lo que queda sin decir. ¿De quién es la traducción? ¿Puede Boldo vender en el país de Arrayán por internet? Si una casa quiere cambiar el título, ¿la otra está obligada? ¿Quién paga si el traductor entrega tarde? Una alianza sin respuestas escritas no reparte el riesgo: lo posterga hasta el momento en que ya hay dinero gastado.
+El permiso tiene además una función editorial. Obliga a decidir temprano qué materiales son imprescindibles. Muchas veces la búsqueda revela que una foto propia o un fragmento breve con comentario sirven mejor que la pieza prestada.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Coedición | Dos partes comparten un libro y sus costos o ventas | Hace viables proyectos que una sola casa no sostiene |
-| Territorios y formatos | Cada parte recibe un ámbito delimitado de venta | Evita competir entre socios y vender lo que no se tiene |
-| Decisiones | Se define quién aprueba cada asunto | Sin ello, cada desacuerdo detiene la producción |
-| Distribución | Un tercero coloca y cobra el libro | Cambia el margen, los plazos de caja y las devoluciones |
-| Liquidaciones | Rendición periódica de ventas y gastos | Convierte la confianza en datos comprobables |
-| Salida | Reglas para terminar la alianza | Protege el libro cuando la relación cambia |
+| Inventario | Una fila por material, desde el manuscrito | Nada entra sin decisión |
+| Titular | Quien puede autorizar no siempre es quien creó | Pedir a la persona equivocada no autoriza nada |
+| Alcance | Uso, formato, territorio, idioma, plazo | Lo que no se concede queda fuera |
+| Constancia | Documento escrito y archivado | Sin prueba, el permiso es una esperanza |
+| Capas | Foto, obra retratada y personas tienen derechos distintos | Un permiso no resuelve los demás |
+| Vigilancia | Fechas y condiciones se revisan en cada edición | Los permisos vencen |
 
 ## La idea, paso a paso
 
-### Por qué una editorial se alía
+### Primero, qué es un permiso
 
-Empieza por la causa, no por la forma. Una casa se une a otra cuando le falta algo que no puede o no quiere construir sola. Ese algo suele pertenecer a una de cinco familias.
+Un **permiso** (o autorización) es el consentimiento del titular para que hagas un uso concreto de su obra bajo condiciones concretas. No te transfiere la obra ni te convierte en titular. Suele ser una licencia no exclusiva y limitada: te dejan reproducir el poema en este libro, no reproducirlo donde quieras.
 
-Falta **dinero**: el proyecto exige una inversión que no cabe en la caja. Falta **alcance**: la editorial no llega a un territorio, un tipo de librería o un público. Falta **conocimiento**: no sabe producir un libro ilustrado, traducir una lengua o manejar una plataforma. Faltan **derechos**: el texto, las imágenes o el archivo los controla otro. Falta **legitimidad**: un tema especializado necesita el respaldo de una universidad, un museo o una organización reconocida.
+La ley puede exigir que la autorización sea expresa y precise detalles. En Chile, el artículo 19 de la Ley 17.336 dispone que nadie puede usar públicamente una obra del dominio privado sin autorización expresa del titular. El artículo 20 pide que la autorización precise los derechos concedidos, el plazo, la remuneración y su forma de pago, el número de ejemplares (o si son ilimitados), el territorio y las demás limitaciones. Otros países tienen sus propias reglas. El principio práctico es universal: lo que no queda dicho, no lo des por concedido.
 
-Nombrar la carencia te obliga a preguntar si la alianza de verdad la resuelve. Si lo que te falta es público, compartir gastos de traducción con una casa que tampoco tiene público no arregla nada. Si lo que falta es caja en este trimestre, una coedición cuyas ventas se liquidan dentro de un año tampoco, salvo que el socio ponga dinero al principio.
+De aquí se sigue una consecuencia: un «sí, claro, úsala» por mensaje no te dice ni para qué, ni dónde, ni hasta cuándo. Puede servir como prueba de buena voluntad, pero no como base segura para una edición comercial.
 
-**Ejemplo.** Arrayán tiene relación con lectores de la región, pero ningún canal fuera de su país. Boldo tiene ese canal en el suyo. La carencia de Arrayán con el libro de los ríos es doble: dinero y alcance fuera de casa. La coedición resuelve ambas, la primera al dividir la traducción y la segunda al asignar a Boldo su propio mercado.
+### El inventario: buscar antes de pedir
 
-**Contraejemplo.** Inés propone coeditar un poemario local con una universidad que no lo va a distribuir ni a usar en clases y que solo quiere su logotipo en la portada. Si la universidad no aporta dinero, trabajo ni lectores, no es una coedición: es un patrocinio sin contraprestación, o ni siquiera eso.
+Antes de escribir a nadie, recorre el manuscrito página por página y anota todo lo que no hiciste tú: epígrafes, citas largas, poemas, letras de canciones, fotografías, ilustraciones, mapas, gráficos, tablas, capturas de pantalla, correos ajenos, entrevistas, logotipos, obras fotografiadas, fuentes tipográficas e incluso la imagen de la portada.
 
-### Tres formas que se confunden
+Los olvidos más habituales son pequeños: un epígrafe de dos versos, una captura de una aplicación, el plano de un barrio tomado de una web, la foto que mandó un familiar. Por eso el inventario conviene hacerlo desde el primer borrador y no en la corrección final.
 
-En la conversación diaria se llama «coedición» a casi cualquier acuerdo entre dos organizaciones. Conviene separar al menos tres, porque cada una reparte el dinero y el riesgo de otra manera.
+En cada fila escribe qué es, dónde está, de dónde salió, quién lo creó según lo que sabes y qué parte usas. El último dato importa: no es lo mismo un verso que el poema entero.
 
-![Comparación entre licencia, coedición y acuerdo de distribución según quién aporta dinero, quién decide y quién cobra al público](../../../assets/diagramas/clases/37-13-1.svg)
+### ¿Hace falta permiso?
 
-La figura muestra la diferencia central: en la **licencia** la otra casa paga por un permiso y luego corre con su propio libro; en la **coedición** ambas ponen recursos en un proyecto común; en la **distribución** el editor no cambia, solo cambia quién lleva el libro al punto de venta. La conclusión es que las preguntas que debes hacer dependen de la forma. La figura deja de valer con los acuerdos mixtos, que son frecuentes: una coedición en la que además una de las partes distribuye el libro de la otra combina dos columnas, y hay que responder las preguntas de ambas.
+Para cada fila recorre cuatro salidas, en orden.
 
-Una **licencia** es un permiso delimitado para explotar una obra: un territorio, una lengua, un formato, un plazo. Quien la concede recibe normalmente un anticipo y un porcentaje de ventas. No decide la cubierta ni la tirada del otro, salvo que se reserve aprobaciones. Es la forma más simple y, a menudo, la menos riesgosa para quien concede.
+**Dominio público.** Si el autor murió hace tiempo suficiente según la ley del país donde publicas, los derechos patrimoniales pueden haber vencido. Recuerda lo visto en Plazos de protección y dominio público: la traducción, la edición anotada, la restauración o la fotografía de la obra pueden tener derechos propios.
 
-Una **coedición** es un proyecto conjunto. Puede tomar la forma de una edición común, con un solo libro y los dos sellos, o de ediciones paralelas, con archivos compartidos y cada casa imprimiendo la suya. En ambas hay costos comunes que se reparten y decisiones que se toman entre dos.
+**Licencia abierta.** Si el material se publica con una licencia como las de Creative Commons, el permiso ya está dado bajo sus condiciones: atribución, a veces no comercial, a veces sin obras derivadas, a veces compartir igual. Lee la licencia concreta y guarda la página donde la viste con la fecha. No confundas «está en internet» con «tiene licencia abierta».
 
-Un **acuerdo de distribución** encarga a un tercero la venta a librerías u otros canales. El distribuidor no suele poner dinero en la producción ni decidir el contenido. A cambio de su trabajo retiene un porcentaje o una comisión y fija condiciones de entrega, devolución y pago.
+**Excepción.** La cita y otros límites permiten ciertos usos sin autorización, con condiciones. En Chile, el artículo 71 B admite fragmentos breves de una obra lícitamente divulgada, a título de cita o con fines de crítica, ilustración, enseñanza o investigación, mencionando fuente, título y autor. No hay un número mágico de palabras, y un poema entero o una canción difícilmente son un fragmento breve.
 
-Hay además figuras cercanas. La **coproducción** se usa a menudo para acuerdos de imprenta compartida: dos o más editores imprimen juntos para abaratar el costo por ejemplar, cada uno con su texto y sus ventas. El **patrocinio** es dinero a cambio de visibilidad. El **convenio institucional** puede ser cualquiera de las anteriores con una entidad que tiene reglas propias de contratación, plazos y rendición.
+**Autorización.** Si ninguna de las tres anteriores aplica con seguridad, pide permiso.
 
-### El camino de la idea al acuerdo
+Anota la salida elegida con su razón. «Creo que es libre» no es una razón; «autor fallecido en tal año, plazo del país consultado en tal fuente» sí.
 
-Antes de entrar en cada cláusula conviene ver el recorrido completo, para que no empieces por el final.
+### Localizar al titular
 
-![Secuencia de seis pasos para pasar de un interés compartido a un acuerdo de coedición revisado por un profesional](../../../assets/diagramas/clases/37-13-2.svg)
+El creador no siempre es quien puede autorizar. Un poema puede estar cedido a una editorial para la reproducción en antologías. Una fotografía hecha por encargo puede pertenecer a quien la encargó: en Chile, el artículo 34 de la Ley 17.336 atribuye el derecho sobre fotografías realizadas por contrato a quien las encargó, con la salvedad que la misma norma indica. Un autor fallecido puede tener varios herederos.
 
-La secuencia va de lo que puedes compartir a lo que se firma. Se ve que los derechos van primero y la revisión profesional al final, cuando las decisiones de negocio ya están tomadas; el abogado mejora y corrige, pero no puede decidir por ti qué quieres repartir. La figura deja de valer si aparece un problema grave a mitad de camino: entonces se vuelve al primer paso, y en asuntos delicados conviene consultar antes de avanzar, no al final. En los apartados siguientes recorrerás cada paso.
+Sigue la pista en este orden: créditos de la publicación donde viste la obra; la editorial y su área de derechos; el sitio del autor; agencias literarias o de imagen; archivos y bibliotecas que la custodian; entidades de gestión colectiva; registros públicos. En cada paso, anota a quién preguntaste, cuándo y qué respondió.
 
-### El punto de partida: qué derechos tienes
+Cuando no aparece nadie, tienes una **obra huérfana** en sentido práctico: hay derechos, pero no encuentras al titular. Algunos países tienen procedimientos específicos y otros no. En la mayoría de los casos, no encontrar al titular no te autoriza. Documentar la búsqueda reduce la apariencia de descuido, pero no elimina el riesgo. La salida más segura suele ser sustituir el material.
 
-Antes de ofrecer algo a un socio, verifica que es tuyo o que puedes compartirlo. La edición de una obra ajena se apoya en un contrato con el titular de los derechos, y ese contrato delimita lo que puedes hacer. Si Arrayán adquirió el permiso para publicar en castellano solo en su país, no puede incluir a Boldo en el proyecto como si fuera dueña de la lengua entera.
+### Textos, tablas y gráficos ajenos
 
-En el libro de los ríos hay varias capas. Está la obra original, cuyo titular es el autor o su editorial de origen. Está la traducción, que es una creación protegida distinta y cuyo titular depende de lo pactado con quien traduce. Están las fotografías, quizá de tres fotógrafos. Está el diseño. Cada capa puede tener un dueño y un permiso diferentes.
+Las fotografías llaman la atención, pero muchos problemas vienen de materiales que parecen «información». Una tabla copiada de un manual tiene dos partes: los datos, que como tales no son protegibles, y la selección y disposición, que pueden serlo cuando reflejan una elección original. Puedes usar los datos de origen y construir tu propia tabla, con otra organización y citando de dónde salieron. No puedes copiar la tabla tal cual y suponer que «son solo números».
 
-El Convenio de Berna establece un marco internacional para la protección de las obras literarias y artísticas, y muchos países lo han incorporado. Ese marco no dice quién tiene los derechos de tu libro concreto ni qué puede hacer cada socio: eso depende de los contratos y de la ley aplicable. Nada de lo que escribas en esta clase es asesoría legal.
+Los gráficos funcionan igual. Redibujar un diagrama ajeno cambiando colores no crea una obra nueva si conservas la composición y las soluciones expresivas. Redibujar a partir de los datos, con decisiones propias, sí se aleja. Cuando dudes, pregunta qué se perdería si quitaras tu trabajo y quedara el ajeno: si queda lo esencial de su presentación, pide permiso.
 
-**Decisión.** Antes de negociar, haz una tabla con cada elemento del libro, quién lo creó, quién tiene los derechos, qué permiso tienes y si ese permiso permite compartirlo. Si una casilla queda en blanco, es la primera tarea.
+Las citas largas merecen una columna especial. Una cita que sostiene un argumento y va acompañada de comentario real tiene más posibilidades de encajar en la excepción que una cita usada como adorno o como sustituto de tu explicación. Un epígrafe es un buen ejemplo de uso decorativo: suele no comentar nada. No asumas que la brevedad lo vuelve libre; evalúa la obra completa de la que sale, porque dos líneas de un poema de cuatro son la mitad del poema.
 
-**Consecuencia.** Muchas coediciones se frenan no por el dinero sino porque una foto solo tenía permiso para un país. Descubrirlo antes cuesta un correo. Descubrirlo con los libros impresos puede costar la tirada.
+Las capturas de pantalla de redes, aplicaciones y sitios web también son ajenas. Pueden contener textos de usuarios, fotos, logotipos y datos personales, además de las condiciones de la plataforma. Antes de incluir una, pregunta si la necesitas, si puedes describirla con tus palabras o reconstruir el ejemplo con datos ficticios, y si el resto del material de la captura está cubierto.
 
-### Qué aporta cada parte
+Las tipografías y los elementos de diseño se licencian también. La licencia de una fuente puede permitir el uso impreso y no la incrustación en un ebook, o limitar el número de equipos. Si la maquetadora usa una fuente para la portada, anótala en el registro con su licencia.
 
-Una alianza es un intercambio. Escríbelo así: cada parte pone algo y cada parte recibe algo. Los aportes pueden ser dinero, trabajo, derechos, relaciones, infraestructura o reputación, y conviene nombrarlos aunque no tengan precio.
+### Las capas de una imagen
 
-Un reparto de «mitad y mitad» suena justo, pero solo lo es si los aportes son comparables. Si Arrayán consigue la licencia, coordina al traductor, corrige y prepara los archivos, y Boldo paga la mitad de la factura de traducción, los aportes no son iguales. Puedes igualarlos de dos maneras: asignando un valor al trabajo propio, o repartiendo de otra forma los costos externos o los ingresos.
+Una fotografía parece una sola cosa. No lo es.
 
-**Ejemplo numérico hipotético.** Los costos comunes son traducción 3.600 um, corrección 900 um, derechos de fotografías 700 um y maqueta 800 um: 6.000 um en total. Arrayán además hará la coordinación, que ambas valoran en 1.000 um. El proyecto vale entonces 7.000 um en aportes. Si cada parte debe aportar 3.500 um, Arrayán pone su coordinación de 1.000 um y 2.500 um en facturas, y Boldo paga las 3.500 um restantes de facturas.
+![Cuatro capas de derechos que pueden superponerse en una fotografía: la foto, la obra fotografiada, la persona retratada y las condiciones del archivo](../../../assets/diagramas/clases/37-13-2.svg)
 
-**Contraejemplo.** Las partes escriben «los costos se repartirán por mitades» y no definen qué es un costo. A los tres meses Arrayán factura viajes para presentar el proyecto en una feria, y Boldo sostiene que no eran del libro. Ninguna miente. El acuerdo no tenía una lista.
+La figura muestra que un mismo archivo puede tener cuatro capas de condiciones. Sostiene una regla: cada capa puede necesitar su propio permiso o su propia base, y uno no resuelve el otro. Deja de valer como lista cerrada: también puede haber marcas visibles, bienes protegidos, restricciones de un museo o reglas sobre menores.
 
-Por eso el borrador debe llevar un presupuesto de costos comunes con partidas, montos estimados, quién contrata, quién paga y qué ocurre si el costo real supera lo previsto. Una regla útil es fijar un margen de desviación que puede gastar quien coordina sin consultar, y por encima de él pedir aprobación escrita de la otra parte.
+Piensa en la foto de un mural en un mercado. El fotógrafo autoriza su imagen. El muralista tiene derechos sobre el mural. Si aparece una vendedora reconocible, está su imagen. Y si la foto la sacó Bruno en un recinto privado, puede haber condiciones del lugar. Las excepciones sobre obras situadas en espacios públicos existen en algunos países y en otros no; no las supongas.
 
-### Territorios, lenguas y formatos
+### Los bancos de imágenes y los archivos
 
-El reparto comercial responde a tres preguntas: dónde, en qué lengua y en qué formato. Cada combinación debe tener un solo responsable o una regla clara de convivencia.
+Cuando compras una imagen en un banco o la descargas de un archivo, no compras la obra: aceptas una licencia. Lee las condiciones reales. Algunas permiten uso editorial pero no publicitario, limitan la tirada, excluyen la portada o la venta de productos, o exigen un crédito exacto. Las imágenes de «uso editorial» de personas reconocibles suelen no servir para publicidad.
 
-Los **territorios exclusivos** asignan a cada parte un conjunto de países. Arrayán vende en el suyo, Boldo en el suyo. Quedan por decidir los demás países de la misma lengua: pueden repartirse, declararse de venta no exclusiva o reservarse para una negociación posterior. Lo que no puedes hacer es omitirlos.
+Guarda el comprobante de compra, la licencia vigente en esa fecha y el identificador del archivo. Si el banco cambia sus términos, tu prueba es la versión que aceptaste.
 
-La venta por internet complica el mapa. Un lector de un país puede comprar en una tienda que opera desde otro. Define qué significa vender en un territorio: el lugar de la tienda, la dirección de entrega, la moneda o la campaña dirigida. Elige un criterio que puedas verificar. La dirección de entrega suele ser comprobable; la intención de una campaña, menos.
+«Gratuita» no es lo mismo que «libre para cualquier uso». Una plataforma puede ofrecer imágenes gratis que no permiten venta comercial o que no garantizan que las personas retratadas consintieron.
 
-El **formato** se reparte aparte. El libro impreso puede estar por territorios y el electrónico, en cambio, asignado a una sola casa para evitar dos archivos distintos del mismo libro compitiendo en la misma plataforma. El audiolibro puede quedar fuera, con derecho de preferencia para quien quiera producirlo después.
+### Música y letras
 
-La **lengua** parece obvia en este caso, pero no siempre lo es: si la obra original es portuguesa, el acuerdo sobre la traducción al castellano no alcanza otras lenguas. Si Boldo quiere vender a una tercera editorial el derecho de una edición en lengua regional, ¿puede? Dilo.
+La música superpone varias capas: la composición, la letra, la interpretación grabada y el fonograma, que pueden pertenecer a personas distintas. En un libro impreso, reproducir la letra afecta a quienes controlan la letra, con frecuencia una editorial musical, no al cantante ni a la discográfica. En un audiolibro que incluya un fragmento sonoro habrá que mirar además la grabación.
 
-**Límite.** La distribución de territorios puede estar condicionada por normas de competencia o por reglas de precio del libro que cambian entre países. Lo que un borrador declare debe revisarlo quien conozca la ley aplicable.
+Las letras de canciones son material de riesgo alto: muchas son cortas, y citar dos versos ya puede ser una porción sustancial de la obra. No asumas que la cita los ampara. Las entidades de música gestionan ciertos usos, pero no todas autorizan reproducción en libros; pregunta.
 
-### Quién decide qué
+### Titulares múltiples y coautorías
 
-La mayoría de los conflictos de una coedición no son de dinero, sino de decisiones. Escribe una matriz con los asuntos y quién tiene la última palabra en cada uno.
+Cuando una obra tiene varios autores, una sola respuesta puede no bastar. Según el país, para ciertas obras en colaboración puede autorizar cualquiera de los coautores o hace falta el consentimiento de todos. No adivines: pregunta quién está autorizado a licenciar y pide que lo diga por escrito. Si quien responde declara que representa a los demás, pide el documento que lo acredite o, al menos, la confirmación de los otros.
 
-| Asunto | Quién propone | Quién aprueba | Plazo de respuesta |
-| --- | --- | --- | --- |
-| Elección de quien traduce | Arrayán | Ambas | 10 días |
-| Texto final corregido | Arrayán | Ambas | 15 días |
-| Título en cada mercado | Cada casa | Cada casa | Sin límite común |
-| Cubierta | Cada casa | Cada casa, con logotipo de ambas | 10 días |
-| Precio de venta | Cada casa | Cada casa | No aplica |
-| Reimpresión | La casa que la necesita | Ella misma, avisando | Aviso previo |
+En los libros ilustrados conviene separar texto e imagen: cada uno puede pertenecer a alguien distinto. Y en antologías o compilaciones, la editorial que publicó la compilación puede no controlar las piezas sueltas. El permiso de la antología no es el permiso de cada cuento.
 
-Observa dos cosas. Primero, algunas decisiones se toman juntas y otras cada una en su mercado. Obligar a consensuar el precio o la cubierta alarga el proyecto sin mejorar el libro. Segundo, cada aprobación tiene plazo. Sin plazo, el silencio de una parte detiene todo. Puedes pactar que, si no hay respuesta en el plazo, la propuesta se entiende aprobada, pero solo para asuntos de bajo riesgo. Para el texto final conviene exigir una respuesta expresa.
+Con los herederos, la situación puede ser lenta. Puede haber varios, algunos sin contacto, y una persona que actúa como gestora de la herencia. Anota quién firma y en qué calidad. Con una agencia literaria, confirma que representa ese derecho y territorio: una agencia puede llevar la traducción y no la reproducción en antologías.
 
-Para los desacuerdos, prevé una escalera: primero conversan las dos personas responsables, después las direcciones, y si no hay acuerdo en un plazo se aplica una regla definida, como que decide quien coordina en asuntos de producción y que ninguna puede imponer a la otra cambios en su mercado.
+### Definir el uso: el corazón de la carta
 
-### El calendario compartido
+Una solicitud que dice «quisiera usar su poema en mi libro» obliga al titular a adivinar. Responderá con condiciones máximas o no responderá. Describe el uso con precisión.
 
-Una coedición añade dependencias. La traducción de una casa sostiene la maqueta de la otra. Las dos deberían imprimir en fechas que no perjudiquen la primera que salga.
+- **Material:** título, autor, extensión usada, página de origen.
+- **Obra que lo incorpora:** título provisional, autoría, editorial, género, sinopsis breve.
+- **Formatos:** tapa blanda, tapa dura, ebook, audiolibro, impresión bajo demanda.
+- **Tirada:** cantidad estimada de la primera impresión y si habrá reimpresiones.
+- **Territorio e idioma:** dónde se venderá y en qué lenguas.
+- **Plazo:** por cuántos años o por la vida de la edición.
+- **Lugar en el libro:** epígrafe, cuerpo, portada o publicidad.
+- **Crédito propuesto:** la línea exacta que pondrás.
+- **Plazo de respuesta:** una fecha razonable.
 
-Define hitos: firma, entrega del traductor, revisión, corrección, archivos comunes, cierre de cada edición, salida a la venta. Para cada hito, responsable y fecha. Y la regla para los atrasos: cuánto margen hay, quién avisa y qué pasa si se supera. Pacta también si hay una fecha de salida simultánea o si cada casa sale cuando quiera dentro de una ventana. La salida simultánea da fuerza a la promoción común, pero ata a las dos al socio más lento.
+Pide lo que necesitas, no todo por las dudas. Pedir «todos los usos, en todo el mundo, para siempre» encarece y puede provocar una negativa. Pero piensa en el futuro razonable: si prevés ebook, inclúyelo; volver a pedirlo suele costar más.
 
-Este calendario se conecta con la gestión de proyectos y con el flujo de caja. Si Boldo paga su parte contra entrega de la traducción, Arrayán debe poder pagar al traductor antes de recibir ese dinero. La caja de la coordinadora se tensa aunque el proyecto sea viable. Proyecta los pagos y los cobros en la hoja mensual antes de firmar.
+![Secuencia de siete pasos para pedir un permiso: inventariar, verificar si hace falta, localizar al titular, definir el uso, solicitar, negociar y archivar](../../../assets/diagramas/clases/37-13-1.svg)
 
-### Liquidaciones entre socios
+El recorrido de la figura va del inventario al archivo. Se ve que la solicitud es solo el quinto paso: los cuatro anteriores determinan si hace falta y a quién escribir. Sostiene que el problema no empieza en la carta, sino en saber qué se pide. No vale como línea recta: una respuesta puede devolverte a localizar al titular o a redefinir el uso.
 
-Una **liquidación** es el informe periódico que dice cuánto se vendió, cuánto se gastó y cuánto se debe a quién. En una coedición con ediciones paralelas quizá no haya nada que liquidar después de repartir los costos: cada una vende y conserva sus ingresos. En una edición común, con un solo stock, hay que rendir cuentas.
+### Negociar precio y condiciones
 
-Un informe de liquidación útil dice, por periodo: ejemplares entregados, vendidos, devueltos y en existencia; ingresos netos; gastos imputables según la lista pactada; reparto según la fórmula; saldo; y fecha de pago. Debe poder cruzarse con documentos: facturas, informes del distribuidor, inventario.
+El precio de un permiso no tiene tabla universal. Influyen la extensión, la notoriedad de la obra, la tirada, los formatos, el territorio, el lugar en el libro (la portada suele valer más) y el presupuesto de quien pide. Algunos autores autorizan gratis a cambio de crédito y ejemplares; otros cobran una tarifa fija; otros piden una parte de ventas.
 
-Cuidado con la base del porcentaje. «El 30 % de las ventas» puede significar el 30 % del precio de tapa, del precio sin impuestos o del neto que efectivamente cobra la editorial. Las tres cifras difieren mucho. Con un precio de tapa de 14 um y un neto de 8,4 um, el 30 % es 4,2 um o 2,52 um. Escribe la base con un ejemplo numérico dentro del acuerdo.
+Negocia alcance, no solo cifra. Si el precio es alto, puedes reducir formatos, acortar el plazo, bajar la tirada o renunciar a la portada. Si el titular quiere ver la página maquetada, acéptalo cuando el calendario lo permita.
 
-Acordad también el derecho de revisar los libros de la otra parte, con aviso previo, y qué pasa si aparece un error: cómo se ajusta en la siguiente liquidación.
+No ofrezcas lo que no controlas. No prometas que el ebook no se copiará ni que no habrá extractos en redes si tu editorial sí los hace. Y ten autoridad para firmar: si el contrato dice que la editorial gestiona los permisos, no los firmes tú por tu cuenta.
 
-### Qué hace un distribuidor y qué cuesta
+### Cómo estimar y presupuestar el costo
 
-Un **distribuidor** recibe tus libros, los ofrece a librerías y otros puntos de venta, gestiona pedidos, entrega, factura, cobra y administra devoluciones. Algunos hacen además promoción comercial. Las condiciones varían mucho y se deben leer en el contrato concreto.
+El permiso entra en el presupuesto del libro como cualquier otro gasto. Antes de decidir, calcula el total: tarifas, ejemplares de cortesía, envíos, posibles honorarios de agencia y el tiempo de gestión. Con ese número puedes comparar: si el conjunto de permisos se lleva una parte grande del presupuesto de un libro de tirada pequeña, conviene reducir materiales.
 
-Hay tres modalidades que cambian todo. En **consignación**, el libro sale de tu almacén pero sigue siendo tuyo hasta que alguien lo compra: cobras cuando se vende y lo no vendido vuelve. En **venta en firme**, el intermediario compra y no devuelve: cobras antes y con menos incertidumbre, pero suele pedir mayor descuento. En la **venta con derecho a devolución** se factura la entrega, pero parte puede revertirse.
+Haz el cálculo por formato. Una autorización que cuesta una cifra para papel puede pedir otra para ebook. Anota también los costos futuros: una renovación a los cinco años, o una ampliación si la tirada supera lo pactado. Un libro que se reimprime sin mirar el registro puede excederse sin darse cuenta.
 
-El distribuidor retiene un porcentaje sobre el precio, que puede incluir o no el descuento de la librería. Además puede cobrar almacenaje, procesamiento de devoluciones o promoción. Liquida cada cierto periodo y puede retener una parte como reserva para devoluciones futuras. Todo eso afecta el neto y la caja.
+Si pides un permiso gratuito, explica por qué y ofrece algo a cambio que sí esté en tu mano: crédito visible, ejemplares, un enlace en la ficha. No presentes la gratuidad como un favor que merecen; es una petición que pueden rechazar.
 
-**Ejemplo hipotético.** Precio de tapa sin impuestos: 14 um. Descuento total por el canal, incluido el distribuidor: 55 %. Neto: 6,3 um. Si imprimir cuesta 2,2 um y la regalía es 1 um, el margen es 3,1 um. Si el distribuidor cobra aparte 0,30 um por ejemplar devuelto y devuelven el 25 % de lo entregado, por cada 100 entregados hay 25 devoluciones que cuestan 7,5 um y además no generan ingreso. El margen efectivo por ejemplar entregado baja bastante por debajo de 3,1 um.
+### El calendario de los permisos
 
-La **exclusividad** merece atención. Un distribuidor exclusivo para un territorio pide que no vendas a librerías por fuera. Define si la exclusividad alcanza tus ventas directas en ferias y en tu web, porque para Arrayán son parte importante del ingreso. Define también su duración, qué rendimiento mínimo esperas y cómo recuperas el stock si termina la relación.
+Los permisos tienen su propio calendario, más lento que el de la escritura. Algunas editoriales tardan semanas en responder; los herederos, meses. Empieza cuando el material ya sea firme y la estructura esté estable, no en la última semana.
 
-### Alianzas con instituciones
+Fija tres fechas en tu plan: envío, recordatorio y decisión. La fecha de decisión es el día en que, sin respuesta, sustituyes el material. Si la fijas desde el comienzo, la maquetación no se detiene por una carta que nunca llega. Anota la fecha en el registro y respétala.
 
-Universidades, museos, fundaciones, municipios y organizaciones civiles pueden aportar fondos, información, especialistas, sedes para presentar o compradores en volumen. También traen reglas. Algunas solo pueden pagar contra factura y después de la entrega. Otras exigen que ciertas decisiones pasen por un comité. Muchas tienen normas sobre uso de su nombre y logotipo, y reglas de contratación pública que dependen del país.
+Cuando recibas un sí con demora, verifica que la información siga siendo cierta: el calendario de publicación, el número de páginas y el título pueden haber cambiado. Si cambiaron, actualiza la autorización antes de imprimir.
 
-Pregunta desde el primer día quién tiene autoridad para firmar, qué plazo tarda el proceso de aprobación, qué documentos piden, cuándo pagan y quién revisa el contenido. La independencia editorial se pacta: la institución puede verificar datos sobre sí misma, pero no necesariamente reescribir conclusiones. Di expresamente hasta dónde llega su revisión.
+### La revisión final antes de imprimir
 
-**Contraejemplo.** Una fundación financia un libro y pide «revisar antes de publicar» sin más. Cuando el manuscrito critica una política que la fundación apoya, pide suprimir el capítulo. Sin un límite escrito, la editorial queda entre perder el dinero o perder la integridad del libro.
+Antes de cerrar archivos, recorre el libro maquetado y compara cada material ajeno con su fila. Comprueba que la versión usada es la autorizada, que el crédito aparece donde se acordó y con las palabras acordadas, que no se recortó ni recoloreó lo que no podía cambiarse, y que no apareció en la portada algo pedido solo para el interior. Revisa también la contraportada y el material promocional: un fragmento usado en publicidad es un uso distinto.
 
-### Cuándo la alianza disfraza el riesgo
+Pide a otra persona que haga esta revisión. Quien buscó los permisos conoce demasiado la historia y ve lo que espera ver.
 
-Compartir costos reduce tu inversión, pero añade un riesgo nuevo: el del socio. Puede atrasarse, no pagar, cambiar de dirección, cerrar o usar el material fuera de lo pactado. Pregúntate qué perderías si el socio desaparece a mitad del proyecto. Si la respuesta es «todo», la alianza concentró el riesgo en vez de repartirlo.
+### Leer la respuesta
 
-![Matriz de cuatro cuadrantes que cruza complementariedad de los socios con claridad de las reglas para prever el resultado de una alianza](../../../assets/diagramas/clases/37-13-3.svg)
+Un «sí» puede esconder condiciones. Compara la respuesta con tu solicitud punto por punto. ¿Cubre todos los formatos? ¿Qué territorio? ¿Exige un crédito concreto? ¿Pide ejemplares? ¿Caduca? ¿Permite reimpresiones? ¿Impide modificar o recortar?
 
-Los cuatro cuadrantes cruzan dos preguntas: si los socios aportan cosas distintas y si las reglas están escritas. Lo que se ve es que la complementariedad sin reglas no basta y que las reglas sin complementariedad producen un acuerdo ordenado pero sin sentido. La conclusión sirve para descartar pronto. No sirve para elegir entre dos buenos candidatos: ahí pesan el historial de pagos, la capacidad real de vender y la confianza, que la matriz no mide.
+![Comparación de las tres respuestas problemáticas a una solicitud de permiso y qué hacer en cada caso](../../../assets/diagramas/clases/37-13-3.svg)
 
-Para mitigar el riesgo del socio puedes pedir pagos por hitos, mantener en tu poder los archivos fuente hasta que se salden las cuentas, comprobar referencias y empezar con un proyecto pequeño antes de uno grande.
+La comparación recoge las tres respuestas difíciles. Sostiene que ninguna autoriza más de lo que dice, y que el silencio no equivale a consentimiento. Deja de valer en los pocos casos en que una ley o un sistema específico atribuya efectos al silencio; ante la duda, confirma la norma, no la supongas.
 
-### La salida
+Si el permiso llega con un error (por ejemplo, el título mal escrito), pide la corrección. Un documento que identifica otra obra es un documento discutible.
 
-Toda alianza termina. Decide cómo antes de empezar. Prevé al menos: el plazo del acuerdo y si se renueva; las causas de término anticipado, como impago, atraso grave o cese de actividad; qué pasa con el stock no vendido y durante cuánto tiempo puede venderse; quién conserva los archivos y con qué permisos; qué ocurre con las reimpresiones; y cómo se liquida lo pendiente.
+### Créditos, ejemplares y derechos morales
 
-Incluye una cláusula sobre los derechos cuando el libro deje de estar disponible: si una casa no lo tiene a la venta durante un periodo definido, la otra podría pedir ese territorio, siempre que el contrato con el titular original lo permita.
+El permiso no borra los derechos morales del autor donde existen: nombrar al creador y no deformar la obra siguen siendo obligatorios. Acuerda la línea de crédito exacta y colócala donde diga el permiso: al pie, en la página de créditos o en ambas. Si recortas una foto o cambias los colores, pide autorización para el cambio.
 
-La salida no anuncia desconfianza. Protege a las dos partes y también a quien escribió, traduce e ilustra, que necesitan que el libro siga teniendo un responsable identificable.
+Los ejemplares de cortesía parecen un detalle, pero forman parte del precio. Anótalos en el registro y envíalos.
 
-### Alianzas sin papel: canjes, ferias y promoción cruzada
+### El registro de permisos
 
-No todo necesita un contrato extenso. Dos editoriales pueden compartir un puesto en una feria, recomendarse en sus boletines o hacer una presentación conjunta. Aun así conviene escribir en un correo quién paga qué, qué datos de lectores se comparten y con qué consentimiento. Compartir una lista de correos sin permiso de sus destinatarios puede infringir normas de protección de datos, que dependen del país.
+El registro es la memoria del libro. Cada fila tiene: número, material, página, titular, contacto, fecha de solicitud, respuestas, estado (pendiente, concedido, denegado, sustituido), alcance concedido, precio, crédito, caducidad, dónde está el documento y acciones futuras.
 
-El criterio es proporcional: cuanto más dinero, derechos o reputación estén en juego, más formal debe ser el acuerdo. Un puesto de feria compartido se resuelve con una nota; una coedición de miles de unidades monetarias, no.
+La columna de alcance es la que evita sorpresas. Cuando surja un audiolibro, filtras el registro y ves qué materiales ya lo cubren y cuáles no. Guarda junto a cada fila el documento firmado, el correo de aceptación y la licencia vigente, con nombre de archivo coherente.
 
-### La conversación antes del contrato
+Relaciona esto con la Auditoría prepublicación en Autopublicación y plataformas online: antes de subir archivos, cada material ajeno debe tener su fila cerrada. En autopublicación, la persona que sube el libro declara que tiene los derechos, y la plataforma puede pedir pruebas.
 
-Antes de redactar, hay una reunión en la que se descubren los desacuerdos baratos. Conviene llevar preguntas escritas y anotar las respuestas delante de la otra parte. ¿Qué esperas obtener de este libro? ¿Cuántos ejemplares crees que venderás y en qué te basas? ¿Quién hará el trabajo en tu casa y cuántas horas tiene disponibles? ¿Cuándo pagas a tus proveedores y cuándo cobras de tus canales? ¿Qué harías si las ventas fueran la mitad de lo esperado?
+### Cuando el material incluye datos o personas
 
-La última pregunta es la más reveladora. Una casa que responde «no va a pasar» no ha pensado en la salida. Una casa que responde «liquidaríamos en ferias después del primer año y no pediríamos reimpresión» ya tiene un plan, y ese plan se puede escribir en el acuerdo.
+Una entrevista transcrita tiene dos aspectos: la expresión de quien habla y su privacidad. Un correo ajeno puede estar protegido y además revelar datos personales. Una foto de niños exige cuidado especial con el consentimiento. Volverás a esto en Protección de datos de autores y lectores y en Derecho a la información, difamación y privacidad. Aquí anota solo que un permiso de autor no es un consentimiento sobre la persona retratada.
 
-Termina la reunión con una nota de una página que ambas confirmen: interés, aportes preliminares, asuntos pendientes y fecha para decidir si se sigue. Esa nota no es el acuerdo y debe decirlo. Evita que dos personas salgan de la misma conversación con dos proyectos distintos en la cabeza.
+### Qué hacer con lo que no puedes autorizar
 
-**Contraejemplo.** Las dos editoras se entusiasman en una feria, se estrechan la mano y cada una empieza a gestionar por su cuenta. Boldo contrata a un traductor de su confianza mientras Arrayán ya había comprometido a otro. Alguien tiene que cancelar un encargo y pagar por ello, y todavía no existe nada escrito sobre quién.
+Cuando un material no se resuelve, hay salidas honestas: sustituirlo por uno propio, encargar una ilustración original con cesión escrita, usar un fragmento amparado por cita con comentario real, buscar una obra en dominio público verificada, o eliminarlo y describirlo con tus palabras. La peor salida es publicarlo «mientras contestan».
 
 ## Ejemplo guiado
 
-Este caso es ficticio y todas las cifras son hipotéticas.
+### Caso: el libro de los mercados de Bruno
 
-### Paso 1: la propuesta inicial
+Todo es ficticio. Bruno inventaría: el poema «Puestos al alba» de Ida Roldán, seis fotos del archivo municipal de Cerro Alto (ciudad inventada), cuatro versos de la canción «Plaza de enero» y la ilustración de su amigo Darío.
 
-Boldo escribe: «Hagamos juntas el libro de los ríos, mitad y mitad, y cada una vende en lo suyo». Inés responde que le interesa y que antes de decir «sí» quiere ordenar seis asuntos: derechos, costos, territorios, decisiones, calendario y salida.
+**Poema.** Autora viva, obra completa: necesita autorización. Bruno encuentra que los derechos de reproducción en antologías los gestiona su editorial. Le escribe a ella, no a la autora.
 
-### Paso 2: derechos
+**Fotos.** El archivo entrega un formulario. Dos fotos son de fotógrafo anónimo y antiguas; el archivo declara que no puede garantizar derechos. Bruno decide no asumir: usa las cuatro con titular claro y sustituye las dos.
 
-Inés arma la tabla. La obra original la controla una editorial portuguesa, que acepta licenciar la traducción al castellano para los dos países a dos licenciatarias, con un contrato separado para cada una o uno conjunto. La traducción la encargará Arrayán; acuerda con la traductora una cesión de uso para las dos casas por el mismo plazo de la licencia. Las fotografías pertenecen a dos autores que autorizan la edición impresa en ambos países, pero no el formato electrónico. Esa limitación queda anotada: no habrá ebook con fotos sin nuevo permiso.
+**Canción.** Decide no reproducir los versos. Describe la escena y nombra el título y los autores. El título solo, para identificar una canción, es un uso distinto de copiar la letra.
 
-### Paso 3: costos
+**Ilustración.** Darío la envió por mensaje. Bruno le pide una autorización escrita.
 
-| Partida | Monto estimado (um) | Contrata | Paga |
-| --- | --- | --- | --- |
-| Traducción | 3.600 | Arrayán | Boldo 2.400, Arrayán 1.200 |
-| Corrección | 900 | Arrayán | Arrayán |
-| Fotografías | 700 | Arrayán | Boldo |
-| Maqueta común | 800 | Boldo | Boldo |
-| Coordinación | 1.000 (valorada) | Arrayán | Aporte en trabajo |
+**La carta antes.** «Hola, ¿puedo usar tu poema en mi libro? Es sobre mercados y me encanta. Gracias».
 
-Las facturas suman 6.000 um. Boldo paga 2.400 + 700 + 800, es decir 3.900 um. Arrayán paga 1.200 + 900, es decir 2.100 um, más 1.000 um de coordinación: 3.100 um. No es exactamente mitad y mitad. Inés lo muestra y propone que Boldo reciba la diferencia en una compensación: Arrayán pagará 400 um más de la traducción. Quedan 3.500 um cada una. La tabla se rehace con ese ajuste y ambas la aprueban.
+**La carta después** (texto de muestra, ficticio):
 
-### Paso 4: territorios y formatos
+> Estimada editorial Marea Baja: preparo el libro provisional Puestos y voces, de Bruno Salcedo, que publicará Puerto Claro. Solicito autorización no exclusiva para reproducir completo el poema «Puestos al alba» de Ida Roldán (24 versos) como apertura del capítulo tres.
+>
+> Uso: tapa blanda y ebook; primera tirada estimada de 800 ejemplares y reimpresiones de la misma edición; venta en Chile y en línea para hispanohablantes; idioma original; plazo de cinco años desde la publicación. No se usará en portada ni publicidad.
+>
+> Crédito propuesto: «Puestos al alba», de Ida Roldán. Reproducido con autorización de Marea Baja. ¿Qué condiciones y tarifa proponen? Agradecería respuesta antes del 15 del mes próximo.
 
-Impreso: cada casa en su país, exclusivo. Resto de países de lengua castellana: Boldo, no exclusivo para ventas por internet con entrega en esos países. Electrónico: queda fuera hasta obtener permiso de fotos. Ferias internacionales: cada una puede vender en mano en las ferias donde tenga puesto, hasta 30 ejemplares por feria.
+La segunda versión permite contestar sin ida y vuelta. Si la editorial responde con un precio por el plazo de tres años y sin ebook, Bruno no escribe «aceptado» y sigue: compara, calcula, negocia o ajusta su plan.
 
-### Paso 5: decisiones y calendario
+**El permiso de Darío** (ficticio):
 
-Texto final aprobado por ambas en 15 días. Cubiertas propias. Si la traducción se atrasa más de 30 días, Arrayán propone fecha nueva y Boldo puede aceptarla o pedir reembolso de su parte no gastada. Salida: ventana de cuatro meses desde los archivos cerrados.
+> Autorizo a Bruno Salcedo y a la editorial Puerto Claro a reproducir y distribuir mi ilustración «Toldo azul» en el libro Puestos y voces, en papel y ebook, sin límite de tirada de esa edición, en todos los territorios donde se venda, por diez años. Puede ajustarse el tamaño, no el color ni el encuadre. Crédito: ilustración de Darío Muñoz. Sin remuneración económica; recibiré tres ejemplares.
 
-### Paso 6: antes y después
+La fila del registro de la ilustración pasa de «me la mandó» a concedido, con documento, alcance, crédito, ejemplares y caducidad.
 
-**Antes** (correo de Boldo): «Mitad y mitad, cada una en lo suyo».
+### Segundo caso: la foto que parecía libre
 
-**Después** (cláusula del borrador): «Los costos comunes enumerados en el anexo A, estimados en 7.000 um incluida la coordinación valorada en 1.000 um, se aportarán en partes iguales. Cualquier desviación superior al 10 % de una partida requiere aprobación escrita de ambas partes antes del gasto. Cada parte conserva los ingresos de su territorio y no liquida ventas a la otra».
+Este caso es ficticio. Gabriela Peña quiere usar en la portada de su libro de jardinería una imagen de un patio con un mosaico y una niña regando. La descargó de un sitio que anuncia «imágenes gratis».
 
-La primera frase es amable y no resuelve nada. La segunda se puede verificar.
+Antes de cualquier diseño, recorre las capas. El sitio: sus términos permiten uso personal y editorial en el interior, pero excluyen el uso comercial en portadas (términos inventados para el ejemplo). El fotógrafo: el sitio no identifica de forma fiable quién hizo la imagen. El mosaico: parece una obra artística reciente y no hay ninguna información sobre su autor. La niña: se reconoce su cara y no hay constancia del consentimiento de sus responsables.
 
-### Paso 7: el riesgo del socio
+Gabriela reescribe su decisión. **Antes:** «Es gratis, la pongo en la portada». **Después:** «No uso la imagen. La portada exige uso comercial, que los términos excluyen, y además tiene dos capas sin resolver: la obra fotografiada y una menor identificable. Encargo una ilustración original a partir de mi propio boceto, con cesión escrita para portada, ebook y promoción».
 
-Inés pregunta qué pasa si Boldo no paga su parte de la traducción. El borrador fija dos pagos: 50 % al aceptar el acuerdo y 50 % al recibir la traducción corregida. Si Boldo incumple el segundo pago, Arrayán conserva la traducción y puede publicar sola; Boldo pierde su territorio. Tomás revisa la caja: necesita adelantar 1.800 um entre la firma y el primer cobro. La cifra entra en el flujo mensual y no produce un mes negativo, porque el adelanto cae después de la temporada de ferias.
+El encargo incluye su propio permiso: la ilustradora, Valeria, firma que su obra es original, que no copia la foto y que cede los usos descritos por el plazo pactado, con crédito en la página de créditos. El registro cambia la fila de la foto a «sustituida» y conserva la razón. Si alguien pregunta por qué no se usó, hay una respuesta, y si más adelante otra persona del equipo encuentra la misma imagen, no repetirá el error.
 
-### Segundo caso breve: una propuesta que no conviene
-
-Una distribuidora ofrece a Arrayán exclusividad por tres años, con comisión atractiva, a cambio de que también las ventas en la web propia pasen por ella. Inés calcula que la venta directa representa una parte importante de su margen. Si la cede, ganaría algunas librerías, pero perdería el canal que hoy le paga primero y le permite conocer a sus lectores. Contraoferta: exclusividad en librerías por dieciocho meses, ventas directas excluidas, revisión de resultados al año. La distribuidora acepta la exclusión y pide dos años. Inés acepta dos años con una cláusula de salida si las ventas en librerías no alcanzan un mínimo acordado.
+El caso muestra algo importante: el permiso no es solo para quien pide. También protege al equipo de decidir por el aspecto de un archivo.
 
 ## Práctica
 
-### Taller: de la carencia al borrador
+### Taller: carta y registro
 
-**Materiales.** Tu archivo `modelo-negocio.md`, una hoja de cálculo, el calendario del plan de catálogo y un título que no puedas hacer sola.
+**Materiales:** un manuscrito propio o ficticio con al menos cuatro materiales ajenos, una hoja de cálculo y acceso a las páginas de los titulares. **Tiempo:** tres horas.
 
-**Tiempo.** Unos 100 minutos.
+1. (30 minutos) Inventaría cada material, con página y procedencia.
+2. (30 minutos) Aplica las cuatro salidas y escribe la razón.
+3. (40 minutos) Localiza al titular de dos materiales y documenta la búsqueda con fecha.
+4. (30 minutos) Define formatos, tirada, territorio, idioma y plazo según tu plan real de publicación.
+5. (30 minutos) Redacta la carta con todos los campos y un plazo de respuesta.
+6. (20 minutos) Completa el registro, incluyendo una respuesta simulada corta (por ejemplo, sin ebook) y la acción que tomas.
 
-1. **Nombra la carencia (10 min).** Di qué te falta: dinero, alcance, conocimiento, derechos o legitimidad. Explica por qué un socio la resuelve.
-2. **Elige la forma (10 min).** Licencia, coedición, distribución u otra. Justifica con quién pone dinero, quién decide y quién cobra.
-3. **Tabla de derechos (15 min).** Elemento, creador, titular, permiso y posibilidad de compartir.
-4. **Costos y aportes (20 min).** Partidas, montos, quién contrata y quién paga; desviación permitida.
-5. **Territorios y formatos (10 min).** Sin huecos ni superposiciones; define qué es vender en un territorio.
-6. **Decisiones y calendario (15 min).** Matriz de decisiones con plazos, hitos y regla de atrasos.
-7. **Liquidación y salida (10 min).** Frecuencia, base de cálculo con ejemplo, causas de término y destino del stock.
-8. **Prueba de ausencia del socio (10 min).** Escribe qué ocurre si desaparece en el mes tres.
+**Entregables:** `carta-permiso.md` y `registro-permisos.md`.
 
-**Entregables.** `acuerdo-coedicion.md` y `aportes.csv` con las columnas partida, monto, contrata, paga y estado.
+### Ampliación del taller: Comparar dos ofertas
+
+Vuelve a la carta de Bruno e imagina dos respuestas ficticias. La primera cobra poco y autoriza solo papel por tres años. La segunda cobra el doble e incluye ebook, reimpresiones y diez años. **Criterio de aceptación:** una tabla con formatos, plazo, territorio y costo por cada opción, y una elección argumentada según el plan de publicación. **Solución comentada:** si el ebook está en el plan, la primera oferta obliga a una segunda negociación; súmale ese costo probable antes de compararlas. Si el libro tendrá una sola tirada en papel, la primera puede bastar.
 
 ## Ejercicios
 
-### 1. Clasifica el acuerdo
+### 1. Cuatro salidas
 
-Di si cada caso es licencia, coedición, distribución o patrocinio: una casa paga por traducir tu libro y venderlo en su país; dos editoriales imprimen juntas un atlas con dos sellos; una empresa vende tus libros a librerías y cobra un porcentaje; un banco paga la cubierta a cambio de su logotipo.
+Clasifica: un verso de un autor muerto hace tres siglos en una traducción reciente; una tabla de un manual vigente; una foto con licencia de atribución; una captura de una aplicación. **Criterio de aceptación:** salida y razón para cada una, con una duda pendiente. **Pista:** la traducción reciente tiene derechos propios.
 
-*Criterio de aceptación:* cuatro clasificaciones con una frase que justifique quién decide y quién cobra al público. *Pista:* pregunta primero quién es el editor de cada libro resultante.
+### 2. Completa la carta
 
-### 2. Rehaz el reparto
+Toma la frase «quiero usar su foto en mi proyecto» y conviértela en una solicitud. **Criterio:** material, obra, formatos, territorio, plazo, crédito y fecha de respuesta. **Solución comentada:** falta sobre todo saber si irá en portada, lo que suele cambiar el precio.
 
-Una coedición tiene costos de 4.000 um. Una parte además aporta 800 um en trabajo de edición. Calcula cuánto debe pagar cada una para aportar por igual.
+### 3. Lee lo que no dice
 
-*Criterio:* dos cifras que sumen 4.000 y aportes totales iguales. *Solución comentada:* los aportes totales son 4.800 um, así que cada una aporta 2.400 um; quien trabaja paga 1.600 um en facturas y la otra 2.400 um.
+Respuesta ficticia: «Autorizado para la edición en papel en España». El autor planea ebook y venta en América. **Criterio:** lista de tres huecos y un correo de ampliación. **Pista:** idioma, plazo y reimpresiones tampoco aparecen.
 
-### 3. Encuentra el hueco
+### 4. Las capas
 
-Acuerdo ficticio: «Arrayán vende en su país y Boldo en el suyo». Enumera al menos cuatro situaciones que no resuelve.
+Elige una foto de una obra artística en una calle con gente. **Criterio:** identifica cuatro capas y qué permiso o base necesita cada una; señala la que depende del país.
 
-*Criterio:* situaciones distintas y concretas. *Pista:* piensa en internet, ferias fuera de ambos países, formato electrónico y venta en volumen a una institución con sede en un tercer país.
+### 5. Búsqueda sin éxito
 
-### 4. La base del porcentaje
+Documenta la búsqueda de un titular que no aparece, con cinco fuentes consultadas. **Criterio:** la conclusión no autoriza el uso y propone una sustitución concreta.
 
-Con precio de tapa de 16 um, descuento del canal de 50 % y un reparto del 40 % a la socia, calcula el pago por ejemplar según tres bases: tapa, neto y margen después de un costo de 2,5 um.
+### 6. Registro que predice
 
-*Criterio:* tres cifras y una recomendación razonada. *Solución:* 6,4 um sobre tapa; 3,2 um sobre neto; 2,2 um sobre margen (40 % de 5,5). La base sobre tapa puede dejar a la editorial que vende con muy poco, porque entrega 6,4 de los 8 que cobra.
-
-### 5. La distribuidora exclusiva
-
-Redacta tres preguntas que harías antes de firmar exclusividad y la cláusula de salida que propondrías.
-
-*Criterio:* preguntas sobre alcance, rendimiento esperado y devolución del stock; salida con condición medible y plazo de aviso. *Pista:* un mínimo de ventas sin fecha de revisión no sirve.
-
-### 6. Límite a la revisión institucional
-
-Escribe una cláusula que permita a una fundación verificar datos sobre ella sin controlar las conclusiones del libro.
-
-*Criterio:* alcance de la revisión, plazo, forma de entregar observaciones y quién decide. *Solución orientativa:* la fundación señala errores de hecho sobre sus actividades en 15 días con fuente; las decisiones sobre interpretación y estructura quedan en la editorial y el autor.
+Añade a tu registro un posible audiolibro. **Criterio:** filtras qué materiales ya lo cubren y redactas la ampliación de uno.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Mitad y mitad» sin lista de costos | Se confunde buena voluntad con acuerdo | Anexo de partidas, montos y desviación permitida |
-| Dos casas venden el mismo libro al mismo lector | Territorios definidos a medias | Define criterio verificable para ventas en línea |
-| El proyecto se detiene por un silencio | Aprobaciones sin plazo | Plazo por asunto y regla si no hay respuesta |
-| Caja negativa de la coordinadora | Paga antes de cobrar la parte del socio | Pagos por hitos y adelantos en la proyección mensual |
-| Liquidaciones que no cuadran | Base del porcentaje ambigua | Escribe la base y un ejemplo numérico |
-| El libro queda huérfano al romperse la relación | No hay cláusula de salida | Destino del stock, archivos y derechos |
+| «Me dijeron que sí por mensaje» | Se cree que basta la buena voluntad | Confirmar por escrito el alcance completo |
+| El ebook queda sin permiso | Se pidió solo papel | Definir formatos futuros razonables desde el inicio |
+| Se pidió al creador y el titular era otro | No se rastreó la cadena | Verificar cesiones y editorial antes de escribir |
+| Se usa porque nadie contestó | El silencio se toma como permiso | Insistir, buscar otra vía o sustituir |
+| Se compra una imagen y se usa en portada | No se leyó la licencia | Comprobar usos excluidos y guardar la licencia |
+| No se sabe cuándo vence | Sin registro de plazos | Columna de caducidad y revisión en cada reimpresión |
+| Se reproduce la letra de una canción | Se confunde brevedad con libertad | Pedir permiso o describir sin copiar |
 
-El error más grave es firmar sobre derechos que no se tienen. No se arregla con buena voluntad, porque afecta a terceros que no participaron. El segundo es no decidir quién decide: parece un detalle y termina convirtiendo cada cubierta en una negociación.
+El error más caro es el último del orden real de los hechos: pedir los permisos después de maquetar. En ese momento la negativa obliga a rehacer páginas y la negociación se hace con prisa.
 
 ## Autoevaluación
 
-1. ¿En qué se diferencia una coedición de una licencia en el reparto del riesgo?
+1. ¿Quién puede autorizar un uso?
 
 <details><summary>Respuesta</summary>
 
-En la licencia, quien concede recibe un pago y la otra parte corre con la producción y venta: el riesgo del que concede es pequeño. En la coedición ambas invierten en el proyecto y comparten el riesgo de que no se venda o se atrase.
+Quien sea titular del derecho correspondiente para ese uso, que puede no ser el creador. Puede haber cesiones, encargos, herencias o gestión por entidad.
 
 </details>
 
-2. ¿Por qué «vender en un territorio» necesita definición?
+2. ¿Qué debe precisar una solicitud?
 
 <details><summary>Respuesta</summary>
 
-Porque en internet la tienda, el comprador y la entrega pueden estar en países distintos. Sin un criterio verificable, como la dirección de entrega, cada parte puede sostener que la venta es suya.
+Material, obra que lo incorpora, extensión, formatos, tirada, territorio, idioma, plazo, lugar, crédito y fecha de respuesta.
 
 </details>
 
-3. ¿Qué es lo primero que debes comprobar antes de ofrecer una coedición?
+3. ¿El silencio autoriza?
 
 <details><summary>Respuesta</summary>
 
-Que tienes los derechos de cada elemento del libro o la posibilidad de compartirlos en los países y formatos previstos. Sin eso, el resto del acuerdo no se sostiene.
+No, salvo que una norma concreta diga otra cosa. Se insiste, se busca otra vía o se sustituye el material.
 
 </details>
 
-4. ¿Qué diferencia hay entre consignación y venta en firme?
+4. Un permiso de foto, ¿cubre el mural que aparece en ella?
 
 <details><summary>Respuesta</summary>
 
-En consignación el libro sigue siendo de la editorial hasta que se vende y lo no vendido vuelve. En firme, el intermediario compra y no devuelve; la editorial cobra con menos incertidumbre, normalmente a cambio de mayor descuento.
+No necesariamente. El mural puede tener derechos propios, y las excepciones sobre obras en lugares públicos dependen del país.
 
 </details>
 
-5. ¿Cuándo una alianza aumenta el riesgo en lugar de repartirlo?
+5. ¿Por qué documentar una búsqueda sin éxito?
 
 <details><summary>Respuesta</summary>
 
-Cuando el proyecto depende por completo de que el socio cumpla y no hay forma de continuar sin él: si no paga o desaparece, se pierde todo lo invertido.
+Muestra diligencia y orienta decisiones, aunque no elimina el riesgo ni concede autorización.
 
 </details>
 
-6. ¿Qué aporta una cláusula de desviación de costos?
+6. ¿Qué hace un banco de imágenes cuando «vende» una foto?
 
 <details><summary>Respuesta</summary>
 
-Permite a quien coordina manejar pequeñas variaciones sin detener el trabajo y obliga a pedir aprobación antes de gastos grandes, evitando discusiones sobre facturas ya emitidas.
+Concede una licencia con condiciones; no transfiere la obra. Hay que leer y conservar la versión aceptada.
 
 </details>
 
-7. ¿Por qué importa excluir o incluir las ventas directas en una exclusividad?
+7. ¿Qué columna del registro sirve más ante un audiolibro?
 
 <details><summary>Respuesta</summary>
 
-Porque suelen tener mayor margen y cobro inmediato y permiten conocer a los lectores. Cederlas sin calcular su peso puede reducir el ingreso aun si las ventas en librerías suben.
+La de alcance concedido, porque muestra qué formatos ya están cubiertos.
 
 </details>
 
-8. ¿Qué debe contener una liquidación útil?
+8. ¿Qué cambia si la editorial gestiona los permisos según el contrato?
 
 <details><summary>Respuesta</summary>
 
-Ejemplares entregados, vendidos, devueltos y en existencia, ingresos netos, gastos imputables, fórmula de reparto, saldo y fecha de pago, con documentos que permitan verificarla.
+El autor no debe comprometer condiciones por su cuenta; se coordina y revisa que los permisos coincidan con la edición prevista.
 
 </details>
 
@@ -408,78 +392,74 @@ Ejemplares entregados, vendidos, devueltos y en existencia, ingresos netos, gast
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Coedición | Co-edition | Proyecto en que dos o más editoras comparten recursos para publicar una obra |
-| Licencia | License | Permiso delimitado para explotar una obra en un territorio, lengua, formato y plazo |
-| Coproducción | Co-production | Impresión o producción conjunta para compartir costos |
-| Distribuidor | Distributor | Intermediario que lleva el libro a los puntos de venta y gestiona cobros y devoluciones |
-| Consignación | Consignment | Entrega de ejemplares que siguen siendo del proveedor hasta venderse |
-| Venta en firme | Firm sale | Venta sin derecho a devolución |
-| Territorio | Territory | Ámbito geográfico donde una parte puede vender |
-| Exclusividad | Exclusivity | Compromiso de no vender por otra vía dentro de un ámbito |
-| Liquidación | Statement of account | Informe periódico de ventas, gastos y saldos |
-| Reserva de devoluciones | Reserve against returns | Parte del pago retenida para cubrir devoluciones futuras |
+| Permiso | permission | Autorización del titular para un uso concreto |
+| Licencia no exclusiva | non-exclusive licence | Autorización que no impide otras concedidas a terceros |
+| Alcance | scope | Conjunto de usos, formatos, territorios y plazo autorizados |
+| Obra huérfana | orphan work | Obra protegida cuyo titular no se localiza |
+| Crédito | credit line | Mención de autor y fuente tal como se acordó |
+| Licencia abierta | open licence | Permiso previo y público bajo condiciones |
+| Cadena de titularidad | chain of title | Serie de cesiones que explica quién puede autorizar hoy |
+| Registro de permisos | permissions log | Tabla que reúne cada material y su autorización |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `acuerdo-coedicion.md`, borrador para revisión profesional, acompañado de `aportes.csv`.
+**Artefactos:** `carta-permiso.md` y `registro-permisos.md` de un libro con material ajeno.
 
 Lista de verificación:
 
-- Declara la carencia que la alianza resuelve y la forma elegida.
-- Incluye tabla de derechos sin casillas sin responder, o con las pendientes marcadas.
-- Lista costos comunes con quién contrata y quién paga, y la regla de desviación.
-- Territorios y formatos sin superposiciones, con criterio para ventas en línea.
-- Matriz de decisiones con plazos y regla de desacuerdo.
-- Calendario con hitos y consecuencias de atrasos.
-- Liquidación con base de cálculo ejemplificada.
-- Cláusulas de término, stock y archivos.
-- Nota visible: borrador no revisado; depende de la ley aplicable; no es asesoría legal.
+- Todos los materiales ajenos están en el registro, incluidos los pequeños.
+- Cada fila tiene salida elegida, razón, titular o búsqueda documentada.
+- La carta define uso, formatos, territorio, idioma, plazo, crédito y respuesta.
+- Se analiza una respuesta incompleta y se decide una acción.
+- No hay materiales «pendientes» que figuren como usables.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Reparto | Fórmulas vagas | Partidas y aportes claros | Aportes no monetarios valorados y justificados |
-| Ámbito comercial | Solo países | Países, formatos y en línea | Además, situaciones de borde resueltas |
-| Protección | Sin salida | Salida y stock | Prueba de ausencia del socio con efecto en caja |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Carta genérica y registro sin alcance ni estado |
+| Suficiente | Carta completa y registro con todos los materiales y su situación |
+| Sólido | Además, capas analizadas, plan de sustitución y vigilancia de plazos |
 
 ## Límites
 
-Esta clase no redacta contratos válidos, no interpreta normas de competencia, de precio del libro, fiscales ni de contratación pública, y no te dice qué porcentaje es justo para tu mercado. Todo eso depende de la ley aplicable y de la negociación concreta; no es asesoría legal.
+No se cubren los procedimientos específicos de cada archivo, entidad musical o museo, ni los sistemas legales para obras huérfanas. Las tarifas son negociables y cambian. Las reglas sobre imagen de personas y espacios públicos difieren mucho.
 
-Las prácticas de distribución varían mucho entre países y casas: la modalidad, el porcentaje, la retención de reservas y la frecuencia de liquidación deben leerse en cada contrato y verificar su vigencia.
+Si usas IA para redactar la carta, revisa cada dato: no puede saber quién es el titular ni inventes que te autorizaron. No envíes a una herramienta externa manuscritos o datos personales sin saber sus condiciones. En accesibilidad, las imágenes que autorices necesitan texto alternativo; prevé si el permiso permite crear una descripción. En ética, da crédito también a quien autorizó gratis.
 
-Si usas una IA para redactar cláusulas o comparar ofertas, decláralo con la plantilla de uso de IA. No pegues en una herramienta externa contratos, datos personales ni condiciones confidenciales de un socio sin autorización, y no aceptes como válida una cláusula solo porque suena jurídica.
+### ¿Qué pasa si el material ajeno ya está publicado en mi libro sin permiso?
 
-En lo ético, recuerda que quien traduce, ilustra o fotografía no suele estar en la mesa. Asegúrate de que los permisos que compartes fueron entendidos y aceptados por ellos y de que figuran sus nombres. En accesibilidad, si la coedición produce archivos comunes, pactad quién asegura que la versión electrónica, cuando exista, sea accesible.
+Actúa pronto y con calma. Reúne lo que sabes: qué material es, desde cuándo se vende, en qué formatos y cuántos ejemplares quedan. No respondas al titular con explicaciones improvisadas ni admisiones amplias antes de consultar a tu editorial o a un abogado. Muchas veces la salida es pedir la autorización de forma retroactiva y pagar lo acordado, o retirar el material en la siguiente reimpresión y en los archivos digitales, que sí se pueden sustituir con rapidez. Registra cada paso y la fecha.
 
-### ¿Se puede coeditar sin contrato?
+### ¿Los permisos de una edición sirven para la traducción?
 
-Se puede hacer un trabajo conjunto sin documento, pero el riesgo lo asumes a ciegas. Un correo ordenado es mejor que nada; un acuerdo revisado es lo adecuado cuando hay dinero y derechos.
+Solo si lo dicen. Un permiso limitado al idioma original no autoriza la versión en otra lengua, y la editorial extranjera necesitará pedirlo de nuevo o recibir una ampliación. Al vender derechos de traducción, entrega la lista de materiales con su situación para que nadie dé por incluidas las imágenes.
 
-### ¿Conviene una sola persona coordinadora?
+### ¿Vale un correo como permiso?
 
-Casi siempre ayuda que una parte coordine producción y calendario, siempre que se le reconozca el trabajo como aporte y la otra conserve sus aprobaciones.
+Puede valer como prueba de un acuerdo si precisa el alcance, pero algunas leyes piden formas determinadas para ciertos actos. Para usos importantes, firma un documento claro.
+
+### ¿Puedo citar un poema entero si lo analizo?
+
+Depende de la ley, del propósito y de la proporción. Un poema completo suele exceder un fragmento breve; consulta antes de confiar en la excepción.
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la existencia de un marco internacional de protección de obras del que parten las licencias (sugerida, no consultada en esta versión).
-- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: la práctica de licencias, coediciones y venta de derechos (sugerida, no consultada en esta versión).
-- Gill Davies y Richard Balkwill, *The Professionals' Guide to Publishing*, Kogan Page. Qué respalda: la organización de la edición y sus relaciones comerciales (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la estructura del negocio editorial y el papel de los intermediarios (sugerida, no consultada en esta versión).
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), publicaciones sobre el sector del libro. Qué respalda: contexto regional de la circulación del libro (sugerida, no consultada en esta versión).
+- Chile, Ley N.º 17.336, artículos 19, 20, 34 y 71 B, texto en BCN Ley Chile (oficial, consultada el 2026-12-26). Respalda: autorización expresa y su contenido, fotografías por encargo y cita.
+- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas (sugerida, no consultada en esta versión). Respalda: marco internacional de los derechos exclusivos y de la cita.
+- Creative Commons, textos de las licencias (sugerida, no consultada en esta versión). Respalda: condiciones de atribución y demás límites.
+- Organismos de derecho de autor de cada país (sugerida, no consultada en esta versión). Respalda: procedimientos de obras huérfanas y registros.
+- CERLALC, materiales sobre derecho de autor en Iberoamérica (sugerida, no consultada en esta versión). Respalda: prácticas editoriales de la región.
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Modelo de negocio editorial, donde la coedición aparecía como una de las formas de compartir riesgo, en Flujo de caja editorial, que te permite ver el efecto de los pagos del socio, y en Gestión de inventario y devoluciones, que explica el peso de la consignación. Se enlaza con las clases sobre venta de derechos, traducción y distribución de otros bloques.
-
-El siguiente paso es Contratación de freelancers y proveedores. El acuerdo entre editoriales te enseñó a escribir aportes, decisiones y salida; ahora aplicarás la misma disciplina a las personas y empresas que hacen el trabajo del libro. Lleva contigo `acuerdo-coedicion.md`: varios de sus costos comunes serán encargos concretos.
+Retoma Obra, titularidad y obra por encargo para saber quién puede autorizar, Excepciones y límites: cita, parodia, educación para saber cuándo no hace falta y Gestión colectiva y sociedades de autores para los usos que se licencian en bloque. La siguiente clase, Plagio, apropiación e inspiración, se ocupa del parecido entre obras cuando no hubo permiso ni cita.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.12](../../37/12/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.14 →](../../37/14/README.md)**
+**[← Clase 37.12](../../37/12/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.14 →](../../37/14/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

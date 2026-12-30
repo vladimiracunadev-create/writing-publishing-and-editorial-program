@@ -8,7 +8,7 @@
 
 **[← Clase 21.28 (otro bloque)](../../21/28/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.02 →](../../22/02/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 </div>
 
@@ -436,7 +436,7 @@ El siguiente paso es Marca de autor y posicionamiento. Ya sabes qué quieres log
 
 **[← Clase 21.28 (otro bloque)](../../21/28/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.02 →](../../22/02/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

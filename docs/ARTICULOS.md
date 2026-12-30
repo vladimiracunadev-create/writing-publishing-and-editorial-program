@@ -75,7 +75,7 @@
 
 - [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md)
 - [Parte 11 · Periodismo](../partes/11-periodismo.md)
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md)
+- [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md)
 
 Clases recomendadas:
 

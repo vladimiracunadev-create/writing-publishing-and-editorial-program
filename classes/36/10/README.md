@@ -1,469 +1,404 @@
 <div align="center">
 
-# 📗 Clase 36.10 — Copyright, copyleft y Creative Commons
+# 📗 Clase 36.10 — Metadatos y archivos de audio
 
-**Bloque 36 · Propiedad intelectual y derechos · clase 10 de 22**
+**Bloque 36 · Audiolibro y oralidad · clase 10 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 36.09](../../36/09/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.11 →](../../36/11/README.md)**
+**[← Clase 36.09](../../36/09/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.11 →](../../36/11/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Hasta aquí las autorizaciones han sido acuerdos entre dos partes: alguien pide permiso y alguien responde. Existe otra forma: el titular anuncia de antemano, a cualquiera, qué se puede hacer con su obra y en qué condiciones. Esas son las **licencias públicas**. Las más conocidas en el mundo del libro son las Creative Commons.
+De Estándares técnicos de entrega (ACX y otros) traes archivos que miden como deben y una tabla del libro con orden y duración. De Metadatos, identificadores y descubribilidad, si ya lo has cursado, traes la idea de que un dato mal puesto vuelve invisible un libro. Si no, no importa: aquí se explica desde el principio lo que necesitas para audio.
 
-El caso conductor es ficticio. Mauricio Valdivia ha escrito un manual de redacción científica para estudiantes. Quiere que circule gratis en las universidades, que cualquier docente pueda adaptar capítulos, pero que nadie lo imprima y lo venda sin avisarle. El libro incluye dos figuras de una revista y una fotografía de una colega. Mauricio piensa que bastará con poner «Creative Commons» en la portada.
+El caso es inventado. *Oficios del muelle* ya está en una tienda. Julián Ferreiro busca su libro por su nombre y encuentra la edición impresa, pero no la sonora. La ficha de audio dice «Julian Ferreira». La narradora aparece como «N. Soler» en un sitio y «Nadia Soler Prat» en otro. En el reproductor, los capítulos se ordenan 1, 10, 11, 2, 3. La portada es la del impreso, con los lados rellenados de negro.
 
-Vas a producir `eleccion-licencia.md`: una elección razonada de licencia para un título, con pros, contras y texto de aviso.
-
-Las licencias tienen textos oficiales y las leyes nacionales también influyen. No es asesoría legal y conviene verificar la versión vigente.
+Tu producto es `metadatos-audiolibro.md`: la hoja completa de un audiolibro y la estructura de carpetas y nombres de archivo. Úsalo con el capítulo que vienes produciendo o con un libro propio imaginado hasta el detalle.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es el copyright con reserva de derechos, el copyleft y una licencia abierta.
-2. Describir las cuatro condiciones de Creative Commons y las seis licencias que combinan.
-3. Distinguir CC0 de una licencia con atribución.
-4. Elegir una licencia razonando efectos sobre reutilización, comercio y derivadas.
-5. Separar lo que se puede licenciar de los materiales de terceros.
-6. Redactar el aviso de licencia y atribuir correctamente.
-7. Reconocer la irrevocabilidad y sus consecuencias.
+1. Distinguir datos descriptivos, técnicos, de derechos y de accesibilidad.
+2. Construir una hoja maestra de metadatos con grafías decididas y responsables.
+3. Explicar qué son las etiquetas incrustadas y cuáles son sus límites.
+4. Nombrar y ordenar archivos de modo que no se desordenen ni se confundan versiones.
+5. Preparar la información de narración, duración, idioma, materia y portada.
+6. Explicar cómo se identifica un audiolibro frente a otros formatos de la misma obra.
+7. Verificar en el canal publicado que el oyente puede encontrar y navegar la obra.
 
 ## Por qué importa
 
-Una licencia abierta puede multiplicar el alcance de un libro: se copia, se traduce, se enseña con él, se integra en repositorios. Para un proyecto educativo, científico o cultural puede ser la mejor forma de cumplir su propósito. Para un autor que vive de vender ejemplares puede ser un error o una estrategia, según cómo se combine.
+El oyente no ve tu carpeta. Ve una portada del tamaño de un sello, un título, un par de nombres, una duración y una lista de capítulos. Con eso decide si es lo que busca. Si un nombre está mal escrito, quien sigue a esa narradora no la encuentra. Si el número de capítulo no lleva cero delante, el reproductor puede desordenarlos. Si la ficha no dice que es una versión abreviada, el comprador se siente engañado.
 
-La elección tiene efectos que duran. Una vez que alguien recibe la obra bajo una licencia, no puedes retirarle lo concedido. Conviene decidir con calma, y saber que la etiqueta «Creative Commons» no es una sola cosa: entre BY y BY-NC-ND hay un mundo.
+Los datos también sirven a quienes no escuchan todavía: bibliotecas que catalogan, distribuidores que liquidan, sistemas de recomendación, lectores de pantalla. Un dato equivocado se copia de sistema en sistema, y corregirlo después es lento e incompleto. Vale mucho más decidirlo bien una vez.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Reserva de derechos | Permiso caso a caso | Control máximo, circulación limitada |
-| Copyleft | Lo derivado se comparte igual | Mantiene abierta la cadena |
-| Licencias CC | Condiciones estandarizadas | Se entienden sin negociar |
-| Atribución | Reconocer autor, fuente y cambios | Condición en casi todas |
-| Terceros | Solo licencias lo que es tuyo | Evita prometer lo ajeno |
-| Irrevocabilidad | No se retira a quien ya la recibió | Exige decidir bien |
+| Hoja maestra | Una fuente para todos los destinos | Evita contradicciones |
+| Etiquetas | Datos dentro del archivo | Acompañan copias fuera de la tienda |
+| Nombres de archivo | Orden alfabético y versión | Protegen la secuencia y la trazabilidad |
+| Ficha del canal | Formulario o envío de datos | Es lo que el público ve |
+| Identificadores | Distinguen formatos y ediciones | Permiten pedir y liquidar el producto correcto |
+| Accesibilidad | Información sobre navegación y contenidos | Ayuda a decidir si la obra sirve |
 
 ## La idea, paso a paso
 
-### Tres posturas sobre el mismo derecho
+### Qué son los metadatos aquí
 
-Todo parte del mismo derecho de autor. La diferencia está en lo que haces con él.
+**Metadatos** son datos sobre la obra y sus archivos. No son el contenido: son lo que permite identificarlo, encontrarlo, ordenarlo y gestionarlo. Para un audiolibro conviene separarlos en cuatro grupos.
 
-Con **todos los derechos reservados**, cualquier uso que no esté amparado por una excepción requiere tu permiso. No hace falta escribirlo para que exista, aunque el aviso informa.
+Los **descriptivos**: título, subtítulo, autoría, narración, sinopsis, materia, idioma, serie, editorial, fecha. Los **técnicos**: formato, tasa, canales, duración, tamaño, número de archivos. Los de **derechos**: titular del texto y de la grabación, territorios, año de cada uno, licencias de música e imagen. Y los de **accesibilidad**: navegación disponible, existencia de transcripción o complemento, si la voz es sintética, avisos de contenido cuando proceda.
 
-Con **copyleft**, usas tu derecho para autorizar usos amplios y, a la vez, exigir que las versiones derivadas se distribuyan con las mismas libertades. La idea viene del software libre: se describe como exigir que todas las versiones modificadas y ampliadas sean también libres. Existen licencias copyleft para documentos, como la GNU Free Documentation License, pensada para manuales y libros de texto.
+Algunos datos se publican y otros se guardan solo para la gestión. La hoja maestra contiene ambos e indica cuál es cuál. No publiques datos personales de quien participa más allá de su crédito pactado.
 
-Las **licencias Creative Commons** ofrecen combinaciones estandarizadas para obras culturales y educativas. Algunas funcionan como copyleft, otras no.
+### La hoja maestra
 
-No confundas: copyleft no es «sin derechos». Sin derecho de autor no habría forma de exigir las condiciones.
+El principio es sencillo: **cada dato se decide una vez y se copia**, nunca se vuelve a escribir de memoria. La hoja maestra es una tabla con campo, valor, fuente de la decisión, quién aprobó y dónde se usa.
 
-### Las cuatro condiciones
+**Ejemplo ficticio.**
 
-Las licencias CC se construyen con cuatro piezas. **Atribución (BY)**: hay que reconocer al autor, mantener el aviso y el enlace a la licencia e indicar los cambios. **Compartir igual (SA)**: las adaptaciones deben llevar la misma licencia o una compatible. **No comercial (NC)**: el uso queda limitado a fines no comerciales. **Sin obra derivada (ND)**: solo se pueden compartir copias sin adaptar.
+| Campo | Valor | Aprobado por |
+| --- | --- | --- |
+| Título | Oficios del muelle | autor y editora |
+| Subtítulo | Crónicas de Punta Cardeña | autor |
+| Autor | Julián Ferreiro | contrato |
+| Narradora | Nadia Soler | contrato de narración |
+| Idioma | español | editora |
+| Versión | íntegra | editora |
+| Duración | 5 h 12 min | suma de archivos finales |
 
-La atribución está en todas las licencias. Las otras se combinan de modo que resultan seis.
+La duración no se estima cuando ya existen los archivos: se suma. Y la grafía de los nombres se toma del contrato o se pregunta a la persona, con sus tildes. Los acentos que un formulario no admita deben anotarse como limitación, no desaparecer en silencio de la hoja.
 
-### Las seis licencias
+### Título, autoría y narración
 
-De más a menos permisiva:
+El título del audio debe corresponder al de la obra. Evita añadir en el campo de título palabras de promoción, géneros o la frase «audiolibro completo»; muchos canales lo prohíben, y en cualquier caso ensucia la búsqueda. Si hay subtítulo, va en su campo.
 
-- **CC BY**: compartir y adaptar, incluso con fines comerciales, con atribución.
-- **CC BY-SA**: lo mismo, pero las adaptaciones se comparten igual.
-- **CC BY-ND**: compartir copias sin adaptar, también comercialmente.
-- **CC BY-NC**: compartir y adaptar, solo sin fines comerciales.
-- **CC BY-NC-SA**: no comercial y compartir igual.
-- **CC BY-NC-ND**: solo compartir sin cambios y sin fines comerciales.
+La autoría incluye a quien escribió y, si corresponde, a quien tradujo o prologó, en sus funciones respectivas. La **narración** es un crédito propio: indica quién da voz. Con varios narradores, decide el orden según el contrato. Si la voz es sintética, se declara donde el canal lo pida; no se inventa un nombre de persona para ella.
 
-La versión 4.0 de estas licencias está redactada para usarse internacionalmente y los textos legales definen el alcance. Lee siempre el texto legal de la versión que elijas, no solo el resumen para humanos.
+La coherencia entre audio y ficha importa: lo que se dice en los créditos grabados debe coincidir con lo escrito. Si en la apertura se oye un nombre distinto del publicado, habrá que corregir uno de los dos.
 
-![Cinco niveles de apertura, desde la reserva de todos los derechos hasta la dedicación al dominio público](../../../assets/diagramas/clases/36-10-1.svg)
+### Sinopsis, materia y palabras clave
 
-La figura ordena las posturas de la más cerrada a la más abierta. Sostiene que la elección es un punto en una escala y no un interruptor. Deja de valer si se lee como ranking de virtud: la opción correcta depende del propósito del proyecto.
+La **sinopsis** dice de qué trata y para quién, sin prometer lo que no hay. Para audio puede añadir lo que ayude a elegir: que narra una persona de la zona, que las crónicas son independientes, que incluye un complemento descargable. No copies sin más la contraportada si menciona fotografías que no se ven.
 
-### Qué dice la concesión
+La **materia** sitúa la obra en una categoría. Existen esquemas de clasificación del sector, como Thema, internacional, o BISAC, usado sobre todo en Norteamérica. Cada canal acepta los suyos. Elige la categoría que describe el contenido, no la que parece vender más: una clasificación engañosa atrae a lectores equivocados y puede acabar en rechazo.
 
-En la BY 4.0, el licenciante otorga una licencia mundial, gratuita, no exclusiva, irrevocable e intransferible para reproducir y compartir el material, completo o en parte, y para producir y compartir material adaptado. No impone condiciones adicionales ni medidas tecnológicas que impidan el ejercicio de los derechos, y la licencia no permite sugerir que el autor respalda un uso. Los derechos de patentes y marcas no se incluyen, ni los de publicidad, privacidad u otros similares.
+Las **palabras clave** son términos con que alguien podría buscar. Usa los propios de la obra, como el lugar o los oficios. No incluyas nombres de autores famosos ni marcas ajenas para atraer tráfico.
 
-Dura lo que dure el derecho de autor. Si el usuario incumple las condiciones, sus derechos terminan automáticamente, aunque se restablecen si corrige la infracción en un plazo de treinta días desde que la descubre, o por decisión del licenciante.
+### Identificadores
 
-**Consecuencia.** Puedes dejar de ofrecer la obra o publicarla bajo otras condiciones más adelante, pero quien ya la recibió bajo la licencia mantiene sus derechos.
+El **ISBN** identifica un producto editorial concreto. La práctica general es que cada formato disponible por separado reciba el suyo, de modo que el audiolibro no comparte el del impreso ni el del libro electrónico. Las condiciones, el costo y la obligatoriedad dependen de la agencia ISBN de cada país y de lo que exija cada canal; algunos no lo piden y usan un identificador propio. Consulta a tu agencia.
 
-### Irrevocabilidad
+También hay identificadores para personas, como ISNI u ORCID, que ayudan a no confundir a dos autores con el mismo nombre. Son opcionales en muchos casos. Anota en la hoja todos los identificadores que asignen los canales: servirán para pedir correcciones y para cotejar liquidaciones.
 
-Las preguntas frecuentes de Creative Commons explican que las licencias no se pueden revocar una vez concedidas, salvo por incumplimiento, y que la extinción afecta solo a quien incumple. Antes de licenciar, imagina el día en que quisieras retirarla: una segunda edición revisada, un contrato con una editorial, una decisión personal. La primera versión seguirá circulando.
+### Etiquetas incrustadas
 
-**Ejemplo.** Un autor publica su manual en BY. Después quiere venderlo en exclusiva a una editorial. No podrá impedir que terceros usen la versión ya licenciada, lo que puede reducir el interés del editor.
+Muchos formatos permiten guardar datos dentro del archivo. En MP3 se usa habitualmente el sistema de etiquetas **ID3**, con campos como título de pista, artista, álbum, número de pista, año e imagen. Para un audiolibro la correspondencia habitual es: álbum para el título del libro, título de pista para el nombre del capítulo, número de pista para el orden y artista para la voz o la autoría, según el canal. No hay una convención única sobre si «artista» debe ser autor o narrador, así que decide una, anótala y sé coherente.
 
-### Qué significa «no comercial»
+![Cuatro capas anidadas: etiquetas dentro del archivo, nombre y carpeta, ficha declarada al canal y registro maestro del proyecto](../../../assets/diagramas/clases/36-10-1.svg)
 
-Es la condición más discutida. No depende solo de quién usa, sino del carácter del uso. Una universidad que cobra matrícula, una editorial sin ánimo de lucro que vende a precio de costo, un blog con publicidad: ¿son comerciales? Hay casos claros y casos dudosos. Si tu intención es que nadie lucre, BY-NC lo dice; si tu intención es que se use en educación aunque haya cuotas, piensa antes.
+Las capas muestran que la etiqueta es solo una de cuatro copias del dato. Lo que sostiene la figura es que todas deben nacer del registro maestro. Deja de valer si se supone que el canal leerá las etiquetas: muchas tiendas ignoran o reemplazan los datos incrustados y muestran lo que se escribió en su formulario. Las etiquetas sirven sobre todo cuando el archivo circula fuera, como en una venta directa.
 
-NC además frena la reutilización en proyectos abiertos que sí admiten uso comercial, como algunas enciclopedias colaborativas. No es necesariamente protección, sino restricción.
+**Contraejemplo.** Rellenar con cuidado las etiquetas y dejar el formulario del canal a medias. El oyente ve el formulario.
 
-### Sin derivadas
+### Nombres de archivo y carpetas
 
-ND impide compartir adaptaciones: traducciones, resúmenes reorganizados, versiones accesibles modificadas pueden requerir permiso aparte, aunque las excepciones legales, como las de accesibilidad, no se ven afectadas. En materiales educativos, ND suele contradecir el objetivo de que otros docentes adapten.
+El orden de una lista suele ser alfabético, y «10» va antes que «2». La solución es rellenar con ceros: `01`, `02`, `10`. Usa dos o tres cifras según el número de partes. Evita espacios, tildes y signos en los nombres de archivo si el destino puede tratarlos mal; los títulos bonitos van en las etiquetas y la ficha.
 
-**Contraejemplo.** Un manual pensado para que cada carrera ajuste ejemplos, publicado con ND. Nadie puede hacer lo que el autor quería.
+Un nombre de entrega típico podría ser `05_el-calafate.mp3`, precedido por `00_creditos-apertura.mp3` y seguido al final por `99_creditos-cierre.mp3`, salvo que el canal dicte otra cosa. El nombre de trabajo añade versión y etapa: `muelle_05_calafate_final_v3.mp3`.
 
-### Compartir igual
+![Comparación entre el nombre que exige el canal al entregar y el nombre interno con versión que permite trazar cambios](../../../assets/diagramas/clases/36-10-3.svg)
 
-SA exige que lo derivado conserve la apertura. Evita que alguien tome tu obra, la mejore y la cierre. A la vez, complica mezclar tu obra con materiales bajo licencias incompatibles o proyectos cerrados. Las preguntas frecuentes señalan que las obras BY pueden incorporarse en proyectos BY-SA.
+La comparación separa dos necesidades que suelen mezclarse. Lo que sostiene es que el canal quiere orden y limpieza, y tú necesitas historia. Deja de valer si no existe una tabla que relacione uno con otro; sin ella, dos nombres son dos problemas.
 
-### CC0: no es lo mismo que atribución
+Una estructura de carpetas legible:
 
-**CC0** es una dedicación al dominio público: la persona renuncia a sus derechos de autor y conexos en todo el mundo, hasta donde la ley lo permita, y cualquiera puede reproducir, adaptar y compartir, incluso comercialmente, sin pedir permiso. No ofrece garantías y no afecta patentes, marcas, publicidad o privacidad. Los usuarios no deben sugerir que quien la dedica respalda su uso.
+- `00_texto_y_guion`
+- `01_originales`
+- `02_montajes`
+- `03_finales_sin_perdida`
+- `04_entrega_por_canal`
+- `05_portada_y_complementos`
+- `06_informes_y_metadatos`
+- `07_contratos_y_permisos`, con acceso restringido
 
-Úsalo para datos, metadatos o materiales donde la exigencia de atribución estorbe más de lo que aporta. En sistemas donde el derecho moral es irrenunciable, la renuncia opera hasta donde la ley deje.
+No importa que coincida con esta: importa que cada cosa tenga un único lugar.
 
-![Comparación entre licenciar una obra con Creative Commons y ponerla en dominio público mediante CC0](../../../assets/diagramas/clases/36-10-3.svg)
+### Capítulos y navegación
 
-La comparación separa conservar y condicionar de renunciar. Sostiene que CC0 y BY no son dos grados de lo mismo: con BY sigues siendo titular con condiciones exigibles. Deja de valer en la medida en que la ley local impide renunciar por completo.
+El oyente navega por la lista de capítulos. Nómbralos con el título del libro cuando exista, precedido del número si ayuda. «Capítulo 5» dice poco; «5. El calafate» permite volver a lo que se busca. Divide las partes muy largas en lugares con sentido y nómbralas de forma que se vea que pertenecen juntas.
 
-### Lo que no puedes licenciar
+Hay formatos que contienen todo el libro en un solo archivo con marcas de capítulo, como los archivos M4B usados por algunas aplicaciones. Otros canales piden un archivo por capítulo. La recomendación *Audiobooks* del W3C describe un manifiesto con el orden de lectura, la duración de cada recurso y el total, y un índice; es una referencia útil para pensar la estructura, aunque las tiendas tengan sus propios sistemas.
 
-Solo puedes licenciar lo que es tuyo o tienes derecho a licenciar. Si tu libro incluye una foto ajena, figuras de una revista o un poema, la licencia no los alcanza a menos que su titular lo autorice. Creative Commons pide marcar con claridad el material de terceros para que nadie suponga que está cubierto, y sus licencias incluyen una exclusión de garantías, así que quien reutiliza debe comprobar.
+### La portada de audio
 
-**Ejemplo.** Bajo la foto escribes: «Fotografía de N. Espinoza, usada con permiso; no está cubierta por la licencia de este libro».
+Suele ser cuadrada y con un tamaño mínimo que fija el canal. Debe leerse en miniatura: título grande, contraste, pocos elementos. Tiene que coincidir en título y nombres con la ficha. Si la ilustración o la fotografía se licenciaron para el impreso, comprueba que la licencia cubra el audio; no lo des por hecho.
 
-**Contraejemplo.** Un aviso global «Todo este libro está bajo CC BY» que incluye figuras que nunca fueron tuyas.
+### Fechas, territorios y derechos
 
-### Relación con editoriales y sociedades de gestión
+Distingue la fecha de publicación de la obra, la de la grabación y la del lanzamiento del audiolibro. Los avisos de derechos pueden mencionar al titular del texto y al de la grabación por separado; cómo se redactan depende del contrato y de las prácticas del canal. Declara los territorios donde tienes permiso para vender; marcar «mundo» sin tener esos derechos es un problema serio.
 
-Si cediste derechos a una editorial, quizá ya no puedas licenciar la obra. Revisa el contrato. Si eres socio de una entidad de gestión, algunas permiten renunciar a ciertos cobros en usos licenciados y otras reciben una cesión que impide usar CC; en varios países puede ocurrir esto. Consulta antes con tu sociedad.
+### Información de accesibilidad
 
-Algunos financiadores de investigación exigen licencias abiertas. Lee la condición: puede pedir una licencia concreta.
+Indica lo que la obra ofrece de verdad: navegación por capítulos, complemento con tablas y descripciones, transcripción disponible o no, voz humana o sintética. Si el canal tiene campos para ello, úsalos; si no, dilo en la sinopsis o en tu página. No declares una característica que no has probado.
 
-### Derechos morales y licencia
+### Comprobar lo publicado
 
-CC no elimina la atribución ni los derechos morales donde existan. En la versión 4.0, los licenciantes aceptan no ejercer los derechos morales en la medida necesaria para que se usen las libertades licenciadas. La atribución es parte de cómo se protege la paternidad.
+Cuando el título aparezca, búscalo como lo haría un oyente: por título, autor y narradora, con y sin tildes. Abre la muestra, revisa la lista de capítulos, la portada y la duración. Hazlo desde el teléfono. Anota los errores y pide la corrección con el identificador y el dato exacto de la hoja maestra.
 
-### Software
+![Cinco pasos: decidir el dato una vez, registrarlo, copiarlo a archivos y fichas, comprobar lo publicado y corregir en la fuente](../../../assets/diagramas/clases/36-10-2.svg)
 
-Las preguntas frecuentes de CC desaconsejan aplicar sus licencias a programas y recomiendan licencias de software libre o abierto. Para la documentación o imágenes asociadas sí se pueden usar. CC0 se describe como compatible con GPL, y BY-SA 4.0 es compatible en un sentido con GPLv3.
+El flujo cierra el ciclo: corregir significa cambiar la hoja y volver a copiar. Sostiene que parchar solo el lugar donde se vio el error deja los demás mal. Deja de valer cuando un canal no permite editar cierto campo sin volver a enviar el título; entonces hay que planificar ese reenvío.
 
-### Cómo elegir
+### Entregar datos en bloque
 
-![Secuencia de cinco preguntas para decidir qué licencia Creative Commons usar en un título concreto](../../../assets/diagramas/clases/36-10-2.svg)
+Los distribuidores a veces aceptan los datos en una hoja de cálculo o en un formato de intercambio del sector, como ONIX, mantenido por EDItEUR. No necesitas dominarlo para esta clase. Sí conviene saber que exige valores de listas controladas y que un campo mal codificado se propaga a muchos destinos a la vez. Si lo usas, revisa una muestra de cómo se ve el resultado.
 
-La secuencia va de tu titularidad a la irrevocabilidad. Sostiene que las preguntas sobre adaptación y comercio se responden mejor con escenarios que con preferencias abstractas. Deja de valer si ya hay contratos que imponen una licencia o impiden otra.
+### Grafías, variantes y autoridades
 
-Escenarios para decidir: ¿qué pasaría si una editorial lo imprimiera y vendiera? ¿Si un docente cambiara ejemplos? ¿Si alguien lo tradujera mal? ¿Si una empresa lo usara en un curso pagado? Tu respuesta a cada una apunta a una condición.
+Un mismo nombre puede escribirse de varias formas legítimas: con uno o dos apellidos, con guion, con o sin tilde, con un apodo. La hoja maestra elige la **forma preferida** y anota las variantes que la persona ha usado antes. Si la autora ya publicó con una firma, cambiarla en el audio la separa de su obra anterior en muchos catálogos.
 
-### Cómo escribir el aviso y atribuir
+Las bibliotecas mantienen para esto registros de **autoridad**, que reúnen bajo una forma establecida las variantes de un nombre. No necesitas crearlos, pero puedes consultar el catálogo de tu biblioteca nacional para ver cómo figura una persona con obra publicada. Si hay dos autores homónimos, la fecha, el subtítulo o un identificador de persona ayudan a no mezclarlos.
 
-Un aviso útil dice título, autor, año, licencia con nombre y versión, enlace al texto legal, exclusiones y cómo atribuir. Ejemplo inventado: «Manual de redacción científica, © 2026 Mauricio Valdivia. Disponible bajo la licencia Creative Commons Atribución-NoComercial 4.0 Internacional. Las figuras 2 y 3 y la fotografía de la página 12 quedan excluidas».
+El orden de nombre y apellidos cambia entre culturas y los formularios suelen pensar en una sola. Pregunta a la persona cómo quiere figurar y comprueba cómo lo ordena el sistema. **Ejemplo ficticio.** «Uriarte-Loizaga» aparece en un catálogo bajo la U y en otro bajo la L porque alguien interpretó el guion como dos apellidos. La corrección se pide con la forma exacta.
 
-Para atribuir una obra ajena bajo CC, incluye, si constan, autor, título, fuente, licencia y cambios hechos. Puedes cumplirlo de forma razonable según el medio.
+### Idioma y variedad
 
-**Ejemplo.** «Adaptado de "Guía de citas" de P. Iturra, con licencia CC BY 4.0; se cambiaron los ejemplos».
+El campo de idioma suele admitir códigos normalizados. Indica el idioma de la narración, que puede diferir del idioma original de la obra: un libro traducido se declara en la lengua en que se oye, y el original y el traductor van en sus campos. Si contiene pasajes largos en otra lengua, menciónalo en la sinopsis.
 
-### El acceso abierto y el negocio
+La variedad del español no siempre tiene campo. Cuando importa, como en una obra narrada con acento del lugar que retrata, puede decirse en la descripción sin convertirlo en reclamo ni en juicio sobre otras variedades.
 
-Publicar en abierto no impide ingresar: se puede vender la edición impresa, ofrecer talleres o recibir financiación. Pero con BY, otra persona también puede vender copias. Con NC, se reserva el uso comercial para quien pida permiso. Decide qué modelo sostiene el proyecto.
+### Versión, edición y relación entre formatos
 
-### Metadatos y descubribilidad
+Declara si es íntegra o abreviada. Si es dramatizada, con reparto y sonidos, dilo, porque es una experiencia distinta. Si la versión de audio incorpora textos que no están en el libro, como una entrevista final, anótalo. Y si hay dos grabaciones de la misma obra, cada una con su narrador, distínguelas claramente.
 
-Si la licencia no viaja en el archivo y la ficha, quienes quieran reutilizar no la verán. Inclúyela en la página de créditos, los metadatos del ebook, la ficha del repositorio y junto a cada recurso descargable.
+Los canales suelen relacionar los formatos de un libro en una misma página a partir de datos coincidentes o de identificadores. Cuando el título o la autoría difieren en una letra, la relación puede no producirse. Revisa esa conexión después de publicar y pide el enlace si falta.
 
-### Accesibilidad y reutilización
+### Las series
 
-Un recurso abierto es más útil si es accesible: estructura, texto alternativo en imágenes, formatos editables. ND puede dificultar adaptar el material para quien lo necesita.
+En una serie, el nombre de la serie y el número de volumen son campos propios. No los metas en el título de forma distinta en cada entrega. Un oyente que termina el segundo libro y busca el tercero depende de que el número esté bien. Si el orden de lectura no coincide con el de publicación, explica cuál recomiendas en la descripción.
 
-### Qué pasa si alguien incumple
+La continuidad de voz también es un dato útil: si cambia la narradora entre volúmenes, la ficha lo mostrará y conviene que el público no se sorprenda.
 
-Sus derechos bajo la licencia terminan y queda como quien usa sin permiso. Puedes avisar y pedir corrección. Muchos casos se resuelven corrigiendo la atribución en el plazo.
+### Versionar los datos
 
-### Licenciar partes distintas de un libro
+Los metadatos cambian: se corrige una errata, se actualiza una biografía, llega una nueva materia. Lleva un registro de cambios de la hoja maestra con fecha, campo, valor anterior, valor nuevo, motivo y destinos ya actualizados. La última columna es la que evita el problema más común, que es creer que un cambio está hecho en todas partes cuando solo se hizo en una.
 
-Una sola obra puede llevar condiciones diferentes para sus partes, siempre que quede claro cuál cubre qué. El texto puede ir bajo BY-SA, unas plantillas bajo CC0 para que se copien sin trámite, unas fotografías con todos los derechos reservados porque son de otra persona y un fragmento citado al amparo de una excepción. La claridad es la condición: quien reutiliza debe saber, sin adivinar, qué puede hacer con cada cosa.
+Designa una persona responsable de la hoja. Si cualquiera puede editarla sin aviso, volverá a haber tres versiones de un nombre. Puede haber muchas personas que propongan y una que aplique.
 
-La forma práctica es una tabla en la página de créditos o un anexo que diga, elemento por elemento, su licencia. Junto a cada imagen conviene una línea con su origen. Si un fragmento de tu propia obra tiene otra condición, dilo en ese lugar. Un aviso general seguido de «salvo indicación en contrario» solo funciona si las indicaciones existen.
+### Datos que no se deben publicar
 
-**Ejemplo.** «Texto: BY-SA 4.0. Plantillas del anexo B: CC0. Fotografías de las páginas 3 a 9: todos los derechos reservados por su autora».
+La carpeta del proyecto contiene teléfonos de personas consultadas para pronunciar, importes, contratos, domicilios y audios de pruebas. Nada de eso va en etiquetas ni en nombres de archivo. Revisa las etiquetas antes de entregar: algunos programas escriben solos el nombre del usuario del ordenador, comentarios o rutas. Ábrelas y borra lo que no deba viajar.
 
-**Contraejemplo.** Varias secciones con condiciones distintas y ningún aviso por sección. Quien reutiliza acaba suponiendo lo más amplio.
+La imagen de portada también puede llevar datos incrustados por la cámara o el programa de diseño. Expórtala limpia. Y no subas a un servicio en línea de edición de etiquetas archivos inéditos sin autorización.
 
-### La versión importa
+### Qué mira quien cataloga
 
-Las licencias tienen versiones, y la 4.0 introdujo cambios respecto de las anteriores, entre ellos el tratamiento de los derechos morales y el restablecimiento tras una infracción corregida. Si tomas una obra con una versión antigua, lee las condiciones de esa versión y no las de la actual. Si publicas algo nuevo, elige la vigente, salvo razón en contra. Antes había además versiones adaptadas a distintos países: comprueba cuál declara la obra que quieres reutilizar.
+Una bibliotecaria que incorpora el audiolibro necesita identificar sin ambigüedad: título, responsabilidad de cada persona, editor, año, duración, idioma, identificador y soporte o forma de acceso. Pensar en ella es una buena prueba: si tu ficha responde a esas preguntas, también sirve a la mayoría de oyentes. Si obliga a adivinar quién narra o si es abreviada, falla a ambos.
 
-Cita siempre el nombre completo y el número, por ejemplo «CC BY-NC 4.0». «CC BY» sin versión deja una duda que alguien tendrá que resolver más tarde.
+### Créditos hablados: el metadato que se oye
 
-### Qué pasa al combinar obras con licencia
+Los créditos de apertura y de cierre son datos dichos en voz alta. Suelen incluir título, subtítulo, autoría y narración al principio, y al final el fin de la obra, los avisos de derechos que correspondan y quién produjo. Qué se exige y en qué orden depende del canal; redáctalos leyendo su requisito y tomando cada nombre de la hoja maestra.
 
-Si haces una antología con textos de distintas licencias, cada uno conserva la suya. Una obra BY puede incorporarse a un conjunto con condiciones propias, respetando su atribución. Pero si mezclas los materiales en una obra nueva, no puedes imponer al resultado condiciones que contradigan las de las partes. Un texto BY-NC y otro BY-SA, fundidos en un mismo capítulo, pueden exigir condiciones que no se pueden cumplir a la vez.
+Tienen dos particularidades. Cambiar un dato hablado cuesta una nueva grabación, así que conviene aprobarlos por escrito antes. Y el oyente sin pantalla solo sabe quién narra por lo que oye. Incluye a la narradora, a la traductora si la hay y la indicación de versión íntegra o abreviada cuando proceda. Evita leer direcciones largas o listas de redes sociales: no se retienen y algunos canales no las admiten.
 
-Antes de mezclar, haz una tabla con cada fuente y su licencia, y piensa en el producto final: ¿se venderá?, ¿se adaptará?, ¿bajo qué licencia saldrá? Si dos condiciones chocan, separa los materiales, elige otra fuente o pide permiso aparte. Ante dudas serias, consulta las preguntas frecuentes de Creative Commons o a un especialista.
+**Ejemplo ficticio.** «Oficios del muelle. Crónicas de Punta Cardeña. De Julián Ferreiro. Narrado por Nadia Soler». Al cierre: «Has escuchado Oficios del muelle, en versión íntegra». El resto de avisos se añade según el contrato.
 
-**Ejemplo.** Un equipo reúne lecciones BY y BY-SA. El conjunto puede salir BY-SA, atribuyendo cada pieza.
+### La muestra
 
-**Contraejemplo.** Meter un texto BY-NC-ND dentro de un manual que promete adaptaciones libres.
+La muestra es la puerta de entrada y también es un archivo con datos. Elige un fragmento que represente la obra: la voz, el tono y algo de su interés, sin destripar un final. Debe empezar en un lugar comprensible sin contexto y terminar en una frontera natural. Algunos canales la generan solos a partir del comienzo, y entonces el primer capítulo, con sus preliminares, pesa el doble; otros permiten subirla. Infórmate.
 
-### Cómo elegir como institución o editorial
+Nómbrala claramente para que no se confunda con un capítulo, masterízala con la misma cadena y anota en la hoja de dónde se extrajo, con minuto de inicio y fin.
 
-Si la decisión no es de una sola persona, hace falta un procedimiento. ¿Quién puede decidir publicar en abierto? ¿Con qué permisos de cada colaborador? Cada autor, traductor, ilustrador y fotógrafo debe haber autorizado la licencia, porque el proyecto solo puede licenciar lo que tiene. Incluye una cláusula en los contratos que diga expresamente que la obra se publicará con determinada licencia, cuál y con qué atribución.
+### Cuando varias ediciones comparten ficha
 
-Para proyectos financiados, verifica qué exige el financiador y si hay excepciones para materiales de terceros. Guarda la decisión por escrito con la fecha y la versión.
+Puede ocurrir que un canal agrupe por error la grabación de una obra con la de otra que se llama igual, o que junte la versión abreviada con la íntegra. Las pistas son reseñas que hablan de otra cosa, una duración que no corresponde o una portada ajena. Reúne los identificadores de ambas y pide la separación con los datos en la mano. Para prevenirlo, sirven un identificador propio, el subtítulo y el nombre de quien narra.
 
-**Ejemplo.** Una editorial universitaria pide a cada autor de un volumen colectivo que firme: «autorizo que mi capítulo se publique con licencia CC BY 4.0». Sin firma, ese capítulo se marca como excluido.
+### Probar en reproductores distintos
 
-### Comunicar lo que se permite en lenguaje sencillo
+Lo que se ve bien en un programa puede verse mal en otro. Unos ordenan por número de pista, otros por nombre de archivo, algunos por fecha de copia. Unos muestran la imagen incrustada y otros buscan un archivo suelto en la carpeta. Algunos tratan cada capítulo como una canción y lo mezclan al azar si el usuario tiene activado el modo aleatorio.
 
-El aviso legal cumple, pero a muchos lectores les conviene una frase más clara. Añade, sin sustituir la licencia: «Puedes copiar y adaptar este libro para tus clases; no puedes venderlo sin escribirnos; dinos si lo usas». La frase final no es una condición, sino una invitación. Asegúrate de que tu explicación no contradiga el texto legal; en caso de duda, prevalece la licencia.
+Si vendes archivos directamente, prueba al menos en un teléfono de cada sistema común y en un ordenador, con una copia limpia descargada como lo haría el comprador. Comprueba el orden, los nombres visibles, la portada, que la posición se recuerda y que los caracteres con tilde se ven correctamente. Si los acentos aparecen como símbolos extraños, suele haber un problema con la codificación de texto de las etiquetas, que se corrige eligiendo una codificación compatible al escribirlas y volviendo a probar.
 
-Ofrece además un contacto para pedir usos que la licencia no permite, como una edición comercial. Licenciar en abierto no impide conceder permisos aparte a quien los necesite.
+Acompaña la descarga con instrucciones breves sobre cómo escuchar. Evita muchas consultas y reconoce que no todo el mundo sabe mover una carpeta de audio a su teléfono. Si las instrucciones son largas, es señal de que el formato de entrega necesita revisarse.
 
-### El abierto y el ciclo del libro
+### El coste de un dato tardío
 
-Publicar en abierto cambia el trabajo de la producción. Hay que entregar formatos que permitan reutilizar: texto estructurado, imágenes aparte, fuentes editables cuando sea posible. Hay que asignar identificadores, depositar en un repositorio y registrar la licencia en sus metadatos. Hay que pensar en la preservación: quién mantendrá el archivo si cambia la web. Y hay que cuidar la integridad de las versiones: numera y fecha cada edición para que una corrección no se confunda con una adaptación de terceros.
+Corregir antes de publicar es editar una celda. Después puede implicar volver a enviar archivos, esperar revisiones, convivir semanas con dos versiones y explicar el error a quien lo sufre. Por eso la revisión de la hoja maestra merece un momento propio en el calendario, con otra persona leyendo nombres y títulos letra por letra, y no los cinco minutos previos al envío.
 
-Si después publicas una edición revisada, decide si la licencia se aplica igual. Lo más simple es mantenerla, y anunciar los cambios.
+### La prueba de la petición en una biblioteca
 
-### Mitos que conviene despejar
+Antes de dar la hoja por cerrada, imagina que alguien pide tu audiolibro en un mostrador sin tener el enlace. Dirá, quizá, «el de los calafates que narra una mujer del pueblo». ¿Podría encontrarlo quien atiende? Depende de que el subtítulo, la materia, la descripción y el nombre de la narradora contengan lo que una persona recuerda. Escribe tres formas en que alguien podría pedir tu obra y comprueba que cada una tiene un dato que responde. Si ninguna lo hace, la ficha describe el libro como lo ve quien lo produjo y no como lo busca quien lo quiere.
 
-«Con Creative Commons pierdo mis derechos»: conservas la titularidad y la autoría; autorizas usos. «Con NC nadie puede ganar dinero nunca»: tú sí puedes, y puedes autorizar aparte a otros. «Puedo ponerle CC a cualquier cosa que encontré»: solo a lo tuyo o a lo que puedas licenciar. «Atribuir es poner un enlace»: la atribución pide autor, título, licencia y cambios cuando constan. «Si nadie me reclama, no hay incumplimiento»: el incumplimiento existe aunque nadie lo note, y la licencia termina para quien incumple.
+No conviertas esta prueba en una lista de trucos. Se trata de describir con las palabras que la obra justifica. Añadir términos ajenos para aparecer en más búsquedas produce el efecto contrario: la gente llega, no encuentra lo que buscaba y se va con una impresión peor.
 
-### Un caso difícil: datos, tablas y hechos
+### Quién puede cambiar un dato
 
-Un manual trae tablas con datos. Los datos en sí pueden no estar protegidos, como viste en Derecho de autor: principios, mientras que la selección y la disposición quizá sí, y en algunos lugares hay derechos específicos sobre bases de datos. Una licencia CC sobre el libro no crea derechos sobre hechos libres ni puede prohibir que alguien use un dato suelto. Si quieres que los datos se usen sin trabas, decláralos aparte, por ejemplo con CC0, y explica de dónde vienen.
-
-**Ejemplo.** «Los datos de las tablas del capítulo cuatro se ofrecen con CC0; la redacción y los gráficos, con BY 4.0».
-
-### Qué hacer al encontrar un uso fuera de la licencia
-
-Primero comprueba: ¿es el uso realmente contrario a la licencia o está amparado por una excepción? Las excepciones no dependen de la licencia. Si es contrario, documenta, escribe con calma, explica qué condición falta y ofrece el modo de corregirlo. Muchas infracciones son descuidos de atribución. Si es un uso comercial bajo NC que te interesa, puedes transformarlo en un acuerdo.
-
-### Licencias en el ciclo de un proyecto
-
-Una decisión de licencia atraviesa todo el proyecto, así que conviene tomarla al principio. Al contratar colaboradores, di que la obra se publicará en abierto y con qué licencia; algunos preferirán no participar o pedirán otra remuneración, y es justo que lo sepan antes. Al conseguir permisos de terceros, pregunta si aceptan quedar bajo la licencia o solo dentro de esta edición. Al diseñar, reserva espacio para el aviso y las exclusiones. Al publicar, sube el archivo con los metadatos correctos. Al corregir, registra la versión.
-
-Cuando la decisión llega al final, se descubre que la mitad del material no puede licenciarse, que un colaborador no estaba de acuerdo o que una imagen solo tenía permiso para papel. Ese descubrimiento tardío obliga a excluir, sustituir o retrasar. Un inventario desde el comienzo, como el que hiciste en la clase de titularidad, lo evita.
-
-**Ejemplo.** Una autora pide a su ilustrador, antes de empezar, una autorización que diga: «Las ilustraciones se publicarán con licencia CC BY-NC 4.0 junto con el libro». El ilustrador pide conservar la exclusividad de los originales impresos en otros soportes, y lo acuerdan.
-
-### Qué pasa con las ilustraciones y los personajes
-
-Una licencia sobre un libro ilustrado puede tener efectos que el autor no imaginó. Si licencias las imágenes con BY, alguien podrá dibujar camisetas con tu personaje, usarlo en un anuncio o en un producto que no te gusta, siempre que atribuya. Si solo querías que circulara el texto, licencia el texto y reserva las imágenes. Si quieres que los docentes copien las ilustraciones pero no que se vendan objetos con ellas, considera NC, sabiendo que lo dudoso seguirá siendo dudoso.
-
-Los nombres y marcas no quedan cubiertos por las licencias CC. Si registraste un nombre de colección como marca, la licencia no autoriza a usarlo para identificar productos de otros. Conviene decirlo en el aviso para que nadie confunda la libertad de copiar el texto con la de presentarse como la colección.
-
-**Ejemplo.** «El texto está bajo BY 4.0; el nombre de la colección y su logotipo no se licencian».
-
-### Pensar el acceso y la sostenibilidad
-
-Un proyecto abierto necesita sostén. Alguien mantiene la web, corrige errores, responde preguntas y prepara nuevas versiones. Antes de publicar, anota quién lo hará y con qué recursos. Un manual abierto sin mantenimiento envejece y puede difundir datos desactualizados con la apariencia de autoridad. Incluye la fecha de cada versión y una nota sobre cómo informar errores.
-
-El acceso abierto no sustituye la calidad. Un texto que cualquiera puede copiar también puede copiarse con sus fallos. Una revisión antes de abrirlo es más importante que en un libro de venta, porque circulará más allá de tu control.
-
-### Guardar la evidencia de la licencia ajena
-
-Cuando uses material bajo licencia, guarda una captura o copia fechada de la página donde se declaraba, con autor, licencia y versión. Las páginas cambian o desaparecen. La licencia concedida no se pierde por ello, pero probar que existía cuando la usaste puede ser necesario.
-
-Comprueba además que quien declaró la licencia parecía tener derecho a hacerlo. Una foto subida por alguien que no la tomó puede llevar una etiqueta CC que no vale nada. Si hay señales de duda, como la misma imagen con otro autor en otra página, busca otra fuente.
-
-**Ejemplo.** Antes de usar un mapa marcado CC BY, buscas su origen, ves que coincide con la institución que lo publicó y archivas la página.
-
-**Contraejemplo.** Tomar una imagen de un blog que la etiqueta como libre sin decir quién la hizo.
-
-### Preguntas que conviene hacer a un colaborador
-
-Antes de publicar un libro abierto con varias manos, pregunta a cada colaborador y anota la respuesta. ¿Entiendes que cualquiera podrá copiar y, según la licencia, adaptar tu aportación? ¿Aceptas que no se puede retirar? ¿Quieres que se te atribuya con un nombre determinado? ¿Alguno de tus materiales tiene restricciones de terceros? ¿Estás de acuerdo con la condición comercial elegida?
-
-La conversación evita que alguien descubra, cuando el libro ya circula, que su dibujo aparece en una publicación que nunca quiso. Y deja constancia de que cada autorización fue informada, no una firma al final de una cadena de correos.
-
-### Qué hacer si cambias de opinión sobre el futuro
-
-No puedes recuperar lo concedido, pero sí decidir qué hacer con lo nuevo. Una edición revisada puede salir con otras condiciones si la aportación nueva es tuya y si el material anterior que incorpora lo permite. Declara con claridad qué es nuevo y qué proviene de la edición abierta, para no crear confusión. Las personas que ya usan la versión anterior podrán seguir haciéndolo, y eso es parte del trato que hiciste.
-
-**Ejemplo.** La segunda edición de un manual añade tres capítulos y se publica con las mismas condiciones de la primera para no fragmentar a los usuarios. El autor lo explica en la portada.
-
-**Contraejemplo.** Publicar una segunda edición cerrada que copia la primera y avisar que «ya no se permite» usar la anterior. La primera sigue libre bajo su licencia.
-
-### Un recordatorio sobre las excepciones
-
-Las licencias no quitan nada de lo que la ley ya permite. Cuando un uso está amparado por una excepción, como una cita analizada, quien lo hace no necesita cumplir las condiciones de la licencia para ese uso. El propio texto de la BY 4.0 lo dice así: donde se apliquen excepciones y limitaciones, la licencia no rige para ellas. Por eso no escribas avisos que pretendan prohibir lo que la ley autoriza, como citar para criticar tu libro; además de inútil, confunde a los lectores.
-
-Al revés, no confíes en que una excepción cubra lo que la licencia deja fuera. Si tu uso no está amparado ni licenciado, pide permiso. La licencia amplía las posibilidades; no reemplaza el análisis que aprendiste en Excepciones y límites.
-
-### Traducir una obra con licencia
-
-Si traduces un texto bajo una licencia que permite adaptaciones, la traducción es una obra derivada con tu aportación. Debes atribuir el original, indicar que es traducción y respetar las condiciones heredadas: con compartir igual, tu versión saldrá con la misma licencia o una compatible; sin compartir igual, puedes elegir las condiciones de tu parte, sin quitar las del original. Indica además qué versión de la obra tradujiste y en qué fecha, para que quien la use pueda volver a la fuente y notar actualizaciones.
-
-**Ejemplo.** «Traducción al español de la versión 2 de la guía original, con licencia CC BY 4.0; los ejemplos se adaptaron al contexto local».
-
-Si la traducción se hace entre varias personas, acuerden antes cómo se nombrará a cada una y quién responderá las preguntas de quienes quieran reutilizarla. Ese acuerdo también debe decir si alguien conserva el derecho de autorizar por separado un uso comercial de la versión traducida, y con qué reparto entre quienes participaron.
+Una hoja maestra sin dueño se llena de correcciones cruzadas. Asigna a una persona la última palabra y pide que los cambios lleguen con su motivo y su fuente: el contrato para los nombres y derechos, el archivo medido para la duración, la autora o el autor para la sinopsis que lo interpreta. Cuando alguien corrige algo directamente en un canal, la corrección debe volver a la hoja el mismo día, porque de lo contrario el siguiente envío restaurará el error. Revisa también quién tiene acceso a las cuentas de publicación y qué ocurre si esa persona no está. Un dato bien escrito que nadie puede actualizar acaba siendo un dato falso en cuanto cambian el precio, la disponibilidad o un nombre.
 
 ## Ejemplo guiado
 
-### Caso: el manual de Mauricio
+### Caso 1: arreglar la ficha de Julián
 
-Todo es ficticio.
+**Paso 1, listar errores.** Apellido del autor mal escrito, narradora con dos nombres, capítulos desordenados, portada estirada, versión audio difícil de encontrar.
 
-Mauricio quiere circulación gratuita, adaptación docente y que no se venda sin aviso. Primero comprueba titularidad: el texto es suyo; las figuras son de una revista y la foto de una colega. Escribe a ambos; la revista no autoriza licencia abierta, la colega autoriza solo en este manual.
+**Paso 2, buscar la causa.** Cada persona escribió los datos de memoria en un formulario distinto. Los archivos se llamaban `cap1`, `cap2`, `cap10`. La portada se adaptó con prisas.
 
-Segundo, escenarios:
+**Paso 3, crear la hoja maestra.** Con el contrato delante se fijan las grafías. Se pregunta a Nadia cómo quiere figurar; responde «Nadia Soler».
 
-| Escenario | ¿Lo quiere? | Condición que lo refleja |
-| --- | --- | --- |
-| Docente cambia ejemplos | Sí | Sin ND |
-| Editorial imprime y vende | No sin acuerdo | NC |
-| Lo adaptado queda abierto | Prefiere que sí | SA |
-| Empresa usa en curso pagado | No sin acuerdo | NC |
+**Paso 4, renombrar y etiquetar.** Ceros delante, nombres con el título del capítulo, etiquetas coherentes. Se guarda una tabla de correspondencia con los nombres anteriores.
 
-Elige **CC BY-NC-SA 4.0**. Pros: permite adaptación y compartir, mantiene la apertura y reserva el comercio. Contras: la definición de «comercial» deja dudas para instituciones con cuota; no puede mezclarse en proyectos que exigen uso comercial; es irrevocable.
+**Paso 5, rehacer la portada.** Cuadrada, recompuesta, con permiso confirmado de la ilustradora.
 
-Antes pensaba poner solo «Creative Commons». Después escribe:
+**Paso 6, pedir la corrección.** Teresa envía al canal el identificador del título y los campos exactos. Anota la fecha y revisa una semana después.
 
-> «Este manual, salvo las excepciones señaladas, está disponible bajo licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Figuras 2 y 3 reproducidas con permiso de la revista, no incluidas en la licencia. Fotografía de la página 12 de una colega, no incluida».
+**Paso 7, comprobar.** Busca «Ferreiro» y aparece. El orden de capítulos es correcto. La edición impresa y la sonora quedan relacionadas tras pedirlo.
 
-Sustituye las figuras por gráficos propios para que el manual quede más libre.
+### Caso 2: una sinopsis que no sirve
 
-Antes de este análisis Mauricio creía que bastaba una etiqueta. Ahora sabe qué autoriza, qué excluye, qué no podrá retirar y qué preguntará si una institución con cuota quiere usar el manual. Guarda los correos de la revista y de su colega junto a la decisión, con la fecha en que la tomó.
+Texto inventado: «El audiolibro más esperado. Una obra maestra imprescindible sobre el mar que te cambiará la vida». No dice quién narra, de qué trata, cuánto dura ni para quién. Reescritura: «Doce crónicas independientes sobre los oficios del muelle de Punta Cardeña: redes, calafates, lonja. Narradas por Nadia Soler. Versión íntegra, con complemento descargable de tablas». Es menos grandilocuente y permite decidir.
 
-### Caso 2: la traducción solidaria
+### Caso 3: el comentario que se escapó
 
-Una organización pide traducir el manual de Mauricio al portugués. Con la licencia BY-NC-SA, puede hacerlo sin pedir permiso si no tiene fin comercial, atribuye, indica que es traducción y comparte la versión con la misma licencia. La organización vende los ejemplares impresos a precio de costo para pagar la imprenta. ¿Es comercial? Mauricio no puede asegurarlo solo mirando el precio. Le responde, en un texto inventado:
+Caso inventado. Antes de la venta directa, Teresa abre las etiquetas de los archivos finales. En el campo de comentarios de tres capítulos aparece una nota interna de Bruno: «ojo, Nadia se equivoca en el apellido, revisar». En otro figura como artista el nombre de usuario del portátil. Nada de eso se veía en la lista de archivos ni en el reproductor de la editora.
 
-> «La licencia permite usos no comerciales. Como la venta a costo plantea dudas, prefiero darles por escrito un permiso específico para una tirada de hasta trescientos ejemplares en su programa, con la atribución de la licencia».
+Borra los campos, fija en el editor una plantilla de etiquetas con los valores de la hoja maestra y añade a la verificación previa un paso: abrir las etiquetas de todos los archivos con un programa que muestre todos los campos, no solo los principales. Exporta de nuevo, comprueba que los niveles no han cambiado y anota la versión. El error era pequeño y habría viajado a cada comprador.
 
-El permiso aparte resuelve la duda sin cambiar la licencia pública. Observa que la traducción seguirá bajo la misma licencia: quien la reciba podrá reutilizarla en las mismas condiciones, pero no podrá apoyarse en el permiso especial, que era solo para la organización. Conviene que la carta lo diga.
+### Qué enseñan estos casos
+
+En los tres casos la solución no fue escribir más datos, sino decidir de dónde sale cada uno y revisarlo donde otra persona lo va a ver. Una ficha se corrige en la hoja maestra y después en cada destino; una sinopsis se prueba preguntando qué entendió quien la leyó; una etiqueta se comprueba abriendo el archivo exportado. Cuando repitas el ejercicio con tu obra, anota junto a cada corrección cómo la habrías detectado antes de publicar. Esa lista breve es tu control para el siguiente envío.
 
 ## Práctica
 
-### Taller: elegir y avisar
+### Taller: hoja de metadatos y carpetas
 
-**Materiales.** Un título real o simulado, textos legales de las licencias, hoja de trabajo.
+**Materiales.** Archivos del capítulo o una lista simulada de un libro completo, editor de etiquetas o el propio editor de audio, hoja de cálculo, portada de prueba.
 
-**Tiempo.** 80 minutos.
+**Tiempo.** Unas dos horas.
 
-1. **Titularidad (15 min).** Lista materiales y quién puede licenciarlos.
-2. **Propósito (10 min).** Una frase.
-3. **Escenarios (20 min).** Cinco usos imaginados y tu respuesta.
-4. **Elección (10 min).** Licencia y dos alternativas descartadas.
-5. **Aviso (15 min).** Redacción completa con exclusiones.
-6. **Comprobación (10 min).** Lee el texto legal y anota condiciones.
+1. **Hoja maestra (40 minutos).** Todos los campos de los cuatro grupos, con aprobación.
+2. **Nombres (20 minutos).** Regla escrita y aplicada a doce archivos.
+3. **Etiquetas (20 minutos).** Incrustar y comprobar en dos reproductores.
+4. **Portada (15 minutos).** Versión cuadrada, vista en miniatura.
+5. **Carpetas (10 minutos).** Crear la estructura.
+6. **Prueba ciega (15 minutos).** Otra persona busca un capítulo concreto y dice quién narra.
 
-**Entregables.** `eleccion-licencia.md`.
-
-Cierra pidiendo a una persona que no conoce el proyecto que lea solo tu aviso y diga qué puede hacer con el libro: copiarlo, adaptarlo, venderlo, traducirlo. Si su respuesta difiere de lo que quisiste, corrige el aviso o reconsidera la licencia antes de publicar.
+**Entregables.** `metadatos-audiolibro.md`, `estructura-de-archivos.md` y capturas de los reproductores.
 
 ## Ejercicios
 
-### 1. Traduce etiquetas
+### 1. Caza de incoherencias
 
-Explica en una frase cada una de las seis licencias.
+Recibe una ficha, unos créditos grabados y una portada con cinco diferencias sembradas por otra persona.
 
-**Criterio:** precisa adaptación y comercio. **Solución:** combina las condiciones BY, SA, NC, ND.
+**Criterio:** encuentras al menos cuatro y dices cuál es la fuente correcta. **Pista:** la fuente es la hoja maestra o el contrato, no la mayoría.
 
-### 2. Incompatibilidades
+### 2. Orden
 
-Indica si puedes mezclar un texto BY-NC con un proyecto que requiere uso comercial.
+Nombra treinta archivos para que se ordenen bien en cualquier reproductor.
 
-**Criterio:** justifica. **Pista:** la restricción viaja con el material.
+**Criterio:** la lista ordenada alfabéticamente coincide con el libro. **Solución comentada:** dos cifras fijas al comienzo, créditos con 00 y el número más alto, sin artículos ni tildes que alteren el orden.
 
-### 3. Atribución
+### 3. Sinopsis honesta
 
-Atribuye una imagen CC BY inventada.
+Escribe una sinopsis de 80 palabras para audio.
 
-**Criterio:** autor, título, licencia, cambios. **Pista:** enlaza el texto de la licencia.
+**Criterio:** dice tema, narración, versión y público sin superlativos. **Pista:** responde a lo que preguntaría un bibliotecario.
 
-### 4. Terceros
+### 4. Materias y claves
 
-Redacta exclusiones para un libro con tres materiales ajenos.
+Propón dos categorías y ocho palabras clave.
 
-**Criterio:** identifica cada uno. **Pista:** una nota por material.
+**Criterio:** todas describen contenido real. **Pista:** descarta las que solo sirven para atraer a quien busca otra cosa.
 
-### 5. Arrepentimiento
+### 5. Corrección trazable
 
-Simula que firmas una edición exclusiva después de licenciar con BY. Escribe qué pasa.
+Redacta la petición de corrección a un canal.
 
-**Criterio:** menciona irrevocabilidad. **Pista:** distingue versión nueva y antigua.
+**Criterio:** incluye identificador, campo, valor actual, valor correcto y prueba. **Pista:** una captura fechada ayuda.
 
-### 6. Metadatos
+### 6. Registro de cambios
 
-Escribe los campos de licencia que pondrías en la ficha de un repositorio para tu título.
+Corrige tres datos de tu hoja y documenta cada cambio con sus destinos.
 
-**Criterio:** nombre, versión, enlace y exclusiones. **Pista:** si alguien solo ve la ficha, debe entender qué puede hacer.
+**Criterio:** para cada cambio se ve qué copias están actualizadas y cuáles no. **Pista:** enumera los destinos antes de tocar el primero: etiquetas, formulario de cada canal, página propia, créditos y portada.
+
+### 7. Créditos y muestra
+
+Redacta los créditos de apertura y cierre de tu obra y elige la muestra con su minuto de inicio y fin.
+
+**Criterio:** cada nombre coincide con la hoja maestra, los créditos se entienden sin pantalla y la muestra se comprende sin contexto. **Pista:** dásela a alguien que no conozca el libro y pregunta de qué cree que trata.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Creative Commons» sin especificar | Creer que es una sola | Nombrar licencia y versión |
-| Licenciar material ajeno | No revisar titularidad | Excluir o pedir permiso |
-| NC sin pensar su alcance | Intuición | Probar escenarios |
-| ND en material educativo | Miedo a cambios | Elegir SA o BY |
-| Pensar que se puede revocar | No leer condiciones | Decidir antes de publicar |
-| Aviso sin enlace ni exclusiones | Prisa | Plantilla completa |
+| Nombres con grafías distintas | Se escriben de memoria | Hoja maestra y copiar |
+| Capítulos desordenados | Numeración sin ceros | Dos o tres cifras fijas |
+| Datos bien en el archivo y mal en la tienda | Formulario descuidado | Revisar lo publicado |
+| Mismo identificador para dos formatos | Se reutiliza el del impreso | Uno por producto, según la agencia y el canal |
+| Portada ilegible | Recorte del impreso | Recomponer en cuadrado |
+| Promesas en el título | Afán de promoción | Título limpio; lo demás, en su campo |
 
-El segundo es el más grave: quien confíe en tu aviso puede infringir sin saberlo y reclamarte.
+El error con más consecuencias es declarar derechos o territorios que no se tienen. El más visible, los nombres mal escritos, que además dañan a la persona acreditada. Trata su corrección como urgente.
 
 ## Autoevaluación
 
-**1. ¿Qué es el copyleft?**
+**1. ¿Por qué una sola hoja maestra?**
 
 <details><summary>Respuesta</summary>
 
-Usar el derecho de autor para permitir usos amplios exigiendo que las versiones derivadas se compartan con las mismas libertades.
+Para que cada dato se decida una vez y todas las copias coincidan; corregir es cambiar la fuente y propagar.
 
 </details>
 
-**2. ¿Qué condición llevan todas las licencias CC?**
+**2. ¿Qué límite tienen las etiquetas incrustadas?**
 
 <details><summary>Respuesta</summary>
 
-La atribución. CC0 no es una licencia con condiciones sino una dedicación al dominio público.
+Muchos canales las ignoran y muestran los datos de su formulario. Sirven sobre todo cuando el archivo circula fuera.
 
 </details>
 
-**3. ¿Se puede revocar una licencia CC?**
+**3. ¿Por qué `2` va después de `10`?**
 
 <details><summary>Respuesta</summary>
 
-No, salvo incumplimiento, y quien ya la recibió la conserva.
+Porque el orden alfabético compara carácter a carácter. Con `02` y `10` se ordenan bien.
 
 </details>
 
-**4. ¿Qué permite BY-ND?**
+**4. ¿Comparten ISBN el impreso y el audio?**
 
 <details><summary>Respuesta</summary>
 
-Compartir copias sin adaptar, incluso con fines comerciales, con atribución.
+La práctica general es asignar uno por formato; las condiciones dependen de la agencia del país y del canal.
 
 </details>
 
-**5. ¿Puede una licencia cubrir una foto ajena incluida?**
+**5. ¿Qué declaras sobre accesibilidad?**
 
 <details><summary>Respuesta</summary>
 
-Solo si su titular lo autoriza; si no, debe excluirse.
+Solo lo comprobado: navegación, complemento, transcripción si existe y tipo de voz.
 
 </details>
 
-**6. ¿Qué pasa si un usuario incumple y lo corrige pronto?**
+**6. ¿Cómo verificas que el título se puede encontrar?**
 
 <details><summary>Respuesta</summary>
 
-En la BY 4.0 sus derechos se restablecen si corrige en treinta días desde que lo descubre.
-
-</details>
-
-**7. ¿Recomienda CC usarse en software?**
-
-<details><summary>Respuesta</summary>
-
-No; aconseja licencias de software.
+Buscándolo como oyente por título, autor y narración, desde un dispositivo corriente y sin sesión de editor.
 
 </details>
 
@@ -471,70 +406,83 @@ No; aconseja licencias de software.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Licencia abierta | open license | Autorización pública con condiciones. |
-| Copyleft | copyleft | Licencia que exige compartir derivados igual. |
-| Atribución | attribution | Reconocimiento del autor y la fuente. |
-| Compartir igual | share alike | Misma licencia o compatible para lo derivado. |
-| No comercial | noncommercial | Prohíbe usos comerciales. |
-| Sin derivadas | no derivatives | No permite compartir adaptaciones. |
-| CC0 | CC0 | Dedicación al dominio público. |
-| Acceso abierto | open access | Lectura y reutilización según licencia sin barreras de pago. |
+| Metadatos | metadata | Datos que describen una obra o sus archivos. |
+| Hoja maestra | master metadata sheet | Registro único del que se copian los datos. |
+| Etiqueta incrustada | embedded tag | Dato guardado dentro del archivo de audio. |
+| ISBN | ISBN | Número internacional que identifica un producto editorial. |
+| Materia | subject category | Categoría temática asignada según un esquema. |
+| Manifiesto | manifest | Archivo que declara los recursos y el orden de una publicación. |
+| Complemento | supplement | Material que acompaña al audio. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `eleccion-licencia.md`: elección razonada de una licencia con pros, contras y texto de aviso.
+El artefacto es la hoja de metadatos completa y la estructura de carpetas y nombres.
 
 Lista de verificación:
 
-- Titularidad verificada y exclusiones.
-- Licencia nombrada con versión y enlace al texto legal.
-- Alternativas descartadas con razón.
-- Aviso completo.
-- Irrevocabilidad considerada.
+- Están los cuatro grupos de datos.
+- Los nombres coinciden con los contratos y con los créditos grabados.
+- La duración sale de los archivos.
+- Los nombres de archivo se ordenan bien.
+- Hay tabla de correspondencia entre nombres de trabajo y de entrega.
+- La portada se probó en miniatura y su licencia está confirmada o pendiente.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Razonamiento | Preferencia sin motivo | Propósito y efectos | Escenarios probados |
-| Titularidad | Sin revisar | Exclusiones | Permisos documentados |
-| Aviso | Genérico | Completo | También en metadatos |
+| Completitud | Faltan campos | Todos los necesarios | Con fuente y aprobación |
+| Orden | Desorden posible | Regla aplicada | Probado en dos reproductores |
+| Honestidad | Promesas o categorías engañosas | Descripción fiel | Incluye accesibilidad comprobada |
 
 ## Límites
 
-No cubre en detalle otras licencias abiertas, datos, ni la compatibilidad fina entre licencias. Las versiones y las políticas de CC pueden cambiar; verifica el texto vigente. La aplicación de la licencia en un país concreto depende de su ley.
+Una ficha completa y correcta facilita que la obra se encuentre, pero no asegura que se encuentre. La visibilidad depende también de la demanda, de la competencia, de cómo cada canal ordene sus resultados y de la promoción. Tampoco controlas todo lo que ocurre con tus datos: distribuidores y tiendas los transforman, recortan campos largos, aplican sus propias categorías o conservan durante un tiempo la versión antigua. Por eso la comprobación de lo publicado no se hace una sola vez. Programa una revisión a las pocas semanas y otra pasado un tiempo, sobre todo después de cambiar de proveedor o de corregir un campo importante, y conserva pruebas fechadas de lo que enviaste.
 
-Si usas inteligencia artificial para explicar licencias, comprueba contra el texto oficial y declara su uso. Si mezclas resultados generados, considera que la titularidad de lo generado puede ser incierta. Para accesibilidad, ofrece formatos editables. Sobre ética, no licencies trabajos de otros sin su conocimiento.
+No se enseña ONIX ni los sistemas internos de cada canal. Las reglas sobre portadas, identificadores y campos cambian y se consultan. Las prácticas de ISBN dependen del país.
 
-Nada de esto es asesoría legal.
+Sobre inteligencia artificial: puede proponer sinopsis y palabras clave, pero inventa contenidos, premios o comparaciones; revisa cada frase contra la obra y declara el uso cuando corresponda. Sobre ética: no uses nombres ajenos como reclamo. Sobre privacidad: no publiques datos personales más allá del crédito. Sobre derechos: los créditos y las licencias deben corresponder a los contratos, y esto no es asesoría legal.
 
-### ¿Si es CC puedo venderlo?
+### ¿Qué pongo si el narrador usa seudónimo?
 
-Depende de la condición NC. Con BY y BY-SA sí; con NC no.
+El nombre que figure en su contrato como crédito público. Guarda el nombre legal solo donde haga falta para pagos y derechos, con acceso restringido.
 
-### ¿El aviso © es compatible con CC?
+### ¿Puedo cambiar la sinopsis después?
 
-Sí: conservas la titularidad y la licencia dice qué permites.
+Muchos canales lo permiten. Cambia primero la hoja maestra y anota la fecha, para que las demás copias se actualicen y para saber qué versión estaba publicada.
+
+### ¿Hace falta rellenar campos que nadie va a ver?
+
+Rellena los que sirven para la gestión, como territorios, titulares, licencias y fechas, aunque no se publiquen. Son los que alguien buscará cuando haya una reclamación, una renovación o una liquidación que no cuadra. Los campos opcionales que no puedas sostener con un dato cierto es mejor dejarlos vacíos que completarlos por apariencia.
+
+### ¿Quién aprueba la hoja maestra?
+
+Alguien con autoridad editorial, con la conformidad de las personas acreditadas sobre su propio nombre. Deja constancia de la fecha. Sin una aprobación clara, cada discrepancia posterior se vuelve a discutir desde el principio.
+
+### ¿Qué hago si un canal cambia mi título o mi categoría?
+
+Averigua primero por qué: puede haber una regla sobre signos, longitud o palabras promocionales. Si el cambio altera la identificación de la obra o confunde al oyente, pide la corrección por escrito con la fuente, que es la portada y el contrato. Si es una limitación del sistema, anótala en la hoja como excepción de ese destino para que nadie intente arreglarla cada mes.
 
 ## Fuentes
 
-- Creative Commons, página de licencias CC. Qué respalda: las seis licencias y sus condiciones (oficial, consultada el 2026-12-26).
-- Creative Commons, texto legal de Atribución 4.0 Internacional. Qué respalda: concesión, atribución, duración y restablecimiento (oficial, consultada el 2026-12-26).
-- Creative Commons, preguntas frecuentes. Qué respalda: irrevocabilidad, derechos morales, sociedades de gestión, terceros y software (oficial, consultada el 2026-12-26).
-- Creative Commons, resumen de CC0 1.0. Qué respalda: la dedicación al dominio público (oficial, consultada el 2026-12-26).
-- GNU Project, página sobre copyleft. Qué respalda: la definición de copyleft y la licencia de documentación (oficial, consultada el 2026-12-26).
+- W3C, *Audiobooks*, recomendación de 2020. Qué respalda: manifiesto, orden de lectura, duraciones, narración y portada de una publicación de audio (oficial, consultada el 2026-12-26).
+- Agencia Internacional del ISBN, manual del usuario. Qué respalda: asignación de identificadores distintos a formatos distintos (sugerida, no consultada en esta versión).
+- EDItEUR, *ONIX for Books*. Qué respalda: existencia de un formato de intercambio de metadatos del sector (sugerida, no consultada en esta versión).
+- EDItEUR, *Thema*. Qué respalda: un esquema internacional de materias (sugerida, no consultada en esta versión).
+- ID3.org, especificación de etiquetas ID3. Qué respalda: los campos incrustados en MP3 (sugerida, no consultada en esta versión).
+- ACX (Audible), requisitos de portada y de entrega. Qué respalda: que la portada de audio tiene condiciones propias (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se conecta con Plazos de protección y dominio público y con Edición educativa, técnica y especializada.
+Esta clase aplica al audio lo que se estudia en Metadatos, identificadores y descubribilidad. Los nombres y medidas se comprueban con Estándares técnicos de entrega (ACX y otros), y la ficha es el punto de partida de Marketing de audiolibros. La información de accesibilidad se amplía en Accesibilidad en audio y los avisos de derechos en Derechos de audio y contratos con narradores.
 
-El siguiente paso es Registros de obra y depósito. Sabes cómo autorizar en privado y en público; ahora verás cómo dejar constancia de que la obra es tuya y cuándo una institución debe recibir ejemplares. Lleva tu aviso de licencia: cuando registres, el ejemplar debería mostrarlo.
+El siguiente paso es Podcast narrativo y ficción sonora. Hasta aquí has seguido un libro leído por una voz. Ahora verás qué pasa cuando el sonido deja de ser solo el vehículo del texto y pasa a contar.
 
 ---
 
 <div align="center">
 
-**[← Clase 36.09](../../36/09/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.11 →](../../36/11/README.md)**
+**[← Clase 36.09](../../36/09/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.11 →](../../36/11/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

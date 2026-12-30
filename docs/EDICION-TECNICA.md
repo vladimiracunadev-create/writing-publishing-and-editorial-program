@@ -72,16 +72,16 @@ En un texto técnico un error de signo, una unidad mal escrita o un fragmento de
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 47 · Edición educativa, técnica y especializada](../partes/47-edicion-educativa-tecnica-y-especializada.md).
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md).
+- [Parte 48 · Edición educativa, técnica y especializada](../partes/48-edicion-educativa-tecnica-y-especializada.md).
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md).
 - Clases recomendadas:
-  - [47.05 · Edición técnica: manuales y documentación](../classes/47/05/README.md)
-  - [47.06 · Documentación de software y APIs](../classes/47/06/README.md)
+  - [48.05 · Edición técnica: manuales y documentación](../classes/48/05/README.md)
+  - [48.06 · Documentación de software y APIs](../classes/48/06/README.md)
   - [19.25 · Corrección de textos técnicos](../classes/19/25/README.md)
-  - [24.09 · LaTeX](../classes/24/09/README.md)
-  - [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
-  - [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)
-  - [47.17 · Proyecto: manual técnico o texto educativo completo](../classes/47/17/README.md)
+  - [25.09 · LaTeX](../classes/25/09/README.md)
+  - [29.15 · Figuras, tablas y datos suplementarios](../classes/29/15/README.md)
+  - [29.16 · Datos abiertos y reproducibilidad](../classes/29/16/README.md)
+  - [48.17 · Proyecto: manual técnico o texto educativo completo](../classes/48/17/README.md)
 
 ## 👥 Roles relacionados
 

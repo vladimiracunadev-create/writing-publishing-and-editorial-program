@@ -1,380 +1,356 @@
 <div align="center">
 
-# 📗 Clase 41.02 — Códice y libro manuscrito
+# 📗 Clase 41.02 — Público objetivo y posicionamiento
 
-**Bloque 41 · Historia del libro y de la edición · clase 2 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 2 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.01](../../41/01/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.03 →](../../41/03/README.md)**
+**[← Clase 41.01](../../41/01/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.03 →](../../41/03/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En la clase Orígenes: tablillas, rollos y papiros separaste dos preguntas: de qué está hecho un soporte y qué forma tiene. Guardaste un cuadro, `soportes-antiguos.md`, con una duda abierta sobre el rollo: qué tendría que cambiar en el objeto para que encontrar un pasaje fuera fácil. Esta clase responde a esa duda.
+En Marketing editorial: principios escribiste una página que empieza por conocer a quién le sirve el libro. Allí bastaba una descripción inicial. Aquí vas a convertirla en una ficha que otra persona pueda revisar, con evidencia a la vista, y en una frase que diga qué lugar ocupa tu libro frente a los que el lector ya conoce. Traes además, de las clases sobre metadatos y descubribilidad, la noción de categoría o materia con la que las tiendas y bibliotecas ordenan los libros.
 
-La respuesta tiene nombre: **códice**. Es el libro de hojas plegadas, cosidas por un lado y protegidas por tapas. Es la forma del libro que tienes en la estantería, y por eso cuesta mirarlo como una invención. Lo damos por natural. Aquí vas a desmontarlo.
+El caso es inventado. Ignacio Ferrer ha terminado *La marea no devuelve*, una novela negra ambientada en un puerto pesquero en declive. La protagonista es una inspectora de la lonja que descubre que las cajas declaradas no coinciden con las descargadas. Cuando su editora le pregunta para quién es la novela, Ignacio contesta: «Para cualquiera que disfrute de una buena historia». Suena generoso y no permite hacer nada: no indica en qué estantería ponerla, a quién enviarla ni qué decir de ella.
 
-El caso que nos acompañará es inventado. Rocío Araneda coordina un taller para personas adultas en una biblioteca y quiere explicar por qué «el libro cambió de forma». Ha preparado una frase: «El códice ganó porque era mejor». Uno de sus alumnos, que trabajó toda la vida en un archivo judicial, le responde que allí todavía había cosas guardadas en rollos y legajos, y que habrá que explicar qué significa «ganar». Rocío decide rehacer la sesión con un libro casero de cuadernos cosidos en la mano.
-
-Vas a producir un archivo llamado `anatomia-codice.md`: un esquema de un códice con sus partes y materiales, y una explicación razonada de por qué mejoró la consulta, con sus condiciones y sus excepciones.
+Vas a producir `ficha-publico.md`, con dos perfiles de lector, una tabla de libros comparables y una frase de posicionamiento. Guarda también las notas de donde sale cada afirmación. Sin esas notas la ficha es una opinión con formato.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Nombrar las partes de un códice y explicar la función de cada una.
-2. Construir un cuaderno plegado y deducir cómo se relacionan folios, caras y páginas.
-3. Explicar varias causas de la difusión del códice sin reducirlas a una sola.
-4. Distinguir lo que el formato permite de lo que solo ocurre cuando alguien añade ayudas de consulta.
-5. Relacionar un cambio de forma con un cambio en la organización del saber, con un ejemplo concreto.
-6. Reconocer los límites de la afirmación «el códice reemplazó al rollo».
+1. Describir un perfil de lector mediante conductas, situaciones y lugares, no solo mediante datos demográficos.
+2. Reunir información sobre lectores sin recoger datos personales innecesarios ni inducir las respuestas.
+3. Elegir libros comparables con criterio y justificar por qué lo son.
+4. Redactar una frase de posicionamiento que diga para quién, qué es y qué lo distingue.
+5. Distinguir en una ficha lo observado, lo inferido y lo que todavía se ignora.
+6. Detectar un público demasiado amplio, demasiado estrecho o imposible de localizar.
 
 ## Por qué importa
 
-Cuando hoy decides que un manual lleve índice analítico, títulos corrientes en cada página o una tabla de contenidos detallada, estás usando recursos que se desarrollaron dentro del códice. Cuando un lector salta de una nota a la bibliografía y vuelve, ejecuta un movimiento que la forma plegada hizo cómodo. Entender cómo nacieron esas ayudas te permite decidir cuáles necesita un libro concreto y cuáles sobran.
+Casi todas las decisiones posteriores cuelgan de esta. La portada tiene que parecer interesante a alguien; la sinopsis, contestar a las dudas de alguien; el calendario de lanzamiento, contar con los lugares donde ese alguien está. Si la respuesta a «¿quién?» es «todos», cada una de esas decisiones se toma por gusto.
 
-También importa para el presente digital. Una pantalla con desplazamiento continuo recupera algo del rollo; la paginación y los enlaces recuperan algo del códice. Quien diseña un libro electrónico elige entre esas herencias, a veces sin saberlo. La historia de la forma ayuda a preguntar qué tipo de consulta se quiere favorecer.
+El problema tiene además una cara incómoda. Los datos demográficos dan una falsa sensación de precisión. «Mujeres de 35 a 55 años» parece concreto y no dice casi nada: dentro caben quien lee una novela al año y quien lee una a la semana, quien adora la intriga y quien la detesta.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Plegado y cuadernos | Una hoja doblada da varias páginas y se ordena en grupos | Explica la estructura física que aún usan los libros cosidos |
-| Dos caras | Se escribe en recto y verso | Aumenta el texto por superficie de soporte |
-| Acceso | Se abre por cualquier lugar | Facilita consultar, comparar y citar |
-| Ayudas de lectura | Capítulos, tablas, foliación, glosas | Convierten la posibilidad de saltar en búsqueda real |
-| Encuadernación | Tapas y costura protegen y ordenan | Permite reunir varias obras y conservarlas |
-| Convivencia | Rollo y códice coexisten durante siglos | Evita contar la historia como un interruptor |
+| Perfil de lector | Se describe situación, gusto y hábitos | Indica dónde buscar y qué decir |
+| Comparables | Se toma como referencia lo que ya se elige | Sitúa el libro en un mapa que el lector conoce |
+| Posicionamiento | Se declara una diferencia relevante | Da eje a portada, textos y canales |
+| Evidencia | Se anota de dónde sale cada dato | Permite corregir sin discutir por gusto |
+| Prioridad | Se ordenan perfiles principal y secundario | Evita repartir el presupuesto en partes inútiles |
+| Privacidad | Se recoge lo mínimo y con permiso | Protege a quien colabora y a quien pregunta |
 
 ## La idea, paso a paso
 
-### Qué es un códice
+### Qué es un público objetivo
 
-Un **códice** es un libro formado por hojas planas, reunidas por un borde, que se pasan una tras otra. Suele estar compuesto por **cuadernos**, grupos de hojas plegadas y encajadas, que se cosen y se cubren con tapas. La palabra procede del latín *codex*, que designaba un tronco o bloque de madera y pasó a nombrar el conjunto de tablillas y, después, el libro de hojas.
+El **público objetivo** es el grupo de personas al que dirigirás en primer lugar tus esfuerzos porque tienes razones para pensar que el libro les sirve y sabes cómo llegar a ellas. La definición pide dos condiciones a la vez. Si el libro les sirve pero no sabes dónde están, no puedes actuar. Si sabes dónde están pero no hay razón para que el libro les interese, actuarás en vano.
 
-La definición tiene dos partes que conviene separar. La primera es la unión por un lado, que es lo que permite pasar hojas. La segunda es la organización en unidades repetibles, los cuadernos, que permite fabricar libros gruesos sin que se deshagan. Un fajo de hojas sueltas no es un códice; una tira plegada en acordeón, como muchos libros mesoamericanos o algunos formatos asiáticos, resuelve la consulta de otra manera y tampoco lo es en sentido estricto.
+No es el conjunto de quienes leerán el libro. *La marea no devuelve* la leerá quizá un primo de Ignacio que no abre una novela desde el instituto. No hay que incluirlo. El público objetivo es una apuesta de trabajo, revisable, sobre dónde empezar.
 
-### Antecedentes: tablillas unidas y cuadernos de piel
+Tampoco es lo mismo que el comprador. En muchos libros quien paga no es quien lee: una abuela compra un álbum ilustrado, un departamento universitario recomienda un manual, una biblioteca adquiere para sus socios. Cuando ocurra, describe los dos papeles y di a quién habla cada mensaje.
 
-El códice no apareció de la nada. Los romanos usaban tablillas de madera, enceradas o escritas con tinta, unidas por cordones. Usaban también pequeños cuadernos de pergamino para notas y borradores, a veces llamados *membranae*. El poeta Marcial, a finales del siglo primero, menciona en sus epigramas ediciones de autores en este formato y alaba que sean cómodas para llevar de viaje. Es una señal de que la forma existía y también de que todavía había que presentarla como novedad.
+### Del dato demográfico a la conducta
 
-La causa de que un formato de borrador pasara a contener literatura es un tema de estudio. Lo que puedes afirmar con prudencia es la secuencia: primero hay usos auxiliares de hojas unidas, después aparecen obras copiadas en esa forma y más tarde el códice se vuelve la forma habitual del libro. La cronología general sitúa el cambio entre los siglos primero y quinto de nuestra era, con un momento de equilibrio alrededor del siglo cuarto, según los recuentos de manuscritos conservados.
+![Comparación entre describir por datos demográficos, por gustos genéricos y por situación y conducta de lectura](../../../assets/diagramas/clases/41-02-2.svg)
 
-Recuerda lo aprendido sobre el sesgo de supervivencia. Esos recuentos se hacen con lo que ha llegado hasta nosotros, que procede sobre todo de Egipto. Son una guía valiosa, no un censo.
+La comparación muestra que las tres descripciones no compiten por ser verdaderas: pueden serlo todas. Difieren en lo que permiten hacer. La demográfica sirve cuando la edad cambia de verdad el producto, como en la literatura infantil, o cuando hay que configurar un anuncio. La etiqueta de género ordena estanterías. La descripción por situación y conducta es la que sugiere acciones. La figura no vale como jerarquía absoluta: en un libro de texto, el nivel escolar puede ser la variable decisiva.
 
-### Cómo se construye: hoja, folio y página
+Una descripción por conducta responde a preguntas como estas: ¿qué ha leído en los últimos meses y terminó? ¿Cómo eligió esos libros? ¿En qué momento lee? ¿Qué le hace abandonar? ¿Dónde comenta o pregunta? ¿Qué formato usa? Observa que todas preguntan por hechos.
 
-Toma una hoja de papel y dóblala por la mitad. Has obtenido un **bifolio**: dos **folios**, cada uno con dos caras, cuatro **páginas** en total. La cara que queda a la derecha al abrir el libro se llama **recto**; su reverso, **verso**. Los manuscritos suelen citarse así, por folio y cara, no por número de página.
+### El lector de la ficha no es un personaje de fantasía
 
-Si encajas cuatro bifolios uno dentro de otro obtienes un cuaderno de ocho folios y dieciséis páginas, llamado a menudo **cuaternión**, muy frecuente en la Edad Media, aunque no el único. Varios cuadernos cosidos entre sí forman el volumen.
+En muchas guías se recomienda inventar una persona con nombre, fotografía y aficiones. La técnica puede ayudar a escribir con alguien en mente, pero tiene un riesgo: los detalles inventados se vuelven «datos». Si decides que tu lectora tiene un gato y bebe té, pronto alguien propondrá marcadores con gatos.
 
-Este sistema tiene una consecuencia que sorprende al hacerlo por primera vez: las páginas que quedan juntas en una misma hoja no son consecutivas en la lectura. La primera y la última páginas de un cuaderno comparten hoja. Quien copia sobre hojas ya plegadas lo resuelve solo; quien prepara hojas sueltas antes de plegar tiene que calcular. Es el mismo problema de **imposición** que resuelve hoy una imprenta cuando coloca varias páginas en un pliego.
+La regla es que cada rasgo de la ficha debe cambiar una decisión y tener un origen. Si el rasgo no cambia nada, sobra. Si no tiene origen, se marca como suposición. Puedes ponerle un nombre al perfil para hablar de él, siempre que recuerdes que es una etiqueta.
 
-![Secuencia de cinco pasos para construir un códice: preparar hojas, plegar, formar cuadernos, escribir y coser entre tapas](../../../assets/diagramas/clases/41-02-1.svg)
+### Dos perfiles, no uno ni siete
 
-El recorrido de la figura va de la hoja a las tapas. Se ve que cada paso condiciona el siguiente: el tamaño de la hoja y el número de pliegues fijan el tamaño de la página, y el cuaderno fija la unidad de trabajo del copista. Sostiene la conclusión de que el códice es una arquitectura modular. Deja de valer como secuencia única, porque el orden entre escribir y coser fue habitualmente ese, pero hubo variaciones de taller, libros reunidos a partir de partes copiadas en momentos distintos y encuadernaciones rehechas siglos después.
+Un solo perfil obliga a ignorar que un libro puede interesar por razones distintas. Siete perfiles equivalen a ninguno, porque no hay recursos para hablarle a cada uno. Dos es un número práctico: uno **principal**, que guía portada y textos, y uno **secundario**, con un motivo diferente y acciones propias, más modestas.
 
-### La preparación de la página
+En la novela de Ignacio, el principal puede ser quien lee novela negra de ambiente local y aprecia un ritmo pausado. El secundario puede ser quien tiene vínculo con la pesca o con ciudades portuarias y lee ficción de forma ocasional. El primero se encuentra en clubes de novela negra; el segundo, en asociaciones vecinales, museos marítimos o librerías de la costa.
 
-Antes de escribir se preparaba la superficie. Con punzaduras en los bordes se marcaban las distancias y con líneas trazadas a punta seca, plomo o tinta se dibujaba la **caja de escritura**, el rectángulo que ocupará el texto, con sus renglones y columnas. Ese pautado daba regularidad y permitía calcular cuánto texto cabía.
+Cuando los dos perfiles piden mensajes incompatibles, el principal manda en la portada. Una cubierta que intenta parecer novela negra y libro de historia marítima a la vez suele no parecer ninguna de las dos.
 
-El **margen** no es espacio perdido. Protege el texto del desgaste de los dedos, deja lugar para correcciones y notas y permite recortar al encuadernar. Los códices de lujo tienen márgenes generosos; los de estudio pueden tener letra apretada y abreviaturas para ahorrar material, y aun así dejar aire para las glosas.
+### Los libros comparables
 
-Si el soporte es pergamino, la piel tiene dos caras distintas: la del pelo, algo más oscura y con poros, y la de la carne, más clara. Muchos talleres disponían las hojas de modo que al abrir el libro se enfrentaran caras del mismo tipo. Es un detalle de diseño: la doble página se concibe como una unidad visual.
+Un **comparable** es un libro ya publicado que la persona de tu perfil podría elegir en lugar del tuyo, o junto a él, por motivos parecidos. Sirve para muchas cosas: entender cómo se presentan esos libros, en qué rango de precio se mueven, dónde se colocan y cómo se habla de ellos.
 
-### Por qué se impuso: varias causas a la vez
+Los criterios para elegirlos son cuatro. Primero, **cercanía de lectura**: comparte tema, tono o experiencia, no solo la etiqueta. Segundo, **actualidad**: un título de hace décadas puede ser un gran libro y decir poco sobre cómo se presenta hoy una novedad. Tercero, **escala plausible**: comparar una primera novela de una editorial pequeña con el mayor éxito del año no orienta sobre lo que puedes esperar. Cuarto, **disponibilidad**: debe poder consultarse, para mirar su cubierta, su ficha y sus textos.
 
-No hay una explicación única aceptada. Se han propuesto varias, y conviene verlas como fuerzas que pudieron sumarse.
+El error habitual es elegir comparables por admiración. «Mi novela está en la línea de los grandes clásicos» no sitúa nada y puede sonar presuntuoso. El segundo error es afirmar que no existe nada parecido. Si de verdad no hubiera nada comparable, no habría hábito de compra al que sumarse; casi siempre hay comparables parciales: uno por el escenario, otro por el ritmo, otro por el tipo de protagonista.
 
-La **economía de soporte** es la primera: escribir por las dos caras permite meter más texto en la misma cantidad de material. Los rollos normalmente se escribían por una sola. El ahorro existe, aunque no hay que exagerarlo, porque el códice pide márgenes, costura y tapas.
+Para encontrarlos, pregunta en librerías y bibliotecas, mira las materias de los libros que te parecen cercanos, revisa qué se lee en clubes del género y observa qué recomiendan juntos los lectores. Las listas automáticas de «quienes compraron esto» son una pista, no una prueba, porque mezclan compras de distinto motivo y cambian según quien mira.
 
-La **capacidad** es la segunda: un códice grueso puede reunir obras que exigirían varios rollos. A partir del siglo cuarto se conservan grandes códices de la Biblia griega, como el Codex Sinaiticus y el Codex Vaticanus, que juntan en un volumen lo que antes circulaba repartido. Reunir tiene efectos: fija qué textos van juntos y en qué orden.
+### El mapa: dónde hay sitio
 
-La **portabilidad y el manejo** es la tercera: se sostiene mejor, se puede apoyar abierto y deja una mano libre para anotar o señalar.
+Con los comparables a la vista, elige dos rasgos que importen al lector y sitúa cada libro. Para la novela negra del caso, ritmo y arraigo en un lugar.
 
-El **acceso a pasajes** es la cuarta: se puede abrir en cualquier punto. Su peso como causa depende de para qué se leyera; quien recita un poema de principio a fin no gana mucho.
+![Cuatro cuadrantes que cruzan ritmo rápido o lento con trama local o cosmopolita para situar novelas negras comparables](../../../assets/diagramas/clases/41-02-3.svg)
 
-La quinta es **social**: las comunidades cristianas adoptaron el códice muy pronto y en proporción muy alta para sus escritos. Las razones se discuten: comodidad para consultar citas, costumbre de cuadernos de notas, deseo de distinguirse de otros libros sagrados en rollo, extracción social de sus miembros. El hecho de la preferencia está bien atestiguado; su motivo es hipótesis.
+El mapa hace visible una relación que la lista no mostraba: qué combinaciones están muy ocupadas y cuál aspira a ocupar el libro. Sus límites son importantes. Los ejes los eliges tú, así que puedes dibujar un hueco a medida. Un cuadrante vacío puede significar una oportunidad o que casi nadie quiere ese tipo de libro. Y la posición de cada comparable es un juicio de quien lo coloca; conviene que la revise otro lector del género.
 
-**Contraejemplo de explicación simple.** «Ganó porque se podía escribir por las dos caras» no explica por qué el cambio tardó siglos si la ventaja era evidente. Las formas de libro están ligadas a prestigio, a hábitos de taller y a expectativas de los lectores. Un objeto conveniente puede tardar en parecer apropiado para una obra respetada.
+### La frase de posicionamiento
 
-### Abrir por cualquier página no es encontrar
+El **posicionamiento** es el lugar que el libro ocupa en la percepción del lector respecto de otros. No lo decides del todo: lo propones y el lector lo acepta o no. La frase de posicionamiento es un instrumento interno que fija esa propuesta. Una plantilla útil es:
 
-Aquí está la distinción central. El códice permite **acceso directo**: puedes abrir en la mitad sin recorrer lo anterior. Pero abrir en la mitad no sirve de nada si no sabes qué hay allí. Para convertir la posibilidad en búsqueda se necesitan **ayudas de consulta**, que se fueron desarrollando a ritmos distintos.
+«Para [lector en una situación], *[título]* es [tipo de libro] que [lo que ofrece], a diferencia de [referencia o alternativa], porque [rasgo comprobable]».
 
-Entre ellas están la división en libros y capítulos, las listas de capítulos al comienzo, las iniciales grandes o coloreadas que marcan dónde empieza una sección, los **títulos corrientes** en la parte superior, la numeración de folios, las tablas alfabéticas y los sistemas de referencia entre pasajes. Muchas de las más elaboradas se generalizaron siglos después del triunfo del códice, especialmente en el entorno de las escuelas y universidades de los siglos doce y trece.
+Para el caso: «Para quien disfruta de las novelas policiales de lugar pequeño y sin prisas, *La marea no devuelve* es una novela negra de puerto que hace de la contabilidad de la pesca el motor de la intriga; a diferencia del suspense de persecuciones, avanza por lo que la gente calla, porque la investigadora conoce desde niña a casi todos los sospechosos».
 
-Un ejemplo temprano e ingenioso son las tablas de cánones atribuidas a Eusebio de Cesarea, en el siglo cuarto: dividen los Evangelios en secciones numeradas y ofrecen tablas que indican qué pasajes se corresponden entre ellos. Con ellas se pasa de un relato a su paralelo. Es un sistema de enlaces dibujado a mano.
+Comprueba la frase con tres preguntas. ¿Podría decirse de cien libros? Entonces no distingue. ¿Se puede verificar leyendo? Si dice «una trama adictiva», no. ¿Le importa la diferencia al lector? Que Ignacio escribiera la novela en cuadernos de tapa azul es distintivo e irrelevante.
 
-![Comparación entre la consulta de un pasaje en un rollo y en un códice, con las ayudas que cada forma permite añadir](../../../assets/diagramas/clases/41-02-2.svg)
+No es un eslogan ni se imprime tal cual. De ella derivan el gancho, la contraportada y el argumento de venta a la librería, cada uno con su forma.
 
-La comparación muestra tres situaciones y no dos. Se ve que el códice sin ayudas mejora el manejo, pero que la diferencia grande aparece cuando se le añaden marcas. Sostiene la conclusión de que el formato abre posibilidades y el trabajo editorial las realiza. Deja de valer si se lee como que el rollo carecía de toda orientación: tenía divisiones, etiquetas y señales, y un lector habituado sabía moverse en él.
+### Cómo obtener evidencia sin engañarte
 
-### El ejemplo de la ley
+![Secuencia de cinco pasos que va de una primera idea de público a una ficha contrastada con comparables, observación y conversaciones](../../../assets/diagramas/clases/41-02-1.svg)
 
-El texto de la clase propone un ejemplo: buscar un artículo de una ley. Vale la pena desarrollarlo, porque el derecho es un terreno donde la consulta importa mucho. Quien litiga no lee un cuerpo legal de principio a fin; busca la norma aplicable, la compara con otra y vuelve.
+La secuencia parte de una suposición escrita a propósito. Escribirla primero permite comprobar después cuánto cambió, y evita creer que «ya lo sabía». La figura muestra un recorrido lineal; en la práctica, una conversación puede obligarte a volver a los comparables.
 
-En un códice con las materias agrupadas en libros y títulos numerados, puedes dirigirte al lugar, dejar un dedo en una hoja y abrir por otra. En el siglo sexto, la gran compilación promovida por el emperador Justiniano organizó las constituciones imperiales en un *Codex*. De esa familia de usos viene que llamemos «código» a un cuerpo ordenado de leyes.
+La **observación** consiste en mirar lo que la gente hace y dice sin intervenir: preguntas en un club abierto, reseñas de comparables, consultas en librería según te las cuente el librero. Las reseñas de libros parecidos son especialmente útiles, porque muestran con palabras de lectores qué valoraron y qué les molestó. Úsalas para aprender patrones; no copies textos ni recopiles datos de quienes las escriben.
 
-El mecanismo es: estructura estable, más forma que permite saltar, más referencias acordadas. Si falta cualquiera de las tres, la consulta vuelve a ser lenta. Un códice de leyes sin divisiones visibles obliga a hojear con paciencia.
+La **conversación** exige cuidado. Preguntar «¿comprarías una novela sobre un puerto?» invita a la cortesía. Es mejor preguntar por el pasado: «¿Cuál fue la última novela policial que terminaste? ¿Cómo llegaste a ella? ¿Hubo alguna que dejaste a medias? ¿Por qué?». Las respuestas describen conducta real. Evita contar tu libro antes de preguntar, porque las respuestas se ajustarán a lo que quieres oír.
 
-**Límite.** La cita por número de página no funciona entre manuscritos, porque cada copia reparte el texto de manera distinta. Por eso se citaba por divisiones internas de la obra: libro, título, capítulo, versículo en su momento. La cita estable por página tendrá que esperar a las ediciones impresas, y aun entonces cambia de una edición a otra.
+Cinco u ocho conversaciones no son una muestra estadística. Sirven para descubrir cosas que no habías considerado y para descartar suposiciones claramente falsas, no para calcular porcentajes. Si tres de cinco personas llegaron a su última novela por un club, no escribas que «el 60 % de los lectores» lo hace.
 
-### Palimpsestos: reutilizar el soporte
+Sobre privacidad: pide permiso, explica para qué son las notas, no anotes más de lo necesario y no guardes nombres si no los necesitas. Las obligaciones concretas dependen de la ley aplicable, por ejemplo del Reglamento General de Protección de Datos en la Unión Europea, y esto no es asesoría legal. Con menores, además, se requieren garantías especiales; no los entrevistes sin consentimiento de sus responsables.
 
-Un **palimpsesto** es un manuscrito cuya escritura anterior se borró, raspando o lavando, para escribir encima. El pergamino aguanta esta operación mejor que el papiro. La causa era el costo y la disponibilidad del material, y también que algunas obras habían dejado de interesar.
+### Cómo anotar lo que sabes
 
-La consecuencia para nosotros es paradójica: textos que se quisieron eliminar han podido recuperarse porque quedaron trazas. El caso más conocido es un libro de oraciones medieval bajo cuyo texto se hallaron copias de tratados de Arquímedes, leídos en años recientes con técnicas de imagen. Te muestra que un objeto puede contener más de un libro y que la conservación a veces es involuntaria.
+La ficha gana mucho con un formato de registro sencillo. Junto a cada afirmación escribe su origen en pocas palabras: «visto en el club del jueves», «dicho por la librera», «deducido de las reseñas de dos comparables», «suposición mía». Cuando discutas con la editora, la conversación cambiará: en vez de «yo creo que leen en digital», podrás decir «no lo sabemos; preguntemos a tres». Una ficha con muchas líneas de suposición no es un fracaso. Es un mapa de lo que queda por averiguar, ordenado según cuánto dinero depende de cada respuesta. Empieza a comprobar por las suposiciones caras, como el formato que vas a imprimir o el lugar donde piensas anunciarte, y deja para después las que solo cambian un detalle del tono. Si una suposición no afecta a ninguna decisión, ni siquiera merece que la compruebes: bórrala de la ficha.
 
-### La encuadernación y sus partes
+### Público amplio, público estrecho, público inalcanzable
 
-Las tapas de los códices medievales solían ser tablas de madera forradas en piel o en tela. El peso ayudaba a mantener plano el pergamino, que tiende a ondularse con la humedad; de ahí también los broches que cierran muchos volúmenes. Estas son las partes que necesitarás para tu esquema:
+Un público es **demasiado amplio** cuando no puedes nombrar tres lugares concretos donde esté. «Lectores de ficción» lo es. Es **demasiado estrecho** cuando no hay personas suficientes para sostener las ventas que necesitas: «antiguos pescadores del puerto de tal pueblo que leen novela negra» quizá sean doce. Es **inalcanzable** cuando existe pero no tienes acceso ni recursos, como un público en otro idioma al que el libro no está traducido.
 
-| Parte | Qué es | Función |
-| --- | --- | --- |
-| Tapas o planos | Cubiertas delantera y trasera | Protegen y mantienen la forma |
-| Lomo | Borde por donde se unen los cuadernos | Sostiene la costura y, más tarde, la identificación |
-| Nervios | Tiras o cordeles sobre los que se cose | Unen los cuadernos entre sí y con las tapas |
-| Cabezada | Refuerzo en los extremos del lomo | Evita que se deshaga al sacar el libro |
-| Guardas | Hojas entre la tapa y el texto | Protegen; a veces reutilizan manuscritos viejos |
-| Cortes | Cantos de las hojas: superior, inferior y delantero | Pueden rotularse o decorarse |
-| Broches | Cierres de metal y cuero | Mantienen el volumen apretado |
+La prueba práctica es cruzar tamaño, afinidad y acceso. No necesitas cifras precisas: basta con preguntarte si podrías llegar, con tus horas, a suficientes personas de ese grupo como para que una respuesta razonable cubra tu objetivo. Si no, se amplía el perfil secundario o se ajusta el objetivo.
 
-Ten presente que muchas encuadernaciones que hoy ves en un manuscrito antiguo no son las originales. Los libros se reencuadernaban, se recortaban los márgenes y a veces se juntaban obras que no nacieron juntas. Un volumen así se llama **facticio**, y obliga a preguntar en qué momento quedó unido lo que ves unido.
+### Cuando el lector no coincide con tu deseo
 
-### Cómo cambia la organización del saber
+A veces la investigación muestra que el libro interesa a personas distintas de las imaginadas. Ignacio quería lectores de novela literaria; las conversaciones indican que quien más se interesa lee novela criminal y agradece la prosa cuidada, pero no la busca. Se puede aceptar el hallazgo y presentar el libro como novela negra con voz propia, o se puede revisar el texto para acercarlo al otro público. Lo que no conviene es presentarlo como algo que no es: la decepción aparece en las reseñas.
 
-Decir que el formato altera la organización del saber puede sonar grande. Concretemos tres cambios.
+Posicionar es renunciar. Decir «novela pausada» alejará a quien busca vértigo, y eso es bueno para ambos. La renuncia que se evita en el texto de venta reaparece después como queja.
 
-El primero es **qué va junto**. Cuando varias obras caben en un volumen, alguien decide la selección y el orden. Esa compilación influye en qué se lee a la vez y en qué se conserva.
+### El momento y la ocasión de lectura
 
-El segundo es **la jerarquía visible**. La página plana y la doble página permiten ver texto principal y comentario al mismo tiempo. En las biblias glosadas medievales, el texto ocupa el centro y los comentarios lo rodean en letra más pequeña. La disposición enseña quién habla y con qué autoridad.
+Dos personas con gustos idénticos pueden elegir libros distintos según el momento. Quien lee en el transporte suele preferir capítulos cortos y un formato ligero o el teléfono. Quien lee en vacaciones acepta un volumen grueso. Quien busca un regalo necesita que el libro explique pronto para quién es y que el objeto resulte presentable. Describir la **ocasión de lectura**, es decir, la circunstancia en que alguien decide abrir o comprar un libro así, añade a la ficha algo que la edad no da.
 
-El tercero es **la referencia cruzada**. Si puedes pasar de un punto a otro con facilidad, tiene sentido construir tablas, índices y concordancias, es decir, listas que dicen dónde aparece cada palabra. Las concordancias bíblicas del siglo trece son un caso claro de herramienta que supone un libro que se consulta.
+La ocasión cambia las decisiones. Si la novela de Ignacio se regala a padres o madres que trabajaron en el puerto, habrá una temporada en que la librería pueda ofrecerla con ese argumento. Si se lee sobre todo en clubes, importará que ofrezca materia para discutir: una decisión moral discutible, un final que no cierre todas las culpas. Ninguna de las dos cosas se inventa para vender; se buscan en el texto y, si están, se cuentan.
 
-![Capas de una página de códice desde la preparación del soporte hasta las anotaciones que añaden los lectores](../../../assets/diagramas/clases/41-02-3.svg)
+El límite es evidente. No conviene multiplicar ocasiones hasta que todo momento sirva. Elige una o dos que puedas observar y atender, y deja las demás como hipótesis.
 
-Las capas representan lo que una página acumula. Se ve que el texto es solo una de ellas y que las de arriba dependen de las de abajo: sin margen no hay glosa, sin pautado regular no hay disposición calculada. Sostiene la conclusión de que la página es un instrumento diseñado. Deja de valer si se entiende como orden cronológico estricto, porque la decoración y las rúbricas podían añadirse antes o después de partes del texto, y las notas de los lectores a veces se escribían encima de cualquier capa.
+### Mediadores: el público entre tú y el lector
 
-### El rollo no desapareció
+Muchas veces el libro llega al lector porque otra persona lo recomienda: una librera, un bibliotecario, una docente, quien modera un club, un periodista cultural. Se les llama **mediadores**. No son el público final, pero tienen criterios propios y conviene describirlos aparte.
 
-El alumno de Rocío tenía razón. Los rollos siguieron usándose para muchas cosas: documentos administrativos y genealogías en la Europa medieval, textos litúrgicos particulares y, hasta hoy, los rollos de la Torá en el culto judío. En Asia oriental, el rollo tuvo una vida larga junto a libros plegados y cosidos.
+A un mediador le preocupa cosas que el lector no ve. La librera necesita saber dónde colocar el libro, con qué otros venderlo, a qué precio, si podrá devolverlo y cómo pedirlo. La bibliotecaria mira la pertinencia para sus usuarios y el presupuesto. La persona que modera un club quiere que haya conversación suficiente y que se consigan ejemplares. Un mensaje dirigido a ellos que solo habla de la emoción de la trama se queda corto.
 
-Además, la palabra «ganar» necesita un complemento: ganar para qué y para quién. Como soporte habitual de obras largas en el mundo mediterráneo y europeo, el códice se impuso. Como objeto ritual o documental, el rollo conservó funciones en las que su forma, su tradición o su continuidad eran precisamente lo valorado.
+En la ficha, anota para cada mediador qué decide, qué necesita saber y qué le haría decir que no. Ejemplo: «La librera del puerto recomienda policiales a clientes habituales; necesita distribución a través de un proveedor con el que ya trabaje; dirá que no si solo puede conseguirlo por la tienda del autor». Esta última línea es un dato de oferta, no de promoción, y conviene resolverla antes de llamar.
 
-La Biblia ofrece un cruce interesante, que se estudia en La Biblia y los textos sagrados como objeto histórico-literario: una misma colección de textos puede vivir en rollo dentro de una tradición y en códice dentro de otra, y la forma forma parte de la identidad.
+### Cuando el libro no es una novela
 
-### Materiales: del papiro al pergamino, y luego al papel
+El método se adapta, con preguntas distintas. En un libro práctico, la descripción se construye alrededor de un problema: qué intenta hacer la persona, qué probó antes y por qué no le funcionó. Para un manual de encuadernación casera, «quiero reparar un libro que se deshoja» y «quiero hacer cuadernos para vender» son dos públicos, aunque ambos digan que les interesa encuadernar. El primero busca instrucciones de reparación y materiales comunes; el segundo, rendimiento y acabados.
 
-Los primeros códices se hicieron tanto de papiro como de pergamino. Con el tiempo, en Europa occidental predominó el pergamino, que se podía producir donde hubiera ganado, resistía bien el plegado y el uso y admitía raspado. El papiro dependía de una planta y de un comercio de larga distancia.
+En un ensayo, la pregunta es qué conversación quiere entender el lector. Un ensayo sobre el agua en las ciudades interesa de un modo a quien milita en una asociación vecinal y de otro a quien estudia urbanismo. Sus comparables serán distintos y el nivel de tecnicismo que toleran, también.
 
-El pergamino se obtiene de pieles de ovejas, cabras o terneros, lavadas, tratadas con cal, depiladas, tensadas en un bastidor y raspadas. La **vitela** suele designar el de mayor finura, asociado al ternero, aunque el uso de los términos no siempre es estricto. Más tarde el papel se sumará como tercera materia; la clase Papel y su difusión se ocupa de ese relevo, que no cambió la forma de códice.
+En poesía y en géneros de nicho, los públicos son pequeños y muy conectados. El perfil principal puede ser una comunidad identificable, y las recomendaciones pesan más que cualquier cifra. Ahí lo decisivo es no tratarla como un mercado anónimo.
 
-Fíjate en el patrón: cambia la materia sin cambiar la forma, y cambia la forma sin cambiar la materia. Las dos preguntas siguen siendo independientes.
+En literatura infantil hay siempre al menos dos papeles y a menudo tres: la criatura que lee o escucha, quien compra y quien recomienda en la escuela o la biblioteca. Las franjas de edad orientan, pero la capacidad lectora y los intereses varían mucho dentro de una misma franja.
 
-### Escritura, abreviaturas y espacio
+### Priorizar: dónde poner el primer esfuerzo
 
-Dentro de la forma, la letra también decidía cuánto cabía. Los manuscritos usan letras distintas según la época y la región: las mayúsculas regulares de los grandes códices antiguos, las minúsculas que ocupan menos espacio y se escriben más deprisa, las letras comprimidas de los libros universitarios tardíos. La clase Scriptoria, copistas y bibliotecas medievales se detiene en ellas.
+Con dos o tres perfiles descritos hay que elegir. Puntúa cada uno en tres criterios con una escala sencilla de uno a tres: **afinidad** (cuánto le sirve el libro, según evidencia), **acceso** (si tienes lugares y medios para llegar) y **tamaño suficiente** (si hay bastantes personas para tu objetivo). La suma no decide sola; ayuda a ver dónde está la duda.
 
-Las **abreviaturas** ahorraban material y tiempo: una raya sobre una palabra o un signo especial sustituía letras. La consecuencia es que leer un manuscrito exige conocer sus convenciones. Lo que para un lector entrenado era transparente, para uno nuevo es un obstáculo de decodificación, en el sentido que viste en el primer bloque del programa.
+En el caso, la lectora de pueblo cerrado obtiene tres en afinidad, tres en acceso y dos en tamaño. El vecino de la costa obtiene dos, dos y uno, con la advertencia de que casi nada está observado. La decisión es clara por ahora: el primer presupuesto va al perfil principal y al secundario se le dedica una sola acción de prueba, por ejemplo una charla en el museo marítimo, que además producirá la evidencia que falta.
 
-También la separación entre palabras, que se fue generalizando en la Edad Media, facilitó la lectura con la vista. Junto con iniciales y signos de párrafo, forma parte de las ayudas que hacen consultable una página.
+No uses decimales ni fórmulas complicadas. Con juicios tan aproximados, una suma más fina aparenta un rigor que no existe.
 
-### Quién tenía códices y cómo se usaban
+### Revisar la ficha con lo que ocurre
 
-Un códice en pergamino era un bien costoso. Exigía pieles, muchas horas de copia y encuadernación. Los poseían iglesias, monasterios, escuelas y personas acomodadas; más tarde, estudiantes que copiaban o alquilaban partes. Muchas personas conocían el contenido de un libro por haberlo oído leer.
+La ficha se vuelve a abrir en momentos concretos: cuando leen las pruebas los primeros lectores, al llegar las primeras preguntas en presentaciones, al ver qué librerías repiten pedido y a los tres o seis meses de la salida. Anota qué esperabas y qué apareció. Si quienes escriben al autor son docentes de secundaria que no estaban en la ficha, no corras a redirigir todo: primero averigua cuántos son, qué vieron y si puedes atenderlos.
 
-Los usos eran distintos entre sí. Un leccionario para el culto se lee en voz alta, necesita letra grande y marcas para encontrar la lectura del día. Un libro de horas acompaña la devoción personal y suele llevar imágenes que ayudan a reconocer las partes. Un manual de estudio se llena de notas. Los tres son códices; lo que cambia es el diseño que responde al uso. Esa es la idea que un editor puede llevarse hoy: la forma general permite muchas soluciones, y elegir bien depende de saber qué hará el lector con las manos y con los ojos.
+Cambiar la ficha no significa que la primera estuviera mal. Significa que ahora sabes más. Conserva las versiones: comparar la suposición del principio con lo observado te enseñará en qué tiendes a equivocarte, y eso sirve para el libro siguiente.
 
-### Qué cambia según tu papel
+### Preguntas que suelen aparecer
 
-Como **lector**, puedes notar cuántas veces saltas y vuelves, y qué marcas usas para hacerlo. Como **autor**, piensa que dividir en capítulos y titularlos es construir la red que permitirá volver a tu texto. Como **editor**, decide las ayudas de consulta según el propósito: una novela apenas necesita índice; un manual sin él falla. Como **responsable de producción**, recuerda que el número de páginas se organiza en pliegos y que un cambio de pocas líneas puede obligar a añadir un pliego entero.
+**¿Puedo posicionar el libro después de escrito?** Sí, es lo habitual. Lo que no puedes es cambiar con palabras lo que el texto es.
 
-### Cómo se estudia un códice sin tenerlo delante
+**¿Y si mi libro mezcla géneros?** Elige el que tu lector principal reconocería primero y menciona el otro como rasgo. Las tiendas permiten varias materias, pero el lector necesita una primera orientación.
 
-La disciplina que examina el libro manuscrito como objeto se llama **codicología**, y la que estudia las escrituras antiguas, **paleografía**. No necesitas dominarlas para hacer un primer examen ordenado. Te basta seguir siempre el mismo recorrido y anotar solo lo que ves o lo que la ficha afirma.
-
-Empieza por la identidad: qué institución lo conserva y con qué referencia. Sigue por la materia y las medidas, que la ficha suele dar en milímetros y en número de folios. Después mira una doble página: cuántas columnas tiene, cuántas líneas por columna, cuánto margen queda. Busca las ayudas de consulta: si hay títulos arriba, iniciales destacadas, listas de capítulos, numeración. Fíjate luego en las huellas de uso: notas de otra mano, manos dibujadas que señalan un pasaje, manchas, hojas reparadas. Termina con la historia del ejemplar: quién lo tuvo, cuándo se reencuadernó, si le faltan partes.
-
-Dos precauciones. La primera: una imagen en pantalla no te dice el tamaño, así que busca la medida antes de imaginar el objeto; un libro que parece imponente puede caber en una mano. La segunda: el visor muestra páginas sueltas o dobles, pero no los cuadernos; la estructura interna solo la conoces por la descripción de quien lo examinó físicamente. Cuando la ficha no diga algo, escribe «no consta» y no lo completes con lo que te parece habitual. Los manuscritos habituales y los manuscritos reales no siempre coinciden.
+**¿Sirve preguntar a una IA quién es mi público?** Puede sugerir hipótesis. No ha observado a tus lectores y puede inventar libros, autores o cifras. Trata lo que diga como suposición que hay que comprobar y declara el uso.
 
 ## Ejemplo guiado
 
-### Caso 1: la frase de Rocío
+Todo lo que sigue es ficticio, incluidos los libros comparables, que se describen sin título para no atribuir rasgos a obras reales.
 
-El borrador que sigue es ficticio.
+### Paso 1: la suposición inicial
 
-> «El códice sustituyó al rollo porque era mejor en todo y la gente lo entendió enseguida. Gracias a él se pudo buscar cualquier cosa al instante».
+Ignacio escribe: «Público: adultos que disfrutan de las buenas historias, sobre todo de intriga». Su editora, Pilar, le pide que señale tres lugares donde estén. Él propone «librerías, internet y ferias». La frase no discrimina nada.
 
-**Paso 1, separar las afirmaciones.** Sustitución, superioridad total, adopción rápida y búsqueda instantánea.
+### Paso 2: comparables
 
-**Paso 2, contrastar.** La sustitución es cierta para el libro literario en el ámbito mediterráneo y europeo, no para todos los usos. «Mejor en todo» ignora que un rollo tiene usos en los que su continuidad se valora y que construir un códice requiere costura. La adopción duró varios siglos. La búsqueda instantánea dependía de ayudas que en parte llegaron mucho después.
+Reúnen cuatro:
 
-**Paso 3, reescribir.** Versión también inventada:
+| Comparable | Por qué lo es | Qué enseña | Diferencia |
+| --- | --- | --- | --- |
+| A: policial en un pueblo minero | Lugar en crisis como personaje | Cubierta sobria con paisaje; materia policial | Ritmo más rápido |
+| B: intriga rural de varios narradores | Secretos entre vecinos | La ficha insiste en la comunidad | Sin investigadora profesional |
+| C: novela negra portuaria de ciudad grande | Escenario marítimo | El mar en la cubierta se asocia a veces a aventura | Tono violento |
+| D: serie con inspectora de provincias | Protagonista y arraigo | Los lectores piden continuidad | Es una serie larga |
 
-> «Entre los primeros siglos de nuestra era, el libro de hojas cosidas fue ganando terreno al rollo en el Mediterráneo. Permitía escribir por las dos caras, reunir más texto y abrir por cualquier lugar. Encontrar algo con rapidez exigió además capítulos, señales y tablas que se fueron añadiendo con los siglos. El rollo siguió usándose para documentos y textos rituales».
+### Paso 3: conversaciones
 
-**Paso 4, preparar la demostración.** Rocío pide a dos voluntarios que busquen la misma frase, uno en una tira enrollada y otro en un cuadernillo sin marcas. Después repite con un cuadernillo con títulos en cada página. El grupo ve tres tiempos distintos y deduce por sí mismo que forma y ayudas son cosas diferentes.
+Pilar pide a seis lectores de un club que hablen de su última novela criminal. Anotan sin nombres: cuatro la eligieron por recomendación de alguien del club o de la librera; dos abandonaron una porque «pasaban demasiadas cosas y ninguna persona me importaba»; una se queja de puertos y barcos explicados como en un manual. No hay porcentajes, hay tres ideas útiles.
 
-**Antes y después.** La primera frase pedía creer. La segunda se puede comprobar en parte con las manos y declara lo que queda fuera.
+### Paso 4: los perfiles
 
-### Caso 2: un índice para un recetario cosido
+**Perfil principal, «lectora de pueblo cerrado».** Lee varias novelas policiales al año, prefiere comunidad y motivaciones a persecuciones, elige por recomendación de club y librera, abandona si los personajes son intercambiables. Lugares: clubes de novela negra, sección policial de librerías independientes, bibliotecas con club. *Observado:* cómo elige y por qué abandona. *Inferido:* que aceptará un tema económico como el fraude pesquero. *No sabemos:* qué formato prefiere.
 
-Situación inventada. Un grupo de vecinos reúne cuarenta recetas en cuadernillos cosidos a mano. Al usarlo en la cocina tardan en encontrar la receta de pan.
+**Perfil secundario, «vecino de la costa».** Lee poca ficción; le atrae reconocer oficios y paisajes. Lugares: museo marítimo, asociación cultural del puerto, prensa comarcal. *Observado:* casi nada; es la suposición que hay que comprobar antes de gastar.
 
-**Diagnóstico.** El objeto ya es un códice: se abre por cualquier parte. Faltan las ayudas.
+### Paso 5: la frase, antes y después
 
-**Primera mejora.** Añaden al principio una lista de recetas en el orden en que aparecen, con número de folio. Para ello deben numerar las hojas, y descubren que la numeración solo sirve para su ejemplar si todos se cosen igual.
+Antes: «Una novela apasionante que atrapará a todo tipo de lectores».
 
-**Segunda mejora.** Ponen en la parte superior de cada doble página la familia: panes, sopas, dulces. Ahora se encuentra la sección hojeando.
+Después: «Para quien disfruta de policiales donde todos se conocen, *La marea no devuelve* es una novela negra de puerto, pausada, en la que una inspectora de lonja sigue el rastro de unas cajas que no cuadran entre personas con las que creció».
 
-**Tercera mejora.** Como la lista por orden de aparición obliga a leerla entera, añaden una segunda lista alfabética por ingrediente principal.
+La segunda versión pierde lectores que buscan vértigo y gana a quienes pueden reconocerse. También da instrucciones al diseñador: puerto en declive, no aventura marinera.
 
-**Resultado.** Tres ayudas distintas responden a tres preguntas: qué hay, dónde estoy y dónde está lo que necesito. El recorrido reproduce, en pequeño, herramientas que la tradición del libro fue inventando. Los datos de este caso son inventados; el mecanismo lo puedes probar en tu casa.
+### Paso 6: qué haría cambiar la ficha
+
+Anotan una condición: si al enviar pruebas a diez lectores del club principal la mayoría dice que la parte contable se hace larga, se revisará el texto o se dejará de destacar ese motor. La ficha queda con fecha y versión.
+
+### Segundo caso breve: un manual con comprador distinto
+
+Este caso también es ficticio. Nadia Campos prepara *Primeras puntadas*, un cuaderno para aprender a remendar ropa. Su primera ficha dice: «personas concienciadas con el medio ambiente». Al preguntar en una mercería y en un taller de barrio descubre tres motivos diferentes: quien quiere salvar una prenda querida, quien quiere gastar menos en ropa infantil que se rompe por las rodillas y quien busca una actividad manual para desconectar. El argumento ambiental aparece, pero casi nunca es el que pone en marcha la compra.
+
+La ficha revisada toma como perfil principal a quien tiene una prenda rota concreta y no sabe por dónde empezar. Eso cambia el libro y su presentación: el índice se organiza por tipo de rotura y no por tipo de puntada, la cubierta muestra un codo reparado y no un paisaje verde, y el lugar de venta prioritario pasa a ser la mercería junto a la librería. El perfil secundario es quien organiza talleres, un mediador que necesita saber si las instrucciones se siguen en grupo y con qué materiales.
+
+La frase de posicionamiento queda así: «Para quien tiene una prenda rota que quiere seguir usando, *Primeras puntadas* es un cuaderno de remiendo que empieza por el daño y no por la técnica, con fotografías de cada paso». Que las fotografías existan y que el índice vaya por daño se comprueba abriendo el libro. Lo que queda por saber es si las personas mayores con práctica de costura lo encuentran demasiado elemental; Nadia lo anota como hipótesis y lo preguntará en el taller.
+
+Observa que la investigación no le exigió encuestas ni programas. Le exigió ir donde se habla del problema, escuchar antes de explicar su proyecto y aceptar que el motivo que ella consideraba principal era, para la mayoría de quienes conversó, un añadido agradable.
 
 ## Práctica
 
-### Taller: construye y anota un códice
+**Materiales:** tu libro o manuscrito con un resumen de una página, acceso a una librería o biblioteca, de tres a seis lectores del género que acepten conversar quince minutos, y una tabla. **Tiempo orientativo:** tres horas, repartidas en dos sesiones.
 
-**Materiales.** Ocho hojas de papel tamaño carta o A4, aguja, hilo resistente, dos rectángulos de cartón para las tapas, regla, lápiz y una tira de papel de al menos un metro para comparar. Un punzón o la propia aguja para marcar.
+1. **Suposición (10 minutos).** Escribe en cinco líneas quién crees que lo leerá. Ponle fecha y no la toques después.
+2. **Comparables (60 minutos).** Reúne al menos cuatro. Para cada uno anota por qué lo es, cómo se presenta y en qué se diferencia del tuyo.
+3. **Observación (30 minutos).** Lee opiniones de lectores sobre dos comparables y resume con tus palabras tres cosas apreciadas y tres criticadas.
+4. **Conversaciones (50 minutos).** Pregunta solo por hechos pasados. Anota sin nombres y con permiso.
+5. **Perfiles (20 minutos).** Redacta el principal y el secundario con las etiquetas observado, inferido y no sabemos.
+6. **Frase (20 minutos).** Escribe tres versiones, somételas a las tres preguntas de comprobación y elige una.
 
-**Tiempo.** Unos 100 minutos.
-
-1. **Cuadernos (15 min).** Forma dos cuadernos de cuatro bifolios. Antes de escribir, numera a lápiz cada folio como recto y verso.
-2. **Imposición (15 min).** Desarma uno de los cuadernos y observa qué números comparten hoja. Anota la relación que descubras entre la suma de las páginas de cada cara.
-3. **Pautado (10 min).** Marca con la aguja los renglones y dibuja la caja de escritura en dos páginas enfrentadas.
-4. **Copia (20 min).** Copia un texto propio o de dominio público con tres apartados. Deja margen para notas.
-5. **Ayudas (15 min).** Añade títulos corrientes, una inicial destacada por apartado y una tabla al comienzo.
-6. **Costura (15 min).** Cose los cuadernos por el pliegue y une las tapas.
-7. **Prueba (10 min).** Copia el mismo texto en la tira enrollada. Cronometra la búsqueda de tres frases en cada objeto, antes y después de las ayudas.
-
-**Entregables.** `anatomia-codice.md` con el esquema rotulado, los materiales, los tiempos medidos y la explicación; `codice-fotos.jpg` con el objeto abierto y cerrado.
-
-### Variante con un manuscrito digitalizado
-
-Elige un códice en el portal de una biblioteca que ofrezca manuscritos digitalizados. Anota la referencia, el soporte, el tamaño y las ayudas de consulta visibles en tres folios. Indica la fecha de consulta y no atribuyas al original nada que la ficha no diga.
+**Entregables:** `ficha-publico.md`, `comparables.csv` y `notas-observacion.md`.
 
 ## Ejercicios
 
-### 1. Cuenta las páginas
+**1. ¿Perfil útil?** Evalúa: «Hombres y mujeres de 25 a 65 años, urbanos, con nivel educativo medio-alto e interesados en la cultura».
+*Criterio:* explicas qué decisión permite tomar y qué falta. *Solución:* casi ninguna decisión; faltan qué leen, cómo eligen y dónde encontrarlos.
 
-Un libro manuscrito tiene seis cuadernos de cuatro bifolios cada uno. Calcula bifolios, folios y páginas.
+**2. Pregunta inducida.** Reescribe «¿No te parece interesante una novela que denuncie el fraude en la pesca?».
+*Criterio:* la pregunta nueva indaga conducta pasada y no revela tu preferencia. *Pista:* «¿Qué fue lo último que leíste con un delito económico? ¿Qué te pareció?».
 
-**Criterio de aceptación:** muestras las tres multiplicaciones. **Solución comentada:** 24 bifolios, 48 folios y 96 páginas. El error habitual es confundir folio con página y dar la mitad o el doble.
+**3. Comparable o admiración.** Para un primer libro de relatos breves alguien propone como comparable la obra completa de un clásico universal.
+*Criterio:* explicas por qué no sirve y propones criterios para encontrar tres mejores. *Comentario:* no informa sobre presentación actual ni escala plausible.
 
-### 2. Posibilidad o ayuda
+**4. Frase genérica.** Mejora «Un ensayo necesario sobre el agua para entender el mundo actual» inventando los datos que necesites y marcándolos como inventados.
+*Criterio:* aparece lector, tipo de libro, aporte y rasgo verificable. *Pista:* sustituye «necesario» por la pregunta concreta que responde.
 
-Clasifica cada rasgo como propio de la forma de códice o como ayuda añadida: (a) abrir por el medio; (b) títulos corrientes; (c) dos caras útiles; (d) tabla de capítulos; (e) foliación.
+**5. Dos papeles.** Describe comprador y lector de un libro infantil sobre el miedo a la oscuridad.
+*Criterio:* cada papel tiene motivo, lugar y mensaje propios, y no recoges datos de niños. *Solución posible:* la persona adulta busca ayuda para una situación nocturna; la criatura, una historia que quiera oír otra vez.
 
-**Criterio:** cada respuesta razonada. **Pista:** pregúntate si el rasgo existe en un cuaderno cosido en blanco.
-
-### 3. Causas en competencia
-
-Escribe tres causas posibles de la difusión del códice y, para cada una, qué tipo de evidencia la reforzaría o la debilitaría.
-
-**Criterio:** ninguna causa se presenta como la única y cada evidencia es observable. **Pista:** para la economía de soporte te interesarían precios o recuentos de manuscritos escritos por ambas caras.
-
-### 4. Cita estable
-
-Dos copias manuscritas de una obra reparten el texto en hojas distintas. Propón un sistema de referencia que funcione en ambas.
-
-**Criterio:** la referencia depende de la estructura de la obra y no del objeto. **Solución comentada:** libro y capítulo, o secciones numeradas; el folio solo sirve para un ejemplar concreto.
-
-### 5. Elegir forma hoy
-
-Para una guía de campo, una novela y un plano de un recorrido lineal, elige entre códice, rollo, plegado en acordeón o desplazamiento en pantalla y justifica.
-
-**Criterio:** la justificación nombra el tipo de consulta. **Pista:** el plano lineal es el caso en que la continuidad puede ser una ventaja.
-
-### 6. Volumen facticio
-
-Encuentras en una ficha que un volumen reúne dos obras copiadas con un siglo de diferencia. Escribe qué no puedes concluir de ese hecho.
-
-**Criterio:** al menos dos conclusiones prohibidas. **Pista:** no sabes que alguien las leyera juntas al copiarlas ni que el orden sea intencional desde el origen.
+**6. Hallazgo incómodo.** Tus conversaciones muestran que el interés está en un público distinto del previsto. Escribe la decisión.
+*Criterio:* comparas al menos dos opciones, dices qué cambiaría en texto, portada y canales, y qué nuevo dato pedirías.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Decir que el códice reemplazó al rollo de golpe | Se cuenta la historia como un interruptor | Indica que el proceso duró siglos y que hubo convivencia |
-| Atribuir al formato todas las ayudas de consulta | Se confunde posibilidad con desarrollo | Separa lo que da la forma de lo que añade el trabajo editorial |
-| Confundir folio, página y cuaderno | No se ha manipulado el objeto | Pliega una hoja y numera cada cara |
-| Explicar la adopción con una sola causa | Se busca un relato limpio | Presenta varias causas y su grado de apoyo |
-| Suponer que la encuadernación es la original | Se ignora la reencuadernación | Consulta la descripción del ejemplar antes de afirmarlo |
-| Creer que códice significa pergamino | Se mezclan forma y materia | Recuerda códices de papiro, pergamino y papel |
-| Citar un manuscrito por número de página de una edición | Se trasladan hábitos del impreso | Usa folio y cara con la referencia del ejemplar |
+| Público «todos» | Temor a excluir | Exige tres lugares concretos |
+| Ficha llena de aficiones decorativas | Se confunde detalle con conocimiento | Elimina lo que no cambie una decisión |
+| Comparables famosísimos | Se compara por aspiración | Aplica cercanía, actualidad, escala y disponibilidad |
+| «No hay nada igual» | No se ha buscado por rasgos parciales | Busca un comparable por cada rasgo |
+| Encuesta entre amigos | Comodidad | Busca lectores del género sin vínculo afectivo |
+| Porcentajes a partir de seis charlas | Afán de precisión | Cuenta casos y di que son pocos |
+| Frase llena de adjetivos | Se escribe publicidad antes de definir | Usa la plantilla y verifica cada parte |
 
-El error de mayor alcance es atribuir a la forma lo que es obra de las ayudas. Lleva a pensar que basta cambiar de soporte para que un texto se vuelva consultable, y ese mismo equívoco produce hoy libros electrónicos sin estructura en los que nadie encuentra nada. El remedio es preguntar siempre quién construyó el camino hasta el pasaje y con qué marcas.
-
-El error de la adopción instantánea es menos dañino pero muy repetido. Cuando escribas que algo «desplazó» a otra cosa, añade en qué usos, dónde y en cuánto tiempo.
+El más grave es la investigación que solo confirma. Si preguntas a tus amigos, con tu libro descrito y esperando un sí, obtendrás un sí que costará dinero cuando imprimas de más. El segundo es convertir la ficha en documento muerto: una ficha sin fecha ni condición de cambio no se revisa nunca.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia un códice de un fajo de hojas sueltas?**
+**1. ¿Qué dos condiciones debe cumplir un público objetivo?**
 
 <details><summary>Respuesta</summary>
 
-La unión estable por un borde, habitualmente mediante cuadernos cosidos, que fija el orden y permite pasar las hojas sin desordenarlas.
+Que haya razones para pensar que el libro le sirve y que se sepa cómo llegar a él. Con una sola no se puede planificar.
 
 </details>
 
-**2. ¿Cuántas páginas obtienes de un bifolio y por qué?**
+**2. ¿Cuándo es útil un dato demográfico?**
 
 <details><summary>Respuesta</summary>
 
-Cuatro: el pliegue produce dos folios y cada folio tiene recto y verso.
+Cuando cambia una decisión: edad en libros infantiles, nivel escolar en manuales, lengua o país en la disponibilidad. Por sí solo rara vez explica por qué alguien elegiría el libro.
 
 </details>
 
-**3. ¿Por qué abrir por cualquier lugar no equivale a encontrar?**
+**3. ¿Qué hace bueno un comparable?**
 
 <details><summary>Respuesta</summary>
 
-Porque hace falta saber qué hay en cada lugar. Sin divisiones, señales o tablas, se hojea al azar. El acceso directo es una condición; las ayudas lo convierten en búsqueda.
+Cercanía de lectura, actualidad, escala plausible y disponibilidad para consultarlo.
 
 </details>
 
-**4. Nombra dos causas propuestas para la difusión del códice y una cautela.**
+**4. ¿Por qué preguntar por el pasado?**
 
 <details><summary>Respuesta</summary>
 
-Por ejemplo, mayor capacidad al escribir por ambas caras y comodidad de manejo y consulta. Cautela: ninguna explica sola un cambio que duró siglos, y los recuentos dependen de lo conservado.
+Porque la conducta ya ocurrida informa mejor que una intención declarada, que suele estar influida por la cortesía y por cómo se formula la pregunta.
 
 </details>
 
-**5. ¿Qué es un palimpsesto y qué enseña sobre la conservación?**
+**5. ¿Qué tres pruebas pasa una frase de posicionamiento?**
 
 <details><summary>Respuesta</summary>
 
-Un manuscrito reescrito sobre un texto borrado. Enseña que la reutilización puede destruir y, a la vez, preservar de forma involuntaria trazas recuperables.
+No servir para cientos de libros, poder verificarse leyendo y señalar una diferencia que al lector le importe.
 
 </details>
 
-**6. ¿Por qué un manuscrito se cita por folio y no por página?**
+**6. El mapa muestra un cuadrante vacío. ¿Es una oportunidad?**
 
 <details><summary>Respuesta</summary>
 
-Porque la numeración que suele existir o que asignan los catálogos corresponde a las hojas, y cada cara se indica como recto o verso. Además la referencia vale solo para ese ejemplar.
+Puede serlo o puede indicar falta de demanda. Además depende de los ejes elegidos. Hay que contrastarlo con conducta de lectores.
 
 </details>
 
-**7. ¿En qué usos siguió vigente el rollo?**
+**7. ¿Qué significa que posicionar es renunciar?**
 
 <details><summary>Respuesta</summary>
 
-En documentos administrativos y genealogías, en textos rituales como los rollos de la Torá y en tradiciones de Asia oriental. Su continuidad o su carga tradicional tenían valor propio.
+Que una descripción precisa atrae a unos y aleja a otros. Esa selección evita compras decepcionadas y permite concentrar recursos.
 
 </details>
 
-**8. Rocío quiere decir que el códice «cambió la forma de pensar». ¿Cómo lo harías verificable?**
+**8. ¿Qué datos no deberías recoger en tus conversaciones?**
 
 <details><summary>Respuesta</summary>
 
-Sustituyendo la frase por cambios concretos y observables: obras reunidas en un volumen, páginas con texto y glosa, tablas de correspondencias, concordancias. Cada uno se puede mostrar en un ejemplar y discutir su alcance.
+Los que no necesitas para el propósito declarado: nombres, contactos o información sensible. Con menores se requieren garantías adicionales según la ley aplicable.
 
 </details>
 
@@ -382,76 +358,61 @@ Sustituyendo la frase por cambios concretos y observables: obras reunidas en un 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Códice | codex | Libro de hojas unidas por un borde, normalmente en cuadernos cosidos entre tapas. |
-| Bifolio | bifolium | Hoja doblada por la mitad que forma dos folios. |
-| Folio | folio, leaf | Cada hoja de un códice, con dos caras. |
-| Recto y verso | recto, verso | Cara anterior y posterior de un folio. |
-| Cuaderno | quire, gathering | Grupo de bifolios encajados que se cosen juntos. |
-| Caja de escritura | written area | Zona de la página destinada al texto. |
-| Título corriente | running title | Título repetido en la parte superior de las páginas para orientar. |
-| Glosa | gloss | Explicación o comentario añadido junto al texto. |
-| Palimpsesto | palimpsest | Manuscrito escrito sobre un texto anterior borrado. |
-| Volumen facticio | composite volume | Códice formado por partes de origen distinto reunidas después. |
+| Público objetivo | target audience | Grupo al que se dirigen primero los esfuerzos porque el libro le sirve y se le puede alcanzar |
+| Perfil de lector | reader profile | Descripción de situación, gustos y hábitos con su origen anotado |
+| Comparable | comparable title | Libro que el mismo lector podría elegir por motivos parecidos |
+| Posicionamiento | positioning | Lugar que ocupa un libro frente a otros en la percepción del lector |
+| Comprador | buyer | Quien paga, que puede no ser quien lee |
+| Materia | subject category | Código o etiqueta temática con que se clasifica un libro |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `anatomia-codice.md`: un esquema anatómico de un códice con partes y materiales y una explicación de por qué mejoró la consulta.
+El artefacto es `ficha-publico.md` con dos perfiles, comparables y frase de posicionamiento.
 
 Lista de verificación:
 
-- El esquema rotula tapas, lomo, cuadernos, folios, márgenes y caja de escritura.
-- Cada parte tiene material posible y función.
-- La explicación separa la forma de las ayudas de consulta.
-- Se presentan al menos tres causas de la difusión con su grado de apoyo.
-- Se indica al menos un uso en que el rollo siguió vigente.
-- Si hay medidas de tiempo, se dice cómo se tomaron y que no prueban nada histórico por sí solas.
-- Las fuentes consultadas llevan referencia y fecha; el uso de IA queda declarado.
+- Perfil principal y secundario con motivos distintos.
+- Al menos tres lugares concretos para el principal.
+- Cuatro comparables consultados, con razón de inclusión y diferencia.
+- Cada rasgo marcado como observado, inferido o desconocido.
+- Frase que supera las tres comprobaciones.
+- Fecha, versión y condición que obligaría a revisarla.
+- Sin datos personales innecesarios.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Anatomía | Partes sueltas sin función | Partes con material y función | Explica cómo cada parte responde a un problema |
-| Explicación de la consulta | «Era más fácil» | Distingue acceso y ayudas | Añade un ejemplo probado y sus límites |
-| Rigor histórico | Causa única y sin dudas | Varias causas | Señala cuáles son hechos y cuáles hipótesis |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Público genérico, comparables por fama, frase de adjetivos |
+| Suficiente | Dos perfiles localizables, comparables justificados y frase verificable |
+| Sólido | Además separa evidencia de inferencia, muestra qué cambió respecto de la suposición y fija cómo comprobar lo pendiente |
 
 ## Límites
 
-La clase se centra en el códice del Mediterráneo y de Europa. Las formas plegadas y cosidas de China, Japón, Corea, India o Mesoamérica tienen historias propias que aquí solo se mencionan. Tampoco se enseña a fechar o a describir científicamente un manuscrito, tarea de la codicología y la paleografía, con formación específica.
+La clase enseña una investigación pequeña y honrada, no un estudio de mercado representativo. No calcula el tamaño de un público ni predice ventas. Las materias y clasificaciones varían entre países y plataformas, y conviene verificar las vigentes en los canales donde venderás.
 
-Las fechas sobre la transición son aproximaciones basadas en materiales conservados. La terminología de encuadernación varía entre países hispanohablantes, de modo que puedes encontrar «planos», «tapas» o «pastas» para lo mismo.
+El método se adapta peor a obras cuya compra decide una institución, como manuales o encargos, donde hay criterios de adopción y procedimientos propios. Tampoco debe usarse para decidir qué literatura merece existir: saber que un poemario tiene un público pequeño sirve para planificar su difusión, no para juzgar su valor.
 
-Sobre la inteligencia artificial: puede producir esquemas y explicaciones fluidas que mezclan épocas, por ejemplo atribuyendo numeración de páginas a códices antiguos. Contrasta cada detalle y declara el uso. Sobre derechos: las digitalizaciones de manuscritos tienen condiciones de reutilización propias de cada institución; revísalas antes de publicar una imagen, porque el permiso depende de esas condiciones y de la ley aplicable. Sobre accesibilidad: un esquema debe acompañarse de una descripción en texto para quien no pueda verlo.
-
-### ¿El códice es lo mismo que el libro impreso?
-
-No. El impreso habitual adoptó la forma de códice, que existía más de un milenio antes. La imprenta cambió cómo se producía el texto, no la manera de unir las hojas.
-
-### ¿Puedo tocar un códice antiguo?
-
-Solo en las condiciones que fije la institución que lo custodia, normalmente con cita, motivo de consulta y normas de manipulación. Muchas preguntas se resuelven con la digitalización y el catálogo.
+Evita deducir gustos de rasgos como origen, religión, orientación o salud. Además de ser a menudo falso, puede llevar a segmentaciones discriminatorias. Si usas inteligencia artificial, no introduzcas notas con datos identificables y declara su uso. Al citar opiniones ajenas, resume con tus palabras; reproducir reseñas en tu publicidad requiere comprobar permisos y condiciones, lo que depende de la ley aplicable y no es asesoría legal.
 
 ## Fuentes
 
-- Colin H. Roberts y T. C. Skeat, *The Birth of the Codex*, 1983. Qué respalda: la transición del rollo al códice y la preferencia cristiana por este (sugerida, no consultada en esta versión).
-- Harry Y. Gamble, *Books and Readers in the Early Church*, 1995. Qué respalda: los usos cristianos del libro (sugerida, no consultada en esta versión).
-- J. Peter Gumbert, «Codicological Units: Towards a Terminology for the Stratigraphy of the Non-Homogeneous Codex», 2004. Qué respalda: la existencia de códices formados por partes de origen distinto (sugerida, no consultada en esta versión).
-- Elisa Ruiz García, *Introducción a la codicología*. Qué respalda: la terminología y la construcción del libro manuscrito (sugerida, no consultada en esta versión).
-- Christopher de Hamel, *Scribes and Illuminators*. Qué respalda: la preparación del pergamino, el pautado y la encuadernación (sugerida, no consultada en esta versión).
-- Guglielmo Cavallo y Roger Chartier (eds.), *Historia de la lectura en el mundo occidental*. Qué respalda: la relación entre formas del libro y modos de leer (sugerida, no consultada en esta versión).
-- Marcial, *Epigramas*, libro primero y libro decimocuarto. Qué respalda: la mención temprana de obras en cuadernos de pergamino (sugerida, no consultada en esta versión).
+- Philip Kotler y Kevin Lane Keller, *Dirección de marketing*, Pearson. Qué respalda: segmentación, elección de público y posicionamiento como conceptos generales. Estado: (sugerida, no consultada en esta versión).
+- Al Ries y Jack Trout, *Posicionamiento: la batalla por su mente*, McGraw-Hill. Qué respalda: la idea de posicionamiento como lugar en la percepción del destinatario. Estado: (sugerida, no consultada en esta versión).
+- EDItEUR, esquema de materias Thema. Qué respalda: la existencia de una clasificación temática internacional usada en el comercio del libro. Estado: (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: un ejemplo de marco sobre minimización y base para tratar datos personales. Estado: (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se enlaza con La Biblia y los textos sagrados como objeto histórico-literario, donde la forma del libro participa en la identidad de una tradición, y con Tipografía, diseño y producción física, que retoma la caja de texto, los márgenes y los pliegos como decisiones actuales. Las ayudas de consulta reaparecen en Digital publishing, EPUB y accesibilidad, donde la estructura vuelve a decidir si un lector encuentra lo que busca.
+La ficha continúa Marketing editorial: principios y se apoya en Metadatos, identificadores y descubribilidad para elegir materias. Alimentará Sinopsis, solapas y textos de venta, Relaciones con medios y reseñistas, Booktubers, bookstagram y booktok y Publicidad paga.
 
-El siguiente paso es Scriptoria, copistas y bibliotecas medievales. Ya sabes cómo está construido el objeto; ahora verás quién lo llenaba de texto, cuánto costaba hacerlo y qué pasaba cuando quien copiaba se equivocaba. Lleva tu códice casero: en la próxima clase vas a descubrir cuántos errores introduces al copiar una página.
+El paso siguiente es lo primero que verá ese lector. En Título, subtítulo y portada como marketing comprobarás si las señales visibles de tu libro dicen lo mismo que tu frase de posicionamiento, probándolas con personas del perfil principal.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.01](../../41/01/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.03 →](../../41/03/README.md)**
+**[← Clase 41.01](../../41/01/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.03 →](../../41/03/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

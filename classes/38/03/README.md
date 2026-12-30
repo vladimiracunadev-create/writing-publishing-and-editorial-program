@@ -1,351 +1,343 @@
 <div align="center">
 
-# 📗 Clase 38.03 — Gestión de portafolio de títulos y colecciones
+# 📗 Clase 38.03 — Selección de títulos y análisis de viabilidad
 
-**Bloque 38 · Dirección y gerencia editorial · clase 3 de 22**
+**Bloque 38 · La editorial como empresa · clase 3 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.02](../../38/02/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.04 →](../../38/04/README.md)**
+**[← Clase 38.02](../../38/02/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.04 →](../../38/04/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Ya tienes un mandato y una estrategia. En el plan editorial y de catálogo aprendiste a ordenar lo que se publicará: títulos, fechas, colecciones. Aquí miras el conjunto con otros ojos, como una **cartera**: un grupo de compromisos que consumen recursos, aportan cosas distintas y tienen riesgos distintos. Dirigir la cartera es decidir qué entra, qué se sostiene y qué sale.
+En Plan editorial y de catálogo armaste un calendario con obras candidatas, colecciones y funciones. Ese plan no dice todavía si cada obra puede sostenerse. Para eso sirve la clase de hoy: decidir qué libro publicar combinando criterio literario, mercado y cuentas. Ten a mano tu `plan-editorial.md` y el `modelo-negocio.md` de la primera clase.
 
-El caso es Puerto Aldaba, editorial inventada. Tras elegir concentrarse en ensayo breve y mantener el libro práctico como fuente estable, Inés Barahona encuentra en el almacén y en las liquidaciones ciento cuarenta títulos vivos. Algunos venden poco y todos los meses; otros no venden nada desde hace dos años; una colección de viajes lleva cinco volúmenes y nadie recuerda por qué se abrió. Un libro de poemas de poca venta es el que más menciones ha dado a la casa. Todas las cifras del caso son ficticias.
+El caso continúa en Editorial Arrayán, ficticia. Inés Valdés, su editora, tiene tres candidatas sobre la mesa: «Cuadernos del estero», un ensayo local; un libro de cuentos de Rafael Soto, autor con algunos lectores; y la traducción de una novela corta de una autora extranjera. Todos los nombres y cifras son inventados, y las cifras van en unidades monetarias (um) sin referencia a ningún mercado real.
 
-El artefacto de la clase es `matriz-portafolio.md`: una tabla con cada título (o una muestra justificada de al menos treinta), su clasificación, la decisión propuesta y el criterio aplicado.
-
-Necesitas una lista de títulos con ventas de los últimos dos o tres años, devoluciones, existencias y, si puedes, contratos.
+Vas a producir `viabilidad.md`: una ficha completa de tres títulos, con decisión y supuestos de ventas justificados. No necesitas dominar todavía el cálculo de costos ni el punto de equilibrio, que tienen clases propias; hoy usarás versiones simples y dejarás anotado qué quedará por afinar.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir un catálogo como cartera con funciones distintas: fondo, novedad y apuesta.
-2. Calcular e interpretar indicadores básicos por título sin atribuirles lo que no miden.
-3. Clasificar títulos por aporte económico y cultural con criterios escritos de antemano.
-4. Elegir entre mantener, reimprimir, cambiar de formato, pasar a impresión bajo demanda y descatalogar.
-5. Decidir sobre el futuro de una colección completa, incluyendo sus compromisos.
-6. Equilibrar el riesgo de la cartera con un tope explícito de pérdida aceptable.
-7. Comunicar una descatalogación respetando contratos y personas.
+1. Evaluar el valor de un texto con preguntas concretas y distinguirlo del gusto personal.
+2. Describir un público comprador específico y el camino por el que llegaría al libro.
+3. Usar libros comparables sin copiar sus resultados ni inventar sus cifras.
+4. Construir tres escenarios de venta sumando canales, con el origen de cada número.
+5. Identificar los riesgos de un título y qué condición los reduciría.
+6. Redactar una decisión con condiciones, plazo y criterio para revisarla.
 
 ## Por qué importa
 
-Un catálogo que solo crece acumula costos silenciosos: almacenamiento, capital inmovilizado, gestión de metadatos, atención a pedidos, liquidaciones de regalías, renovación de permisos. Un catálogo que solo recorta pierde memoria, lectores y autores. El equilibrio no sale solo.
+Elegir qué publicar es la decisión con más consecuencias de una editorial. Una mala elección no se corrige con buena maquetación. Cada contrato compromete meses de trabajo, dinero en imprenta y la reputación de la casa ante quien confió su obra. Además, cada sí es un no a otra cosa, porque la capacidad es limitada.
 
-Además, los recursos de promoción y atención son finitos. Cada título que recibe tiempo se lo quita a otro. Sin una mirada de conjunto, el tiempo va a la novedad más reciente y el fondo que sostiene la casa se queda sin reposición justo cuando lo piden.
+El problema es que el entusiasmo sesga. Cuando un manuscrito te gusta, es fácil imaginar lectores, reseñas y reimpresiones. La ficha de viabilidad no sirve para apagar ese entusiasmo, sino para someterlo a preguntas: ¿quién comprará?, ¿cuánto hay que vender?, ¿qué pasa si vendemos la mitad?
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Cartera | Conjunto de títulos con funciones y riesgos distintos | Evita juzgar cada libro aislado |
-| Fondo | Ventas sostenidas de libros ya publicados | Suele pagar buena parte de los gastos fijos |
-| Aporte cultural | Valor para la misión y la identidad | No todo se ve en el margen |
-| Apuesta | Riesgo alto con posible recompensa | Renueva el catálogo si está acotada |
-| Descatalogación | Retirar un título de la oferta activa | Libera recursos y exige cumplir obligaciones |
-| Colección | Serie con identidad y lectores propios | Cerrarla o abrirla tiene efectos en cadena |
+| Valor editorial | Se juzga qué aporta y qué falta | Sin él no hay razón para publicar, aunque cuadren las cuentas |
+| Público | Se identifica quién paga y cómo llega | Un libro sin camino al lector no se vende |
+| Comparables | Se observan libros parecidos | Dan un orden de magnitud y alertan de competencia |
+| Escenarios | Se calcula con tres ventas posibles | Muestran cuánto se puede perder |
+| Decisión | Se fija condición, plazo y revisión | Impide que el entusiasmo cambie las reglas después |
 
 ## La idea, paso a paso
 
-### El catálogo es una cartera
+### Qué es la viabilidad de un título
 
-Una cartera es un conjunto en el que importa la combinación, no solo cada pieza. Un título de rentabilidad baja puede justificarse si atrae a autores que traen otros libros, si completa una colección o si cumple la misión de la casa. Uno muy rentable puede ser un problema si exige tanta atención que deja sin cuidado al resto.
+La **viabilidad** es la posibilidad razonada de publicar un libro de modo que cumpla su función dentro de la editorial, con un riesgo que la casa puede asumir. No es lo mismo que rentabilidad. Un título de misión puede ser viable si está financiado, aunque no gane nada. Un título muy vendible puede ser inviable si exige pagar un anticipo que la caja no soporta.
 
-De esta idea se siguen dos reglas. La primera: no descatalogues ni apruebes mirando un solo número. La segunda: cada excepción debe decir qué aporta a la cartera y con qué prueba. Sin la segunda, la primera se convierte en una puerta para conservarlo todo.
+La viabilidad tiene, por tanto, al menos cuatro caras: **editorial** (vale la pena y encaja en la línea), **comercial** (hay compradores y un modo de llegar a ellos), **económica** (los ingresos previstos, más los apoyos, cubren los costos en un escenario aceptable) y **operativa** (hay tiempo, gente y proveedores para hacerlo bien).
 
-El enfoque de cartera viene de la gestión de productos y de la inversión, y se aplica con prudencia. Un libro no es un activo intercambiable: tiene un autor, un contrato y una historia. La metáfora ayuda a ver el conjunto; no autoriza a tratar las obras como fichas.
+Un fallo en cualquiera de las cuatro basta para detenerse. No compenses una con otra sin decirlo. «No se venderá, pero es muy bueno» es una decisión legítima si añades cuánto cuesta y quién lo paga; no lo es si queda como consuelo.
 
-### Tres funciones: fondo, novedad y apuesta
+### La ficha de viabilidad
 
-El **fondo** está formado por títulos publicados que siguen vendiendo sin mucha promoción. Sus ventas pueden ser modestas, pero son predecibles. La **novedad** es lo recién publicado, con una ventana de atención corta y costos concentrados. La **apuesta** es un proyecto cuyo resultado no se puede prever con base comparable: una autora debutante, un formato nuevo, un tema aún sin público probado.
+Una **ficha de viabilidad** es un documento corto que reúne, para un título, la información y los supuestos con los que se decide. Su utilidad no está en el formato sino en que obliga a escribir. Lo escrito puede discutirse, corregirse y comparar después con lo que pasó.
 
-La función no es una etiqueta permanente. Una apuesta que encuentra lectores se convierte en fondo. Un título de fondo cuyo tema caduca deja de serlo. Revisa la función cada año.
+Una ficha razonable contiene: título provisional y autor; resumen y función en el plan; valor editorial y trabajo que requiere; público y canal; libros comparables; formato, extensión, tirada y precio propuesto; costos estimados; escenarios de venta; riesgos; condiciones; decisión, responsable y fecha.
 
-En Puerto Aldaba, un manual de huertos urbanos publicado hace seis años vende un goteo constante en primavera. No saldrá en ningún suplemento y es un sostén. Si se agota en marzo y nadie lo reimprime, la venta se pierde y quizá el lector busque otro.
+![Secuencia de seis pasos para evaluar un título: lectura, público, competencia, costos y precio, escenarios de venta y decisión con condiciones](../../../assets/diagramas/clases/38-03-1.svg)
 
-### Los datos que necesitas por título
+La secuencia muestra el orden habitual de la evaluación. Cada paso usa lo anterior: no puedes estimar ventas sin saber quién compra, ni fijar precio sin comparar. Deja de valer como camino en línea recta cuando un costo obliga a cambiar el formato, y entonces hay que volver al público y al precio. Evaluar es casi siempre dar una segunda vuelta.
 
-Antes de clasificar, reúne para cada título: ventas netas (ventas menos devoluciones) por periodo, existencias, ritmo de venta, precio, margen de contribución, costo de almacenar y gestionar, regalías pendientes, fecha y vigencia del contrato y formatos disponibles.
+### El valor del texto
 
-El **margen de contribución** es lo que queda de los ingresos de un título después de restar los costos que dependen de venderlo y producirlo, antes de repartir los gastos fijos. Sirve para saber qué aporta un título a sostener la estructura. No confundas margen con ganancia total de la editorial.
+Empieza por el texto, no por el mercado. Lee una parte sustancial, idealmente todo, antes de prometer nada. Pregunta qué aporta: ¿una mirada que no está disponible, información de primera mano, una voz propia, una forma cuidada? Pregunta qué falta: estructura, extensión, fuentes, coherencia, permisos.
 
-La **cobertura de existencias** es cuántos meses durarían los ejemplares al ritmo de venta actual. Con quinientos ejemplares y una venta media de diez al mes (cifras inventadas), hay cincuenta meses. Eso sugiere que se imprimió de más o que la demanda cayó, pero el número no dice cuál de las dos.
+Distingue **gusto** de **juicio**. El gusto dice «me encanta» o «no me atrapa». El juicio añade razones que otra persona puede revisar: «los tres primeros capítulos repiten la misma idea», «la autora entrevistó a personas que no aparecen en otros libros», «el final resuelve de golpe un conflicto apenas planteado». El gusto es legítimo, pero no basta para comprometer una inversión.
 
-Atención a las trampas de los datos. Las ventas enviadas a librerías no son ventas a lectores; pueden volver como devolución. Un cero puede deberse a que el libro estaba agotado y no a que nadie lo quería. Un pico puede venir de una adopción en un curso que no se repetirá. Antes de decidir, pregunta qué pasó.
+Anota el **trabajo editorial** que exige. Un manuscrito brillante que necesita reescritura puede costar tres veces más horas que uno sólido y menos deslumbrante. Las horas son dinero y, sobre todo, son capacidad que no tendrás para otra obra.
 
-### Aporte económico
+Ten en cuenta también los **permisos**. Un libro con fotografías de archivo, citas extensas, letras de canciones o mapas ajenos puede requerir autorizaciones que cuestan y tardan. Si no se pueden obtener, habrá que sustituir materiales. La necesidad de permiso depende de la ley aplicable y del material; consulta a un profesional cuando haya duda.
 
-El aporte económico combina margen, constancia y capital inmovilizado. Define categorías sencillas y criterios que puedas aplicar igual a todos. Por ejemplo, con umbrales inventados: aporte alto si el margen anual supera cierto monto y la cobertura es menor de dieciocho meses; bajo si el margen no cubre el costo de sostenerlo; medio en el resto.
+### El público
 
-El costo de sostener merece atención porque se olvida. Incluye espacio, seguro, inventarios, actualización de datos en distribuidoras, respuestas a pedidos y la contabilidad de la liquidación. No siempre puedes medirlo con exactitud; una estimación razonada y declarada es mejor que suponer que es cero.
+«Público general» no es una respuesta. Un **público** útil para decidir se describe de modo que puedas imaginar dónde encontrarlo: personas que viven en los pueblos del estero y compran en la librería local y en ferias; visitantes que buscan un libro sobre el lugar; lectores de cuento que siguen a la editorial; escuelas que tienen actividades sobre el paisaje.
 
-### Leer una serie de ventas
+Para cada grupo pregunta tres cosas. ¿Por qué querría este libro? ¿Cómo se enteraría de que existe? ¿Dónde lo compraría? Si no puedes responder la segunda, el público existe en teoría pero no para ti. Un libro puede interesar a miles de personas y venderse a cien si la casa no llega a ellas.
 
-Una sola cifra anual aplana historias muy distintas. Tres títulos pueden vender ciento veinte ejemplares en el año y merecer decisiones opuestas. El primero vende diez cada mes, sin sobresaltos: es fondo previsible y basta con no dejarlo agotar. El segundo vende cien en dos meses, cuando empieza un curso, y casi nada el resto: su reposición debe estar lista antes de esa fecha, y su futuro depende de que siga en el programa. El tercero vendió cien el mes en que su autora apareció en televisión y cinco al mes después: el total no anticipa nada del año próximo.
+Cuidado con confundir **interés** con **compra**. Muchas personas dicen que les encantaría un libro sobre su región. Menos lo compran, y menos aún a un precio determinado. Las respuestas amables en una conversación no son un estudio de mercado. Una preventa, en cambio, pide dinero y entrega un dato mucho más fuerte.
 
-Mira por eso al menos tres periodos y, si puedes, la distribución por meses y por canal. La concentración en un solo cliente es una alerta aparte: un título que depende de una institución que compra cada año puede desaparecer con un cambio de presupuesto ajeno a ti. Anota ese riesgo en la ficha, aunque el número actual sea excelente.
+### Los libros comparables
 
-Cuando un título es muy reciente no hay serie que leer. Compara con libros semejantes de tu catálogo, declarando en qué se parecen y en qué no, y evita elegir como referencia solo al que más vendió. La comparación es una estimación y se escribe como tal.
+Un **comparable** es un libro parecido en tema, forma, público o precio que ayuda a situar el tuyo. Sirve para varias cosas: ver qué precios acepta el mercado, qué formatos conviven, qué ya se ha dicho y por dónde puede diferenciarse tu obra.
 
-### Aporte cultural o estratégico
+Elige comparables recientes, del mismo mercado y de editoriales de tamaño similar. El éxito de una gran casa con fuerte promoción no predice lo que venderá la tuya. Y no inventes sus ventas: casi nunca son públicas. Puedes anotar lo observable, como precio, extensión, formato, año, presencia en librerías, y lo que te cuenten libreros, indicando que es una opinión.
 
-El aporte cultural o estratégico pregunta qué hace ese libro por la identidad, la misión, la relación con autoras o el lugar de la casa en su campo. Si no se define, se convierte en el refugio de cualquier favorito.
+**Ejemplo.** Inés anota tres ensayos regionales: dos cuestan entre 11 y 13 um y uno, con muchas fotografías, 20. Concluye que 12 um es un precio aceptable para un ensayo con pocas imágenes, y que 20 exigiría ofrecer algo más.
 
-Usa criterios observables: encaja con el posicionamiento; lo piden bibliotecas, programas o investigadores; sostiene una colección reconocible; es la puerta a una relación con un autor; recupera una voz sin otras ediciones disponibles. Marca cada criterio con la evidencia que tienes. «Es importante» no es evidencia. «Lo citan en tres programas de curso que conocemos» sí.
+**Contraejemplo.** «Un libro sobre pájaros vendió miles de ejemplares, así que el nuestro también». El otro tenía una autora con presencia en medios, fotografías espectaculares y salió en temporada de regalos. Sin esas condiciones, el dato no se traslada.
 
-![Cuatro cuadrantes que cruzan aporte económico alto o bajo con aporte cultural alto o bajo para orientar decisiones sobre cada título](../../../assets/diagramas/clases/38-03-1.svg)
+### Los escenarios de venta
 
-El cuadro cruza los dos aportes y sugiere una dirección para cada cuadrante, no una sentencia. Lo que sostiene es que un número bajo de ventas y una baja relevancia juntos justifican revisar, mientras que uno solo no basta. Deja de valer si los criterios se ajustan después para colocar un libro donde alguien quiere. Por eso se escriben antes y la clasificación la revisa más de una persona.
+Aquí está el punto donde más se falla. La estimación por deseo parte de una cifra redonda que justifica el proyecto. La estimación útil se construye **canal por canal** y con el origen de cada número.
 
-### Las decisiones posibles
+![Comparación entre una estimación de ventas por deseo y otra construida sumando canales con su fundamento](../../../assets/diagramas/clases/38-03-3.svg)
 
-Con cada título puedes hacer varias cosas. **Mantener** y vigilar. **Reimprimir**, en tirada que cuadre con la cobertura. **Actualizar o hacer nueva edición** cuando el contenido envejeció y el tema sigue vivo. **Cambiar de formato**, por ejemplo una versión digital o de bolsillo. **Pasar a impresión bajo demanda**, que fabrica ejemplares según se piden, con costo por unidad mayor pero sin existencias grandes; sus condiciones dependen de cada proveedor y conviene verificarlas. **Descatalogar**, retirar de la oferta activa. Y **ceder o revertir derechos** según el contrato.
+La comparación opone una cifra sin fundamento a una suma de canales. La segunda permite discutir cada sumando y cambiarlo cuando aparecen datos. Deja de valer si los sumandos son igual de imaginarios que la cifra única: desglosar no crea evidencia, solo la hace visible. Si no tienes historia propia, di que es un supuesto y pon un escenario prudente.
 
-Ninguna decisión es gratis. Una nueva edición pide trabajo de autor y editor y puede exigir renovar permisos. La impresión bajo demanda puede cambiar la calidad del papel o el acabado, y conviene revisar muestras. Descatalogar puede activar cláusulas de reversión.
+Los tres escenarios habituales son **prudente**, **probable** y **optimista**. El prudente no es un desastre absoluto, sino una situación razonablemente mala: menos colocación en librerías, pocas presentaciones. El probable usa los comparables y la historia propia. El optimista supone que pasan cosas favorables, pero no milagrosas. La decisión se toma mirando sobre todo el prudente: ¿cuánto pierdes si ocurre y puedes soportarlo?
 
-### Reimprimir sin autoengaños
+Anota además las **devoluciones**. Los ejemplares enviados a librerías no son ventas hasta que no se devuelven. Un escenario serio estima un porcentaje, como supuesto, y lo resta. La clase Gestión de inventario y devoluciones desarrolla cómo provisionarlas.
 
-La reimpresión es una apuesta pequeña que se repite muchas veces. El error típico es pedir una tirada grande porque el costo por unidad baja. El ahorro unitario no compensa si los ejemplares quedan años en el almacén.
+### Las cuentas mínimas
 
-Compara dos opciones con la venta esperada a doce meses, no con el costo unitario aislado. Ejemplo ficticio: venta esperada de trescientos ejemplares al año. Tirada de mil a un costo de dos unidades cada uno cuesta dos mil. Tirada de cuatrocientos a tres unidades cuesta mil doscientos. La segunda compromete menos caja y se puede repetir. La primera solo gana si la demanda se sostiene tres años, y eso es un supuesto que debes escribir.
+Para decidir necesitas una primera cuenta, que se afinará en las clases siguientes. Son cinco datos: costo fijo del título, costo de impresión, precio de venta, lo que recibe la editorial por ejemplar y la regalía.
 
-### Descatalogar
+El **costo fijo** es lo que pagas imprimas lo que imprimas: edición, corrección, diseño, maquetación, permisos, traducción. El **costo de impresión** depende de la tirada. Lo que **recibe la editorial** es el precio menos lo que se quedan librería y distribuidor, sin contar impuestos, que se tratan aparte.
 
-**Descatalogar** es dejar de ofrecer un título como disponible. No borra la obra ni su historia, y debe hacerse con orden. Primero, revisa el contrato: plazos, avisos, derecho del autor a comprar ejemplares, reversión de derechos. Los efectos dependen del texto y de la ley aplicable; no es asesoría legal. Segundo, avisa al autor antes de que se entere por una librería. Tercero, decide qué pasa con las existencias: venta a precio reducido dentro de lo permitido, ofrecer al autor, donación, reciclaje. Cuarto, actualiza metadatos para que la distribuidora y las tiendas no sigan mostrando disponibilidad.
+Con esos datos puedes estimar cuánto deja cada venta: lo que recibe la editorial, menos la regalía, menos el costo logístico de enviar y guardar. Llamaremos a eso **contribución por ejemplar**. Luego pregunta cuántas ventas se necesitan para recuperar lo gastado: el fijo más la impresión de toda la tirada, dividido entre la contribución. Si esa cifra supera la tirada, el libro no puede recuperar su costo por ese canal, ni vendiéndolo todo.
 
-La razón más fuerte para resistirse es afectiva. Un título querido tiene defensores, y a veces tienen razones buenas. Escúchalas y pídeles que las escriban con criterios. Si después sigue sin aportar ni en lo económico ni en lo cultural, mantenerlo es una decisión de afecto que consume recursos de otros libros. Puedes permitírtela como apuesta declarada con tope; no la disfraces de cálculo.
+Este último resultado sorprende a muchas personas. Imprimir mil ejemplares y venderlos todos puede no bastar. La clase Punto de equilibrio y tirada lo explica a fondo.
 
-### Dar nueva vida antes de retirar
+Hay además una pregunta que conviene hacerse sobre la propia editorial: ¿tenemos la competencia para este libro? Un recetario, un atlas o un poemario bilingüe exigen oficios distintos. Si nadie en la casa sabe cuidar la composición de dos lenguas enfrentadas, habrá que contratar a quien sepa, incluirlo en el costo y prever tiempo para coordinarlo. Decir que sí sin esa competencia suele terminar en retrasos y correcciones caras, y la obra del autor paga las consecuencias.
 
-Entre reimprimir igual y descatalogar hay un camino intermedio que la cartera debe considerar: relanzar. Un ensayo de hace ocho años puede recuperar lectores con un prólogo que lo sitúe en el presente, una portada que dialogue con la colección actual, mejores metadatos o su inclusión en una selección temática para librerías. No todo relanzamiento requiere imprimir: a veces basta corregir la descripción y las materias con que las tiendas muestran el libro.
+### Riesgos del título
 
-El criterio para intentarlo es que exista un motivo externo y un lector identificable. «Es un buen libro y nadie lo vio» puede ser cierto, pero no explica qué cambiará ahora. Define cuánto gastarás, qué resultado esperas en qué plazo y qué harás si no llega. Un relanzamiento sin fecha de evaluación se convierte en una manera elegante de aplazar la decisión.
+Cada ficha debe listar los riesgos que podrían cambiar el resultado. Algunos frecuentes: el autor entrega tarde, las ventas quedan en el escenario prudente, un permiso no llega, el costo del papel sube, la distribuidora no coloca el libro, aparece un libro competidor. Para cada uno, anota qué harías.
 
-Cuida además el contenido. Si hay datos envejecidos o afirmaciones que ya no se sostienen, cambiar la portada no basta y puede engañar al comprador. Indica qué se actualizó, identifica la edición con claridad y revisa con el autor y el contrato qué cambios están permitidos.
+El riesgo de **reputación** también cuenta. Un libro con afirmaciones sobre personas vivas puede exponer a la editorial a reclamos; uno con datos no verificados, a descrédito. Si el texto toca asuntos delicados, pide revisión especializada antes de contratar o condiciona la contratación a ella.
 
-### Colecciones: abrir, sostener, cerrar
+### Valor y viabilidad cruzados
 
-Una **colección** es un conjunto con identidad común: tema, formato, diseño, promesa al lector. Se juzga como sistema. Un volumen débil puede sostenerse porque completa la serie, y la colección entera puede estar perdiendo aunque un volumen brille.
+![Cuatro cuadrantes que cruzan el valor editorial alto o bajo con la viabilidad económica alta o baja para orientar la respuesta a cada manuscrito](../../../assets/diagramas/clases/38-03-2.svg)
 
-Para decidir pregunta: ¿sigue encajando en la estrategia?, ¿hay lectores que compran varios volúmenes?, ¿hay una persona que la cuide?, ¿existen propuestas para los próximos volúmenes? Una colección sin editor responsable se apaga sola. Si la cierras, decide si se terminan los compromisos firmados, si los volúmenes existentes continúan disponibles y cómo se explica a librerías y lectores.
+La matriz cruza el valor editorial con la viabilidad económica. Lo que muestra es que la casilla difícil es «alto valor, inviable»: ahí no sirve ni decir sí ni decir no sin más, sino cambiar condiciones. Deja de valer como foto fija, porque un libro puede pasar de inviable a viable con un fondo, un precio distinto o una coedición, y porque valor y viabilidad son juicios que otra persona puede discutir.
 
-Para abrir una colección, exige más: un posicionamiento, al menos tres títulos plausibles, un responsable, un criterio de éxito y una fecha para revisarlo.
+Cuando un libro de alto valor no cuadra, explora en este orden: reducir costos sin perder calidad (extensión, imágenes, formato); ajustar precio si el público lo acepta; asegurar ventas previas (preventa, compra institucional); buscar apoyos (fondos, coedición); publicar en digital. Y, si nada alcanza, decir no o publicarlo a sabiendas como título de misión.
 
-### Equilibrar el riesgo
+### La decisión y sus condiciones
 
-El riesgo de una cartera no es la suma de los riesgos individuales; depende de si fallan juntos. Si todas las novedades tratan la actualidad política, un cambio en la conversación pública las afecta a la vez. Diversifica en temas, autores y ritmos dentro de tu posicionamiento, sin volver a la dispersión.
+Una ficha que no termina en decisión es un informe. Las respuestas posibles son cuatro: **sí**, **no**, **sí con condiciones** o **falta información**. La tercera y la cuarta deben llevar plazo y responsable. «Sí, si el fondo resuelve antes de abril» es una decisión; «veremos» no lo es.
 
-Fija un **tope de apuesta**: cuánto puedes perder en total en proyectos inciertos sin comprometer gastos fijos y obligaciones. Con cifras inventadas, si la caja permite perder quince mil al año, no apruebes cuatro apuestas de ocho mil. El tope protege las apuestas, porque permite aceptar que una falle sin juzgarla un desastre.
+Escribe también qué te haría **cambiar de opinión**. Fijar ese criterio antes evita que el entusiasmo mueva la meta después. Si decides que el libro solo va adelante si la preventa alcanza cien pedidos, no lo aceptes con sesenta porque ya estás encariñado.
 
-![Tres capas anidadas: fondo estable como base, novedades de riesgo conocido encima y apuestas inciertas en el centro](../../../assets/diagramas/clases/38-03-3.svg)
+Registra quién decidió. En una casa de dos personas, la decisión suele ser de la editora, pero la opinión de producción sobre plazos y costos debe constar. Si la casa tiene un comité de lectura, anota sus informes sin atribuir a la editorial opiniones que son de una persona.
 
-Las capas muestran que las apuestas descansan sobre lo que sostiene la caja. Si la base se debilita, el margen de riesgo se reduce. La imagen no dice qué proporción es correcta: depende de la liquidez, del tamaño y de la misión. Tampoco implica que el fondo sea seguro para siempre; también se erosiona si nadie lo atiende.
+### Sesgos que conviene vigilar
 
-### La cartera también consume capacidad
+El **optimismo** infla las ventas y reduce costos. El **apego** aparece tras muchas horas invertidas y empuja a seguir aunque los datos cambien. El de **confirmación** lleva a buscar solo comparables exitosos. La **cercanía** con el autor hace difícil decir que no. Ninguno desaparece con voluntad; ayuda que otra persona revise la ficha y que se compare después con lo ocurrido.
 
-La clasificación económica suele mirar dinero y olvidar horas. Un libro ilustrado con decenas de permisos puede tener buen margen y ocupar durante meses a las personas más escasas del equipo. Un ensayo de texto corrido deja menos por ejemplar y pasa por la casa sin atascos. Si dos propuestas aportan lo mismo y una exige el triple de trabajo de edición, no son equivalentes.
+Una práctica útil es la **revisión posterior**: seis o doce meses después de publicar, compara la ficha con las ventas y los costos reales. No para culpar a nadie, sino para aprender en qué te equivocas sistemáticamente. Si siempre estimas la mitad de las horas, el problema está identificado.
 
-Añade a la matriz una estimación gruesa de esfuerzo: bajo, medio o alto para edición, diseño, producción y promoción. Con eso aparecen preguntas útiles. ¿Cuántas reediciones de esfuerzo alto caben en un año sin desplazar novedades? ¿Hay un título de fondo que pide una puesta al día tan costosa que equivale a un libro nuevo? ¿La persona imprescindible para una colección está también en otras dos?
+### Preguntar antes de contratar
 
-El esfuerzo no se convierte en un nuevo eje que complique el cuadro. Actúa como filtro de realidad: después de decidir qué conviene a cada título, comprueba que la suma de las decisiones cabe en el año. Si no cabe, ordena por urgencia y por daño de esperar. Una ruptura de existencias con demanda segura pasa antes que una portada que podría mejorar. La planificación detallada de esas horas se hace en el calendario maestro; aquí basta con no aprobar una cartera imposible.
+Muchas sorpresas se evitan con preguntas al autor antes de firmar. ¿El texto está completo o faltan capítulos? ¿Se publicó algo antes, aunque sea en un blog o en una revista? ¿Hay imágenes y de quién son? ¿Aparecen personas reales y saben que se las menciona? ¿Puede el autor participar en presentaciones, y dónde? ¿Tiene otros compromisos sobre la obra, por ejemplo con otra editorial o con una institución que la financió?
 
-### Cuando un título cambia de función
+Las respuestas no sirven para juzgar a nadie. Cambian costos y plazos: un capítulo pendiente mueve el calendario; unas fotografías de un archivo privado añaden un permiso; una publicación previa puede condicionar la exclusividad. Anótalas en la ficha con la fecha en que se respondieron, porque si algo cambia, sabrás qué se dijo.
 
-El paso de apuesta a fondo merece reconocerse a tiempo, porque cambia el trabajo que el libro pide. Mientras es apuesta, se vigila la acogida, se ajusta la promoción y se decide con poca información. Cuando varios periodos muestran una venta estable y aparecen comparables propios, se puede planificar la reposición con menos incertidumbre y la campaña deja de ser necesaria. En su lugar aparece una vigilancia más callada: vigencia del contenido, fechas del contrato, disponibilidad en los canales.
+### Cómo leer un manuscrito para evaluarlo
 
-El recorrido inverso también ocurre y cuesta más verlo. Un título de fondo pierde ventas despacio, sin un mes dramático que obligue a mirar. Compara cada año con el anterior y con el promedio de tres. Si la caída se repite, pregunta si cambió el tema, si apareció una alternativa mejor o si simplemente dejó de estar visible. La respuesta decide entre relanzar, mantener sin reimprimir o preparar la salida, y es mucho más barata cuando todavía no hay un almacén lleno.
+Leer para evaluar no es lo mismo que leer por gusto. Conviene hacer dos pasadas con objetivos distintos. En la primera, lee seguido y anota solo dónde te detienes, dónde te aburres y dónde quieres saber más. Esas marcas son datos sobre la experiencia de un lector, que no podrás recuperar cuando conozcas el final. En la segunda, ya con el conjunto en la cabeza, mira la estructura: si cada parte hace algo, si el orden ayuda, si la voz se mantiene, si hay promesas que no se cumplen.
 
-### El ciclo de revisión
+Para un ensayo, añade una tercera revisión sobre las afirmaciones. Marca las que dependen de datos, fechas, nombres o declaraciones de personas y pregunta al autor de dónde salen. No tienes que verificarlo todo en la evaluación, pero sí estimar cuánto costará verificarlo. Un ensayo con cien afirmaciones sin fuente no es un libro casi listo.
 
-Revisar una vez al año suele ser suficiente para la clasificación completa, con un seguimiento trimestral de los casos vigilados: agotados con demanda, existencias excesivas, colecciones en duda. Asigna responsable y conserva la clasificación del año anterior. Ver cómo se movió cada título enseña más que una foto.
+Escribe el informe de lectura como si tuviera que leerlo quien no leyó la obra: un resumen de pocas líneas, fortalezas concretas, problemas con ejemplo, trabajo que se propone y una recomendación. Evita calificativos sin apoyo. «Irregular» no le sirve a nadie; «la segunda mitad cambia de narrador sin aviso y se pierde el hilo» sí.
 
-![Secuencia de cinco pasos: reunir datos, leer el contexto, clasificar, revisar obligaciones y decidir con fecha de revisión](../../../assets/diagramas/clases/38-03-2.svg)
+### Informar también lo que no se sabe
 
-La secuencia ordena la revisión de un título y coloca las obligaciones antes de la decisión final. Así evitas anunciar una descatalogación que el contrato aún no permite o una reimpresión sin derechos vigentes. No es necesario que los ciento cuarenta títulos recorran los cinco pasos con igual detalle: los claramente sanos pasan rápido y el tiempo se concentra en los dudosos.
+Una ficha honesta tiene huecos visibles. Quizá no sabes cuántos ejemplares colocaría la distribuidora, o si la titular de una obra extranjera concederá el audio, o cuánto costará reproducir un mapa. Deja el campo y escribe «desconocido», con la persona a quien preguntarás y la fecha.
 
-### Datos que guían, no deciden
+Rellenar un hueco con una cifra inventada es peor que dejarlo vacío, porque la cifra se copia a otras hojas y acaba pareciendo un hecho. Si necesitas un número para calcular, úsalo como supuesto, márcalo con un color o una etiqueta y revisa cuánto cambia la decisión si es un 30 % mayor o menor. Si no cambia nada, puedes seguir; si invierte la respuesta, consigue el dato antes de firmar.
 
-Los números ordenan la conversación y obligan a justificar excepciones. No saben qué quieres ser como editorial, ni si un libro llegará a lectores dentro de cinco años. Tampoco captan causas. Pide que cada decisión diga qué dato pesó, qué juicio pesó y qué haría cambiar de opinión.
+Esta prueba se llama **análisis de sensibilidad** y es muy sencilla: cambias un supuesto a la vez y observas el resultado. En el ensayo del estero, por ejemplo, bajar las ventas probables de 850 a 700 convierte una ganancia pequeña en una pérdida; cambiar en 10 % el costo de imprenta mueve mucho menos el resultado. Ahora sabes dónde debes gastar esfuerzo de comprobación: en la demanda más que en la imprenta.
 
-Cuida el sesgo de confirmación: quien quiere conservar un libro buscará el dato favorable. Acordar los criterios antes y pedir una segunda lectura de los casos límite reduce el problema, aunque no lo elimina.
+### La preventa como prueba, con sus reglas
 
-### Cuando las colecciones compiten entre sí
+La preventa puede financiar parte de la impresión y, sobre todo, mide disposición a pagar. Pero es una promesa con quien compra. Antes de abrirla hay que fijar fecha estimada de entrega, qué ocurre si el libro no sale, cómo se devuelve el dinero y qué datos se piden al comprador. Las obligaciones de venta a distancia y de protección de datos dependen de la ley aplicable y conviene revisarlas.
 
-Dos colecciones pueden disputar el mismo lector, el mismo editor y las mismas semanas de producción. No se ve al mirar cada una por separado, porque las dos pueden tener buenos números. Se ve cuando anuncias tres novedades de ensayo en un mes y las librerías eligen una, o cuando el mismo diseñador tiene dos portadas urgentes. El análisis de cartera debe preguntar también por esas interferencias: coincidencia de fechas, de públicos, de autores y de recursos.
-
-Una forma práctica es una tabla de doce meses con las salidas previstas y una columna de «comparte lector con». Si dos títulos del mismo mes responden a la misma pregunta, uno se desplaza o se piensa cómo venderlos juntos. La decisión sobre fechas pertenece a la planificación, pero la advertencia nace aquí, al mirar el conjunto.
-
-### Obras con derechos de terceros dentro del fondo
-
-El fondo esconde contratos que vencen. Un libro traducido depende de la licencia del original; uno ilustrado, de los derechos sobre las imágenes; una antología, de cada permiso. Un título que vende bien puede dejar de poder venderse dentro de ocho meses sin que nadie lo tenga anotado.
-
-Añade a la matriz la fecha del primer vencimiento de cada título y el aviso que exige. Cuando una renovación cueste más de lo que el título aporta, tienes un motivo de descatalogación que ningún indicador de ventas anticipaba. Cuando cueste poco y el libro sea central, renueva con tiempo. Vender ejemplares después de vencida una licencia puede tener consecuencias según el contrato y la ley aplicable, así que verifica con la persona responsable de derechos antes de decidir sobre las existencias.
-
-### Cómo registrar una decisión de cartera
-
-Cada fila debería poder leerse sola dentro de un año. Anota título, función actual, aporte económico y cultural con sus evidencias, decisión, motivo principal, responsable, plazo y señal de revisión. Evita abreviaturas que solo entiende quien las escribió. Si la decisión contradice lo que sugiere el cuadrante, escribe por qué: esa frase es la parte más valiosa del registro. Antes de cerrar, lee la columna de decisiones de arriba abajo y pregunta si el conjunto se parece a la editorial que describe tu estrategia. Puede ocurrir que cada fila tenga una justificación razonable y que, sumadas, conserven intactas las líneas que habías decidido abandonar. Esa revisión de conjunto es la razón de usar una cartera.
-
-Guarda también las decisiones de no hacer nada. «Se mantiene sin reimprimir hasta que las existencias bajen de cien» es una instrucción. Una fila vacía es un título que nadie ha mirado.
+No presentes una preventa como prueba si la ofreces solo a amigos de la casa. Su valor está en que se dirige al público que luego comprará. Y no cuentes como ventas confirmadas los pedidos sin pago.
 
 ## Ejemplo guiado
 
-### Caso 1: tres títulos de Puerto Aldaba
+### Caso 1: tres fichas de Arrayán
 
-Datos ficticios. Inés toma tres casos límite para probar sus criterios.
+Todo lo que sigue es ficticio. Supuestos comunes: la librería retiene un 35 % del precio, la distribuidora un 20 %, la regalía es el 10 % del precio de venta y la logística cuesta 0,40 um por ejemplar. Los impuestos se ignoran en el ejemplo; en la práctica habría que incluirlos según la norma local.
 
-**El manual de huertos.** Venta neta anual de trescientos ejemplares, estable; existencias para tres meses; margen positivo; encaja como fondo práctico. Decisión: reimprimir cuatrocientos antes de febrero, delegada en producción. Criterio: venta estacional constante y ruptura inminente.
+**Ficha A, «Cuadernos del estero», ensayo local.** Valor: investigación propia sobre oficios del estero; necesita dos meses de edición y un mapa. Público: habitantes y visitantes; canales: librerías de la zona, ferias y web. Comparables: ensayos regionales entre 11 y 13 um. Formato: 192 páginas, tirada de 1.000, precio 12 um. Costo fijo: 3.000 um. Impresión: 2,00 um por ejemplar. La editorial recibe 12 − 4,20 − 2,40 = 5,40 um; la contribución es 5,40 − 1,20 − 0,40 = 3,80 um. Para recuperar lo gastado: (3.000 + 2.000) / 3,80 ≈ 1.316 ejemplares, más que la tirada. Sin apoyo, el libro no se sostiene.
 
-**La guía de una ciudad.** Venta neta que cae tres años seguidos, información de horarios y direcciones desactualizada, existencias para cuatro años. Aporte cultural bajo. Decisión: no actualizar; descatalogar tras revisar contrato, avisar a la autora y ofrecerle ejemplares. Criterio: contenido perecedero y recuperación improbable.
+Inés prueba dos cambios. Subir el precio a 15 um dejaría 6,75 recibidos y una contribución de 4,85; harían falta unos 1.031 ejemplares, todavía más de mil. Con un apoyo de 2.000 um de una fundación local, hacen falta (5.000 − 2.000) / 3,80 ≈ 790 ejemplares a 12 um. El escenario probable es 850 ventas; el prudente, 550. En el prudente, con apoyo, los ingresos son 550 × 3,80 = 2.090 um frente a 3.000 que hay que recuperar: se pierden 910 um.
 
-**El libro de poemas.** Venta neta de cuarenta ejemplares al año, existencias para seis, menciones en reseñas y pedidos de dos bibliotecas. Inés duda. Aporte económico bajo, cultural medio con evidencia. Decisión: mantener sin reimpresión hasta agotar, digitalizar para tener versión disponible si el contrato lo permite y revisar en dos años. La digitalización tiene costo y requiere verificar los derechos para ese formato.
+**Decisión A:** sí con condiciones. Contratar solo si el apoyo se confirma por escrito antes de abril, con precio de 12 um. La pérdida del escenario prudente, unas 900 um, se acepta.
 
-El contraste muestra que «vende poco» no decide nada por sí solo: conduce a tres respuestas distintas según función, actualidad y aporte.
+**Ficha B, cuentos de Rafael Soto.** Valor: diez cuentos ya trabajados, con un tono reconocible; poca edición. Público: lectores de cuento y quienes compraron su libro anterior. Tirada 1.000, precio 14 um, 144 páginas. Costo fijo: 2.200 um. Impresión: 2,00 um. La editorial recibe 14 − 4,90 − 2,80 = 6,30; contribución 6,30 − 1,40 − 0,40 = 4,50. Para recuperar lo gastado: (2.200 + 2.000) / 4,50 ≈ 934 ejemplares por distribuidora.
 
-### Caso 2: cerrar la colección de viajes
+Aquí ayuda la venta directa. En presentaciones y web, la editorial cobra los 14 um, paga la regalía, la logística y alrededor de 1 um de costo de venta: contribución 11,20 um. Escenario probable: 750 por librerías y 100 directos. Ingresos: 750 × 4,50 = 3.375 y 100 × 11,20 = 1.120, total 4.495, sobre 4.200 de costo: gana 295 um. Prudente: 500 y 60: 2.250 + 672 = 2.922; pierde 1.278 um.
 
-Ficticio. La colección tiene cinco volúmenes, ningún editor asignado desde hace un año, dos contratos firmados para volúmenes futuros y ventas irregulares. No encaja con el posicionamiento.
+**Decisión B:** sí, con tirada de 1.000 y compromiso del autor de participar en tres presentaciones, pactado por escrito y sin obligarlo a vender. Revisar a los seis meses para decidir la reimpresión.
 
-Antes, el borrador de decisión decía: «Se cierra la colección por bajo rendimiento». No decía qué pasaba con los dos contratos ni con los libros en venta.
+**Ficha C, traducción de novela corta.** Valor: obra notable sin edición en la lengua; exige traducción y corrección cuidadas. Derechos: hay que pedirlos a la titular. Tirada 800, precio 15 um. Costos fijos: traducción 2.500 um y el resto 2.200, total 4.700. Impresión: 2,15 um por ejemplar, total 1.720. La editorial recibe 6,75; regalía 1,50; contribución 4,85. Para recuperar lo gastado: (4.700 + 1.720) / 4,85 ≈ 1.324 ejemplares, muy por encima de 800. Incluso con un apoyo de 2.500 um haría falta vender unos 808, más que la tirada.
 
-Después: «Se cierra la colección a partir del próximo ejercicio. Los dos volúmenes contratados se publican como libros independientes si sus autores lo aceptan por escrito; de lo contrario, se negocia la resolución según el contrato con asesoría. Los cinco volúmenes publicados siguen disponibles mientras la cobertura sea menor de dieciocho meses y no se reimprimen. La gerencia informa a los autores antes del día quince; comercial, a la distribuidora después. Revisión en doce meses».
+**Decisión C:** falta información. Postular a un fondo de traducción y preguntar a la titular por las condiciones. Con un apoyo de 3.500 um, el umbral sería de unos 602 ejemplares. Se contrata solo si se consigue; fecha límite para decidir, 30 de junio.
 
-La versión revisada nombra compromisos, personas, orden de aviso y condición de disponibilidad. El cierre de una colección es un proyecto, no una frase.
+### Caso 2: cambiar de opinión con datos
 
-### Caso 3: la reunión de revisión anual
+Dos meses después, la fundación ofrece 1.200 um en lugar de 2.000 para el ensayo. La ficha A ya decía que el apoyo era condición. Inés calcula: (5.000 − 1.200) / 3,80 = 1.000 ejemplares, es decir, toda la tirada. Con el escenario probable de 850 se perdería. Propone una preventa de cien ejemplares directos a 12 um: cada uno aporta 12 − 1,20 − 0,40 − 1,00 = 9,40 um, unas 940 um en total. Sumando 1.200 y 940, la distancia se acorta: quedan 2.860 um por recuperar, que son unos 753 ejemplares por librerías, además de los cien. El total de ventas necesarias es 853, cerca del probable. Inés decide seguir solo si la preventa llega a cien antes de enviar a imprenta. Ahora la condición está escrita antes de conocer el resultado.
 
-Ficticio. Inés lleva la matriz a una reunión con producción, comercial y finanzas. Ha enviado la tabla una semana antes y pide que cada objeción llegue con un dato o con un criterio de la lista.
+### Caso 3: una ficha que dice no
 
-Comercial defiende la guía de la ciudad: una cadena sigue pidiéndola. Inés pregunta cuántos ejemplares y cuántos volvieron. La respuesta es que se devolvió la mayor parte del último pedido. La decisión se mantiene, y se añade avisar a la cadena antes de retirar la disponibilidad.
+Llega una novela histórica de 480 páginas con ilustraciones. La lectura es favorable: trama sólida, ambientación cuidada. Pero la línea de narrativa breve de la casa no la admite, las ilustraciones son de un tercero cuyo permiso está por confirmar y el costo fijo estimado sube a 6.000 um entre edición, corrección y diseño. Con una tirada de 800 a 4,50 um, el gasto total es 9.600 um. A un precio de 20 um, la editorial recibiría 9 um, pagaría 2 de regalía y 0,50 de logística, y la contribución sería de 6,50: harían falta unos 1.477 ejemplares, casi el doble de la tirada.
 
-Finanzas propone descatalogar el libro de poemas. Edición presenta los dos pedidos de bibliotecas y las reseñas. El desacuerdo es legítimo: hay evidencia de aporte cultural y evidencia de rendimiento bajo. Inés decide mantenerlo dentro de la bolsa de títulos de misión, que tiene un tope anual, y deja escrito el voto contrario de finanzas y la fecha de revisión.
-
-Producción advierte algo que la matriz no recogía: tres reimpresiones propuestas caen en las mismas dos semanas que dos novedades. Se reordenan según la fecha de ruptura de cada una. El acta termina con una lista de doce acciones con responsable y plazo. El valor de la reunión no fue confirmar la tabla, sino descubrir lo que la tabla no podía saber.
+Inés no necesita un análisis más fino para decidir. Falla la cara editorial, porque no encaja en las colecciones, y la económica, porque ni el escenario optimista alcanza. Escribe en la ficha «no», con las dos razones, la fecha y la respuesta que enviará a la autora, donde dice con claridad que la casa no publica ese formato y menciona, sin comprometer nada, que otras editoriales sí publican novela larga ilustrada. Guarda la ficha: si algún día abre una colección nueva, sabrá por qué la descartó y podrá reabrir la conversación con honestidad.
 
 ## Práctica
 
-### Taller: tu matriz de portafolio
+### Taller: tres fichas
 
-**Materiales.** Lista de títulos con datos, contratos o resumen de sus plazos, estrategia de la clase anterior y una hoja de cálculo.
+**Materiales.** Tu `plan-editorial.md`, tres obras candidatas (reales como referencia o imaginadas), precios observables de libros parecidos en librerías o catálogos, y una hoja de cálculo.
 
-**Paso 1, 40 minutos.** Escribe en `criterios-portafolio.md` cómo se define cada aporte y función, con umbrales. Hazlo antes de mirar los casos queridos.
+**Tiempo.** Unos 120 minutos.
 
-**Paso 2, 60 minutos.** Completa la tabla de datos para treinta títulos como mínimo. Marca los datos estimados.
+1. **Plantilla (10 min).** Crea los campos: título, función, valor, público y canal, comparables, formato y precio, costos, escenarios, riesgos, decisión.
+2. **Valor (20 min).** Para cada obra, dos frases de fortaleza y dos de trabajo pendiente.
+3. **Público y comparables (30 min).** Describe compradores y anota tres comparables con lo observable y fecha de observación.
+4. **Cuentas (30 min).** Calcula contribución por ejemplar y cuánto hay que vender para recuperar el costo.
+5. **Escenarios (20 min).** Prudente, probable y optimista por canal, con el origen de cada cifra.
+6. **Decisión (10 min).** Respuesta, condiciones, plazo y qué te haría cambiar.
 
-**Paso 3, 45 minutos.** Clasifica cada título en función y cuadrante. Marca los casos dudosos.
+**Entregables.** `viabilidad.md` con las tres fichas y `supuestos.csv` con título, supuesto, valor, origen y fecha.
 
-**Paso 4, 45 minutos.** Propón decisión y criterio para cada uno. Para descatalogaciones, anota obligaciones pendientes.
+### Revisión de abogado del diablo
 
-**Paso 5, 30 minutos.** Pide a otra persona que clasifique diez casos con tus criterios y compara. Las diferencias revelan criterios ambiguos.
-
-**Paso 6, 20 minutos.** Suma el riesgo de las apuestas y compáralo con la caja disponible.
-
-**Entregables.** `criterios-portafolio.md` y `matriz-portafolio.md`, con fecha y versión.
+Entrega una ficha a otra persona y pídele que busque el supuesto que, si fallara, convertiría el sí en no. Si no lo encuentra en cinco minutos, tu ficha oculta algo; si lo encuentra, decide cómo comprobarlo.
 
 ## Ejercicios
 
-### 1. Función de cada título
+### 1. Gusto o juicio
 
-Asigna fondo, novedad o apuesta a diez títulos. **Criterio de aceptación:** cada asignación cita un dato o antecedente. **Pista:** una apuesta no tiene comparables claros.
+Reescribe tres frases de gusto como juicios revisables: «me atrapó», «es flojo», «tiene una voz».
 
-### 2. Cobertura
+**Criterio:** cada juicio cita un rasgo observable del texto. **Pista:** pregunta en qué página se ve.
 
-Calcula la cobertura de un título con ochocientos ejemplares y una venta media de veinte al mes. **Criterio:** resultado en meses y una interpretación con al menos dos causas posibles. **Solución comentada:** son cuarenta meses. Puede deberse a sobreimpresión o a caída de demanda; revisa la historia de ventas y las devoluciones antes de concluir.
+### 2. Público imposible
 
-### 3. Tirada prudente
+Alguien propone un libro «para todos los amantes de la naturaleza». Conviértelo en un público operable.
 
-Con venta esperada de doscientos al año, compara mil a un precio unitario bajo con trescientos a uno más alto. **Criterio:** compara caja comprometida y supuestos, no solo el costo unitario. **Pista:** ¿cuánto tardarías en vender mil?
+**Criterio:** grupo, motivo, forma de enterarse y lugar de compra. **Pista:** si no puedes nombrar el lugar de compra, estás describiendo interés, no mercado.
 
-### 4. Criterio cultural con evidencia
+### 3. La venta total no basta
 
-Toma un libro que defiendas y escribe tres criterios con su evidencia. **Criterio:** otra persona puede comprobar cada uno. **Solución comentada:** «me marcó» es respetable, pero no comprobable para la casa.
+Un libro tiene costo fijo de 4.000 um, tirada de 600 a 3 um por ejemplar y contribución de 6 um. ¿Recupera su costo si vende todo?
 
-### 5. Plan de descatalogación
+**Criterio:** muestra la cuenta. **Solución comentada:** gasto total 4.000 + 1.800 = 5.800; 600 × 6 = 3.600. No. Harían falta unos 967 ejemplares, más que la tirada.
 
-Redacta los pasos para un título sin venta. **Criterio:** contrato, aviso al autor, existencias, metadatos y fecha. **Pista:** el orden importa.
+### 4. Condiciones con fecha
 
-### 6. Cartera concentrada
+Convierte «lo publicamos si hay apoyo» en una decisión completa.
 
-Tienes seis novedades sobre el mismo debate público. Propón un reequilibrio. **Criterio:** mantiene el posicionamiento y reduce el riesgo conjunto. **Solución comentada:** escalonar fechas, mezclar temas duraderos o temas vecinos.
+**Criterio:** monto mínimo, fecha, quién confirma y qué pasa si no llega. **Pista:** define qué significa «confirmado».
+
+### 5. Comparables honestos
+
+Elige tres comparables y anota solo lo observable.
+
+**Criterio:** ninguna cifra de ventas sin fuente; diferencias con tu obra explícitas. **Pista:** presentación, extensión, año y precio son observables; el éxito no siempre.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se descataloga por ventas del último año | Falta contexto y historia | Revisa varios periodos, rupturas y estacionalidad |
-| Nada se descataloga | «Cultural» sirve para todo | Criterios observables y tope para lo que no rinde |
-| Reimpresiones que se quedan en almacén | Se decide por costo unitario | Compara caja comprometida y venta esperada |
-| Colecciones zombis | Sin responsable ni propuestas | Asigna editor o cierra con plan |
-| El autor se entera por una tienda | Aviso tardío | Avisa antes y por escrito, según contrato |
-| Cartera muy expuesta a un tema | Se aprueban títulos de uno en uno | Revisa el conjunto y fija tope de apuesta |
-| Datos de envío tomados como venta | Se olvidan devoluciones | Usa ventas netas y marca las estimadas |
+| Ventas estimadas siempre cómodas | Se parte de la cifra que hace cuadrar | Sumar canales y mirar el escenario prudente |
+| «Se venderá porque es bueno» | Se confunde valor con mercado | Separar juicio editorial y camino al comprador |
+| Comparables de grandes éxitos | Sesgo de confirmación | Elegir casas y públicos parecidos |
+| Ficha sin decisión | Se teme cerrar la puerta | Respuesta, plazo y responsable obligatorios |
+| Se olvidan las devoluciones | Se cuenta lo enviado como vendido | Restar un porcentaje supuesto y provisionarlo |
+| Condición que se relaja | Apego por el proyecto | Escribir antes el umbral y respetarlo |
 
-El error más costoso suele ser no decidir: el título sin salida sigue ocupando espacio y atención durante años. El más injusto, decidir sin avisar. Entre ambos está la práctica sana: decidir con criterios, escribir el motivo y hablar con las personas.
-
-Otro error frecuente es rehacer los criterios para rescatar un caso. Si un libro merece excepción, concédela a la vista, con su costo y su fecha de revisión, y deja los criterios como estaban.
+El error más caro es el primero. La cifra que hace cuadrar es cómoda porque nadie quiere descartar un libro que le gusta. Una señal de alarma es que el escenario «probable» coincida exactamente con lo que hace falta para no perder.
 
 ## Autoevaluación
 
-1. ¿Por qué no basta el margen para decidir sobre un título?
+**1. ¿Qué cuatro caras tiene la viabilidad?**
 
 <details><summary>Respuesta</summary>
 
-El título puede cumplir una función de conjunto: completar una colección, sostener relaciones o cumplir la misión. El margen informa el aporte económico, no esos otros.
+Editorial, comercial, económica y operativa. Un fallo en una no se compensa sin decirlo.
 
 </details>
 
-2. ¿Qué diferencia hay entre venta enviada y venta neta?
+**2. ¿Por qué un libro puede venderse por completo y no recuperar su costo?**
 
 <details><summary>Respuesta</summary>
 
-La venta neta resta las devoluciones. Lo enviado a librerías puede volver, así que no equivale a lectores que compraron.
+Porque la contribución de toda la tirada puede ser menor que el costo fijo más la impresión. Entonces hay que cambiar precio, costos, tirada, canal o conseguir apoyo.
 
 </details>
 
-3. Un título registra cero ventas en seis meses. ¿Qué compruebas antes de descatalogar?
+**3. ¿Qué diferencia hay entre interés y compra?**
 
 <details><summary>Respuesta</summary>
 
-Si estaba agotado o mal catalogado, si tiene estacionalidad, qué dicen periodos anteriores y qué obliga el contrato.
+El interés es disposición declarada; la compra es dinero entregado a un precio concreto. Una preventa mide lo segundo.
 
 </details>
 
-4. ¿Cuándo conviene la impresión bajo demanda?
+**4. ¿Cómo usas un comparable sin inventar sus ventas?**
 
 <details><summary>Respuesta</summary>
 
-Cuando la demanda es baja y persistente y el mayor costo unitario se compensa con no inmovilizar existencias, siempre que la calidad sea aceptable y los derechos lo permitan.
+Anotas precio, formato, extensión, fecha y presencia observable, y marcas como opinión lo que te cuenten sobre su éxito.
 
 </details>
 
-5. ¿Para qué sirve un tope de apuesta?
+**5. ¿Qué escenario pesa más en la decisión y por qué?**
 
 <details><summary>Respuesta</summary>
 
-Limita la pérdida total posible en proyectos inciertos, protege gastos fijos y permite que un fracaso aislado no se trate como crisis.
+El prudente, porque muestra cuánto se puede perder y si la casa puede soportarlo.
 
 </details>
 
-6. ¿Qué exiges antes de abrir una colección?
+**6. ¿Qué debe tener un «sí con condiciones»?**
 
 <details><summary>Respuesta</summary>
 
-Posicionamiento, varios títulos plausibles, editor responsable, criterio de éxito y fecha de revisión.
+La condición medible, el plazo, el responsable de verificarla y qué ocurre si no se cumple.
 
 </details>
 
-7. ¿Cómo reduces el sesgo en la clasificación?
+**7. ¿Para qué sirve la revisión posterior?**
 
 <details><summary>Respuesta</summary>
 
-Escribiendo criterios antes, pidiendo una segunda clasificación de los casos límite y registrando qué dato haría cambiar la decisión.
+Para descubrir errores sistemáticos de estimación y corregir los supuestos de las fichas siguientes, no para buscar culpables.
+
+</details>
+
+**8. ¿Cuándo conviene pedir información en vez de decidir?**
+
+<details><summary>Respuesta</summary>
+
+Cuando falta un dato que puede obtenerse en un plazo razonable y que cambiaría la respuesta, como la condición de unos derechos o la resolución de un fondo.
 
 </details>
 
@@ -353,77 +345,76 @@ Escribiendo criterios antes, pidiendo una segunda clasificación de los casos l�
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Cartera | portfolio | Conjunto de compromisos gestionados como un todo |
-| Fondo | backlist | Títulos publicados que siguen en venta |
-| Novedad | frontlist | Títulos recién publicados |
-| Ventas netas | net sales | Ventas menos devoluciones |
-| Margen de contribución | contribution margin | Ingreso menos costos variables atribuibles |
-| Cobertura de existencias | stock cover | Tiempo que duraría el inventario al ritmo actual |
-| Impresión bajo demanda | print on demand | Fabricación de ejemplares conforme se piden |
-| Descatalogar | take out of print | Retirar un título de la oferta activa |
-| Reversión de derechos | rights reversion | Retorno de derechos al titular según contrato |
-| Tope de apuesta | risk limit | Pérdida máxima aceptada en proyectos inciertos |
+| Viabilidad | viability | Posibilidad razonada de publicar cumpliendo su función con un riesgo asumible. |
+| Ficha de viabilidad | title assessment sheet | Documento con información, supuestos y decisión sobre un título. |
+| Comparable | comp title | Libro parecido que sirve para situar el propio. |
+| Escenario | scenario | Versión coherente de supuestos para calcular un resultado. |
+| Contribución | contribution | Lo que deja cada venta para cubrir costos fijos e impresión. |
+| Preventa | presale | Venta antes de publicar, con pago del comprador. |
+| Permiso | permission | Autorización para reproducir un material ajeno. |
+| Revisión posterior | post-publication review | Comparación entre lo previsto y lo ocurrido. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `matriz-portafolio.md`, con la clasificación de cada título, la decisión propuesta y el criterio aplicado, junto a `criterios-portafolio.md`.
+El artefacto es `viabilidad.md`: fichas completas de tres títulos, con decisión y supuestos de ventas justificados.
 
 Lista de verificación:
 
-- Los criterios se escribieron antes de clasificar.
-- Cada título tiene función, aportes, decisión y motivo.
-- Los datos estimados están señalados.
-- Las descatalogaciones revisan contrato, avisos, existencias y metadatos.
-- Las colecciones se evalúan como conjunto.
-- La pérdida máxima de las apuestas está comparada con la caja.
+- Cada ficha tiene juicio de valor y trabajo pendiente.
+- El público incluye canal de acceso.
+- Los comparables registran solo lo observable y la fecha.
+- Hay tres escenarios por canal con origen de cada cifra.
+- Se calcula contribución y ventas necesarias.
+- La decisión incluye condición, plazo o criterio de revisión.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Ordena por ventas sin criterios ni obligaciones |
-| Suficiente | Clasifica con dos aportes y decide con motivo |
-| Sólido | Además, contrasta con otra persona, revisa vencimientos, riesgo conjunto y fechas |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Supuestos | Cifras sin razón | Origen de cada cifra | Plan para comprobar los críticos |
+| Escenarios | Uno solo | Tres por canal | Muestra qué cambia la decisión |
+| Decisión | Ambigua | Clara con plazo | Umbral fijado antes de tener el dato |
 
 ## Límites
 
-La matriz simplifica. Un libro puede tener varios aportes que no caben en dos ejes y las clasificaciones cambian con el tiempo. Los umbrales del caso son inventados. La descatalogación, la reversión y las ventas de saldo dependen del contrato y de la ley aplicable; esto no es asesoría legal. En algunos países el precio de venta está regulado y limita las ofertas, así que hay que verificar la norma vigente.
+La ficha usa cuentas simplificadas. Los costos detallados, el precio, los márgenes y el punto de equilibrio se estudian en Costos de producción de un libro, Precio de venta y márgenes y Punto de equilibrio y tirada. No incluye impuestos ni el valor del tiempo del dinero, y los contratos y permisos dependen de la ley aplicable: no es asesoría legal.
 
-No cubre el cálculo detallado de punto de equilibrio ni el flujo de caja, que se trabajan en el bloque de la editorial como empresa. La IA puede ayudar a ordenar datos o redactar borradores; no le entregues contratos o cifras confidenciales sin autorización, comprueba los cálculos y declara el uso.
+Las cifras, porcentajes de librería y distribución y precios del ejemplo son inventados. Los acuerdos reales varían y deben verificarse con cada socio. La investigación de mercado formal, con encuestas o paneles, tiene métodos propios que no se tratan aquí.
 
-Piensa en los lectores que necesitan versiones accesibles: antes de retirar un formato, comprueba si es el único que algunas personas pueden leer.
+Sobre ética: no prometas a un autor lo que la ficha condiciona, y explica las condiciones con honestidad. No uses manuscritos ajenos para otros fines ni compartas su contenido sin permiso; esto incluye subirlos a herramientas de inteligencia artificial de terceros, que pueden conservarlos. Si usas IA para resumir o estimar, declara su uso y no tomes sus cifras como datos.
 
-### Preguntas frecuentes
+Sobre accesibilidad: si prevés una edición digital accesible o en audio, inclúyela en costos y escenarios desde la ficha, porque añadirla después suele costar más.
 
-**¿Cada cuánto reviso todo el catálogo?** Una vez al año suele bastar, con casos vigilados cada trimestre.
+### ¿Debo evaluar igual un libro de encargo?
 
-**¿Qué pasa si el contrato no dice nada sobre descatalogar?** No supongas libertad total. Consulta a quien asesore en derecho y acuerda por escrito con el autor.
+No del todo. Ahí pesan el precio pactado frente al trabajo, el alcance, los plazos de validación y el riesgo de cobro. El valor y la reputación siguen contando.
 
-**¿Los autores deben ver la matriz?** No en bruto. Contiene juicios sobre otros autores y cifras internas. A cada autor corresponde la información de su obra que fije el contrato y la norma aplicable, y una explicación respetuosa de las decisiones que le afectan. Escribe las observaciones de la matriz con el cuidado de quien sabe que podrían leerse algún día.
+### ¿Qué hago si el autor insiste en una tirada mayor?
 
-**¿Qué hago si no tengo datos fiables?** Empieza por los veinte títulos con más existencias o más ventas, registra lo que sepas y marca lo que falta. Ordenar las liquidaciones y conciliarlas con el inventario puede ser la primera decisión de la cartera. Clasificar con cifras inventadas para completar la tabla es peor que dejar celdas vacías y visibles.
+Muéstrale la cuenta, no solo la negativa. Con la ficha delante puede ver cuánto costaría cada tirada, cuántos ejemplares habría que vender para recuperarla y qué pasa con los que sobren. Si el autor quiere asumir parte del costo, eso cambia el modelo del proyecto y debe pactarse por escrito, diciendo de quién serán los ejemplares y los derechos. Una tirada grande no es un gesto de confianza en la obra: es una apuesta con dinero, y quien la paga debe saberlo.
 
-**¿Sirve la matriz si la editorial tiene veinte títulos?** Sí, y se completa en una tarde. Con pocos libros cada decisión pesa más: una sola reimpresión excesiva puede inmovilizar la caja de un semestre. No necesitas umbrales complicados; basta con escribir qué función cumple cada título, qué harás con él y cuándo volverás a mirarlo.
+### ¿Cada cuánto se actualiza una ficha?
+
+Cuando cambia un supuesto importante: un precio de imprenta, un apoyo que se concede o se niega, una fecha, una respuesta de la titular de derechos. No hace falta reescribirla entera. Basta con anotar la fecha del cambio, el valor anterior, el nuevo y si la decisión se mantiene. Así queda una historia del proyecto que ayuda a entender después por qué se hizo lo que se hizo, incluso si las personas que decidieron ya no están en la casa.
 
 ## Fuentes
 
-- Robert G. Cooper, Scott J. Edgett y Elko J. Kleinschmidt, *Portfolio Management for New Products*. Respalda la gestión de cartera con criterios y equilibrio de riesgo. (sugerida, no consultada en esta versión)
-- Thomas Woll, *Publishing for Profit*. Respalda el análisis económico de catálogo y fondo. (sugerida, no consultada en esta versión)
-- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda las nociones de fondo, novedad y colecciones. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Merchants of Culture*. Respalda el contexto sobre fondo editorial y lógica de novedades. (sugerida, no consultada en esta versión)
-- EDItEUR, norma ONIX para información de libros. Respalda que el estado de disponibilidad se comunica mediante metadatos. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: cómo se valoran títulos combinando criterio editorial y expectativas de venta (sugerida, no consultada en esta versión).
+- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la economía de la decisión de publicar (sugerida, no consultada en esta versión).
+- Daniel Kahneman, *Pensar rápido, pensar despacio*, Debate. Qué respalda: la descripción de sesgos de optimismo y confirmación (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, página del Convenio de Berna, https://www.wipo.int/treaties/en/ip/berne/. Qué respalda: que las obras, incluidas las que se traducen, cuentan con protección internacional y requieren autorización según la ley aplicable (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Plan editorial y de catálogo, en Gestión de inventario y devoluciones y en Catálogo: planificación y rotación. Las decisiones que alteran la estrategia vuelven a Estrategia editorial de tres a cinco años, y los metadatos de disponibilidad se tratan en Gobernanza de datos y metadatos en la organización.
+Esta clase toma las candidatas de Plan editorial y de catálogo y las somete a prueba. Se apoya en Modelo de negocio editorial para saber cuánto riesgo cabe. Las condiciones de autor y derechos se relacionan con Autor profesional y negocio, y los comparables y canales con la distribución y las ventas de un bloque posterior.
 
-La cartera dice qué libros conviene sostener. Falta decidir cómo se aprueban los nuevos para que la elección no dependa de la voz más fuerte. Ese es el tema de Comité editorial: diseño, reglas y decisiones.
+El siguiente paso es Costos de producción de un libro. Hasta ahora usaste costos redondos; ahora los desarmarás en fijos y variables, buscarás de dónde salen y verás cómo cambia el costo por ejemplar con la tirada. Lleva tus tres fichas: actualizarás sus cifras.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.02](../../38/02/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.04 →](../../38/04/README.md)**
+**[← Clase 38.02](../../38/02/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.04 →](../../38/04/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

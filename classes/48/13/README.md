@@ -1,403 +1,393 @@
 <div align="center">
 
-# 📗 Clase 48.13 — Gestión de errores y rectificación pública
+# 📗 Clase 48.13 — Edición de diccionarios y obras de referencia
 
-**Bloque 48 · Ética, sostenibilidad y responsabilidad editorial · clase 13 de 14**
+**Bloque 48 · Edición educativa, técnica y especializada · clase 13 de 17**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 48.12](../../48/12/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.14 →](../../48/14/README.md)**
+**[← Clase 48.12](../../48/12/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.14 →](../../48/14/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
 
 ## Antes de empezar
 
-En las clases de corrección aprendiste a encontrar erratas antes de imprimir y a cerrar versiones. En Ética editorial: principios, que la responsabilidad incluye reparar. En Integridad académica y autoría, qué hacer ante una sospecha de plagio, y en Censura, autocensura y libertad de expresión, que modificar en silencio una obra por miedo no es corregirla. Ahora toca la situación que ninguna editorial evita: algo ya publicado está mal.
+En Edición de mapas, atlas y cartografía decidiste qué entra en una página, con qué nombre y bajo qué regla. Un diccionario, una enciclopedia o un repertorio plantean lo mismo a otra escala: miles de entradas que deben parecer escritas por una sola mano. De la parte de lenguaje traes Semántica, pragmática y registro; de Glosario y apéndices, la idea de definir sin circularidad; de Metadatos, identificadores y descubribilidad, la conciencia de que encontrar es parte de la obra.
 
-El caso conductor es inventado. Sofía Delgado es editora de una guía de primeros auxilios para monitores de campamento. Un lector escribe: en una tabla, la dosis de un medicamento de uso común aparece con una unidad equivocada. El libro lleva tres meses en venta, hay ejemplares en colegios y una versión digital. La autora, Ana Vega, cree que es solo «una errata pequeña». Un colega propone cambiar el archivo digital sin decir nada.
+El caso conductor es inventado. Un grupo de artesanos encuadernadores quiere publicar un pequeño diccionario del oficio. Han reunido trescientas fichas escritas por seis personas. Una dice «Cabezada: la cabezada es una cabezada que se pone en la cabeza del libro». Otra define «guarda» con tres párrafos de historia y no menciona qué es. «Lomo» aparece dos veces con contenidos distintos. La editora Estela Benítez tiene que convertir ese montón en una obra de consulta.
 
-Vas a producir `protocolo-rectificacion.md`: niveles de gravedad, responsables y modelo de aviso. No es un plan de crisis para todo, sino la manera de reaccionar rápido, con proporción y sin ocultar.
+Vas a producir un archivo llamado `entradas-modelo.md`: cinco entradas con un esquema uniforme y la guía de estilo que las gobierna.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir errata, error de hecho, problema grave y desacuerdo de opinión.
-2. Clasificar la gravedad según daño posible, alcance, reversibilidad y urgencia.
-3. Verificar un aviso antes de corregir y preservar las pruebas.
-4. Elegir la medida: nota, fe de erratas, nueva versión, expresión de preocupación, retractación o retirada.
-5. Redactar un aviso claro, fechado y proporcional, para lectores y afectados.
-6. Anotar versiones y mantener trazabilidad en papel y digital.
-7. Analizar la causa del error sin buscar un culpable y mejorar el proceso.
+1. Distinguir macroestructura y microestructura y diseñar ambas para un público.
+2. Definir un criterio de inclusión y aplicarlo con coherencia.
+3. Redactar definiciones claras, sin circularidad y con género próximo y rasgos distintivos.
+4. Organizar sentidos, etiquetas de uso, ejemplos y remisiones.
+5. Elaborar la guía de estilo de una obra de consulta y comprobar su cumplimiento.
+6. Planificar la revisión, la actualización y el registro de cambios.
+7. Probar la obra con tareas de consulta reales.
 
 ## Por qué importa
 
-Un error publicado no desaparece porque se esconda. La gente lo cita, lo copia, lo usa. En un libro de salud o de instrucciones puede causar daño físico. En una obra sobre personas puede dañar una reputación. En un manual escolar puede enseñar algo falso a muchos.
-
-La forma de reaccionar suele pesar tanto como el error. Una editorial que reconoce, corrige y explica conserva más confianza que la que lo niega o lo arregla a escondidas. Corregir pronto también reduce el número de personas que actúan con información falsa.
+Nadie lee un diccionario como una novela: se entra con una duda y se espera salir con una respuesta. Una entrada inconsistente obliga a adivinar; una definición circular no informa; una remisión rota deja en el vacío. Además, las obras de consulta adquieren autoridad: lo que incluyen parece legítimo, lo que excluyen parece no existir. El criterio con que se decide tiene consecuencias sobre cómo una comunidad ve sus propias palabras.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tipos de error | Errata, hecho, grave, opinión | La respuesta depende del tipo |
-| Gravedad | Daño, alcance, reversibilidad | Decide la urgencia |
-| Verificación | Fuente y segunda lectura | Evita corregir mal |
-| Medidas | Nota, versión, retractación | Deben ser proporcionales |
-| Aviso | Claro, fechado y localizable | Quien ya leyó necesita saber |
-| Causa | Análisis sin culpa | Reduce la repetición |
+| Lemario | Selecciona las cabeceras | Define el alcance de la obra |
+| Microestructura | Ordena cada entrada | Permite encontrar datos sin releer |
+| Definición | Delimita un sentido | Es el núcleo de la utilidad |
+| Remisión | Conecta entradas | Evita repeticiones y contradicciones |
+| Guía de estilo | Fija decisiones | Permite que muchas manos escriban igual |
 
 ## La idea, paso a paso
 
-### No todo lo que se señala es un error
+### Obras de consulta: un género de uso
 
-Cuando llega un aviso hay que distinguir. Una **errata** es un fallo de composición o escritura que no cambia o apenas cambia el sentido: una letra, un signo, un espacio. Un **error de hecho** es una afirmación falsa o inexacta: una fecha, un nombre, una cifra, una atribución. Un **problema grave** es aquel que puede causar daño importante, afecta a la validez de la obra o a derechos de personas: una dosis equivocada, una acusación sin base, plagio extenso, datos inventados. Un **desacuerdo** de interpretación o de opinión no es un error, aunque moleste.
+Una **obra de consulta** está hecha para buscar: diccionarios, glosarios, enciclopedias, repertorios, índices de autores, guías de campo. No se recorre en orden. Por eso su calidad depende de la predictibilidad: el lector aprende el esquema en la primera entrada y lo espera en la milésima.
 
-Las categorías se cruzan. Una errata puede ser grave si cambia una unidad: una coma desplazada en una dosis. La etiqueta se decide por el efecto y no por el tamaño del fallo tipográfico. Por eso la primera objeción a Ana es clara: la unidad equivocada de una tabla no es pequeña.
+Los tipos se distinguen por lo que responden. El **diccionario** de lengua dice qué significa y cómo se usa una palabra. El **glosario** define términos de un campo para quien lo necesita. La **enciclopedia** explica cosas, personas y hechos. El **repertorio** reúne datos de un conjunto, como obras de un autor. La obra de los encuadernadores es un glosario especializado, con algo de enciclopedia cuando explica técnicas.
 
-**Contraejemplo.** Un lector escribe que la conclusión de un ensayo es «errónea». Si es una discrepancia sobre su argumento, no se corrige: se puede contestar en una reedición, en una carta o en un debate. Si señala que un dato que la sostiene es falso, entra al circuito.
+### Macroestructura y microestructura
 
-### De dónde llegan los avisos
+![Cuatro capas de un diccionario: macroestructura, lemas y su orden, microestructura de cada entrada y red de remisiones](../../../assets/diagramas/clases/48-13-1.svg)
 
-Los errores aparecen por caminos distintos, y cada uno necesita una puerta abierta. Un lector escribe un correo; un docente lo comenta en una presentación; una persona afectada llama; alguien lo publica en redes; el propio equipo lo detecta preparando una reimpresión; un traductor de otra lengua encuentra una incoherencia; un revisor automático marca un número. Si solo hay un formulario escondido en la web, muchos avisos se perderán o llegarán tarde.
+La figura separa lo que organiza el conjunto de lo que organiza cada entrada. La **macroestructura** es la arquitectura: preliminares, guía de uso, entradas, apéndices, índices, y el orden de las entradas. La **microestructura** es la forma interna de cada una. Lo que sostiene es que las decisiones de arriba condicionan las de abajo: si se ordena alfabéticamente, las relaciones temáticas tendrán que expresarse con remisiones o índices. La figura no representa orden de lectura; el lector entra por el lemario.
 
-Publica dónde se puede informar un error, en el libro y en la ficha. Define quién recibe los avisos y cómo se reenvían si esa persona está de vacaciones. Pide a todo el equipo, incluido comercial, que reenvíe lo que oiga: la librera que dice «un cliente ha comentado una cifra rara» es una fuente valiosa.
+### Orden alfabético o temático
 
-No exijas pruebas al denunciante como condición para mirar. Una persona puede no poder demostrarlo y tener razón. La verificación es tu trabajo. Sí conviene pedirle el número de página, la edición y una foto si la tiene: ahorran tiempo.
+El orden alfabético permite encontrar por el nombre, pero separa lo relacionado. El temático agrupa (materiales, herramientas, partes del libro) y ayuda a aprender, pero exige saber dónde buscar. Muchas obras usan un orden principal y un índice para el otro. Para el diccionario del oficio, orden alfabético con un índice temático permite ambas entradas.
 
-**Contraejemplo.** Alguien escribe en redes sobre un error y la editorial responde «escríbenos por el formulario». El aviso ya es público y con riesgo; se registra desde donde llegó y se contesta allí que se está revisando.
+El alfabetizado tiene decisiones propias: cómo se ordenan las expresiones de varias palabras, si las tildes afectan, dónde va la «ñ», qué pasa con artículos y números. Fija la regla y aplícala automáticamente si es posible.
 
-### Registrar y preservar
+### El lemario: qué entra
 
-El primer acto es anotar el aviso: quién, cuándo, por qué canal, qué pasaje, qué dice. Si hay un correo, se guarda. Agradece y di qué pasará, sin admitir ni negar antes de verificar. «Hemos recibido tu aviso; lo revisaremos y te escribiremos antes del viernes». Para casos graves, el plazo es de horas.
+El **lema** es la forma que encabeza la entrada; el **lemario**, el conjunto de lemas. Decidir qué entra requiere un criterio: por ejemplo, términos propios del oficio de encuadernación usados en los talleres participantes, excluyendo palabras generales salvo que tengan un sentido especial. Un término puede entrar aunque sea raro si se necesita para entender otro.
 
-Antes de cambiar el archivo, guarda la versión publicada tal como está. Se necesita para saber qué leyó la gente, para comparar y para las posibles consecuencias legales.
+Registra los términos que se rechazan y por qué. Ahorra discusiones repetidas. Y revisa la distribución: si hay cien herramientas y tres materiales, quizá el criterio reflejó quién escribió más.
 
-### Medida provisional mientras se investiga
+### La forma del lema
 
-En casos de riesgo no siempre hay tiempo de saber. Una **medida provisional** protege sin prejuzgar: suspender la venta del digital, detener el envío de existencias, avisar de que una tabla no debe usarse hasta nuevo aviso. Si la alarma resulta infundada, se levanta y se explica. Es preferible perder un día de ventas que arriesgar a una persona.
+Fija cómo se escribe cada cabecera: singular o plural, masculino y femenino, infinitivo para acciones, variantes regionales. Una variante puede tener su propia entrada corta que remita a la principal: «capitel, véase cabezada», si así lo confirman quienes usan los términos. No inventes equivalencias: cada variante se comprueba.
 
-La medida provisional tiene responsable y hora de revisión. Sin ella, se convierte en una suspensión indefinida que nadie levanta. Anota qué se decidió, con qué información y cuándo se revisará.
+### El esquema de la entrada
 
-![Secuencia de seis pasos para gestionar un error: registrar, verificar, clasificar la gravedad, corregir, avisar y prevenir que se repita](../../../assets/diagramas/clases/48-13-1.svg)
+Un esquema posible para este glosario: lema en negrita, categoría gramatical, área o etiqueta, definición, ejemplo de uso, nota técnica breve cuando haga falta, variantes, remisiones y fuente o informante. No todo es obligatorio, pero el orden sí es fijo. El ejemplo se escribe en cursiva o entre comillas según la guía, y se distingue de la definición.
 
-La secuencia ordena un proceso que la urgencia tiende a desordenar. Lo que sostiene es que registrar y verificar van antes de cambiar, y que prevenir es parte de la respuesta y no un añadido. Deja de valer en emergencias donde hay que avisar antes de terminar de verificar; entonces la medida provisional entra delante, y la secuencia se completa después.
+### Definir sin circularidad
 
-### Gravedad no es lo mismo que culpa
+Una definición **circular** usa la palabra definida, o dos entradas se definen una por otra. «La cabezada es una cabezada» no informa. Un esquema clásico y útil es el **género próximo y diferencia específica**: se nombra la clase inmediata a la que pertenece la cosa y lo que la distingue. «Cabezada: cinta o cordón bordado que se coloca en los extremos del lomo, por dentro, para reforzarlo y rematarlo».
 
-Cuando aparece un fallo, el equipo suele mezclar dos preguntas: cuánto daño puede hacer y quién tiene la culpa. La primera decide la urgencia y la medida. La segunda no debe retrasar ni una hora la respuesta. Un error grave cometido por alguien sin mala intención sigue siendo grave; una errata intrascendente cometida por descuido repetido es un problema de proceso, no de urgencia.
+Usa palabras más conocidas que la definida, o definidas en la propia obra. Si un término de la definición es del oficio, asegúrate de que tenga entrada y remisión. Verifica con un ejemplo: ¿la definición incluye todos los casos que debe y excluye los que no? «Lomo: parte del libro» incluye también la cubierta, así que es demasiado amplia.
 
-Separarlas protege además a quien tiene que informar. Si decir «creo que hay un error en la tabla que yo revisé» equivale a una sanción, nadie lo dirá. La editorial puede establecer que quien avisa de un fallo propio a tiempo no es castigado por el fallo, salvo conductas deliberadas. Esa regla ahorra más daño del que cuesta.
+### Definiciones y explicaciones
 
-**Ejemplo.** Un maquetista nota, dos días después del envío a imprenta, que una imagen quedó en la página equivocada. Si avisa enseguida, se puede parar la tirada. Si teme reconocerlo, el libro sale así.
+Una definición responde qué es. La explicación técnica, cómo se hace o por qué. Mezclarlas alarga y confunde. La definición va primero y breve; la explicación, si aporta, en una nota separada. La historia va al final o en apéndice. El lector que consulta deprisa debe tener la respuesta en la primera línea.
 
-### Verificar antes de corregir
+### Sentidos múltiples
 
-La prisa produce un segundo error. Comprueba la afirmación en la fuente original y, en contenidos de riesgo, con una segunda persona competente. Si es una dosis, un especialista o fuente oficial vigente. Si es una cita, el texto original. Si es un nombre, un documento fiable. Guarda la prueba en el registro.
+Una palabra puede tener varios sentidos. Se numeran, con un criterio de orden declarado: del más usado en el oficio al menos, del general al específico o por origen. No crees un sentido por cada contexto: agrupa usos que significan lo mismo. La prueba es sustituir la definición en los ejemplos.
 
-A veces el aviso está equivocado. También se contesta, con la fuente, sin ironía. Y a veces descubres que el error es mayor que el señalado: si falla una unidad en una tabla, revisa las demás tablas. Un fallo suele tener hermanos.
+### Etiquetas de uso
 
-### Medir la gravedad
+Las etiquetas informan restricciones: región, registro, técnica, época. «Arcaico», «rioplatense», «en talleres tradicionales». Deben estar definidas en las preliminares y aplicarse con evidencia. Una etiqueta puesta por impresión de una sola persona puede marcar como incorrecto lo que es común en otro lugar. Las etiquetas valorativas merecen especial cuidado: cuando una palabra es ofensiva, decirlo informa y protege.
 
-Cuatro preguntas. ¿Qué daño puede causar? ¿A cuántas personas puede alcanzar? ¿Se puede deshacer? ¿Con qué urgencia actuarían quienes lo usan? Define de antemano tres o cuatro niveles con ejemplos, para no discutirlos en plena alarma.
+### Descriptivo y prescriptivo
 
-![Cuatro cuadrantes que cruzan la gravedad del daño posible de un error con el número de ejemplares o personas alcanzadas](../../../assets/diagramas/clases/48-13-2.svg)
+![Comparación entre una entrada descriptiva, que registra el uso, y una prescriptiva, que recomienda una forma](../../../assets/diagramas/clases/48-13-3.svg)
 
-El cuadro cruza gravedad y difusión. Sostiene que lo grave exige actuar aunque sean pocos ejemplares, y que la difusión decide el modo de avisar. Deja de valer si la difusión no se conoce con seguridad: un libro copiado o fotografiado circula más de lo que las ventas dicen, así que ante la duda, supón más.
+La figura distingue registrar de recomendar. Lo que se ve es que una obra puede hacer ambas cosas y debe decirlo. La conclusión es que el lector necesita saber si «se usa» o «se recomienda». La comparación deja de ser tajante en obras de referencia normativas, que describen usos para luego recomendar; entonces las dos voces se distinguen con fórmulas estables como «también se dice» y «se prefiere».
 
-Ejemplo de niveles: **nivel 1**, errata sin efecto en el sentido; **nivel 2**, error de hecho sin riesgo para nadie; **nivel 3**, error que puede afectar decisiones o reputaciones; **nivel 4**, riesgo para la salud, la seguridad o derechos, o invalidación de la obra. Los niveles 3 y 4 tienen responsable con nombre y plazo de horas.
+### Los ejemplos
 
-### Quién decide y en cuánto tiempo
+Un ejemplo muestra el término en contexto y confirma el sentido. Puede venir de un texto real, con fuente y respeto de los derechos, o ser construido y señalado. «La *cabezada* asoma apenas por el lomo de los tomos encuadernados en piel». Un ejemplo que repite la definición no añade nada. Evita ejemplos con estereotipos.
 
-Sin responsables, los avisos rebotan. Para cada nivel nombra quién decide, quién le sustituye y quién ejecuta. En nivel 1, puede bastar la persona que coordina la edición. En nivel 2, además se informa a quien dirige la colección. En niveles 3 y 4, decide una persona de dirección con asesoría si hace falta, y se informa al autor.
+### Remisiones
 
-Fija plazos realistas: acuse de recibo en un día hábil como regla general; evaluación de niveles 3 y 4 en horas; corrección publicada en un plazo definido. Si no puedes cumplirlo, di qué estás haciendo mientras tanto. El silencio de una semana es, para quien avisó, lo mismo que negar.
+Una remisión conecta: «véase», «compárese», «sinónimo», «parte de». Cada una significa algo distinto y se define. Dos reglas: toda remisión apunta a una entrada que existe, y si A dice que B es lo contrario, B no contradice a A. Gestiona las remisiones como datos, como las concordancias jurídicas, y compruébalas automáticamente.
 
-El autor participa en la verificación y en el texto, pero no tiene derecho a vetar un aviso necesario para proteger a otros. Conviene decirlo en el contrato o en la política para no discutirlo en plena alarma.
+### Guía de estilo de la obra
 
-### Las medidas, de menor a mayor
+Es el documento que hace posible que seis personas escriban como una: criterio de inclusión, forma de lema, orden de campos, puntuación, abreviaturas, etiquetas, tipos de remisión, cómo citar fuentes y cómo tratar nombres propios. Incluye ejemplos correctos e incorrectos. Se actualiza cuando aparece un caso nuevo y se registra el cambio. La de tu obra se relaciona con lo aprendido en Uso de la hoja de estilo editorial.
 
-**Corrección silenciosa** en la siguiente tirada: admisible solo para erratas sin efecto. Si el archivo digital cambia, conviene anotar la versión igualmente.
+### Fuentes y autoridad
 
-**Fe de erratas**: lista con página, lo que dice y lo que debe decir. Puede ir impresa en hoja suelta, en la web o en la ficha del libro.
+Cada definición debería poder justificarse: diccionarios generales, obras técnicas, textos del oficio, testimonios de practicantes. Cita con respeto a derechos: no copies definiciones ajenas; redacta las propias y menciona las fuentes consultadas. El Diccionario de la lengua española de la Real Academia y sus Academias es una referencia para la lengua general, no necesariamente para los sentidos del taller.
 
-**Nueva versión digital** con nota de cambios, fecha y número de versión.
+### El recorrido de una entrada
 
-**Aviso de corrección** visible y enlazado a la obra, para errores que importan.
+![Secuencia de seis pasos para redactar una entrada: decidir inclusión, reunir ejemplos, delimitar sentidos, definir, revisar coherencia y remitir](../../../assets/diagramas/clases/48-13-2.svg)
 
-**Expresión de preocupación**: cuando hay dudas serias en revisión y no se sabe aún el resultado. Informa sin concluir.
+La secuencia muestra que la redacción llega después de decidir y de reunir evidencia. Lo que se ve es que la definición se apoya en usos observados y que la revisión de coherencia es un paso propio, no una lectura de paso. La conclusión es que repartir el trabajo por entradas exige que cada persona siga las mismas etapas, o las diferencias aparecerán al juntar. La figura deja de valer en obras de datos, como un repertorio de fechas, donde el núcleo es la verificación de cada dato más que la definición de sentidos.
 
-**Retractación**: el contenido o una parte esencial no puede sostenerse. En publicación científica hay prácticas establecidas: se mantiene accesible el texto marcado como retirado, con el motivo, en lugar de borrarlo.
+Conviene que quien redacta no sea quien revisa la coherencia global. La segunda persona lee muchas entradas seguidas y ve lo que ninguna autora aislada ve: que «herramienta» y «instrumento» se usan como clases distintas sin motivo, que un sentido falta, que dos definiciones se copian.
 
-**Retirada** de ejemplares o del archivo: cuando mantenerlo causa daño.
+### Redactar para una pregunta rápida
 
-![Comparación entre corrección, expresión de preocupación y retractación según el estado de la prueba y el efecto sobre la obra](../../../assets/diagramas/clases/48-13-3.svg)
+La primera línea de cada entrada carga el peso. Empieza por el núcleo: la clase de cosa y lo que la distingue. No comiences con «se trata de», «es aquello que» ni con una historia. Evita los paréntesis encadenados y las frases de cinco líneas. Si la explicación técnica exige varios párrafos, crea un apartado claramente separado o una nota, para que la persona que tiene prisa no lo tenga que atravesar.
 
-La comparación distingue tres respuestas según el estado de la prueba. Sostiene que la duda no investigada no se convierte en condena y que tampoco se oculta. Deja de valer si se usa la expresión de preocupación para aplazar sin fin: necesita una fecha de revisión.
+La extensión de las entradas debe tener un criterio. Si los términos principales tienen entradas largas y los accesorios una línea, está bien; si las longitudes reflejan quién escribió más, está mal. Fija rangos orientativos en la guía y revisa las excepciones.
 
-El ICMJE, en su ámbito biomédico, recomienda publicar un aviso de corrección que cite el artículo y detalle los cambios, poner una nueva versión con fechas, conservar las anteriores y señalar en ellas que existen nuevas; cuando los errores invalidan resultados o conclusiones, puede requerirse retractación. En otros tipos de obras no hay una norma única, pero la lógica de trazabilidad es útil.
+### Coherencia terminológica dentro de la obra
 
-### Trazabilidad en digital y papel
+Los términos que aparecen dentro de las definiciones deben ser los mismos que se usan como lemas. Si la entrada de «guarda» dice «cubierta» y el lemario solo tiene «tapa», el lector no sabrá si son la misma cosa. Construye la lista de términos usados en las definiciones y compárala con el lemario: cada uno es general, y se puede dar por sabido, o especializado, y entonces necesita entrada o una variante que remita.
 
-En digital, cambiar un archivo es fácil y deja huecos. Anota en la obra un **historial de versiones** con fecha y cambios sustanciales. Conserva las anteriores en tu archivo. Si distribuyes en plataformas, comprueba cómo se actualizan los ejemplares ya comprados; a menudo no se actualizan solos, así que el aviso debe llegar de otro modo. Existen servicios como Crossmark, de Crossref, que muestran en publicaciones académicas si hay correcciones o retractaciones; no es común en el libro comercial.
+Las clases de cosas, los «géneros próximos», forman un sistema. Si unas herramientas se definen como «utensilio», otras como «instrumento» y otras como «aparato» sin diferencia real, el lector creerá que hay distinciones. Elige un término por clase y justifica las excepciones.
 
-En papel, no se puede cambiar lo vendido. Se combina hoja de erratas, pegatina o reimpresión con corrección en la nueva tirada, y aviso a quien tiene ejemplares cuando hay riesgo. Retirar ejemplares de tiendas requiere coordinar con la distribuidora.
+### Las preliminares: cómo usar la obra
 
-### Errores que se ven distinto según quién los sufre
+Una página que explique el esquema de una entrada, con una entrada de ejemplo señalada parte por parte, evita que el lector adivine abreviaturas. Lista de abreviaturas y etiquetas, criterio de inclusión, orden alfabético, significado de las marcas de remisión, fecha de cierre y forma de avisar errores. Es la parte que menos se lee y la que más ayuda cuando algo desconcierta; escríbela breve.
 
-Una misma errata puede ser nada para la mayoría y mucho para un grupo. Un nombre mal escrito puede parecer menor y ofender profundamente a quien lo porta. Una mala traducción de una palabra en una lengua minoritaria, vista en la clase sobre comunidades, puede cambiar el sentido de un relato. Por eso la clasificación consulta, cuando se puede, a quien se ve afectado, sin dejar que la opinión de una sola persona sea la única medida.
+### El índice temático
 
-También cambia según el formato. En un audiolibro, un número mal leído no se ve y se oye una sola vez; la corrección debe ser un archivo nuevo y un aviso audible o visible en la ficha. En un libro con imágenes, una imagen equivocada o sin permiso puede requerir sustituirla, no explicarla.
+En un glosario de oficio, el índice por temas permite descubrir lo que no se sabe nombrar. Quien quiere saber qué herramientas hay para coser no conoce los nombres. Agrupa por partes del libro, materiales, herramientas, operaciones. Cada término puede figurar en más de un grupo. El índice se genera de las etiquetas de cada entrada, así que las etiquetas deben ponerse con cuidado desde el principio y no al final.
 
-### Reimpresiones, nuevas ediciones y cambios que no son correcciones
+### Imágenes en obras de consulta
 
-No todo cambio posterior es una rectificación. Actualizar datos porque cambió la realidad, mejorar una explicación o ampliar un capítulo es una nueva edición o una revisión, y conviene decirlo así. Llamar «corrección» a una actualización hace pensar que lo anterior estaba mal cuando era correcto en su momento. Al revés, presentar una corrección de un error como «edición revisada y ampliada» esconde que había un fallo.
+Una figura de las partes del libro explica en un instante lo que veinte entradas explican a medias. Numera las partes y remite cada número al lema. La imagen necesita la misma verificación que el texto: un rótulo mal colocado enseña un nombre equivocado. Ofrece descripción textual, porque las partes del libro deben poder comprenderse sin ver el dibujo, y asegúrate de que las líneas guía no se crucen.
 
-La regla práctica: si alguien que siguió la versión anterior pudo actuar mal por lo que decía entonces, es corrección y necesita aviso. Si solo quedó desfasado con el tiempo, es actualización y necesita fecha. En libros de materias que cambian rápido, la fecha de revisión y lo que se revisó ayudan al lector a saber cuánto puede fiarse.
+### Gestionar la obra como una base de datos
 
-En papel, la nueva tirada con correcciones debe distinguirse de la anterior: una línea en la página de créditos con la fecha de la tirada y, si hubo cambios sustantivos, la lista breve. Así quien tiene dos ejemplares distintos no cree que uno es falso.
+A partir de unas decenas de entradas, un documento corrido se vuelve difícil de mantener. Una hoja de cálculo o una base de datos con campos separados permite filtrar, revisar abreviaturas, detectar entradas sin ejemplo y generar índices. Cada campo tiene reglas de formato. La maqueta se produce desde los datos, y las correcciones se hacen en los datos, nunca solo en la página, porque se perderían en la siguiente generación.
 
-### El ensayo antes de la emergencia
+Guarda el historial de cambios: quién, qué y por qué. En una obra que se actualiza, saber que una definición cambió y desde cuándo permite responder a quienes la citan.
 
-Un protocolo que nadie ha probado falla la primera vez. Dos veces al año, inventa un aviso y recorre el circuito con el equipo, sin avisar de antemano quién lo recibirá. Mide cuánto tarda en llegar a quien decide, si la persona de reemplazo sabe qué hacer, dónde está el archivo publicado y quién tiene acceso a la plataforma de distribución. Casi siempre aparece algo trivial y decisivo: una contraseña que solo tiene una persona, un correo de avisos que nadie revisa, una plantilla desactualizada.
+### Actualizar sin romper
 
-Anota los fallos y corrígelos, igual que harías con un error real. El ensayo no es un examen del equipo; es una revisión del protocolo.
+El vocabulario cambia y aparecen términos nuevos. Define disparadores de revisión, como avisos de usuarios, nuevas técnicas o una fecha anual, y el procedimiento para añadir una entrada: verificar el criterio, redactar, revisar coherencia, ajustar remisiones y anotar. Al borrar o fusionar una entrada, deja una remisión desde el lema antiguo, para que quien lo buscaba encuentre el nuevo. La fecha de cierre visible indica hasta cuándo se revisó.
 
-### Cómo se escribe un aviso
+### Probar una definición
 
-Un buen aviso dice: qué obra y edición, qué estaba mal, qué es correcto, desde cuándo, qué debe hacer quien tiene el libro y cómo preguntar. Sin adjetivos, sin excusas, sin culpar a una persona.
+Antes de darla por buena, somete cada definición importante a tres pruebas. La de **sustitución**: pon la definición en lugar del término dentro de un ejemplo y comprueba que la frase sigue teniendo sentido, aunque quede larga. La de **inclusión y exclusión**: busca un caso que deba entrar y otro parecido que deba quedar fuera. La de **desconocido**: pide a alguien ajeno al campo que diga con sus palabras qué entendió, o que señale la cosa en una figura. Cada prueba encuentra un tipo de fallo distinto: la primera, errores de categoría gramatical; la segunda, amplitud; la tercera, palabras que solo el especialista entiende.
 
-> «Corrección, 4 de mayo. En la página 37, tabla 2, la unidad de la dosis aparece incorrecta. El texto correcto es [dato verificado]. Si usas la primera edición, no apliques la tabla y sustitúyela por la hoja adjunta. Disculpa el error. Escribe a [correo] si tienes preguntas».
+No todas las definiciones merecen las tres. Aplica el esfuerzo a las que sostienen otras, porque si el término «cuadernillo» está mal definido, arrastran el error «costura», «pliego» y todo lo que se define a partir de él.
 
-Evita «lamentamos cualquier confusión» cuando había riesgo: nombra el riesgo. Pero no exageres ni generes alarma donde no la hay.
+### Puntuación y tipografía de la entrada
 
-### A quién avisar
+La tipografía hace el trabajo de guía que el texto no puede hacer. Lema en negrita, categoría en cursiva, ejemplos distinguidos, remisiones con el destino en negrita. Cada recurso tiene una sola función y se usa siempre igual. Si la cursiva marca ejemplos, no la uses también para términos extranjeros sin otra señal. Define además la puntuación: punto tras cada bloque, coma entre variantes, punto y coma entre sentidos. Estas decisiones parecen menores y son las que hacen que la obra se lea de un vistazo.
 
-Autor, afectado si lo hay, distribuidora y tiendas, compradores institucionales identificables, lectores por web y redes. En salud o seguridad puede haber obligaciones ante autoridades, según la ley. Las aseguradoras pueden exigir aviso. La comunicación con datos personales de compradores está regulada; verifica antes.
+En la versión digital las marcas tipográficas deben conservarse como estructura y no solo como aspecto, para que un lector de pantalla distinga lema, definición y ejemplo.
 
-### Distribuidores, tiendas y copias que ya circulan
+### Lengua, género y respeto
 
-Corregir en tu archivo no corrige el mundo. Las distribuidoras pueden conservar existencias antiguas; las tiendas pueden servir la versión anterior hasta que actualicen; las bibliotecas pueden haber catalogado la primera edición; las copias compartidas sin permiso no cambian nunca. El plan debe enumerar cada canal y comprobar, unos días después, que lo actualizaron. Pide confirmación por escrito para los niveles altos.
+La forma de las cabeceras y de los ejemplos refleja quién hace las cosas. Un diccionario de oficio donde todos los ejemplos presentan a un «maestro» y a una «ayudante» dice algo que nadie decidió decir. Revisa los ejemplos con esa mirada. Para los nombres de oficios, decide cómo se registran las formas masculina y femenina y aplícalo con regularidad. Cuando un término es despectivo o ha cambiado de sentido, la etiqueta lo informa; eliminarlo puede ocultar la historia, y dejarlo sin aviso puede hacerlo pasar por neutro.
 
-Las fichas de metadatos también cuentan. Una nueva edición puede necesitar un identificador distinto según las reglas de numeración aplicables y la naturaleza del cambio; las clases de metadatos te explican el criterio y conviene verificarlo en la agencia correspondiente. Si la descripción comercial repetía el error, se corrige también.
+### Fuentes de uso y memoria de los talleres
 
-### Errores con personas
+En un oficio, buena parte del vocabulario no está escrita. La recogida requiere entrevistas: pregunta cómo se llama cada cosa, en qué situación se dice, con qué otras palabras, y pide que señalen. Registra quién informa, su taller, la fecha y el permiso para citar. Cuando dos informantes difieren, no es un problema a resolver sino un dato a registrar. Las grabaciones de voces son datos personales: pide consentimiento, explica el uso y ofrece anonimato.
 
-Si el error afecta la reputación de alguien, contacta antes de publicar la nota, explica y pregunta. Puede preferir que no se repita su nombre; la corrección debe ser lo bastante clara sin amplificar el daño. La rectificación puede tener efectos legales y en algunos sitios hay un derecho de respuesta o rectificación con plazos; depende de la ley aplicable y conviene asesoría.
+Atribuye a quienes aportan el vocabulario. Un glosario de artesanos hecho sin su participación y sin reconocimiento toma lo que no le pertenece, aunque las palabras sean de todos.
 
-### Registro de errores: la memoria del equipo
+### Extensión del proyecto y ritmo de trabajo
 
-Cada aviso, confirmado o no, va a un registro con fecha, obra, pasaje, nivel, decisión, medida, fecha de cierre y causa. Una tabla basta. Sirve para tres cosas. Permite no perder avisos pequeños que se corregirán en la próxima tirada. Muestra patrones: si las erratas se concentran en tablas, o los errores de hecho en una colección, el proceso dice dónde fallar menos. Y protege a la editorial, porque muestra que se actuó y cuándo.
+Antes de escribir, calcula. Trescientas entradas a unos minutos de redacción, más revisión, comprobación de remisiones e imágenes, son muchas semanas de varias personas. Haz un lote piloto de veinte, mide cuánto tarda cada etapa y ajusta el alcance. Es preferible una obra de doscientas entradas revisadas a una de quinientas sin coherencia. Acuerda quién decide cuando el equipo no se pone de acuerdo, o las discusiones se repetirán cada semana.
 
-Antes de reimprimir, revisa las entradas pendientes de esa obra. Muchas correcciones prometidas se pierden en este paso porque la reimpresión la pide alguien que no conocía los avisos. Deja esa revisión como requisito de la orden de imprenta.
+### Contraejemplo de glosario que parece completo
 
-No guardes en el registro datos personales que no sean necesarios ni comentarios sobre quién se equivocó. Una columna de causa describe el proceso: «la tabla se copió sin cotejo», no el nombre de quien la copió.
+Un glosario ficticio ofrece quinientas entradas en letra apretada. Impresiona por volumen. Pero muchas definiciones son sinónimos en cadena, algunas remiten a términos ausentes, los ejemplos repiten la definición y la mitad de las entradas describen herramientas que nadie usa ya, sin decirlo. El lector que busca una operación concreta no la encuentra porque está nombrada de una forma que solo el autor emplea. La cantidad no compensa la falta de criterio. Una obra pequeña, coherente y probada resuelve más dudas que una enorme que obliga a desconfiar.
 
-### Errores en obras con varias manos
+### Siglas, plurales y expresiones
 
-Los libros colectivos, las traducciones y las obras con datos de terceros complican la respuesta. El error puede estar en el capítulo de una coautora, en una traducción o en un dato que una institución entregó. La editorial publicó y responde ante el lector, pero debe avisar a quien tiene el conocimiento para verificar y a quien tiene derechos sobre el texto.
+Decide cómo se ordenan las siglas, si la entrada principal es la sigla o la expresión completa, y crea la remisión desde la otra. Las expresiones de varias palabras, como «costura a la greca», plantean dónde se ponen: bajo «costura» o bajo su primera palabra significativa. No hay respuesta única; sí una regla declarada. Los plurales con sentido propio, como ciertos nombres de materiales, pueden requerir entrada aparte. Anota cada decisión en la guía con un ejemplo, y revisa que no se cree una tercera forma al año siguiente.
 
-Para evitar demoras, el contrato o el pacto de contribuciones puede decir que cada autor responde a consultas sobre su parte en un plazo corto, y que la editorial puede adoptar una medida provisional si no contesta. Una coautora ausente no puede bloquear la protección de un lector. Cuando el error esté en la traducción, compara con el original antes de tocar nada: quizá el fallo venía de la fuente, y entonces hay que avisar también a quien la publicó.
+### Derechos de las definiciones
 
-Si el dato procede de una institución, escríbele con la página y lo que observaste. Puede corregir su fuente y evitar que otros repitan el error. Guarda su respuesta; si ella mantiene su dato y tú tienes razones para dudar, di en la nota cuál es la discrepancia.
+Redactar definiciones a partir de otras obras exige cuidado. Los hechos no son propiedad de nadie, pero la forma concreta de una definición puede estar protegida, y copiar un lemario completo con su selección puede vulnerar derechos sobre la compilación según la ley aplicable. Lee varias fuentes, comprende la cosa, cierra las fuentes y redacta. Después compara para detectar coincidencias involuntarias. Guarda la lista de obras consultadas y menciona las que sirvieron de base. Esto no es asesoría legal.
 
-### Cuando el error no se puede resolver
+### Revisar el conjunto, no solo las entradas
 
-A veces la verificación no llega a una respuesta: las fuentes se contradicen, el testigo ya no está, el documento se perdió. No inventes una certeza para cerrar el caso. Puedes anotar la duda junto al pasaje, retirar la afirmación si no es necesaria, atribuirla («según la fuente tal») o publicar una expresión de preocupación con fecha de revisión. Di qué se intentó.
+Cuando todas las entradas existen, hace falta una lectura transversal. Ordena por campos y mira columnas: todas las categorías gramaticales juntas, todos los ejemplos, todas las etiquetas. Las irregularidades saltan a la vista, como una categoría escrita de dos formas o un grupo entero sin ejemplos. Busca además las definiciones que empiezan igual, porque pueden esconder un copiar y pegar, y las entradas cuyo lema aparece dentro de su propia definición. Son controles sencillos que una máquina puede hacer y que conviene ejecutar antes de cada entrega.
 
-La decisión pondera cuánto se apoya la obra en ese dato. Si es un detalle, una nota alcanza. Si es el centro de un capítulo, puede ser preferible retirarlo hasta que se sostenga.
+Otra pasada útil es la de los pares: sinónimos, antónimos y partes de un todo. Si A es parte de B, B debe mencionarlo o al menos no negarlo. Si dos términos se presentan como sinónimos, sus definiciones no pueden decir cosas distintas; si difieren en algo, no son sinónimos plenos y conviene explicarlo.
 
-### Cultura de error
+### El formato de la obra
 
-Quien teme un castigo esconde fallos. Un análisis sin culpa pregunta qué permitió que el error pasara: ¿una tabla no revisada contra la fuente?, ¿un cambio tardío sin prueba?, ¿nadie con conocimiento técnico? Cambia el proceso: una segunda lectura de cifras, una lista de comprobación, una firma por capítulo técnico. Y agradece a quien avisa.
+El tamaño del libro, el número de columnas, el cuerpo de letra y las cabeceras de página con el primer y último lema de cada página afectan la consulta. Las cornisas son imprescindibles: permiten encontrar una palabra hojeando. Dos columnas estrechas suelen leerse mejor que una línea larga, pero no si el cuerpo es diminuto. Prueba una página compuesta con entradas reales, largas y cortas mezcladas, antes de fijar el diseño, y comprueba que una entrada no quede partida de modo que la definición empiece en una página y siga en la otra sin señal.
 
-### Medir si el protocolo funciona
+### Versiones y ediciones
 
-Con el registro puedes observar pocas cosas útiles: cuánto se tarda desde el aviso hasta la decisión, cuántos avisos se cierran dentro del plazo, cuántos errores de un mismo tipo se repiten y cuántos se descubren antes de imprimir frente a después. Ninguna cifra sola dice si la editorial es buena. Más avisos registrados pueden significar más errores o una puerta mejor abierta, así que léelos junto con la causa de cada uno.
+Cada edición declara lo que cambió respecto de la anterior: entradas nuevas, modificadas y retiradas. Quien cita una definición necesita saber cuál. En digital, un identificador estable por entrada permite enlazarla aunque cambie de orden, y la fecha de la versión se muestra con la entrada.
 
-Revisa estas cifras una vez al año con el equipo y elige un solo cambio de proceso para el siguiente periodo. Elegir diez a la vez es una forma segura de no hacer ninguno. Anota el cambio, quién lo pondrá en marcha y cómo se verá su efecto.
+### Atender a quien consulta desde otra lengua o nivel
 
-### Prevención
+No todas las personas que consultan dominan el español de la obra o el vocabulario del oficio. Un aprendiz extranjero puede necesitar la forma en su lengua como remisión o una figura que sustituya la palabra que falta. Un lector curioso puede querer una explicación más sencilla. Decide a quién sirve la obra antes de añadir traducciones, porque cada lengua multiplica el trabajo de verificación. Si ofreces equivalencias, haz que las confirme un practicante que hable esa lengua, ya que las traducciones literales de términos técnicos suelen ser falsas: dos palabras que se parecen pueden nombrar cosas distintas.
 
-La mejor rectificación es la que no hace falta. Las tablas de dosis se verifican contra fuente vigente antes de maquetar y después; las unidades se revisan como categoría aparte; las pruebas finales incluyen una lectura solo de cifras; las fuentes quedan registradas. Ninguna medida elimina el riesgo; reduce su frecuencia y su daño.
+### Cómo saber si la obra ya está lista
+
+Define criterios de cierre comprobables: todas las entradas con los campos obligatorios, cero remisiones rotas, cero lemas sin definición, etiquetas definidas, muestra de definiciones probadas y al menos una tanda de tareas de consulta superada. Sin criterios, un diccionario nunca termina, porque siempre hay un término más. La fecha de cierre pone límite, y las palabras que lleguen después quedan anotadas para la siguiente edición.
+
+### Enciclopedias y repertorios: cuando el dato es el centro
+
+En una enciclopedia la entrada explica y en un repertorio enumera datos, como las ediciones de una obra o las fechas de una trayectoria. Cambia el riesgo: un año equivocado se copia como hecho. Cada dato necesita fuente, y las discrepancias se anotan en lugar de resolverse por intuición. Las biografías de personas vivas requieren cuidado adicional con la intimidad y con lo que no esté contrastado. Un esquema fijo, como nombre, fechas, lugar, aportación y obras, permite comparar y también delata las entradas en las que falta algo. Cuando un campo se desconoce, se escribe que se desconoce; dejarlo en blanco parece un olvido y lleva a que alguien lo rellene de memoria.
+
+### Las entradas de nombres propios
+
+Los nombres de personas y lugares plantean reglas propias: se ordenan por apellido o por nombre según el uso de cada tradición, y los apellidos compuestos o con partículas no se ordenan igual en todas las lenguas. Decide la regla, ponla en las preliminares y crea remisiones desde las formas alternativas.
+
+### Avisar errores y responder
+
+Ninguna obra de consulta queda libre de fallos. Una obra de consulta invita a que la corrijan. Ofrece un canal visible, pide que el aviso indique la entrada y la fuente en que se apoya, y responde aunque sea para decir que se revisará. Registra los avisos recibidos, la decisión y la fecha. Quien descubre que su corrección se atendió vuelve a ayudar, y la obra mejora con ojos que el equipo no tiene.
+
+### Cuando la obra es de muchas manos
+
+Con varios autores, establece un periodo de prueba: cada persona redacta tres entradas, se comparan y se ajusta la guía antes de escribir las demás. Es mucho más barato descubrir en tres entradas que alguien pone la historia primero que hacerlo en sesenta. Celebra reuniones breves para resolver casos dudosos y registra las decisiones con ejemplos en la guía. Atribuye las contribuciones según lo acordado.
 
 ## Ejemplo guiado
 
-### Caso 1: la dosis
+### Caso 1: cinco entradas del oficio
 
-Todo es ficticio. Sofía registra el aviso a las diez de la mañana. Guarda el archivo publicado. Pide a una persona con formación sanitaria que compare la tabla con la fuente oficial vigente: la unidad está mal y el error podría llevar a una dosis mucho mayor. **Nivel 4**. Decide: detener ventas del digital y de las existencias; preparar hoja de corrección; avisar a colegios identificables y a la distribuidora en el día; revisar las demás tablas; consultar asesoría. Ana discrepa del tono; Sofía explica que la claridad protege a los niños.
+Las definiciones son ilustrativas y deberían ser confirmadas por practicantes.
 
-Aviso corto:
+**Antes:** «Cabezada: la cabezada es una cabezada que se pone en la cabeza del libro».
 
-> «Aviso importante sobre la guía, primera edición. La tabla de la página 37 contiene un error en la unidad de la dosis. No la uses. Descarga la hoja corregida y ponla en lugar de la tabla. Si ya actuaste según ella y alguien tiene síntomas, contacta a un servicio de emergencias».
+**Después:**
 
-La hoja corregida incluye la versión y la fecha. Se publica el historial. Después, análisis: la tabla se maquetó a partir de una copia sin comprobar y la prueba final no revisó unidades. Se añade una lectura de cifras por persona competente.
+> **cabezada** *f.* (Encuadernación) Cordón o cinta, a menudo bordado, que se fija en los extremos del lomo de un libro cosido para reforzarlo y rematarlo. *La cabezada roja asoma sobre los cuadernillos.* Véase **lomo**.
+>
+> **cuadernillo** *m.* (Encuadernación) Conjunto de hojas dobladas y encajadas que se cosen juntas. Compárese **pliego**.
+>
+> **guarda** *f.* (Encuadernación) Hoja que une el interior del libro con la tapa; una mitad se pega a la tapa y la otra queda libre. Véase **tapa**.
+>
+> **lomo** *m.* (Encuadernación) Parte del libro opuesta al corte delantero, donde se unen los cuadernillos o las hojas. Véase **cabezada**.
+>
+> **plegadera** *f.* (Encuadernación) Instrumento plano y liso, de hueso u otro material, usado para marcar y asentar dobleces. Véase **pliego**.
 
-Antes y después:
+Estela ha reducido la historia de la guarda a una nota aparte y ha fundido las dos entradas de «lomo», conservando la información que se apoyaba en el uso confirmado por dos artesanas. Las entradas de «pliego» y «tapa», remitidas, se añaden al lemario para que no queden rotas.
 
-> Antes: «Cambiamos el PDF sin decir nada».
+### Caso 2: un desacuerdo entre talleres
 
-> Después: «Publicamos un aviso, una hoja corregida y una nueva versión con el historial».
+Dos talleres llaman de forma distinta a la misma herramienta. Estela no elige en privado. Registra ambos nombres con su región y el número de informantes, escoge como lema el más extendido según el criterio declarado y crea una remisión desde el otro, con etiqueta. Los talleres aceptan la solución porque ninguno desaparece y la regla queda escrita.
 
-### Caso 2: una cita mal atribuida
+### Caso 3: la prueba de consulta
 
-Un ensayo atribuye una frase a la persona equivocada. Sofía lo verifica en la fuente, clasifica nivel 3 porque afecta a alguien, corrige el digital, anota la versión, escribe a la persona afectada y publica una nota breve. En la siguiente tirada corrige. No retira el libro porque el resto no depende de la frase.
-
-### Caso 3: la denuncia en redes
-
-A las once de la noche, una persona publica que un libro de la editorial atribuye a su abuelo una frase que él nunca dijo y que lo perjudica. Varias personas la comparten. Sofía no contesta con defensa. Registra la publicación, la captura con hora, avisa al equipo y escribe en el mismo hilo: «Hemos visto su mensaje. Vamos a verificarlo y le escribiremos mañana antes del mediodía». Pide el contacto privado.
-
-Por la mañana revisan la fuente que citaba el autor. Es un testimonio de segunda mano. No se puede sostener. Clasifican nivel 3 alto. Contactan a la familia, explican, se disculpan y preguntan qué prefieren que diga la nota. Retiran el pasaje del digital, añaden el historial, preparan hoja para el papel y revisan el resto de citas del autor. La nota pública dice lo esencial sin repetir la frase dañina. El autor no puede garantizar la fuente y la editorial reconoce que no la comprobó. El análisis añade a la lista de revisión que toda cita atribuida a una persona identificable exige una fuente primaria o una advertencia clara.
+Estela pide a una aprendiz que encuentre qué es la cinta que se ve arriba del lomo. La aprendiz no conoce «cabezada» y busca «cinta» y «adorno» sin éxito. El índice temático, que agrupaba las partes del libro, la lleva por fin al término. El hallazgo mueve dos decisiones: una entrada «cinta del lomo, véase cabezada» en el lemario, porque así lo llaman quienes empiezan, y una figura con las partes numeradas al principio. Una segunda prueba, con otra persona, resuelve la misma tarea en el primer intento. Con dos personas no se demuestra nada general, pero el cambio responde a un problema observado y queda anotado con su fecha.
 
 ## Práctica
 
-**Objetivo.** Redactar `protocolo-rectificacion.md`.
+### Taller: cinco entradas y su guía
 
-**Materiales.** Un libro o tipo de publicación elegido, dos avisos inventados (una errata, un problema grave).
+**Materiales.** Un campo que conozcas (cocina, jardín, un deporte), papel o editor de texto, al menos una persona practicante a quien preguntar o una fuente documentada.
 
-**Tiempo.** Unas dos horas.
+**Tiempo.** Unas tres horas.
 
-1. Define cuatro niveles con ejemplos propios (20 minutos).
-2. Asigna responsable, sustituto y plazo a cada nivel (15 minutos).
-3. Escribe el circuito: registro, verificación, decisión y medidas (30 minutos).
-4. Redacta dos avisos: errata y riesgo (20 minutos).
-5. Diseña el historial de versiones (15 minutos).
-6. Simula los dos avisos y anota los fallos del protocolo (20 minutos).
+1. **Público y tarea (15 min).**
+2. **Criterio de inclusión (20 min).** Escribe lo que entra y lo que no.
+3. **Esquema (25 min).** Campos y orden.
+4. **Recoger usos (30 min).** Ejemplos y fuentes.
+5. **Cinco entradas (45 min).** Con remisiones cruzadas.
+6. **Guía de estilo (30 min).** Reglas y contraejemplos.
+7. **Prueba (25 min).** Alguien busca tres respuestas y anota dudas.
 
-**Entregables.** `protocolo-rectificacion.md` y `avisos-modelo.md`.
+**Entregables.** `entradas-modelo.md`, `guia-estilo-obra.md` y `prueba-consulta.md`.
 
 ## Ejercicios
 
-### 1. Clasifica
+### 1. Rompe círculos
 
-(a) «Tlelefono» en la página 3. (b) Un año de batalla equivocado en un manual escolar. (c) Una acusación falsa sobre una persona viva. (d) Un lector dice que el final es malo.
+Reescribe cinco definiciones circulares o vacías.
 
-**Criterio de aceptación:** nivel y razón. **Pista:** (d) no es error.
+**Criterio de aceptación:** ninguna usa el lema ni se cierra en bucle. **Pista:** sigue el género próximo.
 
-**Cómo revisar tu clasificación.** Para cada caso escribe la peor consecuencia plausible y quién la sufriría. Si no puedes nombrar ninguna, probablemente el nivel es bajo; si nombras una persona concreta o un riesgo físico, sube el nivel aunque el fallo parezca diminuto en la página.
+### 2. Demasiado ancha, demasiado estrecha
 
-### 2. Aviso mejorado
+Pon a prueba una definición con casos y no casos.
 
-Reescribe «Hubo un pequeño problema en algunas copias».
+**Criterio:** se muestra un caso que excluye mal o incluye mal y la corrección. **Solución comentada:** «silla: mueble para sentarse» incluye también bancos y sofás.
 
-**Criterio:** dice qué, dónde, qué es correcto y qué hacer. **Solución comentada:** quita «pequeño» y «algunas» si no los sabes.
+### 3. Orden de sentidos
 
-**Pista para mejorar el aviso.** Pregunta a alguien ajeno, después de leerlo, qué haría con su ejemplar. Si duda entre seguir usándolo y tirarlo, falta la instrucción. Un aviso que informa sin indicar qué hacer deja la decisión a quien menos sabe.
+Ordena los sentidos de una palabra polisémica con un criterio declarado.
 
-### 3. Versiones
+**Criterio:** otra persona puede aplicar la regla y obtener el mismo orden. **Pista:** define «más usado» con fuente.
 
-Diseña la línea de historial para tres cambios.
+### 4. Remisiones rotas
 
-**Criterio:** fecha, versión y cambio. **Pista:** distingue erratas de cambios de contenido.
+Revisa veinte entradas de una obra y comprueba sus remisiones.
 
-**Pista para el historial.** Una línea como «versión 1.1, 4 de mayo: corregida la unidad de la tabla 2; corregidas tres erratas sin efecto en el sentido» permite distinguir de un vistazo lo que exige atención de lo que no. Si todo se anota igual, el cambio importante se pierde entre los pequeños.
+**Criterio:** lista de destinos inexistentes o contradictorios. **Pista:** haz una tabla de origen y destino.
 
-### 4. Sin culpa
+### 5. Añade a la guía
 
-Redacta el análisis de causa de una fecha errónea.
+Encuentra un caso que tu guía no resuelve y redacta la regla.
 
-**Criterio:** nombra fallos del proceso, no personas. **Pista:** pregunta «por qué» varias veces.
-
-**Orientación sobre el análisis sin culpa.** Si tu texto contiene frases como «no estuvo atento», reescribe: «el paso de comprobación no estaba asignado a nadie». La primera cierra la investigación en una persona; la segunda abre una mejora que sigue funcionando cuando cambie quien ocupa el puesto.
-
-**Cómo revisar tu análisis de causa.** Comprueba que cada «porque» apunte a una condición que se puede cambiar. «La persona se despistó» no lo es; «la tabla llegó el mismo día del cierre y no había tiempo de cotejo» sí. Termina cada cadena con una acción, un responsable y una fecha, y vuelve a mirarla al cabo de unos meses para ver si se hizo.
-
-### 5. Plazo
-
-Escribe qué ocurre si el aviso llega un viernes a las 19:00 con riesgo de salud.
-
-**Criterio:** responsable alternativo y medida provisional. **Pista:** retirar la venta antes de verificar puede ser prudente.
-
-**Pista para el aviso de un viernes.** Escribe el número de teléfono y el nombre del sustituto en el propio protocolo, no en la cabeza de alguien, y di quién tiene permiso para suspender la venta sin esperar al lunes. Una medida que requiere una firma que no está disponible no es una medida.
-
-### 6. Persona afectada
-
-Prepara el mensaje a quien fue mal atribuido.
-
-**Criterio:** explica, se disculpa y pregunta cómo proceder. **Pista:** no esperes que te perdone.
+**Criterio:** la regla se aplica a otros dos casos parecidos sin excepciones. **Pista:** las expresiones de varias palabras suelen producirlos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cambiar el archivo en silencio | Miedo a admitir | Historial y aviso proporcionado |
-| Llamar errata a un riesgo | Minimizar | Clasificar por efecto |
-| Corregir sin verificar | Prisa | Fuente y segunda lectura |
-| Aviso escondido | Se cumple de forma mínima | Visible y enlazado a la obra |
-| Buscar culpable | Presión | Analizar proceso |
-| Olvidar el resto de tablas | Foco estrecho | Revisar fallos parientes |
+| Definición circular | Se define con la propia palabra | Género próximo y diferencia |
+| Entradas desiguales | Sin esquema ni guía | Plantilla obligatoria |
+| Historia antes que significado | Autor entusiasta | Definición primero, nota aparte |
+| Remisiones a la nada | Cambios sin comprobar | Verificación automática |
+| Sesgo de selección | Quién escribió más | Revisar distribución y criterio |
+| Etiquetas arbitrarias | Opinión sin evidencia | Definirlas y documentarlas |
 
-El error más dañino es el silencio con riesgo. Quien usa la versión vieja sigue actuando sobre ella y, si se descubre, la pérdida de confianza se multiplica. El segundo es corregir de inmediato sin verificar y sustituir un error por otro.
-
-Un fallo frecuente es cerrar el caso al publicar el aviso. Falta comprobar que llegó, que las tiendas actualizaron, que el autor lo sabe, que la tabla hermana está bien y que el cambio de proceso se hizo. Pon una fecha de cierre y un responsable que la revise; sin ella, el registro queda lleno de casos abiertos que todos creen resueltos.
+El error más dañino es la falta de criterio de inclusión, porque produce una obra que no se puede explicar ni corregir. El más visible, la inconsistencia, que hace dudar de todas las entradas.
 
 ## Autoevaluación
 
-**1. ¿Cuándo una errata es grave?**
+**1. ¿Qué diferencia macroestructura y microestructura?**
 
 <details><summary>Respuesta</summary>
 
-Cuando cambia el sentido de forma que puede dañar o hacer actuar mal, como en una unidad de dosis o una cifra.
+La primera organiza la obra y el orden de entradas; la segunda, la información dentro de cada una.
 
 </details>
 
-**2. ¿Qué haces primero ante un aviso?**
+**2. ¿Por qué una definición circular no sirve?**
 
 <details><summary>Respuesta</summary>
 
-Registrarlo, preservar la versión publicada y agradecer con un plazo; luego verificar.
+Porque quien no sabe la palabra no aprende nada: la explicación remite a lo mismo que se pregunta.
 
 </details>
 
-**3. ¿Qué diferencia corrección de retractación?**
+**3. ¿Para qué sirve declarar el criterio de inclusión?**
 
 <details><summary>Respuesta</summary>
 
-La corrección arregla una parte y la obra sigue siendo fiable; la retractación declara que la obra o una parte esencial no se sostiene.
+Para decidir con coherencia, explicar ausencias y permitir que se discuta y revise.
 
 </details>
 
-**4. ¿Para qué sirve una expresión de preocupación?**
+**4. ¿Qué dos comprobaciones debe superar una remisión?**
 
 <details><summary>Respuesta</summary>
 
-Informa de dudas serias en revisión sin concluir. Necesita plazo.
+Que el destino exista y que la relación anunciada sea coherente con lo que dice esa entrada.
 
 </details>
 
-**5. ¿Qué incluye un buen aviso?**
+**5. ¿Puede una obra describir y prescribir?**
 
 <details><summary>Respuesta</summary>
 
-Obra y edición, error, dato correcto, fecha, qué hacer y contacto.
+Sí, si distingue con fórmulas estables lo que registra de lo que recomienda.
 
 </details>
 
-**6. ¿Por qué anotar versiones en digital?**
+**6. ¿Cómo tratas un término con nombres distintos en dos regiones?**
 
 <details><summary>Respuesta</summary>
 
-Para que se sepa qué cambió, comparar lo leído y no engañar a quien citó la versión anterior.
+Con lema según criterio declarado, variante etiquetada y remisión, sin borrar la otra forma.
 
 </details>
 
-**7. ¿Qué es un análisis sin culpa?**
+**7. ¿Cómo sabes si la obra se puede consultar bien?**
 
 <details><summary>Respuesta</summary>
 
-Investigar qué condiciones permitieron el fallo y cambiarlas, sin buscar castigo, para que se sigan reportando errores.
-
-</details>
-
-**8. ¿Qué precaución legal debes tener?**
-
-<details><summary>Respuesta</summary>
-
-La rectificación, el derecho de respuesta y los avisos a autoridades dependen de la ley aplicable; consulta asesoría.
+Dando tareas de búsqueda a personas del público y observando cuánto tardan y dónde dudan.
 
 </details>
 
@@ -405,76 +395,74 @@ La rectificación, el derecho de respuesta y los avisos a autoridades dependen d
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Errata | typo | Fallo de escritura o composición. |
-| Fe de erratas | erratum | Lista de errores con su corrección. |
-| Rectificación | correction | Reconocimiento público y arreglo de un error. |
-| Retractación | retraction | Retirada de la validez de una obra o parte. |
-| Expresión de preocupación | expression of concern | Aviso de dudas en investigación. |
-| Historial de versiones | version history | Registro de cambios con fecha. |
-| Análisis de causa | root cause analysis | Búsqueda de condiciones que permitieron el fallo. |
+| Lema | headword | Forma que encabeza una entrada. |
+| Lemario | headword list | Conjunto de lemas de la obra. |
+| Macroestructura | macrostructure | Organización general de una obra de consulta. |
+| Microestructura | microstructure | Orden interno de cada entrada. |
+| Remisión | cross-reference | Envío de una entrada a otra. |
+| Etiqueta de uso | usage label | Marca que indica restricción de uso. |
+| Circularidad | circularity | Definición que se explica con lo que define. |
+| Glosario | glossary | Lista de términos de un campo con sus definiciones. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `protocolo-rectificacion.md`: protocolo con niveles de gravedad, responsables y modelo de aviso.
+El artefacto es `entradas-modelo.md`: cinco entradas con esquema uniforme y guía de estilo.
 
 Lista de verificación:
 
-- Niveles con ejemplos.
-- Responsable, sustituto y plazo.
-- Registro, verificación y preservación.
-- Medidas por nivel.
-- Dos avisos modelo.
-- Historial de versiones y análisis de causa.
+- El criterio de inclusión está escrito.
+- Las cinco entradas siguen el mismo orden de campos.
+- Ninguna definición es circular.
+- Las remisiones apuntan a entradas que existen o se crean.
+- Las etiquetas están definidas.
+- Las fuentes o informantes constan.
+- Hay una prueba de consulta con resultados.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Gravedad | Sin criterios | Niveles claros | Probados con casos |
-| Aviso | Vago | Claro y fechado | Proporcional y localizable |
-| Prevención | Ninguna | Causa analizada | Cambios de proceso asignados |
+| Definiciones | Vagas o circulares | Claras | Probadas con casos y no casos |
+| Coherencia | Entradas desiguales | Esquema uniforme | Guía que cubre casos difíciles |
+| Consulta | Sin prueba | Se encuentra | Se mide con tareas y se corrige |
 
 ## Límites
 
-No se cubren las obligaciones legales de retirada de productos ni las de seguridad, ni el derecho de rectificación de ningún país; dependen de la ley aplicable y no son asesoría legal. Las prácticas de retractación citadas son de la publicación científica. No se trata la comunicación de crisis en profundidad ni la gestión de redes.
+No aprendes lexicografía académica ni gestión de corpus, que tienen métodos propios. Las obras especializadas necesitan expertos del campo. Las definiciones que tocan personas, identidades o grupos exigen sensibilidad y consulta. No copies definiciones protegidas; redacta las tuyas.
 
-Los contenidos sanitarios del caso son ficticios; nunca uses esta clase como referencia de dosis. Si usas IA para redactar avisos, verifica cada dato y no dejes que decida la gravedad. En accesibilidad, el aviso debe llegar en texto legible y, si el libro es de audio, en audio. En ética, no uses la rectificación para mejorar la imagen a costa de la claridad.
+La inteligencia artificial puede producir definiciones fluidas con errores, sentidos inexistentes o ejemplos inventados presentados como citas. No la uses como fuente de uso; verifica cada dato y declara su empleo. En digital, ofrece búsqueda tolerante a tildes y variantes, texto seleccionable y estructura navegable.
 
-### ¿Debo pedir perdón?
+### ¿Cuántos ejemplos necesita una entrada?
 
-Si hubo un fallo tuyo con efecto en alguien, una disculpa breve y sincera es razonable. No sustituye la corrección y debe evitar prometer lo que no puedes.
+Los que ayuden a distinguir el sentido. Uno basta en términos claros; dos pueden ser útiles cuando hay una construcción habitual o un matiz. Ejemplos repetidos solo ocupan sitio.
 
-### ¿Debo avisar de errores que ya corregí en una nueva tirada?
+### ¿Qué hago con términos que solo una persona usa?
 
-Si la diferencia puede afectar a quien usa la anterior, sí. Que la nueva tirada esté bien no ayuda a quien compró la vieja. Para erratas sin efecto basta anotarlo en el historial interno.
+Regístralos aparte y decide según el criterio. Si la obra describe el vocabulario compartido del oficio, pueden quedar fuera o entrar con una etiqueta que lo diga. No los presentes como de uso general.
 
-### ¿Y si nadie más lo ha notado?
+### ¿Puedo publicar solo en digital y olvidar el orden alfabético?
 
-El criterio no cambia: depende del daño posible, no de cuántos se han quejado. Que no haya avisos puede significar que quienes usan la obra confían en ella, que es precisamente cuando más les afecta un dato falso. Corregir por iniciativa propia, con la misma claridad que si alguien hubiera escrito, muestra que el protocolo sirve al lector y no solo responde a la presión.
-
-### ¿Y si el error es del autor?
-
-La editorial publicó y responde también. Se corrige y se habla con el autor sobre causas y responsabilidades según el contrato.
+La búsqueda reemplaza en parte al orden, pero no la navegación ni las remisiones. Hace falta decidir cómo se descubren términos que la persona no conoce: índices temáticos, entradas relacionadas y categorías.
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors (ICMJE), *Recommendations*, apartado sobre correcciones y control de versiones, https://www.icmje.org. Qué respalda: aviso de corrección, versiones fechadas y archivadas, y retractación cuando se invalidan resultados (oficial, consultada el 2026-12-27).
-- Crossref, *Crossmark*, https://www.crossref.org/services/crossmark/. Qué respalda: que muestra el estado de una publicación, incluidas correcciones y retractaciones (oficial, consultada el 2026-12-27).
-- Committee on Publication Ethics (COPE), *Retraction guidelines*. Qué respalda: criterios sobre retractaciones y expresiones de preocupación (sugerida, no consultada en esta versión).
-- Atul Gawande, *The Checklist Manifesto*, 2009. Qué respalda: el uso de listas de comprobación para reducir errores (sugerida, no consultada en esta versión).
-- Sidney Dekker, *Just Culture*. Qué respalda: el enfoque de análisis sin culpa centrado en el aprendizaje (sugerida, no consultada en esta versión).
+- Sidney I. Landau, *Dictionaries: The Art and Craft of Lexicography*, Cambridge University Press. Qué respalda: la estructura y la redacción de diccionarios (sugerida, no consultada en esta versión).
+- B. T. Sue Atkins y Michael Rundell, *The Oxford Guide to Practical Lexicography*, Oxford University Press. Qué respalda: planificación, lemario y entrada (sugerida, no consultada en esta versión).
+- Manuel Seco, *Estudios de lexicografía española*. Qué respalda: la definición en lexicografía del español (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: ejemplo de obra con macro y microestructura (sugerida, no consultada en esta versión).
+- ISO 704, *Terminology work. Principles and methods*. Qué respalda: principios de definición terminológica (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en la corrección de pruebas, en Integridad académica y autoría y en Censura, autocensura y libertad de expresión, y aplica lo visto en Transparencia en el uso de IA cuando el fallo viene de una herramienta.
+Se apoya en Semántica, pragmática y registro, en Historia del lenguaje y de la escritura, en Bibliografía, glosario y apéndices y en Metadatos, identificadores y descubribilidad.
 
-El siguiente paso es Política institucional de ética editorial, que reúne lo aprendido en la parte. Guarda `protocolo-rectificacion.md`: será uno de sus anexos.
+El siguiente paso es Edición de libros ilustrados y álbumes. De las entradas uniformes pasas a una obra donde cada doble página es distinta y aun así todo debe conversar.
 
 ---
 
 <div align="center">
 
-**[← Clase 48.12](../../48/12/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.14 →](../../48/14/README.md)**
+**[← Clase 48.12](../../48/12/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.14 →](../../48/14/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

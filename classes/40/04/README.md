@@ -1,370 +1,351 @@
 <div align="center">
 
-# 📗 Clase 40.04 — Sinopsis, solapas y textos de venta
+# 📗 Clase 40.04 — Consignación, devolución y descuentos
 
-**Bloque 40 · Marketing del libro y comunidad · clase 4 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 4 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.03](../../40/03/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.05 →](../../40/05/README.md)**
+**[← Clase 40.03](../../40/03/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.05 →](../../40/05/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-Traes tres piezas. De Público objetivo y posicionamiento, la persona a la que hablas y la frase que sitúa tu libro. De Título, subtítulo y portada como marketing, la promesa visual que ya probaste. De las clases de narrativa o de ensayo que hayas cursado, la capacidad de reconocer en una obra su conflicto, su tesis o su recorrido. Ahora hay que ponerlo en pocas líneas.
+En las clases anteriores viste por qué camino llega un libro al lector, qué hace un distribuidor y cómo decide una librería. Tres palabras han aparecido varias veces sin explicación completa: **consignación**, **devolución** y **descuento**. Ellas determinan cuánto dinero entra, cuándo entra y quién pierde si el libro no encuentra comprador. Aquí las vas a calcular.
 
-El caso es inventado. Julián Ortega ha escrito *El turno de la niebla*, una novela en la que Ana, enfermera de un pueblo de montaña, cubre las noches de un consultorio. Una madrugada atiende a un hombre que dice haber sido atropellado; al amanecer no está, y nadie en el pueblo admite haberlo visto. Julián ha escrito una contracubierta de cuatrocientas palabras que cuenta la infancia de Ana, presenta a siete vecinos, revela quién conducía y termina diciendo que es «una obra imprescindible que no dejará indiferente a nadie».
+Usaremos el caso ficticio de *Huertos en poco espacio*, de la editorial Faro Chico: precio al público de 15.000 u.m., 1.000 ejemplares impresos, de los cuales 600 van al distribuidor. Supondremos un descuento de librería del 40 % del precio al público, un servicio de distribución del 18 %, una regalía del 10 % sobre el precio y un costo de impresión de 3.000 u.m. por ejemplar. Todas las cifras son de ejercicio. No son condiciones de mercado.
 
-Vas a producir `textos-venta.md`, un paquete con frase gancho, sinopsis de cien palabras, sinopsis de trescientas, biografía del autor y texto de solapa y contracubierta, más una tabla en la que cada afirmación tiene su respaldo.
+Vas a producir `escenarios-ingresos.csv` con su explicación: una simulación de ingresos de una tirada con tres escenarios de devolución y descuento. No necesitas conocimientos contables; basta una hoja de cálculo y paciencia con las restas.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir un resumen de trama de un texto de venta y explicar para qué sirve cada uno.
-2. Escribir una frase gancho concreta a partir de una tensión o una pregunta real del libro.
-3. Redactar sinopsis de cien y de trescientas palabras, para ficción y para no ficción, sin desvelar lo que debe descubrirse.
-4. Escribir una biografía de autor pertinente, breve y verificable.
-5. Componer solapas y contracubierta adaptando los textos al objeto y a la ficha digital.
-6. Revisar cada afirmación y eliminar superlativos, promesas y elogios sin respaldo.
+1. Explicar la diferencia entre venta en firme, venta en firme con devolución y consignación, en términos de pago, riesgo y propiedad del inventario.
+2. Calcular el ingreso por ejemplar a partir de descuentos sobre distintas bases.
+3. Estimar el efecto de las devoluciones en los ingresos, las regalías y la caja.
+4. Construir tres escenarios y declarar sus supuestos.
+5. Calcular una provisión prudente para devoluciones y explicar cuándo revisarla.
+6. Redactar las condiciones de un acuerdo con una librería sin ambigüedades que cuesten dinero.
 
 ## Por qué importa
 
-Después de la cubierta, el texto de venta es lo que decide si alguien abre la muestra. Lo lee un comprador indeciso, una librera que tiene que recomendarlo sin haberlo leído, un periodista que valora si le interesa, una biblioteca que selecciona. Muchas veces se copia tal cual en catálogos y tiendas, donde seguirá años.
-
-El problema es que quien mejor conoce el libro suele escribirlo peor. Conoce cada causa y cada personaje, y le cuesta dejar fuera algo que le costó escribir. O, por pudor o por miedo, recurre a adjetivos que hagan el trabajo: «apasionante», «única», «magistral». Esos adjetivos no informan, porque se pueden poner en cualquier libro.
+Una historia frecuente en editoriales pequeñas, contada aquí de forma ficticia, es esta: el primer trimestre se colocan 600 ejemplares, se celebra, se calcula el ingreso multiplicando por el precio que corresponde a la editorial y se gasta en el siguiente libro. Tres trimestres después vuelven 240 ejemplares, con el descuento correspondiente en la liquidación, y la cuenta queda en rojo justo cuando hay que pagar la imprenta del nuevo título. Nadie engañó a nadie. Faltó distinguir lo enviado de lo vendido y prever lo que volvería.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Gancho | Plantea una tensión o una pregunta | Consigue que se lea la segunda frase |
-| Sinopsis | Situación, apuesta y tono | Permite decidir sin conocer el final |
-| Biografía | Datos pertinentes del autor | Da razones de confianza |
-| Solapa | Dispone texto en el objeto | Se lee en la librería con el libro en la mano |
-| Verificación | Cada afirmación con respaldo | Evita engaño y reclamaciones |
-| Metadatos | El texto viaja a catálogos | Se muestra donde no lo controlas |
+| Modalidad | Define cuándo nace la obligación de pago | Decide el riesgo y la caja |
+| Descuento | Resta del precio la parte de cada eslabón | Determina el margen por ejemplar |
+| Devolución | El ejemplar regresa y revierte el ingreso | Puede borrar el margen y dejar costos |
+| Provisión | Se aparta dinero para retornos probables | Evita gastar lo que puede irse |
+| Condiciones escritas | Fijan plazos, estados y responsables | Impiden discusiones costosas |
 
 ## La idea, paso a paso
 
-### Qué es un texto de venta
+### La venta en firme
 
-Un **texto de venta** es un texto escrito para que alguien decida si quiere leer o adquirir un libro. Su criterio de éxito no es resumir bien, sino ayudar a elegir. De ahí se sigue todo: cuenta lo que hace falta para la decisión y se detiene antes de sustituir a la lectura.
+En una **venta en firme**, la librería compra el ejemplar: el pedido genera una deuda que debe pagarse en el plazo acordado, se venda o no el libro. El riesgo de no vender pasa a la librería. Por eso suele pedir un descuento mayor y pedir menos ejemplares.
 
-Se diferencia de la **sinopsis editorial o de envío**, que en muchos sitios es el resumen completo que un autor manda a una editorial o agencia, final incluido. Comparten nombre y son textos opuestos en este punto. Antes de escribir, confirma cuál te piden.
+Conviene separar dos hechos que a menudo se confunden. Que la venta sea en firme no significa que el pago sea inmediato: puede haber un plazo de treinta, sesenta o más días. Y tampoco significa que no pueda devolverse, porque muchos acuerdos llamados «en firme» incluyen un derecho de devolución. La etiqueta importa menos que las cláusulas.
 
-![Comparación entre un resumen que cuenta toda la trama y un texto de venta que plantea la situación y deja la pregunta abierta](../../../assets/diagramas/clases/40-04-3.svg)
+**Ejemplo.** Una tienda compra diez ejemplares sin derecho a devolución con un 45 % de descuento. Paga 8.250 u.m. por cada uno, 82.500 en total, al vencimiento. Si solo vende cuatro, seguirá debiendo los diez, y es probable que la próxima vez pida menos o que rebaje lo que le sobra, con las consecuencias de precio que correspondan.
 
-La comparación muestra tres resultados posibles con el mismo material. El resumen completo responde preguntas que el lector aún no se había hecho. La publicidad hueca no responde ninguna. El texto de venta abre una o dos y da lo suficiente para que importen. La distinción no es absoluta: en un libro práctico, decir todo lo que se va a aprender no agota nada, porque el valor está en cómo se enseña.
+### Firme con derecho a devolución
 
-### Una familia de textos, no cinco textos sueltos
+Es una fórmula habitual en muchos mercados del libro. La librería paga el pedido, pero puede devolver ejemplares dentro de ciertos plazos y en buen estado, recibiendo un **abono** o crédito que se descuenta de compras posteriores o de la siguiente liquidación. El proveedor cobra antes y se expone a tener que devolver.
 
-Antes de escribir cada pieza conviene ver cómo se relacionan.
+La clave es que el dinero recibido no es todavía definitivo. Contablemente y en la práctica, una parte de ese cobro está en disputa con el futuro. Si la editorial actúa como si ya fuera suyo, se compromete con gastos que dependen de que no haya retornos.
 
-![Cuatro niveles de texto de venta cada vez más largos, desde una frase gancho hasta la solapa con biografía y contexto](../../../assets/diagramas/clases/40-04-1.svg)
+### La consignación
 
-La figura muestra que cada nivel contiene la promesa del anterior y añade información. El lector puede entrar por cualquiera, de modo que ninguno debe depender de haber leído otro: la sinopsis de trescientas no empieza «además». También hace visible un control sencillo: si el gancho habla de un crimen y la solapa de una crónica familiar, hay dos libros en tus textos. Donde la figura deja de valer es en la solapa, que no es siempre «más larga»: en muchos libros en rústica no existe, y el espacio lo decide el objeto.
+En la **consignación**, se entregan ejemplares para que la librería los venda, y esta paga solo por los que venda. Los demás siguen perteneciendo, en el sentido comercial del acuerdo, a quien los entregó, y pueden retirarse. El riesgo de inventario no se mueve: la librería pone espacio y trabajo, y el proveedor pone los libros y el capital.
 
-Trabaja de dentro hacia fuera si el gancho se resiste. Muchas personas encuentran primero la sinopsis de cien palabras y descubren el gancho dentro de ella, en la frase que más les costó quitar.
+La consignación facilita que una tienda pruebe un título desconocido. A cambio, obliga a llevar el control: cuántos hay en cada tienda, cuántos se vendieron, cuándo se liquida y en qué estado regresan. Sin ese control, los ejemplares se pierden por olvido, por rotura o por el paso del tiempo. Quién responde por un robo o un daño en la tienda debe escribirse; la respuesta por defecto depende de la ley aplicable y esto no es asesoría legal.
 
-### Dónde está la materia del gancho
+![Comparación de venta en firme, firme con derecho a devolución y consignación según el momento del pago y quién asume el ejemplar no vendido](../../../assets/diagramas/clases/40-04-1.svg)
 
-La **frase gancho** es una línea, a veces dos, que encabeza el texto o viaja sola en una publicación. No tiene que explicar el libro. Tiene que hacer que quien la lee quiera la siguiente.
+La comparación muestra que la diferencia principal entre las tres es el momento en que el dinero se vuelve definitivo. Con ella se entiende que las condiciones se negocian en bloque: más riesgo para quien vende suele ir con más descuento. No es una regla sin excepciones; hay acuerdos mixtos, como una parte en firme y otra en consignación, o plazos de devolución que cambian según la época.
 
-La materia se encuentra dentro de la obra, no en el vocabulario publicitario. En narrativa suele estar en una **contradicción** (algo ocurrió y no pudo ocurrir), en una **elección** difícil o en una situación que pide desenlace. En no ficción, en una **pregunta** que el lector reconoce como suya, en un hecho que contradice lo que se da por sentado, siempre que sea cierto, o en la descripción exacta de un problema.
+### El descuento y su base
 
-Para el caso: «A las cuatro de la madrugada, Ana cosió la frente de un hombre que, según todo el pueblo, nunca estuvo allí». Tiene una persona, una acción, una hora y una contradicción. No tiene un solo adjetivo.
+El **descuento** es lo que se resta al precio al público para obtener el precio al que se vende al eslabón siguiente. Un 40 % sobre 15.000 deja un precio de 9.000 para la librería. El nombre no dice nada del reparto entre eslabones: en algunos acuerdos el porcentaje del distribuidor se calcula sobre el precio al público, en otros sobre el precio a librería, y en otros el descuento «total» incluye ambos.
 
-Compara: «Un misterio que te atrapará desde la primera página». Promete un efecto en el lector que nadie puede garantizar y no dice nada del libro. O esta otra: «¿Qué harías si nadie te creyera?». Es una pregunta tan general que sirve para centenares de novelas.
+Compara. Un distribuidor cobra «18 % del precio al público»: 2.700 u.m. Otro cobra «30 % del precio a librería», es decir, 30 % de 9.000: también 2.700. Y un tercero ofrece «descuento total del 58 %» que ya incluye la librería: deja 6.300 a la editorial, igual que los anteriores. Tres frases distintas con el mismo resultado. Y la misma frase, «30 %», puede significar 4.500 o 2.700 según la base. Antes de comparar ofertas, tradúcelas todas a unidades de dinero por ejemplar.
 
-Escribe diez ganchos antes de elegir. Los tres primeros suelen ser fórmulas aprendidas.
+Hay además **descuentos por volumen**, por temporada o por campaña, y bonificaciones como el ejemplar adicional gratis por cada cierta cantidad. Ese regalo es un descuento disfrazado: diez pagados y uno de regalo equivale a repartir el ingreso de diez entre once.
 
-### La sinopsis de cien palabras
+### Fórmulas mixtas y descuentos condicionados
 
-Es la versión que más se usa: catálogos, correos a medios, fichas. En cien palabras caben cuatro cosas: **quién** (una persona, no un reparto), **qué ocurre** para que su situación cambie, **qué está en juego** y **qué tipo de libro es**.
+Entre los modelos puros hay combinaciones. Una librería puede tomar cinco ejemplares en firme y diez en consignación, de modo que comparte una parte del riesgo y obtiene un descuento intermedio. Otra puede empezar en consignación y pasar a firme cuando el título demuestre que rota. También hay condiciones que cambian con la fecha: devolución amplia durante la temporada de lanzamiento y más restringida después.
 
-En una novela, nombra como mucho a dos personajes. Cada nombre adicional es una carga de memoria para quien no los conoce. Sitúa lugar y momento si importan. Termina en la tensión, no en la resolución.
+El **descuento por pronto pago** premia a quien paga antes del vencimiento. Si ofreces un 2 % por pagar a diez días en lugar de sesenta, renuncias a 180 u.m. por cada 9.000 cobradas a cambio de recibir el dinero cincuenta días antes. Solo tiene sentido si ese adelanto te ahorra un costo mayor, por ejemplo un crédito caro o el aplazamiento de una reimpresión que ya no puede esperar. Calcúlalo en vez de ofrecerlo por cortesía.
 
-En no ficción las cuatro cosas se traducen: **para quién**, **qué problema o pregunta**, **qué ofrece el libro** y **con qué enfoque o alcance**. «Este manual explica cómo…» es una apertura legítima si lo que sigue es concreto.
+El **descuento escalonado** aumenta con la cantidad: cierto porcentaje hasta nueve ejemplares y otro mayor desde diez. Puede animar pedidos más grandes, pero cuidado con su interacción con las devoluciones: si la tienda pide diez solo para alcanzar el escalón y devuelve cuatro, habrás dado mejor precio y recibido además un retorno. Algunos acuerdos prevén recalcular el descuento según la cantidad finalmente retenida; si no está escrito, no lo des por hecho.
 
-### La sinopsis de trescientas palabras
+La regla para cualquier fórmula es la misma: tradúcela a dinero, momento y riesgo, y comprueba que la persona que la administra en tu editorial pueda registrarla sin memoria prodigiosa. Una condición brillante que nadie sabe aplicar termina en errores de facturación.
 
-No es la de cien inflada. El espacio adicional permite mostrar el mundo, subir un escalón en la tensión y dar al lector una muestra del tono. La escritura debe parecerse a la del libro: una novela sobria no se vende con exclamaciones; un manual con humor puede tener humor en su presentación.
+### El control de una consignación
 
-Organízala en tres o cuatro párrafos cortos. El primero sitúa y engancha. El segundo complica. El tercero plantea lo que está en juego. Un último párrafo, separado, puede decir para quién es el libro o con qué se emparenta, si puede decirse sin exagerar.
+La consignación vive de su registro. Para cada tienda y título necesitas una línea con la fecha de entrega, la cantidad, las ventas informadas, los retiros y el saldo teórico. El **saldo teórico** es lo entregado menos lo vendido menos lo retirado. De vez en cuando hay que compararlo con el **conteo físico**, porque las diferencias aparecen: un ejemplar vendido y no anotado, uno prestado al personal, uno extraviado o dañado.
 
-Para no ficción: problema, por qué las respuestas habituales no bastan (solo si es cierto y el libro lo argumenta), qué recorrido propone y qué sabrá o podrá hacer quien lo lea. Una lista breve de contenidos ayuda, porque es concreta y verificable contra el índice.
+Cuando el conteo no coincide, conviene una regla pactada de antemano. Una posible es que la tienda pague como vendidos los faltantes; otra, que se compartan; otra, que se analice caso por caso. Ninguna es automática. Lo peor es descubrirlo un año después, cuando nadie recuerda nada. Una revisión periódica, por ejemplo cada trimestre, mantiene las diferencias pequeñas y explicables.
 
-![Secuencia de cinco pasos para escribir una sinopsis desde el inventario del libro hasta la comprobación de cada afirmación](../../../assets/diagramas/clases/40-04-2.svg)
+Hay además una consecuencia contable y tributaria: la emisión de documentos en una entrega en consignación y en la venta posterior tiene reglas en cada país. Pregunta a un contador antes de la primera entrega, no después.
 
-El flujo coloca la decisión de dónde detenerse antes de escribir. Si se deja para el final, la trama entera acaba dentro por inercia. La verificación va la última pero no es un trámite: puede obligar a volver al segundo paso. El esquema deja de servir en obras sin trama, como un poemario, donde el inventario son motivos, voz y forma.
+### El ingreso por ejemplar y lo que sale de él
 
-### Hasta dónde contar
+Con los supuestos del caso, el ingreso de la editorial por ejemplar vendido es 15.000 menos 6.000 de librería menos 2.700 de distribución: 6.300 u.m. De ahí la regalía de 1.500 deja 4.800. Luego viene la impresión, que no se paga por ejemplar vendido sino por ejemplar fabricado: 3.000 por cada uno de los 600 destinados al distribuidor, o sea 1.800.000 en total.
 
-La pregunta «¿esto es un destripe?» se responde con otra: ¿el libro está construido para que el lector lo descubra? Lo que ocurre en las primeras páginas y pone en marcha la historia se puede contar. Lo que la historia prepara como revelación, no. Como guía, muchas sinopsis no pasan del primer cuarto del libro; es una orientación, no una norma.
+Para que la colocación de esos 600 recupere la impresión, sin contar edición ni estructura, hacen falta 1.800.000 divididos entre 4.800: 375 ejemplares vendidos. Ese es el primer **punto de equilibrio** del canal. Si se venden menos, el canal pierde; si se venden más, contribuye a pagar lo demás.
 
-En memorias y ensayo narrativo hay un caso especial: la tesis o el desenlace pueden ser conocidos. Ahí la curiosidad está en el cómo y conviene decirlo.
+### La devolución
 
-Cuida los falsos destripes invertidos: insinuar un asesinato, un romance o una conspiración que el libro no tiene. Atrae y decepciona.
+Una **devolución** es el retorno de ejemplares no vendidos, o defectuosos, desde el punto de venta al proveedor, según las condiciones pactadas. Desde la óptica del ingreso, la venta que se había anotado se revierte. Desde la óptica de la operación, el libro vuelve con un viaje pagado por alguien, ocupa bodega y quizá ya no se pueda vender como nuevo.
 
-### La biografía de autor
+![Secuencia de cinco momentos de un ejemplar que se envía a una tienda, no se vende y regresa a la editorial con sus costos](../../../assets/diagramas/clases/40-04-2.svg)
 
-La **biografía** responde a una pregunta: ¿por qué esta persona y este libro? Selecciona lo pertinente. Para un manual, la práctica en el oficio; para una novela, quizá las publicaciones previas y un vínculo con el escenario, si existe. Para una primera obra sin trayectoria, basta con poco: dónde vive si quiere decirlo, a qué se dedica y algo real relacionado con el libro.
+El recorrido muestra que el retorno tiene costos en cada paso, aunque el libro no genere ingreso. La conclusión es que una devolución es peor que no haber enviado el ejemplar. No implica que haya que evitar siempre la devolución: sin esa posibilidad muchas tiendas no aceptarían libros nuevos. El objetivo es colocar cantidades sensatas.
 
-Escríbela en tercera persona para cubierta y catálogos, y en primera si el canal es personal. Ten tres tamaños: una línea, cincuenta palabras y ciento cincuenta. Cada afirmación debe poder comprobarse: «premiado» exige nombrar el premio y el año; «experto» es un juicio que conviene sustituir por lo que la persona ha hecho.
+La **tasa de devolución** se calcula dividiendo los ejemplares devueltos por los enviados. Es una cifra que se conoce tarde. A los tres meses de un lanzamiento, una tasa del 5 % puede ser solo el comienzo. Por eso conviene seguir cada tirada o cada colocación durante un periodo largo y no confundir la tasa provisional con la final.
 
-Sobre privacidad: no hace falta publicar edad, ciudad, familia o salud. El autor decide qué dato personal comparte, y un dato publicado en miles de ejemplares no se retira. En el caso, Julián puede decir que trabajó como celador en un centro de salud rural si es verdad y quiere contarlo; no debe sugerir que la novela reproduce casos reales, que además plantearía problemas de confidencialidad.
+### Tres escenarios
 
-### Solapa y contracubierta
+Un **escenario** es un conjunto coherente de supuestos para ver qué ocurriría. No es una predicción. Para *Huertos* con 600 ejemplares colocados, y suponiendo que al final del periodo cada ejemplar o se vendió o volvió, construimos tres.
 
-La **contracubierta** es lo que se lee al dar la vuelta al libro. Tiene un espacio fijo: si el texto no cabe con un cuerpo legible, se recorta el texto, no la letra. Suele llevar el gancho, una sinopsis de entre cien y ciento ochenta palabras, a veces una línea de biografía, el código de barras con el ISBN y el precio según el país.
+**Escenario A, favorable:** devolución del 15 % y descuento de librería del 40 %. Se venden 510. Ingreso: 510 por 6.300, igual a 3.213.000 u.m. Regalías: 765.000. Impresión: 1.800.000. Resultado del canal: 648.000. Si cada devolución cuesta 400 u.m. de transporte y manipulación, los 90 retornos restan 36.000 y quedan 612.000.
 
-Las **solapas** son las prolongaciones plegadas de la cubierta, cuando existen. La primera suele llevar la sinopsis o continuarla; la segunda, la biografía y otros títulos. No repitas en la solapa lo que acaba de decir la contracubierta: reparte.
+**Escenario B, intermedio:** devolución del 30 % con el mismo descuento. Se venden 420. Ingreso: 2.646.000. Regalías: 630.000. Impresión: 1.800.000. Resultado: 216.000, o 144.000 tras los 72.000 de retornos.
 
-El texto de la contracubierta se lee de pie y en segundos. Párrafos cortos, contraste alto y una jerarquía clara. Revisa la maqueta impresa a tamaño real, porque en pantalla todo parece caber.
+**Escenario C, adverso:** devolución del 30 % y descuento de librería del 50 %, por una campaña exigida por una cadena. El ingreso por ejemplar baja a 4.800 u.m. Con 420 vendidos son 2.016.000. Regalías: 630.000. Impresión: 1.800.000. Resultado: una pérdida de 414.000, que llega a 486.000 con los retornos.
 
-### El mismo texto en la ficha digital
+La lección no está en las cifras, sino en la sensibilidad: pasar de A a B reduce el resultado en tres cuartas partes sin cambiar el precio ni el costo, y el descuento adicional lo vuelve negativo. Quien solo presupuesta el escenario A se expone a una sorpresa previsible.
 
-En tiendas y catálogos solo se muestran a menudo las primeras líneas, con un botón para ver más. Pon ahí lo que no puede perderse. Algunas plataformas admiten un formato limitado y tienen límites de extensión y reglas sobre lo que no puede aparecer, como precios, enlaces, datos de contacto o peticiones de reseña; verifica las vigentes antes de publicar.
+![Cuatro cuadrantes que cruzan descuento bajo o alto con devolución baja o alta y muestran cómo cambia el resultado del título](../../../assets/diagramas/clases/40-04-3.svg)
 
-El texto alimenta los metadatos que distribuidores y librerías reciben. No amontones palabras clave dentro de la sinopsis: se lee mal y va contra las reglas de muchos canales. Las palabras que el lector usaría aparecen solas si describes en concreto. Y conserva una versión maestra con fecha, para que las correcciones lleguen a todos los sitios.
+El cuadro ayuda a situar cualquier oferta antes de calcularla: pregunta en qué cuadrante probable cae. Sostiene que descuento y devolución se combinan y no se suman de forma simple. Deja de valer como herramienta de decisión cuando hay costos fijos grandes o un canal que mueve poco volumen; entonces manda la tabla numérica.
 
-### Citas y elogios
+### La provisión para devoluciones
 
-Una cita en la cubierta funciona porque alguien distinto del autor opina. Por eso solo vale si es auténtica, está autorizada, no se ha recortado hasta cambiar su sentido y se conoce la relación de quien la dice. Recortar «una historia interesante, aunque el final decepciona» hasta «una historia interesante» altera el juicio. Presentar como opinión independiente la de una amiga o de alguien pagado engaña. Las condiciones legales dependen de la ley aplicable y esto no es asesoría legal.
+Una **provisión** es una parte del ingreso que se aparta porque probablemente habrá que devolverla. No es una multa ni un gasto extra, sino una forma de no gastar lo que aún no es seguro. Si Faro Chico cobra por 600 ejemplares colocados, 3.780.000 u.m., y estima un retorno del 25 %, debería apartar 945.000 y considerar disponible 2.835.000, antes de regalías y otros pagos.
 
-No inventes citas para la maqueta «mientras llegan las reales». Las provisionales acaban imprimiéndose.
+¿Cómo estimar el porcentaje? Con datos propios de libros parecidos, si existen; con la experiencia declarada por el distribuidor, anotando su fuente; o, a falta de ambos, con un supuesto prudente escrito como tal. La provisión se revisa cada periodo: si las ventas confirmadas avanzan, se libera una parte; si las devoluciones suben, se amplía. El tratamiento contable y fiscal formal de las provisiones tiene reglas propias en cada país; consulta a un profesional.
 
-### La prueba de la sustitución y otras comprobaciones
+### El calendario: caja frente a resultado
 
-Para detectar vacío, cambia el título y los nombres por los de otro libro. Si el texto sigue siendo válido, no dice nada. Aplícala frase por frase.
+Un mismo escenario puede ser rentable y, a la vez, dejar sin dinero. Supón que la imprenta cobra la mitad al encargar y la mitad a la entrega, y que las liquidaciones del distribuidor llegan cuatro meses después del cierre del periodo. La editorial ha pagado 1.800.000 antes de recibir un solo peso. Por eso, junto al escenario de resultado, construye un calendario mensual de entradas y salidas. El mes en que el saldo acumulado es más bajo es la cantidad que necesitas financiar.
 
-Para detectar confusión, lee el texto a alguien que no conozca el libro y pídele que cuente de qué trata y qué esperaría. No preguntes si le gustó.
+### La regalía también se ajusta
 
-Para detectar falsedad, haz una tabla con dos columnas, afirmación y respaldo. «Ambientada en un pueblo de montaña»: capítulo primero. «Basada en hechos reales»: ¿cuáles, y se puede decir? «Cientos de lectores entusiasmados»: si no hay recuento, se borra.
+Si la autora cobra por ejemplar vendido, la devolución reduce la regalía. Si se le paga un anticipo sobre regalías futuras, los ejemplares devueltos quedan sin cubrirlo. Muchos contratos prevén que se retenga una parte de la regalía como reserva contra devoluciones; debe estar escrito, con porcentaje y plazo de liberación. Sin eso, la editorial puede haber pagado regalías por ventas que se anularon y la autora recibir luego un saldo negativo que no esperaba. La clase Liquidaciones y auditoría de regalías, del bloque de derechos, trata el control de esos informes.
 
-### Recortar sin perder lo que importa
+### Ejemplares defectuosos, dañados y no vendibles
 
-Escribir corto se aprende recortando. Parte de una versión larga y aplica pasadas sucesivas, cada una con una sola pregunta. En la primera, quita todo lo que ocurrió antes de que la historia empezara o antes de que el problema apareciera: la infancia, los estudios, la génesis del proyecto. En la segunda, quita los personajes que no actúan en lo que cuentas. En la tercera, sustituye cadenas de sucesos por el efecto que producen. En la cuarta, borra los adjetivos y comprueba cuáles echas de menos de verdad; repón solo los que distinguen, como «comarcal» o «de noche».
+No todo retorno es igual. Un **defecto de fabricación**, como páginas en blanco, pliegos repetidos o un lomo que se abre, es responsabilidad que la editorial puede reclamar a la imprenta si conserva la prueba: fotografías, cantidad afectada, lote y fecha de recepción. Un **daño de transporte** se reclama a quien transportaba o a su seguro, casi siempre dentro de un plazo breve desde la entrega. Un **desgaste en tienda**, como una cubierta marcada por el sol o por el uso, es el caso más discutido, y por eso conviene definir de antemano qué se considera vendible.
 
-Observa los verbos. «Ana se ve envuelta en una serie de acontecimientos que la llevarán a replantearse su vida» no contiene ninguna acción visible. «Ana cura a un hombre, lo pierde y decide buscarlo» tiene tres. Los sujetos que hacen cosas se entienden y se recuerdan; las abstracciones que «llevan» o «sumergen» se evaporan.
+Cada categoría debe registrarse por separado. Si todas entran en la casilla de «devoluciones», la editorial no sabrá si el problema es la demanda, el embalaje, la imprenta o la tienda, y aplicará el remedio equivocado. Un aumento de retornos dañados pide revisar las cajas; un aumento de retornos en buen estado pide revisar las cantidades colocadas. Los ejemplares con defectos menores pueden venderse como tales en una feria, con aviso claro al comprador, si la normativa de precio y de consumo lo permite.
 
-Atiende también a la primera frase de cada párrafo, porque muchos lectores saltan. Si leyendo solo esas frases se entiende de qué va el libro, el texto resiste una lectura rápida. Y lee en voz alta: donde te falte el aire, la frase es demasiado larga para alguien que la lee de pie en una librería.
+### Las condiciones que hay que escribir
 
-El recorte tiene un límite. Un texto reducido a frases telegráficas pierde el tono y puede sonar a informe. La brevedad es un medio para que se entienda y se quiera seguir, no un fin.
+Un acuerdo claro responde a preguntas concretas. ¿Qué modalidad es? ¿Qué descuento y sobre qué base? ¿Cuál es el plazo de pago y desde cuándo se cuenta? ¿Hasta cuándo se puede devolver, contado desde qué fecha? ¿En qué estado deben llegar los ejemplares y quién decide si son vendibles? ¿Quién paga el transporte de ida y de vuelta? ¿Cómo se registra el daño o la pérdida en tienda? ¿Qué pasa al cerrar la relación?
 
-### Según el género, cambia la pregunta
+Las condiciones comerciales cambian con el país, el acuerdo y la época. Verifica la vigencia de cada una y anota la fecha. No tomes los porcentajes de esta clase como referencia de ninguna librería.
 
-En **novela de intriga** la pregunta que abre suele ser qué pasó o si la protagonista logrará demostrarlo. En **novela romántica** el lector espera saber quiénes son las dos personas y qué las separa; ocultar que es romántica por pudor decepciona a quien la buscaba y engaña a quien no. En **fantasía y ciencia ficción** el riesgo es empezar por el mundo, con sus reinos y términos; empieza por alguien a quien le ocurre algo y deja que el mundo asome en dos detalles.
+### Reducir devoluciones sin frenar la venta
 
-En **memorias** el interés está en la experiencia y en la mirada de quien la cuenta. Di qué periodo abarca y qué lo atraviesa, sin prometer que «inspirará». En **libros prácticos** di qué podrá hacer el lector, desde qué nivel parte, qué materiales necesita y para qué contexto valen las indicaciones. En **ensayo** presenta la pregunta, la posición que se defiende y el tipo de argumentos o materiales que la sostienen. En **poesía** nombra el asunto o los motivos, la forma y el tono, y considera incluir un fragmento breve propio, que informa mejor que cualquier descripción.
+Se puede actuar antes, durante y después. **Antes**, colocar según demanda plausible y no según optimismo, y evitar que un descuento alto empuje pedidos grandes que nadie venderá. **Durante**, seguir ventas por tienda, reponer donde rota y mover ejemplares de donde no. **Después**, decidir qué hacer con lo vuelto: reingresar al stock lo que esté en buen estado, ofrecer en ferias lo que se permita, donar con criterio o reciclar. Destruir ejemplares es una decisión con costos y con dimensión ambiental que se discute en Trazabilidad y sostenibilidad logística.
 
-En **infantil** el texto habla sobre todo a quien compra: qué situación cuenta, para qué momento de lectura, cuánto texto tiene y, si se quiere orientar, para qué edades. Evita prometer efectos educativos o terapéuticos que nadie ha comprobado.
+### El calendario de caja en una tabla
 
-### La descripción que puede leerse sin verla
+Veamos cómo se construye el calendario con el caso. Supongamos la impresión de los 1.000 ejemplares, 3.000.000 u.m., pagada la mitad en el mes 1 y la mitad en el mes 2. La edición, 1.500.000, se paga entre los meses 0 y 1. Las ventas directas empiezan a ingresar en el mes 3, unas 900.000 en los meses 3 a 6 en total. El distribuidor liquida en los meses 6, 9 y 12, con 1.000.000, 900.000 y 600.000 antes de retornos.
 
-Muchas personas compran y leen con lectores de pantalla o ampliadores. Para ellas, un texto de venta con mayúsculas sostenidas, símbolos decorativos, filas de emoticonos o letras separadas por espacios es ruido: el programa los deletrea o los nombra uno a uno. Usa párrafos normales. Si una frase solo se entiende por su color o su tamaño, escríbela de modo que se entienda sin ellos.
+El saldo acumulado parte en 1.500.000 negativos en el mes 0, baja a 3.000.000 en el mes 1 y a 4.500.000 en el mes 2. Desde ahí sube lentamente: tras las ventas directas queda en 3.600.000 negativos, en el mes 6 en 2.600.000, en el mes 9 en 1.700.000 y en el mes 12 en 1.100.000. A un año, el título todavía no ha devuelto lo invertido, aunque pueda hacerlo después.
 
-El lenguaje claro ayuda además a quien lee en una segunda lengua y a quien mira deprisa desde un teléfono. No significa empobrecer. Significa que la dificultad, si la hay, sea la del libro y no la de su presentación.
+Nada de esto significa que sea un mal libro. Significa que la editorial necesita disponer de unos 4.500.000 u.m. durante meses, y que si planea otro título en el mes 3 tendrá que financiarlo aparte. Dibujar el saldo acumulado cambia preguntas como «¿publicamos dos libros a la vez?» de una cuestión de entusiasmo a una de dinero disponible. Si hay devoluciones, réstalas del mes en que se descuenten, no del mes en que se envió el libro.
 
-### Acuerdos entre autor y editorial
+### Comparar propuestas que parecen iguales
 
-¿Quién escribe estos textos? Depende de la casa. En muchas los redacta la editorial y el autor revisa; en la autopublicación todo recae en quien publica. Conviene fijar quién tiene la última palabra, en qué plazo se revisa y cómo se corrigen errores una vez cargados los datos. El autor conoce la obra y puede detectar un destripe o una imprecisión; la editorial conoce cómo leen los canales. Una revisión con la tabla de respaldo delante evita discusiones sobre gusto y las convierte en preguntas comprobables: ¿está en el libro?, ¿se entiende?, ¿se puede decir?
-
-### Textos con ayuda de inteligencia artificial
-
-Un modelo de lenguaje puede proponer variantes o acortar un texto. También tiende a las fórmulas que aquí se descartan y puede introducir hechos que no están en el libro, premios o comparaciones con autores reales. Si lo usas, dale tu material, contrasta cada frase con la obra, evita introducir manuscritos sin revisar las condiciones de la herramienta y declara el uso.
-
-### El tono es parte de la información
-
-Dos sinopsis pueden contar los mismos hechos y prometer libros distintos. «Ana encuentra un hombre herido y la noche se complica» sugiere comedia o enredo. «A las cuatro, alguien golpea la puerta del consultorio con la frente abierta» sugiere tensión y una mirada atenta al detalle. El lector usa el tono del texto como muestra del tono del libro, y con razón, porque es lo único que tiene.
-
-Para acertar, elige tres frases de la obra que representen su voz y ponlas al lado de tu borrador. ¿Comparten longitud, temperatura, tipo de palabra? No se trata de copiar la prosa, sino de no contradecirla. El mismo criterio vale para el ensayo: si el libro argumenta con cautela, una presentación que anuncia certezas rotundas atrae a quien buscará certezas y no las encontrará.
-
-Evita también el tono prestado del género. Muchas contracubiertas de intriga hablan de «secretos inconfesables» y «un pasado que regresa». Si tu libro los tiene, di cuál es el secreto visible o qué regresa. La fórmula ocupa el lugar de la información.
-
-### Comparar con otros libros en el texto
-
-Decir «para lectores de» otra obra orienta rápido, y tiene riesgos. Usar el nombre de un autor vivo o una marca ajena en tu ficha puede ir contra las reglas de la plataforma o sugerir un respaldo que no existe. Y una comparación muy alta crea una expectativa que casi ningún libro cumple. En los textos de cara al público, comparar por rasgos suele ser más seguro: «una intriga lenta de pueblo pequeño». Reserva los comparables con nombre para la conversación profesional con librerías o distribuidores, donde se entienden como referencia de colocación y no como elogio.
-
-### Mantener los textos vivos
-
-Un texto de venta no se termina el día en que se imprime. Cambian cosas fuera: el libro recibe un premio, aparece una segunda edición, el autor publica otra obra, una referencia temporal como «el año que viene» envejece. En la cubierta impresa solo podrás corregir en la siguiente tirada; en las fichas digitales puedes hacerlo antes, con orden. Lleva una hoja con la versión vigente de cada texto, la fecha, los lugares donde está publicado y quién puede modificarlo.
-
-Las preguntas de los lectores son una fuente de correcciones. Si varias personas preguntan si el manual sirve para su país, o si la novela es parte de una serie, el texto no está respondiendo algo que pesa en la decisión. Añádelo en una frase. Si las opiniones se quejan de que esperaban otra cosa, busca qué frase lo sugirió.
-
-Resiste la tentación de reescribirlo cada semana porque las ventas van despacio. Sin suficiente tiempo ni datos, no sabrás si el cambio hizo algo, y los canales tardan en actualizarse. Cambia una cosa, anota cuál y cuándo, y espera un periodo razonable antes de juzgar. Si cambias a la vez texto, precio y cubierta, aunque las ventas suban no sabrás por qué. Y no conviertas cada novedad en un superlativo: añadir el dato exacto del premio informa más que anteponer al título una fórmula de celebración.
-
-### Preguntas que aparecen en el taller
-
-**¿Puedo empezar la sinopsis con una pregunta?** Puedes, si es específica del libro y la respuesta no es obvia. Una pregunta a la que cualquiera contesta «no sé» o «sí, claro» no abre nada.
-
-**¿Debo decir que es la primera novela?** Es un dato, no un mérito ni un defecto. Dilo en la biografía si aporta contexto.
-
-**¿Y si el libro forma parte de una serie?** Dilo pronto y con el número. Indica si puede leerse por separado solo si es así, y no desveles en el segundo volumen lo que se resolvía en el primero.
+Dos librerías piden «40 %». Una compra en firme y paga a treinta días; la otra lo toma en consignación y liquida cada seis meses. El porcentaje idéntico esconde riesgos y cajas opuestos. Para compararlas, calcula para cada una el ingreso esperado, ponderando cuánto crees que venderás, y el momento en que lo cobrarás. No hace falta finanzas sofisticadas: una línea por mes y una columna por tienda muestran la diferencia.
 
 ## Ejemplo guiado
 
-Todo el material de este ejemplo es ficticio.
+### Caso 1: el trimestre que se volvió negativo
 
-### Paso 1: inventario
+Todo es ficticio.
 
-Protagonista: Ana, enfermera de noche. Deseo: que la tomen en serio y conservar el consultorio, que la administración quiere cerrar. Hecho inicial: atiende a un herido que desaparece. Obstáculo: nadie admite haberlo visto y el registro de esa noche está en blanco. Apuesta: su credibilidad y su puesto. Tono: contenido, atmosférico. Punto de detención: cuando Ana encuentra el punto de sutura usado en la basura de un vecino; lo que sigue no se cuenta.
+**Situación.** En el primer trimestre, Faro Chico envió 600 ejemplares al distribuidor, quien facturó a librerías y le liquidó como si fueran ventas en firme con derecho a devolución: 3.780.000 u.m. La editorial pagó regalías sobre 600, es decir, 900.000, e invirtió el resto en el siguiente título.
 
-### Paso 2: antes
+**El retorno.** En el tercer trimestre volvieron 240. El distribuidor descontó 1.512.000 de la liquidación, pero las ventas nuevas de ese trimestre fueron solo 50 ejemplares, o 315.000. El saldo quedó en 1.197.000 en contra.
 
-Fragmento del texto original: «Ana creció en la capital, hija de un ferroviario y una modista, y tras estudiar enfermería decidió mudarse… En el pueblo conocerá a Eusebio, el alcalde; a Rufina, la panadera… Finalmente descubrirá que era el propio alcalde quien conducía… Una obra imprescindible que no dejará indiferente a nadie».
+**Paso 1, identificar el error.** No fue el retorno, que estaba permitido, sino tratar el primer pago como definitivo y no registrar colocados frente a vendidos.
 
-Problemas: empieza por la infancia, presenta un reparto, desvela al culpable y cierra con una fórmula que no informa.
+**Paso 2, reconstruir.** Colocados 600; devueltos 240; vendidos netos al cierre, 360 más 50 de reposiciones, según el detalle que la editorial pidió.
 
-### Paso 3: gancho
+**Paso 3, corregir.** Desde ahora se provisiona el 30 % de cada cobro, se paga la regalía sobre ventas netas con reserva escrita y se exige reporte por título.
 
-De los diez probados: «A las cuatro de la madrugada, Ana cosió la frente de un hombre que, según todo el pueblo, nunca estuvo allí».
+**Paso 4, mensaje a la autora**, como muestra ficticia:
 
-### Paso 4: sinopsis de cien palabras
+> «Elisa: parte de lo que te liquidamos en el primer trimestre correspondía a ejemplares que las librerías devolvieron después. Te enviamos el detalle por periodo. En adelante retendremos una reserva del porcentaje que acordemos y la liberaremos cuando las ventas queden confirmadas».
 
-«Ana cubre sola las noches de un consultorio de montaña que está a punto de cerrar. Una madrugada de niebla cura a un desconocido que asegura haber sido atropellado. Al amanecer el hombre ha desaparecido, el registro está en blanco y ningún vecino oyó un coche. Cuando Ana insiste, el pueblo que la acogió empieza a preguntarse si está en condiciones de seguir trabajando. *El turno de la niebla* es una novela de intriga, contenida y atmosférica, sobre lo que una comunidad decide no ver cuando mirar le saldría demasiado caro».
+El mensaje es honesto, muestra datos y propone una regla, pero la regla solo vale si el contrato lo permite o si las partes la acuerdan por escrito.
 
-La última frase es interpretación del libro. Julián la conserva porque puede señalar en la novela quién calla y qué perdería.
+### Caso 2: la condición que faltaba
 
-### Paso 5: sinopsis de trescientas
+Cláusula ficticia: «Se aceptan devoluciones». Faltan plazo, estado, transporte y forma de abono. Una librería podría devolver a los dos años ejemplares descoloridos, a cargo de la editorial. Una redacción mejor, que un profesional debe revisar: «Se aceptan devoluciones de ejemplares en estado vendible dentro de los doce meses siguientes a la entrega; el transporte lo paga quien devuelve; el abono se aplica en la liquidación del periodo de recepción».
 
-Amplía con el frío del consultorio, la carta que anuncia el cierre, la única prueba (una gasa que Ana guardó sin pensar) y la escena en que la médica titular le sugiere tomarse unos días. Termina así: «Si retira lo que ha dicho, quizá salve su puesto. Si no lo hace, tendrá que demostrarlo sola, y el único testigo se ha ido andando en mitad de la niebla».
+### Caso 3: negociar la exigencia de una cadena
 
-### Paso 6: biografía
+Situación inventada. Librerías Andén ofrece colocar 120 ejemplares de *Huertos* en sus tiendas si la editorial acepta un descuento del 50 % en lugar del 40 %, con devolución libre durante nueve meses.
 
-«Julián Ortega trabajó varios años en turnos de noche en un centro de salud comarcal. *El turno de la niebla* es su primera novela». Se añade una nota en el interior: los personajes y casos son inventados.
+**Paso 1, calcular el ingreso por ejemplar.** Con 50 % de librería y 18 % de distribución, la editorial recibe 4.800 u.m., y tras la regalía, 3.300. Con 40 % recibiría 6.300 y 4.800.
 
-### Paso 7: tabla de respaldo
+**Paso 2, estimar ventas netas.** La editorial no tiene datos propios de la cadena. Plantea tres supuestos: devolución del 20, 40 y 60 %. Las ventas netas serían 96, 72 y 48 ejemplares.
 
-| Afirmación | Respaldo | Decisión |
-| --- | --- | --- |
-| Cubre sola las noches | Capítulos 1 y 3 | Se queda |
-| Consultorio a punto de cerrar | Carta del capítulo 2 | Se queda |
-| Ningún vecino oyó un coche | Capítulo 5; una vecina duda en el 14 | Se cambia a «nadie dice haber oído» |
-| Varios años en turnos de noche | Dato del autor, confirmado | Se queda |
-| «Imprescindible» | Ninguno | Se elimina |
+**Paso 3, calcular el aporte.** Los 120 ejemplares cuestan 360.000 en impresión. Con el 20 % de retorno, el aporte antes de retornos es 96 por 3.300, 316.800: ya es negativo, menos 43.200. Con 40 %, 237.600 frente a 360.000: pierde 122.400. Con 60 %, pierde 201.600.
 
-La corrección de la tercera fila enseña algo: verificar no solo quita elogios, también detecta imprecisiones que un lector atento señalaría.
+**Paso 4, compararlo con la alternativa.** Si esos ejemplares se quedaran en bodega no costarían más, porque ya están impresos, pero tampoco ingresarían. La pregunta correcta cambia según si la tirada ya existe. Si la impresión es un costo hundido, cada ejemplar vendido a 3.300 netos de regalía aporta algo que no habría de otro modo, menos el costo de envío y retorno. Si hay que imprimirlos para este pedido, el aporte debe cubrir los 3.000 de cada ejemplar fabricado.
 
-### Segundo caso breve: un libro práctico
+**Paso 5, proponer.** La editorial responde, como muestra ficticia:
 
-También es ficticio. Lucía Paredes publica una guía para preparar la declaración de gastos de un pequeño taller. Su primer texto dice: «La guía definitiva para no volver a sufrir con los impuestos». No indica país, año ni tipo de actividad, y «definitiva» es falso por principio en un asunto que cambia.
+> «Podemos entregar 60 ejemplares al 45 % con devolución a seis meses y revisar a los tres meses para reponer según ventas».
 
-La versión revisada empieza por la situación: llega el trimestre y los comprobantes están en una caja. Sigue con lo que ofrece: un método para clasificarlos cada semana, ejemplos resueltos de un taller inventado y una lista de lo que conviene preguntar a un profesional. Cierra con el alcance: país, régimen y año de la normativa que toma como base, y la advertencia de que no sustituye asesoría. El texto pierde brillo y gana compradores adecuados. Además, cuando la norma cambie, la editorial sabrá qué frase actualizar o cuándo retirar el libro de la promoción.
-
-La lección se traslada a cualquier obra de consejo: el alcance no es letra pequeña que se añade al final por prudencia, sino parte de lo que el lector necesita para decidir.
-
-La tabla de respaldo conviene guardarla junto al texto maestro y no tirarla al imprimir. Cuando alguien pida cambiar una frase meses después, verás de un vistazo en qué capítulo o en qué dato se apoyaba y si el cambio la deja sin sostén. También sirve para quien herede el catálogo: una editorial cambia de manos y de personas, y los textos siguen circulando mucho después de que quien los escribió haya olvidado de dónde salió cada afirmación. Anota además quién confirmó cada dato del autor y en qué fecha, sobre todo los premios, los cargos y las publicaciones anteriores, que son los que con más frecuencia se copian mal de un documento a otro.
+La contraoferta limita el inventario expuesto y compra información. El caso enseña dos cosas: el costo hundido y el costo nuevo no se analizan igual, y una cantidad menor con revisión puede ser mejor que una grande que impresiona.
 
 ## Práctica
 
-**Materiales:** tu libro o manuscrito, la ficha de público, tres contracubiertas de comparables para analizar (sin copiarlas), un lector que no conozca la obra. **Tiempo orientativo:** tres horas y media.
+### Taller: simulación con tres escenarios
 
-1. **Análisis (30 minutos).** En cada contracubierta subraya información en un color y elogio en otro.
-2. **Inventario (20 minutos).** Completa los elementos y marca el punto de detención.
-3. **Ganchos (30 minutos).** Escribe diez, elige dos.
-4. **Cien palabras (30 minutos).** Redacta y recorta.
-5. **Trescientas (40 minutos).** Amplía sin repetir.
-6. **Biografía y solapas (20 minutos).** Tres tamaños y reparto en el objeto.
-7. **Pruebas (30 minutos).** Sustitución, lectura a una persona ajena y tabla de respaldo.
+**Materiales.** Hoja de cálculo; datos de tu título real o simulado; las fichas de librerías de la clase anterior.
 
-**Entregables:** `textos-venta.md`, `respaldo-afirmaciones.csv` y `maqueta-contracubierta.pdf`.
+**Tiempo.** Unos 90 minutos.
+
+1. **Supuestos (15 min).** Escribe en una pestaña precio, costo por ejemplar, tirada, ejemplares por canal, descuentos, regalía y costo de un retorno, cada uno como «supuesto» o «verificado» con fecha.
+2. **Ingreso por ejemplar (10 min).** Calcúlalo en una celda referida a los supuestos.
+3. **Tres escenarios (25 min).** Favorable, intermedio y adverso, variando devolución y descuento.
+4. **Punto de equilibrio (10 min).** Ejemplares vendidos netos para recuperar impresión y edición.
+5. **Calendario (20 min).** Entradas y salidas por mes durante un año, con el saldo acumulado.
+6. **Provisión (10 min).** Decide un porcentaje, justifícalo y di cuándo lo revisarás.
+
+**Entregables.** `escenarios-ingresos.csv` (o la hoja equivalente) y `supuestos.md` con una página que explique qué escenario usarás para decidir y por qué.
+
+### Comprobación
+
+Cambia un supuesto, por ejemplo el descuento, y verifica que todos los totales se actualizan solos. Si tienes que reescribir cifras a mano, la hoja tiene un error esperando.
 
 ## Ejercicios
 
-**1. Gancho vacío.** Convierte «Una historia de amor como nunca has leído» en un gancho concreto inventando la situación.
-*Criterio:* aparece alguien que hace algo y una tensión; sin superlativos. *Pista:* ¿qué impide el amor y qué hora, objeto o lugar lo muestra?
+### 1. Traducir descuentos
 
-**2. Destripe.** Toma una historia propia y marca qué hechos pueden contarse.
-*Criterio:* justificas el punto de detención por la construcción del libro.
+Con precio 12.000, traduce a u.m. por ejemplar: a) 40 % de librería y 20 % de distribución sobre precio al público; b) 40 % de librería y 30 % del precio a librería para el distribuidor.
 
-**3. No ficción.** Escribe cien palabras para un libro que enseña a ordenar los papeles de una casa.
-*Criterio:* lector, problema, oferta y alcance, sin promesas como «nunca volverás a perder nada». *Solución posible:* situar al lector ante una búsqueda urgente de un documento y decir qué sistema propone y para qué país valen los plazos.
+**Criterio de aceptación:** ingreso final de la editorial en ambos casos. **Solución:** a) 12.000 − 4.800 − 2.400 = 4.800; b) precio a librería 7.200, distribuidor 2.160, editorial 5.040.
 
-**4. Biografía.** Reescribe «Apasionada de las letras desde niña, es una reconocida experta».
-*Criterio:* solo hechos comprobables y pertinentes, en cincuenta palabras o menos.
+### 2. Punto de equilibrio
 
-**5. Cita recortada.** Una opinión dice: «Me costó entrar, pero la segunda mitad es muy buena». Alguien propone poner «muy buena».
-*Criterio:* explicas por qué altera el sentido y propones pedir permiso para una versión fiel o no usarla.
+Si la edición costó 1.500.000 y la impresión 3.000.000 por 1.000 ejemplares, con 4.800 u.m. de margen tras regalía, ¿cuántos vendidos netos cubren ambos?
 
-**6. Adaptación.** Ajusta la sinopsis de trescientas a una ficha digital que solo muestra las dos primeras líneas y a una contracubierta pequeña.
-*Criterio:* lo esencial aparece al comienzo y la contracubierta se lee a tamaño real.
+**Criterio:** muestra la división. **Solución:** 4.500.000 entre 4.800 son 937,5: hacen falta 938 de 1.000. El dato avisa que con este canal el título casi no tiene holgura, y obliga a pensar en precio, tirada u otros canales.
+
+### 3. Bonificación
+
+Una tienda paga diez ejemplares y recibe uno gratis con 40 % de descuento. ¿Cuál es el descuento real por ejemplar?
+
+**Criterio:** porcentaje con cálculo. **Solución:** se cobran 90.000 por 11 ejemplares cuyo precio total es 165.000: el descuento efectivo es cerca del 45,5 %.
+
+### 4. Saldo mensual
+
+Imprenta paga 1.800.000 en el mes 1; el distribuidor liquida 1.200.000 en el mes 5 y 1.000.000 en el mes 8. ¿Cuál es el saldo más bajo?
+
+**Criterio:** serie acumulada. **Solución:** el saldo es −1.800.000 entre los meses 1 y 4; ese es el dinero que hay que tener disponible, aunque el resultado final sea positivo.
+
+### 5. Redacta la condición
+
+Escribe en cinco líneas las condiciones de una consignación para una tienda nueva.
+
+**Criterio:** incluye descuento, liquidación, plazo de revisión, daños y retiro. **Pista:** define desde qué fecha se cuenta cada plazo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| La sinopsis cuenta todo | Se confunde con resumen de envío | Fija el punto de detención antes de escribir |
-| Lista de nombres | Fidelidad al reparto | Uno o dos personajes |
-| Adjetivos de elogio | Falta de materia concreta | Sustituye por un hecho del libro |
-| Biografía como currículo | Se incluye todo | Selecciona lo que da razones para este libro |
-| Texto apretado en la cubierta | Se reduce la letra para que quepa | Recorta el texto |
-| Fichas con versiones distintas | No hay texto maestro | Versiona y actualiza todos los canales |
-| Cita sin autorización | Prisa | Pide permiso por escrito o no la uses |
+| Ingreso inflado | Se cuentan colocados como vendidos | Separar columnas y confirmar con reportes |
+| Comparaciones engañosas | Porcentajes sobre bases distintas | Traducir todo a dinero por ejemplar |
+| Solo un escenario | Optimismo presupuestario | Calcular también uno adverso |
+| Saldo negativo en liquidación | Sin provisión | Apartar un porcentaje y revisarlo |
+| Disputas por daños | No se definió el estado vendible | Escribirlo y fotografiar la entrega |
+| Regalías pagadas de más | Sin reserva contra retornos | Pactarla en el contrato |
 
-El más grave es prometer lo que el libro no contiene, sea con un género insinuado, con un «basado en hechos reales» sin fundamento o con un respaldo falso. El segundo es el destripe, porque perjudica precisamente a quien sí compró.
+El error más grave es gastar el dinero provisional. Todos los demás pueden detectarse al conciliar; este se manifiesta cuando ya no hay con qué corregirlo. El segundo es comparar porcentajes sin base: es la forma más fácil de elegir la oferta peor creyendo que es la mejor, porque el número más pequeño puede aplicarse a una cantidad mayor.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia la sinopsis de venta de la de envío?**
+**1. ¿En qué se diferencia la consignación de la venta en firme con devolución?**
 
 <details><summary>Respuesta</summary>
 
-La de venta ayuda a decidir sin revelar lo que debe descubrirse; la de envío suele resumir la obra completa para que un profesional la valore. Conviene confirmar qué se pide.
+En la consignación se paga solo lo vendido; en la firme con devolución se paga el pedido y luego se abona lo que vuelve. El flujo de dinero y el riesgo de impago son distintos.
 
 </details>
 
-**2. ¿Qué debe caber en cien palabras de una novela?**
+**2. ¿Por qué un 30 % puede significar dos cifras distintas?**
 
 <details><summary>Respuesta</summary>
 
-Protagonista, hecho que cambia su situación, lo que está en juego y el tipo de libro, terminando en la tensión.
+Porque depende de la base: sobre el precio al público o sobre el precio a librería. Hay que pedir la definición por escrito.
 
 </details>
 
-**3. ¿Qué es la prueba de la sustitución?**
+**3. ¿Qué costos genera un ejemplar devuelto además de la venta anulada?**
 
 <details><summary>Respuesta</summary>
 
-Cambiar título y nombres por los de otra obra. Si la frase sigue valiendo, es genérica y no informa.
+Transporte, manipulación, revisión, bodega y posible pérdida por daño, más la regalía que haya que ajustar.
 
 </details>
 
-**4. ¿Cuándo puede decirse «premiado»?**
+**4. ¿Para qué sirve una provisión?**
 
 <details><summary>Respuesta</summary>
 
-Cuando hay un premio real, se puede nombrar con su edición o año y corresponde a esa persona u obra, sin confundir finalista con ganador.
+Para no comprometer dinero que probablemente habrá que revertir por devoluciones. Se estima, se declara su base y se revisa.
 
 </details>
 
-**5. ¿Por qué no amontonar palabras clave en la sinopsis?**
+**5. ¿Por qué el escenario adverso del caso da pérdida aunque se venden 420 ejemplares?**
 
 <details><summary>Respuesta</summary>
 
-Porque perjudica la lectura, suele ir contra las reglas de las tiendas y no sustituye a una descripción concreta ni a las materias correctas.
+Porque el descuento mayor reduce el ingreso por ejemplar a 4.800 y el costo de impresión de los 600 ya está pagado; regalías y retornos completan la diferencia.
 
 </details>
 
-**6. ¿Qué pones en las primeras líneas de una ficha digital?**
+**6. ¿Qué diferencia hay entre resultado y caja?**
 
 <details><summary>Respuesta</summary>
 
-Lo imprescindible para decidir: el gancho o la situación y el tipo de libro, porque puede que no se despliegue el resto.
+El resultado compara ingresos y gastos totales; la caja mira cuándo entra y sale el dinero. Un título rentable puede exigir financiamiento durante meses.
 
 </details>
 
-**7. ¿Qué datos personales debe llevar una biografía?**
+**7. ¿Qué condiciones mínimas pondrías en una devolución?**
 
 <details><summary>Respuesta</summary>
 
-Solo los pertinentes y que el autor acepte hacer públicos. No hay obligación de dar edad, familia, salud o domicilio.
+Plazo y desde cuándo, estado de los ejemplares, quién paga transporte, forma de abono y quién decide si el libro es vendible.
+
+</details>
+
+**8. ¿Es la tasa de devolución a los tres meses la definitiva?**
+
+<details><summary>Respuesta</summary>
+
+No. Las devoluciones pueden seguir llegando durante mucho tiempo, así que es un valor provisional.
 
 </details>
 
@@ -372,61 +353,76 @@ Solo los pertinentes y que el autor acepte hacer públicos. No hay obligación d
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Frase gancho | hook, tagline | Línea breve que despierta la curiosidad con una tensión concreta |
-| Sinopsis de venta | book description, blurb | Texto que ayuda a decidir la lectura sin sustituirla |
-| Contracubierta | back cover | Cara posterior de la cubierta |
-| Solapa | flap | Prolongación plegada de la cubierta o sobrecubierta |
-| Biografía de autor | author bio | Datos pertinentes sobre quien escribe |
-| Destripe | spoiler | Revelación que priva al lector de descubrir algo |
+| Venta en firme | firm sale | Compra que obliga a pagar el pedido según el plazo acordado. |
+| Consignación | consignment | Entrega en la que se paga lo vendido y se puede retirar lo restante. |
+| Abono | credit note | Documento o crédito que revierte total o parcialmente un cobro. |
+| Tasa de devolución | return rate | Ejemplares devueltos divididos por ejemplares enviados. |
+| Provisión | reserve for returns | Dinero apartado por retornos probables. |
+| Punto de equilibrio | break-even point | Ventas netas necesarias para recuperar los costos considerados. |
+| Venta neta | net sales | Ventas después de restar devoluciones. |
+| Escenario | scenario | Conjunto coherente de supuestos para calcular un resultado posible. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el paquete `textos-venta.md` con su tabla de respaldo.
+El artefacto es `escenarios-ingresos.csv` con `supuestos.md`: simulación de ingresos de una tirada con tres escenarios de devolución y descuento.
 
 Lista de verificación:
 
-- Gancho sin adjetivos de elogio y con materia del libro.
-- Sinopsis de cien y de trescientas palabras, con extensiones respetadas.
-- Punto de detención explícito.
-- Biografía en tres tamaños, comprobable.
-- Solapa y contracubierta legibles a tamaño real.
-- Cada afirmación con respaldo y cada cita con autorización.
-- Una lectura por persona ajena registrada.
+- Cada supuesto está declarado como tal o fechado como verificado.
+- Los descuentos están traducidos a dinero por ejemplar.
+- Hay tres escenarios que cambian devolución y descuento.
+- Aparecen regalías, impresión y costo de los retornos.
+- Se calcula el punto de equilibrio.
+- Hay un calendario de caja y una provisión justificada.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Resumen de trama o elogios sin información; afirmaciones sin respaldo |
-| Suficiente | Cinco textos coherentes, sin destripes y verificados |
-| Sólido | Además adapta a cada canal, conserva el tono de la obra y documenta cambios tras la prueba |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cálculo | Totales escritos a mano | Fórmulas correctas y rastreables | Sensibilidad de cada supuesto |
+| Escenarios | Uno solo o casi iguales | Tres coherentes | Incluye un caso adverso creíble y su respuesta |
+| Caja | No aparece | Calendario básico | Identifica el máximo de financiamiento |
 
 ## Límites
 
-La clase trata textos de presentación, no la sinopsis que piden agencias ni la redacción publicitaria para anuncios pagados, que tiene límites de caracteres propios. Las convenciones de solapa, extensión y biografía cambian según país, género y colección. Las reglas de las plataformas cambian: verifica su vigencia.
+El modelo supone que al final del periodo cada ejemplar o se vendió o volvió, algo que la realidad no cumple: queda stock en tiendas durante meses. No incluye impuestos, cambio de moneda, costos financieros ni reimpresiones. Las reglas contables, tributarias y contractuales dependen de la normativa aplicable y no hay aquí asesoría legal ni contable.
 
-La poesía, el teatro y los libros muy experimentales resisten la fórmula de situación y apuesta; ahí conviene describir forma, voz y motivos sin fingir una trama. Al presentar obras sobre violencia, enfermedad o personas reales, evita el morbo y la exposición de terceros; en memorias, considera a quienes aparecen.
+Las condiciones comerciales varían y cambian; verifica su vigencia. Si usas inteligencia artificial para construir fórmulas, revisa cada una con un ejemplo calculado a mano y declara el uso. Los datos de ventas de librerías son confidenciales en muchos acuerdos; no los publiques sin permiso.
 
-La accesibilidad también es del texto: frases claras, párrafos cortos y ausencia de juegos tipográficos que un lector de pantalla deletree. Declara el uso de inteligencia artificial. Los derechos sobre citas, fragmentos y materiales ajenos dependen de la ley aplicable y esto no es asesoría legal.
+### ¿Cómo sé si una devolución se está acercando?
+
+No siempre se puede saber, pero hay señales: un título que dejó de pedir reposición, tiendas que informan pocas ventas pese a tener ejemplares, el final de una temporada o el cambio de campaña en una cadena. Preguntar por las existencias en tienda cada cierto tiempo permite ampliar la provisión antes de recibir las cajas. También puedes ofrecer alternativas antes de que devuelvan, como mover ejemplares a una tienda donde el libro sí rota, si el acuerdo y el proveedor lo permiten.
+
+### ¿Qué hago si la liquidación descuenta retornos que no reconozco?
+
+Pide el detalle por título, fecha, tienda y estado de los ejemplares, y compáralo con tu registro de envíos. Haz la consulta por escrito y dentro del plazo de reclamo que tenga el acuerdo, si lo tiene. No des por hecho que hay mala fe: un identificador mal cargado puede atribuirte libros de otra edición.
+
+### ¿Debo rechazar siempre las devoluciones?
+
+No. Rechazarlas puede impedir que tu libro entre en la tienda. Lo sensato es pactar condiciones claras y colocar con moderación.
+
+### ¿Qué porcentaje de devolución es normal?
+
+Depende del mercado, del género, de la época y del canal. No des por buena una cifra sin fuente; usa la de tus datos cuando los tengas.
 
 ## Fuentes
 
-- Louise Willder, *Blurb Your Enthusiasm*, Oneworld. Qué respalda: la historia y el oficio de los textos de contracubierta. Estado: (sugerida, no consultada en esta versión).
-- Joseph Sugarman, *The Adweek Copywriting Handbook*. Qué respalda: la función de la primera frase de llevar a la siguiente en textos de venta. Estado: (sugerida, no consultada en esta versión).
-- EDItEUR, norma ONIX for Books. Qué respalda: que las descripciones se transmiten como metadatos entre editoriales, distribuidores y librerías. Estado: (sugerida, no consultada en esta versión).
-- Federal Trade Commission, guía de preguntas frecuentes sobre endosos, https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking. Qué respalda: la obligación, en ese marco, de no presentar como independiente una opinión con relación material no revelada. Estado: (oficial, consultada el 2026-12-26).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: la existencia de ventas con derecho a devolución y su efecto en el negocio (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: el peso de descuentos y devoluciones en la economía editorial (sugerida, no consultada en esta versión).
+- CERLALC, estudios sobre comercio del libro en Iberoamérica. Qué respalda: contexto de las prácticas comerciales de la región (sugerida, no consultada en esta versión).
+- International Publishers Association, informes y notas sobre el mercado editorial. Qué respalda: la discusión internacional sobre las devoluciones (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Público objetivo y posicionamiento y en Título, subtítulo y portada como marketing; alimenta Metadatos, identificadores y descubribilidad, Sitio web y SEO y Publicidad paga. La honestidad de las citas vuelve en Ética del marketing: reseñas falsas y manipulación.
+Esta clase da cifras a lo que viste en Distribuidores y mayoristas y en Librerías: independientes, cadenas y online. La provisión y el calendario reaparecen en Gestión de stock y reimpresiones y en el bloque Datos, analítica y economía editorial. Las regalías y sus reportes se profundizan en Liquidaciones y auditoría de regalías.
 
-Con los textos listos, el siguiente destinatario es un profesional de la información. En Dossier de prensa y nota de prensa reunirás estos materiales con datos verificados y aprenderás a convertir una novedad editorial en algo que un periodista pueda usar.
+El siguiente paso es Logística y almacenaje. Cada ejemplar que sale y cada uno que vuelve tiene un costo físico que aquí redujimos a una cifra supuesta de 400 u.m. En la próxima clase calcularás de dónde sale y cuánto puede pesar. Guarda `escenarios-ingresos.csv`: cambiarás ese supuesto por un cálculo.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.03](../../40/03/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.05 →](../../40/05/README.md)**
+**[← Clase 40.03](../../40/03/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.05 →](../../40/05/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

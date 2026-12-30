@@ -1,428 +1,332 @@
 <div align="center">
 
-# 📗 Clase 32.13 — Marketing con IA
+# 📗 Clase 32.13 — Metadatos y precios internacionales
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 13 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 13 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.12](../../32/12/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.14 →](../../32/14/README.md)**
+**[← Clase 32.12](../../32/12/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.14 →](../../32/14/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Vienes de Voz sintética, la última de las clases sobre medios, con una costumbre ya asentada: abrir las condiciones, probar con casos difíciles y declarar lo que corresponde. De las clases sobre alucinaciones traes el circuito de verificación, y de la de corrección, la defensa de la voz propia. Si conoces algo de marketing del libro, sabrás distinguir una sinopsis de un texto de ventas y que una campaña empieza por un público y no por una herramienta.
+Traes de las clases anteriores del bloque de metadatos la idea de que un libro se encuentra y se vende por su ficha, y que un identificador mal asignado provoca problemas que duran años. Traes de Traducción y derechos: licencias y contratos que un derecho se concede para un idioma, un territorio, un plazo y unos formatos concretos. Y de Idiomas con alfabetos no latinos, que los nombres deben escribirse de forma coherente antes de llegar a cualquier catálogo. En esta clase unes todo: cada edición en otro idioma o país necesita su identificador, su ficha, su precio y sus límites de venta.
 
-El caso es inventado. Laura Benítez lleva la promoción de un libro de relatos en una editorial pequeña. El autor, Mauro, escribe sobre oficios de barrio con humor seco. Laura pide a un asistente diez titulares para el boletín y una publicación. Recibe textos con «un viaje emocionante», «no podrás soltarlo», «el fenómeno literario del año» y una frase elogiosa atribuida a una reseña que no existe. Le proponen además enviar un correo distinto a las lectoras «mayores de cincuenta» a partir de una lista que nadie recogió para eso.
+El caso conductor es el de Paula Rivas, personaje inventado. Paula dirige una editorial pequeña y ha publicado un libro de recetas en español para España. Vende los derechos de la edición en portugués para Brasil y decide vender ella misma la edición en español en México. Copia la ficha española, cambia la moneda a pesos con el tipo de cambio del día y sube los archivos. Tres problemas aparecen: la tienda muestra dos libros con el mismo identificador, el precio en México queda absurdo y la edición en portugués, que ella ya no puede vender, sigue apareciendo en su catálogo como propia.
 
-El artefacto de la clase es `campana-revisada.md`: una campaña breve con textos generados, revisados y corregidos, y con el registro de cambios.
+Vas a producir un archivo `ediciones-por-territorio.csv` acompañado de `notas-precios.md`: una tabla de edición por territorio con ISBN (o un marcador ficticio), idioma, moneda, precio, derechos y fecha de salida, con la razón de cada decisión.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Preparar una ficha de hechos que limite lo que un texto promocional puede afirmar.
-2. Definir público, objetivo y canal antes de pedir borradores.
-3. Generar variantes y elegir con criterios, sin confundir cantidad con eficacia.
-4. Detectar promesas falsas, citas inventadas y el tono genérico.
-5. Distinguir las formas de segmentar y reconocer cuándo se usan datos sin base.
-6. Reescribir para conservar la voz del autor y de la editorial.
-7. Registrar cambios, aprobaciones y resultados sin atribuir causas que no puedes demostrar.
+1. Distinguir obra, producto y oferta comercial, y asignar identificadores al nivel correcto.
+2. Decidir cuándo una nueva edición necesita un ISBN propio y cuándo no.
+3. Describir en metadatos el idioma, la relación con el original y las restricciones territoriales.
+4. Razonar un precio por territorio sin reducirlo a una conversión de moneda.
+5. Detectar conflictos entre derechos, fechas, precios y lo que muestran las tiendas.
+6. Entregar una tabla de control que otra persona pueda auditar.
 
 ## Por qué importa
 
-El marketing es donde más textos cortos se necesitan y donde la herramienta los produce con más facilidad. Por eso es también donde más rápido se publica algo sin mirar. Un titular falso llega a miles de buzones antes de que nadie lo lea dos veces.
-
-El lector que compra por una promesa y recibe otra cosa no vuelve, y lo cuenta. Una cita inventada puede atribuir a una persona real una opinión que no tiene. Un envío hecho con datos usados fuera de su finalidad puede incumplir la normativa de protección de datos. Y un tono intercambiable borra justamente lo que distingue a un libro pequeño de los grandes: que alguien concreto lo recomienda por razones concretas.
+Una ficha incoherente no es solo una molestia. Si el identificador se repite, los sistemas de librerías y distribuidores pueden mezclar ventas, existencias y reseñas de productos distintos. Si no se declaran las restricciones territoriales, puedes ofrecer un libro donde otra editorial tiene la exclusiva y exponerte a un reclamo. Si el precio se fija sin mirar el mercado, el libro queda fuera de alcance o por debajo de lo que cubre sus costos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Ficha de hechos | Acota lo afirmable | Frena invenciones |
-| Variantes | La herramienta produce muchas opciones | Ayuda a explorar, no a decidir |
-| Superlativos | El género publicitario los favorece | Prometen lo que no se puede probar |
-| Citas y reseñas | Se pueden fabricar | Engañan y dañan |
-| Segmentación | Usa datos de personas | Requiere base y finalidad |
-| Registro | Guarda versiones y aprobaciones | Permite corregir y aprender |
+| ISBN | Identifica un producto concreto | Ventas y catálogos separados |
+| Metadatos de idioma | Declaran lengua y lengua de origen | Descubrimiento y honestidad |
+| Derechos de venta | Delimitan países permitidos | Evitan vender donde no se puede |
+| Precio por territorio | Moneda, impuesto y mercado | Viabilidad y cumplimiento |
+| Fecha de salida | Coordina distribución | Evita que una edición canibalice otra |
 
 ## La idea, paso a paso
 
-### Qué puede y qué no puede hacer aquí
+### Obra, producto y oferta
 
-Puede redactar borradores de textos de venta, asuntos de correo, publicaciones, guiones breves y versiones de distinta longitud. Puede adaptar un mensaje a un canal, proponer un calendario y señalar qué información falta. Puede leer como un comprador escéptico y preguntar «¿y por qué este?».
+El primer paso es separar tres cosas que en el habla diaria llamamos «el libro». La **obra** es la creación intelectual: el recetario, con sus textos, sus fotografías y su estructura. La **edición o producto** es una manifestación concreta: el recetario en portugués, en tapa blanda, publicado por determinada editorial. La **oferta** es la puesta en venta de ese producto en un lugar, a un precio, en una moneda y a partir de una fecha.
 
-No sabe qué le gusta a tus lectores, no conoce tus ventas si no se las das, no puede predecir con fundamento qué titular funcionará y no ha leído tu libro salvo que se lo hayas entregado, y aun entonces puede contar algo que no está. Lo que presente como «buena práctica» o como dato de mercado necesita origen.
+![Tres niveles anidados: la obra como creación, la edición en un idioma y formato, y la oferta comercial con precio y territorio](../../../assets/diagramas/clases/32-13-1.svg)
 
-### La ficha de hechos
+La figura te sirve de diagnóstico. Cuando algo falla, pregunta en qué nivel está el problema. Si hay dos productos bajo un mismo identificador, el fallo está en el segundo nivel. Si el precio es incorrecto pero el libro está bien descrito, está en el tercero. Si una traducción no menciona el original, el problema está en la relación entre el primero y el segundo. El esquema simplifica: en algunos sistemas existen identificadores específicos para la obra, pero el que usa el comercio del libro a diario es el que identifica el producto.
 
-Antes de pedir nada, escribe en una página lo que es cierto y se puede decir:
+### El ISBN no es un número del libro
 
-- título, autoría, género, extensión, formatos, precio y fecha;
-- de qué trata, en tres líneas, sin destripar;
-- dos o tres detalles concretos del libro;
-- trayectoria real de la autoría, comprobada;
-- premios, reseñas y citas que existen, con su fuente y permiso;
-- lo que no debe afirmarse;
-- la voz: tres rasgos y un ejemplo de frase que sí y otra que no.
+La agencia internacional del ISBN es clara en su orientación: cada versión en un idioma distinto necesita su propio ISBN, y también cada formato; tapa dura, tapa blanda, PDF y HTML son productos diferentes. En cambio, una reimpresión sin cambios de texto ni de encuadernación, del mismo editor, conserva el número, y un cambio de precio no obliga a asignar otro.
 
-La ficha es la única materia que se entrega. La instrucción añade: «usa solo estos datos; si para una frase te falta uno, señálalo; no inventes reseñas, cifras, premios ni opiniones de lectores». Esto reduce las invenciones y no las impide: cada texto se coteja con la ficha.
+De ahí salen reglas prácticas. La edición portuguesa del recetario, publicada por la editorial brasileña, lleva un ISBN que ella solicita ante la agencia del país donde tiene su sede, no ante la del idioma del libro. La edición en español que tú vendes en México puede ser el mismo producto que la de España, si es el mismo formato, texto y editor, y entonces conserva el ISBN aunque el precio cambie; o puede ser un producto distinto, por ejemplo una tirada local con cubierta y contenido adaptados, y entonces no. La pregunta correcta no es «¿es el mismo libro?» sino «¿es el mismo producto para quien lo pide, lo almacena y lo factura?».
 
-Los detalles concretos son el antídoto contra lo genérico. «Un relato sobre el último afilador que todavía avisa con la flauta» vale más que «historias entrañables de la vida cotidiana».
+Un contraejemplo frecuente: reutilizar el ISBN de la edición española en la traducción porque «es la misma obra». Es un error: cambia el idioma, cambia el producto. Otro: asignar un ISBN nuevo en cada reimpresión por costumbre, lo que fragmenta ventas y reseñas del mismo libro. Las condiciones de coste y gestión del ISBN varían por país; verifica vigencia con tu agencia.
 
-### Objetivo y público
+### Relacionar las ediciones
 
-Un texto sirve para que alguien haga algo: saber que el libro existe, abrir un correo, asistir a una presentación, reservar un ejemplar. Di cuál. Y describe al público por lo que le interesa y dónde está, no por un estereotipo. «Personas que leen relato breve y siguen a la librería del barrio» orienta; «mujeres de mediana edad» generaliza y puede excluir.
+Un catálogo útil no solo tiene fichas sueltas: declara que están relacionadas. La edición portuguesa debe indicar que es traducción de una obra publicada en español, con el nombre del traductor, el título original y la relación con los demás formatos. Esa información ayuda a la librera a ofrecer la edición correcta, a las bibliotecas a reunir versiones y a ti a auditar qué licenciaste.
 
-Con objetivo y canal se decide la extensión, el tono y la llamada a la acción. Sin ellos, los borradores se parecen todos.
+El estándar ONIX para libros, de EDItEUR, es el formato con que muchas empresas intercambian estas fichas. La versión vigente en el momento de esta consulta es la 3.1.3, con listas de códigos en su edición 75, y se siguen distribuyendo versiones anteriores como la 3.0. ONIX tiene campos para la lengua del texto y la lengua desde la que se tradujo, para colaboradores con su función, para los derechos de venta y para la oferta con sus precios. No necesitas escribir ONIX a mano; necesitas saber qué información pedirá el sistema y entregarla sin ambigüedad.
 
-### Variantes y elección
+La regla de oro es una **fuente única**: una tabla o base de datos de la que salen todas las fichas. Si cada tienda se alimenta a mano, las diferencias aparecerán, y corregirlas obligará a perseguir cada copia.
 
-Pedir veinte titulares tiene sentido si luego hay criterios. Por ejemplo: dice algo que solo vale para este libro; es verdadero; se entiende sin contexto; suena a quien firma; cabe en el canal. Elimina por el primero y casi siempre quedan dos o tres.
+### Qué datos mínimos lleva cada ficha
 
-No preguntes a la herramienta cuál rendirá más y creas la respuesta. Si quieres saberlo, pruébalo: envía dos asuntos a dos partes comparables de tu lista y mira la diferencia, sabiendo que con pocas personas una diferencia pequeña puede ser azar. No publiques como hallazgo lo que sale de un envío de sesenta correos.
+Antes de enviar nada conviene tener, para cada producto, un conjunto de datos que no se improvisa en el último momento. El identificador; el título y subtítulo en el idioma de esa edición; el título original cuando es una traducción; las personas que colaboran con su función exacta, es decir, autoría, traducción, ilustración, prólogo o adaptación; la editorial y el sello; el formato y sus medidas o su tipo de archivo; el número de páginas o la duración; el idioma y la lengua de origen; la descripción corta y la larga; las categorías temáticas y las palabras clave; el público al que se dirige; la cubierta; la fecha de publicación; los derechos de venta y, para cada mercado, el precio y la disponibilidad.
 
-### El tono genérico
+Cada campo tiene una fuente y una persona que responde por él. El título sale de la cubierta aprobada, no del correo en que se discutió. El nombre de quien traduce sale de su contrato, porque de ahí depende el crédito. La descripción en el idioma de llegada la redacta o revisa alguien que la lea con naturalidad. Cuando un dato no está, se marca como pendiente, no se rellena con una aproximación: un número de páginas inventado o una fecha provisional olvidada acaban publicados en catálogos que no controlas.
 
-Hay un repertorio de frases que sirve para cualquier libro: «una historia que te atrapará», «imprescindible», «un viaje», «no te dejará indiferente», «más necesario que nunca». Los borradores generados recurren a él con facilidad porque es lo frecuente en el género publicitario.
+Piensa en el orden en que las fichas circulan. Se anuncian antes de que el libro exista, se corrigen al recibir las pruebas finales y se completan cuando salen las primeras reseñas. Si no registras qué versión enviaste a quién y cuándo, no podrás saber por qué una librería muestra un título provisional. Una columna de versión y fecha de envío en tu tabla basta.
 
-La prueba es la sustitución: si la frase puede anunciar otro libro sin cambiar nada, no dice nada de este. La cura es el detalle y la voz. En el caso de Mauro, el humor seco no se consigue pidiendo «hazlo gracioso», que suele dar chistes ajenos a él. Se consigue partiendo de frases suyas, con su permiso, y escribiendo alrededor.
+### El audio, el libro digital y la impresión bajo demanda
 
-### Promesas, cifras y urgencias
+Los formatos no físicos añaden preguntas propias. Un audiolibro traducido es un producto distinto, con su propio identificador si se vende por los canales que lo exigen, con un narrador que también es colaborador y con derechos de audio que el contrato debe mencionar expresamente. Que hayas licenciado la traducción impresa no significa que hayas licenciado su grabación.
 
-Cuatro clases de afirmaciones exigen parar.
+Con la **impresión bajo demanda**, los ejemplares se fabrican en el país donde se piden o cerca de él. Cambia el costo unitario, cambian los tiempos de entrega y puede cambiar el precio viable, pero no cambia la necesidad de derechos en ese territorio. Comprueba además qué encuadernación y qué papel ofrece cada servicio: si el producto resultante difiere de tu edición en formato o contenido, evalúa si es un producto distinto a efectos de identificación. Las condiciones de estos servicios cambian; verifica vigencia antes de comprometer precios.
 
-**Superlativos y primicias:** «el mejor», «el primero», «el fenómeno». Sin prueba, fuera.
+En el libro digital, los sistemas de protección y los formatos admitidos pueden variar entre tiendas. No prometas en la ficha características que un canal no conserve, como ciertas fuentes incrustadas o una disposición fija.
 
-**Resultados prometidos:** en libros prácticos, «dormirás mejor en una semana» promete un efecto que el libro no puede garantizar y que en salud o dinero puede ser además problemático.
+### Precios redondos y costumbres de cada lugar
 
-**Cifras sociales:** «miles de lectores», «el más pedido». Solo con un dato que puedas mostrar.
+El número final también se lee como un mensaje. En algunos mercados los precios suelen terminar en cifras concretas, en otros se redondean a enteros, y en monedas con valores unitarios pequeños las cifras tienen muchos ceros. Un precio de 347,82 en una moneda donde los libros se anuncian redondeados sugiere que alguien convirtió sin mirar.
 
-**Escasez y urgencia:** «últimas unidades», «solo hoy». Si no es cierto, es un engaño, y la normativa de publicidad y consumo de muchos países lo persigue; el detalle depende de la ley aplicable.
+No hace falta adivinar la costumbre: observa la estantería. Toma veinte precios de libros similares en una tienda local, anota cómo terminan y ajusta tu cifra a ese patrón sin perder de vista el neto. Haz el ajuste después del cálculo, no antes, porque redondear hacia abajo puede comerse el margen que habías reservado.
 
-![Matriz que cruza si un mensaje promocional es atractivo con si es verificable, para descartar las promesas vistosas sin respaldo](../../../assets/diagramas/clases/32-13-2.svg)
+Cuando la moneda es inestable, decide de antemano una regla de revisión: por ejemplo, revisar precios cada cierto periodo o cuando el cambio se mueva más de un porcentaje que tú fijes. Sin regla, se reacciona tarde o a cada sobresalto. El porcentaje y el periodo son decisiones tuyas, no datos del mercado; documéntalos.
 
-La matriz cruza atractivo y verificabilidad. Sostiene que el cuadrante peligroso es el de lo vistoso sin respaldo, porque pasa la prueba del gusto. No mide el atractivo, que sigue siendo una apreciación, y no basta para aprobar: una frase verdadera puede sugerir algo falso por omisión.
+### Idioma, lengua de partida y variantes
 
-### Citas y reseñas
+Declara el idioma con precisión. «Portugués» no dice si es de Brasil o de Portugal, y en el lector eso importa. Las etiquetas de idioma de la serie BCP 47 permiten expresar región; los sistemas de catalogación usan además códigos propios. Lo esencial es que quien busque una edición brasileña no reciba por error la europea.
 
-Una reseña, un testimonio o una frase de alguien conocido entra en la campaña solo si existe, si la has visto en su origen, si la reproduces sin torcerla y si tienes permiso cuando haga falta. Recortar «no es la gran novela que promete, pero tiene momentos brillantes» hasta dejar «momentos brillantes» engaña aunque las palabras sean literales.
+La descripción de la ficha y las palabras clave también deben localizarse. No traduzcas la sinopsis de forma literal: las personas buscan de maneras distintas según el país, y un término corriente en México puede ser raro en España. Pide a la editorial local, o a una persona del mercado, que la revise. La clasificación temática, por ejemplo con el esquema Thema de EDItEUR, da un lenguaje común entre países, pero se aplica con criterio y no sustituye las palabras con que la gente busca.
 
-Nunca generes opiniones de lectores, ni siquiera «de ejemplo» en un borrador, porque los ejemplos terminan publicados. No pidas a la herramienta reseñas para colgar en tiendas: las plataformas prohíben las reseñas falsas y, en muchos lugares, la ley también.
+### Derechos territoriales en los metadatos
 
-### Segmentar sin abusar
+Los metadatos declaran dónde puede venderse un producto. Hay varias formas: ventas exclusivas en una lista de países, ventas no exclusivas en otros, y prohibición en los demás. La clave es que la declaración coincida con el contrato. Si licenciaste la edición en portugués a una editorial brasileña con exclusiva en Brasil, tu catálogo no debe ofrecerla, y si conservas derechos para la edición española en Brasil, debes saber si puedes venderla allí.
 
-**Segmentar** es enviar mensajes distintos a grupos distintos. Puede ser útil y respetuoso: quien pidió noticias de relato no quiere las de cocina.
+Ojo con los mercados abiertos: en algunos acuerdos, ciertos países quedan disponibles sin exclusividad para varias ediciones. No presumas esa situación: lo dice el contrato. Esto depende del acuerdo y de la ley aplicable; no es asesoría legal. Cuando haya duda, no se vende hasta aclararla.
 
-![Comparación entre adaptar mensajes por intereses declarados, por comportamiento registrado y por rasgos inferidos, según el riesgo para las personas](../../../assets/diagramas/clases/32-13-3.svg)
+### El precio no es una conversión
 
-La comparación ordena tres bases. Sostiene que cuanto más se supone sobre la persona, mayor es el riesgo de error, molestia e incumplimiento. No sustituye el análisis legal: incluso el interés declarado exige cumplir las condiciones en que se recogió.
+Convertir el precio de tu país a otra moneda es el atajo más tentador y el que más falla. El **tipo de cambio** dice cuánto vale una moneda en otra, no cuánto puede pagar un lector ni cuánto cuesta un libro comparable en esa ciudad. Tampoco contempla el impuesto, el transporte, el descuento que pide la librería ni la forma en que el público redondea cifras.
 
-Las normas de protección de datos, como el Reglamento general de la Unión Europea, parten de que los datos se tratan para finalidades determinadas y con una base legítima, y de que hay derechos como oponerse a la publicidad directa. Si la lista se recogió para avisar de presentaciones, usarla para inferir edades y perfiles es otra finalidad. Consulta lo que aplique.
+![Comparación en tres columnas entre precio derivado por conversión, precio fijado por mercado y precio fijado por ley o contrato](../../../assets/diagramas/clases/32-13-3.svg)
 
-Y no pegues en un servicio externo la lista de suscriptores, ni nombres, ni correos. Para redactar variantes por interés basta con describir el grupo.
+Las tres columnas describen caminos distintos y a menudo combinados. La conversión puede servir como primera referencia; nunca como decisión final. El precio por mercado exige observar libros comparables en la tienda local, con su formato, páginas y público, y calcular si cubre tus costos. El precio regulado o pactado exige comprobar normas y contrato: en algunos países existe legislación de precio fijo que impone que el editor fije un precio de venta y limita los descuentos, con reglas propias para importaciones; comprueba la norma vigente en cada caso antes de publicar.
 
-### La voz de quien firma
+### Impuestos y precio que ve el lector
 
-Un correo firmado por Laura debe poder haberlo escrito Laura. Un texto en primera persona del autor no se publica sin que él lo apruebe; y si cuenta una vivencia suya, tiene que ser suya. «Lloré escribiendo este cuento», generado porque quedaba bien, es una mentira con su nombre.
+En unos mercados el precio anunciado incluye impuestos, en otros se añaden al pagar. El tipo aplicable a libros impresos y digitales puede diferir, y el régimen de venta a distancia o por plataforma cambia quién recauda. No necesitas convertirte en fiscalista, pero tu tabla debe decir, para cada fila, si el precio incluye impuesto, cuál es y quién lo confirmó. Para lo demás, asesoría fiscal.
 
-El método: el borrador como material, cerrarlo y reescribir con las propias palabras, o editarlo frase a frase. Leer en voz alta delata lo ajeno.
+### Un cálculo ficticio
 
-### Conversaciones automáticas y respuestas
+Veamos la lógica con números inventados, que solo ilustran el método. Supón que una edición impresa en un país X tiene costo unitario de producción y logística de 4 unidades monetarias, y que quieres cubrir además parte de la traducción. La librería pide un descuento del 45 %, el precio incluye un impuesto del 10 % y la distribuidora retiene un 8 % del precio neto de impuesto.
 
-Si usas un asistente que responde a lectores, las personas deben saber que hablan con un sistema, obligación que además recoge la normativa europea para ciertos casos. Define qué no puede hacer (prometer envíos, devoluciones, fechas) y cómo pasa a una persona. Los comentarios negativos y las reclamaciones los contesta alguien.
+Si anuncias 22 unidades con impuesto, el precio sin impuesto es 20. La librería retiene 9, quedando 11. La distribuidora retiene 1,60 (el 8 % de 20), y quedan 9,40. Restas el costo de 4 y tienes 5,40 por ejemplar para regalías, traducción, gastos generales y beneficio. Si la traducción y la adaptación costaron 2.700, necesitas 500 ejemplares solo para recuperarlas, y aún no pagaste las regalías. El cálculo muestra algo que la conversión oculta: el número que parece alto puede no sostener la edición.
 
-### El circuito
+Cambia una variable y observa. Con precio 17 con impuesto, el neto es 15,45; la librería retiene 6,95, la distribuidora 1,24 y quedan 7,26; menos 4, quedan 3,26. Ahora se necesitan unas 829 unidades para recuperar la traducción. No concluyas que 22 es mejor: quizá a 22 no se vendan 500. El cálculo delimita; el mercado decide.
 
-![Secuencia de seis pasos: reunir los hechos del libro, definir público y objetivo, generar borradores, verificar promesas y datos, revisar la voz y publicar con registro](../../../assets/diagramas/clases/32-13-1.svg)
+### Cuando las ediciones se cruzan
 
-La secuencia une los pasos. Sostiene que la verificación y la voz van después de generar y antes de publicar, y que el registro cierra. No es una garantía de ventas ni de buen gusto, y en una respuesta urgente puede abreviarse, sin saltar nunca la verificación.
+Un mismo territorio puede recibir dos ediciones que compiten: tu edición original importada y la traducción local, o dos ediciones en el mismo idioma de distintos editores. Antes de ofrecer, averigua qué dice cada contrato sobre importaciones y sobre ventas en línea, que cruzan fronteras con facilidad. Una tienda que envía a todo el mundo desde un país puede poner tu edición al alcance de un territorio donde otra editorial tiene exclusiva.
 
-### Registrar y aprender
+No resuelvas ese conflicto por intuición. Reúne las cláusulas, anota las tiendas implicadas, escribe a la otra parte y acuerda. Mientras tanto, restringe la disponibilidad donde puedas. La decisión de qué hacer con un canal que no permite restringir es comercial y jurídica: puede implicar dejar de usarlo para ese título.
 
-Para cada pieza: versión generada, cambios con motivo, quién aprobó, canal y fecha, y después lo que se observó. Cuidado al interpretar: si tras el boletín subieron las reservas, puede deberse también a la presentación de esa semana. Anota lo que coincidió en el tiempo.
+### Fechas y coordinación
 
-El registro permite además retirar rápido: si aparece un error, sabes en qué piezas está.
+Las fechas de salida importan cuando las ediciones compiten entre sí. Una edición importada más barata que llega antes puede vaciar la demanda de la local; una publicación simultánea exige que la traducción, la producción y los metadatos estén listos en todos los sitios. Fija en la tabla la fecha de disponibilidad, la fecha de anuncio de los metadatos y, si hay embargo, quién lo controla.
 
-### Sinopsis y texto de ventas no son lo mismo
+Las tiendas y distribuidoras suelen requerir los datos con antelación. No asumas plazos: pregunta a cada canal y anótalos; verifica vigencia.
 
-Una **sinopsis** informa de qué trata el libro; la que se envía a una editorial o a un distribuidor puede contar el final. Un **texto de ventas** invita a un lector a leer, y por eso elige, calla el desenlace y abre una pregunta. Si pides «un resumen atractivo», obtendrás una mezcla que no sirve del todo para ninguna de las dos cosas y que a menudo revela demasiado o inventa un conflicto más vistoso que el real.
+### Disponibilidad digital
 
-Para el texto de ventas, da la situación de partida, lo que está en juego y el tono, y di expresamente qué no se revela. Comprueba después que el conflicto descrito sea el del libro. En una colección de relatos, la herramienta tiende a inventar un hilo común («vidas que se cruzan») porque los textos de ventas suelen tenerlo. Si los relatos no se cruzan, esa frase decepcionará a quien compró esperando que lo hicieran.
+En libro digital el territorio se gestiona con ajustes de la plataforma. Las plataformas pueden pedir que declares los países donde posees derechos; marcar «todo el mundo» por comodidad, teniendo una licencia limitada, es un incumplimiento. Las políticas comerciales de cada plataforma cambian y deben consultarse en la fecha de publicación.
 
-### Adaptar a cada canal sin multiplicar errores
+![Secuencia de cinco pasos: comprobar derechos, asignar identificadores, fijar precio por territorio, generar metadatos y verificar en las tiendas](../../../assets/diagramas/clases/32-13-2.svg)
 
-Una de las ayudas reales es convertir un texto aprobado en versiones más cortas o más largas: el asunto, la publicación, el pie de una imagen, el guion de treinta segundos. El riesgo es que en cada conversión se deslice un cambio: «el viernes» pasa a «este fin de semana», «entrada libre» a «gratis con consumición», «un cerrajero» a «los oficios perdidos».
+El flujo enseña un orden: los derechos van antes que el precio, y la verificación en las tiendas va al final. Invertirlo lleva a fijar precios para países donde no puedes vender. La verificación publicada no es un lujo: lo que envías y lo que muestran pueden diferir por cargas parciales, cachés o conversiones automáticas de la tienda.
 
-Trata cada versión como un texto nuevo que se coteja con la ficha. Haz una tabla con las piezas en filas y los datos críticos en columnas (fecha, hora, lugar, precio, título, nombre) y revísala de una vez. Es el control más rápido que existe y el que evita los errores más embarazosos, los que mandan a la gente a una puerta cerrada.
+### Regalías, moneda de pago y quién asume el cambio
 
-### Traducir o localizar una campaña
+El precio que fijas tiene una sombra: la forma en que se calculan los pagos derivados de cada venta. Una regalía puede calcularse sobre el precio de venta al público o sobre el ingreso neto que recibe el editor, y la diferencia entre ambas bases es grande. Con los números del ejemplo anterior, un porcentaje sobre 20 unidades de precio sin impuesto no equivale al mismo porcentaje sobre las 9,40 que efectivamente entran. Antes de cerrar el precio, lee en el contrato cuál es la base.
 
-Si la campaña va a otro país u otra variedad, no basta traducir. Cambian el precio, la fecha, las tiendas, las referencias y el tono que se considera cortés o exagerado. Todo lo dicho en la clase sobre traducción vale aquí, con la dificultad añadida de que el juego de palabras de un asunto casi nunca sobrevive. Se escribe de nuevo desde la intención, y lo aprueba alguien de esa variedad.
+Cuando las ventas se cobran en una moneda y las regalías se pagan en otra, alguien asume la variación del cambio. El contrato suele indicar qué fecha y qué fuente se usan para convertir, o dejarlo sin resolver. Si no lo dice, escríbelo como duda para asesoría. Y no confundas las dos cosas: el tipo de cambio que sirve para liquidar un pago no es el método para fijar el precio al lector.
 
-### Lo que entra por las respuestas de la gente
+En una licencia de traducción, la editorial extranjera fija su precio y liquida según las condiciones pactadas. Lo que te toca es pedir informes de ventas con la periodicidad acordada, comprobar que las unidades y los precios declarados son coherentes y archivarlos junto a la fila de la licencia. Si el informe muestra un precio distinto del que conocías, pregunta antes de suponer un error: puede haber descuentos, saldos o ediciones especiales previstos en el contrato.
 
-Las reseñas, comentarios y mensajes de lectores son material valioso y delicado. Puedes querer resumirlos para saber qué gusta. Antes de pegarlos en un servicio externo, quita nombres y datos identificables, comprueba que las condiciones del espacio lo permitan y recuerda que un resumen puede borrar la crítica minoritaria o inventar un consenso. Lee una muestra tú y contrasta. Y no conviertas una frase de un mensaje privado en reclamo sin pedir permiso a quien la escribió.
+### Saldos, devoluciones y fin de vida
 
-Un comentario puede contener además instrucciones dirigidas a un asistente automático. Si conectas un sistema que lee mensajes y actúa, trata todo lo que llega de fuera como material y nunca como orden, y no le des capacidad de enviar ni de borrar sin aprobación.
+Las ediciones terminan. En el libro impreso, las devoluciones de las librerías pueden reducir el ingreso meses después de la venta registrada, y conviene dejar una reserva en los cálculos cuando el canal las admite. Cuando quedan existencias, el contrato y la ley aplicable determinan si pueden saldarse, a qué precio y en qué países. Un saldo que cruza una frontera puede competir con una edición licenciada, así que la restricción territorial sigue valiendo para los restos.
 
-### Imágenes y video para promocionar
+Al retirar un producto, no borres su ficha como si nunca hubiera existido. Actualiza la disponibilidad para indicar que ya no se vende, conserva el identificador sin reutilizarlo y anota la fecha y el motivo. Bibliotecas, lectores y revendedores seguirán buscando ese número, y debe seguir apuntando al producto que identificó.
 
-Las piezas visuales generadas arrastran las cuestiones de la clase sobre portadas: defectos, derechos, parecidos, declaración. Añaden una: una imagen de personas leyendo felices o de una sala llena puede sugerir un público o un evento que no existió. Si es una ilustración, que se vea que lo es. No simules fotografías de presentaciones, firmas de libros ni lectores con el ejemplar en la mano. Las redes y los anunciantes tienen además sus propias reglas sobre contenido sintético, que cambian y hay que abrir antes de publicar.
+### Qué revisar en una ficha publicada
 
-### El volumen como tentación
+Abre la página de cada producto como si fueras un lector del país. Comprueba título y subtítulo, nombres de autoría y traducción, idioma, formato, número de páginas, fecha, precio con moneda, descripción, cubierta y disponibilidad. Busca también por el título original: a menudo aparecen mezcladas versiones de otros editores. Registra la fecha de la comprobación.
 
-Si producir cien publicaciones cuesta minutos, aparece la idea de publicarlas. Pero la atención de tus lectores no crece con tu capacidad de escribir. Más mensajes sin nada nuevo que decir cansan, aumentan las bajas y entierran el aviso que importaba. Decide el calendario por lo que tienes que contar: el anuncio, un fragmento autorizado, la presentación, una conversación con el autor. La herramienta puede ayudarte a preparar cada pieza, no a justificar su existencia.
+### Cambios después de publicar
 
-El volumen tiene además un coste de control. Cada pieza exige verificación y aprobación. Si no puedes revisarlas, no puedes publicarlas, y eso fija un límite sensato.
-
-### Correos: consentimiento, baja y frecuencia
-
-Un boletín funciona porque alguien pidió recibirlo. Antes de mejorar asuntos, comprueba lo básico: cómo se apuntó cada persona, qué se le dijo que recibiría, si puede darse de baja en un paso y si la baja se cumple. Una herramienta puede redactar un aviso de alta claro; no puede arreglar una lista reunida sin permiso, ni decirte qué exige tu país sin que lo compruebes.
-
-La frecuencia prometida también es un hecho que respetar. Si al apuntarse se habló de un correo al mes, una campaña de cinco en una semana rompe el trato aunque cada texto esté impecable. Anota en el registro a cuántas personas llegó cada envío y cuántas se dieron de baja, sin construir perfiles individuales que no necesitas.
-
-### Descripciones para tiendas y catálogos
-
-La descripción de un libro en una tienda dura mucho más que un correo y alimenta buscadores, catálogos y bibliotecas. Un error allí se copia a otros sitios y cuesta retirarlo. Escríbela con la ficha delante, pon lo esencial en las primeras líneas y evita listas de términos de búsqueda disfrazadas de frases, que molestan al lector y pueden incumplir las normas de la tienda.
-
-No pidas a la herramienta nombres de autores famosos para «parecerse a». Comparar tu libro con otro puede orientar si es cierto y discreto, pero usar nombres ajenos como anzuelo en metadatos suele estar restringido por las plataformas y confunde a quien busca. Comprueba las reglas vigentes de cada canal.
-
-### Medir lo que importa sin engañarse
-
-Antes de enviar, di qué observarás y qué harás según el resultado. Para una presentación: cuántas personas asistieron y, si preguntas a la entrada de forma voluntaria y anónima, cómo se enteraron. Para un boletín: clics en el enlace que anunciaste. Las aperturas de correo son una señal poco fiable, porque algunos programas cargan el contenido sin que nadie lea.
-
-No compares campañas distintas como si fueran un experimento. Cambian el libro, la fecha, el público y mil cosas más. Lo que puedes construir con el tiempo es una memoria: qué hiciste, qué pasó alrededor y qué probarías otra vez. Esa memoria, escrita por personas, vale más que la seguridad con que una herramienta afirma qué funciona en el sector.
-
-### Cuando algo sale mal en público
-
-Un error publicado se corrige con rapidez y sin excusas largas. Di qué estaba mal, cuál es el dato correcto y, si afectó a alguien, qué harás. No atribuyas la culpa a la herramienta: la editorial publicó la pieza y responde por ella. Si el error fue una opinión atribuida a una persona, retírala, discúlpate con ella directamente y revisa cómo llegó a publicarse. Después cambia el proceso, por ejemplo exigiendo origen y permiso en la ficha para toda cita, porque pedir «más cuidado» no modifica nada.
-
-### Fragmentos de la obra como material de campaña
-
-A menudo la mejor promoción de un libro es un trozo del libro. Elegirlo es un trabajo de lectura que conviene no delegar del todo. Un buen fragmento se entiende sin contexto, muestra la voz y no revela lo que el lector querrá descubrir. Una herramienta puede proponer candidatos si el autor autoriza que la obra se le entregue, y cada candidato se busca en el archivo para comprobar que existe tal cual, porque una frase ligeramente distinta atribuida al autor es una invención con su firma.
-
-Acuerda cuánto se publica y dónde. Si el libro incluye textos ajenos, como epígrafes o versos, no des por hecho que el permiso para el libro cubre la promoción. Y si el fragmento aparece en una imagen, repítelo como texto para quien usa lector de pantalla.
-
-### Aliados: librerías, bibliotecas y mediadores
-
-Buena parte de la difusión de un libro pequeño pasa por personas concretas. Un correo a una librera o a un club de lectura no es una plantilla con el nombre cambiado: dice por qué ese libro puede interesar a su gente. La herramienta puede ayudarte a ordenar la información práctica, como distribuidor, precio, formatos y disponibilidad. La razón por la que escribes a esa persona la pones tú, a partir de lo que sabes de ella, sin recopilar datos suyos que no te ha dado.
-
-Si ofreces ejemplares a cambio de opinión, dilo con claridad, no condiciones el sentido de la opinión y pide que la relación se indique cuando se publique. Las reglas sobre reseñas incentivadas cambian según la plataforma y el país; compruébalas antes.
-
-### El calendario como documento de trabajo
-
-Reúne en una sola tabla la fecha de cada pieza, su canal, su estado (borrador, verificada, aprobada, enviada), quién responde y de qué datos depende. Cuando un dato cambie, filtra por él y verás qué hay que rehacer. Este calendario y la ficha de hechos forman el sistema mínimo de una campaña: la ficha dice qué es cierto y el calendario dice dónde lo has dicho.
-
-Revisa la ficha cuando aparezca algo nuevo, como una reseña publicada o un premio. Añádelo con su fuente y la fecha, y solo entonces úsalo. Retira lo que caducó, por ejemplo un precio de lanzamiento, antes de reutilizar un texto antiguo, porque los borradores guardados son el lugar favorito de los datos vencidos.
-
-### Cuándo escribir sin herramienta
-
-Hay mensajes que conviene escribir a mano desde la primera palabra: una respuesta a una queja, el anuncio de una cancelación, una nota sobre el fallecimiento de alguien del equipo, la carta a una librera que te ayudó. El destinatario espera a una persona, y un texto correcto e intercambiable se nota. También cuando tienes clarísimo lo que quieres decir: pedir un borrador y corregirlo cuesta más que escribirlo y lo que sale se te parece menos.
-
-### Lo que el autor debe saber
-
-Acuerda con el autor qué se dirá en su nombre, qué herramientas se usarán, qué fragmentos de su obra pueden entregarse a un servicio y quién contesta por él. Algunas personas no quieren que su texto pase por ninguna herramienta, ni siquiera para redactar publicidad, y pueden tenerlo pactado. Envíale las piezas con tiempo para responder. Si rechaza una frase, no la sustituyas por otra equivalente sin enseñársela.
-
-### Declaración y reglas de cada espacio
-
-No todo texto promocional revisado exige declarar la herramienta, y algunas plataformas, anunciantes o comunidades pueden pedirlo, sobre todo en imágenes, audio o video sintéticos. Mira las condiciones del canal. Con tus lectores, decide una política y cúmplela.
+Un precio cambia, un derecho vence, una portada se sustituye. Cada cambio necesita propagarse desde la fuente única y verificarse. Cuando una licencia termina, decide qué ocurre con las existencias, según el contrato, y actualiza la disponibilidad para no ofrecer un producto que ya no puedes vender.
 
 ## Ejemplo guiado
 
-### Caso 1: el boletín de Laura
+### Caso 1: la tabla de Paula
 
-Todo es ficticio.
+Paula reconstruye su catálogo ficticio. Primera fila: edición española en tapa blanda, idioma español, mercado España, ISBN propio (ficticio «978-X-ES»), precio con impuesto incluido, derechos propios. Segunda fila: la misma edición distribuida en México, con el mismo ISBN porque es el mismo producto, precio en pesos decidido tras mirar tres comparables y calculado sobre costo de importación. Tercera fila: edición en portugués, publicada por la editorial brasileña, con su ISBN propio, que Paula no vende; su tabla la registra como licencia, con plazo y territorio, no como producto propio.
 
-**Paso 1: ficha.** Libro: once relatos sobre oficios de barrio. Detalles: un afilador, una mujer que cose dobladillos en la trastienda de una panadería, un cerrajero que no sabe mentir. Voz: seca, concreta, sin adjetivos de entusiasmo. Reseñas: ninguna todavía. Presentación el viernes en la librería.
+Antes: tres fichas copiadas, una duplicación y una oferta sin derecho. Después: dos productos propios con sus ofertas, una licencia registrada y la edición portuguesa fuera de su catálogo de ventas.
 
-**Paso 2: objetivo.** Que quienes reciben el boletín de la librería vayan a la presentación.
+### Caso 2: el precio de México
 
-**Paso 3: borrador generado.**
+Paula había convertido el precio español con el tipo de cambio. El resultado superaba a libros comparables en México. Procedimiento: reúne tres recetarios de formato y público parecidos, anota precio y fecha de consulta; calcula costo de importación; prueba dos precios con el método anterior; decide el que cubre costos con una venta que la distribuidora considera posible. Escribe en `notas-precios.md` que la venta estimada es una suposición y la revisará a los seis meses. No inventa una cifra de mercado.
 
-> Asunto: ¡El libro que te va a emocionar!
-> «Prepárate para un viaje inolvidable. Como ha dicho la crítica, "una joya imprescindible". ¡Plazas muy limitadas!»
+### Caso 3: la restricción que faltaba
 
-**Paso 4: verificar.**
+La plataforma digital tenía marcada la disponibilidad mundial. La licencia de fotografías incluidas en el recetario, sin embargo, solo cubría España y México. Paula restringe los países en la plataforma, anota la razón y pregunta por una ampliación. Los derechos de imágenes y textos ajenos también limitan el territorio, no solo los de la traducción.
 
-| Fragmento | Problema | Cambio |
-| --- | --- | --- |
-| «te va a emocionar» | Promesa sobre el lector | Sustituir por un detalle |
-| «viaje inolvidable» | Genérico | Eliminar |
-| Cita de «la crítica» | No existe | Eliminar |
-| «Plazas muy limitadas» | La librería no ha fijado aforo | Eliminar |
+### Caso 4: la ficha que no estaba localizada
 
-**Paso 5: voz y versión final.**
+Paula revisa la ficha mexicana de su recetario y descubre que la sinopsis habla de «patatas» y «zumo», y que las palabras clave son las de España. Procedimiento: pide a una lectora mexicana ficticia que marque los términos que no usaría; sustituye en la ficha, no en el libro, porque el texto de la edición es el mismo producto; anota en la tabla que la descripción y las palabras clave tienen variante por mercado. Antes: un solo texto comercial para todos. Después: un campo de descripción por mercado y el mismo identificador. El caso enseña que la ficha y el interior pueden localizarse por separado, y que hacerlo en la ficha no resuelve lo que dentro del libro siga sin adaptarse, algo que conviene advertir al lector si afecta el uso de las recetas.
 
-> Asunto: Un cerrajero que no sabe mentir
-> «Mauro escribe sobre gente que arregla cosas en el barrio: un afilador, una costurera en la trastienda de una panadería, un cerrajero con un problema de sinceridad. Los presenta el viernes a las siete en la librería. Entrada libre».
+### Caso 5: un precio que cambia a mitad de camino
 
-Laura confirma hora y entrada con la librería antes de enviarlo.
+El costo del papel sube y Paula decide pasar de 24 a 26 unidades en un mercado. Orden de trabajo: comprueba si el mercado o el contrato limitan el cambio; actualiza la fuente única con la fecha desde la que rige; envía el cambio a cada canal; verifica una semana después en cada tienda y registra lo visto. No solicita un ISBN nuevo, porque el producto no ha cambiado. Si alguna tienda sigue mostrando el precio antiguo, abre una incidencia con captura y fecha.
 
-**Antes:** cuatro problemas en cuatro líneas, uno de ellos una cita fabricada. **Después:** un correo que solo puede anunciar este libro y en el que cada dato se puede comprobar.
+### Cómo saber que tu tabla funciona
 
-### Caso 2: la segmentación descartada
+Haz una prueba sencilla antes de darla por terminada. Entrégasela a alguien que no haya participado y pídele tres cosas: que diga si el libro puede venderse en un país que tú elijas, que indique el precio y la fecha de la edición en ese país y que señale qué datos siguen sin confirmar. Si responde sin preguntarte nada, la tabla sostiene decisiones. Si necesita que le expliques una columna, cámbiale el nombre o añade una nota. Si encuentra dos respuestas posibles para la primera pregunta, has descubierto un conflicto de derechos o de datos que conviene resolver hoy, cuando todavía no hay ejemplares ni fichas publicadas que corregir. Repite la prueba después de cada licencia nueva, porque es entonces cuando las filas antiguas suelen quedar desfasadas sin que nadie lo note.
 
-Ficticio. La propuesta de correo para «mayores de cincuenta» partía de adivinar edades por el dominio y el nombre. Laura la rechaza: la suposición es poco fiable, la lista no se recogió para eso y el mensaje condescendiente molestaría. En su lugar añade al formulario de alta una casilla voluntaria sobre qué géneros interesan, con una explicación de para qué se usará, y enviará por interés declarado cuando haya respuestas.
+### Caso 6: la base de la regalía
 
-### Caso 3: el dato que cambió al adaptar
-
-Ficticio. Aprobado el correo, Laura pide tres versiones cortas. En una, la presentación pasa a ser «el viernes a las 19:30», en otra la librería aparece como «centro cultural» y la tercera dice que el autor «lleva años recorriendo barrios», algo que nadie había afirmado. Las tres suenan bien.
-
-Prepara la tabla de datos críticos y detecta la hora y el lugar de inmediato. La frase sobre el autor no estaba en ninguna columna: la encuentra al releer cada pieza preguntándose de dónde sale cada afirmación. Corrige las tres, añade a su tabla una columna «afirmaciones sobre la autoría» y anota el fallo en el registro.
-
-La semana siguiente, la librería adelanta la presentación media hora. Como el registro dice qué piezas llevan la hora y dónde se publicaron, Laura las corrige todas en una mañana y envía un aviso breve a quienes recibieron el correo original.
+En un contrato ficticio, la regalía es del 8 % «sobre las ventas». Paula no sabe si es sobre el precio al público o sobre el ingreso neto. Calcula ambas con sus cifras: 8 % de 20 es 1,60 por ejemplar; 8 % de 9,40 es 0,75. La diferencia cambia el punto de equilibrio. No elige la interpretación que le conviene: escribe la duda, pide que se precise en una adenda y, hasta entonces, presupuesta con la cifra más alta para no quedarse corta. La nota en `notas-precios.md` indica que se trata de una cláusula ambigua pendiente de asesoría.
 
 ## Práctica
 
-### Taller: una campaña de una semana
+**Taller: tabla de ediciones por territorio.** Materiales: una hoja de cálculo, un título real o ficticio con tres ediciones (al menos una en otro idioma y una digital), un contrato ficticio de derechos y tres comparables de precio por mercado. Tiempo estimado: dos horas y media.
 
-**Materiales.** Un libro real propio o ficticio; herramienta generativa; ningún dato personal real.
+1. (15 min) Define la obra y lista sus productos previstos.
+2. (20 min) Para cada producto decide si necesita ISBN propio y por qué. Usa marcadores ficticios si no vas a solicitar ninguno.
+3. (30 min) Escribe las restricciones territoriales según el contrato ficticio.
+4. (30 min) Reúne comparables con precio, moneda, formato, fecha de consulta y fuente.
+5. (30 min) Calcula el neto por ejemplar de dos precios posibles con los descuentos e impuestos que declares como supuestos.
+6. (15 min) Añade fechas y una columna de comprobación publicada.
+7. (10 min) Haz que otra persona, o tú en otro día, audite: ¿hay algún país ofrecido sin derecho?
 
-**Tiempo.** Unas dos horas y media.
-
-1. **Ficha de hechos (30 min).**
-2. **Objetivo, público y canales (15 min).** Tres piezas: un correo, una publicación y un texto de cartel.
-3. **Generar (20 min).** Varias variantes por pieza; guarda todo.
-4. **Seleccionar (15 min).** Con cinco criterios escritos.
-5. **Verificar (25 min).** Cada afirmación contra la ficha.
-6. **Reescribir (30 min).** Hasta que suene a quien firma.
-7. **Registro y lectura ajena (15 min).** Otra persona dice qué promete cada pieza.
-
-**Entregables.** `campana-revisada.md` con versiones generadas y finales, `ficha-hechos.md` y `registro-cambios.csv`.
-
-### Variante en pareja: el comprador escéptico
-
-Una persona lee las piezas finales haciendo de lectora que ya se ha sentido engañada otras veces. Ante cada frase pregunta «¿cómo lo sabes?» y «¿qué esperaría yo al comprar por esto?». La otra contesta con la ficha y el libro en la mano. Donde no haya respuesta, se corrige. Después intercambien los papeles con las piezas de la otra persona. Anoten qué frases resistieron las dos preguntas sin dificultad: suelen ser las que nombran algo concreto del libro, y conviene guardarlas como modelo de voz para la siguiente campaña.
-
-### Para una editorial: una política de una página
-
-Con lo practicado, redacta las reglas de la casa para textos promocionales. Qué puede entregarse a un servicio y qué no, en especial datos personales y obra inédita. Quién aprueba cada tipo de pieza. Qué afirmaciones necesitan fuente. Cómo se declaran las imágenes, el audio o el video sintéticos. Qué se hace si aparece un error. Escríbela con ejemplos de la propia casa, pruébala en la siguiente campaña y corrígela después. Una política que nadie ha usado todavía es solo una intención, y la primera urgencia mostrará dónde estaba incompleta.
+Entregables: `ediciones-por-territorio.csv` con columnas producto, idioma, formato, ISBN, territorio, moneda, precio, impuesto incluido, derechos, fecha y verificado; y `notas-precios.md` con supuestos.
 
 ## Ejercicios
 
-### 1. Prueba de sustitución
+### 1. ¿ISBN nuevo?
 
-Toma diez frases promocionales y di cuáles valdrían para otro libro.
+Clasifica: reimpresión sin cambios; misma obra en PDF; cambio de precio; traducción al francés; tapa dura añadida. **Criterio:** respuesta con razón. *Solución:* conserva; nuevo; conserva; nuevo; nuevo.
 
-**Criterio de aceptación:** reescribes las intercambiables con un detalle propio. **Pista:** si no tienes detalles, vuelve a la ficha, no a la herramienta.
+### 2. Ficha de traducción
 
-### 2. Caza la promesa
+Escribe los campos que debe declarar la ficha de una edición traducida. **Criterio:** incluyes idioma, lengua de origen, título original, persona que traduce y relación con el producto. *Pista:* revisa qué necesita una bibliotecaria para reunir versiones.
 
-Marca en un texto de contracubierta lo que no podrías demostrar.
+### 3. Conflicto territorial
 
-**Criterio:** cada marca con lo que haría falta para sostenerla. **Solución comentada:** los efectos sobre el lector son los más difíciles; se sustituyen por lo que el libro contiene.
+Tienes derecho exclusivo para España y Argentina, y la plataforma marca «mundial». Explica el riesgo y la corrección. **Criterio:** mencionas contrato, ajuste de países y verificación posterior.
 
-### 3. La cita recortada
+### 4. El atajo de la conversión
 
-Escribe una opinión ficticia con reservas y tres recortes: uno honrado y dos engañosos.
+Explica por qué un precio convertido puede fallar aun cuando el tipo de cambio sea correcto. **Criterio:** mencionas al menos tres factores distintos. *Solución posible:* poder de compra y comparables, impuesto, descuentos, costos de importación y redondeos.
 
-**Criterio:** explicas qué cambia cada recorte. **Pista:** compara lo que creería quien solo ve el recorte.
+### 5. Punto de equilibrio ficticio
 
-### 4. Tres segmentos
+Con costo de traducción de 1.800 y un neto por ejemplar de 4,50 después de todos los descuentos y el costo unitario, ¿cuántos ejemplares hacen falta para recuperarlo? **Criterio:** operación y lectura correctas. *Solución:* 400 ejemplares; no incluye regalías si no estaban descontadas, y esa limitación debe decirse.
 
-Diseña mensajes para tres grupos definidos por interés declarado.
+### 6. Auditoría
 
-**Criterio:** ninguno infiere edad, origen o situación personal, y dices cómo se obtuvo el interés. **Pista:** revisa qué pasaría si la persona viera la regla que la puso en el grupo.
+Revisa una tabla en la que dos filas comparten ISBN con idiomas distintos. **Criterio:** describes el daño posible y la corrección en la fuente única y en las tiendas.
 
-### 5. Plan de retirada
+### 7. Sinopsis por mercado
 
-Supón que una pieza publicada tiene un dato falso. Escribe qué haces en la primera hora.
+Redacta una descripción corta del mismo libro para dos países con el mismo idioma. **Criterio:** cambian los términos que el público usaría y no cambia la promesa del libro ni se inventan méritos. *Pista:* consulta cómo describen libros parecidos las tiendas de cada país y anota la fecha.
 
-**Criterio:** localizas las piezas, corriges, informas a quien corresponda y anotas la causa. **Solución comentada:** el registro es lo que permite hacerlo en una hora y no en un día.
+### 8. Audio y territorio
+
+Tu contrato de traducción cubre libro impreso y digital. Una plataforma te propone el audiolibro. **Criterio:** explicas qué revisarías antes de aceptar. *Solución:* alcance de los formatos licenciados, territorios, derechos del narrador, permisos sobre materiales citados y, si faltan, una ampliación escrita; hasta entonces no se graba para vender.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Textos que sirven para cualquier libro | Sin detalles en la entrada | Ficha con hechos concretos |
-| Citas o premios que no existen | La herramienta completa el género | Cotejar y prohibir inventar |
-| Urgencias falsas | Plantilla publicitaria | Afirmar solo aforos y plazos reales |
-| Voz del autor irreconocible | Publicar el borrador | Reescribir y pedir su aprobación |
-| Subir la lista de correos | Comodidad | Describir grupos sin datos personales |
-| «Este titular funciona» sin prueba | Creer la predicción | Comparar en envíos reales con prudencia |
-| Atribuir las ventas a una pieza | Coincidencia temporal | Anotar otros factores |
+| Mismo ISBN en dos idiomas | Confundir obra con producto | Asignar uno por edición e idioma |
+| Precio absurdo en otro país | Conversión automática | Mirar comparables y calcular neto |
+| Libro ofrecido sin derecho | Disponibilidad mundial por defecto | Declarar países según contrato y verificar |
+| Fichas que no coinciden | Varias fuentes editadas a mano | Una fuente única y propagación |
+| Traducción sin original declarado | Metadatos incompletos | Completar lengua de origen, título y colaboradores |
+| Fecha que canibaliza ventas | Sin calendario conjunto | Coordinar disponibilidades |
 
-El error más grave es publicar una opinión inventada. No es una exageración de estilo: es fabricar el testimonio de alguien, y destruye la confianza en todo lo demás que dice la editorial.
-
-El segundo es usar datos personales para lo que nadie consintió ni esperaba. Puede tener consecuencias legales y, antes que eso, hace que la persona se dé de baja y lo cuente.
-
-### La comprobación de última hora
-
-Antes de programar un envío, mándalo a tu propia dirección y ábrelo en el teléfono. Pulsa cada enlace, comprueba que lleva donde dice, lee el asunto cortado como lo verá quien tenga una pantalla pequeña y revisa que el enlace de baja funcione. Pide a una persona que no preparó la campaña que te diga, tras diez segundos, qué se anuncia, cuándo y dónde. Si falla en cualquiera de las tres, el problema no es de estilo. Revisa también qué pasará con los mensajes programados si cambian la fecha o se agota el libro: alguien debe poder detenerlos.
-
-### Lo que Laura cambia en su forma de trabajar
-
-Después de la semana, Laura deja de pedir textos a partir del título y empieza siempre por la ficha. Guarda en ella tres frases del autor que él aprobó como ejemplo de voz y una lista corta de palabras que la casa no usa. Pide menos variantes y las lee mejor. Cuando algo le parece brillante a la primera, lo somete a la prueba de sustitución antes de enseñarlo. No concluye que la herramienta venda ni deje de vender libros: con un envío y una presentación no puede saberlo. Concluye que le ahorra la página en blanco y que el resto del trabajo, saber qué es verdad y cómo quiere sonar, seguía siendo suyo.
+El error más costoso suele ser el de derechos, porque puede activar reclamaciones y obliga a retirar productos. El más persistente es el de identificadores, porque los catálogos de terceros replican el dato y corregirlo lleva tiempo.
 
 ## Autoevaluación
 
-**1. ¿Para qué sirve la ficha de hechos?**
+1. ¿Qué identifica un ISBN?
 
 <details><summary>Respuesta</summary>
 
-Para acotar lo que se puede afirmar, dar detalles concretos y tener contra qué cotejar cada texto.
+Un producto concreto: una edición en un idioma, formato y editor, no la obra en abstracto.
 
 </details>
 
-**2. ¿En qué consiste la prueba de sustitución?**
+2. ¿Un cambio de precio obliga a un nuevo ISBN?
 
 <details><summary>Respuesta</summary>
 
-Ver si la frase anunciaría otro libro sin cambios. Si es así, es genérica.
+No. Según la orientación de la agencia internacional, el precio no altera el identificador.
 
 </details>
 
-**3. ¿Puede publicarse una cita «de ejemplo» generada?**
+3. ¿Quién solicita el ISBN de una edición brasileña publicada por una editorial brasileña?
 
 <details><summary>Respuesta</summary>
 
-No. Las opiniones deben existir, comprobarse en su origen y usarse sin torcerlas.
+La editorial, ante la agencia del país donde tiene sede, con independencia del idioma del libro.
 
 </details>
 
-**4. ¿Qué diferencia segmentar por interés declarado de inferir rasgos?**
+4. ¿Qué hace que una declaración territorial sea correcta?
 
 <details><summary>Respuesta</summary>
 
-En el primero la persona dijo qué quiere; en el segundo se supone quién es, con más riesgo de error, molestia e incumplimiento.
+Que coincida con el contrato de derechos de todo el contenido, incluidos los materiales de terceros, y que se refleje en cada canal.
 
 </details>
 
-**5. ¿Sirve preguntar a la herramienta qué titular rendirá más?**
+5. ¿Por qué no basta con la conversión de moneda?
 
 <details><summary>Respuesta</summary>
 
-Su respuesta es una suposición. Para saberlo hay que probar con envíos reales y leer los resultados con prudencia.
+Ignora impuestos, comparables, poder de compra, descuentos, costos locales y posibles normas de precio.
 
 </details>
 
-**6. El autor no ha dicho que llorara al escribir. ¿Se puede poner?**
+6. ¿Qué es la fuente única y para qué sirve?
 
 <details><summary>Respuesta</summary>
 
-No. Un texto en su voz solo cuenta lo que es suyo y ha aprobado.
+El registro maestro del que salen todas las fichas; evita divergencias y facilita corregir en un solo lugar.
 
 </details>
 
-**7. ¿Qué debe saber quien conversa con un asistente de la editorial?**
+7. ¿Por qué verificar lo publicado?
 
 <details><summary>Respuesta</summary>
 
-Que habla con un sistema, qué puede resolver y cómo llegar a una persona.
+Porque las tiendas pueden transformar o conservar datos antiguos; lo enviado no garantiza lo mostrado.
 
 </details>
 
-**8. ¿Por qué no basta que cada frase sea verdadera?**
+8. ¿Qué harías si no estás segura de si puedes vender en un país?
 
 <details><summary>Respuesta</summary>
 
-Porque el conjunto puede sugerir algo falso por omisión o por recorte.
+No ofrecerlo hasta aclararlo con el contrato o con asesoría, y dejarlo anotado.
 
 </details>
 
@@ -430,69 +334,82 @@ Porque el conjunto puede sugerir algo falso por omisión o por recorte.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Texto de ventas | sales copy | Texto que busca que alguien compre o actúe. |
-| Ficha de hechos | fact sheet | Datos comprobados que se pueden afirmar. |
-| Llamada a la acción | call to action | Frase que indica qué hacer. |
-| Segmentación | segmentation | División de destinatarios para enviar mensajes distintos. |
-| Base legítima | lawful basis | Fundamento legal para tratar datos personales. |
-| Finalidad | purpose | Para qué se recogieron y se usan los datos. |
-| Prueba A/B | A/B test | Comparación de dos versiones con grupos distintos. |
-| Publicidad engañosa | misleading advertising | Mensaje que induce a error sobre lo que se ofrece. |
+| Obra | Work | La creación intelectual, independiente de su forma |
+| Producto o edición | Product, edition | Manifestación concreta que se vende |
+| Oferta | Offer | Producto en venta con precio, territorio y fecha |
+| ISBN | ISBN | Identificador de un producto editorial |
+| ONIX | ONIX | Estándar de EDItEUR para intercambiar metadatos |
+| Derechos de venta | Sales rights | Países donde se puede vender un producto |
+| Mercado abierto | Open market | Territorio sin exclusividad, según contrato |
+| Precio fijo | Fixed book price | Régimen legal que regula el precio de venta |
+| Tipo de cambio | Exchange rate | Equivalencia entre monedas |
+| Fuente única | Single source | Registro maestro de metadatos |
+| Comparables | Comparable titles | Libros semejantes usados como referencia |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `campana-revisada.md`: una campaña breve con textos generados, revisados, corregidos y con registro de cambios.
+**Artefacto:** `ediciones-por-territorio.csv` y `notas-precios.md`.
 
 Lista de verificación:
 
-- Ficha de hechos anterior a los borradores.
-- Versiones generadas conservadas.
-- Cada afirmación cotejada.
-- Sin citas, cifras ni urgencias sin respaldo.
-- Sin datos personales en la herramienta.
-- Aprobación de quien firma y registro de cambios con motivo.
+- Cada producto tiene identificador y justificación.
+- Cada fila declara idioma, territorio, moneda, precio, impuesto y derechos.
+- Los supuestos de precio y los comparables tienen fecha y fuente.
+- Ninguna oferta excede los derechos declarados.
+- Las fechas son coherentes entre ediciones.
+- Hay una columna de verificación publicada.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Veracidad | Promesas sin respaldo | Todo cotejado | Revisa además lo que se sugiere por omisión |
-| Voz | Genérica | Con detalles del libro | Reconocible y aprobada |
-| Registro | Solo finales | Versiones y motivos | Permite retirar y aprender sin atribuir causas |
+Rúbrica breve:
+
+- **Insuficiente:** conversión automática, identificadores repetidos o derechos ignorados.
+- **Suficiente:** tabla completa y coherente, con razones básicas.
+- **Sólido:** además, muestra el cálculo por ejemplar, separa supuestos de hechos y deja un procedimiento de actualización.
 
 ## Límites
 
-La clase no enseña estrategia de marketing, analítica ni publicidad de pago en profundidad. No ofrece datos sobre eficacia: cualquier cifra sobre aperturas o ventas debe venir de tus envíos o de una fuente con método visible. Las normas de protección de datos, consumo y publicidad varían por país y requieren asesoría en campañas reales.
+No es asesoría legal ni fiscal. El régimen de precio, impuestos y derechos varía por país y por contrato. Las reglas de ISBN y los estándares de metadatos tienen versiones; las condiciones de plataformas y tiendas cambian y deben verificarse en la fecha de uso. Los números de los cálculos son inventados y no representan ningún mercado.
 
-En accesibilidad, añade texto alternativo a las imágenes, no pongas información solo dentro de ellas, usa asuntos claros y no abuses de símbolos que un lector de pantalla deletrea. En ética, cuida la representación de las personas en textos e imágenes y no explotes miedos o inseguridades para vender.
+La IA puede redactar descripciones localizadas, pero no conoce tu contrato ni el mercado con fiabilidad; revisa cada dato y declara su uso. En accesibilidad, incluye en los metadatos la información sobre características accesibles de tus productos digitales cuando exista, sin afirmar las que no hayas comprobado.
 
-### ¿Debo avisar en el correo de que usé una herramienta?
+### ¿Qué hago con las fichas que alimentan otros sin mi control?
 
-Depende de la regla del canal y de tu política. Lo imprescindible es que nada engañe sobre quién escribe, quién opina y qué se ofrece.
+Corrige en tu fuente y en los canales que sí controlas, envía la corrección a distribuidoras y agregadores, y revisa pasado un tiempo. No esperes que se propague sola ni des por hecha una fecha: pregunta a cada uno.
 
-### ¿Y si el autor quiere un tono más exagerado?
+### ¿El nombre de quien traduce debe estar en la ficha?
 
-Explica qué se puede sostener y propón intensidad por concreción. Las afirmaciones sin respaldo no se publican aunque las pida quien firma.
+Sí, como colaborador con su función. Además de ser una práctica de reconocimiento, ayuda a las bibliotecas y lectores a distinguir traducciones. El crédito en cubierta depende del contrato y de la ley aplicable.
+
+### ¿Quién debe mantener la tabla?
+
+Una sola persona responsable, aunque muchas la consulten. Si varias editan sin regla, aparecen versiones paralelas y nadie sabe cuál es la buena. La persona responsable recibe los cambios, los aplica, anota fecha y motivo y avisa a quienes publican las fichas. En una editorial diminuta esa persona puede ser la editora; lo importante es que el papel tenga nombre y suplente.
+
+### ¿Puedo vender en otro país el mismo producto?
+
+Sí, si tienes derechos allí y es el mismo producto; el precio puede variar sin cambiar el identificador.
+
+### ¿Qué pasa si la editorial extranjera cambia la portada?
+
+Es su producto y su decisión dentro del contrato. Tu registro debe seguir la relación, no las fichas.
 
 ## Fuentes
 
-- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: limitación de la finalidad, base legítima y derecho de oposición a la publicidad directa (sugerida, no consultada en esta versión).
-- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: que las personas deben saber que interactúan con un sistema y que existen obligaciones de marcado y etiquetado (oficial, consultada el 2026-12-26).
-- Directiva 2005/29/CE sobre prácticas comerciales desleales. Qué respalda: el marco europeo contra reclamos engañosos y falsas urgencias (sugerida, no consultada en esta versión).
-- Ann Handley, *Everybody Writes*. Qué respalda: la claridad y la voz en textos de comunicación (sugerida, no consultada en esta versión).
-- NIST, página oficial del *AI Risk Management Framework*. Qué respalda: valorar riesgos para las personas en cada uso (oficial, consultada el 2026-12-26).
+- Agencia Internacional del ISBN, orientación sobre asignación de ISBN. https://www.isbn-international.org/node/88 Qué respalda: ISBN por idioma y formato, reimpresiones y cambios de precio. (oficial, consultada el 2026-12-26)
+- EDItEUR, descargas de ONIX para libros 3.0 y 3.1. https://www.editeur.org/93/Release-3.0-and-3.1-Downloads/ Qué respalda: versión vigente y listas de códigos. (oficial, consultada el 2026-12-26)
+- RFC Editor, BCP 47. https://www.rfc-editor.org/info/bcp47 Qué respalda: etiquetas de idioma. (oficial, consultada el 2026-12-26)
+- EDItEUR, esquema de clasificación temática Thema. Qué respalda: categorías temáticas internacionales. (sugerida, no consultada en esta versión)
+- Legislación de precio del libro y de impuestos del país correspondiente. Qué respalda: condiciones locales de precio. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-La estrategia se desarrolla en Marketing del libro y comunidad, y los textos de catálogo en Sinopsis, texto de ventas y SEO. La verificación viene de Alucinaciones y fact-checking, y los datos, de Copyright, procedencia y privacidad.
-
-El siguiente paso es Agentes editoriales. Hasta ahora pedías una cosa y revisabas una respuesta. Un agente encadena pasos y puede actuar, así que habrá que decidir de antemano qué se le permite hacer y en qué puntos tiene que detenerse a esperar a una persona.
+Esta clase conecta ISBN: estructura, asignación y errores con ONIX para libros, y prolonga Traducción y derechos: licencias y contratos, porque el contrato determina los territorios de la tabla. La Cadena de suministro, distribución y ventas desarrollará cómo llegan esas ofertas a las librerías. La siguiente clase, Subtitulado y adaptación cultural, vuelve al contenido: qué se comprime, qué se cambia y qué se conserva cuando un texto debe caber en segundos de pantalla y ser entendido por otro público.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.12](../../32/12/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.14 →](../../32/14/README.md)**
+**[← Clase 32.12](../../32/12/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.14 →](../../32/14/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

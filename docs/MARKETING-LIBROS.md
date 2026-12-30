@@ -71,17 +71,17 @@ Publicar no es lo mismo que ser encontrado. Cada año aparecen más títulos de 
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 40 · Marketing del libro y comunidad](../partes/40-marketing-del-libro-y-comunidad.md).
+- [Parte 41 · Marketing del libro y comunidad](../partes/41-marketing-del-libro-y-comunidad.md).
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md).
 - Clases recomendadas:
-  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
-  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
-  - [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
-  - [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
-  - [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
-  - [40.19 · Marketing de fondo y largo plazo](../classes/40/19/README.md)
-  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
-  - [40.26 · Proyecto: plan de marketing de lanzamiento](../classes/40/26/README.md)
+  - [41.02 · Público objetivo y posicionamiento](../classes/41/02/README.md)
+  - [41.04 · Sinopsis, solapas y textos de venta](../classes/41/04/README.md)
+  - [41.05 · Dossier de prensa y nota de prensa](../classes/41/05/README.md)
+  - [41.07 · Lanzamiento: calendario y plan](../classes/41/07/README.md)
+  - [41.15 · Reseñas y prelectores (ARC)](../classes/41/15/README.md)
+  - [41.19 · Marketing de fondo y largo plazo](../classes/41/19/README.md)
+  - [41.24 · Ética del marketing: reseñas falsas y manipulación](../classes/41/24/README.md)
+  - [41.26 · Proyecto: plan de marketing de lanzamiento](../classes/41/26/README.md)
 
 ## 👥 Roles relacionados
 

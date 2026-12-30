@@ -91,13 +91,13 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 ### Etapa 5 · Escribir para el oído
 
-**Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) y [Parte 18](../partes/18-oratoria-y-entrevista.md)
+**Partes:** [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md) y [Parte 18](../partes/18-oratoria-y-entrevista.md)
 
-- [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md)
-- [35.04 · Narración: voz, interpretación y ritmo](../classes/35/04/README.md)
-- [35.06 · Guion de grabación y preparación del texto](../classes/35/06/README.md)
-- [35.11 · Podcast narrativo y ficción sonora](../classes/35/11/README.md)
-- [35.16 · Accesibilidad en audio](../classes/35/16/README.md)
+- [36.03 · Adaptar un texto para el oído](../classes/36/03/README.md)
+- [36.04 · Narración: voz, interpretación y ritmo](../classes/36/04/README.md)
+- [36.06 · Guion de grabación y preparación del texto](../classes/36/06/README.md)
+- [36.11 · Podcast narrativo y ficción sonora](../classes/36/11/README.md)
+- [36.16 · Accesibilidad en audio](../classes/36/16/README.md)
 - [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md)
 
 **Evidencia al cerrar la etapa:** guion de audio de diez minutos y entrevista publicada con dossier.
@@ -152,7 +152,7 @@ Más perfiles en el [índice de roles](../roles/README.md).
 - [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
 - [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
 - [Parte 11 · Periodismo](../partes/11-periodismo.md) · clases 11.01–11.22
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 35.01–35.18
+- [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md) · clases 36.01–36.18
 <!-- partes:fin -->
 
 ---

@@ -89,12 +89,12 @@ Variantes: agente independiente, agencia boutique con pocos autores, agencia gra
   - [22.06 · Contratos: cláusulas clave](../classes/22/06/README.md)
   - [22.07 · Derechos y licencias subsidiarias](../classes/22/07/README.md)
   - [22.10 · Anticipos y flujo de caja](../classes/22/10/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
-  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
-  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
-  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
+- **[Parte 37 · Propiedad intelectual y derechos](../classes/37/01/README.md)**
+  - [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+  - [37.06 · Contrato de edición: cláusulas](../classes/37/06/README.md)
+  - [37.07 · Cesión, licencia y reversión de derechos](../classes/37/07/README.md)
+  - [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+  - [37.21 · Contratos modelo y negociación](../classes/37/21/README.md)
 - **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
   - [21.05 · Editor de adquisiciones y comité de lectura](../classes/21/05/README.md)
   - [21.10 · Agente literario](../classes/21/10/README.md)

@@ -1,407 +1,396 @@
 <div align="center">
 
-# 📗 Clase 30.12 — Depósito legal y bibliotecas nacionales
+# 📗 Clase 30.12 — Indexación y visibilidad de revistas
 
-**Bloque 30 · Bibliotecología, catalogación y preservación · clase 12 de 24**
+**Bloque 30 · Revistas y publicaciones seriadas · clase 12 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 30.11](../../30/11/README.md) · [📘 Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.13 →](../../30/13/README.md)**
+**[← Clase 30.11](../../30/11/README.md) · [📘 Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.13 →](../../30/13/README.md)**
 
-[⏮ Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [Bloque 31 ⏭](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+[⏮ Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [Bloque 31 ⏭](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
 
 ## Antes de empezar
 
-En Tipos de bibliotecas y repositorios apareció la biblioteca nacional como la institución que guarda la memoria de lo publicado. En Bibliotecas digitales y repositorios viste un depósito voluntario o institucional, decidido por quien organiza la colección. Ahora toca un depósito distinto: el que una norma puede exigir a quien publica. También conviene recordar, del bloque de metadatos, la clase Metadatos para bibliotecas, y del bloque de revistas, Revistas y publicaciones seriadas, porque las series y los periódicos suelen tener reglas propias.
+Ya tienes línea, periodicidad, flujo, producción, diseño y presupuesto. Una revista puede hacerlo todo bien y seguir siendo invisible si nadie la encuentra. La indexación y la visibilidad son el trabajo de describir y registrar la publicación para que aparezca donde se busca y se cite correctamente.
 
-Esta clase requiere una precaución que repetiremos: **las obligaciones de depósito dependen de la ley de cada país, cambian y esta clase no es asesoría legal**. Lo que aprenderás es el mecanismo, las preguntas que hay que hacer y el modo de encontrar la respuesta vigente en la fuente oficial.
+Conoces ya el ISSN, el DOI y el ORCID, y los criterios de las revistas académicas. Aquí aplicas eso a una revista concreta, sabiendo que no toda publicación necesita o puede entrar en todos los índices.
 
-Necesitas identificar el país donde se publica la obra que te interesa y acceso a la web de su biblioteca nacional y a la base oficial de legislación. El caso conductor es ficticio: Ignacia Rojas acaba de publicar, con su pequeña editorial, un poemario en papel y una versión electrónica. Una imprenta le ha dicho «el depósito lo hacemos nosotros», un colega que «ya no se hace» y un formulario que pide el ISBN. Vas a producir `deposito-legal.md`: una lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos.
+El caso es inventado. Estudios del Puerto es una revista anual de historia local que dirige Jimena Contreras. Publica hace tres años, en papel y en un sitio con los PDF. Quiere que sus artículos aparezcan en los buscadores académicos y en algún directorio. Envió una solicitud sin leer los requisitos y la rechazaron porque no encontraban la política de evaluación ni la licencia. Vas a construir una autoevaluación frente a dos índices.
+
+Vas a producir `indexacion.md`: requisitos de dos índices y autoevaluación de una revista frente a ellos.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar qué es el depósito legal, qué finalidad tiene y en qué se diferencia del ISBN y del registro de autoría.
-2. Identificar en una norma quién está obligado, qué materiales cubre, cuántos ejemplares, plazo y lugar.
-3. Reconocer las particularidades de las publicaciones digitales y en línea.
-4. Localizar la norma vigente en una fuente oficial y registrar su fecha de consulta.
-5. Elaborar una lista de comprobación y un registro de constancias para una editorial.
-6. Explicar qué aporta una bibliografía nacional y qué límites tiene la cobertura.
+1. Distinguir catálogo, directorio y base de datos y lo que cada uno garantiza y no.
+2. Explicar por qué regularidad, proceso visible y metadatos condicionan la visibilidad.
+3. Preparar metadatos coherentes por número y por artículo.
+4. Leer los criterios de un índice y convertirlos en una lista comprobable.
+5. Autoevaluar una revista con pruebas y un plan de mejora.
+6. Reconocer señales de ofertas engañosas de indexación.
 
 ## Por qué importa
 
-Un libro puede desaparecer del comercio en pocos años. Si no hay una institución que lo haya recibido, quizá no quede ningún ejemplar localizable ni constancia de que existió. El depósito legal busca evitarlo: asegura que la producción de un país pueda consultarse en el futuro, incluyendo obras que nadie compró o que se agotaron pronto.
+Un texto que no se encuentra no se lee ni se cita. Una autora puede preferir una revista porque sus artículos serán localizables. Una biblioteca decide qué incluir con datos. Pero la indexación no es un sello mágico: no hace bueno un texto ni asegura que alguien lo lea.
 
-Para quien publica es además una obligación con posibles consecuencias si se incumple, que dependen de la norma. Y es una vía de visibilidad: la obra aparece en la bibliografía nacional, queda descrita por la institución y puede ser citada con seguridad.
+Además, prometer una indexación que no existe o que no se ha obtenido daña la confianza de quienes envían. Es un asunto de veracidad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Norma | Define obligados, materiales y plazos | Fija lo que debes cumplir |
-| Ejemplares | Se entregan copias físicas o archivos | Permite conservar y consultar |
-| Constancia | Recibo o número | Prueba del cumplimiento |
-| Bibliografía nacional | La institución describe lo recibido | Memoria consultable |
-| Digital | Reglas propias de captura o envío | Lo en línea no se entrega igual |
-| Cumplimiento | Control y posibles sanciones | Evita huecos y problemas |
+| Regularidad | Cumplir las entregas | Los índices comprueban que la revista está viva |
+| Transparencia | Publicar políticas y responsables | Permite juzgar el proceso |
+| Metadatos | Datos estructurados de textos | Hacen que las máquinas lo encuentren |
+| Identificadores | ISSN, DOI, ORCID | Reducen ambigüedad |
+| Criterios | Requisitos propios de cada índice | Deciden si entra o no |
 
 ## La idea, paso a paso
 
-### Qué es y para qué sirve
+### Qué significa indexar
 
-El **depósito legal** es la obligación, establecida por una norma, de entregar a una institución designada uno o varios ejemplares de lo que se publica. Su finalidad principal es constituir y conservar una colección que represente la producción documental del país y elaborar su bibliografía.
+**Indexar** es incluir una publicación en un sistema que la describe y permite buscarla. El verbo cubre cosas diferentes, y conviene separarlas antes de prometer.
 
-No es una venta, ni un premio, ni un registro que proteja la obra por sí mismo. La institución no aprueba el contenido: lo recibe. Y la cobertura no se limita a libros: muchas leyes incluyen prensa, revistas, música, mapas, audiovisuales, carteles y publicaciones electrónicas, con diferencias de un país a otro.
+![Tres columnas que comparan catálogo de biblioteca, directorio de revistas y base de datos con citas según qué ofrecen y qué exigen](../../../assets/diagramas/clases/30-12-3.svg)
 
-![Cuatro capas anidadas que van de la norma legal a la entrega, al registro descriptivo y a la bibliografía nacional consultable](../../../assets/diagramas/clases/30-12-3.svg)
+La comparación distingue tres tipos. Un **catálogo** de biblioteca o nacional registra que la publicación existe y dónde consultarla. Un **directorio** reúne revistas que cumplen unos criterios, como DOAJ para acceso abierto académico, o el catálogo Latindex, que evalúa características editoriales. Una **base de datos** con referencias describe los artículos y, en algunos casos, registra citas entre ellos. Cada una exige cosas distintas y ofrece cosas distintas. La figura simplifica: hay servicios que combinan funciones.
 
-Las capas muestran que la memoria consultable depende de eslabones: una norma, una entrega, una descripción y una publicación de los datos. Sostiene que si falla la entrega o la catalogación, la obra queda fuera de la memoria aunque la ley la contemple. Deja de valer como garantía de integridad: ningún sistema recibe todo, y la cobertura tiene huecos, especialmente en obras pequeñas, autoeditadas o en línea.
+Ninguna inclusión garantiza calidad por sí misma, y la ausencia no prueba falta de calidad. Muchas revistas literarias excelentes no están en bases académicas porque no lo necesitan.
 
-### No confundas tres cosas
+### Para quién y para qué
 
-![Comparación de tres trámites distintos del libro que suelen confundirse: depósito legal, identificador ISBN y registro de derechos de autor](../../../assets/diagramas/clases/30-12-2.svg)
+Antes de buscar índices, pregunta quién buscará tus textos y dónde. Si tus lectoras son investigadoras, las bases y directorios académicos importan. Si son lectores de la ciudad, importan el buscador general, las bibliotecas locales y el propio sitio. Si tus autoras necesitan acreditar publicaciones en un sistema de evaluación, pregunta qué exige, porque varía por país e institución.
 
-La comparación separa trámites que un formulario puede juntar. Sostiene que tener ISBN no prueba haber depositado, ni depositar da derechos, ni registrar la autoría cumple el depósito. Deja de valer en países donde un mismo organismo gestiona varios trámites juntos: entonces conviene preguntar qué cubre cada paso, porque la apariencia unificada no significa que la obligación sea la misma.
+Elige pocos objetivos y realistas. Perseguir diez índices a la vez dispersa; cumplir bien dos da un orden y mejora la revista para los demás.
 
-El **ISBN** identifica una edición concreta. El **depósito legal** la entrega a una institución. El **registro de derechos de autor**, donde existe, sirve de prueba sobre autoría y en muchos sistemas es voluntario, porque la protección nace con la creación; la regulación varía.
+### La base: regularidad
 
-### Quién está obligado
+![Capas anidadas: regularidad como base, luego calidad de proceso, metadatos correctos y por último la inclusión en índices y directorios](../../../assets/diagramas/clases/30-12-1.svg)
 
-No siempre es quien escribe. Según la norma, la obligación recae en el editor, el impresor, el productor o quien distribuye; en la autoedición, a menudo en la propia persona autora como editora. Averígualo antes de suponer que «lo hace la imprenta». Aunque un acuerdo comercial encargue el trámite a alguien, conviene pedir la constancia y saber quién responde si no se hace.
+Las capas muestran que la inclusión se apoya en cosas previas. Si la revista no sale cuando dice, ningún metadato lo compensa. Muchos índices revisan entregas recientes, fechas y número mínimo de textos. Por ejemplo, la guía de DOAJ señala, para revistas académicas de acceso abierto, que deben publicar activamente con al menos cinco artículos de investigación al año y que una revista nueva necesita más de un año de historia o al menos diez artículos publicados antes de postular. Los requisitos cambian, así que consulta la versión vigente.
 
-### Qué se deposita y cuántos
+La figura no implica que baste con las cuatro capas: cada índice añade exigencias propias.
 
-La norma fija materiales y cantidades. Un país puede pedir varios ejemplares de un libro impreso, otro, menos para ciertos formatos, y muchos reducen el número para obras de lujo o de tiradas cortas, o permiten que se entreguen archivos. No hay una cifra universal. La respuesta correcta está en el texto vigente.
+### El proceso visible
 
-Lo que sí es una buena práctica: entregar la misma versión que se pone a disposición del público, completa y en buen estado, con los datos que la identifican.
+Un índice solo puede juzgar lo que ve. Publica en el sitio, de forma fácil de hallar: objetivo y alcance, consejo editorial con sus afiliaciones, instrucciones para autores, proceso de evaluación, política de acceso, licencia, derechos, cargos o su ausencia, periodicidad, ISSN, contacto, y normas sobre correcciones, ética y conflictos de interés. La guía de DOAJ pide, entre otras cosas, política de acceso abierto, alcance, consejo con afiliaciones, instrucciones, proceso editorial, licencias, derechos, cargos y datos del editor.
 
-### El plazo y el lugar
+No publiques políticas que no cumples. Si dices revisión por pares, debe ocurrir; si dices que no hay cargos, no puede haber. La coherencia entre lo declarado y lo practicado es lo que se evalúa.
 
-El plazo suele contarse desde la publicación, la distribución o la impresión, según la norma. Algunas exigen anticipar la solicitud de un número antes de imprimir. El lugar puede ser la biblioteca nacional, oficinas regionales, depositarias designadas o una plataforma en línea. Anota los tres datos: desde cuándo corre, cuánto dura y dónde se entrega.
+En revistas académicas de acceso abierto, la guía de DOAJ exige como regla que cada artículo lo revisen al menos dos revisores independientes, con una excepción para ciertas disciplinas de artes y humanidades en que puede aplicarse revisión editorial por al menos dos editores, y fija además que, en las dos últimas entregas, no más del 25 % de los artículos de investigación tengan como autor a un editor, miembro del consejo o revisor. Son datos de un índice específico; no los generalices.
 
-### Ejemplos con norma concreta: qué se puede decir y qué no
+### Metadatos
 
-Para mostrar cómo se lee una norma, mira dos países. En España, la Ley 23/2011 de depósito legal regula la materia y ha tenido modificaciones posteriores; las publicaciones en línea tienen además un desarrollo reglamentario en el Real Decreto 635/2015. En Chile, el artículo 14 de la Ley 19.733 regula el depósito legal y fue modificado por la Ley 20.709.
+Los **metadatos** son datos sobre los textos y la publicación: título, autoría, afiliación, resumen, palabras clave, fecha, volumen, número, páginas o localizador, idioma, licencia, identificadores. Deben ser idénticos en el artículo, en la página web y en cualquier depósito. Un nombre escrito de tres formas fragmenta la producción de una autora.
 
-No reproducimos aquí números de ejemplares ni plazos, porque cambian y porque dependen del tipo de material. Para usarlos en tu lista, abre el texto consolidado en el boletín o la base oficial y anota la fecha. Si encuentras una cifra en un blog o en una entrevista antigua, trátala como pista, no como respuesta.
+Para que las máquinas los lean, conviene un sitio que los exponga de manera estructurada; muchas plataformas de gestión editorial lo hacen, y la configuración es parte del trabajo. Un PDF escaneado sin texto seleccionable no se puede indexar bien.
 
-### Publicaciones electrónicas y en línea
+Comprueba con una lista para cada artículo: título exacto, orden de autoría, nombres completos, resumen que no copie el primer párrafo, palabras clave específicas y fecha real.
 
-Lo digital plantea preguntas nuevas. ¿Se entrega un archivo?, ¿lo recoge la institución rastreando la web?, ¿qué pasa con los contenidos tras un muro de pago?, ¿con las obras que se actualizan?, ¿qué versión se conserva? Algunas normas prevén que la biblioteca capture sitios web y que el editor facilite el acceso a contenidos restringidos; otras todavía no alcanzan bien lo digital.
+### Identificadores
 
-Los archivos entregados deben poder abrirse: pregunta si se admiten protecciones técnicas, porque un archivo cifrado puede no servir para conservar. Si la versión electrónica de Ignacia tiene DRM, debe averiguar qué pide la norma y la institución.
+El **ISSN** identifica la publicación seriada en un soporte, y cada soporte puede tener el suyo. El nombre de la revista debe coincidir con el registro, algo que DOAJ exige de forma explícita. El **DOI** identifica de forma persistente un artículo u objeto, y lo registra una agencia; tiene costos y obligaciones de mantenimiento que verificar. El **ORCID** identifica a la persona investigadora. Ninguno sustituye a los metadatos ni a la calidad.
 
-### El registro y la bibliografía nacional
+Un DOI registrado y apuntando a una página rota es peor que no tenerlo. Quien lo registra se compromete a mantenerlo.
 
-Al recibir la obra, la institución la cataloga y la incluye en su catálogo y, con frecuencia, en la bibliografía nacional. Ese registro usa control de autoridades y materias, como los que has practicado. Conviene revisar el registro: si el nombre de la autora aparece mal o la edición está confundida, se puede pedir corrección con prueba.
+### Acceso y licencias
 
-Para una editorial, además, la bibliografía nacional es una fuente sobre qué se publica: permite comprobar títulos existentes y detectar homónimos antes de elegir un título.
+El **acceso abierto** permite leer sin pagar y, en sentido estricto, reutilizar según una licencia abierta. No es solo que el PDF esté en internet. La guía de DOAJ exige que el contenido sea libre de consulta sin demora ni registro obligatorio y con una licencia abierta, como las de Creative Commons, y que no se declare «todos los derechos reservados» en contenido abierto. Decide tu licencia con las autoras antes de publicar.
 
-### Acceso a lo depositado
+Si tu revista no es de acceso abierto, hay índices que igual la aceptan; lee cada criterio.
 
-Depositar no significa que cualquiera pueda leer en línea. Las colecciones de depósito suelen consultarse en sala o con restricciones, respetando los derechos. El acceso a publicaciones electrónicas depositadas puede limitarse a los equipos de la institución. Las reglas dependen del país.
+### Leer criterios y convertirlos en lista
 
-### Cumplimiento y control
+![Secuencia de seis pasos: elegir índice, leer criterios vigentes, comprobar en el sitio, corregir, reunir pruebas y solicitar](../../../assets/diagramas/clases/30-12-2.svg)
 
-Las normas pueden prever sanciones o medidas si no se cumple. Algunas instituciones reclaman lo que falta usando otras fuentes, como el ISBN. El control, sin embargo, es imperfecto, y que no llegue una reclamación no prueba que se haya cumplido.
+La secuencia va de elegir a solicitar. El paso decisivo es comprobar cada requisito en el sitio publicado, no en la memoria del equipo. Para cada criterio anota: qué dice, dónde está en tu sitio, estado (cumple, parcial, no), prueba y acción. Anota la fecha de consulta del criterio.
 
-Internamente, una editorial puede hacerlo bien con poco esfuerzo: incorporar el depósito al calendario de producción, asignar una persona, pedir constancia y guardarla junto al título.
+No lo confundas con un trámite: a menudo la autoevaluación revela que falta algo de fondo, como que la evaluación nunca se documentó.
 
-### Lo que la norma no dice
+### Latindex y otros
 
-Las normas suelen dejar zonas grises: una reimpresión con cambios mínimos, una tirada bajo demanda, un libro editado por un país e impreso en otro, una obra digital gratuita publicada por una persona. Cuando haya duda, pregunta a la institución competente por escrito y guarda la respuesta. Esa consulta es más fiable que la memoria de un colega.
+Latindex es un sistema regional de información sobre revistas de América Latina, el Caribe, España y Portugal que mantiene un directorio y un catálogo basado en características de calidad editorial. Para postular, lee la metodología vigente en su sitio y comprueba qué tipo de revistas acepta y qué antigüedad y formato exige; sus criterios se actualizan. Otros sistemas tienen reglas propias. No copies requisitos de memoria.
 
-### El recorrido de una entrega
+### Visibilidad más allá de los índices
 
-![Secuencia de cinco pasos del depósito legal: identificar la obligación, preparar ejemplares, entregar, obtener constancia y verificar el registro](../../../assets/diagramas/clases/30-12-1.svg)
+Un sitio rápido, con direcciones estables y texto real; resúmenes claros; títulos informativos; depósitos en repositorios permitidos; envío a bibliotecas; presencia en la comunidad; una lista de correo. Muchos lectores llegan por estos caminos. La visibilidad de una revista cultural suele apoyarse más en ellos que en bases académicas.
 
-El recorrido muestra que cumplir no termina al enviar el paquete. Sostiene dos conclusiones: la constancia es la prueba que sobrevive a la memoria, y la verificación del catálogo cierra el círculo porque detecta errores de descripción antes de que se copien en otros sistemas. Deja de valer cuando la norma exige solicitar un número antes de imprimir o cuando la institución recoge sola las publicaciones en línea: en esos casos, algunos pasos cambian de orden o desaparecen para el editor.
+### Ofertas engañosas
 
-Para cada paso conviene preguntar quién lo hace y con qué documento. El primero lo decide la norma y lo anota quien planifica el libro. El segundo ocurre en producción, cuando se fabrica o se exporta la versión definitiva: es el mejor momento para separar los ejemplares de depósito, antes de que la tirada se reparta. El tercero requiere logística y, a veces, un formulario en línea. El cuarto exige guardar el recibo junto al expediente del título. Y el quinto pide paciencia, porque la catalogación puede tardar.
+Desconfía de quien ofrece indexación pagada rápida, factores de impacto inventados o «bases» sin criterios públicos ni responsables. Antes de pagar, averigua quién está detrás, qué criterios publica y si las revistas que dice incluir lo confirman. No exhibas en tu sitio un índice que no te ha aceptado.
 
-### El depósito dentro del calendario editorial
+### Mantener la inclusión
 
-Una editorial que cumple de forma fiable no confía en que alguien se acuerde. Incorpora el depósito a la lista de tareas de cada título, con su fecha límite calculada a partir de la publicación y con un responsable. La tarea se abre cuando se fija la fecha de publicación, se prepara cuando salen las pruebas finales y se cierra cuando llega la constancia.
+Entrar no es para siempre. Los índices pueden revisar y retirar revistas que dejan de publicar o incumplen. Actualiza cambios de consejo, de dirección web o de política, y respeta los procedimientos de cada uno para informarlos.
 
-Planificar así evita situaciones típicas: la tirada agotada sin ejemplares para entregar, el archivo digital sobrescrito por una corrección posterior o la constancia que nadie sabe dónde está. También permite responder en segundos cuando alguien pregunta si un título está depositado.
+### Visibilidad y ética
 
-Para varios títulos al año, una hoja con las columnas título, edición, fecha de publicación, fecha límite, qué se entregó, a quién, constancia y observaciones es suficiente. Añade una columna de verificación del catálogo, porque la entrega no garantiza que el registro sea correcto.
+No manipules citas pidiendo a autoras que citen la revista, ni publiques textos de baja calidad para alcanzar un mínimo. Eso se detecta y destruye lo que se buscaba. Publica menos y mejor si hace falta, y ajusta la periodicidad.
 
-### La relación con los metadatos
+### La página de cada artículo
 
-Los datos que acompañan el depósito son la primera descripción que hace la institución. Si llegan completos y coherentes con la portada y la página de créditos, la catalogación es más rápida y el riesgo de errores baja. Por eso conviene aplicar a la ficha de depósito la misma disciplina que a la descripción bibliográfica: título y subtítulo tal como aparecen, nombres con la forma que la autora usa, año de esta edición, formato y extensión, y el identificador que corresponda a ese formato.
+Los índices y los buscadores no leen la revista como una persona que hojea. Entran por una página concreta, y esa página tiene que bastarse. Debe mostrar el título completo, los nombres y afiliaciones de quienes firman, el resumen, las palabras clave, la fecha de publicación, el volumen y número, las páginas o el localizador, la licencia, el identificador si existe y un enlace al texto completo. Si alguna de esas cosas solo está dentro del PDF, una máquina puede no encontrarla.
 
-Cuando hay traducción, se indica la lengua original y el traductor; cuando hay ilustraciones, quién las hizo; cuando es una serie, el número. Lo que no se sabe se deja en blanco antes que inventarse.
+Comprueba que la dirección de la página sea estable y legible, que no dependa de una sesión ni de una ventana emergente, y que funcione sin pedir registro para leer lo que declaras abierto. Haz la prueba en un navegador sin haber iniciado sesión y en un teléfono. Lo que ve alguien externo es lo que se evalúa.
 
-### Publicaciones seriadas y otros materiales
+No olvides la página de cada número, con su índice y la fecha, ni la página general de la revista, con sus políticas. Si tienes que elegir, arregla primero las páginas de los artículos y las políticas: son las dos que más se consultan.
 
-Las revistas y los periódicos tienen particularidades: se publican en números sucesivos, tienen un identificador de serie y pueden requerir depósito de cada entrega, con condiciones distintas de las de los libros. Los mapas, las partituras, los carteles, los discos y las películas pueden estar regulados por categorías propias. Los materiales de tiradas mínimas o artesanales a veces tienen excepciones y otras no.
+### Resumen y palabras clave que ayudan
 
-Si tu producción incluye varias categorías, no apliques la regla de libros a todo. Haz una fila por tipo en tu lista de comprobación, con su artículo, y vuelve a mirar cuando empieces un formato nuevo, por ejemplo un podcast o una app, porque las leyes pueden tratarlo de forma específica o no contemplarlo aún.
+Un resumen informativo dice qué pregunta se trató, cómo se trató y qué se encontró o propuso, sin adornos. No empieces con «en este artículo se habla de» ni copies la introducción. Las palabras clave deben ser las que usaría quien busca: términos del área, nombres de lugares o periodos, sin repetir solo palabras del título. Entre tres y seis suelen bastar, pero sigue la norma que te pida el índice o la plataforma.
 
-### Autoedición e impresión bajo demanda
+Para una revista con lectores en más de una lengua, un resumen y palabras clave en inglés amplían el alcance, siempre que sean fieles y revisados. No uses una traducción automática sin revisión, porque un término técnico mal traducido aleja a quien buscaba.
 
-Quien autopublica tiene las mismas obligaciones que la norma atribuya a quien actúa como editor, y muchas veces no lo sabe. La plataforma que imprime bajo demanda no siempre deposita por el autor, y sus condiciones pueden no decirlo. Con impresión bajo demanda aparece además una pregunta: si no hay tirada, ¿qué ejemplar se deposita y cuándo? Algunas normas lo prevén con cantidades reducidas, otras no, y hay que preguntar.
+### Depósitos y políticas de autoarchivo
 
-Ofrece a la persona autora un resumen honesto: qué debe hacer, dónde mirar y qué no puedes asegurar. No le prometas que la plataforma lo resuelve sin haberlo comprobado.
+Muchas autoras quieren depositar su artículo en un repositorio institucional o temático. Declara qué versión pueden depositar, la enviada, la aceptada o la publicada, y cuándo. Una política clara evita conflictos y aumenta la visibilidad de la revista, porque cada copia depositada con referencia a la original apunta a ella. Las condiciones de cada repositorio y las licencias aplicables son propias, así que verifícalas.
 
-### Cuando los libros ya están publicados
+### Medir sin obsesionarse
 
-Puede que descubras que hay títulos antiguos sin depositar. No lo escondas: anota cuáles, revisa qué dice la norma sobre plazos vencidos y consulta a la institución cómo regularizar. Muchas veces prefieren recibir la obra tarde a no recibirla. La respuesta, las consecuencias posibles y las vías dependen de la ley del país. Prioriza los títulos cuya existencia sea más frágil, como tiradas pequeñas o agotadas.
+Puedes observar cuántas visitas reciben los artículos, qué consultas traen lectores y dónde aparecen citados. Esas cifras tienen límites: un robot infla visitas, una cita puede tardar años y en muchas disciplinas la lectura no deja rastro medible. Úsalas para detectar problemas, como un artículo cuya página nadie alcanza porque el enlace falla, y no para juzgar el valor de un texto. Declara cómo recoges estadísticas y respeta la privacidad de quienes visitan.
 
-### Lo digital que no se entrega: la captura web
+### Revisar tu sitio como lo haría un evaluador
 
-En varios países la biblioteca nacional recoge sitios web de forma automatizada, con criterios de selección o de amplitud. Para quien publica en línea, esto significa que su sitio puede ser archivado sin que envíe nada, pero no necesariamente completo: los contenidos dinámicos, los que exigen contraseña y los que cambian con mucha frecuencia son difíciles. Si tu obra vive solo en una plataforma, conviene conservar copias propias y averiguar si hay un procedimiento para entregarla.
+Pide a alguien que no conozca la revista que responda en diez minutos: ¿quién la edita?, ¿cómo se evalúa?, ¿cuánto cuesta publicar?, ¿bajo qué licencia?, ¿cuándo salió el último número? Cada pregunta sin respuesta es un requisito sin evidencia. Este ejercicio revela más que una lista rellenada de memoria, porque muestra lo que se ve de verdad.
 
-No confíes en la captura web como tu copia de seguridad. No es su función y no puedes exigir que la tenga.
+### Nombrar la revista siempre igual
 
-### Conservar la prueba de lo que se publicó
+La identidad de una revista en los sistemas depende de cosas tan simples como escribir su nombre de la misma forma. Si la portada dice «Estudios del Puerto», el sitio «Revista Estudios del Puerto» y los PDF «E. del Puerto», una base puede tratarlas como tres cosas. Decide el título oficial, que debe coincidir con el del registro del ISSN, y úsalo en la portada, la página, las cabeceras, los metadatos y las citas sugeridas. La abreviatura, si la usas, también se fija y se declara.
 
-Además del cumplimiento, guarda internamente la versión exacta que depositaste, con su suma de control si es digital. Si más tarde hay una corrección, sabrás qué se entregó y qué cambió. Este hábito sirve también para atender reclamaciones sobre fechas y contenidos, y se conecta con la Archivística básica para editoriales, donde verás cómo conservar los expedientes de cada título.
+El mismo cuidado vale para las afiliaciones y los lugares. «Universidad del Litoral», «Univ. Litoral» y «UL» son tres formas; acuerda una y revísala en cada número. Los nombres de las personas merecen más atención todavía: pregunta a cada autora cómo quiere figurar, con sus tildes y su orden de apellidos, y conserva esa forma.
 
-### Por qué una editorial debería querer que se cumpla
+Cada error pequeño se multiplica cuando los datos se copian entre sistemas, y corregirlo después puede requerir pedir a cada lugar que lo actualice, cosa que no siempre ocurre.
 
-Aunque se viva como un trámite, el depósito es una apuesta por la permanencia del catálogo propio. Una editorial que cierra, una tirada que se quema, un disco que falla: en todos esos casos, el ejemplar depositado puede ser el único que quede accesible a quien investigue o a la propia autora. Y la bibliografía nacional permite demostrar que un título existió, con su fecha y sus responsables.
+### El calendario de la visibilidad
 
-### Una pequeña historia del principio
+La indexación no es un evento, sino una tarea recurrente que conviene poner en el calendario. Al publicar cada número: cargar metadatos, verificar enlaces, depositar si corresponde, informar a directorios que lo pidan y guardar pruebas. Cada seis meses: revisar que las políticas del sitio sigan diciendo la verdad. Cada año: releer los criterios de los índices en que estás y de los que quieres, anotar cambios y decidir.
 
-La idea de entregar ejemplares de lo publicado a una institución es antigua. En distintas épocas se justificó de maneras distintas: para nutrir una biblioteca real o universitaria, para controlar lo que circulaba, para asegurar pruebas de autoría o para conservar la cultura impresa. No todas esas razones son compatibles, y conviene saberlo: la historia del depósito incluye momentos en que sirvió a la censura. Las leyes actuales suelen declarar como finalidad la conservación y la bibliografía, y es legítimo preguntar si sus condiciones respetan esa finalidad.
+Asigna responsable a cada una de esas acciones. Si todas recaen en la directora, se harán tarde; si no recaen en nadie, no se harán. Calcula las horas, porque son parte del presupuesto, y déjalo escrito junto al resto del cronograma del número.
 
-Para ti, la consecuencia práctica es leer el preámbulo o la exposición de motivos cuando lo haya. Explica por qué existe la norma y ayuda a interpretar los casos que el articulado no prevé, aunque no sustituye lo que el texto manda.
+### Visibilidad sin sacrificar la línea
 
-### Depósito legal y acceso abierto no son lo mismo
+Puede haber la tentación de cambiar la línea para encajar en un índice: abandonar el ensayo narrativo porque el índice privilegia artículos de investigación, o imponer un formato que ahuyenta a las autoras de la comunidad. A veces el cambio vale la pena y a veces no. Antes de hacerlo, pregunta qué público ganas, cuál pierdes y si los criterios coinciden con el propósito que escribiste. Una revista puede elegir conscientemente no entrar en un índice, y decirlo, sin que ello sea una falla.
 
-Una autora puede haber puesto su obra en abierto en un repositorio y creer que así ya cumplió. No necesariamente. El depósito legal se hace ante la institución que la norma designa, con las formas que exige; publicar en abierto es una decisión sobre quién puede leer. Una no sustituye a la otra, salvo que la norma diga que sí. Lo contrario también es cierto: haber cumplido el depósito no hace que la obra sea de libre acceso, ni autoriza a la institución a difundirla en internet.
+Si decides adaptarte, hazlo con fecha y aviso, y documenta qué cambia para quienes envían.
 
-Haz esta comparación con cada proyecto digital: ¿quién debe recibirlo por ley?, ¿quién quiero que lo lea?, ¿quién va a conservarlo? Son tres preguntas con tres respuestas que pueden implicar a tres instituciones distintas.
+### Preparar la solicitud
 
-### Preguntar bien a la institución
+Cuando llegue el momento, reúne en una carpeta las pruebas: enlaces a cada política, capturas fechadas, ejemplos de fichas de evaluación sin datos personales, lista de números con fechas reales y sus índices. Responde a las preguntas del formulario con la información publicada, no con intenciones. Si algo está en preparación, no lo presentes como hecho.
 
-Una consulta útil es breve y concreta. Explica quién eres en la cadena, qué publicas, en qué formato, cuándo y dónde, qué parte de la norma has leído y cuál es la duda exacta. Por ejemplo: «Soy editora de un poemario impreso y de una versión EPUB publicados el mismo día. He leído el artículo sobre materiales y no veo si la versión electrónica exige depósito aparte. ¿Qué debo entregar y en qué formato?».
+Guarda copia de lo enviado y de las respuestas. Si te piden cambios, contesta dentro del plazo, di qué hiciste y dónde verlo. Muchas solicitudes se pierden por no responder a tiempo y no por el contenido.
 
-Guarda la respuesta con su fecha y quién la firmó. Si la respuesta cambia una práctica de tu editorial, actualiza la lista y anota la fuente. Una consulta bien documentada protege incluso si la persona que la hizo deja el puesto.
+### Una autoevaluación que no se autoengaña
 
-### Cooperación con distribuidores e imprentas
+El mayor riesgo al autoevaluarse es puntuarse con generosidad. «Tenemos evaluación» puede querer decir que alguien leyó el texto, «tenemos consejo» que hay nombres en una página. Para evitarlo, usa tres estados con reglas claras. **Cumple** solo si hay una prueba que una persona ajena puede ver en el sitio o en un documento fechado. **Parcial** si existe la práctica pero no está publicada, o está publicada pero no se aplica a todos los textos. **No** si no hay ni práctica ni página.
 
-Imprentas, distribuidores y plataformas pueden tener procedimientos para entregar en nombre del editor. Es cómodo y peligroso si no se define. Pide por escrito qué entregan, cuándo, a quién y qué constancia devuelven. Incluye esa condición en el contrato o en el pedido, revisa una vez al año una muestra de títulos contra el catálogo nacional y, si faltan, corrígelo antes de que se acumule. La responsabilidad que la norma te atribuye no se delega solo porque otro se ofrezca a cumplir la tarea.
+Escribe junto a cada estado la prueba concreta, como la dirección de una página o el nombre de un archivo. Cuando no puedas escribirla, el estado no es «cumple», por muy seguro que estés. Pide a otra persona que verifique la mitad de las casillas sin que le expliques nada y compara. Las diferencias muestran dónde el equipo sabe cosas que nadie más puede ver.
 
-### Más allá del cumplimiento
+Ordena después las carencias por dos ejes: cuánto pesa para el índice que te interesa y cuánto cuesta arreglarla. Empieza por lo que pesa mucho y cuesta poco, como publicar el alcance o el contacto, y planifica con fechas lo que pesa mucho y cuesta mucho, como implantar la evaluación.
 
-Incluso cuando la norma no lo exija, algunas editoriales y autoras envían voluntariamente ejemplares a bibliotecas especializadas o locales. No es depósito legal, pero amplía la memoria. Si tu obra documenta una comunidad, considera ofrecerla también a la biblioteca de ese lugar, sabiendo que puede rechazarla según su política.
+### Lo que la evaluación previa no puede prometer
 
-### Cómo leer una ley de depósito
+Cumplir una lista no asegura la aceptación. Los índices pueden aplicar juicio sobre la calidad y la pertinencia, pedir aclaraciones o tener colas. Tampoco asegura citas, lectores ni prestigio. Cuando expliques a las autoras o a la entidad que financia qué se busca, di con exactitud: «postularemos a tal índice tras completar tales cambios», y no «quedaremos indexados en tal fecha», que depende de terceros. La sobriedad protege la confianza y evita tener que retractarse.
 
-Una norma se lee con preguntas en la mano. Empieza por el ámbito: qué publicaciones abarca y cuáles excluye expresamente. Sigue con los sujetos obligados y el orden en que responden si el primero no cumple. Después, las cantidades y formatos, que pueden estar en la propia ley o en un reglamento. Luego los plazos y el lugar. Y por último las excepciones, las sanciones y la fecha de la última modificación.
+### Informar a las autoras
 
-Lee las definiciones antes que las obligaciones. La palabra «editor» puede tener en la norma un sentido más amplio que el cotidiano e incluir a quien autopublica. La palabra «publicación» puede excluir lo que se distribuye solo dentro de una organización. Una lectura rápida que ignore las definiciones lleva a conclusiones equivocadas en ambos sentidos.
+Las autoras tienen derecho a saber dónde estará su texto. Comunícales en la aceptación qué índices y directorios incluyen hoy la revista, cuáles se están solicitando y qué metadatos se usarán, y pídeles que confirmen su forma de nombre, afiliación y ORCID. Si alguna necesita que su texto figure en un sistema que no tienes, lo sabrá antes de aceptar. Actualiza esa nota cuando cambie la situación y no dejes en tus plantillas menciones antiguas de inclusiones que se perdieron.
 
-Cuando la norma remita a un reglamento, busca el reglamento. Muchas cifras viven allí. Y cuando haya una versión consolidada, úsala, pero mira qué modificaciones incluye y hasta qué fecha.
+### Regularidad que se puede demostrar
+
+La regularidad no se declara: se muestra. Un sitio que anuncia dos números al año y solo tiene el último, sin fechas, no permite comprobar nada. Mantén visibles todos los números publicados, cada uno con su fecha real de salida, su índice y sus textos. Si hubo un retraso o un número doble, explícalo en una nota en lugar de ocultarlo, porque un evaluador que encuentra un hueco sin explicación supondrá lo peor.
+
+Para una revista anual como Estudios del Puerto, cada fallo pesa más, porque un año sin número es una parte grande de su historia reciente. Si la producción depende de una ayuda que llega tarde, conviene mover la fecha anunciada a un mes que se pueda cumplir antes que seguir incumpliendo la de siempre. La periodicidad declarada y la observada deben coincidir; si no, cambia una de las dos.
+
+Conserva además las pruebas de publicación, como el registro interno de entregas que propusimos al hablar de periodicidad. Cuando un índice o una autora pregunte cuándo apareció un texto, podrás responder con un documento y no con memoria.
+
+### Contenido que no conviene forzar
+
+Algunos equipos, para alcanzar un mínimo de artículos, parten un estudio en dos, publican textos de poca entidad o piden trabajos al propio consejo. Las tres prácticas dañan a la revista y algunas chocan con criterios explícitos, como los límites sobre autores vinculados. Es preferible esperar y publicar un número honesto, o reconocer que hoy la revista no cumple el umbral y que ese no es un objetivo posible sin cambiar la forma de trabajar.
+
+### Un caso de metadatos que falla en silencio
+
+Imagina un artículo publicado correctamente en papel cuyo PDF lleva como título interno «documento final 3», sin autoría en las propiedades, con el resumen solo dentro de la maqueta y con una página web que muestra el nombre de la autora abreviado. Todo se ve bien para quien lo abre. Para un buscador, el título que aparece es «documento final 3», la autora es otra y el resumen no existe. Nadie reclama, porque el texto está ahí; simplemente no llega a quien lo busca.
+
+La corrección es poco vistosa: rellenar las propiedades del archivo, escribir en la página los mismos datos que en la cubierta y comprobar el resultado buscando el título entre comillas unas semanas después. Ese último paso no garantiza nada, porque los buscadores deciden cuándo y qué recorren, pero sirve para detectar errores que de otro modo nunca saldrían a la luz. Añádelo a la lista de cierre de cada número y asigna quién lo hace.
+
+### Bibliotecas y catálogos, el camino olvidado
+
+Además de los índices académicos, las bibliotecas son una puerta directa a lectores. Ofrece ejemplares a la biblioteca de tu ciudad, a la de la universidad cercana si hay, y a la biblioteca nacional según lo que exija la ley de depósito aplicable. Antes de enviar, pregunta qué aceptan y qué datos necesitan para catalogar. Una nota que acompañe al ejemplar con el título, el ISSN, la periodicidad, el contacto y los números que envías facilita mucho su trabajo.
+
+Cuando la catalogan, comprueba cómo aparece en su catálogo y avisa de errores con cortesía. El registro de una biblioteca puede alimentar otros sistemas, así que un error allí se propaga. Guarda la referencia del registro en tu archivo y vuelve a enviar los números nuevos cuando salgan, porque una colección con huecos pierde utilidad para quien investiga.
+
+### Visibilidad como servicio al lector
+
+Todo lo anterior puede resumirse en una pregunta: si alguien necesita este texto dentro de diez años, ¿lo encontrará y sabrá de dónde viene? Los índices son un medio para responder que sí, no el fin. Cuando dudes sobre una tarea, pregúntate si ayuda a esa persona. Un título informativo, una página estable y un nombre bien escrito casi siempre ayudan; un logotipo colgado sin respaldo, nunca.
+
+### Qué decir cuando todavía no estás indexada
+
+Mientras preparas la solicitud, explica con exactitud la situación a quienes envían textos: qué identificadores tienes, en qué catálogos figuras hoy y qué estás preparando, sin fechas que dependan de otros. Una frase como «la revista tiene ISSN y está en la biblioteca local; prepara su postulación a un directorio» es verificable y no crea falsas expectativas. Si alguien necesita una indexación concreta para una evaluación, conviene que lo sepa antes de enviar y que pueda elegir otro lugar. Perder un texto por decir la verdad es preferible a recibirlo con una promesa que no podrás cumplir y que después habrá que explicar.
 
 ## Ejemplo guiado
 
-### Caso 1: la lista de Ignacia
+Estudios del Puerto; datos inventados.
 
-El país de Ignacia es ficticio, «la República de Arenal», y su norma también. Sirve para practicar el método sin inventar datos sobre países reales.
+**Antes.** Sitio con PDF escaneados, sin consejo visible, sin licencia, sin política de evaluación. Solicitud rechazada.
 
-**Lo que oye.** «Lo hace la imprenta». «Ya no se hace». «Falta el ISBN».
+**Paso 1: elegir.** Para sus lectoras, DOAJ y el catálogo Latindex.
 
-**Paso 1, fuente.** Busca la norma en el boletín oficial y la página de la biblioteca nacional. Encuentra una ley de depósito con reglamento. Anota nombre, número y fecha de consulta.
+**Paso 2: leer.** Jimena anota la fecha de consulta de cada guía.
 
-**Paso 2, preguntas.** ¿Quién? El editor, y en autoedición la persona autora. ¿Qué? Libros impresos y publicaciones electrónicas. ¿Cuántos? La norma ficticia dice dos ejemplares impresos y un archivo sin protección. ¿Plazo? Treinta días desde la publicación. ¿Dónde? En la biblioteca nacional o en su portal.
+**Paso 3: lista.**
 
-**Paso 3, contrastar.** La imprenta dice que entrega; Ignacia lee que la obligación es suya como editora, aunque pueda delegar la entrega. Pide por escrito la confirmación y la constancia.
+| Requisito | Estado | Acción |
+| --- | --- | --- |
+| Alcance publicado | Parcial | Redactar página |
+| Consejo con afiliaciones | No | Publicar y pedir consentimiento |
+| Proceso de evaluación | No | Definirlo y aplicarlo antes de declarar |
+| Licencia | No | Acordar con autoras; no aplicar retroactivamente sin permiso |
+| Texto seleccionable | No | Rehacer PDF desde originales |
+| ISSN visible | Sí | Verificar que el título coincida |
 
-**Paso 4, versión digital.** Su EPUB tiene una protección. El reglamento pide un archivo que la institución pueda abrir. Prepara una copia sin protección para el depósito y pregunta cómo se custodia.
+**Paso 4: límite.** DOAJ pide al menos cinco artículos de investigación al año y la revista publica seis. Cumple ese punto, pero no la licencia ni la revisión, así que no postula todavía.
 
-**Paso 5, registro.** Guarda la constancia, el número y la fecha. Un mes después busca el libro en el catálogo nacional y encuentra que su apellido está mal escrito: pide corrección con la portada.
+**Paso 5: plan.** Seis meses para publicar políticas, aplicar la evaluación en el número siguiente, licenciar los nuevos artículos y pedir permiso para los antiguos.
 
-**Antes:** tres rumores. **Después:** una lista de comprobación con fuente, fecha, responsable, plazo y constancia.
+**Paso 6: decisión.** Latindex se revisará con su metodología vigente; si exige más años o formato, lo anotan.
 
-### Caso 2: tres situaciones límite
+**Después.** La solicitud se hace cuando las pruebas existen, y la revista mejora aunque nadie la indexe.
 
-Una reimpresión sin cambios: la norma ficticia no exige nuevo depósito. Una segunda edición con prólogo nuevo: sí. Un fanzine gratuito de veinte copias: la norma no lo excluye; Ignacia consulta y le confirman que se deposita. En cada caso, anota la fuente de la respuesta. Lo que aprende es que la decisión depende del texto y de la institución, no de la intuición sobre lo «importante» que sea la obra.
+### Segundo caso: una revista literaria que no quiere DOI
 
-### Caso 3: una autora en dos países
+Una revista literaria inventada se pregunta si debe registrar DOI porque «todas las serias lo hacen». Analizan: su público no usa bases académicas, las autoras no acreditan puntajes, el presupuesto es ajustado.
 
-Ignacia imprime un libro en otro país y lo distribuye en el suyo. Debe mirar ambas normas: la del país de publicación y la del país de impresión, si alguna obliga por impresión. No supone que cumplir una baste. Hace una tabla con dos columnas, lo verifica y, ante la duda, pregunta.
+**Paso 1: objetivo.** Ser encontrada por lectores y docentes, y que los textos sean citables.
 
-### Caso 4: el calendario que falla
+**Paso 2: decisión.** Sin DOI por ahora. En su lugar, direcciones estables, página por texto con autoría, fecha y número, ISSN, depósito según la ley y envío de ejemplares a bibliotecas.
 
-La editorial de Ignacia publica seis títulos al año. Uno de ellos se agotó antes de que nadie separara los ejemplares de depósito. Ignacia revisa lo ocurrido: la tarea estaba anotada para «después de la feria», sin fecha. Cambia la regla: los ejemplares de depósito se apartan el mismo día que llegan de imprenta, antes de cualquier envío, y van a una caja con su etiqueta. Para el título agotado pregunta a la institución cómo proceder y entrega lo que la norma permita, tal vez un ejemplar recuperado de la librería, explicando la situación.
+**Paso 3: revisión.** En un año verán si alguien pidió DOI o si docentes necesitan otra cosa.
 
-El fallo no fue de mala fe sino de diseño del proceso, y la solución es un paso fijo y visible, no más memoria.
+La lección es que no hay una escalera única de prestigio: los medios sirven a fines.
+
+Para cerrar el caso, Jimena escribe junto a cada acción del plan cuál de las capas de la primera figura afecta. Publicar el consejo y la política de evaluación pertenece al proceso visible; rehacer los PDF y unificar nombres, a los metadatos; cumplir el número anual, a la regularidad. Descubre que casi todas sus acciones estaban en los niveles de abajo y que ninguna era «postular». Ese orden explica el rechazo anterior mejor que cualquier queja sobre el formulario: había pedido la última capa sin haber construido las primeras, y el índice solo confirmó lo que un lector atento habría visto en el sitio.
 
 ## Práctica
 
-### Taller: tu lista de comprobación
+**Materiales.** Una revista real con sitio público, las guías vigentes de dos índices.
 
-**Materiales.** Web de la biblioteca nacional de tu país, base oficial de legislación, hoja de texto y un libro real o ficticio para aplicar. Tiempo: 100 minutos.
+**Tiempo.** Unos 150 minutos.
 
-1. **Localiza la norma (20 min).** Nombre, número, fecha y enlace oficial. Fecha de consulta.
-2. **Extrae (30 min).** Obligado, materiales, ejemplares, formatos, plazo, lugar, constancia y consecuencias. Cita el artículo de cada dato.
-3. **Verifica modificaciones (10 min).** ¿Hay reformas posteriores? ¿Hay reglamento?
-4. **Lista (20 min).** Convierte en casillas con responsable y fecha.
-5. **Aplicación (15 min).** Aplica la lista a un libro y marca lo que no puedes responder.
-6. **Pregunta (5 min).** Redacta un correo a la institución sobre la duda principal, sin enviarlo si no quieres.
+1. **Elegir (15 min).** Dos índices y por qué.
+2. **Leer (30 min).** Extrae requisitos con fecha de consulta.
+3. **Comprobar (45 min).** Cada requisito, con prueba.
+4. **Metadatos (30 min).** Revisa tres artículos.
+5. **Plan (20 min).** Acciones, responsables y fechas.
+6. **Balance (10 min).** ¿Vale la pena postular ahora?
 
-**Entregables.** `deposito-legal.md` con la lista y `dudas.md` con la pregunta redactada.
-
-**Regla de honestidad.** Si un dato no lo encontraste en una fuente oficial, márcalo «no verificado». No copies cifras de páginas de terceros como definitivas.
+**Entregables.** `indexacion.md` y `evidencias/`.
 
 ## Ejercicios
 
-### 1. Distingue los trámites
+### 1. Clasificar
 
-Clasifica cinco frases en depósito legal, ISBN o registro de autor.
+Di si es catálogo, directorio o base: una biblioteca nacional, DOAJ, una base con citas.
 
-**Criterio de aceptación:** justifica cada una. **Pista:** la que habla de entregar ejemplares es depósito; la que identifica una edición, ISBN.
+**Criterio de aceptación:** razón para cada una. **Pista:** mira qué ofrece.
 
-### 2. Lee un artículo
+### 2. Metadatos incoherentes
 
-Con un artículo ficticio de depósito, extrae obligado, plazo y materiales.
+Una autora figura como «M. Pérez», «María Pérez R.» y «Pérez, María». Propón arreglo.
 
-**Criterio:** no añade lo que no está. **Solución comentada:** si el texto no dice el plazo, anótalo como ausente y busca el reglamento.
+**Criterio de aceptación:** una forma acordada con ella y correcciones. **Pista:** pide su ORCID si lo tiene.
 
-### 3. Versiones
+### 3. Declaración falsa
 
-Decide si depositarías una reimpresión y una edición revisada, con la norma de tu país.
+Un sitio dice «arbitrada» y no lo es. Redacta la corrección.
 
-**Criterio:** cita la regla o declara la duda.
+**Criterio de aceptación:** describe lo que realmente ocurre. **Solución comentada:** decir lectura editorial es honesto y suficiente.
 
-### 4. Digital
+### 4. Lista comprobable
 
-Enumera tres preguntas que harías sobre un EPUB con protección.
+Convierte «la revista debe tener transparencia» en cinco comprobaciones.
 
-**Criterio:** incluye formato, apertura y versión.
+**Criterio de aceptación:** cada una es verificable en el sitio. **Pista:** piensa en páginas concretas.
 
-### 5. Constancia
+### 5. Oferta sospechosa
 
-Diseña un registro de constancias para una editorial con diez títulos.
+Lee un correo inventado que ofrece «índice internacional» por un pago y escribe cómo verificarlo.
 
-**Criterio:** permite ver de un vistazo qué falta y cuándo vence. **Pista:** columna de fecha límite calculada desde la publicación.
-
-### 6. Corrección
-
-Redacta una petición de corrección de un registro mal escrito.
-
-**Criterio:** indica qué dice, qué debe decir y la prueba.
-
-### 7. Audita tu propia lista
-
-Entrega tu lista a otra persona y pídele que la aplique a un libro inventado sin preguntarte nada.
-
-**Criterio de aceptación:** la otra persona puede decir qué hacer, cuándo y dónde, y señala lo que no está. **Pista:** si pregunta «¿a partir de cuándo cuenta el plazo?», falta el punto de partida. **Solución comentada:** corrige la lista con cada pregunta, sin añadir datos que no estén en la norma; si la respuesta no está en la norma, escribe a quién preguntar.
-
-### 8. Explica la obligación a una autora
-
-Escribe en diez líneas qué debe saber una persona que autopublica en tu país, sin cifras que no hayas verificado.
-
-**Criterio de aceptación:** dice quién podría estar obligado, dónde mirar, qué preguntar y qué constancia guardar, y avisa de que no es asesoría legal. **Pista:** si no puedes afirmar un plazo, explica cómo encontrarlo. **Solución comentada:** evita «siempre» y «nunca»; la utilidad de la nota está en el camino a la respuesta, no en una respuesta que pueda caducar.
-
-### Revisar la lista cada año
-
-Una lista de comprobación de depósito legal es un documento con fecha de caducidad. Una reforma, un nuevo reglamento o un cambio de procedimiento pueden dejarla obsoleta sin que nadie lo note, porque el equipo sigue haciendo lo que siempre hizo. Fija una revisión anual en la que alguien abra la norma consolidada, compare cada casilla con el texto vigente, actualice las fechas de consulta y anote qué cambió. Si nada cambió, déjalo por escrito igualmente: la anotación demuestra que se miró.
-
-Conserva las versiones anteriores de la lista, con sus fechas. Si algún día hay que explicar por qué un título se entregó de cierta manera, la versión de entonces dará la respuesta. Y cuando incorpores a alguien nuevo al equipo, no le entregues solo la lista actual: cuéntale cómo se hace la revisión y dónde están las fuentes, para que no herede cifras sin origen.
-
-### Qué aporta esto a quien lee y a quien escribe
-
-Para una autora, saber que su obra está depositada y bien descrita es saber que quien la busque dentro de cincuenta años tendrá una pista. Para quien investiga, la bibliografía nacional permite comprobar que un libro existió aunque ninguna librería lo recuerde. Para una editorial pequeña, cumplir con orden es además una señal de seriedad frente a bibliotecas y colaboradores. Ninguno de esos beneficios se nota el día de la entrega, y por eso hay que construir el hábito antes de necesitarlos.
-
-### Cuando las respuestas no coinciden
-
-Puede que la norma diga una cosa, la página de la institución otra y una persona al teléfono una tercera. No elijas la que te convenga. Comprueba cuál es el texto con rango normativo y su fecha, si la página está desactualizada y si la persona hablaba de un caso distinto. Pide la respuesta por escrito y cita el artículo en tu pregunta, porque así quien contesta debe mirarlo. Anota las tres versiones y la que terminaste aplicando, con la razón.
-
-Si la discrepancia se repite con varias editoriales, es información útil para la institución, que puede corregir su página. Comunicarlo con respeto, con el artículo y la fecha, ayuda a todos los que vengan detrás y es una forma de cooperación entre el mundo editorial y las bibliotecas que rara vez se cuenta.
-
-### Un resumen que puedas repetir
-
-Si tuvieras que explicar el depósito legal a alguien en un minuto, bastaría con esto: hay una norma que dice quién debe entregar qué, cuándo y dónde; se cumple entregando y guardando la prueba; luego se comprueba que la obra aparece bien descrita; y todo ello se verifica en la fuente oficial, porque cambia. Lo demás son detalles que dependen del país y del tipo de material, y que no deben memorizarse sino consultarse cada vez que haga falta aplicarlos.
+**Criterio de aceptación:** al menos tres comprobaciones. **Pista:** responsables, criterios y lista pública.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Confundir depósito e ISBN | El formulario los junta | Separar finalidad y constancia |
-| «Lo hace la imprenta» sin prueba | Se delega sin verificar | Pedir constancia y confirmar obligado |
-| Usar cifras de un blog | Parece actualizado | Ir al texto oficial y fechar |
-| Olvidar el digital | Se piensa solo en papel | Comprobar la norma para archivos |
-| Generalizar entre países | Se asume la experiencia propia | Verificar por país |
-| No guardar constancia | Se cree que basta entregar | Archivar recibo y número |
-| Entregar un archivo cifrado | No se revisa | Confirmar formato admitido |
+| Rechazo por requisitos visibles | No se leyeron | Autoevaluar antes |
+| Políticas que no se cumplen | Se copiaron de otra revista | Declarar lo que se hace |
+| Metadatos distintos según el sitio | Varias fuentes de datos | Un origen y revisión |
+| DOI roto | Sin mantenimiento | Comprobar enlaces |
+| Pagar por índice falso | Urgencia | Verificar antes |
+| Exhibir logotipos sin inclusión | Confusión o engaño | Retirar |
 
-El error más grave es suponer que la obligación la cumple otra persona sin tener prueba, porque se descubre tarde y el responsable puede ser quien no lo creyó. El más habitual es repetir una cifra de memoria: cambia la norma y el procedimiento interno sigue con la antigua. Ambos se evitan con la misma costumbre: fuente oficial, fecha y constancia.
-
-Antes de dar la práctica por terminada, vuelve a abrir la fuente oficial y comprueba que las citas de tus artículos coinciden con lo que escribiste, palabra por palabra en los datos numéricos. Es fácil transcribir mal una cifra o confundir un plazo de un material con el de otro, y ese error se propaga a todos los títulos que sigan la lista.
+El error más grave es anunciar una indexación que no existe. El más común, solicitar sin revisar el sitio con ojos ajenos.
 
 ## Autoevaluación
 
-**1. ¿Qué finalidad tiene el depósito legal?**
+**1. ¿Estar en un catálogo significa estar arbitrada?**
 
 <details><summary>Respuesta</summary>
 
-Constituir y conservar la memoria de lo publicado en un país y elaborar su bibliografía, mediante entrega de ejemplares a una institución designada.
+No; el catálogo registra la existencia y no evalúa el proceso de cada texto.
 
 </details>
 
-**2. ¿Tener ISBN significa haber depositado?**
+**2. ¿Qué base sostiene la visibilidad?**
 
 <details><summary>Respuesta</summary>
 
-No. El ISBN identifica una edición; el depósito es una entrega obligatoria con su propia constancia.
+La regularidad; sin entregas verificables, el resto no sirve.
 
 </details>
 
-**3. ¿Quién está obligado?**
+**3. ¿Qué pide DOAJ a una revista nueva?**
 
 <details><summary>Respuesta</summary>
 
-Depende de la norma: editor, impresor, productor, distribuidor o la persona autora en autoedición. Hay que leerlo, no suponerlo.
+Según su guía consultada, más de un año de historia o al menos diez artículos antes de postular; conviene verificar la versión vigente.
 
 </details>
 
-**4. ¿Por qué el digital plantea problemas?**
+**4. ¿Qué es un metadato?**
 
 <details><summary>Respuesta</summary>
 
-Porque hay actualizaciones, muros de pago, protecciones y captura web que no se resuelven entregando un ejemplar; cada norma lo trata a su manera.
+Un dato estructurado que describe un texto o publicación.
 
 </details>
 
-**5. ¿Qué haces si no encuentras el plazo?**
+**5. ¿Qué hacer antes de aplicar una licencia abierta a artículos antiguos?**
 
 <details><summary>Respuesta</summary>
 
-Buscar el reglamento y la versión consolidada; si sigue sin aparecer, consultar a la institución y marcar el dato como no verificado.
+Contar con el permiso de quien tenga los derechos.
 
 </details>
 
-**6. ¿Por qué no basta la experiencia de otro país?**
+**6. ¿Qué señales delatan una oferta engañosa?**
 
 <details><summary>Respuesta</summary>
 
-Porque las normas difieren en obligados, materiales, cantidades y plazos.
+Pago rápido, ausencia de criterios y responsables públicos y métricas sin origen.
 
 </details>
 
-**7. ¿Qué es una bibliografía nacional?**
+**7. ¿Toda revista debe buscar índices académicos?**
 
 <details><summary>Respuesta</summary>
 
-El conjunto de registros que describen lo publicado en un país, elaborado a menudo a partir del depósito.
-
-</details>
-
-**8. ¿Qué constancia guardarías?**
-
-<details><summary>Respuesta</summary>
-
-Recibo, número de registro, fecha, lista de lo entregado y la versión, asociados a cada título.
+No; depende de su público y propósito.
 
 </details>
 
@@ -409,67 +398,124 @@ Recibo, número de registro, fecha, lista de lo entregado y la versión, asociad
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Depósito legal | legal deposit | Obligación de entregar ejemplares de lo publicado a una institución. |
-| Bibliografía nacional | national bibliography | Registro de lo publicado en un país. |
-| Obligado | depositor | Quien debe entregar según la norma. |
-| Constancia | receipt | Prueba de la entrega. |
-| Reglamento | regulation | Norma que desarrolla una ley. |
-| Texto consolidado | consolidated text | Versión de una norma con sus modificaciones integradas. |
-| ISBN | ISBN | Identificador de una edición de libro. |
-| Captura web | web harvesting | Recolección automática de contenidos en línea. |
-| Protección técnica | technical protection | Mecanismo que limita copiar o abrir un archivo. |
-| Plazo | deadline | Tiempo para cumplir la entrega. |
+| Indexación | indexing | Inclusión en un sistema que describe y permite buscar. |
+| Directorio | directory | Lista de publicaciones que cumplen criterios. |
+| Metadatos | metadata | Datos que describen un recurso. |
+| DOI | Digital Object Identifier | Identificador persistente de un objeto digital. |
+| ORCID | ORCID iD | Identificador persistente de una persona investigadora. |
+| Acceso abierto | open access | Lectura libre y reutilización según licencia. |
+| Licencia | license | Permiso con condiciones para usar una obra. |
+| Resumen | abstract | Síntesis de un artículo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `deposito-legal.md`: una lista de comprobación de depósito legal para tu país, con fuentes oficiales y plazos.
+El artefacto es `indexacion.md`: requisitos de dos índices y autoevaluación de una revista.
 
 Lista de verificación:
 
-- Norma identificada con enlace oficial y fecha de consulta.
-- Obligado, materiales, número, formatos, plazo y lugar con su artículo.
-- Modificaciones y reglamento revisados.
-- Casillas con responsable y fecha límite.
-- Registro de constancias.
-- Dudas marcadas como no verificadas y pregunta preparada.
+- Cada requisito indica su fuente y fecha de consulta.
+- Cada uno tiene estado y prueba.
+- Se revisan metadatos de al menos tres artículos.
+- Hay plan con responsables.
+- No se declara nada que no se cumpla.
+- Se decide si postular ahora o no.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Cifras sin fuente o de terceros. |
-| Suficiente | Lista con fuente oficial y datos clave. |
-| Sólido | Además trata lo digital, casos límite y un sistema de constancias probado. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Requisitos | De memoria | De guías vigentes | Con fecha y enlaces |
+| Autoevaluación | Sí o no sin prueba | Con prueba | Con acciones priorizadas |
+| Metadatos | Sin revisar | Muestra revisada | Proceso de control |
+
+Antes de cerrar la evidencia, comprueba que cada «cumple» de tu tabla se pueda verificar sin pedirte ayuda. Si alguno depende de un correo, de tu memoria o de una intención, cámbialo a parcial y anota qué falta.
 
 ## Límites
 
-Las normas de depósito cambian y varían; las referencias a España y Chile sirven como ejemplo de dónde mirar y no resumen sus requisitos. Ningún dato de esta clase sustituye la lectura de la norma ni el consejo de un profesional. No tratamos el registro de propiedad intelectual ni la fiscalidad.
+No se cubre cómo calcular métricas de citación ni las exigencias de cada base. Los requisitos de índices, costos de identificadores y políticas cambian: verifica su vigencia. Las licencias y derechos dependen de la ley aplicable; no es asesoría legal.
 
-### ¿Puede una IA decirme el plazo?
+Las convenciones varían por disciplina y país. Si usas inteligencia artificial para interpretar criterios, contrasta cada punto con el texto oficial; puede inventar requisitos. Declara su uso. Para accesibilidad, ofrece HTML además de PDF y PDF con texto real.
 
-Puede contestar con seguridad y estar equivocada o desactualizada. Úsala, como mucho, para localizar pistas, declara su uso y confirma cada dato en el texto oficial.
+### ¿Un factor de impacto es necesario?
 
-Sobre accesibilidad, si entregas un archivo, procura que sea accesible cuando sea posible. Sobre derechos, depositar no autoriza a la institución a difundir sin límites: depende de la norma.
+No para muchas revistas, y no se debe inventar. Cada métrica tiene origen y limitaciones que conviene conocer antes de citarla.
+
+### ¿Qué hago si me rechazan?
+
+Lee las razones, corrige, espera el plazo que el índice indique y vuelve a postular solo cuando haya pruebas.
+
+### ¿Puedo indexar números antiguos?
+
+Depende del índice y de tus permisos. Si puedes reconstruirlos con texto real y metadatos fieles, y tienes autorización para publicarlos en línea, conviene. No inventes fechas ni datos que no consten.
+
+### ¿Qué hago si cambio de sitio web?
+
+Conserva las direcciones o redirígelas, actualiza el registro del ISSN y los índices que lo pidan y revisa los identificadores persistentes para que apunten a las páginas nuevas. Hazlo antes de apagar el sitio antiguo y comprueba una muestra de enlaces después.
+
+### ¿Puede una revista sin equipo académico estar en una base?
+
+Depende de los criterios de cada una. Algunas valoran la revisión y la composición del consejo, otras admiten tipos de publicación distintos. Lee antes de decidir y no presumas ni que sí ni que no.
+
+### ¿Sirve subir el PDF a redes académicas?
+
+Puede ampliar el alcance si los derechos y la política de la revista lo permiten. No sustituye a la página oficial ni a los metadatos correctos, y conviene enlazar siempre a la versión de referencia para que no circulen copias distintas.
+
+### ¿Qué hago con un artículo que se corrigió después de indexado?
+
+Publica la corrección de forma visible y enlazada, conserva la versión anterior según tu política y actualiza los metadatos donde puedas. No sustituyas el texto en silencio: quien lo citó necesita saber que cambió y cuándo.
+
+### ¿Y si un índice tiene requisitos que no comparto?
+
+Puedes no postular. Explica tu decisión a quienes colaboran si les afecta, y busca otras formas de que la revista sea encontrada y citada. Entrar a cualquier precio suele costar más que lo que aporta.
+
+### ¿Puedo reutilizar la política de otra revista?
+
+Puedes aprender de su estructura, pero escribe la tuya según lo que de verdad haces. Copiar una política que no cumples es peor que tener una corta, porque promete procedimientos que nadie aplicará cuando surja el primer conflicto.
+
+### ¿Cada cuánto revisar los enlaces?
+
+Al menos al publicar cada número y en una revisión periódica fijada en el calendario. Los enlaces rotos aparecen sin aviso, especialmente después de cambios de sitio o de plataforma, y son baratos de arreglar si se detectan pronto.
+
+### ¿Debo incluir en la autoevaluación lo que ya cumplo?
+
+Sí. Anotar lo que está bien, con su prueba, evita que se pierda al cambiar de equipo o de plataforma, y permite comprobar en la siguiente revisión que sigue siendo cierto. La lista sirve tanto para mejorar como para conservar lo logrado.
+
+### ¿Quién debe encargarse de la indexación?
+
+Una persona con nombre y tiempo asignado, que conozca el sitio y los metadatos. Puede pedir ayuda a otras, pero si la responsabilidad es de todo el equipo, las actualizaciones se irán aplazando hasta que un índice o un lector descubra el problema.
+
+### ¿Los artículos sin resumen perjudican a la revista?
+
+Dificultan la búsqueda y algunos índices los exigen. Si publicas textos que no lo llevan por su género, como poemas, decide qué descripción breve ofrecerás en la página y aplícala siempre.
+
+### ¿Se puede pedir ayuda para la solicitud?
+
+Sí: el personal de una biblioteca universitaria suele conocer estos procesos. Pregunta con respeto por su tiempo y lleva ya tu autoevaluación hecha.
+
+### ¿Importa el idioma del sitio?
+
+Las políticas deben estar en un idioma que entiendan quienes envían y quienes evalúan; si añades otro, mantenlos equivalentes.
 
 ## Fuentes
 
-- España, Ley 23/2011, de 29 de julio, de depósito legal (texto consolidado en el BOE). Qué respalda: la existencia de la norma, su finalidad y su modificación posterior. (oficial; localizada en boe.es el 2026-12-26; consultar el texto para ejemplares y plazos)
-- España, Real Decreto 635/2015, sobre depósito legal de publicaciones en línea. Qué respalda: el desarrollo reglamentario de las publicaciones en línea. (oficial; mencionado en las fuentes localizadas el 2026-12-26, sin lectura del texto completo)
-- Chile, Ley 19.733, artículo 14, modificada por la Ley 20.709 (Biblioteca del Congreso Nacional). Qué respalda: dónde está regulado el depósito legal en Chile. (oficial; localizada el 2026-12-26; verificar el texto vigente)
-- UNESCO, directrices para la legislación sobre depósito legal. Qué respalda: finalidad y elementos habituales de estas normas. (sugerida, no consultada en esta versión)
-- Biblioteca nacional de tu país, página de depósito legal. Qué respalda: procedimiento práctico y formularios. (sugerida, a consultar por cada lector)
+- Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: criterios de inclusión, información obligatoria, revisión, historia previa, licencias y endogamia (oficial, consultada el 2026-12-26).
+- Centro Internacional del ISSN, página «What is an ISSN?», https://issn.org/?p=698. Qué respalda: la identificación y ubicación del ISSN (oficial, consultada el 2026-12-26).
+- Latindex, metodología del Catálogo 2.0, publicada en el sitio de Latindex. Qué respalda: la existencia de criterios de calidad editorial que conviene leer antes de postular (sugerida, no consultada en esta versión).
+- DOI Foundation, *DOI Handbook*. Qué respalda: el funcionamiento de los identificadores persistentes (sugerida, no consultada en esta versión).
+- ORCID, sitio oficial de la organización. Qué respalda: la identificación de personas investigadoras (sugerida, no consultada en esta versión).
+- Creative Commons, sitio oficial de la organización sobre sus licencias. Qué respalda: las licencias abiertas (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El depósito enlaza con Metadatos para bibliotecas, con Revistas y publicaciones seriadas y con Preservación digital: formatos, migración y OAIS. La relación con autoridades se apoya en Control de autoridades, y el catálogo se consulta como viste en Catálogos en línea (OPAC) y descubrimiento.
+Esta clase aplica ISSN, DOI, ORCID y otros identificadores y los criterios de Publicación científica y editorial académica. Se apoya en Periodicidad, números y volúmenes y en Gestión de colaboraciones y evaluación.
 
-La siguiente clase, Indexación de libros: índices analíticos, cambia de escala: en lugar de ayudar a encontrar un libro entre muchos, aprenderás a ayudar a encontrar un tema dentro de un libro.
+El siguiente paso es Archivo y preservación de números anteriores, porque lo que se indexa debe seguir existiendo cuando alguien lo busque.
 
 ---
 
 <div align="center">
 
-**[← Clase 30.11](../../30/11/README.md) · [📘 Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.13 →](../../30/13/README.md)**
+**[← Clase 30.11](../../30/11/README.md) · [📘 Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.13 →](../../30/13/README.md)**
 
-[⏮ Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [Bloque 31 ⏭](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+[⏮ Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [Bloque 31 ⏭](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

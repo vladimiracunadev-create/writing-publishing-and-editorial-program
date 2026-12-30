@@ -1,403 +1,423 @@
 <div align="center">
 
-# 📗 Clase 47.15 — Edición de libros para personas con discapacidad
+# 📗 Clase 47.15 — Presupuestos audiovisuales y escénicos
 
-**Bloque 47 · Edición educativa, técnica y especializada · clase 15 de 17**
+**Bloque 47 · Escena, pantalla y producción de obras · clase 15 de 28**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 47.14](../../47/14/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.16 →](../../47/16/README.md)**
+**[← Clase 47.14](../../47/14/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.16 →](../../47/16/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
+**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Edición de libros ilustrados y álbumes pensaste en dónde mira el lector. Esta clase pregunta algo previo: qué pasa si no puede mirar, o si mira pero no distingue, o si le cuesta sostener el libro, o si entiende mejor con otra forma de texto. Se apoya en Digital publishing, EPUB y accesibilidad, en Texto alternativo y descripciones de imágenes, en Lectores de pantalla y pruebas con usuarios y en Dislexia, baja visión y otras necesidades.
+En Dirección de producción y plan de rodaje aprendiste a desglosar un guion y a ordenar las escenas por locación y disponibilidad. En Producción ejecutiva y financiamiento viste quién busca el dinero y quién responde por él. Esta clase une las dos cosas: traduce un plan en cifras que otra persona pueda revisar.
 
-El caso conductor es inventado. La biblioteca de Valdemar quiere publicar una guía de huertos comunitarios y que puedan leerla personas ciegas, con baja visión, con dificultades de lectura y con movilidad reducida en las manos. La editora Estela Ríos recibe una maqueta atractiva con texto sobre fotografías, tablas convertidas en imagen y una sección final titulada «Versión accesible: pendiente». Ramiro Benítez, usuario de lector de pantalla, escribe: «Si me mandas un PDF de fotos, no es un libro para mí».
+El caso conductor es ficticio. Lucía Ferrán quiere producir un cortometraje de doce minutos titulado *La última ronda*: un guardia de museo, su hija y una visitante que no se quiere ir. Tiene un guion, tres intérpretes en mente, una sala cultural que podría prestar el espacio y una idea vaga de que «con poco se hace». Un fondo local, también inventado, le pide un presupuesto en la misma carpeta que el proyecto.
 
-Vas a producir un archivo llamado `informe-accesibilidad.md`: el informe de accesibilidad de un libro con formatos previstos, pruebas realizadas, pendientes y responsables.
+Vas a producir un archivo `presupuesto.ods` o `presupuesto.xlsx` con capítulos, cantidades, precios, origen de cada dato y contingencia, acompañado de un `supuestos.md` de una o dos páginas. Todas las cifras de esta clase están en unidades monetarias ficticias (u. m.). No describen el mercado de ningún país ni sirven para cotizar.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir distintas necesidades de acceso sin reducirlas a una sola discapacidad.
-2. Elegir formatos (letra grande, lectura fácil, braille, audio, EPUB accesible) según personas, tareas y recursos.
-3. Explicar el principio de diseño universal y en qué se diferencia de adaptar al final.
-4. Preparar una fuente estructurada con descripciones de imágenes útiles.
-5. Organizar pruebas con personas usuarias y pagar y acreditar su participación.
-6. Declarar con honestidad qué se cumple, qué falta y cómo informarlo.
-7. Planificar el presupuesto y el mantenimiento de los formatos.
+1. Organizar un presupuesto audiovisual o escénico en capítulos que sigan las fases del trabajo.
+2. Calcular cada partida como cantidad por precio unitario y declarar la unidad que usas.
+3. Distinguir costos fijos, variables y escalonados, y prever cómo cambian con el plan.
+4. Marcar el origen de cada cifra: cotización, tarifa publicada, acuerdo previo o supuesto.
+5. Fijar una contingencia razonada y una regla escrita para usarla.
+6. Simular dos o tres cambios de plan y explicar su efecto en el total.
+7. Separar el costo de la obra del dinero que hace falta desembolsar en cada momento.
 
 ## Por qué importa
 
-Un libro que una persona no puede leer no existe para ella. La accesibilidad no es un favor ni un extra decorativo; es una condición para que la información llegue. Además, muchas decisiones que benefician a personas con discapacidad benefician a otras: texto real que se puede buscar, estructura que permite saltar, contraste que se ve al sol.
+Un presupuesto es la primera prueba de realidad de un proyecto. El guion puede pedir una estación de tren llena de gente y la página lo admite sin protestar. La hoja de cálculo, en cambio, pregunta cuántas personas, cuántas horas, qué permiso y quién las alimenta. Esa pregunta no mata la idea. La obliga a elegir.
 
-En algunos mercados existen además obligaciones legales, como las que se tratan en Normativa de accesibilidad: European Accessibility Act y otras. No las supongas ni las improvises; verifica qué se aplica al producto y al país.
+También es un documento de confianza. Quien financia, quien cede una sala o quien acepta trabajar a cambio de una parte posterior quiere saber si las cifras salen de algún sitio. Un total redondo sin explicación dice poco. Un total con sus supuestos a la vista permite discutir, corregir y decidir.
+
+Y protege a las personas. Cuando no se presupuesta comida, descanso, transporte de regreso de madrugada o la segunda jornada que era previsible, el costo no desaparece: lo paga alguien con su tiempo, su dinero o su seguridad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Formatos | Ofrecen distintas vías al contenido | Una sola no sirve a todos |
-| Estructura | Marca títulos, listas y orden | Permite navegar con tecnología de apoyo |
-| Descripción | Traduce imagen a información | Sin ella, se pierde contenido |
-| Prueba con usuarios | Observa uso real | Las listas no detectan todo |
-| Declaración | Informa lo que hay y falta | Permite decidir y no engaña |
+| Capítulos | Agrupan partidas según fase o área | Permiten leer dónde se va el dinero |
+| Cantidad y precio | Cada línea es un producto explicable | Cambiar el plan recalcula solo |
+| Fijo y variable | Unos dependen del volumen y otros no | Anticipa el efecto de una jornada más |
+| Origen del dato | Etiqueta junto a cada precio | Muestra cuán seguro es el total |
+| Contingencia | Reserva con regla de uso | Absorbe lo que no se pudo prever |
+| Flujo de caja | Calendario de entradas y salidas | Un proyecto pagable puede quedarse sin efectivo |
 
 ## La idea, paso a paso
 
-### Qué entendemos por accesible
+### Qué responde un presupuesto y qué no
 
-Una obra es **accesible** cuando personas con distintas capacidades y tecnologías pueden percibirla, recorrerla, entenderla y usarla. No es un estado binario ni un sello que se pega al final. Depende de quién lee, qué quiere hacer y con qué herramientas. Un libro puede ser accesible para escuchar y no para consultar una tabla.
+Un presupuesto responde a una pregunta condicional: si hacemos la obra de esta manera, con estas personas, en estos días y con estos precios, ¿cuánto costará? La condición es la parte importante. Si cambias la manera, cambia la respuesta.
 
-Los cuatro principios de las pautas WCAG, perceptible, operable, comprensible y robusto, son una buena lista de preguntas también fuera de la web: ¿se puede percibir?, ¿se puede manejar?, ¿se entiende?, ¿funciona con las tecnologías previstas?
+Por eso no existe «el presupuesto de un cortometraje» en abstracto. Existe el de *La última ronda* rodado en dos jornadas, en una sala prestada, con equipo remunerado por día. El mismo guion rodado en una jornada con dos cámaras tendría otra hoja.
 
-### Las necesidades no son categorías cerradas
+Lo que un presupuesto no hace es asegurar que el dinero exista. Eso pertenece al plan de financiamiento, que enumera las fuentes: aportes propios, fondos, socios, ventas anticipadas, donaciones en especie. Son dos documentos distintos y conviene que no se mezclen. El primero dice cuánto cuesta. El segundo dice de dónde saldrá.
 
-![Cuatro cuadrantes de necesidades de acceso: ver, oír, comprender y manipular, con los formatos o ajustes que suelen ayudar en cada caso](../../../assets/diagramas/clases/47-15-1.svg)
+Tampoco es el registro de gastos. Durante la producción llevarás una columna de gasto real junto a la prevista. La diferencia entre ambas es lo que te enseñará a presupuestar la próxima vez.
 
-La figura agrupa necesidades por lo que se hace con un libro: ver, oír, comprender, manipular. Lo que se ve es que cada tipo de dificultad admite varios apoyos. La conclusión es que una persona puede necesitar más de uno, como letra grande y audio. La figura es un mapa de partida y no una clasificación clínica; las personas son expertas en lo que les funciona y hay que preguntarles.
+### Antes de la primera cifra: decidir el alcance
 
-No escribas «para discapacitados». Nombra la necesidad y, cuando la comunidad tenga preferencias de lenguaje, respétalas.
+Escribe en cuatro líneas qué vas a entregar. Duración de la obra, formato, número de jornadas o de funciones, lugar, número de personas y qué versiones saldrán. «Un corto de doce minutos con versión subtitulada y copia para festivales» no cuesta lo mismo que «un corto de doce minutos».
 
-### Diseño universal y ajustes
+El alcance incluye el final. Muchas personas presupuestan hasta el último día de rodaje y descubren después que faltan el montaje, la mezcla, los subtítulos, las copias de entrega y las inscripciones. Una obra terminada que nadie puede ver sigue siendo un gasto sin salida.
 
-El **diseño universal** busca que productos y entornos sirvan a la mayor cantidad posible de personas sin necesidad de adaptaciones posteriores. No elimina los ajustes específicos: braille o lectura fácil pueden requerir versiones propias. La idea es que la base esté bien hecha para que los ajustes sean posibles.
+En un proyecto escénico ocurre algo parecido. El estreno no es el final: hay funciones, reposiciones, traslado de escenografía, almacenamiento y, a veces, una gira. Decide hasta dónde llega tu hoja y dilo en la primera línea.
 
-![Comparación entre añadir accesibilidad al final y diseñarla desde el inicio en coste, calidad y cobertura](../../../assets/diagramas/clases/47-15-3.svg)
+### Capítulos: la forma de la hoja
 
-La comparación muestra que añadir al final obliga a reconstruir información que se perdió, como la estructura de una tabla convertida en imagen. Sostiene la decisión de planear desde el manuscrito. Deja de valer en obras ya publicadas, donde remediar es lo único posible; ahí conviene declarar lo alcanzado y priorizar.
+Un capítulo es un grupo de partidas que comparten fase o función. No hay una división única. Los fondos suelen exigir la suya y, si postulas, usas la de las bases. Para trabajar por tu cuenta sirve esta, que sigue el orden del tiempo:
 
-### La fuente estructurada
+1. Desarrollo: guion, adaptación, registro, investigación, derechos de opción.
+2. Preproducción: producción, casting, búsqueda de locaciones, ensayos.
+3. Rodaje o montaje escénico: equipo, reparto, equipos técnicos, arte, vestuario, locaciones, permisos, comida, transporte.
+4. Postproducción: montaje, sonido, color, música, gráficas.
+5. Entrega y circulación: subtítulos, accesibilidad, copias, difusión, inscripciones.
+6. Generales: seguros, administración, comisiones bancarias, asesoría.
+7. Contingencia.
 
-La base de casi todo formato accesible es un archivo con estructura real: títulos con niveles, listas como listas, tablas con encabezados, notas enlazadas, idioma declarado, orden de lectura lógico. De esa fuente se producen EPUB, PDF etiquetado, letra grande y, con trabajo especializado, braille y audio navegable. Si la maqueta es una colección de cajas de texto flotantes, cada salida se rehace a mano.
+La ventaja de ordenar por fases es doble. Puedes ver cuánto dinero necesitas antes de rodar, y puedes detectar capítulos vacíos. Si «entrega» vale cero, casi siempre es un olvido y no un ahorro.
 
-En el caso de los huertos, las tablas de calendario de siembra deben ser texto con encabezados de fila y columna. Un lector de pantalla necesita saber que «abril» y «tomate» se cruzan en «sembrar en almácigo».
+### La anatomía de una línea
 
-### EPUB accesible
+Cada línea debería poder leerse como una frase: «dos jornadas de alquiler de luces a cien u. m. cada una». En columnas: concepto, cantidad, unidad, precio unitario, subtotal, origen y nota.
 
-El estándar **EPUB Accessibility 1.1**, recomendación del W3C publicada el 17 de octubre de 2024, se apoya en las pautas WCAG y añade requisitos propios de publicaciones, como la navegación por páginas y la sincronización de texto y audio. Exige que el paquete incluya metadatos de accesibilidad, como `accessMode`, `accessibilityFeature` y `accessibilityHazard`, y recomienda un resumen y los modos suficientes. Los metadatos no hacen accesible un libro; informan de lo que tiene. Un metadato falso es peor que su ausencia.
+La **unidad** es lo que más errores causa. «Sonidista: 200» no dice si es por día, por proyecto o por hora. Si la jornada se alarga, ¿se paga más? Escribe la unidad y, cuando se trate de personas, qué incluye: horas de jornada, comidas, traslados, uso de equipo propio.
 
-La especificación fija como mínimo WCAG 2.0 nivel A y recomienda con fuerza la versión más reciente en nivel AA. Verifica la versión vigente antes de declarar conformidad. Las herramientas de validación automática encuentran una parte de los problemas; no juzgan si una descripción tiene sentido.
+Cuando una persona aporta su equipo, separa las dos cosas. Su trabajo es una partida y el alquiler de su cámara es otra, aunque la paguen juntos o la segunda sea gratuita. Si mañana esa persona no puede, sabrás qué tienes que reemplazar.
 
-### PDF: cuidado
+Un aporte gratuito también se anota. Si la sala cultural presta el espacio, escribe su valor estimado y, al lado, que entra como aporte en especie. Así el presupuesto muestra el costo real de la obra y el plan de financiamiento muestra quién lo cubre. Si borras la línea, el día que la sala no esté disponible nadie sabrá cuánto falta.
 
-Un PDF puede ser accesible si está etiquetado correctamente, con orden de lectura, alternativas y estructura. Un PDF hecho de imágenes no lo es. Si la guía se distribuye en PDF, se revisa con lector de pantalla y herramientas, y se ofrece además un formato que permita reorganizar el texto, porque ampliar un PDF de página fija obliga a desplazarse de lado a lado.
+Entre el desglose y la hoja hay una cadena corta que conviene recorrer en el mismo orden cada vez.
 
-### Letra grande
+![Secuencia de cinco pasos que convierte el guion desglosado en partidas, cantidades, precios, origen del dato y total con reserva](../../../assets/diagramas/clases/47-15-1.svg)
 
-La **letra grande** no es ampliar la página. Requiere recomponer: cuerpo generoso, interlineado, alineación a la izquierda, contraste alto, sin texto sobre imagen, tablas que quepan sin reducir, márgenes para sostener. El libro crece en páginas y peso, lo que afecta al precio y a la comodidad. Los tamaños recomendados varían según guía y público; pruébalos con personas y no presentes una cifra como universal.
+La secuencia muestra que la cifra es lo último que aparece: antes hay una necesidad, una cantidad y un precio con origen. La conclusión es que, ante un total discutible, puedes retroceder paso a paso hasta encontrar el eslabón débil. Deja de ser suficiente cuando el desglose está incompleto, porque ningún cálculo posterior recupera una escena que nadie leyó.
 
-### Lectura fácil
+Prueba la cadena con una escena. La hija derrama café sobre el uniforme del guardia. El desglose dice: uniforme, líquido, limpieza, continuidad. La cantidad dice: cuántas tomas se prevén y, por tanto, cuántos uniformes limpios hacen falta. El precio dice: alquiler o compra de cada uno, más lavado. Lo que en el guion era media línea se convierte en tres partidas y en una pregunta para dirección: ¿necesitas ver el derrame o basta con verlo ya manchado?
 
-La **lectura fácil** redacta y presenta información para quienes tienen dificultades de comprensión lectora, y su buena práctica incluye que personas de ese público validen el texto. No es resumir ni infantilizar. Frases cortas, una idea por línea, vocabulario conocido con explicación de términos necesarios, orden claro y apoyo visual pertinente. Puede perder matices; por eso se indica qué versión es y dónde está la completa.
+### Costos fijos, variables y escalonados
 
-### Braille
+Un **costo fijo** no cambia con el volumen dentro del alcance acordado. El guion cuesta lo mismo si ruedas dos días o tres. El diseño del afiche cuesta lo mismo si haces cuatro funciones u ocho.
 
-El **braille** es un sistema táctil de puntos que requiere transcripción especializada. No es sustituir letras automáticamente: las tablas, las imágenes, las notas y la maquetación se rediseñan. Un documento digital bien estructurado puede leerse en una línea braille, pero un libro impreso en braille necesita transcriptores, corrección por lectores braille y producción específica. Cuenta con entidades especializadas y con su calendario. Las imágenes pueden convertirse en gráficos táctiles con un diseño propio.
+Un **costo variable** crece con las unidades. La comida depende de las personas y los días. El derecho de sala puede depender de las funciones o de las entradas vendidas.
 
-### Audio
+Entre ambos está el **costo escalonado**: se mantiene hasta un límite y luego salta. Una furgoneta basta para cierta cantidad de decorado; con un metro cúbico más necesitas dos viajes o un vehículo mayor. Un equipo de producción de una persona alcanza hasta cierto número de gestiones; después hace falta otra.
 
-Un audiolibro puede ser humano o sintético. Para un libro de consulta, la navegación importa más que la voz: poder saltar al capítulo, a la sección de plagas, y volver. Las tablas, figuras y siglas requieren un guion de cómo se leen. El formato DAISY, mantenido por el consorcio DAISY, se creó para libros hablados digitales que combinan audio sincronizado con texto e imágenes, pensados para personas ciegas o con dificultades de acceso a lo impreso. Un archivo de audio largo sin capítulos es poco útil para consultar.
+Reconocerlos sirve para decidir. Si casi todo tu gasto es variable por jornada, cada escena que logres agrupar ahorra mucho. Si casi todo es fijo, alargar una temporada teatral cuesta poco y puede acercarte a recuperar la inversión.
 
-### Descripciones de imágenes
+![Dos columnas que separan los costos que se repiten cada jornada de rodaje de los que se pagan una sola vez](../../../assets/diagramas/clases/47-15-3.svg)
 
-Una **descripción alternativa** transmite la función de la imagen en ese contexto. La guía de imágenes del W3C distingue imágenes informativas, decorativas, funcionales, de texto, complejas y en grupo. Una foto decorativa puede quedar oculta a la tecnología de apoyo; un esquema de rotación de cultivos necesita la relación completa en texto. Describe lo que importa para el propósito: en una guía de huertos, de una plaga importa la forma de las manchas y en qué parte de la hoja aparecen, no el encuadre artístico.
+La figura separa los dos grupos para un rodaje como el de Lucía. Lo que muestra es que una jornada adicional arrastra toda la columna izquierda a la vez. La conclusión es que el calendario es la variable más sensible de un rodaje corto. Deja de valer cuando hay acuerdos a precio cerrado: si el equipo cobra por proyecto, la jornada extra quizá no suba sus honorarios, pero sí su cansancio y la comida.
 
-Escribe las descripciones con quien conoce el contenido y revisa con usuarios. Las generadas por herramientas automáticas suelen describir lo superficial y a veces inventan.
+### De dónde sale cada precio
 
-### Color, contraste y tipografía
+No todos los números pesan igual. Conviene etiquetarlos con cuatro categorías:
 
-La información no puede depender solo del color. El contraste debe ser suficiente y se verifica; las pautas WCAG definen proporciones mínimas para contenido digital. La tipografía debe tener formas distinguibles. No hay una familia que «resuelva» la dislexia; la posibilidad de ajustar tamaño, interlineado y fuente en digital es más útil que imponer una elección.
+- **Cotización (C):** una persona o empresa te dio ese precio para este trabajo. Anota quién, cuándo y hasta cuándo lo mantiene.
+- **Tarifa publicada (T):** aparece en una lista oficial, un convenio o la web del proveedor. Anota la fecha de consulta.
+- **Acuerdo (A):** ya está pactado, idealmente por escrito.
+- **Supuesto (S):** es tu estimación. Anota en qué te basaste.
 
-### Manipulación física
+No es una vergüenza tener supuestos. Todo presupuesto temprano los tiene. El problema es esconderlos, porque quien lee cree que todo el total es igual de sólido.
 
-Quien tiene poca fuerza o movilidad en las manos puede necesitar un libro liviano, que se quede abierto, con páginas fáciles de pasar, o una versión digital con control por teclado, voz o conmutador. Un libro de tapa dura y gran formato puede ser hermoso e inmanejable.
+Una buena práctica es calcular qué parte del total está en cada categoría. Si el ochenta por ciento es supuesto, tu hoja es un boceto y debes presentarla como tal. A medida que cotizas, ese porcentaje baja.
 
-### Probar con personas usuarias
+Una cotización se compara solo con otra que incluya lo mismo. Un alquiler más barato puede no traer baterías, seguro del equipo ni traslado. Pide siempre qué incluye, qué excluye, cómo se paga y qué pasa si cancelas o cambias la fecha.
 
-Las listas y los validadores no dicen si alguien encuentra lo que busca. Pide a personas con distintas necesidades que hagan tareas reales: hallar el calendario de abril, identificar una plaga, abrir el índice. Trabaja con su tecnología y no con la tuya. Paga su tiempo y sus gastos, pide consentimiento, acredita la colaboración si lo desean y devuelve lo que se cambió. Una sola persona no representa a su grupo; aun así su observación vale más que una suposición.
+### Qué cotizar primero
 
-### Declarar con honestidad
+No tienes tiempo para verificar cien líneas con el mismo cuidado. Ordénalas por dos criterios: cuánto pesan y cuán seguro es el dato.
 
-El informe dice qué formatos existen, qué se probó, con qué herramientas, qué falla y cuándo se revisará. «Totalmente accesible» casi nunca es una afirmación sostenible. «EPUB con navegación y descripciones; las tablas del anexo aún no se han revisado con lector de pantalla» permite decidir. Indica un contacto para reportar barreras y responde.
+![Cuatro cuadrantes que cruzan importe alto o bajo con seguridad alta o baja del dato para decidir dónde pedir cotizaciones](../../../assets/diagramas/clases/47-15-2.svg)
 
-### Presupuesto y calendario
+En el cuadrante superior izquierdo están las partidas que pueden hundir el proyecto: caras y dudosas. Ahí empiezas. La figura sostiene una idea simple: las horas de verificación son un recurso y se gastan donde un error dolería más. No sirve para los requisitos obligatorios. Un permiso puede ser barato y seguro en su precio, y aun así detener todo si no llega a tiempo; eso se controla en el calendario, no en esta matriz.
 
-La accesibilidad cuesta: descripciones, transcripción, audio, pruebas, reparaciones. Presupuéstala desde el inicio como parte de la obra. Si el dinero no alcanza para todo, prioriza con los usuarios y declara lo pendiente con plazo. Lo que no puede pasar es dejarlo todo «para después» sin fecha.
+### Personas: el capítulo que más se subestima
 
-### Derechos y excepciones
+En una obra pequeña, la mayor parte del trabajo lo hacen personas, y es fácil tratarlo como si fuera gratis porque son amigas. Decide con cada una qué recibe: pago, pago diferido, participación en ingresos o colaboración voluntaria. Escríbelo.
 
-El Tratado de Marrakech, adoptado en 2013, establece excepciones al derecho de autor para facilitar el acceso a obras publicadas a personas ciegas, con discapacidad visual o con otras dificultades para acceder al texto impreso. Cómo se aplica depende de la legislación de cada país y de quién puede producir y distribuir las copias. No confundas esa excepción con un permiso general para copiar.
+El pago diferido es una deuda condicionada y debe decir a qué condición está sujeta. La participación en ingresos de un cortometraje suele ser una expectativa muy incierta; preséntala como tal. La colaboración voluntaria tiene límites legales en muchos lugares, sobre todo cuando hay ánimo de lucro. Depende de la ley aplicable y no es asesoría legal.
 
-### El recorrido de un proyecto
+Además del honorario hay costos asociados: impuestos, cargas sociales, seguros personales, comisiones de agencia. Cuáles corresponden depende del país y del tipo de relación. No inventes un porcentaje: pregunta a una persona de contabilidad o revisa la norma vigente, y mientras tanto escribe la línea con un supuesto marcado.
 
-![Secuencia de seis pasos para un proyecto accesible: conocer lectores, decidir formatos, estructurar, describir, probar con usuarios e informar](../../../assets/diagramas/clases/47-15-2.svg)
+No olvides el tiempo que no se ve. Los ensayos, las pruebas de vestuario, los viajes de reconocimiento y las repeticiones de sonido también son trabajo.
 
-La secuencia ordena las decisiones: primero conocer a quienes leerán, después elegir formatos, estructurar la fuente, describir, probar e informar. Lo que se ve es que la prueba y la declaración no son el final decorativo, sino la forma de saber si lo anterior funcionó. La conclusión es que las decisiones tempranas condicionan todo: si no se conoce a los lectores, se eligen formatos por costumbre. La figura deja de valer como línea recta porque la prueba devuelve al diseño, y eso es exactamente lo que debe pasar.
+### Equipos, arte, locaciones y logística
 
-Fija en el calendario una revisión temprana con un capítulo de muestra. Descubrir en el primer capítulo que las tablas no se leen cuesta una tarde; descubrirlo en el último cuesta rehacer el libro.
+En equipos, piensa en sistema y no en objeto. Una cámara sin soportes, tarjetas, copias de respaldo y energía no filma. Una luz sin trípode, cable largo y contrapeso puede ser inútil o peligrosa.
 
-### Orden de lectura
+En arte y vestuario, presupuesta compra, alquiler, confección, arreglos, limpieza, devolución y reposición. Si una prenda se mancha en la escena, probablemente necesites dos iguales.
 
-El **orden de lectura** es la secuencia en que una tecnología de apoyo presenta el contenido. No siempre coincide con lo que se ve: en una página de dos columnas con recuadros, el lector de pantalla puede saltar del primer párrafo al recuadro y del recuadro a la mitad de la segunda columna. Define en la fuente qué va primero y comprueba. Los recuadros que interrumpen conviene ubicarlos donde una persona querría oírlos: después del párrafo que los menciona, no en medio de una frase.
+En locaciones, además del alquiler están el permiso, el seguro que exija el propietario, el acceso fuera de horario, el personal que abre y cierra, la electricidad y la limpieza. Una casa prestada puede costar una reparación.
 
-Las notas al pie deben poder abrirse y volver. Una nota leída en mitad de una oración rompe la comprensión; una que no se puede encontrar, la pierde.
+La logística es comida, agua, transporte, estacionamiento, baños y un lugar donde resguardarse. Son partidas modestas cuya ausencia se nota de inmediato. Calcúlalas por persona y por día, con el equipo completo, incluidas las visitas previsibles.
 
-### Navegación y puntos de entrada
+### Postproducción y entrega
 
-Quien ve hojea; quien escucha necesita saltar. Los títulos con niveles coherentes, un índice enlazado y una lista de tablas e ilustraciones permiten llegar. En una guía de consulta, además, conviene que los nombres de las secciones usen las palabras que la persona buscaría: «Plagas del tomate» y no «Enemigos en la mesa». La búsqueda es otra puerta y solo funciona con texto real.
+El montaje se suele estimar en días o a precio cerrado con un número de rondas de cambios. Escribe cuántas. Sin ese límite, una versión más es siempre posible y nadie sabe quién la paga.
 
-### Lengua y abreviaturas
+El sonido incluye limpieza de diálogo, efectos, ambientes, música y mezcla. La música original se paga a quien compone y puede requerir intérpretes y estudio. La música ajena requiere permisos, tema de Derechos musicales y de imagen en producción.
 
-Declara el idioma del documento y marca los fragmentos en otra lengua, para que la voz sintética los pronuncie de forma razonable. Expande las siglas en su primera aparición y revisa cómo se leen en voz alta: unidades como «cm» o signos como «x» entre medidas pueden leerse de manera confusa. Escucha el capítulo completo al menos una vez; los oídos encuentran problemas que los ojos no ven, como cifras leídas dígito a dígito o enumeraciones que no anuncian cuántos elementos tienen.
+La entrega tiene sus propias exigencias: formatos, subtítulos, audiodescripción, copias de seguridad, material de prensa. Si la accesibilidad entra al presupuesto desde el principio, es una partida. Si aparece al final, es un problema.
 
-### Gráficos complejos
+### Derechos, permisos y otras líneas sin objeto visible
 
-Un gráfico de rotación de cultivos o un mapa del huerto no caben en una frase. Ofrece un resumen que diga qué muestra y la conclusión, y después el detalle en una tabla o lista. Así la persona decide cuánto escuchar. La descripción no debe añadir información que no está en la imagen ni omitir la que sí importa. Si hay un dato dudoso en el gráfico, se arregla en la fuente, no se disimula en la descripción.
+Hay gastos que no compran nada que se pueda tocar y por eso se escapan. Son las licencias de música, texto o imagen, los registros, las tasas de permisos, la asesoría para revisar un contrato, las traducciones y las comisiones por enviar dinero a otro país.
 
-### Trabajar con entidades y personas expertas
+Trátalos como cualquier partida, con una precaución: muchas veces no conocerás el precio hasta que la persona titular responda, y puede responder que no. En ese caso la línea lleva dos datos: el supuesto y la alternativa. «Canción de la radio: supuesto 250; si no hay licencia, composición original o silencio». Así el proyecto no queda atado a algo que no controla.
 
-Las organizaciones de personas ciegas, las de lectura fácil y las bibliotecas especializadas conocen necesidades y formatos que el equipo editorial no. Contáctalas pronto, con el plan y preguntas concretas. No pidas una validación gratuita a último momento. Acuerda plazos, coste, alcance y cómo se recogerán las observaciones. Sus aportes pueden cambiar la jerarquía de prioridades: quizá la versión más pedida no sea la que supusiste.
+Las tasas y permisos suelen tener plazos de tramitación. El presupuesto registra el costo y el calendario registra la fecha límite para pedirlos; anota en la columna de notas el vínculo entre ambos.
 
-### El contrato y la cesión de formatos
+### Contingencia: una reserva con reglas
 
-Para publicar en audio, braille o lectura fácil hay que revisar qué derechos se tienen. Un contrato de edición impresa puede no incluir audio, y la ilustración o la fotografía pueden tener licencias limitadas a ciertos formatos. Antes de prometer una versión, comprueba los permisos de texto, imágenes y voz, y deja en los acuerdos la posibilidad de producir formatos accesibles. Existen excepciones legales en muchos países, pero no amparan cualquier uso ni a cualquiera.
+La **contingencia** es dinero reservado para lo que no puedes identificar con precisión. No es un fondo para caprichos ni un sustituto de partidas que ya sabes que faltan. Si sabes que va a llover en esa estación y necesitas carpa, pon la carpa.
 
-### Mantener los formatos
+Se expresa a menudo como un porcentaje del subtotal. No hay una cifra correcta universal y algunos fondos fijan un máximo, así que revisa las bases. Lo que sí puedes hacer es razonarla: más alta si hay exteriores, niños, animales, efectos, muchos supuestos o un equipo sin experiencia; más baja si casi todo está cotizado y el espacio es controlado.
 
-Cada corrección del libro debe propagarse a todos los formatos. Si la corrección de un calendario llega al impreso y no al audio, las personas que escuchan siembran con la información vieja. La fuente única ayuda, pero cada salida se vuelve a probar en lo que cambió. Anota la versión en cada archivo y en la declaración.
+Escribe la regla de uso. Quién autoriza, para qué sirve, cómo se registra y qué pasa si se agota. Por ejemplo: «La autoriza la productora; se anota motivo y monto; si queda menos de la mitad antes de la segunda jornada, se revisa el plan».
 
-### Preguntar antes de decidir
+Compara siempre la reserva con el riesgo más caro que sí conoces. Si tu contingencia es menor que el costo de repetir un día, sabes que un día perdido no está cubierto y debes decidir qué harías.
 
-Una consulta breve al principio ahorra meses. No preguntes «¿quieres un libro accesible?», porque todos dirán que sí. Pregunta cómo leen ahora libros parecidos, con qué aparato y programa, qué hacen cuando algo no se puede leer, qué parte del libro usarían primero y qué formato ya tienen. Las respuestas suelen cambiar las prioridades: una persona con baja visión quizá prefiera un archivo que pueda ampliar en su tableta a un impreso en letra grande; otra, al revés, porque la pantalla le fatiga. No hay un formato mejor, hay uno que funciona para alguien en una situación.
+### Flujo de caja: tener no es lo mismo que cobrar a tiempo
 
-Registra las respuestas sin datos personales innecesarios, con consentimiento y diciendo para qué se usarán. Devuelve al grupo lo que decidiste y por qué, incluidas las peticiones que no pudiste atender.
+Un proyecto puede tener todo su financiamiento confirmado y quedarse sin efectivo. Ocurre cuando el fondo paga una parte al firmar y el resto contra rendición, mientras los proveedores piden adelanto.
 
-### Accesibilidad en el proceso, no solo en el producto
+El flujo de caja es una segunda tabla: en las filas, las semanas o meses; en las columnas, lo que entra, lo que sale y el saldo acumulado. Basta con que el saldo sea negativo una semana para que necesites un anticipo, un préstamo, un cambio de fecha de pago o un aplazamiento.
 
-Quienes colaboran en el libro también pueden tener necesidades de acceso: una autora que usa lector de pantalla, un revisor que necesita letra grande. Si las pruebas, los contratos y las correcciones se envían como imágenes escaneadas, se les excluye del trabajo. Usa documentos con texto real y comentarios accesibles, ofrece plazos realistas y pregunta cómo prefieren recibir las marcas. La coherencia entre lo que se publica y cómo se trabaja también es parte del compromiso.
+Los préstamos puente tienen costo y riesgo: si el fondo se retrasa, la deuda sigue. No los pongas en el plan sin saber quién responde.
 
-### Seguridad de los archivos y protección
+### Presupuesto escénico: lo que cambia
 
-Algunas protecciones de archivos impiden que la tecnología de apoyo lea el texto o que se amplíe. Antes de aplicar una restricción, comprueba su efecto con un lector de pantalla. El bloque sobre DRM y protección explica las opciones; la decisión debe considerar que una protección mal configurada puede convertir un formato accesible en inútil.
+En teatro, danza o lectura con público, el gasto se divide en dos grandes momentos: la creación, que se paga una vez, y la explotación, que se paga por función. Creación incluye dirección, ensayos, diseño, construcción de escenografía y vestuario. Explotación incluye intérpretes y técnicos por función, sala, derechos, taquilla, difusión continuada y traslado.
 
-### Cómo se comprueba con tus propias manos
+Esa división permite calcular después el punto de equilibrio, que trabajarás en Producción de teatro: sala, gira y público. Por ahora basta con que no sumes todo en un solo montón.
 
-Antes de invitar a personas usuarias, haz tú una revisión básica; así su tiempo se gasta en lo que solo ellas pueden descubrir. Recorre el documento solo con el teclado y mira si siempre se ve dónde estás. Aumenta el texto y comprueba que no se corte ni se superponga. Pásalo a escala de grises. Activa el lector de pantalla de tu sistema y escucha dos páginas con los ojos cerrados. Intenta encontrar una tabla y leer una celda concreta. Cada tropiezo va a una lista con la página y lo que esperabas que pasara.
+El ensayo pagado, el alquiler de la sala de ensayo y el almacenamiento de decorados entre funciones se olvidan con facilidad. También la reposición: si vuelves a montar la obra meses después, habrá ensayos de repaso.
 
-Esta revisión no certifica nada. Quien no usa un lector de pantalla a diario lo hace de forma muy distinta de quien sí, y puede pasar por alto barreras enormes o creer que algo es grave cuando tiene solución sencilla. Úsala como limpieza previa.
+### El umbral que te obliga a parar
 
-### Qué pasa con las imágenes decorativas
+Antes de empezar a gastar, decide con quien financia cuál es el punto a partir del cual no sigues sin reunirte de nuevo. Puede ser un porcentaje de la reserva consumida, un proveedor que sube su precio o una fuente de dinero que no se confirma a una fecha.
 
-No toda imagen necesita descripción. Una línea ornamental o una fotografía puesta para dar ambiente, si no añade información, debe quedar marcada para que la tecnología de apoyo la ignore. Describirlo todo, incluido cada adorno, llena la lectura de ruido y obliga a la persona a escuchar cosas sin valor antes de llegar a lo que buscaba. La decisión se toma caso por caso: la misma foto de un huerto puede ser decorativa en la portada de un capítulo y esencial en la sección que enseña a reconocer un diseño de bancales. Anota la decisión en la ficha de imagen para que quien mantenga el libro no la cambie por error.
+Escríbelo con la forma «si ocurre esto, hacemos aquello». Por ejemplo: «Si el 1 del mes previo al rodaje la sala no ha confirmado por escrito, no se pagan adelantos de equipo». El valor de la regla está en haberla pensado cuando todavía no había presión. A mitad de un rodaje, con el equipo citado, casi cualquier gasto parece justificado.
 
-### Idiomas y culturas de la comunidad sorda
+También conviene decidir qué ocurre con lo que sobre. Algunos financiadores exigen devolver saldos; otros permiten reasignarlos con autorización. Depende de las bases o del acuerdo.
 
-Para muchas personas sordas la lengua de señas es su primera lengua y el texto escrito en otra lengua puede resultarles menos accesible de lo que se supone. Si el libro va dirigido a esa comunidad, considera versiones en vídeo en lengua de señas, realizadas por personas competentes, y consúltalo con organizaciones de la comunidad. No presentes el texto escrito como solución universal para quien no oye.
+### Recortar sin engañarse
 
-### Tablas que de verdad se pueden usar
+Cuando el total supera lo posible, hay tres caminos honestos: reducir el alcance, cambiar la manera de producir o conseguir más recursos. Reducir el alcance es quitar una locación, un personaje o una secuencia. Cambiar la manera es agrupar escenas, compartir equipos, acordar un canje. Conseguir recursos toma tiempo.
 
-Las tablas concentran muchos fallos. Cada una necesita encabezados marcados como tales, un título que diga qué contiene y una estructura sin celdas unidas de forma caprichosa. Si una tabla tiene dos niveles de encabezado, pregunta si conviene dividirla en dos más sencillas. No uses tablas para colocar elementos en columnas cuando no hay relación entre filas y columnas, porque la tecnología de apoyo las anunciará como datos y confundirá. En la guía de huertos, el calendario de doce meses y veinte cultivos puede ser enorme: ofrece además una vista por cultivo, «el tomate se siembra en almácigo en tal mes», que se escucha y se lee sin buscar coordenadas.
+Hay un cuarto camino que no es honesto: bajar precios en la hoja sin que nadie haya aceptado cobrarlos, borrar la contingencia o suponer que la segunda jornada no hará falta. El total mejora y el proyecto empeora.
 
-Comprueba también la versión impresa en letra grande. Una tabla que no cabe no se reduce: se reorganiza, se divide o se gira la página, con los encabezados repetidos en cada parte.
+Cuando recortes, anota qué pierde la obra. Si se elimina la escena del patio, quizá haya que explicar en un diálogo lo que ahí se veía. Esa decisión es de dirección y producción juntas.
 
-### Enlaces y remisiones
+### Versiones y control de cambios
 
-Un enlace que dice «aquí» no informa cuando se lee en una lista de enlaces, que es como muchas personas los recorren. Escribe el destino en el texto del enlace: «calendario de siembra de primavera». En el impreso, las remisiones deben decir la página o el apartado, y no solo «arriba» o «al lado», posiciones que dejan de existir en otros formatos.
+Un presupuesto vive varias semanas y cambia. Guarda cada versión con fecha y una nota de qué cambió. «v3: se cotizó el sonido, sube 60; se prestan las luces, pasa a especie». Sin ese registro, dos personas discuten sobre hojas distintas sin saberlo.
 
-### Audio que se puede consultar
+Usa fórmulas y no sumas escritas a mano. Comprueba el total por un segundo camino, por ejemplo sumando capítulos y sumando líneas. Si no coinciden, hay una fila fuera del rango.
 
-Si la guía tiene audio, piensa en cómo se usará en el huerto, con las manos ocupadas. Capítulos cortos, con nombres claros al inicio de cada uno, permiten ir a la sección que se necesita. Al empezar un bloque, anuncia cuántos elementos tiene una lista. Si hay un número importante, como una distancia entre plantas, díselo dos veces o de una forma que se recuerde, y ofrece el mismo dato en el texto.
+### Preguntas frecuentes sobre presupuestos
 
-### Priorizar cuando no alcanza para todo
+**¿Debo incluir mi propio trabajo?** Sí. Puedes aportarlo sin cobrar y anotarlo como aporte en especie, pero el presupuesto debe mostrar que existe.
 
-Con recursos limitados, ordena el trabajo por el daño que causa no hacerlo. Primero, lo que impide usar el libro: texto que no es texto, orden de lectura roto, información que solo está en una imagen o en un color. Después, lo que obliga a un esfuerzo desproporcionado: navegación deficiente, tablas confusas. Al final, lo que mejora la comodidad. Cruza ese orden con lo que las personas consultadas van a hacer antes: si todas buscan el calendario, el calendario va primero aunque sea lo más laborioso.
+**¿Puedo redondear?** Puedes redondear el total presentado si lo dices y conservas el detalle. No redondees partida por partida para que el número quede bonito.
 
-Escribe la lista con su coste estimado y la decisión de cada punto: se hace ahora, se hace en tal fecha o no se hará y por qué. Un «no se hará» explícito permite a la persona buscar otra vía, y obliga al equipo a defender la decisión.
+**¿Sirven las cifras de otro proyecto?** Como punto de partida para un supuesto, si las marcas así. Los precios cambian con el lugar, la fecha y las condiciones.
 
-### Responder a una barrera reportada
-
-Cuando alguien avisa de que no puede leer algo, contesta pronto, aunque todavía no tengas solución. Pide lo mínimo para reproducir el problema: qué formato, qué aparato y programa, qué intentaba hacer. No pidas que demuestre su discapacidad. Ofrece una alternativa inmediata, como enviar el dato en texto, mientras se corrige el archivo. Cuando esté resuelto, avisa y agradece. Cada reporte es una prueba gratuita que alguien te regaló; regístralo junto a las demás y revisa si el mismo fallo está en otros libros del catálogo.
-
-### La ficha de accesibilidad para quien compra
-
-Antes de comprar o pedir un libro en préstamo, una persona necesita saber si le servirá. Redacta una ficha corta junto a la descripción comercial y a la del catálogo: formatos disponibles, si el texto se puede ampliar y reorganizar, si tiene navegación por títulos, si las imágenes están descritas, si hay audio y de qué tipo, y qué queda fuera. Usa palabras que la persona entienda, no solo códigos. Los metadatos estructurados sirven a las máquinas y a las tiendas; la frase clara sirve a quien decide. Ambos deben decir lo mismo, y deben actualizarse cuando cambie el archivo. La clase de Metadatos de accesibilidad desarrolla cómo se codifican.
-
-### Aprender de lo que no se logró
-
-Al cerrar el proyecto, reserva una reunión para anotar qué barreras aparecieron tarde, qué decisión las causó y qué se hará distinto. Guarda la plantilla de descripción, la lista de comprobación y los contactos para el siguiente libro. La accesibilidad mejora cuando la experiencia pasa de un proyecto a otro y no vive solo en la memoria de una persona que puede marcharse.
-
-### Accesibilidad de los anexos y materiales que acompañan
-
-Las láminas, los códigos, las plantillas descargables y la web del libro forman parte de la obra. Si el calendario imprimible es una imagen o el enlace lleva a un formulario que solo funciona con ratón, la persona se queda fuera en el último paso. Inclúyelos en el inventario desde el principio y pruébalos como cualquier capítulo. Un anexo que no se pueda hacer accesible a tiempo debe declararse con la alternativa que se ofrece.
-
-### Un contraejemplo de accesibilidad de fachada
-
-Un libro anuncia en su cubierta un sello de «accesible», incluye un archivo digital con un título único para todo el texto, imágenes sin descripción y un botón de audio que lee la página como una sola masa. Cumple la apariencia y no permite hacer nada. La persona pierde tiempo comprando, probando y reclamando. Una declaración modesta con pocas cosas bien hechas es preferible a una promesa vacía.
+**¿Qué hago si el fondo pide categorías distintas?** Conserva tu hoja de trabajo y crea una tabla de correspondencia que lleve cada línea a la categoría de las bases. No reescribas las cifras a mano.
 
 ## Ejemplo guiado
 
-### Caso 1: la guía de huertos
+### Primer borrador de Lucía (ficticio)
 
-Todos los datos son ficticios.
+Lucía escribe:
 
-**Antes** (nota de la maqueta): «Versión accesible: pendiente».
+> Cámara 300. Actores 500. Comida 100. Edición 400. Varios 200. Total: 1500.
 
-**Después**, el plan:
+No hay unidades, días, origen ni reserva. No puede saber qué pasa si el rodaje dura más, ni si «actores» incluye el ensayo, ni qué es «varios».
 
-| Formato | Para quién | Estado | Responsable |
-| --- | --- | --- | --- |
-| EPUB con estructura | Lector de pantalla y ajuste de letra | En producción | Estela |
-| Letra grande impresa | Baja visión | Prototipo | Diseño |
-| Audio con capítulos | Quien prefiere o necesita escuchar | Presupuestado | Biblioteca |
-| Lectura fácil | Dificultad de comprensión | Selección de capítulos | Equipo con validadores |
-| Braille | Quien lo pida | Contacto con transcriptores | Biblioteca |
+### Segundo borrador: con alcance y capítulos
 
-**Descripción.** Una foto de hojas con manchas. Antes: «foto de una planta». Después: «Hoja de tomate con manchas circulares marrones con borde amarillo, más numerosas en las hojas bajas; así suele verse esta plaga según la guía».
+Primero fija el alcance: doce minutos, dos jornadas, una locación interior prestada, tres intérpretes, ocho personas de equipo, copia subtitulada y envío a algunos festivales. Luego construye la hoja. Estas son sus líneas principales, todas inventadas:
 
-La frase «según la guía» evita presentar el diagnóstico como certeza de la imagen.
+| Capítulo | Partidas resumidas | Cálculo | Subtotal | Origen |
+| --- | --- | --- | --- | --- |
+| A. Desarrollo | Guion y registro | 300 + 30 | 330 | A, T |
+| B. Preproducción | Producción 4 días, sala de casting, reconocimiento | 320 + 50 + 60 | 430 | S |
+| C. Personas en rodaje | 8 técnicos y 3 intérpretes, 2 días | 1120 + 540 | 1660 | A, S |
+| D. Equipos, arte y locación | Cámara, luces, sonido, arte, sala y permiso | 620 + 350 + 280 | 1250 | C, S |
+| E. Logística | 11 personas, 2 días a 15, y transporte | 330 + 180 | 510 | S |
+| F. Postproducción | Montaje 8 días, sonido, color, música | 480 + 250 + 150 + 200 | 1080 | C, S |
+| G. Generales | Seguro y administración | 150 + 100 | 250 | S |
+| H. Entrega y circulación | Subtítulos e inscripciones | 120 + 200 | 320 | S |
 
-**Prueba.** Ramiro busca el calendario de abril. La tabla es navegable pero el encabezado de columna no se anuncia. Se corrige el marcado y se repite: lo encuentra. Una persona con temblor no puede pasar las hojas del prototipo en letra grande; se cambia la encuadernación a una que quede abierta.
+Subtotal: 5830 u. m. Contingencia del diez por ciento: 583. Total: 6413.
 
-### Caso 2: la declaración
+El salto de 1500 a 6413 no significa que el proyecto se haya encarecido. Antes no estaba contado.
 
-**Antes:** «Este libro es completamente accesible».
+### Simular una jornada más
 
-**Después:**
+Lucía pregunta qué pasa si el guion no cabe en dos días. Suma lo que se repite por jornada: equipo 560, reparto 270, equipos 310, comida 165, transporte 90, locación 100. Son 1495 u. m., sin contar montaje adicional ni un posible permiso nuevo.
 
-> Disponemos de EPUB con índice navegable y descripciones en las imágenes informativas, probado por una persona usuaria de lector de pantalla el 27 de diciembre de 2026. La versión en lectura fácil cubre dos capítulos. No hay todavía versión braille; puede pedirla a la biblioteca. Si encuentra una barrera, escríbanos.
+La contingencia es 583. No alcanza ni para la mitad de un día. Con ese dato decide antes de rodar: ensayará en la locación la tarde anterior, agrupará los planos por posición de luz y marcará dos planos como prescindibles. También deja escrito que un tercer día requiere aprobación de quien financia.
 
-Cada frase puede comprobarse.
+### Presentar la incertidumbre
 
-### Caso 3: el calendario que se leía mal
+En `supuestos.md` escribe: «El sonido y la cámara están cotizados. El arte, la comida, el transporte y los honorarios no pactados son supuestos. La sala se presta de palabra; si no se confirma por escrito, falta una partida de alquiler sin cotizar. No se han calculado cargas ni impuestos: pendiente de consulta».
 
-Tras la primera corrección, Ramiro informa que la tabla ya anuncia los encabezados, pero que las celdas vacías se leen como silencio y no sabe si no hay siembra o si falta el dato. La diferencia importa. Estela pide a la autora que complete cada celda: «no sembrar» cuando corresponda y «sin dato» cuando no lo haya. Además, en el original impreso las casillas de color se traducen por palabras. La tabla queda igual de compacta para quien ve y deja de ser ambigua para quien escucha. El cambio se anota en el informe y se replica en la versión en letra grande, porque el mismo problema habría afectado a quien lee con dificultad las casillas pálidas.
+Es un texto incómodo y útil. Quien lee sabe qué preguntar.
+
+### El mismo método en un escenario
+
+Lucía imagina además una versión teatral de *La última ronda*, con ocho funciones en la sala cultural. Las cifras vuelven a ser ficticias.
+
+La creación incluye veinte sesiones de ensayo para tres intérpretes a 30 u. m. por persona y sesión (1800), dirección a precio cerrado (600), escenografía y vestuario (700) y diseño de luces (250). Son 3350 u. m., que se pagan haya una función u ocho.
+
+Cada función incluye tres intérpretes a 60 (180), una persona técnica (50), sala por acuerdo (70) y derechos de la música (20). Son 320 u. m. por función; ocho funciones suman 2560.
+
+El total antes de reserva es 5910. Si Lucía reduce a cuatro funciones, no paga la mitad: paga 3350 más 1280, es decir, 4630. La temporada se acorta a la mitad y el gasto baja apenas algo más de una quinta parte, mientras las entradas posibles caen mucho más. Esa comparación, que no se ve en un total único, es la razón para separar creación de explotación.
 
 ## Práctica
 
-### Taller: informe de accesibilidad
+### Taller: del alcance a una hoja defendible
 
-**Materiales.** Un libro o documento propio o público que puedas analizar, un lector de pantalla disponible en tu equipo, una herramienta de contraste y, si es posible, una persona usuaria.
+Materiales: una hoja de cálculo, un guion o escaleta de entre cinco y quince minutos (propio, o una obra breve que puedas usar), el desglose de la clase de plan de rodaje si lo tienes. Tiempo estimado: tres horas y media.
 
-**Tiempo.** Unas tres horas.
+1. Escribe el alcance en cuatro líneas en `supuestos.md` (quince minutos).
+2. Crea las columnas: capítulo, concepto, cantidad, unidad, precio, subtotal, origen, nota (quince minutos).
+3. Recorre el desglose escena por escena y convierte cada necesidad en una línea (una hora).
+4. Añade lo que el guion no menciona: comida, transporte, seguro, respaldo, entrega (veinte minutos).
+5. Asigna precios y etiqueta C, T, A o S. Pide al menos una cotización real, por escrito, para una partida cara (cuarenta minutos, más la espera).
+6. Calcula subtotales con fórmulas, fija la contingencia y redacta su regla (veinte minutos).
+7. Simula tres cambios: una jornada más, pérdida de la locación prestada y un recorte del quince por ciento (treinta minutos).
 
-1. **Lectores y tareas (20 min).**
-2. **Inventario (30 min).** Títulos, tablas, imágenes, notas.
-3. **Recorrido (30 min).** Con lector de pantalla y solo con teclado.
-4. **Descripciones (30 min).** Tres imágenes según su función.
-5. **Formatos (20 min).** Cuáles, para quién y con qué coste.
-6. **Declaración (20 min).** Honesta y corta.
-7. **Plan (30 min).** Pendientes, responsables y fechas.
-
-**Entregables.** `informe-accesibilidad.md`, `descripciones.md` y `plan-pendientes.md`.
+Entregables: `presupuesto.ods`, `supuestos.md` y `escenarios.md`.
 
 ## Ejercicios
 
-### 1. Función antes que apariencia
+### 1. Pon unidades
 
-Describe la misma imagen para dos libros con propósitos distintos.
+Reescribe «Maquillaje: 180» como una línea completa.
 
-**Criterio de aceptación:** las dos descripciones difieren por su función. **Pista:** pregunta qué perdería quien no la ve.
+Criterio de aceptación: incluye cantidad, unidad, precio unitario y qué cubre. Pista: distingue honorario de materiales.
 
-### 2. Tabla a texto
+### 2. Clasifica costos
 
-Convierte un calendario en tabla accesible y en una lista.
+Clasifica como fijo, variable o escalonado: diseño de afiche, comida, alquiler de un camión, derechos calculados por entrada, construcción de un decorado.
 
-**Criterio:** ambas permiten responder la misma pregunta. **Solución comentada:** la lista sirve cuando las dimensiones son pocas.
+Criterio: justificas cada caso respecto de una variable concreta. Solución comentada: el afiche y el decorado son fijos para la temporada; la comida y los derechos por entrada son variables; el camión es escalonado.
 
-### 3. Recorrido con lector de pantalla
+### 3. Detecta lo que falta
 
-Anota cinco barreras en un documento.
+Toma la tabla de Lucía y propone cuatro partidas que podrían faltar.
 
-**Criterio:** cada una con tarea, síntoma y arreglo propuesto. **Pista:** salta por títulos y tablas.
+Criterio: cada una nace de una necesidad del proyecto, no de una lista genérica. Pista: piensa en copias de respaldo, maquillaje, limpieza de la sala, accesibilidad más allá del subtitulado.
 
-### 4. Declaración sincera
+### 4. Razona la reserva
 
-Reescribe «libro accesible para todos».
+Propón una contingencia para una función al aire libre y otra para una lectura en una biblioteca.
 
-**Criterio:** enumera qué hay, qué falta y cómo se probó. **Pista:** evita «todos».
+Criterio: dices qué riesgo hace distintas a las dos y qué no debe cubrir la reserva. Pista: la lluvia previsible se presupuesta como partida.
 
-### 5. Presupuesto priorizado
+### 5. Construye un flujo de caja
 
-Con recursos limitados, ordena cinco mejoras.
+Un fondo ficticio paga el 40 % de 3000 al firmar y el resto dos meses después del estreno. Tienes gastos de 800 en el primer mes, 2000 en el segundo y 200 en el tercero.
 
-**Criterio:** justifica el orden con usuarios y tareas. **Pista:** lo que bloquea el acceso va antes que lo que lo incomoda.
+Criterio: muestras el saldo mes a mes e indicas cuándo falta dinero. Solución: entran 1200; tras el primer mes quedan 400; en el segundo el saldo cae a menos 1600; en el tercero, a menos 1800. Debes resolverlo antes de firmar.
+
+### 6. Recorta con consecuencias
+
+Reduce el total de Lucía en 900 u. m.
+
+Criterio: ningún precio baja sin acuerdo, la contingencia se conserva y cada recorte declara qué pierde la obra.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| PDF de imágenes | Se pensó solo en la vista | Texto real y etiquetado |
-| «Accesible» sin pruebas | Se confió en validador | Probar con personas |
-| Descripciones genéricas | Sin contexto de función | Escribir según propósito |
-| Letra grande como ampliación | No se recompuso | Rediseñar la página |
-| Lectura fácil sin validar | Atajo de redacción | Validar con destinatarios |
-| Metadatos que prometen de más | Copiados de una plantilla | Declarar solo lo verificado |
+| Total redondo sin detalle | Se estimó el resultado y no las partes | Reconstruir por cantidad, unidad y precio |
+| Faltan comida y transporte | Se presupuestó solo lo artístico | Recorrer una jornada completa, hora por hora |
+| Favores borrados de la hoja | Se confunde gratuito con sin costo | Anotar valor estimado y aporte en especie |
+| Todo parece igual de cierto | No se marca el origen | Etiquetar C, T, A o S |
+| Contingencia gastada en la primera semana | No hay regla de uso | Definir autorización y registro |
+| El rodaje se detiene con fondos aprobados | No se calculó el flujo de caja | Tabla mensual de entradas y salidas |
+| La hoja no coincide con el plan | Se actualizó uno solo | Cambiar plan y presupuesto en la misma revisión |
 
-Los dos errores más graves son la promesa falsa, que hace perder tiempo y confianza a quien más necesita certeza, y dejar la accesibilidad para una versión que nunca llega.
+El error más grave es la incoherencia entre plan y presupuesto. Si el calendario muestra tres jornadas y la hoja paga dos, uno de los documentos es falso, y quien evalúa el proyecto lo notará. El segundo en gravedad es presentar supuestos como cotizaciones: daña la confianza justo cuando la necesitas.
 
 ## Autoevaluación
 
-**1. ¿Por qué un validador no basta?**
+1. ¿Por qué un presupuesto es una respuesta condicional?
 
 <details><summary>Respuesta</summary>
 
-Detecta parte de los problemas técnicos, pero no si las descripciones tienen sentido ni si la tarea se puede completar.
+Porque el total depende del alcance, el plan, las personas y los precios supuestos. Si cambia cualquiera de ellos, cambia la respuesta. Por eso el alcance se escribe antes de las cifras.
 
 </details>
 
-**2. ¿Qué diferencia letra grande de ampliar un PDF?**
+2. ¿Qué diferencia hay entre presupuesto y plan de financiamiento?
 
 <details><summary>Respuesta</summary>
 
-La letra grande recompone la página; ampliar obliga a desplazarse y no resuelve tablas ni imágenes.
+El presupuesto dice cuánto cuesta hacer la obra. El plan de financiamiento dice de qué fuentes saldrá ese dinero o esos aportes, y en qué estado está cada una.
 
 </details>
 
-**3. ¿Es la lectura fácil un resumen?**
+3. ¿Por qué se anota un espacio prestado?
 
 <details><summary>Respuesta</summary>
 
-No. Reescribe y presenta para mejorar la comprensión, con validación de destinatarios, indicando qué versión es.
+Para que el costo real sea visible y porque el préstamo puede caerse. La línea muestra qué habría que cubrir y el plan de financiamiento indica que hoy entra como aporte en especie.
 
 </details>
 
-**4. ¿Qué requisito de estructura facilita varios formatos?**
+4. ¿Qué es un costo escalonado?
 
 <details><summary>Respuesta</summary>
 
-Una fuente con títulos, listas, tablas y orden reales, no cajas sueltas.
+Uno que se mantiene hasta cierto volumen y luego salta, como un vehículo que basta hasta que la carga exige un segundo viaje o uno mayor.
 
 </details>
 
-**5. ¿Qué describen los metadatos de accesibilidad de un EPUB?**
+5. ¿Qué no debe cubrir la contingencia?
 
 <details><summary>Respuesta</summary>
 
-Los modos de acceso, las características y los riesgos; informan de lo que hay, no lo crean.
+Gastos ya identificados que simplemente se omitieron, ni mejoras decididas sobre la marcha. Sirve para imprevistos, con autorización y registro.
 
 </details>
 
-**6. ¿Qué permite el Tratado de Marrakech?**
+6. ¿Qué partida conviene cotizar primero?
 
 <details><summary>Respuesta</summary>
 
-Excepciones al derecho de autor para producir y distribuir copias accesibles a ciertas personas, según la legislación que lo implemente.
+La que es a la vez cara e incierta, porque un error ahí cambia la viabilidad del proyecto.
 
 </details>
 
-**7. ¿Qué debe incluir una declaración honesta?**
+7. ¿Puede faltar efectivo aunque el total esté financiado?
 
 <details><summary>Respuesta</summary>
 
-Formatos, pruebas realizadas, limitaciones, plazos y un contacto para reportar barreras.
+Sí, si los ingresos llegan después de los pagos. Se detecta con un flujo de caja por periodos y saldo acumulado.
+
+</details>
+
+8. En el ejemplo, ¿por qué importa que un día extra cueste 1495?
+
+<details><summary>Respuesta</summary>
+
+Porque supera con mucho la reserva de 583. Obliga a proteger el calendario antes de rodar y a decidir quién autorizaría un tercer día.
 
 </details>
 
@@ -405,71 +425,69 @@ Formatos, pruebas realizadas, limitaciones, plazos y un contacto para reportar b
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Accesibilidad | accessibility | Capacidad de una obra de usarse con distintas capacidades y tecnologías. |
-| Diseño universal | universal design | Enfoque que sirve a la mayor cantidad de personas desde el inicio. |
-| Tecnología de apoyo | assistive technology | Herramientas como lector de pantalla o línea braille. |
-| Texto alternativo | alt text | Texto que transmite la función de una imagen. |
-| Lectura fácil | easy-to-read | Redacción y diseño comprensibles validados con destinatarios. |
-| Braille | braille | Sistema de lectura táctil mediante puntos. |
-| DAISY | DAISY | Formato de libro hablado digital navegable. |
-| Metadatos de accesibilidad | accessibility metadata | Datos que informan características de acceso. |
+| Partida | Line item | Línea del presupuesto con cantidad, unidad y precio |
+| Capítulo | Budget category | Grupo de partidas de una misma fase o área |
+| Costo fijo | Fixed cost | Gasto que no varía con el volumen dentro del alcance |
+| Costo variable | Variable cost | Gasto que crece con las unidades producidas o usadas |
+| Costo escalonado | Step cost | Gasto estable hasta un límite a partir del cual salta |
+| Contingencia | Contingency | Reserva para imprevistos con regla de uso |
+| Aporte en especie | In-kind contribution | Bien o servicio entregado sin pago, con valor estimado |
+| Flujo de caja | Cash flow | Calendario de entradas, salidas y saldo |
+| Pago diferido | Deferred fee | Honorario que se paga más tarde bajo condiciones pactadas |
+| Cotización | Quote | Precio ofrecido para un trabajo concreto y con vigencia |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `informe-accesibilidad.md`: informe de un libro con formatos previstos y pruebas realizadas.
+Entrega el presupuesto con sus capítulos, el documento de supuestos y los tres escenarios.
 
 Lista de verificación:
 
-- Se identifican lectores y tareas.
-- Los formatos tienen responsable, estado y fecha.
-- Las imágenes informativas tienen descripción.
-- Hay registro de pruebas con herramienta y persona o se declara que faltan.
-- La declaración es precisa.
-- Hay canal de reporte.
-- Los pendientes tienen plazo.
+- [ ] El alcance está escrito y coincide con el plan de rodaje o de funciones.
+- [ ] Cada línea tiene cantidad, unidad, precio y origen.
+- [ ] Las sumas se calculan con fórmulas y se comprobaron por dos caminos.
+- [ ] Hay logística, generales, entrega y accesibilidad.
+- [ ] Los aportes en especie figuran con valor estimado.
+- [ ] La contingencia tiene porcentaje, razón y regla.
+- [ ] Ninguna cifra se presenta como dato de mercado sin fuente.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Alcance | Un formato supuesto | Varios justificados | Priorizados con usuarios |
-| Pruebas | Solo automáticas | Recorrido manual | Con personas usuarias pagadas y cambios |
-| Honestidad | «Totalmente accesible» | Límites declarados | Límites con plan y fecha |
+| Nivel | Criterio |
+| --- | --- |
+| Insuficiente | Montos sin unidad ni origen; faltan fases enteras; no hay reserva |
+| Suficiente | Hoja completa, supuestos marcados, contingencia y coincidencia con el plan |
+| Sólido | Además, escenarios calculados, flujo de caja y prioridades de cotización justificadas |
 
 ## Límites
 
-No aprendes transcripción braille, producción de audio profesional ni auditoría completa de conformidad. Esos trabajos requieren especialistas. La aplicación de normas y excepciones depende del país y no es asesoría legal. Los estándares y herramientas cambian; comprueba versiones.
+Esta clase enseña a construir y explicar un presupuesto, no fija precios. No trata la contabilidad formal, la facturación, los impuestos, las cargas sociales ni las reglas de rendición, que cambian según el país y la entidad que financia. Lo jurídico y lo tributario depende de la ley aplicable y no es asesoría legal ni contable.
 
-Las herramientas de inteligencia artificial pueden ayudar con borradores de descripciones o transcripciones, que siempre deben revisarse; no introduzcas datos personales de colaboradores. No imites con voz sintética a una persona sin permiso.
+Los formatos de presupuesto de cine, teatro y audio difieren entre países, escuelas y fondos. Usa el que exijan las bases y conserva tu hoja de trabajo aparte.
 
-### ¿Basta con publicar en digital para ser accesible?
+Un asistente de IA puede ayudarte a revisar si falta una categoría o a ordenar un calendario de pagos. No le pidas precios y los pongas como dato: no es fuente primaria y puede inventarlos. Registra su uso con la declaración correspondiente y no le entregues honorarios ni datos personales de tu equipo sin permiso.
 
-No. Un archivo digital puede ser tan cerrado como una foto. Lo que cuenta es la estructura, las alternativas, la navegación y el comportamiento con las tecnologías que se usan.
+En ética, el presupuesto muestra a quién se paga y a quién no. Sé explícito con las colaboraciones voluntarias. En accesibilidad, prevé desde el inicio tanto la de la obra como la del equipo: transporte, acceso a la locación y materiales legibles. En derechos, ninguna partida de música, imagen o texto ajeno queda resuelta por tener dinero asignado: también hace falta el permiso.
 
-### ¿Accesibilidad significa que el libro se vea feo?
-
-No. Un buen diseño puede ser claro y atractivo. Lo que se descarta son decisiones que dejan fuera a alguien por estética, como texto fino sobre una fotografía.
+Tampoco sustituye la conversación con las personas que harán el trabajo. Quien dirige la fotografía, quien diseña el sonido o quien construye el decorado sabe qué falta en tu hoja mejor que cualquier plantilla. Enséñales sus partidas antes de cerrar el total y pregúntales qué supusiste mal. Esa revisión suele cambiar cantidades más que precios, y es mucho más barata antes de rodar que después.
 
 ## Fuentes
 
-- W3C, *EPUB Accessibility 1.1*, recomendación del 17 de octubre de 2024, https://www.w3.org/TR/epub-a11y-11/. Qué respalda: metadatos obligatorios y relación con WCAG (oficial, consultada el 2026-12-27).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: principios y criterios de accesibilidad digital (oficial, consultada el 2026-12-27).
-- W3C Web Accessibility Initiative, tutorial de imágenes, https://www.w3.org/WAI/tutorials/images/. Qué respalda: clases de imagen y alternativas de texto (oficial, consultada el 2026-12-27).
-- Consorcio DAISY, información sobre el estándar DAISY, https://www.daisy.org/activities/standards/daisy/. Qué respalda: el propósito del formato de libro hablado digital (oficial, consultada el 2026-12-27).
-- OMPI, Tratado de Marrakech, https://www.wipo.int/treaties/en/ip/marrakesh/. Qué respalda: la existencia, fecha y beneficiarios de las excepciones (oficial, consultada el 2026-12-27).
-- Inclusion Europe, lectura fácil, https://www.inclusion-europe.eu/easy-to-read/. Qué respalda: qué es la lectura fácil (oficial, consultada el 2026-12-27).
+1. Programa Ibermedia, convocatorias y bases (oficial, consultada el 2026-12-26). Qué respalda: que las ayudas se organizan en modalidades con bases, formularios y plazos propios, por lo que el formato de presupuesto debe seguir la convocatoria concreta.
+2. Eve Light Honthaner, *The Complete Film Production Handbook* (sugerida, no consultada en esta versión). Qué respalda: prácticas de organización de producción y control de costos en cine.
+3. Deke Simon, *Film + Video Budgets* (sugerida, no consultada en esta versión). Qué respalda: la lógica de presupuestar por categorías, cantidades y precios.
+4. Organización Internacional del Trabajo, normas sobre salarios y tiempo de trabajo (sugerida, no consultada en esta versión). Qué respalda: que las condiciones de pago y jornada tienen un marco que debe revisarse junto con la ley local.
 
 ## Conexiones y siguiente paso
 
-Se une a Digital publishing, EPUB y accesibilidad, a EPUB accesible validado en la clase Proyecto: EPUB3 accesible validado, a Auditoría de accesibilidad de un libro existente y a Accesibilidad en escena y pantalla: subtítulos y audiodescripción.
+Se apoya en Dirección de producción y plan de rodaje, que entrega las cantidades, y en Producción ejecutiva y financiamiento, que responde de dónde saldrá el dinero. Vuelve a aparecer en Seguros, seguridad y gestión de riesgos en rodaje y escena y en Proyecto: carpeta de producción de una adaptación.
 
-El siguiente paso es Edición institucional y corporativa, donde la presión ya no viene del formato sino de quien paga el libro y quiere que diga ciertas cosas.
+La siguiente clase, Fondos concursables, coproducción e incentivos, toma esta hoja y la somete a reglas ajenas: bases que definen qué gasto se admite, cuánto puede pedirse y qué derechos o documentos se exigen a cambio.
 
 ---
 
 <div align="center">
 
-**[← Clase 47.14](../../47/14/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.16 →](../../47/16/README.md)**
+**[← Clase 47.14](../../47/14/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.16 →](../../47/16/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

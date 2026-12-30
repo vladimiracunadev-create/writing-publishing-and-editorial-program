@@ -1,386 +1,362 @@
 <div align="center">
 
-# 📗 Clase 45.03 — Estructura del largometraje
+# 📗 Clase 45.03 — Novela a largometraje: tratamiento, secuencias y guion
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 3 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 3 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.02](../../45/02/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.04 →](../../45/04/README.md)**
+**[← Clase 45.02](../../45/02/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.04 →](../../45/04/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Ya sabes escribir lo que se ve y se oye y ponerlo en formato de guion. Traes además de la parte de narrativa la idea de premisa, conflicto y estructura en tres actos aplicada a la prosa. Aquí la pregunta cambia: ¿cómo se sostiene la atención de alguien sentado ante una pantalla durante unas dos horas, sin que pueda cerrar el libro y volver mañana?
+Vienes de dos clases: la primera te dio criterios de fidelidad y la segunda el núcleo dramático y la página de sacrificios. Traes además, de narrativa, la noción de escena y secuencia y la estructura en tres actos como una herramienta posible, no obligatoria. Hoy convertirás las decisiones en los documentos con los que se trabaja de verdad: sinopsis, tratamiento, escaleta y las primeras páginas de guion.
 
-El caso conductor es una película inventada que llamaremos *La última lavada*. Marta Ibarra, a quien ya conoces, recibe un aviso de embargo y tiene noventa días para reunir una cantidad que no tiene. En su trabajo, la lavandería donde lleva quince años, anuncian cierre. Marta decide reabrir el local como cooperativa con sus compañeras para pagar la deuda. Vas a seguir esta historia a lo largo de la clase para probar distintos modelos y ver qué ilumina cada uno.
+El caso conductor es *El cuaderno de las mareas*, novela inventada de ciento veinte páginas. Nora Vidal vuelve a Puerto Cal para vender la casa de su madre, Ilse, y en un cuaderno de mareas descubre que el naufragio que mató a Dani, hermano de su amigo Bruno, fue ocultado por su tío Teo. Bruno le pide el texto de una placa en memoria de Dani; escribirlo sería firmar la mentira. Los ejemplos de texto de esta clase son míos y ficticios.
 
-Necesitarás tu guion de diez páginas, un cuaderno o una hoja de cálculo y una película que conozcas bien y puedas ver de nuevo con un cronómetro a mano. No hace falta que sea famosa. Hace falta que la recuerdes para notar qué cambia cuando la miras como estructura.
-
-Vas a producir una escaleta de largometraje de una sola página, con los giros marcados y los minutos aproximados en que ocurrirían.
+Vas a producir dos archivos: `tratamiento.md`, de cinco a ocho páginas, y `escaleta.md`, con las secuencias de una novela breve. El tratamiento contará tu película como si ya la estuvieras viendo. La escaleta la mostrará por dentro, como un esqueleto.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular la pregunta dramática central de un largometraje en una frase.
-2. Identificar incidente, giros, punto medio y clímax como cambios de dirección, no como minutos fijos.
-3. Comparar el modelo de tres actos, el de secuencias y el de puntos de giro y elegir cuál usar para diagnosticar un problema concreto.
-4. Diagnosticar un segundo acto que se diluye y proponer una escalada del conflicto.
-5. Medir en una película conocida dónde caen los cambios principales y discutir por qué se desvían de las referencias.
-6. Escribir una escaleta de una página que otra persona pueda entender y criticar.
+1. Explicar la función distinta de sinopsis, tratamiento, escaleta y guion.
+2. Redactar un tratamiento en presente que cuente acciones visibles y transmita tono.
+3. Organizar una historia en unas pocas secuencias principales con objetivo, obstáculo y resultado.
+4. Decidir qué condensar, fundir o inventar y registrar las consecuencias.
+5. Detectar huecos de causa, ritmo y motivación en una escaleta.
+6. Escribir una primera página de guion que respete la separación entre lo que se ve y lo que se oye.
 
 ## Por qué importa
 
-El espectador no sabe en qué minuto está el guionista, pero percibe cuando una historia no avanza, cuando todo se decide demasiado pronto o cuando el final llega sin que nada lo haya preparado. La estructura es el nombre que damos a la distribución de esos cambios en el tiempo.
+Escribir directamente el guion desde la novela es el camino más lento, aunque parezca el más corto. El guion obliga a decidir miles de detalles a la vez y, cuando el problema es estructural, cada cambio obliga a reescribir diálogos, acciones y encabezados que ya estaban pulidos. Los documentos intermedios existen para que los errores salgan cuando todavía son baratos: un salto causal se ve en una escaleta de dos páginas y se oculta en cien páginas de guion.
 
-Hay además un motivo de trabajo. Un largometraje es caro. Antes de escribir ciento diez páginas, productoras, lectores y colaboradores suelen querer ver un resumen y una escaleta. Si la escaleta muestra que no pasa nada entre la página treinta y la noventa, es mucho más barato arreglarlo en una hoja que en un guion completo.
+También importa por razones de oficio y de negocio. Quien financia o dirige suele leer primero documentos breves. Un tratamiento claro permite discutir la historia antes de que nadie invierta en el guion. Y para la autora de la novela, el tratamiento es el primer lugar donde verá qué se hizo de su obra.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta central | Una duda abierta que el final responde | Da unidad a escenas distintas |
-| Incidente | Rompe el equilibrio inicial | Sin él no hay historia, solo ambiente |
-| Puntos de giro | Cambian la dirección de la acción | Impiden que el relato sea una lista |
-| Punto medio | Altera información o apuesta | Evita la meseta central |
-| Escalada | El coste de cada intento sube | Sostiene el interés del segundo acto |
-| Clímax | Se decide lo que estaba en juego | Cierra la promesa del planteamiento |
+| Sinopsis | Resume conflicto, giro y final | Permite comprobar si hay historia |
+| Tratamiento | Narra en prosa presente lo que se verá | Prueba tono y orden antes del guion |
+| Escaleta | Lista secuencias y escenas con su función | Hace visibles huecos y repeticiones |
+| Guion | Indica encabezado, acción y diálogo | Es la base para producir y rodar |
+| Recorte | Condensar, fundir, inventar | Define qué película es |
 
 ## La idea, paso a paso
 
-### Primero, la pregunta que la película abre
+### Cuatro documentos, cuatro preguntas
 
-Antes de hablar de actos, necesitas saber qué duda quiere resolver el espectador. Llamaremos **pregunta dramática central** a la que se abre al principio y se responde al final: ¿salvará Marta su casa? ¿Volverán a hablarse los hermanos? ¿Entregará el manuscrito antes de que sea tarde?
+Cada documento responde a una pregunta distinta. La **sinopsis** contesta «¿qué historia es?». La **escaleta** contesta «¿cómo está construida?». El **tratamiento** contesta «¿cómo se siente al verla?». El **guion** contesta «¿qué se ve y se oye exactamente?».
 
-Una buena pregunta central tiene una respuesta que puede ser sí, no o un sí a un precio. Si la respuesta es obvia desde el primer minuto, la historia tendrá que sostenerse en cómo se llega. Si no se puede responder (¿qué es la felicidad?), la película no sabe cuándo terminar.
+No existe una norma universal de extensión ni de nombres. En algunos entornos el tratamiento es un texto largo; en otros, unas pocas páginas; hay quien llama «escaleta» a una lista de escenas y quien la usa para un resumen por bloques. Los nombres varían por país y producción, así que cuando te pidan un documento, pregunta qué esperan. Aquí usamos un tratamiento de cinco a ocho páginas porque es suficiente para una novela breve y obliga a elegir.
 
-Junto a la pregunta externa suele haber una interna. Marta quiere salvar la casa; quizá, sin saberlo, necesita dejar de cargar sola con todo. Cuando las dos preguntas se cruzan en el clímax, el final tiene peso: la respuesta externa y la interna pueden ir en sentidos distintos. Puede perder la casa y aprender a pedir ayuda, o salvarla a costa de traicionar a sus compañeras.
+### La sinopsis
 
-**Ejemplo y contraejemplo.** Ejemplo: «¿Conseguirá Marta mantener la casa sin abandonar a quienes trabajan con ella?». Contraejemplo: «La vida de una mujer de cuarenta y dos años». El segundo describe un tema, no abre una duda que organice escenas.
+Una sinopsis de adaptación ocupa una o dos páginas, en presente y tercera persona, y cuenta la película incluido el final. No es una contraportada: no oculta el desenlace ni usa preguntas retóricas para intrigar. Quien la lee necesita juzgar si la historia funciona.
 
-### Qué es un acto y qué no es
+Orden recomendable: situación inicial y protagonista, suceso que altera, qué quiere y qué se le opone, giros principales, clímax y resolución. En el caso:
 
-Un **acto** es un gran tramo de la historia con una dirección propia, separado de los demás por un cambio importante. El modelo más repetido divide el largometraje en tres: planteamiento, donde conocemos la situación y se produce la ruptura; confrontación, donde el personaje intenta lograr algo y encuentra resistencia; resolución, donde se decide.
+> Nora Vidal llega a Puerto Cal con la firma de la venta de la casa materna prevista para el viernes. Mientras embala, halla un cuaderno de mareas en el que su madre anotó que el barco de Teo salió la noche del naufragio pese al aviso de temporal. Teo sostiene que nadie pudo preverlo. Bruno, cuyo hermano murió aquella noche, le pide que escriba la placa conmemorativa.
 
-En la teoría dramática antigua ya aparece la idea de que una acción completa tiene principio, medio y fin, como señaló Aristóteles en la *Poética*. En el siglo XIX, Gustav Freytag describió para el drama un esquema en cinco partes. El guion de cine contemporáneo popularizó una versión en tres actos con puntos de giro, muy difundida por manuales como los de Syd Field. Ninguno de estos esquemas es una ley de la naturaleza: son descripciones y herramientas.
+El resto de la sinopsis contaría cómo Nora busca a Amparo, cómo la verdad se confirma, cómo Teo le pide silencio y cómo ella decide. El final se escribe entero.
 
-Las proporciones que suelen citarse (un cuarto para el primer acto, la mitad para el segundo, un cuarto para el tercero) sirven de referencia. Muchas películas las cumplen aproximadamente; otras muy buenas no. Úsalas para detectar extremos: si el problema aparece en el minuto sesenta, el público lleva una hora esperando.
+### El tratamiento: contar la película en presente
 
-**Límite.** El acto en cine no tiene un telón que lo marque. Dos lectores pueden situar el final del primer acto en escenas distintas y ambos tener razones. Si la discusión no cambia ninguna decisión de escritura, no la prolongues.
+El tratamiento es un relato en prosa, en presente, que sigue el orden en que se verá la película. Describe acciones y algunas frases de diálogo clave, sin convertirse en guion. Su función es que un lector vea la película y sienta su tono.
 
-### Situación inicial: qué hay antes de la ruptura
+Tres reglas de oficio. Primera: **solo lo que se ve y se oye**. «Nora se siente culpable» no puede estar en un tratamiento sin una conducta que lo muestre. Segunda: **el mismo tiempo que la película**. Si algo debe saberse al final, no lo adelantes en el tratamiento por comodidad. Tercera: **el tono en la prosa**. Una historia contenida se cuenta con frases contenidas; no pongas adjetivos de tráiler.
 
-Los primeros minutos deben enseñar la vida normal del personaje lo bastante para que se note la alteración. No se trata de presentar su biografía. Se trata de mostrar qué hace, qué quiere, qué le falta y de quién depende.
+Compara. Versión que informa:
 
-En *La última lavada*: Marta llega de noche a la lavandería, dobla sábanas de un hotel, discute el turno con Rosa, camina a casa, encuentra la puerta, mira las marcas de estatura. En pocos minutos sabemos que trabaja mucho, que cuida a una niña y que la casa tiene historia. Esto da contenido al aviso cuando llegue.
+> Nora encuentra el cuaderno y queda muy impactada al comprender que su tío le mintió.
 
-El error habitual es alargar la situación inicial porque el autor ama a sus personajes. La señal es que puedes quitar escenas sin que nada de lo posterior se resienta. Otro error, opuesto, es empezar con la ruptura sin que sepamos qué se rompe.
+Versión de tratamiento:
 
-### El incidente
+> Nora sacude una bolsa de herramientas. Cae un cuaderno con la tapa hinchada. Lo abre sobre las rodillas. Columnas de horas y alturas, y en el margen, a lápiz: «12 de octubre. Teo sale. Aviso». Pasa la página hacia atrás, hacia delante, vuelve. Desde la calle llega el motor de la furgoneta de su tío. Nora mete el cuaderno bajo los trapos y sonríe antes de que él abra la puerta.
 
-El **incidente** es el acontecimiento que altera el equilibrio y plantea el problema. Suele llegar pronto. No es todavía la decisión del personaje; es lo que le obliga a decidir.
+La segunda versión no dice «impactada», pero lo muestra. Además, anticipa el comportamiento que definirá al personaje: esconder. Y tiene un detalle que el guionista podrá usar o no, el motor.
 
-En nuestra historia, el aviso de embargo es el incidente. La noticia del cierre de la lavandería, poco después, lo agrava: se pierde a la vez la deuda pagable y el ingreso.
+### La escena: la unidad que produce un cambio
 
-Un incidente fuerte tiene tres rasgos. Se ve o se oye. Afecta algo que el público ya valora. Plantea un problema que no se resuelve con una llamada. Si el problema puede solucionarse en la escena siguiente sin coste, no es incidente.
+Una escena es una unidad de acción continua en un lugar y un momento. Para que justifique su presencia debe producir un cambio: en lo que sabe un personaje, en la relación entre dos, en el plan o en el riesgo. Si al terminar la escena todo está como al empezar, probablemente sea un adorno, o sirva solo para informar, y entonces conviene fundirla con otra que tenga conflicto.
 
-### El primer giro: la decisión que cierra la puerta
+Al adaptar, comprueba el cambio de cada escena importada de la novela. Hay capítulos que en el libro son puramente reflexivos y que no producen ningún cambio externo. Su función interior puede ser real, pero en la película habrá que darles un acontecimiento o fundirlos.
 
-El **primer punto de giro** es el momento en que el personaje toma una decisión que le impide volver a la situación inicial y orienta el resto de la historia. En *La última lavada*, Marta firma con Rosa y dos compañeras un acta para constituir una cooperativa y alquilar las máquinas. A partir de ahí ya no es solo una deuda: ha comprometido a otras.
+### La secuencia: unidad de diseño del largometraje
 
-La clave es la irreversibilidad práctica. No hace falta que nada sea literalmente imposible de deshacer; basta con que deshacerlo tenga un coste visible. Cambiar de opinión ahora significaría dejar a Rosa sin indemnización.
+Una secuencia es un grupo de escenas que comparten un objetivo y terminan con un resultado. Es la unidad más útil para planificar una adaptación, porque es lo bastante grande para ver la forma y lo bastante pequeña para moverla. Muchos guionistas piensan el largometraje en unas ocho o diez secuencias principales; es una herramienta de diseño extendida, no una ley del medio.
 
-Un primer giro débil es el que ocurre por casualidad sin que el personaje elija. Las casualidades pueden iniciar problemas; si los resuelven, el público se siente estafado. Si tu protagonista no decide nada hasta muy tarde, pregúntate si el peso de la historia está en otra persona.
+Una secuencia se escribe con cinco casillas: título, objetivo del protagonista, obstáculo, resultado y cambio que abre. Para el caso, diez secuencias posibles:
 
-### El segundo acto: donde se diluye
+| N.º | Objetivo | Obstáculo | Resultado | Lo que abre |
+| --- | --- | --- | --- | --- |
+| 1 | Vaciar la casa sin recordar | Los objetos la detienen | Halla el cuaderno | ¿Qué es «aviso»? |
+| 2 | Convencerse de que no importa | La fecha coincide | Pregunta a Teo | Teo responde con exceso de calma |
+| 3 | Cerrar la venta | La compradora pide papeles | Posterga la firma dos días | La fiesta del puerto se acerca |
+| 4 | Saber qué pasó | Amparo evita hablar | Obtiene un dato | Alguien avisó esa tarde |
+| 5 | Mantener la paz familiar | Bruno le pide la placa | Acepta escribirla | Debe elegir las palabras |
+| 6 | Escribir sin mentir | Toda frase miente o acusa | Página en blanco | Vuelve a Amparo |
+| 7 | Confirmar | Amparo, en el hospital, está débil | Confesión parcial | Teo sabe que ella sabe |
+| 8 | Negociar con Teo | Él ofrece la casa a cambio | Nora casi acepta | Ve el nombre repintado |
+| 9 | Decir o callar | La fiesta, Bruno en la tarima | Lee algo distinto | La familia reacciona |
+| 10 | Marcharse | No hay salida limpia | Llama a Bruno | Final abierto |
 
-El segundo acto ocupa la parte mayor del metraje y es donde más historias se pierden. La causa típica: el personaje intenta algo, encuentra un obstáculo, intenta otra cosa parecida, encuentra otro obstáculo parecido. Se acumulan episodios del mismo tamaño.
+Observa el quinto y el octavo renglón. Son puntos de giro, momentos que cambian la dirección. Escribir la tabla obliga a ver si hay dos secuencias con el mismo objetivo y el mismo resultado, señal de repetición, o si entre una y la siguiente no hay causa.
 
-La solución no es añadir más obstáculos, sino **escalar**: que cada intento cueste más, exponga más o cambie la naturaleza del problema. La escalada puede seguir esta progresión: primero el obstáculo es externo; después alguien querido paga el precio; después el personaje descubre que su manera de actuar es parte del problema; al final tiene que elegir entre dos cosas que valora.
+![Cadena de sinopsis, tratamiento, escaleta y guion, donde cada documento prueba algo distinto antes de avanzar](../../../assets/diagramas/clases/45-03-1.svg)
 
-En nuestra historia: las máquinas fallan (externo); Noa deja de ir a una excursión porque el dinero está en el fondo común (relacional); Marta descubre que ha ocultado a sus socias que la deuda es mayor que la declarada (personal); un comprador ofrece salvar su casa si ella entrega el local y deja fuera a las otras (valores).
+La cadena muestra los cuatro documentos en el orden en que suelen rendir mejor. Lo que se ve es que cada uno prueba una cosa distinta, y la conclusión es que saltarse uno no ahorra trabajo, lo traslada a un documento más caro. Deja de valer como secuencia rígida: a veces un tratamiento muestra que la sinopsis estaba mal y hay que volver atrás. Eso es exactamente lo que se busca.
 
-![Capas anidadas que muestran cómo en el segundo acto el obstáculo crece de externo a relacional, a personal y a una elección de valores](../../../assets/diagramas/clases/45-03-3.svg)
+![De plano a escena, de escena a secuencia y de secuencia a la película completa, con la función de cada nivel](../../../assets/diagramas/clases/45-03-2.svg)
 
-La figura muestra la escalada como capas que van hacia dentro. Lo que se ve es que el conflicto no solo se hace más grande, sino más íntimo y menos solucionable con medios externos. Sostiene que un segundo acto vivo suele cambiar de tipo de problema, no solo de cantidad. No vale como receta: hay comedias, películas de atraco o de catástrofe donde la escalada es casi toda externa y funciona, porque el ritmo y la invención la sostienen.
+La segunda figura muestra los niveles de construcción. Lo que sostiene es que cada nivel responde a una pregunta propia y que un problema de un nivel no se arregla en otro: un diálogo brillante no salva una secuencia sin resultado. El esquema deja de valer en películas que rompen la continuidad de lugar y tiempo por principio, donde las unidades se definen de otra forma.
 
-Una prueba útil consiste en poner los intentos del segundo acto en una columna y junto a cada uno escribir qué se pierde si falla. Si la columna de pérdidas dice siempre lo mismo, la historia está quieta aunque pasen cosas.
+### La escaleta: el esqueleto visible
 
-### El punto medio
+La escaleta lista escenas con un encabezado breve y una línea sobre lo que sucede y qué cambia. A diferencia de la tabla de secuencias, baja al detalle. Su forma de trabajo: fichas, una por escena, que se pueden mover sobre una mesa o en una hoja de cálculo.
 
-El **punto medio** es un cambio importante hacia la mitad de la película. Puede ser una revelación, una victoria que resulta falsa, una derrota que abre otra vía o un aumento de la apuesta. Su función es impedir que la mitad sea una meseta y cambiar la pregunta que el público se hace.
+Cuando las tengas, haz tres lecturas. **Lectura de causa:** entre cada ficha y la siguiente di «por lo tanto» o «pero»; si solo puedes decir «y luego», falta causa. **Lectura de ritmo:** marca las escenas de acción exterior, de diálogo y de silencio; si hay seis de diálogo seguidas en interiores, el espectador se fatiga. **Lectura de personaje:** sigue solo las fichas donde aparece Bruno; si desaparece cuarenta minutos, el precio del silencio se enfría.
 
-En *La última lavada*: la cooperativa consigue el contrato de un hotel y celebran. Esa misma noche, Marta recibe la liquidación actualizada de la deuda, mayor de lo que creía, y decide callar. La pregunta pasa de «¿lo lograrán?» a «¿qué pasará cuando las otras se enteren?». El público sabe algo que las socias ignoran: el suspense sube.
+### Condensar, fundir, inventar
 
-Un punto medio que no cambia nada es solo una escena vistosa. Comprueba: ¿la segunda mitad podría ocurrir igual si quitara esta escena?
+Estas tres operaciones son el taller del adaptador. **Condensar** es reunir varios sucesos en uno. Las tres visitas a Amparo se vuelven dos. Ganancia: intensidad. Riesgo: que la verdad llegue demasiado rápido y la desconfianza no se gane.
 
-### El segundo giro y la caída
+**Fundir** es juntar figuras o lugares. La vecina y Amparo, una sola. Riesgo: que la nueva persona sepa demasiado o tenga dos motivaciones incompatibles.
 
-El **segundo punto de giro**, cerca del final del segundo acto, suele ser el momento en que el plan fracasa y el personaje queda sin la estrategia que venía usando. Rosa descubre la liquidación; las compañeras votan disolver la cooperativa; el comprador mantiene su oferta.
+**Inventar** es crear lo que la prosa hacía sin cuerpo. La compradora exige documentos y plazos. Riesgo: que el injerto compita con el núcleo.
 
-Muchos manuales lo acompañan de un momento de máxima desesperanza. Es útil como idea, pero no hace falta un derrumbe con lluvia. Lo necesario es que la vía anterior se cierre y que la protagonista tenga que actuar de otra forma, con lo que ha aprendido.
+![Comparación entre condensar, fundir e inventar material al convertir una novela en película](../../../assets/diagramas/clases/45-03-3.svg)
 
-### Clímax y resolución
+La comparación ordena las tres operaciones según lo que hacen con el material. Lo que se ve es que ninguna es gratis. La conclusión es que cada una debe registrarse con su pérdida. Deja de valer si se entiende como una lista cerrada: también se puede reordenar el tiempo, cambiar el punto de vista o sustituir un final.
 
-El **clímax** es la escena en la que la pregunta central se decide, idealmente mediante una acción de la protagonista que solo ella podía tomar y que costaba tomar. En nuestra historia, Marta se presenta a la reunión de las socias, pone los papeles sobre la mesa y renuncia a la oferta del comprador delante de él. No sabemos todavía si salvará la casa: lo que se decide es quién es.
+### Mantener el tono con muchos recortes
 
-La **resolución** muestra las consecuencias. Debe ser breve. Si tras el clímax quedan veinte minutos, probablemente hay otra historia escondida o el clímax no era el clímax.
+El tono suele perderse no porque se corten escenas sino porque, al juntarlas, cambia la proporción entre presión y calma. Si suprimes todo lo lento, la película entera parece un thriller. Tres remedios. Conserva al menos una secuencia donde casi no pasa nada salvo que Nora cuenta platos. Mantén la distancia de la voz: si el libro nunca grita, la película no debería resolver con gritos el clímax sin motivo. Y conserva el humor de Nora, aunque sea en una réplica por secuencia, porque sin él la contención se vuelve sólo frialdad.
 
-Todo lo que se cobre en el clímax debería haberse sembrado antes. Si la solución aparece de la nada (una herencia inesperada), el público la recibe como trampa.
+### La página de guion y sus reglas básicas
 
-![Secuencia de seis momentos estructurales de un largometraje, desde la situación inicial hasta la nueva situación, pasando por incidente, giros, punto medio y clímax](../../../assets/diagramas/clases/45-03-1.svg)
+El formato de guion cinematográfico tiene convenciones estables en lo esencial: un **encabezado de escena** (interior o exterior, lugar y momento), **acción** en presente, el **nombre del personaje** sobre su **diálogo** y acotaciones breves entre paréntesis cuando hacen falta. Cómo se maqueta exactamente depende del programa y de la industria. Una forma de texto plano llamada Fountain permite escribirlo sin software especializado.
 
-La secuencia de la figura ordena los apoyos de la historia. Lo que ves es que cada uno cambia la dirección o la apuesta respecto al anterior. Sostiene que la estructura se diagnostica preguntando qué cambia en cada punto, no en qué minuto cae. Deja de valer en relatos corales, episódicos o no lineales, donde puede haber varias preguntas simultáneas y los apoyos se reparten entre hilos.
+Primera página del caso, ficticia:
 
-### El modelo de secuencias
+> INT. CASA DE ILSE — TRASTERO — DÍA
+>
+> Cajas sin rotular. NORA (34), con guantes de fregar, vacía una bolsa de lona. Caen un martillo, un carrete de hilo, un CUADERNO de tapa hinchada.
+>
+> Lo abre. Columnas apretadas. Se detiene en un margen.
+>
+> NORA
+> (casi sin voz)
+> «Teo sale. Aviso».
+>
+> Fuera, un motor se apaga. Nora cierra el cuaderno y se sienta encima.
+>
+> TEO (O.S.)
+> ¿Sigues viva ahí dentro?
+>
+> NORA
+> Depende de para qué.
 
-Otra manera de ver el largometraje es como una serie de **secuencias**: tramos de varios minutos, cada uno con un objetivo parcial, un obstáculo y un resultado que plantea el siguiente. En la enseñanza del guion se ha difundido un esquema de ocho secuencias, asociado a la docencia de Frank Daniel y desarrollado en libros como el de Paul Gulino.
+Fíjate en lo que no aparece: ninguna frase como «Nora recuerda su infancia». Solo acciones y sonidos. La clase sobre guion profundiza en formato, y el bloque de guion desarrolla la escritura completa.
 
-Su ventaja es práctica: en lugar de encarar sesenta páginas de segundo acto, escribes cuatro historias pequeñas encadenadas. Cada una termina con una pregunta que empuja a la siguiente. En nuestra historia: conseguir las máquinas; conseguir el primer cliente; sostener el ritmo sin que se note la deuda; contener el escándalo cuando se descubre.
+### Versiones y notas: el documento vivo
 
-El límite es el mismo que el de cualquier rejilla: si la sigues ciegamente, las secuencias terminan siendo iguales en duración y forma, y el público lo siente como mecánica.
+Ningún tratamiento sale bien a la primera. Lo normal es que se reescriba tras las notas de quien produce, dirige o posee los derechos. Para que eso no destruya el trabajo, numera las versiones y anota en cada una qué cambió y a petición de quién. Cuando llegan notas contradictorias, escribe el problema que cada una intenta resolver. «Hace falta más Bruno» y «la película se alarga» pueden responderse a la vez fusionando dos escenas donde Bruno intervenga.
 
-![Comparación entre el modelo de tres actos, el de secuencias y el de puntos de giro como herramientas de diagnóstico con distinta escala](../../../assets/diagramas/clases/45-03-2.svg)
+Las notas que apuntan a soluciones suelen esconder un diagnóstico acertado con una receta discutible. Si alguien pide «que Teo sea más malo», quizá detecta que falta presión. La presión puede venir de una oferta generosa, no de la maldad.
 
-La comparación coloca las tres lentes juntas. Lo que ves es que difieren sobre todo en la escala: los actos miran el conjunto, las secuencias miran tramos manejables y los giros miran momentos. Sostiene que no hay que elegir un bando: usa la lente que ayude a ver el problema que tienes. No vale como equivalencia exacta; un mismo momento puede ser final de secuencia sin ser giro importante.
+### El tratamiento y la autora
 
-### Listas de golpes y otras plantillas
+Si la autora participa, el tratamiento es el punto de diálogo. Conviene acompañarlo con la página de sacrificios, para que vea que los cortes tienen motivo. Su contrato puede darle aprobación, consulta o ninguna de las dos; depende del acuerdo y de la ley aplicable. No prometas lo que no está en el contrato, ni asumas que la cortesía equivale a un derecho.
 
-Existen plantillas que enumeran golpes con minuto aproximado, como la popularizada por Blake Snyder en *Save the Cat*. Pueden servir para revisar un primer borrador de género comercial: ¿dónde cae mi crisis?, ¿hay un momento en que la premisa se disfruta? Úsalas como lista de preguntas, no como molde.
+### Del capítulo a la secuencia: cómo leer la novela para adaptarla
 
-El riesgo de tratarlas como fórmula es triple. Las historias se vuelven previsibles. Las escenas se escriben para marcar una casilla en lugar de nacer del personaje. Y un lector experimentado reconoce la plantilla. Además, distintas tradiciones cinematográficas trabajan estructuras menos lineales, episódicas o de observación, donde la tensión se construye de otro modo.
+La novela tiene su propia división en capítulos, y es una tentación convertir cada uno en una secuencia. Casi nunca funciona, porque los capítulos responden a criterios de lectura, como una pausa para respirar o un cambio de voz, que no coinciden con los criterios de acción. Lee primero el libro entero sin marcar nada. Después, en una segunda lectura, anota junto a cada capítulo tres cosas: qué cambia en la situación, qué sabe el protagonista que antes no sabía y qué obstáculo aparece o desaparece. Donde las tres casillas queden vacías, tienes un capítulo de atmósfera o de reflexión que habrá que redistribuir.
 
-### Cómo elegir qué modelo usar
+Con esa tabla puedes agrupar. En la novela del caso, los capítulos 4, 5 y 6 cuentan tres tardes en que Nora relee el cuaderno: en la película son una sola secuencia en la que ella cruza las fechas con un calendario de la cocina. Los capítulos 11 y 12, la conversación con Amparo y la noche sin dormir, forman una secuencia con una escena activa y otra silenciosa. El criterio de agrupar es la dirección: van juntos los fragmentos que empujan hacia el mismo resultado.
 
-Elige según el síntoma. Si no sabes de qué trata la película, vuelve a la pregunta central. Si el planteamiento es largo, mira dónde está el incidente y el primer giro. Si la mitad se arrastra, divide en secuencias y revisa si cada una cambia algo. Si el final se siente arbitrario, sigue hacia atrás cada elemento del clímax y busca su siembra.
+### La segunda y la tercera escritura
 
-### Minutos aproximados sin engañarte
+La primera versión del tratamiento suele ser demasiado larga y demasiado fiel. La segunda recorta los lugares donde el texto narra lo que el público ya sabe. La tercera trabaja los enlaces: cada secuencia debe terminar de modo que la siguiente resulte necesaria. Una prueba rápida es leer en voz alta solo la última frase de cada secuencia y la primera de la siguiente, sin lo que hay en medio. Si suenan como dos historias distintas, el enlace falta.
 
-La evidencia de esta clase pide minutos. Anótalos como **rangos estimados**: «primer giro, hacia el 25–30». Recuerda lo visto en Formato de guion cinematográfico: una página no garantiza un minuto. Los minutos sirven para ver proporciones; no comprometen la duración final.
+Lee después el tratamiento con un reloj, sin prisa y sin detenerte. No es una medida de duración de la película, pero sí indica proporciones: si la primera secuencia ocupa un tercio del texto, probablemente la película tardará demasiado en arrancar. Reparte el espacio según la importancia: el clímax merece más líneas que la llegada.
 
-### Subtramas, sin perder la línea
+### Lo que el tratamiento no debe prometer
 
-Un largometraje suele tener una o dos **subtramas**: líneas secundarias con su propia pregunta que iluminan la principal. En nuestra historia, la relación entre Marta y Noa. La subtrama debe cruzarse con la trama principal en los giros; si nunca se cruzan, parece otra película intercalada. El dinero de la excursión es un cruce; el día en que Noa ayuda a doblar sábanas puede ser otro.
+Un tratamiento bonito puede engañar. La prosa puede sostener con adjetivos una escena que en pantalla sería vacía: «la casa respira la ausencia de la madre» no es filmable. Cuando aparezca una frase así, pregunta qué se vería. Puede que la respuesta sea una bata colgada tras la puerta, o una radio encendida que nadie ha apagado. Escribe eso. Tampoco uses el tratamiento para prometer actores, escenarios o recursos que nadie ha confirmado; los documentos de presentación que se muestran a terceros deben ser veraces.
 
-### El plazo como motor
+### Información: quién sabe qué y cuándo
 
-Muchas historias ganan fuerza cuando hay un **plazo**: noventa días para pagar, una boda el sábado, un barco que zarpa al amanecer. El plazo convierte cada escena en una pérdida de tiempo disponible y obliga a priorizar. En nuestra historia, los noventa días del aviso permiten que el público calcule, aunque sea a ojo, cuánto queda.
+La novela reparte la información con la ventaja del narrador. En la película, cada dato llega por una escena, y el orden de llegada decide la emoción. Haz una tabla pequeña con las filas «el público», «Nora», «Teo» y «Bruno», y columnas con los momentos clave: el hallazgo, la primera confirmación, la confesión parcial, la fiesta. En cada casilla escribe qué sabe cada cual.
 
-Para que un plazo trabaje, hay que recordarlo sin repetirlo en voz alta a cada momento. Un calendario con días tachados, una nevera con la carta del juzgado sujeta por un imán o un mensaje automático del banco sirven. También puede acortarse a mitad de camino: el comprador anuncia que su oferta vence antes, y lo que parecía holgado deja de serlo.
+La tabla descubre tres posibilidades. Si el público sabe lo mismo que Nora, hay sorpresa y duda compartida. Si el público sabe más, hay suspense: vemos a Bruno preparar la placa sabiendo lo que ignora. Si sabe menos, hay misterio, y Nora resulta opaca hasta que se revela. Puedes alternar entre ellas, pero con intención. En el caso, mantener al público con Nora hasta la segunda confirmación y después adelantarle que Bruno ha pedido el atestado antiguo crea un suspense que la novela no tenía: ahora el público teme que Bruno lo descubra solo, antes de que Nora hable. Es una invención que hay que registrar y justificar, porque desplaza parte de la elección hacia una carrera contra el tiempo.
 
-El abuso del plazo consiste en ponerlo y olvidarlo. Si nadie paga las consecuencias de que se acerque, es decoración. Y un plazo que se amplía sin coste destruye la confianza del público en todos los demás.
+### Plantar y cosechar
 
-### Gestionar la información
+Todo objeto, frase o gesto que vaya a ser decisivo debe aparecer antes en un contexto donde parezca menor. Se llama plantar, y su resultado es cosechar. El cuaderno no puede ser el único objeto significativo. La taza azul, la mayonesa, el nombre del barco son candidatos. Revisa la escaleta con dos colores: verde donde plantas, rojo donde cosechas. Un rojo sin verde es un truco que el público sentirá arbitrario; un verde sin rojo es un detalle que promete y no paga.
 
-Buena parte de la estructura consiste en decidir quién sabe qué y cuándo. Puedes alinear al público con Marta, adelantarlo (le enseñas la liquidación antes que a ella) o retrasarlo (Marta sabe algo que no nos cuenta y lo descubrimos en el segundo giro). Cada opción produce una emoción distinta y pide siembras distintas.
+En el caso, el nombre del barco, *La Ilse*, debe aparecer en la secuencia 1 como paisaje: Nora lo ve pasar y no lo mira. En la secuencia 8, Teo lo está repintando. En la 9, Nora lee en la tarima y la cámara muestra el barco amarrado detrás de Bruno. Tres apariciones, tres sentidos distintos, sin una sola explicación.
 
-Antes de revisar tu escaleta, añade una columna titulada «sabe el público» y otra «sabe la protagonista». Los bloques en los que ambas columnas coinciden siempre forman una historia que avanza por sorpresa; los tramos en que se separan generan tensión. No hay una proporción correcta, pero una película entera sin ninguna diferencia suele sentirse plana, y una con demasiadas diferencias puede agotar.
+### El clímax y lo que hace antes
 
-**Límite.** Retener información al público es un recurso delicado: si el personaje conoce desde el principio algo decisivo que el relato oculta sin motivo, muchos espectadores se sienten manipulados. Conviene que la retención esté justificada por el punto de vista o por la propia conducta del personaje, que evita pensar en ello o hablar.
+Un clímax no se escribe al final: se prepara. La elección de Nora solo tendrá peso si antes la hemos visto ceder en cosas pequeñas. Teo le pide que no mueva la mesa; la mueve y la devuelve. La compradora exige un documento; ella firma sin leer. Bruno le pide el texto; acepta sin pensar. Esa acumulación de concesiones es lo que hace que, en la tarima, el no de Nora resulte una transformación y no una ocurrencia. Comprueba en tu escaleta que hay al menos tres concesiones anteriores al giro.
 
-### Finales abiertos y finales cerrados
+Después del clímax conviene una escena breve de consecuencias. Puede ser silenciosa: Teo no la mira, Bruno no se va. El público necesita un momento para registrar el precio antes del final.
 
-Un final **cerrado** responde la pregunta central sin dejar dudas sobre el resultado. Uno **abierto** deja sin decidir una parte de la respuesta. No confundas abierto con inacabado. Un final abierto bien construido resuelve algo, por lo general la pregunta interna, y deja en suspenso las consecuencias externas. En *La última lavada*, no sabemos si el banco aceptará el acuerdo, pero sí que Marta ya no está dispuesta a salvarse sola.
+### Coherencia entre documentos
 
-El final inacabado, en cambio, se detiene antes de que la protagonista haga o decida nada. El público siente que la película se cortó. La prueba es preguntar: ¿qué se ha decidido? Si la respuesta es «nada», todavía falta el clímax.
+Al pasar de sinopsis a tratamiento y a escaleta, los datos pueden divergir: la fecha del naufragio, la edad de Bruno, el nombre del barco. Lleva una hoja de continuidad con personajes, edades, relaciones, fechas y objetos, y actualízala en cada versión. Es el principio de la biblia que verás en la clase de series y en el proyecto del bloque. Una contradicción pequeña en un tratamiento transmite descuido y hace dudar del resto.
 
-### Preguntas para revisar una escaleta
+### Cómo saber si el tratamiento funciona
 
-Cuando tengas la escaleta, léela en voz alta y aplica estas preguntas. ¿Puedo decir la pregunta central sin mirar el título? ¿Hay un primer giro que la protagonista elige? ¿Cada bloque del segundo acto termina distinto a como empezó? ¿El punto medio cambia lo que sabemos o lo que se arriesga? ¿La solución del clímax estaba en la historia antes de necesitarla?
+Haz una prueba de lectura con alguien que no conozca la novela. Pídele que te cuente, sin mirar el texto, quién quiere qué y por qué no puede tenerlo. Si responde con el núcleo, el tratamiento lo transmite. Pregúntale después qué imagen recuerda. Si menciona una frase explicativa y no una imagen, el documento está resumiendo. Pregúntale por último dónde se aburrió: es la información más útil y la que menos se pide.
 
-Anota las respuestas negativas al margen y no corrijas todavía. Primero mira si varias señalan el mismo lugar. A menudo un problema en el final es en realidad un problema de presentación: la solución parece arbitraria porque nunca se sembró, y la reparación está veinte bloques antes. Corregir el síntoma en el lugar donde aparece lleva a parches, y los parches se acumulan.
+### El presupuesto entra por la escaleta
 
-Distingue además entre problema de estructura y problema de escena. Si un bloque está bien situado y es aburrido, el arreglo está en cómo se escribe; si es brillante pero no cambia nada, ninguna mejora de diálogo lo salvará.
+Cada escena de la escaleta cuesta: un lugar nuevo, un día de rodaje, figurantes, agua, noche. No te corresponde hacer el presupuesto, pero sí ser consciente. Un naufragio mostrado en pantalla, con temporal y barco, puede multiplicar el coste de toda la película, y además, como viste, cambia la pregunta de la historia. Cuando una escena cara puede sustituirse por un sonido, una huella o un relato ante otra persona sin perder el efecto, anota ambas opciones y deja que quien produce decida con la información a la vista. No es renunciar a la imaginación; es mostrar que sabes qué es imprescindible.
 
-### Tema, género y expectativa
+Marca en la escaleta los exteriores nocturnos, las escenas con agua y las de mucha gente. Si se concentran en una secuencia, piensa si la fiesta del puerto puede filmarse de día o desde dentro de una casa con las voces fuera. A veces la restricción produce la mejor solución: Nora leyendo en la tarima, vista solo desde detrás de Teo, resulta más tensa y exige menos.
 
-El **género** fija expectativas: un drama doméstico permite un clímax íntimo; un thriller pide riesgo físico y urgencia. No cambia la mecánica de la estructura, pero sí el tamaño y el tipo de los giros. El **tema** es lo que la película parece discutir a través de sus decisiones; si cada giro obliga a elegir entre cuidarse sola y cuidarse con otras, el tema se hace visible sin discursos.
+### Preguntas que aparecen siempre
+
+**¿El tratamiento puede tener diálogo?** Unas pocas líneas clave sí, cuando el tono depende de ellas.
+
+**¿Cuántas escenas tiene un largometraje?** No hay un número correcto; depende del estilo y de la duración de cada una.
+
+**¿Debo escribir las ocho páginas antes de la escaleta?** Se pueden alternar. Muchas personas hacen la escaleta primero para ordenar y después el tratamiento para sentir.
 
 ## Ejemplo guiado
 
-### Caso 1: escaleta de una página de La última lavada
+Transformamos un capítulo inventado de la novela. Original:
 
-La siguiente escaleta es ficticia y original.
+> «Fui a ver a Amparo porque no sabía adónde ir. Hablamos de la humedad, del precio del gas, de cómo se cortaba la mayonesa. Cuando ya me iba, sin mirarme, dijo que mamá había ido a verla el doce de octubre por la tarde, muy asustada. Volví a casa caminando por el espigón, aunque no llevaba a ningún sitio. Pensé que Amparo había esperado veinte años para decirlo y que quizá yo podría esperar otros veinte.»
 
-- **Pregunta central:** ¿salvará Marta su casa sin traicionar a quienes trabajan con ella?
-- **0–10, situación:** turno de noche; Rosa y el cambio de horario; marcas de estatura en la puerta.
-- **10–15, incidente:** aviso de embargo; a los dos días, anuncio de cierre.
-- **15–27:** negativa del banco; Marta vende la radio del padre; las compañeras hablan de indemnizaciones.
-- **27–30, primer giro:** firman el acta de la cooperativa y alquilan las máquinas.
-- **30–45, secuencia 1:** averías; falta un motor; Marta usa su adelanto.
-- **45–55, secuencia 2:** consiguen el contrato del hotel.
-- **55–60, punto medio:** celebración; liquidación actualizada; Marta calla.
-- **60–75, secuencia 3:** ritmo imposible; Noa pierde la excursión; aparece el comprador.
-- **75–85, segundo giro:** Rosa encuentra la liquidación; voto para disolver.
-- **85–95:** Marta pide dinero a su hermano, con quien no habla; él pone una condición.
-- **95–105, clímax:** reunión; Marta expone la cifra y rechaza la oferta delante del comprador.
-- **105–110, resolución:** la casa queda pendiente de un acuerdo de pagos; las socias vuelven a abrir las máquinas; Marta deja una marca nueva en la puerta.
+**Paso 1. Función.** Aparece el dato que confirma que alguien avisó, y Nora descubre la tentación de callar como su madre y como Amparo.
 
-**Comentario.** Cada bloque cambia algo. El final es ambiguo en lo externo y claro en lo interno. El hermano aparece tarde; conviene sembrarlo en el primer acto con una foto o una llamada no contestada, porque si no parecerá un recurso de última hora.
+**Paso 2. Convertirlo en secuencia.** Objetivo: que Amparo confirme lo del cuaderno. Obstáculo: la charla evasiva. Resultado: dato a la salida. Cambio: Nora piensa en callar.
 
-### Caso 2: un segundo acto que no avanza
+**Paso 3. Borrador informativo.** «Nora visita a Amparo. Hablan. Amparo revela que Ilse fue a verla. Nora camina pensativa.» Todo está y no se ve nada.
 
-Versión ficticia defectuosa: Marta busca trabajo en tres lugares, los tres la rechazan; pide dinero a tres personas, las tres dicen que no. Seis escenas del mismo tamaño y la misma pérdida: nada nuevo.
+**Paso 4. Tratamiento.**
 
-**Diagnóstico.** La apuesta es siempre la casa; ningún intento cambia relaciones ni información.
+> La cocina de Amparo huele a gas. La anciana bate una mayonesa que se corta. Nora pregunta por la tarde del doce. Amparo pide otro huevo. Nora se lo alcanza. Hablan de la humedad. Cuando Nora ya tiene la mano en la puerta, Amparo, sin mirarla: «Tu madre llegó aquí empapada. Me dijo que había llamado al puerto». Sigue batiendo. La mayonesa no liga. Nora sale. En el espigón, con la marea subiendo, se sienta en el último bloque, donde no hay camino. Mira el mar el tiempo suficiente para que la escena se vuelva incómoda. Saca el cuaderno, lo sostiene sobre el agua. No lo suelta.
 
-**Reescritura.** Primer rechazo, un trabajo que exige turnos que le impedirían recoger a Noa (coste relacional). Segundo, acepta turnos dobles y falla a la hija (se concreta el coste). Tercero, pide dinero a su hermano y debe confesar que ocultó la herencia mal repartida (coste personal). Las tres escenas ya no se pueden intercambiar de orden: cada una depende de la anterior. Esa es la señal de que el acto avanza.
+**Paso 5. Revisión.** La mayonesa sustituye la charla banal y añade una imagen que no liga, como la historia. El cuaderno sobre el agua hace visible el pensamiento de callar. Se perdió la comparación explícita con los veinte años de Amparo; se recupera plantando antes, en la secuencia 4, la frase «llevo veinte años sin encender la radio del puerto».
 
-### Caso 3: lo que revela medir
+**Paso 6. Escaleta derivada.** Tres fichas: EXT. CALLE DE AMPARO, llega. INT. COCINA, evasivas y confesión. EXT. ESPIGÓN, casi arroja el cuaderno. Cada una con un cambio: entra, sabe, duda.
 
-Imagina, como ejercicio ficticio, que Teo mide su propia historia ya escrita y anota: incidente en la página veintidós, primer giro en la cuarenta y uno, punto medio en la setenta y clímax en la ciento dos, sobre un total de ciento ocho. La primera reacción sería cortar para que todo caiga en las proporciones de referencia. Conviene preguntar antes qué pasa entre la página uno y la veintidós. Si son presentaciones de cuatro personajes que solo importan mucho después, el arreglo es redistribuir: presentar a dos de ellos cuando la trama los necesite. Si en esas páginas ya hay tensión y preguntas abiertas, quizá el incidente tardío no sea un defecto. La medida señala dónde mirar; la decisión sale de leer qué ocurre ahí.
+### Un segundo caso: inventar una escena sin romper el núcleo
 
-En el caso de Teo, además, la distancia entre el punto medio y el clímax es de apenas treinta y dos páginas, con un segundo giro muy cercano al final. La consecuencia probable es un desenlace atropellado, donde la protagonista pasa de la derrota a la decisión sin tiempo para que el público la acompañe. La solución no es añadir persecuciones, sino una escena en la que aprenda algo que haga posible su acción.
+La novela dice, en pocas líneas, que Nora pensó durante días en llamar a su madre aunque estaba muerta. Para la película no basta. Se propone inventar una escena: Nora marca el número de Ilse, que aún no ha dado de baja, y oye el saludo grabado. Prueba de la invención: ¿qué función de la prosa cumple? Hace presente a la madre y muestra un duelo que la novela declaraba. ¿Compite con el núcleo? Solo si el saludo contiene una pista sobre el naufragio; si la contiene, el teléfono se vuelve un recurso de misterio y desvía. Se decide que el saludo es trivial, «Si es por la marea, está en la nevera», frase que Ilse usaba de broma y que después cobra sentido porque en la nevera está la hoja de horas del puerto. Se anota como invención con función dramática y emocional, y con pérdida: la novela nunca permite oír la voz de la madre.
+
+Compara con una invención fallida: una persecución en el muelle porque el acto intermedio se hacía lento. No cumple ninguna función de la prosa, cambia el tono y exige que Teo actúe de un modo que desmiente su calma. Se descarta. El problema de ritmo era real; la solución fue mover una escena de información a la secuencia donde hay un reloj, la de la compradora.
 
 ## Práctica
 
-### Taller: medir una película y escaletar la tuya
+**Materiales.** Una novela breve o relato largo de dominio público o propio, la página de la clase anterior, fichas o una hoja de cálculo, los archivos `tratamiento.md` y `escaleta.md`.
 
-**Materiales.** Una película conocida (vista legalmente), cronómetro, hoja de cálculo o papel, tu premisa de largometraje.
+**Tiempo.** Tres a cinco horas, repartidas en dos sesiones.
 
-**Tiempo.** Unas tres horas, sin contar el visionado.
+1. (30 min) Escribe la sinopsis, con final, en menos de dos páginas.
+2. (45 min) Diseña las secuencias con las cinco casillas.
+3. (45 min) Convierte las secuencias en fichas de escena y haz las tres lecturas.
+4. (90 min) Redacta el tratamiento de cinco a ocho páginas.
+5. (20 min) Escribe una página de guion de la escena de mayor cambio.
+6. (15 min) Actualiza la tabla de sacrificios con lo condensado, fundido e inventado.
 
-1. **Visionado con marcas (duración de la película).** Anota el minuto y una frase cada vez que cambie la dirección de la historia. No intentes hacerlo encajar.
-2. **Lectura estructural (30 min).** Elige incidente, primer giro, punto medio, segundo giro y clímax. Para cada uno, escribe qué cambia.
-3. **Comparación (15 min).** Calcula la posición de cada uno como porcentaje de la duración. Anota las desviaciones respecto a las referencias y propón una razón.
-4. **Pregunta central (10 min).** Escribe la de la película y la tuya.
-5. **Escaleta propia (60 min).** Una página, con pregunta central, bloques con minutos estimados y giros.
-6. **Prueba de necesidad (20 min).** Tacha cada bloque mentalmente. Si nada cambia al quitarlo, fusiona o elimina.
-7. **Lectura ajena (15 min).** Alguien resume tu historia a partir de la escaleta. Compara con tu intención.
+**Entregables.** `tratamiento.md` y `escaleta.md`.
 
-**Entregables.** `analisis-pelicula.md`, `escaleta-largometraje.md` (máximo una página) y `notas-lector.md`.
+### Revisión por parejas
+
+Si trabajas con otra persona, intercambia solo la escaleta. Quien la reciba tiene diez minutos para señalar la escena que le parece prescindible, el salto que no entiende y el personaje que echa de menos. No defiendas nada mientras escucha. Anota las tres observaciones y decide después cuáles cambian el documento. La utilidad está en que la otra persona no tiene en la cabeza la novela ni tus intenciones: lee solo lo que escribiste, como lo hará un productor o una directora. Si dos lectores distintos tropiezan en el mismo punto, el problema está en la escaleta y no en ellos. Guarda la versión anterior antes de cambiarla, para comparar qué se ganó con cada corrección.
 
 ## Ejercicios
 
-### 1. Pregunta o tema
+**1. De informar a ver.** Reescribe en prosa de tratamiento tres frases como «está enfadado». *Criterio:* ninguna nombra una emoción. *Pista:* dale al personaje una tarea que haga mal.
 
-Clasifica como pregunta dramática o tema: «el perdón», «¿perdonará Lola a Teo antes de que se vaya?», «la vida en el barrio», «¿llegará el manuscrito a la imprenta?», «la ambición». Convierte los temas en preguntas.
+**2. Secuencia completa.** Rellena las cinco casillas para una secuencia de tu obra. *Criterio:* el resultado cambia la situación. *Solución comentada:* si «resultado» repite el «objetivo» sin coste, no hay secuencia.
 
-**Criterio de aceptación:** cada pregunta nueva admite respuesta al final. **Pista:** añade un personaje, un objetivo y un plazo.
+**3. Cadena de causas.** Une ocho fichas con «pero» y «por lo tanto». *Criterio:* no aparece «y luego». *Pista:* donde no puedas, falta un antecedente o sobra una escena.
 
-### 2. Incidente débil
+**4. Condensar.** Funde dos escenas de tu escaleta en una y escribe qué se gana y qué se pierde. *Criterio:* la nueva escena conserva ambos cambios.
 
-Propón tres incidentes para una historia sobre un profesor que pierde su plaza y elige el mejor.
-
-**Criterio:** el elegido se ve u oye, afecta algo establecido y no se resuelve con una llamada. **Solución comentada:** una carta de traslado es más débil que encontrar su aula ya ocupada por otro, aunque ambas digan lo mismo.
-
-### 3. Escalada
-
-Toma una lista de cuatro intentos equivalentes y reescríbela para que cada uno cambie de tipo de coste.
-
-**Criterio:** no se pueden reordenar sin romper la lógica. **Pista:** haz que cada intento use información o relaciones que el anterior produjo.
-
-### 4. Punto medio
-
-Escribe dos puntos medios distintos para *La última lavada*: uno de revelación y otro de falsa victoria. Explica cómo cambia la segunda mitad.
-
-**Criterio:** la segunda mitad resultante es distinta en al menos dos bloques.
-
-### 5. Siembra hacia atrás
-
-Elige el clímax de tu escaleta y enumera todo lo que necesita estar sembrado.
-
-**Criterio:** cada elemento tiene un bloque anterior donde aparece. **Pista:** si no lo tiene, decide si lo siembras o cambias el clímax.
-
-### 6. Estructura alternativa
-
-Resume en una página cómo contarías tu historia empezando por el clímax y volviendo atrás. ¿Qué gana y qué pierde?
-
-**Criterio:** identificas una emoción que se fortalece y una que se debilita. **Solución comentada:** suele ganarse suspense sobre el cómo y perderse sorpresa sobre el qué.
+**5. Nota contradictoria.** Ante «más Bruno» y «que sea más corta», propón una solución. *Criterio:* resuelve ambos problemas con una sola modificación y no reduce el núcleo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Primer acto de cuarenta minutos | Exceso de presentación | Adelanta el incidente y reparte la información |
-| Segundo acto de episodios iguales | No hay escalada | Cambia el tipo de coste en cada intento |
-| La protagonista no decide | Los hechos le ocurren | Haz que el primer giro sea una elección |
-| Punto medio decorativo | Escena vistosa sin consecuencia | Cambia información o apuesta |
-| Final por casualidad | Falta siembra | Rastrea cada solución hasta su presentación |
-| Escaleta como lista de acciones | No se anota qué cambia | Añade a cada bloque su consecuencia |
-| Todo encaja en la plantilla pero aburre | Se escribe para la casilla | Vuelve al deseo y al coste de cada escena |
+| El tratamiento explica sentimientos | Se escribe como resumen de la novela | Exige una conducta o un sonido |
+| Muchas escenas sin cambio | Se importaron capítulos completos | Fúndelas o dales un conflicto |
+| Escaleta con «y luego» | Falta causalidad | Añade antecedentes o reordena |
+| Clímax de tono distinto | Se buscó impacto | Vuelve al criterio de tono y compara |
+| Guion lleno de pensamientos | Se copió el narrador | Deja solo lo visible y audible |
+| Versiones que se pisan | No se numeran ni se anotan cambios | Registra versión, cambio y motivo |
 
-El error más frecuente en primeros largometrajes es el segundo acto episódico. Se nota en la escaleta porque los verbos se repiten: busca, pide, intenta. El remedio es preguntar después de cada bloque qué no puede hacer ya la protagonista que antes sí podía. Si la respuesta es «nada», el bloque no escaló.
-
-El segundo, más difícil de ver, es confundir intensidad con estructura. Una discusión a gritos en el minuto sesenta puede no cambiar nada, y una llamada breve en voz baja puede cambiarlo todo. Mide por consecuencias, no por volumen.
+El error más caro es empezar por el guion, porque cada corrección estructural se paga cara. El segundo, un tratamiento que resume en lugar de mostrar: agrada al escritor pero no permite a nadie imaginar la película.
 
 ## Autoevaluación
 
-**1. ¿Qué hace que una pregunta central sea útil?**
+**1. ¿Qué pregunta contesta la escaleta que no contesta el tratamiento?**
 
 <details><summary>Respuesta</summary>
 
-Que se abre pronto, se responde al final y organiza las escenas: admite un sí, un no o un sí con precio, y está ligada a un personaje que quiere algo.
+Cómo está construida la historia por dentro: orden, función de cada escena, causa y ritmo.
 
 </details>
 
-**2. ¿Qué diferencia el incidente del primer giro?**
+**2. ¿Por qué el tratamiento se escribe en presente y solo con lo visible y audible?**
 
 <details><summary>Respuesta</summary>
 
-El incidente altera el equilibrio y plantea el problema; el primer giro es la decisión del personaje que hace costoso volver atrás y orienta lo que sigue.
+Porque debe permitir imaginar la película tal como se verá; lo interior solo existe si se traduce en conducta o sonido.
 
 </details>
 
-**3. ¿Por qué no conviene fijar los giros en minutos exactos?**
+**3. ¿Qué define una escena útil?**
 
 <details><summary>Respuesta</summary>
 
-Porque las proporciones son referencias y no leyes, la relación página-minuto es aproximada y muchas buenas películas se desvían. Importa lo que cambia.
+Que al terminar algo ha cambiado: conocimiento, relación, plan o riesgo.
 
 </details>
 
-**4. ¿Cómo sabes si un segundo acto escala?**
+**4. ¿Qué es una secuencia y por qué es útil al adaptar?**
 
 <details><summary>Respuesta</summary>
 
-Si los costes de cada intento son distintos y mayores, si los intentos dependen unos de otros y no pueden reordenarse, y si la protagonista pierde opciones.
+Un grupo de escenas con objetivo, obstáculo y resultado. Permite ver la forma de la película y mover bloques sin reescribir detalles.
 
 </details>
 
-**5. ¿Qué prueba aplicas a un punto medio?**
+**5. ¿Qué riesgo tiene fundir personajes?**
 
 <details><summary>Respuesta</summary>
 
-Quitarlo mentalmente. Si la segunda mitad puede ocurrir igual, no cumple su función de cambiar información o apuesta.
+Que la figura resultante sepa demasiado o reúna motivaciones incompatibles.
 
 </details>
 
-**6. ¿Qué aporta el modelo de secuencias?**
+**6. ¿Cómo tratar una nota que propone una solución?**
 
 <details><summary>Respuesta</summary>
 
-Divide el largometraje en tramos con objetivo y resultado propios, lo que hace manejable el segundo acto y obliga a encadenar preguntas.
+Identificar el problema que intenta resolver y buscar la mejor solución para ese problema, que puede no ser la propuesta.
 
 </details>
 
-**7. ¿Cuál es el riesgo de usar una lista de golpes como fórmula?**
+**7. ¿Cómo se conserva el tono al recortar mucho?**
 
 <details><summary>Respuesta</summary>
 
-Historias previsibles, escenas escritas para cumplir una casilla y pérdida de la lógica del personaje. Sirven mejor como preguntas de revisión.
-
-</details>
-
-**8. ¿Qué indica que la resolución es demasiado larga?**
-
-<details><summary>Respuesta</summary>
-
-Que tras decidirse la pregunta central siguen ocurriendo conflictos nuevos o explicaciones. Probablemente el clímax está mal situado o hay otra historia.
-
-</details>
-
-**9. ¿Qué une una subtrama a la trama principal?**
-
-<details><summary>Respuesta</summary>
-
-Los cruces: momentos en que una decisión en una línea cambia la otra, sobre todo en los giros, e ilumina el tema.
+Cuidando la proporción entre presión y calma, la distancia de la voz y el humor propio de los personajes.
 
 </details>
 
@@ -388,79 +364,67 @@ Los cruces: momentos en que una decisión en una línea cambia la otra, sobre to
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Pregunta dramática central | central dramatic question | Duda principal que se abre al inicio y se responde al final. |
-| Acto | act | Gran tramo de la historia con dirección propia. |
-| Incidente | inciting incident | Hecho que rompe el equilibrio y plantea el problema. |
-| Punto de giro | turning point / plot point | Momento que cambia la dirección de la acción. |
-| Punto medio | midpoint | Cambio central que altera información o apuesta. |
-| Secuencia | sequence | Grupo de escenas con un objetivo común. |
-| Clímax | climax | Escena en que se decide la pregunta central. |
-| Escaleta | outline / step outline | Lista ordenada de bloques o escenas con lo que cambia en cada uno. |
-| Subtrama | subplot | Línea secundaria con pregunta propia. |
+| Sinopsis | synopsis | Resumen de la historia, incluido el final |
+| Tratamiento | treatment | Relato en prosa presente de la película antes del guion |
+| Escaleta | step outline | Lista ordenada de escenas con su función |
+| Secuencia | sequence | Grupo de escenas con objetivo y resultado |
+| Escena | scene | Acción continua en un lugar y momento, con un cambio |
+| Punto de giro | turning point | Momento que cambia la dirección de la historia |
+| Encabezado de escena | scene heading | Línea que indica interior o exterior, lugar y momento |
+| O.S. | off screen | Voz o sonido que se oye desde fuera del encuadre |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una escaleta de largometraje de una página con pregunta central, bloques, giros y minutos aproximados.
+El artefacto son `tratamiento.md`, de cinco a ocho páginas, y `escaleta.md` con las secuencias de una novela breve.
 
 Lista de verificación:
 
-- Cabe en una página.
-- La pregunta central está escrita arriba.
-- Incidente, primer giro, punto medio, segundo giro y clímax están marcados.
-- Cada bloque dice qué cambia.
-- Los minutos se presentan como rangos estimados.
-- El clímax tiene siembra identificable.
-- Hay notas de al menos un lector.
+- La sinopsis cuenta el final.
+- El tratamiento usa presente y conducta visible.
+- Cada secuencia tiene objetivo, obstáculo, resultado y cambio.
+- La escaleta se lee con causa y sin huecos.
+- Los recortes, fusiones e invenciones están registrados.
+- La página de guion no contiene pensamientos.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Dirección | Lista de sucesos | Hay pregunta y giros | Cada bloque cambia apuesta o información |
-| Escalada | Costes iguales | Aumentan | Cambian de tipo y son dependientes |
-| Cierre | Solución externa | Acción de la protagonista | Une pregunta externa e interna con precio |
-| Claridad | El lector no puede resumir | Resume la trama | Resume trama y tema sin ayuda |
+| Estructura | Lista de episodios | Secuencias con resultado | Causa visible y ritmo variado |
+| Tratamiento | Resume | Muestra acciones | Transmite tono sin declararlo |
+| Decisiones | Sin registro | Registro parcial | Cada operación con ganancia y pérdida |
 
 ## Límites
 
-Los modelos de esta clase provienen sobre todo de tradiciones comerciales de guion. No describen toda forma de largometraje: hay cine episódico, coral, no lineal o contemplativo que organiza la atención de otra manera. Tampoco cubre en detalle la escaleta de series, que se trata en su clase.
+Las extensiones y nombres de documentos cambian según país, productora y proyecto. La división en ocho o diez secuencias es una herramienta, no una norma del arte. El cine no narrativo o el de estructura muy libre se planifica de otra manera.
 
-Las proporciones y plantillas son heurísticas. No demuestran calidad ni garantizan que un proyecto interese a alguien.
+No redactes tratamientos ni guiones a partir de obras protegidas que no tengas derecho a adaptar; los ejercicios pueden hacerse con dominio público o material propio. La titularidad de un tratamiento y de un guion se regula por contrato y por la ley aplicable; esto no es asesoría legal.
 
-Sobre inteligencia artificial: puede resumir estructuras que ya conoces, pero inventa minutos y escenas de películas reales con facilidad. Verifica siempre viendo la obra. Si la usas, decláralo.
+Si usas inteligencia artificial para proponer secuencias o borradores, revisa cada una con las tres lecturas, comprueba que no invente hechos de la fuente y declara su uso. Algunas organizaciones de guionistas y contratos regulan el uso de IA; verifica vigencia antes de entregar nada a un productor.
 
-Sobre derechos: analiza películas que hayas visto legalmente y resume con tus palabras; no transcribas diálogos extensos. Usar una estructura no es copiar una obra; copiar escenas o personajes concretos sí puede serlo, y depende de la ley aplicable. No es asesoría legal.
+### ¿Puedo presentar mi tratamiento como guion?
 
-Sobre accesibilidad: entrega la escaleta también como texto plano con encabezados, no como imagen, para que pueda leerse con lector de pantalla.
-
-### ¿Y si mi película no tiene protagonista única?
-
-En relatos corales conviene formular una pregunta común (¿sobrevivirá el barrio?) o una por hilo, y organizar giros que afecten a varios. La escaleta necesita indicar de quién es cada bloque.
-
-### ¿Debo escribir la escaleta antes del guion?
-
-Mucha gente lo hace; otra explora escribiendo y escaleta después para revisar. Ambas formas son válidas. Lo que la clase exige es que en algún momento puedas ver la historia entera en una página.
+No. Son documentos distintos y quien lo reciba esperará uno u otro. Identifica cada archivo y su versión.
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la idea de acción completa con principio, medio y fin (sugerida, no consultada en esta versión).
-- Gustav Freytag, *Die Technik des Dramas*, 1863. Qué respalda: el esquema de cinco partes del drama (sugerida, no consultada en esta versión).
-- Syd Field, *Screenplay: The Foundations of Screenwriting*. Qué respalda: la difusión de la estructura de tres actos y puntos de giro (sugerida, no consultada en esta versión).
-- Paul Joseph Gulino, *Screenwriting: The Sequence Approach*. Qué respalda: el modelo de secuencias (sugerida, no consultada en esta versión).
-- Robert McKee, *Story* (en español, *El guion*). Qué respalda: la escalada del conflicto y el cambio de valor en escenas y actos (sugerida, no consultada en esta versión).
-- Blake Snyder, *Save the Cat!*. Qué respalda: las listas de golpes con posiciones aproximadas (sugerida, no consultada en esta versión).
+- Syd Field, *Screenplay: The Foundations of Screenwriting*. Respalda: la organización dramática en actos y puntos de giro. (sugerida, no consultada en esta versión)
+- Robert McKee, *El guion*. Respalda: escena como unidad de cambio y diseño de secuencias. (sugerida, no consultada en esta versión)
+- Fountain, sintaxis de guion en texto plano (https://fountain.io/syntax/). Respalda: convenciones de encabezados, personaje, diálogo y acotaciones en texto plano. (oficial, consultada el 2026-12-26)
+- Writers Guild of America, *Screen Credits Manual* (https://www.wga.org/contracts/credits/manuals/screen-credits-manual). Respalda: la distinción de créditos entre historia, guion y material de partida en el ámbito de ese gremio. (oficial, consultada el 2026-12-26)
+- Paul Joseph Gulino, *Screenwriting: The Sequence Approach*. Respalda: la secuencia como unidad de planificación. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase retoma Estructura en tres actos de la parte de narrativa y la lleva al tiempo de pantalla. Usa lo aprendido en Formato de guion cinematográfico para estimar extensión y prepara Escena, secuencia y transiciones visuales, donde cada bloque de tu escaleta se abrirá en escenas. Volverá en Reescrituras, notas de producción y desarrollo, porque las notas más serias suelen ser estructurales.
+Te apoyas en «Escena y secuencia», en «Estructura en tres actos» y en «Del libro al cine: lenguaje audiovisual y núcleo dramático». El formato se desarrolla en «Guion: formato, escena y diálogo» y la presentación del proyecto en «Pitch de adaptación, dossier, tratamiento y paquete».
 
-El siguiente paso es Escena, secuencia y transiciones visuales. Allí tomarás un bloque de tu escaleta y decidirás en qué momento entrar, cuándo salir y cómo pasar de una escena a otra. Guarda `escaleta-largometraje.md`: la usarás como mapa.
+El siguiente paso cambia la forma: «Libro a serie: biblia, piloto, episodios y temporadas». Lo que en una película se condensa, en una serie puede desplegarse, pero entonces habrá que sostener el interés episodio tras episodio.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.02](../../45/02/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.04 →](../../45/04/README.md)**
+**[← Clase 45.02](../../45/02/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.04 →](../../45/04/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

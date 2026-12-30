@@ -35,8 +35,8 @@
 6. **Verifica con calendario**: recalcula checksums y restaura una muestra periódicamente.
 7. **Documenta metadatos**: procedencia, versión, formato, derechos, relaciones entre archivos (ver [METADATOS](METADATOS.md)).
 8. **Monitorea formatos en riesgo** y planifica migraciones; conserva el original tras migrar.
-9. **Para contenido académico**, depositar en servicios de preservación y en repositorios (ver [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)).
-10. **Asegura persistencia de enlaces** con identificadores estables (ver [IDENTIFICADORES](IDENTIFICADORES.md) y [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)).
+9. **Para contenido académico**, depositar en servicios de preservación y en repositorios (ver [31.17 · Preservación digital: formatos, migración y OAIS](../classes/31/17/README.md)).
+10. **Asegura persistencia de enlaces** con identificadores estables (ver [IDENTIFICADORES](IDENTIFICADORES.md) y [31.18 · Persistencia de enlaces y URN](../classes/31/18/README.md)).
 11. **Planifica la continuidad**: quién accede si falta la persona responsable; qué pasa si cierra la editorial.
 
 ## ⚖️ Decisiones y criterios
@@ -76,16 +76,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Partes: [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md).
+Partes: [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md).
 
-- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
-- [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md)
-- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
-- [30.15 · Archivística básica para editoriales](../classes/30/15/README.md)
-- [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md)
-- [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
-- [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)
-- [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md)
+- [25.28 · Copias de seguridad y gestión de archivos](../classes/25/28/README.md)
+- [25.10 · Control de versiones con Git para textos](../classes/25/10/README.md)
+- [30.13 · Archivo y preservación de números anteriores](../classes/30/13/README.md)
+- [31.15 · Archivística básica para editoriales](../classes/31/15/README.md)
+- [31.16 · Preservación física: conservación y restauración](../classes/31/16/README.md)
+- [31.17 · Preservación digital: formatos, migración y OAIS](../classes/31/17/README.md)
+- [31.18 · Persistencia de enlaces y URN](../classes/31/18/README.md)
+- [31.19 · Gestión de fondos editoriales históricos](../classes/31/19/README.md)
 
 ## 👥 Roles relacionados
 

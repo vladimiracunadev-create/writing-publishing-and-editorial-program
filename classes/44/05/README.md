@@ -1,373 +1,367 @@
 <div align="center">
 
-# 📗 Clase 44.05 — Libro a teatro: dramaturgia, actos, escena y espacio
+# 📗 Clase 44.05 — Estilística y estilometría
 
-**Bloque 44 · Adaptación, transmedia y narrativa multiformato · clase 5 de 20**
+**Bloque 44 · Crítica y teoría literaria · clase 5 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 44.04](../../44/04/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.06 →](../../44/06/README.md)**
+**[← Clase 44.04](../../44/04/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.06 →](../../44/06/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
+**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
 
 ## Antes de empezar
 
-Vienes de trabajar formas que cortan y saltan: el cine, que monta planos, y la serie, que reparte la historia en entregas. El teatro funciona de otra manera. Traes además de clases anteriores la escena como unidad con un cambio y, de narrativa, el conflicto interno y externo. No necesitas haber actuado ni dirigido. Sí ayuda haber visto alguna obra en directo, aunque sea escolar.
+En Narratología viste que el discurso indirecto libre se reconoce porque unas palabras suenan a alguien. Ese «sonar» es materia de estilo. Traes además de Formalismo y estructuralismo la prueba de sustitución: cambiar un rasgo y observar qué se pierde. Ahora vas a describir rasgos de lengua con más detalle y, por primera vez en el bloque, a contarlos.
 
-El caso conductor es *El cuaderno de las mareas*, la novela inventada en la que Nora vuelve a Puerto Cal para vender la casa de su madre y encuentra en un cuaderno de mareas indicios de que su tío Teo ocultó la verdad sobre el naufragio en que murió Dani, hermano de Bruno. La novela es de interior: Nora piensa mientras empaqueta. Hoy la pregunta es cómo se muestra lo que se piensa cuando no hay cámara que se acerque ni narrador que explique.
+El caso conductor es este. Héctor Arrieta, personaje inventado, edita una antología y ha recibido dos relatos con seudónimo que le parecen de la misma mano: comparten un aire seco, de frases cortas. El reglamento del concurso admite un solo relato por participante. Antes de decir nada quiere saber si su impresión tiene algún apoyo. Lo que descubrirá es que puede describir muy bien la semejanza y que, con dos fragmentos, no puede afirmar la autoría.
 
-Vas a producir `escena-teatral.md`: la adaptación de un capítulo narrado a una escena teatral con dos o tres personajes, un solo lugar, acotaciones y una descripción del espacio.
+Estos son los dos comienzos, escritos para esta clase.
+
+> **A.** El tren no vino. Esperé en el andén hasta que apagaron las luces. Nadie avisó. Un hombre barría y no me miraba. Le pregunté por el último servicio y él señaló el reloj, que estaba parado. Me senté. La maleta pesaba menos que por la mañana.
+
+> **B.** La carta no llegó. Aguardé junto al buzón mientras la tarde, que había empezado tibia y casi amable, se iba poniendo de un gris que me recordaba los uniformes del internado. Nadie dijo nada. Volví a entrar cuando ya no se distinguían las rendijas.
+
+Vas a producir `comparacion-estilistica.md`: la comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué diferencia al teatro de la narración escrita y del cine en tiempo, espacio y público.
-2. Convertir un pasaje narrado en una escena con objetivos opuestos.
-3. Elegir un espacio que genere presión y describirlo con economía.
-4. Escribir acotaciones útiles sin dirigir cada gesto.
-5. Organizar escenas en actos o bloques con un punto de tensión antes de cada pausa.
-6. Resolver en escena pensamientos, recuerdos y saltos de tiempo con convenciones teatrales.
+1. Describir rasgos de léxico, sintaxis, figuras y ritmo y relacionarlos con un efecto.
+2. Definir un rasgo de forma que dos personas lo cuenten igual.
+3. Calcular y comparar frecuencias normalizadas y longitudes de frase.
+4. Explicar qué es la estilometría y por qué las palabras funcionales le interesan.
+5. Reconocer los factores que confunden una atribución: género, época, edición, tema, extensión.
+6. Redactar una conclusión proporcionada a la evidencia, sin atribuir autoría donde no se puede.
 
 ## Por qué importa
 
-El teatro es un arte de la presencia: el público y los intérpretes comparten un tiempo real. Eso tiene ventajas enormes para ciertas historias y exige otras renuncias. Si adaptas una novela a escena pensando como en el cine, tendrás cambios de decorado cada dos minutos y diálogos cortos sin peso; si la adaptas pensando como novelista, tendrás personajes que se quedan quietos explicando lo que sienten. Ambos resultados aburren por la misma causa: no usan lo que el teatro hace mejor, que es la tensión de dos voluntades en un mismo espacio.
+«Tiene un estilo muy personal», «la prosa es densa», «suena antiguo», «parece escrito por una máquina»: son frases de uso diario en editoriales, talleres y reseñas. A veces aciertan. Rara vez vienen con algo que se pueda comprobar. La estilística enseña a señalar qué produce la impresión; la estilometría, a verificar si una diferencia percibida existe cuando se cuenta.
 
-Además, una obra de teatro se publica, se lee y se monta. El texto no es el espectáculo: es la base que un director, un elenco y un equipo interpretarán. Escribirlo bien es escribir para que otros puedan decidir con información suficiente, sin usurpar sus decisiones.
+Ambas tienen usos reales y riesgos reales. Ayudan a un corrector a respetar la voz de un autor, a un traductor a no alisarla, a un investigador a examinar un texto anónimo. Y mal usadas pueden servir para acusar a alguien de plagio o de no haber escrito lo suyo sobre una base que no lo sostiene.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tiempo compartido | Lo que ocurre dura lo que dura | No hay montaje que borre una espera |
-| Espacio | Un lugar condensa la historia | Obliga a que la gente coincida |
-| Diálogo como acción | Cada réplica intenta cambiar algo en el otro | Sustituye la explicación |
-| Acotación | Indica lo imprescindible para la escena | Orienta sin dirigir de más |
-| Convención | Acuerdo con el público sobre lo que se ve | Permite pensamiento y memoria |
+| Léxico | Elección y variedad de palabras | Fija registro y mundo |
+| Sintaxis | Longitud y arquitectura de la frase | Gobierna el ritmo y la jerarquía de ideas |
+| Figuras | Desvíos y asociaciones | Producen imágenes y relaciones |
+| Recuento | Frecuencias comparables | Contrasta la impresión |
+| Atribución | Semejanza estadística con textos conocidos | Da indicios, no pruebas concluyentes por sí sola |
+| Límites | Factores de confusión | Evita acusaciones y conclusiones infundadas |
 
 ## La idea, paso a paso
 
-### Qué tiene el teatro que no tienen los otros medios
+### Qué es el estilo
 
-Tres rasgos definen casi todas las decisiones. Primero, **el presente compartido**: la función ocurre mientras el público la mira; no hay forma de editar una vacilación. Segundo, **el cuerpo**: los personajes son personas presentes; la distancia entre dos actores es un dato. Tercero, **la convención**: el público acepta que una mesa sea un puerto entero si la obra lo propone con claridad.
+**Estilo** es el conjunto de elecciones de lengua que caracterizan un texto, un autor, un género o una época. La palabra importante es elecciones. Cuando hay más de una manera de decir algo, la que se usa de forma repetida deja huella. «El tren no vino» y «el convoy no hizo su aparición» refieren el mismo hecho y no son intercambiables.
 
-De ahí salen limitaciones y libertades. No puedes pasar de la cocina al mar en un corte, pero puedes hacer que la luz cambie y que una voz nombre el mar; el público completa. No puedes acercar la cámara a un temblor de manos, pero puedes hacer que la taza tintinee contra el plato en un silencio total, y todos lo oirán.
+La **estilística** estudia esos rasgos y lo que hacen. Tiene raíces en la retórica antigua y en la filología, y en el siglo XX tomó herramientas de la lingüística. Leo Spitzer proponía partir de un detalle llamativo, suponer un principio que lo explicara y volver al texto a comprobarlo con otros detalles. En el ámbito hispánico, Amado Alonso y Dámaso Alonso desarrollaron una estilística muy atenta a la relación entre forma y experiencia. Más tarde, la estilística de base lingüística, como la que presentan Geoffrey Leech y Mick Short para la prosa de ficción, ofreció listas ordenadas de categorías.
 
-### Narrar y representar
+Conviene distinguir estilo de calidad. Un rasgo no es bueno ni malo en sí. La frase larga puede ser una cumbre o un atasco, según lo que tenga que sostener.
 
-La novela cuenta: un narrador informa que Nora pasó tres tardes con su tío evitando hablar. El teatro representa: hay que ver esas tardes, o una que las valga por todas. Representar no es ilustrar el resumen, es inventar el momento concreto en el que se hace visible lo que el resumen decía.
+### Léxico
 
-![Comparación entre contar un hecho en la página y hacerlo ocurrir ante el público en una escena de teatro](../../../assets/diagramas/clases/44-05-1.svg)
+Empieza por las palabras. ¿Son corrientes o raras? ¿Concretas o abstractas? ¿De qué campos vienen? ¿Hay marcas de región, de época, de oficio, de registro? ¿Se repiten o se evita la repetición?
 
-La comparación contrasta las dos operaciones. Lo que se ve es que la representación no tiene el atajo del juicio del narrador: el público juzga por lo que ve. La conclusión es que cada frase resumida de la novela debe convertirse en una acción observable o salir de la obra. Deja de valer en el teatro que incorpora narradores en escena, una tradición amplia: allí un personaje puede contar, pero su contar es en sí una acción, hecha a alguien y con un propósito.
+En el fragmento A, casi todos los sustantivos nombran cosas que se pueden tocar o ver: tren, andén, luces, hombre, reloj, maleta. Los verbos son de acción simple: esperé, apagaron, barría, pregunté, señaló, me senté. En B hay también concreción (buzón, rendijas), pero aparecen adjetivos de sensación (tibia, amable) y una asociación con la memoria (uniformes del internado). El verbo «aguardé» es de registro algo más cuidado que «esperé».
 
-### El núcleo teatral: dos voluntades en un espacio
+Una medida léxica muy citada es la relación entre palabras distintas y palabras totales. Si un texto de cien palabras usa setenta formas diferentes, la razón es 0,70. Sirve para comparar textos de la misma extensión y solo de la misma extensión, porque al crecer un texto las palabras se repiten cada vez más y la razón baja por sí sola. Comparar un cuento con una novela con esta cifra es un error clásico.
 
-La clase sobre cine propuso el núcleo como pregunta con precio. En teatro conviene añadir: **¿quién intenta cambiar a quién, aquí y ahora?** Una escena de teatro es un intento de cambiar algo en la otra persona: convencerla, detenerla, sacarle una confesión, lograr que se quede. Cuando ambos quieren cosas incompatibles, hay escena. Si uno solo informa al otro y este escucha, hay lectura en voz alta.
+### Sintaxis
 
-En el caso: Teo quiere que Nora firme y se marche sin remover nada. Nora quiere saber si salió el barco sin preguntarlo directamente. Ambos objetivos se pueden perseguir mientras ella cierra cajas y él prepara la comida. Lo que pasa entre ellos es el conflicto; la comida es el pretexto.
+La **sintaxis** es el lugar donde el estilo se hace ritmo. Observa la longitud de las frases y su variación, la proporción de coordinación y subordinación, el orden de los elementos, la puntuación.
 
-### El espacio: una sola habitación
+Cuenta en A las frases hasta el punto: «El tren no vino» (4 palabras); «Esperé en el andén hasta que apagaron las luces» (9); «Nadie avisó» (2); «Un hombre barría y no me miraba» (7); «Le pregunté por el último servicio y él señaló el reloj, que estaba parado» (14); «Me senté» (2); «La maleta pesaba menos que por la mañana» (8). Son siete frases y 46 palabras: una media de unas 6,6.
 
-Muchas novelas reparten su acción en decenas de lugares. En escena, cada cambio cuesta tiempo y rompe la tensión. Una estrategia fuerte es elegir un lugar que concentre: la cocina de la casa de Ilse, donde se come, se embala y llaman al timbre. Quien quiera hablar con Nora tendrá que pasar por allí. Puedes hacer que la puerta trasera dé al puerto y que desde allí lleguen voces y motores.
+En B: «La carta no llegó» (4); «Aguardé junto al buzón ... uniformes del internado» (27); «Nadie dijo nada» (3); «Volví a entrar cuando ya no se distinguían las rendijas» (10). Cuatro frases y 44 palabras: media de 11.
 
-Un buen espacio tiene al menos una fuente de entrada de fuerzas exteriores, un objeto que centre la acción y una zona donde alguien pueda aislarse sin salir. En la cocina: la puerta, la mesa con las cajas, el rincón junto a la nevera donde está la hoja de horas del puerto.
+La media ya muestra una diferencia, y esconde otra cosa: la **dispersión**. A se mueve entre 2 y 14; B, entre 3 y 27. En B hay tres frases cortas y una muy larga. La media de 11 no describe ninguna de las cuatro. Cuando des una media, da también el mínimo, el máximo o la lista completa.
 
-La disposición respecto del público condiciona lo que se puede usar. En un escenario frontal, una mesa de espaldas oculta manos; en un espacio en redondo, todo se ve desde algún lado y los secretos deben ser verbales. No necesitas saber dónde se montará, pero sí escribir sin depender de un ángulo único.
+La frase larga de B es una subordinación encadenada: «mientras la tarde, que había empezado..., se iba poniendo de un gris que me recordaba...». El sujeto espera su verbo mientras entra un inciso, y eso alarga la espera que el texto narra. Es un efecto argumentable: la sintaxis imita o acompaña la demora.
 
-### Acciones: lo que hacen las manos
+### Figuras
 
-En teatro los cuerpos no se quedan quietos sin razón. Dar a cada personaje una **tarea** permite que el diálogo tenga algo que interrumpir. Nora envuelve tazas; Teo pela patatas. Cuando ella pregunta por el doce de octubre, él sigue pelando, pero el cuchillo se detiene a medio movimiento; cuando ella rompe una taza, él la mira y ella no la recoge. Esas pausas son información.
+Las **figuras** son configuraciones que desvían, asocian u ordenan el lenguaje de modo perceptible: la metáfora, la comparación, la metonimia, la anáfora, el polisíndeton, la enumeración, entre muchas. Identificarlas es el comienzo.
 
-Los objetos se vuelven personajes si la obra los usa en más de una ocasión. La taza azul de Ilse, que Nora no empaqueta, puede estar sobre la mesa toda la función, y al final ser lo único que queda.
+A casi no tiene figuras léxicas. La última frase, «La maleta pesaba menos que por la mañana», es literal en su forma y sin embargo pide una lectura: o le han quitado algo, o quien habla ha perdido el propósito que la hacía pesar. Un efecto figurado puede lograrse sin figura visible. B usa una asociación explícita, el gris de los uniformes, que abre un pasado.
 
-### El diálogo: acción verbal
+La ausencia de figuras es un rasgo, y se puede contar como cero. No la interpretes como pobreza.
 
-El diálogo teatral no transcribe cómo habla la gente; lo selecciona. Cada línea hace algo: pregunta, desvía, amenaza, seduce, se justifica. Cuando una réplica solo contiene datos, el espectador nota que el autor está informando. La prueba es preguntar qué quiere lograr el personaje con esa frase.
+### Ritmo y sonido
 
-Compara una versión plana:
+En prosa, el ritmo nace sobre todo de la alternancia de longitudes, la posición de las pausas y la repetición de estructuras. En verso, además, de la medida, los acentos y la rima, que en español tienen reglas de cómputo específicas, como la sinalefa. Para oír el ritmo, lee en voz alta y marca dónde respiras.
 
-> TEO: Aquella noche había un temporal y nadie pudo hacer nada. NORA: Lo sé. Me acuerdo del temporal.
+A repite un esquema: sujeto, verbo, poco más. Cuando llega «que estaba parado», el inciso al final cae como un peso. «Me senté», de dos palabras, después de la frase más larga, funciona como rendición.
 
-Con una en acción:
+### Cómo se define un rasgo para poder contarlo
 
-> TEO: Cena. Has perdido peso. NORA: El doce salió un barco. TEO: Come.
+Contar exige decidir antes. ¿Qué es una palabra: «del» es una o dos? ¿«Me senté» son dos? ¿Qué es una frase cuando hay diálogo, puntos suspensivos o punto y coma? ¿Qué cuenta como adjetivo, incluidos los numerales? ¿Los verbos en perífrasis son uno o dos?
 
-La segunda dura menos y dice más: Teo usa la comida para frenarla, Nora rompe el ritual con un dato, él repite la orden. No hay explicación y el conflicto está visible.
+No hay respuestas obligatorias. Lo obligatorio es escribir la tuya y aplicarla igual a todos los textos. Una definición como esta basta para un taller: «Palabra es toda secuencia separada por espacios; frase es la que termina en punto, interrogación o exclamación; adjetivo calificativo es el que atribuye una cualidad, sin contar demostrativos, posesivos ni numerales».
 
-### El monólogo y la convención del pensamiento
+La prueba de una buena definición es que otra persona, con ella delante, obtenga casi el mismo número. Si no lo obtiene, la cifra mide tus decisiones sobre la marcha.
 
-Cuando hace falta que el público entre en la mente, el teatro tiene convenciones antiguas y vigentes: el monólogo dirigido a nadie, el aparte, el diálogo con un personaje ausente, la voz grabada, la coreografía de un recuerdo. Ninguna es automáticamente moderna o antigua; lo que las hace funcionar es la coherencia: si la obra establece que Nora habla a la madre mirando la nevera, el público lo acepta cada vez que ocurra del mismo modo.
+### Normalizar
 
-El riesgo del monólogo es detener la acción. Un monólogo es eficaz cuando es una decisión que se toma en voz alta: Nora intenta convencerse de que callar es cuidar a la familia, y a cada frase se le desmorona el argumento. Entonces hay acción, aunque nadie más esté en escena.
+Si A tiene 2 adjetivos calificativos en 47 palabras y B tiene 4 en 48, los totales se parecen en base. Pero si comparas un fragmento de 200 palabras con otro de 2.000, el total no dice nada. **Normalizar** es expresar la frecuencia sobre una base común: apariciones divididas por palabras totales, por cien o por mil.
 
-### El recuerdo y el salto de tiempo
+En A, los adjetivos calificativos son «último» y «parado», según cómo trates «parado» en «estaba parado»; decidimos contarlo, porque atribuye un estado al reloj, y contamos «último» como adjetivo, una decisión discutible: da 2 de 46, unos 4,3 por cien. En B contamos «tibia» y «amable»; «gris» funciona como sustantivo y queda fuera. Son 2 de 44, unos 4,5 por cien. Sorpresa: la diferencia que parecía evidente en adjetivación casi desaparece cuando se cuenta con una definición estricta. La impresión de que B está más adjetivado venía de la frase larga y de las asociaciones, no del número de adjetivos.
 
-El cuaderno de Ilse es la voz de una muerta. En escena puede ser una mujer en una silla fija que lee anotaciones con una luz propia y que ningún personaje mira. O una grabación de radio que nadie sabe quién encendió. La primera da cuerpo a la madre y permite que Nora, al final, la mire. La segunda conserva la distancia: la madre es solo palabra escrita.
+Este es el valor de contar: a veces confirma y a veces corrige.
 
-Los saltos de tiempo se marcan con luz, sonido, un cambio de objeto o una frase. Elige una sola convención y no la cambies, porque cada señal que varía obliga al público a volver a aprender el código.
+### De la estilística a la estilometría
 
-### Actos, escenas y ritmo
+La **estilometría** aplica métodos cuantitativos al estilo para comparar textos, agruparlos, estudiar su evolución o examinar problemas de autoría. Su idea central es que ciertas regularidades, muchas de ellas poco conscientes, se mantienen en la escritura de una persona.
 
-Una escena teatral suele definirse por la entrada o salida de personajes, o por un corte de tiempo o luz; el acto reúne escenas y termina en un punto que justifica una pausa o un cambio de fase. No existe una norma única de cuántos actos tiene una obra; hay obras de un acto, de dos con un intermedio, de tres o más, y otras sin división.
+Las favoritas de muchos métodos son las **palabras funcionales**: artículos, preposiciones, conjunciones, pronombres. Aparecen muchísimo, dependen poco del tema y se eligen con poca deliberación. Un autor puede decidir escribir sobre barcos o sobre abogados; es menos probable que controle con qué frecuencia usa «de», «que» o «pero».
 
-Si hay intermedio, el final del primer acto necesita una pregunta que el público se lleve al vestíbulo. En el caso: Bruno pide el texto de la placa y Nora acepta. Caída del primer acto. El segundo comienza con la página en blanco.
+El ejemplo clásico es el estudio de Frederick Mosteller y David Wallace, publicado en los años sesenta, sobre los artículos de *The Federalist* cuya autoría se disputaba entre Alexander Hamilton y James Madison. Usaron frecuencias de palabras corrientes y métodos estadísticos, y sus resultados apoyaron la atribución a Madison de los textos disputados. Fíjate en las condiciones que hicieron posible el estudio: pocos candidatos, muchos textos seguros de cada uno, mismo género, misma época, mismo tema general.
 
-![Capas del espacio teatral: texto, acciones, disposición del espacio y relación con el público](../../../assets/diagramas/clases/44-05-3.svg)
+Más adelante, John Burrows propuso una medida, conocida como **Delta**, que compara las frecuencias de las palabras más usadas de un texto con las de varios candidatos, ajustadas por su variabilidad. No necesitas calcularla en este curso. Necesitas saber qué entrega: una medida de **distancia** entre textos, relativa a los candidatos incluidos. Si la verdadera autora no está entre ellos, el método igualmente señalará al menos distante. No sabe decir «ninguno» salvo que se diseñe para ello.
 
-Las capas muestran cómo un mismo texto se lee a través del espacio. Lo que se ve es que las palabras son la capa interior y las otras tres modifican su sentido. La conclusión: escribir teatro es pensar qué se verá además de qué se oirá. Deja de valer como secuencia de diseño, porque en la práctica el equipo decide el espacio y el público modifica cada función.
+![Comparación entre la estilística, que describe e interpreta rasgos en pasajes, y la estilometría, que cuenta rasgos en textos amplios para compararlos](../../../assets/diagramas/clases/44-05-1.svg)
 
-### La acotación: orientar sin dirigir
+La comparación resume la división del trabajo. Sostiene que una persigue explicar efectos en pasajes y la otra detectar regularidades en volúmenes amplios. Deja de valer como separación tajante: la estilística puede apoyarse en recuentos, y la estilometría necesita interpretación humana para elegir textos, rasgos y lectura de los resultados.
 
-Una acotación es la indicación de lo que se ve u ocurre. La regla práctica: escribe lo que cambia el sentido y deja el resto. «Nora no recoge la taza rota» cambia el sentido. «Nora mira hacia la izquierda con gesto pensativo mientras suspira» sustituye el trabajo de la dirección y del actor y suele ser inútil.
+### Contar con ayuda de un programa
 
-Evita acotaciones que describen interioridad sin salida: «piensa en su madre». Si no puede verse ni oírse, no sirve. Puedes, en cambio, dar una acción que sugiera: «va a sacar la taza azul del montón, la deja donde estaba».
+Para textos de más de unas pocas páginas, contar a mano es lento y propenso a errores. Existen herramientas de análisis de texto y de concordancias, y bibliotecas de programación para estilometría. No necesitas ninguna para aprobar esta clase, pero conviene saber qué decisiones toman por ti.
 
-El formato habitual de un texto teatral lleva el nombre del personaje, el parlamento y las acotaciones entre paréntesis o en cursiva; las convenciones exactas varían entre editoriales y países.
+La primera es la **tokenización**, es decir, cómo parten el texto en unidades. Unas separan «del» en dos, otras no. Unas cuentan los signos de puntuación como unidades. La segunda es si distinguen mayúsculas: «La» y «la» pueden aparecer como formas distintas. La tercera es la **lematización**, que agrupa «espero», «esperé» y «esperaba» bajo «esperar»; los programas la hacen con errores, sobre todo con formas ambiguas como «fue», que pertenece a «ser» y a «ir».
 
-### De capítulo a escena: el método
+Antes de fiarte de una cifra, toma un párrafo, cuenta a mano y compara. Si hay diferencia, averigua por qué. Guarda junto al resultado el nombre del programa, su versión, las opciones elegidas y el archivo exacto que le diste. Sin eso, ni tú podrás repetir el análisis dentro de seis meses.
 
-![Cinco pasos para convertir un capítulo narrado en una escena teatral con conflicto, espacio y acotaciones](../../../assets/diagramas/clases/44-05-2.svg)
+Prepara también el texto con cuidado: quita encabezados de página, números, notas del editor y cualquier paratexto, y revisa las palabras partidas por guion al final de línea, que una digitalización suele dejar rotas. Un recuento impecable sobre un archivo sucio es un resultado falso con buena presentación.
 
-El recorrido muestra los cinco pasos. Lo que se ve es que primero se busca el cambio, antes de escribir diálogo, y después el lugar que lo provoque. La conclusión es que el diálogo se escribe cuando ya se sabe quién quiere qué. La secuencia deja de ser rígida cuando, al leer en voz alta, descubres que el objetivo estaba mal definido y vuelves al segundo paso.
+### Rasgos que se perciben y no se cuentan
 
-### Lo que se puede dejar fuera
+No todo lo estilístico se deja convertir en número. La ironía, la contención, la manera de administrar lo que se calla o la relación entre una imagen del principio y otra del final son rasgos reales, argumentables y difíciles de tabular. Puedes señalarlos con ejemplos y explicar por qué los consideras característicos.
 
-La lonja, la compradora, la antigua pareja: en una escena única caben por nombre. «La inmobiliaria ha llamado tres veces» es presión suficiente. Nombrar es barato; representar es caro. La regla es representar solo lo que tiene conflicto ante nuestros ojos.
+El riesgo opuesto es creer que solo existe lo que se cuenta. Si un estudio mide longitud de frase y preposiciones porque son fáciles de medir, no ha demostrado que sean lo que distingue a esos textos para quien los lee. Declara siempre que tus rasgos son una selección. Una buena comparación combina ambas cosas: dos o tres medidas que cualquiera pueda reproducir y una o dos observaciones cualitativas, presentadas como tales y ancladas en una cita breve.
 
-### El coro, el pueblo y los personajes que no caben
+Hay un tercer caso intermedio: rasgos que se pueden contar tras un juicio, como las metáforas. Para contarlas hay que decidir si una expresión lexicalizada, como «perder el hilo», cuenta. Dos analistas discreparán. La salida es la misma de siempre: escribir el criterio, contar, dar los casos dudosos aparte y ver si la conclusión cambia al incluirlos o excluirlos. Si cambia, no es una conclusión firme.
 
-Muchas novelas tienen un pueblo entero como presencia. En escena hay varias maneras de evocarlo sin veinte actores: voces fuera, un altavoz de la lonja, dos intérpretes que hacen varios papeles cambiando una prenda, o la puerta que alguien golpea sin entrar. Si el elenco es pequeño, el doblaje de papeles es una decisión con sentido: que la misma actriz haga a Amparo y a la compradora sugiere una continuidad que el público leerá, quieras o no. Comprueba que esa lectura es la que quieres.
+### Lo que confunde una comparación
 
-### El ensayo también escribe
+Antes de atribuir una diferencia a una persona, hay que preguntar qué más difiere. El **género**: un informe y un cuento de la misma autora pueden parecerse menos que dos cuentos de autores distintos. La **época**: la lengua cambia. El **narrador**: una novelista puede escribir una voz infantil y una académica. El **tema**, que arrastra léxico. La **edición**: correctores, editores y traductores intervienen en la puntuación y a veces en más. La **digitalización**: un texto pasado por reconocimiento óptico con errores altera los recuentos. La **imitación**: un pastiche busca precisamente confundir los rasgos visibles. La **colaboración**: muchos textos tienen más de una mano.
 
-El texto de un montaje cambia en los ensayos, y eso es normal. La versión que entregues como adaptación debe identificarse con fecha y saber que la autora del original, el director y los intérpretes pueden tener derechos o funciones distintas según el contrato. Conserva la versión que aprobó quien tenga que aprobarla.
+Y la **extensión**. Con muestras de decenas de palabras, como nuestros fragmentos, una sola frase cambia cualquier promedio. No existe un número mágico que valga para todas las lenguas y métodos; la investigación ha discutido mínimos de miles de palabras, que dependen del corpus y de la técnica.
 
-### El silencio es un parlamento
+![Cuatro cuadrantes que cruzan una diferencia grande o pequeña con una muestra amplia o reducida para calibrar la confianza en la conclusión](../../../assets/diagramas/clases/44-05-3.svg)
 
-En una novela, un silencio se escribe con una frase que lo describe. En escena es tiempo real que el público tiene que habitar, y por eso vale mucho. Un silencio funciona cuando hay algo a punto de ocurrir: alguien podría decir una cosa, todos lo saben y nadie la dice. Si no hay nada pendiente, es un hueco. Indica en el texto los silencios que deben sentirse, y solo esos; si todas las réplicas van seguidas de una pausa, el público deja de distinguirlas.
+La matriz ayuda a graduar el lenguaje de la conclusión según tamaño de la diferencia y de la muestra. Lo que sostiene es la prudencia proporcional. No vale como cálculo estadístico: «grande» y «amplia» no son aquí cantidades definidas, y un análisis riguroso necesita medir la variabilidad y, si es posible, probar el método con textos de autoría conocida.
 
-Puedes graduar. Una pausa breve se escribe como interrupción en la acción: «Deja de pelar». Un silencio largo, como una acción sin palabras que dura: Nora ata una cinta a una caja, la desata, la vuelve a atar. Así el director sabe no solo que hay silencio, sino qué ocurre dentro de él.
+### Atribución, plagio e inteligencia artificial
 
-### La relación con el público como decisión
+Conviene separar tres preguntas que se confunden. La **atribución** pregunta quién escribió un texto. El **plagio** se refiere a apropiarse de texto o ideas ajenas, y se demuestra sobre todo con coincidencias y fuentes, no con parecidos de estilo. La **detección de texto generado** pregunta si lo produjo un programa.
 
-El teatro puede ignorar a quien mira o hablarle. Si Nora se dirige al público, este se convierte en confidente o en juez. Es una solución poderosa para una novela en primera persona, porque conserva la intimidad de la voz, pero cambia el pacto: el público ya no espía una cocina, escucha a alguien que se justifica. Puedes usarlo solo al final, cuando Nora lee en la fiesta y los espectadores pasan a ser el pueblo. Ese cambio único de convención pesa porque rompe la regla establecida, y por eso debe ser uno y no diez.
+En los tres casos una cifra sin contexto es peligrosa. Los detectores automáticos de texto generado cometen falsos positivos y falsos negativos, y su fiabilidad depende del programa, del idioma, del tipo de texto y del momento; no deben usarse como prueba única contra una persona. Las pericias de autoría en contextos legales tienen requisitos propios que dependen de la jurisdicción, y esta clase no capacita para hacerlas.
 
-### Lo que se muestra y lo que se oye desde fuera
+Hay además una cuestión ética con los seudónimos. Que un método permita conjeturar quién está detrás no autoriza a publicarlo. Hay razones legítimas para escribir sin nombre.
 
-El teatro tiene una larga costumbre de dejar fuera de escena lo que sería difícil o excesivo mostrar: un naufragio, una pelea en la calle, la fiesta. Un personaje lo ve desde la ventana y lo cuenta, o el sonido llega. La eficacia depende de que quien cuenta tenga algo en juego. Que Bruno describa la tarima mientras Nora escucha desde dentro, y que cada frase suya le acerque el momento de salir, convierte la información en presión.
+### Del número a la lectura
 
-### La adaptación a una obra de una hora y la de dos
+Una tabla de frecuencias no es una conclusión. Después de contar hay que volver al texto y preguntar qué hace el rasgo. Que A tenga frases de media 6,6 importa porque el narrador presenta los hechos sin jerarquizarlos: cada uno ocupa su frase, no hay «porque» ni «aunque». El lector tiene que poner las relaciones. Que B subordine mucho en su segunda frase importa porque ahí las relaciones están puestas, y el paisaje se convierte en memoria.
 
-Antes de escribir decide la duración aproximada, porque determina cuánto caben. Una pieza breve admite un solo conflicto y un solo espacio; una de dos actos, un arco con intermedio. No hay una equivalencia exacta entre páginas de texto y minutos, porque depende de silencios, acciones y ritmo del elenco; por eso la lectura en voz alta con cronómetro, incluidas las acciones hechas, es la única medida útil.
-
-Para la obra completa del caso, una estructura de dos partes sería: en la primera, la cocina durante tres comidas, con la llegada del cuaderno al final de la primera y el pedido de Bruno al cerrar; en la segunda, una noche entera de escritura, con la voz de Ilse, la visita de Teo y el momento de salir. La fiesta no se representa: se oye.
-
-### Cuándo dividir en escenas
-
-Divide cuando cambie quién está, cuándo es o qué se quiere. No dividas para descansar. Cada corte de luz invita al público a moverse en la butaca y a recordar que está en un teatro; si la tensión venía subiendo, el corte la baja. A veces conviene que una entrada sustituya a un corte: Bruno llama a la puerta mientras Teo está presente, y la escena cambia sin que nadie apague nada. La presencia de un tercero modifica lo que los dos primeros pueden decir, que es una herramienta excelente: el secreto compartido por dos se vuelve insoportable cuando entra quien no lo sabe.
-
-### Estilos: realismo, teatro de objetos y ausencia de decorado
-
-La cocina detallada es una opción, no la única. Un espacio casi vacío con una mesa y muchas cajas puede expresar la mudanza y la memoria mejor que un decorado completo. Las cajas sirven de sillas, de muros y de barco. Si la adaptación depende de que se vea el mar, piensa en la convención: una caja abierta que desprende luz azul cada vez que se menciona la marea. El texto puede sugerir, pero no imponer, y debe seguir siendo comprensible si un equipo prefiere otra solución.
-
-### Qué cambia cuando hay música o canto
-
-Si incorporas canciones, la adaptación entra en el terreno de la clase siguiente. Aquí basta con un criterio: el sonido en el teatro llena el espacio y afecta a la percepción de las palabras. Una música continua puede volver sentimental un diálogo seco. Úsala con la misma exigencia que cualquier otra acción.
-
-### El tiempo dentro de la escena
-
-En teatro el tiempo corre igual para todos, pero la obra puede declarar un salto entre escenas, y también condensar dentro de una: tres comidas en una sola conversación, con la luz que cambia y los platos que se acumulan. Esa condensación teatral es distinta de la elipsis del cine, porque el público ve el cambio de platos hacerse delante. Para que funcione, el salto debe tener una señal clara: los platos sucios, el cambio de un delantal, la frase de Teo que se repite con menos paciencia.
-
-El ritmo se construye alternando presión y respiro. Una escena de confrontación seguida de otra igual agota; una confrontación seguida de una tarea compartida deja que el público digiera y suba de nuevo. Traza una línea de tensión de la obra, marcando cada escena del uno al cinco, y revisa que no haya tres cincos seguidos ni tres unos.
-
-### Qué hacer con el cuaderno de la novela
-
-El cuaderno es un objeto perfecto para el teatro y también un riesgo: nadie ve las letras desde la butaca. Las soluciones son tres. Que Nora lea en voz alta, con lo que el texto se oye y su voz lo interpreta. Que otra voz lea, con lo que se separa la palabra de la madre de la emoción de la hija. O que se proyecte, con lo que el público lee y puede adelantarse a Nora. Cada una reparte de forma distinta quién sabe y quién siente. La lectura en voz alta pone el dato y la emoción en la misma boca; la voz aparte permite que Nora calle mientras la madre habla; la proyección convierte al espectador en cómplice. Elige y anótalo en la nota de decisiones.
-
-### Escribir para una sala, no para una página
-
-Las palabras que en una página son elegantes pueden ser difíciles de decir. Frases largas con varias subordinadas obligan al actor a respirar en mitad de una idea; sonidos repetidos tropiezan la lengua; los nombres parecidos confunden al oído. Léelo tú en voz alta, sin dramatizar, y marca cada tropiezo. Si tres personajes empiezan sus frases con «bueno», el público notará un tic de autor. Un texto teatral claro no es un texto pobre: es un texto que deja espacio a la voz de quien lo dirá.
-
-### Tres preguntas antes de cerrar un acto
-
-Antes de dar por terminado un acto, responde por escrito. ¿Qué sabe ahora el público que no sabía al empezar? ¿Qué puede hacer un personaje que antes no podía, o qué ya no puede hacer? ¿Qué pregunta concreta se lleva al intermedio? Si la tercera respuesta es «qué pasará», es demasiado vaga; tiene que ser algo como «¿escribirá Nora la placa como se la pide Bruno?». La concreción no quita emoción: le da forma. Comprueba además que el final del acto no depende de una información que solo el público lector de la novela puede entender.
-
-También el comienzo del segundo acto merece cuidado. El público vuelve de hablar, consultar el teléfono o tomar algo, y necesita recuperar el hilo sin un resumen. Una buena apertura continúa la consecuencia visible del final anterior con una acción: Nora con el bolígrafo en la mano y veinte hojas arrugadas alrededor. La imagen recuerda el encargo, muestra cuánto ha pasado y no exige una sola palabra de explicación.
-
-### Cuando el texto se publica y no solo se monta
-
-Una adaptación teatral puede circular como libro, y entonces la lee alguien que no verá la función. Eso invita a escribir acotaciones más descriptivas, pero la tentación de escribir prosa en las acotaciones perjudica a ambos públicos: el lector de teatro aprende pronto a saltárselas, y la dirección las recibe como instrucciones. Si quieres acompañar la publicación, añade una nota previa con las convenciones usadas y los criterios de la adaptación. Así el texto dramático sigue limpio y el lector tiene la información que necesita. Recuerda además que las colecciones de teatro tienen sus propias convenciones de composición, con reparto inicial, indicación de espacio y numeración de escenas; consulta las de la editorial antes de entregar el manuscrito, porque difieren entre casas y países.
-
-### Los límites físicos como motor
-
-Una obra para tres intérpretes y una mesa no es una versión pobre de una novela con doce personajes. Los límites obligan a preguntar qué es imprescindible. Si un personaje solo aparece para que otro sepa algo, ese saber puede llegar por una llamada, una carta o una voz en la puerta. Si aparece para presionar, necesita cuerpo. Aplica la prueba a cada uno de los doce de la novela y verás que la mayoría se convierte en nombre y unos pocos en presencia. Esa selección es, en sí, la adaptación.
+Esta vuelta es lo que distingue una comparación estilística de un ejercicio de aritmética. Y al revés: el recuento evita que la lectura se invente un patrón que solo estaba en una frase recordada.
 
 ## Ejemplo guiado
 
-Capítulo original, inventado:
+### Caso 1: los dos relatos de Héctor
 
-> «Los tres días siguientes mi tío vino a comer. Cocinaba él, como si la casa fuera suya. Hablaba de precios, de gaviotas, de mi trabajo. Yo asentía. La tercera tarde dijo que mamá habría querido que vendiera deprisa. No sé cómo sabía lo que mamá habría querido. No se lo pregunté. Partí una taza.»
+Héctor elige cinco rasgos y los define antes de contar. Sus resultados sobre los comienzos:
 
-**Paso 1. Cambio.** Al empezar Nora cede; al terminar rompe algo. Cambió su control sobre la contención.
+| Rasgo (definición breve) | A | B |
+| --- | --- | --- |
+| Palabras totales (separadas por espacios) | 46 | 44 |
+| Longitud media de frase | 6,6 | 11,0 |
+| Frase más larga | 14 | 27 |
+| Subordinadas introducidas por nexo o relativo, por cien palabras | 2 de 46, 4,3 | 4 de 44, 9,1 |
+| Adjetivos calificativos por cien palabras | 4,3 | 4,5 |
 
-**Paso 2. Espacio.** La cocina, con dos cajas abiertas y una mesa.
+En A las subordinadas contadas son la que empieza en «hasta que» y la que empieza en «que estaba»; en B, las que introducen «mientras», «que había empezado», «que me recordaba» y «cuando». En su primera pasada Héctor había anotado cinco en B, porque contó dos veces la oración que abre «mientras», partida en dos por un inciso. Al releer corrige la cifra y anota la corrección en su documento: el error muestra que el recuento manual necesita una segunda vuelta.
 
-**Paso 3. Objetivos.** Teo: que firme ya. Nora: que no le hable de su madre.
+Su primer borrador decía:
 
-**Paso 4. Escena.** (Texto de muestra, ficticio.)
+> «Los dos relatos son claramente de la misma persona: ambos empiezan con una frase de cuatro palabras con "no", usan "Nadie" y tienen un narrador que espera.»
 
-> COCINA DE ILSE. Puerta trasera abierta al puerto. TEO pela patatas. NORA envuelve tazas.
->
-> TEO. La grande, para mí. La guardaba para mí.
->
-> NORA. La grande va a la caja.
->
-> TEO. Pues la caja va a mi casa. (Sigue pelando.) He llamado a la de la inmobiliaria.
->
-> NORA. Yo he llamado.
->
-> TEO. Ya, pero a mí me coge el teléfono. Dice que si firmáis el viernes, mejor.
->
-> NORA. «Firmáis».
->
-> TEO. Firmas. Come algo.
->
-> (NORA coge la taza azul. No la envuelve. TEO la mira.)
->
-> TEO. Tu madre habría querido que no le dieras más vueltas.
->
-> (Silencio. Se oye un motor. NORA tiene la taza en la mano. La deja caer. No la recoge. TEO deja de pelar. Ninguno mira al suelo.)
->
-> TEO. ...Ya veremos.
->
-> (Oscuro.)
+El segundo:
 
-**Paso 5. Revisión.** La versión representada conserva el cambio, convierte «cocinaba él» en una tarea dominante y «hablaba de precios» en la llamada. La frase sobre lo que mamá habría querido se conserva casi literal porque es el detonante. Se pierde la reflexión sobre el saber del tío; la escena la sustituye por un gesto. La frase final, «ya veremos», planta el tic de Teo.
+> «Los comienzos comparten un esquema visible: una negación en la primera frase, una espera, una frase con "Nadie". Fuera de eso difieren en la longitud y la arquitectura: A encadena frases breves con poca subordinación; B incluye una frase de 27 palabras con varias subordinadas. La densidad de adjetivos es casi igual. Con muestras de menos de cincuenta palabras estas cifras no permiten afirmar ni descartar una autoría común. El parecido del arranque puede deberse a una misma persona, a una consigna de taller o a una fórmula extendida.»
 
-Una segunda versión podría añadir a la madre leyendo una anotación mientras la taza cae. Pregunta: ¿añade presión o explica? Si explica por qué cae la taza, resta. Si la anotación contradice a Teo y solo el público la oye, la tensión crece. Es una decisión de dirección que el texto puede proponer con una acotación breve y opcional.
+Héctor decide no acusar a nadie. Si el reglamento lo permite, puede pedir a la organización que verifique las identidades por sus registros, que es una vía documental y no conjetural.
 
-### Un segundo caso: monólogo que decide
+### Caso 2: corregir sin borrar la voz
 
-Nora, sola, con la página de la placa en blanco. Versión plana, inventada: «No sé qué escribir. Me siento culpable. Mi madre también calló». Versión en acción:
+Natalia Undurraga, correctora ficticia, recibe un texto de frases muy cortas y repetidas: «Llovió. Llovió toda la tarde. Llovió sobre la ropa». Su primer impulso es unirlas. Antes, mide: en el capítulo, la media es de diecinueve palabras por frase; estos tres segmentos aparecen solo tras la muerte de un personaje. La desviación respecto del propio texto es lo que la vuelve significativa. Deja las frases y anota al autor que, si el efecto es deliberado, funciona porque es raro; una cuarta repetición en otro lugar lo debilitaría.
 
-> (NORA sentada en una caja. Escribe. Lee.)
->
-> NORA. «A Dani, que salió con mal tiempo.» Bien. Eso es verdad. Salió con mal tiempo. (Tacha «con mal tiempo».) «A Dani, que salió.» (Se para.) Que salió porque lo mandaron. No. Que salió. (Mira la nevera.) Tú también escribías solo lo que era verdad, ¿no? Las horas. La altura. La fecha. Y en el margen lo demás, a lápiz, para borrarlo. (Vuelve al papel.) «A Dani, que salió.» Punto. (Larga pausa.) Es la peor frase que he escrito en mi vida.
+El mejor punto de comparación de un estilo suele ser el propio texto.
 
-El monólogo avanza por correcciones: cada tachadura es una decisión y cada una empeora la mentira. El público ve pensar sin que nadie informe de que piensa. La última frase la condena desde dentro. La anotación a la nevera es la convención establecida desde la primera escena, de modo que no sorprende que Nora hable a su madre.
+![Secuencia de seis pasos para comparar dos fragmentos: pregunta, preparación del texto, definición de rasgos, recuento, normalización e interpretación con límites](../../../assets/diagramas/clases/44-05-2.svg)
 
-Compara con la versión plana: allí el sentimiento se declara y no queda nada que descubrir. Aquí, el sentimiento es la conclusión a la que llega el espectador por sí mismo.
+El recorrido de la figura es el que siguieron Héctor y Natalia, con diferencias de rigor. Insiste en definir antes de contar y en normalizar antes de comparar. Deja de valer para rasgos que no admiten definición estable, como «ironía» o «musicalidad»: se pueden argumentar con ejemplos, pero contarlos daría una precisión ficticia.
+
+### Caso 3: una traducción que alisa
+
+Carlos Ulloa, editor ficticio, coteja un relato traducido con la sensación de que la traducción «suena más elegante» que el original, que él puede leer con esfuerzo. En lugar de discutir impresiones, elige la primera página de ambos y mira dos rasgos que no dependen mucho de la lengua: el número de frases y las repeticiones de una palabra clave.
+
+En su caso inventado, el original tiene veintiuna frases y repite seis veces el sustantivo que nombra la casa. La traducción tiene catorce frases y alterna «casa», «hogar», «vivienda» y «domicilio». Las cifras de palabras entre dos lenguas no se comparan sin más, porque cada lengua gasta una cantidad distinta para decir lo mismo. El número de frases y la variación léxica sí dan una pista de que se han unido oraciones y sustituido repeticiones.
+
+La nota a quien tradujo evita el reproche: «En la primera página hay siete frases menos y cuatro nombres para lo que el original llama siempre igual. Si la repetición es un rasgo de la voz, propongo recuperarla. ¿Hubo una razón para variar?». Puede haberla, como una connotación que en castellano no se sostiene. El recuento ha servido para abrir una conversación concreta sobre tres líneas, no para dictaminar la calidad de una traducción.
 
 ## Práctica
 
-**Materiales.** Un capítulo narrado breve (propio o de dominio público), una mesa con un par de objetos para probar, dos lectores si es posible, `escena-teatral.md`.
+### Taller: cinco rasgos en dos fragmentos
 
-**Tiempo.** Dos a tres horas.
+**Materiales.** Dos fragmentos de entre 300 y 500 palabras, del mismo género y de extensión parecida, propios o en dominio público. Un procesador de texto que cuente palabras y una hoja de cálculo. Opcionalmente, un programa de concordancias o estilometría, del que anotarás nombre y versión.
 
-1. (15 min) Escribe en una frase qué cambia del comienzo al final del capítulo.
-2. (20 min) Elige el espacio y dibuja un plano simple con entradas y el objeto central.
-3. (15 min) Define objetivo y obstáculo de cada personaje.
-4. (60 min) Escribe la escena, de cuatro a seis páginas.
-5. (30 min) Léela en voz alta, cronometra, marca donde te pierdas o expliques de más.
-6. (20 min) Reescribe y añade la nota de decisiones: qué se perdió y qué se inventó.
+**Tiempo.** Dos horas.
 
-**Entregable.** `escena-teatral.md`: espacio, texto con acotaciones y nota de decisiones.
+1. **Pregunta (10 min).** Escribe qué diferencia o semejanza percibes.
+2. **Preparación (10 min).** Anota la edición de cada texto y elimina títulos y notas.
+3. **Definiciones (20 min).** Cinco rasgos, al menos uno léxico, uno sintáctico y uno de figuras o puntuación.
+4. **Predicción (5 min).** Antes de contar, escribe qué esperas de cada rasgo.
+5. **Recuento (35 min).** Cuenta y vuelve a contar el diez por ciento. Si no coincide, revisa la definición.
+6. **Normalización y tabla (15 min).**
+7. **Interpretación (20 min).** Para los dos rasgos más distintos, cita un ejemplo y explica el efecto.
+8. **Límites (5 min).** Enumera los factores de confusión que no controlaste.
 
-### Cambiar la relación espacial
+**Entregables.** `comparacion-estilistica.md` con definiciones, tabla, predicciones y conclusión; `textos-usados.txt` con la procedencia de cada fragmento.
 
-Prueba tu escena en dos disposiciones. En la primera, las sillas del público están todas delante; coloca a Teo de perfil y a Nora de frente. En la segunda, el público rodea la cocina; ningún rostro queda visible para todos. Anota qué se pierde en cada caso y qué habría que decir en voz alta que antes se veía. Si una sola disposición permite entender la escena, el texto depende demasiado del ángulo, y conviene que la información esencial llegue también por las palabras o por un sonido. Este ensayo sobre papel no cuesta nada y evita descubrir el problema cuando ya hay elenco.
+### Sobre la predicción
 
-Guarda el plano de las dos pruebas junto al texto. Quien lo reciba entenderá qué decisiones espaciales pensaste como indispensables y cuáles son sugerencias que pueden cambiar en el ensayo.
+El paso 4 parece un adorno y no lo es. Comparar lo que esperabas con lo que salió te enseña dónde tu oído acierta y dónde generaliza a partir de una frase llamativa.
 
 ## Ejercicios
 
-**1. Objetivos opuestos.** Escribe cinco réplicas donde dos personas quieran cosas incompatibles sin decirlas. *Criterio:* un lector las identifica. *Pista:* que hablen de comida o de dinero.
+### 1. Misma noticia, tres registros
 
-**2. Una sola habitación.** Toma una novela con varios lugares y propón el espacio único. *Criterio:* justificas cómo entra el exterior. *Solución comentada:* una puerta, un teléfono o una ventana suelen bastar.
+Escribe en cuarenta palabras cada una: un aviso oficial, un mensaje a un amigo y el comienzo de un cuento sobre el mismo corte de luz. Describe tres elecciones que cambian.
 
-**3. Sin explicar.** Quita de tu escena toda línea que informe de un sentimiento. *Criterio:* el sentimiento sigue siendo deducible.
+**Criterio de aceptación:** las elecciones son léxicas o sintácticas y se citan. **Pista:** mira quién es el sujeto de los verbos en cada versión.
 
-**4. El recuerdo.** Inventa una convención para que la madre esté presente. *Criterio:* se describe en dos líneas y se usa igual dos veces.
+### 2. Definición a prueba
 
-**5. Acotaciones.** Reduce a la mitad las acotaciones. *Criterio:* no se pierde ninguna que cambie el sentido.
+Define «frase corta» y pide a otra persona que las cuente en una página.
 
-### Prueba de la sala oscura
+**Criterio:** ambos obtienen el mismo número o explican la discrepancia y corrigen la definición. **Solución comentada:** los diálogos con guion suelen ser el punto conflictivo.
 
-Cuando tengas la escena, pide a alguien que la escuche con los ojos cerrados y otra persona que la mire representada sin sonido, haciendo gestos sencillos. La primera debe entender quién quiere qué por las palabras; la segunda debe entender quién tiene la iniciativa por los cuerpos. Si una de las dos pruebas falla, sabes en qué canal falta información. No hace falta elenco profesional: dos personas con el texto en la mano bastan para descubrir dónde una réplica suena a informe y dónde una acción no se entiende.
+### 3. La media engañosa
+
+Construye dos párrafos con la misma media de longitud y efectos muy distintos.
+
+**Criterio:** muestras las listas de longitudes. **Pista:** 10, 10, 10 y 2, 2, 26.
+
+### 4. Palabras funcionales
+
+Cuenta «que», «de» y «pero» por cien palabras en dos textos tuyos de géneros distintos.
+
+**Criterio:** tabla normalizada y una frase prudente sobre la diferencia. **Pista:** no atribuyas a tu «estilo» lo que puede deberse al género.
+
+### 5. Corregir midiendo
+
+Toma un párrafo tuyo, identifica un rasgo repetido y reescríbelo reduciéndolo. Compara efectos.
+
+**Criterio:** presentas antes y después con el recuento y dices qué se ha perdido. **Solución comentada:** casi siempre se pierde algo de énfasis o de paralelismo; decidir si compensa es el juicio.
+
+### 6. Dictamen prudente
+
+Alguien te pide confirmar, con dos páginas, que un compañero no escribió su relato. Redacta tu respuesta.
+
+**Criterio:** explica por qué no puedes, qué evidencias de otro tipo serían pertinentes y protege a la persona señalada. **Pista:** borradores, historial de versiones y conversación.
+
+### 7. Informe de estilo para un autor
+
+Elige diez páginas propias o de alguien que te lo haya pedido y redacta un informe de una página con dos rasgos medidos y uno observado.
+
+**Criterio de aceptación:** cada rasgo tiene definición o ejemplo, el informe describe el efecto sin ordenar cambios y termina con dos preguntas al autor. **Pista:** compara unas páginas del mismo texto entre sí antes que con un modelo externo. **Solución comentada:** «en los capítulos de la infancia las frases miden de media la mitad que en los del presente; ¿buscas que se note el cambio de edad?» es mejor nota que «acorta las frases».
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Personajes que se cuentan el pasado | Se copió la narración | Da un objetivo presente a cada réplica |
-| Cambios de decorado continuos | Se piensa como cine | Concentra el espacio |
-| Actores inmóviles | No hay tareas | Asigna acciones interrumpibles |
-| Acotaciones de sentimientos | Se escribe como prosa | Sustituye por conducta |
-| Monólogo que detiene | No hay decisión | Haz que argumente y se contradiga |
-| Convenciones que cambian | Sin regla de tiempo o memoria | Fija una y respétala |
+| Se cuentan cosas sin pregunta | Fascinación por la cifra | Formula qué diferencia quieres examinar |
+| Totales comparados entre textos desiguales | Falta de normalización | Usa frecuencias sobre la misma base |
+| Razón de variedad léxica entre extensiones distintas | No se sabe que baja al crecer el texto | Compara segmentos del mismo tamaño |
+| «Es de la misma persona» con dos fragmentos | Parecido tomado por prueba | Di qué no se puede concluir |
+| Definiciones que cambian a mitad | No se escribieron antes | Fíjalas y recuenta todo |
+| Media sin dispersión | Resumen excesivo | Añade mínimo, máximo o lista |
+| Rasgo descrito sin efecto | Inventario | Vuelve a una frase y explica qué hace |
 
-El más grave es el diálogo explicativo: delata la fuente narrativa y apaga la tensión. El segundo, el exceso de lugares, que además encarece cualquier montaje.
+El error más grave es convertir un indicio en acusación. Una semejanza estadística o de oído no prueba autoría, plagio ni uso de una herramienta. Cuando hay una persona afectada, la carga de prudencia es máxima y la vía correcta suele ser documental.
+
+El más habitual es atribuir al autor lo que pertenece a la voz narradora. Las frases cortas de A son del narrador de ese relato. La misma persona puede escribir mañana un narrador torrencial.
 
 ## Autoevaluación
 
-**1. ¿Por qué no puede el teatro cortar una espera?**
+**1. ¿Qué es el estilo, en una frase?**
 
 <details><summary>Respuesta</summary>
 
-Porque la función ocurre en tiempo compartido: la duración de la escena es la duración real que vive el público.
+El conjunto de elecciones de lengua recurrentes que caracterizan un texto, un autor, un género o una época.
 
 </details>
 
-**2. ¿Qué pregunta ayuda a saber si hay escena?**
+**2. ¿Por qué hay que definir un rasgo antes de contarlo?**
 
 <details><summary>Respuesta</summary>
 
-¿Quién intenta cambiar a quién, aquí y ahora, y qué se lo impide?
+Para aplicarlo igual a todos los textos y para que otra persona pueda reproducir el resultado. Sin definición, la cifra refleja decisiones improvisadas.
 
 </details>
 
-**3. ¿Qué requisitos tiene un buen espacio único?**
+**3. ¿Por qué interesan las palabras funcionales a la estilometría?**
 
 <details><summary>Respuesta</summary>
 
-Una entrada para las fuerzas exteriores, un objeto que centre la acción y una zona donde aislarse sin salir.
+Son muy frecuentes, dependen poco del tema y se eligen de manera poco deliberada, lo que puede dar regularidades estables.
 
 </details>
 
-**4. ¿Cuándo un monólogo funciona?**
+**4. ¿Qué ocurre si el verdadero autor no está entre los candidatos de un método de distancia?**
 
 <details><summary>Respuesta</summary>
 
-Cuando es una decisión que se toma en voz alta, con un argumento que se somete a prueba o se desmorona.
+El método puede señalar igualmente al menos distante. La cercanía relativa no prueba autoría.
 
 </details>
 
-**5. ¿Qué debe indicar una acotación?**
+**5. Dos textos tienen media de 12 palabras por frase. ¿Tienen el mismo ritmo?**
 
 <details><summary>Respuesta</summary>
 
-Lo que cambia el sentido y puede verse u oírse; no la emoción interna ni cada gesto.
+No necesariamente. La media oculta la dispersión y el orden de las longitudes.
 
 </details>
 
-**6. ¿Qué gana y qué cuesta nombrar en lugar de representar?**
+**6. Nombra tres factores que pueden confundir una comparación.**
 
 <details><summary>Respuesta</summary>
 
-Gana economía y concentra la atención; cuesta presencia: el público no vive ese hecho, solo sabe que ocurrió.
+Por ejemplo género, época, tema, intervención editorial o de traducción, errores de digitalización, imitación y extensión insuficiente.
 
 </details>
 
-**7. ¿Por qué debe leerse en voz alta?**
+**7. ¿Basta un detector automático para afirmar que un texto fue generado por un programa?**
 
 <details><summary>Respuesta</summary>
 
-Para comprobar respiración, ritmo, claridad y lo que un oyente puede deducir sin el texto delante.
+No. Esos detectores tienen errores en ambos sentidos y su fiabilidad varía. No deben ser prueba única contra nadie.
+
+</details>
+
+**8. ¿Qué aporta el recuento a la lectura atenta?**
+
+<details><summary>Respuesta</summary>
+
+Contrasta la impresión: confirma, corrige o revela dónde se concentra un rasgo. Después hay que volver al texto para interpretar su efecto.
 
 </details>
 
@@ -375,67 +369,88 @@ Para comprobar respiración, ritmo, claridad y lo que un oyente puede deducir si
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Acotación | stage direction | Indicación sobre lo que se ve u ocurre en escena |
-| Aparte | aside | Réplica que el público oye y los demás personajes no |
-| Monólogo | monologue | Parlamento largo de un personaje |
-| Convención | convention | Acuerdo tácito sobre cómo leer lo que se ve |
-| Acto | act | Parte mayor de una obra, con un cierre propio |
-| Acción verbal | verbal action | Lo que un personaje intenta lograr al hablar |
-| Espacio escénico | stage space | Lugar donde ocurre la representación y su disposición |
-| Doblaje de papeles | doubling | Un intérprete que encarna varios personajes |
+| Estilo | style | Elecciones de lengua recurrentes que caracterizan un texto o conjunto. |
+| Estilística | stylistics | Estudio descriptivo e interpretativo de los rasgos de estilo. |
+| Estilometría | stylometry | Análisis cuantitativo del estilo para comparar textos. |
+| Palabra funcional | function word | Palabra gramatical muy frecuente, como artículo, preposición o conjunción. |
+| Frecuencia normalizada | normalized frequency | Apariciones expresadas sobre una base común de palabras. |
+| Riqueza léxica (razón tipo-token) | type-token ratio | Formas distintas divididas por palabras totales. |
+| Atribución de autoría | authorship attribution | Estudio sobre quién escribió un texto. |
+| Dispersión | dispersion | Variación de los valores alrededor del promedio. |
+| Registro | register | Variedad de lengua ajustada a la situación. |
+| Subordinación | subordination | Dependencia sintáctica de una oración respecto de otra. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `escena-teatral.md`: la adaptación de una escena a texto teatral con acotaciones y espacio definido.
+El artefacto es `comparacion-estilistica.md`: la comparación de dos fragmentos con cinco rasgos medidos y una conclusión con sus límites.
 
 Lista de verificación:
 
-- El cambio del capítulo se reconoce al final de la escena.
-- El espacio está descrito y tiene al menos una entrada exterior.
-- Cada personaje tiene objetivo distinto.
-- Las acotaciones solo señalan lo que cambia el sentido.
-- No hay parlamentos cuya única función sea informar.
-- Una nota dice qué se perdió y qué se inventó.
+- Los textos están identificados con edición o procedencia.
+- Las cinco definiciones preceden al recuento.
+- Las frecuencias están normalizadas cuando las extensiones difieren.
+- Se verificó una muestra del recuento.
+- Dos rasgos tienen ejemplo y efecto.
+- La conclusión no afirma autoría ni causa que los datos no permitan.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Conflicto | Charla informativa | Objetivos definidos | Objetivos opuestos visibles en acciones |
-| Espacio | Lugar indeterminado | Lugar único | Lugar que genera presión |
-| Traducción | Narración puesta en boca | Gestos y diálogo | Convención coherente y silencios |
+| Método | Cifras sin definición | Definiciones y recuentos reproducibles | Con verificación y correcciones registradas |
+| Interpretación | Solo tabla | Efectos explicados con citas | Distingue rasgos de voz y posibles rasgos de autor |
+| Prudencia | Conclusiones absolutas | Límites enunciados | Indica qué muestra o control haría falta |
 
 ## Límites
 
-No se cubre la dirección, la actuación ni la producción, que se trabajan en el bloque de escena y pantalla. Las convenciones de formato y la estructura en actos varían entre tradiciones y épocas; el teatro posdramático, la creación colectiva y el teatro documental pueden prescindir del modelo de conflicto presentado aquí.
+La clase introduce la estilometría sin enseñar su estadística. Para estudios serios hacen falta corpus amplios, medidas de variabilidad, validación con textos conocidos y, a menudo, colaboración con especialistas. Tampoco cubre la estilística del verso en detalle ni las tradiciones estilísticas de otras lenguas.
 
-Para representar o publicar una adaptación de una obra protegida necesitas autorización del titular; puede haber derechos distintos para el texto publicado y para la representación, y depende del contrato y la ley aplicable. No es asesoría legal. Si la obra usa personas reales, cuida su dignidad y privacidad.
+Los programas de análisis lematizan y segmentan según sus propias reglas, distintas entre idiomas y versiones. Anota siempre cuál usaste y revisa a mano una muestra.
 
-Si usas inteligencia artificial para proponer diálogos, revisa que no rellene los silencios con explicaciones, que es su tendencia frecuente, y declara el uso. Ofrece accesibilidad desde el texto: indica dónde un sonido es imprescindible para que pueda subtitularse o describirse.
+Sobre privacidad y derechos: no subas textos ajenos inéditos a servicios en línea sin permiso, porque pueden conservarlos según sus condiciones, que hay que verificar en el momento. Sobre inteligencia artificial: un modelo puede dar recuentos erróneos con apariencia exacta; cuenta con herramientas verificables y declara cualquier asistencia.
 
-### ¿Puedo usar narrador en escena?
+Si presentas resultados en gráficos, acompáñalos de la tabla de valores para quien no pueda verlos.
 
-Sí. Que narrar sea una acción con destinatario y propósito, no un resumen que sustituye la escena.
+### ¿Contar no traiciona la literatura?
+
+Contar no sustituye la lectura. Es una ayuda para preguntas concretas. Muchas preguntas importantes sobre una obra no se responden con cifras, y conviene decirlo.
+
+### ¿Puedo «mejorar» mi estilo persiguiendo cifras?
+
+Las medidas describen, no prescriben. Acortar frases para alcanzar una media puede romper justo los contrastes que daban vida al texto.
+
+### ¿Sirven estos métodos entre lenguas distintas?
+
+Con muchas reservas. Cada lengua reparte de otra manera la información: el español puede omitir el sujeto y pega pronombres al verbo, de modo que el número de palabras y la frecuencia de pronombres no son comparables directamente con los del inglés o el francés. Puedes comparar un autor consigo mismo dentro de una lengua, o dos traducciones de una obra a la misma lengua, con bastante más seguridad que cifras de idiomas diferentes. Cuando cruces lenguas, di qué medida podría estar reflejando la gramática y no una elección.
+
+### ¿Cuánto texto necesito?
+
+Para describir el efecto de un pasaje, basta el pasaje. Para hablar de los hábitos de una persona, necesitas muestras amplias, variadas en tema y preferiblemente del mismo género. Entre ambos extremos, ajusta el verbo de tu conclusión: «en este fragmento hay» no es lo mismo que «en esta novela predomina» ni que «esta autora suele».
+
+### ¿Qué hago si el recuento contradice mi lectura?
+
+No tires ninguno de los dos. Revisa primero la definición y la suma. Si están bien, pregunta qué otra cosa producía tu impresión: un rasgo que no mediste, una sola frase muy memorable o una expectativa traída de otra lectura. A menudo ese desajuste es el hallazgo más interesante del ejercicio, porque te obliga a explicar por qué un texto se siente de una manera que sus promedios no muestran. Escríbelo en tu conclusión en lugar de elegir la versión que más te convenga.
 
 ## Fuentes
 
-- Peter Brook, *El espacio vacío*. Respalda: el teatro como relación entre intérpretes y público en un espacio. (sugerida, no consultada en esta versión)
-- Patrice Pavis, *Diccionario del teatro*. Respalda: el vocabulario de acotación, convención y espacio escénico. (sugerida, no consultada en esta versión)
-- José Sanchis Sinisterra, escritos sobre dramaturgia de textos narrativos. Respalda: el paso de la narración a la escena. (sugerida, no consultada en esta versión)
-- David Ball, *Backwards and Forwards*. Respalda: leer la escena como cadena de acciones y reacciones. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículo 12 (https://www.wipo.int/wipolex/en/text/283698). Respalda: el derecho exclusivo del autor a autorizar adaptaciones y arreglos. (oficial, consultada el 2026-12-26)
+- Geoffrey Leech y Mick Short, *Style in Fiction*. Qué respalda: categorías para describir el estilo de la prosa narrativa (sugerida, no consultada en esta versión).
+- Leo Spitzer, *Lingüística e historia literaria*. Qué respalda: el método de partir de un detalle y comprobar una hipótesis (sugerida, no consultada en esta versión).
+- Dámaso Alonso, *Poesía española: ensayo de métodos y límites estilísticos*. Qué respalda: la estilística hispánica aplicada a la poesía (sugerida, no consultada en esta versión).
+- Frederick Mosteller y David L. Wallace, *Inference and Disputed Authorship: The Federalist*, 1964. Qué respalda: la atribución mediante frecuencias de palabras corrientes (sugerida, no consultada en esta versión).
+- John Burrows, «"Delta": a Measure of Stylistic Difference and a Guide to Likely Authorship», *Literary and Linguistic Computing*, 2002. Qué respalda: la medida de distancia estilística (sugerida, no consultada en esta versión).
+- Real Academia Española y ASALE, *Nueva gramática de la lengua española*. Qué respalda: criterios para clasificar categorías y oraciones (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Te apoyas en «Teatro y dramaturgia publicada» y en «Escena y secuencia». Más adelante, el bloque de guion tiene «Dramaturgia teatral: estructura y espacio», y el de escena, «Del texto a la puesta en escena».
+Esta clase continúa Narratología, donde una voz se reconocía por sus palabras, y retoma lo trabajado en Estilo: sintaxis, léxico y música de la prosa. El recuento reaparece con más volumen en Lingüística de corpus, y la prudencia con las cifras se apoya en Estadística básica para decisiones editoriales.
 
-El siguiente paso es «Libro a musical, animación y formatos híbridos», donde a las palabras y los cuerpos se suman la música, el dibujo y el movimiento.
+El siguiente paso es Hermenéutica y recepción. Hasta aquí el texto ha sido el protagonista: se segmenta, se focaliza, se cuenta. Pero la frase sobre la maleta que pesaba menos no significa nada sin alguien que se pregunte por qué. Ahora mirarás a ese alguien: cómo comprende, qué trae consigo y por qué lectores de épocas distintas encuentran cosas distintas en las mismas cifras de palabras.
 
 ---
 
 <div align="center">
 
-**[← Clase 44.04](../../44/04/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.06 →](../../44/06/README.md)**
+**[← Clase 44.04](../../44/04/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.06 →](../../44/06/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

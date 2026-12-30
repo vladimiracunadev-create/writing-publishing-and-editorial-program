@@ -10,10 +10,10 @@
 <!-- partes:inicio -->
 ## Partes del programa que recorre
 - [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 25.01–25.24
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · clases 39.01–39.16
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
+- [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · clases 26.01–26.24
+- [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · clases 40.01–40.16
+- [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) · clases 38.01–38.24
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -51,65 +51,65 @@ Seis etapas, de la anatomía del libro a la recepción de la tirada.
 
 ### Etapa 2 · Tipografía y diseño interior
 
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
-- [25.01 · Anatomía de la letra y familias tipográficas](../classes/25/01/README.md)
-- [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-- [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
-- [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md)
-- [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
-- [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
+- [26.01 · Anatomía de la letra y familias tipográficas](../classes/26/01/README.md)
+- [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+- [26.05 · Espaciado: interletra, interlínea, justificación](../classes/26/05/README.md)
+- [26.06 · Retícula, mancha y márgenes](../classes/26/06/README.md)
+- [26.07 · Jerarquías y estilos de párrafo](../classes/26/07/README.md)
+- [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
 
 **Evidencia al cerrar la etapa:** página tipo y hoja de estilos de un libro, con justificación de las decisiones.
 
 ### Etapa 3 · Color, papel y formatos
 
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
-- [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-- [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
-- [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
-- [25.12 · Formatos y tamaños de libro](../classes/25/12/README.md)
-- [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
-- [25.14 · Acabados: laminado, barniz, estampado](../classes/25/14/README.md)
+- [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+- [26.10 · Resolución, formatos de imagen y PDF/X](../classes/26/10/README.md)
+- [26.11 · Papel: tipos, gramaje y volumen](../classes/26/11/README.md)
+- [26.12 · Formatos y tamaños de libro](../classes/26/12/README.md)
+- [26.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/26/13/README.md)
+- [26.14 · Acabados: laminado, barniz, estampado](../classes/26/14/README.md)
 
 **Evidencia al cerrar la etapa:** comparativa de tres combinaciones de papel, formato y encuadernación para un mismo título.
 
 ### Etapa 4 · Impresión, preprensa y pruebas
 
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) y [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) y [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md)
 
-- [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
-- [25.16 · Impresión bajo demanda](../classes/25/16/README.md)
-- [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
-- [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+- [26.15 · Offset, digital y tirada corta](../classes/26/15/README.md)
+- [26.16 · Impresión bajo demanda](../classes/26/16/README.md)
+- [26.17 · Preprensa: sangrado, trazado y troquel](../classes/26/17/README.md)
+- [26.18 · Pruebas de color y pruebas de máquina](../classes/26/18/README.md)
 - [20.16 · Pruebas de color y ploteado](../classes/20/16/README.md)
-- [25.21 · Autopsia de un libro físico defectuoso](../classes/25/21/README.md)
+- [26.21 · Autopsia de un libro físico defectuoso](../classes/26/21/README.md)
 
 **Evidencia al cerrar la etapa:** lista de verificación de preprensa y análisis de un libro defectuoso con causa probable de cada defecto.
 
 ### Etapa 5 · Costos, proveedores y cadena
 
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md), [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) y [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md), [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) y [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
-- [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
-- [25.20 · Cotización y trato con imprentas](../classes/25/20/README.md)
-- [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
-- [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-- [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md)
-- [39.05 · Logística y almacenaje](../classes/39/05/README.md)
-- [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
+- [26.19 · Cálculo de costos de producción](../classes/26/19/README.md)
+- [26.20 · Cotización y trato con imprentas](../classes/26/20/README.md)
+- [38.04 · Costos de producción de un libro](../classes/38/04/README.md)
+- [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+- [38.10 · Gestión de inventario y devoluciones](../classes/38/10/README.md)
+- [40.05 · Logística y almacenaje](../classes/40/05/README.md)
+- [40.13 · Gestión de stock y reimpresiones](../classes/40/13/README.md)
 
 **Evidencia al cerrar la etapa:** planilla de costos con punto de equilibrio y tres cotizaciones comparadas.
 
 ### Etapa 6 · Cierre y accesibilidad impresa
 
-**Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) y [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md)
+**Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) y [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 - [20.22 · Lista de verificación final antes de publicar](../classes/20/22/README.md)
-- [25.22 · Sostenibilidad: papel, tintas y logística](../classes/25/22/README.md)
-- [25.23 · Libros accesibles impresos: braille y letra grande](../classes/25/23/README.md)
-- [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md)
+- [26.22 · Sostenibilidad: papel, tintas y logística](../classes/26/22/README.md)
+- [26.23 · Libros accesibles impresos: braille y letra grande](../classes/26/23/README.md)
+- [26.24 · Proyecto: especificación técnica para imprenta](../classes/26/24/README.md)
 - [20.23 · Proyecto: maqueta completa de un libro](../classes/20/23/README.md)
 
 **Evidencia al cerrar la etapa:** especificación técnica completa para imprenta y maqueta final de un libro.

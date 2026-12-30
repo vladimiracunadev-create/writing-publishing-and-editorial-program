@@ -1,357 +1,353 @@
 <div align="center">
 
-# 📗 Clase 44.08 — Libro a videojuego: narrativa interactiva y agencia
+# 📗 Clase 44.08 — Crítica marxista y sociología de la literatura
 
-**Bloque 44 · Adaptación, transmedia y narrativa multiformato · clase 8 de 20**
+**Bloque 44 · Crítica y teoría literaria · clase 8 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 44.07](../../44/07/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.09 →](../../44/09/README.md)**
+**[← Clase 44.07](../../44/07/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.09 →](../../44/09/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
+**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
 
 ## Antes de empezar
 
-Has visto formas en las que el público recibe la historia: se lee, se mira, se escucha. En el videojuego, además, actúa. Traes de clases anteriores el concepto de narrativa interactiva y ramificada, la idea de conflicto con precio y los criterios de fidelidad. No necesitas saber programar. Sí haber jugado algo, aunque sea un juego de mesa o una aventura de texto, y recordar un momento en que sentiste que tu decisión importaba o, al contrario, que no importaba en absoluto.
+En Psicoanálisis y literatura buscamos la causa de un silencio en la vida interior de un personaje y terminamos mirando hacia fuera: cuánto cobra un relojero, quién puede tardar tres semanas. Esta clase hace esas preguntas. De Hermenéutica y recepción traes la idea de que los lectores están situados; de Historia del libro y de la edición, que un libro es también un objeto que alguien fabrica, vende y compra.
 
-El caso conductor es *El cuaderno de las mareas*, la novela inventada en la que Nora vuelve a Puerto Cal para vender la casa de su madre y halla en un cuaderno de mareas indicios de que su tío Teo ocultó la verdad del naufragio donde murió Dani, hermano de Bruno. La novela tiene un dilema central, hablar o callar, que parece hecho para el jugador y que, por lo mismo, es peligroso: si se presenta como un botón, el dilema se vuelve trivial.
+El caso conductor es este. Carlos Riquelme, personaje inventado, prepara para un club de lectura una sesión sobre una novela por entregas, también ficticia: *La pensión de la calle Larga*, publicada en un diario a finales del siglo XIX. En ella, Rosaura, costurera, rechaza casarse con el dueño de la imprenta y al final hereda de un tío desconocido. Carlos quiere decir algo sobre la clase social en la obra. Su primer intento es «la novela refleja la sociedad de su época», frase que podría aplicarse a todo libro escrito en la historia.
 
-Vas a producir `mapa-decisiones.md`: el mapa de decisiones de una escena con sus ramas, consecuencias y objetivo, acompañado de una explicación de cómo las reglas cuentan la historia.
+Este es el fragmento central, escrito para la clase:
+
+> Rosaura contó las monedas dos veces. Para el alquiler faltaban cuatro. Arriba, don Severo tocaba la campanilla porque el café se había enfriado. Ella subió el café, bajó la taza, volvió a contar. Seguían faltando cuatro. Esa noche cosió hasta que la vela fue un charco, y pensó en la imprenta, en el olor a tinta y en la mesa puesta, y le pareció que no sería tan malo un marido que no se amaba. Por la mañana llegó la carta del notario.
+
+Vas a producir `analisis-social.md`: el análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es la agencia y por qué cambia la forma de contar.
-2. Distinguir historia contada, historia vivida mediante reglas y lo que el jugador construye por su cuenta.
-3. Convertir un conflicto de una novela en una decisión con consecuencias.
-4. Elegir una estructura de ramificación y prever su coste.
-5. Diseñar la respuesta del mundo cuando el jugador hace lo inesperado.
-6. Documentar variables, estados y condiciones de forma legible para un equipo.
+1. Explicar qué entiende la crítica marxista por condiciones materiales, clase e ideología, y sus matices.
+2. Distinguir la idea de reflejo directo de la de mediación.
+3. Analizar qué representa un texto, qué omite y qué resolución ofrece a un conflicto social.
+4. Describir las condiciones de producción y circulación de una obra con conceptos de la sociología de la literatura.
+5. Argumentar tres relaciones entre texto y sociedad graduando la fuerza de cada afirmación.
+6. Presentar este enfoque como una perspectiva debatida, con sus alcances y objeciones.
 
 ## Por qué importa
 
-Muchas adaptaciones a videojuego ponen la historia de la novela en escenas que el jugador mira y, entre medias, le piden que camine o recoja objetos. El juego resultante no usa lo que lo hace distinto: que las decisiones del jugador puedan significar algo. Otras prometen libertad y ofrecen elecciones que no cambian nada, y el público lo descubre pronto. En ambos casos el problema es de diseño, no de tecnología.
+Ningún libro aparece en el vacío. Alguien tuvo tiempo para escribirlo, alguien arriesgó dinero en imprimirlo, alguien pudo pagarlo o pedirlo prestado, y alguien decidió que merecía reseña. Esas condiciones no determinan qué dice la obra, pero influyen en qué se escribe, con qué extensión, para quién y qué sobrevive.
 
-Adaptar a juego obliga a preguntarse qué del libro puede convertirse en acción. Un libro sobre el peso de callar puede hacer que el jugador calle muchas veces en cosas pequeñas hasta que callar en lo grande le cueste.
+Para quien trabaja hoy en el sector, la pregunta no es arqueológica. El precio de un libro, el modelo de una plataforma, las condiciones de una traductora o la concentración de sellos en pocos grupos condicionan lo que llega a las librerías. Leer socialmente una novela antigua entrena para mirar el propio oficio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Agencia | El jugador percibe que sus acciones producen efectos | Sin ella, es una película lenta |
-| Reglas | Lo que se puede hacer y lo que cuesta | Cuentan sin palabras |
-| Ramificación | Estructura de opciones y consecuencias | Determina coste y sentido |
-| Estado | Variables que recuerdan lo hecho | Hace que las consecuencias perduren |
-| Exploración | El jugador descubre a su ritmo | Permite contar a través del espacio |
+| Clase y trabajo | Posiciones desiguales respecto de bienes y tiempo | Explica qué pueden y no pueden hacer los personajes |
+| Ideología | Un orden particular presentado como natural | Se ve en lo que no necesita explicarse |
+| Mediación | Instituciones y formas entre economía y obra | Impide el reflejo mecánico |
+| Resolución | Cómo se cierra un conflicto | Revela qué soluciones se imaginan |
+| Producción | Quién financia, imprime y vende | Condiciona la forma del texto |
+| Campo literario | Lucha por el prestigio y el dinero | Explica jerarquías de valor |
 
 ## La idea, paso a paso
 
-### Qué cambia cuando el público actúa
+### De dónde viene este enfoque
 
-En una novela, la secuencia está fijada: se puede leer más rápido o volver atrás, pero no cambiar lo que ocurre. En un juego el jugador produce parte de la secuencia. La autora ya no escribe solo qué pasa, sino qué puede pasar, bajo qué condiciones y cómo responde el mundo. La narración pasa de una línea a un sistema.
+La **crítica marxista** parte de la obra de Karl Marx y Friedrich Engels, pensadores del siglo XIX que no escribieron una teoría literaria sistemática, aunque dejaron observaciones sobre literatura. Su planteamiento general es que las formas de producir y repartir la riqueza condicionan las instituciones y las ideas de una sociedad. Una formulación célebre distingue una **base** económica y una **superestructura** jurídica, política y cultural.
 
-Eso tiene una consecuencia directa: parte del sentido está en las reglas. Si el juego permite a Nora esconder cosas con un botón, pero decirlas exige un proceso largo de varias pantallas, ha dicho algo sobre callar y hablar antes de que aparezca ningún texto.
+Esa imagen, tomada al pie de la letra, produce mala crítica: cada verso sería el eco de un precio. El propio Engels advirtió en cartas tardías contra reducir todo a lo económico, y buena parte del marxismo del siglo XX se dedicó a pensar las mediaciones. Entre los nombres que te encontrarás están György Lukács, Antonio Gramsci, Walter Benjamin, Theodor Adorno, Raymond Williams, Pierre Macherey, Fredric Jameson y Terry Eagleton. Discrepan profundamente entre sí, de modo que «la crítica marxista dice» es casi siempre una frase imprecisa.
 
-### La agencia
+No necesitas adherir a un programa político para usar sus preguntas. Tampoco conviene fingir que no lo tiene: nació unido a una voluntad de transformar la sociedad, y sus defensores y sus adversarios discuten hasta qué punto eso ilumina o distorsiona la lectura.
 
-Llamamos **agencia** a la sensación, fundada en el funcionamiento del juego, de que las propias acciones tienen efectos que se pueden percibir. No es lo mismo que el número de opciones. Elegir entre veinte saludos que llevan al mismo sitio da poca agencia; elegir entre dos cosas que cambian una relación durante horas da mucha.
+### Dos direcciones que no conviene mezclar
 
-La agencia requiere tres cosas: que el jugador entienda lo bastante la situación para decidir con intención, que las opciones sean distintas en algo importante y que el juego muestre, antes o después, que se registró la elección.
+La expresión «lectura social» abarca dos investigaciones distintas. Una entra en el texto y pregunta qué sociedad construye: sus trabajos, sus jerarquías, sus conflictos y sus puntos ciegos. La otra sale del texto y pregunta en qué sociedad existe como objeto: quién lo escribió con qué medios, quién lo imprimió, cuánto costó, dónde se vendió, quién lo enseñó o lo prohibió.
 
-![Ciclo en que el jugador percibe la situación, decide, actúa, recibe consecuencias y ajusta su comprensión](../../../assets/diagramas/clases/44-08-1.svg)
+![Comparación entre estudiar lo que la sociedad deja dentro del texto y estudiar las condiciones sociales en que el texto se produce y circula](../../../assets/diagramas/clases/44-08-1.svg)
 
-El bucle muestra cómo se acumula la comprensión. Lo que se ve es que la consecuencia no cierra el ciclo sino que cambia la interpretación siguiente. La conclusión es que un diseño pobre rompe el ciclo en la consecuencia o en la percepción. Deja de valer en juegos sin elección narrativa, donde la agencia está en la habilidad y el relato es otra capa.
+La comparación separa las dos direcciones porque exigen pruebas diferentes. Para la primera basta, en principio, el libro y una lectura atenta. Para la segunda hacen falta documentos que no están en el libro. La figura sostiene que una afirmación sobre el mercado no se prueba citando un diálogo, y que una afirmación sobre un personaje no se prueba con una tirada. Deja de valer si se entiende que son mundos separados: los trabajos más interesantes muestran cómo una condición de circulación deja huella en la forma, y para eso hay que transitar las dos, sabiendo en cada frase en cuál estás.
 
-### Tres tipos de historia en un juego
+### Clase, trabajo y tiempo
 
-En un videojuego conviven al menos tres historias. La **contada**: diálogos, escenas, textos que el diseñador escribió. La **vivida en las reglas**: lo que el jugador experimenta al hacer y fracasar, como la presión de un reloj o el peso de un inventario limitado. Y la **emergente**: la que el jugador construye combinando sucesos que nadie escribió juntos. Una buena adaptación decide cuál debe llevar el sentido. Para la novela del caso, probablemente la segunda.
+Para leer una obra con esta lente, empieza por preguntas muy materiales. ¿Quién trabaja y quién es servido? ¿Quién posee la casa, la herramienta, la máquina? ¿De qué viven los personajes? ¿Cuánto cuesta lo que necesitan? ¿Quién dispone de su tiempo?
 
-### El núcleo convertido en mecánica
+En el fragmento, Rosaura cuenta monedas y don Severo toca una campanilla. La campanilla es un detalle perfecto: un sonido que interrumpe el recuento y reclama el tiempo de ella por una taza fría. Rosaura tiene una destreza, la costura, y ni así alcanza. La imprenta aparece como olor a tinta y mesa puesta: es propiedad, seguridad y comida antes que afecto.
 
-Una **mecánica** es una regla de acción con sus efectos. Para hallar la mecánica de una historia, pregunta qué hace el protagonista repetidamente. Nora empaqueta, decide qué guarda y qué tira, responde llamadas, esquiva preguntas, lee el cuaderno.
+Nada de eso requiere saber qué pensaba el autor. Sí requiere cuidado con las cifras: que falten cuatro monedas está en el texto; cuánto eran cuatro monedas para una costurera de la época es un dato histórico que habría que documentar, y que en una novela ficticia como esta no existe.
 
-Propuesta: el jugador tiene que empaquetar la casa antes del viernes. Cada objeto puede guardarse, tirarse o dejarse. Algunos objetos abren recuerdos; guardarlos lleva tiempo y espacio. El cuaderno es un objeto más, y leerlo cuesta horas. El jugador que solo quiere vender puede acabar a tiempo sin leer nada: esa es una ruta legítima y triste. El que lee se retrasa y sabe. La mecánica convierte el conflicto de la novela en una economía: tiempo para saber, contra tiempo para terminar.
+### Ideología
 
-Fíjate en que no se ha puesto un botón «decir la verdad». La verdad se construye con decisiones que cuestan.
+La palabra **ideología** tiene varios usos. En el habla común es un conjunto de opiniones políticas. En la tradición que nos ocupa suele designar ideas y representaciones que hacen ver como natural, inevitable o universal un orden que es histórico y favorece a unos más que a otros. Lo más ideológico de un texto no suele ser lo que proclama, sino lo que no necesita explicar.
 
-### Las decisiones y sus consecuencias
+En nuestra novela nadie se pregunta por qué don Severo tiene campanilla. Se da por sentado. También se da por sentado que las salidas de una mujer sin recursos son el matrimonio o el azar. El sociólogo y crítico Louis Althusser insistió en que la ideología no es solo un contenido en la cabeza, sino algo que se vive a través de prácticas e instituciones como la escuela. Gramsci usó el concepto de **hegemonía** para pensar cómo un grupo dirige la sociedad también mediante el consentimiento, que se construye en la cultura y puede disputarse.
 
-Una decisión interesante tiene opciones comprensibles, costos distintos y resultados que no son obviamente buenos o malos. Si una opción es claramente la correcta, no hay decisión. Si las consecuencias son aleatorias, el jugador no puede aprender.
+Williams añadió una distinción útil: en un mismo momento conviven elementos culturales **dominantes**, **residuales**, heredados del pasado y aún activos, y **emergentes**. Una novela puede reunir los tres: un tío providencial de la vieja tradición, la moral dominante del matrimonio conveniente y una costurera que, por un instante, calcula por sí misma.
 
-Las consecuencias pueden ser inmediatas (Teo cambia de tema) o diferidas (tres días después, Bruno no viene). Las diferidas son potentes porque el jugador las relaciona con lo que hizo y siente responsabilidad. Para que las relacione, el juego debe dar alguna señal: un comentario, un objeto que falta, un gesto. Una consecuencia que el jugador no puede conectar con su acto es ruido.
+### Reflejo y mediación
 
-### Ramificación: estructuras y coste
+La idea de que la literatura **refleja** la sociedad es intuitiva y engañosa. Un espejo devuelve lo que tiene delante. Una obra selecciona, exagera, calla, inventa soluciones que no existen y obedece convenciones de género que tienen su propia historia. La herencia de Rosaura no refleja que las costureras heredaran. Refleja, si acaso, que el folletín disponía de ese recurso y que sus lectores lo disfrutaban.
 
-Si cada decisión crea dos caminos completamente distintos, tras cinco decisiones hay treinta y dos caminos. Escribir, probar y traducir eso es inviable para la mayoría de equipos. Por eso se usan estructuras que contienen el crecimiento.
+Lukács defendió un **realismo** capaz de mostrar, a través de personajes concretos, las fuerzas que mueven una época, y vio en Balzac un ejemplo: un escritor de opiniones conservadoras cuya obra dejaba ver las transformaciones sociales con gran penetración. La idea de que una obra puede saber más que las opiniones de quien la escribe es fecunda. Lukács fue a la vez muy severo con buena parte de la literatura experimental, y en esa discusión Bertolt Brecht y otros le respondieron que las formas nuevas también podían ser realistas y transformadoras.
 
-**Cuello de botella**: las ramas se reúnen en escenas comunes, con variaciones según lo que ocurrió. **Estado acumulado**: el juego guarda valores (confianza de Bruno, horas restantes, páginas leídas) y las escenas futuras consultan esos valores para cambiar frases o desenlaces. **Ramas tempranas, cierre común**: se abre una decisión grande pronto y se vive en dos versiones durante un tramo. **Finales múltiples** desde un mismo camino, según el estado final.
+![Capas que muestran que entre las condiciones materiales y el texto concreto hay instituciones, géneros y decisiones de quien escribe](../../../assets/diagramas/clases/44-08-2.svg)
 
-![Comparación entre una estructura de árbol sin reunión y una estructura con ramas que vuelven a puntos comunes](../../../assets/diagramas/clases/44-08-2.svg)
+Las capas dicen que entre una condición material y una frase hay varios filtros. La conclusión que sostiene es metodológica: si saltas de la economía al verso sin nombrar los intermedios, no has explicado nada. La figura deja de valer si se entiende como una tubería de sentido único. Las obras y las instituciones culturales también actúan sobre las condiciones: un folletín vende diarios, y una campaña literaria puede contribuir a cambiar una ley o una costumbre, algo que habría que probar en cada caso.
 
-La comparación muestra el coste de cada forma. La conclusión es que casi siempre conviene combinar cuellos de botella y estado, para dar memoria sin multiplicar contenido. Deja de valer en proyectos muy pequeños donde un árbol corto es perfectamente manejable y más honesto.
+### La mercancía y la industria cultural
 
-### Lo que el jugador hace y tú no esperabas
+Marx llamó **mercancía** a lo que se produce para el intercambio y describió cómo, en esa forma, las relaciones entre personas pueden aparecer como relaciones entre cosas; a ese efecto lo denominó fetichismo de la mercancía. Un libro es a la vez una obra que se lee y un producto que se vende, y la tensión entre ambas condiciones ha dado mucho que pensar.
 
-El jugador tratará de abandonar la casa, de no hablar con nadie, de tirar el cuaderno por la ventana. Un buen diseño no intenta prohibirlo todo ni se rompe. Hay tres respuestas. Permitir con coste: si tira el cuaderno, la investigación se apoya en Amparo y la verdad resulta menos segura. Redirigir con el mundo: la marea devuelve el cuaderno hinchado, lo que da tiempo y señala que no desaparece. O declarar el límite: hay cosas que Nora no haría, y el juego lo dice en su voz («No podía tirarlo. Todavía no»). Esta última conserva al personaje pero quita agencia; úsala poco y cuenta a qué precio.
+Adorno y Max Horkheimer acuñaron la expresión **industria cultural** para describir la producción estandarizada de bienes culturales que ofrecen una apariencia de variedad y confirman lo ya conocido. La idea ayuda a preguntar por las fórmulas: qué permite reconocer un producto antes de abrirlo, qué se repite porque vende y qué se descarta por arriesgado. También se le ha criticado un desprecio por los públicos populares y la suposición de que quien consume una fórmula la recibe pasivamente.
 
-El problema de fondo es la tensión entre la historia que quieres contar y la libertad que das. No se resuelve del todo: se administra. Decide qué rasgos de Nora son suyos y no del jugador, porque esa decisión define la fidelidad a la novela.
+Los estudios culturales británicos, con figuras como Stuart Hall, insistieron en que los públicos pueden aceptar, negociar o rechazar lo que un mensaje propone. Esa objeción importa para nuestro folletín. No sabemos que sus lectoras se conformaran con la herencia; alguna pudo disfrutarla y a la vez saber perfectamente que a ella no le llegaría carta ninguna. Afirmar el efecto de una obra sobre la conciencia de la gente requiere testimonios, como en toda historia de la recepción.
 
-### Personaje del jugador y personaje de la novela
+Para el trabajo editorial, la pregunta útil no es si algo es industrial, porque casi todo libro pasa por una industria, sino qué margen dejan unas condiciones concretas para que una obra haga algo distinto, y quién asume el riesgo de publicarla.
 
-En la novela, Nora tiene una interioridad definida. En el juego, el jugador pone la suya. Hay un espectro entre el avatar vacío, que el jugador rellena, y el personaje definido, cuya conducta limita las opciones. Para adaptar a Nora, conviene definido: las opciones que se ofrecen son las que Nora contemplaría. Las otras no aparecen. Eso es una decisión de diseño que conserva el tono.
+### Autoría, oficio y dinero
 
-### El espacio como narrador
+El enfoque social ilumina también a quien escribe. Que alguien pueda dedicar años a una novela depende de rentas, de un segundo empleo, de becas, de anticipos o del trabajo de otra persona que sostiene la casa. La profesionalización de la escritura tiene historia: hubo épocas de mecenazgo, otras en que la venta de la obra a un editor por una suma fija era frecuente y otras en que se extendió el pago por porcentaje de ventas. Las modalidades conviven y varían según países y géneros.
 
-Explorar permite contar sin interrumpir. La casa puede tener capas: las marcas en el marco de la puerta, los frascos con etiquetas de la madre, la radio antigua. El jugador encuentra los fragmentos en el orden que quiera, así que cada uno debe entenderse solo y sumar al conjunto. Haz una lista de cada pieza, qué dice y qué pasa si nadie la encuentra. La información imprescindible no puede depender de una pieza opcional.
+Lo mismo vale para quienes traducen, corrigen, ilustran o maquetan, cuyos nombres a veces figuran en los créditos y a veces no. Preguntar qué trabajos hizo posible este ejemplar es una lectura social del objeto. Sobre derechos y remuneraciones concretas no generalices: dependen de la ley aplicable y del contrato, y esta clase no asesora sobre ello.
 
-![Cuatro cuadrantes que cruzan libertad de elección alta o baja con consecuencias visibles o invisibles](../../../assets/diagramas/clases/44-08-3.svg)
+### Lo que el texto calla y cómo resuelve
 
-La matriz ayuda a auditar las elecciones. Lo que se ve es que el peor cuadrante es la libertad aparente. La conclusión es que pocas elecciones con consecuencia superan a muchas sin ella. No vale para todos los géneros: hay juegos donde el placer es la libertad de expresarse sin que el mundo cambie.
+Macherey propuso atender a los silencios y a las contradicciones de una obra: aquello que no puede decir sin que su propia construcción se resienta. Jameson sugirió leer las resoluciones narrativas como soluciones imaginarias a conflictos que en la sociedad no estaban resueltos.
 
-### Documentar estados y condiciones
+Aplícalo. La novela plantea un dilema durísimo: casarse sin amor o no comer. Justo cuando Rosaura empieza a ceder, llega el notario. La herencia no responde al problema: lo suprime. Ninguna otra costurera tiene tío. La resolución permite al lector compartir la angustia y salir de ella sin preguntarse cómo se sostienen quienes no heredan.
 
-Para que un equipo trabaje, las decisiones se escriben con claridad. Ejemplo de registro:
+Observa la forma: «Por la mañana llegó la carta del notario». Una sola frase, sin preparación. La brusquedad es un dato formal que apoya la lectura social mejor que cualquier declaración.
 
-| Decisión | Opciones | Cambia estado | Condición posterior |
-| --- | --- | --- | --- |
-| Leer margen | Sí / No | horas -2; sabe_fecha | Con sabe_fecha, puede preguntar a Teo |
-| Preguntar a Teo | Directo / Rodeo | confianza_teo -1 o 0 | Con confianza baja, Teo no invita a comer |
-| Ayudar a Bruno | Sí / No | confianza_bruno +1 o -1 | Sin ayuda, Bruno va solo al archivo |
+Y una cautela. Buscar lo que un texto no dice puede volverse una licencia para atribuirle cualquier omisión: tampoco habla de la minería ni del comercio de ultramar. Un silencio es significativo cuando el propio texto crea el lugar donde algo debería estar. Aquí lo crea: el recuento de monedas pide una respuesta económica y recibe un golpe de suerte.
 
-Se ve qué cambia, cuándo se consulta y qué efecto tiene. Las herramientas de narrativa interactiva permiten escribir esto como texto con condiciones; la sintaxis concreta depende de cada herramienta y conviene consultar su documentación vigente.
+### La forma también es social
 
-### Pruebas con jugadores
+El enfoque no se limita a los temas. La publicación **por entregas** organiza la forma: capítulos de extensión parecida, finales que invitan a comprar el número siguiente, recordatorios para quien se perdió uno, personajes muy marcados. El corte de la campanilla y la frase final de efecto son compatibles con ese soporte.
 
-Ningún mapa es correcto hasta que alguien lo juega. Observa sin explicar: dónde se detiene, qué creyó que iba a pasar, qué le sorprendió, qué opción quiso y no estaba. Con un prototipo de papel, fichas y una persona que hace de máquina, se descubren los problemas de sentido antes de programar nada.
+Lo mismo puede decirse de otros tiempos: la novela en tres volúmenes ligada a las bibliotecas de préstamo británicas del siglo XIX, o la serialidad de muchas publicaciones digitales actuales. La clase Historia del libro y de la edición da el marco. La relación entre soporte y forma es un terreno especialmente sólido porque ambos extremos se pueden observar, aunque tampoco autoriza a deducir una del otro sin mirar el caso.
 
-### El ritmo en un juego no lo controlas del todo
+Benjamin, en su ensayo sobre la obra de arte en la época de su reproductibilidad técnica, preguntó cómo la posibilidad de copiar cambia la manera de percibir el arte. En «El autor como productor» propuso además mirar no solo qué opina una obra sobre las relaciones de producción, sino qué posición ocupa dentro de ellas.
 
-En una película el director decide cuánto dura una pausa. En un juego, el jugador decide cuánto tarda en abrir una caja. Puedes influir en el ritmo de varias maneras: poniendo un límite de tiempo, haciendo que ciertas acciones ocupen un rato, alternando zonas densas con zonas quietas o usando el sonido para acercar o alejar la tensión. El límite de tiempo es poderoso y peligroso, porque convierte la lectura del cuaderno en una carrera y excluye a quien lee despacio. Si el tiempo es el tema, ofrece un modo sin reloj que conserve el coste de otra forma, por ejemplo en número de acciones.
+### La sociología de la literatura
 
-El ritmo también depende de la repetición. Empaquetar puede ser monótono, y esa monotonía puede ser parte del sentido durante un tramo breve. Si se prolonga, el jugador se aburre antes de que la historia gane peso. Introduce una variación cada pocas acciones: una llamada, un objeto con recuerdo, una visita.
+Junto a la tradición marxista, y en diálogo con ella, la **sociología de la literatura** estudia la literatura como actividad social, con o sin teoría de las clases. Robert Escarpit analizó producción, distribución y consumo. Lucien Goldmann relacionó la estructura de las obras con la visión del mundo de grupos sociales. Pierre Bourdieu, en *Las reglas del arte*, propuso el concepto de **campo literario**: un espacio con reglas propias donde autores, editores, críticos e instituciones compiten por distintos tipos de capital, en particular el económico y el **simbólico**, el prestigio.
 
-### Fracaso y repetición
+Con Bourdieu se entienden paradojas conocidas: que el éxito de ventas pueda restar prestigio, que una editorial pequeña acumule reconocimiento sin ganar dinero, que despreciar el mercado sea a veces una manera de ganar posición. El concepto advierte además que el gusto se aprende y que distinguir entre lo refinado y lo vulgar cumple funciones sociales. Se le ha reprochado dejar poco espacio a la experiencia estética y a la sorpresa.
 
-En una novela, el fracaso ocurre una vez. En muchos juegos se puede repetir. Eso cambia el peso de las decisiones: si el jugador puede cargar una partida anterior y probar la opción que salió mal, la decisión pierde parte de su gravedad. Algunas adaptaciones guardan automáticamente para que no haya vuelta, otras la permiten y lo aprovechan, haciendo que el juego recuerde lo ensayado. Decide qué quieres. Para una historia sobre lo irreparable, una sola oportunidad en los momentos centrales refuerza el sentido, pero debe estar clara al jugador para que no se sienta engañado.
+La pregunta sociológica sobre nuestro folletín sería: quién era el diario, cuánto costaba, quién leía folletines, si la obra pasó a libro, quién la reseñó o la ignoró. Cada respuesta necesita documentos.
 
-### Exploración y memoria del entorno
+### Cuando la sociedad es la nuestra
 
-Los objetos pueden contar un pasado sin diálogo. Haz que cada habitación responda a una pregunta: el trastero, qué guardó la madre; la cocina, cómo era con Teo; el cuarto de Nora, quién era antes de irse. Coloca en cada una un objeto que reaparezca cambiado según las decisiones. La hoja de la nevera, que desaparece si Teo ve el gesto, es un ejemplo de memoria del entorno: el jugador comprueba por sí mismo que alguien actuó.
+Leer socialmente una obra contemporánea parece más fácil y tiene trampas propias. Creemos conocer el contexto porque vivimos en él, y por eso documentamos menos. Además, nuestra posición nos hace ver unas desigualdades con nitidez y pasar otras por alto. Antes de afirmar que una novela actual retrata la precariedad, pregunta precariedad de quién, medida cómo y frente a qué; y observa si el relato muestra a quienes limpian, reparten o cuidan alrededor de sus protagonistas o solo a quienes se quejan de su empleo.
 
-Ten cuidado con el exceso de textos para leer. Cuando cada objeto trae una nota larga, el jugador deja de leerlas. Prefiere una frase, una fecha o un garabato, y reserva el texto largo para lo que el jugador pida ver.
+Hay además personas reales cerca. Una obra reciente puede transparentar un lugar, una empresa o un conflicto concreto. Tu análisis habla del texto; las acusaciones sobre hechos y personas reales requieren otra clase de pruebas y tienen consecuencias que dependen de la ley de cada país.
 
-### Diálogo con opciones
+### Fuentes: lo que sostiene la mitad social
 
-Cuando las opciones son frases, el jugador debe poder prever qué hará Nora. Si la opción dice «Sí» y el personaje responde con un discurso hiriente, se siente traicionado. Una solución es escribir la intención entre corchetes, como [preguntar con cuidado]; otra, mostrar las primeras palabras. Escribe cada opción de modo que la conducta siguiente no sorprenda al jugador en la intención, aunque sí en la consecuencia.
+Un análisis social tiene dos mitades, el texto y el mundo, y la segunda no se puede improvisar. Las fuentes útiles incluyen censos, estudios de historia social, catálogos de editoriales, contratos conservados, hemerotecas, registros de bibliotecas y trabajos académicos. Comprueba fecha, lugar y alcance: una cifra de alfabetización de un país no vale para otro, ni una de 1900 para 1850.
 
-Las opciones también definen quién es el personaje. Si siempre se puede mentir, decir la verdad o insultar, Nora puede ser cualquiera, y la fidelidad a la novela se diluye. Tres opciones coherentes con una persona contenida, una seca, una evasiva y una directa, dibujan un carácter sin imponerlo.
+Distingue tres enunciados. El dato documentado, con su fuente. La inferencia a partir de datos, que se declara como tal. Y el supuesto general, «las mujeres no podían trabajar», que suele ser falso o demasiado grueso: en muchas sociedades muchas mujeres trabajaron siempre, en condiciones y con derechos muy distintos.
 
-### Accesibilidad como diseño de decisiones
+Si usas economía actual del libro, aplica la misma regla y añade la fecha de consulta. Las cifras de mercado cambian, y las que circulan sin origen no deben usarse.
 
-Decidir es más difícil para quien no oye un aviso, no distingue colores o no puede pulsar rápido. Repasa cada decisión: ¿la señal de que algo cambió llega por más de un canal?, ¿se puede elegir sin reflejos?, ¿se puede releer lo dicho? Un registro de conversaciones ayuda a todos y es especialmente útil en una historia donde las frases importan.
+### El verbo que gradúa
 
-### Alcance y producción
+La diferencia entre un buen análisis y uno malo cabe a menudo en el verbo. «La novela coincide con» afirma simultaneidad. «Es compatible con» afirma que no hay choque. «Depende de» y «se explica por» afirman causa y exigen mucho más: mostrar el mecanismo y descartar otros.
 
-Un equipo pequeño puede hacer un juego de texto con tres horas de duración; un proyecto grande exige arte, animación y voces. Cuanto más contenido ramificado y más voces grabadas, más cuesta cambiar una línea. Por eso se prueba con texto antes de grabar. Define el alcance con honestidad: cuántas escenas, cuántas decisiones con consecuencia, cuántos finales. Si la propuesta no puede completarse, reduce finales antes que coherencia.
+![Secuencia para argumentar una relación social: observar en el texto, documentar en fuentes, proponer el vínculo, buscar la excepción y graduar la afirmación](../../../assets/diagramas/clases/44-08-3.svg)
 
-### Narrativa sin botones: la contemplación como juego
+El recorrido termina precisamente en la elección del verbo. Sostiene que la fuerza de la frase debe corresponder a la evidencia. No vale como garantía: se puede cumplir cada paso y elegir una condición social irrelevante. La relevancia se argumenta mostrando que ilumina algo del texto que antes no se veía.
 
-No todos los juegos narrativos piden decisiones. Algunos proponen caminar, mirar y entender. En ellos la agencia está en el orden y la atención: el jugador decide qué mirar y cuánto. Para una novela de interior, esta opción puede ser muy fiel: Nora recorre la casa y el pueblo, y las piezas se ordenan según lo que el jugador busca. No hay finales alternativos, pero sí recorridos distintos. Declara esta forma con honestidad para que nadie espere decisiones de consecuencias que no existen.
+### Objeciones y límites
 
-### Cuánto explicar antes de decidir
+Se le objeta a este enfoque el **reduccionismo**, convertir la obra en síntoma de su contexto y perder lo que la hace singular; la tendencia a juzgar el valor literario por la posición política; la dificultad de explicar por qué una obra conmueve siglos después, problema que el propio Marx dejó apuntado a propósito del arte griego; y el peso privilegiado de la clase frente a otras diferencias, como el género o la raza, que las clases siguientes del bloque abordan.
 
-El jugador decide bien cuando entiende lo que arriesga. Si la primera vez que se le pide elegir no sabe quién es Teo, la elección es azar. Las primeras decisiones pueden ser de poco peso y sirven para enseñar las reglas: elegir qué guardar, a quién llamar. Las grandes deben venir cuando las relaciones están establecidas. Esta curva es parecida a la de plantar y cosechar de la clase sobre el guion, con la diferencia de que aquí lo que se planta es la comprensión de una regla.
-
-Conviene además avisar, con honestidad, de qué tipo de juego es. Si la historia tiene contenidos duros, como una muerte en el mar o una mentira familiar, indícalo al principio y permite saltar o atenuar una escena cuando sea posible.
-
-### Comparar el juego con la novela ante la autora
-
-La autora querrá saber si Nora sigue siendo Nora. Muestra tres caminos: el que sigue la novela, el de quien calla y el de quien arrasa con todo sin contemplaciones. Pregunta cuáles le parecen coherentes y cuáles no. No todas las salidas tienen que gustarle, pero las que contradigan al personaje deben discutirse. Si el contrato le da aprobación, recoge sus respuestas por escrito; si no, su opinión sigue siendo una buena lectura de prueba.
-
-### De la mecánica al tema
-
-Una mecánica bien elegida hace que el jugador sienta el tema sin que nadie lo enuncie. Si cada objeto guardado ocupa espacio en el maletero y el maletero se llena antes que las cajas de la casa, el jugador experimenta que no puede llevarse todo. Si el cuaderno ocupa el sitio de tres cosas útiles, comprende que la verdad desplaza lo cómodo. Haz la prueba de explicar a alguien la mecánica sin mencionar la historia y pregunta qué sensación le produce: si coincide con la que quieres, la mecánica está trabajando. Si contesta «es un juego de ordenar», todavía falta conectar la regla con el conflicto, por ejemplo haciendo que los objetos descartados puedan reaparecer en la casa de Teo.
-
-### Los finales como argumento
-
-Si el juego tiene varios finales, cada uno dice algo sobre la pregunta de la obra. Un final en que Nora habla y pierde la casa y otro en que calla y la conserva no deben presentarse como premio y castigo, porque entonces el juego ha resuelto el dilema y lo ha trivializado. Escribe para cada uno una escena de consecuencias que muestre lo ganado y lo perdido. El final de quien calló puede ser cálido en la mesa familiar y terminar con una foto de Dani en la lonja que Nora evita mirar. El final de quien habló puede ser frío y abierto, con Bruno sin contestar. Que ambos tengan dignidad mantiene la pregunta viva.
-
-Evita también el final secreto que solo se consigue con una combinación arbitraria: premia la obsesión y no la comprensión. Si existe un final especial, que se deduzca de haber entendido algo, por ejemplo haber leído la hoja y haber escuchado a Amparo, y no de haber tocado todos los objetos.
-
-### Qué hace el juego con el texto de la novela
-
-La prosa puede entrar como fragmentos del cuaderno, como pensamientos que aparecen al mirar objetos o como narración al final de cada día. Usa poca y úsala cuando el jugador la haya provocado. Un párrafo que aparece sin que lo pida interrumpe; el mismo párrafo, mostrado al abrir la caja que no se quería abrir, se siente propio. Si copias frases de la novela, asegúrate de tener derecho a hacerlo y de citar a la autora en los créditos, según lo que fije el contrato.
-
-### Una secuencia completa en un párrafo
-
-Para ver cómo encaja todo, sigue un día del juego. Por la mañana, el jugador dispone de diez acciones. Gasta tres en empaquetar la cocina, una en atender la llamada de la compradora y dos en abrir la taza azul, que dispara un recuerdo y una frase. Al mediodía Teo llega con pan; la conversación depende de lo que el jugador haya leído. Por la tarde quedan cuatro acciones: visitar a Amparo consume tres, y leer el margen una. Al acabar el día, la hoja de la nevera sigue o no, según lo que Teo haya visto. La jornada entera se ha contado con decisiones, sin una sola escena obligada, y el jugador tiene motivos para pensar en lo que dejó sin hacer. Esa sensación de resto es, en este caso, el tema.
-
-### Lo que no se debe convertir en juego
-
-Hay materiales que no admiten ser premio ni puntuación. La muerte de Dani no puede tratarse como un desbloqueo, ni el duelo de Bruno como una barra que se llena. Si el juego otorga puntos por sacar una confesión a Amparo, transforma a una anciana que sufre en un objeto. Las reglas transmiten valores aunque no lo pretendan, de modo que conviene preguntarse qué enseña cada recompensa. Una buena regla en una historia de este tipo es que las acciones de cuidado cuesten y rindan menos que las de presión en el corto plazo, y se noten después.
+Sus defensores responden que ignorar las condiciones materiales también es una posición, y no neutral. La discusión está abierta. En un trabajo honesto se dice: desde esta perspectiva se ve esto; no es lo único que hay.
 
 ## Ejemplo guiado
 
-Vamos a diseñar la escena de la comida con Teo, partiendo del capítulo inventado en que él dice que la madre habría querido que Nora vendiera deprisa.
+### Caso 1: las tres relaciones de Carlos
 
-**Objetivo del jugador.** Averiguar si Teo sabe lo del aviso, sin perder su apoyo para la venta.
+Primer intento, ficticio:
 
-**Información disponible.** Depende de si leyó el margen. Si no lo leyó, la escena es solo sobre la venta.
+> «La novela refleja la explotación de la mujer trabajadora en el capitalismo. El autor denuncia la injusticia.»
 
-**Opciones.** A) Preguntar directamente por el doce de octubre. B) Hablar de la madre y observar su reacción. C) Aceptar la comida y callar. D) Abrir la nevera para mirar la hoja de horas, visible para Teo.
+Carlos reconstruye tres relaciones, cada una con texto, fuente necesaria, mediación y complicación.
 
-**Consecuencias.** A: Teo se cierra, se va antes, confianza -2, y revela un detalle defensivo que solo quien leyó entenderá. B: Teo cuenta una versión donde nadie avisó; confianza 0; el jugador puede contrastarla luego. C: confianza +1; Teo ofrece gestionar la venta; en la fiesta, su apoyo pesa. D: Teo ve el gesto, nota que sospecha; a la noche siguiente, la hoja ya no está.
+**Relación 1, tiempo y servicio.** Texto: la campanilla interrumpe el recuento. Vínculo: la narración hace visible que el tiempo de Rosaura está a disposición de otro. Complicación: don Severo aparece en otros capítulos como enfermo y solo; servirlo puede leerse también como cuidado.
 
-**Cuello.** Todas terminan con Teo recogiendo el plato; lo que cambia es el estado y un objeto del entorno.
+**Relación 2, matrimonio y economía.** Texto: la imprenta como mesa puesta; la cesión ocurre tras una noche de costura. Vínculo: el matrimonio se presenta como decisión económica bajo presión. Fuente que necesitaría: un estudio sobre la situación jurídica y laboral de las mujeres en el lugar y la década de la obra. Como la novela es ficticia, anota: «pendiente; sin fuente no afirmo nada sobre la ley».
 
-**Fragmento de diálogo, ficticio.**
+**Relación 3, soporte y resolución.** Texto: la carta del notario en una frase al final del capítulo. Vínculo: el golpe final es propio del folletín y sirve a la vez para suspender y para suprimir el dilema. Complicación: la herencia inesperada es un recurso muy anterior al folletín, así que el soporte lo favorece, no lo inventa.
 
-> TEO: Tu madre habría querido que no le dieras más vueltas.
->
-> [1] «¿Más vueltas a qué?»
->
-> [2] (Coger la taza azul y no decir nada.)
->
-> [3] «Seguro. Ella siempre decidía deprisa.»
+Redacción revisada:
 
-Si el jugador elige 2, la escena continúa en silencio: Teo mira la taza y dice «ya veremos». Ese gesto no es una opción neutra: es la forma del juego de permitir el silencio como acto.
+> «La novela hace del alquiler un problema de aritmética y de la campanilla su interrupción: el trabajo de Rosaura no basta y su tiempo no es suyo. El matrimonio con el impresor aparece, tras una noche de costura, como una solución de subsistencia. El texto no deja que la tome: una herencia llega sin preparación. Leo esa brusquedad como una solución imaginaria que el formato por entregas favorece: el lector comparte el apuro y es liberado de él sin que nada cambie para quienes no tienen tío. No puedo afirmar que la obra denuncie ese orden; también permite disfrutar de que un caso se salve.»
 
-**Qué se pierde.** La frase interior de Nora. Se recupera en una nota que se abre al inspeccionar la taza, solo si el jugador la coge. Quien no la coge no la lee; se acepta porque el dato esencial está en el diálogo.
+La última frase es la más importante. Una misma resolución puede leerse como crítica o como consuelo, y el texto no decide.
 
-**Qué podría fallar.** Que el jugador elija siempre C, por comodidad. Ese camino debe tener final digno y amargo, no un aviso de error. La historia de quien calla es también parte de la novela.
+### Caso 2: mirar la propia industria
 
-### Un segundo caso: la escena del archivo con Bruno
+Sandra, participante ficticia, pregunta si esto sirve para hoy. Toman una colección inventada de novelas cortas vendidas por suscripción digital con un capítulo semanal. Observan finales de suspenso cada tres mil palabras. Antes de concluir que «el algoritmo escribe las novelas», separan: lo observado en el texto; las condiciones de la plataforma, que habría que leer en sus términos vigentes con fecha de consulta; y la inferencia. La frase prudente es: «la periodicidad y el sistema de cobro dan incentivos para cortar en suspenso, y los capítulos de la muestra lo hacen; no sabemos si la autora los habría escrito igual sin ese sistema». Es menos rotunda y se sostiene.
 
-Bruno pide ayuda para buscar el parte del temporal. El objetivo del jugador es decidir si acompañarlo. Opciones: acompañar y señalar la página que lo delata; acompañar y esconder la página; no ir y enviar un mensaje; ir más tarde sola. Cada una cambia la relación. Si Nora esconde la página, el juego no lo comenta, pero una escena tres días después muestra a Bruno llevando una copia que consiguió por su cuenta y preguntando, sin enfado, si vio algo. La mentira no se castiga de inmediato; se hace pesar cuando el jugador debe contestar de nuevo, con el recuerdo de lo que hizo.
+### Caso 3: el lugar de la obra en el campo
 
-Fíjate en el diseño: la consecuencia es diferida, visible y conectada. Compara con una versión que dijera en pantalla «Bruno se ha enfadado»: daría la información y quitaría el peso, porque el jugador no lo descubre por sí mismo. La pérdida respecto de la novela es que Bruno gana iniciativa; el beneficio es que el jugador comprende que su silencio no detiene la búsqueda.
+Ignacio propone incluir que la novela «no está en ningún manual porque era popular». Carlos pide separar el dato de la explicación. El dato sería una revisión de manuales concretos, que no han hecho. La explicación compite con otras: ediciones perdidas, poca calidad según criterios discutibles, nunca pasó a libro. La hipótesis de Bourdieu sobre el prestigio es una buena pregunta de investigación y todavía no es una conclusión. Queda en el apartado de cuestiones abiertas.
+
+### Caso 4: leer a contrapelo sin forzar
+
+Benjamin propuso, en sus tesis sobre la historia, pasar el cepillo a contrapelo: mirar los documentos de la cultura preguntando por quienes no los firmaron. Fernanda lo intenta con una frase del folletín ficticio: «El impresor tenía tres aprendices que dormían bajo las cajas de tipos». La frase aparece una vez, al describir la prosperidad del pretendiente.
+
+A favor del orden que la novela propone, los aprendices son mobiliario: prueban que el taller marcha. A contrapelo, son tres personas cuyo descanso depende del mismo hombre que se ofrece como salvación de Rosaura. La mesa puesta que ella imagina se sostiene sobre esas camas improvisadas. La lectura es legítima porque parte de una frase que está y de una relación que el texto mismo establece entre propiedad y seguridad.
+
+Sería forzarla inventar que los aprendices estaban maltratados o que la autora lo denunciaba. El texto no lo dice. Fernanda escribe: «La prosperidad que tienta a Rosaura incluye, mencionados de pasada, a tres aprendices que duermen en el taller. La novela no se detiene en ellos; esa falta de detención es parte de lo que presenta como normal». Sabe que «normal» es una afirmación sobre la construcción del relato, no sobre las costumbres de una época que no ha documentado.
 
 ## Práctica
 
-**Materiales.** Una escena con conflicto de una obra propia o de dominio público, fichas o una hoja, `mapa-decisiones.md`; opcionalmente una herramienta de texto interactivo.
+### Taller: tres relaciones documentadas
 
-**Tiempo.** Tres horas.
+**Materiales.** Una obra narrativa o teatral que conozcas, preferiblemente en dominio público; dos fuentes sobre la época y el lugar (un estudio de historia social, un catálogo, una hemeroteca); una ficha de cuatro columnas.
 
-1. (20 min) Define el objetivo del jugador y el conflicto.
-2. (30 min) Encuentra la mecánica: qué hace el personaje repetidamente.
-3. (30 min) Escribe tres o cuatro opciones con costes distintos.
-4. (40 min) Define estados y condiciones, y dibuja el mapa con ramas y cuellos.
-5. (30 min) Prototipo de papel con una persona jugando.
-6. (30 min) Corrige y anota qué se conserva y qué se transforma respecto de la fuente.
+**Tiempo.** Tres horas, parte en biblioteca.
 
-**Entregable.** `mapa-decisiones.md`: mapa, objetivo, consecuencias, tabla de estados y nota de la prueba.
+1. **Inventario material (30 min).** Quién trabaja, posee, paga, sirve y decide. Con localizaciones.
+2. **Selección (15 min).** Tres observaciones que parezcan conectadas con condiciones sociales.
+3. **Documentación (60 min).** Una fuente para cada vínculo. Si no la encuentras, márcalo pendiente.
+4. **Mediación (30 min).** Explica por qué vía se conectan: género, soporte, institución, convención.
+5. **Contraprueba (20 min).** Un pasaje o dato que complique cada relación.
+6. **Redacción (30 min).** Entre 600 y 800 palabras, eligiendo con cuidado los verbos.
 
-### Guion del observador de la prueba
+**Entregables.** `analisis-social.md` y `fuentes.md`, con referencia completa y qué apoya cada una.
 
-Para la prueba en papel, prepara una hoja con tres columnas: lo que el jugador dice en voz alta, lo que hace y lo que creías que haría. No ayudes ni corrijas. Al terminar, pregúntale qué cree que habría pasado si hubiera elegido otra cosa. Si no puede imaginarlo, las opciones no se percibían como distintas. Si contesta con una consecuencia que no habías diseñado y que te parece mejor, anótala: es una propuesta de diseño gratuita. Haz dos pruebas con personas distintas antes de decidir cambios estructurales, porque una sola reacción puede ser idiosincrasia.
+### Si trabajas con obras con derechos
 
-### Cinco preguntas antes de prototipar
-
-Antes de poner nada en fichas, contesta por escrito. ¿Qué acción repite el jugador y qué dice esa acción sobre la historia? ¿Cuál es la primera decisión con peso y qué tiene que saber para tomarla? ¿Qué consecuencia verá más tarde y cómo la reconocerá como suya? ¿Qué hará si no quiere hacer lo que la historia espera? ¿Qué parte de la novela nunca se convertirá en recompensa? Las respuestas caben en media página y evitan diseñar ramas antes de saber para qué sirven. Si alguna queda en blanco, vuelve al conflicto de la fuente y encuentra la relación que la conteste.
-
-### Comparar con un juego que ya existe
-
-Elige un juego narrativo que conozcas y aplica la tabla de estados a una de sus escenas: qué pudiste hacer, qué se registró y cuándo lo viste. No importa si no conoces su código; observa lo que el juego muestra. El ejercicio entrena el ojo para reconocer elecciones vacías y consecuencias diferidas, y te dará un vocabulario común con quien vaya a programar.
+Cita frases breves para el análisis y describe el resto. No copies capítulos en tu documento.
 
 ## Ejercicios
 
-**1. Sin falsas opciones.** Audita tres decisiones de un juego que conozcas o inventes. *Criterio:* clasificas cada una en la matriz con razón. *Pista:* pregunta qué cambia una hora después.
+### 1. Quién sirve a quién
 
-**2. Mecánica de un libro.** Elige una novela y propón una mecánica que exprese su tema. *Criterio:* el jugador hace algo, no lee sobre ello. *Solución comentada:* un libro sobre la espera puede usar tiempo real y limitar acciones.
+En una escena de cualquier relato, anota cada acción de servicio y quién la recibe.
 
-**3. Lo inesperado.** Escribe tres cosas que un jugador querrá hacer y tu respuesta. *Criterio:* cada una permite, redirige o declara con coste.
+**Criterio de aceptación:** lista con localización y una observación sobre lo que se da por supuesto. **Pista:** mira quién tiene nombre y quién no.
 
-**4. Estado.** Crea una tabla de tres variables con condiciones. *Criterio:* cada variable se consulta al menos una vez.
+### 2. Cuatro verbos
 
-**5. Cuello.** Une dos ramas en una escena que recuerde lo elegido. *Criterio:* la escena cambia al menos en una frase y un objeto.
+Escribe la misma relación entre una novela y su época con «coincide», «es compatible», «favorece» y «explica».
 
-### Auditoría de coherencia del estado
+**Criterio:** indicas qué prueba exigiría cada versión. **Solución comentada:** «explica» exige mecanismo y descarte de alternativas.
 
-Antes de dar el mapa por bueno, recorre cada camino importante con la tabla de estados delante y busca tres cosas. Primero, frases que dan por sabido algo que ese jugador no vio. Segundo, personajes que actúan como si no hubiera pasado nada después de un hecho grave. Tercero, caminos sin salida donde el jugador no puede continuar. Las herramientas permiten comprobar condiciones, pero la coherencia de sentido solo la detecta una persona que sepa qué debería sentir cada personaje. Apunta los fallos con el camino exacto para poder reproducirlos.
+### 3. Un silencio con lugar
 
-### Cómo se entrega el trabajo a un equipo
+Propón un silencio significativo de un texto y uno trivial, y justifica la diferencia.
 
-El mapa de decisiones que entregues debe poder usarse sin ti. Incluye una leyenda con los nombres de las variables, un diagrama legible y, para cada escena, qué debe haber ocurrido antes para que aparezca. Indica qué partes son seguras y cuáles son hipótesis por probar. Si usas una herramienta con sintaxis propia, deja también una versión en texto corriente: las herramientas cambian, y quien herede el proyecto agradecerá poder leer la lógica sin instalar nada. Fecha cada versión del mapa y no sobrescribas la anterior sin guardarla.
+**Criterio:** el significativo señala dónde el texto abre el hueco. **Pista:** busca una pregunta que el relato formule y no conteste.
 
-### El texto de interfaz también cuenta
+### 4. Reescribir la resolución
 
-En un juego, las palabras de los menús, los botones y los avisos forman parte de la voz de la obra. Un botón que dice «Tirar» suena distinto de «Dejar en el contenedor», y la segunda opción puede ser más fiel a una protagonista que nunca llama a las cosas por su nombre. Un mensaje de sistema demasiado alegre tras una decisión grave rompe el tono que todo lo demás construyó. Haz una lista de las frases de interfaz y revísalas con el mismo criterio que los diálogos: ¿quién habla aquí, el juego o Nora?, ¿qué actitud tiene?, ¿se entiende sin contexto? Si la obra se traducirá, recuerda que los textos de botones tienen poco espacio y que en otro idioma pueden ser más largos; deja margen en el diseño y da a quien traduzca el contexto de cada uno. Este cuidado parece menor, pero es donde muchos jugadores notan que la historia y el sistema fueron escritos por personas que no hablaron entre sí.
+Cambia la herencia de Rosaura por otra salida y di qué muestra el cambio sobre la original.
 
-Una última comprobación útil es leer en voz alta, seguidas, las frases que aparecen en una partida completa. Si la voz cambia sin motivo entre un botón, un diálogo y un aviso, el jugador lo percibirá como descuido, aunque no pueda decir dónde está el fallo ni quién escribió cada línea.
+**Criterio:** la nueva salida es posible dentro de la historia. **Solución comentada:** un préstamo de las vecinas desplaza la solución del azar a la comunidad.
+
+### 5. Ficha de producción
+
+De un libro que tengas, anota editorial, año, tirada si consta, precio si consta, colección, traductor e impresor.
+
+**Criterio:** distingues lo que dice el libro de lo que buscas fuera. **Pista:** la página de créditos es la primera fuente.
+
+### 6. La objeción
+
+Redacta la objeción más fuerte contra tu relación principal y respóndela.
+
+**Criterio:** la objeción no es una caricatura. **Pista:** pregunta si lo mismo ocurre en obras de sociedades muy distintas.
+
+### 7. El cepillo a contrapelo
+
+Elige una mención de pasada a alguien que trabaja en una obra que conozcas y escribe un párrafo sobre lo que esa mención sostiene.
+
+**Criterio de aceptación:** citas la frase, explicas su función en la escena y distingues lo que dice de lo que conjeturas. **Pista:** fíjate en personajes sin nombre que abren puertas, traen recados o sirven mesas. **Solución comentada:** el párrafo es bueno si ilumina algo del personaje principal y no solo si denuncia algo general.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Película con caminar | Historia sin mecánica | Convierte conflicto en acción |
-| Elecciones sin efecto | Ilusión de agencia | Reduce opciones y da consecuencia |
-| Explosión de ramas | Sin estructura | Usa cuellos y estado |
-| El jugador rompe la historia | No se previó la desobediencia | Permitir, redirigir o declarar |
-| Dato clave en pieza opcional | Diseño de exploración incompleto | Duplica o hazlo obligatorio |
-| Variables que nadie consulta | Exceso de registro | Borra o usa cada una |
+| «Refleja la sociedad de su época» | Frase sin contenido | Di qué, cómo y mediante qué |
+| Personajes reducidos a su clase | Etiqueta en lugar de lectura | Atiende a lo que hacen y a sus contradicciones |
+| Datos históricos de memoria | Se cree conocer la época | Documenta o marca pendiente |
+| El valor de la obra medido por su política | Confusión de criterios | Separa posición y logro, y declara ambos criterios |
+| Todo silencio es ocultación | Falta de regla | Exige que el texto abra el lugar |
+| Causa afirmada por simple coincidencia | Verbo demasiado fuerte | Gradúa o busca el mecanismo |
+| «El marxismo dice» | Tradición tratada como bloque | Nombra al autor o di «una de sus líneas» |
 
-El error más dañino es la elección vacía, porque enseña al jugador a no tomarse en serio ninguna. El segundo, el árbol inmanejable que se abandona a mitad de desarrollo.
+El error más pernicioso es el tercero, porque se disfraza de erudición. Una frase segura sobre lo que «no se permitía entonces» pasa sin control y sostiene todo el argumento. Si no tienes la fuente, escribe la pregunta en lugar de la respuesta.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia agencia de cantidad de opciones?**
+**1. ¿Qué problema tiene la metáfora del reflejo?**
 
 <details><summary>Respuesta</summary>
 
-La agencia es la percepción fundada de que las acciones tienen efectos; muchas opciones sin efecto no la producen.
+Sugiere una copia directa y olvida que la obra selecciona, calla, inventa y obedece formas e instituciones que median.
 
 </details>
 
-**2. Menciona las tres historias de un juego.**
+**2. ¿Qué es la ideología en el sentido usado aquí?**
 
 <details><summary>Respuesta</summary>
 
-La contada, la vivida en las reglas y la emergente.
+Ideas y representaciones que presentan como natural un orden histórico que favorece a unos más que a otros. Se manifiesta a menudo en lo que no necesita explicarse.
 
 </details>
 
-**3. ¿Cómo convertir el silencio en decisión?**
+**3. ¿Qué entiende Bourdieu por capital simbólico?**
 
 <details><summary>Respuesta</summary>
 
-Ofreciendo callar o un gesto como opción con consecuencias, o como resultado de gastar tiempo en otra cosa.
+Prestigio y reconocimiento acumulables en un campo, que no coinciden necesariamente con el dinero.
 
 </details>
 
-**4. ¿Qué es un cuello de botella?**
+**4. ¿Por qué la herencia final puede leerse como solución imaginaria?**
 
 <details><summary>Respuesta</summary>
 
-Un punto donde las ramas se reúnen conservando memoria de lo elegido.
+Porque suprime el dilema mediante un azar que no está al alcance de quienes comparten la situación, sin resolver el conflicto planteado.
 
 </details>
 
-**5. ¿Qué respuestas hay ante lo inesperado?**
+**5. ¿Cuándo es significativo un silencio?**
 
 <details><summary>Respuesta</summary>
 
-Permitir con coste, redirigir mediante el mundo o declarar el límite del personaje.
+Cuando el propio texto crea el lugar donde algo debería estar, por ejemplo al plantear una pregunta que queda sin respuesta.
 
 </details>
 
-**6. ¿Por qué no poner un dato imprescindible en una pieza opcional?**
+**6. ¿Qué aporta atender al soporte de publicación?**
 
 <details><summary>Respuesta</summary>
 
-Porque algunos jugadores no lo verán y no entenderán la historia.
+Permite relacionar rasgos formales, como extensión y cortes, con condiciones observables de venta y lectura, sin deducir unos de otras automáticamente.
 
 </details>
 
-**7. ¿Qué descubre un prototipo de papel?**
+**7. Nombra dos objeciones a este enfoque.**
 
 <details><summary>Respuesta</summary>
 
-Problemas de comprensión, opciones que faltan y consecuencias que no se perciben, antes de programar.
+Reduccionismo de la obra a su contexto y confusión entre valor literario y posición política. También la dificultad de explicar la pervivencia estética.
+
+</details>
+
+**8. ¿Qué diferencia hay entre «favorece» y «explica»?**
+
+<details><summary>Respuesta</summary>
+
+«Favorece» afirma un incentivo o facilidad; «explica» afirma una causa suficiente o principal y exige mecanismo y descarte de alternativas.
 
 </details>
 
@@ -359,67 +355,85 @@ Problemas de comprensión, opciones que faltan y consecuencias que no se percibe
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Agencia | agency | Percepción fundada de que las acciones propias tienen efecto |
-| Mecánica | mechanic | Regla de acción y sus efectos |
-| Ramificación | branching | Estructura de caminos según decisiones |
-| Cuello de botella | bottleneck | Punto de reunión de ramas |
-| Estado | state | Conjunto de valores que recuerdan lo ocurrido |
-| Narrativa emergente | emergent narrative | Historia que surge de sucesos combinados por el jugador |
-| Prototipo | prototype | Versión provisional para probar |
-| Avatar | avatar | Personaje que el jugador controla |
+| Crítica marxista | Marxist criticism | Enfoque que relaciona literatura, producción, clases e ideología. |
+| Base y superestructura | base and superstructure | Imagen de la relación entre economía e instituciones e ideas. |
+| Ideología | ideology | Representaciones que naturalizan un orden social. |
+| Hegemonía | hegemony | Dirección social que incluye el consentimiento construido culturalmente. |
+| Mediación | mediation | Instancia intermedia entre condiciones sociales y obra. |
+| Realismo | realism | Modo de representación que busca mostrar la realidad social; su alcance se discute. |
+| Sociología de la literatura | sociology of literature | Estudio de la literatura como actividad social. |
+| Campo literario | literary field | Espacio con reglas propias donde se compite por dinero y prestigio. |
+| Capital simbólico | symbolic capital | Prestigio reconocido y acumulable. |
+| Folletín | serial novel | Novela publicada por entregas, a menudo en prensa. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `mapa-decisiones.md`: mapa de decisiones de una escena con ramas, consecuencias y objetivo.
+El artefacto es `analisis-social.md`: el análisis de una obra con tres relaciones entre texto y condiciones sociales, con evidencia textual y fuentes.
 
 Lista de verificación:
 
-- El objetivo del jugador está escrito.
-- Cada opción tiene un coste distinto.
-- Hay consecuencias inmediatas y al menos una diferida.
-- La estructura usa cuello o estado para contener el crecimiento.
-- Se prevé una conducta inesperada.
-- Se probó con una persona y se anota lo observado.
+- Tres relaciones distintas, cada una con pasaje localizado.
+- Cada condición social tiene fuente o está marcada como pendiente.
+- La mediación está explicada.
+- Cada relación incluye algo que la complica.
+- Los verbos corresponden a la evidencia.
+- El enfoque se presenta como perspectiva, con al menos un límite.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Agencia | Falsas opciones | Consecuencias visibles | Consecuencias coherentes y diferidas |
-| Estructura | Árbol descontrolado | Ramas contenidas | Memoria de estado usada |
-| Adaptación | Solo diálogos | Acciones del personaje | Mecánica que expresa el núcleo |
+| Texto | Solo argumento | Pasajes y rasgos formales | La forma sostiene la lectura social |
+| Fuentes | Ausentes | Una por vínculo | Contrastadas y con alcance declarado |
+| Argumento | Reflejo mecánico | Mediación explícita | Considera lecturas contrarias de la misma resolución |
 
 ## Límites
 
-La clase no enseña programación ni producción de videojuegos, cuyos procesos varían mucho por equipo y escala. No hay una única teoría de la narrativa en juegos; el debate sobre la relación entre reglas y relato es amplio.
+La clase ofrece una puerta a una tradición extensa y contradictoria. No expone la economía política de Marx ni los debates internos del marxismo, ni enseña métodos de investigación sociológica como encuestas o análisis de redes. La crítica latinoamericana con orientación social, con nombres como Antonio Cornejo Polar o Ángel Rama, merece estudio propio.
 
-Adaptar una obra protegida a un juego requiere derechos específicos, incluidos a veces merchandising y secuelas; depende de contrato y ley aplicable y no es asesoría legal. Si el juego recoge datos de jugadores, hay obligaciones de privacidad que dependen de la ley.
+Las categorías de clase se formularon para sociedades determinadas y no se trasladan sin más a otras épocas o regiones.
 
-Si usas inteligencia artificial para generar diálogos o ramas, revisa coherencia de estados, evita texto que contradiga al personaje y declara el uso. Cuida accesibilidad: subtítulos, tamaño de texto, opciones de tiempo y color no como única señal.
+Sobre inteligencia artificial: los asistentes suelen producir datos históricos verosímiles y falsos, además de citas atribuidas a Marx que no se encuentran en sus textos. No uses ninguno sin verificar. Declara su uso. Sobre derechos y ética: al estudiar condiciones laborales actuales, no publiques información confidencial de contratos ni datos de personas sin permiso; las obligaciones dependen de la ley aplicable y esto no es asesoría legal.
 
-### ¿Puede haber un final canónico?
+Los diagramas y tablas deben entenderse también sin color.
 
-Sí. Se puede declarar cuál corresponde a la novela y tratar los demás como variaciones legítimas del juego.
+### ¿Hay que ser marxista para usar estas preguntas?
+
+No. Puedes preguntar quién trabaja, quién paga y qué se da por supuesto sin aceptar una filosofía de la historia. Sí debes reconocer de dónde vienen los conceptos y qué discusiones arrastran.
+
+### ¿Todo libro es ideológico?
+
+Si ideología significa que parte de supuestos sociales, probablemente sí, y entonces la frase aporta poco. Lo útil es decir qué supuesto concreto, dónde se ve y qué hace el texto con él.
+
+### ¿Qué hago cuando la obra no habla de dinero?
+
+Casi toda obra supone unas condiciones materiales aunque no las nombre: alguien tiene ocio para pasear, casa donde conversar o viaje que emprender. Puedes preguntar qué las hace posibles. Pero si el texto no ofrece asidero y la respuesta no cambia nada en tu lectura, quizá tu pregunta es otra. Un enfoque que no encuentra nada que decir no ha fracasado si lo reconoces.
+
+### ¿Un análisis social puede ser elogioso?
+
+Sí. Puedes mostrar que una obra hace ver una relación de poder con una precisión que un informe no alcanza, o que encuentra una forma para una experiencia que no la tenía. Eso es un juicio de valor y, como todos, pide que declares el criterio.
 
 ## Fuentes
 
-- Janet Murray, *Hamlet on the Holodeck*. Respalda: la agencia como placer propio de la narrativa interactiva. (sugerida, no consultada en esta versión)
-- Espen Aarseth, *Cybertext: Perspectives on Ergodic Literature*. Respalda: textos que exigen trabajo no trivial del lector. (sugerida, no consultada en esta versión)
-- Jesper Juul, *Half-Real*. Respalda: la relación entre reglas y ficción en los videojuegos. (sugerida, no consultada en esta versión)
-- Henry Jenkins, *Transmedia Storytelling 101* (https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html). Respalda: los juegos como uno de los medios por los que puede extenderse un universo. (oficial, consultada el 2026-12-26)
-- W3C, *Web Content Accessibility Guidelines 2.2* (https://www.w3.org/TR/WCAG22/). Respalda: criterios de accesibilidad aplicables a contenido digital. (oficial, consultada el 2026-12-26)
+- Terry Eagleton, *Marxismo y crítica literaria*, 1976. Qué respalda: un panorama de base y superestructura, forma, ideología y producción (sugerida, no consultada en esta versión).
+- Raymond Williams, *Marxismo y literatura*, 1977. Qué respalda: mediación, hegemonía y elementos dominantes, residuales y emergentes (sugerida, no consultada en esta versión).
+- Pierre Bourdieu, *Las reglas del arte*, 1992. Qué respalda: campo literario y capital simbólico (sugerida, no consultada en esta versión).
+- György Lukács, *Ensayos sobre el realismo*. Qué respalda: la defensa del realismo y la lectura de Balzac (sugerida, no consultada en esta versión).
+- Fredric Jameson, *Documentos de cultura, documentos de barbarie* (*The Political Unconscious*, 1981). Qué respalda: las resoluciones narrativas como respuestas simbólicas a contradicciones (sugerida, no consultada en esta versión).
+- Walter Benjamin, «La obra de arte en la época de su reproductibilidad técnica» y «El autor como productor». Qué respalda: técnica, reproducción y posición del autor (sugerida, no consultada en esta versión).
+- Robert Escarpit, *Sociología de la literatura*. Qué respalda: el estudio de producción, distribución y consumo (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Te apoyas en «Narrativa interactiva y ramificada» y en «Adaptar no es copiar: fidelidad, transformación y medio». El bloque de guion desarrolla «Diseño narrativo de videojuegos» y «Narrativa interactiva: ramificación, estados y agencia».
+Esta clase se apoya en Historia del libro y de la edición y conversa con Economía de la industria del libro, que da instrumentos para hablar de precios y mercados actuales. La noción de campo volverá en Intertextualidad y teoría del canon, al preguntar quién decide qué obras permanecen. La pregunta por la recepción viene de Hermenéutica y recepción.
 
-El siguiente paso es «Libro a podcast y ficción sonora», donde desaparece la imagen y todo debe llegar por el oído.
+El siguiente paso es Feminismo y estudios de género. Rosaura no es solo pobre: es una mujer pobre, y las salidas que el relato imagina para ella dependen de las dos cosas a la vez. Lleva tu inventario de quién sirve y quién decide: la próxima clase lo recorrerá preguntando además quién habla, quién mira y quién calla.
 
 ---
 
 <div align="center">
 
-**[← Clase 44.07](../../44/07/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.09 →](../../44/09/README.md)**
+**[← Clase 44.07](../../44/07/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.09 →](../../44/09/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

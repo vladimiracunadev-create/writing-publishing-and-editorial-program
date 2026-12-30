@@ -3,13 +3,13 @@
 
 # 📘 Bloque 11 — Periodismo
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-11%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-11%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 10 Humor y comedia](10-humor-y-comedia.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [12 Artículos, ensayo y no ficción →](12-articulos-ensayo-y-no-ficcion.md)**
+**[← 10 Humor y comedia](10-humor-y-comedia.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [12 Artículos, ensayo y no ficción →](12-articulos-ensayo-y-no-ficcion.md)**
 
 </div>
 
@@ -38,7 +38,7 @@ Es una guía de estudio en versión 0.1.0. Las normas legales y deontológicas v
 
 Este bloque está después de los fundamentos de lengua y escritura porque el periodismo exige dominar la redacción clara y el registro. Se apoya en Fundamentos de escritura (parte 2), en Lengua: gramática, ortografía y puntuación (parte 3) y en Lectura crítica y comprensión (parte 5). También usa lo visto en Oficio de escribir (parte 6) sobre estructura y revisión.
 
-Da por sabido que redactas con corrección y que sabes leer un texto con espíritu crítico. A cambio, habilita Artículos, ensayo y no ficción (parte 12), donde los géneros se extienden al libro, y Oratoria y entrevista (parte 18). Abre además la puerta a Investigación y documentación (parte 33) y a Ética, sostenibilidad y responsabilidad editorial (parte 48).
+Da por sabido que redactas con corrección y que sabes leer un texto con espíritu crítico. A cambio, habilita Artículos, ensayo y no ficción (parte 12), donde los géneros se extienden al libro, y Oratoria y entrevista (parte 18). Abre además la puerta a Investigación y documentación (parte 34) y a Ética, sostenibilidad y responsabilidad editorial (parte 49).
 
 ## 🎒 Antes de empezar
 
@@ -141,7 +141,7 @@ La opinión argumenta; no informa. La clase distingue opinión, columna y artíc
 
 ### 09. Editorial y línea editorial
 
-El editorial expresa la posición del medio, no de una persona. La clase explica qué es la línea editorial, cómo se decide y cómo se distingue del contenido informativo. Un ejemplo: un diario publica un editorial sobre una ley de libro sin que esa postura contamine sus noticias. Lo difícil es sostener la separación entre información y posición. Se conecta con Opinión y columna, Ética, errores y rectificaciones y con la parte 38, Dirección y gerencia editorial.
+El editorial expresa la posición del medio, no de una persona. La clase explica qué es la línea editorial, cómo se decide y cómo se distingue del contenido informativo. Un ejemplo: un diario publica un editorial sobre una ley de libro sin que esa postura contamine sus noticias. Lo difícil es sostener la separación entre información y posición. Se conecta con Opinión y columna, Ética, errores y rectificaciones y con la parte 39, Dirección y gerencia editorial.
 
 **Evidencia:** Un editorial redactado y un breve texto que explica su línea editorial y sus límites. · [Abrir la clase →](../classes/11/09/README.md)
 
@@ -153,13 +153,13 @@ Investigar es sacar a la luz lo que alguien quiere mantener oculto y que importa
 
 ### 11. Periodismo de datos
 
-El periodismo de datos usa bases de datos y estadísticas como materia prima. La clase enseña a obtener datos, limpiarlos, preguntarles algo concreto y contarlos con claridad, incluida la visualización. Un ejemplo: analizar la cantidad de títulos publicados por año en un país con fuentes oficiales. Lo difícil es no confundir correlación con causa ni mostrar más de lo que los datos permiten. Se conecta con la parte 42, Datos, analítica y economía editorial.
+El periodismo de datos usa bases de datos y estadísticas como materia prima. La clase enseña a obtener datos, limpiarlos, preguntarles algo concreto y contarlos con claridad, incluida la visualización. Un ejemplo: analizar la cantidad de títulos publicados por año en un país con fuentes oficiales. Lo difícil es no confundir correlación con causa ni mostrar más de lo que los datos permiten. Se conecta con la parte 43, Datos, analítica y economía editorial.
 
 **Evidencia:** Hoja de datos limpia, una pregunta, un gráfico y una nota de método y límites. · [Abrir la clase →](../classes/11/11/README.md)
 
 ### 12. Verificación de hechos (fact-checking)
 
-Verificar es comprobar una afirmación antes o después de publicarla. La clase distingue verificación interna (los datos de tu propio texto) y externa (los dichos de terceros), y propone un método: identificar la afirmación, buscar la fuente primaria, contrastar y calificar. Un ejemplo: comprobar una cifra citada en un discurso. Cuesta aceptar que lo viral puede ser falso. Se conecta con Fuentes: tipos, verificación y protección y con la parte 33, Investigación y documentación.
+Verificar es comprobar una afirmación antes o después de publicarla. La clase distingue verificación interna (los datos de tu propio texto) y externa (los dichos de terceros), y propone un método: identificar la afirmación, buscar la fuente primaria, contrastar y calificar. Un ejemplo: comprobar una cifra citada en un discurso. Cuesta aceptar que lo viral puede ser falso. Se conecta con Fuentes: tipos, verificación y protección y con la parte 34, Investigación y documentación.
 
 **Evidencia:** Ficha de verificación de cinco afirmaciones con fuente primaria y calificación argumentada. · [Abrir la clase →](../classes/11/12/README.md)
 
@@ -177,13 +177,13 @@ El estilo periodístico busca claridad, precisión y economía. La clase explica
 
 ### 15. Fotografía y fotoperiodismo
 
-La fotografía informa por sí misma. La clase explica el fotoperiodismo: composición, contexto, pie de foto, ética de la imagen y límites de la edición. Un ejemplo: una imagen de una protesta que, sin pie ni fecha, puede inducir a error. Lo difícil es no manipular ni descontextualizar y respetar derechos de imagen y de autor. Se conecta con Ética, errores y rectificaciones y con la parte 25, Tipografía, diseño y producción física.
+La fotografía informa por sí misma. La clase explica el fotoperiodismo: composición, contexto, pie de foto, ética de la imagen y límites de la edición. Un ejemplo: una imagen de una protesta que, sin pie ni fecha, puede inducir a error. Lo difícil es no manipular ni descontextualizar y respetar derechos de imagen y de autor. Se conecta con Ética, errores y rectificaciones y con la parte 26, Tipografía, diseño y producción física.
 
 **Evidencia:** Selección de tres fotografías con pies de foto completos y nota sobre los derechos de uso. · [Abrir la clase →](../classes/11/15/README.md)
 
 ### 16. Periodismo digital y SEO
 
-En línea cambian el ritmo, el soporte y la forma de ser encontrado. La clase trata la escritura web, las actualizaciones, los enlaces, los metadatos y las bases del SEO (optimización para buscadores) sin sacrificar rigor. Un ejemplo: un título claro con la palabra clave real, sin trucos engañosos. Cuesta equilibrar la visibilidad con la calidad. Se conecta con Titulares, bajadas y copetes, con la parte 27, Metadatos, identificadores y descubribilidad, y con la parte 40, Marketing del libro y comunidad.
+En línea cambian el ritmo, el soporte y la forma de ser encontrado. La clase trata la escritura web, las actualizaciones, los enlaces, los metadatos y las bases del SEO (optimización para buscadores) sin sacrificar rigor. Un ejemplo: un título claro con la palabra clave real, sin trucos engañosos. Cuesta equilibrar la visibilidad con la calidad. Se conecta con Titulares, bajadas y copetes, con la parte 28, Metadatos, identificadores y descubribilidad, y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Una nota web con título, descripción, enlaces y una lista de decisiones SEO justificadas. · [Abrir la clase →](../classes/11/16/README.md)
 
@@ -195,25 +195,25 @@ Este género aplica técnicas de la narrativa (escena, diálogo, ritmo, personaj
 
 ### 18. Ética, errores y rectificaciones
 
-¿Qué haces cuando te equivocas o cuando un principio choca con otro? La clase presenta códigos deontológicos, el conflicto de intereses, la presunción de inocencia, la separación entre información y publicidad y la política de correcciones. Un ejemplo: publicar una rectificación visible, rápida y clara, sin esconder el error. Cuesta asumir el error. Se conecta con Derecho a la información y límites legales y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
+¿Qué haces cuando te equivocas o cuando un principio choca con otro? La clase presenta códigos deontológicos, el conflicto de intereses, la presunción de inocencia, la separación entre información y publicidad y la política de correcciones. Un ejemplo: publicar una rectificación visible, rápida y clara, sin esconder el error. Cuesta asumir el error. Se conecta con Derecho a la información y límites legales y con la parte 49, Ética, sostenibilidad y responsabilidad editorial.
 
 **Evidencia:** Caso resuelto de un dilema ético y un texto de rectificación para un error simulado. · [Abrir la clase →](../classes/11/18/README.md)
 
 ### 19. Derecho a la información y límites legales
 
-La libertad de informar convive con límites: honor, intimidad, secreto, protección de datos y reserva de fuentes. La clase ofrece un mapa general y muestra que las reglas dependen de cada país. Un ejemplo: publicar el nombre de un menor de edad involucrado en un hecho suele estar restringido en muchos lugares. No es asesoría legal; ante un caso real consulta a una persona abogada. Se conecta con Periodismo de investigación y con la parte 36, Propiedad intelectual y derechos.
+La libertad de informar convive con límites: honor, intimidad, secreto, protección de datos y reserva de fuentes. La clase ofrece un mapa general y muestra que las reglas dependen de cada país. Un ejemplo: publicar el nombre de un menor de edad involucrado en un hecho suele estar restringido en muchos lugares. No es asesoría legal; ante un caso real consulta a una persona abogada. Se conecta con Periodismo de investigación y con la parte 37, Propiedad intelectual y derechos.
 
 **Evidencia:** Cuadro con tres límites legales de tu país, la norma aplicable y un caso práctico. · [Abrir la clase →](../classes/11/19/README.md)
 
 ### 20. Redacción: roles y flujo de trabajo
 
-Una nota atraviesa varias manos antes de publicarse. La clase describe roles como reportero, editor de sección, corrector, fotógrafo, jefe de redacción y director, y el flujo desde la idea hasta la publicación y la actualización. Un ejemplo: una nota pasa de reportero a editor, a corrección y a publicación con revisión legal. Cuesta cumplir cierres y coordinar. Se conecta con la parte 21, Editorial tradicional y cargos, y con la parte 24, Software y producción editorial.
+Una nota atraviesa varias manos antes de publicarse. La clase describe roles como reportero, editor de sección, corrector, fotógrafo, jefe de redacción y director, y el flujo desde la idea hasta la publicación y la actualización. Un ejemplo: una nota pasa de reportero a editor, a corrección y a publicación con revisión legal. Cuesta cumplir cierres y coordinar. Se conecta con la parte 21, Editorial tradicional y cargos, y con la parte 25, Software y producción editorial.
 
 **Evidencia:** Diagrama del flujo de una nota con responsables, plazos y puntos de control. · [Abrir la clase →](../classes/11/20/README.md)
 
 ### 21. Periodismo cultural y reseña
 
-El periodismo cultural informa y analiza libros, cine, música y arte. La clase explica la reseña: describir la obra, situarla, valorarla con criterios explícitos y orientar al lector. Un ejemplo: una reseña de un libro que resume sin destripar, explica a quién le servirá y fundamenta la valoración. Cuesta separar el gusto personal del juicio argumentado. Se conecta con Opinión y columna, con la parte 43, Crítica y teoría literaria, y con la parte 40, Marketing del libro y comunidad.
+El periodismo cultural informa y analiza libros, cine, música y arte. La clase explica la reseña: describir la obra, situarla, valorarla con criterios explícitos y orientar al lector. Un ejemplo: una reseña de un libro que resume sin destripar, explica a quién le servirá y fundamenta la valoración. Cuesta separar el gusto personal del juicio argumentado. Se conecta con Opinión y columna, con la parte 44, Crítica y teoría literaria, y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Reseña de 500 palabras con criterios declarados y una cita fiel de la obra. · [Abrir la clase →](../classes/11/21/README.md)
 
@@ -355,7 +355,7 @@ Tras el análisis del bloque, estas clases ampliarían su cobertura. Se registra
 
 | Clase propuesta | Motivo | Iría después de |
 |---|---|---|
-| Periodismo de servicio y de ciencia | Falta una clase sobre cómo informar de salud, ciencia y consumo sin sensacionalismo, lo que enlaza con la parte 28. | Periodismo cultural y reseña |
+| Periodismo de servicio y de ciencia | Falta una clase sobre cómo informar de salud, ciencia y consumo sin sensacionalismo, lo que enlaza con la parte 29. | Periodismo cultural y reseña |
 | Desinformación y verificación de imágenes | La verificación visual y la desinformación coordinada requieren técnicas específicas que la clase general de verificación no cubre. | Verificación de hechos (fact-checking) |
 | Periodismo local y comunitario | Muchos lectores y proyectos editoriales parten de lo local, con otras fuentes, recursos y vínculos con la comunidad. | Perfil |
 
@@ -380,7 +380,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 10 Humor y comedia](10-humor-y-comedia.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [12 Artículos, ensayo y no ficción →](12-articulos-ensayo-y-no-ficcion.md)**
+**[← 10 Humor y comedia](10-humor-y-comedia.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [12 Artículos, ensayo y no ficción →](12-articulos-ensayo-y-no-ficcion.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

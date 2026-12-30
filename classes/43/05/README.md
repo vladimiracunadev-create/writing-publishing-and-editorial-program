@@ -1,367 +1,401 @@
 <div align="center">
 
-# 📗 Clase 43.05 — Estilística y estilometría
+# 📗 Clase 43.05 — Panel de control editorial
 
-**Bloque 43 · Crítica y teoría literaria · clase 5 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 5 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.04](../../43/04/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.06 →](../../43/06/README.md)**
+**[← Clase 43.04](../../43/04/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.06 →](../../43/06/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Narratología viste que el discurso indirecto libre se reconoce porque unas palabras suenan a alguien. Ese «sonar» es materia de estilo. Traes además de Formalismo y estructuralismo la prueba de sustitución: cambiar un rasgo y observar qué se pierde. Ahora vas a describir rasgos de lengua con más detalle y, por primera vez en el bloque, a contarlos.
+Vienes de cuatro clases que te dejaron materia prima: un inventario de fuentes, una tabla de indicadores, un informe de segmento y una ficha crítica. Ahora juntas lo que sirve para el día a día en una sola vista. De las clases de dirección y gerencia editorial traes la idea de que alguien debe responder por cada decisión.
 
-El caso conductor es este. Héctor Arrieta, personaje inventado, edita una antología y ha recibido dos relatos con seudónimo que le parecen de la misma mano: comparten un aire seco, de frases cortas. El reglamento del concurso admite un solo relato por participante. Antes de decir nada quiere saber si su impresión tiene algún apoyo. Lo que descubrirá es que puede describir muy bien la semejanza y que, con dos fragmentos, no puede afirmar la autoría.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Lucía Paredes, su editora ficticia, abre cada lunes un archivo lleno de pestañas. Tiene treinta y dos columnas, colores sin leyenda y tres totales que no coinciden. La semana pasada se dio cuenta de que un título acumulaba devoluciones desde hacía tres meses y nadie lo había visto, porque la columna estaba a la derecha de todo, sin señal alguna.
 
-Estos son los dos comienzos, escritos para esta clase.
-
-> **A.** El tren no vino. Esperé en el andén hasta que apagaron las luces. Nadie avisó. Un hombre barría y no me miraba. Le pregunté por el último servicio y él señaló el reloj, que estaba parado. Me senté. La maleta pesaba menos que por la mañana.
-
-> **B.** La carta no llegó. Aguardé junto al buzón mientras la tarde, que había empezado tibia y casi amable, se iba poniendo de un gris que me recordaba los uniformes del internado. Nadie dijo nada. Volví a entrar cuando ya no se distinguían las rendijas.
-
-Vas a producir `comparacion-estilistica.md`: la comparación de dos fragmentos con cinco rasgos estilísticos medidos y una conclusión con sus límites.
+Vas a producir `panel.md` y una hoja con un **panel de una hoja con ocho indicadores**, sus definiciones, fuente, frecuencia y la decisión que cada uno apoya. Los datos de los ejemplos son ficticios.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Describir rasgos de léxico, sintaxis, figuras y ritmo y relacionarlos con un efecto.
-2. Definir un rasgo de forma que dos personas lo cuenten igual.
-3. Calcular y comparar frecuencias normalizadas y longitudes de frase.
-4. Explicar qué es la estilometría y por qué las palabras funcionales le interesan.
-5. Reconocer los factores que confunden una atribución: género, época, edición, tema, extensión.
-6. Redactar una conclusión proporcionada a la evidencia, sin atribuir autoría donde no se puede.
+1. Elegir indicadores a partir de decisiones, no de la disponibilidad de datos.
+2. Escribir para cada indicador su definición, fórmula, fuente, frecuencia, responsable y umbral.
+3. Separar indicadores que anticipan de los que describen lo ya ocurrido.
+4. Diseñar una vista legible y accesible que muestre alertas sin depender solo del color.
+5. Mantener la trazabilidad entre cada cifra del panel y su archivo de origen.
+6. Reconocer cuándo un panel induce a actuar sobre ruido o a perseguir el indicador en lugar del objetivo.
 
 ## Por qué importa
 
-«Tiene un estilo muy personal», «la prosa es densa», «suena antiguo», «parece escrito por una máquina»: son frases de uso diario en editoriales, talleres y reseñas. A veces aciertan. Rara vez vienen con algo que se pueda comprobar. La estilística enseña a señalar qué produce la impresión; la estilometría, a verificar si una diferencia percibida existe cuando se cuenta.
+Un panel es la forma en que una organización pequeña presta atención. Si muestra lo que importa en el momento en que se puede actuar, una devolución que crece se corrige, una rotura de stock se anticipa y una novedad que no arranca recibe apoyo a tiempo. Si muestra todo, nadie mira nada. Si muestra cifras sin definición, se discute el número en vez de decidir.
 
-Ambas tienen usos reales y riesgos reales. Ayudan a un corrector a respetar la voz de un autor, a un traductor a no alisarla, a un investigador a examinar un texto anónimo. Y mal usadas pueden servir para acusar a alguien de plagio o de no haber escrito lo suyo sobre una base que no lo sostiene.
+El costo de un mal panel no es solo estético. Cada casilla que se actualiza a mano consume tiempo de alguien; cada alerta falsa gasta credibilidad; cada indicador que premia la conducta equivocada la produce. Si al equipo se le mide por unidades entregadas, entregará unidades.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Léxico | Elección y variedad de palabras | Fija registro y mundo |
-| Sintaxis | Longitud y arquitectura de la frase | Gobierna el ritmo y la jerarquía de ideas |
-| Figuras | Desvíos y asociaciones | Producen imágenes y relaciones |
-| Recuento | Frecuencias comparables | Contrasta la impresión |
-| Atribución | Semejanza estadística con textos conocidos | Da indicios, no pruebas concluyentes por sí sola |
-| Límites | Factores de confusión | Evita acusaciones y conclusiones infundadas |
+| Selección | Parte de la decisión y busca el número | Evita medir por medir |
+| Definición | Fórmula, fuente y periodo escritos | Hace comparables las semanas |
+| Umbral | Valor que activa una revisión | Convierte la mirada en acción |
+| Alerta | Señal visible y con texto | Dirige la atención |
+| Frecuencia | Ritmo acorde al cambio del dato | Evita ruido y trabajo inútil |
+| Trazabilidad | Cada cifra se abre hasta su origen | Permite confiar y corregir |
 
 ## La idea, paso a paso
 
-### Qué es el estilo
+### Qué es un panel de control
 
-**Estilo** es el conjunto de elecciones de lengua que caracterizan un texto, un autor, un género o una época. La palabra importante es elecciones. Cuando hay más de una manera de decir algo, la que se usa de forma repetida deja huella. «El tren no vino» y «el convoy no hizo su aparición» refieren el mismo hecho y no son intercambiables.
+Un **panel de control editorial** es una vista que reúne pocos indicadores clave para seguir un negocio y disparar decisiones. No es un informe, que explica y concluye sobre un asunto. No es una base de datos, que guarda todo. Es un tablero de instrumentos: responde de un vistazo «¿hay algo que requiera mi atención ahora?».
 
-La **estilística** estudia esos rasgos y lo que hacen. Tiene raíces en la retórica antigua y en la filología, y en el siglo XX tomó herramientas de la lingüística. Leo Spitzer proponía partir de un detalle llamativo, suponer un principio que lo explicara y volver al texto a comprobarlo con otros detalles. En el ámbito hispánico, Amado Alonso y Dámaso Alonso desarrollaron una estilística muy atenta a la relación entre forma y experiencia. Más tarde, la estilística de base lingüística, como la que presentan Geoffrey Leech y Mick Short para la prosa de ficción, ofreció listas ordenadas de categorías.
+De esa definición salen tres exigencias. Debe ser **pequeño**, porque la atención es limitada. Debe ser **estable**, porque comparar semanas exige que las reglas no cambien a cada rato. Y debe ser **accionable**: cada elemento debería conectar con algo que alguien puede hacer.
 
-Conviene distinguir estilo de calidad. Un rasgo no es bueno ni malo en sí. La frase larga puede ser una cumbre o un atasco, según lo que tenga que sostener.
+Cuando un número no conecta con ninguna acción posible, no pertenece a la vista principal. Puede vivir en un informe de contexto. Las estadísticas de un sector que se publican una vez al año, por ejemplo, no tienen lugar en una pantalla que se mira cada lunes.
 
-### Léxico
+### Empieza por las decisiones
 
-Empieza por las palabras. ¿Son corrientes o raras? ¿Concretas o abstractas? ¿De qué campos vienen? ¿Hay marcas de región, de época, de oficio, de registro? ¿Se repiten o se evita la repetición?
+El error de origen de casi todos los paneles es empezar por los datos disponibles: «tengo unidades, visitas, seguidores, así que los pongo». El orden correcto es al revés. Escribe primero las decisiones que se toman con regularidad y luego pregunta qué número las apoyaría.
 
-En el fragmento A, casi todos los sustantivos nombran cosas que se pueden tocar o ver: tren, andén, luces, hombre, reloj, maleta. Los verbos son de acción simple: esperé, apagaron, barría, pregunté, señaló, me senté. En B hay también concreción (buzón, rendijas), pero aparecen adjetivos de sensación (tibia, amable) y una asociación con la memoria (uniformes del internado). El verbo «aguardé» es de registro algo más cuidado que «esperé».
+En Faro de Tinta son cinco: reimprimir o no, dónde hacer promoción, cuánto entregar a cada canal, qué título revisar por devoluciones y si la caja aguanta el calendario de novedades. De estas salen los indicadores: ventas netas recientes, devolución, días de stock, plazo de reposición, novedades en sus primeros noventa días, ingreso cobrado y pendiente, y cobertura de gastos comprometidos.
 
-Una medida léxica muy citada es la relación entre palabras distintas y palabras totales. Si un texto de cien palabras usa setenta formas diferentes, la razón es 0,70. Sirve para comparar textos de la misma extensión y solo de la misma extensión, porque al crecer un texto las palabras se repiten cada vez más y la razón baja por sí sola. Comparar un cuento con una novela con esta cifra es un error clásico.
+Para cada indicador completa una frase: «Si este número supera tal valor, haré tal cosa». Si no puedes completarla, quítalo. La frase obliga a pensar en el umbral y en la acción antes de dibujar un gráfico.
 
-### Sintaxis
+### Cuántos indicadores
 
-La **sintaxis** es el lugar donde el estilo se hace ritmo. Observa la longitud de las frases y su variación, la proporción de coordinación y subordinación, el orden de los elementos, la puntuación.
+No hay un número mágico. El temario pide ocho como ejercicio, y es una cifra razonable para una editorial pequeña porque cabe en una hoja y obliga a elegir. Si alguien propone añadir el noveno, pregunta cuál de los ocho se quita. Esta regla de canje es la defensa más sencilla contra la acumulación.
 
-Cuenta en A las frases hasta el punto: «El tren no vino» (4 palabras); «Esperé en el andén hasta que apagaron las luces» (9); «Nadie avisó» (2); «Un hombre barría y no me miraba» (7); «Le pregunté por el último servicio y él señaló el reloj, que estaba parado» (14); «Me senté» (2); «La maleta pesaba menos que por la mañana» (8). Son siete frases y 46 palabras: una media de unas 6,6.
+Un conjunto equilibrado combina ámbitos: venta, inventario, devolución, dinero y novedades. Un panel con seis indicadores de ventas y ninguno de dinero cobrado puede mostrar un negocio boyante que no puede pagar la imprenta.
 
-En B: «La carta no llegó» (4); «Aguardé junto al buzón ... uniformes del internado» (27); «Nadie dijo nada» (3); «Volví a entrar cuando ya no se distinguían las rendijas» (10). Cuatro frases y 44 palabras: media de 11.
+### Los ocho candidatos de Faro de Tinta
 
-La media ya muestra una diferencia, y esconde otra cosa: la **dispersión**. A se mueve entre 2 y 14; B, entre 3 y 27. En B hay tres frases cortas y una muy larga. La media de 11 no describe ninguna de las cuatro. Cuando des una media, da también el mínimo, el máximo o la lista completa.
+Una primera propuesta, inventada, con su razón:
 
-La frase larga de B es una subordinación encadenada: «mientras la tarde, que había empezado..., se iba poniendo de un gris que me recordaba...». El sujeto espera su verbo mientras entra un inciso, y eso alarga la espera que el texto narra. Es un efecto argumentable: la sintaxis imita o acompaña la demora.
+1. **Ventas netas de las últimas cuatro semanas** por título: para ver el ritmo actual.
+2. **Variación frente a las cuatro semanas anteriores**, mostrada con los valores absolutos: para detectar cambios.
+3. **Tasa de devolución acumulada** por lanzamiento: para revisar entregas.
+4. **Días de stock** con la referencia de cálculo: para prever roturas.
+5. **Títulos con stock bajo el punto de pedido**: para actuar en reimpresión.
+6. **Venta directa** (web y ferias): la que se conoce con seguridad a lector.
+7. **Dinero cobrado y por cobrar** con fechas: para la caja.
+8. **Avance de novedades en sus primeros 90 días** frente a su plan: para apoyar lanzamientos.
 
-### Figuras
+No son los únicos posibles. Otra editorial, por ejemplo una de libros de texto, pondría en primer lugar los pedidos de establecimientos y el calendario escolar. El panel depende del modelo de negocio.
 
-Las **figuras** son configuraciones que desvían, asocian u ordenan el lenguaje de modo perceptible: la metáfora, la comparación, la metonimia, la anáfora, el polisíndeton, la enumeración, entre muchas. Identificarlas es el comienzo.
+### Ficha de cada indicador
 
-A casi no tiene figuras léxicas. La última frase, «La maleta pesaba menos que por la mañana», es literal en su forma y sin embargo pide una lectura: o le han quitado algo, o quien habla ha perdido el propósito que la hacía pesar. Un efecto figurado puede lograrse sin figura visible. B usa una asociación explícita, el gris de los uniformes, que abre un pasado.
+Cada casilla necesita una ficha que viva junto al panel. Contiene: nombre, pregunta que responde, fórmula, fuente y archivo, periodo, frecuencia de actualización, responsable de cargar, responsable de actuar, umbral, acción prevista y limitaciones.
 
-La ausencia de figuras es un rasgo, y se puede contar como cero. No la interpretes como pobreza.
+Ejemplo de ficha: «Días de stock. ¿Cuánto dura lo que queda? Stock disponible / (ventas netas de las últimas 8 semanas / 56). Fuente: inventario de bodega y planilla de movimientos. Actualización semanal. Umbral: menor que el plazo de reposición más el colchón. Acción: preparar presupuesto de reimpresión. Límite: no sirve en lanzamientos ni en libros estacionales».
 
-### Ritmo y sonido
+Con la ficha, dos personas obtendrán el mismo número. Sin ella, cada una calculará el suyo y discutirán cuál está mal.
 
-En prosa, el ritmo nace sobre todo de la alternancia de longitudes, la posición de las pausas y la repetición de estructuras. En verso, además, de la medida, los acentos y la rima, que en español tienen reglas de cómputo específicas, como la sinalefa. Para oír el ritmo, lee en voz alta y marca dónde respiras.
+### Indicadores que anticipan y que describen
 
-A repite un esquema: sujeto, verbo, poco más. Cuando llega «que estaba parado», el inciso al final cae como un peso. «Me senté», de dos palabras, después de la frase más larga, funciona como rendición.
+Un indicador **rezagado** describe lo que ya pasó: ingresos del mes, resultado del título. Un indicador **adelantado** da una señal antes de que el resultado se consolide: pedidos anticipados, reservas, consultas de librerías, inscripciones a avisos, ritmo de la primera semana. Los adelantados son más inciertos, pero permiten actuar.
 
-### Cómo se define un rasgo para poder contarlo
+Un panel con solo rezagados es un espejo retrovisor. Uno con solo adelantados puede perseguir humo. Combínalos y etiqueta cada uno. Un caso: los pedidos anticipados de una novedad pueden sugerir que la tirada es corta, pero un librero entusiasta que pide cincuenta ejemplares también puede devolver cuarenta.
 
-Contar exige decidir antes. ¿Qué es una palabra: «del» es una o dos? ¿«Me senté» son dos? ¿Qué es una frase cuando hay diálogo, puntos suspensivos o punto y coma? ¿Qué cuenta como adjetivo, incluidos los numerales? ¿Los verbos en perífrasis son uno o dos?
+### Umbrales y alertas
 
-No hay respuestas obligatorias. Lo obligatorio es escribir la tuya y aplicarla igual a todos los textos. Una definición como esta basta para un taller: «Palabra es toda secuencia separada por espacios; frase es la que termina en punto, interrogación o exclamación; adjetivo calificativo es el que atribuye una cualidad, sin contar demostrativos, posesivos ni numerales».
+Un **umbral** es el valor acordado que activa una revisión. No es un juicio de calidad: es una invitación a mirar. Fijarlo requiere conocer la variación normal del indicador. Si las ventas semanales de un título suelen oscilar entre 20 y 35, alertar cuando bajen de 25 producirá alarmas constantes. Lo verás con más precisión en la clase de estadística.
 
-La prueba de una buena definición es que otra persona, con ella delante, obtenga casi el mismo número. Si no lo obtiene, la cifra mide tus decisiones sobre la marcha.
+Los umbrales pueden ser de tres tipos. **Fijos**, como una tasa de devolución por encima del 30 %. **Relativos al plan**, como ventas inferiores al 70 % de lo previsto. **Relativos a la propia historia**, como una caída mayor que la variación habitual. El último evita comparar títulos muy distintos, pero exige una serie suficiente.
 
-### Normalizar
+La alerta debe decir qué pasa y qué hacer. En lugar de una celda roja, escribe «Devolución alta: revisar entregas con la distribuidora antes del viernes». Si usas color, acompáñalo de texto o símbolo: quien no distingue ciertos colores debe entender la alerta. Las pautas de accesibilidad web piden, para contenidos en pantalla, que el color no sea el único medio de transmitir información y fijan mínimos de contraste; aplicar el mismo criterio a una hoja interna es una buena práctica.
 
-Si A tiene 2 adjetivos calificativos en 47 palabras y B tiene 4 en 48, los totales se parecen en base. Pero si comparas un fragmento de 200 palabras con otro de 2.000, el total no dice nada. **Normalizar** es expresar la frecuencia sobre una base común: apariciones divididas por palabras totales, por cien o por mil.
+### La frecuencia correcta
 
-En A, los adjetivos calificativos son «último» y «parado», según cómo trates «parado» en «estaba parado»; decidimos contarlo, porque atribuye un estado al reloj, y contamos «último» como adjetivo, una decisión discutible: da 2 de 46, unos 4,3 por cien. En B contamos «tibia» y «amable»; «gris» funciona como sustantivo y queda fuera. Son 2 de 44, unos 4,5 por cien. Sorpresa: la diferencia que parecía evidente en adjetivación casi desaparece cuando se cuenta con una definición estricta. La impresión de que B está más adjetivado venía de la frase larga y de las asociaciones, no del número de adjetivos.
+No todo se actualiza cada día. El ritmo depende de cuánto cambia el dato y de cuánto tarda en llegar. Las ventas directas pueden actualizarse a diario; las liquidaciones de consignación, cada mes o trimestre; los informes de plataformas, según sus propios plazos, que conviene verificar. Algunas ayudas oficiales advierten que sus cifras estimadas pueden diferir de las finales y que ciertas métricas se cierran semanas después del mes.
 
-Este es el valor de contar: a veces confirma y a veces corrige.
+Anota en el panel la **fecha de corte** de cada dato. Una vista con números de distintas fechas mezcladas parece coherente y no lo es. Si los datos de una librería tienen tres meses, pon «corte: marzo» junto a la cifra.
 
-### De la estilística a la estilometría
+### Diseñar la vista
 
-La **estilometría** aplica métodos cuantitativos al estilo para comparar textos, agruparlos, estudiar su evolución o examinar problemas de autoría. Su idea central es que ciertas regularidades, muchas de ellas poco conscientes, se mantienen en la escritura de una persona.
+La jerarquía visual sigue a la urgencia. Arriba y a la izquierda, lo que exige acción: alertas. Luego, los indicadores de seguimiento. Abajo, el contexto. Usa títulos descriptivos («Días de stock por título») en lugar de abreviaturas internas. Muestra unidades y periodo en el encabezado.
 
-Las favoritas de muchos métodos son las **palabras funcionales**: artículos, preposiciones, conjunciones, pronombres. Aparecen muchísimo, dependen poco del tema y se eligen con poca deliberación. Un autor puede decidir escribir sobre barcos o sobre abogados; es menos probable que controle con qué frecuencia usa «de», «que» o «pero».
+Evita decoraciones que no informan: medidores circulares, fondos degradados, gráficos tridimensionales. Para una tendencia, una línea pequeña y sin ejes adornados puede bastar. Para comparar títulos, barras ordenadas. La clase de visualización ampliará estas decisiones.
 
-El ejemplo clásico es el estudio de Frederick Mosteller y David Wallace, publicado en los años sesenta, sobre los artículos de *The Federalist* cuya autoría se disputaba entre Alexander Hamilton y James Madison. Usaron frecuencias de palabras corrientes y métodos estadísticos, y sus resultados apoyaron la atribución a Madison de los textos disputados. Fíjate en las condiciones que hicieron posible el estudio: pocos candidatos, muchos textos seguros de cada uno, mismo género, misma época, mismo tema general.
+Prueba la vista con alguien que no la haya hecho. Dale un minuto y pregúntale qué haría. Si no sabe, el panel falló aunque los datos estén bien.
 
-Más adelante, John Burrows propuso una medida, conocida como **Delta**, que compara las frecuencias de las palabras más usadas de un texto con las de varios candidatos, ajustadas por su variabilidad. No necesitas calcularla en este curso. Necesitas saber qué entrega: una medida de **distancia** entre textos, relativa a los candidatos incluidos. Si la verdadera autora no está entre ellos, el método igualmente señalará al menos distante. No sabe decir «ninguno» salvo que se diseñe para ello.
+![Secuencia que une cada indicador del panel con una pregunta, un umbral, una señal, una acción y una fecha de revisión](../../../assets/diagramas/clases/43-05-1.svg)
 
-![Comparación entre la estilística, que describe e interpreta rasgos en pasajes, y la estilometría, que cuenta rasgos en textos amplios para compararlos](../../../assets/diagramas/clases/43-05-1.svg)
+La secuencia muestra el camino completo que debería tener cada casilla: comienza en la decisión y termina en una fecha. Sostiene la conclusión de que un indicador sin umbral ni acción es decoración. Deja de valer para los indicadores de contexto, que no disparan acciones pero ayudan a interpretar; conviene ponerlos aparte y declararlos como tales.
 
-La comparación resume la división del trabajo. Sostiene que una persigue explicar efectos en pasajes y la otra detectar regularidades en volúmenes amplios. Deja de valer como separación tajante: la estilística puede apoyarse en recuentos, y la estilometría necesita interpretación humana para elegir textos, rasgos y lectura de los resultados.
+### Trazabilidad: del número al origen
 
-### Contar con ayuda de un programa
+Cada cifra del panel debe poder abrirse. Cuando alguien pregunte «¿de dónde salen los 91 días?», la respuesta es una ruta: vista, cálculo, hoja de datos, archivo original. Una estructura de tres capas lo facilita.
 
-Para textos de más de unas pocas páginas, contar a mano es lento y propenso a errores. Existen herramientas de análisis de texto y de concordancias, y bibliotecas de programación para estilometría. No necesitas ninguna para aprobar esta clase, pero conviene saber qué decisiones toman por ti.
+![Tres capas: la vista resumen con pocos indicadores, el detalle por título y los datos de origen con sus definiciones](../../../assets/diagramas/clases/43-05-2.svg)
 
-La primera es la **tokenización**, es decir, cómo parten el texto en unidades. Unas separan «del» en dos, otras no. Unas cuentan los signos de puntuación como unidades. La segunda es si distinguen mayúsculas: «La» y «la» pueden aparecer como formas distintas. La tercera es la **lematización**, que agrupa «espero», «esperé» y «esperaba» bajo «esperar»; los programas la hacen con errores, sobre todo con formas ambiguas como «fue», que pertenece a «ser» y a «ir».
+La figura muestra que la vista resumen se apoya en el detalle y este en los datos con sus definiciones. La conclusión que sostiene es que se puede ser breve arriba sin perder rigor abajo. Deja de valer si los niveles se copian a mano: cuando el detalle y el resumen se actualizan por separado, divergen. Las fórmulas deben calcular el resumen desde el detalle.
 
-Antes de fiarte de una cifra, toma un párrafo, cuenta a mano y compara. Si hay diferencia, averigua por qué. Guarda junto al resultado el nombre del programa, su versión, las opciones elegidas y el archivo exacto que le diste. Sin eso, ni tú podrás repetir el análisis dentro de seis meses.
+Para construirlo en una hoja de cálculo: una pestaña para datos sin fórmulas, otra para cálculos, otra para el panel y una de documentación. El panel solo lee. Nadie escribe números a mano en él. La clase de hojas de cálculo te dará las herramientas.
 
-Prepara también el texto con cuidado: quita encabezados de página, números, notas del editor y cualquier paratexto, y revisa las palabras partidas por guion al final de línea, que una digitalización suele dejar rotas. Un recuento impecable sobre un archivo sucio es un resultado falso con buena presentación.
+### La rutina semanal
 
-### Rasgos que se perciben y no se cuentan
+Un panel sin reunión o momento de revisión es un archivo más. Define cuándo se mira, quién asiste y qué se hace con las alertas. Una rutina corta y constante vale más que una reunión larga y ocasional.
 
-No todo lo estilístico se deja convertir en número. La ironía, la contención, la manera de administrar lo que se calla o la relación entre una imagen del principio y otra del final son rasgos reales, argumentables y difíciles de tabular. Puedes señalarlos con ejemplos y explicar por qué los consideras característicos.
+![Ciclo de cuatro pasos semanales: actualizar los datos, revisar alertas, decidir acciones y comprobar lo decidido la semana anterior](../../../assets/diagramas/clases/43-05-3.svg)
 
-El riesgo opuesto es creer que solo existe lo que se cuenta. Si un estudio mide longitud de frase y preposiciones porque son fáciles de medir, no ha demostrado que sean lo que distingue a esos textos para quien los lee. Declara siempre que tus rasgos son una selección. Una buena comparación combina ambas cosas: dos o tres medidas que cualquiera pueda reproducir y una o dos observaciones cualitativas, presentadas como tales y ancladas en una cita breve.
+El ciclo recuerda que la última etapa, comprobar, es la que convierte el panel en aprendizaje: sin ella, las acciones se olvidan y las alertas vuelven. Sostiene la idea de que cada decisión queda registrada. Deja de valer si el dato se actualiza más lento que la reunión; en ese caso, revisar semanalmente no aporta y se pasa a un ritmo mensual.
 
-Hay un tercer caso intermedio: rasgos que se pueden contar tras un juicio, como las metáforas. Para contarlas hay que decidir si una expresión lexicalizada, como «perder el hilo», cuenta. Dos analistas discreparán. La salida es la misma de siempre: escribir el criterio, contar, dar los casos dudosos aparte y ver si la conclusión cambia al incluirlos o excluirlos. Si cambia, no es una conclusión firme.
+En Faro de Tinta, la reunión de los lunes dura veinte minutos: cinco para actualizar la fecha de corte y ver cambios, diez para las alertas, cinco para comprobar lo acordado. Las decisiones se anotan en una columna «acción», con nombre y fecha.
 
-### Lo que confunde una comparación
+### Cuando el indicador se vuelve objetivo
 
-Antes de atribuir una diferencia a una persona, hay que preguntar qué más difiere. El **género**: un informe y un cuento de la misma autora pueden parecerse menos que dos cuentos de autores distintos. La **época**: la lengua cambia. El **narrador**: una novelista puede escribir una voz infantil y una académica. El **tema**, que arrastra léxico. La **edición**: correctores, editores y traductores intervienen en la puntuación y a veces en más. La **digitalización**: un texto pasado por reconocimiento óptico con errores altera los recuentos. La **imitación**: un pastiche busca precisamente confundir los rasgos visibles. La **colaboración**: muchos textos tienen más de una mano.
+Si se premia o castiga a alguien por un número, la conducta se orienta hacia él. Si la meta es el número de entregas, las entregas crecen y las devoluciones también. Si la meta es «novedades publicadas», aparecen libros apresurados. Este efecto, conocido en ciencias sociales, significa que cada indicador de desempeño debe ir acompañado de otro que vigile el daño posible: entregas junto con devoluciones, novedades junto con ventas netas a seis meses y errores detectados.
 
-Y la **extensión**. Con muestras de decenas de palabras, como nuestros fragmentos, una sola frase cambia cualquier promedio. No existe un número mágico que valga para todas las lenguas y métodos; la investigación ha discutido mínimos de miles de palabras, que dependen del corpus y de la técnica.
+El panel es un medio, no el fin. Las decisiones editoriales incluyen criterios que no se miden bien: valor cultural, compromiso con una autora, construcción de un catálogo. Deja un espacio para anotarlos junto a la cifra, para que la casilla no decida sola.
 
-![Cuatro cuadrantes que cruzan una diferencia grande o pequeña con una muestra amplia o reducida para calibrar la confianza en la conclusión](../../../assets/diagramas/clases/43-05-3.svg)
+### Actuar sobre ruido
 
-La matriz ayuda a graduar el lenguaje de la conclusión según tamaño de la diferencia y de la muestra. Lo que sostiene es la prudencia proporcional. No vale como cálculo estadístico: «grande» y «amplia» no son aquí cantidades definidas, y un análisis riguroso necesita medir la variabilidad y, si es posible, probar el método con textos de autoría conocida.
+Una semana mala puede ser azar. Si cambias el precio, la promoción y la entrega cada vez que un número baja, nunca sabrás qué funcionó. Antes de reaccionar, pregunta: ¿está fuera de la variación habitual?, ¿se repite?, ¿hay una causa conocida, como un feriado? Una regla útil es actuar de forma reversible ante la primera señal y de forma más firme si persiste.
 
-### Atribución, plagio e inteligencia artificial
+### Comparar contra el plan, no solo contra ayer
 
-Conviene separar tres preguntas que se confunden. La **atribución** pregunta quién escribió un texto. El **plagio** se refiere a apropiarse de texto o ideas ajenas, y se demuestra sobre todo con coincidencias y fuentes, no con parecidos de estilo. La **detección de texto generado** pregunta si lo produjo un programa.
+Un número sin referencia no se puede juzgar. Las referencias habituales son tres: el **periodo anterior**, el **mismo periodo del año anterior** y el **plan**. Cada una responde a una pregunta distinta. La primera dice si algo cambió hace poco; la segunda ayuda a separar la estacionalidad; la tercera dice si el título va como se esperaba cuando se decidió la tirada.
 
-En los tres casos una cifra sin contexto es peligrosa. Los detectores automáticos de texto generado cometen falsos positivos y falsos negativos, y su fiabilidad depende del programa, del idioma, del tipo de texto y del momento; no deben usarse como prueba única contra una persona. Las pericias de autoría en contextos legales tienen requisitos propios que dependen de la jurisdicción, y esta clase no capacita para hacerlas.
+Para que la referencia del plan exista, alguien tuvo que escribirlo. En Faro de Tinta, cada lanzamiento lleva una línea: «esperamos vender tantos ejemplares netos en los primeros noventa días y tantos en el primer año, con tales supuestos». No es una promesa, es una hipótesis que permite aprender. Si el panel solo compara con la semana anterior, un libro que desde el principio va a la mitad de lo previsto puede pasar como estable.
 
-Hay además una cuestión ética con los seudónimos. Que un método permita conjeturar quién está detrás no autoriza a publicarlo. Hay razones legítimas para escribir sin nombre.
+Cuando el plan resulta muy equivocado, no lo borres ni lo reescribas. Guarda la versión original y añade la revisión con su fecha y motivo. Así el panel muestra tanto el desempeño del libro como la calidad de tus previsiones.
 
-### Del número a la lectura
+### Agregar y desagregar sin perder información
 
-Una tabla de frecuencias no es una conclusión. Después de contar hay que volver al texto y preguntar qué hace el rasgo. Que A tenga frases de media 6,6 importa porque el narrador presenta los hechos sin jerarquizarlos: cada uno ocupa su frase, no hay «porque» ni «aunque». El lector tiene que poner las relaciones. Que B subordine mucho en su segunda frase importa porque ahí las relaciones están puestas, y el paisaje se convierte en memoria.
+La vista resumen suma. Sumar esconde. Un total de ventas estable puede ocultar que un título sube y otro cae en la misma cantidad. Por eso, junto a cada total, permite ver su composición: los títulos que más suben, los que más bajan y los que no tienen dato. Las filas «sin dato» merecen estar a la vista. Un título que desaparece de la tabla porque la librería no liquidó parece vender cero y no lo es.
 
-Esta vuelta es lo que distingue una comparación estilística de un ejercicio de aritmética. Y al revés: el recuento evita que la lectura se invente un patrón que solo estaba en una frase recordada.
+Define también la unidad de agregación. ¿Se agrupa por obra, por formato, por ISBN? En una alerta de stock importa el formato físico concreto. En un resumen de ingresos por obra, quizá la agrupación de formatos. Dilo en el encabezado y mantenlo.
+
+### Los plazos de cada fuente en la práctica
+
+Imagina que el lunes reúnes ventas de cuatro vías. La web propia llega hasta el domingo. Las ferias, hasta la última realizada. La distribuidora, hasta el cierre del mes anterior. Una plataforma de autopublicación o de libros digitales entrega cifras con su propio calendario: algunas ventas aparecen en uno o dos días, mientras los ingresos definitivos se conocen al cierre del mes y los pagos aún después. Si sumas todo sin distinguir, el total es una mezcla de fechas.
+
+Dos soluciones son razonables. La primera es presentar cada canal por separado con su corte y no sumar. La segunda, sumar solo hasta la fecha que todas las fuentes cubren, aunque sea más antigua, y mostrar aparte lo reciente como señal provisional. La peor es sumar y callar, porque el panel dará por caída una venta que simplemente no ha llegado.
+
+### Probar el panel con datos imposibles
+
+Antes de usarlo, somételo a pruebas. Pon un stock de cero, una devolución mayor que la entrega, una semana sin ventas y un título nuevo sin historia. Observa qué muestra. Las divisiones por cero deben presentarse como «sin venta registrada», no como error ni como un número enorme. Un título sin historia no debe disparar la alerta de caída. Una devolución mayor que la entrega del periodo debe marcarse como desfase, no como éxito negativo.
+
+Estas pruebas tardan poco y evitan que la primera falla del panel aparezca en la reunión, delante de quienes decidirán si confían en él. Anota cada prueba y su resultado en la pestaña de documentación.
+
+### Cuando el panel contradice lo que se sabe
+
+A veces el número dice una cosa y la librera otra. No resuelvas el conflicto automáticamente en favor del panel. Revisa primero la carga: ¿se importó el archivo correcto?, ¿hubo una fila duplicada?, ¿cambió el nombre del título en la fuente? Si la carga está bien, considera que la persona puede saber algo que el dato no ve, como una entrega que aún no se registra o un pedido anticipado. La respuesta correcta es comprobar, no elegir el que suena más firme.
+
+### Quién es dueño de cada número
+
+Para cada indicador nombra a dos personas, aunque sea la misma en una editorial diminuta: quien lo **carga** y quien **actúa** ante su alerta. Si nadie actúa, la alerta es ruido; si nadie carga, el dato envejece. Cuando la persona que carga está ausente, debe existir una instrucción escrita para que otra lo haga. Un panel que solo entiende quien lo construyó deja de funcionar el día que se va.
+
+Un buen ejercicio de relevo: entrega el panel y las fichas a alguien que no participó y pídele que actualice una semana. Cada duda que aparezca es una línea que falta en la documentación.
+
+### Qué no debería estar en el panel
+
+No toda curiosidad merece una casilla. Seguidores en redes, reseñas sueltas, comentarios o premios pueden ser relevantes para otras conversaciones, pero raramente disparan una decisión semanal. Si se incluyen, deben estar en una zona de contexto claramente separada, sin alerta. Tampoco deben estar cifras que no puedas sostener, como una participación de mercado calculada con supuestos frágiles: en un panel, el número pierde sus advertencias y parece un hecho.
+
+### Riesgos de privacidad y de acceso
+
+Un panel puede contener nombres de clientes, correos o ventas por autor, datos que no todos deben ver. Define quién puede abrirlo y muestra datos agregados cuando no haga falta el detalle. Las cifras de regalías de un autor no deben quedar a la vista de quien no las necesita. El tratamiento de datos personales depende de la ley aplicable y la clase de ética lo trata.
+
+### Versiones del panel y memoria
+
+Guarda una copia del panel en cada revisión, con la fecha en el nombre. No para llenar carpetas, sino para responder preguntas que aparecerán: ¿qué sabíamos cuando decidimos reimprimir?, ¿el dato estaba mal o la decisión fue precipitada? Sin copias, los datos corregidos reescriben el pasado y parece que siempre se supo lo que hoy se sabe.
+
+Una hoja de cambios acompaña esas copias: «se cambió la fórmula de días de stock de doce semanas a ocho», «se agregó el canal de ferias», «la distribuidora cambió el formato del archivo». Quien lea la serie dentro de un año agradecerá saber dónde hay un salto artificial.
+
+### Un panel para una sola persona
+
+Un autor o una microeditorial no necesitan reunión ni jerarquías, pero sí la disciplina de fondo. Basta una hoja con cuatro o cinco casillas, una nota de decisiones al pie y un día fijo del mes. La ventaja de trabajar solo es la rapidez; el riesgo es que nadie cuestione una lectura optimista. Una forma de compensarlo es escribir antes de abrir el panel qué esperas ver, y comparar luego. La diferencia entre lo esperado y lo observado enseña más que el número mismo.
+
+### La caja: el indicador que más se olvida
+
+Una editorial puede vender bien y quedarse sin dinero para la siguiente imprenta, porque cobra tarde y paga antes. Por eso el panel de Faro de Tinta incluye dinero **cobrado** y **por cobrar** con sus fechas previstas, junto a los pagos comprometidos: imprenta, anticipos, regalías y servicios. La pregunta no es cuánto se vendió, sino si lo que entrará en las próximas semanas cubre lo que hay que pagar.
+
+No hace falta una contabilidad completa para ver una tensión. Una tabla con tres columnas, semana, entradas esperadas y salidas comprometidas, y un saldo proyectado, avisa de los meses difíciles. Las entradas esperadas son estimaciones: una liquidación puede retrasarse. Márcalas como tales y no las sumes a lo ya cobrado. Si el saldo proyectado baja de un mínimo acordado, la alerta pide una acción concreta, como mover la fecha de una reimpresión, negociar un plazo o aplazar un gasto. La clase de economía de la industria profundiza en los tiempos del dinero.
+
+### Tres formas de mostrar una tendencia
+
+Para un indicador que importa por su evolución, como las ventas de un título, puedes usar una **mini gráfica** de las últimas doce semanas al lado de la cifra, una **flecha** con el valor anterior escrito o una **tabla** de cuatro periodos. La mini gráfica muestra la forma; la flecha es compacta pero invita a exagerar cambios pequeños; la tabla es la más exacta y la que más ocupa. Elige según la decisión: si lo que importa es si hay caída sostenida, la forma es esencial. Nunca uses una flecha sin decir respecto de qué.
+
+### Mantener y retirar indicadores
+
+Cada cierto tiempo, por ejemplo cada seis meses, revisa el panel: ¿qué alertas nunca se activan?, ¿cuáles se activan siempre?, ¿qué indicador no ha producido ninguna decisión? Retira lo que no sirve. Cambiar un indicador es legítimo, pero registra la fecha del cambio para no comparar series distintas.
 
 ## Ejemplo guiado
 
-### Caso 1: los dos relatos de Héctor
+### Caso: el panel de Faro de Tinta
 
-Héctor elige cinco rasgos y los define antes de contar. Sus resultados sobre los comienzos:
+Datos inventados.
 
-| Rasgo (definición breve) | A | B |
-| --- | --- | --- |
-| Palabras totales (separadas por espacios) | 46 | 44 |
-| Longitud media de frase | 6,6 | 11,0 |
-| Frase más larga | 14 | 27 |
-| Subordinadas introducidas por nexo o relativo, por cien palabras | 2 de 46, 4,3 | 4 de 44, 9,1 |
-| Adjetivos calificativos por cien palabras | 4,3 | 4,5 |
+**Antes.** Treinta y dos columnas, sin fichas, colores sin leyenda.
 
-En A las subordinadas contadas son la que empieza en «hasta que» y la que empieza en «que estaba»; en B, las que introducen «mientras», «que había empezado», «que me recordaba» y «cuando». En su primera pasada Héctor había anotado cinco en B, porque contó dos veces la oración que abre «mientras», partida en dos por un inciso. Al releer corrige la cifra y anota la corrección en su documento: el error muestra que el recuento manual necesita una segunda vuelta.
+**Paso 1: decisiones.** Lucía escribe las cinco decisiones y descarta veintidós columnas que no conectan con ninguna.
 
-Su primer borrador decía:
+**Paso 2: ocho indicadores.** Redacta las fichas.
 
-> «Los dos relatos son claramente de la misma persona: ambos empiezan con una frase de cuatro palabras con "no", usan "Nadie" y tienen un narrador que espera.»
+**Paso 3: umbrales.** Para devolución, revisión si supera el 25 % en los seis primeros meses. Para días de stock, alerta si es menor que 60, porque el plazo de reposición es de 42 días más un colchón.
 
-El segundo:
+**Paso 4: vista.** Una tabla por título, con alertas en texto.
 
-> «Los comienzos comparten un esquema visible: una negación en la primera frase, una espera, una frase con "Nadie". Fuera de eso difieren en la longitud y la arquitectura: A encadena frases breves con poca subordinación; B incluye una frase de 27 palabras con varias subordinadas. La densidad de adjetivos es casi igual. Con muestras de menos de cincuenta palabras estas cifras no permiten afirmar ni descartar una autoría común. El parecido del arranque puede deberse a una misma persona, a una consigna de taller o a una fórmula extendida.»
+| Título (ficticio) | Netas 4 sem. | Días de stock | Devolución | Alerta |
+| --- | --- | --- | --- | --- |
+| Faros del sur | 60 | 180 | 10 % | Sin alerta |
+| Mareas lentas | 30 | 300 | 40 % | Devolución alta: revisar entregas |
+| Cuaderno de boyas | 36 | 54 | 5 % | Stock corto: preparar presupuesto |
 
-Héctor decide no acusar a nadie. Si el reglamento lo permite, puede pedir a la organización que verifique las identidades por sus registros, que es una vía documental y no conjetural.
+**Paso 5: lectura.** Para *Cuaderno de boyas*, 54 días son menos que el umbral de 60. Los 54 salen de 70 ejemplares en stock a 36 ventas en 28 días, es decir 1,29 al día. Con un plazo de reposición de 42 días, queda un margen de unos 12 días para decidir.
 
-### Caso 2: corregir sin borrar la voz
+**Después.** El lunes, la reunión dura veinte minutos y quedan dos acciones con nombre: pedir presupuesto antes del miércoles y llamar a la distribuidora sobre las devoluciones antes del viernes.
 
-Natalia Undurraga, correctora ficticia, recibe un texto de frases muy cortas y repetidas: «Llovió. Llovió toda la tarde. Llovió sobre la ropa». Su primer impulso es unirlas. Antes, mide: en el capítulo, la media es de diecinueve palabras por frase; estos tres segmentos aparecen solo tras la muerte de un personaje. La desviación respecto del propio texto es lo que la vuelve significativa. Deja las frases y anota al autor que, si el efecto es deliberado, funciona porque es raro; una cuarta repetición en otro lugar lo debilitaría.
+**Paso 6: comprobar.** El lunes siguiente se anota que el presupuesto llegó y que la distribuidora atribuye la devolución a una entrega inicial grande. La segunda afirmación queda como «declarada por la distribuidora», sin verificar.
 
-El mejor punto de comparación de un estilo suele ser el propio texto.
+### Una ficha completa, como muestra
 
-![Secuencia de seis pasos para comparar dos fragmentos: pregunta, preparación del texto, definición de rasgos, recuento, normalización e interpretación con límites](../../../assets/diagramas/clases/43-05-2.svg)
+Texto ficticio del panel de Lucía:
 
-El recorrido de la figura es el que siguieron Héctor y Natalia, con diferencias de rigor. Insiste en definir antes de contar y en normalizar antes de comparar. Deja de valer para rasgos que no admiten definición estable, como «ironía» o «musicalidad»: se pueden argumentar con ejemplos, pero contarlos daría una precisión ficticia.
+> **Indicador:** Devolución acumulada del lanzamiento.
+> **Pregunta:** ¿entregamos más de lo que el canal puede vender?
+> **Fórmula:** ejemplares devueltos desde el lanzamiento dividido por entregados desde el lanzamiento.
+> **Fuente:** planilla de movimientos, hoja «devoluciones». **Periodo:** desde el lanzamiento.
+> **Frecuencia:** mensual. **Carga:** Lucía. **Actúa:** quien lleve ventas.
+> **Umbral:** revisar si supera el 25 % dentro de los seis primeros meses.
+> **Acción:** pedir detalle por cliente; ajustar la próxima entrega.
+> **Límite:** provisional los primeros tres meses; no muestra la causa.
 
-### Caso 3: una traducción que alisa
+Fíjate en que el límite forma parte de la ficha. Cuando alguien vea un 10 % a las cinco semanas, sabrá que no es una buena noticia consolidada.
 
-Carlos Ulloa, editor ficticio, coteja un relato traducido con la sensación de que la traducción «suena más elegante» que el original, que él puede leer con esfuerzo. En lugar de discutir impresiones, elige la primera página de ambos y mira dos rasgos que no dependen mucho de la lengua: el número de frases y las repeticiones de una palabra clave.
+### Caso breve: un autor autopublicado
 
-En su caso inventado, el original tiene veintiuna frases y repite seis veces el sustantivo que nombra la casa. La traducción tiene catorce frases y alterna «casa», «hogar», «vivienda» y «domicilio». Las cifras de palabras entre dos lenguas no se comparan sin más, porque cada lengua gasta una cantidad distinta para decir lo mismo. El número de frases y la variación léxica sí dan una pista de que se han unido oraciones y sustituido repeticiones.
-
-La nota a quien tradujo evita el reproche: «En la primera página hay siete frases menos y cuatro nombres para lo que el original llama siempre igual. Si la repetición es un rasgo de la voz, propongo recuperarla. ¿Hubo una razón para variar?». Puede haberla, como una connotación que en castellano no se sostiene. El recuento ha servido para abrir una conversación concreta sobre tres líneas, no para dictaminar la calidad de una traducción.
+Tomás Vidal, ficticio, construye un panel de cuatro casillas: unidades por formato, ingreso estimado, ingreso confirmado y gasto en promoción. Separa estimado de confirmado porque sus plataformas advierten que las cifras pueden cambiar antes del cierre. Cuatro es suficiente: cuando alguien le sugiere añadir seguidores, pregunta qué decisión cambiaría y no encuentra ninguna.
 
 ## Práctica
 
-### Taller: cinco rasgos en dos fragmentos
+### Taller: panel de una hoja
 
-**Materiales.** Dos fragmentos de entre 300 y 500 palabras, del mismo género y de extensión parecida, propios o en dominio público. Un procesador de texto que cuente palabras y una hoja de cálculo. Opcionalmente, un programa de concordancias o estilometría, del que anotarás nombre y versión.
+**Materiales.** Hoja de cálculo y los datos de la clase de indicadores.
 
-**Tiempo.** Dos horas.
+**Tiempo.** 110 minutos.
 
-1. **Pregunta (10 min).** Escribe qué diferencia o semejanza percibes.
-2. **Preparación (10 min).** Anota la edición de cada texto y elimina títulos y notas.
-3. **Definiciones (20 min).** Cinco rasgos, al menos uno léxico, uno sintáctico y uno de figuras o puntuación.
-4. **Predicción (5 min).** Antes de contar, escribe qué esperas de cada rasgo.
-5. **Recuento (35 min).** Cuenta y vuelve a contar el diez por ciento. Si no coincide, revisa la definición.
-6. **Normalización y tabla (15 min).**
-7. **Interpretación (20 min).** Para los dos rasgos más distintos, cita un ejemplo y explica el efecto.
-8. **Límites (5 min).** Enumera los factores de confusión que no controlaste.
+1. **Decisiones (15 min).** Lista las decisiones recurrentes y su frecuencia.
+2. **Indicadores (20 min).** Elige ocho y redacta sus fichas.
+3. **Datos (15 min).** Crea la pestaña de datos con fecha de corte.
+4. **Cálculos (20 min).** Construye las fórmulas sin números escritos a mano.
+5. **Vista (20 min).** Diseña la hoja con alertas en texto.
+6. **Prueba de minuto (10 min).** Pide a otra persona que diga qué haría.
+7. **Rutina (10 min).** Define día, asistentes, duración y registro de acciones.
 
-**Entregables.** `comparacion-estilistica.md` con definiciones, tabla, predicciones y conclusión; `textos-usados.txt` con la procedencia de cada fragmento.
+**Entregables.** Archivo de hoja de cálculo con cuatro pestañas y `panel.md` con las ocho fichas.
 
-### Sobre la predicción
+**Criterio para revisarte.** Antes de cerrar, responde por escrito: ¿qué haría distinto si cada alerta saltara mañana?, ¿qué dato está más atrasado y lo sé mostrar?, ¿podría otra persona actualizar la hoja sin llamarme? Si alguna respuesta es «no sé», vuelve a la ficha correspondiente. El taller no termina cuando la hoja se ve ordenada, sino cuando alguien más puede usarla para decidir.
 
-El paso 4 parece un adorno y no lo es. Comparar lo que esperabas con lo que salió te enseña dónde tu oído acierta y dónde generaliza a partir de una frase llamativa.
+**Si trabajas en equipo.** Repartan los papeles: una persona carga los datos, otra los revisa contra el origen y una tercera actúa como quien decide. Cambien de papel a la semana siguiente. Así cada quien descubre qué información le falta desde su lugar, y las fichas mejoran con preguntas reales en vez de con suposiciones sobre lo que otros necesitan.
 
 ## Ejercicios
 
-### 1. Misma noticia, tres registros
+### 1. Quitar lo que sobra
 
-Escribe en cuarenta palabras cada una: un aviso oficial, un mensaje a un amigo y el comienzo de un cuento sobre el mismo corte de luz. Describe tres elecciones que cambian.
+Toma una lista de quince métricas inventadas, como visitas, seguidores, unidades, devolución, correos enviados. Reduce a ocho con justificación.
 
-**Criterio de aceptación:** las elecciones son léxicas o sintácticas y se citan. **Pista:** mira quién es el sujeto de los verbos en cada versión.
+**Criterio de aceptación:** cada eliminada tiene motivo y cada conservada una decisión. **Pista:** pregunta qué harías si bajara a cero.
 
-### 2. Definición a prueba
+### 2. Ficha completa
 
-Define «frase corta» y pide a otra persona que las cuente en una página.
+Escribe la ficha de «ventas directas» con los once campos.
 
-**Criterio:** ambos obtienen el mismo número o explican la discrepancia y corrigen la definición. **Solución comentada:** los diálogos con guion suelen ser el punto conflictivo.
+**Criterio:** otra persona calcula el mismo número. **Solución comentada:** la fórmula debe decir qué canales incluye, si resta reembolsos y con qué fecha, de compra o de cobro.
 
-### 3. La media engañosa
+### 3. Umbral con variación
 
-Construye dos párrafos con la misma media de longitud y efectos muy distintos.
+Las ventas semanales de un título fueron 22, 31, 27, 35, 24, 29. ¿Pondrías alerta bajo 28?
 
-**Criterio:** muestras las listas de longitudes. **Pista:** 10, 10, 10 y 2, 2, 26.
+**Criterio:** razonas con la variación. **Solución comentada:** no; los valores oscilan entre 22 y 35 y tres de seis quedan por debajo de 28, así que la alerta saltaría por azar. Un umbral inferior a 20 o una media móvil serían más sensatos.
 
-### 4. Palabras funcionales
+### 4. Indicador perverso
 
-Cuenta «que», «de» y «pero» por cien palabras en dos textos tuyos de géneros distintos.
+Describe un indicador de desempeño que empuje a una conducta dañina y su contrapeso.
 
-**Criterio:** tabla normalizada y una frase prudente sobre la diferencia. **Pista:** no atribuyas a tu «estilo» lo que puede deberse al género.
+**Criterio:** el contrapeso mide el daño concreto. **Pista:** piensa en entregas, novedades o seguidores.
 
-### 5. Corregir midiendo
+### 5. Accesibilidad
 
-Toma un párrafo tuyo, identifica un rasgo repetido y reescríbelo reduciéndolo. Compara efectos.
+Convierte una tabla que solo usa rojo y verde en una que se entienda en blanco y negro.
 
-**Criterio:** presentas antes y después con el recuento y dices qué se ha perdido. **Solución comentada:** casi siempre se pierde algo de énfasis o de paralelismo; decidir si compensa es el juicio.
-
-### 6. Dictamen prudente
-
-Alguien te pide confirmar, con dos páginas, que un compañero no escribió su relato. Redacta tu respuesta.
-
-**Criterio:** explica por qué no puedes, qué evidencias de otro tipo serían pertinentes y protege a la persona señalada. **Pista:** borradores, historial de versiones y conversación.
-
-### 7. Informe de estilo para un autor
-
-Elige diez páginas propias o de alguien que te lo haya pedido y redacta un informe de una página con dos rasgos medidos y uno observado.
-
-**Criterio de aceptación:** cada rasgo tiene definición o ejemplo, el informe describe el efecto sin ordenar cambios y termina con dos preguntas al autor. **Pista:** compara unas páginas del mismo texto entre sí antes que con un modelo externo. **Solución comentada:** «en los capítulos de la infancia las frases miden de media la mitad que en los del presente; ¿buscas que se note el cambio de edad?» es mejor nota que «acorta las frases».
+**Criterio:** todas las alertas se leen sin color. **Pista:** añade texto o símbolo y una leyenda.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se cuentan cosas sin pregunta | Fascinación por la cifra | Formula qué diferencia quieres examinar |
-| Totales comparados entre textos desiguales | Falta de normalización | Usa frecuencias sobre la misma base |
-| Razón de variedad léxica entre extensiones distintas | No se sabe que baja al crecer el texto | Compara segmentos del mismo tamaño |
-| «Es de la misma persona» con dos fragmentos | Parecido tomado por prueba | Di qué no se puede concluir |
-| Definiciones que cambian a mitad | No se escribieron antes | Fíjalas y recuenta todo |
-| Media sin dispersión | Resumen excesivo | Añade mínimo, máximo o lista |
-| Rasgo descrito sin efecto | Inventario | Vuelve a una frase y explica qué hace |
+| Decenas de casillas que nadie mira | Se partió de los datos disponibles | Empieza por decisiones y aplica la regla de canje |
+| Dos personas obtienen números distintos | Faltan fichas de definición | Escribe fórmula, fuente y periodo |
+| Alarmas constantes que se ignoran | Umbral dentro de la variación normal | Ajusta con la historia del indicador |
+| Cifras de fechas distintas mezcladas | No hay fecha de corte | Muestra el corte de cada dato |
+| Solo color para las alertas | Diseño sin accesibilidad | Añade texto y símbolo |
+| Se actúa y nunca se revisa | No hay registro de acciones | Columna de acción, responsable y fecha |
 
-El error más grave es convertir un indicio en acusación. Una semejanza estadística o de oído no prueba autoría, plagio ni uso de una herramienta. Cuando hay una persona afectada, la carga de prudencia es máxima y la vía correcta suele ser documental.
-
-El más habitual es atribuir al autor lo que pertenece a la voz narradora. Las frases cortas de A son del narrador de ese relato. La misma persona puede escribir mañana un narrador torrencial.
+El error más grave es el panel que se actualiza con esfuerzo y no cambia ninguna decisión: consume horas y da sensación de control. El segundo es premiar un solo número sin contrapeso, que produce la conducta que no querías. Ambos se revisan preguntando cada trimestre qué decisión cambió gracias al panel.
 
 ## Autoevaluación
 
-**1. ¿Qué es el estilo, en una frase?**
+**1. ¿Por dónde empieza el diseño de un panel?**
 
 <details><summary>Respuesta</summary>
 
-El conjunto de elecciones de lengua recurrentes que caracterizan un texto, un autor, un género o una época.
+Por las decisiones que se toman con regularidad. Luego se busca el indicador que las apoye; no al revés.
 
 </details>
 
-**2. ¿Por qué hay que definir un rasgo antes de contarlo?**
+**2. ¿Qué es un indicador adelantado? Da un ejemplo y su riesgo.**
 
 <details><summary>Respuesta</summary>
 
-Para aplicarlo igual a todos los textos y para que otra persona pueda reproducir el resultado. Sin definición, la cifra refleja decisiones improvisadas.
+Una señal que anticipa un resultado, como los pedidos anticipados. Su riesgo es que sea optimista o ruidosa, por ejemplo un pedido grande que luego se devuelve.
 
 </details>
 
-**3. ¿Por qué interesan las palabras funcionales a la estilometría?**
+**3. ¿Por qué un panel necesita fecha de corte?**
 
 <details><summary>Respuesta</summary>
 
-Son muy frecuentes, dependen poco del tema y se eligen de manera poco deliberada, lo que puede dar regularidades estables.
+Porque sus datos llegan con ritmos distintos y mezclarlos sin fecha crea una imagen falsa de simultaneidad.
 
 </details>
 
-**4. ¿Qué ocurre si el verdadero autor no está entre los candidatos de un método de distancia?**
+**4. ¿Qué debe decir una alerta?**
 
 <details><summary>Respuesta</summary>
 
-El método puede señalar igualmente al menos distante. La cercanía relativa no prueba autoría.
+Qué pasa y qué hacer, con texto además de color, y quién y cuándo revisa.
 
 </details>
 
-**5. Dos textos tienen media de 12 palabras por frase. ¿Tienen el mismo ritmo?**
+**5. ¿Qué es la trazabilidad en un panel?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. La media oculta la dispersión y el orden de las longitudes.
+Poder abrir cada cifra hasta el cálculo, los datos y el archivo original, con sus definiciones.
 
 </details>
 
-**6. Nombra tres factores que pueden confundir una comparación.**
+**6. ¿Cómo evitas actuar sobre ruido?**
 
 <details><summary>Respuesta</summary>
 
-Por ejemplo género, época, tema, intervención editorial o de traducción, errores de digitalización, imitación y extensión insuficiente.
+Comparando con la variación habitual, comprobando persistencia y causas conocidas, y actuando primero de forma reversible.
 
 </details>
 
-**7. ¿Basta un detector automático para afirmar que un texto fue generado por un programa?**
+**7. ¿Cuándo debe retirarse un indicador?**
 
 <details><summary>Respuesta</summary>
 
-No. Esos detectores tienen errores en ambos sentidos y su fiabilidad varía. No deben ser prueba única contra nadie.
-
-</details>
-
-**8. ¿Qué aporta el recuento a la lectura atenta?**
-
-<details><summary>Respuesta</summary>
-
-Contrasta la impresión: confirma, corrige o revela dónde se concentra un rasgo. Después hay que volver al texto para interpretar su efecto.
+Cuando no ha apoyado decisiones, cuando su alerta nunca o siempre salta, o cuando ya no corresponde al modelo de negocio. Se anota la fecha del cambio.
 
 </details>
 
@@ -369,88 +403,82 @@ Contrasta la impresión: confirma, corrige o revela dónde se concentra un rasgo
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Estilo | style | Elecciones de lengua recurrentes que caracterizan un texto o conjunto. |
-| Estilística | stylistics | Estudio descriptivo e interpretativo de los rasgos de estilo. |
-| Estilometría | stylometry | Análisis cuantitativo del estilo para comparar textos. |
-| Palabra funcional | function word | Palabra gramatical muy frecuente, como artículo, preposición o conjunción. |
-| Frecuencia normalizada | normalized frequency | Apariciones expresadas sobre una base común de palabras. |
-| Riqueza léxica (razón tipo-token) | type-token ratio | Formas distintas divididas por palabras totales. |
-| Atribución de autoría | authorship attribution | Estudio sobre quién escribió un texto. |
-| Dispersión | dispersion | Variación de los valores alrededor del promedio. |
-| Registro | register | Variedad de lengua ajustada a la situación. |
-| Subordinación | subordination | Dependencia sintáctica de una oración respecto de otra. |
+| Panel de control | dashboard | Vista con pocos indicadores para seguir un negocio. |
+| Umbral | threshold | Valor que activa una revisión. |
+| Indicador adelantado | leading indicator | Señal previa a un resultado. |
+| Indicador rezagado | lagging indicator | Medida de lo ya ocurrido. |
+| Fecha de corte | cut-off date | Momento hasta el que llegan los datos. |
+| Alerta | alert | Señal de que algo requiere atención. |
+| Ficha de indicador | metric definition | Documento con fórmula, fuente y responsables. |
+| Contrapeso | counter-metric | Indicador que vigila el daño de otro. |
+| Trazabilidad | traceability | Camino de cada cifra hasta su origen. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `comparacion-estilistica.md`: la comparación de dos fragmentos con cinco rasgos medidos y una conclusión con sus límites.
+**Artefacto:** panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya.
 
 Lista de verificación:
 
-- Los textos están identificados con edición o procedencia.
-- Las cinco definiciones preceden al recuento.
-- Las frecuencias están normalizadas cuando las extensiones difieren.
-- Se verificó una muestra del recuento.
-- Dos rasgos tienen ejemplo y efecto.
-- La conclusión no afirma autoría ni causa que los datos no permitan.
+- Ocho indicadores, cada uno con ficha completa.
+- Cada indicador apoya una decisión escrita.
+- Fecha de corte visible.
+- Alertas comprensibles sin color.
+- Ningún número del panel está escrito a mano.
+- Rutina de revisión con registro de acciones.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Método | Cifras sin definición | Definiciones y recuentos reproducibles | Con verificación y correcciones registradas |
-| Interpretación | Solo tabla | Efectos explicados con citas | Distingue rasgos de voz y posibles rasgos de autor |
-| Prudencia | Conclusiones absolutas | Límites enunciados | Indica qué muestra o control haría falta |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Tabla de datos sin decisiones ni definiciones |
+| Suficiente | Ocho indicadores con ficha, decisión y alertas |
+| Sólido | Además, trazabilidad, umbrales razonados, contrapesos y prueba con otra persona |
 
 ## Límites
 
-La clase introduce la estilometría sin enseñar su estadística. Para estudios serios hacen falta corpus amplios, medidas de variabilidad, validación con textos conocidos y, a menudo, colaboración con especialistas. Tampoco cubre la estilística del verso en detalle ni las tradiciones estilísticas de otras lenguas.
+Un panel no reemplaza la conversación ni el criterio. Muestra lo medible y deja fuera buena parte de lo que justifica un libro. No existe un conjunto de indicadores válido para todas las editoriales. Las condiciones de las plataformas y la forma en que calculan sus informes cambian; verifica la vigencia.
 
-Los programas de análisis lematizan y segmentan según sus propias reglas, distintas entre idiomas y versiones. Anota siempre cuál usaste y revisa a mano una muestra.
+Los paneles con datos de clientes o autores requieren control de acceso y respeto de la ley aplicable; nada de esto es asesoría legal. Si usas inteligencia artificial para generar fórmulas o resumir alertas, declara su uso y comprueba cada resultado, porque puede inventar causas. En accesibilidad, cuida contraste, encabezados de tabla y texto en las alertas. Las capturas del panel no deben circular con datos personales.
 
-Sobre privacidad y derechos: no subas textos ajenos inéditos a servicios en línea sin permiso, porque pueden conservarlos según sus condiciones, que hay que verificar en el momento. Sobre inteligencia artificial: un modelo puede dar recuentos erróneos con apariencia exacta; cuenta con herramientas verificables y declara cualquier asistencia.
+### ¿Hace falta un programa especial?
 
-Si presentas resultados en gráficos, acompáñalos de la tabla de valores para quien no pueda verlos.
+No. Una hoja de cálculo bien ordenada basta para este volumen. Las herramientas especializadas ayudan con automatización y permisos, pero no eligen indicadores por ti.
 
-### ¿Contar no traiciona la literatura?
+### ¿Cada cuánto debe revisarse el diseño?
 
-Contar no sustituye la lectura. Es una ayuda para preguntas concretas. Muchas preguntas importantes sobre una obra no se responden con cifras, y conviene decirlo.
+Cuando cambie el negocio, por ejemplo al abrir un canal o al cambiar de distribuidora, y como mínimo una o dos veces al año. Cambiar el diseño cada semana impide aprender de la serie; no cambiarlo nunca lo deja midiendo un negocio que ya no existe.
 
-### ¿Puedo «mejorar» mi estilo persiguiendo cifras?
+### ¿Y si nadie quiere abrirlo?
 
-Las medidas describen, no prescriben. Acortar frases para alcanzar una media puede romper justo los contrastes que daban vida al texto.
+Suele ser señal de que no responde una pregunta que alguien tenga. Pregunta a quien debería usarlo qué decidió la semana pasada y qué dato le faltó. Empieza por ahí, con dos o tres casillas, y crece solo cuando aparezca una necesidad real. Un panel pequeño que se usa vale más que uno completo que se admira.
 
-### ¿Sirven estos métodos entre lenguas distintas?
+### ¿Un panel puede reemplazar el informe anual?
 
-Con muchas reservas. Cada lengua reparte de otra manera la información: el español puede omitir el sujeto y pega pronombres al verbo, de modo que el número de palabras y la frecuencia de pronombres no son comparables directamente con los del inglés o el francés. Puedes comparar un autor consigo mismo dentro de una lengua, o dos traducciones de una obra a la misma lengua, con bastante más seguridad que cifras de idiomas diferentes. Cuando cruces lenguas, di qué medida podría estar reflejando la gramática y no una elección.
+No. El panel mira lo que exige atención ahora; el informe explica un periodo, discute causas y propone. Comparten datos y definiciones, pero responden preguntas distintas.
 
-### ¿Cuánto texto necesito?
+### ¿Qué hago si los datos llegan tarde?
 
-Para describir el efecto de un pasaje, basta el pasaje. Para hablar de los hábitos de una persona, necesitas muestras amplias, variadas en tema y preferiblemente del mismo género. Entre ambos extremos, ajusta el verbo de tu conclusión: «en este fragmento hay» no es lo mismo que «en esta novela predomina» ni que «esta autora suele».
-
-### ¿Qué hago si el recuento contradice mi lectura?
-
-No tires ninguno de los dos. Revisa primero la definición y la suma. Si están bien, pregunta qué otra cosa producía tu impresión: un rasgo que no mediste, una sola frase muy memorable o una expectativa traída de otra lectura. A menudo ese desajuste es el hallazgo más interesante del ejercicio, porque te obliga a explicar por qué un texto se siente de una manera que sus promedios no muestran. Escríbelo en tu conclusión en lugar de elegir la versión que más te convenga.
+Muestra la fecha, usa indicadores propios más recientes como complemento y decide con la prudencia que ese retraso exige.
 
 ## Fuentes
 
-- Geoffrey Leech y Mick Short, *Style in Fiction*. Qué respalda: categorías para describir el estilo de la prosa narrativa (sugerida, no consultada en esta versión).
-- Leo Spitzer, *Lingüística e historia literaria*. Qué respalda: el método de partir de un detalle y comprobar una hipótesis (sugerida, no consultada en esta versión).
-- Dámaso Alonso, *Poesía española: ensayo de métodos y límites estilísticos*. Qué respalda: la estilística hispánica aplicada a la poesía (sugerida, no consultada en esta versión).
-- Frederick Mosteller y David L. Wallace, *Inference and Disputed Authorship: The Federalist*, 1964. Qué respalda: la atribución mediante frecuencias de palabras corrientes (sugerida, no consultada en esta versión).
-- John Burrows, «"Delta": a Measure of Stylistic Difference and a Guide to Likely Authorship», *Literary and Linguistic Computing*, 2002. Qué respalda: la medida de distancia estilística (sugerida, no consultada en esta versión).
-- Real Academia Española y ASALE, *Nueva gramática de la lengua española*. Qué respalda: criterios para clasificar categorías y oraciones (sugerida, no consultada en esta versión).
+- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2, criterios sobre uso del color y contraste (oficial, consultada el 2026-12-26).
+- Amazon KDP, ayuda sobre KDP Reports: plazos de actualización distintos por informe y cifras estimadas que pueden cambiar; verificar vigencia (oficial, consultada el 2026-12-26).
+- Google Play Books Partner Center, ayuda sobre informes: plazos y definiciones de informes de ventas e ingresos (oficial, consultada el 2026-12-26).
+- Edward Tufte, The Visual Display of Quantitative Information: principios de presentación clara de datos (sugerida, no consultada en esta versión).
+- Literatura de gestión sobre indicadores de desempeño y sus efectos no deseados: antecedente del problema de convertir un indicador en objetivo (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase continúa Narratología, donde una voz se reconocía por sus palabras, y retoma lo trabajado en Estilo: sintaxis, léxico y música de la prosa. El recuento reaparece con más volumen en Lingüística de corpus, y la prudencia con las cifras se apoya en Estadística básica para decisiones editoriales.
+Se apoya en Indicadores de ventas y rotación y en Fuentes de datos editoriales, y sirve a Dirección y gerencia editorial. La mejora de su lectura continúa en Visualización de datos editoriales y sus fórmulas en Hojas de cálculo para editores.
 
-El siguiente paso es Hermenéutica y recepción. Hasta aquí el texto ha sido el protagonista: se segmenta, se focaliza, se cuenta. Pero la frase sobre la maleta que pesaba menos no significa nada sin alguien que se pregunte por qué. Ahora mirarás a ese alguien: cómo comprende, qué trae consigo y por qué lectores de épocas distintas encuentran cosas distintas en las mismas cifras de palabras.
+La siguiente clase, Analítica de plataformas de autopublicación, examina los informes que entregan esas plataformas: qué definen, qué demoran y qué no muestran. Muchos de esos datos alimentan un panel, así que conviene entenderlos antes de confiar en ellos.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.04](../../43/04/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.06 →](../../43/06/README.md)**
+**[← Clase 43.04](../../43/04/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.06 →](../../43/06/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

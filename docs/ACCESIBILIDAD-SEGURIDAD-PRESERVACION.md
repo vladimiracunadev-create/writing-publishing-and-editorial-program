@@ -73,15 +73,15 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Partes: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md), [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md).
+Partes: [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md), [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) y [Parte 33 · IA aplicada al ecosistema editorial](../partes/33-ia-aplicada-al-ecosistema-editorial.md).
 
-- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
-- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
-- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
-- [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
-- [32.12 · Voz sintética](../classes/32/12/README.md)
-- [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
-- [32.24 · Seguridad y confidencialidad de manuscritos](../classes/32/24/README.md)
+- [25.28 · Copias de seguridad y gestión de archivos](../classes/25/28/README.md)
+- [27.12 · Estructura semántica y orden de lectura](../classes/27/12/README.md)
+- [27.15 · Metadatos de accesibilidad](../classes/27/15/README.md)
+- [31.17 · Preservación digital: formatos, migración y OAIS](../classes/31/17/README.md)
+- [33.12 · Voz sintética](../classes/33/12/README.md)
+- [33.16 · Copyright, procedencia y privacidad](../classes/33/16/README.md)
+- [33.24 · Seguridad y confidencialidad de manuscritos](../classes/33/24/README.md)
 
 ## 👥 Roles relacionados
 

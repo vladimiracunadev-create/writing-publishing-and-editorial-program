@@ -50,7 +50,7 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 - Muestra de 30 páginas o primeros capítulos, con carta de presentación y sinopsis para agentes o editoriales.
 - Cuentos o relatos publicados en revistas, antologías o plataformas.
 - Registro de rechazos, respuestas y aprendizajes asociados.
-- Portafolio profesional del escritor (ver clase [49.04](../classes/49/04/README.md)).
+- Portafolio profesional del escritor (ver clase [50.04](../classes/50/04/README.md)).
 - Documentación de fuentes cuando la novela requiere investigación.
 
 ## 🧩 Competencias y herramientas
@@ -128,18 +128,18 @@ Existen variantes con exigencias distintas. En el circuito de editoriales grande
 
 - **Modalidades:** trabajo autónomo, a menudo remoto y por proyecto; ritmo definido por contratos de entrega y por la propia disciplina.
 - **Remuneración:** regalías sobre ventas (porcentaje del precio de venta o del ingreso neto), anticipos a cuenta de regalías, premios, becas y fondos concursables, pagos por talleres y charlas, derechos subsidiarios (traducción, audio, adaptación).
-- **Contratación:** contrato de edición con cláusulas de cesión, plazo, territorio, reversión y liquidación; revisión de cada cláusula antes de firmar (ver clases [22.06](../classes/22/06/README.md) y [36.06](../classes/36/06/README.md)).
+- **Contratación:** contrato de edición con cláusulas de cesión, plazo, territorio, reversión y liquidación; revisión de cada cláusula antes de firmar (ver clases [22.06](../classes/22/06/README.md) y [37.06](../classes/37/06/README.md)).
 - **Fiscalidad:** la forma de emitir boletas u honorarios depende del país; conviene asesoría contable.
 - **No hay garantía de ingreso:** la mayoría de las obras no sostiene por sí sola una vida profesional.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Enviar manuscritos sin terminar o sin revisar; no respetar las bases de la convocatoria.
-- Confundir influencia con plagio: ver [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md) y [02.15 · Ética básica: autoría, citas y plagio](../classes/02/15/README.md).
-- Retratar a personas reales reconocibles sin cautela; riesgo de difamación o de afectar la privacidad ([36.20](../classes/36/20/README.md)).
-- Representar culturas, identidades o comunidades sin documentación ni lectura sensible ([48.04](../classes/48/04/README.md)).
+- Confundir influencia con plagio: ver [37.14 · Plagio, apropiación e inspiración](../classes/37/14/README.md) y [02.15 · Ética básica: autoría, citas y plagio](../classes/02/15/README.md).
+- Retratar a personas reales reconocibles sin cautela; riesgo de difamación o de afectar la privacidad ([37.20](../classes/37/20/README.md)).
+- Representar culturas, identidades o comunidades sin documentación ni lectura sensible ([49.04](../classes/49/04/README.md)).
 - Firmar contratos sin entender cesión de derechos, exclusividad ni opciones sobre obras futuras.
-- Uso de IA sin transparencia o con material de procedencia dudosa ([48.08](../classes/48/08/README.md)).
+- Uso de IA sin transparencia o con material de procedencia dudosa ([49.08](../classes/49/08/README.md)).
 - Pagar a servicios que prometen "publicación garantizada" sin evaluar su modelo.
 - Descuidar la salud y la sostenibilidad del trabajo creativo ([22.19](../classes/22/19/README.md)).
 

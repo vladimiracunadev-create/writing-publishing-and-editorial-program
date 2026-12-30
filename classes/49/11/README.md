@@ -1,416 +1,375 @@
 <div align="center">
 
-# 📗 Clase 49.11 — Auditoría de proyecto editorial
+# 📗 Clase 49.11 — Bibliodiversidad y pluralidad editorial
 
-**Bloque 49 · Evaluación, portafolio y simuladores · clase 11 de 12**
+**Bloque 49 · Ética, sostenibilidad y responsabilidad editorial · clase 11 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 49.10](../../49/10/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.12 →](../../49/12/README.md)**
+**[← Clase 49.10](../../49/10/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.12 →](../../49/12/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+
 ## Antes de empezar
 
-Has construido rúbricas, llevado un registro de errores y simulado situaciones. La auditoría junta esas herramientas en una revisión ordenada de un proyecto completo, sea propio o ajeno. Ya no preguntas solo si un texto es bueno, sino si el proyecto cumplió lo que debía: calidad, proceso, plazos, costos, metadatos, derechos, accesibilidad y acuerdos.
+En Condiciones laborales en la cadena editorial miraste cómo las condiciones de trabajo sostienen o expulsan a las personas que hacen libros. Ahora se mira el conjunto: cuántas editoriales, qué voces, qué temas y en qué lenguas llegan a estar disponibles. De Panorama de la industria editorial traes la diferencia entre grupos grandes, editoriales independientes, distribuidores, cadenas y plataformas. De Representación, diversidad e inclusión, la auditoría de un catálogo con criterios declarados.
 
-Trae además la costumbre de anotar la fecha y la versión de cada archivo que revisas, porque en una auditoría casi toda discusión empieza por saber de qué versión se está hablando.
+El caso conductor es inventado. Natalia Salazar trabaja en una librería de barrio. Un proveedor le propone rellenar el escaparate de la entrada con los veinte títulos más vendidos, con descuento. Su compañero Tomás dice que la librería «ya no tiene identidad». Natalia quiere saber cuánto de su escaparate actual procede de unos pocos grupos editoriales, qué pasaría con la propuesta y qué puede concluir sin exagerar.
 
-El caso conductor es inventado. Editorial Peumo publicó hace un año «Oficios del puerto», un libro ilustrado de crónicas. Vendió por debajo de lo esperado, hubo reclamos por erratas en los pies de foto y el ilustrador sostiene que no autorizó que sus dibujos se usaran en la publicidad. La dirección pide «ver qué pasó». Si vas a buscar culpables, encontrarás uno. Si vas a auditar, encontrarás por qué el proceso lo permitió.
-
-Vas a producir `informe-auditoria.md`, con hallazgos, riesgos y acciones priorizadas.
+Vas a producir `analisis-variedad.md`: un análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes. La clave es la última palabra: prudentes. Una muestra de una tienda no dice cómo es el mercado.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Definir el alcance y los criterios de una auditoría antes de mirar el proyecto.
-2. Reunir evidencia suficiente y pertinente sin alterar lo que revisas.
-3. Revisar las áreas de calidad, proceso, plazos, costos, metadatos, derechos, accesibilidad y acuerdos.
-4. Redactar hallazgos con criterio, evidencia, impacto y recomendación.
-5. Separar lo urgente de lo deseable y priorizar con razones.
-6. Comunicar resultados de forma constructiva y dar seguimiento.
+1. Explicar qué significa bibliodiversidad y en qué dimensiones se puede observar.
+2. Distinguir concentración de mercado, concentración de visibilidad y variedad de títulos.
+3. Describir cómo los algoritmos, los descuentos y los canales influyen en lo que se ve.
+4. Tomar y clasificar una muestra con criterios declarados.
+5. Calcular participaciones simples e índices de concentración, e interpretarlos con límites.
+6. Argumentar ventajas y riesgos de la concentración sin tratarla como mala por definición.
+7. Proponer medidas en una editorial, librería o biblioteca y saber cómo comprobarlas.
 
 ## Por qué importa
 
-Los proyectos editoriales dejan problemas que nadie mira porque el libro ya salió. Los datos quedan mal en catálogos, los permisos sin documentar, las liquidaciones sin cuadrar y los mismos errores regresan en el siguiente título. Auditar es detener el piloto automático.
+Un lector solo elige entre lo que encuentra. Si los escaparates, las recomendaciones y las listas repiten los mismos sellos, las mismas lenguas y los mismos temas, muchas obras existirán sin que casi nadie las vea. Una sociedad que solo lee lo que ya se vende se pierde conversaciones, formas y lugares.
 
-Además, la auditoría obliga a distinguir lo que sabes de lo que supones. «El libro vendió poco porque la portada era mala» es una hipótesis; «la ficha de dos tiendas tenía una categoría distinta de la aprobada» es un hallazgo comprobable.
+También hay razones económicas y culturales. Las editoriales pequeñas a menudo arriesgan con autores nuevos, traducciones de lenguas poco frecuentes y temas locales. Si no logran visibilidad, desaparecen, y con ellas esa prueba de lo nuevo. A la vez, la concentración no es mala en todo: un grupo grande puede invertir en ediciones costosas, distribuir a lugares lejanos y sostener autores. La tarea es medir antes de opinar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Alcance | Delimita qué se revisa y qué no | Evita conclusiones sobre lo no visto |
-| Criterios | Referencias fijadas antes | Sin ellos solo hay opiniones |
-| Evidencia | Documentos y observaciones | Permite verificar y discutir |
-| Hallazgo | Diferencia documentada | Da base para actuar |
-| Prioridad | Impacto y esfuerzo | Ordena recursos limitados |
+| Bibliodiversidad | Variedad de títulos, voces, lenguas y editoriales | Es el objeto que se quiere cuidar |
+| Concentración | Pocos actores con mucha participación | Puede reducir o no la variedad |
+| Visibilidad | Lo que se muestra y recomienda | Decide qué se encuentra |
+| Algoritmos | Ordenan según señales pasadas | Pueden reforzar lo ya popular |
+| Políticas públicas | Precio, ayudas, compras y bibliotecas | Cambian las condiciones |
+| Medición | Muestra, categorías y cálculo | Evita opiniones disfrazadas de datos |
 
 ## La idea, paso a paso
 
-### Qué es auditar
+### Qué es la bibliodiversidad
 
-**Auditar** es comparar, de forma ordenada y documentada, lo que ocurrió o existe con lo que debía ocurrir o existir, según criterios acordados, para informar una decisión. No es opinar sobre el gusto, ni rehacer el proyecto, ni investigar culpas. Puede hacerse sobre un libro ya publicado, un proyecto en curso o un proceso, como la recepción de manuscritos.
+La **bibliodiversidad** se refiere a la variedad de lo que se publica y está disponible: títulos, voces, temas, géneros, lenguas, formatos, tamaños de tirada y editoriales. La palabra toma la analogía de la biodiversidad y la emplean organizaciones de editores independientes, como la Alianza Internacional de Editores Independientes. No tiene una única definición técnica, así que conviene decir cuál usas.
 
-Existe una norma internacional con directrices para auditar sistemas de gestión, ISO 19011, que sirve de referencia para organizar programas de auditoría. Aquí no seguirás esa norma al pie de la letra ni podrás decir que certificas algo según ella: usas sus ideas generales de planificar, recoger evidencia, contrastar y reportar para un proyecto editorial. La edición vigente de la norma debe verificarse antes de citarla.
+La analogía ayuda y tiene límites. En un ecosistema, muchas especies permiten adaptarse. En el libro, muchas voces permiten conversaciones distintas. Pero los libros no se reproducen como organismos y la variedad no garantiza por sí sola calidad ni lectura. Más títulos no es necesariamente más variedad: cien novelas con la misma fórmula y el mismo origen suman títulos y poca diferencia.
 
-### Tres momentos para auditar
+![Cuatro capas anidadas de variedad: títulos, voces y temas, lenguas y formatos, y editoriales y canales que los sostienen](../../../assets/diagramas/clases/49-11-1.svg)
 
-Puedes auditar **antes** de una decisión, como comprobar que un libro está listo para imprenta; **durante** un proyecto, para detectar riesgos mientras aún hay margen; y **después**, para aprender de lo ocurrido. El momento cambia lo que se busca y el tono del informe. La revisión previa es corta y termina en sí o no con condiciones. La intermedia señala riesgos y fechas. La posterior reconstruye y propone cambios para el próximo libro.
+Las capas muestran que la variedad se observa a distintos niveles. Lo que sostiene la figura es que un recuento de títulos, la capa interior, no revela qué voces o editoriales sostienen esos títulos. Deja de valer si se piensa que la capa exterior determina las interiores: una sola editorial puede publicar muy variado y muchas pueden publicar lo mismo.
 
-Decir cuál es al principio evita malentendidos: un equipo que espera aprendizaje no debe recibir un veredicto, y una dirección que necesita saber si puede imprimir mañana no quiere un ensayo sobre el proceso. Si el encargo mezcla dos momentos, sepáralos en apartados distintos.
+### Dimensiones que conviene separar
 
-### Independencia y honestidad
+Cuando alguien pide «más variedad», suele mezclar cosas que se miden de forma distinta. Separarlas evita discusiones en las que dos personas tienen razón sobre cosas diferentes.
 
-Lo ideal es que audite alguien que no hizo el trabajo. Cuando auditas tu propio proyecto, el riesgo es evidente: tiendes a justificar. Puedes hacerlo igual, con contrapesos: esperar un tiempo, escribir los criterios antes de releer, pedir a otra persona que revise una muestra y declarar tu relación con el proyecto en el informe.
+La **variedad de títulos** cuenta obras distintas. La **variedad de voces** mira quiénes escriben, traducen e ilustran y desde dónde. La **variedad temática** mira de qué se habla. La **variedad de formas** incluye géneros y formatos: poesía, ensayo, cómic, álbum, audiolibro, libro en lectura fácil. La **variedad lingüística** mira en qué lenguas se publica y qué lenguas se traducen. La **variedad de actores** mira quién publica, distribuye y vende. Y la **variedad de acceso** mira si los libros llegan a distintos bolsillos y lugares, y si hay ediciones accesibles.
 
-Otras condiciones de buen trabajo: integridad (no esconder lo incómodo), presentación equilibrada (también lo que funcionó), confidencialidad y apoyo en evidencia. Si hay un conflicto de interés, por ejemplo, si el hallazgo afecta tu contrato, decláralo y pide que otra persona revise ese punto.
+Una política puede mejorar una y empeorar otra. Una traducción abundante desde una sola lengua aumenta títulos y voces extranjeras, pero no variedad lingüística. Un sello pequeño que publica poesía de autoras locales aporta variedad de formas y voces, pero quizá no de temas. Decir cuál persigues obliga a saber qué estás dispuesto a sacrificar.
 
-### Alcance, criterios y público
+**Contraejemplo.** Una librería anuncia que «cuida la bibliodiversidad» porque tiene 3.000 referencias. Casi todas son novelas traducidas de la misma lengua y de tres grupos. La cifra de referencias es cierta y la conclusión no se sigue.
 
-Antes de mirar nada, escribe tres cosas.
+### Oferta disponible y oferta que se lee
 
-**Alcance:** qué proyecto, qué periodo y qué áreas. Fuera del alcance, se dice. «No se revisó la contabilidad general de la editorial».
+Que algo exista no significa que se lea. La variedad en catálogo (lo que se puede pedir), la variedad expuesta (lo que está en la mesa) y la variedad consumida (lo que se compra o presta) pueden ser muy distintas. Una biblioteca puede tener miles de libros en lenguas poco habladas que nadie pide porque no sabe que existen o porque no tiene mediación. Ahí el problema no es la compra sino el puente.
 
-**Criterios:** de dónde salen las expectativas: el contrato, la hoja de estilo, el cronograma aprobado, el presupuesto, los requisitos del canal, las pautas de accesibilidad, las leyes aplicables (con asesoría), las políticas internas. Un criterio que no existía en el momento del proyecto puede servir para recomendar, pero no para juzgar que se incumplió.
+Por eso un análisis honrado dice cuál de las tres variedades observó. Si solo tiene el catálogo, no puede afirmar nada sobre lectura. Si tiene ventas de una tienda, nada sobre préstamos.
 
-**Público y uso:** quién leerá el informe y qué decidirá. Cambia el nivel de detalle y el tono.
+### Concentración no es un juicio
 
-### Evidencia
+La **concentración** es la medida en que unos pocos actores reúnen una gran parte de un mercado o de un espacio. Puede medirse en ventas, en títulos, en ejemplares o en espacio de escaparate. Cada medida responde a una pregunta distinta. Un grupo puede tener muchos sellos con nombres diferentes; si no lo sabes, contarás pluralidad donde hay propiedad común. Averigua quién es dueño de cada sello y con fecha, porque las fusiones cambian el mapa.
 
-Es lo que sostiene un hallazgo: un documento, un archivo, una captura fechada, un registro, una respuesta escrita, una observación directa. Vale más la evidencia que se puede volver a mirar.
+La concentración tiene efectos posibles en direcciones contrarias. Puede reducir competencia por originales, homogeneizar catálogos, presionar a librerías con condiciones y expulsar a pequeños. Puede financiar riesgos que un pequeño no asume, mejorar la distribución y sostener autores. Que un efecto domine es una cuestión empírica que requiere datos, no una conclusión automática.
 
-Tres cuidados. **No alteres** lo revisado: trabaja sobre copias. **Registra el origen**: qué archivo, qué versión, qué fecha. **Contrasta** cuando algo importe: un recuerdo se confirma con un documento.
+**Ejemplo.** Un grupo compra tres sellos literarios y mantiene sus equipos; los catálogos siguen diferentes dos años. **Contraejemplo.** El mismo grupo une equipos y cancela las líneas de poesía y traducción de lenguas poco vendidas. Dos casos con la misma concentración y distinta variedad.
 
-Las **entrevistas** aportan contexto y las preguntas se hacen para entender, no para acusar: «¿cómo se decidía el precio?», no «¿por qué lo hiciste mal?». Lo que alguien dice es evidencia de lo que dice, no prueba de lo que ocurrió.
+### Cómo se produce la concentración
 
-Cuando no puedes revisar todo, usa una **muestra**: por ejemplo, veinte pies de foto de sesenta. Di cómo la elegiste (al azar, las primeras, las que tenían reclamos) y no conviertas el resultado en una cifra sobre el total sin prudencia. Una muestra de casos problemáticos no representa el libro.
+La concentración no aparece solo por compras de empresas. También surge de **economías de escala**: quien imprime, distribuye y promueve mucho paga menos por unidad y puede negociar mejores condiciones. De los **costos fijos** de los canales: llegar a todas las librerías exige una red que no todos tienen. De los **efectos de red** en plataformas: quien tiene más reseñas y ventas aparece más y gana más. Y de la incertidumbre: cuando no se sabe qué funcionará, los actores grandes pueden probar muchos libros y vivir de unos pocos éxitos, mientras un pequeño depende de cada uno.
 
-### Las ocho áreas
+Conocer las causas ayuda a diseñar medidas. Si el problema es la distribución, una alianza entre pequeños que comparta almacén puede servir más que una campaña. Si es la visibilidad en línea, mejores metadatos y una comunidad de lectores. Si son las condiciones de la librería, descuentos y plazos negociados en conjunto. Una sola receta para causas distintas suele fallar.
 
-**Calidad del texto.** Muestra de páginas, coherencia con la hoja de estilo, erratas, pies, índices, portada y contraportada. Criterio: la hoja de estilo y las marcas de la última prueba.
+**Ejemplo.** Cinco editoriales pequeñas crean un catálogo común para bibliotecas. Reducen costos de envío y presentan una selección más amplia que ninguna por separado. **Límite.** Si todas publican la misma clase de libros, aumentan la escala sin aumentar la variedad.
 
-**Proceso.** Etapas realizadas, quién aprobó qué, si los cambios quedaron registrados, si hubo control de versiones. Criterio: el flujo acordado.
+### Visibilidad: dónde se decide lo que se encuentra
 
-**Plazos.** Fechas previstas frente a reales, causas de desviaciones, si se avisó a los afectados. Criterio: cronograma.
+Aunque se publique mucho, lo que se ve es poco. La visibilidad depende de mesas y escaparates, portadas de tiendas en línea, listas de más vendidos, reseñas, premios, redes y bibliotecas. Muchas posiciones preferentes se negocian con descuentos, cofinanciación o acuerdos de promoción; la editorial pequeña a veces no puede pagarlas. Pregunta en tu contexto qué se paga y qué se elige.
 
-**Costos.** Presupuestado frente a gastado, partidas omitidas, costo por ejemplar y punto de equilibrio frente a ventas. Criterio: presupuesto aprobado y facturas. Las cifras pueden ser confidenciales: cuida quién las ve.
+Las **listas de más vendidos** son útiles y engañosas. Reflejan ventas en ciertos canales y periodos. Si además el escaparate muestra la lista, la lista se alimenta a sí misma: se ve más lo que vende, vende más lo que se ve.
 
-**Metadatos.** Ficha interna frente a lo que muestran las tiendas, catálogos y la página legal: título, autor, fecha, ISBN, categoría, sinopsis, precio. Criterio: la ficha aprobada.
+### Descuentos, devoluciones y acuerdos de promoción
 
-**Derechos.** Contratos, permisos de imágenes y textos, alcance, vigencia, créditos. Criterio: matriz de derechos y contratos. La valoración jurídica corresponde a asesoría.
+El descuento que un grupo puede ofrecer a una cadena condiciona qué se muestra. Si el margen de la librería es mayor en los libros del grupo grande, el escaparate tenderá a ellos, incluso sin ninguna intención de excluir. Las condiciones de **devolución** también cuentan: un libro que se puede devolver reduce el riesgo de probar; uno que no, empuja a pedir lo seguro. Algunas posiciones destacadas son pagadas, y si el lector no lo sabe, cree que son una recomendación. Aquí hay un deber de transparencia: informar cuando un espacio es publicidad.
 
-**Accesibilidad.** Archivo digital probado, texto alternativo, orden de lectura, navegación, contraste, metadatos de accesibilidad. Criterio: las pautas que se adoptaron; para EPUB, la recomendación EPUB Accessibility del W3C.
+La editorial pequeña que no puede pagar esos acuerdos necesita otras vías: relaciones directas con librerías, clubes de lectura, ferias, mediadores, autores que presentan en su comunidad. Todas cuestan tiempo, que también es un recurso desigual.
 
-**Cumplimiento de acuerdos.** Lo prometido a autor, colaboradores, distribuidor, financiadores: fechas de pago, liquidaciones, ejemplares, créditos.
+### Algoritmos y recomendaciones
 
-No todas pesan igual en cada proyecto. Un libro ilustrado exige mirar más derechos e imagen; un manual técnico, exactitud.
+Un **algoritmo de recomendación** ordena y sugiere a partir de señales: compras, clics, reseñas, similitud. No conocemos en detalle el funcionamiento de cada plataforma y cambia. En general, un sistema que premia lo que ya tiene señales puede reforzar lo popular y dejar sin oportunidad a lo nuevo. Algunos incluyen mecanismos para descubrir, otros permiten que el pago mejore la posición. No afirmes cómo funciona uno concreto sin una fuente que hayas revisado.
 
-### El recorrido completo
+Para una editorial, las consecuencias son prácticas: metadatos precisos, categorías honradas y descripciones claras mejoran la posibilidad de ser encontrado; no garantizan nada. Los metadatos que viste en clases anteriores son, también, una herramienta de variedad.
 
-![Secuencia de cinco fases de una auditoría editorial: acordar alcance, reunir evidencia, contrastar con criterios, redactar hallazgos y dar seguimiento](../../../assets/diagramas/clases/49-11-1.svg)
+### Los lectores también deciden
 
-La secuencia muestra que acordar el alcance es la primera fase y el seguimiento la última, y que la redacción de hallazgos está casi al final. Lo que se ve es que antes de escribir un juicio hay dos fases dedicadas a saber qué se compara con qué. Sostiene que la calidad de un informe se decide en su planificación. Deja de valer si se entiende como que no puede volverse atrás: cuando la evidencia revela algo que el alcance no preveía, se amplía por acuerdo explícito y se anota, no en silencio.
+Las preferencias existen y deben respetarse. Alguien que compra el libro que ha visto en todas partes no es víctima de nada por hacerlo. La pregunta es si tuvo la oportunidad de encontrar otros. La ética de la variedad no pide dirigir los gustos, sino ofrecer puertas: mesas de descubrimiento, recomendaciones con nombre, mediación en bibliotecas, fragmentos para probar, precios que permitan arriesgar.
 
-### El plan de auditoría
+Los algoritmos personalizados pueden reforzar gustos previos. Una persona puede pedir a una plataforma que le muestre algo distinto, si la función existe, o buscar fuera. No conviene asumir que todo lo que se recomienda cierra el horizonte: algunas recomendaciones lo abren. Se evalúa mirando los resultados.
 
-Antes de empezar, un plan de una página evita improvisaciones. Incluye objetivo, alcance, criterios, áreas en orden de prioridad, documentos que pedirás, personas a quienes preguntarás, fechas, quién recibirá el informe y cómo se protegerá la información. Comparte el plan con quienes serán auditados: saber qué se mirará reduce la tensión y permite que preparen los documentos.
+### Precios, ayudas y políticas
 
-Fija también el presupuesto de tiempo. Una auditoría puede crecer sin límite, porque siempre hay un archivo más. Reparte las horas por área según el riesgo, y si al final de una área no tienes evidencia suficiente, dilo en lugar de forzar una conclusión.
+Las políticas públicas cambian las condiciones: leyes de precio fijo del libro en algunos países, ayudas a la traducción, compras de bibliotecas, impuestos, apoyo a librerías y a lenguas minoritarias. Su eficacia es debatida y depende de diseño y contexto. Un precio fijo puede proteger librerías pequeñas al evitar guerras de descuentos y puede, según críticos, encarecer el libro. Las compras públicas pueden sostener sellos independientes o concentrarse en los de siempre, según las reglas. Verifica la norma vigente antes de afirmar qué existe en tu país.
 
-### Qué preguntar en cada área
+Las bibliotecas son un espacio especialmente importante: eligen con criterios distintos al mercado y pueden acercar lo menos vendido. Su propia política de adquisición es también un objeto de auditoría.
 
-Las preguntas concretas ayudan a mirar sin adivinar. No es una lista para marcar mecánicamente: elige las que cambian una decisión.
+### La editorial pequeña por dentro
 
-**Calidad del texto.** ¿Qué hoja de estilo regía? ¿Cuántas pruebas hubo y quién marcó cada una? ¿Se cotejaron los pies contra las imágenes finales? ¿Los índices corresponden a la paginación definitiva? Revisa también la cubierta y las solapas, que a menudo quedan fuera de la corrección y son lo primero que se ve.
+Para entender qué está en juego, mira cómo decide una editorial pequeña. Publica pocos títulos al año y cada uno pesa en su caja. Un libro de una autora nueva puede tardar en encontrar lectores, y la casa necesita que no la hunda. Por eso suele combinar libros de venta segura con apuestas. Si desaparecen los primeros, las apuestas no se pueden pagar.
 
-**Proceso.** ¿Se puede reconstruir qué versión se aprobó y quién? ¿Hubo cambios después de la aprobación? ¿Los archivos finales tienen nombre y fecha inequívocos? Pide el último archivo que se envió a imprenta y compáralo con la versión que el equipo cree que envió.
+Esa mezcla es una forma de variedad y también de fragilidad. Un distribuidor que cambia condiciones, un descuento que obliga a vender más o una subida del papel pueden decidir que la siguiente apuesta no se haga. La bibliodiversidad se sostiene en miles de decisiones así, muchas invisibles. Las políticas que ayudan no tienen que ser grandiosas: pagos puntuales de las librerías, condiciones claras de devolución, ayudas que no exijan trámites inabarcables y espacios para mostrar libros que no llegan con campaña.
 
-**Plazos.** Construye una línea de tiempo prevista y real. Para cada desviación, pregunta cuándo se supo y qué se hizo. Un retraso avisado y gestionado es distinto de uno descubierto el día de la entrega.
+Para un editor, además, la variedad propia tiene límites de capacidad. No puede publicar en una lengua que nadie del equipo lee sin ayuda externa y remunerada. Es mejor una alianza bien hecha que una promesa amplia sin medios. Di en tu plan qué puedes sostener y qué no.
 
-**Costos.** ¿Qué presupuesto se aprobó? ¿Qué partidas aparecen en facturas y no estaban previstas? ¿Cuál fue la tirada y cuántos ejemplares quedan? Calcula el equilibrio con las cifras reales y compáralo con las ventas, dejando claro que las ventas pueden seguir cambiando.
+### Formatos accesibles como variedad
 
-**Metadatos.** Abre cada canal como comprador. Anota título, autor, fecha, precio, categoría, sinopsis y cubierta. Compara con la ficha aprobada y registra la fecha de la captura, porque las fichas cambian.
+La variedad que no puede leerse no llega. Un catálogo con libros solo en papel y letra pequeña excluye a personas con baja visión, dislexia o movilidad reducida. Ediciones en lectura fácil, audio, electrónicas accesibles y en braille amplían quién puede participar. Hay marcos legales y técnicos sobre accesibilidad que cambian según el país; verifica cuáles te afectan. Incluir el formato como columna del análisis obliga a ver esta exclusión, que no suele aparecer en las cifras de grupos.
 
-**Derechos.** Recorre el libro elemento por elemento: texto, fotografías, dibujos, citas, mapas, tipografías, fragmentos usados en publicidad. Para cada uno, titular, permiso, alcance, vigencia y crédito. Lo que no se encuentre queda como no verificado y se pregunta.
+### Traducción y circulación entre lenguas
 
-**Accesibilidad.** Abre el archivo digital en un lector de pantalla o usa una herramienta de validación, sabiendo que ninguna detecta todo. Comprueba que el orden de lectura tiene sentido, que hay títulos jerárquicos, que las imágenes informativas tienen texto alternativo y que los metadatos declaran lo que realmente se hizo.
+La traducción es uno de los canales principales de variedad y uno de los más desiguales. Se traduce mucho de unas pocas lenguas a las demás y muy poco en sentido contrario, por razones de mercado, de agentes, de ayudas y de quién lee qué. Para una editorial, mirar de qué lenguas traduce y por qué intermediario es una forma concreta de revisar su variedad. Muchas veces un libro de una lengua poco frecuente llega a través de una traducción previa a otra lengua de amplia circulación; eso puede perder matices y conviene decirlo en los créditos.
 
-**Acuerdos.** Enumera las promesas verificables: pagos, liquidaciones, ejemplares de autor, créditos, fechas de entrega, reuniones. Compara lo prometido con lo cumplido y pregunta, sin suponer, por las diferencias.
+Las ayudas a la traducción, cuando existen, pueden abrir puertas. Comprueba sus bases vigentes y no planifiques como si el dinero fuera seguro. El pago a quien traduce y su crédito, vistos en la clase anterior, forman parte de la sostenibilidad de cualquier plan de este tipo: una colección que abre lenguas pagando mal a sus traductores dura poco.
 
-### Entrevistas que sirven
+**Ejemplo.** Una editorial quiere publicar narrativa de lenguas del sur de Asia y no tiene lectores en ellas. Contrata informes de lectura externos remunerados, busca una traductora directa antes que una intermedia y fija un libro cada dos años. Es modesto y puede cumplirse.
 
-Una entrevista breve y bien preparada ahorra horas de archivos. Explica al comenzar para qué es, cómo se usará lo dicho y que puede corregirse. Pregunta primero por el recorrido («cuéntame cómo se preparó la portada»), luego por los puntos de decisión («¿qué información tenías cuando se cerró el precio?») y al final por lo que la persona cambiaría. Escucha sin discutir y sin completar las frases.
+### Cómo se mide con prudencia
 
-Toma notas, distingue lo que la persona vio de lo que le contaron y pregunta si hay algún documento que lo confirme. No prometas confidencialidad que no puedas cumplir: si algo pone en riesgo a alguien, tendrás que informarlo, y conviene decirlo antes.
+![Secuencia de cinco pasos para analizar la variedad de un escaparate: pregunta, muestra, clasificación, cálculo de concentración y conclusión prudente](../../../assets/diagramas/clases/49-11-2.svg)
 
-### Auditar un proyecto en curso
+El flujo une la medición a una decisión. Se ve que la conclusión viene después de la muestra y que los límites son parte del resultado. Deja de valer si la muestra se escoge para confirmar lo que ya se pensaba: entonces la secuencia se cumple en apariencia y engaña.
 
-Cuando el libro aún no sale, la auditoría puede evitar el problema. Cambia el énfasis: en lugar de «se incumplió», preguntas «¿está el control que impedirá que se incumpla?». Se revisan hitos cumplidos, permisos pendientes, riesgos abiertos y si las dependencias del cronograma se sostienen. Los hallazgos se redactan como riesgos y piden una acción antes de una fecha.
+**La muestra.** Decide qué observas: el escaparate de entrada, las mesas, los primeros veinte resultados de una búsqueda, las novedades de un mes. Anota fecha, lugar y criterio. Una sola foto de un escaparate no es una tendencia; dos o tres tomas en meses distintos dan más.
 
-La tentación es convertir la auditoría en supervisión permanente. Acuerda desde el inicio cuántas revisiones habrá y en qué momentos, para que el equipo trabaje entre ellas sin interrupciones.
+**La clasificación.** Para cada título: grupo o sello, propietario si se conoce, lengua original, si es traducción, país o región de la autoría según información pública, género, año. Admite «no se sabe».
 
-### De la observación al hallazgo
+**El cálculo.** La **participación** de un grupo es su número de títulos dividido por el total, en porcentaje. La suma de los primeros tres o cuatro (la razón de concentración) dice cuánto ocupan. También se usa el **índice de Herfindahl-Hirschman**: se suman los cuadrados de las participaciones. Si hay un solo actor, vale el máximo; cuanto más repartidas, menor. Úsalo para comparar la misma muestra en el tiempo más que para juzgar en términos absolutos; los umbrales de las autoridades de competencia se refieren a mercados definidos con mucho más cuidado que un escaparate.
 
-![Cuatro capas de un hallazgo de auditoría: criterio esperado, evidencia observada, impacto de la diferencia y recomendación con responsable](../../../assets/diagramas/clases/49-11-2.svg)
+**Ejemplo con datos inventados.** Escaparate de 20 títulos: grupo A, 9; grupo B, 5; grupo C, 2; cuatro sellos independientes, 1 cada uno. Participaciones: 45 %, 25 %, 10 % y 5 % cuatro veces. Los tres primeros suman 80 %. El índice, con porcentajes en forma de fracción, es 0,45² + 0,25² + 0,10² + 4 por 0,05², es decir 0,2025 + 0,0625 + 0,01 + 0,01 = 0,285.
 
-Las capas muestran que un hallazgo no es una frase de reproche sino cuatro piezas que se sostienen. Lo que se ve es que el criterio va primero: sin lo esperado, no hay diferencia que describir. Sostiene que quien discrepe puede señalar en qué capa discrepa. Deja de valer si se fuerza a cada observación: una sugerencia de mejora sin incumplimiento se presenta como oportunidad y no se disfraza de hallazgo.
+El número por sí solo no dice si está bien. Dice que en este escaparate pesan mucho dos grupos. Para saber si hay variedad mira además voces, temas y lenguas, y compara con la estantería completa o con los meses anteriores.
 
-Compara: **mal**, «Las fotos estaban mal gestionadas». **Bien**, «Criterio: cada imagen requiere permiso escrito con usos autorizados (política interna y contrato). Evidencia: el contrato del ilustrador autoriza el uso en el libro; no menciona publicidad; tres piezas publicitarias usan sus dibujos. Impacto: posible incumplimiento contractual y daño a la relación; alcance legal a consultar. Recomendación: detener el uso publicitario hoy; consultar; negociar autorización o retirar; añadir usos de promoción al modelo de contrato».
+![Comparación de dos escaparates hipotéticos con el mismo número de libros pero distinta distribución entre grupos editoriales](../../../assets/diagramas/clases/49-11-3.svg)
 
-Hay además **fortalezas**: se registran con la misma forma. «El cotejo de ISBN entre ficha, página legal y tiendas fue correcto» es valioso y debe conservarse.
+La comparación muestra dos escaparates con el mismo tamaño y distinta distribución. La conclusión es que el número de libros no informa sobre la distribución. No vale para decidir cuál es mejor: depende de qué quiera la librería ofrecer y a quién.
 
-### Hallazgo, no conformidad, riesgo
+### Comparar en el tiempo
 
-Un **hallazgo** es el resultado de comparar con un criterio. Si no se cumple, algunos lo llaman **no conformidad**. Un **riesgo** es algo que aún no ha ocurrido pero podría, con su probabilidad e impacto. Separarlos evita afirmar como hecho lo que es posibilidad. «El archivo maestro está en un solo equipo» es un hallazgo sobre el proceso; «podría perderse» es el riesgo que genera.
+Una medida aislada no informa sobre cambios. Para hablar de tendencia necesitas al menos dos momentos comparables: el mismo lugar, el mismo criterio de inclusión y las mismas categorías. Cambiar la regla en medio, como contar ahora también las mesas laterales, rompe la comparación. Si debes cambiarla, recalcula la toma anterior con la regla nueva o declara que no son comparables.
 
-### Priorizar
+La estacionalidad engaña: diciembre tiene regalos, septiembre libros escolares. Compara meses parecidos. Y cuidado con la regresión a la media: una toma rara seguida de una normal puede parecer una mejora que no hiciste.
 
-![Cuatro cuadrantes que cruzan el impacto de un hallazgo con el esfuerzo de resolverlo para ordenar las acciones](../../../assets/diagramas/clases/49-11-3.svg)
+### Cómo presentar un resultado a quien decide
 
-El cuadro cruza cuánto importa con cuánto cuesta. Lo que se ve es que el esfuerzo no decide solo: algo grave se hace aunque cueste. Sostiene que la lista de acciones debe ser ejecutable. Deja de valer en lo urgente por riesgo legal o de seguridad: allí se actúa sin esperar a ordenar el resto.
+Un análisis que nadie entiende no cambia nada. Presenta primero la pregunta, luego dos o tres cifras con sus absolutos, después un ejemplo concreto y al final los límites y la propuesta. Evita el gráfico que exagera: un eje que no empieza en cero puede hacer parecer enorme una diferencia pequeña. Si usas porcentajes, recuerda el tamaño de la muestra al lado.
 
-Define niveles antes de empezar, por ejemplo: **urgente** (riesgo legal, de derechos, de seguridad o daño que crece), **importante** (afecta calidad, ventas o relaciones) y **deseable** (mejora sin daño actual). Escribe la razón de cada asignación.
+Invita a discrepar con datos. Si un compañero cree que la muestra es injusta, pídele que proponga otra y la clasifiquen juntos. La discusión pasa así de «tú exageras» a «comprobemos». En una librería, además, escucha a quienes atienden: saben qué preguntan los clientes y qué libros se piden sin estar a la vista.
 
-### El informe
+### Preguntas que un número no responde
 
-Un orden que funciona: resumen de una página con las tres cosas más importantes; alcance, criterios y método; hallazgos priorizados; fortalezas; limitaciones de la auditoría (lo no visto, la muestra, tu relación); plan de acción con responsables, plazos y forma de comprobar; anexos con evidencia.
+Después de calcular, hazte preguntas que la tabla no contesta. ¿Qué libros faltan y cómo lo sabes? ¿Quién pidió algo que no estaba? ¿Qué apuesta dejó de hacerse porque no había margen? ¿Qué lector no puede llegar a tu puerta o usar tus formatos? Estas preguntas piden conversación con clientes, docentes, bibliotecarios, autores y editoriales vecinas. Anota las respuestas como testimonios, con su origen, y no las conviertas en porcentajes. Sirven para elegir qué medir la próxima vez.
 
-El resumen debe poder leerse solo y no contradecir el detalle. Evita adjetivos sobre personas. Usa verbos precisos: «se observó», «no se encontró», «no fue posible verificar».
+También conviene preguntar quién se beneficia de la medida que propones. Reservar espacio a sellos pequeños ayuda a algunos y quita sitio a otros, incluidos libros de autores locales publicados por un grupo grande. Una buena regla dice su propósito, y así puede corregirse cuando produce un efecto que no buscaba.
 
-«No se encontró» no es «no existe». Si buscaste el permiso y no apareció, di que no se halló en los archivos revisados.
+### Riesgos al concluir
 
-### Cuánto basta para afirmar
+Cuidado con cuatro errores. Generalizar de una tienda a un mercado. Confundir correlación con causa: que un algoritmo muestre lo popular no prueba que sea la causa de que sea popular. Contar solo lo fácil, como sellos, e ignorar la variedad de voces. Y presentar un resultado sin decir cómo se obtuvo. Una conclusión prudente usa frases como «en esta muestra, en esta fecha».
 
-No toda observación merece llegar al informe. Pregunta si, de ser cierta, cambiaría una decisión o causaría un daño. Una tilde aislada en un colofón se corrige y se anota; la misma falta en el título de la portada es un hallazgo. Los auditores llaman a veces **materialidad** a esta pregunta sobre la importancia, y depende del contexto: el mismo descuadre puede ser irrelevante en un gran grupo y decisivo en una microeditorial.
+### Una regla para escribir conclusiones
 
-La suficiencia de la evidencia también se gradúa. Para afirmar que un permiso falta, basta buscar en el archivo de contratos y preguntar a quien los gestiona. Para afirmar que alguien usó una imagen sin autorización hay que ver el contrato completo, los correos que puedan ampliarlo y las piezas publicadas, y aun así se formula como «no se halló autorización» mientras una persona competente no lo valore.
+Escribe cada conclusión en tres partes: lo observado, lo que no se sabe y lo que harás. «En las tres tomas, los autores locales ocuparon pocos espacios. No sabemos si es porque llegan pocos títulos o porque se piden pocos. Vamos a registrar las propuestas recibidas durante tres meses». Las tres partes impiden saltar del dato a la solución y muestran qué falta averiguar antes de afirmar una causa.
 
-Cuanto más grave sea la afirmación, más exigente debe ser la evidencia y más cuidadoso el lenguaje.
+### Qué puede hacer cada actor
 
-### Contradicciones en la evidencia
+Una **editorial** puede reservar parte de su plan a voces, lenguas o géneros menos presentes con criterios escritos, coeditar, compartir distribución y ofrecer condiciones justas. Una **librería** puede fijar cuántos espacios del escaparate reserva a editoriales pequeñas o locales y medirlo. Una **biblioteca** puede incluir criterios de variedad en sus compras y revisar préstamos. Quien lee puede buscar fuera de las listas.
 
-Encontrarás documentos que no coinciden: un correo dice que la cubierta se aprobó el día cinco y el archivo lleva cambios del día nueve. No elijas el que más te convence. Anota ambos, busca el dato que los reconcilie (quizá hubo una segunda aprobación por teléfono) y, si no aparece, informa la contradicción como hallazgo sobre el control de versiones: el proceso no permite saber qué se aprobó, y eso ya es un problema, independientemente de quién tenga razón.
-
-### Cuando hay resistencia
-
-Es normal que alguien se sienta juzgado. Reduce la tensión siendo explícito sobre el propósito, mostrando las fortalezas, permitiendo que corrija errores de hecho y hablando de controles y no de personas. Si alguien se niega a entregar documentos, registra la negativa como una limitación y avisa a quien encargó la auditoría; no los busques por vías que no te correspondan, como entrar a cuentas ajenas.
-
-Si la presión viene de arriba, para que suavices un hallazgo urgente, escribe tu recomendación con la evidencia y deja constancia de la objeción y de quién decidió. Puedes aceptar que la decisión final no sea tuya y no puedes aceptar que un hecho verificado desaparezca del informe en silencio.
-
-### Presentar y discutir
-
-Antes de cerrar, comparte el borrador con quienes hicieron el trabajo para que corrijan errores de hecho. No negocies las conclusiones, pero acepta evidencia nueva. Cambiar un hallazgo porque alguien aportó un documento es correcto; cambiarlo porque molestó, no.
-
-Prepara la reunión con orden: primero lo urgente y la acción inmediata; después las fortalezas; luego los hallazgos importantes, uno por uno, preguntando si hay un dato que no viste; al final, el plan y sus fechas. Deja las observaciones menores para el anexo, sin convertir la reunión en un repaso de cada página. Termina con una frase que resuma quién hace qué antes de la próxima semana.
-
-La presentación constructiva empieza por el impacto y la acción. «Para que esto no se repita, proponemos» abre una conversación que «quién firmó esto» cierra.
-
-### Del hallazgo a la causa
-
-Un informe puede terminar en la recomendación, pero un buen auditor se pregunta también por qué la diferencia fue posible. No para asignar culpas, sino para que la acción sea la adecuada. Si las erratas de los pies se repiten porque nadie los coteja contra las imágenes finales, añadir una pasada general de corrección no ayudará. La causa es un paso que falta, y el remedio, incorporarlo con su momento y su dueño.
-
-Usa lo aprendido en el registro de errores: pregunta qué lo produjo y qué lo dejó pasar. Si no puedes determinar la causa con la evidencia disponible, dilo y recomienda averiguarla antes de cambiar el proceso. Un cambio basado en una causa imaginada cuesta recursos y deja el problema donde estaba.
-
-### Redactar la recomendación
-
-Una recomendación útil dice qué hacer, quién, para cuándo y cómo se sabrá que se hizo. «Mejorar la gestión de permisos» no cumple ninguna de las cuatro. «La coordinadora de producción añade a la plantilla de contrato de ilustración un apartado de usos promocionales, con revisión de asesoría, antes de la firma del próximo encargo; se comprueba abriendo el siguiente contrato firmado» cumple las cuatro.
-
-Ofrece alternativas cuando el costo de la ideal es alto. Para el texto alternativo: corregir todas las imágenes ahora, o empezar por las que transmiten información y fijar fecha para el resto, diciendo que la segunda opción deja parte del contenido inaccesible mientras tanto. La persona que decide debe ver qué gana y qué pierde con cada una.
-
-No recomiendes lo que no puedes sostener. Si sugieres una herramienta o un servicio, explica qué problema resuelve y qué no, y no presentes una preferencia tuya como requisito.
-
-### Seguimiento
-
-Una auditoría sin seguimiento es un documento bonito. Fija fecha para revisar acciones, pide evidencia de su cumplimiento y comprueba si el cambio redujo el problema. Lo pendiente con razón se anota; lo abandonado sin razón se señala.
-
-Pon en el calendario la revisión de seguimiento el mismo día que entregas el informe, con la lista de pruebas que pedirás. Las acciones alimentan el registro de errores y, si es un problema de proceso, las plantillas y listas del equipo.
+Las medidas tienen costos. Un escaparate muy variado puede vender menos; una cuota puede llevar a poner libros sin convicción. La decisión debe ser explícita: qué se quiere ofrecer, a qué precio y cómo se revisará.
 
 ## Ejemplo guiado
 
-Todo es ficticio.
+### Caso 1: el escaparate de Natalia
 
-### Caso: «Oficios del puerto»
+Datos ficticios. Natalia define la pregunta: «¿Cuánto espacio de la entrada ocupan los tres mayores grupos y qué traducciones de lenguas distintas del inglés aparecen?». Toma fotos en tres sábados de dos meses, sesenta títulos en total.
 
-**Alcance:** el libro y su campaña, del contrato a un año después de publicar. Fuera: contabilidad general. **Criterios:** contrato con la autora y el ilustrador, hoja de estilo, cronograma, presupuesto, ficha aprobada, pautas de accesibilidad adoptadas. **Auditora:** Tatiana Arce, que no participó.
+Resultados inventados: tres grupos suman 38 de 60, un 63 %; editoriales independientes, 14 de 60; sellos que no logra identificar, 8. Traducciones: 17, de las cuales 14 del inglés. Autores locales: 3.
 
-**Evidencia:** contratos, tres versiones de prueba, archivos finales, facturas, capturas de fichas en tiendas, correos de reclamo.
+Simula la propuesta del proveedor: sustituir el escaparate por los veinte más vendidos. En una toma, los tres grupos pasarían de 12 de 20 a 17 de 20, y los autores locales de 1 a 0.
 
-**Hallazgos.**
+Conclusión prudente, redactada: «En tres tomas de dos meses, tres grupos ocuparon algo menos de dos tercios del escaparate. Con la propuesta, en la toma de referencia ocuparían 17 de 20. No sabemos cómo afectaría a las ventas ni si esta tienda representa a otras». Decisión: aceptar el descuento para una mesa, no para el escaparate; reservar seis espacios para editoriales independientes y autores locales, y revisar en tres meses ventas y preguntas de clientes.
 
-| Nº | Criterio | Evidencia | Impacto | Prioridad | Acción |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Usos autorizados en contrato | Publicidad con dibujos sin mención en el contrato | Posible incumplimiento y relación dañada | Urgente | Detener, consultar, negociar |
-| 2 | Pies cotejados | 6 erratas en 20 pies revisados (muestra: los señalados en reclamos y 10 al azar) | Calidad percibida | Importante | Cotejo de pies en prueba y corrección en reimpresión |
-| 3 | Ficha única | Categoría distinta en una tienda | El libro se encuentra peor, sin prueba de efecto en ventas | Importante | Actualizar y revisar tras publicar |
-| 4 | Presupuesto aprobado | Sin partida de permisos de fotos | Gasto no previsto | Deseable | Plantilla con permisos |
-| 5 | Accesibilidad adoptada | EPUB sin texto alternativo en 38 imágenes | Lectores con discapacidad visual no acceden al contenido; posible exigencia legal según territorio | Urgente | Añadir descripciones y republicar; verificar obligaciones |
+Antes y después:
 
-**Nota sobre ventas.** «Las ventas fueron menores de lo previsto. No se puede atribuir a ninguna de las observaciones; el presupuesto de ventas no documentaba sus supuestos». Este es un hallazgo sobre la planificación, no sobre el mercado.
+> Antes: «Los grandes grupos ahogan la diversidad».
 
-**Fortaleza.** «El ISBN y la fecha coinciden en ficha, página legal y catálogo».
+> Después: «En nuestro escaparate, en estas fechas, tres grupos ocuparon el 63 % de los espacios. Vamos a reservar seis y a medir qué pasa».
 
-**Antes:** «El libro salió mal». **Después:** cinco hallazgos, dos urgentes, acciones con dueño y una fortaleza que se protege.
+### Caso 2: una editorial pequeña y su plan
 
-### El resumen que se entregó
+Lorena Ríos, editora, revisa dieciocho títulos de tres años. Catorce son traducciones del inglés. Quiere variedad, pero no tiene traductores de otras lenguas ni presupuesto. Decide: un título al año de otra lengua, con apoyo de una ayuda si la consigue, y un formulario de propuestas abierto para autores locales. Anota que medirá títulos presentados y publicados, no solo publicados, para saber si el problema está en lo que llega o en lo que elige.
 
-Así queda la primera página, también ficticia:
+### Caso 3: la biblioteca y sus compras
 
-> «Se revisó “Oficios del puerto” y su campaña, del contrato al primer año. Hay dos asuntos que requieren acción inmediata. Primero, tres piezas publicitarias usan dibujos sin que el contrato del ilustrador mencione ese uso: se recomienda retirarlas y consultar. Segundo, el libro digital carece de texto alternativo en 38 imágenes: se recomienda corregir y republicar. Un tercer asunto importante es el cotejo de pies, con erratas en la muestra revisada. No fue posible atribuir las ventas a ninguna de estas observaciones. El ISBN y la fecha coinciden en todos los canales revisados. La revisión no incluyó contabilidad general ni pruebas de imprenta impresas».
+Matías coordina las compras de una biblioteca municipal ficticia. Revisa las adquisiciones de un año: 400 libros, de los cuales 260 proceden de tres grupos; solo 12 están en la lengua originaria que habla una parte de sus usuarios; no hay audiolibros ni lectura fácil.
 
-Obsérvalo: es breve, empieza por lo urgente, dice lo que se hizo bien, limita lo que afirma sobre ventas y declara lo que no vio. Quien lea solo esto puede decidir qué hacer esta semana sin necesidad de abrir el resto del informe.
+Antes de concluir, se pregunta qué eligió él y qué llega por las bases de compra. Descubre que la lista de proveedores admitidos solo incluye distribuidoras que no trabajan con varias editoriales pequeñas. El problema no está en el gusto del personal, sino en la regla. Propone: revisar la lista de proveedores, reservar una partida para compra directa a editoriales pequeñas y para formatos accesibles, y consultar a la comunidad hablante sobre qué necesita, sin decidir por ella.
 
-### Seguimiento a las seis semanas
-
-Tatiana vuelve a preguntar. Las piezas publicitarias fueron retiradas y el ilustrador firmó una autorización específica, cerrado con evidencia: el documento firmado. El EPUB corregido se republicó, pero una de las tiendas aún muestra la versión anterior; la acción queda abierta. El cotejo de pies se añadió a la lista de pruebas y todavía no se ha podido probar porque no hay un nuevo libro ilustrado. El informe dice «implementado, sin verificar», que es distinto de «resuelto».
-
-### Caso 2: auditarse
-
-Tatiana audita su propio proyecto de fanzine. Escribe criterios antes, deja pasar dos semanas y pide a otra persona que revise diez pies al azar sin saber qué vio. Encuentra dos errores que no había visto. En el informe declara: «auditoría propia con una revisión parcial externa».
-
-### Caso 3: el cálculo de costos
-
-La dirección cree que el libro «se disparó de precio». Tatiana compara presupuesto y facturas, con cifras ficticias. Presupuesto aprobado: 9.000 u; gasto: 10.400 u. La diferencia de 1.400 u se reparte así: 900 u de permisos de fotos no previstos, 300 u de una segunda tanda de pruebas por cambios del texto después de maquetar y 200 u de envíos urgentes.
-
-El hallazgo no es «se gastó de más». Son tres cosas distintas con tres remedios: una partida omitida (plantilla), un cambio tardío (fecha de cierre del texto y quién autoriza cambios después) y una urgencia (plazos). Si la venta fue de 600 ejemplares y cada uno deja 6 u después de regalías, la contribución es 3.600 u frente a 10.400 de costo: el libro no cubre, y la diferencia habría existido también con el presupuesto original, porque 600 por 6 tampoco cubre 9.000. El sobrecosto agrava el resultado, pero no lo causa. Decir lo contrario llevaría a la dirección a arreglar solo la plantilla y repetir el problema de demanda.
-
-### Caso 4: auditar la recepción de manuscritos
-
-La misma herramienta sirve para un proceso sin libro concreto. Peumo promete en su web responder en cuatro meses. Se revisan veinte envíos elegidos al azar de un año: catorce respondidos dentro del plazo, cuatro fuera y dos sin respuesta. Criterio: la promesa publicada. Evidencia: registro y correos. Impacto: autores sin información, mensajes insistentes y reputación. Recomendación: registro con fecha límite por envío, revisión quincenal y aviso cuando vaya a vencer. Con veinte casos se puede decir que hay incumplimientos, no cuál es la proporción exacta de todos los envíos.
+Las conclusiones quedan así: «Las compras del año mostraron una fuerte participación de tres grupos y una oferta escasa en lengua originaria. La regla de proveedores limita opciones. No sabemos cuánto se habría pedido si hubiera existido la oferta». La medida se revisa al año siguiente contando compras, préstamos y peticiones de usuarios.
 
 ## Práctica
 
-### Taller: tu auditoría
+**Objetivo.** Producir `analisis-variedad.md`.
 
-**Materiales.** Un proyecto propio con archivos (el lanzamiento simulado, un portafolio, un libro de práctica), rúbrica, plantillas de matriz de derechos, ficha de metadatos, informe.
+**Materiales.** Un catálogo, escaparate real o lista de al menos treinta libros (propia o inventada), hoja de cálculo.
 
-**Tiempo.** Tres a cuatro horas.
+**Tiempo.** Dos a tres horas.
 
-1. **Alcance y criterios (30 min).**
-2. **Evidencia (60 min).** Lista con origen y versión.
-3. **Contraste por área (60 min).** Anota también fortalezas.
-4. **Hallazgos (45 min).** Cuatro piezas cada uno.
-5. **Priorización y plan (30 min).**
-6. **Revisión de hechos (20 min).** Otra persona comprueba dos hallazgos contra la evidencia.
+1. Escribe la pregunta y la decisión que podría cambiar (15 minutos).
+2. Define la muestra, fecha y criterio de inclusión (15 minutos).
+3. Define columnas y clasifica, con «no se sabe» cuando toque (60 minutos).
+4. Calcula participaciones, suma de los tres mayores y el índice (30 minutos).
+5. Añade dos observaciones cualitativas (20 minutos).
+6. Redacta conclusiones prudentes, tres límites y una medida con forma de comprobación (30 minutos).
 
-**Entregable.** `informe-auditoria.md` y `evidencia/` con las copias. Declara IA si la usaste; no subas material de terceros.
+**Entregables.** `analisis-variedad.md` y `muestra.csv`. Respeta los derechos de las imágenes si fotografías cubiertas y no las publiques sin permiso.
 
 ## Ejercicios
 
-### 1. Convierte quejas en hallazgos
+### 1. Calcula
 
-Reescribe «la portada es un desastre», «nadie revisó», «los costos se dispararon».
+Con 10 libros: A 5, B 3, C 2. Calcula participaciones, suma de dos mayores e índice.
 
-**Criterio de aceptación:** cada uno con criterio, evidencia, impacto y acción, o declarado como opinión. **Pista:** si no hay criterio, es una sugerencia.
+**Criterio de aceptación:** muestra las operaciones. **Solución comentada:** 50, 30 y 20 %; 80 %; 0,25 + 0,09 + 0,04 = 0,38.
 
-### 2. Define el alcance
+### 2. Sellos y dueños
 
-Escribe alcance y criterios para auditar la recepción de manuscritos.
+Investiga o inventa que dos sellos pertenecen al mismo grupo y recalcula.
 
-**Criterio:** dice qué queda fuera y de dónde salen los criterios. **Pista:** incluye plazos prometidos a autores.
+**Criterio:** anota fecha y fuente de la propiedad. **Pista:** la variedad aparente cambia.
 
-### 3. Muestra
+**Pista para sellos y dueños.** Antes de agrupar, anota de dónde sale el dato de propiedad y su fecha: la web del grupo, un comunicado o un registro. Si las fuentes no coinciden o no encuentras ninguna, deja el sello como independiente «sin confirmar». Calcula el índice de las dos maneras y muestra ambas: el lector verá cuánto depende el resultado de esa incertidumbre.
 
-Diseña una muestra para revisar metadatos de cuarenta títulos.
+### 3. Frases imprudentes
 
-**Criterio:** justifica tamaño y forma de elegir y dice qué no permite concluir. **Solución comentada:** diez al azar más los de problemas conocidos, reportados por separado.
+Reescribe «el mercado está acabando con la literatura».
 
-### 4. Prioriza ocho hallazgos
+**Criterio:** dice qué se observó, dónde y cuándo. **Pista:** añade qué dato te haría cambiar de idea.
 
-Asigna urgente, importante o deseable.
+**Ejemplo de reescritura.** «El mercado está acabando con la literatura» puede pasar a «En las novedades que recibimos este trimestre hubo menos poesía que en el mismo trimestre del año anterior; no sabemos si se publicó menos o si nos llegó menos». La segunda frase se puede comprobar, corregir y discutir, y señala con claridad qué pregunta hacer a la distribuidora.
 
-**Criterio:** razón por hallazgo y orden de ejecución. **Pista:** mira riesgo antes que esfuerzo.
+### 4. Más que sellos
 
-### 5. Riesgo o hallazgo
+Propón tres variables de variedad distintas de la editorial.
 
-Clasifica: «no hay copia de seguridad», «se perdieron dos archivos», «el permiso vence en marzo».
+**Criterio:** son observables y respetan datos personales. **Pista:** lengua original, tema, formato accesible.
 
-**Criterio:** distingue hecho actual de posibilidad. **Pista:** un vencimiento futuro es riesgo aunque sea cierto que vence.
+### 5. Argumento contrario
 
-### 6. Presentar lo incómodo
+Defiende la concentración de modo que un partidario lo aceptara.
 
-Redacta cómo comunicar un hallazgo que afecta a tu jefa.
+**Criterio:** dos ventajas concretas y la condición en que se sostienen. **Pista:** inversión y distribución.
 
-**Criterio:** hechos, impacto y propuesta, sin adjetivos personales. **Pista:** ofrece que revise la evidencia.
+**Pista para el argumento.** Menciona también la condición que hace cierta la ventaja: la distribución amplia solo ayuda si además el grupo acepta llevar títulos de poca venta, y la inversión solo si no exige que cada libro recupere rápido su coste. Con esas condiciones a la vista, el desacuerdo se vuelve investigable.
 
-**Variante adicional: recomendación completa.** Toma un hallazgo y escribe dos recomendaciones alternativas, una ideal y una mínima.
+**Cómo defender la posición contraria.** Escribe la ventaja como una afirmación comprobable: «un distribuidor de gran tamaño hace llegar libros a localidades donde un sello pequeño no envía». Después di qué dato la refutaría. Si no puedes imaginarlo, es una creencia y no un argumento, lo mismo que la crítica contraria. El ejercicio sirve para que tu análisis final responda a una objeción real y no a una caricatura.
 
-**Criterio:** ambas dicen quién, cuándo y cómo se comprueba, y explican qué riesgo deja sin cubrir la mínima. **Pista:** si la mínima no deja ningún riesgo, probablemente no sea mínima. **Solución comentada:** para pies erróneos, la ideal coteja todos contra las imágenes finales; la mínima coteja los de imágenes con nombres propios y deja el resto sin revisar.
+### 6. Medida con límite
+
+Diseña una regla de escaparate y di cómo fallaría.
+
+**Criterio:** incluye una revisión. **Pista:** si se cumple con libros sin convicción, falla.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Informe de opiniones | Sin criterios previos | Escríbelos antes de mirar |
-| Conclusiones sobre lo no visto | Alcance indefinido | Declara límites |
-| Busca culpables | Se confunde auditoría con juicio | Describe proceso y controles |
-| Todo es urgente | Sin niveles definidos | Define y justifica prioridad |
-| Acciones sin dueño | Informe como fin | Responsable, plazo y comprobación |
-| Cifra generalizada desde una muestra sesgada | Se ignora cómo se eligió | Describe la muestra |
-| Atribuir ventas a un fallo | Correlación como causa | Separa hallazgo de hipótesis |
+| Contar sellos como editoriales distintas | No se miró la propiedad | Agrupar por dueño con fecha |
+| Una foto como tendencia | Muestra única | Varias tomas y declarar límite |
+| Concluir que concentrar es malo | Juicio previo | Contrastar con voces y temas |
+| Índice sin definir el mercado | Precisión falsa | Usarlo para comparar la misma muestra |
+| Ignorar lo que no se sabe | Deseo de cerrar | Columna «no se sabe» |
+| Medida sin revisión | Buena intención | Fecha y dato de comprobación |
 
-El error más grave es esconder un hallazgo urgente en la página doce. Si hay un riesgo legal, de derechos o de seguridad, va en la primera línea y se avisa de inmediato, sin esperar al informe final.
+El error más grave es la generalización. Un escaparate dice algo sobre esa tienda ese día. Presentarlo como la industria entera da a los adversarios razones para descartar todo, incluso lo que era cierto.
 
-El segundo es confundir un informe largo con un informe completo. Veinte hallazgos sin orden dejan al equipo sin saber por dónde empezar; cinco bien sostenidos, con su prioridad, se ejecutan. Guarda las observaciones menores en un anexo y di que están allí, para que nadie crea que no las viste ni que forman parte de las decisiones urgentes.
+El segundo es contar solo lo que se puede contar fácil. La variedad de grupos puede mantenerse mientras se homogeneizan temas. Acompaña siempre los números con lectura.
+
+Un último error es medir una vez y archivar. El análisis que no se repite se convierte en una anécdota con decimales. Pon en el calendario la fecha de la siguiente toma, designa quién la hará y guarda la regla de clasificación junto a los datos para que otra persona pueda continuar si cambia el equipo.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia auditar de opinar?**
+**1. ¿Por qué más títulos no implica más variedad?**
 
 <details><summary>Respuesta</summary>
 
-La auditoría compara con criterios acordados y documenta evidencia; la opinión puede no tener ni uno ni otra.
+Porque pueden repetir fórmula, origen y tema. La variedad atiende a diferencias y no solo a cantidad.
 
 </details>
 
-**2. ¿Por qué fijar criterios antes?**
+**2. ¿Es la concentración siempre negativa?**
 
 <details><summary>Respuesta</summary>
 
-Para no elegir la vara según el resultado y para juzgar solo lo que correspondía en su momento.
+No. Puede reducir o mantener la variedad según cómo actúe y puede aportar inversión y distribución; se evalúa con datos.
 
 </details>
 
-**3. ¿Qué haces si auditas tu propio trabajo?**
+**3. ¿Por qué averiguar la propiedad de los sellos?**
 
 <details><summary>Respuesta</summary>
 
-Dejar tiempo, escribir criterios antes, pedir revisión parcial externa y declararlo.
+Porque varios sellos pueden pertenecer a un grupo y la pluralidad aparente sería engañosa. Debe fecharse, porque cambia.
 
 </details>
 
-**4. ¿Qué significa «no se encontró»?**
+**4. ¿Qué mide la razón de concentración?**
 
 <details><summary>Respuesta</summary>
 
-Que no apareció en lo revisado; no prueba que no exista.
+La parte que suman los actores más grandes. No informa sobre voces ni temas.
 
 </details>
 
-**5. ¿Cuáles son las cuatro piezas de un hallazgo?**
+**5. ¿Cuándo el índice de Herfindahl-Hirschman engaña?**
 
 <details><summary>Respuesta</summary>
 
-Criterio, evidencia, impacto y recomendación.
+Cuando se aplica a una muestra pequeña o mal definida como si fuera un mercado y se usan umbrales ajenos.
 
 </details>
 
-**6. ¿Cómo separas riesgo y hallazgo?**
+**6. ¿Cómo influye una lista de más vendidos en la visibilidad?**
 
 <details><summary>Respuesta</summary>
 
-El hallazgo describe una diferencia actual; el riesgo, algo que podría ocurrir, con probabilidad e impacto.
+Puede reforzar lo ya vendido si la lista decide qué se muestra, creando un círculo.
 
 </details>
 
-**7. ¿Qué va en la primera página?**
+**7. ¿Qué frase hace prudente una conclusión?**
 
 <details><summary>Respuesta</summary>
 
-Las conclusiones más importantes, en especial lo urgente, legibles sin el resto y coherentes con él.
+Una que dice en qué muestra, en qué fecha y con qué límites se observó.
+
+</details>
+
+**8. ¿Qué papel tienen las bibliotecas?**
+
+<details><summary>Respuesta</summary>
+
+Eligen con criterios distintos del mercado y pueden acercar obras poco vendidas; sus compras también se pueden auditar.
 
 </details>
 
@@ -418,82 +377,77 @@ Las conclusiones más importantes, en especial lo urgente, legibles sin el resto
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Auditoría | audit | Comparación documentada con criterios acordados. |
-| Alcance | scope | Límites de lo que se revisa. |
-| Criterio de auditoría | audit criterion | Referencia con la que se compara. |
-| Evidencia de auditoría | audit evidence | Información verificable que sostiene un hallazgo. |
-| Hallazgo | finding | Resultado de contrastar evidencia con criterio. |
-| No conformidad | nonconformity | Incumplimiento de un criterio. |
-| Muestreo | sampling | Revisión de una parte elegida de un conjunto. |
-| Plan de acción | action plan | Acciones con responsable, plazo y comprobación. |
+| Bibliodiversidad | bibliodiversity | Variedad de títulos, voces, lenguas y editoriales disponibles. |
+| Concentración | concentration | Acumulación de participación en pocos actores. |
+| Participación | market share | Parte de un total que corresponde a un actor. |
+| Razón de concentración | concentration ratio | Suma de las participaciones de los mayores. |
+| Índice de Herfindahl-Hirschman | Herfindahl-Hirschman index | Suma de los cuadrados de las participaciones. |
+| Visibilidad | discoverability | Posibilidad de que una obra sea encontrada. |
+| Precio fijo del libro | fixed book price | Régimen que limita los descuentos, donde existe. |
+| Muestra | sample | Parte observada de un conjunto. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el informe de auditoría con hallazgos, riesgos y acciones priorizadas. Cada hallazgo se redacta con evidencia, impacto y recomendación, y se separa lo urgente de lo deseable.
+El artefacto es `analisis-variedad.md`: análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes.
 
 Lista de verificación:
 
-- Alcance, criterios y público escritos antes de revisar.
-- Evidencia con origen y versión.
-- Las ocho áreas revisadas o declaradas fuera.
-- Hallazgos con cuatro piezas y fortalezas.
-- Riesgos separados de hechos.
-- Prioridades justificadas y plan con responsables.
-- Limitaciones y relación del auditor declaradas.
+- Pregunta, muestra, fecha y criterio declarados.
+- Categorías definidas y «no se sabe».
+- Cálculos reproducibles con cifras absolutas.
+- Propiedad de sellos comprobada o marcada como pendiente.
+- Observaciones cualitativas.
+- Límites y una medida comprobable.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Base | Sin criterios | Criterios escritos | Criterios con origen |
-| Hallazgos | Opiniones | Evidencia e impacto | Verificables y equilibrados |
-| Prioridad | Lista plana | Niveles | Razones y orden ejecutable |
-| Seguimiento | Ninguno | Plan | Fecha y prueba de cumplimiento |
+| Datos | Impresiones | Muestra y cálculo | Repetidos en el tiempo |
+| Interpretación | Generaliza | Prudente | Considera el argumento contrario |
+| Acción | Deseos | Medida concreta | Con revisión y posible fallo previsto |
 
 ## Límites
 
-Esta auditoría es interna y formativa: no certifica conformidad con normas ni sustituye auditorías contables, legales o técnicas hechas por profesionales habilitados. Las obligaciones sobre derechos, accesibilidad, fiscalidad y datos dependen de la ley aplicable; no es asesoría legal.
+No se hace aquí un análisis de competencia ni se interpretan umbrales legales. Las cifras de mercado, las políticas de precio y las reglas de plataformas cambian; verifica y fecha. No se presenta cómo funciona ningún algoritmo específico.
 
-El grado de formalidad varía: en una microeditorial basta un documento corto; en una organización con sistema de calidad hay procedimientos definidos.
+La medición de autoría por origen o identidad debe respetar la privacidad y la ley aplicable. Si usas IA para clasificar, puede inventar propiedades de sellos o identidades: comprueba cada dato y declara su uso. En accesibilidad, incluye en el análisis los formatos accesibles, que son parte de la variedad. En derechos, no publiques fotos de cubiertas o listas de terceros sin permiso si las licencias lo impiden.
 
-Sobre ética: protege la confidencialidad y no uses la auditoría para represalias. Sobre IA: puede ayudar a comparar listas, pero no decide hallazgos, y cada coincidencia se verifica. Sobre accesibilidad: el informe debe poder leerse sin depender del color.
+### ¿Qué puedo hacer si no tengo datos de ventas?
 
-### ¿Debo entregar la evidencia junto con el informe?
+Trabaja con catálogo, disponibilidad y espacio, y dilo. No inventes ventas.
 
-Depende de quién lo lea y de lo sensible que sea. Lo habitual es citar en cada hallazgo dónde está la evidencia y guardarla aparte, con acceso limitado a quienes la necesiten. No adjuntes contratos ni datos personales a un documento que circulará. Lo que sí debe ocurrir es que otra persona autorizada pueda abrir lo citado y ver lo mismo que viste.
+### ¿Puedo usar datos de una lista pública de ventas?
 
-Conserva la evidencia el tiempo que requieran tus obligaciones y no más del necesario; el plazo depende de la ley y de las políticas de la organización.
+Puedes, si citas la fuente, la fecha y lo que incluye, y si las condiciones de uso lo permiten. No mezcles listas con criterios distintos como si fueran una sola: unas cuentan ejemplares, otras importes, unas canales físicos y otras digitales. Anota la diferencia junto a la cifra y no calcules totales entre ellas.
 
-### ¿Cuánto debe durar una auditoría?
+### ¿Sirve comparar mi librería con una cadena?
 
-Lo que permita el alcance. Reduce el alcance antes que la calidad de la evidencia.
+Con cautela. Tienen tamaños, públicos y acuerdos distintos, así que la diferencia puede deberse a la escala y no a una decisión. Es más útil compararte contigo en otro momento, o con un establecimiento parecido que use la misma regla de clasificación y acepte compartirla. Si aun así comparas, di en qué se diferencian las dos muestras antes de dar cualquier cifra y evita presentar una como ejemplo y la otra como culpable.
 
-### ¿Puedo auditar un libro de otra editorial ya publicado?
+### ¿Todo el mundo debería querer más variedad?
 
-Sí, como ejercicio con lo que es público: el ejemplar, la ficha en tiendas y catálogos, la accesibilidad del archivo que compraste. No podrás auditar contratos ni costos, y no debes presentar tus observaciones como hechos sobre su proceso, que no conoces. Declara esa limitación y evita publicar acusaciones; una observación sobre una errata no prueba un problema de gestión. Para un ejercicio formativo conviene usar tus propios proyectos o material ficticio.
-
-### ¿Qué hago si no hay criterios escritos?
-
-Acuerda criterios razonables antes de mirar y declara que se definieron después del proyecto. Los hallazgos serán oportunidades de mejora más que incumplimientos.
+Hay debate sobre cuánta y de qué. Lo que sí se puede pedir es que las decisiones se hagan con información y se expliquen.
 
 ## Fuentes
 
-- Organización Internacional de Normalización, ISO 19011, Directrices para la auditoría de sistemas de gestión. Qué respalda: la referencia general a la organización de auditorías y programas; verificar edición vigente (sugerida, no consultada en esta versión).
-- W3C, *EPUB Accessibility 1.1*, Recomendación. Qué respalda: requisitos de accesibilidad y metadatos que pueden servir de criterio en el área digital (oficial, consultada el 2026-12-27). https://www.w3.org/TR/epub-a11y-11/
-- Committee on Publication Ethics (COPE), principios de buenas prácticas editoriales. Qué respalda: criterios de integridad en publicaciones, sobre todo académicas (sugerida, no consultada en esta versión).
-- James Reason, *Managing the Risks of Organizational Accidents*, 1997. Qué respalda: la mirada a fallos de proceso y barreras antes que a personas (sugerida, no consultada en esta versión).
+- UNESCO, *Convención sobre la protección y la promoción de la diversidad de las expresiones culturales*, 2005, https://www.unesco.org/creativity/en/2005-convention. Qué respalda: un marco internacional sobre diversidad de expresiones culturales (oficial, consultada el 2026-12-27).
+- Alianza Internacional de Editores Independientes, textos sobre bibliodiversidad. Qué respalda: el uso del término y su definición en el sector independiente (sugerida, no consultada en esta versión).
+- Susan Hawthorne, *Bibliodiversity: A Manifesto for Independent Publishing*, 2014. Qué respalda: la reflexión sobre bibliodiversidad desde editoriales independientes (sugerida, no consultada en esta versión).
+- André Schiffrin, *La edición sin editores*, 2000. Qué respalda: la crítica a los efectos de la concentración en la edición (sugerida, no consultada en esta versión).
+- Guías de autoridades de competencia sobre índices de concentración. Qué respalda: la definición del índice de Herfindahl-Hirschman en análisis de mercados (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Usa Rúbricas de evidencia y Registro de errores y mejora continua, se apoya en los simuladores y prepara la Certificación interna de competencias. Para los derechos, vuelve al bloque de propiedad intelectual; para accesibilidad, al de publicación digital.
+Esta clase se une a Panorama de la industria editorial y a Representación, diversidad e inclusión, y tiene mucho que ver con Condiciones laborales en la cadena editorial, porque sin condiciones dignas muchas voces no se sostienen.
 
-El siguiente paso es Certificación interna de competencias. Allí reunirás portafolio, rúbricas, simuladores y esta auditoría en un informe de nivel por competencia.
+El siguiente paso es Lenguas minoritarias y pueblos originarios en edición. La variedad de lenguas pide algo más que medir: trabajar con comunidades. Guarda `analisis-variedad.md`; su forma de concluir con prudencia te servirá en la política institucional.
 
 ---
 
 <div align="center">
 
-**[← Clase 49.10](../../49/10/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.12 →](../../49/12/README.md)**
+**[← Clase 49.10](../../49/10/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.12 →](../../49/12/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

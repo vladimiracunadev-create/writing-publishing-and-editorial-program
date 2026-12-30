@@ -1,362 +1,361 @@
 <div align="center">
 
-# 📗 Clase 42.03 — Análisis de mercado del libro
+# 📗 Clase 42.03 — Scriptoria, copistas y bibliotecas medievales
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 3 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 3 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.02](../../42/02/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.04 →](../../42/04/README.md)**
+**[← Clase 42.02](../../42/02/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.04 →](../../42/04/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-Traes dos piezas de las clases anteriores: un inventario de fuentes con sus límites y una tabla de indicadores de tus títulos. Ambas miran hacia dentro. Ahora necesitas mirar el espacio donde esos libros compiten: cuánto se compra, por qué vías, quién más está ahí y qué está cambiando. De las clases sobre géneros y tipos de libros traes la idea de categoría, y de las clases de marketing, la de público y posicionamiento.
+En Códice y libro manuscrito construiste un objeto de hojas plegadas y cosidas. Lo llenaste de texto copiando a mano, quizá deprisa, y probablemente cometiste algún error sin notarlo. Esta clase se ocupa de eso: de quién copiaba los libros en la Europa medieval y en su entorno, en qué condiciones, con qué costo y con qué consecuencias para los textos que hoy leemos.
 
-El caso conductor es **Ediciones Faro de Tinta**, editorial inventada de divulgación y narrativa breve. Su editora ficticia, Lucía Paredes, quiere proponer un libro sobre fauna marina del litoral para adultos curiosos. La gerencia pregunta: «¿Qué tan grande es el mercado?». Alguien responde «enorme, todos aman el mar»; otra persona dice «diminuto, la divulgación no vende». Ambas frases son opiniones sin medida. El trabajo de esta clase es reemplazarlas por una estimación con supuestos a la vista.
+Necesitas de clases previas tres ideas: la diferencia entre folio y página, la distinción entre lo que da la forma del libro y lo que añaden las ayudas de consulta, y la cautela de que lo conservado es una muestra de lo que hubo.
 
-Vas a producir `informe-segmento.md`: un informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. Todas las cifras del ejemplo son inventadas para practicar el método y no describen ningún país real.
+El caso que nos acompañará es inventado. Ignacio Paredes corrige textos en una pequeña editorial y prepara la reedición de un folleto antiguo del que existen tres ejemplares mecanografiados que no coinciden. En uno dice «la feria se abre en la plaza», en otro «la feria se abre en la playa» y en el tercero falta la frase entera. Una compañera le sugiere elegir la versión más repetida. Ignacio sospecha que no es tan sencillo y decide aprender cómo razonan quienes reconstruyen textos a partir de copias.
+
+Vas a producir `ficha-manuscrito.md`: la ficha de un manuscrito medieval real con su soporte, su copista o taller hasta donde se sepa, su contenido y los tipos de error que cabe esperar en él, con la procedencia de cada dato.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Delimitar un mercado con género, público, idioma, formato, canal y territorio.
-2. Distinguir mercado total, mercado atendible y porción que razonablemente puedes obtener.
-3. Estimar el tamaño por dos caminos y explicar por qué discrepan.
-4. Construir un cuadro de competidores con criterios comparables.
-5. Describir los canales por los que se compra y cómo condicionan precio y visibilidad.
-6. Separar una tendencia sostenida de un pico o una moda, y declarar el grado de confianza.
+1. Describir quiénes copiaban libros en la Edad Media, en qué lugares y con qué fines.
+2. Estimar de forma razonada qué costaba un manuscrito en materiales y trabajo, sin inventar precios.
+3. Reconocer y nombrar los principales tipos de error de copia y explicar su mecanismo.
+4. Razonar, a partir de errores compartidos, el parentesco probable entre varias copias.
+5. Distinguir las funciones de una biblioteca medieval y sus formas de control y préstamo.
+6. Redactar la ficha de un manuscrito real separando dato documentado, inferencia y desconocido.
 
 ## Por qué importa
 
-Toda decisión de publicar es, lo digas o no, una apuesta sobre un mercado. Si no lo delimitas, la apuesta se hace sobre una imagen borrosa: «a la gente le gusta», «no hay nada parecido», «hay demasiada oferta». Esas frases no permiten calcular una tirada ni fijar un precio.
+Toda corrección de textos nace de una comparación: entre lo escrito y lo que debería estar escrito. Los copistas y quienes revisaban sus copias se enfrentaron a ese problema sin originales impresos, sin fotocopias y a menudo sin poder consultar al autor. Sus errores siguen un patrón que hoy reaparece cuando alguien transcribe una entrevista, teclea una cita o pega un párrafo.
 
-La delimitación también protege de dos errores opuestos. El primero es creer que un mercado grande garantiza ventas; una categoría enorme puede estar dominada por pocos títulos y canales a los que no llegas. El segundo es descartar un nicho porque es pequeño, cuando un nicho bien atendido puede sostener un libro con tirada corta y buen margen.
+Además, buena parte de la literatura, la filosofía, la ciencia y el derecho antiguos que conocemos ha pasado por manos de copistas. Cuando citas a un autor antiguo, citas el resultado de una cadena. Saber que la cadena existe cambia cómo presentas una cita y cómo juzgas una edición.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Delimitación | Se fijan fronteras explícitas | Sin ellas el tamaño no se puede estimar |
-| Tamaño | Cifra con supuestos y rango | Orienta tirada y presupuesto |
-| Atendible | Se recorta por canal y formato | Evita contar lectores inalcanzables |
-| Competidores | Se comparan rasgos concretos | Muestra huecos y saturación |
-| Canales | Cada vía tiene reglas y márgenes | El canal decide visibilidad y precio |
-| Tendencias | Se observan series, no anécdotas | Evita perseguir modas ya vencidas |
+| Lugar de copia | Monasterios, escuelas, talleres urbanos y cortes | Decide qué se copia y para quién |
+| Costo | Pieles, tintas, tiempo y decoración | Limita cuántos ejemplares existen |
+| Error de copia | El ojo, la mano y la memoria fallan de forma regular | Permite detectar y a veces reparar daños |
+| Parentesco entre copias | Los errores se heredan | Ayuda a ordenar testimonios |
+| Biblioteca | Guardar, prestar, catalogar, encadenar | Determina qué sobrevive y quién accede |
 
 ## La idea, paso a paso
 
-### Qué es un mercado para un libro
+### Cada ejemplar es único
 
-Un **mercado** es el conjunto de personas u organizaciones que podrían comprar algo, junto con las vías por las que lo hacen y la oferta entre la que eligen. No es un número guardado en alguna parte: es una construcción que tú defines para responder una pregunta. Si cambias la frontera, cambia el tamaño.
+Empecemos por lo que más cuesta imaginar. En una cultura del manuscrito no hay dos ejemplares idénticos. Dos copias del mismo tratado difieren en el reparto de las líneas, en la letra, en los errores, en las notas y a menudo en la selección de textos que las acompañan. Si tú y yo tenemos cada uno una copia, no puedo pedirte que mires la página doce: tu página doce no es la mía.
 
-Por eso el primer paso no es buscar datos sino **delimitar**. Cuatro fronteras mínimas. El **género o categoría**: divulgación científica, poesía, novela juvenil. El **público**: adultos curiosos, estudiantes de enseñanza media, especialistas. El **formato**: papel, EPUB, audio. El **territorio e idioma**: en español, en un país determinado o en varios. A estas suele sumarse el **canal**, que examinarás aparte.
+La consecuencia es doble. Cada ejemplar es un testimonio de un momento, un lugar y unas personas. Y cada acto de copia es una oportunidad de cambio. El texto no está fijado en ningún objeto concreto; vive repartido entre muchos que se parecen.
 
-Mira la diferencia. «El mercado de divulgación» es una frontera tan ancha que incluye astronomía, cocina científica, autoayuda con lenguaje de neurociencia y manuales escolares. «Divulgación de ciencias naturales para adultos, en español, en papel, vendida en librerías y ferias de tal territorio» es un mercado que puedes empezar a medir y a comparar.
+### Quién copiaba
 
-La frontera no se elige para que salga grande. Se elige para que describa a quienes realmente podrían considerar tu libro como alternativa. Una pregunta útil: si tu libro no existiera, ¿qué compraría esta persona en su lugar? Lo que responda marca el borde.
+La imagen más extendida es la del monje inclinado sobre su pupitre. Tiene fundamento y es incompleta.
 
-### Categorías comerciales y categorías de lectura
+En el mundo latino de la alta Edad Media, los **monasterios** fueron centros principales de copia. La regla atribuida a Benito de Nursia, del siglo sexto, prevé tiempos dedicados a la lectura, lo que exige libros. Casiodoro, en su fundación de Vivarium, también en el siglo sexto, escribió indicaciones para quienes copiaban y presentó la copia como un trabajo de valor religioso. Los libros servían al culto, a la formación y a la lectura espiritual.
 
-Las categorías que usan tiendas y catálogos son convenciones para ordenar. Los lectores no siempre las respetan: alguien compra un libro sobre fauna marina como regalo, como apoyo para clase o como lectura de viaje. Cuando delimites, combina la categoría comercial, que te permite buscar datos, con el uso que le dará el comprador, que te permite entender la decisión.
+Se llama **scriptorium** al lugar o al grupo donde se copiaba. No imagines siempre una gran sala especial: la palabra puede designar un espacio destinado a ello, pero en muchas casas la copia se hacía donde había luz y condiciones, y su organización varió mucho.
 
-Las clasificaciones temáticas normalizadas, como las que se emplean en los metadatos del libro, ayudan a buscar títulos comparables con criterio. Tienen versiones que se actualizan, de modo que conviene anotar cuál usaste. Una ficha sin versión no se puede repetir al año siguiente.
+También copiaron **mujeres**. Hay comunidades femeninas documentadas con actividad de copia e iluminación, y manuscritos firmados por copistas mujeres. Un estudio reciente identificó restos de un pigmento azul muy caro en el sarro dental de una mujer enterrada en un convento alemán, lo que se ha interpretado como indicio de su trabajo de pintura; es una interpretación de los investigadores, sugerente y no una biografía probada.
 
-### Mercado total, atendible y obtenible
+A partir de los siglos doce y trece, el crecimiento de las ciudades y de las **universidades** multiplicó la demanda de libros de estudio. Aparecieron copistas, iluminadores, pergamineros y libreros laicos que trabajaban por encargo. Muchos manuscritos de la baja Edad Media salieron de esos talleres urbanos.
 
-Es útil distinguir tres tamaños, de mayor a menor. El **mercado total** es toda la demanda de la categoría delimitada. El **mercado atendible** es la parte que tu oferta puede alcanzar con sus formatos, canales, idioma y condiciones. La **porción obtenible** es lo que puedes ganar en un plazo, con tus recursos y frente a la competencia. Los nombres en inglés que circulan son TAM, SAM y SOM.
+Fuera del mundo latino, los copistas bizantinos sostuvieron la transmisión de los textos griegos, y en el mundo islámico hubo una actividad de copia muy intensa, con oficios especializados en copiar y vender libros. Las tradiciones judías fijaron reglas estrictas para la copia de los rollos sagrados. Si tu ficha trata un manuscrito latino, dilo; no conviertas «medieval» en sinónimo de «monasterio europeo».
 
-La confusión habitual es presentar el total como si fuera tu objetivo. «El mercado es de cientos de miles de ejemplares; con que consigamos un 1 %...» es un razonamiento que suena modesto y no lo es: nada te dice que puedas acceder a ese 1 %. El camino para estimar tu porción empieza en lo que puedes tocar: librerías donde llegas, ferias donde estás, lectores que tienes en el boletín.
+**Contraejemplo.** «Todos los libros medievales los copiaron monjes» es falso para la baja Edad Media, y también «los monjes solo copiaban libros religiosos», porque en sus bibliotecas hubo autores clásicos, gramática, medicina y cómputo del calendario.
 
-![Tres capas anidadas: mercado total de la categoría, mercado que puedes atender y porción que razonablemente puedes obtener](../../../assets/diagramas/clases/42-03-1.svg)
+### La cadena de trabajo
 
-La figura muestra tres capas anidadas; lo que importa es que cada una está contenida en la anterior y se justifica por un recorte explícito. Sostiene la conclusión de que la cifra para decidir la tirada es la interior, no la exterior. Deja de valer si el recorte se hace con porcentajes elegidos al gusto: cada paso de una capa a otra necesita un supuesto escrito y discutible.
+Un manuscrito cuidado pasaba por varias manos o, al menos, por varias fases. Primero hacía falta un **modelo** o **ejemplar de partida**, llamado en latín *exemplar*. A veces había que pedirlo prestado a otra casa, con el riesgo y la demora que implicaba. Después se preparaba el pergamino y se pautaba. El copista escribía el texto y dejaba huecos para iniciales y títulos. Luego venía la revisión, la rúbrica, la iluminación y la encuadernación.
 
-### Estimar desde arriba
+![Secuencia de seis tareas para producir un manuscrito medieval, desde conseguir el modelo hasta encuadernar el volumen terminado](../../../assets/diagramas/clases/42-03-1.svg)
 
-El método **desde arriba** parte de una cifra global de una fuente y la recorta con porcentajes. Supón, con datos inventados, que un informe sectorial estima en 40.000 los ejemplares vendidos en un año en la categoría «divulgación de ciencias naturales» del territorio. Luego estimas que los temas marinos son el 5 %, es decir 2.000 ejemplares. Si tus canales cubren el 60 % de las ventas de la categoría, el atendible sería 1.200. Si, por recursos y competencia, apuntas a una porción del 15 %, el resultado es 180 ejemplares en un año.
+La cadena muestra que copiar es solo un eslabón. Se ve que la revisión es un paso propio, situado antes de la decoración, porque corregir sobre una página ya adornada es más arriesgado. Sostiene la conclusión de que un manuscrito es un producto de taller con división de tareas. Deja de valer si se toma como norma universal: en copias modestas o personales una sola persona hacía todo y no siempre había revisión.
 
-Escrito así, cada número se puede discutir. ¿De dónde sale el 5 %? Si la respuesta es «de la nada», entonces 180 también sale de la nada, por muy exacto que parezca. El método desde arriba es útil para situar el orden de magnitud y es frágil cuando los porcentajes son inventados. Márcalos como supuestos y, cuando puedas, reemplázalos por datos.
+Cuando el tiempo apremiaba, se podía repartir un modelo por cuadernos entre varios copistas. En varias ciudades universitarias se organizó el sistema llamado de la **pecia**, «pieza»: un ejemplar de referencia, revisado, se dividía en partes sueltas que los estudiantes o copistas alquilaban una a una. Así muchas personas copiaban a la vez la misma obra sin inmovilizar el libro entero. Fíjate en las dos consecuencias: aumentaba la velocidad y los errores del ejemplar de alquiler se propagaban a todas las copias que salían de él.
 
-Atención a la cifra inicial. Un informe puede hablar de facturación y no de ejemplares, de ventas en un panel y no en el total, o de un año distinto. Antes de recortar, confirma qué mide, como viste en la clase sobre fuentes.
+### El costo: pieles, tiempo y color
 
-### Estimar desde abajo
+No hay un precio medieval del libro que puedas citar sin contexto: las monedas, las épocas y las calidades varían demasiado. Sí puedes razonar la estructura del costo.
 
-El método **desde abajo** suma unidades concretas. Enumera los puntos de venta y ocasiones donde podrías vender y, para cada uno, una cantidad razonable basada en experiencia propia o en comparables.
+El primer componente es el **pergamino**. De una piel se obtiene un número limitado de bifolios, que depende del tamaño del libro. Un volumen grande podía requerir las pieles de muchos animales; para una biblia de gran formato se habla con razón de rebaños enteros, aunque la cifra exacta depende del ejemplar y conviene no inventarla.
 
-Para el libro marino de Faro de Tinta, con supuestos inventados: 40 librerías atendidas, a razón de 4 ejemplares al año cada una, 160; 6 ferias con 15 ejemplares cada una, 90; ventas por la web y el boletín, 50. Total: 300 ejemplares.
+El segundo es el **tiempo de trabajo**. Copiar a mano con letra cuidada es lento. El rendimiento variaba con la escritura, la dificultad y las horas de luz; algunos copistas anotaron cuándo empezaron y terminaron, y esas notas permiten estimaciones caso por caso.
 
-La fuerza del método está en que cada sumando se puede revisar con datos propios: ¿cuántos ejemplares de un título parecido vendió una librería media el año pasado? Su debilidad es que suele sumar optimismos: se supone que todas las librerías aceptarán el libro, que ninguna devolverá y que las ferias serán buenas. Aplica un descuento explícito por rechazo y devolución, y muéstralo.
+El tercero son las **tintas y pigmentos**. La tinta negra más habitual, la ferrogálica, se preparaba con agallas vegetales y sales de hierro. Los colores iban desde los comunes hasta otros muy costosos, como el azul obtenido del lapislázuli, procedente de Asia. El oro se aplicaba en láminas muy finas o en polvo.
 
-![Dos métodos de estimación del tamaño: partir de una cifra global y recortar, o sumar puntos de venta y compras esperadas](../../../assets/diagramas/clases/42-03-2.svg)
+El cuarto es la **encuadernación**, con madera, piel y metal.
 
-La comparación contrapone dos caminos que responden a la misma pregunta con insumos distintos. La conclusión que sostiene es que conviene hacer ambos, porque cuando coinciden en orden de magnitud la estimación gana apoyo y cuando discrepan te indican qué supuesto revisar. Deja de valer si ambos usan el mismo dato de origen: entonces coinciden por construcción y no se validan.
+La consecuencia es que la escasez de libros no era un descuido. Cada ejemplar competía por recursos. Eso ayuda a entender por qué se abreviaba, por qué se raspaban textos viejos para reutilizar el soporte y por qué los libros se prestaban con garantías.
 
-### Qué hacer con la discrepancia
+### Las letras y su función
 
-En el ejemplo, desde arriba salen 180 y desde abajo 300. No las promedies. Busca la causa. Puede ser que el 15 % de porción sea demasiado prudente, que las 40 librerías sean demasiadas, que las ferias vendan libros que el informe sectorial no cuenta o que el 5 % de temas marinos esté subestimado. Cada hipótesis se puede comprobar: pidiendo a cinco librerías cuánto venden de libros marinos, revisando el detalle de tus ferias o preguntando qué cubre el informe.
+Las formas de escritura cambiaron según épocas y regiones. En la época carolingia, a finales del siglo octavo y en el noveno, se difundió la **minúscula carolina**, clara y regular, asociada a un impulso de reforma que buscaba textos más correctos para la liturgia y la enseñanza. Siglos después, los humanistas italianos la tomaron por antigua romana y la imitaron, y de ahí descienden en parte las letras redondas que ves en esta pantalla.
 
-La salida más honesta es un **rango** con escenarios: bajo 180, medio 240, alto 300, y la condición que distingue cada uno. Un rango no es indecisión: es la forma de decir cuánto sabes. En el caso del libro marino, el rango justifica una tirada corta con reposición antes que una grande.
+En las universidades de la baja Edad Media se usaron escrituras góticas compactas, con muchas abreviaturas, que ahorraban pergamino. La letra es una decisión de economía, de legibilidad y de identidad. La misma tensión existe hoy cuando eliges un cuerpo de letra pequeño para reducir páginas.
 
-### Mapa de competidores
+### Los errores y su mecanismo
 
-Un **competidor** es cualquier oferta que el comprador podría elegir en lugar de la tuya. Para analizarlos, construye una tabla con criterios comparables: título, editorial, año, público, extensión, formato, precio, rasgo diferencial, canales donde se ve. Selecciona entre cinco y diez comparables; más no aportan si no los analizas.
+Quien copia no comete errores al azar. La lectura, la retención en la memoria, el dictado interior y la escritura tienen puntos débiles conocidos.
 
-Observa lo que sí puedes observar: qué está disponible hoy, a qué precio se ofrece, cómo se describe, qué dicen las reseñas sobre carencias. No puedes observar, salvo que tengas la fuente, cuánto venden. Un puesto en un ranking de tienda depende de la categoría, del momento y de reglas no publicadas, así que no lo conviertas en unidades vendidas.
+El **salto de igual a igual** ocurre cuando dos líneas terminan o empiezan con la misma palabra: el copista lee la primera, escribe, vuelve la vista y la coloca sobre la segunda. Todo lo intermedio desaparece. Verás que se le llama *homeoteleuton* cuando la coincidencia está en los finales.
 
-Una decisión importante es separar **comparables** de **referentes aspiracionales**. El libro más famoso de la categoría puede servirte para aprender, pero no para estimar tus ventas si detrás tiene un autor mediático o una campaña fuera de tu alcance.
+La **haplografía** consiste en escribir una sola vez lo que debía ir dos; la **ditografía**, en escribir dos veces lo que iba una.
 
-![Cuatro cuadrantes que cruzan cercanía temática alta o baja con canal compartido o distinto para clasificar competidores](../../../assets/diagramas/clases/42-03-3.svg)
+Las **confusiones de forma** dependen de la escritura del modelo: letras que se parecen, grupos de trazos verticales que no se distinguen, abreviaturas mal resueltas. Las **confusiones de sonido** aparecen cuando el copista se dicta mentalmente o copia al dictado y escribe algo que suena igual.
 
-El cuadro cruza cercanía temática y canal. Lo que se ve es que dos libros sobre el mismo tema pueden no competir si no llegan a las mismas mesas, y que un libro de otro tema sí te disputa espacio si ocupa la misma. Sostiene la idea de que competir es competir por atención, espacio y dinero. Deja de valer si las categorías se vuelven rígidas: en una tienda en línea el «canal» es un algoritmo que mezcla temas, y la frontera es más porosa.
+La **trivialización** es la más traicionera: ante una palabra rara o una construcción difícil, la persona escribe, sin darse cuenta o a propósito, algo más familiar. El resultado tiene sentido y por eso no salta a la vista. De ahí la regla de prudencia que los filólogos llaman *lectio difficilior*: entre dos variantes, la más difícil puede ser la original, porque es más probable que alguien la simplificara que lo contrario. Es una orientación, no una ley: una lectura difícil puede ser sencillamente un disparate.
 
-### Canales: por dónde llega el comprador
+Existe además la **interpolación**: una nota escrita al margen para explicar algo pasa, en una copia posterior, al interior del texto. El lector futuro ya no sabe que eran dos voces.
 
-Cada canal tiene sus propias reglas. La **librería** recomienda, expone en mesa y devuelve. La **distribuidora** concentra la logística a cambio de un descuento. La **feria** permite hablar con el lector y vender a precio pleno, con costos de puesto y tiempo. La **venta directa** por la web deja mayor margen y exige generar el tráfico. Las **tiendas en línea** y las plataformas tienen comisiones y algoritmos que condicionan la visibilidad. Las **compras institucionales**, de bibliotecas o programas de lectura, tienen plazos y requisitos propios.
+![Cuatro tipos de error de copia: omitir por salto, repetir, confundir por parecido y corregir lo que no se entiende](../../../assets/diagramas/clases/42-03-3.svg)
 
-Al analizar un mercado, pregunta por canal: ¿cuánto pesa en la categoría?, ¿qué descuento o comisión exige?, ¿qué condiciones de devolución tiene?, ¿qué necesitas para entrar? Un mercado atendible depende más de la respuesta a la última pregunta que del tamaño total.
+Los cuatro cuadrantes reúnen tropiezos con causas distintas. Se ve que los dos primeros alteran la cantidad de texto y los dos últimos alteran su contenido. Sostiene una conclusión práctica: cada clase de error se busca de manera diferente, contando líneas en un caso y sospechando de lo demasiado fácil en otro. Deja de valer si se usa como lista completa; faltan los daños materiales, las hojas perdidas o mal cosidas y las alteraciones deliberadas.
 
-### Tendencias, modas y estacionalidad
+### Revisar: los correctores de entonces
 
-Una **tendencia** es un cambio sostenido en una dirección durante varios periodos. Una **moda** sube deprisa y baja también. La **estacionalidad** es un patrón que se repite cada año. Confundirlas cuesta dinero: quien publica para una moda suele llegar cuando la curva ya cae, porque un libro tarda meses en producirse.
+Muchos manuscritos muestran correcciones: palabras raspadas y reescritas, añadidos entre líneas, frases omitidas puestas al margen con un signo que indica dónde van, puntos bajo las letras sobrantes para anularlas. Hubo personas encargadas de cotejar la copia con su modelo.
 
-Para sospechar de una tendencia, mira al menos tres o cuatro periodos comparables y pregúntate si el cambio aparece en más de una fuente. Para identificar estacionalidad, compara el mismo mes entre años. Un anuncio, una serie de televisión o una efeméride pueden explicar un salto sin que haya interés duradero.
+Aquí nacen dos hábitos que sigues usando. El primero es la **llamada**: un signo en el texto y otro igual junto a la corrección. El segundo es la distinción entre **corregir contra el modelo** y **corregir por criterio propio**. Cotejar devuelve la copia a su fuente. Enmendar lo que «suena mal» puede introducir un error nuevo con aspecto de acierto.
 
-No necesitas pronosticar el futuro para tomar una decisión sensata. Basta con preguntar: si la moda termina en seis meses, ¿el libro sigue teniendo lectores? Un libro sobre fauna de un litoral puede ser de fondo; uno sobre una noticia reciente probablemente no.
+Ignacio puede aprender mucho de esta diferencia. Si cambia «playa» por «plaza» porque le parece lógico, está enmendando. Si encuentra el programa de la feria de aquel año y allí figura el lugar, está comprobando con un testimonio independiente.
 
-### Huecos y saturación
+### Reconstruir a partir de copias
 
-Un **hueco** es una necesidad de un público que la oferta actual no atiende bien. Una **saturación** es una oferta abundante y parecida que compite por los mismos compradores. Ni el hueco garantiza demanda ni la saturación la niega: una categoría llena puede tener compradores fieles, y un hueco puede existir porque a nadie le interesa.
+¿Qué hace un editor cuando tiene varias copias y ningún original? La **crítica textual** ofrece un procedimiento. Se cotejan los **testigos**, es decir, las copias conservadas, y se anotan las **variantes**. Luego se buscan errores significativos: aquellos que difícilmente dos personas cometerían por separado. Si dos manuscritos comparten una laguna extraña, es probable que desciendan de un mismo antecesor que la tenía.
 
-Para distinguir un hueco real, busca evidencias de demanda, no solo de ausencia: preguntas repetidas de lectores, libreros que piden el tema, búsquedas en tu propia web, asistencia a charlas. Si la única prueba es «no encontré nada parecido», considéralo una hipótesis.
+Con esas relaciones se puede dibujar un árbol, llamado **estema**. El método está asociado, en su formulación clásica, a la filología alemana del siglo diecinueve y al nombre de Karl Lachmann, aunque fue obra de varias personas y ha recibido críticas importantes.
 
-### Compradores, usuarios y quienes deciden
+![Esquema de generaciones de copias en que los errores se heredan desde un antecesor perdido hasta los manuscritos conservados](../../../assets/diagramas/clases/42-03-2.svg)
 
-En muchos libros quien paga no es quien lee. Un libro infantil lo compra un adulto y lo usa una niña; un manual escolar lo elige un docente y lo paga una familia; una guía para un parque puede comprarla una municipalidad que la regala. Cuando delimites un mercado, pregunta por separado quién **decide**, quién **paga** y quién **usa**.
+El esquema representa generaciones. Se ve que los manuscritos conservados están abajo y que los niveles superiores se infieren, porque no se conservan. Sostiene la idea de que la mayoría no decide: diez copias descendientes de un mismo modelo defectuoso valen, como testimonio, lo que ese modelo. Deja de valer cuando hay **contaminación**, es decir, cuando un copista usó dos modelos y mezcló lecturas, o cuando la obra circuló en versiones distintas que no derivan de un original único, como ocurre con parte de la literatura de transmisión oral.
 
-Esta distinción cambia canales y argumentos. Si la compra la decide un docente, la librería de barrio puede pesar poco y el contacto con establecimientos mucho. Si la decide una institución, hay plazos de presupuesto y requisitos administrativos que definen cuándo puede ocurrir la venta. Un análisis que solo describe al lector ideal deja fuera a quien firma la orden.
+De aquí sale la respuesta para Ignacio. Contar ejemplares no basta. Si el segundo y el tercero se copiaron del primero, los tres cuentan como uno. Hay que averiguar quién copió de quién.
 
-En el libro marino de Faro de Tinta conviven al menos tres compradores: el adulto que lo quiere para sí, la persona que busca un regalo de viaje y la escuela o biblioteca que lo adquiere para su colección. Cada uno responde a señales distintas. El regalo depende del momento del año y de la presentación física; la biblioteca, del catálogo, de la descripción y del precio por unidad en compras múltiples. No sumes a los tres como si fueran uno.
+### Las bibliotecas medievales
 
-### Entrevistas breves como evidencia de demanda
+Una biblioteca monástica de tamaño corriente podía reunir unas decenas o unos cientos de volúmenes; las más grandes llegaron a más. Conviene no dar cifras concretas de una casa sin consultar un estudio sobre ella.
 
-Cuando los datos públicos no existen, una pequeña investigación propia aporta mucho si se hace con cuidado. Conversa con cinco libreros y diez lectores potenciales. No preguntes «¿te gustaría un libro sobre el mar?», porque casi todos dirán que sí por cortesía. Pregunta por conductas pasadas: «¿Cuál fue el último libro de naturaleza que compraste o vendiste?», «¿Alguien te ha pedido algo de este tema?», «¿Qué hiciste cuando no lo tenías?».
+Los libros se guardaban en armarios o arcones, y con el tiempo en salas propias. Se hacían **inventarios** y catálogos, a veces simples listas de propiedad. Algunas bibliotecas de la baja Edad Media encadenaban los volúmenes de consulta a los pupitres para que todos pudieran usarlos sin llevárselos. El préstamo fuera de la casa podía exigir una prenda de valor. Muchos libros llevan notas de propiedad, a veces acompañadas de maldiciones contra quien los robara.
 
-Las conductas declaradas sobre el pasado son mejores que las intenciones sobre el futuro, aunque ninguna es perfecta. Anota lo que te dicen con sus palabras y guarda la diferencia entre lo que ocurrió y lo que la persona opina que pasaría. Cinco conversaciones no miden porcentajes: sirven para descubrir motivos, obstáculos y palabras que la gente usa, algo que luego puedes convertir en una pregunta medible.
+La función de la biblioteca no era solo conservar. Era proveer la lectura del culto y del estudio, suministrar modelos para copiar y representar el prestigio de la institución. La clase Historia de las bibliotecas sigue este hilo hasta hoy.
 
-### Señales indirectas y sus trampas
+El préstamo de modelos entre casas tejió una red. Una obra podía viajar de un monasterio a otro, ser copiada y volver. Cuando una red así se rompe por una guerra, un incendio o el cierre de una institución, las obras que existían en un solo ejemplar quedan en peligro.
 
-Hay señales que no miden ventas y, aun así, orientan. El número de actividades sobre un tema en bibliotecas y centros culturales, la frecuencia con que aparece en programas escolares, las búsquedas en tu propia web, las consultas en ferias y las listas de espera. Cada una tiene un sesgo: las búsquedas en tu web provienen de quienes ya te conocen; la asistencia a una charla gratuita no implica disposición a pagar; un tema presente en un programa escolar puede resolverse con material que ya existe.
+### La voz de quien copiaba
 
-Úsalas como un conjunto. Si tres señales independientes suben a la vez, hay más motivo para creer en una demanda que si solo una lo hace. Y escribe para cada una qué la haría engañosa. Ese ejercicio, breve, evita que la suma de señales débiles se convierta en una certeza que nadie comprobó.
+Algunos copistas añadían al final una nota, el **colofón**, con su nombre, la fecha, el lugar, una petición de oraciones o una queja sobre el frío, el cansancio o el dolor de espalda. Son testimonios valiosos y conviene leerlos con atención crítica: hay fórmulas repetidas que se copiaban de unos a otros, y un colofón puede haber pasado intacto a una copia posterior, con lo que la fecha que ves no es la del objeto que tienes delante.
 
-### Actualizar el análisis
+Esta última observación es un buen ejemplo de razonamiento histórico. El dato está en el manuscrito, pero lo que prueba depende de saber si fue escrito para él.
 
-Un análisis de mercado caduca. Cambian los precios, entran y salen competidores, se abre o cierra un canal. Guarda la fecha de cada dato y define cuándo vas a revisar el informe: antes de decidir la tirada, al recibir las devoluciones del primer semestre o al cumplir un año. Si vuelves a él sin fechas, no sabrás qué sigue siendo cierto.
+### Iluminar: imagen y orientación
 
-Actualizar no es rehacer todo. Basta con revisar las fronteras, comprobar los comparables y confrontar la estimación previa con lo que ocurrió. Comparar lo estimado con lo real es la mejor escuela de estimación que existe, y casi nadie la hace. Anota la diferencia y la causa probable, sin ocultar los errores.
+**Iluminar** un manuscrito es decorarlo con color y, en sentido estricto, con metales que reflejan la luz. La decoración tenía funciones: marcar jerarquías, ayudar a localizar secciones, enseñar, honrar el texto y mostrar la riqueza de quien encargaba. Una inicial grande es a la vez adorno y señal de navegación.
 
-### Territorio, idioma y circulación
+El iluminador a menudo era otra persona que el copista. En algunos libros quedan las indicaciones diminutas que le decían qué letra pintar, o huecos que nunca se rellenaron. Esos huecos cuentan una historia de producción interrumpida: faltó tiempo, dinero o interés.
 
-«En español» no define un mercado único. Los países hispanohablantes difieren en poder adquisitivo, impuestos, hábitos de compra, redes de librerías y costos de envío. Un libro impreso en un país puede resultar muy caro en otro al sumar transporte y aduana, mientras un archivo digital cruza fronteras con menos fricción, aunque sujeto a las condiciones de cada tienda y a los derechos territoriales del contrato.
+Como editor puedes reconocer la misma relación entre texto, diseño e imagen: cuando se trabajan en fases separadas, hacen falta instrucciones explícitas y una revisión final del conjunto.
 
-Por eso, si tu análisis habla de «el mercado en español», descompónlo. Pregunta en qué países podrás vender físicamente, en cuáles solo digitalmente y en cuáles ni eso. Revisa también qué derechos tienes: publicar en un territorio para el que no tienes licencia no es una oportunidad de mercado, es un problema legal que depende de la ley aplicable y del contrato. Y ajusta los comparables: un título exitoso en otro país puede no haber circulado en el tuyo, o haberlo hecho con otro precio y otra edición.
+### Qué cambia según tu papel
 
-El vocabulario también importa. La fauna de un litoral tiene nombres locales distintos según la región, y un libro que usa solo los de un país puede resultar ajeno en otro. No es una cuestión estadística, pero condiciona a quién llega.
+Como **lector**, recuerda que una frase antigua famosa ha pasado por copias y ediciones, y que distintas ediciones pueden diferir. Como **autor**, conserva tus versiones con fecha: serás tu propio testimonio cuando haya dudas. Como **editor o corrector**, coteja antes de enmendar y registra cada cambio. Como **archivero de tu propio proyecto**, anota de dónde salió cada archivo; la contaminación entre versiones es el problema moderno más común en una carpeta llena de documentos llamados «final».
 
-### Límites de cualquier estimación
+### Límites de lo que un manuscrito puede decir
 
-El mercado del libro es pequeño en muchas categorías y los datos públicos son escasos. Las cifras cambian de definición y no siempre distinguen canales. Una estimación honesta declara supuestos, rango, fecha y grado de confianza: **alto** cuando hay datos propios y externos que coinciden, **medio** con una fuente sólida y supuestos razonables, **bajo** cuando casi todo es supuesto. Poner «confianza baja» no desacredita el informe; lo hace útil.
+Un manuscrito informa sobre sí mismo mucho mejor que sobre la sociedad entera. Puede decirte cómo se organizó una página, qué errores cometió una mano, qué colores se usaron. No te dice cuánta gente leyó la obra ni qué pensaba. Las huellas de uso, como notas, manchas o dibujos al margen, indican que alguien interactuó con él, sin decir siempre quién ni cuándo. Ordena tus afirmaciones de lo que el objeto muestra a lo que tú supones, y deja esa frontera visible.
 
-### El precio y la franja de la oferta
+### Cuando el copista era también lector
 
-Delimitar un mercado incluye saber a qué precios se mueve la oferta. Recoge los precios de tus comparables con la fecha de consulta y ordénalos. No te quedes con el promedio: mira la **franja**, el rango donde se concentra la mayoría, y los extremos que la distorsionan. Un atlas de gran formato con precio muy alto no debe mover tu referencia si compite en otra mesa. Anota también si el precio incluye impuestos y si es de tapa o de tienda con rebaja, porque mezclar precios de lista con ofertas temporales crea una franja falsa. Más adelante, la clase de elasticidad volverá sobre lo que ocurre cuando mueves el tuyo.
+Sería injusto presentar al copista solo como fuente de errores. Muchas copias muestran decisiones inteligentes: alguien que ordena obras por tema, añade un índice que el modelo no tenía, traduce una glosa difícil a la lengua que habla, corrige una cuenta evidente o advierte en el margen que el texto parece dañado. En la cultura manuscrita la frontera entre copiar, comentar, compilar y componer era porosa. Un compilador podía reunir extractos de varios autores y producir con ellos una obra nueva sin escribir casi ninguna frase propia.
+
+Esto plantea una dificultad para quien edita. Si el copista cambió el texto a propósito, ¿es un error? Desde el punto de vista de la reconstrucción del original, sí. Desde el punto de vista de la historia de cómo se leyó la obra, es una información preciosa: esa versión fue la que conocieron las personas que usaron ese ejemplar. Algunas corrientes de la filología insisten en estudiar cada testimonio por sí mismo en lugar de tratarlo solo como un camino defectuoso hacia un original.
+
+Puedes aplicar las dos miradas al caso de Ignacio. Si busca lo que dijo el folleto primero, las variantes posteriores son ruido. Si busca cómo circuló el texto en el barrio, el ejemplar que dice «playa» le cuenta que alguien leyó eso y quizá lo creyó. Antes de cotejar, decide qué pregunta estás respondiendo, porque de ella depende qué conservas y qué descartas.
+
+Los autores medievales conocían el problema y algunos pidieron expresamente a quienes copiaran su obra que la revisaran con cuidado contra el modelo. Que hiciera falta pedirlo indica que no siempre ocurría. La preocupación por la integridad del texto no nació con la imprenta; la imprenta cambió las herramientas para atenderla, como verás más adelante en el bloque.
 
 ## Ejemplo guiado
 
-### Caso: el segmento de fauna marina
+### Caso 1: las tres versiones de Ignacio
 
-Ficticio de principio a fin.
+Los tres ejemplares, sus textos y las fechas son inventados. Ignacio los llama A, B y C.
 
-**Paso 1: delimitar.** Lucía escribe: «Divulgación de fauna y ecosistemas marinos del litoral, para adultos curiosos y familias, en español, en papel, vendida en librerías, ferias y web propia del territorio, en el periodo de un año».
+> A: «La feria se abre en la plaza. Los puestos de pan estarán junto a la fuente y los de libros junto al reloj».
+>
+> B: «La feria se abre en la playa. Los puestos de pan estarán junto a la fuente y los de libros junto al reloj».
+>
+> C: «Los puestos de pan estarán junto al reloj».
 
-**Paso 2: buscar datos.** Anota el registro de ISBN como contexto de oferta, no de ventas, y sus propios indicadores de dos libros marinos anteriores. No encuentra una cifra de unidades vendidas para el subtema y lo declara.
+**Paso 1, anotar variantes.** Primera frase: «plaza», «playa», ausente. Segunda: C no dice «fuente y los de libros junto al».
 
-**Paso 3: estimar.** Desde arriba, con el informe inventado, 180 ejemplares. Desde abajo, 300. Escribe los supuestos de ambos.
+**Paso 2, buscar el mecanismo.** En C, la palabra «junto» aparece dos veces en la frase completa. El ojo pudo saltar de la primera a la segunda: es un salto de igual a igual. La frase de C no es falsa por invención, sino por omisión. La ausencia de la primera oración puede ser una línea perdida o un recorte de la hoja; eso se mira en el papel.
 
-**Paso 4: competidores.** Arma una tabla con seis títulos comparables:
+**Paso 3, evaluar «plaza» y «playa».** Se parecen en la forma y difieren en una letra. «Fuente» y «reloj» encajan mejor en una plaza, lo que favorece «plaza». Pero esto es un razonamiento interno: existen playas con fuente y reloj.
 
-| Comparable (inventado) | Público | Precio | Rasgo | Canal visible |
-| --- | --- | --- | --- | --- |
-| Guía de la orilla | Familias | 16 | Láminas | Librerías y ferias |
-| Bajo la marea | Adultos | 22 | Ensayo narrativo | Librerías |
-| Aves del roquerío | Aficionados | 18 | Fichas | Web de la editorial |
-| Atlas de algas | Especialistas | 35 | Técnico | Universidades |
-| El mar para niños curiosos | Niños | 14 | Ilustrado | Tiendas en línea |
-| Faros y ballenas | Adultos | 20 | Crónica | Librerías y ferias |
+**Paso 4, buscar parentesco.** C reproduce una errata de B en la palabra «libros», escrita «libors» antes de la parte omitida en otro párrafo del folleto. Si B y C comparten una errata poco probable, C desciende de B o ambos de un antecesor común.
 
-**Paso 5: conclusiones.** El antes: «No hay nada así; el mercado es enorme». El después:
+**Paso 5, buscar un testimonio externo.** Ignacio encuentra un aviso de la época, ficticio para este ejercicio, que sitúa la feria en la plaza.
 
-> «Segmento atendible estimado entre 180 y 300 ejemplares al año (confianza baja). Hay seis comparables, ninguno combina ensayo narrativo y láminas para adultos. El hueco es una hipótesis: falta evidencia de demanda. Propuesta: consultar a cinco librerías y medir interés en dos ferias antes de decidir la tirada».
+**Paso 6, decidir y registrar.** Adopta «plaza» y anota: «B lee playa; C omite la frase. Se sigue A, confirmado por el aviso». El lector de la nueva edición puede saber que hubo duda.
 
-**Paso 6: qué refutaría la conclusión.** Si las librerías consultadas dicen que libros similares no se mueven, o si en las ferias casi nadie pregunta, el escenario bajo pasa a ser el alto.
+**Antes y después.** Ignacio empezaba por votar. Ahora explica qué omisión tiene mecanismo, qué copias están emparentadas y qué dato externo decide.
 
-### Cómo leer la tabla de comparables
+### Caso 2: esbozo de una ficha
 
-La tabla de seis títulos no es un adorno. De ella salen tres observaciones que se pueden discutir. Los precios visibles van de 14 a 35, con la mayoría entre 16 y 22; el atlas técnico queda fuera de esa franja y del mismo público. Hay libros para familias y para aficionados, y el ensayo narrativo para adultos aparece en un solo título. Y la web de la propia editorial es el canal de uno de ellos, lo que sugiere que la venta directa es posible cuando hay una comunidad.
+Este es un modelo de estructura con un objeto ficticio, llamado aquí el Leccionario de San Ejemplo, para mostrar cómo se redacta sin atribuir datos a una pieza real.
 
-Ninguna de las tres observaciones habla de ventas. Si Lucía escribiera «los libros narrativos venden poco porque solo hay uno», habría confundido oferta con demanda. La formulación correcta es: «la oferta de ensayo narrativo es escasa; no sabemos si por falta de demanda o por falta de intentos».
+> Referencia: ficticia. Soporte: pergamino. Contenido: lecturas para el culto. Fecha: siglo doce según la ficha, a partir del estilo de la letra. Copista: desconocido; se distinguen dos manos. Errores esperables: saltos entre lecturas que empiezan con la misma fórmula; confusiones en abreviaturas frecuentes. Huellas de uso: notas de otra mano junto a ciertos días. No sabemos: dónde se copió.
 
-### Caso breve: poesía local
-
-Camila Rojas, poeta inventada, quiere saber si su libro tiene mercado. Delimita: poesía contemporánea en español, en papel, de autores vivos del territorio, vendida en presentaciones y librerías. No hallará cifras públicas útiles. Su estimación legítima es desde abajo: cuántas presentaciones puede hacer, cuántas personas asisten a las suyas y a otras comparables, cuántos ejemplares venden en mano autores que conoce. El resultado puede ser de cien o doscientos ejemplares, y para ese tamaño la impresión bajo demanda o una tirada muy corta son opciones razonables. El análisis de mercado aquí no sirve para soñar grande sino para elegir bien el formato de producción.
-
-### Cómo se redacta una página que se pueda discutir
-
-Caso ficticio: la primera versión del informe de Lucía tenía una página de prosa entusiasta y un solo número. La versión revisada usa cuatro bloques cortos.
-
-**Segmento.** La frontera completa en dos frases, con territorio y periodo.
-
-**Tamaño.** «Atendible estimado: 180 a 300 ejemplares en un año. Confianza baja. Supuestos principales: peso del subtema en la categoría, 40 librerías receptivas, ferias como canal relevante».
-
-**Oferta.** La tabla de comparables reducida a las columnas que sustentan una decisión: público, precio y canal.
-
-**Siguiente comprobación.** «Antes del día 30: llamar a cinco librerías por el desempeño de libros de naturaleza; medir interés en dos ferias con una hoja de pedidos anticipados, sin comprometer precio».
-
-Nota que el informe no oculta lo que no sabe y propone una forma de saberlo. La gerencia puede entonces decidir con conciencia: autorizar la comprobación, avanzar con una tirada corta o esperar. Cualquiera de las tres es legítima; lo que no lo es, es decidir creyendo que la estimación es más firme de lo que es.
-
-### Antes y después de un supuesto
-
-Toma el porcentaje del subtema. La primera versión decía «el 5 % de la divulgación es marina», como si fuera un hecho. La versión corregida dice: «Supuesto: 5 % de la categoría. Origen: conteo manual de temas en el catálogo de tres librerías; no mide ventas. Rango plausible: 3 % a 8 %». Con ese rango, la estimación desde arriba se mueve: 40.000 por 3 % por 60 % por 15 % da 108 ejemplares; con 8 %, 288. El resultado cambia casi tres veces solo por un porcentaje. Ahora se entiende por qué conviene saber qué supuesto pesa más y gastar en él el esfuerzo de comprobación.
-
-### Lo que no te dice un comparable
-
-Los comparables muestran qué existe, no qué funciona. Un libro visible puede venderse poco, y uno casi invisible puede sostenerse con compras institucionales. Si un comparable te importa, pregunta a quien lo venda o usa datos propios. Si no los tienes, di «disponible y visible» en lugar de «exitoso».
+Observa tres cosas. La fecha se presenta con su fundamento. Los errores esperables se deducen del tipo de texto y se anuncian como expectativa, no como hallazgo. La última línea declara una ignorancia concreta.
 
 ## Práctica
 
-### Taller: informe de un segmento
+### Taller: conviértete en copista y en cotejador
 
-**Materiales.** Acceso a catálogos y tiendas, tus indicadores de la clase anterior si los tienes, hoja de cálculo.
+**Materiales.** Un texto propio o de dominio público de unas doscientas palabras, papel, lápiz o pluma, un reloj y, si puedes, tres personas. Si trabajas solo, deja pasar un día entre copias.
 
-**Tiempo.** 100 minutos.
+**Tiempo.** Unos 90 minutos más la ficha.
 
-1. **Frontera (10 min).** Escribe el segmento con género, público, formato, idioma, territorio y canales.
-2. **Fuentes (15 min).** Lista las que usarás y anota qué cuenta cada una.
-3. **Desde arriba (15 min).** Calcula con supuestos explícitos.
-4. **Desde abajo (15 min).** Suma puntos de venta y ocasiones, con descuento por rechazo y devolución.
-5. **Comparables (20 min).** Tabla de seis a diez títulos.
-6. **Canales y tendencias (10 min).** Una línea por canal y, si hay serie, una frase sobre tendencia o estacionalidad.
-7. **Redacción (15 min).** Una página con tamaño en rango, grado de confianza, huecos y próxima comprobación.
+1. **Modelo (5 min).** Prepara el texto A con al menos dos frases que terminen igual.
+2. **Primera copia (15 min).** Otra persona copia A deprisa, sin releer. Es B.
+3. **Segunda generación (15 min).** Una tercera copia B sin ver A. Es C.
+4. **Cotejo (20 min).** Compara A, B y C palabra por palabra y anota cada variante en una tabla con tipo probable de error.
+5. **Estema a ciegas (15 min).** Entrega las tres copias sin letras a alguien que no sepa el orden y pídele que lo deduzca a partir de los errores.
+6. **Discusión (10 min).** Anota qué errores permitieron deducir el parentesco y cuáles no servían.
+7. **Ficha (45 min, aparte).** Elige un manuscrito real en el portal de la biblioteca que lo conserva. Puedes usar como punto de partida obras muy conocidas, como el Libro de Kells, conservado en el Trinity College de Dublín, o el Codex Amiatinus, en la Biblioteca Medicea Laurenziana de Florencia. Completa los campos solo con lo que diga una fuente identificada.
 
-**Entregables.** `informe-segmento.md`, `supuestos.md` con cada porcentaje y su origen, y la tabla de comparables.
+**Entregables.** `cotejo.md` con la tabla de variantes y el árbol; `ficha-manuscrito.md` con la ficha, fuentes y fecha de consulta.
+
+### Campos de la ficha
+
+Referencia e institución, soporte, dimensiones si constan, fecha y lugar propuestos con su fundamento, copista o manos, contenido, decoración, huellas de uso, errores esperables según su tipo de texto y escritura, y lista de lo que se desconoce.
 
 ## Ejercicios
 
-### 1. Delimita tres mercados
+### 1. Diagnostica el error
 
-Convierte «libros de historia», «literatura infantil» y «cocina» en tres mercados delimitados.
+Indica el mecanismo probable en cada caso, todos inventados: (a) «la la puerta»; (b) falta una línea entre dos que terminan en «del rey»; (c) «monte» por «monje»; (d) una explicación sobre una planta aparece en mitad de una receta, en otro tono.
 
-**Criterio de aceptación:** cada uno tiene público, formato, territorio y canal. **Pista:** pregunta qué compraría la persona en lugar de tu libro.
+**Criterio de aceptación:** nombre del error y causa. **Solución comentada:** ditografía; salto de igual a igual; confusión de forma o de sonido; posible interpolación de una glosa marginal.
 
-### 2. El 1 % engañoso
+### 2. La mayoría engaña
 
-Un colega dice: «El mercado es de 500.000 ejemplares; con 1 % vendemos 5.000». Escribe tres preguntas que desmontan o confirman la frase.
+Tienes cinco copias: cuatro dicen «río» y una «rito». Sabes que tres de las cuatro se copiaron de la cuarta. Explica cuánto pesa cada lectura.
 
-**Criterio:** preguntan por atendible, canal y fuente. **Pista:** ¿a cuántos de esos 500.000 compradores puedes llegar de verdad?
+**Criterio:** la respuesta cuenta testimonios independientes. **Pista:** dibuja el árbol antes de contar.
 
-### 3. Estimación doble
+### 3. Lectura difícil
 
-Con datos inventados, calcula desde arriba: 12.000 ejemplares de la categoría, 8 % del subtema, 50 % atendible y 20 % de porción. Calcula desde abajo: 25 librerías a 3 ejemplares, 4 ferias a 20, web 30.
+Construye un par de variantes en que la más difícil sea plausiblemente la original y otro par en que la difícil sea un simple error.
 
-**Criterio:** dos resultados y una explicación de la diferencia. **Solución comentada:** desde arriba 12.000 × 0,08 × 0,5 × 0,2 = 96; desde abajo 75 + 80 + 30 = 185. La discrepancia puede deberse a una porción conservadora o a ferias que la cifra sectorial no recoge; hay que comprobarlo, no promediar.
+**Criterio:** cada caso lleva una razón. **Pista:** en el primero la palabra rara tiene sentido en el contexto; en el segundo no significa nada allí.
 
-### 4. Tendencia o pico
+### 4. Costo sin cifras inventadas
 
-Te dan ventas anuales de un tema: 100, 105, 108, 240, 112. ¿Qué concluyes?
+Explica en ocho líneas por qué un libro grande era caro, sin usar precios ni cantidades que no puedas respaldar.
 
-**Criterio:** identificas el cuarto año como posible pico y propones investigar su causa. **Pista:** compara los años anteriores y posterior; una sola observación alta no hace tendencia.
+**Criterio:** nombra cuatro componentes del costo y la relación entre tamaño y material. **Solución comentada:** pieles, trabajo, pigmentos y encuadernación; a mayor formato, menos bifolios por piel.
 
-### 5. Cuadrantes
+### 5. Enmienda o cotejo
 
-Coloca seis comparables inventados en el cuadro de cercanía y canal y justifica cada ubicación.
+Un corrector cambia una fecha porque «no cuadra». Escribe la nota que debería acompañar el cambio y el dato que lo autorizaría.
 
-**Criterio:** cada uno con una razón observable. **Pista:** no uses «me parece parecido»; nombra el rasgo.
+**Criterio:** la nota conserva la lectura original. **Pista:** otra persona debe poder deshacer tu decisión.
+
+### 6. Regla de préstamo
+
+Redacta tres normas de préstamo para una biblioteca con ejemplares únicos y explica el riesgo que cada una reduce.
+
+**Criterio:** cada norma responde a pérdida, daño o falta de acceso. **Pista:** piensa en copiar en el lugar, prenda y registro.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Un número enorme sin contexto | Se presenta el total como objetivo | Recorta por atendible y obtenible |
-| Cifras sin fuente | Se copió de memoria o de un artículo | Anota fuente y fecha, o márcalo como supuesto |
-| Promediar dos estimaciones distintas | Se evita investigar la causa | Revisa los supuestos y presenta un rango |
-| El ranking se toma como ventas | Se confunde visibilidad con volumen | Trátalo como señal, no como unidades |
-| Perseguir una moda ya en descenso | Se olvida el plazo de producción | Pregunta si el libro aguanta sin la moda |
-| «No hay nada parecido» como prueba | Se confunde hueco con demanda | Busca evidencia de que alguien lo quiere |
+| Creer que solo copiaban monjes | Imagen popular incompleta | Distingue época y lugar; incluye talleres laicos y copistas mujeres |
+| Elegir la variante más repetida | Se cuentan objetos y no testimonios | Averigua la dependencia entre copias |
+| Corregir lo que suena raro | Trivialización hecha por el propio corrector | Comprueba el sentido de la forma difícil antes de tocarla |
+| Fechar un manuscrito por un colofón sin más | El colofón pudo copiarse del modelo | Contrasta con letra, soporte y descripción experta |
+| Dar precios o cifras de libros sin fuente | Deseo de concreción | Describe los componentes del costo |
+| Presentar la iluminación como puro adorno | Se ignora su función de orientación | Señala qué permite localizar o jerarquizar |
+| Escribir la ficha sin declarar lo desconocido | Se teme parecer incompleto | Incluye un apartado de ignorancias concretas |
 
-El error más serio es presentar un número preciso como si fuera un hecho. «180 ejemplares» sin supuestos se discute menos que «entre 180 y 300, con confianza baja», y por eso es más peligroso. El segundo es el comparable aspiracional: sirve para soñar y distorsiona la tirada.
+El más grave para quien edita es corregir por intuición sin dejar rastro. Una vez borrada la lectura original, nadie puede revisar la decisión y el error nuevo tiene la autoridad de lo limpio. Conserva siempre la versión anterior.
+
+El segundo es el recuento de mayorías. Parece democrático y prudente, y confunde cantidad de papeles con cantidad de pruebas. En una carpeta digital sucede igual: veinte reenvíos del mismo archivo equivocado no suman ni un testimonio.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre mercado total y atendible?**
+**1. ¿Por qué se dice que en la cultura manuscrita cada ejemplar es único?**
 
 <details><summary>Respuesta</summary>
 
-El total es toda la demanda de la categoría delimitada; el atendible es la parte que tu formato, canal, idioma y territorio pueden alcanzar. El atendible nunca es mayor que el total.
+Porque cada copia se hace a mano y difiere en reparto, letra, errores, notas y a veces contenido reunido. No existe una tirada de objetos iguales.
 
 </details>
 
-**2. ¿Por qué no conviene promediar las estimaciones desde arriba y desde abajo?**
+**2. ¿Qué era el sistema de la pecia y qué efecto tenía sobre los errores?**
 
 <details><summary>Respuesta</summary>
 
-Porque la discrepancia señala un supuesto dudoso. Promediar la oculta. Conviene encontrar la causa y presentar un rango con las condiciones de cada extremo.
+El alquiler por partes de un ejemplar de referencia para copiarlo en paralelo en entornos universitarios. Aceleraba la producción y propagaba los errores del ejemplar a sus copias.
 
 </details>
 
-**3. ¿Puedes deducir ventas de un ranking de tienda?**
+**3. Explica el salto de igual a igual.**
 
 <details><summary>Respuesta</summary>
 
-No sin una fuente que lo permita. El ranking depende de la categoría, el momento y reglas no publicadas. Indica visibilidad relativa, no unidades.
+Al volver la vista al modelo, el copista se sitúa en una segunda aparición de la misma palabra o terminación y omite lo que había entre ambas.
 
 </details>
 
-**4. ¿Qué comprobarías antes de hablar de tendencia?**
+**4. ¿Qué indica que dos manuscritos compartan un error poco probable?**
 
 <details><summary>Respuesta</summary>
 
-Varios periodos comparables, más de una fuente y si el cambio persiste tras descartar estacionalidad y sucesos puntuales.
+Que es probable un parentesco: uno copió del otro o ambos descienden de un antecesor con ese error. Los errores triviales, que cualquiera repite, no sirven para probarlo.
 
 </details>
 
-**5. ¿Cómo sabes si un hueco tiene demanda?**
+**5. ¿Cuándo falla el árbol de copias?**
 
 <details><summary>Respuesta</summary>
 
-Con señales positivas: preguntas de lectores, pedidos de libreros, búsquedas propias, asistencia a actividades. La mera ausencia de oferta no prueba demanda.
+Cuando hay contaminación entre modelos o cuando la obra circuló en versiones múltiples que no remiten a un único original.
 
 </details>
 
-**6. ¿Qué significa confianza baja en una estimación?**
+**6. ¿Qué funciones tenía una biblioteca monástica además de guardar?**
 
 <details><summary>Respuesta</summary>
 
-Que la mayor parte descansa en supuestos no comprobados. Aconseja decisiones reversibles, como tirada corta, y un plan para mejorar los datos.
+Proveer libros para el culto y el estudio, suministrar modelos para copiar y representar el prestigio de la casa.
 
 </details>
 
-**7. ¿Por qué el canal cambia el tamaño atendible?**
+**7. ¿Qué diferencia hay entre cotejar y enmendar?**
 
 <details><summary>Respuesta</summary>
 
-Porque los compradores de un canal al que no accedes no están a tu alcance, por muchos que sean, y cada canal tiene requisitos de entrada propios.
+Cotejar devuelve el texto a lo que dice su modelo u otro testimonio; enmendar introduce una lectura por criterio de quien corrige y debe declararse.
+
+</details>
+
+**8. ¿Qué puede y qué no puede decirte una nota al margen?**
+
+<details><summary>Respuesta</summary>
+
+Puede mostrar que alguien usó el libro y qué le llamó la atención. No dice por sí sola quién fue, cuándo ni cuántas personas lo leyeron.
 
 </details>
 
@@ -364,79 +363,76 @@ Porque los compradores de un canal al que no accedes no están a tu alcance, por
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Mercado | market | Compradores potenciales, sus vías de compra y la oferta entre la que eligen. |
-| Segmento | segment | Parte del mercado delimitada por rasgos comunes. |
-| Mercado total | total addressable market | Toda la demanda de la categoría definida. |
-| Mercado atendible | serviceable available market | Parte del total que tu oferta puede alcanzar. |
-| Porción obtenible | serviceable obtainable market | Lo que puedes ganar con tus recursos y plazo. |
-| Comparable | comparable title | Libro semejante usado como referencia de oferta. |
-| Canal | sales channel | Vía por la que un comprador accede al libro. |
-| Tendencia | trend | Cambio sostenido en varios periodos. |
-| Estacionalidad | seasonality | Patrón que se repite en el calendario. |
-| Saturación | market saturation | Mucha oferta similar para los mismos compradores. |
+| Scriptorium | scriptorium | Lugar o grupo dedicado a la copia de manuscritos. |
+| Ejemplar modelo | exemplar | Copia que se toma como fuente para hacer otra. |
+| Iluminación | illumination | Decoración de un manuscrito con colores y metales. |
+| Rúbrica | rubric | Texto en rojo que señala títulos o indicaciones. |
+| Pecia | pecia | Parte de un ejemplar que se alquilaba para copiar. |
+| Testigo | witness | Copia conservada que transmite un texto. |
+| Variante | variant reading | Lectura que difiere entre testigos. |
+| Estema | stemma codicum | Árbol que representa el parentesco entre copias. |
+| Contaminación | contamination | Mezcla en una copia de lecturas de varios modelos. |
+| Interpolación | interpolation | Añadido que entra en un texto sin ser parte de él. |
+| Colofón | colophon | Nota final con datos o palabras de quien copió. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas.
+El artefacto es `ficha-manuscrito.md`: la ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables.
 
 Lista de verificación:
 
-- La frontera del mercado está escrita con todos sus elementos.
-- Hay dos estimaciones y un rango con supuestos.
-- Los comparables tienen rasgos observables y fecha de consulta.
-- Se distingue dato, supuesto e hipótesis.
-- Las fuentes aparecen con lo que miden.
-- Se declara el grado de confianza y la próxima comprobación.
+- El manuscrito existe y lleva institución y referencia tomadas de una fuente identificada.
+- Cada dato indica de dónde procede y la fecha de consulta.
+- Lo desconocido figura como tal, sin rellenos.
+- Los errores esperables se justifican por el tipo de texto y de escritura y se presentan como expectativa.
+- El cotejo del taller incluye tabla de variantes y árbol argumentado.
+- Se declara el uso de inteligencia artificial.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Cifra sin fuente ni frontera, opinión como conclusión |
-| Suficiente | Frontera clara, una estimación con supuestos y comparables |
-| Sólido | Dos métodos, discrepancia explicada, rango, confianza y plan de comprobación |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Datos | Sin procedencia | Cada uno con fuente | Contrasta dos fuentes y anota discrepancias |
+| Errores | Lista genérica | Ligados al manuscrito | Explica el mecanismo y cómo se detectaría |
+| Cautela | Todo se afirma igual | Marca dudas | Separa dato, inferencia y desconocido en cada campo |
 
 ## Límites
 
-Este análisis es una aproximación para decidir con prudencia, no un estudio de mercado profesional. No sustituye la investigación con lectores ni la asesoría de quienes conozcan un territorio. Las estadísticas disponibles, su cobertura y su precio dependen de cada país y cambian; verifica la vigencia de cualquier fuente.
+No aprenderás aquí a leer escrituras medievales ni a fechar un manuscrito: eso requiere paleografía, codicología y práctica con originales. La crítica textual se presenta en su forma más simple; hay escuelas que cuestionan la reconstrucción de un original único y prefieren editar un testimonio concreto, y el debate sigue abierto.
 
-Las fronteras pueden discutirse, y distintas editoriales delimitan la misma categoría de formas legítimas. Si usas inteligencia artificial para buscar comparables, comprueba que cada libro exista y que los datos coincidan con el catálogo, porque los asistentes pueden inventar títulos y precios. Cuando describas públicos, evita estereotipos: el público de divulgación marina no es un tipo de persona. Y no copies reseñas ajenas en tu informe: parafrasea y cita.
+El panorama privilegia el occidente latino. Las culturas de copia bizantina, islámica, judía, china o india tienen instituciones y normas propias que aquí apenas se mencionan. Las convenciones de descripción de fichas cambian de una institución a otra.
 
-### ¿Cuántos comparables son suficientes?
+Sobre la inteligencia artificial: puede inventar referencias de manuscritos que parecen auténticas, con siglas y folios. Ninguna referencia entra en tu ficha si no la has visto en la institución o en una obra identificable. Sobre derechos: las imágenes digitalizadas tienen condiciones de uso que dependen de la institución y de la ley aplicable; no es asesoría legal. Sobre accesibilidad: describe con palabras cualquier imagen que incluyas en la ficha.
 
-Entre cinco y diez bien analizados. Importa más que sean representativos que numerosos.
+### ¿Los copistas entendían lo que copiaban?
 
-### ¿Cada cuánto debo rehacerlo?
+Depende de la persona, de la lengua y de la obra. Quien no entendía podía reproducir con fidelidad las formas o equivocarse sin darse cuenta; quien entendía podía corregir bien o alterar por exceso de confianza.
 
-Cuando cambie la decisión que apoya o algún supuesto importante. Un informe de hace dos años sobre un canal que desapareció ya no orienta, aunque su método siga sirviendo. Conserva la versión anterior para comparar.
+### ¿La imprenta acabó con el error de copia?
 
-### ¿El análisis de mercado me dice si el libro es bueno?
-
-No. Dice si hay personas que podrían buscarlo y por qué vías. La calidad, el valor cultural y la razón de publicar son decisiones editoriales que el mercado informa, pero no resuelve. Un libro de poca demanda puede merecer publicarse si la casa asume el costo con los ojos abiertos; en ese caso el análisis sirve para dimensionar el riesgo y elegir la tirada.
-
-### ¿Y si no encuentro ninguna cifra?
-
-Trabaja desde abajo con datos propios y de personas que venden. Declara que no existe cifra externa y baja la confianza.
+No. Trasladó el error a la composición y lo multiplicó por la tirada. Lo verás en Gutenberg y la imprenta de tipos móviles y en Incunables y primeros impresores.
 
 ## Fuentes
 
-- CERLALC, Metodología común para explorar y medir el comportamiento lector, 2011: marco para hacer comparables los datos de lectura entre países (oficial, consultada el 2026-12-26 en la ficha de la publicación).
-- Cámara Chilena del Libro y organismos equivalentes de cada país, estadísticas del libro y registros de ISBN: contexto de oferta y producción (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, Manual del usuario del ISBN: aclara que el ISBN identifica publicaciones por formato, no ventas (sugerida, no consultada en esta versión).
-- EDItEUR, clasificación temática Thema: esquema internacional para categorizar libros en metadatos; verificar versión vigente (sugerida, no consultada en esta versión).
-- John B. Thompson, Merchants of Culture: análisis de los canales y la competencia en la edición comercial angloamericana (sugerida, no consultada en esta versión).
+- L. D. Reynolds y N. G. Wilson, *Copistas y filólogos*. Qué respalda: la transmisión manuscrita de los textos griegos y latinos (sugerida, no consultada en esta versión).
+- Paul Maas, *Textkritik* (Crítica del texto). Qué respalda: la formulación del método del estema y de los errores significativos (sugerida, no consultada en esta versión).
+- Alberto Blecua, *Manual de crítica textual*, 1983. Qué respalda: los tipos de error de copia y el cotejo de testigos en textos hispánicos (sugerida, no consultada en esta versión).
+- Christopher de Hamel, *Scribes and Illuminators*. Qué respalda: el trabajo de taller, materiales y decoración (sugerida, no consultada en esta versión).
+- Anita Radini y colaboradores, estudio sobre lapislázuli en cálculo dental de una mujer medieval, *Science Advances*, 2019. Qué respalda: el indicio de participación femenina en la iluminación (sugerida, no consultada en esta versión).
+- Catálogo de manuscritos digitalizados de la institución que conserve la pieza elegida. Qué respalda: los datos de tu ficha (sugerida, no consultada en esta versión).
+- Regla de san Benito. Qué respalda: la previsión de tiempos de lectura en la vida monástica (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Fuentes de datos editoriales y en Indicadores de ventas y rotación, y dialoga con las clases de géneros y con Marketing del libro y comunidad. Alimentará Pronóstico de ventas y de tirada.
+El problema del error reaparece en Corrección y edición profesional, donde cotejar, marcar y registrar cambios son rutina diaria. Las bibliotecas que aquí guardan ejemplares únicos tienen su propia clase, Historia de las bibliotecas. Y la diferencia entre copiar y enmendar te servirá en Edición renacentista y Aldo Manuzio, donde los humanistas discuten cómo establecer un buen texto.
 
-La siguiente clase, Estudios de lectura y hábitos, pregunta quién lee, cuánto, en qué formato y por qué, y cómo leer una encuesta sin convertirla en una verdad general. Es el complemento de este análisis: el mercado habla de compradores, los estudios hablan de lectores, y no siempre son las mismas personas.
+El siguiente paso es Papel y su difusión. Has visto que el pergamino pesaba mucho en el costo de un libro. Ahora entra una materia distinta, nacida muy lejos, que abarató la superficie de escritura y preparó el terreno para otra revolución. Antes de pasar, anota en `ficha-manuscrito.md` cuántos errores cometiste en tu propia copia: será un buen recordatorio cuando pienses en los copistas.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.02](../../42/02/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.04 →](../../42/04/README.md)**
+**[← Clase 42.02](../../42/02/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.04 →](../../42/04/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

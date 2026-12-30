@@ -1,184 +1,201 @@
-# 🧱 Glosario del bloque 31: Localización, traducción e internacionalización
+# 🧱 Glosario del bloque 31: Bibliotecología, catalogación y preservación
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**174 términos**. [Ir a la guía del bloque](../../partes/31-localizacion-traduccion-e-internacionalizacion.md).
+**191 términos**. [Ir a la guía del bloque](../../partes/31-bibliotecologia-catalogacion-y-preservacion.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Abugida** | abugida | Sistema donde la consonante lleva vocal inherente | [31.12](../../classes/31/12/README.md) |
-| **Abyad** | abjad | Sistema que anota sobre todo consonantes | [31.12](../../classes/31/12/README.md) |
-| **Adaptación** | adaptation | Ajuste de grafía o pronunciación al español | [31.08](../../classes/31/08/README.md) |
-| **Adición** | insertion | Texto nuevo no presente en el testigo. | [31.04](../../classes/31/04/README.md) · [31.16](../../classes/31/16/README.md) |
-| **Agencia literaria** | literary agency | Empresa que presta esa representación | [31.06](../../classes/31/06/README.md) |
-| **Agenda de citas** | meeting schedule | Calendario de reuniones con lugar y objetivo. | [31.07](../../classes/31/07/README.md) |
-| **Aislamiento** | isolation | Falta sostenida de contacto y apoyo. | [31.10](../../classes/31/10/README.md) |
-| **Alineación** | alignment | Coherencia entre objetivo, actividades y evaluación | [31.04](../../classes/31/04/README.md) · [31.15](../../classes/31/15/README.md) |
-| **Alucinación** | Hallucination | Información inventada con apariencia verosímil | [31.16](../../classes/31/16/README.md) |
-| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [31.05](../../classes/31/05/README.md) |
-| **Apelativo** | term of address | Palabra con que se llama a alguien, como «guapa» o «jefe». | [31.02](../../classes/31/02/README.md) |
-| **Autoridad de nombres** | Name authority | Registro que vincula formas de un mismo nombre | [31.12](../../classes/31/12/README.md) |
-| **Avance de página** | page progression | Sentido en que se pasan las páginas. | [31.10](../../classes/31/10/README.md) |
-| **Base terminológica** | term base | Repositorio de términos con criterios de mantenimiento. | [31.03](../../classes/31/03/README.md) · [31.15](../../classes/31/15/README.md) |
-| **Bidireccional** | bidirectional | Texto que mezcla sentidos de lectura | [31.10](../../classes/31/10/README.md) |
-| **Calco** | calque | Copia de una estructura de otra lengua | [31.01](../../classes/31/01/README.md) · [31.03](../../classes/31/03/README.md) |
-| **Camino crítico** | critical path | Cadena de tareas que fija la duración mínima | [31.19](../../classes/31/19/README.md) |
-| **canal** | channel | Medio por el que circula el texto, como el papel, el correo o la pantalla. | [31.18](../../classes/31/18/README.md) |
-| **Capa editable** | editable layer | Parte de un archivo gráfico que permite cambiar el texto. | [31.08](../../classes/31/08/README.md) |
-| **Carácter** | character | Unidad escrita; en chino, suele ser una sílaba con significado | [31.09](../../classes/31/09/README.md) |
-| **Carácter han** | Han character | Signo de origen chino usado en chino, japonés y en ocasiones coreano | [31.11](../../classes/31/11/README.md) |
-| **Carácter neutro** | neutral character | Sin dirección propia; la toma del contexto. | [31.10](../../classes/31/10/README.md) |
-| **Centro de derechos** | rights centre | Zona con mesas para reuniones de derechos. | [31.07](../../classes/31/07/README.md) |
-| **Cesión** | assignment | transferencia de derechos en ciertos términos | [31.05](../../classes/31/05/README.md) |
-| **Cifras árabe-índicas** | Arabic-Indic digits | Formas de dígitos usadas en muchos países árabes. | [31.10](../../classes/31/10/README.md) |
-| **CJK** | CJK | Siglas de chino, japonés y coreano | [31.11](../../classes/31/11/README.md) |
-| **Codificación** | character encoding | Regla para representar caracteres como bytes | [31.09](../../classes/31/09/README.md) |
-| **Coedición** | co-edition | Publicación compartida por dos o más editoriales | [31.07](../../classes/31/07/README.md) |
-| **Coincidencia difusa** | Fuzzy match | Segmento parecido en parte | [31.15](../../classes/31/15/README.md) |
-| **Coincidencia exacta** | Exact match | Segmento idéntico ya guardado | [31.15](../../classes/31/15/README.md) |
-| **Comparable** | comparable title | Libro parecido usado como referencia | [31.18](../../classes/31/18/README.md) |
-| **Comparables** | comparable titles | Libros usados para situar el público o lugar de un original | [31.13](../../classes/31/13/README.md) |
-| **Compensación** | compensation | Recuperación en otro lugar de un efecto perdido. | [31.01](../../classes/31/01/README.md) · [31.02](../../classes/31/02/README.md) |
-| **Condensación** | compression | Concentrar sentido en un momento y en pocos elementos | [31.14](../../classes/31/14/README.md) |
-| **Confidencialidad** | confidentiality | Compromiso de no difundir un texto o datos sin permiso | [31.16](../../classes/31/16/README.md) |
-| **Contingencia** | contingency | reserva para imprevistos identificables pero no seguros | [31.19](../../classes/31/19/README.md) · [31.20](../../classes/31/20/README.md) |
-| **Control de calidad** | Quality assurance | Procedimientos para comprobar y sostener la calidad | [31.15](../../classes/31/15/README.md) |
-| **Conversión** | conversion | Transformación de un documento a otro formato. | [31.08](../../classes/31/08/README.md) |
-| **Conversión de unidades** | unit conversion | Paso de una magnitud a otra unidad, con redondeo declarado. | [31.03](../../classes/31/03/README.md) |
-| **Cotejo** | collation | Comparación de un dato o texto con su original. | [31.04](../../classes/31/04/README.md) · [31.16](../../classes/31/16/README.md) |
-| **Cotejo u ordenación** | Collation | Reglas para ordenar texto según el idioma | [31.12](../../classes/31/12/README.md) |
-| **Cuello de botella** | bottleneck | Punto que limita el avance porque todo pasa por él. | [31.20](../../classes/31/20/README.md) |
-| **Declaración de uso** | use disclosure | Registro de qué herramientas intervinieron y cómo | [31.16](../../classes/31/16/README.md) |
-| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [31.19](../../classes/31/19/README.md) |
-| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [31.18](../../classes/31/18/README.md) |
-| **Derechos de venta** | sales rights | Territorios y modalidad en que puede venderse un producto. | [31.13](../../classes/31/13/README.md) |
-| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [31.05](../../classes/31/05/README.md) · [31.17](../../classes/31/17/README.md) |
-| **Dirección base** | base direction | Dirección general de un párrafo o bloque. | [31.10](../../classes/31/10/README.md) |
-| **Doblaje** | Dubbing | Sustitución de las voces | [31.14](../../classes/31/14/README.md) |
-| **Documento de intención** | Intent brief | Guía común de tono y prioridades para traductoras | [31.20](../../classes/31/20/README.md) |
-| **Domesticación** | domestication | Adaptación de rasgos ajenos a las costumbres del lector. | [31.01](../../classes/31/01/README.md) · [31.17](../../classes/31/17/README.md) |
-| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [31.05](../../classes/31/05/README.md) |
-| **Dossier de derechos** | rights package | Información y muestra para ofrecer una licencia. | [31.06](../../classes/31/06/README.md) |
-| **Dossier de localización** | Localization plan | Plan razonado para llevar una obra a un idioma y mercado | [31.19](../../classes/31/19/README.md) |
-| **Elemento localizable** | localizable item | Parte cuya forma depende del lugar de destino. | [31.08](../../classes/31/08/README.md) |
-| **Encargo** | brief | Definición de propósito, lector, lugar, extensión y plazo | [31.01](../../classes/31/01/README.md) |
-| **Escritura vertical** | Vertical writing | Composición en columnas de arriba abajo, de derecha a izquierda | [31.11](../../classes/31/11/README.md) |
-| **Estilo indirecto libre** | free indirect discourse | Pensamiento o habla del personaje fundido en la narración sin verbo introductor | [31.02](../../classes/31/02/README.md) |
-| **Etiqueta de idioma** | Language tag | Código normalizado que declara lengua y variedad | [31.09](../../classes/31/09/README.md) |
-| **Expansión de texto** | text expansion | Alargamiento del texto al pasar de una lengua a otra. | [31.08](../../classes/31/08/README.md) |
-| **Exportación** | Export | Generación de una copia en otro formato | [31.18](../../classes/31/18/README.md) |
-| **Extranjerización** | foreignization | Conservación visible de rasgos del original. | [31.01](../../classes/31/01/README.md) |
-| **Extrañamiento** | defamiliarization | Presentación que devuelve a la percepción lo que la costumbre volvió automático. | [31.17](../../classes/31/17/README.md) |
-| **Falso amigo** | false friend | Palabra parecida a otra de otra lengua con distinto significado. | [31.03](../../classes/31/03/README.md) |
-| **Feria de derechos** | rights fair | Encuentro profesional donde se conversa sobre licencias. | [31.07](../../classes/31/07/README.md) |
-| **Ficha de coherencia** | style sheet | Registro de soluciones que deben mantenerse en toda la obra. | [31.02](../../classes/31/02/README.md) |
-| **Ficha de derechos** | rights sheet | Estado de disponibilidad por idioma y territorio. | [31.06](../../classes/31/06/README.md) |
-| **Ficha de título** | title sheet | Datos comparables de una propuesta | [31.07](../../classes/31/07/README.md) |
-| **Fidelidad** | Accuracy | Correspondencia entre lo afirmado y lo que sostiene la fuente | [31.17](../../classes/31/17/README.md) |
-| **Forma consagrada** | Established form | Grafía que el público ya reconoce | [31.12](../../classes/31/12/README.md) |
-| **Fuente** | source | Persona o documento de donde procede la información. | [31.09](../../classes/31/09/README.md) |
-| **fuente única** | single source | Archivo desde el que se generan todas las versiones | [31.13](../../classes/31/13/README.md) · [31.19](../../classes/31/19/README.md) |
-| **Glifo** | Glyph | Dibujo concreto de un carácter o combinación | [31.09](../../classes/31/09/README.md) |
-| **Glosa** | glosa | Composición que desarrolla y cita los versos de una estrofa inicial | [31.02](../../classes/31/02/README.md) |
-| **glosario** | glossary | Lista de términos de un ámbito con sus definiciones. | [31.19](../../classes/31/19/README.md) |
-| **Glosario terminológico** | terminology glossary | Registro de términos, traducciones, fuentes y estado. | [31.03](../../classes/31/03/README.md) |
-| **Gravedad** | severity | Peso del efecto de un error sobre el lector o las personas | [31.04](../../classes/31/04/README.md) |
-| **Griego politónico** | Polytonic Greek | Griego con varios acentos y espíritus | [31.12](../../classes/31/12/README.md) |
-| **Hangul** | Hangul | Alfabeto coreano agrupado en bloques silábicos | [31.11](../../classes/31/11/README.md) |
-| **Hiragana y katakana** | kana | Silabarios japoneses | [31.11](../../classes/31/11/README.md) |
-| **Homógrafo de códigos** | Homoglyph | Carácter que se ve como otro pero tiene código distinto | [31.12](../../classes/31/12/README.md) |
-| **Incrustación** | embedding | Inclusión de la fuente dentro del archivo | [31.09](../../classes/31/09/README.md) |
-| **Indicador** | indicator | Señal observable que ayuda a comparar, sin decidir sola | [31.18](../../classes/31/18/README.md) |
-| **Informe de cotejo** | review report | Registro de hallazgos, propuestas y alcance. | [31.04](../../classes/31/04/README.md) |
-| **Inversión de sentido** | mistranslation reversal | La traducción dice lo contrario o intercambia papeles. | [31.04](../../classes/31/04/README.md) |
-| **ISBN** | ISBN | identificador internacional de una publicación monográfica en una forma concreta | [31.13](../../classes/31/13/README.md) |
-| **Kashida** | kashida | Alargamiento de una unión para justificar en árabe. | [31.10](../../classes/31/10/README.md) |
-| **Kinsoku** | Kinsoku shori | Reglas japonesas de inicio y final de línea | [31.11](../../classes/31/11/README.md) |
-| **Lanzamiento escalonado** | Staggered release | Publicación en fechas distintas | [31.20](../../classes/31/20/README.md) |
-| **Lanzamiento simultáneo** | Simultaneous release | Publicación de varias ediciones a la vez | [31.20](../../classes/31/20/README.md) |
-| **Lectura de sensibilidad** | sensitivity reading | Revisión por alguien con conocimiento de la experiencia representada. | [31.17](../../classes/31/17/README.md) |
-| **Lengua de llegada** | target language | Lengua en la que se escribe la versión. | [31.01](../../classes/31/01/README.md) |
-| **Lengua de partida** | source language | Lengua del texto que se traduce. | [31.01](../../classes/31/01/README.md) |
-| **Licencia** | licence | Autorización de uso bajo condiciones | [31.05](../../classes/31/05/README.md) · [31.18](../../classes/31/18/README.md) · [31.20](../../classes/31/20/README.md) |
-| **Ligadura o conjunto** | Ligature, conjunct | Forma que une dos o más signos | [31.12](../../classes/31/12/README.md) |
-| **Lista de adaptaciones** | Adaptation log | Qué cambia, se mantiene o se explica y por qué | [31.19](../../classes/31/19/README.md) |
-| **Localización** | localization | Adaptación de un contenido a un mercado y cultura | [31.08](../../classes/31/08/README.md) |
-| **Marca combinante** | combining mark | Carácter que se superpone a otro. | [31.09](../../classes/31/09/README.md) |
-| **Memoria de traducción** | Translation memory | Base de pares de segmentos traducidos | [31.15](../../classes/31/15/README.md) |
-| **Mercado** | marketplace | Versión de una tienda para un país o región. | [31.18](../../classes/31/18/README.md) |
-| **Mercado abierto** | open market | Zona donde ambas pueden vender | [31.13](../../classes/31/13/README.md) |
-| **Modalidad** | modality | Grado de certeza u obligación con que se afirma | [31.03](../../classes/31/03/README.md) |
-| **modelo de lenguaje** | language model | Sistema que genera texto a partir de patrones aprendidos | [31.16](../../classes/31/16/README.md) |
-| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [31.06](../../classes/31/06/README.md) |
-| **Normalización** | normalization | unificación de formas sin cambiar el contenido | [31.09](../../classes/31/09/README.md) |
-| **Nota del traductor** | translator's note | Aclaración de quien traduce, fuera del texto principal. | [31.17](../../classes/31/17/README.md) |
-| **Obra** | Work | Creación sin soporte. | [31.13](../../classes/31/13/README.md) |
-| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [31.05](../../classes/31/05/README.md) |
-| **Oferta** | Offer | Producto en venta con precio, territorio y fecha | [31.13](../../classes/31/13/README.md) |
-| **Omisión** | omission | Supresión de parte de una cita, marcada con [...] | [31.04](../../classes/31/04/README.md) · [31.16](../../classes/31/16/README.md) |
-| **ONIX** | ONIX for Books | Formato de intercambio estructurado de información sobre libros. | [31.13](../../classes/31/13/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [31.06](../../classes/31/06/README.md) |
-| **Oralidad fingida** | written orality | Diálogo escrito para dar impresión de habla sin transcribirla. | [31.02](../../classes/31/02/README.md) |
-| **Orden lógico** | logical order | Orden de almacenamiento y lectura. | [31.10](../../classes/31/10/README.md) |
-| **Penalización** | Penalty | Reducción de puntuación de una fuente menos fiable | [31.15](../../classes/31/15/README.md) |
-| **Posedición** | post-editing | Revisión humana de una traducción automática | [31.16](../../classes/31/16/README.md) |
-| **Precio fijo** | Fixed book price | Régimen legal que obliga a respetar un precio de venta fijado | [31.13](../../classes/31/13/README.md) |
-| **Préstamo** | loanword | Palabra tomada de otra lengua. | [31.03](../../classes/31/03/README.md) |
-| **Producto o edición** | Product, edition | Manifestación concreta que se vende | [31.13](../../classes/31/13/README.md) |
-| **Prueba de ejecución** | Dry run | Lectura por una persona externa que intenta ejecutarlo | [31.19](../../classes/31/19/README.md) |
-| **Pseudotraducción** | Pseudotranslation | Original presentado como traducción | [31.17](../../classes/31/17/README.md) |
-| **Puesto colectivo** | collective stand | Espacio compartido por varias entidades. | [31.07](../../classes/31/07/README.md) |
-| **Punto de código** | code point | Número asignado por Unicode a un carácter. | [31.09](../../classes/31/09/README.md) |
-| **Punto de decisión** | Decision gate | Momento en que se evalúa evidencia para continuar, ajustar o detener | [31.20](../../classes/31/20/README.md) |
-| **Puntuación colgante** | Hanging punctuation | Signo que sobresale del margen de la línea | [31.11](../../classes/31/11/README.md) |
-| **Recurso compartido** | Shared resource | Persona o dinero que sirve a varias tareas | [31.20](../../classes/31/20/README.md) |
-| **Referencia cultural** | Cultural reference | Elemento que depende de un contexto compartido | [31.14](../../classes/31/14/README.md) |
-| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [31.05](../../classes/31/05/README.md) |
-| **Registro** | register | variedad de lengua ajustada a la situación, aquí en su grado de formalidad | [31.02](../../classes/31/02/README.md) |
-| **Registro de cambios** | change log | Lista de decisiones de revisión con su motivo | [31.20](../../classes/31/20/README.md) |
-| **Registro de localización** | localization log | Tabla de decisiones y sus razones. | [31.08](../../classes/31/08/README.md) |
-| **Resumen ejecutivo** | Executive summary | Primera página que permite decidir | [31.19](../../classes/31/19/README.md) |
-| **Retraducción** | Retranslation | Nueva traducción de una obra ya traducida a la misma lengua | [31.01](../../classes/31/01/README.md) |
-| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [31.05](../../classes/31/05/README.md) |
-| **Revisión monolingüe** | monolingual review | Lectura del texto traducido sin el original. | [31.04](../../classes/31/04/README.md) |
-| **Romanización** | romanization | Representación de otra escritura con letras latinas | [31.12](../../classes/31/12/README.md) |
-| **RTL** | right-to-left | Escritura de derecha a izquierda. | [31.10](../../classes/31/10/README.md) |
-| **Ruby** | Ruby | Anotación pequeña asociada a un texto base | [31.11](../../classes/31/11/README.md) |
-| **Scout** | literary scout | Profesional que informa a editoriales sobre libros. | [31.06](../../classes/31/06/README.md) · [31.07](../../classes/31/07/README.md) |
-| **Segmentación** | Segmentation | Reparto del texto en líneas y subtítulos | [31.14](../../classes/31/14/README.md) |
-| **Segmento** | Segment | Unidad en que se divide el texto | [31.15](../../classes/31/15/README.md) |
-| **Seguimiento** | follow-up | Atención a la pieza después de publicada. | [31.07](../../classes/31/07/README.md) |
-| **Sensibilidad** | sensitivity analysis | Prueba de cómo cambia el resultado al variar un supuesto. | [31.18](../../classes/31/18/README.md) |
-| **Sesgo** | bias | Inclinación que distorsiona un juicio sin ser advertida. | [31.16](../../classes/31/16/README.md) |
-| **Sesgo de selección** | selection bias | Distorsión por registrar solo ciertos casos. | [31.18](../../classes/31/18/README.md) |
-| **Simulador** | Simulation | Ejercicio con condiciones y decisiones para probar un plan | [31.20](../../classes/31/20/README.md) |
-| **Sinopsis** | synopsis | Resumen del arco completo, con final, en poco espacio | [31.06](../../classes/31/06/README.md) |
-| **SRT** | SubRip | Formato de texto simple para subtítulos | [31.14](../../classes/31/14/README.md) |
-| **Subconjunto de fuente** | Font subsetting | Inclusión de solo los glifos usados en un archivo | [31.11](../../classes/31/11/README.md) |
-| **Sublicencia** | sublicence | Autorización que el licenciatario concede a su vez a otro | [31.06](../../classes/31/06/README.md) |
-| **Subtítulo** | subtitle | Título secundario que precisa el contenido o el alcance. | [31.14](../../classes/31/14/README.md) |
-| **Subtítulos para sordos** | SDH, captions | Texto sincronizado con diálogo y sonidos relevantes | [31.14](../../classes/31/14/README.md) |
-| **supuesto** | assumption | Dato que se da por cierto sin haberlo comprobado. | [31.19](../../classes/31/19/README.md) |
-| **Sustitución** | Substitution | Reemplazo de una expresión por otra que ocupa su lugar. | [31.08](../../classes/31/08/README.md) |
-| **TAO** | CAT | Traducción asistida por ordenador | [31.15](../../classes/31/15/README.md) |
-| **Tate-chu-yoko** | Tate-chu-yoko | Grupo corto horizontal dentro de una columna vertical | [31.11](../../classes/31/11/README.md) |
-| **Temporización** | Timing, spotting | Fijación de entradas y salidas | [31.14](../../classes/31/14/README.md) |
-| **término** | term | Palabra o expresión que designa un concepto determinado dentro de un campo. | [31.03](../../classes/31/03/README.md) |
-| **Territorio** | territory | Ámbito geográfico de un permiso | [31.18](../../classes/31/18/README.md) |
-| **Tipo de cambio** | Exchange rate | Equivalencia entre monedas | [31.13](../../classes/31/13/README.md) |
-| **Titular de derechos** | rights holder | persona o entidad que puede autorizar el uso de una obra | [31.05](../../classes/31/05/README.md) |
-| **TMX** | TMX | Formato de intercambio de memorias | [31.15](../../classes/31/15/README.md) |
-| **Traducción automática** | Machine translation | Traducción producida por un sistema sin intervención en cada frase | [31.16](../../classes/31/16/README.md) |
-| **Traducción indirecta** | indirect translation | Traducción hecha desde otra traducción. | [31.17](../../classes/31/17/README.md) |
-| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [31.12](../../classes/31/12/README.md) |
-| **Transliteración** | transliteration | Representación de una escritura con los signos de otra. | [31.12](../../classes/31/12/README.md) |
-| **Transparencia** | Transparency | Informar de lo que cambió y por qué | [31.17](../../classes/31/17/README.md) |
-| **Unificación han** | Han unification | Codificación común de caracteres han de formas regionales distintas | [31.11](../../classes/31/11/README.md) |
-| **Velocidad de lectura** | Reading speed | Caracteres por segundo que exige un subtítulo | [31.14](../../classes/31/14/README.md) |
-| **Visibilidad** | Visibility | Presencia y reconocimiento de quien traduce | [31.17](../../classes/31/17/README.md) |
-| **Voz** | voice | Presencia construida por las elecciones de persona, distancia, tono y saber. | [31.01](../../classes/31/01/README.md) |
-| **Voz narrativa** | narrative voice | Modo de mirar y decir de quien cuenta | [31.02](../../classes/31/02/README.md) |
-| **Voz superpuesta** | Voice-over | Voz traducida sobre la original | [31.14](../../classes/31/14/README.md) |
-| **XLIFF** | XLIFF | Formato de intercambio de localización | [31.15](../../classes/31/15/README.md) |
+| **Acceso** | access | Posibilidad efectiva de usar un recurso. | [31.01](../../classes/31/01/README.md) |
+| **Acceso abierto** | open access | Publicación legible sin pago para el lector, con condiciones de uso definidas | [31.21](../../classes/31/21/README.md) |
+| **acceso simultáneo** | concurrent use | Varias personas usan a la vez | [31.21](../../classes/31/21/README.md) |
+| **adquisición** | acquisition | Proceso de incorporar recursos | [31.21](../../classes/31/21/README.md) |
+| **agente de deterioro** | agent of deterioration | Causa que daña un objeto | [31.16](../../classes/31/16/README.md) |
+| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [31.21](../../classes/31/21/README.md) |
+| **alfabetización informacional** | information literacy | Capacidad de buscar, evaluar y usar información | [31.20](../../classes/31/20/README.md) |
+| **Apelación** | appeal | Solicitud para revisar una decisión editorial. | [31.22](../../classes/31/22/README.md) |
+| **Archivo** | archive | Conjunto de documentos conservados que sirven de fuente. | [31.01](../../classes/31/01/README.md) · [31.15](../../classes/31/15/README.md) |
+| **Auditoría** | audit | revisión final contra criterios definidos | [31.24](../../classes/31/24/README.md) |
+| **autocensura** | self-censorship | Exclusión preventiva sin petición | [31.22](../../classes/31/22/README.md) |
+| **autoridad** | authority record | Forma preferida y variantes | [31.23](../../classes/31/23/README.md) |
+| **Auxiliar** | auxiliary | Notación que añade lugar, tiempo, forma u otra faceta. | [31.03](../../classes/31/03/README.md) |
+| **Bibliografía nacional** | national bibliography | Registro de lo publicado en un país. | [31.12](../../classes/31/12/README.md) |
+| **Biblioteca** | library | Carpeta gestionada con los libros, sus datos y una base de datos que los registra | [31.01](../../classes/31/01/README.md) |
+| **Biblioteca digital** | digital library | Colección organizada de recursos digitales con servicios. | [31.11](../../classes/31/11/README.md) |
+| **Biblioteca escolar** | school library | Biblioteca de un centro de enseñanza al servicio del aprendizaje. | [31.02](../../classes/31/02/README.md) · [31.20](../../classes/31/20/README.md) |
+| **Biblioteca especializada** | special library | Biblioteca centrada en un campo, normalmente dependiente de una organización. | [31.02](../../classes/31/02/README.md) |
+| **Biblioteca nacional** | national library | Institución designada para reunir y conservar la producción bibliográfica de un país. | [31.02](../../classes/31/02/README.md) |
+| **Biblioteca pública** | public library | Biblioteca abierta a toda la población de un territorio. | [31.02](../../classes/31/02/README.md) |
+| **Biblioteca universitaria** | academic library | Biblioteca que apoya docencia e investigación de una institución superior. | [31.02](../../classes/31/02/README.md) |
+| **Cabecera** | running head | Texto repetido en la parte superior de las páginas | [31.06](../../classes/31/06/README.md) |
+| **Captura web** | web harvesting | Recolección automática de contenidos en línea. | [31.12](../../classes/31/12/README.md) |
+| **Catalogación descriptiva** | descriptive cataloguing | Registro de los rasgos que identifican un recurso. | [31.05](../../classes/31/05/README.md) |
+| **Catálogo** | list, backlist | Conjunto de obras que publica una editorial | [31.01](../../classes/31/01/README.md) |
+| **Catálogo colectivo** | union catalogue | Catálogo que reúne registros de varias instituciones. | [31.02](../../classes/31/02/README.md) |
+| **Causa raíz** | root cause | Condición del proceso que produce un fallo repetido. | [31.24](../../classes/31/24/README.md) |
+| **CDU** | Universal Decimal Classification | Clasificación decimal con auxiliares combinables. | [31.03](../../classes/31/03/README.md) |
+| **censura** | censorship | Impedir el acceso a ideas | [31.22](../../classes/31/22/README.md) |
+| **Circulación** | circulation | Recorrido de un libro por ediciones, lenguas, soportes y públicos. | [31.10](../../classes/31/10/README.md) |
+| **Clase principal** | main class | Gran división inicial de un esquema. | [31.03](../../classes/31/03/README.md) |
+| **Clasificación** | classification | Ordenación de documentos por tema mediante un sistema de símbolos. | [31.03](../../classes/31/03/README.md) |
+| **Colección** | series | Conjunto de libros bajo un nombre editorial común. | [31.01](../../classes/31/01/README.md) |
+| **Completitud** | completeness | Grado en que están los campos necesarios. | [31.24](../../classes/31/24/README.md) |
+| **Comunidad de usuarios** | user community | Personas cuyas necesidades orientan las decisiones de la biblioteca. | [31.01](../../classes/31/01/README.md) |
+| **Concordancia** | agreement | Coincidencia de género y número entre palabras relacionadas | [31.13](../../classes/31/13/README.md) |
+| **Confidencialidad** | confidentiality | Compromiso de no difundir un texto o datos sin permiso | [31.22](../../classes/31/22/README.md) |
+| **conservación preventiva** | preventive conservation | Acciones sobre el entorno para evitar el deterioro | [31.16](../../classes/31/16/README.md) |
+| **consorcio** | consortium | Grupo que negocia en conjunto | [31.21](../../classes/31/21/README.md) |
+| **Conspectus** | conspectus | Método de evaluación por áreas y niveles. | [31.09](../../classes/31/09/README.md) |
+| **Constancia** | receipt | Prueba de la entrega. | [31.12](../../classes/31/12/README.md) |
+| **Control de autoridades** | authority control | Mantenimiento de formas únicas y relacionadas de nombres y temas. | [31.07](../../classes/31/07/README.md) |
+| **cuadro de clasificación** | classification scheme | Esquema de funciones y series | [31.15](../../classes/31/15/README.md) |
+| **Dato suplido** | supplied information | Información aportada por quien cataloga, marcada. | [31.05](../../classes/31/05/README.md) |
+| **Datos de ejemplar** | holdings data | Información de cada copia física. | [31.06](../../classes/31/06/README.md) |
+| **Depósito** | consignment | Entrega de ejemplares que se pagan al venderse | [31.11](../../classes/31/11/README.md) · [31.19](../../classes/31/19/README.md) |
+| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [31.02](../../classes/31/02/README.md) · [31.12](../../classes/31/12/README.md) |
+| **deriva de contenido** | content drift | Cambio del contenido bajo la misma dirección | [31.18](../../classes/31/18/README.md) |
+| **Desambiguación** | disambiguation | Operación de fijar una sola interpretación. | [31.07](../../classes/31/07/README.md) |
+| **Desarrollo de colecciones** | collection development | Proceso de formar, equilibrar y revisar la colección. | [31.09](../../classes/31/09/README.md) |
+| **deterioro de enlaces** | link rot | Enlaces que dejan de funcionar | [31.18](../../classes/31/18/README.md) |
+| **Dewey** | Dewey Decimal Classification | Clasificación decimal en diez clases. | [31.03](../../classes/31/03/README.md) |
+| **Disponibilidad** | availability | Estado que indica si el producto puede pedirse y cuándo. | [31.08](../../classes/31/08/README.md) |
+| **DOI** | Digital Object Identifier | Identificador persistente de un objeto digital o publicación | [31.18](../../classes/31/18/README.md) |
+| **Donación** | donation | Recurso ofrecido sin pago, sujeto a condiciones. | [31.09](../../classes/31/09/README.md) · [31.19](../../classes/31/19/README.md) |
+| **DRM** | digital rights management | Sistema que restringe el uso de un archivo | [31.10](../../classes/31/10/README.md) · [31.21](../../classes/31/21/README.md) |
+| **Dublin Core** | Dublin Core | Conjunto de elementos de descripción de recursos. | [31.11](../../classes/31/11/README.md) |
+| **Ejemplar** | Item | Copia concreta. | [31.23](../../classes/31/23/README.md) |
+| **Embargo** | embargo | Acuerdo para no publicar antes de una fecha | [31.11](../../classes/31/11/README.md) |
+| **Emulación** | Emulation | Imitación de un entorno antiguo para ejecutar programas en uno nuevo | [31.17](../../classes/31/17/README.md) |
+| **encabezamiento** | heading | Término por el que se ordena y busca una entrada | [31.13](../../classes/31/13/README.md) |
+| **Encabezamiento de materia** | subject heading | Término normalizado que indica el tema. | [31.04](../../classes/31/04/README.md) |
+| **Entrevista de referencia** | reference interview | Conversación que precisa qué necesita realmente la persona. | [31.01](../../classes/31/01/README.md) |
+| **espacio de nombres** | namespace | Conjunto de identificadores con reglas propias | [31.18](../../classes/31/18/README.md) |
+| **Especificidad** | specificity | Grado de precisión de un selector | [31.04](../../classes/31/04/README.md) · [31.13](../../classes/31/13/README.md) |
+| **estratificación** | stratification | Muestreo que representa grupos | [31.24](../../classes/31/24/README.md) |
+| **Etiqueta** | tag | Palabra clave estable para agrupar y recuperar registros. | [31.06](../../classes/31/06/README.md) |
+| **etiqueta de advertencia** | content warning label | Aviso sobre el contenido de una obra | [31.22](../../classes/31/22/README.md) |
+| **Excepción** | exception | Caso que se aparta de una regla. | [31.10](../../classes/31/10/README.md) |
+| **exhaustividad** | exhaustivity | Proporción de los asuntos del texto que se indizan | [31.13](../../classes/31/13/README.md) · [31.14](../../classes/31/14/README.md) |
+| **Expediente** | project file | Conjunto ordenado de versiones y documentos del proceso | [31.15](../../classes/31/15/README.md) |
+| **Expresión** | expression | Realización concreta de una obra, como un texto o una traducción. | [31.05](../../classes/31/05/README.md) |
+| **Expurgo** | weeding | Retirada razonada de materiales de la colección. | [31.01](../../classes/31/01/README.md) · [31.09](../../classes/31/09/README.md) · [31.20](../../classes/31/20/README.md) |
+| **extracción de términos** | term extraction | Obtención automática de palabras y frases candidatas | [31.14](../../classes/31/14/README.md) |
+| **Faceta** | facet | Filtro derivado de los datos. | [31.08](../../classes/31/08/README.md) |
+| **Facsímil** | facsimile | Reproducción que busca la fidelidad al ejemplar | [31.16](../../classes/31/16/README.md) |
+| **fomento lector** | reading promotion | Acciones que favorecen la lectura sin imponerla | [31.20](../../classes/31/20/README.md) |
+| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [31.15](../../classes/31/15/README.md) |
+| **fondo histórico** | historical holdings | Conjunto antiguo de catálogo, archivo y objetos | [31.19](../../classes/31/19/README.md) |
+| **Formato de conservación** | preservation format | Formato pensado para guardar el máximo de información. | [31.11](../../classes/31/11/README.md) |
+| **Fuente principal** | chief source of information | Parte del recurso que se prefiere para tomar datos. | [31.05](../../classes/31/05/README.md) |
+| **Gravedad** | severity | Peso del efecto de un error sobre el lector o las personas | [31.24](../../classes/31/24/README.md) |
+| **Historia oral** | oral history | Testimonios recogidos en entrevistas | [31.19](../../classes/31/19/README.md) |
+| **Homónimo** | namesake | Persona distinta con el mismo nombre. | [31.07](../../classes/31/07/README.md) |
+| **humedad relativa** | relative humidity | Vapor de agua presente frente al máximo posible a esa temperatura | [31.16](../../classes/31/16/README.md) |
+| **Identificador persistente** | persistent identifier | Referencia estable que puede redirigirse a la ubicación vigente. | [31.11](../../classes/31/11/README.md) |
+| **Indicador** | indicator | Señal observable que ayuda a comparar, sin decidir sola | [31.06](../../classes/31/06/README.md) · [31.23](../../classes/31/23/README.md) |
+| **Índice** | index | Estructura preparada para encontrar registros. | [31.08](../../classes/31/08/README.md) |
+| **Índice analítico** | subject index | Lista temática alfabética con remisión a páginas | [31.13](../../classes/31/13/README.md) |
+| **Inventario** | inventory | relación sistemática de variantes y casos | [31.19](../../classes/31/19/README.md) |
+| **ISBD** | ISBD | Norma que fija orden y puntuación de la descripción. | [31.05](../../classes/31/05/README.md) |
+| **ISBN** | ISBN | identificador internacional de una publicación monográfica en una forma concreta | [31.12](../../classes/31/12/README.md) |
+| **ISNI** | International Standard Name Identifier | Identificador de identidades públicas de personas y organizaciones. | [31.07](../../classes/31/07/README.md) |
+| **Ítem** | item | Ejemplar individual de una manifestación. | [31.05](../../classes/31/05/README.md) |
+| **Lectura fácil** | easy read | Textos adaptados con pautas y validación | [31.20](../../classes/31/20/README.md) |
+| **libertad intelectual** | intellectual freedom | Derecho a buscar y recibir información | [31.22](../../classes/31/22/README.md) |
+| **Licencia** | licence | Autorización de uso bajo condiciones | [31.09](../../classes/31/09/README.md) · [31.10](../../classes/31/10/README.md) · [31.21](../../classes/31/21/README.md) |
+| **Licencia abierta** | open licence | Autorización general bajo condiciones | [31.11](../../classes/31/11/README.md) |
+| **licitación** | tender | Concurso público para contratar | [31.21](../../classes/31/21/README.md) |
+| **Literatura gris** | grey literature | Material fuera de los canales comerciales habituales. | [31.02](../../classes/31/02/README.md) |
+| **Localizador** | locator | Indicación de página, capítulo, posición o minuto de un pasaje. | [31.13](../../classes/31/13/README.md) |
+| **Manifestación** | manifestation | Publicación que materializa una expresión, con sus datos propios. | [31.05](../../classes/31/05/README.md) · [31.23](../../classes/31/23/README.md) |
+| **manual de decisiones** | cataloguing policy | Reglas propias del proyecto | [31.23](../../classes/31/23/README.md) |
+| **MARC 21** | MARC 21 | Familia de formatos para registros bibliográficos y afines. | [31.06](../../classes/31/06/README.md) |
+| **Mediación** | Mediation | Intervención entre quien dice o escribe y quien lee | [31.20](../../classes/31/20/README.md) |
+| **Mención de responsabilidad** | statement of responsibility | Indicación de quién creó el contenido y en qué función. | [31.05](../../classes/31/05/README.md) |
+| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [31.11](../../classes/31/11/README.md) |
+| **metro lineal** | linear metre | Medida del espacio que ocupa el archivo | [31.19](../../classes/31/19/README.md) |
+| **Migración** | Migration | Traslado o reconstrucción en un formato o entorno vigente | [31.17](../../classes/31/17/README.md) |
+| **Minimización de datos** | data minimisation | Recoger solo lo necesario. | [31.10](../../classes/31/10/README.md) |
+| **modelo de lenguaje** | language model | Sistema que genera texto a partir de patrones aprendidos | [31.14](../../classes/31/14/README.md) |
+| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [31.24](../../classes/31/24/README.md) |
+| **Nota de alcance** | scope note | Explicación del uso de un término. | [31.04](../../classes/31/04/README.md) |
+| **Notación** | notation | Conjunto de símbolos que representan las clases. | [31.03](../../classes/31/03/README.md) |
+| **Número principal** | class number | Número elegido para ubicar el ejemplar. | [31.03](../../classes/31/03/README.md) |
+| **OAIS** | Open Archival Information System | Modelo de referencia de archivo | [31.17](../../classes/31/17/README.md) |
+| **Obligado** | depositor | Quien debe entregar según la norma. | [31.12](../../classes/31/12/README.md) |
+| **Obra** | Work | Creación sin soporte. | [31.05](../../classes/31/05/README.md) |
+| **obra huérfana** | orphan work | Obra sin titular localizable | [31.19](../../classes/31/19/README.md) |
+| **Obsolescencia** | Obsolescence | Pérdida de soporte o compatibilidad de una tecnología | [31.17](../../classes/31/17/README.md) |
+| **OPAC** | OPAC | Catálogo público en línea de una biblioteca. | [31.08](../../classes/31/08/README.md) |
+| **Operador booleano** | boolean operator | Y, O, NO para combinar términos. | [31.08](../../classes/31/08/README.md) |
+| **ORCID** | Open Researcher and Contributor ID | Identificador de personas que investigan y contribuyen. | [31.07](../../classes/31/07/README.md) |
+| **orden original** | original order | Disposición que les dio el productor | [31.15](../../classes/31/15/README.md) |
+| **papel permanente** | permanent paper | Papel fabricado para resistir el envejecimiento | [31.16](../../classes/31/16/README.md) |
+| **paquete archivístico** | archival information package | Objeto preparado para conservar | [31.17](../../classes/31/17/README.md) |
+| **plan anual** | annual plan | Objetivos, actividades y medición de un curso | [31.20](../../classes/31/20/README.md) |
+| **Plazo** | ticking clock | Límite de tiempo que da urgencia a las acciones | [31.12](../../classes/31/12/README.md) |
+| **Política de colecciones** | collection development policy | Documento con objetivos y criterios. | [31.09](../../classes/31/09/README.md) |
+| **Precisión** | precision | ajuste entre lo que se quiere decir y lo que las palabras permiten entender | [31.14](../../classes/31/14/README.md) |
+| **Preservación digital** | digital preservation | Medidas para que los archivos sigan accesibles y legibles | [31.17](../../classes/31/17/README.md) |
+| **Préstamo** | loanword | Palabra tomada de otra lengua. | [31.10](../../classes/31/10/README.md) |
+| **Préstamo interbibliotecario** | interlibrary loan | Servicio por el que una biblioteca obtiene materiales de otra. | [31.02](../../classes/31/02/README.md) · [31.10](../../classes/31/10/README.md) |
+| **Procedencia** | provenance | Recorrido de un documento desde su origen hasta quien lo examina. | [31.15](../../classes/31/15/README.md) |
+| **propiedades significativas** | significant properties | Rasgos que deben sobrevivir | [31.17](../../classes/31/17/README.md) |
+| **Protección técnica** | technical protection | Mecanismo que limita copiar o abrir un archivo. | [31.12](../../classes/31/12/README.md) |
+| **Punto de acceso** | access point | Nombre, título o término por el que se puede buscar un registro. | [31.06](../../classes/31/06/README.md) |
+| **Punto de acceso autorizado** | authorized access point | Forma que se usa en los registros. | [31.07](../../classes/31/07/README.md) |
+| **RDA** | Resource Description and Access | Norma de contenido para describir recursos. | [31.05](../../classes/31/05/README.md) |
+| **Reclasificar** | reclassify | Cambiar el número asignado, por revisión o por error. | [31.03](../../classes/31/03/README.md) |
+| **reconocimiento de entidades** | named entity recognition | Detección y clasificación de nombres propios | [31.14](../../classes/31/14/README.md) |
+| **reconsideración** | reconsideration | Revisión formal de una decisión sobre un título | [31.22](../../classes/31/22/README.md) |
+| **redirección** | redirect | Envío automático a otra dirección | [31.18](../../classes/31/18/README.md) |
+| **referencia de evaluación** | gold standard | Índice humano contra el que se compara | [31.14](../../classes/31/14/README.md) |
+| **referencia véase** | see reference | Remisión desde un término no usado al usado | [31.13](../../classes/31/13/README.md) |
+| **referencia véase también** | see also reference | Remisión entre entradas relacionadas | [31.13](../../classes/31/13/README.md) |
+| **Registro copiado** | copy cataloguing | Registro tomado de otra institución y adaptado. | [31.06](../../classes/31/06/README.md) |
+| **Registro de autoridad** | authority record | Registro que fija la forma preferida de un nombre o tema. | [31.07](../../classes/31/07/README.md) |
+| **Reglamento** | regulation | Norma que desarrolla una ley. | [31.12](../../classes/31/12/README.md) |
+| **Relevancia** | relevance | Condición de un dato que aporta a lo que se cuenta | [31.08](../../classes/31/08/README.md) |
+| **Remisión** | Cross-reference | Envío a otro punto de la obra o de fuera | [31.04](../../classes/31/04/README.md) |
+| **Renovación** | renewal | Ampliación del plazo. | [31.10](../../classes/31/10/README.md) |
+| **Repositorio** | repository | Carpeta de proyecto junto con su historia registrada | [31.01](../../classes/31/01/README.md) · [31.11](../../classes/31/11/README.md) |
+| **Repositorio institucional** | institutional repository | Archivo digital de una institución para reunir, difundir y conservar su producción. | [31.02](../../classes/31/02/README.md) |
+| **Reserva** | idea file | Archivo de ideas no desarrolladas con la razón de su aplazamiento | [31.10](../../classes/31/10/README.md) |
+| **resolutor** | resolver | Servicio que traduce un identificador a una dirección | [31.18](../../classes/31/18/README.md) |
+| **Restauración** | restore | Recuperación de datos desde una copia | [31.16](../../classes/31/16/README.md) |
+| **reversibilidad** | reversibility | Posibilidad de deshacer una intervención | [31.16](../../classes/31/16/README.md) |
+| **Rotación** | turnover rate | Préstamos por ejemplar en un periodo. | [31.09](../../classes/31/09/README.md) |
+| **Ruido** | noise | Resultados no pertinentes. | [31.08](../../classes/31/08/README.md) · [31.14](../../classes/31/14/README.md) |
+| **Seguimiento** | follow-up | Atención a la pieza después de publicada. | [31.24](../../classes/31/24/README.md) |
+| **Selección** | Selection | Elección de obras para una colección según criterios declarados | [31.09](../../classes/31/09/README.md) |
+| **Serie** | series | Conjunto de entregas que comparten personajes o mundo | [31.15](../../classes/31/15/README.md) |
+| **Servicio de referencia** | reference service | Ayuda personal para formular y resolver una necesidad de información. | [31.01](../../classes/31/01/README.md) |
+| **Seudónimo** | pen name | Nombre literario distinto del civil | [31.07](../../classes/31/07/README.md) |
+| **Signatura** | shelfmark | Código que localiza un documento en un archivo | [31.03](../../classes/31/03/README.md) |
+| **Silencio** | silence | Pertinentes que no aparecen. | [31.08](../../classes/31/08/README.md) · [31.14](../../classes/31/14/README.md) |
+| **Sistema de descubrimiento** | discovery system | Buscador que integra varias fuentes. | [31.08](../../classes/31/08/README.md) |
+| **Subcampo** | subfield | Parte de un campo señalada con un código. | [31.06](../../classes/31/06/README.md) · [31.23](../../classes/31/23/README.md) |
+| **subencabezamiento** | subheading | Aspecto del encabezamiento principal | [31.13](../../classes/31/13/README.md) |
+| **Suma de control** | checksum | Valor derivado del contenido que permite comparar copias. | [31.11](../../classes/31/11/README.md) · [31.17](../../classes/31/17/README.md) |
+| **Término específico** | narrower term | Término incluido en uno más amplio. | [31.04](../../classes/31/04/README.md) |
+| **Término genérico** | broader term | Término más amplio que incluye a otro. | [31.04](../../classes/31/04/README.md) |
+| **Término preferido** | preferred term | Forma que se usa en los registros. | [31.04](../../classes/31/04/README.md) |
+| **Término relacionado** | related term | Término asociado sin jerarquía. | [31.04](../../classes/31/04/README.md) |
+| **termohigrómetro** | thermo-hygrometer | Aparato que mide temperatura y humedad | [31.16](../../classes/31/16/README.md) |
+| **Tesauro** | thesaurus | Vocabulario controlado con relaciones entre términos. | [31.04](../../classes/31/04/README.md) |
+| **Texto consolidado** | consolidated text | Versión de una norma con sus modificaciones integradas. | [31.12](../../classes/31/12/README.md) |
+| **transferencia** | transfer | Paso de documentos de la gestión al archivo | [31.15](../../classes/31/15/README.md) |
+| **Truncamiento** | truncation | Búsqueda por la raíz de una palabra. | [31.08](../../classes/31/08/README.md) |
+| **Último ejemplar** | last copy | Copia restante disponible en un ámbito. | [31.09](../../classes/31/09/README.md) |
+| **unicidad** | uniqueness | Ausencia de duplicados | [31.24](../../classes/31/24/README.md) |
+| **URL** | Uniform Resource Locator | Dirección que localiza un recurso | [31.18](../../classes/31/18/README.md) |
+| **URN** | Uniform Resource Name | Nombre persistente independiente de la ubicación | [31.18](../../classes/31/18/README.md) |
+| **Uso simultáneo** | concurrent use | Número de accesos permitidos a la vez. | [31.10](../../classes/31/10/README.md) |
+| **Validación** | validation | Comprobación automática de conformidad con un estándar. | [31.06](../../classes/31/06/README.md) · [31.23](../../classes/31/23/README.md) |
+| **Valoración** | evaluative meaning | Signo favorable o desfavorable incorporado a una expresión. | [31.15](../../classes/31/15/README.md) · [31.19](../../classes/31/19/README.md) |
+| **Variante** | variant | una de varias formas posibles de lo mismo | [31.07](../../classes/31/07/README.md) |
+| **VIAF** | Virtual International Authority File | Fichero que agrupa registros de autoridad de varias instituciones. | [31.07](../../classes/31/07/README.md) |
+| **Vigencia** | currency | momento y versión en que la regla vale | [31.09](../../classes/31/09/README.md) |
+| **Vocabulario controlado** | Controlled vocabulary | Lista de valores permitidos y definidos para un campo | [31.04](../../classes/31/04/README.md) |

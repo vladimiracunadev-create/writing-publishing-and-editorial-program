@@ -1,362 +1,349 @@
 <div align="center">
 
-# 📗 Clase 26.20 — Apps de lectura y plataformas de préstamo digital
+# 📗 Clase 26.20 — Cotización y trato con imprentas
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 20 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 20 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.19](../../26/19/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.21 →](../../26/21/README.md)**
+**[← Clase 26.19](../../26/19/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.21 →](../../26/21/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-Hasta ahora miraste el libro desde dentro: estructura, estilo, navegación, validación, accesibilidad, audio, interacción y protección. Ahora cambias de lado. El libro terminado cae en manos de alguien que lo abre con un programa que tú no escribiste, en un aparato que no elegiste, desde una tienda o una biblioteca con sus propias reglas.
+En Cálculo de costos de producción construiste una hoja con partidas, supuestos y tres tiradas. Muchas de sus cifras eran estimaciones. Ahora toca sustituirlas por precios de verdad, y eso exige pedirlos bien. De Preprensa traes el vocabulario de los archivos; de Pruebas de color y pruebas de máquina, la idea de que lo que se aprueba se firma.
 
-El caso conductor es inventado. Carolina Ibáñez, coordinadora ficticia de una pequeña editorial de divulgación, acaba de publicar un libro sobre aves urbanas. Tres lectores le escriben la misma semana. Uno dice que en su teléfono las imágenes se ven diminutas. Otra, que en su biblioteca el libro aparece pero no puede ampliar la letra más allá de cierto tamaño. Un tercero, que la tabla de especies sale partida. Carolina no sabe qué corregir: ¿el libro, la aplicación o nada?
+El caso conductor es el de Fabián Millaqueo, personaje inventado, que produce para una editorial pequeña un libro ficticio, *Cartas desde la cordillera*: 176 páginas, una tinta, rústica cosida y cubierta a color con solapas. Ha escrito a dos talleres un mensaje de tres líneas preguntando «cuánto sale un libro así». Ha recibido dos cifras muy distintas y no sabe qué significa la diferencia.
 
-Vas a producir `matriz-apps.md`: una matriz de aplicaciones y plataformas con formatos admitidos, condiciones y pruebas realizadas.
-
-Una advertencia de método: las condiciones comerciales, los formatos admitidos y las funciones cambian con frecuencia. Todo lo que anotes lleva fecha y debe verificarse en la documentación oficial vigente.
+Vas a producir una **solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos**. Los talleres del ejemplo se llaman Norte y Sur, son inventados y sus cifras, en unidades monetarias imaginarias, u. m., solo ilustran el método. Los precios, plazos y condiciones de pago reales cambian y se deben verificar con cada proveedor, anotando la fecha.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir aplicación de lectura, tienda, suscripción y plataforma de préstamo, y explicar cómo se combinan.
-2. Predecir qué partes de un libro puede alterar cada aplicación y cuáles dependen del archivo.
-3. Comparar modelos de acceso según quién paga, cuánto dura y qué pasa al terminar.
-4. Diseñar y ejecutar pruebas iguales en varias aplicaciones, incluidas las de accesibilidad.
-5. Diagnosticar si un problema es del archivo, de la aplicación, del dispositivo o de las condiciones.
-6. Elaborar una matriz fechada que sirva para decidir canales y dar apoyo a los lectores.
+1. Redactar una solicitud de cotización que se pueda responder sin preguntas básicas.
+2. Separar requisitos obligatorios de aspectos en los que aceptas alternativas.
+3. Identificar en un presupuesto lo que incluye, lo que omite y lo que sustituye.
+4. Poner dos ofertas sobre la misma base antes de compararlas.
+5. Negociar precio y plazo sabiendo qué pierde el libro con cada concesión.
+6. Dejar por escrito el acuerdo, sus cambios y el procedimiento de reclamación.
 
 ## Por qué importa
 
-Un libro que funciona en tu ordenador puede fallar donde realmente se lee. La mayoría de lectores no sabe ni quiere saber qué es un manifiesto: abren la aplicación que ya tienen. Si la letra no crece, culpan al libro, y con razón desde su punto de vista.
+Un presupuesto es la respuesta a una pregunta. Si la pregunta es vaga, cada taller la completa a su manera: uno imagina un papel, otro otro; uno incluye el envío, otro no. Las cifras llegan con aspecto de ser comparables y no lo son. La editorial elige la más baja y descubre la diferencia al recibir el libro.
 
-Para quien publica, la elección de canales decide quién puede encontrar el libro y cómo. Una plataforma de biblioteca puede llegar a lectores que no compran; una suscripción puede dar visibilidad a cambio de condiciones de pago distintas; una venta directa te da control y también el soporte. Ninguna es la mejor en abstracto.
+Pedir bien también ahorra tiempo a la imprenta, que responde antes y con menos margen de protección frente a lo desconocido. Y deja un documento al que volver: si el libro llega con un papel distinto, la conversación empieza en lo que se pidió y se aceptó, no en lo que cada uno recuerda.
+
+La relación con un taller es además continuada. Un buen proveedor avisa de que el lomo quedará muy delgado para imprimir texto, propone un formato que desperdicia menos o advierte que la fecha no es realista. Ese consejo vale dinero y aparece cuando hay confianza y claridad por ambas partes.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Aplicación | Interpreta el archivo a su manera | El mismo EPUB se ve distinto |
-| Canal | Tienda, suscripción o préstamo | Determina acceso, precio y condiciones |
-| Formatos | Cada canal admite los suyos | Obliga a producir y probar salidas |
-| Accesibilidad | La aplicación también debe ser accesible | Un buen archivo no basta |
-| Soporte | Los problemas llegan a ti | Necesitas saber reproducirlos |
-| Vigencia | Condiciones y funciones cambian | Lo probado caduca |
+| Solicitud | Documento único enviado a todos | Permite comparar |
+| Tiradas alternativas | Varias cantidades en la misma petición | Muestra cómo se comporta el precio |
+| Vigencia | Plazo durante el que se mantiene la oferta | Evita decidir con precios caducados |
+| Exclusiones | Lo que el precio no cubre | Previene gastos sorpresa |
+| Condiciones de pago | Cuándo y cómo se paga | Afecta a la caja y al riesgo |
+| Aceptación | Constancia escrita de lo pactado | Es la referencia ante un desacuerdo |
 
 ## La idea, paso a paso
 
-### Cuatro piezas que suelen confundirse
+### Qué es una cotización
 
-Cuando un lector dice «en la app», puede referirse a cosas distintas. Separarlas es el primer paso para resolver cualquier problema.
+Una **cotización** o presupuesto es la oferta de un proveedor para hacer un trabajo descrito, a un precio y en unas condiciones, durante cierto tiempo. Una **solicitud de cotización** es el documento con el que la pides. Conviene no confundir ninguna de las dos con el **pedido** u orden de compra, que es la aceptación y pone en marcha el trabajo, ni con la **factura**, que cobra lo hecho.
 
-La **aplicación de lectura** es el programa que interpreta el archivo: muestra el texto, permite cambiar letra y tema, buscar, marcar, escuchar. Algunas vienen con el dispositivo y otras se instalan.
+Qué obliga a cada parte y desde cuándo depende de lo escrito y de la ley aplicable; un correo puede tener consecuencias. Trata cada aceptación como algo serio y, si el importe o el riesgo son altos, consulta con quien sepa. Esto no es asesoría legal.
 
-La **tienda** es donde se compra. A veces la tienda y la aplicación son del mismo proveedor y van unidas; otras veces descargas un archivo y lo abres con la aplicación que quieras.
+![Ciclo de cinco momentos que van de especificar a pedir, comparar, acordar y revisar el resultado para la siguiente petición](../../../assets/diagramas/clases/26-20-1.svg)
 
-La **suscripción** es un modelo de pago por periodo que da acceso a un catálogo, cuyo contenido puede entrar y salir.
+La figura presenta la cotización como un ciclo y no como un trámite. Lo que aprendes al revisar una entrega cambia la próxima especificación. La secuencia se acorta en trabajos repetidos con un mismo taller, pero ningún momento desaparece: también una reimpresión necesita confirmar qué se pide y comprobar qué llega.
 
-La **plataforma de préstamo** es el servicio que usan las bibliotecas para ofrecer libros por un tiempo limitado, con turnos y renovaciones.
+### Antes de escribir: decidir qué sabes
 
-Una misma obra puede pasar por varias. Un lector puede tomar prestado un título en la plataforma de su biblioteca, leerlo en la aplicación de esa plataforma y, más tarde, comprarlo en una tienda para releerlo en otra aplicación.
+Una solicitud refleja decisiones. Si no has elegido el papel, tienes dos salidas honradas: tomarlas antes, con muestras, o decir qué buscas y pedir propuestas identificadas. «Papel ahuesado, opaco, de unos 80 gramos; indiquen marca, gramaje y volumen de lo que proponen» es una buena petición. «Papel bueno» no lo es.
 
-![Cuatro capas anidadas que van del archivo del libro a la tienda o biblioteca, pasando por la aplicación de lectura y el dispositivo](../../../assets/diagramas/clases/26-20-1.svg)
+Separa tres grupos. Lo **obligatorio**, que no admite cambios, como el formato de una colección. Lo **preferido**, que admite alternativas razonadas, como la marca del papel. Y lo **abierto**, donde quieres consejo, como el tipo de embalaje. Escribir esa diferencia permite a la imprenta aportar sin reescribir tu libro.
 
-La figura muestra que la experiencia es el resultado de cuatro capas. Cuando algo falla, conviene preguntarse en qué capa: el archivo, la aplicación, el aparato o el servicio. Deja de valer como orden estricto porque algunas plataformas transforman el archivo antes de entregarlo: entonces la capa del archivo ya no es la tuya.
+### Los campos de una solicitud
 
-### Qué hace una aplicación con tu libro
+Una solicitud completa para un libro recoge, en este orden aproximado, lo siguiente.
 
-Una aplicación de lectura recibe tu EPUB y lo dibuja según sus reglas. Puede usar tu hoja de estilo o imponer la suya; permitir al lector cambiar la tipografía; aplicar tema oscuro; dividir las páginas de otra manera; ignorar propiedades que no admite; reducir las imágenes al ancho de la pantalla; y ofrecer o no voz sintética, narración sincronizada o scripts.
+**Identificación:** quién pide, persona de contacto, nombre del proyecto y versión del documento. **Producto:** formato cerrado, con el ancho antes que el alto y la unidad; número de páginas; orientación. **Interior:** tintas, papel con gramaje y volumen, si hay imágenes a sangre. **Cubierta:** material, gramaje, tintas por cara, solapas con su medida, guardas si es tapa dura. **Acabados:** tipo exacto y dónde va. **Encuadernación:** cosida o fresada, lomo recto o redondo. **Archivos:** qué entregarás y en qué formato. **Pruebas:** cuáles quieres y quién las aprueba. **Cantidades:** la principal y sus alternativas. **Empaque y entrega:** ejemplares por caja, dirección, acceso y si hay que descargar. **Fechas:** entrega de archivos, respuesta a pruebas y recepción. **Condiciones:** qué quieres que declaren sobre precio, vigencia, pagos, tolerancias y reclamaciones.
 
-Todo esto ya lo anticipaste al estudiar el CSS para ebooks. La novedad es que ahora hay que comprobarlo en el programa real. Para tu libro de aves, las preguntas son: ¿se respetan los estilos de los nombres científicos en cursiva? ¿La tabla de especies se puede desplazar o se corta? ¿Las imágenes se amplían al tocarlas? ¿Las notas aparecen en una ventana emergente o saltan a otro sitio? ¿Se respeta el texto alternativo con voz?
+El lomo no se pide como dato inventado: depende del papel. Indícalo como estimación o pide a la imprenta que lo calcule antes de que se monte la cubierta.
 
-Ejemplo de diferencia frecuente: una aplicación muestra las notas como ventana flotante gracias a la semántica que las marca; otra las trata como enlaces corrientes. El archivo es el mismo y ambas respuestas son válidas; lo que falla es la expectativa de que se vea igual.
+### Cantidades alternativas y reimpresión
 
-### Formatos admitidos
+Pide al menos tres cantidades. Con ellas podrás ver cómo se comporta el precio y estimar el fijo y el variable. Elige cantidades que de verdad podrías encargar; pedir 10 000 cuando vas a hacer 400 gasta el tiempo de ambos.
 
-Cada canal admite ciertos formatos. EPUB es el formato abierto más extendido para texto que fluye. Algunas tiendas reciben EPUB y lo convierten a su formato interno antes de entregarlo; otras tienen requisitos propios sobre tamaño, portada o validación. El PDF se admite en muchos lugares pero no se adapta bien a pantallas pequeñas, como viste. Los audiolibros tienen sus propios requisitos.
+Si prevés reimprimir, pregunta cuánto costaría una reposición sin cambios y si el precio se calcula como trabajo nuevo. Pregunta también si se pueden pedir unidades adicionales en la misma tanda, es decir, cuánto cuesta cada cien más.
 
-No escribas en tu matriz «admite EPUB» sin decir en qué sentido: ¿se sube?, ¿se descarga?, ¿se lee tal cual o se convierte? La respuesta cambia tus pruebas, porque si la plataforma convierte, debes revisar la vista previa y el resultado final, como hiciste con la conversión para Kindle.
+### Lo que la cifra deja ver
 
-### Algunas aplicaciones y lo que declaran
+Con las tres cantidades puedes hacer una comprobación rápida. Supón una respuesta ficticia de 1 600 u. m. por 300 ejemplares, 2 150 por 500 y 2 960 por 800. Entre 300 y 500 cada libro adicional cuesta 2,75; entre 500 y 800, 2,70. Los dos valores se parecen, así que el taller está calculando con un fijo y un variable bastante estables, cercanos a 775 y 2,75 en el primer tramo.
 
-Los nombres ayudan a concretar, con la advertencia de que funciones y políticas cambian.
+Si el segundo valor hubiera sido mayor que el primero, convendría preguntar. Puede haber una razón legítima, como un flete que salta de tramo o una máquina distinta, o puede ser un error al copiar. En ambos casos es mejor saberlo antes de aceptar. Esta lectura no sirve para discutirle al taller su margen; sirve para entender qué estás comprando y para detectar cifras que no encajan.
 
-**Thorium Reader**, desarrollado por el consorcio EDRLab, es un programa de escritorio gratuito y de código abierto que declara admitir EPUB con texto que fluye y de diseño fijo, audiolibros, PDF, formatos DAISY y publicaciones protegidas con el sistema LCP, además de narración sincronizada. Es útil como banco de pruebas porque permite abrir muchos casos.
+### Condiciones que deben aparecer
 
-**Libby**, de OverDrive, es la aplicación asociada a numerosas bibliotecas. Su documentación describe el uso con lectores de pantalla para buscar, tomar prestado y leer, el ajuste del tamaño de letra con una opción para tamaños mayores y el respeto a varios ajustes de accesibilidad del dispositivo, como el modo oscuro o la reducción de movimiento.
+Pide que cada oferta declare: **vigencia**, porque el papel cambia de precio; **qué incluye y qué no**, con mención de impuestos y flete; **plazo**, contado desde un hecho concreto, como la aprobación de la prueba; **forma de pago**, con anticipos y vencimientos; **tolerancia de cantidad**, y cómo se facturan los excesos o faltantes; **propiedad y conservación** de archivos, planchas y troqueles; y **plazo y forma para reclamar**.
 
-Las aplicaciones de **Kindle**, **Apple Books**, **Google Play Libros** y **Kobo** son otras habituales. No describimos aquí sus detalles porque dependen de la versión y del sistema: abre su documentación y pruébalas. Una afirmación que no comprobaste en tu matriz no debería pasar de «declarado por el proveedor, no probado».
+El plazo merece atención. «Quince días» puede significar hábiles o naturales, desde el pedido, desde los archivos o desde la última prueba aprobada. Una fecha de entrega escrita, ligada a una fecha de aprobación también escrita, deja mucho menos espacio al malentendido.
 
-Distingue siempre tres estados: declarado (lo dice el proveedor), probado (lo comprobaste en una fecha) y no probado. Mezclarlos es el origen de muchas respuestas falsas a lectores.
+Cuando intervienen envíos internacionales, se usan a menudo los términos Incoterms de la Cámara de Comercio Internacional para repartir costes y riesgos del transporte. Si aparecen en una oferta, consulta la versión citada y no des por sabido qué significa cada sigla.
 
-### Venta, suscripción y préstamo
+### Conocer al taller antes de pedir
 
-Cada modelo responde distinto a quién paga, cuánto dura el acceso y qué se mide.
+No todos los talleres hacen de todo. Algunos imprimen y encargan fuera la encuadernación; otros dominan el libro y otros el folleto publicitario. Antes de enviar la solicitud, averigua qué procesos hacen en casa y cuáles subcontratan. Subcontratar no es un defecto, pero añade un traslado, un plazo y un responsable más.
 
-![Comparación entre venta individual, suscripción y préstamo bibliotecario según quién paga, cuánto dura el acceso y qué mide](../../../assets/diagramas/clases/26-20-2.svg)
+Si el proveedor es nuevo para ti, pide ver libros parecidos al tuyo. Ábrelos por la mitad, mira cómo vuelven a cerrarse, pasa el dedo por el lomo y observa el corte y la densidad del negro a lo largo de las páginas. Una visita, cuando es posible, enseña más que un catálogo: cómo se apilan los pliegos, quién revisa y dónde se guarda el papel.
 
-En la venta individual el lector paga un título y conserva el acceso mientras la licencia y el servicio existan. En la suscripción paga por un periodo y lee mientras mantenga el pago y el título siga en el catálogo. En el préstamo, la biblioteca paga y el lector accede por un plazo, con turnos si hay más demanda que copias. La figura deja de valer en las combinaciones: hay bibliotecas con acceso simultáneo a todo un catálogo y tiendas que ofrecen préstamo entre usuarios.
+También conviene preguntar quién será tu contacto. Una respuesta rápida y concreta a la primera duda suele anticipar cómo se resolverá un problema a mitad de trabajo. No es una garantía, así que anótalo como un indicio y no como una prueba.
 
-Para el autor y la editorial, los ingresos se calculan de forma distinta: por venta, por páginas leídas o por uso en ciertos programas, por licencia a bibliotecas. No damos cifras ni porcentajes: dependen del contrato y cambian. Antes de aceptar, lee qué se mide, cuándo se paga, qué exclusividad se pide y cómo se sale.
+### Enviar la solicitud
 
-La **exclusividad** merece atención especial. Algunos programas exigen que la versión digital no esté disponible en otros sitios durante un periodo. Puede convenir o no, y cambia lo que puedes prometer a tus lectores y a las bibliotecas. Verifica la condición vigente en la documentación oficial.
+Envía el mismo documento a todos, en la misma fecha y con el mismo plazo de respuesta. Dos o tres talleres suelen bastar para comparar sin convertirlo en un concurso interminable. Adjunta lo que ayude: una muestra física si existe, fotografías de un libro de referencia, la plantilla de cubierta.
 
-### Cómo funciona el préstamo digital
+Si un taller hace una pregunta que cambia la comprensión del trabajo, responde a todos con la misma aclaración y sube la versión del documento. No compartas con un proveedor el precio o la propuesta de otro sin permiso: además de dañar la confianza, puede estar prohibido por acuerdos o normas.
 
-El préstamo de libros electrónicos en bibliotecas suele funcionar con acuerdos entre la biblioteca, un proveedor de plataforma y las editoriales. La biblioteca adquiere licencias; los usuarios entran con su carné o cuenta, toman prestado, leen en la aplicación indicada y el préstamo vence. En España, por ejemplo, existe el servicio público de préstamo eBiblio, con condiciones propias. Otras redes y países usan plataformas distintas.
+### Leer una oferta
 
-Lo que un lector vive depende de decisiones de ese acuerdo: cuántos préstamos a la vez, cuánto duran, si se puede renovar, si hay reserva, en cuántos aparatos se puede leer, si funciona sin conexión. Anota en tu matriz solo lo que confirmaste.
+Lee primero lo que no es el precio. Busca el formato, las páginas, el papel, la encuadernación y los acabados, y compara cada uno con tu solicitud. Las diferencias suelen ser de tres clases.
 
-El préstamo importa para la accesibilidad porque muchas personas con discapacidad leen a través de bibliotecas. Si la aplicación de la biblioteca no funciona con su tecnología de apoyo, el libro de la biblioteca no existe para ellas. Existen además servicios específicos de bibliotecas para personas ciegas que producen o prestan copias accesibles, en parte bajo las excepciones de derechos que mencionamos con el Tratado de Marrakech.
+Una **omisión** es algo que pediste y no aparece: las solapas, la prueba de color, el flete. Una **sustitución** es algo distinto de lo pedido: otro gramaje, fresado en vez de cosido. Una **condición añadida** es algo que no habías previsto: un recargo por archivos que requieran corrección, o un anticipo alto.
 
-### Accesibilidad de la aplicación y de la plataforma
+Ninguna es necesariamente mala fe. Puede que el taller no trabaje ese papel, o que proponga algo mejor. Lo importante es que la diferencia se vea y se decida.
 
-Un archivo perfecto no basta si no se puede usar el camino hasta él. Comprueba cuatro momentos. **Buscar y descubrir:** ¿el catálogo muestra información de accesibilidad de los metadatos? ¿Los filtros funcionan con teclado? **Obtener:** ¿se puede comprar o tomar prestado sin ratón? **Leer:** ¿la aplicación funciona con lector de pantalla, ampliación y temas? **Gestionar:** ¿se puede renovar, devolver y encontrar lo guardado?
+### Poner las ofertas sobre la misma base
 
-Recuerda lo que viste en normativa: el comercio electrónico y los libros electrónicos son servicios contemplados en la norma europea, y el requisito de que las características de accesibilidad puedan descubrirse se apoya en los metadatos. Cuando una plataforma no muestra los metadatos que tú pusiste, anótalo: es un problema de la cadena que puedes reportar.
+![Secuencia de cinco pasos para convertir dos presupuestos distintos en cifras comparables sobre la misma base](../../../assets/diagramas/clases/26-20-2.svg)
 
-### Diagnosticar de quién es el problema
+Normalizar es el trabajo de convertir dos respuestas distintas en dos cifras que describen el mismo libro puesto en el mismo lugar. La figura muestra el orden: primero cotejar, después preguntar y solo al final valorar. Lo ideal es que el taller recotice; si sumas tú una estimación para lo que falta, márcala como tuya. El método no elimina las diferencias de calidad que no se pueden expresar en la especificación, y para eso están las muestras.
 
-Volvamos a las tres quejas de Carolina. Para cada una, el método es el mismo: reproducir, comparar, aislar.
+Con dinero de por medio en fechas distintas, el total tampoco lo es todo. Dos ofertas iguales, una con pago íntegro por adelantado y otra con la mitad a la entrega, reparten el riesgo de manera muy diferente.
 
-**Reproducir:** pide al lector aplicación, versión, sistema, aparato y qué hizo. Sin eso no hay diagnóstico.
+### Un cuadro que se lee de un vistazo
 
-**Comparar:** abre el mismo archivo en otra aplicación. Si el fallo aparece en todas, sospecha del archivo. Si solo en una, sospecha de la aplicación o de cómo trata una característica que usas.
+El cotejo sirve para pensar; la decisión necesita además un resumen que otra persona entienda en un minuto. Puedes añadir bajo el cuadro tres líneas por oferta: total normalizado, dinero que hay que adelantar y riesgo principal.
 
-**Aislar:** crea un archivo mínimo con solo la tabla o la imagen conflictiva. Si el fallo persiste, ya tienes un caso claro para corregir o para informar al proveedor.
+Algunas organizaciones puntúan las ofertas asignando un peso a precio, plazo, calidad de la muestra y condiciones. Puede ayudar a explicitar prioridades, con dos cautelas. Los pesos se fijan antes de abrir las respuestas, porque después es demasiado fácil ajustarlos para que gane la favorita. Y lo obligatorio no puntúa: una oferta que no cumple un requisito obligatorio queda fuera o pide una nueva cotización, por muy barata que sea. Una puntuación no convierte un juicio en una medida objetiva; solo lo deja a la vista para discutirlo.
 
-Las imágenes diminutas suelen deberse a anchos fijos o a imágenes de baja resolución en el archivo; la letra limitada puede ser una función de la aplicación o una hoja de estilo que fija tamaños; la tabla partida suele ser el formato de la tabla frente a una pantalla estrecha. La primera y la última admiten remedio en el archivo; la segunda exige comprobar si el archivo impone tamaños antes de culpar a la aplicación.
+### Negociar sin romper el libro
 
-### Tareas de prueba, una por una
+Negociar es buscar un acuerdo que sirva a ambos, no arrancar el precio más bajo posible. Empieza preguntando: «¿qué parte de esta especificación encarece más el trabajo?» y «¿qué cambiaría usted sin que el libro pierda?». Las respuestas suelen ser concretas: otro tamaño que aprovecha mejor la hoja, un papel que el taller compra en volumen, una fecha menos apurada o una sola entrega.
 
-Las tareas iguales son el corazón de la matriz, así que merece la pena definirlas con precisión. Una tarea bien escrita dice qué hacer y qué resultado se espera, sin indicar cómo hacerlo en cada aplicación.
+![Cuatro cuadrantes que cruzan el ahorro posible con el daño al libro para decidir qué pedir al negociar](../../../assets/diagramas/clases/26-20-3.svg)
 
-**Abrir y orientarse.** «Abre el libro y di en qué capítulo está el apartado sobre gorriones». Comprueba que la tabla de contenido muestre niveles útiles y que se pueda llegar sin desplazarse página a página.
+La matriz sirve para clasificar cada propuesta. El primer cuadrante se acepta casi siempre. El segundo es el peligroso: un papel más fino ahorra y deja ver el texto de la cara de atrás. Antes de aceptar un cambio de ese cuadrante, pide muestra. Los otros dos no merecen energía. La ubicación depende del libro: un fresado que no daña una novela de lectura única puede dañar un manual de consulta diaria.
 
-**Ampliar.** «Aumenta la letra al máximo y lee la primera página del capítulo dos». Anota si algo se corta, si el texto se superpone, si las imágenes quedan fuera y si aparece desplazamiento horizontal.
+Hay concesiones que no se deben pedir porque trasladan el problema a otra persona, como exigir un plazo que solo se cumple con turnos agotadores, o precios que no permiten al taller hacer el trabajo bien. Lo barato mal hecho se paga en reclamaciones.
 
-**Cambiar tema.** «Activa el tema oscuro y lee la tabla». Un texto con color fijo en el archivo puede quedar invisible sobre fondo oscuro, un fallo clásico y fácil de prevenir no declarando colores de texto sin necesidad.
+### El acuerdo y los cambios
 
-**Escuchar.** «Activa el lector de pantalla y busca el nombre latino del vencejo». Comprueba que el idioma marcado cambie la pronunciación cuando la voz lo admite y que la descripción de la imagen se anuncie una sola vez.
+Al elegir, responde con un texto que diga qué oferta aceptas, con su número y fecha, la versión de la especificación, las aclaraciones posteriores, la cantidad, el precio, las fechas y los pagos. Pide confirmación.
 
-**Consultar una nota.** «Abre la nota sobre el periodo de cría y vuelve al punto de partida». El regreso es la parte que más falla.
+Todo cambio posterior se trata como un cambio: se describe, se pide su efecto en precio y plazo, y se aprueba por escrito antes de ejecutarlo. Una llamada telefónica se resume en un mensaje el mismo día. Designa a una sola persona que pueda aprobar, para que el taller no reciba instrucciones cruzadas.
 
-**Cerrar y reanudar.** «Cierra la aplicación, ábrela mañana y continúa donde estabas». Si no recuerda la posición, anótalo: para quien lee despacio o se orienta con dificultad, perderse cada vez es una barrera.
+### Si el papel cambia de precio
 
-Estas seis tareas se pueden adaptar a cualquier libro. Si el tuyo tiene ejercicios interactivos, audio o fórmulas, añade la tarea que los ejercita.
+Entre que recibes la oferta y entregas los archivos pueden pasar semanas, sobre todo si la corrección se alarga. Cuando la vigencia vence, el taller puede mantener el precio o revisarlo. No lo des por hecho en ninguno de los dos sentidos.
 
-### El dispositivo: la capa que se olvida
+Si prevés un retraso, avisa antes de que venza y pide una prórroga por escrito. Pregunta también qué partidas son más variables y si puede reservarse el papel, y qué ocurriría con esa reserva si el proyecto se cancela. Para un trabajo pequeño esto es una conversación de cinco minutos; descubrirlo al recibir una factura distinta consume mucho más.
 
-Dos personas con la misma aplicación pueden vivir experiencias distintas porque sus aparatos lo son. El tamaño de la pantalla decide cuánto texto cabe y si una tabla se puede leer sin desplazarse. El sistema operativo aporta voces de síntesis, idiomas disponibles, ajustes de tamaño de letra globales, reducción de movimiento y modos de alto contraste. Un lector electrónico de tinta electrónica ofrece buena legibilidad y batería larga, pero refresca despacio, no reproduce vídeo en muchos casos y puede no tener salida de audio. Una tableta lo contrario.
+### Lo que tú también debes cumplir
 
-Cuando una queja no se reproduce en tu equipo, pide estos datos antes de concluir que no existe. Anota el sistema y su versión, el modelo si es relevante y si el lector usa alguna ayuda técnica. No pidas más de lo necesario: para diagnosticar una tabla partida basta con la pantalla y la aplicación, no con datos personales. En tu matriz, la columna del aparato permite ver si un fallo aparece solo en pantallas pequeñas, lo que orienta la corrección hacia anchos y disposición y no hacia la estructura.
+El acuerdo obliga en las dos direcciones. Si prometiste archivos completos el día 3, una cubierta que llega el día 7 mueve toda la cadena, y la fecha de entrega pactada puede dejar de sostenerse. Lo mismo ocurre con una prueba que espera tres días la firma de alguien que está de viaje, o con un anticipo que tarda en autorizarse.
 
-Hay un caso particular: los usuarios de línea braille. Reciben el texto a través del lector de pantalla y dependen de que la estructura esté bien marcada para saber dónde están. No todos los lectores de pantalla y aplicaciones funcionan bien juntos con braille. Si tu público lo usa, pruébalo con alguien que domine el aparato o declara que no lo probaste.
+Antes de aceptar, reparte tus propias tareas en el calendario: quién cierra cada archivo, quién revisa la prueba y quién lo sustituye si falta, y quién autoriza el pago. Pregunta al taller qué considera un archivo correcto y cuánto cobra por corregirlo si no lo es. Un proveedor suele tratar con más flexibilidad a quien entrega a tiempo y contesta pronto, aunque no esté obligado a ello.
 
-### Elegir canales: una decisión con criterios
+### Recibir y reclamar
 
-Con la matriz delante puedes decidir con razones. Define primero qué buscas: llegar a lectores que compran, a usuarios de bibliotecas, a estudiantes de una institución o a todos. Luego valora cada canal con criterios que puedas verificar: si admite tu formato sin transformarlo de forma que pierdas estructura, si su aplicación funciona con la tecnología de apoyo de tu público, si muestra tus metadatos, qué exige en condiciones, qué trabajo de mantenimiento añade y cómo se sale.
+Cuando llegan las cajas, no las apiles sin mirar. Cuenta, anota cajas dañadas en el documento del transportista si corresponde, abre varias de distintas partes del envío y compara con la prueba y la especificación. Guarda un ejemplar de referencia.
 
-Ejemplo inventado: Carolina descarta, por ahora, un canal que exige exclusividad porque quiere que las bibliotecas tengan el libro. Acepta otro que convierte el archivo, a condición de revisar cada actualización en su vista previa. Deja en espera un tercero cuya documentación no explica cómo se corrige un archivo publicado. Cada decisión queda con su razón y una fecha para revisarla, de modo que cuando cambien las condiciones sabrá qué volver a mirar.
-
-Recuerda que añadir canales añade trabajo: cada uno necesita su versión de prueba, su ficha y su seguimiento. Un equipo pequeño hace bien en empezar con pocos, comprobarlos a fondo y ampliar cuando pueda sostenerlos.
-
-### La descripción en el catálogo
-
-Antes de abrir el libro, el lector lo encuentra en un catálogo. Allí solo ve lo que la tienda o la biblioteca muestran de tus metadatos: título, autor, descripción, formato, a veces idioma y accesibilidad. Si una persona necesita saber si el libro tiene texto alternativo y la ficha no lo dice, comprará a ciegas o no comprará. Comprueba cómo aparece cada dato en cada canal después de publicar, porque algunas plataformas recortan descripciones, cambian categorías o no muestran los metadatos de accesibilidad aunque los reciban.
-
-Anota en tu matriz una fila aparte para el descubrimiento: qué se ve en la ficha, qué falta y a quién se puede pedir la corrección. Es un trabajo pequeño que evita muchas devoluciones y mensajes de soporte. El bloque de metadatos profundiza en los formatos que usan las distribuidoras para enviar esta información.
-
-### Idiomas, voces y escrituras
-
-Si tu libro mezcla lenguas o usa escrituras que no son la latina, prueba cómo las trata cada aplicación. La marca de idioma en el marcado ayuda a elegir la voz y la separación de sílabas, pero el resultado depende de las voces instaladas en el aparato. Un nombre científico en latín puede leerse con la voz del español y sonar extraño sin que haya error en tu archivo. Anota lo que oyes y decide si basta o si conviene escribir una aclaración en el texto, sobre todo cuando la pronunciación cambia el sentido.
-
-### Sin conexión, sincronización y memoria
-
-Muchos lectores viajan, tienen conexiones débiles o usan datos móviles caros. Comprueba qué ocurre sin conexión: ¿se puede abrir un libro ya descargado?, ¿el préstamo sigue vigente?, ¿se sincronizan después las notas y la posición? Comprueba también qué pasa al vencer un préstamo mientras no hay red.
-
-La sincronización entre aparatos es cómoda y también implica datos: la plataforma sabe qué lees, cuándo y hasta dónde. Para un libro sobre salud o sobre un tema sensible esto importa. No controlas la política de privacidad del proveedor, pero puedes leerla y avisar si hay algo que el lector deba saber antes de elegir canal.
-
-### Condiciones que conviene leer antes de firmar
-
-Una plataforma no se evalúa solo por cómo muestra el texto. Antes de enviar un libro, busca respuesta a estas preguntas en su documentación oficial y, si no está, pregúntalas por escrito. ¿Qué formatos y validaciones exige en la entrada? ¿Transforma el archivo y deja revisar el resultado? ¿Permite activar o desactivar protección y en qué momento? ¿Cómo y cuándo paga, y qué informes entrega? ¿Pide exclusividad y durante cuánto tiempo? ¿Cómo se retira un título y qué ocurre con quienes ya lo compraron o lo tienen en préstamo? ¿Cómo se corrige un archivo publicado y si los compradores reciben la versión nueva?
-
-La última pregunta se olvida y afecta directamente a la accesibilidad. Si descubres que faltan textos alternativos y los corriges, ¿llega la corrección a quien ya compró? En algunos canales sí, en otros no, o solo a petición. Si no llega, tendrás que avisar y ofrecer una vía.
-
-Para cada respuesta guarda la fecha y la fuente. Una respuesta por correo de un representante es útil pero conviene contrastarla con las condiciones publicadas, que son las que suelen prevalecer en caso de duda. No es asesoría legal; si el acuerdo es relevante, pide que alguien lo revise.
-
-### La matriz: el instrumento de la clase
-
-Una matriz honesta nace de pruebas comparables.
-
-![Secuencia de cinco pasos para comparar aplicaciones: elegir usuarios, fijar un archivo de prueba, probar las mismas tareas, anotar versiones y fechas, y revisar](../../../assets/diagramas/clases/26-20-3.svg)
-
-La secuencia insiste en usar el mismo archivo y las mismas tareas. Si cambias el archivo entre aplicaciones, ya no comparas aplicaciones. La última etapa, revisar, es la que la mayoría omite: sin fecha de revisión, la matriz envejece y engaña. La figura deja de valer si tu público usa un solo canal; entonces basta una prueba profunda en ese canal.
-
-Las columnas mínimas: canal o aplicación, versión, sistema y aparato, formatos admitidos, tareas probadas, resultados, condiciones relevantes, estado (declarado, probado, no probado) y fecha. Para las tareas, usa las mismas en todas: abrir, navegar por el índice, ampliar la letra al máximo, cambiar el tema, leer la tabla, escuchar con lector de pantalla, abrir una nota y volver, y reanudar tras cerrar.
-
-### Qué hacer con los resultados
-
-Una matriz sirve para tres decisiones. Primera, corregir el archivo cuando el fallo es tuyo. Segunda, informar al proveedor cuando es suyo, con un caso mínimo y la versión. Tercera, avisar al lector cuando no puedes arreglarlo: «la aplicación X no muestra las notas emergentes; aparecen al final del capítulo».
-
-No conviene producir un EPUB distinto para cada aplicación, salvo que el canal lo exija: multiplica los errores. Es mejor un archivo robusto y pocas excepciones documentadas.
+Si hay un problema, descríbelo con hechos: cuántos ejemplares revisaste, cuántos fallan, en qué, con fotografías. Comunícalo dentro del plazo acordado. Propón una solución, como reposición, reparación o descuento, y conserva las unidades afectadas hasta que se resuelva. Antes de culpar al taller, comprueba que el defecto no estuviera en tu archivo.
 
 ## Ejemplo guiado
 
-### Caso: las tres quejas sobre las aves
+Todo lo que sigue es ficticio. Fabián abandona el mensaje de tres líneas y redacta una solicitud.
 
-Todo es ficticio. Carolina prepara un archivo de prueba: un capítulo con la tabla de especies, una imagen grande, una nota y un fragmento en latín.
+**La versión anterior:** «Hola, ¿cuánto sale un libro de unas 180 páginas, tapa blanda, 500 copias? Lo necesito pronto».
 
-**Paso 1, recoger datos.** Escribe a los tres lectores preguntando aplicación, versión y aparato. Responden dos.
+**La versión nueva**, resumida en sus campos:
 
-**Paso 2, reproducir.** En la primera aplicación la imagen se ve pequeña. Revisa el archivo: la imagen tiene un ancho fijo en píxeles. Cambia a un ancho máximo relativo y al abrir se amplía. Era del archivo.
+> Solicitud de cotización, versión 2. Proyecto: Cartas desde la cordillera.
+> Formato cerrado: 140 por 210 milímetros, vertical. Interior: 176 páginas, una tinta negra, papel ahuesado de 80 gramos; indiquen marca y volumen.
+> Cubierta: cartulina estucada a una cara de 300 gramos, cuatro tintas por fuera, solapas de 80 milímetros, laminado mate.
+> Encuadernación: rústica cosida. Obligatorio: cosido y solapas. Preferido: el papel descrito, con alternativas razonadas.
+> Archivos: PDF/X interior y cubierta. Prueba de color de la cubierta y un ejemplar de muestra encuadernado antes de la tirada.
+> Cantidades: 300, 500 y 800. Entrega en una sola dirección, con acceso a vehículo pequeño.
+> Fechas: archivos el día 3 del mes; necesitamos recibir los libros antes del día 28.
+> Indiquen vigencia, exclusiones, impuestos, flete, pagos, tolerancia de cantidad y plazo de reclamación.
 
-**Paso 3, la letra.** En la aplicación de la biblioteca ficticia, la lectora no pasa de cierto tamaño. Carolina abre el EPUB en otra aplicación y la letra crece sin límite aparente. Revisa su CSS: no fija tamaños. Vuelve a la aplicación de biblioteca y descubre una opción para tamaños mayores que la lectora no había activado. Era de la interfaz. Anota la instrucción en la ayuda.
+**Las respuestas para 500 ejemplares.** Norte cotiza 2 150 u. m. Sur cotiza 1 780. A primera vista, Sur ahorra 370.
 
-**Paso 4, la tabla.** En una pantalla estrecha la tabla de seis columnas se corta en todas las aplicaciones. Es del archivo. Divide la tabla en dos de tres columnas con el nombre de la especie repetido y comprueba que el lector de pantalla anuncia las cabeceras.
+**El cotejo.** Fabián construye este cuadro.
 
-**Paso 5, la matriz.**
+| Requisito | Norte | Sur |
+| --- | --- | --- |
+| Papel interior | 80 g, como se pidió | 75 g, otra marca |
+| Encuadernación | Cosida | Fresada |
+| Solapas | Sí | Sí |
+| Prueba de color | Incluida | No mencionada |
+| Muestra encuadernada | Incluida | No mencionada |
+| Flete | Incluido | No incluido |
+| Vigencia | 30 días | No indica |
+| Pago | Mitad al pedido, mitad a la entrega | Todo al pedido |
+| Plazo | 15 días hábiles desde aprobación | «Unas dos semanas» |
 
-| Canal | Imagen | Letra máxima | Tabla | Estado |
-| --- | --- | --- | --- | --- |
-| Aplicación A (escritorio) | Correcta tras cambio | Correcta | Correcta tras cambio | Probado |
-| Aplicación B (biblioteca) | Correcta | Activar opción | Correcta | Probado |
-| Aplicación C (teléfono) | No probada | No probada | No probada | No probado |
+**La pregunta a Sur.** Fabián escribe: «Gracias por la oferta. Para compararla necesitamos que recoticen con rústica cosida y el gramaje pedido, o que indiquen que no pueden hacerlo; que incluyan prueba, muestra y flete; y que precisen vigencia, pagos y fecha de entrega».
 
-El antes y el después de la respuesta a la lectora:
+**La respuesta.** Sur contesta que el cosido lo encarga fuera. Su nueva oferta es: 1 780 más 260 por cosido, 40 por el papel de 80 gramos, 70 por prueba y muestra y 120 de flete, en total 2 270. Vigencia de quince días, pago del 70 % al pedido y veinte días hábiles.
 
-> Antes: «El libro funciona correctamente, revise su aparato».
->
-> Después: «Reproducimos el tamaño de letra: en esta aplicación hay que activar la opción de tamaños mayores en el menú de texto. Probamos con la versión disponible hoy; si no aparece, díganos qué versión tiene».
+**La comparación ya justa.** Norte, 2 150; Sur, 2 270. El orden se ha invertido. Además, Norte entrega antes y pide menos dinero al principio: 1 075 frente a 1 589.
 
-### Segundo caso breve: elegir canal de biblioteca
+**El calendario.** Si la prueba se aprueba el día 6, quince días hábiles llevan hacia el final del mes. Cuántos días naturales son depende de fines de semana y festivos, así que Fabián pide a Norte una fecha, no un número. Norte confirma el día 27. Es un margen de un solo día antes del 28, y lo anota como riesgo.
 
-Una red de bibliotecas ficticia pide el libro. Carolina pregunta por formato de entrega, sistema de protección, aplicación de lectura, número de préstamos y plazo. Pide un ejemplar de prueba y prueba la toma en préstamo con teclado antes de decir que sí. La respuesta final es un acuerdo condicionado a corregir un botón sin etiqueta que encontró y que la plataforma se compromete a revisar.
+**Negociación.** Fabián pregunta a Norte qué encarece más y qué alternativa ve. El taller responde que, si acepta entregar la cubierta junto con el interior el día 3 sin correcciones posteriores, puede garantizar el 26, y que un formato 5 milímetros más estrecho no cambiaría el precio en su máquina. Fabián no cambia el formato, porque no gana nada, y adelanta el cierre de la cubierta.
 
-### Tercer caso: el fallo que no era de nadie que se pensaba
+**La nota de decisión.** «Elegimos Norte para 500 ejemplares, 2 150 u. m. con flete, oferta vigente 30 días. Motivos: cumple lo obligatorio, incluye muestra y flete y reparte el pago. Riesgo: fecha ajustada. Condición: archivos completos el día 3 y aprobación el 6. Pendiente: confirmar por escrito tolerancia de cantidad y plazo de reclamación».
 
-Ficticio. Un lector escribe que su libro comprado en una tienda se ve con una tipografía extraña y sin cursivas. Carolina reproduce con un ejemplar comprado en la misma tienda y ve el fallo; al abrir su EPUB original en otras dos aplicaciones, las cursivas aparecen. Sospecha de la tienda, pero antes compara el archivo entregado con el suyo: no puede abrir el entregado porque está protegido. Aísla lo que sí puede: revisa su CSS y ve que la cursiva depende de una fuente incrustada con una sola variante. Si la tienda reemplaza la fuente, la cursiva desaparece.
+**Contraejemplo.** Si el libro fuera un folleto extenso para un solo encuentro, sin vida posterior, el fresado y el gramaje de Sur podrían ser adecuados y sus 1 780 más prueba y flete, la mejor opción. No hay una oferta buena sin un uso que la juzgue.
 
-La corrección fue marcar el énfasis con las etiquetas semánticas correspondientes y no depender de una variante de fuente concreta. Vuelve a subirlo, revisa la vista previa de la tienda y comprueba después de la actualización. En la matriz anota: «Probado en vista previa; pendiente de confirmar en el ejemplar actualizado del lector». No escribe «resuelto» hasta tener esa confirmación.
+### Segundo caso: un cambio a mitad de camino
 
-Este caso enseña que a veces el problema es la interacción entre tu decisión y la de la plataforma. Ni tu archivo estaba mal en abstracto ni la tienda hizo algo prohibido; la solución fue depender menos de lo que no controlas.
+También es inventado. Aprobada la oferta de Norte, la autora de *Cartas desde la cordillera* añade un epílogo el día 4. El interior pasa de 176 a 184 páginas.
 
-### El soporte como fuente de información
+La tentación es enviar el archivo nuevo con una nota: «he sustituido el PDF». Fabián hace otra cosa. Escribe a Norte: «Proponemos un cambio a la orden aceptada: ocho páginas más en el interior. Todavía no lo aprobamos. Indiquen efecto en precio, lomo, fecha de entrega y si ya hay material preparado que se pierda».
 
-Las consultas de lectores son datos. Lleva un registro simple: fecha, canal, aplicación, problema, causa encontrada, solución y estado. No guardes datos personales que no necesites. Al cabo de unos meses verás patrones: un canal que concentra fallos, un elemento de tu diseño que siempre causa dudas, una ayuda que conviene publicar antes de que pregunten.
+El taller responde, en este caso ficticio, que medio cuadernillo adicional cuesta 110 u. m. para 500 ejemplares, que el lomo crece algo menos de medio milímetro según su cálculo, que la cubierta debe ajustarse y que puede mantener el día 27 si recibe todo el día 5. El total pasaría a 2 260.
 
-Cuando un patrón apunta a tu archivo, corrígelo en la plantilla y no solo en un libro, para que no reaparezca. Cuando apunta a la aplicación, envía el caso mínimo al proveedor con la versión y el resultado esperado. Las empresas responden mejor a un archivo que reproduce el fallo que a una queja general.
+Fabián presenta a la editora dos opciones. Aceptar el epílogo, con 110 u. m. más y un día menos de margen para revisar. O ajustar la maqueta para que el texto quepa en 176 páginas reduciendo las hojas finales en blanco y el aire de la portadilla, sin coste de imprenta, pero con trabajo de diseño y otra lectura de control. La editora elige la segunda al comprobar que el epílogo ocupa seis páginas y que hay ocho disponibles entre blancos y preliminares. Fabián confirma al taller que no habrá cambio de paginación y envía el archivo con su número de versión.
+
+Lo importante no es cuál opción ganó. Es que el coste y el plazo se conocieron antes de decidir, que una sola persona habló con el taller y que quedó escrito qué versión se imprime.
+
+### Cómo revisar la entrega sin abrir todas las cajas
+
+El día 27 llegan las cajas. Fabián no puede hojear 500 libros, así que toma ejemplares de la parte superior, media e inferior de cajas distintas, porque los problemas suelen venir agrupados: una tanda mal encolada o un tramo de cubiertas con el corte movido. Revisa cubierta, lomo, corte, orden de las páginas, registro y apertura, y anota cuántos miró y qué encontró.
+
+Ese muestreo informal no garantiza que no haya defectos en lo no revisado. Sirve para detectar problemas extendidos a tiempo de reclamar. Si aparece un fallo, amplía la revisión en las cajas cercanas antes de describir su alcance. Y si el acuerdo fija un procedimiento de inspección, síguelo.
+
+### Lo que se guarda al terminar
+
+Cierra el trabajo con una carpeta: solicitud enviada, ofertas recibidas, cuadro, aclaraciones, aceptación, cambios, prueba aprobada, albarán, factura y un ejemplar de referencia. Añade una nota breve con lo que repetirías y lo que no: el plazo real frente al prometido, la calidad de la comunicación, las incidencias.
+
+Cuando dentro de un año haya que reimprimir, esa carpeta responde preguntas que la memoria habrá borrado: qué papel era exactamente, qué versión del archivo se usó y qué precio se pagó. También permite que otra persona haga el pedido sin empezar de cero, que es una buena prueba de que la especificación estaba bien escrita.
+
+### Cuando la respuesta es «no podemos»
+
+Un taller puede declinar, y esa respuesta también informa. Pregunta el motivo si no lo dice. Si es la fecha, sabrás que el calendario es apretado para otros también. Si es un acabado o el cosido, conviene comprobar si tu especificación pide algo poco común en tu zona y si ese requisito es de verdad obligatorio. Agradece la respuesta y no la conviertas en reproche: quien hoy no puede quizá sea la mejor opción para el siguiente libro.
+
+El silencio se trata de otra manera. Envía un recordatorio antes de que venza el plazo que fijaste y, si no hay contestación, sigue con las ofertas recibidas. Esperar sin límite consume el margen del calendario, que es precisamente lo que una buena solicitud intenta proteger.
 
 ## Práctica
 
-Duración: dos horas y media. Materiales: un EPUB propio o de licencia abierta con una tabla, una imagen, una nota y un título largo; tres aplicaciones o plataformas; un lector de pantalla.
+**Materiales:** la especificación de la clase de costos o la de un libro que tengas, procesador de texto y hoja de cálculo. No es necesario contactar a ninguna imprenta: puedes simular las respuestas. Si decides escribir a talleres reales, di con claridad si es una consulta orientativa.
 
-1. **Público y tareas (15 minutos).** Define dos perfiles de lector y ocho tareas. Entrega `tareas.md`.
-2. **Archivo de prueba (20 minutos).** Valídalo con EPUBCheck y guarda su versión.
-3. **Condiciones (30 minutos).** Lee la documentación oficial de formatos, préstamo y accesibilidad de cada canal; anota fecha y lo que no dice.
-4. **Pruebas (60 minutos).** Ejecuta las tareas en cada aplicación. Registra resultado, versión y aparato.
-5. **Matriz y decisión (25 minutos).** Entrega `matriz-apps.md` con estado de cada dato, decisiones y fecha de revisión.
+**Tiempo orientativo:** dos horas y media.
+
+1. **Clasificar decisiones (15 minutos).** Obligatorio, preferido y abierto.
+2. **Redactar (40 minutos).** Escribe `solicitud-cotizacion.md` con todos los campos y número de versión.
+3. **Prueba de lectura (15 minutos).** Otra persona anota qué preguntaría. Incorpora las respuestas.
+4. **Dos presupuestos (20 minutos).** Usa reales, con fecha, o inventa dos con al menos tres diferencias ocultas.
+5. **Cuadro comparativo (30 minutos).** Una fila por requisito y condición, en `comparativo-presupuestos.xlsx` o en tabla.
+6. **Aclaraciones (10 minutos).** Redacta el mensaje de preguntas.
+7. **Decisión (20 minutos).** Nota de una página con elección, motivos, riesgos y pendientes, y borrador de aceptación que no se envía.
+
+**Entregables:** los tres archivos citados. La prueba de calidad es que la persona del paso 3 pueda rehacer tu elección leyendo solo esos documentos.
 
 ## Ejercicios
 
-**1. Separa piezas.** Clasifica cinco ejemplos ficticios como aplicación, tienda, suscripción o préstamo. *Criterio:* cada uno con razón. *Pista:* pregunta quién paga y cuánto dura el acceso.
+**1. Precisar.** Reescribe «papel bueno y tapa resistente» en términos cotizables. *Aceptación:* material, gramaje o alternativa pedida y uso previsto. *Pista:* añade para qué servirá el libro.
 
-**2. Declarado o probado.** Toma tres funciones anunciadas por un proveedor y redacta cómo probarlas. *Criterio:* acción, resultado esperado y dónde se anota. *Solución orientativa:* «soporta voz»: abrir capítulo con nota e imagen, activar lector de pantalla y anotar qué anuncia.
+**2. Clasificar diferencias.** Ante una oferta sin flete, con fresado en vez de cosido y con recargo por revisar archivos, clasifica cada punto. *Aceptación:* omisión, sustitución y condición añadida, con la pregunta que harías.
 
-**3. Diagnóstico.** Un lector dice que un enlace de nota lleva a una página en blanco. Propón pasos. *Criterio:* reproducir, comparar, aislar. *Pista:* revisa identificadores y el orden de lectura.
+**3. Normalizar.** Oferta A: 1 500 con todo. Oferta B: 1 300 más flete de 140 y prueba de 90. *Aceptación:* cifra comparable. *Solución:* B suma 1 530; A es 30 menor, siempre que papel y encuadernación coincidan.
 
-**4. Condiciones.** Redacta cinco preguntas para una plataforma de préstamo. *Criterio:* cubren plazos, aparatos, sin conexión, accesibilidad y fin del acuerdo.
+**4. Plazos.** Una oferta dice «entrega en 10 días». Escribe la versión sin ambigüedad. *Aceptación:* tipo de días, hecho desde el que cuentan y fecha prevista.
 
-**5. Priorizar.** Con diez hallazgos inventados, ordénalos por gravedad. *Criterio:* pérdida de acceso primero; cada orden justificado.
+**5. Negociar.** Propón dos ahorros que no dañen un libro de cocina y uno que sí. *Aceptación:* justificación por el uso. *Pista:* piensa en apertura, manchas y consulta repetida.
 
-**6. Ficha de ayuda.** Escribe una guía de una página para lectores sobre cómo ampliar letra y activar lectura en voz alta en una aplicación que probaste. *Criterio:* cada paso comprobado y con fecha.
+**6. Reclamar.** De 400 libros recibidos, en 40 revisados hay 6 con la cubierta cortada de forma visible. Redacta el aviso. *Aceptación:* hechos, muestra revisada, evidencia, solución propuesta y sin acusaciones. *Solución comentada:* no afirmes que hay 60 defectuosos; di que encontraste 6 en 40 y que pides revisar el resto o acordar cómo hacerlo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Funciona en mi equipo» | Prueba en una sola aplicación | Probar en las del público |
-| Mezclar anuncios y pruebas | Comodidad | Usar estados declarado, probado, no probado |
-| Comparar con archivos distintos | Cambios entre pruebas | Congelar el archivo de prueba |
-| Sin versión ni fecha | Prisa | Registrar siempre |
-| Culpar a la aplicación sin aislar | Intuición | Crear caso mínimo |
-| Olvidar el camino de compra o préstamo | Atención en la lectura | Probar buscar, obtener y gestionar |
-| Matriz que nunca se revisa | Falta de responsable | Fecha de revisión y dueño |
+| Precios muy dispares | Cada taller supuso cosas distintas | Enviar una especificación única |
+| Se cobra el flete aparte | No se leyeron las exclusiones | Pedir precio puesto en destino |
+| Llega otro papel | La sustitución pasó inadvertida | Cotejar línea a línea antes de aceptar |
+| La fecha se incumple | Plazo sin punto de partida | Escribir fechas de aprobación y entrega |
+| Precio distinto al pedir | La oferta había caducado | Anotar vigencia y confirmar antes del pedido |
+| Instrucciones contradictorias | Varias personas hablan con el taller | Una persona que aprueba por escrito |
+| La reclamación se rechaza | Se avisó tarde o sin pruebas | Revisar al recibir y documentar |
 
-El error más dañino es responder a un lector con seguridad sobre algo no probado. El segundo es no anotar versiones: sin ellas, un fallo corregido en la aplicación seguirá circulando como verdad durante meses.
+El más grave es comparar ofertas sin normalizarlas, porque conduce a elegir precisamente la que dejó más cosas fuera. El siguiente es aprobar cambios de palabra: cuando surge el desacuerdo no hay a qué volver, y la relación se deteriora aunque nadie haya querido engañar.
 
 ## Autoevaluación
 
-**1. ¿Cuáles son las cuatro capas de una experiencia de lectura?**
+1. ¿Por qué enviar el mismo documento a todos?
 
 <details><summary>Respuesta</summary>
 
-El archivo, la aplicación, el dispositivo y la tienda o biblioteca.
+Para que las diferencias de precio reflejen diferencias entre talleres y no entre interpretaciones de lo pedido.
 
 </details>
 
-**2. ¿Por qué el mismo EPUB puede verse distinto?**
+2. ¿Qué diferencia hay entre cotización y pedido?
 
 <details><summary>Respuesta</summary>
 
-Cada aplicación aplica sus reglas, ajustes del lector y soporte de características, y puede ignorar o sustituir estilos.
+La cotización es la oferta del proveedor. El pedido es la aceptación que pone en marcha el trabajo. Sus efectos dependen de lo pactado y de la ley aplicable.
 
 </details>
 
-**3. ¿Qué diferencia hay entre suscripción y préstamo?**
+3. ¿Para qué pedir varias cantidades?
 
 <details><summary>Respuesta</summary>
 
-En la suscripción paga el lector por un periodo y el catálogo puede cambiar; en el préstamo paga la biblioteca y el acceso es temporal con turnos.
+Para ver cómo cambia el precio, estimar coste fijo y variable y decidir la tirada con datos.
 
 </details>
 
-**4. ¿Qué significa «declarado, probado, no probado»?**
+4. ¿Qué haces si una oferta propone otro papel?
 
 <details><summary>Respuesta</summary>
 
-Distingue lo que dice el proveedor, lo que comprobaste en una fecha y lo que aún no se ha comprobado.
+Pedir ficha y muestra, preguntar el motivo y el precio con el papel solicitado, y decidir de forma explícita.
 
 </details>
 
-**5. ¿Cómo aíslas un fallo?**
+5. ¿Por qué «dos semanas» es un plazo insuficiente?
 
 <details><summary>Respuesta</summary>
 
-Reproduciendo con los datos del lector, comparando en otra aplicación y creando un archivo mínimo con solo el elemento conflictivo.
+No dice desde cuándo cuenta ni qué fecha resulta. Puede empezar en el pedido, en los archivos o en la prueba aprobada.
 
 </details>
 
-**6. ¿Por qué no basta con un archivo accesible?**
+6. ¿Es siempre mejor la oferta con menor total normalizado?
 
 <details><summary>Respuesta</summary>
 
-Porque también la búsqueda, la compra o préstamo y la aplicación deben poder usarse con tecnología de apoyo.
+No. Pesan el plazo, los pagos, las muestras, la comunicación y el riesgo, según las prioridades del proyecto.
 
 </details>
 
-**7. ¿Qué preguntarías antes de aceptar exclusividad?**
+7. ¿Qué pregunta abre mejor una negociación?
 
 <details><summary>Respuesta</summary>
 
-Alcance, duración, qué se impide, cómo se mide y paga, y cómo se sale; verificando las condiciones vigentes.
-
-</details>
-
-**8. ¿Por qué registrar el sistema y la versión?**
-
-<details><summary>Respuesta</summary>
-
-Porque el comportamiento cambia con las actualizaciones y sin ellos la prueba no se puede repetir.
+Qué parte de la especificación encarece más y qué alternativa propondría el taller sin perjudicar el uso del libro.
 
 </details>
 
@@ -364,79 +351,72 @@ Porque el comportamiento cambia con las actualizaciones y sin ellos la prueba no
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Aplicación de lectura | reading system / reading app | Programa que interpreta y muestra la publicación |
-| Plataforma de préstamo | lending platform | Servicio que gestiona préstamos digitales de una biblioteca |
-| Suscripción | subscription | Pago periódico por acceso a un catálogo |
-| Licencia de biblioteca | library license | Permiso de préstamo con condiciones |
-| Exclusividad | exclusivity | Compromiso de no ofrecer la obra en otros canales |
-| Matriz de compatibilidad | compatibility matrix | Tabla de pruebas por canal, versión y resultado |
-| Sincronización | sync | Copia de posición y notas entre aparatos |
-| Caso mínimo | minimal test case | Archivo reducido que reproduce un fallo |
+| Solicitud de cotización | Request for quotation | Documento que describe un trabajo y pide precio y condiciones |
+| Cotización | Quotation | Oferta de precio y condiciones para un trabajo descrito |
+| Orden de compra | Purchase order | Documento con el que se encarga el trabajo |
+| Vigencia | Validity period | Tiempo durante el que se mantiene una oferta |
+| Exclusión | Exclusion | Elemento que el precio no cubre |
+| Anticipo | Deposit | Parte del precio pagada antes de la entrega |
+| Tolerancia de cantidad | Quantity tolerance | Exceso o falta de ejemplares admitido y su facturación |
+| Reclamación | Claim | Comunicación formal de un incumplimiento o defecto |
+| Orden de cambio | Change order | Modificación aprobada de lo ya acordado |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `matriz-apps.md`: matriz de apps y plataformas con formatos admitidos, condiciones y pruebas.
+**Artefacto:** solicitud de cotización con especificaciones y cuadro comparativo de dos presupuestos.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- Al menos tres canales con versión, sistema y fecha.
-- Formatos admitidos, indicando si se convierten.
-- Condiciones relevantes con fuente oficial.
-- Tareas iguales en todos, con resultado.
-- Accesibilidad probada en lectura y en obtención.
-- Estado de cada dato: declarado, probado o no probado.
-- Decisiones y fecha de revisión.
+- La solicitud tiene versión, contacto y todos los campos del producto.
+- Distingue lo obligatorio de lo que admite alternativas.
+- Pide varias cantidades, vigencia, exclusiones, plazo, pagos y reclamaciones.
+- El cuadro coteja requisito por requisito.
+- Las cifras comparadas están sobre la misma base y las estimaciones propias se señalan.
+- La decisión declara riesgos y pendientes.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de nombres sin pruebas ni fechas |
-| Suficiente | Tres canales probados con tareas iguales y condiciones |
-| Sólido | Además, casos mínimos, ayuda al lector y plan de revisión |
+| Insuficiente | Petición vaga o comparación limitada al total |
+| Suficiente | Solicitud completa y ofertas normalizadas con decisión justificada |
+| Sólido | Añade calendario, caja, alternativas negociadas, gestión de cambios y plan de recepción |
 
 ## Límites
 
-No ofrecemos un catálogo completo de plataformas ni cifras de ingresos. Las funciones, precios, formatos y condiciones cambian; verifica su vigencia en la documentación oficial. El préstamo y las excepciones de derechos varían por país; depende de la ley aplicable y no es asesoría legal.
+La clase no es una guía de contratación ni sustituye el asesoramiento jurídico. Contratos, impuestos, comercio exterior, protección al consumidor y reglas de compra pública varían según el país y la organización; una entidad pública puede estar obligada a un procedimiento propio que aquí no se describe. La validez de una aceptación depende de la ley aplicable.
 
-Privacidad: las pruebas con lectores reales exigen consentimiento y mínimo de datos. No compartas datos de quienes escriben a soporte. Uso de IA: si resumes condiciones con un asistente, verifica cada punto y decláralo. Accesibilidad: tu matriz y la ayuda al lector deben ser accesibles. Derechos: no copies capturas de interfaces con contenido ajeno en materiales públicos.
+Los precios, plazos, anticipos, tolerancias y políticas comerciales de imprentas y plataformas cambian. No se consultó ninguno para esta clase: revisa los que te correspondan y anota la fecha.
 
-### ¿Cuántas aplicaciones hay que probar?
+Si usas inteligencia artificial para redactar la solicitud o resumir ofertas, verifica cada campo contra los originales y declara el uso. No subas a un servicio externo presupuestos, datos de contacto o condiciones confidenciales sin autorización.
 
-No hay un número mágico. Las que usa tu público, al menos una de escritorio y una móvil, y la de la biblioteca si vas a prestar. Declara lo que no probaste.
+En lo ético, trata con honradez: no inventes ofertas de la competencia para presionar ni pidas trabajo de preparación detallado a quien sabes que no contratarás. En accesibilidad, incluye en la solicitud las variantes previstas, como letra grande, y ofrece tus documentos en formatos legibles. En derechos, declara que los archivos se entregan para este encargo y aclara qué puede hacer el taller con ellos.
 
-### ¿Vale un emulador?
+### Preguntas frecuentes
 
-Sirve para detectar problemas de tamaño, no para afirmar cómo funciona la voz o el préstamo en un aparato real.
+**¿Debo decir mi presupuesto máximo?** Puede ayudar a recibir propuestas viables y también orientar el precio hacia ese techo. Decídelo según la confianza y el tipo de encargo.
 
-### ¿Qué hago si una aplicación ignora mi hoja de estilo?
-
-Acepta que puede ocurrir y diseña para que el libro se entienda sin ella. Si la estructura semántica es correcta, los encabezados siguen siendo encabezados y las listas siguen siendo listas, aunque el aspecto cambie. Anota en la matriz qué estilos se ignoran y si alguno llevaba información; si la llevaba, el problema no es la aplicación sino que la información dependía del aspecto.
-
-### ¿Debo pedir a los lectores que usen una aplicación concreta?
-
-Es mejor sugerir y explicar que exigir. Di qué aplicaciones probaste y qué funciona en cada una, y deja que cada persona elija según sus ayudas técnicas. Exigir una aplicación puede excluir a quien ya domina otra.
+**¿Basta una sola oferta de un taller de confianza?** En reposiciones pequeñas puede bastar. Conviene contrastar de vez en cuando y siempre confirmar la especificación y la vigencia.
 
 ## Fuentes
 
-- EDRLab, documentación de Thorium Reader. Qué respalda: formatos y funciones declaradas. (oficial, consultada el 2026-12-26)
-- OverDrive, documentación sobre funciones de accesibilidad de Libby. Qué respalda: uso con lectores de pantalla, tamaños de letra y ajustes del dispositivo. (oficial, consultada el 2026-12-26)
-- Unión Europea, Directiva (UE) 2019/882. Qué respalda: libros electrónicos y comercio electrónico como servicios y requisito de descubrimiento mediante metadatos. (oficial, consultada el 2026-12-26 en la reproducción del sitio de legislación del Reino Unido)
-- Ministerio de Cultura de España, servicio eBiblio. Qué respalda: existencia de un servicio público de préstamo digital. (sugerida, no consultada en esta versión)
-- W3C, EPUB 3.3 y Reading Systems. Qué respalda: comportamiento esperado de los sistemas de lectura. (sugerida, no consultada en esta versión)
-- Documentación oficial de las tiendas y plataformas concretas que evalúes. Qué respalda: formatos y condiciones vigentes. (sugerida, no consultada en esta versión)
+- Adrian Bullock, *Book Production*, Routledge. Qué respalda: especificación, petición de presupuestos y relación con proveedores (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
+- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: campos de una especificación de fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
+- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: fases y responsabilidades de un encargo gráfico (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
+- Cámara de Comercio Internacional, reglas Incoterms. Qué respalda: existencia de términos normalizados sobre entrega y transporte (verificada: https://iccwbo.org/business-solutions/incoterms-rules/; consultada el 2026-12-25).
+- ISO 15930, PDF/X para intercambio de datos de preimpresión. Qué respalda: referencia para pedir archivos normalizados (ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
 
 ## Conexiones y siguiente paso
 
-Se apoya en «CSS para ebooks y compatibilidad en lectores», en «Ebooks en Kindle y conversión» y en «DRM, marca de agua y protección». Se relaciona con el bloque de bibliotecología, catalogación y preservación, y con el de cadena de suministro, distribución y ventas.
+Esta clase convierte en precios la hoja de Cálculo de costos de producción. Usa el vocabulario de Preprensa: sangrado, trazado y troquel y las aprobaciones de Pruebas de color y pruebas de máquina. Más adelante, La editorial como empresa y Cadena de suministro, distribución y ventas sitúan estos acuerdos dentro del negocio.
 
-La siguiente clase es «Proyecto: EPUB3 accesible validado», donde reunirás todo el bloque en una entrega.
+Aun con una buena petición, a veces un libro sale mal. La siguiente clase, Autopsia de un libro físico defectuoso, enseña a rastrear la causa en el diseño, el archivo, el papel, la impresión o la encuadernación. Guarda tu especificación: será la referencia para saber qué falló.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.19](../../26/19/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.21 →](../../26/21/README.md)**
+**[← Clase 26.19](../../26/19/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.21 →](../../26/21/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

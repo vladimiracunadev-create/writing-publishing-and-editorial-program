@@ -406,12 +406,12 @@ Se puede aproximar con signos consonánticos, como hacen muchos museos a modo de
 
 ## Fuentes
 
-- Florian Coulmas, *Writing Systems*, Cambridge University Press, 2003. Qué respalda: funcionamiento de sistemas mixtos y determinativos (sugerida, no consultada en esta versión).
-- Christopher Walker, *Cuneiform*, British Museum Press, serie Reading the Past, 1987. Qué respalda: técnica, signos y desciframiento del cuneiforme (sugerida, no consultada en esta versión).
-- James P. Allen, *Middle Egyptian*, Cambridge University Press. Qué respalda: tipos de signos y convenciones de lectura del egipcio medio (sugerida, no consultada en esta versión).
-- Jean-François Champollion, *Lettre à M. Dacier*, 1822. Qué respalda: la exposición inicial del componente fonético (sugerida, no consultada en esta versión).
-- Andrew Robinson, *Lost Languages*, McGraw-Hill, 2002. Qué respalda: lógica del desciframiento y escrituras sin descifrar (sugerida, no consultada en esta versión).
-- British Museum, ficha de la Piedra de Rosetta en su colección. Qué respalda: datos de la pieza, fecha del decreto y escrituras (oficial).
+- Florian Coulmas, *Writing Systems*, Cambridge University Press, 2003. Qué respalda: funcionamiento de sistemas mixtos y determinativos. (ficha confirmada: https://openlibrary.org/works/OL25675793W; consultada el 2026-12-27; contenido no consultado).
+- Christopher Walker, *Cuneiform*, British Museum Press, serie Reading the Past, 1987. Qué respalda: técnica, signos y desciframiento del cuneiforme. (ficha confirmada: https://openlibrary.org/works/OL4960621W; consultada el 2026-12-27; contenido no consultado).
+- James P. Allen, *Middle Egyptian*, Cambridge University Press. Qué respalda: tipos de signos y convenciones de lectura del egipcio medio. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb39079617m; consultada el 2026-12-27; contenido no consultado).
+- Jean-François Champollion, *Lettre à M. Dacier*, 1822. Qué respalda: la exposición inicial del componente fonético. (ficha confirmada: https://openlibrary.org/works/OL47204772W; consultada el 2026-12-27; contenido no consultado).
+- Andrew Robinson, *Lost Languages*, McGraw-Hill, 2002. Qué respalda: lógica del desciframiento y escrituras sin descifrar. (ficha confirmada: https://openlibrary.org/works/OL2990493W; consultada el 2026-12-27; contenido no consultado).
+- British Museum, «Everything you ever wanted to know about the Rosetta Stone», blog del museo. Qué respalda: datos de la pieza, fecha del decreto y escrituras. (verificada: https://web.archive.org/web/20221231204059/https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone; consultada el 2026-12-27; artículo del museo abierto en copia de Internet Archive; la ficha de colección no se pudo abrir).
 
 ## Conexiones y siguiente paso
 

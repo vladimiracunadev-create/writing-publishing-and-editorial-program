@@ -79,16 +79,16 @@ Comprender → aplicar → analizar → corregir → crear → publicar/profesio
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 49 · Evaluación, portafolio y simuladores](../partes/49-evaluacion-portafolio-y-simuladores.md).
-- [Parte 50 · Carrera, innovación y proyecto final](../partes/50-carrera-innovacion-y-proyecto-final.md).
+- [Parte 50 · Evaluación, portafolio y simuladores](../partes/50-evaluacion-portafolio-y-simuladores.md).
+- [Parte 51 · Carrera, innovación y proyecto final](../partes/51-carrera-innovacion-y-proyecto-final.md).
 - Clases recomendadas:
-  - [49.01 · Evaluación por competencias L0–L10](../classes/49/01/README.md)
-  - [49.02 · Rúbricas de evidencia](../classes/49/02/README.md)
-  - [49.03 · Portafolio profesional del editor](../classes/49/03/README.md)
-  - [49.04 · Portafolio profesional del escritor](../classes/49/04/README.md)
-  - [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md)
-  - [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md)
-  - [49.12 · Certificación interna de competencias](../classes/49/12/README.md)
+  - [50.01 · Evaluación por competencias L0–L10](../classes/50/01/README.md)
+  - [50.02 · Rúbricas de evidencia](../classes/50/02/README.md)
+  - [50.03 · Portafolio profesional del editor](../classes/50/03/README.md)
+  - [50.04 · Portafolio profesional del escritor](../classes/50/04/README.md)
+  - [50.06 · Registro de errores y mejora continua](../classes/50/06/README.md)
+  - [50.09 · Simulador: manuscrito problemático](../classes/50/09/README.md)
+  - [50.12 · Certificación interna de competencias](../classes/50/12/README.md)
 - Documentos asociados: [Rúbrica de evaluación](rubrica-evaluacion.md) · [Examen final por rol](examen-final-por-rol.md) · [Errores y simuladores](ERRORES-Y-SIMULADORES.md).
 
 ## 👥 Roles relacionados

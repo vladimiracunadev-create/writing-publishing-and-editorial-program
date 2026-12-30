@@ -81,11 +81,11 @@ La aprobación de bocetos y arte final corresponde al editor/a o la dirección d
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
-  - [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
-  - [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-  - [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
-  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+- [Parte 26 · Tipografía, diseño y producción física](../classes/26/01/README.md)
+  - [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
+  - [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+  - [26.10 · Resolución, formatos de imagen y PDF/X](../classes/26/10/README.md)
+  - [26.18 · Pruebas de color y pruebas de máquina](../classes/26/18/README.md)
 - [Parte 08 · Géneros y tipos de libros](../classes/08/01/README.md)
   - [08.15 · Literatura infantil y álbum ilustrado](../classes/08/15/README.md)
   - [08.16 · Libros de imágenes y primeros lectores](../classes/08/16/README.md)
@@ -121,8 +121,8 @@ Empleadores típicos: editoriales, agencias de ilustración, estudios de diseño
 - Usar fotografías o referencias con derechos sin transformación suficiente ni permiso.
 - Entregar arte en baja resolución o en RGB para una impresión CMYK.
 - Aceptar un número ilimitado de cambios sin pactarlo.
-- Imitar el estilo de un artista vivo hasta confundir autoría, o presentar como propia obra generada con IA sin declararlo; ver la clase 32.11.
-- Representaciones estereotipadas de personas o culturas; revisar con lectores sensibles (clase 48.04).
+- Imitar el estilo de un artista vivo hasta confundir autoría, o presentar como propia obra generada con IA sin declararlo; ver la clase 33.11.
+- Representaciones estereotipadas de personas o culturas; revisar con lectores sensibles (clase 49.04).
 - No conservar los originales ni los archivos de trabajo.
 
 ## ✅ Señales de que estás listo/a

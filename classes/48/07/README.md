@@ -1,396 +1,365 @@
 <div align="center">
 
-# 📗 Clase 48.07 — Transparencia y trato con autores
+# 📗 Clase 48.07 — Edición jurídica y legislativa
 
-**Bloque 48 · Ética, sostenibilidad y responsabilidad editorial · clase 7 de 14**
+**Bloque 48 · Edición educativa, técnica y especializada · clase 7 de 17**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 48.06](../../48/06/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.08 →](../../48/08/README.md)**
+**[← Clase 48.06](../../48/06/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.08 →](../../48/08/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
 
 ## Antes de empezar
 
-En Conflictos de interés aprendiste a declarar un vínculo y a acompañarlo de una medida. Ahora la transparencia se dirige a quien publica contigo: ¿qué debe saber antes de firmar, mientras se edita y después de la publicación? De Propiedad intelectual y derechos traes la diferencia entre ceder y licenciar, el plazo, el territorio y los formatos. De Autor profesional y negocio, la idea de que una persona autora es también alguien que administra un ingreso y un tiempo. De La editorial como empresa, que la editorial tiene costos y riesgos reales y que no todo lo que desea el autor se puede pagar.
+En Documentación de software y APIs aprendiste que un texto desactualizado engaña con apariencia de autoridad. En el libro jurídico esa frase es casi literal. Traes además de las clases de investigación la distinción entre fuente primaria y secundaria (Tipos de fuente: primaria, secundaria, terciaria), la verificación de citas y la trazabilidad de la nota al texto (Trazabilidad: de la nota al texto final). Hoy se vuelven obligatorias.
 
-El caso conductor es inventado. Lorena Cruz escribe un libro de crónicas. Una editorial pequeña, dirigida por Ricardo Vega, se interesa. En el primer correo, Ricardo escribe con entusiasmo que «va a ser un éxito», que «lo vamos a mover en todas partes» y que ella «solo tendrá que apoyar un poco con la edición». Más tarde aparece un presupuesto de «aportación del autor» para corrección y portada, sin detalle. Lorena está contenta y confundida.
+El caso conductor es inventado. La editorial prepara una compilación comentada sobre arrendamiento de locales para librerías y talleres, encargada al profesor Ramiro Ríos. Tamara Robledo, editora, recibe un manuscrito donde los artículos se copian de una página de internet sin fecha, las notas dicen «ver la ley reciente» y la portada anuncia «texto actualizado». Cuando pregunta «¿actualizado a cuándo?», nadie lo sabe.
 
-Vas a producir `carta-condiciones.md`: una carta a una persona autora con plazos, costos y derechos en lenguaje claro. No sustituye al contrato ni es asesoría legal. Es la explicación honesta que permite decidir.
+Vas a producir un archivo llamado `ficha-norma.md`: una plantilla de ficha de norma con fuente oficial, versión, vigencia y fecha de consulta, completada con al menos un caso inventado y claramente señalado, más la nota editorial de una edición que informa al lector qué está leyendo.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Identificar qué información necesita una persona autora en cada momento de la relación.
-2. Explicar en lenguaje claro derechos, plazos, costos, regalías, liquidaciones y salidas.
-3. Distinguir promesa, expectativa y compromiso, y redactar cada uno sin engaño.
-4. Reconocer prácticas abusivas: cobros opacos, presión para renunciar a derechos, plazos falsos y liquidaciones confusas.
-5. Comunicar cambios, retrasos y malas noticias con respeto y a tiempo.
-6. Redactar una carta de condiciones comprensible y contrastarla con el contrato.
-7. Equilibrar entusiasmo y honestidad al hablar de una obra.
+1. Distinguir publicación oficial, texto consolidado, compilación, código anotado y doctrina.
+2. Registrar la identidad de una norma y la historia de sus cambios de forma trazable.
+3. Explicar vigencia, derogación, modificación y disposiciones transitorias como problemas editoriales.
+4. Diseñar un sistema de citación, concordancias y remisiones coherente.
+5. Escribir una nota editorial que diga fecha de corte, fuentes usadas y alcance, sin ofrecer asesoría legal.
+6. Planificar la actualización y la gestión de erratas en una obra jurídica.
+7. Preparar un protocolo de cotejo del texto normativo contra la fuente.
 
 ## Por qué importa
 
-Una persona que publica por primera vez suele tener menos información y menos poder que la editorial. No sabe qué es una reserva por devoluciones ni qué significa ceder derechos «en cualquier soporte presente o futuro». Quien tiene más información decide con ventaja, y la ética editorial pide no usarla contra la otra parte.
+Quien consulta un libro de derecho suele estar por decidir algo: redactar un contrato, presentar un escrito, contestar un requerimiento o preparar un examen. Un artículo citado en la versión anterior, un plazo que ya cambió o una remisión que apunta a otro número puede llevar a una decisión equivocada. Y el libro, al estar impreso y encuadernado, sigue en la estantería después de que la norma cambió.
 
-La opacidad también tiene costos para la editorial: conflictos, reclamaciones, autores que se van y hablan mal de la casa, equipos que dedican tiempo a explicar lo que no se explicó. Una carta clara previene malentendidos y obliga a la editorial a saber lo que de verdad puede ofrecer.
+El editor no interpreta la ley ni reemplaza a un abogado. Su responsabilidad es otra y es grande: que el texto reproducido sea fiel a su fuente, que se sepa de qué fecha es, que las capas de autoridad no se confundan y que el lector sepa dónde verificar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Información previa | Condiciones antes de firmar | Permite decidir o negociar |
-| Lenguaje claro | Frases comprensibles con ejemplos | Sin comprender no hay consentimiento |
-| Dinero | Costos, regalías, anticipo y liquidación | Es el terreno de más abusos |
-| Derechos | Qué se cede, por cuánto y dónde | Afectan la vida de la obra |
-| Cambios al texto | Propuestas, aprobación y versiones | Respeta la autoría |
-| Promesas | Distinguir intención de compromiso | Evita expectativas falsas |
+| Fuente oficial | Publica el texto con valor jurídico | Es la referencia frente a cualquier discrepancia |
+| Consolidación | Integra reformas en un solo texto | Facilita leer y puede no tener valor oficial |
+| Vigencia | Determina cuándo se aplica cada texto | Un texto correcto puede no estar en vigor |
+| Concordancias | Relacionan normas entre sí | Ayudan y envejecen con cada reforma |
+| Fecha de corte | Declara hasta cuándo se revisó | Protege al lector de creer que es eterno |
 
 ## La idea, paso a paso
 
-### Transparencia útil no es contarlo todo
+### Qué distingue una edición jurídica
 
-La **transparencia** consiste en informar a tiempo lo que la otra persona necesita para decidir bien, de modo que pueda entenderlo y comprobarlo. No obliga a revelar todos los números de la empresa ni las condiciones de otros autores, que también tienen derecho a la confidencialidad. Obliga a no ocultar lo que cambiaría su decisión y a no usar el exceso de texto para esconder lo importante.
+Un libro de ensayo puede parafrasear; uno de derecho que reproduce normas no puede. La fidelidad es literal: palabra, puntuación, numeración y estructura. Una coma movida puede cambiar el alcance de una excepción. A la vez, el lector necesita entender, y por eso se añaden títulos de ayuda, notas, índices y comentarios. El oficio consiste en ayudar sin contaminar: que nadie confunda lo que dice la norma con lo que dice quien la edita.
 
-Hay tres pruebas. **Oportunidad:** la información llega cuando todavía se puede decidir. **Comprensión:** una persona sin formación jurídica puede explicarla con sus palabras. **Verificabilidad:** se puede comprobar después que se cumplió. Un contrato de veinte páginas entregado el día de la firma falla la primera y la segunda aunque contenga todo.
+La segunda diferencia es el tiempo. La norma cambia, y el libro debe decir cuándo dejó de mirar. La tercera es la jurisdicción: una obra sirve para un país, una región o un sector. Lo que vale en un lugar no vale en otro, y el título y la nota deben decirlo.
 
-**Contraejemplo.** Una editorial envía un documento completo con la cláusula de aportación del autor en la página 17, sin importe, remitiendo a un anexo que llegará «más tarde». Formalmente no esconde nada, pero la decisión se pide antes de conocer el costo. La transparencia falla.
+### Publicación oficial y texto consolidado
 
-### La información cambia según el momento
+En muchos países las normas se publican en un diario o gaceta oficial. Esa publicación, o la que la ley designe, es la que hace fe. Cuando una norma se reforma varias veces, leerla en su forma original obliga a buscar cada modificación. Por eso existen los **textos consolidados**, que integran las reformas en una sola versión.
 
-Una carta única al principio no basta. La relación dura años y en cada momento la persona necesita cosas distintas.
+Consolidar es útil y no equivale a publicar. En España, por ejemplo, el BOE ofrece textos consolidados de las normas más relevantes y advierte que son de carácter informativo y no tienen valor jurídico. Para fines jurídicos hay que acudir a la publicación oficial. Otros países tienen sus propios sistemas y sus propias advertencias; no traslades la de un país a otro, búscala.
 
-![Secuencia de cinco momentos de la relación con un autor en los que hay que informar: propuesta, contrato, edición, publicación y liquidación](../../../assets/diagramas/clases/48-07-1.svg)
+Para la edición, la consecuencia es clara: si partes de un texto consolidado, dilo y conserva también la referencia a las publicaciones originales que lo componen. Si la consolidación la hace la editorial, debe declararse como propia, revisarse y no presentarse como oficial.
 
-La secuencia recorre cinco momentos. Lo que se ve es que la transparencia es un hábito y no un documento: cada paso tiene preguntas propias. Sostiene que un aviso tardío, por ejemplo un cambio de porcentaje o un retraso, ya no permite decidir como si se hubiera dado a tiempo. Deja de valer si se piensa como un calendario rígido; hay novedades que aparecen en cualquier momento y deben comunicarse entonces.
+### Las capas de autoridad
 
-**Antes de la firma**, la pregunta de la autora es si le conviene entrar. Necesita saber quién eres, qué has publicado, cómo distribuyes, qué pides y qué no. **Al firmar**, necesita saber qué queda escrito. **Durante la edición**, qué se quiere cambiar y para cuándo. **Al publicar**, qué pasará con el libro en el mundo. **Al liquidar**, cuánto vendió y cómo se calculó el pago.
+![Cuatro capas de una edición jurídica anotada, desde la publicación oficial hasta los comentarios del editor, cada una con distinta autoridad](../../../assets/diagramas/clases/48-07-1.svg)
 
-Una regla útil: todo lo que condiciona una decisión se comunica antes de que la decisión se tome. Si la editorial sabe que la distribución no llegará a librerías de otra región, lo dice antes de firmar, no cuando la autora pregunte por qué su familia no encuentra el libro.
+La figura ordena lo que un lector encuentra en la misma página. Lo que se ve es que el texto oficial, la versión consolidada, las concordancias y la doctrina tienen distinto peso. La conclusión es editorial: el diseño debe hacer visible la diferencia, con tipografía, recuadro o posición constantes y una explicación en las páginas preliminares. La figura deja de valer si se entiende como jerarquía jurídica entre normas, que es un asunto distinto y depende del ordenamiento de cada país.
 
-### Qué no hace falta revelar
+El contraejemplo: un artículo seguido, sin separación, de «esto significa que el arrendador puede...». El lector no sabe dónde termina la ley. La solución es simple: el texto normativo en un estilo y el comentario en otro, con la palabra «Comentario» y el nombre de quien lo firma.
 
-También hay límites. La editorial no está obligada a entregar su contabilidad, los salarios del equipo, los contratos con otros autores ni las negociaciones en curso con terceros. Puede haber información protegida por confidencialidad que no le pertenece. El criterio es si la omisión cambiaría la decisión de la autora o la induciría a error.
+### Identificar una norma
 
-**Ejemplo.** La editorial no revela cuánto paga a otra autora por la misma colección; sí debe decir que la tirada habitual es pequeña si la autora supone que será grande. **Contraejemplo.** La editorial no dice que está en concurso de acreedores porque es «asunto interno». Eso afecta directamente a la autora: puede perder pagos y derechos. Lo que se deba informar legalmente depende de la ley aplicable; la ética pide avisar antes de comprometerla.
+Una norma se nombra por su tipo, número, año, título y fecha de publicación, según la forma del país. «La nueva ley de alquileres» no identifica nada: dentro de dos años habrá otra «nueva». La ficha registra además el diario y el número donde se publicó, y la entrada en vigor, que puede ser distinta de la fecha de publicación.
 
-### Qué modelo se está ofreciendo
+Define una forma de cita para toda la obra y aplícala sin variantes. Las disciplinas jurídicas tienen convenciones propias, que difieren de los estilos de las ciencias; pregúntale al autor cuál se usa en su país y en la obra. Lo que aprendiste sobre Citas y referencias y sobre Gestión de notas y bibliografía se aplica: cada cita debe permitir encontrar la fuente.
 
-Lo primero que hay que decir es quién paga y quién asume el riesgo. En la **edición tradicional**, la editorial invierte en editar, producir y distribuir, y el autor recibe regalías y a veces un anticipo. En los **servicios editoriales pagados**, el autor paga por edición, diseño, impresión o difusión y la empresa presta servicios; puede ser legítimo si se llama por su nombre y se sabe qué incluye. En la **autopublicación**, el autor contrata y decide cada parte.
+### Vigencia: el texto correcto en el momento correcto
 
-![Comparación entre edición tradicional, servicios editoriales pagados por el autor y autopublicación según quién paga y quién asume el riesgo](../../../assets/diagramas/clases/48-07-2.svg)
+**Vigencia** es el periodo en que una norma se aplica. Una ley puede publicarse hoy y entrar en vigor en seis meses; puede modificar otra; puede derogarla en todo o en parte; puede tener **disposiciones transitorias** que mantienen reglas antiguas para situaciones ya iniciadas. Todo eso afecta a qué versión necesita quien consulta.
 
-La comparación muestra que lo central no es el nombre sino quién pone el dinero y quién corre el riesgo. La conclusión que sostiene es que un cobro al autor cambia la relación y debe declararse desde el primer contacto. Deja de valer si se supone que hay tres cajas puras: existen acuerdos mixtos, coediciones y compromisos de compra de ejemplares que piden explicar cada pieza.
+Un caso ficticio: un contrato de alquiler firmado antes de una reforma puede seguir regido por las reglas anteriores, según lo que digan las transitorias. Si el libro solo muestra el texto nuevo, el lector puede creer que se aplica a su contrato. La edición puede resolverlo mostrando la versión anterior en nota, con las fechas, o advirtiendo que existe. Decidir qué se aplica a un caso concreto es asunto jurídico; advertir que la pregunta existe es asunto editorial.
 
-El problema no es cobrar servicios. Es presentar un servicio pagado como si fuera una selección editorial («tu obra ha sido elegida») o pedir dinero tarde, cuando el autor ya imaginó el libro en las tiendas. Si la editorial de Ricardo pide una «aportación», debe decir cuánto, qué cubre, qué pasa si no se paga, quién es dueño de la maqueta y la portada, y qué porcentaje del riesgo asume la casa.
+### Derogación y modificación
 
-### El consentimiento informado
+Marca claramente lo modificado, lo derogado y lo añadido. Una convención frecuente es una nota bajo el artículo que indica qué norma lo cambió y desde cuándo. Los artículos derogados suelen conservarse con su número y la indicación, para no desplazar la numeración que otros textos citan. Sigue la convención que el país y la obra usen, y explícala al principio.
 
-Un acuerdo es justo cuando la persona entiende y puede decir que no. El **consentimiento informado** no es una firma: es la aceptación libre después de conocer lo relevante. Una autora que firma sin haber comprendido que no podrá publicar sus textos en su propio blog consintió a la letra, no a las consecuencias.
+No confíes en la memoria para saber qué derogó qué. Muchas derogaciones son **tácitas**: una norma posterior contradice la anterior sin nombrarla. Las bases de legislación consolidada suelen recoger solo las modificaciones expresas. Determinar una derogación tácita es interpretación jurídica; el editor la señala como duda para el autor.
 
-Puedes comprobarlo sin examinarla: pídele que explique con sus palabras qué entiende que puede y no puede hacer. Si su respuesta difiere del contrato, el problema es de la explicación y todavía hay tiempo de arreglarlo. Es una práctica que viste en la clase de lectura: la sensación de claridad no prueba comprensión.
+### Concordancias y remisiones
 
-También importa la libertad. Si la autora necesita el dinero con urgencia, o la editorial es la única que publica en su lengua, su margen para negarse es pequeño. No puedes crear alternativas que no existen, pero sí evitar aprovecharte: no subir las condiciones porque sabes que no tiene otra salida, dar plazo y recomendar consejo.
+Las **concordancias** remiten de un artículo a otros que se le relacionan. Son una de las grandes ayudas de una edición anotada y una de sus fuentes de error. Una concordancia a un artículo derogado o renumerado conduce a una puerta que ya no existe.
 
-### Los derechos en lenguaje claro
+Gestiónalas como datos, no como prosa: una tabla con artículo de origen, destino, tipo de relación y fecha de revisión. Al actualizar una norma, se busca en la tabla todo lo que apunta a ella. Las remisiones internas de página se generan automáticamente si es posible y se revisan en pruebas.
 
-Todo acuerdo responde a cinco preguntas. **Qué** derechos: reproducir en papel, en digital, traducir, hacer audio, adaptar. **Exclusivos o no**: si la autora puede usar el texto en otro sitio. **Dónde**: territorio. **Cuánto tiempo**: plazo y desde qué fecha. **Cómo termina**: reversión de derechos si el libro deja de estar disponible, por falta de publicación o por acuerdo.
+### Códigos, compilaciones y doctrina
 
-Traduce cada cláusula a una frase de consecuencia. En lugar de «cesión exclusiva de los derechos de reproducción», escribe: «Durante cinco años, desde que salga el libro, solo nosotros podremos publicarlo en papel y en digital en español; tú no podrás publicarlo en otra editorial ni en tu web, salvo los tres textos que acordemos para promoción». Después revisa que el contrato diga lo mismo. Lo que se traduce mal es peor que no traducir.
+![Comparación entre un código anotado, una compilación temática y un manual de doctrina según qué prometen al lector](../../../assets/diagramas/clases/48-07-3.svg)
 
-La cesión de derechos, su alcance, sus límites y lo que no se puede renunciar dependen de la ley aplicable. No es asesoría legal; recomienda a la autora buscar consejo independiente antes de firmar y no lo desalientes.
+La figura compara tres obras que comparten estantería y prometen cosas distintas. Sostiene que cada una exige un control propio: el código anotado, fidelidad y actualidad del texto; la compilación, criterio de selección declarado; el manual de doctrina, atribución de las opiniones y fuentes. La comparación no es exhaustiva: hay obras mixtas, como comentarios artículo por artículo, que combinan las tres exigencias.
 
-### Dinero: cómo se calcula lo que se cobra
+La compilación de Tamara selecciona normas sobre arrendamiento de locales. El criterio de selección es parte de la obra: qué se incluye, qué no, y por qué. Un lector que no sabe que se excluyeron las normas municipales puede creer que no hay ninguna.
 
-Las regalías suelen expresarse como porcentaje, pero ¿porcentaje de qué? No es lo mismo el **precio de venta al público** que el **ingreso neto** que la editorial cobra tras descuentos a distribuidores y librerías. Con un precio de 20 unidades, un 10 % sobre precio de venta son 2 por ejemplar; un 10 % sobre un neto de 9 son 0,90. Los números son solo de ejemplo. La carta debe decir la base, qué se descuenta y cuándo.
+### Jurisprudencia y doctrina
 
-Explica también:
+La **jurisprudencia** recoge decisiones de tribunales; su valor y cómo se cita varían mucho según el sistema jurídico. Si se incluyen fragmentos, identifica tribunal, fecha y número, copia de la fuente oficial o de la base autorizada y protege datos personales conforme a la ley aplicable; muchas publicaciones oficiales ya los anonimizan, pero no lo des por supuesto. La **doctrina** es la opinión de estudiosos: se atribuye, se cita y no se presenta como norma.
 
-- **Anticipo.** Pago a cuenta de regalías futuras. Si las ventas no lo cubren, en muchos contratos no se devuelve, pero hay que verificar lo que dice el tuyo.
-- **Liquidación.** Periodo (semestral, anual), fecha en que se envía el detalle y fecha de pago.
-- **Reserva por devoluciones.** Parte retenida por posibles libros devueltos; cuánto y cuándo se libera.
-- **Umbral de pago.** Si se paga solo al superar un mínimo.
-- **Ejemplares de autor** y precio para comprar más.
-- **Deducciones.** Si algún costo se descuenta de las regalías, cuál y con qué límite.
+### Cotejo del texto normativo
 
-Una liquidación clara muestra ejemplares vendidos por formato, precio o ingreso de base, porcentaje, devoluciones, reserva y saldo. Si la autora no puede rehacer la cuenta con los datos recibidos, falta información.
+Copiar de la fuente no basta. El **cotejo** compara el texto de la obra, línea por línea, contra la fuente designada. Puede hacerse con herramientas de comparación de documentos y luego con revisión humana de las diferencias. Vigila en especial números, plazos, conjunciones como «y» y «o», negaciones, excepciones y la puntuación de enumeraciones.
 
-### Qué dice una liquidación completa
+Registra quién cotejó, contra qué versión y cuándo. Si la fuente oficial tiene una errata publicada, puede existir una corrección de errores posterior: búscala. No corrijas silenciosamente lo que parezca un error en el texto oficial; consúltalo y, si se mantiene, adviértelo con una nota.
 
-Más allá de la cifra, una liquidación útil permite seguir el hilo. Indica el periodo cubierto; la lista de formatos con su identificador; ejemplares vendidos, devueltos, regalados y destruidos; el precio o el ingreso de referencia; el porcentaje aplicado; el anticipo pendiente de recuperar; la reserva retenida y la que se libera; las deducciones con su razón, y la fecha de pago. Si hay ventas de derechos a terceros, se detallan aparte: quién compró, qué parte corresponde a la autora y cuándo llega.
+### Fecha de corte y nota editorial
 
-Añade una vía para preguntar y un plazo razonable para reclamar. Muchos contratos prevén que la autora pueda revisar las cuentas; si el tuyo lo permite, dilo y explica cómo. Quien no puede verificar solo puede creer.
+La **fecha de corte** es la última en la que se verificó el contenido. No es la fecha de impresión. Debe estar en un lugar visible, normalmente en las páginas preliminares y, si el formato lo permite, también en la cubierta o la ficha. La nota editorial explica de dónde sale el texto, qué se cotejó, qué capas añade la obra, qué excluye y cómo verificar cambios posteriores.
 
-Cuida también los descuentos especiales. Las ventas a gran descuento, las de saldo o las de exportación pueden tener porcentajes distintos. Si existen, aparecen en la carta con ejemplo, porque son el lugar donde una expectativa se rompe sin que nadie haya mentido.
+Evita «texto actualizado» sin fecha. Es la frase más peligrosa de la edición jurídica porque sigue siendo verdadera solo un instante.
 
-### Un ejemplo de liquidación, paso a paso
+### Lo que no se puede prometer
 
-Ver las cuentas hace que las palabras anteriores dejen de ser abstractas. Con cifras inventadas: en un semestre se venden 180 ejemplares en papel y 40 digitales; hay 20 devoluciones de papel. La editorial cobra 8 unidades netas por cada libro de papel y 5 por cada digital. Las regalías son el 10 % en papel y el 40 % en digital.
+Un libro editado no es asesoría legal. Debe decirlo sin usar la advertencia como excusa para publicar sin verificar. Una nota de descargo no corrige un artículo mal copiado. Lo correcto es hacer bien el trabajo y decir además sus límites: el lector debe contrastar la vigencia y consultar a un profesional para su situación.
 
-Papel: 180 vendidos menos 20 devueltos son 160; 160 por 8 da 1.280; el 10 % es 128. Digital: 40 por 5 da 200; el 40 % es 80. Total: 208. La reserva por devoluciones es del 25 % sobre lo de papel, o sea 32, que se retiene. Si la autora recibió un anticipo de 100, primero se recupera: 208 menos 32 de reserva son 176, menos 100 de anticipo pendiente son 76 por pagar.
+### Derechos sobre los textos
 
-Observa las decisiones ocultas en la cuenta. ¿La reserva se calcula antes o después del anticipo? ¿El porcentaje de reserva se aplica solo al papel? ¿Cuándo se libera? Si la carta y el contrato no contestan, dos personas honradas harán dos cuentas distintas. Escribe el orden de las operaciones.
+En muchos países los textos oficiales de normas no están protegidos por derecho de autor o tienen un régimen especial, pero eso depende de la ley aplicable y no incluye comentarios, concordancias originales, selección ni diseño de terceros, que pueden estar protegidos. Copiar un texto consolidado de una base privada puede incumplir sus condiciones. Antes de reutilizar, verifica la licencia o las condiciones vigentes de la fuente. No es asesoría legal.
 
-Comprueba también lo que la liquidación no dice: cuántos ejemplares se regalaron, cuántos se destruyeron y si hubo ventas a precio reducido. Si no aparecen, la autora no sabe dónde fueron los libros impresos que no se vendieron.
+### El recorrido de una ficha
 
-### Calendario y retrasos
+![Secuencia de seis pasos para registrar una norma: identificar, localizar la publicación oficial, rastrear cambios, fijar vigencia, anotar la consulta y programar revisión](../../../assets/diagramas/clases/48-07-2.svg)
 
-Un calendario de edición tiene fases: entrega del original, edición, aprobación de cambios, corrección, maquetación, pruebas, impresión y lanzamiento. Escribe fechas y también **dependencias**: «la maqueta empieza cuando apruebes la corrección». Di qué pasa si alguna parte se retrasa.
+La secuencia convierte la verificación en un procedimiento repetible: identificar, localizar, rastrear cambios, fijar vigencia, registrar y programar la revisión. Lo que se ve es que la ficha no termina al copiar el texto; termina cuando alguien sabe cuándo volver a mirarlo. Sostiene una conclusión práctica para la producción: cada norma de la obra necesita su ficha, y la suma de fichas es el expediente que permite actualizar sin empezar de cero. La figura deja de valer como garantía: completar los campos no asegura que se hayan visto todas las modificaciones, en especial las tácitas, y ahí se necesita al autor.
 
-Cuando haya retraso, avisa antes del plazo, con la causa y la nueva fecha. La autora puede haber pedido permisos o anunciado una presentación. El silencio es lo que convierte un problema de producción en un problema de confianza.
+### Dónde mirar para saber si cambió
 
-### Cómo pedir cambios sin herir
+Actualizar una obra exige saber dónde aparecen los cambios. Las fuentes habituales son el diario oficial, las bases de legislación consolidada con sus alertas y análisis de modificaciones, los boletines de colegios profesionales y la propia atención del autor. Ninguna sustituye a las otras. Las alertas automáticas por norma son útiles, pero pueden no avisar de una norma nueva que afecta a la tuya sin citarla.
 
-La transparencia incluye el juicio sobre el texto. Decir que todo está perfecto para no desanimar, y pedir cortes enormes tres meses después, engaña a la autora sobre el tiempo y el trabajo que le espera. Anticipa el alcance de la edición: si la obra necesita una revisión estructural, dilo antes de firmar, con ejemplos, y pregunta si está dispuesta.
+Define en la planificación un calendario de revisión: antes de cada impresión, antes de una nueva edición y ante noticias de reforma. Y define quién decide si un cambio obliga a una hoja de actualización, a una nueva tirada o a un aviso en la web. Esas decisiones tienen costo, así que conviene acordarlas antes de que llegue la primera reforma, no después.
 
-Las observaciones deben ser concretas: el pasaje, lo que no funciona, por qué y, si cabe, una vía. «El capítulo tres no me convence» no permite trabajar. «En el capítulo tres se presenta a la vecina después de que ya ha tomado la decisión; si aparece antes, el lector entenderá el motivo» sí. La dureza no está en decir que hay que cambiar, sino en hacerlo sin información.
+### Maquetación al servicio de la consulta
 
-### Cuando la editorial también tiene límites
+Un texto jurídico se busca por número de artículo. Las cornisas deben mostrar qué artículos abarca cada página, para que alguien pueda hojear y encontrar el 37 en segundos. Los artículos empiezan con su número destacado, las notas van cerca del texto que comentan y las enumeraciones conservan su estructura. Si las notas al pie ocupan más que el articulado, piensa en moverlas a un comentario tras cada artículo, donde se lee sin saltar.
 
-La honestidad vale en las dos direcciones. Explica lo que la casa no puede hacer: pagar anticipo, traducir, imprimir en color, sostener una gira. Explica qué esperas de la autora y qué pasa si no cumple: entregas tardías, cambios no aceptados o imposibilidad de promocionar. Un plazo que la autora no puede cumplir, mal comunicado, acaba en reproches a ambas partes.
+La tipografía pequeña y el papel fino son habituales para que quepa mucho, pero cada punto menos aumenta el cansancio y los errores de lectura. Prueba una página real con alguien que la vaya a consultar antes de fijar el cuerpo. Revisa además que ningún artículo quede partido de forma confusa entre páginas sin indicación de que continúa.
 
-Negociar no es un conflicto. Una autora que pide cambiar el plazo de cinco años o conservar los derechos de audio está ejerciendo su criterio. La respuesta puede ser sí, no o sí con otra condición, pero con razones. «Es el contrato estándar» no es una razón: explica por qué la editorial lo quiere así y qué perdería al cambiarlo.
+### Índices que responden preguntas
 
-### Cambios en el texto
+Además del índice sistemático, que sigue la estructura de las normas, un **índice analítico** permite entrar por la materia: «fianza», «prórroga», «subarriendo». Debe usar las palabras que la gente busca, no solo las de la norma, con remisiones: «garantía, véase fianza». Construirlo exige criterio, porque recoger todas las apariciones de una palabra no informa. El objetivo es que quien tiene un problema encuentre el artículo correcto aunque desconozca el nombre técnico.
 
-La edición propone cambios. La autora debe poder verlos, aceptarlos o rechazarlos, y conocer los que no puede rechazar, como correcciones ortográficas según una hoja de estilo acordada. Cambios de título, portada y textos de promoción deben aclararse: quién propone, quién aprueba, con qué plazo y qué pasa si no hay acuerdo. Los derechos morales, que protegen la integridad de la obra, dependen de la ley; la práctica respetuosa es no alterar sentido sin consentimiento.
+Un índice cronológico de normas y otro de derogaciones ayudan en obras grandes. Todos deben generarse de la versión final, porque un índice que apunta a páginas de una prueba anterior es inservible.
 
-Guarda un control de versiones. «Ya lo habíamos hablado» se resuelve con un archivo fechado.
+### Lenguaje de las ayudas editoriales
 
-### Tiradas, precio y disponibilidad
+Los títulos que la editorial añade a los artículos, cuando la norma no los trae, son una ayuda y también una interpretación. «Desalojo» y «terminación del contrato» no dicen lo mismo. Márcalos como editoriales y revisa que no inclinen el sentido. Evita en las ayudas las expresiones absolutas, como «siempre» o «en ningún caso», si el artículo tiene excepciones. El resumen que antepones a un capítulo no puede prometer lo que el texto condiciona.
 
-Tres datos cambian mucho la expectativa. La **tirada** inicial, o el hecho de imprimir bajo demanda, que significa que no habrá ejemplares esperando en un almacén. El **precio** previsto, que la editorial suele fijar y que puede cambiar. Y la **disponibilidad**: en qué canales se venderá, si las librerías podrán pedirlo, si estará en bibliotecas. Di lo que sabes y marca lo que no. Un libro «disponible» en la base de una distribuidora puede no estar en ninguna estantería, y esa diferencia hay que explicarla.
+El estilo de la prosa explicativa puede ser claro sin traicionar la precisión. Las ideas de lenguaje claro ayudan a ordenar frases y definir términos, pero el texto normativo mismo no se simplifica ni se reescribe: si se ofrece una versión explicada, va en otra capa y se declara como explicación.
 
-### Promoción: decir lo que de verdad harás
+### El autor y la editorial: quién responde de qué
 
-Este es el terreno de las promesas vacías. «Lo vamos a mover en todas partes» no compromete nada y crea expectativas enormes. Di acciones concretas con responsable y fecha: ficha de datos bibliográficos enviada a la distribuidora, envío de veinte ejemplares a medios y libreros elegidos, una presentación en una librería acordada, publicaciones en redes de la editorial, propuesta a tal feria, sin garantizar aceptación.
+El autor responde del contenido jurídico y de los comentarios; la editorial, del cotejo, la estructura, la coherencia y la producción. En la práctica las fronteras se cruzan. Acuerda por escrito quién comprueba las citas, quién resuelve dudas de vigencia, cuántas rondas habrá y qué se hace si una reforma llega con la obra en imprenta. Incluye en el calendario una ventana final de revisión normativa, justo antes de cerrar el PDF, y guarda el resultado.
 
-![Cuatro cuadrantes que cruzan si una afirmación hecha a un autor depende de la editorial con si está escrita y es comprobable](../../../assets/diagramas/clases/48-07-3.svg)
+Un caso frecuente: la reforma se publica tres días antes de imprimir. Las opciones son retrasar, incorporar y volver a cotejar, o imprimir con la fecha de corte anterior y un aviso destacado. No hay respuesta única; sí una obligación de decidir con conocimiento y de no presentar la obra como si incluyera lo que no incluye.
 
-El cuadro cruza si algo depende de ti y si está escrito. Sostiene una regla simple: no prometas lo que no controlas, y lo que controlas escríbelo. Deja de valer si se interpreta como permiso para callar intenciones: se puede decir «queremos intentarlo» siempre que quede claro que es un intento, quién decide y cuál es la probabilidad realista.
+### Erratas en obra jurídica
 
-Aclara también qué se espera de la autora: entrevistas, firmas, redes, desplazamientos. Si no puede o no quiere, mejor saberlo ahora. «Apoyar un poco» no significa lo mismo para cada persona.
+Una errata aquí puede cambiar un plazo. Ofrece un canal para avisar, evalúa cada aviso con urgencia proporcional a su gravedad y publica las correcciones en un lugar localizable desde la obra, con fecha, página y texto correcto. En un error grave puede ser necesario retirar ejemplares o insertar una hoja. Decide con quien tenga autoridad en la editorial y con asesoría legal si corresponde.
 
-### Entusiasmo y honestidad
+### Contraejemplo de obra que parece seria
 
-El entusiasmo es parte del oficio y no hay que apagarlo. La trampa es traducirlo en previsión. «Me ha gustado muchísimo» es una afirmación tuya y honesta. «Va a ser un éxito» es una predicción que no puedes sostener. Puedes decir: «Creemos en él y vemos un público posible entre lectores de crónica; nuestras tiradas habituales de libros parecidos son modestas, y no podemos prometer ventas». Esa frase respeta la ilusión y la decisión.
+Un volumen con tapa dura, índices densos, notas abundantes y ninguna fecha de corte. Cada artículo se copió de fuentes distintas, algunas sin consolidar. El diseño sugiere autoridad; el proceso no la sostiene. Si un lector pregunta de dónde salió un párrafo, nadie lo sabe. La defensa no es más diseño: es el expediente de fichas, cotejos y firmas que permite responder esa pregunta para cualquier página.
 
-Di también las debilidades que afectan el acuerdo: una distribución limitada a una región, pocos recursos de comunicación o un catálogo que no trabaja el formato audio.
+### Obras de estudio y exámenes
 
-### Prácticas que hay que reconocer
+Una parte importante de los lectores usa estos libros para preparar exámenes u oposiciones. Tienen una necesidad particular: que el texto coincida con el que se les preguntará, y que sepan qué versión es la exigida, porque las convocatorias a veces fijan una fecha de referencia. No la supongas; si la obra se vende para un examen concreto, comprueba las bases vigentes y declara a qué fecha se ajusta. Un estudiante que aprende el plazo anterior perderá puntos aunque el libro estuviera correcto el día que se imprimió.
 
-Algunas conductas son abusivas o, al menos, sospechosas:
+Los resúmenes, esquemas y preguntas de autoevaluación que se añadan para estudiar deben pasar el mismo control que el texto, porque son lo que más se memoriza. Un esquema que omite una excepción enseña la regla sin su límite.
 
-- cobros sin detalle o que aparecen tarde;
-- presión para firmar ya, «porque la oferta se cae»;
-- pedir la renuncia a derechos o regalías sin compensación ni explicación;
-- cláusulas sin salida, que mantienen derechos aunque el libro no se venda ni se distribuya;
-- liquidaciones que no permiten rehacer la cuenta;
-- prohibir que la autora consulte con terceros;
-- promesas de premios o de distribución mundial sin respaldo.
+### Formularios y modelos dentro del libro
 
-No todas son ilegales en todos los lugares. Todas merecen que la autora pregunte y que una editorial honrada las evite.
+Muchas obras prácticas incluyen modelos de contratos o escritos. Son la parte que el lector copiará sin leer alrededor, y por eso la más delicada. Cada modelo debe indicar para qué situación se redactó, qué huecos hay que completar, qué cláusulas dependen de la jurisdicción y a qué fecha se revisó. Marca los huecos de forma inequívoca para que nadie firme un texto con un nombre de ejemplo. Un modelo sin contexto convierte una ilustración en una trampa; con una nota breve y la recomendación de revisarlo con un profesional, se entiende como punto de partida. El autor responde de su contenido, y la editorial, de que las advertencias lleguen junto al modelo y no cien páginas antes.
 
-### Malas noticias y relación
+### Comparar versiones para el lector
 
-Habrá malas noticias: el libro vende poco, se va a saldar, hay un error en la portada. Comunícalas pronto, con hechos, con lo que vas a hacer y con lo que la autora puede hacer. Antes de destruir o saldar ejemplares, muchos contratos prevén avisar y ofrecer la compra; si el tuyo no lo dice, ofrecerlo es buen trato. No envíes la noticia en una liquidación sin explicar.
+Cuando una reforma cambia mucho un artículo, mostrar antes y después en dos columnas ayuda a quien ya conocía la regla anterior. Señala las diferencias con un recurso que no dependa solo del color, como subrayado y una nota al margen, y fecha cada columna. No mezcles en una sola redacción el texto viejo y el nuevo con tachados si la obra se imprime en blanco y negro y el lector no sabrá cuál rige. La comparación es una ayuda editorial y debe declararse así. También exige cotejo doble, porque cada columna es un texto normativo que puede copiarse, y el error en la versión antigua pasa más inadvertido.
 
-### Terminar la relación con la misma claridad
+### Cómo recibe el manuscrito una editora
 
-Las relaciones acaban: vence el plazo, el libro se agota, la editorial cambia de rumbo o la autora quiere llevar la obra a otro sitio. Ese final se prepara al principio. Explica cómo se pide la reversión, cuánto tarda, qué ocurre con los ejemplares que quedan, si la autora puede usar la maqueta y la portada (que pueden tener derechos de otras personas) y cuándo llega la última liquidación. Una salida sin instrucciones se convierte en meses de correos sin respuesta.
+Antes de corregir estilo, haz un diagnóstico del material. Toma una muestra de artículos al azar y coteja cada uno con la publicación oficial. Si aparecen diferencias, el problema no se arregla con correcciones puntuales: hay que rehacer la toma del texto desde una fuente fiable. Revisa también de dónde vienen las notas, si hay comentarios sin firma y si las citas de jurisprudencia permiten localizar la resolución. Devuelve al autor un informe con el alcance del problema y un plan, con tiempo y responsable, antes de comprometer fechas de publicación.
 
-Cumple también lo pequeño: retirar la ficha de los catálogos, avisar a la distribuidora y entregar los archivos pactados. Si algún canal tarda en retirar el libro, dilo en lugar de afirmar que ya desapareció.
+Este diagnóstico temprano protege también al autor, que a menudo no sabe que la página de internet de la que copió estaba desfasada. Explícaselo sin reproche: el fallo está en la ausencia de un método, y la ficha lo resuelve.
 
-### Confidencialidad y datos
+### Numeración, apartados y letras
 
-La editorial maneja datos de la autora: identificación, cuentas, correos, borradores. Pide solo lo necesario, explica para qué y guárdalo con acceso limitado. Las obligaciones concretas dependen de la normativa de protección de datos aplicable.
+Las normas tienen estructura propia: libros, títulos, capítulos, secciones, artículos, apartados numerados e incisos con letras. Respétala tal cual, sin convertir listas en prosa ni renumerar para que se vea ordenado. Si un apartado fue suprimido, la numeración puede tener saltos que no son erratas; una nota lo aclara. Las sangrías de las enumeraciones anidadas deben permitir ver qué inciso depende de qué apartado, porque de esa dependencia puede pender el sentido de una condición. Al componer en una plantilla digital, usa estructuras de lista reales y no espacios tecleados, para que el orden sobreviva a la conversión a otros formatos.
+
+### Compartir la obra con quien la usa
+
+Una buena prueba consiste en pedir a una persona del público, por ejemplo una pasante o un estudiante avanzado, que localice tres cosas con la obra cerrada: el artículo sobre un tema, la versión anterior de un artículo reformado y la fecha hasta la que está revisado. Si tarda o no lo encuentra, hay que arreglar índices, cornisas o preliminares. No se prueba aquí si interpreta bien, sino si la obra le permite llegar al texto y saber de cuándo es.
 
 ## Ejemplo guiado
 
-### Caso 1: la carta a Lorena
+### Caso 1: la ficha de una norma ficticia
 
-Todo es ficticio. Ricardo reescribe su correo como carta. Fragmentos:
+La norma, los números y el diario son inventados.
 
-> «Querida Lorena: nos gustaría publicar tus crónicas. Te explicamos cómo trabajamos para que decidas con calma. No necesitas responder antes de tres semanas».
+| Campo | Contenido |
+| --- | --- |
+| Identificación | Ley 14 de 2023 de arrendamiento de locales culturales (ficticia) |
+| Publicación | Diario Oficial de la Región de Valdemar, número 112, 3 de mayo de 2023 |
+| Entrada en vigor | 1 de julio de 2023 |
+| Modificaciones | Ley 3 de 2025, artículos 6 y 9, en vigor desde el 1 de marzo de 2025 |
+| Transitorias | Contratos firmados antes del 1 de marzo de 2025 conservan el plazo anterior |
+| Fuente usada | Texto consolidado informativo de la región |
+| Consulta | 27 de diciembre de 2026 |
+| Verificó | Editora de la obra; validó el autor |
+| Próxima revisión | Antes de la siguiente impresión o ante nueva reforma |
 
-> «Qué ofrecemos: nosotros pagamos edición, corrección, maquetación, portada e impresión de una primera tirada. No te pedimos dinero».
+El manuscrito citaba el artículo 6 sin indicar versión. Tamara añade una nota: «Redacción dada por la Ley 3 de 2025. Para contratos anteriores al 1 de marzo de 2025, véase la disposición transitoria». El autor confirma la interpretación; Tamara no la decide sola.
 
-Al escribir esto, Ricardo nota que el presupuesto de «aportación» contradice la frase. Debe decidir: o la editorial asume esos costos o el acuerdo es otro y debe llamarse así. Opta por la segunda explicación, con cifras de ejemplo y sin maquillar:
+### Caso 2: antes y después de una nota
 
-> «Para esta tirada necesitamos tu participación en la corrección y la portada: 400 unidades monetarias, en dos pagos. Si no puedes o no quieres, la alternativa es retrasar el libro un año. No es una condición oculta: hoy no tenemos presupuesto para asumirlo».
+**Antes** (portada y prólogo): «Texto actualizado y comentado, imprescindible para resolver cualquier duda».
 
-> «Derechos: cinco años desde la publicación, exclusivos, en papel y libro digital en español. Te quedan los derechos de traducción, audio y adaptación. Si en el año siguiente a la firma no publicamos, o si el libro deja de estar disponible seis meses, puedes recuperar todo por escrito».
+**Después** (nota editorial, ficticia):
 
-> «Dinero: 10 % del ingreso neto en papel y 40 % en digital, ambos sobre lo que cobramos, no sobre el precio de tapa. Liquidamos cada seis meses, el último día del mes siguiente, con detalle de ventas y devoluciones. Retenemos hasta un 25 % como reserva por devoluciones durante dos liquidaciones».
+> Esta compilación reproduce las normas seleccionadas sobre arrendamiento de locales a partir de los textos consolidados informativos de la región de Valdemar, cotejados con sus publicaciones en el Diario Oficial. Se revisó hasta el 27 de diciembre de 2026. No incluye ordenanzas municipales ni normas fiscales. Los comentarios expresan el criterio de su autor. La obra no constituye asesoramiento jurídico; compruebe la vigencia antes de actuar.
 
-> «Promoción: enviaremos la ficha bibliográfica, mandaremos quince ejemplares a libreros y medios, organizaremos una presentación en tu ciudad y lo anunciaremos en nuestros canales. No podemos prometer distribución fuera de la región ni ventas».
+La frase de venta desaparece porque prometía resolver cualquier duda, algo imposible, y porque no decía fecha ni alcance. Ventas prefería la primera; la nota de Tamara ofrece en su lugar un texto de cubierta honesto: «Normas seleccionadas y comentadas, revisadas hasta diciembre de 2026».
 
-Compara antes y después:
+### Caso 3: la concordancia que quedó colgando
 
-> Antes: «¡Va a ser un éxito, lo movemos en todas partes!».
+El manuscrito de la compilación remite desde el artículo 4 al «artículo 9 sobre fianzas». La reforma ficticia de 2025 trasladó la fianza al artículo 9 bis y dejó el 9 dedicado al registro de contratos. La remisión no da error visible: el artículo 9 existe, solo que habla de otra cosa. Este es el tipo de fallo que ninguna búsqueda de artículos inexistentes detecta.
 
-> Después: «Creemos que tiene un público posible y vamos a hacer estas acciones concretas; las ventas no se pueden garantizar».
+Tamara lo descubre porque la tabla de concordancias tiene una columna de tema. Al comparar el tema anotado con el título editorial del destino, la incoherencia salta. Ramiro Ríos confirma el cambio, se corrige la remisión y se añade la fecha de revisión a la fila. Después Tamara revisa todas las remisiones al artículo 9 en las notas y en el índice analítico, y encuentra una segunda, en la entrada «garantía». El arreglo de una sola habría dejado la otra intacta.
 
-Lorena pregunta por qué el porcentaje digital es distinto y si puede rescindir si no hay presentación. Las respuestas se anotan y se incorporan al contrato, revisado por ella con asesoría.
+### Caso 4: lo que la compilación excluye
 
-### Caso 2: una liquidación que no se entiende
-
-Ana recibe: «Saldo: 37». Nada más. La editorial le envía después una tabla: 210 ejemplares vendidos en papel, ingreso neto 1.890, 10 % = 189, menos anticipo 152, saldo 37; reserva 0 porque no hubo devoluciones. Las cifras son inventadas. Ahora Ana puede rehacer la cuenta. La lección: un saldo sin desglose no informa; y la tabla debe acompañar cada liquidación sin que haga falta pedirla.
-
-### Caso 3: el cambio de condiciones
-
-Seis meses después de la firma, la editorial de Ricardo cambia de distribuidora y el ingreso neto por ejemplar en papel baja. El contrato dice «sobre lo que cobramos», así que la regalía de Lorena también bajará. Formalmente no se cambia ninguna cláusula. Ricardo podría callarlo: Lorena lo vería en la primera liquidación. Escribe de todos modos:
-
-> «Cambiamos de distribuidora en marzo. El ingreso que recibimos por ejemplar baja en la zona norte. Con las ventas que habíamos previsto, tu regalía por cada libro vendido allí sería menor. Te mandamos el cálculo antes y después. Si quieres, hablamos de opciones: mantener, revisar el porcentaje o limitar la zona».
-
-El cálculo es de ejemplo y lo explica. Lorena pregunta si puede rescindir. La respuesta depende del contrato y de la ley, y Ricardo se lo dice sin fingir que sabe más. Este caso muestra que la transparencia incluye anunciar lo que perjudica al otro cuando todavía puede hacer algo.
+Una librera ficticia compra el libro para saber si puede colocar un cartel en la fachada. No encuentra nada y concluye que no hay regla. La obra, sin embargo, excluyó las ordenanzas municipales, que es donde estaría. La nota editorial lo decía en una línea de las preliminares. Tamara decide repetir la exclusión en la introducción de cada capítulo afectado: «Este capítulo no incluye las ordenanzas municipales sobre rótulos y fachadas; consulte su municipio». La página de más evita una conclusión falsa que el silencio habría provocado.
 
 ## Práctica
 
-**Objetivo.** Redactar `carta-condiciones.md`.
+### Taller: plantilla y ficha de una norma
 
-**Materiales.** Una propuesta ficticia de publicación, con cifras inventadas; un borrador o esquema de contrato; una persona dispuesta a leer la carta sin conocer el caso.
+**Materiales.** Acceso a la publicación oficial de tu país o a un ejemplo ficticio marcado, una hoja de cálculo y un editor de texto.
 
-**Tiempo.** Unas dos horas.
+**Tiempo.** Unas tres horas.
 
-1. Lista las decisiones que la autora debe tomar y la información que necesita para cada una (20 minutos).
-2. Escribe la carta por apartados: modelo, derechos, dinero, calendario, cambios, promoción, salida y contacto (50 minutos).
-3. Añade un ejemplo numérico de una liquidación con cifras claramente inventadas (20 minutos).
-4. Contrasta cada frase de la carta con el contrato y marca las que no coinciden (15 minutos).
-5. Pide al lector que responda: ¿cuánto pago?, ¿cuánto cobro?, ¿cuándo?, ¿qué no puedo hacer?, ¿cómo salgo? (15 minutos).
-6. Reescribe lo que no contestó bien.
+1. **Elegir norma (15 min).** Una norma breve que te interese, sin intención de asesorar a nadie.
+2. **Identificar (25 min).** Completa identificación y publicación desde la fuente oficial.
+3. **Rastrear (40 min).** Busca modificaciones expresas y anota cómo las encontraste y qué no pudiste verificar.
+4. **Vigencia (25 min).** Entrada en vigor, transitorias y dudas para una persona experta.
+5. **Cotejo (30 min).** Compara dos artículos palabra por palabra contra la fuente.
+6. **Nota editorial (30 min).** Alcance, fecha de corte, capas y límites.
+7. **Plan de actualización (15 min).** Qué dispara una revisión y dónde mirar.
 
-**Entregables.** `carta-condiciones.md` y `prueba-comprension.md` con las respuestas del lector y los cambios.
+**Entregables.** `ficha-norma.md`, `nota-editorial.md` y `dudas.md`.
 
 ## Ejercicios
 
-### 1. Traducir una cláusula
+### 1. Capas visibles
 
-Escribe en lenguaje claro: «El Autor cede con carácter exclusivo y por el plazo máximo permitido por la ley los derechos de explotación en todas las modalidades conocidas o por conocer».
+Toma una página de un código anotado y marca cada capa.
 
-**Criterio de aceptación:** se entiende qué pierde la autora y por cuánto tiempo, y se señala qué habría que negociar. **Pista:** «plazo máximo» puede ser toda la duración de la protección; dilo y recomienda asesoría.
+**Criterio de aceptación:** cada bloque tiene su origen identificado. **Pista:** si no puedes decir de dónde viene un bloque, es un fallo de la edición.
 
-**Orientación para traducir la cláusula.** Empieza por la consecuencia: «Desde ahora, y durante todo el tiempo que la ley proteja la obra, la editorial podrá usarla en cualquier forma, incluidas las que todavía no existen; tú no podrás hacerlo sin permiso». Esa frase deja ver que se trata de una cesión muy amplia y que quizá la autora quiera acotar plazo, formatos y territorio. Qué es válido en cada caso depende de la ley aplicable.
+### 2. Fecha de corte
 
-### 2. Promesas
+Reescribe tres frases como «texto actualizado» o «legislación vigente».
 
-Reescribe cinco promesas vagas como compromisos o intenciones.
+**Criterio:** cada versión dice hasta cuándo se verificó y sobre qué. **Solución comentada:** si la frase sigue siendo verdadera dentro de diez años sin cambios, probablemente no dice nada.
 
-**Criterio:** cada una tiene acción, responsable y fecha o dice que es un intento. **Solución comentada:** «te haremos famosa» no tiene versión honrada; se elimina.
+### 3. Tabla de concordancias
 
-**Cómo revisar tus compromisos.** Toma cada frase reescrita y pregunta qué respondería la autora si, seis meses después, no hubiera ocurrido. «Organizaremos una presentación en tu ciudad antes de junio» permite reclamar con una fecha; «intentaremos una presentación» solo permite preguntar qué se intentó. Las dos son honradas si no se confunden.
+Construye diez concordancias con tipo y fecha.
 
-### 3. Liquidación
+**Criterio:** dado un artículo modificado, se puede listar todo lo que apunta a él. **Pista:** usa identificadores, no números de página.
 
-Crea una tabla de liquidación con devoluciones y reserva.
+### 4. Cotejo con errores sembrados
 
-**Criterio:** alguien sin formación la rehace. **Pista:** muestra la base del porcentaje en una columna.
+Pide a alguien que altere tres detalles de un texto copiado y encuéntralos.
 
-### 4. Mala noticia
+**Criterio:** se hallan los tres y se anota el método. **Pista:** compara plazos, conjunciones y negaciones primero.
 
-Redacta el correo que anuncia un retraso de dos meses.
+### 5. Duda para el experto
 
-**Criterio:** dice causa, nueva fecha, qué afecta a la autora y qué ofrecerás. **Pista:** sin culpar a terceros sin prueba.
+Redacta tres preguntas jurídicas que surjan de tu ficha sin responderlas.
 
-**Pista para el correo de retraso.** Léelo en voz alta como si fueras la autora y señala dónde te preguntarías «¿y entonces qué hago?». Cada duda que aparezca pide una frase: si puede mantener la presentación, si cambia la fecha de pago y a quién escribir.
-
-### 5. Detecta abusos
-
-Revisa una oferta inventada con seis señales de alerta y explica cada una.
-
-**Criterio:** distingue lo que sería abusivo de lo que solo es poco favorable. **Pista:** la presión de plazo es señal aunque la cláusula sea normal.
-
-### 6. Para quien no lee bien
-
-Adapta la carta a un resumen de una página con una tabla.
-
-**Criterio:** mantiene condiciones y excepciones. **Pista:** no quites las excepciones para simplificar.
+**Criterio:** cada pregunta es precisa y enseña el texto que la origina. **Pista:** transitorias y derogaciones suelen producirlas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| La autora descubre costos al final | Se informa tarde | Decir el modelo y el costo en el primer contacto |
-| «Va a ser un éxito» | Entusiasmo convertido en pronóstico | Separar opinión y compromiso |
-| La carta contradice el contrato | Se redactan por separado | Contrastar frase por frase |
-| «Regalías del 10 %» sin base | Jerga asumida | Indicar de qué y con un ejemplo |
-| Saldo sin desglose | Costumbre administrativa | Liquidación verificable |
-| Sin cláusula de salida | Comodidad de la editorial | Definir reversión y plazos |
+| «Actualizado» sin fecha | Se piensa en el momento de escribir | Declara fecha de corte |
+| Comentario mezclado con la norma | Sin estilos distintos | Separa capas y atribuye |
+| Cita a artículo derogado | No se revisaron remisiones | Tabla de concordancias y búsqueda |
+| Texto copiado de fuente anónima | Comodidad | Usa fuente oficial o autorizada y cotéjala |
+| Error corregido en silencio | Se creyó errata | Consultar corrección oficial y anotar |
+| Se promete resolver casos | Presión comercial | Describe alcance y límites |
 
-El error más serio es la contradicción entre carta y contrato. La carta tranquiliza y el contrato manda. Si la carta promete que se conservan los derechos de audio y el contrato los cede, la autora creyó algo falso. Cada afirmación de la carta debe tener su cláusula o ser una intención expresamente no contractual.
-
-El segundo es la prisa impuesta. Un «si no firmas hoy se cae» impide consultar. Una oferta seria admite un plazo razonable.
-
-El último error frecuente es dar la carta por terminada el día que se envía. Las condiciones que describe pueden cambiar con una nueva distribuidora, un aumento de costos o una reimpresión. Si la carta era la explicación honrada de ayer, necesita una fecha y una nota que diga que no sustituye al contrato ni a los avisos posteriores. Archiva cada versión, porque en una discusión lo que importa es qué se dijo en el momento de decidir.
+El error más grave es mostrar como vigente lo que no lo es, porque el lector actuará confiado. El segundo es borrar la frontera entre norma y opinión, que convierte un comentario en falsa autoridad.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia informar de ser transparente?**
+**1. ¿Un texto consolidado es siempre el texto oficial?**
 
 <details><summary>Respuesta</summary>
 
-Informar puede ser entregar datos; la transparencia requiere que lleguen a tiempo, se entiendan y se puedan comprobar.
+No necesariamente. A menudo es informativo, como advierte el BOE sobre sus consolidados. Hay que comprobar qué valor tiene en cada país y acudir a la publicación oficial.
 
 </details>
 
-**2. ¿Por qué el porcentaje sin base es opaco?**
+**2. ¿Qué es la fecha de corte y en qué se distingue de la de impresión?**
 
 <details><summary>Respuesta</summary>
 
-Porque el mismo 10 % sobre precio de venta o sobre ingreso neto da cantidades muy distintas, y la autora no puede calcular lo que cobrará.
+Es la última fecha en la que se verificó el contenido. La impresión puede ser posterior sin que se haya revisado nada más.
 
 </details>
 
-**3. ¿Es poco ético cobrar al autor?**
+**3. ¿Por qué importan las disposiciones transitorias para el editor?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. Los servicios pagados pueden ser legítimos si se nombran, detallan y no se presentan como selección o inversión de la editorial.
+Porque pueden mantener reglas anteriores para situaciones ya iniciadas; mostrar solo el texto nuevo puede inducir a error.
 
 </details>
 
-**4. ¿Qué debe incluir una cláusula de salida explicada?**
+**4. ¿Qué haces ante una aparente errata en una norma oficial?**
 
 <details><summary>Respuesta</summary>
 
-Las causas de reversión (no publicación, indisponibilidad), plazos, forma de pedirla y qué pasa con ejemplares y archivos.
+No corregir en silencio: buscar corrección de errores publicada, consultar al autor y, si se mantiene, advertir con una nota.
 
 </details>
 
-**5. ¿Cómo se comunica un retraso?**
+**5. ¿Qué añade la tabla de concordancias frente a remisiones escritas a mano?**
 
 <details><summary>Respuesta</summary>
 
-Antes de la fecha, con causa, nueva fecha, efectos para la autora y lo que la editorial hará.
+Permite localizar todas las referencias afectadas cuando cambia una norma y fechar su revisión.
 
 </details>
 
-**6. ¿Qué hace abusiva una presión de plazo?**
+**6. ¿Una nota de descargo arregla un artículo mal copiado?**
 
 <details><summary>Respuesta</summary>
 
-Impide entender, negociar o consultar y usa la urgencia para obtener consentimiento.
+No. Informa de límites pero no sustituye la verificación ni repara un error del texto.
 
 </details>
 
-**7. ¿Qué datos pide una editorial y por qué limitarlos?**
+**7. ¿Qué decisión de la compilación debe declararse siempre?**
 
 <details><summary>Respuesta</summary>
 
-Los necesarios para contrato y pago; pedir más crea riesgo y puede contrariar la normativa de datos aplicable.
-
-</details>
-
-**8. ¿Cómo equilibras entusiasmo y honestidad?**
-
-<details><summary>Respuesta</summary>
-
-Afirmando lo que opinas como opinión, lo que harás como compromiso y lo incierto como incierto.
+El criterio de selección: qué incluye, qué excluye y hasta cuándo.
 
 </details>
 
@@ -398,74 +367,78 @@ Afirmando lo que opinas como opinión, lo que harás como compromiso y lo incier
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Regalías | royalties | Pago al autor según ventas o ingresos, con una base definida. |
-| Anticipo | advance | Pago a cuenta de regalías futuras. |
-| Ingreso neto | net receipts | Lo que la editorial cobra tras descuentos. |
-| Reserva por devoluciones | reserve against returns | Parte retenida por posibles devoluciones. |
-| Reversión de derechos | rights reversion | Recuperación de derechos por el autor en ciertas condiciones. |
-| Liquidación | royalty statement | Documento con ventas, cálculo y saldo. |
-| Servicios editoriales pagados | author-paid services | Servicios contratados y costeados por el autor. |
-| Lenguaje claro | plain language | Redacción que el destinatario entiende y puede usar. |
+| Publicación oficial | official publication | Publicación de una norma a la que la ley reconoce valor. |
+| Texto consolidado | consolidated text | Versión que integra las modificaciones posteriores. |
+| Vigencia | legal effect period | Periodo en que una norma se aplica. |
+| Derogación | repeal | Pérdida de vigencia total o parcial de una norma. |
+| Disposición transitoria | transitional provision | Regla para situaciones que cruzan un cambio normativo. |
+| Concordancia | cross-reference | Remisión entre textos relacionados. |
+| Jurisprudencia | case law | Decisiones de tribunales, con valor según el sistema. |
+| Doctrina | legal doctrine | Opinión razonada de estudiosos del derecho. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `carta-condiciones.md`: carta a una persona autora con plazos, costos y derechos en lenguaje claro.
+El artefacto es `ficha-norma.md`: plantilla de ficha de norma con fuente oficial, versión y fecha de consulta.
 
 Lista de verificación:
 
-- Dice quién paga y quién asume el riesgo.
-- Explica derechos: cuáles, exclusividad, territorio, plazo y salida.
-- Define la base de las regalías con un ejemplo.
-- Da fechas y dependencias.
-- Distingue compromisos de intenciones.
-- Coincide con el contrato y recomienda asesoría independiente.
-- Alguien ajeno puede responder las preguntas clave.
+- La identificación permite encontrar la norma sin ambigüedad.
+- La publicación oficial y la fuente usada están distinguidas.
+- Las modificaciones tienen fecha de entrada en vigor.
+- La fecha de consulta y la persona que verificó constan.
+- Las dudas jurídicas están marcadas y no resueltas por el editor.
+- La nota editorial declara alcance, exclusiones y límites.
+- El ejemplo ficticio está señalado como tal.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Claridad | Jerga y omisiones | Comprensible | Probada con un lector ajeno |
-| Dinero | Porcentajes sueltos | Base y ejemplo | Liquidación modelo y reserva |
-| Honestidad | Promesas vagas | Compromisos concretos | Declara límites y riesgos |
+| Trazabilidad | Fuente vaga | Fuente y fecha | Historia de cambios y cotejo registrado |
+| Claridad de capas | Mezcladas | Distinguidas | Explicadas en preliminares y diseño |
+| Actualidad | «Vigente» sin fecha | Fecha de corte | Plan y disparadores de revisión |
 
 ## Límites
 
-No se ofrece un contrato modelo ni se decide qué cláusulas son válidas. La legalidad de cesiones, plazos, renuncias y deducciones depende de la ley aplicable y no es asesoría legal; los porcentajes de ejemplo son inventados y no describen el mercado. Las políticas de plataformas y distribuidores cambian; verifícalas con fecha.
+No aprendes derecho ni a resolver casos. Las categorías de normas, el valor de las publicaciones, la jurisprudencia y la forma de citar varían de un país a otro. Todo lo dicho requiere validación por especialistas de la jurisdicción de la obra. Esto no es asesoría legal.
 
-No cubre la relación con agentes literarios ni la negociación avanzada. Si usas IA para redactar la carta, revisa cada afirmación contra el contrato, declara el uso y no le entregues datos personales ni condiciones reales sin autorización. En accesibilidad, ofrece la carta en texto seleccionable, con encabezados y una versión resumida, y atiende a la persona que la necesite leída o explicada.
+La inteligencia artificial puede inventar normas, números de artículo y sentencias con gran verosimilitud. En esta materia no se usa como fuente; si se usa para ordenar o resumir, cada elemento se verifica contra la publicación y se declara su uso. No publiques texto normativo que no hayas cotejado.
 
-### ¿Debo dar el contrato antes de la carta?
+La accesibilidad importa mucho aquí: índices navegables, texto seleccionable, tablas sencillas y enlaces internos ayudan a consultar a cualquiera, y son imprescindibles para quien usa lector de pantalla.
 
-Lo ideal es entregar ambos juntos, con tiempo, para que se comparen. La carta explica; el contrato obliga.
+### ¿Qué hago si el autor cita de memoria?
 
-### ¿Qué hago si no sé una respuesta?
+Devuelve cada cita sin fuente como pendiente, con la frase exacta y el lugar. No la completes tú por intuición. La regla se acuerda al principio: nada de texto normativo entra sin fuente localizable.
 
-Di que no la sabes, indica quién puede responderla y fija una fecha para hacerlo. Una respuesta inventada para parecer competente es la forma más rápida de perder la confianza cuando se descubre. «No sé si podrás usar esos textos en una antología ajena; lo consulto y te contesto antes del viernes» es una frase completamente profesional. Guarda la pregunta en el registro para que no se pierda.
+### ¿Cada cuánto hay que revisar la obra?
 
-### ¿Qué pasa si la autora no quiere consultar a nadie?
+No hay un plazo universal. Depende de la materia, del ritmo de reformas y de la promesa hecha al lector. Lo que sí debe existir es un disparador: una fecha periódica y, además, cualquier noticia de cambio que afecte a las normas de la ficha.
 
-Es su decisión. Basta con recomendarlo por escrito y dar tiempo suficiente para que pueda cambiar de idea.
+### ¿Puede la editorial resumir un artículo en lenguaje claro?
+
+Puede ofrecer una explicación en otra capa, declarada como ayuda y revisada por el autor. No sustituye el texto ni puede presentarse como su equivalente. Si la explicación y la norma discrepan, manda la norma, y la nota editorial debe decirlo.
+
+### ¿Conviene publicar en formato digital?
+
+Permite actualizar antes, pero obliga a registrar versiones y a no sobrescribir sin dejar rastro: quien actuó con la versión anterior puede necesitarla. Un formato digital sin historial pierde una de las garantías del impreso.
 
 ## Fuentes
 
-- Authors Guild (Estados Unidos), materiales sobre contratos de edición. Qué respalda: orientación sobre cláusulas habituales y puntos de negociación; verificar vigencia (sugerida, no consultada en esta versión).
-- Alliance of Independent Authors, materiales sobre elección de servicios editoriales. Qué respalda: la distinción entre editoriales y servicios pagados y señales de alerta (sugerida, no consultada en esta versión).
-- Society of Authors (Reino Unido), guías sobre contratos y regalías. Qué respalda: orientación sobre condiciones para autores; verificar vigencia (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, materiales sobre derechos de autor y contratos editoriales. Qué respalda: conceptos de cesión y licencia; su aplicación depende de cada ley (sugerida, no consultada en esta versión).
-- Plain Language Association International, orientaciones de lenguaje claro. Qué respalda: la práctica de redactar para que el destinatario entienda (sugerida, no consultada en esta versión).
+- Agencia Estatal Boletín Oficial del Estado, legislación consolidada, https://www.boe.es/buscar/legislacion.php. Qué respalda: que los textos consolidados que ofrece son informativos y sin valor jurídico (oficial, consultada el 2026-12-27).
+- Diarios y gacetas oficiales de cada país. Qué respaldan: la publicación de las normas y sus correcciones (sugerida, no consultada en esta versión).
+- *The Bluebook: A Uniform System of Citation*. Qué respalda: un ejemplo de sistema de citación jurídica usado en Estados Unidos (sugerida, no consultada en esta versión).
+- Real Academia Española y Consejo General del Poder Judicial, *Libro de estilo de la Justicia*. Qué respalda: usos de redacción y estilo en textos jurídicos en español (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: estructura y alternativas en contenido digital (oficial, consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica la transparencia de Conflictos de interés a la relación con quien publica y se apoya en Propiedad intelectual y derechos, en Autor profesional y negocio y en La editorial como empresa. Condiciones laborales en la cadena editorial llevará estas preguntas a traductores, correctores e ilustradores.
-
-El siguiente paso es Transparencia en el uso de IA. Allí informarás qué herramienta automática se usó, para qué y con qué supervisión. Guarda `carta-condiciones.md`: te servirá de anexo de la política institucional.
+Retoma Citas y referencias, Trazabilidad: de la nota al texto final y Documentación de software y APIs en la idea de versiones. La exigencia de actualidad y validación continúa en Edición médica y sanitaria, que es el paso siguiente: allí el error puede causar daño directo en el cuerpo de alguien.
 
 ---
 
 <div align="center">
 
-**[← Clase 48.06](../../48/06/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.08 →](../../48/08/README.md)**
+**[← Clase 48.06](../../48/06/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.08 →](../../48/08/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

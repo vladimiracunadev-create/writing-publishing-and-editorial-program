@@ -1,351 +1,362 @@
 <div align="center">
 
-# 📗 Clase 43.03 — Formalismo y estructuralismo
+# 📗 Clase 43.03 — Análisis de mercado del libro
 
-**Bloque 43 · Crítica y teoría literaria · clase 3 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 3 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.02](../../43/02/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.04 →](../../43/04/README.md)**
+**[← Clase 43.02](../../43/02/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.04 →](../../43/04/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Teoría literaria: panorama situaste varias familias de preguntas. Ahora te detienes en la primera gran apuesta por el texto como objeto de estudio. De Qué es la crítica literaria traes la separación entre describir e interpretar, que aquí vas a llevar hasta el detalle: casi todo el trabajo de esta clase consiste en describir bien, con conceptos que afinan la mirada.
+Traes dos piezas de las clases anteriores: un inventario de fuentes con sus límites y una tabla de indicadores de tus títulos. Ambas miran hacia dentro. Ahora necesitas mirar el espacio donde esos libros compiten: cuánto se compra, por qué vías, quién más está ahí y qué está cambiando. De las clases sobre géneros y tipos de libros traes la idea de categoría, y de las clases de marketing, la de público y posicionamiento.
 
-El caso conductor es este. Ignacio Arrieta, personaje inventado, forma parte del jurado de un concurso de cuento. Ha leído un relato que le parece excelente y debe defenderlo ante dos colegas que no lo comparten. Sabe que «está muy bien escrito» no convencerá a nadie. Quiere poder decir qué hace el cuento, con qué medios y con qué efecto, sin recurrir a la biografía de quien lo escribió, que además no conoce porque las obras llegan con seudónimo.
+El caso conductor es **Ediciones Faro de Tinta**, editorial inventada de divulgación y narrativa breve. Su editora ficticia, Lucía Paredes, quiere proponer un libro sobre fauna marina del litoral para adultos curiosos. La gerencia pregunta: «¿Qué tan grande es el mercado?». Alguien responde «enorme, todos aman el mar»; otra persona dice «diminuto, la divulgación no vende». Ambas frases son opiniones sin medida. El trabajo de esta clase es reemplazarlas por una estimación con supuestos a la vista.
 
-El cuento, escrito para esta clase, es este. Lo numero por frases para poder citarlo.
-
-> (1) En la casa de la señora Ulloa estaba prohibido abrir la puerta del patio después de las seis. (2) Elvira lo sabía desde el primer día, cuando le enseñaron las ollas, el horario y el cerrojo. (3) Durante once meses lavó, sirvió y echó el cerrojo a las seis menos cinco. (4) La señora le preguntaba cada noche si la puerta estaba cerrada, y cada noche Elvira decía que sí sin levantar la vista. (5) Un martes de agosto vio desde la cocina una luz en el patio, pequeña, a la altura de un niño. (6) Miró el reloj: las siete y veinte. (7) Abrió. (8) En el patio no había nadie, solo la ropa de la señora, blanca, inflándose y desinflándose en la oscuridad como si respirara. (9) Descolgó una sábana, la dobló, descolgó otra. (10) Cuando la señora preguntó si la puerta estaba cerrada, Elvira levantó la vista y dijo que sí. (11) La puerta estaba abierta.
-
-Vas a producir `analisis-formal.md`: un análisis formal de un cuento breve con los procedimientos identificados y su efecto en quien lee.
+Vas a producir `informe-segmento.md`: un informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas. Todas las cifras del ejemplo son inventadas para practicar el método y no describen ningún país real.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Explicar la diferencia entre historia y trama y usarla para describir el orden y las omisiones de un relato.
-2. Identificar procedimientos formales, como el extrañamiento, la repetición, el paralelismo y el retardo, y argumentar su efecto.
-3. Segmentar un cuento en funciones de la acción y reconocer el alcance y los límites del modelo de Propp.
-4. Representar oposiciones y papeles que organizan un relato sin forzarlo.
-5. Distinguir la propuesta formalista de la estructuralista.
-6. Señalar qué preguntas quedan fuera de un análisis formal.
+1. Delimitar un mercado con género, público, idioma, formato, canal y territorio.
+2. Distinguir mercado total, mercado atendible y porción que razonablemente puedes obtener.
+3. Estimar el tamaño por dos caminos y explicar por qué discrepan.
+4. Construir un cuadro de competidores con criterios comparables.
+5. Describir los canales por los que se compra y cómo condicionan precio y visibilidad.
+6. Separar una tendencia sostenida de un pico o una moda, y declarar el grado de confianza.
 
 ## Por qué importa
 
-Cuando un jurado, un editor o un profesor tiene que justificar por qué un texto funciona, la biografía y el tema sirven de poco. Muchos cuentos sobre la desobediencia de una empleada doméstica podrían ser planos. Lo que distingue a este está en cómo dispone la información: la prohibición se enuncia primero y no se explica; la desobediencia se narra con una sola palabra; la mentira final se presenta antes de que se confirme que es mentira.
+Toda decisión de publicar es, lo digas o no, una apuesta sobre un mercado. Si no lo delimitas, la apuesta se hace sobre una imagen borrosa: «a la gente le gusta», «no hay nada parecido», «hay demasiada oferta». Esas frases no permiten calcular una tirada ni fijar un precio.
 
-El formalismo y el estructuralismo ofrecieron un vocabulario para hablar de esto. Sus categorías pasaron a la enseñanza, a la narratología, al guion y a la edición, a menudo sin que quien las usa conozca su origen. Saber de dónde vienen ayuda a usarlas con precisión y a no tomarlas por leyes.
+La delimitación también protege de dos errores opuestos. El primero es creer que un mercado grande garantiza ventas; una categoría enorme puede estar dominada por pocos títulos y canales a los que no llegas. El segundo es descartar un nicho porque es pequeño, cuando un nicho bien atendido puede sostener un libro con tirada corta y buen margen.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Extrañamiento | Presentar lo habitual de modo que se perciba de nuevo | Explica la fuerza de una descripción |
-| Historia y trama | Orden de los hechos frente a orden del relato | Muestra qué se retrasa u omite |
-| Funciones | Acciones definidas por su papel en la intriga | Permite comparar relatos distintos |
-| Actantes | Papeles que ocupan personajes, cosas o ideas | Aclara quién busca qué |
-| Oposiciones | Pares que organizan el sentido | Hacen visible la arquitectura |
-| Límites | Lo que el análisis deja fuera | Evita una descripción mecánica |
+| Delimitación | Se fijan fronteras explícitas | Sin ellas el tamaño no se puede estimar |
+| Tamaño | Cifra con supuestos y rango | Orienta tirada y presupuesto |
+| Atendible | Se recorta por canal y formato | Evita contar lectores inalcanzables |
+| Competidores | Se comparan rasgos concretos | Muestra huecos y saturación |
+| Canales | Cada vía tiene reglas y márgenes | El canal decide visibilidad y precio |
+| Tendencias | Se observan series, no anécdotas | Evita perseguir modas ya vencidas |
 
 ## La idea, paso a paso
 
-### El problema que quisieron resolver
+### Qué es un mercado para un libro
 
-A comienzos del siglo XX, un grupo de jóvenes investigadores en Moscú y San Petersburgo reaccionó contra un estudio literario que hablaba de la sociedad, la psicología y la vida de los escritores, y muy poco de lo que hacía que un poema fuera un poema. Sus nombres más conocidos son Víktor Shklovski, Boris Eichenbaum, Yuri Tyniánov y Roman Jakobson. Sus adversarios les llamaron formalistas, y el nombre quedó.
+Un **mercado** es el conjunto de personas u organizaciones que podrían comprar algo, junto con las vías por las que lo hacen y la oferta entre la que eligen. No es un número guardado en alguna parte: es una construcción que tú defines para responder una pregunta. Si cambias la frontera, cambia el tamaño.
 
-Su pregunta era qué convierte un material verbal en obra literaria. Jakobson lo formuló con el término **literariedad**: el objeto de estudio no es la literatura en bloque, sino aquello que hace literaria a una obra. La respuesta apuntó a los **procedimientos**: las operaciones mediante las cuales el material (palabras, sucesos, motivos) se organiza y se vuelve perceptible.
+Por eso el primer paso no es buscar datos sino **delimitar**. Cuatro fronteras mínimas. El **género o categoría**: divulgación científica, poesía, novela juvenil. El **público**: adultos curiosos, estudiantes de enseñanza media, especialistas. El **formato**: papel, EPUB, audio. El **territorio e idioma**: en español, en un país determinado o en varios. A estas suele sumarse el **canal**, que examinarás aparte.
 
-Fíjate en el cambio. Antes se preguntaba qué expresa la obra. Ahora se pregunta qué hace y cómo. Con el cuento de Elvira, no empiezas por «trata sobre la sumisión», sino por «presenta una prohibición sin motivo y organiza todo alrededor de su cumplimiento y su ruptura».
+Mira la diferencia. «El mercado de divulgación» es una frontera tan ancha que incluye astronomía, cocina científica, autoayuda con lenguaje de neurociencia y manuales escolares. «Divulgación de ciencias naturales para adultos, en español, en papel, vendida en librerías y ferias de tal territorio» es un mercado que puedes empezar a medir y a comparar.
 
-### Extrañamiento
+La frontera no se elige para que salga grande. Se elige para que describa a quienes realmente podrían considerar tu libro como alternativa. Una pregunta útil: si tu libro no existiera, ¿qué compraría esta persona en su lugar? Lo que responda marca el borde.
 
-El concepto más difundido es el **extrañamiento**, en ruso *ostranenie*, que Shklovski expuso en el ensayo conocido como «El arte como artificio» o «como procedimiento». La idea: con la costumbre, dejamos de percibir las cosas; las reconocemos sin verlas. El arte dificulta y demora la percepción para que volvamos a ver.
+### Categorías comerciales y categorías de lectura
 
-En la frase (8), la ropa tendida, algo completamente doméstico y que Elvira habrá visto cientos de veces, aparece «inflándose y desinflándose en la oscuridad como si respirara». La comparación convierte la colada en un cuerpo. Además es la ropa de la señora, lo que hace que la autoridad de la casa esté presente como algo que respira y que Elvira luego dobla.
+Las categorías que usan tiendas y catálogos son convenciones para ordenar. Los lectores no siempre las respetan: alguien compra un libro sobre fauna marina como regalo, como apoyo para clase o como lectura de viaje. Cuando delimites, combina la categoría comercial, que te permite buscar datos, con el uso que le dará el comprador, que te permite entender la decisión.
 
-El efecto se puede argumentar con una prueba de sustitución. Reescribe: «En el patio no había nadie, solo la ropa de la señora, tendida». La información de la acción se conserva y la lectura pierde la presencia inquietante. Si al quitar un procedimiento no cambia nada, probablemente no era un procedimiento importante.
+Las clasificaciones temáticas normalizadas, como las que se emplean en los metadatos del libro, ayudan a buscar títulos comparables con criterio. Tienen versiones que se actualizan, de modo que conviene anotar cuál usaste. Una ficha sin versión no se puede repetir al año siguiente.
 
-Un límite: el extrañamiento no es sinónimo de rareza. Un texto lleno de palabras insólitas puede no hacer ver nada. Y lo que extraña en una época puede volverse automático en otra: una metáfora nueva se convierte con el uso en frase hecha. Por eso Tyniánov insistió en que los procedimientos cambian de función en la historia literaria, una corrección que a menudo se olvida cuando se presenta el formalismo como ajeno a la historia.
+### Mercado total, atendible y obtenible
 
-### Historia y trama
+Es útil distinguir tres tamaños, de mayor a menor. El **mercado total** es toda la demanda de la categoría delimitada. El **mercado atendible** es la parte que tu oferta puede alcanzar con sus formatos, canales, idioma y condiciones. La **porción obtenible** es lo que puedes ganar en un plazo, con tus recursos y frente a la competencia. Los nombres en inglés que circulan son TAM, SAM y SOM.
 
-Los formalistas rusos distinguieron la **fábula** de la **sjuzhet**, que en español suelen traducirse como historia y trama, aunque las traducciones varían y conviene comprobar qué entiende cada autor. La **historia** es el conjunto de acontecimientos en su orden causal y temporal, tal como podemos reconstruirlos. La **trama** es su disposición en el texto: qué se cuenta primero, qué se demora, qué se calla, cuánto espacio recibe cada cosa.
+La confusión habitual es presentar el total como si fuera tu objetivo. «El mercado es de cientos de miles de ejemplares; con que consigamos un 1 %...» es un razonamiento que suena modesto y no lo es: nada te dice que puedas acceder a ese 1 %. El camino para estimar tu porción empieza en lo que puedes tocar: librerías donde llegas, ferias donde estás, lectores que tienes en el boletín.
 
-En el cuento de Elvira, el orden es casi cronológico, y precisamente por eso las desviaciones pesan. La frase (1) anuncia una prohibición en presente narrativo general antes de que Elvira aparezca. La (2) retrocede al primer día. Las (3) y (4) comprimen once meses. Las (5) a (9) dilatan una sola noche. La (10) narra la respuesta y la (11) confirma lo que el lector ya sabía.
+![Tres capas anidadas: mercado total de la categoría, mercado que puedes atender y porción que razonablemente puedes obtener](../../../assets/diagramas/clases/43-03-1.svg)
 
-Observa la desproporción: once meses ocupan dos frases; unos minutos, cinco. Esa relación entre tiempo de la historia y espacio del relato dirige la atención. La clase Narratología la trata con categorías más finas.
+La figura muestra tres capas anidadas; lo que importa es que cada una está contenida en la anterior y se justifica por un recorte explícito. Sostiene la conclusión de que la cifra para decidir la tirada es la interior, no la exterior. Deja de valer si el recorte se hace con porcentajes elegidos al gusto: cada paso de una capa a otra necesita un supuesto escrito y discutible.
 
-También observa lo omitido. Nunca se explica por qué está prohibido abrir. No sabemos qué fue la luz. No sabemos si hubo un niño en la casa. Una historia reconstruida honestamente deja esas casillas vacías. Rellenarlas con «la señora perdió un hijo» es inventar. El vacío es parte de la construcción: la trama administra la ignorancia.
+### Estimar desde arriba
 
-### Motivación, retardo, repetición y paralelismo
+El método **desde arriba** parte de una cifra global de una fuente y la recorta con porcentajes. Supón, con datos inventados, que un informe sectorial estima en 40.000 los ejemplares vendidos en un año en la categoría «divulgación de ciencias naturales» del territorio. Luego estimas que los temas marinos son el 5 %, es decir 2.000 ejemplares. Si tus canales cubren el 60 % de las ventas de la categoría, el atendible sería 1.200. Si, por recursos y competencia, apuntas a una porción del 15 %, el resultado es 180 ejemplares en un año.
 
-Los formalistas llamaron **motivación** a la justificación interna que hace parecer natural un procedimiento. Que Elvira vea la luz desde la cocina motiva que la información llegue a través de ella. Que la señora pregunte cada noche motiva que la última pregunta cargue todo el peso.
+Escrito así, cada número se puede discutir. ¿De dónde sale el 5 %? Si la respuesta es «de la nada», entonces 180 también sale de la nada, por muy exacto que parezca. El método desde arriba es útil para situar el orden de magnitud y es frágil cuando los porcentajes son inventados. Márcalos como supuestos y, cuando puedas, reemplázalos por datos.
 
-El **retardo** es la demora de algo esperado. La frase (6), «Miró el reloj: las siete y veinte», no aporta acción: detiene al lector entre la visión y la apertura, y le recuerda la regla. Si la suprimes, «Abrió» llega sin que se haya medido la transgresión.
+Atención a la cifra inicial. Un informe puede hablar de facturación y no de ejemplares, de ventas en un panel y no en el total, o de un año distinto. Antes de recortar, confirma qué mide, como viste en la clase sobre fuentes.
 
-La **repetición** crea un patrón que hace significativa la variación. «Cada noche» establece la fórmula: pregunta, «sí», mirada baja. En (10), la pregunta se repite, el «sí» se repite, y la mirada cambia. Toda la transformación del personaje cabe en la única pieza que no se repite. Este es el mecanismo central del cuento, y es el que Ignacio puede mostrar al jurado sin recurrir a ningún adjetivo.
+### Estimar desde abajo
 
-El **paralelismo** coloca en relación dos elementos semejantes para que se comparen. Las sábanas que se inflan «como si respirara» y el niño que la luz sugiere son dos presencias que no están. La puerta, en (1) y en (11), abre y cierra el relato con signo invertido: prohibida al principio, abierta al final.
+El método **desde abajo** suma unidades concretas. Enumera los puntos de venta y ocasiones donde podrías vender y, para cada uno, una cantidad razonable basada en experiencia propia o en comparables.
 
-### La forma del verso y la función poética
+Para el libro marino de Faro de Tinta, con supuestos inventados: 40 librerías atendidas, a razón de 4 ejemplares al año cada una, 160; 6 ferias con 15 ejemplares cada una, 90; ventas por la web y el boletín, 50. Total: 300 ejemplares.
 
-El análisis formal nació en buena parte mirando poemas, y conviene que lo pruebes también ahí. En un poema los procedimientos están a la vista: el corte del verso, el acento, la repetición de sonidos, el orden alterado de las palabras. Tyniánov y otros insistieron en que el verso no es prosa con adornos: la disposición en líneas cambia el peso de cada palabra.
+La fuerza del método está en que cada sumando se puede revisar con datos propios: ¿cuántos ejemplares de un título parecido vendió una librería media el año pasado? Su debilidad es que suele sumar optimismos: se supone que todas las librerías aceptarán el libro, que ninguna devolverá y que las ferias serán buenas. Aplica un descuento explícito por rechazo y devolución, y muéstralo.
 
-Toma tres líneas propias: «Cerré la puerta / con cuidado / de que me oyeras». En prosa, «cerré la puerta con cuidado de que me oyeras» suena casi a error, porque se espera «con cuidado de que no me oyeras». El corte del segundo verso permite que el lector complete «con cuidado» en el sentido habitual, y el tercero lo desmiente. El retardo de una sola línea produce la sorpresa: el hablante quería ser oído. Has analizado un procedimiento, su posición y su efecto, sin decir nada sobre quién escribió.
+![Dos métodos de estimación del tamaño: partir de una cifra global y recortar, o sumar puntos de venta y compras esperadas](../../../assets/diagramas/clases/43-03-2.svg)
 
-Décadas más tarde, Jakobson describió seis funciones del lenguaje y llamó **función poética** a la que orienta la atención hacia el propio mensaje, hacia cómo está dicho. No es exclusiva de la poesía: un lema publicitario o un refrán la usan. Lo literario no estaría en tenerla, sino en que domine. La propuesta es discutida, porque hay obras muy valoradas cuya prosa no llama la atención sobre sí misma, pero ofrece una pregunta útil: ¿cuánto pide este texto que mires sus palabras y cuánto que mires a través de ellas?
+La comparación contrapone dos caminos que responden a la misma pregunta con insumos distintos. La conclusión que sostiene es que conviene hacer ambos, porque cuando coinciden en orden de magnitud la estimación gana apoyo y cuando discrepan te indican qué supuesto revisar. Deja de valer si ambos usan el mismo dato de origen: entonces coinciden por construcción y no se validan.
 
-### La dominante
+### Qué hacer con la discrepancia
 
-Otro concepto formalista que ahorra mucho trabajo es la **dominante**: el componente que organiza y subordina a los demás en una obra. En un relato policial clásico, la dosificación de la información manda sobre el retrato de los personajes. En un poema muy rimado, el patrón sonoro puede obligar a la sintaxis a doblarse. En el cuento de Elvira, una candidata a dominante es la fórmula de pregunta y respuesta: la rutina, la luz y el patio se ordenan para que la última repetición pese.
+En el ejemplo, desde arriba salen 180 y desde abajo 300. No las promedies. Busca la causa. Puede ser que el 15 % de porción sea demasiado prudente, que las 40 librerías sean demasiadas, que las ferias vendan libros que el informe sectorial no cuenta o que el 5 % de temas marinos esté subestimado. Cada hipótesis se puede comprobar: pidiendo a cinco librerías cuánto venden de libros marinos, revisando el detalle de tus ferias o preguntando qué cubre el informe.
 
-Identificar la dominante evita el informe plano que enumera diez recursos como si todos valieran lo mismo. También da un criterio de revisión a quien escribe: un pasaje brillante que trabaja contra la dominante puede estorbar. Es una hipótesis, no una medida: dos lectores pueden proponer dominantes distintas, y la manera de decidir es ver cuál explica mejor las demás elecciones.
+La salida más honesta es un **rango** con escenarios: bajo 180, medio 240, alto 300, y la condición que distingue cada uno. Un rango no es indecisión: es la forma de decir cuánto sabes. En el caso del libro marino, el rango justifica una tirada corta con reposición antes que una grande.
 
-### De los procedimientos a las funciones
+### Mapa de competidores
 
-En 1928, Vladímir Propp publicó *Morfología del cuento*, un estudio sobre un conjunto de cuentos maravillosos rusos. No pertenecía al núcleo del círculo formalista, pero su trabajo se relaciona estrechamente con él. Propp observó que, bajo personajes y detalles muy variables, se repetían **funciones**: acciones definidas por su importancia para el desarrollo de la intriga. Describió treinta y una, que no aparecen todas en cada cuento pero que, según sostuvo, tienden a seguir un orden. También agrupó a los personajes en un número reducido de esferas de acción, como el héroe, el agresor, el donante o el auxiliar.
+Un **competidor** es cualquier oferta que el comprador podría elegir en lugar de la tuya. Para analizarlos, construye una tabla con criterios comparables: título, editorial, año, público, extensión, formato, precio, rasgo diferencial, canales donde se ve. Selecciona entre cinco y diez comparables; más no aportan si no los analizas.
 
-Entre las primeras funciones están el alejamiento, la prohibición y la transgresión. El cuento de Elvira tiene una prohibición (1) y una transgresión (7), y eso permite ver algo: aquí el relato no sigue hacia un agresor, una búsqueda y un combate. La transgresión lleva a un patio vacío y a una tarea doméstica.
+Observa lo que sí puedes observar: qué está disponible hoy, a qué precio se ofrece, cómo se describe, qué dicen las reseñas sobre carencias. No puedes observar, salvo que tengas la fuente, cuánto venden. Un puesto en un ranking de tienda depende de la categoría, del momento y de reglas no publicadas, así que no lo conviertas en unidades vendidas.
 
-Ese desvío es significativo precisamente porque el patrón existe en la memoria del lector. Pero cuidado. El modelo de Propp se obtuvo de un corpus particular, con un género particular. Aplicarlo a un cuento moderno como si fuera una plantilla que debe cumplirse es un error. Sirve como contraste, no como norma. Y no permite afirmar que todos los relatos del mundo compartan esas treinta y una funciones: Propp no lo demostró ni lo pretendió para toda narrativa.
+Una decisión importante es separar **comparables** de **referentes aspiracionales**. El libro más famoso de la categoría puede servirte para aprender, pero no para estimar tus ventas si detrás tiene un autor mediático o una campaña fuera de tu alcance.
 
-### El salto estructuralista
+![Cuatro cuadrantes que cruzan cercanía temática alta o baja con canal compartido o distinto para clasificar competidores](../../../assets/diagramas/clases/43-03-3.svg)
 
-El **estructuralismo** tomó de la lingüística asociada a Ferdinand de Saussure una idea poderosa: los elementos de un sistema no significan por sí solos, sino por sus diferencias y relaciones con los otros. «Seis» no significa nada en el cuento hasta que se opone a antes y después; el «sí» de la (10) significa por contraste con los «sí» anteriores.
+El cuadro cruza cercanía temática y canal. Lo que se ve es que dos libros sobre el mismo tema pueden no competir si no llegan a las mismas mesas, y que un libro de otro tema sí te disputa espacio si ocupa la misma. Sostiene la idea de que competir es competir por atención, espacio y dinero. Deja de valer si las categorías se vuelven rígidas: en una tienda en línea el «canal» es un algoritmo que mezcla temas, y la frontera es más porosa.
 
-El antropólogo Claude Lévi-Strauss aplicó esta manera de pensar al estudio de los mitos, buscando oposiciones que los organizan. En Francia, durante los años sesenta, autores como Roland Barthes, A. J. Greimas, Tzvetan Todorov y Gérard Genette desarrollaron análisis estructurales del relato.
+### Canales: por dónde llega el comprador
 
-La diferencia con el formalismo es de acento. El formalista pregunta qué procedimientos hacen perceptible esta obra. El estructuralista pregunta qué sistema de relaciones permite que esta obra y muchas otras tengan sentido. El primero tiende a destacar lo que rompe el automatismo; el segundo, lo que se repite de un texto a otro.
+Cada canal tiene sus propias reglas. La **librería** recomienda, expone en mesa y devuelve. La **distribuidora** concentra la logística a cambio de un descuento. La **feria** permite hablar con el lector y vender a precio pleno, con costos de puesto y tiempo. La **venta directa** por la web deja mayor margen y exige generar el tráfico. Las **tiendas en línea** y las plataformas tienen comisiones y algoritmos que condicionan la visibilidad. Las **compras institucionales**, de bibliotecas o programas de lectura, tienen plazos y requisitos propios.
 
-![Comparación en dos columnas entre el formalismo, que atiende a procedimientos y efecto, y el estructuralismo, que atiende a relaciones y sistema](../../../assets/diagramas/clases/43-03-1.svg)
+Al analizar un mercado, pregunta por canal: ¿cuánto pesa en la categoría?, ¿qué descuento o comisión exige?, ¿qué condiciones de devolución tiene?, ¿qué necesitas para entrar? Un mercado atendible depende más de la respuesta a la última pregunta que del tamaño total.
 
-La comparación resume dos preguntas. La conclusión que sostiene es que puedes hacer las dos sobre el mismo cuento y obtener cosas distintas: la ropa que respira es respuesta a la primera; el par prohibido y permitido, a la segunda. Deja de valer si se toma como una frontera histórica limpia: hubo continuidad entre ambos movimientos, en parte a través del Círculo de Praga y de la trayectoria del propio Jakobson, y ninguno de los dos fue homogéneo.
+### Tendencias, modas y estacionalidad
 
-### Oposiciones
+Una **tendencia** es un cambio sostenido en una dirección durante varios periodos. Una **moda** sube deprisa y baja también. La **estacionalidad** es un patrón que se repite cada año. Confundirlas cuesta dinero: quien publica para una moda suele llegar cuando la curva ya cae, porque un libro tarda meses en producirse.
 
-Una herramienta estructural sencilla y muy útil es buscar **oposiciones binarias**: pares que se definen mutuamente y organizan el sentido. En el cuento aparecen, entre otras: dentro y fuera (cocina y patio), antes y después de las seis, señora y empleada, mirada baja y mirada alzada, cerrado y abierto, verdad y mentira.
+Para sospechar de una tendencia, mira al menos tres o cuatro periodos comparables y pregúntate si el cambio aparece en más de una fuente. Para identificar estacionalidad, compara el mismo mes entre años. Un anuncio, una serie de televisión o una efeméride pueden explicar un salto sin que haya interés duradero.
 
-El análisis no termina al listar pares. Lo interesante es cómo se alinean y dónde se cruzan. Al principio, obedecer va con mirada baja, verdad («sí, está cerrada») y puerta cerrada. Al final, mirada alzada va con mentira y puerta abierta. La paradoja que ordena el cuento es que Elvira mira de frente cuando miente y no lo hacía cuando decía la verdad. Esa frase, obtenida solo de relaciones internas, es un hallazgo que Ignacio puede llevar al jurado.
+No necesitas pronosticar el futuro para tomar una decisión sensata. Basta con preguntar: si la moda termina en seis meses, ¿el libro sigue teniendo lectores? Un libro sobre fauna de un litoral puede ser de fondo; uno sobre una noticia reciente probablemente no.
 
-Advertencia: casi cualquier texto se puede descomponer en pares si uno se empeña. Un par cuenta cuando organiza algo verificable, cuando los términos aparecen o se sugieren en el texto y cuando mover uno cambia el resto. «Naturaleza y cultura» se puede colgar de cualquier cosa; «mirada baja y mirada alzada» está en las frases (4) y (10).
+### Huecos y saturación
 
-### El modelo actancial
+Un **hueco** es una necesidad de un público que la oferta actual no atiende bien. Una **saturación** es una oferta abundante y parecida que compite por los mismos compradores. Ni el hueco garantiza demanda ni la saturación la niega: una categoría llena puede tener compradores fieles, y un hueco puede existir porque a nadie le interesa.
 
-Greimas propuso describir los relatos con un número reducido de **actantes**, papeles abstractos que pueden ser ocupados por personas, objetos o ideas: sujeto y objeto, destinador y destinatario, ayudante y oponente. La idea es que un mismo personaje puede ocupar varios papeles y un papel puede estar ocupado por algo que no es un personaje.
+Para distinguir un hueco real, busca evidencias de demanda, no solo de ausencia: preguntas repetidas de lectores, libreros que piden el tema, búsquedas en tu propia web, asistencia a charlas. Si la única prueba es «no encontré nada parecido», considéralo una hipótesis.
 
-En el cuento, Elvira es sujeto. ¿Cuál es su objeto? Aquí el modelo obliga a tomar una decisión. Si el objeto es averiguar qué es la luz, el cuento fracasa como búsqueda, porque no encuentra nada. Si el objeto es algo como ser dueña de una respuesta, la señora es oponente, la prohibición es el obstáculo y la luz es el destinador que la pone en marcha. La segunda asignación explica mejor el final. Observa que el modelo no ha decidido por ti: ha hecho visible que estabas interpretando.
+### Compradores, usuarios y quienes deciden
 
-### Niveles de descripción
+En muchos libros quien paga no es quien lee. Un libro infantil lo compra un adulto y lo usa una niña; un manual escolar lo elige un docente y lo paga una familia; una guía para un parque puede comprarla una municipalidad que la regala. Cuando delimites un mercado, pregunta por separado quién **decide**, quién **paga** y quién **usa**.
 
-![Capas que van de las frases concretas a las funciones de la acción, las relaciones entre actantes y las oposiciones de fondo](../../../assets/diagramas/clases/43-03-3.svg)
+Esta distinción cambia canales y argumentos. Si la compra la decide un docente, la librería de barrio puede pesar poco y el contacto con establecimientos mucho. Si la decide una institución, hay plazos de presupuesto y requisitos administrativos que definen cuándo puede ocurrir la venta. Un análisis que solo describe al lector ideal deja fuera a quien firma la orden.
 
-Las capas ordenan la abstracción: debajo de las frases hay funciones, debajo de las funciones hay papeles y debajo de los papeles, oposiciones. La figura sostiene que conviene declarar en qué nivel hablas, porque mezclar «la señora» (personaje), «el oponente» (actante) y «el orden» (término de una oposición) en la misma frase confunde. Deja de valer si se entiende que los niveles profundos son más verdaderos. Son más generales, y cuanto más general es la descripción, menos distingue este cuento de otros.
+En el libro marino de Faro de Tinta conviven al menos tres compradores: el adulto que lo quiere para sí, la persona que busca un regalo de viaje y la escuela o biblioteca que lo adquiere para su colección. Cada uno responde a señales distintas. El regalo depende del momento del año y de la presentación física; la biblioteca, del catálogo, de la descripción y del precio por unidad en compras múltiples. No sumes a los tres como si fueran uno.
 
-Ese es el coste central del método estructural. «Un sujeto transgrede una prohibición y se transforma» describe nuestro cuento y miles más. La sábana que respira desaparece en el ascenso. Por eso un buen análisis baja otra vez: usa la estructura para ver la arquitectura y vuelve a las frases para explicar qué hace singular a esta.
+### Entrevistas breves como evidencia de demanda
 
-### Qué deja fuera y por qué se criticó
+Cuando los datos públicos no existen, una pequeña investigación propia aporta mucho si se hace con cuidado. Conversa con cinco libreros y diez lectores potenciales. No preguntes «¿te gustaría un libro sobre el mar?», porque casi todos dirán que sí por cortesía. Pregunta por conductas pasadas: «¿Cuál fue el último libro de naturaleza que compraste o vendiste?», «¿Alguien te ha pedido algo de este tema?», «¿Qué hiciste cuando no lo tenías?».
 
-El análisis formal y estructural recibió objeciones desde varios lados, y conviene conocerlas sin caricaturizarlas.
+Las conductas declaradas sobre el pasado son mejores que las intenciones sobre el futuro, aunque ninguna es perfecta. Anota lo que te dicen con sus palabras y guarda la diferencia entre lo que ocurrió y lo que la persona opina que pasaría. Cinco conversaciones no miden porcentajes: sirven para descubrir motivos, obstáculos y palabras que la gente usa, algo que luego puedes convertir en una pregunta medible.
 
-Se objetó que dejaba fuera la historia y la sociedad: que Elvira sea empleada doméstica no es un detalle intercambiable por «sujeto subordinado». Se objetó que la búsqueda de estructuras generales aplanaba las diferencias. Desde el propio entorno, pensadores como Mijaíl Bajtín y su círculo criticaron un formalismo que aislaba el texto del diálogo social del que está hecho el lenguaje. Más tarde, el postestructuralismo discutió que las estructuras fueran estables o completas. Y la atención a la recepción señaló que los procedimientos solo actúan en un lector con ciertas expectativas.
+### Señales indirectas y sus trampas
 
-En la Unión Soviética, además, el formalismo fue atacado por razones políticas y el movimiento se disolvió hacia finales de los años veinte. Es un recordatorio de que las teorías tienen historia y circunstancias, algo que su propio método tendía a poner entre paréntesis.
+Hay señales que no miden ventas y, aun así, orientan. El número de actividades sobre un tema en bibliotecas y centros culturales, la frecuencia con que aparece en programas escolares, las búsquedas en tu propia web, las consultas en ferias y las listas de espera. Cada una tiene un sesgo: las búsquedas en tu web provienen de quienes ya te conocen; la asistencia a una charla gratuita no implica disposición a pagar; un tema presente en un programa escolar puede resolverse con material que ya existe.
 
-Ninguna objeción anula la utilidad de describir bien. Indican que la descripción formal es una etapa poderosa y que, para responder qué significa socialmente que Elvira diga «sí», hacen falta otras preguntas.
+Úsalas como un conjunto. Si tres señales independientes suben a la vez, hay más motivo para creer en una demanda que si solo una lo hace. Y escribe para cada una qué la haría engañosa. Ese ejercicio, breve, evita que la suma de señales débiles se convierta en una certeza que nadie comprobó.
 
-### Usar el análisis formal para revisar un manuscrito
+### Actualizar el análisis
 
-Estas herramientas sirven antes de que la obra esté publicada. Supón que una autora ficticia, Araya, entrega un relato de diez páginas y dice que el final no golpea. Una nota como «falta tensión» no le da nada que hacer. El análisis formal sí.
+Un análisis de mercado caduca. Cambian los precios, entran y salen competidores, se abre o cierra un canal. Guarda la fecha de cada dato y define cuándo vas a revisar el informe: antes de decidir la tirada, al recibir las devoluciones del primer semestre o al cumplir un año. Si vuelves a él sin fechas, no sabrás qué sigue siendo cierto.
 
-Primero se compara historia y trama. Resulta que las cuatro primeras páginas cuentan en orden y con detalle la infancia del protagonista, y que el suceso que pone en marcha la acción aparece en la quinta. La desproporción entre espacio y relevancia queda a la vista sin juzgar la calidad de la prosa.
+Actualizar no es rehacer todo. Basta con revisar las fronteras, comprobar los comparables y confrontar la estimación previa con lo que ocurrió. Comparar lo estimado con lo real es la mejor escuela de estimación que existe, y casi nadie la hace. Anota la diferencia y la causa probable, sin ocultar los errores.
 
-Después se buscan las repeticiones. Hay un objeto, un reloj parado, que aparece seis veces sin variación. Una repetición sin cambio enseña al lector a dejar de mirar. Si el final quiere apoyarse en el reloj, necesita que en alguna de esas apariciones ocurra algo distinto, o que haya menos.
+### Territorio, idioma y circulación
 
-Por último, las oposiciones. El relato opone ciudad y pueblo con claridad, pero el desenlace depende de la relación entre dos hermanos, que el texto apenas ha contrastado. El par que debe cargar el final no está construido.
+«En español» no define un mercado único. Los países hispanohablantes difieren en poder adquisitivo, impuestos, hábitos de compra, redes de librerías y costos de envío. Un libro impreso en un país puede resultar muy caro en otro al sumar transporte y aduana, mientras un archivo digital cruza fronteras con menos fricción, aunque sujeto a las condiciones de cada tienda y a los derechos territoriales del contrato.
 
-El informe puede decir las tres cosas con localización y dejar la solución a la autora. Ese es el límite ético y práctico: el análisis muestra cómo funciona lo que hay y qué efecto parece producir. No dicta qué debe escribir. Y una estructura que se aparta de la habitual puede ser deliberada, de modo que la primera pregunta a la autora es qué buscaba.
+Por eso, si tu análisis habla de «el mercado en español», descompónlo. Pregunta en qué países podrás vender físicamente, en cuáles solo digitalmente y en cuáles ni eso. Revisa también qué derechos tienes: publicar en un territorio para el que no tienes licencia no es una oportunidad de mercado, es un problema legal que depende de la ley aplicable y del contrato. Y ajusta los comparables: un título exitoso en otro país puede no haber circulado en el tuyo, o haberlo hecho con otro precio y otra edición.
+
+El vocabulario también importa. La fauna de un litoral tiene nombres locales distintos según la región, y un libro que usa solo los de un país puede resultar ajeno en otro. No es una cuestión estadística, pero condiciona a quién llega.
+
+### Límites de cualquier estimación
+
+El mercado del libro es pequeño en muchas categorías y los datos públicos son escasos. Las cifras cambian de definición y no siempre distinguen canales. Una estimación honesta declara supuestos, rango, fecha y grado de confianza: **alto** cuando hay datos propios y externos que coinciden, **medio** con una fuente sólida y supuestos razonables, **bajo** cuando casi todo es supuesto. Poner «confianza baja» no desacredita el informe; lo hace útil.
+
+### El precio y la franja de la oferta
+
+Delimitar un mercado incluye saber a qué precios se mueve la oferta. Recoge los precios de tus comparables con la fecha de consulta y ordénalos. No te quedes con el promedio: mira la **franja**, el rango donde se concentra la mayoría, y los extremos que la distorsionan. Un atlas de gran formato con precio muy alto no debe mover tu referencia si compite en otra mesa. Anota también si el precio incluye impuestos y si es de tapa o de tienda con rebaja, porque mezclar precios de lista con ofertas temporales crea una franja falsa. Más adelante, la clase de elasticidad volverá sobre lo que ocurre cuando mueves el tuyo.
 
 ## Ejemplo guiado
 
-### Caso 1: el análisis de Ignacio
+### Caso: el segmento de fauna marina
 
-![Secuencia de seis pasos para un análisis formal: segmentar, separar historia y trama, buscar procedimientos, trazar oposiciones, explicar efectos y probar límites](../../../assets/diagramas/clases/43-03-2.svg)
+Ficticio de principio a fin.
 
-El flujo muestra el orden que siguió Ignacio. Sirve para no saltar de la primera impresión al tema. No vale como secuencia cerrada: al trazar oposiciones es frecuente descubrir un procedimiento que se había pasado por alto y volver atrás.
+**Paso 1: delimitar.** Lucía escribe: «Divulgación de fauna y ecosistemas marinos del litoral, para adultos curiosos y familias, en español, en papel, vendida en librerías, ferias y web propia del territorio, en el periodo de un año».
 
-**Segmentar.** Unidades: regla (1), aprendizaje (2), rutina (3-4), señal (5-6), transgresión (7), patio (8-9), interrogatorio (10), confirmación (11).
+**Paso 2: buscar datos.** Anota el registro de ISBN como contexto de oferta, no de ventas, y sus propios indicadores de dos libros marinos anteriores. No encuentra una cifra de unidades vendidas para el subtema y lo declara.
 
-**Historia frente a trama.** Historia: Elvira llega, aprende la regla, la cumple once meses, ve una luz, abre, descuelga ropa, miente, la puerta queda abierta. Trama: antepone la regla a la persona, comprime la rutina, dilata la noche, reserva la confirmación para una frase final.
+**Paso 3: estimar.** Desde arriba, con el informe inventado, 180 ejemplares. Desde abajo, 300. Escribe los supuestos de ambos.
 
-**Procedimientos.** Repetición con variante en la mirada; retardo con el reloj; extrañamiento de la ropa; frase de una sola palabra; inversión de la puerta entre principio y fin.
+**Paso 4: competidores.** Arma una tabla con seis títulos comparables:
 
-**Oposiciones.** La paradoja de la mirada y la verdad.
+| Comparable (inventado) | Público | Precio | Rasgo | Canal visible |
+| --- | --- | --- | --- | --- |
+| Guía de la orilla | Familias | 16 | Láminas | Librerías y ferias |
+| Bajo la marea | Adultos | 22 | Ensayo narrativo | Librerías |
+| Aves del roquerío | Aficionados | 18 | Fichas | Web de la editorial |
+| Atlas de algas | Especialistas | 35 | Técnico | Universidades |
+| El mar para niños curiosos | Niños | 14 | Ilustrado | Tiendas en línea |
+| Faros y ballenas | Adultos | 20 | Crónica | Librerías y ferias |
 
-**Efecto y prueba.** Ignacio suprime mentalmente la frase (11). El cuento sigue siendo comprensible, porque el lector sabe que Elvira abrió. ¿Para qué está? Su primera respuesta es que sobra. Su segunda respuesta, después de releer, es que la (11) deja la puerta abierta también en el presente de la respuesta: confirma que no la cerró tras entrar, lo que convierte la mentira en algo deliberado y no en un olvido anterior.
+**Paso 5: conclusiones.** El antes: «No hay nada así; el mercado es enorme». El después:
 
-Borrador para el jurado, antes:
+> «Segmento atendible estimado entre 180 y 300 ejemplares al año (confianza baja). Hay seis comparables, ninguno combina ensayo narrativo y láminas para adultos. El hueco es una hipótesis: falta evidencia de demanda. Propuesta: consultar a cinco librerías y medir interés en dos ferias antes de decidir la tirada».
 
-> «Es un cuento muy logrado, con una atmósfera magnífica y un final sorprendente que habla de la liberación de la mujer.»
+**Paso 6: qué refutaría la conclusión.** Si las librerías consultadas dicen que libros similares no se mueven, o si en las ferias casi nadie pregunta, el escenario bajo pasa a ser el alto.
 
-Después:
+### Cómo leer la tabla de comparables
 
-> «El cuento construye una fórmula en las frases 3 y 4, la pregunta nocturna y la respuesta sin mirar, para romperla en la 10 cambiando un solo elemento. La mirada alzada coincide con la primera mentira. La prohibición nunca se explica y el patio está vacío, de modo que la desobediencia no descubre ningún secreto: lo que cambia es ella. El punto discutible es la frase 11, que puede leerse como redundante; sostengo que no lo es porque convierte el descuido posible en decisión.»
+La tabla de seis títulos no es un adorno. De ella salen tres observaciones que se pueden discutir. Los precios visibles van de 14 a 35, con la mayoría entre 16 y 22; el atlas técnico queda fuera de esa franja y del mismo público. Hay libros para familias y para aficionados, y el ensayo narrativo para adultos aparece en un solo título. Y la web de la propia editorial es el canal de uno de ellos, lo que sugiere que la venta directa es posible cuando hay una comunidad.
 
-Un colega puede responder que la última frase subraya en exceso. Esa discusión es precisa y se puede tener.
+Ninguna de las tres observaciones habla de ventas. Si Lucía escribiera «los libros narrativos venden poco porque solo hay uno», habría confundido oferta con demanda. La formulación correcta es: «la oferta de ensayo narrativo es escasa; no sabemos si por falta de demanda o por falta de intentos».
 
-### Caso 2: una función que no encaja
+### Caso breve: poesía local
 
-Fernanda, colega ficticia, propone: «La luz es el donante de Propp, la sábana es el objeto mágico». Ignacio pregunta qué entrega la luz y qué prueba impone. No hay respuesta en el texto. La etiqueta se había pegado porque había algo sobrenatural y una tela. Se descarta, y queda como hallazgo lo contrario: el cuento usa la puesta en escena del relato maravilloso, con prohibición y señal nocturna, y no entrega ni objeto ni ayuda. La comparación con Propp ha servido por lo que no coincide.
+Camila Rojas, poeta inventada, quiere saber si su libro tiene mercado. Delimita: poesía contemporánea en español, en papel, de autores vivos del territorio, vendida en presentaciones y librerías. No hallará cifras públicas útiles. Su estimación legítima es desde abajo: cuántas presentaciones puede hacer, cuántas personas asisten a las suyas y a otras comparables, cuántos ejemplares venden en mano autores que conoce. El resultado puede ser de cien o doscientos ejemplares, y para ese tamaño la impresión bajo demanda o una tirada muy corta son opciones razonables. El análisis de mercado aquí no sirve para soñar grande sino para elegir bien el formato de producción.
+
+### Cómo se redacta una página que se pueda discutir
+
+Caso ficticio: la primera versión del informe de Lucía tenía una página de prosa entusiasta y un solo número. La versión revisada usa cuatro bloques cortos.
+
+**Segmento.** La frontera completa en dos frases, con territorio y periodo.
+
+**Tamaño.** «Atendible estimado: 180 a 300 ejemplares en un año. Confianza baja. Supuestos principales: peso del subtema en la categoría, 40 librerías receptivas, ferias como canal relevante».
+
+**Oferta.** La tabla de comparables reducida a las columnas que sustentan una decisión: público, precio y canal.
+
+**Siguiente comprobación.** «Antes del día 30: llamar a cinco librerías por el desempeño de libros de naturaleza; medir interés en dos ferias con una hoja de pedidos anticipados, sin comprometer precio».
+
+Nota que el informe no oculta lo que no sabe y propone una forma de saberlo. La gerencia puede entonces decidir con conciencia: autorizar la comprobación, avanzar con una tirada corta o esperar. Cualquiera de las tres es legítima; lo que no lo es, es decidir creyendo que la estimación es más firme de lo que es.
+
+### Antes y después de un supuesto
+
+Toma el porcentaje del subtema. La primera versión decía «el 5 % de la divulgación es marina», como si fuera un hecho. La versión corregida dice: «Supuesto: 5 % de la categoría. Origen: conteo manual de temas en el catálogo de tres librerías; no mide ventas. Rango plausible: 3 % a 8 %». Con ese rango, la estimación desde arriba se mueve: 40.000 por 3 % por 60 % por 15 % da 108 ejemplares; con 8 %, 288. El resultado cambia casi tres veces solo por un porcentaje. Ahora se entiende por qué conviene saber qué supuesto pesa más y gastar en él el esfuerzo de comprobación.
+
+### Lo que no te dice un comparable
+
+Los comparables muestran qué existe, no qué funciona. Un libro visible puede venderse poco, y uno casi invisible puede sostenerse con compras institucionales. Si un comparable te importa, pregunta a quien lo venda o usa datos propios. Si no los tienes, di «disponible y visible» en lugar de «exitoso».
 
 ## Práctica
 
-### Taller: desmontar un cuento en seis pasos
+### Taller: informe de un segmento
 
-**Materiales.** Un cuento breve, de tres páginas como máximo, en dominio público o propio; el de esta clase sirve para un primer ensayo. Una copia donde puedas numerar párrafos o frases.
+**Materiales.** Acceso a catálogos y tiendas, tus indicadores de la clase anterior si los tienes, hoja de cálculo.
 
-**Tiempo.** De 90 a 120 minutos.
+**Tiempo.** 100 minutos.
 
-1. **Segmentación (15 min).** Divide en unidades y ponles un nombre de acción.
-2. **Historia (10 min).** Lista cronológica. Marca con signo de interrogación lo que el texto no dice.
-3. **Trama (15 min).** Para cada unidad, calcula cuántas líneas ocupa y cuánto tiempo representa.
-4. **Procedimientos (25 min).** Identifica al menos cuatro. Para cada uno, aplica la prueba de supresión o sustitución y anota qué se pierde.
-5. **Oposiciones y actantes (20 min).** Traza tres pares con su localización y una asignación de papeles, con una alternativa.
-6. **Síntesis (20 min).** Redacta 300 palabras que expliquen un efecto principal a partir de dos o tres hallazgos.
-7. **Límite (5 min).** Escribe dos preguntas que tu análisis no puede contestar.
+1. **Frontera (10 min).** Escribe el segmento con género, público, formato, idioma, territorio y canales.
+2. **Fuentes (15 min).** Lista las que usarás y anota qué cuenta cada una.
+3. **Desde arriba (15 min).** Calcula con supuestos explícitos.
+4. **Desde abajo (15 min).** Suma puntos de venta y ocasiones, con descuento por rechazo y devolución.
+5. **Comparables (20 min).** Tabla de seis a diez títulos.
+6. **Canales y tendencias (10 min).** Una línea por canal y, si hay serie, una frase sobre tendencia o estacionalidad.
+7. **Redacción (15 min).** Una página con tamaño en rango, grado de confianza, huecos y próxima comprobación.
 
-**Entregables.** `analisis-formal.md` con las tablas y la síntesis; `pruebas-supresion.md` con las frases modificadas y su comparación.
-
-### Sobre las pruebas de supresión
-
-Modificar un texto para ver qué ocurre es un experimento, no una corrección. No presentes tus variantes como mejoras de una obra ajena, y si el cuento tiene derechos, manipula solo fragmentos mínimos para tu estudio privado.
+**Entregables.** `informe-segmento.md`, `supuestos.md` con cada porcentaje y su origen, y la tabla de comparables.
 
 ## Ejercicios
 
-### 1. Historia y trama
+### 1. Delimita tres mercados
 
-Toma un microrrelato o una anécdota y escríbela en orden cronológico; después reescríbela empezando por el final.
+Convierte «libros de historia», «literatura infantil» y «cocina» en tres mercados delimitados.
 
-**Criterio de aceptación:** ambas versiones contienen los mismos hechos y explicas qué pregunta mueve cada una. **Pista:** en la primera suele ser «qué pasará»; en la segunda, «cómo se llegó aquí».
+**Criterio de aceptación:** cada uno tiene público, formato, territorio y canal. **Pista:** pregunta qué compraría la persona en lugar de tu libro.
 
-### 2. Caza del extrañamiento
+### 2. El 1 % engañoso
 
-Elige un objeto cotidiano y descríbelo como si no supieras para qué sirve, en ochenta palabras.
+Un colega dice: «El mercado es de 500.000 ejemplares; con 1 % vendemos 5.000». Escribe tres preguntas que desmontan o confirman la frase.
 
-**Criterio:** no aparece su nombre y el lector lo reconoce con retraso. **Solución comentada:** describe materia, tamaño y lo que las personas hacen con él, sin decir el propósito.
+**Criterio:** preguntan por atendible, canal y fuente. **Pista:** ¿a cuántos de esos 500.000 compradores puedes llegar de verdad?
 
-### 3. Repetición con variante
+### 3. Estimación doble
 
-Escribe seis frases donde una fórmula se repita tres veces y en la última cambie un elemento que lo cambie todo.
+Con datos inventados, calcula desde arriba: 12.000 ejemplares de la categoría, 8 % del subtema, 50 % atendible y 20 % de porción. Calcula desde abajo: 25 librerías a 3 ejemplares, 4 ferias a 20, web 30.
 
-**Criterio:** un lector identifica la variante sin que la señales. **Pista:** cambia un gesto, no una declaración.
+**Criterio:** dos resultados y una explicación de la diferencia. **Solución comentada:** desde arriba 12.000 × 0,08 × 0,5 × 0,2 = 96; desde abajo 75 + 80 + 30 = 185. La discrepancia puede deberse a una porción conservadora o a ferias que la cifra sectorial no recoge; hay que comprobarlo, no promediar.
 
-### 4. Oposiciones con localización
+### 4. Tendencia o pico
 
-En un cuento que elijas, propón tres pares y cita dónde aparece cada término.
+Te dan ventas anuales de un tema: 100, 105, 108, 240, 112. ¿Qué concluyes?
 
-**Criterio:** al menos un par se cruza o invierte. **Pista:** compara el comienzo con el final.
+**Criterio:** identificas el cuarto año como posible pico y propones investigar su causa. **Pista:** compara los años anteriores y posterior; una sola observación alta no hace tendencia.
 
-### 5. Dos modelos actanciales
+### 5. Cuadrantes
 
-Asigna papeles a un relato de dos maneras distintas y decide cuál explica mejor el desenlace.
+Coloca seis comparables inventados en el cuadro de cercanía y canal y justifica cada ubicación.
 
-**Criterio:** la decisión cita un pasaje. **Solución comentada:** cambia el objeto de la búsqueda y verás cambiar quién es oponente.
-
-### 6. Lo que se escapa
-
-Vuelve a tu análisis y añade un párrafo sobre qué diría un enfoque social o de género que el formal no ve.
-
-**Criterio:** la observación usa un rasgo ya descrito. **Pista:** pregúntate quién tiene que pedir permiso y quién pregunta.
-
-### 7. Una dominante y su rival
-
-Propón para un cuento que hayas analizado cuál es el componente dominante y defiende después una segunda candidata.
-
-**Criterio de aceptación:** para cada una señalas dos elecciones del texto que quedan explicadas y una que no. **Pista:** pregunta qué elemento podrías quitar sin que el relato dejara de ser el mismo; lo que no puedes quitar es un buen candidato. **Solución comentada:** en el cuento de Elvira, la fórmula nocturna explica la rutina y la mirada, pero explica peor la comparación de la ropa; la atmósfera del patio hace lo contrario.
+**Criterio:** cada uno con una razón observable. **Pista:** no uses «me parece parecido»; nombra el rasgo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Lista de recursos sin efecto | Se confunde identificar con analizar | Añade a cada recurso qué se pierde al quitarlo |
-| La historia incluye datos inventados | Se rellenan los vacíos | Separa lo reconstruible de lo conjeturado |
-| Las funciones de Propp aparecen forzadas | Se trata un modelo de corpus como plantilla | Úsalo como contraste y señala lo que no encaja |
-| Oposiciones genéricas | Pares impuestos desde fuera | Exige localización textual para cada término |
-| El análisis vale para cualquier cuento | Demasiada abstracción | Baja al nivel de las frases |
-| «Al formalismo no le importa la historia» | Caricatura de manual | Recuerda que la función de los procedimientos cambia con el tiempo |
+| Un número enorme sin contexto | Se presenta el total como objetivo | Recorta por atendible y obtenible |
+| Cifras sin fuente | Se copió de memoria o de un artículo | Anota fuente y fecha, o márcalo como supuesto |
+| Promediar dos estimaciones distintas | Se evita investigar la causa | Revisa los supuestos y presenta un rango |
+| El ranking se toma como ventas | Se confunde visibilidad con volumen | Trátalo como señal, no como unidades |
+| Perseguir una moda ya en descenso | Se olvida el plazo de producción | Pregunta si el libro aguanta sin la moda |
+| «No hay nada parecido» como prueba | Se confunde hueco con demanda | Busca evidencia de que alguien lo quiere |
 
-El más dañino en la práctica editorial es la primera fila. Un informe que anota «hay anáforas, analepsis y simbolismo» no dice nada sobre si el manuscrito funciona. La clave está en la relación entre procedimiento y efecto, y en admitir cuando un recurso presente no produce ninguno.
+El error más serio es presentar un número preciso como si fuera un hecho. «180 ejemplares» sin supuestos se discute menos que «entre 180 y 300, con confianza baja», y por eso es más peligroso. El segundo es el comparable aspiracional: sirve para soñar y distorsiona la tirada.
 
 ## Autoevaluación
 
-**1. ¿Qué es el extrañamiento?**
+**1. ¿Qué diferencia hay entre mercado total y atendible?**
 
 <details><summary>Respuesta</summary>
 
-Un procedimiento que presenta lo habitual de modo que se vuelva a percibir, demorando el reconocimiento automático. No equivale a usar palabras raras.
+El total es toda la demanda de la categoría delimitada; el atendible es la parte que tu formato, canal, idioma y territorio pueden alcanzar. El atendible nunca es mayor que el total.
 
 </details>
 
-**2. ¿Qué diferencia hay entre historia y trama?**
+**2. ¿Por qué no conviene promediar las estimaciones desde arriba y desde abajo?**
 
 <details><summary>Respuesta</summary>
 
-La historia es la secuencia causal y temporal reconstruible de los hechos; la trama es cómo el texto los ordena, dosifica, demora u omite.
+Porque la discrepancia señala un supuesto dudoso. Promediar la oculta. Conviene encontrar la causa y presentar un rango con las condiciones de cada extremo.
 
 </details>
 
-**3. ¿Puede afirmarse que todo relato cumple las funciones de Propp?**
+**3. ¿Puedes deducir ventas de un ranking de tienda?**
 
 <details><summary>Respuesta</summary>
 
-No. Propp las describió a partir de un corpus de cuentos maravillosos rusos. Fuera de él pueden servir de contraste, pero no de norma.
+No sin una fuente que lo permita. El ranking depende de la categoría, el momento y reglas no publicadas. Indica visibilidad relativa, no unidades.
 
 </details>
 
-**4. ¿Qué aporta Saussure a la manera estructuralista de leer?**
+**4. ¿Qué comprobarías antes de hablar de tendencia?**
 
 <details><summary>Respuesta</summary>
 
-La idea de que los elementos significan por sus diferencias y relaciones dentro de un sistema, no de forma aislada.
+Varios periodos comparables, más de una fuente y si el cambio persiste tras descartar estacionalidad y sucesos puntuales.
 
 </details>
 
-**5. En el cuento de Elvira, ¿qué única variación transforma la fórmula nocturna?**
+**5. ¿Cómo sabes si un hueco tiene demanda?**
 
 <details><summary>Respuesta</summary>
 
-Levanta la vista. La pregunta y el «sí» se mantienen; el cambio de mirada coincide con la primera mentira.
+Con señales positivas: preguntas de lectores, pedidos de libreros, búsquedas propias, asistencia a actividades. La mera ausencia de oferta no prueba demanda.
 
 </details>
 
-**6. ¿Qué es un actante?**
+**6. ¿Qué significa confianza baja en una estimación?**
 
 <details><summary>Respuesta</summary>
 
-Un papel abstracto en la acción, como sujeto, objeto u oponente, que puede ocupar una persona, una cosa o una idea.
+Que la mayor parte descansa en supuestos no comprobados. Aconseja decisiones reversibles, como tirada corta, y un plan para mejorar los datos.
 
 </details>
 
-**7. ¿Cuál es el coste de subir a niveles muy abstractos?**
+**7. ¿Por qué el canal cambia el tamaño atendible?**
 
 <details><summary>Respuesta</summary>
 
-La descripción deja de distinguir la obra de muchas otras. Hay que volver a las frases para explicar su singularidad.
-
-</details>
-
-**8. Nombra una pregunta sobre el cuento que el análisis formal no responde.**
-
-<details><summary>Respuesta</summary>
-
-Por ejemplo, qué relaciones laborales y de clase hacen posible la prohibición, o cómo la recibirían lectores que han trabajado como empleadas domésticas.
+Porque los compradores de un canal al que no accedes no están a tu alcance, por muchos que sean, y cada canal tiene requisitos de entrada propios.
 
 </details>
 
@@ -353,81 +364,79 @@ Por ejemplo, qué relaciones laborales y de clase hacen posible la prohibición,
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Literariedad | literariness | Lo que hace que un material verbal funcione como obra literaria, según el formalismo. |
-| Procedimiento | device | Operación que organiza el material y lo vuelve perceptible. |
-| Extrañamiento | defamiliarization | Presentar lo conocido de modo que se perciba de nuevo. |
-| Historia (fábula) | fabula, story | Acontecimientos en orden causal y temporal. |
-| Trama (sjuzhet) | syuzhet, plot | Disposición de esos acontecimientos en el texto. |
-| Función | function | Acción definida por su papel en el desarrollo de la intriga. |
-| Actante | actant | Papel abstracto en la estructura de la acción. |
-| Oposición binaria | binary opposition | Par de términos que se definen mutuamente y organizan sentido. |
-| Motivación | motivation | Justificación interna que hace parecer natural un procedimiento. |
-| Retardo | retardation | Demora de un suceso o dato esperado. |
+| Mercado | market | Compradores potenciales, sus vías de compra y la oferta entre la que eligen. |
+| Segmento | segment | Parte del mercado delimitada por rasgos comunes. |
+| Mercado total | total addressable market | Toda la demanda de la categoría definida. |
+| Mercado atendible | serviceable available market | Parte del total que tu oferta puede alcanzar. |
+| Porción obtenible | serviceable obtainable market | Lo que puedes ganar con tus recursos y plazo. |
+| Comparable | comparable title | Libro semejante usado como referencia de oferta. |
+| Canal | sales channel | Vía por la que un comprador accede al libro. |
+| Tendencia | trend | Cambio sostenido en varios periodos. |
+| Estacionalidad | seasonality | Patrón que se repite en el calendario. |
+| Saturación | market saturation | Mucha oferta similar para los mismos compradores. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-formal.md`: el análisis formal de un cuento breve con procedimientos identificados y su efecto en el lector.
+**Artefacto:** informe de una página sobre un segmento con tamaño estimado, competidores, canales y fuentes citadas.
 
 Lista de verificación:
 
-- El cuento está segmentado y las citas tienen localización.
-- Historia y trama aparecen separadas y los vacíos, marcados.
-- Hay al menos cuatro procedimientos con prueba de supresión o sustitución.
-- Las oposiciones citan dónde aparece cada término.
-- La síntesis defiende un efecto principal.
-- Se nombran preguntas que quedan fuera.
+- La frontera del mercado está escrita con todos sus elementos.
+- Hay dos estimaciones y un rango con supuestos.
+- Los comparables tienen rasgos observables y fecha de consulta.
+- Se distingue dato, supuesto e hipótesis.
+- Las fuentes aparecen con lo que miden.
+- Se declara el grado de confianza y la próxima comprobación.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Procedimientos | Etiquetas sin efecto | Cada uno explicado | Relacionados entre sí en un efecto de conjunto |
-| Estructura | Plantilla forzada | Modelo aplicado con localización | Discute dónde no encaja y qué revela |
-| Argumento | Juicio sin apoyo | Síntesis basada en hallazgos | Responde a una objeción concreta |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Cifra sin fuente ni frontera, opinión como conclusión |
+| Suficiente | Frontera clara, una estimación con supuestos y comparables |
+| Sólido | Dos métodos, discrepancia explicada, rango, confianza y plan de comprobación |
 
 ## Límites
 
-La clase presenta dos movimientos amplios de forma selectiva. No cubre la nueva crítica anglosajona con detalle, ni la semiótica, ni las propuestas del Círculo de Praga más allá de la mención, ni la obra de cada autor nombrado. Las fechas y traducciones de términos varían entre ediciones; si vas a citarlos, comprueba la fuente.
+Este análisis es una aproximación para decidir con prudencia, no un estudio de mercado profesional. No sustituye la investigación con lectores ni la asesoría de quienes conozcan un territorio. Las estadísticas disponibles, su cobertura y su precio dependen de cada país y cambian; verifica la vigencia de cualquier fuente.
 
-El método funciona con especial comodidad en textos breves y muy construidos. En una novela larga la segmentación exige decisiones más gruesas y es fácil ver solo lo que se ha seleccionado. En textos de tradición oral, cuya forma cambia en cada ejecución, analizar una transcripción como texto fijo puede falsear el objeto.
+Las fronteras pueden discutirse, y distintas editoriales delimitan la misma categoría de formas legítimas. Si usas inteligencia artificial para buscar comparables, comprueba que cada libro exista y que los datos coincidan con el catálogo, porque los asistentes pueden inventar títulos y precios. Cuando describas públicos, evita estereotipos: el público de divulgación marina no es un tipo de persona. Y no copies reseñas ajenas en tu informe: parafrasea y cita.
 
-Un asistente de inteligencia artificial puede etiquetar funciones y oposiciones con gran seguridad y sin base. Exige localización textual para cada una y declara el uso. Sobre derechos, para el taller usa textos en dominio público, propios o con permiso; qué está en dominio público depende de la ley aplicable y esto no es asesoría legal.
+### ¿Cuántos comparables son suficientes?
 
-Si representas estructuras con diagramas, acompáñalos con una descripción en texto para quien use lector de pantalla.
+Entre cinco y diez bien analizados. Importa más que sean representativos que numerosos.
 
-### ¿Analizar la forma estropea el placer de leer?
+### ¿Cada cuánto debo rehacerlo?
 
-Depende de la persona y del momento. Puedes leer primero sin analizar y volver después. Mucha gente descubre que entender cómo está hecho un efecto no lo anula.
+Cuando cambie la decisión que apoya o algún supuesto importante. Un informe de hace dos años sobre un canal que desapareció ya no orienta, aunque su método siga sirviendo. Conserva la versión anterior para comparar.
 
-### ¿Si el autor no pretendió esos procedimientos, son válidos?
+### ¿El análisis de mercado me dice si el libro es bueno?
 
-El análisis formal habla de lo que el texto hace, no de lo que alguien planeó. Si el procedimiento es observable y su efecto argumentable, la descripción se sostiene.
+No. Dice si hay personas que podrían buscarlo y por qué vías. La calidad, el valor cultural y la razón de publicar son decisiones editoriales que el mercado informa, pero no resuelve. Un libro de poca demanda puede merecer publicarse si la casa asume el costo con los ojos abiertos; en ese caso el análisis sirve para dimensionar el riesgo y elegir la tirada.
 
-### ¿Puedo aplicar este método a un texto traducido?
+### ¿Y si no encuentro ninguna cifra?
 
-Sí, con cuidado. La segmentación, el orden de los hechos y la distribución del espacio suelen conservarse al traducir. Las repeticiones de palabras, los sonidos, la ambigüedad de un tiempo verbal o el corte de un verso pueden deberse a quien tradujo. Si tu argumento depende de una palabra concreta, comprueba el original o pide ayuda a alguien que lea la lengua, y si no puedes, escríbelo: el análisis describe esa traducción, identificada por su traductor y su edición.
+Trabaja desde abajo con datos propios y de personas que venden. Declara que no existe cifra externa y baja la confianza.
 
 ## Fuentes
 
-- Víktor Shklovski, «El arte como artificio», 1917. Qué respalda: el concepto de extrañamiento (sugerida, no consultada en esta versión).
-- Tzvetan Todorov (ed.), *Teoría de la literatura de los formalistas rusos*. Qué respalda: los textos principales del movimiento en traducción (sugerida, no consultada en esta versión).
-- Vladímir Propp, *Morfología del cuento*, 1928. Qué respalda: las funciones y esferas de acción en un corpus de cuentos maravillosos (sugerida, no consultada en esta versión).
-- Ferdinand de Saussure, *Curso de lingüística general*, 1916. Qué respalda: el valor de los signos por sus relaciones dentro de un sistema (sugerida, no consultada en esta versión).
-- A. J. Greimas, *Semántica estructural*, 1966. Qué respalda: el modelo actancial (sugerida, no consultada en esta versión).
-- Claude Lévi-Strauss, *Antropología estructural*. Qué respalda: el análisis de mitos mediante relaciones y oposiciones (sugerida, no consultada en esta versión).
-- Victor Erlich, *El formalismo ruso*. Qué respalda: la historia del movimiento (sugerida, no consultada en esta versión).
+- CERLALC, Metodología común para explorar y medir el comportamiento lector, 2011: marco para hacer comparables los datos de lectura entre países (oficial, consultada el 2026-12-26 en la ficha de la publicación).
+- Cámara Chilena del Libro y organismos equivalentes de cada país, estadísticas del libro y registros de ISBN: contexto de oferta y producción (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, Manual del usuario del ISBN: aclara que el ISBN identifica publicaciones por formato, no ventas (sugerida, no consultada en esta versión).
+- EDItEUR, clasificación temática Thema: esquema internacional para categorizar libros en metadatos; verificar versión vigente (sugerida, no consultada en esta versión).
+- John B. Thompson, Merchants of Culture: análisis de los canales y la competencia en la edición comercial angloamericana (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase concreta la fila formal del mapa de Teoría literaria: panorama. La atención a los procedimientos volverá en Estilística y estilometría, al nivel de la lengua, y en Intertextualidad y teoría del canon, cuando un cuento dialogue con un molde anterior. Las objeciones que hemos recogido abren Hermenéutica y recepción y los enfoques de contexto.
+Se apoya en Fuentes de datos editoriales y en Indicadores de ventas y rotación, y dialoga con las clases de géneros y con Marketing del libro y comunidad. Alimentará Pronóstico de ventas y de tirada.
 
-El siguiente paso es Narratología. Aquí has separado historia y trama. Allí esa distinción se desdobla en preguntas precisas sobre quién cuenta, quién percibe, en qué orden, a qué velocidad y cuántas veces. Vuelve con el cuento de Elvira: ese «vio» de la frase (5) merece una explicación más fina.
+La siguiente clase, Estudios de lectura y hábitos, pregunta quién lee, cuánto, en qué formato y por qué, y cómo leer una encuesta sin convertirla en una verdad general. Es el complemento de este análisis: el mercado habla de compradores, los estudios hablan de lectores, y no siempre son las mismas personas.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.02](../../43/02/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.04 →](../../43/04/README.md)**
+**[← Clase 43.02](../../43/02/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.04 →](../../43/04/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

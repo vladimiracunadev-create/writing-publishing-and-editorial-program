@@ -76,18 +76,18 @@ Cada canal se analiza por: entrada y costos · formatos · territorios · impres
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 23 · Autopublicación y plataformas online](../partes/23-autopublicacion-y-plataformas-online.md).
+- [Parte 24 · Autopublicación y plataformas online](../partes/24-autopublicacion-y-plataformas-online.md).
 - [Parte 22 · Autor profesional y negocio](../partes/22-autor-profesional-y-negocio.md).
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md).
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md).
 - Clases recomendadas:
-  - [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md)
-  - [23.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/23/02/README.md)
-  - [23.10 · KDP Select y exclusividad](../classes/23/10/README.md)
-  - [23.11 · IngramSpark](../classes/23/11/README.md)
-  - [23.12 · Draft2Digital](../classes/23/12/README.md)
-  - [23.13 · Apple Books, Kobo y Google Play Books](../classes/23/13/README.md)
-  - [23.20 · Comparativa de plataformas](../classes/23/20/README.md)
-  - [23.25 · Proyecto de autopublicación](../classes/23/25/README.md)
+  - [24.01 · Autopublicación: panorama y decisiones](../classes/24/01/README.md)
+  - [24.02 · Amazon KDP: flujo, políticas, ventajas y desventajas](../classes/24/02/README.md)
+  - [24.10 · KDP Select y exclusividad](../classes/24/10/README.md)
+  - [24.11 · IngramSpark](../classes/24/11/README.md)
+  - [24.12 · Draft2Digital](../classes/24/12/README.md)
+  - [24.13 · Apple Books, Kobo y Google Play Books](../classes/24/13/README.md)
+  - [24.20 · Comparativa de plataformas](../classes/24/20/README.md)
+  - [24.25 · Proyecto de autopublicación](../classes/24/25/README.md)
 
 ## 👥 Roles relacionados
 

@@ -1,375 +1,375 @@
 <div align="center">
 
-# 📗 Clase 48.11 — Bibliodiversidad y pluralidad editorial
+# 📗 Clase 48.11 — Edición de libros de música y partituras
 
-**Bloque 48 · Ética, sostenibilidad y responsabilidad editorial · clase 11 de 14**
+**Bloque 48 · Edición educativa, técnica y especializada · clase 11 de 17**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 48.10](../../48/10/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.12 →](../../48/12/README.md)**
+**[← Clase 48.10](../../48/10/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.12 →](../../48/12/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
 
 ## Antes de empezar
 
-En Condiciones laborales en la cadena editorial miraste cómo las condiciones de trabajo sostienen o expulsan a las personas que hacen libros. Ahora se mira el conjunto: cuántas editoriales, qué voces, qué temas y en qué lenguas llegan a estar disponibles. De Panorama de la industria editorial traes la diferencia entre grupos grandes, editoriales independientes, distribuidores, cadenas y plataformas. De Representación, diversidad e inclusión, la auditoría de un catálogo con criterios declarados.
+En Edición de arte, catálogos y exposiciones aprendiste a respetar un original que se mira y a distinguir lo que es de la obra y lo que añade el diseño. Una partitura es un original que se lee y se interpreta: cada signo es una instrucción para alguien que la toca en tiempo real, sin poder detenerse a pensar qué quiso decir el editor. De Edición jurídica y legislativa conservas la idea de capas de autoridad y de Uso de la hoja de estilo editorial, la disciplina de registrar criterios.
 
-El caso conductor es inventado. Natalia Salazar trabaja en una librería de barrio. Un proveedor le propone rellenar el escaparate de la entrada con los veinte títulos más vendidos, con descuento. Su compañero Tomás dice que la librería «ya no tiene identidad». Natalia quiere saber cuánto de su escaparate actual procede de unos pocos grupos editoriales, qué pasaría con la propuesta y qué puede concluir sin exagerar.
+No necesitas tocar un instrumento para seguir la clase, pero sí paciencia para mirar con detalle. Si no lees notación, trabaja con alguien que sí.
 
-Vas a producir `analisis-variedad.md`: un análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes. La clave es la última palabra: prudentes. Una muestra de una tienda no dice cómo es el mercado.
+El caso conductor es inventado. La editorial prepara un cuaderno de piezas para piano de una compositora ficticia, Pilar Ríos, fallecida hace mucho, de quien se conservan un manuscrito y una primera edición impresa que no coinciden. La editora Estela Ortiz tiene además una versión descargada de internet con digitaciones de origen desconocido. Una profesora, Tamara Robledo, abre la maqueta y dice: «Tengo que pasar la hoja en mitad de un arpegio».
+
+Vas a producir un archivo llamado `comparacion-ediciones.md`: la comparación de dos ediciones de una pieza, con decisiones editoriales anotadas y una nota de criterios.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué significa bibliodiversidad y en qué dimensiones se puede observar.
-2. Distinguir concentración de mercado, concentración de visibilidad y variedad de títulos.
-3. Describir cómo los algoritmos, los descuentos y los canales influyen en lo que se ve.
-4. Tomar y clasificar una muestra con criterios declarados.
-5. Calcular participaciones simples e índices de concentración, e interpretarlos con límites.
-6. Argumentar ventajas y riesgos de la concentración sin tratarla como mala por definición.
-7. Proponer medidas en una editorial, librería o biblioteca y saber cómo comprobarlas.
+1. Distinguir facsímil, edición crítica y edición práctica según su propósito.
+2. Identificar fuentes musicales y justificar la elección de una fuente base.
+3. Registrar diferencias entre fuentes y clasificar las intervenciones del editor.
+4. Señalar en la página qué procede del original y qué se ha añadido.
+5. Reconocer problemas de maquetación musical, en especial las vueltas de página y la densidad.
+6. Gestionar derechos de obras, arreglos, ediciones y grabaciones con prudencia.
+7. Probar una partitura con intérpretes y corregirla a partir de su experiencia.
 
 ## Por qué importa
 
-Un lector solo elige entre lo que encuentra. Si los escaparates, las recomendaciones y las listas repiten los mismos sellos, las mismas lenguas y los mismos temas, muchas obras existirán sin que casi nadie las vea. Una sociedad que solo lee lo que ya se vende se pierde conversaciones, formas y lugares.
+Quien toca no puede consultar al editor. Si una alteración falta, sonará mal; si la digitación sugerida se presenta como del compositor, enseñará una historia falsa; si la página obliga a pasar la hoja con las dos manos ocupadas, la pieza se interrumpe. La calidad de una edición musical se mide en el atril.
 
-También hay razones económicas y culturales. Las editoriales pequeñas a menudo arriesgan con autores nuevos, traducciones de lenguas poco frecuentes y temas locales. Si no logran visibilidad, desaparecen, y con ellas esa prueba de lo nuevo. A la vez, la concentración no es mala en todo: un grupo grande puede invertir en ediciones costosas, distribuir a lugares lejanos y sostener autores. La tarea es medir antes de opinar.
+Además, la música editada se reutiliza durante generaciones en conservatorios y coros. Un error en una edición popular puede fijarse como tradición. Y la cadena de derechos es particularmente enredada: la obra puede estar en dominio público y la edición, el arreglo o la grabación no.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Bibliodiversidad | Variedad de títulos, voces, lenguas y editoriales | Es el objeto que se quiere cuidar |
-| Concentración | Pocos actores con mucha participación | Puede reducir o no la variedad |
-| Visibilidad | Lo que se muestra y recomienda | Decide qué se encuentra |
-| Algoritmos | Ordenan según señales pasadas | Pueden reforzar lo ya popular |
-| Políticas públicas | Precio, ayudas, compras y bibliotecas | Cambian las condiciones |
-| Medición | Muestra, categorías y cálculo | Evita opiniones disfrazadas de datos |
+| Fuente | Documento del que se toma el texto | Decide qué es «original» |
+| Intervención | Cambio o añadido del editor | Debe poder reconocerse |
+| Nota crítica | Explica cada decisión | Permite discrepar con datos |
+| Vuelta de página | Coincide con una pausa o no | Define si se puede tocar |
+| Derechos | Capas sobre obra, edición y sonido | Determinan qué se puede publicar |
 
 ## La idea, paso a paso
 
-### Qué es la bibliodiversidad
+### Qué es una edición musical
 
-La **bibliodiversidad** se refiere a la variedad de lo que se publica y está disponible: títulos, voces, temas, géneros, lenguas, formatos, tamaños de tirada y editoriales. La palabra toma la analogía de la biodiversidad y la emplean organizaciones de editores independientes, como la Alianza Internacional de Editores Independientes. No tiene una única definición técnica, así que conviene decir cuál usas.
+Una **edición musical** es la presentación de una obra escrita en notación para que se lea, se estudie o se interprete. Incluye las notas y también el ritmo, las dinámicas, las articulaciones, las indicaciones de tempo y expresión, los textos cantados y las ayudas de ejecución. Cada uno de estos elementos puede venir de la fuente o de quien edita.
 
-La analogía ayuda y tiene límites. En un ecosistema, muchas especies permiten adaptarse. En el libro, muchas voces permiten conversaciones distintas. Pero los libros no se reproducen como organismos y la variedad no garantiza por sí sola calidad ni lectura. Más títulos no es necesariamente más variedad: cien novelas con la misma fórmula y el mismo origen suman títulos y poca diferencia.
+La música tiene además dos formas físicas que afectan la edición: la **partitura**, que muestra todas las partes juntas, y las **partes**, que contienen lo que toca cada músico. Las partes exigen vueltas de página propias y guías para saber dónde entrar tras un silencio largo.
 
-![Cuatro capas anidadas de variedad: títulos, voces y temas, lenguas y formatos, y editoriales y canales que los sostienen](../../../assets/diagramas/clases/48-11-1.svg)
+### Facsímil, crítica y práctica
 
-Las capas muestran que la variedad se observa a distintos niveles. Lo que sostiene la figura es que un recuento de títulos, la capa interior, no revela qué voces o editoriales sostienen esos títulos. Deja de valer si se piensa que la capa exterior determina las interiores: una sola editorial puede publicar muy variado y muchas pueden publicar lo mismo.
+![Comparación entre edición facsímil, edición crítica y edición práctica según qué muestran y para quién sirven](../../../assets/diagramas/clases/48-11-1.svg)
 
-### Dimensiones que conviene separar
+La figura compara tres promesas distintas. El **facsímil** reproduce la fuente como imagen, con correcciones, manchas y tachaduras: sirve para estudiar el documento y puede ser difícil de tocar. La **edición crítica** establece un texto a partir de una o varias fuentes, declara su criterio y anota las diferencias; sirve para estudio y para intérpretes que quieren decidir. La **edición práctica** ofrece digitaciones, arcos, pedales o sugerencias de interpretación para facilitar la ejecución. Se ve que no hay una mejor que otra; la conclusión es que la portada y el prólogo deben decir cuál es. La figura deja de valer en obras mixtas, como una edición crítica que añade digitaciones: entonces debe distinguirlas en la página.
 
-Cuando alguien pide «más variedad», suele mezclar cosas que se miden de forma distinta. Separarlas evita discusiones en las que dos personas tienen razón sobre cosas diferentes.
+El término «Urtext», usado por varias editoriales, sugiere fidelidad a las fuentes; no significa que no haya habido decisiones. Toda edición crítica interpreta.
 
-La **variedad de títulos** cuenta obras distintas. La **variedad de voces** mira quiénes escriben, traducen e ilustran y desde dónde. La **variedad temática** mira de qué se habla. La **variedad de formas** incluye géneros y formatos: poesía, ensayo, cómic, álbum, audiolibro, libro en lectura fácil. La **variedad lingüística** mira en qué lenguas se publica y qué lenguas se traducen. La **variedad de actores** mira quién publica, distribuye y vende. Y la **variedad de acceso** mira si los libros llegan a distintos bolsillos y lugares, y si hay ediciones accesibles.
+### Las fuentes musicales
 
-Una política puede mejorar una y empeorar otra. Una traducción abundante desde una sola lengua aumenta títulos y voces extranjeras, pero no variedad lingüística. Un sello pequeño que publica poesía de autoras locales aporta variedad de formas y voces, pero quizá no de temas. Decir cuál persigues obliga a saber qué estás dispuesto a sacrificar.
+Las fuentes pueden ser el manuscrito autógrafo, copias hechas por otros, partes usadas en un estreno, la primera edición impresa, pruebas corregidas por el compositor o ediciones posteriores. Cada una tiene una historia. Un autógrafo puede contener la primera idea y la primera edición, cambios que el compositor autorizó en pruebas. Una copia puede haber introducido errores.
 
-**Contraejemplo.** Una librería anuncia que «cuida la bibliodiversidad» porque tiene 3.000 referencias. Casi todas son novelas traducidas de la misma lengua y de tres grupos. La cifra de referencias es cierta y la conclusión no se sigue.
+Elegir la **fuente base** es una decisión que se explica. No es siempre la más antigua ni la más reciente. Se pregunta qué refleja mejor la intención que la edición quiere presentar, y con qué evidencia. Si la compositora corrigió la primera edición, puede pesar más que el manuscrito. Si no hay prueba de que la revisara, la relación es menos clara.
 
-### Oferta disponible y oferta que se lee
+Registra la localización de cada fuente, su estado y la autorización para consultarla o reproducirla.
 
-Que algo exista no significa que se lea. La variedad en catálogo (lo que se puede pedir), la variedad expuesta (lo que está en la mesa) y la variedad consumida (lo que se compra o presta) pueden ser muy distintas. Una biblioteca puede tener miles de libros en lenguas poco habladas que nadie pide porque no sabe que existen o porque no tiene mediación. Ahí el problema no es la compra sino el puente.
+### Cotejar compás por compás
 
-Por eso un análisis honrado dice cuál de las tres variedades observó. Si solo tiene el catálogo, no puede afirmar nada sobre lectura. Si tiene ventas de una tienda, nada sobre préstamos.
+El cotejo musical compara compás por compás y voz por voz: alturas, alteraciones, ritmo, ligaduras, puntos de staccato, dinámicas, reguladores, indicaciones textuales. Lleva un registro con el compás, la mano o voz, qué dice cada fuente, qué se decide y por qué. La numeración de compases debe coincidir entre edición y notas; una anacrusa cambia cómo se cuenta y debe fijarse al principio.
 
-### Concentración no es un juicio
+Algunas diferencias son errores evidentes, como una alteración que falta en un acorde que la tiene en todas sus apariciones. Otras son variantes con sentido: dos dinámicas distintas en dos pasajes paralelos pueden ser descuido o contraste deliberado. La edición no debe unificar por simetría sin decirlo.
 
-La **concentración** es la medida en que unos pocos actores reúnen una gran parte de un mercado o de un espacio. Puede medirse en ventas, en títulos, en ejemplares o en espacio de escaparate. Cada medida responde a una pregunta distinta. Un grupo puede tener muchos sellos con nombres diferentes; si no lo sabes, contarás pluralidad donde hay propiedad común. Averigua quién es dueño de cada sello y con fecha, porque las fusiones cambian el mapa.
+### Intervenir sin engañar
 
-La concentración tiene efectos posibles en direcciones contrarias. Puede reducir competencia por originales, homogeneizar catálogos, presionar a librerías con condiciones y expulsar a pequeños. Puede financiar riesgos que un pequeño no asume, mejorar la distribución y sostener autores. Que un efecto domine es una cuestión empírica que requiere datos, no una conclusión automática.
+![Cuatro capas de una partitura editada: lo que viene de la fuente, las correcciones señaladas, las sugerencias del editor y las digitaciones o arcos](../../../assets/diagramas/clases/48-11-3.svg)
 
-**Ejemplo.** Un grupo compra tres sellos literarios y mantiene sus equipos; los catálogos siguen diferentes dos años. **Contraejemplo.** El mismo grupo une equipos y cancela las líneas de poesía y traducción de lenguas poco vendidas. Dos casos con la misma concentración y distinta variedad.
+La figura ordena lo que un lector debe poder distinguir. Lo que sostiene es que corregir y sugerir son actos distintos, y que ambos deben verse. La conclusión práctica: corchetes, paréntesis, letra pequeña, líneas discontinuas en ligaduras u otra convención declarada. La figura deja de valer si las convenciones no se explican al principio, porque el lector no sabrá qué significan.
 
-### Cómo se produce la concentración
+Nunca presentes una digitación añadida como del compositor. Si la fuente la trae, dilo; si la pone el editor, firma o indica su origen. La versión descargada de internet de Estela tiene digitaciones sin autor: no se copian, porque no se sabe de quién son ni si se pueden usar.
 
-La concentración no aparece solo por compras de empresas. También surge de **economías de escala**: quien imprime, distribuye y promueve mucho paga menos por unidad y puede negociar mejores condiciones. De los **costos fijos** de los canales: llegar a todas las librerías exige una red que no todos tienen. De los **efectos de red** en plataformas: quien tiene más reseñas y ventas aparece más y gana más. Y de la incertidumbre: cuando no se sabe qué funcionará, los actores grandes pueden probar muchos libros y vivir de unos pocos éxitos, mientras un pequeño depende de cada uno.
+### El recorrido completo de una decisión
 
-Conocer las causas ayuda a diseñar medidas. Si el problema es la distribución, una alianza entre pequeños que comparta almacén puede servir más que una campaña. Si es la visibilidad en línea, mejores metadatos y una comunidad de lectores. Si son las condiciones de la librería, descuentos y plazos negociados en conjunto. Una sola receta para causas distintas suele fallar.
+![Secuencia de seis pasos: reunir fuentes, elegir la base, cotejar, decidir intervenciones, maquetar con vueltas de página y probar con intérpretes](../../../assets/diagramas/clases/48-11-2.svg)
 
-**Ejemplo.** Cinco editoriales pequeñas crean un catálogo común para bibliotecas. Reducen costos de envío y presentan una selección más amplia que ninguna por separado. **Límite.** Si todas publican la misma clase de libros, aumentan la escala sin aumentar la variedad.
+La secuencia ordena el trabajo desde que se reúnen las fuentes hasta que alguien toca la prueba. Lo que se ve es que la composición de la página llega después de decidir, y la prueba después de componer. La conclusión es que cambiar la fuente base a última hora obliga a repetir el cotejo y a revisar las vueltas, de modo que conviene fijarla pronto. La figura deja de valer en ediciones de una sola fuente sin problemas, donde el cotejo entre testimonios desaparece, aunque el control contra esa fuente y la prueba de uso se mantienen.
 
-### Visibilidad: dónde se decide lo que se encuentra
+En la práctica, las etapas se solapan: al tocar la prueba puede aparecer una duda que devuelve al cotejo. Lo importante es que cada regreso quede registrado, con la fecha y el compás, para que la próxima revisión no repita la discusión.
 
-Aunque se publique mucho, lo que se ve es poco. La visibilidad depende de mesas y escaparates, portadas de tiendas en línea, listas de más vendidos, reseñas, premios, redes y bibliotecas. Muchas posiciones preferentes se negocian con descuentos, cofinanciación o acuerdos de promoción; la editorial pequeña a veces no puede pagarlas. Pregunta en tu contexto qué se paga y qué se elige.
+### La nota de criterios y el aparato crítico
 
-Las **listas de más vendidos** son útiles y engañosas. Reflejan ventas en ciertos canales y periodos. Si además el escaparate muestra la lista, la lista se alimenta a sí misma: se ve más lo que vende, vende más lo que se ve.
+El prólogo dice qué fuentes existen, cuál se eligió, cómo se marcan las intervenciones y qué convenciones se modernizaron, como claves o armaduras. El **aparato crítico** registra las diferencias una a una, con abreviaturas definidas. Debe poder leerse con la partitura al lado. Un aparato exhaustivo que nadie puede usar ayuda poco; separa en el prólogo las decisiones importantes que cambian el sonido.
 
-### Descuentos, devoluciones y acuerdos de promoción
+### Modernizar o conservar
 
-El descuento que un grupo puede ofrecer a una cadena condiciona qué se muestra. Si el margen de la librería es mayor en los libros del grupo grande, el escaparate tenderá a ellos, incluso sin ninguna intención de excluir. Las condiciones de **devolución** también cuentan: un libro que se puede devolver reduce el riesgo de probar; uno que no, empuja a pedir lo seguro. Algunas posiciones destacadas son pagadas, y si el lector no lo sabe, cree que son una recomendación. Aquí hay un deber de transparencia: informar cuando un espacio es publicidad.
+La notación cambia con el tiempo. Claves antiguas, barrados, formas de escribir los ritmos con puntillo o las alteraciones pueden desorientar a quien toca hoy. Modernizar facilita; conservar informa. Decide según el público y declara la decisión. La modernización que altera el ritmo o la articulación ya no es presentación: es interpretación.
 
-La editorial pequeña que no puede pagar esos acuerdos necesita otras vías: relaciones directas con librerías, clubes de lectura, ferias, mediadores, autores que presentan en su comunidad. Todas cuestan tiempo, que también es un recurso desigual.
+### Software de notación y archivos
 
-### Algoritmos y recomendaciones
+Las partituras se componen con programas de notación. Cada uno guarda en su propio formato y puede exportar. **MusicXML**, un formato de intercambio publicado por el grupo comunitario de notación musical del W3C, cuya versión 4.0 se publicó como informe final de ese grupo en junio de 2021 y no es una recomendación del W3C, permite mover material entre programas con pérdidas posibles. Comprueba siempre tras importar: ligaduras, posiciones, textos y dinámicas pueden cambiar. No confíes en la reproducción automática de audio como prueba de corrección; suena bien cosas que la página muestra mal.
 
-Un **algoritmo de recomendación** ordena y sugiere a partir de señales: compras, clics, reseñas, similitud. No conocemos en detalle el funcionamiento de cada plataforma y cambia. En general, un sistema que premia lo que ya tiene señales puede reforzar lo popular y dejar sin oportunidad a lo nuevo. Algunos incluyen mecanismos para descubrir, otros permiten que el pago mejore la posición. No afirmes cómo funciona uno concreto sin una fuente que hayas revisado.
+Guarda el archivo fuente, las versiones y una exportación en PDF. Anota la versión del programa: una actualización puede mover la composición.
 
-Para una editorial, las consecuencias son prácticas: metadatos precisos, categorías honradas y descripciones claras mejoran la posibilidad de ser encontrado; no garantizan nada. Los metadatos que viste en clases anteriores son, también, una herramienta de variedad.
+### Maquetar para quien toca
 
-### Los lectores también deciden
+El intérprete lee a distancia del atril, con luz a veces escasa. El tamaño de pentagrama, el espaciado entre sistemas y la claridad de las indicaciones pesan más que la belleza de la página. Los compases por sistema se reparten por densidad, no por igualar. Las dinámicas quedan junto a la parte a la que se refieren. Los textos cantados se alinean con sus sílabas y las divisiones silábicas siguen las reglas de la lengua.
 
-Las preferencias existen y deben respetarse. Alguien que compra el libro que ha visto en todas partes no es víctima de nada por hacerlo. La pregunta es si tuvo la oportunidad de encontrar otros. La ética de la variedad no pide dirigir los gustos, sino ofrecer puertas: mesas de descubrimiento, recomendaciones con nombre, mediación en bibliotecas, fragmentos para probar, precios que permitan arriesgar.
+Las páginas muy llenas parecen económicas y se tocan peor. Las muy vacías aumentan las vueltas.
 
-Los algoritmos personalizados pueden reforzar gustos previos. Una persona puede pedir a una plataforma que le muestre algo distinto, si la función existe, o buscar fuera. No conviene asumir que todo lo que se recomienda cierra el horizonte: algunas recomendaciones lo abren. Se evalúa mirando los resultados.
+### Las vueltas de página
 
-### Precios, ayudas y políticas
+La vuelta es el problema más específico de la edición musical. Ponla en un silencio, una nota larga de la mano libre o un final de sección. Si no es posible, considera una hoja desplegable, repetir un fragmento, cambiar el reparto de compases o empezar la pieza en página izquierda para que se lea a doble página. En partes de orquesta, las vueltas deben calcularse por parte, porque cada instrumento tiene silencios distintos.
 
-Las políticas públicas cambian las condiciones: leyes de precio fijo del libro en algunos países, ayudas a la traducción, compras de bibliotecas, impuestos, apoyo a librerías y a lenguas minoritarias. Su eficacia es debatida y depende de diseño y contexto. Un precio fijo puede proteger librerías pequeñas al evitar guerras de descuentos y puede, según críticos, encarecer el libro. Las compras públicas pueden sostener sellos independientes o concentrarse en los de siempre, según las reglas. Verifica la norma vigente antes de afirmar qué existe en tu país.
+No se arregla reduciendo el tamaño hasta que quepa. Se arregla pensando como quien toca y preguntándole.
 
-Las bibliotecas son un espacio especialmente importante: eligen con criterios distintos al mercado y pueden acercar lo menos vendido. Su propia política de adquisición es también un objeto de auditoría.
+### Probar al instrumento
 
-### La editorial pequeña por dentro
+Pide a una intérprete que lea la prueba como si fuera la primera vez. Anota dónde se detiene, qué signo confundió, dónde no pudo pasar la hoja y qué indicación no entendió. La vista de un editor no encuentra una ligadura ambigua que se toca mal ni una alteración de cortesía que falta donde la mano la necesita. La prueba con intérprete no sustituye el cotejo: encuentra problemas de uso, no de fidelidad.
 
-Para entender qué está en juego, mira cómo decide una editorial pequeña. Publica pocos títulos al año y cada uno pesa en su caja. Un libro de una autora nueva puede tardar en encontrar lectores, y la casa necesita que no la hunda. Por eso suele combinar libros de venta segura con apuestas. Si desaparecen los primeros, las apuestas no se pueden pagar.
+### Alteraciones de cortesía y claridad
 
-Esa mezcla es una forma de variedad y también de fragilidad. Un distribuidor que cambia condiciones, un descuento que obliga a vender más o una subida del papel pueden decidir que la siguiente apuesta no se haga. La bibliodiversidad se sostiene en miles de decisiones así, muchas invisibles. Las políticas que ayudan no tienen que ser grandiosas: pagos puntuales de las librerías, condiciones claras de devolución, ayudas que no exijan trámites inabarcables y espacios para mostrar libros que no llegan con campaña.
+Una alteración de cortesía recuerda que una alteración del compás anterior ya no vale, o que la armadura sigue vigente tras una modulación. No cambia el sonido escrito y evita errores. Añadirlas es una intervención que se hace según un criterio declarado, con paréntesis o sin ellos, pero siempre de la misma forma. Ponerlas en unos pasajes y no en otros iguales confunde más que no ponerlas.
 
-Para un editor, además, la variedad propia tiene límites de capacidad. No puede publicar en una lengua que nadie del equipo lee sin ayuda externa y remunerada. Es mejor una alianza bien hecha que una promesa amplia sin medios. Di en tu plan qué puedes sostener y qué no.
+### Derechos: capas sobre la misma música
 
-### Formatos accesibles como variedad
+La composición puede estar protegida o en dominio público según la ley del país y la fecha de fallecimiento de la autora, con plazos distintos. Sobre una obra libre, un **arreglo** puede tener derechos propios, así como los textos cantados, las notas de estudio o, en ciertos ordenamientos, la edición crítica o su composición gráfica. Las grabaciones tienen derechos aparte. Copiar un PDF encontrado en línea no está permitido por el solo hecho de estar ahí.
 
-La variedad que no puede leerse no llega. Un catálogo con libros solo en papel y letra pequeña excluye a personas con baja visión, dislexia o movilidad reducida. Ediciones en lectura fácil, audio, electrónicas accesibles y en braille amplían quién puede participar. Hay marcos legales y técnicos sobre accesibilidad que cambian según el país; verifica cuáles te afectan. Incluir el formato como columna del análisis obliga a ver esta exclusión, que no suele aparecer en las cifras de grupos.
+Registra para cada pieza qué se comprobó, con qué fuente y quién autorizó. Para arreglos se necesita permiso del titular de la obra si está protegida. Esto no es asesoría legal; consulta los criterios y entidades de gestión vigentes. La clase de Derechos musicales y de imagen en producción amplía el tema.
 
-### Traducción y circulación entre lenguas
+### El prólogo para intérpretes
 
-La traducción es uno de los canales principales de variedad y uno de los más desiguales. Se traduce mucho de unas pocas lenguas a las demás y muy poco en sentido contrario, por razones de mercado, de agentes, de ayudas y de quién lee qué. Para una editorial, mirar de qué lenguas traduce y por qué intermediario es una forma concreta de revisar su variedad. Muchas veces un libro de una lengua poco frecuente llega a través de una traducción previa a otra lengua de amplia circulación; eso puede perder matices y conviene decirlo en los créditos.
+Un prólogo útil orienta sin imponer: contexto de la pieza, fuentes, dificultades, sugerencias de estudio claramente marcadas como tales. No escribas que «la compositora quiso» sin evidencia. Distingue lo documentado de la interpretación del editor, como hiciste con «dice» e «infiero» desde la primera clase del programa.
 
-Las ayudas a la traducción, cuando existen, pueden abrir puertas. Comprueba sus bases vigentes y no planifiques como si el dinero fuera seguro. El pago a quien traduce y su crédito, vistos en la clase anterior, forman parte de la sostenibilidad de cualquier plan de este tipo: una colección que abre lenguas pagando mal a sus traductores dura poco.
+### Texto cantado: música y lengua a la vez
 
-**Ejemplo.** Una editorial quiere publicar narrativa de lenguas del sur de Asia y no tiene lectores en ellas. Contrata informes de lectura externos remunerados, busca una traductora directa antes que una intermedia y fija un libro cada dos años. Es modesto y puede cumplirse.
+En las obras vocales, cada sílaba se une a una o varias notas. La edición debe mostrar esa unión sin ambigüedad: guiones entre las sílabas de una palabra, líneas de extensión cuando una sílaba se prolonga sobre varias notas y puntuación coherente. Un error en la división silábica cambia dónde respira el coro. Si el texto es un poema, verifica su fuente literaria: la partitura puede haber copiado mal una palabra, y compositor y poeta pueden diferir a propósito. Registra la diferencia en lugar de elegir en silencio.
 
-### Cómo se mide con prudencia
+Cuando la obra se canta en una lengua distinta de la del público, ofrece traducción fuera de los pentagramas y, si procede, una guía de pronunciación. Una traducción cantable es otra creación, con sus derechos y su autor, y debe atribuirse.
 
-![Secuencia de cinco pasos para analizar la variedad de un escaparate: pregunta, muestra, clasificación, cálculo de concentración y conclusión prudente](../../../assets/diagramas/clases/48-11-2.svg)
+### Ediciones pedagógicas
 
-El flujo une la medición a una decisión. Se ve que la conclusión viene después de la muestra y que los límites son parte del resultado. Deja de valer si la muestra se escoge para confirmar lo que ya se pensaba: entonces la secuencia se cumple en apariencia y engaña.
+Las ediciones para estudiantes añaden digitaciones, respiraciones, indicaciones de práctica y a veces simplifican pasajes. Son legítimas si lo dicen. El peligro es la simplificación que circula con el título original, sin aviso: un estudiante creerá haber tocado la obra. Di «arreglo simplificado» y señala qué cambió. Los ejercicios y explicaciones deben pasar la misma revisión que la música, porque se practican con repetición y un error se graba en la mano.
 
-**La muestra.** Decide qué observas: el escaparate de entrada, las mesas, los primeros veinte resultados de una búsqueda, las novedades de un mes. Anota fecha, lugar y criterio. Una sola foto de un escaparate no es una tendencia; dos o tres tomas en meses distintos dan más.
+La digitación merece criterio propio. No existe una sola buena; depende de la mano, la técnica y el nivel. Ofrecerla como sugerencia, con la firma de quien la propone, evita que se la tome como obligación.
 
-**La clasificación.** Para cada título: grupo o sello, propietario si se conoce, lengua original, si es traducción, país o región de la autoría según información pública, género, año. Admite «no se sabe».
+### La cadena de producción musical
 
-**El cálculo.** La **participación** de un grupo es su número de títulos dividido por el total, en porcentaje. La suma de los primeros tres o cuatro (la razón de concentración) dice cuánto ocupan. También se usa el **índice de Herfindahl-Hirschman**: se suman los cuadrados de las participaciones. Si hay un solo actor, vale el máximo; cuanto más repartidas, menor. Úsalo para comparar la misma muestra en el tiempo más que para juzgar en términos absolutos; los umbrales de las autoridades de competencia se refieren a mercados definidos con mucho más cuidado que un escaparate.
+Una edición musical necesita a menudo un copista o grabador, un revisor musical, un corrector de textos y un maquetador. Las correcciones circulan como marcas en PDF y deben aplicarse en el archivo fuente de notación, no solo en el PDF, o se perderán en la siguiente exportación. Lleva una lista de correcciones con su estado y vuelve a cotejar tras cada ronda: corregir un compás puede desplazar los siguientes y alterar las vueltas que ya habías resuelto.
 
-**Ejemplo con datos inventados.** Escaparate de 20 títulos: grupo A, 9; grupo B, 5; grupo C, 2; cuatro sellos independientes, 1 cada uno. Participaciones: 45 %, 25 %, 10 % y 5 % cuatro veces. Los tres primeros suman 80 %. El índice, con porcentajes en forma de fracción, es 0,45² + 0,25² + 0,10² + 4 por 0,05², es decir 0,2025 + 0,0625 + 0,01 + 0,01 = 0,285.
+Numera las pruebas y fecha los archivos. Con la música, el archivo «final» suele tener dos o tres herederos.
 
-El número por sí solo no dice si está bien. Dice que en este escaparate pesan mucho dos grupos. Para saber si hay variedad mira además voces, temas y lenguas, y compara con la estantería completa o con los meses anteriores.
+### Erratas y correcciones posteriores
 
-![Comparación de dos escaparates hipotéticos con el mismo número de libros pero distinta distribución entre grupos editoriales](../../../assets/diagramas/clases/48-11-3.svg)
+Las editoriales musicales reciben avisos de intérpretes durante años. Ofrece un canal para informarlos, comprueba cada aviso contra las fuentes y publica una fe de erratas con compás, parte y lectura correcta. Si la errata cambia el sonido, actualiza el archivo fuente y marca la nueva versión. Los coros y orquestas necesitan saber si las partes que ya tienen coinciden con las nuevas; un número de versión en cada parte lo permite.
 
-La comparación muestra dos escaparates con el mismo tamaño y distinta distribución. La conclusión es que el número de libros no informa sobre la distribución. No vale para decidir cuál es mejor: depende de qué quiera la librería ofrecer y a quién.
+### La página de portada dice qué se compra
 
-### Comparar en el tiempo
+La cubierta y la ficha comercial deben declarar la instrumentación, el nivel aproximado si se indica con criterios, el tipo de edición, si incluye partes, y quién hizo el arreglo o las digitaciones. Quien compra una obra «para piano» y recibe un arreglo facilitado sin aviso tiene derecho a sentirse engañado. Si la edición depende de fuentes parciales, también se dice.
 
-Una medida aislada no informa sobre cambios. Para hablar de tendencia necesitas al menos dos momentos comparables: el mismo lugar, el mismo criterio de inclusión y las mismas categorías. Cambiar la regla en medio, como contar ahora también las mesas laterales, rompe la comparación. Si debes cambiarla, recalcula la toma anterior con la regla nueva o declara que no son comparables.
+### Un contraejemplo de edición engañosa
 
-La estacionalidad engaña: diciembre tiene regalos, septiembre libros escolares. Compara meses parecidos. Y cuidado con la regresión a la media: una toma rara seguida de una normal puede parecer una mejora que no hiciste.
+Imagina un cuaderno ficticio titulado «Obras completas, edición original». Trae dinámicas abundantes y digitaciones, todo en la misma tipografía, sin prólogo ni indicación de fuentes. El intérprete cree estudiar lo que escribió la compositora y en realidad estudia las ideas de un editor anónimo. Quizá sean buenas ideas; el problema es que no se pueden distinguir ni discutir. Además, «completas» promete un conjunto que nadie verificó. Una edición más modesta, con prólogo breve que diga «selección de seis piezas tomadas de la primera edición, con digitaciones de Tamara Robledo marcadas en cursiva», vale más porque permite confiar en ella.
 
-### Cómo presentar un resultado a quien decide
+### Consultar a quien conoce la obra
 
-Un análisis que nadie entiende no cambia nada. Presenta primero la pregunta, luego dos o tres cifras con sus absolutos, después un ejemplo concreto y al final los límites y la propuesta. Evita el gráfico que exagera: un eje que no empieza en cero puede hacer parecer enorme una diferencia pequeña. Si usas porcentajes, recuerda el tamaño de la muestra al lado.
+Para repertorios con una tradición viva, como canciones populares o música de una comunidad, las fuentes escritas pueden ser solo una parte. Las personas que la interpretan tienen conocimiento que la partitura no recoge. Pregunta antes de fijar una versión como la correcta, atribuye a quienes aportan y acuerda con ellas cómo aparecerá su nombre. Una transcripción es siempre una reducción: el prólogo debe decirlo y no presentar la versión escrita como la única.
 
-Invita a discrepar con datos. Si un compañero cree que la muestra es injusta, pídele que proponga otra y la clasifiquen juntos. La discusión pasa así de «tú exageras» a «comprobemos». En una librería, además, escucha a quienes atienden: saben qué preguntan los clientes y qué libros se piden sin estar a la vista.
+### Tempo, metrónomo e indicaciones verbales
 
-### Preguntas que un número no responde
+Una indicación como «Andante» o una cifra de metrónomo orientan la velocidad, pero no dicen lo mismo en todas las épocas ni de la misma manera para todos los intérpretes. Si la cifra viene de la fuente, consérvala y di de dónde; si es propuesta del editor, márcala como tal. Las palabras en italiano u otras lenguas se escriben tal como figuran; si la edición añade una traducción para estudiantes, va en el prólogo o en nota, no sustituyendo el original. Los errores de transcripción en una indicación de tempo son especialmente dañinos porque se obedecen sin sospecha.
 
-Después de calcular, hazte preguntas que la tabla no contesta. ¿Qué libros faltan y cómo lo sabes? ¿Quién pidió algo que no estaba? ¿Qué apuesta dejó de hacerse porque no había margen? ¿Qué lector no puede llegar a tu puerta o usar tus formatos? Estas preguntas piden conversación con clientes, docentes, bibliotecarios, autores y editoriales vecinas. Anota las respuestas como testimonios, con su origen, y no las conviertas en porcentajes. Sirven para elegir qué medir la próxima vez.
+### Indices, numeración y organización de la colección
 
-También conviene preguntar quién se beneficia de la medida que propones. Reservar espacio a sellos pequeños ayuda a algunos y quita sitio a otros, incluidos libros de autores locales publicados por un grupo grande. Una buena regla dice su propósito, y así puede corregirse cuando produce un efecto que no buscaba.
+Un cuaderno de piezas necesita un índice claro con título, autora, página y, si sirve, nivel y duración aproximada, declarando cómo se estimó. Numera los compases al inicio de cada sistema o cada cierto número, con la misma regla en todo el volumen, para que un ensayo pueda decir «desde el compás 40» sin contar. Si incluyes una misma pieza en dos versiones, nómbralas de forma que no puedan confundirse.
 
-### Riesgos al concluir
+### Ensayo colectivo
 
-Cuidado con cuatro errores. Generalizar de una tienda a un mercado. Confundir correlación con causa: que un algoritmo muestre lo popular no prueba que sea la causa de que sea popular. Contar solo lo fácil, como sellos, e ignorar la variedad de voces. Y presentar un resultado sin decir cómo se obtuvo. Una conclusión prudente usa frases como «en esta muestra, en esta fecha».
+En obras para varios intérpretes, la prueba debe incluir un ensayo, aunque sea corto. Solo entonces aparecen problemas como que dos partes usen numeraciones distintas, que una guía no se oiga o que una indicación de entrada falte. Pide a cada músico que anote lo que tuvo que preguntar en voz alta: cada pregunta es un hueco de la edición. Después, decide si se corrige en la partitura, en la parte o en ambas, y vuelve a comprobar la coherencia.
 
-### Una regla para escribir conclusiones
+### Grabar o componer: la composición gráfica
 
-Escribe cada conclusión en tres partes: lo observado, lo que no se sabe y lo que harás. «En las tres tomas, los autores locales ocuparon pocos espacios. No sabemos si es porque llegan pocos títulos o porque se piden pocos. Vamos a registrar las propuestas recibidas durante tres meses». Las tres partes impiden saltar del dato a la solución y muestran qué falta averiguar antes de afirmar una causa.
+Componer música tiene sus propias normas de proporción: el espacio horizontal sigue aproximadamente las duraciones, las plicas cambian de dirección según la altura y las voces que comparten pentagrama deben distinguirse sin chocar. Los programas automatizan mucho de esto y dejan decisiones que un grabador ajusta a mano: colisiones entre ligaduras y dinámicas, textos que tapan notas, alteraciones amontonadas en un acorde. Revisa cada página como imagen, no solo como datos. Si dos signos se tocan, en el atril se confunden.
 
-### Qué puede hacer cada actor
+Estas correcciones manuales son frágiles. Al cambiar el número de compases por sistema, muchas se descolocan. Por eso conviene fijar primero la distribución general y ajustar el detalle al final, y volver a revisar tras cualquier cambio.
 
-Una **editorial** puede reservar parte de su plan a voces, lenguas o géneros menos presentes con criterios escritos, coeditar, compartir distribución y ofrecer condiciones justas. Una **librería** puede fijar cuántos espacios del escaparate reserva a editoriales pequeñas o locales y medirlo. Una **biblioteca** puede incluir criterios de variedad en sus compras y revisar préstamos. Quien lee puede buscar fuera de las listas.
+### Presupuesto y calendario
 
-Las medidas tienen costos. Un escaparate muy variado puede vender menos; una cuota puede llevar a poner libros sin convicción. La decisión debe ser explícita: qué se quiere ofrecer, a qué precio y cómo se revisará.
+La música es cara de producir bien: copiado, revisión musical, prueba con intérpretes, permisos y, a veces, tinta o encuadernación que permita abrir plano en el atril. Calcula esos costos antes de prometer un precio y una fecha. Un calendario realista incluye tiempo para que los intérpretes estudien la prueba; tocar una pieza difícil requiere días, no una tarde. Si el concierto o el curso que motiva la edición tiene fecha fija, planifica hacia atrás y avisa cuándo se cierran las correcciones.
+
+### La encuadernación también se toca
+
+Un cuaderno que se cierra solo en el atril obliga a sujetarlo con pinzas. Elige una encuadernación que permanezca abierta y un papel que no transparente, porque las notas del reverso confunden. Son decisiones de producción que afectan directamente la interpretación.
+
+### Registro de criterios que viaja con la obra
+
+Como en la hoja de estilo de un libro de texto, conviene un documento que reúna las convenciones de la colección: cómo se marcan las intervenciones, qué se moderniza, cómo se escriben los nombres de instrumentos, qué abreviaturas usa el aparato, cómo se numeran los compases. Quien se incorpore al equipo lo lee antes de tocar un archivo, y quien prepare la segunda entrega no tendrá que adivinar lo que se decidió en la primera. Actualízalo cuando un caso nuevo obligue a una regla, con la fecha y la razón, y comprueba que las entregas anteriores sigan siendo coherentes con ella.
+
+### Cuando hay varias voces en un pentagrama
+
+En el piano o en la música coral, dos voces pueden compartir pentagrama. Las plicas y los silencios indican a cuál pertenece cada nota, y un error allí cambia cuánto dura un sonido. Comprueba que los valores de cada voz sumen el compás completo y que un silencio de una voz no se lea como silencio de ambas. Es una comprobación mecánica y rápida que encuentra fallos que la lectura general pasa por alto.
+
+### Las preliminares que el músico consulta
+
+Además del prólogo, una edición útil suele incluir la lista de abreviaturas, la instrumentación con las transposiciones, la duración aproximada y, si hay texto cantado, el poema completo dispuesto como poema. Ver el texto entero ayuda a entender las frases que la música fragmenta. Comprueba que cada abreviatura usada en las notas esté en la lista y que la lista no contenga las que ya no se usan.
+
+### Lo que no se ve en la pantalla
+
+La visualización en monitor favorece composiciones que en el atril fallan. Imprime una página al tamaño real, ponla en un atril a la distancia de ejecución y léela con la luz de un aula. Verás si las dinámicas pequeñas se distinguen, si las líneas adicionales del agudo se confunden y si la tinta gris de una indicación desaparece. Es la prueba más barata y la que más problemas encuentra.
+
+### Ligaduras, articulaciones y ambigüedad gráfica
+
+En los manuscritos, una ligadura puede empezar o terminar en un punto indeciso, a medio camino entre dos notas. La edición tiene que decidir dónde cae y decirlo, porque esa decisión cambia cómo se frasea. Cuando la duda es real, una solución honesta es adoptar una lectura, marcar la incertidumbre y describir en el aparato lo que se ve. Lo mismo ocurre con un punto que podría ser staccato o una mancha de tinta, o con un regulador que no queda claro dónde termina. Ampliar la imagen de la fuente ayuda, pero no resuelve lo que la fuente no dice.
+
+No uniformes articulaciones de todos los pasajes parecidos para que la página se vea ordenada. Una repetición con ligaduras distintas puede ser una variación querida. Si decides completar lo que falta por analogía, márcalo como añadido.
+
+### Silencios, guías y repeticiones en las partes
+
+Un músico que espera veinte compases necesita saber dónde entrar. Las partes usan silencios agrupados y guías: unas notas pequeñas de otro instrumento que anuncian la entrada. Elegirlas es una decisión de oficio: deben ser audibles de verdad desde el asiento de quien espera. Las repeticiones y los saltos, como volver al signo o ir a la coda, deben verse grandes y sin rodeos; una vuelta mal señalada hace que un ensayo se detenga.
+
+Coteja las partes contra la partitura, compás por compás, después de cualquier cambio. Es habitual corregir una nota en la partitura y olvidar la parte, y la diferencia aparece en el primer ensayo con todos sentados.
 
 ## Ejemplo guiado
 
-### Caso 1: el escaparate de Natalia
+### Caso 1: compás 12
 
-Datos ficticios. Natalia define la pregunta: «¿Cuánto espacio de la entrada ocupan los tres mayores grupos y qué traducciones de lenguas distintas del inglés aparecen?». Toma fotos en tres sábados de dos meses, sesenta títulos en total.
+La obra y las fuentes son ficticias.
 
-Resultados inventados: tres grupos suman 38 de 60, un 63 %; editoriales independientes, 14 de 60; sellos que no logra identificar, 8. Traducciones: 17, de las cuales 14 del inglés. Autores locales: 3.
+El manuscrito tiene en el compás 12, mano derecha, un fa natural. La primera edición tiene fa sostenido, coherente con la armadura. En el compás 28, pasaje paralelo, ambas tienen fa sostenido.
 
-Simula la propuesta del proveedor: sustituir el escaparate por los veinte más vendidos. En una toma, los tres grupos pasarían de 12 de 20 a 17 de 20, y los autores locales de 1 a 0.
+| Compás | Voz | Manuscrito | Primera edición | Decisión | Motivo |
+| --- | --- | --- | --- | --- | --- |
+| 12 | Mano derecha | Fa natural | Fa sostenido | Fa sostenido, con nota | Paralelo del 28; posible omisión del manuscrito |
 
-Conclusión prudente, redactada: «En tres tomas de dos meses, tres grupos ocuparon algo menos de dos tercios del escaparate. Con la propuesta, en la toma de referencia ocuparían 17 de 20. No sabemos cómo afectaría a las ventas ni si esta tienda representa a otras». Decisión: aceptar el descuento para una mesa, no para el escaparate; reservar seis espacios para editoriales independientes y autores locales, y revisar en tres meses ventas y preguntas de clientes.
+Estela no lo resuelve en silencio. En la partitura el sostenido va en letra pequeña o entre corchetes según la convención declarada, y el aparato dice: «El autógrafo trae fa natural; se adopta la lectura de la primera edición. No consta que la compositora revisara las pruebas». Tamara, al tocar ambas, considera que el natural tiene un color expresivo posible. La nota permite a otro intérprete elegirlo con conocimiento.
 
-Antes y después:
+### Caso 2: la vuelta imposible
 
-> Antes: «Los grandes grupos ahogan la diversidad».
+En la maqueta, la pieza de tres páginas empieza en página derecha y obliga a pasar la hoja en mitad de un arpegio. **Antes:** dos vueltas, una imposible. **Después:** Estela mueve la pieza para que empiece en página izquierda, de modo que las dos primeras se vean juntas; la única vuelta cae después de un silencio de la mano izquierda. Para lograrlo reordena dos piezas breves del cuaderno y lo anota. Tamara vuelve a probar y pasa la hoja sin interrumpir.
 
-> Después: «En nuestro escaparate, en estas fechas, tres grupos ocuparon el 63 % de los espacios. Vamos a reservar seis y a medir qué pasa».
+### Caso 3: la digitación sin dueño
 
-### Caso 2: una editorial pequeña y su plan
-
-Lorena Ríos, editora, revisa dieciocho títulos de tres años. Catorce son traducciones del inglés. Quiere variedad, pero no tiene traductores de otras lenguas ni presupuesto. Decide: un título al año de otra lengua, con apoyo de una ayuda si la consigue, y un formulario de propuestas abierto para autores locales. Anota que medirá títulos presentados y publicados, no solo publicados, para saber si el problema está en lo que llega o en lo que elige.
-
-### Caso 3: la biblioteca y sus compras
-
-Matías coordina las compras de una biblioteca municipal ficticia. Revisa las adquisiciones de un año: 400 libros, de los cuales 260 proceden de tres grupos; solo 12 están en la lengua originaria que habla una parte de sus usuarios; no hay audiolibros ni lectura fácil.
-
-Antes de concluir, se pregunta qué eligió él y qué llega por las bases de compra. Descubre que la lista de proveedores admitidos solo incluye distribuidoras que no trabajan con varias editoriales pequeñas. El problema no está en el gusto del personal, sino en la regla. Propone: revisar la lista de proveedores, reservar una partida para compra directa a editoriales pequeñas y para formatos accesibles, y consultar a la comunidad hablante sobre qué necesita, sin decidir por ella.
-
-Las conclusiones quedan así: «Las compras del año mostraron una fuerte participación de tres grupos y una oferta escasa en lengua originaria. La regla de proveedores limita opciones. No sabemos cuánto se habría pedido si hubiera existido la oferta». La medida se revisa al año siguiente contando compras, préstamos y peticiones de usuarios.
+La versión descargada trae digitaciones que resuelven bien un pasaje difícil. Sería cómodo copiarlas. Estela no lo hace: no sabe quién las escribió, de qué edición vienen ni con qué permiso. Pide a Tamara que proponga las suyas para ese pasaje, con su nombre en la portada como autora de las digitaciones y un acuerdo escrito. Las de Tamara difieren en tres compases; una alumna las prueba y encuentra que la tercera no funciona en manos pequeñas. Se ofrece una alternativa en nota pequeña. La edición termina con ayudas útiles, atribuidas y probadas, en lugar de unas anónimas que nadie podía defender.
 
 ## Práctica
 
-**Objetivo.** Producir `analisis-variedad.md`.
+### Taller: comparar dos ediciones
 
-**Materiales.** Un catálogo, escaparate real o lista de al menos treinta libros (propia o inventada), hoja de cálculo.
+**Materiales.** Dos ediciones de una pieza breve en dominio público que puedas consultar legalmente, o un fragmento que escribas e inventes con dos versiones; papel pautado o un programa de notación; alguien que lea música si tú no.
 
-**Tiempo.** Dos a tres horas.
+**Tiempo.** Unas tres horas.
 
-1. Escribe la pregunta y la decisión que podría cambiar (15 minutos).
-2. Define la muestra, fecha y criterio de inclusión (15 minutos).
-3. Define columnas y clasifica, con «no se sabe» cuando toque (60 minutos).
-4. Calcula participaciones, suma de los tres mayores y el índice (30 minutos).
-5. Añade dos observaciones cualitativas (20 minutos).
-6. Redacta conclusiones prudentes, tres límites y una medida con forma de comprobación (30 minutos).
+1. **Describir las fuentes (20 min).** Qué es cada edición, año si consta, editor, criterio declarado.
+2. **Numerar y cotejar (50 min).** Compara al menos dieciséis compases.
+3. **Clasificar (25 min).** Error evidente, variante, añadido del editor o diferencia de grafía.
+4. **Decidir (25 min).** Qué adoptarías y por qué.
+5. **Criterios (20 min).** Redacta la nota de convenciones.
+6. **Página (20 min).** Boceta dónde caen las vueltas.
+7. **Prueba (20 min).** Que alguien toque o lea en voz el ritmo y señale dudas.
 
-**Entregables.** `analisis-variedad.md` y `muestra.csv`. Respeta los derechos de las imágenes si fotografías cubiertas y no las publiques sin permiso.
+**Entregables.** `comparacion-ediciones.md`, `aparato.md` y `vueltas.md`.
 
 ## Ejercicios
 
-### 1. Calcula
+### 1. Clasifica diez diferencias
 
-Con 10 libros: A 5, B 3, C 2. Calcula participaciones, suma de dos mayores e índice.
+Toma dos versiones y clasifica cada diferencia.
 
-**Criterio de aceptación:** muestra las operaciones. **Solución comentada:** 50, 30 y 20 %; 80 %; 0,25 + 0,09 + 0,04 = 0,38.
+**Criterio de aceptación:** cada una con categoría y razón. **Pista:** una ligadura más larga puede cambiar la articulación, no es solo grafía.
 
-### 2. Sellos y dueños
+### 2. Distingue capas
 
-Investiga o inventa que dos sellos pertenecen al mismo grupo y recalcula.
+Marca en una página lo que es de la fuente y lo que añade el editor.
 
-**Criterio:** anota fecha y fuente de la propiedad. **Pista:** la variedad aparente cambia.
+**Criterio:** si no se puede saber, se anota como fallo de la edición. **Solución comentada:** el prólogo suele decir la convención; si no existe, la edición falla en transparencia.
 
-**Pista para sellos y dueños.** Antes de agrupar, anota de dónde sale el dato de propiedad y su fecha: la web del grupo, un comunicado o un registro. Si las fuentes no coinciden o no encuentras ninguna, deja el sello como independiente «sin confirmar». Calcula el índice de las dos maneras y muestra ambas: el lector verá cuánto depende el resultado de esa incertidumbre.
+### 3. Vuelta de página
 
-### 3. Frases imprudentes
+Rediseña una parte de dos páginas con vuelta problemática.
 
-Reescribe «el mercado está acabando con la literatura».
+**Criterio:** la vuelta cae en silencio o nota sostenida con una mano libre. **Pista:** prueba con repetición de compases antes que reducir tamaño.
 
-**Criterio:** dice qué se observó, dónde y cuándo. **Pista:** añade qué dato te haría cambiar de idea.
+### 4. Prólogo honesto
 
-**Ejemplo de reescritura.** «El mercado está acabando con la literatura» puede pasar a «En las novedades que recibimos este trimestre hubo menos poesía que en el mismo trimestre del año anterior; no sabemos si se publicó menos o si nos llegó menos». La segunda frase se puede comprobar, corregir y discutir, y señala con claridad qué pregunta hacer a la distribuidora.
+Redacta doscientas palabras de prólogo sin atribuir intenciones no documentadas.
 
-### 4. Más que sellos
+**Criterio:** cada afirmación sobre la compositora tiene fuente o está marcada como hipótesis. **Pista:** usa «según» y «es posible».
 
-Propón tres variables de variedad distintas de la editorial.
+### 5. Ficha de derechos
 
-**Criterio:** son observables y respetan datos personales. **Pista:** lengua original, tema, formato accesible.
+Para una obra elegida, lista las capas de derechos y qué comprobarías.
 
-### 5. Argumento contrario
-
-Defiende la concentración de modo que un partidario lo aceptara.
-
-**Criterio:** dos ventajas concretas y la condición en que se sostienen. **Pista:** inversión y distribución.
-
-**Pista para el argumento.** Menciona también la condición que hace cierta la ventaja: la distribución amplia solo ayuda si además el grupo acepta llevar títulos de poca venta, y la inversión solo si no exige que cada libro recupere rápido su coste. Con esas condiciones a la vista, el desacuerdo se vuelve investigable.
-
-**Cómo defender la posición contraria.** Escribe la ventaja como una afirmación comprobable: «un distribuidor de gran tamaño hace llegar libros a localidades donde un sello pequeño no envía». Después di qué dato la refutaría. Si no puedes imaginarlo, es una creencia y no un argumento, lo mismo que la crítica contraria. El ejercicio sirve para que tu análisis final responda a una objeción real y no a una caricatura.
-
-### 6. Medida con límite
-
-Diseña una regla de escaparate y di cómo fallaría.
-
-**Criterio:** incluye una revisión. **Pista:** si se cumple con libros sin convicción, falla.
+**Criterio:** se separan obra, arreglo, edición, texto y grabación. **Pista:** no concluyas sin fuente.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Contar sellos como editoriales distintas | No se miró la propiedad | Agrupar por dueño con fecha |
-| Una foto como tendencia | Muestra única | Varias tomas y declarar límite |
-| Concluir que concentrar es malo | Juicio previo | Contrastar con voces y temas |
-| Índice sin definir el mercado | Precisión falsa | Usarlo para comparar la misma muestra |
-| Ignorar lo que no se sabe | Deseo de cerrar | Columna «no se sabe» |
-| Medida sin revisión | Buena intención | Fecha y dato de comprobación |
+| No se sabe qué puso el editor | Sin convenciones | Corchetes o letra distinta y explicación |
+| Alteración corregida en silencio | Se creyó obvia | Señalar y anotar |
+| Compases numerados distinto en notas | Cambios tardíos | Fijar numeración y revisar aparato |
+| Vuelta imposible | Maqueta sin pensar en el atril | Probar al instrumento |
+| Importación que pierde signos | Conversión sin revisar | Cotejar tras cada exportación |
+| PDF descargado reutilizado | Se supuso libre | Verificar derechos y fuente |
 
-El error más grave es la generalización. Un escaparate dice algo sobre esa tienda ese día. Presentarlo como la industria entera da a los adversarios razones para descartar todo, incluso lo que era cierto.
-
-El segundo es contar solo lo que se puede contar fácil. La variedad de grupos puede mantenerse mientras se homogeneizan temas. Acompaña siempre los números con lectura.
-
-Un último error es medir una vez y archivar. El análisis que no se repite se convierte en una anécdota con decimales. Pon en el calendario la fecha de la siguiente toma, designa quién la hará y guarda la regla de clasificación junto a los datos para que otra persona pueda continuar si cambia el equipo.
+El error más grave para la fidelidad es la enmienda invisible, porque borra para siempre la posibilidad de discutirla. El más grave para el uso, la vuelta imposible: convierte una edición correcta en una que no se toca.
 
 ## Autoevaluación
 
-**1. ¿Por qué más títulos no implica más variedad?**
+**1. ¿Qué diferencia una edición crítica de una práctica?**
 
 <details><summary>Respuesta</summary>
 
-Porque pueden repetir fórmula, origen y tema. La variedad atiende a diferencias y no solo a cantidad.
+La crítica establece un texto y declara sus fuentes e intervenciones; la práctica añade ayudas para ejecutar. Pueden combinarse si las capas se distinguen.
 
 </details>
 
-**2. ¿Es la concentración siempre negativa?**
+**2. ¿Por qué la fuente más antigua no es necesariamente la mejor?**
 
 <details><summary>Respuesta</summary>
 
-No. Puede reducir o mantener la variedad según cómo actúe y puede aportar inversión y distribución; se evalúa con datos.
+Porque puede reflejar una primera versión luego cambiada. La elección se justifica con la historia de las fuentes.
 
 </details>
 
-**3. ¿Por qué averiguar la propiedad de los sellos?**
+**3. Dos dinámicas distintas en pasajes paralelos, ¿se unifican?**
 
 <details><summary>Respuesta</summary>
 
-Porque varios sellos pueden pertenecer a un grupo y la pluralidad aparente sería engañosa. Debe fecharse, porque cambia.
+No sin evidencia. Puede ser un contraste deliberado. Si se modifica, se señala y se explica.
 
 </details>
 
-**4. ¿Qué mide la razón de concentración?**
+**4. ¿Dónde conviene una vuelta de página?**
 
 <details><summary>Respuesta</summary>
 
-La parte que suman los actores más grandes. No informa sobre voces ni temas.
+En un silencio o nota sostenida con una mano libre, o al final de una sección.
 
 </details>
 
-**5. ¿Cuándo el índice de Herfindahl-Hirschman engaña?**
+**5. ¿Que una obra esté en dominio público permite copiar cualquier edición de ella?**
 
 <details><summary>Respuesta</summary>
 
-Cuando se aplica a una muestra pequeña o mal definida como si fuera un mercado y se usan umbrales ajenos.
+No. Arreglos, notas y, según la ley, aspectos de la edición pueden estar protegidos.
 
 </details>
 
-**6. ¿Cómo influye una lista de más vendidos en la visibilidad?**
+**6. ¿Basta escuchar la reproducción del programa para comprobar la partitura?**
 
 <details><summary>Respuesta</summary>
 
-Puede reforzar lo ya vendido si la lista decide qué se muestra, creando un círculo.
+No. El audio no muestra signos mal colocados ni problemas de lectura y puede sonar correcto con la página errónea.
 
 </details>
 
-**7. ¿Qué frase hace prudente una conclusión?**
+**7. ¿Qué debe decir el aparato crítico?**
 
 <details><summary>Respuesta</summary>
 
-Una que dice en qué muestra, en qué fecha y con qué límites se observó.
-
-</details>
-
-**8. ¿Qué papel tienen las bibliotecas?**
-
-<details><summary>Respuesta</summary>
-
-Eligen con criterios distintos del mercado y pueden acercar obras poco vendidas; sus compras también se pueden auditar.
+Compás, voz, lectura de cada fuente, decisión y motivo, con abreviaturas definidas.
 
 </details>
 
@@ -377,77 +377,77 @@ Eligen con criterios distintos del mercado y pueden acercar obras poco vendidas;
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Bibliodiversidad | bibliodiversity | Variedad de títulos, voces, lenguas y editoriales disponibles. |
-| Concentración | concentration | Acumulación de participación en pocos actores. |
-| Participación | market share | Parte de un total que corresponde a un actor. |
-| Razón de concentración | concentration ratio | Suma de las participaciones de los mayores. |
-| Índice de Herfindahl-Hirschman | Herfindahl-Hirschman index | Suma de los cuadrados de las participaciones. |
-| Visibilidad | discoverability | Posibilidad de que una obra sea encontrada. |
-| Precio fijo del libro | fixed book price | Régimen que limita los descuentos, donde existe. |
-| Muestra | sample | Parte observada de un conjunto. |
+| Partitura | score | Notación de todas las partes de una obra. |
+| Parte | part | Notación de lo que toca un intérprete. |
+| Edición crítica | critical edition | Texto establecido desde fuentes con decisiones declaradas. |
+| Fuente base | copy text | Fuente principal de la edición. |
+| Aparato crítico | critical report | Registro de variantes y decisiones. |
+| Arreglo | arrangement | Versión de una obra para otra formación o nivel. |
+| Vuelta de página | page turn | Punto en el que el intérprete pasa la hoja. |
+| Alteración de cortesía | courtesy accidental | Alteración recordatoria para evitar errores. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-variedad.md`: análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes.
+El artefacto es `comparacion-ediciones.md`: comparación de dos ediciones de una pieza con decisiones anotadas.
 
 Lista de verificación:
 
-- Pregunta, muestra, fecha y criterio declarados.
-- Categorías definidas y «no se sabe».
-- Cálculos reproducibles con cifras absolutas.
-- Propiedad de sellos comprobada o marcada como pendiente.
-- Observaciones cualitativas.
-- Límites y una medida comprobable.
+- Las dos ediciones están descritas con su origen.
+- Cada diferencia tiene compás, voz y categoría.
+- Las decisiones tienen motivo.
+- Las convenciones de marcado están declaradas.
+- Se señalan vueltas de página y su solución.
+- Los derechos se anotan como verificados o pendientes.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Datos | Impresiones | Muestra y cálculo | Repetidos en el tiempo |
-| Interpretación | Generaliza | Prudente | Considera el argumento contrario |
-| Acción | Deseos | Medida concreta | Con revisión y posible fallo previsto |
+| Cotejo | Diferencias sueltas | Sistemático por compás | Con clasificación e hipótesis argumentadas |
+| Transparencia | Intervenciones invisibles | Señaladas | Con aparato utilizable |
+| Uso | Sin prueba | Vueltas revisadas | Probado por un intérprete |
 
 ## Límites
 
-No se hace aquí un análisis de competencia ni se interpretan umbrales legales. Las cifras de mercado, las políticas de precio y las reglas de plataformas cambian; verifica y fecha. No se presenta cómo funciona ningún algoritmo específico.
+No aprendes a leer música ni a editar repertorios especializados, como música antigua con notaciones distintas, que requieren formación musicológica. Las convenciones de notación varían por época, país e instrumento.
 
-La medición de autoría por origen o identidad debe respetar la privacidad y la ley aplicable. Si usas IA para clasificar, puede inventar propiedades de sellos o identidades: comprueba cada dato y declara su uso. En accesibilidad, incluye en el análisis los formatos accesibles, que son parte de la variedad. En derechos, no publiques fotos de cubiertas o listas de terceros sin permiso si las licencias lo impiden.
+Los derechos son complejos y varían; consulta especialistas y entidades de gestión antes de publicar. La inteligencia artificial y los programas de reconocimiento óptico pueden introducir errores de notas invisibles a primera vista; cada resultado se coteja nota por nota contra la fuente y se declara el uso. Para lectores con discapacidad visual existe la musicografía braille, que requiere especialistas.
 
-### ¿Qué puedo hacer si no tengo datos de ventas?
+### ¿Debo conservar errores evidentes del compositor?
 
-Trabaja con catálogo, disponibilidad y espacio, y dilo. No inventes ventas.
+Si el error es indiscutible, se corrige y se señala. Si hay duda sobre si es error, se conserva la lectura de la fuente y se ofrece la alternativa en nota. En ambos casos el lector debe poder saber qué traía el original.
 
-### ¿Puedo usar datos de una lista pública de ventas?
+### ¿Se puede corregir una edición ajena en la propia?
 
-Puedes, si citas la fuente, la fecha y lo que incluye, y si las condiciones de uso lo permiten. No mezcles listas con criterios distintos como si fueran una sola: unas cuentan ejemplares, otras importes, unas canales físicos y otras digitales. Anota la diferencia junto a la cifra y no calcules totales entre ellas.
+Puedes usarla como testimonio y discutir sus lecturas, citándola. Reproducir su grabado o sus añadidos requiere comprobar los derechos; partir de sus errores sin advertirlo perpetúa la cadena.
 
-### ¿Sirve comparar mi librería con una cadena?
+### ¿Cuándo conviene publicar partes y partitura juntas?
 
-Con cautela. Tienen tamaños, públicos y acuerdos distintos, así que la diferencia puede deberse a la escala y no a una decisión. Es más útil compararte contigo en otro momento, o con un establecimiento parecido que use la misma regla de clasificación y acepte compartirla. Si aun así comparas, di en qué se diferencian las dos muestras antes de dar cualquier cifra y evita presentar una como ejemplo y la otra como culpable.
+Cuando la obra es para pocos intérpretes y cada uno puede leer del mismo volumen o necesita ver a los demás. Para conjuntos mayores, las partes separadas son imprescindibles y cada una se maqueta con sus propias vueltas.
 
-### ¿Todo el mundo debería querer más variedad?
+### ¿Qué hago si no sé leer música y me encargan estas obras?
 
-Hay debate sobre cuánta y de qué. Lo que sí se puede pedir es que las decisiones se hagan con información y se expliquen.
+Encarga el cotejo musical a quien sí sabe y concéntrate en proceso: fuentes, registro, convenciones, maqueta, derechos y coordinación. Declara quién revisó la música.
 
 ## Fuentes
 
-- UNESCO, *Convención sobre la protección y la promoción de la diversidad de las expresiones culturales*, 2005, https://www.unesco.org/creativity/en/2005-convention. Qué respalda: un marco internacional sobre diversidad de expresiones culturales (oficial, consultada el 2026-12-27).
-- Alianza Internacional de Editores Independientes, textos sobre bibliodiversidad. Qué respalda: el uso del término y su definición en el sector independiente (sugerida, no consultada en esta versión).
-- Susan Hawthorne, *Bibliodiversity: A Manifesto for Independent Publishing*, 2014. Qué respalda: la reflexión sobre bibliodiversidad desde editoriales independientes (sugerida, no consultada en esta versión).
-- André Schiffrin, *La edición sin editores*, 2000. Qué respalda: la crítica a los efectos de la concentración en la edición (sugerida, no consultada en esta versión).
-- Guías de autoridades de competencia sobre índices de concentración. Qué respalda: la definición del índice de Herfindahl-Hirschman en análisis de mercados (sugerida, no consultada en esta versión).
+- W3C Music Notation Community Group, *MusicXML 4.0*, https://www.w3.org/2021/06/musicxml40/. Qué respalda: el formato de intercambio de notación y su condición de informe de grupo comunitario (oficial, consultada el 2026-12-27).
+- James Grier, *The Critical Editing of Music: History, Method, and Practice*, Cambridge University Press. Qué respalda: la elección de fuentes y las decisiones de edición crítica (sugerida, no consultada en esta versión).
+- Elaine Gould, *Behind Bars: The Definitive Guide to Music Notation*, Faber Music. Qué respalda: convenciones de notación y composición (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, materiales sobre derecho de autor y derechos conexos. Qué respalda: las distintas capas de derechos sobre obras y grabaciones (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: alternativas y adaptabilidad en formatos digitales (oficial, consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
-Esta clase se une a Panorama de la industria editorial y a Representación, diversidad e inclusión, y tiene mucho que ver con Condiciones laborales en la cadena editorial, porque sin condiciones dignas muchas voces no se sostienen.
+Se apoya en Edición de arte, catálogos y exposiciones, en Uso de la hoja de estilo editorial y en Derechos musicales y de imagen en producción.
 
-El siguiente paso es Lenguas minoritarias y pueblos originarios en edición. La variedad de lenguas pide algo más que medir: trabajar con comunidades. Guarda `analisis-variedad.md`; su forma de concluir con prudencia te servirá en la política institucional.
+El siguiente paso es Edición de mapas, atlas y cartografía. Cambia la notación, no el problema: una página llena de signos convencionales que alguien tiene que poder leer sin errores y que depende de decisiones que conviene declarar.
 
 ---
 
 <div align="center">
 
-**[← Clase 48.10](../../48/10/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.12 →](../../48/12/README.md)**
+**[← Clase 48.10](../../48/10/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.12 →](../../48/12/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

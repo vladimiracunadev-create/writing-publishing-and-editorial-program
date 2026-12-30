@@ -9,12 +9,12 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
-- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 29.01–29.14
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) · clases 29.01–29.30
+- [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) · clases 30.01–30.14
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
-- [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) · clases 42.01–42.18
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
+- [Parte 43 · Datos, analítica y economía editorial](../partes/43-datos-analitica-y-economia-editorial.md) · clases 43.01–43.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -40,78 +40,78 @@ Seis etapas, de la gobernanza al seguimiento por datos.
 
 ### Etapa 1 · Gobernanza y política editorial
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
-- [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
-- [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
-- [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
-- [28.02 · Tipos de revistas, libros y actas](../classes/28/02/README.md)
-- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
-- [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
+- [30.01 · Qué es una publicación seriada](../classes/30/01/README.md)
+- [30.02 · Línea editorial y consejo editorial](../classes/30/02/README.md)
+- [29.01 · Ecosistema de la publicación científica](../classes/29/01/README.md)
+- [29.02 · Tipos de revistas, libros y actas](../classes/29/02/README.md)
+- [29.03 · Revisión por pares: modelos y ética](../classes/29/03/README.md)
+- [29.04 · Acceso abierto: vías, licencias y políticas](../classes/29/04/README.md)
 
 **Evidencia al cerrar la etapa:** documento de políticas públicas: alcance, revisión, acceso abierto, autoría y conflictos de interés.
 
 ### Etapa 2 · Flujo editorial y revisión
 
-**Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
+**Partes:** [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
 
-- [28.07 · Preparar un manuscrito para revisión](../classes/28/07/README.md)
-- [28.08 · Cartas de respuesta a revisores](../classes/28/08/README.md)
-- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
-- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
-- [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
+- [29.07 · Preparar un manuscrito para revisión](../classes/29/07/README.md)
+- [29.08 · Cartas de respuesta a revisores](../classes/29/08/README.md)
+- [29.09 · Gestión de revisiones y decisiones editoriales](../classes/29/09/README.md)
+- [29.10 · Plataformas editoriales: OJS y otras](../classes/29/10/README.md)
+- [30.05 · Gestión de colaboraciones y evaluación](../classes/30/05/README.md)
 - [19.09 · Lectura beta y lectura de dictamen](../classes/19/09/README.md)
 
 **Evidencia al cerrar la etapa:** diagrama del flujo de un envío con plazos, roles y estados, probado en una plataforma de pruebas.
 
 ### Etapa 3 · Producción y referencias
 
-**Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
+**Partes:** [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) y [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
 
-- [28.11 · JATS XML: fundamentos](../classes/28/11/README.md)
-- [28.12 · Flujo de producción con XML](../classes/28/12/README.md)
-- [28.13 · Citas, referencias y gestores bibliográficos](../classes/28/13/README.md)
-- [28.14 · Estilos de referencia y normalización](../classes/28/14/README.md)
-- [28.15 · Figuras, tablas y datos suplementarios](../classes/28/15/README.md)
+- [29.11 · JATS XML: fundamentos](../classes/29/11/README.md)
+- [29.12 · Flujo de producción con XML](../classes/29/12/README.md)
+- [29.13 · Citas, referencias y gestores bibliográficos](../classes/29/13/README.md)
+- [29.14 · Estilos de referencia y normalización](../classes/29/14/README.md)
+- [29.15 · Figuras, tablas y datos suplementarios](../classes/29/15/README.md)
 - [19.07 · Corrección de pruebas](../classes/19/07/README.md)
 
 **Evidencia al cerrar la etapa:** artículo en JATS válido, con referencias normalizadas y figuras con alternativas.
 
 ### Etapa 4 · Identificadores, derechos e indexación
 
-**Partes:** [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md), [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+**Partes:** [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md), [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) y [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
-- [27.03 · ISSN, DOI, ORCID y otros identificadores](../classes/27/03/README.md)
-- [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
-- [28.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/28/21/README.md)
-- [36.10 · Copyright, copyleft y Creative Commons](../classes/36/10/README.md)
-- [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md)
-- [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)
-- [28.22 · Repositorios institucionales](../classes/28/22/README.md)
+- [28.03 · ISSN, DOI, ORCID y otros identificadores](../classes/28/03/README.md)
+- [28.18 · Datos de autoridad y control de nombres](../classes/28/18/README.md)
+- [29.21 · Derechos de autor y licencias Creative Commons en ciencia](../classes/29/21/README.md)
+- [37.10 · Copyright, copyleft y Creative Commons](../classes/37/10/README.md)
+- [29.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/29/17/README.md)
+- [30.12 · Indexación y visibilidad de revistas](../classes/30/12/README.md)
+- [29.22 · Repositorios institucionales](../classes/29/22/README.md)
 
 **Evidencia al cerrar la etapa:** ficha de revista (ISSN, DOI, licencias, políticas) y lista de requisitos para dos índices.
 
 ### Etapa 5 · Integridad, apertura y preservación
 
-**Partes:** [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md)
+**Partes:** [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) y [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md)
 
-- [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
-- [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)
-- [28.16 · Datos abiertos y reproducibilidad](../classes/28/16/README.md)
-- [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)
-- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
+- [29.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/29/19/README.md)
+- [29.20 · Retractaciones y correcciones](../classes/29/20/README.md)
+- [29.16 · Datos abiertos y reproducibilidad](../classes/29/16/README.md)
+- [29.23 · Preprints y ciencia abierta](../classes/29/23/README.md)
+- [30.13 · Archivo y preservación de números anteriores](../classes/30/13/README.md)
 
 **Evidencia al cerrar la etapa:** protocolo de actuación ante sospecha de mala conducta, corrección y retractación, y plan de preservación.
 
 ### Etapa 6 · Seguimiento y cierre
 
-**Partes:** [Parte 42 · Datos, analítica y economía editorial](../partes/42-datos-analitica-y-economia-editorial.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
+**Partes:** [Parte 43 · Datos, analítica y economía editorial](../partes/43-datos-analitica-y-economia-editorial.md) y [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
-- [28.18 · Indicadores bibliométricos y su crítica](../classes/28/18/README.md)
-- [42.05 · Panel de control editorial](../classes/42/05/README.md)
-- [42.09 · Visualización de datos editoriales](../classes/42/09/README.md)
-- [28.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/28/30/README.md)
-- [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
+- [29.18 · Indicadores bibliométricos y su crítica](../classes/29/18/README.md)
+- [43.05 · Panel de control editorial](../classes/43/05/README.md)
+- [43.09 · Visualización de datos editoriales](../classes/43/09/README.md)
+- [29.30 · Proyecto: dossier editorial de un artículo hasta su publicación](../classes/29/30/README.md)
+- [30.14 · Proyecto: plan editorial de una revista](../classes/30/14/README.md)
 
 **Evidencia al cerrar la etapa:** tablero con plazos medios, tasa de aceptación y distribución de decisiones, más expediente de un artículo publicado.
 

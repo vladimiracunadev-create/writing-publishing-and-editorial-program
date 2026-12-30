@@ -82,19 +82,19 @@ Trabaja en estudios jurídicos, en departamentos legales de grupos editoriales, 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
-  - [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
-  - [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md)
-  - [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md)
-  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
-  - [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md)
-  - [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
-  - [36.22 · Proyecto: matriz de derechos de un título](../classes/36/22/README.md)
-- **[Parte 31 · Localización, traducción e internacionalización](../classes/31/01/README.md)**
-  - [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
-  - [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
-  - [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
-  - [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md)
+- **[Parte 37 · Propiedad intelectual y derechos](../classes/37/01/README.md)**
+  - [37.01 · Derecho de autor: principios](../classes/37/01/README.md)
+  - [37.03 · Obra, titularidad y obra por encargo](../classes/37/03/README.md)
+  - [37.05 · Excepciones y límites: cita, parodia, educación](../classes/37/05/README.md)
+  - [37.06 · Contrato de edición: cláusulas](../classes/37/06/README.md)
+  - [37.13 · Permisos de imágenes, textos y música](../classes/37/13/README.md)
+  - [37.18 · Derechos e inteligencia artificial](../classes/37/18/README.md)
+  - [37.22 · Proyecto: matriz de derechos de un título](../classes/37/22/README.md)
+- **[Parte 32 · Localización, traducción e internacionalización](../classes/32/01/README.md)**
+  - [32.05 · Traducción y derechos: licencias y contratos](../classes/32/05/README.md)
+  - [32.06 · Cómo vender derechos de traducción](../classes/32/06/README.md)
+  - [32.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/32/17/README.md)
+  - [32.18 · Mercados y territorios editoriales](../classes/32/18/README.md)
 
 ## 📈 Progresión de carrera
 

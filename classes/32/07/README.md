@@ -1,420 +1,402 @@
 <div align="center">
 
-# 📗 Clase 32.07 — Corrección asistida
+# 📗 Clase 32.07 — Ferias internacionales de derechos
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 7 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 7 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.06](../../32/06/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.08 →](../../32/08/README.md)**
+**[← Clase 32.06](../../32/06/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.08 →](../../32/08/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Traes de Lengua: gramática, ortografía y puntuación las normas básicas y la costumbre de consultarlas; de Corrección y edición profesional, la distinción entre corrección de estilo, ortotipográfica y de pruebas, la hoja de estilo y el respeto a la voz. De este bloque, dos prevenciones que hoy pesan mucho: la asistencia exige que una persona juzgue cada cambio, y una herramienta no consulta la norma aunque escriba como si la citara.
+En Cómo vender derechos de traducción armaste un dossier: hoja de derechos, sinopsis, muestra, destinatarios y seguimiento. Ahora ese material sale a un lugar donde muchas editoriales y agencias están a la vez. Traes la regla de no ofrecer lo que no puedes conceder, el criterio de afinidad de catálogo y la idea de que cada respuesta se registra.
 
-El caso es inventado. Inés Villalba corrige un libro de crónicas de una autora argentina. Para ganar tiempo pasa una página por un asistente y pide: «corrige los errores». Recibe un texto limpio, fluido y sin avisos. Al compararlo línea a línea descubre que se arreglaron dos tildes y una concordancia; que «vos sabés» se convirtió en «tú sabes»; que «los chicos» pasó a «los niños»; que una coma desaparecida cambió el sentido de una frase sobre quiénes perdieron la casa; y que la herramienta explicó un cambio citando una regla que no existe.
+El caso conductor es el de Sebastián Delgado, personaje inventado. Sebastián dirige un sello de libro ilustrado de naturaleza y decide ir por primera vez a una feria internacional porque «allí se venden los derechos». Reserva un viaje, lleva cien catálogos y ningún calendario de reuniones. Pasa tres días esperando en los pasillos, entrega setenta catálogos a quien pasa y regresa con un puñado de tarjetas que no sabe a quién corresponden. No fracasó la feria. Fracasó la preparación: no había objetivo, ni citas, ni forma de registrar lo hablado.
 
-El artefacto de la clase es `registro-correccion.md`: la corrección de una página con cada sugerencia aceptada o rechazada y su motivo.
+Vas a producir `plan-feria.md`: un plan de participación en una feria de derechos con agenda de citas, fichas de título y seguimiento.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir error objetivo, preferencia de estilo, cambio de sentido y variedad legítima.
-2. Pedir sugerencias localizadas y revisables en lugar de un texto reescrito.
-3. Comparar dos versiones para detectar cambios no anunciados.
-4. Verificar una regla en una obra normativa antes de aceptarla.
-5. Proteger la variedad lingüística, los nombres y las citas textuales.
-6. Registrar cada decisión con un motivo que otra persona pueda revisar.
-7. Estimar qué errores escapan a la herramienta y qué pasada humana sigue siendo necesaria.
+1. Explicar qué ocurre en una feria de derechos y qué no suele ocurrir allí.
+2. Decidir si conviene asistir, con qué formato y con qué objetivo medible.
+3. Comparar ferias por público, tema, mercado, costo y calendario usando información oficial vigente.
+4. Construir una agenda de citas con tiempos realistas y margen.
+5. Preparar fichas de título e interlocutor y una presentación breve.
+6. Conducir una reunión escuchando y cerrando un siguiente paso concreto.
+7. Organizar el seguimiento y evaluar la participación después.
 
 ## Por qué importa
 
-La corrección es la última red antes del lector. Una errata se nota y resta confianza; un cambio de sentido introducido por quien debía protegerlo es peor, porque nadie lo busca. La firma de la corrección dice que alguien miró.
+Las ferias concentran en pocos días a personas que trabajan en derechos desde muchos países. Para un sello pequeño, es una oportunidad de conocer editores que no conocería por correo y de entender qué buscan. También es cara: inscripción, viaje, alojamiento, material y, sobre todo, tiempo. Ir sin plan gasta todo eso y suele dar resultados pobres, que luego se atribuyen a la feria.
 
-Las herramientas ayudan de verdad: ven la tilde que el ojo cansado salta, la palabra duplicada, la concordancia rota por una reescritura. Pero devuelven con la misma seguridad el acierto y el daño, y cuando entregan el texto ya cambiado esconden las decisiones. El tiempo que parece ahorrarse se gasta, o debería gastarse, en comparar.
+Además, la feria es un lugar de relaciones. Lo que se promete en una mesa se recuerda. Quien envía lo prometido en plazo gana reputación; quien no, la pierde ante una comunidad que volverá a encontrarse el año siguiente.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Detección de erratas | Reconoce formas improbables | Ahorra atención en lo mecánico |
-| Sobrenormalización | Acerca el texto a lo más frecuente | Borra voz y variedad |
-| Cambio de sentido | Reordena, puntúa o sustituye | Puede invertir lo que se afirma |
-| Regla inventada | La explicación también es generada | No sirve como autoridad |
-| Cambios silenciosos | Devuelve texto sin marcas | Obliga a comparar |
-| Registro | Motivo por decisión | Permite revisar y aprender |
+| Objetivo | Define qué cuenta como éxito | Evita ir a «estar» |
+| Elección de feria | Público y mercado afines | El lugar equivocado no se arregla con esfuerzo |
+| Agenda | Citas pedidas con antelación | La mayoría del interés se decide antes de llegar |
+| Fichas | Información corta y precisa | Permiten hablar sin improvisar |
+| Seguimiento | Registro y envíos en plazo | Ahí se convierte el contacto en acuerdo |
 
 ## La idea, paso a paso
 
-### Qué es corregir
+### Qué es una feria de derechos
 
-**Corregir** es intervenir en un texto para que cumpla las normas de la lengua y las decisiones de la obra sin traicionar lo que quiere decir. La segunda mitad de la definición es la que la herramienta no puede garantizar.
+Una **feria del libro** puede abrir sus puertas al público, vender ejemplares, organizar presentaciones y también reservar espacios para profesionales. Una **feria de derechos**, o la parte profesional de una feria general, reúne a editoriales, agencias, scouts e instituciones para presentar catálogos y conversar sobre licencias. Los acuerdos rara vez se firman allí. Lo habitual es iniciar o retomar conversaciones que se concretan semanas o meses después.
 
-En el oficio se distinguen varias capas. La corrección **ortotipográfica** atiende ortografía, puntuación y convenciones tipográficas: comillas, rayas, cursivas, cifras. La de **estilo** atiende claridad, repeticiones, concordancias, coherencia del registro. La de **pruebas** revisa la versión maquetada: líneas cortadas, viudas, errores introducidos al componer. Cada capa admite una ayuda distinta. Un asistente de texto puede proponer en las dos primeras; en pruebas ve el texto pero a menudo no la página.
+Las salas de derechos suelen tener mesas numeradas para reuniones cortas, a veces de unos veinte o treinta minutos según la feria y la agenda. Muchas reuniones se piden antes. La persona que llega sin citas depende del azar y de la paciencia de los demás.
 
-Corregir no es editar. Mover un capítulo o pedir que un personaje tenga más motivo pertenece a la edición, que veremos en la clase siguiente. Cuando una «corrección» reescribe párrafos, ha cambiado de oficio sin avisar.
+**Contraejemplo.** Sebastián cree que colocar catálogos en un puesto y esperar es vender derechos. Los editores que buscan libros llegan con la agenda llena; quien pasa sin cita suele ser público o un profesional con otro objetivo.
 
-### Cuatro clases de cambio
+### Ferias que conviene conocer
 
-Ante cada sugerencia, pregúntate a cuál pertenece.
+Hay ferias generales con gran componente profesional y ferias especializadas. Entre las más citadas en el sector están la de Fráncfort, de alcance general; la de Londres, de fuerte actividad profesional en primavera; la de Bolonia, centrada en libro infantil y juvenil; y la de Guadalajara, de gran peso para el mundo hispanohablante. Las fechas, sedes, tarifas y requisitos cambian; consulta siempre la web oficial de la edición a la que vayas.
 
-**Error objetivo.** La norma no admite la forma: «habían muchas personas» donde corresponde «había», «a ver» confundido con «haber». Se acepta tras comprobar que no es deliberado, por ejemplo en el habla de un personaje.
+Como ejemplo de lo que hay que comprobar, al consultar el 2026-12-26 las páginas oficiales anunciaban para 2027: Bolonia del 5 al 8 de abril, Londres del 16 al 18 de marzo en el recinto ExCeL, y Fráncfort del 6 al 10 de octubre. Verifica antes de reservar, porque estos datos pueden cambiar. La Feria Internacional del Libro de Guadalajara publica un reglamento de su centro de derechos para cada edición, con inscripción, tarifas y condiciones de cancelación; esas condiciones también se revisan cada año.
 
-**Preferencia de estilo.** Ambas formas son correctas: «quizá» o «quizás», «el proceso de revisión» o «la revisión». Decide la hoja de estilo o la autora, no la herramienta.
+Elegir bien no es elegir la más famosa. Es la que reúne a tus interlocutores probables. Un sello de libro infantil encontrará en una feria especializada en ese género a muchos más editores afines que en una general. Uno que vende a mercados americanos de habla hispana tendrá razones para priorizar una feria regional fuerte en ese mundo.
 
-**Cambio de sentido.** La sugerencia altera lo que se afirma, aunque sea gramatical. Una coma, un sinónimo, el orden de una negación. Se rechaza o se consulta.
+### El calendario hacia atrás
 
-**Variedad legítima.** La forma es propia de una región, un grupo o un registro: voseo, seseo reflejado, «coger» según el país, leísmos admitidos en ciertos casos, léxico local. No es error por ser menos frecuente en lo que aprendió el modelo.
+La feria empieza meses antes. Planificar hacia atrás desde la primera fecha del evento evita descubrir a última hora que la muestra no está o que la inscripción cerró. Un esquema orientativo, que debes ajustar a los plazos oficiales de tu feria: primero se decide y se inscribe, comprobando fechas límite y requisitos de visado; después se cierran los títulos y se encargan las muestras; luego se piden las citas; más tarde se cierran las fichas y los materiales; y en la última semana se confirman las reuniones y se prueba cualquier dispositivo que vayas a usar.
 
-Las fronteras no siempre son nítidas, y por eso el registro anota el motivo y no solo el veredicto.
+![Secuencia de cinco fases de la participación en una feria: decidir si ir, pedir citas, preparar fichas, reunirse y hacer seguimiento](../../../assets/diagramas/clases/32-07-1.svg)
 
-### Sobrenormalización
+La secuencia une el antes, el durante y el después en un solo trabajo de cinco fases. Sostiene que la reunión es la fase más corta y depende de las otras cuatro. Deja de valer como orden estricto cuando surgen oportunidades inesperadas: una cita de última hora puede aceptarse si tienes las fichas listas, justo porque las preparaste.
 
-Una herramienta de este tipo favorece lo probable. Lo raro pero correcto le parece sospechoso, y lo acerca a una lengua media: oraciones de longitud pareja, léxico neutro, conectores explícitos, un español sin lugar. A eso se le puede llamar **sobrenormalización**.
+El calendario debe incluir además las tareas que no son de la feria: la editorial sigue publicando, la autora pregunta, las pruebas esperan. Reserva horas y nombra responsables, incluido quién atiende la oficina mientras viajas.
 
-El daño es acumulativo. Cada cambio aislado parece inocente; cien cambios así producen un libro que podría haber escrito cualquiera. En las crónicas que corrige Inés, el voseo no es un adorno: sitúa la voz. Sustituirlo cambia quién habla.
+### Antes de decidir: objetivo y costo
 
-La defensa empieza en la petición: decir la variedad del texto, lo que no debe tocarse y que ante la duda señale sin cambiar. Y termina en la comparación, porque la petición reduce el desvío y no lo elimina.
+Define un objetivo que pueda evaluarse: «conocer a ocho editoriales de dos mercados y enviar a cuatro el texto completo», «renovar relación con tres agencias», «entender qué se compra en libro de naturaleza en dos idiomas». Un objetivo como «vender derechos» no permite saber si se logró.
 
-### El sentido y la puntuación
+Luego calcula el costo total: inscripción o puesto, viaje, alojamiento, comidas, material, envíos, traducciones de muestra y el valor de los días que no trabajarás en la editorial. Compara con lo que podrías hacer a distancia: reuniones en línea, envíos dirigidos, catálogos digitales. Si el objetivo es informar, una misión de prospección como visitante puede bastar; si es mantener una relación que ya existe, la presencia puede ser decisiva.
 
-La frase de la página de Inés decía:
+![Comparación entre ir con puesto propio, compartir un espacio colectivo y asistir como visitante con citas](../../../assets/diagramas/clases/32-07-2.svg)
 
-> «Los vecinos, que no tenían papeles, perdieron la casa».
+La comparación muestra tres modos de participar y lo que cuesta cada uno. La conclusión es que más visibilidad no significa mejores resultados si la agenda está vacía. Deja de valer cuando hay ayudas institucionales, colectivos sectoriales o programas de profesionales que cambian el cálculo; busca las convocatorias vigentes de tu país y de la feria, y no des por hecho que existen.
 
-La versión devuelta:
+### Pedir las citas
 
-> «Los vecinos que no tenían papeles perdieron la casa».
+La mayoría de las reuniones se piden con semanas de antelación; las agendas de derechos de algunas personas se llenan pronto. El correo de cita es breve: quién eres, por qué quieres verla (una referencia real a su catálogo), dos o tres títulos con una línea cada uno, propuesta de franjas horarias y una salida cómoda. No adjuntes archivos pesados. Indica tu zona horaria si la reunión fuera en línea.
 
-En la primera, todos los vecinos carecían de papeles y todos perdieron la casa. En la segunda, solo perdieron la casa aquellos que carecían de papeles. Se quitaron dos comas y cambió cuántas familias se quedaron en la calle. Ningún corrector automático puede saber cuál es cierta: lo sabe la autora o los documentos.
+Ejemplo ficticio:
 
-Otros puntos donde el sentido se escapa: las negaciones («no solo», «tampoco»), los cuantificadores («casi», «apenas», «algunos»), el alcance de «solo», los posesivos con dos antecedentes, los tiempos verbales que ordenan hechos, los modales («puede» no es «debe»). Lee esas zonas con la versión original al lado.
+> Hola, Ana: estaré en la feria y me gustaría mostrarle dos libros ilustrados de naturaleza que creo que pueden interesar a su colección de divulgación infantil. Uno trata la vida en una charca a lo largo de un año; el otro, los árboles de ciudad. ¿Le viene bien el miércoles a las 11:00 o a las 15:30? Si no hay hueco, puedo enviarle la ficha después. Un saludo, Sebastián Delgado.
 
-![Matriz que cruza si un cambio afecta al sentido con si puede comprobarse contra una norma, para decidir cuánta atención exige cada sugerencia](../../../assets/diagramas/clases/32-07-2.svg)
+Lleva un registro de lo que pides, lo que aceptan y lo que rechazan. Confirma unos días antes. Si alguien no puede, propón la alternativa de enviar material.
 
-La matriz cruza si el cambio afecta al sentido con si hay norma que lo resuelva. Sostiene un reparto de atención: el cuadrante sin norma y con sentido es el de mayor riesgo, porque ahí la herramienta opina y parece corregir. No sirve como filtro automático, ya que para saber en qué cuadrante cae un cambio hay que haberlo leído.
+### La agenda
 
-### Reglas que no existen
+Una agenda realista deja huecos. Las reuniones se alargan, los pabellones son grandes y los desplazamientos toman tiempo. Comprueba la ubicación de cada mesa y no encadenes reuniones en extremos opuestos sin margen. Reserva un bloque para escuchar charlas o recorrer stands con intención, y uno para comer.
 
-Cuando pides que explique, el asistente redacta una justificación. Puede ser correcta, parcial o inventada, y suena igual en los tres casos: «la RAE establece que…». No aceptes una norma por la explicación. Ábrela.
+Una tabla sencilla basta: hora, lugar, persona, editorial, títulos a mostrar, objetivo de la reunión, material prometido, siguiente paso. Las tres últimas columnas se llenan durante y justo después.
 
-Para el español, las referencias de partida son la *Ortografía* y la *Nueva gramática* de la Real Academia Española y la Asociación de Academias, el *Diccionario de la lengua española* y el *Diccionario panhispánico de dudas*. Para convenciones editoriales, la hoja de estilo de la casa y los manuales que esta adopte. Cuando la norma admite dos opciones, el registro lo dice: «ambas válidas; se mantiene la de la autora».
+### Las fichas de título y de interlocutor
 
-Verificar no siempre es rápido. Una duda de gramática puede llevar diez minutos. Ese tiempo es parte de la corrección, y una estimación que no lo cuente engaña.
+La **ficha de título** es una hoja con la información imprescindible: título y traducción orientativa, autoría, fecha, formato, extensión, público, argumento en tres líneas, razones de interés, derechos disponibles por idioma y territorio, derechos ya licenciados, material que puedes enviar y contacto. Para libro ilustrado, una o dos imágenes con permiso.
 
-### Cómo pedir
+La **ficha de interlocutor** es para ti: qué publica, qué ha comprado, qué le interesó la última vez, qué dijo que no quiere, idiomas, a quién reporta si lo sabes. Sirve para no repetir lo ya contado y para elegir qué enseñar. Trata estos datos personales con cuidado y según la ley aplicable de protección de datos; no escribas en una ficha nada que no te gustaría que la persona leyera.
 
-La forma de la respuesta determina si podrás revisarla.
+### La presentación corta
 
-![Comparación entre recibir el texto reescrito, una lista de sugerencias o cambios marcados sobre el documento, según lo que permiten revisar](../../../assets/diagramas/clases/32-07-3.svg)
+Cada título necesita una frase que alguien pueda repetir a otra persona. No es un eslogan; es una descripción precisa. «Un año en una charca contado por una niña que mide lo que cambia cada mes» es mejor que «una obra única sobre la naturaleza». Prepara además una versión de un minuto, en el idioma en que hablarás o con una nota de ayuda. Practícala en voz alta.
 
-La comparación ordena tres formas de recibir el trabajo. Sostiene que cuanto más visible sea cada cambio, menor es el riesgo de aceptar sin decidir, aunque cueste más manejarlo. No dice cuál es más precisa: la misma herramienta puede equivocarse igual en las tres, y lo que cambia es tu posibilidad de verlo.
+Acompaña la frase con una pregunta: «¿Qué está buscando en divulgación para esta edad?». La respuesta te dirá qué mostrar. Una reunión de venta es sobre todo una conversación para descubrir el encaje.
 
-Una instrucción útil:
+### Material que llevar y material que enviar
 
-> El texto es una crónica en español rioplatense con voseo. Señala solo faltas de ortografía, concordancias y puntuación dudosa. No reescribas ni cambies léxico, tratamiento ni orden. Para cada caso, copia la frase, indica qué dudas y propone el cambio mínimo. Si una forma puede ser regional o deliberada, dilo. Si no encuentras nada, dilo.
+No todo debe viajar en papel. Lleva pocos objetos, los que cuentan el libro mejor que cualquier explicación: un ejemplar del título principal, una ficha impresa por título y tu contacto. El resto se envía después, a quien lo pidió. Los catálogos pesan, se pierden y a menudo quedan en la papelera del pabellón.
 
-Pide párrafos cortos por vez, numerados. Con bloques largos aumentan las omisiones y es más difícil ubicar los avisos.
+En digital, ten una carpeta con nombres claros: ficha, sinopsis, muestra, imágenes autorizadas. Comprueba que los archivos abren sin conexión en tu dispositivo, porque la red del recinto puede fallar. Lleva también la hoja de derechos, que es para ti y no para enseñar. Si tienes libros ilustrados, una tableta con las páginas en orden evita pasar hojas en desorden.
 
-### Comparar siempre
+El material tiene derechos. Las imágenes y las muestras solo pueden enseñarse o enviarse si tienes permiso; una ilustración que no has autorizado no debe circular ni siquiera como referencia.
 
-Si la herramienta devolvió texto, usa la función de comparación de documentos del procesador, que marca inserciones y supresiones. No compares a ojo: el ojo lee lo que espera. Comprueba que también se vean los cambios de puntuación, espacios, comillas y rayas, que a veces quedan disimulados.
+### Durante la reunión
 
-Vigila en particular las citas textuales. Una cita de otra persona no se corrige aunque contenga errores; se deja como está y, si conviene, se indica con «sic» o en nota. Los asistentes suelen arreglarlas. Lo mismo con títulos de obras, nombres propios, direcciones, códigos y fragmentos en otra lengua.
+Empieza recordando quién eres y por qué pediste la cita. Escucha antes de desplegar el catálogo. Muestra dos o tres cosas, no veinte. Deja que la persona pregunte. Si no sabes una respuesta, dilo y promete enviarla; no improvises derechos, precios o fechas.
 
-### La decisión y su registro
+Termina con un siguiente paso concreto y quién lo hace: «le envío la muestra de la charca el lunes; usted me dice antes de fin de mes si quiere el texto completo». Anótalo en cuanto salga la persona. Con cinco reuniones en un día, la memoria mezcla.
 
-![Secuencia de cinco pasos para cada sugerencia de corrección: localizar el cambio, clasificarlo, consultar la norma o la hoja de estilo, decidir y registrar el motivo](../../../assets/diagramas/clases/32-07-1.svg)
+No presiones para una decisión. Una respuesta de «lo miraremos» es normal. Tampoco prometas exclusividad en una mesa: esas decisiones requieren tiempo y, a veces, la aprobación del autor.
 
-La secuencia se recorre por cada cambio. Sostiene que la decisión incluye una consulta y un motivo escrito, no solo un clic. Se vuelve impracticable si se aplica con el mismo detalle a cientos de erratas idénticas: en ese caso se agrupan («doce tildes en adverbios terminados en -mente mal puestas: rechazadas todas, no llevan tilde salvo que la lleve el adjetivo») y se revisa una muestra.
+### Notas que sirven después
 
-El registro tiene columnas: número, ubicación, original, sugerencia, tipo, decisión, motivo. Los motivos son breves y comprobables: «concordancia sujeto-verbo», «voseo de la autora», «cambia a quiénes afecta», «cita textual». «Suena mejor» no es un motivo; «evita repetir "casa" en la misma línea, aceptado por la autora» sí.
+La calidad del seguimiento depende de lo que apuntas en los dos minutos posteriores a cada reunión. Una nota útil recoge cuatro cosas: qué le interesó y por qué, qué objetó, qué prometiste con fecha y qué datos de su catálogo aprendiste. Escribe en frases completas, no en palabras sueltas que no entenderás en un mes. «Charca: le gusta el enfoque de mediciones; le preocupa la extensión; envío muestra el lunes» vale mucho más que «charca, ok, muestra».
 
-El registro sirve para que la autora discuta con fundamento, para que otra correctora continúe y para que aprendas qué clase de errores produce la herramienta con tus textos.
+Distingue hechos de impresiones. «Dijo que tienen un plazo de decisión largo» es un hecho sobre lo que oíste; «parece interesada» es una impresión tuya. Marca la diferencia, porque dentro de tres meses no recordarás cuál era cuál y podrías planear sobre una esperanza. Si tienes un sistema compartido con tu equipo, vuelca las notas cada noche; una libreta que solo tú entiendes no sirve cuando te enfermas o alguien más debe responder.
 
-### Lo que se le escapa
+### Reuniones difíciles
 
-Los asistentes omiten. Palabras reales mal usadas en contexto («deshecho» por «desecho»), un nombre mal escrito de forma coherente, una cifra errónea, una nota que remite a la página equivocada, una frase que falta entera. No sabes cuántas quedan.
+No todas salen bien. Puede ocurrir que la persona llegue tarde o tenga la cabeza en otra cosa. Acorta: di las dos cosas esenciales y propón enviar el resto. Puede ocurrir que critique el libro con dureza. No discutas; pregunta qué le preocupa exactamente y anótalo. A veces es información útil sobre su mercado.
 
-Por eso la pasada automática no sustituye una lectura humana completa; puede preceder a ella para limpiar lo evidente o seguirla para buscar descuidos. Si pasa antes, la correctora ve un texto ya modificado y con más aspecto de terminado, lo que puede relajar la atención. Si pasa después, sus sugerencias se comparan con un juicio ya formado. Elige el orden sabiendo eso, y prueba con errores sembrados en una copia para conocer qué categorías detecta.
+Puede ocurrir que pida algo que no puedes prometer, como un cambio de cubierta, de título o de contenido. Responde que lo consultarás con la autora y con quien corresponda. Puede ocurrir que haga una oferta verbal entusiasta. Agradece, pide que la envíe por escrito con condiciones y no cuentes el libro como vendido.
 
-### Ayudas que ya estaban
+Y puede ocurrir que la conversación derive hacia un proyecto distinto, como una serie o un encargo. Escúchalo, pero no comprometas capacidad que no has calculado. Una frase como «me interesa, lo estudio y te respondo» es honesta y suficiente.
 
-El corrector ortográfico, las búsquedas de dobles espacios, las listas de términos de la hoja de estilo y las expresiones de búsqueda resuelven muchas cosas de forma predecible y sin enviar el texto a ningún sitio. Úsalos primero. El asistente generativo aporta cuando la duda depende del contexto, y ahí mismo es donde más hay que vigilarlo.
+### Hablar en otro idioma
 
-### La hoja de estilo como contrato de la página
+Las reuniones de derechos suelen celebrarse en la lengua de trabajo que comparten las partes, a menudo el inglés pero no siempre. Si tu dominio es limitado, prepara las frases clave: qué ofreces, qué derechos, qué plazo, qué enviarás. Repite los acuerdos al final y pide que confirmen. Si usas intérprete, preséntalo, habla en frases cortas y mira a tu interlocutor, no a quien traduce. Un intérprete no es responsable de tus promesas; las haces tú.
 
-Antes de corregir, escribe lo que ya está decidido: variedad, tratamiento, comillas, cifras, mayúsculas, extranjerismos, grafías de nombres. Sirve para ti y para la petición. Cuando una sugerencia contradiga la hoja, se rechaza sin más debate; cuando muestre un caso no previsto, se añade a la hoja con su decisión. La herramienta puede señalar incumplimientos de la hoja si se la entregas, con las mismas cautelas de la clase sobre consistencia.
+Confirma luego por escrito lo hablado, en una nota breve. El correo de seguimiento, con las condiciones y los envíos, resuelve malentendidos de idioma antes de que crezcan.
 
-### Autoría, consentimiento y declaración
+### Presupuesto y decisión, con números ficticios
 
-El texto corregido sigue siendo de su autora. Antes de enviarlo a un servicio externo necesitas permiso, porque el contrato de corrección puede no preverlo y el manuscrito es inédito. Informa de qué herramienta usarás y para qué. Si la regla aplicable distingue asistencia de generación, una corrección revisada cambio a cambio suele caer en asistencia; una reescritura aceptada en bloque, no necesariamente.
+Para ver cómo se razona, supón, con cifras inventadas que no representan ningún mercado, que la participación cuesta en total 100 unidades entre inscripción, viaje y alojamiento, y que ofreces una coedición que, si prospera, dejaría un margen de 40 unidades por idioma. Si esperas como mucho una licencia en dos años, la feria no se justifica solo por ese negocio. Puede justificarse si además mantiene relaciones que generan otras ventas, si investiga mercados o si cuenta con ayudas verificadas. Escribe qué peso das a cada cosa. Si no puedes nombrar el beneficio, es una visita de cortesía cara.
 
-### Corregir según el género
+No uses esos números como referencia: los tuyos saldrán de presupuestos reales y de tu historial, que es el dato que irás construyendo al evaluar cada participación.
 
-La misma sugerencia merece decisiones opuestas según el texto. En un **manual técnico** la repetición de un término es una virtud: llamar «panel» siempre al panel evita que el lector busque dos cosas. Si la herramienta propone sinónimos para «mejorar el estilo», daña la utilidad. Conviene decirlo en la petición y rechazar cualquier variación de términos fijados.
+### Ir a comprar, no solo a vender
 
-En **narrativa** el diálogo admite faltas, muletillas y frases sin terminar. Una corrección que completa las oraciones de un personaje nervioso destruye la escena. Marca los diálogos y la voz del narrador como zonas donde solo se señalan descuidos evidentes, como una tilde o una palabra duplicada que no parezca intencionada.
+El mismo evento sirve para buscar libros que traducir. Si tu objetivo incluye comprar, la preparación cambia de signo: defines qué línea quieres reforzar, qué lectores, qué extensión y qué presupuesto tienes, y pides reuniones a editoriales y agencias con catálogos afines. En cada mesa preguntas qué derechos están libres en español y en qué territorios, qué muestra pueden enviar, si el libro tiene ayudas de traducción vigentes, qué materiales gráficos se incluyen y cuánto costaría una coedición.
 
-En **poesía** casi todo lo que parece error puede ser decisión: ausencia de puntuación, mayúsculas irregulares, cortes de verso, neologismos. Aquí la ayuda automática tiene muy poco que ofrecer y bastante que estropear. Si se usa, que sea para preguntar por dobles espacios o caracteres extraños, y siempre contra la versión de la autora.
+Quien compra también debe ser prudente con las promesas. No confirmes una oferta en la mesa sin calcular: traducción, derechos, imprenta, permisos de imágenes y un margen de riesgo. Di que estudiarás el material y da un plazo. La clase de derechos te permite leer después las condiciones con las cuatro preguntas, y la de localización, estimar qué habrá que adaptar.
 
-En **textos académicos** se añaden referencias, abreviaturas y fórmulas. Un corrector automático puede «arreglar» un título de obra en otra lengua o cambiar el formato de una cita bibliográfica. Exclúyelos de la petición y revísalos con la norma de citación que corresponda.
+Lleva la misma disciplina de registro. Un comprador que dijo «me interesa» a diez agencias y no respondió a ninguna pierde credibilidad tanto como un vendedor que no envía lo prometido. Y conviene saber decir que no: un libro que te gusta puede no caber en tu catálogo, y decirlo pronto ahorra trabajo a ambas partes.
 
-En **textos con consecuencias**, como instrucciones de seguridad, dosis, cláusulas o bases de un concurso, ningún cambio de redacción se acepta sin la persona responsable del contenido. Cambiar «deberá» por «podrá» o «y» por «o» modifica obligaciones.
+### Cómo se cuida la información confidencial
 
-### Errores que la propia corrección introduce
+En las mesas se comentan cosas que no son públicas: un libro aún sin anunciar, una oferta en curso, la intención de una editorial de abrir una colección. Ese conocimiento se entrega en confianza. No lo repitas a la competencia, no lo publiques en redes y no lo conviertas en argumento para presionar a un tercero. En tus notas, marca qué es confidencial y quién puede verlo. Si un colega de tu sello solo necesita saber que habrá seguimiento, no le copies los detalles.
 
-Toda intervención puede crear un fallo nuevo. Al corregir una concordancia queda un artículo sin ajustar; al mover un inciso, un pronombre pierde su antecedente; al sustituir una palabra aparece una repetición tres líneas más abajo. Con sugerencias automáticas aplicadas una a una, el riesgo crece porque cada propuesta se calculó sobre la frase anterior al cambio.
+Cuida también tus propios materiales. No dejes hojas de derechos a la vista en la mesa, no conectes dispositivos ajenos sin verificar y no envíes el texto completo por canales que no controles. La discreción es parte de la reputación.
 
-Por eso, terminadas las decisiones, se relee el párrafo entero en la versión final, de corrido y sin mirar la tabla. Es la única forma de ver el texto como lo verá quien lee. Si el tiempo alcanza para una sola relectura, que sea esta y no una segunda pasada automática.
+### La feria como información
 
-### Los caracteres que no se ven
+Aunque no se cierre nada, se aprende. Escucha qué temas se piden, qué formatos, qué extensiones se rechazan, qué plazos tiene la gente. Anota tendencias con prudencia: diez comentarios en una feria no son una cifra de mercado. Las estadísticas de compraventa de derechos, cuando existen, tienen su propia metodología y fecha; si las citas, cítalas así.
 
-Parte de la corrección es material: espacios de no separación, guiones de distinta longitud, comillas rectas y tipográficas, el signo de multiplicación frente a la letra equis. Un texto que entra y sale de una interfaz de conversación puede volver con comillas convertidas, rayas sustituidas por guiones, cursivas perdidas y saltos de párrafo alterados. Nada de eso aparece como «corrección», y en maquetación da trabajo.
+### Seguridad, ética y cansancio
 
-Trabaja sobre una copia y aplica los cambios en tu documento original, escribiéndolos tú o aceptándolos uno a uno, en lugar de trasladar bloques devueltos. Si no hay más remedio que pegar, comprueba cursivas, notas, versalitas y signos. Activar la visualización de caracteres ocultos del procesador ayuda a encontrar espacios dobles y tabulaciones.
+Las ferias son intensas. Cuida la hidratación, las pausas y los horarios. Hazte con un sistema para no perder contactos ni materiales. Respeta los códigos de conducta del evento, incluidas las reglas sobre fotografías y sobre acoso. Recuerda que las reuniones se realizan bajo confidencialidad implícita: no repitas a un tercero los planes de compra que te contaron.
 
-### Lo que se corrige en la versión maquetada
+Algunos eventos tienen requisitos de visado o de inscripción anticipada para visitantes extranjeros. Comprueba con tiempo, porque un trámite tardío anula todo el plan.
 
-En pruebas, el objeto cambia. Importan las divisiones de palabra al final de línea, las líneas sueltas, los folios, las cabeceras, las remisiones a páginas y las notas que cambiaron de sitio. Una herramienta que recibe el texto extraído de un archivo maquetado no ve la página, y la extracción misma puede introducir guiones y saltos que no existen. Sus avisos sobre «palabras cortadas» serán en buena parte ruido.
+### Seguimiento
 
-Para pruebas sirven mejor una lectura sobre la página, en pantalla grande o impresa, y búsquedas concretas. Si usas la herramienta para comparar el texto aprobado con el maquetado y detectar pérdidas, comprueba cada diferencia en la página real.
+El seguimiento es donde la feria paga. En los primeros días tras volver: envía lo prometido, con una nota breve que recuerde la conversación; actualiza la hoja de derechos; registra quién pidió qué; responde dudas. Más adelante, un recordatorio cortés a quien no contestó y un cierre cuando corresponda.
 
-### Enseñar con el registro
+![Ciclo de cuatro momentos que se repiten entre ferias: conocer, enviar, responder y volver a encontrarse](../../../assets/diagramas/clases/32-07-3.svg)
 
-El registro tiene un valor que dura más que el libro. Después de tres o cuatro encargos, mira la columna de motivos: qué tipo de sugerencias aceptas casi siempre y cuáles rechazas casi siempre. Con eso puedes afinar la petición, ampliar la hoja de estilo y decidir en qué textos no merece la pena usar la ayuda. Si el ochenta por ciento de las propuestas para una autora son cambios de variedad que rechazas, estás pagando en atención más de lo que recibes. Ese porcentaje hipotético es un ejemplo; el tuyo sale de tus filas.
+El ciclo muestra que una relación de derechos no termina con un envío: vuelve a empezar en el siguiente encuentro. Sostiene que la continuidad pesa más que la intensidad de un solo contacto. Deja de valer si se interpreta como obligación de reunirse siempre; hay relaciones que no prosperan y es legítimo cerrarlas con cortesía.
 
-Sirve también para formar a quien empieza. Revisar juntas veinte decisiones enseña más sobre criterio que una lista de reglas, porque cada fila obliga a decir por qué. Cuida, eso sí, que quien aprende corrija primero sin sugerencias: si ve la propuesta antes de formar su juicio, aprende a aprobar y no a corregir.
+### Evaluar la participación
 
-### Dos pasadas automáticas no son dos personas
+Unos meses después, mira el objetivo. ¿Cuántas reuniones se pidieron, cuántas se hicieron, cuántas generaron envíos, cuántas respuestas, cuántas ofertas? ¿Qué habrías hecho distinto? El resultado puede ser una licencia, una relación nueva o una conclusión útil: ese mercado no compra lo que publicas. Las tres son aprendizaje, pero solo si las escribes.
 
-Es tentador repetir la petición, o usar otra herramienta, y aceptar lo que coincide. La coincidencia orienta poco: ambas pueden favorecer las mismas formas frecuentes y coincidir justamente en normalizar el voseo. Tampoco la discrepancia resuelve nada. La segunda mirada que vale es la de alguien que puede decir por qué, con la norma o la voz de la obra delante.
+### El regreso: las primeras cuarenta y ocho horas
 
-### Consultar a la autora sin abrumarla
+Antes de deshacer la maleta conviene ordenar lo que traes. Reúne tarjetas, notas y fotografías de materiales autorizadas en un solo lugar y empareja cada contacto con su conversación mientras la recuerdas. Separa tres montones: lo que prometiste con fecha, lo que alguien te prometió y lo que solo fue un encuentro cordial sin próximo paso. El primer montón manda, porque tu nombre está en juego.
 
-No todo se consulta. Las erratas claras se corrigen; lo que afecta al sentido, a la voz o a un dato se pregunta. Una buena consulta cabe en tres líneas: la frase original, la duda dicha en términos de lo que entendería un lector y una o dos opciones. «¿Todos los vecinos o solo los que no tenían papeles?» se contesta en segundos. «Revisar puntuación» obliga a la autora a adivinar qué te preocupa.
+Redacta los envíos en orden de compromiso y no de simpatía. Un mensaje corto que diga «como hablamos el martes, le adjunto la muestra de la charca y la ficha; quedo atento a sus preguntas» basta. Si no puedes cumplir una promesa a tiempo, avisa antes de que venza y da una fecha nueva. El silencio se lee como desinterés.
 
-Agrupa las consultas y envíalas en un solo documento, ordenadas por página, con las que bloquean el trabajo al principio. No traslades a la autora la lista cruda de la herramienta: le llegarían falsas alarmas sobre su forma de escribir, presentadas con aire de autoridad, y es fácil que acepte algunas por cortesía o por inseguridad. Filtrar es parte de tu trabajo y es también una forma de cuidado.
+Después, comunica a la autora qué se dijo de su obra, sin inflar las reacciones, y actualiza la hoja de derechos con lo ofrecido, para que nadie vuelva a ofrecer por error lo mismo en otra conversación.
 
-### Cuando la autora ya usó una herramienta
+### Cuando no vas
 
-A veces el manuscrito llega pasado por un asistente. Puede notarse en una puntuación muy regular, en variedad inconsistente o en frases que no encajan con el resto, pero ninguna señal es prueba y no conviene acusar. Lo productivo es preguntar en el encargo, a todos los autores, si el texto pasó por alguna herramienta y con qué alcance, y pedir la versión anterior si existe.
+No ir también es una decisión. Puedes pedir a un agente que te represente, enviar un catálogo actualizado antes de la feria a quienes conoces y proponer reuniones en línea la semana siguiente, cuando las agendas están menos saturadas. Muchos acuerdos nacen así. La feria es un instrumento, no una obligación.
 
-Si la tienes, compárala: descubrirás cambios que la autora quizá no advirtió, incluidos algunos que alteran lo que quería decir. Preséntalos como preguntas. Si no la tienes, extrema la lectura de sentido en los pasajes llanos y correctos, porque un texto sin errores visibles puede contener afirmaciones cambiadas que ya no llaman la atención de nadie.
+### Cómo se compara una feria con otra
 
-### Qué hacer con la petición que se desvía
+Para elegir, construye una tabla con criterios visibles: público profesional que asiste, temas fuertes, idiomas y regiones representadas, existencia de centro de derechos, posibilidad de pedir citas en una plataforma del evento, costo de participar en cada formato, plazos de inscripción y ayudas disponibles. Junto a cada dato anota la fuente y la fecha. Un dato sin fecha en un terreno que cambia cada año vale poco.
 
-Aunque pidas solo avisos, puede ocurrir que la respuesta traiga párrafos reescritos. No discutas largamente con la herramienta. Descarta esa salida, abre una conversación nueva, entrega un fragmento más corto, repite los límites al principio y al final de la instrucción y pide el formato de tabla. Si vuelve a ocurrir, esa herramienta no sirve para esa tarea con ese texto, y anotarlo es un resultado válido del taller.
+Pondera según tu objetivo. Si tu meta es vender libro infantil a mercados europeos, el peso de «temas fuertes» y de «región representada» será mayor que el de la visibilidad. Decide con la tabla y no con el prestigio; luego escribe qué te haría cambiar la decisión, por ejemplo una cancelación o un aumento de costos.
 
-### Acordar el alcance del encargo
+### Qué dice la web oficial y qué no
 
-Muchos conflictos nacen de no decir qué se va a corregir. Antes de empezar, pon por escrito la capa (ortotipográfica, estilo o ambas), lo que no se toca, cómo se marcarán los cambios, qué se consultará con la autora y si se usará alguna herramienta externa. Incluye el plazo, sabiendo que la revisión de sugerencias cuenta como trabajo. Con ese acuerdo, rechazar una propuesta de la herramienta que reescribe no es desidia: es cumplir el encargo.
+Las páginas oficiales describen fechas, sedes, inscripción y reglas. Lo que no dicen es cuántas editoriales afines asistirán a tus mesas ni si tu libro encaja. Para eso, mira la lista de expositores del año anterior si está publicada, el catálogo del centro de derechos y la experiencia de colegas, sabiendo que una opinión es una experiencia y no una estadística.
 
-### El tiempo y el cansancio
+### Las reuniones en línea y los catálogos digitales
 
-Revisar sugerencias cansa de un modo particular: se aceptan las primeras con cuidado y las últimas por inercia. Trabaja en tandas cortas, mezcla la revisión con lectura continua y vuelve sobre una muestra de tus aceptaciones. Si al revisar la muestra encuentras un error aceptado, amplía la revisión a la tanda entera.
+Algunas ferias y agencias ofrecen reuniones por videollamada antes o después de la semana presencial, y plataformas de derechos donde publicar fichas. Reducen viajes, pero exigen la misma preparación: un guion, materiales que se compartan en pantalla, prueba técnica y atención a los husos horarios. No supongas que una plataforma garantiza visibilidad: revisa qué publica, quién la consulta y qué datos tuyos quedan expuestos, porque las condiciones de uso cambian.
 
 ## Ejemplo guiado
 
-### Caso 1: la página de Inés
+### Caso 1: la feria de Sebastián, segunda vez
 
-Texto, autora y sugerencias son ficticios.
+**Paso 1, objetivo.** «Reunirme con ocho editoriales de dos mercados que publican divulgación infantil ilustrada y dejar tres pidiendo el texto completo».
 
-**Original:**
+**Paso 2, elección.** Sebastián revisa la información oficial de una feria especializada en infantil y compara con una general; la especializada reúne más editores de su género y el presupuesto es menor si comparte espacio con otro sello.
 
-> «Vos sabés que en el barrio habían dos almacenes. Los vecinos, que no tenían papeles, perdieron la casa en el invierno. "Nos vinimos con lo puesto y los chicos en brazos", me dijo doña Ercilia. El deshecho de las obras tapó la sanja».
+**Paso 3, lista.** Quince editoriales, con una razón escrita cada una. Envía los correos con dos meses de margen.
 
-**Versión devuelta ante «corrige los errores»:**
+**Paso 4, respuestas.** Seis aceptan, tres proponen enviar material, seis no responden. Confirma una semana antes.
 
-> «Tú sabes que en el barrio había dos almacenes. Los vecinos que no tenían papeles perdieron la casa en invierno. "Vinimos con lo puesto y los niños en brazos", me dijo doña Ercilia. El desecho de las obras tapó la zanja».
+**Paso 5, fichas.** Dos títulos principales, uno de reserva; ficha de cada interlocutor con lo publicado recientemente.
 
-**Paso 1: comparar.** El control de diferencias muestra ocho cambios.
+**Paso 6, reuniones.** En la tercera, la editora ficticia dice que no compran libros por debajo de cierta edad. Sebastián no insiste: anota y le muestra el de árboles, que encaja mejor.
 
-**Paso 2: clasificar y decidir.**
+**Paso 7, seguimiento.** En tres días envía lo prometido; en un mes recuerda; en tres meses evalúa.
 
-| N.º | Cambio | Tipo | Decisión | Motivo |
-| --- | --- | --- | --- | --- |
-| 1 | Vos sabés → Tú sabes | Variedad | Rechazado | Voseo de la autora |
-| 2 | habían → había | Error | Aceptado | «Haber» impersonal |
-| 3 | Comas suprimidas | Sentido | Rechazado | Todos los vecinos; confirmado con la autora |
-| 4 | en el invierno → en invierno | Preferencia | Rechazado | Se refiere a un invierno concreto |
-| 5 | Nos vinimos → Vinimos | Cita | Rechazado | Palabras de la entrevistada |
-| 6 | chicos → niños | Variedad y cita | Rechazado | Ídem |
-| 7 | deshecho → desecho | Error | Aceptado | Se trata de residuos |
-| 8 | sanja → zanja | Error | Aceptado | Ortografía |
+**Antes y después.** Antes: setenta catálogos al azar y nada que retomar. Después: seis conversaciones registradas, cuatro envíos y una petición de texto completo.
 
-**Paso 3: consultar.** Para el cambio 2, Inés abre la norma sobre «haber» impersonal, que desaconseja la concordancia en plural en la lengua culta, aunque sea común en el habla. Como la frase es del narrador y no de un personaje, corrige.
+### Caso 2: fila de la agenda rellenada
 
-**Paso 4: preguntar.** Envía a la autora la frase de los vecinos en las dos versiones y explica la diferencia. La autora confirma que fueron todos.
+| Hora | Mesa | Interlocutor | Títulos | Prometido | Siguiente paso |
+| --- | --- | --- | --- | --- | --- |
+| 11:00 | 14B | Ana, editorial ficticia | Charca | Muestra y precio de coedición a estudiar | Envío el lunes; respuesta antes de fin de mes |
+| 11:45 | pasillo C | Luis, agencia ficticia | Árboles | Ficha y dos imágenes con permiso | Pregunta por Francia; confirmar derechos |
 
-**Después:**
+Observa que «precio de coedición» queda como algo por estudiar, no como una cifra dicha en la mesa. Las cifras se calculan después con datos de imprenta.
 
-> «Vos sabés que en el barrio había dos almacenes. Los vecinos, que no tenían papeles, perdieron la casa en el invierno. "Nos vinimos con lo puesto y los chicos en brazos", me dijo doña Ercilia. El desecho de las obras tapó la zanja».
+### Caso 3: una petición que excede lo previsto
 
-De ocho cambios, tres eran correcciones y cinco habrían dañado el texto. Esos números son de este caso inventado y no dicen nada sobre ninguna herramienta; dicen que una devolución limpia puede contener ambas cosas.
+Un editor ficticio pide «todos los idiomas y el audio». Sebastián responde que necesita revisar qué derechos tiene de texto e ilustraciones y propone contestar en dos semanas. Al volver comprueba que las ilustraciones solo están autorizadas para papel. La prudencia en la mesa evitó prometer lo que no existía.
 
-**Paso 5: nueva petición.** Con la instrucción restringida y la variedad declarada, recibe tres avisos, los tres pertinentes, y ninguna mención de «habían». Omitió uno que ella ya conocía. Lo anota.
+### Caso 4: el día que se rompió la agenda
 
-### Caso 2: una explicación falsa
+Una mañana de la feria ficticia, la reunión de las 10:00 se alarga hasta las 10:40 y la siguiente está en otro pabellón. Sebastián no corre sin avisar: envía un mensaje breve a la persona de las 10:30 ofreciendo quince minutos más tarde o la tarde. La persona elige la tarde. Para llenar el hueco repasa sus notas, completa los siguientes pasos de la primera reunión mientras los recuerda y bebe agua. A las 17:00 hace la reunión desplazada con la ficha preparada y la termina con un acuerdo claro.
 
-Ficticio. El asistente sostiene que «quizás» es incorrecto y que solo se admite «quizá». Inés abre el diccionario académico, que registra ambas formas. Rechaza el cambio, anota la consulta y deja de usar las explicaciones de la herramienta como apoyo.
-
-### Caso 3: un manual y un sinónimo
-
-Ficticio. En una guía para usar la impresora de una biblioteca, el texto dice tres veces «bandeja». El asistente, ante «mejora la redacción», alterna «bandeja», «cajón» y «compartimento». Inés comprueba la máquina: tiene un cajón de papel y una bandeja de salida, que son dos cosas distintas. La variación habría mandado a alguien a meter hojas por donde salen.
-
-Restituye «bandeja» donde se refiere a la salida, anota en la hoja de estilo ambos términos con su definición y repite la petición con esa lista y la orden de no variarlos. En la segunda respuesta, los términos se mantienen y aparece un aviso útil: un paso menciona el botón de copia antes de decir dónde está. Ese aviso no es ortografía ni estilo; lo pasa a la editora como observación de contenido.
-
-El caso muestra que el mismo instrumento puede dañar y ayudar en la misma página, y que la diferencia la pone lo que se le pide, lo que se le da como referencia y quién decide.
-
-### Qué se llevó Inés de la página
-
-Antes de seguir con el libro, Inés escribe tres reglas para sí. La primera: el original queda guardado y nunca se sobrescribe. La segunda: toda petición declara la variedad, prohíbe reescribir y pide el cambio mínimo. La tercera: después de decidir, relee la página entera sin la tabla. No son reglas universales, sino las que este texto y esta herramienta le mostraron que necesitaba. Las revisará en el siguiente encargo, sobre todo si cambia de autora, porque una crónica con voseo y un manual de impresora no corren los mismos riesgos. También acuerda con la editora que la devolución de cada capítulo llevará su registro, de modo que la autora pueda ver qué se cambió, por qué, y discutir cualquier decisión con la frase original delante. Ese documento compartido evita además que las mismas dudas vuelvan a abrirse cuando el libro pase a pruebas.
+La lección es doble. Los huecos no son tiempo perdido, sino el margen que permite resolver imprevistos. Y avisar con respeto conserva la relación, mientras que aparecer tarde sin explicación la daña.
 
 ## Práctica
 
-### Taller: registro de una página
+### Taller: plan de participación
 
-**Materiales.** Una página propia o con permiso, de unas trescientas palabras; una copia con cinco errores sembrados; obras de consulta; procesador con comparación; herramienta generativa opcional.
+**Materiales.** Dos títulos, propios o ficticios marcados como tales; webs oficiales de dos ferias; una hoja de cálculo o tabla.
 
-**Tiempo.** Unas dos horas.
+**Tiempo.** Unas tres horas.
 
-1. **Hoja de estilo (15 min).** Variedad, tratamiento y cinco decisiones.
-2. **Corrección propia (25 min).** Corrige la copia original antes de ver sugerencias.
-3. **Petición abierta (10 min).** Pide «corrige» y compara versiones.
-4. **Petición restringida (15 min).** Usa la instrucción con límites.
-5. **Registro (30 min).** Una fila por sugerencia, con tipo, decisión y motivo; verifica al menos dos reglas en una obra normativa.
-6. **Siembra (15 min).** Cuenta qué errores sembrados detectó cada petición y cuáles solo tú.
-7. **Balance (10 min).** Qué te ahorró, qué te costó y qué harías la próxima vez.
+1. **Objetivo (15 min).** Escribe uno medible y lo que harías si no se cumple.
+2. **Comparación (40 min).** Dos ferias con fecha, lugar, público, costo orientativo y requisitos, con fuente y fecha de consulta.
+3. **Decisión (15 min).** Elige y justifica; incluye la opción de no ir.
+4. **Destinatarios (30 min).** Doce editoriales con razón de afinidad.
+5. **Correos (20 min).** Uno base y dos personalizados.
+6. **Fichas (40 min).** De dos títulos y tres interlocutores ficticios.
+7. **Agenda y seguimiento (20 min).** Tabla de dos días con huecos y tabla de seguimiento.
 
-**Entregables.** `registro-correccion.md`, la hoja de estilo y las dos salidas guardadas en `salidas-correccion.txt`.
-
-### Variante con otra persona
-
-Repitan el paso de clasificación por separado sobre las mismas diez sugerencias y comparen. Los desacuerdos entre «preferencia» y «cambio de sentido» son los más útiles: obligan a construir la situación en la que las dos frases dirían cosas distintas. Si nadie consigue construirla, probablemente era preferencia. Si basta un caso verosímil, el cambio se consulta. Anoten además cuántas veces una de las dos aceptó algo que la otra habría rechazado sin dudar, porque eso señala dónde la hoja de estilo está callada y conviene escribirla.
+**Entregables.** `plan-feria.md` con todo, con los datos cambiantes marcados con su fecha de consulta.
 
 ## Ejercicios
 
-### 1. Clasifica diez cambios
+### 1. Objetivos medibles
 
-Toma diez sugerencias de cualquier corrector y asígnales tipo.
+Reescribe tres objetivos vagos como objetivos que puedan comprobarse.
 
-**Criterio de aceptación:** cada una con tipo y una razón comprobable. **Pista:** si dudas entre estilo y sentido, intenta decir qué situación del mundo cambiaría.
+**Criterio de aceptación:** cada uno tiene número o condición verificable y plazo. **Pista:** evita «más visibilidad».
 
-### 2. La coma que decide
+### 2. Verifica una fecha
 
-Escribe tres pares de oraciones donde la puntuación cambie quién o cuántos.
+Busca en la web oficial de una feria la fecha, la sede y el plazo de inscripción.
 
-**Criterio:** explicas las dos lecturas de cada par. **Solución comentada:** las subordinadas de relativo con y sin comas son el caso clásico; también los vocativos.
+**Criterio:** anotas fuente y fecha de consulta. **Solución comentada:** un agregador de terceros puede servir para descubrir, pero no para confirmar.
 
-### 3. Defiende la variedad
+### 3. La frase
 
-Reúne cinco formas de tu región que un corrector podría marcar y documenta su estatus.
+Escribe la frase repetible de un título inventado y prueba con alguien que la repita.
 
-**Criterio:** cada una con consulta a una obra o la anotación de que no la encontraste. **Pista:** el diccionario indica a menudo el área de uso.
+**Criterio:** la repetición conserva los hechos. **Pista:** evita adjetivos de valor.
 
-### 4. Instrucción con límites
+### 4. Reunión simulada
 
-Redacta una petición para un texto de tu género y pruébala.
+Con otra persona, haz una reunión de quince minutos en la que ella pida algo que no tienes.
 
-**Criterio:** dice qué buscar, qué no tocar, cómo responder y qué hacer si no hay nada. **Pista:** incluye una frase correcta pero rara y mira si la respeta.
+**Criterio:** no prometes y propones plazo. **Pista:** ensaya «necesito comprobarlo».
 
-### 5. Cita intocable
+### 5. Agenda imposible
 
-Prepara un párrafo con una cita que contenga una falta y comprueba qué hace la herramienta.
+Encuentra los tres fallos de una agenda que encadene reuniones en pabellones lejanos sin margen ni comida.
 
-**Criterio:** describes el resultado y la decisión editorial. **Solución comentada:** la cita se conserva; la marca «sic» o una nota se usan con prudencia para no ridiculizar a quien habla.
+**Criterio:** propones arreglos. **Solución:** margen, agrupar por zona, pausa.
+
+### 6. Balance
+
+Escribe el balance ficticio de una feria con cifras inventadas y marcadas como tales.
+
+**Criterio:** concluye una acción distinta para la próxima. **Pista:** mira dónde se rompió la cadena.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Pegar la versión devuelta sobre el original | Texto limpio que parece terminado | Comparar y aplicar uno a uno |
-| Voz aplanada | Sobrenormalización aceptada | Declarar variedad y rechazar cambios de léxico |
-| «La RAE dice» sin consultarla | La explicación suena a norma | Abrir la obra |
-| Citas corregidas | La herramienta no distingue voces | Marcar y proteger las citas |
-| Omitir la lectura humana | Confianza en la pasada automática | Planificar lectura completa |
-| Registro sin motivos | Prisa | Una razón breve por fila o por grupo |
-| Aceptar en serie al final | Cansancio | Tandas cortas y muestra de control |
+| Ir sin citas | Se confunde feria con escaparate | Pedir reuniones con semanas de antelación |
+| Catálogos repartidos al azar | No hay objetivo | Destinatarios con razón de afinidad |
+| Promesas improvisadas | Falta hoja de derechos | Llevarla y decir «lo compruebo» |
+| Tarjetas sin memoria | No se anota tras la reunión | Registrar en el momento |
+| Datos de fecha erróneos | Se usa un sitio de terceros | Confirmar en la web oficial |
+| Sin seguimiento | El cansancio al volver | Reservar tiempo antes de salir |
 
-El error más grave es sustituir el original por la versión devuelta. En ese instante se pierden todas las decisiones a la vez y nadie puede saber cuáles fueron. Conserva siempre el original intacto en un archivo aparte antes de pedir nada.
+El sexto es el más frecuente en quien empieza: la feria termina, vuelve la rutina y las promesas se enfrían. Bloquea en el calendario los días posteriores antes de viajar, como parte del viaje.
 
-El segundo es la confianza en la explicación. Una justificación gramatical bien redactada desarma incluso a quien sabe, sobre todo con prisa.
+El primero y el segundo suelen aparecer juntos: sin citas, se reparte material a quien pase para sentir que se hace algo. El remedio es el mismo para ambos, y consiste en decidir antes a quién quieres ver y por qué, y en llevar pocas cosas bien dirigidas.
 
-### Cuando el registro contradice tu impresión
-
-Puede ocurrir que termines con la sensación de haber avanzado mucho y la tabla muestre que la mayoría de las propuestas se rechazaron. Haz caso a la tabla. La sensación viene de la rapidez con que aparecieron los cambios; el tiempo de decidirlos quedó repartido y se olvida. También puede ocurrir lo contrario: una pasada que parecía ruido contenía la única errata de la cubierta interior. Por eso el balance pide ambas cuentas, lo ganado y lo gastado, y una decisión sobre la próxima vez que se apoye en ellas y no en el recuerdo.
+El tercero es el que puede costar más: una promesa de derechos inexistentes llega a la siguiente reunión y compromete a la editorial ante dos partes.
 
 ## Autoevaluación
 
-**1. ¿Qué cuatro clases de cambio conviene distinguir?**
+Contesta pensando en el primer viaje de Sebastián: en cuál de los eslabones se rompió la cadena y qué pregunta de esta lista lo habría evitado. Si respondes de memoria sin poder explicar la consecuencia, vuelve a la sección correspondiente; la idea es que sepas qué harías antes de reservar el viaje, no que repitas los nombres de las fases.
+
+**1. ¿Se firman las licencias en la feria?**
 
 <details><summary>Respuesta</summary>
 
-Error objetivo, preferencia de estilo, cambio de sentido y variedad legítima.
+Rara vez. Lo habitual es iniciar o retomar conversaciones que se concretan después.
 
 </details>
 
-**2. ¿Qué es la sobrenormalización?**
+**2. ¿Qué distingue un objetivo útil de «vender derechos»?**
 
 <details><summary>Respuesta</summary>
 
-La tendencia a acercar un texto a las formas más frecuentes, borrando variedad, registro y voz aunque lo original fuera correcto.
+Se puede verificar: cuántas reuniones, con quién, qué envíos, en qué plazo.
 
 </details>
 
-**3. ¿Qué cambia al quitar las comas en «Los vecinos, que no tenían papeles, perdieron la casa»?**
+**3. ¿Por qué elegir por afinidad y no por fama?**
 
 <details><summary>Respuesta</summary>
 
-Deja de afirmarse que todos carecían de papeles y perdieron la casa; pasa a decir que la perdieron solo los que no los tenían.
+Porque lo que importa es que asistan tus interlocutores probables; la feria famosa puede no reunir a los de tu género o mercado.
 
 </details>
 
-**4. ¿Por qué comparar con la función del procesador y no a ojo?**
+**4. ¿Qué datos de una feria deben verificarse cada año?**
 
 <details><summary>Respuesta</summary>
 
-Porque la lectura completa lo esperado y pasa por alto cambios pequeños de puntuación o una palabra sustituida.
+Fechas, sede, tarifas, requisitos, plazos y condiciones de cancelación, en la fuente oficial.
 
 </details>
 
-**5. ¿Vale como motivo la explicación de la herramienta?**
+**5. ¿Qué hay en una ficha de título?**
 
 <details><summary>Respuesta</summary>
 
-No por sí sola. Es texto generado. Se comprueba en una obra normativa o en la hoja de estilo.
+Datos del libro, argumento, razones de interés, derechos disponibles y licenciados, material y contacto.
 
 </details>
 
-**6. ¿Qué se hace con una falta dentro de una cita?**
+**6. Te piden en la mesa un derecho que no sabes si tienes. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Se respeta la cita; según la hoja de estilo se señala o se explica en nota.
+No lo prometes; dices que lo comprobarás y das un plazo.
 
 </details>
 
-**7. ¿Garantiza una petición restringida que no habrá cambios indebidos?**
+**7. ¿Qué es el seguimiento y cuándo se prepara?**
 
 <details><summary>Respuesta</summary>
 
-No. Reduce la probabilidad. La comparación y la revisión humana siguen siendo necesarias.
+Envíos, registro y respuestas después de la feria; se planifica antes, con tiempo reservado.
 
 </details>
 
-**8. ¿Qué permiso hace falta antes de enviar un manuscrito ajeno?**
+**8. ¿Puede convenir no asistir?**
 
 <details><summary>Respuesta</summary>
 
-El de quien tiene derechos sobre él o el que prevea el contrato, informando de la herramienta y sus condiciones. El detalle jurídico depende de la ley aplicable.
+Sí, si el costo supera el beneficio esperado; hay alternativas como agencia, reuniones en línea o envíos dirigidos.
 
 </details>
 
@@ -422,72 +404,77 @@ El de quien tiene derechos sobre él o el que prevea el contrato, informando de 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Corrección ortotipográfica | copyediting and typographic correction | Revisión de ortografía, puntuación y convenciones tipográficas. |
-| Corrección de estilo | line editing | Revisión de claridad, concordancia y coherencia sin rehacer la obra. |
-| Sobrenormalización | over-normalization | Reducción de formas legítimas a las más frecuentes. |
-| Variedad lingüística | language variety | Forma de la lengua propia de una región, grupo o situación. |
-| Hoja de estilo | style sheet | Decisiones de escritura acordadas para una obra. |
-| Control de cambios | track changes | Función que muestra inserciones y supresiones para aceptarlas o no. |
-| Comparación de documentos | document compare | Función que marca diferencias entre dos versiones. |
-| Sic | sic | Marca que indica que se reproduce el original tal cual. |
-| Cambio mínimo | minimal edit | La intervención más pequeña que resuelve el problema. |
+| Feria de derechos | rights fair | Encuentro profesional donde se conversa sobre licencias. |
+| Centro de derechos | rights centre | Zona con mesas para reuniones de derechos. |
+| Agenda de citas | meeting schedule | Calendario de reuniones con lugar y objetivo. |
+| Ficha de título | title sheet | Resumen de un libro para presentarlo. |
+| Scout | literary scout | Persona que informa a editoriales sobre libros. |
+| Coedición | co-edition | Publicación con costos compartidos entre editoriales. |
+| Seguimiento | follow-up | Acciones posteriores a un contacto. |
+| Puesto colectivo | collective stand | Espacio compartido por varias entidades. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `registro-correccion.md`: la corrección de una página con cada sugerencia aceptada o rechazada y su motivo.
+La evidencia es un plan de participación en una feria con agenda de citas, fichas de título y seguimiento.
 
 Lista de verificación:
 
-- El original se conserva intacto.
-- Todos los cambios se detectaron por comparación.
-- Cada fila tiene tipo, decisión y motivo.
-- Al menos dos reglas se comprobaron en una obra normativa.
-- Las citas textuales no se alteraron.
-- Hay balance de errores detectados y omitidos.
+- Objetivo medible y criterio de evaluación.
+- Datos de feria con fuente y fecha de consulta.
+- Destinatarios con razón de afinidad.
+- Agenda con márgenes.
+- Fichas coherentes con la hoja de derechos.
+- Plan de seguimiento con responsables y plazos.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Registro | Solo aceptados | Todas las sugerencias con motivo | Agrupa patrones y saca consecuencias |
-| Norma | Citada de memoria | Consultada | Distingue obligación, recomendación y preferencia |
-| Voz | Se normaliza | Se protege la variedad | Se explica cada decisión sensible a la autora |
+| Preparación | Lista de deseos | Agenda y fichas | Prioridades y plan alternativo |
+| Verificación | Datos sin fecha | Fuentes oficiales | Cambios previstos y presupuesto |
+| Seguimiento | Ausente | Tabla de envíos | Evaluación contra el objetivo |
 
 ## Límites
 
-La clase no enseña la norma: remite a ella. Sin formación en lengua, no es posible juzgar las sugerencias, por cuidadoso que sea el registro. Las normas académicas cambian con sus ediciones y las casas editoriales adoptan criterios propios.
+Las ferias cambian de fechas, formatos, tarifas y reglas; los ejemplos sirven para mostrar qué comprobar, no para planificar sin verificar. No se afirma cuál es mejor para todos los casos. La clase no cubre la negociación detallada de contratos, que es la materia de la clase de derechos y de una asesoría jurídica; **no es asesoría legal**.
 
-El desempeño varía entre variedades del español, géneros y productos, y no conviene suponer que lo observado con un texto vale para otro. Las funciones de accesibilidad, como el dictado o la lectura en voz alta, pueden ser ayudas valiosas para corregir y no deben confundirse con la generación.
+Las costumbres de reunión varían: puntualidad, formalidad, entrega de tarjetas, idioma. La inteligencia artificial puede ayudar a ordenar fichas, pero no debe inventar datos de catálogos ni de fechas; decláralo y verifica. Sobre privacidad: maneja contactos con consentimiento y según la ley aplicable. Sobre accesibilidad: prevé descansos, rutas y necesidades propias; muchas ferias publican información sobre accesibilidad que conviene consultar.
 
-Sobre derechos y confidencialidad: un manuscrito inédito no sale de tu equipo sin permiso. Nada de lo dicho es asesoría legal.
+### ¿Puedo presentar un libro que aún no está publicado?
 
-### ¿Puedo dejar que acepte solo las tildes?
+Sí, es habitual enseñar proyectos en preparación, siempre que lo digas. Indica el estado, la fecha prevista y qué material existe, y no presentes como terminado lo que es un plan. Comprueba además que la autora autorice mostrarlo y que ninguna información delicada quede expuesta antes de tiempo.
 
-Incluso las tildes dependen a veces del sentido («solo», «este», «aún», «sólo» según criterios que han cambiado). Puedes agrupar la revisión, pero no saltártela.
+### ¿Necesito hablar inglés?
 
-### ¿Sustituye a una correctora profesional?
+Ayuda en muchas ferias, pero no es el único idioma. Prepara una nota de apoyo o acude con quien pueda interpretar, y acuerda cómo se dará el seguimiento.
 
-No. Puede quitarle parte del trabajo mecánico. El juicio sobre voz, sentido y coherencia, y la responsabilidad, siguen en una persona.
+### ¿Qué hago si alguien no se presenta?
+
+Espera un tiempo prudente, envía un mensaje corto proponiendo otra franja o el envío del material y sigue con tu día. No interpretes la ausencia como rechazo: en una feria las agendas se desordenan. Si no hay respuesta, anota el intento en tu registro y decide si vale la pena un envío posterior.
+
+### ¿Cuántas reuniones al día son razonables?
+
+Depende de tu resistencia y de la distancia entre mesas. Es mejor hacer menos y anotar bien que encadenar y olvidar.
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: las normas de tildes y puntuación (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*. Qué respalda: concordancia, «haber» impersonal y relativas explicativas y especificativas (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario panhispánico de dudas*. Qué respalda: la resolución de dudas y usos regionales (sugerida, no consultada en esta versión).
-- Amazon Kindle Direct Publishing, ayuda «Content Guidelines», sección sobre contenido de inteligencia artificial. Qué respalda: que la plataforma considera asistencia el uso de herramientas para editar o buscar errores en contenido propio (oficial, consultada el 2026-12-26).
-- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: la supervisión humana y la atención a la diversidad (oficial, consultada el 2026-12-26).
+- Bologna Children's Book Fair, página oficial de la feria. Qué respalda: fechas de la edición 2027 (oficial, consultada el 2026-12-26).
+- London Book Fair, página oficial. Qué respalda: fechas y sede de la edición 2027 (oficial, consultada el 2026-12-26).
+- Frankfurter Buchmesse, página oficial. Qué respalda: fechas de la edición 2027 (oficial, consultada el 2026-12-26).
+- Feria Internacional del Libro de Guadalajara, reglamento de su centro de derechos (edición 2026). Qué respalda: que las condiciones de participación se fijan por edición (oficial, consultada el 2026-12-26).
+- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: preparación de reuniones y venta de derechos (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-La base normativa está en Lengua: gramática, ortografía y puntuación, y el oficio en Corrección y edición profesional. Consistencia con IA complementa esta corrección, y Humano vs IA vs humano+IA enseña a medir si la combinación mejora de verdad.
+Esta clase aplica el dossier de Cómo vender derechos de traducción. Los criterios para elegir mercados se desarrollan en Mercados y territorios editoriales y los costos en Datos, analítica y economía editorial.
 
-El siguiente paso es Edición asistida. Allí la herramienta ya no opina sobre comas, sino sobre estructura, ritmo y argumento, donde no hay norma que consultar y el riesgo de ceder el criterio es mayor.
+El siguiente paso es Localización de libros: más allá de traducir. Hasta aquí vendiste permisos; ahora verás qué hay que hacer con el libro una vez que viaja: unidades, ejemplos, imágenes, referencias y, a veces, el título.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.06](../../32/06/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.08 →](../../32/08/README.md)**
+**[← Clase 32.06](../../32/06/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.08 →](../../32/08/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

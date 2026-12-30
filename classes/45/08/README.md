@@ -1,440 +1,357 @@
 <div align="center">
 
-# 📗 Clase 45.08 — Guion de series: biblia y arco de temporada
+# 📗 Clase 45.08 — Libro a videojuego: narrativa interactiva y agencia
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 8 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 8 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.07](../../45/07/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.09 →](../../45/09/README.md)**
+**[← Clase 45.07](../../45/07/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.09 →](../../45/09/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Vienes de Guion de cortometraje, donde aprendiste a concentrar toda una historia en un solo instante, y de Estructura del largometraje, donde una pregunta central se abre y se cierra. Las series plantean el problema contrario: la historia tiene que poder continuar. No basta con responder bien una pregunta; hace falta una situación capaz de generar preguntas nuevas sin agotarse ni repetirse.
+Has visto formas en las que el público recibe la historia: se lee, se mira, se escucha. En el videojuego, además, actúa. Traes de clases anteriores el concepto de narrativa interactiva y ramificada, la idea de conflicto con precio y los criterios de fidelidad. No necesitas saber programar. Sí haber jugado algo, aunque sea un juego de mesa o una aventura de texto, y recordar un momento en que sentiste que tu decisión importaba o, al contrario, que no importaba en absoluto.
 
-El caso conductor de esta clase es una serie inventada llamada *Mostrador cuatro*. Ocurre en una oficina municipal de objetos perdidos de una ciudad mediana. La jefa, Valeria Ríos, lleva veinte años devolviendo paraguas, bolsos y dentaduras. El ayuntamiento anuncia que cerrará la oficina en un año salvo que demuestre utilidad. Su equipo es pequeño: un becario que quiere ser fotógrafo, un funcionario que evita cualquier conflicto y una archivera que sabe demasiado de todos.
+El caso conductor es *El cuaderno de las mareas*, la novela inventada en la que Nora vuelve a Puerto Cal para vender la casa de su madre y halla en un cuaderno de mareas indicios de que su tío Teo ocultó la verdad del naufragio donde murió Dani, hermano de Bruno. La novela tiene un dilema central, hablar o callar, que parece hecho para el jugador y que, por lo mismo, es peligroso: si se presenta como un botón, el dilema se vuelve trivial.
 
-Necesitas tu escaleta y tus fichas de personaje, y conviene haber visto con atención un par de episodios seguidos de una serie que te guste, anotando qué se cierra y qué queda abierto.
-
-Vas a producir una biblia de serie de cuatro páginas con premisa, personajes y arco de temporada.
+Vas a producir `mapa-decisiones.md`: el mapa de decisiones de una escena con sus ramas, consecuencias y objetivo, acompañado de una explicación de cómo las reglas cuentan la historia.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular una premisa de serie que genere episodios distintos y no se agote en el primero.
-2. Distinguir series autoconclusivas, serializadas y mixtas y justificar la elección para tu proyecto.
-3. Diseñar personajes con conflictos renovables y contradicciones de largo recorrido.
-4. Trazar el arco de una temporada y repartir giros entre episodios.
-5. Redactar una biblia breve que comunique tono, mundo, reglas y arcos.
-6. Probar la solidez de la premisa escribiendo episodios posibles.
-7. Reconocer qué decisiones dependen de la plataforma, el formato y el país.
+1. Explicar qué es la agencia y por qué cambia la forma de contar.
+2. Distinguir historia contada, historia vivida mediante reglas y lo que el jugador construye por su cuenta.
+3. Convertir un conflicto de una novela en una decisión con consecuencias.
+4. Elegir una estructura de ramificación y prever su coste.
+5. Diseñar la respuesta del mundo cuando el jugador hace lo inesperado.
+6. Documentar variables, estados y condiciones de forma legible para un equipo.
 
 ## Por qué importa
 
-Escribir una serie exige pensar en algo que todavía no existe: decenas de horas de historia. Nadie puede leer tantas páginas antes de decidir, así que la industria se apoya en documentos breves, como la biblia y el guion de un episodio piloto. Si la premisa no está clara, quienes leen no saben qué recibirán cada semana.
+Muchas adaptaciones a videojuego ponen la historia de la novela en escenas que el jugador mira y, entre medias, le piden que camine o recoja objetos. El juego resultante no usa lo que lo hace distinto: que las decisiones del jugador puedan significar algo. Otras prometen libertad y ofrecen elecciones que no cambian nada, y el público lo descubre pronto. En ambos casos el problema es de diseño, no de tecnología.
 
-También es una forma de trabajo colectivo. En una sala de guionistas, varias personas escriben episodios distintos. Sin un documento común, cada una inventaría un mundo ligeramente diferente: nombres que cambian, reglas que se olvidan, personajes que actúan contra su propia historia.
+Adaptar a juego obliga a preguntarse qué del libro puede convertirse en acción. Un libro sobre el peso de callar puede hacer que el jugador calle muchas veces en cosas pequeñas hasta que callar en lo grande le cueste.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Premisa repetible | Una situación produce problemas variados | Sin ella la serie se agota |
-| Formato de continuidad | Cuánto cierra cada episodio | Decide el tipo de escritura y de visionado |
-| Personajes | Conflictos que no se resuelven de una vez | Alimentan episodios |
-| Arco de temporada | Pregunta larga con cierre | Da promesa y final al año |
-| Biblia | Documento de referencia común | Coordina y presenta el proyecto |
-| Piloto | Primer episodio que demuestra la serie | Enseña el tono en acción |
+| Agencia | El jugador percibe que sus acciones producen efectos | Sin ella, es una película lenta |
+| Reglas | Lo que se puede hacer y lo que cuesta | Cuentan sin palabras |
+| Ramificación | Estructura de opciones y consecuencias | Determina coste y sentido |
+| Estado | Variables que recuerdan lo hecho | Hace que las consecuencias perduren |
+| Exploración | El jugador descubre a su ritmo | Permite contar a través del espacio |
 
 ## La idea, paso a paso
 
-### La serie como promesa
+### Qué cambia cuando el público actúa
 
-Una película promete una historia; una serie promete un tipo de experiencia que se repetirá. Quien termina un episodio de una comedia de oficina quiere volver a estar con ese grupo en una situación nueva. Quien termina uno de un drama de investigación quiere saber qué pasará con el caso o con quien lo investiga. Esa **promesa de repetición** es lo que hay que diseñar.
+En una novela, la secuencia está fijada: se puede leer más rápido o volver atrás, pero no cambiar lo que ocurre. En un juego el jugador produce parte de la secuencia. La autora ya no escribe solo qué pasa, sino qué puede pasar, bajo qué condiciones y cómo responde el mundo. La narración pasa de una línea a un sistema.
 
-Conviene decirla en una frase que responda: ¿qué verá el público cada vez? En *Mostrador cuatro*: cada episodio llega un objeto perdido que alguien reclama, niega o no quiere recoger, y detrás hay una vida; el equipo intenta devolverlo mientras la oficina lucha por no cerrar.
+Eso tiene una consecuencia directa: parte del sentido está en las reglas. Si el juego permite a Nora esconder cosas con un botón, pero decirlas exige un proceso largo de varias pantallas, ha dicho algo sobre callar y hablar antes de que aparezca ningún texto.
 
-### La premisa repetible
+### La agencia
 
-Una **premisa** de serie no es solo la situación inicial: es la situación más la fuente de problemas. «Una mujer descubre que su marido tiene una segunda familia» es un gran arranque de película; como premisa de serie necesita explicar qué genera episodios después del descubrimiento.
+Llamamos **agencia** a la sensación, fundada en el funcionamiento del juego, de que las propias acciones tienen efectos que se pueden percibir. No es lo mismo que el número de opciones. Elegir entre veinte saludos que llevan al mismo sitio da poca agencia; elegir entre dos cosas que cambian una relación durante horas da mucha.
 
-Las fuentes de episodios suelen ser cuatro. Un **oficio** con casos que llegan de fuera (hospital, juzgado, oficina de objetos perdidos). Una **comunidad cerrada** donde las relaciones se agravan (familia, internado, barco). Un **viaje** que lleva a lugares nuevos. Una **meta larga** con obstáculos sucesivos. Muchas buenas series combinan dos.
+La agencia requiere tres cosas: que el jugador entienda lo bastante la situación para decidir con intención, que las opciones sean distintas en algo importante y que el juego muestre, antes o después, que se registró la elección.
 
-**Prueba de agotamiento.** Antes de dar la premisa por buena, escribe quince frases de episodios. Si a partir de la sexta son variantes de la misma, falta motor: quizá el mundo es pequeño o los personajes no chocan entre sí.
+![Ciclo en que el jugador percibe la situación, decide, actúa, recibe consecuencias y ajusta su comprensión](../../../assets/diagramas/clases/45-08-1.svg)
 
-**Ejemplo y contraejemplo.** Ejemplo: un objeto reclamado por dos personas; un objeto que nadie quiere recoger; un objeto que la archivera reconoce. Contraejemplo: «Cada episodio Valeria devuelve un paraguas a alguien agradecido». El problema no cambia y la conducta tampoco.
+El bucle muestra cómo se acumula la comprensión. Lo que se ve es que la consecuencia no cierra el ciclo sino que cambia la interpretación siguiente. La conclusión es que un diseño pobre rompe el ciclo en la consecuencia o en la percepción. Deja de valer en juegos sin elección narrativa, donde la agencia está en la habilidad y el relato es otra capa.
 
-![Capas anidadas de una serie desde la premisa repetible hasta el episodio, pasando por conflictos renovables, arco de temporada y arcos de personaje](../../../assets/diagramas/clases/45-08-1.svg)
+### Tres tipos de historia en un juego
 
-La figura ordena los niveles desde la premisa hasta el episodio. Lo que ves es que cada capa da material a la siguiente: la premisa produce conflictos, los conflictos cambian a la gente y la temporada reúne esos cambios en una pregunta. Sostiene que un problema de episodios aburridos suele tener raíz más arriba. No vale como jerarquía de creación obligatoria: muchas series nacen de un personaje o de una escena y la premisa se formula después.
+En un videojuego conviven al menos tres historias. La **contada**: diálogos, escenas, textos que el diseñador escribió. La **vivida en las reglas**: lo que el jugador experimenta al hacer y fracasar, como la presión de un reloj o el peso de un inventario limitado. Y la **emergente**: la que el jugador construye combinando sucesos que nadie escribió juntos. Una buena adaptación decide cuál debe llevar el sentido. Para la novela del caso, probablemente la segunda.
 
-### Premisas que se gastan y premisas que respiran
+### El núcleo convertido en mecánica
 
-Compara dos propuestas inventadas. «Un hombre tiene diez días para devolver un dinero» da un arco intenso y corto; como serie exige que cada día produzca un problema de otra naturaleza o que la deuda se transforme. «Una oficina recibe lo que la ciudad pierde» no tiene plazo propio, pero recibe casos ilimitados; necesita en cambio algo que dé urgencia a largo plazo, y por eso se añade la amenaza de cierre.
+Una **mecánica** es una regla de acción con sus efectos. Para hallar la mecánica de una historia, pregunta qué hace el protagonista repetidamente. Nora empaqueta, decide qué guarda y qué tira, responde llamadas, esquiva preguntas, lee el cuaderno.
 
-La combinación suele ser la respuesta: una fuente inagotable de episodios más una presión que les dé dirección. Sin fuente, la historia se agota; sin presión, los episodios flotan. Cuando revises tu premisa, pregunta por separado de dónde llegará el problema de la semana y qué hará que el conjunto avance.
+Propuesta: el jugador tiene que empaquetar la casa antes del viernes. Cada objeto puede guardarse, tirarse o dejarse. Algunos objetos abren recuerdos; guardarlos lleva tiempo y espacio. El cuaderno es un objeto más, y leerlo cuesta horas. El jugador que solo quiere vender puede acabar a tiempo sin leer nada: esa es una ruta legítima y triste. El que lee se retrasa y sabe. La mecánica convierte el conflicto de la novela en una economía: tiempo para saber, contra tiempo para terminar.
 
-Una tercera pregunta, que a menudo se olvida: ¿qué pasa si el personaje logra lo que quiere? Si la respuesta es que la serie termina, está bien para una temporada limitada, pero debes decirlo en la biblia. Una serie concebida como limitada puede ser preferible a una estirada.
+Fíjate en que no se ha puesto un botón «decir la verdad». La verdad se construye con decisiones que cuestan.
 
-### Autoconclusivo, serializado y mixto
+### Las decisiones y sus consecuencias
 
-En un formato **autoconclusivo** o episódico, cada episodio plantea y resuelve su problema. Se puede ver en cualquier orden. Su reto es que los personajes evolucionan poco y la escritura debe encontrar variedad en los casos.
+Una decisión interesante tiene opciones comprensibles, costos distintos y resultados que no son obviamente buenos o malos. Si una opción es claramente la correcta, no hay decisión. Si las consecuencias son aleatorias, el jugador no puede aprender.
 
-En uno **serializado**, la historia continúa y cada episodio termina dejando algo pendiente. El orden importa. Su reto es mantener tensión sin estirar y recordar al público lo necesario.
+Las consecuencias pueden ser inmediatas (Teo cambia de tema) o diferidas (tres días después, Bruno no viene). Las diferidas son potentes porque el jugador las relaciona con lo que hizo y siente responsabilidad. Para que las relacione, el juego debe dar alguna señal: un comentario, un objeto que falta, un gesto. Una consecuencia que el jugador no puede conectar con su acto es ruido.
 
-El **mixto** cierra un caso por episodio mientras avanza una historia larga. *Mostrador cuatro* es mixta: cada objeto se resuelve y, a la vez, la amenaza de cierre avanza.
+### Ramificación: estructuras y coste
 
-La elección afecta a la forma de escribir, a la producción y a cómo se ve. Plataformas y canales pueden pedir una u otra, y sus preferencias cambian; no las des por fijas.
+Si cada decisión crea dos caminos completamente distintos, tras cinco decisiones hay treinta y dos caminos. Escribir, probar y traducir eso es inviable para la mayoría de equipos. Por eso se usan estructuras que contienen el crecimiento.
 
-![Comparación entre tres formas de serie según si cada episodio se cierra, si continúa o si combina un caso cerrado con una historia larga](../../../assets/diagramas/clases/45-08-2.svg)
+**Cuello de botella**: las ramas se reúnen en escenas comunes, con variaciones según lo que ocurrió. **Estado acumulado**: el juego guarda valores (confianza de Bruno, horas restantes, páginas leídas) y las escenas futuras consultan esos valores para cambiar frases o desenlaces. **Ramas tempranas, cierre común**: se abre una decisión grande pronto y se vive en dos versiones durante un tramo. **Finales múltiples** desde un mismo camino, según el estado final.
 
-La comparación muestra las tres formas lado a lado. Lo que se ve es que no difieren en calidad sino en cuánto pesa el orden. Sostiene que la decisión debe salir del motor de la premisa: un oficio con casos admite el autoconclusivo; un secreto familiar pide continuidad. Deja de valer en series con estructuras antológicas, donde cada temporada o episodio cambia de personajes.
+![Comparación entre una estructura de árbol sin reunión y una estructura con ramas que vuelven a puntos comunes](../../../assets/diagramas/clases/45-08-2.svg)
 
-### Comedia, drama y extensión
+La comparación muestra el coste de cada forma. La conclusión es que casi siempre conviene combinar cuellos de botella y estado, para dar memoria sin multiplicar contenido. Deja de valer en proyectos muy pequeños donde un árbol corto es perfectamente manejable y más honesto.
 
-La duración típica de un episodio y el tono condicionan la estructura. Las comedias suelen ser más breves y apoyarse en situaciones que se enredan y se desenredan; los dramas permiten ritmos más largos y consecuencias acumuladas. Las cifras de minutos varían según canal, plataforma y país, así que anota en la biblia la duración que propones y por qué, sin presentarla como norma.
+### Lo que el jugador hace y tú no esperabas
 
-### Personajes para muchas horas
+El jugador tratará de abandonar la casa, de no hablar con nadie, de tirar el cuaderno por la ventana. Un buen diseño no intenta prohibirlo todo ni se rompe. Hay tres respuestas. Permitir con coste: si tira el cuaderno, la investigación se apoya en Amparo y la verdad resulta menos segura. Redirigir con el mundo: la marea devuelve el cuaderno hinchado, lo que da tiempo y señala que no desaparece. O declarar el límite: hay cosas que Nora no haría, y el juego lo dice en su voz («No podía tirarlo. Todavía no»). Esta última conserva al personaje pero quita agencia; úsala poco y cuenta a qué precio.
 
-Un personaje de serie necesita un conflicto que **no se resuelva de una vez**. Si Valeria quisiera simplemente jubilarse y lo lograra en el episodio tres, habría que inventar otro personaje. Un conflicto renovable puede ser una contradicción: Valeria defiende la oficina como servicio público, pero en secreto guarda objetos que no devuelve porque le cuesta soltar las cosas.
+El problema de fondo es la tensión entre la historia que quieres contar y la libertad que das. No se resuelve del todo: se administra. Decide qué rasgos de Nora son suyos y no del jugador, porque esa decisión define la fidelidad a la novela.
 
-Cada personaje principal tiene además relaciones que generan fricción: el becario quiere fotografiar los objetos para un proyecto propio; el funcionario prefiere que la oficina cierre para que lo trasladen cerca de casa; la archivera protege a Valeria y a la vez controla lo que se sabe. Cuatro personas, seis relaciones, muchas fuentes de problemas.
+### Personaje del jugador y personaje de la novela
 
-Comprueba que el grupo cubra posturas distintas ante el tema de la serie (perder y recuperar). Si todos opinan igual, los episodios se resolverán solos.
+En la novela, Nora tiene una interioridad definida. En el juego, el jugador pone la suya. Hay un espectro entre el avatar vacío, que el jugador rellena, y el personaje definido, cuya conducta limita las opciones. Para adaptar a Nora, conviene definido: las opciones que se ofrecen son las que Nora contemplaría. Las otras no aparecen. Eso es una decisión de diseño que conserva el tono.
 
-### Equilibrar el grupo
+### El espacio como narrador
 
-En una serie los personajes se turnan en el centro. Para que funcione, cada uno debe poder sostener al menos un episodio propio. Comprueba escribiendo, para cada uno, una trama en la que sea protagonista. Si alguno solo sirve para reaccionar, o lo convertirás en secundario o necesitas darle un conflicto propio.
+Explorar permite contar sin interrumpir. La casa puede tener capas: las marcas en el marco de la puerta, los frascos con etiquetas de la madre, la radio antigua. El jugador encuentra los fragmentos en el orden que quiera, así que cada uno debe entenderse solo y sumar al conjunto. Haz una lista de cada pieza, qué dice y qué pasa si nadie la encuentra. La información imprescindible no puede depender de una pieza opcional.
 
-Cuida la proporción entre afinidades y choques. Un grupo en guerra constante agota; uno sin roces aburre. Las mejores fricciones suelen venir de personas que se necesitan: el funcionario que quiere irse depende de Valeria para conseguir el traslado, así que no puede enfrentarse a ella hasta el final.
+![Cuatro cuadrantes que cruzan libertad de elección alta o baja con consecuencias visibles o invisibles](../../../assets/diagramas/clases/45-08-3.svg)
 
-Evita que un personaje represente en exclusiva a un colectivo, como si toda su identidad fuera un asunto de guion. Dale deseos corrientes, defectos y humor. La representación mejora cuando hay más de una persona con perspectiva propia y cuando consultas a quien conoce lo que escribes.
+La matriz ayuda a auditar las elecciones. Lo que se ve es que el peor cuadrante es la libertad aparente. La conclusión es que pocas elecciones con consecuencia superan a muchas sin ella. No vale para todos los géneros: hay juegos donde el placer es la libertad de expresarse sin que el mundo cambie.
 
-### El mundo y sus reglas
+### Documentar estados y condiciones
 
-El **mundo** de una serie incluye el lugar, las costumbres, las jerarquías y lo que es posible. Si la oficina guarda los objetos tres meses antes de subastarlos, esa regla genera urgencias. Si el ayuntamiento exige un informe mensual de devoluciones, genera tensión y falsificaciones.
+Para que un equipo trabaje, las decisiones se escriben con claridad. Ejemplo de registro:
 
-Decide reglas pocas y firmes. Las reglas que se rompen sin consecuencias dejan de ser reglas. En una serie fantástica, además, hay que fijar qué puede y qué no puede el elemento extraordinario; la coherencia importa más que la explicación.
+| Decisión | Opciones | Cambia estado | Condición posterior |
+| --- | --- | --- | --- |
+| Leer margen | Sí / No | horas -2; sabe_fecha | Con sabe_fecha, puede preguntar a Teo |
+| Preguntar a Teo | Directo / Rodeo | confianza_teo -1 o 0 | Con confianza baja, Teo no invita a comer |
+| Ayudar a Bruno | Sí / No | confianza_bruno +1 o -1 | Sin ayuda, Bruno va solo al archivo |
 
-Si tu mundo es real (un juzgado, un hospital), investiga cómo funciona y señala en la biblia qué es real y qué es licencia. No inventes normativas como si fueran ciertas.
+Se ve qué cambia, cuándo se consulta y qué efecto tiene. Las herramientas de narrativa interactiva permiten escribir esto como texto con condiciones; la sintaxis concreta depende de cada herramienta y conviene consultar su documentación vigente.
 
-### El tono
+### Pruebas con jugadores
 
-El **tono** es la actitud de la serie hacia lo que cuenta: cuánto humor, cuánta violencia, cuánta ternura, qué tipo de final. No lo describas solo con adjetivos; muéstralo con una escena de muestra o con dos ejemplos de cómo reaccionarían los personajes a la misma desgracia. «Cuando aparece una urna funeraria, Valeria la etiqueta con cuidado y el becario pregunta si puede hacerle una foto; nadie se ríe hasta que la archivera pregunta quién la va a regar». Eso informa más que «comedia agridulce».
+Ningún mapa es correcto hasta que alguien lo juega. Observa sin explicar: dónde se detiene, qué creyó que iba a pasar, qué le sorprendió, qué opción quiso y no estaba. Con un prototipo de papel, fichas y una persona que hace de máquina, se descubren los problemas de sentido antes de programar nada.
 
-### El arco de temporada
+### El ritmo en un juego no lo controlas del todo
 
-El **arco de temporada** es la historia larga que se abre al principio del año y se cierra, total o parcialmente, al final. Suele formularse como pregunta: ¿sobrevivirá la oficina? Junto a ella puede haber una pregunta íntima: ¿devolverá Valeria aquello que lleva veinte años guardando?
+En una película el director decide cuánto dura una pausa. En un juego, el jugador decide cuánto tarda en abrir una caja. Puedes influir en el ritmo de varias maneras: poniendo un límite de tiempo, haciendo que ciertas acciones ocupen un rato, alternando zonas densas con zonas quietas o usando el sonido para acercar o alejar la tensión. El límite de tiempo es poderoso y peligroso, porque convierte la lectura del cuaderno en una carrera y excluye a quien lee despacio. Si el tiempo es el tema, ofrece un modo sin reloj que conserve el coste de otra forma, por ejemplo en número de acciones.
 
-Para repartirlo, imagina la temporada como un largometraje dividido en episodios: presentación, giro que obliga a actuar, punto medio que cambia la apuesta, crisis y resolución. Cada episodio debe aportar un avance, aunque sea pequeño. Si hay episodios que podrían quitarse sin que el arco cambie, decide si quieres que sean autoconclusivos puros o si les falta relación.
+El ritmo también depende de la repetición. Empaquetar puede ser monótono, y esa monotonía puede ser parte del sentido durante un tramo breve. Si se prolonga, el jugador se aburre antes de que la historia gane peso. Introduce una variación cada pocas acciones: una llamada, un objeto con recuerdo, una visita.
 
-Ejemplo de seis episodios:
+### Fracaso y repetición
 
-1. Llega el aviso de cierre; el equipo descubre que las cifras oficiales están infladas por un antiguo jefe.
-2. Un bolso con documentos obliga a decidir si avisar a la policía; el becario fotografía sin permiso.
-3. Las fotos se publican y una concejala pregunta por la oficina.
-4. Punto medio: la concejala ofrece salvarla a cambio de entregar la lista de quienes dejaron objetos, con datos personales.
-5. La archivera descubre el objeto que Valeria guarda; el funcionario denuncia al becario.
-6. Votación en el pleno; Valeria devuelve el objeto a su dueño antes de saber el resultado.
+En una novela, el fracaso ocurre una vez. En muchos juegos se puede repetir. Eso cambia el peso de las decisiones: si el jugador puede cargar una partida anterior y probar la opción que salió mal, la decisión pierde parte de su gravedad. Algunas adaptaciones guardan automáticamente para que no haya vuelta, otras la permiten y lo aprovechan, haciendo que el juego recuerde lo ensayado. Decide qué quieres. Para una historia sobre lo irreparable, una sola oportunidad en los momentos centrales refuerza el sentido, pero debe estar clara al jugador para que no se sienta engañado.
 
-Cada episodio tiene su caso y el arco avanza con él.
+### Exploración y memoria del entorno
 
-### Dónde poner los giros en el año
+Los objetos pueden contar un pasado sin diálogo. Haz que cada habitación responda a una pregunta: el trastero, qué guardó la madre; la cocina, cómo era con Teo; el cuarto de Nora, quién era antes de irse. Coloca en cada una un objeto que reaparezca cambiado según las decisiones. La hoja de la nevera, que desaparece si Teo ve el gesto, es un ejemplo de memoria del entorno: el jugador comprueba por sí mismo que alguien actuó.
 
-En una temporada corta, los giros grandes no deben amontonarse al final. Distribúyelos como harías en un largometraje, pero cuidando que cada episodio conserve su forma propia. Una posibilidad para seis episodios es: el primero instala la amenaza; el segundo muestra el método del equipo; el tercero produce una consecuencia pública; el cuarto cambia la apuesta; el quinto rompe el equipo; el sexto resuelve y muestra el precio.
+Ten cuidado con el exceso de textos para leer. Cuando cada objeto trae una nota larga, el jugador deja de leerlas. Prefiere una frase, una fecha o un garabato, y reserva el texto largo para lo que el jugador pida ver.
 
-Si tu temporada es de diez o doce episodios, habrá que evitar el valle central. Un recurso es dividirla en dos mitades con sendas preguntas, la primera cerrada en el punto medio y la segunda abierta por la respuesta. No conviertas esa división en obligación: depende de la historia.
+### Diálogo con opciones
 
-Una tabla de dos columnas ayuda: a la izquierda, lo que aporta el caso del episodio; a la derecha, lo que aporta al arco. Cuando la columna derecha queda vacía tres episodios seguidos, la serie ha perdido dirección. Cuando la izquierda queda vacía, se ha convertido en una película troceada.
+Cuando las opciones son frases, el jugador debe poder prever qué hará Nora. Si la opción dice «Sí» y el personaje responde con un discurso hiriente, se siente traicionado. Una solución es escribir la intención entre corchetes, como [preguntar con cuidado]; otra, mostrar las primeras palabras. Escribe cada opción de modo que la conducta siguiente no sorprenda al jugador en la intención, aunque sí en la consecuencia.
 
-### Dejar preguntas sin abusar
+Las opciones también definen quién es el personaje. Si siempre se puede mentir, decir la verdad o insultar, Nora puede ser cualquiera, y la fidelidad a la novela se diluye. Tres opciones coherentes con una persona contenida, una seca, una evasiva y una directa, dibujan un carácter sin imponerlo.
 
-Un final de episodio que abre una pregunta invita a continuar. El recurso se vuelve pesado cuando cada episodio termina con una amenaza que se resuelve en diez segundos al principio del siguiente. Mejor cierres que cambian algo y preguntas que de verdad importan.
+### Accesibilidad como diseño de decisiones
 
-El final de temporada debe cumplir lo prometido. Dejar todo abierto con la esperanza de una renovación puede dejar al público sin nada si no la hay. Cierra la pregunta de la temporada y, si quieres, deja una nueva asomando.
+Decidir es más difícil para quien no oye un aviso, no distingue colores o no puede pulsar rápido. Repasa cada decisión: ¿la señal de que algo cambió llega por más de un canal?, ¿se puede elegir sin reflejos?, ¿se puede releer lo dicho? Un registro de conversaciones ayuda a todos y es especialmente útil en una historia donde las frases importan.
 
-### El episodio y su estructura
+### Alcance y producción
 
-Un episodio tiene su propia pregunta. Suele combinar una trama principal (A), una secundaria (B) y a veces una tercera menor (C) que se cruzan. En *Mostrador cuatro*: A, una maleta que dos hermanos reclaman; B, el informe mensual; C, el becario aprende a etiquetar.
+Un equipo pequeño puede hacer un juego de texto con tres horas de duración; un proyecto grande exige arte, animación y voces. Cuanto más contenido ramificado y más voces grabadas, más cuesta cambiar una línea. Por eso se prueba con texto antes de grabar. Define el alcance con honestidad: cuántas escenas, cuántas decisiones con consecuencia, cuántos finales. Si la propuesta no puede completarse, reduce finales antes que coherencia.
 
-Las tramas no tienen que ser iguales en peso. La secundaria debe comentar o complicar la principal. Si nada las une, parece que se intercalan dos programas.
+### Narrativa sin botones: la contemplación como juego
 
-![Ciclo de cuatro fases que repite cada episodio: llega un problema, se intenta resolver, se complica con la historia personal y deja una huella](../../../assets/diagramas/clases/45-08-3.svg)
+No todos los juegos narrativos piden decisiones. Algunos proponen caminar, mirar y entender. En ellos la agencia está en el orden y la atención: el jugador decide qué mirar y cuánto. Para una novela de interior, esta opción puede ser muy fiel: Nora recorre la casa y el pueblo, y las piezas se ordenan según lo que el jugador busca. No hay finales alternativos, pero sí recorridos distintos. Declara esta forma con honestidad para que nadie espere decisiones de consecuencias que no existen.
 
-El ciclo muestra el mecanismo que se repite en cada entrega. Lo que ves es que la huella que deja un episodio alimenta el siguiente. Sostiene que la repetición no es monotonía si cada vuelta deja algo cambiado. No vale para series que renuncian a la continuidad de manera deliberada, donde los personajes vuelven a cero y la gracia está precisamente en que no aprendan.
+### Cuánto explicar antes de decidir
 
-### El episodio piloto
+El jugador decide bien cuando entiende lo que arriesga. Si la primera vez que se le pide elegir no sabe quién es Teo, la elección es azar. Las primeras decisiones pueden ser de poco peso y sirven para enseñar las reglas: elegir qué guardar, a quién llamar. Las grandes deben venir cuando las relaciones están establecidas. Esta curva es parecida a la de plantar y cosechar de la clase sobre el guion, con la diferencia de que aquí lo que se planta es la comprensión de una regla.
 
-El **piloto** es el primer episodio. Debe presentar el mundo y a la gente mientras ocurre una historia interesante, y demostrar cómo será un episodio normal. Si el piloto es una presentación única que no se parece a lo que seguirá, quien lee no sabrá qué recibe.
+Conviene además avisar, con honestidad, de qué tipo de juego es. Si la historia tiene contenidos duros, como una muerte en el mar o una mentira familiar, indícalo al principio y permite saltar o atenuar una escena cuando sea posible.
 
-No cargues el piloto con toda la historia previa. El pasado puede llegar más tarde. El piloto debe dejar clara la promesa y abrir el arco.
+### Comparar el juego con la novela ante la autora
 
-### Cómo recordar lo ocurrido sin frenar
+La autora querrá saber si Nora sigue siendo Nora. Muestra tres caminos: el que sigue la novela, el de quien calla y el de quien arrasa con todo sin contemplaciones. Pregunta cuáles le parecen coherentes y cuáles no. No todas las salidas tienen que gustarle, pero las que contradigan al personaje deben discutirse. Si el contrato le da aprobación, recoge sus respuestas por escrito; si no, su opinión sigue siendo una buena lectura de prueba.
 
-Un espectador puede llegar al episodio cuatro habiendo olvidado el segundo, o sin haberlo visto. La serie serializada necesita recordar lo necesario sin recitarlo. Los recursos que funcionan están dentro de la historia: una consecuencia visible (la concejala vuelve a llamar), un objeto que se ha quedado en el mostrador, una discusión sobre el efecto de lo que pasó y no sobre lo que pasó.
+### De la mecánica al tema
 
-Lo que no funciona es el diálogo en que dos personajes se cuentan lo que vivieron juntos. Ya conoces el problema de la clase de diálogo: nadie explica así a quien estuvo allí. Si hace falta un resumen explícito, muchas series lo colocan antes de los créditos, fuera de la ficción, pero eso depende del formato y de la plataforma y conviene no contar con ello.
+Una mecánica bien elegida hace que el jugador sienta el tema sin que nadie lo enuncie. Si cada objeto guardado ocupa espacio en el maletero y el maletero se llena antes que las cajas de la casa, el jugador experimenta que no puede llevarse todo. Si el cuaderno ocupa el sitio de tres cosas útiles, comprende que la verdad desplaza lo cómodo. Haz la prueba de explicar a alguien la mecánica sin mencionar la historia y pregunta qué sensación le produce: si coincide con la que quieres, la mecánica está trabajando. Si contesta «es un juego de ordenar», todavía falta conectar la regla con el conflicto, por ejemplo haciendo que los objetos descartados puedan reaparecer en la casa de Teo.
 
-Prueba: entrega el cuarto episodio en resumen a alguien que no conoce los anteriores. Si sigue el caso de la semana y entiende, aunque sea a medias, qué está en juego, la recapitulación está bien dosificada.
+### Los finales como argumento
 
-### La biblia
+Si el juego tiene varios finales, cada uno dice algo sobre la pregunta de la obra. Un final en que Nora habla y pierde la casa y otro en que calla y la conserva no deben presentarse como premio y castigo, porque entonces el juego ha resuelto el dilema y lo ha trivializado. Escribe para cada uno una escena de consecuencias que muestre lo ganado y lo perdido. El final de quien calló puede ser cálido en la mesa familiar y terminar con una foto de Dani en la lonja que Nora evita mirar. El final de quien habló puede ser frío y abierto, con Bruno sin contestar. Que ambos tengan dignidad mantiene la pregunta viva.
 
-La **biblia** es el documento que reúne la serie. Su extensión varía mucho; para esta evidencia serán cuatro páginas. Una estructura razonable:
+Evita también el final secreto que solo se consigue con una combinación arbitraria: premia la obsesión y no la comprensión. Si existe un final especial, que se deduzca de haber entendido algo, por ejemplo haber leído la hoja y haber escuchado a Amparo, y no de haber tocado todos los objetos.
 
-1. **Portada y logline:** título, formato, duración propuesta y una o dos frases.
-2. **Premisa y tono:** de qué trata y qué experiencia ofrece, con un ejemplo.
-3. **Mundo y reglas:** lugar, funcionamiento, límites.
-4. **Personajes:** deseo, contradicción, relaciones y arco posible.
-5. **Arco de temporada:** pregunta, giros y final.
-6. **Episodios de muestra:** tres a seis frases sobre episodios futuros.
+### Qué hace el juego con el texto de la novela
 
-Algunas biblias sirven para vender y otras para trabajar en sala. Las de trabajo son más detalladas: registran nombres, fechas, decisiones y contradicciones resueltas. Si es para presentar, escribe con prosa viva y ejemplos; si es para la sala, prioriza precisión y consulta rápida.
+La prosa puede entrar como fragmentos del cuaderno, como pensamientos que aparecen al mirar objetos o como narración al final de cada día. Usa poca y úsala cuando el jugador la haya provocado. Un párrafo que aparece sin que lo pida interrumpe; el mismo párrafo, mostrado al abrir la caja que no se quería abrir, se siente propio. Si copias frases de la novela, asegúrate de tener derecho a hacerlo y de citar a la autora en los créditos, según lo que fije el contrato.
 
-### Lo que la biblia no debe prometer
+### Una secuencia completa en un párrafo
 
-Evita afirmar audiencias, premios o ventas que no existen. Evita copiar fórmulas de «es como tal serie pero en tal lugar» sin explicar qué aporta la tuya. Y no incluyas cifras de presupuesto si no las puedes justificar.
+Para ver cómo encaja todo, sigue un día del juego. Por la mañana, el jugador dispone de diez acciones. Gasta tres en empaquetar la cocina, una en atender la llamada de la compradora y dos en abrir la taza azul, que dispara un recuerdo y una frase. Al mediodía Teo llega con pan; la conversación depende de lo que el jugador haya leído. Por la tarde quedan cuatro acciones: visitar a Amparo consume tres, y leer el margen una. Al acabar el día, la hoja de la nevera sigue o no, según lo que Teo haya visto. La jornada entera se ha contado con decisiones, sin una sola escena obligada, y el jugador tiene motivos para pensar en lo que dejó sin hacer. Esa sensación de resto es, en este caso, el tema.
 
-### Registro de continuidad
+### Lo que no se debe convertir en juego
 
-A partir del segundo episodio, la biblia se convierte en un registro. Anota lo que se ha dicho: cuándo murió la madre de Valeria, qué odia el funcionario, dónde está la llave. Cada contradicción que no se anota la descubrirá un espectador. Un archivo con fechas y episodio de origen basta.
-
-### Diseñar para temporadas futuras sin atarse
-
-Es razonable esbozar adónde podría ir la serie, pero no planificar cinco temporadas en detalle como si fueran seguras. La renovación depende de decisiones ajenas. Escribe la primera temporada como un todo satisfactorio y apunta, en pocas líneas, posibilidades.
-
-### El logline de una serie
-
-El **logline** de una serie resume en una o dos frases la promesa de repetición. A diferencia del de una película, no puede contar un único conflicto con final: debe decir quién, en qué situación recurrente y qué está en juego a lo largo del tiempo. «En una oficina de objetos perdidos a punto de cerrar, una funcionaria que no sabe soltar nada intenta demostrar que devolver cosas cambia vidas» incluye la fuente de casos, la presión y la contradicción.
-
-Evita fórmulas que solo suman referencias, como «una serie de oficina con un toque de misterio». Quien lee no sabe qué hará el público cada semana. Verás la redacción de loglines con detalle en la clase Pitch, logline y dossier de guion; por ahora basta con que puedas decirlo en voz alta sin leer y que otra persona lo repita con sus palabras sin perder lo esencial.
-
-### Investigar un oficio antes de inventarlo
-
-Una serie de oficio vive de detalles que solo conoce quien trabaja allí. Antes de cerrar la biblia, busca conversar con personas del sector, visita el lugar si se puede y anota horarios, jerga, rutinas y problemas que se repiten. En *Mostrador cuatro*, saber que los objetos se registran por fecha y lugar, o que hay quien viene cada semana a preguntar por algo que nunca apareció, produce episodios sin esfuerzo.
-
-Pide permiso si quieres usar algo que alguien te contó, y altera los rasgos que permitirían identificarlo. La investigación no te autoriza a exponer a las personas que te ayudaron. Distingue en tus notas lo que viste, lo que te contaron y lo que inventaste, para no presentar una licencia como si fuera un hecho.
+Hay materiales que no admiten ser premio ni puntuación. La muerte de Dani no puede tratarse como un desbloqueo, ni el duelo de Bruno como una barra que se llena. Si el juego otorga puntos por sacar una confesión a Amparo, transforma a una anciana que sufre en un objeto. Las reglas transmiten valores aunque no lo pretendan, de modo que conviene preguntarse qué enseña cada recompensa. Una buena regla en una historia de este tipo es que las acciones de cuidado cuesten y rindan menos que las de presión en el corto plazo, y se noten después.
 
 ## Ejemplo guiado
 
-### Caso 1: de película a serie
+Vamos a diseñar la escena de la comida con Teo, partiendo del capítulo inventado en que él dice que la madre habría querido que Nora vendiera deprisa.
 
-El texto es ficticio.
+**Objetivo del jugador.** Averiguar si Teo sabe lo del aviso, sin perder su apoyo para la venta.
 
-**Versión débil.** «Valeria, jefa de objetos perdidos, lucha para evitar que cierren su oficina y al final lo consigue».
+**Información disponible.** Depende de si leyó el margen. Si no lo leyó, la escena es solo sobre la venta.
 
-**Diagnóstico.** Es una película: la pregunta se cierra y no hay fuente de episodios.
+**Opciones.** A) Preguntar directamente por el doce de octubre. B) Hablar de la madre y observar su reacción. C) Aceptar la comida y callar. D) Abrir la nevera para mirar la hoja de horas, visible para Teo.
 
-**Versión de serie.** «En la oficina municipal de objetos perdidos, cada semana llega una cosa que alguien no sabe cómo recuperar. Valeria Ríos tiene un año para demostrar que su oficina sirve, mientras sus tres compañeros tiran en direcciones distintas y ella esconde un objeto que nunca devolvió».
+**Consecuencias.** A: Teo se cierra, se va antes, confianza -2, y revela un detalle defensivo que solo quien leyó entenderá. B: Teo cuenta una versión donde nadie avisó; confianza 0; el jugador puede contrastarla luego. C: confianza +1; Teo ofrece gestionar la venta; en la fiesta, su apoyo pesa. D: Teo ve el gesto, nota que sospecha; a la noche siguiente, la hoja ya no está.
 
-Ahora hay motor (objetos con vidas), grupo en fricción, arco de temporada y un secreto que lo sostiene.
+**Cuello.** Todas terminan con Teo recogiendo el plato; lo que cambia es el estado y un objeto del entorno.
 
-### Caso 2: una página de biblia
+**Fragmento de diálogo, ficticio.**
 
-**Mostrador cuatro.** Comedia dramática. Seis episodios de unos treinta minutos, propuesta.
-
-*Premisa.* Todo lo que se pierde en la ciudad acaba aquí. Casi nada es solo una cosa. Un equipo que no se soporta tiene un año para demostrar que devolver importa.
-
-*Personajes.* **Valeria**, 55: meticulosa, generosa con los demás, incapaz de soltar. Arco: devolver lo suyo. **Bruno**, 23, becario: fotógrafo sin permiso, convierte dolor ajeno en imagen; aprende a preguntar antes. **Hernán**, 48: cumple el horario al minuto y quiere el traslado; descubre que alguien lo necesita aquí. **Iris**, 62, archivera: recuerda cada objeto y cada secreto; protege hasta asfixiar.
-
-*Arco.* El cierre anunciado avanza episodio a episodio; la tentación de entregar datos personales marca el punto medio; el pleno decide al final.
-
-*Episodios posibles.* Una dentadura reclamada por un viudo que no es el dueño; una urna sin nombre; una caja de cartas que Iris reconoce; una maleta con ropa de un niño.
-
-### Caso 3: detectar un motor roto
-
-Un autor propone: «Serie sobre un hombre que busca a su hermana desaparecida». Quince episodios posibles: pista falsa, pista falsa, pista falsa. La repetición es evidente. Arreglos: hacer que cada pista lo lleve a una comunidad distinta con su propio conflicto; darle un compañero que no quiere que la encuentre; cambiar en el punto medio la pregunta a por qué se fue.
-
-### Caso 4: una escena de muestra que fija el tono
-
-> INT. OFICINA DE OBJETOS PERDIDOS – MAÑANA
+> TEO: Tu madre habría querido que no le dieras más vueltas.
 >
-> Sobre el mostrador, una urna funeraria de metal, con la tapa sujeta con cinta aislante.
+> [1] «¿Más vueltas a qué?»
 >
-> BRUNO levanta la cámara. IRIS, sin mirar, pone la mano delante del objetivo.
+> [2] (Coger la taza azul y no decir nada.)
 >
-> IRIS
-> Preguntas primero.
->
-> BRUNO
-> No puede contestar.
->
-> IRIS
-> Entonces no.
->
-> VALERIA toma una etiqueta, escribe la fecha y la hora, la pega con cuidado. Se queda mirando la cinta aislante.
->
-> VALERIA
-> Alguien la cerró con prisa.
->
-> HERNÁN, sin levantar la vista de su reloj:
->
-> HERNÁN
-> Que alguien la abra despacio. A las dos me voy.
+> [3] «Seguro. Ella siempre decidía deprisa.»
 
-El texto es ficticio. En media página aparecen el tono (serio con un humor seco), la regla implícita de respeto, el método de cada personaje y una promesa de caso. Una biblia puede incluir una escena así cuando las palabras generales no bastan.
+Si el jugador elige 2, la escena continúa en silencio: Teo mira la taza y dice «ya veremos». Ese gesto no es una opción neutra: es la forma del juego de permitir el silencio como acto.
 
-### Caso 5: recortar a cuatro páginas
+**Qué se pierde.** La frase interior de Nora. Se recupera en una nota que se abre al inspeccionar la taza, solo si el jugador la coge. Quien no la coge no la lee; se acepta porque el dato esencial está en el diálogo.
 
-Quien escribe una biblia suele producir doce páginas la primera vez. Para llegar a cuatro, recorta en este orden: la historia previa que no afecta a la primera temporada; las descripciones largas de lugares; las biografías de secundarios; las promesas generales sobre lo que hará la serie; los párrafos que repiten el tono con distintas palabras. Conserva la promesa de repetición, los personajes con sus fricciones, el arco y los episodios posibles.
+**Qué podría fallar.** Que el jugador elija siempre C, por comodidad. Ese camino debe tener final digno y amargo, no un aviso de error. La historia de quien calla es también parte de la novela.
 
-Si al recortar pierdes la sensación de la serie, el problema es que esa sensación dependía de adjetivos. Sustitúyelos por una escena corta, como la del caso anterior, que ocupa poco y muestra mucho.
+### Un segundo caso: la escena del archivo con Bruno
 
-### Qué observar en una serie ajena
+Bruno pide ayuda para buscar el parte del temporal. El objetivo del jugador es decidir si acompañarlo. Opciones: acompañar y señalar la página que lo delata; acompañar y esconder la página; no ir y enviar un mensaje; ir más tarde sola. Cada una cambia la relación. Si Nora esconde la página, el juego no lo comenta, pero una escena tres días después muestra a Bruno llevando una copia que consiguió por su cuenta y preguntando, sin enfado, si vio algo. La mentira no se castiga de inmediato; se hace pesar cuando el jugador debe contestar de nuevo, con el recuerdo de lo que hizo.
 
-Elige dos episodios seguidos de una serie vista legalmente. Para cada uno, anota el problema de la semana, la línea larga, qué personaje ocupa el centro y qué huella queda al final. Luego compara: ¿qué se repite y qué cambia? Esa comparación enseña el motor mejor que cualquier resumen. Apunta también cómo recuerda la serie lo ocurrido sin decirlo en voz alta. No copies diálogos; describe los mecanismos con tus palabras, porque lo que te interesa es cómo funciona y no lo que dice.
+Fíjate en el diseño: la consecuencia es diferida, visible y conectada. Compara con una versión que dijera en pantalla «Bruno se ha enfadado»: daría la información y quitaría el peso, porque el jugador no lo descubre por sí mismo. La pérdida respecto de la novela es que Bruno gana iniciativa; el beneficio es que el jugador comprende que su silencio no detiene la búsqueda.
 
 ## Práctica
 
-### Taller: biblia de cuatro páginas
+**Materiales.** Una escena con conflicto de una obra propia o de dominio público, fichas o una hoja, `mapa-decisiones.md`; opcionalmente una herramienta de texto interactivo.
 
-**Materiales.** Fichas de personajes, hoja para episodios, procesador de texto, persona lectora.
+**Tiempo.** Tres horas.
 
-**Tiempo.** Unas cuatro horas en dos sesiones.
+1. (20 min) Define el objetivo del jugador y el conflicto.
+2. (30 min) Encuentra la mecánica: qué hace el personaje repetidamente.
+3. (30 min) Escribe tres o cuatro opciones con costes distintos.
+4. (40 min) Define estados y condiciones, y dibuja el mapa con ramas y cuellos.
+5. (30 min) Prototipo de papel con una persona jugando.
+6. (30 min) Corrige y anota qué se conserva y qué se transforma respecto de la fuente.
 
-1. **Premisa (20 min).** Escribe la promesa en dos frases.
-2. **Quince episodios (40 min).** Una línea por episodio. Subraya las variantes repetidas.
-3. **Grupo (40 min).** Cuatro personajes como máximo para empezar; mapa de relaciones.
-4. **Formato (15 min).** Autoconclusivo, serializado o mixto y por qué.
-5. **Arco (45 min).** Pregunta, seis episodios, punto medio y final.
-6. **Redacción (60 min).** Cuatro páginas.
-7. **Lectura (20 min).** Alguien cuenta qué verá cada semana y propone un episodio propio.
+**Entregable.** `mapa-decisiones.md`: mapa, objetivo, consecuencias, tabla de estados y nota de la prueba.
 
-**Entregables.** `biblia-serie.pdf` (cuatro páginas), `quince-episodios.md` y `lectura-biblia.md`.
+### Guion del observador de la prueba
+
+Para la prueba en papel, prepara una hoja con tres columnas: lo que el jugador dice en voz alta, lo que hace y lo que creías que haría. No ayudes ni corrijas. Al terminar, pregúntale qué cree que habría pasado si hubiera elegido otra cosa. Si no puede imaginarlo, las opciones no se percibían como distintas. Si contesta con una consecuencia que no habías diseñado y que te parece mejor, anótala: es una propuesta de diseño gratuita. Haz dos pruebas con personas distintas antes de decidir cambios estructurales, porque una sola reacción puede ser idiosincrasia.
+
+### Cinco preguntas antes de prototipar
+
+Antes de poner nada en fichas, contesta por escrito. ¿Qué acción repite el jugador y qué dice esa acción sobre la historia? ¿Cuál es la primera decisión con peso y qué tiene que saber para tomarla? ¿Qué consecuencia verá más tarde y cómo la reconocerá como suya? ¿Qué hará si no quiere hacer lo que la historia espera? ¿Qué parte de la novela nunca se convertirá en recompensa? Las respuestas caben en media página y evitan diseñar ramas antes de saber para qué sirven. Si alguna queda en blanco, vuelve al conflicto de la fuente y encuentra la relación que la conteste.
+
+### Comparar con un juego que ya existe
+
+Elige un juego narrativo que conozcas y aplica la tabla de estados a una de sus escenas: qué pudiste hacer, qué se registró y cuándo lo viste. No importa si no conoces su código; observa lo que el juego muestra. El ejercicio entrena el ojo para reconocer elecciones vacías y consecuencias diferidas, y te dará un vocabulario común con quien vaya a programar.
 
 ## Ejercicios
 
-### 1. Frase de promesa
+**1. Sin falsas opciones.** Audita tres decisiones de un juego que conozcas o inventes. *Criterio:* clasificas cada una en la matriz con razón. *Pista:* pregunta qué cambia una hora después.
 
-Escribe la promesa de repetición de tres series que conozcas y la de la tuya.
+**2. Mecánica de un libro.** Elige una novela y propón una mecánica que exprese su tema. *Criterio:* el jugador hace algo, no lee sobre ello. *Solución comentada:* un libro sobre la espera puede usar tiempo real y limitar acciones.
 
-**Criterio de aceptación:** se entiende qué habrá en cada episodio. **Pista:** evita contar la trama del piloto.
+**3. Lo inesperado.** Escribe tres cosas que un jugador querrá hacer y tu respuesta. *Criterio:* cada una permite, redirige o declara con coste.
 
-### 2. Conflicto renovable
+**4. Estado.** Crea una tabla de tres variables con condiciones. *Criterio:* cada variable se consulta al menos una vez.
 
-Para cada personaje escribe un conflicto que pueda producir cinco situaciones distintas.
+**5. Cuello.** Une dos ramas en una escena que recuerde lo elegido. *Criterio:* la escena cambia al menos en una frase y un objeto.
 
-**Criterio:** ninguna situación se repite. **Solución comentada:** «no soporta perder» puede tocar un objeto, una persona, una discusión, un puesto y un recuerdo.
+### Auditoría de coherencia del estado
 
-### 3. Autoconclusivo o serializado
+Antes de dar el mapa por bueno, recorre cada camino importante con la tabla de estados delante y busca tres cosas. Primero, frases que dan por sabido algo que ese jugador no vio. Segundo, personajes que actúan como si no hubiera pasado nada después de un hecho grave. Tercero, caminos sin salida donde el jugador no puede continuar. Las herramientas permiten comprobar condiciones, pero la coherencia de sentido solo la detecta una persona que sepa qué debería sentir cada personaje. Apunta los fallos con el camino exacto para poder reproducirlos.
 
-Reescribe la premisa de *Mostrador cuatro* para que sea puramente autoconclusiva y explica qué se pierde.
+### Cómo se entrega el trabajo a un equipo
 
-**Criterio:** identificas al menos una emoción que desaparece. **Pista:** piensa en el objeto de Valeria.
+El mapa de decisiones que entregues debe poder usarse sin ti. Incluye una leyenda con los nombres de las variables, un diagrama legible y, para cada escena, qué debe haber ocurrido antes para que aparezca. Indica qué partes son seguras y cuáles son hipótesis por probar. Si usas una herramienta con sintaxis propia, deja también una versión en texto corriente: las herramientas cambian, y quien herede el proyecto agradecerá poder leer la lógica sin instalar nada. Fecha cada versión del mapa y no sobrescribas la anterior sin guardarla.
 
-### 4. Tramas cruzadas
+### El texto de interfaz también cuenta
 
-Diseña un episodio con trama A y B que se toquen en dos momentos.
+En un juego, las palabras de los menús, los botones y los avisos forman parte de la voz de la obra. Un botón que dice «Tirar» suena distinto de «Dejar en el contenedor», y la segunda opción puede ser más fiel a una protagonista que nunca llama a las cosas por su nombre. Un mensaje de sistema demasiado alegre tras una decisión grave rompe el tono que todo lo demás construyó. Haz una lista de las frases de interfaz y revísalas con el mismo criterio que los diálogos: ¿quién habla aquí, el juego o Nora?, ¿qué actitud tiene?, ¿se entiende sin contexto? Si la obra se traducirá, recuerda que los textos de botones tienen poco espacio y que en otro idioma pueden ser más largos; deja margen en el diseño y da a quien traduzca el contexto de cada uno. Este cuidado parece menor, pero es donde muchos jugadores notan que la historia y el sistema fueron escritos por personas que no hablaron entre sí.
 
-**Criterio:** quitar la B cambia la A. **Pista:** haz que una consecuencia de la B sea obstáculo en la A.
-
-### 5. Arco que aguanta
-
-Reparte un arco en ocho episodios y marca qué cambia en cada uno.
-
-**Criterio:** no hay dos episodios con el mismo tipo de cambio seguidos. **Pista:** alterna información, relación y apuesta.
-
-### 6. Registro de continuidad
-
-Lee tu biblia y extrae veinte datos fijos en una tabla con episodio de origen.
-
-**Criterio:** no hay dos datos contradictorios. **Solución comentada:** las edades y fechas son las primeras en fallar.
-
-### 7. Fuente y presión
-
-Para tres premisas, propias o inventadas, escribe de dónde sale el problema de cada semana y qué da dirección a la temporada.
-
-**Criterio de aceptación:** cada premisa tiene respuesta a ambas o declara ser limitada. **Pista:** si la respuesta a la segunda pregunta es «nada», añade un plazo, una amenaza o un deseo de largo plazo.
-
-### 8. Recorte a cuatro páginas
-
-Toma tu primer borrador de biblia y recórtalo hasta cuatro páginas sin cambiar el tamaño de letra ni los márgenes.
-
-**Criterio de aceptación:** un lector sigue pudiendo decir qué verá cada semana y qué arriesga la temporada. **Pista:** empieza por la historia previa, que casi siempre ocupa más de lo que la temporada usa.
+Una última comprobación útil es leer en voz alta, seguidas, las frases que aparecen en una partida completa. Si la voz cambia sin motivo entre un botón, un diálogo y un aviso, el jugador lo percibirá como descuido, aunque no pueda decir dónde está el fallo ni quién escribió cada línea.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| La premisa se acaba en tres episodios | Es una película estirada | Añade fuente de casos o relaciones |
-| Personajes que opinan igual | No hay fricción | Da posturas distintas ante el tema |
-| Biblia que solo cuenta el piloto | No se muestra la serie | Añade episodios posibles |
-| Finales con amenaza falsa | Se busca enganche fácil | Cierra con cambio real |
-| Temporada sin cierre | Se escribe para una renovación incierta | Responde la pregunta del año |
-| Datos contradictorios | No hay registro | Lleva tabla de continuidad |
-| Tono descrito con adjetivos | No se mostró | Incluye una escena o reacción de ejemplo |
+| Película con caminar | Historia sin mecánica | Convierte conflicto en acción |
+| Elecciones sin efecto | Ilusión de agencia | Reduce opciones y da consecuencia |
+| Explosión de ramas | Sin estructura | Usa cuellos y estado |
+| El jugador rompe la historia | No se previó la desobediencia | Permitir, redirigir o declarar |
+| Dato clave en pieza opcional | Diseño de exploración incompleto | Duplica o hazlo obligatorio |
+| Variables que nadie consulta | Exceso de registro | Borra o usa cada una |
 
-El error más peligroso es la premisa estirada, porque el primer episodio puede ser excelente y esconderlo. Se descubre escribiendo episodios posibles. El segundo, la biblia que promete cosas vagas como «una serie que hará reflexionar»: quien lee necesita ver qué pasa en pantalla.
+El error más dañino es la elección vacía, porque enseña al jugador a no tomarse en serio ninguna. El segundo, el árbol inmanejable que se abandona a mitad de desarrollo.
 
 ## Autoevaluación
 
-**1. ¿Qué debe tener una premisa de serie que no necesita la de un largometraje?**
+**1. ¿En qué se diferencia agencia de cantidad de opciones?**
 
 <details><summary>Respuesta</summary>
 
-Una fuente de problemas que se renueve: casos, comunidad en fricción, viaje o meta larga, capaz de generar muchos episodios distintos.
+La agencia es la percepción fundada de que las acciones tienen efectos; muchas opciones sin efecto no la producen.
 
 </details>
 
-**2. ¿Qué diferencia un formato mixto?**
+**2. Menciona las tres historias de un juego.**
 
 <details><summary>Respuesta</summary>
 
-Cierra un caso en cada episodio y avanza a la vez una historia larga, de modo que se puede seguir uno suelto pero el conjunto recompensa la continuidad.
+La contada, la vivida en las reglas y la emergente.
 
 </details>
 
-**3. ¿Cómo pruebas que la premisa no se agota?**
+**3. ¿Cómo convertir el silencio en decisión?**
 
 <details><summary>Respuesta</summary>
 
-Escribiendo muchas ideas de episodios y observando si se vuelven variantes de una sola.
+Ofreciendo callar o un gesto como opción con consecuencias, o como resultado de gastar tiempo en otra cosa.
 
 </details>
 
-**4. ¿Qué es un conflicto renovable?**
+**4. ¿Qué es un cuello de botella?**
 
 <details><summary>Respuesta</summary>
 
-Una contradicción o relación que no se resuelve de una vez y produce situaciones distintas cada vez que se activa.
+Un punto donde las ramas se reúnen conservando memoria de lo elegido.
 
 </details>
 
-**5. ¿Qué función cumplen las tramas B?**
+**5. ¿Qué respuestas hay ante lo inesperado?**
 
 <details><summary>Respuesta</summary>
 
-Complican o comentan la trama principal; deben cruzarse con ella para no parecer otro programa.
+Permitir con coste, redirigir mediante el mundo o declarar el límite del personaje.
 
 </details>
 
-**6. ¿Qué debe demostrar un piloto?**
+**6. ¿Por qué no poner un dato imprescindible en una pieza opcional?**
 
 <details><summary>Respuesta</summary>
 
-El mundo, la gente y cómo será un episodio normal, a la vez que abre la promesa y el arco.
+Porque algunos jugadores no lo verán y no entenderán la historia.
 
 </details>
 
-**7. ¿Por qué cerrar la pregunta de temporada?**
+**7. ¿Qué descubre un prototipo de papel?**
 
 <details><summary>Respuesta</summary>
 
-Porque el público merece que se cumpla lo prometido y la renovación no está garantizada.
-
-</details>
-
-**8. ¿Qué diferencia una biblia de venta de una de sala?**
-
-<details><summary>Respuesta</summary>
-
-La primera comunica experiencia y tono con prosa viva; la segunda registra datos y decisiones con precisión para quienes escriben.
+Problemas de comprensión, opciones que faltan y consecuencias que no se perciben, antes de programar.
 
 </details>
 
@@ -442,89 +359,67 @@ La primera comunica experiencia y tono con prosa viva; la segunda registra datos
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Premisa de serie | series premise | Situación que genera episodios de forma repetible. |
-| Biblia | series bible | Documento de referencia de la serie. |
-| Piloto | pilot | Primer episodio que demuestra la serie. |
-| Arco de temporada | season arc | Historia larga que se abre y cierra en una temporada. |
-| Autoconclusivo | episodic | Cada episodio cierra su problema. |
-| Serializado | serialized | La historia continúa entre episodios. |
-| Trama A, B, C | A, B, C story | Líneas principal y secundarias de un episodio. |
-| Continuidad | continuity | Coherencia de datos y hechos entre episodios. |
+| Agencia | agency | Percepción fundada de que las acciones propias tienen efecto |
+| Mecánica | mechanic | Regla de acción y sus efectos |
+| Ramificación | branching | Estructura de caminos según decisiones |
+| Cuello de botella | bottleneck | Punto de reunión de ramas |
+| Estado | state | Conjunto de valores que recuerdan lo ocurrido |
+| Narrativa emergente | emergent narrative | Historia que surge de sucesos combinados por el jugador |
+| Prototipo | prototype | Versión provisional para probar |
+| Avatar | avatar | Personaje que el jugador controla |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `biblia-serie.pdf`, de cuatro páginas, con premisa, personajes y arco de temporada.
+El artefacto es `mapa-decisiones.md`: mapa de decisiones de una escena con ramas, consecuencias y objetivo.
 
 Lista de verificación:
 
-- Promesa de repetición clara en la primera página.
-- Formato de continuidad declarado y justificado.
-- Personajes con deseo, contradicción y relaciones.
-- Arco de temporada con pregunta, punto medio y cierre.
-- Al menos cuatro episodios posibles distintos.
-- Tono mostrado con un ejemplo.
-- Cifras de duración presentadas como propuesta.
+- El objetivo del jugador está escrito.
+- Cada opción tiene un coste distinto.
+- Hay consecuencias inmediatas y al menos una diferida.
+- La estructura usa cuello o estado para contener el crecimiento.
+- Se prevé una conducta inesperada.
+- Se probó con una persona y se anota lo observado.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Motor | Se agota pronto | Varios episodios | Variedad evidente y conflictos propios |
-| Personajes | Planos | Con conflicto | Con fricciones cruzadas que generan historias |
-| Arco | Lista de sucesos | Pregunta y cierre | Cambios distintos y conectados con casos |
-| Claridad | El lector no sabe qué verá | Lo entiende | Puede proponer un episodio coherente |
-
-### Cómo pedir una lectura útil de la biblia
-
-No preguntes si la serie es interesante. Pide que te digan con sus palabras qué pasaría en el tercer episodio, qué personaje les importa y cuál se confundió con otro, y en qué momento perdieron la atención. Si proponen un episodio que no encaja, la premisa o las reglas no están claras; si todos proponen episodios parecidos, el motor es estrecho. Anota las respuestas literales y compara las de dos o tres personas: cuando coinciden en una duda, casi siempre hay algo que arreglar en el texto, no en los lectores.
+| Agencia | Falsas opciones | Consecuencias visibles | Consecuencias coherentes y diferidas |
+| Estructura | Árbol descontrolado | Ramas contenidas | Memoria de estado usada |
+| Adaptación | Solo diálogos | Acciones del personaje | Mecánica que expresa el núcleo |
 
 ## Límites
 
-Las convenciones sobre series varían mucho según país, canal, plataforma y época. Las duraciones, el número de episodios y los documentos que se piden no son universales; verifica las condiciones de cada convocatoria o empresa.
+La clase no enseña programación ni producción de videojuegos, cuyos procesos varían mucho por equipo y escala. No hay una única teoría de la narrativa en juegos; el debate sobre la relación entre reglas y relato es amplio.
 
-Esta clase no cubre las series documentales ni de animación en detalle, ni los contratos, derechos de formato o remuneración, que dependen de la ley aplicable y de acuerdos concretos. No es asesoría legal.
+Adaptar una obra protegida a un juego requiere derechos específicos, incluidos a veces merchandising y secuelas; depende de contrato y ley aplicable y no es asesoría legal. Si el juego recoge datos de jugadores, hay obligaciones de privacidad que dependen de la ley.
 
-Sobre inteligencia artificial: puede generar listas de episodios rápidamente, pero la variedad aparente suele ser superficial. Declara su uso y revisa cada idea contra tus personajes.
+Si usas inteligencia artificial para generar diálogos o ramas, revisa coherencia de estados, evita texto que contradiga al personaje y declara el uso. Cuida accesibilidad: subtítulos, tamaño de texto, opciones de tiempo y color no como única señal.
 
-Sobre ética: las series basadas en hechos o personas reales exigen cuidado con reputación e intimidad; las que usan un oficio real no deben presentar invenciones como prácticas reales.
+### ¿Puede haber un final canónico?
 
-Sobre accesibilidad: una biblia en texto con encabezados claros se lee mejor con tecnología de asistencia que un diseño de columnas e imágenes.
-
-### ¿Debo fijar el final de la serie desde el principio?
-
-No es obligatorio, pero ayuda tener una idea de hacia dónde irían las preguntas largas, para no contradecirte más adelante. Basta una línea de intención en tus notas. No la presentes como promesa cerrada, porque la escritura y las circunstancias de producción suelen cambiarla.
-
-### ¿Hace falta escribir el piloto además de la biblia?
-
-Suele ser muy útil y a menudo se pide. Para esta clase basta la biblia; si escribes el piloto, aplica el formato y la estructura de episodio.
-
-### ¿Qué hago si la premisa solo da para cuatro episodios?
-
-Plantéala como serie limitada y dilo desde la primera página. Es un formato legítimo, con principio y final, y puede resultar más fuerte que una temporada alargada. Si prefieres que continúe, cambia la fuente de problemas en lugar de repetir la que ya se agotó, y vuelve a hacer la prueba de los quince episodios antes de escribir nada más.
-
-### ¿Puedo usar una serie existente como referencia?
-
-Sí, para explicar tono o forma, sin copiar personajes ni episodios. Di siempre qué distingue la tuya.
+Sí. Se puede declarar cuál corresponde a la novela y tratar los demás como variaciones legítimas del juego.
 
 ## Fuentes
 
-- Pamela Douglas, *Writing the TV Drama Series*. Qué respalda: estructura de episodios, arcos y biblia en la serie dramática (sugerida, no consultada en esta versión).
-- Ellen Sandler, *The TV Writer's Workbook*. Qué respalda: premisa y motor de una serie, sobre todo en comedia (sugerida, no consultada en esta versión).
-- Jason Mittell, *Complex TV: The Poetics of Contemporary Television Storytelling*. Qué respalda: la continuidad narrativa y la serialización (sugerida, no consultada en esta versión).
-- Neil Landau, *The TV Showrunner's Roadmap*. Qué respalda: planificación de temporada y episodios (sugerida, no consultada en esta versión).
-- Writers Guild of America y WGA contract 2023, resumen del convenio. Qué respalda: que existen salas de desarrollo y de temporada con condiciones pactadas en su ámbito (oficial, consultada el 2026-12-26). https://www.wgacontract2023.org/the-campaign/summary-of-the-2023-wga-mba
+- Janet Murray, *Hamlet on the Holodeck*. Respalda: la agencia como placer propio de la narrativa interactiva. (sugerida, no consultada en esta versión)
+- Espen Aarseth, *Cybertext: Perspectives on Ergodic Literature*. Respalda: textos que exigen trabajo no trivial del lector. (sugerida, no consultada en esta versión)
+- Jesper Juul, *Half-Real*. Respalda: la relación entre reglas y ficción en los videojuegos. (sugerida, no consultada en esta versión)
+- Henry Jenkins, *Transmedia Storytelling 101* (https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html). Respalda: los juegos como uno de los medios por los que puede extenderse un universo. (oficial, consultada el 2026-12-26)
+- W3C, *Web Content Accessibility Guidelines 2.2* (https://www.w3.org/TR/WCAG22/). Respalda: criterios de accesibilidad aplicables a contenido digital. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase amplía Estructura del largometraje y aplica Personaje y casting en el guion a un tiempo mucho más largo. Se completa con Sala de guionistas y trabajo colaborativo y con Showrunner: rol y responsabilidades, y en la parte de producción y negocio, con las clases sobre plataformas y ventas de formato.
+Te apoyas en «Narrativa interactiva y ramificada» y en «Adaptar no es copiar: fidelidad, transformación y medio». El bloque de guion desarrolla «Diseño narrativo de videojuegos» y «Narrativa interactiva: ramificación, estados y agencia».
 
-El siguiente paso es Sala de guionistas y trabajo colaborativo. Allí verás qué pasa cuando tu biblia deja de ser tuya y la leen varias personas a la vez. Guarda `biblia-serie.pdf` y `quince-episodios.md`: serán el material de la sesión de sala.
+El siguiente paso es «Libro a podcast y ficción sonora», donde desaparece la imagen y todo debe llegar por el oído.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.07](../../45/07/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.09 →](../../45/09/README.md)**
+**[← Clase 45.07](../../45/07/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.09 →](../../45/09/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

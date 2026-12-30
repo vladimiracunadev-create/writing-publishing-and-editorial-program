@@ -1,351 +1,366 @@
 <div align="center">
 
-# 📗 Clase 39.04 — Consignación, devolución y descuentos
+# 📗 Clase 39.04 — Comité editorial: diseño, reglas y decisiones
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 4 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 4 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.03](../../39/03/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.05 →](../../39/05/README.md)**
+**[← Clase 39.03](../../39/03/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.05 →](../../39/05/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-En las clases anteriores viste por qué camino llega un libro al lector, qué hace un distribuidor y cómo decide una librería. Tres palabras han aparecido varias veces sin explicación completa: **consignación**, **devolución** y **descuento**. Ellas determinan cuánto dinero entra, cuándo entra y quién pierde si el libro no encuentra comprador. Aquí las vas a calcular.
+Vienes de definir un mandato con umbrales, una estrategia con renuncias y una cartera clasificada. También conoces la gobernanza de una casa editorial y el trabajo del editor de adquisiciones. Ahora diseñarás el órgano donde todo eso se encuentra: el **comité editorial**, el grupo que evalúa propuestas y decide, o recomienda, qué se publica.
 
-Usaremos el caso ficticio de *Huertos en poco espacio*, de la editorial Faro Chico: precio al público de 15.000 u.m., 1.000 ejemplares impresos, de los cuales 600 van al distribuidor. Supondremos un descuento de librería del 40 % del precio al público, un servicio de distribución del 18 %, una regalía del 10 % sobre el precio y un costo de impresión de 3.000 u.m. por ejemplar. Todas las cifras son de ejercicio. No son condiciones de mercado.
+El caso es Puerto Aldaba, editorial inventada. Su comité existe de hecho pero no de derecho. Se reúne cuando alguien tiene algo urgente, en la oficina de uno de los socios. Participa quien está. Las propuestas llegan como un correo entusiasta, una conversación o un manuscrito completo, según quién las traiga. Tres meses después nadie recuerda por qué se aceptó un libro ni por qué se rechazó otro. Inés Barahona, gerente, quiere cambiarlo sin convertir la reunión en un trámite. Todos los nombres y datos son ficticios.
 
-Vas a producir `escenarios-ingresos.csv` con su explicación: una simulación de ingresos de una tirada con tres escenarios de devolución y descuento. No necesitas conocimientos contables; basta una hoja de cálculo y paciencia con las restas.
+Vas a producir `reglamento-comite.md`, con composición, criterios, procedimiento de voto, reglas de conflicto de interés y un modelo de acta.
+
+Ten a mano tres propuestas reales o inventadas, distintas entre sí, para probar el reglamento antes de darlo por bueno.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar la diferencia entre venta en firme, venta en firme con devolución y consignación, en términos de pago, riesgo y propiedad del inventario.
-2. Calcular el ingreso por ejemplar a partir de descuentos sobre distintas bases.
-3. Estimar el efecto de las devoluciones en los ingresos, las regalías y la caja.
-4. Construir tres escenarios y declarar sus supuestos.
-5. Calcular una provisión prudente para devoluciones y explicar cuándo revisarla.
-6. Redactar las condiciones de un acuerdo con una librería sin ambigüedades que cuesten dinero.
+1. Decidir qué facultades tiene el comité y cuáles quedan en la gerencia o el directorio.
+2. Componer un comité con perspectivas necesarias y sin voces redundantes.
+3. Diseñar una ficha de propuesta y criterios de evaluación que hagan comparables los juicios.
+4. Elegir una regla de decisión y explicar sus riesgos.
+5. Aplicar prácticas que reduzcan el dominio de la opinión más influyente.
+6. Gestionar conflictos de interés con declaración, abstención y registro.
+7. Redactar un acta que conserve razones, desacuerdos, condiciones y plazos.
 
 ## Por qué importa
 
-Una historia frecuente en editoriales pequeñas, contada aquí de forma ficticia, es esta: el primer trimestre se colocan 600 ejemplares, se celebra, se calcula el ingreso multiplicando por el precio que corresponde a la editorial y se gasta en el siguiente libro. Tres trimestres después vuelven 240 ejemplares, con el descuento correspondiente en la liquidación, y la cuenta queda en rojo justo cuando hay que pagar la imprenta del nuevo título. Nadie engañó a nadie. Faltó distinguir lo enviado de lo vendido y prever lo que volvería.
+Cada aprobación compromete dinero, tiempo de un equipo y la confianza de un autor durante meses o años. Cuando se aprueba por impulso, las consecuencias aparecen tarde: un libro sin lector claro, una promoción que nadie planificó, un contrato con una promesa que la casa no puede cumplir.
+
+Un comité mal diseñado no protege de eso. Puede ser un teatro donde todos asienten a quien ya decidió, o un filtro tan lento que las buenas propuestas se van a otra editorial. Las reglas existen para que la deliberación mejore la decisión y para que se sepa quién decidió y por qué.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Modalidad | Define cuándo nace la obligación de pago | Decide el riesgo y la caja |
-| Descuento | Resta del precio la parte de cada eslabón | Determina el margen por ejemplar |
-| Devolución | El ejemplar regresa y revierte el ingreso | Puede borrar el margen y dejar costos |
-| Provisión | Se aparta dinero para retornos probables | Evita gastar lo que puede irse |
-| Condiciones escritas | Fijan plazos, estados y responsables | Impiden discusiones costosas |
+| Facultad | Qué decide y qué solo recomienda el comité | Evita decisiones sin dueño |
+| Composición | Perspectivas editorial, comercial, producción y finanzas | Detecta problemas que un solo oficio no ve |
+| Ficha común | Misma información para todas las propuestas | Permite comparar |
+| Criterios | Preguntas con evidencia esperada | Reduce el capricho |
+| Regla de decisión | Cómo se cierra el desacuerdo | Impide la parálisis y el fallo implícito |
+| Conflicto de interés | Declarar, abstenerse, registrar | Protege la confianza |
+| Acta | Razones y condiciones escritas | Permite aprender y cumplir |
 
 ## La idea, paso a paso
 
-### La venta en firme
+### Para qué existe un comité
 
-En una **venta en firme**, la librería compra el ejemplar: el pedido genera una deuda que debe pagarse en el plazo acordado, se venda o no el libro. El riesgo de no vender pasa a la librería. Por eso suele pedir un descuento mayor y pedir menos ejemplares.
+Un comité sirve para tres cosas: reunir información que ninguna persona tiene sola, contrastar juicios antes de comprometer recursos y dejar una decisión conocida por quienes tendrán que cumplirla. Si ninguna de las tres ocurre, sobra la reunión.
 
-Conviene separar dos hechos que a menudo se confunden. Que la venta sea en firme no significa que el pago sea inmediato: puede haber un plazo de treinta, sesenta o más días. Y tampoco significa que no pueda devolverse, porque muchos acuerdos llamados «en firme» incluyen un derecho de devolución. La etiqueta importa menos que las cláusulas.
+No sirve para repartir la culpa ni para aprobar lo que ya está firmado. Tampoco reemplaza el juicio editorial de quien conoce la obra. Un comité puede evaluar si el proyecto encaja, cuesta lo que se puede y tiene lector; difícilmente puede escribir por el editor la lectura fina de una novela.
 
-**Ejemplo.** Una tienda compra diez ejemplares sin derecho a devolución con un 45 % de descuento. Paga 8.250 u.m. por cada uno, 82.500 en total, al vencimiento. Si solo vende cuatro, seguirá debiendo los diez, y es probable que la próxima vez pida menos o que rebaje lo que le sobra, con las consecuencias de precio que correspondan.
+### Qué facultades tiene
 
-### Firme con derecho a devolución
+Lo primero que un reglamento debe decir es si el comité **decide** o **recomienda**. Si recomienda, quién decide después y si puede apartarse del comité, explicando por qué. Si decide, hasta qué límites. Aquí se conectan los umbrales del mandato: proyectos pequeños dentro del plan pueden aprobarse por la gerencia; los medianos pasan por el comité; los grandes o los que abren una línea van al directorio con la recomendación del comité.
 
-Es una fórmula habitual en muchos mercados del libro. La librería paga el pedido, pero puede devolver ejemplares dentro de ciertos plazos y en buen estado, recibiendo un **abono** o crédito que se descuenta de compras posteriores o de la siguiente liquidación. El proveedor cobra antes y se expone a tener que devolver.
+Contraejemplo: «El comité apoya la toma de decisiones editoriales». No dice nada. Cuando el socio apruebe un libro que el comité rechazó, nadie sabrá si se violó una regla.
 
-La clave es que el dinero recibido no es todavía definitivo. Contablemente y en la práctica, una parte de ese cobro está en disputa con el futuro. Si la editorial actúa como si ya fuera suyo, se compromete con gastos que dependen de que no haya retornos.
+Define también qué pasa fuera del calendario. Una propuesta con plazo de una semana necesita un procedimiento abreviado: quiénes como mínimo, qué información no se puede omitir, cómo se informa al resto. Si no existe, la urgencia se convertirá en el atajo habitual.
 
-### La consignación
+### Composición
 
-En la **consignación**, se entregan ejemplares para que la librería los venda, y esta paga solo por los que venda. Los demás siguen perteneciendo, en el sentido comercial del acuerdo, a quien los entregó, y pueden retirarse. El riesgo de inventario no se mueve: la librería pone espacio y trabajo, y el proveedor pone los libros y el capital.
+Un comité pequeño suele deliberar mejor que uno grande, y uno demasiado homogéneo deja puntos ciegos. No hay un número correcto universal; entre tres y siete es un intervalo manejable en muchas casas, a modo de orientación.
 
-La consignación facilita que una tienda pruebe un título desconocido. A cambio, obliga a llevar el control: cuántos hay en cada tienda, cuántos se vendieron, cuándo se liquida y en qué estado regresan. Sin ese control, los ejemplares se pierden por olvido, por rotura o por el paso del tiempo. Quién responde por un robo o un daño en la tienda debe escribirse; la respuesta por defecto depende de la ley aplicable y esto no es asesoría legal.
+Las perspectivas que conviene tener son la editorial, que juzga la obra y su encaje; la comercial, que conoce librerías, canales y lectores; la de producción, que conoce plazos y costos; y la financiera, que mira caja y riesgo. En una microeditorial pueden ser dos personas con cuatro sombreros. Lo importante es que cada mirada tenga un momento propio.
 
-![Comparación de venta en firme, firme con derecho a devolución y consignación según el momento del pago y quién asume el ejemplar no vendido](../../../assets/diagramas/clases/39-04-1.svg)
+Agrega, según el proyecto, voces invitadas sin voto: un especialista del tema, una lectora del público objetivo, alguien que revise sensibilidades culturales o riesgos legales. Invitar no es ceder la decisión.
 
-La comparación muestra que la diferencia principal entre las tres es el momento en que el dinero se vuelve definitivo. Con ella se entiende que las condiciones se negocian en bloque: más riesgo para quien vende suele ir con más descuento. No es una regla sin excepciones; hay acuerdos mixtos, como una parte en firme y otra en consignación, o plazos de devolución que cambian según la época.
+Cuida la rotación. Un comité que no cambia acumula gustos compartidos y deja de ver ciertas propuestas. Rotar una silla cada año, o invitar a personas de otras áreas, amplía el campo sin desordenar.
 
-### El descuento y su base
+### Roles dentro del comité
 
-El **descuento** es lo que se resta al precio al público para obtener el precio al que se vende al eslabón siguiente. Un 40 % sobre 15.000 deja un precio de 9.000 para la librería. El nombre no dice nada del reparto entre eslabones: en algunos acuerdos el porcentaje del distribuidor se calcula sobre el precio al público, en otros sobre el precio a librería, y en otros el descuento «total» incluye ambos.
+Tres funciones evitan el caos. La **presidencia** ordena la agenda, hace cumplir las reglas y cuida que se oiga a todos; no necesita ser quien más manda. La **ponencia** es la persona que presenta una propuesta: la conoce bien y la defiende, y por eso no debe ser la única fuente sobre ella. La **secretaría** registra decisiones, condiciones y plazos.
 
-Compara. Un distribuidor cobra «18 % del precio al público»: 2.700 u.m. Otro cobra «30 % del precio a librería», es decir, 30 % de 9.000: también 2.700. Y un tercero ofrece «descuento total del 58 %» que ya incluye la librería: deja 6.300 a la editorial, igual que los anteriores. Tres frases distintas con el mismo resultado. Y la misma frase, «30 %», puede significar 4.500 o 2.700 según la base. Antes de comparar ofertas, tradúcelas todas a unidades de dinero por ejemplar.
+Un recurso útil es pedir a alguien que examine en contra cada propuesta importante: busca la razón más fuerte para rechazarla. No es un papel de aguafiestas permanente; se rota y se ejerce con argumentos. El objetivo es que la objeción exista antes de que llegue el mercado.
 
-Hay además **descuentos por volumen**, por temporada o por campaña, y bonificaciones como el ejemplar adicional gratis por cada cierta cantidad. Ese regalo es un descuento disfrazado: diez pagados y uno de regalo equivale a repartir el ingreso de diez entre once.
+### La ficha de propuesta
 
-### Fórmulas mixtas y descuentos condicionados
+Si cada propuesta llega en formato distinto, se compara la elocuencia de quien la presenta. Una **ficha común** pide lo mismo para todas: título provisional y autor; descripción de la obra en pocas líneas; lector previsto y por qué la buscaría; encaje con la estrategia y la colección; obras comparables con sus diferencias; estado del texto y plazo de entrega; extensión y necesidades especiales; estimación de costos totales, precio y ventas en un escenario prudente y uno favorable; riesgos, incluidos legales y de reputación; derechos que se buscan; conflictos de interés declarados; recomendación de la ponencia.
 
-Entre los modelos puros hay combinaciones. Una librería puede tomar cinco ejemplares en firme y diez en consignación, de modo que comparte una parte del riesgo y obtiene un descuento intermedio. Otra puede empezar en consignación y pasar a firme cuando el título demuestre que rota. También hay condiciones que cambian con la fecha: devolución amplia durante la temporada de lanzamiento y más restringida después.
+Exige que los números digan de dónde salen. «Ventas previstas: dos mil» sin base es un deseo. «Entre seiscientas y mil doscientas, según tres títulos nuestros semejantes, con esta diferencia» es una estimación que se puede discutir.
 
-El **descuento por pronto pago** premia a quien paga antes del vencimiento. Si ofreces un 2 % por pagar a diez días en lugar de sesenta, renuncias a 180 u.m. por cada 9.000 cobradas a cambio de recibir el dinero cincuenta días antes. Solo tiene sentido si ese adelanto te ahorra un costo mayor, por ejemplo un crédito caro o el aplazamiento de una reimpresión que ya no puede esperar. Calcúlalo en vez de ofrecerlo por cortesía.
+No conviertas la ficha en un formulario de veinte páginas. Para una propuesta menor basta una versión corta con los mismos campos esenciales. El esfuerzo de preparar debe ser proporcional al compromiso.
 
-El **descuento escalonado** aumenta con la cantidad: cierto porcentaje hasta nueve ejemplares y otro mayor desde diez. Puede animar pedidos más grandes, pero cuidado con su interacción con las devoluciones: si la tienda pide diez solo para alcanzar el escalón y devuelve cuatro, habrás dado mejor precio y recibido además un retorno. Algunos acuerdos prevén recalcular el descuento según la cantidad finalmente retenida; si no está escrito, no lo des por hecho.
+### Comparables que comparan de verdad
 
-La regla para cualquier fórmula es la misma: tradúcela a dinero, momento y riesgo, y comprueba que la persona que la administra en tu editorial pueda registrarla sin memoria prodigiosa. Una condición brillante que nadie sabe aplicar termina en errores de facturación.
+Las **obras comparables** son libros ya publicados que ayudan a estimar lector, precio, canal y venta. Su utilidad depende de cómo se elijan. La tentación es citar el éxito más cercano: «es como aquel ensayo que vendió tanto». Un buen comparable comparte tema o función, lector, formato aproximado y circunstancias parecidas de autoría y promoción.
 
-### El control de una consignación
+Pide al menos tres, e incluye uno que haya ido mal. Para cada uno, escribe en qué se parece y en qué no. Si el comparable tenía una autora muy conocida y la tuya es debutante, la diferencia no es un detalle. Si son de otra editorial, probablemente no tengas sus cifras reales; una estimación basada en impresiones de librería se declara como tal. No presentes un número ajeno sin fuente como si fuera un dato.
 
-La consignación vive de su registro. Para cada tienda y título necesitas una línea con la fecha de entrega, la cantidad, las ventas informadas, los retiros y el saldo teórico. El **saldo teórico** es lo entregado menos lo vendido menos lo retirado. De vez en cuando hay que compararlo con el **conteo físico**, porque las diferencias aparecen: un ejemplar vendido y no anotado, uno prestado al personal, uno extraviado o dañado.
+Cuando no existe comparable, el proyecto es una apuesta. Eso no lo descalifica, pero obliga a decirlo, a juzgarlo contra el tope de riesgo de la cartera y a pensar en una tirada que permita equivocarse.
 
-Cuando el conteo no coincide, conviene una regla pactada de antemano. Una posible es que la tienda pague como vendidos los faltantes; otra, que se compartan; otra, que se analice caso por caso. Ninguna es automática. Lo peor es descubrirlo un año después, cuando nadie recuerda nada. Una revisión periódica, por ejemplo cada trimestre, mantiene las diferencias pequeñas y explicables.
+### Los números que la ficha debe traer
 
-Hay además una consecuencia contable y tributaria: la emisión de documentos en una entrega en consignación y en la venta posterior tiene reglas en cada país. Pregunta a un contador antes de la primera entrega, no después.
+El comité no necesita un modelo financiero completo, pero sí entender qué pasa si las cosas van peor de lo esperado. Pide tres datos en lenguaje claro: cuánto se gasta antes de vender el primer ejemplar; cuántos ejemplares hay que vender para recuperar ese gasto; y qué perdería la casa si se vende la mitad de lo previsto.
 
-### El ingreso por ejemplar y lo que sale de él
+Ejemplo con cifras inventadas: un ensayo requiere seis mil unidades monetarias de edición, diseño, impresión inicial y anticipo. Cada ejemplar deja a la editorial seis. El punto de recuperación ronda mil ejemplares. Si el escenario prudente es setecientos, el libro pierde unas mil ochocientas salvo venta posterior. El comité puede aprobarlo igual, por misión o por apuesta, pero sabiendo lo que aprueba. Las devoluciones y los descuentos reales cambian la cuenta, y deben aparecer en la estimación.
 
-Con los supuestos del caso, el ingreso de la editorial por ejemplar vendido es 15.000 menos 6.000 de librería menos 2.700 de distribución: 6.300 u.m. De ahí la regalía de 1.500 deja 4.800. Luego viene la impresión, que no se paga por ejemplar vendido sino por ejemplar fabricado: 3.000 por cada uno de los 600 destinados al distribuidor, o sea 1.800.000 en total.
+### Criterios de evaluación
 
-Para que la colocación de esos 600 recupere la impresión, sin contar edición ni estructura, hacen falta 1.800.000 divididos entre 4.800: 375 ejemplares vendidos. Ese es el primer **punto de equilibrio** del canal. Si se venden menos, el canal pierde; si se venden más, contribuye a pagar lo demás.
+Los **criterios** son las preguntas con que se juzga. Conviene que sean pocos, con una descripción de qué respuesta es fuerte o débil. Por ejemplo: calidad y aporte de la obra; lector identificable; encaje con la estrategia; viabilidad económica; capacidad de producción y promoción; riesgos manejables.
 
-### La devolución
+Algunas casas puntúan cada criterio. La puntuación ayuda a ver dónde difieren los miembros, pero una suma no decide sola: un riesgo legal grave no se compensa con un buen puntaje comercial. Marca los **criterios eliminatorios**, los que impiden aprobar aunque el resto sea excelente, como la imposibilidad de obtener derechos necesarios o una afirmación difamatoria sin solución.
 
-Una **devolución** es el retorno de ejemplares no vendidos, o defectuosos, desde el punto de venta al proveedor, según las condiciones pactadas. Desde la óptica del ingreso, la venta que se había anotado se revierte. Desde la óptica de la operación, el libro vuelve con un viaje pagado por alguien, ocupa bodega y quizá ya no se pueda vender como nuevo.
+Los criterios deben servir a la estrategia. Si la casa publica poesía por misión, la viabilidad económica de esos títulos se juzga contra el tope de la bolsa de misión y no contra el margen de la línea de ensayo. Juzgar todo con el mismo umbral es otra forma de decidir por inercia.
 
-![Secuencia de cinco momentos de un ejemplar que se envía a una tienda, no se vende y regresa a la editorial con sus costos](../../../assets/diagramas/clases/39-04-2.svg)
+### La lectura de la obra
 
-El recorrido muestra que el retorno tiene costos en cada paso, aunque el libro no genere ingreso. La conclusión es que una devolución es peor que no haber enviado el ejemplar. No implica que haya que evitar siempre la devolución: sin esa posibilidad muchas tiendas no aceptarían libros nuevos. El objetivo es colocar cantidades sensatas.
+Ningún criterio reemplaza haber leído. Define cuánto material se exige según el tipo de proyecto: el manuscrito completo, capítulos de muestra con índice, o una propuesta detallada si la obra aún no existe. Define también quién lee. Como mínimo dos personas para propuestas de peso, y una de ellas distinta de la ponencia.
 
-La **tasa de devolución** se calcula dividiendo los ejemplares devueltos por los enviados. Es una cifra que se conoce tarde. A los tres meses de un lanzamiento, una tasa del 5 % puede ser solo el comienzo. Por eso conviene seguir cada tirada o cada colocación durante un periodo largo y no confundir la tasa provisional con la final.
+Los informes de lectura deben responder a preguntas, no ser impresiones sueltas: qué intenta el texto, dónde lo consigue, dónde falla, cuánto trabajo pide, a quién le interesará y qué duda no pudo resolver la lectora. Si se encarga a una persona externa, acuerda tarifa, plazo y confidencialidad antes de enviar el archivo. Un manuscrito es trabajo ajeno todavía sin publicar; no circula por chats personales ni se reenvía sin permiso.
 
-### Tres escenarios
+Cuando las lecturas se contradicen, no promedies. Pregunta en qué se apoya cada una y si hablan del mismo lector. Puede que ambas tengan razón: un texto excelente para especialistas puede ser inaccesible para el público que la colección promete.
 
-Un **escenario** es un conjunto coherente de supuestos para ver qué ocurriría. No es una predicción. Para *Huertos* con 600 ejemplares colocados, y suponiendo que al final del periodo cada ejemplar o se vendió o volvió, construimos tres.
+### Evitar que domine la voz más fuerte
 
-**Escenario A, favorable:** devolución del 15 % y descuento de librería del 40 %. Se venden 510. Ingreso: 510 por 6.300, igual a 3.213.000 u.m. Regalías: 765.000. Impresión: 1.800.000. Resultado del canal: 648.000. Si cada devolución cuesta 400 u.m. de transporte y manipulación, los 90 retornos restan 36.000 y quedan 612.000.
+El sesgo más común es la **influencia social**: oída la opinión del socio o de la persona más segura, las demás se ajustan. Hay prácticas sencillas que lo reducen.
 
-**Escenario B, intermedio:** devolución del 30 % con el mismo descuento. Se venden 420. Ingreso: 2.646.000. Regalías: 630.000. Impresión: 1.800.000. Resultado: 216.000, o 144.000 tras los 72.000 de retornos.
+Primera: cada miembro entrega su juicio por escrito antes de la reunión, sin ver los de otros. Segunda: en la reunión, habla primero quien menos jerarquía tiene o quien más discrepa. Tercera: la presidencia pide a cada persona una razón y un dato que la haría cambiar de opinión. Cuarta: las discrepancias se ponen sobre la mesa antes que los acuerdos. Quinta: quien tiene más autoridad se pronuncia al final.
 
-**Escenario C, adverso:** devolución del 30 % y descuento de librería del 50 %, por una campaña exigida por una cadena. El ingreso por ejemplar baja a 4.800 u.m. Con 420 vendidos son 2.016.000. Regalías: 630.000. Impresión: 1.800.000. Resultado: una pérdida de 414.000, que llega a 486.000 con los retornos.
+Vigila además otros sesgos: la escalada de compromiso, que lleva a seguir apoyando un proyecto porque ya se invirtió en él; la preferencia por autores parecidos a los de siempre; y la euforia por un tema de actualidad que quizá haya pasado cuando el libro salga.
 
-La lección no está en las cifras, sino en la sensibilidad: pasar de A a B reduce el resultado en tres cuartas partes sin cambiar el precio ni el costo, y el descuento adicional lo vuelve negativo. Quien solo presupuesta el escenario A se expone a una sorpresa previsible.
+### La regla de decisión
 
-![Cuatro cuadrantes que cruzan descuento bajo o alto con devolución baja o alta y muestran cómo cambia el resultado del título](../../../assets/diagramas/clases/39-04-3.svg)
+![Comparación de tres reglas de decisión del comité: consenso, mayoría y decisión de una persona con consulta, con su riesgo principal](../../../assets/diagramas/clases/39-04-2.svg)
 
-El cuadro ayuda a situar cualquier oferta antes de calcularla: pregunta en qué cuadrante probable cae. Sostiene que descuento y devolución se combinan y no se suman de forma simple. Deja de valer como herramienta de decisión cuando hay costos fijos grandes o un canal que mueve poco volumen; entonces manda la tabla numérica.
+La comparación muestra que ninguna regla elimina el riesgo; cada una lo desplaza. El consenso cuida la adhesión y puede producir decisiones tibias; la mayoría resuelve y puede aplastar una objeción decisiva; la decisión de una persona con consulta asigna responsabilidad y puede volver la consulta simbólica. Para Puerto Aldaba funciona una mezcla: el comité busca consenso, si no llega decide la gerencia explicando por qué, y ciertas objeciones eliminatorias no se superan por mayoría. La figura deja de valer si se toma como clasificación cerrada: hay reglas híbridas y una misma casa puede usar distintas según el monto.
 
-### La provisión para devoluciones
+Define además los resultados posibles. Además de aprobar y rechazar, existen **aprobar con condiciones** y **aplazar con fecha**. La condición debe ser comprobable y tener responsable: «aprobado si la autora entrega el índice revisado y el permiso de las imágenes antes del treinta». Sin fecha, aplazar es rechazar sin decirlo.
 
-Una **provisión** es una parte del ingreso que se aparta porque probablemente habrá que devolverla. No es una multa ni un gasto extra, sino una forma de no gastar lo que aún no es seguro. Si Faro Chico cobra por 600 ejemplares colocados, 3.780.000 u.m., y estima un retorno del 25 %, debería apartar 945.000 y considerar disponible 2.835.000, antes de regalías y otros pagos.
+### Conflictos de interés
 
-¿Cómo estimar el porcentaje? Con datos propios de libros parecidos, si existen; con la experiencia declarada por el distribuidor, anotando su fuente; o, a falta de ambos, con un supuesto prudente escrito como tal. La provisión se revisa cada periodo: si las ventas confirmadas avanzan, se libera una parte; si las devoluciones suben, se amplía. El tratamiento contable y fiscal formal de las provisiones tiene reglas propias en cada país; consulta a un profesional.
+Hay **conflicto de interés** cuando alguien que participa en una decisión tiene un interés personal, económico o afectivo que puede influir en su juicio, o parecerlo. Ejemplos: la autora es su pareja o amiga cercana; cobra como traductor del libro; tiene parte en la agencia; escribió un libro que competiría.
 
-### El calendario: caja frente a resultado
+El procedimiento es simple: declarar al inicio, evaluar, y según el caso abstenerse de opinar o de votar, salir de la discusión, y dejarlo en el acta. Declarar no es acusarse; es normal en comunidades pequeñas. Lo grave es callarlo y que se descubra después.
 
-Un mismo escenario puede ser rentable y, a la vez, dejar sin dinero. Supón que la imprenta cobra la mitad al encargar y la mitad a la entrega, y que las liquidaciones del distribuidor llegan cuatro meses después del cierre del periodo. La editorial ha pagado 1.800.000 antes de recibir un solo peso. Por eso, junto al escenario de resultado, construye un calendario mensual de entradas y salidas. El mes en que el saldo acumulado es más bajo es la cantidad que necesitas financiar.
+Los manuscritos de la gente de la casa merecen regla propia: lectura externa, sin participación del interesado, y la misma ficha que cualquiera. Las obligaciones legales sobre conflictos dependen de la forma jurídica y de la ley aplicable.
 
-### La regalía también se ajusta
+### Propuestas con prisa y competencia
 
-Si la autora cobra por ejemplar vendido, la devolución reduce la regalía. Si se le paga un anticipo sobre regalías futuras, los ejemplares devueltos quedan sin cubrirlo. Muchos contratos prevén que se retenga una parte de la regalía como reserva contra devoluciones; debe estar escrito, con porcentaje y plazo de liberación. Sin eso, la editorial puede haber pagado regalías por ventas que se anularon y la autora recibir luego un saldo negativo que no esperaba. La clase Liquidaciones y auditoría de regalías, del bloque de derechos, trata el control de esos informes.
+A veces un agente envía un proyecto a varias editoriales y pide ofertas en pocos días. La tentación es decidir en un pasillo. La vía abreviada debe conservar lo que no se puede perder: ficha corta, al menos dos lecturas de la muestra, verificación de disponibilidad de caja, conflictos declarados y un tope de oferta aprobado antes de negociar.
 
-### Ejemplares defectuosos, dañados y no vendibles
+El tope es la protección principal. Quien negocia puede moverse hasta él, pero no superarlo por entusiasmo. Si la competencia empuja más arriba, se vuelve al comité o a quien tenga la autoridad, o se deja ir el libro. Perder una puja no es un error si se perdió dentro de lo que la casa podía pagar. Comprometer un anticipo que desordena la caja para ganarla sí puede serlo. Las ofertas verbales pueden tener consecuencias según la ley aplicable, así que deja claro cuándo hablas de interés y cuándo de una oferta.
 
-No todo retorno es igual. Un **defecto de fabricación**, como páginas en blanco, pliegos repetidos o un lomo que se abre, es responsabilidad que la editorial puede reclamar a la imprenta si conserva la prueba: fotografías, cantidad afectada, lote y fecha de recepción. Un **daño de transporte** se reclama a quien transportaba o a su seguro, casi siempre dentro de un plazo breve desde la entrega. Un **desgaste en tienda**, como una cubierta marcada por el sol o por el uso, es el caso más discutido, y por eso conviene definir de antemano qué se considera vendible.
+### Frecuencia, agenda y tiempos
 
-Cada categoría debe registrarse por separado. Si todas entran en la casilla de «devoluciones», la editorial no sabrá si el problema es la demanda, el embalaje, la imprenta o la tienda, y aplicará el remedio equivocado. Un aumento de retornos dañados pide revisar las cajas; un aumento de retornos en buen estado pide revisar las cantidades colocadas. Los ejemplares con defectos menores pueden venderse como tales en una feria, con aviso claro al comprador, si la normativa de precio y de consumo lo permite.
+La frecuencia depende del volumen. Para una casa de veinte títulos al año, una reunión quincenal o mensual con calendario fijo y material enviado con cinco días de antelación puede bastar. Publica las fechas de cierre para que agentes y editores sepan cuándo llega la respuesta.
 
-### Las condiciones que hay que escribir
+La agenda debe separar decisiones de informes. Si la primera hora se va en novedades del equipo, las decisiones se toman con prisa. Asigna tiempo por propuesta según su tamaño y empieza por las que requieren más juicio, cuando la atención está fresca.
 
-Un acuerdo claro responde a preguntas concretas. ¿Qué modalidad es? ¿Qué descuento y sobre qué base? ¿Cuál es el plazo de pago y desde cuándo se cuenta? ¿Hasta cuándo se puede devolver, contado desde qué fecha? ¿En qué estado deben llegar los ejemplares y quién decide si son vendibles? ¿Quién paga el transporte de ida y de vuelta? ¿Cómo se registra el daño o la pérdida en tienda? ¿Qué pasa al cerrar la relación?
+Fija un plazo máximo de respuesta a quien propone. El silencio prolongado daña más que un rechazo claro y, si la casa recibe propuestas no solicitadas, conviene decir en la web qué se responde y en qué plazo.
 
-Las condiciones comerciales cambian con el país, el acuerdo y la época. Verifica la vigencia de cada una y anota la fecha. No tomes los porcentajes de esta clase como referencia de ninguna librería.
+### El acta
 
-### Reducir devoluciones sin frenar la venta
+El **acta** es la memoria de la decisión. Debe contener fecha, asistentes, conflictos declarados, propuesta, decisión, razones principales, desacuerdos relevantes, condiciones con responsable y plazo, y quién comunica a quién. No necesita transcribir la conversación.
 
-Se puede actuar antes, durante y después. **Antes**, colocar según demanda plausible y no según optimismo, y evitar que un descuento alto empuje pedidos grandes que nadie venderá. **Durante**, seguir ventas por tienda, reponer donde rota y mover ejemplares de donde no. **Después**, decidir qué hacer con lo vuelto: reingresar al stock lo que esté en buen estado, ofrecer en ferias lo que se permita, donar con criterio o reciclar. Destruir ejemplares es una decisión con costos y con dimensión ambiental que se discute en Trazabilidad y sostenibilidad logística.
+Los desacuerdos se registran porque son información. Si dos años después un libro fracasa por lo que alguien advirtió, el acta permite revisar por qué no pesó. No es un archivo para buscar culpables; es un archivo para aprender a decidir.
 
-### El calendario de caja en una tabla
+El acta contiene datos sensibles: juicios sobre autores, cifras, contratos. Limita el acceso, define cuánto se conserva y evita comentarios personales que no harías delante de la persona. Las normas de protección de datos dependen del país.
 
-Veamos cómo se construye el calendario con el caso. Supongamos la impresión de los 1.000 ejemplares, 3.000.000 u.m., pagada la mitad en el mes 1 y la mitad en el mes 2. La edición, 1.500.000, se paga entre los meses 0 y 1. Las ventas directas empiezan a ingresar en el mes 3, unas 900.000 en los meses 3 a 6 en total. El distribuidor liquida en los meses 6, 9 y 12, con 1.000.000, 900.000 y 600.000 antes de retornos.
+### Del acta a la acción
 
-El saldo acumulado parte en 1.500.000 negativos en el mes 0, baja a 3.000.000 en el mes 1 y a 4.500.000 en el mes 2. Desde ahí sube lentamente: tras las ventas directas queda en 3.600.000 negativos, en el mes 6 en 2.600.000, en el mes 9 en 1.700.000 y en el mes 12 en 1.100.000. A un año, el título todavía no ha devuelto lo invertido, aunque pueda hacerlo después.
+Una decisión no existe hasta que alguien la ejecuta. Tras la reunión, la secretaría envía en pocos días las acciones: contrato, condiciones, fecha del calendario, carta al autor. La gerencia revisa en la siguiente sesión qué condiciones quedaron pendientes.
 
-Nada de esto significa que sea un mal libro. Significa que la editorial necesita disponer de unos 4.500.000 u.m. durante meses, y que si planea otro título en el mes 3 tendrá que financiarlo aparte. Dibujar el saldo acumulado cambia preguntas como «¿publicamos dos libros a la vez?» de una cuestión de entusiasmo a una de dinero disponible. Si hay devoluciones, réstalas del mes en que se descuenten, no del mes en que se envió el libro.
+![Secuencia de seis pasos de una propuesta ante el comité: ficha, lectura previa, juicio individual, discusión, decisión y acta con comunicación](../../../assets/diagramas/clases/39-04-1.svg)
 
-### Comparar propuestas que parecen iguales
+La secuencia une preparación, juicio, decisión y seguimiento. El paso clave es el juicio individual antes de la discusión, porque protege la diversidad de opiniones. La figura no describe propuestas urgentes, que siguen la vía abreviada, ni los rechazos evidentes, que pueden resolverse antes de llegar al comité si el reglamento autoriza a la gerencia a hacerlo y lo informa.
 
-Dos librerías piden «40 %». Una compra en firme y paga a treinta días; la otra lo toma en consignación y liquida cada seis meses. El porcentaje idéntico esconde riesgos y cajas opuestos. Para compararlas, calcula para cada una el ingreso esperado, ponderando cuánto crees que venderás, y el momento en que lo cobrarás. No hace falta finanzas sofisticadas: una línea por mes y una columna por tienda muestran la diferencia.
+### Qué se rechaza antes de la reunión
+
+No todo lo que llega debe consumir la atención de cinco personas. Define un filtro previo: propuestas fuera del posicionamiento, incompletas o que no cumplen las condiciones de envío. Quien filtra deja una lista con motivo que el comité ve periódicamente. Así se ahorra tiempo sin que una sola persona cierre la puerta sin control.
+
+El rechazo al autor debe ser breve, respetuoso y verdadero. No hace falta detallar cada objeción; sí evitar excusas falsas. Si no vas a ofrecer comentarios, dilo.
+
+### Cómo conducir la discusión
+
+La presidencia tiene un oficio. Abre recordando qué se decide y con qué criterios, no el argumento de la propuesta, que ya se leyó. Muestra dónde coinciden y dónde difieren los juicios escritos y empieza por la diferencia más grande. Pide hechos: «¿en qué te basas?», «¿qué librerías te dijeron eso?», «¿qué tendría que ocurrir para que cambiaras de opinión?».
+
+Cuando dos personas repiten su posición, resume ambas y pregunta si hay una condición que resolvería la duda. Si no la hay, aplica la regla de decisión y pasa al siguiente punto. Prolongar una discusión sin información nueva favorece a quien aguanta más. Protege a quien habla menos con una pregunta directa y sin ponerlo en aprietos.
+
+Corta los ataques personales. Se discute el proyecto y el razonamiento, no el gusto de quien lo trae. Un comité donde alguien teme ser ridiculizado deja de recibir propuestas atrevidas, y también deja de oír las advertencias.
+
+### Quórum, ausencias y reapertura
+
+El **quórum** es el mínimo de presencias para que una decisión valga. Exige presencia de las perspectivas clave, no solo un número: cuatro personas de edición no equivalen a edición, comercial y finanzas. Permite enviar el juicio por escrito cuando alguien no puede asistir, con las reglas sobre si cuenta como voto.
+
+Define también cuándo se reabre una decisión. Sin regla, los descontentos vuelven cada mes hasta ganar. Una fórmula razonable: solo si aparece información relevante que no se conocía o si falla una condición. Que alguien haya cambiado de ánimo no basta. La reapertura queda en acta con el dato nuevo que la motivó.
+
+### Lo que el comité no ve
+
+El comité juzga lo que le llega. Si siempre proponen las mismas personas, con los mismos contactos, deliberará muy bien sobre un campo estrecho. Revisa de dónde salen las propuestas: agentes, envíos espontáneos, encargos, recomendaciones de autores, lecturas de revistas o tesis. Si una sola vía aporta casi todo, pregunta a quién no estás oyendo.
+
+Hay medidas concretas. Publicar con claridad cómo enviar una propuesta, para que no haga falta conocer a alguien. Encargar libros sobre temas que la estrategia pide y que nadie ofrece. Invitar de vez en cuando a una persona lectora de fuera del círculo habitual. Ninguna garantiza diversidad, pero sin ellas es poco probable que aparezca por sí sola.
+
+Lo mismo vale para los criterios. «Voz madura» o «autor con plataforma» pueden favorecer de hecho a quien ya tuvo oportunidades. No significa abandonarlos, sino preguntar qué miden exactamente y si hay otra evidencia que informe lo mismo. Una autora sin seguidores en redes puede tener acceso directo a la comunidad que leerá el libro.
+
+### Revisar el propio comité
+
+Cada año conviene mirar las decisiones pasadas: cuántas propuestas entraron, cuántas se aprobaron, cómo resultaron las aprobadas frente a la estimación, qué condiciones se incumplieron, cuánto tardaron las respuestas. No busques un porcentaje ideal. Busca patrones: estimaciones siempre optimistas, áreas cuyas advertencias se ignoran, plazos que se estiran.
+
+Con la lista de rechazados también se aprende, con cuidado. Saber que un libro rechazado triunfó en otra casa no prueba que la decisión fuera mala: quizá allí encontró otro lector o más recursos. La pregunta útil es si, con lo que se sabía, el motivo se sostiene.
 
 ## Ejemplo guiado
 
-### Caso 1: el trimestre que se volvió negativo
+### Caso 1: un libro que el socio quiere
 
-Todo es ficticio.
+Ficticio. Ramiro trae la propuesta de un empresario conocido suyo: memorias de su trayectoria. Ofrece comprar mil ejemplares. Inés aplica el reglamento recién escrito.
 
-**Situación.** En el primer trimestre, Faro Chico envió 600 ejemplares al distribuidor, quien facturó a librerías y le liquidó como si fueran ventas en firme con derecho a devolución: 3.780.000 u.m. La editorial pagó regalías sobre 600, es decir, 900.000, e invirtió el resto en el siguiente título.
+Primero, Ramiro declara la relación personal y se abstiene. La ponencia la asume Celeste, sin vínculo. La ficha pide lector previsto: la ponencia solo puede señalar empleados y clientes del autor. Encaje con la estrategia: bajo, no es ensayo de debate público. Economía: la compra cubriría buena parte del costo, lo que mejora el escenario prudente, pero exige escribir en el contrato condiciones de pago. Riesgos: el texto menciona a antiguos socios con acusaciones.
 
-**El retorno.** En el tercer trimestre volvieron 240. El distribuidor descontó 1.512.000 de la liquidación, pero las ventas nuevas de ese trimestre fueron solo 50 ejemplares, o 315.000. El saldo quedó en 1.197.000 en contra.
+Los juicios individuales llegan divididos. Comercial señala que la compra garantiza caja; edición, que el catálogo se desdibuja; finanzas, que la compra anticipada no está firmada. El comité decide rechazar la publicación bajo el sello principal y ofrecer a Ramiro una respuesta: la casa no tiene hoy un servicio de edición para particulares; si el directorio quiere crearlo, se discutirá como línea nueva, lo que excede al comité.
 
-**Paso 1, identificar el error.** No fue el retorno, que estaba permitido, sino tratar el primer pago como definitivo y no registrar colocados frente a vendidos.
+Lo valioso no es el veredicto, que otra casa podría tomar al revés, sino que la razón está escrita y la relación personal no dirigió el voto.
 
-**Paso 2, reconstruir.** Colocados 600; devueltos 240; vendidos netos al cierre, 360 más 50 de reposiciones, según el detalle que la editorial pidió.
+### Caso 2: un acta antes y después
 
-**Paso 3, corregir.** Desde ahora se provisiona el 30 % de cada cobro, se paga la regalía sobre ventas netas con reserva escrita y se exige reporte por título.
+Borrador inicial, inventado: «Se vio el libro sobre agua. Gusta mucho. Se aprueba. Inés se encarga».
 
-**Paso 4, mensaje a la autora**, como muestra ficticia:
+No dice quién asistió, ni el porqué, ni condiciones ni plazos.
 
-> «Elisa: parte de lo que te liquidamos en el primer trimestre correspondía a ejemplares que las librerías devolvieron después. Te enviamos el detalle por periodo. En adelante retendremos una reserva del porcentaje que acordemos y la liberaremos cuando las ventas queden confirmadas».
+Versión corregida: «Sesión del día 12. Asisten cuatro personas. Sin conflictos declarados. Propuesta: ensayo sobre gestión del agua, autora investigadora. Decisión: aprobado con condiciones. Razones: encaja con la línea de debate público; hay lector identificable en cursos y prensa; escenario prudente de setecientos ejemplares cubre costos directos. Desacuerdo: producción considera corto el plazo de ocho meses; se acepta revisar en el mes tres. Condiciones: entrega del índice detallado (autora, día 30); confirmación de permiso de mapas (editora, día 45); sin permiso, los mapas se sustituyen por gráficos propios. Comunica: gerencia a la autora antes del viernes».
 
-El mensaje es honesto, muestra datos y propone una regla, pero la regla solo vale si el contrato lo permite o si las partes la acuerdan por escrito.
+La segunda versión permite cumplir, seguir y aprender.
 
-### Caso 2: la condición que faltaba
+### Caso 3: la condición que no se cumple
 
-Cláusula ficticia: «Se aceptan devoluciones». Faltan plazo, estado, transporte y forma de abono. Una librería podría devolver a los dos años ejemplares descoloridos, a cargo de la editorial. Una redacción mejor, que un profesional debe revisar: «Se aceptan devoluciones de ejemplares en estado vendible dentro de los doce meses siguientes a la entrega; el transporte lo paga quien devuelve; el abono se aplica en la liquidación del periodo de recepción».
+Ficticio. El ensayo sobre agua se aprobó con dos condiciones. Llega el día 45 y no hay permiso para los mapas. La editora escribe: «seguramente llegará». En otra época el asunto habría quedado ahí hasta imprenta.
 
-### Caso 3: negociar la exigencia de una cadena
+El reglamento dice que la gerencia revisa condiciones pendientes en cada sesión. Inés pone el punto en agenda. El comité no vuelve a discutir el libro; aplica la salida prevista: se encargan gráficos propios, con su costo, y se avisa a la autora. Producción señala que el diseño necesita dos semanas más. Se mueve la fecha dentro del margen que la gerencia puede autorizar y queda registrado. Semanas después llega el permiso y la editora propone volver a los mapas. Inés decide que no, porque rehacer la maqueta cuesta más de lo que aporta, y lo anota.
 
-Situación inventada. Librerías Andén ofrece colocar 120 ejemplares de *Huertos* en sus tiendas si la editorial acepta un descuento del 50 % en lugar del 40 %, con devolución libre durante nueve meses.
-
-**Paso 1, calcular el ingreso por ejemplar.** Con 50 % de librería y 18 % de distribución, la editorial recibe 4.800 u.m., y tras la regalía, 3.300. Con 40 % recibiría 6.300 y 4.800.
-
-**Paso 2, estimar ventas netas.** La editorial no tiene datos propios de la cadena. Plantea tres supuestos: devolución del 20, 40 y 60 %. Las ventas netas serían 96, 72 y 48 ejemplares.
-
-**Paso 3, calcular el aporte.** Los 120 ejemplares cuestan 360.000 en impresión. Con el 20 % de retorno, el aporte antes de retornos es 96 por 3.300, 316.800: ya es negativo, menos 43.200. Con 40 %, 237.600 frente a 360.000: pierde 122.400. Con 60 %, pierde 201.600.
-
-**Paso 4, compararlo con la alternativa.** Si esos ejemplares se quedaran en bodega no costarían más, porque ya están impresos, pero tampoco ingresarían. La pregunta correcta cambia según si la tirada ya existe. Si la impresión es un costo hundido, cada ejemplar vendido a 3.300 netos de regalía aporta algo que no habría de otro modo, menos el costo de envío y retorno. Si hay que imprimirlos para este pedido, el aporte debe cubrir los 3.000 de cada ejemplar fabricado.
-
-**Paso 5, proponer.** La editorial responde, como muestra ficticia:
-
-> «Podemos entregar 60 ejemplares al 45 % con devolución a seis meses y revisar a los tres meses para reponer según ventas».
-
-La contraoferta limita el inventario expuesto y compra información. El caso enseña dos cosas: el costo hundido y el costo nuevo no se analizan igual, y una cantidad menor con revisión puede ser mejor que una grande que impresiona.
+El caso muestra para qué sirve escribir de antemano qué pasa si algo falla. Sin esa frase, la conversación habría empezado cuando ya no quedaba margen.
 
 ## Práctica
 
-### Taller: simulación con tres escenarios
+### Taller: tu reglamento y tres propuestas
 
-**Materiales.** Hoja de cálculo; datos de tu título real o simulado; las fichas de librerías de la clase anterior.
+**Materiales.** Mandato, estrategia, tres propuestas (una fácil, una dudosa, una tentadora fuera de línea) y dos o tres personas.
 
-**Tiempo.** Unos 90 minutos.
+**Paso 1, 30 minutos.** Define facultades, umbrales, composición y roles en `reglamento-comite.md`.
 
-1. **Supuestos (15 min).** Escribe en una pestaña precio, costo por ejemplar, tirada, ejemplares por canal, descuentos, regalía y costo de un retorno, cada uno como «supuesto» o «verificado» con fecha.
-2. **Ingreso por ejemplar (10 min).** Calcúlalo en una celda referida a los supuestos.
-3. **Tres escenarios (25 min).** Favorable, intermedio y adverso, variando devolución y descuento.
-4. **Punto de equilibrio (10 min).** Ejemplares vendidos netos para recuperar impresión y edición.
-5. **Calendario (20 min).** Entradas y salidas por mes durante un año, con el saldo acumulado.
-6. **Provisión (10 min).** Decide un porcentaje, justifícalo y di cuándo lo revisarás.
+**Paso 2, 45 minutos.** Diseña `ficha-propuesta.md` con campos obligatorios y una versión corta.
 
-**Entregables.** `escenarios-ingresos.csv` (o la hoja equivalente) y `supuestos.md` con una página que explique qué escenario usarás para decidir y por qué.
+**Paso 3, 30 minutos.** Escribe entre cuatro y seis criterios con ejemplos de respuesta fuerte y débil, y marca los eliminatorios.
 
-### Comprobación
+**Paso 4, 20 minutos.** Redacta la regla de decisión, los resultados posibles y el conflicto de interés.
 
-Cambia un supuesto, por ejemplo el descuento, y verifica que todos los totales se actualizan solos. Si tienes que reescribir cifras a mano, la hoja tiene un error esperando.
+**Paso 5, 60 minutos.** Simula la sesión: juicios escritos previos, discusión cronometrada y decisión.
+
+**Paso 6, 30 minutos.** Escribe `acta-modelo.md` con la sesión simulada y anota qué regla falló. Corrige el reglamento.
+
+**Entregables.** Los tres archivos y una lista de cambios.
+
+Para cerrar el taller, pide a cada participante de la simulación que diga en una frase qué se decidió, por qué y qué le toca hacer. Si las respuestas no coinciden, el problema no es de memoria: la sesión terminó sin una decisión formulada en voz alta. Añade al reglamento que la presidencia enuncie cada resolución antes de pasar al punto siguiente y que la secretaría la lea de vuelta.
 
 ## Ejercicios
 
-### 1. Traducir descuentos
+### 1. Decide o recomienda
 
-Con precio 12.000, traduce a u.m. por ejemplar: a) 40 % de librería y 20 % de distribución sobre precio al público; b) 40 % de librería y 30 % del precio a librería para el distribuidor.
+Para cinco tipos de proyecto, indica quién decide. **Criterio de aceptación:** ningún caso queda con dos dueños o ninguno. **Pista:** usa el monto total y el riesgo.
 
-**Criterio de aceptación:** ingreso final de la editorial en ambos casos. **Solución:** a) 12.000 − 4.800 − 2.400 = 4.800; b) precio a librería 7.200, distribuidor 2.160, editorial 5.040.
+### 2. Ficha comparada
 
-### 2. Punto de equilibrio
+Completa la ficha para dos libros muy distintos. **Criterio:** la ficha sirve para ambos sin inventar campos. **Solución comentada:** si un campo no aplica, se escribe por qué; los comparables de un poemario y un manual serán distintos.
 
-Si la edición costó 1.500.000 y la impresión 3.000.000 por 1.000 ejemplares, con 4.800 u.m. de margen tras regalía, ¿cuántos vendidos netos cubren ambos?
+### 3. Criterio eliminatorio
 
-**Criterio:** muestra la división. **Solución:** 4.500.000 entre 4.800 son 937,5: hacen falta 938 de 1.000. El dato avisa que con este canal el título casi no tiene holgura, y obliga a pensar en precio, tirada u otros canales.
+Propón dos criterios eliminatorios y justifica por qué no se compensan. **Criterio:** son verificables. **Pista:** derechos, legalidad e imposibilidad material.
 
-### 3. Bonificación
+### 4. Conflicto incómodo
 
-Una tienda paga diez ejemplares y recibe uno gratis con 40 % de descuento. ¿Cuál es el descuento real por ejemplar?
+La mejor traductora disponible es hermana de un miembro del comité. Describe el procedimiento. **Criterio:** declaración, abstención, comparación con otra oferta y registro. **Solución comentada:** el parentesco no descalifica a la traductora; exige que otra persona decida.
 
-**Criterio:** porcentaje con cálculo. **Solución:** se cobran 90.000 por 11 ejemplares cuyo precio total es 165.000: el descuento efectivo es cerca del 45,5 %.
+### 5. Condición comprobable
 
-### 4. Saldo mensual
+Reescribe «aprobado si mejora el texto». **Criterio:** dice qué mejora, quién la evalúa y para cuándo. **Pista:** señala capítulos y aspectos concretos.
 
-Imprenta paga 1.800.000 en el mes 1; el distribuidor liquida 1.200.000 en el mes 5 y 1.000.000 en el mes 8. ¿Cuál es el saldo más bajo?
+### 6. Acta de rechazo
 
-**Criterio:** serie acumulada. **Solución:** el saldo es −1.800.000 entre los meses 1 y 4; ese es el dinero que hay que tener disponible, aunque el resultado final sea positivo.
-
-### 5. Redacta la condición
-
-Escribe en cinco líneas las condiciones de una consignación para una tienda nueva.
-
-**Criterio:** incluye descuento, liquidación, plazo de revisión, daños y retiro. **Pista:** define desde qué fecha se cuenta cada plazo.
+Escribe la entrada de acta y la carta breve al autor de una propuesta rechazada. **Criterio:** razones honestas en el acta, carta respetuosa sin detalles internos ni excusas falsas. **Solución comentada:** «no encaja con nuestro catálogo actual» es válido si es verdad.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Ingreso inflado | Se cuentan colocados como vendidos | Separar columnas y confirmar con reportes |
-| Comparaciones engañosas | Porcentajes sobre bases distintas | Traducir todo a dinero por ejemplar |
-| Solo un escenario | Optimismo presupuestario | Calcular también uno adverso |
-| Saldo negativo en liquidación | Sin provisión | Apartar un porcentaje y revisarlo |
-| Disputas por daños | No se definió el estado vendible | Escribirlo y fotografiar la entrega |
-| Regalías pagadas de más | Sin reserva contra retornos | Pactarla en el contrato |
+| Se aprueba lo que el jefe trae | La jerarquía habla primero | Juicios previos escritos y voz principal al final |
+| Reuniones eternas | Informes mezclados con decisiones | Separa agenda y asigna tiempos |
+| Nadie recuerda el motivo | Acta de una línea | Plantilla con razones y desacuerdos |
+| Aplazamientos sin fin | No hay resultado con fecha | Aplazar solo con dato pendiente y plazo |
+| Propuestas incomparables | Cada quien presenta a su modo | Ficha común obligatoria |
+| La suma de puntos aprueba un riesgo grave | No hay eliminatorios | Marca criterios que no se compensan |
+| Se calla una relación | Declarar parece sospechoso | Declaración rutinaria al inicio de cada sesión |
 
-El error más grave es gastar el dinero provisional. Todos los demás pueden detectarse al conciliar; este se manifiesta cuando ya no hay con qué corregirlo. El segundo es comparar porcentajes sin base: es la forma más fácil de elegir la oferta peor creyendo que es la mejor, porque el número más pequeño puede aplicarse a una cantidad mayor.
+El error más profundo es usar el comité para legitimar decisiones ya tomadas. El equipo lo percibe enseguida y deja de preparar. Si la decisión está tomada, informa como tal y no la sometas a una votación ficticia.
+
+El segundo es la estimación optimista sistemática: cada ponencia infla un poco las ventas porque quiere su libro. Compara estimaciones con resultados cada año y pide siempre el escenario prudente.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia la consignación de la venta en firme con devolución?**
+1. ¿Qué debe saberse primero de un comité?
 
 <details><summary>Respuesta</summary>
 
-En la consignación se paga solo lo vendido; en la firme con devolución se paga el pedido y luego se abona lo que vuelve. El flujo de dinero y el riesgo de impago son distintos.
+Si decide o recomienda, hasta qué límites y quién tiene la última palabra fuera de ellos.
 
 </details>
 
-**2. ¿Por qué un 30 % puede significar dos cifras distintas?**
+2. ¿Por qué pedir juicios escritos antes de la reunión?
 
 <details><summary>Respuesta</summary>
 
-Porque depende de la base: sobre el precio al público o sobre el precio a librería. Hay que pedir la definición por escrito.
+Para que las opiniones no se alineen con la primera o la más poderosa y se vea el desacuerdo real.
 
 </details>
 
-**3. ¿Qué costos genera un ejemplar devuelto además de la venta anulada?**
+3. ¿Qué convierte una condición en útil?
 
 <details><summary>Respuesta</summary>
 
-Transporte, manipulación, revisión, bodega y posible pérdida por daño, más la regalía que haya que ajustar.
+Que sea comprobable, tenga responsable y fecha, y diga qué pasa si no se cumple.
 
 </details>
 
-**4. ¿Para qué sirve una provisión?**
+4. ¿Puede un puntaje alto aprobar un libro con un problema de derechos sin solución?
 
 <details><summary>Respuesta</summary>
 
-Para no comprometer dinero que probablemente habrá que revertir por devoluciones. Se estima, se declara su base y se revisa.
+No, si es eliminatorio. Los puntos ordenan la discusión, pero algunos riesgos no se compensan.
 
 </details>
 
-**5. ¿Por qué el escenario adverso del caso da pérdida aunque se venden 420 ejemplares?**
+5. ¿Qué haces si un miembro escribió un libro que competiría con la propuesta?
 
 <details><summary>Respuesta</summary>
 
-Porque el descuento mayor reduce el ingreso por ejemplar a 4.800 y el costo de impresión de los 600 ya está pagado; regalías y retornos completan la diferencia.
+Lo declara y se abstiene, o sale de la discusión según el caso; queda en el acta.
 
 </details>
 
-**6. ¿Qué diferencia hay entre resultado y caja?**
+6. ¿Cómo revisas si el comité decide bien?
 
 <details><summary>Respuesta</summary>
 
-El resultado compara ingresos y gastos totales; la caja mira cuándo entra y sale el dinero. Un título rentable puede exigir financiamiento durante meses.
+Comparando estimaciones con resultados, plazos de respuesta, cumplimiento de condiciones y advertencias ignoradas, sin juzgar solo por el éxito.
 
 </details>
 
-**7. ¿Qué condiciones mínimas pondrías en una devolución?**
+7. ¿Qué riesgo tiene el consenso como regla?
 
 <details><summary>Respuesta</summary>
 
-Plazo y desde cuándo, estado de los ejemplares, quién paga transporte, forma de abono y quién decide si el libro es vendible.
-
-</details>
-
-**8. ¿Es la tasa de devolución a los tres meses la definitiva?**
-
-<details><summary>Respuesta</summary>
-
-No. Las devoluciones pueden seguir llegando durante mucho tiempo, así que es un valor provisional.
+Aplazar o suavizar propuestas audaces porque cualquiera puede bloquearlas de hecho. Conviene tener un cierre definido.
 
 </details>
 
@@ -353,76 +368,83 @@ No. Las devoluciones pueden seguir llegando durante mucho tiempo, así que es un
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Venta en firme | firm sale | Compra que obliga a pagar el pedido según el plazo acordado. |
-| Consignación | consignment | Entrega en la que se paga lo vendido y se puede retirar lo restante. |
-| Abono | credit note | Documento o crédito que revierte total o parcialmente un cobro. |
-| Tasa de devolución | return rate | Ejemplares devueltos divididos por ejemplares enviados. |
-| Provisión | reserve for returns | Dinero apartado por retornos probables. |
-| Punto de equilibrio | break-even point | Ventas netas necesarias para recuperar los costos considerados. |
-| Venta neta | net sales | Ventas después de restar devoluciones. |
-| Escenario | scenario | Conjunto coherente de supuestos para calcular un resultado posible. |
+| Comité editorial | editorial board / acquisitions committee | Grupo que evalúa propuestas y decide o recomienda |
+| Ficha de propuesta | proposal form | Documento común con la información de un proyecto |
+| Ponencia | sponsor | Persona que presenta y defiende una propuesta |
+| Criterio eliminatorio | knock-out criterion | Condición que impide aprobar aunque lo demás sea bueno |
+| Consenso | consensus | Acuerdo sin objeción que bloquee |
+| Aprobación condicionada | conditional approval | Aprobación sujeta a requisitos comprobables |
+| Conflicto de interés | conflict of interest | Interés que puede influir o parecer influir en el juicio |
+| Abstención | recusal | Apartarse de opinar o votar |
+| Acta | minutes | Registro de decisiones, razones y acciones |
+| Escalada de compromiso | escalation of commitment | Persistir porque ya se invirtió |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `escenarios-ingresos.csv` con `supuestos.md`: simulación de ingresos de una tirada con tres escenarios de devolución y descuento.
+El artefacto es `reglamento-comite.md`, con composición, criterios, procedimiento de voto y modelo de acta.
 
 Lista de verificación:
 
-- Cada supuesto está declarado como tal o fechado como verificado.
-- Los descuentos están traducidos a dinero por ejemplar.
-- Hay tres escenarios que cambian devolución y descuento.
-- Aparecen regalías, impresión y costo de los retornos.
-- Se calcula el punto de equilibrio.
-- Hay un calendario de caja y una provisión justificada.
+- Dice si decide o recomienda y hasta qué límite.
+- Define composición, roles y quórum.
+- Incluye ficha común y criterios con eliminatorios.
+- Fija juicios previos, regla de decisión y resultados posibles.
+- Regula conflictos de interés y manuscritos propios.
+- Establece calendario, plazo de respuesta y vía urgente.
+- El modelo de acta recoge razones, desacuerdos y condiciones.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Cálculo | Totales escritos a mano | Fórmulas correctas y rastreables | Sensibilidad de cada supuesto |
-| Escenarios | Uno solo o casi iguales | Tres coherentes | Incluye un caso adverso creíble y su respuesta |
-| Caja | No aparece | Calendario básico | Identifica el máximo de financiamiento |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Lista de miembros y reuniones sin facultades ni criterios |
+| Suficiente | Facultades, ficha, regla de voto y acta usable |
+| Sólido | Además, probado con tres propuestas, sesgos tratados y revisión anual |
 
 ## Límites
 
-El modelo supone que al final del periodo cada ejemplar o se vendió o volvió, algo que la realidad no cumple: queda stock en tiendas durante meses. No incluye impuestos, cambio de moneda, costos financieros ni reimpresiones. Las reglas contables, tributarias y contractuales dependen de la normativa aplicable y no hay aquí asesoría legal ni contable.
+No hay un diseño único. Una editorial universitaria puede exigir evaluación por pares y un consejo académico con normas propias; una cooperativa puede decidir en asamblea; una microeditorial, entre dos personas. Las reglas formales no sustituyen la confianza y pueden volverse un ritual si nadie las cumple.
 
-Las condiciones comerciales varían y cambian; verifica su vigencia. Si usas inteligencia artificial para construir fórmulas, revisa cada una con un ejemplo calculado a mano y declara el uso. Los datos de ventas de librerías son confidenciales en muchos acuerdos; no los publiques sin permiso.
+Los efectos legales de las actas, de los conflictos de interés y de la protección de datos dependen de la ley aplicable; esto no es asesoría legal.
 
-### ¿Cómo sé si una devolución se está acercando?
+No entregues manuscritos inéditos ni fichas confidenciales a herramientas de IA sin autorización del autor y de la casa. Si usas IA para resumir o proponer preguntas, verifica y declara. La decisión y la lectura de la obra son humanas.
 
-No siempre se puede saber, pero hay señales: un título que dejó de pedir reposición, tiendas que informan pocas ventas pese a tener ejemplares, el final de una temporada o el cambio de campaña en una cadena. Preguntar por las existencias en tienda cada cierto tiempo permite ampliar la provisión antes de recibir las cajas. También puedes ofrecer alternativas antes de que devuelvan, como mover ejemplares a una tienda donde el libro sí rota, si el acuerdo y el proveedor lo permiten.
+El material del comité debe ser accesible para todos sus miembros: formatos que funcionen con lectores de pantalla y plazos realistas.
 
-### ¿Qué hago si la liquidación descuenta retornos que no reconozco?
+### Preguntas frecuentes
 
-Pide el detalle por título, fecha, tienda y estado de los ejemplares, y compáralo con tu registro de envíos. Haz la consulta por escrito y dentro del plazo de reclamo que tenga el acuerdo, si lo tiene. No des por hecho que hay mala fe: un identificador mal cargado puede atribuirte libros de otra edición.
+**¿Quién puede proponer?** Lo decide el reglamento. Permitir propuestas de cualquier área trae ideas, siempre que pasen por la misma ficha.
 
-### ¿Debo rechazar siempre las devoluciones?
+**¿Se informa al autor de quién votó qué?** En general no; el acta es interna. Respeta lo que exijan la ley y los acuerdos.
 
-No. Rechazarlas puede impedir que tu libro entre en la tienda. Lo sensato es pactar condiciones claras y colocar con moderación.
+**¿Qué hago si el directorio revierte decisiones del comité?** Pide que la facultad quede escrita. Si el directorio puede revertir, que lo haga por escrito y con motivo. Así el comité sabe qué criterio pesó y la responsabilidad queda donde corresponde.
 
-### ¿Qué porcentaje de devolución es normal?
+**¿Sirve un comité en una editorial de dos personas?** Sí, como rito breve: ficha, lectura, juicio escrito de cada una antes de hablar y acta de cinco líneas. Si una de las dos es la autora o tiene interés, busquen una tercera opinión externa.
 
-Depende del mercado, del género, de la época y del canal. No des por buena una cifra sin fuente; usa la de tus datos cuando los tengas.
+**¿Cuánto debe durar la sesión?** Lo que permita decidir con atención. Si las reuniones pasan de dos horas, conviene separar las propuestas menores para resolverlas por la vía prevista o celebrar sesiones más frecuentes. Mide el tiempo por propuesta durante unos meses antes de cambiar la regla, y observa si los últimos puntos se aprueban con menos preguntas que los primeros.
+
+**¿Se puede decidir por correo entre sesiones?** Solo en los casos que el reglamento prevea, como una propuesta menor o una urgencia. Debe quedar claro qué material se envió, cuánto tiempo hubo para leer, quién contestó y qué significa no contestar. Tomar el silencio como aprobación es arriesgado: puede que la persona no haya visto el mensaje. Al volver a reunirse, la decisión se incorpora al acta con sus razones, igual que cualquier otra. Si alguien plantea una objeción seria por escrito, el asunto pasa a la sesión siguiente o a una reunión breve, en lugar de resolverse con un recuento de respuestas.
 
 ## Fuentes
 
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: la existencia de ventas con derecho a devolución y su efecto en el negocio (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: el peso de descuentos y devoluciones en la economía editorial (sugerida, no consultada en esta versión).
-- CERLALC, estudios sobre comercio del libro en Iberoamérica. Qué respalda: contexto de las prácticas comerciales de la región (sugerida, no consultada en esta versión).
-- International Publishers Association, informes y notas sobre el mercado editorial. Qué respalda: la discusión internacional sobre las devoluciones (sugerida, no consultada en esta versión).
+- Gill Davies, *Book Commissioning and Acquisition*. Respalda el proceso de propuesta y aprobación editorial. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda el papel de las reuniones de adquisición. (sugerida, no consultada en esta versión)
+- Daniel Kahneman, Olivier Sibony y Cass R. Sunstein, *Noise*. Respalda la conveniencia de juicios independientes antes de discutir. (sugerida, no consultada en esta versión)
+- Daniel Kahneman, *Thinking, Fast and Slow*. Respalda la discusión sobre sesgos de juicio. (sugerida, no consultada en esta versión)
+- ISO 37000, *Governance of organizations. Guidance*. Respalda la claridad de facultades y conflictos de interés. (sugerida, no consultada en esta versión)
+- Committee on Publication Ethics (COPE). Respalda orientaciones sobre conflictos de interés en publicación académica. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase da cifras a lo que viste en Distribuidores y mayoristas y en Librerías: independientes, cadenas y online. La provisión y el calendario reaparecen en Gestión de stock y reimpresiones y en el bloque Datos, analítica y economía editorial. Las regalías y sus reportes se profundizan en Liquidaciones y auditoría de regalías.
+Se apoya en Gobernanza y toma de decisiones, Editor de adquisiciones y comité de lectura y Gestión de portafolio de títulos y colecciones. Los riesgos que el comité detecta se desarrollan en Gestión de riesgos editoriales y legales, y la ética de las decisiones, en Ética directiva y cumplimiento.
 
-El siguiente paso es Logística y almacenaje. Cada ejemplar que sale y cada uno que vuelve tiene un costo físico que aquí redujimos a una cifra supuesta de 400 u.m. En la próxima clase calcularás de dónde sale y cuánto puede pesar. Guarda `escenarios-ingresos.csv`: cambiarás ese supuesto por un cálculo.
+Lo aprobado cuesta dinero. En Gestión de presupuestos y control de gestión aprenderás a seguir ese dinero, explicar desviaciones y reasignar con aprobación clara.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.03](../../39/03/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.05 →](../../39/05/README.md)**
+**[← Clase 39.03](../../39/03/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.05 →](../../39/05/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

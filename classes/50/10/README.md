@@ -1,427 +1,432 @@
 <div align="center">
 
-# 📗 Clase 50.10 — Emprendimiento editorial
+# 📗 Clase 50.10 — Simulador: lanzamiento de un libro
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 10 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 10 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 50.09](../../50/09/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.11 →](../../50/11/README.md)**
+**[← Clase 50.09](../../50/09/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.11 →](../../50/11/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-Has aprendido a probar ideas pequeñas. Algunas sobreviven y empiezan a pedir algo más: que alguien les dedique la semana, que se registren, que paguen a quienes colaboran. En ese momento una idea se convierte en una iniciativa que tiene que sostenerse, y el entusiasmo deja de ser suficiente.
+Ya dirigiste una editorial simulada, respondiste a una crisis y decidiste sobre un manuscrito. Ahora llega el momento en que un libro sale al mundo. Traes de Metadatos, identificadores y descubribilidad cómo describir un libro para que se encuentre, de Marketing del libro y comunidad cómo dirigir mensajes a lectores, y de producción cómo se preparan archivos. Aquí los pones en un solo calendario, con dependencias y responsables.
 
-Traes del bloque sobre la editorial como empresa la estructura de costes, el catálogo y las decisiones de publicación. Traes del bloque sobre autopublicación y plataformas la forma en que cada canal retiene una parte y paga con sus plazos. Traes de Búsqueda de trabajo y freelance en edición la estimación con supuestos visibles.
+El caso conductor es inventado. Editorial Peumo publicará «Cuaderno de la marea alta», un libro de crónicas de una autora ficticia, Jimena Fernández, sobre tres pueblos costeros. El equipo quiere lanzarlo coincidiendo con una feria regional, dentro de catorce semanas. La autora ya escribió en sus redes «sale el mes que viene». La imprenta pide cinco semanas. La ficha de una tienda ficticia tarda un tiempo en aparecer. Hay que decidir qué se promete, a quién y cuándo.
 
-El caso es el de Leandro Sosa, personaje inventado, que quiere abrir un sello de poesía. Tiene tres manuscritos de amigos, unos ahorros y una convicción: «con vender quinientos ejemplares de cada uno salimos». No ha preguntado cuántos se venden de libros parecidos, no ha calculado cuándo cobraría de una librería y no ha hablado con los autores sobre condiciones.
-
-Producirás `plan-negocio.md`: una página con propuesta de valor, público, costes, ingresos, supuestos y riesgos, acompañada de una hoja de cálculo con tres escenarios.
+Todas las fechas, plazos y servicios del simulador son ficticios. Vas a producir `cronograma.md`, `ficha-metadatos.md` y `plan-comunicacion.md`.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular una propuesta de valor para un público definido.
-2. Elegir un tamaño de catálogo compatible con tu tiempo y tu dinero.
-3. Clasificar costes en fijos y variables e incluir el trabajo propio.
-4. Calcular ingreso neto por canal, punto de equilibrio y necesidad de caja.
-5. Construir tres escenarios con supuestos declarados.
-6. Identificar riesgos, cómo detectarlos y qué harás.
-7. Reconocer qué requiere asesoría legal, fiscal o contable.
+1. Construir un cronograma hacia atrás desde la fecha de venta, con hitos, dependencias y responsables.
+2. Distinguir fecha anunciada, de entrega y de disponibilidad.
+3. Completar una ficha de metadatos coherente entre canales.
+4. Diseñar mensajes veraces por canal, con un calendario de acciones.
+5. Identificar riesgos y preparar planes alternativos con fecha de activación.
+6. Evaluar el lanzamiento sin atribuir a la comunicación lo que no puedes comprobar.
 
 ## Por qué importa
 
-Montar un sello o un servicio editorial es comprometer dinero, tiempo y, a menudo, las expectativas de otras personas: autores que confían su libro, colaboradores que esperan cobrar, librerías que reservan sitio. Si la iniciativa se hunde por un cálculo que nadie hizo, el daño no es solo de quien la fundó.
+Un lanzamiento es el punto donde todos los trabajos anteriores chocan con el calendario. Si el metadato está mal, el libro no se encuentra; si la imprenta se retrasa, se anuncia un evento sin ejemplares; si la promoción promete algo que el libro no es, los lectores se decepcionan y devuelven. Además, muchos errores de un lanzamiento se ven en público y de inmediato.
 
-El plan de negocio de una página no predice el futuro. Sirve para descubrir antes, y sin coste, que la cuenta no sale, que la caja se agota en el cuarto mes o que todo depende de un supuesto que nadie ha comprobado.
+Planificar no garantiza éxito comercial. Sirve para que lo que depende de ti ocurra, para detectar pronto lo que no y para decidir con calma qué hacer.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Propuesta de valor | Respuesta a por qué elegirte | Sin ella compites solo por existir |
-| Costes | Fijos, variables y trabajo propio | Muestran el suelo que hay que cubrir |
-| Ingreso neto | Precio menos descuentos y comisiones | Es lo que de verdad entra |
-| Caja | Fechas de cobros y pagos | Una empresa con margen puede quedarse sin dinero |
-| Supuestos | Cifras no comprobadas a la vista | Permiten saber qué vigilar |
+| Cronograma | Hitos hacia atrás desde la venta | Revela si la fecha es posible |
+| Dependencias | Una tarea no empieza sin otra | Un retraso se propaga |
+| Metadatos | Descripción única y coherente | Hace que el libro se encuentre |
+| Mensajes | Adaptados por canal y veraces | Informan sin prometer de más |
+| Plan B | Disparador y alternativa | Evita improvisar bajo presión |
 
 ## La idea, paso a paso
 
-### Qué se emprende
+### Qué es un lanzamiento
 
-**Emprender** en el mundo del libro es crear una iniciativa propia que ofrece algo y busca sostenerse. Puede ser un sello, un estudio de servicios, una librería, una plataforma de talleres o una combinación. Conviene elegir uno como centro, porque cada uno tiene ritmo, inversión y riesgo distintos. Un estudio de servicios cobra por encargos y necesita poca inversión en existencias; una editorial paga antes de vender y puede tardar mucho en recuperar.
+No es un día, sino un periodo que empieza cuando se puede anunciar el libro y termina cuando se revisa qué pasó. La fecha de venta es un hito central, pero buena parte del trabajo ocurre semanas antes (metadatos, prensa, preventa) y después (seguimiento, reposición, correcciones).
 
-No todo proyecto cultural necesita ser empresa. Una asociación, una cooperativa o una colección dentro de otra entidad pueden ser formas más adecuadas. La figura jurídica afecta a impuestos, responsabilidad, ayudas y forma de repartir decisiones. Depende del país: pide asesoría antes de elegir.
+El lanzamiento tampoco es solo comunicación. Si no hay ejemplares, ni ficha, ni archivo digital, ninguna campaña lo compensa. Y al revés: un libro bien producido que nadie sabe que existe tampoco llega. Por eso el simulador pide las tres piezas a la vez, el cronograma, la ficha y el plan de comunicación, y no permite que una suplante a las otras. Si una falta, las demás describen un libro que no puede encontrarse, comprarse o entregarse.
 
-### Público y propuesta de valor
+### Empezar por el final
 
-«Los amantes de la poesía» no es un público con el que se pueda trabajar. «Personas que asisten a lecturas en tres ciudades cercanas y compran libros en el propio acto» sí permite preguntar, contar y buscar.
+La herramienta básica es el **cronograma inverso**: fijas la fecha de venta y vas restando lo que tarda cada tarea, con holgura. Si el total no cabe, la fecha es la que debe cambiar o el alcance, no la realidad.
 
-La **propuesta de valor** dice para quién, qué problema o deseo atiende y por qué con esto y no con lo que ya tienen. Un molde útil: «Para [quién] que [situación], ofrecemos [qué], que a diferencia de [alternativa] [diferencia comprobable]».
+Supón catorce semanas. Contando hacia atrás en semanas respecto de la venta (S0):
 
-> «Para lectores que asisten a recitales en la región y quieren llevarse lo que acaban de oír, ofrecemos libros breves de poetas locales, disponibles en el acto, con una tirada corta cuidada».
+- S-14: texto aprobado y contrato firmado.
+- S-12: cubierta aprobada y metadatos principales completos.
+- S-10: ficha enviada a distribuidor y tiendas; preventa posible.
+- S-8: archivo de imprenta aprobado.
+- S-7: inicio de impresión (con un plazo de cinco semanas).
+- S-2: recepción de ejemplares; envío a librerías.
+- S0: venta.
+- S+4: primer balance.
 
-Compárala con «publicaremos poesía de calidad». Todas las editoriales creen hacerlo. La primera se puede poner a prueba: basta ir a tres recitales y preguntar.
+La impresión termina en S-2 solo si se inicia en S-7 y no hay retraso. Hay una sola semana de holgura entre aprobar en S-8 y empezar en S-7, y dos semanas entre la llegada del stock y la venta. Si la aprobación de cubierta se atrasa dos semanas, todo lo que depende de ella se mueve, o se consume la holgura.
 
-### El catálogo como decisión de capacidad
+Los plazos reales varían: depende de la imprenta, del formato, de la época y del distribuidor. Pide confirmación por escrito y no supongas.
 
-El **catálogo** es lo que ofreces y también lo que te obliga. Cada título nuevo exige lectura, edición, corrección, diseño, producción, metadatos, promoción, liquidaciones y atención al autor, y sigue exigiendo después de salir.
+![Secuencia de dependencias de un lanzamiento: archivos aprobados, metadatos cargados, producción, distribución a tiendas y, al final, comunicación y evento](../../../assets/diagramas/clases/50-10-1.svg)
 
-Calcula las horas de un libro antes de decidir cuántos al año. Si un título te ocupa 120 horas y dispones de 300 al año tras tu otro empleo, dos libros, no seis. Un catálogo pequeño y atendido vale más que uno amplio y abandonado.
+La secuencia muestra que la comunicación depende de todo lo anterior. Lo que se ve es un orden de dependencias y no de calendario: la prensa puede empezar antes de la venta, pero no antes de que texto y cubierta estén aprobados. Sostiene que un retraso temprano arrastra a los demás. Deja de valer si se lee como que nada puede hacerse en paralelo: los textos de venta se pueden redactar mientras se imprime, siempre que se sepa qué puede cambiar.
 
-Define una línea: qué publicas y qué no. Protege de aceptar por amistad lo que no encaja y ayuda a que lectores y librerías te reconozcan.
+### Objetivo del lanzamiento
 
-### Autores y condiciones
+Antes del primer hito, escribe para qué lanzas. No es lo mismo querer presentar una autora nueva a las librerías de su región, mover el fondo de la colección, o conseguir lectores previos para un segundo libro. Cada objetivo cambia canales, presupuesto y criterio de éxito. Un objetivo útil es concreto y observable: «que las librerías de los tres pueblos tengan el libro en su primera semana» o «reunir cincuenta reservas antes de la venta». Las cifras del simulador son decisiones tuyas, no promesas, y deben ir rotuladas así.
 
-Un sello existe gracias a quienes le confían obras. Antes de anunciar nada, acuerda por escrito qué derechos se ceden, por cuánto tiempo, en qué territorio y formatos, qué retribución y cuándo se liquida, quién decide cubierta y precio y cómo se termina. Revisa el acuerdo con un profesional del derecho.
+Si el objetivo no cabe en los recursos, redúcelo pronto. Un plan modesto y cumplido enseña más que uno amplio abandonado a mitad de camino.
 
-No traslades el riesgo al autor sin decirlo. Si el modelo exige que el autor pague parte de la producción o compre ejemplares, ya no es la edición que muchos imaginan; dilo con esas palabras, con cifras y con lo que recibe a cambio. Ocultarlo es engañar.
+### Dependencias y responsables
 
-### Canales y lo que se lleva cada uno
+Cada tarea del cronograma lleva: nombre, duración estimada, **dependencias** (qué debe terminar antes), **responsable** (una persona, no «el equipo»), fecha límite, y cómo se sabe que terminó. La última columna evita el clásico «ya casi».
 
-Puedes vender en mano, en tu web, a través de librerías con o sin distribuidor, en plataformas y a instituciones. Cada canal tiene un **descuento** o comisión, un plazo de cobro, unas exigencias y a veces devoluciones.
+Una tarea está terminada cuando alguien la acepta. «Cubierta aprobada» significa que la persona que aprueba la aprobó por escrito, con el archivo y la versión, no que el diseñador la envió.
 
-El **ingreso neto** por ejemplar es el precio sin impuestos menos el descuento o comisión y los costes propios de ese canal. No uses porcentajes de memoria: pide condiciones reales y anótalas con fecha.
+Busca la **ruta crítica**: la cadena de tareas sin holgura cuyo retraso mueve el final. No necesitas un programa para verla: marca las que dependen unas de otras y no tienen margen. Vigílala cada semana.
 
-**Ejemplo ficticio** en unidades monetarias (u.m.), con precio sin impuestos de 12:
+### Tres fechas
 
-| Canal | Retención supuesta | Neto por ejemplar |
-| --- | --- | --- |
-| Venta en acto | 0 % | 12,00 |
-| Web propia con envío pagado aparte | 8 % | 11,04 |
-| Librería directa | 30 % | 8,40 |
-| Librería vía distribuidor | 55 % | 5,40 |
+![Comparación entre la fecha de publicación anunciada, la de entrega a distribución y la de disponibilidad real en tiendas](../../../assets/diagramas/clases/50-10-2.svg)
 
-El mismo libro deja más del doble en un canal que en otro. No significa que debas evitar el distribuidor: llega donde tú no llegas. Significa que la mezcla de canales es un supuesto central del plan.
+La comparación muestra que el mismo libro tiene al menos tres fechas que se mezclan en las conversaciones. Lo que se ve es que solo la última es lo que experimenta el comprador. Sostiene que se anuncia una fecha cuando las otras dos la permiten. Deja de valer si se supone que cada canal se comporta igual: una tienda puede mostrar la ficha antes de tener stock y una librería puede tardar en recibirlo.
 
-### Costes fijos, variables y el tuyo
+La preventa agrega una obligación: lo que alguien paga hoy debe entregarse cuando dijiste. Si la fecha cambia, avisa y ofrece lo que corresponda según las condiciones y la ley aplicable.
 
-Los **costes fijos** se pagan aunque no vendas: cuotas, programas, web, seguros, gestoría, y los costes de preparar cada título, como corrección y diseño, que no dependen de la tirada. Los **variables** crecen con cada ejemplar: impresión, envío, comisiones, derechos por venta.
+### La ficha de metadatos
 
-Incluye tu trabajo con un valor por hora, aunque de momento no lo cobres. Si no, el plan dirá que el negocio funciona cuando en realidad lo subvencionas tú, y no sabrás hasta cuándo podrás hacerlo.
+Los metadatos describen el libro para que sistemas y personas lo identifiquen y encuentren. La plantilla del programa incluye: título y subtítulo, autor y roles, idioma, ISBN por formato, editorial y sello, fecha, formato y páginas, precio y moneda, clasificación temática, palabras clave, sinopsis corta y larga, biografía, derechos territoriales, accesibilidad, licencia y cubierta.
 
-Añade un margen para imprevistos: reimpresiones por un error, portes, un equipo que se rompe.
+Varias reglas prácticas:
 
-### Punto de equilibrio
+- **Cada formato** (impreso, EPUB, audio) es un producto distinto y suele necesitar su propio identificador; verifica las reglas de la agencia que asigna el ISBN en tu país.
+- **Coherencia:** título, autor y fecha deben coincidir en ficha, portada, página legal y tienda.
+- **Clasificación:** elige la categoría que describe el libro y no la más amplia ni la que crees que vende más; una categoría engañosa molesta al lector. Sistemas como Thema o BISAC tienen sus propios esquemas y versiones.
+- **Fuente única:** una ficha aprobada de la que se copia todo, como aprendiste en el registro de errores.
 
-El **margen de contribución** es el neto por ejemplar menos el coste variable. El **punto de equilibrio** en ejemplares es el coste fijo dividido entre ese margen.
+Para intercambiar datos entre empresas existe **ONIX para libros**, un estándar XML mantenido por EDItEUR; su página indica la versión 3.1 como la recomendada para implementaciones nuevas, con revisiones posteriores, y que la 2.1 quedó obsoleta. No necesitas generar ONIX para el simulador, pero conviene saber que la ficha que preparas es su materia prima.
 
-Con cifras ficticias: preparar un libro cuesta 720 u.m. (corrección, diseño, maqueta) más 180 u.m. de la parte de gastos anuales que le toca: 900. Cada ejemplar cuesta 3 de imprenta y deja un neto medio de 9, según la mezcla de canales; los derechos del autor, supuestos en 1. Margen: 9 − 3 − 1 = 5. Equilibrio: 900 / 5 = 180 ejemplares.
+### Derechos antes de publicar
 
-Ahora contrasta: ¿qué harían falta para que 180 personas compren? Leandro creía en 500 sin haber contado nada. La cifra de equilibrio no dice que vaya a venderse; dice el listón.
+Antes de anunciar, confirma que cada elemento del libro se puede usar: texto, fotografías, ilustraciones, citas largas, tipografías de la cubierta y mapas. Un permiso pendiente es un riesgo de calendario tanto como legal, porque retrasa la cubierta y con ella la ficha. Lleva una matriz sencilla con elemento, titular, permiso, alcance y vigencia. Si el plan incluye un fragmento de lectura en la web, comprueba que el contrato con la autora lo permite. La respuesta depende del contrato y de la ley aplicable; no es asesoría legal.
 
-### La tirada y el dinero dormido
+Ten en cuenta también los territorios, que suelen olvidarse en los lanzamientos pequeños. Si la tienda digital vende en varios países, la ficha declara dónde puedes venderlo; declarar más de lo que tienes es un incumplimiento que se descubre tarde.
 
-Imprimir más reduce el coste por unidad en muchos sistemas y aumenta el riesgo de quedarse con cajas. El ejemplar no vendido no es gratis: costó, ocupa sitio y puede deteriorarse. La **tirada corta** y la impresión bajo demanda reducen ese riesgo a cambio de un coste unitario mayor. Compara con presupuestos reales de dos o tres imprentas en condiciones iguales: formato, papel, acabado, plazo y portes.
+### Sinopsis y veracidad
 
-Calcula el coste de los ejemplares que no vendas en el escenario malo. Si no puedes asumirlo, la tirada es demasiado grande.
+La sinopsis vende diciendo lo cierto. Debe dejar claro de qué trata el libro, para quién y en qué género, sin revelar lo que destruye la lectura ni prometer lo que no hay. «La crónica definitiva del mar» es una afirmación que nadie puede sostener; «tres crónicas sobre oficios de la costa» se puede comprobar.
 
-### Caja: cuando las cuentas salen y el dinero no está
+No inventes elogios ni premios. Una cita de prensa o de un lector necesita su autor, su contexto y su permiso. No pagues ni publiques reseñas falsas. La clase de ética del marketing del bloque de marketing trata esto.
 
-![Comparación entre la cuenta de resultados de un libro y el movimiento de caja, que difieren por el momento en que se paga y se cobra](../../../assets/diagramas/clases/50-10-2.svg)
+### El calendario de comunicación
 
-La comparación separa dos preguntas. El margen mira si, sumado todo, se gana o se pierde; la caja mira si hay dinero en cada fecha. La conclusión es que un proyecto rentable puede detenerse por falta de liquidez. La figura no sustituye a una contabilidad: simplifica impuestos, amortizaciones y otros conceptos.
+Cada acción tiene objetivo, público, canal, mensaje, responsable, fecha y modo de saber si ocurrió. Un esquema de la plantilla del programa: con doce semanas, metadatos y preventa; con ocho, lectores previos y ejemplares de reseña; con cuatro, nota de prensa y dossier; con una, avisos a la comunidad; en la fecha, lanzamiento y presentación; cuatro semanas después, seguimiento.
 
-Haz un calendario por meses con pagos y cobros. La imprenta suele pedir parte antes; las librerías pueden liquidar semanas o meses después; las devoluciones llegan más tarde. El punto más bajo de la línea acumulada es el dinero que necesitas tener antes de empezar, más un colchón.
+Adapta los plazos a tu escala. Los medios y las librerías trabajan con anticipación distinta, y algunos cierran su programación mucho antes de lo que imaginas: pregunta.
 
-No uses para cubrir la caja dinero que necesitas para vivir ni cuentes con ayudas que no te han concedido.
+### Mensajes por canal
 
-### Tres escenarios
+El mensaje central es uno; la forma cambia.
 
-Construye un escenario **prudente**, uno **central** y uno **favorable**, cambiando pocas variables: ejemplares vendidos, mezcla de canales, plazo de cobro. No elijas el central como la media entre dos cifras deseadas; anclálo en lo que hayas observado, por ejemplo ventas reales en recitales o datos que te den librerías.
+- **Librerías:** datos de compra (ISBN, precio, fecha, condiciones de distribución) y una razón para exhibirlo.
+- **Prensa:** un ángulo informativo y verificable, contacto y material en alta resolución.
+- **Lectores:** de qué trata y dónde conseguirlo, con un fragmento.
+- **Comunidad propia:** el proceso, con honestidad, y cómo participar.
+- **Autora:** calendario acordado, qué puede anunciar y cuándo.
 
-La pregunta clave está en el prudente: ¿sobrevive la iniciativa y tú con ella? Si la respuesta es no, reduce tirada, catálogo o gastos antes de empezar.
+El acuerdo con la autora es crucial. Si anuncia una fecha antes que tú, el plan debe prevenirlo con un calendario compartido y una frase aprobada. Si ya lo hizo, como en el caso, se corrige juntos sin reproches.
 
-### Declarar los supuestos
+### Ejemplares de lectura previa
 
-Todo plan es una pila de suposiciones. Escríbelas en una tabla: supuesto, cifra, de dónde sale, qué tan seguro estoy, cómo lo comprobaré y cuándo. Señala el que, si falla, hunde el plan. Ese se prueba primero, con un experimento como los de la clase anterior: preventa con condiciones claras, lectura con venta, conversación con librerías.
+Antes de la venta, muchas editoriales envían ejemplares a personas que pueden reseñar o recomendar: prensa, libreras, lectores previos. Para que sirva, hace falta tiempo (quien lee necesita semanas), un archivo o ejemplar que no cambiará en lo sustancial y una indicación clara de que es una versión anterior si lo es. Si el texto aún tiene pruebas sin corregir, dilo: «copia de lectura no corregida».
 
-![Secuencia de seis elementos de un plan de negocio editorial: público, propuesta de valor, catálogo, canales, economía y riesgos](../../../assets/diagramas/clases/50-10-1.svg)
+Las condiciones importan. No se pide una reseña positiva a cambio del ejemplar, y quien reseña debe poder decir que lo recibió, según las normas aplicables a la publicidad y la transparencia en su país. Verifica esas reglas. Lleva una tabla: a quién, cuándo, en qué formato y qué respondió. No persigas a quien no contesta más allá de un recordatorio amable.
 
-La secuencia ordena las piezas del plan y muestra que la economía depende de las decisiones anteriores: no se arregla una cuenta mala retocando fórmulas si el público no está claro. No es un recorrido de un solo sentido; la economía suele obligar a volver al catálogo o a los canales.
+### Preventa: qué abre y qué cierra
 
-### Riesgos y respuesta
+La preventa permite medir interés temprano y asegurar ventas, y da a las librerías una señal. Exige que la ficha esté correcta, porque el comprador decide con ella. Decide de antemano qué pasa si cambia la fecha, el precio o el formato, y cómo se gestionan reembolsos.
 
-![Cuatro cuadrantes que cruzan probabilidad alta o baja con daño alto o bajo para decidir cómo tratar cada riesgo](../../../assets/diagramas/clases/50-10-3.svg)
+No leas la preventa como pronóstico fiable de las ventas totales. Un libro con una comunidad movilizada puede concentrar compras al inicio y decaer; otro puede vender poco al principio y crecer con recomendaciones. Anota la cifra como dato de interés inicial y no como promesa.
 
-El cuadro sirve para repartir la atención. Un autor que se retrasa es probable y leve si hay holgura; una demanda por una fotografía sin permiso puede ser improbable y grave; quedarse sin caja por cobros tardíos es probable y grave. La clasificación es un juicio y debe revisarse. Para cada riesgo relevante escribe la señal que lo anuncia, lo que harás y quién.
+### Librerías y distribuidores
 
-Define también el **cierre**: en qué condiciones dejarías la actividad y cómo cumplirías con autores, compradores y proveedores: devolución de derechos, destino de existencias, liquidaciones pendientes. Pensarlo al principio no es pesimismo; es responsabilidad.
+Las librerías necesitan información con tiempo y en una forma útil: identificador, precio, fecha de disponibilidad, condiciones de devolución, distribuidor al que pedir, y por qué les conviene tener el libro. Una nota de prensa general no suele ser lo que necesitan.
 
-### Modelos de ingresos para una misma actividad
+Coordina con el distribuidor quién informa a quién. Si ambos escriben con datos distintos, la librería dudará de los dos. Para una feria, confirma cantidad de ejemplares, lugar de entrega, horario, quién vende y cómo se devuelve lo no vendido. Los acuerdos se ponen por escrito.
 
-Una iniciativa del libro rara vez vive de una sola fuente. Un sello puede vender ejemplares, ofrecer talleres, prestar servicios de edición a instituciones, vender derechos o presentarse a convocatorias. Una librería pequeña suma actividades y encargos. Diversificar reduce la dependencia de un único resultado y multiplica el trabajo: cada línea necesita su propio cálculo.
+### Prensa y medios
 
-Para cada fuente anota quién paga, por qué, cuándo, cuánto cuesta atenderla y qué relación tiene con tu propuesta. Cuidado con la línea que paga las facturas y se come el tiempo del proyecto principal: es frecuente que los servicios financien los libros y que, pasado un año, no quede semana para los libros. Fija un reparto de horas y revísalo.
+Un medio rara vez publica solo que un libro sale: suele publicar algo que interesa a sus lectores, y el libro entra como parte de esa historia. Busca el ángulo: una efeméride local, un tema de actualidad, la historia de la investigación. No fuerces una actualidad que no existe. Ofrece a cada medio material útil: resumen de tres líneas, datos de la autora, imagen con créditos y derechos resueltos, contacto y disponibilidad.
 
-Las **ayudas y subvenciones** merecen su propia casilla. Tienen plazos, requisitos, justificación de gastos y a menudo pagan después. No las pongas en el escenario central mientras no estén concedidas, y lee qué obligaciones generan antes de solicitarlas.
+Si ofreces una exclusiva, cumple lo pactado: no envíes lo mismo a otro medio. Registra los envíos y las respuestas y respeta los silencios.
 
-### Decir lo que la tirada no dice
+### Comunidad y redes
 
-Un plan puede tener todas las cuentas bien y fallar porque el objeto no se vende donde se imaginó. Antes de imprimir, comprueba con quien venderá: ¿aceptan libros sin lomo impreso?, ¿necesitan código de barras?, ¿en qué condiciones reciben depósito?, ¿admiten devoluciones? Cada respuesta cambia el diseño, el coste o la caja.
+La comunidad propia no es un canal de publicidad ilimitada. Ofrece algo que valga: el proceso, una lectura, una conversación. Pide acciones concretas y pequeñas, como reservar o recomendar a alguien que disfrutaría el libro. Evita la urgencia inventada («quedan pocas unidades») cuando no es cierta.
 
-El **depósito** significa entregar ejemplares que la librería paga solo si vende. No es una venta. Hasta que liquide, ese dinero sigue siendo tuyo sobre el papel y no en tu cuenta. Lleva un registro de qué entregaste, dónde y cuándo, y revisa las existencias en fechas pactadas.
+Decide qué respondes y en qué plazo. Un lanzamiento genera preguntas sobre envíos, formatos y disponibilidad; una sección de respuestas preparada ahorra horas y errores.
 
-### Organizarse para una sola persona o para dos
+### El dinero del lanzamiento
 
-Al comienzo, quien emprende hace de editora, de comercial, de contable y de mensajera. Escribe las tareas recurrentes con su frecuencia: cada semana, pedidos y correos; cada mes, cuentas y seguimiento; cada trimestre, liquidaciones si así se acordó y revisión del plan. Lo que no está escrito se olvida en el momento de mayor trabajo.
+Aun con presupuesto pequeño, escribe las partidas: ejemplares de lectura y envíos, diseño de piezas, local y sonido del evento, desplazamiento de la autora, publicidad si la hay, imprevistos. Contrasta con lo que el título puede aportar: en el simulador de dirección calculaste la contribución; un lanzamiento que gasta más de lo que el título puede devolver debe justificarse por otra razón, como visibilidad del fondo, y decirlo.
 
-Si hay socios, acuerden por escrito aportaciones de dinero y de tiempo, quién decide qué, cómo se reparten beneficios y pérdidas y qué pasa si alguien quiere salir. Las amistades soportan mejor un desacuerdo previsto que uno improvisado. La forma jurídica de ese acuerdo depende del país y pide asesoría.
+### Accesibilidad y formatos
 
-### Lo que no cabe en la cuenta
+Si hay edición digital, prevé la accesibilidad desde la producción y no al final. El estándar **EPUB Accessibility 1.1** del W3C pide, entre otras cosas, cumplir al menos las pautas WCAG en nivel A (recomienda AA), declarar la conformidad en los metadatos del paquete e incluir metadatos de accesibilidad. En la Unión Europea, la Directiva 2019/882 incluye los libros electrónicos entre los servicios cubiertos y se aplica desde el 28 de junio de 2025; tiene condiciones y excepciones que debes verificar según tu caso. No es asesoría legal.
 
-Muchas iniciativas del libro persiguen algo además de dinero: dar voz a una lengua, a un barrio, a un género poco atendido. Es legítimo y conviene escribirlo, junto con lo que estás dispuesto a poner para sostenerlo. Así podrás distinguir una pérdida asumida por una razón de una pérdida que no habías visto.
+Para el lanzamiento significa: probar el archivo en varios lectores, incluir texto alternativo en imágenes y no anunciar «accesible» sin haberlo comprobado.
 
-También hay costes que no aparecen: el cansancio, las tardes sin descanso, la relación con los autores amigos cuando las ventas decepcionan. Pon un tope de horas como pones uno de dinero.
+### Distribución
 
-### Validar antes de invertir
+Antes de prometer disponibilidad, responde: ¿por qué canales?, ¿quién recibe el stock y cuándo?, ¿cuántos ejemplares por canal?, ¿cuáles son las condiciones de devolución?, ¿qué pasa con venta directa? Anota además quién repone si el primer envío se agota y en cuánto tiempo, porque la reposición suele decidir las ventas de las semanas siguientes. Los canales difieren en tiempos de alta de fichas, de recepción y de reposición, y cambian; verifica vigencia con cada uno. Para la feria, los ejemplares deben estar físicamente allí, no «en camino».
 
-Muchos supuestos pueden comprobarse antes de gastar. Puedes organizar una lectura y ofrecer una preventa; mostrar una maqueta a dos librerías y preguntar en qué condiciones la tendrían; publicar una antología breve y digital con permiso de los autores para medir respuestas; o prestar durante unos meses un servicio pequeño que te enseñe cuánto tardas de verdad.
+### Colchones y decisiones de último momento
 
-Cada comprobación tiene límites: quienes asisten a un recital no representan a todos los lectores, y una librería que dice «sí, claro» no ha hecho un pedido. Distingue entre interés expresado, compromiso y pago. El plan solo debería apoyarse con fuerza en lo último.
+La holgura no es pereza: es el precio de la incertidumbre. Ponla donde más duele, por lo general antes de imprenta y antes de la fecha de venta, y no la repartas en trozos diminutos que nadie ve. Cuando una tarea consume parte del colchón, anótalo; si al llegar a la mitad del calendario ya gastaste casi todo, tienes una señal temprana de que la fecha peligra.
 
-### Presentar el plan a otra persona
+Acuerda además una fecha de decisión irreversible: después de ella no se cambia la cubierta, el texto ni el precio. Sin esa frontera, una corrección de último momento altera un archivo que ya está en la imprenta, o una ficha que las librerías usaron para pedir. Si aparece un error grave después de la fecha, se trata como la crisis que es, con evaluación y aviso, y no como un cambio más.
 
-El plan de una página tiene un segundo uso: enseñarlo a alguien que pueda encontrar fallos, como una editora con experiencia, un librero o una persona que lleve cuentas. Pide que ataquen el supuesto que consideres más débil y el que consideres más seguro, porque este último suele ser el menos revisado. No defiendas cada cifra; anota las objeciones y decide después.
+### Qué se puede medir y cuándo
 
-Si vas a pedir dinero, sea un préstamo o una inversión, el nivel de exigencia sube, las obligaciones legales cambian y necesitas asesoramiento. No prometas rentabilidades que no puedes sostener.
+Define antes del lanzamiento dos o tres preguntas que puedas responder. Por ejemplo: ¿llegaron los ejemplares a tiempo a los puntos previstos?, ¿quedaron las fichas correctas en todos los canales?, ¿cuántas personas reservaron antes de la venta? Son observables. «¿Fue un éxito?» no es una pregunta medible sin decir qué éxito esperabas y con qué coste.
 
-### Cómo leer un presupuesto de imprenta
+Fija también los momentos de revisión: una semana después, para detectar fallos de datos y de stock; cuatro semanas, para el primer balance; algunos meses más tarde, para ver si el libro sigue moviéndose. Los datos de cada canal llegan con distinto ritmo y algunos solo en liquidaciones posteriores, de modo que un balance temprano es provisional y debe decirlo.
 
-Un presupuesto comparable dice formato, número de páginas, papel interior y de cubierta con su gramaje, número de tintas, acabado, encuadernación, tirada, plazo, portes, impuestos y validez. Si dos ofertas difieren mucho, mira primero qué no incluye la barata: pruebas, portes, embalaje o un papel distinto.
+### Riesgos y plan alternativo
 
-Pide precio para dos o tres tiradas, por ejemplo la que crees que venderás, una menor y una mayor. Así ves cuánto baja el unitario y cuánto dinero adicional inmovilizas para conseguirlo. Divide el ahorro entre los ejemplares extra y pregúntate cuántos de ellos tendrías que vender para que el ahorro sea real. A menudo la tirada grande «más barata» es la más cara si la mitad queda en cajas.
+![Cuatro cuadrantes que cruzan probabilidad e impacto de cada riesgo para decidir entre prevenir, vigilar, preparar respaldo o aceptar](../../../assets/diagramas/clases/50-10-3.svg)
 
-Guarda cada presupuesto con su fecha. Los precios del papel y la impresión cambian, y un plan de hace un año puede estar trabajando con cifras que ya nadie mantiene.
+El cuadro cruza probabilidad con impacto. Lo que se ve es que lo improbable pero grave no se ignora: se deja preparado. Sostiene que el esfuerzo de prevención se reparte. Deja de valer como cálculo exacto, porque las probabilidades en un simulador son juicios, y conviene escribir por qué se estiman así.
 
-### Fijar el precio de venta
+Cada riesgo serio lleva un **disparador** (dato y fecha) y una **alternativa**. Riesgo: retraso de imprenta. Disparador: si en S-8 no hay aprobación de archivo. Alternativa: mover la venta dos semanas y presentar en la feria con lectura y preventa, sin ejemplares. Alternativa secundaria: tirada corta digital de calidad comparable, si es viable y está presupuestada.
 
-El precio de un libro no sale solo del coste. Mira cuánto se pide por obras comparables en los canales donde venderás, qué puede pagar tu público y qué comunica la cifra sobre el objeto. Luego comprueba la cuenta: con ese precio, el neto de cada canal debe dejar un margen positivo. Si en el canal más caro el margen es casi nulo, decide si aceptas venderlo ahí como difusión y dilo así en el plan.
+Riesgo de que la autora no pueda asistir: plan B con lectura grabada. Riesgo de error en la ficha: revisión cruzada en S-10. Riesgo de polémica: la clase de crisis.
 
-Recuerda los impuestos, que cambian según el país y a veces según el formato, y las normas de precio del libro donde existan. Calcula siempre sobre el precio sin impuestos y revisa la normativa antes de anunciar descuentos.
+### El evento
 
-### Liquidaciones y confianza
+Un evento presencial es la parte más visible y la que menos admite improvisación, porque hay personas en un lugar a una hora. Define objetivo, lugar, fecha, duración, participantes, accesibilidad del espacio, presupuesto y quién vende. No pongas el evento antes de confirmar stock. Si es inevitable fijar la fecha antes, avisa de que habrá presentación y preventa, y no prometas ejemplares. Prevé quién abre, quién cobra, quién registra preguntas y qué pasa si asisten pocas o muchas personas.
 
-Desde el primer ejemplar vendido necesitas un registro que permita liquidar: título, canal, fecha, unidades, precio aplicado y devoluciones. Envía a cada autor su informe en la fecha acordada, aunque la cifra sea cero. Un informe claro con pocas ventas genera más confianza que el silencio.
+### La reunión semanal del lanzamiento
 
-Si no puedes pagar a tiempo, avisa antes de que venza, con una fecha concreta. Y no uses el dinero que corresponde a autores para cubrir otros gastos: es una de las formas más rápidas de perder reputación y de entrar en conflictos legales.
+Un cronograma se mantiene vivo con una reunión corta y regular, de quince a treinta minutos. No es para contar todo lo que hizo cada quien, sino para tres preguntas: ¿qué hito vence esta semana y está hecho según su prueba de término?, ¿qué dependencia está en riesgo?, ¿qué disparador se cumplió o está por cumplirse? Cada respuesta termina en una acción con nombre o en una decisión anotada.
 
-### Competencia y alternativas
+Publica después un resumen de cinco líneas para quienes no asistieron, incluida la autora. El silencio entre reuniones es donde nacen los malentendidos: alguien cree que la cubierta está aprobada porque vio un correo, otra persona sigue trabajando con la versión anterior. Si cambia una fecha, el resumen lo dice en la primera línea, junto con las tareas que se movieron.
 
-Antes de afirmar que nadie hace lo que propones, busca. Visita librerías, ferias y catálogos, pregunta a lectores qué compran hoy y mira qué ofrecen instituciones y colectivos cercanos. La alternativa a tu libro no es solo otro sello: puede ser una fotocopia en el recital, una publicación en redes, un libro prestado o no tener nada.
+Cuando el equipo es una sola persona, la reunión es una revisión semanal frente al calendario, con las mismas tres preguntas. Escribir las respuestas obliga a ver que un hito se ha quedado en «casi» tres semanas seguidas, una señal que la memoria suele suavizar.
 
-Anota tres o cuatro alternativas con lo que hacen mejor que tú y lo que no cubren. Si alguien ya atiende bien a tu público, quizá convenga colaborar, especializarte en lo que deja fuera o cambiar de propuesta. Copiar su línea para quitarle autores rara vez acaba bien en comunidades pequeñas, donde todos se conocen.
+### Versiones y la fuente única
 
-### Acuerdos con colaboradores
+Durante un lanzamiento, los datos cambian: precio, fecha, subtítulo, número de páginas tras la maquetación definitiva. Cada cambio debe entrar primero en la ficha aprobada, con fecha y quién lo aprobó, y desde allí propagarse a fichas de tiendas, nota de prensa, sitio y materiales del evento. Mantén una lista de los lugares donde se copió cada dato, porque propagar de memoria deja siempre uno atrás.
 
-Corrección, diseño, ilustración e impresión implican a otras personas. Para cada una escribe alcance, plazos, importe, forma de pago, créditos y derechos de uso del resultado. Si alguien colabora sin cobrar, dilo por escrito también, con lo que recibe a cambio y lo que puede hacer con su trabajo. Un favor sin acuerdo se convierte en disputa en cuanto el libro tiene éxito.
+Comprueba el resultado mirando cada canal como comprador. Una ficha enviada no es una ficha actualizada.
 
-Cuenta con que alguien fallará o tardará. Ten identificada una segunda opción para las tareas críticas y guarda tú los archivos fuente, de modo que un cambio de colaborador no obligue a rehacer el libro.
+### Accesibilidad del evento y de los materiales
 
-### Indicadores para seguir el plan
+Pensar en quién no puede asistir o no puede leer tu material amplía el público y es parte del cuidado. Pregunta por el acceso físico al lugar y a los baños, ofrece asientos, considera micrófono y ubicación de quien habla, y publica con anticipación la información necesaria. En los materiales digitales, texto alternativo en las imágenes, contraste suficiente y texto real en lugar de imágenes con la fecha. Si grabas, anúncialo y pide consentimiento para registrar a quienes asisten.
 
-Elige pocos y revísalos cada mes: ejemplares vendidos por canal, saldo de caja, existencias, horas dedicadas y reservas o encargos pendientes. Junto a cada uno, el valor previsto. La utilidad está en la diferencia: si las horas van al doble y las ventas a la mitad, lo sabrás en el segundo mes y no al cerrar el año.
+### Después
 
-No añadas indicadores que no vayas a usar. Cinco cifras mirada con constancia informan más que un cuadro de mando que nadie actualiza.
-
-### El primer año por trimestres
-
-Ordenar el primer año en cuatro tramos ayuda a no hacerlo todo a la vez. En el primero, comprueba demanda, habla con librerías y deja firmados los acuerdos con el autor. En el segundo, edita, corrige y diseña, y abre la preventa solo cuando tengas fecha realista y presupuesto de imprenta en la mano. En el tercero, imprime, entrega las reservas y organiza los actos. En el cuarto, liquida, cuenta existencias, compara con los escenarios y decide sobre el siguiente título.
-
-Cada tramo termina con una pregunta que puede detener el siguiente. Si al acabar el primero nadie ha mostrado interés que puedas contar, no pases a gastar en diseño por inercia. Detenerse ahí cuesta unas horas; detenerse después de imprimir cuesta mucho más.
-
-### Devoluciones y existencias
-
-En muchos mercados las librerías pueden devolver lo que no venden. Una venta anotada en marzo puede deshacerse en septiembre, con los ejemplares de vuelta y a veces deteriorados. Pregunta las condiciones antes de servir y refleja en el plan una proporción de devoluciones declarada como supuesto, que sustituirás por tu dato cuando lo tengas.
-
-Decide también qué harás con las existencias que no rotan: ofrecerlas en actos, donarlas a bibliotecas que las acepten, venderlas en lote con las condiciones que permitan el contrato con el autor y la normativa, o reciclarlas. Cada opción tiene coste y conviene haberla pensado antes de que las cajas ocupen tu casa.
-
-### Obligaciones que no puedes improvisar
-
-Según el país: registro de la actividad, impuestos, facturación, protección de datos, depósito legal, identificadores, derechos de consumidores en la venta a distancia, contratos con colaboradores y relación laboral. No las calcules de memoria. Presupuesta asesoría y consulta antes de vender.
-
-### Cuándo parar
-
-Un plan de emprendimiento está incompleto si solo describe cómo crecer. Escribe desde el principio cuánto dinero y cuántas horas estás dispuesta a perder, y en qué fecha mirarás. Ese límite se fija con la cabeza fría y protege tu economía y tu relación con quienes colaboran.
-
-Las señales conviene que sean observables: ventas por debajo del escenario prudente durante dos revisiones, caja que no cubre los pagos del trimestre, o trabajo propio tan alto que desplaza el que te da de comer. Una mala semana no es una señal; una tendencia sostenida frente a un umbral escrito, sí.
-
-Parar tiene tareas. Liquidar lo debido a autores y proveedores, recoger depósitos, decidir sobre existencias, devolver o revertir derechos según los contratos, avisar a quien esperaba un libro y conservar la documentación que la norma exija. Consulta las obligaciones de cierre de tu forma jurídica antes de dar por terminado nada.
-
-También puedes reducir en lugar de cerrar: un título al año, solo venta directa, o trabajar por encargo mientras el catálogo descansa. Presenta las tres salidas, seguir, reducir y cerrar, en tu plan. Quien lo lea verá que entiendes el riesgo y tú no tendrás que inventar la respuesta en el peor momento.
+A las cuatro semanas, compara con lo planeado: hitos cumplidos, errores, ventas donde haya dato, reseñas, asistencia. Cuidado con las causas: que las ventas suban tras una nota de prensa no prueba que la causara. Anota lo que observaste, lo que inferiste y lo que no puedes saber. Los datos de ventas de algunos canales llegan tarde o incompletos.
 
 ## Ejemplo guiado
 
-### Caso: el sello de poesía de Leandro
+Todo es ficticio.
 
-Nombres, precios, plazos y cantidades son ficticios.
+### Caso: «Cuaderno de la marea alta»
 
-**Paso 1, propuesta.** Antes: «Un sello de poesía de calidad». Después: «Libros breves de poetas de la comarca, para venderse en recitales y dos librerías, en tiradas cortas».
+**Paso 1, fecha.** La feria es en S0, a catorce semanas. Cronograma inverso: cabe, con dos semanas de holgura al final si todo se cumple.
 
-**Paso 2, observar.** Asiste a cuatro recitales y cuenta: asistencia media de 30 personas; en los dos donde había libros a la venta, se vendieron 6 y 9.
+**Paso 2, tarea en riesgo.** La cubierta espera una foto cuyos derechos no están confirmados. Depende de ella la ficha completa (S-12) y la preventa (S-10). Responsable: Jimena Salas, producción. Disparador: si no hay permiso escrito en S-13, se usa la ilustración alternativa ya presupuestada.
 
-**Paso 3, rehacer el supuesto de ventas.** 500 ejemplares exigirían decenas de actos por título. Central: 120 en el primer año por libro. Prudente: 70. Favorable: 200.
+**Paso 3, autora.** Jimena Fernández anunció «el mes que viene». Acuerdan publicar juntas: «Nos equivocamos con la fecha: “Cuaderno de la marea alta” saldrá en la feria regional. La preventa abrirá cuando esté confirmada». Sin culpar.
 
-**Paso 4, costes por título** (u.m.): corrección 250, diseño y maqueta 350, identificadores y registros 40, difusión 80; total fijo 720, más 180 de gastos anuales repartidos: 900. Imprenta: 3 por ejemplar en tirada de 150.
+**Paso 4, ficha (extracto, con datos inventados):**
 
-**Paso 5, resultado.** Neto medio 9, derechos 1, margen 5 por ejemplar, sin contar que la imprenta se paga por toda la tirada, se venda o no. Para 150 impresos:
+| Campo | Valor |
+| --- | --- |
+| Título | Cuaderno de la marea alta |
+| Autora | Jimena Fernández |
+| Formatos | Rústica (ISBN ficticio 000-0-0000-0000-1), EPUB (ISBN ficticio 000-0-0000-0000-2) |
+| Extensión | 168 páginas |
+| Precio | 16 u (rústica), 9 u (digital) |
+| Clasificación | crónica, oficios, zonas costeras |
+| Sinopsis corta | Tres crónicas sobre pescadoras, mareas y los oficios que sostienen tres pueblos de la costa. |
 
-| Escenario | Vendidos | Ingreso neto | Costes (900 + imprenta 450 + derechos) | Resultado |
+**Paso 5, mensajes.** A librerías: ISBN, precio, fecha, condiciones y una frase sobre el interés local. A lectores: «Tres crónicas de oficios que viven con la marea. Lee un fragmento y resérvalo». A prensa: el ángulo de los oficios, con datos de la autora.
+
+**Paso 6, cronograma (extracto).**
+
+| Semana | Tarea | Depende de | Responsable | Se da por hecha cuando |
 | --- | --- | --- | --- | --- |
-| Prudente | 70 | 630 | 1.420 | -790 |
-| Central | 120 | 1.080 | 1.470 | -390 |
-| Favorable | 150 | 1.350 | 1.500 | -150 |
+| S-14 | Texto aprobado | Correcciones | Editor | Autora confirma por escrito |
+| S-12 | Cubierta aprobada | Permiso de la foto | Producción | Archivo y versión firmados |
+| S-10 | Fichas enviadas | Cubierta y texto | Metadatos | Confirmación de cada canal |
+| S-8 | Archivo de imprenta | Pruebas cotejadas | Producción | Imprenta lo acepta |
+| S-7 | Impresión | Archivo aceptado | Imprenta | Orden confirmada |
+| S-4 | Nota de prensa | Ficha correcta | Comunicación | Enviada y registrada |
+| S-2 | Ejemplares recibidos | Impresión | Producción | Conteo y revisión de muestra |
+| S0 | Venta y presentación | Stock y fichas | Dirección | Se puede comprar en cada canal |
 
-El favorable vende toda la tirada y aún pierde. Sin contar su trabajo.
+La última columna convierte «hecho» en algo que otra persona puede comprobar. Observa que en S-2 la tarea no es solo recibir cajas: se revisa una muestra, porque descubrir un pliego mal impreso el día de la feria no deja margen.
 
-**Paso 6, decisiones.** No abandona ni se engaña. Cambia cosas y las escribe: un título el primer año, no tres; preventa abierta con condiciones claras; diseño de colección con plantilla reutilizable, que baja el coste de los siguientes; buscar una ayuda pública sin contarla hasta tenerla; y declarar que el primer año es una inversión con un tope de pérdida de 600 u.m.
+**Paso 7, suceso.** La imprenta avisa en S-7 de un atraso de dos semanas. Con los disparadores, decisión: la venta pasa a S+2, la presentación en la feria se mantiene como lectura con preventa y fecha de envío clara. Se avisa a librerías antes que al público. El mensaje público: «La feria tendrá lectura con la autora. El libro llegará dos semanas después; quienes reserven recibirán su ejemplar en cuanto llegue a nuestra bodega». No se dice «por causas ajenas» si la causa está en discusión.
 
-**Paso 7, condición de parada.** «Si la preventa no alcanza 40 reservas, no imprimo y devuelvo lo cobrado».
+**Paso 8, revisión de veracidad.** Antes de publicar, el equipo marca cada afirmación promocional. «La primera crónica sobre los oficios de la marea» se elimina, porque nadie puede comprobar que sea la primera. «Tres pueblos de la costa» se mantiene, porque el texto lo muestra. Una frase atribuida a una pescadora exige su consentimiento para usarse en la contraportada; al no tenerlo, se reemplaza por una descripción. La revisión toma veinte minutos y evita que la campaña prometa lo que el libro o las personas no dan.
 
-**Paso 8, calendario de caja.** Reparte el escenario central en doce meses. En el mes 1 cobra la preventa; en el 2 paga corrección y diseño; en el 3, la imprenta; del 4 al 12 entran las ventas de actos cada mes y las de librerías con retraso. La línea acumulada toca su punto más bajo en el mes 3. Ese valor, más un colchón, es lo que necesita tener disponible antes de encargar nada. Comprueba que lo tiene y que no es el dinero del alquiler.
+**Balance (S+4).** Se cumplió la lectura; la preventa fue menor de lo previsto; la ficha de una tienda mostró la fecha antigua tres días. Cambio de proceso: revisar fichas en las tiendas después de cada cambio de fecha, no solo enviar la corrección.
 
-**Antes y después.** Antes, una cifra deseada. Después, un plan que muestra una pérdida probable y aceptable, y que permite decidir con los ojos abiertos.
+**Antes:** «Sale en la feria, ya está anunciado». **Después:** fecha condicionada a hitos, plan B con disparador y mensajes que aguantan un retraso.
 
-### Caso 2: nueve meses después
+### Variante: un lanzamiento solo digital
 
-También es ficticio. Leandro abrió preventa y reunió 46 reservas, por encima de su mínimo de 40. Imprimió 150 ejemplares. En el plan central esperaba vender 120 en un año; a los nueve meses lleva 96.
+Si Peumo lanzara solo el EPUB, desaparecen imprenta y distribución física, pero no los plazos. Las tiendas necesitan tiempo para revisar y publicar archivos, y pueden rechazar uno por errores; los canales actualizan a ritmos distintos; la preventa digital tiene reglas propias en cada plataforma. El cronograma reemplaza «impresión» por «validación del archivo», «alta en tiendas» y «comprobación de la ficha visible». La prueba de término es abrir el libro comprado en un dispositivo real, no ver el archivo en el ordenador.
 
-Revisa sus supuestos uno a uno. La venta en recitales superó lo previsto. Las dos librerías vendieron 11 entre ambas y una tardó cuatro meses en liquidar. La web vendió muy poco y le llevó horas de envíos. El trabajo propio, que estimó en 120 horas, fue de 190.
-
-Antes de planear el segundo título escribe:
-
-> «El público existe y compra en el acto. La web no compensa a esta escala: la mantengo solo como información. El cuello de botella son mis horas, no la imprenta. Segundo título el año que viene, con la plantilla ya hecha y un máximo de 100 horas. Si el primero no llega a 120 ejemplares al cumplir el año, la tirada del segundo será de 100».
-
-Después envía al autor su informe de ventas, con lo cobrado y lo pendiente de las librerías, y le cuenta lo que hará. El autor propone dos actos en su centro de trabajo, algo que ninguna hoja de cálculo habría sugerido.
-
-No concluye que el sello sea un éxito ni un fracaso. Concluye qué cambiar y qué vigilar, y deja escrito un umbral que él mismo no podrá reinterpretar en diciembre.
+El plan B cambia: ante un rechazo de la tienda, corregir y reenviar, o abrir la venta en un canal ya aprobado y avisar de los demás.
 
 ## Práctica
 
-### Taller: plan de una página
+### Taller: tu lanzamiento
 
-**Materiales.** Una idea de sello o servicio, hoja de cálculo, al menos un presupuesto real o precio público fechado y dos conversaciones.
+**Materiales.** El libro ficticio de esta clase u otro que definas, hoja de cálculo, plantillas de plan de lanzamiento y ficha de metadatos, el registro de errores.
 
-**Tiempo.** Unas cinco horas.
+**Tiempo.** Cuatro horas.
 
-1. **Público y propuesta (40 min).**
-2. **Observación (variable).** Cuenta algo real relacionado con la demanda.
-3. **Catálogo y horas (30 min).**
-4. **Canales y neto (40 min).** Condiciones con fecha o marcadas como supuesto.
-5. **Costes (60 min).** Fijos, variables, trabajo propio, imprevistos.
-6. **Escenarios y caja (60 min).** Tres escenarios y calendario de doce meses.
-7. **Supuestos y riesgos (30 min).**
-8. **Una página (20 min).** Resume y señala la decisión.
+1. **Libro y objetivo (20 min).**
+2. **Cronograma inverso (60 min).** Tareas, duración, dependencias, responsable y prueba de término.
+3. **Ficha (45 min).** Completa y con fuente única.
+4. **Plan de comunicación (60 min).** Cinco canales, mensaje, fecha y responsable.
+5. **Riesgos (30 min).** Matriz, disparadores y alternativas.
+6. **Suceso (20 min).** Un compañero introduce un retraso; actualiza.
+7. **Revisión de veracidad (10 min).** Marca cada afirmación promocional y su respaldo.
 
-**Entregables.** `plan-negocio.md` y `escenarios.csv`.
+**Entregables.** `cronograma.md`, `ficha-metadatos.md`, `plan-comunicacion.md`. Declara el uso de IA si la hubo y verifica cada dato.
 
 ## Ejercicios
 
-### 1. Propuesta que se pueda probar
+### 1. Cronograma inverso
 
-Reescribe «ofreceremos servicios editoriales integrales».
+Calcula las fechas de una venta a dieciséis semanas con imprenta de seis y alta de ficha de cuatro.
 
-**Criterio de aceptación:** público, situación, oferta, alternativa y diferencia. **Pista:** elige un solo servicio.
+**Criterio de aceptación:** ruta crítica marcada y holgura visible. **Pista:** empieza por S0 y resta.
 
-### 2. Equilibrio
+### 2. Dependencias
 
-Fijo 1.200, precio neto 10, variable 4.
+Indica qué se detiene si la cubierta se retrasa dos semanas.
 
-**Criterio:** 200 ejemplares y comentario sobre la tirada mínima. **Solución comentada:** imprimir 200 no basta si parte se regala o se devuelve.
+**Criterio:** distingue lo que se mueve de lo que puede avanzar. **Solución comentada:** el texto de prensa puede redactarse; la ficha completa y las imágenes no.
 
-### 3. Caja
+### 3. Corrige una sinopsis
 
-Dibuja seis meses con pago de imprenta en el mes 2 y cobro de librería en el 5.
+Mejora «La obra maestra definitiva sobre el océano que cambiará tu vida».
 
-**Criterio:** indicas el saldo mínimo. **Pista:** acumula mes a mes.
+**Criterio:** solo afirmaciones comprobables y un lector claro. **Pista:** di qué pasa y a quién.
 
-### 4. Supuesto crítico
+### 4. Coherencia de ficha
 
-Identifica el de tu plan y diseña una prueba barata.
+Detecta errores en una ficha con dos fechas distintas y un ISBN igual para dos formatos.
 
-**Criterio:** con medida, plazo y criterio. **Pista:** ¿cuál, si fuera la mitad, cambiaría tu decisión?
+**Criterio:** explica el efecto de cada error. **Pista:** piensa en lo que verá una librería.
 
-### 5. Cierre ordenado
+### 5. Mensaje de retraso
 
-Escribe qué pasa con autores, existencias y reservas si cierras.
+Redacta uno para quienes compraron en preventa.
 
-**Criterio:** cada parte sabe qué recibe. **Pista:** reversión de derechos por escrito.
+**Criterio:** nueva fecha o fecha de la próxima noticia, y opción. **Pista:** no prometas lo que no está confirmado.
+
+### 6. Atribución prudente
+
+Las ventas se duplican tras una entrevista. Escribe qué afirmarías.
+
+**Criterio:** separa hecho, inferencia y lo que no sabes. **Pista:** busca otra causa posible.
+
+**Variante adicional: prueba de término.** Escribe cómo sabrás que cinco tareas de tu cronograma están terminadas.
+
+**Criterio:** cada prueba la puede verificar alguien distinto de quien hizo la tarea. **Pista:** «enviado» rara vez basta; busca la aceptación o la visibilidad del resultado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Ventas puestas a ojo | Deseo en lugar de dato | Observa y ancla escenarios |
-| El negocio «funciona» si no cobras | Trabajo propio omitido | Ponle valor por hora |
-| Se calcula con el precio de cubierta | Se olvidan retenciones | Usa neto por canal |
-| Rentable y sin dinero | No se miró la caja | Calendario mensual |
-| Demasiados títulos | Entusiasmo | Calcula horas por libro |
-| Autores pagan sin saberlo bien | Lenguaje ambiguo | Cifras y condiciones explícitas |
+| Fecha anunciada sin imprenta confirmada | Entusiasmo | Anuncia cuando los hitos lo permitan |
+| Tareas sin dueño | «El equipo lo hace» | Nombra una persona |
+| Ficha distinta en cada canal | Copias sueltas | Fuente única aprobada |
+| Promesas infladas | Deseo de vender | Cada afirmación con respaldo |
+| Evento sin ejemplares | No se confirmó el stock | Verifica recepción |
+| Sin plan B | Optimismo | Disparadores y alternativas |
+| «La campaña funcionó» sin datos | Correlación leída como causa | Distingue observado e inferido |
 
-El error que más iniciativas detiene es confundir margen con caja. El que más daño moral causa es la ambigüedad con los autores.
+El error más visible es anunciar lo que no existe todavía. El más dañino a la larga es publicar datos incoherentes: un libro con dos fechas o dos precios parece descuidado y puede confundir a sistemas y compradores.
 
 ## Autoevaluación
 
-**1. ¿Qué hace verificable una propuesta de valor?**
+**1. ¿Para qué sirve el cronograma inverso?**
 
 <details><summary>Respuesta</summary>
 
-Que nombre un público y una situación observables y una diferencia que pueda comprobarse.
+Para comprobar si la fecha es posible y ver qué hitos sostienen la venta.
 
 </details>
 
-**2. ¿Por qué incluir el trabajo propio?**
+**2. ¿Qué es la ruta crítica?**
 
 <details><summary>Respuesta</summary>
 
-Para saber cuánto subvencionas la actividad y si puede sostenerse o sustituirte alguien.
+La cadena de tareas dependientes y sin holgura cuyo retraso mueve el final.
 
 </details>
 
-**3. ¿Qué es el margen de contribución?**
+**3. ¿Por qué distinguir tres fechas?**
 
 <details><summary>Respuesta</summary>
 
-Lo que cada unidad vendida aporta a cubrir costes fijos tras restar los variables y retenciones.
+Porque anunciar, entregar a distribución y estar disponible ocurren en momentos distintos; confundirlos genera promesas rotas.
 
 </details>
 
-**4. ¿Cómo puede faltar dinero en un proyecto con beneficio?**
+**4. ¿Basta un ISBN para el impreso y el EPUB?**
 
 <details><summary>Respuesta</summary>
 
-Si se paga antes de cobrar y no hay reserva para cubrir el intervalo.
+Por lo general cada formato se identifica por separado; verifica la regla de tu agencia.
 
 </details>
 
-**5. ¿Qué escenario decide si empiezas?**
+**5. ¿Qué es un disparador en este plan?**
 
 <details><summary>Respuesta</summary>
 
-Sobre todo el prudente: hay que poder asumirlo.
+Un dato con fecha que activa la alternativa, por ejemplo, no tener el archivo aprobado en una semana dada.
 
 </details>
 
-**6. ¿Qué debe saber un autor si se le pide aportar dinero?**
+**6. ¿Qué hace veraz una sinopsis?**
 
 <details><summary>Respuesta</summary>
 
-Cuánto, qué recibe, qué riesgos asume, qué derechos cede y cómo se termina, por escrito.
+Que describa contenido y público sin afirmaciones que no se puedan sostener ni elogios inventados.
 
 </details>
 
-**7. ¿Qué supuesto se prueba primero?**
+**7. ¿Qué implica declarar accesibilidad?**
 
 <details><summary>Respuesta</summary>
 
-El que más cambia la decisión si resulta falso y sobre el que hay menos evidencia.
+Haber comprobado el archivo contra criterios concretos y registrarlo en sus metadatos.
+
+</details>
+
+**8. ¿Qué puedes concluir de un alza de ventas?**
+
+<details><summary>Respuesta</summary>
+
+Que ocurrió; atribuirla a una acción exige descartar otras causas, algo que a menudo no puedes.
 
 </details>
 
@@ -429,77 +434,82 @@ El que más cambia la decisión si resulta falso y sobre el que hay menos eviden
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Propuesta de valor | value proposition | Razón concreta por la que un público elige tu oferta. |
-| Catálogo | list, catalogue | Conjunto de obras que publicas y mantienes. |
-| Coste fijo | fixed cost | Coste que no depende de las unidades vendidas. |
-| Coste variable | variable cost | Coste que crece con cada unidad. |
-| Ingreso neto | net receipts | Lo que entra tras descuentos y comisiones. |
-| Punto de equilibrio | break-even point | Unidades necesarias para cubrir costes. |
-| Flujo de caja | cash flow | Entradas y salidas de dinero según sus fechas. |
-| Escenario | scenario | Conjunto coherente de supuestos para calcular. |
+| Cronograma inverso | backward scheduling | Planificación que parte de la fecha final. |
+| Hito | milestone | Punto verificable del proyecto. |
+| Dependencia | dependency | Relación que impide empezar una tarea sin otra. |
+| Ruta crítica | critical path | Cadena sin holgura que determina la fecha final. |
+| Preventa | pre-order | Venta anterior a la disponibilidad. |
+| Metadatos | metadata | Datos que describen e identifican el libro. |
+| ONIX | ONIX for Books | Estándar XML para intercambiar metadatos de libros. |
+| Disparador | trigger | Condición que activa un plan alternativo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un plan de negocio de una página con su hoja de escenarios.
+El artefacto son el cronograma, la ficha de metadatos y el plan de comunicación. El criterio: hitos y dependencias, ficha completa y mensajes por canal, con veracidad, fechas realistas y alternativa.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Público y propuesta comprobables.
-- Catálogo compatible con las horas disponibles.
-- Costes fijos, variables, trabajo propio e imprevistos.
-- Ingreso neto por canal con fecha o marca de supuesto.
-- Equilibrio, tres escenarios y calendario de caja.
-- Tabla de supuestos con el crítico señalado.
-- Riesgos con señal y respuesta, y condición de cierre.
+- Cronograma inverso con responsables y prueba de término.
+- Ruta crítica marcada.
+- Ficha completa y coherente.
+- Mensajes para al menos cuatro canales.
+- Riesgos con disparador y alternativa.
+- Preventa y evento condicionados a hitos.
+- Afirmaciones promocionales con respaldo.
+- Datos rotulados como ficticios.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Descripción de la idea con cifras sin origen |
-| Suficiente | Propuesta, costes, ingresos y riesgos con supuestos |
-| Sólido | Además, escenarios, caja, prueba del supuesto crítico y cierre previsto |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cronograma | Lista de fechas | Hitos y dependencias | Holgura y ruta crítica |
+| Ficha | Campos vacíos | Completa | Coherente y con fuente única |
+| Comunicación | Un mensaje | Por canal | Veraz y con seguimiento |
+| Riesgos | Ninguno | Listados | Disparadores y plan B probado |
 
 ## Límites
 
-No es asesoría financiera, fiscal ni legal. Las obligaciones, las ayudas, el precio del libro y las condiciones de los canales dependen del país y cambian. Las cifras del ejemplo son inventadas y no orientan sobre precios reales. Ningún plan garantiza ingresos; muchas iniciativas culturales combinan ventas con otras fuentes y algunas no llegan a sostenerse.
+El simulador no predice ventas ni reproduce condiciones de distribución reales. Los plazos, costos, reglas de tiendas y de agencias de ISBN varían y cambian: verifica vigencia. Las obligaciones de consumo, publicidad, accesibilidad y preventa dependen de la ley aplicable; no es asesoría legal.
 
-La inteligencia artificial puede ayudarte a ordenar la hoja o a listar riesgos, pero no conoce tus condiciones y puede inventar tarifas, plazos o ayudas. Verifica cada dato en su fuente y no le entregues información confidencial de autores.
+Sobre ética: no uses datos personales de lectores sin base para ello, no compres reseñas y no presiones a la comunidad. Sobre IA: si redacta sinopsis o mensajes, verifica cada hecho. Sobre accesibilidad: los materiales de prensa y el evento también deben ser accesibles.
 
-### Preguntas frecuentes
+### ¿Cuánto tiempo antes debo empezar?
 
-**¿Necesito registrarme antes de probar?** Depende de qué hagas y dónde. Cobrar puede activar obligaciones. Consulta antes de vender.
+Depende del libro y del canal. Calcula hacia atrás y añade holgura en lugar de copiar un plazo ajeno.
 
-**¿Qué hago si un autor quiere una tirada mayor que la que aconsejan las cuentas?** Muéstrale la tabla. Explica qué ejemplares sobrarían en el escenario prudente y quién los paga. Si aun así quiere más, el acuerdo debe decir quién asume ese coste adicional y de quién son los ejemplares, sin que quede a la memoria de nadie.
+### ¿Puedo reutilizar este plan para el siguiente libro?
 
-**¿Conviene financiar con preventa?** Reduce el riesgo y crea compromisos. Fija fecha, condiciones y devolución si no se alcanza la meta.
+Reutiliza la estructura: las tareas, las pruebas de término y la matriz de riesgos. No reutilices los plazos, los canales ni los mensajes sin revisarlos, porque cambian con el formato, el género, la época y el público. Empieza cada lanzamiento leyendo el balance del anterior: qué hito se atrasó, qué pregunta se repitió y qué ficha quedó mal. Esa lectura de diez minutos es la forma más barata de mejorar, y convierte cada lanzamiento en aprendizaje para el equipo y no solo para quien lo coordinó.
 
-**¿Puedo empezar mientras conservo otro trabajo?** Suele ser la forma de menor riesgo, siempre que tu contrato lo permita y que calcules las horas con honestidad. El plan debe suponer las horas que de verdad quedan, no las que quedarían en una semana ideal.
+Guarda además los archivos definitivos con su versión y fecha, para saber qué circuló si alguien pregunta meses después.
 
-**¿Y si el proyecto no busca ganar dinero?** El plan sigue siendo útil. Sustituye el beneficio por el tope de pérdida que puedes asumir y por lo que quieres lograr, como lectores alcanzados o ejemplares entregados a bibliotecas. Las cuentas de costes, caja y compromisos con terceros son exactamente las mismas, porque la imprenta y los colaboradores cobran igual aunque el propósito sea cultural.
+### ¿Qué hago si la autora no quiere exponerse?
 
-**¿Cuántas páginas debe tener el plan?** Una para decidir y los anexos que hagan falta para demostrar las cifras. Si no cabe en una página, es probable que aún no esté claro qué se ofrece.
+Se respeta. Acuerda qué acciones sí aceptará, como una entrevista escrita o una lectura grabada, y diseña el plan sin depender de su presencia. No publiques datos personales ni fotos sin consentimiento, y no insinúes que la ausencia es desinterés. Un libro puede presentarse con lectores, libreras u otras voces.
 
-**¿Cuándo sé que debo parar?** Cuando se cumpla la condición que escribiste, o cuando sostenerlo exija un dinero o una salud que no puedes poner.
+### ¿Y si no hay presupuesto para publicidad?
+
+El plan puede apoyarse en librerías, comunidad, bibliotecas y prensa local, con acciones pequeñas y responsables claros.
 
 ## Fuentes
 
-- Alexander Osterwalder e Yves Pigneur, Business Model Generation. Qué respalda: la descomposición de un modelo en público, propuesta, canales, ingresos y costes. (sugerida, no consultada en esta versión)
-- Thomas Woll, Publishing for Profit. Qué respalda: la estimación por título, la tirada y el flujo de caja en una editorial. (sugerida, no consultada en esta versión)
-- Jason Epstein, Book Business, 2001. Qué respalda: una reflexión sobre la economía del libro y sus cambios. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor y contratos. Qué respalda: la necesidad de acordar qué derechos se autorizan. (oficial, consultada el 2026-12-27)
+- EDItEUR, *ONIX for Books*, página de presentación. Qué respalda: la función del estándar y la versión recomendada (oficial, consultada el 2026-12-27). https://www.editeur.org/83/Overview/
+- W3C, *EPUB Accessibility 1.1*, Recomendación. Qué respalda: requisitos de conformidad y metadatos de accesibilidad (oficial, consultada el 2026-12-27). https://www.w3.org/TR/epub-a11y-11/
+- Unión Europea, Directiva (UE) 2019/882 sobre requisitos de accesibilidad de productos y servicios. Qué respalda: la inclusión de los libros electrónicos y la fecha de aplicación (oficial, consultada el 2026-12-27). https://eur-lex.europa.eu/eli/dir/2019/882/oj
+- Agencia Internacional del ISBN, orientaciones de asignación por formato. Qué respalda: la identificación de productos editoriales (sugerida, no consultada en esta versión).
+- EDItEUR, *Thema*, sistema de categorías temáticas. Qué respalda: la clasificación por temas en el comercio del libro (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica Innovación editorial y experimentación y se apoya en los bloques de la editorial como empresa y de autopublicación. El presupuesto y los escenarios volverán en Capstone: metadatos, ISBN modelado y costos.
+Integra Metadatos, identificadores y descubribilidad, Marketing del libro y comunidad y Construcción integral de un libro. Aprovecha la clase Simulador: crisis editorial para los riesgos graves y deja evidencia para el Portafolio profesional del editor.
 
-La siguiente, Liderazgo y gestión de equipos, se ocupa de las personas sin las que ningún plan se ejecuta: cómo coordinar, delegar, dar observaciones y cuidar.
+El siguiente paso es Auditoría de proyecto editorial. Allí revisarás este lanzamiento, u otro proyecto, con criterios explícitos, y convertirás lo que encontraste en hallazgos y acciones.
 
 ---
 
 <div align="center">
 
-**[← Clase 50.09](../../50/09/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.11 →](../../50/11/README.md)**
+**[← Clase 50.09](../../50/09/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.11 →](../../50/11/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

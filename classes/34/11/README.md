@@ -1,414 +1,390 @@
 <div align="center">
 
-# 📗 Clase 34.11 — Lectura social: reseñas y recomendaciones
+# 📗 Clase 34.11 — Documentación para novela histórica
 
-**Bloque 34 · Psicología del lector · clase 11 de 18**
+**Bloque 34 · Investigación y documentación · clase 11 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.10](../../34/10/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.12 →](../../34/12/README.md)**
+**[← Clase 34.10](../../34/10/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.12 →](../../34/12/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Decisión de compra: portada, título y sinopsis viste que las señales ajenas reducen la incertidumbre. En Gustos, identidad y comunidad lectora, que las opiniones circulan en grupos con normas propias. Ahora analizas la reseña y la recomendación como textos y como sistemas.
+Traes de este bloque las preguntas de investigación, la clasificación y evaluación de fuentes y los hábitos de notas. De la parte dedicada a la narrativa, la idea de que una escena avanza porque alguien quiere algo y algo se lo impide. Aquí las dos cosas se juntan: investigar para contar.
 
-El caso conductor es ficticio. Nicanor Vargas publicó un libro de cocina regional. En dos semanas aparecen veinte reseñas: varias de cinco estrellas casi idénticas, tres muy duras por un envío dañado, una larga y crítica sobre las cantidades, y algunas de una sola palabra. Su editora, Rosario, quiere saber qué aprender para la segunda edición y qué no puede concluir de ese conjunto.
+El caso conductor es el de Marina Soler, personaje inventado, que escribe una novela ambientada en un balneario de una sierra ficticia, Fuente Honda, en 1846. Su protagonista es una joven, Adela, que acompaña a su padre enfermo. Marina ha leído seis meses sobre el siglo XIX: política, guerras, moda, ferrocarriles. Tiene treinta páginas de notas y una primera escena en la que Adela «mira su reloj de bolsillo» y «pide un café» mientras un médico le explica «las bacterias». Algo le suena mal, y no sabe qué.
 
-Vas a producir `analisis-resenas.md`: el análisis de veinte reseñas de un libro con los tipos de argumento y los sesgos detectados. Usa reseñas públicas de un libro que te interese y no copies nombres de usuarios.
+Vas a producir `cuaderno-epoca.md`: un cuaderno con cronología, glosario de términos, escenarios y lista de licencias creativas declaradas.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Distinguir reseña, recomendación personal, valoración numérica y crítica profesional.
-2. Identificar tipos de argumento en un conjunto de reseñas.
-3. Describir sesgos de selección, de autoselección, de orden y de confirmación.
-4. Reconocer señales de reseñas falsas, pagadas o coordinadas sin afirmar lo que no se puede probar.
-5. Extraer información útil para una edición sin tratar el promedio como veredicto.
-6. Actuar con ética ante reseñas: pedir, agradecer, responder o callar.
+1. Formular preguntas de ambientación a partir de escenas y no de temas generales.
+2. Documentar época, lugar, oficios, objetos, lenguaje y mentalidades con fuentes apropiadas.
+3. Detectar anacronismos de objetos, palabras, ideas y comportamientos.
+4. Decidir qué inventar, qué respetar y qué alterar, y declararlo.
+5. Evitar que la erudición ahogue la escena.
+6. Tratar con respeto a personas reales y grupos representados.
+7. Organizar un cuaderno de época reutilizable.
 
 ## Por qué importa
 
-Muchas personas leen reseñas antes de comprar o pedir un libro. Las recomendaciones de amistades, clubes y redes pesan tanto o más. Para un autor o una editorial, son además una ventana a cómo se recibió el texto. Y son un terreno con incentivos para mentir: una reseña favorable puede valer ventas, una hostil puede servir para atacar.
+El lector de novela histórica perdona una trama improbable y perdona mal un detalle que le saca de la historia. Un reloj que todavía no se usaba así, un tratamiento imposible o una opinión que nadie habría podido formular rompen la confianza. Y también la rompe el extremo opuesto: páginas de datos que interrumpen la acción para demostrar que el autor estudió.
 
-El problema auténtico es doble: confiar demasiado o desconfiar de todo. Quien cree el promedio sin mirar se equivoca; quien descarta todas las críticas como «envidia» pierde información. Hace falta leer con método.
+Documentarse bien no es llenar la novela de datos. Es saber tanto que puedas elegir poco.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Recomendación personal | Confianza en quien conoce tus gustos | Suele pesar mucho |
-| Reseña pública | Opinión para desconocidos | Informa sobre expectativas |
-| Valoración numérica | Resumen de una sola cifra | Oculta las razones |
-| Autoselección | No todos opinan | El conjunto no representa a los lectores |
-| Falsedad e incentivos | Reseñas pagadas o inventadas | Distorsionan la decisión |
-| Análisis de argumentos | Clasificar razones | Convierte ruido en mejoras |
+| Preguntas de escena | Partir de lo que el personaje hace | Acota la búsqueda |
+| Anacronismo | Elemento fuera de su tiempo | Rompe la verosimilitud |
+| Licencia | Alteración deliberada y declarada | Honestidad con el lector |
+| Selección | Usar solo lo que la escena necesita | Evita la lección |
+| Cuaderno | Cronología, glosario, escenarios | Mantiene coherencia |
 
 ## La idea, paso a paso
 
-### Cuatro cosas distintas
+### Exactitud de fondo y libertad de trama
 
-Conviene separar lo que solemos llamar reseña.
+La novela histórica acepta inventar personas, diálogos, sentimientos y sucesos, y espera a la vez que el mundo en que ocurren sea creíble. Esa doble exigencia es su gracia y su riesgo. Puedes inventar a Adela y su padre; no puedes hacer que el balneario tenga luz eléctrica en 1846 sin que el lector informado se levante de la butaca.
 
-La **recomendación personal** se dirige a alguien concreto y se apoya en que quien la hace conoce a quien la recibe.
+Entre «exacto» e «inventado» hay un espacio enorme: lo **verosímil**, lo que pudo ocurrir dentro de lo que se sabe. Que Adela escriba a su tía una carta sobre su padre no consta en ningún sitio, y es compatible con lo que sabemos sobre correspondencia familiar. La novela vive ahí.
 
-La **reseña de lector** se publica para desconocidos, suele narrar la experiencia y juzgar, con mayor o menor argumento.
+### De la escena a las preguntas
 
-La **valoración numérica** son estrellas o puntos: rápida de dar y de leer, sin razones.
+Si empiezas documentando «el siglo XIX», no terminarás nunca. Empieza por una escena esbozada en media página: quién está, qué quiere, qué pasa. Luego marca cada cosa que no sabes para escribirla. Marina marca: ¿cómo se llegaba al balneario?, ¿qué se hacía por la mañana?, ¿quién atendía a los enfermos?, ¿qué se comía?, ¿cómo se hablaba a un médico?, ¿qué se creía que curaba el agua?
 
-La **crítica** es un texto con ambición de análisis, habitualmente firmado en medios o publicaciones especializadas, que sitúa la obra y argumenta. La clase Crítica y reseña, en otra parte del programa, desarrolla el oficio.
+![Secuencia de cinco pasos desde escribir la escena hasta decidir qué detalle permanece en la página](../../../assets/diagramas/clases/34-11-3.svg)
 
-Cada una sirve a decisiones distintas. Mezclarlas produce errores, como tomar un promedio de estrellas por una valoración literaria.
+El flujo muestra el camino de la escena a la página. Sostiene que la búsqueda nace de huecos concretos y que la poda es parte del método. Deja de valer al principio de un proyecto, cuando aún no tienes escenas: entonces una lectura amplia sirve para imaginarlas, con el riesgo de enamorarte de todo.
 
-### Por qué influye lo que otros dicen
+### Las capas de una época
 
-Cuando no puedes probar un libro antes, miras lo que hicieron otros. Se suele llamar a esto **prueba social**. No es irracional: muchas opiniones contienen información. El problema aparece cuando todos miran a todos y ninguno aporta experiencia propia.
+![Cinco capas anidadas desde los hechos fechables hasta la mentalidad, que la documentación debe cubrir para una escena](../../../assets/diagramas/clases/34-11-1.svg)
 
-Hay investigación sobre ello. Un estudio de Matthew Salganik, Peter Dodds y Duncan Watts, publicado en 2006, creó mercados musicales artificiales donde los participantes veían, o no, cuántas veces otros habían descargado cada canción. Cuando las descargas ajenas eran visibles, el éxito se volvía más desigual y menos predecible: canciones parecidas en calidad acababan en puestos muy distintos según el mundo en que cayeran. Se estudió con música y con un diseño particular; sugiere, sin probarlo para los libros, que la popularidad puede alimentarse de sí misma.
+La figura ordena lo que una escena puede necesitar, desde lo fácil de fechar hasta lo más escurridizo. Sostiene que las capas interiores, lenguaje y mentalidad, son las que más delatan al autor moderno. Deja de valer como lista de obligaciones: una escena de acción puede necesitar solo espacio y objetos; una de confesión, sobre todo mentalidad.
 
-![Secuencia desde que alguien lee hasta que otra persona decide, pasando por la publicación de la opinión, el filtro de la plataforma y la interpretación del lector](../../../assets/diagramas/clases/34-11-1.svg)
+### Hechos y fechas
 
-La figura recorre desde quien lee hasta quien decide. Sostiene que en cada paso hay un filtro: no todos los lectores opinan, la plataforma no muestra todo y quien lee reseñas elige a cuáles creer. Deja de valer en la recomendación cara a cara, donde no hay plataforma y sí relación.
+Construye una **cronología** de lo que rodea la trama: sucesos políticos que los personajes habrían oído, fiestas, cambios locales, el calendario de la estación. Anota para cada entrada la fuente y distingue la fecha del hecho de la fecha en que la noticia habría llegado a ese pueblo. Lo que hoy sabemos el mismo día, entonces podía tardar semanas, y esa demora es un recurso narrativo.
 
-### Autoselección: quién escribe
+Cuidado con las grandes fechas: no todos las vivieron como la historia las recuerda. Un campesino puede no saber que hay un cambio de gobierno y sí que ha subido el precio de la sal.
 
-De quienes leen un libro, pocos opinan. Suelen hacerlo más quienes quedaron entusiasmados o muy descontentos, y quienes tienen costumbre de escribir. Por eso la distribución de valoraciones en muchas tiendas tiende a concentrarse en los extremos, algo que la investigación sobre reseñas en línea ha descrito en varios productos.
+### Espacio y vida cotidiana
 
-Además, quien compró un libro ya esperaba que le gustara: es un sesgo de selección anterior a la reseña. Las reseñas tempranas pueden venir de seguidores del autor, de quienes recibieron ejemplares anticipados o de amistades. Nada de esto es fraude, pero cambia lo que significan.
+Averigua cómo era el lugar: distancias y tiempo de viaje, luz disponible de noche, ruido, olores, frío y calor. Usa planos, descripciones de viajeros, grabados, inventarios de bienes, visitas al lugar si existe. Un inventario de una casa dice más sobre cómo vivía alguien que una descripción genérica.
 
-![Capas que muestran sesgos de selección, de quién escribe, de la plataforma y de la lectura de las reseñas](../../../assets/diagramas/clases/34-11-3.svg)
+Los **objetos** se datan. Antes de poner un utensilio en la mano de un personaje, pregunta si existía, si estaba al alcance de alguien como él y cómo se usaba. Que algo existiera no significa que fuera común: un reloj de bolsillo podía ser privilegio de pocos.
 
-Las capas ordenan los sesgos. Sostiene que el promedio que ves ha pasado por varios cedazos antes de llegarte. Deja de valer si de ahí concluyes que las reseñas no dicen nada: dicen mucho sobre lo que ciertas personas notaron, aunque no midan cuánto gustó al conjunto.
+### Oficios
 
-### El promedio engaña
+Un personaje con oficio sabe cosas y hace gestos que el autor no imagina. Para el médico del balneario, busca qué estudiaba, qué remedios prescribía, qué instrumentos llevaba y qué relación tenía con los dueños del establecimiento. Los manuales y reglamentos de la época son útiles, pero describen la norma: lo que se hacía puede haber sido distinto. Las quejas, los pleitos y las cartas enseñan esa diferencia.
 
-Un libro con promedio de cuatro puede tener casi todas sus valoraciones en cuatro o la mitad en cinco y la mitad en tres. Para un lector, esas dos situaciones son distintas: la segunda indica un libro que divide. Mira la distribución y el número de opiniones. Diez valoraciones no permiten distinguir calidad de azar.
+### Comida, cuerpo y enfermedad
 
-Las plataformas además calculan los promedios y ordenan las reseñas según sus propias reglas, que pueden ponderar compras verificadas, antigüedad o utilidad percibida, y que cambian. No las supongas: verifica su documentación vigente.
+Las ideas sobre el cuerpo cambian. En 1846, antes de la difusión de la teoría microbiana tal como la conocemos, un médico no habría explicado una enfermedad hablando de bacterias como causa. Habría usado categorías de su tiempo: miasmas, humores, temperamentos, según su formación. Antes de poner una explicación en su boca, busca en manuales médicos de la época cómo se expresaba y qué se discutía. Y no hagas que los antiguos parezcan tontos: razonaban con lo que tenían.
 
-### Leer argumentos, no cifras
+### El lenguaje
 
-Para sacar provecho, clasifica cada reseña por el tipo de razón que da.
+No se escribe una novela en el castellano del siglo XIX tal cual, porque sería difícil de leer. Se elige una lengua actual con sabor: evitar palabras modernas delatadoras, cuidar tratamientos (usted, vuestra merced, señorita, según la época y la región) y usar giros documentados con mesura. Los periódicos, cartas, comedias y novelas de la época son buenas fuentes. Un **glosario** propio con las palabras que vas a usar, su sentido y dónde las viste te mantiene coherente.
 
-**Sobre el contenido:** historia, ideas, datos, personajes, exactitud. **Sobre la forma:** estilo, ritmo, estructura, errores. **Sobre la expectativa:** «creí que era otra cosa». **Sobre el objeto y el servicio:** papel, tamaño, encuadernación, envío, precio. **Sobre el autor o sobre algo ajeno al libro:** política, conducta, rumores. **Sin argumento:** «genial», «mal».
+Las palabras anacrónicas más peligrosas son las que no parecen modernas: «estrés», «trauma», «autoestima», «rutina» en su sentido psicológico. Si un personaje piensa con ellas, piensa como nosotros.
 
-Cada tipo tiene un destinatario. Un envío dañado es asunto de logística y no de edición. «Creí que era otra cosa» apunta al paratexto. «Las cantidades no cuadran» pide revisar pruebas y recetas.
+### Mentalidades
 
-**Ejemplo.** Una reseña dice: «No me gustó, demasiado largo». Otra: «Las introducciones a cada receta ocupan más que la receta y tengo que pasar tres páginas para llegar a los ingredientes». La segunda permite decidir: reducir introducciones o mover ingredientes arriba. La primera solo avisa.
+La mentalidad es lo que a una persona le parece natural sin pensarlo: quién obedece a quién, qué es vergonzoso, qué se espera de una hija, qué se cree de Dios o de la salud. Un personaje puede rebelarse, y la rebelión es más potente si se ve contra qué. No conviertas a tu protagonista en una persona de hoy disfrazada; dale dudas, límites y argumentos de su tiempo. No todos pensaban igual: busca las voces que discrepaban entonces.
 
-### Reseñas falsas e incentivadas
+### Qué inventar y qué respetar
 
-Existen reseñas escritas por quien no leyó, pagadas, redactadas por herramientas automáticas, publicadas en masa o usadas para atacar. En Estados Unidos, la Comisión Federal de Comercio anunció en agosto de 2024 una norma que prohíbe, entre otras cosas, las reseñas y testimonios falsos, incluidos los generados por inteligencia artificial, comprar reseñas con un sentido determinado y ciertas formas de suprimir las negativas. En otros países existen normas de protección al consumidor con alcance distinto. Lo aplicable depende de la jurisdicción y esto no es asesoría legal.
+Haz tres columnas: documentado, inventado, alterado. Lo **documentado** lo tomas de fuentes. Lo **inventado** no contradice lo que sabes. Lo **alterado** contradice lo sabido a propósito: adelantar una fecha, unir dos personas, trasladar una fiesta. La regla de buena práctica es declarar las alteraciones en una nota final.
 
-Las plataformas tienen además políticas propias sobre quién puede reseñar y qué incentivos se permiten; cambian, así que verifica las vigentes.
+![Comparación entre un dato documentado, una invención verosímil y una alteración deliberada de lo sabido](../../../assets/diagramas/clases/34-11-2.svg)
 
-**Señales de sospecha.** Textos casi idénticos, muchas reseñas en pocas horas, perfiles que solo elogian a un mismo autor, lenguaje promocional, detalles ausentes o erróneos sobre el libro. Ninguna prueba fraude: un grupo puede coincidir por haber asistido a la misma presentación.
+La figura compara las tres categorías. Sostiene que la invención no requiere disculpa y la alteración sí una nota. Deja de valer cuando los límites son borrosos: la personalidad de un personaje real que apenas dejó huella es invención, pero puede ofender a sus descendientes.
 
-![Cuatro cuadrantes que cruzan reseñas argumentadas o genéricas con reseñas declaradas o con origen no transparente](../../../assets/diagramas/clases/34-11-2.svg)
+### Personas reales
 
-La matriz cruza argumento y transparencia. Sostiene que una reseña convincente puede ser la menos fiable si oculta su interés. Deja de valer si se usa para acusar: desde fuera no sabes quién pagó; puedes decir que el origen no es visible.
+Poner a una persona real en una novela exige cuidado. Sus actos documentados se respetan; lo inventado, sobre todo si es infamante, debe tener sentido y considerar a sus herederos. Las leyes sobre honor, intimidad y memoria de las personas dependen de cada país; no es asesoría legal. Ante la duda, cambia el nombre o consulta.
 
-**Regla de redacción.** En tu informe escribe «presentan patrones coincidentes», no «son falsas», salvo que haya prueba. Acusar sin pruebas puede dañar a personas reales.
+### Grupos y violencia
 
-### Reseñas coordinadas y ataques
+Cuando la historia incluye esclavitud, persecución, guerra o enfermedad, documenta con más rigor, lee voces del grupo afectado y evita usar el sufrimiento como decorado. Usa el vocabulario con conciencia: puede que un término fuera corriente entonces y hoy hiera; decide cuándo aparece en boca de un personaje y por qué.
 
-A veces un grupo llena una ficha de valoraciones bajas para castigar a un autor, por algo que hizo o dijo, o por un libro que aún no salió. Otras veces una comunidad entusiasta lo llena de máximas. En ambos casos el promedio deja de hablar del texto. Muchas plataformas tienen mecanismos para denunciar estos comportamientos.
+### El exceso de erudición
 
-### Recomendaciones de quienes tienen seguidores
+El riesgo de quien investiga bien es querer enseñarlo todo. La prueba es simple: quita el dato. Si la escena sigue igual y no se pierde sensación de época, sobra. Si el personaje no lo notaría, probablemente tampoco el narrador. Un detalle que actúa (Adela no puede leer de noche porque la vela cuesta) vale más que tres que solo decoran.
 
-Las personas que recomiendan libros en redes pueden recibir ejemplares, pagos o comisiones por enlaces. Su opinión puede ser sincera y al mismo tiempo interesada. La transparencia permite al lector valorar. Si trabajas con ellas, pide que declaren el vínculo, según las normas aplicables, y no exijas opinión favorable.
+Guarda lo descartado en el cuaderno. No es tiempo perdido: sostiene la coherencia de lo que escribes y puede alimentar una nota final.
 
-### Clubes, bibliotecas y escuelas
+### Fuentes literarias y sus límites
 
-En el boca a boca presencial hay menos anonimato y más contexto: se sabe quién recomienda y por qué. El club permite ver desacuerdos razonados. Bibliotecas y docentes recomiendan con criterios que conviene conocer. Estas vías no dejan estrellas y por eso se olvidan en los informes.
+Las novelas y el teatro de la época son preciosos para el habla y las costumbres que se querían mostrar, y engañosos para saber cómo vivía la mayoría. Las novelas históricas actuales y las películas sirven para aprender técnica, nunca como fuente: copian los errores de unas a otras.
 
-### Cómo aprovechar las reseñas sin obsesionarse
+### La nota del autor
 
-Para la segunda edición o el próximo libro, agrupa las observaciones repetidas y verificables. Un error señalado por varias personas se comprueba contra el texto. Una preferencia de gusto, como «quería más fotos», se anota y se valora con el público previsto, sin obedecerla automáticamente.
+Una nota final breve separa lo documentado de lo inventado y alterado, menciona las obras principales y agradece a quienes ayudaron. No es obligatoria y aporta mucho: el lector curioso sabe dónde empezar y tú muestras que no mientes sobre tu método.
 
-Para quien escribe, leer reseñas puede afectar. Es legítimo no leerlas y pedir a otra persona un resumen de lo útil.
+### Los sentidos como lista de búsqueda
 
-### Responder o no
+Una manera práctica de encontrar huecos es recorrer los sentidos en cada escena. ¿Qué se oye en el balneario al amanecer: campanas, agua, caballos, voces en qué lengua o habla? ¿Qué se huele: azufre, leña, sudor, comida? ¿Qué se toca: lana que pica, piedra fría, papel grueso? ¿Qué se ve cuando no hay luz eléctrica y la noche es de verdad oscura? Cada pregunta es pequeña y concreta, y se contesta con descripciones de viajeros, reglamentos, inventarios y visitas al lugar.
 
-Responder a una reseña suele salir mal si es para discutir. Agradecer una corrección de dato puede salir bien, según el espacio y sus normas. No respondas en caliente, no identifiques a la persona, no organices a tus seguidores contra ella. Si hay amenazas, difamación o datos personales expuestos, usa las herramientas de la plataforma y el asesoramiento que corresponda.
+No se trata de poner las cinco sensaciones en cada página. Se trata de saber cuáles estarían ahí para escoger la que el personaje notaría. Un enfermo que no duerme oye cosas que un huésped sano ignora. El detalle sensorial correcto es el que corresponde a quien mira, no el que demuestra que el autor sabía que existía.
 
-Pedir reseñas es legítimo si se hace sin condicionar el sentido y sin ofrecer pago a cambio de opiniones favorables, respetando las políticas vigentes. «Si lo leíste, nos gustaría saber qué te pareció» es distinto de «danos cinco estrellas y recibe un regalo».
+### Dinero, medidas y distancias
 
-### Muestrear reseñas sin engañarte
+Las cantidades dan verosimilitud y son fáciles de equivocar. Averigua qué monedas circulaban, cuánto costaban cosas que tu personaje compraría y cuánto ganaba alguien de su posición. Comparar precios entre épocas es complicado: no conviertas directamente a tu moneda de hoy como si bastara con multiplicar. Es más útil comparar dentro de la época: cuántos días de jornal costaba un par de zapatos.
 
-Cómo eliges las veinte determina lo que verás. Las que la plataforma muestra primero suelen ser las que otros marcaron como útiles, a menudo largas y antiguas. Las más recientes reflejan el último momento, quizá tras una campaña o un cambio de edición. Las de una estrella exageran los problemas; las de cinco, las virtudes.
+Las medidas también cambian por región y periodo. Una distancia «de media legua» puede no significar lo mismo en dos lugares. Si tu trama depende de un tiempo de viaje, calcula con los medios disponibles, el estado de los caminos y la estación. Un viaje de invierno por la sierra no es el de verano. Es una de las preguntas más útiles para evitar que un personaje aparezca donde no habría podido llegar a tiempo.
 
-Ninguna opción es neutra. La salida es declarar la regla y, si puedes, combinar: por ejemplo, las diez más recientes y cinco de cada extremo de la escala, explicando que así buscas variedad de argumentos y no proporciones. Con una muestra diseñada para variar no puedes decir «la mitad se queja», pero sí «entre las quejas aparecen estos motivos».
+### Comunicación y noticias
 
-Si vas a contar proporciones, necesitas todas las reseñas de un periodo o una muestra al azar, y aun así describirás a quienes escriben y no a quienes leen.
+Antes de que dos personajes se enteren de algo, decide cómo. Carta, mensajero, periódico, rumor de la posada, bando leído en la plaza. Cada vía tiene su tiempo y sus deformaciones, y ambas son herramientas narrativas: una noticia que tarda diez días puede sostener medio capítulo de incertidumbre. Que Adela sepa hoy lo que ocurrió ayer en la capital es, en 1846, una afirmación que hay que justificar.
 
-### Cuando la reseña habla de ti y no del libro
+### Fuentes para cada capa
 
-Algunas opiniones atacan al autor, a la editorial o a un grupo, sin referirse al texto. Otras juzgan una edición anterior o confunden el libro con otro. Márcalas en una categoría aparte para que no contaminen las decisiones sobre la obra. Si vulneran las reglas del sitio, se pueden denunciar; si solo son injustas, lo habitual es dejarlas.
+Para hechos y fechas sirven las cronologías académicas, la prensa y los boletines oficiales. Para el espacio, planos, grabados, guías de viajeros y catastros. Para la vida material, inventarios de bienes, anuncios, recetarios y piezas de museo. Para el lenguaje, cartas, diarios, teatro y prensa. Para la mentalidad, sermones, tratados de conducta, pleitos y memorias. Ninguna capa se sostiene con una sola clase de fuente: un tratado de conducta dice cómo debían comportarse las hijas, y una carta privada muestra cómo se comportaban.
 
-Hay también reseñas valiosas y dolorosas: alguien que explica que un pasaje reproduce un estereotipo sobre su comunidad. No las descartes por el tono. Comprueba el pasaje, consulta a personas que puedan juzgarlo y decide. Esa es información que ningún promedio contiene.
+Los archivos y las hemerotecas que aprendiste a usar en clases anteriores son aquí especialmente fecundos. Un anuncio del periódico de 1846 enseña precios, tratamientos y la forma de vender un balneario, y cuesta menos de conseguir de lo que parece.
 
-### El incentivo de los ejemplares anticipados
+### Los expertos y los lugares
 
-Enviar ejemplares antes de la publicación a lectores y reseñadores es una práctica extendida. Ayuda a que haya opiniones desde el principio y a detectar problemas. Tiene dos condiciones para ser honesta: no pedir una valoración favorable y que quien escriba declare que recibió el ejemplar, según las normas y políticas aplicables.
+Una hora con una persona que conozca el oficio, la región o la época ahorra semanas. Prepara preguntas concretas: «¿cómo se sujetaba este instrumento?», «¿es plausible que una mujer soltera se sentara sola en el comedor del balneario?». Pregunta por qué, no solo sí o no, porque la explicación te permite generalizar. Agradece y pregunta si quiere figurar en los agradecimientos.
 
-Cuida también a quién envías. Si eliges solo a quienes siempre elogian, obtendrás un coro y no una información. Incluir lectores del público previsto que no conocen al autor da señales más útiles, aunque sean menos amables.
+Visita el lugar si puedes, sabiendo que ha cambiado. Camina las distancias, mira la orientación de la luz, anota lo que el terreno impone. Después, contrasta lo que viste con planos antiguos: la calle recta de hoy puede no haber existido.
 
-### Libros que generan poca conversación
+### La coherencia interna
 
-Muchísimos libros reciben muy pocas reseñas o ninguna. No significa que no se lean. Libros de consulta, escolares, técnicos o regalados pueden usarse mucho y comentarse poco. No conviertas el silencio en fracaso ni intentes llenarlo con opiniones fabricadas. Busca otras señales: préstamos, adopciones, preguntas que llegan, reimpresiones.
+Además de fidelidad al pasado, la novela necesita coherencia consigo misma. Si Adela tiene dieciocho años en el primer capítulo y ha nacido en cierto año, comprueba que las edades de los demás cuadran. Si la temporada de baños empieza en junio, que no haya nieve en la escena de julio sin explicación. Una tabla de personajes con edad, año de nacimiento, parentesco y lugar evita muchos errores que ninguna fuente histórica detecta.
 
-### Preguntas frecuentes
+El cuaderno de época crece con la escritura. Añade una entrada cada vez que inventes algo que deba mantenerse: el nombre de una posada, el precio que dijiste, el apodo del médico.
 
-**¿Vale la pena responder a quien señaló un error?** Si la plataforma lo permite, un agradecimiento breve con la corrección es razonable. No prometas lo que no harás.
+### Decidir cuánta exactitud exige el género
 
-**¿Puede la editorial reseñar sus propios libros?** Publicar opiniones como si fueran de un lector ajeno engaña. La editorial puede describir y recomendar su catálogo declarando quién es.
+No todas las novelas históricas piden lo mismo. Una aventura de ritmo alto puede permitirse más licencia en el detalle menor y necesita que no rompa la sensación de época. Una novela que reconstruye un hecho documentado y conocido pide mayor rigor, porque el lector puede comparar. Las ucronías y las fantasías históricas cambian deliberadamente el curso de los hechos y basta con que el punto de cambio sea claro.
 
-**¿Las reseñas negativas hunden un libro?** Depende del libro, del volumen y del contenido. Una crítica concreta puede incluso ayudar a que quien busca justo eso lo compre. No hay regla general que puedas afirmar sin datos.
+Lo que todas comparten es el pacto: el lector acepta lo que el libro promete. Si la solapa y la nota presentan la obra como reconstrucción rigurosa, los errores pesan más. Ajusta la promesa a lo que puedes cumplir.
 
-### Cómo se escribe una reseña que sirve
+### Cómo documentar sin paralizarte
 
-Entender qué hace útil una reseña ayuda tanto a leerlas como a enseñar a escribirlas en un club o un aula. Una reseña útil responde, sin seguir necesariamente ese orden, a cinco preguntas: qué es el libro, para quién parece escrito, qué funcionó, qué no, y desde dónde habla quien opina.
+Trabaja en ciclos cortos: escribe una escena, anota huecos, investiga solo los que bloquean, vuelve a escribir. Los huecos no urgentes se marcan en el texto con un corchete, por ejemplo [comida], y se resuelven después en una tanda. Así la historia avanza y la investigación se concentra en lo que de verdad hace falta.
 
-La última se suele olvidar y cambia el valor de todo lo demás. «No conozco el género y me perdí con los nombres» y «leo mucha fantasía y el sistema de magia me pareció incoherente» son dos observaciones distintas. La primera habla de la entrada al libro; la segunda, de su coherencia interna.
+Pon un plazo a cada tanda de búsqueda. Si en una hora no hay respuesta, decide: inventar de forma verosímil, cambiar la escena o dejarlo pendiente con una nota. La perfección en la documentación es un modo elegante de no escribir.
 
-Los ejemplos ayudan más que los adjetivos. «La prosa es lenta» no permite comprobar nada; «el primer diálogo llega en la página cuarenta» sí. Y una reseña no necesita revelar el desenlace para argumentar. Cuando lo haga, debe avisarlo.
+### Anacronismos de estructura
 
-**Ejemplo de texto ficticio, antes.** «Libro increíble, me encantó, muy recomendable».
+Hay anacronismos menos visibles que un objeto: la manera de organizar el tiempo, de hablar de sentimientos o de tomar decisiones. Una escena en la que Adela «necesita espacio» o quiere «realizarse» tiene la forma de nuestras conversaciones. También la de resolver conflictos hablándolo todo en una sola escena, cuando las convenciones de su época aconsejaban callar, escribir o pedir mediación. Revisa las escenas clave con esta pregunta: ¿cómo lo habrían resuelto entonces las personas que yo conozco por sus cartas?
 
-**Después.** «Recetas caseras de un valle que no conocía. Funcionan las de panes; en la de la masa dulce las cantidades no me cuadraron. Me habría gustado el índice por ingredientes. Cocino en casa desde hace poco y las explicaciones me bastaron».
+### Cómo registrar una decisión de ambientación
 
-No es más elogiosa, pero informa. Quien la lee sabe qué esperar y quien edita sabe qué revisar.
+Cada decisión que tomes merece una línea en el cuaderno: qué escena, qué detalle, qué fuente lo apoya o por qué lo inventaste, y qué alternativa descartaste. Por ejemplo: «escena del desayuno; chocolate en lugar de café; visto en una relación de gastos de un viajero; el café queda para los hombres en la sala». Cuando un corrector pregunte, la respuesta está ahí, y cuando vuelvas al capítulo no reharás la investigación.
 
-### Lo que una estrella significa para cada quien
+Las decisiones sin fuente no son un fallo. Lo que sí lo es, es no recordar que lo eran. Meses después, una invención repetida tres veces parece un dato y acaba en la nota del autor como documentada.
 
-La escala de estrellas no tiene un significado compartido. Hay quien reserva el cinco para obras excepcionales y quien lo da a todo libro que terminó con gusto. Hay quien puntúa el libro, quien puntúa su expectativa y quien puntúa la compra. Algunos sistemas piden valorar aspectos por separado, lo que aclara un poco.
+### Personajes secundarios y figurantes
 
-Por eso comparar promedios entre géneros o entre comunidades engaña: cada grupo usa la escala a su manera. Compara, si acaso, libros del mismo tipo con muchas valoraciones, y aun así trata la diferencia de décimas como ruido mientras no tengas motivos para otra cosa.
+Los personajes menores llevan más época que los protagonistas, porque se definen casi solo por su oficio, su ropa y su forma de hablar. Una sirvienta, un arriero, la mujer que atiende los baños dan textura y son donde más fácil es caer en el estereotipo. Busca para ellos al menos un documento concreto: un contrato, un anuncio, una queja, un padrón. Aunque no salga en el texto, les dará una vida distinta y evitará que solo existan para servir a la protagonista.
 
-### Recomendaciones automáticas y listas
+Pregúntate también qué quiere cada figurante. Un arriero que desea cobrar antes de que anochezca es más de su tiempo que uno que solo saluda con frases antiguas.
 
-Las tiendas y plataformas muestran «quienes compraron esto también compraron». Son cálculos sobre conductas, no juicios. Pueden acertar con lo parecido y repetir lo popular. Sus criterios no suelen ser del todo públicos y cambian. No prometas a un autor que una acción concreta «activará el algoritmo» si no puedes demostrarlo.
+### Lo que la época no dejó escrito
 
-Las listas de más vendidos también dependen de cómo se calculan: qué ventas cuentan, en qué canales y en qué periodo. Antes de citar que un libro fue un éxito, di en qué lista, cuándo y según qué criterio.
+Muchas experiencias, en especial de mujeres, niños y trabajadores, quedaron poco documentadas. La novela puede imaginarlas, y es uno de sus servicios más valiosos. La condición es no convertir el hueco en certeza: la nota del autor puede decir que no hay testimonios directos y que la escena se construyó a partir de normas, inventarios y relatos de otros grupos, con sus límites. Así el lector sabe qué es imaginación y por qué.
 
-### El peso de quien te conoce
+### Cuando tus fuentes se contradicen sobre una costumbre
 
-En muchas encuestas de hábitos, las personas declaran que la recomendación de conocidos es una de las vías principales para elegir libros. Es un autoinforme y depende de la encuesta, así que no des cifras sin fuente. Lo razonable es pensar que la confianza personal pesa porque el consejo viene ajustado: quien recomienda sabe que a ti los finales abiertos te irritan y avisa.
+Un tratado dice que las señoritas no salían solas y una carta narra un paseo sin compañía. La novela puede usar la tensión: la norma existe y alguien la rompe, con consecuencias. No hace falta decidir cuál «era verdad» en general. Basta con que tu escena tenga coherencia con un entorno concreto y que el lector perciba qué se arriesga.
 
-Para una editorial, la consecuencia es indirecta: no puede fabricar esas conversaciones, pero puede facilitar que ocurran. Un libro cuya propuesta se explica en una frase es más fácil de recomendar que uno que requiere un párrafo de advertencias.
+### Errores que viajan de libro en libro
 
-### Ética de la escucha
+Hay creencias sobre el pasado que todos repiten porque las leyeron en una novela o las vieron en una película: cómo se comía, cómo se iluminaba una sala, qué se sabía de higiene. Antes de usar una imagen «típica», pregúntate dónde la viste. Si solo recuerdas obras de ficción, trátala como hipótesis y busca un documento. Cuando descubras que era falsa, apúntala en una lista propia de «no usar»: te ahorrará reincidir.
 
-Las reseñas están publicadas, pero detrás hay personas. Al analizarlas, resume en lugar de copiar, no reconstruyas quién es cada autor, no cruces perfiles para saber más de alguien y borra tus capturas cuando el análisis termine. Si vas a publicar un informe fuera del equipo, pide permiso para cualquier cita literal que pueda rastrearse.
+### Cuando la investigación cambia la historia
 
-Recuerda además que quien opina no aceptó participar en tu estudio. Eso no impide leer lo público, pero sí limita qué haces con ello.
+A menudo un documento desmonta una escena planeada: no había ferrocarril en la comarca, el balneario cerraba en esa fecha o la protagonista no habría podido heredar de esa forma. Antes de forzar el dato, mira si el obstáculo mejora la novela. Una heredera sin derecho a disponer de su herencia tiene un conflicto más fuerte que el que habías imaginado.
 
-### Un sistema de categorías que se puede repetir
+Si decides alterar el dato, hazlo con los ojos abiertos y anota el motivo. Si decides respetarlo, ajusta la trama. Lo que conviene evitar es la tercera opción, la de no mirar, porque entonces la alteración es un error y no una licencia. Una prueba sencilla: ¿podrías explicar en la nota del autor por qué lo cambiaste, sin que suene a excusa?
 
-Para que el análisis de dos personas coincida, las categorías necesitan definiciones y ejemplos. Antes de clasificar las veinte, escribe para cada una una frase que diga qué entra y qué no.
+### Un plan de documentación en tres pasadas
 
-**Contenido:** juicios sobre lo que el libro dice o cuenta, incluida su exactitud. No entra cómo está escrito. **Forma:** juicios sobre claridad, ritmo, orden o errores de escritura. No entra el papel. **Expectativa:** cualquier mención a lo que esperaban y no encontraron, o encontraron de más. **Objeto y servicio:** lo físico y la entrega. **Ajeno:** lo que no trata del libro. **Sin razón:** juicio sin motivo.
+Primera pasada, antes de escribir: cronología, mapa del lugar y los oficios de los protagonistas. Segunda, mientras escribes: huecos puntuales, resueltos en tandas. Tercera, con el borrador completo: revisión de anacronismos de objetos, palabras e ideas, a ser posible con ojos ajenos. Cada pasada tiene un objetivo distinto y mezclarlas hace que la primera no acabe nunca y la última no llegue a hacerse.
 
-Clasifica cinco, compara con otra persona y discute las discrepancias. Casi siempre revelan una definición vaga. Corrige las definiciones y vuelve a empezar desde la primera reseña, para que todas se midan igual. Este pequeño acuerdo entre dos lectores no convierte el análisis en una investigación formal, pero sí en algo que otra persona puede revisar.
+### Religión, calendario y ritmo del día
 
-Añade una columna de verificabilidad con tres valores: se puede comprobar contra el libro, se puede comprobar fuera del libro, o es una apreciación. «Falta un índice» se comprueba; «el envío tardó» se comprueba fuera; «me aburrió» se anota como experiencia de una persona.
+El tiempo se vivía con otros marcadores. Las campanas, las fiestas religiosas, la luz y las faenas del campo ordenaban la jornada más que el reloj para mucha gente. Averigua qué días eran festivos en el lugar, cuándo se comía, cuándo se cerraban las puertas y qué se hacía los domingos. Si una escena ocurre en Cuaresma, la comida y el trato cambian. Un personaje puede no saber la hora exacta y saber perfectamente que ya ha tocado la oración de la tarde.
 
-### Qué hacer con lo que se repite
+La religión no es un telón de fondo. Para muchas personas de la época era el marco con el que se entendían la enfermedad, la muerte y la obediencia. Escribir personajes que creen de verdad, y otros que dudan con el lenguaje de entonces, da hondura que una mención de pasada a la misa no consigue. Evita tanto la caricatura del fanático como la del ilustrado que habla como hoy.
 
-La repetición es una señal, no una prueba. Si cinco personas dicen que el comienzo es lento, puede serlo, o pueden haber leído unas a otras. Mira las fechas y si usan las mismas palabras. Una coincidencia expresada con palabras distintas y detalles propios pesa más que una frase copiada.
+### Lo material y el desgaste
 
-Después compara con otras fuentes: lectores de prueba, devoluciones, preguntas que llegan. Cuando tres vías independientes apuntan al mismo pasaje, tienes motivos serios para revisarlo. Cuando solo una lo señala, anótalo y observa.
+Las cosas de época no son nuevas. Un vestido se arregla, una silla se hereda, un libro se presta y se deshoja. Mostrar el desgaste dice más sobre la economía de una familia que cualquier cifra. Busca en inventarios cómo se describían los objetos usados, y en anuncios de segunda mano cuánto se pedía por ellos. Tu protagonista puede remendar un guante mientras habla, y ahí hay un dato de época que no suena a lección.
 
-No todo lo repetido debe cambiarse. Si lo que molesta a muchos es la decisión que hace distinto al libro, el autor puede mantenerla sabiendo su coste. Entonces la acción está en anunciarla mejor, para que llegue a quienes la apreciarán.
+### Documentar para corregir
 
-### Las reseñas de libros de consulta y de enseñanza
+Cuando recibas correcciones de lectores o editoras sobre un detalle, no respondas de memoria. Vuelve a la fuente, comprueba y decide. Si tenías razón, anota dónde está la prueba para la próxima vez. Si no la tenías, corrige y añade el detalle a tu lista de errores frecuentes. Una novela histórica se beneficia mucho de un ciclo de lectura especializada antes de la edición final, igual que se beneficia de una corrección de estilo.
 
-En manuales, guías y libros escolares, las opiniones útiles hablan de tareas: si se encontró la respuesta, si el paso funcionó, si el ejercicio tenía solución. Invita a ese tipo de comentario con una pregunta concreta al final del libro, como qué buscaron y no hallaron. Recibirás menos elogios y más material para la siguiente edición.
+### Ordenar el cuaderno para usarlo
 
-Cuando una opinión señale un error que pueda causar daño, como una dosis, una medida estructural o un procedimiento de seguridad, no esperes a juntar veinte: verifícalo de inmediato y, si es cierto, corrige, avisa y documenta.
+Un cuaderno de época solo sirve si puedes encontrar las cosas mientras escribes. Organízalo en cuatro partes visibles, que son las que pide la evidencia de esta clase: cronología, glosario, escenarios y licencias. Añade una quinta de pendientes. En cada entrada, el dato, la fuente con su localizador y la etiqueta de documentado, inventado o alterado. Usa los mismos códigos de fuente que en tus notas, para que un detalle de la novela pueda llevarte en segundos a la ficha original.
 
-### Cómo leer reseñas cuando eres tú quien elige
+Revisa el cuaderno al terminar cada capítulo. Es el momento de pasar lo que inventaste de tu cabeza al papel, antes de que se te olvide que lo inventaste. Cuando el manuscrito pase a una editora, podrás entregar el cuaderno como respaldo de cualquier duda.
 
-Todo lo anterior sirve también a quien busca un libro. Antes de decidir, mira cuántas opiniones hay y cómo se reparten. Lee algunas de la parte media de la escala, porque suelen explicar ventajas e inconvenientes a la vez. Busca a alguien que diga desde dónde habla y se parezca a ti en lo que importa: nivel en el tema, gusto por la extensión, tolerancia a ciertos asuntos.
+### Poner a prueba la escena con un lector
 
-Desconfía de la unanimidad repentina y de los textos que solo contienen entusiasmo sin un detalle del libro. Comprueba las quejas graves contra la muestra: si alguien dice que está lleno de erratas, las primeras páginas quizá lo confirmen o lo desmientan.
+Cuando un capítulo esté escrito, pide a alguien que lo lea y marque lo que le saca de la época: una expresión, un gesto, un objeto, una idea demasiado actual. Pregúntale también qué no entendió y qué le sobró. Sus señales no son pruebas históricas, pero te dicen dónde mirar. Comprueba cada una en tus fuentes antes de cambiar nada: a veces lo que suena moderno existía, y lo que parece antiguo es un invento posterior. Anota el resultado en tu cuaderno para no discutirlo dos veces. Si el lector conoce bien el periodo, mejor, pero recuerda que también puede arrastrar ideas recibidas.
 
-Y recuerda que una opinión ajena reduce la incertidumbre, no la elimina. Si el libro está en una biblioteca, probarlo cuesta poco y enseña más sobre tu gusto que cien estrellas.
+La escena que supera esa lectura sigue siendo ficción. Lo que has ganado es que sus libertades son conscientes y que los detalles que presentas como de época tienen un apoyo que puedes enseñar.
 
-Para mediadores, esta es una habilidad que conviene enseñar: leer una opinión preguntando quién la escribe, qué razón da y qué interés puede tener. Se practica bien con reseñas inventadas en un aula o un club, sin exponer a nadie, y entrena lectores menos manipulables.
-
-### Recoger opiniones por tus propios medios
-
-No dependas solo de lo que aparece en tiendas. Una editorial puede pedir opiniones con un formulario breve al final de un libro, en un encuentro o por correo a quienes dieron permiso. Tendrás preguntas elegidas por ti, podrás saber desde dónde habla cada persona y no estarás sujeto al orden de una plataforma. También aquí responde quien quiere, así que el conjunto sigue sin representar a todos.
-
-Pregunta por hechos: en qué parte se detuvo, qué buscó, qué usó. Explica qué harás con las respuestas y cuánto tiempo las guardarás. Si piensas citar alguna en público, pide permiso aparte, con la frase exacta delante.
-
-### Una nota sobre las reseñas generadas por máquina
-
-Hoy se puede producir en minutos cientos de textos que parecen opiniones. Algunos son torpes; otros, verosímiles. Desde fuera no hay un método fiable para saber si una reseña aislada la escribió una persona. Lo que sí se puede observar es el conjunto: cadencia de publicación, estructuras repetidas, ausencia de detalles que solo daría quien leyó, errores sobre hechos del libro.
-
-No acuses a partir de un detector automático, que puede equivocarse en ambos sentidos. Y si usas una herramienta para redactar materiales de tu editorial, no la emplees para escribir opiniones que se presenten como de lectores: sería exactamente una reseña falsa.
+Guarda también las escenas que descartaste por falta de apoyo, con una línea sobre lo que habría que averiguar para recuperarlas. Si más tarde aparece el documento o el testimonio adecuado, no tendrás que imaginarlas de nuevo ni recordar por qué salieron del manuscrito.
 
 ## Ejemplo guiado
 
-### Caso 1: las veinte reseñas de cocina
+Marina revisa su escena. Todo es inventado.
 
-Datos ficticios.
+**Original.** «Adela miró su reloj de bolsillo, pidió un café y escuchó al médico explicar que las bacterias del pozo causaban la fiebre».
 
-| Tipo | Cuántas | Ejemplo resumido | Destino |
-| --- | --- | --- | --- |
-| Elogio genérico casi idéntico | 7 | «maravilloso, lo recomiendo» | observar patrón |
-| Envío dañado | 3 | esquinas golpeadas | logística |
-| Cantidades | 1 larga | las medidas de la masa no dan | revisar pruebas |
-| Expectativa | 4 | esperaban más historia regional | sinopsis |
-| Sin argumento | 5 | «bien», «mal» | contar, no interpretar |
+**Huecos.** ¿Tendría Adela reloj propio? ¿Qué tomaría en un balneario de sierra por la mañana? ¿Qué explicaría el médico?
 
-**Análisis.** Hay una observación verificable y grave: las cantidades. Rosario prueba la receta y encuentra que la harina está mal; es una errata. Las siete genéricas comparten fecha y frases: proceden de la presentación, donde Nicanor pidió opinar. No son falsas, pero no miden recepción amplia. Las cuatro de expectativa apuntan a la contracubierta, que prometía «la historia de la cocina del valle».
+**Búsqueda.** Anuncios y reglamentos de establecimientos de baños; inventarios de viajeras; manuales médicos del periodo; cartas de la comarca, si existen.
 
-**Acciones.** Corregir la receta y publicar fe de erratas; ajustar la descripción; avisar a logística; no tocar el texto por las reseñas genéricas.
+**Hallazgos ficticios.** Un reglamento del balneario fija horas de toma por campana. Los inventarios de señoras de su posición mencionan pocos relojes. El manual del médico habla de «emanaciones» y del «temperamento nervioso».
 
-**Lo que no se concluye.** El porcentaje de lectores satisfechos. Veinte reseñas de autoselección no lo permiten.
+**Versión nueva.** «La campana del baño dio las siete antes de que Adela terminara su chocolate. El doctor hablaba de emanaciones de la tierra húmeda y le recomendó a su padre, con el mismo tono que usaba para todo, paciencia y agua».
 
-### Caso 2: un patrón sospechoso
+**Tres columnas.**
 
-Ofelia Arriagada ve en otro libro doce opiniones de una línea en la misma hora, de perfiles creados ese día. Anota los hechos, guarda capturas sin nombres para su uso, no acusa en público y usa el canal de denuncia de la plataforma.
+| Documentado | Inventado | Alterado |
+| --- | --- | --- |
+| Horas de baño por campana | Diálogo con el doctor | Ninguna aún |
+| Vocabulario médico de emanaciones | Carácter del padre | |
 
-### Caso 3: un libro que divide
+Más tarde Marina necesita que un concierto coincida con la estancia de Adela. La gira documentada es de 1847. Lo adelanta un año y lo anota como alteración para la nota final.
 
-Marcial Mansilla publica un ensayo breve y discutidor sobre la biblioteca pública. Las opiniones se reparten: la mitad lo celebra, la otra mitad se indigna. El promedio queda en el centro y un colega concluye que es «mediocre».
+**El habla.** En una primera versión, el doctor dice «no se estrese, joven». Marina busca en cartas y comedias del periodo cómo se consolaba a un enfermo y lo cambia por una frase sobre la paciencia y el sosiego. No imita la sintaxis antigua entera; le basta con quitar la palabra que delataba su siglo y con poner una forma de tratamiento que sus fuentes usan.
 
-**Análisis.** Marcial separa razones. Quienes elogian destacan la claridad de la tesis y los ejemplos; quienes rechazan discuten la tesis, no la escritura. Pocas críticas señalan errores. Una de ellas sí: un dato sobre horarios sin fuente.
+**Lo que decide quitar.** En sus treinta páginas de notas había dos sobre el trazado del ferrocarril y una sobre la política fiscal. Ninguna afecta a Adela en la primera parte. Las deja en el cuaderno, fuera del texto. En cambio, conserva un dato pequeño que sí actúa: en el balneario se cobraba la vela aparte, de modo que Adela no puede leer de noche y por eso escucha, a través de la pared, una conversación que cambiará la trama. La investigación no decora: mueve la historia.
 
-**Decisión.** Verifica el dato y lo corrige o lo retira. No suaviza la tesis para subir estrellas: la división es esperable en un ensayo que toma postura. En la descripción añade que propone una tesis polémica, para que quien busque un manual neutral no se equivoque.
+**La comprobación de coherencia.** Arma la tabla de personajes: Adela, nacida en un año que le da dieciocho; su padre, con una carrera que requiere cierta edad; el médico, que dice haber ejercido veinte años. Los números obligan a que el médico tenga al menos cuarenta. Cambia una frase que lo describía como joven.
 
-**Lección.** Un promedio intermedio puede esconder dos lecturas fuertes y coherentes. Sin leer razones, el colega habría confundido desacuerdo con mala calidad.
+**Glosario inicial.** «Temporada de baños»: periodo de tomas; visto en el reglamento ficticio. «Agüista»: persona que toma las aguas; visto en un anuncio de la época. Cada entrada con su fuente.
 
 ## Práctica
 
-**Materiales:** veinte reseñas públicas de un libro, una tabla, dos colores.
+**Materiales:** una escena de media página, acceso a biblioteca o hemeroteca digital, cuaderno; tres horas en dos sesiones.
 
-**Tiempo total aproximado:** dos horas y media.
+**Paso 1 (20 minutos).** Escribe o copia tu escena y marca al menos diez huecos.
 
-**Paso 1 (15 minutos).** Elige el libro y anota la fecha, la plataforma y cómo elegiste las veinte: las más recientes, por ejemplo. Escribirlo evita elegir las que confirman tu idea.
+**Paso 2 (60 minutos).** Busca respuesta para los cinco más importantes y anota fuente y evaluación.
 
-**Paso 2 (45 minutos).** Resume cada una sin copiarla y sin nombres. Clasifica por tipo de argumento. Una puede tener dos tipos.
+**Paso 3 (20 minutos).** Construye una cronología de diez entradas.
 
-**Paso 3 (30 minutos).** Identifica sesgos posibles y patrones coincidentes.
+**Paso 4 (20 minutos).** Escribe un glosario de diez términos con fuente.
 
-**Paso 4 (30 minutos).** Separa lo verificable de lo opinable. Comprueba una observación contra el texto.
+**Paso 5 (20 minutos).** Describe dos escenarios con datos comprobados.
 
-**Paso 5 (20 minutos).** Propón acciones con destinatario.
+**Paso 6 (20 minutos).** Reescribe la escena y completa las tres columnas.
 
-**Paso 6 (10 minutos).** Escribe lo que no puedes concluir.
-
-**Entregables:** `analisis-resenas.md` con la tabla, los tipos, sesgos, acciones y límites.
-
-**Antes de los ejercicios.** Ten delante tu tabla y vuelve a ella en cada respuesta: las frases inventadas sirven para practicar, pero los casos reales muestran matices que no inventarías, como la opinión que elogia y señala a la vez un error grave, o la que puntúa bajo por una razón que a otro lector le parecería una virtud.
+**Entregables:** `cuaderno-epoca.md` con cronología, glosario, escenarios y licencias declaradas, y la escena antes y después.
 
 ## Ejercicios
 
-**1. Clasificar.** Clasifica cinco frases inventadas. *Criterio de aceptación:* cada una tiene un tipo y un destinatario. *Pista:* «la tapa se dobló» no es del texto.
+**Ejercicio 1.** Lista cinco posibles anacronismos de una escena tuya: objeto, palabra, idea, gesto y sonido. Criterio: cada uno con cómo comprobarlo.
 
-**2. Útil y vaga.** Reescribe «está mal explicado» en una observación verificable. *Criterio de aceptación:* dice dónde y qué pasa. *Solución comentada:* «en el paso cuatro no indica si el horno sigue encendido».
+**Ejercicio 2.** Reescribe un párrafo erudito para que el dato actúe. Criterio: al menos un dato se muestra en una acción. Pista: ¿quién nota ese detalle y por qué?
 
-**3. Promedio.** Dos libros tienen promedio cuatro con distribuciones distintas; describe qué preguntarías. *Criterio de aceptación:* mencionas número y dispersión. *Pista:* quiénes puntuaron con tres y por qué.
+**Ejercicio 3.** Convierte «estaba estresada» en una frase de la época de tu historia. Criterio: sin vocabulario psicológico moderno. Solución orientativa: describe el cuerpo y la conducta.
 
-**4. Pedir sin condicionar.** Redacta la nota final de un libro que pide opiniones. *Criterio de aceptación:* no ofrece premio ni sugiere el sentido. *Solución comentada:* «cuéntanos qué te funcionó y qué no».
+**Ejercicio 4.** Clasifica diez decisiones de tu novela en las tres columnas. Criterio: cada alteración tiene motivo.
 
-**5. Sospecha prudente.** Redacta un párrafo de informe sobre un patrón extraño. *Criterio de aceptación:* describe hechos y no acusa. *Pista:* horas, textos, perfiles.
+**Ejercicio 5.** Busca la misma práctica en una norma y en una queja o pleito. Criterio: señalas la diferencia.
 
-**6. Silencio o respuesta.** Decide qué harías ante una reseña con una errata real señalada y tono hiriente. *Criterio de aceptación:* corriges el libro, separas tono y dato. *Pista:* el dato no depende de la forma.
-
-**Cómo informar al autor.** Un autor suele recibir las reseñas como un juicio sobre sí mismo. Preséntale el análisis ordenado por acciones y no por opiniones: primero lo que se corrigió o se va a corregir, con la comprobación hecha; después lo que es discutible y tiene a favor y en contra; por último lo que queda fuera de vuestras manos, como envíos o gustos. No leas en voz alta las frases hirientes. Si hay un elogio concreto que muestra algo que funcionó, inclúyelo, porque también informa sobre qué conservar en el siguiente libro. Termina con las preguntas que las reseñas no permiten contestar y con la forma de averiguarlas, por ejemplo pidiendo a algunos lectores que prueben la versión corregida antes de reimprimir.
-
-Fija además cuándo volveréis a mirar las opiniones. Revisarlas cada día agota y no añade información; hacerlo en momentos acordados permite ver si las observaciones repetidas desaparecen tras los cambios.
-
-**Qué aprender para escribir el siguiente.** El análisis de reseñas no sirve solo para corregir. Anota también qué pasajes citan con gusto, qué frases repiten al recomendarlo y para quién dicen que es. Esas expresiones muestran cómo se explica el libro fuera de la editorial, y a veces describen mejor su valor que la contracubierta. Puedes usarlas como inspiración para la descripción, con tus palabras y sin atribuirlas a nadie. Si quieres citar una frase textual con nombre, pide permiso. Y revisa la coherencia: cuando muchos lo recomiendan para un público que no habías previsto, merece la pena preguntarse por qué, hablar con algunos de ellos y decidir si el catálogo, el precio o la distribución deberían tenerlo en cuenta en adelante.
-
-Deja escrito, por último, qué opinión te habría gustado encontrar y no apareció. Esa ausencia señala una intención del libro que quizá no se percibe, y es una pregunta concreta para la próxima prueba con lectores.
-
-### Acordar de antemano qué se hará
-
-Antes de abrir las reseñas, escribe con el autor tres reglas. Qué hallazgo obliga a actuar de inmediato, como un error que pueda perjudicar a alguien. Qué hallazgo se revisará en la próxima reimpresión. Y qué no se tocará aunque se repita, porque forma parte de la propuesta del libro. Decidirlo en frío evita que una tarde de opiniones duras cambie el rumbo de una obra, o que el orgullo impida corregir lo evidente. Las reglas pueden revisarse, pero con motivos y no en caliente.
+**Ejercicio 6.** Redacta una nota de autor de diez líneas. Criterio: separa documentado, inventado y alterado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tratar el promedio como calidad | Se olvida la autoselección | Mirar distribución, número y razones |
-| Descartar toda crítica dura | Defensa personal | Separar dato verificable de tono |
-| Acusar de falsas sin prueba | Patrón confundido con fraude | Describir y denunciar por los canales |
-| Pagar o premiar reseñas favorables | Presión comercial | Pedir opinión libre y declarada |
-| Obedecer cada petición | No se distingue gusto de problema | Contrastar con el público previsto |
-| Copiar nombres de usuarios | Se olvida la privacidad | Resumir y anonimizar |
-| Elegir reseñas que confirman | Sesgo de confirmación | Fijar criterio antes |
+| Personajes que piensan como hoy | Se olvida la mentalidad | Leer voces de la época |
+| Páginas de explicación | Se quiere lucir lo investigado | Quitar el dato y comprobar |
+| Objetos imposibles | No se fecha | Datar antes de usar |
+| Lengua pastiche | Imitación sin fuentes | Sabor moderado y glosario |
+| Alteraciones ocultas | Temor a perder autoridad | Nota de autor |
+| Investigación infinita | Se documenta por temas | Partir de la escena |
 
-El más grave es comprar o fabricar reseñas: engaña a quien decide, puede vulnerar la ley y las reglas de la tienda, y compromete al autor durante años. Sigue la acusación pública sin pruebas.
+El más grave para el lector atento es la mentalidad moderna disfrazada. Los datos pueden estar bien y el personaje seguir siendo de hoy.
 
-Deja escrito qué señales de la conversación vas a ignorar, para no correr detrás de cada reseña aislada que aparezca esta semana.
+El segundo es copiar de otras novelas. El error viaja con autoridad de libro impreso. Ve a una fuente de la época o a un estudio.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia una recomendación personal de una reseña?
+1. ¿Por qué empezar por una escena y no por un tema?
 
 <details><summary>Respuesta</summary>
 
-La recomendación se dirige a alguien conocido y se ajusta a sus gustos; la reseña se publica para desconocidos.
+Porque la escena muestra qué necesitas saber y permite parar de buscar.
 
 </details>
 
-2. ¿Qué es la autoselección en las reseñas?
+2. ¿Qué es lo verosímil?
 
 <details><summary>Respuesta</summary>
 
-Que opinan quienes deciden hacerlo, a menudo los muy satisfechos o muy molestos, de modo que no representan al conjunto de lectores.
+Lo que pudo ocurrir sin contradecir lo que se sabe de la época.
 
 </details>
 
-3. ¿Qué sugiere el experimento musical de 2006?
+3. ¿Qué anacronismos son menos evidentes?
 
 <details><summary>Respuesta</summary>
 
-Que la información sobre lo que otros eligieron puede volver el éxito más desigual e impredecible. No prueba nada directamente sobre libros.
+Los de palabras e ideas modernas que parecen neutras y las mentalidades de hoy en personajes de otra época.
 
 </details>
 
-4. ¿Qué harías con una reseña sobre un envío roto?
+4. ¿Cuándo declaras una alteración?
 
 <details><summary>Respuesta</summary>
 
-Pasarla a logística o distribución; no dice nada sobre el texto.
+Cuando contradice a propósito algo sabido, idealmente en una nota final.
 
 </details>
 
-5. ¿Cómo describirías un patrón sospechoso?
+5. ¿Qué prueba detecta el exceso de erudición?
 
 <details><summary>Respuesta</summary>
 
-Con hechos: cuántas, cuándo, qué frases coinciden. Sin afirmar fraude si no hay prueba.
+Quitar el dato: si la escena no pierde nada, sobra.
 
 </details>
 
-6. ¿Cuándo una petición de reseña es aceptable?
+6. ¿Sirve una película como fuente?
 
 <details><summary>Respuesta</summary>
 
-Cuando invita a opinar libremente, sin pago condicionado ni indicación del sentido, y cumple las reglas vigentes.
+No para hechos; sirve para aprender técnica y arrastra errores propios.
 
 </details>
 
-7. ¿Por qué mirar la distribución además del promedio?
+7. ¿Por qué comparar norma y práctica?
 
 <details><summary>Respuesta</summary>
 
-Porque el mismo promedio puede venir de acuerdo general o de opiniones muy divididas, que sugieren decisiones distintas.
+La norma dice qué debía ocurrir; las quejas y cartas muestran lo que ocurría.
+
+</details>
+
+8. ¿Qué exige una persona real en la novela?
+
+<details><summary>Respuesta</summary>
+
+Respeto a lo documentado, cuidado con lo inventado y atención a la ley aplicable.
 
 </details>
 
@@ -416,62 +392,72 @@ Porque el mismo promedio puede venir de acuerdo general o de opiniones muy divid
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Prueba social | social proof | Guiarse por lo que hacen o dicen otros |
-| Boca a boca | word of mouth | Recomendación transmitida entre personas |
-| Autoselección | self-selection | Participan quienes deciden hacerlo |
-| Sesgo de confirmación | confirmation bias | Preferir información que apoya lo que ya se cree |
-| Valoración | rating | Puntuación numérica |
-| Compra verificada | verified purchase | Etiqueta de una tienda sobre la compra |
-| Reseña incentivada | incentivized review | Opinión escrita a cambio de algo |
-| Campaña coordinada | brigading | Valoraciones concertadas para subir o bajar |
-| Fe de erratas | errata | Lista de correcciones de errores publicados |
-| Declaración de vínculo | disclosure | Aviso de relación o pago de quien opina |
+| Anacronismo | anachronism | Elemento fuera de su época |
+| Verosímil | plausible | Compatible con lo sabido |
+| Licencia creativa | creative license | Alteración deliberada de lo documentado |
+| Cuaderno de época | period notebook | Registro de cronología, términos y escenarios |
+| Mentalidad | mindset | Conjunto de supuestos que parecen obvios |
+| Nota del autor | author's note | Texto que separa hecho e invención |
+| Cronología | timeline | Lista ordenada de fechas y sucesos |
+| Vida material | material culture | Objetos, comida, ropa y espacios |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-resenas.md`: análisis de veinte reseñas con tipos de argumento y sesgos.
+Entrega `cuaderno-epoca.md` con cronología, glosario, escenarios y licencias declaradas, y una escena antes y después.
 
 Lista de verificación:
 
-- Criterio de selección declarado.
-- Veinte reseñas resumidas sin nombres.
-- Tipos de argumento y destinatario.
-- Sesgos identificados.
-- Al menos una observación verificada contra el texto.
-- Lo que no se puede concluir.
+- La cronología tiene fuentes.
+- El glosario dice dónde se vio cada término.
+- Los escenarios separan documentado de inventado.
+- Las licencias tienen motivo.
+- La escena revisada usa datos en acciones.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Promedio y citas sueltas |
-| Suficiente | Clasificación y sesgos con acciones |
-| Sólido | Además, verifica, separa sospecha de prueba y delimita |
+| Insuficiente | Datos sin fuente y anacronismos visibles. |
+| Suficiente | Cuaderno con los cuatro apartados y escena revisada. |
+| Sólido | Además, contraste entre norma y práctica, mentalidad trabajada y nota de autor. |
 
 ## Límites
 
-Veinte reseñas no representan a los lectores de un libro. No puedes saber desde fuera quién leyó. Las políticas de las tiendas y las leyes sobre reseñas cambian y difieren por país; verifica las vigentes y busca asesoramiento si hay riesgo legal.
+No es un curso de historia; las épocas requieren lecturas especializadas y, a menudo, consulta a personas expertas. El balneario, los documentos y los personajes son inventados. La mención de la teoría microbiana solo sirve para mostrar el método: comprueba la cronología médica en fuentes especializadas antes de escribir sobre ella.
 
-Las culturas de la opinión varían: en algunos entornos criticar abiertamente es raro. Si usas inteligencia artificial para clasificar, revisa a mano una muestra, porque confunde ironía y puede inventar temas; no subas datos personales. En accesibilidad, presenta las distribuciones también en tabla. En derechos, las reseñas tienen autor: resume y cita brevemente.
+Las consideraciones sobre honor, intimidad y representación dependen de la ley aplicable y no son asesoría legal. La inteligencia artificial suele producir detalles de época convincentes y falsos; verifica cada uno y declara su uso. Si publicas mapas o imágenes, descríbelos en texto.
+
+### Preguntas frecuentes
+
+**¿Cuánto hay que leer antes de escribir?** Lo bastante para imaginar escenas; el resto puede buscarse cuando aparezca el hueco.
+
+**¿Qué hago si no hay fuentes sobre algo?** Inventa de forma verosímil, apuntando que es invención, y evita presentarlo como dato en la nota.
+
+**¿Debo explicar todos los términos antiguos?** No; muchos se entienden por el contexto. Un glosario final ayuda si son muchos.
+
+**¿Puedo usar expresiones actuales en el narrador?** Depende de la voz que hayas elegido. Un narrador contemporáneo que mira hacia atrás puede hablar como hoy, pero los personajes no deberían. Lo importante es que el lector sepa desde dónde se cuenta y que la decisión sea coherente en todo el libro, sin saltos de una voz a otra sin aviso.
+
+**¿Qué hago si mi lector sabe más que yo sobre la época?** Pídele que lea las escenas delicadas antes de publicar. Un lector especializado encuentra en una tarde lo que tú no verías nunca, y muchos aceptan con gusto si les das preguntas concretas y agradeces su tiempo.
+
+**¿Es obligatorio escribir la nota del autor?** No, aunque es buena práctica cuando alteraste hechos conocidos o usaste personas reales. Si la omites, comprueba que nada de la contracubierta o la promoción presente la novela como crónica fiel.
 
 ## Fuentes
 
-- Federal Trade Commission, anuncio de la norma final sobre reseñas y testimonios falsos, agosto de 2024, https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials. Qué respalda: las prohibiciones descritas en Estados Unidos. (oficial, consultada el 2026-12-26)
-- Matthew Salganik, Peter Dodds y Duncan Watts, estudio sobre desigualdad e imprevisibilidad en un mercado cultural artificial, *Science*, 2006. Qué respalda: el efecto de la información social sobre el éxito. (sugerida, no consultada en esta versión)
-- Judith Chevalier y Dina Mayzlin, estudio sobre reseñas en línea y ventas de libros, *Journal of Marketing Research*, 2006. Qué respalda: que las reseñas se relacionan con ventas en librerías en línea. (sugerida, no consultada en esta versión)
-- Nan Hu, Paul Pavlou y Jie Zhang, trabajos sobre la distribución de valoraciones en línea, desde 2006. Qué respalda: la concentración en los extremos y la autoselección. (sugerida, no consultada en esta versión)
+- Georg Lukács, La novela histórica, edición en español. Qué respalda: la relación entre ficción y momento histórico. (sugerida, no consultada en esta versión)
+- Hilary Mantel, conferencias Reith de la BBC sobre ficción histórica. Qué respalda: la tensión entre hecho e imaginación según una novelista. (sugerida, no consultada en esta versión)
+- Philippe Ariès y Georges Duby (dir.), Historia de la vida privada. Qué respalda: el estudio de la vida cotidiana y las mentalidades. (sugerida, no consultada en esta versión)
+- Library of Congress, materiales sobre fuentes primarias. Qué respalda: el trabajo con documentos y objetos de época. (sugerida, no consultada en esta versión)
+- Diccionarios históricos de la Real Academia Española. Qué respalda: la datación del uso de palabras; comprueba cada entrada. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Decisión de compra: portada, título y sinopsis y Gustos, identidad y comunidad lectora. Se relaciona con Reseñas, ranking y algoritmos, en la parte de autopublicación, y con Crítica y reseña.
-
-Algunas reseñas dicen «lo dejé a la mitad». La clase siguiente, Fatiga y abandono de lectura, estudia por qué se abandona un libro, cómo localizar el punto y qué puede ajustar un editor sin culpar al lector.
+La novela pide verosimilitud; la no ficción pide verdad demostrable. La clase Investigación para no ficción muestra cómo construir un argumento sostenido en evidencia. Las preguntas de Preguntas de investigación y el control de la clase Verificación de datos y cifras te sirven para ambas.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.10](../../34/10/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.12 →](../../34/12/README.md)**
+**[← Clase 34.10](../../34/10/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.12 →](../../34/12/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -11,7 +11,7 @@ El guion es el plano narrativo de una obra audiovisual: define quién quiere qu�
 
 Importa porque casi todo proyecto audiovisual nace de un texto, y la mayoría de los proyectos se detiene o avanza por la calidad del guion y del paquete de desarrollo (logline, tratamiento, biblia, pitch). En la práctica, el/la guionista entrega reescrituras sucesivas incorporando notas de productores, directores y plataformas.
 
-El trabajo varía mucho según el contexto. En cine independiente es habitual escribir con el/la director/a, sin sala. En televisión y streaming hay salas de guionistas con jerarquías (showrunner, jefe/a de guionistas, guionistas) y se escribe por episodios dentro de una visión común. En animación y documental el guion mezcla planificación y descubrimiento. En adaptación, el/la guionista traduce una obra de otro medio a lenguaje audiovisual (ver Parte 44).
+El trabajo varía mucho según el contexto. En cine independiente es habitual escribir con el/la director/a, sin sala. En televisión y streaming hay salas de guionistas con jerarquías (showrunner, jefe/a de guionistas, guionistas) y se escribe por episodios dentro de una visión común. En animación y documental el guion mezcla planificación y descubrimiento. En adaptación, el/la guionista traduce una obra de otro medio a lenguaje audiovisual (ver Parte 45).
 
 | Ámbito | Qué significa en la práctica | Cómo se demuestra |
 |---|---|---|
@@ -43,15 +43,15 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 ## 📦 Entregables y evidencias
 
-- Logline y sinopsis de una página por proyecto (ver clase [45.23](../classes/45/23/README.md)).
+- Logline y sinopsis de una página por proyecto (ver clase [46.23](../classes/46/23/README.md)).
 - Escaleta y tratamiento con secuencias.
 - Guion completo en formato estándar, con versiones fechadas.
-- Biblia de serie: premisa, personajes, mundo, arcos de temporada y episodios (clase [45.08](../classes/45/08/README.md)).
+- Biblia de serie: premisa, personajes, mundo, arcos de temporada y episodios (clase [46.08](../classes/46/08/README.md)).
 - Dossier de pitch para productores, fondos y laboratorios.
-- Registro del guion y cadena de titularidad (clase [45.22](../classes/45/22/README.md)).
-- Guion de cortometraje con carpeta de desarrollo (proyecto [45.24](../classes/45/24/README.md)).
+- Registro del guion y cadena de titularidad (clase [46.22](../classes/46/22/README.md)).
+- Guion de cortometraje con carpeta de desarrollo (proyecto [46.24](../classes/46/24/README.md)).
 - Notas de reescritura y registro de decisiones.
-- Adaptaciones: análisis de obra de origen y tratamiento adaptado (clase [44.03](../classes/44/03/README.md)).
+- Adaptaciones: análisis de obra de origen y tratamiento adaptado (clase [45.03](../classes/45/03/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,27 +87,27 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
-  - [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
-  - [45.02 · Formato de guion cinematográfico](../classes/45/02/README.md)
-  - [45.03 · Estructura del largometraje](../classes/45/03/README.md)
-  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
-  - [45.08 · Guion de series: biblia y arco de temporada](../classes/45/08/README.md)
-  - [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md)
-  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
-  - [45.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/45/24/README.md)
+- **[Parte 46 · Guion, dramaturgia y escritura audiovisual](../classes/46/01/README.md)**
+  - [46.01 · Lenguaje audiovisual para escritores](../classes/46/01/README.md)
+  - [46.02 · Formato de guion cinematográfico](../classes/46/02/README.md)
+  - [46.03 · Estructura del largometraje](../classes/46/03/README.md)
+  - [46.05 · Diálogo cinematográfico y subtexto](../classes/46/05/README.md)
+  - [46.08 · Guion de series: biblia y arco de temporada](../classes/46/08/README.md)
+  - [46.09 · Sala de guionistas y trabajo colaborativo](../classes/46/09/README.md)
+  - [46.21 · Reescrituras, notas de producción y desarrollo](../classes/46/21/README.md)
+  - [46.24 · Proyecto: guion de un cortometraje con carpeta de desarrollo](../classes/46/24/README.md)
 - **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
   - [07.02 · Estructura en tres actos](../classes/07/02/README.md)
   - [07.08 · Escena y secuencia](../classes/07/08/README.md)
   - [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
   - [07.10 · Arco de transformación](../classes/07/10/README.md)
   - [07.24 · Giros, revelaciones y anticlímax](../classes/07/24/README.md)
-- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/44/01/README.md)**
-  - [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
-  - [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md)
-  - [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md)
-  - [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
-  - [44.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/44/18/README.md)
+- **[Parte 45 · Adaptación, transmedia y narrativa multiformato](../classes/45/01/README.md)**
+  - [45.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/45/01/README.md)
+  - [45.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/45/02/README.md)
+  - [45.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/45/04/README.md)
+  - [45.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/45/12/README.md)
+  - [45.18 · Pitch de adaptación, dossier, tratamiento y paquete](../classes/45/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -122,20 +122,20 @@ El trabajo varía mucho según el contexto. En cine independiente es habitual es
 
 - **Modalidades:** trabajo remoto o en sala, con picos de intensidad en desarrollo y reescritura; presencia en set solo en algunos proyectos.
 - **Remuneración:** pago por guion o por tratamiento, por episodio, por temporada o por semana de sala; opciones y compra de derechos; regalías o participación en algunos acuerdos; honorarios por consultoría; fondos y premios.
-- **Contratación:** contratos de encargo o cesión de derechos con cláusulas sobre créditos, reescrituras, reversión y obra por encargo (ver clases [36.03](../classes/36/03/README.md), [36.09](../classes/36/09/README.md) y [44.12](../classes/44/12/README.md)).
+- **Contratación:** contratos de encargo o cesión de derechos con cláusulas sobre créditos, reescrituras, reversión y obra por encargo (ver clases [37.03](../classes/37/03/README.md), [37.09](../classes/37/09/README.md) y [45.12](../classes/45/12/README.md)).
 - **Créditos:** su asignación sigue reglas de contrato, gremio o práctica del sector y debe pactarse por escrito.
 - **Sin ingresos garantizados:** el desarrollo puede ser largo y no pagado si no hay contrato; conviene negociar hitos de pago.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Escribir en lenguaje literario no filmable; descripciones largas y dirección de cámara excesiva.
-- Compartir guiones sin registro ni acuerdo de confidencialidad ([45.22](../classes/45/22/README.md)).
-- Adaptar una obra sin opción ni licencia ([44.12](../classes/44/12/README.md)).
+- Compartir guiones sin registro ni acuerdo de confidencialidad ([46.22](../classes/46/22/README.md)).
+- Adaptar una obra sin opción ni licencia ([45.12](../classes/45/12/README.md)).
 - Ceder derechos o reescrituras sin pacto de crédito y pago.
-- Reproducir música, marcas o imágenes sin permiso ([46.18](../classes/46/18/README.md)).
+- Reproducir música, marcas o imágenes sin permiso ([47.18](../classes/47/18/README.md)).
 - Trabajo no remunerado prolongado a cambio de promesas.
-- Prácticas dañinas en sala o en el set ([46.27](../classes/46/27/README.md)).
-- Representaciones estereotipadas o sin documentación sensible ([48.04](../classes/48/04/README.md)).
+- Prácticas dañinas en sala o en el set ([47.27](../classes/47/27/README.md)).
+- Representaciones estereotipadas o sin documentación sensible ([49.04](../classes/49/04/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

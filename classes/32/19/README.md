@@ -1,355 +1,376 @@
 <div align="center">
 
-# 📗 Clase 32.19 — Auditoría de obra asistida
+# 📗 Clase 32.19 — Proyecto: dossier de localización
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 19 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 19 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.18](../../32/18/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.20 →](../../32/20/README.md)**
+**[← Clase 32.18](../../32/18/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.20 →](../../32/20/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-En Humano vs IA vs humano+IA medías formas de trabajo antes de adoptarlas. Ahora el libro ya está hecho, o casi, y la pregunta es otra: ¿qué pasó realmente y en qué estado está lo que vamos a entregar? Traes de Alucinaciones y fact-checking el método para contrastar afirmaciones, de Copyright, procedencia y privacidad las preguntas sobre derechos y datos, y de Políticas de plataformas sobre IA la clasificación por elementos.
+Este proyecto reúne todo el bloque. De Traducción literaria, Traducir ficción y Traducir no ficción y textos técnicos traes las decisiones de voz y de términos; de Revisión de traducción y cotejo, el plan de revisión; de las clases de derechos, ventas y ferias, la licencia y sus límites; de Localización de libros y las clases de Unicode, escrituras y adaptación cultural, los requisitos técnicos; de Metadatos y precios internacionales, la tabla de ediciones; de las clases de herramientas, ética y mercados, la memoria, la declaración de IA, los criterios y el análisis. No hay conceptos totalmente nuevos: la novedad es integrarlos sin contradicciones.
 
-El caso conductor es inventado. La editorial de Lucía Ferrer está a punto de enviar a imprenta una guía de senderos accesibles escrita por un colaborador, Daniel Ruiz. Daniel comenta, de pasada, que «se apoyó bastante en la IA para los capítulos del final». No hay un registro completo. Hay un historial de conversaciones que exportó a medias, varias versiones del documento y una declaración de dos líneas. Lucía pide a Mateo que revise la obra antes de firmar. No le pide que adivine qué frases escribió una máquina, cosa que nadie puede hacer con seguridad, sino que establezca qué se puede saber, qué está comprobado y qué riesgos quedan.
+El caso conductor es el de Adriana Solís, personaje inventado. Adriana coordina la editorial Puente Alto y quiere llevar *El huerto de la azotea*, un libro práctico con relatos breves, desde el español a un mercado de habla portuguesa. Tiene entusiasmo, un correo de la autora y un presupuesto limitado. Cuando reúne las notas de todos, descubre que la diseñadora presupuestó una tipografía que nadie probó, que la traductora propuso un título que otro libro ya usa, que el precio se calculó con una conversión y que el calendario pone la impresión antes de la firma. Cada persona hizo su parte. Nadie ensambló.
 
-Eso es una auditoría. Vas a producir un archivo llamado `auditoria.md`: un informe de una obra o de un capítulo asistido, con su alcance, la evidencia examinada, los hallazgos, los riesgos y las acciones correctivas con responsable. Puedes usar un texto tuyo en el que hayas usado alguna herramienta, o uno preparado para la práctica.
+El dossier es el documento que ensambla. Vas a producir `dossier-localizacion.md`, con sus anexos: mercado, derechos, glosario, tipografía, metadatos y precios, calendario, presupuesto, riesgos y plan de revisión.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir el alcance y los criterios de una auditoría antes de mirar la obra.
-2. Reconstruir el proceso a partir de evidencia de distinta fuerza y declarar los vacíos.
-3. Comprobar afirmaciones, citas, datos personales, derechos y sesgos con un muestreo justificado.
-4. Verificar que la declaración de uso coincide con lo que muestra la evidencia.
-5. Redactar hallazgos separando hecho, criterio incumplido, consecuencia y acción.
-6. Priorizar por gravedad y extensión y comprobar que las correcciones se hicieron.
+1. Integrar las decisiones del bloque en un documento coherente y ejecutable.
+2. Justificar cada decisión con motivo y fuente, distinguiendo hechos, inferencias y supuestos.
+3. Construir un calendario con dependencias y un presupuesto con supuestos.
+4. Identificar bloqueos, conflictos y riesgos antes de gastar.
+5. Definir criterios de calidad y un plan de revisión.
+6. Someter el dossier a una prueba de ejecución por otra persona y corregirlo.
 
 ## Por qué importa
 
-Una obra puede tener buen aspecto y arrastrar una referencia que no existe, un párrafo que nadie leyó, una descripción que atribuye una capacidad falsa a un lugar o una declaración que dice menos de lo que se hizo. En una guía de senderos accesibles, afirmar que un camino admite silla de ruedas cuando tiene un tramo de escalones no es una errata: alguien puede organizar una salida confiando en ello.
-
-Auditar sirve para detectar a tiempo y también para aprender. Cada hallazgo apunta a un punto del proceso donde faltó algo. Si solo se corrige la frase, el siguiente libro repetirá la historia.
-
-Sirve además para responder. Ante una plataforma, una lectora, un autor o un juez, «creemos que estaba bien» vale poco. «Comprobamos esto, de esta manera, en esta fecha, y esto no pudimos comprobarlo» es una posición honrada, aunque no sea perfecta.
+La localización de un libro involucra a varias personas y muchas decisiones encadenadas. Sin un documento común, cada quien trabaja con su versión del proyecto y los errores aparecen al final, cuando corregirlos cuesta más. Un dossier no hace el proyecto seguro; lo hace visible y discutible.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Alcance | Qué se examina y qué no | Evita que el informe parezca garantizar todo |
-| Evidencia | Versiones, registros, fuentes y permisos | Separa lo comprobado de lo supuesto |
-| Reconstrucción | Historia de cada elemento | Indica dónde concentrar la revisión |
-| Muestreo | Revisión de una parte escogida con criterio | Permite auditar obras largas sin engañarse |
-| Hallazgo | Hecho contrastado con un criterio | Convierte una impresión en algo accionable |
-| Seguimiento | Comprobar la corrección | Sin él el informe es solo un archivo |
+| Coherencia | Una fuente única de decisiones | Evita contradicciones entre áreas |
+| Dependencias | Qué debe pasar antes de qué | El calendario refleja la realidad |
+| Fuentes | Cada afirmación con origen | Permite revisar y actualizar |
+| Riesgos | Lo que puede fallar y qué harás | Reacción planificada |
+| Ejecutabilidad | Otra persona puede seguirlo | Prueba de que está completo |
 
 ## La idea, paso a paso
 
-### Qué es auditar y qué no es
+### Qué es y qué no es un dossier
 
-**Auditar** es examinar de forma ordenada una obra y su proceso contra criterios fijados, con evidencia, para informar a quien debe decidir. Tres palabras de esa definición importan. Ordenada: sigue un plan y otra persona podría repetirlo. Contra criterios: se compara con algo, como la política de la editorial, un contrato, una norma de estilo, una fuente. Informar: el auditor señala y recomienda; decide quien tiene la responsabilidad.
+Un dossier de localización es el plan razonado para llevar una obra a un idioma y mercado. Recoge la decisión de hacerlo, las condiciones que la hacen posible, cómo se hará y cómo se sabrá si salió bien. No es un folleto comercial, ni una recopilación de capturas, ni un contrato. Tampoco es el dossier de venta de derechos que preparaste antes, que se dirige a editoriales extranjeras para convencerlas; este se dirige a quienes van a ejecutar y aprobar.
 
-No es corregir. La correctora arregla; quien audita registra lo que encuentra, aunque después se arregle. No es una segunda edición. No es una investigación para castigar a alguien. Y no es un detector: no pretende determinar por el estilo si una frase salió de un modelo. Como verás en Detección de texto generado: límites, esa determinación no es fiable, y una auditoría que se apoye en ella se derrumba.
+Su criterio de aceptación es exigente y sencillo: cada decisión tiene motivo, las fuentes están citadas y otra persona podría ejecutar el plan. Las tres condiciones se comprueban por separado.
 
-Conviene que quien audita no sea quien produjo lo auditado. En equipos pequeños no siempre es posible; entonces se separa en el tiempo, se usa una lista fija y se declara en el informe que no hubo independencia.
+### Las capas
 
-### El recorrido completo
+![Cinco niveles anidados del dossier de localización: mercado, derechos, texto, objeto y lanzamiento, cada uno condicionando al siguiente](../../../assets/diagramas/clases/32-19-1.svg)
 
-![Secuencia de seis fases de una auditoría de obra asistida: acordar alcance, reunir evidencia, reconstruir, comprobar, valorar riesgos e informar con seguimiento](../../../assets/diagramas/clases/32-19-1.svg)
+Las capas muestran el sentido de la dependencia: sin mercado y motivo no hay razón para comprar derechos; sin derechos no hay traducción publicable; sin texto y decisiones de adaptación no se pueden fijar el objeto y la ficha; sin eso no hay calendario serio. En la práctica se trabaja en paralelo, pero cuando una capa inferior cambia, las superiores deben revisarse. La figura no expresa las realimentaciones: un presupuesto imposible puede obligarte a replantear el mercado.
 
-La figura muestra las seis fases en orden. Lo que sostiene es que la comprobación viene después de acordar el alcance y reconstruir la historia: empezar leyendo en busca de fallos hace que se revise con detalle lo que aparece primero y deprisa lo que queda para el final, que a menudo es lo más frágil. El dibujo no debe leerse como una línea sin retorno. Un hallazgo puede obligar a pedir evidencia nueva o a ampliar el alcance, y entonces se vuelve atrás, dejando escrito el cambio.
+### Antes de escribir: la pregunta y el criterio de éxito
 
-Antes de empezar, reparte el tiempo disponible. Como orientación de trabajo, no como norma, reserva la mayor parte para comprobar y una porción fija, que no se toca, para redactar y para verificar correcciones. Las auditorías que se quedan sin informe o sin seguimiento suelen haber gastado todo en la búsqueda.
+Un dossier sin pregunta es un archivo de cosas reunidas. Antes de abrir secciones, escribe en una frase qué decisión permitirá tomar, quién la tomará y en qué fecha. «Aprobar una muestra y la consulta sobre derechos» no es lo mismo que «aprobar la edición completa»; cada decisión exige una profundidad distinta. Si pides aprobar todo de una vez, el dossier tendrá que sostener afirmaciones que aún no puedes sostener.
 
-También conviene distinguir su profundidad. Una **revisión de control** recorre una lista breve sobre lo de mayor riesgo y cabe en horas. Una **auditoría completa** reconstruye y comprueba con muestreo. Una **auditoría por incidente** parte de una queja concreta y sigue ese hilo hasta su origen y sus casos hermanos. Nombra cuál haces, porque cada una permite concluir cosas distintas.
+Define también qué significa que salga bien. Puede ser firmar una licencia antes de cierta fecha, recuperar la inversión en un plazo, llegar a un público que hoy no tienes o publicar sin errores graves. Son metas distintas y a veces incompatibles: publicar rápido y revisar a fondo compiten; minimizar el costo y conservar control compiten. Escribir la jerarquía evita que cada área optimice algo diferente.
 
-### Alcance y criterios
+El criterio debe poder observarse. «Que quede muy bien» no lo es; «que dos lectoras del mercado no señalen problemas de naturalidad que la traductora y la editora no puedan resolver» ya es discutible y comprobable, aunque no perfecto. Acompáñalo de lo que te haría detenerte.
 
-El **alcance** dice qué entra: toda la obra o unos capítulos, el texto o también imágenes, índice y descripción comercial. Dice qué comprobaciones se harán y cuáles no. Y dice cuándo termina.
+### Las personas y sus responsabilidades
 
-Los **criterios** son aquello contra lo que se compara. Para la guía de senderos: cada dato de recorrido coincide con una fuente identificada o con una visita documentada; ninguna afirmación de accesibilidad sin respaldo; las citas existen y dicen lo que se les atribuye; no hay datos personales sin base; las imágenes tienen derechos anotados; la declaración describe lo que se hizo.
+El plan necesita nombres o, al menos, roles. Haz una tabla breve: quién decide, quién hace, quién revisa y quién debe estar informado. La autora o sus herederos, la editorial de destino si existe, la traductora, la correctora, la diseñadora, quien prepara metadatos, quien lleva derechos y contratos y quien controla el presupuesto. En una editorial pequeña una persona puede ocupar varios roles; el riesgo aparece cuando la misma persona traduce y coteja su propio trabajo, o cuando nadie tiene asignado verificar lo publicado.
 
-Fijarlos antes protege en dos sentidos. Impide relajar la exigencia cuando aparece un problema incómodo, e impide inventar exigencias después para justificar un rechazo. Si un criterio nuevo se vuelve evidente durante el trabajo, se añade, pero se dice que se añadió.
+Para cada entrega indica de quién la recibe la siguiente. Los proyectos se atascan en las juntas: la traductora entrega, nadie avisa a la diseñadora; la diseñadora pregunta por una fuente y no sabe quién la compra; la editora aprueba una prueba sin haber visto la versión final. Un traspaso tiene un emisor, un receptor, un formato y una condición de aceptación.
 
-**Contraejemplo.** «Revisar que todo esté bien.» No se puede terminar ni demostrar, y quien lea el informe creerá que se miró lo que no se miró.
+Define también cómo se decide ante un desacuerdo. Si la autora y la editorial de destino discrepan sobre una adaptación, ¿quién tiene la última palabra según el contrato? Dejarlo sin responder significa resolverlo en el peor momento.
 
-### Reunir la evidencia
+### Portada y resumen ejecutivo
 
-La **evidencia** es lo que permite a otra persona comprobar una afirmación sobre el proceso o la obra. Pide, por orden: la versión que se va a publicar; las versiones anteriores; el registro de uso de herramientas, si existe; las fuentes del autor, notas y fotografías; contratos, permisos y licencias; la declaración de uso; y las condiciones de la herramienta en la fecha de uso, si hay datos sensibles en juego.
+Empieza con una página que responda qué se propone, dónde, por qué, cuánto cuesta y cuándo, qué se pide aprobar y qué está aún sin resolver. Quien aprueba debe poder leer solo esta página y saber si tiene que leer más. No ocultes las dudas al final: las que bloquean van aquí.
 
-No toda evidencia pesa igual.
+### Mercado y motivo
 
-![Cuatro niveles de evidencia, desde el recuerdo de quien participó hasta el archivo versionado y la fuente original que cualquiera puede volver a comprobar](../../../assets/diagramas/clases/32-19-2.svg)
+Resume el análisis: la pregunta, el criterio de éxito, los mercados comparados, el elegido y la razón, los comparables con fecha y los supuestos. Señala qué prueba barata se hará antes de comprometer mayor gasto. No copies cifras sin origen.
 
-La figura ordena la fuerza. El recuerdo orienta pero se reescribe solo; la anotación hecha después se redacta sabiendo ya qué se busca; el registro del momento es mucho mejor; y las versiones y fuentes originales permiten comprobar de nuevo. Lo que sostiene es que en el informe cada conclusión debe decir en qué se apoya. No vale como jerarquía absoluta: un registro puede estar incompleto o editado, y un recuerdo detallado puede llevarte a la prueba decisiva.
+### La editorial de destino como parte del equipo
 
-Al recibir material, haz una copia y trabaja sobre ella. Anota qué recibiste, de quién y cuándo. Si el historial de conversaciones contiene datos personales o cosas ajenas al libro, pide solo lo pertinente y protege lo que recibas.
+Cuando la edición la publica una editorial local, el dossier debe distinguir qué decide cada parte. Normalmente ella fija precio, formato, cubierta, calendario de producción y promoción dentro de lo que permita la licencia; tú y la autora conservan lo que el contrato reserve, por ejemplo la aprobación de la traducción, de la cubierta o de cambios de título. Anota esas reservas con su plazo de respuesta, porque una aprobación sin plazo detiene el proyecto.
 
-### Reconstruir qué se hizo
+No presupongas que tus criterios de calidad serán los suyos. Comparte tu glosario y las notas de decisión como apoyo, pide su guía de estilo y acuerda cómo se resuelven las diferencias. Pide también los datos que necesitas para tus propios registros: identificador, precio, fecha de publicación, tirada prevista si la comunican y forma de informar ventas. Si no los pides en el acuerdo, después cuesta obtenerlos.
 
-Con la evidencia, arma una tabla por elementos o por apartados: quién lo creó, qué intervención automática hubo, qué revisión humana consta y con qué respaldo. Admite un cuarto estado que mucha gente evita: **no determinable**.
+Para el caso en que publiques tú la edición extranjera, la sección cambia: debes describir quién distribuye, dónde se almacena, cómo se gestionan devoluciones, quién atiende a las librerías en el idioma local y qué obligaciones legales asumes en ese país. Si no tienes respuesta para alguna, es un bloqueo, no un detalle.
 
-Comparar versiones es la técnica más útil. Una herramienta de control de cambios muestra qué apareció entre una fecha y otra. Un apartado que surge entero, sin borradores ni notas, y que coincide con una salida del historial exportado, tiene una historia clara. Uno que surge entero sin historial es una señal para revisar, no una prueba de origen: pudo escribirse en otro programa o pegarse desde las notas.
+### Derechos y acuerdos
 
-No confundas reconstrucción con sospecha. El objetivo es dirigir la comprobación. Lo que tiene poca historia y alto riesgo se revisa a fondo, venga de donde venga.
+Indica quién es titular, qué se licencia (idioma, territorio, formatos, plazo), qué materiales de terceros hay (fotografías, poemas, mapas) y qué permisos faltan. Si la autora envió un correo entusiasta, anótalo como contacto, no como licencia. Incluye la lista de dudas para asesoría legal. No es asesoría legal, y lo que sea jurídico debe resolverlo un profesional.
 
-### Preguntar a quienes participaron
+### La muestra como prueba de decisiones
 
-Las personas saben cosas que ningún archivo registra: que un capítulo se escribió en un tren, que las distancias salieron de una aplicación del teléfono, que la herramienta se usó para «completar» un apartado cuando faltaban notas. Una conversación bien llevada ahorra horas.
+La muestra no es solo un adelanto: es la forma más barata de descubrir problemas. Elige pasajes que contengan las dificultades reales del libro: un diálogo con tratamientos, un párrafo con medidas, una referencia cultural, un juego de palabras, un fragmento técnico y una página con un diseño especial. Si la muestra solo incluye la introducción, ocultará lo que costará.
 
-Llévala sin tono de interrogatorio. Explica para qué es la auditoría y qué pasará con lo que se cuente. Pregunta por hechos y por secuencias, no por etiquetas. «¿Cómo escribiste el capítulo 9? ¿Qué tenías delante? ¿Qué pasó con lo que te devolvió?» rinde más que «¿usaste IA?». Deja espacio para decir «no me acuerdo», que es una respuesta valiosa. Anota las respuestas como declaraciones y busca después la evidencia que las apoye o las contradiga.
+Acompáñala de una nota de decisiones de una página: la variedad de portugués, el tratamiento al lector, cómo se tratan los nombres de plantas, qué se convierte y qué se explica. Quien aprueba podrá discutir decisiones y no solo gustos. Pide a una lectora del mercado que señale lo que no suena natural, lo que no entiende y lo que le extraña, y registra su respuesta como testimonio de una persona, no de un país.
 
-Si alguien cambia su versión al ver un documento, no lo presentes como mentira. La memoria de un proceso de meses es poco fiable para todos, y precisamente por eso se quiere registro.
+El **glosario** nace aquí. Empieza con los términos que aparecen en la muestra, con estado propuesto, y apruébalos antes de la traducción completa. Para un libro de huertos, los nombres de plantas merecen atención: el nombre común cambia entre regiones y a veces una especie tiene varios. Anota el nombre científico cuando ayude a identificar sin error, y verifícalo en una fuente botánica.
 
-### Imágenes, mapas, índice y textos de venta
+### Texto y adaptación
 
-La auditoría suele quedarse en el cuerpo del libro y olvida lo que más se ve. En las **imágenes**, comprueba que representen lo que dice el pie, que no tengan elementos imposibles, que estén identificadas como generadas o retocadas cuando corresponda y que cada una tenga su permiso. Una fotografía «mejorada» que borra una barandilla o un escalón cambia la información, no solo la estética.
+Describe quién traducirá y con qué perfil, qué nivel de revisión, cómo se gestionará la coherencia y qué herramientas se usarán, incluida la declaración de IA si procede. Incluye una muestra traducida de unas páginas representativas, no solo de las fáciles.
 
-En **mapas y esquemas**, contrasta nombres, escalas, sentidos y leyendas con una fuente. Un dibujo generado puede parecer un mapa sin serlo. En el **índice**, verifica una muestra de entradas contra las páginas finales. En **sinopsis, contracubierta, palabras clave y anuncios**, busca promesas que el libro no cumple y datos que ya se corrigieron dentro.
+El **glosario** es obligatorio: términos, nombres, unidades, tratamientos, decisiones de transliteración si hay otra escritura, con estado y razón. La **lista de adaptaciones** recoge qué cambia, qué se mantiene y qué se explica, con su motivo. Señala los pasajes sensibles y cómo se decidirán.
 
-Y la **accesibilidad** del propio producto: si las descripciones de imágenes se generaron, lee cada una con la imagen delante. Una descripción fluida puede describir otra cosa, y quien depende de ella no tiene forma de saberlo.
+### Lo que el libro pide al objeto
 
-### Comprobar datos y citas
+Las decisiones de texto tienen consecuencias físicas. Si el portugués de la muestra resulta más largo que el original, las cajas del diseño ilustrado pueden desbordarse; hay que decidir si se ajusta el cuerpo, se redibuja la página o se condensa el texto, con la autora. Mide la expansión en la muestra, no la supongas. Las fotografías con letreros en español pueden necesitar retoque o una leyenda, y eso depende de los permisos sobre las imágenes.
 
-Extrae las afirmaciones comprobables: cifras, fechas, nombres, lugares, distancias, horarios, citas, referencias y afirmaciones de hecho de las que alguien podría depender. Numéralas. Para cada una busca la fuente y da un veredicto: confirmada, incorrecta, no verificable o desactualizada.
+Si la edición es digital, define formato, accesibilidad, idioma declarado y fuentes. Si es impresa, papel, encuadernación y tirada preliminar. Cada una tiene proveedor, plazo y costo que conviene confirmar con presupuesto escrito y fecha de validez. Una cotización vence; anota hasta cuándo sirve.
 
-En referencias y citas la comprobación tiene dos niveles. Primero, que la obra exista, con ese autor, título y año. Segundo, que diga lo que se le atribuye. El segundo nivel se salta a menudo y es donde se esconden los errores más finos: una referencia real que no sostiene la frase a la que acompaña.
+### Los anexos, uno por uno
 
-Los datos que cambian, como horarios, tarifas o estado de un camino, necesitan además fecha. Un dato correcto el año pasado puede ser falso hoy, con o sin IA.
+El cuerpo del dossier se lee entero; los anexos se consultan. El **glosario** lleva término, equivalente, estado, fuente y razón. La **tabla de ediciones** lleva producto, idioma, formato, identificador, territorio, moneda, precio, impuesto, derechos y fecha. El **calendario** lleva tarea, predecesor, duración, responsable y fecha prevista. El **presupuesto** lleva partida, cifra, origen y fecha. El **registro de riesgos** lleva riesgo, señal, respuesta y responsable. La **declaración de IA**, cuando corresponda, lleva lo que ya viste.
 
-### Qué fuente vale para cada afirmación
+Usa los mismos nombres y códigos en todos. Si el calendario llama «edición BR» a lo que la tabla llama «portugués», alguien creerá que son dos cosas. Al final, haz una búsqueda cruzada: cada producto de la tabla debe aparecer en el calendario y en el presupuesto, y cada derecho necesario en la sección de derechos.
 
-No toda comprobación vale lo mismo, y conviene decidirlo por tipo de dato. Para una fecha histórica o un cargo, busca el documento de la institución o una obra de referencia reconocible. Para el texto de una norma, la publicación oficial. Para el horario o el estado de un lugar, quien lo gestiona, con fecha. Para lo físico, como un desnivel o la anchura de un paso, a veces la única prueba es medirlo o una visita documentada con fotografías.
+### Objeto y ficha
 
-Desconfía de la confirmación circular. Si la herramienta dio un dato y al buscarlo encuentras cinco páginas que lo repiten con las mismas palabras, quizá las cinco beben del mismo origen, o fueron generadas. Sigue la cadena hasta alguien que pueda saberlo de primera mano. Y no pidas a la misma herramienta que confirme lo que dijo: no es una fuente, y su respuesta afirmativa no añade nada.
+Los requisitos tipográficos declaran idioma y escritura, fuentes con cobertura y licencia, dirección, reglas de corte y pruebas necesarias. Los metadatos y precios incluyen ediciones, identificadores, idioma, moneda, precio con o sin impuesto, territorios y fechas. Recuerda que cada edición en otro idioma necesita su propio ISBN.
 
-En `comprobaciones.md`, cada fila lleva la afirmación literal, su ubicación, la fuente consultada, la fecha, el veredicto y quién comprobó. Si el veredicto es «confirmada», otra persona debe poder llegar a la misma fuente con esos datos. Cuando dos fuentes serias se contradicen, el veredicto no es elegir la que conviene: es anotar la discrepancia y decidir cómo se redacta en el libro, quizá diciendo que las fuentes difieren.
+### Calendario: dependencias, no deseos
 
-### Muestrear sin engañarse
+Un calendario útil muestra qué depende de qué. No pongas fechas sueltas: pon duración y predecesores. La traducción depende de la licencia; la maquetación, del texto revisado; la impresión, de la prueba aprobada; la publicación, de los metadatos enviados con antelación. Añade márgenes donde hay esperas que no controlas, como respuestas de terceros.
 
-En una obra larga quizá no puedas comprobar todo. El **muestreo** es legítimo si se declara y se diseña. Combina tres partes: todo lo de riesgo alto, sin excepción; una muestra al azar del resto, escogida por un procedimiento que no sea «lo que me llamó la atención», como numerar las afirmaciones y sortear; y una muestra dirigida a los apartados con peor historia documental.
+El **camino crítico** es la cadena de tareas cuya demora retrasa la fecha final. Identificarla te dice dónde vigilar. Si la licencia tarda un mes más y está en el camino crítico, todo se mueve un mes.
 
-Fija una regla de ampliación: si en la muestra aleatoria aparece un error grave, se revisa todo el bloque del que procede. Y escribe la consecuencia honrada: lo no revisado queda sin opinión. «No se hallaron errores en las 40 afirmaciones comprobadas de 310» es una frase correcta. «La obra no contiene errores» no lo es.
+### Presupuesto con supuestos
 
-### Las afirmaciones que no parecen datos
+Lista partidas: derechos, traducción, revisión, corrección de pruebas, adaptación, fuentes, maquetación, producción, envío, metadatos, promoción, asesoría, contingencia. Para cada una, cifra, origen (presupuesto recibido, tarifa propia, estimación) y fecha. No inventes tarifas como si fueran del mercado. La contingencia es una decisión tuya; explica cuánto y por qué.
 
-Al extraer lo comprobable, es fácil recoger solo números y nombres propios. Se escapan frases que afirman algo sin una sola cifra: «el camino está bien señalizado», «los expertos recomiendan», «es seguro para niños», «la mayoría de los visitantes». Cada una promete algo que alguien debió saber.
+Luego calcula el ingreso neto por ejemplar y cuántos ejemplares hacen falta para recuperar la inversión. Si ese número supera lo que crees posible vender, el plan necesita cambiar, y es mejor saberlo aquí.
 
-Para cazarlas, lee preguntando quién lo sabe y cómo. Las atribuciones sin sujeto, como «se dice» o «diversos estudios muestran», piden un estudio concreto o la retirada de la frase. Las generalizaciones piden un alcance. Las garantías de seguridad casi siempre piden ser sustituidas por una descripción de lo observado: en lugar de «es seguro», «en la visita de tal mes no había desniveles junto al río; las condiciones cambian con las lluvias». Es un texto más modesto y mucho más útil para quien decide.
+### Ejemplo de cálculo con escenarios
 
-### Sesgos, derechos y datos personales
+Con cifras ficticias: inversión fija de 6.000 unidades monetarias (muestra, traducción, revisión, maquetación y asesoría), costo por ejemplar impreso de 3 y neto por ejemplar después de descuentos de 8. Cada ejemplar aporta 5 para recuperar la inversión, así que hacen falta 1.200 ejemplares. En el escenario adverso el neto cae a 7 y el costo sube a 3,50: cada ejemplar aporta 3,50 y hacen falta 1.715. En el favorable el neto es 8,50 y el costo 2,80: aporta 5,70 y hacen falta 1.053.
 
-Más allá de los datos, revisa tres cosas.
+La lectura es más útil que la cifra: el resultado es muy sensible al costo y al neto, así que conviene cerrar pronto la cotización de imprenta y confirmar los descuentos. Estos números no incluyen regalías; si tu modelo las tiene, deben descontarse del aporte antes de calcular, y eso cambia todo. Di siempre qué incluye y qué no la operación.
 
-**Representación.** Busca quién aparece haciendo qué, quién queda fuera y qué se da por normal. En una guía de accesibilidad, mira si las personas con discapacidad figuran como quienes deciden y disfrutan o solo como receptoras de ayuda, y si «accesible» se reduce a la silla de ruedas, olvidando vista, oído o comprensión. La clase Sesgos y representación en modelos amplía el método.
+### Calcular con holgura: el escenario malo
 
-**Derechos.** Para cada imagen, mapa, fragmento citado o texto ajeno: autor, permiso, alcance. Para lo generado: qué herramienta, qué condiciones y si la editorial necesita exclusividad que no puede asegurar. Busca las frases muy distintivas para detectar copias evidentes, sabiendo que una búsqueda negativa no prueba originalidad.
+Un presupuesto que solo muestra un escenario es un deseo con decimales. Construye al menos tres: el esperado, uno favorable y uno adverso. Cambia pocas variables y hazlo a la vista: el número de ejemplares, el precio neto, el plazo, el costo de papel o el tipo de cambio. Muestra cuántos ejemplares se necesitan en cada uno para recuperar la inversión.
 
-**Datos personales.** Nombres, fotografías, testimonios, ubicaciones. Comprueba que haya base para publicarlos y averigua si se enviaron a servicios externos durante el proceso. Esto último no se arregla corrigiendo el libro y puede requerir asesoría; depende de la ley aplicable.
+No inventes probabilidades para los escenarios si no tienes de dónde sacarlas. Di qué señal te haría pensar que estás en el adverso: menos preguntas de editoriales de las previstas, una cotización más alta, una respuesta legal desfavorable. Y decide de antemano qué harás: reducir tirada, cambiar formato, aplazar o cancelar. Decidirlo con la cabeza fría es más fácil que hacerlo cuando ya hay facturas.
 
-### Párrafos sin revisar
+Recuerda que el flujo de caja importa tanto como el total. Pagar la traducción al inicio y cobrar la primera regalía más de un año después puede ser inviable aunque las cuentas finales cierren. Anota en el calendario cuándo sale y cuándo entra el dinero.
 
-Hay señales de material que entró sin lectura: restos de la conversación, como «claro, aquí tienes el texto»; marcadores sin rellenar; cambios bruscos de tratamiento o de unidades; repeticiones casi literales entre apartados; descripciones que valdrían para cualquier lugar.
+### Riesgos
 
-Trátalas como indicios de falta de revisión, que es lo que puedes demostrar o descartar, y no como prueba de autoría automática. Un párrafo genérico escrito por una persona cansada es el mismo problema editorial.
+Cada riesgo con probabilidad y efecto en tus palabras, señal de aviso, respuesta prevista y responsable. Ejemplos: la licencia no llega a tiempo; la muestra no convence; la fuente no cubre un carácter; el costo de papel sube; la traductora no puede cumplir. No escribas veinte riesgos genéricos; los cinco que de verdad pueden tumbar el proyecto.
 
-### La declaración frente a los hechos
+### Plan de calidad y revisión
 
-Compara la declaración de uso con la tabla reconstruida. Tres resultados son posibles: coincide; dice menos de lo que consta; o dice cosas que la evidencia no permite confirmar. La segunda obliga a corregirla y a revisar lo ya declarado a plataformas. La tercera se anota como no confirmado.
+Define quién coteja, quién corrige pruebas, qué se comprueba en cada paso y con qué criterio se acepta. Indica la revisión de una persona que conozca el mercado y, en escrituras que el equipo no lee, de una persona competente en esa lengua. Fija cómo se devuelven las correcciones a la memoria y al glosario.
 
-Redacta la versión corregida con hechos concretos: qué herramienta, en qué elementos, para qué, con qué revisión. La plantilla de declaración de uso de IA del repositorio ofrece la estructura.
+### Cómo citar dentro del dossier
 
-### Escribir un hallazgo
+Cada dato que no venga de tu propio trabajo necesita origen: quién lo publica, título, fecha de publicación o de consulta y qué mide. Para lo que recibiste de una persona, quién lo dijo, en qué rol y cuándo, con su permiso para citarlo. Para lo que calculaste, los datos de entrada y la operación. Si un dato no puede rastrearse, no lo incluyas como hecho.
 
-Un **hallazgo** bien escrito tiene cinco partes. El **hecho** observado, con su ubicación. El **criterio** que no cumple. La **evidencia**. La **consecuencia** posible. La **acción** recomendada, con responsable y plazo.
+La norma, el estándar o la política de una plataforma cambian. Junto a ellos escribe «consultado el» y la fecha. Si no abriste la fuente, dilo: «sugerida, pendiente de consulta». Un dossier honesto tiene menos certezas visibles y más utilidad que uno que presenta todo en tono definitivo.
 
-Compara. «El capítulo 9 está raro y parece de IA.» Frente a: «Cap. 9, apartado 2: se afirma que el sendero es apto para silla de ruedas en todo su recorrido. Criterio: toda afirmación de accesibilidad con respaldo. Evidencia: las fotografías del autor muestran tres escalones; no consta visita posterior. Consecuencia: riesgo para quien planifique la salida. Acción: retirar la afirmación hasta comprobarlo en el lugar; responsable, el autor con la editora».
+### La declaración de IA y la confidencialidad dentro del plan
 
-La segunda versión no menciona la IA porque no hace falta. El problema es el mismo sea cual sea el origen. El origen importa en la recomendación de proceso.
+Si el proyecto prevé usar herramientas de traducción automática o asistentes, el dossier debe decir para qué, en qué parte del proceso, con qué permiso y quién revisará. No basta con una frase al final. Para cada uso, indica qué texto se enviará, a qué servicio y bajo qué condiciones que hayas leído, y si la autora o la editorial de destino lo autorizan. Cuando no haya permiso, la respuesta es no usarlo. La declaración se rellena a medida que se trabaja, con la plantilla del programa.
 
-La misma disciplina vale para lo que encuentras fuera del alcance. Mientras revisas los capítulos finales puede aparecer un error en el segundo, que no entraba. No lo ignores ni amplíes la auditoría sin decirlo: anótalo en un apartado aparte, comunícalo a quien decide y deja que resuelva si se revisa también. Así el informe sigue diciendo con exactitud qué se examinó y nada útil se pierde por no encajar en el plan.
+La confidencialidad alcanza también a otros datos. El manuscrito inédito, las cifras de ventas, los contratos y los datos de contacto de lectoras consultadas no deben circular por canales sin control. Decide quién tiene acceso a la carpeta del proyecto, cómo se nombran los archivos y qué se elimina al terminar, respetando lo que la ley aplicable y los contratos obliguen a conservar.
 
-### Priorizar
+### Accesibilidad desde el plan, no después
 
-![Matriz de cuatro cuadrantes que cruza la gravedad de un hallazgo con su extensión en la obra para ordenar las acciones correctivas](../../../assets/diagramas/clases/32-19-3.svg)
+Si habrá edición digital, las decisiones de accesibilidad condicionan la producción: estructura de encabezados, texto alternativo para las fotografías y dibujos en el idioma de la edición, tablas reales, idioma declarado y orden de lectura. El texto alternativo no se traduce a ciegas: describe la imagen en su contexto y quizá necesite adaptarse. Presupuesta su redacción y revisión, y no declares en los metadatos características que no hayas comprobado.
 
-La matriz ordena por gravedad y extensión. Sostiene que un fallo grave y aislado obliga a buscar otros iguales, porque rara vez está solo, y que muchos fallos leves apuntan al procedimiento. Deja de valer si la gravedad se decide por lo vistoso: una frase torpe llama más la atención que una distancia equivocada, y la segunda es peor.
+### Clasificar lo que afirmas
 
-Acompaña la prioridad con una recomendación clara sobre la publicación: puede publicarse, puede publicarse tras corregir lo señalado, o no debe publicarse todavía. La decisión es de la dirección; si decide publicar contra la recomendación, queda anotado quién y por qué.
+![Cuatro cuadrantes que cruzan si algo está verificado con si es crítico para decidir, para saber qué resolver antes de avanzar](../../../assets/diagramas/clases/32-19-3.svg)
 
-### Contar lo encontrado
+Antes de cerrar, pasa cada afirmación importante por la matriz. La casilla «sin verificar y crítico» no puede quedar vacía por olvido: si algo ahí bloquea el proyecto, se resuelve antes de gastar. La matriz reduce la tentación de tratar todo igual. No sustituye el juicio sobre qué es crítico; pregúntate qué cambiaría tu decisión si fuera falso.
 
-El informe lo leerá alguien con poco tiempo que debe decidir. Empieza por un resumen de pocas líneas: recomendación, hallazgos graves, lo que no se pudo comprobar y lo que hace falta decidir. Después el detalle.
+### El orden de trabajo
 
-Usa un lenguaje que describa sin calificar a personas. «La referencia 14 no se localizó» y no «el autor inventó una referencia». Distingue en cada frase lo observado de lo que infieres. Y antes de cerrar, deja que quien escribió la obra vea los hallazgos y aporte lo que tenga: puede mostrar la fuente que no encontrabas. Sus observaciones se incorporan, también cuando no cambian la conclusión.
+![Secuencia de seis pasos para construir el dossier: elegir título y mercado, verificar derechos, muestra y glosario, requisitos técnicos, cálculo y calendario, y prueba con lector externo](../../../assets/diagramas/clases/32-19-2.svg)
 
-### Cerrar: seguimiento y causas
+El flujo pone los derechos en segundo lugar, antes de invertir en texto. Permite, sin embargo, una muestra previa acotada, que muchas editoriales usan para decidir, siempre que se acuerde y se pague. El último paso, la prueba de ejecución, es el que convierte un documento bonito en un plan.
 
-La auditoría no termina al entregar. Comprueba cada corrección en el archivo final, no en la promesa. Busca si la misma afirmación aparece en sinopsis, índice o materiales de promoción. Revisa que arreglar una cosa no rompiera otra.
+### Cuándo está terminado
 
-Pregunta después por la causa. ¿No había registro? ¿Nadie verificó los datos de los últimos capítulos porque se acababa el plazo? ¿El contrato no decía nada? Cada causa lleva una medida para el siguiente libro. Esa es la parte que convierte un susto en una mejora.
+Un dossier no está terminado cuando tiene todas las secciones, sino cuando cada sección dice algo verificable o declara que no puede decirlo todavía. Haz tres lecturas distintas. La primera, de coherencia: nombres, fechas, productos y cifras coinciden entre cuerpo y anexos. La segunda, de fuentes: cada dato tiene origen y fecha, o está marcado como supuesto. La tercera, de acción: cada bloqueo tiene responsable y fecha límite, y la primera semana de trabajo está descrita con suficiente detalle para empezar el lunes.
+
+No persigas la perfección. Un dossier que intenta prever todo se vuelve ilegible y envejece antes de usarse. Prefiere pocas decisiones bien razonadas y un mecanismo claro para revisarlas. La fecha de revisión forma parte del documento.
+
+### Cómo presentarlo para que se apruebe o se rechace bien
+
+La reunión de aprobación no es para leer el dossier en voz alta. Envíalo con antelación, pide que lean la portada y los bloqueos, y prepara tres preguntas que necesitas que respondan. Si alguien pide aprobar «con cambios», escribe cuáles, quién los hace y cuándo se vuelve a presentar. Una aprobación verbal que nadie registra reaparece semanas después como malentendido, casi siempre cuando ya hay dinero comprometido y nadie recuerda con exactitud qué condiciones se pusieron. Anota quién estuvo, qué se decidió, qué quedó pendiente y con qué plazo, y manda ese resumen a los presentes el mismo día.
+
+Acepta que la respuesta puede ser no. Si el dossier ha hecho visible que el proyecto no se sostiene, ha cumplido su función. La tentación de ajustar supuestos hasta que las cifras salgan bien es fuerte; resístela, y pide a otra persona que te avise cuando la veas aparecer. Si cambias un supuesto después de ver el resultado, di cuál, por qué y con qué información nueva.
+
+### Formato y control de versiones
+
+Un dossier cambia. Guarda versión y fecha, anota quién cambió qué y por qué, y mantén anexos separados para lo que se actualiza más: glosario, tabla de ediciones y calendario. Evita copiar el mismo dato en tres lugares; cita la fuente única.
+
+### Cómo se lee un dossier ajeno
+
+Si recibes un dossier para revisar, no empieces por la primera página. Busca primero las tres cosas que más rápido revelan su solidez: los bloqueos declarados, el origen de las cifras y las dependencias del calendario. Luego mira si la muestra incluye pasajes difíciles y si el glosario se usa. Por último, comprueba si el documento dice qué haría que se abandonara el proyecto. Un texto que no tiene respuestas negativas suele estar defendiendo una decisión ya tomada. Devuelve observaciones con lugar, problema y propuesta, como aprendiste al cotejar, y no como una opinión general.
+
+### Una revisión cruzada al final
+
+Antes de entregar, pide a tres personas que miren cosas distintas. La traductora revisa que las decisiones de texto y el glosario coincidan con lo que puede hacer. La diseñadora, que los requisitos técnicos y el calendario de maquetación sean posibles. Quien lleva derechos o la asesoría, que ninguna frase del dossier prometa algo que el contrato no permite. Registra sus observaciones en una tabla con sección, problema, propuesta y decisión. Las que no aceptes deben quedar con la razón. Esta revisión no sustituye a la prueba de ejecución: la primera busca errores de especialidad y la segunda, huecos de comprensión. Las dos juntas atrapan la mayor parte de lo que de otro modo aparecería en la semana diez.
 
 ## Ejemplo guiado
 
-Todo es ficticio: la obra, las personas, los senderos y las cifras.
+### Caso 1: el resumen ejecutivo de Puente Alto
 
-**Antes.** La nota de Daniel: «Usé IA para redacción y algunas ideas. Revisado». La primera reacción de Mateo es leer el final buscando frases «de máquina».
+Todo es ficticio. «Proponemos licenciar y publicar *El huerto de la azotea* en portugués para un público de Brasil, mediante una editorial local, porque encontramos cuatro comparables de huertos urbanos y una editorial interesada en recibir la muestra. Pedimos aprobar la muestra traducida de veinte páginas y la consulta legal sobre fotografías. Bloqueo: los derechos de tres fotografías no están aclarados. Sin resolver: precio de la editorial local. Fecha de decisión: dentro de seis semanas.»
 
-A la media hora tiene subrayadas quince frases que le suenan artificiales y ninguna comprobada. Varias son de capítulos que, según las versiones, Daniel escribió antes de usar la herramienta. Cambia de método.
+Fíjate en que no promete ventas. Dice qué se sabe, qué se pide y qué falta.
 
-**Después.** Alcance acordado con Lucía: capítulos 8 a 12, texto, mapas, descripciones de accesibilidad y declaración. Fuera: estilo general y los capítulos 1 a 7, salvo una muestra. Criterios, los de arriba.
+### Caso 2: derechos y materiales
 
-Evidencia: cinco versiones fechadas; historial de conversaciones exportado que cubre los capítulos 10 y 11, no el 8, 9 ni 12; carpeta de fotografías; notas de visitas de seis de los ocho senderos.
+La tabla de derechos distingue texto de la autora, fotografías de una fotógrafa, un poema ajeno citado al inicio y un mapa de la azotea dibujado por la diseñadora. Para cada uno, titular, alcance de lo que se tiene y lo que falta. El poema no está autorizado para otra lengua; decisión provisional: sustituir por un epígrafe propio de la autora, si ella lo aprueba, o quitarlo. Se registra como riesgo.
 
-Reconstrucción, extracto:
+### Caso 3: el calendario que se corrige solo
 
-| Apartado | Historia documentada | Intervención | Respaldo de campo |
-| --- | --- | --- | --- |
-| Cap. 9 | Aparece completo entre dos versiones | No determinable | Fotos, sin notas |
-| Cap. 10 | Coincide en gran parte con salidas del historial | Generado y editado poco | Notas de visita |
-| Cap. 12 | Borradores sucesivos | No determinable | Sin fotos ni notas |
+Primera versión: impresión en la semana diez y firma en la doce. Corrección: firma, semanas uno a cuatro, con dos de margen; muestra, en paralelo; traducción completa, semanas cinco a doce; cotejo, trece a quince; maquetación y pruebas, dieciséis a diecinueve; metadatos enviados en la diecisiete; impresión, veinte a veintidós; publicación en la veintiséis. Las duraciones son supuestos del equipo, no estándares. El camino crítico pasa por firma, traducción, cotejo, pruebas e impresión. Antes: imposible. Después: una secuencia con dependencias y margen, que puede discutirse.
 
-Comprobación: todas las afirmaciones de accesibilidad y distancias de los cinco capítulos, 64 en total; del resto, una muestra sorteada de 30.
+### Caso 4: la prueba de ejecución
 
-Tres hallazgos. Primero, el de los escalones, grave. Segundo, en el capítulo 10, una fuente citada con título y año que Mateo no encuentra en catálogos ni en la web del organismo que se le atribuye; se marca como no verificable y se pide al autor el original. Daniel no lo tiene: venía de una respuesta de la herramienta. Se elimina y, por la regla de ampliación, se revisan todas las referencias del libro, donde aparece otra igual. Tercero, el capítulo 12 describe dos recorridos para los que no hay visita ni fuente. No se puede afirmar que sean falsos. No se puede publicar como comprobado.
+Adriana entrega el dossier a Mara Ortiz, colega ficticia sin contexto, y le pide que diga qué haría mañana y qué no podría. Mara encuentra que no sabe quién aprueba la muestra, que el glosario no dice la variedad y que dos cifras del presupuesto no tienen origen. Adriana completa. El dossier no estaba mal: estaba incompleto de una forma que solo un lector externo veía.
 
-Recomendación: no enviar a imprenta. Acciones: visita o fuente oficial para el capítulo 12, o suprimirlo; corrección del 9; eliminación de las referencias; declaración reescrita. Causas: no hubo registro desde el principio, los capítulos finales se escribieron contra el plazo y nadie pidió fuentes de campo.
+### Caso 5: la contradicción escondida
 
-Lucía retrasa la imprenta. Dos semanas después Mateo comprueba cada corrección en el archivo final y descubre que la contracubierta aún promete «ocho rutas totalmente accesibles». Es la frase que más gente iba a leer.
+La tabla de ediciones de Puente Alto dice que la edición en portugués será digital y también impresa; el presupuesto solo contempla impresión. El calendario nombra una fecha de publicación digital anterior a la prueba de accesibilidad. Procedimiento: listar cada producto con todos sus usos en los anexos; detectar ausencias; preguntar a quien decide cuál es el alcance real; corregir la fuente única y regenerar. Antes: tres documentos que parecían completos. Después: alcance declarado, digital aplazada a una segunda fase y la razón escrita. Ninguna sección estaba equivocada por sí sola; el error estaba entre ellas.
 
-### Segundo caso: auditoría por incidente
+### Caso 6: el riesgo que sí ocurre
 
-Meses después de otro libro, también inventado, una lectora escribe: en la biografía breve de una botánica local se dice que dirigió un jardín que, según el archivo municipal que ella consultó, nunca dirigió.
+A la semana siete, la fotógrafa responde que no autoriza el uso en la edición extranjera. El dossier ya preveía este riesgo con señal y respuesta: si no hay autorización en la semana seis, se sustituyen las tres fotografías por ilustraciones de la diseñadora, con costo presupuestado como contingencia, y la maquetación se desplaza una semana. Adriana actualiza el calendario, avisa a la editorial de destino y registra el cambio con fecha. El proyecto sigue porque la respuesta estaba decidida antes del problema.
 
-El alcance es estrecho al principio. Mateo localiza la frase, busca su historia y encuentra en el registro que el párrafo salió de una petición de resumen sobre notas de la autora. En las notas pone «colaboró en el jardín». La herramienta escribió «dirigió» y la revisión, centrada en estilo, no lo cotejó.
+### Qué aprende Adriana
 
-Ya tiene el hecho, el criterio y la causa probable. Entonces amplía: busca en el mismo registro todos los párrafos obtenidos a partir de notas y compara cada verbo que atribuye un cargo, un logro o una fecha con la nota de origen. Encuentra dos casos más, menores: «fundó» donde decía «participó en la creación», y un año redondeado.
-
-Las acciones son tres: corregir los archivos disponibles y anotar la fe de erratas para lo impreso; contestar a la lectora agradeciendo y explicando qué se corrigió, sin culpar a nadie ni a ninguna máquina; y añadir al procedimiento que todo resumen de notas sobre personas se coteje frase por frase. El caso muestra que una auditoría puede empezar pequeña y crecer siguiendo una causa, sin revisar el libro entero.
+Al cerrar el proyecto ficticio, Adriana anota que el error inicial no fue de ningún área, sino de no haber pedido un documento común. La próxima vez empezará por la tabla de dependencias y la lista de derechos, y dejará el diseño de cubierta para cuando existan. También decide que cada cifra entre en el presupuesto con un campo de origen obligatorio, porque fue la falta de ese campo lo que permitió que una conversión de moneda pasara por cálculo. Y escribe una regla que parece menor: antes de aprobar, alguien ajeno al proyecto lee el dossier y dice qué haría el lunes.
 
 ## Práctica
 
-**Materiales.** Una obra o capítulo de entre dos y cinco mil palabras con algún uso de herramientas, propio o preparado con datos inventados y errores conocidos; sus versiones y notas; la plantilla de declaración.
+**Taller: tu dossier.** Materiales: un título real propio o ficticio, las plantillas del repositorio para derechos y declaración de IA, una hoja de cálculo y alguien que haga de lector externo. Tiempo estimado: ocho horas repartidas en tres o cuatro sesiones.
 
-**Paso 1 (15 minutos).** Escribe `alcance.md`: qué entra, qué no, criterios, quién recibe el informe y si hay independencia.
+1. (45 min) Portada y resumen provisional, con lo que aún no sabes.
+2. (60 min) Mercado: pregunta, comparables, supuestos y prueba.
+3. (60 min) Derechos: titulares, alcance, materiales y dudas.
+4. (90 min) Muestra de texto, glosario y adaptaciones.
+5. (60 min) Requisitos tipográficos y prueba de fuentes.
+6. (60 min) Metadatos y precios por edición.
+7. (60 min) Calendario con dependencias y presupuesto con origen.
+8. (30 min) Riesgos, plan de revisión y declaración de IA.
+9. (30 min) Prueba de ejecución y correcciones.
 
-**Paso 2 (20 minutos).** Inventaría la evidencia y clasifica su fuerza.
-
-**Paso 3 (20 minutos).** Reconstruye la historia por apartados, incluyendo lo no determinable.
-
-**Paso 4 (45 minutos).** Extrae y numera las afirmaciones. Comprueba las de riesgo y una muestra sorteada. Anota fuente y veredicto en `comprobaciones.md`.
-
-**Paso 5 (20 minutos).** Revisa representación, derechos, datos personales y declaración.
-
-**Paso 6 (30 minutos).** Redacta `auditoria.md` con hallazgos de cinco partes, prioridad, recomendación, límites y causas.
-
-**Entregables:** `alcance.md`, `comprobaciones.md` y `auditoria.md`.
+Entregables: `dossier-localizacion.md`, `glosario.csv`, `ediciones-por-territorio.csv`, `calendario-presupuesto.csv`, `riesgos.md` y `declaracion-uso-ia.md` cuando corresponda.
 
 ## Ejercicios
 
-**1. Alcance.** Acota «audita mi libro» para un recetario de 200 páginas con dos días disponibles.
-*Criterio de aceptación:* prioriza por riesgo, dice qué queda fuera y fija criterios. *Pista:* alérgenos, cantidades y tiempos de cocción antes que estilo.
+### 1. Resumen en una página
 
-**2. Reescribe el hallazgo.** «Las referencias dan mala espina.»
-*Criterio de aceptación:* cinco partes, con ubicación y evidencia comprobable.
+Escribe el resumen ejecutivo. **Criterio:** dice qué se pide aprobar y qué bloquea. *Pista:* léelo en dos minutos.
 
-**3. Fuerza de evidencia.** El autor afirma que verificó todas las fechas; no hay anotaciones. ¿Qué escribes?
-*Criterio de aceptación:* distingue lo declarado de lo comprobado sin acusar. *Solución comentada:* «El autor declara haberlas verificado; no consta registro. Se comprobó una muestra de tantas, con tal resultado».
+### 2. Dependencias
 
-**4. Muestreo.** Diseña la muestra para 310 afirmaciones con 40 de riesgo alto.
-*Criterio de aceptación:* todas las de riesgo, muestra sorteada con procedimiento descrito y regla de ampliación.
+Dibuja el calendario como tareas con predecesores y marca el camino crítico. **Criterio:** ningún paso empieza antes de su condición.
 
-**5. Sin registro.** Explica cómo auditarías una obra sin ningún historial.
-*Criterio de aceptación:* se centra en la calidad comprobable, declara el origen como no determinable y no recurre a detectores como prueba.
+### 3. Origen de cifras
 
-**6. Causa.** Para el hallazgo de la contracubierta, propone la medida de proceso.
-*Criterio de aceptación:* actúa sobre el procedimiento, con responsable y forma de comprobarla.
+Clasifica diez cifras de un presupuesto como presupuesto recibido, tarifa propia o estimación. **Criterio:** ninguna sin origen.
+
+### 4. Punto de recuperación
+
+Calcula los ejemplares necesarios con tus supuestos. **Criterio:** operación visible y limitaciones declaradas. *Solución:* inversión dividida entre neto por ejemplar, redondeando hacia arriba.
+
+### 5. Matriz
+
+Sitúa ocho afirmaciones en los cuadrantes. **Criterio:** al menos una crítica sin verificar con su plan para resolverla.
+
+### 6. Ejecución ciega
+
+Pide a otra persona que liste tres preguntas tras leer el dossier. **Criterio:** respondes dentro del documento, no de viva voz.
+
+### 7. Escenarios
+
+Construye el escenario adverso de tu proyecto cambiando dos variables. **Criterio:** muestra ejemplares de recuperación, señal de aviso y decisión prevista. *Pista:* cambia una variable a la vez para ver cuál pesa más.
+
+### 8. Traspasos
+
+Para tres entregas del proyecto, escribe emisor, receptor, formato y condición de aceptación. **Criterio:** otra persona sabría cuándo puede empezar su tarea.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se subraya lo que «suena a máquina» | Se audita el origen por el estilo | Auditar datos, derechos y revisión comprobables |
-| El informe parece garantizar todo | Alcance no declarado | Decir qué no se miró |
-| Referencias «verificadas» que no sostienen la frase | Solo se comprobó que existen | Leer el pasaje pertinente |
-| Hallazgos que nadie puede actuar | Sin ubicación ni criterio | Usar las cinco partes |
-| Se corrige el libro y no la sinopsis | No se siguieron las repeticiones | Buscar la afirmación en todos los materiales |
-| El siguiente libro repite el fallo | No se analizaron causas | Medida de proceso con responsable |
+| Secciones que se contradicen | Cada una escrita con su versión | Fuente única y revisión cruzada |
+| Calendario sin dependencias | Fechas puestas hacia atrás desde el deseo | Duraciones, predecesores y márgenes |
+| Cifras sin origen | Se copiaron de memoria | Anotar origen y fecha |
+| Glosario decorativo | Nadie lo usa en el proceso | Vincularlo a la traducción y al cotejo |
+| Riesgos genéricos | Se rellenó la sección | Cinco riesgos concretos con respuesta |
+| Dossier solo entendible por su autor | Sin prueba de lector externo | Probar y completar |
 
-El más dañino es el primero. Consume el tiempo que haría falta para comprobar y además puede acabar en una acusación sin fundamento contra un colaborador. La pregunta útil no es quién escribió esta frase, sino si es cierta, si la podemos publicar y si alguien respondió por ella.
+El más grave es el de las contradicciones, porque cada área actuará según su sección. El más cómodo de cometer es el calendario hacia atrás; se ve ordenado y es falso.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia auditar de corregir?**
+1. ¿Qué distingue este dossier del de venta de derechos?
 
 <details><summary>Respuesta</summary>
 
-La auditoría examina contra criterios, registra con evidencia e informa a quien decide. La corrección modifica el texto.
+El de venta convence a editoriales extranjeras; este guía a quienes ejecutan y aprueban el proyecto, con costos, riesgos y dependencias.
 
 </details>
 
-**2. ¿Por qué fijar criterios antes?**
+2. ¿Cuáles son las tres condiciones de aceptación?
 
 <details><summary>Respuesta</summary>
 
-Para no rebajarlos ante un problema incómodo ni inventarlos para justificar un juicio previo.
+Cada decisión con motivo, fuentes citadas y un plan que otra persona podría ejecutar.
 
 </details>
 
-**3. ¿Qué significa «no determinable»?**
+3. ¿Qué es el camino crítico?
 
 <details><summary>Respuesta</summary>
 
-Que la evidencia no permite saber cómo se produjo un elemento. Se declara así y se decide la revisión según el riesgo.
+La cadena de tareas cuya demora retrasa la fecha final.
 
 </details>
 
-**4. ¿Cuáles son los dos niveles al comprobar una referencia?**
+4. ¿Por qué verificar derechos antes de traducir?
 
 <details><summary>Respuesta</summary>
 
-Que exista con esos datos y que diga lo que se le atribuye.
+Porque sin licencia el trabajo no se puede publicar; una muestra acotada y acordada es la excepción.
 
 </details>
 
-**5. ¿Cómo se informa de una muestra sin errores?**
+5. ¿Qué haces con una afirmación crítica sin verificar?
 
 <details><summary>Respuesta</summary>
 
-«No se hallaron errores en tantas de tantas afirmaciones», nunca «la obra no tiene errores».
+Resolverla antes de gastar o declararla como bloqueo, con responsable y fecha.
 
 </details>
 
-**6. ¿Qué partes tiene un hallazgo?**
+6. ¿Cómo se comprueba que es ejecutable?
 
 <details><summary>Respuesta</summary>
 
-Hecho y ubicación, criterio, evidencia, consecuencia y acción con responsable.
+Con una persona sin contexto que diga qué haría y qué no puede hacer.
 
 </details>
 
-**7. ¿Qué haces si aparece una referencia inexistente?**
+7. ¿Por qué no copiar el mismo dato en tres lugares?
 
 <details><summary>Respuesta</summary>
 
-Retirarla y revisar todas las referencias, porque rara vez es un caso aislado.
+Porque las copias se desfasan; conviene una fuente única citada.
 
 </details>
 
-**8. ¿Cuándo se cierra una auditoría?**
+8. ¿Qué incluye el plan de revisión?
 
 <details><summary>Respuesta</summary>
 
-Cuando las correcciones se comprueban en la versión final y las causas tienen una medida asignada.
+Quién coteja y corrige pruebas, qué se comprueba, criterio de aceptación, revisión competente y devolución a glosario y memoria.
 
 </details>
 
@@ -357,84 +378,84 @@ Cuando las correcciones se comprueban en la versión final y las causas tienen u
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Auditoría | audit | Examen ordenado contra criterios, con evidencia e informe |
-| Alcance | scope | Lo que se examina y lo que queda fuera |
-| Criterio de auditoría | audit criterion | Referencia contra la que se compara |
-| Evidencia | evidence | Material que permite comprobar una afirmación |
-| Hallazgo | finding | Hecho contrastado con un criterio, con consecuencia |
-| Muestreo | sampling | Revisión de una parte escogida con un procedimiento |
-| Acción correctiva | corrective action | Medida para arreglar el fallo y su causa |
-| Trazabilidad | traceability | Posibilidad de seguir un elemento hasta su origen |
-| Independencia | independence | Que audite quien no produjo lo auditado |
-| Seguimiento | follow-up | Comprobación de que las acciones se cumplieron |
+| Dossier de localización | Localization plan | Plan razonado para llevar una obra a un idioma y mercado |
+| Resumen ejecutivo | Executive summary | Primera página que permite decidir |
+| Dependencia | Dependency | Tarea que debe ocurrir antes de otra |
+| Camino crítico | Critical path | Cadena que determina la fecha final |
+| Contingencia | Contingency | Reserva para lo imprevisto |
+| Glosario | Glossary | Términos aprobados con estado y razón |
+| Lista de adaptaciones | Adaptation log | Qué cambia, se mantiene o se explica y por qué |
+| Fuente única | Single source | Registro maestro de cada dato |
+| Prueba de ejecución | Dry run | Lectura por una persona externa que intenta ejecutarlo |
+| Supuesto | Assumption | Afirmación no verificada que se declara |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `auditoria.md`, con sus comprobaciones. Verifica que:
+**Artefacto:** `dossier-localizacion.md` y anexos.
 
-- tiene alcance y criterios declarados;
-- clasifica la evidencia y señala lo no determinable;
-- comprueba lo de riesgo alto completo y describe la muestra del resto;
-- cada hallazgo tiene cinco partes;
-- compara la declaración con los hechos;
-- recomienda publicar, corregir o detener;
-- enumera límites, causas y seguimiento.
+Lista de verificación:
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Opiniones sobre el estilo sin comprobaciones |
-| Suficiente | Criterios, comprobaciones documentadas y hallazgos accionables |
-| Sólido | Además muestreo declarado, seguimiento en la versión final y medidas sobre las causas |
+- Resumen con decisión pedida y bloqueos.
+- Mercado con comparables fechados y supuestos.
+- Derechos con materiales de terceros y dudas legales.
+- Muestra, glosario y adaptaciones con razón.
+- Fuentes probadas y requisitos de escritura.
+- Ediciones con ISBN, idioma, moneda, precio y territorio.
+- Calendario con dependencias y presupuesto con origen.
+- Riesgos, revisión y declaración de IA.
+- Prueba de ejecución documentada.
+
+Rúbrica breve:
+
+- **Insuficiente:** secciones sueltas, sin derechos aclarados o sin fuentes.
+- **Suficiente:** completo, coherente y con motivos.
+- **Sólido:** además, separa hechos de supuestos, muestra el camino crítico, calcula recuperación y supera la prueba de ejecución.
 
 ## Límites
 
-Auditar al final es caro y llega tarde. Si cada libro necesita una reconstrucción como la del ejemplo, el problema no está en la auditoría sino en que no se anotó nada ni se verificó por el camino. Usa sus resultados para mover las comprobaciones hacia delante: un registro desde el primer día, fuentes pedidas en el encargo y un cotejo al cerrar cada capítulo convierten la auditoría en una confirmación breve.
+El proyecto es un ejercicio; no garantiza viabilidad. Los contratos, impuestos y normas dependen del país y requieren profesionales. Las políticas de plataformas, estándares y precios cambian; verifica vigencia y fecha. Las cifras y personas de los ejemplos son inventadas.
 
-Hay además un sesgo de quien audita. Cuando sabes que un capítulo se hizo con herramientas, tiendes a mirarlo con más severidad y a pasar por alto errores parecidos en el resto. La muestra sorteada de capítulos sin intervención conocida sirve de contraste: si allí aparecen fallos con la misma frecuencia, la causa que buscabas quizá sea otra, como el plazo o la falta de fuentes.
+La IA puede ordenar información o proponer borradores, pero no es fuente ni responsable; declara su uso y no le entregues material inédito sin autorización. En accesibilidad, el dossier debe contemplar el formato accesible de las ediciones digitales y la legibilidad del propio documento: usa encabezados y tablas reales, no imágenes de texto.
 
-Una auditoría no certifica que una obra esté libre de errores, de infracciones o de sesgos. Informa sobre lo examinado, con la evidencia disponible, en una fecha. Tampoco es un dictamen legal: las cuestiones de derechos, datos o responsabilidad dependen de la ley aplicable y deben ir a asesoría.
+### ¿Cuánto debe medir?
 
-No conviertas la auditoría en vigilancia de las personas. Acuerda de antemano qué historiales se piden, quién los ve y cuánto se conservan. Un colaborador que teme que se lea cada conversación dejará de guardar registros, y la siguiente auditoría será peor.
+Lo necesario para decidir y ejecutar. Muchas editoriales pequeñas trabajan con pocas páginas y anexos; la extensión no prueba calidad.
 
-En materias especializadas, como salud, seguridad o accesibilidad física, comprobar contra una fuente general no basta: hace falta una persona competente en la materia y, a veces, verificar en el lugar.
+### ¿Puedo dejar secciones sin completar?
 
-El informe también debe ser accesible: encabezados, tablas con cabecera y severidad escrita con palabras.
+Sí, si las marcas como pendientes, con responsable y fecha, y no son críticas para la decisión que pides.
 
-### Preguntas frecuentes
+### ¿Qué hago si el dossier concluye que no se debe hacer?
 
-**¿Se puede auditar después de publicar?** Sí, ante una queja o como control periódico. Las acciones cambian: corregir, avisar, actualizar archivos o retirar.
+Ese resultado vale tanto como el contrario. Escribe la razón, qué tendría que cambiar y cuándo lo mirarías de nuevo. Un no documentado evita que el mismo proyecto vuelva a consumir horas desde cero.
 
-**¿Puede una IA ayudar a auditar?** Puede extraer listas de cifras y nombres o señalar incoherencias. Sus salidas se comprueban igual y no sustituyen la consulta de la fuente. No envíes material que no deba salir.
+### ¿Puedo reutilizar el dossier para otro título?
 
-**¿La auditoría sirve si la dirección ya decidió publicar?** Sirve menos, pero sirve. Documenta el estado en que salió la obra, identifica lo que habrá que corregir en la siguiente versión y prepara respuestas fundadas si llega una queja. Lo que no debe hacerse es redactar el informe para que respalde la decisión tomada. Si la recomendación era detener y se publicó, el informe lo dice, con el nombre de quien decidió y sus razones. Un documento ajustado a posteriori no protege a nadie y enseña al equipo que auditar es un adorno.
+Reutiliza la estructura y las preguntas, no las respuestas. Mercado, derechos, fuentes, precios y fechas pertenecen a cada libro y envejecen. Una plantilla con campos vacíos ayuda; un documento copiado con el título cambiado arrastra supuestos que ya no valen y que nadie vuelve a mirar.
 
-**¿Quién paga o dedica el tiempo?** Conviene preverlo en el calendario y, si el contrato con colaboradores incluye obligaciones de registro y entrega de fuentes, recordarlo al encargar. Una auditoría improvisada la víspera de la imprenta suele reducirse a una lectura rápida que luego se presenta como revisión.
+### ¿Y si la información llega después de aprobar?
 
-**¿Cuánto tiempo guardo el informe y la evidencia?** Lo que exijan tus contratos y la ley aplicable, sin conservar datos personales más de lo necesario. Decide la conservación al definir el alcance, no cuando el disco se llene.
-
-**¿Qué hago si el autor se niega a entregar el historial?** Audita lo comprobable, declara la limitación y aplica lo que diga el contrato.
+Actualiza la versión, di qué cambió y comprueba qué decisiones dependían del dato anterior. Si la novedad altera costo, plazo o derechos, vuelve a pedir aprobación en lugar de absorber el cambio en silencio.
 
 ## Fuentes
 
-- NIST, *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1), 2024. Qué respalda: los riesgos propios de contenido falso e inventado que justifican comprobar; se consultó su ficha (oficial, consultada el 2026-12-26).
-- C2PA, *Content Credentials Explainer*, versión 2.2. Qué respalda: que un registro de procedencia muestra historia y manipulaciones, no la veracidad del contenido (oficial, consultada el 2026-12-26).
-- OpenAI, anuncio del clasificador de texto escrito por IA y su retirada en 2023 por baja precisión. Qué respalda: no usar un detector como prueba en una auditoría (oficial, consultada el 2026-12-26).
-- ISO 19011, *Directrices para la auditoría de los sistemas de gestión*. Qué respalda: los conceptos generales de alcance, criterios, evidencia, hallazgo e independencia; se trata de auditoría de sistemas, no de obras (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG)*. Qué respalda: que la accesibilidad abarca distintas necesidades; no certifica recorridos físicos (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, orientación sobre asignación de ISBN. https://www.isbn-international.org/node/88 Qué respalda: identificadores por idioma y formato. (oficial, consultada el 2026-12-26)
+- OMPI, *Convenio de Berna*. https://www.wipo.int/wipolex/en/text/283698 Qué respalda: derecho de traducción y protección de traducciones. (oficial, consultada el 2026-12-26)
+- EDItEUR, ONIX para libros. https://www.editeur.org/93/Release-3.0-and-3.1-Downloads/ Qué respalda: intercambio de metadatos y versión vigente. (oficial, consultada el 2026-12-26)
+- ISO 17100, *Translation services — Requirements for translation services*. Qué respalda: proceso y revisión de traducción. (sugerida, no consultada en esta versión)
+- Project Management Institute, *A Guide to the Project Management Body of Knowledge*. Qué respalda: nociones de dependencias y camino crítico. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase recorre hacia atrás lo diseñado en Pipeline multiagente + humano y usa Alucinaciones y fact-checking, Copyright, procedencia y privacidad y Políticas de plataformas sobre IA. Muestra por qué hace falta Registro de procedencia de intervenciones: sin él, la mitad de la auditoría es «no determinable».
-
-Uno de los puntos que has revisado es la representación. Para hacerlo con método necesitas entender de dónde salen los patrones que un modelo repite y cómo ponerlos a prueba. Ese es el tema de Sesgos y representación en modelos.
+Este proyecto integra desde Traducción literaria: panorama y oficio hasta Mercados y territorios editoriales. La última clase, Simulador: lanzar un título en tres idiomas, sube la dificultad: coordinarás tres ediciones a la vez, con una escritura distinta y un presupuesto que no alcanza para todo, y tendrás que resolver los conflictos que un solo dossier no revela.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.18](../../32/18/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.20 →](../../32/20/README.md)**
+**[← Clase 32.18](../../32/18/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.20 →](../../32/20/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

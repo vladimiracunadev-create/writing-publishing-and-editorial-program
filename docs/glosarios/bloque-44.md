@@ -1,149 +1,182 @@
-# 🧱 Glosario del bloque 44: Adaptación, transmedia y narrativa multiformato
+# 🧱 Glosario del bloque 44: Crítica y teoría literaria
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**139 términos**. [Ir a la guía del bloque](../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md).
+**172 términos**. [Ir a la guía del bloque](../../partes/44-critica-y-teoria-literaria.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Acción** | action | Descripción en presente de lo visible y audible | [44.14](../../classes/44/14/README.md) |
-| **Acción verbal** | verbal action | Lo que un personaje intenta lograr al hablar | [44.05](../../classes/44/05/README.md) |
-| **Acción visible** | visible action | Conducta de la que el espectador deduce estados interiores | [44.02](../../classes/44/02/README.md) |
-| **Acotación** | Stage direction | Indicación no pronunciada sobre espacio, acción, sonido o tono | [44.05](../../classes/44/05/README.md) · [44.14](../../classes/44/14/README.md) |
-| **Acto** | act | Tramo del relato gobernado por una pregunta dominante | [44.05](../../classes/44/05/README.md) |
-| **Adaptación** | adaptation | Ajuste de grafía o pronunciación al español | [44.01](../../classes/44/01/README.md) |
-| **Aficionados** | fans | Público que puede crear a partir del universo | [44.20](../../classes/44/20/README.md) |
-| **Agencia** | agency | Percepción de que las propias elecciones tienen efecto | [44.08](../../classes/44/08/README.md) |
-| **Ajuste** | fine-tuning | Entrenamiento adicional con un conjunto concreto | [44.16](../../classes/44/16/README.md) |
-| **Ambiente** | atmosphere | Conjunto de percepciones que cargan de sentido un espacio. | [44.09](../../classes/44/09/README.md) |
-| **Animación** | animation | Imagen en movimiento creada cuadro a cuadro o digitalmente | [44.06](../../classes/44/06/README.md) |
-| **Antología** | anthology | Selección de textos según un criterio | [44.04](../../classes/44/04/README.md) |
-| **Aparte** | Aside | Palabras que, por convención, los demás personajes no oyen | [44.05](../../classes/44/05/README.md) |
-| **Aprobación** | imprimatur, endorsement | Autorización o aval que ciertas instituciones conceden a algunos textos | [44.10](../../classes/44/10/README.md) |
-| **Arco de temporada** | season arc | Línea que se abre y resuelve a lo largo de una temporada | [44.04](../../classes/44/04/README.md) |
-| **Avatar** | avatar | Personaje que el jugador controla | [44.08](../../classes/44/08/README.md) |
-| **Biblia** | series bible | Documento de referencia de un universo o serie | [44.20](../../classes/44/20/README.md) |
-| **Biblia de serie** | series bible | Documento de referencia sobre mundo y personajes | [44.04](../../classes/44/04/README.md) |
-| **Biblia transmedia** | transmedia bible | Documento común de reglas, canon y plan de medios | [44.11](../../classes/44/11/README.md) |
-| **Cadena de titularidad** | chain of title | Serie de cesiones que explica quién puede autorizar hoy | [44.12](../../classes/44/12/README.md) · [44.18](../../classes/44/18/README.md) |
-| **Calle** | gutter | Espacio entre viñetas | [44.07](../../classes/44/07/README.md) |
-| **Canon** | canon | Hechos y rasgos establecidos por la obra original | [44.10](../../classes/44/10/README.md) · [44.11](../../classes/44/11/README.md) · [44.20](../../classes/44/20/README.md) |
-| **Cartela** | caption | Recuadro para la voz narradora o datos de tiempo y lugar | [44.07](../../classes/44/07/README.md) |
-| **Cesión** | assignment | transferencia de derechos en ciertos términos | [44.12](../../classes/44/12/README.md) · [44.20](../../classes/44/20/README.md) |
-| **Clausura** | closure | Inferencia que une lo que se muestra con lo que falta | [44.07](../../classes/44/07/README.md) |
-| **Comprensión aditiva** | additive comprehension | Cada pieza revisa y amplía lo sabido del conjunto | [44.11](../../classes/44/11/README.md) |
-| **Continuidad** | continuity | Coherencia de datos, tiempo, reglas y conocimiento | [44.04](../../classes/44/04/README.md) · [44.11](../../classes/44/11/README.md) · [44.20](../../classes/44/20/README.md) |
-| **Contrapicado** | low angle | Cámara por debajo del sujeto | [44.15](../../classes/44/15/README.md) |
-| **convención** | convention | Acuerdo sobre la forma que los usuarios de un género esperan. | [44.05](../../classes/44/05/README.md) |
-| **Coro** | chorus | Grupo que canta, comenta y reacciona en el teatro antiguo | [44.06](../../classes/44/06/README.md) |
-| **Cortinilla** | sting, bumper | Música breve de transición | [44.09](../../classes/44/09/README.md) |
-| **Crédito** | credit | Reconocimiento público de la contribución de cada persona | [44.12](../../classes/44/12/README.md) |
-| **Cuello de botella** | bottleneck | Punto que limita el avance porque todo pasa por él. | [44.08](../../classes/44/08/README.md) |
-| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [44.01](../../classes/44/01/README.md) · [44.17](../../classes/44/17/README.md) |
-| **Derechos patrimoniales** | economic rights | Explotación de la obra | [44.17](../../classes/44/17/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [44.12](../../classes/44/12/README.md) |
-| **Diálogo** | dialogue | Reproducción de lo que se dicen las personas dentro de un texto | [44.14](../../classes/44/14/README.md) |
-| **Diseñador de juego** | game designer | Define reglas y experiencia | [44.13](../../classes/44/13/README.md) |
-| **Diseño sonoro** | sound design | Organización de efectos, ambientes y silencios | [44.19](../../classes/44/19/README.md) |
-| **Doblaje** | Dubbing | Sustitución de las voces | [44.16](../../classes/44/16/README.md) |
-| **Doblaje de papeles** | doubling | Un intérprete que encarna varios personajes | [44.05](../../classes/44/05/README.md) |
-| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [44.17](../../classes/44/17/README.md) |
-| **Dossier** | dossier | Conjunto ordenado de documentos sobre un objeto para comprenderlo y decidir | [44.18](../../classes/44/18/README.md) |
-| **Editor de guion** | script editor | Acompaña el desarrollo del texto | [44.13](../../classes/44/13/README.md) |
-| **Efecto** | sound effect | Sonido puntual ligado a una acción. | [44.01](../../classes/44/01/README.md) |
-| **Efecto sonoro** | sound effect (SFX) | Sonido que representa una acción o un objeto | [44.09](../../classes/44/09/README.md) |
-| **Elipsis** | ellipsis | Omisión de elementos que se sobrentienden. | [44.02](../../classes/44/02/README.md) |
-| **Encabezado de escena** | scene heading | Línea que indica interior o exterior, lugar y momento | [44.03](../../classes/44/03/README.md) · [44.14](../../classes/44/14/README.md) |
-| **encuadre** | framing | Presentación de un hecho como un tipo determinado de asunto, que orienta las preguntas. | [44.15](../../classes/44/15/README.md) |
-| **Escaleta** | step outline | Lista ordenada de escenas con sus datos mínimos | [44.03](../../classes/44/03/README.md) |
-| **Escena** | scene | Acción continua en un lugar y un tiempo que produce un cambio | [44.03](../../classes/44/03/README.md) |
-| **Espacio escénico** | stage space | Lugar donde ocurre la representación y su disposición | [44.05](../../classes/44/05/README.md) |
-| **Estado** | state | Memoria del relato: marcas, números y objetos | [44.08](../../classes/44/08/README.md) |
-| **Extensión** | extension | Sintaxis añadida a la base por una herramienta o variante | [44.11](../../classes/44/11/README.md) |
-| **Fan fiction** | fan fiction | Relatos de aficionados sobre obras ajenas | [44.11](../../classes/44/11/README.md) |
-| **Ficción sonora** | audio fiction | Relato inventado contado con voz y sonido. | [44.09](../../classes/44/09/README.md) · [44.19](../../classes/44/19/README.md) |
-| **Fidelidad** | Accuracy | Correspondencia entre lo afirmado y lo que sostiene la fuente | [44.01](../../classes/44/01/README.md) |
-| **Firma sonora** | sonic signature | Sonido constante que identifica un lugar o personaje | [44.09](../../classes/44/09/README.md) |
-| **Fusión de personajes** | composite character | Figura que reúne las funciones de varias de la fuente | [44.02](../../classes/44/02/README.md) |
-| **Gancho** | hook | Elemento que invita a seguir leyendo | [44.04](../../classes/44/04/README.md) |
-| **Giro de página** | page turn | Paso que oculta lo siguiente hasta voltear | [44.19](../../classes/44/19/README.md) |
-| **Globo** | speech balloon | Contenedor del habla o pensamiento de un personaje | [44.07](../../classes/44/07/README.md) |
-| **Guion** | hyphen | Trazo corto que une o divide palabras | [44.14](../../classes/44/14/README.md) |
-| **Hoja de continuidad** | continuity sheet | Registro de datos que deben ser coherentes | [44.10](../../classes/44/10/README.md) |
-| **Interioridad** | interiority | Representación de la conciencia del personaje | [44.10](../../classes/44/10/README.md) |
-| **Layout** | layout | Boceto de la disposición de las viñetas | [44.07](../../classes/44/07/README.md) |
-| **Libreto** | libretto | Texto de una ópera o musical | [44.06](../../classes/44/06/README.md) |
-| **Licencia** | licence | Autorización de uso bajo condiciones | [44.10](../../classes/44/10/README.md) · [44.12](../../classes/44/12/README.md) · [44.20](../../classes/44/20/README.md) |
-| **Línea de 180 grados** | 180-degree rule | Convención que mantiene la cámara a un lado del eje de la acción | [44.15](../../classes/44/15/README.md) |
-| **Localización** | localization | Adaptación de un contenido a un mercado y cultura | [44.16](../../classes/44/16/README.md) |
-| **Logline** | logline | Historia en una o dos frases | [44.18](../../classes/44/18/README.md) |
-| **Maqueta** | mock-up, layout | Prueba de disposición de las páginas | [44.09](../../classes/44/09/README.md) |
-| **Maqueta temporal** | animatic | Versión provisional con dibujos y sonido para planificar | [44.06](../../classes/44/06/README.md) |
-| **Mecánica** | mechanic | Regla de acción y sus efectos | [44.08](../../classes/44/08/README.md) |
-| **Metamorfosis** | metamorphosis | Transformación de un ser en otra forma | [44.06](../../classes/44/06/README.md) |
-| **Mezcla** | mix | Ajuste de niveles y posiciones de las pistas | [44.09](../../classes/44/09/README.md) |
-| **Monólogo** | monologue | Discurso de una sola voz ante un público o dentro de una obra. | [44.05](../../classes/44/05/README.md) |
-| **Montaje** | montage | Selección y orden de fragmentos | [44.02](../../classes/44/02/README.md) |
-| **Montajista** | editor | Ordena y da forma a los planos | [44.13](../../classes/44/13/README.md) |
-| **Musical** | musical | Obra que integra canciones, diálogo y a menudo danza | [44.06](../../classes/44/06/README.md) |
-| **Narrativa emergente** | emergent narrative | Historia que surge de sucesos combinados por el jugador | [44.08](../../classes/44/08/README.md) |
-| **Narrativa transmedia** | transmedia storytelling | Ficción repartida en varios medios, cada uno con aporte propio | [44.11](../../classes/44/11/README.md) |
-| **Novelización** | novelization | Libro basado en una obra de otro medio | [44.10](../../classes/44/10/README.md) |
-| **Núcleo** | head | Palabra principal de un grupo, de la que dependen las demás | [44.19](../../classes/44/19/README.md) |
-| **Núcleo dramático** | dramatic core | Conflicto central sin el cual la historia sería otra | [44.02](../../classes/44/02/README.md) |
-| **Número** | issue | Cada entrega individual. | [44.06](../../classes/44/06/README.md) |
-| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [44.01](../../classes/44/01/README.md) · [44.17](../../classes/44/17/README.md) |
-| **obra huérfana** | orphan work | Obra sin titular localizable | [44.17](../../classes/44/17/README.md) |
-| **Obra por encargo** | commissioned work | Creada a pedido; su titularidad depende de ley y contrato. | [44.10](../../classes/44/10/README.md) |
-| **Onomatopeya** | sound effect | Representación gráfica de un sonido | [44.07](../../classes/44/07/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [44.12](../../classes/44/12/README.md) · [44.18](../../classes/44/18/README.md) |
-| **Organigrama** | organizational chart | Diagrama de puestos o áreas y sus relaciones de dependencia. | [44.13](../../classes/44/13/README.md) |
-| **O.S.** | off screen | Voz o sonido que se oye desde fuera del encuadre | [44.03](../../classes/44/03/README.md) |
-| **O.S. / V.O.** | off screen / voice over | Voz fuera de cuadro o voz en off | [44.14](../../classes/44/14/README.md) |
-| **Panorámica** | pan | Giro de la cámara | [44.15](../../classes/44/15/README.md) |
-| **Paquete** | package | Módulo que añade o modifica funciones | [44.18](../../classes/44/18/README.md) |
-| **Picado** | high angle | Cámara por encima del sujeto | [44.15](../../classes/44/15/README.md) |
-| **Piloto** | pilot issue | Número de ensayo para probar el plan. | [44.04](../../classes/44/04/README.md) |
-| **Pitch** | pitch | Presentación breve de un proyecto | [44.18](../../classes/44/18/README.md) |
-| **Plano** | shot | Fragmento continuo de imagen | [44.15](../../classes/44/15/README.md) |
-| **Plano detalle** | insert | Plano cercano sobre un objeto o parte que carga información | [44.02](../../classes/44/02/README.md) |
-| **Plazo** | ticking clock | Límite de tiempo que da urgencia a las acciones | [44.17](../../classes/44/17/README.md) |
-| **Procedimiento** | procedure | Secuencia de acciones de un estado a otro | [44.01](../../classes/44/01/README.md) |
-| **Productor** | producer | Quien asume iniciativa y responsabilidad de la producción. | [44.13](../../classes/44/13/README.md) |
-| **Productor ejecutivo** | executive producer | Cargo variable, a menudo ligado a financiación o supervisión | [44.13](../../classes/44/13/README.md) |
-| **Prototipo** | prototype | Versión provisional para probar | [44.08](../../classes/44/08/README.md) |
-| **Punto de entrada** | entry point | Pieza por la que alguien puede empezar | [44.11](../../classes/44/11/README.md) · [44.20](../../classes/44/20/README.md) |
-| **Punto de giro** | plot point | Decisión o revelación que cambia el rumbo y el costo | [44.03](../../classes/44/03/README.md) |
-| **punto de vista** | point of view | posición desde la que se percibe y se sabe | [44.10](../../classes/44/10/README.md) |
-| **Ramificación** | branching | Dirección en que se añaden los modificadores respecto del núcleo | [44.08](../../classes/44/08/README.md) |
-| **Recurso propio** | medium-specific device | Lo que un medio hace de modo característico | [44.19](../../classes/44/19/README.md) |
-| **Reescritura** | rewriting | Volver a decidir contenido, orden o forma de un texto existente | [44.17](../../classes/44/17/README.md) |
-| **Regidor** | stage manager | Coordina la función teatral | [44.13](../../classes/44/13/README.md) |
-| **Reprise** | reprise | Retorno de una pieza con variación | [44.06](../../classes/44/06/README.md) |
-| **Reserva de derechos** | opt-out | Declaración que excluye un uso | [44.12](../../classes/44/12/README.md) |
-| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [44.12](../../classes/44/12/README.md) |
-| **Rotulación** | lettering | Diseño y colocación del texto | [44.07](../../classes/44/07/README.md) |
-| **SDH** | subtitles for the deaf and hard of hearing | Subtítulos con hablantes y sonidos | [44.16](../../classes/44/16/README.md) |
-| **Secuencia** | sequence | Grupo de escenas con un objetivo parcial común | [44.03](../../classes/44/03/README.md) |
-| **Segmentación** | Segmentation | Reparto del texto en líneas y subtítulos | [44.16](../../classes/44/16/README.md) |
-| **Serie cerrada** | limited series | Serie con historia completa en pocos episodios | [44.04](../../classes/44/04/README.md) |
-| **Showrunner** | showrunner | Responsable creativo y de coordinación en muchas industrias | [44.04](../../classes/44/04/README.md) · [44.13](../../classes/44/13/README.md) |
-| **Sinopsis** | synopsis | Resumen del arco completo, con final, en poco espacio | [44.03](../../classes/44/03/README.md) |
-| **Storyboard** | storyboard | Secuencia de dibujos que planifica planos | [44.15](../../classes/44/15/README.md) |
-| **Subtexto** | Subtext | En ficción, lo que se comunica por debajo de las réplicas y el lector reconstruye. | [44.14](../../classes/44/14/README.md) |
-| **Subtítulo** | subtitle | Título secundario que precisa el contenido o el alcance. | [44.16](../../classes/44/16/README.md) |
-| **Subtrama** | subplot | Línea secundaria con deseo y obstáculo propios | [44.02](../../classes/44/02/README.md) |
-| **Tono** | tone | Actitud que el texto manifiesta hacia su materia o su lector. | [44.01](../../classes/44/01/README.md) |
-| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [44.09](../../classes/44/09/README.md) |
-| **Transformación** | transformation | cambio estructural de un texto para otro efecto o propósito | [44.01](../../classes/44/01/README.md) |
-| **Transición** | transition | Indicación de la relación entre dos partes del texto | [44.14](../../classes/44/14/README.md) |
-| **Transmedia** | transmedia storytelling | Relato repartido en medios que aportan cosas distintas | [44.20](../../classes/44/20/README.md) |
-| **Transposición** | transposition | Alteración del orden. | [44.19](../../classes/44/19/README.md) |
-| **Tratamiento** | form of address | forma de dirigirse al lector, como tú, vos o usted | [44.03](../../classes/44/03/README.md) · [44.18](../../classes/44/18/README.md) |
-| **Travelling** | dolly, tracking | Desplazamiento de la cámara | [44.15](../../classes/44/15/README.md) |
-| **Velocidad de lectura** | Reading speed | Caracteres por segundo que exige un subtítulo | [44.16](../../classes/44/16/README.md) |
-| **Viñeta** | panel | Unidad encuadrada de la secuencia | [44.07](../../classes/44/07/README.md) · [44.19](../../classes/44/19/README.md) |
-| **Voz en off** | voice-over | Voz que se oye sin que quien habla aparezca diciéndola en escena | [44.01](../../classes/44/01/README.md) · [44.02](../../classes/44/02/README.md) |
-| **Voz superpuesta** | Voice-over | Voz traducida sobre la original | [44.16](../../classes/44/16/README.md) |
+| **Abducción** | abduction | Inferencia a la mejor explicación. | [44.15](../../classes/44/15/README.md) |
+| **Actante** | actant | Papel abstracto en la estructura de la acción. | [44.03](../../classes/44/03/README.md) |
+| **Agencia** | agency | Percepción de que las propias elecciones tienen efecto | [44.11](../../classes/44/11/README.md) |
+| **Alusión** | allusion | referencia a otro texto que se espera que el lector reconozca | [44.13](../../classes/44/13/README.md) |
+| **Anacronismo** | anachronism | Elemento que no corresponde a la época representada | [44.09](../../classes/44/09/README.md) |
+| **Analepsis** | analepsis | Salto a un hecho anterior al momento que se cuenta | [44.04](../../classes/44/04/README.md) |
+| **Análisis textual** | textual analysis | Examen de rasgos y pasajes. | [44.18](../../classes/44/18/README.md) |
+| **Analogía** | analogy | Traslado de una conclusión entre casos semejantes | [44.12](../../classes/44/12/README.md) |
+| **Antología** | anthology | Selección de textos según un criterio | [44.13](../../classes/44/13/README.md) |
+| **Antropocentrismo** | anthropocentrism | Consideración de lo humano como centro y medida. | [44.11](../../classes/44/11/README.md) |
+| **Argumento** | argument, reason | Razón ofrecida para aceptar la tesis | [44.15](../../classes/44/15/README.md) |
+| **Arquetipo** | archetype | Figura o función recurrente usada como categoría de análisis | [44.07](../../classes/44/07/README.md) |
+| **Atribución de autoría** | authorship attribution | Estudio sobre quién escribió un texto. | [44.05](../../classes/44/05/README.md) |
+| **Autor implícito** | implied author | Imagen de quien organiza la obra que el lector reconstruye | [44.04](../../classes/44/04/README.md) |
+| **Base y superestructura** | base and superstructure | Imagen de la relación entre economía e instituciones e ideas. | [44.08](../../classes/44/08/README.md) |
+| **Bibliografía** | Bibliography | Relación ordenada de fuentes; puede incluir las consultadas | [44.17](../../classes/44/17/README.md) |
+| **Campo literario** | literary field | Espacio con reglas propias donde se compite por dinero y prestigio. | [44.08](../../classes/44/08/README.md) |
+| **Canon** | canon | Hechos y rasgos establecidos por la obra original | [44.13](../../classes/44/13/README.md) |
+| **Capital simbólico** | symbolic capital | Prestigio reconocido y acumulable. | [44.08](../../classes/44/08/README.md) |
+| **Círculo hermenéutico** | hermeneutic circle | Comprensión mutua y revisable de partes y todo. | [44.06](../../classes/44/06/README.md) |
+| **Colocación** | collocation | Combinación habitual de palabras. | [44.14](../../classes/44/14/README.md) |
+| **Colonialidad** | coloniality | Jerarquías heredadas del dominio que persisten después de él. | [44.10](../../classes/44/10/README.md) |
+| **Comunidad interpretativa** | interpretive community | Grupo que comparte estrategias de lectura | [44.06](../../classes/44/06/README.md) |
+| **Concordancia** | agreement | Coincidencia de género y número entre palabras relacionadas | [44.14](../../classes/44/14/README.md) |
+| **Condensación** | compression | Concentrar sentido en un momento y en pocos elementos | [44.07](../../classes/44/07/README.md) |
+| **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [44.16](../../classes/44/16/README.md) |
+| **Contraargumento** | counterargument | Razón que se opone a una tesis o a un apoyo | [44.17](../../classes/44/17/README.md) |
+| **Corpus** | corpus | Conjunto de textos reunidos para su consulta | [44.14](../../classes/44/14/README.md) |
+| **Corpus de referencia** | reference corpus | Corpus amplio usado como contraste general. | [44.14](../../classes/44/14/README.md) |
+| **Criterio** | criterion | Vara explícita con la que se evalúa. | [44.01](../../classes/44/01/README.md) |
+| **Criterio de comparación** | comparison criterion | Aspecto fijado de antemano por el que se comparan los objetos. | [44.12](../../classes/44/12/README.md) |
+| **Crítica feminista** | Feminist criticism | Enfoques que estudian género y poder en la producción y lectura | [44.09](../../classes/44/09/README.md) |
+| **Crítica literaria** | Literary criticism | Análisis y situación de una obra | [44.01](../../classes/44/01/README.md) |
+| **Crítica marxista** | Marxist criticism | Enfoque que relaciona literatura, producción, clases e ideología. | [44.08](../../classes/44/08/README.md) |
+| **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [44.18](../../classes/44/18/README.md) |
+| **Delimitación** | scope | Fijación de lo que entra y lo que no. | [44.18](../../classes/44/18/README.md) |
+| **Descripción** | description | presentación de cómo es algo mediante rasgos seleccionados | [44.01](../../classes/44/01/README.md) |
+| **Desplazamiento** | Creep | Avance de las hojas interiores de un cuadernillo | [44.07](../../classes/44/07/README.md) |
+| **Destripe** | spoiler | Revelación que arruina una sorpresa de la obra. | [44.16](../../classes/44/16/README.md) |
+| **Dispersión** | dispersion | reparto de los casos entre documentos distintos | [44.05](../../classes/44/05/README.md) · [44.14](../../classes/44/14/README.md) |
+| **Distancia estética** | aesthetic distance | Separación entre lo que una obra hace y lo que su público esperaba. | [44.06](../../classes/44/06/README.md) |
+| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [44.13](../../classes/44/13/README.md) |
+| **Ecocrítica** | ecocriticism | Estudio de las relaciones entre literatura y entorno. | [44.11](../../classes/44/11/README.md) |
+| **Ejemplar de prensa** | review copy | Copia enviada a medios para su valoración. | [44.16](../../classes/44/16/README.md) |
+| **Elipsis** | ellipsis | Omisión de elementos que se sobrentienden. | [44.04](../../classes/44/04/README.md) |
+| **Embargo** | embargo | Acuerdo para no publicar antes de una fecha | [44.16](../../classes/44/16/README.md) |
+| **Ensayo crítico** | Critical essay | Ensayo que interpreta y evalúa una obra o idea con razones y pruebas | [44.17](../../classes/44/17/README.md) |
+| **Entrada** | entry | regla con ejemplo, excepciones y apoyo | [44.16](../../classes/44/16/README.md) |
+| **Escala** | scale | Relación entre distancia en el dibujo y tiempo transcurrido | [44.11](../../classes/44/11/README.md) |
+| **Estereotipo** | stereotype | Idea simplificada que atribuye rasgos a todo un grupo. | [44.09](../../classes/44/09/README.md) |
+| **Estilística** | stylistics | Estudio descriptivo e interpretativo de los rasgos de estilo. | [44.05](../../classes/44/05/README.md) |
+| **Estilo** | style | Conjunto de elecciones recurrentes de léxico, sintaxis, ritmo e imagen | [44.05](../../classes/44/05/README.md) |
+| **Estilo de citación** | Citation style | Reglas sobre llamadas y referencias | [44.17](../../classes/44/17/README.md) |
+| **Estilometría** | stylometry | Análisis cuantitativo del estilo para comparar textos. | [44.05](../../classes/44/05/README.md) |
+| **Estructuralismo** | structuralism | Enfoque que busca relaciones y oposiciones que organizan textos. | [44.02](../../classes/44/02/README.md) |
+| **Estudios de género** | gender studies | Estudio de cómo se construyen las diferencias de género. | [44.09](../../classes/44/09/README.md) |
+| **Estudios poscoloniales** | postcolonial studies | Enfoques sobre cómo las relaciones coloniales configuran textos e identidades. | [44.10](../../classes/44/10/README.md) |
+| **Etiquetado** | tagging | Asignación de categorías, como la gramatical, a las palabras. | [44.14](../../classes/44/14/README.md) |
+| **Evidencia textual** | textual evidence | Fragmento o rasgo observable que sostiene una afirmación. | [44.01](../../classes/44/01/README.md) · [44.17](../../classes/44/17/README.md) |
+| **Extrañamiento** | defamiliarization | Presentación que devuelve a la percepción lo que la costumbre volvió automático. | [44.03](../../classes/44/03/README.md) |
+| **falacia** | fallacy | Razonamiento que aparenta apoyar una conclusión sin hacerlo de forma suficiente o pertinente. | [44.15](../../classes/44/15/README.md) |
+| **Falacia intencional** | intentional fallacy | Tomar la intención del autor como medida del sentido o del logro. | [44.02](../../classes/44/02/README.md) |
+| **Falacia patética** | pathetic fallacy | Atribución de emociones a la naturaleza o las cosas | [44.11](../../classes/44/11/README.md) |
+| **Ficha bibliográfica** | bibliographic details | Datos que identifican una obra y su edición. | [44.16](../../classes/44/16/README.md) |
+| **Filología** | philology | Estudio de la lengua y la historia de los textos | [44.02](../../classes/44/02/README.md) |
+| **Focalización** | focalization | Filtro de la información a través de una conciencia determinada | [44.04](../../classes/44/04/README.md) |
+| **Folletín** | serialized fiction | Obra con final previsto que se publica por partes. | [44.08](../../classes/44/08/README.md) |
+| **Formalismo** | formalism | Enfoque que estudia los procedimientos que producen el efecto literario. | [44.02](../../classes/44/02/README.md) |
+| **Frecuencia normalizada** | normalized frequency | Apariciones expresadas sobre una base común de palabras. | [44.05](../../classes/44/05/README.md) |
+| **Función** | function | Lo que una unidad hace dentro del conjunto. | [44.03](../../classes/44/03/README.md) |
+| **Fusión de horizontes** | fusion of horizons | Ampliación del punto de vista propio en diálogo con el de un texto lejano. | [44.06](../../classes/44/06/README.md) |
+| **Garantía** | warrant | Supuesto que conecta una razón con su conclusión | [44.15](../../classes/44/15/README.md) |
+| **Género** | genre | forma social reconocible de texto, con expectativas propias | [44.09](../../classes/44/09/README.md) |
+| **Ginocrítica** | gynocriticism | Estudio de la escritura de mujeres. | [44.09](../../classes/44/09/README.md) |
+| **Hegemonía** | hegemony | Dirección social que incluye el consentimiento construido culturalmente. | [44.08](../../classes/44/08/README.md) |
+| **Hermenéutica** | hermeneutics | Reflexión sobre la interpretación y la comprensión. | [44.06](../../classes/44/06/README.md) |
+| **Heterodiegético** | heterodiegetic | Narrador que no participa como personaje en la historia. | [44.04](../../classes/44/04/README.md) |
+| **Heterogeneidad** | heterogeneity | Coexistencia de mundos distintos en la producción y lectura de una obra. | [44.10](../../classes/44/10/README.md) |
+| **Hibridez** | hybridity | Formas nuevas surgidas del contacto desigual entre culturas. | [44.10](../../classes/44/10/README.md) |
+| **Hipotexto e hipertexto** | hypotext, hypertext | Texto de origen y texto derivado de él. | [44.13](../../classes/44/13/README.md) |
+| **Historia (fábula)** | fabula, story | Acontecimientos en orden causal y temporal. | [44.03](../../classes/44/03/README.md) |
+| **Historia literaria** | literary history | Estudio de las obras en el tiempo, sus relaciones y condiciones. | [44.01](../../classes/44/01/README.md) |
+| **Homodiegético** | homodiegetic | Narrador que participa en la historia. | [44.04](../../classes/44/04/README.md) |
+| **Horizonte de expectativas** | horizon of expectations | Fondo de lecturas y hábitos desde el que alguien juzga una obra nueva. | [44.06](../../classes/44/06/README.md) |
+| **Hueco o indeterminación** | gap, indeterminacy | Aspecto que el texto no fija y el lector completa. | [44.06](../../classes/44/06/README.md) |
+| **Ideología** | ideology | En la crítica social, conjunto de ideas que presentan como natural un orden. | [44.02](../../classes/44/02/README.md) · [44.08](../../classes/44/08/README.md) |
+| **Inconsciente** | unconscious | Parte de la vida mental no disponible a la conciencia que, según la teoría, actúa. | [44.07](../../classes/44/07/README.md) |
+| **Indirecto libre** | free indirect discourse | Voz del narrador que adopta palabras y tono del personaje sin introducirlos. | [44.04](../../classes/44/04/README.md) |
+| **Inducción** | induction | Apoyo probable a partir de casos. | [44.15](../../classes/44/15/README.md) |
+| **Influencia** | influence | huella general de lecturas en las decisiones de quien escribe | [44.12](../../classes/44/12/README.md) |
+| **Interpretación** | interpretation | Explicación posible de un hallazgo | [44.01](../../classes/44/01/README.md) |
+| **Interseccionalidad** | intersectionality | Cruce de varias posiciones sociales. | [44.09](../../classes/44/09/README.md) |
+| **intertextualidad** | intertextuality | Relación de un texto con otros que el lector conoce. | [44.13](../../classes/44/13/README.md) |
+| **Justicia ambiental** | environmental justice | Atención al reparto desigual de daños y beneficios ambientales. | [44.11](../../classes/44/11/README.md) |
+| **Lector implícito** | implied reader | Papel de lectura inscrito en el texto. | [44.06](../../classes/44/06/README.md) |
+| **Lectura alternativa** | alternative reading | Interpretación rival considerada. | [44.18](../../classes/44/18/README.md) |
+| **Lectura crítica** | critical reading | Valoración de un texto comprendido según criterios declarados | [44.18](../../classes/44/18/README.md) |
+| **Lectura distante** | distant reading | En Moretti, estudio de grandes conjuntos sin lectura detallada de cada obra. | [44.12](../../classes/44/12/README.md) |
+| **Lectura en contrapunto** | contrapuntal reading | Leer atendiendo a las historias que un texto apenas menciona. | [44.10](../../classes/44/10/README.md) |
+| **Lema** | headword | palabra que encabeza una entrada de diccionario | [44.14](../../classes/44/14/README.md) |
+| **Literariedad** | literariness | Lo que hace que un material verbal funcione como obra literaria, según el formalismo. | [44.03](../../classes/44/03/README.md) |
+| **Literatura comparada** | comparative literature | Estudio de relaciones entre obras y tradiciones que cruzan fronteras. | [44.12](../../classes/44/12/README.md) |
+| **Literatura mundial** | World literature | Obras consideradas en su circulación entre culturas y lenguas | [44.12](../../classes/44/12/README.md) |
+| **Lo siniestro** | the uncanny | Inquietud ante algo familiar y extraño a la vez. | [44.07](../../classes/44/07/README.md) |
+| **Marco teórico** | theoretical framework | Conceptos elegidos para responder una pregunta sobre una obra. | [44.02](../../classes/44/02/README.md) · [44.18](../../classes/44/18/README.md) |
+| **Mediación** | Mediation | Intervención entre quien dice o escribe y quien lee | [44.08](../../classes/44/08/README.md) · [44.12](../../classes/44/12/README.md) |
+| **Mímica** | mimicry | Imitación incompleta que el discurso colonial exige y teme. | [44.10](../../classes/44/10/README.md) |
+| **Mirada masculina** | male gaze | Organización de la representación desde una contemplación masculina. | [44.09](../../classes/44/09/README.md) |
+| **Motivación** | motivation | Razón que impulsa a actuar | [44.03](../../classes/44/03/README.md) |
+| **Narrador** | narrator | Voz que cuenta dentro del texto | [44.04](../../classes/44/04/README.md) |
+| **Narratario** | narratee | Destinatario a quien el narrador se dirige dentro del texto | [44.04](../../classes/44/04/README.md) |
+| **Narratología** | narratology | Estudio de las estructuras y procedimientos del relato. | [44.04](../../classes/44/04/README.md) |
+| **Ocurrencia y tipo** | token, type | Cada aparición y cada forma distinta. | [44.14](../../classes/44/14/README.md) |
+| **Oposición binaria** | binary opposition | Par de términos que se definen mutuamente y organizan sentido. | [44.03](../../classes/44/03/README.md) |
+| **Orientalismo** | Orientalism | En Said, construcción de «Oriente» ligada a relaciones de poder | [44.10](../../classes/44/10/README.md) |
+| **Otredad** | otherness | Construcción de alguien como opuesto a un «nosotros». | [44.10](../../classes/44/10/README.md) |
+| **Palabra clave** | pivot word / trigger | La que obliga a reinterpretar lo anterior | [44.14](../../classes/44/14/README.md) |
+| **Palabra funcional** | function word | Palabra gramatical muy frecuente, como artículo, preposición o conjunción. | [44.05](../../classes/44/05/README.md) |
+| **Paráfrasis** | paraphrase | Reformulación fiel de una idea ajena con palabras propias | [44.17](../../classes/44/17/README.md) |
+| **paratexto** | paratext | elementos que acompañan y presentan una obra sin ser su texto principal | [44.02](../../classes/44/02/README.md) |
+| **parodia** | parody | Imitación de un estilo o género con intención de juego o burla. | [44.13](../../classes/44/13/README.md) |
+| **Pastiche** | pastiche | Imitación de un estilo | [44.13](../../classes/44/13/README.md) |
+| **Pastoral** | pastoral | Tradición que idealiza la vida en el campo. | [44.11](../../classes/44/11/README.md) |
+| **Performatividad** | performativity | Constitución del género mediante actos repetidos conforme a normas. | [44.09](../../classes/44/09/README.md) |
+| **Periodización** | Periodisation | Decisión sobre cómo dividir el tiempo histórico | [44.12](../../classes/44/12/README.md) |
+| **Personificación** | personification | Atribución de rasgos humanos a lo que no lo es. | [44.11](../../classes/44/11/README.md) |
+| **Plagio** | plagiarism | Presentar como propias ideas o palabras ajenas | [44.13](../../classes/44/13/README.md) |
+| **Postestructuralismo** | poststructuralism | Conjunto de posturas que discuten la estabilidad de estructuras y sentidos. | [44.02](../../classes/44/02/README.md) |
+| **Precomprensión** | pre-understanding | Saberes y expectativas previos con que se entiende. | [44.06](../../classes/44/06/README.md) |
+| **Pregunta de lectura** | research question | Interrogante que el ensayo responde. | [44.18](../../classes/44/18/README.md) |
+| **Premisa** | premise | Frase de trabajo que dice quién quiere qué, qué lo impide y qué arriesga | [44.15](../../classes/44/15/README.md) |
+| **Procedimiento** | procedure | Secuencia de acciones de un estado a otro | [44.03](../../classes/44/03/README.md) |
+| **Prolepsis** | prolepsis | Anticipación de un hecho posterior | [44.04](../../classes/44/04/README.md) |
+| **Pruebas** | proofs | Páginas compuestas que se revisan antes de imprimir. | [44.16](../../classes/44/16/README.md) |
+| **Psicobiografía** | psychobiography | Explicación de obras o vidas por conflictos psíquicos supuestos. | [44.07](../../classes/44/07/README.md) |
+| **Realismo** | realism | Corriente que representa de modo verosímil la vida contemporánea | [44.08](../../classes/44/08/README.md) |
+| **Recepción** | reception | Manera en que una obra es leída y valorada a lo largo del tiempo | [44.02](../../classes/44/02/README.md) |
+| **Reescritura** | rewriting | Volver a decidir contenido, orden o forma de un texto existente | [44.13](../../classes/44/13/README.md) |
+| **Referencia** | citation / reference | Datos que permiten localizar la fuente | [44.17](../../classes/44/17/README.md) |
+| **Refutación** | refutation | Respuesta razonada a una objeción. | [44.15](../../classes/44/15/README.md) |
+| **Registro** | register | variedad de lengua ajustada a la situación, aquí en su grado de formalidad | [44.05](../../classes/44/05/README.md) |
+| **Representatividad** | representativeness | Grado en que unos casos reflejan al conjunto del que se habla | [44.14](../../classes/44/14/README.md) |
+| **Represión** | repression | Operación que mantiene apartado un contenido intolerable. | [44.07](../../classes/44/07/README.md) |
+| **Reseña** | review | Texto público que orienta sobre una obra y la valora. | [44.01](../../classes/44/01/README.md) · [44.16](../../classes/44/16/README.md) |
+| **Retardo** | retardation | Demora de un suceso o dato esperado. | [44.03](../../classes/44/03/README.md) |
+| **Retórica** | rhetoric | Estudio de cómo persuadir mediante el discurso en una situación dada. | [44.15](../../classes/44/15/README.md) |
+| **Riqueza léxica (razón tipo-token)** | type-token ratio | Formas distintas divididas por palabras totales. | [44.05](../../classes/44/05/README.md) |
+| **Significación** | significance | Relación de un sentido con un lector o momento. | [44.06](../../classes/44/06/README.md) |
+| **Sinopsis** | synopsis | Resumen del arco completo, con final, en poco espacio | [44.16](../../classes/44/16/README.md) |
+| **Síntoma** | symptom | Efecto observado cuya causa aún no se conoce. | [44.07](../../classes/44/07/README.md) |
+| **Sociología de la literatura** | sociology of literature | Estudio de la literatura como actividad social. | [44.08](../../classes/44/08/README.md) |
+| **Solidez** | soundness | Validez más premisas verdaderas. | [44.15](../../classes/44/15/README.md) |
+| **Subalterno** | subaltern | Quien ocupa la posición más baja en una jerarquía y apenas es escuchado. | [44.10](../../classes/44/10/README.md) |
+| **Sublimación** | sublimation | Transformación de un impulso en actividad valorada. | [44.07](../../classes/44/07/README.md) |
+| **Subordinación** | subordination | Integración de una cláusula dentro de otra | [44.05](../../classes/44/05/README.md) |
+| **Sumario** | Table of contents | Lista de títulos con su localización | [44.04](../../classes/44/04/README.md) |
+| **supuesto** | assumption | Dato que se da por cierto sin haberlo comprobado. | [44.15](../../classes/44/15/README.md) |
+| **Tema** | topic | Asunto del que trata un texto, sin indicar para qué. | [44.17](../../classes/44/17/README.md) |
+| **Tematología** | thematics | Estudio de temas y motivos a través de obras y épocas. | [44.12](../../classes/44/12/README.md) |
+| **Teoría literaria** | literary theory | Reflexión sobre los conceptos y supuestos con que se leen las obras. | [44.01](../../classes/44/01/README.md) · [44.02](../../classes/44/02/README.md) |
+| **Teoría queer** | queer theory | Enfoques que cuestionan categorías y normas sobre identidad y sexualidad. | [44.09](../../classes/44/09/README.md) |
+| **Tesis** | claim, thesis | afirmación discutible que un argumento sostiene | [44.15](../../classes/44/15/README.md) · [44.17](../../classes/44/17/README.md) |
+| **Texto de partida** | source text | Texto desde el que se traduce. | [44.12](../../classes/44/12/README.md) |
+| **Topónimo** | toponym | Nombre propio de un lugar. | [44.11](../../classes/44/11/README.md) |
+| **Trama (sjuzhet)** | syuzhet, plot | Disposición de esos acontecimientos en el texto. | [44.03](../../classes/44/03/README.md) |
+| **Transculturación** | transculturation | Proceso de pérdidas, adquisiciones y creaciones en el contacto. | [44.10](../../classes/44/10/README.md) |
+| **transferencia** | transfer | Paso de documentos de la gestión al archivo | [44.07](../../classes/44/07/README.md) |
+| **Transtextualidad** | transtextuality | En Genette, conjunto de relaciones de un texto con otros. | [44.13](../../classes/44/13/README.md) |
+| **validez** | validity | Propiedad del argumento deductivo cuyas premisas, si son ciertas, garantizan la conclusión. | [44.15](../../classes/44/15/README.md) |
+| **Valoración** | evaluative meaning | Signo favorable o desfavorable incorporado a una expresión. | [44.01](../../classes/44/01/README.md) |
+| **Verificación** | fact-checking | Comprobación de una afirmación contra una fuente | [44.18](../../classes/44/18/README.md) |
+| **Violencia lenta** | slow violence | Daño gradual y poco espectacular. | [44.11](../../classes/44/11/README.md) |

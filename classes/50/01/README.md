@@ -1,336 +1,349 @@
 <div align="center">
 
-# 📗 Clase 50.01 — Mapa de carreras del sector del libro
+# 📗 Clase 50.01 — Evaluación por competencias L0–L10
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 1 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 1 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 49.12 (otro bloque)](../../49/12/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.02 →](../../50/02/README.md)**
+**[← Clase 49.14 (otro bloque)](../../49/14/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.02 →](../../50/02/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-Has recorrido un programa largo. Sabes leer un manuscrito, corregirlo, maquetarlo, ponerle metadatos, pensar en sus derechos y en cómo llegará a quien lo lee. Lo que quizá no has hecho todavía es mirar todo eso como un conjunto de **puestos de trabajo**: quién hace cada cosa, en qué lugar, con qué ritmo y para quién.
+Has recorrido muchas partes del programa y seguramente tienes archivos sueltos: un informe de lectura, unas pruebas corregidas, una hoja de costos, algún cuento en tres versiones. Lo que quizá no tienes todavía es una respuesta clara a una pregunta simple: ¿qué sabes hacer? No qué has leído ni qué clases has terminado, sino qué puedes hacer mañana, con qué ayuda y con qué calidad. Esta clase abre el bloque dándote el instrumento para contestar.
 
-Traes contigo lo aprendido sobre los cargos de una editorial tradicional, sobre el oficio de autor como actividad económica, sobre dirección editorial y sobre tu propio portafolio. Aquí no repetiremos esas fichas. Las pondremos en un mapa, porque un mapa responde una pregunta que una ficha no responde: desde donde estás, ¿a qué lugares puedes ir y cuáles están cerca entre sí?
+Traes dos ideas anteriores que aquí se vuelven herramientas. Del bloque de fundamentos de escritura, el portafolio inicial: una colección de piezas con fecha. Del bloque de lectura crítica, el dossier: afirmaciones sostenidas con evidencia del texto. Evaluarte es hacer lo mismo contigo: proponer una tesis («puedo hacer esto») y mostrar las pruebas y sus puntos débiles.
 
-El caso que nos acompañará es el de Lucía Barrios, un personaje inventado. Lucía ha terminado casi todo el programa y dice una frase que oirás muchas veces: «quiero trabajar con libros». Cuando su hermano le pregunta haciendo qué, contesta «editando». Al preguntarle qué hace alguien que edita un lunes por la mañana, se queda callada. No le falta interés. Le falta resolución: su idea del sector tiene dos o tres casillas, y el sector tiene muchas más.
+El caso que seguiremos es inventado. Inés Varas lleva ocho meses estudiando edición. Una pequeña editorial le pregunta si puede encargarse de la corrección ortotipográfica de una antología de cuentos. Inés ha aprobado las clases de corrección, ha corregido textos propios y el de una amiga, y contesta «sí, domino la corrección». Tres semanas después entrega un libro con comillas inconsistentes y cuatro erratas en los títulos. Nadie mintió. Lo que falló fue la frase «domino la corrección», que no decía ni qué tarea ni en qué condiciones.
 
-Vas a producir un archivo llamado `mapa-de-carreras.md` con al menos diez funciones, descritas por sus tareas, habilidades y entornos, y con las vecindades entre ellas. Ese mapa es la materia prima de la clase siguiente, donde elegirás una ruta.
+Vas a producir `competencias-nivel.md`: una tabla con tus competencias, el nivel estimado de cada una, la evidencia que lo respalda, la confianza que tienes y lo que falta para el siguiente nivel.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Nombrar al menos diez funciones del sector del libro y situar cada una en el recorrido de una obra.
-2. Describir una función por sus tareas, entradas, salidas y destinatarios, sin quedarte en el nombre del cargo.
-3. Distinguir función, cargo y forma de contratación, y explicar por qué no coinciden.
-4. Comparar cómo cambia una misma función en una editorial grande, una pequeña y un proyecto autoeditado.
-5. Identificar funciones vecinas, entre las que es razonable moverse, y las habilidades que transfieren.
-6. Contrastar tu mapa con fuentes verificables y marcar lo que solo supones.
-7. Reconocer funciones poco visibles, fuera de la edición literaria, como la edición educativa, técnica o institucional.
+1. Explicar la diferencia entre haber estudiado un tema y ser competente en una tarea.
+2. Delimitar una competencia de modo que dos personas sepan qué se está evaluando.
+3. Describir los niveles L0 a L10 del programa con conductas observables para una competencia concreta.
+4. Asignar un nivel apoyado en evidencia fechada, indicando confianza y límites.
+5. Reconocer los sesgos que inflan o rebajan la autoevaluación y aplicar un contrapeso.
+6. Señalar qué evidencia distinta haría falta para sostener el nivel siguiente.
+7. Explicar por qué la escala no es una nota ni una credencial externa.
 
 ## Por qué importa
 
-Elegir con un mapa pequeño es elegir mal sin darse cuenta. Si solo conoces «escritor», «editor» y «corrector», cualquier talento que no encaje en esas tres casillas te parecerá inútil. Alguien ordenado, a quien le gustan las hojas de cálculo y detecta incoherencias en una lista, puede ser excelente en metadatos o en producción. Si no sabe que esas funciones existen, concluirá que «no vale para editorial».
+El oficio del libro trabaja con encargos, y cada encargo es una apuesta sobre lo que alguien puede hacer. Si dices «sé maquetar» y el cliente entiende «entregas un archivo listo para imprenta con su perfil de color», y tú entiendes «sé poner estilos de párrafo», el daño llega tarde y cuesta dinero, plazos y confianza. Lo mismo al revés: quien se declara principiante en algo que ya hace con solvencia rechaza trabajos que podría asumir y no cobra lo que corresponde.
 
-También importa para colaborar. Quien no sabe qué recibe y qué entrega la persona de al lado manda archivos incompletos, pide cambios cuando ya no se pueden hacer o promete fechas que dependen de otros. Un mapa del sector es, además, un mapa de dependencias.
-
-Y hay una razón de honestidad. El sector se cuenta a sí mismo sobre todo a través de la edición literaria: la novela, el autor, el premio, el editor que descubre. Es una parte real, pero una parte. Los libros de texto, los manuales técnicos, las publicaciones de museos, universidades y organismos, el material infantil o los catálogos también necesitan edición, diseño y producción, y suelen quedar fuera del relato.
+Hay además una razón de aprendizaje. Sin una imagen de dónde estás, eliges lo que estudias por apetito: repasas lo que ya te sale y evitas lo que te cuesta. Una tabla de competencias honesta cambia la pregunta de «¿qué clase me queda?» a «¿qué conducta todavía no puedo mostrar?».
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Función | Conjunto de tareas que transforma algo y lo entrega | Permite comparar puestos con nombres distintos |
-| Cargo | Etiqueta que una organización da a una combinación de tareas | No es comparable entre empresas ni países sin leer las tareas |
-| Entorno | Editorial, estudio, librería, biblioteca, casa propia | Cambia el ritmo, el apoyo y el riesgo |
-| Vecindad | Habilidades compartidas entre funciones | Hace visibles los caminos de cambio |
-| Evidencia | Fuente que confirma que una función es como crees | Evita decidir sobre una fantasía |
+| Competencia | Se define una tarea con condiciones y calidad esperada | Sin tarea delimitada el nivel no significa nada |
+| Nivel | Se ordenan conductas de menor a mayor autonomía y alcance | Permite saber qué pedirte y qué no |
+| Evidencia | Un artefacto revisable respalda la afirmación | Convierte una opinión en un juicio discutible |
+| Confianza | Se anota cuán sólida es la prueba | Evita que un único éxito parezca dominio |
+| Sesgo | El recuerdo y el afecto distorsionan el juicio | Requiere contrapesos explícitos |
 
 ## La idea, paso a paso
 
-### Mirar funciones antes que nombres
+### Competencia no es tema
 
-Empieza por una distinción que ordena todo lo demás. Una **función** es un trabajo que hay que hacer: algo entra, alguien lo transforma o lo cuida, algo sale y otra persona lo recibe. Un **cargo** es el nombre que una organización pone a un paquete de funciones. Una **forma de contratación** es la relación legal y económica bajo la que se hace: empleo, encargo por proyecto, sociedad, voluntariado, trabajo propio.
+Un tema se puede recorrer: leíste sobre metadatos, viste ejemplos, respondiste preguntas. Una competencia es algo que haces sobre un objeto, en unas condiciones, con un resultado que se puede juzgar. «Metadatos» es un tema. «Preparar la ficha de metadatos de un ebook de narrativa para dos tiendas, sin campos obligatorios vacíos y con la sinopsis adaptada a cada límite» es una competencia.
 
-Las tres cosas varían por separado. La función de revisar pruebas puede ser parte del cargo de una asistente editorial con contrato de empleo, o el único servicio que presta un corrector independiente. El cargo «editor» puede significar, según la casa, quien decide qué se publica, quien trabaja el texto con el autor, quien coordina plazos o quien responde por el resultado económico de una colección. En algunos países se usa además para nombrar a la empresa o persona que publica.
+La diferencia tiene consecuencias. El tema se completa; la competencia se demuestra y se puede perder. Si hace dos años que no preparas una ficha, probablemente necesites volver a mirar los campos antes de afirmar que sigues pudiendo. Además, la competencia tiene condiciones: hacerlo con una plantilla delante no es lo mismo que hacerlo cuando el canal cambia sus requisitos.
 
-La consecuencia práctica es sencilla: cuando investigues un puesto, no preguntes solo cómo se llama. Pregunta qué recibe, qué entrega, a quién, con qué herramientas, con qué frecuencia y qué pasa si sale mal. Con esas respuestas puedes comparar dos ofertas con el mismo título que no tienen casi nada en común, y reconocer dos ofertas de títulos distintos que piden lo mismo.
+Cuando delimites una competencia, escribe cuatro cosas. El **verbo** (corregir, maquetar, dictaminar, presupuestar). El **objeto** (narrativa breve, un interior de novela, un manuscrito de no ficción). Las **condiciones** (plazo, herramientas, si hay hoja de estilo, si alguien revisa después). El **criterio de calidad** (qué se considera bien hecho). Con esas cuatro piezas, «sé editar» se convierte en varias competencias distintas, cada una evaluable por separado.
 
-Lucía hace la prueba con dos anuncios inventados. Uno dice «editora junior» y pide cargar fichas en el sistema de la editorial, preparar textos de catálogo y coordinar envíos de muestras. El otro dice «asistente de producción» y pide revisar archivos, pedir presupuestos a imprentas y vigilar fechas. El primero tiene de edición solo el nombre: es, sobre todo, metadatos y apoyo comercial. No es peor por eso, pero quien lo acepte creyendo que va a trabajar manuscritos se sentirá engañada, y quien busque metadatos quizá ni lo lea.
+**Contraejemplo.** «Soy buena con los textos» suena a competencia y no lo es: no tiene verbo específico, ni objeto, ni condición, ni criterio. Cualquier producto la confirma y ninguno la refuta, que es la señal de que no dice nada.
 
-### El recorrido de una obra como columna del mapa
+### Qué es un nivel
 
-La forma más segura de no olvidar funciones es seguir un libro desde que no existe hasta que alguien lo busca veinte años después. Cada vez que el libro cambia de estado, alguien ha trabajado.
+Un **nivel** describe la forma en que ejerces una competencia: cuánto dependes de otros, cuánta complejidad resuelves, cuán constante es la calidad y qué alcance tienen tus decisiones. No mide inteligencia, esfuerzo ni antigüedad.
 
-![Secuencia de seis tramos por los que pasa un libro, desde la creación hasta su conservación, con las funciones que intervienen en cada uno](../../../assets/diagramas/clases/50-01-1.svg)
+El programa usa esta escala general: L0 no iniciado, L1 reconoce, L2 comprende, L3 aplica, L4 analiza, L5 corrige, L6 crea, L7 publica, L8 profesionaliza, L9 enseña y L10 innova. Las etiquetas son un esqueleto. Para que sirvan, cada una tiene que traducirse en conductas de la competencia que evalúas.
 
-La figura ordena seis tramos y coloca en cada uno las funciones principales. Lo que sostiene es que el mapa puede construirse sin memorizar listas: basta preguntarse quién actúa cuando la obra pasa de un estado a otro. Deja de valer si la tomas como una cadena estrictamente lineal. Los metadatos se empiezan a preparar mucho antes de que el libro esté maquetado, los derechos pueden negociarse antes de escribir la primera página y una reimpresión devuelve la obra a producción años después.
+Vamos a hacer esa traducción para la competencia «corregir ortotipografía de narrativa en español con hoja de estilo».
 
-Recorramos los tramos uno a uno. En cada función verás qué hace, qué habilidades pide, dónde suele ejercerse y un contraejemplo, es decir, algo que la gente le atribuye y que normalmente no es su trabajo.
+- **L0, no iniciado.** No has practicado la tarea ni conoces sus convenciones básicas.
+- **L1, reconoce.** Identificas, cuando te lo señalan, que un guion no es una raya y que hay un error de puntuación; todavía no lo encuentras sola.
+- **L2, comprende.** Explicas por qué una raya de diálogo se pega a la intervención y se separa del inciso según la convención adoptada, con ejemplos propios.
+- **L3, aplica.** Corriges un cuento de extensión moderada con la hoja de estilo a la vista y alguien revisa después; encuentras la mayoría de los fallos conocidos.
+- **L4, analiza.** Distingues entre error, preferencia e inconsistencia, justificas cada tipo de marca y detectas patrones que conviene resolver de forma global.
+- **L5, corrige.** Revisas tu propio trabajo y el de otra persona, encuentras omisiones, explicas sus causas y propones cambios de proceso.
+- **L6, crea.** Diseñas la hoja de estilo de una obra nueva y tu propio procedimiento de pasadas para un libro que no encaja en la plantilla.
+- **L7, publica.** Tu corrección ha llegado a un producto entregado y usado por lectores, con sus plazos y sus restricciones reales.
+- **L8, profesionaliza.** Asumes encargos de forma sostenida: presupuestas, acuerdas alcance, registras cambios, respondes ante el autor y la editorial.
+- **L9, enseña.** Ayudas a otra persona a mejorar la competencia con criterios, ejemplos y retroalimentación, y su trabajo mejora.
+- **L10, innova.** Propones un procedimiento, una herramienta o un criterio nuevo que otras personas adoptan y que resiste revisión.
 
-### Crear: autoría, traducción e ilustración
+Observa que cada nivel dice algo que se puede mirar. «Encuentras la mayoría de los fallos conocidos» se comprueba con un texto con errores sembrados. «Su trabajo mejora» se comprueba comparando las versiones de la persona a la que ayudaste.
 
-La **autoría** produce una obra original: concibe, investiga, escribe, revisa y responde por lo que firma. Pide persistencia, capacidad de reescribir y, cada vez que la obra llega al mercado, tratar con contratos, plazos y promoción. Se ejerce en casa, en residencias, junto a otro empleo o por encargo institucional. Muchas personas que escriben combinan esa actividad con docencia, talleres, periodismo u otros trabajos; no des por supuesto que los libros por sí solos sostienen una vida, porque depende de cada caso y no se puede prometer. Contraejemplo: el autor no es quien decide el precio ni la distribución en una edición tradicional, salvo que el contrato le dé voz.
+### La escala mezcla dos cosas y conviene saberlo
 
-La **traducción** crea un texto en otra lengua a partir de una obra existente. No es sustituir palabras: exige decidir sobre voz, ritmo, referencias culturales y consistencia, y documentar esas decisiones. Pide dominio excelente de la lengua de llegada, lectura fina de la de origen y conocimiento del área cuando el texto es especializado. Se ejerce casi siempre por proyecto, para editoriales, organismos o empresas. En muchos ordenamientos la traducción está protegida como obra derivada, con condiciones que dependen de la ley aplicable; no es asesoría legal. Contraejemplo: quien traduce no adquiere por ello el derecho de publicar el original.
+Si miras las etiquetas con cuidado, verás que las primeras describen operaciones mentales crecientes (reconocer, comprender, aplicar, analizar), algo parecido a las taxonomías de objetivos educativos. Las últimas describen hitos sociales (publicar, profesionalizar, enseñar, innovar). No son del mismo tipo.
 
-La **ilustración** y la **fotografía** crean imágenes que acompañan o constituyen la obra: álbum infantil, cubierta, infografía, libro de cocina. Piden oficio visual, lectura del texto y comprensión de las limitaciones de reproducción: un color que brilla en pantalla puede apagarse sobre papel. Se trabaja por encargo, y el alcance del permiso de uso es una parte central del acuerdo.
+Esto produce casos que parecen contradictorios. Alguien puede enseñar muy bien a encontrar erratas sin haber publicado nunca un libro. Alguien puede haber publicado por su cuenta un libro lleno de fallos: llegó a lectores, pero no puede decir que corrige con solvencia. Si tratas la escala como una escalera estricta, ambos casos se atascan.
 
-### Seleccionar y contratar: agencia, adquisición, lectura y derechos
+La solución práctica que usaremos tiene dos reglas. Primera: el nivel declarado es el más alto para el que tienes evidencia **y** para el que se cumple lo esencial de los anteriores. Haber publicado algo defectuoso no te da un L7 en corrección si no sostienes un L4. Segunda: cuando tengas un hito sin los niveles previos, o al revés, anótalo aparte: «L5, con experiencia de enseñanza a una compañera», o «ha publicado sin revisión externa». La cifra no puede con todo; la nota explica lo que la cifra deja fuera.
 
-La **agencia literaria** representa a autores ante editoriales y otros compradores de derechos. Lee originales, aconseja, presenta proyectos, negocia y hace seguimiento de contratos y pagos. Pide criterio de mercado, capacidad de negociación y mucha correspondencia. No existe con la misma fuerza en todos los mercados.
+Este es un límite real de la escala y no hay que disimularlo. Úsala como mapa para orientarte, no como una medida exacta.
 
-La **edición de adquisiciones** decide qué se publica. Recibe propuestas, valora si encajan en el catálogo, calcula si el proyecto es viable, defiende la decisión ante otros departamentos y negocia condiciones. Pide criterio literario o temático, conocimiento del público y soltura con números básicos. Su ritmo alterna lectura silenciosa y reuniones. Contraejemplo: no consiste en pasar el día leyendo manuscritos por placer; buena parte de la lectura se hace fuera de las horas de oficina y gran parte de las propuestas se rechazan.
+### Cuatro dimensiones para decidir entre dos niveles
 
-La **lectura editorial** produce informes sobre originales: de qué trata, qué funciona, qué no, para quién sería, si se recomienda. Es una puerta de entrada frecuente, a menudo externa y por pieza. Pide capacidad de juzgar lo que el texto intenta, no solo lo que a ti te gusta, y de decirlo en pocas páginas.
+Cuando dudes entre dos cifras, mira cuatro dimensiones. La **autonomía**: ¿haces la tarea con instrucciones paso a paso, con revisión final o sin nadie detrás? La **complejidad**: ¿resuelves casos previsibles o también los raros, como un libro que mezcla narrativa, poemas y documentos? La **constancia**: ¿sale bien una vez o sale bien casi siempre, incluso con prisa razonable? Y el **alcance**: ¿tus decisiones afectan a tu texto, a un proyecto entero o a la forma de trabajar de un equipo?
 
-La función de **derechos** gestiona los permisos: qué se adquirió, qué se puede sublicenciar, a quién, en qué territorio, por cuánto tiempo; y al revés, qué permisos hay que pedir para usar material ajeno. Pide atención al detalle, lectura contractual, idiomas y relaciones internacionales. Se ejerce en editoriales, agencias, sociedades de gestión e instituciones. Su calendario gira en torno a ferias, vencimientos y liquidaciones. Contraejemplo: no sustituye a un abogado; coordina, registra y negocia, y eleva a asesoría jurídica lo que la exige.
+Un nivel sube cuando mejora al menos una dimensión sin empeorar otra. Si eres muy autónomo pero la calidad oscila, eso no es un nivel alto con defectos: es, con frecuencia, un nivel medio con mucha confianza.
 
-### Trabajar el texto: edición y corrección
+El Marco Europeo de Cualificaciones ofrece una referencia útil para pensar esto. Describe ocho niveles mediante conocimientos, destrezas y «responsabilidad y autonomía». No es la escala del programa ni hay equivalencia entre ambas: el marco sirve para comparar cualificaciones de sistemas educativos, y aquí se usa una escala propia para competencias sueltas. Lo que tomamos es la idea de que el grado de responsabilidad es parte del nivel.
 
-La **edición de mesa** o edición de contenido trabaja la obra con el autor: estructura, argumento, personajes, orden, omisiones. Entrega un informe y anotaciones, y acompaña las reescrituras. Pide leer como varios lectores a la vez, diagnosticar antes de proponer y sostener conversaciones difíciles sin apropiarse de la voz.
+![Cuatro capas anidadas: la competencia delimitada como base, encima la conducta observable, luego la evidencia y en el centro el juicio de nivel](../../../assets/diagramas/clases/50-01-1.svg)
 
-La **corrección de estilo** revisa claridad, coherencia, gramática y uso según un criterio declarado, y consulta lo que no puede decidir. La **corrección de pruebas** revisa la obra ya maquetada: erratas, cortes de palabra, numeración, pies, referencias cruzadas. Piden concentración sostenida, conocimiento normativo, humildad ante la duda y registro ordenado de cambios. Se ejercen en plantilla o, muy a menudo, por encargo, para editoriales, autores, universidades, organismos y empresas. Contraejemplo: corregir no es reescribir al gusto propio; si la corrección cambia el sentido, ha fallado.
+La figura muestra que la cifra está en el centro y se apoya en tres cosas. Lo que se ve es una dependencia: sin competencia delimitada no hay conducta que describir, sin conducta no se sabe qué evidencia buscar y sin evidencia la cifra es una impresión. Sostiene que, cuando un nivel se discute, casi siempre conviene bajar una capa antes de discutir el número. Deja de valer si se toma como una secuencia de una sola pasada: al mirar la evidencia suele aparecer que la competencia estaba mal delimitada y hay que volver a la base.
 
-La **coordinación editorial** asegura que todo lo anterior ocurra en orden: calendario, versiones, entregas, aprobaciones. Pide método, memoria externa (listas, tablas) y diplomacia. Es la función que más a menudo se describe mal, porque su éxito consiste en que no pase nada.
+### Qué cuenta como evidencia
 
-### Dar forma: diseño, producción y formatos digitales
+Una **evidencia** es un artefacto o un registro que permite a otra persona revisar lo que afirmas. Puede ser un producto (el archivo corregido con control de cambios), un proceso (versiones sucesivas, bitácora, correos con decisiones), o un testimonio (una devolución escrita de quien recibió el trabajo).
 
-El **diseño editorial** decide cómo se ve y se usa el libro: formato, retícula, tipografía, jerarquías, cubierta. La **maquetación** ejecuta ese diseño página a página. Piden criterio visual, conocimiento tipográfico y dominio de herramientas, y se ejercen en estudios, en departamentos internos o de forma independiente. Contraejemplo: la cubierta no es solo una decisión estética; debe leerse en miniatura en una tienda en línea y comunicar género.
+No todas pesan igual. Una evidencia fuerte cumple casi todo esto: es **pertinente** (muestra la tarea delimitada, no una parecida), **propia** (sabes decir qué parte hiciste tú), **reciente** (refleja lo que puedes hoy), **comprobable** (se puede abrir, fechar y contrastar), **variada** (hay más de un caso) y **difícil** (el objeto tenía al menos alguna resistencia).
 
-La **producción** convierte archivos en objetos y ficheros distribuibles: pide presupuestos, elige papel y encuadernación con la imprenta, revisa pruebas, controla plazos y calidad. Pide números, negociación y previsión. La **producción digital** prepara EPUB y otros formatos, valida y cuida la **accesibilidad**: estructura, texto alternativo, navegación. Pide lógica, atención a estándares y disposición a probar en varios dispositivos. Los **desarrolladores** y especialistas técnicos aparecen en editoriales con plataformas propias, material educativo interactivo o flujos automatizados.
+Los certificados de asistencia, las listas de clases completadas y la memoria de «me salió bien» son evidencia débil o nula de competencia. Muestran exposición al tema, no desempeño.
 
-La **producción de audio** dirige y edita la versión sonora: casting de voz, grabación, edición, control de calidad. Es una función con proveedores especializados y condiciones de plataforma que cambian; verifica su vigencia.
+Una evidencia de error también cuenta. Si registraste que en una antología se te escaparon comillas, y en la siguiente diseñaste una pasada específica que las detectó, muestras análisis y corrección de proceso, justamente lo que distingue a un L5 de un L3.
 
-### Hacer llegar: metadatos, distribución, ventas, marketing y prensa
+### Confianza, la segunda cifra
 
-La gestión de **metadatos** prepara y mantiene la información que describe cada producto: título, autoría, identificadores, materias, descripción, precio, disponibilidad. Alimenta catálogos, librerías y bibliotecas. Pide precisión, pensamiento sistemático y paciencia para corregir errores que se han propagado. Es poco visible y decisiva: un libro mal descrito no se encuentra.
+Junto al nivel anota tu **confianza**: alta, media o baja. No es autoestima. Es una descripción de la solidez de la prueba.
 
-La **distribución** y la **cadena de suministro** mueven ejemplares y ficheros: almacén, pedidos, envíos, devoluciones, acuerdos con plataformas. La función **comercial o de ventas** presenta el catálogo a librerías, cadenas, instituciones y distribuidores, y recoge lo que dicen. Pide trato, lectura de datos y conocimiento de cada canal.
+- **Alta**: dos o más evidencias recientes, en condiciones distintas, con una revisión ajena.
+- **Media**: una evidencia clara o varias muy parecidas entre sí.
+- **Baja**: indicios, una tarea hecha con mucha ayuda o evidencia antigua.
 
-El **marketing** define a quién interesa cada libro, con qué mensaje y por qué canales, y mide resultados. La **comunicación o prensa** gestiona la relación con medios, creadores de contenido, festivales y entrevistas. Piden escritura breve, calendario y honestidad: exagerar un libro daña la confianza en el siguiente. Contraejemplo: hacer marketing no es publicar anuncios sin más; incluye decidir a quién no se va a intentar llegar.
+Escribir «L4, confianza baja» es más informativo y más honesto que escribir «L4» o rebajar sin razón a «L3». Además te dice qué hacer: una confianza baja se resuelve produciendo una segunda evidencia, no estudiando más teoría.
 
-La función de **analítica** recoge datos de ventas, devoluciones, búsquedas o lectura y los convierte en preguntas respondidas. Pide hoja de cálculo, prudencia estadística y capacidad de decir «no lo sabemos».
+![Cuatro cuadrantes que cruzan la seguridad que sientes, alta o baja, con la evidencia que tienes, fuerte o débil, para decidir qué hacer](../../../assets/diagramas/clases/50-01-3.svg)
 
-### Acoger y conservar: librerías, bibliotecas y preservación
+La figura cruza lo que sientes con lo que puedes mostrar. Lo que se ve es que solo un cuadrante permite declarar sin más; los otros tres piden acciones distintas, y confundirlos produce errores: estudiar cuando falta una prueba, o afirmar cuando falta una revisión. Sostiene que la seguridad interior no es un dato sobre la competencia. No sirve para medir nada con precisión: «fuerte» y «débil» son juicios, y alguien podría colocar la misma evidencia en otro cuadrante. Por eso la segunda lectura existe.
 
-La **librería** selecciona, ordena, recomienda, vende, organiza actividades y gestiona un negocio con márgenes y existencias. Pide conocimiento de catálogos, atención a personas y cuentas claras. Es un trabajo de pie, con público, muy distinto de la idea de leer tras un mostrador.
+### Por qué nos evaluamos mal
 
-La **biblioteca** selecciona colecciones, cataloga, presta, orienta, media la lectura y sirve a una comunidad. En muchos lugares, ciertos puestos requieren titulación específica; depende de la normativa de cada país. La **catalogación** describe recursos según normas para que puedan hallarse. La **preservación** asegura que archivos y ejemplares sigan siendo utilizables. La **mediación lectora** y la docencia acercan libros a públicos concretos.
+Hay distorsiones previsibles. La primera es la **familiaridad**: cuando un procedimiento te resulta conocido, parece que lo dominas. Reconocer una raya mal puesta en un ejemplo no demuestra que la encontrarás en la página 180 con cansancio.
 
-### Dirigir: la función que atraviesa las demás
+La segunda es el **recuerdo selectivo**: retienes el encargo que salió bien y olvidas los dos que alguien tuvo que arreglar. Si no llevas registro, el balance se escribe solo y casi siempre a tu favor, o siempre en tu contra, según tu temperamento.
 
-La **dirección o gerencia editorial** decide la orientación del catálogo, asigna recursos, responde por resultados y cuida a las personas. No suele ser un puesto de entrada: se apoya en haber entendido varias funciones desde dentro. El **emprendimiento** editorial combina dirección con asunción directa del riesgo. Ambas se tratan con detalle en clases posteriores de este bloque.
+La tercera es la **confusión con el esfuerzo**: has trabajado mucho, así que sientes que mereces un nivel alto. El nivel no paga horas.
 
-### La misma función cambia con el tamaño de la casa
+La cuarta es el **efecto de la comparación**: si te mides con principiantes, te ves experto; si te mides con quien lleva veinte años, te ves principiante. Por eso los descriptores son conductas y no posiciones relativas.
 
-Imagina que acompañas la misma tarea, preparar la información de un libro para las tiendas, en tres lugares.
+La investigación sobre autoevaluación sugiere que quienes tienen menos dominio de una tarea a veces también tienen menos criterio para juzgar su desempeño en ella. Es un resultado muy citado y discutido; no lo uses como insulto ni como diagnóstico. La conclusión útil y modesta es que la primera estimación merece una comprobación.
 
-![Comparación de cómo se reparte el trabajo editorial en una editorial grande, una pequeña y un proyecto de una sola persona](../../../assets/diagramas/clases/50-01-3.svg)
+### Contrapesos concretos
 
-La comparación muestra que el trabajo no desaparece cuando la organización es pequeña: cambia de manos. En una editorial grande hay quien solo se ocupa de datos, con un sistema y reglas escritas. En una pequeña, la misma persona que corrige la contraportada carga la ficha por la tarde. En la autoedición, el autor lo hace o lo encarga, y si nadie lo hace, el libro sale mal descrito. La conclusión útil es que las casas grandes permiten especializarse y aprender de colegas cercanos, y las pequeñas permiten ver el proceso entero. Deja de valer como regla universal: hay editoriales pequeñas muy especializadas y departamentos grandes donde cada persona hace un poco de todo.
+Cuatro técnicas reducen la distorsión sin exigir un comité.
 
-El adjetivo «independiente» merece cuidado. Suele indicar que una editorial no pertenece a un gran grupo, pero no dice su tamaño ni su forma de trabajar. No lo uses como sinónimo de «pequeña» sin comprobarlo.
+1. **Prueba a ciegas propia.** Corrige un texto con errores sembrados por otra persona y cuenta cuántos encontraste. El número no lo pone tu ánimo.
+2. **Evidencia en contra.** Por cada nivel, escribe qué pieza de tu historial hablaría contra esa cifra. Si no la encuentras, busca otra vez.
+3. **Segunda lectura.** Pide a alguien que aplique tus descriptores a una de tus piezas. Las diferencias muestran dónde los descriptores son vagos o dónde ves algo que no está.
+4. **Demora.** Deja la tabla una semana y vuelve a leerla. Los niveles puestos el día de un éxito suelen bajar un poco, y los puestos el día de un fracaso, subir.
 
-### Ritmos: dos trabajos que se parecen poco
+![Secuencia de cinco pasos para asignar un nivel: delimitar, describir, reunir evidencia, contrastar hacia arriba y declarar con su límite](../../../assets/diagramas/clases/50-01-2.svg)
 
-El programa del bloque propone un contraste que conviene mirar de cerca: la persona que corrige y la que gestiona derechos. Ambas leen con atención y ambas pueden trabajar en la misma empresa. La correctora recibe un archivo y una fecha, trabaja en bloques largos sin interrupciones, entrega con un registro de cambios y cierra. Su calidad se mide en ese documento. La responsable de derechos tiene decenas de conversaciones abiertas a la vez, en varios husos horarios, con vencimientos separados por meses; prepara materiales antes de una feria, hace seguimiento después y revisa liquidaciones. Casi nada se «cierra» en un día.
+La secuencia resume el procedimiento completo. Lo que se ve es que el paso cuarto mira hacia arriba: no basta con justificar el nivel elegido, hay que decir qué falta para el siguiente, porque eso convierte la tabla en plan de trabajo. Sostiene que asignar niveles es una actividad de dos direcciones. Deja de valer si se usa para justificar lo ya decidido: cuando empiezas por la cifra que quieres y buscas después pruebas, los pasos se cumplen en apariencia y el juicio es el mismo de antes.
 
-![Cuatro cuadrantes que cruzan trabajo concentrado o relacional con ritmo de entregas cerradas o seguimiento continuo](../../../assets/diagramas/clases/50-01-2.svg)
+### El nivel depende del objeto
 
-El cuadro cruza dos preguntas sobre el día a día: si el trabajo pide sobre todo concentración o sobre todo relación, y si avanza por entregas cerradas o por seguimiento sin final claro. Sirve para anticipar si un modo de trabajar te sienta bien, algo que el nombre del cargo no revela. Sus límites son evidentes: las casillas son tendencias, una correctora independiente también busca clientes y cobra facturas, y una responsable de derechos también redacta a solas. Úsalo para hacer preguntas, no para encerrar personas.
+Una misma persona puede tener niveles muy distintos en tareas vecinas. Inés quizá está en L4 corrigiendo narrativa y en L2 corrigiendo una bibliografía, porque las referencias tienen convenciones propias que no ha practicado. Esto no es una debilidad de la escala: es su propósito. Una cifra única para «edición» escondería exactamente lo que un cliente necesita saber.
 
-### Habilidades: propias y transferibles
+Tampoco conviene promediar. Si tienes L6 en escribir sinopsis y L1 en contratos, decir «L3 de media» es falso en los dos sentidos. Presenta un perfil: una lista de competencias con sus niveles, ordenada por lo que el encargo necesita.
 
-Cada función combina habilidades específicas, como marcar pruebas o construir una ficha de metadatos, con otras que viajan: escribir correos claros, estimar tiempos, registrar decisiones, negociar un plazo, dar y recibir observaciones. Las segundas explican las **vecindades** del mapa. De la corrección se pasa con naturalidad a la coordinación editorial o a la revisión de accesibilidad; de la librería, a ventas o a mediación; de metadatos, a catalogación, analítica o producción digital.
+### Qué pasa con las competencias que incluyen a otros
 
-Una vecindad no es un salto gratuito. Pasar de corregir a adquirir libros exige aprender a calcular, a negociar y a asumir apuestas que pueden fallar. El mapa muestra la distancia; no la recorre por ti.
+Muchas tareas editoriales son colectivas: coordinar una producción, negociar un cambio con un autor, liderar un comité. Ahí la evidencia no puede ser solo el producto final, porque no sabrías qué hiciste tú. Registra tu parte: la agenda que preparaste, el acta con tus decisiones, el mensaje que enviaste, el cambio que propusiste. Y si el resultado fue bueno por el trabajo de otra persona, dilo.
 
-### Fuera de la edición literaria
+### La competencia se mueve
 
-Revisa tu mapa con esta pregunta: ¿cuántas de mis funciones he imaginado solo con novelas? La edición **educativa** trabaja con currículos, secuencias didácticas, muchos autores y calendarios atados al año escolar. La edición **académica** coordina revisión por pares, normas de cita y repositorios. La **técnica y profesional** actualiza manuales y normas con especialistas. La **institucional**, en museos, fundaciones y organismos, produce catálogos e informes con aprobaciones múltiples. El **libro infantil** une texto e imagen y piensa en quien compra y en quien lee, que no siempre coinciden.
+Los niveles envejecen. Una herramienta cambia, una norma se actualiza, dejas de practicar. Pon fecha a cada evidencia y una fecha de revisión a cada nivel. Como criterio razonable de trabajo, revisa tus competencias activas una o dos veces al año y las inactivas antes de ofrecerlas. No hay un plazo universal: depende de cuánto cambia la materia y de cuánto la usas.
 
-En todos esos ámbitos hay edición, corrección, diseño y derechos, con reglas propias. Si tienes formación previa en otra disciplina, es probable que allí pese a tu favor: quien sabe enfermería puede ser muy valioso editando material sanitario, siempre que además aprenda el oficio editorial.
+### Calibrar entre varias personas
 
-### De dónde sacar información fiable sobre un puesto
+Cuando un equipo usa la escala, aparece un problema nuevo: cada uno entiende los descriptores a su manera. Lo que para una coordinadora es L4, para otra es L3. La **calibración** consiste en ponerse de acuerdo sobre casos concretos antes de juzgar a nadie.
 
-Tu mapa será tan bueno como sus fuentes. Hay cuatro tipos, y cada una tiene un sesgo. Los **anuncios de empleo** muestran qué se pide hoy en un lugar concreto, pero suelen exagerar requisitos y mezclar tareas. Las **asociaciones profesionales** describen oficios y buenas prácticas, desde el punto de vista de su colectivo. Las **clasificaciones oficiales de ocupaciones** ofrecen definiciones comparables, aunque van por detrás de los cambios y usan categorías amplias. Las **conversaciones con quienes hacen el trabajo** dan el detalle que no está escrito, pero cada persona cuenta su caso.
+Se hace así. Tres personas reciben la misma pieza anónima, por ejemplo una corrección de ocho páginas, y asignan nivel por separado. Después comparan y discuten solo las diferencias: ¿qué viste tú que yo no?, ¿qué palabra del descriptor leímos distinto? El resultado no es una media de cifras, sino un descriptor reescrito y uno o dos ejemplos ancla, piezas que el grupo reconoce como representativas de un nivel.
 
-La regla es cruzar al menos dos tipos antes de dar por cierta una descripción. Y anota junto a cada dato de dónde salió y cuándo. Lo que no hayas podido comprobar, márcalo como supuesto. Un mapa con huecos señalados es mejor que uno completo e inventado.
+Fíjate en qué se gana y qué se pierde. Se gana que un encargo no dependa de quién hizo la tabla. Se pierde tiempo y algo de matiz, porque los ejemplos ancla pueden volverse moldes: una pieza distinta pero excelente puede parecer «fuera de nivel» solo porque no se parece. Revisa los ejemplos cuando cambien los tipos de libro que trabaja el equipo.
 
-No incluyas cifras de sueldo o tarifas que hayas oído de paso. Varían por país, experiencia, sector y momento, y una cifra sin fuente se convierte en expectativa. Si las investigas, registra la fuente, el ámbito y la fecha.
+### La escala en el trabajo de otros
 
-### Cómo se escribe una entrada del mapa
+Como **autor**, la escala te ayuda a saber qué pedir: si necesitas una edición de desarrollo, no contrates por «sabe corregir». Como **editor**, permite asignar encargos y decidir cuánta revisión poner detrás. Como **quien dirige un equipo**, sirve para planificar formación, siempre con cuidado: una tabla usada como arma de castigo genera informes maquillados. Como **docente**, te obliga a escribir qué conducta demuestra que alguien avanzó, en lugar de decir que «lo lleva bien».
 
-Una entrada útil cabe en pocas líneas y siempre contiene lo mismo: nombre de la función; tramo del recorrido; qué recibe y qué entrega; tres tareas con verbo; habilidades específicas y transferibles; entornos; formas habituales de contratación según lo que hayas podido comprobar; funciones vecinas; una evidencia tuya, si tienes; y tus dudas.
-
-Compara estas dos entradas. «Corrector: corrige libros. Hay que saber ortografía». Frente a: «Corrección de estilo. Recibe un original editado y el criterio de la casa; entrega el archivo con cambios marcados, lista de consultas y hoja de estilo. Revisa coherencia de nombres y fechas, puntuación y claridad. Pide norma, paciencia y registro. Editorial, estudio o encargo independiente. Vecina de pruebas y coordinación. Evidencia propia: el capítulo corregido del bloque de edición. Duda: cuántas consultas espera una editorial educativa». La segunda permite decidir, probar y preguntar. La primera solo confirma un prejuicio.
-
-### Límites del propio mapa
-
-El sector cambia: aparecen tareas ligadas a formatos nuevos, a la accesibilidad exigida por normas o a las herramientas de inteligencia artificial, y otras se automatizan en parte. Tu mapa es una fotografía con fecha. Además, los nombres y los repartos varían mucho entre países y lenguas. Escribe en la cabecera a qué contexto se refiere el tuyo y cuándo lo revisarás.
+En todos los papeles hay un riesgo de ética. Los niveles de otra persona son datos sobre ella. No los publiques sin permiso, no los uses para algo distinto de lo acordado y deja que la persona vea la evidencia y responda.
 
 ## Ejemplo guiado
 
-### Caso: Lucía dibuja su primer mapa
+Todo lo que sigue es ficticio.
 
-Todo lo que sigue es ficticio y sirve para mostrar el procedimiento.
+### Caso 1: la antología de Inés
 
-**Paso 1, lista de memoria.** Lucía escribe sin consultar: «autora, editora, correctora, diseñador, librero». Cinco casillas. La guarda tal cual, para comparar después.
+Inés rehace su afirmación «domino la corrección». **Paso 1, delimitar.** Escribe: «corregir ortotipografía de una antología de cuentos en español, con hoja de estilo dada por la editorial, en tres semanas, con una revisión externa posterior».
 
-**Paso 2, seguir un libro.** Toma un recetario imaginario de una pequeña editorial y narra su vida. La autora entrega el texto; alguien había decidido contratarlo; hubo que pedir permiso para dos fotografías antiguas; se corrigió; se maquetó; se pidió presupuesto a la imprenta; se cargaron los datos; un comercial lo presentó a librerías; una biblioteca lo catalogó. Al narrarlo aparecen, sin esfuerzo, adquisición, derechos, maquetación, producción, metadatos, ventas y catalogación. Ya son doce funciones.
+**Paso 2, reunir lo que hay.** Tiene tres piezas: (a) los ejercicios de la parte de corrección, sobre textos breves con errores señalados; (b) la corrección de un cuento propio de seis páginas, hace cinco meses, sin revisión ajena; (c) la corrección del texto de su amiga, doce páginas, con una devolución escrita: «me encontraste casi todo, se te pasó que mezclé dos tipos de comillas».
 
-**Paso 3, describir por entradas y salidas.** Para «metadatos» su primera versión dice: «poner las palabras clave». La reescribe así, antes y después:
+**Paso 3, contrastar con descriptores.** L1 y L2 están cubiertos: los ejercicios muestran que reconoce y explica. Para L3, «corrige con hoja de estilo y revisión posterior», la pieza (c) es pertinente pero no tenía hoja de estilo; la (b) no tenía revisión. Para L4, «distingue error, preferencia e inconsistencia», la devolución de la amiga indica que la inconsistencia de comillas, justo lo de L4, se le escapó.
 
-> Antes: «Metadatos: poner palabras clave para que se venda».
->
-> Después: «Metadatos. Recibe título definitivo, sumario, biografía, ficha técnica y precio. Entrega un registro completo y coherente por cada formato, con identificador, materias y descripción. Lo reciben distribuidores, tiendas y bibliotecas. Si sale mal, el libro aparece en la sección equivocada o no aparece».
+**Paso 4, mirar arriba.** Para sostener L4 haría falta una pieza donde clasifique sus marcas y resuelva inconsistencias globales.
 
-**Paso 4, comprobar.** Contrasta la entrada con dos anuncios y una conversación con una bibliotecaria inventada, que le señala algo que no había visto: en la biblioteca la descripción no se copia sin más de la editorial, se revisa según normas de catalogación. Lucía separa entonces dos funciones que tenía fundidas.
+**Paso 5, declarar.** Antes: «domino la corrección». Después: «corrección ortotipográfica de narrativa breve: L3, confianza media, evidencia del texto de doce páginas con devolución; sin experiencia con hoja de estilo de editorial ni con proyectos de más de treinta páginas; las inconsistencias globales son mi punto débil».
 
-**Paso 5, vecindades.** Une con una línea metadatos, catalogación y analítica, porque comparten cuidado por datos estructurados. Une corrección y coordinación. Observa que derechos queda cerca de ventas por el trato y cerca de corrección por la lectura minuciosa.
+La diferencia práctica es enorme. Con la segunda frase, la editorial puede decidir: aceptar a Inés con una pasada de control de consistencia detrás, asignarle un tramo, o buscar a otra persona. Con la primera no podía decidir nada, porque creía que no había nada que decidir.
 
-**Paso 6, marcar ignorancias.** Escribe: «No sé cómo se reparte la producción en una editorial educativa. Supongo que la agencia literaria es menos común en mi país; no lo he comprobado». Esas dos líneas son su próxima tarea.
+**Paso 6, plan.** Inés anota: preparar una hoja de estilo para un cuento, corregirlo en dos pasadas (una solo para consistencia de comillas, rayas y cursivas), pedir a una compañera que siembre diez errores en otro cuento y medir cuántos encuentra.
 
-El resultado no le dice qué elegir. Le muestra que su frase «quiero trabajar con libros» escondía al menos tres deseos distintos: tratar con textos, tratar con personas lectoras y poner orden en información. Cada uno apunta a un barrio diferente del mapa.
+### Caso 2: un nivel subestimado
+
+Ramón Ibáñez, también inventado, lleva tres años ayudando a su asociación de vecinos a publicar un boletín anual de cincuenta páginas. Declara «maquetación: L2, solo sé lo básico». Al reunir evidencia aparece otra cosa: tiene los tres boletines impresos, las plantillas que él diseñó, las notas de imprenta que resolvió y la explicación que escribió para quien lo sustituyó un año.
+
+Con los descriptores delante, Ramón sostiene L3 y L4 sin dificultad, L5 porque corrigió problemas de línea viuda y sangrías en la tercera edición, L6 porque diseñó la plantilla, L7 porque el boletín llegó a lectores y L9 en parte, porque su sustituto lo usó. No sostiene L8, porque nunca acordó alcance ni presupuesto con un cliente.
+
+Su declaración corregida: «maquetación de boletines interiores de hasta unas sesenta páginas: L7, confianza media, sin experiencia en encargos remunerados ni en novela larga». El límite de alcance importa tanto como la cifra: un L7 en boletines no es un L7 en libros de texto a dos columnas.
+
+Los dos casos muestran el mismo método operando en direcciones opuestas. En ambos, la corrección vino de delimitar la tarea y mirar artefactos.
 
 ## Práctica
 
-### Taller: tu mapa de funciones
+### Taller: tu tabla de competencias
 
-**Materiales.** Un archivo de texto u hoja de cálculo, tres anuncios de empleo o encargo del sector que encuentres en tu contexto, la web de al menos una asociación profesional y, si puedes, una persona que trabaje en el sector.
+**Materiales.** Todo el material producido en el programa que puedas reunir, con fechas. Un archivo de texto o una hoja de cálculo. La escala L0 a L10 de esta clase.
 
-**Tiempo.** Entre dos y tres horas, repartidas en dos sesiones.
+**Tiempo.** Unas dos horas, en dos sesiones separadas al menos por un día.
 
-1. **De memoria (10 min).** Lista las funciones que recuerdas sin mirar. Guarda la lista.
-2. **Biografía de un libro (20 min).** Elige un libro que tengas y narra en una página quién tuvo que actuar para que llegara a tu mano. Añade lo que pasará con él después.
-3. **Fichas (60 min).** Redacta al menos diez entradas con la plantilla de la clase. Incluye dos ajenas a la edición literaria.
-4. **Contraste (30 min).** Compara tres entradas con los anuncios y la asociación. Corrige lo que no coincida y anota la fuente y la fecha.
-5. **Vecindades (20 min).** Dibuja o describe en una tabla qué funciones comparten habilidades. Marca con una señal las que ya has ejercido en el programa.
-6. **Huecos (10 min).** Cierra con cinco preguntas que aún no sabes responder y a quién podrías hacérselas.
+1. **Inventario (20 min).** Lista tus artefactos con fecha, tema y una línea sobre quién los revisó.
+2. **Seis competencias (20 min).** Elige seis tareas que te importen para tu ruta. Escribe cada una con verbo, objeto, condiciones y criterio de calidad.
+3. **Descriptores (30 min).** Para dos de ellas, redacta los descriptores de tus propios niveles actual y siguiente. No hace falta redactar los once de cada una.
+4. **Asignación (20 min).** Para las seis, anota nivel, confianza y evidencia. Cita el nombre del archivo.
+5. **Evidencia en contra (10 min).** Una línea por competencia.
+6. **Pausa de un día.**
+7. **Segunda lectura (20 min).** Vuelve a la tabla. Cambia lo que ya no sostienes y deja constancia del cambio, sin borrar la cifra anterior.
 
-**Entregables.** `mapa-de-carreras.md` con las entradas y la tabla de vecindades, y `preguntas-abiertas.md` con los cinco huecos.
+**Entregables.** `competencias-nivel.md` con la tabla y los descriptores; `plan-siguiente-nivel.md` con tres acciones concretas, cada una con la evidencia que producirá.
 
-Si consigues la conversación, pide permiso para tomar notas, no publiques nombres sin consentimiento y agradece el tiempo. Pregunta por tareas concretas: «¿qué hiciste ayer?» informa más que «¿cómo es tu trabajo?».
+Si usas una herramienta de inteligencia artificial para proponer descriptores, trata su texto como borrador: a menudo suena preciso y es genérico. Comprueba cada descriptor preguntándote qué verías en un archivo que lo cumpliera. Declara el uso.
 
 ## Ejercicios
 
-### 1. Función, cargo o contratación
+### 1. Convierte temas en competencias
 
-Clasifica: (a) «asistente editorial»; (b) revisar pruebas; (c) trabajar por proyecto; (d) «director de colección»; (e) solicitar permisos de imágenes; (f) tener un contrato temporal.
+Transforma «derechos», «marketing», «poesía», «catalogación» y «audiolibro» en una competencia cada uno.
 
-**Criterio de aceptación:** cada respuesta incluye una razón. **Pista:** (a) y (d) son nombres que una organización da; (b) y (e) son trabajos con entrada y salida; (c) y (f) describen la relación.
+**Criterio de aceptación:** cada una tiene verbo, objeto, condiciones y criterio de calidad, y una persona ajena podría decir qué producto pediría para comprobarla. **Pista:** si el criterio dice «bien» o «correcto» sin más, todavía no es un criterio.
 
-### 2. Reconstruye el anuncio
+### 2. Descriptores sin adjetivos
 
-Toma un anuncio real de tu contexto y reescríbelo como tres funciones con entradas y salidas.
+Escribe descriptores L3, L4 y L5 para «escribir una sinopsis de contraportada». No uses «bueno», «adecuado», «claro» ni «profesional».
 
-**Criterio:** indicas qué proporción aproximada crees que ocupa cada una y qué preguntarías para confirmarlo. **Pista:** subraya los verbos; los adjetivos sobre pasión o proactividad no describen tareas.
+**Criterio:** cada descriptor nombra algo observable y los tres se distinguen por autonomía, complejidad o constancia. **Pista:** prueba con extensión pedida, información que no debe revelar y número de revisiones que necesita.
 
-### 3. Lo que no es
+### 3. Clasifica evidencias
 
-Para cinco funciones de tu mapa, escribe una idea equivocada frecuente y corrígela.
+Ordena de más fuerte a más débil, para la competencia «dictaminar un manuscrito»: un diploma de curso, un informe propio con devolución de un editor, un informe sin revisar, una conversación donde opinaste sobre un libro y un informe escrito a partir de un resumen que generó una herramienta.
 
-**Criterio:** la corrección nombra quién hace realmente lo atribuido. **Solución comentada:** por ejemplo, «el corrector decide si el libro se publica» se corrige diciendo que esa decisión corresponde a adquisiciones o dirección, aunque un informe de lectura pueda influir.
+**Criterio:** justifica cada posición con pertinencia, autoría, comprobación y dificultad. **Solución comentada:** el informe con devolución queda primero; el generado a partir de un resumen ajeno no demuestra lectura del manuscrito y puede ser peor que no tener nada si se presenta como propio.
 
-### 4. Tres casas
+### 4. Resuelve una contradicción de la escala
 
-Elige una función y describe cómo la harías en una editorial grande, una pequeña y una autoedición.
+Alguien autopublicó una novela sin corrección y vendió ejemplares. Pide L7 en escritura. Decide qué le asignarías y qué nota añadirías.
 
-**Criterio:** en las tres aparece quién decide, quién ejecuta y quién revisa. **Pista:** en la autoedición, si las tres respuestas son «yo», escribe cómo conseguirás una revisión externa.
+**Criterio:** la decisión aplica las dos reglas de la clase y la nota separa el hito de la calidad. **Pista:** publicar es un hecho documentado; la competencia sobre el texto requiere otra evidencia.
 
-### 5. Camino entre vecinas
+### 5. Aplica un contrapeso
 
-Traza un recorrido plausible desde una función en la que ya tienes evidencia hasta otra distante, con dos pasos intermedios.
+Elige una competencia en la que te sientas muy seguro y diseña una prueba a ciegas de no más de treinta minutos.
 
-**Criterio:** cada paso añade una habilidad nombrada y una forma de demostrarla. **Pista:** no saltes de la corrección a la dirección; busca qué función intermedia te enseñaría a manejar presupuesto y personas.
+**Criterio:** la prueba la prepara otra persona o una fuente que no controlas, hay un resultado contable y escribes qué cambia en tu nivel según el resultado, antes de hacerla. **Pista:** decidir las consecuencias antes evita ajustar la interpretación después.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El mapa tiene solo oficios del texto | Se identifica libro con escritura | Sigue un libro físico y digital hasta la tienda y la biblioteca |
-| Entradas de una línea con el nombre del cargo | No se preguntó por entradas y salidas | Añade qué recibe, qué entrega y a quién |
-| Todas las funciones parecen de novela | El relato dominante es literario | Incluye educativa, técnica, académica o institucional |
-| Se da por cierto lo oído a una sola persona | Falta de contraste | Cruza dos tipos de fuente y fecha cada dato |
-| Se anotan sueldos sin origen | Deseo de concretar | Omítelos o registra fuente, ámbito y fecha |
-| El mapa no distingue empleo de encargo | Se confunde función con contrato | Añade un campo de formas de contratación |
+| Nivel alto sin ningún archivo que mostrar | Se confunde haber estudiado con poder hacer | Vincula cada cifra a un artefacto fechado |
+| Una sola cifra para «edición» | No se delimitó la competencia | Divide en tareas y presenta un perfil |
+| Descriptores que dicen «maneja bien» | Adjetivos en lugar de conductas | Escribe qué se vería en el producto |
+| Todo en el mismo nivel | Se asigna por sensación general | Evalúa cada tarea con su evidencia por separado |
+| Declarar L7 por haber publicado algo defectuoso | Se lee la escala como colección de hitos | Exige también lo esencial de los niveles previos |
+| Rebajar siempre | Se compara con personas de larga trayectoria | Usa conductas y no posiciones relativas |
+| Tabla de hace dos años presentada como actual | Falta de fecha y revisión | Fecha evidencias y programa revisiones |
 
-El error con más consecuencias es el primero. Un mapa recortado no parece recortado: parece completo. Por eso conviene la prueba de la biografía del libro, que obliga a nombrar a quienes no salen en las solapas.
+El error más dañino es el primero, porque contamina lo que viene después: un portafolio armado sobre cifras sin apoyo muestra piezas que no corresponden y un cliente que detecta la diferencia deja de creer también lo que sí era cierto.
 
-El segundo es más sutil: tomar una experiencia ajena como descripción general. Alguien te cuenta que en su editorial la corrección se hace en dos días; quizá sea así en ese lugar, para ese tipo de libro, en ese mes. Anótalo como caso, no como norma.
+El segundo más frecuente es promediar. Un perfil con extremos es información útil; una media es un número que nadie puede usar para decidir un encargo.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre función y cargo?**
+**1. ¿Por qué «sé de metadatos» no permite asignar un nivel?**
 
 <details><summary>Respuesta</summary>
 
-La función es un trabajo con algo que entra y algo que sale. El cargo es el nombre que una organización da a un conjunto de funciones. Un mismo cargo puede reunir funciones distintas en casas distintas, por lo que hay que leer las tareas.
+Porque nombra un tema y no una tarea. Sin verbo, objeto, condiciones ni criterio de calidad no hay conducta que observar ni evidencia que buscar.
 
 </details>
 
-**2. Nombra tres funciones que intervienen antes de que se corrija una línea.**
+**2. ¿Qué diferencia hay entre nivel y confianza?**
 
 <details><summary>Respuesta</summary>
 
-Entre otras, la autoría, la agencia o la adquisición que decide publicarlo, la lectura editorial que informa sobre el original y la gestión de derechos que acuerda las condiciones.
+El nivel describe cómo ejerces la competencia según conductas; la confianza describe cuán sólida es la prueba con que lo afirmas. Puede haber un nivel medio con confianza alta o un nivel alto con confianza baja.
 
 </details>
 
-**3. ¿Por qué una persona ordenada, a la que no le atrae escribir, puede tener sitio en el sector?**
+**3. Una persona enseña con éxito a corregir pero nunca ha publicado. ¿Qué harías con su nivel?**
 
 <details><summary>Respuesta</summary>
 
-Porque hay funciones basadas en datos estructurados, procesos y seguimiento, como metadatos, producción, coordinación, catalogación o analítica, donde esas habilidades son centrales.
+Asignar el nivel que sostienen sus evidencias de corrección y anotar aparte la experiencia de enseñanza. La escala mezcla operaciones con hitos, y una cifra única no debe esconder ni la capacidad de enseñar ni la ausencia de publicación.
 
 </details>
 
-**4. ¿Qué cambia y qué no cambia al pasar de una editorial grande a una autoedición?**
+**4. ¿Por qué el número de horas estudiadas no justifica un nivel?**
 
 <details><summary>Respuesta</summary>
 
-El trabajo sigue existiendo: hay que editar, diseñar, describir y distribuir. Cambia quién lo hace, cuánto apoyo y procesos hay y quién asume la coordinación y el riesgo.
+Porque el nivel describe desempeño. Las horas pueden ayudar a mejorar, pero no muestran qué puedes hacer ni con qué calidad.
 
 </details>
 
-**5. ¿Qué harías antes de afirmar en tu mapa que una función exige cierta titulación?**
+**5. ¿Qué harías en el cuadrante «insegura y con evidencia»?**
 
 <details><summary>Respuesta</summary>
 
-Comprobarlo en una fuente oficial o profesional del país concreto y fechar la consulta, porque los requisitos dependen de la normativa y del tipo de institución. Si no lo compruebas, márcalo como supuesto.
+Pedir una segunda lectura con los descriptores a la vista. Si la otra persona confirma la evidencia, el problema es la estimación propia; si no, se descubre qué falta en la prueba.
 
 </details>
 
-**6. Da un ejemplo de vecindad entre funciones y di qué habilidad la sostiene.**
+**6. ¿Qué aporta la referencia al Marco Europeo de Cualificaciones y qué no?**
 
 <details><summary>Respuesta</summary>
 
-Metadatos y catalogación comparten la descripción normalizada de recursos; corrección y coordinación comparten el control de versiones y el registro de cambios.
+Aporta la idea de describir niveles con conocimientos, destrezas y responsabilidad y autonomía. No ofrece equivalencia con los niveles L del programa ni convierte la autoevaluación en una cualificación reconocida.
 
 </details>
 
-**7. ¿Por qué la prueba «¿qué hiciste ayer?» informa más que «¿cómo es tu trabajo?»**
+**7. ¿Por qué pedir un descriptor del nivel siguiente, y no solo del actual?**
 
 <details><summary>Respuesta</summary>
 
-Porque pide hechos concretos. La pregunta general invita a repetir el relato ideal del oficio; la concreta revela tareas reales, interrupciones y proporciones, aunque sea un solo día.
+Porque convierte la evaluación en plan: señala qué conducta y qué evidencia faltan, y permite elegir práctica en lugar de repasar lo que ya sale.
 
 </details>
 
-**8. ¿Qué sesgo tiene un anuncio de empleo como fuente?**
+**8. ¿Cuándo dejarías de declarar un nivel que antes tenías?**
 
 <details><summary>Respuesta</summary>
 
-Refleja lo que una organización pide en un momento, puede inflar requisitos y mezclar tareas. Es útil como indicio y debe cruzarse con otras fuentes.
+Cuando la evidencia se vuelve antigua y la materia cambió, cuando hace mucho que no practicas o cuando una prueba nueva no lo sostiene. Se anota el cambio con su fecha y su razón.
 
 </details>
 
@@ -338,72 +351,77 @@ Refleja lo que una organización pide en un momento, puede inflar requisitos y m
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Función | function | Trabajo definido por lo que recibe, transforma y entrega. |
-| Cargo | job title | Nombre que una organización da a un conjunto de funciones. |
-| Adquisiciones | acquisitions | Función que decide qué obras se contratan para publicar. |
-| Lectura editorial | manuscript assessment | Informe valorativo sobre un original. |
-| Metadatos | metadata | Información estructurada que describe un producto editorial. |
-| Producción | production | Función que convierte archivos en ejemplares y ficheros distribuibles. |
-| Derechos | rights | Gestión de permisos de uso de obras y materiales. |
-| Habilidad transferible | transferable skill | Capacidad útil en varias funciones. |
-| Vecindad | adjacency | Cercanía entre funciones por habilidades compartidas. |
+| Competencia | competency | Capacidad demostrable de realizar una tarea en unas condiciones y con cierta calidad. |
+| Nivel | level | Posición en una escala ordenada según autonomía, complejidad, constancia y alcance. |
+| Descriptor | descriptor | Frase que dice qué conducta observable corresponde a un nivel. |
+| Evidencia | evidence | Artefacto o registro que otra persona puede revisar para juzgar una afirmación. |
+| Confianza de la estimación | confidence | Solidez de la prueba que sostiene el nivel declarado. |
+| Autonomía | autonomy | Grado en que se actúa y responde sin instrucciones ni revisión cercana. |
+| Perfil de competencias | competency profile | Conjunto de tareas con sus niveles, sin promediarlos. |
+| Marco de cualificaciones | qualifications framework | Sistema que describe niveles de aprendizaje para comparar cualificaciones. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `mapa-de-carreras.md`, acompañado de tus preguntas abiertas.
+El artefacto es `competencias-nivel.md`: una tabla de tus competencias con nivel estimado y la evidencia que lo respalda, acompañada de confianza, límite de alcance y siguiente paso.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Hay al menos diez funciones, cada una con tareas, habilidades y entornos.
-- Cada entrada dice qué recibe y qué entrega.
-- Al menos dos funciones quedan fuera de la edición literaria.
-- Existe una tabla o dibujo de vecindades.
-- Tres entradas como mínimo están contrastadas, con fuente y fecha.
-- Lo no comprobado está marcado como supuesto.
-- No hay cifras de ingresos sin fuente ni datos personales de terceros sin permiso.
+- Al menos seis competencias redactadas con verbo, objeto, condiciones y criterio.
+- Cada nivel enlaza un artefacto con nombre y fecha.
+- Cada fila tiene confianza y una línea de lo que no cubre.
+- Dos competencias tienen descriptores propios para el nivel actual y el siguiente.
+- Hay evidencia en contra anotada o una explicación de por qué no se halló.
+- Los cambios entre la primera y la segunda lectura quedan visibles.
+- No hay datos personales ni trabajos confidenciales de terceros sin permiso.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de nombres de cargos, sin tareas, o menos de diez funciones |
-| Suficiente | Diez funciones con tareas, habilidades y entornos, y algún contraste |
-| Sólido | Además, vecindades razonadas, fuentes fechadas, huecos explícitos y una persona ajena entiende qué hace cada función |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Delimitación | Temas en lugar de tareas | Tareas con verbo y objeto | Incluye condiciones y criterio comprobable |
+| Evidencia | Cifras sin archivos | Cada cifra cita un artefacto | Hay variedad y alguna revisión ajena |
+| Honestidad | Sin límites ni dudas | Confianza y límites anotados | Además muestra un cambio de nivel razonado |
+| Utilidad | La tabla no orienta nada | Indica el siguiente paso | El plan produce evidencia concreta |
 
 ## Límites
 
-Esta clase describe funciones de forma general. No sustituye la investigación de tu mercado: la organización del sector, los nombres de los puestos, los requisitos y las condiciones de contratación varían entre países, lenguas y tipos de institución. Tampoco cubre todos los oficios vecinos, como la impresión industrial, la encuadernación artesanal o la conservación y restauración, que tienen formación propia.
+La escala L0 a L10 es una convención de este programa. No es una norma del sector, no equivale a un título, no la reconocen por sí mismos empleadores ni instituciones y no se corresponde con los niveles de marcos oficiales de cualificaciones. Sirve para orientar tu aprendizaje y ordenar tu evidencia.
 
-El mapa no promete empleo ni ingresos. Conocer una función no significa que haya vacantes.
+Tampoco mide todo lo que importa. El juicio estético, la sensibilidad para un autor o la capacidad de sostener una conversación difícil se ven en situaciones y se describen mal en una sola frase. Ninguna tabla reemplaza el juicio de quien trabaja contigo.
 
-Si usas una herramienta de inteligencia artificial para generar descripciones de puestos, trátalas como borradores sin autoridad: pueden mezclar países, inventar requisitos o sonar más seguras de lo que deberían. Contrasta y declara el uso.
+Las convenciones varían: lo que un sello espera de un corrector puede no coincidir con lo que espera otro, y el mismo nombre de cargo cubre tareas distintas según el país y la empresa. Antes de ofrecer un nivel a alguien, pregunta qué entiende por la tarea.
 
-En accesibilidad, piensa también en tu propio camino: hay tareas con exigencias visuales, auditivas o de movilidad muy distintas, y adaptaciones que dependen del puesto y de la normativa aplicable. Y en ética, respeta la confidencialidad de quien te cuenta su trabajo, sobre todo si menciona condiciones o conflictos de su empresa.
+Sobre la inteligencia artificial: puede ayudarte a redactar descriptores o a ordenar tu inventario, pero no conoce tu desempeño. Un texto generado que afirme tu nivel no es evidencia. Si usaste una herramienta en el artefacto que presentas como prueba, dilo: la competencia demostrada es la tuya, con la asistencia declarada.
 
-### Preguntas frecuentes
+Sobre derechos y privacidad: la evidencia suele contener textos de otras personas. Anonimiza, pide permiso o usa material propio o ficticio. El tratamiento de datos personales depende de la ley aplicable; esto no es asesoría legal. Sobre accesibilidad: si haces la tabla en hoja de cálculo, usa encabezados claros y no transmitas el nivel solo con colores.
 
-**¿Tengo que conocer todas las funciones para elegir una?** No en detalle. Basta con saber que existen y qué entregan, y profundizar en las tres que más te llamen.
+### ¿Puedo saltarme niveles?
 
-**¿Y si mi función favorita casi no existe en mi ciudad?** Anótalo como restricción. Algunas tareas se hacen a distancia y otras exigen presencia; compruébalo antes de suponerlo.
+Puedes declarar un nivel sin haber producido una pieza rotulada para cada escalón: una buena evidencia de nivel alto suele incluir las conductas inferiores. Lo que no puedes es declarar un nivel alto cuyos fundamentos la propia evidencia contradice.
+
+### ¿Y si nadie puede revisar mi trabajo?
+
+Usa pruebas con resultado externo (textos con errores sembrados, comparación con un original corregido, una guía oficial para contrastar) y anota la confianza como media o baja. La clase Autoevaluación y coevaluación propone cómo conseguir esa segunda mirada.
 
 ## Fuentes
 
-- Organización Internacional del Trabajo, Clasificación Internacional Uniforme de Ocupaciones (CIUO). Qué respalda: la idea de definir ocupaciones por tareas y agruparlas de forma comparable. (sugerida, no consultada en esta versión)
-- Unión Internacional de Editores (IPA), publicaciones sobre el sector editorial. Qué respalda: la existencia de ramas distintas de edición, como la educativa, la académica y la de interés general. (sugerida, no consultada en esta versión)
-- Gill Davies y Richard Balkwill, The Professionals' Guide to Publishing. Qué respalda: la descripción de departamentos y funciones de una editorial. (sugerida, no consultada en esta versión)
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre el sector del libro. Qué respalda: contexto regional sobre agentes de la cadena del libro. (sugerida, no consultada en esta versión)
+- Comisión Europea, Europass, *Description of the eight EQF levels*. Qué respalda: que el Marco Europeo de Cualificaciones tiene ocho niveles descritos por conocimientos, destrezas y responsabilidad y autonomía (oficial, consultada el 2026-12-27). https://europass.europa.eu/en/description-eight-eqf-levels
+- Lorin W. Anderson y David R. Krathwohl (eds.), *A Taxonomy for Learning, Teaching, and Assessing*, 2001. Qué respalda: la idea de ordenar operaciones como recordar, comprender, aplicar y analizar (sugerida, no consultada en esta versión).
+- George E. Miller, «The assessment of clinical skills/competence/performance», *Academic Medicine*, 1990. Qué respalda: la distinción entre saber, saber cómo, mostrar cómo y hacer (sugerida, no consultada en esta versión).
+- Justin Kruger y David Dunning, «Unskilled and unaware of it», *Journal of Personality and Social Psychology*, 1999. Qué respalda: las dificultades de autoestimar el desempeño, con debate posterior sobre su interpretación (sugerida, no consultada en esta versión).
+- D. Royce Sadler, «Formative assessment and the design of instructional systems», *Instructional Science*, 1989. Qué respalda: la necesidad de conocer el criterio, compararse con él y actuar (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en los bloques sobre editorial tradicional y cargos, autor profesional y negocio, dirección y gerencia editorial y portafolio. Dentro de este bloque, lo que escribas sobre entornos reaparecerá en Búsqueda de trabajo y freelance en edición y en Emprendimiento editorial.
+Esta clase da la escala del bloque. La usarás en Portafolio profesional del editor y Portafolio profesional del escritor para decidir qué piezas mostrar, en Autoevaluación y coevaluación para contrastar tu juicio con otro, y en Certificación interna de competencias para reunirlo todo. Los simuladores de dirección, crisis, manuscrito y lanzamiento producirán evidencia nueva para subir o bajar niveles.
 
-La siguiente clase, Elegir una ruta de especialización, toma tu mapa y le añade una decisión: comparar tres rutas con evidencia propia y probarlas en pequeño antes de apostar por una.
+El siguiente paso es Rúbricas de evidencia. Aquí has escrito descriptores uno por uno; allí aprenderás a organizarlos en una tabla que otra persona pueda aplicar y llegar a un resultado parecido al tuyo. Guarda `competencias-nivel.md`: será la materia prima.
 
 ---
 
 <div align="center">
 
-**[← Clase 49.12 (otro bloque)](../../49/12/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.02 →](../../50/02/README.md)**
+**[← Clase 49.14 (otro bloque)](../../49/14/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.02 →](../../50/02/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

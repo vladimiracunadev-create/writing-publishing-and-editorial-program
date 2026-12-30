@@ -52,7 +52,7 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 - Textos de poética: ensayo breve sobre sus decisiones formales.
 - Materiales de lectura pública: programa, selección, grabaciones.
 - Cartas de presentación a editoriales y concursos.
-- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
+- Portafolio profesional del escritor (clase [50.04](../classes/50/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -131,8 +131,8 @@ Variantes: poeta de página (libro y revista), poeta oral o de performance (slam
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Confundir autenticidad con ausencia de oficio; no revisar ni cortar.
-- Imitar a un autor sin trabajo propio ([13.01](../classes/13/01/README.md)); apropiación de versos ajenos sin cita ni permiso ([17.11](../classes/17/11/README.md) y [36.14](../classes/36/14/README.md)).
-- Usar fragmentos de canciones o poemas de otros sin licencia ([36.13](../classes/36/13/README.md)).
+- Imitar a un autor sin trabajo propio ([13.01](../classes/13/01/README.md)); apropiación de versos ajenos sin cita ni permiso ([17.11](../classes/17/11/README.md) y [37.14](../classes/37/14/README.md)).
+- Usar fragmentos de canciones o poemas de otros sin licencia ([37.13](../classes/37/13/README.md)).
 - Pagar ediciones que prometen distribución sin evaluar condiciones reales.
 - Enviar a premios sin leer las bases, o con manuscritos que ya no son inéditos cuando se exige.
 - Exposición de terceros en poemas confesionales (privacidad y difamación).

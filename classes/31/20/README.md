@@ -1,358 +1,368 @@
 <div align="center">
 
-# 📗 Clase 31.20 — Simulador: lanzar un título en tres idiomas
+# 📗 Clase 31.20 — Bibliotecas escolares y fomento lector
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 20 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 20 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.19](../../31/19/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.01 (otro bloque) →](../../32/01/README.md)**
+**[← Clase 31.19](../../31/19/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.21 →](../../31/21/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-Este simulador es la última clase del bloque. Traes de Proyecto: dossier de localización la estructura de un plan con fuentes, dependencias y riesgos, y de las clases anteriores cada pieza: Revisión de traducción y cotejo, Metadatos y precios internacionales, Tipografía multilingüe y codificación Unicode, las escrituras, los derechos, las herramientas y la ética. La diferencia con el dossier es que ahora los proyectos compiten entre sí por las mismas personas, el mismo dinero y el mismo calendario.
+Has conocido los tipos de bibliotecas y sus reglas en Tipos de bibliotecas y repositorios. Ahora miras una de cerca: la que vive dentro de una escuela. Es la primera biblioteca que muchas personas conocen y, para algunas, la única. Lo que ocurre en ella depende del currículo, del profesorado, del horario y del presupuesto, y por eso no se entiende como una biblioteca pública en miniatura.
 
-El caso es el de Bruno Arce, personaje inventado, director de una editorial pequeña. Tiene un libro, *Cartas desde el faro*, narrativa juvenil ilustrada de unas cuarenta mil palabras. Quiere lanzarlo a la vez en portugués de Brasil, en francés y en japonés dentro de catorce meses, con un presupuesto limitado. La autora, Rocío Pinto, está viva y entusiasta. Las ilustraciones son de un ilustrador, Darío Salas, que las licenció para la edición original. Y en una de las cartas hay una broma sobre una comida local que ninguno de los tres mercados conoce.
+Traes de Colecciones: selección, desarrollo y expurgo los criterios para elegir y retirar libros, y de Préstamo, circulación y derechos de acceso las reglas del préstamo. Si has estudiado Psicología del lector, reconocerás que la motivación para leer tiene mucho de autonomía, competencia y vínculo, pero aquí no hace falta teoría para empezar.
 
-Vas a producir `plan-lanzamiento-3idiomas.md`, con calendario, presupuesto, derechos, metadatos y riesgos. El criterio de aceptación es estricto: no hay conflictos de fechas, derechos ni costos, y cada decisión está justificada. Todas las cifras del caso son ficticias y sirven para practicar el razonamiento.
+El caso es ficticio. La escuela Río Claro tiene unos trescientos cincuenta estudiantes de entre seis y doce años. La biblioteca es un aula con estanterías, abierta dos recreos por semana. Jimena Ortiz, maestra de cuarto, asume la coordinación con tres horas semanales. La dirección pide «algo para fomentar la lectura» y ofrece un presupuesto modesto.
+
+Tu producto es `plan-biblioteca-escolar.md`: un plan anual con colección, actividades y medición de uso.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Planificar tres ediciones en paralelo con dependencias y recursos compartidos.
-2. Detectar conflictos de fechas, derechos y costos antes de que ocurran.
-3. Decidir quién traduce y revisa cada idioma, incluida una escritura que el equipo no lee.
-4. Justificar recortes cuando el presupuesto no alcanza, sin sacrificar lo esencial.
-5. Responder a un imprevisto actualizando el plan completo.
-6. Entregar un plan que otra persona pueda ejecutar y auditar.
+1. Explicar la función de la biblioteca escolar dentro del proyecto educativo.
+2. Diagnosticar una comunidad escolar con datos sencillos y respetuosos.
+3. Diseñar una colección equilibrada según edades, lenguas y necesidades.
+4. Proponer actividades de fomento que no conviertan la lectura en un castigo ni en una competición excluyente.
+5. Integrar la formación en búsqueda y evaluación de información con las materias.
+6. Medir el uso con indicadores que no reduzcan la lectura a un número y proteger la privacidad.
 
 ## Por qué importa
 
-Un proyecto en tres idiomas no es un proyecto multiplicado por tres. Las tres ediciones comparten la autora, el ilustrador, el presupuesto, a veces la diseñadora y la atención de la editora. Un retraso en una puede arrastrar a otra, y una decisión sobre una ilustración afecta a las tres. La dificultad está en los cruces.
+Leer bien no es un gusto que aparece solo. Se construye con libros al alcance, tiempo, adultos que acompañan y la experiencia de encontrar algo que interese. Muchas familias pueden ofrecer esto en casa; otras no. La biblioteca escolar puede compensar parte de esa diferencia, siempre que esté abierta, tenga libros que interesen y alguien que ayude.
+
+También es el lugar donde se aprende a buscar y a dudar de una fuente, habilidades que la escuela necesita en todas las materias. Para una editorial, especialmente si publica literatura infantil o materiales educativos, entender cómo compra y usa una escuela es condición para ofrecer algo útil.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Recursos compartidos | Las mismas personas sirven a tres ediciones | Los plazos chocan |
-| Derechos | Cada idioma y territorio se licencia | Lo que falta bloquea |
-| Escritura distinta | Japonés pide fuentes, corte y lector propio | No se puede revisar a ojo |
-| Presupuesto | El total no siempre alcanza | Hay que priorizar con razones |
-| Calendario | Simultaneidad frente a realidad | Puede convenir escalonar |
+| Currículo | La colección y la formación apoyan las materias | La biblioteca deja de ser un extra |
+| Acceso | Horario, préstamo, colocación | Si no se puede usar, no existe |
+| Elección | El niño elige entre variedad | La autonomía sostiene el interés |
+| Mediación | Adultos que recomiendan y escuchan | Un libro sin puente puede no abrirse |
+| Participación | El alumnado opina y colabora | Aumenta la pertenencia |
+| Evaluación | Se observa uso y experiencia | Permite corregir sin maquillar |
 
 ## La idea, paso a paso
 
-### Cómo funciona el simulador
+### Qué es y qué no es
 
-No hay un programa que ejecutar: el simulador es un conjunto de condiciones y decisiones. Lees la ficha, tomas decisiones en orden, registras cada una con su razón y, cuando llegue un imprevisto, actualizas lo que corresponda. Juegas contra la coherencia, no contra un puntaje oculto. Puedes hacerlo solo, con papel y una hoja de cálculo, o en grupo, donde cada persona toma el papel de editora, derechos, producción o traducción.
+Una **biblioteca escolar** es un servicio de la escuela que reúne recursos, los organiza, ayuda a usarlos y promueve la lectura y la investigación, en relación con lo que se enseña. El manifiesto de la IFLA sobre la biblioteca escolar la presenta como parte del proceso educativo, no como un depósito de libros ni como un aula de castigo.
 
-![Secuencia de seis pasos del simulador: entender la ficha, comprobar derechos, asignar equipos, planificar dependencias, calcular y resolver conflictos, y probar con un imprevisto](../../../assets/diagramas/clases/31-20-1.svg)
+No es un espacio donde se envía a quien se porta mal, ni un sitio donde solo se guardan los libros de texto, ni un premio para quienes ya leen. Si alguna de esas cosas sucede, la biblioteca pierde a quienes más la necesitan.
 
-El flujo marca el orden y también su límite: en la práctica vuelves atrás cuando algo no encaja. Si al calcular descubres que el presupuesto no alcanza, regresas a la planificación. La última flecha es la que distingue un simulador de un formulario: el plan debe resistir un cambio.
+**Contraejemplo.** En una escuela, la biblioteca se abre una vez al mes para que cada clase saque un libro obligatorio que luego se examina. Hay movimiento y préstamos, y los niños aprenden que la biblioteca sirve para pasar exámenes. Las cifras suben y el gusto por leer no.
 
-### Las reglas del juego
+### Tres funciones que se sostienen entre sí
 
-Para que el simulador enseñe algo, respeta cuatro reglas. Primera: ninguna decisión sin razón escrita; si no puedes explicar por qué, todavía no has decidido. Segunda: toda cifra lleva su origen, aunque el origen sea «supuesto del ejercicio». Tercera: un bloqueo no se salta; se resuelve, se rodea con una alternativa o se declara y se pospone lo que depende de él. Cuarta: cuando cambie una condición, revisa todo lo que dependa de ella, no solo el dato que cambió.
+Conviene separar tres funciones para que ninguna se coma a las otras. La primera es de **apoyo al currículo**: facilitar materiales y ayuda para los proyectos de las materias. La segunda es de **formación en información**: enseñar a buscar, evaluar, citar y usar lo encontrado. La tercera es de **promoción de la lectura**: crear ocasiones para leer por gusto. Cuando una biblioteca solo hace la primera, se vuelve un almacén de fotocopias; si solo hace la tercera, puede parecer un espacio de ocio desconectado del aprendizaje; la segunda, sola, se convierte en otra asignatura.
 
-Define también los criterios de éxito antes de empezar, porque condicionan las decisiones. Puede ser que las tres ediciones salgan en la fecha, que ninguna salga sin revisión completa o que el gasto no supere el presupuesto. No siempre se pueden cumplir los tres. Escribe cuál manda si chocan. En el caso de Bruno: primero derechos, segundo calidad revisada, tercero presupuesto, cuarto simultaneidad. Con ese orden, muchas discusiones posteriores se resuelven solas, y si otra persona elige un orden distinto, su plan será legítimo mientras lo declare.
+Las tres se apoyan. Un niño que busca datos sobre volcanes para ciencias puede descubrir una novela ambientada en una isla volcánica. Un club de lectura sobre un libro de aventuras puede terminar en un mapa y una comparación con un atlas. Planificar consiste en encontrar esos puentes en lugar de repartir horas en casillas separadas.
 
-Juega por turnos. En cada turno, una fase: derechos, equipo, calendario, dinero, imprevisto. Al final de cada turno anota qué quedó abierto. Si juegan en grupo, quien haga de autora puede negarse a una adaptación, quien haga de editorial licenciataria puede pedir otra fecha y quien haga de tesorería puede recortar el presupuesto. Las objeciones deben ser verosímiles, no trampas.
+El equilibrio depende de la escuela. Donde el profesorado trabaja por proyectos, la primera y la segunda pesan más. Donde muchos estudiantes llegan sin hábito de lectura, la tercera es la puerta de entrada. No hay una proporción correcta; hay una decisión que conviene escribir y revisar.
 
-### La ficha del título
+### Diagnosticar la comunidad
 
-Datos ficticios del encargo. Extensión: 40.000 palabras. Treinta ilustraciones. Público: de diez a catorce años. Presupuesto disponible: 24.000 unidades monetarias. Fecha deseada: lanzamiento simultáneo en catorce meses. Derechos en poder de la editorial: el texto original para publicación en español; la autora ha declarado por escrito que autoriza a la editorial a negociar traducciones, pero el contrato debe formalizarlo. Ilustraciones: licencia solo para la edición en español.
+Antes de comprar, observa. ¿Qué edades hay? ¿Qué lenguas se hablan en casa? ¿Cuántos tienen libros en casa o acceso a una biblioteca pública cercana? ¿Qué estudiantes tienen dificultades de lectura o discapacidad visual? ¿Qué temas les interesan? ¿Qué pide el profesorado para sus proyectos? ¿Cuándo está libre el espacio?
 
-Ya hay dos hechos que definen el proyecto: ninguna traducción puede publicarse sin formalizar el permiso de la autora y sin ampliar la licencia de las ilustraciones. Lo primero es bloqueante para todo; lo segundo, para cualquier edición ilustrada.
+Recoge estos datos con respeto. No necesitas saber la situación económica de cada familia ni etiquetar niños. Una encuesta corta y anónima, conversaciones en clase y la observación de qué libros se miran dan mucho sin exponer a nadie.
 
-### Cómo conseguir las licenciatarias
+**Ejemplo.** Jimena pregunta en tres cursos qué les gustaría encontrar. Aparecen dinosaurios, cómics, historias de miedo, fútbol y libros en una lengua que hablan varias familias y que la biblioteca no tiene. Descubre además que un grupo de niños nunca se acerca porque cree que allí solo van «los que sacan buenas notas».
 
-Las editoriales interesadas no aparecen solas. Antes del mes tres, el plan necesita un dossier de venta de derechos para francés y japonés, con sinopsis, muestra traducida, ficha de derechos disponibles e ilustraciones autorizadas para mostrarse, como aprendiste en la clase de venta de derechos. Incluye a quién se envía y por qué esa editorial: catálogo afín, público y experiencia con ilustrado juvenil. Si hay una feria en el calendario, decide si asistir y con qué fichas, verificando fechas y condiciones vigentes.
+### El acuerdo con el profesorado
 
-Define además un punto de salida. Si en el mes cuatro no hay propuesta por uno de los idiomas, no sigas esperando en silencio: decide entre buscar otra editorial, posponer esa edición o abandonarla por ahora. Una fecha de corte protege el calendario de las otras dos y evita gastos que dependen de una firma que no llega. Escríbela junto a la condición, no solo en la cabeza de quien dirige.
+Una biblioteca escolar funciona si el claustro la siente propia. Preguntar al comienzo del curso qué proyectos hay, qué temas se tocarán y en qué fechas permite preparar lotes, reservar mesas y ajustar compras. Un formulario breve y una conversación en la sala de profesores suelen bastar.
 
-### Decidir la vía: licenciar o publicar
+A cambio, ofrece cosas concretas que ahorren tiempo: una selección de diez libros para un tema, una guía de búsqueda de una página, una sesión de veinte minutos para enseñar a comparar dos fuentes. Lo que el profesorado no usa es una propuesta genérica que obliga a preparar todo desde cero.
 
-Antes del calendario hay que decidir quién publica. En una **licencia**, una editorial local asume traducción y producción y paga según lo pactado; tu inversión baja y tu control también, y la fecha depende de su catálogo. En una **publicación propia**, pagas todo, controlas el calendario y asumes la distribución en tres países donde quizá no tienes estructura.
+Define también las reglas de convivencia y de préstamo del aula: quién puede pedir un lote, cuánto tiempo se queda y cómo se devuelve. Sin reglas, los libros migran a armarios de aula y desaparecen del catálogo.
 
-Con el presupuesto ficticio, publicar tres ediciones con distribución propia difícilmente cabe. Una estrategia razonable es mezclar: licenciar allí donde haya editorial afín e interesada y publicar directamente solo donde tengas canal. No es una regla; es una decisión que se justifica con lo que sabes. Para el ejercicio supondremos: francés y japonés mediante licencia a editoriales interesadas, todavía no firmadas; portugués de Brasil con publicación en colaboración, donde la editorial aporta la muestra y la traducción, y el socio local distribuye. Cada supuesto es un riesgo que habrá que confirmar.
+### La colección
 
-### Derechos y materiales
+Una colección escolar equilibra literatura de ficción y no ficción, libros para distintos niveles de lectura, cómic y álbum ilustrado, poesía, teatro, obras de consulta, materiales en lectura fácil, letra grande, audiolibros y, cuando los derechos lo permiten, recursos digitales. Representa realidades diversas sin convertir cada libro en una lección.
 
-Haz una tabla de derechos por cada edición: texto, ilustraciones, cubierta, citas, audio si se contempla. Para cada fila: titular, alcance actual, ampliación necesaria, responsable, fecha límite y costo estimado. La del ilustrador es crítica: una licencia para español no cubre Brasil, Francia ni Japón. Las condiciones que negocies, como su participación o la posibilidad de adaptar una imagen, deben constar por escrito. Depende de la ley aplicable; no es asesoría legal.
+El nivel de edad orienta y no encierra. Un niño de diez años puede disfrutar un álbum y otro de ocho puede leer una novela larga. Etiquetar estantes por edad de forma rígida puede avergonzar a quien lee «por debajo» o «por encima». Es preferible orientar por intereses y extensión, con ayudas visibles que no señalen a nadie.
 
-Si se licencia a una editorial local, ¿quién licencia las ilustraciones, tú o ella? Puede resolverse de ambas maneras; lo que no puede ocurrir es que cada parte crea que lo hizo la otra.
+Renueva poco a poco y retira con criterios. Un atlas con fronteras antiguas o un manual de ciencia desactualizado puede desinformar. Un libro muy gastado invita menos. El expurgo de la biblioteca escolar se explica al claustro y se documenta.
 
-### Quién traduce y quién revisa
+**Límite.** La colección no puede contentar todos los gustos ni todas las sensibilidades. La política de colecciones escrita, que ya conoces, ayuda cuando alguien pide retirar o añadir un título.
 
-![Comparación en tres columnas entre la edición en portugués, la francesa y la japonesa, según el tipo de revisión, maquetación y riesgo principal](../../../assets/diagramas/clases/31-20-2.svg)
+### Leer desde el diagnóstico: una mezcla concreta
 
-Las tres columnas muestran que el riesgo principal cambia. En portugués, la cercanía con el español favorece calcos y falsos amigos que la revisora debe buscar; alguien que lee «un poco» de portugués no basta. En francés, las convenciones de puntuación y espaciado, como los espacios antes de ciertos signos, y las comillas angulares exigen una correctora de la lengua. En japonés, además de traducir y cotejar, hay que maquetar con otra escritura, decidir dirección, ruby y fuentes, y contar con una revisora que lea la prueba maquetada. La figura simplifica: cada editorial local puede imponer sus propias normas.
+Una manera práctica de pasar del diagnóstico a las compras es escribir necesidades como frases y asignarles un tipo de material. «Varias familias hablan otra lengua y no tenemos nada en ella» lleva a álbumes y cuentos bilingües. «Muchos piden historias de miedo y solo tenemos dos» lleva a una pequeña serie con distintos niveles de dificultad. «El proyecto de ciencias de cuarto pide volcanes» lleva a dos libros actuales y uno ilustrado.
 
-Para cada idioma define: traductora, revisora distinta, quién aprueba, qué muestra se pide y con qué criterio. No asignes la misma persona a traducir y cotejar. Si usas herramientas de traducción automática, pactadas y declaradas, di dónde; en narrativa juvenil, lo razonable suele ser no usarlas como punto de partida.
+Cada frase deja un rastro que se puede revisar al final del año: ¿se usó lo que compramos para responder a esa necesidad? Si no, quizá la necesidad estaba mal leída o el libro elegido no servía. Este hábito convierte la compra en una hipótesis comprobable y protege contra la costumbre de comprar lo que ofrece el proveedor o lo que gusta a quien compra.
 
-### Glosario compartido y decisiones comunes
+Cuida además la variedad de formatos. Un estudiante que se frustra con un bloque de texto puede disfrutar la misma historia en cómic o en audio y luego volver al libro. Ofrecer formatos distintos no rebaja la lectura: abre más de una puerta.
 
-Las tres traducciones deben saber qué es innegociable: el nombre del faro, el de la protagonista, los juegos que se repiten en las cartas. Escribe un documento de **intención**: tono de las cartas, edad de la narradora, qué emociones importan y qué referencias son esenciales. No impongas soluciones lingüísticas; cada idioma resolverá a su manera. El documento de intención evita que las tres traductoras pregunten lo mismo por separado y que la autora responda cosas distintas.
+### Organizar para niños
 
-La broma sobre la comida es un buen ejemplo. El documento explica qué hace: aliviar una carta triste. Cada traductora propone una solución de efecto equivalente, la autora aprueba y se registra. La ilustración de la comida, sin embargo, está dibujada: no puedes cambiar el plato en el texto si se ve en la imagen. Lo que sí puedes es cambiar el chiste, no el plato.
+Una clasificación decimal completa puede resultar opaca para quienes aprenden a leer. Muchas bibliotecas escolares usan una versión simplificada con colores, pictogramas y rótulos, a veces combinada con el número de Dewey o CDU para que el salto a otras bibliotecas sea fácil. El objetivo es que un niño pueda encontrar solo lo que busca y devolver el libro a su sitio.
 
-### Escritura japonesa: lo que añade
+Los libros de cara, al menos algunos, atraen más que los lomos. Una mesa rotativa con propuestas del mes, a la altura de los ojos, invita a tocar. Las novedades y las recomendaciones de compañeros merecen un espacio.
 
-La edición japonesa necesita una ficha propia. Idioma declarado, fuente con cobertura y licencia, dirección de la escritura y, por tanto, lado de encuadernación, reglas de corte, ruby según la edad y posición de las ilustraciones. Si la editorial japonesa decide composición vertical, las páginas avanzan en sentido contrario y las imágenes pueden requerir reordenación o ajustes; no se puede resolver con un espejo, que invertiría letreros y gestos. Esa decisión condiciona la maqueta y debe tomarse pronto.
+### Las reglas del préstamo escolar
 
-Como no lees japonés, define verificaciones que sí puedes hacer: ausencia de cuadros vacíos, ningún signo prohibido al inicio de línea, números iguales al original, fuentes incrustadas, paginación coherente, cubierta y lomo correctos. El resto es de la revisora.
+El préstamo de una biblioteca infantil debe ser fácil de entender y generoso con los errores. Decide cuántos libros puede llevarse un alumno, por cuántos días, cómo se renueva y qué pasa si hay retraso o daño. Una multa a un niño de siete años rara vez enseña algo y puede apartar para siempre a quien no puede pagarla. Muchas escuelas prefieren avisar, ofrecer reposición acordada o simplemente tolerar pérdidas normales, pero la decisión depende de la escuela y conviene escribirla.
 
-### Las pruebas y la aprobación de cubiertas
+Considera también el préstamo a casa. Algunas familias temen que sus hijos pierdan libros. Una nota clara que diga que los accidentes ocurren y que no habrá castigo reduce el miedo. Permite además que los niños elijan libros que no se consideran «de su edad» si les interesan, siempre que la escuela no tenga motivos concretos para restringirlos, y explica esos motivos cuando existan.
 
-Cada edición necesita tres aprobaciones que suelen olvidarse en los calendarios: la de la muestra, la de la traducción revisada y la de las pruebas finales con cubierta. Para una licencia, el contrato suele decir si la editorial de origen aprueba alguna de ellas y en qué plazo. Si no hay plazo, fíjalo, porque una cubierta sin respuesta detiene la impresión.
+### El fomento de la lectura
 
-La cubierta merece atención propia. Las tres ediciones pueden tener cubiertas distintas: cada editorial local conoce su estantería, y una ilustración que funciona aquí puede no comunicar lo mismo allí. Si la cubierta incluye una ilustración de Darío, su licencia debe cubrir ese uso en cada país, y alterar colores o recortar la imagen puede requerir su autorización. Un título nuevo puede no coincidir con la ilustración; lee ambos juntos antes de aprobar.
+Fomentar no es obligar. La evidencia de la práctica docente apunta a que la posibilidad de elegir, el tiempo regular, la conversación sobre lo leído y el ejemplo de adultos que leen sostienen el interés. Cuánto pesa cada factor depende del grupo, así que observa y ajusta.
 
-En las pruebas, define qué revisa cada persona. La traductora busca cortes de línea y errores que la maqueta introdujo; la revisora coteja cambios; la diseñadora comprueba imágenes y páginas; la editora comprueba créditos, identificador y datos legales. Si todos revisan «todo», nadie revisa nada en particular.
+![Cuatro capas que sostienen la lectura: acceso a libros, tiempo para leer, mediación de adultos y comunidad que comparte](../../../assets/diagramas/clases/31-20-3.svg)
 
-### La comunicación como tarea
+Las capas de la figura muestran que el acceso es la base y que, sin él, las actividades no tienen qué sostener. La conclusión que sostiene es que una campaña de animación sin libros disponibles y sin tiempo para leer es decoración. Deja de valer como secuencia estricta: a veces la mediación despierta interés antes de que el acceso sea ideal, y un buen lector en voz alta puede hacerlo con muy pocos libros.
 
-En tres idiomas, con varias empresas, la comunicación es un trabajo que ocupa horas. Define un canal para decisiones y otro para conversación, un formato para preguntas y un plazo de respuesta. Las preguntas a la autora se agrupan y se responden en un documento compartido que las tres traductoras pueden leer, de modo que la misma duda no llegue tres veces y con tres respuestas. Cada decisión que afecte a varias ediciones se anota en el registro de cambios, con fecha y destinatarios.
+Actividades con sentido: la lectura en voz alta, también para los mayores; clubes de lectura voluntarios; recomendaciones entre compañeros; el libro del mes elegido por cada curso y comentado en grupo; visitas de autores, con preparación previa; lectura en familia sin exigir a quienes no pueden participar; rincones para leer sin interrupciones.
 
-Los husos horarios y los calendarios de vacaciones de cada país no son un detalle: una respuesta que parece inmediata puede tardar varios días. Deja margen y no programes aprobaciones en periodos en que una parte no trabaja. Pregúntalo en la primera reunión en lugar de descubrirlo con la prueba en la mano.
+![Comparación entre la lectura impuesta por el aula y la lectura elegida en la biblioteca, con sus aportes distintos](../../../assets/diagramas/clases/31-20-2.svg)
 
-### Planificar en paralelo: recursos compartidos
+La comparación ayuda a no confundir dos experiencias distintas. Sostiene que ambas tienen valor y que una no debe ocupar el lugar de la otra. Deja de valer si se presentan como enemigas: un texto del aula puede convertirse en favorito y un libro elegido puede servir de puente a un tema curricular.
 
-Construye un calendario con predecesores, pero marca además las **personas compartidas**. La autora responderá preguntas de tres traductoras; el ilustrador puede tener que ajustar imágenes para una edición; la editora aprobará tres cubiertas. Si las tres preguntan la misma semana, se crea un cuello de botella aunque el diagrama parezca holgado.
+![Ciclo anual de cinco momentos: diagnosticar, planificar, poner en marcha, acompañar y evaluar, que vuelve a empezar](../../../assets/diagramas/clases/31-20-1.svg)
 
-Soluciones: escalonar las muestras, fijar ventanas de preguntas, reunir consultas comunes y reservar tiempo de cada persona en el calendario. El **camino crítico** puede cambiar: si la licencia de ilustraciones se retrasa, afecta a las tres; si la traductora japonesa se retrasa, solo a una, salvo que la fecha simultánea sea innegociable.
+El ciclo muestra que la biblioteca escolar se gobierna por cursos y que evaluar alimenta el siguiente diagnóstico. La conclusión que sostiene es que un plan sin revisión repite los mismos errores cada año, con las mismas actividades aunque nadie vaya. Deja de valer como calendario exacto: en la práctica se ajusta sobre la marcha y algunos objetivos abarcan más de un curso.
 
-### ¿Simultáneo de verdad?
+### Premios y competiciones
 
-La fecha única tiene una lógica de promoción, pero encadena el lanzamiento al más lento. Pregunta qué gana con ella la editorial, qué pierde y si las editoriales licenciatarias la aceptan: tienen su propio calendario. Una alternativa es simultaneidad en una fecha de anuncio y publicaciones escalonadas en un intervalo declarado. Si mantienes la simultaneidad, escribe qué pasa si una edición no llega: ¿se retrasan las tres o sale lo que esté listo?
+Contar libros leídos y premiar al que más lee parece motivador y tiene riesgos. Quien lee despacio o libros largos queda abajo, algunos eligen lo más corto para acumular y la lectura se convierte en una tarea por el premio. Si se usan reconocimientos, que celebren la participación, la variedad o la constancia y no solo la cantidad, y que nunca expongan a quien no participa.
 
-### Presupuesto: sumar y priorizar
+### Alfabetización informacional
 
-Partidas ficticias para el ejercicio, en unidades: formalización de derechos y asesoría 2.000; ampliación de ilustraciones 3.000; traducción al portugués 4.000; revisión y corrección en portugués 1.200; adaptación y maquetación en portugués 1.500; impresión de la primera tirada 3.500; muestras para francés y japonés 2.000; fichas y metadatos 500; promoción 3.000; reserva de contingencia 3.000. Suma: 23.700. Queda un margen de 300, que no resiste ningún imprevisto serio más allá de la reserva.
+La biblioteca es un laboratorio para aprender a preguntar y a comprobar. Integrada en un proyecto de ciencias, por ejemplo, se enseña a plantear una pregunta, buscar en dos fuentes, comparar, anotar de dónde sale cada dato y decir qué no se encontró. Con edades mayores, a reconocer publicidad, a fechar una página y a preguntar quién la escribió. Se hace con la materia, no como lección aislada que se olvida.
 
-Observa lo que no está: la traducción completa francesa y japonesa. En el modelo de licencia las pagan las editoriales. Si una no se firma, el presupuesto no puede asumirla. Esto debe estar escrito: «sin licencia firmada en el mes cuatro, el francés o el japonés se pospone».
+El uso de herramientas de inteligencia artificial merece la misma mirada: pueden generar respuestas fluidas y falsas. Con los estudiantes, el hábito es verificar en una fuente identificable. Las normas sobre qué herramientas pueden usar menores dependen de la institución, las condiciones del servicio y la ley.
 
-### Escenarios del presupuesto
+### Cuando alguien pide retirar un libro
 
-Además del escenario base, escribe dos más. **Escenario sin licencia japonesa:** no se paga muestra adicional ni maquetación, pero la promoción conjunta pierde un mercado; el ahorro libera parte de la contingencia. **Escenario sin licencia francesa y con retraso en la portuguesa:** la impresión se desplaza un trimestre, y el costo de la promoción ya contratada puede no recuperarse. En cada uno, di qué decides y en qué fecha.
+En una escuela las objeciones de familias o docentes aparecen y conviene haber decidido antes cómo responder. Una solicitud se recibe con respeto, por escrito si es posible, y se revisa contra la política de la colección por un grupo, no por la persona que está en el mostrador. Mientras se revisa, se decide si el libro sigue disponible; no conviene retirarlo automáticamente.
 
-No olvides el flujo de caja. Las muestras y los derechos se pagan al principio; las regalías o los ingresos llegan mucho después, si llegan. Un presupuesto que cuadra al final puede quebrar en el mes cuatro. Coloca cada salida y cada entrada en su mes y mira el punto más bajo de la caja. Si es negativo, necesitas anticipos, pagos escalonados o un alcance menor. No presupongas que un socio adelantará dinero: pregunta y, si acepta, escríbelo.
+La respuesta distingue una preocupación sobre adecuación a la edad, que puede resolverse cambiando la ubicación o la mediación, de una petición de eliminar ideas que molestan. Lo estudiarás con más detalle en Ética bibliotecaria: censura y libre acceso. Las normas concretas dependen de la ley aplicable y de la institución.
 
-### Un cálculo de margen para la edición propia
+### Participación
 
-Para la edición en portugués, la única donde asumes el riesgo comercial, haz la cuenta por ejemplar con cifras declaradas como ficticias. Supón un neto de 6 unidades por ejemplar tras descuentos e impuestos y un costo de impresión y logística de 2,50. Cada venta aporta 3,50. Las partidas fijas de esa edición (traducción 4.000, revisión 1.200 y maquetación 1.500; la impresión ya va en el costo por ejemplar) suman 6.700 unidades, así que se necesitan 1.915 ejemplares para recuperarlas, sin incluir regalías, promoción ni derechos. La partida de impresión de 3.500 unidades, a 2,50 por ejemplar, da para 1.400 ejemplares: con esa tirada el plan no se recupera con la primera edición y hay que decirlo: puede ser una inversión deliberada, pero no un proyecto que «se paga solo». La cuenta también muestra qué negociar primero, porque subir el neto en una unidad reduce la cifra necesaria a 1.489 ejemplares.
+Un comité de lectores, con turnos y tareas reales, como ordenar, recomendar y preparar la mesa del mes, convierte al alumnado en parte del servicio. Las tareas se rotan para que no siempre sean los mismos y se acompañan para que no sean mano de obra gratuita sin aprendizaje.
 
-### Cuando no alcanza
+### Accesibilidad
 
-![Cuatro cuadrantes que cruzan ahorro grande o pequeño con daño a la calidad o los derechos alto o bajo, para ordenar los recortes posibles](../../../assets/diagramas/clases/31-20-3.svg)
+Comprueba que se pueda llegar y moverse por el espacio, que haya formatos para quienes tienen baja visión o dislexia, que los rótulos se entiendan y que las actividades permitan distintas formas de participar. No presupongas que un formato sirve a todo el mundo: pregunta y prueba.
 
-La matriz ordena recortes por ahorro y por daño. Posponer un formato o una fase suele ser el primer candidato; quitar revisión o saltar derechos, nunca. La promoción puede reducirse o repartirse en el tiempo, con pérdida de visibilidad que debes declarar. La matriz no pesa el valor simbólico de ciertas partidas, como el crédito o una remuneración digna: su recorte daña aunque el ahorro parezca pequeño.
+### Privacidad
 
-### Calidad: el criterio de aceptación de cada edición
+Qué libros saca un niño es información personal. No publiques listas de préstamos por nombre ni uses el historial para juzgar. Limita quién puede consultarlo y cuánto tiempo se conserva. Las normas de protección de datos de menores varían, así que consulta las aplicables.
 
-El plan debe decir cuándo una edición está lista, no solo cuándo debe salir. Para cada idioma, fija condiciones de salida: traducción cotejada por completo, glosario aplicado, pruebas revisadas en papel o en el dispositivo previsto, ninguna observación crítica abierta, créditos correctos, metadatos verificados y derechos confirmados por escrito. Si una condición falta, la edición no sale, aunque las otras dos estén listas.
+### Personas y apoyos
 
-Estas condiciones evitan que la presión de la fecha decida. En el último mes todo parece «casi listo», y «casi» es donde nacen las erratas en el título o el nombre mal escrito de la autora. Una lista breve, firmada por una persona responsable en cada idioma, convierte el «creo que sí» en un sí o un no. Para el japonés, quien firma debe leer japonés.
+Sin alguien que tenga tiempo, la biblioteca se cierra. La persona coordinadora puede ser docente con horas reconocidas o una figura especializada donde exista. El claustro, las familias, la biblioteca pública del barrio y librerías locales son aliados. La biblioteca pública puede prestar lotes, organizar visitas y ofrecer formación.
 
-Prevé también qué harás con los errores que aparezcan después: quién los recibe, cuáles obligan a corregir antes de la siguiente impresión y cómo se actualizan las ediciones digitales. Guarda las correcciones en el glosario y la memoria, para que la segunda edición no las repita.
+### Presupuesto y compra
 
-### Metadatos, identificadores y territorios
+El presupuesto se distribuye entre libros, reposición, materiales, mobiliario y actividades. Prioriza con el diagnóstico. Las compras de las escuelas pueden pasar por procedimientos propios, proveedores homologados o licitaciones que varían según la administración; verifica la norma y la vigencia de condiciones. Las donaciones se aceptan con criterios, como se vio en la selección.
 
-Cada edición que se publica es un producto distinto y necesita su ISBN; quien publica lo solicita en su agencia. Para las licencias, lo asigna la editorial local. Tu tabla registra lo que se vende, por quién, dónde, en qué moneda, a qué precio y desde cuándo, y los territorios que cada contrato permite. Comprueba que no haya solapamientos: si una edición en francés se licencia para varios países, no la vendas por tu cuenta en ellos; si la portuguesa es solo para Brasil, no la ofrezcas en Portugal sin autorización.
+### Medir sin empobrecer
 
-No conviertas precios por tipo de cambio; en licencias los fija la editorial local, y en tu edición brasileña lo calculas con costos, descuentos e impuestos confirmados.
+Puedes contar préstamos, visitas, participantes en actividades y ejemplares sin movimiento. Puedes preguntar cómo se sienten los estudiantes en la biblioteca, qué les gustaría y qué les aleja. Ninguna cifra mide por sí sola la comprensión lectora ni el gusto. Muestra los datos con su contexto: un grupo con pocos préstamos que participa mucho en el club no es un fracaso.
 
-### El registro de cambios
+### La biblioteca y la escritura
 
-El registro es la memoria del proyecto. Cada entrada lleva fecha, qué cambió, por qué, quién lo decidió y qué otras filas se tocaron. No es burocracia: cuando un imprevisto obliga a mover tres cosas, permite comprobar que no olvidaste la cuarta. Permite también explicar a la autora por qué una edición se desplazó, sin reconstruir la historia de memoria. Revísalo cada vez que replanifiques y cierra las entradas que ya se cumplieron.
+La biblioteca escolar puede ser también un lugar donde se produce. Un grupo de estudiantes recoge historias de su barrio, las escribe, las revisa y las encuaderna de forma sencilla. El resultado entra en la biblioteca como un ejemplar más, con su ficha: título, autores, fecha. Aprenden que un libro es un trabajo de personas, que se corrige y que alguien lo lee.
 
-### Riesgos cruzados
+Conviene pedir permiso a las familias antes de publicar nombres o imágenes de menores y decidir si el texto circula solo dentro de la escuela. Este tipo de actividad conecta lectura, escritura y catalogación de una manera que ningún discurso sobre la importancia de leer consigue.
 
-Los riesgos que importan son los que afectan a más de una edición o que no puedes corregir después: firma tardía del permiso de la autora; negativa del ilustrador; editorial licenciataria que no firma; traductora que no llega; fuente japonesa sin cobertura; simultaneidad imposible; contingencia agotada. Para cada uno, señal de aviso, respuesta, responsable y a qué edición afecta.
+### Leer en voz alta, también a los mayores
 
-### Antes de decidir: las preguntas que faltan
+La lectura en voz alta suele abandonarse cuando los niños aprenden a leer solos, justo cuando muchos todavía no pueden con libros que les interesan por su complejidad. Escuchar una novela permite seguir tramas y vocabulario más difíciles que los que leen en silencio, y ofrece un tema común para conversar. Tiene además una virtud práctica: necesita un solo ejemplar.
 
-Todo plan tiene huecos al principio y conviene listarlos en vez de taparlos. En el caso de Bruno faltan al menos estas respuestas: qué editoriales concretas han mostrado interés y con qué alcance; cuánto costará la ampliación de las ilustraciones; si el ilustrador acepta una edición vertical; qué plazos propone cada licenciataria; si el presupuesto incluye impuestos; cuánta caja hay en cada mes; y quién leerá japonés para revisar. Para cada pregunta, anota quién puede contestarla y antes de qué fecha se necesita.
+Para que funcione, elige un texto que a ti te guste, ensáyalo, lee con pausas y detente en un momento que deje ganas de seguir. No conviertas cada pausa en una pregunta de comprensión. Puedes pedir predicciones o comentarios, pero sin examen. Si alguien se levanta o distrae, ajusta el horario o la duración antes de culpar al grupo.
 
-Muchas de ellas pueden resolverse con correos breves y concretos. Otras requieren asesoría. Hasta que se contesten, el plan debe usar supuestos marcados y evitar gastos irreversibles que dependan de ellas. Esta lista es, a menudo, el resultado más valioso de la primera ronda del simulador.
+Algunos estudiantes necesitan seguir el texto con los ojos y otros escuchar dibujando; permítelo. Y deja el libro disponible después, porque quien quiere releerlo por su cuenta es la mejor señal de que la sesión despertó algo.
 
-### Cómo se lee el calendario
+### Conectar con la biblioteca pública y con la comunidad
 
-Un diagrama de barras muestra cuándo ocurren las tareas, pero no por qué. Junto a cada barra anota de qué depende y quién la hace. Si una tarea no depende de nada y no produce nada que otra use, pregúntate si está en el plan por costumbre. Marca en rojo el camino crítico y revisa sus holguras. La holgura es el margen que una tarea puede retrasarse sin mover la fecha final; una tarea sin holgura se vigila cada semana. Cuando cambie algo, recalcula holguras en lugar de desplazar barras a mano.
+La biblioteca escolar no tiene que hacerlo todo. La biblioteca pública del barrio ofrece continuidad en vacaciones, colecciones más amplias y actividades abiertas a las familias. Una visita para sacar el carné, explicada con calma, puede abrir una puerta que dure años. Coordina fechas, pide lotes temáticos y avisa de lo que se trabaja en clase.
 
-### Cuándo detener la partida
+Las librerías, los clubes vecinales y las personas mayores que cuentan historias también son recursos. Pon condiciones de protección de menores para cualquier persona externa, con autorización de la dirección y según las normas aplicables. La comunidad amplía la biblioteca, pero la responsabilidad sobre los estudiantes sigue siendo de la escuela.
 
-El simulador termina cuando no quedan conflictos abiertos sin responsable o cuando el plan demuestra que el encargo no puede cumplirse tal como está. Ambos finales son buenos. En el segundo, entrega una recomendación clara: qué condición habría que cambiar, cuánto costaría cambiarla y quién puede hacerlo. No sigas ajustando cifras hasta que el total coincida con el presupuesto, porque eso solo esconde el conflicto en una celda.
+### Documentar el trabajo para que no se pierda
+
+Cuando la coordinadora cambia de destino, muchas bibliotecas escolares retroceden años. Guarda un cuaderno o carpeta digital con el plan, los criterios de compra, las claves necesarias, los acuerdos con el claustro, los resultados y lo que no funcionó. Una persona nueva podrá retomar el hilo en una tarde en lugar de empezar desde cero.
+
+Ese cuaderno es además el argumento para pedir horas. Mostrar que el comité de lectores sostiene actividades, que ciertas secciones crecen en uso y que el profesorado pide lotes es más convincente que una apelación general a la importancia de leer.
+
+### Espacio que invita
+
+El mobiliario dice quién es bienvenido. Mesas solo para estudiar en silencio comunican una cosa; cojines, una alfombra y una mesa redonda, otra. No hace falta comprar mucho: un rincón tranquilo, buena luz, estantes a la altura de los niños y un lugar visible para las novedades cambian la experiencia. Deja un espacio para hablar, porque conversar sobre libros necesita voz, y otro para quien quiere silencio.
+
+Cuida los detalles que excluyen. Estanterías altas que solo alcanzan los mayores, carteles con letra minúscula, pasillos donde no cabe una silla de ruedas, una puerta que hay que pedir que abran. Recorre el espacio agachado a la altura de un niño de seis años y anota lo que no se ve o no se alcanza.
+
+Piensa también en el ruido y en la temperatura. Una sala calurosa o ruidosa se abandona aunque la colección sea buena. Las soluciones baratas, como cortinas, horarios que eviten la obra de al lado o un ventilador silencioso, a veces pesan más que una compra de libros.
+
+### Lo que un catálogo sencillo permite
+
+Aunque la escuela sea pequeña, un catálogo con título, autoría, ubicación y estado cambia la gestión. Permite saber qué hay sin recorrer los estantes, preparar un lote para un proyecto en minutos, detectar libros que no vuelven y justificar una compra. No necesita un sistema complejo: una hoja con columnas coherentes basta para empezar, siempre que se use el mismo nombre de autor y la misma forma de describir el tema, como aprendiste al hablar de autoridades y encabezamientos.
+
+Si hay un sistema de gestión bibliotecaria de la administración, úsalo para que los registros puedan intercambiarse y no se pierdan cuando cambie la persona responsable.
 
 ## Ejemplo guiado
 
-### Caso 1: el calendario de Bruno
+### Caso: Río Claro planifica el año
 
-Todo es inventado. Meses 1 a 2: contrato con la autora y negociación con el ilustrador (bloquea todo lo ilustrado). Meses 2 a 3: documento de intención y muestras, escalonadas: portugués primero, francés un mes después, japonés a continuación, para no concentrar consultas. Meses 3 a 4: ofertas y firma de licencias; punto de decisión en el mes 4. Meses 4 a 8: traducciones. Meses 8 a 9: cotejos. Meses 9 a 11: maquetación y pruebas; japonés con dos rondas. Mes 11: envío de metadatos. Meses 12 a 13: impresión y distribución. Mes 14: lanzamiento.
+El caso y las cifras son ficticios.
 
-Bruno descubre un choque: en el mes 9 la editora revisa tres pruebas a la vez y la autora está de viaje. Adelanta la aprobación de la prueba portuguesa a fines del mes 8, pacta con la autora un plazo de respuesta y deja la editora libre para las otras dos.
+**Paso 1. Diagnóstico.** Jimena usa la encuesta, observa dos recreos y revisa el estado de los estantes. Encuentra 1.400 libros, muchos de texto antiguos, pocos cómics y nada en la segunda lengua de varias familias.
 
-### Caso 2: el conflicto de derechos
+**Paso 2. Objetivos.** Tres, comprobables: abrir cuatro recreos por semana; que cada curso participe en al menos una actividad por trimestre; renovar la sección con menos uso y más desactualizada.
 
-En el mes 2 Darío acepta Brasil y Francia, pero quiere aprobar cualquier reordenación de imágenes en una edición vertical. La editorial japonesa prefiere vertical. Bruno no promete nada: registra la condición, pide a la editorial japonesa una maqueta de muestra con la reordenación propuesta, la envía a Darío y fija un plazo de respuesta. Si no llega acuerdo, la alternativa es composición horizontal, que la editorial japonesa dirá si acepta. La licencia japonesa queda condicionada hasta entonces.
+**Paso 3. Colección.** Expurga 200 volúmenes con criterio escrito, compra cómics, no ficción actual, álbumes y diez títulos en la segunda lengua, pide un lote a la biblioteca pública.
 
-### Caso 3: el imprevisto
+**Paso 4. Actividades.** Libro del mes elegido por cada curso, lectura en voz alta los viernes, comité de lectores rotativo, un proyecto de ciencias con búsqueda guiada.
 
-En el mes 7, la editorial francesa pide posponer su edición cuatro meses por su calendario. Bruno recalcula: ¿afecta a otras? La promoción simultánea se pierde; los costos de su muestra ya se gastaron; el ilustrador no cambia. Decide: anuncio conjunto en el mes 14 con la portuguesa y la japonesa disponibles y la francesa anunciada con fecha; ajusta metadatos, avisa a la autora y redistribuye promoción. Registra la razón: retrasar las tres habría costado la temporada en Brasil.
+**Paso 5. Horario.** Con tres horas propias, pide dos horas de voluntariado docente para abrir recreos y acuerda quién cierra.
 
-### Caso 4: la broma que no viaja
+**Paso 6. Medición.** Préstamos por sección sin nombres, asistencia, una conversación breve con un grupo por trimestre.
 
-La carta incluye una broma sobre un guiso local. La ilustración muestra la olla en la mesa. La traductora al portugués propone un juego con otra palabra y el mismo plato; la francesa propone una comparación con un desayuno que no aparece en la imagen y la autora la rechaza porque contradice el dibujo; la japonesa prefiere una frase sencilla que alivia la tristeza sin chiste, con una nota breve. Bruno no fuerza una solución única. Registra las tres decisiones, el motivo de cada una y quién las aprobó. La coherencia buscada era la función, aliviar la carta, no la forma.
+**Antes y después.** Antes: dos recreos, libros de texto y silencio. Después: cuatro recreos, una mesa rotativa, comité de lectores y un plan escrito. Jimena anota también lo que no podrá: visitas de autor por falta de presupuesto.
 
-### Caso 5: la verificación final
+### Caso 2: el niño que «no lee»
 
-Antes de cerrar, Bruno cruza las tablas. Encuentra que la tabla de metadatos ofrece la edición francesa en Bélgica, que el contrato pendiente de la editorial francesa menciona como parte de su territorio; que el calendario muestra la impresión portuguesa antes del envío de metadatos; y que dos pagos caen en la misma semana sin fondos. Corrige cada uno: quita la venta propia en Bélgica, mueve la impresión y negocia un pago en dos partes. Sin la verificación cruzada, ninguno de los tres habría aparecido en las secciones por separado.
+Un niño de nueve años dice que no le gusta leer. Jimena evita insistir. Pregunta qué le gusta y descubre que arma maquetas. Le ofrece un libro ilustrado de instrucciones y uno sobre ingenieros. No lo evalúa ni lo anuncia. A las semanas vuelve a pedir otro. No todo caso termina así; el método es ofrecer opciones, respetar el ritmo y no convertirlo en proyecto público.
 
-### Lo que Bruno concluye
+### Caso 3: el horario imposible
 
-Al terminar la partida, Bruno admite que quería las tres ediciones el mismo día porque sonaba bien en un anuncio. El simulador le muestra el precio de esa frase: menos margen para el japonés, pruebas superpuestas y una caja en negativo en el mes cuatro. Decide una fecha de anuncio común y dos publicaciones escalonadas, y escribe qué señal le haría volver a la simultaneidad: una licencia firmada a tiempo y las ilustraciones ampliadas antes del mes tres. No gana ni pierde: obtiene un plan que puede defender ante la autora, ante el ilustrador y ante sí mismo dentro de un año.
+El caso es ficticio. La dirección solo concede dos horas semanales y ningún docente voluntario. Jimena no promete abrir todos los recreos. Reorganiza: un carro con veinte libros rotativos en cada planta, responsables de aula que anotan préstamos en una hoja sin datos sensibles y una apertura quincenal de la sala para elegir con calma. El acceso se vuelve distribuido y la sala se reserva para la mediación y la búsqueda.
+
+Anota también lo que se pierde: sin una persona presente, hay menos orientación y el catálogo se desactualiza. Lo dice con claridad a la dirección, con los números de participación, para que la decisión de sostener el servicio se tome con datos y no por inercia.
+
+### Caso 4: el proyecto de ciencias de cuarto
+
+El caso es ficticio. El profesorado trabaja los volcanes. Jimena prepara un lote con dos libros ilustrados, un atlas reciente y una página de guía: una pregunta por grupo, dos fuentes como mínimo, una columna para «lo que no encontramos» y el nombre de cada fuente.
+
+Un grupo trae una afirmación de un vídeo sin autoría. En lugar de prohibirla, Jimena pregunta quién la publicó, cuándo y si otra fuente coincide. No la encuentran en los libros. La anotan como «sin confirmar». El resultado del proyecto incluye esa duda, y el grupo aprende que declarar lo que no se sabe es parte de investigar. Al final, dos niños piden otro libro sobre terremotos, que no estaba en el plan y queda anotado para la próxima compra.
+
+Un último apunte del caso: al cerrar el trimestre, Jimena comparte con la dirección una sola página con tres datos, una observación y una petición. Los datos son las aperturas realizadas, los cursos que participaron y la sección con más préstamos; la observación, que los mayores usan poco la sala; la petición, una hora adicional a cambio de dos actividades concretas. Ser breve y específica hace que alguien con poco tiempo pueda decidir.
 
 ## Práctica
 
-**Taller: el simulador.** Materiales: la ficha anterior (o una propia con datos ficticios declarados), una hoja de cálculo, las plantillas de derechos y lanzamiento del repositorio. Tiempo estimado: cinco horas; en grupo, asigna roles.
+**Materiales.** Una escuela real o ficticia, datos de una encuesta corta o supuestos declarados, hoja de cálculo.
 
-1. (30 min) Lee la ficha y escribe supuestos y preguntas.
-2. (30 min) Tabla de derechos por edición.
-3. (40 min) Asignaciones: traducción, revisión, maqueta, aprobación.
-4. (60 min) Calendario con predecesores y personas compartidas.
-5. (50 min) Presupuesto con origen y escenarios.
-6. (20 min) Metadatos, identificadores y territorios.
-7. (30 min) Riesgos cruzados.
-8. (30 min) Otra persona lanza un imprevisto, por ejemplo una negativa, un retraso o un recorte del 20 %, y actualizas el plan.
-9. (10 min) Verificación final de conflictos.
+**Tiempo.** Tres horas.
 
-Entregables: `plan-lanzamiento-3idiomas.md`, `calendario.csv`, `presupuesto.csv`, `derechos.csv` y `registro-cambios.md`.
+**Pasos.**
 
-### Rúbrica de turno
+1. Describe la comunidad con datos y supuestos marcados (30 minutos).
+2. Fija tres objetivos comprobables (20 minutos).
+3. Planifica la colección por secciones con criterios de compra y expurgo (40 minutos).
+4. Calendariza actividades por trimestre con responsables (40 minutos).
+5. Define indicadores y cómo se protege la privacidad (30 minutos).
+6. Escribe qué no harás y por qué (20 minutos).
 
-Al final de cada turno, cada jugador responde tres cosas: qué decisión tomaste, qué razón la sostiene y qué podría hacerte cambiarla. Quien no puede contestar la tercera probablemente está defendiendo una preferencia. Anota las respuestas en el registro; al terminar, verás qué supuestos se repiten y cuáles nadie verificó.
-
-### Comparar dos planes
-
-Si juegan varios equipos, intercambien los planes al terminar. Cada equipo busca en el ajeno un conflicto que sus autores no vieron y una decisión que le parezca mejor que la propia. La comparación enseña más que la corrección de un docente, porque muestra que con la misma ficha caben estrategias distintas, y obliga a explicar cuál es la razón de cada una sin apelar a que «así salió».
+**Entregables.** `plan-biblioteca-escolar.md`, `calendario.csv` y `criterios-coleccion.md`.
 
 ## Ejercicios
 
-### 1. Bloqueos
+**1. Función.** Explica en cinco líneas la biblioteca escolar a una familia. *Criterio:* sin jerga y con un ejemplo.
 
-Lista lo que impide empezar cada edición. **Criterio:** cada bloqueo tiene responsable y fecha. *Pista:* empieza por derechos.
+**2. Diagnóstico.** Redacta una encuesta de cinco preguntas. *Criterio:* anónima, apropiada a la edad y sin datos innecesarios. *Pista:* incluye «¿qué te frena?».
 
-### 2. Cuello de botella
+**3. Equilibrio.** Con un presupuesto ficticio, distribuye compras. *Criterio:* cada partida se liga a un dato del diagnóstico.
 
-Encuentra una semana en que dos tareas necesiten a la misma persona. **Criterio:** propones reordenar o repartir sin romper dependencias.
+**4. Premios.** Rediseña un concurso de «quien más lee». *Solución comentada:* reconocer variedad o participación, sin ranking público, con opciones para distintos ritmos.
 
-### 3. Recorte
+**5. Integración.** Diseña una actividad de búsqueda dentro de una materia. *Criterio:* pregunta, fuentes, registro de origen y qué no se halló.
 
-El presupuesto baja 4.000 unidades. Decide qué cambia. **Criterio:** ubicas cada recorte en la matriz y justificas. *Solución posible:* posponer la promoción de lanzamiento o la tirada, no la revisión ni los derechos.
+**6. Indicadores.** Elige tres y di qué no miden. *Criterio:* ninguno identifica a un niño.
 
-### 4. Solapamiento de territorios
+**7. Objeción.** Una familia pide retirar un libro. Redacta la respuesta inicial. *Criterio:* acusa recibo, explica el proceso y los plazos y no promete el resultado. *Pista:* ni defiendas ni concedas antes de revisar.
 
-Revisa una tabla con licencias francesas para varios países y una venta propia en uno de ellos. **Criterio:** detectas el conflicto y propones corrección.
-
-### 5. Japonés a ciegas
-
-Escribe diez verificaciones que puedes hacer sin leer el idioma. **Criterio:** son observables.
-
-### 6. Imprevisto
-
-La traductora portuguesa enferma en el mes 6. Actualiza el plan. **Criterio:** cambian fechas, responsables, costos y comunicación, no solo una celda.
-
-### 7. Flujo de caja
-
-Coloca los pagos ficticios por mes y marca el mínimo. **Criterio:** muestras cuándo y por cuánto falta dinero y qué harás. *Pista:* las muestras y los derechos van al principio.
-
-### 8. Reglas en conflicto
-
-Escribe un orden de prioridades distinto al de Bruno y aplica a un retraso en japonés. **Criterio:** la decisión es coherente con tu orden y declaras qué se sacrifica.
+**8. Espacio.** Observa una biblioteca o un rincón de lectura y anota tres barreras para un niño pequeño o con movilidad reducida. *Criterio:* cada barrera lleva una mejora y su coste aproximado marcado como «por cotizar». *Pista:* mide alturas y distancias.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tres planes que no se cruzan | Se planificó cada idioma aparte | Calendario único con personas compartidas |
-| Licencia de ilustraciones olvidada | Se miraron solo los derechos del texto | Tabla de derechos por material |
-| Simultaneidad imposible | Fecha decidida antes que las dependencias | Calcular y negociar o escalonar |
-| Presupuesto que asume licencias no firmadas | Confundir intención con contrato | Punto de decisión y alternativa |
-| Japonés sin revisora | Nadie puede juzgarlo a ojo | Presupuestar revisión competente |
-| Imprevisto que actualiza un solo dato | Falta de dependencias | Registro de cambios y revisión cruzada |
+| Biblioteca cerrada casi siempre | Sin horas asignadas | Pedir tiempo y voluntariado organizado |
+| Colección de libros de texto | Se confunde con almacén escolar | Separar y renovar |
+| Se envía a los castigados | Uso como aula de sanción | Acordar normas con la dirección |
+| Ranking de lectores | Se mide solo cantidad | Reconocer variedad y constancia |
+| Estantes por edad rígidos | Se quiere ordenar | Orientar por intereses |
+| Listas de préstamos visibles | Descuido de privacidad | Restringir acceso |
 
-El más caro es el olvido de las ilustraciones, porque afecta a las tres ediciones y puede obligar a rehacerlas. El más frecuente es la simultaneidad declarada antes de comprobarla.
+El más grave es un horario que impide el acceso, porque anula todo lo demás. El segundo, humillar sin querer a quien no lee con un premio o una etiqueta.
 
 ## Autoevaluación
 
-1. ¿Por qué tres idiomas no son tres proyectos independientes?
+**1. ¿Qué distingue una biblioteca escolar de un depósito de libros?**
 
 <details><summary>Respuesta</summary>
 
-Comparten autora, ilustrador, presupuesto y editora; los cambios y retrasos se propagan.
+Que organiza recursos, ayuda a usarlos y se vincula al proyecto educativo.
 
 </details>
 
-2. ¿Qué bloquea cualquier traducción en el caso?
+**2. ¿Por qué diagnosticar antes de comprar?**
 
 <details><summary>Respuesta</summary>
 
-La falta de formalización del permiso de la autora; para las ediciones ilustradas, también la ampliación de la licencia del ilustrador.
+Porque las necesidades, lenguas e intereses deciden qué es útil.
 
 </details>
 
-3. ¿Qué es un cuello de botella?
+**3. ¿Qué riesgo tiene premiar la cantidad?**
 
 <details><summary>Respuesta</summary>
 
-Un recurso, a menudo una persona, que varias tareas necesitan a la vez y que limita el avance.
+Que se elijan libros cortos por acumular y que quien lee despacio quede excluido.
 
 </details>
 
-4. ¿Cuándo conviene escalonar en lugar de lanzar a la vez?
+**4. ¿Cómo se integra la búsqueda de información?**
 
 <details><summary>Respuesta</summary>
 
-Cuando una edición lenta retrasaría las demás con un costo mayor que la ganancia de la simultaneidad.
+Dentro de proyectos de las materias, con preguntas, comparación de fuentes y registro de origen.
 
 </details>
 
-5. ¿Qué recorte es inaceptable?
+**5. ¿Por qué es sensible el historial de préstamo?**
 
 <details><summary>Respuesta</summary>
 
-Publicar sin derechos o eliminar la revisión competente.
+Porque revela intereses de menores; se restringe y se conserva el menor tiempo necesario según las normas.
 
 </details>
 
-6. ¿Qué debe actualizarse ante un imprevisto?
+**6. ¿Qué es la mediación?**
 
 <details><summary>Respuesta</summary>
 
-Calendario, costos, responsables, derechos y metadatos afectados, comunicación y registro de cambios.
+El acompañamiento de adultos o pares que acerca un libro a un lector sin imponerlo.
 
 </details>
 
-7. ¿Por qué no sirve invertir las imágenes en la edición vertical?
+**7. ¿Qué indicador no basta solo?**
 
 <details><summary>Respuesta</summary>
 
-Porque invierte letreros y gestos, altera la obra y puede exceder la licencia; se necesita acuerdo del ilustrador.
+El número de préstamos: no dice si se leyó ni si gustó.
 
 </details>
 
-8. ¿Qué prueba final haces?
+**8. ¿Qué aporta la biblioteca pública?**
 
 <details><summary>Respuesta</summary>
 
-Buscar conflictos de fechas, derechos y costos, y que otra persona pueda ejecutar el plan.
+Lotes en préstamo, visitas, formación y continuidad fuera de la escuela.
 
 </details>
 
@@ -360,78 +370,96 @@ Buscar conflictos de fechas, derechos y costos, y que otra persona pueda ejecuta
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Simulador | Simulation | Ejercicio con condiciones y decisiones para probar un plan |
-| Recurso compartido | Shared resource | Persona o dinero que sirve a varias tareas |
-| Cuello de botella | Bottleneck | Punto que limita el avance |
-| Punto de decisión | Decision gate | Fecha en que se continúa o se cambia de plan |
-| Lanzamiento simultáneo | Simultaneous release | Publicación de varias ediciones a la vez |
-| Lanzamiento escalonado | Staggered release | Publicación en fechas distintas |
-| Licencia | Licence | Permiso de publicar en idioma y territorio |
-| Documento de intención | Intent brief | Guía común de tono y prioridades para traductoras |
-| Contingencia | Contingency | Reserva para lo imprevisto |
-| Registro de cambios | Change log | Historial de decisiones modificadas y su razón |
+| biblioteca escolar | school library | Servicio de la escuela para recursos, lectura e investigación |
+| fomento lector | reading promotion | Acciones que favorecen la lectura sin imponerla |
+| mediación | reading mediation | Acompañamiento que acerca libros a lectores |
+| alfabetización informacional | information literacy | Capacidad de buscar, evaluar y usar información |
+| lectura fácil | easy-to-read | Textos adaptados para facilitar la comprensión |
+| plan anual | annual plan | Objetivos, actividades y medición de un curso |
+| expurgo | weeding | Retirada razonada de materiales |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `plan-lanzamiento-3idiomas.md` y anexos.
+El artefacto es `plan-biblioteca-escolar.md`.
 
-Lista de verificación:
+- [ ] Diagnóstico con datos y supuestos diferenciados.
+- [ ] Objetivos comprobables.
+- [ ] Colección con criterios de compra y expurgo.
+- [ ] Calendario de actividades con responsables.
+- [ ] Indicadores con sus límites y protección de datos.
+- [ ] Acceso y accesibilidad considerados.
 
-- Tres ediciones con traducción, revisión y aprobación asignadas.
-- Derechos de texto e ilustraciones por edición y territorio.
-- Calendario con predecesores y personas compartidas.
-- Presupuesto con origen, escenarios y puntos de decisión.
-- Metadatos e identificadores sin solapamientos territoriales.
-- Riesgos cruzados y respuesta a un imprevisto probada.
-- Verificación final sin conflictos de fechas, derechos ni costos.
-
-Rúbrica breve:
-
-- **Insuficiente:** tres planes aislados, derechos sin aclarar o fechas incompatibles.
-- **Suficiente:** plan coherente, con decisiones justificadas y sin conflictos visibles.
-- **Sólido:** además, resiste un imprevisto, declara supuestos, escalona con razón y lo puede ejecutar otra persona.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Diagnóstico | Opinión | Datos básicos | Datos, supuestos y voces del alumnado |
+| Plan | Lista de actividades | Actividades con fines | Coherente con recursos y revisable |
+| Medición | Solo préstamos | Varios indicadores | Límites declarados y privacidad |
 
 ## Límites
 
-El simulador simplifica: no modela todas las normas, impuestos ni prácticas de los mercados citados, y las cifras son inventadas. Los contratos y derechos dependen de la ley aplicable; no es asesoría legal. Las condiciones de ferias, tiendas y herramientas cambian; verifica vigencia.
+No es un programa didáctico de lectoescritura ni cubre educación especial en profundidad. La organización escolar, el presupuesto, la compra y la protección de datos cambian según la ley y la administración; verifica y consulta. Uso de IA: no introduzcas datos de menores en herramientas externas. Ética: la colección debe respetar la diversidad sin convertirse en propaganda. Derechos: copiar libros para actividades puede no estar permitido; depende de la ley aplicable.
 
-La IA puede ayudar a revisar coherencia de tablas, pero no sustituye tu criterio ni el de una revisora, y su uso se declara. No subas contratos ni manuscritos sin permiso. En accesibilidad, incluye en el plan el texto alternativo de las ilustraciones en cada idioma y la estructura de las ediciones digitales.
+### ¿Qué pasa si no hay espacio propio?
 
-### ¿Puedo cambiar los datos del caso?
+Se puede trabajar con bibliotecas de aula, carros móviles y préstamo de lotes, con un catálogo común. El principio de acceso y orientación se mantiene.
 
-Sí, si declaras los nuevos como ficticios y vuelves a calcular todo lo que dependa de ellos.
+### ¿Cómo implico a las familias?
 
-### ¿Hay una solución correcta?
+Con invitaciones abiertas y varias formas de participar, sin exigir tiempo o materiales que no todas tienen.
 
-No una sola. Se evalúa la coherencia, la justificación y la capacidad de responder a cambios.
+### ¿Sirve una biblioteca sin catálogo?
 
-### ¿Qué hago si mi plan no cumple el criterio?
+Puede funcionar con pocos libros y una persona que los conozca, pero en cuanto crece, lo que no está registrado se pierde o se repite. Un catálogo sencillo en una hoja es un buen comienzo.
 
-Devuélvelo con los conflictos visibles y propone qué cambiaría: la fecha, el alcance o el dinero. Un plan que declara un conflicto es más valioso que uno que lo esconde.
+### ¿Cómo acompaño a un estudiante con dificultades de lectura?
 
-### ¿Sirve el simulador con dos idiomas o con cinco?
+Ofreciendo formatos accesibles, audio, lectura compartida y libros de interés adecuados a su momento, y coordinando con el equipo de apoyo de la escuela. La biblioteca no diagnostica.
 
-Sí. Con dos, el cruce de recursos pesa menos y conviene añadir un imprevisto más duro. Con cinco, la coordinación se vuelve la tarea principal: necesitarás una persona responsable por idioma, un calendario con hitos comunes y reglas más estrictas sobre qué decisiones se toman de forma central y cuáles quedan en manos de cada editorial local.
+### ¿Qué hago con una donación de libros viejos?
+
+Agradécela y aplica los criterios. Los libros dañados, desactualizados o que no sirven al alumnado no se incorporan. Explica la decisión a la familia donante antes de recibirlos, con una nota breve sobre lo que sí se necesita.
+
+### ¿Cuántas horas necesita una coordinación?
+
+No hay cifra universal. Depende del número de estudiantes y de lo que se quiere ofrecer. Con lo que se pide hacer en el plan, estima las horas tarea por tarea y preséntalas a la dirección para negociar un alcance realista.
+
+### ¿Se puede prestar material digital a menores?
+
+Depende de las condiciones de la licencia, de la plataforma y de la normativa de protección de datos. Antes de crear cuentas para estudiantes, comprueba qué datos se piden, quién los trata y qué autorización hace falta.
+
+### ¿Qué hago si el profesorado no participa?
+
+Empieza por quien sí quiere, muestra un resultado concreto y ofrece ayuda pequeña y sin carga extra. Un proyecto bien resuelto con un curso convence más que una invitación general a toda la sala de profesores.
+
+### ¿Qué hago con un grupo que no quiere ir a la biblioteca?
+
+Pregunta antes de diseñar actividades. A veces el motivo es una mala experiencia, el miedo a parecer torpe, un horario que compite con el juego o que no hay nada que les interese. Invita a dos o tres de ellos a elegir cinco libros para la colección y a presentar una mesa del mes a su manera. Participar en las decisiones cambia la relación con el lugar más que cualquier cartel. Si aun así no vienen, lleva los libros donde están, con cajas rotativas en el patio o en el aula, y revisa después si la distancia disminuyó.
+
+### ¿Cómo sé si el plan funcionó al terminar el curso?
+
+Compara lo que escribiste con lo que ocurrió: qué objetivos se cumplieron, cuáles no y por qué. Pregunta a algunos estudiantes qué les gustaría mantener y qué cambiar. Decide qué se repite, qué se abandona y qué se prueba el año siguiente, y escríbelo antes de las vacaciones, cuando los recuerdos todavía son precisos y el equipo está disponible para discutirlo. Entrega a la dirección un resumen breve con lo aprendido y una petición concreta para el curso siguiente. Quien decide sobre horas y presupuesto recordará mejor una propuesta apoyada en lo que ocurrió que una promesa general hecha en septiembre.
 
 ## Fuentes
 
-- Agencia Internacional del ISBN, orientación sobre asignación de ISBN. https://www.isbn-international.org/node/88 Qué respalda: un identificador por idioma y formato, solicitado por quien publica. (oficial, consultada el 2026-12-26)
-- W3C, *Requirements for Japanese Text Layout*. https://www.w3.org/TR/jlreq/ Qué respalda: dirección, encuadernación, ruby y cortes en japonés. (oficial, consultada el 2026-12-26)
-- OMPI, *Convenio de Berna*. https://www.wipo.int/wipolex/en/text/283698 Qué respalda: derecho de traducción y protección de traducciones. (oficial, consultada el 2026-12-26)
-- UNESCO, *Recomendación sobre la protección jurídica de los traductores*, 1976. https://www.unesco.org/en/legal-affairs/recommendation-legal-protection-translators-and-translations-and-practical-means-improve-status Qué respalda: acuerdos escritos y crédito. (oficial, consultada el 2026-12-26)
-- ISO 17100, *Translation services — Requirements for translation services*. Qué respalda: proceso y revisión. (sugerida, no consultada en esta versión)
+- IFLA, *School Library Manifesto* (2021). Qué respalda: la función educativa de la biblioteca escolar (sugerida, no consultada en esta versión).
+- IFLA, *School Library Guidelines*, segunda edición revisada (2015). Qué respalda: orientaciones sobre recursos, personal y programas (sugerida, no consultada en esta versión).
+- Manifiesto IFLA-UNESCO sobre la biblioteca pública (2022). Qué respalda: el acceso como principio de las bibliotecas (sugerida, no consultada en esta versión).
+- Aidan Chambers, *Dime* (conversar sobre libros). Qué respalda: la conversación como herramienta de mediación (sugerida, no consultada en esta versión).
+- Normativa educativa y de protección de datos del país. Qué respalda: horarios, compras y privacidad (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El simulador aplica Revisión de traducción y cotejo, Metadatos y precios internacionales y Tipografía multilingüe y codificación Unicode, además del Proyecto: dossier de localización. Cierra el bloque de Localización, traducción e internacionalización. Desde aquí puedes profundizar en los derechos en el bloque de Propiedad intelectual y derechos, en la distribución con Cadena de suministro, distribución y ventas, y en el paso de una obra a otro medio con Adaptación, transmedia y narrativa multiformato.
+Se conecta con Tipos de bibliotecas y repositorios, Psicología del lector y Edición educativa, técnica y especializada. Comparte con Colecciones: selección, desarrollo y expurgo sus criterios y con Préstamo, circulación y derechos de acceso sus reglas.
+
+La siguiente clase, Bibliotecas y editoriales: compras y licencias, mira la relación desde el otro lado: cómo una biblioteca, escolar o no, compra lo que una editorial ofrece.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.19](../../31/19/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.01 (otro bloque) →](../../32/01/README.md)**
+**[← Clase 31.19](../../31/19/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.21 →](../../31/21/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,406 +1,375 @@
 <div align="center">
 
-# 📗 Clase 50.03 — Currículum, portafolio y presencia profesional
+# 📗 Clase 50.03 — Portafolio profesional del editor
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 3 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 3 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 50.02](../../50/02/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.04 →](../../50/04/README.md)**
+**[← Clase 50.02](../../50/02/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.04 →](../../50/04/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-Tienes un mapa de funciones y una decisión de ruta con fecha de revisión. Ahora falta que alguien que no te conoce pueda entender, en pocos minutos, qué sabes hacer y cómo lo haces. Esa persona no verá tu esfuerzo, tus horas ni tus intenciones. Verá lo que le pongas delante.
+Ya sabes asignar niveles a una competencia y construir rúbricas que otras personas puedan aplicar. Ahora necesitas un lugar donde esas afirmaciones se sostengan con piezas reales: un portafolio. Traes además varios productos de otras partes del programa: informes de lectura, correcciones con control de cambios, fichas de metadatos, quizá una hoja de costos y un plan de producción.
 
-Traes del programa el portafolio que empezaste en el bloque de evaluación, y en particular la costumbre de acompañar cada trabajo con su criterio. También traes lo aprendido sobre derechos: mostrar un texto es usarlo, y no todo lo que has trabajado te pertenece.
+El caso conductor es inventado. Sofía Arce quiere que una editorial pequeña la contrate como asistente de edición. Envía una carpeta con cuarenta y dos archivos: ejercicios, borradores, capturas, tres versiones de un mismo informe. La directora abre dos, no sabe qué está mirando y cierra la carpeta. Sofía tenía material suficiente para convencerla; no lo había convertido en un argumento.
 
-El caso será otra vez Lucía Barrios, personaje inventado, que ha elegido metadatos y catálogo como ruta principal. Su currículum ocupa tres páginas, empieza por los estudios de secundaria y menciona «pasión por la lectura». Su carpeta de trabajos contiene cuarenta archivos con nombres como «final2_bueno.docx». Alguien le ha pedido «ver algo suyo» y ha tardado cuatro días en contestar.
-
-Producirás `curriculo.md` de una página y `portafolio/` con cinco muestras anotadas, cada una con su estado de permisos.
+Un portafolio no es un archivo de todo lo que hiciste. Es una selección comentada que responde a una pregunta de su lector: «¿qué puede hacer esta persona por mí?». Vas a producir `portafolio-editor.md`, con cinco evidencias, la reflexión de cada una y el criterio que usaste para elegirlas.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir qué pregunta responden un currículum, un portafolio y un perfil en línea.
-2. Redactar un currículum de una página orientado a una ruta, con logros verificables en lugar de adjetivos.
-3. Seleccionar cinco muestras que demuestren competencias distintas y relevantes.
-4. Anotar cada muestra con encargo, rol, antes, después, razones y límites.
-5. Decidir qué puede mostrarse, qué debe anonimizarse y qué no puede mostrarse, y documentarlo.
-6. Cuidar la accesibilidad y la coherencia de tu presencia en línea sin exponer datos innecesarios.
-7. Adaptar la misma base a distintos destinatarios sin inventar nada.
+1. Definir el lector y el propósito de un portafolio de edición antes de elegir piezas.
+2. Seleccionar evidencias que cubran competencias distintas y justificar la selección.
+3. Presentar cada evidencia como un caso con contexto, decisión, resultado y aprendizaje.
+4. Separar con honestidad tu contribución de la de otras personas o herramientas.
+5. Proteger la confidencialidad de autores y clientes mediante permisos, anonimización o material ficticio.
+6. Organizar, versionar y mantener el portafolio para que sea revisable y accesible.
 
 ## Por qué importa
 
-Quien revisa candidaturas o propuestas suele tener poco tiempo y muchas. Una descripción vaga no se descarta por mala, sino porque no permite distinguirla. Una muestra concreta, en cambio, responde a la única pregunta que de verdad preocupa a quien encarga: «¿qué pasará con mi texto en tus manos?».
+El trabajo editorial es en buena parte invisible. Un buen corrector no deja rastro en el libro publicado, y una decisión acertada de producción se nota porque nada salió mal. Si no conservas el proceso, tu mejor trabajo desaparece en el producto de otro. El portafolio es la manera de hacer visible el juicio: no solo el resultado, sino qué había que decidir y por qué decidiste así.
 
-El portafolio tiene además un efecto sobre ti. Explicar por qué hiciste cada cambio obliga a convertir intuiciones en criterios, y los criterios son lo que se puede repetir en el siguiente trabajo.
-
-El riesgo también es real. Publicar sin permiso un manuscrito corregido puede dañar a su autor, romper un acuerdo de confidencialidad y cerrar la puerta que pretendías abrir. En este oficio, la discreción forma parte de la competencia que se evalúa.
+También sirve para ti. Al escribir qué harías distinto, descubres patrones: que siempre subestimas plazos, que tus notas al autor son largas pero poco accionables, que nunca registras lo que decidiste descartar. Son las mismas cosas que la clase Registro de errores y mejora continua convertirá en procesos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Currículum | Resume trayectoria orientada a un destinatario | Decide si se sigue mirando |
-| Muestra anotada | Hace visibles decisiones, no solo resultados | Permite juzgar criterio |
-| Permisos | Se comprueba quién puede autorizar el uso | Protege a autores, clientes y a ti |
-| Presencia en línea | Datos coherentes y localizables | Facilita el contacto sin sobreexponer |
-| Adaptación | Se selecciona y ordena según el encargo | Aumenta la pertinencia sin falsear |
+| Lector | Se define quién mira y qué decidirá | Cambia qué piezas y qué explicación hacen falta |
+| Selección | Pocas piezas cubren competencias distintas | La abundancia oculta lo relevante |
+| Reflexión | Se explica contexto, decisión y resultado | Muestra juicio, no solo producto |
+| Autoría | Se declara qué hiciste tú y con qué ayuda | Protege tu credibilidad |
+| Confidencialidad | Se pide permiso, se anonimiza o se ficciona | El portafolio no puede dañar a nadie |
 
 ## La idea, paso a paso
 
-### Tres piezas con preguntas distintas
+### Tres cosas que se confunden
 
-![Comparación entre currículum, portafolio y perfil en línea según qué responde cada uno y cuánto tiempo se le dedica](../../../assets/diagramas/clases/50-03-2.svg)
+Un **archivo** guarda todo lo producido. Un **currículum** resume trayectoria en líneas. Un **portafolio** selecciona y explica. El archivo responde «¿qué hay?»; el currículum, «¿dónde has estado?»; el portafolio, «¿cómo trabajas y con qué resultado?».
 
-La comparación separa tres cosas que a menudo se intentan meter en una. El currículum contesta quién eres y qué has hecho, y se lee en diagonal. El portafolio contesta cómo trabajas, y se examina despacio, si el currículum despertó interés. La presencia en línea contesta cómo encontrarte y si lo que dices en un sitio coincide con lo que dices en otro. La conclusión es que cada pieza debe hacer bien lo suyo y remitir a las otras. Deja de valer en los casos en que un solo documento cumple dos papeles, por ejemplo una propuesta de servicios que incluye una muestra; aun entonces las preguntas siguen siendo distintas.
+Se puede tener los tres y conviene. El archivo es la cantera: de él salen las piezas. El error típico es enviar la cantera y esperar que el lector haga la selección. No la hará. Quien revisa candidaturas dispone de minutos y lee en diagonal; si la primera pieza no responde a su pregunta, la segunda probablemente no se abre.
 
-### El currículum de una página
+### Primero el lector
 
-Un **currículum** es un resumen selectivo de tu experiencia orientado a un destinatario. Selectivo quiere decir que omite. Una página no es una ley universal: hay contextos, como el académico, que esperan listas completas, y países o instituciones con formatos propios. Compruébalo. Para una primera candidatura o un encargo del sector, una página obliga a decidir, y decidir es una señal de criterio editorial.
+Antes de elegir nada, escribe quién abrirá el portafolio y qué decidirá con él. Algunos casos: una directora editorial que necesita saber si puedes llevar un libro de principio a fin; un autor independiente que busca quien corrija su novela; un comité de una beca que quiere ver criterio de catálogo; tú mismo, para medir tu progreso.
 
-Una estructura que funciona:
+Cada uno pregunta cosas distintas. El autor independiente quiere ver cómo corriges sin borrar la voz: una muestra con antes, después y notas explicativas le dice más que un presupuesto. La directora quiere ver plazos, coordinación y decisiones: un plan de producción con un problema resuelto pesa más que una corrección impecable de dos páginas.
 
-**Encabezado.** Nombre, una línea que diga a qué te dedicas y qué ofreces, correo, ciudad si es pertinente y un enlace al portafolio. No pongas más datos personales de los necesarios. Fecha de nacimiento, estado civil, documento de identidad o fotografía no suelen hacer falta y en algunos lugares se desaconsejan o la normativa limita pedirlos; revisa la costumbre y la ley de tu contexto.
+No hay portafolio universal. Lo sensato es mantener un archivo amplio y armar, para cada destinatario, una selección distinta.
 
-**Perfil.** Dos o tres líneas con hechos: qué haces, con qué tipo de material y qué te distingue de forma comprobable.
+### Qué cuenta como pieza de edición
 
-**Experiencia y proyectos.** Primero lo relevante para la ruta, aunque no haya sido pagado. Un proyecto del programa es un proyecto, siempre que lo llames así y no lo presentes como empleo.
+Las evidencias propias del oficio editorial incluyen, entre otras:
 
-**Habilidades y herramientas.** Las que puedas demostrar hoy. Indica el nivel con honestidad, o mejor, enlaza cada habilidad con una muestra.
+- **Informes de lectura** con su recomendación y su razonamiento.
+- **Correcciones** con control de cambios y una muestra de las notas al autor.
+- **Dictámenes** o informes de edición de desarrollo.
+- **Planes de producción** y cronogramas con hitos.
+- **Presupuestos** y cálculos de costos de un título.
+- **Fichas de metadatos** y la sinopsis adaptada a distintos canales.
+- **Briefings** para diseño de cubierta o maquetación.
+- **Registros de decisiones**: qué se cambió, qué se mantuvo y por qué.
 
-**Formación.** Breve. Lo pertinente para la ruta.
+Los productos solos se entienden a medias. Una ficha de metadatos sin contexto parece un formulario; con contexto muestra que elegiste categorías porque dos libros comparables compiten en ellas y descartaste otra por demasiado amplia.
 
-**Idiomas.** Con un nivel que puedas sostener en una prueba.
+### Seleccionar: cinco piezas, cinco preguntas
 
-### Logros en lugar de adjetivos
+La consigna del programa es cinco evidencias. Cinco obliga a elegir y permite cubrir competencias distintas. Un reparto útil para una vacante editorial general: lectura y juicio (un informe), texto (una corrección o una nota de edición), producción (un cronograma o presupuesto), difusión (metadatos o un texto de venta) y relación (una carta al autor o un registro de negociación).
 
-La herramienta más útil para escribir experiencia es esta fórmula: **verbo, objeto, escala y resultado**. «Describí 40 títulos de un catálogo vecinal con materias y resumen; una prueba de búsqueda con otra persona encontró 34 a la primera». No todas las líneas tendrán resultado medido; en ese caso di qué entregaste y con qué criterio.
+Para elegir entre dos candidatas de la misma competencia, aplica cuatro filtros. **Pertinencia**: ¿responde a lo que el lector necesita? **Dificultad**: ¿había algo que decidir o era mecánico? **Autoría clara**: ¿puedo decir qué fue mío? **Actualidad**: ¿representa lo que hago hoy?
 
-Compara:
+Puedes usar tu rúbrica de la clase anterior para puntuar candidatas. No para que la puntuación decida sola, sino para obligarte a mirar la pieza con criterios y no con cariño. La que más te costó hacer no siempre es la que mejor demuestra.
 
-- «Responsable y detallista, con pasión por los libros».
-- «Preparé la hoja de estilo y corregí las 96 páginas de una guía municipal, con registro de cambios y 23 consultas al autor».
+Deja anotadas las descartadas y la razón. Ese registro es parte del criterio de selección que el portafolio debe mostrar.
 
-La segunda permite preguntar, verificar y comparar. La primera la podría firmar cualquiera.
+![Secuencia de cinco pasos para armar un portafolio de editor: inventariar, definir al lector, elegir cinco piezas, anonimizar y escribir la reflexión](../../../assets/diagramas/clases/50-03-1.svg)
 
-Cuidado con las cifras. Solo pon números que puedas justificar con un archivo o un registro. Inflar un número de páginas o convertir una colaboración de una tarde en «coordinación de equipo» es fácil de descubrir en una conversación y difícil de reparar.
+La secuencia muestra el orden de trabajo. Lo que se ve es que la selección viene después de definir al lector y antes de escribir reflexiones, y que la protección de terceros es un paso propio y no una revisión final. Sostiene que un portafolio se construye por decisiones encadenadas y no por acumulación. Deja de valer si se aplica sin volver atrás: al escribir la reflexión a veces descubres que una pieza no tenía ninguna decisión que contar, y hay que cambiarla.
 
-**Límite.** Algunas tareas no se dejan cuantificar sin deformarlas. «Mejoré las ventas un 30 %» a partir de una semana y sin comparación no es un logro, es una afirmación sin base.
+### La pieza como caso
 
-### El portafolio es una selección
+Cada evidencia se presenta como un caso breve, de media página aproximadamente, con cuatro elementos.
 
-Un **portafolio** es una selección de trabajos que muestra lo que sabes hacer. La palabra clave vuelve a ser selección. Cinco muestras bien explicadas informan más que treinta archivos, porque quien mira no sabrá cuáles elegiste por orgullo y cuáles quedaron por accidente.
+1. **Contexto.** Qué encargo era, para qué público, con qué plazo y cuál fue tu papel exacto.
+2. **Problema.** Qué había que resolver: una estructura confusa, un presupuesto que no cerraba, una sinopsis que revelaba el final.
+3. **Decisión.** Qué elegiste, qué alternativas descartaste y con qué información.
+4. **Resultado y aprendizaje.** Qué pasó después y qué cambiarías.
 
-Elige para que cada muestra enseñe algo distinto. Para una ruta de metadatos, Lucía puede mostrar: una ficha completa de un libro; la corrección de un conjunto de registros incoherentes; una prueba de búsqueda y lo que aprendió; un texto breve de catálogo; y la documentación de sus criterios de materias. Cinco veces la misma ficha con libros distintos habría probado una sola cosa.
+![Cuatro capas anidadas de una pieza: contexto, problema, decisión razonada y en el centro lo que cambiarías al repetir](../../../assets/diagramas/clases/50-03-2.svg)
 
-Incluye al menos una muestra donde algo no saliera perfecto y lo expliques. Demuestra que detectas errores, que es lo que se espera de quien cuida un catálogo o un texto.
+Las capas muestran que el aprendizaje está en el centro de la pieza y se sostiene sobre el resto. Lo que se ve es una dependencia: sin contexto, la decisión parece arbitraria; sin problema, parece un adorno. Sostiene que la reflexión no es un párrafo que se añade para quedar bien, sino la parte que solo tú puedes aportar. Deja de valer si se convierte en plantilla rígida: una corrección de dos páginas quizá se explique mejor con el antes y el después y tres notas breves.
 
-Ordena por relevancia, no por fecha. La primera muestra debe ser la que mejor responda a tu ruta, porque quizá sea la única que se abra.
+### Reflexionar sin autoelogio ni confesión
 
-### Cómo se anota una muestra
+La reflexión fracasa por dos extremos. En uno, todo salió bien gracias a ti: «apliqué rigurosamente los criterios y el resultado fue excelente». En el otro, una lista de disculpas: «no tenía experiencia, quizá no es muy bueno». Ambas ocultan la información útil.
 
-![Secuencia de cinco partes de una muestra de portafolio: encargo, rol, antes, después con razones y reflexión sobre lo que se haría distinto](../../../assets/diagramas/clases/50-03-1.svg)
+La forma que funciona es descriptiva. «La primera versión de la nota al autor tenía dieciocho observaciones; el autor respondió solo a las cinco primeras. En la segunda agrupé por problema y pedí prioridad. Hoy empezaría así desde el principio». Dice qué pasó, qué inferiste y qué cambiaste.
 
-La secuencia muestra las cinco partes de una anotación. Sostiene que el resultado solo no basta: sin encargo no se sabe si cumpliste, sin rol no se sabe qué fue tuyo y sin razones no se distingue el criterio de la suerte. No vale igual para todos los oficios: en ilustración o diseño el «antes» puede ser un boceto o el encargo mismo, y en mediación lectora la muestra puede ser el plan de una sesión y lo que ocurrió.
+Distingue resultado de mérito. Que un libro se vendiera no prueba que tu corrección fuera buena; que no se vendiera no prueba que tu informe fuera malo. Cuenta el resultado cuando tenga relación observable con tu decisión y dilo con prudencia.
 
-La **nota** debe caber en una página. Escríbela para alguien del sector que no conoce el proyecto. Evita contar tu proceso emocional y evita justificar cada coma: elige las tres o cuatro decisiones más reveladoras.
+### Autoría y contribución
 
-**Mostrar cambios.** En corrección o edición, presenta el original y la versión final de forma legible: en dos columnas o con marcas claras. No dependas solo del color para señalar qué cambió; combina color con tachado, subrayado o una etiqueta, porque parte de tus lectores no distinguirá los colores o imprimirá en gris.
+El trabajo editorial casi siempre es de varios. El portafolio debe decir qué hiciste tú. «Coordiné el calendario; la maquetación la hizo otra persona» es claro y no te quita mérito. «Maquetamos el libro» deja al lector adivinando y, cuando pregunte, puede decepcionar.
 
-**Razones.** «Mejora el estilo» no es una razón. «La frase tenía dos sujetos posibles; se separó y se consultó cuál era» sí lo es.
+Lo mismo vale para las herramientas. Si un borrador de sinopsis salió de un sistema de inteligencia artificial y tú lo reescribiste, dilo y muestra qué cambiaste: la competencia que se evalúa es tu criterio para corregirlo. Presentar como propio un texto generado sin revisión es una falta de integridad que, además, se detecta mal y cuesta cara cuando se detecta.
 
-**Rol.** Si trabajaste en equipo, di qué parte fue tuya. «Cubierta» es distinto de «propuse la paleta y preparé el archivo para imprenta; la ilustración es de otra persona», y esa otra persona tiene derecho a figurar.
+Si usaste plantillas de otras personas, cítalas. Si la pieza fue un ejercicio de clase con un original ficticio, dilo también: un ejercicio bien hecho es evidencia válida de método, siempre que no se presente como encargo real.
 
-### Qué puedes mostrar
+### Confidencialidad y permisos
 
-![Cuatro cuadrantes que cruzan la existencia de permiso con la presencia de datos sensibles para decidir cómo mostrar un trabajo](../../../assets/diagramas/clases/50-03-3.svg)
+Los manuscritos inéditos, los contratos, las cifras de una editorial y los correos con autores no son tuyos para enseñar. Que hayas trabajado en ellos no te da derecho a mostrarlos. Un portafolio que filtra un original o la tarifa de un autor demuestra exactamente lo contrario de lo que un empleador busca.
 
-El cuadro cruza permiso y sensibilidad. Lo importante es que las dos preguntas son independientes: un autor puede autorizarte a mostrar su texto y ese texto puede contener datos de un tercero que no ha autorizado nada. El cuadro es una guía de prudencia, no una regla jurídica. «Texto propio» significa enteramente tuyo; si lo escribiste por encargo o como parte de un empleo, puede que los derechos no sean tuyos, según el contrato y la ley aplicable. No es asesoría legal.
+Tienes tres vías. **Permiso** escrito de quien corresponda, indicando qué se muestra y dónde. **Anonimización**, que significa quitar nombres y también detalles que identifiquen: el título provisional, la ciudad, un argumento muy singular. Cambiar el nombre del autor no basta si la historia es reconocible. **Reconstrucción ficticia**: inventas un original con problemas parecidos y muestras tu método sobre él, diciendo que es ficticio.
 
-**Pide permiso por escrito y con precisión.** Di qué fragmento, en qué formato, dónde se verá, durante cuánto tiempo y si aparecerá el nombre del autor o de la obra. Un mensaje así basta como ejercicio:
+![Cuatro cuadrantes que cruzan el valor demostrativo de una pieza con el riesgo de exponer información de terceros](../../../assets/diagramas/clases/50-03-3.svg)
 
-> «Estoy preparando mi portafolio. ¿Me autorizas a mostrar las páginas 3 a 5 de la versión corregida de tu guía, junto al original, sin tu nombre, en un documento que envío a posibles clientes? Puedes retirar el permiso cuando quieras y borraré la muestra de lo que yo controlo».
+La matriz cruza cuánto demuestra una pieza con cuánto expone a otros. Lo que se ve es que el valor demostrativo no compensa el riesgo: una pieza muy reveladora y muy expuesta se rehace, no se publica. Sostiene que la protección de terceros entra en el criterio de selección y no es un trámite posterior. No vale como regla jurídica: los contratos, las cláusulas de confidencialidad y las leyes de protección de datos dependen del lugar y de cada relación, y esto no es asesoría legal.
 
-La última frase es importante y tiene un límite que conviene no ocultar: puedes retirar lo que tú publicas, no las copias que otros hayan guardado.
+**Ejemplo.** Sofía quiere mostrar un informe sobre un manuscrito que leyó en prácticas. No pide permiso porque la editorial ya cerró el proceso. Error: la confidencialidad no termina cuando termina el comité. Lo que sí puede hacer es escribir un informe nuevo sobre un original inventado con el mismo tipo de problema, por ejemplo, un narrador que cambia de persona sin motivo.
 
-**Anonimizar** es quitar lo que permite identificar a personas u obras. Cambiar el nombre no basta si el barrio, el oficio y una fecha identifican igual. Cambia o elimina los detalles, y revisa los metadatos del archivo: nombre del autor, comentarios ocultos, historial de cambios y nombres de carpetas suelen viajar con el documento.
+### Presupuestos y cifras sin revelar
 
-**Cuando no puedas mostrar, crea.** Escribe tú un texto con los mismos problemas que encontraste y corrígelo. Rotúlalo como muestra creada. Es honesto y a menudo más claro, porque puedes concentrar en una página los problemas que quieres demostrar.
+Las piezas económicas son muy demostrativas y muy delicadas. No publiques cifras reales de clientes. Construye un ejemplo con valores ficticios, declarados como tales, y muestra la lógica: qué costes son fijos, cuáles dependen de la tirada, qué precio cubre qué. Lo que el lector quiere comprobar es que sabes armar el cálculo y discutir sus supuestos, no cuánto paga una editorial concreta.
 
-**Los trabajos del programa** pueden mostrarse si el material de partida es tuyo o está autorizado. No presentes como encargo de cliente lo que fue un ejercicio.
+Por ejemplo, con cifras inventadas: coste fijo de preparación de 1.200 unidades monetarias, coste variable de 3 por ejemplar, ingreso neto de 7 por ejemplar vendido. El punto de equilibrio está en 300 ejemplares, porque cada venta aporta 4 para cubrir 1.200. Añade el supuesto frágil: que no haya devoluciones. Si una parte se devuelve, se necesitan más envíos para vender los mismos 300 netos. Esa línea vale más que una hoja llena de fórmulas.
 
-### Presencia en línea sin sobreexposición
+### Formato, orden y acceso
 
-Tu **presencia profesional** es lo que alguien encuentra cuando busca tu nombre junto a tu oficio. No necesitas estar en todas las redes. Necesitas que exista al menos un lugar que controles o mantengas al día, con una descripción coherente, muestras o enlace a ellas y una forma de contacto.
+El contenido pesa más que el formato, pero un formato confuso esconde el contenido. Empieza por una presentación de diez líneas: quién eres, qué buscas, qué encontrará el lector. Añade un índice con las cinco piezas y una línea de qué demuestra cada una. Ordena de la más sólida y pertinente a las demás, porque la primera se lee con más atención.
 
-Decide qué publicar. El portafolio público puede contener las muestras creadas y las autorizadas para difusión abierta; las autorizadas solo para envío privado van en un documento que mandas cuando te lo piden. Esta doble capa resuelve muchos problemas de permisos.
+Usa nombres de archivo que digan algo: `02-correccion-cuento-ficticio.pdf` comunica más que `final_v3_bueno.pdf`. Evita depender de enlaces a documentos que pueden cambiar de permisos; comprueba que se abren desde una sesión sin tu cuenta. Que el texto se pueda seleccionar, que las imágenes tengan descripción y que el control de cambios se entienda sin color ayuda a quien lee con lector de pantalla o daltonismo, y también a cualquier lector con prisa.
 
-Separa, si puedes, la cuenta personal de la profesional, y revisa qué queda público. No publiques tu dirección particular ni tu teléfono personal si no es necesario. Desconfía de ofertas que piden datos bancarios o pagos por adelantado para «evaluar» tu portafolio.
+En cuanto a la forma, un documento PDF estable y una carpeta ordenada bastan para empezar. Un sitio web no añade evidencia por sí mismo. Publicar en línea implica que cualquiera puede ver y copiar: piensa antes qué dejarías en abierto.
 
-Sé coherente: si en un sitio eres «correctora» y en otro «escritora, ilustradora, asesora y editora», quien busca no sabrá qué encargarte.
+### Mantener el portafolio
 
-### Accesibilidad y formato
+El portafolio envejece. Dos veces al año, revisa: ¿sigue representándome?, ¿hay una pieza nueva más fuerte?, ¿algún permiso caducó o alguien pidió retirar algo? Guarda las versiones anteriores para ver tu evolución, pero envía solo la actual. Una fecha visible en la portada dice al lector que está mirando algo vivo.
 
-Un portafolio que no se puede abrir no existe. Envía un PDF ligero con texto seleccionable, no capturas de pantalla de texto. Añade texto alternativo a las imágenes, usa encabezados reales, contraste suficiente y nombres de archivo descriptivos, como `lucia-barrios-muestra-metadatos.pdf`. Prueba el archivo en un teléfono: es donde mucha gente lo abrirá primero.
+Fíjate en un beneficio poco evidente. Cuando mantienes el portafolio, empiezas a documentar durante el trabajo: guardas el antes, anotas decisiones, pides permisos a tiempo. Eso mejora la calidad del trabajo mismo, no solo su presentación.
 
-Los enlaces caducan y las plataformas cierran. Guarda una copia propia de todo lo publicado y revisa los enlaces cada cierto tiempo.
+### Cómo se conecta con las competencias
 
-### Adaptar sin inventar
+Cada pieza debe poder citarse en tu tabla de competencias. Si una evidencia no sostiene ninguna competencia declarada, pregúntate por qué está. Y si una competencia relevante no tiene evidencia, tienes un plan de trabajo: producir la pieza, aunque sea con material ficticio y señalado como tal.
 
-Mantén un **documento base** con toda tu experiencia y todas tus muestras, con sus permisos. De él salen las versiones. Para cada destinatario, lee lo que pide, subraya sus verbos, elige las líneas y muestras que respondan a ellos y ordénalas. Puedes usar las palabras del anuncio si describen algo que de verdad hiciste.
+Para otros papeles: un corrector puede concentrar las cinco piezas en variantes de su oficio (narrativa, no ficción, bibliografía, pruebas, traducción); una persona que aspira a dirigir necesitará planes, presupuestos y un informe de crisis; un responsable de metadatos mostrará auditorías de fichas y corrección de errores de un feed simulado.
 
-La frontera es clara: cambiar el orden, el énfasis y el vocabulario es adaptar; añadir una herramienta que no usas, una experiencia que no tuviste o un nivel de idioma que no sostienes es falsear.
+### Cómo presentar una corrección con control de cambios
 
-Lleva un registro de qué versión enviaste a quién y cuándo. Te servirá para hacer seguimiento y para no contradecirte.
+Una corrección es la pieza más pedida y la que peor se suele mostrar. Un documento lleno de marcas rojas abruma: el lector no sabe si admirar el número de cambios o preocuparse por él. Muéstrala en tres partes.
 
-### La carta o mensaje que acompaña
+Primero, un **fragmento corto** de antes y después, con no más de uno o dos párrafos. Segundo, una **tabla de decisiones** con cinco o seis marcas elegidas, cada una clasificada como error, inconsistencia o sugerencia, con su razón. Tercero, una **nota global** al autor: qué patrón viste y qué propones hacer con él.
 
-El currículum casi nunca viaja solo. Lo acompaña un mensaje, y ese mensaje es la primera muestra de tu escritura que alguien lee. No repite la página: la conecta con el destinatario.
+Fíjate en que la clasificación muestra lo que ninguna marca suelta muestra: que sabes distinguir entre lo obligatorio y lo opinable. Un corrector que presenta una preferencia como error pierde la confianza del autor, y un portafolio que hace esa distinción explícita anuncia que no la perderá.
 
-Una estructura corta basta. Primero, a qué respondes o por qué escribes a esa organización en particular. Segundo, una o dos pruebas que respondan a lo que necesitan, con referencia a la muestra concreta. Tercero, lo que pides y cómo pueden contestarte. Si no puedes escribir la primera parte sin que sirva para cualquier otra editorial, todavía no has mirado lo suficiente.
+**Ejemplo.** En el texto ficticio aparece «le dije a mis vecinos». Clasificación: concordancia del pronombre, se propone «les dije». Más abajo, «la casa, vieja y callada, la miraba». Clasificación: sugerencia, porque la coma y los dos adjetivos son una elección de ritmo; no se toca. Mostrar la segunda es tan demostrativo como mostrar la primera.
 
-Compara estos dos comienzos inventados. «Estimados señores: me dirijo a ustedes para ofrecer mis servicios, ya que me apasiona el mundo editorial». Frente a: «Hola, Irene. He visto que su catálogo de guías locales tiene descripciones de extensión muy distinta entre sí; preparo fichas homogéneas y adjunto una muestra de una página». El segundo demuestra que miraste, propone algo acotado y ofrece una prueba. No critica a la casa ni presume de saber por qué sus fichas son así.
+### El cronograma y el plan como evidencia
 
-Cuida el tono al señalar problemas ajenos. Puede haber razones que no conoces, y quien las redactó puede ser quien lee tu mensaje.
+Un cronograma por sí solo parece una tabla de fechas. Lo que demuestra criterio son las dependencias y los márgenes. Explica qué tarea no puede empezar hasta que termine otra, dónde pusiste holgura y por qué, y qué harías si la imprenta comunicara un retraso.
 
-### Mostrar oficios que dejan poca huella visible
+Si el plan es un ejercicio, construye un incidente dentro: el ilustrador pide dos semanas más. Muestra la versión del calendario antes y después, la decisión que tomaste y el mensaje que enviaste. Esa secuencia, con dos versiones y una nota, habla de coordinación mejor que cualquier afirmación sobre tu capacidad de trabajar bajo presión.
 
-Algunas tareas producen un objeto que se enseña con facilidad: una cubierta, una maqueta. Otras consisten en que no haya errores, en que algo llegue a tiempo o en que alguien encuentre un libro. Si tu ruta es de este segundo tipo, tienes que fabricar la visibilidad.
+Cuida también las fechas relativas. En una pieza para el portafolio, usa semanas respecto del lanzamiento (semana menos doce, menos ocho, cero) en lugar de fechas concretas, que envejecen y a veces revelan el título real.
 
-Para la coordinación, muestra un calendario con dependencias, el registro de un riesgo que detectaste y la decisión que tomaste. Para derechos, un inventario ficticio con estados y vencimientos, y una solicitud bien redactada. Para producción, una comparación de presupuestos con las condiciones igualadas y la razón de la elección. Para metadatos, el antes y después de un registro y la prueba de búsqueda. Para ventas o mediación, el plan, lo que ocurrió y lo que cambiarías.
+### Los metadatos como pieza
 
-En todos los casos, la muestra responde a la misma pregunta: qué decidiste, con qué información y cómo sabrías si fue buena decisión. Un formulario rellenado no lo responde; la nota que lo acompaña, sí.
+Una ficha de metadatos bien hecha enseña juicio sobre descubribilidad. Incluye el título, la sinopsis corta y la larga, las categorías elegidas y las descartadas, las palabras clave y el porqué. Si conoces un estándar de intercambio como ONIX para libros, puedes explicar qué campos preparas pensando en ese formato, sin fingir que generaste el archivo si no lo hiciste.
 
-### Recomendaciones y referencias de terceros
+La reflexión útil aquí suele ser una corrección: «la primera sinopsis revelaba la muerte del personaje; la reescribí y comprobé que el conflicto seguía claro sin el final». Si detectas errores de una ficha y explicas su efecto (una categoría demasiado amplia esconde el libro entre miles), muestras algo que rara vez se ve.
 
-Una **referencia** es una persona que puede hablar de tu trabajo porque lo ha visto. No es lo mismo que alguien que te aprecia. Pide permiso antes de dar su nombre, dile para qué tipo de oportunidad y envíale un recordatorio de lo que hicieron juntos, sin dictarle el contenido.
+### Un criterio de selección escrito
 
-Si alguien te da una frase de recomendación para publicar, publícala tal como la escribió o acuerda con ella cualquier recorte. No redactes elogios en nombre de otros ni inventes testimonios: además de deshonesto, en muchos países la publicidad engañosa está sancionada. Si no tienes recomendaciones todavía, no dejes un hueco decorativo; tus muestras cumplen esa función.
+El artefacto pide el criterio de selección, no solo las cinco piezas. Escríbelo en un párrafo y en una tabla pequeña. El párrafo dice para quién y para qué. La tabla dice, por cada pieza incluida o descartada, qué competencia muestra, cuál fue la razón y qué riesgo tenía.
 
-### Mantener la base viva
+Ese documento te obliga a ser coherente. Si el criterio dice «decisiones sobre textos ajenos» y una de tus piezas es un poema propio, algo falla: o el criterio está mal o la pieza sobra. También te sirve para actualizar: dentro de seis meses, sabrás por qué elegiste cada cosa y podrás cambiarlo con razón.
 
-El mejor momento para anotar una muestra es la semana en que terminas el trabajo, cuando aún recuerdas por qué decidiste cada cosa y el permiso es más fácil de pedir. Añade la petición de permiso al cierre de cada encargo, con la opción de negarse sin consecuencias.
+### Preguntas que un lector atento te hará
 
-Fija dos revisiones al año, por ejemplo junto a la revisión de tu ruta. En cada una, pregunta: ¿la primera muestra sigue siendo la mejor?, ¿hay alguna que ya no harías así?, ¿han cambiado los datos de contacto?, ¿siguen vigentes los permisos con fecha límite? Retira sin pena lo que ya no te representa. Un portafolio crece por sustitución más que por acumulación.
+Antes de enviar, contesta por escrito estas preguntas como si te las hiciera la directora. ¿Qué parte de este cronograma decidiste tú? ¿Qué habrías hecho si el autor rechazara tu propuesta? ¿Qué información te faltaba? ¿Qué parte es real y cuál ficticia? ¿Cuánto tiempo te tomó?
 
-### El perfil: una frase que sirve y una que no
+La última es delicada. No inventes rendimientos. Si sabes que un informe te llevó ocho horas, dilo, porque sirve para presupuestar; si no lo sabes, dilo también y empieza a medirlo.
 
-La línea que encabeza tu perfil es la que más se lee. Para escribirla, completa: «Hago tal cosa para tal tipo de publicación o de persona». «Corrijo textos académicos en castellano», «preparo EPUB accesibles para sellos pequeños», «organizo lecturas para personas mayores» son frases que permiten a otro saber si te necesita y a quién recomendarte.
+### Conversar sobre el portafolio
 
-No sirven las frases que describen una aspiración, «en camino de ser editora», como única presentación, ni las que acumulan cuatro oficios separados por barras. Puedes decir que estás formándote: «en formación en metadatos, con proyectos propios» es claro y honrado. Cambia la frase cuando cambie tu ruta y revisa que sea la misma en el currículum, el portafolio y el perfil, porque quien compara dos versiones distintas suele preguntarse cuál es la verdadera.
+El portafolio abre una entrevista, no la sustituye. Prepárate para que señalen una pieza y pregunten por qué. La mejor preparación es releer tu registro de decisiones y ser capaz de decir qué información no tenías. Responder «no lo sé, hoy buscaría esto» demuestra más criterio que inventar una certeza.
 
-Una prueba rápida: léele la frase a alguien ajeno al sector y pídele que te diga a quién te recomendaría. Si piensa en una persona o una organización concreta, la frase orienta. Si responde «a cualquiera que tenga algo de libros», sigue siendo demasiado amplia. Ajusta el tipo de publicación o de destinatario hasta que la respuesta sea concreta, sin prometer una especialidad que todavía no puedas respaldar con una muestra.
+Si la entrevista incluye una prueba práctica, tu portafolio puede convertirse en su contexto. No prometas allí resultados que no has sostenido en la carpeta.
 
-Incluye debajo la forma de contacto que de verdad revisas. Un correo abandonado anula todo lo anterior, y un formulario que no confirma el envío deja a la otra persona sin saber si la recibiste.
-
-### Cómo reciben tu material al otro lado
-
-Imagina la escena con realismo. Alguien que coordina una colección tiene un mensaje entre muchos, lo abre en el teléfono mientras espera una llamada y decide en poco tiempo si guardarlo. Ve el asunto, las dos primeras líneas, el nombre del adjunto. Si abre la página, mira el encabezado y el primer bloque. Solo si algo encaja, abre una muestra.
-
-De esa escena salen decisiones concretas. El asunto dice qué ofreces o a qué respondes. El adjunto se llama con tu nombre y el contenido. La información decisiva está arriba. El enlace al portafolio lleva directamente a las muestras, no a una portada con una animación. Y nada exige crear una cuenta para verlo.
-
-No conoces los criterios internos de cada lector, así que no los adivines. Puedes, en cambio, reducir el esfuerzo que le pides. Esa consideración es la misma que aplicas cuando maquetas un libro pensando en quien lo leerá.
-
-### Revisar antes de enviar
-
-Trátalo como una prueba de imprenta. Lee en voz alta, comprueba fechas y nombres, abre cada enlace, y pide a una persona que diga en un minuto a qué te dedicas después de mirar la página. Si no lo dice, el problema está en la página, no en la persona.
-
-Un error tipográfico en el currículum de quien ofrece corrección no es un detalle. No hace falta obsesionarse, pero sí dejar pasar un día y revisar de nuevo.
-
-### Versiones del currículum sin perder el control
-
-Adaptar para cada candidatura multiplica los archivos, y con ellos el riesgo de enviar el equivocado o de afirmar en uno algo que corregiste en otro. Mantén un documento base con todo lo que puedes sostener: fechas, tareas, resultados y la prueba de cada uno. De él salen las versiones, recortando y reordenando, nunca inventando.
-
-Nombra cada archivo enviado con tu nombre, el puesto y la fecha, y anota en una tabla a quién lo mandaste, qué muestras acompañaban y qué respondieron. Cuando te llamen semanas después, sabrás qué leyó la otra persona.
-
-Antes de enviar, abre el archivo exportado, no el editable. Comprueba que los enlaces funcionan desde una ventana sin tu sesión iniciada, que las propiedades del documento no muestran el nombre de otra empresa y que no quedan comentarios ni cambios sin aceptar.
-
-Revisa la base cada cierto tiempo, aunque no busques nada. Es más fácil anotar un logro la semana en que ocurre que reconstruirlo un año después, cuando ya no recuerdas la cifra ni conservas el correo que la respaldaba. Borra además lo que dejó de representarte: una muestra antigua y floja pesa en el juicio tanto como las buenas, y nadie te va a preguntar por lo que retiraste.
+También puedes usar la conversación para aprender. Pregunta qué pieza les pareció más útil y cuál no entendieron. Anota las respuestas el mismo día: son una segunda lectura gratuita de tu portafolio, y la próxima versión saldrá mejor si la incorporas con criterio, sin cambiarlo todo por la opinión de una sola persona.
 
 ## Ejemplo guiado
 
-### Caso 1: el currículum de Lucía, antes y después
+Todo lo que sigue es ficticio.
 
-Persona, trabajos y cifras son ficticios.
+### Caso 1: de cuarenta y dos archivos a cinco piezas
 
-**Antes** (fragmento de la primera página):
+**Paso 1, lector.** Sofía identifica a la directora de un sello de ficción breve que necesita una asistente para informes, seguimiento de correcciones y fichas.
 
-> «Lucía Barrios. Soltera, 29 años. Soy una persona apasionada por la lectura desde niña, muy responsable y con muchas ganas de aprender. Estudios primarios, secundarios, curso de informática, curso de atención al cliente».
+**Paso 2, inventario.** Agrupa los 42 archivos en once productos (muchos eran versiones). Anota de cada uno su parte.
 
-**Después:**
+**Paso 3, selección.** Elige: un informe de lectura sobre un manuscrito inventado; una corrección de un cuento propio con control de cambios; un cronograma de producción de una antología de ejercicio; una ficha de metadatos con dos sinopsis; una carta a un autor ficticio pidiendo reordenar capítulos. Descarta el diploma de un curso, las fotos de su biblioteca y dos ejercicios de ortografía: no demuestran juicio.
 
-> «Lucía Barrios — Metadatos y catálogo para publicaciones pequeñas
-> Correo · portafolio · ciudad
->
-> Describo libros y publicaciones para que se puedan encontrar: resúmenes, materias, palabras clave y coherencia entre formatos.
->
-> Proyectos
-> - Catálogo vecinal (proyecto propio, 40 títulos): fichas completas y prueba de búsqueda con una usuaria.
-> - Revisión de 12 registros incoherentes (ejercicio del programa): criterios documentados y registro de cambios.»
+**Paso 4, protección.** El cronograma original usaba nombres de compañeros; los sustituye por roles.
 
-Se quitó lo que no sirve a quien decide, se sustituyeron adjetivos por tareas y se distinguió proyecto propio de ejercicio.
+**Paso 5, reflexión.** Para el informe, escribe antes: «Realicé un informe detallado de la novela y recomendé rechazarla». Después: «Manuscrito ficticio de 180 páginas. El problema central es que el conflicto aparece en la página 70. Recomendé revisión y no rechazo porque la voz sostiene la lectura y el defecto es de orden. Descarté pedir recorte general: el texto sobrante está concentrado en los tres primeros capítulos. Si lo repitiera, incluiría un esquema de escenas para que la autora vea el hueco».
 
-### Caso 2: una muestra anotada
+El después permite a la directora evaluar si Sofía piensa como la necesita. El antes solo afirmaba que había trabajado.
 
-Todo el texto que sigue está inventado para la clase.
+### Caso 2: un manuscrito que se rechazó
 
-**Encargo.** Preparar la descripción de catálogo de un libro de una asociación de vecinos, máximo 80 palabras, para quien no conoce el barrio.
+El ejemplo pedido por el oficio es explicar por qué se rechazó un original y qué se propuso al autor. Mauricio Lagos, inventado, muestra una pieza así.
 
-**Rol.** Redacción y materias. El libro es de otra autora, que autorizó mostrar esta descripción y la original.
+**Contexto:** editorial ficticia de ensayo breve con un catálogo sobre ciudad y memoria. Original recibido: cuarenta páginas de crónicas sobre mercados, muy bien escritas. **Problema:** la editorial publica ensayos argumentados de unas cien páginas; el original es una colección sin tesis y con la mitad de extensión. **Decisión:** no rechazar en silencio ni pedir que lo alargue sin más. Mauricio redacta una carta que reconoce lo logrado, explica el desajuste con el catálogo y propone dos caminos: ampliar con un hilo argumental sobre la transformación de los mercados, para volver a presentarlo, o enviarlo a una revista de crónica. **Resultado:** en el ejercicio, el autor elige la primera vía. **Qué cambiaría:** la carta enumeraba cinco observaciones de estilo que no afectaban la decisión y distraían; las dejaría para una segunda conversación.
 
-**Antes:**
+La pieza muestra juicio de catálogo, comunicación respetuosa y capacidad de priorizar. Nótese que la carta se reconstruye sin ningún dato de un autor real.
 
-> «Un libro imprescindible y lleno de magia sobre nuestro querido barrio, que no puedes dejar de leer. Historias de siempre contadas con el corazón».
+### Caso 3: lo que casi salió mal
 
-**Después:**
+Sofía prepara una pieza de corrección sobre un cuento que corrigió para una amiga. El texto es bueno, la mejora es visible. Antes de incluirlo, pide permiso: la amiga responde que prefiere que no, porque piensa presentarlo a un concurso y publicarlo en abierto podría afectar las bases. Sofía rehace la pieza con un texto propio que contiene los mismos tipos de problema. Ha perdido una tarde y conservado una relación y su reputación.
 
-> «Doce relatos orales de vecinas y vecinos del barrio de la Estación, recogidos entre 2019 y 2022. Hablan de oficios desaparecidos, del mercado y de la llegada del tren. Incluye fotografías de álbumes familiares y un mapa dibujado a mano».
+### Caso 4: la pieza de producción
 
-**Razones.** El original no decía de qué trata el libro ni qué contiene. Los elogios no ayudan a decidir ni a buscar. La nueva versión responde qué es, quién habla, sobre qué temas y qué materiales incluye. Se consultó a la autora el periodo de recogida.
+Sofía quiere una pieza que muestre coordinación. Construye el calendario de una antología ficticia de ocho relatos, con lanzamiento en la semana cero. El plan inicial pone la corrección de pruebas en las semanas menos ocho a menos seis, el envío a imprenta en la menos cinco y la recepción de ejemplares en la menos dos.
 
-**Lo que harías distinto.** «Probaría las materias con dos lectores antes de cerrarlas; elegí “historia local” y no comprobé si la buscarían así».
+Introduce un incidente: dos autores devuelven tarde sus pruebas, diez días después de lo previsto. Sofía considera tres opciones. Acortar la corrección de pruebas, que aumenta el riesgo de erratas. Pedir a la imprenta un plazo más corto, que puede costar más y no está garantizado. Mover el lanzamiento dos semanas, que afecta a la presentación ya anunciada. Elige una solución mixta: cerrar en la fecha los seis relatos ya revisados, maquetar los dos atrasados en una tanda separada y reservar la semana de holgura que había dejado antes de imprenta.
 
-Esa última línea convierte una ficha en evidencia de criterio.
+La pieza incluye el calendario antes, el calendario después, el mensaje a los autores, el aviso a la persona de la imprenta y una nota final: «si la holgura no hubiera existido, habría propuesto mover el lanzamiento antes que recortar pruebas; el coste de una errata en portadilla es mayor que el de una fecha cambiada a tiempo». La frase deja ver una prioridad, y quien lee puede discrepar de ella con fundamento.
 
-### Caso 3: la respuesta en el mismo día
-
-Sigue siendo ficción. Una asociación cultural escribe a Lucía: «¿Puedes enseñarnos algo? Tenemos que describir treinta publicaciones antiguas». La primera vez que le ocurrió algo así tardó cuatro días y envió una carpeta entera. Ahora tiene el documento base.
-
-Lee el mensaje y subraya: describir, treinta, antiguas. Elige dos muestras: la corrección de registros incoherentes, porque habrá datos incompletos, y la ficha completa. Antepone la primera. Escribe:
-
-> «Hola. Adjunto dos muestras de una página: cómo ordené doce registros que no coincidían entre sí y una ficha completa. Con publicaciones antiguas suele faltar el año o la autoría; en la primera muestra explico cómo marqué lo que no pude confirmar. Si me envían tres ejemplos de las suyas, les diré qué podría describir y qué quedaría como dato desconocido».
-
-Antes de enviar abre el adjunto en el teléfono, comprueba que las muestras elegidas son de las marcadas como compartibles y anota en su registro qué envió y cuándo. No promete un plazo ni un precio que todavía no puede calcular. Pide una muestra del material, que es la información que le falta para calcularlos.
+Observa lo que esta pieza no hace: no asegura que la solución funcionaría en una imprenta real. Los plazos son inventados y así se declaran. Lo que demuestra es el método para decidir cuando el calendario se rompe.
 
 ## Práctica
 
-### Taller: currículum y portafolio
+### Taller: tu portafolio de editor
 
-**Materiales.** Tu `decision-de-ruta.md`, los trabajos del programa, los originales y permisos que tengas, un procesador de texto y una persona para la prueba de lectura.
+**Materiales.** Tu archivo de trabajos, `competencias-nivel.md`, tu rúbrica, la plantilla de declaración de uso de IA y un procesador de textos.
 
-**Tiempo.** Unas cuatro horas, sin contar la espera de permisos.
+**Tiempo.** Tres a cuatro horas, en dos sesiones.
 
-1. **Documento base (45 min).** Lista toda experiencia y proyecto con fecha, rol, entregable y prueba.
-2. **Inventario de muestras (30 min).** Diez candidatas, con su estado de permiso y de datos sensibles.
-3. **Peticiones (20 min).** Escribe las solicitudes de permiso que hagan falta. No muestres nada mientras no llegue respuesta.
-4. **Selección (15 min).** Cinco muestras que demuestren cosas distintas.
-5. **Anotaciones (100 min).** Una página por muestra con las cinco partes.
-6. **Currículum (40 min).** Una página, con logros y sin datos innecesarios.
-7. **Prueba de un minuto (10 min).** Otra persona mira y dice qué haces. Ajusta.
-8. **Revisión de archivos (10 min).** Texto seleccionable, alternativas en imágenes, metadatos limpios, enlaces que abren.
+1. **Lector (15 min).** Escribe destinatario, decisión que tomará y tres preguntas que hará.
+2. **Inventario (30 min).** Productos únicos, con fecha, tu parte y estado de derechos.
+3. **Selección (30 min).** Puntúa candidatas con tu rúbrica; elige cinco y anota descartes.
+4. **Protección (30 min).** Para cada pieza, permiso, anonimización o reconstrucción ficticia.
+5. **Casos (60 min).** Contexto, problema, decisión, resultado y aprendizaje.
+6. **Presentación e índice (20 min).**
+7. **Prueba de lectura (20 min).** Pide a alguien que, en tres minutos, diga qué sabes hacer. Si no coincide con tu intención, reordena.
 
-**Entregables.** `curriculo.md` o su PDF, `portafolio/muestra-01.md` a `muestra-05.md` y `portafolio/permisos.md` con una fila por muestra: origen, quién autoriza, alcance, fecha y si es pública o privada.
+**Entregables.** `portafolio-editor.md` (presentación, índice, cinco casos y criterio de selección) y la carpeta `piezas/` con los archivos nombrados y ordenados. Si hubo IA, `declaracion-uso-ia.md`.
 
 ## Ejercicios
 
-### 1. Adjetivos fuera
+### 1. Un lector, tres portafolios
 
-Reescribe cinco frases de tu currículum que contengan un adjetivo sobre ti.
+Describe qué cinco piezas elegirías para una directora editorial, un autor autopublicado y un comité de beca.
 
-**Criterio de aceptación:** cada frase nueva contiene un verbo, un objeto y algo verificable. **Pista:** pregunta «¿qué hice que me hace decir eso?».
+**Criterio de aceptación:** las selecciones difieren y cada diferencia se explica por la pregunta del lector. **Pista:** si las tres listas son idénticas, todavía no definiste al lector.
 
-### 2. Permiso preciso
+### 2. Reescribe una reflexión
 
-Redacta una solicitud de permiso para mostrar una cubierta en la que colaboraste con otras dos personas.
+Mejora: «Corregí el texto con mucho cuidado y quedó perfecto».
 
-**Criterio:** nombra qué, dónde, cuánto tiempo y créditos, y se dirige a quien puede autorizar. **Solución comentada:** puede haber más de un titular; la ilustración, la fotografía y el diseño pueden tener autorizaciones distintas.
+**Criterio:** nombra problema, decisión, alternativa y algo que cambiarías. **Solución comentada:** elimina «perfecto», que nadie puede comprobar, y añade un ejemplo concreto de marca y su razón.
 
-### 3. Anonimiza de verdad
+### 3. Anonimización difícil
 
-Toma un párrafo ficticio con nombre, barrio, oficio y año y transfórmalo para que nadie pueda identificar a la persona sin perder el problema editorial que quieres mostrar.
+Toma un fragmento inventado que mencione un pueblo, un oficio raro y un accidente famoso, y anonimízalo sin destruir su utilidad.
 
-**Criterio:** una persona que conozca el original no podría confirmar la identidad solo con tu versión. **Pista:** cambia la combinación, no solo el nombre.
+**Criterio:** una persona que conozca los datos originales no puede identificar al autor, y el problema editorial sigue siendo visible. **Pista:** no basta con cambiar nombres propios.
 
-### 4. Dos versiones
+### 4. Separa contribuciones
 
-Adapta tu currículum a una librería y a una editorial académica.
+Redacta la descripción de una antología hecha entre tres personas y una herramienta de IA.
 
-**Criterio:** cambian el perfil, el orden y las muestras; ningún hecho nuevo aparece. **Pista:** compara los verbos de ambos destinatarios.
+**Criterio:** cada contribución es inequívoca y la tuya no exagera ni se diluye. **Pista:** usa verbos en primera persona solo para lo que hiciste.
 
-### 5. La muestra imperfecta
+### 5. Prueba de tres minutos
 
-Anota un trabajo en el que cometiste un error y lo corregiste.
+Entrega tu portafolio a alguien que no conozca tu trabajo y pídele que responda qué puedes hacer y qué no queda claro.
 
-**Criterio:** explicas el error, cómo lo detectaste y qué haces ahora para prevenirlo, sin culpar a nadie. **Pista:** una tabla de comprobación nueva es una buena evidencia.
+**Criterio:** registras sus respuestas y haces al menos un cambio justificado. **Pista:** no expliques nada antes; el portafolio debe hablar solo.
+
+### 6. Un incidente en tu cronograma
+
+Toma un calendario de al menos seis hitos, introduce un retraso de dos semanas en uno de ellos y documenta tres respuestas posibles.
+
+**Criterio de aceptación:** cada respuesta indica qué se sacrifica (tiempo, coste, calidad o alcance), cuál eliges y por qué, y qué mensaje enviarías a quien se ve afectado. **Pista:** empieza por identificar qué hitos dependen del atrasado; los que no dependen de él pueden seguir avanzando. **Solución comentada:** si ninguna de tus respuestas tiene un coste visible, probablemente no has contado la holgura que consumes o has supuesto que alguien trabajará más rápido sin preguntarle.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Currículum de varias páginas sin foco | Se quiere mostrar todo | Elige según la ruta y guarda el resto en el documento base |
-| Muestras sin explicación | Se cree que el resultado habla solo | Añade encargo, rol, razones y límites |
-| Mostrar el manuscrito de un cliente | Se confunde haber trabajado con poder exhibir | Pide permiso o crea una muestra equivalente |
-| Anonimizar solo el nombre | No se piensa en la combinación de detalles | Cambia contexto y limpia metadatos del archivo |
-| Habilidades infladas | Miedo a parecer principiante | Declara el nivel real y enlaza con evidencia |
-| Enlaces rotos y archivos ilegibles | No se probó como lo verá otro | Abre en otro equipo y en teléfono antes de enviar |
+| Carpeta enorme sin guía | Se envía el archivo completo | Cinco piezas, índice y presentación |
+| Productos sin explicación | Se asume que hablan solos | Convierte cada uno en un caso breve |
+| Aparecen datos de un autor | Se olvida la confidencialidad | Permiso, anonimización o ficción |
+| «Hicimos» sin saber quién | Autoría difusa | Indica tu parte y la de otros |
+| Todo salió excelente | Autoelogio sin evidencia | Describe decisiones y lo que cambiarías |
+| Piezas viejas y distintas a lo que haces | Sin mantenimiento | Revisa y fecha periódicamente |
+| Enlaces que piden permisos | No se probó el acceso | Abre como visitante antes de enviar |
 
-El error más grave es el tercero, porque el daño recae sobre otra persona y puede tener consecuencias contractuales. Ante la duda, no muestres. Siempre puedes construir una muestra propia; la confianza de un autor, una vez perdida, es difícil de reconstruir.
+El error más grave es exponer material ajeno: el daño a la persona afectada no se deshace, y tu credibilidad como editor se apoya justamente en guardar confianza.
 
-El segundo es el más frecuente. Una carpeta de resultados sin notas deja a quien mira la tarea de adivinar qué hiciste, y casi nadie la asumirá.
+El segundo es presentar un ejercicio como encargo real. Un original ficticio bien declarado es evidencia honesta; el mismo original presentado como contrato es una falsedad que invalida todo lo demás.
 
 ## Autoevaluación
 
-**1. ¿Qué pregunta responde el portafolio que el currículum no puede responder?**
+**1. ¿Qué diferencia un portafolio de un archivo?**
 
 <details><summary>Respuesta</summary>
 
-Cómo trabajas: qué decisiones tomas, con qué criterio y con qué límites. El currículum dice qué has hecho; el portafolio permite examinarlo.
+El archivo guarda todo; el portafolio selecciona según un lector y explica cada pieza. La selección y la reflexión son parte de la evidencia.
 
 </details>
 
-**2. ¿Puedes mostrar un texto que corregiste para un empleador?**
+**2. ¿Por qué elegir piezas de competencias distintas?**
 
 <details><summary>Respuesta</summary>
 
-Solo si quien puede autorizarlo lo permite y sin exponer datos de terceros. Depende del contrato, de los acuerdos de confidencialidad y de la ley aplicable. Si no, crea una muestra equivalente.
+Porque cinco variantes de la misma tarea demuestran una sola cosa. Repartir permite al lector ver el alcance del perfil.
 
 </details>
 
-**3. ¿Por qué no basta con cambiar el nombre para anonimizar?**
+**3. ¿Basta cambiar el nombre del autor para anonimizar?**
 
 <details><summary>Respuesta</summary>
 
-Porque la combinación de lugar, oficio, fechas y hechos puede identificar igual, y el archivo puede conservar metadatos, comentarios o historial con la identidad.
+No. Título, lugar, argumento o detalles singulares pueden identificarlo. Si la historia es reconocible, hace falta reconstruir o pedir permiso.
 
 </details>
 
-**4. Convierte «apasionada por el detalle» en una línea de currículum.**
+**4. ¿Qué aporta escribir las alternativas descartadas?**
 
 <details><summary>Respuesta</summary>
 
-Por ejemplo: «Revisé las referencias cruzadas y el índice de un manual de 120 páginas y entregué una lista de 17 discrepancias». Solo es válida si ocurrió y puede mostrarse el registro.
+Muestran que hubo una decisión y con qué criterio se tomó, que es justamente lo que el producto final no revela.
 
 </details>
 
-**5. ¿Qué diferencia hay entre adaptar y falsear?**
+**5. ¿Cómo presentas un trabajo colectivo?**
 
 <details><summary>Respuesta</summary>
 
-Adaptar es seleccionar, ordenar y nombrar de forma pertinente hechos reales. Falsear es añadir experiencia, herramientas o niveles que no puedes sostener.
+Con el contexto del equipo y la descripción exacta de lo tuyo, sin atribuirte el resto ni esconder tu parte.
 
 </details>
 
-**6. ¿Por qué incluir una muestra con un error corregido?**
+**6. ¿Cuándo un ejercicio de clase es evidencia válida?**
 
 <details><summary>Respuesta</summary>
 
-Porque demuestra que detectas problemas, respondes por ellos y ajustas tu método, algo que un conjunto de resultados impecables no permite ver.
+Cuando muestra un método sobre un problema realista, está declarado como ejercicio con material ficticio o propio y corresponde a la competencia que se afirma.
 
 </details>
 
-**7. ¿Qué harías si un autor retira el permiso?**
+**7. ¿Por qué mostrar un presupuesto ficticio y no uno real?**
 
 <details><summary>Respuesta</summary>
 
-Retirar la muestra de todo lo que controlas, actualizar el registro de permisos, avisar de que no puedes recuperar copias ya enviadas y sustituirla por una muestra creada.
+Porque las cifras reales pueden ser confidenciales. El ficticio muestra la lógica y los supuestos, que es lo que se evalúa.
 
 </details>
 
@@ -408,75 +377,86 @@ Retirar la muestra de todo lo que controlas, actualizar el registro de permisos,
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Currículum | résumé, CV | Resumen selectivo de experiencia orientado a un destinatario. |
-| Portafolio | portfolio | Selección de trabajos explicados que muestra lo que sabes hacer. |
-| Muestra anotada | annotated sample | Trabajo acompañado de encargo, rol, decisiones y límites. |
-| Anonimizar | anonymize | Eliminar o alterar datos que permiten identificar a personas. |
-| Confidencialidad | confidentiality | Obligación de no divulgar información recibida en un trabajo. |
-| Metadatos de archivo | file metadata | Datos ocultos sobre autor, fechas o cambios de un documento. |
-| Documento base | master document | Registro completo del que salen las versiones adaptadas. |
-| Texto alternativo | alt text | Descripción de una imagen para quien no puede verla. |
+| Portafolio | portfolio | Selección comentada de trabajos que sostiene afirmaciones de competencia. |
+| Pieza de portafolio | artifact | Producto o registro incluido como evidencia. |
+| Caso | case study | Presentación de una pieza con contexto, problema, decisión y resultado. |
+| Anonimización | anonymization | Eliminación de datos que permitan identificar a una persona u obra. |
+| Contribución | contribution | Parte que una persona o herramienta aportó a un trabajo compartido. |
+| Criterio de selección | selection criterion | Razón por la que una pieza se incluye o se descarta. |
+| Reflexión | reflection | Análisis propio de las decisiones tomadas y de lo que se cambiaría. |
+| Versionado | versioning | Registro numerado y fechado de los cambios de un documento. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un currículum de una página y un portafolio de cinco muestras anotadas con registro de permisos.
+El artefacto es `portafolio-editor.md`: cinco evidencias con su reflexión y el criterio de selección.
 
-**Lista de verificación**
+Lista de verificación:
 
-- El currículum cabe en una página y abre con una línea clara sobre lo que ofreces.
-- No contiene datos personales innecesarios ni afirmaciones que no puedas sostener.
-- Hay cinco muestras que demuestran cosas distintas.
-- Cada una tiene encargo, rol, antes, después, razones y límite.
-- El registro de permisos cubre todas y distingue públicas de privadas.
-- Los archivos se abren, tienen texto seleccionable y alternativas para imágenes.
-- Otra persona dice en un minuto a qué te dedicas.
+- El destinatario y la decisión están escritos.
+- Cinco piezas cubren competencias distintas.
+- Cada una tiene contexto, problema, decisión, resultado y aprendizaje.
+- Tu contribución es inequívoca.
+- Ninguna expone material ajeno sin permiso.
+- El material ficticio está señalado.
+- El uso de IA está declarado.
+- Los archivos se abren sin tu cuenta y tienen nombres descriptivos.
+- Hay criterio de selección y descartes anotados.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de tareas sin muestras o muestras sin permiso |
-| Suficiente | Currículum claro y cinco muestras anotadas con permisos |
-| Sólido | Además, muestras complementarias, límites reconocidos, archivos accesibles y versiones adaptadas sin falsear |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Selección | Acumulación | Cinco piezas pertinentes | Justifica descartes y orden |
+| Reflexión | Descripción del producto | Decisión y aprendizaje | Alternativas y supuestos frágiles |
+| Integridad | Autoría difusa o datos expuestos | Autoría clara y datos protegidos | Declara límites y permisos |
+| Acceso | Confuso o no abre | Índice y nombres claros | Accesible y fechado |
 
 ## Límites
 
-Las convenciones de currículum cambian mucho: extensión, fotografía, datos personales y orden varían por país, sector e institución. Algunos procesos usan formularios o sistemas que leen los archivos de forma automática, con reglas que no conocerás por completo. Un buen portafolio mejora la comprensión de tu trabajo, pero no garantiza respuesta, entrevista ni encargo.
+Un portafolio muestra lo que escogiste; no prueba cómo trabajas bajo presión continuada ni cómo tratas a un equipo. Para eso hacen falta referencias, conversación y, a veces, una prueba. Tampoco garantiza contratación ni ingresos: las expectativas cambian entre países, sellos y puestos, y conviene preguntar qué se pide en cada caso.
 
-Las cuestiones de titularidad de los trabajos dependen del contrato y de la ley aplicable. Esta clase no es asesoría legal. El tratamiento de datos personales está regulado en muchos países.
+La forma también varía. En algunos entornos se prefiere un documento breve; en otros, un sitio o una carpeta compartida; en muchos, nadie pide portafolio y lo valoran cuando lo ofreces de forma concisa.
 
-Si usas inteligencia artificial para redactar, revisa que no introduzca logros, cifras o habilidades que no tienes, algo que ocurre con facilidad. No subas a una herramienta textos de clientes sin autorización. Si una muestra incluye material generado con IA, dilo.
+Sobre derechos: publicar una pieza puede afectar bases de concursos, contratos de exclusividad o la primera publicación de un texto. Revisa antes; la respuesta depende de cada contrato y de la ley aplicable, y esto no es asesoría legal. Sobre datos personales: nombres, correos y opiniones sobre autores son información sensible que no corresponde mostrar.
 
-### Preguntas frecuentes
+Sobre inteligencia artificial: no subas manuscritos ajenos a un servicio externo para que te ayude a resumirlos. Las condiciones de cada servicio cambian y la confidencialidad del original no es tuya para ceder. Verifica vigencia antes de usar cualquier herramienta.
 
-**No tengo experiencia pagada. ¿Qué pongo?** Proyectos propios, ejercicios rigurosos y colaboraciones, llamados por su nombre. La honestidad sobre su carácter no les quita valor como evidencia.
+Sobre accesibilidad: describe las imágenes, no confíes en el color y ofrece texto seleccionable.
 
-**¿Y si mi ruta es de trato con personas?** Muestra el plan de una actividad, los materiales, lo que ocurrió y lo que cambiarías. Protege siempre la identidad de participantes y, si son menores, pide las autorizaciones que correspondan.
+### ¿Puedo incluir trabajos hechos sin pago?
 
-**¿Debo incluir trabajos ajenos a la edición?** Sí, si demuestran una habilidad pertinente, como manejar datos o atender al público, y lo explicas en una línea.
+Sí, si tienes derecho a mostrarlos y se describen con exactitud. El pago no hace más o menos verdadera una competencia; la autoría clara, sí.
 
-**¿Conviene publicar el currículum en la web?** Puedes publicar una versión sin teléfono ni datos de ubicación precisos. Recuerda que lo publicado puede copiarse y reutilizarse, y que retirarlo no borra las copias. La versión completa envíala a quien la pida.
+### ¿Cuánto debe ocupar?
 
-**¿Qué hago si me piden una prueba sin pago?** Una prueba breve y acotada para evaluar es frecuente en algunos procesos; un encargo real disfrazado de prueba no lo es. Pregunta la extensión, el uso que se hará del resultado y si se publicará. Puedes proponer un límite de páginas o una prueba pagada, y puedes decir que no.
+No hay una extensión obligatoria. Como orientación de trabajo, una presentación breve, cinco casos de media a una página y los archivos anexos suelen bastar. Lo que sobre irá a un anexo que el lector puede no abrir, y conviene escribirlo sabiendo eso: la información decisiva no puede vivir solo allí.
+
+### ¿Debo incluir una pieza que salió mal?
+
+Puede ser valiosa si el fallo está analizado y ya no expone a nadie. Un caso en que un cambio de último minuto produjo un error, seguido del control que añadiste, muestra madurez. No la uses si el fallo implica responsabilidad de terceros o si no puedes contarlo sin culpar.
+
+### ¿Qué pasa si no tengo ninguna experiencia real?
+
+Construye casos ficticios con problemas realistas y dilo. Un método visible sobre material inventado permite a quien lee juzgar tu criterio, y es mejor que una lista de afirmaciones.
 
 ## Fuentes
 
-- World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: la alternativa textual para contenido no textual y los mínimos de contraste en materiales digitales. (oficial, consultada el 2026-12-27)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: que la protección alcanza a la expresión y que usar obra ajena requiere autorización en los casos previstos. (oficial, consultada el 2026-12-27)
-- Editorial Freelancers Association y Chartered Institute of Editing and Proofreading, orientaciones profesionales. Qué respalda: la práctica de documentar alcance, confidencialidad y muestras en el trabajo editorial. (sugerida, no consultada en esta versión)
-- Austin Kleon, Show Your Work! Qué respalda: la idea de mostrar el proceso y las decisiones, no solo el resultado. (sugerida, no consultada en esta versión)
+- F. Leon Paulson, Pearl R. Paulson y Carol A. Meyer, «What makes a portfolio a portfolio?», *Educational Leadership*, 1991. Qué respalda: el portafolio como colección seleccionada con reflexión del propio autor (sugerida, no consultada en esta versión).
+- John Zubizarreta, *The Learning Portfolio: Reflective Practice for Improving Student Learning*. Qué respalda: la relación entre evidencia, reflexión y colaboración en portafolios de aprendizaje (sugerida, no consultada en esta versión).
+- Donald A. Schön, *The Reflective Practitioner*, Basic Books, 1983. Qué respalda: la reflexión sobre la acción como forma de aprender del trabajo profesional (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: alternativas de texto, uso del color y documentos perceptibles (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase continúa Elegir una ruta de especialización y se apoya en el bloque de evaluación, portafolio y simuladores y en las clases sobre derechos. El registro de permisos que abres aquí es un ensayo del inventario de derechos del proyecto final.
+Este portafolio reúne evidencias de Corrección y edición profesional y de Editorial tradicional y cargos, y se apoya en Rúbricas de evidencia para elegirlas. Autoevaluación y coevaluación te dará una segunda lectura; Certificación interna de competencias lo tomará como insumo principal.
 
-La siguiente clase, Búsqueda de trabajo y freelance en edición, usa estas piezas para buscar oportunidades, presentar una propuesta y definir con claridad qué incluye y qué no.
+El siguiente paso es Portafolio profesional del escritor. La lógica es la misma, pero la pregunta cambia: ya no se trata de mostrar decisiones sobre textos ajenos, sino de mostrar una voz y un proceso propios. Guarda tus criterios de selección para compararlos.
 
 ---
 
 <div align="center">
 
-**[← Clase 50.02](../../50/02/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.04 →](../../50/04/README.md)**
+**[← Clase 50.02](../../50/02/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.04 →](../../50/04/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

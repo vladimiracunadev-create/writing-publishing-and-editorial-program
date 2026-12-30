@@ -1,357 +1,401 @@
 <div align="center">
 
-# 📗 Clase 43.10 — Estudios poscoloniales
+# 📗 Clase 43.10 — Estadística básica para decisiones editoriales
 
-**Bloque 43 · Crítica y teoría literaria · clase 10 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 10 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.09](../../43/09/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.11 →](../../43/11/README.md)**
+**[← Clase 43.09](../../43/09/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.11 →](../../43/11/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Feminismo y estudios de género preguntaste quién habla, quién es mirado y quién calla dentro de una casa. Ahora harás las mismas preguntas a una escala mayor: la de las relaciones entre imperios y colonias y sus consecuencias. Traes de Narratología las categorías de voz y focalización, y de Crítica marxista y sociología de la literatura la idea de que la circulación de un libro depende de instituciones con poder desigual.
+En las clases anteriores mediste, organizaste y graficaste. Muchas veces aparecieron diferencias: más clics en un correo, más páginas leídas en una semana, un título que vende algo más que otro. Ahora aprendes a preguntar si esas diferencias significan algo. No hace falta ser matemático. Basta con sumar, dividir, ordenar y razonar.
 
-El caso conductor es este. Héctor Riquelme, personaje inventado, prepara una antología escolar sobre viajes. Ha elegido la página de un viajero ficticio que describe un valle y quiere acompañarla con preguntas de comprensión. Una profesora del equipo le propone añadir un texto escrito desde el valle. Estas son las dos piezas, ambas inventadas para la clase.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Su editora ficticia, Lucía Paredes, ve que un título vendió este mes un 20 % más que su promedio. La gerencia propone duplicar la promoción. Lucía revisa los últimos seis meses y descubre que el título suele subir y bajar en ese margen sin que nadie haga nada. El dato es cierto; la señal, no está clara.
 
-El viajero, supuestamente hacia 1870:
-
-> «Los naturales de este valle viven como han vivido siempre, sin noción del tiempo ni del provecho. Nos ofrecieron un caldo amargo. El agua del río, que ellos no saben aprovechar, haría la fortuna de cualquier hombre industrioso».
-
-Una habitante del mismo valle, ficticia, en una memoria escrita décadas después:
-
-> «Mi abuela contaba las lunas para abrir la acequia y sabía qué familia regaba cada noche. A los señores que llegaron con sus aparatos les dimos caldo de ortiga, que es lo que se da al que viene con fiebre. Preguntaron mucho por el río. No preguntaron de quién era».
-
-Vas a producir `analisis-poscolonial.md`: el análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación.
+Vas a producir `cuaderno-estadistica.md`: un **cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir**. Todos los números de los ejemplos son inventados.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Explicar qué estudian los enfoques poscoloniales y en qué se diferencian de la historia del colonialismo.
-2. Analizar en un texto cómo se construye a quien es representado como «otro».
-3. Usar con precisión los conceptos de orientalismo, hibridez, mímica y subalternidad, con sus autores.
-4. Examinar las decisiones sobre lengua, glosa y traducción.
-5. Relacionar un texto con sus condiciones de producción y circulación.
-6. Reconocer las diferencias entre contextos regionales y evitar generalizaciones sobre culturas.
+1. Calcular e interpretar media, mediana, rango, desviación típica y porcentajes con su base.
+2. Describir la variabilidad normal de una serie antes de juzgar un cambio.
+3. Diferenciar muestra y población y explicar por qué una muestra pequeña es inestable.
+4. Separar correlación de causalidad y proponer explicaciones alternativas.
+5. Reconocer la regresión a la media y los sesgos de selección en decisiones editoriales.
+6. Redactar una conclusión con su grado de incertidumbre, o decidir no concluir.
 
 ## Por qué importa
 
-Una parte muy grande de lo que se ha leído sobre muchos lugares del mundo lo escribieron personas de fuera, en lenguas de fuera y para lectores de fuera. Esas descripciones informaron, y a la vez fijaron imágenes que siguen activas en libros de texto, guías, novelas y campañas. Saber leerlas es parte del oficio de quien edita.
+Las cifras de una editorial pequeña son pequeñas. Con veinte, cincuenta o doscientos ejemplares al mes, el azar mueve mucho: un pedido de un colegio, un feriado, un comentario en la radio. Quien trata cada movimiento como señal cambia de estrategia cada semana y no aprende nada. Quien ignora todos los movimientos se entera tarde de los reales.
 
-También la industria del libro tiene geografía. Desde dónde se publica en una lengua, qué autores se traducen, a través de qué idioma intermedio y con qué nombre se venden son decisiones que condicionan lo que un lector cree saber de una literatura.
+La estadística básica no elimina la incertidumbre. La hace visible y permite decidir de manera proporcionada.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Voz | Quién tiene autoridad para describir | Fija qué versión pasa por saber |
-| Representación del otro | Rasgos que definen por carencia o exotismo | Construye jerarquías |
-| Lengua | Qué idioma se usa, qué se glosa | Decide quién es el lector de casa |
-| Circulación | Editoriales, premios, traducción | Determina qué llega y cómo |
-| Hibridez | Formas nacidas del contacto | Evita pensar culturas puras |
-| Contexto regional | Historias coloniales distintas | Impide una teoría única para todo |
+| Media y mediana | Dos formas de centro | Un extremo puede engañar |
+| Dispersión | Cuánto se alejan los valores | Define lo que es normal |
+| Muestra | Parte que representa | Poca muestra, mucha inestabilidad |
+| Correlación | Dos cosas varían juntas | No prueba causa |
+| Regresión a la media | Lo extremo suele ser seguido de algo menos extremo | Evita atribuir méritos falsos |
+| Incertidumbre | Lo que no sabemos | Orienta decisiones reversibles |
 
 ## La idea, paso a paso
 
-### Qué significa «poscolonial»
+### Describir antes de concluir
 
-La palabra tiene dos usos. En un sentido cronológico, designa lo que viene después de la independencia de una colonia. En el sentido teórico que aquí interesa, designa un conjunto de enfoques que estudian cómo las relaciones coloniales han configurado discursos, identidades y textos, antes y después de las independencias. El prefijo «pos» no afirma que esas relaciones hayan terminado.
+El primer trabajo es **describir**: cuántos datos hay, de qué periodo, cuál es el centro, cuánto se dispersan y qué valores raros aparecen. Solo después se **infiere**, es decir, se intenta decir algo más allá de los datos observados. Muchos errores vienen de saltarse el primer paso.
 
-Es un campo de estudios heterogéneo, desarrollado con fuerza desde finales de los años setenta, con antecedentes muy anteriores. Entre ellos están Frantz Fanon, que en *Piel negra, máscaras blancas* (1952) y *Los condenados de la tierra* (1961) analizó los efectos del colonialismo en la subjetividad y la violencia de la situación colonial, y Aimé Césaire, con su *Discurso sobre el colonialismo*.
+Ordena los valores y míralos. Dibuja una serie en el tiempo. A menudo una lista de seis números y una línea muestran lo que un promedio esconde.
 
-### Orientalismo y la fabricación del otro
+### La media
 
-*Orientalismo* (1978), de Edward Said, es la obra que más a menudo se señala como fundacional. Said sostuvo que un conjunto de saberes, textos e instituciones europeos construyeron una imagen de «Oriente», sobre todo del mundo árabe e islámico, como opuesto a «Occidente», y que ese saber estuvo ligado al ejercicio del poder. El argumento no es solo que algunas descripciones fueran falsas, sino que formaban un sistema que se citaba a sí mismo.
+La **media** aritmética es la suma dividida entre el número de casos. Las ventas mensuales inventadas de un título, 80, 110, 95, 130, 90 y 105, suman 610; su media es 610 / 6, unos 101,7.
 
-La tesis ha sido influyente y discutida: se le ha reprochado tratar de manera demasiado uniforme una tradición erudita muy diversa, centrarse en Gran Bretaña, Francia y Estados Unidos y conceder poco espacio a las respuestas de los representados. En obras posteriores, como *Cultura e imperialismo*, Said propuso una **lectura en contrapunto**: leer una obra metropolitana teniendo presentes las historias coloniales que la sostienen y que ella apenas menciona.
+La media resume bien cuando los valores están repartidos de forma parecida alrededor del centro. Es sensible a los extremos. Tampoco representa un caso real: ningún mes vendió 101,7 ejemplares.
 
-Para analizar la construcción del otro, mira cosas muy concretas. ¿Tiene nombre o es «los naturales»? ¿Actúa o es parte del paisaje? ¿En qué tiempo verbal se le describe? ¿Se le define por lo que no tiene? El viajero usa un presente intemporal, «viven como han vivido siempre», que borra la historia; define por carencia, «sin noción del tiempo ni del provecho»; y presenta el agua como desaprovechada, lo que prepara una justificación para que otro la tome. Tres operaciones visibles en tres frases.
+### La mediana
 
-El texto de la habitante desmiente la primera carencia con un dato de calendario y de organización del riego, y cambia el sentido del caldo. No hace falta decidir quién tiene razón en una disputa histórica que es inventada. Basta ver que el segundo texto muestra un saber donde el primero declaraba un vacío.
+La **mediana** es el valor del centro cuando los datos están ordenados. En la serie anterior, ordenada, 80, 90, 95, 105, 110, 130, hay un número par de datos, así que la mediana es el promedio de los dos centrales, (95 + 105) / 2 = 100.
 
-![Comparación entre la descripción de un viajero que mira desde fuera y la de un habitante del lugar que escribe desde dentro](../../../assets/diagramas/clases/43-10-2.svg)
+Su virtud se ve cuando hay un extremo. Supón meses con 20, 22, 23, 25 y 400, porque en el último una institución hizo un pedido grande. La media es 490 / 5 = 98, que no describe ningún mes corriente. La mediana es 23.
 
-La comparación resume el contraste entre las dos piezas. Sostiene que la posición de quien escribe cambia qué se ve y qué se da por inexistente. La figura deja de valer si se convierte en regla: hay visitantes atentos que escuchan y habitantes que miran a sus vecinos con desprecio, y entre «dentro» y «fuera» hay muchas posiciones, como la de quien volvió tras años en la metrópoli o la de quien escribe en la lengua aprendida del colonizador.
+![Comparación de cómo un solo mes excepcional arrastra la media mientras la mediana casi no cambia en la misma serie de ventas](../../../assets/diagramas/clases/43-10-1.svg)
 
-### Cómo mira un relato de viaje
+La comparación muestra dos centros que responden preguntas distintas. La media sirve para totales: media por meses da el volumen. La mediana describe un mes típico. Sostiene la recomendación de mirar ambas y, si difieren mucho, explicar por qué. Deja de valer con muy pocos datos: con tres valores ni media ni mediana dicen mucho.
 
-El relato de viaje merece atención propia, porque fue uno de los géneros con los que Europa se contó el resto del mundo y porque sigue vivo. Mary Louise Pratt, en *Ojos imperiales* (1992), estudió relatos de exploración y viaje y propuso el concepto de **zona de contacto**: el espacio social donde culturas separadas por historia y geografía se encuentran en condiciones muy desiguales. Llamó la atención sobre figuras de viajero que se presentan como mero observador inocente mientras su mirada ordena, mide y evalúa.
+### La dispersión: rango y desviación
 
-Hay rasgos que puedes buscar en cualquier relato de este tipo. El primero es la vista desde lo alto: el narrador sube a un punto, abarca el paisaje y lo describe como algo disponible. El segundo es la desaparición de los intermediarios: guías, porteadores, intérpretes y anfitriones, sin quienes el viaje no habría sido posible, apenas se mencionan. El tercero es el catálogo, que convierte plantas, animales, costumbres y personas en una misma lista de curiosidades. El cuarto es la anticipación del provecho: minas, tierras, mercados.
+La **dispersión** dice cuánto se separan los datos entre sí. El **rango** es el máximo menos el mínimo: en la primera serie, 130 − 80 = 50. Es fácil, pero depende solo de dos valores.
 
-Nuestro viajero cumple el cuarto con claridad. Falta saber cómo supo que el caldo era amargo: alguien lo preparó y se lo dio. Esa persona es un sujeto escondido en «nos ofrecieron», sin nombre ni sexo ni motivo. Recuperar a los sujetos escondidos en las frases impersonales o colectivas es una de las operaciones más productivas y más fáciles de enseñar.
+La **desviación típica** resume la distancia habitual a la media. Se calcula promediando los cuadrados de las diferencias con la media y tomando la raíz; en una muestra se divide por el número de casos menos uno. Para la serie anterior es de unos 17,5. La hoja de cálculo la obtiene con la función de desviación estándar de muestra. No necesitas calcularla a mano, sí saber leerla: si la media es unos 102 y la desviación unos 18, un mes de 120 está dentro de lo habitual.
 
-Ningún rasgo aislado condena un texto. Un geólogo que sube a una cumbre para dibujar un valle está haciendo su trabajo. El análisis muestra cómo se combinan los rasgos y qué relación proponen entre quien mira y lo mirado.
+Un complemento útil es el **rango intercuartílico**, la amplitud del tramo central donde cae la mitad de los datos. Resiste los extremos mejor que el rango.
 
-### Las dos preguntas sobre la voz
+### El caso del 20 %
 
-El análisis empieza por la voz. El viajero habla en un «nosotros» que incluye a su lector y excluye a los descritos. Presume que su lector entiende «provecho» como él. La habitante dice «mi abuela», «les dimos», y se dirige a alguien que no conoce el caldo de ortiga, porque lo explica. Las dos voces escriben para fuera, de maneras distintas.
+El ejemplo del temario. La media es 101,7. Un mes de 122 ejemplares es un 20 % superior. La desviación típica es 17,5, así que 122 queda a algo más de una desviación por encima. En la propia historia ya hubo 130. No hay señal clara: la subida es compatible con la variación normal.
 
-Gayatri Chakravorty Spivak planteó en un ensayo muy citado, «¿Puede hablar el subalterno?», una duda que conviene no simplificar. El término **subalterno**, tomado de Gramsci a través del grupo de Estudios Subalternos de la India, designa posiciones sin acceso a la representación. La pregunta no es si esas personas emiten sonidos, sino si las condiciones permiten que lo que dicen sea escuchado como tal, sin que otro, incluido el intelectual bien intencionado, lo sustituya.
+No significa que no haya pasado nada. Significa que este dato solo no permite saberlo. Para tener una señal harían falta, por ejemplo, varios meses seguidos por encima, o un salto muy superior al rango habitual, o una causa identificada y comprobable.
 
-Aplicado a tu trabajo: incluir un texto «desde dentro» no resuelve el problema por sí solo. La memoria de la habitante está escrita, en una lengua determinada, décadas después, por alguien que pudo escribir. La abuela sigue sin hablar en primera persona. Y quien selecciona el fragmento para la antología también habla por ambas.
+![Secuencia de preguntas para decidir si un cambio merece atención: tamaño, variación habitual, repetición, causa plausible y costo de equivocarse](../../../assets/diagramas/clases/43-10-2.svg)
 
-### Reescribir desde el margen
+La secuencia recorre las preguntas previas. La conclusión que sostiene es que el porcentaje solo no dice nada sin historia. Deja de valer cuando hay un cambio conocido y enorme, como un título adoptado por un programa de lectura: ahí la causa se conoce y la serie anterior deja de ser referencia.
 
-Una de las respuestas literarias más estudiadas es la **reescritura**: volver a una obra muy conocida para contarla desde quien en ella apenas tenía voz. La novelista Jean Rhys, en *Ancho mar de los Sargazos* (1966), dio historia y voz a la mujer encerrada en el desván de *Jane Eyre*, de Charlotte Brontë, una mujer procedente del Caribe. Las distintas reelaboraciones del personaje de Calibán, de *La tempestad* de Shakespeare, son otro caso; el escritor cubano Roberto Fernández Retamar lo convirtió en figura para pensar la cultura latinoamericana en su ensayo *Calibán*, de 1971.
+### Variabilidad aleatoria en cuentas pequeñas
 
-La reescritura es crítica hecha ficción. Muestra, por contraste, qué daba por supuesto el original: quién podía tener pasado, a quién se le entendía al hablar, qué era una locura y qué una explicación. No cancela la obra anterior; la vuelve legible de otra manera, y depende de ella.
+Cuando cuentas sucesos, como ventas sueltas, el azar tiene un tamaño aproximado. En muchos fenómenos de conteo independientes, la variación típica es del orden de la raíz cuadrada del número esperado. Si vendes alrededor de 100 ejemplares, fluctuaciones de unos 10 son corrientes; con 16, fluctuaciones de unos 4, que en porcentaje es un 25 %. Por eso los porcentajes de una venta pequeña saltan tanto. Es una aproximación y supone sucesos independientes: un pedido de cuarenta ejemplares de una sola escuela la rompe, porque no son cuarenta decisiones independientes.
 
-Para analizar una, compara tres cosas: qué personaje gana voz, qué hechos conservados cambian de sentido y qué nuevas ausencias aparecen, porque toda versión deja a alguien fuera. La clase Intertextualidad y teoría del canon dará más herramientas, y en la práctica de escribir recuerda que reutilizar obras ajenas tiene límites de derecho de autor que dependen de la ley aplicable y de si la obra está en dominio público.
+Esa es una de las lecciones más importantes: cuenta **decisiones**, no solo unidades. Cien ejemplares de un pedido son un solo acto.
 
-### Ambivalencia, mímica e hibridez
+### Muestra y población
 
-Homi K. Bhabha, en *El lugar de la cultura* (1994), insistió en que el discurso colonial no es un bloque seguro de sí. Es **ambivalente**: necesita que el colonizado sea distinto y a la vez que se le parezca, que aprenda sus modales pero no del todo. A esa imitación incompleta la llamó **mímica**, y observó que puede resultar inquietante para el poder, porque devuelve una imagen deformada.
+La **población** es el conjunto del que quieres hablar y la **muestra** lo observado. Al preguntar a 20 lectores, el resultado cambiaría mucho si preguntaras a otros 20. Con 2.000 elegidos al azar, cambiaría poco. El tamaño reduce el azar, pero no corrige sesgos: 2.000 voluntarios entusiastas siguen siendo voluntarios entusiastas, como viste en los estudios de lectura.
 
-El concepto de **hibridez** designa las formas que surgen del contacto y que no son simple suma de dos culturas puras. Es útil contra la idea de esencias intactas. Se le ha criticado, cuando se usa sin cuidado, que celebra la mezcla y olvida la violencia y la desigualdad en que se produjo.
+Con muestras pequeñas, informa el número de casos junto al porcentaje: «6 de 10» dice más que «60 %».
 
-En Cuba, Fernando Ortiz había propuesto en 1940 la palabra **transculturación** para describir un proceso de pérdidas, adquisiciones y creaciones en el contacto entre culturas, frente a la idea de una simple «aculturación». Ángel Rama la llevó a la crítica literaria en *Transculturación narrativa en América Latina*. Es un buen ejemplo de que la reflexión sobre estos problemas no empezó en las universidades anglosajonas.
+### Porcentajes, puntos y tasas
 
-### La traducción como relación de poder
+Un porcentaje necesita base. Si las devoluciones suben del 10 % al 15 %, son cinco **puntos** porcentuales y un 50 % más en términos relativos. Los promedios de porcentajes suelen engañar: para la tasa global de dos títulos, suma devoluciones y entregas y divide, no promedies las dos tasas. Con entregas de 1.000 y 100 y devoluciones de 100 y 40, la tasa global es 140 / 1.100, cerca de 12,7 %, no el promedio de 10 % y 40 %, que sería 25 %.
 
-Traducir mueve un texto entre lenguas que no pesan lo mismo en el mercado internacional. Una obra escrita en una lengua con mucha industria editorial circula con más facilidad que una escrita en una lengua con poca, y a veces la segunda llega a otras solo después de pasar por la primera. Cada paso intermedio añade decisiones que el lector final no ve.
+### Correlación
 
-Hay dos tentaciones opuestas al traducir desde lo lejano. Una alisa todo lo extraño para que se lea como si hubiera nacido en la lengua de llegada. La otra conserva o exagera la rareza y convierte el texto en una vitrina de exotismo. El teórico Lawrence Venuti discutió la primera con la idea de la **invisibilidad del traductor** y defendió estrategias que dejen notar que hay una traducción. Su propuesta también se debate: la extrañeza puede resistir la asimilación o puede reforzar la imagen de un otro incomprensible.
+Dos variables están **correlacionadas** cuando tienden a moverse juntas: suben a la vez o una sube cuando la otra baja. El **coeficiente de correlación** resume la fuerza de una relación lineal en una escala de menos uno a uno; la hoja lo calcula. Un valor alto no dice que una cause la otra y uno cercano a cero no dice que no haya relación, porque puede ser curva. Mira siempre la nube de puntos.
 
-Para el analista, las preguntas son observables: ¿figura el nombre de quien tradujo?, ¿se declara el idioma de partida?, ¿hay prólogo que presente al autor como individuo o como muestra de su país?, ¿qué se ha glosado? Cuando una cubierta anuncia «la voz de todo un pueblo», está pidiendo a una sola persona que represente a millones, algo que rara vez se pide a un autor de una metrópoli.
+### Causa: las explicaciones alternativas
 
-### La lengua
+Supón que los libros con más reseñas venden más. Puede que las reseñas causen ventas, que las ventas causen reseñas, que un tercer factor como la fama del autor cause ambas, o que sea casualidad. Cuatro historias, el mismo número.
 
-La lengua es el lugar donde estas tensiones se vuelven frases. Algunos escritores de antiguas colonias eligieron escribir en la lengua del colonizador, transformándola; otros, en lenguas propias. El escritor nigeriano Chinua Achebe defendió que el inglés podía ponerse al servicio de una experiencia africana. El escritor keniano Ngũgĩ wa Thiong’o, en *Descolonizar la mente*, argumentó a favor de escribir en lenguas africanas, en su caso el kikuyu. Ambas posiciones tienen razones y costes: alcance, lectores, industria, identidad.
+![Cuatro cuadrantes que separan una relación con causa, con variable oculta, con dirección invertida o fruto de la casualidad](../../../assets/diagramas/clases/43-10-3.svg)
 
-Dentro de un texto, observa las decisiones. ¿Se marcan en cursiva las palabras de la otra lengua, como si fueran extranjeras en su propia casa? ¿Se glosan? ¿Para quién? ¿Hay un glosario al final? ¿Qué registro se atribuye a los personajes que hablan otra lengua: se les hace hablar torpemente en la de la narración cuando en la suya hablarían con soltura? Cada elección presupone un lector.
+El cuadro obliga a considerar las cuatro antes de elegir. Sostiene la conclusión de que la correlación abre la pregunta y no la responde. Deja de valer en experimentos bien diseñados, donde el azar controla las demás variables, como en la prueba A/B de la clase anterior.
 
-No hay una solución correcta para todo. La cursiva ayuda a algunos lectores y señala extrañeza; quitarla normaliza y puede confundir. Lo que importa en el análisis es describir la elección y a quién favorece; lo que importa al editar es decidirla con quien escribe.
+### Regresión a la media
 
-### Producción y circulación
+Cuando seleccionas algo porque fue excepcional, lo siguiente tiende a ser menos excepcional, sin que nadie haya hecho nada. El título que más vendió este mes probablemente venderá algo menos el próximo; el que peor vendió, algo más. Si castigas al peor con un cambio de portada y luego mejora, puedes creer que la portada funcionó cuando habría mejorado igual. Para saberlo, necesitas comparar con títulos similares que no cambiaste.
 
-Un texto poscolonial no es solo un texto que habla de colonias. Es también un texto que circula en un sistema desigual. ¿Dónde se publicó? ¿Quién lo distribuyó? ¿Llegó a sus lectores locales o solo a los de la antigua metrópoli? ¿Se tradujo desde el original o desde otra traducción? ¿Qué título y qué cubierta recibió fuera?
+Este efecto aparece en ventas, clics, devoluciones y evaluaciones. Es de los más fáciles de olvidar y de los más caros.
 
-En la edición en español hay que mirar también las asimetrías internas de una lengua compartida por muchos países: desde dónde se decide, qué variedad se considera neutra, qué libros de un país no llegan al vecino. La clase Localización, traducción e internacionalización desarrolla la parte práctica.
+### Sesgo de selección y de supervivencia
 
-Sobre el viaje y la imprenta, recuerda que los relatos de visitantes solían tener detrás academias, gobiernos, compañías o sociedades científicas y un público dispuesto a comprarlos. Averiguar quién financió un viaje dice mucho sobre qué se fue a mirar. Para el viajero ficticio no hay nada que averiguar; para uno real, sí, y con documentos.
+Si comparas la venta media de los libros que reimprimiste con la de los que no, ya elegiste por sus ventas: los reimpresos vendieron bien por definición. Si estimas cuánto vende un libro de autor local mirando los que siguen en catálogo, omites los descatalogados. Antes de comparar, pregunta cómo entró cada caso a tu lista.
 
-### Leer un archivo que escribió otro
+### Muchas comparaciones
 
-Muchas veces las únicas huellas de quienes no escribieron están en documentos de quienes los gobernaban: padrones, pleitos, informes de funcionarios, actas. El grupo de Estudios Subalternos de la India, con Ranajit Guha entre sus figuras, propuso leer esos papeles contra su intención, para encontrar en el lenguaje de la autoridad indicios de las acciones de otros. Un informe que llama «desorden» a una negativa a entregar el agua contiene, deformada, la negativa.
+Si miras veinte cruces, alguno parecerá llamativo por azar. Decide antes qué comparación importa. Las que aparecen al explorar son hipótesis para probar, no resultados.
 
-La operación exige prudencia. El documento no es la voz de la gente: es la frase de quien la registró, con sus categorías y sus intereses. Puedes decir que hubo algo que el funcionario consideró desorden. Qué quisieron quienes participaron requiere otras fuentes o quedará como conjetura.
+### Intervalos e incertidumbre
 
-En los estudios sobre la América colonial hay además textos producidos por autores indígenas y mestizos, que escribieron en castellano o en lenguas propias con alfabeto latino, a menudo para dirigirse a las autoridades. La crónica de Felipe Guaman Poma de Ayala, dirigida al rey de España a comienzos del siglo XVII, combina texto y dibujos y discute el orden colonial desde dentro de sus formas. Leerla muestra que la respuesta a la mirada del viajero no esperó al siglo XX.
+En lugar de un solo número, puedes dar un intervalo: «la venta mensual habitual va de unos 85 a 120». Para proporciones en muestras aleatorias, la clase de estudios de lectura mostró el margen de error. No hace falta una fórmula para todo: un rango basado en la historia, con su explicación, comunica incertidumbre.
 
-### Las colonias no son una sola cosa
+### Cómo calcular la desviación, paso a paso
 
-La mayor trampa del enfoque es tratar «lo colonial» como una situación única. La conquista y colonización de América por las monarquías ibéricas desde finales del siglo XV, las colonias de poblamiento, los imperios del siglo XIX en África y Asia o las relaciones de dependencia sin ocupación formal son procesos distintos en duración, instituciones, mestizaje, lenguas y resultados.
+Vale la pena hacerlo una vez a mano para saber qué significa. Con la serie 80, 110, 95, 130, 90 y 105, la media es 101,7. Las diferencias con la media son aproximadamente −21,7, 8,3, −6,7, 28,3, −11,7 y 3,3. Las positivas y las negativas se anulan si se suman, por eso se elevan al cuadrado: 469, 69, 44, 803, 136 y 11, que suman cerca de 1.533. Se divide por 5, el número de casos menos uno, y resulta aproximadamente 307. La raíz cuadrada es 17,5. Ese es el tamaño habitual de la distancia a la media.
 
-Por eso una parte de la investigación sobre América Latina ha preferido hablar de **colonialidad** y de enfoques **decoloniales**, con autores como Aníbal Quijano o Walter Mignolo, para señalar la persistencia de jerarquías más allá de la administración colonial y para discutir la aplicación directa de teorías nacidas de otras experiencias. No son sinónimos de «poscolonial» y hay desacuerdos entre ellos.
+Fíjate en que un solo mes, el de 130, aporta más de la mitad de la suma de cuadrados. Los extremos pesan mucho en la desviación, igual que en la media. Si la serie tiene un pedido excepcional, conviene calcularla con y sin él y mostrar ambos resultados, explicando cuál se usará para planificar.
 
-Antonio Cornejo Polar propuso, para las literaturas andinas, la noción de **heterogeneidad**: obras cuyos elementos, producción, texto, referente y lector, pertenecen a mundos socioculturales distintos. Es una herramienta muy precisa para nuestra memoria del valle, escrita en la lengua de fuera sobre un saber de dentro para lectores de fuera.
+### Series en el tiempo: tendencia, temporada y ruido
 
-![Cuatro cuadrantes sobre quién narra, quién es representado, en qué lengua se escribe y cómo circula la obra en relaciones desiguales de poder](../../../assets/diagramas/clases/43-10-1.svg)
+Una serie mensual mezcla al menos tres cosas: una **tendencia**, si hay un movimiento sostenido; una **temporada**, patrones que se repiten cada año; y el **ruido**, las oscilaciones sin explicación. Seis meses casi nunca permiten separar las dos primeras. Si el título vende más en diciembre, su promedio del segundo semestre no debe usarse para juzgar marzo.
 
-La matriz reúne las preguntas que has recorrido. La conclusión que sostiene es que un análisis puede entrar por cualquiera de las cuatro y debería asomarse al menos a una de texto y una de circulación. Deja de valer si se rellena como formulario sin que ninguna respuesta ilumine otra. Lo interesante suele estar en los cruces, por ejemplo entre una glosa y el lugar donde se publicó el libro.
+Una herramienta sencilla es la **media móvil**: promediar los últimos tres meses y avanzar de uno en uno. Suaviza el ruido y deja ver el rumbo, a costa de reaccionar con retraso. Con 80, 110 y 95 el primer promedio es 95; con 110, 95 y 130, 111,7; con 95, 130 y 90, 105; con 130, 90 y 105, 108,3. La serie suavizada sube y baja mucho menos que la original, y no muestra una tendencia clara.
 
-### Cuando el texto es un poema o un cuento sin mapa
+### El mismo título contra sí mismo y contra otros
 
-No siempre hay un viajero y un habitante. Toma tres líneas propias: «Aprendí su palabra para el pan / antes que la de mi madre / se me quedara sin usar». No nombran país, imperio ni fecha. Hablan de una lengua ajena que desplaza a la materna.
+Hay dos comparaciones posibles para saber si algo es raro. La **comparación propia** mira la historia del título: es la mejor cuando ha estado estable. La **comparación con pares** mira libros parecidos en el mismo periodo: sirve cuando todo el mercado se mueve, como en una temporada de regalos, y para una novedad sin historia. Ambas tienen huecos. Los pares deben ser realmente comparables: mismo género, antigüedad, canal y precio aproximado. Si no puedes juntarlos, dilo.
 
-Una lectura poscolonial puede preguntar por la diferencia de poder que hace que aprender una palabra deje otra sin uso, y observar que la madre queda al final de la frase, con su palabra ausente. Pero el poema admite también la migración elegida, un matrimonio o un internado. Sin contexto, la relación colonial es una posibilidad y no un dato. Si el poema aparece en un libro cuya nota informa de una escolarización obligatoria en otra lengua, la lectura gana apoyo externo, y debe citarlo.
+Cuando las dos comparaciones coinciden, tu juicio se sostiene mejor. Cuando discrepan, por ejemplo tu título sube pero todos suben, la subida probablemente no es mérito de tu acción.
 
-El ejercicio enseña la regla de todo el bloque aplicada aquí: el concepto se justifica por lo que el texto y sus circunstancias documentadas permiten, no por el tema que quisiéramos encontrar.
+### El grupo de comparación
 
-### Sin héroes ni villanos de catálogo
+Para saber si una acción tuvo efecto, necesitas saber qué habría pasado sin ella. Como no puedes vivir los dos mundos, buscas un sustituto: un grupo de comparación. En una prueba al azar, el sustituto es bueno. En la vida diaria se usa un conjunto de títulos parecidos sin la acción, o el mismo título en periodos comparables. Cuanto más difiera el sustituto, más débil la conclusión. Escribe siempre contra qué comparaste.
 
-El enfoque trata de injusticias reales, y eso invita a la prisa. Un análisis que reparte culpas sin leer no sirve. El viajero puede haber medido con exactitud el caudal y haber despreciado a quienes lo administraban: ambas cosas están a la vez. La habitante puede idealizar el tiempo de su abuela, donde también habría conflictos por el agua. La frase «sabía qué familia regaba cada noche» no dice que el reparto fuera justo.
+Sin grupo, una frase como «después de la acción subieron las ventas» describe orden temporal y nada más.
 
-Cuida además el lenguaje con que hablas de pueblos existentes. Usa los nombres que las comunidades usan para sí cuando los conozcas, evita presentarlas solo como víctimas o solo como depositarias de una sabiduría antigua y recuerda que están vivas, discrepan y leen.
+### Diferencias prácticas y diferencias estadísticas
+
+Que una diferencia sea detectable no significa que importe. Con una lista enorme, un cambio de medio punto en clics puede no deberse al azar y, aun así, no cambiar ninguna decisión. Al revés, una diferencia grande en una muestra pequeña puede ser práctica y no demostrable. Pregunta dos cosas por separado: ¿creo que la diferencia es real?, y si lo es, ¿cambiaría lo que hago?
+
+### El costo de los dos errores
+
+Puedes equivocarte de dos maneras: actuar creyendo que hay efecto cuando no lo hay, o no actuar cuando sí lo hay. Cuál es más grave depende del caso. Si duplicar una promoción cuesta poco y se puede deshacer, probar con datos débiles es razonable. Si reimprimir diez mil ejemplares compromete la caja, necesitas evidencia más fuerte. Exigir la misma certeza para todo es tan poco práctico como exigir ninguna.
+
+### Cómo decir incertidumbre en palabras
+
+Las palabras importan. «Probablemente», «no descartamos», «los datos son compatibles con», «no tenemos suficiente información» son expresiones precisas cuando se usan con una razón. Evita «casi seguro» sin base. Una buena frase lleva el dato, la referencia y la reserva: «122 ejemplares frente a un promedio de 101,7; dentro de la oscilación de los últimos seis meses». Quien la lea puede formar su propio juicio.
+
+### Lo que una hoja no te dirá
+
+La hoja calcula lo que le pides. No sabe si las filas son decisiones independientes, si cambió la definición, si faltan libros descatalogados ni si la temporada distorsiona. Esas preguntas se contestan con conocimiento del negocio. Por eso la estadística básica es, sobre todo, una forma de interrogar datos con lo que sabes de tu oficio: un pedido escolar, una liquidación tardía o un cambio de distribuidora explican más que cualquier fórmula.
+
+### Gráficos que ayudan a pensar
+
+Antes de calcular, dibuja. Un **diagrama de puntos** de la serie muestra los extremos; una línea con la media marcada muestra cuántos meses quedan por encima o por debajo. Si ves que casi todos los meses altos ocurren en temporada escolar, el promedio anual engaña. Si ves un solo punto disparado, pregunta por él. La mirada detecta patrones que una cifra oculta, y también inventa patrones donde hay ruido, por lo que conviene confirmar con los números y con lo que se conoce del periodo.
+
+### El tiempo que necesitas para aprender algo
+
+Muchas preguntas exigen más meses de los que hay. Si un título vende alrededor de 20 al mes, una diferencia de 3 es indistinguible del azar durante mucho tiempo. No esperes que un mes resuelva lo que requiere un año. Puedes juntar varios títulos parecidos para acumular casos, pero entonces respondes sobre el conjunto, no sobre uno. Decide qué pregunta puedes contestar con tu volumen y cuál dejarás abierta.
+
+### Cómo agrupar sin borrar lo importante
+
+Para tener suficientes casos se agrupa: todos los títulos de divulgación, todo el año, todas las librerías. Agrupar reduce el ruido y puede esconder lo que buscas. Puede ocurrir incluso que una relación que se ve dentro de cada grupo se invierta al juntarlos, porque los grupos tienen tamaños distintos. Imagina que dos canales tienen devoluciones que bajan, cada uno por su lado, pero el canal que más devuelve pasa a pesar más en el total: la tasa global sube aunque ambos mejoraron. Cuando veas un resultado global, mira también las partes, y cuando veas las partes, mira cómo cambió su peso.
+
+El ejemplo con cifras inventadas: en el primer semestre, el canal A entrega 900 y devuelve 90 (10 %) y el canal B entrega 100 y devuelve 30 (30 %), global 12 %. En el segundo, A entrega 200 y devuelve 18 (9 %) y B entrega 800 y devuelve 232 (29 %), global 25 %. Ambos canales mejoraron un punto y el total empeoró trece. El cambio está en la mezcla.
+
+### Registrar lo que esperabas
+
+Antes de mirar el resultado de una acción, escribe qué esperas y en qué rango: «creo que venderemos entre 90 y 120 este mes». Luego compara. Este hábito combate la tentación de reinterpretar cualquier cifra como confirmación de lo que creías. Con el tiempo descubrirás si tiendes a ser optimista o pesimista, y podrás corregirlo. Es una forma barata de calibración que ningún programa hace por ti.
+
+### Lo atípico: borrar, separar o explicar
+
+Un valor muy distinto del resto se llama **atípico**. La tentación es borrarlo para que el promedio «quede bien». No lo hagas sin motivo. Primero averigua si es un error de registro, por ejemplo un cero de más al digitar, o un hecho real, como un pedido institucional. Si es un error, corrígelo y anótalo. Si es real, decide si pertenece a la pregunta: para planificar la venta corriente, el pedido escolar puede tratarse aparte; para saber cuánto ingresó el título en el año, debe contarse.
+
+En ambos casos, escribe qué hiciste con él y muestra el resultado con y sin el valor. Quien lea tu informe podrá ver cuánto depende la conclusión de un solo dato. Si depende mucho, tu conclusión es frágil y hay que decirlo.
+
+### Relaciones que no son líneas
+
+La correlación habitual mide relación en línea recta. Algunas relaciones son curvas: por ejemplo, promocionar poco puede no hacer nada, promocionar algo puede ayudar y promocionar en exceso puede cansar a la lista. Un coeficiente cercano a cero podría esconder esa forma. La nube de puntos la revela. Desconfía de cualquier número que resuma una relación que no hayas visto dibujada.
+
+También hay relaciones que dependen de un grupo: el precio bajo puede acompañar más unidades en digital y no en papel. Si separas por formato, la imagen cambia. Separar es útil siempre que los grupos sigan teniendo casos suficientes.
+
+### Una comprobación barata: mirar el pasado
+
+Antes de dar por nueva una diferencia, busca en tu propio historial si ya ocurrió algo parecido sin ninguna acción. Si el título subió un 20 % en tres ocasiones anteriores sin motivo, una cuarta no tiene por qué significar nada especial. Esta revisión del pasado es la forma más rápida de calibrar tu intuición y no requiere fórmulas.
+
+### La historia detrás de cada número
+
+Cada cifra tiene una historia: quién la registró, con qué regla, en qué circunstancias. Antes de aplicar una fórmula, pregunta por ella. Un mes con pocas ventas puede deberse a que la distribuidora cerró por inventario; un mes alto, a que se reingresaron pedidos atrasados. La estadística trata los números como si fueran comparables; tu conocimiento decide si de verdad lo son. Cuando anotes un caso raro, escribe la causa conocida o «causa desconocida», y no inventes una para que la serie tenga sentido.
+
+También conviene conocer lo que no está en los datos. Si no registras las ventas en mano de una autora durante sus charlas, el patrón de tus cifras omitirá una parte. Un promedio puede ser exacto sobre lo que registras y engañoso sobre lo que ocurre.
+
+### Cuando el resultado te conviene
+
+El sesgo más difícil de ver es el propio. Si la cifra confirma lo que propusiste, la aceptarás con menos preguntas. Invierte el ejercicio: ¿qué dirías si el mismo número favoreciera la propuesta de otra persona? Si las objeciones que le harías valen también aquí, aplícalas. Escribir la decisión y el criterio antes de ver los datos, como hiciste con la prueba de la clase anterior, reduce mucho este problema.
+
+### Simular para entender el azar
+
+Si quieres sentir cuánto varía el azar, haz un experimento barato: lanza una moneda veinte veces, anota las caras y repítelo diez veces. Verás resultados desde pocas hasta muchas caras sin que la moneda haya cambiado. Una hoja puede hacer lo mismo con números aleatorios. Luego mira tu serie de ventas con esa experiencia: cuántas de sus subidas y bajadas podrían aparecer en un juego de azar. No es un modelo de tu negocio, pero enseña a no ver causas en cada oscilación.
+
+### Elegir el periodo de referencia
+
+Un promedio depende de qué meses incluyes. Si tomas los tres mejores, todo parece bajo; si tomas los tres peores, todo parece alto. Define la referencia antes de mirar el mes que quieres juzgar, por ejemplo «los seis meses anteriores sin promoción», y mantén la regla. Si cambias la referencia después de ver el resultado, la comparación deja de ser una prueba y se convierte en una justificación.
+
+### Lo que se aprende de un error propio
+
+Guarda las conclusiones que resultaron equivocadas. Una nota breve con lo que creíste, con qué datos y qué pasó después vale más que muchos ejemplos de manual. Con el tiempo verás tus patrones: si confundes temporada con efecto, si subestimas los pedidos grandes, si confías en muestras de veinte. Conviene revisarlas en equipo sin buscar culpables, porque el objetivo es que el siguiente juicio sea un poco mejor calibrado que el anterior.
+
+### Cuándo no concluir
+
+No concluyas cuando: hay muy pocos casos, los datos cambiaron de definición, el cambio está dentro de la variación habitual, hay varias acciones simultáneas sin forma de separarlas, la selección de casos sesga, o el periodo es demasiado corto para un fenómeno estacional. Decir «no lo sé todavía» es una conclusión legítima si dices qué dato falta.
+
+### Decidir sin certeza
+
+No concluir no es no decidir. Puedes elegir acciones **reversibles** y baratas mientras juntas evidencia: una tirada corta, una promoción de prueba, un plazo de revisión. Escribe qué resultado te haría cambiar. Y compara el costo de los dos errores posibles: actuar sobre ruido frente a no actuar sobre una señal real.
 
 ## Ejemplo guiado
 
-### Caso 1: las preguntas de la antología
+### Cinco casos resueltos
 
-Las preguntas originales de Héctor, ficticias:
+Todos ficticios.
 
-> «¿Cómo eran los habitantes del valle? ¿Por qué no aprovechaban el río? ¿Qué les ofrecieron a los viajeros?»
+**Caso 1: el 20 %.** Serie: 80, 110, 95, 130, 90, 105; este mes, 122. Media 101,7, desviación 17,5, mediana 100. Conclusión: dentro de lo habitual. Acción: ninguna especial; seguir.
 
-Cada una toma la descripción del viajero como un hecho. La segunda obliga al alumno a explicar una carencia que el texto solo afirma.
+**Caso 2: la media engañosa.** Cinco meses: 20, 22, 23, 25, 400. Media 98, mediana 23. Conclusión: un pedido excepcional. Acción: planificar con 23 más pedidos institucionales aparte, estimados por separado.
 
-![Secuencia de cinco pasos para un análisis poscolonial: voz, representación del otro, lengua, contexto de producción y circulación y límites regionales](../../../assets/diagramas/clases/43-10-3.svg)
+**Caso 3: el peor título.** De diez títulos, uno vendió 4 este mes contra una media propia de 12. Se le cambia la portada y el mes siguiente vende 11. No se puede concluir que fue la portada: la regresión a la media y el azar en cuentas tan pequeñas pueden explicarlo. Se necesitaría comparar con otros títulos flojos sin cambio y más meses.
 
-El recorrido sirve a Héctor para reescribirlas. Sostiene que la comprensión del texto, qué dice, va antes de la pregunta sobre cómo lo construye. No vale como guion para un aula sin contexto: con estudiantes de una comunidad directamente afectada, la conversación necesita otros cuidados.
+**Caso 4: reseñas y ventas.** Ocho títulos: los que tienen más reseñas venden más. Los de autor con más trayectoria tienen ambas cosas. Conclusión: asociación con una posible tercera variable. Acción: no invertir en reseñas compradas; observar el efecto de una acción concreta.
 
-Preguntas nuevas:
+**Caso 5: la tasa global.** Título A: 1.000 entregados, 100 devueltos. Título B: 100 entregados, 40 devueltos. Tasa global 12,7 %, no 25 %. Conclusión: el promedio simple exagera el peso del título pequeño.
 
-> «¿Qué afirma el viajero sobre quienes viven en el valle? Señala las palabras que describen lo que, según él, les falta. ¿Qué dato del segundo texto pone en duda una de esas afirmaciones? ¿Qué pregunta dice la autora que no hicieron los visitantes y qué cambia si se hace? ¿Para qué lectores parece escrito cada texto? ¿Quién falta todavía en los dos?»
+**El caso en que no se debe concluir.** El caso 3 es el ejemplo: un solo mes, cifras mínimas, selección por extremo y una acción sin grupo de comparación. La redacción correcta es: «el título pasó de 4 a 11 unidades; no podemos atribuirlo al cambio de portada».
 
-### Caso 2: la nota sobre el caldo
+### Qué habría cambiado la conclusión
 
-El equipo quiere anotar «caldo de ortiga». Una primera nota, ficticia: «Remedio primitivo de los indígenas». La nota repite al viajero. Segunda: «Según la narradora, infusión que en su casa se ofrecía a quien llegaba enfermo». Atribuye la información a quien la da y no afirma nada sobre propiedades médicas. Si la antología hablara de un pueblo real, habría que verificar la costumbre en fuentes adecuadas y, si es posible, con personas de la comunidad.
+Para que el juicio sea honrado, conviene escribir qué evidencia lo habría hecho distinto. En el caso 1, dos o tres meses seguidos sobre 120, o un salto claro sobre todo lo anterior, habrían dado motivos para investigar una causa. En el caso 3, comparar el título flojo con cuatro títulos igual de flojos a los que no se les cambió la portada habría permitido ver si mejoraron parecido. En el caso 4, observar el mismo autor antes y después de una acción de reseñas, con un periodo comparable, habría acercado la respuesta. Anotar la evidencia faltante convierte un «no sé» en un plan.
 
-### Caso 3: el título de la sección
+### Cómo presentar los cinco casos en el cuaderno
 
-El borrador titulaba la sección «El descubrimiento de los valles». Para la abuela de la narradora el valle no se descubrió: estaba allí, con dueños. Héctor cambia a «Llegar a un valle: dos relatos». El título nuevo no dicta un juicio y deja de presentar una de las dos posiciones como el punto de vista natural. Es un cambio de cinco palabras y es la decisión editorial más visible de todo el conjunto.
+Cada caso ocupa una página con la misma estructura: pregunta, datos, cálculo, lectura, alternativas, decisión y qué dato faltaría. La estructura repetida no es relleno: obliga a no saltarse las alternativas cuando el resultado te gusta, y permite a otra persona revisar rápido. En el caso 2, por ejemplo, la sección de alternativas pregunta si el pedido de 400 podría repetirse; si la respuesta es sí, porque la institución compra cada año, el mes excepcional pasa a ser parte de la temporada y la planificación cambia.
 
-### Caso 4: un intérprete en la frontera
+### Cómo escribe Lucía su conclusión
 
-En otra página ficticia, el viajero escribe: «El muchacho que nos servía de lengua tradujo que éramos bienvenidos». La memoria de la narradora recuerda la misma escena: «Mi tío, que había trabajado en la ciudad, les contestó que se quedaran hasta que bajara la fiebre».
-
-Dos frases muy distintas salen de un mismo acto de traducir, o de lo que cada uno recordó. El viajero no nombra al intérprete, le llama por su función y confía en que «bienvenidos» es lo que se dijo. La narradora le da parentesco, biografía y una frase con condición y plazo. El análisis no puede decidir qué ocurrió, porque ambos textos son inventados y, en un caso real, la diferencia tampoco se resolvería sin más pruebas. Puede señalar que todo lo que el viajero cree saber de las palabras del valle pasó por alguien que tenía sus propios intereses, y que ese alguien tradujo quizá con cortesía lo que era una advertencia.
-
-La figura del intérprete sirve como imagen del trabajo editorial: entre un texto y sus lectores hay siempre alguien que decide qué se entiende por «bienvenidos».
+Antes: «La promoción funciona, las ventas subieron 20 %; dupliquemos el gasto». Después: «Las ventas de este mes (122) superan en un 20 % el promedio de seis meses (101,7), pero caen dentro de la variación habitual (desviación típica cercana a 18; ya hubo un mes de 130). No hay evidencia suficiente de efecto. Propongo mantener el gasto un mes más y comparar con las semanas sin promoción».
 
 ## Práctica
 
-### Taller: voz, representación, producción
+### Taller: cuaderno de cinco casos
 
-**Materiales.** Un texto breve que describa un lugar o un grupo desde fuera, en dominio público o ficticio; si es posible, otro escrito desde dentro. Acceso a una biblioteca para el contexto.
+**Materiales.** Hoja de cálculo y una serie de al menos seis periodos, propia o inventada.
 
-**Tiempo.** Dos a tres horas.
+**Tiempo.** 110 minutos.
 
-1. **Voz (20 min).** Pronombres, destinatario, saber presumido, momento de la escritura.
-2. **Representación (30 min).** Tabla de sustantivos, verbos y adjetivos referidos a cada grupo. Marca quién actúa.
-3. **Lengua (20 min).** Préstamos, glosas, cursivas, registros atribuidos.
-4. **Contexto (40 min).** Autoría, fecha, editor, financiación y público, cada dato con fuente o marcado como desconocido.
-5. **Contraste (20 min).** Qué dice el otro texto, o qué preguntas quedan si no lo hay.
-6. **Redacción (30 min).** Entre 600 y 800 palabras, con un párrafo que declare a qué región y periodo se limita.
+1. **Describir (20 min).** Media, mediana, rango, desviación y gráfico de la serie.
+2. **Juzgar un cambio (15 min).** Compara el último valor con la historia.
+3. **Extremo (15 min).** Inserta un valor raro y observa media y mediana.
+4. **Correlación (20 min).** Elige dos variables, dibuja la nube y escribe cuatro explicaciones.
+5. **Regresión a la media (15 min).** Construye o busca un ejemplo.
+6. **Tasa global (10 min).** Calcula bien y mal y compara.
+7. **No concluir (15 min).** Explica un caso y qué dato faltaría.
 
-**Entregables.** `analisis-poscolonial.md` y `tabla-representacion.md`.
+**Entregables.** `cuaderno-estadistica.md` con los cinco casos y la explicación del no concluir; la hoja con los cálculos.
 
-### Si no encuentras la voz de dentro
+**Si no tienes datos.** Construye una serie de doce meses con una regla que tú decidas, por ejemplo una base de veinte unidades más oscilaciones al azar, y añade un mes con una acción. Entrega la serie a otra persona sin contarle la regla y pídele que diga si la acción tuvo efecto.
 
-No la inventes. Di que no la has encontrado, dónde buscaste y qué tipo de fuente podría contenerla: testimonios, tradición oral recogida, archivos judiciales, prensa local.
-
-### Qué revisar antes de entregar
-
-Lee tu redacción buscando tres cosas. Primera, los sustantivos en singular que agrupan a muchos, como «el africano» o «la mirada europea»: precisa cuántos textos has leído para decirlo. Segunda, los verbos de intención, como «pretende someter»: comprueba si puedes mostrar la intención o si conviene hablar de lo que el texto presenta. Tercera, los datos históricos sin fuente, sobre todo fechas, leyes y cifras de población: documéntalos o retíralos. Por último, pregúntate si una persona del lugar descrito podría leer tu análisis y encontrar en él una persona o solo un caso.
+**Revisión en pareja.** Intercambia el cuaderno con otra persona y pídele que intente refutar una de tus conclusiones: buscando una tercera variable, señalando una selección o mostrando que la diferencia cabe en la variación. Si lo consigue, reescribe la conclusión con la reserva que faltaba. Si no lo consigue, anota qué intentó; eso también es información sobre la solidez de tu juicio.
 
 ## Ejercicios
 
-### 1. Verbos y sujetos
+Resuelve cada ejercicio mostrando el cálculo y una frase de lectura. La cifra sola no cuenta como respuesta.
 
-En un párrafo descriptivo, subraya quién es sujeto de verbos de acción y quién de verbos de estado.
+### 1. Centro
 
-**Criterio de aceptación:** recuento y una frase sobre el patrón. **Pista:** mira quién «es» y quién «hace».
+Calcula media y mediana de 12, 15, 14, 13, 60.
 
-### 2. Presente sin historia
+**Criterio de aceptación:** ambas y una frase sobre cuál describe mejor. **Solución comentada:** media 22,8, mediana 14; el 60 arrastra la media.
 
-Reescribe «viven como han vivido siempre» situando en el tiempo lo que podría saberse.
+### 2. Base
 
-**Criterio:** la nueva frase no inventa datos. **Solución comentada:** «no observamos cambios durante nuestra visita» dice lo que el viajero podía saber.
+Las devoluciones pasan de 2 a 6 ejemplares sobre 100 entregas. Redacta en puntos y en porcentaje relativo.
 
-### 3. Tres glosas
+**Criterio:** ambas formas. **Solución comentada:** sube cuatro puntos, del 2 % al 6 %, o el triple, un 200 % más.
 
-Introduce en una frase una palabra de otra lengua o variedad de tres modos: cursiva y nota, glosa integrada y sin explicación.
+### 3. Alternativas
 
-**Criterio:** dices qué lector presupone cada uno. **Pista:** piensa en quién se sentiría tratado como extraño.
+Para «quienes asisten a la feria compran más en la web», escribe tres explicaciones distintas de causa directa.
 
-### 4. Contrapunto
+**Criterio:** cada una verificable. **Pista:** interés previo, cercanía geográfica, fecha.
 
-Toma una escena donde se consuma algo traído de lejos y formula dos preguntas sobre lo que la escena no cuenta.
+### 4. Ruido
 
-**Criterio:** las preguntas son investigables. **Pista:** azúcar, café, caucho, algodón.
+Un título suele vender alrededor de 9 al mes. Este mes vendió 13. ¿Señal?
 
-### 5. Ficha de circulación
+**Criterio:** razonas con la variación. **Solución comentada:** la raíz de 9 es 3, así que 13 está a poco más de una variación típica; no hay señal.
 
-Para una obra traducida que tengas, anota idioma original, traductor, idioma desde el que se tradujo, editorial y año.
+### 5. Selección
 
-**Criterio:** separas lo que consta en el libro de lo que averiguas. **Solución comentada:** la página de créditos suele indicar el título original.
+Explica por qué el promedio de ventas de los libros reimpresos no sirve para pronosticar una novedad.
 
-### 6. El límite regional
-
-Toma un concepto de la clase y explica por qué podría no encajar en una situación colonial distinta de la que lo originó.
-
-**Criterio:** nombras una diferencia histórica concreta y la fuente donde la comprobarías. **Pista:** colonia de poblamiento frente a enclave comercial.
-
-### 7. Sujetos escondidos
-
-En una página de un relato de viaje o de una guía, localiza cinco acciones sin sujeto visible o con sujeto colectivo y reescríbelas preguntando quién las hizo.
-
-**Criterio de aceptación:** en cada caso indicas si el texto permite saberlo. **Pista:** «se nos condujo», «fuimos recibidos», «los naturales trajeron». **Solución comentada:** cuando no se puede saber, la pregunta sigue siendo útil, porque muestra qué no interesó registrar.
+**Criterio:** identifica la selección. **Pista:** ¿qué les pasó a los que no se reimprimieron?
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «La cultura africana», «el pensamiento indígena» | Se unifican realidades muy distintas | Nombra pueblo, lugar y época |
-| El texto «de dentro» tomado como verdad sin más | Se idealiza la procedencia | Léelo también como texto, con su posición |
-| Teoría sobre la India o Argelia aplicada sin ajuste | Modelo trasladado | Justifica la analogía o busca conceptos regionales |
-| Solo se buscan estereotipos | La lectura se vuelve caza | Atiende a ambivalencias y a lo que el texto sí observa |
-| Contexto de producción omitido | Se lee como si no tuviera soporte | Averigua quién publicó y para quién |
-| Palabras del texto colonial usadas como propias | Contagio del vocabulario | Entrecomilla y explica |
-| Se habla por una comunidad | Sustitución bien intencionada | Di lo que sabes y cita a quien sabe |
+| Celebrar cada subida | No se conoce la variación | Compara con la historia |
+| Promedio que no describe nada | Valores extremos | Añade mediana y explica |
+| «A causa B» porque van juntas | Variables ocultas | Lista alternativas |
+| Creer que el cambio arregló lo malo | Regresión a la media | Compara con casos sin cambio |
+| Promediar tasas | Pesos distintos | Suma numeradores y denominadores |
+| Porcentajes de muy pocos casos | Muestra mínima | Muestra el conteo |
 
-El error más frecuente en materiales escolares es el sexto. Un estudiante que lee «los naturales» en el enunciado de una pregunta aprende que así se les llama. El vocabulario del texto analizado se cita; el tuyo se elige.
+El error más costoso es atribuir causa a una coincidencia y repetir la «receta». El más frecuente es reaccionar ante el ruido. Ambos se frenan con la misma pregunta: ¿cuánto se movería esto si no hubiera pasado nada?
 
 ## Autoevaluación
 
-**1. ¿Significa «poscolonial» que las relaciones coloniales terminaron?**
+**1. ¿Cuándo usar mediana?**
 
 <details><summary>Respuesta</summary>
 
-No. En sentido teórico designa enfoques que estudian cómo esas relaciones configuran textos e identidades, también después de las independencias.
+Cuando hay valores extremos o la distribución es muy asimétrica y quieres describir un caso típico.
 
 </details>
 
-**2. ¿Qué sostiene Said en *Orientalismo*?**
+**2. ¿Qué mide la desviación típica?**
 
 <details><summary>Respuesta</summary>
 
-Que un sistema europeo de saberes construyó una imagen de Oriente como opuesto a Occidente, ligada al ejercicio del poder. La tesis ha sido discutida.
+La distancia habitual de los valores respecto de la media; ayuda a saber si un cambio es común.
 
 </details>
 
-**3. ¿Qué tres operaciones se ven en el texto del viajero?**
+**3. ¿Por qué un 20 % más puede no ser señal?**
 
 <details><summary>Respuesta</summary>
 
-Un presente que borra la historia, una definición por carencia y la presentación del agua como desaprovechada, que prepara su apropiación.
+Porque si la serie oscila habitualmente en márgenes similares, el dato es compatible con la variación normal.
 
 </details>
 
-**4. ¿Qué plantea la pregunta por el subalterno?**
+**4. ¿Qué es la regresión a la media?**
 
 <details><summary>Respuesta</summary>
 
-Si las condiciones permiten que ciertas posiciones sean escuchadas sin que otros hablen en su lugar.
+La tendencia de un valor extremo a ser seguido por otro más cercano al promedio, sin intervención.
 
 </details>
 
-**5. ¿Qué es la hibridez y qué riesgo tiene?**
+**5. Da dos razones para que correlación no sea causa.**
 
 <details><summary>Respuesta</summary>
 
-Las formas nacidas del contacto cultural. Usada sin cuidado puede celebrar la mezcla y olvidar la violencia y la desigualdad.
+Una tercera variable puede mover ambas y la dirección puede ser la inversa; además existe la coincidencia.
 
 </details>
 
-**6. ¿Qué es la heterogeneidad en Cornejo Polar?**
+**6. ¿Cómo calculas la tasa global de devolución?**
 
 <details><summary>Respuesta</summary>
 
-La condición de obras en que producción, texto, referente y público pertenecen a mundos socioculturales distintos.
+Sumando devoluciones y entregas de todos y dividiendo, no promediando tasas.
 
 </details>
 
-**7. ¿Por qué no basta añadir un texto escrito desde dentro?**
+**7. ¿Cuándo no concluirías?**
 
 <details><summary>Respuesta</summary>
 
-Porque también está mediado por su lengua, momento, autoría y selección, y puede dejar sin voz a otras posiciones.
-
-</details>
-
-**8. Nombra dos preguntas sobre circulación.**
-
-<details><summary>Respuesta</summary>
-
-Por ejemplo: dónde y por quién se publicó; si llegó a lectores locales; desde qué idioma se tradujo; qué título y cubierta recibió fuera.
+Con pocos casos, definiciones cambiadas, varias causas simultáneas, selección sesgada o variación compatible con el azar.
 
 </details>
 
@@ -359,87 +403,78 @@ Por ejemplo: dónde y por quién se publicó; si llegó a lectores locales; desd
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Estudios poscoloniales | postcolonial studies | Enfoques sobre cómo las relaciones coloniales configuran textos e identidades. |
-| Orientalismo | orientalism | En Said, sistema de representaciones que construye Oriente como otro. |
-| Otredad | otherness | Construcción de alguien como opuesto a un «nosotros». |
-| Subalterno | subaltern | Posición sin acceso efectivo a la representación. |
-| Mímica | mimicry | Imitación incompleta que el discurso colonial exige y teme. |
-| Hibridez | hybridity | Formas surgidas del contacto entre culturas. |
-| Transculturación | transculturation | Proceso de pérdidas, adquisiciones y creaciones en el contacto. |
-| Heterogeneidad | heterogeneity | Coexistencia de mundos distintos en la producción y lectura de una obra. |
-| Colonialidad | coloniality | Persistencia de jerarquías de origen colonial. |
-| Lectura en contrapunto | contrapuntal reading | Leer atendiendo a las historias que un texto apenas menciona. |
+| Media | mean | Suma dividida entre el número de casos. |
+| Mediana | median | Valor central de los datos ordenados. |
+| Desviación típica | standard deviation | Distancia habitual respecto de la media. |
+| Rango | range | Máximo menos mínimo. |
+| Muestra | sample | Parte observada de una población. |
+| Correlación | correlation | Variación conjunta de dos variables. |
+| Causalidad | causation | Un hecho produce otro. |
+| Regresión a la media | regression to the mean | Vuelta hacia el promedio tras un extremo. |
+| Variable de confusión | confounder | Factor que afecta a ambas variables. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-poscolonial.md`: el análisis de un texto con la voz narrativa, la representación del otro y el contexto de producción y circulación.
+**Artefacto:** cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir.
 
 Lista de verificación:
 
-- La voz, su destinatario y su posición están descritos.
-- La representación se apoya en palabras concretas.
-- Se observa al menos una decisión de lengua.
-- Cada dato de contexto tiene fuente o está marcado como desconocido.
-- El alcance regional e histórico está delimitado.
-- El vocabulario propio no reproduce sin comillas el del texto analizado.
+- Cinco casos con datos, cálculo y conclusión.
+- Media y mediana cuando hay extremos.
+- Variación habitual considerada.
+- Al menos un caso de correlación con alternativas.
+- Explicación clara del caso sin conclusión.
+- Datos inventados marcados.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Representación | Juicio general | Rasgos localizados | Muestra ambivalencias y contraejemplos |
-| Contexto | Supuesto | Documentado | Relaciona circulación con forma o lengua |
-| Matiz | Teoría única para todo | Alcance declarado | Discute el ajuste del concepto al caso |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Cálculos sin interpretación |
+| Suficiente | Cinco casos correctos con conclusión prudente |
+| Sólido | Además, alternativas causales, variación y decisiones reversibles |
 
 ## Límites
 
-Esta clase presenta una selección reducida de un campo internacional escrito en muchas lenguas. No trata en detalle las literaturas de Asia, África, el Caribe o los pueblos originarios, ni la historia de ningún proceso colonial. Varias de las obras citadas existen en más de una traducción y sus términos varían.
+Es una introducción. No cubre pruebas de hipótesis, intervalos formales, regresión ni análisis de series; para decisiones grandes consulta a quien tenga formación. Las aproximaciones, como la de la raíz cuadrada, suponen condiciones que a menudo no se cumplen. La estadística no resuelve juicios de valor sobre qué publicar.
 
-Las discusiones tocan memorias y conflictos vivos. En un aula o un taller conviene acordar que se argumenta sobre textos y que nadie representa a un grupo entero.
+Ten cuidado con los datos de personas: agrupar no siempre protege, porque los grupos pequeños pueden identificar a alguien. Si usas inteligencia artificial para calcular, comprueba los resultados en la hoja y declara el uso; puede dar números falsos con seguridad. Comunica la incertidumbre con palabras claras para que nadie con poca formación quede fuera de la discusión.
 
-Sobre inteligencia artificial: los asistentes generalizan sobre culturas, inventan costumbres y atribuyen palabras a pueblos y autores. No sirven como fuente etnográfica ni histórica; verifica y declara el uso. Los relatos y saberes tradicionales pueden tener protecciones y protocolos propios, además del derecho de autor, que dependen del país y de la comunidad; consulta antes de reproducirlos. Esto no es asesoría legal.
+### ¿Debo calcular la desviación siempre?
 
-### ¿Se puede leer así una obra muy admirada sin estropearla?
+No. A veces basta mirar la serie y decir su rango habitual. La calculas cuando la decisión sea importante o haya desacuerdo.
 
-Puedes mostrar qué historias coloniales supone y seguir reconociendo sus logros. Ambas afirmaciones son compatibles. Negarse a mirar una de las dos empobrece la otra.
+### ¿Sirve la estadística si tengo muy pocos libros?
 
-### ¿Todo texto sobre un país extranjero es orientalista?
+Sirve sobre todo para no engañarte: te recuerda cuánto puede moverse un número por azar y qué preguntas hacer. Con pocos libros, la conversación con libreros y lectores pesa más que cualquier cálculo.
 
-No. El concepto designa un sistema con rasgos y relaciones de poder. Hay que mostrar esos rasgos en el caso concreto.
+### ¿Qué hago si la gerencia quiere un sí o un no?
 
-### ¿Qué hago si el autor del texto era, además, una persona amable y curiosa?
+Ofrece una respuesta con condiciones: «todavía no sé; si me das tres meses y un título de comparación, podré decir algo; mientras tanto, mantengo el gasto». Una respuesta con plazo y dato suele ser aceptable y es más honrada que un sí inventado.
 
-Dilo si consta. La crítica no juzga el corazón de nadie. Un viajero puede haber agradecido el caldo y aprendido nombres, y a la vez escribir para un público que esperaba leer sobre tierras sin aprovechar. Los textos se forman en instituciones y géneros que exceden las intenciones de quien firma, y por eso conviene analizar lo que el texto hace antes que lo que la persona sentía.
+### ¿Cuántos datos son suficientes?
 
-### ¿Puedo usar estos conceptos para una novela actual sobre migración?
-
-Puedes, si hay una relación colonial o sus huellas que sean pertinentes para la obra, y diciendo cuál. No toda desigualdad ni todo desplazamiento es un asunto colonial. A veces la pregunta por la clase, el género o simplemente la forma responde mejor.
-
-### ¿Importa quién hace la lectura?
-
-Importa para saber qué puede ver con facilidad y qué se le escapa. No decide de antemano quién tiene razón. Declarar desde dónde lees, por ejemplo desde la antigua metrópoli, desde una ciudad que mira al valle como la miraba el viajero o desde una comunidad afectada, permite a quien te lee calibrar tu análisis y aportar lo que falte.
+Depende de la variación y del efecto. Con series muy variables, más. Seis periodos son un mínimo pobre; un año permite ver estacionalidad.
 
 ## Fuentes
 
-- Edward W. Said, *Orientalismo*, 1978. Qué respalda: el análisis del discurso sobre Oriente y su relación con el poder (sugerida, no consultada en esta versión).
-- Gayatri Chakravorty Spivak, «¿Puede hablar el subalterno?». Qué respalda: el problema de la representación de posiciones subalternas (sugerida, no consultada en esta versión).
-- Homi K. Bhabha, *El lugar de la cultura*, 1994. Qué respalda: ambivalencia, mímica e hibridez (sugerida, no consultada en esta versión).
-- Frantz Fanon, *Los condenados de la tierra*, 1961. Qué respalda: el análisis de la situación colonial (sugerida, no consultada en esta versión).
-- Ngũgĩ wa Thiong’o, *Descolonizar la mente*, 1986. Qué respalda: el debate sobre la lengua de escritura (sugerida, no consultada en esta versión).
-- Ángel Rama, *Transculturación narrativa en América Latina*, 1982. Qué respalda: la transculturación aplicada a la narrativa (sugerida, no consultada en esta versión).
-- Antonio Cornejo Polar, *Escribir en el aire*, 1994. Qué respalda: la heterogeneidad en las literaturas andinas (sugerida, no consultada en esta versión).
+- Darrell Huff, Cómo mentir con estadísticas: introducción clásica a promedios, muestras y correlaciones engañosas (sugerida, no consultada en esta versión).
+- Manuales introductorios de estadística descriptiva: definiciones de media, mediana y dispersión (sugerida, no consultada en esta versión).
+- Daniel Kahneman, Pensar rápido, pensar despacio: discusión de la regresión a la media y de los juicios con pocos casos (sugerida, no consultada en esta versión).
+- Judea Pearl y Dana Mackenzie, El libro del porqué: discusión sobre causalidad (sugerida, no consultada en esta versión).
+- Documentación de las funciones estadísticas de tu hoja de cálculo (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase conversa con Literatura mundial y tradiciones y con Imprenta en América, que aportan obras e historia. La traducción como mediación vuelve en Literatura comparada y la práctica editorial en Localización, traducción e internacionalización.
+Se une a Estudios de lectura y hábitos, a Analítica web y de campañas y a Visualización de datos editoriales. Da herramientas para las clases siguientes.
 
-El siguiente paso es Ecocrítica. El viajero miraba un río y veía una fortuna; la narradora veía una acequia con turnos. Esa diferencia no trata solo de pueblos: trata de qué es un río en un texto, si decorado, recurso, casa o alguien que actúa.
+La siguiente, Pronóstico de ventas y de tirada, usa todo esto para estimar cuánto se venderá y cuánto imprimir, con escenarios y márgenes de incertidumbre.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.09](../../43/09/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.11 →](../../43/11/README.md)**
+**[← Clase 43.09](../../43/09/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.11 →](../../43/11/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

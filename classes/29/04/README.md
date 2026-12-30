@@ -1,362 +1,338 @@
 <div align="center">
 
-# 📗 Clase 29.04 — Convocatorias y calendarios
+# 📗 Clase 29.04 — Acceso abierto: vías, licencias y políticas
 
-**Bloque 29 · Revistas y publicaciones seriadas · clase 4 de 14**
+**Bloque 29 · Publicación científica y editorial académica · clase 4 de 30**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 29.03](../../29/03/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.05 →](../../29/05/README.md)**
+**[← Clase 29.03](../../29/03/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.05 →](../../29/05/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
+**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
 
 ## Antes de empezar
 
-Tienes una línea editorial y un ritmo. Ahora necesitas textos. Una convocatoria es el puente entre lo que has decidido publicar y las personas que pueden escribirlo, y un calendario es la promesa de que ese puente tiene plazos en ambas direcciones: tú pides para una fecha y respondes en otra.
+Vienes de estudiar quién interviene, qué tipos de publicación existen y cómo se evalúa un manuscrito. Queda una pregunta que atraviesa todo: cuando el trabajo ya está publicado, quién puede leerlo, quién paga para que exista y qué puede hacer con él quien lo lee.
 
-El caso de esta clase es inventado. La revista Sobremesa, que dirige Jimena Venegas, prepara un número sobre cocina y memoria. El primer aviso que escribió decía: «Envíanos tus textos sobre comida. Fecha límite: pronto. ¡Los esperamos!». Llegaron recetas sueltas, un ensayo de cuarenta páginas, un video y muchas preguntas. Y luego, dos meses de silencio porque nadie sabía quién debía leer qué. Vas a ver cómo se convierte ese aviso en una convocatoria y en un calendario que otra persona pueda ejecutar.
+El caso conductor es ficticio. Efraín Catrileo, inventado, investiga la historia de las bibliotecas rurales. Su proyecto tiene una ayuda de un fondo inventado cuya convocatoria dice: «los artículos resultantes deberán estar en acceso abierto en el momento de su publicación o, como máximo, doce meses después». Ha encontrado la revista que mejor encaja con su tema. En su página se lee: «Acceso abierto disponible mediante pago de un cargo» y, más abajo, «los autores pueden depositar la versión aceptada tras un periodo de embargo». El cargo supera lo que queda de su presupuesto. ¿Puede publicar allí y cumplir?
 
-Vas a producir dos archivos: `convocatoria.md`, con el texto público, y `calendario-inverso.md`, con fechas, hitos y responsables, calculado desde la salida.
+Vas a producir `analisis-oa.md`: un análisis de la política de acceso abierto de una revista real, con vías, licencia y costos, marcando lo que debes verificar y con la fecha de consulta.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Elegir entre convocatoria abierta, temática o encargo según el objetivo del número.
-2. Redactar una convocatoria completa con tema, requisitos, plazos, condiciones y contacto.
-3. Construir un calendario inverso desde la fecha de salida con márgenes justificados.
-4. Asignar responsables y sustitutos a cada hito.
-5. Cumplir plazos de respuesta y comunicar cambios con honestidad.
-6. Difundir la convocatoria llegando a quienes normalmente no la verían.
+1. Definir acceso abierto y distinguirlo de lectura gratuita temporal o sin permisos.
+2. Explicar las vías dorada, verde, diamante e híbrida y sus consecuencias.
+3. Leer una licencia Creative Commons en términos de lo que permite y exige.
+4. Analizar los cargos por publicar, las exenciones y los acuerdos institucionales.
+5. Relacionar la política de una revista con las exigencias de un financiador.
+6. Separar el juicio sobre el acceso del juicio sobre la calidad editorial.
+7. Documentar una política con fuentes y fecha de consulta.
 
 ## Por qué importa
 
-La convocatoria filtra antes de que leas nada. Un aviso preciso reduce los envíos que no encajan y aumenta los que sí. Un aviso vago produce una pila que hay que leer entera y una lista de personas decepcionadas. Además, es el primer contacto de muchas autoras con tu publicación: la forma en que pides dice cómo tratarás a quien responda.
+Una investigación que nadie puede leer tiene menos posibilidades de usarse. Un profesional en un hospital sin suscripción, una maestra en una zona sin biblioteca especializada o un equipo municipal que necesita un dato quedan fuera de muchas páginas. El acceso abierto nació para reducir esa barrera. Sin embargo, abrir el texto no borra los costos: los traslada. Y la forma en que se trasladan crea nuevas desigualdades, por ejemplo entre autores que pueden pagar un cargo y autores que no.
 
-El calendario importa por la razón inversa: protege el tiempo. Sin él, la lectura se hace cuando se puede, la maquetación empieza tarde y las pruebas se revisan la víspera. Los errores que aparecen en un número impreso suelen nacer semanas antes, en una etapa que no tuvo fecha.
+Para quien publica o edita, entender esto evita errores caros: elegir una revista incompatible con las condiciones de una ayuda, depositar una versión no permitida, anunciar como «abierto» algo que solo se puede leer durante un mes o confundir una tarifa legítima con un cobro por publicar cualquier cosa.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Convocatoria | Anuncio público con condiciones | Atrae lo que la línea puede publicar |
-| Plazos de envío | Cierre de recepción fechado | Permite planificar lectura y producción |
-| Plazo de respuesta | Fecha comprometida con quien envía | Permite a la autora disponer de su texto |
-| Calendario inverso | Se cuenta desde la salida hacia atrás | Descubre a tiempo que algo no cabe |
-| Responsables | Cada hito tiene una persona y un sustituto | Evita que la tarea sea de todos y de nadie |
+| Definición | Acceso libre y permisos de reutilización | Distingue abierto de simplemente visible |
+| Vías | Dónde está la copia abierta y quién paga | Determina costos y plazos |
+| Licencias | Condiciones de reutilización | Fijan qué pueden hacer otros |
+| Cargos | Precio por publicar, con exenciones | Puede excluir autores |
+| Financiadores | Condiciones sobre las publicaciones | Incumplirlas tiene consecuencias |
+| Calidad | Independiente del modelo de acceso | Evita prejuicios y engaños |
 
 ## La idea, paso a paso
 
-### Qué es una convocatoria
+### Qué significa abierto
 
-Una **convocatoria** es un anuncio público que invita a enviar colaboraciones y declara las condiciones bajo las que se recibirán y decidirán. Sus dos mitades son igual de importantes. La invitación dice qué se busca y por qué. Las condiciones dicen cómo, cuándo y con qué efectos. Si falta la primera, la convocatoria es un formulario; si falta la segunda, es un deseo.
+La declaración de Budapest de 2002 describió el acceso abierto a la literatura de investigación como su disponibilidad gratuita en internet, permitiendo leer, descargar, copiar, distribuir, imprimir, buscar o enlazar los textos, sin barreras económicas, legales o técnicas más allá de las propias de conectarse. El papel del derecho de autor, en ese planteamiento, es dar a quien escribe el control sobre la integridad de su trabajo y el reconocimiento adecuado. Y propuso dos estrategias complementarias: el autoarchivo en repositorios y nuevas revistas de acceso abierto.
 
-No es un contrato por sí sola, aunque lo que ofrece puede tener consecuencias: si prometes pago, ejemplares o publicación, las personas actúan confiando en ello. Las obligaciones que nacen de una convocatoria dependen de la ley aplicable y de lo que se acuerde después; no es asesoría legal, pero sí un motivo para escribir con cuidado.
+Observa que la definición tiene dos partes. La primera es **no pagar para leer**. La segunda es **poder hacer cosas** con el texto. Un artículo que se puede leer gratis en la web de la editorial pero no se puede copiar, distribuir ni adaptar cumple la primera parte y no la segunda. En muchos textos se distingue por eso entre acceso gratuito, a veces llamado «bronce» cuando no hay licencia declarada, y acceso abierto con licencia.
 
-### Abierta, temática o por encargo
+**Ejemplo.** Durante una emergencia sanitaria, una editorial abre temporalmente sus artículos sobre un tema. Cualquiera puede leerlos, pero la editorial puede volver a cerrarlos y no ha concedido permiso de reutilización. No es acceso abierto en sentido pleno.
 
-![Comparación entre convocatoria abierta, convocatoria temática y encargo directo según alcance, control y esfuerzo que exigen](../../../assets/diagramas/clases/29-04-2.svg)
+![Cuatro cuadrantes que cruzan acceso gratuito o de pago con permiso amplio o restringido de reutilización](../../../assets/diagramas/clases/29-04-2.svg)
 
-La comparación muestra tres maneras con sus costos. La convocatoria abierta amplía la variedad y exige mucha lectura. La temática concentra los envíos en un eje y permite construir un número coherente, pero puede dejar fuera textos excelentes que no tratan el tema. El encargo te da control y responsabilidad: si pides un asunto concreto, has de responder por el resultado. La figura no dice cuál es mejor. Muchas publicaciones mezclan los tres: un tema central por convocatoria, una sección abierta y uno o dos encargos para cubrir lo que no llegará solo.
+La matriz separa las dos preguntas, pagar y reutilizar. Muestra que hay textos gratuitos sin permisos claros, el cuadrante que más confusiones produce. No indica nada sobre calidad ni sobre permanencia: un texto puede tener licencia abierta y estar en un sitio frágil. Por eso las licencias se combinan con preservación.
 
-La elección depende de tu capacidad de lectura. Si el equipo puede evaluar treinta textos en un mes, una convocatoria abierta con difusión amplia puede sobrepasarlo. Calcula antes: minutos por texto en primera lectura, por el número probable de envíos, más la segunda lectura de los que pasan. Si no conoces la cifra probable, usa el primer número como medición y no prometas plazos apretados.
+### La vía dorada
 
-### Elegir un tema que genere textos
+En la **vía dorada**, la versión publicada está abierta en la propia revista desde el momento de publicación, normalmente con una licencia. La revista puede financiarse con un **cargo por procesamiento de artículos**, conocido por las siglas inglesas APC, que paga el autor, su financiador o su institución; o puede financiarse sin cargos, caso que muchos llaman diamante y que verás aparte. El nombre «dorada» describe el lugar donde está abierto, no el precio. Es un error frecuente creer que dorada significa de pago.
 
-Un tema útil es lo bastante concreto para unir y lo bastante abierto para admitir varias entradas. «La comida» es demasiado amplio. «La receta de mi abuela» es demasiado estrecho y predecible. «Cocina y memoria: lo que se transmite en una mesa y lo que se pierde» admite ensayo, relato y crónica, y sugiere un conflicto, que es lo que mueve un texto.
+Los cargos varían enormemente entre revistas y áreas. No memorices cifras: consulta la página de cada revista, con fecha. Algunas ofrecen **exenciones** o descuentos para autores de determinados países o sin financiación; hay que solicitarlas en el momento que la revista indique, a veces al enviar el manuscrito. También existen **acuerdos institucionales**: una biblioteca o un consorcio paga a la editorial una cantidad que incluye publicar en abierto los artículos de su personal. Antes de pensar que no puedes pagar, pregunta en tu biblioteca.
 
-Puedes acompañar el tema con preguntas orientadoras, sin convertirlas en obligatorias: ¿qué plato cambió al emigrar tu familia?, ¿qué silencio había en la cocina?, ¿qué sabor quedó sin nombre? Las preguntas ayudan a quien no sabe por dónde entrar. No pidas, en cambio, que respondan a una tesis fijada por ti, salvo que sea un encargo y así lo digas.
+**Consecuencia.** El modelo de cargos elimina la barrera al lector y crea una para quien escribe. Además, cambia el incentivo de la revista: cuanto más publica, más ingresa. Las revistas serias separan la decisión editorial del pago; las depredadoras los confunden.
 
-### Lo que debe decir el texto de la convocatoria
+### La vía híbrida
 
-Una convocatoria completa contiene: quién convoca, con su nombre y forma de contacto; qué se busca y para quién; géneros, temas y exclusiones; extensión mínima y máxima, contada en palabras o caracteres, indicando si incluye notas; formato de archivo y manera de enviar; si se admiten textos ya publicados o enviados a la vez a otro sitio; plazo de envío con fecha y hora, indicando zona horaria si hay lectores de varios países; plazo de respuesta; cómo se evalúa, en líneas generales; condiciones: pago, ejemplares, derechos que se piden y para qué; qué ocurre con los datos personales; y qué hacer si se necesita adaptación por accesibilidad.
+Muchas revistas de suscripción permiten que un artículo concreto se publique en abierto si se paga un cargo. Se llaman **híbridas**. El lector de ese artículo no paga; el resto de la revista sigue cerrado. La crítica habitual es que una institución puede acabar pagando dos veces, una por la suscripción y otra por el cargo, y algunos financiadores restringen o no cubren esta opción. La política depende de cada financiador y debe verificarse. Los acuerdos llamados transformativos buscan convertir pagos por leer en pagos por publicar; su alcance y duración también cambian.
 
-Sobre los **derechos**, di con claridad qué pides. No es lo mismo autorizar la publicación en un número que ceder todos los derechos. La formulación exacta depende de la ley aplicable y merece revisión profesional si hay dinero o reediciones. Di también si la autora conserva la posibilidad de publicar el texto después y desde cuándo.
+La revista de Efraín parece híbrida: «disponible mediante pago de un cargo». Es una de las primeras cosas que debe confirmar.
 
-Sobre **envíos simultáneos**, decide. Prohibirlos cuando tardas seis meses en responder es severo, porque inmoviliza el texto. Admitirlos con el compromiso de avisar de inmediato si se acepta en otro lugar suele ser razonable.
+### La vía verde
 
-Sobre **datos personales**, pide solo los necesarios, di para qué se usan y cuánto se guardan. Las obligaciones concretas dependen de la ley de protección de datos aplicable.
+En la **vía verde**, el autor deposita una copia en un **repositorio**, institucional o temático, además de publicar en la revista. La copia queda accesible sin pago, según la política de la revista y del financiador. Lo que puede depositarse suele ser el manuscrito aceptado, con la revisión incorporada pero sin la maquetación editorial; a veces el enviado; rara vez la versión publicada sin permiso explícito. Puede existir un **embargo**: un plazo tras la publicación antes de que la copia sea pública.
 
-### El tono
+La vía verde no cuesta al autor, pero exige trabajo: guardar el archivo correcto, subirlo, describirlo con metadatos, aplicar el embargo y enlazar la versión de la revista. Es frecuente que se quede sin hacer.
 
-El tono puede ser cercano sin perder precisión. Evita el entusiasmo sin contenido, las exclamaciones repetidas y las promesas como «todos los textos recibirán comentarios personalizados» si no vas a poder. Escribe frases cortas y ordena la información de modo que alguien encuentre el plazo en diez segundos. Si la fecha es lo más urgente, ponla arriba.
+**Ejemplo.** Si la revista permite depositar la versión aceptada con doce meses de embargo, Efraín deposita en cuanto se acepta, indica la fecha de apertura y añade el DOI de la versión publicada. El repositorio la abrirá en la fecha señalada. Eso cumpliría una condición de «máximo doce meses», si el plazo de la revista no es mayor y el financiador admite la vía verde.
 
-![Cuatro cuadrantes que cruzan convocatorias claras o confusas con atractivas o frías, para ver qué hay que arreglar en cada caso](../../../assets/diagramas/clases/29-04-3.svg)
+### La retención de derechos
 
-La matriz cruza claridad y atractivo, que no son lo mismo. Una convocatoria clara y fría se arregla explicando por qué el tema importa a la publicación. Una confusa y atractiva es la más peligrosa, porque trae muchos envíos inadecuados y genera frustración. La matriz no mide la calidad de los textos que recibirás, solo la del aviso.
+Algunos financiadores, agrupados en iniciativas como cOAlition S, promotora del llamado Plan S, han planteado que los autores financiados apliquen una licencia abierta, preferentemente CC BY, a su manuscrito aceptado o a la versión publicada, sin embargo alguno, y que lo informen a la editorial al enviar. A eso se le llama **estrategia de retención de derechos**. No todos los financiadores la aplican y algunas editoriales han expresado reservas. Lo que importa para tu trabajo es que puede existir una obligación previa del autor que condiciona el contrato posterior. Cómo se resuelve un conflicto entre ambos depende de los contratos y de la ley aplicable; no es asesoría legal.
 
-### El calendario inverso
+Si tu financiador no forma parte de ninguna iniciativa de este tipo, su política puede ser distinta. Léela literalmente. La frase de la convocatoria de Efraín dice «en acceso abierto en el momento de su publicación o, como máximo, doce meses después», y no menciona licencia. Debe preguntar si exige una licencia determinada y qué versiones acepta.
 
-El **calendario inverso** empieza en la fecha de salida y resta etapas. No calcula cuándo quieres terminar, sino cuándo debes empezar. Si la salida es fija, las etapas consumen el tiempo hacia atrás, y el cierre de recepción aparece como resultado, no como deseo.
+### La vía diamante
 
-Las etapas habituales, en orden inverso, son: distribución o publicación en línea; impresión; aprobación final y preparación de archivos; revisión de pruebas; maquetación; corrección; edición con las autoras; decisión y respuesta; lectura; cierre de recepción; difusión de la convocatoria. Cada una tiene duración, responsable y entregable.
+En la **vía diamante**, la revista está abierta y no cobra ni a lectores ni a autores. La sostienen universidades, sociedades, fundaciones, consorcios, gobiernos, trabajo voluntario o combinaciones. En América Latina hay muchas revistas de este tipo, apoyadas por sus universidades. No es un modelo «sin costo»: el costo lo asume una organización o personas que trabajan sin paga directa.
 
-![Secuencia de seis hitos contados hacia atrás desde la salida: distribución, imprenta, pruebas, maquetación, evaluación y cierre de recepción](../../../assets/diagramas/clases/29-04-1.svg)
+Su fortaleza es la equidad. Su debilidad, la fragilidad si el apoyo desaparece. Antes de confiar un proyecto a una revista diamante, mira si tiene un soporte institucional visible, un equipo estable y alguna solución de preservación.
 
-El flujo muestra los grandes bloques de tiempo desde la salida. Su utilidad está en descubrir pronto que no cabe: si la suma excede el plazo disponible, tienes que mover la salida, reducir el número o cambiar el proceso, y eso se decide antes de publicar la convocatoria, no después. La figura presenta etapas en fila, pero varias pueden solaparse, como la corrección de un texto mientras otro aún está en lectura. El solapamiento acorta, pero también confunde si no se sabe en qué estado está cada texto.
+![Tres columnas que comparan la vía dorada, la verde y la diamante según dónde está el texto abierto y quién paga](../../../assets/diagramas/clases/29-04-1.svg)
 
-### Duraciones y márgenes
+La comparación coloca las tres vías según dos preguntas: dónde queda la copia abierta y quién paga. Deja fuera la híbrida, que es una variante de la dorada dentro de una revista cerrada, y no refleja que un mismo artículo puede estar en dorada y verde a la vez, publicado en abierto y además depositado en un repositorio para mayor seguridad.
 
-No copies las duraciones de otra publicación. Mídelas o estímalas con quien hará el trabajo. La imprenta te dará su plazo, que puede cambiar en épocas de mucha demanda. Las autoras tardan más en responder cambios de lo que imaginas, sobre todo si nadie fijó una fecha.
+### Licencias: lo que otros pueden hacer
 
-El margen se coloca antes de los hitos críticos, no solo al final. Un margen único al final se gasta sin darse cuenta. Pon unos días tras la lectura, otros tras la edición y otros antes de la imprenta. Y cuenta los días reales: fines de semana, festivos y periodos de exámenes. Un plazo de cinco días que cae entre dos festivos puede ser de dos.
+Una **licencia** es un permiso que el titular de los derechos concede de antemano bajo ciertas condiciones. Las licencias **Creative Commons** son las más usadas en el acceso abierto. Todas exigen atribución. Se combinan con otras condiciones.
 
-### Responsables y sustitutos
+**CC BY** permite reutilizar, incluso comercialmente y adaptando, siempre que se cite la autoría. **CC BY-SA** pide además que las adaptaciones se compartan con la misma licencia o una compatible. **CC BY-ND** permite redistribuir solo sin modificar. **CC BY-NC** excluye los usos comerciales. **CC BY-NC-SA** y **CC BY-NC-ND** combinan restricciones. Existe además **CC0**, una herramienta para renunciar, en la medida de lo posible, a los derechos y dedicar una obra al dominio público, habitual en datos.
 
-Cada línea del calendario tiene un nombre. Si la tarea es «de todos», nadie la hará a tiempo. Asigna además un sustituto para las etapas sin las cuales el número se detiene: recepción, decisión, envío a imprenta. El sustituto no necesita saberlo todo, sino encontrar las instrucciones y los accesos.
+Las restricciones parecen protectoras y tienen efectos inesperados. Una cláusula «no comercial» puede impedir que un artículo se incluya en un curso de pago o que una empresa social lo traduzca. «Sin derivadas» puede impedir traducciones o la reutilización de una figura adaptada. Por eso muchos financiadores prefieren CC BY. La decisión no es técnica: depende de qué usos quiere permitir el autor y de lo que exige quien financia.
 
-### Difundir sin perder la justicia
+**Límite.** La licencia se aplica a lo que el titular puede licenciar. Una fotografía ajena incluida en el artículo con permiso solo para esa publicación no queda abierta porque el artículo lo esté. Hay que indicar la excepción junto a la figura.
 
-La convocatoria solo sirve si llega. Difúndela donde estén quienes la línea quiere encontrar, no solo en tus redes. Piensa en bibliotecas, asociaciones, talleres, listas de correo, centros de estudio y medios comunitarios. Si solo la ven tus amistades, el número reflejará tus amistades. Pide permiso cuando vayas a usar listas de correo de terceros.
+### Cargos: cómo pensarlos
 
-Indica un canal para preguntas y publica las respuestas frecuentes, de modo que todos tengan la misma información. Si respondes en privado a una persona con una pista que no das a las demás, creas ventaja.
+Un cargo no es en sí una señal de mala práctica. Producir cuesta. La pregunta es qué se ofrece y cómo se cobra. Señales razonables: el cargo está publicado antes de enviar; se explica qué cubre; se indica quién puede pedir exención; la decisión editorial se toma sin conocer la capacidad de pago; y la licencia y la preservación están descritas. Señales preocupantes: el cargo aparece después de la aceptación, no hay información de exenciones, se promete aceptación rápida a cambio del pago.
 
-### Cumplir las fechas, y qué hacer si no
+Cuando no puedes pagar, considera: pedir la exención, preguntar por acuerdos institucionales, incluir el costo en el presupuesto de la próxima ayuda, publicar en una revista diamante o publicar en una revista cerrada que permita la vía verde dentro del plazo del financiador.
 
-El plazo de respuesta es la parte que más cuesta. Si dices seis semanas, cuenta seis semanas desde el cierre, no desde que empiezas a leer. Si prevés que no llegarás, avisa antes de la fecha, con la nueva fecha y la razón en términos sencillos. No pidas disculpas largas; informa y, si el texto puede haber sido retenido demasiado, ofrece a la autora retirarlo sin consecuencias.
+### Acceso abierto y calidad son preguntas distintas
 
-Ampliar el plazo de envío es una decisión que afecta a quienes cumplieron. Si lo haces, hazlo por una razón, comunícalo a todos y no solo a quien preguntó. Una ampliación anunciada el último día perjudica a quien se esforzó por llegar.
+Hay revistas abiertas excelentes y revistas cerradas mediocres, y al revés. El modelo de acceso dice cómo se paga y quién lee. La calidad depende de la evaluación, del equipo, de las políticas y de cómo corrigen errores. Confundirlas lleva a dos prejuicios opuestos: creer que lo gratuito es de segunda o creer que lo abierto es automáticamente bueno.
 
-### La recepción ordenada
+El Directorio de revistas de acceso abierto, DOAJ, incluye revistas que declaran cumplir sus criterios de apertura y de buenas prácticas. Aparecer en él es una señal útil; no aparecer no demuestra nada malo, porque una revista nueva puede no cumplir aún los requisitos de antigüedad. Sus criterios cambian: consúltalos en la fuente antes de usarlos.
 
-El cierre no basta. Cada envío debe recibir un acuse con fecha y un código interno, y quedar en un registro con autora, título, género, extensión, fecha, estado y lector asignado. Si usas correo, define una dirección solo para envíos. Si usas un formulario, prueba que funciona y que no pierde archivos. La clase Gestión de colaboraciones y evaluación desarrolla el flujo desde ese registro.
+### Cómo leer una política de principio a fin
 
-### Preguntas que la convocatoria debe anticipar
+![Seis pasos para analizar la política de acceso abierto de una revista desde la vía hasta la fecha de verificación](../../../assets/diagramas/clases/29-04-3.svg)
 
-La mejor manera de revisar un aviso es imaginar el mensaje que escribirá quien tiene una duda. Casi siempre son las mismas: ¿puedo enviar más de un texto?, ¿cuenta el título en la extensión?, ¿se aceptan traducciones propias?, ¿tengo que ser de la ciudad?, ¿se publicará mi nombre o puedo usar seudónimo?, ¿cómo sabré que llegó?, ¿se cobra por enviar?
+El recorrido sirve para no olvidar ninguna parte. La vía te dice dónde quedará la copia abierta; la versión, qué archivo usar; el plazo, cuándo; la licencia, qué podrán hacer otros; el costo, si es viable; el financiador, si cumples. Deja de ser suficiente cuando la política es contradictoria entre la página de la revista y el contrato de publicación. En ese caso manda lo que firmes, y conviene preguntar antes de firmar y guardar la respuesta por escrito.
 
-Cada una tiene una respuesta corta. El seudónimo suele ser posible, pero conviene decir que la redacción necesita un nombre y un contacto reales para tratar acuerdos y pagos, y explicar cómo se protege esa información. Si cobras una cuota por envío, dilo en primer lugar y explica para qué sirve; muchas personas no pueden pagarla, y eso altera quién participa. La pregunta sobre residencia revela si tu línea tiene un límite territorial que habías dado por supuesto y no habías escrito.
+Las políticas cambian. Anota siempre la fecha en que las consultaste y guarda una copia de la página. Existen herramientas y bases que resumen las políticas de autoarchivo de muchas revistas; son útiles como orientación, pero la fuente final es la revista y tu contrato.
 
-Recorre además las condiciones desde el punto de vista de quien no domina tu lenguaje de oficio. Palabras como «paginación», «cesión», «pruebas» o «cierre» necesitan una explicación breve o una alternativa. Una convocatoria que solo entiende quien ya trabaja en una revista deja fuera a las voces que quizá más querías escuchar.
+### Acceso abierto para libros y datos
 
-### Extensión, formato y la forma de contar
+Los libros académicos también pueden publicarse en abierto, con modelos distintos: cargo por libro, subvención institucional, fondos colectivos de bibliotecas o venta de la versión impresa junto a una digital libre. Los datos se abren en repositorios de datos con sus licencias y restricciones, y lo verás en la clase de datos abiertos y reproducibilidad. No apliques a un libro las reglas de un artículo sin comprobarlo: los plazos, las licencias y los costos suelen diferir.
 
-La extensión parece un dato simple y es una fuente constante de malentendidos. Decide si la cuentas en palabras o en caracteres, con o sin espacios, y si el título, el resumen, las notas y la bibliografía entran en la cuenta. Di además qué harás con un texto que se pase: rechazarlo sin leer, pedir que se recorte o admitir un pequeño exceso. Cualquiera de las tres es defendible si la aplicas a todos.
+### El tiempo como parte de la política
 
-El rango importa más que el máximo. Un mínimo evita textos tan breves que no desarrollan nada; un máximo protege el número de páginas. Calcula el máximo desde tu maqueta. Si una página de texto de tu diseño admite unas 400 palabras, un ensayo de 3.000 ocupa siete u ocho páginas, y en un número de 48 páginas solo caben unos pocos como él, después de portada, índice, editorial y créditos. Las cifras son de ejemplo: mide las tuyas con una página compuesta de prueba.
+Muchos problemas de acceso abierto son problemas de calendario. La aceptación, la publicación en línea, la asignación a un número y la apertura del embargo son fechas distintas, y la política puede contar desde cualquiera de ellas. Una revista que publica en línea en marzo y en número en septiembre puede contar el embargo desde marzo o desde septiembre, y esos seis meses deciden si cumples con tu financiador.
 
-Sobre el formato de archivo, pide uno que tu equipo abra y edite sin conversiones arriesgadas, y explica cómo nombrar el fichero. Si la lectura será anónima, pide que el nombre de la autora no aparezca en el documento ni en sus propiedades, y explica cómo hacerlo de forma sencilla. No obligues a instalar programas de pago para enviar.
+Anota las fechas en una tabla desde el principio: envío, aceptación, primera publicación en línea, número, fecha de apertura prevista y fecha límite del financiador. Si la fecha límite cae antes que la apertura prevista, tienes un problema que conviene resolver antes de firmar, no un año después. Y añade un recordatorio para comprobar, el día que se abre, que el archivo del repositorio de verdad es visible.
 
-### Condiciones económicas sin ambigüedad
+**Ejemplo.** Efraín descubre que el número de la revista saldrá ocho meses después de la publicación en línea. Pregunta desde cuándo cuenta el embargo. La respuesta cambia su plan: si cuenta desde el número, la apertura llegaría a los veinte meses de la primera publicación y no cumpliría la convocatoria.
 
-Decir si hay pago es una cuestión de respeto. Si pagas, indica la cantidad o el modo de calcularla, cuándo se paga, qué ocurre si el número se retrasa o se cancela, y qué documentos serán necesarios, con la advertencia de que las obligaciones fiscales dependen de cada país. Si no pagas, dilo con la misma claridad y explica qué recibe la autora: ejemplares, acceso, difusión. No presentes la ausencia de pago como un honor.
+### Qué pierde cada opción
 
-Ten cuidado con las frases como «pago a convenir», que obligan a las personas a preguntar y favorecen a quien negocia mejor. Si el dinero depende de una ayuda que aún no está concedida, dilo así: «pagaremos tal cantidad si se concede la ayuda a la que hemos postulado; si no, ofreceremos ejemplares». Y no olvides que las condiciones de ayudas y subvenciones cambian entre convocatorias, por lo que debes verificar su vigencia antes de prometer nada sobre ellas.
+Toda vía tiene un costo que no es solo dinero. La dorada con cargo pierde equidad entre autores. La híbrida puede hacer que el mismo dinero pague dos veces. La verde con embargo retrasa el acceso justo cuando el resultado es más nuevo, y deja abierta una versión sin la maquetación ni las correcciones finales. La diamante depende de apoyos que pueden desaparecer y de personas que a menudo trabajan sin paga.
 
-### El calendario como tablero vivo
+Nombrar lo que se pierde no sirve para quedarse sin decidir, sino para compensar. Si eliges la verde, puedes añadir una nota en el depósito que remita a la versión publicada. Si eliges una revista diamante, puedes depositar además en un repositorio por si desaparece. Si eliges pagar un cargo, puedes documentar qué recibió a cambio.
 
-El calendario inverso se escribe una vez y se actualiza siempre. Conviene una columna de estado para cada hito: pendiente, en curso, entregado, atrasado. Cuando algo se atrasa, se anota la causa en pocas palabras y la fecha nueva, sin borrar la anterior. Así el calendario conserva la historia del número, que es la materia prima de la revisión posterior.
+### Cómo cambia la tarea según tu papel
 
-Fija una reunión corta y regular para mirarlo, por ejemplo quincenal. La pregunta no es «¿cómo vamos?», que invita a respuestas optimistas, sino «¿qué hito vence antes de la próxima reunión y qué le falta?». Quien tiene la tarea responde con hechos: «faltan las pruebas de dos textos». Si la respuesta es vaga, el hito está en riesgo aunque aún no haya vencido.
+Como **autor**, la pregunta central es si puedes cumplir tus obligaciones y permitir los usos que quieres. Como **editor de una revista**, debes publicar una política completa y coherente: vía, licencia, versiones depositables, cargos, exenciones y preservación, con fecha de actualización. Como **bibliotecario**, orientas sobre acuerdos, repositorios y versiones. Como **corrector o productor**, verificas que la licencia declarada en el artículo coincida con la de la página y los metadatos, porque una contradicción deja al lector sin saber qué puede hacer.
 
-También hay hitos invisibles que conviene hacer visibles: pedir las biografías de las autoras, obtener el permiso de una fotografía, confirmar el papel disponible en la imprenta, preparar el texto de la contracubierta. Ninguno es grande y cualquiera puede detener el número. Añádelos en el primer borrador del calendario.
+**Ejemplo.** En una prueba de composición, el pie de página dice «CC BY», el resumen en línea dice «Todos los derechos reservados» y los metadatos no indican licencia. La persona de producción no elige una por su cuenta: consulta al editor, que revisa el acuerdo firmado, y corrige los tres lugares.
 
-### Las biografías, los permisos y lo que llega al final
+### Autoarchivo en la práctica: el archivo correcto
 
-Muchas publicaciones piden al aceptar lo que podrían pedir al convocar. Si cada autora debe entregar una biografía breve, una foto opcional y la confirmación de que es titular de los derechos de su texto, dilo en la convocatoria como aviso: «si aceptamos tu texto, te pediremos esto antes de tal fecha». Así no hay sorpresas y el calendario puede incluirlo.
+El punto más frágil de la vía verde es el archivo. Cuando una revista acepta un trabajo, suelen existir varias copias parecidas en tu computadora: la del envío, la de la primera revisión, la de la segunda, la que corrigió un coautor y las pruebas de la editorial. Depositar la equivocada es fácil. Para evitarlo, el día de la aceptación guarda una sola copia con un nombre que lo diga todo, sin control de cambios visible, con las figuras incluidas, y compárala con el correo de aceptación.
 
-Si un texto reproduce letras de canciones, poemas ajenos o imágenes de terceros, hace falta decidir quién gestiona el permiso y quién paga. No des por hecho que una cita breve siempre es libre: los límites legales varían. Avisa en la convocatoria de que las autoras deben señalar cualquier material ajeno y de que no publicarás lo que no se pueda autorizar. Esta clase no sustituye la revisión jurídica.
+Añade en la primera página una nota breve: que es la versión aceptada, en qué revista se publicará y, cuando exista, el DOI de la versión de registro. Muchas políticas piden una frase concreta; cópiala literalmente desde la página de la revista y no la traduzcas por tu cuenta. Si el repositorio pide un archivo accesible, con texto seleccionable y figuras descritas, prepáralo antes: convertir una imagen escaneada en texto después es trabajo doble.
 
-### Cerrar la convocatoria y comunicar resultados
+**Ejemplo.** Un coautor de Efraín le envía «la versión final». Al compararla, faltan los cambios que pidió el segundo revisor: era la de la primera ronda. Si la hubiera depositado, los lectores del repositorio verían una conclusión que el equipo ya había corregido.
 
-El día del cierre ocurre una pequeña operación. Se comprueba que el buzón o formulario deja de aceptar envíos o que los tardíos reciben un aviso automático; se cuenta lo recibido; se verifica que todos tengan acuse; se asignan lecturas y se publica, si quieres, un mensaje de agradecimiento con el número de envíos y la fecha de respuesta. Publicar la cifra ayuda a las autoras a entender la competencia, sin exponer a nadie.
+### Equidad: a quién favorece cada modelo
 
-Cuando respondas, cumple la fecha a todos, también a quienes rechazas. No envíes solo las aceptaciones y dejes a los demás en silencio hasta que se den cuenta por el número publicado. Si hay textos en reserva para otro número, dilo como tal, con la fecha prevista y el derecho a retirarlos.
+Conviene mirar el acceso abierto desde los dos lados de la barrera. Para quien lee, cualquier vía que abra el texto mejora las cosas. Para quien escribe, el efecto depende de quién paga. Un sistema basado en cargos favorece a equipos con grandes ayudas e instituciones con acuerdos, y deja en desventaja a investigadores independientes, a estudiantes y a instituciones con pocos recursos, aunque las exenciones alivien una parte.
 
-### Tres convocatorias comparadas
+Los modelos sin cargos evitan esa barrera, pero exigen que alguien sostenga la revista con regularidad. Un apoyo que depende de una sola persona entusiasta se acaba cuando ella se jubila. Cuando valores una propuesta de cambio, pregunta las dos cosas: quién queda fuera si hay que pagar y quién deja de trabajar si nadie paga.
 
-Imagina tres versiones para el mismo número de Sobremesa. La primera pide «textos sobre comida»: la lectora no sabe si cabe una receta, un poema o un reportaje. La segunda pide «ensayos académicos sobre alimentación y sociedad»: es precisa, pero deja fuera al taller de la vecina que narra mejor que nadie las comidas de los obreros. La tercera, la que escribió Jimena, fija géneros, extensión y preguntas orientadoras sin imponer una tesis ni un registro. La diferencia entre la segunda y la tercera no es de rigor, sino de a quién se invita. Ambas son coherentes; solo una coincide con la línea de una revista de lectores no especialistas.
-
-El ejercicio de escribir tres versiones y compararlas es útil antes de publicar. Te obliga a ver qué decisiones habías tomado sin notarlo y qué personas quedaban fuera por una palabra.
-
-### La convocatoria permanente
-
-Algunas publicaciones mantienen una convocatoria abierta todo el año, sin tema ni fecha de cierre. Es cómoda para quien escribe y exige disciplina a quien lee. La forma de no convertirla en un pozo sin fondo es establecer ventanas de lectura y plazos propios: lo recibido hasta tal día se lee en tal mes y se responde antes de tal otro. Sin ventanas, los envíos se acumulan y los más antiguos esperan indefinidamente porque siempre hay algo más urgente.
-
-Puedes combinarla con temas: una sección abierta todo el año y un dosier temático con fecha. En ese caso, declara de forma visible qué envíos van a cada lugar y no muevas un texto de una vía a otra sin avisar a su autora, porque las expectativas de plazo son distintas. Revisa al menos una vez al año si la ventana sigue funcionando: si el plazo de respuesta real supera al anunciado de manera repetida, el anuncio miente, y es preferible cerrarla un tiempo y decirlo.
-
-### Lo que una convocatoria enseña al equipo
-
-Después del cierre, mira lo recibido como información, no solo como material. ¿Qué géneros dominan? ¿Cuántos envíos se salieron de las condiciones y en qué punto? Si muchos superan la extensión, quizá el límite no se veía; si llegan poemas a una convocatoria que los excluía, la exclusión estaba enterrada en el último párrafo. Cada error repetido de las autoras señala algo que corregir en el texto, no en ellas.
-
-Anota también de dónde llegaron los envíos, si puedes preguntarlo sin pedir datos innecesarios. Con ello sabrás qué canales de difusión funcionan y a quién no estás alcanzando. Esta hoja de aprendizaje, de media página por convocatoria, hace que la siguiente sea mejor sin depender de la memoria de nadie, y es un insumo directo para la revisión anual de la línea y del calendario.
-
-### Antes de publicar, una prueba de envío
-
-Recorre tú mismo el camino que pedirás. Escribe un archivo de prueba, mándalo a la dirección o formulario, comprueba que llega, que recibes el acuse, que se puede abrir en el equipo de quien leerá y que el nombre del fichero no rompe nada. Hazlo también desde un teléfono, porque muchas personas escriben y envían desde él. Luego pide a alguien que no conozca el sistema que repita el proceso mientras tú observas sin intervenir.
-
-Esta prueba de diez minutos detecta direcciones mal escritas, límites de tamaño, formularios que no guardan y respuestas automáticas que prometen lo contrario de lo que dice la convocatoria. Descubrirlo después del cierre significa que hubo personas que creyeron haber enviado y no llegaron a hacerlo, sin modo de saber cuántas fueron ni de reparar el daño con justicia. Anota el resultado de la prueba junto al calendario y repítela si cambias de herramienta.
-
-Cuando tengas dos o tres convocatorias cerradas, compáralas en una sola hoja: fecha de publicación, plazo anunciado, envíos recibidos, envíos que cumplían las condiciones y fecha real de respuesta. La comparación muestra, mejor que la memoria, cuánto plazo necesita tu comunidad y cuánto tiempo de lectura conviene reservar la próxima vez.
+**Límite.** No hay un modelo que resuelva a la vez equidad, sostenibilidad y rapidez para todas las comunidades. Por eso conviven varios, y por eso una política sensata en una revista regional puede ser distinta de la de una revista internacional con grandes volúmenes.
 
 ## Ejemplo guiado
 
-Continuamos con Sobremesa; todos los datos son inventados.
+El financiador, la revista y el texto de sus políticas son inventados.
 
-**Antes.** «Envíanos tus textos sobre comida. Fecha límite: pronto.»
+### Paso 1: recoger el texto
 
-**Paso 1: propósito del número.** Jimena escribe: «Queremos saber cómo la cocina guarda la memoria de las familias y los barrios, también cuando la memoria es incómoda».
+La revista «Estudios de Archivo y Territorio» declara: «Todos los artículos se publican para suscriptores. Los autores que lo deseen pueden pagar un cargo para publicar en abierto bajo licencia CC BY-NC. Los autores pueden depositar la versión aceptada en el repositorio de su institución doce meses después de la publicación». Efraín guarda una copia con fecha.
 
-**Paso 2: tipo de convocatoria.** Temática, con un encargo para una historiadora local sobre los mercados del barrio, porque nadie lo enviará solo.
+### Paso 2: identificar la vía
 
-**Paso 3: fecha de salida y calendario inverso.** La salida es el 30 de junio. Jimena, Juan (maquetación) y Sara (lectura) calculan:
+Es híbrida, con opción dorada de pago, y además permite la vía verde con embargo de doce meses.
 
-| Hito | Fecha límite | Responsable |
-| --- | --- | --- |
-| Distribución | 30 de junio | Juan |
-| Entrega a imprenta | 12 de junio | Juan |
-| Aprobación de pruebas | 5 de junio | Jimena |
-| Maqueta lista | 25 de mayo | Juan |
-| Textos editados y corregidos | 10 de mayo | Sara |
-| Respuesta a las autoras | 5 de abril | Sara |
-| Cierre de recepción | 25 de febrero | Jimena |
-| Publicación de la convocatoria | 25 de enero | Jimena |
+### Paso 3: cruzar con la convocatoria
 
-Entre el cierre y la respuesta hay seis semanas; Sara estima treinta envíos a veinte minutos en primera lectura, unas diez horas, más la segunda de los diez mejores. Cabe.
+El fondo exige apertura en el momento de publicar o, como máximo, doce meses después. La vía verde de la revista cumple el plazo máximo, por poco. No menciona licencia. Efraín escribe al fondo: ¿admite la vía verde?, ¿exige una licencia concreta?, ¿cuenta el plazo desde la publicación en línea o desde el número?
 
-**Paso 4: texto público.** «Sobremesa prepara su número de junio sobre cocina y memoria. Buscamos ensayo, crónica y relato de 1.500 a 3.000 palabras, inéditos, sobre lo que se transmite en una mesa y lo que se pierde. No publicamos recetas sin relato ni poesía. Envía un documento editable a la dirección de envíos con el asunto "Memoria" antes del 25 de febrero a las 23:59, hora local. Responderemos antes del 5 de abril. Pedimos autorización para publicar tu texto en este número y en su versión digital; conservas tus derechos para otros usos, según el acuerdo que firmaremos. No hay pago; cada autora recibirá dos ejemplares. Usamos tus datos solo para gestionar tu envío. Si necesitas enviarlo en otro formato por accesibilidad, escríbenos».
+### Paso 4: recibir las respuestas
 
-**Paso 5: revisar.** Juan lee como autor y pregunta: ¿se admiten envíos simultáneos?, ¿se cuentan las notas en la extensión? Las respuestas se añaden: sí se admiten, avisando; las notas cuentan.
+El fondo, en la versión ficticia del caso, responde que admite repositorio, cuenta desde la publicación en línea y no exige licencia. Con esto, publicar en la revista sin pagar y depositar la versión aceptada cumple. Si el fondo hubiera exigido CC BY, el cargo con CC BY-NC no habría cumplido y el depósito sin licencia tampoco; habría tenido que buscar otra revista o negociar.
 
-**Después.** El aviso nuevo es más largo, pero ahorra mensajes. Y el calendario tiene nombres: el 5 de abril no es una esperanza, sino un compromiso de Sara.
+### Paso 5: plan escrito
 
-**Paso 6: prever el fallo.** ¿Qué pasa si al cierre hay ocho envíos? Sara acuerda no ampliar en silencio: el 26 de febrero decidirán si encargan dos textos a personas concretas, lo que no afecta a quienes ya enviaron.
+Efraín anota: enviar; al aceptar, guardar el manuscrito aceptado con nombre `catrileo_aceptado_AAAA-MM-DD`; depositar ese mismo día en el repositorio con embargo y fecha de apertura; añadir el DOI cuando se publique; fijar un recordatorio a los doce meses para comprobar que se abrió; y avisar al fondo en el informe final.
 
-### Segundo caso: un calendario que se rompe y se repara
+### Antes y después
 
-El 10 de marzo, Sara informa de que llegaron cuarenta y ocho envíos en lugar de treinta. El cálculo de lectura pasa de unas diez horas a dieciséis, más la segunda ronda. El hito de respuesta del 5 de abril está en riesgo.
+**Antes:** «La revista tiene acceso abierto, así que sirve».
 
-**Paso 1: medir.** Faltan seis horas extra de primera lectura y cuatro de segunda. Sara dispone de cuatro horas semanales; en las tres semanas y media que quedan hay unas catorce. No alcanza.
+**Después:** «La revista es de suscripción; puedo cumplir mediante depósito de la versión aceptada con doce meses de embargo, sin licencia CC, según la respuesta escrita del fondo. Consulté la política el día que anoto y guardé copia».
 
-**Paso 2: opciones.** Sumar una lectora externa con instrucciones, aplazar la respuesta dos semanas o reducir la segunda ronda a menos textos. Jimena descarta reducir la segunda ronda porque debilita los criterios. Invita a una lectora con la ficha, que declara no conocer a ninguno de los finalistas.
+### Caso breve: la revista que abre
 
-**Paso 3: comunicar.** No hace falta aviso si la fecha se cumple; en caso contrario, el 25 de marzo enviarán el aviso de nueva fecha.
+Una sociedad inventada decide que su revista pase de suscripción a acceso abierto sin cargos. Su editora prepara una lista: fecha del cambio; qué licencia se aplica desde entonces; qué ocurre con los artículos anteriores, que no pueden relicenciarse sin permiso de sus titulares; cómo se sostendrá el presupuesto; cómo se informará a indexadores y bibliotecas. El segundo punto es el que más se olvida.
 
-**Paso 4: aprender.** Anotan que la estimación de envíos fue la causa y que para el próximo número usarán cuarenta y ocho como referencia, no treinta.
+### Caso breve: reescribir una política confusa
 
-El caso muestra que un buen calendario no evita las sorpresas, pero permite detectarlas a tiempo, cuando todavía hay opciones.
+El siguiente texto es inventado. «Somos una revista abierta. Todos los derechos reservados. Los autores pueden difundir su trabajo libremente. Pueden aplicarse cargos». Parece amable y no permite decidir nada. «Abierta» y «todos los derechos reservados» se contradicen; «difundir libremente» no dice qué versión ni dónde; «pueden aplicarse cargos» no dice cuánto ni a quién.
+
+La editora de esta revista ficticia la reescribe así: «Los artículos se publican en acceso abierto desde su publicación en línea, bajo licencia CC BY 4.0. Los autores conservan la titularidad. Pueden depositar cualquier versión en repositorios sin embargo, indicando la referencia de la versión publicada. La revista no cobra cargos por enviar ni por publicar; la sostiene la sociedad que la edita. Los materiales de terceros pueden tener otras condiciones, indicadas junto a cada uno. Política revisada en la fecha que consta al pie».
+
+Compara las dos. La segunda contesta las seis preguntas del recorrido y puede comprobarse: si aparece un cargo en una factura, el autor tiene un texto que lo niega. También compromete a la revista. Antes de publicar una frase como «sin cargos», la editora debe confirmar con la sociedad que ese apoyo existe y por cuánto tiempo, porque una promesa que se rompe al año siguiente daña a quienes ya planificaron su envío.
+
+**Decisión pendiente en el ejemplo.** Los artículos publicados antes del cambio no quedan bajo la nueva licencia automáticamente. La editora anota que la política debe indicar desde qué número se aplica y qué ocurre con los anteriores.
 
 ## Práctica
 
-**Materiales.** Tu línea editorial, un calendario, tu estimación de horas y una persona que lea la convocatoria como posible autora.
+### Taller: desmontar una política
 
-**Tiempo.** Unos 110 minutos.
+**Materiales.** La página de políticas de una revista real de tu área, la convocatoria de un financiador o una política institucional (si no tienes, usa la frase del caso, declarando que es ficticia) y unos ochenta minutos.
 
-1. **Propósito del número (10 min).** Dos frases.
-2. **Tipo y tema (15 min).** Elige y justifica.
-3. **Texto de la convocatoria (30 min).** Con todos los elementos de la lista.
-4. **Calendario inverso (30 min).** Desde la salida, con márgenes y responsables.
-5. **Lectura externa (15 min).** Pide que anote dudas sin explicaciones previas.
-6. **Revisión (10 min).** Responde las dudas en el texto y ajusta fechas.
+1. **Copiar el texto (10 min).** Guarda lo relevante con la fecha de consulta en `politica-original.md`. Cita breve; no reproduzcas la página entera.
+2. **Clasificar (15 min).** Vía, versiones depositables, plazo, repositorios permitidos.
+3. **Licencia (10 min).** Cuál se ofrece, si es obligatoria o elegible, excepciones para materiales de terceros.
+4. **Costos (10 min).** Cargo, exenciones, acuerdos institucionales que puedas verificar.
+5. **Compatibilidad (15 min).** Compara con el financiador y señala los puntos sin respuesta.
+6. **Preguntas (10 min).** Redacta un correo breve para aclararlos. No lo envíes si es solo un ejercicio.
+7. **Fecha y revisión (10 min).** Anota cuándo volver a consultarla.
 
-**Entregables.** `convocatoria.md` y `calendario-inverso.md`.
+**Entregables.** `analisis-oa.md` con el análisis, la tabla de vía, licencia y costos, y la lista de lo que queda por verificar.
 
 ## Ejercicios
 
-### 1. Lo que falta
+### 1. Abierto o no
 
-Toma «Buscamos poemas, fecha límite en marzo» y escribe la lista de datos ausentes.
+Clasifica: (a) artículo legible en la web sin licencia; (b) artículo con CC BY en la revista; (c) manuscrito aceptado en un repositorio con embargo vigente; (d) artículo abierto temporalmente por una campaña.
 
-**Criterio de aceptación:** al menos ocho, con la consecuencia de cada ausencia. **Pista:** piensa en quien quiere enviar y en quien debe leer.
+**Criterio de aceptación:** cada respuesta separa lectura y reutilización. **Solución comentada:** (c) aún no es accesible, aunque esté depositado; lo será al terminar el embargo.
 
-### 2. Calendario que no cabe
+### 2. Elegir licencia
 
-La salida es en tres meses; lectura 6 semanas, edición 4, maquetación 3, pruebas 2, imprenta 3. Propón una solución.
+Una autora quiere que su artículo pueda traducirse y usarse en cursos, con atribución, pero teme que alguien venda una traducción mala. ¿Qué licencia le explicas y qué pierde?
 
-**Criterio de aceptación:** no ocultas el problema. **Solución comentada:** las etapas suman 18 semanas y solo hay unas 13; hay que mover la salida, reducir el número, encargar menos textos o solapar etapas con control.
+**Criterio:** presenta al menos dos opciones con sus efectos. **Pista:** NC no controla la calidad; limita usos comerciales, incluidos algunos educativos pagados.
 
-### 3. Aviso de retraso
+### 3. Sin presupuesto
 
-Redacta el mensaje a quienes enviaron porque no cumplirás la fecha de respuesta.
+Un equipo no puede pagar ningún cargo y su financiador exige apertura inmediata. Propón dos caminos y sus condiciones.
 
-**Criterio de aceptación:** incluye nueva fecha y posibilidad de retirar. **Pista:** una sola razón, sin excusas.
+**Criterio:** cada camino se verifica contra una política concreta, sin copias no autorizadas. **Pista:** revistas diamante, exenciones y acuerdos institucionales.
 
-### 4. Temática o abierta
+### 4. Coherencia de una política
 
-Elige para un primer número de una revista con dos lectoras y justifica.
+Escribe la política de acceso abierto de una revista ficticia en doce líneas, con vía, licencia, versiones, plazo, cargos y preservación.
 
-**Criterio de aceptación:** se apoya en capacidad de lectura y en coherencia. **Pista:** calcula minutos por texto.
+**Criterio:** ningún punto se contradice y se indica fecha de actualización. **Solución comentada:** revisa que la licencia no restrinja un uso que la vía de depósito promete.
 
-### 5. Difusión justa
+### 5. Material de terceros
 
-Lista cinco lugares de difusión que alcancen a personas fuera de tu círculo.
+Un artículo con CC BY incluye un mapa cuyo permiso es solo para esa revista. Redacta la nota que acompañará el mapa.
 
-**Criterio de aceptación:** cada lugar nombra a quién llega. **Pista:** piensa en quién no usa las redes que tú usas.
+**Criterio:** dice claramente que el mapa no está cubierto por la licencia. **Pista:** indica la fuente y remite al titular.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Llegan textos que no sirven | Aviso vago | Declarar géneros, extensión y exclusiones |
-| Nadie sabe cuándo se responde | No hay plazo de respuesta | Fijar fecha y cumplirla o avisar |
-| El cierre es «pronto» | No se hizo calendario inverso | Calcular desde la salida |
-| Pruebas la víspera | Sin margen | Colocar colchones por etapa |
-| Se amplía el plazo sin aviso | Se atiende solo a quien pregunta | Comunicar a todos, con motivo |
-| Los derechos se discuten después | No se dijo qué se pide | Explicar usos y acordar por escrito |
+| Creer que vía dorada significa pagar | El nombre se confunde con el precio | Separar dónde se abre de quién paga |
+| Depositar el PDF final sin permiso | No se distinguen versiones | Leer la política y rotular archivos |
+| Elegir revista sin mirar al financiador | Se lee la convocatoria tarde | Cruzar requisitos antes de enviar |
+| Confundir abierto con bueno o malo | Se mezclan acceso y calidad | Evaluarlos por separado |
+| Aplicar licencia a material ajeno | Se cree que cubre todo | Señalar excepciones junto a cada elemento |
+| Citar una política sin fecha | Se asume que no cambia | Anotar fecha y guardar copia |
 
-El error más grave es el silencio. Quien envió un texto y no recibe nada durante meses no sabe si llegó, si fue rechazado o si puede enviarlo a otra parte. Un acuse automático y una fecha cumplida cambian la experiencia por completo.
-
-El segundo es prometer lo que no se puede, como comentarios extensos a todos. Es preferible ofrecer menos y hacerlo bien.
+El más costoso es incumplir una condición de financiación, porque se descubre al rendir cuentas, cuando el contrato ya está firmado. Cinco minutos de lectura antes de elegir revista ahorran meses de negociación. El segundo es la contradicción entre licencia declarada, contrato y metadatos: el lector no sabe qué puede hacer y la revista tampoco sabe qué prometió.
 
 ## Autoevaluación
 
-**1. ¿Qué es un calendario inverso?**
+**1. ¿Qué dos cosas incluye el acceso abierto según la declaración de Budapest?**
 
 <details><summary>Respuesta</summary>
 
-Un plan que parte de la fecha de salida y resta etapas hacia atrás para saber cuándo debe empezar cada una.
+Disponibilidad gratuita en internet y permiso para leer, descargar, copiar, distribuir, imprimir, buscar o enlazar el texto, con el derecho de autor orientado a la integridad y el reconocimiento.
 
 </details>
 
-**2. ¿Por qué declarar si se admiten envíos simultáneos?**
+**2. ¿Qué diferencia la vía dorada de la diamante?**
 
 <details><summary>Respuesta</summary>
 
-Porque condiciona lo que la autora puede hacer con su texto mientras espera y evita conflictos si otro lugar lo acepta.
+En ambas la revista está abierta. La dorada describe dónde se abre y a menudo lleva un cargo al autor; la diamante no cobra ni a lectores ni a autores, porque otra entidad sostiene los costos.
 
 </details>
 
-**3. ¿Dónde se colocan los márgenes?**
+**3. ¿Qué es un embargo?**
 
 <details><summary>Respuesta</summary>
 
-Antes de los hitos críticos, repartidos, no solo al final.
+Un plazo tras la publicación durante el cual la copia depositada en un repositorio no puede ser pública. Su duración depende de la política de la revista y del financiador.
 
 </details>
 
-**4. ¿Qué dos mitades tiene una convocatoria?**
+**4. ¿Puede una revista híbrida incumplir lo que pide un financiador?**
 
 <details><summary>Respuesta</summary>
 
-La invitación, que dice qué se busca y por qué, y las condiciones, que dicen cómo, cuándo y con qué efectos.
+Sí. Algunos financiadores no cubren o no aceptan el cargo en revistas híbridas, o exigen una licencia que la revista no ofrece. Hay que cruzar ambas políticas.
 
 </details>
 
-**5. ¿Qué haces si no podrás responder en plazo?**
+**5. ¿Qué permite CC BY y qué exige?**
 
 <details><summary>Respuesta</summary>
 
-Avisar antes del vencimiento con la nueva fecha y ofrecer retirar el texto.
+Permite copiar, distribuir y adaptar, incluso con fines comerciales, siempre que se atribuya la autoría y se indique la licencia según sus términos.
 
 </details>
 
-**6. ¿Por qué cuidar dónde difundes?**
+**6. ¿Por qué estar en DOAJ no es el único criterio de calidad?**
 
 <details><summary>Respuesta</summary>
 
-Porque quien ve el aviso determina quién puede enviar; una difusión estrecha reproduce el círculo del equipo.
+Porque es una señal de que la revista declara cumplir ciertos criterios de apertura y prácticas, pero no evalúa cada artículo. Y no figurar puede deberse a antigüedad insuficiente.
 
 </details>
 
-**7. ¿Cuándo usarías un encargo?**
+**7. En el caso de Efraín, ¿qué pregunta era imprescindible hacer al fondo?**
 
 <details><summary>Respuesta</summary>
 
-Cuando necesitas un asunto o una voz que probablemente no llegará por convocatoria, asumiendo las condiciones que ofreces.
+Si admite la vía verde, desde cuándo cuenta el plazo y si exige una licencia. Sin esas respuestas no se puede saber si depositar la versión aceptada cumple.
 
 </details>
 
@@ -364,81 +340,87 @@ Cuando necesitas un asunto o una voz que probablemente no llegará por convocato
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Convocatoria | call for submissions | Anuncio que invita a enviar textos con condiciones. |
-| Encargo | commission | Petición directa de un texto a una persona. |
-| Calendario inverso | backward schedule | Plan calculado desde la fecha de salida hacia atrás. |
-| Hito | milestone | Fecha en que debe completarse una etapa con un entregable. |
-| Margen | buffer | Tiempo reservado para imprevistos entre etapas. |
-| Envío simultáneo | simultaneous submission | Texto enviado a la vez a varios lugares. |
-| Acuse de recibo | acknowledgment | Confirmación de que un envío llegó. |
-| Plazo de respuesta | response time | Fecha comprometida para decidir sobre un envío. |
+| Acceso abierto | open access | Disponibilidad libre de la literatura con permisos de uso. |
+| Vía dorada | gold open access | Versión publicada abierta en la propia revista. |
+| Vía verde | green open access | Copia depositada en un repositorio según la política. |
+| Vía diamante | diamond open access | Revista abierta sin cargos para lectores ni autores. |
+| Revista híbrida | hybrid journal | Revista de suscripción que abre artículos pagados. |
+| Cargo por publicar | article processing charge | Pago asociado a la publicación abierta de un artículo. |
+| Embargo | embargo | Plazo antes de que una copia depositada sea pública. |
+| Retención de derechos | rights retention | Licencia que el autor aplica antes de firmar con la editorial. |
+| Exención | waiver | Dispensa total o parcial de un cargo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `convocatoria.md` junto con `calendario-inverso.md`: el texto de la convocatoria y el calendario desde la fecha de salida, con responsables.
+El artefacto es `analisis-oa.md`: un análisis de la política de acceso abierto de una revista con vías, licencia y costos, y con lo que queda por verificar.
 
 Lista de verificación:
 
-- Todos los elementos de la convocatoria están presentes.
-- Plazos de envío y de respuesta con fecha.
-- Derechos, pago y datos explicados con claridad.
-- El calendario cuenta desde la salida y tiene márgenes.
-- Cada hito tiene responsable y los críticos sustituto.
-- Una persona externa leyó el texto y sus dudas se resolvieron.
+- El texto relevante de la política está citado brevemente y fechado.
+- La vía está identificada y justificada.
+- Se indica qué versión puede depositarse, dónde y cuándo.
+- La licencia se explica en términos de lo que permite y exige.
+- Los costos y exenciones se describen sin cifras inventadas.
+- Se cruza con un financiador o se declara que no existe.
+- Las preguntas pendientes están escritas.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Convocatoria | Incompleta o vaga | Completa y legible | Anticipa dudas y accesibilidad |
-| Calendario | Sin fechas o sin orden | Inverso con responsables | Con márgenes, sustitutos y alternativas |
-| Trato | No se compromete respuesta | Fecha de respuesta | Plan de aviso ante incumplimiento |
+| Vía y versión | Confundidas | Correctas y justificadas | Incluye plazos y repositorios |
+| Licencia | Solo el nombre | Permisos y condiciones | Señala excepciones y efectos |
+| Verificación | Sin fecha | Fecha y fuente | Copia guardada y plan de revisión |
+| Compatibilidad | Ausente | Cruzada con la ayuda | Plan de cumplimiento |
 
 ## Límites
 
-Esta clase no define la ficha de evaluación ni las respuestas, que llegan en la siguiente. Las cláusulas de derechos, los pagos y el tratamiento de datos dependen de la ley aplicable y de cada acuerdo; no es asesoría legal y conviene revisarlos con quien sepa. Las bases de concursos y premios tienen reglas propias y no son lo mismo que una convocatoria de revista.
+Esta clase no asesora sobre contratos ni sobre la ley aplicable a una licencia o cesión; para casos concretos, consulta a un profesional. Las políticas de revistas, editoriales, financiadores y directorios cambian con frecuencia: verifica vigencia antes de decidir.
 
-Las plataformas para recibir envíos cambian sus funciones y condiciones: verifica su vigencia. Si usas inteligencia artificial para redactar el aviso, comprueba cada fecha y condición, porque puede inventar requisitos, y decláralo. No cargues textos ni datos de autoras en servicios externos sin autorización. Para la accesibilidad, publica la convocatoria como texto en una página, no solo como imagen o cartel, y ofrece una vía alternativa de envío.
+No se dan cifras de cargos ni porcentajes de difusión, que varían y necesitan fuentes actualizadas. Tampoco se analizan los acuerdos con consorcios de ningún país.
 
-### ¿Cobrar por enviar es aceptable?
+Accesibilidad: un texto abierto que no se puede leer con un lector de pantalla no está abierto para todas las personas; publicar en formatos estructurados ayuda. Inteligencia artificial: algunas personas usan herramientas para resumir políticas; pueden equivocarse en condiciones decisivas, así que comprueba cada afirmación en la fuente. Ética: el acceso abierto no autoriza a publicar datos personales sin protección.
 
-Depende de la comunidad y la publicación; genera debate. Si lo haces, explica el destino del dinero, ofrece exenciones y no lo presentes como condición de publicación si no lo es.
+### ¿La licencia cambia la forma de citar?
 
-### ¿Cuánto debe durar el plazo de envío?
+No sustituye a la cita académica. Cuando usas una idea, citas el trabajo como en cualquier caso. Cuando además reutilizas material bajo licencia, por ejemplo una figura, indicas también la autoría, la fuente, la licencia y si la modificaste. Son dos obligaciones distintas, una de integridad y otra del permiso, y conviene cumplir ambas en la misma nota. Si adaptas la figura, dilo con palabras claras, como «adaptada de», para que nadie atribuya tus cambios al autor original.
 
-Lo suficiente para que alguien que no tenía el texto escrito pueda hacerlo; la duración adecuada depende del género y la extensión. Pregunta a autoras de tu comunidad.
+### ¿Qué hago si la política de la revista no menciona repositorios?
 
-### ¿Puedo publicar la convocatoria antes de saber la imprenta?
+No lo interpretes como permiso ni como prohibición. Escribe a la revista y pide una respuesta por escrito que indique versión, plazo y condiciones. Guarda el correo junto a tu contrato. Si no contestan, revisa lo que dice el acuerdo de publicación sobre los derechos que cedes y los que conservas, y consulta en tu biblioteca.
 
-Puedes, si la salida está holgada, pero no prometas detalles que dependan de ella, como el formato exacto o los ejemplares. Pide el presupuesto y el plazo de impresión antes de fijar la fecha de salida.
+### ¿Un artículo en abierto deja de tener autor?
 
-### ¿Qué hago si casi nadie envía?
+No. La apertura regula quién puede leer y reutilizar, no quién lo escribió. La atribución sigue siendo obligatoria con una licencia CC, y la autoría y la responsabilidad permanecen. Si más tarde se descubre un error, quienes firman siguen debiendo responder por él y colaborar en la corrección, esté abierto el texto o no.
 
-Revisa primero dónde y cuándo difundiste, y si el plazo fue suficiente. Luego revisa si el tema era demasiado estrecho. Encargar es legítimo; rebajar los criterios en silencio no lo es. Si decides ampliar, hazlo con un aviso general y antes del cierre.
+### ¿Puedo compartir mi propio artículo en una red académica?
 
-### ¿Y si alguien envía fuera de plazo?
+Depende del acuerdo que firmaste y de la versión. Las redes académicas no son repositorios institucionales, y algunas políticas las excluyen. Lee antes de subir.
 
-Decide antes y aplica a todos. Lo más claro es no admitirlo y ofrecer la siguiente convocatoria. Si decides admitir un envío tardío por una causa acreditada, hazlo con una regla escrita que valga para cualquiera en la misma situación.
+### ¿Pierdo el control de mi obra con CC BY?
+
+Concedes permisos amplios por adelantado y no puedes retirarlos a quien ya actuó conforme a la licencia. Sigues pudiendo exigir la atribución y el respeto a las condiciones. El efecto exacto depende de la ley aplicable.
 
 ## Fuentes
 
-- Committee on Publication Ethics (COPE), *Core Practices*. Qué respalda: procesos editoriales transparentes y comunicados a las autoras (sugerida, no consultada en esta versión).
-- Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: la publicación visible de instrucciones para autores, cargos y licencias en revistas académicas (oficial, consultada el 2026-12-26).
-- The University of Chicago Press, *The Chicago Manual of Style*, edición vigente. Qué respalda: la relación entre autoras, editores y calendarios de producción (sugerida, no consultada en esta versión).
-- Judith Butcher, Caroline Drake y Maureen Leach, *Butcher's Copy-editing*, Cambridge University Press. Qué respalda: la planificación de etapas de edición y pruebas (sugerida, no consultada en esta versión).
-- Creative Commons, sitio oficial de la organización sobre sus licencias. Qué respalda: las opciones de licencia que pueden pedirse o ofrecerse (sugerida, no consultada en esta versión).
+- Budapest Open Access Initiative, declaración del 14 de febrero de 2002. Qué respalda: la definición de acceso abierto y las dos estrategias (oficial, consultada el 2026-12-26).
+- Creative Commons, página sobre las licencias CC. Qué respalda: las condiciones de las seis licencias (oficial, consultada el 2026-12-26).
+- cOAlition S, *Rights Retention Strategy*. Qué respalda: la exigencia de licencia abierta sin embargo para sus financiados (oficial, consultada el 2026-12-26).
+- Directory of Open Access Journals, *Guide to applying*. Qué respalda: los criterios de inclusión de revistas abiertas, sujetos a cambio (sugerida, no consultada en esta versión).
+- Peter Suber, *Open Access*, 2012. Qué respalda: la explicación general de vías y licencias (sugerida, no consultada en esta versión).
+- UNESCO, *Recomendación sobre la Ciencia Abierta*, 2021. Qué respalda: la relación entre acceso abierto y ciencia abierta (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase usa el ritmo de Periodicidad, números y volúmenes y los criterios de Línea editorial y consejo editorial. Su continuación natural es Gestión de colaboraciones y evaluación, donde los envíos se registran, se leen y se responden, y Producción de un número, que consume el calendario que acabas de construir.
+El análisis de esta clase se completa con Derechos de autor y licencias Creative Commons en ciencia, que profundiza cesiones y licencias; Repositorios institucionales, donde practicarás el depósito; y Preprints y ciencia abierta, sobre las versiones previas. La integridad de las revistas que cobran se trata en Integridad: plagio, fabricación y revistas depredadoras.
 
-Antes de avanzar, pide a alguien que encuentre en tu convocatoria la fecha límite en menos de diez segundos. Si no puede, reordena el texto.
+El siguiente paso es Editorial universitaria y de investigación. Verás una institución que publica con criterios académicos y debe decidir cuánto abrir de su catálogo sin quebrar su presupuesto, una tensión que ya conoces. Guarda `analisis-oa.md`: volverás a él cuando armes el dossier del proyecto final.
 
 ---
 
 <div align="center">
 
-**[← Clase 29.03](../../29/03/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.05 →](../../29/05/README.md)**
+**[← Clase 29.03](../../29/03/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.05 →](../../29/05/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -3,13 +3,13 @@
 
 # 📘 Bloque 20 — Construcción integral de un libro
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-20%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-23-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-46-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-20%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-23-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-46-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 19 Corrección y edición profesional](19-correccion-y-edicion-profesional.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [21 Editorial tradicional y cargos →](21-editorial-tradicional-y-cargos.md)**
+**[← 19 Corrección y edición profesional](19-correccion-y-edicion-profesional.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [21 Editorial tradicional y cargos →](21-editorial-tradicional-y-cargos.md)**
 
 </div>
 
@@ -36,7 +36,7 @@ El último tramo reúne lo administrativo y lo comprobable: la ficha y los metad
 
 Este bloque está después de los fundamentos de escritura, lengua, narrativa y géneros, y después de la parte 19, Corrección y edición profesional. Da por sabido que ya existe un texto trabajado y revisado, y que sabes distinguir un género de otro. Aquí ese texto se convierte en objeto: se ordena, se viste con paratextos y se prepara para producirse.
 
-Es también la puerta de entrada a la producción. Habilita la parte 21, Editorial tradicional y cargos, donde verás quién hace cada tarea en una casa editorial, y la parte 23, Autopublicación y plataformas online, donde aplicarás lo mismo sin equipo. Prepara además la parte 25, Tipografía, diseño y producción física, que profundiza lo que aquí solo se introduce, y la parte 26, Digital publishing, EPUB y accesibilidad, que lleva el archivo digital a un nivel técnico mayor.
+Es también la puerta de entrada a la producción. Habilita la parte 21, Editorial tradicional y cargos, donde verás quién hace cada tarea en una casa editorial, y la parte 24, Autopublicación y plataformas online, donde aplicarás lo mismo sin equipo. Prepara además la parte 26, Tipografía, diseño y producción física, que profundiza lo que aquí solo se introduce, y la parte 27, Digital publishing, EPUB y accesibilidad, que lleva el archivo digital a un nivel técnico mayor.
 
 ## 🎒 Antes de empezar
 
@@ -117,13 +117,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 05. Portada, contraportada y solapas
 
-¿Qué debe decir cada cara externa del libro y qué conviene dejar fuera? La clase analiza el título, el subtítulo, el nombre del autor, el texto de contraportada, la biografía de solapa y los elementos comerciales como código de barras o recomendaciones. Un ejemplo: reducir una contraportada de doscientas palabras a un gancho, un resumen breve y una frase de reseña verificable. Cuesta resumir sin destripar ni exagerar. Se conecta con Diseño de cubierta y con la parte 40, Marketing del libro y comunidad.
+¿Qué debe decir cada cara externa del libro y qué conviene dejar fuera? La clase analiza el título, el subtítulo, el nombre del autor, el texto de contraportada, la biografía de solapa y los elementos comerciales como código de barras o recomendaciones. Un ejemplo: reducir una contraportada de doscientas palabras a un gancho, un resumen breve y una frase de reseña verificable. Cuesta resumir sin destripar ni exagerar. Se conecta con Diseño de cubierta y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Textos de portada, contraportada y solapas redactados y revisados. · [Abrir la clase →](../classes/20/05/README.md)
 
 ### 06. Páginas preliminares: portada, legales, dedicatoria
 
-¿Qué va antes del primer capítulo y en qué orden? La clase describe la anteportada, la portadilla, la página de derechos con créditos, ISBN y depósito legal, la dedicatoria y el epígrafe, y explica por qué la página de derechos es información útil y no un trámite. Un ejemplo: armar los preliminares de un libro de cuentos con créditos de ilustración y traducción. Cuesta decidir qué datos son obligatorios según el país; depende de la normativa aplicable. Se conecta con ISBN y depósito legal y con la parte 36, Propiedad intelectual y derechos.
+¿Qué va antes del primer capítulo y en qué orden? La clase describe la anteportada, la portadilla, la página de derechos con créditos, ISBN y depósito legal, la dedicatoria y el epígrafe, y explica por qué la página de derechos es información útil y no un trámite. Un ejemplo: armar los preliminares de un libro de cuentos con créditos de ilustración y traducción. Cuesta decidir qué datos son obligatorios según el país; depende de la normativa aplicable. Se conecta con ISBN y depósito legal y con la parte 37, Propiedad intelectual y derechos.
 
 **Evidencia:** Bloque de preliminares completo con página de derechos y créditos. · [Abrir la clase →](../classes/20/06/README.md)
 
@@ -141,13 +141,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 09. Bibliografía, glosario y apéndices
 
-¿Qué material de apoyo debe ir al final y cómo se presenta? La clase explica la bibliografía con un estilo de citación coherente, el glosario con definiciones propias y no circulares, y los apéndices para datos, cuestionarios o documentos que interrumpirían el texto. Un ejemplo: mover una tabla larga al apéndice y dejar en el texto solo la conclusión y la remisión. Cuesta mantener un solo estilo de cita y comprobar que cada referencia exista de verdad. Se relaciona con la parte 33, Investigación y documentación, y con Índice, tabla de contenido y paginación.
+¿Qué material de apoyo debe ir al final y cómo se presenta? La clase explica la bibliografía con un estilo de citación coherente, el glosario con definiciones propias y no circulares, y los apéndices para datos, cuestionarios o documentos que interrumpirían el texto. Un ejemplo: mover una tabla larga al apéndice y dejar en el texto solo la conclusión y la remisión. Cuesta mantener un solo estilo de cita y comprobar que cada referencia exista de verdad. Se relaciona con la parte 34, Investigación y documentación, y con Índice, tabla de contenido y paginación.
 
 **Evidencia:** Bibliografía normalizada, glosario y al menos un apéndice integrados al libro. · [Abrir la clase →](../classes/20/09/README.md)
 
 ### 10. Tamaño, formato y papel
 
-¿Qué tamaño y qué papel convienen a este libro y por qué? La clase relaciona el formato con el género, el número de páginas y el coste: tamaños de bolsillo o estándar, gramaje, papel crema o blanco, tapa blanda o dura, y su efecto en el lomo y el peso. Un ejemplo: elegir formato para una novela de 300 páginas que el lector lee en el transporte. Cuesta reconocer que cada elección cambia el precio y la maqueta. Se conecta con Maquetación: mancha, márgenes y retícula y con la parte 25, Tipografía, diseño y producción física.
+¿Qué tamaño y qué papel convienen a este libro y por qué? La clase relaciona el formato con el género, el número de páginas y el coste: tamaños de bolsillo o estándar, gramaje, papel crema o blanco, tapa blanda o dura, y su efecto en el lomo y el peso. Un ejemplo: elegir formato para una novela de 300 páginas que el lector lee en el transporte. Cuesta reconocer que cada elección cambia el precio y la maqueta. Se conecta con Maquetación: mancha, márgenes y retícula y con la parte 26, Tipografía, diseño y producción física.
 
 **Evidencia:** Ficha técnica con formato, papel, encuadernación y razones de cada elección. · [Abrir la clase →](../classes/20/10/README.md)
 
@@ -159,13 +159,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 12. Jerarquía tipográfica interior
 
-¿Cómo se muestra al lector qué es título, subtítulo, texto o cita? La clase enseña a definir niveles con estilos: familia tipográfica, cuerpo, interlineado, sangría, versalitas y cursivas, de modo que el orden visual refleje el orden lógico. Un ejemplo: crear estilos de capítulo, apartado, cita larga y nota que se apliquen a todo el libro. Cuesta limitarse a pocas variaciones coherentes. Se conecta con Maquetación: mancha, márgenes y retícula y con Word y estilos en la parte 24, Software y producción editorial.
+¿Cómo se muestra al lector qué es título, subtítulo, texto o cita? La clase enseña a definir niveles con estilos: familia tipográfica, cuerpo, interlineado, sangría, versalitas y cursivas, de modo que el orden visual refleje el orden lógico. Un ejemplo: crear estilos de capítulo, apartado, cita larga y nota que se apliquen a todo el libro. Cuesta limitarse a pocas variaciones coherentes. Se conecta con Maquetación: mancha, márgenes y retícula y con Word y estilos en la parte 25, Software y producción editorial.
 
 **Evidencia:** Hoja de estilos tipográficos aplicada a un capítulo de muestra. · [Abrir la clase →](../classes/20/12/README.md)
 
 ### 13. Ilustraciones, figuras y permisos
 
-¿Cómo se incorporan imágenes sin problemas técnicos ni legales? La clase trata resolución, formato y modo de color de las imágenes, la numeración y los pies de figura, y la gestión de permisos y créditos, incluidas licencias abiertas y obras con derechos. Un ejemplo: una guía con diez fotos cuyo permiso de uso se registra en una tabla con fuente y condiciones. Cuesta asumir que encontrar una imagen en línea no equivale a poder usarla; depende de la licencia y de la ley aplicable, y no es asesoría legal. Se conecta con la parte 36, Propiedad intelectual y derechos.
+¿Cómo se incorporan imágenes sin problemas técnicos ni legales? La clase trata resolución, formato y modo de color de las imágenes, la numeración y los pies de figura, y la gestión de permisos y créditos, incluidas licencias abiertas y obras con derechos. Un ejemplo: una guía con diez fotos cuyo permiso de uso se registra en una tabla con fuente y condiciones. Cuesta asumir que encontrar una imagen en línea no equivale a poder usarla; depende de la licencia y de la ley aplicable, y no es asesoría legal. Se conecta con la parte 37, Propiedad intelectual y derechos.
 
 **Evidencia:** Tabla de ilustraciones con fuente, licencia, resolución y crédito. · [Abrir la clase →](../classes/20/13/README.md)
 
@@ -183,7 +183,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 16. Pruebas de color y ploteado
 
-¿Cómo se comprueba que el color impreso se parecerá al que se ve en pantalla? La clase explica CMYK frente a RGB, perfiles, pruebas de color o ploteados de la cubierta, y la diferencia entre una prueba de pantalla y una prueba física. Un ejemplo: una cubierta con un azul intenso que en imprenta sale apagado, detectado a tiempo con una prueba. Cuesta aceptar que la pantalla emite luz y el papel la refleja. Se relaciona con Originales para imprenta: PDF/X y con la parte 25, Tipografía, diseño y producción física.
+¿Cómo se comprueba que el color impreso se parecerá al que se ve en pantalla? La clase explica CMYK frente a RGB, perfiles, pruebas de color o ploteados de la cubierta, y la diferencia entre una prueba de pantalla y una prueba física. Un ejemplo: una cubierta con un azul intenso que en imprenta sale apagado, detectado a tiempo con una prueba. Cuesta aceptar que la pantalla emite luz y el papel la refleja. Se relaciona con Originales para imprenta: PDF/X y con la parte 26, Tipografía, diseño y producción física.
 
 **Evidencia:** Informe de prueba de color con diferencias detectadas y decisión tomada. · [Abrir la clase →](../classes/20/16/README.md)
 
@@ -195,19 +195,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 18. Archivos digitales: EPUB y PDF
 
-¿Qué cambia cuando el libro se entrega como archivo digital? La clase compara el EPUB, que se adapta a la pantalla del lector, con el PDF, que conserva la página fija, y señala qué contenidos se ajustan mal en cada uno. Un ejemplo: un libro con tablas anchas que se lee bien en PDF pero se rompe en EPUB. Cuesta pensar el libro como estructura y no como página. Se conecta con Archivos digitales y con la parte 26, Digital publishing, EPUB y accesibilidad, y con Software y producción editorial en la parte 24.
+¿Qué cambia cuando el libro se entrega como archivo digital? La clase compara el EPUB, que se adapta a la pantalla del lector, con el PDF, que conserva la página fija, y señala qué contenidos se ajustan mal en cada uno. Un ejemplo: un libro con tablas anchas que se lee bien en PDF pero se rompe en EPUB. Cuesta pensar el libro como estructura y no como página. Se conecta con Archivos digitales y con la parte 27, Digital publishing, EPUB y accesibilidad, y con Software y producción editorial en la parte 25.
 
 **Evidencia:** EPUB y PDF del mismo capítulo con notas de diferencias y problemas. · [Abrir la clase →](../classes/20/18/README.md)
 
 ### 19. Ficha del libro y metadatos
 
-¿Qué datos describen el libro para librerías, bibliotecas y buscadores? La clase reúne título, subtítulo, autoría, sinopsis, palabras clave, categorías, idioma, formato, precio y fecha, y explica cómo la ficha alimenta catálogos y tiendas. Un ejemplo: una sinopsis que usa los términos que un lector buscaría y no solo el tono del libro. Cuesta mantener los datos idénticos en todos los canales. Se conecta con ISBN y depósito legal y con la parte 27, Metadatos, identificadores y descubribilidad.
+¿Qué datos describen el libro para librerías, bibliotecas y buscadores? La clase reúne título, subtítulo, autoría, sinopsis, palabras clave, categorías, idioma, formato, precio y fecha, y explica cómo la ficha alimenta catálogos y tiendas. Un ejemplo: una sinopsis que usa los términos que un lector buscaría y no solo el tono del libro. Cuesta mantener los datos idénticos en todos los canales. Se conecta con ISBN y depósito legal y con la parte 28, Metadatos, identificadores y descubribilidad.
 
 **Evidencia:** Ficha completa del libro con sinopsis, categorías y palabras clave. · [Abrir la clase →](../classes/20/19/README.md)
 
 ### 20. ISBN y depósito legal
 
-¿Qué identifica a un libro y qué obligaciones administrativas lo acompañan? La clase explica el ISBN como identificador por edición y formato, y el depósito legal como trámite de algunos países que exige entregar ejemplares. Un ejemplo: el mismo título en tapa blanda y en EPUB lleva identificadores distintos. Cuesta recordar que las reglas varían por país y por sistema; hay que consultar a la agencia nacional del ISBN y a la autoridad de depósito correspondientes. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con la parte 27, Metadatos, identificadores y descubribilidad.
+¿Qué identifica a un libro y qué obligaciones administrativas lo acompañan? La clase explica el ISBN como identificador por edición y formato, y el depósito legal como trámite de algunos países que exige entregar ejemplares. Un ejemplo: el mismo título en tapa blanda y en EPUB lleva identificadores distintos. Cuesta recordar que las reglas varían por país y por sistema; hay que consultar a la agencia nacional del ISBN y a la autoridad de depósito correspondientes. Se conecta con Páginas preliminares: portada, legales, dedicatoria y con la parte 28, Metadatos, identificadores y descubribilidad.
 
 **Evidencia:** Registro de identificadores y trámites con fechas, responsables y país aplicable. · [Abrir la clase →](../classes/20/20/README.md)
 
@@ -325,7 +325,7 @@ El tramo final convierte el trabajo en archivos y papeles verificables: el PDF/X
 
 Hay costumbres que cambian según el país, la época y la casa editorial. La disposición de los preliminares, el uso de notas al pie o al final, la forma de presentar los títulos o la presencia de colofón varían entre tradiciones. Este bloque presenta criterios y los justifica, pero no impone un único modelo; lo importante es elegir y aplicarlo de manera coherente en todo el libro.
 
-También hay discusión sobre cuánto debe decidir el autor y cuánto el equipo de producción. En una editorial tradicional, el sello suele fijar formato, diseño interior y cubierta; en la autopublicación, esas decisiones recaen en quien publica. Ambas posturas tienen ventajas y costes, y se retoman en la parte 21, Editorial tradicional y cargos, y en la parte 23, Autopublicación y plataformas online.
+También hay discusión sobre cuánto debe decidir el autor y cuánto el equipo de producción. En una editorial tradicional, el sello suele fijar formato, diseño interior y cubierta; en la autopublicación, esas decisiones recaen en quien publica. Ambas posturas tienen ventajas y costes, y se retoman en la parte 21, Editorial tradicional y cargos, y en la parte 24, Autopublicación y plataformas online.
 
 Los límites son claros. Las normas sobre ISBN, depósito legal, derechos de imagen y datos obligatorios dependen del país y cambian con el tiempo; lo que aquí se dice orienta pero no sustituye la consulta a la agencia o autoridad competente ni constituye asesoría legal. Las especificaciones de imprentas y plataformas comerciales deben verificarse en su vigencia antes de producir. Y el diseño de cubierta es en parte cuestión de gusto: se enseñan criterios, no recetas.
 
@@ -391,7 +391,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 19 Corrección y edición profesional](19-correccion-y-edicion-profesional.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [21 Editorial tradicional y cargos →](21-editorial-tradicional-y-cargos.md)**
+**[← 19 Corrección y edición profesional](19-correccion-y-edicion-profesional.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [21 Editorial tradicional y cargos →](21-editorial-tradicional-y-cargos.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

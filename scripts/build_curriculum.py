@@ -260,9 +260,9 @@ sy += ["", f"**Total:** {total} clases · ~{hrs} h", "",
        "| 7–12 | Lectura crítica, oficio y narrativa | 05–07 |",
        "| 13–18 | Géneros, poesía, humor, periodismo, ensayo | 08–12 |",
        "| 19–24 | Corrección, edición y construcción del libro | 19–20 |",
-       "| 25–30 | Industria, autor, plataformas, software y producción | 21–25 |",
-       "| 31–36 | Digital, metadatos, derechos, empresa y marketing | 26, 27, 36, 37, 40 |",
-       "| 37–40 | Proyecto final y portafolio | 49–50 |", "",
+       "| 25–30 | Industria, autor, premios, plataformas, software y producción | 21–26 |",
+       "| 31–36 | Digital, metadatos, derechos, empresa y marketing | 27, 28, 37, 38, 41 |",
+       "| 37–40 | Proyecto final y portafolio | 50–51 |", "",
        "> Itinerario orientativo: las partes no listadas se cursan según la ruta o el rol elegido.", ""]
 (ROOT / "docs/syllabus.md").write_text("\n".join(sy), encoding="utf-8")
 

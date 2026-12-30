@@ -1,390 +1,425 @@
 <div align="center">
 
-# 📗 Clase 43.14 — Lingüística de corpus
+# 📗 Clase 43.14 — Economía de la industria del libro
 
-**Bloque 43 · Crítica y teoría literaria · clase 14 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 14 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.13](../../43/13/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.15 →](../../43/15/README.md)**
+**[← Clase 43.13](../../43/13/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.15 →](../../43/15/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Intertextualidad y teoría del canon contaste a mano la presencia de una obra en unas pocas fuentes y aprendiste que ante cualquier cifra hay que preguntar qué se incluyó, qué se dejó fuera y quién lo decidió. De Estilística y estilometría traes la definición de un rasgo antes de contarlo, la normalización de frecuencias y la prudencia con la atribución. Ahora trabajarás con colecciones de textos y con programas que encuentran palabras en ellas.
+La clase anterior miró el catálogo de una editorial. Ahora abres el precio de un solo ejemplar y sigues el dinero: quién cobra, cuánto, por qué función y con qué riesgo. De cadena de suministro, distribución y ventas traes los canales; de la editorial como empresa, la diferencia entre ingreso, costo y margen; de la historia de las grandes casas, la idea de que la concentración cambia el poder de negociación.
 
-El caso conductor es este. Sandra Riquelme, personaje inventado, traduce narrativa y discute con su editor si la palabra «oscuro» aplicada a personas suena hoy de otra manera que en las novelas de hace un siglo. Ella dice que antes se usaba sobre todo para el origen humilde; él, que siempre ha significado lo mismo. Ninguno tiene un dato. Vas a ayudar a Sandra a construir una pregunta que un corpus pueda responder, y a reconocer lo que no podrá.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Lucía Paredes recibe una pregunta de una autora ficticia, Camila Rojas: «El libro cuesta 22 y a mí me tocan 2. ¿Quién se queda con el resto?». Lucía quiere contestar con un diagrama honesto, no con una defensa ni con una queja.
 
-Para aprender la mecánica usaremos un corpus diminuto escrito para la clase, con cuatro líneas de dos épocas simuladas:
-
-> (A1) Era hombre de oscuro linaje y nadie lo recibía.
-> (A2) Nació de padres oscuros en una aldea sin nombre.
-> (B1) Tenía la mirada oscura y contestaba con monosílabos.
-> (B2) Guardaba un pasado oscuro del que nadie quería hablar.
-
-Vas a producir `mini-corpus.md`: un estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites.
+Vas a producir `reparto.md`: un **diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje**. Los porcentajes de esta clase son supuestos de ejercicio, inventados. No describen el mercado de ningún país. En tu entregable, cada uno debe tener su fuente real o decir claramente que es un supuesto.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Explicar qué es un corpus y en qué se distingue de un montón de textos.
-2. Evaluar la representatividad, el equilibrio, la procedencia y las condiciones de uso de un corpus.
-3. Distinguir forma, lema, ocurrencia y tipo, y leer una línea de concordancia.
-4. Calcular frecuencias normalizadas y considerar la dispersión.
-5. Examinar colocaciones sin confundir coincidencia con significado.
-6. Redactar hallazgos proporcionados a un corpus pequeño, sin tomar la frecuencia por importancia.
+1. Seguir el dinero de un ejemplar desde el precio de venta hasta cada participante.
+2. Distinguir descuento comercial, comisión, costo directo, costo fijo, regalía y margen.
+3. Explicar qué cambian la venta en firme, la consignación y las devoluciones.
+4. Calcular el margen de una tirada y su punto de equilibrio en ejemplares.
+5. Comparar el reparto entre canales y formatos con supuestos declarados.
+6. Explicar la concentración y el poder de negociación sin afirmar más de lo que los datos permiten.
 
 ## Por qué importa
 
-«Eso no se dice», «cada vez se usa más», «este autor repite mucho esa palabra»: quien trabaja con textos hace afirmaciones sobre la lengua a diario, casi siempre de oído. El oído es valioso y está sesgado por lo último que se ha leído y por lo que llama la atención. Un corpus permite contrastar.
+Quien no sabe cómo se reparte el precio toma malas decisiones: fija precios que no cubren costos, promete condiciones que no puede cumplir, acusa a un eslabón de quedarse con todo o ignora el riesgo que otro asume. El reparto no es una tarta que alguien corta a voluntad: cada porción paga una función, y las funciones se negocian.
 
-Traductores, correctores y lexicógrafos consultan corpus para decidir si una expresión es habitual, en qué registro y en qué países. Los estudiosos de la literatura los usan para observar recurrencias que la lectura no retiene. Y los mismos principios sirven para evaluar cualquier afirmación apoyada en grandes colecciones de texto, incluidas las que rodean a los modelos de lenguaje.
+Además, el porcentaje por sí solo engaña. Una librería que retiene 40 % no gana 40 %: con eso paga local, personal, caja y los libros que no vende. Una editorial que recibe 9 de cada 22 tampoco gana 9.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Corpus | Textos reunidos con criterios explícitos | Sin criterios no se sabe qué representa |
-| Representatividad | Relación entre la muestra y lo que se quiere describir | Limita a qué se puede extender un hallazgo |
-| Concordancia | Cada aparición con su contexto | Permite leer antes de contar |
-| Frecuencia normalizada | Apariciones sobre una base común | Hace comparables corpus desiguales |
-| Dispersión | Reparto entre textos | Evita que un solo libro parezca tendencia |
-| Licencia | Condiciones de acceso y reutilización | Determina qué puedes copiar y publicar |
+| Precio de venta | Lo que paga el lector | Es el punto de partida |
+| Descuento | Parte que retiene quien vende | Define lo que recibe la editorial |
+| Distribución | Servicio de almacén, envío y cobro | Tiene costo propio |
+| Regalía | Pago a la autoría según contrato | Depende de la base |
+| Devoluciones | Ejemplares que regresan | Trasladan riesgo |
+| Concentración | Pocos actores con mucho volumen | Cambia la negociación |
 
 ## La idea, paso a paso
 
-### Qué es un corpus
+### Precio de venta al público
 
-Un **corpus** es una colección de textos, o de transcripciones de habla, reunida con criterios explícitos para estudiar la lengua o un conjunto de obras, y normalmente preparada para consultarla con ordenador. La clave está en los criterios. Una carpeta con todo lo que has descargado es un archivo de textos; se convierte en corpus cuando puedes decir qué entra, qué no, de cuándo, de dónde y por qué.
+El **precio de venta al público**, o PVP, es lo que paga quien compra. En algunos países lo fija la editorial por ley y en otros lo decide cada vendedor. Además puede incluir un impuesto sobre el consumo, con tasas y exenciones que cambian de un país a otro y entre formatos. Averigua la regla aplicable antes de calcular; no es asesoría tributaria.
 
-La **lingüística de corpus** es el conjunto de métodos que estudian la lengua a partir de esos datos de uso. Uno de sus impulsores, John Sinclair, insistió en que mirar muchas apariciones reales revela patrones que la intuición no percibe, en especial qué palabras tienden a acompañarse. No sustituye al análisis: entrega material ordenado.
+En el caso inventado, el PVP es de 22 unidades monetarias e incluye un impuesto supuesto del 10 %. Sin impuesto, el precio es de 20: 22 dividido por 1,10. El impuesto son 2 y no pertenece a ningún participante de la cadena.
 
-Los corpus pueden ser **generales** o de referencia, que aspiran a cubrir una lengua en variedad de géneros; **especializados**, de un ámbito; **diacrónicos**, ordenados en el tiempo; **paralelos**, con originales y traducciones alineados; u **orales**. La Real Academia Española ofrece en línea corpus de referencia del español, entre ellos el CORDE, orientado a textos históricos, el CREA y el CORPES XXI, para el español de este siglo. Antes de usar cualquiera, lee su documentación: composición, periodo, versión y condiciones.
+Un error frecuente es calcular «el 10 % del impuesto» como 2,2, restando sobre el precio con impuesto. Si el impuesto se suma sobre el neto, se divide; no se resta el porcentaje al total.
 
-### Para qué preguntas sirve y para cuáles no
+### La librería y su descuento
 
-Antes de diseñar nada, comprueba que tu duda es de las que un corpus puede tratar. Responde bien a preguntas sobre uso observable: con qué frecuencia aparece una expresión en ciertos textos, con qué palabras se junta, en qué géneros o periodos se concentra, cómo se distribuyen sus sentidos en una muestra, qué recurre en la obra de alguien.
+La editorial o su distribuidora suelen vender a la librería con un **descuento** sobre el precio sin impuesto. Si el descuento es 40 %, la librería paga 12 por un libro que vende a 20 más impuesto, y retiene 8 como margen bruto. Con ese margen paga arriendo, sueldos, electricidad, sistemas, mermas y el costo de tener libros que pasan meses en la estantería.
 
-Responde mal, o no responde, a preguntas sobre lo que debería decirse, sobre lo que alguien quiso, sobre el valor de una obra o sobre lo que sintieron los lectores. Puede aportar un indicio a algunas de ellas, pero siempre a través de un argumento que hay que escribir aparte.
+El descuento no es fijo. Depende del volumen, del tipo de establecimiento, de las condiciones de devolución, del plazo de pago y de la negociación. No copies una cifra de otro país.
 
-Un buen ejercicio es redactar de antemano dos resultados posibles y lo que concluirías de cada uno. «Si el sentido de origen aparece mucho más en el grupo antiguo, diré que en estos libros fue más habitual; si aparece igual, diré que no observo diferencia en esta muestra». Si no consigues imaginar un resultado que te haga cambiar de opinión, no tienes una pregunta: tienes una tesis buscando adornos.
+### La distribución
 
-Fíjate además en la segunda frase: «no observo diferencia en esta muestra» no equivale a «no hay diferencia». Con pocos casos, la falta de un contraste visible puede deberse sencillamente a que la muestra es pequeña.
+La **distribuidora** almacena, prepara pedidos, transporta, atiende a las librerías, factura y cobra. Suele pagarse con un porcentaje o con tarifas por servicio. En el caso, supuesto, retiene 15 % del precio sin impuesto: 3. La editorial recibe entonces 20 menos 8 menos 3, es decir 9.
 
-### Representatividad
+Algunas distribuidoras incluyen el descuento de librería dentro de un único porcentaje total; otras separan. Léelo en el contrato para no restar dos veces.
 
-Ningún corpus contiene la lengua. Contiene una muestra. La **representatividad** es la medida en que esa muestra permite decir algo sobre aquello de lo que se extrajo. El lingüista Douglas Biber subrayó que para diseñarla hay que definir primero la población que se quiere describir y la variedad de textos que la forman.
+### La regalía y su base
 
-Si reúnes veinte novelas premiadas, puedes hablar de esas veinte novelas y, con argumentos, de cierto tipo de novela premiada. No de «la narrativa actual». Si todas están escritas en una ciudad, no hablan por el español. Si la mitad de las palabras vienen de una sola obra extensa, esa obra pesa como diez.
+La **regalía** es la parte que corresponde a la autoría por cada ejemplar, según el contrato de edición. Lo decisivo es la **base**: puede calcularse sobre el precio de venta sin impuesto, sobre lo que recibe la editorial o sobre otra cifra definida. El mismo porcentaje sobre bases distintas da resultados muy distintos.
 
-El **equilibrio** se refiere a la proporción entre las partes: géneros, épocas, países, autores. No hay un equilibrio natural; se decide según la pregunta. Para Sandra, comparar las dos épocas exige que ambas mitades se parezcan en género y extensión. Si la antigua son folletines y la moderna son novelas policiales, una diferencia puede deberse al género. Es el mismo problema de confusión que viste al atribuir autoría.
+En el caso, 10 % sobre el precio sin impuesto, 20, da 2. Si el contrato dijera 10 % sobre lo que recibe la editorial, 9, serían 0,9. La frase «tengo un 10 %» no dice nada si no se sabe de qué.
 
-### Lo que la historia hace con un corpus antiguo
+El **anticipo** es un pago adelantado a cuenta de regalías futuras. Mientras las regalías no lo superen, la autora no cobra más por las ventas; según el contrato, puede no tener que devolverlo si el libro vende poco. Es un riesgo que asume la editorial. Las condiciones exactas dependen del contrato y la ley; no es asesoría legal.
 
-Los textos antiguos que se conservan y digitalizan no son una muestra al azar de lo que se escribió. Sobreviven más los impresos en tiradas amplias, los de autores reconocidos, los que alguien decidió reeditar o escanear. Es el canon actuando sobre los datos. Además, la digitalización por reconocimiento óptico de caracteres introduce errores, mayores en tipografías antiguas, y la ortografía cambia: buscando solo la grafía actual puedes perder apariciones.
+### La producción por ejemplar
 
-Y una edición moderna puede haber actualizado ortografía y puntuación. Anota siempre qué edición entró en el corpus.
+Imprimir, encuadernar y transportar tiene un costo que crece con cada ejemplar. En el caso, 3 por unidad para una tirada de 1.500. Ese costo se paga por todos los ejemplares impresos, se vendan o no. Esa es la diferencia clave con la regalía, que en general se devenga por ejemplar vendido.
 
-### Preparar el texto
+El costo unitario de impresión baja al aumentar la tirada, porque los gastos de preparación se reparten. Esa baja tienta a imprimir de más; la clase de pronóstico mostró que el ahorro se puede perder en ejemplares que no salen.
 
-Entre el libro y la búsqueda hay un trabajo poco lucido del que depende todo. Guarda cada obra en un archivo de texto sin formato, con una codificación que respete tildes y eñes; si al abrirlo ves signos extraños en lugar de letras acentuadas, la codificación está mal y las búsquedas fallarán. Comprueba que las comillas, los guiones de diálogo y los espacios no se hayan alterado.
+### Los costos editoriales fijos
 
-Elimina lo que no es la obra: portada, índice, prólogo ajeno, notas del editor, números de página, encabezados repetidos y avisos legales del sitio de donde procede. Si un título se repite en cada página y contiene tu palabra, tus cifras estarán infladas. Une las palabras cortadas a final de línea.
+Editar, corregir, diseñar, maquetar, traducir, gestionar derechos y hacer difusión cuesta lo mismo, o casi, se vendan 300 o 3.000 ejemplares. Son **costos fijos** del título. Para expresarlos por ejemplar hay que suponer cuántos se venderán. En el caso, 3.000 de costos fijos sobre 1.500 ejemplares son 2 por ejemplar. Si solo se venden 750, son 4.
 
-Da a cada archivo un nombre que diga algo y lleva una tabla con autor, título, año de primera publicación, edición usada, fuente, fecha de obtención, licencia y número de palabras. A esos datos sobre los textos se les llama **metadatos**, y son lo que permite después separar por época o autor.
+Por eso un diagrama de reparto que muestre «costos editoriales: 2» sin decir para cuántas ventas es engañoso.
 
-Conserva una copia sin tocar de cada archivo original. Cuando limpies, hazlo sobre otra copia y anota las operaciones. Si más tarde descubres que borraste de más, podrás volver.
+### El margen
 
-### Palabras, formas y lemas
+Lo que queda para la editorial después de regalía, impresión y costos fijos es el **margen** del título. En el caso: 9 menos 2 menos 3 menos 2 son 2. Antes de llamarlo ganancia, recuerda que todavía falta cubrir los gastos generales de la casa y que no hubo devoluciones en este cálculo.
 
-Antes de contar, define la unidad. Una **ocurrencia** es cada aparición; un **tipo**, cada forma distinta. En «oscuro linaje, oscuro origen» hay cuatro ocurrencias y tres tipos. Una **forma** es la palabra tal como aparece: «oscuro», «oscura», «oscuros». El **lema** es la entrada que las agrupa: «oscuro».
+### El diagrama completo
 
-Si buscas la forma «oscuro» en el corpus diminuto, hallas dos apariciones, en A1 y B2. Si buscas el lema, hallas cuatro. La diferencia no es un detalle técnico: es la mitad de los datos.
+Del PVP de 22 salen: impuesto 2, librería 8, distribución 3, regalía 2, impresión 3, costos editoriales 2 y margen 2. Suman 22. En porcentaje del PVP, con un decimal: impuesto 9,1; librería 36,4; distribución 13,6; regalía 9,1; impresión 13,6; editorial 9,1; margen 9,1.
 
-Los programas pueden **lematizar** automáticamente y **etiquetar** la categoría gramatical de cada palabra. Se equivocan, sobre todo con formas ambiguas, nombres propios, lengua antigua y variación regional. Revisa una muestra.
+Si sumas tus porciones y no dan el precio total, falta algo o hay algo contado dos veces. Es la primera verificación de tu entregable.
 
-### Buscar con patrones
+![Secuencia del dinero de un ejemplar vendido: el lector paga, se separa el impuesto, cobra la librería, cobra la distribuidora y la editorial reparte lo que recibe](../../../assets/diagramas/clases/43-14-1.svg)
 
-La mayoría de los programas y muchos editores permiten **expresiones regulares**, una notación para describir patrones de texto. Sirven para pedir de una vez las variantes de una palabra: el comienzo común seguido de varias terminaciones posibles, limitado por fronteras de palabra para que no aparezca dentro de otra más larga. La sintaxis concreta cambia entre programas, así que consulta la ayuda del tuyo.
+El flujo ordena los descuentos en el sentido en que se aplican. La conclusión que sostiene es que cada porción se calcula sobre una base concreta. Deja de valer cuando hay varios intermediarios o cuando un solo actor cumple dos funciones: la secuencia se acorta o se alarga según el canal.
 
-Prueba siempre la búsqueda sobre un párrafo donde sepas cuántas apariciones hay. Los fallos habituales son dos: que encuentre de más, como «oscurecer» cuando solo querías el adjetivo, y que encuentre de menos, por una tilde, una mayúscula inicial o una grafía antigua. El primero se detecta leyendo; el segundo no se ve nunca si no lo buscas, y por eso es más peligroso.
+### Fuente de cada porcentaje
 
-Ordenar las líneas de concordancia por la palabra de la derecha o de la izquierda agrupa las que comparten compañía y acelera mucho la clasificación. No cambia los datos; cambia lo que el ojo puede ver.
+Junto a cada cifra escribe de dónde sale: contrato firmado, factura, tarifa publicada con fecha, ley, respuesta de un proveedor o supuesto. Una tabla con columnas «concepto, base, valor, fuente, fecha» basta. Un supuesto declarado es legítimo para un ejercicio; un porcentaje repetido de memoria como si fuera un dato del sector no lo es.
 
-### La concordancia
+### La venta en firme y la consignación
 
-Una **concordancia** presenta cada aparición de la palabra buscada en el centro, con un tramo de contexto a cada lado. El formato más usado se conoce por las siglas inglesas KWIC, palabra clave en contexto. Para nuestro lema:
+En la **venta en firme**, el comprador adquiere los ejemplares y los paga; puede o no tener derecho a devolverlos según el pacto. En la **consignación**, los libros se entregan para vender y se liquida lo que sale; lo no vendido sigue siendo de la editorial y puede regresar.
 
-| Contexto izquierdo | Clave | Contexto derecho | Línea |
-| --- | --- | --- | --- |
-| Era hombre de | oscuro | linaje y nadie lo | A1 |
-| Nació de padres | oscuros | en una aldea sin | A2 |
-| Tenía la mirada | oscura | y contestaba con monosílabos | B1 |
-| Guardaba un pasado | oscuro | del que nadie quería | B2 |
+![Comparación entre venta en firme, donde el comprador asume el ejemplar, y consignación, donde la editorial conserva el riesgo de devolución](../../../assets/diagramas/clases/43-14-2.svg)
 
-Leer en columna hace saltar patrones. En A, «oscuro» acompaña a linaje y padres: la procedencia. En B, a mirada y pasado: el carácter impenetrable o algo que se oculta. Con cuatro líneas inventadas para que sea así, no hemos descubierto nada sobre el español. Hemos visto cómo se ve un hallazgo.
+La comparación muestra dónde queda el riesgo. La conclusión que sostiene es que el mismo libro, en la misma librería, puede significar ingresos muy distintos según la condición. Deja de valer si se toma el nombre como garantía: algunos acuerdos llamados «en firme» admiten devoluciones amplias, así que hay que leer las cláusulas.
 
-La regla de oro: **lee las líneas antes de fiarte del número**. En una búsqueda real aparecerán cabellos oscuros, cuartos oscuros y el Oscuro como apodo, que no tienen que ver con la pregunta. Hay que clasificar a mano y decir con qué categorías, incluidos los casos dudosos.
+### Las devoluciones
 
-![Comparación entre un corpus de referencia amplio, que describe la lengua general, y un corpus propio pequeño, construido para una pregunta concreta](../../../assets/diagramas/clases/43-14-2.svg)
+Una **devolución** reduce la venta neta. Si la editorial ya contó esos ejemplares como vendidos, debe corregir. Además puede pagar el transporte de regreso y recibir libros dañados que no puede revender.
 
-La comparación distingue los dos instrumentos. Sostiene que un corpus de referencia te dice si algo es habitual en general y un corpus propio, qué ocurre en tus textos. La figura deja de valer si se piensa que el grande es siempre mejor: para preguntar por una autora concreta, miles de millones de palabras ajenas no ayudan más que sus propias páginas, aunque sirven de contraste.
+Con el caso: se imprimen 1.500 y se entregan todos. Si se venden 1.500, la editorial recibe 13.500; paga 4.500 de impresión, 3.000 de regalías y 3.000 de costos fijos; quedan 3.000. Si 30 % regresa, se venden 1.050: recibe 9.450, paga la misma impresión de 4.500, 2.100 de regalías y los 3.000 fijos; el resultado es −150. Una devolución del 30 % convirtió una ganancia en pérdida. El 30 % es inventado; la proporción real varía mucho.
 
-### Frecuencia normalizada
+### El punto de equilibrio de un título
 
-Si en una mitad del corpus, de cincuenta mil palabras, hay veinte casos, y en otra, de doscientas mil, hay cuarenta, la segunda tiene el doble de casos y la mitad de frecuencia. La **frecuencia normalizada** divide las apariciones entre el total de palabras y multiplica por una base: veinte entre cincuenta mil por cien mil son 40 por cada cien mil; cuarenta entre doscientas mil son 20 por cada cien mil.
+Cada ejemplar vendido deja 9 menos 2 de regalía: 7. Los costos que no dependen de las ventas son la impresión de 1.500 ejemplares, 4.500, y los fijos, 3.000: 7.500. El **punto de equilibrio** es 7.500 entre 7, unos 1.072 ejemplares vendidos netos. Vender 1.050 quedaba justo debajo, coherente con el resultado de −150.
 
-Elige una base cercana al tamaño de tu corpus. Expresar por millón lo que ocurre en un corpus de diez mil palabras da cifras grandes que sugieren un volumen inexistente. Y acompaña siempre la cifra normalizada de la cifra bruta: «40 por cien mil (20 casos)».
+Este cálculo ignora anticipos no recuperados, gastos generales y el plazo en que se cobra. Si el dinero tarda seis meses en llegar, la editorial necesita financiar la impresión mientras tanto.
 
-### La dispersión
+### El tiempo y la caja
 
-Treinta apariciones repartidas en treinta libros no significan lo mismo que treinta en uno. La **dispersión** mide ese reparto. Para un estudio pequeño basta con indicar en cuántos documentos aparece y cuántos casos aporta cada uno.
+La cadena no paga al instante. La imprenta suele cobrar antes de que se venda el primer ejemplar; las librerías y distribuidoras liquidan con plazos; la autora recibe su liquidación en fechas fijadas por contrato. Una editorial puede ser rentable sobre el papel y quedarse sin dinero para la siguiente tirada. Dibuja una línea de tiempo junto al diagrama: cuándo sale cada pago y cuándo entra cada cobro.
 
-![Cuatro cuadrantes que cruzan la frecuencia alta o baja de una palabra con su presencia en muchos o pocos textos del corpus](../../../assets/diagramas/clases/43-14-3.svg)
+### La venta directa
 
-La matriz cruza cuánto y en cuántos. Sostiene que solo lo extendido permite hablar de un rasgo del conjunto. Deja de valer con corpus de dos o tres textos, donde «extendido» apenas significa nada, y para preguntas sobre un autor concreto, donde la concentración en una obra puede ser exactamente lo que interesa.
+Si la editorial vende en su web o en una feria, desaparecen el descuento de librería y la distribución, pero aparecen otros costos: comisión del medio de pago, embalaje, envío, plataforma, stand y horas de trabajo. Supuesto: comisión del 5 % sobre los 22, es decir 1,1. La editorial retiene 20 menos 1,1, 18,9; menos regalía 2 e impresión 3 quedan 13,9 para cubrir fijos, envíos no cobrados, tienda y tiempo. No son 13,9 de ganancia.
 
-### Colocaciones
+La venta directa también puede molestar a las librerías si se hace con descuentos agresivos. El canal propio es una relación, no solo un margen.
 
-Una **colocación** es la tendencia de ciertas palabras a aparecer cerca unas de otras con más frecuencia de la esperable. «Error garrafal», «lluvia torrencial». Los programas calculan medidas de asociación entre la palabra buscada y las que la rodean, dentro de una ventana de, por ejemplo, unas pocas palabras a cada lado. J. R. Firth resumió la intuición en una frase muy repetida sobre conocer una palabra por sus compañías.
+### El libro digital
 
-Las distintas medidas destacan cosas distintas: algunas favorecen combinaciones muy exclusivas aunque raras; otras, las muy frecuentes aunque poco exclusivas. No tomes la primera lista que entregue un programa como «las palabras importantes». Mira cuántas veces ocurre cada par, en cuántos textos, y lee los ejemplos.
+En digital no hay impresión ni devoluciones físicas, pero hay comisiones de plataforma, conversión, metadatos y soporte. Supuesto inventado: PVP 11 con impuesto del 10 %, 10 sin impuesto; la plataforma retiene 30 %, 3; llegan 7 a la editorial; si el contrato fija 25 % de regalía sobre lo recibido, la autora cobra 1,75 y la editorial conserva 5,25 para costos fijos y margen. Las comisiones y regalías reales dependen de cada plataforma y contrato; verifica su vigencia.
 
-Con «oscuro», sus acompañantes en cada época indicarían sentidos preferentes. No indicarían por sí solos valoraciones sociales, que hay que argumentar leyendo.
+### Concentración y poder de negociación
 
-### Palabras clave
+Cuando pocas empresas concentran gran parte de las ventas o de la distribución, pueden imponer condiciones más exigentes: mayor descuento, plazos largos, devoluciones amplias, pagos por visibilidad. Una editorial pequeña negocia con menos fuerza. Esto es un mecanismo, no una acusación: para afirmar que en tu país ocurre necesitas datos de cuotas, contratos o estudios localizables.
 
-Otra operación habitual compara las frecuencias de un corpus con las de otro de referencia para hallar las **palabras clave**: las que son inusualmente frecuentes en el primero. En una novela de marineros saldrán barcos y cuerdas, lo cual no sorprende. A veces salen palabras menudas inesperadas, como un exceso de «quizá» o de «nosotros», que abren una pregunta interesante.
+### El riesgo y quién lo asume
 
-«Clave» es un nombre técnico y engañoso. Significa que destaca estadísticamente frente a esa referencia. Cambia la referencia y cambia la lista.
+![Capas del riesgo en la cadena del libro: producción y anticipo en la editorial, espacio en la librería, logística en la distribución y tiempo en la autoría](../../../assets/diagramas/clases/43-14-3.svg)
 
-### Del corpus a la crítica literaria
+Las capas recorren la cadena. Sostienen que un porcentaje mayor puede corresponder a un riesgo o un costo mayor. Deja de valer como justificación automática: no toda porción grande responde a un riesgo grande, y eso se discute con datos de cada caso.
 
-Aplicados a obras, estos métodos ayudan a tres cosas. A comprobar impresiones, como que en una novela casi nadie «dice» y todos «murmuran». A descubrir recurrencias dispersas que la memoria no suma: un color que aparece junto a un personaje a lo largo de cientos de páginas. Y a comparar partes de un mismo libro, por ejemplo los capítulos narrados por cada hermano.
+La editorial adelanta dinero; la librería arriesga espacio y caja; la distribución carga con logística y cobro; quien escribe ha puesto meses de trabajo que quizá la regalía nunca compense.
 
-El recorrido productivo es de ida y vuelta. Una lectura sugiere una sospecha, la búsqueda la pone a prueba, las concordancias señalan pasajes olvidados y la relectura de esos pasajes reformula la sospecha. El número nunca es la última estación. Es el mismo círculo que viste en Hermenéutica y recepción, con un instrumento que devuelve a tu vista lo que tu atención había saltado.
+### Ayudas, coediciones y otros ingresos
 
-También aquí hay un riesgo de elegir lo fácil: estudiar colores y verbos de habla porque se cuentan bien y olvidar rasgos decisivos que no dejan huella léxica, como quién tiene la última palabra en cada escena.
+No todo sale del precio de venta. Hay compras institucionales, fondos públicos, patrocinios, venta de derechos de traducción o adaptación y coediciones que reparten costos. Aparecen como ingresos o reducciones de costo del título. Si los incluyes, sepáralos: un libro que solo se sostiene con una ayuda tiene una economía distinta de uno que se sostiene con ventas.
 
-### Frecuencia no es importancia
+### Margen bruto, costo y ganancia
 
-Una palabra que aparece una sola vez puede ser el centro de una obra. Una ausencia puede serlo todo: un relato sobre la muerte que nunca usa «muerte». El recuento no ve lo que no está, salvo que tú sepas qué buscar. Tampoco ve la ironía, la negación ni quién habla: «no es un hombre oscuro» y «hombre oscuro» cuentan igual si no lees.
+Conviene separar tres palabras que se usan como sinónimos. El **ingreso** es el dinero que entra. El **margen bruto** es el ingreso menos el costo directo de lo vendido. La **ganancia** o resultado es lo que queda tras restar todos los costos, incluidos los generales. Cuando alguien dice que una librería «gana el 40 %», está hablando en realidad de un margen bruto sobre el precio neto. La ganancia puede ser una fracción pequeña de eso, o negativa.
 
-Los números de un corpus describen usos. No dicen qué es correcto, ni qué debe escribir nadie, ni qué pensaba una sociedad. Entre «la palabra se usaba así en estos textos» y «la gente creía esto» hay una distancia que requiere otros argumentos.
+La misma distinción vale para la editorial: que reciba 9 y gaste 7 en costos directos y del título no significa que haya ganado 2; todavía faltan los gastos de la casa.
 
-### Muestrear cuando hay demasiado
+### Gastos generales
 
-Una búsqueda puede devolver miles de líneas. No hace falta leerlas todas, pero sí elegir cuáles sin trampa. Tomar las primeras cien es mala idea, porque suelen proceder de los mismos textos según el orden de los archivos. Mejor una **muestra aleatoria**: numera las líneas, genera un orden al azar con la hoja de cálculo y lee las primeras cien de ese orden. Guarda la numeración para poder rehacerlo.
+Los **gastos generales** son los que no pertenecen a un título: arriendo, sueldos administrativos, contabilidad, seguros, programas, sitio web. Se pagan con la suma de los márgenes de todos los libros. En el caso, supuesto, los gastos generales de Faro de Tinta son 24.000 al año y cada título típico deja 2.000 de margen antes de ellos; harían falta doce títulos así solo para cubrirlos. Un catálogo con varios fracasos necesita que otros compensen.
 
-Si te interesa comparar épocas o géneros, extrae una muestra de cada grupo por separado, de modo que el grupo pequeño no quede representado por tres líneas. Y cuando des el resultado, escribe que las proporciones proceden de una muestra y de qué tamaño. Una proporción obtenida de cien líneas no tiene la firmeza que sugiere un porcentaje con decimales: di «cerca de la mitad» y da las cifras, 48 de 100.
+Si repartes gastos generales por ejemplar en el diagrama, dilo, porque es una convención y cambia con el volumen. Otra opción es dejar el margen antes de generales y explicar que todavía debe cubrirlos.
 
-La clasificación también tiene error humano. Si puedes, pide a otra persona que clasifique un subconjunto con tus definiciones sin ver tus respuestas. Las discrepancias muestran qué categoría está mal descrita. Si no tienes a nadie, vuelve a clasificar veinte líneas una semana después y compárate.
+### El efecto de la tirada
 
-### Composición, licencia y ética
+Con más tirada, el costo unitario baja. Supuesto: imprimir 500 ejemplares cuesta 4 por unidad; 1.500, 3; 3.000, 2,5. El diagrama de un ejemplar cambia en cada caso, pero el costo total también: 2.000, 4.500 y 7.500. Con las mismas 1.000 ventas, la tirada grande deja menos resultado porque se pagaron ejemplares que no salieron. El diagrama «por ejemplar vendido» debe cargar el costo de los ejemplares no vendidos, no solo el de los vendidos.
 
-Verifica siempre de qué está hecho un corpus y qué permite su licencia. Que puedas consultarlo en una web no significa que puedas descargarlo, copiar fragmentos extensos o redistribuirlo. Las condiciones las fija cada proveedor y se leen en el momento; la legalidad de reunir textos para análisis depende además de la ley aplicable y de excepciones que varían entre países. Esto no es asesoría legal.
+Con 1.500 impresos y 1.050 vendidos, la impresión por ejemplar vendido no es 3 sino 4,29. Esa sola cifra explica buena parte de la diferencia entre el diagrama optimista y la liquidación real.
 
-Para tu corpus propio, los textos en dominio público o con licencia que lo permita evitan problemas. Si incluyes mensajes, entrevistas o publicaciones de personas, hay datos personales y expectativas de privacidad: se necesita base para usarlos, anonimizar y no publicar ejemplos que permitan identificar a nadie.
+### Ejemplares que no generan venta
 
-### Documentar para que otro pueda repetir
+No todo ejemplar impreso está a la venta. Hay copias para la autoría según contrato, para prensa y reseñas, para depósito legal, donaciones y ejemplares dañados. Si de 1.500, unos 80 se destinan a esos fines, como máximo se pueden vender 1.420. Restarlos cambia el punto de equilibrio en la práctica: necesitas los mismos 1.072 vendidos, ahora de un máximo menor. Anota estas cantidades en una línea aparte.
 
-Un estudio de corpus debe permitir que alguien lo rehaga. Anota lista de textos con edición y procedencia, criterios de inclusión, total de palabras por parte, programa y versión, expresión de búsqueda exacta, fecha, categorías de clasificación y casos descartados. Guarda la hoja con las líneas clasificadas. Si alguien discute tu resultado, podrá señalar una línea concreta y no solo tu conclusión.
+### Los descuentos especiales
+
+Además del descuento ordinario, puede haber ventas con condiciones distintas: compras de instituciones, clubes de lectura, ferias, ventas en volumen, saldos o exportación. Cada una tiene su propio reparto. Un saldo a 3 por ejemplar, cuando la impresión fue de 3, apenas recupera el costo de imprimir y no paga nada más. Si tu análisis promedia todas las ventas en un solo porcentaje, pierdes la información que dice qué canal sostiene el título y cuál lo vacía.
+
+### Exportación y tipo de cambio
+
+Vender fuera del país añade transporte, seguros, aduanas cuando las haya, impuestos distintos y moneda. Una liquidación en otra moneda cambia de valor entre la venta y el cobro. Registra el tipo de cambio de la fecha de cobro y no el del día en que hiciste el diagrama. Algunas editoriales prefieren vender la licencia a una editorial local en lugar de exportar ejemplares; entonces el ingreso llega como regalía o anticipo de derechos y el reparto se rige por otro contrato.
+
+### Derechos subsidiarios
+
+Las licencias de traducción, audio, adaptación o ediciones especiales generan ingresos sin imprimir ejemplares propios. El contrato de edición suele indicar qué parte corresponde a la autoría. Pueden cambiar mucho la economía de un título, pero son inciertas: no las metas en el presupuesto como si fueran seguras. Muéstralas en un escenario separado, con la probabilidad declarada como juicio y no como dato.
+
+### Trabajo no pagado y costos ocultos
+
+En editoriales pequeñas y en la autoedición, hay horas que nadie cobra: corrección hecha por un amigo, maquetación en noches, envíos personales. Si el diagrama las omite, la actividad parece sostenible cuando depende de trabajo gratuito. Anótalas con horas y, si quieres, con un valor de referencia declarado. No para exigir que se pague de inmediato, sino para que la decisión de continuar sea consciente.
+
+### El diagrama como herramienta de decisión
+
+Con el reparto hecho, puedes preguntar qué cambia si negocias. Supón que la librería acepta 38 % en lugar de 40 %: retiene 7,6 y la editorial recibe 0,4 más por ejemplar, 420 sobre 1.050 vendidos. Ese aumento basta para pasar de −150 a 270. Pero un descuento menor puede hacer que la librería pida menos o exhiba peor el libro, y eso se ve en las unidades, no en el diagrama.
+
+Haz el mismo ejercicio con el precio: subirlo a 24,2 con el mismo impuesto da 22 netos; cada porcentaje sobre neto sube en proporción, y la demanda puede bajar, como viste en la clase de elasticidad. El diagrama dice qué pasa con cada ejemplar, no cuántos ejemplares habrá.
+
+### Comparar formatos sin mezclar
+
+Coloca en columnas paralelas el impreso, el digital y el audio si existe, con sus costos y porcentajes propios. No promedies. Un lector que compra el digital no es necesariamente el mismo que habría comprado el impreso, y la canibalización se discute aparte. La tabla paralela muestra dónde queda más por ejemplar y dónde hay más costo previo, por ejemplo el de grabación en un audiolibro.
+
+### Pagos por visibilidad y otras condiciones
+
+Además del descuento, algunos acuerdos incluyen aportes para exhibición, catálogos o campañas, penalizaciones logísticas o descuentos por pronto pago. No siempre aparecen en el porcentaje principal y sí en la liquidación. Pide la lista completa de cargos y súmalos como porciones propias del diagrama. Si no tienes el dato, escribe «pendiente» en lugar de suponer que no existen. Lo que se cobra, cuándo y por qué concepto se averigua leyendo facturas reales, no solo tarifas.
+
+### De la liquidación al diagrama
+
+Una **liquidación** es el informe periódico que dice qué se vendió, a qué precio, con qué descuento, qué se devolvió y cuánto se paga. Es la fuente más fiable del diagrama. Léela línea por línea: identifica el periodo, el canal, las devoluciones de periodos anteriores, los cargos y la moneda. Una devolución que aparece este mes puede corresponder a una venta de hace medio año, así que un mes suelto puede parecer peor o mejor de lo que fue. Para un título, suma un periodo largo y anota qué queda abierto.
+
+Algunas editoriales retienen una parte de la regalía como reserva contra devoluciones futuras, si el contrato lo permite. Para la autora eso significa que la cifra pagada no coincide con los ejemplares informados como vendidos. Es otra cláusula que conviene conocer antes, no descubrir en la primera liquidación.
+
+### Verificar el diagrama con quien cobra
+
+Antes de publicar el reparto, pide a cada parte que sea posible que confirme su porción: la distribuidora las condiciones, la imprenta la cotización, la contabilidad los costos fijos. Quien paga o cobra conoce cargos que no aparecen en el resumen. Registra qué confirmó cada uno y en qué fecha, y marca lo no confirmado. El diagrama gana más con una porción marcada como dudosa que con siete cifras que parecen exactas.
+
+### Cuando hay dos modelos de pago para la autoría
+
+No todo contrato paga por ejemplar. Algunos acuerdan una suma única, otros reparten las ganancias después de recuperar costos, y en la coedición o la autoedición asistida la autora puede aportar dinero. Cada modelo cambia quién asume el riesgo. Con suma única, la editorial paga aunque no venda y conserva el exceso si vende mucho. Con reparto de ganancias, hace falta definir qué costos se descuentan antes, porque esa definición decide cuánto queda. Si se pide dinero a la autora, el diagrama debe mostrarlo como un ingreso de la editorial que procede de ella, no esconderlo, y conviene distinguir un servicio de publicación claro de una promesa de edición tradicional.
+
+### El diagrama a escala de la editorial
+
+Cuando tengas varios libros diagramados, súmalos en valores absolutos, no en porcentajes. El promedio de porcentajes de un libro que vende 100 y otro que vende 10.000 no representa nada. La suma de ingresos, costos y márgenes sí dice cuánto dinero pasó por la casa, cuánto quedó y qué parte cubrió los gastos generales. Compara esa suma con la contabilidad del año: si difieren mucho, algo falta en los diagramas.
+
+### Historia y cambio de las condiciones
+
+El reparto actual no es una ley natural. Ha cambiado con las formas de imprimir, con la aparición de cadenas y de tiendas en línea, con las devoluciones como práctica y con la lectura digital. Lo que hoy parece fijo puede renegociarse o desaparecer. Por eso cada diagrama lleva fecha: describe un acuerdo concreto en un momento concreto. Si lo vuelves a usar dentro de dos años, revisa cada porción antes de citarlo, y si no puedes, dilo en el pie de la figura.
+
+### Presentarlo a lectores no especialistas
+
+Un reparto explicado al público debe usar palabras corrientes y decir qué paga cada parte. Evita barras que solo se distingan por color y no empieces por los porcentajes: empieza por el precio y el recorrido. Acompaña cada porción de una frase sobre su función, como «impresión y transporte» o «local y personal de la librería». Con esa información, quien lee puede formarse una opinión sin que tú la dictes.
+
+### Tres preguntas antes de opinar sobre un porcentaje
+
+Cuando alguien diga que una porción es excesiva, pregunta tres cosas. ¿Sobre qué base se calcula? ¿Qué función y qué costos cubre? ¿Qué riesgo asume quien la recibe y qué pasa si el libro no se vende? Con las respuestas, la discusión puede seguir siendo crítica, pero sobre hechos. Y si nadie puede responder la segunda, ese es un hallazgo que merece quedar escrito: una porción sin función explicada es un punto de negociación.
+
+Aplica las mismas preguntas a la porción de tu propia editorial o a la tuya como autor. Es fácil examinar los márgenes ajenos y dar por justificado el propio. El diagrama es útil cuando somete a todos al mismo examen.
+
+### Guardar versiones del diagrama
+
+Conserva cada versión con su fecha y la razón del cambio: nueva tarifa, liquidación recibida, cambio de precio. Comparar la versión inicial, hecha con supuestos, con la última, hecha con liquidaciones, muestra cuánto te equivocaste y en qué porción. Esa diferencia es el mejor punto de partida para estimar el siguiente libro con menos optimismo y más datos propios.
+
+### Un reparto que cambia con el tiempo
+
+El primer mes de un libro y su tercer año no se parecen: al principio pesan los costos de producción y difusión; después, casi solo el costo de reponer ejemplares. Un diagrama del libro ya amortizado mostrará más margen, y conviene decir en qué momento de su vida está.
+
+### Lo que el diagrama no dice
+
+Un reparto por ejemplar es una foto media. No muestra la dispersión entre títulos, la compensación entre éxitos y fracasos del catálogo ni el trabajo no pagado. Sirve para conversar con datos, no para dictaminar quién es justo.
 
 ## Ejemplo guiado
 
-### Caso 1: la pregunta de Sandra
+### Caso: la respuesta a Camila
 
-Pregunta inicial, ficticia: «¿Ha cambiado el significado de "oscuro"?». Demasiado amplia: el adjetivo tiene muchos sentidos y muchos ámbitos.
+Ficticio.
 
-Pregunta reformulada: «En novelas escritas en España y publicadas en dos décadas separadas por un siglo, cuando "oscuro" califica a una persona o a su vida, ¿con qué frecuencia se refiere al origen humilde?».
+**Antes.** «Tú cobras 2 y nosotros 20. Así funciona la industria». La frase es falsa: la editorial no recibe 20 y «así funciona» no explica nada.
 
-Diseño: cinco novelas por periodo, de extensión parecida, en ediciones identificadas. Categorías antes de buscar: origen o condición social; apariencia física; carácter o intenciones; hechos ocultos; dudoso. Se buscan las cuatro formas. Se descartan, contando cuántos, los usos sobre cosas y lugares.
+**Paso 1: fijar el PVP y el impuesto.** 22 con 10 % supuesto; neto de impuesto, 20.
 
-Los números que siguen son inventados para mostrar la redacción:
+**Paso 2: canal.** Librería con distribuidora, en consignación.
 
-| Periodo | Palabras | Usos sobre personas | De origen social | Novelas con ese uso |
+**Paso 3: tabla.**
+
+| Concepto | Base | Valor | % del PVP | Fuente |
 | --- | --- | --- | --- | --- |
-| Antiguo | 420.000 | 38 | 19 | 4 de 5 |
-| Reciente | 400.000 | 31 | 2 | 1 de 5 |
+| Impuesto | 10 % sobre neto | 2 | 9,1 | Supuesto |
+| Librería | 40 % del neto | 8 | 36,4 | Supuesto |
+| Distribución | 15 % del neto | 3 | 13,6 | Supuesto |
+| Regalía | 10 % del neto | 2 | 9,1 | Contrato simulado |
+| Impresión | 3 por ejemplar | 3 | 13,6 | Cotización simulada |
+| Editorial | 3.000 entre 1.500 | 2 | 9,1 | Presupuesto simulado |
+| Margen | Resto | 2 | 9,1 | Calculado |
 
-Primer borrador: «Queda demostrado que "oscuro" ya no significa humilde en español».
+**Paso 4: sensibilidad.** Con 30 % de devolución, el resultado total pasa de 3.000 a −150.
 
-Segundo:
+**Paso 5: respuesta.**
 
-> «En estas diez novelas, el sentido de origen humilde representa la mitad de los usos sobre personas en el grupo antiguo (19 de 38, en cuatro obras) y es marginal en el reciente (2 de 31, en una). El resultado es compatible con un desplazamiento del sentido preferente. No permite hablar de todo el español, ni de la lengua oral, ni de otros países. La diferencia podría deberse en parte a los temas: si las novelas antiguas tratan más el ascenso social, habrá más ocasiones de hablar de linajes. Conviene contrastarlo con un corpus de referencia.»
+> «De los 22 que paga el lector, 2 son impuesto. La librería y la distribuidora retienen 11 y con eso pagan sus costos. A la editorial le llegan 9: 2 son tu regalía, 3 la impresión, 2 la edición si vendemos los 1.500, y 2 quedan como margen. Si vuelven 450 ejemplares, el margen desaparece. Los porcentajes son los de este ejercicio; los de tu contrato están en la cláusula de liquidación».
 
-La última posibilidad es importante: menos apariciones de un sentido pueden indicar que se habla menos del asunto, no que la palabra haya cambiado. Para separarlo habría que mirar con qué palabras se expresa hoy el origen humilde.
+**Después.** Camila pregunta por la base de su regalía y la frecuencia de liquidación, dos preguntas que antes no podía hacer.
 
-### Caso 2: lo que el editor tenía de razón
+### La sensibilidad, tabla a tabla
 
-El editor señala que en el grupo reciente hay dos casos de origen. Ninguno de los dos ha desaparecido. Sandra lo admite y revisa su frase para la traducción: el sentido se entiende todavía, sobre todo con «origen» al lado, pero puede leerse como «turbio». En el pasaje que traduce, decide escribir «de origen oscuro» si el contexto ya habla de familia, y «de familia humilde» si no. La decisión es suya y de estilo; el corpus informó el riesgo de malentendido.
+Lucía completa el entregable con tres columnas: sin devoluciones, con 15 % y con 30 %. Con 15 % se venden 1.275 ejemplares: la editorial recibe 11.475, paga 4.500 de impresión, 2.550 de regalías y 3.000 fijos, y quedan 1.425. La columna intermedia muestra que la relación no es caprichosa: cada ejemplar que regresa quita 7 al resultado. Camila puede ver así que las dos cifras que más mueven la historia son las ventas netas y el costo de lo ya impreso, no su regalía.
 
-### Caso 3: una sola novela
+Escribe además en qué fecha espera Lucía la primera liquidación. Hasta entonces, el diagrama describe un plan y no un resultado.
 
-Héctor quiere afirmar que una autora «está obsesionada con la sal» porque la palabra aparece sesenta veces en un libro. La concordancia muestra que cuarenta son del nombre de una salina donde transcurre la acción. Quedan veinte usos del sustantivo común, en una sola obra. Puede decirse que la sal recorre esa novela y analizar cómo. No que sea una obsesión de la autora, ni siquiera un rasgo de su escritura, sin mirar otros libros suyos.
+### Caso breve: la feria
 
-### Caso 4: un corpus para revisar un manuscrito
-
-Natalia Silva, correctora ficticia, sospecha que en una novela de 90.000 palabras abunda «de repente». La búsqueda da 74 casos, algo más de 8 por cada diez mil palabras. Antes de escribir al autor, mira la dispersión: 51 están en los ocho capítulos narrados por el personaje adolescente, que suman un tercio del libro.
-
-El dato cambia la nota. No se trata de un tic general, sino quizá de un rasgo de esa voz, deliberado o no. Natalia lee veinte líneas: en unas, la expresión marca el modo atropellado en que el chico cuenta; en otras, anuncia sorpresas que no lo son. Escribe: «En los capítulos de Lautaro "de repente" aparece unas tres veces más que en el resto. Si es parte de su voz, funciona en las escenas de acción; en las diez señaladas adelanta una sorpresa que la frase siguiente ya produce sola. ¿Las revisamos?».
-
-No ha consultado cuánto se usa la expresión en el español general, porque su pregunta era interna. Tampoco ha impuesto una cifra deseable. El recuento ha localizado, la lectura ha juzgado y el autor decide. Y el manuscrito no ha salido de su ordenador, cosa que en un original inédito es parte del encargo.
+Ignacio Reyes, ficticio, autor y editor de su propio libro, vende en una feria a 15 sin impuesto aplicable en su supuesto. Cada ejemplar cuesta 4 imprimir y el pago con tarjeta retiene 3 %, 0,45. Le quedan 10,55 por ejemplar. El puesto cuesta 200. Necesita vender 19 ejemplares solo para cubrir el puesto, sin contar sus horas ni el transporte. Con 30 vendidos, el resultado es 116,5.
 
 ## Práctica
 
-### Taller: un corpus de dos partes
+### Taller: el diagrama de reparto
 
-**Materiales.** Entre cuatro y diez textos en dominio público o con licencia que permita analizarlos, divididos en dos grupos comparables; un programa de concordancias o un editor con búsqueda; una hoja de cálculo.
+**Materiales.** Un libro con su precio, contratos o condiciones reales si las tienes y están autorizadas, o supuestos; hoja de cálculo.
 
-**Tiempo.** Unas tres horas.
+**Tiempo.** 120 minutos.
 
-![Secuencia de seis pasos: pregunta, diseño del corpus, preparación de los textos, búsqueda y concordancias, recuento normalizado y lectura con límites](../../../assets/diagramas/clases/43-14-1.svg)
+1. **Elegir libro y canal (10 min).** Uno solo al principio.
+2. **Buscar reglas (25 min).** Impuesto, precio y condiciones, con fuente y fecha.
+3. **Tabla (25 min).** Concepto, base, valor, porcentaje, fuente.
+4. **Comprobación (10 min).** La suma debe dar el PVP.
+5. **Diagrama (20 min).** Barras o flujo con etiquetas de texto.
+6. **Sensibilidad (20 min).** Devolución y ventas menores.
+7. **Límites (10 min).** Qué falta y qué es supuesto.
 
-El recorrido es el guion del taller. Sostiene que el diseño precede a la búsqueda. No vale como línea recta: es normal que la primera concordancia obligue a redefinir categorías. Si ocurre, reclasifica todo.
+**Entregables.** `reparto.md`, la hoja y el diagrama.
 
-1. **Pregunta (20 min).** Sobre una palabra o expresión, con ámbito delimitado.
-2. **Selección (30 min).** Criterios escritos antes de abrir los textos.
-3. **Preparación (30 min).** Texto plano, sin paratextos; cuenta palabras por parte.
-4. **Búsqueda (20 min).** Todas las formas; guarda la expresión.
-5. **Clasificación (50 min).** Lee cada línea; si hay más de cien, toma una muestra aleatoria y declara cómo.
-6. **Tabla (20 min).** Brutas, normalizadas y número de textos.
-7. **Redacción (30 min).** Entre 400 y 600 palabras con un apartado de límites.
-
-**Entregables.** `mini-corpus.md`, `textos-incluidos.md` y `concordancias.csv`.
-
-### Si no puedes usar un programa
-
-La búsqueda de un editor de texto y una tabla manual bastan para un corpus pequeño. El aprendizaje está en los criterios y en la clasificación.
+**Revisión por pares.** Entrega la tabla a alguien sin tu diagrama y pídele que reconstruya la suma y señale de qué base sale cada porcentaje. Si no puede, falta una columna o una explicación.
 
 ## Ejercicios
 
-### 1. Formas y lemas
+Escribe en cada respuesta la base sobre la que calculas. La mayor parte de los errores de reparto nacen de cambiar de base sin decirlo.
 
-Enumera las formas que buscarías para el verbo «decir» y señala dos problemas.
+### 1. Separar el impuesto
 
-**Criterio de aceptación:** incluyes formas irregulares y una ambigüedad. **Pista:** «di» pertenece también a «dar».
+PVP 33 con impuesto del 10 %. ¿Cuál es el neto?
 
-### 2. Normalizar
+**Criterio de aceptación:** división, no resta. **Solución comentada:** 30; el impuesto es 3.
 
-Un grupo de 80.000 palabras tiene 24 casos y otro de 200.000 tiene 45. Calcula por cien mil e interpreta.
+### 2. Base de la regalía
 
-**Criterio:** cifras correctas y frase prudente. **Solución comentada:** 30 y 22,5 por cien mil; el primero tiene mayor frecuencia aunque menos casos.
+Neto 30, la editorial recibe 14. Calcula 10 % sobre cada base.
 
-### 3. Lee la concordancia
+**Criterio:** ambas cifras. **Solución comentada:** 3 y 1,4; la diferencia es más del doble.
 
-Inventa seis líneas de «fuego» con al menos tres sentidos y clasifícalas.
+### 3. Devolución
 
-**Criterio:** categorías definidas y un caso dudoso. **Pista:** «abrir fuego», «fuego lento», sentido figurado.
+Se entregan 800, se devuelven 200, la editorial recibe 8 por vendido. ¿Ingreso?
 
-### 4. Critica un diseño
+**Criterio:** venta neta. **Solución comentada:** 600 por 8, 4.800.
 
-«Comparé mis tres novelas favoritas antiguas con cien mil comentarios de internet.» Enumera los problemas.
+### 4. Equilibrio
 
-**Criterio:** al menos tres, con su consecuencia. **Pista:** género, registro, tamaño, selección, privacidad.
+Costos fijos 2.000, impresión de 1.000 ejemplares a 2,5, ingreso 9 y regalía 1,5 por vendido.
 
-### 5. La ausencia
+**Criterio:** fórmula visible. **Solución comentada:** 4.500 entre 7,5, 600 ejemplares.
 
-Propón una pregunta sobre algo que un texto no nombra y explica cómo la estudiarías.
+### 5. Comparar canales
 
-**Criterio:** combinas lectura y búsqueda. **Solución comentada:** busca el campo de palabras relacionadas y lee los lugares donde se esperaría la palabra.
+Calcula el neto de un libro propio en librería y en venta directa, con todos los costos del canal.
 
-### 6. Ficha de un corpus de referencia
-
-Elige uno en línea y anota composición, periodo, versión, condiciones de uso y cómo citarlo.
-
-**Criterio:** cada dato tomado de su propia documentación, con fecha. **Pista:** no copies cifras de páginas de terceros.
-
-### 7. Dos resultados posibles
-
-Para la pregunta de tu taller, escribe antes de buscar qué concluirías si la frecuencia sale mayor, menor o parecida.
-
-**Criterio de aceptación:** las tres conclusiones son distintas y ninguna va más allá del corpus. **Pista:** si dos de ellas dicen que tenías razón, reformula. **Solución comentada:** el resultado «parecido» es el que más cuesta escribir con honestidad, porque obliga a distinguir ausencia de diferencia de falta de datos.
+**Criterio:** ninguna comparación omite costos. **Pista:** envío y horas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «En español se usa...» desde unos pocos libros | Representatividad ignorada | Limita la frase al corpus |
-| Totales comparados entre partes desiguales | Sin normalizar | Da frecuencia y cifra bruta |
-| Una obra explica todo el hallazgo | No se miró la dispersión | Indica casos por texto |
-| Número sin haber leído las líneas | Confianza en la búsqueda | Clasifica a mano |
-| Se busca una sola forma | Lema olvidado | Enumera formas y grafías |
-| Lista de colocaciones tomada como significado | Medida no comprendida | Revisa frecuencias y ejemplos |
-| «Es la palabra más importante porque es la más frecuente» | Frecuencia confundida con relevancia | Argumenta la relevancia leyendo |
-| No se puede repetir el estudio | Sin registro | Guarda textos, búsquedas y criterios |
+| Porcentajes que no suman el PVP | Bases mezcladas | Una columna de base |
+| «La librería gana 40 %» | Confundir margen bruto con ganancia | Restar sus costos |
+| Impuesto restado mal | Porcentaje sobre el total | Dividir entre uno más la tasa |
+| Regalía sin base | Contrato no leído | Citar la cláusula |
+| Ignorar devoluciones | Se cuenta lo entregado | Usar venta neta |
+| Cifra «del sector» sin fuente | Memoria | Fuente y fecha o supuesto |
 
-El error más habitual es el primero, porque la cifra da una seguridad que la muestra no respalda. El más fácil de evitar es el cuarto: diez minutos leyendo concordancias descubren homónimos, nombres propios y errores de digitalización que cambian el resultado.
+El error que más daña las conversaciones es presentar un supuesto como costumbre universal. El que más daña la caja es olvidar que lo entregado no es lo vendido.
 
 ## Autoevaluación
 
-**1. ¿Qué convierte una colección de textos en corpus?**
+**1. ¿El impuesto de un PVP de 22 al 10 % es 2,2?**
 
 <details><summary>Respuesta</summary>
 
-Que se ha reunido con criterios explícitos sobre qué entra y por qué, con procedencia conocida, para estudiarlo.
+No. El neto es 22 entre 1,10, 20; el impuesto es 2.
 
 </details>
 
-**2. ¿Qué es la representatividad?**
+**2. ¿Qué paga la librería con su descuento?**
 
 <details><summary>Respuesta</summary>
 
-La medida en que la muestra permite afirmar algo sobre la población de textos que se quiere describir.
+Local, personal, sistemas, mermas y el costo de tener libros sin vender; no es toda ganancia.
 
 </details>
 
-**3. ¿Qué diferencia hay entre forma y lema?**
+**3. ¿Por qué importa la base de la regalía?**
 
 <details><summary>Respuesta</summary>
 
-La forma es la palabra tal como aparece; el lema agrupa sus variantes, como «oscuro» para «oscura» y «oscuros».
+Porque el mismo porcentaje sobre precio neto o sobre ingreso editorial da importes muy distintos.
 
 </details>
 
-**4. ¿Para qué sirve una concordancia?**
+**4. ¿Qué diferencia hay entre venta en firme y consignación?**
 
 <details><summary>Respuesta</summary>
 
-Para leer cada aparición con su contexto, clasificar sentidos, descartar casos y percibir patrones.
+En firme el comprador adquiere; en consignación se liquida lo vendido y lo demás puede regresar. Las cláusulas precisan los derechos.
 
 </details>
 
-**5. Treinta casos en un solo libro de un corpus de veinte, ¿qué permiten decir?**
+**5. ¿Por qué una devolución del 30 % pesa tanto?**
 
 <details><summary>Respuesta</summary>
 
-Que es un rasgo de ese libro. No del corpus en conjunto.
+Porque los costos de impresión y fijos no disminuyen, pero el ingreso sí.
 
 </details>
 
-**6. ¿Qué significa que una palabra sea clave?**
+**6. ¿Cómo se calcula el punto de equilibrio de una tirada ya impresa?**
 
 <details><summary>Respuesta</summary>
 
-Que su frecuencia en un corpus es inusual respecto de otro de referencia. Depende de la referencia elegida.
+Costos que no dependen de las ventas entre lo que deja cada ejemplar vendido.
 
 </details>
 
-**7. ¿Puede un corpus mostrar qué pensaba una sociedad?**
+**7. ¿Qué escribes junto a un porcentaje inventado?**
 
 <details><summary>Respuesta</summary>
 
-No directamente. Muestra usos en ciertos textos. Pasar a las creencias requiere argumentos y fuentes adicionales.
-
-</details>
-
-**8. ¿Qué debes comprobar antes de reutilizar un corpus?**
-
-<details><summary>Respuesta</summary>
-
-Su composición, versión y condiciones de acceso y licencia, además de la ley aplicable y la privacidad si hay datos personales.
+Que es un supuesto, con su razón.
 
 </details>
 
@@ -392,97 +427,86 @@ Su composición, versión y condiciones de acceso y licencia, además de la ley 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Corpus | corpus | Colección de textos reunida con criterios para su estudio. |
-| Corpus de referencia | reference corpus | Corpus amplio usado como contraste general. |
-| Representatividad | representativeness | Capacidad de una muestra para describir su población. |
-| Ocurrencia y tipo | token, type | Cada aparición y cada forma distinta. |
-| Lema | lemma | Forma que agrupa las variantes de una palabra. |
-| Concordancia | concordance | Apariciones de una palabra con su contexto. |
-| Colocación | collocation | Tendencia de palabras a coaparecer. |
-| Palabra clave | keyword | Palabra inusualmente frecuente frente a una referencia. |
-| Dispersión | dispersion | Reparto de las apariciones entre los textos. |
-| Etiquetado | tagging | Asignación de categorías, como la gramatical, a las palabras. |
+| Precio de venta al público | list price | Lo que paga quien compra. |
+| Descuento comercial | trade discount | Rebaja sobre el precio que recibe el vendedor. |
+| Distribuidora | distributor | Empresa que almacena, envía y cobra. |
+| Regalía | royalty | Pago a la autoría según el contrato. |
+| Anticipo | advance | Pago adelantado a cuenta de regalías. |
+| Consignación | consignment | Entrega con liquidación de lo vendido. |
+| Devolución | return | Ejemplares que regresan sin venderse. |
+| Costo fijo | fixed cost | No cambia con los ejemplares vendidos. |
+| Punto de equilibrio | break-even point | Ventas con las que no se gana ni se pierde. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `mini-corpus.md`: un estudio con un corpus pequeño, preguntas, método y hallazgos con sus límites.
+**Artefacto:** diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje.
 
 Lista de verificación:
 
-- Pregunta delimitada en época, lugar o género.
-- Criterios de inclusión escritos y lista de textos.
-- Condiciones de uso comprobadas.
-- Expresión de búsqueda y formas registradas.
-- Líneas clasificadas con categorías previas.
-- Frecuencias brutas, normalizadas y dispersión.
-- Límites y una explicación alternativa.
+- PVP e impuesto separados correctamente.
+- Cada porción con base, valor y fuente o la palabra «supuesto».
+- La suma coincide con el precio.
+- Canal y condiciones descritos.
+- Escenario con devoluciones.
+- Límites escritos.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Diseño | Textos a mano | Criterios y partes comparables | Justifica exclusiones y sesgos |
-| Análisis | Solo cifras | Concordancias clasificadas | Casos dudosos y dispersión discutidos |
-| Conclusión | Sobre toda la lengua | Limitada al corpus | Propone cómo contrastarla |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Porcentajes sin base ni fuente |
+| Suficiente | Diagrama completo con supuestos declarados |
+| Sólido | Además, comparación de canales, equilibrio, devoluciones y línea de tiempo |
 
 ## Límites
 
-La clase no enseña estadística de significación ni modelado, ni programación. Con corpus pequeños, muchas pruebas estadísticas no son apropiadas; pide ayuda antes de usarlas. Los corpus de habla tienen problemas propios de transcripción que no se tratan.
+Las condiciones comerciales, los impuestos y las reglas de precio cambian entre países, canales y contratos. Esta clase enseña la estructura, no las cifras. No es asesoría legal, tributaria ni contable. Los contratos pueden tener cláusulas de confidencialidad: no publiques condiciones que no puedas compartir.
 
-Las herramientas y los corpus en línea cambian de versión, interfaz y condiciones: verifica su documentación vigente y anota la fecha.
+Al hablar de reparto, evita culpar a personas por una estructura que no decidieron solas. Presenta el diagrama con etiquetas y valores escritos, sin depender del color, para que se lea con lector de pantalla. Si usas inteligencia artificial, no le entregues contratos sin autorización, comprueba las sumas y declara el uso.
 
-Un modelo de lenguaje no es un corpus consultable: no puede decirte de dónde sale un ejemplo ni cuántas veces ocurre algo, y puede inventar citas y cifras. No presentes sus respuestas como datos de uso, y declara cualquier asistencia. Para accesibilidad, ofrece las tablas en texto además de gráficos.
+### ¿Cuál es el porcentaje normal de una librería?
 
-### ¿Cuántas palabras necesito?
+No hay uno universal. Pregunta las condiciones que te aplican y anota la fecha.
 
-Depende de la frecuencia de lo que buscas. Para una palabra gramatical bastan textos breves; para una expresión rara, millones pueden no ser suficientes. Si tras la búsqueda tienes un puñado de casos, descríbelos uno a uno y no calcules tendencias.
+### ¿Por qué el libro no baja de precio si la imprenta es barata?
 
-### ¿Puedo usar un buscador de internet como corpus?
+Porque la impresión es una de varias porciones. En el ejemplo son 3 de 22; reducirla a 2 cambia poco el precio y mucho la tentación de imprimir de más.
 
-Sus cifras de resultados son estimaciones opacas, cambian y mezclan repeticiones. Sirve para hallar un ejemplo, no para medir un uso.
+### ¿Quién decide el reparto?
 
-### ¿Qué hago con las citas dentro de las obras?
+Los contratos y la negociación entre las partes, dentro de la ley. Ningún diagrama lo fija: lo describe.
 
-Decídelo antes y aplícalo igual. Una novela puede reproducir cartas, refranes o versos ajenos que no representan el uso de quien escribe. Si preguntas por el estilo de la autora, conviene separarlos; si preguntas por lo que el lector encuentra en el libro, forman parte de él. Anota la decisión y cuántos casos afecta.
+### ¿Qué hago si no consigo ninguna cifra real?
 
-### ¿Puedo compartir mi corpus para que otros comprueben el estudio?
+Haz el diagrama entero con supuestos declarados y marca cuáles cambiarían la conclusión. Luego escribe a quién preguntarías cada uno. El ejercicio sigue valiendo como mapa de lo que hay que averiguar.
 
-Solo si las licencias de todos los textos lo permiten. Cuando no, comparte la lista exacta de ediciones, los criterios, las expresiones de búsqueda y la clasificación con fragmentos mínimos. Otra persona podrá reconstruirlo sin que hayas redistribuido lo que no te pertenece.
+### ¿Puedo publicar las condiciones de mi distribuidora?
 
-### ¿Qué hago si el resultado no muestra nada?
+Depende del contrato. Muchas incluyen confidencialidad. Publica rangos o supuestos declarados si no tienes permiso.
 
-Publícalo para ti con la misma ficha que un resultado llamativo. Saber que en tu muestra no se observa la diferencia que esperabas evita que repitas una impresión como si fuera un hecho. Revisa antes dos cosas: si la búsqueda encontraba lo que debía y si había casos suficientes para que una diferencia pudiera verse. Un resultado sin diferencia y con ocho ejemplos no es una respuesta, es el aviso de que necesitas más texto o una pregunta sobre algo menos raro.
+### ¿La autoedición elimina los porcentajes?
 
-### ¿Hace falta ser informático?
-
-No para empezar. Un programa de concordancias y una hoja de cálculo permiten hacer el taller. Programar ayuda cuando los textos son muchos y cuando quieres repetir el mismo proceso sin errores manuales. En cualquier caso, lo que decide la calidad del estudio son la pregunta, los criterios y la lectura de los ejemplos.
-
-### ¿Qué anoto para poder volver dentro de un año?
-
-La fecha, los textos incluidos y excluidos, las búsquedas tal como las escribiste, el programa usado y las decisiones de clasificación con un ejemplo de cada una. Si al releer la ficha no puedes rehacer el recuento, falta algo. Complétala entonces, cuando todavía lo recuerdas, y no cuando alguien te pregunte.
-
-Anota también lo que probaste y descartaste. Una búsqueda que devolvía demasiado ruido o un criterio que cambiaste a mitad del recuento explican tus cifras y ahorran el mismo tropiezo a la siguiente persona.
+Elimina algunos intermediarios y traslada sus funciones y costos a quien publica.
 
 ## Fuentes
 
-- John Sinclair, *Corpus, Concordance, Collocation*, 1991. Qué respalda: la lectura de concordancias y colocaciones (sugerida, no consultada en esta versión).
-- Douglas Biber, «Representativeness in Corpus Design», *Literary and Linguistic Computing*, 1993. Qué respalda: la definición de población y representatividad (sugerida, no consultada en esta versión).
-- Tony McEnery y Andrew Hardie, *Corpus Linguistics: Method, Theory and Practice*. Qué respalda: métodos, ética y diseño de corpus (sugerida, no consultada en esta versión).
-- Giovanni Parodi, *Lingüística de corpus: de la teoría a la empiria*. Qué respalda: una introducción en español (sugerida, no consultada en esta versión).
-- Real Academia Española, Corpus del Español del Siglo XXI (CORPES XXI). Qué respalda: la existencia de un corpus de referencia del español actual (sugerida, no consultada en esta versión).
-- Real Academia Española, Corpus Diacrónico del Español (CORDE). Qué respalda: la existencia de un corpus histórico consultable (sugerida, no consultada en esta versión).
+- Contrato de edición, condiciones de distribución y tarifas de proveedores que te apliquen, con fecha (sugerida, no consultada en esta versión).
+- Legislación tributaria y de precio del libro de tu país (sugerida, no consultada en esta versión).
+- Cámara Chilena del Libro: publicaciones sobre el sector en Chile (sugerida, no consultada en esta versión).
+- CERLALC: estudios sobre el mercado del libro en Iberoamérica (sugerida, no consultada en esta versión).
+- John B. Thompson, Merchants of Culture: descuentos, devoluciones y concentración en la edición comercial angloamericana (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase amplía Estilística y estilometría y conversa con Semántica, pragmática y registro y con Fuentes de datos editoriales, donde la composición y la licencia de los datos vuelven a ser lo primero. La pregunta por lo que un corpus deja fuera enlaza con Intertextualidad y teoría del canon.
+Se apoya en Cadena de suministro, distribución y ventas, en La editorial como empresa y en Edición en el siglo XX: grandes casas. Los indicadores de ventas y el pronóstico aportan las cantidades.
 
-El siguiente paso es Retórica, argumentación y falacias. Hoy has visto una frase tentadora, «queda demostrado», convertirse en otra que dice cuánto, dónde y con qué reserva. Ese movimiento, de la conclusión a sus premisas, es el objeto de la próxima clase.
+La siguiente clase, Economía del autor, cambia de silla: qué ingresa y qué gasta quien escribe, y cuántos ejemplares hacen falta para recuperar lo invertido.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.13](../../43/13/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.15 →](../../43/15/README.md)**
+**[← Clase 43.13](../../43/13/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.15 →](../../43/15/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

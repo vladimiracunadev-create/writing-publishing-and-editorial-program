@@ -1,456 +1,407 @@
 <div align="center">
 
-# 📗 Clase 38.20 — Sucesión, continuidad y gestión del conocimiento
+# 📗 Clase 38.20 — Editorial independiente: casos y modelos
 
-**Bloque 38 · Dirección y gerencia editorial · clase 20 de 22**
+**Bloque 38 · La editorial como empresa · clase 20 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.19](../../38/19/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.21 →](../../38/21/README.md)**
+**[← Clase 38.19](../../38/19/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.21 →](../../38/21/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Traes la política de calidad editorial y procesos, la gobernanza de datos y metadatos y, del comienzo del bloque, el mandato de la gerencia. Todas apuntan a lo mismo: la casa debe funcionar aunque una persona no esté. Esta clase reúne ese propósito en un plan de continuidad y sucesión.
+A esta altura conoces cómo se sostiene una editorial: su modelo, su catálogo, los costos, los precios, la caja, los contratos, los equipos, el gobierno y el riesgo. Ahora mirarás cómo otras casas han armado esas piezas. No para copiarlas, sino para afinar tu juicio sobre qué sostiene a cada una.
 
-El caso es Puerto Aldaba, editorial inventada con unos veinte títulos al año y nueve personas en plantilla. Todo es ficticio. Inés Barahona, gerente, se ha dado cuenta de que, si mañana faltara, nadie sabría qué se le prometió a un autor, dónde está el contrato de una distribuidora ni cómo se entra a la cuenta del dominio. Y ella no es la única persona así: Rosa, responsable de administración, liquida regalías con una hoja que solo ella entiende.
+Traes de Modelo de negocio editorial la distinción entre clientes, ingresos, riesgos y recursos, y de Editorial tradicional y cargos las funciones de una casa. Ahora usarás esas herramientas para leer casos, incluidos los que se cuentan como hazañas.
 
-Vas a producir `plan-continuidad.md`: puestos críticos, relevos, documentación esencial y respaldo de accesos.
+El caso conductor es Arrayán, la editorial ficticia de Inés Valdés y Tomás Rey, que se pregunta si debe parecerse más a una casa de nicho, a una cooperativa o a una de traducción. Junto a ella verás tres casas inventadas: Faro Menor, Los Alisos y Taller Cuarto. Sus cifras, en unidades monetarias (um), son hipotéticas y sirven solo para practicar el método.
 
-Las obligaciones sobre poderes, firmas, contratos laborales y datos dependen de la ley aplicable; nada aquí es asesoría legal.
+Al terminar producirás `analisis-comparativo.md`: la comparación de tres editoriales independientes reales, elegidas por ti, con modelo, fuentes de ingreso y riesgos, con las fuentes citadas.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Identificar puestos, personas y conocimientos críticos mediante el efecto de su ausencia.
-2. Distinguir sucesión planificada de continuidad ante ausencias imprevistas.
-3. Documentar procesos y relaciones de forma utilizable por otra persona.
-4. Diseñar un relevo gradual con autoridad y apoyo.
-5. Proteger contratos, archivos y accesos con respaldo y acceso de emergencia.
-6. Ensayar una ausencia y corregir lo que falle.
-7. Conversar sobre sucesión con respeto y sin prometer puestos.
+1. Definir qué hace independiente a una editorial y reconocer que la palabra se usa de varias formas.
+2. Describir modelos independientes habituales: de autor, de nicho, cooperativo, de traducción, de proximidad y de servicios combinados.
+3. Identificar qué sostiene cada modelo: público fiel, financiamiento, bajos costos fijos, alianzas u otras fuentes.
+4. Leer un caso distinguiendo hechos comprobables, testimonio interesado y relato épico.
+5. Comparar tres casas con las mismas preguntas y criterios.
+6. Decidir qué elementos de un modelo son transferibles a tu contexto y cuáles no.
 
 ## Por qué importa
 
-Las editoriales pequeñas suelen depender de unas pocas personas que lo saben todo. Funciona mientras están. Una enfermedad, una oferta de empleo, una jubilación o un descanso largo revelan cuánto conocimiento estaba en una sola cabeza. Entonces se pierden fechas, se pagan mal liquidaciones, se daña la relación con autores y se improvisan decisiones que ya estaban tomadas.
+Inés escucha en una feria la historia de una editorial que empezó en una cocina y ahora tiene reconocimiento internacional. Sale decidida a imitarla: publicar solo traducciones exquisitas y apostar por la calidad. Meses después descubre que aquella casa tenía apoyos de traducción durante años, un fundador que no cobraba sueldo y una ciudad con muchas librerías fieles. Lo que se contó como una receta era una combinación de circunstancias.
 
-Cuesta documentar lo que se hace de memoria porque parece obvio y porque quien lo sabe está ocupado haciéndolo. La dirección debe convertirlo en trabajo con horas asignadas y no en un favor.
+Estudiar casos sirve si preguntas qué sostiene cada uno. Si no, produce imitaciones que fallan y culpas que no corresponden a la voluntad de quien imita.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Puesto crítico | Efecto de la ausencia | Prioriza el esfuerzo |
-| Conocimiento tácito | Saber no escrito | Es el que se pierde |
-| Suplencia | Quién hace qué si falta | Evita paralización |
-| Sucesión | Relevo preparado y gradual | Continuidad de la dirección |
-| Accesos | Claves y firmas de respaldo | Permite operar |
-| Ensayo | Probar la ausencia | Muestra huecos reales |
+| Independencia | Quién decide y de quién depende el dinero | La palabra oculta dependencias distintas |
+| Modelo | Combinación de ingresos, costos y riesgos | Explica cómo sobrevive la casa |
+| Sostén | Público, apoyo, costo bajo, alianzas | Indica qué se rompe si cambia algo |
+| Fuentes | Quién cuenta el caso y con qué interés | Evita creer el relato sin verificar |
+| Transferencia | Comparar contextos | Separa lo aplicable de lo local |
 
 ## La idea, paso a paso
 
-### Continuidad y sucesión no son lo mismo
+### Qué significa «independiente»
 
-**Continuidad** es la capacidad de seguir haciendo lo esencial cuando algo interrumpe lo habitual: una persona ausente, un sistema caído, un proveedor que deja de trabajar. **Sucesión** es la preparación y el traspaso de una responsabilidad a otra persona, temporal o definitiva. La primera responde a lo imprevisto; la segunda, a lo que se puede anticipar. Ambas usan la misma base: información localizable y personas preparadas.
+No hay una sola definición. Se llama independiente a una editorial que no pertenece a un gran grupo, a veces a la que decide su catálogo sin presión de inversores, a veces a la que es pequeña, y en ocasiones es una etiqueta de identidad. Una casa puede no pertenecer a un grupo y depender por completo de un distribuidor, de un fondo o de un cliente. Es independiente en la propiedad y dependiente en el dinero.
 
-Confundirlas lleva a dos errores. Creer que con un nombre de sucesor ya hay continuidad, cuando ese nombre no sabe dónde están las claves. O creer que un manual de tareas basta para que alguien dirija, cuando dirigir exige relaciones, criterio y autoridad que se construyen con tiempo.
+Por eso conviene preguntar por separado: **quién es dueño**, **quién decide qué se publica** y **de quién depende el ingreso**. Las respuestas pueden apuntar en direcciones distintas.
 
-### Puestos críticos
+**Ejemplo.** Faro Menor, ficticia, es propiedad de dos personas, decide sola su catálogo y obtiene la mitad de su ingreso de apoyos para traducción. Es independiente para decidir y muy sensible a la política de esos apoyos.
 
-Un puesto es crítico cuando su ausencia detiene algo que no puede esperar. Haz preguntas concretas: si esta persona faltara dos semanas, ¿qué no ocurriría? ¿qué se atrasaría? ¿qué se perdería? ¿quién podría hacerlo con instrucciones?
+**Contraejemplo.** Una casa que pertenece a sus autores pero publica cualquier libro pagado por quien sea no decide con criterio propio, aunque sea independiente en la propiedad.
 
-No coincide con el cargo más alto. Quien presenta los archivos a la imprenta puede ser más crítico, a corto plazo, que un director. Ordena por efecto y urgencia: pagos y liquidaciones con fecha; producción con plazos; relaciones con autores y distribuidoras; accesos técnicos.
+### Por qué importa distinguir
 
-### Conocimiento explícito y tácito
+La palabra «independiente» tiene prestigio, y por eso se presta a usos interesados. Una casa que se presenta así puede querer decir que arriesga en libros difíciles, o que no responde a un gran grupo, o que simplemente es pequeña. Cuando analices, traduce la palabra a preguntas comprobables. Si una decisión de catálogo puede ser vetada por un financiador, la independencia de decisión es parcial. Si el ingreso depende en más de la mitad de un único cliente, ese cliente tiene un poder que no aparece en el organigrama.
 
-El **explícito** se puede escribir: pasos, datos, contactos, reglas. El **tácito** vive en la experiencia: cuál autor prefiere que le llamen y cuál que le escriban, qué imprenta promete plazos que no cumple, cómo calmar un malentendido. Lo tácito se transmite con conversación, acompañamiento y casos, y solo en parte con texto.
+No hay por qué juzgar esas dependencias como faltas. Toda casa depende de algo. Lo útil es saber de qué y qué ocurriría si cambiara.
 
-No pretendas escribir todo. Elige lo que causaría daño si se perdiera.
+**Ejemplo.** Una editorial de ensayo tiene como gran comprador a una universidad que adquiere cien ejemplares de cada título. Es un apoyo valioso y también un punto de concentración: si cambia la dirección de la biblioteca, desaparece. **Contraejemplo.** Una casa con cientos de lectores suscritos depende también, pero de una multitud; perder a diez no la tumba.
 
-![Matriz de cuatro cuadrantes que cruza cuánto duele perder un conocimiento con lo difícil que es reconstruirlo](../../../assets/diagramas/clases/38-20-2.svg)
+### Familias de modelos
 
-La matriz sugiere que el esfuerzo va donde coinciden daño alto y reconstrucción difícil. La conclusión es no empezar por lo más fácil de escribir. La figura no captura urgencia: algo fácil pero que vence mañana puede ser lo primero.
+Las categorías que siguen se solapan. Úsalas como lentes, no como cajones.
 
-### Documentar de forma útil
+La **editorial de autor o de criterio personal** gira en torno a la mirada de quien la dirige. Su fuerza es la coherencia; su riesgo, la dependencia de una persona.
 
-Una guía sirve si alguien distinto puede usarla bajo presión. Formato: propósito, cuándo se hace, pasos, dónde están los archivos, a quién preguntar, qué puede salir mal y qué no hacer. Una página por tarea. Incluye ejemplos reales, con datos de prueba si hay información sensible.
+La **editorial de nicho** publica para una comunidad definida: montañismo, gastronomía regional, poesía, historia local, derecho de una especialidad. Su fuerza es conocer al lector y llegar a él por canales propios; su riesgo, que el nicho sea pequeño o se agote.
 
-Documenta decisiones además de tareas. Por qué se hace así evita que alguien «mejore» algo que protegía de un problema antiguo. Fecha cada guía y nombra a quién mantiene.
+La **editorial cooperativa** tiene la propiedad y, según su forma, las decisiones repartidas entre sus miembros. Su fuerza es compartir trabajo, capital y riesgo; su dificultad, decidir juntos sin paralizarse. Las reglas de las cooperativas dependen de la ley de cada país y esto no es asesoría legal.
 
-Pide a la persona que recibe que siga la guía en voz alta y marque dónde se atasca. Es la forma más rápida de saber si está lista.
+La **editorial de traducción** se apoya en descubrir obras en otras lenguas y adquirir sus derechos. Suele necesitar ayudas a la traducción o un público fiel; su riesgo es el costo inicial alto y la incertidumbre sobre el público.
 
-### Relaciones y compromisos
+La **editorial de proximidad** está ligada a un territorio: publica autores e historias locales y se vende en librerías, ferias, escuelas e instituciones de la zona. Su fuerza es la relación; su límite, el tamaño del mercado.
 
-Mucha continuidad está en las relaciones. Registra para cada autor, distribuidora, imprenta y colaborador: persona de contacto, acuerdo vigente, compromisos pendientes, preferencias, historia relevante y próxima fecha. Sé respetuoso: no escribas juicios sobre las personas que no te gustaría que leyeran. Si hay datos personales, aplica las reglas de privacidad.
+La **editorial de servicios combinados** mezcla catálogo propio con encargos, diseño o producción para terceros. Los encargos pagan la estructura y el catálogo da identidad. Su riesgo es que el encargo devore el tiempo de los libros propios.
 
-Presenta el relevo antes de necesitarlo. Un autor que ya conoció a la suplente recibe un cambio con menos inquietud.
+Hay más: suscripción, edición digital, acceso abierto con financiamiento, sellos dentro de instituciones. El mapa nunca está completo.
 
-### Suplencias
+### Cómo se ve cada modelo por dentro
 
-Define para cada tarea crítica quién la hace si falta la persona titular, con qué autoridad y con qué apoyo. Una suplencia sin autoridad paraliza: no puede firmar ni decidir. Una autoridad sin información es peligrosa. Escribe el alcance: qué puede decidir, hasta qué monto, qué escala.
+Las etiquetas se entienden mejor si se mira el ciclo del dinero de cada una, porque el calendario es parte del modelo.
 
-Evita que todas las suplencias caigan en la misma persona. Si cae, se cae todo.
+En la casa de **criterio personal**, el dinero entra de forma irregular, con picos cuando un título encuentra público. La dirección suele adelantar sus propios ahorros entre picos. La pregunta útil es cuántos meses aguanta sin un éxito y quién decide cuando el gusto y la caja chocan.
 
-### Cómo descubrir lo que nadie ha escrito
+En la casa de **nicho**, la venta se concentra en eventos, temporadas o canales propios de la comunidad. El lector puede ser fiel y repetido, lo que permite preventas y tiradas cortas. El riesgo está en que la comunidad envejezca, cambie de canal o ya tenga todos los libros que le interesan, de modo que hace falta renovar temas sin perder identidad.
 
-La mayor dificultad no es redactar, sino enterarse de qué sabe cada persona sin saber que lo sabe. Preguntar «¿qué deberías documentar?» produce respuestas cortas y generales. Funcionan mejor preguntas sobre hechos. ¿Qué hiciste el último mes que nadie más podría haber hecho? ¿A quién llamaste cuando algo se atascó? ¿Qué fecha tienes en la cabeza y no en el calendario? ¿Qué corriges sin que nadie te lo pida? ¿Qué preguntas te hacen siempre los demás?
+En la **cooperativa**, el capital inicial viene de los miembros y el trabajo se reparte, con aportes que pueden ser en horas. El reparto de excedentes y la toma de decisiones siguen las reglas que la cooperativa haya adoptado y la ley aplicable. La pregunta útil es qué pasa cuando un miembro se va y quién asume su trabajo.
 
-Otra técnica es acompañar. La suplente se sienta al lado mientras la persona titular hace una tarea completa y va anotando las decisiones pequeñas: «aquí miro primero el contrato», «este distribuidor siempre manda el archivo tarde», «esta columna no se toca». Cada una de esas frases es una pieza de conocimiento que no saldría en una entrevista. Luego la suplente hace la tarea y la titular observa en silencio. Lo que la suplente no sabe hacer marca el hueco exacto.
+En la de **traducción**, los gastos van muy por delante de los ingresos: derechos, traducción y corrección se pagan meses o años antes de vender. Las ayudas, cuando existen, suelen concederse por título y con plazos y rendición, de modo que la caja depende de convocatorias y de cuándo pagan.
 
-También sirven los errores pasados. Revisa los incidentes del último año y pregunta qué persona lo detectó y cómo. A menudo hay un guardián informal que evita problemas que nadie ve. Si esa persona se va, los problemas aparecerán.
+En la de **proximidad**, la venta directa en ferias, escuelas e instituciones puede cobrar rápido, pero es estacional y depende de relaciones que requieren presencia. En la de **servicios combinados**, el cobro de encargos tiene calendario conocido pero alcance variable, y la tentación es aceptar todo lo que paga.
 
-### El calendario de obligaciones
+Cuando compares, dibuja para cada casa una línea de doce meses con los momentos en que entra y sale dinero. Dos modelos que suenan parecidos pueden tener calendarios opuestos.
 
-Una ausencia golpea sobre todo por las fechas. Construye un calendario anual de obligaciones que no dependa de la memoria: liquidaciones de regalías, pagos a proveedores, vencimientos de cesiones de derechos, renovaciones de dominio y de servicios, declaraciones que correspondan según el país, fechas comprometidas de publicación y avisos previstos en contratos. Cada entrada lleva quién la ejecuta, quién la suple, cuándo avisar con anticipación y dónde están los documentos.
+### Qué sostiene una casa
 
-Comprueba las renovaciones automáticas y las que no lo son. Perder el dominio de la web por una tarjeta caducada es un incidente evitable y muy visible. Ponlo en el calendario con aviso semanas antes y con una segunda persona que reciba el aviso.
+Debajo de cualquier etiqueta hay un número limitado de sostenes. Un **público fiel** que compra varios libros y recomienda. **Financiamiento externo**: fondos, patrocinios, mecenazgo. **Bajo costo fijo**: trabajo en casa, pocos sueldos, producción bajo demanda, apoyo voluntario. **Alianzas**: coediciones, distribuidoras comprometidas, instituciones. **Ingresos complementarios**: talleres, servicios, derechos. Y, a menudo, **trabajo no pagado** de quien fundó la casa, que rara vez aparece en las cuentas.
 
-Revisa el calendario con cada área dos veces al año. Las obligaciones nuevas aparecen con contratos nuevos y cambios de proveedor, y las antiguas desaparecen sin que nadie las borre.
+![Cuatro cuadrantes que cruzan la fuente de ingreso concentrada o diversa con los costos fijos altos o bajos de una editorial independiente](../../../assets/diagramas/clases/38-20-1.svg)
 
-### Niveles de interrupción
+Los cuadrantes cruzan dos variables que explican buena parte de la resistencia: cuántas fuentes de ingreso tiene la casa y cuánto cuesta mantenerla viva sin vender. Se ve que el caso más frágil es concentrar el ingreso con costos altos. La conclusión es que dos casas con el mismo catálogo pueden tener destinos opuestos por su estructura. Deja de valer cuando la concentración es en un público fiel y amplio, que no es lo mismo que un único cliente: allí mil compradores repetidos son una fuente «concentrada» y sin embargo difícil de perder de golpe.
 
-No todas las ausencias duran lo mismo. Prepara tres escenarios. **Corta**, de pocos días: basta saber dónde están las cosas y a quién avisar. **Media**, de semanas: se necesitan guías, autoridad para pagar y decidir dentro de límites y una lista de temas que pueden esperar. **Larga o definitiva**: se requiere sucesión, contratación o redistribución de funciones, conversación con autores y socios y, según el puesto, decisiones del directorio.
+### El costo que no se ve: el trabajo gratuito
 
-Para cada nivel, escribe qué se protege primero y qué se posterga. La tentación ante una baja larga es repartir todo entre los presentes hasta agotarlos. Mejor decidir qué no se hará. Si se publican menos títulos ese semestre, dilo a tiempo a quien corresponda.
+En muchas casas pequeñas quien dirige trabaja muchas horas sin sueldo o con un sueldo mínimo. Las cuentas cuadran porque el costo no aparece. Si haces el ejercicio de valorar esas horas a un precio que pagaría la casa a una persona contratada, la imagen cambia.
 
-### Autoridad en ausencia de la gerencia
+**Ejemplo hipotético.** Taller Cuarto dice ganar 2.000 um al año. Su fundadora trabaja 1.200 horas sin sueldo; valoradas a 15 um la hora, son 18.000 um. El negocio, contado con ese costo, pierde 16.000 um. No significa que esté mal elegirlo, pero debe ser una elección informada y con una fecha de revisión, no un secreto.
 
-La gerencia tiene funciones que otras personas no pueden asumir sin mandato: firmar contratos, aprobar gastos por encima de un umbral, decidir retirar un libro, hablar ante prensa. Define de antemano quién actúa, en qué materias y hasta qué monto, y qué se eleva al directorio. Sin esto, el equipo se paraliza o alguien firma algo que no podía.
+### Los apoyos públicos y privados: qué preguntar
 
-La delegación de firma y los poderes tienen requisitos legales que varían según el país y el tipo de sociedad. Haz la lista de lo que la casa necesita y consulta a quien corresponda para formalizarlo antes de que haga falta.
+Si un caso menciona fondos, ayudas o mecenazgo, no basta con decir que existen. Pregunta quién los otorga, qué exigen, con qué frecuencia abren, si son por proyecto o para la estructura, qué parte del costo cubren, cuándo pagan y qué pasa si no se cumplen las condiciones. Un apoyo que cubre traducción, pero no sueldos, no sostiene una casa; sostiene un costo de un título. Un apoyo que paga al final obliga a tener caja propia para adelantar.
 
-### Accesos sin comprometer la seguridad
+No supongas que un programa sigue vigente porque alguien lo citó en una entrevista antigua. Ábrelo en la página del organismo, anota la fecha de consulta y trata lo que no encuentres como desconocido. Las condiciones de esta clase de instrumentos cambian entre convocatorias.
 
-La continuidad y la seguridad tiran en direcciones opuestas y hay que equilibrarlas. Compartir una clave entre todos garantiza que nadie quede fuera y también que no se sepa quién hizo qué ni se pueda retirar el acceso de una persona sin cambiarla. Usa cuentas individuales cuando el servicio lo permita y un gestor de contraseñas donde las claves compartidas sean inevitables, con registro de quién puede verlas.
+**Ejemplo.** En el expediente de Faro Menor anotas: apoyo a la traducción, concedido por título, pago en dos partes, rendición obligatoria; fuente, página del organismo; fecha de consulta. **Contraejemplo.** «Les dan ayudas» es una frase que no permite calcular nada ni saber si alcanza para vivir.
 
-Define un procedimiento de emergencia: en qué casos se usa, quién lo autoriza, cómo queda registrado y qué se cambia después. Prueba que la recuperación funciona, incluida la verificación en dos pasos, que puede depender del teléfono de una sola persona. Guarda códigos de recuperación en un lugar seguro y separado.
+### Cómo leer un caso
 
-Lo que escribas en el plan es la existencia del acceso y dónde está la custodia, nunca la clave. Un plan de continuidad que contiene claves se convierte en un riesgo grande si se comparte por correo.
+![Secuencia de cinco pasos para analizar una editorial independiente: hechos, fuentes, ingresos, costos, riesgos y lo transferible](../../../assets/diagramas/clases/38-20-2.svg)
 
-### El archivo de la casa
+La secuencia muestra que antes de sacar lecciones hay que reunir hechos y calificar fuentes. Se ve que la transferencia es el último paso. La conclusión es que un caso no «demuestra» nada sobre tu casa; sugiere hipótesis. Deja de valer cuando tienes acceso a las cuentas y a las personas: entonces puedes analizar con mucha más precisión de la que la secuencia supone.
 
-Además de contratos y claves hay memoria: actas del comité, decisiones de la dirección, correspondencia relevante con autores, pruebas de permisos, informes de ventas cerrados, versiones finales de los libros. Decide qué se guarda, dónde y con qué índice. Un archivo que no se puede buscar equivale casi a no tenerlo.
+**Hechos** son cosas comprobables: año de fundación, títulos publicados, ciudad, canales visibles, premios, convocatorias ganadas si hay registro público. **Testimonio** es lo que dicen sus protagonistas en entrevistas y memorias: valioso y también interesado, porque recuerdan según lo vivido y lo que conviene contar. **Relato** es la historia que se construye después, a menudo con héroe, crisis y triunfo. El relato omite las casas que hicieron lo mismo y cerraron.
 
-Usa nombres consistentes y una estructura por título y por año. Define cuánto se conserva según la norma aplicable y la necesidad real. Revisa que los correos de quien se fue no sean la única copia de acuerdos importantes: si lo son, muévelos al archivo de la casa siguiendo las reglas de privacidad y de la ley laboral.
+Ese olvido tiene nombre: **sesgo de supervivencia**. Si solo estudias las que permanecen, atribuirás su éxito a lo que hacían, sin saber cuántas casas cerraron haciendo lo mismo. Busca también cierres, aunque sean más difíciles de documentar.
 
-### Formar antes de necesitar
+### Fuentes para un caso
 
-El relevo no se forma leyendo. Se forma haciendo tareas reales con riesgo controlado. Primero observar; después hacer una parte con revisión; luego hacer el conjunto mientras la titular está disponible; por último, hacer sin ella. Cada etapa tiene un criterio para avanzar. Sin criterio, o se acelera por necesidad o se prolonga por costumbre.
+Ordénalas por lo que pueden probar. Los documentos públicos, como catálogos, registros de sociedades cuando son accesibles, listados de ayudas publicados por organismos y las propias páginas de la editorial, sirven para hechos. Las entrevistas y memorias sirven para entender motivaciones y decisiones, con su sesgo. La prensa puede servir o repetir lo que la casa dijo. Los rumores no sirven.
 
-La formación cuesta capacidad. Inclúyela en el calendario maestro como cualquier otro trabajo. Si se agrega encima de la carga normal, se aplazará cada vez que haya una urgencia, que es casi siempre.
+Anota para cada afirmación su fuente, fecha y tipo. Si un dato depende solo de la casa, dilo. Si no encuentras cifras, no las estimes como si fueran de ella: escribe «no hay información pública».
 
-Y deja espacio para que la persona nueva cambie cosas con criterio. Sucesión no es copiar gestos; es asegurar que las funciones se cumplan. Una sucesora puede encontrar mejores maneras, siempre que entienda primero qué protegía la anterior.
+### Seis preguntas comunes para comparar
 
-### La parte humana de preparar un relevo
+Para comparar con justicia, haz las mismas preguntas a todas: ¿quién decide? ¿Qué publica y para quién? ¿De dónde entra el dinero? ¿Qué cuesta sostenerla? ¿Qué apoyo externo recibe? ¿Qué pasaría si su principal fuente desapareciera?
 
-Quien tiene mucho saber puede sentir que, si lo comparte, pierde su valor. No lo resuelves con un memorando. Reconoce su aporte, involúcrala en el diseño, ofrece que forme a otras personas como parte reconocida de su función y muestra beneficios concretos, como poder tomar vacaciones sin llamadas. No prometas lo que no puedes, como estabilidad indefinida.
+Con las respuestas, arma una tabla. Las casillas vacías son información: indican lo que no sabes y no lo que no existe.
 
-Si la persona teme ser sustituida, escucha el miedo en lugar de desestimarlo. Explica que el plan protege a la casa frente a cualquier ausencia, incluida una enfermedad. Aplica el mismo ejercicio a la gerencia, para que se vea que no es una señal contra nadie.
+### Tres casas inventadas
 
-### Cuando quien falta es la fundadora o la única persona
+**Faro Menor** publica seis traducciones al año. Ingresos anuales hipotéticos de 80.000 um: 40.000 de librerías, 32.000 de ayudas a la traducción y 8.000 de venta directa. Costos: dos sueldos y traducción. Su sostén principal son las ayudas y un prestigio en librerías. Riesgo: si la convocatoria cambia sus requisitos o se reduce, pierde cuarenta por ciento del ingreso.
 
-En casas muy pequeñas, la persona clave es también la dueña y la memoria de todo. No habrá suplente interno. Entonces busca apoyos externos: una colaboradora de confianza que pueda cubrir tareas, un contador con acceso a lo necesario, un acuerdo con un colega de otra casa, instrucciones claras para quien herede la responsabilidad. Define qué se hace con los compromisos con autores y lectores.
+**Los Alisos** es una cooperativa de cinco personas que publica ensayo sobre su región y hace talleres de escritura. Ingresos: 30.000 um de libros, 22.000 de talleres, 10.000 de encargos. Trabaja con bajos costos fijos y reparto de tareas. Su sostén es la comunidad y los talleres. Riesgo: decisiones lentas y cansancio de los miembros que sostienen los talleres.
 
-La honestidad vale aquí: hay cosas que no podrán sostenerse. Decidir en calma qué obras se protegen, qué contratos tienen prioridad y a quién se avisa es mejor que dejar esa decisión a quien esté en el peor momento. Las implicaciones de propiedad y herencia requieren asesoría.
+**Taller Cuarto** es una persona que publica poesía en tiradas de 250 y vende en ferias, web y suscripción. Ingresos: 14.000 um. Costos bajos en dinero, muy altos en horas. Sostén: trabajo no pagado y un público pequeño y leal. Riesgo: la salud y el tiempo de una sola persona.
 
-### Medir si hay continuidad
+| Casa | Quién decide | Ingreso principal | Sostén | Riesgo central |
+| --- | --- | --- | --- | --- |
+| Faro Menor | Dos socios | Librerías y ayudas | Ayudas y prestigio | Cambio en las ayudas |
+| Los Alisos | Cooperativa | Libros y talleres | Comunidad | Cansancio y lentitud |
+| Taller Cuarto | Una persona | Ferias y suscripción | Trabajo no pagado | Dependencia personal |
 
-No se puede medir del todo, pero hay señales. Cuántas tareas críticas tienen guía probada; cuántas tienen suplente que las haya hecho; cuántos accesos se han recuperado en una prueba; cuántos contratos tienen ficha; cuándo fue el último ensayo. Son cifras sencillas que caben en el tablero durante el primer año y ayudan a sostener la atención.
+Ninguno de los tres es «mejor». Cada uno cambia un riesgo por otro. Faro Menor puede contratar; Taller Cuarto no, pero tampoco tiene que pagar sueldos cuando las ventas caen.
 
-No confundas completar casillas con estar preparado. Una guía que nadie usó es una hoja de papel. El ensayo es la prueba que más enseña.
+### Comparar con números sencillos
 
-### Cuando el traspaso es entre áreas
+Las etiquetas engañan menos cuando pones las casas en la misma base. Para cada una calcula tres cosas: la proporción de la fuente principal, los costos fijos anuales y los meses que aguantaría si no entrara nada.
 
-A veces la función no pasa de una persona a otra sino de un área a otra, por ejemplo cuando las liquidaciones pasan de administración a finanzas o la web de comercial a un proveedor. El riesgo es que cada área suponga que la otra conserva lo que no se mencionó. Haz una lista conjunta de tareas, fechas, excepciones y contactos, y que ambas la firmen. Durante el primer ciclo, quien entrega sigue disponible y se revisa en un momento fijo qué no encajó. Los acuerdos informales entre áreas, como «esto lo hacía yo porque sabía», son los que más se pierden. Anótalos expresamente y decide quién los asume.
+Con las cifras hipotéticas de las tres casas, la fuente principal de Faro Menor es de 40.000 um sobre 80.000, es decir, la mitad; la de Los Alisos, 30.000 sobre 62.000, poco menos de la mitad; la de Taller Cuarto, casi todo proviene de venta directa y suscripción. La concentración por canal de Taller Cuarto es alta, pero la de clientes es baja, porque son muchas personas. Por eso conviene distinguir ambas y decir cuál mides.
 
-### Sucesión planificada
+Supón ahora costos fijos de 48.000 um en Faro Menor, 18.000 en Los Alisos y 3.000 en Taller Cuarto, y cajas de 12.000, 9.000 y 2.000. Los meses de cobertura son: tres para Faro Menor, seis para Los Alisos y ocho para Taller Cuarto. La casa que ingresa más es la que menos aguanta sin ingresos. No es una paradoja: tiene sueldos que pagar cada mes.
 
-![Secuencia de seis pasos: identificar puestos críticos, documentar, formar al relevo, traspasar tareas, ensayar la ausencia y revisar](../../../assets/diagramas/clases/38-20-1.svg)
+El ejercicio tiene límites. Los costos fijos cambian si la casa reduce actividad, y el dinero en caja puede estar comprometido con proveedores. Pero obliga a ver que el tamaño de la venta no equivale a la solidez.
 
-El flujo muestra que documentar y formar son previos a traspasar, y que se ensaya antes de confiar. La conclusión es que un relevo es un proceso de meses y no un anuncio. La figura no indica duraciones: dependen del puesto, de la persona y del riesgo.
+### La trampa de la comparación injusta
 
-Elige al relevo con criterios explícitos: capacidades, interés, disponibilidad. Conversa sobre expectativas sin prometer lo que no está decidido. Ofrece formación y tareas crecientes: primero observar, luego hacer con acompañamiento, luego hacer solo con revisión. Traslada autoridad de forma visible.
+Comparar una casa de traducción con una de talleres por el número de títulos publicados es injusto: cada modelo usa su tiempo de otra forma. Compara lo que sirve a la pregunta que te haces. Si tu problema es la caja, compara calendarios y cobertura. Si es llegar a lectores, compara canales y fidelidad. Si es durar, compara dependencias y relevo. Escribe la pregunta antes de construir la tabla; la tabla sin pregunta produce una lista de rasgos admirables y ninguna decisión.
 
-Ten más de una opción cuando puedas y revisa cada año: las personas y los planes cambian.
+**Ejemplo.** Arrayán pregunta: «¿qué nos ayudaría a no depender tanto de los encargos?». Con esa pregunta interesan los talleres de Los Alisos y la suscripción de Taller Cuarto, no el catálogo de ninguno.
 
-### La salida de una persona
+### Qué se puede transferir
 
-Si la salida se anuncia, usa el tiempo: lista de tareas y pendientes, sesiones de traspaso, revisión de accesos, presentación a contactos, documento de cierre. Trata a la persona con respeto aunque se vaya en desacuerdo; su colaboración depende de cómo se la trate. No conviertas la despedida en interrogatorio.
+Para cada rasgo que te gusta, pregunta de qué depende. Si depende de una ley de precio fijo, de un sistema de ayudas, de una red de librerías, de un idioma o de una comunidad concreta, no asumas que existe donde estás. Si depende de una práctica, como enviar un boletín, pedir preventa, documentar permisos o publicar en series, es probable que puedas probarlo.
 
-Cuando la salida es abrupta, activa las suplencias, asegura accesos y avisa a quienes deban saber. Las medidas sobre cuentas y datos deben respetar la ley y los contratos.
+Prueba antes de adoptar. En vez de «ser como Los Alisos», haz dos talleres en un semestre y mide asistencia, ingreso, horas y ventas asociadas. Una prueba barata dice más que un caso ajeno.
 
-### Contratos, archivos y claves
+### Bibliodiversidad y sostenibilidad
 
-![Capas anidadas de la continuidad: personas, procesos, información, accesos y recursos económicos que sostienen la actividad](../../../assets/diagramas/clases/38-20-3.svg)
+A las editoriales independientes se las asocia con la **bibliodiversidad**, la idea de que la variedad de libros, voces, lenguas y puntos de vista es un bien cultural que conviene proteger, igual que se habla de diversidad en la naturaleza. Es un argumento legítimo para justificar apoyos y para elegir qué publicar. No sustituye a las cuentas: un catálogo diverso que desaparece a los dos años deja de aportar esa diversidad.
 
-Las capas muestran que la continuidad no es solo de personas. La conclusión es que faltar una sola capa puede detener el resto, aun con gente preparada. No ordena por importancia absoluta.
+La sostenibilidad también incluye personas. Una casa puede sostenerse económicamente mientras agota a quien la hace funcionar. Al comparar modelos, añade una pregunta sobre carga de trabajo y relevo: ¿quién podría continuar si quien lidera se detiene? Una casa sin respuesta es más frágil de lo que sus ventas indican.
 
-Guarda los contratos firmados en un lugar con respaldo y registro, con la ficha de cada uno. Archivos de producción: versión definitiva por título y copias separadas. Claves: gestor de contraseñas con acceso de emergencia definido y verificación en dos pasos; instrucciones para recuperar cuentas; al menos dos personas autorizadas donde sea posible. Firmas y poderes: quién puede firmar si la gerente falta; esto requiere asesoría.
+### Alianzas como sostén
 
-No guardes claves en hojas o correos. Comprueba que la recuperación funciona.
+Muchas casas pequeñas no sobreviven solas sino en red: comparten un puesto en ferias, se distribuyen juntas, imprimen en el mismo taller para abaratar, coeditan títulos o se agrupan en asociaciones que negocian o promocionan en común. La alianza reduce costos fijos y amplía el alcance, y también crea dependencias. Cuando estudies un caso, pregunta si su fuerza está en la casa o en la red, porque si está en la red y tú no puedes acceder a ella, el modelo no se traslada. Y pregunta qué aporta cada miembro, porque una red donde solo unos trabajan se rompe.
 
-### Proveedores críticos
+**Ejemplo.** Tres editoriales ficticias comparten un camión y un puesto en la feria regional: cada una paga un tercio y atiende un turno. Si una deja de participar, el costo de las otras dos sube a la mitad cada una; vale la pena tenerlo previsto antes.
 
-La continuidad incluye imprentas, distribuidoras, plataformas y asesores. Pregunta qué pasa si uno cierra o sube precios. Identifica alternativas, guarda archivos y datos que te permitan cambiar, y revisa en el contrato cómo termina la relación.
+### La narrativa de la resistencia
 
-### Caja y firmas
+La edición independiente se cuenta a menudo como resistencia cultural. Esa mirada tiene valor: muchas casas sostienen voces que no tendrían otro lugar. También puede volverse excusa para no hacer cuentas, para no pagar a colaboradores o para exigir sacrificios sin fecha. La convicción y las cuentas no son enemigas. Una casa que quiere durar para sus autores necesita saber cuánto cuesta sostenerla.
 
-Una ausencia no debe impedir pagar. Prevé quién autoriza pagos, con qué límites y con qué control. La separación de funciones protege: que quien prepara no sea la única que aprueba, incluso con suplentes.
+### Preguntar a la gente, con cuidado
 
-### El ensayo de ausencia
+Si puedes conversar con quien dirige una casa independiente, lleva preguntas concretas y no pidas la historia heroica. «¿Qué fue lo que casi los hizo cerrar?», «¿qué dejaron de hacer y por qué?», «¿qué cobra más tarde de lo que paga?», «¿quién hace el trabajo que no aparece en los créditos?». Respeta lo que no quieran contar y pide permiso antes de citarlo. Una conversación no sustituye las cuentas, pero revela rutinas que ningún catálogo muestra: cómo consiguen la primera venta, cuánto les cuesta una feria o qué canal dejaron de usar.
 
-Elige un día. La persona titular no responde; la suplente intenta hacer tres tareas con la documentación. Observa dónde se atasca. No es una prueba de la suplente, sino del sistema. Anota fallos, corrige y repite con otro puesto.
+Lo que te digan en confianza no es una fuente publicable. Si quieres usarlo en tu análisis, pídelo por escrito o preséntalo sin identificar a la casa, según acuerden.
 
-Puede ser el mejor examen de las vacaciones: si alguien puede descansar sin que se caiga nada, la continuidad existe.
+### Señales de que un relato omite algo
 
-### Hablar de sucesión
+Desconfía, sin descartar, cuando una historia no menciona el dinero, cuando el éxito llega sin fecha ni cifra, cuando no aparece nadie más que la persona fundadora o cuando los fracasos son solo anécdotas simpáticas. Cada ausencia sugiere una pregunta: ¿quién financió los primeros años?, ¿quién hacía la contabilidad?, ¿cuántos títulos no vendieron? Si no encuentras respuesta, anota el hueco y no lo llenes con suposiciones.
 
-Hablar de quién reemplaza a quien incomoda: puede sonar a que se quiere echar a alguien. Explica el propósito, protege a las personas y a la casa. Haz el ejercicio para todos, incluida la gerencia. Separa la suplencia operativa de la sucesión formal y no hagas promesas.
+### Modelos en el tiempo
 
-El dueño o fundador también necesita plan. Cuando la decisión sea de propiedad, corresponde a quienes tengan derecho y a la asesoría competente.
-
-### Guardar decisiones, no solo instrucciones
-
-Las instrucciones dicen qué hacer; el registro de decisiones dice por qué se hizo así. Ambos son necesarios. Cuando una persona nueva hereda una tarea y encuentra una regla extraña, por ejemplo que nunca se imprime antes de una segunda lectura de la cubierta, su reacción puede ser suprimirla por lenta. Si sabe que la regla nació de un error caro, podrá decidir con información si sigue sirviendo.
-
-Un registro de decisiones útil es breve: fecha, decisión, motivo, alternativas descartadas, responsable y cuándo se revisará. No registres todo; registra lo que alguien podría querer deshacer sin saber lo que protege. Guárdalo en la carpeta de la casa y enlázalo desde las guías.
-
-Los autores también tienen decisiones acordadas: una grafía, un reparto de tareas, una condición de la portada. Anótalas en su ficha. Una persona nueva que respeta un acuerdo antiguo genera confianza; una que lo rompe por desconocimiento la destruye.
-
-### Comunicar un relevo hacia fuera
-
-El cambio de interlocutor se anuncia con tiempo y cuidado. A los autores, con una conversación o un mensaje personal que diga quién les atenderá, desde cuándo y qué compromisos se mantienen. A distribuidoras, imprentas y colaboradores, con el contacto nuevo y el alcance de su autoridad. No dejes que se enteren por un rebote de correo.
-
-Cuando sea posible, haz una presentación conjunta. La persona saliente explica en presencia de la entrante lo pactado, y esta confirma que asume. Se gana mucho con media hora. Si la salida es conflictiva, comunica solo lo necesario, sin comentarios sobre la persona, y asegúrate de que alguien responda desde el primer día.
-
-Las cuentas de correo de quien sale deben redirigirse de forma acorde con la ley y con lo informado a esa persona. No las leas por curiosidad.
-
-### Proveedores alternativos
-
-Para cada servicio crítico identifica al menos una alternativa posible, aunque no la uses. Pregúntate cuánto tardaría cambiar de imprenta, de distribuidora o de plataforma de tienda, y qué necesitarías tener listo. Archivos en formatos abiertos, especificaciones escritas de formato y papel, datos exportables y contratos que se puedan terminar son lo que hace posible el cambio.
-
-No hace falta contratar en doble. A veces basta con una cotización anual de otro proveedor y la especificación al día. Cuando un proveedor es único por su especialidad, dilo y acepta el riesgo de manera consciente, con un plan de qué se haría si no estuviera.
-
-### Recursos para aguantar
-
-La continuidad también es dinero. Una ausencia larga o la salida de una persona clave puede exigir contratación externa, formación y ritmo reducido. Conoce cuántos meses de gastos fijos cubre la caja y qué decisiones se activan si baja. Revisa si existen coberturas pertinentes y sus condiciones con quien sepa; no asumas que un seguro cubre una situación sin leerlo.
-
-Planifica qué gasto extraordinario puede autorizar la gerencia o el directorio para sostener el periodo y con qué límite. Decidirlo en frío evita discutir de urgencia si se puede pagar un apoyo por dos meses.
-
-### El primer mes de quien sustituye
-
-El relevo no termina con la entrega de documentos. Acompaña a la persona en su primer mes: reunión breve semanal, lista de dudas, autoridad visible y respaldo cuando tome una decisión dentro de sus límites. Explica al equipo su nuevo rol. Si todos siguen preguntando a quien se fue o a la gerencia, la transferencia no ocurrió.
-
-Define un criterio para saber que está lista: hizo las tareas críticas sin ayuda, detectó al menos una excepción y sabe qué escalar. Revisa con ella qué faltó en la documentación; sus preguntas son la mejor fuente para mejorarla.
-
-### Un plan que no se vuelve carga
-
-El riesgo opuesto es burocratizar. Si mantener el plan exige horas cada semana, se abandonará. Ata las actualizaciones a momentos que ya existen: al incorporar a alguien, al firmar un contrato, al cambiar un sistema, en la reunión trimestral. Unos minutos en el momento correcto sostienen más que una gran revisión anual que nadie quiere hacer.
-
-Di también qué no cubrirás. Una casa pequeña no puede tener suplente para todo. Escribir «sin cobertura, riesgo aceptado» con su motivo es más honesto que dejar una casilla vacía y que nadie note que falta.
-
-### Fichas de relación que sirven
-
-Una ficha útil cabe en una pantalla. Encabezado: nombre, rol de la persona en relación con la casa, contacto preferido. Cuerpo: acuerdo vigente con enlace, compromisos abiertos con fecha, preferencias de trabajo que la persona ha expresado, historia que ayuda a entender decisiones y próximo paso. Al pie: quién la mantiene y cuándo se revisó.
-
-Escribe con la regla de que la persona descrita podría leerla. «Prefiere avisos con anticipación» es útil y respetuoso. «Es difícil» no informa y puede causar daño si se filtra. Guarda las fichas con acceso limitado a quienes trabajan con esa relación y respeta las reglas de protección de datos.
-
-Revisa las fichas tras hitos: una firma, una publicación, una queja resuelta. Una ficha que no se actualiza acumula información falsa y la persona suplente confiará en ella.
-
-### El entorno como recordatorio
-
-La continuidad se sostiene también con pequeños dispositivos visibles: un calendario compartido con las obligaciones, una carpeta por título con la misma estructura, un panel con quién suple a quién, una nota en la ficha de cada tarea crítica. Cuanto menos dependa de recordar, menos se perderá.
-
-Si el equipo debe buscar en la memoria dónde están las cosas, el sistema falló. Pregunta periódicamente a alguien nuevo que encuentre un documento sin ayuda. Su recorrido señala la siguiente mejora.
-
-### Presentar la continuidad al directorio
-
-El directorio responde por la casa y debe conocer los huecos que no puede cerrar la gerencia sola. Llévale una página con los puestos críticos, lo que está cubierto, lo que no, el costo de cubrirlo y la decisión que pides. Evita tecnicismos y nombres innecesarios cuando se trate de salud o situaciones personales.
-
-Ramiro quizá pregunte por qué gastar en algo que «nunca ha pasado». Responde con ejemplos de la propia casa, como un incidente con un dominio o una semana sin liquidaciones, y propone un primer paso pequeño. Celeste quizá quiera hacerlo todo a la vez; muestra la capacidad real y el orden. El directorio decide qué riesgos acepta, y esa aceptación se escribe.
-
-Vuelve a presentarlo cada seis meses, con los avances y lo que sigue pendiente. La continuidad se gana por acumulación de tareas cerradas.
-
-Celebra además cada tarea que deja de depender de una sola persona; es un avance concreto que el equipo puede ver y que anima a seguir con la siguiente.
-
-Anota también quién agradece ese esfuerzo, porque documentar rara vez se reconoce y sostiene a toda la casa.
-
-### Mantener vivo el plan
-
-Un plan desactualizado es peligroso porque da confianza falsa. Revisa dos veces al año y cuando cambie alguien, un proveedor o un sistema. Asigna un responsable y una fecha. Incluye la continuidad en el tablero cuando haya huecos abiertos.
+Un modelo no es fijo. Una casa puede empezar con encargos para financiar el catálogo, pasar a tener público fiel y reducirlos, o perder las ayudas y sumar talleres. Al estudiar un caso, anota en qué etapa lo ves. Lo que hoy lo sostiene quizá no lo sostuvo al principio y puede no hacerlo mañana.
 
 ## Ejemplo guiado
 
-### Caso 1: la hoja de regalías de Rosa
+Caso ficticio; cifras hipotéticas.
 
-Ficticio. Rosa calcula las regalías con una hoja compleja y notas mentales. Inés la ubica en daño alto y reconstrucción difícil. Paso uno: Rosa explica un periodo real a una colega mientras esta escribe la guía. Paso dos: la colega calcula el siguiente periodo sola; encuentran una excepción en un contrato que no estaba en la hoja. Paso tres: se pasa la excepción a la ficha del contrato y se añade una comprobación. Paso cuatro: se guarda la hoja en la carpeta compartida con historial y acceso de emergencia. Paso cinco: Rosa toma una semana libre y la colega cierra un envío parcial.
+### Paso 1: la pregunta de Inés
 
-El resultado no es que la colega sepa todo. Es que la editorial sabe qué puede hacerse sin Rosa y qué aún no.
+«¿Deberíamos volvernos una editorial de traducción como Faro Menor?». Antes de responder, convierte el deseo en preguntas: ¿qué sostiene a Faro Menor?, ¿qué de eso tiene Arrayán?
 
-### Caso 2: antes y después de una guía
+### Paso 2: comparación
 
-Antes: «Subir el libro a la distribuidora».
+Arrayán: ingresos de 78.000 um, con 40.000 de librerías y venta directa, 30.000 de encargos y 8.000 de fondos y licencias. Faro Menor obtiene el 40 % de sus ingresos de ayudas a traducción. Arrayán no tiene traductores en su red ni convocatorias identificadas para su país; debe verificarlo.
 
-Después: «Cuándo: tres semanas antes de la fecha. Requiere: ficha maestra cerrada, portada aprobada y archivo final. Pasos: entrar con la cuenta de la casa, cargar los datos desde la ficha, adjuntar portada, verificar precio y fecha, guardar confirmación en la carpeta del título. Si falla la carga, anotar el mensaje y escribir al contacto registrado. No inventar datos faltantes. Responsable: coordinación; suplente: comercial».
+### Paso 3: antes y después
 
-### Caso 3: la ausencia imprevista
+**Antes** (conclusión de Inés): «La calidad atrae ayudas; publiquemos traducciones».
 
-Ficticio. Un lunes, la responsable de producción queda de baja sin aviso. El plan existe desde hace dos meses. La suplente abre la guía de producción y el calendario de obligaciones. Encuentra que la imprenta esperaba la aprobación de una prueba ese día, con un correo que solo estaba en la bandeja de la titular. La guía indica que las aprobaciones se guardan en la carpeta del título; la prueba no estaba allí.
+**Después**: «Faro Menor depende de un apoyo que no sabemos si existe para nosotras. Probar primero una traducción con coedición, buscar convocatorias vigentes con fecha de consulta y fijar un tope de 6.000 um. Criterio para continuar: apoyo concedido o socio que pague la mitad y preventa de 150».
 
-Se pide la prueba a la imprenta, se revisa con la lista de calidad y se aprueba dentro del límite que la suplente tiene delegado. Luego se anota el hueco: las comunicaciones de aprobación no se estaban archivando en la carpeta. El cambio es una regla de archivo y una casilla en la puerta de envío a imprenta. El plan no evitó el problema, pero limitó el daño y mostró dónde estaba la falla.
+### Paso 4: qué tomar de cada una
 
-El caso enseña que la primera ausencia real es también la primera prueba del plan. Aprovéchala para corregir, sin culpar a la persona que faltó.
+De Los Alisos, la idea de talleres como ingreso complementario y como relación con autores, a probar en pequeño. De Taller Cuarto, la suscripción para una colección de poesía, con la advertencia de que requiere compromiso de tiempo que Arrayán no tiene libre. De Faro Menor, la disciplina de expediente de traducción y la planificación de convocatorias.
 
-### Caso 4: el relevo que se hizo con prisa
+### Paso 5: la prueba del sesgo
 
-Ficticio. Un editor avisa con dos semanas que acepta otro puesto. Lo habitual habría sido pedirle un documento al final. Inés arma un calendario de traspaso: tres sesiones sobre autores en curso, una sobre contratos con fechas cercanas y una lista de promesas verbales. La nueva interlocutora participa en dos llamadas con autores antes de la salida. Se descubre una promesa de revisar un prólogo que no constaba; se anota y se cumple.
+Tomás pide: «Busquemos una editorial de traducción que haya cerrado». Encuentran, en el relato ficticio del ejercicio, una casa que imprimió grandes tiradas confiando en ayudas que se retrasaron un año. El mismo modelo que sostuvo a Faro Menor la cerró por caja. La lección no es evitar la traducción, sino no comprometer tirada antes del apoyo confirmado.
 
-Con dos semanas no se traspasa todo. Quedan vacíos en la relación con una imprenta que solo él conocía. Se registra como riesgo abierto y se asigna visita. La lección es que un plazo corto se aprovecha con prioridades: compromisos y fechas primero, rarezas después.
+### Paso 6: la línea de tiempo de Los Alisos
+
+Para comprobar si el modelo de Los Alisos se parece a algo que Arrayán puede sostener, Tomás dibuja sus doce meses ficticios. Los talleres cobran por adelantado en marzo y agosto; los libros se venden sobre todo en octubre y diciembre; las imprentas se pagan en septiembre. El calendario muestra que los talleres cubren justamente el mes de mayor pago. No es casualidad de la casa sino diseño: los ingresos de actividad sostienen la producción de libros.
+
+Arrayán paga imprenta en los mismos meses que Los Alisos, pero no tiene talleres y sus encargos se cobran al entregar. La conclusión no es copiar los talleres, sino identificar el problema compartido, el hueco de caja previo a la temporada, y buscar la solución que Arrayán puede ejecutar: preventa, anticipo de un cliente institucional o cuotas con la imprenta.
+
+### Paso 7: lo que no se descarta todavía
+
+Inés deja en una lista las ideas que requieren más información: si existen apoyos a la traducción en su país, cuánto tiempo exige atender suscriptores y si la biblioteca regional compraría por adelantado. Cada una tiene responsable, plazo de consulta y lo que haría si la respuesta fuera afirmativa o negativa. Comparar casos no le dio un plan; le dio preguntas mejores.
+
+### Paso 8: una respuesta para Inés
+
+Con todo lo anterior, Inés no decide «ser» ninguna de las tres. Escribe: «Conservamos nuestro modelo mixto. Probamos dos talleres en el primer semestre, con un tope de 800 um y sesenta horas. Si reúnen al menos veinte inscritos y aumentan la venta de nuestros libros, se repiten. Descartamos por ahora la suscripción porque exige envíos constantes que nadie puede sostener. Revisamos el primero de julio». Es una respuesta menos inspiradora que la historia de la feria y mucho más útil para quien tiene que pagar facturas.
+
+### Paso 9: la pregunta que queda abierta
+
+Queda una duda que ninguna tabla resuelve: cuánto quiere Inés que la casa crezca. Faro Menor puede contratar gente, lo que exige más ingreso cada mes; Taller Cuarto conserva su libertad a cambio de no poder delegar. Ambas son respuestas legítimas a preguntas distintas sobre la vida que sus dueñas quieren llevar. Inés anota que quiere una casa que pueda funcionar un mes sin ella. Ese deseo, convertido en criterio, cambia cuáles modelos le sirven: necesita relevo documentado y una persona que sepa hacer lo crítico, antes que una colección nueva. Estudiar casos ajenos acaba siendo, también, una forma de saber qué se quiere construir.
 
 ## Práctica
 
-### Taller: tu plan de continuidad
+### Taller: comparar tres casas reales
 
-**Materiales:** organigrama, calendario maestro, contratos y lista de accesos.
+**Materiales.** Tres editoriales independientes que puedas investigar con fuentes públicas, una hoja de cálculo y tus seis preguntas.
 
-**Paso 1 (30 minutos).** Lista de puestos y efecto de ausencia. Entregable: `puestos-criticos.md`.
+**Tiempo.** Unos 150 minutos.
 
-**Paso 2 (30 minutos).** Matriz de conocimiento y prioridades.
+1. **Elige (10 min).** Tres casas con diferencias claras de modelo.
+2. **Reúne fuentes (50 min).** Al menos dos por casa, de tipos distintos; anota fecha de consulta.
+3. **Ficha (30 min).** Respuesta a las seis preguntas, con «no hay información pública» donde toque.
+4. **Tabla comparativa (20 min).** Modelo, ingresos, sostén y riesgo.
+5. **Sesgo (20 min).** Busca un cierre o una dificultad documentada de un modelo parecido.
+6. **Transferencia (20 min).** Para tu casa, dos ideas a probar con criterio y una que descartas con razón.
 
-**Paso 3 (45 minutos).** Guías de una página para dos tareas críticas. Entregable: `guias/`.
+**Entregables.** `analisis-comparativo.md` y `fuentes.csv` con las columnas afirmación, fuente, tipo, fecha y confianza.
 
-**Paso 4 (20 minutos).** Suplencias y autoridad por tarea.
-
-**Paso 5 (30 minutos).** Inventario de contratos, archivos y accesos sin escribir claves. Entregable: `accesos-criticos.md`.
-
-**Paso 6 (45 minutos).** Ensayo de ausencia con otra persona y lista de huecos. Compila `plan-continuidad.md`.
-
-Antes de dar por cerrado el plan, hazle una pregunta incómoda: ¿qué pasaría si mañana faltaran a la vez la gerente y la persona que sabe de regalías? Si la respuesta es que todo se detiene, elige una sola tarea y prepárala esta semana. Los planes perfectos tardan demasiado; una tarea cubierta ya reduce el riesgo.
+Respeta los datos personales y no afirmes cifras de una casa real que no hayas visto publicadas. Si presentas una inferencia, márcala como tal.
 
 ## Ejercicios
 
-### 1. Qué se detiene
+### 1. Independiente de qué
 
-Elige un puesto e indica tres tareas que se detendrían en una semana.
+Describe tres casas que sean independientes en la propiedad y dependientes en otra cosa.
 
-**Criterio de aceptación:** cada una con consecuencia y fecha.
+*Criterio:* propiedad, decisión y dinero por separado. *Pista:* un único distribuidor, un fondo, una institución.
 
-### 2. Tácito
+### 2. Valora las horas
 
-Convierte «sé cómo tratar a esta imprenta» en tres datos transmisibles.
+Una microeditorial declara 3.000 um de ganancia; la fundadora dedica 900 horas. A 12 um la hora, recalcula.
 
-**Criterio de aceptación:** hechos, sin juicios personales.
+*Solución comentada:* 900 por 12 son 10.800 um; el resultado real es menos 7.800 um. Discute qué decidirías.
 
-**Solución comentada:** plazos habituales observados, contacto, requisitos de archivo.
+### 3. Hecho, testimonio o relato
 
-### 3. Suplencia
+Clasifica cuatro frases sobre una casa ficticia: «fundada en 2015», «siempre quisimos publicar voces nuevas», «salvó la poesía local», «publicó 30 títulos».
 
-Diseña la de quien paga proveedores.
+*Criterio:* clasificación y cómo verificar las comprobables. *Solución orientativa:* hecho, testimonio, relato, hecho.
 
-**Criterio de aceptación:** límites, segunda aprobación y escalamiento.
+**Ampliación: la fuente que se contradice.** Dos entrevistas de la misma casa ficticia dan fechas de fundación distintas. Explica qué harías antes de usar el dato.
 
-### 4. Guía
+*Criterio:* busca un documento externo, anota ambas versiones si no se resuelve y no elige la que mejor encaje con el relato. *Pista:* la primera publicación datada puede ayudar, aunque no equivale a la fundación.
 
-Escribe una guía para publicar la nota de un libro.
+### 4. La fuente única
 
-**Criterio de aceptación:** otra persona la sigue sin preguntar.
+Calcula qué pasa con Faro Menor si las ayudas bajan a la mitad y propón respuestas.
 
-**Pista:** dónde están los archivos.
+*Criterio:* 16.000 um menos y al menos dos medidas realistas. *Pista:* reducir títulos, más coedición, más venta directa, sin suponer que aparecen solas.
 
-### 5. Relevo
+**Ampliación: la cobertura.** Una casa ficticia ingresa 60.000 um al año, con costos fijos de 42.000 um y 7.000 um en caja. ¿Cuántos meses aguanta sin ingresos?
 
-Plan de seis meses para un relevo de coordinación.
+*Criterio:* cálculo y comentario sobre qué parte de la caja puede estar comprometida. *Solución comentada:* 42.000 entre 12 son 3.500 um al mes; 7.000 cubren dos meses, menos si parte se debe a proveedores.
 
-**Criterio de aceptación:** etapas, autoridad y criterio para avanzar.
+### 5. Transferencia
 
-### 6. Conversación
+Elige un rasgo de Los Alisos y di de qué depende.
 
-Redacta cómo explicas el plan a tu equipo.
+*Criterio:* dependencias explícitas y una prueba de bajo costo.
 
-**Criterio de aceptación:** propósito, sin promesas y con vía de dudas.
+### 6. El caso que cerró
+
+Imagina y analiza un cierre plausible de Taller Cuarto.
+
+*Criterio:* causa, señales previas y una medida preventiva. *Pista:* la persona enferma y no hay quien envíe las suscripciones.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Solo la gerencia sabe | Sin tiempo para documentar | Asignar horas |
-| Manual que nadie usa | Largo y sin probar | Una página y ensayo |
-| Suplente sin autoridad | Solo se asignaron tareas | Definir facultades |
-| Claves en correos | Comodidad | Gestor y acceso de emergencia |
-| Plan viejo | Sin revisión | Fecha y dueño |
-| Se promete el puesto | Ansiedad de retener | Criterios y sin promesas |
+| «Si ellos pudieron, nosotros también» | Sesgo de supervivencia | Buscar cierres y contexto |
+| Copiar catálogo sin modelo | Se mira el producto y no el sostén | Preguntar de dónde sale el dinero |
+| Cifras sin fuente | Se rellenan huecos | Escribir «no hay información» |
+| Cuentas sin horas | Trabajo propio no valorado | Valorar y decidir con revisión |
+| Independencia sin matices | Una palabra para cosas distintas | Propiedad, decisión y dinero |
+| Caso único como regla | Falta comparación | Mínimo tres casos y una prueba propia |
 
-El más grave es el plan no probado: parece listo hasta que se necesita.
+El más común es tomar un testimonio entusiasta por un plan. El más dañino es pedir sacrificio sin fecha porque «así trabajan las independientes».
 
 ## Autoevaluación
 
-1. ¿Qué distingue continuidad de sucesión?
+1. ¿Por qué «independiente» puede ocultar dependencias?
 
 <details><summary>Respuesta</summary>
 
-La continuidad sostiene lo esencial ante interrupciones; la sucesión prepara el traspaso de una responsabilidad.
+Porque se refiere a veces solo a la propiedad; la casa puede depender de un cliente, un fondo o un distribuidor.
 
 </details>
 
-2. ¿Cómo se identifica un puesto crítico?
+2. ¿Qué es el sesgo de supervivencia en este contexto?
 
 <details><summary>Respuesta</summary>
 
-Por el efecto de su ausencia, no por el rango.
+Aprender solo de las casas que permanecen y atribuir su éxito a sus decisiones sin ver cuántas cerraron haciendo lo mismo.
 
 </details>
 
-3. ¿Qué es conocimiento tácito?
+3. ¿Qué diferencia hay entre testimonio y hecho?
 
 <details><summary>Respuesta</summary>
 
-El que vive en la experiencia y solo en parte se puede escribir.
+El hecho se puede comprobar de forma independiente; el testimonio es el relato de un protagonista, valioso y con interés.
 
 </details>
 
-4. ¿Por qué documentar decisiones?
+4. ¿Por qué valorar las horas sin sueldo?
 
 <details><summary>Respuesta</summary>
 
-Para que no se deshaga una protección por desconocer su razón.
+Porque muestra el costo real y permite decidir conscientemente, además de ver si la casa sobreviviría pagando ese trabajo.
 
 </details>
 
-5. ¿Qué necesita una suplencia?
+5. ¿Qué es transferible de un modelo?
 
 <details><summary>Respuesta</summary>
 
-Autoridad definida, información y apoyo.
+Las prácticas que no dependen de condiciones locales, como documentar permisos o probar preventas; las condiciones de mercado y apoyos deben verificarse.
 
 </details>
 
-6. ¿Qué prueba el ensayo?
+6. ¿Cuál es la combinación más frágil?
 
 <details><summary>Respuesta</summary>
 
-El sistema, no solo a la persona suplente.
+Ingreso concentrado en pocas fuentes con costos fijos altos.
 
 </details>
 
-7. ¿Cómo se hablan las sucesiones?
+7. ¿Qué escribes cuando no hay cifras de una casa real?
 
 <details><summary>Respuesta</summary>
 
-Con propósito claro, para todos los puestos y sin promesas no decididas.
+Que no hay información pública; no estimas cifras como si fueran suyas.
 
 </details>
 
-8. ¿Cuándo se revisa el plan?
+8. ¿Para qué sirve una prueba barata?
 
 <details><summary>Respuesta</summary>
 
-Periódicamente y ante cambios de personas, proveedores o sistemas.
+Para comprobar en tu contexto si una idea funciona antes de comprometer dinero y tiempo.
 
 </details>
 
@@ -458,71 +409,71 @@ Periódicamente y ante cambios de personas, proveedores o sistemas.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Continuidad | business continuity | Capacidad de seguir lo esencial ante interrupciones |
-| Sucesión | succession | Preparación y traspaso de una responsabilidad |
-| Puesto crítico | critical role | Puesto cuya ausencia detiene algo importante |
-| Conocimiento tácito | tacit knowledge | Saber por experiencia difícil de escribir |
-| Suplencia | backup cover | Cobertura temporal de tareas |
-| Traspaso | handover | Entrega de tareas e información |
-| Acceso de emergencia | emergency access | Vía controlada para entrar si falta la titular |
-| Separación de funciones | segregation of duties | Repartir preparación y aprobación |
+| Editorial independiente | Independent publisher | Casa con autonomía de propiedad o decisión, según el uso |
+| Nicho | Niche | Comunidad de lectores delimitada |
+| Cooperativa | Cooperative | Organización propiedad de sus miembros con reglas propias |
+| Ayuda a la traducción | Translation grant | Apoyo económico a traducir una obra |
+| Suscripción | Subscription | Pago anticipado por entregas periódicas |
+| Sesgo de supervivencia | Survivorship bias | Juzgar solo a partir de los que permanecen |
+| Testimonio | Testimony | Relato de un protagonista |
+| Costo de oportunidad | Opportunity cost | Lo que se deja de ganar al elegir otra cosa |
+| Mecenazgo | Patronage | Apoyo de una persona o entidad sin venta directa |
+| Transferibilidad | Transferability | Posibilidad de aplicar algo en otro contexto |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `plan-continuidad.md` con puestos críticos, relevos, documentación esencial y respaldo de accesos.
+**Artefacto:** análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas.
 
 Lista de verificación:
 
-- Puestos ordenados por efecto.
-- Guías probadas por otra persona.
-- Suplencias con autoridad.
-- Accesos con respaldo sin claves escritas.
-- Contratos y archivos localizables.
-- Ensayo realizado y huecos asignados.
-- Fecha de revisión.
+- Tres casas con diferencias de modelo.
+- Seis preguntas respondidas o marcadas como sin información.
+- Al menos dos fuentes por casa con fecha de consulta.
+- Distinción entre hechos, testimonios e inferencias.
+- Búsqueda de al menos un caso de dificultad o cierre.
+- Dos ideas a probar y una descartada, con razones.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Priorización | Por cargo | Por efecto | Con urgencia y dificultad |
-| Documentación | Vaga | Usable | Probada y mantenida |
-| Relevo | Nombre | Plan gradual | Con autoridad y ensayo |
-| Accesos | Personales | Compartidos seguros | Recuperación probada |
+| Evidencia | Opiniones | Fuentes citadas | Calificadas por tipo y fecha |
+| Análisis | Descripción | Ingresos y riesgos | Sostenes y dependencias comparados |
+| Transferencia | Copia | Ideas justificadas | Pruebas con criterio de continuidad |
 
 ## Límites
 
-No cubre la sucesión de la propiedad, la herencia ni obligaciones laborales, que requieren asesoría según la ley aplicable. Un plan no elimina la pérdida de talento ni garantiza que un relevo tenga éxito. Las editoriales diminutas tendrán suplencias parciales: di qué queda sin cubrir.
+Las casas de esta clase son inventadas: no representan a ninguna real. Las prácticas y apoyos varían según país y época; las convocatorias cambian y deben verificarse con su fecha. Las formas cooperativas y societarias dependen de la ley aplicable y no es asesoría legal. El análisis de casos no predice tu resultado.
 
-La IA puede ayudar a ordenar notas pero no conoce las relaciones ni debe recibir claves, contratos ni datos personales. Ética: documentar no es vigilar y el conocimiento de una persona no se extrae sin respeto. Accesibilidad: guías en texto legible. Derechos: los materiales de la casa y los de cada persona se distinguen según contratos.
+En lo ético, no publiques sobre una casa real información que no sea pública ni atribuyas intenciones. Si usas IA para buscar o resumir, comprueba cada dato en la fuente: puede inventar editoriales, fechas y entrevistas; declara su uso. En accesibilidad, presenta las tablas con encabezados y en texto.
 
-### Preguntas frecuentes
+### ¿Puedo estudiar una editorial grande?
 
-**¿Cuánto tiempo exige?** Empieza con dos tareas críticas y unas horas al mes.
+Sí, para aprender procesos, pero su escala y sus recursos hacen que casi nada se transfiera sin ajustes.
 
-**¿Y si la persona se resiste a documentar?** Explica el propósito, reconoce su saber y comparte el beneficio, como poder descansar.
+### ¿Qué hago si todas mis fuentes son de la propia editorial?
 
-**¿Quién custodia el acceso de emergencia?** Alguien con confianza y límites definidos, con registro de uso.
+Dilo, trata sus cifras como declaraciones y busca documentos externos para lo que sea decisivo.
 
 ## Fuentes
 
-- Organización Internacional de Normalización, *ISO 22301, Sistemas de gestión de continuidad del negocio*. Respalda el marco de continuidad. (sugerida, no consultada en esta versión)
-- William J. Rothwell, *Effective Succession Planning*, AMACOM. Respalda la planificación de sucesión. (sugerida, no consultada en esta versión)
-- Ikujiro Nonaka y Hirotaka Takeuchi, *The Knowledge-Creating Company*, Oxford University Press. Respalda la distinción entre conocimiento tácito y explícito. (sugerida, no consultada en esta versión)
-- Etienne Wenger, *Communities of Practice*, Cambridge University Press. Respalda que parte del saber se transmite en la práctica compartida. (sugerida, no consultada en esta versión)
-- Peter F. Drucker, *La gerencia: tareas, responsabilidades y prácticas*. Respalda el desarrollo de quien sucede. (sugerida, no consultada en esta versión)
+- Jorge Herralde, *Opiniones mohicanas*, Acantilado. Qué respalda: el testimonio de un editor sobre una casa independiente (sugerida, no consultada en esta versión).
+- André Schiffrin, *La edición sin editores*, Destino. Qué respalda: el debate sobre concentración editorial e independencia (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la estructura del mercado editorial y sus actores (sugerida, no consultada en esta versión).
+- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios sobre editoriales independientes. Qué respalda: contexto regional del sector (sugerida, no consultada en esta versión).
+- Alianza Internacional de Editores Independientes, publicaciones sobre bibliodiversidad. Qué respalda: el concepto de bibliodiversidad y el papel de la edición independiente (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Política de calidad editorial y procesos, en Gobernanza de datos y metadatos en la organización, en El rol del gerente editorial: mandato y alcance y en Contratación, onboarding y desarrollo de talento.
+Esta clase se apoya en Modelo de negocio editorial, Riesgo editorial y reputación y Financiamiento y fondos concursables. Se relaciona con Editorial tradicional y cargos y con los mercados y territorios editoriales.
 
-Proteger la casa también exige reglas sobre cómo se usa el poder. En Ética directiva y cumplimiento trabajarás conflictos de interés, trato justo y canales para denunciar.
+El siguiente paso es Emprender una microeditorial. Lo aprendido de los modelos se convierte en una propuesta propia: qué publicar, con cuánto dinero, en cuánto tiempo y cuándo detenerse. Lleva tus dos ideas a probar.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.19](../../38/19/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.21 →](../../38/21/README.md)**
+**[← Clase 38.19](../../38/19/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.21 →](../../38/21/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,338 +1,352 @@
 {
  "parte": 49,
- "resumen": "Aprendes a evaluar competencias con evidencia, armar portafolios profesionales, mejorar de forma continua y practicar con simuladores y auditorías del oficio editorial.",
+ "resumen": "Aprendes a decidir y actuar con criterios éticos en edición: autoría, representación, transparencia, IA, sostenibilidad, trabajo justo y corrección de errores.",
  "trata": [
-  "Este bloque reúne la forma de comprobar que has aprendido y de demostrarlo a otros. Evaluar no es poner una nota: es contrastar lo que dices que sabes hacer con evidencia concreta. Por eso el bloque trabaja con competencias, rúbricas y portafolios, es decir, con artefactos que alguien más puede revisar.",
-  "La primera mitad se ocupa del sistema de evaluación. Verás cómo se describe una competencia por niveles de L0 a L10, cómo se escribe una rúbrica de evidencia que reduzca la arbitrariedad, cómo se construyen un portafolio de editor y otro de escritor, y cómo funcionan la autoevaluación, la coevaluación y el registro de errores que alimenta la mejora continua.",
-  "La segunda mitad pasa a la práctica situada. Cuatro simuladores te ponen en el papel de quien dirige una editorial por un año, enfrenta una crisis, decide ante un manuscrito problemático y lanza un libro. Después aprendes a auditar un proyecto editorial y a preparar una certificación interna de competencias.",
-  "Es un bloque de cierre y de integración: usa lo aprendido en las otras partes, no enseña contenidos nuevos de oficio. Su valor está en que te devuelve una imagen verificable de dónde estás y qué te falta.",
-  "Esta guía explica cada clase y cómo se encadenan. La certificación interna descrita es del programa y no equivale a un título oficial ni a una acreditación externa."
+  "Esta parte trata de cómo publicar bien. No es un código de reglas para memorizar, sino un conjunto de preguntas y procedimientos para decidir cuando hay intereses, riesgos y personas afectadas. Publicar tiene consecuencias: sobre autores, lectores, comunidades, trabajadores y el ambiente.",
+  "La primera mitad trabaja el núcleo de la ética editorial. Parte de principios generales, pasa por la integridad académica y la autoría, la representación y la diversidad, la sensibilidad cultural, la censura y la libertad de expresión, y los conflictos de interés. Cada clase pide analizar casos, no repetir consignas.",
+  "La segunda mitad aborda prácticas concretas: transparencia con autores, declaración del uso de inteligencia artificial, sostenibilidad ambiental, condiciones laborales, bibliodiversidad, lenguas minoritarias y pueblos originarios, y corrección pública de errores. Termina con la redacción de una política institucional que lleva todo al trabajo cotidiano de un equipo.",
+  "El enfoque es práctico: casos, matrices de decisión, protocolos y documentos que un equipo puede usar. Se espera que aprendas a argumentar una decisión, a dejarla por escrito y a revisarla si surgen datos nuevos.",
+  "Es una guía de estudio. Muchos asuntos son debatidos y varían por país, cultura y época. Las menciones legales son generales: dependen de la ley aplicable y no son asesoría legal."
  ],
  "lugar": [
-  "Este bloque está cerca del final del programa y se apoya en las partes de oficio y en las de empresa. Necesita que ya tengas evidencias de otras partes, como el Portafolio inicial de escritura de Fundamentos de escritura (parte 2), el dossier de Lectura crítica y comprensión (parte 5) y los proyectos de Construcción integral de un libro (parte 20).",
-  "Da por sabido que has trabajado varias partes del programa y que tienes productos que mostrar. También presupone nociones de empresa editorial: la parte La editorial como empresa (parte 37) y Dirección y gerencia editorial (parte 38) alimentan los simuladores de dirección y de crisis.",
-  "Habilita Carrera, innovación y proyecto final (parte 50), donde reúnes todo en un proyecto propio y planificas tu trayectoria. El portafolio y la certificación interna de este bloque son el insumo directo."
+  "Esta parte está al final del programa porque exige haber conocido el oficio desde dentro. Da por sabido lo visto en Propiedad intelectual y derechos, en Publicación científica y editorial académica y en La editorial como empresa. Sin esas bases, los casos de autoría, contratos y condiciones de trabajo se discuten en abstracto.",
+  "También retoma temas de partes anteriores desde la ética: IA aplicada al ecosistema editorial, Edición educativa, técnica y especializada, donde el error crítico es un riesgo, y Escena, pantalla y producción de obras, donde se trata el trabajo seguro en el set.",
+  "Habilita Evaluación, portafolio y simuladores, que incluye auditorías éticas y de integridad, y Carrera, innovación y proyecto final, donde cualquier propuesta profesional deberá incluir criterios éticos explícitos."
  ],
  "prerrequisitos": [
-  2,
-  5,
-  20,
-  38
+  29,
+  33,
+  37,
+  48
  ],
  "antes": [
-  "Reúne tus evidencias: textos, fichas, informes, maquetas, hojas de costos, proyectos y registros de las partes que has cursado. Ordénalas por competencia y por fecha. Sin material real, los ejercicios de este bloque se vuelven teoría.",
-  "Usa las plantillas del programa de rúbrica, portafolio, autoevaluación, registro de errores y auditoría. Si empleas herramientas de inteligencia artificial para ordenar, resumir o dar retroalimentación, declara su uso en cada documento y verifica sus resultados. Los simuladores usan datos ficticios: no los presentes como casos reales."
+  "No necesitas formación en filosofía, pero sí disposición a razonar con casos y aceptar que haya más de una respuesta defendible. Ten a mano el código de ética de alguna editorial, una revista o un colegio profesional de tu país para compararlo. Prepara un cuaderno de casos donde anotes decisión, motivos y personas afectadas.",
+  "Usa las plantillas del repositorio para el registro de conflictos de interés y la declaración de uso de IA, y practica con ellas desde la primera clase. Si empleas IA para redactar o resumir, decláralo; la IA no es fuente primaria ni decide por ti. Respeta la confidencialidad de los casos reales: anonimiza nombres y datos."
  ],
  "fases": [
   {
-   "nombre": "Sistema de evaluación y portafolios",
+   "nombre": "Principios, autoría y límites",
    "desde": 1,
    "hasta": 6,
    "color": "amber"
   },
   {
-   "nombre": "Simuladores de práctica editorial",
+   "nombre": "Transparencia, IA y sostenibilidad",
    "desde": 7,
-   "hasta": 10,
+   "hasta": 9,
    "color": "blue"
   },
   {
-   "nombre": "Auditoría y certificación",
-   "desde": 11,
+   "nombre": "Trabajo justo, pluralidad y lenguas",
+   "desde": 10,
    "hasta": 12,
    "color": "green"
-  }
- ],
- "clases": [
-  {
-   "t": "Evaluación por competencias L0–L10",
-   "d": "Explica cómo el programa describe lo que sabes hacer en una escala de niveles, de L0 a L10. Un nivel no mide cuánto has estudiado sino qué puedes hacer, con qué autonomía y con qué calidad. Ejemplo: en edición, un nivel bajo corrige erratas con guía y uno alto dirige una línea editorial. Cuesta evaluarse con honestidad, sin inflar ni subestimar. Es la base de todo el bloque y se conecta con Rúbricas de evidencia y Autoevaluación y coevaluación.",
-   "e": "Tabla de tus competencias con nivel estimado y evidencia que lo respalda"
   },
   {
-   "t": "Rúbricas de evidencia",
-   "d": "Enseña a escribir y usar rúbricas: tablas con criterios y descriptores por nivel que dicen qué evidencia se espera. Una buena rúbrica es observable, no ambigua y aplicable por distintas personas con resultados parecidos. Ejemplo: criterios de un informe de lectura, como claridad del resumen, calidad del análisis y utilidad de la recomendación. Cuesta evitar términos vagos como «bueno». Se aplica al Proyecto: dossier de lectura crítica de la parte 5 y a Portafolio profesional del editor.",
-   "e": "Rúbrica propia de cinco criterios y tres niveles aplicada a un trabajo"
-  },
-  {
-   "t": "Portafolio profesional del editor",
-   "d": "Muestra cómo reunir evidencias del oficio editorial: informes de lectura, correcciones, dictámenes, planes de producción, presupuestos, metadatos y cronogramas. Se acompaña de reflexión sobre decisiones y resultados, y de una selección con criterio. Ejemplo: un caso donde se explica por qué se rechazó un manuscrito y qué se propuso al autor. Cuesta mostrar sin vulnerar la confidencialidad de autores y clientes. Se conecta con Corrección y edición profesional (parte 19) y Editorial tradicional y cargos (parte 21).",
-   "e": "Portafolio de editor con cinco evidencias, reflexión y criterio de selección"
-  },
-  {
-   "t": "Portafolio profesional del escritor",
-   "d": "Enseña a armar un portafolio de escritura: piezas seleccionadas de distintos géneros, versiones que muestran el proceso, reseñas o devoluciones recibidas y una presentación de tu voz. Ejemplo: un texto con su borrador y su versión final, y una nota sobre lo que cambió. Cuesta decidir qué mostrar y adaptarlo al lector del portafolio, sea una editorial, un concurso o un cliente. Se apoya en Portafolio inicial de escritura de la parte 2 y en Escritura avanzada y voz propia (parte 17).",
-   "e": "Portafolio de escritor con piezas, versiones y nota de presentación"
-  },
-  {
-   "t": "Autoevaluación y coevaluación",
-   "d": "Trata de evaluar el propio trabajo y el de pares con criterios compartidos. La autoevaluación compara tu trabajo con la rúbrica; la coevaluación suma una mirada ajena y exige dar y recibir comentarios con respeto. Ejemplo: intercambiar dos informes con otra persona y puntuarlos con la misma rúbrica. Cuesta separar el juicio del trabajo del juicio de la persona. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2.",
-   "e": "Autoevaluación con rúbrica y una coevaluación con sus comentarios registrados"
-  },
-  {
-   "t": "Registro de errores y mejora continua",
-   "d": "Enseña a convertir los errores en información. Se lleva un registro con qué falló, por qué, cómo se detectó y qué se cambió para que no se repita. Ejemplo: una errata en una tirada que lleva a añadir una pasada de revisión de pruebas. Un buen registro evita la culpa y busca causas del proceso. Cuesta anotar con honestidad. Se conecta con Errores frecuentes del español escrito de la parte 3 y con Auditoría de proyecto editorial.",
-   "e": "Registro de diez errores con causa, corrección y cambio de proceso"
-  },
-  {
-   "t": "Simulador: dirigir una editorial por un año",
-   "d": "Ejercicio de gestión: diriges una editorial ficticia durante doce meses con un catálogo, un presupuesto y un equipo definidos. Tomas decisiones de títulos, calendario, producción, ventas y finanzas, y justificas cada una. Criterio de aceptación: un plan anual coherente, un registro de decisiones y un cierre con lecciones. Los datos son ficticios y no sirven como proyección real. Integra La editorial como empresa (parte 37) y Dirección y gerencia editorial (parte 38).",
-   "e": "Plan anual, registro de decisiones y balance final de la editorial simulada"
-  },
-  {
-   "t": "Simulador: crisis editorial",
-   "d": "Ejercicio de respuesta ante un incidente simulado: un error grave en una tirada, una polémica pública o un retraso de imprenta. Debes evaluar el problema, decidir con información incompleta, comunicar y registrar lo aprendido. Criterio de aceptación: un plan de respuesta por fases, mensajes claros para los públicos afectados y un informe posterior. Se apoya en Ética, sostenibilidad y responsabilidad editorial (parte 48) y Cadena de suministro, distribución y ventas (parte 39).",
-   "e": "Plan de respuesta, comunicados y informe posterior de una crisis simulada"
-  },
-  {
-   "t": "Simulador: manuscrito problemático",
-   "d": "Recibes un original con problemas variados: estructura floja, voz irregular, posibles fuentes sin citar, tema delicado o autor difícil. Debes leerlo, diagnosticar, decidir y comunicar al autor. Criterio de aceptación: un informe con diagnóstico priorizado, una recomendación argumentada y una carta al autor respetuosa y clara. Retoma Lectura de manuscritos ajenos de la parte 5 y Corrección y edición profesional (parte 19).",
-   "e": "Informe de diagnóstico, recomendación y carta al autor sobre un original simulado"
-  },
-  {
-   "t": "Simulador: lanzamiento de un libro",
-   "d": "Planificas el lanzamiento de un libro ficticio: fecha, metadatos, producción, distribución, comunicación y evento. Debes coordinar plazos y responsables, y prever riesgos. Criterio de aceptación: un cronograma con hitos y dependencias, una ficha de metadatos y un plan de comunicación con mensajes por canal. Integra Metadatos, identificadores y descubribilidad (parte 27) y Marketing del libro y comunidad (parte 40). Se evalúa también que los mensajes sean veraces, que las fechas de distribución sean realistas y que exista un plan alternativo si algo se retrasa.",
-   "e": "Cronograma de lanzamiento, ficha de metadatos y plan de comunicación"
-  },
-  {
-   "t": "Auditoría de proyecto editorial",
-   "d": "Enseña a revisar un proyecto, propio o ajeno, con criterios explícitos. Se mira calidad del texto, proceso, plazos, costos, metadatos, derechos, accesibilidad y cumplimiento de acuerdos. Ejemplo: auditar un libro ya publicado y listar hallazgos, riesgos y mejoras priorizadas. Cuesta ser riguroso y constructivo. Utiliza rúbricas y el registro de errores, y alimenta Certificación interna de competencias. Cada hallazgo se redacta con evidencia, impacto y recomendación, y se separan los problemas urgentes de las mejoras deseables.",
-   "e": "Informe de auditoría con hallazgos, riesgos y acciones priorizadas"
-  },
-  {
-   "t": "Certificación interna de competencias",
-   "d": "Cierra el bloque con una revisión integral de tus evidencias frente a las competencias del programa. Reúnes portafolio, rúbricas aplicadas, simuladores y auditoría, y obtienes un informe de nivel por competencia. Criterio de aceptación: cada nivel declarado tiene evidencia revisable. Es una certificación interna del programa, sin valor de título oficial ni de acreditación externa. Prepara Carrera, innovación y proyecto final (parte 50).",
-   "e": "Informe de certificación con nivel por competencia y evidencia enlazada"
+   "nombre": "Errores y política institucional",
+   "desde": 13,
+   "hasta": 14,
+   "color": "violet"
   }
  ],
  "conceptos": [
   {
-   "t": "Competencia como capacidad demostrable",
-   "d": "Una competencia no es un tema estudiado sino algo que puedes hacer, en una situación real, con cierta calidad y autonomía. Para afirmarla necesitas una evidencia: un producto, un registro o una observación. Declarar un nivel sin evidencia es una opinión, no una evaluación."
+   "t": "Método de decisión ética",
+   "d": "Un método sencillo tiene cinco pasos: describir los hechos, identificar a las personas afectadas, nombrar los principios en juego, listar alternativas con sus consecuencias y decidir justificando por escrito. No garantiza una respuesta única, pero evita decidir por impulso o por presión. Se completa con una revisión posterior para ver si la decisión funcionó."
   },
   {
-   "t": "Niveles y descriptores",
-   "d": "Los niveles ordenan la competencia de menos a más. Cada uno debe describirse con conductas observables y no con adjetivos. Por ejemplo, en lugar de «corrige bien», se escribe «corrige un texto de diez páginas con una tasa de omisión baja y justifica los cambios». Así dos personas pueden evaluar parecido."
+   "t": "Conflicto de interés",
+   "d": "Un conflicto de interés es una situación en que un interés personal, económico o de relación puede influir en un juicio profesional. No implica mala conducta; implica riesgo. Se gestiona declarándolo por escrito, separando funciones, pidiendo revisión independiente o abstenerse. Lo grave es ocultarlo."
   },
   {
-   "t": "Evidencia",
-   "d": "Es el artefacto que respalda lo que afirmas: un informe, un cronograma, una maqueta, un registro de cambios. Una buena evidencia es reciente, verificable y pertinente al nivel declarado. Conviene fecharla y guardarla con su contexto para que otra persona la entienda."
+   "t": "Autoría y contribución",
+   "d": "Ser autor significa haber hecho una contribución sustancial y aceptar responsabilidad por el contenido. No basta con financiar, dirigir un laboratorio o corregir erratas. Hay prácticas de cortesía y de autoría fantasma que distorsionan el reconocimiento. Una tabla de contribuciones y un acuerdo previo reducen conflictos."
   },
   {
-   "t": "Rúbrica",
-   "d": "Es una tabla con criterios y niveles de calidad. Se usa para evaluar con consistencia y para que quien es evaluado sepa de antemano qué se espera. Se diseña definiendo primero los criterios clave, luego los descriptores de cada nivel, y se prueba con un trabajo real antes de usarla."
+   "t": "Transparencia útil",
+   "d": "Ser transparente no es decirlo todo, sino informar lo que otra persona necesita para decidir bien. Con autores significa claridad sobre costos, plazos y derechos; con lectores, sobre uso de IA, patrocinio o cambios; con comunidades, sobre cómo se usará su saber. La transparencia útil es específica y comprensible, no un aviso largo que nadie lee."
   },
   {
-   "t": "Mejora continua",
-   "d": "Es el hábito de aprender de cada ciclo. Se registra qué falló y qué funcionó, se cambia el proceso y se comprueba si el cambio ayudó. No busca culpables sino causas. En un entorno editorial, con plazos y varias personas, es lo que reduce errores repetidos."
+   "t": "Daño y libertad",
+   "d": "Publicar puede informar, emocionar y también dañar. La libertad de expresión protege la circulación de ideas, pero hay límites como la difamación o la incitación a la violencia, que dependen de cada ley. La ética editorial no resuelve el conflicto con una regla, sino ponderando daño probable, interés público y alternativas, como contextualizar o anonimizar."
   },
   {
-   "t": "Simulación como entrenamiento",
-   "d": "Un simulador reproduce una situación con datos ficticios para practicar decisiones sin riesgo real. Sus resultados no predicen el mundo real, pero entrenan el razonamiento, la priorización y la comunicación. Lo valioso es el registro de decisiones y la reflexión posterior."
+   "t": "Corregir a tiempo",
+   "d": "Un error publicado no desaparece; se gestiona. Un protocolo define cómo se detecta, quién decide su gravedad, cómo se corrige y cómo se avisa. Corregir pronto y con claridad suele proteger más la confianza que defender el error. En digital se anota la versión, en papel se emite una fe de erratas o una corrección en la siguiente edición."
   }
  ],
  "ejemplos": [
   {
-   "t": "Ejemplo: escribir una rúbrica y aplicarla",
-   "d": "Caso: evaluar un informe de lectura de un manuscrito. 1) Elige cuatro criterios: claridad del resumen, calidad del análisis, utilidad de la recomendación y respeto del tono. 2) Describe tres niveles por criterio con conductas observables. 3) Aplica la rúbrica a un informe real tuyo. 4) Anota para cada criterio qué evidencia justifica el nivel. 5) Pide a otra persona que aplique la misma rúbrica al mismo informe. 6) Compara resultados y ajusta descriptores donde difieran mucho. Conclusión: una rúbrica es buena si dos evaluadores coinciden en lo esencial."
+   "t": "Ejemplo: decidir sobre un testimonio con riesgo para terceros",
+   "d": "Una editorial recibe un testimonio que nombra a personas vivas. 1) Describe los hechos y la verificabilidad del relato. 2) Identifica afectados: autor, personas nombradas, lectores. 3) Nombra principios: veracidad, interés público, protección de la intimidad. 4) Lista alternativas: publicar íntegro, anonimizar, pedir verificación adicional, no publicar. 5) Consulta con una persona asesora legal sobre riesgos de difamación, que depende de la ley aplicable. 6) Decide, anota motivos y registra el procedimiento. Conclusión: la decisión puede variar, pero queda razonada y puede revisarse."
   },
   {
-   "t": "Ejemplo: armar un portafolio con criterio",
-   "d": "Caso: preparas un portafolio de editor. 1) Lista todo lo producido en el programa. 2) Selecciona cinco piezas que cubran competencias distintas: lectura, corrección, producción, metadatos y comunicación. 3) Para cada una, escribe media página: contexto, decisión tomada, resultado y qué cambiarías. 4) Quita datos confidenciales o usa material ficticio. 5) Ordena las piezas de lo más sólido a lo más reciente. 6) Añade una presentación breve para el lector del portafolio. Conclusión: el criterio de selección y la reflexión valen tanto como las piezas."
+   "t": "Ejemplo: declarar un conflicto de interés",
+   "d": "Una persona coordina una colección y quiere incluir un libro de una amiga cercana. 1) Reconoce el interés: relación personal que puede sesgar. 2) Declárala por escrito al comité. 3) Se abstiene de la evaluación; otras dos personas leen y puntúan con la rúbrica. 4) El comité registra la decisión y las razones. 5) Si el libro entra, se documenta que el proceso fue independiente. Conclusión: el conflicto no se oculta ni se prohíbe automáticamente; se gestiona de modo que el criterio sea verificable por terceros."
   },
   {
-   "t": "Ejemplo: registrar un error y mejorar el proceso",
-   "d": "Caso: en un simulador se publicó una fecha equivocada en los metadatos. 1) Anota el error con precisión. 2) Averigua cómo se detectó. 3) Busca la causa: la fecha se copió de un documento sin revisar. 4) Decide un cambio de proceso: una lista de verificación de metadatos y una segunda revisión. 5) Aplícala en el siguiente ejercicio. 6) Comprueba si el error se repitió. Conclusión: el registro convierte un fallo aislado en una mejora del sistema, sin buscar culpables."
+   "t": "Ejemplo: rectificar un error en una edición publicada",
+   "d": "Se detecta que un libro atribuye una cita a la persona equivocada. 1) Verifica con la fuente primaria y registra fecha. 2) Clasifica la gravedad: error de hecho con posible afectación a una persona. 3) Corrige el archivo digital y anota la versión. 4) Publica una nota de corrección visible en la ficha y en el sitio. 5) Informa a la persona afectada y a quien distribuyó la edición. 6) Prepara la corrección para la siguiente impresión y revisa cómo se coló el error. Conclusión: la rectificación es rápida, clara y deja trazabilidad."
   }
  ],
  "errores": [
   {
-   "error": "Declarar un nivel alto sin evidencia",
-   "causa": "Se confunde haber estudiado un tema con poder demostrarlo",
-   "correccion": "Enlaza cada nivel declarado a un artefacto revisable y fechado"
+   "error": "Confundir ética con cumplimiento legal",
+   "causa": "Se asume que lo permitido es lo adecuado.",
+   "correccion": "Pregunta además qué daño causa y a quién afecta, aunque la ley lo permita."
   },
   {
-   "error": "Escribir rúbricas con descriptores vagos",
-   "causa": "Se usan adjetivos como bueno o adecuado",
-   "correccion": "Redacta conductas observables y pruébalas con dos evaluadores"
+   "error": "Declarar un conflicto de interés y considerarlo resuelto",
+   "causa": "Se piensa que la declaración basta.",
+   "correccion": "Añade una medida: abstención, revisión independiente o cambio de rol."
   },
   {
-   "error": "Llenar el portafolio con todo lo hecho",
-   "causa": "Falta de criterio de selección",
-   "correccion": "Elige pocas piezas representativas y justifica su elección"
+   "error": "Usar a un lector sensible como aprobador o como excusa",
+   "causa": "Se delega la responsabilidad editorial.",
+   "correccion": "Úsalo como una lectura informada más; la decisión sigue siendo de la editorial, con motivos escritos."
   },
   {
-   "error": "Mostrar datos confidenciales en un portafolio",
-   "causa": "Se olvida la privacidad de autores y clientes",
-   "correccion": "Anonimiza, pide permiso o utiliza material ficticio o propio"
+   "error": "Declaraciones vagas de sostenibilidad",
+   "causa": "Se busca imagen sin datos.",
+   "correccion": "Indica qué se hizo, con qué medida y qué se verificó, y evita afirmaciones absolutas."
   },
   {
-   "error": "Tomar el simulador como predicción real",
-   "causa": "Se olvida que los datos son ficticios",
-   "correccion": "Usa los resultados para entrenar decisiones, no para proyectar negocios reales"
+   "error": "Ocultar el uso de IA o declararlo sin detalle",
+   "causa": "Miedo a perder crédito o falta de criterio.",
+   "correccion": "Declara herramienta, tarea, supervisión y datos compartidos con la plantilla."
   },
   {
-   "error": "Registrar errores para señalar culpables",
-   "causa": "Se asocia error con falta personal",
-   "correccion": "Busca causas del proceso y registra el cambio aplicado"
+   "error": "Hacer pasar la autocensura por prudencia",
+   "causa": "Miedo a críticas o demandas.",
+   "correccion": "Evalúa el riesgo real, consulta, y registra alternativas como contextualizar antes de retirar."
   },
   {
-   "error": "Presentar la certificación interna como título oficial",
-   "causa": "Se exagera el alcance del reconocimiento",
-   "correccion": "Aclara que es interna del programa y sin validez de acreditación externa"
+   "error": "Extraer saberes de una comunidad sin acuerdo",
+   "causa": "Se trata el conocimiento como material libre.",
+   "correccion": "Pacta consentimiento, autoría, beneficios y aprobación final con la comunidad."
+  },
+  {
+   "error": "Esconder o minimizar una errata grave",
+   "causa": "Se teme por la reputación.",
+   "correccion": "Clasifica la gravedad, corrige y avisa de forma proporcional y visible."
   }
  ],
  "glosario": [
   {
-   "es": "competencia",
-   "en": "competency",
-   "def": "Capacidad demostrable de hacer algo con cierta calidad y autonomía."
+   "es": "Ética editorial",
+   "en": "Publishing ethics",
+   "def": "Conjunto de principios y prácticas para decidir qué y cómo se publica, con responsabilidad hacia personas afectadas."
   },
   {
-   "es": "rúbrica",
-   "en": "rubric",
-   "def": "Tabla de criterios y niveles que describe qué se espera de un trabajo."
+   "es": "Conflicto de interés",
+   "en": "Conflict of interest",
+   "def": "Situación en la que un interés propio puede influir en un juicio profesional."
   },
   {
-   "es": "evidencia",
-   "en": "evidence",
-   "def": "Producto o registro que respalda lo que afirmas saber hacer."
+   "es": "Plagio",
+   "en": "Plagiarism",
+   "def": "Presentar como propias las palabras o ideas de otra persona sin reconocerla."
   },
   {
-   "es": "portafolio",
-   "en": "portfolio",
-   "def": "Selección comentada de tus trabajos que muestra tu nivel."
+   "es": "Autoría fantasma",
+   "en": "Ghost authorship",
+   "def": "Práctica en la que alguien escribe una obra sin figurar como autor."
   },
   {
-   "es": "autoevaluación",
-   "en": "self-assessment",
-   "def": "Valoración que haces de tu propio trabajo con criterios definidos."
+   "es": "Lector sensible",
+   "en": "Sensitivity reader",
+   "def": "Persona que revisa un texto desde su experiencia sobre un colectivo y señala posibles representaciones dañinas."
   },
   {
-   "es": "coevaluación",
-   "en": "peer assessment",
-   "def": "Valoración entre pares con criterios compartidos."
+   "es": "Autocensura",
+   "en": "Self-censorship",
+   "def": "Decisión de no decir o no publicar algo por miedo a consecuencias y no por criterio propio."
   },
   {
-   "es": "descriptor",
-   "en": "descriptor",
-   "def": "Frase que describe qué conducta observable corresponde a un nivel."
+   "es": "Bibliodiversidad",
+   "en": "Bibliodiversity",
+   "def": "Variedad de títulos, voces, lenguas y editoriales disponibles en un ámbito."
   },
   {
-   "es": "mejora continua",
-   "en": "continuous improvement",
-   "def": "Práctica de aprender de cada ciclo para cambiar el proceso."
+   "es": "Fe de erratas",
+   "en": "Errata notice",
+   "def": "Lista de errores detectados en una edición con su corrección."
   },
   {
-   "es": "simulador",
-   "en": "simulator",
-   "def": "Ejercicio que reproduce una situación con datos ficticios para entrenar decisiones."
+   "es": "Rectificación",
+   "en": "Retraction / correction",
+   "def": "Reconocimiento público de un error y su corrección."
   },
   {
-   "es": "auditoría",
-   "en": "audit",
-   "def": "Revisión sistemática de un proyecto con criterios explícitos."
+   "es": "Consentimiento informado",
+   "en": "Informed consent",
+   "def": "Aceptación libre de una persona tras conocer cómo se usará su información o su obra."
   },
   {
-   "es": "hallazgo",
-   "en": "finding",
-   "def": "Observación documentada sobre un aspecto que cumple o no lo esperado."
+   "es": "Extractivismo cultural",
+   "en": "Cultural extractivism",
+   "def": "Uso de saberes o expresiones de una comunidad sin reconocimiento ni beneficio para ella."
   },
   {
-   "es": "certificación interna",
-   "en": "internal certification",
-   "def": "Reconocimiento de nivel emitido por el propio programa, sin valor de título oficial."
+   "es": "Política institucional",
+   "en": "Institutional policy",
+   "def": "Documento que fija reglas y procedimientos de una organización y quién responde por ellos."
   }
  ],
  "al_terminar": [
-  "Podrás describir tus competencias por nivel con evidencia que las respalde.",
-  "Podrás diseñar una rúbrica con criterios y descriptores observables.",
-  "Podrás armar un portafolio de editor y uno de escritor con criterio de selección.",
-  "Podrás autoevaluarte y coevaluar a otra persona con una rúbrica común.",
-  "Podrás llevar un registro de errores y aplicar cambios de proceso.",
-  "Podrás tomar y justificar decisiones de dirección en un año editorial simulado.",
-  "Podrás responder a una crisis simulada con un plan, mensajes y un informe posterior.",
-  "Podrás diagnosticar un manuscrito problemático y comunicar tu decisión al autor.",
-  "Podrás planificar el lanzamiento de un libro con cronograma, metadatos y comunicación.",
-  "Podrás auditar un proyecto editorial y presentar hallazgos priorizados."
+  "Podrás analizar un caso editorial con un método de decisión ética y justificar tu resolución.",
+  "Podrás identificar y gestionar conflictos de interés con medidas concretas.",
+  "Podrás aplicar criterios de autoría y reconocer prácticas de plagio y autoría fantasma.",
+  "Podrás auditar un catálogo en cuanto a representación y variedad con criterios declarados.",
+  "Podrás redactar una declaración de uso de IA completa.",
+  "Podrás evaluar el impacto ambiental de una decisión de producción con datos verificables.",
+  "Podrás redactar una carta de condiciones transparente para autores y para colaboradores externos.",
+  "Podrás diseñar un protocolo de rectificación pública.",
+  "Podrás redactar una política institucional de ética editorial aplicable."
  ],
  "hilo": [
-  "El bloque comienza por la pregunta de cómo saber lo que sabes. La Evaluación por competencias L0–L10 da la escala; las Rúbricas de evidencia dan el método; y los dos portafolios dan el formato donde mostrar el resultado. Con la Autoevaluación y coevaluación y el Registro de errores, la evaluación se convierte en un ciclo de mejora y no en un examen final.",
-  "A continuación se pone todo a prueba en cuatro simuladores: dirigir, resistir una crisis, decidir ante un manuscrito difícil y lanzar un libro. Cada uno usa competencias de varias partes y deja un registro de decisiones.",
-  "El cierre mira hacia atrás y hacia adelante. La Auditoría de proyecto editorial entrena la mirada rigurosa sobre un trabajo, y la Certificación interna de competencias reúne todo en un informe que sirve de base a la parte siguiente, Carrera, innovación y proyecto final."
+  "La parte empieza por los principios y luego pone a prueba los primeros conflictos. Con la ética como método, se estudia quién escribe y cómo se reconoce (integridad académica y autoría), quién aparece y cómo (representación y sensibilidad cultural) y qué límites tiene lo que se publica (censura, autocensura y libertad de expresión).",
+  "Luego el foco pasa a las relaciones: conflictos de interés, trato con autores y transparencia en el uso de IA. Son temas donde la ética se convierte en procedimiento: declarar, informar y registrar. A continuación se mira hacia fuera del texto, al papel, a las personas que trabajan en la cadena y a la variedad de voces que el mercado deja pasar.",
+  "El recorrido se cierra con dos clases que dan sostén al conjunto: cómo se gestiona un error y cómo se convierte todo en una política institucional que un equipo pueda usar. La política es el producto final de la parte, y sirve de punto de partida para cualquier proyecto editorial."
  ],
  "debates": [
-  "Existe debate sobre cuánto se puede medir de un oficio creativo. Las rúbricas ayudan a ordenar la discusión, pero no agotan el juicio de un editor o un lector. Este bloque las usa como apoyo y no como veredicto, y recomienda siempre combinar criterios con conversación.",
-  "También se discute el valor de las certificaciones y portafolios en el mercado editorial, que varía según país, editorial y área. Lo que aquí se obtiene es una certificación interna del programa, útil como autoconocimiento y como evidencia ordenada, pero sin reconocimiento oficial. Verificar siempre lo que piden en cada contexto profesional.",
-  "Los simuladores simplifican la realidad con datos ficticios. Las decisiones que parecen acertadas en el ejercicio pueden no serlo en un entorno real. Además, si usas herramientas de inteligencia artificial para generar escenarios o dar retroalimentación, declara su uso y contrasta sus resultados. En cuestiones legales, laborales o financieras, este bloque no sustituye la asesoría profesional."
+  "Casi todo lo que aquí se trata es discutible. Hay debate sobre los lectores sensibles, que unos ven como mejora de la representación y otros como riesgo de censura; sobre las cuotas de diversidad, que para unas personas son justicia y para otras presión; sobre la IA, donde no hay consenso sobre qué umbral exige declaración. La parte propone razonar con criterios y no adherir a una postura por defecto.",
+  "Las convenciones cambian por país, época y escuela: qué es difamación, qué se considera obsceno, cómo se declaran conflictos, qué reconocimiento tienen los saberes colectivos. No se debe trasladar sin más un marco de un contexto a otro. En sostenibilidad, las certificaciones y comparaciones requieren datos que no siempre existen.",
+  "Nada de esta parte es asesoría legal. En casos con riesgo de demanda, de datos personales o de contratos, consulta a una persona profesional del derecho. El uso de IA debe declararse y no sustituye la responsabilidad humana. Y recuerda que ninguna política elimina el dilema: lo que hace es hacerlo visible y gestionable."
  ],
  "estudiar": [
-  "Este bloque se estudia mejor al final de un tramo del programa, cuando ya tienes evidencias. Un ritmo posible es una clase cada una o dos semanas, con tiempo para los simuladores, que son más largos. Conviene hacerlos con la información fresca.",
-  "Si te cuesta evaluarte, empieza con una sola competencia y una sola evidencia. Pide a otra persona que revise tu lectura. Si una rúbrica te resulta rígida, revisa los descriptores y pruébala en un trabajo ajeno.",
-  "Guarda todo con fecha: rúbricas aplicadas, portafolios, registros, informes. Para autoevaluarte, vuelve a evaluar un mismo trabajo después de unas semanas y compara. El resultado es el material principal para la parte final del programa."
+  "El ritmo recomendado es una clase por semana, con un caso por clase. Lee el caso, escribe tu decisión antes de ver las alternativas del texto y compárala. Tu valor no está en acertar el resultado, sino en argumentar con claridad.",
+  "Si un tema te incomoda o te parece obvio, es buena señal para pensar. Busca un caso real, anonimízalo y trabájalo con el método. Conversar con otra persona que piense distinto es una de las mejores prácticas. Si algo se resiste, reduce el caso a hechos, personas y principios.",
+  "Guarda tus análisis como evidencia y utilízalos en la Política institucional de ética editorial. Revisa el cierre y hazte la pregunta: ¿podría aplicarlo mañana en un equipo real?"
  ],
  "cierre": [
-  "Tienes una tabla de competencias con nivel y evidencia enlazada para cada una.",
-  "Has escrito y aplicado al menos una rúbrica con descriptores observables.",
-  "Cuentas con un portafolio de editor y otro de escritor con criterio de selección y reflexión.",
-  "Has completado una autoevaluación y una coevaluación documentadas.",
-  "Mantienes un registro de errores con cambios de proceso aplicados.",
-  "Has completado los cuatro simuladores con sus entregables y registros de decisiones.",
-  "Has realizado una auditoría de proyecto con hallazgos priorizados.",
-  "Has obtenido tu informe de certificación interna con nivel por competencia."
+  "Resuelves un caso con el método y dejas la decisión justificada por escrito.",
+  "Gestionas un conflicto de interés con medida concreta y registro.",
+  "Aplicas criterios de autoría en una tabla de contribuciones.",
+  "Completas una declaración de uso de IA con herramienta, tarea y supervisión.",
+  "Tu auditoría o ficha de impacto declara criterios y fuentes de datos.",
+  "Tienes un protocolo de rectificación con niveles de gravedad y responsables.",
+  "Tu política institucional es breve, asigna responsables e incluye un procedimiento de queja."
  ],
  "referencias": [
   {
-   "ref": "Black, P. y Wiliam, D., Inside the Black Box: Raising Standards Through Classroom Assessment, 1998",
-   "uso": "Evaluación formativa y retroalimentación",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Stevens, D. D. y Levi, A. J., Introduction to Rubrics, Stylus Publishing",
-   "uso": "Diseño y uso de rúbricas",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Schön, D., The Reflective Practitioner, Basic Books, 1983",
-   "uso": "Práctica reflexiva y aprendizaje desde la experiencia",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Marco Europeo de Cualificaciones (Unión Europea)",
-   "uso": "Referencia de niveles de competencia en educación y formación",
+   "ref": "Committee on Publication Ethics (COPE), Core Practices y directrices",
+   "uso": "Marco de buenas prácticas sobre integridad, conflictos de interés y retractaciones en publicación.",
    "estado": "oficial"
   },
   {
-   "ref": "Organización Internacional de Normalización (ISO), ISO 19011, Directrices para la auditoría de sistemas de gestión",
-   "uso": "Principios generales de auditoría",
+   "ref": "Declaración Universal de Derechos Humanos, Naciones Unidas, 1948, artículo 19",
+   "uso": "Marco general de libertad de opinión y de expresión.",
    "estado": "oficial"
   },
   {
-   "ref": "Ericsson, K. A., Krampe, R. y Tesch-Römer, C., The Role of Deliberate Practice in the Acquisition of Expert Performance, Psychological Review, 1993",
-   "uso": "Práctica deliberada y mejora con retroalimentación",
+   "ref": "UNESCO, Convención sobre la protección y promoción de la diversidad de las expresiones culturales, 2005",
+   "uso": "Marco internacional sobre diversidad cultural.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "International Committee of Medical Journal Editors (ICMJE), Recommendations",
+   "uso": "Criterios de autoría y conflictos de interés en publicación biomédica; verificar versión vigente.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "OIT, normas internacionales del trabajo",
+   "uso": "Marco general de condiciones laborales; contrastar con la ley local.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Forest Stewardship Council y otros sistemas de certificación forestal",
+   "uso": "Ejemplo de certificación del papel; verificar alcance y vigencia de cada sello.",
    "estado": "sugerida"
+  },
+  {
+   "ref": "Reglamentos y leyes de protección de datos personales de tu país",
+   "uso": "Marco aplicable al manejo de datos de autores y lectores; verificar normativa vigente.",
+   "estado": "oficial"
   }
  ],
  "propuestas": [
   {
-   "titulo": "Simulador: gestionar derechos y contratos de un catálogo",
-   "motivo": "Los simuladores actuales no cubren la gestión de contratos y derechos, central en el oficio",
-   "despues_de": "Simulador: manuscrito problemático"
+   "titulo": "Protección de datos personales en la edición",
+   "motivo": "La parte menciona datos de autores y testimonios, pero no tiene clase sobre privacidad y datos personales.",
+   "despues_de": "Transparencia y trato con autores"
   },
   {
-   "titulo": "Simulador: producción de un libro con presupuesto y plazos",
-   "motivo": "Falta un simulador específico de producción física y digital con costos y proveedores",
-   "despues_de": "Simulador: lanzamiento de un libro"
+   "titulo": "Ética de la edición de testimonios y memorias",
+   "motivo": "Los testimonios con personas reales plantean consentimiento, daño y verificación que merecen una clase propia.",
+   "despues_de": "Censura, autocensura y libertad de expresión"
+  }
+ ],
+ "clases": [
+  {
+   "t": "Ética editorial: principios",
+   "d": "¿Qué obliga a una persona o una editorial a actuar bien, más allá de lo que la ley exige? La clase presenta principios como veracidad, respeto a las personas, independencia, transparencia, responsabilidad y cuidado del lector, y cómo se traducen en decisiones. Ejemplo: decidir si se publica un testimonio con riesgo para terceros. Cuesta cuando dos principios chocan, por ejemplo libertad de expresión y daño. No ofrece fórmula, sino método de razonamiento. Es la base de Integridad académica y autoría, Conflictos de interés y Política institucional de ética editorial.",
+   "e": "Análisis de un caso con principios en conflicto, decisión y justificación"
   },
   {
-   "titulo": "Evaluación de competencias de comunicación y trabajo en equipo",
-   "motivo": "El sistema mide competencias técnicas pero no las blandas que sostienen el trabajo editorial",
-   "despues_de": "Autoevaluación y coevaluación"
+   "t": "Integridad académica y autoría",
+   "d": "¿Quién figura como autor y por qué? La clase trata plagio, autoplagio, fabricación de datos, autoría fantasma y de cortesía, y los criterios de autoría usados en publicaciones académicas. Explica cómo se detectan problemas y qué hace una editorial ante sospecha. Ejemplo: una persona que aporta datos pero no redacta, y cómo se reconoce su contribución. Cuesta distinguir cita legítima de apropiación. Se apoya en Revisión por pares de la parte científica y en Derechos morales y patrimoniales, y se completa con Gestión de errores y rectificación pública y Transparencia en el uso de IA.",
+   "e": "Tabla de contribuciones de un libro colectivo con criterio de autoría aplicado"
   },
   {
-   "titulo": "Portafolio digital: publicación y presentación pública",
-   "motivo": "Se enseña a armar un portafolio pero no a presentarlo en formato web o PDF para terceros",
-   "despues_de": "Portafolio profesional del escritor"
+   "t": "Representación, diversidad e inclusión",
+   "d": "¿Quién aparece en los libros y cómo? La clase examina qué voces se publican, cómo se representan personas y colectivos y qué sesgos tiene el propio catálogo. Propone revisar autoría, personajes, imágenes y equipos editoriales con criterios explícitos, sin cuotas simplistas ni estereotipos. Ejemplo: auditar un catálogo por género, origen y temas. Cuesta pasar de la buena intención a la medición honesta. Hay debate sobre métodos. Se une a Sensibilidad cultural y lectores sensibles, a Bibliodiversidad y pluralidad editorial y a Personaje y casting en el guion.",
+   "e": "Auditoría de un catálogo o colección con criterios, resultados y acciones propuestas"
+  },
+  {
+   "t": "Sensibilidad cultural y lectores sensibles",
+   "d": "¿Cómo se revisa un texto sobre una experiencia que quien escribe no vive? Los lectores sensibles aportan una lectura informada sobre cómo un texto puede representar, o dañar, a un colectivo. La clase explica su función, su remuneración, sus límites y su relación con la autonomía de la autoría. Ejemplo: señalar un estereotipo y proponer alternativas sin imponer una. Cuesta que no se convierta en censura ni en trámite. Es un tema debatido. Se une a Representación, diversidad e inclusión, a Censura, autocensura y libertad de expresión y a Lenguas minoritarias y pueblos originarios en edición.",
+   "e": "Informe de lectura sensible con observaciones, justificación y decisión de la editorial"
+  },
+  {
+   "t": "Censura, autocensura y libertad de expresión",
+   "d": "¿Qué límites tiene lo que se publica y quién los pone? La clase distingue censura estatal, presión privada y autocensura editorial o de autoría, y repasa criterios habituales de límite, como la protección de la intimidad, la incitación a la violencia o la difamación, que dependen de cada país. Ejemplo: decidir qué hacer ante una amenaza de demanda. Cuesta separar prudencia de miedo. No es asesoría legal. Se vincula con Ética editorial: principios, con Sensibilidad cultural y lectores sensibles y con Gestión de errores y rectificación pública.",
+   "e": "Registro de un caso con riesgos, alternativas y decisión motivada"
+  },
+  {
+   "t": "Conflictos de interés",
+   "d": "¿Qué pasa cuando quien decide tiene un interés propio? Un conflicto de interés existe cuando una relación o beneficio puede influir en un juicio profesional, aunque nadie actúe mal. La clase enseña a identificarlos, declararlos y gestionarlos: abstención, revisión independiente, separación de funciones. Ejemplo: una persona que dirige una colección y publica en ella. Cuesta aceptar que declarar no equivale a culpa. Se une a Transparencia y trato con autores, a Edición institucional y corporativa y a Integridad académica y autoría.",
+   "e": "Registro de intereses de un equipo editorial con medidas de gestión"
+  },
+  {
+   "t": "Transparencia y trato con autores",
+   "d": "¿Qué debe saber una persona que publica contigo? Condiciones del contrato, calendario, costos, liquidaciones, uso de su obra, cambios al texto y alcance de la promoción. La clase enseña a comunicar con claridad, evitar promesas vacías y reconocer prácticas abusivas, como cobros opacos o presión para renunciar a derechos. Ejemplo: una carta de condiciones comprensible. Cuesta equilibrar entusiasmo y honestidad. No es asesoría legal. Se une a Conflictos de interés y a Propiedad intelectual y derechos, y a Autor profesional y negocio.",
+   "e": "Carta de condiciones a una persona autora con plazos, costos y derechos en lenguaje claro"
+  },
+  {
+   "t": "Transparencia en el uso de IA",
+   "d": "¿Cómo se informa que se usó inteligencia artificial? La clase propone declarar qué herramienta se usó, para qué tarea, con qué supervisión humana y qué datos se compartieron. Distingue asistencia, generación y análisis, y trata riesgos de errores, sesgos, confidencialidad y derechos. Ejemplo: usar la declaración de uso de IA del repositorio en un capítulo. Cuesta definir un umbral razonable. Las políticas de plataformas y editoriales cambian y deben verificarse. Se une a la parte IA aplicada al ecosistema editorial, a Integridad académica y autoría y a Transparencia y trato con autores.",
+   "e": "Declaración de uso de IA completa de un proyecto con tareas, supervisión y datos"
+  },
+  {
+   "t": "Sostenibilidad ambiental del libro",
+   "d": "¿Cuál es el impacto ambiental de un libro y cómo se reduce? Papel, tintas, transporte, devoluciones y desperdicio de ejemplares impactan; lo digital también tiene costos de energía. La clase enseña a preguntar por origen del papel, certificaciones, tirajes ajustados, impresión bajo demanda y logística. Ejemplo: comparar dos opciones de producción con criterios declarados. Cuesta comparar con datos fiables y evitar afirmaciones vagas. Las certificaciones y cifras deben verificarse. Se vincula con Tipografía, diseño y producción física, con Cadena de suministro, distribución y ventas y con Costos de producción de un libro.",
+   "e": "Ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas"
+  },
+  {
+   "t": "Condiciones laborales en la cadena editorial",
+   "d": "¿Quién trabaja en la cadena del libro y en qué condiciones? Traductoras, correctoras, ilustradores, diseñadoras y editores externos suelen ser freelance; las condiciones incluyen tarifas, plazos, derechos y estabilidad. La clase analiza prácticas justas: cartas de encargo, pago puntual, plazos razonables y créditos. Ejemplo: revisar un encargo con plazo imposible. Cuesta ajustar presupuestos. Las normas laborales y tarifas dependen del país. Se une a Ética en el set y la sala de ensayo, a Transparencia y trato con autores y a La editorial como empresa.",
+   "e": "Modelo de carta de encargo con tarifa, plazo, derechos y crédito"
+  },
+  {
+   "t": "Bibliodiversidad y pluralidad editorial",
+   "d": "¿Qué se pierde cuando el mercado se concentra? La bibliodiversidad se refiere a la variedad de títulos, voces, temas, lenguas y editoriales disponibles. La clase examina concentración, algoritmos, visibilidad de editoriales independientes y políticas públicas, sin tratar la concentración como mala por definición. Ejemplo: analizar qué porcentaje de un escaparate procede de pocos grupos, con datos declarados. Cuesta medirla. Se une a Panorama de la industria editorial, a Representación, diversidad e inclusión y a Lenguas minoritarias y pueblos originarios en edición.",
+   "e": "Análisis de variedad de un catálogo o escaparate con datos y conclusiones prudentes"
+  },
+  {
+   "t": "Lenguas minoritarias y pueblos originarios en edición",
+   "d": "¿Cómo se publica con respeto en lenguas con pocas hablantes? Implica trabajar con comunidades, reconocer autoría colectiva, tratar el consentimiento y la propiedad de saberes tradicionales y cuidar la ortografía y los sistemas de escritura. La clase explica modelos de colaboración y los riesgos de extractivismo cultural. Ejemplo: acordar con una comunidad quién aprueba la versión final. Cuesta la falta de normas ortográficas comunes. Se vincula con Lenguas originarias de la parte de historia del lenguaje, con Sensibilidad cultural y lectores sensibles y con Edición de mapas, atlas y cartografía.",
+   "e": "Protocolo de colaboración con una comunidad con consentimiento, autoría y aprobación"
+  },
+  {
+   "t": "Gestión de errores y rectificación pública",
+   "d": "¿Qué se hace cuando una publicación contiene un error? La clase distingue errata, error de hecho y problema grave, y describe pasos: reconocer, corregir, informar a quien se vio afectado, anotar la versión y prevenir. Ejemplo: una fe de erratas en una edición digital con fecha y descripción del cambio. Cuesta superar el miedo a reconocer. La rectificación puede tener efectos legales y depende del país. Se une a Integridad académica y autoría, a Censura, autocensura y libertad de expresión y a Política institucional de ética editorial.",
+   "e": "Protocolo de rectificación con niveles de gravedad, responsables y modelo de aviso"
+  },
+  {
+   "t": "Política institucional de ética editorial",
+   "d": "¿Cómo se convierte la ética en práctica del equipo? Una política institucional recoge principios, procedimientos y responsables: declaración de conflictos, uso de IA, trato con autores, representación, sostenibilidad, condiciones laborales y rectificación. La clase enseña a redactarla, difundirla, formar al equipo y revisarla. Criterio de aceptación: es breve, aplicable, asigna responsables y fija un procedimiento de queja. Ejemplo: un documento de tres páginas con anexos. Cuesta que no quede como adorno. Integra todas las clases de la parte y se usa en el portafolio final.",
+   "e": "Política de ética editorial de una editorial ficticia con procedimientos y responsables"
   }
  ]
 }

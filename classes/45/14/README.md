@@ -1,404 +1,440 @@
 <div align="center">
 
-# 📗 Clase 45.14 — Dramaturgia teatral: estructura y espacio
+# 📗 Clase 45.14 — Guion: formato, escena y diálogo
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 14 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 14 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.13](../../45/13/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.15 →](../../45/15/README.md)**
+**[← Clase 45.13](../../45/13/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.15 →](../../45/15/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Traes de las clases de guion la escena con objetivo, obstáculo y cambio, el subtexto, los personajes definidos por lo que hacen y la economía del cortometraje. Traes también un reflejo que aquí te va a estorbar: el de resolver las cosas con un corte. En una pantalla puedes pasar de la cocina a la carretera en un instante y mostrar en primer plano una mano que tiembla. En un escenario no hay corte que decida por ti ni primer plano. Hay un espacio, unas personas vivas y otras personas vivas que las miran.
+Has pasado por el tratamiento y la escaleta, donde describías la película en prosa. Ahora escribes la página con la que se producirá. Traes de clases anteriores el concepto de efecto y procedimiento, el subtexto y la traducción del pensamiento a conducta. No necesitas un programa especial: basta un editor de texto.
 
-El caso conductor de la clase es una pieza breve inventada, *Número cuarenta y siete*. Ocurre en la sala de espera de una oficina de pensiones. Ofelia, de setenta años, espera desde la mañana. Damián, de treinta, funcionario recién contratado, debe cerrar la oficina a las cinco. Ofelia trae una carpeta y no quiere irse sin que alguien la mire. Damián no puede atenderla: el sistema está caído y tiene orden de no recibir documentos en papel. Dos personajes, una sala, una hora.
+El caso conductor es la escena de *El cuaderno de las mareas*, novela inventada, en la que Nora, vaciando la casa de su madre, halla la nota que compromete a su tío Teo en el naufragio donde murió Dani, hermano de Bruno.
 
-Vas a producir un archivo llamado `primer-acto.md` con el primer acto de una obra breve propia, sus acotaciones y un plano del espacio escénico dibujado o descrito. Conviene que tengas a mano una silla, una puerta cualquiera y una persona dispuesta a leer en voz alta contigo.
+Vas a producir `escena-guion.md`: tres páginas de guion en formato habitual de una escena adaptada.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué cambia en la escritura cuando el público comparte el espacio y el tiempo con los intérpretes.
-2. Construir una situación teatral con una razón creíble para que los personajes permanezcan juntos.
-3. Escribir diálogo que funcione como acción, es decir, que intente conseguir algo del otro.
-4. Usar entradas, salidas y objetos para modificar la situación.
-5. Redactar acotaciones que informen sin usurpar el trabajo de dirección e interpretación.
-6. Dibujar un plano del espacio y comprobar con él que las acciones escritas se pueden hacer.
-7. Organizar un primer acto que termine dejando una pregunta que exija el segundo.
+1. Reconocer y aplicar las partes de una página de guion.
+2. Escribir en presente lo que se ve y se oye, sin pensamientos.
+3. Construir una escena con objetivo, obstáculo y cambio.
+4. Escribir diálogo que suene natural y no explique.
+5. Convertir una reflexión interior en gesto y frase breve.
+6. Revisar un guion leyéndolo como producción y como actor.
 
 ## Por qué importa
 
-El teatro es una escuela de rigor para cualquiera que escriba diálogo. Sin montaje, sin música que subraye y sin cambio de plano, una escena floja se nota enseguida: el público ve a dos personas que hablan sin que nada ocurra y empieza a mirar el programa. Aprender a sostener una sala obliga a preguntarse en cada página qué está en juego ahora.
-
-Además, el texto teatral tiene una vida larga y colectiva. Puede montarse muchas veces, por compañías que no conocerás, en espacios que no imaginaste. Si tu texto depende de un efecto que solo existe en tu cabeza, no viajará. Si tiene una situación clara y acciones jugables, cada montaje podrá encontrar su forma.
+El guion no es literatura para leer en silencio, aunque debe leerse bien: es una herramienta para que muchas personas decidan qué hacer. Un encabezado confuso hace perder horas de planificación; una acción que describe lo que siente un personaje deja sin instrucciones a quien lo interpreta; un diálogo que explica delata la novela y apaga la actuación. Aprender el formato no es formalismo: es facilitar el trabajo de quien leerá.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Presencia | Público y actores comparten el mismo tiempo | El ritmo no se arregla después |
-| Espacio | Lugar concreto con accesos y obstáculos | Genera acciones y conflictos |
-| Unidad | Restringir tiempo y lugar aumenta la presión | Hace creíble que nadie escape |
-| Diálogo | Hablar es intentar cambiar al otro | Sostiene la atención sin efectos |
-| Entradas y salidas | Alteran quién puede decir qué | Son los cortes del teatro |
-| Acotaciones | Indican lo necesario para entender | Orientan sin dirigir desde el papel |
+| Encabezado | Sitúa interior, lugar y momento | Permite planificar |
+| Acción | Presente, visible y audible | Guía la puesta en escena |
+| Diálogo | Réplicas con intención | Mueve la escena |
+| Acotación | Indicación mínima | Aclara sin dirigir |
+| Escena | Unidad con cambio | Justifica su espacio |
 
 ## La idea, paso a paso
 
-### Qué es un texto para la escena
+### La anatomía de la página
 
-Una obra escrita no es todavía teatro. El teatro ocurre cuando alguien, en un lugar, hace algo delante de alguien. El texto dramático es la propuesta que hace posible ese acontecimiento: quiénes hablan, qué dicen, qué hacen y en qué condiciones.
+Las convenciones esenciales se han estabilizado, aunque los detalles varían. El **encabezado de escena** indica si ocurre dentro o fuera (INT. o EXT.), el lugar y el momento (DÍA, NOCHE, ATARDECER). La **acción** describe en presente lo que ocurre. El **nombre del personaje** va sobre su **diálogo**. La **acotación**, entre paréntesis, indica cómo se dice o qué hace mientras habla, solo si cambia el sentido. Las **transiciones** (como CORTE A) se usan poco: el corte se sobreentiende.
 
-**Definición en contexto.** Llamaremos **texto dramático** a la escritura destinada a ser encarnada: un conjunto de réplicas y acotaciones que otros convertirán en presencia. La réplica es lo que dice un personaje en su turno. La **acotación** es la indicación que no se pronuncia: entradas, gestos necesarios, sonidos, cambios de luz.
+![Capas de una página de guion: encabezado de escena, acción, personaje y diálogo, con acotación breve](../../../assets/diagramas/clases/45-14-1.svg)
 
-La consecuencia principal es que escribes para intérpretes, no para lectores solamente. Una frase puede ser muy bella y ser indecible porque acumula incisos y deja sin aire a quien la pronuncia. La única manera de saberlo es oírla.
+Las capas muestran el orden de lectura de la página. La conclusión es que cada elemento tiene una función y no conviene usar uno para hacer el trabajo de otro. Deja de valer en guiones de formatos experimentales o en tradiciones de dos columnas, como algunos guiones de documental o de publicidad, donde la imagen y el sonido van en paralelo.
 
-### El tiempo que no se puede cortar
+### Fountain: escribir en texto plano
 
-En una escena teatral continua, cinco minutos de acción son cinco minutos de sala. Si Ofelia tiene que rellenar un formulario, el público la verá rellenarlo. Eso puede ser insoportable o puede ser lo mejor de la obra: depende de que mientras tanto pase algo, por ejemplo que Damián mire el reloj, que ella pregunte cómo se escribe una fecha y que él, sin querer, empiece a ayudarla.
+Existe una sintaxis de texto plano, llamada Fountain, que permite escribir un guion en cualquier editor y convertirlo después. En ella, los encabezados empiezan por INT, EXT, EST, INT./EXT o I/E; el nombre del personaje va en mayúsculas, con línea en blanco antes y sin ella después; el diálogo sigue al nombre; las acotaciones van entre paréntesis; las transiciones terminan en TO:. La convención exige mayúsculas en el personaje y el inglés de la sintaxis para los prefijos; si escribes en español, respeta los prefijos y el orden. Verifica en la documentación cómo tu herramienta interpreta acentos y palabras en español.
 
-Puedes saltar en el tiempo, desde luego. Se hace con oscuros, cambios de luz, una canción, un personaje que narra o una simple convención declarada. Lo que no puedes es olvidar que cada salto es visible y tiene un coste. Un oscuro interrumpe la tensión y obliga a volver a construirla. Si tu primer acto de quince páginas tiene nueve oscuros, probablemente estás escribiendo una película.
+```text
+INT. CASA DE ILSE - TRASTERO - DIA
 
-**Ejemplo.** *Número cuarenta y siete* transcurre entre las cuatro y las cinco, sin cortes. El reloj de la sala está a la vista. El cierre no se anuncia como amenaza: el público ve avanzar las agujas. **Contraejemplo.** Una versión en la que se salta de la sala a la casa de Ofelia, a la oficina del jefe y a un recuerdo de juventud pide tres decorados y disuelve la presión, que era lo único que la historia tenía.
+NORA (34) vacia una bolsa de lona. Caen un martillo y un CUADERNO.
 
-### Unidad de lugar y de acción
+NORA
+(casi sin voz)
+Teo sale.
+```
 
-La tradición habla de unidades de acción, tiempo y lugar. Aristóteles, en la *Poética*, insiste sobre todo en la unidad de acción; las otras dos se convirtieron en preceptos en siglos posteriores, muy discutidos. No son obligaciones. Muchas obras mayores las ignoran.
+El ejemplo omite tildes a propósito para mostrar que la sintaxis no depende de ellas; en tu guion final, escríbelas si tu programa las admite, como es habitual.
 
-Aun así son una herramienta valiosa para aprender. Restringir el lugar te obliga a responder por qué nadie se va. Restringir el tiempo te obliga a que las cosas ocurran ahora. Restringir la acción, es decir, mantener un solo asunto central, te obliga a descartar lo que no empuja.
+### Lo que se ve y se oye
 
-La razón para permanecer es la pieza más importante. Puede ser física (una puerta cerrada, una tormenta), práctica (Ofelia perderá su turno si sale) o moral (Damián no se atreve a echarla). Las razones morales y prácticas suelen ser más ricas que las físicas, porque el personaje podría irse y decide no hacerlo, y esa decisión se renueva a cada minuto.
+La regla central: en la acción solo entra lo que la cámara puede mostrar o el micrófono captar. «Nora recuerda su infancia» no se puede filmar; «Nora roza las marcas del marco de la puerta, a la altura de una niña» sí. Cuando te descubras escribiendo «siente», «sabe», «recuerda», pregunta qué haría alguien que siente, sabe o recuerda.
 
-### Deseo y diálogo como acción
+Se admite cierta licencia literaria en la acción («una casa que huele a sal»), que orienta el tono, pero no debe cargar la información.
 
-Sobre el escenario, hablar es hacer. Quien habla intenta convencer, asustar, seducir, apartar, retener, obtener una disculpa. Cuando una réplica solo informa, el intérprete no tiene nada que jugar.
+### La escena como unidad de cambio
 
-![Capas anidadas de una escena teatral, desde el deseo que mueve a un personaje hasta la sala compartida con el público](../../../assets/diagramas/clases/45-14-1.svg)
+Una escena útil tiene un personaje que quiere algo, algo que se lo impide y un final distinto del principio. Empieza tarde, cuando la acción ya está en marcha, y termina pronto, en cuanto ocurrió el cambio. Entrar saludando y salir despidiéndose suele sobrar.
 
-La figura muestra las capas de una escena, desde el deseo en el centro hasta la sala que las contiene. La conclusión que sostiene es que la réplica visible es la penúltima capa hacia dentro: la mueve un deseo y la recibe un espacio. Deja de valer como orden de escritura; muchas obras nacen de una imagen del espacio o de una voz, y el deseo se descubre después.
+Para la escena del cuaderno: Nora quiere terminar de vaciar el trastero; el cuaderno la detiene; al final esconde el cuaderno ante Teo. El cambio: de vaciar a ocultar.
 
-Haz esta prueba. Junto a cada réplica escribe en el margen un verbo que diga qué intenta: «retrasar», «obtener compasión», «cerrar el tema». Si durante media página el verbo no cambia, la escena se ha estancado. Si no encuentras verbo, la réplica sobra o está ahí para informarte a ti.
+### Convertir reflexión en gesto
 
-**Ejemplo.** Damián: «Señora, el sistema no está funcionando». Intenta que se vaya sin tener que decirlo. Ofelia: «Yo tampoco funciono muy bien a esta hora, y sin embargo vine». Intenta que él la vea como persona. Ninguno de los dos expone su biografía, y ambos han atacado. **Contraejemplo.** Damián: «Como usted sabe, esta oficina atiende trámites de pensiones de lunes a viernes». Ofelia lo sabe. La frase no le hace nada.
+En la novela, Nora piensa largamente sobre su madre. En pantalla, necesitas un equivalente. La reflexión «mi madre anotaba todo para no olvidar nada, y yo llevo años olvidando a propósito» se vuelve: Nora arranca una etiqueta de un frasco con la letra de la madre, la mira, la pega en la palma de su mano y la tapa con el guante. Si es la primera vez que vemos la letra, el espectador la reconocerá más adelante en el cuaderno.
 
-El monólogo también es acción. Un personaje que habla solo, o al público, está intentando convencerse, decidir o justificarse. Si solo recuerda, el público escucha una anécdota.
+![Pasos para convertir una reflexión interior en una escena filmable con acción y réplica breve](../../../assets/diagramas/clases/45-14-2.svg)
 
-### El espacio como colaborador
+La secuencia resume el método. La conclusión es que una tarea rota delata mejor que una frase. Deja de valer cuando el efecto depende de una idea que ningún gesto transporta; entonces conviene voz en off o diálogo con alguien, con su coste.
 
-Antes de escribir, dibuja la planta. Un rectángulo basta: por dónde se entra, dónde está el público, qué muebles hay, qué se puede tocar. En la sala de Ofelia hay una fila de sillas, un mesón con un vidrio, un dispensador de números, un reloj, una puerta a la calle y otra que dice «Solo personal».
+### El diálogo
 
-Cada elemento es una posibilidad de acción. El vidrio separa y obliga a hablar alto, o a que alguien pase al otro lado, lo que será un acontecimiento. El dispensador entrega números que ya no significan nada. La puerta de personal puede abrirse o quedar muda toda la obra.
+El diálogo cinematográfico no reproduce la conversación real, que está llena de muletillas y digresiones; la selecciona y la condensa. Cada réplica hace algo: preguntar, desviar, amenazar, consolar, pedir. Las personas evitan decir lo que más les duele, y en esa evitación está la tensión. El subtexto aparece cuando el público sabe algo que hace significativa una frase trivial.
 
-En teatro se usan los términos **proscenio** (la sala con el público de un solo lado, frente a un marco), **tres frentes** y **circular** o arena. Cambian lo que se puede ver. En una disposición circular siempre hay alguien de espaldas a una parte del público, así que un gesto diminuto de un rostro no puede cargar solo con la información decisiva. Como autor no sueles decidir la disposición, pero conviene que tu texto no dependa de una.
+![Comparación entre un diálogo que informa al público y uno en que cada réplica intenta lograr algo](../../../assets/diagramas/clases/45-14-3.svg)
 
-### Guiar la mirada sin cámara
+La comparación ayuda a revisar cada réplica. La conclusión es que si la línea solo informa a quien escucha y al público, probablemente sobre. Deja de valer en escenas donde un personaje de verdad ignora lo que se le cuenta; entonces informar es legítimo, siempre que la forma de contarlo revele algo.
 
-![Comparación entre cómo el cine y el teatro dirigen la atención y cambian de tiempo en un mismo momento dramático](../../../assets/diagramas/clases/45-14-2.svg)
+### Voces distintas
 
-La figura compara cómo se dirige la atención en los dos medios. En cine el encuadre elige; en teatro elige el público y tú solo puedes invitar. La conclusión es que la información importante necesita apoyos: un silencio previo, un desplazamiento, una frase que nombre el objeto, una pausa después. La comparación deja de valer en montajes que usan proyecciones o cámaras en vivo, donde ambos regímenes se mezclan.
+Cada personaje tiene ritmo y léxico propios. Si tapas los nombres y no sabes quién habla, hay un problema. Teo ordena con frases cortas y usa el nosotros para incluir sin preguntar; Nora contesta con ironía seca; Bruno habla en concreto. No escribas acentos con grafías que caricaturicen; el ritmo y el vocabulario bastan.
 
-Para el autor esto se traduce en redundancia calculada. Si la carta que Ofelia saca de la carpeta es esencial, no basta una acotación que diga que la saca. Haz que Damián pregunte «¿Qué es eso?», o que ella la ponga contra el vidrio. Lo que en una película sería un inserto de dos segundos aquí necesita ser un pequeño acontecimiento.
+### Acotaciones
 
-### Entradas y salidas
+Una acotación dentro del diálogo se justifica si la línea puede leerse de dos maneras y la indicada no es la obvia: «(mintiendo)», «(a Teo, sin mirarlo)». No uses «(triste)» donde la situación ya lo dice. No dirijas cada pausa; marca las que cambian el sentido. Los actores aportan más cuando tienen espacio.
 
-![Secuencia de cinco momentos de una entrada en escena que modifica lo que los presentes quieren y pueden decir](../../../assets/diagramas/clases/45-14-3.svg)
+### La página como ritmo
 
-La figura descompone una entrada en cinco momentos. Se ve que la entrada no es solo alguien que aparece: es un cambio en lo que los demás pueden hacer. La conclusión es que si después de la entrada todos siguen hablando de lo mismo y en el mismo tono, ese personaje no entró para nada. Deja de valer para figuras de fondo o coros, cuya función es crear ambiente.
+El espacio en blanco es información: líneas cortas aceleran la lectura y sugieren planos breves; un párrafo compacto sugiere un plano que dura. Parte la acción en bloques que correspondan a unidades de imagen. No escribas indicaciones de cámara salvo que sean necesarias para el sentido; la decisión de plano es del director.
 
-Las salidas son igual de potentes. Cuando Damián sale a buscar a su jefa, Ofelia se queda sola con el mesón y el vidrio abierto. Lo que haga en ese momento la revela: puede pasar al otro lado, puede mirar el computador, puede no atreverse. Una salida regala al que queda un momento sin testigos, y al público la sensación de saber algo que el otro no sabe.
+Se suele decir que una página equivale aproximadamente a un minuto de pantalla. Es una aproximación de oficio que falla con diálogo rápido o con acción lenta, así que no la uses como medida exacta.
 
-Cada salida necesita motivo y debe recordarse. El personaje que desaparece «a hacer café» porque estorbaba en la escena es un problema de construcción que se nota.
+### Numeración, versiones y propiedad
 
-### Objetos
+Las escenas se numeran en los guiones de producción, no siempre en los de lectura. Cada versión lleva fecha. Si recibes notas, anota quién y por qué. El guion es una obra con sus propios derechos, además de los de la fuente; su titularidad depende del contrato.
 
-Un objeto en escena es real y está ahí todo el tiempo. Si lo pones, el público lo mirará y esperará algo de él. La carpeta de Ofelia puede abrirse en el primer minuto o mantenerse cerrada hasta el final del acto. Mantenerla cerrada es una promesa. Entregarla es un traspaso de poder: quien tiene la carpeta tiene el asunto.
+### Lectura en voz alta y con los ojos de otros
 
-Elige pocos objetos y hazlos cambiar de manos, de lugar o de sentido. Un número de atención arrugado puede pasar de ser un trámite a ser lo único que Ofelia puede romper.
+Lee el guion dos veces: como actor, preguntando qué quiere en cada línea, y como producción, preguntando cuánto cuesta cada escena. Luego pide a alguien que lo lea sin conocer la novela y que te cuente la escena. Donde su versión difiera, el texto es ambiguo.
 
-### Acotaciones: lo justo
+### Tiempo y elipsis en el guion
 
-La acotación útil dice lo que sin ella no se entendería: «Ofelia pone la carta contra el vidrio». La acotación inútil dicta la emoción y el tono de cada línea: «(con tristeza contenida, mirando al horizonte)». Quien dirige y quien actúa tienen ideas; si les dictas cada respiración, o te obedecerán sin vida o te ignorarán por sistema.
+Un guion no muestra todo el tiempo de la historia. Entre una escena y la siguiente pueden pasar minutos o días, y el lector lo deduce por el encabezado y por el primer detalle de la nueva escena. No anuncies el salto con una frase explicativa: muestra la consecuencia. Si la escena anterior terminó con Nora escondiendo el cuaderno y la siguiente empieza con la misma bolsa vacía y un café frío, el tiempo está contado. Cuando el salto importa y puede confundir, el encabezado puede precisarlo (DÍA SIGUIENTE, MÁS TARDE), pero úsalo con moderación.
 
-Escribe en presente, con verbos concretos, y distingue lo necesario de lo sugerido. Si un gesto es imprescindible para la trama, decláralo. Si solo es como tú lo imaginaste, bórralo. Las convenciones tipográficas (cursiva, paréntesis, nombres en versalitas) varían entre editoriales, países y compañías. Elige una y sé consistente.
+La elipsis también puede ser una herramienta de tensión. Cortar justo antes de que Teo entre y abrir después de la comida obliga al espectador a preguntarse qué se dijo. Funciona si más adelante alguien revela un fragmento que lo confirma, y es un defecto si nunca se paga.
 
-Las acotaciones iniciales merecen cuidado. En pocas líneas sitúan el lugar, la hora y lo que hay. «Sala de espera de una oficina pública. Sillas fijas. Un mesón tras un vidrio. Un reloj marca las cuatro. Hay una sola persona.» No necesitas el color de las paredes salvo que importe.
+### Sonido escrito
 
-### Economía de personajes
+El guion puede indicar sonidos relevantes, y es útil hacerlo cuando cargan sentido: la furgoneta de Teo, el golpe de cabos, el goteo del grifo. No hace falta escribirlos en mayúsculas salvo que la producción lo pida; en algunos usos se destacan para que sonido los localice. Sí conviene que un sonido que será decisivo aparezca antes en un contexto neutro, para que el público lo reconozca. Piensa además en quien lee con subtítulos: un sonido que comunica algo debe poder describirse en pocas palabras.
 
-Cada personaje añadido cuesta un intérprete y atención del público. Eso no obliga a escribir siempre para dos, pero sí a que cada uno tenga un deseo propio que no pueda cumplir otro. Si la jefa de Damián solo entra a decir lo que Damián podría haber leído en un correo, puede ser una voz tras la puerta, o el correo.
+### Cómo se presenta a un personaje
 
-Dos personajes dan intensidad y poco respiro. Tres permiten alianzas: dos contra uno, y cambios de bando. Cuando sientas que una pelea de dos se repite, pregunta qué traería un tercero antes de meterlo.
+La primera vez que aparece, su nombre suele ir en mayúsculas con la edad aproximada y un rasgo que ayude a imaginarlo y a interpretarlo. Evita listas de adjetivos o descripciones de vestuario sin función. «NORA (34), mangas subidas y guantes de fregar demasiado grandes, de su madre» dice que está limpiando y que lleva algo ajeno. Los rasgos físicos cerrados pueden limitar el reparto sin necesidad: decide si de verdad importan.
 
-### El público sabe y no sabe
+### Lo que no se escribe
 
-El teatro permite jugar con la diferencia de conocimiento. Si el público ha leído en la puerta un cartel que dice que la oficina cerrará definitivamente a fin de mes y Ofelia no lo ha visto, cada vez que ella dice «volveré la próxima semana» la frase duele de otra manera. A eso se le suele llamar **ironía dramática**. No pide explicación; pide sembrar el dato de modo que se vea.
+No escribas la moraleja en boca de nadie. No describas lo que el público ya sabe en el diálogo. No uses la acción para interpretar («con la mirada de quien ha perdonado»). No indiques la música salvo que sea parte de la historia. Todo eso corresponde a otras personas o es tarea del espectador.
 
-### El pasado en un presente que no se detiene
+### Trabajar con la escaleta delante
 
-Casi toda historia teatral arrastra algo que ocurrió antes: una muerte, una traición, una deuda. El escenario solo muestra el presente, así que el pasado tiene que entrar en forma de acción actual. La manera más fiable es que alguien lo necesite para ganar algo ahora. Ofelia no cuenta la muerte de su marido para informar; la menciona cuando Damián le dice que el trámite puede esperar, porque quiere que él sepa qué es esperar.
+Antes de escribir cada escena, copia al principio de tu archivo su línea de escaleta: quién, qué quiere y qué cambia. Cuando termines, compara. Si escribiste algo distinto, decide si la escaleta estaba mal o si te dejaste llevar. A veces la escritura descubre una solución mejor; entonces actualiza la escaleta para que el resto de la película no quede desfasada.
 
-También puede entrar por un objeto, por una contradicción («usted dijo que venía por primera vez») o por un relato que otro personaje discute. Lo que se discute está vivo. Lo que se recibe con un «ya veo» se convierte en un paréntesis en la obra.
+### Reescritura: tres pasadas
 
-Ten presente el orden. La misma noticia dicha al principio es un dato; dicha justo después de que Damián la haya tratado con frialdad es un golpe. No preguntes solo qué hay que saber, sino cuándo saberlo cambia algo.
+Una primera pasada para la estructura: ¿cada escena tiene cambio y causa? Una segunda para la imagen: ¿todo lo que escribo puede verse o oírse? Una tercera para el diálogo: ¿cada línea hace algo?, ¿qué pasa si la quito? Hacer las tres a la vez es más difícil y produce peores decisiones. Entre pasadas, deja reposar el texto unas horas si puedes.
 
-### Silencio, pausa y lo que no se dice
+### Escenas con varios personajes
 
-En escena el silencio se oye. Una pausa puede ser una decisión que se toma, una ofensa que se traga o un peligro de que alguien se vaya. Pero solo funciona cuando el público sabe qué se está decidiendo. Si escribes «pausa» después de cada réplica, ninguna pesa.
+Cuando hay tres o más, cada uno debe tener un motivo para estar y una reacción. Si uno calla durante toda la escena y no afecta a nada, probablemente sobre. Pero un personaje que calla puede ser el centro: Nora escuchando a Teo y Bruno discutir sobre la placa. Entonces su presencia cambia lo que ellos dicen, y el guion lo muestra con acciones pequeñas: Teo que baja la voz cuando ella entra, Bruno que la mira antes de contestar.
 
-Reserva la indicación para el silencio que la trama necesita, y muéstralo con una tarea: Damián cuenta los sellos de un cajón mientras decide si la mira. El intérprete tiene algo que hacer y el público ve una duda sin que nadie la nombre. El subtexto que aprendiste para la pantalla se sostiene aquí con duración: el espectador puede mirar al que calla todo lo que quiera.
+### Escena de acción física
 
-### Ritmo y humor
+Cuando la escena es sobre todo acción, escribe en frases cortas, una imagen por línea, sin enumerar movimientos irrelevantes. El lector debe poder ver el ritmo. Si la acción tiene riesgo, como una escena en el mar, el guion indica qué pasa y deja la seguridad y la coreografía a especialistas; no describas cómo hacer algo peligroso.
 
-El ritmo de una obra es la sucesión de presiones y alivios. Una escena que sube sin descanso agota y deja de subir, porque no queda con qué comparar. El humor es uno de los alivios más eficaces, sobre todo cuando nace de la situación: la solemnidad del dispensador de números en una sala vacía, o la seriedad con que Damián endereza un cartel.
+### La legibilidad como respeto
 
-El humor no suspende el conflicto. La broma de Ofelia sobre sus zapatos es un ataque. Si un chiste puede quitarse sin que nadie pierda ni gane nada, es adorno.
+El guion se lee muchas veces, a menudo con prisa. Nombres consistentes, encabezados iguales para el mismo lugar, párrafos cortos y ortografía cuidada ahorran confusiones y muestran respeto por quien lee. Si el mismo sitio aparece como «trastero» y «cuarto de arriba», producción puede pensar que son dos lugares y planificar de más.
 
-Lee en voz alta buscando tres cosas: tramos donde las réplicas tienen siempre la misma longitud, tramos sin acción física y tramos en que los dos personajes usan el mismo vocabulario. La monotonía de cualquiera de ellas suele indicar que has dejado de escucharlos por separado.
+### Guion de lectura y guion de producción
 
-### Voces distinguibles
+Existe una diferencia práctica. El guion de lectura, el que se envía a quien decide si el proyecto interesa, suele ir sin números de escena y con la menor jerga técnica posible. El guion de producción añade numeración, marcas de cambio y detalles que cada departamento necesita. No mezcles ambos antes de tiempo, porque un documento lleno de marcas es difícil de leer y puede parecer más cerrado de lo que está.
 
-El público no tiene nombres encima de las réplicas. Distingue a los personajes por su cuerpo y por cómo hablan. Ofelia contesta con comparaciones concretas y no usa palabras de oficina. Damián se refugia en frases en plural, como «no estamos llamando», hasta que un día dice «yo». Ese paso de «nosotros» a «yo» puede ser el giro entero del personaje, y es algo que un autor controla por completo.
+### Cómo se escribe la acción para que se vea
 
-No confundas voz con muletilla. Repetir una expresión cada tres líneas no crea un carácter. La voz es la forma de atacar y defenderse: quién pregunta, quién afirma, quién cambia de tema, quién termina las frases del otro.
+La acción funciona mejor cuando tiene un sujeto claro y un verbo concreto. «Nora intenta ordenar sus sentimientos mientras organiza la casa» mezcla dos cosas, una de ellas invisible. «Nora apila platos de dos en dos y vuelve a contarlos» tiene sujeto, verbo y un detalle que sugiere que la cuenta es una forma de no pensar. Prefiere verbos que describan la manera: empuja, arrastra, roza, se detiene, mira de reojo. Evita los verbos vagos como «reacciona» o «se muestra», que obligan a quien lee a adivinar qué se ve.
 
-### Forma del primer acto
+También importa el orden de las imágenes. Lo que se escribe primero se mira primero. Si quieres que el público descubra la mancha de humedad antes que la cara de Nora, escribe la mancha antes. No necesitas indicar el plano: el orden de las frases ya sugiere la mirada.
 
-Un primer acto establece la situación, revela qué quiere cada quien, introduce un obstáculo que no se salva con buena voluntad y termina en un cambio que impide volver al principio. No necesita un estallido. Puede terminar con un gesto pequeño: Damián, que repetía que no puede recibir papeles, toma la carta y la guarda en su bolsillo. Ahora es cómplice de algo que no entiende. El segundo acto está obligado a existir.
+Cuida la extensión de los bloques de acción. Tres o cuatro líneas suelen ser legibles; un bloque de quince se salta. Si una secuencia física es larga, divídela en varios bloques por unidad de imagen.
 
-**Contraejemplo.** El acto termina porque los personajes han dicho todo lo que tenían que decir y se quedan callados. El silencio puede ser hermoso, pero si no abre una pregunta, el público cree que la obra terminó.
+### La presentación del lugar
 
-### Cómo leer una obra ajena para aprender
+El encabezado dice dónde, pero la primera acción dice cómo es. Basta con lo que importa: «Cajas abiertas. La mitad de las paredes ya sin cuadros, con sus marcas claras». En una sola imagen, el público comprende la mudanza y la ausencia. No describas cada mueble. Si más adelante un objeto va a tener función, mencionarlo aquí lo planta. Si no la tendrá, probablemente no haga falta.
 
-Antes de seguir escribiendo, abre una obra publicada y léela como quien reconstruye un mecanismo. Ve primero al final y anota qué situación queda. Luego retrocede preguntando, en cada paso, qué tuvo que ocurrir para que eso fuera posible. Este recorrido hacia atrás, que David Ball propone para leer teatro, muestra qué acciones son necesarias y cuáles solo acompañan.
+### El diálogo y la respiración
 
-En una segunda pasada marca las entradas y salidas y escribe al lado qué cambió con cada una. En la tercera, subraya la primera vez que aparece cada objeto y la última vez que se usa. Verás que las obras que funcionan rara vez dejan un objeto importante sin consecuencia.
+Un actor necesita poder decir las frases. Lee en voz alta cada réplica y busca dónde se corta el aliento. Las oraciones largas con subordinadas son raras en el habla y suenan escritas. Las interrupciones se marcan con un guion largo o puntos suspensivos según el uso, y conviene reservarlas para cuando cambian algo, porque demasiadas convierten la escena en un balbuceo. También se pueden usar silencios, escritos como acción: «Teo no contesta. Sigue pelando».
 
-Desconfía de una sola lectura mental. Lo que en la página parece lento puede ser intensísimo en la sala porque alguien está haciendo una tarea con riesgo, y lo que parece brillante puede sonar a discurso. Si puedes ver un montaje, compara qué acotaciones se siguieron y cuáles se ignoraron. Esa comparación enseña más sobre qué escribir que cualquier regla.
+Otro recurso es la réplica que responde a otra pregunta. Nora pregunta por la tarde del naufragio y Teo contesta por la cena. Es natural, y además revela que no quiere hablar de eso.
 
-### Límites de la situación cerrada
+### Exposición: decir lo necesario sin que se note
 
-La sala única con reloj es un buen ejercicio y también puede volverse una trampa. Cuando todo depende de que nadie salga, el autor se ve tentado a inventar obstáculos cada vez más forzados. Si notas eso, pregunta si el deseo es suficientemente grande para que el personaje se quede sin candado. Y recuerda que una obra con muchos lugares puede resolverse sobre un escenario vacío, donde una frase basta para que estemos en otro país, siempre que la convención se establezca pronto y se respete.
+Toda historia necesita que el público sepa ciertas cosas. La clave es que la información aparezca cuando alguien la usa. En lugar de «tu madre y yo discutimos por el temporal», puede servir un objeto: Teo encuentra el paraguas roto de Ilse y lo tira sin mirarlo, y Nora pregunta por qué. La información sale a golpes, a veces incompleta, y el espectador la va armando. Cuando de verdad haya que explicar, hazlo en una escena con conflicto, donde quien explica quiera convencer o justificarse, y la explicación sea a la vez una táctica.
+
+### Personajes que mienten
+
+Cuando alguien miente, el guion rara vez lo dice. Lo hace ver: la respuesta llega demasiado pronto, o demasiado tarde; hay un detalle de más; el personaje cambia de tema. Si el público necesita saber que es mentira, se le debe haber dado antes un dato que contradiga. Si no, la mentira quedará oculta y funcionará como revelación posterior. Decide cuál de las dos cosas quieres en cada momento y escríbelo así.
+
+### El montaje que ya está en el guion
+
+El guion puede sugerir relaciones entre escenas sin indicar cortes. Si una termina con Teo diciendo «el mar no avisa» y la siguiente empieza con la frase de la madre escrita «aviso», la relación salta sola. Estas parejas son potentes, pero usadas a cada paso resultan mecánicas. Una o dos en una película bastan para que el público sienta que la historia está construida.
+
+### La lectura del departamento de producción
+
+Lee tus tres páginas como lo haría producción. ¿Hay una furgoneta? Alguien tendrá que conseguirla. ¿Lluvia? Se necesita agua y protección. ¿Un cuaderno rasgado? Arte hará varias copias, una para cada toma en que se rompa. No significa que debas evitarlo, sino que sepas que cada detalle tiene un coste, y que conservas los que cargan sentido y sueltas los decorativos.
+
+### Versiones, colores y cambios
+
+En algunas producciones, las revisiones se identifican con colores de página u otras convenciones para saber qué cambió. No necesitas usarlas en un ejercicio, pero sí fechar cada versión, conservar la anterior y anotar en una primera página los cambios principales. Quien recibe tu archivo debe poder saber si es el último sin preguntar.
+
+### La tentación de dirigir desde la página
+
+Muchas personas que vienen de la novela ponen en el guion lo que quieren ver: ángulos, lentes, movimientos. Confía en el director. Solo indica una imagen concreta cuando el sentido depende de ella, como que el nombre del barco se lea en el casco al fondo. Para todo lo demás, el orden de las frases y la selección de detalles comunican la intención.
+
+### El guion de una adaptación y la fuente
+
+Al adaptar, la tentación es copiar frases de la novela al guion. A veces una réplica de la fuente funciona tal cual porque estaba pensada como habla; la mayoría de las veces necesita acortarse. Marca en tu borrador qué líneas vienen de la novela, porque esas pueden estar protegidas y su uso debe estar cubierto por el acuerdo de adaptación; además, quien revise sabrá cuáles puede cambiar con libertad. Cuando la frase de la fuente es querida por sus lectores, piensa si puede quedar como réplica en otro momento, dicha por otro personaje, o como nota escrita que se ve en pantalla.
+
+Recuerda que el guion no es una versión ilustrada del libro. Si al leerlo seguido se reconoce el libro pero no se entiende la película, el trabajo de adaptación no ha terminado. Compáralo con la tabla de sacrificios: lo que dijiste que salía no debe haber vuelto por la puerta del diálogo, y lo que prometiste conservar debe seguir presente en una acción o una línea.
+
+### Contar con poco
+
+Un reto útil es escribir una escena con una sola réplica. Obliga a que las acciones lleven la carga. En el caso: Nora encuentra el margen, lo lee, oye la furgoneta, esconde el cuaderno, abre a Teo, él deja una bolsa de pan sobre la mesa, ella mira el pan, él la mira a ella, y ella dice «Ya comí». La única frase, además, es falsa: el espectador lo sabe porque vio el café frío y la mesa vacía. Ese ejercicio muestra cuánto se puede decir sin explicar y, sobre todo, cuánto depende de lo que se planta antes.
+
+### La página como conversación con el equipo
+
+Quien escribe un guion rara vez está presente cuando alguien lo lee. Por eso cada ambigüedad se resuelve sin ti, y no siempre como habrías querido. Imagina que Lucía, de producción, encuentra «casa de la playa» en una escena y «casa de Ilse» en otra. Presupuesta dos casas. La corrección es tan simple como usar siempre el mismo nombre de lugar. Imagina que el actor que interpreta a Teo lee «(amable)» en una línea que era una amenaza disfrazada: la interpretará como amabilidad. La corrección es cambiar la acotación por una intención, «(para que no pregunte más)», o quitarla y confiar en la situación. Cada error de lectura es información sobre tu texto, no sobre quien lo leyó.
+
+Para detectarlos antes, pide una lectura a alguien ajeno y escucha las preguntas que haga. No respondas explicando tu intención: cambia la línea para que la respuesta esté en la página. Si tienes que explicar en voz alta, el guion todavía no lo dice.
+
+### Escenas de recuerdo y de sueño
+
+Las escenas que ocurren en la mente, o en el pasado, deben marcarse con claridad en el encabezado o en la primera línea, y con una regla que se repite: el color, el sonido, la distancia. Sin señal, el lector confunde presente y pasado, y el público también. Si usas la madre leyendo en una grabación, indica de dónde sale y quién la oye. Un recuerdo sin origen se percibe como información impuesta por el autor. Un recuerdo provocado por un objeto que Nora toca tiene causa y se integra.
+
+No abuses. Cada salto al pasado detiene la acción presente; si ocurre muy a menudo, el espectador pierde la sensación de urgencia. Cuenta los saltos de tu guion y pregunta qué aporta cada uno que una mirada o una frase presente no podrían.
+
+### Escribir diálogo para dos idiomas
+
+Si la película puede doblarse o subtitularse, evita los juegos de palabras de los que depende toda la escena, o prevé una alternativa. No es razón para empobrecer el texto, sino para saber que el efecto de una frase podría perderse. La clase sobre subtítulos y doblaje profundiza en estas decisiones; anota en el margen las líneas que requieran especial cuidado.
+
+### Qué hacer cuando la escena no funciona
+
+Cuando algo no funciona, rara vez es el diálogo. Vuelve al objetivo: ¿el personaje quiere algo concreto? Si no, añade un deseo pequeño y urgente, como terminar antes de que llegue Teo. ¿Hay obstáculo? Si no, la escena es plana: introduce una interrupción o un límite de tiempo. ¿Termina distinta? Si no, córtala o fúndela. Solo entonces pule las frases. Este orden evita pasar horas perfeccionando líneas de una escena que debería desaparecer.
+
+### Una regla sobre las reglas
+
+Las convenciones son herramientas para comunicar, no leyes estéticas. Se pueden romper si el lector sigue entendiendo y si el cambio aporta. Antes de romper una, pregunta qué gana el texto. Si la respuesta es «que se vea original», casi siempre conviene no hacerlo. La originalidad de un guion está en sus escenas y decisiones, no en márgenes inusuales.
+
+### Una comprobación de coherencia
+
+Al terminar tres páginas, revisa nombres, edades y objetos contra tu hoja de continuidad. ¿Teo pela patatas en la escena y en la siguiente la cocina está limpia sin que haya pasado tiempo? ¿La taza azul se rompió y reaparece entera? Estos errores son frecuentes porque se escriben escenas en días distintos. Una tabla con objetos por escena lo evita, y además ayuda a quien haga arte y vestuario.
+
+### Cuando la escena pide un formato distinto
+
+Algunos materiales, como el documental o el video educativo, se escriben a dos columnas, una para lo que se ve y otra para lo que se oye. No es un guion de ficción ni pretende serlo. Si tu adaptación es una pieza mixta, por ejemplo con entrevistas reales, usa el formato que permita leer ambas pistas a la vez y decláralo al principio. Lo importante es que quien lea sepa qué es escrito, qué es testimonio y qué todavía no existe. Mezclar esas categorías en la misma línea produce errores en la grabación y, si hay personas reales, también problemas de consentimiento y veracidad.
 
 ## Ejemplo guiado
 
-Lo que sigue es ficticio y escrito para esta clase.
+Texto original, inventado:
 
-### Primer intento
+> «No pensaba leerlo. Mamá anotaba las mareas como quien reza, sin esperar nada. Pasé las páginas para comprobar que eran solo números. Entonces vi el margen, y la frase estaba escrita con otra presión, como si el lápiz hubiera querido atravesar el papel.»
 
-*Sala de espera. Ofelia, triste, sentada. Damián entra.*
+**Paso 1. Objetivo.** Nora quiere comprobar que son solo números y seguir.
 
-DAMIÁN: Buenas tardes. Soy Damián, trabajo aquí desde hace un mes.
+**Paso 2. Obstáculo.** El margen.
 
-OFELIA: Buenas tardes. Yo soy Ofelia. Vengo porque mi pensión está mal calculada desde que murió mi marido, hace dos años.
+**Paso 3. Imagen.** La presión del lápiz se puede ver: el papel rasgado.
 
-DAMIÁN: Lamento mucho su pérdida. Lamentablemente el sistema está caído.
+**Paso 4. Versión descartada.**
 
-OFELIA: Qué pena. He venido tres veces.
+> INT. TRASTERO — DÍA
+> Nora recuerda que su madre anotaba las mareas como quien reza.
 
-DAMIÁN: Lo entiendo, pero vamos a cerrar.
+**Paso 5. Versión propuesta.**
 
-Todo está dicho en cinco líneas y no hay dónde ir. Los personajes se presentan para el público, entregan la historia completa y se resignan. Nadie quiere nada con urgencia.
+> INT. CASA DE ILSE — TRASTERO — DÍA
+>
+> Nora abre el cuaderno sin sentarse. Pasa páginas deprisa: columnas, columnas, columnas. Sopla el polvo. Va a cerrarlo.
+>
+> Un tirón: la uña engancha en el papel. Un margen con lápiz tan apretado que lo ha rasgado.
+>
+> Nora lee moviendo apenas los labios. Se detiene. Vuelve a leer.
+>
+> Fuera, una furgoneta frena.
+>
+> TEO (O.S.)
+> ¿Sigues viva ahí dentro?
+>
+> Nora se sienta sobre el cuaderno. Coge un guante y se lo pone al revés.
+>
+> NORA
+> Depende de para qué.
 
-### Segundo intento
+**Paso 6. Revisión.** El guante al revés delata nervios sin decirlo. La frase del rezo se pierde; se puede plantar antes, cuando Nora encuentra frascos etiquetados con la letra cuidadosa de la madre. La rasgadura muestra la presión del lápiz. La escena cambia: quería cerrar y termina ocultando.
 
-*Sala de espera de una oficina pública. Sillas fijas. Un mesón tras un vidrio. Un reloj marca las cuatro y diez. OFELIA, sola, sostiene un número de papel. DAMIÁN sale por la puerta de personal con un cartel en la mano y lo pega en el vidrio: «SIN SISTEMA».*
+**Segundo caso: diálogo.** Versión que explica: «TEO: Tú sabes que tu madre y yo discutimos aquella noche por el temporal y por el barco». Versión que actúa: «TEO: ¿Tu madre guardaba papeles? NORA: Recetas. TEO: (demasiado rápido) Bien. Las recetas me las quedo yo». El público lee que Teo busca algo y que Nora miente.
 
-OFELIA: Cuarenta y siete.
+### Un tercer caso: escena con silencio
 
-DAMIÁN: Ya no estamos llamando.
+La conversación entre Nora y Bruno sobre la placa tiene mucho que no se dice. Versión descartada: Bruno explica que la placa importa porque su madre nunca superó la pérdida. Versión propuesta:
 
-OFELIA: No llamaron el cuarenta y siete.
+> INT. LONJA CERRADA — TARDE
+>
+> Bruno lija una tabla sobre dos caballetes. Nora, en la puerta, sin entrar.
+>
+> BRUNO
+> La placa. Catorce líneas caben.
+>
+> NORA
+> Ponle «al mar».
+>
+> BRUNO
+> (sin parar de lijar)
+> El mar no sale solo a las nueve y cuarenta.
+>
+> (Silencio. Bruno sopla el serrín. Ella entra un paso.)
 
-DAMIÁN: Se cayó el sistema.
-
-OFELIA: ¿Y a usted también se le cayó algo, o puede oírme?
-
-DAMIÁN: *(mira el reloj)* La puedo oír hasta las cinco. No le puedo recibir nada.
-
-OFELIA: No le he dado nada.
-
-DAMIÁN: Trae una carpeta.
-
-OFELIA: También traigo zapatos. ¿Quiere que le explique que no se los voy a entregar?
-
-*Damián se queda. Arranca un extremo del cartel, lo vuelve a pegar, derecho.*
-
-### Qué cambió
-
-El cartel es una acción que instala el obstáculo sin discurso. El número da a Ofelia un derecho que defender. Cada réplica ataca o se cubre. La razón para permanecer es doble: ella no se irá sin ser atendida y él no puede cerrar con alguien dentro. El dato del marido no se ha dicho y puede entrar más tarde, cuando cueste decirlo. La puntería de Ofelia la caracteriza mejor que una ficha. Damián, al enderezar el cartel en vez de irse, muestra que es meticuloso y que duda.
-
-### El final del acto
-
-*El reloj marca las cinco menos cinco. Ofelia, de pie, saca de la carpeta un sobre. No lo abre. Lo apoya en el vidrio.*
-
-OFELIA: No es para la oficina. Es para que lo lea alguien que sepa leer estas cosas. ¿Usted sabe?
-
-*Damián mira la puerta de personal. Mira el sobre. Abre la ventanilla.*
-
-DAMIÁN: Deme.
-
-*Guarda el sobre en el bolsillo de su pantalón. Apaga la luz del mesón. Oscuro.*
-
-La pregunta del segundo acto queda clara sin que nadie la formule: qué hará él con ese sobre y qué riesgo corre.
-
-### Caso 2: diagnóstico de una escena que no avanza
-
-Supón que en tu segunda lectura el tramo central, entre el cartel y el sobre, se arrastra. Ofelia pide, Damián niega, Ofelia insiste, Damián niega. Con la prueba de los verbos descubres cuatro páginas de «exigir» contra «rechazar».
-
-Hay varias salidas y conviene probarlas una por una. La primera es cambiar de táctica: Ofelia deja de exigir y pide permiso para quedarse sentada porque le duelen las rodillas. Damián no puede negarse a eso, y ahora ella está dentro por invitación suya. La segunda es introducir un hecho: suena el teléfono y la jefa ordena cerrar ya, de modo que Damián tiene que mentir sobre quién queda en la sala. La tercera es mover el espacio: el vidrio se traba abierto y la barrera desaparece.
-
-Se elige la segunda. La mentira compromete a Damián antes del sobre, y el final del acto deja de ser un impulso aislado para convertirse en el segundo paso de una pendiente. La versión ficticia queda así.
-
-*Suena el teléfono del mesón. Damián mira a Ofelia antes de contestar.*
-
-DAMIÁN: Sí. No, ya no queda nadie. *(Pausa.)* Ese ruido es la impresora.
-
-*Ofelia, que no ha hecho ningún ruido, mira la impresora apagada.*
-
-OFELIA: Qué bien imprime.
-
-Tres réplicas cambiaron la relación. Ahora ella sabe algo de él que podría usar, y él lo sabe. Observa además que la escena no necesitó que ninguno explicara lo que había pasado.
+La última frase de Bruno sugiere que sabe algo sin afirmarlo, y el espectador se preguntará cuánto. Se pierde la información sobre la madre de Bruno, que puede aparecer en otra escena con un objeto suyo. La decisión queda anotada: Bruno adelanta una sospecha que la novela no tenía tan clara y habrá que revisar su arco.
 
 ## Práctica
 
-Reserva unas cuatro horas en dos sesiones. Necesitas papel para el plano, un texto en blanco, un cronómetro y un lector o lectora.
+**Materiales.** Una escena breve de obra propia o de dominio público, un editor de texto, `escena-guion.md`.
 
-**Paso 1, situación (30 minutos).** Escribe en cinco líneas quiénes son dos personajes, qué quiere cada uno ahora, por qué no pueden separarse y qué hora es.
+**Tiempo.** Tres horas.
 
-**Paso 2, plano (20 minutos).** Dibuja la planta del espacio, el lado del público, los accesos y no más de cuatro objetos. Guárdalo dentro del documento como imagen o descripción.
+1. (15 min) Define objetivo, obstáculo y cambio.
+2. (15 min) Lista lo interior y traduce a conducta.
+3. (60 min) Escribe tres páginas con encabezado, acción y diálogo.
+4. (20 min) Lee en voz alta, marca lo que explica.
+5. (30 min) Reescribe, con lectura de una persona ajena.
+6. (20 min) Anota decisiones y versión.
 
-**Paso 3, borrador (90 minutos).** Escribe entre ocho y doce páginas. Incluye al menos una entrada o salida y un objeto que cambie de manos.
-
-**Paso 4, verbos (20 minutos).** Anota un verbo de acción junto a cada réplica de las tres primeras páginas. Marca las que se quedan sin verbo.
-
-**Paso 5, lectura de pie (30 minutos).** Con tu lector, leed el acto moviéndoos por un espacio marcado con sillas. Anotad dónde alguien no sabe qué hacer con el cuerpo, dónde falta aire y dónde una acotación es imposible.
-
-**Paso 6, reescritura (40 minutos).** Corrige y anota tres cambios y su causa.
-
-Entrega `primer-acto.md` con la lista de personajes, el plano, el texto del acto y la nota de cambios.
+**Entregable.** `escena-guion.md`, tres páginas y nota.
 
 ## Ejercicios
 
-### 1. Una razón para quedarse
+**1. Solo lo visible.** Corrige seis líneas de acción con pensamientos. *Criterio:* ninguna usa «siente», «piensa» ni «recuerda». *Pista:* usa objetos.
 
-Inventa tres razones distintas, física, práctica y moral, para que dos hermanas que no se hablan permanezcan en una cocina.
+**2. Recorte.** Toma un diálogo de diez réplicas y redúcelo a cinco. *Criterio:* no se pierde el objetivo.
 
-**Criterio de aceptación:** cada razón se puede mostrar en escena. **Pista:** la moral suele necesitar un objeto o una promesa anterior.
+**3. Voces.** Escribe tres personajes reconocibles sin nombres. *Criterio:* un lector los distingue.
 
-### 2. Convertir información en acción
+**4. Subtexto.** Haz que una frase trivial pese por lo que el público sabe. *Criterio:* explicas qué se plantó.
 
-Toma la réplica «Desde que papá vendió el taller no hemos vuelto a hablar» y sustitúyela por un intercambio de no más de seis réplicas en el que el dato se deduzca.
+**5. Acotaciones.** Quita todas las innecesarias. *Criterio:* justificas las que quedan. *Solución comentada:* suelen quedar menos de dos por página.
 
-**Criterio de aceptación:** cada réplica intenta algo. **Pista:** una puede pedir una herramienta que ya no está.
+### Comparar dos versiones
 
-### 3. Una entrada
+Escribe la misma escena dos veces: una con voz en off y otra sin ella. Dásela a dos personas distintas y pregunta qué creen que siente el protagonista. Anota qué versión deja más claro el conflicto y cuál conserva mejor la contención. Elige y justifica en tres líneas.
 
-Escribe dos personajes en plena discusión y haz entrar a un tercero que lo cambie todo sin conocer el asunto.
+### Lista de departamentos
 
-**Criterio de aceptación:** después de la entrada cambian el tema visible y la posición física. **Solución comentada:** funciona bien quien llega con una urgencia trivial, porque obliga a disimular.
+Sobre tus tres páginas, subraya con un color lo que afecta a arte, con otro lo que afecta a sonido y con otro lo que requiere efectos o seguridad. Para cada marca, escribe en una frase si es imprescindible. Si la mayoría de las marcas no lo son, simplifica. El ejercicio hace visible el peso de cada línea y entrena a escribir pensando en quien producirá.
 
-### 4. Acotaciones mínimas
+### Escribir sin adjetivos
 
-Toma una página tuya y borra todas las acotaciones de tono y emoción. Repón solo las imprescindibles.
+Reescribe una página de acción quitando todos los adjetivos que puedas y sustituyendo cada uno, si hacía falta, por un verbo o un objeto. Compara las dos versiones en voz alta. Casi siempre la segunda es más corta y más visual. Recupera solo los adjetivos que cambiaban lo que se ve, como «azul» o «roto», y anota cuáles perdiste sin consecuencias: serán tus vicios a vigilar.
 
-**Criterio de aceptación:** un lector entiende la acción y tú puedes justificar cada acotación que volvió. **Pista:** si la réplica ya suena así, la acotación sobra.
+### Una escena para una sola persona
 
-### 5. Plano imposible
+Escribe una página en la que solo aparezca Nora y ninguna línea de diálogo. Debe tener objetivo, obstáculo y cambio. Si un lector no puede contar qué cambió, añade un objeto que cuente la diferencia: la taza en otro lugar, la caja ahora rotulada, el cuaderno abierto por otra página. Este ejercicio entrena la herramienta más propia del cine adaptado, que es hacer visible lo que la prosa decía.
 
-Revisa tu plano y busca una acción que no pueda hacerse, como salir por una puerta que quedó detrás de un mueble o hablar al oído a través del vidrio.
-
-**Criterio de aceptación:** encuentras al menos un problema o demuestras con el recorrido que no lo hay.
-
-### 6. Cambiar la sala
-
-Imagina tu acto con público en círculo. Señala qué momentos se perderían y propón cómo apoyarlos con palabra, sonido o desplazamiento.
-
-**Criterio de aceptación:** dos momentos identificados y una solución que no dependa del primer plano.
+Guarda ambas versiones junto a tus notas; comparar la primera y la última dentro de unas semanas mostrará qué hábitos de prosa sigues arrastrando y cuáles ya has dejado atrás.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Los personajes se cuentan su vida | Se escribe exposición para el público | Entrega cada dato cuando alguien lo use contra otro |
-| Cualquiera podría irse y nadie se va | No hay razón para permanecer | Define una razón física, práctica o moral y ponla a prueba |
-| Muchos oscuros breves | Se piensa en cortes de cine | Une escenas o convierte el cambio de lugar en relato |
-| Los actores no saben qué hacer | Réplicas sin intención | Anota un verbo por réplica y reescribe las vacías |
-| Acotaciones larguísimas | Se intenta dirigir desde el papel | Deja solo lo necesario para la acción |
-| La información clave no se percibe | Se confió en un gesto diminuto | Apóyala con palabra, pausa o movimiento |
+| Acción con pensamientos | Se copia la novela | Tradúcelos a conducta |
+| Diálogo que informa | Miedo a no ser claro | Planta antes y deja deducir |
+| Todos hablan igual | Sin voz propia | Ritmo y léxico distintos |
+| Cámara dirigida en exceso | Se quiere controlar | Indica solo lo necesario |
+| Escenas sin cambio | Sin objetivo | Define qué cambia |
+| Saludos y despedidas | Se entra pronto y se sale tarde | Recorta extremos |
 
-El más grave es la falta de razón para permanecer, porque contamina todo: las réplicas se vuelven decorativas y la tensión hay que inflarla con gritos. El segundo es la exposición. Se corrige con paciencia: pregunta qué necesita saber el público en esta página, y deja lo demás para cuando duela.
+El error más visible es el diálogo explicativo; el más profundo, la escena sin cambio, que ningún diálogo arregla.
+
+### Revisión con un actor o lector
+
+Pide a alguien que lea los diálogos de un personaje, solo los suyos, sin la acción. Si no puede saber qué quiere en cada línea, falta intención. Luego pide que lea la acción sin diálogos: si la escena se entiende igual, el diálogo sobra; si no se entiende nada, depende demasiado de la palabra. Las dos lecturas, de cinco minutos, detectan la mayoría de los desequilibrios.
+
+### Un fallo frecuente en adaptaciones
+
+El adaptador conserva un párrafo hermoso de la novela convertido en monólogo en voz alta. Nadie habla así y el actor lo nota. Prueba a leerlo caminando mientras haces otra cosa: si no puedes, es prosa. Fragmenta, convierte en acciones y deja solo la frase que de verdad necesita ser oída. Guarda el párrafo original en el archivo de trabajo: quizá sirva para el folleto, la promoción o un dosier, siempre que los derechos lo permitan.
+
+Conviene además releer la escena al día siguiente, con la cabeza fría, antes de darla por buena y compartirla con otros.
 
 ## Autoevaluación
 
-**1. ¿Por qué el texto dramático no es todavía teatro?**
+**1. ¿Qué contiene un encabezado de escena?**
 
 <details><summary>Respuesta</summary>
 
-Porque el teatro es un acontecimiento entre intérpretes y público en un lugar. El texto propone ese acontecimiento, pero otras personas deciden espacio, ritmo, voz y gesto.
+Interior o exterior, lugar y momento.
 
 </details>
 
-**2. ¿Las tres unidades son obligatorias?**
+**2. ¿Por qué no se escribe «recuerda»?**
 
 <details><summary>Respuesta</summary>
 
-No. Son una restricción útil para aprender a generar presión. La unidad de acción tiene un lugar central en la *Poética*; las de tiempo y lugar se codificaron después y muchas obras las ignoran.
+Porque no puede filmarse; hay que mostrar una conducta.
 
 </details>
 
-**3. ¿Qué significa que el diálogo sea acción?**
+**3. ¿Qué es el subtexto?**
 
 <details><summary>Respuesta</summary>
 
-Que cada réplica intenta modificar al otro o a quien la dice. Puedes comprobarlo asignando un verbo. Las réplicas que solo informan no ofrecen nada que interpretar.
+La distancia entre lo dicho y la intención, que el público deduce por el contexto.
 
 </details>
 
-**4. ¿Cómo guías la atención sin primer plano?**
+**4. ¿Cuándo usar una acotación?**
 
 <details><summary>Respuesta</summary>
 
-Con pausas, desplazamientos, una mirada de otro personaje, una frase que nombre el objeto y tiempo suficiente. Lo decisivo no debe depender de un gesto que media sala no ve.
+Cuando la línea podría leerse de otro modo y la intención no es obvia.
 
 </details>
 
-**5. ¿Qué convierte una entrada en un acontecimiento?**
+**5. ¿Qué es Fountain?**
 
 <details><summary>Respuesta</summary>
 
-Que modifique lo que los presentes pueden decir o hacer: trae un deseo, un dato o un testigo que obliga a reacomodar alianzas, tema y posición.
+Una sintaxis de texto plano para escribir guiones.
 
 </details>
 
-**6. ¿Cuándo una acotación es necesaria?**
+**6. ¿Es exacta la regla de una página por minuto?**
 
 <details><summary>Respuesta</summary>
 
-Cuando sin ella la acción o la trama no se entendería. Las indicaciones de emoción que la réplica ya contiene suelen sobrar.
+No: es una aproximación que falla según el tipo de escena.
 
 </details>
 
-**7. ¿Para qué sirve dibujar el plano?**
+**7. ¿Cuándo termina una escena?**
 
 <details><summary>Respuesta</summary>
 
-Para comprobar que las acciones son posibles y descubrir acciones nuevas en los obstáculos: distancias, accesos, barreras y objetos.
-
-</details>
-
-**8. ¿Cómo debe terminar un primer acto?**
-
-<details><summary>Respuesta</summary>
-
-Con un cambio que impida volver al inicio y abra una pregunta concreta. No requiere estruendo; un gesto que comprometa a alguien puede bastar.
+En cuanto ha ocurrido el cambio.
 
 </details>
 
@@ -406,76 +442,65 @@ Con un cambio que impida volver al inicio y abra una pregunta concreta. No requi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Texto dramático | Dramatic text | Escritura destinada a ser encarnada en escena |
-| Réplica | Line | Intervención de un personaje en su turno |
-| Acotación | Stage direction | Indicación no pronunciada sobre acción, sonido, luz o espacio |
-| Acto | Act | Gran unidad de la obra, a menudo separada por una pausa |
-| Proscenio | Proscenium | Disposición con el público frente a un marco escénico |
-| Arena | Theatre in the round | Disposición con público alrededor del espacio de juego |
-| Ironía dramática | Dramatic irony | Situación en que el público sabe algo que un personaje ignora |
-| Oscuro | Blackout | Apagado de la luz para marcar un cambio o un final |
-| Monólogo | Monologue | Intervención extensa de un personaje sin respuesta inmediata |
-| Planta | Ground plan | Dibujo del espacio visto desde arriba |
+| Encabezado de escena | scene heading, slugline | Línea que sitúa la escena |
+| Acción | action | Descripción en presente de lo visible y audible |
+| Acotación | parenthetical | Indicación breve dentro del diálogo |
+| Diálogo | dialogue | Lo que dicen los personajes |
+| Transición | transition | Indicación del paso entre escenas |
+| O.S. / V.O. | off screen / voice over | Voz fuera de cuadro o voz en off |
+| Subtexto | subtext | Intención no declarada bajo las palabras |
+| Guion | screenplay, script | Texto que organiza lo que se filmará |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es `primer-acto.md`: lista de personajes, plano del espacio, primer acto de ocho a doce páginas con acotaciones y una nota de tres cambios tras la lectura de pie.
+El artefacto es `escena-guion.md`: tres páginas de guion en formato estándar de una escena adaptada.
 
-Comprueba antes de entregar:
+Lista de verificación:
 
-- Cada personaje quiere algo en el presente.
-- Hay una razón para permanecer que un lector puede nombrar.
-- Las acciones son posibles en el plano dibujado.
-- Al menos una entrada o salida altera la situación.
-- Las acotaciones son las necesarias.
-- El final deja una pregunta que exige continuar.
+- Encabezados correctos.
+- Acción en presente y visible.
+- Objetivo, obstáculo y cambio.
+- Diálogo sin explicaciones innecesarias.
+- Acotaciones justificadas.
+- Lectura de una persona ajena.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Personajes que informan, sin razón para quedarse, acciones imposibles o final sin cambio |
-| Suficiente | Situación clara, diálogo con intención, plano coherente y cambio al final del acto |
-| Sólido | Además, el espacio y los objetos generan acciones, la información decisiva se percibe desde cualquier lado y la reescritura responde a la lectura |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Formato | Irregular | Consistente | Claro y legible |
+| Visualidad | Pensamientos | Acciones | Acciones y objetos que cargan sentido |
+| Diálogo | Informativo | Con intención | Subtexto y voces distintas |
 
 ## Límites
 
-Esta clase se centra en una forma dramática con personajes, situación y diálogo. No cubre el teatro de imagen, la creación colectiva, el teatro documental ni las piezas sin personajes, que verás en la clase siguiente. Tampoco enseña dirección, actuación ni diseño escénico.
+No se cubre toda la escritura de guion, que desarrolla el bloque de guion. Las convenciones varían según país, industria y formato (televisión, documental, animación). Las indicaciones de cámara, numeración y márgenes dependen de la producción.
 
-Las convenciones varían: formato del texto, número de actos, duración, uso de acotaciones y expectativas de cada circuito. Si presentas la obra a un concurso o a una sala, sigue sus bases y verifica su vigencia.
+No copies escenas de obras protegidas como ejercicio para difundirlas. Si usas inteligencia artificial para borradores, revisa que no explique en exceso ni invente hechos de la fuente, respeta las cláusulas de tu contrato sobre su uso y decláralo. La accesibilidad empieza en el guion: escribe los sonidos relevantes para que luego puedan subtitularse.
 
-En cuanto a derechos, adaptar una novela, usar canciones o reproducir textos ajenos requiere revisar quién los tiene; montar la obra de otra persona exige autorización cuando está protegida. Depende de la ley aplicable y no es asesoría legal. En cuanto a ética, si te basas en personas reales, piensa en su intimidad y en cómo quedan representadas. En cuanto a accesibilidad, muchas salas incorporan sobretítulos, interpretación en lengua de señas o audiodescripción; escribir con claridad facilita ese trabajo.
+### ¿Cuánto formato debo exigirme en un ejercicio?
 
-La inteligencia artificial puede servir para proponer variantes de una réplica, pero no oye la sala ni conoce a tus intérpretes. Declara su uso.
-
-### ¿Cuántas páginas dura un minuto de teatro?
-
-No hay una equivalencia fiable como la que se usa de forma aproximada en el guion de cine. Depende del formato, del ritmo, de las pausas y de la acción sin palabras. Cronometra una lectura de pie.
-
-### ¿Puedo romper la cuarta pared?
-
-Sí. Hablar al público es una convención antigua y viva. Decide qué es el público cuando le hablan (confidente, jurado, testigo) y mantén esa regla o rómpela con intención.
+El suficiente para que alguien lo lea sin preguntar qué es cada cosa. La coherencia importa más que el milímetro.
 
 ## Fuentes
 
-- Aristóteles, *Poética*. Qué respalda: la primacía de la acción y la unidad de la trama (sugerida, no consultada en esta versión).
-- David Ball, *Backwards and Forwards: A Technical Manual for Reading Plays*. Qué respalda: leer una obra como cadena de acciones que se provocan (sugerida, no consultada en esta versión).
-- José Sanchis Sinisterra, *Dramaturgia de textos narrativos*. Qué respalda: el trabajo de traducir narración en escena (sugerida, no consultada en esta versión).
-- Peter Brook, *El espacio vacío*. Qué respalda: la idea de que un espacio, alguien que lo cruza y alguien que mira bastan para el acto teatral (sugerida, no consultada en esta versión).
-- Patrice Pavis, *Diccionario del teatro*. Qué respalda: la terminología escénica y dramatúrgica (sugerida, no consultada en esta versión).
-- Jeffrey Hatcher, *The Art and Craft of Playwriting*. Qué respalda: situación, espacio y deseo como herramientas del dramaturgo (sugerida, no consultada en esta versión).
+- Fountain, sintaxis de guion en texto plano (https://fountain.io/syntax/). Respalda: las reglas descritas para encabezados, personaje, diálogo, acotación y transición en esa sintaxis. (oficial, consultada el 2026-12-26)
+- Syd Field, *Screenplay: The Foundations of Screenwriting*. Respalda: escena como unidad dramática. (sugerida, no consultada en esta versión)
+- Robert McKee, *El guion*. Respalda: el cambio en la escena y el subtexto en el diálogo. (sugerida, no consultada en esta versión)
+- David Trottier, *The Screenwriter's Bible*. Respalda: convenciones de formato. (sugerida, no consultada en esta versión)
+- Writers Guild of America, *Screen Credits Manual* (https://www.wga.org/contracts/credits/manuals/screen-credits-manual). Respalda: que el crédito de guion se determina por reglas específicas en ese ámbito. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase contrasta con Diálogo cinematográfico y subtexto: allí la imagen podía cargar parte del sentido y aquí la palabra y el cuerpo llevan más peso. Retoma la escena con objetivo, obstáculo y cambio de Escena, secuencia y transiciones visuales, y prepara Dirección teatral: concepto, ensayo y montaje, donde tu acto pasará a manos de quien lo monta.
+Te apoyas en «Novela a largometraje: tratamiento, secuencias y guion» y en «Escena y secuencia». El bloque de guion tiene «Formato de guion cinematográfico» y «Diálogo cinematográfico y subtexto».
 
-El siguiente paso es Dramaturgia para el hecho escénico contemporáneo. Allí pondrás en duda varias cosas que aquí diste por sentadas, como que haya personajes estables, una historia continua o un solo autor. Guarda `primer-acto.md` para tener con qué comparar.
+El siguiente paso es «Storyboard y lenguaje visual»: cómo planear la imagen antes de filmarla o dibujarla.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.13](../../45/13/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.15 →](../../45/15/README.md)**
+**[← Clase 45.13](../../45/13/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.15 →](../../45/15/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

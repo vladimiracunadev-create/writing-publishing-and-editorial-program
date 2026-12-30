@@ -71,17 +71,17 @@ La confianza es el activo principal de una editorial. Los dilemas éticos rara v
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md).
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md).
-- [Parte 38 · Dirección y gerencia editorial](../partes/38-direccion-y-gerencia-editorial.md).
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md).
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md).
+- [Parte 39 · Dirección y gerencia editorial](../partes/39-direccion-y-gerencia-editorial.md).
 - Clases recomendadas:
-  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
-  - [48.02 · Integridad académica y autoría](../classes/48/02/README.md)
-  - [48.06 · Conflictos de interés](../classes/48/06/README.md)
-  - [48.07 · Transparencia y trato con autores](../classes/48/07/README.md)
-  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
-  - [48.14 · Política institucional de ética editorial](../classes/48/14/README.md)
-  - [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md)
+  - [49.01 · Ética editorial: principios](../classes/49/01/README.md)
+  - [49.02 · Integridad académica y autoría](../classes/49/02/README.md)
+  - [49.06 · Conflictos de interés](../classes/49/06/README.md)
+  - [49.07 · Transparencia y trato con autores](../classes/49/07/README.md)
+  - [49.13 · Gestión de errores y rectificación pública](../classes/49/13/README.md)
+  - [49.14 · Política institucional de ética editorial](../classes/49/14/README.md)
+  - [37.19 · Protección de datos de autores y lectores](../classes/37/19/README.md)
 
 ## 👥 Roles relacionados
 

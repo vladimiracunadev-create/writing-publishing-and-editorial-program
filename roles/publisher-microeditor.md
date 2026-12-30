@@ -83,27 +83,27 @@ Hay variantes: sello unipersonal, cooperativa de editores, proyecto asociado a u
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
-  - [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
-  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-  - [37.07 · Flujo de caja editorial](../classes/37/07/README.md)
-  - [37.12 · Financiamiento y fondos concursables](../classes/37/12/README.md)
-  - [37.21 · Emprender una microeditorial](../classes/37/21/README.md)
-  - [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md)
-- **[Parte 23 · Autopublicación y plataformas online](../classes/23/01/README.md)**
-  - [23.01 · Autopublicación: panorama y decisiones](../classes/23/01/README.md)
-  - [23.04 · Paperback y POD](../classes/23/04/README.md)
-  - [23.17 · POD versus tirada](../classes/23/17/README.md)
-  - [23.21 · Distribución multicanal](../classes/23/21/README.md)
+- **[Parte 38 · La editorial como empresa](../classes/38/01/README.md)**
+  - [38.01 · Modelo de negocio editorial](../classes/38/01/README.md)
+  - [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+  - [38.07 · Flujo de caja editorial](../classes/38/07/README.md)
+  - [38.12 · Financiamiento y fondos concursables](../classes/38/12/README.md)
+  - [38.21 · Emprender una microeditorial](../classes/38/21/README.md)
+  - [38.24 · Proyecto: plan de negocio de una editorial](../classes/38/24/README.md)
+- **[Parte 24 · Autopublicación y plataformas online](../classes/24/01/README.md)**
+  - [24.01 · Autopublicación: panorama y decisiones](../classes/24/01/README.md)
+  - [24.04 · Paperback y POD](../classes/24/04/README.md)
+  - [24.17 · POD versus tirada](../classes/24/17/README.md)
+  - [24.21 · Distribución multicanal](../classes/24/21/README.md)
 - **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
   - [21.02 · Tipos de editorial: grande, independiente, universitaria, institucional](../classes/21/02/README.md)
   - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
   - [21.22 · Contrato de edición](../classes/21/22/README.md)
   - [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md)
-- **[Parte 50 · Carrera, innovación y proyecto final](../classes/50/01/README.md)**
-  - [50.09 · Innovación editorial y experimentación](../classes/50/09/README.md)
-  - [50.10 · Emprendimiento editorial](../classes/50/10/README.md)
-  - [50.12 · Capstone: planificación del proyecto](../classes/50/12/README.md)
+- **[Parte 51 · Carrera, innovación y proyecto final](../classes/51/01/README.md)**
+  - [51.09 · Innovación editorial y experimentación](../classes/51/09/README.md)
+  - [51.10 · Emprendimiento editorial](../classes/51/10/README.md)
+  - [51.12 · Capstone: planificación del proyecto](../classes/51/12/README.md)
 
 ## 📈 Progresión de carrera
 

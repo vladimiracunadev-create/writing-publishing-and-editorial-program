@@ -1,443 +1,364 @@
 <div align="center">
 
-# 📗 Clase 42.15 — Economía del autor
+# 📗 Clase 42.15 — Libro de bolsillo y revolución del paperback
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 15 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 15 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.14](../../42/14/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.16 →](../../42/16/README.md)**
+**[← Clase 42.14](../../42/14/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.16 →](../../42/16/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-En la clase anterior seguiste el dinero de un ejemplar a lo largo de la cadena. Ahora te sientas en la silla de quien escribe. Traes de Autor profesional y negocio la idea de que escribir puede ser un oficio con varias fuentes de ingreso; de Autopublicación y plataformas online, los canales y sus condiciones; de la Historia de los derechos de autor, que el derecho sobre la obra es lo que se licencia.
+En Edición moderna: colecciones y bolsillo viste que una serie numerada y barata podía ofrecer una biblioteca a quien no la tenía. En Edición en el siglo XX: grandes casas viste el fondo, los anticipos y la distribución. Ahora te detienes en un formato concreto, el libro pequeño, encuadernado en cartulina y barato, que en el siglo XX cambió dónde se compraba un libro y quién lo compraba.
 
-El caso conductor es **Tomás Vidal**, un autor inventado que quiere autopublicar una novela corta. Ha pedido presupuestos ficticios de corrección, diseño, portada y difusión, y se pregunta: «¿Cuántos libros tengo que vender para no perder dinero?».
+El caso conductor es ficticio. Bastián Leiva atiende un quiosco heredado junto a una estación. En la trastienda encuentra una caja de libros de bolsillo de varias décadas y quiere montar un pequeño estante de segunda mano con un cartel: «Los libros baratos que acabaron con la buena literatura». Su hermana, profesora, le dice que el cartel debería decir lo contrario: «Los libros baratos que hicieron lectores a todos». Ninguno ha abierto la caja con cuidado. Vas a ayudarles a mirar los ejemplares y a escribir algo que se sostenga.
 
-Vas a producir `equilibrio.md` con una hoja: un **modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios**. Todas las cifras son inventadas. Esta clase no da cifras de ingresos habituales ni promete ninguno. La mayoría de los libros vende poco, y ese hecho conviene tenerlo presente al hacer cuentas.
+El producto se llamará `ficha-sello-bolsillo.md`: la ficha de un sello de bolsillo con su formato, precio relativo, canales de venta y catálogo inicial. «Relativo» es la palabra importante: un precio antiguo no significa nada si no lo comparas con algo de su época.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Identificar las distintas fuentes de ingreso ligadas a la escritura y cuán seguras son.
-2. Distinguir anticipo, regalía, margen de autopublicación e ingreso por actividades.
-3. Listar los costos de un libro, con y sin el valor de tu tiempo.
-4. Calcular el margen por ejemplar en varios formatos y canales.
-5. Calcular el punto de equilibrio y compararlo con escenarios de venta.
-6. Tomar decisiones de inversión con un límite de pérdida definido de antemano.
+1. Describir los rasgos materiales que definen un libro de bolsillo y por qué abaratan.
+2. Explicar la relación entre precio, tirada, margen y canal.
+3. Situar antecedentes y casos conocidos, desde las series del siglo XIX hasta las del siglo XX.
+4. Explicar qué cambió al vender libros en quioscos y estaciones.
+5. Distinguir entre popularización y pérdida de calidad con criterios observables.
+6. Comparar un precio histórico con una referencia de su tiempo y declarar la incertidumbre.
 
 ## Por qué importa
 
-Quien escribe suele enterarse de las cuentas tarde: cuando ya pagó una portada, firmó un contrato o imprimió quinientos ejemplares que esperan en una habitación. Hacer las cuentas antes no quita valor a la obra. Protege la economía personal y permite decidir con libertad si se quiere invertir sabiendo que quizá no se recupere.
+El bolsillo es un experimento histórico sobre una pregunta que sigue abierta: ¿qué pasa cuando un libro se vuelve muy barato y aparece donde la gente ya está? Hoy la repites con los libros electrónicos en oferta, las suscripciones y las ediciones gratuitas. Los argumentos de entonces, «así leerán más» y «así se leerá peor», vuelven con palabras nuevas.
 
-Las historias de éxito se cuentan más que los libros que venden unas decenas. Si tu plan solo funciona cuando todo va muy bien, no es un plan, es una apuesta.
+Para tu oficio importa además porque el formato de bolsillo sigue siendo una decisión de catálogo: cuándo sacar la edición económica, con qué cubierta, con qué precio, a quién comprarle o venderle los derechos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Anticipo | Pago adelantado de regalías | Reparte riesgo |
-| Regalía | Porcentaje sobre una base | Define ingreso por venta |
-| Margen propio | Precio menos costos por venta | Ingreso en autopublicación |
-| Costos previos | Se pagan antes de vender | Determinan el riesgo |
-| Punto de equilibrio | Ventas que recuperan costos | Permite decidir |
-| Otras actividades | Charlas, talleres, encargos | Suelen complementar |
+| Formato pequeño en rústica | Menos papel y encuadernación simple | Baja el costo por ejemplar |
+| Gran tirada | El costo fijo se reparte entre muchos | Permite precio bajo si se vende |
+| Canal cotidiano | El libro sale de la librería | Llega a compradores distintos |
+| Derechos de reedición | Se licencia el texto a otro formato | Crea un segundo mercado |
+| Debate de calidad | Precio y forma se asocian a valor | Influye en cómo se juzga un texto |
 
 ## La idea, paso a paso
 
-### Las fuentes de ingreso
+### Qué es un libro de bolsillo
 
-Quien escribe puede recibir dinero por varias vías. Las **regalías** de libros publicados por una editorial. El **margen** de los libros que autopublica. Los **derechos** licenciados a terceros. Las **actividades** como charlas, talleres, mentorías o textos por encargo. Los **apoyos** como becas, residencias o premios, cuando existen y se ganan.
+Un **libro de bolsillo** es una edición de formato reducido, ligera, normalmente en **rústica**, es decir, con cubierta de papel o cartulina flexible pegada al lomo, pensada para venderse a bajo precio. En inglés se habla de *paperback*, y dentro de él se distingue a menudo el formato de masas (*mass-market*), pequeño y de papel modesto, del formato mayor (*trade paperback*), de mejor factura y distribuido como los libros de librería.
 
-![Capas de ingresos de un autor: ventas de libros, derechos y licencias, actividades ligadas a la obra y apoyos como becas o premios](../../../assets/diagramas/clases/42-15-1.svg)
+No todo libro en rústica es de bolsillo. Muchas primeras ediciones de ensayo y narrativa salen en cartulina, a tamaño y precio medios. Lo que define el bolsillo es la combinación: formato contenido, precio bajo respecto de la edición normal y, por lo general, pertenencia a una serie.
 
-Las capas muestran que el libro es una fuente entre varias. La conclusión que sostiene es que un plan económico no debe descansar solo en ventas. Deja de valer si se interpreta como escalera segura: ninguna capa está garantizada y varias consumen el tiempo que necesitas para escribir.
+**Contraejemplo.** Un catálogo de exposición en tapa blanda, grande y con papel couché, es rústica, pero no es de bolsillo.
 
-### Anticipo y regalías
+### Por qué abarata
 
-Una editorial puede pagar un **anticipo**, que es dinero a cuenta de las regalías futuras. Si el libro genera regalías superiores al anticipo, se cobra la diferencia según las liquidaciones; si no, normalmente no se devuelve, salvo que el contrato diga otra cosa. Supuesto: anticipo de 1.000 y regalía de 1,2 por ejemplar. Hacen falta 834 ejemplares para que las regalías superen el anticipo. Hasta entonces, Tomás ha cobrado 1.000 y nada más por las ventas.
+El costo de un libro tiene una parte fija, que se paga una vez por edición (preparar el texto, diseñar, ajustar las máquinas), y una parte variable por ejemplar (papel, tinta, encuadernación). Reducir el tamaño y usar papel económico recorta la parte variable. Imprimir muchos ejemplares reparte la parte fija.
 
-El anticipo no es un premio ni un adelanto sin consecuencias: define cuánto arriesga cada parte. Lee también la base de la regalía, las reservas por devoluciones, los plazos y la cesión de derechos. La ley y el contrato mandan; no es asesoría legal.
+**Ejemplo ficticio.** Preparar una edición cuesta 2.000 unidades monetarias y cada ejemplar, 1. Con 1.000 ejemplares, cada libro cuesta 3. Con 20.000, cuesta 1,10. Ahora bien: si imprimes 20.000 y vendes 3.000, has gastado 22.000 para vender 3.000, más de 7 por ejemplar vendido. La tirada grande es una apuesta, no un ahorro automático.
 
-### Autopublicación
+A esto se suman los derechos. Si el texto está en dominio público, no hay regalías, aunque sí costos de edición. Si no lo está, hay que pagar al titular, habitualmente un porcentaje pequeño sobre un precio pequeño: se necesita volumen para que sume.
 
-En la autopublicación, tú pagas por adelantado y recibes lo que queda de cada venta después de la comisión y los costos. No hay anticipo; a cambio, controlas precio, formato y calendario. Las plataformas publican sus propias condiciones, que cambian; verifícalas en la fecha en que hagas las cuentas.
+### Antecedentes: barato antes del «bolsillo»
 
-![Comparación del riesgo económico entre publicar con una editorial y autopublicar un libro](../../../assets/diagramas/clases/42-15-3.svg)
+El libro barato no nació en el siglo XX. Ya viste los libritos populares de la Bibliothèque bleue y la Universal-Bibliothek de Reclam. En el siglo XIX, la colección de Tauchnitz vendía en el continente libros en inglés en formato portátil, y en Estados Unidos las **dime novels**, novelas de a diez centavos, como las que lanzó la casa Beadle hacia 1860, ofrecían relatos de aventuras en grandes cantidades. En Inglaterra hubo ediciones baratas vendidas en estaciones de ferrocarril.
 
-La comparación contrapone los dos repartos del riesgo. Sostiene que la elección no es solo de porcentaje: quien cobra más por ejemplar también paga más antes. Deja de valer cuando hay modelos híbridos o coediciones, donde hay que leer quién paga qué.
+En los años treinta, la alemana **Albatross**, con sede en Hamburgo, publicó libros en inglés para el continente con un formato proporcionado, diseño limpio y cubiertas de colores según el género. Varias de sus soluciones se reconocen en lo que vino después. Esto te muestra que casi ninguna de las piezas del bolsillo moderno era inédita; la novedad estuvo en combinarlas y en la escala.
 
-### Desconfía de cobrar por publicar
+### Penguin y el bolsillo británico
 
-Hay empresas que se presentan como editoriales y cobran a quien escribe. No todo servicio pagado es un engaño: una corrección o un diseño contratados con transparencia son servicios normales. La señal de alarma es pagar mucho por promesas de distribución y ventas que no se concretan, o ceder derechos amplios por algo que tú ya pagaste. Pide el detalle por escrito, referencias comprobables y condiciones para recuperar los derechos.
+En 1935, Allen Lane lanzó los primeros **Penguin**, con la intención declarada por la casa de poner libros de calidad al alcance de todos a precio bajo. Cada uno costaba seis peniques y las cubiertas se distinguían por color: naranja para la ficción, azul para la biografía y verde para el policial, según la cronología de la empresa. El primer grupo incluía a autores como Ernest Hemingway y Agatha Christie.
 
-### Los costos de un libro autopublicado
+Lo llamativo del caso no es solo el precio. Los primeros títulos eran en buena parte reediciones de libros que ya habían tenido vida en tapa dura, de modo que el riesgo literario estaba reducido. La cubierta sobria apostaba a distinguirse de la literatura barata de portadas chillonas. Y la venta salió de las librerías hacia tiendas generales.
 
-Los principales: corrección, edición de contenido, diseño y maquetación, portada, identificadores y registros, impresión de pruebas, ilustraciones o permisos, difusión y, si imprimes por adelantado, la tirada. Algunos se pueden hacer a mano; el resultado puede resentirse y cuesta horas.
+Muchos editores y libreros de la época dudaron de que a ese precio se pudiera ganar dinero o temieron que perjudicara al libro caro. La duda era razonable: el margen por ejemplar era mínimo. El modelo solo cerraba con ventas muy altas.
 
-Para Tomás, supuestos: corrección 450, diseño y maquetación 250, portada 200, identificadores y registro 50, difusión inicial 150. Total: 1.100. Pide presupuestos reales y anota quién los dio y cuándo.
+### Pocket Books y el mercado estadounidense
 
-### Tu tiempo también cuesta
+En 1939, en Estados Unidos, Robert de Graff lanzó **Pocket Books**, libros pequeños a veinticinco centavos. Su aporte más comentado fue el canal: además de librerías, se distribuyeron en quioscos, farmacias, estaciones y tiendas, apoyándose en las redes que ya repartían revistas. En un país donde las librerías eran escasas fuera de las ciudades, ese cambio ampliaba de verdad los puntos de contacto.
 
-Escribir un libro puede llevar cientos de horas. Puedes excluirlas del modelo de equilibrio en efectivo y aun así anotarlas. Supuesto: 400 horas a un valor de referencia de 5 serían 2.000. No es un pago que alguien deba hacerte: es una forma de mirar cuánto de tu trabajo estás invirtiendo y decidir si lo quieres hacer por placer, por trayectoria o por dinero. Presenta dos modelos, en efectivo y con tiempo, y no los mezcles.
+Las cubiertas se hicieron ilustradas y vistosas, porque en un expositor de revistas el libro compite a golpe de vista. Surgieron otras colecciones de bolsillo que siguieron el modelo, y ciertos géneros, el policial, el western, la novela romántica y la ciencia ficción, encontraron allí una salida masiva. Algunas obras se publicaron directamente en bolsillo, sin edición previa en tapa dura.
 
-### Margen por ejemplar
+### La guerra y los libros de soldado
 
-El margen es lo que queda de cada venta después de la comisión, la impresión o la entrega y otros costos ligados a la venta. En papel bajo demanda, supuesto: PVP 14, retención de la plataforma del 40 %, 5,6, e impresión de 3,4. Margen: 14 menos 5,6 menos 3,4, igual a 5. En digital, supuesto: precio 5, retención 30 %, 1,5; margen 3,5.
+Durante la Segunda Guerra Mundial, en Estados Unidos, el programa de las **Armed Services Editions** produjo ediciones compactas y apaisadas de una amplia variedad de títulos para las tropas. Eran gratuitas para el soldado y cabían en el bolsillo del uniforme. El programa mostró que se podían fabricar y distribuir libros en cantidades enormes, y acostumbró a muchas personas a tener uno a mano.
 
-Si hay impuesto incluido en el precio, réstalo antes. Si la comisión cambia por tramo de precio o país, usa la que corresponda.
+Hay que medir lo que se le atribuye. Es razonable pensar que contribuyó a difundir el hábito; decir que creó al lector de bolsillo de posguerra exige datos que separen ese efecto del aumento de la escolaridad y de los ingresos en los mismos años.
 
-### El punto de equilibrio
+### Francia, España y América Latina
 
-Se calcula dividiendo los costos previos por el margen por ejemplar. En papel: 1.100 entre 5 son 220 ejemplares. En digital: 1.100 entre 3,5 son 314,3, y como no se vende una fracción, 315. Siempre redondea hacia arriba.
+El formato se extendió con nombres propios. En Francia, **Le Livre de Poche**, lanzado en 1953, se volvió casi sinónimo del género. En el mundo hispano ya existía **Austral**, desde 1937, y en 1966 Alianza Editorial inició **El libro de bolsillo**, conocido por sus cubiertas diseñadas por Daniel Gil, que demostraron que lo barato podía ser visualmente audaz. En Chile, los **Minilibros** de Quimantú, que viste antes, llevaron clásicos a los quioscos a comienzos de los años setenta.
 
-![Secuencia para calcular el punto de equilibrio de un libro: listar costos, fijar precio, calcular margen por canal, dividir y probar escenarios](../../../assets/diagramas/clases/42-15-2.svg)
+Fíjate en las diferencias. Algunas series nacieron de empresas comerciales, otras de un proyecto estatal. Algunas publicaron sobre todo géneros populares; otras, clásicos y ensayo para estudiantes universitarios. «El bolsillo» no fue un solo fenómeno.
 
-La secuencia obliga a fijar costos y precio antes de la cuenta. Sostiene que el número solo tiene sentido junto a escenarios de venta. Deja de valer cuando los costos suben con las ventas de forma no lineal, por ejemplo al contratar difusión cada cierto volumen.
+### El quiosco como librería
 
-### Mezcla de formatos
+Vender en quioscos cambia más que la dirección. El comprador no entra a buscar un libro: pasa por delante. La decisión es rápida y depende de la cubierta, el título, el precio y la sorpresa. El vendedor no aconseja. Y el espacio es pequeño, así que cada libro permanece poco tiempo antes de que llegue el siguiente.
 
-Pocas veces vendes solo un formato. Si supones que el 60 % de las ventas será en papel y el 40 % digital, el margen medio es 0,6 por 5 más 0,4 por 3,5, es decir 4,4. El equilibrio es 1.100 entre 4,4, 250 ejemplares. La mezcla es un supuesto que puede fallar: prueba 80/20 y 20/80 y mira cuánto cambia.
+De aquí se derivan decisiones: cubiertas que se lean a dos metros, novedades frecuentes, precios redondos, series numeradas que inviten a volver. Y un sistema de **devolución** heredado de las revistas. En varios mercados fue habitual que el vendedor arrancara y devolviera solo la cubierta de los ejemplares no vendidos y destruyera el resto, porque transportar el libro entero costaba más que su valor. Por eso algunas ediciones advierten que un ejemplar sin cubierta no debe venderse.
 
-### Cómo leer un presupuesto
+![Secuencia de cinco pasos por los que un título publicado en tapa dura llega a una edición de bolsillo vendida en muchos puntos](../../../assets/diagramas/clases/42-15-1.svg)
 
-Un presupuesto útil dice qué se entrega, en qué plazo, cuántas revisiones incluye, qué pasa si el texto crece y cómo se paga. «Corrección: 450» no basta: puede ser ortotipográfica, de estilo o ambas, y el precio puede depender de la extensión. Pide lo mismo a dos o tres proveedores y compara alcances antes que cifras. Un presupuesto mucho más barato que los demás puede excluir pasos que tendrás que pagar después.
+La secuencia resume el recorrido habitual de un título que ya tuvo una primera edición. Permite ver que el bolsillo es a menudo una segunda vida, con otro precio y otro canal. No vale para las obras publicadas directamente en bolsillo ni para mercados donde la primera edición ya es en rústica, y el último paso depende de acuerdos comerciales que cambian.
 
-Pide también muestras del trabajo y condiciones sobre los derechos. La persona que diseña la portada puede conservar derechos sobre la imagen; aclara para qué usos puedes emplearla, incluidas la publicidad y otras ediciones. Déjalo por escrito.
+### La fábrica detrás del precio
 
-### Qué se puede ahorrar y qué no
+Un precio bajo se decide antes de imprimir. El papel de bolsillo suele ser ligero y con más lignina que el de una edición cuidada, por lo que amarillea y se vuelve quebradizo con los años. La cubierta se pega al lomo con adhesivo sobre los pliegos cortados, sin costura, de modo que un ejemplar muy abierto pierde hojas. Los márgenes se estrechan y el cuerpo de letra se reduce para meter el texto en menos páginas. Cada una de estas decisiones ahorra algo y cuesta algo al lector.
 
-No todo ahorro es igual. Una difusión más pequeña reduce el costo sin dañar el libro. Saltarse la corrección puede costar reseñas negativas y lectores que no vuelven. Una portada hecha sin criterio puede hacer que nadie mire la ficha. Ordena los gastos por lo que le pasa al lector si desaparecen. Lo que protege la lectura se recorta al final; lo que solo embellece la campaña, al principio.
+La impresión en rotativas, pensada para periódicos y revistas, permitió producir muy deprisa. Ajustar el número de páginas a múltiplos que la máquina aprovechara bien influyó incluso en la extensión de algunos textos: a un autor de encargo se le podía pedir un original de tamaño preciso, y a una obra larga se le podía recortar o repartir en dos tomos. Cuando encuentres una edición barata antigua, compara su extensión con la de una edición completa antes de dar el texto por íntegro.
 
-También puedes repartir en el tiempo: publicar primero en digital y bajo demanda, y decidir la tirada o la edición especial cuando haya datos propios de ventas.
+Este punto tiene consecuencias de conservación. Las bibliotecas tardaron en guardar con interés los libros de quiosco, que además envejecen mal. Muchos se perdieron, y lo que queda es una muestra incompleta. Si vas a estudiar un género que vivió en bolsillo, cuenta con huecos en los catálogos y busca colecciones privadas y de aficionados, que a veces conservan lo que las instituciones no reunieron.
 
-### Trueques y colaboraciones
+### Quién leía bolsillos
 
-Muchos autores intercambian trabajo: yo maqueto tu libro, tú corriges el mío. Puede ser justo si ambas partes saben qué reciben, con plazos y alcance escritos. Deja de serlo cuando una parte trabaja por una promesa vaga o por «visibilidad». Anota el trueque como costo a valor de referencia en el modelo con tiempo, porque las horas que das no están libres para escribir.
+Es tentador dibujar un único lector: el obrero en el tren o el estudiante sin dinero. La realidad fue más variada. Compraron bolsillos personas con recursos que querían llevar un libro de viaje, jóvenes que empezaban su biblioteca, profesores que necesitaban que toda una clase tuviera la misma edición, lectores de géneros que consumían varios títulos al mes.
 
-### Margen según canal
+La **adopción escolar y universitaria** fue un motor importante: un libro barato, disponible y con la misma paginación para todos facilita trabajar en el aula. En los años de expansión de las universidades, varias colecciones de bolsillo de ensayo y clásicos vivieron en buena parte de esa demanda. Allí el formato cambió una práctica: se volvió normal subrayar y anotar el propio ejemplar, porque su pérdida de valor importaba poco.
 
-El mismo libro puede dejar cifras distintas según dónde se venda. Con datos inventados para Tomás: en la tienda en línea, 5 en papel; en venta directa en una presentación, 14 menos 3,4 de impresión menos 3 % de comisión, unos 10,18, si no tiene que pagar puesto ni envío; en una librería a la que deja ejemplares en consignación con un 40 % de descuento, 14 menos 5,6 menos 3,4, 5, y solo cobrará los que se vendan. Cada canal exige un esfuerzo distinto, que también entra en la decisión.
+Para saber quién leía una colección necesitas indicios concretos: publicidad, puntos de venta, encuestas de época si existen, testimonios, registros de bibliotecas, marcas en ejemplares usados. Cada uno alcanza a una parte. Declara a quién deja fuera tu indicio. Un sello en la primera página que indica una librería universitaria habla de ese ejemplar, no de toda la tirada.
 
-### Precio y demanda
+### El expositor y la decisión del comprador
 
-Subir el precio aumenta el margen por ejemplar y baja el número de ejemplares que necesitas, pero puede reducir las ventas. Con precio 16 en papel, el margen supuesto pasa a 6,2 y el equilibrio en efectivo a 178. No sabes si vendrán 178 compradores a 16 cuando 220 a 14 ya era incierto. Calcula el equilibrio a dos o tres precios y pregunta cuál es más plausible. La clase de elasticidad mostró que esa respuesta casi nunca se conoce con seguridad.
+El mueble giratorio de libros pequeños cambió el modo de exhibirlos. En una estantería de librería se ve sobre todo el lomo; en un expositor, la cubierta de frente. Eso desplaza el peso del diseño hacia la portada y obliga a que el título y el nombre del autor se lean rápido. También limita lo que cabe: el expositor tiene pocas posiciones y compiten en él los títulos que rotan.
 
-### Comisión por tramos y monedas
+La consecuencia para el catálogo es que un libro de venta lenta difícilmente encuentra sitio en ese canal, por bueno que sea. Las librerías, en cambio, pueden tenerlo años en el fondo. Un editor que quiera ambas cosas puede publicar dos presentaciones o repartir su catálogo: unos títulos pensados para el paso y otros para quien viene a buscar. Esa segmentación es la que explica por qué en una misma colección conviven cubiertas vistosas y sobrias.
 
-Algunas plataformas aplican porcentajes distintos según el rango de precio, y cobran además por la entrega de archivos pesados. Si vendes en varios países, el precio se convierte y la liquidación llega en otra moneda, con comisiones bancarias. Revisa las condiciones vigentes en la fecha de tus cuentas y anota de dónde salió cada número. Un tramo mal elegido puede convertir un margen de 3,5 en uno mucho menor.
+### Traducir y abreviar
 
-### Los ejemplares que no se venden
+El bolsillo se llenó de traducciones. Algunas eran nuevas y firmadas; muchas reutilizaban versiones antiguas y libres de pago, y otras se hacían deprisa. Hubo además ediciones **abreviadas** para ajustar el libro a un número de páginas. Abreviar no es en sí un engaño si se declara: una adaptación para jóvenes puede ser un buen trabajo. El problema aparece cuando la cubierta promete la obra y el interior entrega un resumen sin avisarlo.
 
-Si imprimes 500 y vendes 207, quedan 293. Ocupan espacio, se dañan y a veces terminan regalados. Si los valoras a lo que costaron, son unos 762 de dinero inmovilizado, a 2,6 cada uno. Regalarlos puede servir a la difusión si tienen destinatarios concretos; guardarlos por si acaso no es un plan. Antes de imprimir, escribe qué harás con los sobrantes.
+Tienes herramientas sencillas para detectarlo: compara el número de capítulos, el comienzo y el final, y la extensión aproximada en palabras con una edición de referencia. Busca en los créditos palabras como «versión», «adaptación» o «selección». Y si vas a publicar un texto recortado, dilo en la cubierta y en la página de créditos, con el nombre de quien adaptó.
 
-### Ingresos que llegan despacio
+### Precio fijo, descuentos y políticas
 
-Un libro puede vender poco y constante durante años. Ese flujo lento cambia la pregunta: no solo cuántos ejemplares, sino en cuánto tiempo. Con margen 4,4 y 1.100 de costos, 10 ventas al mes recuperan en 25 meses; 3 al mes, en más de 83. El plazo que aceptas define qué escenario es aceptable. Los ritmos de venta reales cambian, así que revisa la cuenta cada cierto tiempo.
+El precio de un libro barato depende también de las reglas de venta. En algunos países existe **precio fijo** del libro: la editorial fija el precio al público y los vendedores solo pueden descontar dentro de límites. En otros el precio es libre y las grandes superficies o las tiendas en línea pueden vender muy por debajo, a veces como reclamo. Estas reglas han cambiado y varían: no traslades lo que ocurre en un país a otro, y verifica la norma vigente antes de afirmarla.
 
-### Varios libros, una sola economía
+El efecto se ve en la estrategia. Donde hay descuentos agresivos, la diferencia entre la edición cara y la barata puede estrecharse, y el bolsillo pierde parte de su sentido. Donde el precio es fijo, la edición de bolsillo es la principal manera legítima de abaratar un título.
 
-Un autor con varios títulos puede compensar unos con otros, y la publicación de uno nuevo puede mover ventas de los anteriores. No lo des por hecho: mídelo mirando las ventas de los libros viejos antes y después. Llevar una hoja por título y una de resumen permite ver qué parte de tu actividad paga y cuál es inversión o afición, sin que un éxito oculte las pérdidas.
+Ten presente, por último, que estas ventas en el punto de paso dejaban poco rastro escrito. Muchas cuentas de quioscos no se conservaron, de modo que para medir su alcance suele haber que apoyarse en datos de las editoriales, que informan de lo enviado, y en testimonios. Escribe siempre de cuál de las dos fuentes sale cada cifra.
 
-### Separar las cuentas
+### Los derechos y la segunda edición
 
-Guarda por separado el dinero y los comprobantes de la actividad de escritura, aunque sea con una hoja y una cuenta aparte si tu situación lo permite. Sabrás qué costó cada libro, podrás declarar ingresos y no descubrirás al final del año que gastaste mucho más de lo que recordabas.
+Cuando la casa que publicó en tapa dura no tenía colección de bolsillo, podía **licenciar** el texto a otra: la segunda editorial pagaba un anticipo y regalías por publicar en ese formato. El ingreso se repartía entre la primera editorial y el autor según su contrato. En ciertos momentos esas licencias se convirtieron en una fuente decisiva de ganancias y se disputaron en subastas.
 
-### Salud, tiempo y expectativas
+La editorial original tenía que decidir además cuándo permitirlo. Una edición barata demasiado pronto compite con la cara; demasiado tarde, pierde la conversación que rodea al libro. Con el tiempo muchos grupos crearon sus propias colecciones de bolsillo para retener el segundo mercado dentro de la casa.
 
-La economía del autor incluye descanso y atención. Planificar charlas, redes, envíos y ventas además de escribir puede agotarte. Decide qué actividades harás y cuáles no, aunque las segundas pudieran rendir algo. No publicar en cada canal no es un error si es una elección consciente.
+### El bolsillo como segunda lectura del catálogo
 
-### Contratos que afectan la economía
+Publicar en bolsillo obliga a una casa a releer su propio fondo. Tiene que decidir qué libros merecen otra vida, cuáles la tendrán por demanda escolar, cuáles por la fama repentina de una adaptación al cine o de un premio y cuáles se quedarán como están. Esa elección es una forma de crítica: lo que pasa al formato barato suele permanecer disponible mucho más tiempo y llega a manos de quienes estudian, de modo que influye en qué obras se siguen leyendo.
 
-Algunas cláusulas cambian las cuentas más que el porcentaje. La duración y el territorio de la cesión determinan cuánto tiempo no puedes usar la obra de otra forma. Las opciones sobre libros futuros pueden obligarte a ofrecer el siguiente antes de buscar otra casa. Las cláusulas de no competencia limitan qué puedes publicar. Las condiciones de reversión dicen cuándo recuperas los derechos si el libro deja de venderse. Ninguna aparece en el margen por ejemplar, pero todas pueden valer mucho o costar mucho. Léelas despacio y pide asesoría legal cuando lo que está en juego lo justifique.
+También es el momento de corregir. Una reedición permite enmendar erratas, actualizar un prólogo o revisar una traducción. Muchas veces no se hace por ahorrar, y la edición barata arrastra durante décadas un error de la primera. Si trabajas en una reedición, reserva tiempo y presupuesto para comparar pruebas, y anota en los créditos qué se revisó.
 
-### Liquidaciones y comprobación
+Por último, el nuevo formato pide nueva cubierta y nuevo texto de contraportada, pensados para alguien que no conoce el libro. Lo que funcionó para un estreno, una apuesta por la novedad, deja de servir años después. La pregunta pasa de «¿por qué leerlo ahora?» a «¿por qué sigue valiendo la pena?».
 
-Cuando publicas con editorial, recibirás liquidaciones. Revisa que indiquen ejemplares vendidos, devueltos, precio base, porcentaje, anticipo pendiente y reservas. Si algo no cuadra, pregunta por escrito y con respeto. Conserva todas: con varios periodos verás cuánto tardan en llegar las devoluciones y cuándo se libera la reserva. Si el contrato prevé auditoría, debes conocer sus condiciones y sus costos.
+Esa pregunta no tiene una respuesta automática. Un libro puede haber envejecido en sus datos o en su mirada sobre ciertas personas, y la casa debe decidir si lo reedita tal cual, con una nota que lo sitúe, o no lo reedita. Alterar el texto sin avisar no es una opción honrada, y las decisiones sobre cambios dependen además de la autoría y de los derechos.
 
-### El caso de la coautoría y la ilustración
+Para tu ficha, registra al menos una reedición de un título del sello y describe qué cambió respecto de la anterior: cubierta, paginación, prólogo o texto. Si no puedes comparar los dos ejemplares, dilo. La comparación directa entre ediciones es la evidencia más firme que tendrás, y suele revelar decisiones que ningún catálogo menciona, como una traducción sustituida, un apéndice suprimido o un cambio de cuerpo de letra para reducir páginas.
 
-Cuando un libro tiene coautores, ilustradora o traductor, el reparto de ingresos y de derechos se decide antes de publicar, por escrito. En una autopublicación, decide si la ilustradora cobra una suma fija, un porcentaje o ambos, sobre qué base y durante cuánto tiempo. Una suma fija entra en los costos previos y sube el equilibrio; un porcentaje reduce el margen por ejemplar. Con supuestos, una ilustración de 300 sube el equilibrio en efectivo de 250 a 319 ejemplares; un 10 % del margen lo sube a 278. No es cuestión de cuál conviene más en abstracto, sino de quién asume el riesgo y qué le parece justo a cada parte.
+### Lo que el precio dice y lo que no
 
-### Publicar gratis como estrategia
+Para comparar precios históricos no conviertas sin más a la moneda de hoy. Mira con qué competía ese dinero: una revista, una entrada de cine, un periódico, una cajetilla, una hora de salario. Un libro de seis peniques se presentaba como algo comparable a un gasto menor cotidiano; esa comparación explica más que cualquier conversión.
 
-Regalar un libro, un capítulo o un relato puede atraer lectores para obras posteriores. También puede no atraer a nadie que luego compre. Si lo haces, trátalo como un costo de difusión con un objetivo medible, por ejemplo cuántas personas se suscriben al boletín, y revisa después. No lo presentes como inversión segura.
+Si usas una equivalencia, declara año, país, fuente y método. Los índices de precios permiten estimar, pero la cesta de consumo ha cambiado tanto que el resultado es orientativo. Di «costaba aproximadamente lo mismo que» solo si puedes mostrar ambos precios.
 
-### Lo que no conviene calcular así
+![Cuatro cuadrantes que cruzan precio bajo o alto con tirada grande o pequeña para mostrar qué modelo es viable en cada caso](../../../assets/diagramas/clases/42-15-2.svg)
 
-Un libro académico que mejora una carrera, un libro que abre talleres o una obra que la persona necesita escribir no se miden solo con el equilibrio. Puedes anotar esos beneficios en un apartado cualitativo, sin convertirlos en números inventados. La decisión de publicar puede ser correcta aunque el modelo dé negativo, siempre que la pérdida esté dentro de lo que asumes y el beneficio que buscas sea claro para ti.
+La matriz cruza precio y tirada. Sostiene que el bolsillo de masas habita el primer cuadrante y que su fragilidad está en el volumen: si las ventas caen, se desliza al segundo, que casi nunca se sostiene. No es un modelo de costos completo; deja fuera los derechos, el descuento al vendedor, las devoluciones y las subvenciones.
 
-### Revisar el modelo con los primeros datos
+### Popularización y calidad
 
-A los tres y seis meses compara supuestos y realidad: costos efectivos, precio, mezcla de formatos, margen que llegó, ejemplares vendidos. Si la mezcla fue 20/80 en lugar de 60/40, el margen medio bajó a 3,8 y el equilibrio subió a 290. Actualiza la hoja sin borrar la versión inicial. Lo que aprendas será más útil para tu próximo libro que cualquier promedio ajeno.
+El debate acompañó al bolsillo desde el principio. Unos celebraron que libros antes caros llegaran a estudiantes y trabajadores. Otros temieron que se trivializara la lectura, que la cubierta vendiera más que el texto y que las librerías sufrieran. Para pensarlo sin consignas, separa cuatro cosas: el **objeto** (papel, cola, letra), el **texto** (íntegro o recortado, traducción), la **selección** (qué se publica) y el **contexto de lectura**.
 
-### Cuándo detener la inversión
+Un bolsillo puede fallar en el objeto, con páginas que se desprenden, y ser impecable en el texto. Puede traer una traducción excelente o una abreviada sin aviso. El catálogo de una misma colección puede juntar un clásico y una novela escrita en pocas semanas. Juzgar «el bolsillo» en bloque no tiene sentido.
 
-Fija de antemano un punto de salida: si tras seis meses no llegas a un número de ventas, no gastas más en difusión pagada. Seguir gastando para recuperar lo ya gastado es un error común, porque lo gastado no vuelve y cada nueva suma debe justificarse sola.
+![Comparación entre abaratar el objeto manteniendo el texto y empeorar el contenido o la edición para bajar costos](../../../assets/diagramas/clases/42-15-3.svg)
 
-### Conversar con la familia
+La comparación distingue dos maneras de bajar costos. Permite concluir que el precio bajo no obliga a empeorar el texto. Deja de ser suficiente cuando el ahorro en el objeto afecta a la lectura misma, por ejemplo con una letra tan pequeña que muchos no pueden leerla: ahí la frontera entre ambos lados se borra y la accesibilidad entra en el juicio.
 
-Cuando publicar afecta el presupuesto del hogar, habla de las cifras antes de gastar: cuánto se invertirá, cuánto puede perderse y cuándo se revisa. Una conversación breve evita reproches después y también ayuda a repartir tareas, como los envíos o las ferias.
+### El juicio a un libro de bolsillo
 
-### Vender en persona
+Un episodio muestra que el precio también importa en los conflictos legales. En 1960, en el Reino Unido, Penguin fue procesada por publicar una edición íntegra de *El amante de lady Chatterley*, de D. H. Lawrence, y fue absuelta. Parte de la discusión giró en torno a que una edición barata pondría el libro al alcance de lectores que antes no lo tenían. Es un ejemplo de cómo el formato puede convertir un texto ya conocido en asunto público, y se enlaza con la historia de la censura.
 
-Las ferias, presentaciones y mercados permiten vender directamente y conocer lectores. También cuestan: inscripción, transporte, material, horas y a veces una comisión. Antes de inscribirte, calcula cuántos ejemplares cubren el gasto, como en la clase anterior, y cuántos has vendido realmente en eventos parecidos. Si no tienes historia, asume pocos. Una feria puede valer por los contactos aunque no cubra su costo, siempre que lo decidas sabiendo cuánto pagas por ellos.
+### Efectos en autores y géneros
 
-Lleva registro de qué se vendió, a qué precio y con qué medio de pago. Cuenta los ejemplares al salir y al volver: la diferencia debe coincidir con lo cobrado más los regalados.
+El bolsillo de alta rotación creó demanda de textos nuevos. Muchos escritores vivieron de entregar novelas a ritmo rápido, a veces con seudónimo y pago fijo. De ese sistema salieron obras olvidables y también autores que hoy se estudian con atención, sobre todo en el policial y la ciencia ficción. La crítica tardó en mirarlos, en parte porque el formato marcaba un estatus.
 
-### Preventas y micromecenazgo
+También se consolidó la idea del libro como objeto desechable, que se presta, se deja en un tren o se cambia en un puesto de segunda mano. Ese circuito de usados amplió la lectura sin que las estadísticas de venta lo registraran.
 
-Algunas personas financian un libro antes de imprimirlo, con preventas o campañas de aportes. Reduce el riesgo si la meta cubre los costos y se entrega lo prometido. Cuenta las comisiones de la plataforma, el costo de las recompensas, el envío y los impuestos que correspondan, y deja margen para atrasos. Si no llegas a la meta, debe estar claro qué ocurre con el dinero. Las reglas cambian por plataforma y país; verifícalas. Una campaña exitosa también es una promesa que hay que cumplir.
+### Qué pasa con el formato hoy
 
-### Cuando varios libros comparten costos
-
-Si escribes una serie, algunos gastos sirven para varios: la línea gráfica, el diseño de la colección, el aprendizaje de la maquetación. Puedes repartirlos entre los volúmenes previstos, pero solo si realmente vas a publicarlos. Con el primero, haz la cuenta como si fuera el único; si el segundo no llega, el primero no debe parecer más barato de lo que fue.
-
-### El valor de revisar antes de publicar
-
-Gastar menos en corregir puede salir caro si hay que rehacer el libro después. Cambiar el interior obliga a subir archivos, pedir pruebas y, si imprimiste, deja ejemplares con errores. Reserva una pequeña suma para imprevistos, por ejemplo una parte de los costos previos, y decláralo como tal. Si no la usas, mejor.
-
-### Una última comprobación
-
-Antes de dar por bueno el modelo, hazte cuatro preguntas. ¿De dónde sale cada cifra? ¿Qué pasa si vendo la mitad de lo previsto? ¿Puedo pagar esa pérdida? ¿Qué haré si el libro tarda un año en recuperarse? Si alguna no tiene respuesta, el modelo aún no sirve para decidir, por preciso que parezca.
-
-### Registrar lo que aprendes sobre tus lectores
-
-Cada publicación deja información: por dónde llegaron las ventas, qué acciones se notaron, qué preguntaron los lectores. Anótala junto a las cuentas, sin guardar datos personales que no necesites ni autorización tengas para usar. Con dos o tres libros, tus propios escenarios dejan de ser adivinanzas y se convierten en rangos con algo de base. Es la única referencia de ventas que de verdad se parece a ti, porque refleja tu género, tu alcance y tu manera de difundir.
-
-### Ofertas de dinero que piden prisa
-
-Quien tiene un manuscrito recibe propuestas: paquetes de publicación, campañas de visibilidad, concursos con cuota, inclusiones en catálogos. Antes de pagar, pide por escrito qué se entrega, cuándo, cómo se comprobará y qué ocurre si no se cumple. Busca opiniones de personas que ya hayan contratado y desconfía de garantías de ventas, porque nadie controla lo que compra el público. La urgencia artificial, como una oferta que vence hoy, es razón para esperar. Si la propuesta es buena, soportará una semana de preguntas.
-
-Mete en tu modelo lo que cuesta y lo que cambia en ventas según tus propios datos, no según su promesa. Si para recuperar ese pago necesitas vender el triple de lo que has vendido antes, ya tienes la respuesta.
-
-### Modelo conservador antes que modelo bonito
-
-Cuando dudes entre dos supuestos, usa el que empeora el resultado y anota el otro como posibilidad. Si aun así el proyecto es asumible, decides con tranquilidad. Si solo es asumible con los supuestos favorables, todos tienen que cumplirse a la vez, y eso es poco probable. Este hábito no es pesimismo: es evitar que una cadena de pequeñas esperanzas se convierta en una deuda.
-
-### Dónde guardar la versión final
-
-Conserva la hoja, los presupuestos y los contratos en una misma carpeta con fecha, y una copia en otro lugar. Dentro de un año querrás saber qué supusiste y qué ocurrió, y esa comparación solo existe si la versión inicial no se sobrescribió con la corregida.
-
-### Cuando la editorial pide una contribución
-
-A veces una editorial propone que el autor compre una cantidad de ejemplares o aporte parte de la producción. Puede haber razones legítimas en proyectos de tirada corta, pero cambia la economía por completo: ese pago pasa a ser un costo tuyo y debe entrar en el modelo. Calcula cuántos ejemplares tendrías que vender para recuperarlo al margen que realmente recibirías, pregunta qué pasa con los que sobren y pide que todo conste en el contrato. Si no te dicen con claridad qué asume cada parte, detente.
-
-### Comparar dos caminos con la misma hoja
-
-Para decidir entre editorial y autopublicación, usa una sola hoja con dos columnas y los mismos escenarios de venta. En una columna, el anticipo, la regalía y ningún costo de producción; en la otra, los costos previos y el margen propio. Con datos de Tomás y el escenario de 180 ventas, la autopublicación deja −308; una oferta supuesta con anticipo de 300 y regalía de 1,2 deja 300, porque las regalías de 216 no superan el anticipo. Con 500 ventas, la primera da 1.100 y la segunda 600. El cruce depende de cuánto vendas, y eso no lo sabes. La tabla ayuda a ver qué apuesta haces.
-
-### Saber decir que no
-
-El modelo también sirve para rechazar. Puedes decidir no publicar todavía, no imprimir, no viajar a una feria o no firmar una cesión amplia. Cada negativa protege dinero, tiempo o derechos. Escribe la razón: cuando vuelva la tentación, podrás comprobar si las condiciones cambiaron o solo cambió tu ánimo. Un proyecto aplazado con un motivo claro puede retomarse con mejores datos, más lectores propios y un presupuesto que sí soporte el peor escenario que dibujaste.
-
-### Cuándo volver a hacer la cuenta
-
-Repítela cuando cambie un precio, una comisión, el costo de impresión o tu disponibilidad de tiempo. Un modelo de hace dos años describe condiciones que quizá ya no existen. Anota la fecha en la primera fila de la hoja para que cualquiera sepa a qué momento pertenece.
-
-### Una cifra, varias preguntas
-
-El punto de equilibrio no dice si venderás, ni cuándo, ni si el libro es bueno. Solo dice cuántas ventas devuelven lo gastado. Léelo siempre junto a esas tres preguntas que deja abiertas.
-
-### Con el tiempo incluido
-
-Sumando los 2.000 de horas a los 1.100, los costos son 3.100 y el equilibrio con margen 4,4 sube a 705 ejemplares. Muestra ambos números. El primero dice cuántos libros devuelven tu dinero; el segundo, cuántos pagarían además tu trabajo al valor que elegiste.
-
-### Imprimir una tirada
-
-Si en lugar de bajo demanda imprimes 500 ejemplares a 2,6, pagas 1.300 por adelantado, y con los otros costos son 2.400. Si vendes directamente a 12 con una comisión de pago del 3 %, cada ejemplar deja 11,64 y el equilibrio es 207 ejemplares. Parece mejor, pero ignora el esfuerzo de vender 207 en mano, el espacio y los 293 que quedarían. Y el ahorro de la tirada solo existe si los ejemplares salen.
-
-### Escenarios de venta
-
-Un número de equilibrio necesita compararse con ventas plausibles. Define tres escenarios con razones: bajo, central y alto. Supuesto: 60, 180 y 500 ejemplares. Con costos 1.100 y margen 4,4, los resultados son −836, −308 y 1.100. Solo el escenario alto recupera y gana. Si no puedes defender el alto con algo concreto, como lectores ya interesados, considéralo posible pero improbable.
-
-### La pérdida que puedes asumir
-
-Antes de gastar, escribe cuánto dinero puedes perder sin afectar tu vida. Si es menos que 1.100, no empieces con ese presupuesto: reduce costos, busca intercambios justos, publica solo digital o espera. Perder en un libro no es fracasar, pero endeudarse por él puede serlo.
-
-### Derechos, licencias y otros usos
-
-Un libro puede generar ingresos por traducción, audio o adaptación si alguien quiere licenciar esos derechos. Antes de firmar, revisa qué cedes, por cuánto tiempo, en qué territorios e idiomas y cómo se liquida. No cuentes con ello en el equilibrio. Si ocurre, es una mejora.
-
-### Actividades que acompañan al libro
-
-Una charla puede pagarse o no, y tiene costos de transporte y preparación. Supuesto: honorario de 150 con 40 de gastos, 110 netos, equivalentes al margen de 25 libros a 4,4. Un taller requiere preparar y convocar. Los encargos de texto pagan por trabajo y no por ventas. Estas actividades suelen ayudar más a sostener que las ventas, pero tampoco están garantizadas y quitan tiempo de escritura.
-
-### Becas, premios y apoyos
-
-Algunos países y organizaciones ofrecen becas de creación, residencias o fondos para publicar. Tienen bases, plazos y obligaciones, y no son seguros. Si ganas uno, anótalo como ingreso o reducción de costo del proyecto; no lo incluyas antes de tenerlo.
-
-### Impuestos y registros
-
-Los ingresos por escritura suelen tener obligaciones tributarias y a veces de seguridad social que dependen de tu país y situación. Guarda facturas, contratos y liquidaciones. Consulta a un profesional o al organismo competente; no es asesoría tributaria.
-
-### El flujo de caja
-
-Tomás paga la corrección en marzo y cobra la primera venta en julio. Las plataformas liquidan con plazos y algunas tienen mínimos de pago. Dibuja los meses con pagos y cobros: el equilibrio puede alcanzarse en teoría y aún faltar dinero mientras tanto.
+El bolsillo sigue vivo en muchos mercados, pero comparte su antiguo papel de opción barata con el libro electrónico y con la impresión bajo demanda. En algunos lugares el formato de masas ha retrocedido frente a la rústica de mayor tamaño. No des cifras ni anuncies su desaparición sin datos recientes del mercado que estudies; lo que ocurre en un país puede no ocurrir en otro.
 
 ## Ejemplo guiado
 
-### Caso: la novela de Tomás
+### La caja de Bastián
 
-Ficticio.
+Todo el caso es ficticio, incluidos los ejemplares.
 
-**Antes.** «La portada y la corrección me cuestan 650; vendo a 14, así que con 47 libros lo recupero». Error doble: faltan costos y 14 no es lo que le queda.
+Bastián separa cuatro libros y anota lo que ve.
 
-**Paso 1: costos.** 1.100 en efectivo.
+| Ejemplar | Rasgos | Precio impreso |
+| --- | --- | --- |
+| A | Novela policial, cubierta ilustrada, sin fecha | «10» |
+| B | Clásico, cubierta sobria, número 214 de serie, 1971 | «12» |
+| C | Novela de amor, sin cubierta | ilegible |
+| D | Ensayo, rústica cuidada, 1984 | etiqueta sobrepuesta |
 
-**Paso 2: margen.** Papel 5, digital 3,5.
+**Paso 1: no inferir de la cubierta.** La hermana da por bueno el B por sobrio y malo el A por ilustrado. Al abrirlos, el A trae el texto completo y declara traductora; el B no dice quién tradujo y salta de un capítulo quinto a un séptimo.
 
-**Paso 3: mezcla supuesta.** 60/40: 4,4.
+**Paso 2: leer las señales de canal.** El C no tiene cubierta y lleva en los créditos una advertencia sobre ejemplares así. Probablemente fue devuelto como no vendido y circuló igualmente. Es una inferencia: también pudo perder la cubierta por el uso. Bastián lo anota con ambas posibilidades y no lo pone a la venta.
 
-**Paso 4: equilibrio.** 250 ejemplares en efectivo; 705 con su tiempo.
+**Paso 3: el precio.** «10» no dice nada sin año ni moneda. El B es de 1971; para compararlo habría que encontrar el precio de un periódico de ese año en ese país. Queda pendiente.
 
-**Paso 5: escenarios.** 60, 180 y 500 ejemplares: −836, −308, 1.100.
+**Paso 4: el cartel.**
 
-**Paso 6: límite.** Puede perder hasta 600. El escenario bajo lo supera.
+Antes:
 
-**Paso 7: ajuste.** Pide intercambio de la portada por trabajo suyo, con acuerdo escrito, y reduce difusión; los costos en efectivo bajan a 800. Equilibrio: 182. El escenario bajo pierde 536, dentro del límite.
+> «Los libros baratos que acabaron con la buena literatura.»
 
-**Después.** «Publico primero en digital y bajo demanda, sin imprimir tirada. Si en seis meses vendo más de 120, reviso una edición propia».
+Después:
 
-### La hoja de Tomás
+> «Libros de bolsillo que se vendieron para llevar. Hay novelas populares y clásicos. Ábralos: algunos están muy bien hechos y otros no.»
 
-Su hoja tiene tres pestañas. En «costos», cada línea indica concepto, importe, quién lo presupuestó, fecha y si ya se pagó. En «margen», una fila por formato y canal con precio, retención, costo de entrega y resultado. En «escenarios», las ventas supuestas, la mezcla, el resultado y la comparación con el límite de 600. Una celda aparte muestra en texto la conclusión, para que quien la abra no tenga que interpretar fórmulas.
+El nuevo cartel no predica. Invita a la prueba que Bastián mismo hizo.
 
-Tomás comparte la hoja con una amiga que ha publicado antes. Ella pregunta por las pruebas impresas y el envío a presentaciones, que faltaban. Añade 40 y 60 como supuestos, así que los costos ajustados suben de 800 a 900 y el equilibrio pasa de 182 a 205. El escenario bajo, con 60 ventas, pierde 636, apenas por encima de su límite de 600. Recorta la difusión en 50 y vuelve a 850, con pérdida de 586 en el peor caso. La revisión de otra persona cambió la decisión más que cualquier cálculo refinado.
+### Segundo caso: decidir una edición económica
 
-### Caso breve: con editorial
+Una editorial ficticia vendió 2.500 ejemplares de una novela a 18 en un año. Estudia una edición de bolsillo a 8. Costo de preparación, 1.200; por ejemplar, 1,50; descuento al vendedor y distribución, 4 por ejemplar; regalías, 0,60. A la editorial le quedan 8 menos 4 menos 1,50 menos 0,60, es decir, 1,90 por ejemplar. Necesita vender unos 632 ejemplares para cubrir la preparación, sin contar devoluciones.
 
-Marina, ficticia, recibe una oferta con anticipo de 1.000 y regalía de 1,2 por ejemplar. No paga costos de producción. Pregunta sobre reservas, plazos, derechos audiovisuales y reversión. Sabe que probablemente no cobrará más que el anticipo y decide que la distribución y la edición le compensan.
+Si además el bolsillo quita 300 ventas de la edición cara, que dejaba digamos 5 por ejemplar, pierde 1.500 más y el punto de equilibrio sube a unos 1.422. La decisión no depende solo del precio bajo, sino de cuántos compradores nuevos atrae frente a cuántos desplaza. Esa cifra no se conoce de antemano: se estima con libros parecidos.
+
+### Tercer caso: rastrear un sello desde un solo ejemplar
+
+Imagina que Bastián halla un tomo de una colección ficticia llamada «Andén», sin fecha. En los créditos figuran una imprenta, una ciudad y el número 37. En las últimas páginas hay una lista de treinta y seis títulos anteriores. Con eso puede reconstruir bastante: el orden probable de aparición, los géneros que dominan y la relación entre autores extranjeros y locales.
+
+Debe ser cauto con tres cosas. La lista es un **anuncio**, y algún título anunciado pudo no publicarse. El número 37 no asegura que la serie siguiera. Y la ausencia de fecha se puede acotar, pero no resolver, con pistas: la dirección de la imprenta, un precio, un libro citado que sí tenga año conocido. Bastián escribe «posterior a tal año, porque anuncia una obra publicada entonces» y deja abierto el límite superior. Es una datación honrada y útil.
+
+Con el inventario en la mano, puede además preguntar en la biblioteca local si conservan otros tomos y anotar en la ficha cuántos ha visto con sus propios ojos y cuántos conoce solo por la lista.
 
 ## Práctica
 
-### Taller: tu modelo de equilibrio
+**Objetivo:** escribir `ficha-sello-bolsillo.md`.
 
-**Materiales.** Presupuestos reales o inventados, condiciones de plataformas con fecha, hoja de cálculo.
+**Materiales:** tres ejemplares de bolsillo de una misma colección, o sus registros en un catálogo de biblioteca; regla; cuaderno.
 
-**Tiempo.** 120 minutos.
+1. **Elegir el sello (10 min).** Anota por qué.
+2. **Formato (20 min).** Mide alto, ancho y grosor. Describe papel, cubierta y encuadernación.
+3. **Créditos (20 min).** Año, número de serie, traductor, imprenta, advertencias.
+4. **Precio relativo (40 min).** Busca el precio de lanzamiento y el de un bien de referencia del mismo año. Si no lo hallas, declara el vacío.
+5. **Canales (20 min).** Qué fuentes dicen dónde se vendía.
+6. **Catálogo inicial (30 min).** Los primeros diez títulos o los que puedas verificar.
+7. **Calidad (25 min).** Evalúa objeto, texto, selección y contexto por separado.
+8. **Redacción (30 min).** Entre 600 y 900 palabras.
 
-1. **Costos (25 min).** Lista con fuente y fecha.
-2. **Horas (10 min).** Estima y valora aparte.
-3. **Margen (25 min).** Por formato y canal.
-4. **Equilibrio (15 min).** Por formato y mezcla.
-5. **Escenarios (20 min).** Tres con razones.
-6. **Límite de pérdida (10 min).** Escrito.
-7. **Decisión (15 min).** Qué harás y cuándo revisarás.
+**Entregables:** `ficha-sello-bolsillo.md` y `precios-referencia.md`.
 
-**Entregables.** `equilibrio.md` y la hoja.
-
-**Contraste.** Pide a alguien que no conozca tu proyecto que busque costos ausentes. Anota lo que encuentre, aunque te incomode, y recalcula antes de decidir.
+**Verificación:** cada precio con año, país y fuente; cada afirmación sobre canales, documentada o marcada como inferencia.
 
 ## Ejercicios
 
-En cada ejercicio escribe la fórmula antes del número y señala qué supuesto, si cambiara, alteraría más la respuesta.
+**1. Fijo y variable.** Con preparación de 3.000 y costo por ejemplar de 2, calcula el costo unitario para 500 y 10.000 ejemplares.
+*Criterio:* muestras la operación y una advertencia sobre ventas.
+*Solución comentada:* 8 y 2,30; solo si se venden todos.
 
-### 1. Margen
+**2. Cubierta a dos metros.** Diseña dos cubiertas para el mismo libro: una para librería y otra para quiosco.
+*Criterio:* justificas cada diferencia por el comportamiento del comprador, sin engañar sobre el contenido.
 
-PVP 10, retención 40 %, impresión 2,5. Calcula.
+**3. Señales de calidad.** Define cinco observaciones que apliquen a cualquier edición barata.
+*Criterio:* cada una se contesta mirando el ejemplar.
+*Pista:* integridad, traductor, márgenes, encuadernación, erratas en diez páginas.
 
-**Criterio de aceptación:** pasos visibles. **Solución comentada:** 10 menos 4 menos 2,5, 3,5.
+**4. El librero escéptico.** Escribe la objeción de un librero de 1935 y una respuesta de la nueva serie.
+*Criterio:* ambas usan margen y volumen; ninguna caricaturiza.
 
-### 2. Equilibrio
+**5. Precio relativo.** Un libro costaba 3 cuando un periódico costaba 0,5. Hoy el periódico cuesta 2. ¿Qué puedes decir?
+*Solución comentada:* equivalía a seis periódicos; no puedes afirmar que hoy «equivale a 12» como valor real sin advertir que el periódico también cambió como referencia.
 
-Costos 900 y margen 4. ¿Ejemplares?
-
-**Criterio:** redondeo correcto. **Solución comentada:** 225.
-
-### 3. Anticipo
-
-Anticipo 600, regalía 0,9. ¿Cuándo superan las regalías el anticipo?
-
-**Criterio:** ejemplares enteros. **Solución comentada:** 600 entre 0,9, 666,7; a partir de 667.
-
-### 4. Mezcla
-
-Margen 6 y 2 con mezcla 25/75. Calcula el medio y el equilibrio con costos 1.200.
-
-**Criterio:** ponderación. **Solución comentada:** 3; 400 ejemplares.
-
-### 5. Escenarios
-
-Con tu modelo, di qué escenario pierde y cuánto. ¿Puedes asumirlo?
-
-**Criterio:** respuesta con cifra. **Pista:** compara con tu límite escrito.
+**6. ¿Cuándo sacar el bolsillo?** Propón un plazo para un libro premiado y otro para uno de venta lenta.
+*Criterio:* menciona canibalización, atención pública y existencias.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Equilibrio con el precio de venta | Se olvida la comisión e impresión | Usar margen |
-| Faltan costos | Solo se cuentan los grandes | Lista completa |
-| Un solo escenario optimista | Deseo de publicar | Tres con razones |
-| Contar el premio antes | Confianza | Solo ingresos confirmados |
-| Tiempo invisible | No se anota | Segundo modelo |
-| Imprimir por precio unitario | Ahorro aparente | Calcular sobrantes |
+| «El bolsillo se inventó en 1935» | Se toma un hito por origen | Mencionar antecedentes y decir qué fue nuevo |
+| Precio antiguo sin referencia | Se compara con la cartera actual | Usar un bien de la misma época |
+| Calidad deducida de la cubierta | Prejuicio de estatus | Examinar texto, traducción y objeto |
+| Tirada leída como venta | No se consideran devoluciones | Distinguir impreso, enviado y vendido |
+| «El bolsillo creó lectores» sin datos | Correlación tomada como causa | Considerar escolaridad e ingresos |
+| Punto de equilibrio sin canibalización | Se mira solo la edición nueva | Restar las ventas desplazadas |
 
-El error más caro es endeudarse por una tirada sin lectores identificados. El más común, confundir ingreso bruto con dinero que queda.
+El más grave para una editorial es el último: puede aprobar una edición que parece rentable y que reduce el ingreso total. El más grave para la historia es el primero, porque borra a quienes probaron las piezas antes.
 
 ## Autoevaluación
 
-**1. ¿Qué es un anticipo?**
+1. ¿Toda rústica es de bolsillo?
 
 <details><summary>Respuesta</summary>
 
-Un pago a cuenta de regalías futuras; según el contrato, normalmente no se devuelve si no se cubre.
+No. El bolsillo combina formato pequeño, precio bajo y, normalmente, serie; hay rústicas grandes y caras.
 
 </details>
 
-**2. ¿Por qué no se divide el costo entre el precio de venta?**
+2. ¿Por qué una tirada grande puede salir cara?
 
 <details><summary>Respuesta</summary>
 
-Porque de cada venta solo queda el margen, tras comisiones, impresión e impuestos.
+Porque el costo se gasta entero y el ingreso solo llega por lo vendido; los sobrantes encarecen cada venta real.
 
 </details>
 
-**3. ¿Para qué un segundo modelo con tiempo?**
+3. ¿Qué aportó Pocket Books según lo visto?
 
 <details><summary>Respuesta</summary>
 
-Para ver cuánto trabajo inviertes sin confundirlo con gasto en efectivo.
+Precio de veinticinco centavos y venta a través de quioscos, farmacias y otros puntos, apoyándose en la distribución de revistas.
 
 </details>
 
-**4. ¿Qué cambia al imprimir una tirada?**
+4. ¿Qué es la canibalización?
 
 <details><summary>Respuesta</summary>
 
-Se paga más por adelantado y se asume el riesgo de sobrantes.
+Ventas de una edición nueva que en realidad son ventas que habría tenido la anterior.
 
 </details>
 
-**5. ¿Cómo tratarías una beca no concedida?**
+5. ¿Por qué se arrancaban cubiertas?
 
 <details><summary>Respuesta</summary>
 
-No la incluyo; puede aparecer como escenario aparte, sin contar con ella.
+Para acreditar la devolución de ejemplares no vendidos sin pagar el transporte del libro entero.
 
 </details>
 
-**6. ¿Qué escribes antes de gastar?**
+6. ¿Qué cuatro dimensiones separas al juzgar calidad?
 
 <details><summary>Respuesta</summary>
 
-El máximo que puedo perder sin dañar mi economía.
+Objeto, texto, selección y contexto de lectura.
 
 </details>
 
-**7. ¿Promete el modelo cuánto ganarás?**
+7. ¿Qué enseña el juicio de 1960 sobre el formato?
 
 <details><summary>Respuesta</summary>
 
-No. Solo dice qué ventas recuperan los costos supuestos.
+Que una edición barata puede volver más público un texto y convertir su circulación en materia de disputa legal.
+
+</details>
+
+8. ¿Puedes afirmar que el bolsillo está desapareciendo?
+
+<details><summary>Respuesta</summary>
+
+No sin datos recientes del mercado concreto; puede retroceder un formato en un país y mantenerse en otro.
 
 </details>
 
@@ -445,81 +366,68 @@ No. Solo dice qué ventas recuperan los costos supuestos.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Anticipo | advance | Pago a cuenta de regalías. |
-| Regalía | royalty | Pago por venta o uso según contrato. |
-| Autopublicación | self-publishing | Publicar asumiendo costos y decisiones. |
-| Margen por ejemplar | unit margin | Lo que queda de cada venta. |
-| Punto de equilibrio | break-even point | Ventas que igualan costos. |
-| Impresión bajo demanda | print on demand | Imprimir al recibir el pedido. |
-| Licencia | license | Permiso de uso sin ceder la obra. |
-| Flujo de caja | cash flow | Entradas y salidas en el tiempo. |
+| Rústica | Paperback binding | Encuadernación con cubierta flexible pegada al lomo |
+| Bolsillo de masas | Mass-market paperback | Edición pequeña y económica de gran tirada |
+| Costo fijo | Fixed cost | Gasto que no depende del número de ejemplares |
+| Costo unitario | Unit cost | Costo total dividido por ejemplares |
+| Licencia de reedición | Reprint license | Permiso para publicar una obra en otra edición a cambio de pago |
+| Devolución | Returns | Ejemplares no vendidos que se devuelven o destruyen |
+| Canibalización | Cannibalization | Ventas que un producto quita a otro de la misma casa |
+| Punto de equilibrio | Break-even point | Ventas necesarias para no perder ni ganar |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** modelo de punto de equilibrio de un libro con costos, precio, margen y ejemplares necesarios.
+**Artefacto:** `ficha-sello-bolsillo.md` con formato, precio relativo, canales y catálogo inicial.
 
 Lista de verificación:
 
-- Costos con fuente o marcados como supuestos.
-- Margen por formato.
-- Equilibrio en efectivo y con tiempo.
-- Tres escenarios.
-- Límite de pérdida y decisión.
-- Sin promesas de ingresos.
+- [ ] Sello identificado con fecha de inicio y fuente.
+- [ ] Formato medido o descrito desde un ejemplar.
+- [ ] Precio comparado con una referencia de su época, o vacío declarado.
+- [ ] Canales apoyados en fuente.
+- [ ] Catálogo inicial verificado.
+- [ ] Juicio de calidad por dimensiones.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Usa el precio en lugar del margen o faltan costos |
-| Suficiente | Modelo correcto con supuestos |
-| Sólido | Además, mezcla, escenarios, flujo de caja y límite de pérdida |
+| Insuficiente | Opinión sobre el formato sin ejemplares ni fuentes |
+| Suficiente | Datos verificados y precio contextualizado |
+| Sólido | Además discute antecedentes, canal y límites del dato |
 
 ## Límites
 
-El modelo es tan bueno como sus supuestos. No predice ventas. Las condiciones de plataformas, contratos, impuestos y apoyos varían y cambian. No es asesoría legal, tributaria ni financiera personal. No dejes que las cuentas decidan el valor de tu obra; deciden cuánto arriesgar.
+No se estudia la producción industrial en detalle ni la economía completa de un sello. Los casos se concentran en el Reino Unido, Estados Unidos, Francia, España y Chile; hubo otras tradiciones de libro barato. Los precios citados son los que las series anunciaron en su lanzamiento y no deben trasladarse a otros mercados. Las condiciones de devolución y de licencia dependen del contrato y la ley aplicable; no es asesoría legal ni comercial.
 
-Si usas inteligencia artificial para calcular o redactar contratos, comprueba las fórmulas, no le entregues datos sensibles y declara el uso. Presenta la hoja con encabezados claros y sin depender del color.
+Si usas inteligencia artificial para obtener precios, tiradas o primeros títulos, verifícalos uno a uno: son los datos que más fácilmente se inventan. Declara el uso. Las cubiertas antiguas pueden tener derechos vigentes; fotografiarlas para estudiar no autoriza a reproducirlas en un producto. Y al diseñar una edición económica, no sacrifiques el tamaño de letra y el contraste que permiten leerla.
 
-### ¿Cuántos libros vende un autor?
+### Preguntas frecuentes
 
-No hay una cifra que sirva para todos. Usa comparables, tus propios lectores y escenarios, y declara la incertidumbre.
+**¿Un libro electrónico barato es un bolsillo digital?** Se parece en el precio y en el segundo mercado, pero cambian los costos, la propiedad del ejemplar y el canal. Úsalo como comparación, no como identidad.
 
-### ¿Cuento el precio de mi computadora?
-
-Si la compraste para otras cosas, no. Si la compras para publicar, puedes repartir una parte entre los libros previstos y declararlo como supuesto.
-
-### ¿Y si la editorial no paga anticipo?
-
-Entonces no tienes dinero asegurado por adelantado; tu riesgo en efectivo puede ser pequeño, pero el tiempo sigue invertido. Lee con cuidado lo que cedes a cambio.
-
-### ¿Debo mostrar mis cuentas a alguien?
-
-Ayuda que una persona de confianza las revise, sobre todo para detectar costos ausentes. Elige qué cifras compartes y protege los datos de contratos con cláusula de confidencialidad.
-
-### ¿Vale la pena publicar si no recupero?
-
-Puede valer por razones no económicas. Lo importante es saberlo antes y decidirlo.
+**¿Puedo vender libros de segunda mano sin cubierta?** Las advertencias de la editorial y la ley aplicable importan. Ante la duda, no los vendas y consulta.
 
 ## Fuentes
 
-- Contrato de edición y liquidaciones que te apliquen (sugerida, no consultada en esta versión).
-- Amazon KDP, ayuda sobre KDP Reports: tipos de informes, plazos de pago y diferencias entre estimaciones y pagos (oficial, consultada el 2026-12-26).
-- Draft2Digital, ayuda sobre informes: las gráficas son estimaciones y los informes de regalías son los reales (oficial, consultada el 2026-12-26).
-- Condiciones de precio, comisión e impresión de cada plataforma que uses (sugerida, no consultada en esta versión).
-- Ley de derecho de autor y normativa tributaria de tu país (sugerida, no consultada en esta versión).
+- Penguin Books, cronología de la compañía: inicio en 1935, precio, colores y primeros autores. (oficial, consultada el 2026-12-26) https://www.penguin.co.uk/company/about-us/company-history/company-timeline
+- Memoria Chilena, «Editora Nacional Quimantú (1971-1973)»: Minilibros y venta en quioscos. (oficial, consultada el 2026-12-26) https://www.memoriachilena.gob.cl/602/w3-article-3362.html
+- Kenneth C. Davis, *Two-Bit Culture: The Paperbacking of America*: historia del bolsillo en Estados Unidos. (sugerida, no consultada en esta versión)
+- Hans Schmoller y estudios sobre Penguin y Albatross: antecedentes de formato y diseño. (sugerida, no consultada en esta versión)
+- Robert Escarpit, *La revolución del libro*: efectos del libro de gran difusión. (sugerida, no consultada en esta versión)
+- Martyn Lyons, *Books: A Living History*: panorama de formatos populares. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Se une a Autor profesional y negocio, a Autopublicación y plataformas online y a la Historia de los derechos de autor.
+Esta clase continúa Edición moderna: colecciones y bolsillo y usa lo visto en Edición en el siglo XX: grandes casas sobre fondo y derechos. Se conecta con Cadena de suministro, distribución y ventas por los canales y las devoluciones, y con Historia de la censura y del índice por el juicio de 1960.
 
-La siguiente clase, Economía de plataformas y algoritmos, examina quién controla la puerta de entrada a los lectores y qué pasa cuando cambia las reglas.
+La siguiente clase, Edición independiente y contracultura, mira el movimiento opuesto y a veces complementario: tiradas pequeñas para lo que los grandes circuitos no publicaban. Lleva contigo las cuentas de costo fijo y variable; allí explican por qué un proyecto pequeño es tan frágil.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.14](../../42/14/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.16 →](../../42/16/README.md)**
+**[← Clase 42.14](../../42/14/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.16 →](../../42/16/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

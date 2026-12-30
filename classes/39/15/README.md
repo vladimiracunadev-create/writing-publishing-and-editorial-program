@@ -1,399 +1,422 @@
 <div align="center">
 
-# 📗 Clase 39.15 — Trazabilidad y sostenibilidad logística
+# 📗 Clase 39.15 — Gestión del cambio y comunicación interna
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 15 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 15 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.14](../../39/14/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.16 →](../../39/16/README.md)**
+**[← Clase 39.14](../../39/14/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.16 →](../../39/16/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-En Logística y almacenaje aprendiste lo que cuesta mover libros y en Gestión de stock y reimpresiones a decidir cuándo reponer. En Datos de ventas: fuentes y uso viste que los datos tienen dos fechas y una calidad. Ahora juntas esas tres ideas para dos preguntas relacionadas: ¿se puede saber de dónde vino y por dónde pasó cada lote?, y ¿se puede mover libros con menos daño al ambiente y a las personas?
+Traes de la clase sobre liderazgo de equipos editoriales la forma de fijar prioridades, dar retroalimentación y tratar conflictos. De la clase sobre transformación digital de la editorial traes una hoja de ruta: procesos priorizados, piloto y criterios de éxito. Ahora toca la parte que más suele romper esos planes: las personas que deben cambiar su manera de trabajar.
 
-El caso es ficticio. La editorial Faro Chico recibe una queja: varios ejemplares de *Huertos en poco espacio* tienen páginas mal pegadas. No sabe si es un defecto de toda la tirada o de algunas cajas. Además, en el último trimestre hizo muchos envíos pequeños, algunas devoluciones volvieron a cruzar la ciudad y un lote de ejemplares dañados fue a la basura. Las cifras de la clase son de ejercicio.
+El caso es Puerto Aldaba, editorial inventada de unos veinte títulos al año. Todos los nombres y situaciones son ficticios. Inés Barahona, la gerente, ha decidido sustituir los correos con adjuntos por un sistema de producción con una ficha única y carpetas con versiones. Rafael, corrector con muchos años en la casa, teme que le controlen cada hora. Julia, diseñadora, ya perdió horas en una herramienta anterior que abandonaron sin explicación. Marta, comercial, quiere el cambio ayer. El directorio solo ha oído que «se moderniza la producción».
 
-Vas a producir `propuesta-logistica.md`: una propuesta de mejoras logísticas con indicadores de impacto y trazabilidad. No necesitas sistemas caros: una hoja y un hábito.
+Vas a producir `plan-comunicacion-cambio.md`: mensajes, canales, calendario y forma de recoger objeciones para un cambio real o inventado de tu caso.
+
+Ten a mano tu hoja de ruta y la lista de personas afectadas.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar qué permite la trazabilidad y qué datos mínimos requiere.
-2. Diseñar un código de lote y un registro que siga ejemplares desde la tirada hasta su destino.
-3. Reconstruir el origen de un problema y acotar los ejemplares afectados.
-4. Identificar las fuentes de impacto de la logística del libro y estimarlas con honestidad.
-5. Proponer mejoras ordenadas por efecto y esfuerzo, con indicadores.
-6. Comunicar los logros sin exagerar ni hacer afirmaciones que no puedas sostener.
+1. Explicar el motivo de un cambio en términos que las personas afectadas puedan verificar.
+2. Identificar quién gana, quién pierde y qué teme cada grupo.
+3. Distinguir objeciones que revelan fallos de diseño de inquietudes por pérdida o incertidumbre.
+4. Diseñar un plan de comunicación con mensajes, canales, ritmo y responsables.
+5. Planificar un piloto pequeño con medidas y criterios de ajuste o abandono.
+6. Recoger, responder y devolver las objeciones de forma trazable.
+7. Comunicar malas noticias sobre un cambio sin ocultarlas ni dramatizarlas.
 
 ## Por qué importa
 
-Sin trazabilidad, un defecto se convierte en una crisis: no sabes qué retirar, así que retiras todo o no retiras nada. Sin datos de impacto, las buenas intenciones terminan en una frase en la contraportada que nadie puede comprobar. Y el libro, aunque pequeño, se mueve mucho: imprenta, bodega, distribuidor, tienda, devolución, otra bodega, a veces destrucción.
+Muchas veces el diseño de un cambio es razonable y aun así fracasa. No porque la gente sea resistente por naturaleza, sino porque nadie le explicó el motivo, porque el nuevo trabajo se sumó al antiguo, porque las preguntas quedaron sin respuesta o porque la experiencia anterior enseñó que las iniciativas se anuncian con entusiasmo y mueren en silencio.
 
-Reducir viajes innecesarios suele ahorrar dinero además de impacto. Ese es el punto de partida más honesto: mejoras concretas y medidas, no declaraciones.
+Informar tarde es el error habitual. Cuando el equipo se entera después de que todo está decidido, solo puede obedecer o resistir. Si se entera cuando el problema ya está identificado y la solución aún se puede moldear, aporta información que la gerencia no tiene.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Lote | Identifica un conjunto de ejemplares producidos o recibidos juntos | Permite acotar problemas |
-| Registro | Enlaza entradas, movimientos y salidas | Base de la trazabilidad |
-| Impacto | Transporte, materiales, devoluciones y excedentes | Muestra dónde actuar |
-| Indicador | Medida definida y repetible | Permite comparar |
-| Comunicación | Afirmaciones con evidencia | Evita el lavado verde |
+| Motivo | Problema observable y consecuencias de no actuar | Da sentido al esfuerzo |
+| Afectados | Cada grupo gana y pierde cosas distintas | Orienta el mensaje y el apoyo |
+| Resistencia | Información sobre el diseño o sobre el miedo | Evita ignorar fallos reales |
+| Canales | Cada uno sirve para algo distinto | Reduce rumores |
+| Piloto | Prueba limitada con medidas | Permite aprender barato |
+| Retroalimentación | Ida y vuelta registrada | Construye confianza |
 
 ## La idea, paso a paso
 
-### Qué es la trazabilidad
+### Qué es gestionar un cambio
 
-**Trazabilidad** es la capacidad de reconstruir el recorrido de un producto, o de un grupo de productos, a partir de registros: de dónde vino, qué le pasó y a dónde fue. No requiere seguir cada ejemplar uno por uno. En el libro suele bastar seguir **lotes**: grupos que comparten origen, como una tirada o una entrega.
+Un cambio organizativo altera quién hace qué, cómo y con qué. Gestionarlo es acompañar el paso de la forma anterior a la nueva, con atención a la tarea y a las personas. No es un discurso de motivación ni un correo único.
 
-La trazabilidad tiene dos direcciones. **Hacia atrás**: este ejemplar defectuoso, ¿de qué tirada, imprenta y caja salió? **Hacia delante**: de ese lote, ¿qué ejemplares fueron a qué tiendas y compradores? Con ambas, puedes actuar con precisión.
+Distingue el cambio de la transición. El cambio es el hecho externo: desde el lunes la ficha se crea en el sistema. La transición es lo que cada persona atraviesa: deja un hábito, pierde un truco que dominaba, aprende y, durante un tiempo, se siente torpe. El cambio tiene fecha; la transición tarda lo que tarda.
 
-### Para qué sirve saber por dónde pasó un libro
+### El motivo
 
-La trazabilidad parece un lujo hasta que hace falta. Sirve, al menos, para cinco cosas. Para **acotar un defecto** sin retirar todo. Para **reclamar** a la imprenta o al transportista con datos y no con impresiones. Para **explicar diferencias** de existencias, porque sabes qué salió y a dónde. Para **responder** a una institución que pide saber qué se entregó en cada establecimiento. Y para **medir**, porque sin registro de movimientos no hay de dónde calcular el impacto del transporte.
+Un buen motivo se puede comprobar. «Necesitamos modernizarnos» no informa nada. «En los últimos tres meses enviamos a imprenta una cubierta antigua y tuvimos cinco discrepancias de precio» sí informa, porque el equipo puede recordar los hechos y añadir otros.
 
-Ninguna requiere saber dónde está cada ejemplar en cada minuto. Requiere que, cuando algo cambia de manos, quede anotado lo suficiente para volver atrás. La pregunta de diseño es cuánto detalle vale su costo: registrar por ejemplar es caro y casi nunca necesario; registrar solo el total del año es inútil. El nivel de caja o de envío suele ser el punto razonable para una editorial pequeña.
+Incluye también el costo de no cambiar y lo que no se cambiará. Si la forma en que Rafael corrige no se toca, dilo: le evita imaginar lo peor. Y si algo sí le cambia, por ejemplo que ahora deje registrado el estado de cada archivo, dilo también. Una promesa de que «todo seguirá igual» que no se cumple destruye la credibilidad.
 
-### El ISBN no identifica el lote
+Contraejemplo: justificar un cambio con la frase «lo pide el directorio». Puede ser verdad, pero no explica nada y traslada la responsabilidad. La gerencia debe poder explicar el porqué con sus propias palabras, o reconocer que aún no lo entiende y volver a preguntar.
 
-El ISBN identifica una edición y un formato; todos los ejemplares de la primera y de la segunda tirada de la misma edición comparten el mismo número. Para distinguirlas necesitas otro dato: un **código de lote**, que puede ser simple, como FC-HUE-T1-2026, o la mención de tirada en la página de créditos, o una marca en la caja. Lo esencial es que sea único, que aparezca en el registro y, si es posible, en el objeto o su embalaje.
+### Quiénes se ven afectados
 
-Los estándares de identificación y códigos de barras de **GS1** permiten, en otros sectores y en cadenas logísticas grandes, identificar bultos y pallets. Una editorial pequeña puede empezar con etiquetas propias y adoptar estándares cuando sus socios lo pidan.
+Lista a las personas y grupos: áreas internas, colaboradores externos, autores, proveedores. Para cada uno: qué cambia en su día, qué gana, qué pierde, qué necesita aprender, qué teme y qué influencia tiene en los demás.
 
-### Cómo se relaciona con el control de stock
+En Puerto Aldaba, Marta gana datos fiables; Julia gana menos versiones perdidas pero teme un abandono; Rafael pierde su costumbre de guardar versiones propias y teme ser medido; los autores externos deben entregar en un formato. El mismo anuncio para todos no puede contestar esas cuatro preocupaciones.
 
-La tabla de la clase Gestión de stock y reimpresiones ya registra entradas y salidas. La trazabilidad le añade una pregunta a cada fila: ¿de qué lote? No necesitas un segundo sistema. Basta una columna de lote, otra de caja cuando corresponda y la disciplina de no sumar tiradas distintas en la misma línea.
+No etiquetes a nadie como «el problema». La persona más crítica suele ser quien mejor conoce los casos raros.
 
-Esa columna cambia lo que puedes responder. Con el stock sabes que quedan 280 ejemplares; con el lote sabes que 100 son de la primera tirada, con su precio antiguo en la cubierta, y 180 de la segunda. Puedes decidir vender primero los antiguos, separarlos si tienen erratas o saber cuáles reclamar. La regla de despachar primero lo que entró primero, conocida en bodega como FIFO, evita que las cajas más viejas queden al fondo para siempre, salvo que haya una razón para otro orden.
+### Escuchar antes de anunciar
 
-El cruce también descubre errores: si un envío dice llevar ejemplares de un lote que ya figura agotado, algo se anotó mal. Cuanto antes lo veas, más fácil es reconstruir qué salió realmente.
+El momento en que se escucha define si escuchar sirve. Antes de fijar la solución, pregunta por el problema: ¿qué te hace perder tiempo?, ¿dónde se te han escapado errores?, ¿qué haces que no está escrito? No preguntes «¿te parece bien?» sobre algo ya decidido, porque enseña que la consulta es teatro.
 
-### Qué registrar
+Di lo que está abierto y lo que no. «El objetivo de una sola ficha no está en discusión; cómo se organiza la carpeta y quién marca el estado sí». Esa frase evita que la gente crea que todo se puede revertir y luego se sienta engañada.
 
-El registro mínimo de un lote tiene: código, identificador del título, imprenta, fecha, cantidad, materiales relevantes, documento de entrega; y luego cada movimiento, con fecha, cantidad, origen, destino, motivo y estado. Los estados posibles: en bodega, apartado, enviado, en consignación, devuelto, dañado, donado, reciclado, destruido.
+Si la gerencia ya decidió por razones que no puede negociar, como un requisito de un distribuidor, explícalo y pide ayuda para aplicarlo bien. La escucha vale para el cómo aunque no para el qué.
 
-La regla de oro es que las cantidades cierren: lo que entró es igual a lo que está más lo que salió. Si no cierra, hay un hueco, y el hueco se anota.
+### Las resistencias
 
-![Secuencia de seis eslabones que un lote de libros deja registrados desde la imprenta hasta el destino final de los ejemplares](../../../assets/diagramas/clases/39-15-1.svg)
+![Matriz de cuatro cuadrantes que cruza si la objeción señala un fallo real del diseño y si la persona está afectada](../../../assets/diagramas/clases/39-15-2.svg)
 
-La secuencia muestra los puntos donde el rastro puede cortarse. Sostiene que basta una etapa sin registrar para perder la capacidad de acotar un problema. No dice cuánto detalle hace falta: para una tirada pequeña, registrar por caja es suficiente; para productos con requisitos legales especiales, podría no serlo.
+La matriz enseña que no toda resistencia se responde igual. La conclusión es que primero se pregunta si la objeción describe un fallo y luego cuánto afecta a quien la plantea. El esquema deja de valer si se usa para clasificar personas de una vez para siempre: la misma persona puede señalar un fallo en un tema y sentir miedo en otro.
 
-### Diseñar el código y la etiqueta
+Ejemplos. «El nuevo formulario no admite libros con dos ilustradores» es un fallo real: corrige. «Voy a perder mis notas marginales» puede ser un fallo si la herramienta no las conserva o una incertidumbre si sí lo hace; comprueba antes de responder. «No entiendo por qué no lo probamos con ficción primero» puede contener una observación útil sobre la carga de la temporada.
 
-Un buen código de lote es corto, legible y no ambiguo. Puede combinar las iniciales del sello, el título abreviado, el número de tirada y el año, como FC-HUE-T2-2027. Evita caracteres que se confunden al escribir a mano, como la letra O y el cero juntos, o la I y el uno. Las cajas se numeran dentro del lote: T2, caja 7 de 20.
+La resistencia también puede ser silenciosa: la persona asiente y sigue usando su correo. Observa los hechos, no solo lo que se dice en las reuniones. Ese comportamiento es información: quizá el sistema tarda más, falta acceso o nadie pensó en una excepción.
 
-La **etiqueta de caja** lleva el código, el número de caja, la cantidad y el identificador del título. Si la imprenta puede imprimirla, pídelo en la orden; si no, se pega al recibir. Cuando se abre una caja para sacar ejemplares, anota la cantidad que queda o marca en la propia caja. Los ejemplares sueltos en la oficina pierden su origen con facilidad: conviene guardar juntos los de una misma caja y no mezclar tiradas.
+Si hay quejas sobre carga laboral, trato o seguridad, no las trates como resistencia al cambio. Pueden exigir otra vía y, según el caso, protecciones que dependen de la ley laboral aplicable.
 
-Dentro del libro, la mención de tirada en la página de créditos ayuda cuando el ejemplar ya salió de la caja. Acuerda con quien maqueta cómo se actualizará en cada reimpresión, para que no diga «primera tirada» eternamente.
+### Qué se anuncia y cómo
 
-### Reconstruir un problema
+Un anuncio claro contiene: el problema, la decisión, lo que cambia y lo que no, a quién afecta, cuándo, qué apoyo habrá, cómo preguntar y cuándo se volverá a informar. Cabe en una página. Si no cabe, probablemente aún no está claro.
 
-Ante una queja de defecto, se sigue un orden. Confirmar el defecto y fotografiarlo. Identificar el lote del ejemplar. Buscar en el registro las cajas y destinos de ese lote. Revisar una muestra de cajas. Decidir el alcance: algunos ejemplares, una caja, la tirada completa. Avisar a quien corresponda, con hechos: qué se sabe y qué no. Reclamar a la imprenta con evidencia dentro de plazo. Registrar la solución y el costo.
+Escribe en lenguaje llano. Evita siglas y entusiasmo vacío. No digas «sin costo para nadie» si habrá semanas lentas; di que habrá semanas lentas y cómo se cubrirán.
 
-Sin lote, el paso de acotar no existe. Por eso el registro se prepara antes de tener un problema.
+Orden: primero a las personas más afectadas, idealmente en conversación; luego al equipo completo; después a externos. Nada genera más desconfianza que enterarse por un proveedor de lo que pasa en tu propia oficina.
 
-### Probar el sistema antes de necesitarlo
+Cuidado con lo que no se puede comunicar todavía, como una posible contratación o salida. No mientas. Di que hay temas en estudio que aún no puedes compartir y cuándo podrás decir algo. No prometas estabilidad que no controlas.
 
-Un registro que nunca se ha consultado hacia atrás puede tener huecos que nadie nota. Haz un **simulacro** una o dos veces al año. Elige un ejemplar cualquiera y responde de qué tirada es, cuándo llegó, en qué caja estaba y qué pasó con esa caja. Luego elige un envío y responde qué lotes incluía. Cronometra y anota dónde tuviste que adivinar.
+### Canales y ritmo
 
-Los huecos típicos son cajas reempacadas sin etiqueta, ejemplares llevados a eventos y devueltos a una caja distinta, y devoluciones que entran sin lote porque la tienda no lo informa. Para el último caso, es honesto registrar «lote desconocido» y tratarlo como sospechoso si hay un defecto en alguna tirada del título. Corrige el procedimiento, no solo la fila, y repite el ejercicio con el cambio hecho.
+Cada canal sirve para una cosa. La conversación individual sirve para temores y casos propios. La reunión de equipo, para el porqué y las preguntas. El documento escrito, para que quede constancia y se pueda releer. Un canal de dudas, para preguntas que aparecen en el momento. Una demostración práctica, para aprender. Un aviso breve, para fechas.
 
-### Retirar o avisar
+No confíes en un solo canal ni repitas lo mismo en todos. Define el ritmo: por ejemplo, un aviso semanal corto durante el piloto, siempre el mismo día, aunque sea para decir «sin novedades; seguimos probando». El silencio se llena de rumores.
 
-Si un defecto afecta a la seguridad, la lectura de instrucciones importantes o a muchos ejemplares, puede ser necesario retirarlos o avisar a quienes los tienen. Las obligaciones legales sobre productos defectuosos dependen del país; en un manual con una instrucción peligrosa mal impresa, la prudencia pide actuar pronto y con asesoría.
+![Ciclo de informar, recoger preguntas, responder por escrito, actuar y avisar de lo que cambió a raíz de las preguntas](../../../assets/diagramas/clases/39-15-3.svg)
 
-Un aviso claro dice qué libro y qué lote, cómo reconocerlo, qué defecto tiene, qué hacer y a quién escribir. No minimiza ni alarma. Para *Huertos*, si el defecto fuera solo un cuadernillo suelto, bastaría ofrecer el cambio; si fuera una dosis de abono mal impresa, habría que comunicarlo a todos los canales. Guarda lo que enviaste y las respuestas, y cierra el episodio con la cuenta: cuántos se identificaron, cuántos volvieron y cuántos quedan sin ubicar.
+El ciclo muestra que la comunicación no termina al informar. La conclusión es que la confianza se construye cuando la gente ve que su pregunta tuvo efecto o recibió una explicación. Deja de valer si el ciclo se convierte en trámite: preguntar sin intención de responder empeora la situación.
 
-### Cuando el registro y la realidad se contradicen
+### Una guía breve para la conversación individual
 
-Tarde o temprano el registro dirá que una caja está en la oficina y no estará, o aparecerá un ejemplar de un lote que figuraba agotado. No borres la línea para que cuadre. Añade una corrección con fecha, lo observado, lo que crees que pasó y quién lo revisó. Un rastro con correcciones visibles es más creíble que uno impecable, porque permite distinguir lo anotado en el momento de lo reconstruido después. Si las contradicciones se repiten en el mismo punto, por ejemplo al volver de las ferias, cambia ese paso: cuenta antes de salir, cuenta al regresar y anota ambos números en la misma fila.
+La conversación individual es donde se oyen las cosas que no caben en una reunión. Llega con el propósito claro y sin un discurso preparado que ocupe todo el tiempo. Explica en dos frases el problema, pregunta qué le preocupa a la persona y qué cree que se te ha escapado, y escucha sin rebatir cada frase. Toma notas visibles y di qué harás con ellas.
 
-### Dónde está el impacto
+Cierra con tres cosas: lo que puedes responder ahora, lo que averiguarás y para cuándo, y lo que no está en discusión. No termines con un «cuenta conmigo» vacío. Si prometiste una respuesta, cúmplela aunque sea para decir que todavía no la tienes. Una persona que ve cumplida una promesa pequeña está mucho más dispuesta a probar algo nuevo.
 
-La logística del libro impacta por varias vías. El **transporte**, sobre todo cuando es frecuente, en vehículos pequeños o por aire. El **embalaje**, material y relleno. Las **devoluciones**, que duplican viajes. Los **excedentes**, libros que se imprimen y nunca se leen, con su papel, tinta, energía y transporte. El **almacenaje**, en menor medida, por el espacio y la climatización. Además del ambiente, hay impacto en las **personas** que cargan y embalan.
+Cuida el equilibrio de poder. Quien está frente a su jefa puede suavizar sus dudas. Ofrece también una vía escrita y la posibilidad de volver a hablar después de pensarlo.
 
-No todo pesa igual en cada caso, y no conviene afirmar proporciones sin datos propios. Lo que se puede hacer es registrar y estimar, y saber qué se estima.
+### Cómo saber si el mensaje se entendió
 
-### Un inventario de impacto en una página
+Enviar no es comunicar. Un mensaje puede leerse deprisa, interpretarse al revés o quedar en una bandeja. Comprueba la comprensión sin convertirlo en examen: pide a dos personas de áreas distintas que te digan con sus palabras qué cambia para ellas y desde cuándo. Si sus respuestas no coinciden con lo que decidiste, el problema está en el mensaje y no en ellas.
 
-Antes de proponer cambios, dibuja el recorrido de un ejemplar y anota en cada tramo quién lo mueve, cómo, cuántas veces y con qué embalaje. Para *Huertos*: imprenta a oficina en un camión con la tirada completa; oficina a distribuidor en una entrega; distribuidor a librerías en rutas que la editorial no controla; devoluciones de vuelta; oficina a compradores de la web por correo; y viveros en recorridos propios. Junto a cada tramo, escribe si tienes datos, una estimación o nada.
+Observa también las preguntas que llegan. Si varias preguntan por algo que creías escrito con claridad, reescríbelo y ponlo arriba. Si nadie sabe a quién acudir, añade un nombre. Una ficha de una página, con el cambio, la fecha y la persona de contacto, pegada donde se trabaja, ahorra más confusiones que varios correos largos. Revisa esa ficha cuando la práctica cambie, porque una guía desactualizada vuelve a sembrar dudas.
 
-Ese mapa muestra dos cosas. Dónde puedes actuar directamente, como tus propios envíos y tu embalaje, y dónde solo puedes pedir o preguntar, como las rutas del distribuidor. Las metas propias deben limitarse al primer grupo. Para el segundo, puedes preguntar qué miden, si consolidan y qué hacen con lo devuelto, y usar las respuestas al elegir proveedor.
+### Registrar objeciones
 
-### La jerarquía de la reducción
+Lleva una tabla simple: fecha, objeción, quién (o anónimo), tipo, respuesta, acción, estado. Comparte el resumen con el equipo, quitando nombres cuando haga falta. Incluye las que no se aceptaron y por qué.
 
-![Capas anidadas de prioridades de reducción de impacto logístico desde evitar movimientos innecesarios hasta compensar lo que no se puede evitar](../../../assets/diagramas/clases/39-15-2.svg)
+El anonimato ayuda cuando hay desigualdad de poder, pero tiene límites: no permite seguir preguntando. Ofrece ambas vías. Y no persigas a quien discrepa; si alguien se siente castigado por una pregunta, el resto dejará de hacerlas.
 
-Las capas ordenan las opciones: lo primero es no hacer lo innecesario, porque un viaje que no se hace no consume nada. Sostiene que reciclar, aunque útil, está por debajo de evitar. No es una escalera rígida: a veces reutilizar una caja exige un viaje que cuesta más que la caja; hay que pensar el conjunto.
+### Probar en pequeño
 
-**Evitar**: tiradas ajustadas a la demanda, no reponer en exceso, no enviar muestras que nadie pidió. **Reducir**: consolidar envíos, pedir mínimos razonables, elegir rutas y modos, ajustar cajas al contenido. **Reutilizar**: cajas en buen estado, pallets, ejemplares devueltos vendibles. **Reciclar**: separar cartón, plástico y papel; preguntar a la imprenta por los materiales que complican el reciclaje, como ciertos plastificados. **Informar**: decir qué se midió y qué no.
+El piloto limita el daño y produce evidencia. Elige un título representativo, no el más fácil ni el más importante. Elige participantes con distintas actitudes. Fija antes el criterio de éxito, por ejemplo: cero envíos con versión equivocada, ficha completada en menos de una hora y sin horas extra por el cambio.
 
-### El embalaje: medir antes de cambiar
+Define también qué obligaría a parar: errores que no existían antes, carga que excede la capacidad del calendario maestro o una función imprescindible ausente.
 
-Antes de sustituir materiales, registra qué se usa: tipo, peso y cantidad de cajas, sobres, rellenos y cinta por cada cien ejemplares. Una balanza y una semana de anotación alcanzan. Con eso puedes probar una caja más ajustada, un relleno de papel en lugar de plástico o la reutilización de cajas recibidas, y comparar peso, costo e incidencias por daño. Si el nuevo embalaje ahorra material y aumenta los libros dañados, el resultado puede ser peor, porque un reemplazo implica otro libro, otra caja y otro viaje.
+Cuidado con el efecto del piloto: cuando la gerencia mira de cerca, todo sale mejor que después. Por eso se revisa también el segundo y tercer título, cuando la atención baja.
 
-El origen y el final de los materiales también cuentan. Un material «reciclable» solo se recicla si quien lo recibe puede separarlo y hay un sistema que lo recoja. Las mezclas, como papel pegado a plástico, son más difíciles. Pregunta a tu gestor de residuos o a la imprenta qué aceptan en tu zona en lugar de suponerlo.
+### Medir si funciona
 
-### Medir con honestidad
+Combina datos y voces. Datos: discrepancias, tiempos, errores, horas. Voces: una ronda breve con tres preguntas: qué mejoró, qué empeoró, qué cambiarías. Compara con la línea base que tomaste antes. No declares éxito por el número de cuentas creadas; que todos tengan acceso no significa que trabajen mejor.
 
-Un **indicador** es una medida con definición, unidad, fuente y periodo. Algunos útiles y sencillos: envíos por cada cien ejemplares entregados; ejemplares por envío; kilos de embalaje por cien ejemplares; tasa de devolución; ejemplares destruidos o reciclados por tirada; porcentaje de cajas reutilizadas; incidencias por daño.
+Mira la distribución del beneficio: quizá comercial gana y corrección carga más. Ese desequilibrio es un problema de justicia interna que la dirección debe atender, no esconder bajo un promedio.
 
-Para estimar emisiones del transporte se multiplica, por tramo, el peso por la distancia y por un factor de emisión según el modo: tonelada por kilómetro por factor. Los factores dependen de la fuente, del año y del vehículo, así que cítalos. Existen normas como la ISO 14083 para cuantificar emisiones de cadenas de transporte y marcos como el Protocolo de Gases de Efecto Invernadero para el inventario de una organización. Una editorial pequeña puede empezar con indicadores físicos, como kilos y envíos, que no requieren factores.
+### Malas noticias y cambios de rumbo
 
-**Ejemplo.** Enviar 500 ejemplares de 260 gramos a 200 kilómetros son 130 kilos, o 0,13 toneladas, por 200 kilómetros: 26 toneladas-kilómetro. Para pasar a emisiones hace falta un factor confiable; con un factor supuesto de 100 gramos de CO2 equivalente por tonelada-kilómetro serían 2,6 kilos. La cifra depende por completo del factor, por lo que se declara como estimación.
+Si algo no funciona, dilo pronto. «El piloto mostró que la ficha no admite dos ilustradores. Vamos a detener la extensión dos semanas, corregir y volver a probar». Esa frase genera más confianza que un anuncio triunfal.
 
-### Línea base y comparación
+Cuando el cambio implica pérdidas reales, como funciones que desaparecen o un proveedor que deja de colaborar, separa lo que se sabe de lo que no, explica el apoyo disponible y evita justificaciones que suenen a culpar a la persona. Las decisiones sobre puestos y contratos requieren asesoría y respetar la ley; no son un apartado de comunicación.
 
-Una mejora sin línea base es una historia. Antes de cambiar nada, registra los indicadores durante un periodo, idealmente uno con actividad parecida al que compararás. Después del cambio, mide igual. Anota lo que ocurrió además de tu medida, como una feria que multiplicó envíos, para no atribuir al cambio lo que causó el calendario.
+### Retirar la forma antigua
 
-Si el volumen varía mucho, usa indicadores relativos, como kilos de embalaje por cien ejemplares, en lugar de totales. Y revisa que mejorar un número no empeore otro: menos viajes a costa de plazos incumplidos, o menos cajas a costa de más daños. Por eso conviene mirar siempre un par de indicadores de equilibrio junto al ambiental: incidencias y plazo de entrega.
+El cambio no termina en el lanzamiento. Fija cuándo y cómo se retira la vía antigua: fecha, archivo de solo lectura y excepciones. Reconoce el esfuerzo de quienes sostuvieron ambas durante la transición. Y celebra con sobriedad un resultado concreto, sin convertir a quienes dudaron en ejemplo negativo.
 
-### Consolidar envíos
+### El recorrido completo
 
-La consolidación agrupa pedidos en menos viajes. Para una editorial pequeña puede significar fijar dos días de despacho, acordar con viveros una entrega mensual, subir el mínimo de pedido o coordinar con otra editorial una ruta común. El costo es el plazo: el comprador espera más. Ofrece la opción explícita y deja que quien necesita urgencia la pague.
+![Secuencia de seis pasos de un cambio: entender el motivo, escuchar, anunciar, probar en pequeño, medir y decidir si se extiende](../../../assets/diagramas/clases/39-15-1.svg)
 
-Calcula el efecto. Si en un trimestre hiciste 24 envíos de 5 ejemplares y pasas a 8 de 15, entregas los mismos 120 libros con un tercio de los viajes. El costo por ejemplar baja; el impacto del transporte probablemente también, aunque depende de rutas y vehículos.
+La secuencia muestra que anunciar es el tercer paso y no el primero, y que extender depende de medir. La conclusión que sostiene es que un cambio se construye con información que sale del equipo antes de fijarse. Deja de valer como lista rígida cuando hay urgencia: en una crisis puede anunciarse antes de escuchar, pero entonces la escucha y la medida vienen inmediatamente después y con fecha.
 
-### Cuándo no conviene consolidar
+Cada paso tiene una salida que se puede revisar. Del motivo sale una frase con hechos. De la escucha, una lista de objeciones y casos raros. Del anuncio, un documento fechado. Del piloto, datos y ajustes. De la decisión final, una comunicación que dice si se extiende, se corrige o se abandona, y por qué. Si un paso no deja salida, probablemente se saltó sin que nadie lo notara.
 
-Juntar pedidos no es siempre mejor. Si un comprador institucional exige fecha fija, si una feria empieza en tres días o si una librería pide una reposición para un evento, esperar al próximo despacho puede hacer perder la venta y generar después un viaje urgente. La regla útil distingue lo programable de lo urgente: lo programable se agrupa; lo urgente se atiende y se registra como excepción, con su motivo. Si las excepciones se acumulan, el calendario está mal calculado o el stock de la tienda es demasiado pequeño.
+### La curva de productividad
 
-Tampoco conviene consolidar usando una caja grande y medio vacía, ni cargando a una sola persona bultos pesados. Veinte libros de 260 gramos son unos cinco kilos; cuarenta, más de diez. Define un peso máximo por bulto según quien lo mueve y la normativa aplicable.
+Casi todo cambio trae un tramo en que las cosas van peor antes de ir mejor. Las personas buscan botones, preguntan, corrigen errores nuevos y mantienen la forma antigua en paralelo. Si la gerencia no lo anticipa, lo interpretará como fracaso o pereza y reaccionará presionando. La presión en ese momento produce atajos, que son justo los errores que se quería evitar.
 
-### Devoluciones y excedentes
+Prepara ese tramo. Reserva horas en el calendario maestro, elige un periodo de poca carga, pide apoyo externo para los picos y avisa a autores y proveedores de posibles retrasos menores. Define cuánto tiempo se tolera antes de juzgar y qué señales distinguen dificultad de aprendizaje de un problema de diseño: la dificultad de aprendizaje disminuye semana a semana; el fallo de diseño se repite igual aunque las personas mejoren.
 
-Las devoluciones duplican el recorrido. Reducirlas exige colocar mejor, seguir las ventas y acordar cantidades, como en Consignación, devolución y descuentos. Cuando lo devuelto no vuelve a la venta, se decide: donar con quien lo quiera, ofrecer a talleres, reciclar. Donar libros que nadie necesita traslada el problema; pregunta antes a la institución qué le sirve.
+No prometas una curva con cifras que no tienes. Puedes decir: «esperamos que las primeras semanas tarden más; lo mediremos y si después del tercer título sigue igual, revisaremos el diseño».
 
-Sobre los excedentes, ten una política: a partir de cierto tiempo y cantidad se revisan opciones, con los contratos a la vista. Destruir es la última opción y se registra con cantidad y motivo.
+### Influencia informal
 
-### Imprimir cerca y en la cantidad justa
+En cada equipo hay personas cuya opinión pesa más que su cargo: quien lleva más tiempo, quien resuelve dudas en el pasillo, quien todos consultan antes de aceptar algo. Si Rafael duda, otros dudarán, aunque nadie lo diga. Ignorarlo es arriesgado y manipularlo, peor.
 
-La decisión con más efecto suele tomarse antes de que exista una sola caja: cuántos imprimir y dónde. Una imprenta cercana al punto de distribución reduce kilómetros; un tamaño de tirada acorde a la demanda reduce excedentes. Las dos cosas compiten a veces con el precio unitario, que puede ser menor en una imprenta lejana o en una tirada grande.
+Invítalo pronto, cuéntale el problema y pide su criterio en aquello donde realmente sabe más: cuáles son los casos raros, dónde se escapan errores, qué falta en el diseño. No le pidas que «venda» algo en lo que no cree. Si después de revisarlo sigue en desacuerdo, acepta que lo diga, explica tu decisión y pide que ponga sus observaciones en el registro. Respetar el desacuerdo suele producir más colaboración que forzar un sí.
 
-La comparación se hace sumando todo: costo de imprimir, transporte, almacenaje, probabilidad de sobrantes y su destino. Con datos propios de ventas, como los de Datos de ventas: fuentes y uso, puedes estimar cuántos libros quedarían sin salida en cada opción. Escribe los supuestos. Un ahorro por unidad que termina en cajas destruidas no ahorró.
+### Cuando hay que decidir sin consenso
 
-### Materiales y normas
+Escuchar no obliga a decidir por votación. La gerencia responde por el resultado y puede tener que elegir algo que no convence a todos. Lo que sí debe es explicar los criterios, qué opciones consideró, qué pesó más y qué señales la harían cambiar de opinión.
 
-El papel con certificaciones como **FSC** o **PEFC** informa sobre el origen de la fibra según los criterios de esos sistemas; no dice nada del transporte ni de las tintas. Si las usas en la cubierta o la página de créditos, cumple sus reglas de uso de marca y pide a la imprenta la documentación.
+Contraejemplo: aplazar indefinidamente porque una persona no está de acuerdo. El cambio queda en el limbo, cada área se comporta de una forma distinta y nadie sabe cuál es la regla. Fija una fecha de decisión y, después, acompaña a quien todavía tiene dificultades. Un acompañamiento sincero incluye revisar en un mes si la objeción tenía razón.
 
-Las normas ambientales cambian. En la Unión Europea, el Reglamento sobre productos libres de deforestación tenía prevista inicialmente la inclusión de productos impresos; según BookNet Canada, consultado para esta clase, la enmienda de diciembre de 2025 retiró del alcance el capítulo de libros e impresos y aplazó la aplicación a diciembre de 2026, con productos de papelería todavía incluidos. Verifica en la fuente oficial antes de actuar; esto muestra que una exigencia anunciada puede modificarse.
+### Comunicar hacia arriba y hacia fuera
 
-### Las preguntas al proveedor
+El directorio necesita saber qué cambia, qué riesgo asume y qué decisiones le corresponden. No le cuentes cada detalle técnico, pero sí las señales de alarma y el costo de las semanas lentas. Ramiro, el socio que desconfía de los gastos, quiere ver el problema en cifras y la fecha en que se podrá juzgar.
 
-La mayor parte del impacto puede estar en manos de otros, y la herramienta es preguntar antes de contratar. A la imprenta: ¿qué papel usa y con qué documentación?, ¿qué hace con los recortes?, ¿qué embalaje entrega?, ¿puede etiquetar las cajas con el lote? Al distribuidor: ¿consolida envíos?, ¿qué ocurre con los ejemplares devueltos y dañados?, ¿puede informar destinos por caja? Al transportista: ¿con qué frecuencia pasa?, ¿qué datos de peso y distancia entrega?
+Autores, traductores, ilustradores y proveedores reciben un mensaje propio, con lo que les afecta a ellos. Evita que sean los primeros en descubrir el cambio por un formulario nuevo que no entienden. Un correo con tres líneas, una guía breve y una persona de contacto reducen la mayoría de los tropiezos. Deja margen a quien tiene dificultades técnicas y ofrece una vía alternativa sin penalizar.
 
-Anota las respuestas con fecha y distingue lo documentado de lo declarado. Un proveedor que no sabe responder no es necesariamente peor, pero no puedes afirmar nada sobre ese tramo. Repetir las preguntas al año permite ver cambios y ofrece una razón concreta para preferir a quien mejora.
+### El registro como herramienta de gobierno
 
-### El impacto sobre las personas
+El registro de objeciones no es solo memoria; es un instrumento para dirigir. Míralo cada semana durante el piloto. Si tres personas señalan lo mismo por separado, casi seguro hay un problema de diseño. Si las preguntas se repiten aunque ya se respondieron, el mensaje no llegó o no convenció. Si de pronto dejan de llegar preguntas, no celebres: comprueba que el canal sigue abierto y que alguien lo atiende.
 
-La sostenibilidad también es social: horarios razonables en temporada, cargas que no lesionen, pagos oportunos a transportistas pequeños, condiciones del taller donde se imprime. Una entrega urgente evitable suele pagarla alguien con horas. La clase Ética, sostenibilidad y responsabilidad editorial, al final del programa, amplía esta mirada.
+Cuida la información del registro. Puede contener preocupaciones sobre carga, salud o relación con compañeros que no corresponde difundir. Define quién lo ve, qué se resume y cuánto tiempo se conserva. Las reglas de protección de datos y laborales dependen de la ley aplicable.
 
-La responsabilidad también incluye a quien recibe. Una caja demasiado pesada o mal cerrada traslada el problema a la librera que la abre, y un envío sin albarán le obliga a contar y adivinar. Etiquetar con claridad y avisar antes de despachar ahorra su tiempo tanto como el tuyo.
+### Lo que se pierde también se nombra
 
-### Comunicar sin lavado verde
+Todo cambio quita algo. Un truco que hacía rápido el trabajo, un espacio personal de notas, una conversación que ocurría mientras se pasaban archivos, la sensación de dominar el oficio. Si la comunicación solo habla de beneficios, quien pierde algo siente que no se le ve y resiste con más fuerza. Nombrar la pérdida no la resuelve, pero demuestra que la entiendes.
 
-Decir que un libro es «sostenible» sin definir en qué sentido y sin evidencia es una afirmación vacía, y en algunos países puede infringir normas de publicidad. Mejor: «En el trimestre redujimos los envíos de 24 a 8 para el mismo volumen y reutilizamos 40 cajas». Es comprobable y no promete más de lo que sabe.
+Cuando puedas, conserva lo valioso de lo anterior. Si las notas marginales de Rafael contenían criterios de estilo que nadie más conocía, recógelas en la guía. Si la conversación informal entre diseño y edición detectaba problemas, crea un momento breve y fijo para mantenerla. El cambio no tiene que borrar lo que funcionaba; puede mejorar lo que dolía y preservar lo que servía.
 
-Guarda además la evidencia de cada afirmación en una carpeta: el registro de envíos, las pesadas, la respuesta del proveedor y la fecha. Si alguien pregunta en qué se basa la frase, podrás mostrarlo. Cuando un dato deje de ser cierto, por ejemplo porque volvió a subir el número de envíos, retira o actualiza la comunicación; una mejora publicada no se vuelve permanente por haberse anunciado.
+Y cuando no puedas conservarlo, dilo con claridad: esa función desaparece, por esta razón, y así se cubrirá lo que hacía. Las personas suelen aceptar mejor una pérdida explicada que una descubierta.
 
-Del mismo modo, separa en el texto lo que ya ocurrió de lo que se propone. Una meta se escribe como meta, con su plazo, y nunca en presente. «Queremos reducir a ocho los envíos trimestrales» informa una intención; presentarla como logro antes de medirla convierte un plan honesto en una afirmación falsa.
+### La comunicación cuando nada cambia
 
-### Priorizar mejoras
+Las reuniones de equipo regulares sostienen la confianza mucho antes de cualquier cambio. Si la gerencia solo habla cuando hay un problema o una novedad grande, cada convocatoria suena a mala noticia. Un ritmo estable, breve y con turnos para preguntar, hace que anunciar un cambio sea una parte normal de la vida de la casa y no una alarma.
 
-![Cuatro cuadrantes que cruzan el efecto ambiental esperado de una mejora con el esfuerzo que exige implementarla](../../../assets/diagramas/clases/39-15-3.svg)
+En ese espacio, informa también de lo que se decidió no hacer, de lo que se probó y se dejó, y de lo que sigue pendiente. Cuando las personas ven que la gerencia cierra los temas que abre, creen más en el siguiente anuncio. Esa credibilidad es un recurso que se acumula despacio y se gasta rápido.
 
-El cuadro ayuda a elegir sin querer hacerlo todo. La conclusión es empezar por lo que más pesa y menos cuesta. Los cuadrantes dependen de estimaciones, que conviene revisar con datos tras un periodo de prueba.
+### Cambios que llegan desde fuera
 
-### Convertir el diagnóstico en un plan
+No todos los cambios nacen de la casa. Un distribuidor cambia su formato de datos, una plataforma modifica sus condiciones, una norma obliga a revisar un procedimiento. En esos casos no hay margen para discutir si cambiar, pero sí cómo y en qué orden. Dilo así: «Esto viene de fuera, tenemos hasta tal fecha y lo que podemos decidir es cómo hacerlo». Verifica la vigencia y el alcance de la exigencia antes de transmitirla, porque una noticia mal entendida produce trabajo inútil y pánico.
 
-Un buen diagnóstico puede quedarse en un documento que nadie vuelve a abrir. Para evitarlo, cada mejora se escribe con seis datos: qué problema resuelve, qué cambia en concreto, quién lo hace, cuándo empieza, con qué indicador se medirá y qué señal haría abandonarla. «Reducir envíos» no es una mejora; «a partir del primer lunes del mes, despachar a viveros una vez al mes, medir viajes y roturas de stock, y volver al sistema anterior si un vivero queda sin libros dos veces» sí lo es.
+### Errores de tiempo
 
-Limita el número de cambios simultáneos. Con tres mejoras a la vez en una editorial de tres personas, ya es difícil saber cuál produjo el efecto. Empieza por la que tenga datos de partida y dependa solo de ti, y añade la siguiente cuando la primera sea rutina. Revisa en la fecha fijada aunque no tengas buenas noticias: registrar que algo no funcionó evita volver a probarlo dentro de un año sin recordar por qué se descartó.
+Hay dos extremos. Anunciar demasiado pronto, cuando todo es vago, genera meses de ansiedad y de rumores sin información. Anunciar demasiado tarde deja sin margen para preparar y obliga a improvisar. Un buen momento es cuando puedes explicar el problema con hechos, decir qué se sabe y qué no, y abrir de verdad la pregunta del cómo.
+
+Cuida también el día. Un anuncio importante el viernes a última hora deja a la gente con dudas todo el fin de semana y sin nadie a quien preguntar. Elige un momento en que haya tiempo para conversar después y en que las personas afectadas no estén en el pico de una entrega.
+
+### La historia de cambios anteriores
+
+Cada organización tiene memoria. Si el último proyecto se anunció con grandes palabras y se abandonó sin explicación, el nuevo parte con deuda. No finjas que no ocurrió. Nombra lo que pasó, qué se aprendió y qué será distinto: fecha de revisión, criterio de parada y una persona responsable. La credibilidad vuelve con hechos pequeños cumplidos, no con promesas más grandes.
+
+Evita además lanzar demasiados cambios a la vez. Las personas tienen una capacidad limitada para aprender mientras producen. Mira el calendario maestro: si la temporada alta coincide con un sistema nuevo y una reorganización de colecciones, aplaza algo. La gerencia que no prioriza cambios acaba con muchos a medias y ninguno estable.
+
+### El papel de la gerencia en el día a día
+
+La gente mira lo que la gerencia hace, más que lo que escribe. Si Inés pide usar la ficha y luego envía precios por mensaje de texto, enseñará que la regla es opcional. Si usa el sistema, admite cuando se equivoca y contesta las preguntas en el plazo prometido, el mensaje llega sin discursos.
+
+Cuida a los mandos intermedios. Coordinación de producción recibirá las quejas directas; necesita información antes que el resto, margen para responder «no lo sé todavía, lo pregunto» y apoyo cuando la presión aumente. Dejarla sola entre la gerencia y el equipo es una forma segura de quemar a quien hace funcionar el cambio.
 
 ## Ejemplo guiado
 
-### Caso 1: el defecto de encuadernación
+### Caso 1: el sistema de producción de Puerto Aldaba
 
-Ficticio.
+Ficticio. Inés identifica el motivo: tres versiones «finales», cinco discrepancias y una cubierta antigua en imprenta. Habla primero con Rafael y Julia. Rafael teme ser medido; Inés comprueba que el sistema registra estado de archivos, no horas, y lo dice así. Julia recuerda la herramienta anterior; Inés reconoce que se abandonó sin explicar y propone una fecha de revisión pública con criterios.
 
-**Paso 1.** La queja llega con foto: cuadernillo suelto. El ejemplar tiene la marca T1.
+Mensaje al equipo, texto de muestra inventado:
 
-**Paso 2.** El registro dice que T1 son 1.000 ejemplares en 25 cajas; 15 fueron al distribuidor, 10 a la oficina.
+«A partir del 3 de abril, un libro de primavera se trabajará con una ficha única y carpetas con versiones. El motivo: en el último trimestre tuvimos una cubierta equivocada en imprenta y cinco precios distintos. No se mide el tiempo de nadie ni cambia la forma de corregir el texto. Sí cambia dónde se guarda la versión vigente. Las primeras semanas serán más lentas; hemos reservado dos días de margen en el calendario. Las preguntas pueden hacerse a coordinación o en la caja anónima. El 30 de abril decidiremos si se extiende y contaremos qué aprendimos.»
 
-**Paso 3.** Se abren cinco cajas de la oficina y se revisan diez libros de cada una. Las fallas aparecen en dos cajas, números 18 y 19.
+Antes (versión que no se envió): «Gran noticia: modernizamos la producción con la mejor herramienta del mercado. Todos usarán el sistema desde el lunes».
 
-**Paso 4.** Las cajas vecinas, 16 a 20, se revisan completas. El defecto está en 17, 18 y 19: 120 ejemplares.
+El primero explica, acota y admite costos; el segundo exige entusiasmo y no responde nada.
 
-**Paso 5.** Se consulta qué cajas fueron al distribuidor: el registro muestra que fueron las 1 a 15, así que no incluyen las afectadas. Se avisa igual por si hubiera mezcla.
+El piloto muestra que la ficha no admite dos ilustradores. Se corrige. El segundo título funciona; el tercero revela que un autor externo no puede abrir el formato. Se define una vía alternativa. El 30 de abril se extiende a todos los títulos nuevos; los antiguos se terminan como estaban. Rafael propone una regla de nombres de archivo que se adopta.
 
-**Paso 6.** Se reclama a la imprenta con fotos y lista de cajas; se aparta el lote afectado; se repone el ejemplar al comprador.
+### Caso 2: responder una objeción
 
-Sin el registro por caja, habría habido que revisar 1.000 libros o ignorar el problema.
+Objeción: «Ahora cualquiera puede borrar mi trabajo».
 
-### Caso 2: la propuesta de mejoras
+Respuesta pobre: «No te preocupes, es muy seguro».
 
-Muestra ficticia de tres mejoras: consolidar envíos a viveros en una entrega mensual; dejar de enviar cajas medio vacías; registrar lote y caja de cada salida. Indicadores: envíos por 100 ejemplares, hoy 20, meta 8; incidencias por daño, hoy 4 de cada 100, meta 2; salidas con lote registrado, hoy 0 %, meta 100 %. Revisión a los tres meses.
+Respuesta útil: «El sistema conserva versiones anteriores y solo editorial puede borrar. Probemos juntos a recuperar una versión. Si no se puede, detenemos el uso de esa carpeta».
 
-### Caso 3: un viaje que no se hace
+La segunda respuesta se puede verificar y deja claro qué pasaría si es falsa.
 
-Ficticio. Faro Chico entrega a tres viveros del mismo sector en días distintos porque cada uno pide cuando se queda sin libros. Son seis viajes al mes de unos 30 kilómetros ida y vuelta, 180 kilómetros.
+### Caso 3: el cambio que se detiene
 
-**Paso 1, registrar.** Durante un mes se anota cada entrega: fecha, ejemplares y motivo.
+Ficticio. En junio, Inés quiso además cambiar el proceso de aprobación de cubiertas. El equipo señaló que coincidía con tres títulos de feria. La objeción era de calendario, no de fondo. Se aplazó a septiembre y se comunicó el motivo. Aplazar no fue ceder; fue usar la información que solo el equipo tenía.
 
-**Paso 2, proponer.** La editorial acuerda una entrega mensual con fecha fija y un mínimo de cinco ejemplares por vivero, con un segundo envío solo si uno se agota.
+### Caso 4: el directorio pide velocidad
 
-**Paso 3, medir.** En el mes siguiente hay dos viajes, unos 60 kilómetros, con el mismo número de ejemplares. Uno de los viveros se quedó sin libros tres días.
+Ficticio. Celeste, una de las socias, quiere que el sistema esté en todos los títulos antes de la feria. Inés revisa el calendario y ve que tres libros entran en corrección y maquetación en las mismas semanas. Presenta dos opciones con su costo. La primera extiende ya: exige apoyo externo, implica trabajar con dos métodos y aumenta el riesgo de enviar la versión equivocada durante el periodo más delicado. La segunda prueba en un título antes de la feria y extiende después, con una fecha fija.
 
-**Paso 4, ajustar.** Se sube la entrega a ese vivero en dos ejemplares.
+No pide permiso para hacer lo que ella prefiere; muestra qué se gana y qué se pierde con cada vía y deja la decisión donde corresponde según el mandato. Celeste elige la segunda y pide que la fecha quede en el acta. Comunicarlo así evita que el equipo reciba una prisa sin explicación y que la gerencia cargue en silencio con un compromiso imposible.
 
-**Paso 5, informar.** «En el mes de prueba pasamos de seis a dos recorridos para los tres viveros, con una rotura de stock de tres días en uno». Se informa el problema junto con la mejora. No se calculan emisiones porque no se tiene un factor confiable para el vehículo.
-
-### Caso 4: cerrar un lote
-
-Ficticio. La primera tirada de *Huertos* se da por terminada y se cierra su registro.
-
-**Paso 1, sumar salidas.** Vendidos en todos los canales, 868. Entregados como cortesía y prensa, 50. Donados a una biblioteca que los pidió, 20. Dañados y reciclados, 34. En bodega, 25.
-
-**Paso 2, comprobar.** La suma es 997 sobre 1.000.
-
-**Paso 3, investigar.** En los albaranes aparece una entrega de 2 ejemplares a un taller sin anotar. Se corrige y queda 1 sin explicación.
-
-**Paso 4, documentar.** Se registra la diferencia de 1, se archivan los documentos y se anota el destino de los 25 restantes: venta prioritaria antes de la segunda tirada.
-
-**Paso 5, aprender.** De 1.000 impresos, 34 terminaron dañados, un 3,4 %. Revisando motivos, la mayoría volvió de eventos al aire libre. La mejora propuesta es transportar en cajas rígidas reutilizables para las ferias, medida que se evaluará en el siguiente lote con el mismo indicador.
-
-Con el lote cerrado, la siguiente tirada empieza con su propio código y con una lista de cambios concretos: la forma de transportar, la etiqueta de las cajas y el momento en que se anota cada salida.
+La lección del caso es que la comunicación interna también sube. Si la gerencia traduce hacia abajo decisiones que no comprende y calla hacia arriba las restricciones reales, todos reciben información incompleta y los errores aparecen donde nadie mira.
 
 ## Práctica
 
-### Taller: propuesta logística
+### Taller: un plan de comunicación
 
-**Materiales.** Tus envíos de los últimos meses, reales o los del caso; hoja de cálculo.
+**Materiales:** la hoja de ruta, la lista de personas afectadas y, si es posible, una persona que haga de empleado escéptico.
 
-**Tiempo.** Unos 110 minutos.
+**Paso 1 (20 minutos).** Escribe el motivo en tres frases verificables. Entregable: `motivo.md`.
 
-1. **Diagnóstico (25 min).** Lista envíos, devoluciones, embalajes y excedentes.
-2. **Lote (15 min).** Diseña el código y las columnas.
-3. **Simulacro (20 min).** Imagina un defecto y acota con tu registro.
-4. **Indicadores (25 min).** Cuatro, con definición, fuente y línea base.
-5. **Mejoras (20 min).** Tres, ordenadas en la matriz.
-6. **Plan (5 min).** Responsable, fecha y revisión.
+**Paso 2 (30 minutos).** Completa la tabla de afectados: cambia, gana, pierde, teme, necesita.
 
-**Entregables.** `propuesta-logistica.md` y `registro-lotes.csv`.
+**Paso 3 (30 minutos).** Separa lo abierto de lo cerrado y redacta preguntas para escuchar.
 
-### Simulacro cronometrado
+**Paso 4 (40 minutos).** Redacta el anuncio de una página, las conversaciones previas y el calendario de mensajes con canales y responsables.
 
-Pide a otra persona que elija un ejemplar al azar y responde con tu registro de qué caja y tirada es. Si tardas más de cinco minutos, simplifica el sistema.
+**Paso 5 (20 minutos).** Prepara el registro de objeciones y el ciclo de respuesta.
+
+**Paso 6 (30 minutos).** Define el piloto, medidas, criterios de parada y de extensión. Compila `plan-comunicacion-cambio.md`.
+
+**Paso 7 (20 minutos).** La persona escéptica lanza tres objeciones; clasifícalas en la matriz y responde.
+
+Antes de cerrar el plan, léelo en voz alta como si fueras la persona más escéptica del equipo. Marca cada frase que suene a promesa vacía, cada palabra que no sabrías explicar y cada fecha sin responsable. Corrige eso antes de enviar nada; es la revisión más barata que existe y la que más sorpresas evita.
 
 ## Ejercicios
 
-### 1. Cierre de lote
+### 1. Motivo comprobable
 
-Entraron 500; hay 180 en bodega, 250 vendidos, 40 devueltos pendientes de revisar, 20 donados. ¿Cierra?
+Reescribe «hay que ser más eficientes».
 
-**Criterio de aceptación:** suma. **Solución:** 490; faltan 10 que hay que explicar.
+**Criterio de aceptación:** dos hechos observables y la consecuencia de no actuar.
 
-### 2. Toneladas-kilómetro
+**Pista:** fechas incumplidas, retrabajos.
 
-300 ejemplares de 300 gramos a 500 kilómetros.
+### 2. Ganan y pierden
 
-**Criterio:** cálculo. **Solución:** 90 kilos, 0,09 toneladas por 500 km son 45 tkm.
+Para un cambio de formulario de entrega de originales, analiza a autor, editor y administración.
 
-### 3. Indicador
+**Criterio de aceptación:** cada uno con al menos una ganancia y una pérdida o esfuerzo.
 
-Define «envíos por 100 ejemplares».
+### 3. Clasifica objeciones
 
-**Criterio:** fórmula, fuente y periodo. **Solución:** envíos despachados dividido por ejemplares entregados, por 100, trimestral, desde el registro de despachos.
+Ubica tres objeciones inventadas en la matriz.
 
-### 4. Afirmación
+**Criterio de aceptación:** dice qué comprobarías antes de responder.
 
-Mejora: «Somos una editorial verde».
+### 4. Anuncio de una página
 
-**Criterio:** verificable y acotada. **Pista:** di una acción y su medida.
+Redacta un anuncio para un cambio de reuniones.
 
-### 5. Excedente
+**Criterio de aceptación:** problema, decisión, qué no cambia, fecha, cómo preguntar, próxima actualización.
 
-Tienes 250 ejemplares sin salida. Propón tres destinos con costo.
+### 5. Mala noticia
 
-**Criterio:** respeta contratos y considera transporte. **Pista:** pregunta al receptor antes de enviar.
+El piloto falló. Escribe el aviso en cinco líneas.
+
+**Criterio de aceptación:** dice qué pasó, qué se hará y cuándo se informará, sin culpar.
+
+**Solución comentada:** «El piloto mostró que X. Detenemos la extensión dos semanas. Corregimos Y y volvemos a probar con Z. No cambia el calendario de imprenta. Informaremos el día 15».
+
+### 6. Silencio
+
+Nadie pregunta nada tras el anuncio. ¿Qué haces?
+
+**Criterio de aceptación:** dos vías para obtener información sin presionar.
+
+**Pista:** conversaciones individuales y observar el uso real.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| No saber qué ejemplares fallan | Sin lote | Codificar y registrar por caja |
-| Registro que no cierra | Movimientos sin anotar | Estados obligatorios |
-| Meta ambiental vaga | Sin indicador | Definir medida y línea base |
-| Cifra de emisiones sin fuente | Factor no citado | Declarar origen y supuesto |
-| Donación que nadie quiere | No se preguntó | Acordar antes |
-| Más impacto por «reutilizar» | Viaje extra ignorado | Mirar el conjunto |
+| El equipo se entera tarde | Se anuncia solo lo decidido | Escuchar antes de fijar la solución |
+| Consultar parece teatro | No se dice qué está abierto | Separar el qué del cómo |
+| Vuelven al método antiguo | Fallo de diseño o falta de retiro | Observar y preguntar antes de exigir |
+| Rumores | Silencio entre hitos | Aviso periódico, aun sin novedad |
+| Resistencia personalizada | Se etiqueta a quien critica | Separar la objeción de la persona |
+| Piloto perfecto y fracaso posterior | Atención excesiva en la prueba | Revisar el segundo y tercer uso |
 
-El error más grave es anunciar resultados ambientales sin poder demostrarlos: daña la confianza y puede tener consecuencias legales. El más común es empezar por lo vistoso, como una bolsa con logo reciclado, mientras los libros siguen viajando en cajas medio vacías y volviendo sin venderse.
+Lo más grave es personalizar la resistencia. Si quien señala un fallo se convierte en «el difícil», el fallo seguirá allí y nadie más avisará. El segundo problema grave es prometer lo que no se controla: estabilidad de puestos, ausencia de costos o fechas sin margen.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre trazabilidad hacia atrás y hacia delante?**
+1. ¿Qué hace que un motivo sea comprobable?
 
 <details><summary>Respuesta</summary>
 
-Atrás busca el origen de un ejemplar; delante, a dónde fueron los de un lote.
+Se apoya en hechos observables que el equipo puede recordar o revisar, con consecuencias concretas de no actuar.
 
 </details>
 
-**2. ¿Por qué el ISBN no basta?**
+2. ¿Qué diferencia cambio de transición?
 
 <details><summary>Respuesta</summary>
 
-Identifica la edición y formato, no la tirada o la caja.
+El cambio es el hecho externo con fecha; la transición es el proceso de cada persona para dejar hábitos y aprender.
 
 </details>
 
-**3. ¿Qué es evitar en la jerarquía?**
+3. ¿Cuándo escuchar es inútil?
 
 <details><summary>Respuesta</summary>
 
-No producir ni mover lo innecesario, antes de pensar en reciclar.
+Cuando todo está decidido y se finge consultar. Hay que decir qué está abierto.
 
 </details>
 
-**4. ¿Cómo se calculan las toneladas-kilómetro?**
+4. ¿Cómo lees que alguien siga usando el método antiguo?
 
 <details><summary>Respuesta</summary>
 
-Peso en toneladas por distancia en kilómetros, por tramo.
+Como información: puede haber un fallo, falta de acceso o de formación; se observa y pregunta antes de juzgar.
 
 </details>
 
-**5. ¿Qué acompaña una cifra de emisiones?**
+5. ¿Qué lleva un anuncio?
 
 <details><summary>Respuesta</summary>
 
-El factor usado, su fuente, año, modo y la condición de estimación.
+Problema, decisión, lo que cambia y no, afectados, fecha, apoyo, vía de preguntas y próxima actualización.
 
 </details>
 
-**6. ¿Qué dice una certificación de papel?**
+6. ¿Por qué se comparte también lo rechazado?
 
 <details><summary>Respuesta</summary>
 
-Algo sobre el origen de la fibra según su sistema, no sobre el resto del impacto.
+Porque muestra que la objeción se consideró y explica el motivo, lo que sostiene la confianza.
 
 </details>
 
-**7. ¿Cómo evitas el lavado verde?**
+7. ¿Cuándo detienes un piloto?
 
 <details><summary>Respuesta</summary>
 
-Con afirmaciones concretas, medidas y acotadas, que puedas comprobar.
+Cuando se cumplen las condiciones de parada fijadas: errores nuevos, carga excesiva o función imprescindible ausente.
+
+</details>
+
+8. ¿Qué haces con un tema que no puedes comunicar todavía?
+
+<details><summary>Respuesta</summary>
+
+No mentir; decir que está en estudio y cuándo podrás informar, sin prometer lo que no controlas.
 
 </details>
 
@@ -401,77 +424,70 @@ Con afirmaciones concretas, medidas y acotadas, que puedas comprobar.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Trazabilidad | traceability | Capacidad de reconstruir el recorrido mediante registros. |
-| Lote | batch | Ejemplares con un origen común. |
-| Tonelada-kilómetro | tonne-kilometre | Unidad que combina peso y distancia. |
-| Factor de emisión | emission factor | Emisiones por unidad de actividad. |
-| Consolidación | consolidation | Agrupar envíos en menos viajes. |
-| Excedente | overstock | Ejemplares que no se venden. |
-| Lavado verde | greenwashing | Afirmación ambiental engañosa o sin sustento. |
+| Gestión del cambio | change management | Acompañar el paso a una forma nueva de trabajo |
+| Transición | transition | Proceso personal de adaptación |
+| Resistencia | resistance | Objeción o conducta que se opone o esquiva el cambio |
+| Parte interesada | stakeholder | Persona o grupo afectado o con influencia |
+| Canal | channel | Medio por el que se comunica |
+| Piloto | pilot | Prueba limitada |
+| Línea base | baseline | Medida previa para comparar |
+| Retroalimentación | feedback | Información de vuelta sobre lo que ocurre |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `propuesta-logistica.md` con `registro-lotes.csv`: propuesta de mejoras logísticas con indicadores de impacto y trazabilidad.
+**Artefacto:** `plan-comunicacion-cambio.md` con motivo, afectados, mensajes, canales, calendario, registro de objeciones y piloto.
 
 Lista de verificación:
 
-- Diagnóstico con datos y huecos declarados.
-- Código de lote y registro de movimientos que cierra.
-- Simulacro de defecto resuelto.
-- Al menos cuatro indicadores definidos con línea base.
-- Tres mejoras priorizadas con responsable y fecha.
-- Afirmaciones ambientales acotadas y comprobables.
+- El motivo usa hechos verificables.
+- Se indica qué cambia y qué no.
+- Hay orden de comunicación, empezando por los más afectados.
+- Se define cómo recoger objeciones, con opción anónima.
+- Hay respuesta y plazo para ellas.
+- El piloto tiene éxito, parada y fecha de decisión.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Trazabilidad | Sin lote | Registro completo | Probado con simulacro |
-| Impacto | Declaraciones | Indicadores físicos | Con fuentes, límites y revisión |
-| Mejoras | Lista de deseos | Priorizadas | Con costos, efectos y seguimiento |
+| Motivo | Lema general | Problema observable | Con costo de no actuar y límites |
+| Personas | Un solo mensaje | Mensajes por grupo | Anticipa pérdidas y apoyo |
+| Diálogo | Solo informa | Registra y responde | Muestra cambios surgidos de objeciones |
+| Prueba | Lanzamiento total | Piloto con medida | Revisión posterior y criterio de parada |
 
 ## Límites
 
-La clase no calcula la huella completa de un libro, que requiere análisis de ciclo de vida con datos de papel, impresión y uso. No cubre requisitos de productos especiales, como libros con juguetes o materiales para niños, que pueden tener normas de seguridad propias.
+No hay una fórmula que garantice la adopción. Los modelos de cambio que circulan son marcos útiles para pensar, no leyes, y deben adaptarse al tamaño y la cultura de cada casa. La clase no cubre negociación colectiva ni cambios de condiciones laborales, que dependen de la ley aplicable y requieren asesoría; no es asesoría legal ni laboral.
 
-Las normas ambientales, de seguridad y de publicidad cambian y dependen de la jurisdicción; no es asesoría legal. En ética, no traslades el impacto a otros para mostrar buenos números. Si usas inteligencia artificial para estimar emisiones, no aceptes factores sin fuente verificable y declara su uso.
+Las reuniones y materiales deben ser accesibles: texto legible, alternativas para quien no puede asistir y formatos compatibles con lectores de pantalla. Si usas IA para redactar mensajes, revisa que no prometa cosas que no decidiste y no introduzcas datos personales del equipo sin autorización. Declara su uso.
 
-### ¿Compensar emisiones resuelve el problema?
+### Preguntas frecuentes
 
-La compensación financia proyectos externos; su calidad varía y no reduce lo que emites. Si se usa, va después de reducir y se informa con claridad, sin decir que el libro no tiene impacto.
+**¿Cuánto avisar antes?** Lo suficiente para preguntar y prepararse; depende del alcance. Un cambio pequeño puede bastar con dos semanas, uno que altera funciones requiere mucho más.
 
-### ¿Quién debe llevar el registro si hay distribuidor?
+**¿Y si la mayoría quiere el cambio y una persona no?** Escucha su razón, comprueba si es fallo, apoya su transición. La mayoría no convierte en falsa su objeción.
 
-El distribuidor registra lo que pasa por su bodega y puede no conservar la relación entre lote y tienda. Pregúntale qué puede informar y cómo. El lote y la caja que sale de tu oficina son responsabilidad tuya; si el distribuidor mezcla cajas de distintas tiradas, tu trazabilidad termina en su puerta y conviene saberlo antes de necesitarla.
-
-### ¿Puedo calcular la huella de mi libro?
-
-Puedes estimar partes, como el transporte que controlas y el peso del embalaje. La huella completa incluye la fabricación del papel, la impresión, la energía, la distribución y el final de vida, y exige datos de proveedores y un método definido. Si publicas una cifra, di qué incluye, qué deja fuera, qué factores usaste y quién la calculó. Una estimación parcial presentada como total es peor que no publicar número.
-
-### ¿Vale la pena el registro con pocos libros?
-
-Sí, a escala pequeña: una hoja con caja y destino se llena en minutos y resulta decisiva el día que aparece un defecto.
+**¿Se puede cambiar sin piloto?** A veces por urgencia o obligación externa. Entonces planifica revisión temprana y una forma de corregir.
 
 ## Fuentes
 
-- BookNet Canada, artículo del 24 de diciembre de 2025 sobre la enmienda al reglamento europeo de productos libres de deforestación. Qué respalda: la exclusión de libros e impresos y el aplazamiento mencionados (fuente secundaria, no oficial; consultada el 2026-12-26).
-- Reglamento (UE) 2023/1115 sobre productos asociados a la deforestación y sus modificaciones. Qué respalda: el marco que se menciona (sugerida, no consultada en esta versión).
-- ISO 14083, cuantificación y notificación de emisiones de gases de efecto invernadero de operaciones de cadenas de transporte. Qué respalda: la existencia de un método normalizado (sugerida, no consultada en esta versión).
-- GHG Protocol, estándares corporativos y de cadena de valor. Qué respalda: el inventario de emisiones de una organización (sugerida, no consultada en esta versión).
-- GS1, estándares de identificación y códigos de barras. Qué respalda: la identificación de productos y bultos (sugerida, no consultada en esta versión).
-- Forest Stewardship Council y PEFC, sistemas de certificación forestal. Qué respalda: la certificación del origen de la fibra (sugerida, no consultada en esta versión).
+- John P. Kotter, *Leading Change*, Harvard Business Review Press. Respalda la necesidad de explicar el motivo y sostener la comunicación. (sugerida, no consultada en esta versión)
+- William Bridges, *Managing Transitions*. Respalda la distinción entre cambio y transición. (sugerida, no consultada en esta versión)
+- Chip Heath y Dan Heath, *Switch: How to Change Things When Change Is Hard*. Respalda estrategias prácticas para facilitar el cambio. (sugerida, no consultada en esta versión)
+- Amy C. Edmondson, *The Fearless Organization*. Respalda la importancia de que las personas puedan expresar dudas sin castigo. (sugerida, no consultada en esta versión)
+- Peter F. Drucker, *La gerencia: tareas, responsabilidades y prácticas*. Respalda el marco del trabajo directivo. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase retoma Logística y almacenaje, Gestión de stock y reimpresiones y Datos de ventas: fuentes y uso. Continúa en Ética, sostenibilidad y responsabilidad editorial.
+Se apoya en Liderazgo de equipos editoriales y Transformación digital de la editorial, y usa la línea base del tablero de Indicadores de gestión y tablero directivo.
 
-El siguiente paso es Proyecto: plan de distribución de un título. Allí reunirás canales, condiciones, precio, simulación, logística, stock, datos y riesgos. Tus indicadores de esta clase serán parte de la sección de medición del plan.
+A veces el cambio no lo eliges: llega como una acusación pública, un error impreso o una retirada. En Gestión de crisis y reputación verás cómo decidir con poca información sin reaccionar por impulso.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.14](../../39/14/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.16 →](../../39/16/README.md)**
+**[← Clase 39.14](../../39/14/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.16 →](../../39/16/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

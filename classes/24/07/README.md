@@ -1,520 +1,429 @@
 <div align="center">
 
-# 📗 Clase 24.07 — Markdown
+# 📗 Clase 24.07 — EPUB, PDF y archivos
 
-**Bloque 24 · Software y producción editorial · clase 7 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 7 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.06](../../24/06/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.08 →](../../24/08/README.md)**
+**[← Clase 24.06](../../24/06/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.08 →](../../24/08/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-Traes de las clases anteriores dos ideas: que los estilos declaran la función de cada párrafo, y que un formato abierto y legible protege tu trabajo. En «Obsidian» además escribiste notas en archivos que terminan en .md sin detenerte en sus reglas. Aquí las vas a entender.
+Ya sabes preparar un libro en rústica, en tapa dura y en ebook, y tienes una tabla de identificadores que dice cuántos productos ofreces. Cada uno de esos productos necesita uno o más archivos. Aquí aprenderás qué archivo se entrega para qué, qué requisitos tiene, cómo comprobar que está bien y por qué una plataforma que acepta tu archivo no garantiza que el lector lo vea bien.
 
-Markdown es una notación para escribir texto con estructura usando signos corrientes del teclado. Un signo de almohadilla al comienzo de una línea dice «esto es un título»; un par de asteriscos dice «esto va enfatizado». El archivo sigue siendo texto plano: letras, números y signos, sin información oculta de formato. La creó John Gruber a principios de los años dos mil, pensando en que el texto marcado se pudiera leer cómodamente tal como está y convertirse en HTML.
+El caso de esta clase es ficticio. Camila Ortiz terminó una guía de 140 páginas sobre cómo hacer encuadernación casera, con 30 fotografías y varias tablas de medidas. Exportó desde su procesador de texto un único PDF y lo subió tanto como interior de la rústica como «ebook». La plataforma no lo rechazó. Tres semanas después, un lector escribió que en su teléfono las tablas eran ilegibles y que los márgenes de la versión impresa salían desplazados. Camila creía que «el archivo estaba bien porque lo aceptaron».
 
-El caso conductor es ficticio. Baltasar Irigoyen escribe un manual corto sobre cómo cuidar instrumentos de cuerda. Trabaja en un ordenador antiguo, comparte borradores con un luthier que usa el teléfono y quiere publicar el resultado como página web y como PDF. Un procesador le complica las tres cosas. Probará a escribir el capítulo sobre cuerdas en Markdown.
-
-Al terminar tendrás un capítulo breve con encabezados, listas, tabla y nota, convertido a otro formato y revisado.
+Vas a producir un **paquete de archivos finales validados** con su informe de verificación: `informe-archivos.md`, junto a las exportaciones de prueba. Puedes trabajar con un texto corto inventado; lo que importa es el método.
 
 ## Resultados de aprendizaje
 
-Al finalizar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué es un lenguaje de marcas ligero y por qué separa el contenido del aspecto.
-2. Escribir encabezados, párrafos, énfasis, listas, citas, código, enlaces, imágenes y tablas con sintaxis correcta.
-3. Distinguir la sintaxis común de las extensiones propias de ciertas herramientas.
-4. Predecir qué hará un procesador con casos ambiguos, como saltos de línea o listas anidadas.
-5. Convertir un capítulo a HTML u otro formato y comprobar que la estructura llegó.
-6. Fijar un conjunto de convenciones para un proyecto de varios archivos.
-7. Decidir cuándo Markdown es adecuado para un libro y cuándo no.
+1. Elegir entre EPUB, PDF y otros formatos según el producto y el canal.
+2. Explicar qué contiene un EPUB y por qué su estructura importa para la lectura y la accesibilidad.
+3. Preparar un PDF de interior con fuentes incrustadas, márgenes, sangrado y resolución de imágenes adecuados.
+4. Validar archivos con herramientas y distinguir lo que detectan de lo que no detectan.
+5. Revisar en vista previa y en aparatos, registrando defectos con método.
+6. Mantener un sistema de versiones y archivos maestros que permita corregir sin improvisar.
 
 ## Por qué importa
 
-El problema auténtico es la fragilidad del texto formateado. Copias un capítulo de un documento a una web y aparecen fuentes extrañas, espacios dobles y títulos que no son títulos. El origen suele estar en que la estructura y el aspecto viajan mezclados y cada programa los entiende a su modo.
+El archivo es el producto en digital y la receta de fabricación en papel. Un error en él se repite en cada ejemplar vendido. A diferencia de una errata en la conversación, no se corrige con una disculpa: hay que corregir, volver a validar, volver a subir y esperar. En el intermedio, lectores reciben el defecto.
 
-Markdown propone otra cosa: escribe solo la estructura, con marcas que tú mismo puedes ver, y deja el aspecto para después. Así nada queda escondido. Si una línea es un título, hay una almohadilla delante que lo demuestra. El precio es que no ves la página final mientras escribes y que algunas necesidades editoriales no caben en la notación básica.
+Además, la aceptación automática es engañosa. Una plataforma comprueba que el archivo cumpla algunas condiciones mínimas. No comprueba que una tabla se entienda, que un pie de foto siga a su imagen o que un lector con lector de pantalla pueda navegar. Esa comprobación es tuya.
 
 | Tema | Mecanismo | Por qué importa |
-|---|---|---|
-| Texto plano | Archivo sin formato oculto | Se abre con cualquier editor y dura |
-| Marcas | Signos que declaran la función | La estructura es visible y comprobable |
-| Procesador | Programa que interpreta las marcas | Dos procesadores pueden discrepar en los bordes |
-| Extensiones | Sintaxis añadida por una herramienta | Amplían el alcance y reducen portabilidad |
-| Estilo aparte | Plantilla u hoja de estilo | Un mismo texto puede verse de varias maneras |
-| Conversión | Traducción a HTML, PDF, EPUB | Permite una fuente y varias salidas |
+| --- | --- | --- |
+| Formato por producto | EPUB fluye; PDF fija la página | Un formato equivocado arruina la lectura |
+| Estructura interna | Capítulos, encabezados, enlaces y metadatos | Permite navegar y leer con ayudas |
+| Fuentes e imágenes | Incrustación y resolución | Evita sustituciones y pérdida de calidad |
+| Validación | Comprobación automática contra reglas | Atrapa errores que no se ven |
+| Versiones | Un maestro y registro de cambios | Permite corregir sin crear copias contradictorias |
 
 ## La idea, paso a paso
 
-### Qué es un lenguaje de marcas
+### Primero, el archivo maestro
 
-Marcar un texto es añadirle señales que dicen qué es cada parte. Los correctores lo hacían a mano sobre el papel. Los lenguajes de marcas informáticos hacen lo mismo dentro del archivo. HTML es uno de ellos: rodea el texto con etiquetas entre ángulos. Es muy expresivo y bastante incómodo de escribir a mano.
+Antes de hablar de formatos, hay que decidir cuál es la **fuente única de verdad** de tu libro: el archivo donde se hacen las correcciones. Puede ser un documento de texto estructurado con estilos, un archivo de un programa de maquetación o un sistema de marcado como Markdown. Lo esencial no es cuál, sino que sea uno.
 
-Markdown es un lenguaje de marcas ligero: usa menos señales y más naturales. Muchas imitan costumbres antiguas del correo electrónico, como poner asteriscos para subrayar una palabra o el signo de mayor que para citar. Por eso un archivo sin convertir ya se lee con comodidad.
+Si corriges en el PDF una palabra y no en el manuscrito, al exportar de nuevo la palabra vuelve mal. Si corriges en el EPUB a mano y olvidas el interior impreso, tendrás dos versiones distintas del mismo libro. La disciplina es: corregir en el maestro y volver a exportar. Cuando el formato de salida exija ajustes propios que no caben en el maestro, anótalos en una lista para repetirlos en cada exportación.
 
-Un archivo Markdown no tiene aspecto propio. Cuando lo ves bonito en una aplicación, esa aplicación ha decidido la fuente, los tamaños y los colores. Otra aplicación decidirá otros. Esto desconcierta al principio y es justo la ventaja: el aspecto se puede cambiar sin tocar el texto.
+Usa **estilos**, no formato manual. Un título de capítulo marcado como «Título 1» se puede convertir en un elemento de navegación; uno que solo está en negrita y en letra grande es para el programa un párrafo cualquiera. La misma regla vale para listas, citas, pies de foto y tablas. Esta decisión, tomada al escribir, ahorra la mitad de los problemas de conversión.
 
-![Cinco pasos que muestran cómo un texto con marcas se guarda como texto plano, se interpreta, se convierte en estructura y recibe un estilo](../../../assets/diagramas/clases/24-07-1.svg)
+![Secuencia de seis pasos: manuscrito maestro, exportación por formato, validación técnica, revisión visual, registro de versión y carga en la plataforma](../../../assets/diagramas/clases/24-07-1.svg)
 
-La secuencia de la figura separa las fases. Tú intervienes en la primera y, si quieres, en la última. El paso de interpretar es donde aparecen casi todas las sorpresas, porque depende de qué reglas siga el procesador. La figura simplifica: algunas herramientas saltan directamente de las marcas a un formato de salida sin que veas la estructura intermedia.
+La figura muestra una cadena con un solo origen y varias salidas. La conclusión que sostiene es que la corrección se hace arriba y la verificación abajo, en cada salida por separado. Deja de valer como secuencia estricta cuando una prueba física revela un problema de maquetación: entonces vuelves atrás, a veces hasta el maestro, a veces solo hasta la plantilla de diseño.
 
-### Archivos, editores y codificación
+### Dos lógicas distintas: fluir y fijar
 
-Un archivo Markdown suele llevar la extensión .md. Puedes escribirlo con cualquier editor de texto plano. Los hay sencillos, incluidos en el sistema, y otros que colorean las marcas, muestran una vista previa al lado o permiten moverse por los encabezados. No necesitas ninguno en particular.
+![Comparación entre un archivo reflowable que se adapta a la pantalla y un archivo de página fija que conserva la disposición exacta](../../../assets/diagramas/clases/24-07-2.svg)
 
-Guarda siempre en la codificación UTF-8, que representa tildes, eñes, signos de apertura de interrogación y rayas. Si al abrir un archivo ves signos extraños donde había una vocal acentuada, casi siempre alguien lo leyó o guardó con otra codificación. No lo corrijas a mano letra por letra: vuelve a abrirlo indicando la codificación correcta.
+Un archivo **reflowable** reorganiza el texto según el tamaño de pantalla y las preferencias de quien lee: cambia letra, tamaño, márgenes, color de fondo. No existe «la página 37» estable. Un archivo de **página fija** conserva cada línea donde la pusiste. La figura resume una elección que no es cuestión de gusto: el primero sirve para leer en pantallas variadas; el segundo para imprimir o para libros cuya composición es el contenido mismo. Deja de valer en libros muy ilustrados digitales, donde existe el EPUB de diseño fijo, con sus propias limitaciones.
 
-Evita escribir Markdown en un procesador de texto que sustituye las comillas rectas por tipográficas, convierte guiones en rayas o pone mayúscula al empezar línea. Esas ayudas alteran las marcas, sobre todo dentro del código.
+De ahí sale la regla principal: un PDF pensado para papel no suele ser un buen ebook. En un teléfono obliga a ampliar y desplazarse, no respeta preferencias de tamaño de letra y suele ser hostil para lectores de pantalla si no está etiquetado. Vender un PDF puede ser legítimo cuando el comprador quiere exactamente la página, por ejemplo para imprimir fichas en casa; hay que decirlo en la ficha.
 
-### Párrafos y saltos de línea
+### EPUB por dentro
 
-Un párrafo es una o varias líneas seguidas. Se separa del siguiente con una línea en blanco. Esta es la regla que más sorprende: si pulsas la tecla de nueva línea una sola vez, al convertir las dos líneas se unen en un mismo párrafo.
+El **EPUB** es un formato abierto mantenido por el W3C. En términos prácticos, es un paquete comprimido que contiene páginas en XHTML, hojas de estilo, imágenes, un archivo de paquete con los metadatos y el orden de lectura, y un documento de navegación con el índice. No necesitas escribirlo a mano, pero entenderlo ayuda a diagnosticar.
 
-```markdown
-Las cuerdas envejecen aunque no se toquen.
-Conviene revisarlas cada cierto tiempo.
+El **orden de lectura** (llamado *spine*) define la secuencia en que se muestran los documentos. El **documento de navegación** es el índice que usan los aparatos para saltar entre capítulos. El **archivo de paquete** declara título, autor, idioma, identificador y lista de recursos. Si una fuente, una imagen o una hoja de estilo falta en la lista, el archivo está mal formado.
 
-Este es otro párrafo.
-```
+De aquí salen consecuencias concretas. Declarar el **idioma** correcto permite que los lectores de pantalla pronuncien bien y que el aparato haga la división silábica adecuada. Incluir **texto alternativo** en las imágenes hace que alguien que no las ve reciba la información. Usar encabezados jerarquizados permite saltar. Cada uno de estos puntos es invisible en una mirada rápida y decisivo para parte de tus lectores.
 
-Las dos primeras líneas forman un párrafo; la tercera frase, tras la línea en blanco, forma otro.
+Ejemplo. En la guía de Camila, las tablas de medidas estaban como imágenes capturadas de una hoja de cálculo. En un teléfono quedaban diminutas y el lector de pantalla no las leía. La solución fue reconstruirlas como tablas reales con encabezados de columna, y para las que no cabían, dividirlas en tablas más pequeñas o convertirlas en listas descriptivas.
 
-Cuando necesitas un salto sin cambiar de párrafo, como en un poema, la especificación CommonMark admite dos espacios al final de la línea o una barra invertida al final. Los dos espacios son invisibles y algunos editores los eliminan al guardar, así que la barra invertida es más segura donde el procesador la reconoce. Ciertas aplicaciones, además, tratan cualquier salto como salto real. Por eso un poema puede verse bien en tu editor de notas y quedar en una sola línea al publicarlo. Pruébalo en el destino.
+El contraejemplo también es útil: una imagen decorativa, como un separador de capítulo, no necesita texto alternativo descriptivo; se marca como decorativa para que la ayuda de lectura la salte en lugar de anunciar «imagen» cada vez.
 
-### Encabezados
+### PDF de interior: una página exacta
 
-Los encabezados se marcan con almohadillas, de una a seis, seguidas de un espacio. Cuantas más almohadillas, más profundo el nivel. Una almohadilla es el título principal; dos, una sección; tres, un apartado dentro de ella.
+Para la impresión, el **PDF** de interior lleva la maquetación definitiva. Los requisitos concretos dependen del servicio, pero el razonamiento es común.
 
-```markdown
-## Las cuerdas
-### Cuándo cambiarlas
-### Cómo guardarlas
-```
+El **tamaño de página** del PDF debe coincidir con el tamaño de corte elegido, o con ese tamaño más el sangrado si alguna imagen llega al borde. El **sangrado** es la franja adicional que se imprimirá y se cortará para que no queden filetes blancos. Los **márgenes** dejan aire entre el texto y el corte; el interior, junto al lomo, necesita más porque las páginas se curvan. Las **páginas** van en orden, con las blancas que correspondan: en libros impresos el primer capítulo suele empezar en página impar.
 
-Usa los niveles por su función, no por su tamaño. Si saltas del segundo al cuarto porque te gusta más la letra pequeña, rompes la jerarquía y el índice generado será confuso. Decide qué representa cada nivel en tu libro, por ejemplo el primero para el título del capítulo, y mantenlo en todos los archivos.
+Las **fuentes** deben ir **incrustadas**, es decir, incluidas dentro del archivo, porque el equipo de la imprenta puede no tenerlas. Sin incrustación, el texto puede sustituirse por otra letra y mover todas las líneas. Comprueba además que la licencia de la tipografía permita incrustarla y usarla en un producto vendido; algunas no lo permiten.
 
-Algunos procesadores permiten dar a un encabezado un identificador propio entre llaves para enlazarlo. Es una extensión. Otros generan el identificador automáticamente a partir del texto, con reglas que varían, así que un enlace interno puede funcionar en un sitio y no en otro.
+Las **imágenes** necesitan resolución suficiente al tamaño final. Una fotografía que se ve bien en la pantalla a escala pequeña puede quedar pixelada al imprimirla más grande. La recomendación habitual en la industria es del orden de 300 puntos por pulgada para fotografías, pero confirma lo que pida tu servicio. Ampliar artificialmente una imagen pequeña no añade detalle.
 
-### Énfasis
+El **color** también se decide: un interior en blanco y negro debe convertirse intencionadamente a escala de grises y revisarse, porque colores distintos pueden volverse el mismo gris. Una tabla que distinguía categorías por color deja de distinguirlas en papel; usa además rótulos o tramas.
 
-Un asterisco o un guion bajo a cada lado produce cursiva; dos producen negrita. La recomendación práctica es usar asteriscos, porque los guiones bajos dentro de una palabra se interpretan de manera distinta y suelen aparecer en nombres de archivo y direcciones.
+Algunas imprentas piden variantes normalizadas del PDF para impresión, conocidas como **PDF/X**, definidas en la norma ISO 15930. Si el servicio pide una, expórtala desde una herramienta que la genere correctamente; no basta con renombrar el archivo.
 
-Recuerda que la marca expresa énfasis, y el resultado habitual es la cursiva. Pero en un libro la cursiva cumple otras funciones: títulos de obras, palabras extranjeras. Markdown básico no las distingue. Si necesitas separarlas, tendrás que usar una extensión que permita asignar clases, o aceptar que ambas salgan igual.
+### El PDF de cubierta es un archivo aparte
 
-Si quieres escribir un asterisco como asterisco, precédelo de una barra invertida. Lo mismo sirve para otras marcas: la almohadilla al principio de línea, el corchete o el guion que no quieres convertir en lista. A esto se le llama escapar un signo.
+La cubierta no forma parte del interior. Se entrega como una sola hoja que abarca contracubierta, lomo y portada, con sangrado y según una plantilla calculada con el número de páginas y el papel. Para tapa dura tiene además la envoltura. Guarda el archivo de cubierta junto a la plantilla y con la misma fecha, para saber con qué datos se calculó.
 
-### Cómo lee un procesador: bloques y elementos en línea
+Si el número de páginas cambia al corregir el interior, el lomo cambia: **la cubierta se revisa de nuevo**. Es uno de los errores más fáciles de cometer porque las dos tareas se sienten independientes.
 
-Para predecir el resultado conviene imaginar que el programa lee en dos pasadas. Primero divide el archivo en bloques: este es un encabezado, este un párrafo, este una lista, este un bloque de código. Para decidirlo mira sobre todo cómo empiezan las líneas y dónde hay líneas en blanco. Después, dentro de cada bloque, busca los elementos en línea: énfasis, enlaces, fragmentos de código.
+### Otros formatos de entrada
 
-Este orden explica muchos comportamientos. Un asterisco abierto en un párrafo y cerrado en el siguiente no produce cursiva, porque el énfasis no cruza de un bloque a otro. Si quieres enfatizar dos párrafos, marcas cada uno. Un guion al principio de línea puede convertir en lista lo que tú pensabas como inciso, porque la decisión sobre bloques se toma antes de entender la frase. Y dentro de un bloque de código nada se interpreta, porque el bloque ya quedó clasificado.
+Las plataformas suelen aceptar también documentos de procesador de texto o formatos propios, y los convierten. Es cómodo, pero deja la conversión en manos de la máquina. Si subes un documento con estilos limpios, el resultado puede ser aceptable; si está lleno de tabulaciones, saltos de línea manuales y espacios repetidos para alinear, saldrá deforme. Un EPUB preparado y validado por ti da más control. La lista de formatos aceptados cambia, así que verifica vigencia en la documentación oficial antes de elegir.
 
-El diálogo en español merece una advertencia. La raya de diálogo es un carácter distinto del guion del teclado. Si escribes las réplicas con la raya correcta, el procesador no las confunde con una lista. Si usas el guion corto seguido de espacio, obtendrás una lista de viñetas donde querías una conversación. Aprende cómo se escribe la raya en tu sistema, o configura el editor para insertarla, y revisa que no queden guiones sustitutos.
+### Validar: qué hace la máquina y qué no
 
-Con los espacios pasa algo parecido. Varios espacios seguidos se reducen a uno al convertir a HTML, y cuatro espacios al comienzo de una línea pueden convertirla en un bloque de código según la sintaxis clásica. Quien sangra un párrafo con espacios, por costumbre de máquina de escribir, se encuentra de pronto con letra de ancho fijo. La sangría es asunto de la hoja de estilo, nunca del archivo.
+Validar es comprobar automáticamente que un archivo cumple reglas. Para EPUB, la herramienta de referencia es **EPUBCheck**, que detecta errores de estructura, recursos ausentes y código mal formado. Para accesibilidad de EPUB existe **Ace by DAISY**, que señala problemas como imágenes sin texto alternativo o navegación deficiente. Las plataformas ofrecen además sus propios previsualizadores, que muestran cómo se verá el libro en su entorno.
 
-### Listas
+Para PDF, puedes inspeccionar en un lector de PDF la pestaña de propiedades para ver si las fuentes están incrustadas, y usar las funciones de verificación previa de un programa profesional si lo tienes.
 
-Las listas sin orden empiezan cada elemento con un guion, un asterisco o un signo más, seguido de espacio. Las ordenadas empiezan con un número y un punto. Elige un signo y no lo cambies.
+Lo que la máquina **no** detecta: una frase cortada, un pie de foto separado de su imagen, una tabla ilegible, un índice que apunta al capítulo equivocado, una imagen girada, un texto alternativo que dice «foto». Un informe de validación limpio significa que el archivo cumple unas reglas, no que sea un buen libro.
 
-```markdown
-1. Afloja la cuerda.
-2. Retira la cuerda vieja.
-3. Limpia el puente:
-   - con un paño seco;
-   - sin productos abrasivos.
-```
+![Capas de control de un archivo: cumple el formato, cumple los requisitos del canal y funciona bien para quien lee](../../../assets/diagramas/clases/24-07-3.svg)
 
-Para anidar, sangra el elemento hijo lo suficiente como para alinearlo con el texto del padre. La cantidad exacta de espacios que se exige cambia según el procesador, y es una fuente frecuente de listas que salen planas. Usa espacios, no tabulaciones, y sangra de forma constante.
+Los tres niveles de control se apoyan unos en otros. Sin formato válido, lo demás es frágil; sin cumplir los requisitos del canal, el archivo no se publica o se publica mal; sin mirar como lector, puedes aprobar un libro ilegible. La figura sostiene que una sola comprobación no basta. No vale como orden rígido: a veces la lectura real revela que la estructura misma estaba mal.
 
-Un caso que engaña: una línea que empieza con un año seguido de punto, como «1998. Aquel invierno», puede convertirse en una lista que empieza en ese número. Se evita escapando el punto con una barra invertida.
+### Revisar como lee la gente
 
-### Citas y separadores
+La revisión visual tiene método. No hojees. Define una muestra que incluya las partes difíciles: la portada, el índice, el comienzo de cada capítulo, cada tabla, cada imagen, cada nota y el final. En el EPUB, prueba al menos en tres entornos distintos: la vista previa de la plataforma, una aplicación de lectura en el teléfono y otra en un aparato o programa diferente. En cada uno cambia el tamaño de letra al máximo y al mínimo, activa el modo oscuro y prueba a saltar desde el índice.
 
-Una cita en bloque se marca con el signo de mayor que al comienzo de cada línea, seguido de un espacio. Puede contener varios párrafos, poniendo el signo también en las líneas en blanco intermedias.
+En el modo oscuro aparecen defectos típicos: imágenes con fondo blanco que brillan como carteles, texto con color fijo que desaparece sobre fondo negro. La solución es no fijar colores innecesarios y revisar las imágenes.
 
-```markdown
-> La madera responde a la humedad antes de que tú la notes.
->
-> — nota del luthier (ficticio)
-```
+En el PDF de impresión, revisa a tamaño real en pantalla y, mejor, imprime en casa algunas páginas al 100 % para juzgar el cuerpo de letra y los márgenes. No sustituye a la prueba física del servicio, que verás más adelante.
 
-Tres o más guiones solos en una línea producen un separador horizontal, que puedes usar entre escenas. Cuidado: tres guiones justo debajo de una línea de texto, sin línea en blanco, convierten esa línea en un encabezado, según una forma antigua de marcar títulos. Deja siempre una línea en blanco antes del separador. Y ten presente que un separador visual no dice nada a quien lee con lector de pantalla si la herramienta de salida lo omite; comprueba cómo se traduce.
+Registra cada defecto con cuatro datos: dónde está, qué se ve, gravedad y causa probable. Sin registro, el mismo error se corrige dos veces o ninguna.
 
-### Código
+### Versiones, nombres y copias
 
-Para mostrar texto tal cual, sin que se interpreten sus marcas, rodéalo con acentos graves. Uno a cada lado si va dentro de la línea; tres en líneas propias, antes y después, si es un bloque. Puedes indicar el lenguaje junto a los tres primeros para que se coloree.
+Nombra los archivos de forma que cuenten qué son: `guia-encuadernacion_rustica_interior_v03_2026-02-10.pdf`, no `final-final.pdf`. Guarda las versiones publicadas sin modificarlas. Si quieres comprobar que un archivo es exactamente el mismo que subiste, puedes calcular una **suma de control** (un número derivado del contenido, como SHA-256): si cambia un solo carácter, cambia la suma. No es imprescindible, pero es una forma barata de no confundir copias.
 
-En un libro que no habla de programación lo usarás poco. Aun así es la manera de enseñar la propia sintaxis, y evita que un nombre de archivo con guiones bajos aparezca medio en cursiva.
+Mantén copias fuera de la plataforma: maestro, exportaciones, cubierta, plantillas, imágenes originales en máxima calidad, tipografías con sus licencias. La plataforma no es tu archivo. Si cierran tu cuenta o cambian sus formatos, debes poder reconstruir el libro.
 
-### Enlaces e imágenes
+### Tablas, notas, índices y otras piezas difíciles
 
-Un enlace en línea se escribe con el texto visible entre corchetes y la dirección entre paréntesis, pegados. Existe además la forma por referencia, que deja el texto limpio y reúne las direcciones abajo. La imagen se escribe igual que el enlace pero con un signo de admiración delante, y el texto entre corchetes pasa a ser el texto alternativo.
+Las piezas que más se rompen merecen diseño específico. Las **tablas** anchas no caben en un teléfono: reduce columnas, parte la tabla o transforma cada fila en un pequeño bloque de datos. Las **notas al pie** no existen como tales en una pantalla que fluye; se convierten en enlaces que abren la nota y vuelven al texto, y hay que probar ambos sentidos. El **índice analítico** por número de página no sirve en un EPUB sin páginas fijas: puede convertirse en enlaces o suprimirse, avisando. Las **referencias internas** del tipo «véase la página 32» deben reescribirse como «véase el apartado sobre lomos», con enlace.
 
-```markdown
-Consulta la guía de [CommonMark][spec] antes de dudar.
+Los **poemas** y el código necesitan especial cuidado con saltos de línea, porque el reflujo los parte. Marca cada verso como elemento propio y usa sangrías de continuación.
 
-![Puente de un violín visto de frente, con las cuatro cuerdas][puente]
+Este es un buen momento para probar tu libro con un caso real: busca la peor pieza, conviértela primero y ajústala antes de convertir el libro entero. Te ahorrará rehacer todo por una decisión de estilo equivocada.
 
-[spec]: https://commonmark.org
-[puente]: imagenes/puente.jpg
-```
+### Peso, portada y metadatos incrustados
 
-El texto de un enlace debe decir adónde lleva. «Aquí» no sirve a quien salta de enlace en enlace con un lector de pantalla. El texto alternativo de una imagen describe lo que la imagen aporta, no su nombre de archivo. Si es puramente decorativa, su descripción puede ir vacía.
+Un ebook con fotografías enormes pesa mucho, tarda en descargarse y algunas plataformas descuentan costos de entrega según el tamaño o imponen un límite. Redimensiona las imágenes al tamaño que realmente se mostrará, comprímelas y compara la calidad a simple vista. No reduzcas tanto que el detalle que el libro enseña se pierda.
 
-La imagen no se guarda dentro del archivo: solo se indica su ruta. Si mueves la carpeta de imágenes, se rompe. Usa rutas relativas al archivo, nombres sin espacios ni tildes y mantén texto e imágenes en la misma carpeta del proyecto.
+La imagen de portada suele entregarse aparte, además de la que va dentro del archivo, y debe leerse en miniatura. Los metadatos incrustados (título, autor, idioma, identificador) deben coincidir con los de la ficha de la tienda. Un título incrustado como «Documento1» aparece a veces en el aparato del lector, y delata un archivo que nadie revisó.
 
-### Tablas
+### Cuando la conversión sale mal: leer el síntoma
 
-Las tablas no estaban en la sintaxis original. Son una extensión muy difundida: las reconocen muchos procesadores, pero no todos. Se dibujan con barras verticales y una línea de guiones bajo el encabezado. Los dos puntos en esa línea indican la alineación.
+Conviene aprender a razonar desde el defecto hacia la causa, porque las herramientas de conversión rara vez explican qué hicieron. Estos son los síntomas más habituales y lo que suelen indicar.
 
-```markdown
-| Cuerda | Grosor relativo | Revisión |
-|:-------|:---------------:|---------:|
-| Mi     | fina            | mensual  |
-| Sol    | gruesa          | trimestral |
-```
+Si aparecen **líneas en blanco enormes** entre párrafos, es probable que el maestro use saltos repetidos para separar. La separación debe venir del estilo del párrafo, no de pulsar la tecla varias veces. Si un **capítulo empieza a mitad de pantalla**, falta un salto de sección real; quizá se usaron muchos saltos de línea hasta «empujar» el título a la página siguiente, truco que en un archivo reflowable no significa nada.
 
-No hace falta que las columnas queden perfectamente alineadas en el archivo, aunque ayuda a leerlo. Los límites son claros: en esta forma básica no hay celdas combinadas, ni varios párrafos en una celda. Si tu libro tiene tablas complejas, necesitarás otra sintaxis que ofrezca tu conversor, escribir la tabla en HTML o prepararla aparte.
+Si el texto muestra **palabras cortadas con guion en mitad de la línea**, el maestro contiene guiones escritos a mano para dividir palabras al final de una línea de la versión anterior. Al cambiar el ancho, el guion queda donde no toca. La solución es quitarlos y dejar la división a la herramienta. Si aparecen **signos extraños** en lugar de tildes o comillas, revisa la codificación del archivo de origen; lo normal es trabajar en UTF-8.
 
-### Notas al pie y metadatos
+Si las **sangrías** se ven distintas en cada párrafo, algunos se sangraron con espacios o tabulaciones y otros con el estilo. Y si los **números de nota** llevan a otra nota, la numeración se hizo a mano. En todos los casos, la respuesta es la misma: corregir la estructura en el origen, no maquillar la salida.
 
-Las notas al pie son otra extensión. La forma habitual coloca una llamada entre corchetes con un acento circunflejo y define la nota en cualquier parte del archivo.
+Un método útil para localizar el origen es reducir el problema. Copia el capítulo afectado en un archivo nuevo, conviértelo solo y mira si el defecto persiste. Si desaparece, la causa está en algo que arrastra el documento completo, como un estilo heredado. Si persiste, divide el capítulo por la mitad y repite. En pocos pasos encontrarás el párrafo culpable.
 
-```markdown
-Las cuerdas de tripa siguen usándose en ciertos repertorios.[^tripa]
+### Accesibilidad del archivo, sin tratarla como extra
 
-[^tripa]: Nota ficticia: el luthier las recomienda solo con control de humedad.
-```
+La accesibilidad no es una capa que se añade al final. Se decide en cómo se escribe y marca el texto. Piensa en cuatro lectores distintos: alguien que no ve y usa un lector de pantalla, alguien con baja visión que amplía mucho la letra, alguien que confunde ciertos colores y alguien con dificultades motoras que navega con pocas pulsaciones.
 
-El nombre de la nota no es el número que verá el lector; el procesador numera al convertir. Usa nombres descriptivos para no duplicar llamadas al unir capítulos, porque dos archivos con una nota llamada «1» chocan.
+Para la primera persona importan el orden de lectura, los encabezados, el texto alternativo y las tablas con celdas de encabezado. Para la segunda, que el texto fluya y que no existan imágenes que contengan párrafos enteros. Para la tercera, que ninguna información dependa solo del color. Para la cuarta, un índice que funcione y enlaces que no sean diminutos.
 
-Muchos conversores leen además un bloque de metadatos al comienzo del archivo, entre líneas de tres guiones, con datos como título, autor e idioma. No forma parte del núcleo de Markdown. Cuando la herramienta no lo reconoce, puede mostrarlo como texto o como separadores extraños.
+Declara además en la ficha, cuando el canal lo permita, qué características de accesibilidad tiene el ebook. Solo afirma lo que hayas comprobado. En algunos mercados existe normativa que exige requisitos de accesibilidad a productos digitales vendidos a consumidores; su alcance, sus excepciones y sus fechas dependen de la ley aplicable y esto no es asesoría legal. Aun sin obligación, el criterio práctico es el mismo: un archivo bien estructurado sirve a más personas y suele convertirse mejor.
 
-### Variantes: qué es común y qué no
+### El PDF que vendes para imprimir en casa
 
-La descripción original de Markdown dejaba casos sin definir, y cada programa los resolvió a su manera. Para corregirlo nació CommonMark, una especificación detallada con ejemplos de prueba. Sobre ella, la plataforma GitHub documentó su propia variante, que añade tablas, listas de tareas y tachado. Pandoc, que verás en la clase siguiente, tiene un Markdown muy ampliado.
+Hay un caso en que el PDF es el producto digital correcto: fichas, cuadernos de actividades, partituras, patrones o plantillas que el comprador imprimirá. Allí importan otras cosas. El tamaño de página debe ser el del papel habitual del público, que no es el mismo en todos los países. No uses sangrado, porque las impresoras domésticas no imprimen hasta el borde. Evita fondos que gasten tinta y ofrece, si es posible, una versión con poca cobertura.
 
-![Cuatro capas anidadas desde la sintaxis común hasta las invenciones de una sola aplicación, con portabilidad decreciente](../../../assets/diagramas/clases/24-07-2.svg)
+Comprueba el archivo imprimiéndolo en una impresora corriente, no solo en pantalla. Y describe en la ficha que es un PDF de página fija, para que nadie lo compre esperando un ebook que se adapte a su teléfono.
 
-La figura sirve para decidir cuánto arriesgar. Cuanto más al centro trabajes, en el núcleo común, más fácil será mover el texto. Cada capa que añades te da posibilidades y te ata un poco. Las capas son orientativas: no hay una frontera oficial entre ellas, y una extensión puede estar tan difundida que en tu flujo no suponga ningún problema.
+### Cómo registrar una verificación que sirva después
 
-La consecuencia práctica es declarar qué variante usa tu proyecto y con qué herramienta lo conviertes. Con eso, «funciona» deja de ser una impresión.
+Un informe de verificación no es un trámite. Sirve para responder, meses más tarde, preguntas como «¿qué versión subimos?», «¿este error ya lo vimos?» o «¿comprobamos el modo oscuro?». Para que funcione, escríbelo mientras trabajas y no de memoria al final.
 
-### Un libro en varios archivos
-
-Para un libro conviene un archivo por capítulo. Los capítulos se abren rápido, se pueden repartir, el historial de cada uno se entiende y reordenarlos es renombrar o cambiar una lista. A cambio, necesitas una forma de unirlos al final. Unas herramientas aceptan varios archivos de entrada en el orden en que los nombres; otras leen un archivo de índice; en el peor caso los juntas con una instrucción del sistema. En la clase siguiente verás cómo hacerlo con un conversor.
-
-Al unir aparecen problemas que no existían por separado. Dos capítulos con un apartado llamado «Materiales» pueden generar el mismo identificador de ancla, y el enlace lleva siempre al primero. Dos notas con el mismo nombre chocan. Un capítulo que no termina en línea en blanco puede pegarse con el título del siguiente. Los tres fallos se previenen con reglas simples: nombres de nota que incluyan el capítulo, identificadores explícitos cuando haya títulos repetidos y una línea en blanco al final de cada archivo.
-
-Las imágenes exigen decidir una sola carpeta y nombres que no colisionen, por ejemplo con el número de capítulo delante. Y si el libro tiene material preliminar, como portadilla o página de derechos, dale archivos propios. Así el orden del libro queda descrito por una lista que cualquiera puede leer.
-
-### Comentarios y notas de trabajo
-
-La sintaxis común no tiene comentarios propios. Algunas personas usan comentarios de HTML, que no se muestran en la salida web pero siguen dentro del archivo y podrían aparecer al convertir a otros formatos o viajar a quien reciba el original. No escribas allí nada que no quieras que otro lea. Una alternativa más visible es marcar las dudas con una palabra convenida entre corchetes, como PENDIENTE, y buscarla antes de cada entrega. Es tosca y muy eficaz, porque una duda visible molesta hasta que se resuelve.
-
-Lo mismo vale para las versiones tachadas y los párrafos descartados. No los dejes dentro del capítulo «por si acaso»: guárdalos en un archivo aparte o confía en el control de versiones. Un archivo que mezcla libro y sobras acaba publicando sobras.
-
-### El aspecto se define en otro sitio
-
-Si en el archivo no se dice la fuente ni el tamaño, ¿quién lo dice? La salida. Para HTML y EPUB, una hoja de estilo en CSS. Para un documento de procesador, una plantilla con estilos definidos. Para PDF, un sistema de composición o una hoja de estilo, según la herramienta.
-
-Esto invierte la costumbre. No centras un título pulsando un botón: decides que los títulos de capítulo se centran y lo escribes en la hoja de estilo. Si un solo título debe ser distinto, tendrás que darle una clase, y ahí vuelves a las extensiones. Pregúntate antes si de verdad debe ser distinto.
-
-![Dos columnas que comparan escribir viendo las marcas con escribir en un procesador visual, con lo que cada uno hace fácil](../../../assets/diagramas/clases/24-07-3.svg)
-
-La comparación no dice que un método sea mejor. El editor visual también puede usarse con estilos disciplinados, como viste en clases anteriores. La diferencia es cuál de las dos cosas queda a la vista por defecto, y por tanto qué errores cometerás con más facilidad.
-
-### Convenciones para un libro
-
-Un libro es muchos archivos y muchos meses. Sin acuerdos, cada capítulo sale distinto. Escribe una hoja corta con las decisiones: un archivo por capítulo, numerado con dos cifras para que se ordenen; primer nivel para el título del capítulo; asteriscos para énfasis; guion para listas; qué signo separa escenas; dónde van las imágenes; cómo se nombran las notas; qué variante y qué conversor.
-
-Añade las normas tipográficas del español que no dependen de Markdown: comillas angulares o inglesas, raya de diálogo, espacios. La notación no las aplica por ti. Algunos conversores transforman comillas rectas y guiones dobles en signos tipográficos, con criterios pensados a veces para el inglés. Si escribes directamente los caracteres que quieres, no dependes de esa transformación.
-
-Una costumbre útil para textos que vas a revisar con control de versiones es poner cada frase en su propia línea. Como las líneas seguidas se unen al convertir, el resultado no cambia, y las diferencias entre versiones se leen mucho mejor.
-
-### Cuándo conviene y cuándo no
-
-Conviene para textos con estructura clara y diseño moderado: manuales, ensayos, documentación, novelas sin maquetación especial, contenidos que van a la web. Conviene cuando quieres una sola fuente y varias salidas.
-
-No conviene, o no basta, para libros donde el diseño es parte del contenido, como álbumes ilustrados, poesía visual, libros de texto con cajas y márgenes activos o tablas muy complejas. Tampoco si tu corrector trabaja solo en un procesador y no quiere aprender otra cosa: puedes escribir en Markdown y convertir para él, pero la vuelta de sus cambios tendrá un coste.
-
-### Revisar un archivo antes de darlo por bueno
-
-Como las marcas son texto, se pueden revisar de forma sistemática. Antes de entregar o convertir, recorre el archivo con cuatro miradas. La primera sigue solo los encabezados: léelos en orden y comprueba que forman el índice que esperas, sin niveles saltados ni dos títulos idénticos. La segunda busca marcas sin cerrar, como un asterisco suelto o un bloque de código al que le falta el cierre, porque este último se traga todo lo que viene detrás y es el fallo más aparatoso.
-
-La tercera comprueba las referencias: cada nota llamada tiene su definición, cada enlace por referencia tiene su dirección y cada ruta de imagen apunta a un archivo que existe. La cuarta es de lectura, con la vista convertida y no con la fuente, buscando lo que el ojo no ve en las marcas: espacios antes de un signo, comillas que no casan, palabras repetidas.
-
-Hay programas que revisan el estilo de las marcas y avisan de irregularidades, por ejemplo sangrías inconsistentes o líneas en blanco que faltan. Pueden ahorrar tiempo en proyectos largos. Sus reglas son preferencias configurables, no la verdad sobre Markdown, así que desactiva las que contradigan tus convenciones en lugar de cambiar el libro para contentar a la herramienta. Y recuerda que ninguna de ellas lee el sentido: un archivo impecable puede tener un capítulo equivocado.
+Una entrada útil incluye el archivo y su versión, la fecha, la herramienta usada con su número de versión, el resultado, quién revisó y en qué entorno. Para cada defecto añade ubicación precisa (capítulo y primeras palabras del párrafo, porque en digital no hay página estable), descripción, gravedad y estado. Clasifica la gravedad con pocas categorías: impide leer, confunde o es estético. Con tres niveles ya puedes decidir qué bloquea la publicación: lo que impide leer, siempre; lo que confunde, casi siempre; lo estético, según tiempo y costo, pero anotado.
 
 ## Ejemplo guiado
 
-El texto de este apartado es ficticio.
+### Caso: el paquete de Camila
 
-### Del borrador pegado al capítulo limpio
+Los personajes y los archivos son ficticios.
 
-Baltasar tiene este borrador, copiado de un mensaje:
+**Antes.** Camila tenía un solo archivo, `libro.pdf`, exportado sin sangrado, con las tablas como capturas y sin texto alternativo. Lo usó como interior y como ebook.
 
-```text
-CAMBIAR LAS CUERDAS
-Antes de empezar lava tus manos.
-Necesitas: un paño, el juego nuevo y un afinador.
-1998. Ese año aprendí a no soltar todas a la vez.
-*Importante* no uses alicates sobre el puente
-```
+**Paso 1, separar productos.** Según su tabla de identificadores tiene rústica y ebook. Define tres archivos: interior PDF, cubierta PDF y EPUB.
 
-Tiene cuatro problemas: el título está en mayúsculas sin marca, las líneas se unirán en un párrafo, la enumeración va dentro de una frase y la línea del año se convertiría en lista. Lo reescribe así:
+**Paso 2, limpiar el maestro.** Sustituye negritas sueltas por estilos de título, elimina tabulaciones usadas para alinear y reconstruye las tablas. Anota las imágenes sin explicación.
 
-```markdown
-## Cambiar las cuerdas
+**Paso 3, exportar el interior.** Ajusta el tamaño de página al corte elegido, amplía el margen interior, incrusta fuentes y convierte las fotografías a grises revisando contraste.
 
-Antes de empezar, lávate las manos.
+**Paso 4, exportar el EPUB.** Genera el EPUB, declara el idioma, completa título y autor, y escribe textos alternativos. Antes y después:
 
-Necesitas:
+> Antes: texto alternativo «IMG_2231».
+> Después: «Manos sujetando un cuadernillo plegado mientras una aguja pasa por el pliegue central».
 
-- un paño seco;
-- el juego de cuerdas nuevo;
-- un afinador.
+**Paso 5, validar.** EPUBCheck informa de un enlace roto en el índice. Ace señala dos imágenes sin alternativa. Corrige y repite hasta no tener errores. Anota las advertencias que decide aceptar y por qué.
 
-1998\. Ese año aprendí a no soltar todas las cuerdas a la vez.
+**Paso 6, mirar.** En el teléfono, una tabla de medidas sigue siendo demasiado ancha. La divide en dos: medidas del cuadernillo y medidas de la tapa. En modo oscuro, un diagrama con fondo blanco deslumbra; le añade un marco suave y lo deja.
 
-**Importante:** no uses alicates sobre el puente.
+**Paso 7, registrar.** El informe queda así:
 
-### Orden recomendado
+| Archivo | Versión | Validación | Revisión visual | Pendiente |
+| --- | --- | --- | --- | --- |
+| interior.pdf | v03 | Fuentes incrustadas | Márgenes correctos en pantalla | Prueba física |
+| cubierta.pdf | v02 | Plantilla de 140 páginas | Lomo centrado en plantilla | Prueba física |
+| libro.epub | v04 | Sin errores | Tres entornos | Ninguno |
 
-1. Afloja una sola cuerda.
-2. Retírala y limpia la zona.
-3. Coloca la nueva sin tensarla del todo.
-4. Repite con la siguiente.
+**Paso 8, subir y confirmar.** Tras cargar, abre la vista previa del servicio y comprueba que lo mostrado coincide con lo que ella aprobó. Encuentra que la plataforma reemplazó la portada interior por una generada: corrige el ajuste y vuelve a subir.
 
-| Paso | Riesgo si se salta |
-|------|--------------------|
-| Una cuerda cada vez | El puente puede moverse |
-| Tensar poco a poco | La cuerda puede romperse |
+Lo que cambió no fue solo el formato. Cambió la actitud: el archivo aceptado dejó de ser sinónimo de archivo bueno.
 
-La afinación de las primeras horas es inestable.[^estira]
+### Caso breve: un archivo aceptado y devuelto por lectores
 
-[^estira]: Nota ficticia del autor: las cuerdas nuevas ceden al principio.
-```
+Este caso también es inventado. Inés Torres publicó un recetario breve. El interior de la rústica fue aceptado sin avisos, y la primera tanda de ejemplares llegó a sus lectores con un problema: en cada página par, los tiempos de cocción quedaban casi dentro del pliegue. Había usado márgenes simétricos en el programa, porque en la pantalla las páginas se veían una a una y todas parecían iguales.
 
-El contenido sobre instrumentos es parte del ejemplo y no una guía técnica; un libro real debería validarlo con un profesional.
+La causa no estaba en el PDF como formato, sino en una decisión de maquetación: no distinguir margen interior de exterior. La corrección fue definir márgenes reflejados, ampliar el interior según la indicación del servicio para su número de páginas y revisar el documento en vista de doble página, que es como lo verá quien lo abra. Aprendió además una regla de revisión: cada vista debe imitar el uso. Para papel, pliegos enfrentados; para pantalla, tamaños de letra cambiantes.
 
-### Convertir y mirar
-
-Baltasar abre el archivo en una vista previa y después lo convierte a HTML con la herramienta que tiene. Revisa una lista de puntos: ¿hay un solo título de cada nivel donde corresponde?, ¿la línea del año es un párrafo?, ¿la tabla se ve como tabla?, ¿la nota aparece al final y enlaza de vuelta? En la primera prueba la tabla sale como texto con barras. La causa es que su conversor no activa esa extensión. Cambia de opción o de herramienta y anota en su hoja de convenciones la variante exacta que usa.
-
-El luthier abre el archivo en el teléfono sin convertir. Lee sin dificultad y responde con una observación sobre el orden. Esa es la otra ventaja: el original se puede leer tal como está.
-
-### Segundo caso: un poema y sus saltos
-
-La amiga de Baltasar, también ficticia, le pide probar la notación con cuatro versos para el epílogo del manual:
-
-```markdown
-La cuerda recuerda la mano\
-que la tensó una tarde,\
-y guarda, mientras calla,\
-el calor del aire.
-```
-
-La barra al final de cada verso pide un salto sin abrir párrafo. En la vista previa de ella salen cuatro líneas. En la herramienta de Baltasar, también. En un tercer servicio, que ella usa para compartir, las barras aparecen escritas al final de los versos, porque su procesador no sigue esa regla. Prueban entonces los bloques de líneas propios de otro conversor y descubren que tampoco funcionan allí.
-
-La salida razonable no es buscar la marca mágica. Deciden que el epílogo se prepara según el destino: con la barra en la fuente del libro, que se convierte con una herramienta conocida, y como texto pegado y revisado a mano en el servicio para compartir. Anotan la excepción en las convenciones. Una excepción escrita es manejable; una descubierta por un lector, no.
-
-El caso enseña a separar dos preguntas. ¿Qué quiero que sea el texto? Cuatro versos de una estrofa. ¿Qué entiende cada destino? Eso se averigua probando. La primera respuesta no cambia; la segunda depende de la herramienta y de su versión.
+Este caso ilustra los tres niveles de control de la figura anterior. El formato era válido y los requisitos del canal se cumplían. Falló la lectura real, y esa solo la comprueba una persona.
 
 ## Práctica
 
-**Materiales:** un editor de texto plano, una herramienta que muestre vista previa o convierta a HTML, una imagen propia y una página de texto tuyo.
+### Taller: un paquete validado
 
-**Tiempo orientativo:** dos horas.
+**Materiales.** Un texto de 1.500 a 3.000 palabras con al menos dos capítulos, una tabla, dos imágenes propias o con licencia y una nota; un programa que exporte a EPUB y PDF; EPUBCheck y, si puedes, Ace by DAISY; un teléfono y un computador.
 
-1. **Carpeta (10 minutos).** Crea «capitulo-md» con «01-capitulo.md», «imagenes» y «convenciones.md».
-2. **Estructura (25 minutos).** Escribe el capítulo, de unas quinientas palabras, con un título, dos niveles de subtítulo y varios párrafos.
-3. **Elementos (35 minutos).** Añade una lista ordenada, una lista anidada, una cita en bloque, una tabla, una imagen con texto alternativo, un enlace descriptivo y una nota.
-4. **Trampas (15 minutos).** Incluye a propósito un año al comienzo de línea, un asterisco literal y un salto de línea dentro de una estrofa. Resuelve cada uno.
-5. **Conversión (20 minutos).** Convierte a HTML u otro formato. Abre el resultado.
-6. **Comprobación (15 minutos).** Recorre los elementos uno por uno y anota qué llegó bien y qué no.
+**Tiempo.** Unas dos horas.
 
-**Entregables:** «01-capitulo.md», el archivo convertido, «convenciones.md» con la variante y la herramienta con su versión, y «verificacion.md».
+1. **Prepara el maestro (20 min).** Aplica estilos a títulos, listas, tablas y pies. Elimina alineaciones manuales.
+2. **Exporta EPUB (15 min).** Declara idioma, título, autor y portada. Escribe textos alternativos.
+3. **Valida (20 min).** Ejecuta las herramientas. Copia los mensajes en tu informe y clasifícalos en error o advertencia.
+4. **Corrige (15 min).** Vuelve al maestro, no al archivo exportado, y exporta de nuevo.
+5. **Exporta PDF interior (20 min).** Define tamaño, márgenes y sangrado según un servicio que consultes. Verifica fuentes incrustadas.
+6. **Revisa (20 min).** Recorre tu muestra en tres entornos, con letra grande y modo oscuro. Imprime tres páginas al tamaño real.
+7. **Empaqueta (10 min).** Ordena carpetas `maestro/`, `salida/`, `pruebas/`, `licencias/` y redacta el informe.
 
-Si no puedes instalar nada, muchas aplicaciones de notas muestran vista previa. Anota cuál usaste, porque su variante condiciona el resultado.
+**Entregables.** El paquete con `informe-archivos.md`, que incluya versiones, resultados de validación, defectos encontrados y corregidos, y decisiones pendientes.
+
+Si no puedes ejecutar las herramientas, usa los previsualizadores que tengas y anota qué no pudiste verificar. Un «no comprobado» honesto es mejor que una casilla marcada sin base.
 
 ## Ejercicios
 
-**1. Marcar.** Toma media página sin formato y márcala. *Criterio de aceptación:* al convertir, los encabezados, párrafos y listas aparecen como tales. *Pista:* empieza por las líneas en blanco.
+### 1. Elegir formato
 
-**2. Reparar.** Este fragmento sale como un solo bloque: tres líneas que empiezan con guion justo después de una frase sin línea en blanco, en un procesador estricto. *Criterio:* propones el cambio mínimo. *Solución:* añadir una línea en blanco antes de la lista; algunos procesadores la exigen y otros no, así que ponerla siempre evita el problema.
+Indica qué archivo entregarías para: (a) una novela en tienda digital, (b) un interior de rústica, (c) unas fichas para imprimir en casa, (d) una cubierta de tapa dura.
 
-**3. Escapar.** Escribe de modo literal una línea que empiece con almohadilla y otra con un número y punto. *Criterio:* ninguna se convierte en título o lista. *Pista:* la barra invertida va delante del signo que activa la marca.
+**Criterio de aceptación:** cada elección incluye una razón ligada al uso. **Pista:** pregunta si la disposición exacta es parte del contenido.
 
-**4. Describir imágenes.** Redacta el texto alternativo de tres imágenes: una decorativa, un diagrama y una foto que muestra un defecto. *Criterio:* cada texto corresponde a la función. *Solución comentada:* la decorativa puede quedar vacía; el diagrama resume la relación que muestra; la foto nombra el defecto visible, no solo el objeto.
+### 2. Diagnostica tres síntomas
 
-**5. Medir portabilidad.** Abre tu archivo en dos herramientas distintas. *Criterio:* listas al menos dos diferencias o confirmas elemento por elemento que no las hay. *Pista:* mira notas, tablas y saltos.
+Explica la causa probable de: letra distinta en el impreso; imagen borrosa; índice que no salta.
 
-**6. Decidir.** Recomienda o no Markdown para un poemario con versos sangrados a distintas alturas. *Criterio:* explicas qué puede perderse y propones una alternativa o una extensión, con la prueba que harías. *Solución comentada:* la notación básica no controla la posición del verso; habría que usar bloques de líneas de una herramienta concreta o maquetar aparte, y probar en cada destino.
+**Criterio:** una causa y una comprobación por síntoma. **Solución comentada:** fuente no incrustada o sustituida; resolución insuficiente al tamaño final; enlaces o documento de navegación mal generados por falta de estilos.
+
+### 3. Textos alternativos
+
+Escribe textos alternativos para una fotografía, un gráfico de barras inventado y un separador ornamental.
+
+**Criterio:** el primero describe lo que importa en el contexto; el segundo dice la conclusión y los valores relevantes; el tercero queda marcado como decorativo. **Pista:** imagina leer el libro en voz alta a alguien.
+
+### 4. Rediseña una tabla
+
+Toma una tabla de seis columnas y conviértela para una pantalla pequeña.
+
+**Criterio:** no pierde ningún dato y se lee sin desplazarse en horizontal. **Pista:** agrupa columnas relacionadas o convierte filas en fichas.
+
+### 5. Protocolo de versiones
+
+Define nombres para cinco archivos sucesivos y una regla para decidir cuándo cambia el número.
+
+**Criterio:** otra persona identifica sin preguntar cuál es el archivo publicado. **Pista:** separa versión de trabajo y versión publicada.
+
+### 6. Informe honesto
+
+Redacta un informe de verificación con un defecto corregido, uno aceptado y una comprobación no realizada.
+
+**Criterio:** cada uno con justificación. **Pista:** el defecto aceptado debe tener consecuencia descrita para el lector.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-|---|---|---|
-| Líneas que se juntan | Falta línea en blanco o salto explícito | Separar párrafos; usar barra invertida donde proceda |
-| Título que sale como texto | Falta el espacio tras la almohadilla | Dejar un espacio |
-| Lista anidada plana | Sangría insuficiente o irregular | Alinear con el texto del elemento padre |
-| Tabla visible como barras | El procesador no admite la extensión | Activarla o cambiar de herramienta |
-| Imagen que no aparece | Ruta equivocada o carpeta movida | Usar rutas relativas y nombres simples |
-| Signos raros en vocales | Codificación distinta de UTF-8 | Abrir y guardar en UTF-8 |
-| Comillas alteradas en el código | Editor con sustituciones automáticas | Usar un editor de texto plano |
+| --- | --- | --- |
+| Un PDF vendido como ebook se lee mal en el móvil | Confundir página fija con reflujo | Producir EPUB y explicar si hay PDF |
+| Texto desplazado o letra cambiada en impreso | Fuentes no incrustadas | Incrustar y verificar propiedades |
+| Lomo mal centrado tras corregir | No se recalculó la cubierta | Revisar cubierta cuando cambien las páginas |
+| Tablas ilegibles | Se insertaron como imágenes | Reconstruirlas o dividirlas |
+| Errores que reaparecen | Se corrigió la salida y no el maestro | Corregir en la fuente y exportar |
+| «Validado» pero con defectos visibles | Confiar solo en la herramienta | Revisar como lector en varios entornos |
+| Imagen que desaparece en modo oscuro | Fondo o color fijo | Probar el modo oscuro y ajustar |
+| No se puede rehacer el libro | Sin copias maestras | Guardar maestro, imágenes y licencias fuera |
 
-El error de fondo es usar la marca por su aspecto: un título de cuarto nivel para conseguir letra pequeña, una cita en bloque para sangrar un párrafo, una tabla para colocar dos columnas. El texto dice entonces algo falso sobre sí mismo y la conversión lo delata.
-
-El segundo error es descubrir al final que la herramienta de salida no entiende la extensión que usaste en todo el libro. Haz la prueba completa con el primer capítulo.
+El más grave es corregir la salida en lugar del maestro, porque sus efectos se acumulan en silencio: a la tercera exportación nadie sabe qué versión es la correcta. El segundo, por frecuencia, es creer que la aceptación de la plataforma equivale a calidad. Son dos preguntas distintas.
 
 ## Autoevaluación
 
-**1. ¿Qué significa que Markdown separe contenido y aspecto?**
+**1. ¿Por qué un PDF de imprenta no suele servir como ebook?**
 
 <details><summary>Respuesta</summary>
 
-Que el archivo declara qué es cada parte, como título o lista, y no con qué fuente, tamaño o color se muestra. Eso lo decide la herramienta o la hoja de estilo de salida.
+Porque fija el tamaño de cada página y no se adapta a pantalla ni preferencias de lectura, obliga a ampliar y suele ser hostil para ayudas si no está etiquetado.
 
 </details>
 
-**2. Dos líneas seguidas sin línea en blanco, ¿cuántos párrafos son?**
+**2. ¿Qué es la incrustación de fuentes y qué riesgo evita?**
 
 <details><summary>Respuesta</summary>
 
-En el comportamiento común, uno. Algunas aplicaciones muestran el salto, por eso hay que probar en el destino.
+Incluir la tipografía dentro del archivo. Evita que otro equipo la sustituya y altere líneas y páginas. Requiere además que la licencia lo permita.
 
 </details>
 
-**3. ¿Las tablas forman parte de la sintaxis original?**
+**3. ¿Qué detecta EPUBCheck y qué no?**
 
 <details><summary>Respuesta</summary>
 
-No. Son una extensión muy difundida, que cada procesador admite o no.
+Detecta errores de estructura, recursos ausentes y código mal formado. No juzga si las tablas se entienden, si los textos alternativos son útiles o si los enlaces apuntan al capítulo correcto en sentido editorial.
 
 </details>
 
-**4. ¿Qué es CommonMark?**
+**4. ¿Qué ocurre con la cubierta si el interior pasa de 140 a 156 páginas?**
 
 <details><summary>Respuesta</summary>
 
-Una especificación detallada de Markdown con ejemplos de prueba, creada para resolver las ambigüedades de la descripción original.
+Cambia el ancho del lomo y posiblemente la plantilla. Hay que recalcular, revisar el diseño y pedir nueva prueba.
 
 </details>
 
-**5. ¿Cómo evitas que «2001. Volví al taller.» sea una lista?**
+**5. ¿Por qué corregir en el maestro?**
 
 <details><summary>Respuesta</summary>
 
-Escapando el punto con una barra invertida delante, o reescribiendo la frase para que no empiece por el número.
+Para que todas las salidas reciban la corrección y no reaparezca en la siguiente exportación. Los ajustes que no caben en el maestro se registran para repetirse.
 
 </details>
 
-**6. ¿Qué dos cosas hacen accesible una imagen y un enlace?**
+**6. ¿Qué probarías en modo oscuro?**
 
 <details><summary>Respuesta</summary>
 
-Un texto alternativo que exprese lo que la imagen aporta y un texto de enlace que diga adónde conduce.
+Que no haya textos con color fijo que desaparezcan y que las imágenes con fondo blanco no deslumbren o queden sin borde.
 
 </details>
 
-**7. Necesitas que ciertos títulos de obra se distingan del énfasis. ¿Basta la sintaxis común?**
+**7. ¿Para qué sirve una suma de control?**
 
 <details><summary>Respuesta</summary>
 
-No. Ambos salen como énfasis. Haría falta una extensión que asigne clases o usar otra notación.
-
-</details>
-
-**8. ¿Por qué poner una frase por línea puede ayudar?**
-
-<details><summary>Respuesta</summary>
-
-Porque las herramientas de comparación trabajan por líneas. Con una frase en cada una se ve qué frase cambió, sin alterar el resultado convertido.
+Para verificar que dos copias de un archivo son idénticas. Cualquier cambio, aunque mínimo, produce otra suma.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-|---|---|---|
-| Lenguaje de marcas | markup language | Sistema de señales dentro del texto que describen sus partes |
-| Texto plano | plain text | Archivo que solo contiene caracteres, sin formato oculto |
-| Procesador de Markdown | Markdown parser | Programa que interpreta las marcas y produce una estructura |
-| Extensión | extension | Sintaxis añadida a la base por una herramienta o variante |
-| Escapar | escaping | Indicar que un signo debe tomarse literalmente |
-| Bloque de código | code block | Fragmento mostrado tal cual, sin interpretar marcas |
-| Texto alternativo | alt text | Descripción que sustituye a una imagen cuando no puede verse |
-| Hoja de estilo | style sheet | Reglas que definen el aspecto de los elementos |
-| Metadatos | metadata | Datos sobre el documento, como título, autor o idioma |
-| UTF-8 | UTF-8 | Codificación de caracteres que permite representar los de casi todas las lenguas |
+| --- | --- | --- |
+| Archivo maestro | source file | Fuente única donde se hacen las correcciones. |
+| Reflowable | reflowable | Contenido que se reorganiza según pantalla y preferencias. |
+| EPUB | EPUB | Formato abierto de publicación digital mantenido por el W3C. |
+| Incrustación | font embedding | Inclusión de la tipografía dentro del archivo. |
+| Sangrado | bleed | Franja impresa más allá del corte. |
+| Validación | validation | Comprobación automática contra reglas de un formato. |
+| Texto alternativo | alt text | Descripción textual de una imagen para quien no la ve. |
+| Suma de control | checksum | Valor derivado del contenido que permite comparar copias. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un capítulo breve en Markdown con encabezados, listas, tabla, nota y verificación de conversión.
+El artefacto es el paquete de archivos finales validados con su informe de verificación.
 
-**Lista de verificación:**
+Lista de verificación:
 
-- Jerarquía de encabezados sin saltos injustificados.
-- Una lista ordenada y otra anidada correctas.
-- Tabla y nota que llegan a la salida.
-- Imagen con texto alternativo y enlace con texto descriptivo.
-- Trampas de escape resueltas.
-- Variante, herramienta y versión anotadas.
-- Informe de qué se comprobó.
+- Hay un maestro identificado y salidas separadas por producto.
+- El EPUB se validó con una herramienta y se anotaron los resultados.
+- El PDF de interior tiene tamaño correcto y fuentes incrustadas.
+- La cubierta corresponde al número de páginas actual.
+- Se revisó en al menos tres entornos, con letra grande y modo oscuro.
+- Los defectos están registrados con ubicación y estado.
+- Se declara lo que no se pudo comprobar.
 
-| Nivel | Descripción |
-|---|---|
-| Insuficiente | Marcas incorrectas o ningún resultado convertido |
-| Suficiente | Elementos correctos y conversión revisada |
-| Sólido | Además, documenta diferencias entre dos herramientas y fija convenciones justificadas |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Separación de productos | Un archivo para todo | Archivo por producto | Además versiones y sumas de control |
+| Validación | No hay | Herramienta y resultados | Revisión humana en varios entornos |
+| Informe | «Está bien» | Defectos registrados | Incluye decisiones y pendientes con consecuencias |
 
 ## Límites
 
-La clase no cubre todas las extensiones ni la escritura de hojas de estilo, que aparece en «HTML/CSS para EPUB», ni la línea de órdenes, que se estudia al hablar de Pandoc. Los comportamientos descritos son los habituales; una herramienta concreta puede apartarse de ellos, y las versiones cambian.
+Esta clase no enseña a escribir código EPUB ni a dominar un programa de maquetación; para eso están Software y producción editorial y Digital publishing, EPUB y accesibilidad. No reproduce requisitos numéricos de cada plataforma, que cambian y deben consultarse en la fuente oficial.
 
-Markdown no corrige, no valida normas editoriales y no garantiza accesibilidad. Te ayuda a que la estructura exista, pero un encabezado puede estar mal elegido y un texto alternativo puede no decir nada.
+Las convenciones de composición varían según idioma y tradición: comillas, guiones de diálogo, sangrías y orden de páginas preliminares no son universales. Sobre derechos: las imágenes, tipografías y fuentes de iconos necesitan licencia compatible con la venta. Esto no es asesoría legal. Sobre accesibilidad: cumplir una herramienta no prueba que el libro sea accesible para todas las personas; idealmente alguien que usa ayudas lo prueba. Sobre inteligencia artificial: si generas textos alternativos o conversiones con una herramienta, revísalos uno a uno y declara el uso, porque pueden inventar detalles.
 
-Sobre derechos, incluir una imagen mediante su dirección no te da permiso para usarla; la reutilización depende de la licencia y de la ley aplicable, y esto no es asesoría legal. Sobre IA, si pides a un asistente que convierta un texto a Markdown, compara el resultado con el original porque puede cambiar palabras además de marcas, no le entregues material ajeno sin permiso y declara el uso.
+### ¿Puedo vender el PDF además del EPUB?
 
-### Preguntas frecuentes
+Puedes, si el canal lo admite, y conviene explicar qué obtiene el comprador. Recuerda la tabla de identificadores: es un producto distinto.
 
-**¿Puedo mezclar HTML dentro de Markdown?** Muchos procesadores lo permiten para HTML, pero ese fragmento puede perderse al convertir a otros formatos. Úsalo como excepción y pruébalo.
+### ¿Basta con la vista previa de la plataforma?
 
-**¿Sirve para enviar un manuscrito a una editorial?** Depende de lo que pida. Lo habitual es convertirlo al formato solicitado y revisarlo antes de enviar.
+Es útil para ver su entorno, pero no muestra todos los aparatos. Complétala con otras pruebas.
 
 ## Fuentes
 
-- John Gruber, descripción original de la sintaxis de Markdown. Qué respalda: el origen, la intención de legibilidad y las marcas básicas. (verificada: https://daringfireball.net/projects/markdown/; consultada el 2026-12-25).
-- CommonMark, especificación. Qué respalda: las reglas de párrafos, saltos, listas, énfasis y enlaces. (oficial; verificada: https://spec.commonmark.org/0.31.2/; consultada el 2026-12-25).
-- GitHub, especificación de GitHub Flavored Markdown. Qué respalda: tablas, listas de tareas y tachado como extensiones. (oficial; verificada: https://github.github.com/gfm/; consultada el 2026-12-25).
-- Pandoc, manual de usuario. Qué respalda: notas al pie, metadatos y otras extensiones de su variante. (oficial; verificada: https://pandoc.org/MANUAL.html; consultada el 2026-12-25).
-- Unicode Consortium, Unicode Standard. Qué respalda: la codificación de caracteres que UTF-8 representa. (oficial; verificada: https://www.unicode.org/standard/standard.html; consultada el 2026-12-25).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: texto alternativo y enlaces comprensibles. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- W3C, especificación EPUB 3. Qué respalda: la estructura del paquete, el orden de lectura y la navegación (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- EPUBCheck, proyecto oficial del W3C para validar EPUB. Qué respalda: qué se comprueba automáticamente (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- DAISY Consortium, documentación de Ace. Qué respalda: la verificación de accesibilidad de EPUB (oficial; verificada: https://daisy.github.io/ace/; consultada el 2026-12-25).
+- ISO 15930, normas PDF/X para intercambio de datos de impresión. Qué respalda: las variantes de PDF para imprenta (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- W3C, Web Content Accessibility Guidelines (WCAG). Qué respalda: criterios de texto alternativo, contraste y estructura (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Amazon Kindle Direct Publishing, guías oficiales de formatos y vista previa. Qué respalda: requisitos de un canal concreto (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G200634390 , https://kdp.amazon.com/en_US/help/topic/G200641240; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Esta clase retoma la idea de estilos de «Word y estilos» y explica los archivos de «Obsidian». Prepara «Control de versiones con Git para textos», que aprovecha que el texto plano se compara línea a línea, y «HTML/CSS para EPUB», donde definirás el aspecto.
+Esta clase se apoya en Kindle y ebook, Paperback y POD y Hardcover y POD, y prepara Pruebas físicas y QA, donde el PDF se vuelve un objeto que puedes tocar. La estructura interna del EPUB se profundiza en Digital publishing, EPUB y accesibilidad.
 
-La siguiente clase es «Pandoc y conversión de formatos». Ya tienes un capítulo estructurado. Ahora aprenderás a convertirlo en varios formatos con instrucciones que puedes guardar y repetir, y a reconocer qué se pierde en el camino. Lleva contigo tu capítulo y tu hoja de convenciones.
+El siguiente paso es Metadatos y descubribilidad: tus archivos ya están listos, pero un libro que nadie encuentra no se lee.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.06](../../24/06/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.08 →](../../24/08/README.md)**
+**[← Clase 24.06](../../24/06/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.08 →](../../24/08/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

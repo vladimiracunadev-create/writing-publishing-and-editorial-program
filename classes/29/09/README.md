@@ -1,395 +1,376 @@
 <div align="center">
 
-# 📗 Clase 29.09 — Newsletters y boletines
+# 📗 Clase 29.09 — Gestión de revisiones y decisiones editoriales
 
-**Bloque 29 · Revistas y publicaciones seriadas · clase 9 de 14**
+**Bloque 29 · Publicación científica y editorial académica · clase 9 de 30**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 29.08](../../29/08/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.10 →](../../29/10/README.md)**
+**[← Clase 29.08](../../29/08/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.10 →](../../29/10/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
+**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
 
 ## Antes de empezar
 
-Vienes de estudiar la revista literaria, que requiere equipo, impresión y varias manos. El boletín es la forma más directa de una publicación periódica: llega a la bandeja de una persona, lleva una voz reconocible y puede hacerlo alguien solo. Sigue siendo una seriada con las mismas promesas, y por eso todo lo aprendido sobre línea, periodicidad y calendario se aplica aquí.
+Has visto el trabajo del revisor y el del autor que responde. Falta la persona que está en el centro del proceso: quien recibe el manuscrito, elige a quién preguntar, lee informes que a menudo no coinciden y firma la decisión. Esa persona puede ser la dirección de una revista, un editor de sección o el equipo de un libro. Su trabajo se ve poco cuando se hace bien y se nota mucho cuando falla.
 
-El caso es inventado. Irene Contreras, bibliotecaria, quiere enviar cada dos semanas tres recomendaciones de lectura con una nota breve. La primera vez envió un mensaje larguísimo a toda su lista de contactos, incluidos proveedores y vecinos, sin pedir permiso a nadie. Dos personas respondieron molestas, el mensaje fue a parar al spam de otras y al tercer envío Irene se quedó sin tiempo. Vas a rehacer su proyecto con una promesa, un formato, un cuidado de las personas suscriptoras y un plan realista.
+El caso conductor es ficticio. Dominga Curaqueo, inventada, es editora de sección de una revista de estudios del territorio. Tiene en su bandeja un manuscrito sobre el uso de fotografías aéreas antiguas para reconstruir cambios en un humedal. El primer informe recomienda aceptar con cambios menores y alaba la originalidad. El segundo recomienda rechazar: afirma que las fotografías no permiten medir lo que el autor mide. El plazo prometido al autor vence en una semana. Y el autor es un colega conocido de la universidad que sostiene la revista.
 
-Vas a producir `boletin-piloto/`, con tres números de prueba, el documento de promesa y formato y una política de privacidad.
+Vas a producir `registro-decision.md`: un registro de decisión editorial con los informes resumidos, la decisión motivada y la comunicación al autor.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Formular la promesa de un boletín en una frase comprobable.
-2. Diseñar un formato ligero y constante que se lea en un teléfono.
-3. Obtener y registrar el consentimiento de quienes se suscriben y facilitar la baja.
-4. Planificar un ritmo que puedas sostener durante un año.
-5. Reconocer factores que afectan a la entrega de correo y qué controlas.
-6. Leer las métricas con prudencia y distinguirlas de lo que no miden.
+1. Aplicar criterios de preselección y explicar un rechazo sin revisión.
+2. Elegir revisores por competencia y ausencia de conflictos, y gestionar invitaciones y plazos.
+3. Evaluar la calidad de un informe y decidir cuándo pedir otro.
+4. Integrar informes contradictorios distinguiendo hechos de valoraciones.
+5. Redactar una decisión motivada y una carta de decisión útil.
+6. Mantener la imparcialidad ante autores cercanos, presiones y conflictos propios.
+7. Documentar el proceso para que un tercero pueda reconstruirlo.
 
 ## Por qué importa
 
-El boletín permite llegar sin intermediarios. No depende de que un algoritmo muestre tu publicación, y quien se suscribe ha pedido recibirte. Esa relación es valiosa y frágil. Un envío no pedido la rompe, una frecuencia incumplida la enfría y un descuido con los datos la convierte en un problema.
+La decisión editorial es el punto donde una revista cumple o incumple su promesa. Los revisores aconsejan, pero alguien tiene que integrar sus opiniones con criterio y responder por el resultado. Si se limita a contar votos, puede aceptar un trabajo con un error grave porque dos informes fueron complacientes, o rechazar uno valioso porque un tercero tenía una rivalidad.
 
-Además es un buen banco de pruebas editorial. Cada envío es un número pequeño: obliga a decidir qué entra, en qué orden, con qué voz y para quién, y enseña rápido lo que funciona.
+También es el momento donde se concentran las presiones: un autor influyente, un plazo cumplido a medias, un número que hay que cerrar, una institución que quiere ver publicado cierto resultado. Las reglas escritas y el registro de cada decisión no eliminan las presiones, pero permiten resistirlas y revisarlas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Promesa | Qué recibirá la persona y cada cuánto | Justifica la suscripción |
-| Formato | Estructura repetida y ligera | Ahorra tiempo y facilita la lectura |
-| Lista | Personas que dieron consentimiento | Es la relación que se debe cuidar |
-| Entrega | El correo llega y no cae en spam | Sin llegada no hay publicación |
-| Privacidad | Datos mínimos y fines claros | Protege derechos y confianza |
+| Preselección | Filtro antes de la revisión | Ahorra tiempo y explica rechazos tempranos |
+| Invitación | Competencia, independencia y plazo | De ella depende la calidad del consejo |
+| Calidad del informe | Lectura crítica del consejo | No todos pesan igual |
+| Integración | Separar hechos de valoraciones | Permite decidir con argumentos |
+| Carta de decisión | Sintetiza y ordena | El autor sabe qué hacer |
+| Registro | Deja rastro de motivos | Protege a la revista y a las personas |
 
 ## La idea, paso a paso
 
-### Qué es un boletín
+### La posición del editor
 
-Un **boletín** es una publicación breve y periódica enviada a una lista de suscripción, por correo o por web. Su diferencia con la revista no está en la seriedad, sino en la ligereza del formato, la voz más cercana y la llegada directa. Puede ser informativo, de opinión, de curaduría o de adelantos de una publicación mayor.
+El editor no es un árbitro que suma puntos. Es responsable de una decisión que combina tres cosas: el juicio experto de otros, su propio criterio sobre la revista y las reglas que la revista declaró. Puede apartarse de los informes, pero debe explicar por qué. Puede no ser especialista en el tema, y entonces depende más de la calidad de los revisores, sin dejar de leer el manuscrito.
 
-Es una seriada, con entregas, título y ausencia de final previsto. Eso significa que las ideas sobre ISSN pueden aplicarse a un boletín periódico, según las reglas del centro nacional correspondiente. También que la continuidad es el compromiso central.
+Esa responsabilidad exige **independencia**: la decisión no debe depender de pagos, de la jerarquía del autor, de intereses de la organización propietaria ni de la amistad. Cuando la independencia está comprometida, la respuesta es apartarse y que otra persona decida.
 
-### La promesa
+### La recepción
 
-La **promesa** es la frase que dice qué recibirás, cada cuánto y para qué. «Cada dos martes, tres lecturas comentadas para quien quiere leer más y no sabe por dónde empezar» permite decidir. «Novedades y reflexiones» no dice nada.
+Antes de mirar el fondo, se comprueba que el envío esté completo: tipo de contribución, archivos, anonimato, declaraciones, permisos, respeto de la extensión. Esta parte puede hacerla quien gestiona la revista. Si falta algo, se pide al autor con una lista clara y sin juzgar el contenido. Cada día que un envío incompleto queda parado sin que nadie lo avise es un día perdido para todos.
 
-Una buena promesa limita. Si prometes tres lecturas, no envíes una opinión política ni un anuncio de rifa en su lugar sin avisar. Puedes ampliar la promesa, pero pidiendo a quien está suscrito que sepa qué cambia.
+### La preselección
 
-Pruébala con alguien que no te conozca: pídele que diga qué esperaría en el segundo envío. Si no lo sabe, la promesa es vaga.
+La **preselección** es la primera decisión de fondo: si el manuscrito entra a revisión. Preguntas habituales: ¿encaja en el alcance?, ¿es un tipo que la revista publica?, ¿la pregunta y el diseño permiten algo evaluable?, ¿hay señales de problemas de integridad, como texto copiado, datos imposibles o ausencia de autorizaciones? Si alguna respuesta es claramente negativa, se rechaza sin revisión.
 
-### La voz y el formato
+El **rechazo sin revisión** bien hecho es un servicio: devuelve el trabajo en días, con una razón concreta y, si se puede, una sugerencia de otro tipo de revista. Mal hecho, es una frase genérica que no permite aprender nada. La preselección no es un lugar para prejuicios: un texto con una lengua imperfecta puede tener un estudio sólido.
 
-Un boletín suele tener **voz**, una manera reconocible de hablar. Puede ser personal sin ser impúdica. Decide qué contarás de ti y qué no. La voz no excusa los errores: se revisa como cualquier texto.
+**Ejemplo.** «El trabajo evalúa una intervención sin describir cómo se eligieron los participantes ni qué se midió. Antes de enviarlo a especialistas necesitamos esa información. No podemos evaluarlo en su forma actual». Es un rechazo, o una devolución, que el autor puede accionar.
 
-El formato es la estructura que se repite. Para Irene: saludo de dos líneas, tres lecturas con título, por qué y para quién, y una nota de cierre. Repetirlo ahorra decisiones y permite a la lectora saltar a lo que le interesa. Mantén la extensión previsible. No hay una longitud ideal; depende de la promesa y del público, así que mide cuánto tarda alguien en leerlo.
+![Seis etapas de la gestión editorial de un manuscrito: recepción, preselección, invitación, informes, decisión y seguimiento](../../../assets/diagramas/clases/29-09-1.svg)
 
-Piensa en el teléfono: párrafos cortos, subtítulos claros, enlaces descriptivos en lugar de «aquí», imágenes con texto alternativo y ligeras, y una versión que se entienda sin imágenes, porque muchos programas las bloquean. El asunto y el texto de vista previa son la portada: informa sin engañar.
+La figura muestra el orden usual. Lo importante es que la preselección está antes de invitar, porque invitar a revisores para un texto que claramente no encaja agota a la comunidad. El diagrama deja de valer en revistas que envían casi todo a revisión por política declarada, o en modelos de publicar primero y revisar después, donde la preselección es más ligera y la evaluación es pública.
 
-![Ciclo de cuatro momentos que se repiten cada quincena: recoger material, escribir, revisar y enviar, y escuchar respuestas](../../../assets/diagramas/clases/29-09-3.svg)
+### Elegir revisores
 
-El ciclo muestra que escribir es solo una parte. Recoger material en los días previos evita la página en blanco; probar el envío evita enlaces rotos; escuchar alimenta el siguiente. El riesgo que la figura no muestra es que la revisión sea la etapa que se sacrifica cuando falta tiempo, y la primera que lo paga.
+Elegir revisores es quizá la tarea que más determina el resultado. Se busca **competencia** en el tema y en el método, **independencia** respecto de los autores, **disponibilidad** y cierta **diversidad** de perspectivas. Fuentes para encontrarlos: las referencias del manuscrito, autores de trabajos recientes, el registro de revisores de la revista y los comités. Los sugeridos por el autor deben verificarse uno por uno: identidad, correo institucional, publicaciones y vínculos.
 
-### La lista y el consentimiento
+El fraude de revisores inventados, con correos creados para que el propio autor escriba los informes, ha afectado a algunas revistas. La verificación de identidad no es desconfianza personal, es protección del proceso.
 
-La **lista de suscripción** es el conjunto de personas que pidieron recibir. No es tu agenda de contactos. Añadir a alguien que no lo pidió, por amable que sea la intención, es un abuso de confianza y puede incumplir la ley de protección de datos aplicable.
+Una invitación debe contener título, resumen, plazo, modelo de revisión, cómo declarar conflictos y cómo aceptar o rechazar. No envíes el manuscrito completo antes de que la persona acepte, si el sistema permite separar la invitación del acceso.
 
-El alta debe decir qué se enviará, con qué frecuencia, quién lo envía, para qué se usan los datos y cómo darse de baja. La **confirmación doble**, en la que la persona pulsa un enlace recibido para validar su correo, evita altas erróneas o maliciosas y deja prueba de consentimiento. Si te la saltas, documenta de otro modo cómo se obtuvo cada alta.
+### Los plazos
 
-Pide solo lo necesario. Para enviar un boletín basta con el correo y, a lo sumo, un nombre opcional. No pidas fecha de nacimiento, dirección ni profesión si no vas a usarlos.
+Un plazo tiene que ser realista y comunicado. Antes de vencer, un recordatorio amable; después, otro, y si no hay respuesta, buscar sustituto. El silencio del editor alarga más procesos que la lentitud de los revisores. Conviene informar al autor cuando hay un retraso, sin revelar quién falta.
 
-![Secuencia de cinco pasos que sigue una suscripción: descubrimiento, alta con consentimiento, confirmación, entregas y baja sencilla o continuidad](../../../assets/diagramas/clases/29-09-1.svg)
+### Leer los informes
 
-El recorrido muestra que la baja es parte del diseño, no un fallo. Una baja fácil evita que alguien marque tu mensaje como no deseado, lo que perjudica la entrega al resto. La figura simplifica las rebotadas, las direcciones que dejan de existir, que conviene limpiar.
+Antes de integrar, evalúa cada informe como un documento. ¿Menciona partes concretas del manuscrito? ¿Distingue mayor de menor? ¿La recomendación se sigue de lo que dice? ¿Hay signos de conflicto o de interés propio? Un informe genérico no cuenta como un voto lleno. Se puede pedir aclaraciones al revisor o invitar a otro.
 
-### La privacidad
+Cuida también lo que se envía al autor. Si un informe contiene insultos o información confidencial destinada al editor, no debe llegar tal cual. La intervención posible es limitada: quitar una descalificación sin cambiar el juicio técnico y conservar el original en el registro.
 
-Una **política de privacidad** corta y clara dice qué datos se recogen, para qué, quién los trata, con qué proveedores, cuánto tiempo se guardan, cómo ejercer derechos y cómo contactar. Las obligaciones concretas dependen de la ley aplicable en tu país y en el de tus suscriptores, y esto no es asesoría legal. Verifica además la vigencia de las condiciones del proveedor de envíos.
+### Cuando discrepan
 
-No vendas ni cedas la lista. Si la compartes con quien ayuda a enviar, dilo. Si la revista tiene patrocinadores, ellos no reciben los correos de tus lectores.
+La discrepancia es normal y a menudo útil, porque muestra un punto que no está claro. El primer paso es preguntar **sobre qué** discrepan. Dos revisores pueden estar en desacuerdo sobre un hecho, por ejemplo si un método permite medir algo, o sobre una valoración, por ejemplo si el aporte es suficiente para la revista.
 
-### La entrega del correo
+![Cuatro cuadrantes que cruzan si la discrepancia es sobre hechos o sobre valoración y si afecta o no las conclusiones](../../../assets/diagramas/clases/29-09-2.svg)
 
-Publicar no basta si el mensaje no llega. Los proveedores de correo filtran. Hay factores que controlas y otros que no. Google, por ejemplo, publica directrices para quienes envían a sus buzones. Según su página oficial, desde febrero de 2024 todos los remitentes deben, entre otras cosas, autenticar su dominio con SPF o DKIM y mantener las denuncias de spam por debajo de cierto umbral, y quienes envían grandes volúmenes, más de 5.000 mensajes diarios, deben además usar SPF, DKIM y DMARC y ofrecer baja con un clic en los mensajes de suscripción. Las reglas cambian, así que verifica su vigencia antes de decidir.
+El cuadro ordena cómo actuar. Un hecho que afecta las conclusiones se verifica: el editor busca en el texto y, si no puede juzgarlo, invita a alguien con esa competencia. Una valoración la decide el editor con argumentos. La figura deja de ser suficiente cuando hay indicios de mala conducta: ese camino no se resuelve con un tercer informe, sino con el procedimiento de integridad de la revista.
 
-En términos prácticos: usa una herramienta de envío que autentique, envía desde un dominio o dirección coherente, no envíes a quienes no pidieron, mantén limpia la lista, incluye una baja visible y evita asuntos engañosos. No envíes un boletín a decenas de personas desde tu correo personal con todas las direcciones visibles: expone datos y puede parecer spam.
+Otra opción es pedir a cada revisor que comente la observación del otro, respetando el anonimato que corresponda. No todas las revistas lo hacen. Y siempre cabe que el autor conteste: una revisión mayor puede formular la duda con precisión y dejar que el autor muestre si el método sirve.
 
-### La regularidad
+**Contraejemplo.** Dos informes, uno favorable y otro muy crítico, y el editor responde «revisiones mayores» adjuntando ambos sin una palabra. El autor no sabe si debe responder a la crítica central o si el editor ya no la comparte. Eso no es decidir.
 
-La frecuencia se elige con horas. Un quincenal que requiere cuatro horas por número son más de cien horas al año. Irene dispone de dos horas semanales, así que caben, justo. Planifica vacaciones y prepara un número de reserva. Si debes pausar, avisa y di cuándo vuelves. Volver tras meses de silencio sin aviso desconcierta.
+### Las decisiones posibles
 
-Una técnica útil es producir por lotes: escribir las lecturas de dos o tres envíos cuando tienes tiempo. Con cuidado, porque algunas recomendaciones dependen del momento.
+Las decisiones habituales son **aceptar**, **revisiones menores**, **revisiones mayores**, **rechazar con invitación a reenviar** y **rechazar**. Cada revista define lo que significan. Antes de usar una, mira la política: algunas envían las revisiones menores solo al editor, otras vuelven a los revisores.
 
-### Gratuito, de pago o mixto
+Una regla útil: la decisión describe la distancia entre el texto actual y uno publicable en la revista. Si hace falta un estudio nuevo, no es una revisión; si basta aclarar, no es un rechazo. Aceptar «con condiciones» que en realidad son cambios de fondo crea expectativas falsas.
 
-![Tres columnas que comparan boletín gratuito, de pago y mixto según alcance, ingresos y obligación con quienes suscriben](../../../assets/diagramas/clases/29-09-2.svg)
+### La carta de decisión
 
-La comparación muestra que cada modelo crea una relación distinta. El gratuito maximiza alcance y obliga a buscar otros ingresos o a asumir el costo. El de pago genera ingresos directos y la obligación de entregar lo prometido; incluye comisiones de cobro e impuestos que dependen de tu país. El mixto exige decidir con claridad qué es para todos y qué para quien paga. No hay modelo superior: depende de tu público y tus costos. Verifica las comisiones y condiciones vigentes de cada plataforma, porque cambian.
+La **carta de decisión** es un texto editorial propio. Debe decir qué se decidió, en una frase clara al principio; explicar los motivos principales; ordenar lo que es obligatorio y lo opcional; indicar cómo responder, en qué plazo y con qué archivos; y adjuntar los informes en la forma acordada. No prometas aceptación si no puedes cumplirla.
 
-Los patrocinios deben identificarse como tales. Las recomendaciones pagadas o con enlaces de afiliación se declaran; la ley aplicable puede exigirlo.
+![Comparación entre una carta de decisión que solo adjunta informes y una que los sintetiza y ordena](../../../assets/diagramas/clases/29-09-3.svg)
 
-### Las métricas y sus límites
+La comparación muestra la diferencia entre trasladar trabajo al autor y orientarlo. La primera carta parece neutral, pero delega en el autor la decisión que el editor no tomó. La figura no sugiere que la carta deba reescribir los informes: la síntesis destaca lo esencial y los informes se adjuntan.
 
-Las herramientas ofrecen cifras de entregas, aperturas y clics. Trátalas con prudencia. Las aperturas suelen medirse con una imagen invisible que algunos programas bloquean o cargan automáticamente, de modo que la cifra puede inflarse o quedar corta. Los clics dicen que alguien pulsó, no que leyó ni que le sirvió. Las bajas y las respuestas suelen informar más.
+### Autores cercanos y conflictos propios
 
-Si mides aperturas con seguimiento, dilo en tu política. Una señal cualitativa, como alguien que responde que pidió en la biblioteca uno de los libros, puede valer más que un porcentaje.
+Cuando el autor es un colega, un estudiante, un amigo, un rival o alguien de la institución propietaria, el editor debe declarar y, si corresponde, apartarse. Las revistas sensatas tienen una vía: otro editor gestiona el manuscrito y la persona con conflicto no ve los informes ni participa en la decisión. La plataforma debe permitir ocultar ese envío. Lo mismo vale para los textos firmados por miembros del propio equipo editorial: no pueden gestionarse a sí mismos.
 
-### Derechos y citas
+### Presiones
 
-Reseñar un libro no autoriza copiar sus páginas. Usa citas breves y atribuidas dentro de lo que permita la ley; no reproduzcas poemas enteros ni imágenes de cubiertas sin comprobar el derecho a usarlas. Los enlaces a artículos ajenos se presentan con resumen propio, no copiando el contenido.
+Las presiones llegan como correos urgentes, llamadas, sugerencias de una autoridad o insistencia de un autor. La respuesta es el procedimiento: informar el estado, plazos realistas y motivos de cada decisión cuando corresponda. Se anota la presión si puede afectar el juicio. Un editor puede escuchar; no puede negociar la decisión a cambio de algo.
 
-### El archivo del boletín
+### Apelaciones y quejas
 
-Guarda cada número en un formato legible fuera de la plataforma, con su fecha y su lista de enlaces. Si el proveedor cierra o cambia de condiciones, conservas tu obra. Publica los números pasados en una página si tu promesa lo permite, con cuidado de que no se expongan datos de suscriptores.
+Un autor puede apelar. La revista debe tener un procedimiento: quién la revisa, con qué plazo y en qué casos. La apelación revisa si hubo un error de hecho, un conflicto no declarado o un procedimiento incumplido, no reabre una discrepancia de valoración porque disguste. Las quejas sobre conducta del equipo tienen su propia vía.
 
-### El asunto y la vista previa
+### Registrar
 
-La primera decisión de quien recibe es abrir o no, y la toma con muy poca información: quién envía, el asunto y unas palabras de vista previa. El asunto debe decir qué hay dentro con palabras concretas. Puede tener gracia, pero nunca a costa de engañar. Si prometes en el asunto algo que no está en el cuerpo, perderás la confianza la primera vez y, además, aumentarán las denuncias.
+Cada manuscrito debe tener un historial: fechas, invitaciones, respuestas, informes, decisiones y sus motivos, versiones y comunicaciones. La plataforma guarda parte; el editor añade notas sobre lo que no se ve allí. Ese registro protege a autores, revisores y a la revista, permite revisar errores y es necesario si aparece un problema años después. Los datos personales se guardan según la normativa aplicable y con acceso limitado.
 
-Mantén el nombre del remitente constante. Cambiarlo de una entrega a otra, por ejemplo entre el nombre de la persona y el de la entidad, desorienta y puede parecer un envío sospechoso. Incluye el número de la entrega en el asunto o en el primer renglón: ayuda a quien guarda y a quien cita.
+**Ejemplo de entrada de registro**: «fecha; decisión: revisiones mayores; motivos: validez de las mediciones sobre fotografías y falta de estimación de error; base: informes 1 y 2 y lectura del editor; informe 2 editado para quitar una descalificación, original conservado; próximo paso: nueva versión en sesenta días».
 
-La vista previa se toma a menudo de las primeras líneas del mensaje. Si empiezas con «si no ves bien este correo, pulsa aquí», eso es lo que verá el lector. Coloca arriba algo que informe.
+### Dar equidad a quien escribe desde fuera
 
-### Escribir para leer en poco tiempo
+El proceso editorial puede favorecer, sin proponérselo, a quienes ya conocen sus códigos. Un autor de una institución pequeña que escribe en una lengua que no es la primera, o que nunca ha publicado, puede recibir rechazos por razones que otro habría salvado con ayuda de un colega. El editor no rebaja el nivel de exigencia, pero sí puede separar los problemas de forma de los de contenido, explicar qué significa cada decisión, ofrecer un plazo razonable y señalar, cuando exista, un recurso de apoyo a la escritura.
 
-Un boletín se lee entre otras cosas. Pon lo más importante primero, usa subtítulos que informen y párrafos de dos a cuatro líneas. Cuida los enlaces: que el texto del enlace diga adónde lleva, porque las personas que usan lectores de pantalla pueden recorrer una lista de enlaces y «pulsa aquí» repetido no les dice nada.
+Vale la misma regla para los informes. Un revisor que dice «escribir mejor» sin indicar qué falla no ayuda. El editor puede pedirle ejemplos o, si no llegan, identificarlos él mismo. Lo que se busca es que la decisión dependa de lo que el trabajo demuestra, no de cuánto conoce el autor las costumbres de la casa.
 
-Evita la tentación de llenar. Si una entrega tiene poco que decir, puede ser corta. La promesa es de utilidad, no de volumen. Si sientes que necesitas relleno para justificar la frecuencia, el ritmo es demasiado alto o la promesa demasiado estrecha.
+### Indicadores de gestión, con cuidado
 
-### La primera entrega y la bienvenida
+Las revistas miran tiempos de decisión, tasas de aceptación y rechazo, número de revisores invitados hasta lograr dos informes. Son útiles para detectar cuellos de botella. Se vuelven dañinos cuando se convierten en objetivo: acelerar aceptando informes pobres, o rechazar más para parecer selectivos. Mira cada número junto con los casos que lo explican.
 
-El mensaje que sigue al alta es el que más se lee. Úsalo para recordar qué recibirán, con qué frecuencia, cómo responder y cómo darse de baja. Puede incluir una muestra de un número anterior para quien llega tarde. No lo conviertas en una venta agresiva: acaban de confiar en ti.
+### Cuando el texto no es un artículo
 
-### Dar y recibir respuestas
+En libros y volúmenes colectivos la lógica es la misma con otros plazos. Un coordinador también elige evaluadores, integra opiniones, decide qué se acepta y escribe motivos. La diferencia es que rechazar un capítulo de un colaborador invitado es especialmente delicado, y por eso conviene que la convocatoria diga desde el principio que la invitación no garantiza la publicación.
 
-Una ventaja del correo es que permite contestar. Si invitas a responder, lee y responde, aunque sea con dos líneas; si no puedes, no invites. Las respuestas son material editorial: muestran qué se entiende, qué interesa y qué falta. No publiques una respuesta sin permiso, ni siquiera sin nombre si el contenido identifica a la persona.
+### Transparencia hacia quienes participan
 
-Decide también cómo tratarás los mensajes hostiles o las peticiones que no puedes atender. Una respuesta breve y serena basta; bloquear a quien acosa es legítimo.
+Una decisión bien llevada no solo informa al autor. Los revisores agradecen conocer el resultado y, si la revista lo permite, leer los otros informes. Les enseña y les dice que su trabajo contó. Si la decisión se apartó de su recomendación, una línea breve que lo explique evita que sientan que no se les escuchó. Nunca incluyas en ese mensaje información que rompa el anonimato cuando el modelo lo exige.
 
-### Cambiar de herramienta sin perder la relación
+También conviene publicar, en la página de la revista, lo que ocurre en promedio: cuánto tarda la primera decisión, cuántos informes se piden y cómo se gestionan las apelaciones. Si publicas cifras, di de qué periodo son y cómo se calcularon. Un dato sin contexto se convierte en propaganda.
 
-Las plataformas cambian condiciones, precios y funciones, y conviene que puedas irte. Comprueba antes de elegir que puedes exportar la lista, el historial de consentimientos y los números. Si migras, informa a los suscriptores, conserva las bajas anteriores para no volver a enviarles y prueba la entrega desde el nuevo sistema con un grupo pequeño antes de hacerlo a todos.
+### La carga de la comunidad
 
-Verifica las condiciones vigentes de la plataforma: comisiones, propiedad de los contenidos, qué ocurre con la lista si cierras la cuenta y dónde se almacenan los datos.
+Las revistas compiten por el tiempo de las mismas personas. Invitar a muchos a la vez para «asegurar» dos respuestas puede llenar de correos a quienes nunca aceptan y dejar a los editores con cinco informes que luego no se necesitan, lo que irrita a quienes dedicaron horas. Invitar con orden, cancelar las invitaciones que ya no hacen falta y avisar a quien no será usado es parte de tratar bien a la comunidad que sostiene el sistema.
 
-### Cuando el boletín acompaña a una revista
+### Dos errores de decisión y cómo se ven
 
-Si el boletín es satélite de una revista, evita que la reemplace. Define su función: avisar la salida de un número, adelantar un fragmento autorizado, recoger preguntas. El boletín no debe consumir los textos que la revista necesita ni anunciar en exclusiva lo que las autoras no autorizaron adelantar. Y si la revista tiene su propia política de privacidad, el boletín debe encajar con ella en lugar de inventar otra.
+Todo proceso de decisión puede equivocarse en dos direcciones. Se puede aceptar un trabajo que no debía publicarse o rechazar uno que sí. El primer error se descubre a veces, cuando alguien señala el fallo y hay que corregir. El segundo casi nunca se ve: el autor envía a otro sitio y la revista no se entera. Eso crea una ilusión de que ser muy exigente es prudente, cuando también tiene un costo para la comunidad y para quienes no tienen recursos para insistir.
 
-### Pausas y cierre
+Para vigilar ambos, conviene revisar de vez en cuando las decisiones: ¿qué motivos aparecen más en los rechazos?, ¿hay apelaciones que terminan en cambio de decisión?, ¿los rechazos en preselección se concentran en ciertos países, idiomas o instituciones? Las respuestas no prueban sesgo por sí solas, pero señalan dónde mirar. La revisión de decisiones se hace sobre el proceso, no para castigar a una persona que decidió con la información que tenía.
 
-Toda publicación termina o descansa alguna vez. Si vas a pausar, di hasta cuándo y qué pasa con quienes pagaron. Si cierras, avisa con antelación, envía un último número que ordene lo publicado, explica qué harás con los datos, que normalmente será borrarlos, y deja el archivo accesible si es posible. Cerrar bien es parte de la promesa.
+### Cuando el editor no domina el tema
 
-### Curaduría: seleccionar es un trabajo
+Es frecuente que un editor reciba un manuscrito fuera de su especialidad. No tiene que fingir competencia. Puede pedir ayuda a un editor asociado del área, invitar un revisor más, formular preguntas concretas a los revisores sobre los puntos que no comprende, o pedir al autor que explique un método para lectores no especialistas. Lo que no debe hacer es esconder la duda detrás de la recomendación mayoritaria.
 
-Muchos boletines son de **curaduría**: reúnen y comentan cosas de otros. Su valor no está en tener más enlaces, sino en elegir mejor y decir por qué. Una lista de diez enlaces sin comentario obliga al lector a hacer la selección que esperaba de ti. Tres enlaces con una razón cada uno le ahorran tiempo.
+**Ejemplo.** Lautaro no sabe fotogrametría. En lugar de decidir sobre una frase del segundo informe que no puede evaluar, formula la pregunta: «¿Qué precisión de superficie permiten fotografías de ese tipo sin corrección geométrica, y qué información debería dar el autor?». La pregunta se puede contestar y la respuesta se puede verificar.
 
-Define tus criterios de selección como definiste los de una revista. ¿Qué cuenta como buena recomendación para tu público? ¿Que se pueda conseguir sin pagar, que sea breve, que sea reciente, que abra una puerta a algo más difícil? Escríbelos y aplícalos. Y declara tus vínculos: si recomiendas el libro de una amiga o una obra por la que recibes comisión, dilo en la misma entrada, no al final en letra pequeña.
+### Gestionar las versiones
 
-Cuida también la verificación. Antes de enviar, abre cada enlace, comprueba que el dato que resumes está donde dices y que la fecha del material no invalida lo que afirmas. Un boletín que repite un rumor lo multiplica.
+Cada ronda produce archivos: manuscrito original, informes, respuesta, versión marcada, versión limpia. El editor debe saber cuál es la vigente y enviar a los revisores la correcta, con la carta de respuesta. Un error típico es remitir la versión anterior y recibir objeciones ya resueltas. Numera las rondas, guarda las versiones y no dejes que se sustituyan sin dejar rastro.
 
-### La accesibilidad del boletín
+Al recibir la versión revisada, el editor decide si la vuelve a enviar a los revisores. Si los cambios pedidos eran menores y de forma, puede comprobarlos él mismo. Si afectaban validez o conclusiones, conviene que quien lo pidió los revise. La política de la revista debe decirlo, para que nadie se sorprenda.
 
-Escribir para que todos puedan leer es parte de la calidad. Usa texto real y no imágenes de texto, con un tamaño cómodo y contraste suficiente. No transmitas información solo con color. Describe las imágenes en su texto alternativo cuando aporten algo y déjalas vacías cuando sean puro adorno. Estructura con encabezados para que quien navega con lector de pantalla salte entre secciones.
+### Tras la aceptación
 
-Evita los gráficos de emojis como viñetas, que los lectores de voz leen uno por uno y hacen el mensaje interminable. Y ofrece, si es posible, una versión web del mismo número, porque hay programas de correo que deforman las maquetas. Prueba con al menos un lector de pantalla o pide a alguien que lo use.
+Aceptar no cierra el trabajo del editor. Hay que comprobar que las declaraciones finales estén completas, que las versiones anónimas se hayan sustituido por la que lleva los datos reales, que los permisos consten y que lo que se aceptó es lo que entra en producción. Las pruebas de imprenta no son el momento de introducir cambios de fondo; si un autor propone uno, el editor lo valora y, si hace falta, lo devuelve a revisión.
 
-### El tiempo que no se ve
+Comunica al autor el calendario de producción que puedas sostener. Si hay embargo o fecha de publicación, avísalo a todas las partes. Y conserva el historial completo, porque los problemas que se descubren después necesitan reconstruir qué se sabía en el momento de decidir.
 
-Las horas de un boletín no son solo de escritura. Hay que contar la lectura de lo que se recomienda, la verificación, la maqueta, la prueba, las respuestas, la limpieza de la lista, las bajas, la administración de pagos si los hay y el archivo. Quien calcula solo la redacción suele quedarse corto a la mitad.
+Cuando hay varios artículos en un mismo número, el editor revisa también el conjunto: orden, referencias cruzadas entre textos, coherencia de las presentaciones y que ningún cierre de número obligue a aceptar un trabajo antes de tiempo. Un número puede salir con un artículo menos; no puede salir con uno sin verificar.
 
-Haz un registro durante tres entregas: apunta los minutos de cada tarea. Con esos datos decides la frecuencia y sabes qué automatizar y qué no. Automatizar la confirmación y la baja ahorra trabajo y reduce errores; automatizar el texto suele empobrecerlo.
+**Contraejemplo.** Entre la aceptación y las pruebas, un autor cambia en silencio una cifra de la tabla principal y nadie la compara con la versión aceptada. Los revisores certificaron un número y los lectores reciben otro. Una comparación automática o manual de ambas versiones antes de publicar evita este salto.
 
-### Construir la lista sin atajos
+### La comunicación con el autor durante la espera
 
-Las listas crecen despacio cuando se hacen bien. Ofrece el alta donde la gente ya te encuentra: al final de un texto, en una actividad presencial con su autorización expresa, en el mostrador de la biblioteca, en una ficha con la frase de la promesa. Evita comprar listas o copiar direcciones de una página, porque son personas que no pidieron nada y además perjudican tu entregabilidad.
+Un autor que no recibe noticias imagina lo peor. Basta un mensaje breve y honesto cuando hay retrasos: el manuscrito sigue en evaluación, falta un informe, se ha invitado a otra persona, la nueva fecha estimada es tal. No se revelan nombres ni detalles confidenciales y no se promete lo que no se sabe. Si el autor avisa que necesita retirar el manuscrito, se registra la solicitud, se confirma por escrito y se informa a los revisores pendientes para que no sigan trabajando.
 
-Ofrece algo que dé razón para suscribirse solo si de verdad puedes entregarlo, como un número de muestra. No condiciones el acceso a contenido esencial o a un servicio de la entidad a recibir publicidad, y consulta qué permite la ley sobre ello.
-
-### Relación entre boletín y marca de autor
-
-Un boletín personal puede acercar a lectores a tus libros o a tu trabajo. Eso es legítimo si está claro desde el principio. Lo que desgasta es que cada número sea un anuncio. Una regla práctica es decidir la proporción de contenido útil y de anuncios propios, escribirla y revisarla cada pocas entregas. La clase Marketing del libro y comunidad vuelve sobre cómo sostener esa relación sin convertirla en ventas constantes.
-
-### Cuándo un boletín se convierte en una publicación
-
-Si tu boletín crece, puede pedirte decisiones que antes no necesitabas: una segunda persona que edite, una hoja de estilo, un registro de correcciones, un acuerdo con quienes escriben invitados. La señal de que ha llegado ese momento es que ya no puedas responder solo «¿quién revisó esto?». Antes de ampliar, escribe lo que hoy haces de memoria.
-
-### La hoja de cuentas de un boletín
-
-Aunque sea gratuito, un boletín tiene costos: la herramienta de envío cuando supera ciertos límites, un dominio propio si lo usas, imágenes, tu tiempo. Anótalos por año. Verás que incluso el proyecto más ligero cuesta algo y que la gratuidad la paga alguien, normalmente quien escribe. Esta hoja es útil para decidir si buscas apoyo, si reduces la frecuencia o si asumes el gasto con conciencia.
-
-Si piensas cobrar, calcula cuántas suscripciones cubren los costos fijos con un precio dado, restando las comisiones de la pasarela y los impuestos que correspondan según tu país. Usa un escenario prudente, con menos suscriptores de los que esperas, y revisa la cuenta a los seis meses. No supongas que quienes leen gratis pagarán: preguntar o hacer una oferta limitada da información mejor que el optimismo. La clase Financiamiento, suscripciones y publicidad enseña el cálculo completo.
-
-### Qué hacer cuando algo sale mal
-
-Los errores de un boletín llegan a todas las bandejas a la vez y no se pueden retirar. Si envías un enlace roto, un dato falso o una dirección visible, actúa rápido y con proporción. Para un enlace, basta corregir en la versión web y mencionarlo en el próximo número. Para un dato que perjudica a alguien, envía una corrección a la lista. Si expusiste correos, eso puede ser un incidente de datos personales con obligaciones de aviso según la ley aplicable; documéntalo, avisa a quien corresponda y pide asesoramiento.
-
-Escribe de antemano una plantilla de corrección breve. Reconoce, corrige y no des explicaciones largas. Después busca la causa: faltó la prueba de envío, se copió una lista a mano, se envió desde el lugar equivocado. Cambia el procedimiento, no solo pidas cuidado.
-
-### Probar antes de publicar de verdad
-
-El piloto de tres números no es un trámite. Envíalos a un grupo pequeño de personas que hayan aceptado probar y pregúntales cosas concretas: ¿qué recordabas de la promesa?, ¿en qué parte dejaste de leer?, ¿qué habrías guardado? Pide que respondan con lo que hicieron y no con lo que harían, porque las intenciones declaradas suelen ser más generosas que la conducta. Usa lo aprendido para ajustar formato, extensión y frecuencia antes de abrir la suscripción al público general.
-
-### La estructura de una entrega que se puede repetir
-
-Una plantilla resuelve el problema de empezar cada vez desde cero. No tiene que ser rígida. Puede tener cuatro huecos: una entrada de pocas líneas que diga de qué va la entrega, el cuerpo principal con sus bloques, un apartado fijo breve, como una recomendación o una fecha, y un cierre con la invitación a responder y el enlace de baja. Cuando una semana no hay material para un hueco, se deja fuera sin disculpas largas.
-
-Escribe junto a cada hueco su límite. Una entrada de cincuenta palabras, tres bloques de ochenta, un cierre de treinta. Los límites obligan a elegir, que es el trabajo editorial, y hacen que la lectora sepa cuánto tiempo le pide el mensaje. Si un tema necesita mucho más, puede salir como pieza aparte con su propio aviso, sin romper la promesa habitual.
-
-Revisa la plantilla cada seis entregas con dos preguntas: ¿qué hueco cuesta llenar siempre?, ¿qué hueco nadie menciona al responder? El primero quizá sobra o está mal definido; el segundo quizá no aporta. Cambiar un hueco es legítimo si se anuncia en la entrega siguiente, porque la forma también forma parte de lo que la persona esperaba.
-
-### Edición del boletín de una sola persona
-
-Quien escribe solo no tiene correctora. Ayuda dejar reposar el borrador un día, leerlo en voz alta, revisar nombres y fechas contra la fuente y enviarse una prueba que se lea en otro dispositivo, porque el cambio de formato hace visibles errores que en el editor pasaban. Una lista de comprobación de cinco puntos, pegada a la plantilla, evita los fallos más repetidos: enlaces, asunto, nombres, fecha y baja.
-
-Si recomiendas algo con un juicio fuerte, pide a otra persona que lo lea antes. No necesitas permiso para opinar, pero sí cuidado cuando la opinión afecta a alguien concreto.
-
-### Qué hace distinto a un boletín de una publicación en redes
-
-Una red social muestra tu texto según reglas que no controlas y que cambian; el correo lo entrega a quien lo pidió, con los límites de los filtros. En la red la pieza compite en un flujo continuo y desaparece pronto; en la bandeja queda hasta que alguien la borra o la archiva. Ninguna es mejor para todo. La red sirve para que te descubran y para conversar en público; el boletín, para sostener una relación con quienes ya decidieron volver.
-
-Conviene no confundir sus métricas. Muchos seguidores no son suscriptores, y no puedes suponer que se convertirán en ellos. Si usas la red para invitar, explica la promesa y ofrece una muestra; no traslades contactos ni mensajes privados a tu lista sin que la persona lo pida.
-
-### Un boletín que sobrevive a quien lo inició
-
-Aunque lo escribas solo, piensa en qué pasaría si no pudieras enviarlo durante dos meses. Anota en un documento dónde está la lista, cómo se accede a la herramienta, cuál es la plantilla, qué se promete a quienes pagan y quién puede avisar de la pausa. Si el boletín pertenece a una institución, como una biblioteca, la cuenta debe estar a su nombre y con al menos dos personas capaces de gestionarla. No compartas contraseñas por mensajes: usa el sistema de accesos que la herramienta o la entidad ofrezcan y retíralos cuando alguien se vaya.
-
-Este documento es también una prueba de claridad. Si no logras explicar en una página cómo se hace una entrega, es probable que el formato dependa demasiado de tu memoria o que la promesa sea más complicada de lo que conviene. Simplificar antes de crecer ahorra muchas entregas perdidas y conserva la confianza de quienes esperan el próximo mensaje.
+Si el autor tiene derecho a preguntar el estado, la plataforma puede mostrarlo. Un estado como «en revisión» durante muchos meses sin explicación no ayuda a nadie. Cuando la revista no puede cumplir un plazo declarado, es mejor decirlo y ofrecer al autor la posibilidad de retirar, en lugar de esperar que no pregunte.
 
 ## Ejemplo guiado
 
-Irene, con datos inventados.
+El caso, las personas, la revista y los informes son ficticios.
 
-**Antes.** Un mensaje de dos mil palabras a todos sus contactos, con las direcciones visibles, sin posibilidad de baja.
+### Paso 1: declarar
 
-**Paso 1: promesa.** «La Libreta de Irene: cada dos martes, tres libros que puedes pedir en la biblioteca, con por qué leerlos.»
+Dominga escribe a la dirección: «El autor es colega mío en la facultad que sostiene la revista; hemos coincidido en un comité, sin proyectos comunes. ¿Debo apartarme?». La dirección decide que un editor externo, Lautaro, gestione el manuscrito. Dominga queda fuera del acceso a informes.
 
-**Paso 2: lista.** Borra la lista vieja y ofrece un formulario en el mostrador y en la web de la biblioteca, con autorización de la dirección del centro. Pide solo correo. Confirmación por enlace.
+A partir de aquí, el ejemplo sigue a Lautaro. El cambio de persona, por sí solo, ya muestra que la imparcialidad se organiza, no se declara.
 
-**Paso 3: formato.** Saludo, tres bloques de unas 80 palabras, cierre con una pregunta y enlace de baja.
+### Paso 2: resumir los informes
 
-**Paso 4: privacidad.** «Guardamos tu correo para enviarte La Libreta; no lo cedemos; lo borramos cuando te des de baja. Escribe a la dirección de la biblioteca para consultar tus datos».
+**Informe 1:** fortalezas, fuente poco usada y pregunta relevante; pide precisar las fechas de las fotografías; recomienda revisiones menores. No comenta la medición.
 
-**Paso 5: número 1.** «Hola. Hoy tres libros para quienes dicen que no tienen tiempo de leer. 1) Relatos breves que se terminan en un viaje de bus. 2) Un diario de una jardinera, para leer por entradas. 3) Una novela corta sobre dos hermanas, para un fin de semana. Si pides uno, cuéntame cómo te fue. Darte de baja: un clic al pie». Los títulos aquí son ficticios.
+**Informe 2:** sostiene que las fotografías antiguas no tienen la resolución ni la corrección geométrica necesarias para medir cambios de superficie con la precisión que se afirma; recomienda rechazar.
 
-**Paso 6: prueba.** Se envía a sí misma y a un colega, abre en teléfono y ordenador, revisa enlaces y el pie.
+### Paso 3: identificar la discrepancia
 
-**Después.** El envío cabe en una pantalla, se lee en dos minutos y pide respuesta. Con dos horas semanales, puede sostenerlo y tiene un número de reserva para vacaciones.
+Es sobre un hecho que afecta las conclusiones: qué precisión permite el material. El primer informe no lo abordó, así que no hay dos opiniones opuestas sobre la medición, sino una opinión y un silencio.
 
-### Segundo caso: un boletín de pago que no salió
+### Paso 4: decidir qué pedir
 
-Un colectivo ofrece un boletín de pago con dos entregas al mes. En el tercer mes entrega una y en el cuarto ninguna. Todo es inventado.
+Lautaro lee métodos: el autor no informa ninguna estimación de error. Invita a una tercera persona con competencia en fotogrametría, con una pregunta concreta. El tercer informe coincide en que las fotografías pueden usarse si se corrige la geometría y se calcula el margen de error, y que las diferencias pequeñas que se afirman quedarían dentro de ese margen.
 
-**Paso 1: reconocer.** La promesa vendida no se cumplió. Esperar a que la gente no lo note agrava el problema.
+### Paso 5: decidir
 
-**Paso 2: comunicar.** «Este mes no saldrá ningún número. Lo que habíamos prometido no lo pudimos cumplir. Quienes pagaron este mes pueden pedir la devolución o recibir un mes adicional sin costo. Volveremos el día 15 del mes que viene, con una entrega mensual, y pueden aceptar o cancelar».
+**Antes (borrador):** «Dos de tres recomiendan cambios; revisiones menores».
 
-**Paso 3: verificar.** Las condiciones de devolución y el cambio de oferta dependen de la ley aplicable y de la plataforma; consultan ambas antes de enviar.
+**Después:** «Revisiones mayores. La fuente es valiosa, pero las conclusiones sobre cambios pequeños no pueden sostenerse sin corrección geométrica y estimación de error. Obligatorio: describir la corrección aplicada o aplicarla, estimar el margen de error y reformular las conclusiones según ese margen. Opcional: precisar las fechas y añadir un mapa de situación. Plazo de sesenta días; si no es posible estimar el error, el trabajo podrá reorientarse como descripción cualitativa y se evaluará de nuevo».
 
-**Paso 4: aprender.** El cálculo había supuesto ocho horas semanales que nadie tenía. La nueva frecuencia sale de horas reales.
+### Paso 6: comunicar y registrar
+
+La carta adjunta los tres informes, con una frase descalificadora eliminada del segundo y el original guardado. El registro anota por qué se invitó al tercero, la decisión y su base. La dirección informa al autor del retraso respecto del plazo inicial, sin mencionar nombres.
+
+### Segundo caso: el rechazo temprano
+
+Llega un texto sobre leyes de agua enviado a la misma revista, sin análisis de ningún territorio y de una extensión muy superior a la permitida. El rechazo en preselección dice: «El texto es un comentario jurídico sin relación con un territorio concreto, fuera del alcance de la revista, y supera la extensión en el doble. Le sugerimos una revista de derecho». No entra en la calidad del argumento, que no le corresponde juzgar.
+
+### La nueva versión
+
+Dos meses después, el autor envía la versión corregida. Informa que aplicó una corrección geométrica con puntos de control visibles en las fotografías y en el terreno, estima un margen de error y reformula las conclusiones: solo los cambios que superan ese margen se presentan como cambios observados; los menores se describen como no distinguibles.
+
+Lautaro envía la versión a la persona que planteó la objeción y al tercero. El primero confirma que la corrección está descrita y que las conclusiones se ajustan, con una sugerencia menor sobre el pie de una figura. El tercero pide que la estimación del error conste en el resumen. Lautaro acepta con esa condición, comprueba él mismo el resumen y la figura, y anota en el registro la aceptación, las condiciones y la fecha.
+
+**Lo que cambió con el proceso.** El artículo perdió una afirmación llamativa y ganó una que se puede sostener. Un lector sabrá qué cambios del humedal están medidos y cuáles no. Ese resultado no salió de contar votos, sino de preguntar por un hecho y de exigir que las conclusiones se ajustaran a la respuesta.
+
+### La carta de aceptación
+
+Lautaro escribe: «Aceptamos el manuscrito condicionado a incluir el margen de error en el resumen y a completar el pie de la figura tres. Revisaremos ambos sin una nueva ronda. Después recibirá las pruebas, que no admiten cambios de contenido sin consultarnos». La carta dice qué falta, quién lo comprobará y qué viene, sin prometer una fecha que la producción no ha confirmado.
 
 ## Práctica
 
-**Materiales.** Un documento de texto, una herramienta de envío en modo de prueba o solo archivos, dos personas que prueben.
+### Taller: un registro completo
 
-**Tiempo.** Unos 150 minutos.
+**Materiales.** Un manuscrito corto de práctica, o el caso ficticio anterior ampliado, dos informes inventados que discrepen (pídeselos a otra persona o usa los de tus clases previas) y unos noventa minutos.
 
-1. **Promesa (15 min).** Una frase, probada con alguien.
-2. **Formato (20 min).** Plantilla con bloques y extensión.
-3. **Tres números (60 min).** Borradores completos.
-4. **Alta y privacidad (30 min).** Texto de formulario, confirmación, política y baja.
-5. **Prueba (15 min).** En teléfono y ordenador; sin imágenes.
-6. **Plan (10 min).** Horas, calendario de un año y reserva.
+1. **Preselección (15 min).** Escribe los criterios y aplícalos. Decide si entra.
+2. **Revisores (10 min).** Describe el perfil de cada persona que invitarías y los vínculos que descartarías. No uses nombres reales si es un ejercicio.
+3. **Lectura de informes (20 min).** Puntúa cada uno por especificidad, coherencia y recomendación; anota señales de alerta.
+4. **Discrepancias (10 min).** Lista cada desacuerdo y ubícalo en los cuadrantes.
+5. **Decisión (15 min).** Redacta motivos en cinco a ocho líneas.
+6. **Carta (15 min).** Decisión, obligatorio, opcional, plazo y archivos.
+7. **Registro (5 min).** Fechas ficticias, decisiones y próximos pasos.
 
-**Entregables.** `boletin-piloto/numero-1.md`, `numero-2.md`, `numero-3.md`, `promesa-formato.md` y `privacidad.md`.
+**Entregables.** `registro-decision.md` con los informes resumidos, la decisión motivada y la comunicación al autor.
 
 ## Ejercicios
 
-### 1. Promesa comprobable
+### 1. Preselección
 
-Reescribe «cosas interesantes cada tanto».
+Decide qué hacer con un manuscrito excelente en tema pero de un tipo que la revista no publica.
 
-**Criterio de aceptación:** dice qué, cuánto y para quién. **Pista:** piensa en una persona concreta.
+**Criterio de aceptación:** motivo claro y sugerencia posible. **Solución comentada:** rechazar en preselección con explicación; no transformar el tipo por cuenta propia.
 
-### 2. Alta justa
+### 2. Elegir revisores
 
-Redacta el texto del formulario en menos de sesenta palabras.
+Un estudio mezcla historia oral y análisis estadístico. Describe qué perfiles buscarías.
 
-**Criterio de aceptación:** dice qué, frecuencia, uso de datos y baja. **Solución comentada:** si no cabe la finalidad, sobra otra cosa.
+**Criterio:** cubres ambas competencias y declaras cómo evitarás conflictos. **Pista:** puede requerir tres revisores o dos con competencias complementarias.
 
-### 3. Capacidad
+### 3. Informe débil
 
-Calcula las horas anuales de un semanal de tres horas y uno quincenal de cinco.
+Un informe dice solo «bien, publicar». ¿Qué haces?
 
-**Criterio de aceptación:** cifras correctas y comentario. **Pista:** 52 por 3 y 26 por 5; resta semanas de pausa.
+**Criterio:** no cuenta como informe suficiente; pides detalle o invitas otro. **Pista:** agradece sin convertirlo en reproche.
 
-### 4. Asunto honesto
+### 4. Discrepancia de valoración
 
-Mejora «¡No vas a creer esto!».
+Uno considera el aporte suficiente, otro menor. Argumenta una decisión.
 
-**Criterio de aceptación:** informa del contenido. **Pista:** pregúntate si lo abrirías sin sentirte engañado.
+**Criterio:** usas la línea y el público declarados de la revista. **Solución comentada:** la respuesta puede ser distinta en dos revistas y ambas legítimas.
 
-### 5. Leer una métrica
+### 5. Carta de decisión
 
-Con 500 envíos, 300 aperturas registradas y 12 bajas, escribe qué puedes afirmar.
+Reescribe «Sus revisores pidieron cambios, adjunto informes» como carta útil.
 
-**Criterio de aceptación:** no afirmas lectura. **Pista:** las aperturas pueden ser automáticas.
+**Criterio:** decisión, motivos, obligatorio, opcional y plazo. **Pista:** ordena las peticiones de mayor a menor efecto.
+
+### 6. Autoridad insistente
+
+Un decano pide saber cuándo saldrá el artículo de un profesor y sugiere acelerar. Responde.
+
+**Criterio:** informas lo que corresponde, sin prometer ni revelar detalles confidenciales. **Pista:** puedes explicar el procedimiento y los plazos generales.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Quejas y spam | Lista sin consentimiento | Solo altas pedidas y baja visible |
-| Envíos cada vez más tarde | Frecuencia mal calculada | Reducir y tener reserva |
-| No se lee en el teléfono | Maqueta compleja | Una columna y texto real |
-| Direcciones visibles | Envío desde correo personal | Herramienta de envío que oculte |
-| Se confía en aperturas | Métrica mal entendida | Mirar respuestas y bajas |
-| Todo se pierde al cambiar de plataforma | Sin copia | Archivo propio de cada número |
+| Decidir por mayoría de informes | Se trata como votación | Evaluar calidad y contenido de cada uno |
+| Carta que solo reenvía | Evitar comprometerse | Sintetizar y ordenar |
+| Invitar sin verificar identidad | Prisa | Comprobar correo, publicaciones y vínculos |
+| Editor que gestiona a un amigo | No ve el conflicto | Declarar y apartarse |
+| Plazos sin seguimiento | Nadie es responsable | Recordatorios y sustituto |
+| Sin registro de motivos | Se confía en la memoria | Anotar cada decisión con su base |
 
-El error más grave es añadir contactos sin permiso, porque daña a personas y a tu reputación desde el primer envío. El más frecuente es la pausa sin aviso.
+El más grave es decidir contando votos. Parece objetivo y puede ser la forma más rápida de publicar un error: dos informes superficiales pesan más que uno minucioso. El editor tiene que leer el contenido.
+
+Junto a él está el silencio. Un manuscrito que espera semanas porque nadie recuerda que falta un informe no aparece como error en ninguna carta, pero para el autor es un daño real. Una revisión semanal de envíos pendientes, con su próxima acción y responsable, cuesta poco y lo evita casi siempre.
+
+El segundo es gestionar un manuscrito propio o cercano. Aunque la decisión sea correcta, el proceso deja de ser creíble y puede ser impugnado.
 
 ## Autoevaluación
 
-**1. ¿Por qué un boletín es una seriada?**
+**1. ¿Qué diferencia un rechazo en preselección de uno tras revisión?**
 
 <details><summary>Respuesta</summary>
 
-Tiene entregas sucesivas bajo un título, sin final previsto.
+El primero juzga encaje, completitud y mínimos antes de pedir consejo experto; el segundo se apoya en informes sobre el contenido. Ambos deben explicar sus motivos.
 
 </details>
 
-**2. ¿Qué es la confirmación doble?**
+**2. ¿Qué buscas en un revisor?**
 
 <details><summary>Respuesta</summary>
 
-La validación del correo mediante un enlace, que evita altas erróneas y deja prueba.
+Competencia en tema y método, independencia de los autores, disponibilidad y una identidad verificada.
 
 </details>
 
-**3. ¿Qué debe decir el alta?**
+**3. Ante dos informes que discrepan, ¿cuál es el primer paso?**
 
 <details><summary>Respuesta</summary>
 
-Qué se envía, frecuencia, quién, uso de datos y cómo darse de baja.
+Identificar si discrepan sobre un hecho o sobre una valoración y si afecta las conclusiones.
 
 </details>
 
-**4. ¿Por qué facilitar la baja ayuda a los demás?**
+**4. ¿Puede el editor apartarse de la recomendación mayoritaria?**
 
 <details><summary>Respuesta</summary>
 
-Reduce denuncias de spam, que afectan a la entrega para toda la lista.
+Sí, si explica por qué, con base en el contenido de los informes, el manuscrito y las reglas de la revista.
 
 </details>
 
-**5. ¿Qué no miden las aperturas?**
+**5. ¿Qué debe contener una carta de decisión?**
 
 <details><summary>Respuesta</summary>
 
-Lectura ni comprensión; además pueden estar infladas o perdidas.
+La decisión, los motivos principales, lo obligatorio y lo opcional, el plazo y los archivos esperados, con los informes adjuntos según lo acordado.
 
 </details>
 
-**6. ¿Qué haces antes de cada envío?**
+**6. ¿Qué haces con un insulto en un informe?**
 
 <details><summary>Respuesta</summary>
 
-Prueba en dispositivos, enlaces, baja, derechos y asunto.
+Quitar la descalificación sin alterar el juicio técnico, conservar el original en el registro y, si es grave, hablarlo con el revisor o no volver a invitarlo.
 
 </details>
 
-**7. ¿Qué cambia si cobras?**
+**7. ¿Por qué el registro importa años después?**
 
 <details><summary>Respuesta</summary>
 
-Hay obligación de entregar lo vendido, comisiones e impuestos según la ley.
+Porque permite reconstruir qué se sabía y cómo se decidió si aparece un error, una queja o una duda de integridad.
 
 </details>
 
@@ -397,93 +378,91 @@ Hay obligación de entregar lo vendido, comisiones e impuestos según la ley.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Boletín | newsletter | Publicación breve y periódica enviada a suscriptores. |
-| Lista de suscripción | mailing list | Personas que pidieron recibir la publicación. |
-| Confirmación doble | double opt-in | Alta validada con un enlace enviado al correo. |
-| Baja | unsubscribe | Salida de la lista. |
-| Entregabilidad | deliverability | Probabilidad de que el correo llegue a la bandeja. |
-| Autenticación de dominio | domain authentication | Mecanismos como SPF, DKIM y DMARC que verifican al remitente. |
-| Tasa de apertura | open rate | Proporción de envíos registrados como abiertos. |
-| Política de privacidad | privacy policy | Explicación del uso de datos personales. |
+| Editor de sección | section editor | Responsable de gestionar manuscritos de un área. |
+| Preselección | desk review | Evaluación editorial previa a la revisión externa. |
+| Rechazo sin revisión | desk rejection | Rechazo en preselección con motivo. |
+| Carta de decisión | decision letter | Comunicación que informa y motiva la decisión. |
+| Apelación | appeal | Petición de revisar una decisión por causas definidas. |
+| Historial editorial | editorial history | Registro de fechas, informes y decisiones de un envío. |
+| Revisor adicional | additional reviewer | Especialista invitado para resolver una duda. |
+| Recusación | recusal | Apartarse de decidir por conflicto de intereses. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un boletín piloto de tres números con promesa, formato y política de privacidad.
+El artefacto es `registro-decision.md`: un registro de decisión editorial con informes resumidos, decisión motivada y comunicación al autor.
 
 Lista de verificación:
 
-- La promesa dice qué, cuándo y para quién.
-- Los tres números respetan el formato.
-- El alta explica el uso de datos y existe la baja.
-- Hay plan de horas y reserva.
-- Se probó en teléfono.
-- Las recomendaciones no copian textos ajenos.
+- Los criterios de preselección se aplicaron y constan.
+- Los revisores se describen por perfil y sin conflictos conocidos.
+- Cada informe está resumido con fidelidad y valorado.
+- Las discrepancias están clasificadas.
+- La decisión se sigue de los motivos.
+- La carta separa obligatorio de opcional.
+- El historial tiene fechas y próximos pasos.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Promesa y formato | Vago | Estables | Probados con lectores |
-| Consentimiento | No se pide | Se pide y explica | Con confirmación y registro |
-| Sostenibilidad | Sin cálculo | Horas y calendario | Reserva y plan de pausa |
+| Integración | Copia de informes | Síntesis con motivos | Resuelve discrepancias verificando |
+| Imparcialidad | No se considera | Conflictos declarados | Procedimiento de recusación aplicado |
+| Comunicación | Confusa | Clara y con plazo | Útil incluso para rechazo |
+| Registro | Ausente | Fechas y decisiones | Reconstruible por un tercero |
 
 ## Límites
 
-Esta clase no sustituye el conocimiento jurídico sobre protección de datos, comunicaciones comerciales, impuestos ni contratos, que dependen de la ley aplicable; no es asesoría legal. Las reglas de proveedores de correo y plataformas cambian: verifica su vigencia. La entregabilidad no puede garantizarse.
+Las categorías de decisión, los plazos y las políticas de apelación varían entre revistas; aplica las de la tuya. No se cubre la investigación de sospechas de mala conducta, que se trata en otras clases, ni aspectos legales de datos personales, que dependen de la ley aplicable.
 
-Si usas inteligencia artificial para resumir lecturas, comprueba que no inventa argumentos ni datos, no subas la lista de correos a servicios externos sin base legal y decláralo. La accesibilidad importa: texto real, alternativas de imagen, enlaces descriptivos y contraste suficiente. Los derechos sobre textos e imágenes ajenas requieren autorización o un uso permitido.
+Sobre inteligencia artificial: no cargues manuscritos ni informes en servicios externos sin base en la política de la revista, y no delegues la decisión; si usas una herramienta para detectar similitudes o seleccionar candidatos, comprueba sus resultados. Sobre ética y sesgos: revisa si tus invitaciones se concentran siempre en las mismas instituciones, géneros o países. Sobre accesibilidad: las cartas deben ser claras y legibles con tecnologías de apoyo.
 
-### ¿Cuántas personas necesito para que valga la pena?
+### ¿Puede el editor ser el único revisor?
 
-No hay un mínimo. Un boletín para treinta lectores puede ser excelente si cumple su promesa.
+En algunas revistas y secciones se permite, como en editoriales o notas. En los artículos originales de revistas que declaran revisión externa, no cumple lo prometido. Lo que no vale es declarar una revisión que no existe.
 
-### ¿Puedo importar direcciones de una actividad presencial?
+### ¿Cuánto tarda una decisión razonable?
 
-Solo si la persona aceptó recibir ese boletín en concreto y puedes demostrarlo, según la ley aplicable.
+No hay un plazo universal; depende del área, de la disponibilidad de revisores y del número de rondas. La revista debe publicar sus tiempos habituales solo si puede respaldarlos con sus datos.
 
-### ¿Debo publicar los números anteriores en abierto?
+### ¿Debo responder a un autor que protesta con enojo?
 
-Depende de tu promesa. Si cobras, puedes reservar parte del archivo a quienes pagan y mostrar muestras abiertas. Si es gratuito, un archivo abierto ayuda a decidir la suscripción. En cualquier caso, dilo en el alta.
+Sí, con la misma calma que a cualquiera. Contesta lo verificable: qué se decidió, con qué motivos y qué vía de apelación existe. No discutas por correo cada frase del informe ni contestes en el mismo tono. Si los mensajes se vuelven ofensivos, informa a la dirección, deja constancia y fija un único canal de respuesta.
 
-### ¿Qué hago con las direcciones que rebotan?
+### ¿Qué hago si un revisor entrega después de la decisión?
 
-Retíralas tras fallos repetidos, según lo que permita tu herramienta. Seguir enviando a direcciones que no existen perjudica la entrega y conserva datos que ya no sirven.
+Lee el informe de todos modos. Agradece y explica que la decisión ya se comunicó. Si contiene algo que no se había visto y que afecta la validez, como un error de cálculo, avisa al autor como parte del proceso o revisa la decisión con transparencia. No lo ignores por comodidad.
 
-### ¿Puedo usar imágenes generadas por inteligencia artificial?
+### ¿Puede un editor pedir que se cite la revista?
 
-Depende de tu línea, de las condiciones de la herramienta y de la ley aplicable. Si las usas, dilo, no las presentes como fotografías de hechos reales y comprueba que no imiten a personas identificables ni estilos de una autora concreta.
+Sugerir trabajos pertinentes es parte de evaluar un texto, pero pedir citas de la propia revista para elevar sus indicadores es una manipulación. La prueba es la misma que con cualquier referencia: debe ayudar al argumento y ser consultada por el autor. Nunca puede ser condición de aceptación por razones que no sean de contenido.
 
-### ¿Qué día conviene enviar?
+### ¿Qué se hace si aparece una duda de plagio durante la revisión?
 
-No hay un día que sirva para todos los públicos. Elige uno que puedas cumplir y que encaje con los hábitos de tus lectores, mantenlo y pregunta. La regularidad pesa más que encontrar un momento supuestamente óptimo.
+Se detiene el trámite normal, se conservan las pruebas, se compara el texto con la fuente y se pide una explicación al autor sin prejuzgar. La revista sigue su procedimiento de integridad y, si hace falta, informa a la institución. El editor no publica ni rechaza en silencio para evitar el problema; documenta lo que hizo.
 
-### ¿Puedo poner publicidad en un boletín pequeño?
+### ¿Puedo decirle al autor quiénes son los revisores?
 
-Puedes si la identificas y si no contradice tu promesa. Calcula si el ingreso compensa el trabajo de gestionarla y el posible desgaste de la confianza, sin dar por hecho que alguien pagará por un público reducido.
-
-### ¿Debo corregir un número ya enviado?
-
-El correo no se puede modificar en las bandejas. Corrige la versión web si existe, avisa en la entrega siguiente y, cuando el error perjudique a alguien, envía una corrección sin esperar.
+Solo si el modelo declarado es de identidades abiertas y los revisores lo consintieron. En los modelos anónimos, ni siquiera una insinuación es aceptable.
 
 ## Fuentes
 
-- Google, *Email sender guidelines*, https://support.google.com/a/answer/81126. Qué respalda: los requisitos de autenticación, denuncias de spam y baja para envíos a sus buzones (oficial, consultada el 2026-12-26).
-- Centro Internacional del ISSN, página «What is an ISSN?», https://issn.org/?p=698. Qué respalda: la identificación de publicaciones seriadas, incluidas las electrónicas (oficial, consultada el 2026-12-26).
-- Parlamento Europeo y Consejo, Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: principios de consentimiento, finalidad y minimización en su ámbito (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines* (WCAG). Qué respalda: enlaces descriptivos, alternativas y contraste (sugerida, no consultada en esta versión).
-- IETF, documentos RFC sobre SPF, DKIM y DMARC. Qué respalda: el funcionamiento de la autenticación de correo (sugerida, no consultada en esta versión).
+- Committee on Publication Ethics, *Core Practices* y orientaciones para editores. Qué respalda: independencia, conflictos, apelaciones y quejas (sugerida, no consultada en esta versión).
+- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: responsabilidades editoriales y conflictos en el ámbito biomédico (sugerida, no consultada en este apartado en esta versión).
+- Irene Hames, *Peer Review and Manuscript Management in Scientific Journals*, 2007. Qué respalda: la gestión de invitaciones, informes y decisiones (sugerida, no consultada en esta versión).
+- Council of Science Editors, *CSE's White Paper on Promoting Integrity in Scientific Journal Publications*. Qué respalda: las obligaciones de los editores (sugerida, no consultada en esta versión).
+- Public Knowledge Project, documentación de Open Journal Systems sobre el flujo editorial. Qué respalda: el registro de etapas y decisiones en una plataforma (oficial, consultada el 2026-12-26 en la guía de usuarios y roles).
 
 ## Conexiones y siguiente paso
 
-El boletín aplica Periodicidad, números y volúmenes y Convocatorias y calendarios a una escala pequeña. Sus suscripciones se desarrollan en Financiamiento, suscripciones y publicidad, y la relación con lectores, en Marketing del libro y comunidad.
+Se apoya en Revisión por pares: modelos y ética y en Cartas de respuesta a revisores, que muestran las otras dos sillas. Continúa en Plataformas editoriales: OJS y otras, donde estas etapas quedan registradas en un sistema. Integridad: plagio, fabricación y revistas depredadoras y Retractaciones y correcciones tratan lo que sucede cuando algo grave aparece.
 
-El siguiente paso es Fanzines y publicación independiente, donde la autonomía y el bajo costo se llevan al papel y a la mesa de una feria.
+El siguiente paso es Plataformas editoriales: OJS y otras. Ya sabes qué decisiones se toman; ahora verás la herramienta donde se asignan roles, se envían invitaciones y quedan las huellas. Guarda `registro-decision.md`: lo usarás como guion al configurar una revista de prueba.
 
 ---
 
 <div align="center">
 
-**[← Clase 29.08](../../29/08/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.10 →](../../29/10/README.md)**
+**[← Clase 29.08](../../29/08/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.10 →](../../29/10/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

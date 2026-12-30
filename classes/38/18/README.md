@@ -1,450 +1,433 @@
 <div align="center">
 
-# 📗 Clase 38.18 — Gobernanza de datos y metadatos en la organización
+# 📗 Clase 38.18 — Riesgo editorial y reputación
 
-**Bloque 38 · Dirección y gerencia editorial · clase 18 de 22**
+**Bloque 38 · La editorial como empresa · clase 18 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.17](../../38/17/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.19 →](../../38/19/README.md)**
+**[← Clase 38.17](../../38/17/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.19 →](../../38/19/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En el bloque de metadatos, identificadores y descubribilidad aprendiste qué describe un libro y cómo circula esa descripción. En la clase sobre transformación digital de la editorial propusiste un registro maestro para que la ficha de cada título no se escribiera cuatro veces. Ahora falta la regla organizativa: quién responde por cada dato, dónde vive la versión verdadera, quién puede verlo o cambiarlo y cómo se protege.
+La clase anterior te dio reglas para decidir. Ahora preguntas qué puede salir mal y qué harás antes de que ocurra. Ya has visto riesgos sueltos: el título que no vende, la caja que se seca, el socio que no paga, el proveedor que se atrasa, el permiso que falta. Aquí los juntarás en un mapa y darás a cada uno una respuesta.
 
-El caso es Puerto Aldaba, editorial inventada de unos veinte títulos al año. Todo es ficticio. La web muestra un precio, el catálogo de la distribuidora otro y el contrato menciona un tercero; una autora aparece con dos grafías; una hoja de regalías depende del ordenador de una sola persona. Inés Barahona, la gerente, quiere que no vuelva a ocurrir.
+Traes de clases previas el modelo de negocio, el flujo de caja, el presupuesto, la matriz de decisiones y las nociones sobre derechos, verificación de datos, ética y accesibilidad. Esta clase no pretende convertirte en especialista en riesgos; pretende que dejes de descubrirlos cuando ya son problemas.
 
-Vas a producir `politica-datos.md`: responsables, registro maestro de títulos, reglas de acceso y plan de respaldo.
+El caso es ficticio: Editorial Arrayán, con Inés Valdés, Tomás Rey y Paula Ríos, y diez títulos. El proyecto que pondrá a prueba el método es una biografía de una figura local, ya fallecida, que incluye testimonios de personas vivas y fotografías de archivo. Las cifras son inventadas y se expresan en unidades monetarias (um).
 
-El tratamiento de datos personales está regulado de forma distinta según el país. Esta clase no es asesoría legal.
+Al terminar producirás `matriz-riesgos.csv` con probabilidad, impacto, responsable y medida para cada riesgo, y una nota breve con los tres que vigilarás primero.
 
 ## Resultados de aprendizaje
 
-Al finalizar podrás:
+Al terminar esta clase podrás:
 
-1. Inventariar los datos que maneja una editorial y clasificarlos por sensibilidad.
-2. Asignar a cada dato una fuente, un dueño y una regla de actualización.
-3. Diseñar un registro maestro de títulos con identificadores y campos bien definidos.
-4. Definir reglas de calidad de datos y cómo se corrigen.
-5. Establecer accesos por función y su revisión.
-6. Planificar respaldo y restauración, y comprobarlos.
-7. Reconocer cuándo una cuestión de datos requiere asesoría.
+1. Describir un riesgo con causa, hecho posible y consecuencia, sin confundirlo con un problema ya ocurrido.
+2. Clasificar riesgos financieros, legales, de calidad, operativos, de dependencia y de reputación.
+3. Estimar probabilidad e impacto con una escala definida y reconocer su incertidumbre.
+4. Elegir entre evitar, reducir, trasladar o aceptar, con razones.
+5. Diseñar controles preventivos, señales de aviso y planes de contingencia.
+6. Explicar cómo se construye y se pierde la reputación de una editorial.
+7. Mantener una matriz de riesgos viva y revisada.
 
 ## Por qué importa
 
-Los datos son parte del activo de la casa: saber qué contratos existen, cuándo vencen, qué se vendió, qué derechos están libres y cómo describir cada obra vale tanto como el fondo mismo. Cuando se dispersan, la editorial toma decisiones sobre cifras que no coinciden, paga liquidaciones con errores o no encuentra un permiso cuando se lo piden.
+La biografía tiene una autora entusiasta, una historia atractiva y una comunidad que la espera. Un testimonio afirma que un antiguo funcionario, aún vivo, desvió fondos. La frase es potente y vende. Nadie la ha comprobado. Si el libro sale así, la persona aludida puede reclamar, la casa puede tener que retirar el libro y la confianza de autores e instituciones, construida durante años, puede quebrarse en una semana.
 
-El problema no se resuelve comprando una base de datos. Se resuelve acordando quién es responsable de cada cosa. Sin ese acuerdo, la mejor herramienta se llena de registros duplicados y campos a medias.
+El costo de verificar esa frase antes de imprimir es de unas horas y quizá una consulta legal. El de no hacerlo puede ser varias veces el valor del libro. La gestión de riesgos consiste, en buena medida, en gastar poco y temprano para no gastar mucho y tarde.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Inventario | Lista de datos y dónde viven | No se gobierna lo que no se conoce |
-| Dueño | Persona que responde por un dato | Alguien decide y corrige |
-| Fuente única | Un lugar autoritativo | Evita versiones contradictorias |
-| Calidad | Reglas de validez y corrección | Las decisiones dependen de ella |
-| Acceso | Permisos por función | Protege personas y negocio |
-| Respaldo | Copias probadas | Permite recuperarse |
+| Riesgo | Algo incierto con efecto sobre tus objetivos | Permite actuar antes de que ocurra |
+| Probabilidad e impacto | Dos ejes para priorizar | No se puede atender todo con la misma intensidad |
+| Respuesta | Evitar, reducir, trasladar o aceptar | Obliga a decidir, no solo a preocuparse |
+| Controles | Pasos que previenen o detectan | Convierten buenas intenciones en práctica |
+| Reputación | Confianza acumulada por conducta coherente | Cuesta mucho construirla y poco perderla |
+| Revisión | Actualizar el mapa con regularidad | Los riesgos cambian con la casa y el entorno |
 
 ## La idea, paso a paso
 
-### Qué significa gobernar datos
+### Qué es un riesgo
 
-Gobernar datos es acordar reglas sobre quién decide, quién escribe, quién puede leer, cómo se corrige y cuánto se conserva. No es un departamento ni un programa. En una editorial pequeña puede ser una página y tres reuniones al año, siempre que las reglas existan y se usen.
+Un **riesgo** es un hecho o condición incierta que, si ocurre, afecta tus objetivos. Tiene tres piezas: la **causa**, el **hecho incierto** y la **consecuencia**. «Riesgo legal» no es un riesgo; es una etiqueta. «Porque publicamos un testimonio no verificado sobre una persona viva, podría presentarse una reclamación por daño a su honor, lo que causaría retirada del libro y gasto en defensa» sí lo es.
 
-Distingue gobierno de administración. Administrar es hacer las tareas diarias: cargar, copiar, respaldar. Gobernar es decidir las reglas y comprobar que se cumplen. La gerencia no necesita cargar fichas, pero sí asegurar que alguien responde por ellas.
+No es lo mismo que un **problema**, que ya está ocurriendo, ni que una **preocupación** vaga. Un problema se resuelve; un riesgo se gestiona.
 
-### Inventariar los datos
+También hay riesgos positivos, oportunidades inciertas: que una escuela adopte un libro y multiplique los pedidos. Se gestionan para aprovecharlos, teniendo lista la reimpresión o la caja. Aquí nos centraremos en los dañinos.
 
-Haz una tabla con: nombre del conjunto de datos, ejemplos, dónde está hoy, quién lo escribe, quién lo usa, sensibilidad y qué pasa si se pierde o se equivoca. Los conjuntos habituales son: títulos y metadatos; autores y colaboradores, con datos personales; contratos y derechos; ventas y devoluciones; liquidaciones y pagos; costos y presupuesto; proveedores; clientes de la tienda y suscriptores; archivos de producción; claves y accesos.
+**Ejemplo.** «La imprenta podría no tener cupo en octubre, porque otras editoriales imprimen para la temporada; entonces no llegaríamos a la feria».
 
-No persigas el inventario perfecto. Empieza por lo que más daño causa si falla. En Puerto Aldaba, contratos, liquidaciones y ficha de títulos.
+**Contraejemplo.** «El mundo está difícil» no permite hacer nada.
 
-El inventario suele descubrir copias olvidadas: listas de correo en un ordenador personal, una hoja de regalías antigua, un archivo de manuscritos en un correo de alguien que ya se fue.
+### Riesgo, incertidumbre y decisión
 
-### Dueños y custodios
+Conviene separar el riesgo de la simple incertidumbre. Que no sepas cuántos ejemplares venderás es incertidumbre; que esa duda pueda dejarte sin caja para pagar a la imprenta es un riesgo, porque tiene un efecto sobre algo que te importa. Sin objetivo no hay riesgo, solo desconocimiento. Por eso el primer paso de la gestión es recordar qué quieres proteger: seguir publicando el año que viene, pagar a tiempo, no dañar a personas, cumplir la ley, conservar la confianza de quienes trabajan contigo.
 
-Para cada conjunto nombra un **dueño**: la persona que decide qué significa cada campo, qué valores son válidos y cuándo se cambia. Puede haber un **custodio** que lo mantiene técnicamente. El dueño no escribe necesariamente todos los datos; responde por que sean correctos.
+Con los objetivos a la vista, la pregunta para cada proyecto es concreta: ¿qué podría impedir que ocurra lo que prometimos, o hacer que ocurra algo que nunca quisimos? La primera parte encuentra atrasos y ventas bajas. La segunda encuentra los daños a terceros, que suelen quedar fuera cuando solo se mira el plan.
 
-Ejemplo ficticio: ficha de título, dueña la coordinación editorial; precio, decide comercial y registra en la ficha; identificadores, producción; contratos, administración con revisión de gerencia; ventas, finanzas a partir de los informes de distribuidores.
+**Ejemplo.** En la biografía, el objetivo «lanzar en octubre» lleva a riesgos de calendario; el objetivo «no dañar a personas vivas» lleva a riesgos de contenido. Un mapa que solo tenga el primero estará incompleto aunque sea muy detallado.
 
-Sin suplente, el dueño se vuelve un punto único de falla. Cada rol crítico necesita otra persona que sepa hacerlo.
+### El ciclo
 
-### La fuente única de verdad
+![Ciclo de cinco pasos para gestionar riesgos: identificar, analizar, decidir respuesta, ejecutar y revisar, que vuelve a empezar](../../../assets/diagramas/clases/38-18-1.svg)
 
-![Comparación entre tener el mismo dato copiado en varios lugares y tener un registro maestro del que los demás leen](../../../assets/diagramas/clases/38-18-3.svg)
+El ciclo muestra que la matriz no es un documento que se rellena una vez: identificar lleva a analizar, a decidir, a ejecutar y a revisar, y la revisión devuelve nuevos riesgos. Se ve que saltarse la ejecución convierte la matriz en un adorno. La figura deja de valer en emergencias, donde primero se contiene el daño y después se recorre el ciclo para aprender.
 
-La comparación muestra que con copias sueltas las diferencias aparecen cuando ya causaron daño. La conclusión es que escribir una vez y leer muchas reduce las contradicciones. La figura deja de valer si el registro maestro recibe datos erróneos: entonces reparte el error a todas partes con gran eficiencia, y por eso necesita validación.
+### Identificar: dónde mirar
 
-La fuente única no obliga a un solo programa. Puede haber un sistema de contabilidad como fuente de cifras de dinero y una ficha como fuente de datos bibliográficos. Lo importante es que para cada dato esté escrito cuál manda. Cuando un sistema externo no acepta recibir datos, programa una comparación periódica y anota quién corrige.
+Para no dejar huecos, recorre seis familias.
 
-### El registro maestro de títulos
+**Financieros**: caja insuficiente, sobrestimación de ventas, devoluciones altas, concentración de clientes, tipo de cambio en coediciones, impagos.
 
-El registro maestro es la ficha de cada obra con los campos que usan las demás áreas. Campos habituales: identificador interno; ISBN por formato y edición; título y subtítulo; autores y roles, con grafías autorizadas; colección; formato; páginas; precio por formato y mercado; fecha de publicación; estado; idioma; categorías temáticas; descripción; disponibilidad; derechos disponibles y territorios; enlace a contrato y a archivos.
+**Legales y de derechos**: falta de permisos de imagen o texto, difamación o intromisión en la privacidad, contratos incompletos, datos personales, incumplimiento de obligaciones de registro, depósito o impuestos. Todo depende de la ley aplicable y no es asesoría legal.
 
-El identificador interno no debe cambiar aunque cambie el título. El ISBN identifica una forma concreta de publicación según las reglas de su agencia; no reutilices uno ni uses el mismo para formatos distintos sin verificar qué exige la norma.
+**De calidad**: errores de hecho, erratas graves, instrucciones peligrosas en un libro práctico, imágenes mal identificadas, traducción que cambia el sentido, archivos electrónicos ilegibles o inaccesibles.
 
-Define cada campo: qué significa, formato, obligatoriedad, quién lo escribe y en qué momento se congela. «Fecha de publicación» puede ser la anunciada, la real o la primera disponibilidad: elige y nombra.
+**Operativos**: proveedor que falla, pérdida de archivos, atrasos encadenados, fallo de la tienda en línea, robo o daño de inventario.
 
-### Metadatos para terceros
+**De dependencia y personas**: una sola persona con todo el conocimiento, un único distribuidor, un autor que sostiene buena parte de las ventas, sobrecarga del equipo.
 
-Distribuidores, librerías y catálogos reciben descripciones de tus libros. ONIX for Books es un estándar XML que EDItEUR describe como el formato internacional para representar y comunicar información de producto del libro; la versión 3.1 es la que la propia organización señala para nuevas implementaciones. Que tu registro sea compatible con lo que te piden evita reescribirlo para cada receptor, pero no todos aceptan lo mismo ni del mismo modo: comprueba los requisitos de cada socio.
+**De reputación**: trato injusto a autores o colaboradores, pagos tardíos, opacidad sobre quién paga una edición, uso engañoso de IA, respuestas agresivas a las críticas, contradicción entre lo que se declara y lo que se hace.
 
-No confundas el estándar con la calidad del dato. Un mensaje bien formado puede contener un precio equivocado. La calidad la pone tu proceso.
+Para identificar en serio, no lo hagas solo. Pregunta a quien corrige, a quien vende y a quien factura; cada uno ve riesgos que la dirección no ve. Revisa además errores pasados y casi errores: aquello que estuvo a punto de salir mal y no salió es una advertencia gratuita.
 
-### Reglas de calidad
+### Probabilidad e impacto
 
-Un dato es bueno cuando sirve para el uso que se le da. Criterios útiles: completitud (no faltan los campos obligatorios), exactitud (coincide con la realidad), coherencia (no contradice otros datos), actualidad y unicidad (sin duplicados). Para cada campo importante escribe una comprobación: el precio es un número positivo en la moneda indicada; la fecha no es anterior a la firma del contrato; dos registros no comparten ISBN.
+Para priorizar usa dos escalas simples, de 1 a 5, y **define cada número**. Sin definición, el 4 de una persona es el 2 de otra.
 
-Parte de la validación puede automatizarse; otra requiere leer. La grafía de un nombre propio se compara con el contrato y se confirma con la persona.
+| Valor | Probabilidad (en el año) | Impacto |
+| --- | --- | --- |
+| 1 | Muy rara, no se ha visto | Molestia menor, se arregla en horas |
+| 2 | Poco probable | Costo bajo, sin daño visible |
+| 3 | Posible, ha pasado a otros como nosotros | Costo o atraso apreciable |
+| 4 | Probable, ha pasado aquí | Pérdida seria o daño público |
+| 5 | Casi segura sin medidas | Amenaza la continuidad de la casa |
 
-### Corregir en el origen
+El producto de ambos puede ordenar la lista, pero con cuidado. Un riesgo de impacto 5 y probabilidad 1 da 5 puntos, igual que uno de impacto 1 y probabilidad 5, y no se tratan igual: el primero puede cerrar la casa. Por eso la matriz de dos ejes es mejor que un solo número.
 
-Cuando aparece un error, corrígelo en la fuente y propaga. Corregir solo el lugar donde se vio deja el error vivo en otras copias y vuelve al siguiente envío. Registra la corrección: qué, cuándo, por qué y quién. Avisa a quienes recibieron el dato anterior, porque no todos se actualizan solos.
+![Cuatro cuadrantes que cruzan probabilidad alta o baja con impacto alto o bajo para priorizar respuestas a los riesgos](../../../assets/diagramas/clases/38-18-2.svg)
 
-### El ciclo de vida
+Los cuadrantes muestran cuatro respuestas de fondo distintas. La conclusión es que lo de impacto grave merece plan aun cuando sea raro, y que lo frecuente y leve se resuelve con rutina y no con reuniones. Deja de valer cuando los riesgos están relacionados: tres riesgos moderados con la misma causa, como una sola persona que lo concentra todo, pueden sumar uno grave que la matriz, al listarlos por separado, no muestra.
 
-![Secuencia de cómo nace un dato, se valida, se guarda en la fuente única, se distribuye, se corrige y se archiva](../../../assets/diagramas/clases/38-18-1.svg)
+**Límite de las estimaciones.** Con pocos datos, probabilidad e impacto son juicios informados. Anótalo y no presentes un 3 como si fuera una medida. Lo valioso es la conversación que obliga a tener.
 
-El recorrido muestra que un dato tiene principio y fin. La conclusión es que el diseño empieza antes de la primera carga y termina con una regla de archivo. No incluye las obligaciones legales concretas sobre conservación, que dependen de la ley y del tipo de dato.
+### Impacto: más que dinero
 
-Algunos datos deben conservarse mucho tiempo, como contratos vigentes y contabilidad; otros deben eliminarse cuando dejan de ser necesarios, como datos personales de una candidatura rechazada. Define plazos con asesoría y aplícalos. Guardar todo para siempre no es prudente: aumenta el daño posible de una filtración.
+Evalúa impacto en cuatro dimensiones y toma la mayor: dinero, plazos, legalidad y confianza. Una filtración de datos de lectores puede costar poco dinero inmediato y mucha confianza. Una errata en una cifra de dosis en un libro de cocina para personas con alergias puede costar salud; ahí el impacto se mide por el daño posible a personas, no por la imprenta.
 
-### Los contratos como datos
+### Riesgo inherente y riesgo residual
 
-Un contrato es un documento, pero también contiene datos que la editorial necesita consultar sin abrirlo: partes, obra, derechos cedidos, idiomas, territorios, formatos, plazo, condiciones de regalías, fechas de liquidación, opciones, obligaciones y vencimientos. Si esos datos solo viven en el texto firmado, nadie sabrá a tiempo que una cesión vence o que un derecho está libre.
+El **riesgo inherente** es el nivel antes de hacer nada; el **residual**, el que queda después de las medidas. Anotar ambos ayuda a no engañarse: si una acusación sin respaldo tiene impacto 5, verificarla no lo convierte en 1. Puede bajar la probabilidad de una reclamación, pero si ocurriera el daño sería parecido. Las medidas que bajan probabilidad y las que bajan impacto no son lo mismo, y conviene saber cuál de las dos estás haciendo.
 
-Crea para cada contrato una ficha con esos campos, con enlace al documento firmado y a sus anexos. La ficha no sustituye al texto: resume, y ante discrepancia manda el contrato. Pide que dos personas cotejen la ficha cuando se crea, porque un error en el territorio o en el plazo puede llevar a vender algo que no se tiene.
+Tomás pone el ejemplo de la copia de seguridad: no reduce la probabilidad de que un disco falle, reduce el impacto, porque se recupera el archivo. La prueba de restauración, en cambio, reduce la probabilidad de descubrir en el peor momento que la copia no servía. Una medida que no se ha probado no cuenta como reducción, solo como intención.
 
-Fija alertas de vencimiento con antelación suficiente para decidir, no para descubrir que ya pasó. Una alerta a seis meses permite conversar con el autor; una alerta el mismo día solo genera urgencia. Quién recibe la alerta y qué hace con ella se escribe como cualquier otra responsabilidad.
+Cuando el residual sigue siendo alto, hay tres salidas: añadir otra medida, cambiar de respuesta, por ejemplo evitar, o llevar la decisión a quienes tienen autoridad para aceptarlo. Nunca se deja un residual alto sin dueño.
 
-### Ventas y liquidaciones
+### Las cuatro respuestas
 
-Los informes de venta de distribuidoras y plataformas llegan con formatos, monedas, fechas de corte y categorías distintas. Si se copian a mano cada vez de forma diferente, los errores entran sin que nadie note. Define un formato interno común y una tabla de equivalencias: cómo se traduce cada columna del informe externo a tus campos.
+**Evitar** es no hacer lo que genera el riesgo: no publicar la afirmación sin prueba, no aceptar un proyecto con derechos dudosos. **Reducir** es bajar la probabilidad o el impacto: verificar, revisar con un segundo lector, imprimir menos, tener copia de seguridad. **Trasladar** es que otro cargue parte: un seguro, una cláusula contractual, un pago por anticipado del cliente; trasladar no elimina el daño de reputación. **Aceptar** es asumirlo a sabiendas, con razón escrita y quizá un fondo para cubrirlo.
 
-Guarda el archivo original tal como llegó, sin editarlo. Los ajustes van en una copia o en una tabla aparte, con la razón. Así puedes volver al origen cuando alguien pregunte. Conciliar significa comparar el total de tu registro con el total del informe y explicar cada diferencia.
+**Ejemplo.** Para la biografía: evitar publicar la acusación si no hay documentos; reducir verificando las demás afirmaciones con dos fuentes; trasladar con una declaración y garantías del autor en el contrato, sabiendo que no protegen frente a la persona aludida; aceptar el riesgo de que algún familiar critique la interpretación, con una nota que explique las fuentes.
 
-Las liquidaciones se calculan a partir de esos datos y del contrato. Una revisión por una segunda persona antes de enviar es barata comparada con corregir un pago. Conserva la versión enviada y la base de cálculo. Los plazos y las obligaciones de transparencia dependen del contrato y de la ley; no inventes reglas.
+**Contraejemplo.** «Vamos a tener cuidado» no es ninguna de las cuatro.
 
-### Identificadores que no se confunden
+### Controles, señales y contingencias
 
-Además del ISBN, una editorial maneja identificadores propios de obra, contrato, autor y proveedor. Un identificador sirve para no depender de nombres que cambian o se repiten. Dos autores pueden llamarse igual; una obra puede tener tres ediciones; un título puede cambiar antes de publicarse.
+Un **control** es una acción concreta que previene o detecta. Los preventivos actúan antes: lista de permisos antes de maquetar, verificación de hechos, aprobación de pruebas. Los detectivos descubren tarde pero antes del daño mayor: lectura final, revisión de archivo, conciliación de cuentas. Cada control necesita responsable, momento y evidencia de que se hizo, por ejemplo una casilla firmada con fecha.
 
-Haz que el identificador interno no signifique nada que pueda dejar de ser cierto. Un código con el año y la colección parece cómodo hasta que un título cambia de colección. Mejor un número estable y los atributos en campos. Asigna el identificador al crear el proyecto, antes de que existan archivos o contratos, y úsalo en todos.
+Una **señal de aviso** es el indicio de que el riesgo se acerca: el autor responde cada vez más tarde, la caja mínima proyectada baja, un proveedor cambia de fechas sin explicación. Define quién la mira.
 
-Distingue la obra, que es el texto o la creación, de la publicación, que es cada forma en que sale: tapa blanda, tapa dura, digital, audio, traducción. Muchos errores de metadatos nacen de mezclar esos niveles.
+Un **plan de contingencia** dice qué harás si ocurre a pesar de todo: a quién se llama, qué se detiene, qué se comunica y en qué plazo. No necesita ser largo; necesita estar antes.
 
-### Grafías y autoridades de nombre
+### Riesgos financieros: un ejemplo con números
 
-El nombre de una persona es parte de su identidad y de la descubribilidad del libro. Fija la forma autorizada, confirmada con la persona, y registra variantes solo para búsquedas. No normalices acentos, apellidos o partículas por comodidad del sistema. Si una plataforma no admite un carácter, documenta la excepción y verifica cómo se mostrará.
+El riesgo financiero se entiende mejor calculando un caso. Arrayán compromete 8.000 um en la biografía: 5.000 de preparación e impresión y 3.000 entre anticipo y promoción. Su caja mínima proyectada antes del proyecto es 3.500 um en agosto. Si las ventas de septiembre a diciembre llegan según el plan, el saldo de diciembre mejora; si llegan la mitad, en noviembre falta dinero para los gastos fijos.
 
-Haz lo mismo con colecciones y categorías: una lista controlada evita «Ensayo», «ensayo» y «Ensayos» como tres colecciones distintas. Quien pueda añadir un valor nuevo debe ser poca gente, y el pedido de un valor nuevo debe contestarse rápido para que nadie lo invente por su cuenta.
+Para cada escenario, Tomás anota el saldo mínimo y el mes. Con el plan, 1.200 um en septiembre. Con la mitad de ventas, menos 800 um en noviembre. El riesgo ya no es «las ventas pueden ser bajas», sino «si las ventas son la mitad, en noviembre faltan 800 um». Eso admite respuestas concretas: preventa antes de imprimir, dos cuotas con la imprenta, reducir la promoción pagada o aplazar la siguiente novedad. Y permite fijar una señal: si a mediados de octubre no se han alcanzado cierta cantidad de reservas, se activa la contingencia.
 
-### Migrar y deduplicar
+**Límite.** El cálculo supone que los otros ingresos se mantienen. Si dos riesgos ocurren juntos, como ventas bajas y atraso de un cobro institucional, el hueco crece. Conviene probar al menos una combinación de dos.
 
-Antes de cargar datos antiguos en el registro nuevo, limpia. Busca duplicados por identificador y también por título parecido y autor. Cuando dos registros describen lo mismo, decide cuál se conserva, qué datos se toman de cada uno y deja constancia de la fusión. Nunca borres sin guardar el original.
+### Riesgos de dependencia: la persona única
 
-Define qué calidad mínima exige un registro para entrar. Si un título antiguo no tiene datos completos, márcalo como incompleto con su lista de faltantes en lugar de rellenar con suposiciones. Un campo vacío honesto es mejor que uno inventado, porque el vacío se ve y la invención no.
+La concentración del conocimiento es casi invisible porque funciona mientras la persona está. En Arrayán solo Inés sabe qué se prometió a cada autor, dónde están los permisos, cómo se entra a la plataforma de la distribuidora y con quién se habla en la imprenta. Una enfermedad de tres semanas, en plena temporada, detendría el catálogo.
 
-### Medir la calidad de los datos
+La respuesta no es desconfiar de Inés, sino escribir: una carpeta de contratos ordenada, una hoja con los plazos abiertos, un registro de contactos y claves en un gestor seguro, y un segundo que sepa hacer las tareas críticas. El costo son unas horas; el beneficio es que las vacaciones dejan de ser un riesgo.
 
-Lo que no se mide se deteriora. Cada trimestre toma una muestra de títulos y compara la ficha con el libro y con lo que muestran los socios. Cuenta discrepancias por campo. Si el precio y la disponibilidad concentran los errores, revisa cómo se actualizan. No persigas cero en todo; prioriza los campos que afectan ventas, pagos o derechos.
+### Reconocer señales antes de firmar
 
-Recoge también los avisos de fuera: un librero que no encuentra el libro, un autor que ve mal su nombre. Son datos sobre tus datos. Regístralos con fecha y causa y compruébalos después de la corrección.
+Muchos riesgos se anuncian en la primera conversación. Un autor que no sabe decir de dónde sacó sus fotografías, un proyecto que necesita salir en una fecha muy próxima, un socio que evita poner por escrito el reparto, un cliente que paga solo al final y cambia el alcance cada semana: ninguna de estas señales prohíbe el proyecto, pero todas piden una pregunta antes de firmar. Anótalas en la ficha de viabilidad. Si tres señales aparecen juntas, detente y revisa.
 
-### Los datos cuando termina una relación
+La pregunta que mejor las descubre es sencilla: «¿Qué tendría que ser falso para que este proyecto fracasara?». La respuesta suele señalar el supuesto que nadie ha comprobado. Verificarlo cuesta menos que descubrirlo con los ejemplares impresos.
 
-Cuando un autor, un colaborador, un proveedor o un empleado deja de trabajar con la casa, hay datos que se conservan por contrato o por ley, datos que se devuelven y datos que se eliminan. Define cada caso. Si un proveedor guardaba tu lista de clientes, pide confirmación de entrega o de eliminación según el acuerdo.
+### Cuánto cuesta reducir: proporción
 
-Para el equipo, la salida incluye cambiar claves compartidas, retirar accesos, transferir cuentas y entregar documentos. Hazlo como lista y no como memoria, y el mismo día. Trata con respeto a la persona: no es una sospecha, es una rutina que protege a todos.
+No toda medida vale lo que cuesta. Para decidir, compara el gasto en prevención con el daño evitado, ponderado por lo probable que es. Si un riesgo tiene un daño estimado de 5.000 um y la probabilidad es baja, gastar 3.000 um en eliminarlo puede no tener sentido; gastar 300 um en reducirlo a la mitad, sí. Cuando el daño posible afecta a personas, la proporción cambia: la cuenta económica no autoriza a exponer a alguien a un perjuicio serio.
 
-### Cuánto gobierno es suficiente
+### Los riesgos legales que una casa pequeña pasa por alto
 
-El exceso también es un problema. Si cada cambio de un campo necesita tres aprobaciones, la gente anotará fuera del sistema. Ajusta las reglas al riesgo: cambios de descripción con un responsable, cambios de datos económicos o de derechos con revisión, cambios de datos personales con registro.
+Sin dar asesoría, conviene que los nombres. **Derechos de terceros**: fotos tomadas de internet, poemas citados extensamente, mapas, logotipos. **Honor y privacidad**: retratos de personas vivas, memorias que exponen a familiares, casos reales apenas disfrazados. **Datos personales**: listas de correo, formularios. **Contratos**: cesiones ambiguas, plazos que vencen, derechos digitales no incluidos. **Obligaciones administrativas**: identificadores, depósito, impuestos. La respuesta general es la misma: saber qué es incierto y preguntar a tiempo a un profesional.
 
-Comienza con pocas reglas, comprueba que se cumplen y añade cuando un problema lo justifique. Una política de cuatro páginas que se usa protege más que un documento de cuarenta que se archivó.
+### Riesgos en libros de no ficción
 
-### Pactar con quienes comparten tus datos
+La no ficción carga un riesgo particular: el lector confía en que lo afirmado es cierto. Define un nivel de verificación según el riesgo de cada afirmación. Fechas y nombres se comprueban; acusaciones contra personas, datos de salud, cifras que sostienen la tesis y citas textuales exigen fuente localizada y revisada por alguien distinto del autor. Guarda el expediente de fuentes: si alguien cuestiona una frase meses después, no tendrás que reconstruirla de memoria.
 
-Distribuidoras, librerías y plataformas reciben tus datos y a veces los modifican para su propio sistema. Acuerda quién puede cambiar qué y cómo se avisa. Pregunta cuánto tarda una actualización en reflejarse, porque de eso depende cuándo puedes anunciar un precio nuevo. Guarda un registro de envíos con fecha y versión para saber qué recibió cada uno.
+Recuerda el límite: verificar no garantiza que nadie reclame, ni que la justicia lo resuelva a tu favor.
 
-Si un tercero muestra un dato equivocado, no basta con corregir en tu casa: solicita la corrección y compruébala. Define cuánto tiempo esperas antes de insistir y quién hace el seguimiento.
+### Riesgos con IA
 
-### Cómo saber si el registro se está usando
+El uso de herramientas de IA añade riesgos concretos: datos inventados que suenan ciertos, imágenes con derechos inciertos, filtración de manuscritos al subirlos a servicios externos y expectativas engañosas de lectores o autores sobre quién hizo qué. Las respuestas son prevención y transparencia: verificar todo dato, no subir lo confidencial sin autorización, declarar el uso y conservar la responsabilidad humana.
 
-Un registro maestro puede existir y no usarse. Las señales son conocidas: alguien sigue pidiendo el precio por mensaje, aparecen hojas paralelas, los campos se completan después de publicar. No lo tomes como desobediencia; pregunta qué hace que el registro sea incómodo. A veces falta una vista rápida, a veces un campo tarda demasiado en actualizarse, a veces nadie explicó que era la fuente.
+### Riesgos de calidad que no se ven en la revisión normal
 
-Arregla el obstáculo y retira la copia paralela con fecha. Si permites que la hoja antigua viva «para consulta», en pocas semanas volverá a ser la que manda. Conserva lo antiguo en modo de solo lectura y deja claro cuál es vigente.
+Algunos errores escapan a quien lee para corregir porque no son de lengua. Una tabla de conversión equivocada en un libro de cocina, una unidad cambiada en un manual, un mapa que invierte el norte, un enlace que lleva a un sitio que ya no existe, un archivo electrónico donde las notas no saltan de vuelta. Cada tipo de libro tiene su punto ciego y merece un control propio con alguien que sepa de la materia.
 
-### Sensibilidad y accesos
+Define, para cada línea, qué se verifica por fuera de la corrección: en no ficción, hechos, cifras y citas; en libros prácticos, probar las instrucciones; en libros ilustrados, identificación de las imágenes; en ediciones electrónicas, navegación y lectura con distintas pantallas y con lector de pantalla. El control cuesta menos cuando está previsto en el cronograma que cuando se improvisa la última semana.
 
-![Capas de acceso a los datos, desde la información pública hasta los datos personales y financieros restringidos](../../../assets/diagramas/clases/38-18-2.svg)
+### La reputación
 
-Las capas muestran que no todo lo que circula merece la misma protección. La conclusión es que el acceso se concede por necesidad de la función. La figura no dice cómo proteger técnicamente cada nivel ni reemplaza la norma aplicable.
+La **reputación** es lo que otros esperan de ti a partir de lo que has hecho. No se compra con un comunicado; se acumula con conducta repetida: pagar cuando dices, corregir cuando te equivocas, decir quién paga cada edición, tratar con respeto. Los grupos que la sostienen son distintos: autores, librerías, lectores, instituciones, colaboradores. Un acto puede mejorar tu imagen con uno y dañarla con otro, así que pregunta con quién.
 
-Define roles de acceso y concede lo mínimo necesario. Quién puede leer las ventas, quién puede editar precios, quién ve las liquidaciones de un autor. Usa cuentas individuales y no compartidas, para saber quién hizo qué. Revisa los accesos cada cierto tiempo y el mismo día en que alguien deja la editorial o cambia de función.
+![Secuencia que muestra cómo un fallo no verificado llega al lector, genera reclamación y erosiona la confianza de la casa](../../../assets/diagramas/clases/38-18-3.svg)
 
-Evita compartir datos por canales improvisados: un archivo con datos bancarios enviado por mensajería a un grupo es un riesgo innecesario.
+La secuencia muestra cómo un fallo pequeño en una etapa se amplifica cuando nadie tenía encargado detenerlo. La conclusión es que la prevención más barata está en el principio. Deja de valer cuando el daño proviene de algo ajeno a tus procesos, como un comentario de un autor fuera del libro; entonces el control es otro, saber cómo responder.
 
-### Privacidad desde el diseño
+Una reputación se daña más por **ocultar** que por equivocarse. El error reconocido y corregido con rapidez suele perdonarse; el negado y después demostrado, no. Esto es una observación frecuente en comunicación de crisis, no una garantía.
 
-Recoge solo lo necesario, informa para qué, limita quién lo ve y fija cuánto tiempo se guarda. En la Unión Europea el Reglamento General de Protección de Datos fija principios y obligaciones, incluidas responsabilidades ante incidentes; otros países tienen sus propias normas. Averigua cuáles te alcanzan, especialmente si vendes en el extranjero.
+### Pensar antes la respuesta
 
-Los datos de salud, menores u otras categorías delicadas merecen protección adicional. Si un libro contiene datos personales de terceros, la privacidad del contenido se trata en la revisión previa; aquí hablamos de la información que la editorial gestiona.
+La confianza se prueba cuando alguien se queja. Antes de publicar un libro sensible, escribe las tres preguntas más difíciles que podrían hacerte y las respuestas honradas: ¿cómo sabes que es cierto?, ¿se consultó a la persona aludida?, ¿quién pagó esta edición? Si no puedes responder alguna sin rodeos, hay trabajo pendiente antes de imprimir.
 
-### Proveedores que tratan datos
+Define también quién habla en nombre de la casa y quién no. Una respuesta impulsiva de un colaborador en una red puede contradecir la posición de la editorial o agravar un conflicto. Acordar un portavoz y un plazo de respuesta no es censura: es evitar que la urgencia escriba por ti. El protocolo completo se construye en la clase siguiente.
 
-Imprentas, plataformas de correo, contabilidad en la nube y distribuidores reciben datos. Pregunta qué hacen con ellos, dónde se guardan, quién accede, qué pasa si termina la relación y cómo avisan de un incidente. Pon las respuestas en el contrato cuando corresponda, con asesoría.
+### Autores y libros polémicos
 
-### Claves y accesos críticos
+No confundas riesgo con controversia. Una editorial puede publicar ideas que molesten y hacerlo bien: verificando hechos, distinguiendo opinión de dato, acompañando al autor. El riesgo no es que alguien discrepe; es publicar sin haber pensado qué dirás cuando lo haga. Si decides asumir la polémica, anótalo como riesgo aceptado, con sus razones.
 
-Guarda las claves en un gestor de contraseñas con acceso de emergencia definido. Activa la verificación en dos pasos. La cuenta de la web, el dominio, la tienda, la distribuidora y el correo principal no deben depender de una persona. Comprueba que la recuperación funciona.
+### Contratos y garantías: qué pueden y qué no
 
-No escribas claves en hojas compartidas ni en correos. Si ocurrió, cámbialas.
+Muchos contratos de edición piden a quien escribe que declare que la obra es suya, que no infringe derechos de otros y que asumirá las consecuencias si no es así. Esas cláusulas pueden repartir costos entre las partes, pero tienen límites prácticos: un autor sin recursos no podrá pagar una condena, y una persona perjudicada puede reclamar a la editorial aunque exista la garantía. Las condiciones y su validez dependen de la ley aplicable y esto no es asesoría legal.
 
-### Respaldo y restauración
+Además hay una cuestión de justicia. Exigir a un autor garantías ilimitadas por riesgos que la casa conoce mejor, como los de su propia revisión, traslada el peso a quien menos puede llevarlo y daña la relación. Una cláusula razonable distingue lo que el autor controla, como la autoría, de lo que la casa controla, como las imágenes que ella eligió, y establece cómo se avisan y se resuelven las reclamaciones. Lleva estas preguntas a un profesional y no las resuelvas copiando un modelo encontrado en otra parte.
 
-Una regla común es tener varias copias, en soportes distintos y al menos una fuera del lugar habitual. No te fíes del nombre de la regla; comprueba qué protege. Sincronizar no es respaldar: un borrado se replica. Las copias deben conservar versiones anteriores.
+### El mapa de riesgos y quién lo mantiene
 
-Define dos preguntas por cada conjunto: cuánto dato se puede perder (un día, una semana) y cuánto tiempo se puede estar sin él. De ahí salen la frecuencia y el método. Prueba restaurar al menos una vez al año un archivo y un conjunto completo, y anota el tiempo que tomó.
+La matriz final tiene columnas: identificador, riesgo (causa, hecho, consecuencia), familia, probabilidad, impacto, respuesta, control, señal de aviso, responsable, plazo, estado y fecha de revisión. Empieza con diez a quince riesgos. Una lista de cien nadie la lee.
 
-### Incidentes de datos
+Revisa al menos cada trimestre y antes de cada decisión grande. Borra los que ya no existen y agrega los nuevos. Quien mantiene la matriz no es quien carga con todos los riesgos; cada riesgo tiene su responsable.
 
-Define qué es un incidente, quién lo recibe, qué se hace primero (contener, preservar pruebas, evaluar), a quién se avisa y en qué plazo según la ley. Practica un escenario: un correo con datos enviado al destinatario equivocado. No esperes a que ocurra para descubrir que nadie sabe a quién llamar.
+### Cómo presentar la matriz a quien decide
 
-### Datos en los archivos de producción
+Una matriz de quince filas no se discute entera en una reunión. Lleva a la dirección tres cosas: los riesgos de mayor impacto con su respuesta, los que cambiaron desde la última revisión y las decisiones que necesitas, como aceptar un residual o aprobar un gasto de verificación. Presenta cada uno con una frase y un dato, y deja la matriz completa como anexo.
 
-Los archivos del libro también llevan datos: nombres de autor en propiedades del documento, comentarios internos en un PDF, capas ocultas con textos descartados, información de ubicación en fotografías. Enviar un archivo a imprenta o publicar uno digital sin limpiar puede revelar lo que no querías. Incluye en la puerta final una revisión de propiedades, comentarios y metadatos incrustados.
+Evita los colores sin explicación: un cuadro rojo no dice por qué ni qué se hace. Acompáñalo con texto, y así además es accesible para quien no distingue colores.
 
-Define además qué versión de cada archivo se conserva como definitiva y dónde. El archivo que se imprimió es parte del registro de la obra: servirá para reimprimir, para resolver una disputa y para saber qué texto llegó al lector. Guárdalo con nombre claro, fecha y la referencia de la puerta que lo aprobó, y protégelo contra cambios.
+**Ejemplo.** «El testimonio 7 no tiene respaldo; si entra como está, el riesgo es de retirada. Pido aprobar 600 um de verificación y reformular la frase; decidimos el viernes». En cuatro líneas están el riesgo, la petición y la fecha.
 
-### Quién decide cuando dos áreas discrepan
+**Contraejemplo.** «Vigilar temas legales» ocupa una fila y no pide nada a nadie. Seis meses después nadie recuerda qué había que vigilar ni quién debía hacerlo.
 
-Habrá choques: comercial quiere cambiar el título corto para que quepa en una plataforma y edición defiende el subtítulo; finanzas pide categorías que producción no usa. Sin regla, gana quien insiste. La política debe decir quién decide cada tipo de campo y cuál es el camino cuando no hay acuerdo, normalmente la gerencia con los argumentos por escrito.
+### Riesgo y apetito
 
-Registra la decisión con su razón. La próxima vez que alguien proponga el cambio, habrá una respuesta disponible y un momento claro para revisarla.
-
-### Formar en el uso de los datos
-
-Las reglas funcionan cuando quien escribe un dato entiende para qué sirve. Explica con ejemplos propios qué pasa si un campo queda mal: un libro que no aparece en una búsqueda, una liquidación equivocada, un derecho que no se puede ofrecer. Una sesión corta por función, con la ficha abierta y un caso real de la casa, enseña más que leer la política completa. Repite cuando entra alguien nuevo y cuando cambia un campo. Deja a mano una guía de una página con las definiciones que más se consultan, un ejemplo correcto de cada una y el nombre de quien resuelve las dudas; y pide que se anoten las dudas repetidas, porque señalan definiciones que aún no están claras.
-
-Celebra las detecciones. Quien encuentra un precio erróneo antes de que llegue a la librería ha evitado un problema, y decirlo refuerza que mirar los datos forma parte del oficio editorial y no es una tarea administrativa menor.
-
-### Derechos y datos en las alianzas
-
-Cuando se comparte información con un socio o se plantea una venta de sello, los datos de la editorial pasan a ser material de análisis. Tenerlos ordenados permite responder rápido y con precisión qué títulos tienen qué derechos, cuáles vencen y qué contratos exigen consentimiento para cambiar de titular. Comparte solo lo necesario, con acuerdo de confidencialidad y sin datos personales que no hagan falta. Lo que se comparta se registra: qué, a quién, cuándo y con qué condiciones. La clase siguiente trata la evaluación de alianzas y muestra por qué esta disciplina se vuelve decisiva justo en ese momento.
-
-### Introducir el gobierno sin agobiar
-
-Empieza por el registro maestro de títulos, donde el dolor es visible. Limpia y deduplica antes de cargar. Fija dueños y una reunión trimestral de calidad de datos. Añade contratos después. Explica el porqué al equipo y ofrece apoyo; la disciplina de datos es un cambio de hábitos.
-
-### La historia de un dato
-
-Muchos problemas no se resuelven con el valor actual sino con la pregunta «¿cuándo cambió y por qué?». El precio que tenía un libro el día de una liquidación, la fecha que se anunció antes de un aplazamiento o el territorio que figuraba antes de una enmienda pueden ser decisivos. Si el registro solo guarda el último valor, esa memoria desaparece.
-
-Para los campos económicos, de derechos y de fechas, guarda la historia: valor anterior, valor nuevo, fecha efectiva, quién lo cambió y motivo. No hace falta hacerlo para todo; una corrección de tilde no necesita expediente. El criterio es si alguien podría reclamar, liquidar o auditar con ese dato.
-
-Cuida también la diferencia entre fecha del cambio y fecha de vigencia. Un precio puede decidirse en marzo y regir desde mayo. Mezclarlas lleva a publicar el precio antes de tiempo o a liquidar con el equivocado.
-
-### Exportar para no quedar cautivo
-
-Un registro que solo se puede consultar dentro de un programa es un riesgo. Comprueba periódicamente que puedes sacar todos los datos, con sus relaciones y adjuntos, en un formato que otro sistema pueda leer. Guarda una exportación junto a los respaldos. No basta con que el proveedor afirme que es posible: hazlo y ábrelo.
-
-Documenta el significado de cada columna de la exportación. Dentro de unos años nadie recordará qué quiere decir una abreviatura, y sin esa explicación la copia vale mucho menos de lo que parece.
-
-### La conversación sobre quién puede ver qué
-
-Fijar accesos a veces incomoda, porque suena a desconfianza. Explícalo como protección de las personas y del equipo: si alguien no tiene un dato, tampoco puede ser culpado de su filtración ni verse obligado a responder por él. Cuenta el criterio con franqueza y revisa las excepciones que el trabajo diario pida.
-
-Un ejemplo ficticio: comercial pedía ver las liquidaciones para responder a autores. Se le dio acceso al estado de cada liquidación y a la fecha de envío, no a los montos ni a las cuentas bancarias. La necesidad real era informar, y bastaba con eso.
-
-### Datos de lectores y clientes
-
-La tienda y el boletín acumulan correos, direcciones y compras. Pide solo lo que necesitas para cumplir el servicio y explica para qué. No uses esos datos para fines distintos sin base legal; revisa las reglas de consentimiento para comunicaciones comerciales según el país. Permite darse de baja con facilidad y cumple la baja.
-
-Separa esta información de la producción editorial. Quien maqueta no necesita ver direcciones de compradores. Y si la tienda usa un proveedor externo, revisa qué almacena y bajo qué condiciones.
-
-### Una revisión anual de la política
-
-Una vez al año, contesta: ¿siguen los dueños en sus puestos?, ¿hay conjuntos de datos nuevos?, ¿algún acceso quedó abierto?, ¿se probó la restauración?, ¿hubo incidentes y qué cambiaron? Anota las respuestas y las acciones con fecha. Esta revisión corta mantiene viva la política y la conecta con el plan de continuidad.
-
-Presenta a la dirección un resumen de una página: riesgos abiertos, decisiones que se necesitan y recursos. El directorio no necesita los detalles técnicos, pero sí saber que las claves dependen de una persona o que la copia nunca se restauró.
-
-### Por dónde empezar mañana
-
-Si todo parece demasiado, elige tres acciones pequeñas y reales: nombrar un dueño para la ficha de títulos, escribir las cinco definiciones de los campos que más se discuten y restaurar un archivo desde una copia. Con esas tres habrás descubierto casi todos los problemas que vienen después y tendrás argumentos concretos para pedir tiempo y recursos. El gobierno de datos empieza por un primer compromiso que se cumple.
-
-### Informes a partir de datos fiables
-
-Los tableros dependen de la fuente. Antes de publicar un indicador, concilia con contabilidad y anota el corte. Una cifra cuyo origen nadie puede explicar no debería llevar al directorio a decidir.
+Cada casa acepta un nivel distinto. Define tu **apetito de riesgo** en frases concretas: «no publicamos acusaciones contra personas vivas sin documento», «no comprometemos más del 30 % de la caja en un solo título», «aceptamos títulos de venta incierta dentro del cupo de apuesta». Estas reglas simplifican decisiones futuras y evitan que la urgencia mueva los límites.
 
 ## Ejemplo guiado
 
-### Caso 1: tres precios
+Caso ficticio; cifras hipotéticas.
 
-Ficticio. Inés rastrea el precio de un ensayo. El contrato cita el precio inicial propuesto; la web muestra el precio anterior a un ajuste; la distribuidora tiene el vigente. Decide que el precio vigente vive en la ficha maestra y lo define como «precio de venta al público por formato y mercado, con fecha de vigencia». El contrato no se corrige, porque recoge un acuerdo histórico, pero se anota que sus cláusulas económicas se leen junto a la historia de precios.
+### Paso 1: identificar
 
-Carga las tres cifras con fechas, corrige la web desde la ficha y avisa a la distribuidora de que confirme. Añade una comprobación semanal de precios entre ficha y web durante un mes. Dueña: comercial; suplente: coordinación.
+Para la biografía, Inés, Tomás y la correctora proponen: acusación no verificada; fotografías sin permiso; testimonios que identifican a personas privadas; atraso de la autora; ventas menores a lo previsto; pérdida de archivos; dependencia de una sola autora para la promoción.
 
-### Caso 2: un campo definido
+### Paso 2: redactar
 
-Antes (texto inventado): «Autor: nombre».
+**Antes** (lista de Inés): «legal, fotos, ventas, autora».
 
-Después: «Autor: nombre tal como figura en el contrato y confirmado por la persona; si firma con seudónimo, seudónimo en el campo público y nombre legal en el campo restringido; dueño: coordinación editorial; se congela al enviar a imprenta; cambios posteriores con registro».
+**Después** (ejemplo de fila): «Porque el testimonio 7 acusa a una persona viva sin respaldo documental, podría presentarse una reclamación que obligue a retirar la edición (probabilidad 3, impacto 5)».
 
-El segundo resuelve qué hacer con el seudónimo sin exponer a nadie.
+### Paso 3: matriz
 
-### Caso 3: un derecho que se descubre tarde
+| Riesgo | P | I | Respuesta | Control o contingencia | Responsable |
+| --- | --- | --- | --- | --- | --- |
+| Acusación sin respaldo | 3 | 5 | Evitar | No entra sin documento y revisión legal | Inés |
+| Fotos sin permiso | 3 | 4 | Reducir | Lista de permisos antes de maqueta | Tomás |
+| Identificación de privados | 3 | 4 | Reducir | Consentimiento o anonimizar, revisión | Inés |
+| Atraso de la autora | 4 | 3 | Reducir | Hitos y aviso a los 10 días | Inés |
+| Ventas bajo lo previsto | 3 | 3 | Reducir | Tirada corta y preventa | Tomás |
+| Pérdida de archivos | 1 | 4 | Reducir | Copias automáticas y prueba de restauración | Tomás |
 
-Ficticio. Una agencia pregunta si Puerto Aldaba puede ofrecer los derechos de audio de un ensayo de hace seis años. Nadie lo sabe de memoria. La búsqueda en correos y carpetas toma tres días. El contrato dice que la cesión incluyó libro impreso y digital, y nada sobre audio. Con asesoría se concluye que no se puede ofrecer sin un acuerdo nuevo con la autora.
+### Paso 4: el testimonio
 
-Inés convierte el incidente en regla: cada contrato tiene ficha con formatos, territorios, idiomas y plazo; los vigentes se cargan primero, empezando por los de autores con más obras; y una segunda persona coteja cada ficha. El costo fueron tres días y una oportunidad que quedó en suspenso; con fichas, la respuesta habría tomado minutos y sin riesgo de prometer algo que no se tenía.
+Inés busca documentos. No hay. Consulta a un abogado. La recomendación es no publicar la acusación como hecho. Se reescribe: el testimonio se sustituye por la descripción de una controversia documentada en la prensa de la época, con fuente y sin atribuir culpa. **Antes:** «Desvió los fondos del puente». **Después:** «La prensa de la época informó de cuestionamientos al manejo de los fondos del puente; no consta una resolución que establezca responsabilidades». La segunda frase es menos dramática y defendible, aunque su validez depende de la fuente y de la ley aplicable.
+
+### Paso 5: el costo
+
+La verificación y la consulta cuestan 600 um. El riesgo evitado incluía una retirada estimada en 5.000 um, más defensa y daño de reputación. La comparación no es exacta, pero muestra la proporción.
+
+### Paso 6: lo que se acepta
+
+Algunos familiares discreparán del retrato de su pariente. Se acepta, con una nota de la autora sobre fuentes y método. Se registra quién decidió y cuándo se revisará.
+
+### Paso 7: un caso casi ocurrido
+
+En la maqueta, la correctora detecta que una foto lleva el pie de otra persona. No estaba en la matriz. Se corrige y se añade un control: cotejar pies de foto contra el archivo de permisos.
+
+### Paso 8: la revisión de enero
+
+Tres meses después del lanzamiento, los tres revisan la matriz. La fotografía mal identificada se corrigió antes de imprimir; la autora cumplió los hitos con diez días de margen; las ventas netas son menores que el plan, pero la preventa cubrió la caja mínima. Se cierra el riesgo de acusación, se mantiene el de ventas con un nuevo valor de probabilidad y se agrega uno que apareció: una reseña señaló que falta contexto sobre un episodio. No es una reclamación, pero sí una señal de que el lector esperaba más verificación de época. Se anota como riesgo de calidad para la segunda edición, con quien lo revisará y para cuándo.
+
+La revisión deja una lección de método: el valor no estuvo en acertar las probabilidades, sino en que, cuando algo apareció, ya había una persona encargada de mirarlo.
+
+### Paso 9: un segundo proyecto con la misma causa
+
+En la revisión descubren que dos riesgos de la biografía, el testimonio sin respaldo y el pie de foto cambiado, comparten una causa: nadie tenía el encargo de cotejar afirmaciones y datos con sus fuentes. En lugar de tratarlos por separado, Arrayán añade una etapa de verificación al cronograma de cualquier libro de no ficción, con responsable distinto del autor y casillas firmadas. Esa única medida reduce varios riesgos y entra en la plantilla de presupuesto como una partida fija.
+
+### Paso 10: compartir el mapa con la autora
+
+Inés decide mostrar a la autora los riesgos que dependen de ella: testimonios, consentimientos y fechas. No le entrega la matriz completa, que contiene juicios sobre otras personas, sino una nota breve con lo que necesita de ella y para cuándo. La autora aporta un dato que nadie tenía: uno de los testimonios proviene de alguien que ahora vive fuera del país y quizá no responda a tiempo. El riesgo se añade con su plazo. Quien conoce el material suele ver peligros que la editorial no ve.
 
 ## Práctica
 
-### Taller: tu política de datos
+### Taller: tu matriz de riesgos
 
-**Materiales:** tu lista de títulos, un contrato modelo, hoja de cálculo y tu plan de respaldo actual, si existe.
+**Materiales.** El cronograma, el presupuesto, el flujo de caja y el expediente de permisos de un título.
 
-**Paso 1 (30 minutos).** Inventario de datos con sensibilidad y daño posible. Entregable: `inventario-datos.md`.
+**Tiempo.** Unos 120 minutos.
 
-**Paso 2 (30 minutos).** Asigna dueño, custodio y suplente.
+1. **Escalas (15 min).** Define probabilidad e impacto de 1 a 5 con ejemplos tuyos.
+2. **Identificar (30 min).** Recorre las seis familias; consigue al menos dos puntos de vista.
+3. **Redactar (20 min).** Cada riesgo con causa, hecho y consecuencia.
+4. **Puntuar (15 min).** Marca además las dimensiones de impacto.
+5. **Responder (20 min).** Respuesta, control, señal y responsable.
+6. **Contingencias (10 min).** Para los dos peores, plan de cinco líneas.
+7. **Apetito (10 min).** Tres reglas escritas de lo que no aceptas.
 
-**Paso 3 (45 minutos).** Construye el registro maestro con cinco títulos, definiendo cada campo. Entregable: `registro-maestro.csv`.
-
-**Paso 4 (20 minutos).** Escribe tres comprobaciones de calidad y la regla de corrección.
-
-**Paso 5 (25 minutos).** Define niveles de acceso y la rutina de altas y bajas.
-
-**Paso 6 (30 minutos).** Plan de respaldo con pérdida y caída tolerables; restaura un archivo de prueba y anota el tiempo. Compila `politica-datos.md`.
-
-Antes de cerrar la política, pide a una persona que no la escribió que responda tres preguntas solo con ella: dónde está el precio vigente, quién puede cambiarlo y cómo se recupera el archivo de un libro. Si no puede contestarlas en pocos minutos, falta una definición o un enlace.
+**Entregables.** `matriz-riesgos.csv` y `tres-prioritarios.md`.
 
 ## Ejercicios
 
-### 1. Quién manda
+### 1. Redacta riesgos
 
-Para descripción, precio y ventas, indica fuente y dueño.
+Convierte «fotos», «imprenta» y «ventas» en riesgos completos.
 
-**Criterio de aceptación:** una sola fuente por dato y un suplente.
+*Criterio:* causa, hecho incierto y consecuencia. *Pista:* usa «porque…, podría…, lo que…».
 
-### 2. Definir un campo
+### 2. Puntúa y defiende
 
-Define «fecha de publicación».
+Puntúa la pérdida de la base de datos de lectores y justifica.
 
-**Criterio de aceptación:** dos personas cargan la misma fecha con la misma regla.
+*Criterio:* escala definida y dimensión dominante. *Solución orientativa:* P 2, I 4 si hay datos personales; el impacto principal es de confianza y posibles obligaciones legales que dependen de la ley aplicable.
 
-**Solución comentada:** fecha de primera disponibilidad al público en la modalidad principal; se distinguen anunciada y real en dos campos.
+### 3. Elige respuesta
 
-### 3. Accesos
+Un libro de senderismo incluye rutas peligrosas. Indica cuatro respuestas posibles.
 
-Asigna niveles a: sinopsis, costo de impresión, cuenta bancaria de un autor.
+*Criterio:* una por categoría. *Solución:* evitar rutas sin verificar; reducir con recorrido de campo y aviso; trasladar parte con seguro cuando exista; aceptar el riesgo residual tras verificar.
 
-**Criterio de aceptación:** justificados por sensibilidad y función.
+**Ampliación: inherente y residual.** Para la pérdida de archivos, puntúa probabilidad e impacto sin medidas y con copias automáticas probadas. Explica qué cambió y qué no.
 
-### 4. Corregir bien
+*Criterio:* dos puntuaciones y la razón de cada cambio. *Solución orientativa:* el impacto baja si la restauración funciona; la probabilidad de que falle el disco no cambia, pero sí la de quedarse sin copia útil.
 
-Un nombre está mal en la web y en la distribuidora. Describe los pasos.
+### 4. El error de la suma
 
-**Criterio de aceptación:** corrección en origen, propagación, aviso y comprobación.
+Encuentra tres riesgos con la misma causa y propón una respuesta común.
 
-### 5. Respaldo
+*Criterio:* identifica la causa raíz. *Pista:* concentración en una persona.
 
-Explica por qué una carpeta sincronizada no basta.
+### 5. Señales de aviso
 
-**Criterio de aceptación:** menciona borrado, versiones y prueba de restauración.
+Para tres riesgos, define indicios observables y quién los mira.
 
-### 6. Incidente
+*Criterio:* cada señal es comprobable en una fecha.
 
-Se envió a un proveedor una hoja con liquidaciones. Escribe las primeras acciones.
+### 6. Reputación por grupo
 
-**Criterio de aceptación:** contención, preservación, evaluación, asesoría y registro.
+Describe cómo un pago tardío afecta a autores, correctores y librerías.
 
-**Pista:** la obligación de avisar depende de la ley aplicable.
+*Criterio:* consecuencias distintas y una acción. *Solución orientativa:* calendario de pagos visible y aviso anticipado si habrá atraso.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Datos distintos en cada lugar | Sin fuente definida | Registro maestro y propagación |
-| Nadie corrige | Sin dueño | Asignar persona y suplente |
-| Campos a medias | Sin definición ni obligatoriedad | Definir y validar |
-| Todos ven todo | Comodidad | Accesos por función |
-| Se pierde información al irse alguien | Cuentas personales | Cuentas de la casa y documentación |
-| La copia no restaura | Nunca se probó | Prueba programada |
+| Lista de etiquetas | No se redacta causa y efecto | Frase de tres partes |
+| Todo es prioridad | No hay escala definida | Niveles con descripción |
+| Matriz que nadie usa | Sin responsable ni fecha | Dueño y revisión trimestral |
+| Solo riesgos financieros | Visión parcial | Recorrer seis familias |
+| El seguro «resuelve» | Se confunde traslado con eliminación | Recordar daño de reputación y exclusiones |
+| Se oculta un error | Miedo al daño | Comunicar y corregir pronto |
 
-Los dos más graves son la dependencia de cuentas personales y el respaldo sin prueba. Ambos se descubren en el peor momento y con pocas opciones.
+El más peligroso es el riesgo que todos ven y nadie nombra, porque nombrarlo incomoda a quien propuso el proyecto. El más habitual es crear la matriz para un trámite y no volver a abrirla.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia gobernar de administrar datos?
+1. ¿Qué diferencia hay entre riesgo y problema?
 
 <details><summary>Respuesta</summary>
 
-Gobernar es decidir reglas y responsables; administrar es ejecutar las tareas diarias.
+El riesgo es incierto y aún no ocurre; el problema ya está ocurriendo. Al riesgo se le prepara respuesta; al problema, solución.
 
 </details>
 
-2. ¿Puede haber varias fuentes autoritativas?
+2. ¿Por qué no basta multiplicar probabilidad por impacto?
 
 <details><summary>Respuesta</summary>
 
-Sí para datos distintos, siempre que para cada dato esté claro cuál manda.
+Porque iguala riesgos muy distintos: uno raro y catastrófico con uno frecuente y leve.
 
 </details>
 
-3. ¿Por qué corregir en el origen?
+3. ¿Qué no logra trasladar un seguro?
 
 <details><summary>Respuesta</summary>
 
-Para que el error no reaparezca en la siguiente copia.
+El daño de reputación ni las exclusiones de la póliza; traslada parte del efecto económico según sus condiciones.
 
 </details>
 
-4. ¿Qué es un dueño de dato?
+4. ¿Cuándo es razonable aceptar un riesgo?
 
 <details><summary>Respuesta</summary>
 
-Quien decide significado y validez y responde por su corrección.
+Cuando reducirlo cuesta más de lo que evita y la casa puede soportar el daño, con la decisión registrada.
 
 </details>
 
-5. ¿Qué aporta ONIX y qué no?
+5. ¿Qué es una señal de aviso?
 
 <details><summary>Respuesta</summary>
 
-Un formato común para comunicar información de producto; no garantiza que el contenido sea correcto.
+Un indicio observable de que el riesgo se acerca, con alguien encargado de mirarlo.
 
 </details>
 
-6. ¿Cómo se concede acceso?
+6. ¿Cómo se daña más la reputación?
 
 <details><summary>Respuesta</summary>
 
-Según lo que la función necesita, con cuentas individuales y revisión.
+Ocultando o negando un error que después se demuestra, más que reconociéndolo pronto.
 
 </details>
 
-7. ¿Por qué no guardar todo para siempre?
+7. ¿Por qué una biografía requiere más verificación?
 
 <details><summary>Respuesta</summary>
 
-Aumenta el daño de una filtración y puede incumplir normas de conservación.
+Porque afirma cosas sobre personas, a veces vivas, que pueden reclamar y cuyo honor o privacidad están en juego.
 
 </details>
 
-8. ¿Qué dos preguntas guían el respaldo?
+8. ¿Qué hace un apetito de riesgo escrito?
 
 <details><summary>Respuesta</summary>
 
-Cuánto dato puedes perder y cuánto tiempo puedes estar sin él.
+Fija límites de antemano para que la urgencia o el entusiasmo no los muevan.
 
 </details>
 
@@ -452,72 +435,74 @@ Cuánto dato puedes perder y cuánto tiempo puedes estar sin él.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Gobernanza de datos | data governance | Reglas sobre responsabilidad, calidad, acceso y vida de los datos |
-| Dueño del dato | data owner | Persona que responde por un dato |
-| Registro maestro | master record | Ficha autoritativa de cada entidad |
-| Metadatos | metadata | Datos que describen una obra |
-| ISBN | ISBN | Identificador de una forma de publicación del libro |
-| ONIX | ONIX | Estándar XML de información de producto del libro |
-| Respaldo | backup | Copia recuperable de datos |
-| Acceso mínimo | least privilege | Conceder solo lo necesario |
-| Incidente | incident | Suceso que afecta la seguridad o integridad de datos |
+| Riesgo | Risk | Hecho incierto que afectaría objetivos |
+| Probabilidad | Likelihood | Qué tan posible es en un periodo |
+| Impacto | Impact | Magnitud del daño si ocurre |
+| Matriz de riesgos | Risk register | Lista priorizada con respuestas y responsables |
+| Control | Control | Acción que previene o detecta |
+| Contingencia | Contingency | Plan para cuando ocurre |
+| Riesgo residual | Residual risk | El que queda tras las medidas |
+| Apetito de riesgo | Risk appetite | Nivel que la casa acepta |
+| Reputación | Reputation | Expectativas de otros basadas en conducta |
+| Señal de aviso | Early warning | Indicio de que un riesgo se acerca |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `politica-datos.md` con responsables, registro maestro, reglas de acceso y plan de respaldo.
+**Artefacto:** matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno.
 
 Lista de verificación:
 
-- Hay inventario con sensibilidad.
-- Cada conjunto tiene dueño y suplente.
-- El registro define cada campo.
-- Existen comprobaciones y regla de corrección.
-- Los accesos son por función y se revisan.
-- Hay respaldo con restauración probada.
-- Se declara qué requiere asesoría.
+- Escalas definidas.
+- Al menos diez riesgos de cuatro familias o más.
+- Cada riesgo con causa, hecho y consecuencia.
+- Respuesta, control o contingencia, responsable y fecha.
+- Tres prioritarios justificados.
+- Tres reglas de apetito.
+- Nota de que lo legal depende de la ley aplicable.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Inventario | Parcial sin sensibilidad | Conjuntos críticos | Incluye copias y terceros |
-| Registro | Lista de títulos | Campos definidos | Validación y propagación |
-| Acceso | Compartido | Por función | Altas, bajas y revisión |
-| Continuidad | Copia sin probar | Respaldo definido | Restauración probada con tiempos |
+| Descripción | Etiquetas | Causa y efecto | Además señales y residual |
+| Prioridad | Arbitraria | Escalas definidas | Causas comunes agrupadas |
+| Respuesta | Intenciones | Acciones con dueño | Contingencias probadas |
 
 ## Límites
 
-La clase no diseña infraestructura ni sustituye a especialistas en seguridad. Las obligaciones de privacidad, conservación y notificación dependen de la ley aplicable y requieren asesoría. Las especificaciones de metadatos y de identificadores cambian; verifica la vigencia en sus organismos y lo que exige cada socio.
+La clase no evalúa responsabilidad legal, seguros ni normas de protección de datos; todo depende de la ley aplicable y no es asesoría legal. Las escalas son instrumentos de discusión, no medidas científicas. Los riesgos sectoriales varían por país y época, y las condiciones de plataformas y distribuidores deben verificarse.
 
-La IA puede sugerir limpiezas o categorías, pero sus propuestas se revisan y no debe recibir datos personales ni contratos sin autorización. Ética: los datos de personas son préstamos de confianza. Accesibilidad: la política debe ser legible y usable por todos. Derechos: el registro no sustituye los contratos.
+No pongas en la matriz datos personales que no necesites y protege su acceso, porque contiene juicios sobre personas. Si usas IA para identificar riesgos, úsala como lista de ideas, verifica y declara su uso.
 
-### Preguntas frecuentes
+En lo ético, reducir el riesgo de la casa nunca debe consistir en trasladarlo injustamente a quien menos puede soportarlo, como exigir a un autor novel garantías ilimitadas. En accesibilidad, un archivo electrónico inaccesible es un riesgo de calidad y de exclusión de lectores.
 
-**¿Basta una hoja de cálculo?** Para pocos títulos y disciplina, puede; revisa cuando se vuelva un cuello de botella.
+### ¿Con cuántos riesgos basta?
 
-**¿Quién ve las liquidaciones?** Solo quienes las preparan, aprueban o la persona autora, según acuerdos.
+Con los que puedas revisar y atender. Diez a quince bien escritos valen más que una lista enorme.
 
-**¿Qué hago con datos antiguos desordenados?** Prioriza los vigentes, archiva el resto y limpia por partes.
+### ¿Un contrato me cubre de una reclamación?
+
+Puede repartir costos entre las partes firmantes, pero no impide que un tercero reclame. Pide consejo profesional.
 
 ## Fuentes
 
-- EDItEUR, *ONIX for Books, Release 3.1*. Respalda la descripción de ONIX como estándar XML de información de producto y su versión recomendada. (oficial, consultada el 2026-12-26)
-- International ISBN Agency, *ISBN Users' Manual*. Respalda las reglas de asignación de identificadores por formato y edición. (sugerida, no consultada en esta versión)
-- Unión Europea, *Reglamento (UE) 2016/679*. Respalda principios de tratamiento de datos personales en ese marco. (sugerida, no consultada en esta versión)
-- DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*. Respalda los conceptos de gobierno, dueños y calidad de datos. (sugerida, no consultada en esta versión)
-- Organización Internacional de Normalización, *ISO/IEC 27001*. Respalda el marco de gestión de seguridad de la información. (sugerida, no consultada en esta versión)
+- Organización Internacional de Normalización, ISO 31000, gestión del riesgo. Qué respalda: el marco general de identificar, analizar, tratar y revisar riesgos (sugerida, no consultada en esta versión).
+- Organización Internacional de Normalización, ISO/IEC 31010, técnicas de evaluación del riesgo. Qué respalda: el uso de matrices y técnicas de análisis (sugerida, no consultada en esta versión).
+- Charles J. Fombrun, *Reputation: Realizing Value from the Corporate Image*, Harvard Business School Press. Qué respalda: la reputación como confianza acumulada en grupos distintos (sugerida, no consultada en esta versión).
+- Committee on Publication Ethics (COPE), orientaciones sobre correcciones y retractaciones. Qué respalda: la transparencia ante errores publicados en el ámbito académico (sugerida, no consultada en esta versión).
+- W. Timothy Coombs, *Ongoing Crisis Communication*, SAGE. Qué respalda: la comunicación ante crisis y su efecto en la reputación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Metadatos, identificadores y descubribilidad, en Transformación digital de la editorial y en Política de calidad editorial y procesos. Alimenta Sucesión, continuidad y gestión del conocimiento.
+Esta clase se apoya en Gobernanza y toma de decisiones, en Indicadores clave de una editorial (KPI) y en las clases de derechos, verificación y ética. Se relaciona con la gestión de riesgos editoriales y legales de la dirección editorial.
 
-Con los datos ordenados, la editorial puede evaluar con honestidad una alianza o una compra. En Alianzas, coediciones y fusiones aprenderás a comparar catálogos, culturas y cifras antes de unirse a otra casa.
+El siguiente paso es Crisis: errores, retiradas y fe de erratas. La matriz te dice qué podría pasar; la próxima clase, qué hacer cuando pasa. Lleva contigo los dos riesgos más graves: serán los primeros casos de tu protocolo.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.17](../../38/17/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.19 →](../../38/19/README.md)**
+**[← Clase 38.17](../../38/17/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.19 →](../../38/19/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

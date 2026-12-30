@@ -1,324 +1,413 @@
 <div align="center">
 
-# 📗 Clase 25.02 — Clasificación tipográfica
+# 📗 Clase 25.02 — Word y estilos
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 2 de 24**
+**Bloque 25 · Software y producción editorial · clase 2 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.01](../../25/01/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.03 →](../../25/03/README.md)**
+**[← Clase 25.01](../../25/01/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.03 →](../../25/03/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-En Anatomía de la letra y familias tipográficas aprendiste a señalar astas, remates, contraformas, eje y contraste, y a distinguir familia, estilo, fuente y cuerpo. Ahora vas a usar ese vocabulario para algo que los editores hacen a menudo sin darse cuenta: decir a qué se parece una letra. «Quiero algo clásico», «algo más limpio», «como la del otro libro pero sin ser esa». Una clasificación convierte esas frases vagas en rasgos que se pueden mirar.
+En Elegir herramientas: criterios y flujo de trabajo decidiste qué programas usar según tu proyecto y te llevaste un texto de prueba de unas dos mil palabras. Hoy lo abres en un procesador de texto y aprendes a decirle al programa **qué es** cada cosa, en lugar de decirle solo **cómo debe verse**. Traes además, de Jerarquía tipográfica interior, la idea de que los niveles de un libro tienen que distinguirse de manera coherente.
 
-Conviene entrar con una advertencia. Las clasificaciones tipográficas son mapas, no leyes de la naturaleza. Se inventaron para orientarse entre miles de diseños, mezclan historia y forma, y no coinciden entre sí. Muchas letras caen en dos casillas o en ninguna. Aun así son útiles, igual que los géneros literarios lo son sin que ninguna novela tenga la obligación de obedecerlos.
+Usaremos Microsoft Word como referencia, porque es muy extendido en el trabajo editorial. Los conceptos sirven en otros procesadores. Los nombres de los menús cambian entre versiones, idiomas y sistemas; si no encuentras una opción donde se indica, búscala en la ayuda oficial de tu versión.
 
-El caso conductor es el de Benjamín Ferrada, personaje inventado, que prepara para una pequeña editorial un catálogo con tres líneas: una colección de narrativa, unos manuales de oficios y unos cuadernos de poesía joven. La diseñadora le pide que describa qué busca en cada una. Benjamín sabe lo que le gusta, pero no sabe nombrarlo, y cada vez que envía referencias le llegan propuestas que no se parecen a lo que imaginaba.
+El caso conductor es inventado. Santiago Paredes entrega a la correctora un manuscrito de no ficción sobre huertos escolares. Lo escribió durante dos años, dando formato con lo que tenía a mano: negrita y letra grande para los títulos, la barra espaciadora para centrar, tabulaciones para la sangría y números escritos a mano en las notas. La correctora responde: «No puedo generar el índice y la numeración de notas está rota».
 
-El artefacto de la clase son **seis muestras clasificadas con los rasgos que justifican cada categoría**. Cada muestra llevará el nombre de la tipografía, una línea compuesta, la categoría propuesta, al menos tres rasgos observables y una nota de duda cuando la haya.
+Vas a producir un documento de prueba con estilos limpios, notas automáticas y un mapa de encabezados.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Reconocer en una muestra las categorías principales: romanas humanistas, garaldas, transicionales y didonas; egipcias; palos secos; góticas; manuscritas y de rotulación.
-2. Justificar una clasificación con rasgos visibles y no con el nombre o la época supuesta de la letra.
-3. Distinguir entre los cuatro grandes grupos de palo seco.
-4. Relacionar de forma razonada cada categoría con usos editoriales habituales, sin convertirlos en reglas.
-5. Identificar casos híbridos y explicar por qué una clasificación no alcanza.
-6. Redactar un pedido tipográfico que combine categoría, rasgos y función.
+1. Distinguir formato directo de estilo y explicar por qué importa la diferencia.
+2. Crear y modificar estilos de párrafo y de carácter con herencia.
+3. Estructurar un documento con encabezados reales que alimenten el mapa y el índice.
+4. Usar listas, notas, pies de imagen y referencias automáticas.
+5. Limpiar un manuscrito con formato manual sin perder contenido.
+6. Preparar el documento para entregarlo a correctora o maquetación y verificarlo.
 
 ## Por qué importa
 
-Elegir letra entre cientos o miles de opciones sin un mapa es azar. Una clasificación reduce el campo: si sabes que necesitas una letra con remates, contraste moderado y eje inclinado para una novela larga, puedes descartar la mayoría y probar cinco candidatas.
-
-También protege la comunicación. Cuando una fuente concreta no está disponible, por licencia, por falta de signos o por presupuesto, puedes pedir otra del mismo grupo con ciertas propiedades. Y te ayuda a detectar incoherencias: una colección de ensayo compuesta un año en una didona y al siguiente en una geométrica no parece una colección, aunque cada libro por separado esté bien.
+Un documento puede verse impecable y estar mal construido. La pantalla no distingue una línea en negrita grande de un título: ambos se parecen. El programa sí distingue, y de esa distinción dependen el índice automático, el mapa de navegación, la exportación a EPUB, la accesibilidad para lectores de pantalla y la velocidad de cualquier cambio de diseño.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Rasgos | Remates, contraste, eje y aberturas se observan | Permiten justificar sin recurrir al gusto |
-| Historia | Las herramientas de cada época dejan huella en las formas | Explica por qué los grupos se parecen |
-| Uso | Cada grupo se comporta distinto en tamaño y papel | Orienta pruebas para texto, títulos o señales |
-| Límites | Muchas letras son híbridas | Evita discusiones estériles y errores de pedido |
-| Pedido | Categoría más función más restricciones | Ahorra rondas de propuestas |
+| Estilo de párrafo | Conjunto de propiedades con nombre | Cambiar uno cambia todos |
+| Estilo de carácter | Formato aplicado a palabras | Permite cursivas con sentido |
+| Encabezado | Estilo que declara nivel | Alimenta índice, mapa y accesibilidad |
+| Lista y nota automática | El programa numera | Insertar no obliga a renumerar |
+| Formato directo | Se pega al texto sin nombre | Se acumula y se descontrola |
+| Limpieza | Quitar residuos manuales | Evita que fallen conversión y maqueta |
 
 ## La idea, paso a paso
 
-### Qué clasifica una clasificación
+### Forma y función
 
-Clasificar es agrupar por parecidos para pensar y comunicar mejor. En tipografía se agrupa sobre todo por forma, y las etiquetas suelen llevar nombres que aluden a una época o a un lugar. Una de las propuestas más conocidas es la de Maximilien Vox, de mediados del siglo XX, que la Asociación Tipográfica Internacional adoptó después en una versión conocida como Vox-ATypI. En años recientes la propia asociación dejó de respaldarla, precisamente porque no daba cuenta de la diversidad de las escrituras ni de muchos diseños actuales; conviene verificarlo si vas a citarlo. Se sigue usando en manuales y catálogos, y por eso vale la pena conocer sus términos.
+Cada párrafo de un libro cumple una función: título de capítulo, subtítulo, cuerpo, primer párrafo tras un título, cita larga, pie de imagen, epígrafe. Su aspecto expresa esa función. Si separas ambas cosas, puedes cambiar el aspecto sin cambiar la función.
 
-Ten presente que el nombre histórico de una categoría no dice cuándo se dibujó la fuente que tienes delante. Una letra creada hace pocos años puede ser «garalda» porque comparte rasgos con las de los siglos XV y XVI. Clasificas la forma, no la partida de nacimiento.
+El **formato directo** es el que aplicas seleccionando texto y eligiendo fuente, tamaño o sangría con los botones. Vive pegado a ese texto y no dice nada sobre lo que es. Un **estilo** es un conjunto de propiedades con un nombre que aplicas a un párrafo o a unas palabras. El nombre es la información nueva: este párrafo es un «Título 2», este otro una «Cita».
 
-### Un método antes que una lista
+![Comparación entre aplicar formato manual párrafo por párrafo y aplicar estilos con nombre que se modifican en un solo lugar](../../../assets/diagramas/clases/25-02-1.svg)
 
-![Secuencia de preguntas que se hacen sobre una muestra: si imita escritura o gótica, si tiene remates, cómo es el contraste y cómo es el eje](../../../assets/diagramas/clases/25-02-1.svg)
+La comparación muestra la consecuencia práctica. Con formato manual, para cambiar la sangría de cuatrocientos párrafos los tienes que tocar o seleccionar, con riesgo de dejar algunos fuera. Con estilos, cambias una definición. La figura deja de valer si alguien aplicó estilos y después los cubrió con formato directo encima: en ese caso el cambio en el estilo puede no verse, porque lo directo se impone. Por eso usar estilos incluye no pisarlos.
 
-La primera figura propone preguntas en cadena. Se apartan primero las letras que imitan un gesto o un estilo histórico muy marcado, y luego se interrogan remates, contraste y eje. La conclusión es que puedes llegar a una categoría razonable sin conocer el nombre de la fuente. El esquema deja de valer con los diseños híbridos, que responden «un poco de cada» a varias preguntas; en esos casos se describen los rasgos y se admite la duda.
+### Estilos de párrafo y de carácter
 
-El orden importa porque las primeras preguntas son más seguras. Cualquiera ve si hay remates. Juzgar el eje requiere mirar con cuidado una «o» y una «e» ampliadas. Trabaja siempre con tamaños grandes: a 9 puntos, casi todas las romanas se parecen.
+Un **estilo de párrafo** gobierna el párrafo entero: sangría, alineación, interlineado, espacio antes y después, además de fuente y tamaño. Un **estilo de carácter** gobierna una porción de texto dentro del párrafo: énfasis, títulos de obras, términos en otro idioma, código.
 
-### Romanas humanistas
+Word tiene además estilos vinculados, que funcionan como párrafo o como carácter según lo que selecciones. Conviene saberlo porque puede producir resultados inesperados si aplicas un estilo de párrafo a solo una palabra.
 
-Las primeras romanas de imprenta aparecieron en Italia en la segunda mitad del siglo XV, tomando como modelo la escritura de los humanistas. Las de Nicolas Jenson, en Venecia, hacia 1470, son la referencia habitual de este grupo, que a veces se llama también veneciano.
+¿Por qué molestarse con estilos de carácter si existe el botón de cursiva? La cursiva del botón es suficiente en muchos casos y la maqueta la conserva. El estilo de carácter aporta cuando hay más de una razón para la cursiva: si los títulos de libros y los extranjerismos comparten aspecto hoy, pero mañana quieres tratarlos distinto, solo podrás si los marcaste distinto. Decide según el libro: en una novela, probablemente basta con énfasis; en un ensayo con muchas obras citadas, vale la pena.
 
-Sus rasgos delatan la pluma ancha. El eje está claramente inclinado. El contraste es bajo o moderado. Los remates se unen al asta con suavidad y suelen ser algo robustos. Un rasgo muy característico es que la barra de la «e» minúscula va inclinada y no horizontal. La altura de x suele ser contenida.
+### El estilo Normal y la herencia
 
-¿Cómo se comportan? Dan una textura cálida y algo irregular, con sabor manual. En libros de tono literario o artesanal pueden ser adecuadas. El contraejemplo: en una obra técnica con muchas fórmulas, tablas y varios niveles de jerarquía, una humanista con pocos pesos se queda corta.
+Los estilos se **basan** unos en otros. El que sirve de base transmite sus propiedades a los derivados, que solo declaran lo que cambian. En Word, muchos estilos derivan de «Normal». Esto es útil y peligroso: cambiar la fuente en Normal cambia todo lo que la hereda.
 
-### Garaldas
+![Cuatro capas anidadas en las que un estilo base define propiedades que otros estilos heredan y sobre las que se aplica el formato directo](../../../assets/diagramas/clases/25-02-2.svg)
 
-El nombre combina Garamond, grabador francés del siglo XVI, y Aldo Manuzio, editor veneciano activo a finales del XV y principios del XVI. Las letras Bembo y Garamond, en sus versiones modernas, y la Sabon de Jan Tschichold son ejemplos que suelen ponerse.
+Las capas muestran el orden en que se resuelven las propiedades: lo base, lo que cambia el derivado, lo que añade el carácter y, encima de todo, lo aplicado a mano. La conclusión es que para diagnosticar un párrafo raro conviene mirar de fuera hacia dentro: primero si tiene formato directo, después qué estilo es y de cuál hereda. Deja de valer como descripción exacta de todos los casos, porque temas, plantillas y ajustes del documento también intervienen.
 
-El eje sigue inclinado, pero la barra de la «e» ya es horizontal. El contraste es algo mayor que en las humanistas y los remates, más finos y refinados, conservan el enlace curvo. Las mayúsculas suelen ser algo más bajas que las ascendentes.
+Una práctica sana es crear un estilo propio para el cuerpo del libro, por ejemplo «Cuerpo», en lugar de usar Normal para todo. Así los cambios del cuerpo no arrastran encabezados, tablas y notas.
 
-Son muy usadas en narrativa y ensayo en español y en otras lenguas. La razón probable es doble: ofrecen una mancha pareja y los lectores están muy habituados a ellas. Pero muchas garaldas tienen altura de x pequeña; en formatos de bolsillo o en papel muy absorbente pueden pedir un cuerpo mayor o quedar débiles. Que un grupo tenga fama de legible no exime de probar la fuente concreta.
+### El estilo del párrafo siguiente
 
-### Transicionales
+Cada estilo de párrafo puede definir qué estilo tendrá el que sigue al pulsar Intro. Si al título de capítulo le sigue un «Primer párrafo» sin sangría, y a este le sigue «Cuerpo» con sangría, escribes sin elegir nada. En tradición tipográfica en muchas lenguas, el primer párrafo tras un título no lleva sangría, aunque las normas de cada casa varían.
 
-Aparecen en el siglo XVIII y se sitúan, como sugiere el nombre, entre las garaldas y las didonas. La referencia habitual es la letra de John Baskerville, en Inglaterra, hacia mediados de ese siglo.
+### Encabezados reales
 
-El eje se acerca a la vertical. El contraste aumenta. Los remates son más planos y afilados y las formas, más regulares, como si la pluma cediera terreno al dibujo razonado. La «g» y la «Q» de algunas tienen gestos muy reconocibles.
+Los estilos de encabezado, «Título 1», «Título 2» y siguientes, declaran **nivel**. El 1 puede ser el capítulo, el 2 un apartado, el 3 un subapartado. No elijas el nivel por el tamaño que da: elige el nivel por la estructura y después ajusta el aspecto.
 
-Funcionan bien en texto continuo y transmiten orden y claridad. Algunas necesitan buen papel y buena impresión para que los finos no se pierdan. Muchas letras de periódico y de uso general combinan rasgos transicionales con una altura de x mayor y trazos reforzados, y ahí la etiqueta empieza a quedarse corta.
+Reglas útiles: no saltes niveles; no uses un encabezado para resaltar una frase; no escribas «Capítulo 1» con negrita manual. Si tu libro tiene partes, decide qué nivel ocupan y mantén la coherencia.
 
-### Didonas
+Lo que obtienes es considerable. El **panel de navegación** muestra el mapa de encabezados y permite saltar y reordenar secciones. La **tabla de contenido automática** se construye con esos niveles y se actualiza. Las exportaciones convierten los encabezados en estructura que un lector de pantalla puede recorrer, aunque hay que comprobarlo en el archivo final.
 
-El nombre une Didot y Bodoni, apellidos de tipógrafos activos a finales del siglo XVIII y principios del XIX, en Francia e Italia. El eje es vertical, el contraste extremo y los remates, finísimos y rectos, apenas unidos con curva. Las terminales suelen acabar en bola.
+### El mapa como diagnóstico
 
-En grande son espléndidas: portadas, portadillas, revistas de moda. En texto corrido a cuerpo pequeño piden mucho cuidado, porque los finos pueden desaparecer y las verticales gruesas crean un efecto de reja que distrae. No es que estén prohibidas; hay versiones de tamaño óptico pensadas para texto. El error es usar la versión de titular en un cuerpo 9.
+Abre el panel y léelo como si fuera el índice de otra persona. ¿Aparece un párrafo entero como título? Alguien aplicó un encabezado por error. ¿Falta un capítulo? Se hizo con negrita manual. ¿Hay un nivel 3 sin nivel 2? La jerarquía está rota. El mapa de encabezados es, a la vez, herramienta de orden y prueba de calidad. Forma parte de la evidencia de esta clase: captúralo o copia la lista.
 
-![Comparación de romanas garaldas, transicionales y didonas según su eje, contraste y remates](../../../assets/diagramas/clases/25-02-2.svg)
+### Sangrías, espacios y saltos
 
-La comparación muestra una progresión: el eje se endereza, el contraste crece y los remates se afinan. Sostiene una conclusión útil para identificar: basta ampliar una «o» y un remate para situarte. Deja de valer como cronología estricta, porque las formas conviven y se reinterpretan en todas las épocas.
+El formato manual deja residuos invisibles. Muestra las marcas de formato con el botón ¶ y verás puntos por cada espacio, flechas por tabulaciones y un ¶ por cada párrafo.
 
-### Egipcias o mecanas
+Los errores típicos son: tabulaciones para sangrar, varios espacios para centrar o alinear, párrafos vacíos para separar y saltos de línea en medio de una frase para que «quede bonito». Cada uno falla cuando cambia el tamaño de la página o se convierte a EPUB.
 
-En el siglo XIX, con la publicidad y el cartel, surgen letras de remates gruesos, tan robustos como las astas o casi. En español se llaman egipcias, mecanas o de remate en bloque. La Clarendon, de 1845, une el remate grueso con una curva; la Rockwell, del siglo XX, los deja rectos y geométricos.
+Las soluciones están en el estilo: la sangría de primera línea se define en el párrafo; el centrado, con alineación; el espacio entre bloques, con espacio antes o después; y el salto entre capítulos, con un salto de página o con la propiedad del estilo que hace que comience en página nueva.
 
-El contraste es bajo, la presencia fuerte. Resisten bien impresiones difíciles y tamaños pequeños cuando tienen diseño abierto, y por eso algunas variantes se usan en prensa y en manuales. Para una novela entera, muchas resultan pesadas. Para títulos de un manual de oficios pueden dar solidez sin estridencia.
+### Qué define un buen estilo de cuerpo
 
-### Palos secos: cuatro familias dentro de una
+El cuerpo es el estilo que más páginas ocupa, así que merece una decisión por cada propiedad. **Fuente y tamaño**: elige algo cómodo para trabajar; la tipografía final puede decidirse en la maquetación. **Interlineado**: define un valor y no lo compenses con líneas vacías. **Sangría de primera línea** o **espacio entre párrafos**: usa uno de los dos sistemas, no ambos, porque los dos marcan la separación y juntos se ven redundantes. **Alineación**: justificar o alinear a la izquierda afecta los huecos entre palabras; para un manuscrito de trabajo, la alineación izquierda suele leerse bien. **Idioma**: si el estilo declara español, el corrector ortográfico y la partición de palabras funcionan como esperas, y las exportaciones pueden conservar esa información, que ayuda a un lector de pantalla a pronunciar.
 
-«Palo seco» o «sin serifa» reúne letras muy distintas. Meterlas en un solo saco es el error más frecuente.
+El idioma merece atención aparte. Si tu libro incluye pasajes en otra lengua, márcalos en esa lengua. Un párrafo en inglés leído con voz española resulta casi incomprensible para quien depende de la lectura en voz alta.
 
-Las **grotescas** son las primeras, del siglo XIX y comienzos del XX; la Akzidenz-Grotesk es un ejemplo conocido. Tienen irregularidades, algo de contraste y carácter. Las **neogrotescas**, difundidas a mediados del siglo XX con la Helvetica y la Univers, ambas presentadas en 1957, buscan uniformidad y neutralidad; sus terminales tienden a cerrarse horizontalmente, y por eso las aberturas son estrechas. Las **geométricas**, como la Futura, de la década de 1920, parten de círculos, triángulos y rectas: la «o» es casi un círculo. Las **humanistas** toman proporciones de la romana y la escritura, con aberturas amplias; Gill Sans y Frutiger son ejemplos.
+### Control de líneas y saltos
 
-![Cuatro cuadrantes que describen las letras sin remates grotescas, neogrotescas, geométricas y humanistas](../../../assets/diagramas/clases/25-02-3.svg)
+Los estilos de párrafo también gobiernan la relación con la página. Puedes pedir que un título **se mantenga con el siguiente**, para que no quede solo al pie; que un párrafo no se parta; o que se evite la línea suelta al principio o al final de una página, lo que se llama control de viudas y huérfanas, con nombres que varían según la tradición. Puedes indicar que un capítulo empiece en página nueva.
 
-El cuadrante ordena los cuatro grupos por su lógica de construcción. La conclusión editorial es que «ponlo en palo seco» no es una instrucción suficiente: una geométrica y una humanista producen textos muy distintos. La figura no vale como frontera exacta, pues muchas familias contemporáneas mezclan un esqueleto neogrotesco con aberturas humanistas.
+Si en lugar de eso empujas el texto con varias pulsaciones de Intro, el arreglo dura hasta la siguiente corrección. Añades dos líneas arriba y el título aparece a mitad de la página, con un hueco antes. La regla es declarar la intención en el estilo y dejar que el programa calcule.
 
-Para texto largo, los palos secos humanistas suelen comportarse mejor que las geométricas, cuyas formas casi idénticas pueden confundirse: la «a» de un solo piso de ciertas geométricas se parece a la «o», y la «I» mayúscula se confunde con la «l» en muchas neogrotescas. Haz la prueba con «Illes» o «1lI».
+### Secciones, encabezados de página y numeración
 
-### Góticas
+Un documento puede dividirse en **secciones** para que partes distintas tengan márgenes, orientación, numeración o encabezados propios. Se usa, por ejemplo, cuando las páginas preliminares van con números romanos y el cuerpo empieza en uno. Es una función potente y una fuente de confusión, porque los encabezados de una sección suelen vincularse con la anterior hasta que los desvinculas.
 
-Las letras góticas derivan de la escritura de la Europa medieval, y con una de ellas, la textura, se compuso la Biblia asociada a Gutenberg a mediados del siglo XV. Hay variantes: la **textura**, angulosa y apretada; la **rotunda**, más redonda, difundida en el sur de Europa; la **bastarda** y la **fraktur**, con quiebros característicos.
+Para un manuscrito que irá a maquetación, menos es más. Numera las páginas, pon un encabezado sencillo si te lo piden y deja el diseño de folios y titulillos para la etapa de composición. Lo que construyas aquí probablemente se rehará allí.
 
-Hoy, en la mayoría de los libros en español, el lector no tiene hábito de leerlas y su uso se limita a portadas, cabeceras o citas visuales. Arrastran además asociaciones históricas y culturales concretas según el país, que conviene pensar antes de elegirlas por «antiguas».
+### Tablas
 
-### Manuscritas y de rotulación
+Una tabla es para datos que se leen por filas y columnas. Marca su primera fila como encabezado para que se repita si salta de página y para que la información de qué es cada columna viaje con el archivo. Evita usar tablas como recurso para colocar cosas en la página: un lector de pantalla las anuncia como tablas y la conversión a EPUB puede deformarlas. Evita también las celdas combinadas cuando no sean imprescindibles.
 
-Las **manuscritas** imitan la escritura a mano: desde la caligrafía formal inglesa, con grandes lazos, hasta el trazo informal de rotulador. Las de **rotulación** o de fantasía imitan carteles, brochas, plantillas o cualquier efecto expresivo. Se llaman a veces letras de exhibición porque están pensadas para verse grandes y en pocas palabras.
+### Buscar y reemplazar con criterio
 
-Úsalas en cubiertas o títulos cuando aporten algo al sentido del libro. No las compongas en mayúsculas si imitan la escritura ligada: las mayúsculas caligráficas seguidas rara vez se entienden. Y comprueba los signos, porque muchas de fantasía carecen de tildes o de signos de apertura, lo que en español las descarta.
+La herramienta de buscar y reemplazar es la más útil para limpiar y la más peligrosa. Puede buscar texto, marcas especiales como tabulaciones o saltos, y también formato: por ejemplo, todo lo que esté en cursiva aplicada a mano, para asignarle un estilo de carácter sin perder ninguna.
 
-### Híbridos, reinterpretaciones y otras escrituras
+Tres hábitos te protegen. Trabaja sobre una copia. Antes de reemplazar todo, usa «buscar siguiente» sobre varios casos para ver qué atrapas. Y anota cuántos reemplazos hizo el programa: si esperabas treinta y dijo cuatrocientos, deshaz y piensa.
 
-Buena parte de las letras actuales toman un rasgo de aquí y otro de allá. Hay romanas con remates de bloque y eje inclinado, palos secos con contraste de didona, familias que incluyen versión con y sin remates sobre el mismo esqueleto. En estos casos escribe la categoría más cercana y los rasgos que se desvían. Decir «híbrida entre transicional y egipcia: eje casi vertical, remates gruesos con enlace» es una respuesta excelente, no un fracaso.
+Hay un caso delicado en español: las comillas, las rayas y los signos de apertura. Convertir guiones en rayas de diálogo con un reemplazo ciego puede transformar palabras compuestas y rangos de números. Busca el patrón concreto, como un guion al inicio de párrafo, y revisa.
 
-Además, estas categorías nacieron para la escritura latina. Las tradiciones árabe, china, japonesa, hebrea, griega o cirílica tienen sus propias historias y vocabularios. Aplicarles «garalda» sería, como mínimo, engañoso.
+### Cambios rastreados y comentarios
 
-### Letras testigo: dónde mirar primero
+Los estilos conviven con el **control de cambios**, que registra inserciones, borrados y cambios de formato para que otra persona los acepte o rechace. Antes de limpiar un documento grande, decide si el control está activado. Limpiar con él activado produce cientos de marcas de formato que entierran las correcciones de verdad. Una práctica sana es limpiar y estructurar antes de enviar a corrección, aceptar esa versión como punto de partida y activar el control a partir de ahí.
 
-No todas las letras delatan por igual. Algunas concentran los rasgos y conviene mirarlas siempre. La «a» minúscula puede tener dos pisos, con un gancho superior y una panza, o uno solo, como la que aprendemos a escribir en la escuela. La «g» puede ser de dos pisos, con un lazo inferior cerrado, o de uno, con una cola abierta. La «e» te muestra la inclinación de la barra y la abertura. La «R» enseña cómo sale la pierna: recta, curva, desde el asta o desde la panza. La «Q» suele ser el capricho del diseñador.
+Antes de compartir, revisa que no viajen comentarios privados ni cambios antiguos. Ocultar las marcas en la pantalla no las elimina del archivo: hay que aceptarlas o rechazarlas, y borrar los comentarios, o quien lo abra podrá verlos.
 
-Las cifras también ayudan. El «1» puede llevar base o no, el «6» y el «9» pueden cerrarse casi del todo y el «3» puede tener la parte superior plana. Y las mayúsculas «M» y «W» revelan si los trazos exteriores son verticales o abiertos, y si la forma es estrecha o ancha.
+### Proteger el trabajo
 
-Estas letras testigo sirven para dos tareas distintas. Para clasificar, porque reúnen eje, terminales y construcción en poco espacio. Y para distinguir dos fuentes muy parecidas, que es lo que necesitas cuando alguien te entrega un PDF antiguo y te pide «la misma letra». El contraejemplo es mirar solo la «l» o la «o» de un palo seco neogrotesco: casi todas se parecen, y con esas dos letras no se puede concluir nada.
+Un documento largo puede dañarse. Activa el guardado automático si tu entorno lo permite, conserva versiones numeradas en los hitos y guarda una copia fuera del equipo. El historial de versiones de los servicios en la nube ayuda, pero tiene sus propios límites de conservación; no lo des por eterno. La clase Copias de seguridad y gestión de archivos desarrolla la estrategia completa.
 
-### La cursiva y los pesos también se miran
+Si un documento empieza a comportarse de forma extraña, con estilos que saltan o listas que no obedecen, una salida es guardar una copia, pegar el contenido por partes en un documento nuevo basado en tu plantilla y aplicar estilos. Compara recuentos al terminar.
 
-Una clasificación suele hacerse sobre la redonda, pero el libro no usa solo la redonda. La cursiva de una garalda acostumbra a ser claramente caligráfica, con letras ligadas al gesto y algo más estrechas. La cursiva de muchas geométricas y neogrotescas es en realidad una oblicua: la misma letra inclinada con correcciones. La de un palo seco humanista suele quedar en un punto intermedio, con formas propias en la «a», la «f» o la «e».
+### La limpieza paso a paso
 
-Importa porque en narrativa y ensayo la cursiva trabaja mucho: títulos de obras, palabras extranjeras, pensamientos de un personaje, énfasis. Una cursiva demasiado parecida a la redonda no marca la diferencia; una demasiado ornamentada rompe la mancha. Cuando clasifiques una familia para texto, compón una frase con dos o tres palabras en cursiva y mírala a tamaño real.
+![Secuencia de cinco pasos para convertir un documento con formato manual en uno con estilos, verificando que no se pierda contenido](../../../assets/diagramas/clases/25-02-3.svg)
 
-Algo semejante ocurre con los pesos. Al engrosarse, una didona acentúa el contraste, porque el fino casi no crece. Una egipcia en negra puede cerrar sus contraformas. La categoría te anticipa dónde mirar, pero cada peso debe probarse.
+La secuencia muestra que limpiar no empieza reemplazando, sino protegiendo el original y mirando lo que hay. La conclusión es que verificar contra el original es parte del trabajo y no un extra: sin recuentos no sabes si perdiste un párrafo. Deja de valer si el documento tiene cambios rastreados sin resolver, objetos complejos o cuadros de texto flotantes; en esos casos hay pasos previos, como decidir qué hacer con cada cambio o mover el texto de los cuadros al flujo principal, donde los estilos y el mapa pueden verlo.
 
-### De la categoría al uso editorial
+### Listas automáticas
 
-Ninguna categoría dicta un uso. Pero puedes razonar así. Para leer muchas páginas seguidas interesa una mancha regular, formas conocidas y distinguibles y finos que sobrevivan a la impresión: muchas garaldas y transicionales cumplen, y también ciertos palos secos humanistas. Para un manual con varios niveles de información, un apartado de advertencias y tablas, interesa una familia con muchos pesos y cifras tabulares, sea cual sea su categoría. Para una portada interesa carácter y legibilidad en miniatura.
+Una lista numerada creada con las herramientas del programa sabe que es una lista. Si insertas un elemento, renumera. Si escribes «1.», «2.» a mano, tendrás que rehacer la numeración y el lector de pantalla no sabrá que es una lista. Las listas de varios niveles se configuran aparte y suelen ser el lugar donde los documentos se desordenan: define una para tu libro y úsala, en lugar de crear formatos distintos en cada capítulo.
 
-La decisión tiene consecuencias. Una didona en la portada de una colección obliga a un papel y una impresión de cubierta que respeten los finos. Una egipcia pesada en títulos puede pedir más espacio alrededor. Una manuscrita en la cubierta puede no tener cursiva ni tildes para la contraportada, y habrá que acompañarla con otra familia.
+Comprueba que la numeración **reinicie** donde debe. Una lista que sigue desde la del capítulo anterior es un fallo corriente.
 
-### Ejemplo y contraejemplo de pedido
+### Notas al pie y finales
 
-Ejemplo: «Para la colección de narrativa busco una romana de texto de eje inclinado y contraste moderado, del tipo garalda, con cursiva dibujada, versalitas verdaderas, cifras de estilo antiguo y signos para español y portugués. Se imprimirá en papel ahuesado, formato pequeño».
+Las notas automáticas se insertan desde la sección de referencias del programa. El número se coloca en el texto, el contenido va al pie de la página o al final, y la numeración se recalcula al insertar o borrar. Puedes decidir si reinicia por capítulo, en función de cómo dividas el documento.
 
-Contraejemplo: «Quiero una letra elegante y moderna». «Elegante» puede ser una didona; «moderna», un palo seco geométrico, o precisamente la didona, porque en la tradición anglosajona se llamó *modern* a ese grupo. La misma palabra apunta a cosas opuestas.
+Las notas escritas a mano, con un superíndice y un texto pegado al final, no se actualizan, se separan de su referencia al maquetar y no se enlazan en digital. Reemplázalas una por una, comprobando cada correspondencia.
+
+### Pies, figuras y referencias cruzadas
+
+Word permite insertar un **título** o rótulo a una figura o tabla, que se numera solo, y hacer **referencias cruzadas** que remiten a él. «Véase la figura 4» escrito a mano queda mal cuando insertas una figura antes. La referencia cruzada se actualiza, aunque normalmente hay que **actualizar los campos** antes de entregar; si no, puede mostrar un número antiguo o un mensaje de error.
+
+Añade **texto alternativo** a las imágenes que transmiten información. Describe lo que la imagen aporta, no «imagen de». Las imágenes decorativas pueden marcarse como tales si tu versión lo permite.
+
+### Plantillas
+
+Una **plantilla** es un documento que guarda estilos, márgenes y ajustes para crear otros iguales. Sirve para series de libros y para que dos personas usen los mismos nombres. Si la correctora y la maquetación esperan ciertos nombres de estilo, acuérdalos y ponlos en la plantilla. Una lista de diez nombres bien definidos vale más que cuarenta estilos a medio usar.
+
+Cuidado al pegar texto desde otro documento o desde la web: puede traer sus estilos y crear duplicados como «Cuerpo1» o fuentes ajenas. Pega conservando solo el texto y aplica tu estilo.
+
+### Nombrar los estilos
+
+El nombre de un estilo es un mensaje para quien venga después: la correctora, la maquetadora o tú dentro de un año. Nombra por **función**, no por aspecto. «Cita» sigue siendo verdad cuando cambies la sangría; «Cursiva sangrada 11» deja de serlo al primer cambio de diseño. Usa nombres cortos, sin variantes casi iguales, y anota en una tabla para qué sirve cada uno y cuándo no usarlo.
+
+| Estilo | Para qué | Cuándo no |
+| --- | --- | --- |
+| Título 1 | Inicio de capítulo o ensayo | Para resaltar una frase |
+| Primer párrafo | El que sigue a un título o a un corte | En medio de un apartado |
+| Cuerpo | Texto corriente | Citas largas y listas |
+| Cita | Cita extensa en bloque | Diálogo de una novela |
+| Separador de escena | Marca de cambio de escena | Como adorno entre párrafos |
+| Obra | Título de libro o película dentro del texto | Énfasis de una palabra |
+
+El separador de escena merece una nota. En muchas novelas un cambio de escena se marca con una línea en blanco o con un signo. Si usas solo un párrafo vacío, la marca puede desaparecer al maquetar o al convertir, sobre todo si cae al final de una página. Un estilo propio con un signo visible hace que la intención sobreviva.
+
+Acuerda además qué pasa con lo que no encaja. Si aparece una carta dentro de un capítulo o un mensaje de teléfono, no improvises formato directo: crea un estilo, ponle nombre y añádelo a la tabla. Así la excepción queda declarada y todas sus apariciones pueden tratarse juntas.
+
+### Entregar y verificar
+
+Antes de enviar: actualiza el índice y los campos; busca dobles espacios y tabulaciones; revisa el mapa; comprueba que no queden comentarios ni cambios sin aceptar que no quieras compartir; y revisa los metadatos del archivo, que pueden contener tu nombre o rutas. Guarda una copia con número de versión.
+
+El formato de entrega habitual es DOCX. Si vas a enviar PDF para lectura, comprueba las fuentes y que los enlaces funcionen. Cada destino puede pedir algo distinto.
 
 ## Ejemplo guiado
 
-El caso es ficticio. Benjamín tiene que describir las tres líneas del catálogo de la editorial imaginaria «Puerto Menor».
+Volvemos a Santiago. Todo es ficticio.
 
-**Paso 1: separar función de gusto.** Escribe para cada línea cuántas páginas suele tener, qué contiene y quién la lee. Narrativa: libros de 150 a 300 páginas de prosa continua. Manuales: pasos numerados, advertencias, tablas de medidas, lectura salteada con el libro abierto sobre una mesa de trabajo. Poesía joven: pocas palabras por página, blancos amplios, cubiertas expresivas.
+### Paso 1: duplicar
 
-**Paso 2: mirar muestras sin nombres.** Pide a la diseñadora seis muestras identificadas solo con letras, de la A a la F, compuestas con la misma frase ficticia:
+Copia el manuscrito como `huertos-original.docx` y trabaja en `huertos-v02.docx`. Anota el recuento de palabras y el número de notas.
 
-> Ajusta la llave hasta oír el primer chasquido; no fuerces la rosca ni 1 vuelta más.
+### Paso 2: mirar
 
-**Paso 3: clasificar.** Escribe sus observaciones antes de conocer los nombres. Muestra A: remates con curva, eje inclinado, contraste moderado, «e» de barra horizontal; propone garalda. Muestra B: sin remates, aberturas amplias, trazos casi uniformes; propone palo seco humanista. Muestra C: remates gruesos, contraste bajo; egipcia. Muestra D: contraste extremo, eje vertical; didona. Muestra E: sin remates, «o» circular, «a» de un piso; geométrica. Muestra F: remates finos y planos, eje casi vertical; transicional, con duda porque los remates están algo reforzados.
+Muestra las marcas. Un fragmento, antes, se veía así (representado aquí con texto):
 
-**Paso 4: probar en el contexto.** En el manual, imprime las muestras B, C y E a 9,5 puntos y las mira a la distancia de quien trabaja de pie, unos 60 centímetros. En su prueba casera, la geométrica confunde «a» y «o»; la egipcia se ve bien pero ocupa más; la humanista aguanta. Es una observación suya, no un estudio.
+> &emsp;Capitulo 3 escrito centrado con espacios y en letra 18
+>
+> &emsp;Tabulación, luego: «Los niños riegan los lunes.¹»
+>
+> &emsp;Párrafo vacío
 
-**Paso 5: redactar el pedido, antes y después.**
+### Paso 3: estilos
 
-Antes: «Para los manuales, algo claro y que se vea actual. Para la poesía, algo especial».
+Define «Título 1» para capítulos, con página nueva; «Primer párrafo» sin sangría; «Cuerpo» con sangría de primera línea; «Cita»; y «Pie». Configura que a Título 1 le siga Primer párrafo y a este le siga Cuerpo.
 
-Después: «Manuales: palo seco humanista con al menos regular, cursiva, seminegrita y negrita, cifras tabulares y distinción clara entre 1, l e I. Títulos en una egipcia o en los pesos fuertes de la misma familia; quiero ver ambas opciones. Poesía: texto en romana con cursiva dibujada; para la cubierta se admite manuscrita o de rotulación si tiene tildes, eñe y signos de apertura. Narrativa: garalda, probada en papel ahuesado».
+### Paso 4: aplicar
 
-**Paso 6: registrar la duda.** Benjamín anota que la muestra F podría clasificarse como híbrida y que no la descartará por ello: lo que importa es cómo se comporta. Cuando recibe los nombres, comprueba la ficha del diseñador o de la fundición y corrige una de sus atribuciones. Deja constancia de la corrección, porque le enseña qué rasgo miró mal.
+Asigna primero los capítulos y revisa el mapa: aparecen once de doce. El que falta estaba escrito como texto en negrita. Lo corrige. Después aplica el cuerpo y busca las excepciones.
 
-**La ficha de una muestra.** Este es el formato que usará para las seis:
+### Paso 5: limpiar
 
-| Campo | Contenido de ejemplo |
-| --- | --- |
-| Muestra | A |
-| Categoría propuesta | Romana garalda |
-| Rasgos | Eje inclinado; contraste moderado; remates con enlace; barra de «e» horizontal |
-| Dudas | Altura de x mayor de lo habitual en el grupo |
-| Uso probable | Texto de narrativa, sujeto a prueba en papel |
+Con buscar y reemplazar elimina tabulaciones al inicio y dobles espacios, repitiendo hasta que no quede ninguno. Antes de usar un reemplazo global, mira algunos casos: un doble espacio dentro de una tabla de ejemplo podría tener sentido, y un reemplazo ciego lo rompería.
 
-### Segundo caso: sustituir una letra que no puedes usar
+### Paso 6: notas
 
-Este caso también es inventado. La editorial hereda un manual compuesto hace años en una fuente de la que no conserva licencia ni archivos. Hay que reimprimirlo con correcciones. Benjamín tiene tres opciones: adquirir la licencia de la misma familia, buscar una alternativa del mismo grupo o rediseñar el libro.
+Reinserta las veintitrés notas como automáticas. Al terminar, el número coincide con el original.
 
-Primero identifica sobre una fotocopia ampliada los rasgos que definen la letra original: sin remates, «a» de dos pisos, aberturas amplias, «R» de pierna recta, cifras de caja alta. La sitúa entre los palos secos humanistas. Después reúne dos candidatas del mismo grupo y compone la misma página original con cada una, sin cambiar la caja.
+### Paso 7: comprobar
 
-El resultado le enseña que la categoría no garantiza la equivalencia. La primera candidata es más ancha y el texto de varias páginas se corre, de modo que las referencias del índice dejarían de coincidir. La segunda conserva casi las mismas líneas, pero su «1» no se distingue bien de la «l», un problema serio en un manual lleno de medidas y códigos de piezas.
+Inserta la tabla de contenido, revisa que los doce capítulos estén y compara recuentos. Después cambia la sangría del estilo Cuerpo: todos los párrafos cambian a la vez. Esa es la prueba de que el documento ya está construido y no solo pintado.
 
-La nota final dice: «Recomendamos licenciar la familia original si el presupuesto lo permite. Si no, la candidata dos con la variante de 1 con base, previa comprobación de que la fuente la incluye; en cualquier caso habrá que revisar paginación e índice». Fíjate en lo que hace la clasificación aquí: reduce la búsqueda de cientos de opciones a dos. La decisión la toman la prueba de página, la licencia y el uso real del manual.
+El mapa final, en texto, queda así:
+
+> Preparar el terreno
+>
+> &emsp;Elegir el lugar
+>
+> &emsp;Medir la luz
+>
+> Sembrar con la clase
+
+### Segundo caso: un libro de ensayos con muchas citas
+
+Valentina Ferreira, inventada, reúne doce ensayos sobre ciudad y memoria. Cada uno fue escrito en un momento distinto, con su propia costumbre: uno usa citas en cursiva, otro las sangra con tabulaciones, un tercero las pone entre comillas dentro del párrafo.
+
+Su problema no es limpiar, sino **decidir**. Define una regla: las citas breves van dentro del párrafo entre comillas angulares; las largas, en párrafo aparte con el estilo «Cita», sin comillas y con la referencia en nota. Define «Cita» basado en «Cuerpo», con sangría a ambos lados y sin sangría de primera línea, y un estilo de carácter para títulos de obras.
+
+Al aplicarlo descubre que dos ensayos citan la misma fuente con datos distintos. El estilo no resuelve eso, pero al homogeneizar lo hizo visible, porque las notas quedaron una junto a otra. Anota la duda para verificarla en la fuente. También decide que cada ensayo empiece en página nueva desde el estilo de «Título 1», y que las notas reinicien en cada ensayo, para lo que divide el documento en secciones.
+
+El resultado sirve a la correctora, que recibe doce textos con las mismas reglas, y a la maquetadora, que puede asignar un diseño a cada nombre de estilo sin interpretar intenciones.
+
+### Comprobar la exportación
+
+El ejemplo termina con un paso que se suele omitir: mirar qué pasa al salir del programa. Santiago exporta a PDF y revisa que los marcadores de navegación reflejen los capítulos, si su versión ofrece crearlos a partir de los encabezados. Después guarda una copia en otro formato que su editorial acepte y la abre en otro programa. Comprueba cuatro cosas: que las notas siguen enlazadas, que la tabla conserva su fila de encabezado, que la imagen mantiene el texto alternativo y que las comillas, las eñes y las rayas no cambiaron.
+
+No todas las exportaciones conservan todo, y el comportamiento cambia entre versiones. Por eso no basta con confiar en que «tiene estilos»: el criterio es lo que aparece en el archivo entregado. Si algo se pierde, decide si se corrige en el origen, en el destino o si se informa a quien lo recibe, y anótalo.
 
 ## Práctica
 
-**Materiales.** Un catálogo de muestras de fundiciones o de un repositorio de fuentes con licencia clara, un procesador de texto o maquetador, una impresora, tres libros de tu casa y una lupa.
+**Taller: documento con estilos.** Tiempo orientativo: dos horas. Materiales: el texto de prueba de dos mil palabras y un procesador de texto con estilos.
 
-**Tiempo estimado.** Unas dos horas.
-
-**Paso 1 (15 minutos).** Reúne seis tipografías que te parezcan distintas. Procura incluir al menos dos romanas, dos palos secos, una egipcia y una manuscrita, gótica o de rotulación. Anota procedencia y licencia.
-
-**Paso 2 (20 minutos).** Compón con todas la misma frase, escrita por ti, que contenga «a, e, g, R, Q, 1, l, I, ¿, ñ, é». Hazlo a 48 puntos y a 10 puntos.
-
-**Paso 3 (35 minutos).** Con la muestra grande, responde para cada una las preguntas de la primera figura. Escribe al menos tres rasgos observables antes de proponer la categoría.
-
-**Paso 4 (20 minutos).** Con la muestra pequeña, anota qué cambia: qué rasgos se pierden, qué signos se confunden, cuál parece mayor.
-
-**Paso 5 (15 minutos).** Ahora sí, consulta la descripción que ofrece cada fundición o autor y compara con tu propuesta. Si discrepan, escribe cuál rasgo pesó en cada caso. No asumas que la ficha comercial tiene la última palabra.
-
-**Paso 6 (15 minutos).** Busca en tus tres libros la letra de texto y clasifícala. Si el libro indica en los créditos qué tipografía usa, contrástalo.
-
-**Entregable.** Un documento llamado `seis-muestras-clasificadas` con las seis fichas, las muestras impresas fotografiadas o el PDF, y un párrafo final sobre el caso más dudoso.
+1. (10 minutos) Guarda una copia y anota palabras, notas e imágenes.
+2. (20 minutos) Define en `plantilla.dotx`, o en el formato de tu programa, al menos seis estilos de párrafo y dos de carácter.
+3. (30 minutos) Aplícalos a todo el texto y muestra las marcas para quitar residuos.
+4. (20 minutos) Añade notas automáticas, una tabla con encabezado, una imagen con texto alternativo y rótulo, y una referencia cruzada.
+5. (15 minutos) Inserta la tabla de contenido y actualiza campos.
+6. (15 minutos) Modifica una propiedad de un estilo y confirma que cambia en todo.
+7. (10 minutos) Exporta `mapa-encabezados.md` con la lista de niveles y guarda `prueba-estilos.docx`.
 
 ## Ejercicios
 
-**Ejercicio 1. Con o sin remates y algo más.** Toma diez letreros o cubiertas que tengas a mano y sepáralos en tres montones: con remates, sin remates y otros. *Criterio de aceptación:* cada uno fotografiado y con un rasgo que justifique el montón. *Pista:* las terminales engrosadas de algunos palos secos no son remates.
+### 1. Cambiar de una vez
 
-**Ejercicio 2. Ordenar por eje.** Entre una humanista, una garalda, una transicional y una didona, ordénalas de eje más inclinado a más vertical mirando la «o». *Criterio:* dibujas el eje sobre cada «o». *Solución comentada:* el orden esperado es el que acabas de leer, con humanista y garalda próximas; la barra de la «e» ayuda a separarlas.
+Modifica la sangría de todos los párrafos mediante el estilo.
 
-**Ejercicio 3. Desenmascarar al palo seco.** Elige tres palos secos y decide si son neogrotescos, geométricos o humanistas. *Criterio:* miras aberturas, forma de la «o» y «a», y la «R». *Pista:* tapa la mitad derecha de la «c» y observa cuánto se cierra.
+**Criterio de aceptación:** un solo cambio afecta a todo el cuerpo y los párrafos sin sangría siguen así. **Pista:** si alguno no cambia, tiene formato directo u otro estilo.
 
-**Ejercicio 4. Híbrido.** Encuentra una letra que no encaje y descríbela en tres líneas sin forzar etiqueta. *Criterio:* la descripción permitiría a otra persona reconocerla entre varias. *Solución comentada:* combina la categoría más próxima con los rasgos que se apartan.
+### 2. Reparar el mapa
 
-**Ejercicio 5. Traducir un deseo.** Un autor ficticio pide «una letra como de máquina de escribir, pero que no canse». Redacta dos preguntas para él y dos opciones. *Criterio:* distingues las letras monoespaciadas, en las que todos los caracteres tienen el mismo ancho, de las egipcias con aire de máquina pero anchos proporcionales. *Pista:* pregunta si quiere el efecto en todo el libro o solo en las cartas reproducidas.
+Un documento tiene un título de nivel 3 justo después de un nivel 1. Corrígelo.
 
-**Ejercicio 6. Coherencia de colección.** Define en ocho líneas qué puede variar y qué no entre los libros de una colección ficticia. *Criterio:* fijas categoría o familia de texto, y dejas margen razonado para cubiertas.
+**Criterio de aceptación:** la jerarquía no salta niveles y el aspecto se ajusta sin cambiar el nivel. **Solución comentada:** el nivel expresa estructura; el tamaño se define en el estilo.
+
+### 3. Notas
+
+Convierte cinco notas manuales en automáticas.
+
+**Criterio de aceptación:** al insertar una nueva entre ellas, la numeración se actualiza sola y cada nota conserva su texto.
+
+### 4. Limpieza
+
+Un capítulo usa tabulaciones y líneas vacías. Límpialo.
+
+**Criterio de aceptación:** no quedan tabulaciones de sangría ni párrafos vacíos como separación y el recuento de palabras no cambió. **Pista:** compara antes y después.
+
+### 5. Estilo de carácter
+
+Define un estilo para títulos de obras y otro para extranjerismos y aplícalos.
+
+**Criterio de aceptación:** cambiar uno no afecta al otro. **Solución comentada:** esa independencia es la razón de tener dos nombres.
+
+### 6. Entrega
+
+Prepara una lista de diez comprobaciones antes de enviar tu documento.
+
+**Criterio de aceptación:** cada punto se puede verificar e incluye campos, cambios rastreados y metadatos.
+
+### 7. Citas homogéneas
+
+Toma tres citas con tres formatos distintos y unifícalas con una regla escrita.
+
+**Criterio de aceptación:** la regla distingue citas breves y largas, se aplica con estilos y no queda formato directo. **Pista:** define primero la regla y luego el estilo.
+
+### 8. Documento enfermo
+
+Recibe o crea un documento con listas desordenadas y estilos duplicados, y reconstrúyelo sobre tu plantilla.
+
+**Criterio de aceptación:** los recuentos coinciden, no quedan duplicados y las listas reinician donde deben. **Solución comentada:** pegar solo texto y aplicar estilos es más lento al principio y más seguro que intentar reparar cada duplicado.
+
+### 9. Tabla de estilos
+
+Escribe la tabla de estilos de tu libro, con función y casos en que no se usan.
+
+**Criterio de aceptación:** cada nombre describe una función, no un aspecto, y otra persona puede etiquetar una página de tu texto usando solo la tabla. **Pista:** si duda entre dos nombres, la definición necesita un ejemplo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Clasificar por el nombre de la fuente | Se confunde marca con forma | Mirar rasgos en grande antes de leer el nombre |
-| Llamar «sin serifa» a todo lo liso y detenerse ahí | Se ignoran los cuatro grupos | Revisar aberturas, «o», «a» y contraste |
-| Didona ilegible en las notas | Versión de titular en cuerpo pequeño | Usar tamaño óptico de texto u otra familia |
-| Pedido «moderno» o «clásico» sin más | Adjetivos ambiguos | Añadir rasgos, función y restricciones |
-| Manuscrita en mayúsculas ilegibles | Se usa fuera de su diseño | Usar caja mixta o cambiar de letra |
-| Cubierta con signos sustituidos | Letra de fantasía sin tildes | Probar el texto real antes de diseñar |
+| El índice no muestra capítulos | Títulos hechos con negrita manual | Aplicar estilos de encabezado |
+| Cambiar el estilo no tiene efecto | Formato directo encima | Borrar el formato directo y reaplicar |
+| Todo cambió al tocar Normal | Herencia | Usar un estilo propio para el cuerpo |
+| Sangrías desiguales | Tabulaciones y espacios | Sangría definida en el estilo |
+| Numeración que no reinicia | Listas mal encadenadas | Configurar reinicio en la lista |
+| Estilos duplicados | Pegado desde otra fuente | Pegar solo texto y aplicar estilo |
+| «Error: origen de la referencia no encontrado» | Referencia a un elemento borrado | Rehacerla y actualizar campos |
 
-El más grave es convertir la clasificación en receta: «novela, garalda; manual, palo seco». Las asociaciones habituales orientan las primeras pruebas, pero la decisión depende de la fuente concreta, del formato, del papel, del público y de la impresión. Hay novelas muy bien compuestas en palo seco y manuales excelentes con remates.
-
-El segundo es discutir horas sobre si una letra es transicional o garalda. Si ambas partes ven los mismos rasgos y el uso está claro, la etiqueta es secundaria.
+El más dañino es la mezcla: documentos que usan estilos a medias, con formato directo encima. Parecen ordenados y se comportan como los manuales, lo que confunde a quien recibe el archivo. El segundo es limpiar sin copia: un reemplazo global equivocado puede unir párrafos o borrar texto, y sin duplicado no hay vuelta.
 
 ## Autoevaluación
 
-**1. ¿Qué rasgos te hacen pensar en una romana humanista?**
+1. ¿Qué información añade un estilo que el formato directo no tiene?
 
 <details><summary>Respuesta</summary>
 
-Eje claramente inclinado, contraste bajo o moderado, remates enlazados y robustos y, muy a menudo, la barra de la «e» inclinada.
+La función del texto, expresada en un nombre que el programa puede usar para índice, navegación, conversión y cambios globales.
 
 </details>
 
-**2. ¿En qué se diferencia una garalda de una didona?**
+2. ¿Cuándo conviene un estilo de carácter?
 
 <details><summary>Respuesta</summary>
 
-La garalda tiene eje inclinado, contraste moderado y remates con enlace curvo. La didona tiene eje vertical, contraste extremo y remates finos y rectos.
+Cuando varias razones comparten aspecto y quieres poder tratarlas por separado, o cuando un destino necesita distinguirlas.
 
 </details>
 
-**3. ¿Por qué una fuente reciente puede llamarse garalda?**
+3. ¿Por qué no saltar niveles de encabezado?
 
 <details><summary>Respuesta</summary>
 
-Porque la categoría describe rasgos formales asociados históricamente a un grupo, no la fecha en que se dibujó esa fuente.
+Porque la jerarquía comunica estructura a personas y programas; un salto confunde el índice y la navegación.
 
 </details>
 
-**4. Te piden «palo seco» para un libro de texto largo. ¿Qué preguntas o propones?**
+4. ¿Cómo diagnosticas un párrafo que no cambia al modificar el estilo?
 
 <details><summary>Respuesta</summary>
 
-Qué grupo: propondría comparar al menos un humanista con un neogrotesco, probando aberturas, confusión entre 1, l e I, cursiva y cifras. «Palo seco» abarca diseños con comportamientos muy distintos.
+Comprobando si tiene formato directo, qué estilo tiene realmente y de cuál hereda.
 
 </details>
 
-**5. ¿Qué caracteriza a las egipcias y dónde pueden servir?**
+5. ¿Qué ventaja tiene la referencia cruzada?
 
 <details><summary>Respuesta</summary>
 
-Remates gruesos y bajo contraste. Dan presencia; algunas sirven en títulos, manuales y prensa. En texto muy largo pueden resultar pesadas, según el diseño.
+El número se actualiza con el documento; hay que actualizar campos antes de entregar.
 
 </details>
 
-**6. ¿Por qué hay que probar los signos de una letra de rotulación?**
+6. ¿Cómo separas capítulos sin párrafos vacíos?
 
 <details><summary>Respuesta</summary>
 
-Porque muchas solo incluyen un repertorio básico y carecen de tildes, eñe o signos de apertura, lo que en español produce huecos o sustituciones.
+Con salto de página o con la propiedad del estilo que empieza en página nueva y con espaciado definido.
 
 </details>
 
-**7. ¿Qué haces cuando una letra no encaja en ninguna categoría?**
+7. ¿Qué revisas antes de enviar un documento?
 
 <details><summary>Respuesta</summary>
 
-Indicar la más cercana si ayuda y describir los rasgos que se desvían. Admitir la duda es más útil que forzar la etiqueta.
+Mapa de encabezados, campos actualizados, comentarios y cambios, residuos manuales, metadatos y versión.
 
 </details>
 
-**8. ¿Se pueden aplicar estas categorías a la escritura árabe?**
+8. ¿Qué prueba demuestra que los estilos funcionan?
 
 <details><summary>Respuesta</summary>
 
-No sin más. Nacieron para la escritura latina; otras tradiciones tienen sus propias historias, estilos y términos.
+Cambiar una propiedad de un estilo y comprobar que todos los párrafos de ese tipo cambian y los demás no.
 
 </details>
 
@@ -326,79 +415,92 @@ No sin más. Nacieron para la escritura latina; otras tradiciones tienen sus pro
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Romana | Roman, serif | Letra con remates derivada de la tradición latina |
-| Humanista | Humanist, Venetian | Romana temprana de eje inclinado y gesto de pluma |
-| Garalda | Garalde, old style | Romana de tradición aldina y francesa del siglo XVI |
-| Transicional | Transitional | Romana intermedia, de eje casi vertical |
-| Didona | Didone | Romana de contraste extremo y eje vertical |
-| Egipcia | Slab serif | Letra de remates gruesos |
-| Palo seco | Sans serif | Letra sin remates |
-| Grotesca | Grotesque | Palo seco temprano de carácter irregular |
-| Geométrica | Geometric sans | Palo seco construido con formas simples |
-| Gótica | Blackletter | Letra derivada de la escritura medieval de trazos quebrados |
-| Manuscrita | Script | Letra que imita la escritura a mano |
-| Monoespaciada | Monospaced | Letra cuyos caracteres ocupan el mismo ancho |
-| Eje | Stress | Inclinación que une las zonas finas de las curvas |
+| Estilo de párrafo | Paragraph style | Propiedades con nombre aplicadas a un párrafo completo |
+| Estilo de carácter | Character style | Propiedades con nombre aplicadas a parte de un párrafo |
+| Formato directo | Direct formatting | Formato aplicado a mano sin nombre |
+| Herencia | Inheritance | Transmisión de propiedades de un estilo base a otro |
+| Panel de navegación | Navigation pane | Vista del mapa de encabezados |
+| Campo | Field | Contenido calculado por el programa, como números o índices |
+| Referencia cruzada | Cross-reference | Remisión automática a otro elemento del documento |
+| Plantilla | Template | Documento base con estilos y ajustes reutilizables |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son **seis muestras clasificadas con los rasgos que justifican cada categoría**.
+El artefacto es el documento de prueba con estilos limpios, notas automáticas y mapa de encabezados.
 
 Lista de verificación:
 
-- Hay seis tipografías claramente distintas, con procedencia anotada.
-- Cada una se muestra en grande y en cuerpo de texto.
-- Cada categoría se apoya en al menos tres rasgos observables.
-- Se declara al menos una duda o caso híbrido cuando exista.
-- El uso probable se formula como hipótesis a probar, no como regla.
+- Todos los párrafos tienen un estilo con función.
+- Los encabezados forman una jerarquía sin saltos.
+- No hay tabulaciones de sangría, dobles espacios ni párrafos vacíos de relleno.
+- Notas y listas son automáticas.
+- Imágenes con texto alternativo y tabla con encabezado.
+- Tabla de contenido actualizada.
+- Recuentos de palabras, notas e imágenes coinciden con el original.
+
+Rúbrica:
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Categorías asignadas por nombre o gusto, sin rasgos |
-| Suficiente | Seis clasificaciones plausibles con rasgos correctos |
-| Sólido | Además, compara en dos tamaños, contrasta con fuentes del diseñador y argumenta los desacuerdos |
+| Insuficiente | Aspecto correcto pero sin estilos o con notas manuales |
+| Suficiente | Estilos aplicados, notas automáticas y mapa coherente |
+| Sólido | Además, herencia deliberada, plantilla, texto alternativo y verificación de recuentos |
 
 ## Límites
 
-No estudias aquí la historia completa de la imprenta ni las biografías de sus tipógrafos; eso corresponde a la parte sobre historia del libro y de la edición. Las fechas se dan como orientación general. Los ejemplos de fuentes conocidas tienen versiones digitales diferentes según la fundición, y no todas comparten los mismos rasgos.
+La clase no cubre macros, combinación de correspondencia, maquetación avanzada ni todas las funciones de Word. Los nombres de los menús y algunas capacidades varían entre versiones de escritorio, web y móvil; comprueba la tuya en la documentación oficial. Un documento con buenos estilos no es un libro maquetado: la composición final puede hacerse en otro programa.
 
-Las herramientas de reconocimiento automático de letras, incluidas las basadas en inteligencia artificial, pueden equivocarse o devolver una fuente parecida como si fuera la exacta. Úsalas como pista, confirma con la muestra oficial y declara su uso.
+Las convenciones de sangría, numeración de notas y niveles cambian según la casa editorial y la lengua. La inteligencia artificial puede sugerir pasos, pero puede inventar menús que no existen; verifícalos y declara su uso. Sobre accesibilidad, los encabezados reales y el texto alternativo son una base, no una garantía: revisa el archivo final. Sobre derechos, no uses fuentes ni imágenes sin licencia.
 
-Sobre accesibilidad: la categoría no garantiza que una letra sirva a lectores con baja visión o dislexia. Existen letras promocionadas para esos públicos; no des por probada su ventaja sin evidencia y, sobre todo, pregunta a quienes van a leer. Sobre derechos: clasificar una letra no te autoriza a copiarla; las condiciones dependen de la licencia y de la ley aplicable, y esto no es asesoría legal.
+### ¿Puedo usar el botón de negrita?
 
-### Preguntas frecuentes
+Sí, para un énfasis puntual. Lo que no debe hacer el botón es fingir una estructura, como un título.
 
-**¿Tengo que aprenderme los nombres de memoria?** Ayuda conocerlos, pero lo valioso es reconocer los rasgos. Una tabla pegada junto al escritorio resuelve el resto.
+### ¿Y si la correctora devuelve el archivo con cambios?
 
-**¿«Moderna» significa actual?** En este contexto puede no significarlo: en la tradición anglosajona designaba las didonas. Evita la palabra o explícala.
+Revísalos con control de cambios y conserva los estilos. Ese trabajo se trata en Colaboración y control de cambios.
 
-**¿Puedo mezclar categorías en un libro?** Sí, y es habitual. Lo que importa es que el contraste sea claro y tenga una función, como verás en la clase siguiente sobre texto, títulos y notas.
+### ¿Debo maquetar el libro en Word?
 
-**¿Y si dos manuales clasifican la misma letra de manera distinta?** Es normal. Cada sistema traza las fronteras según su criterio. Anota qué sistema sigues, usa siempre el mismo dentro de un proyecto y acompaña la etiqueta con los rasgos. Así, quien use otro sistema podrá traducir tu descripción sin discutir el nombre.
+Puedes, en libros sencillos, si el resultado cumple lo que pide el destino y lo compruebas. Para interiores complejos suele usarse un programa de maquetación. En ambos casos, un documento con estilos limpios es el mejor punto de partida.
 
-**¿Conviene guardar las muestras?** Sí. Una carpeta con las pruebas impresas, anotadas con fuente, versión, cuerpo y papel, se convierte en tu catálogo de referencia. La próxima vez no partirás de adjetivos, sino de páginas que ya viste y sobre las que tienes una opinión razonada. Anota también las descartadas y el motivo, porque evita repetir la misma prueba meses después.
+### ¿Por qué mi índice no se actualiza solo?
+
+La tabla de contenido es un campo: refleja el documento en el momento en que se calculó. Actualízala antes de guardar la versión que vas a entregar y revisa que los números de página coincidan.
+
+### ¿Qué hago si la editorial me envía su propia plantilla?
+
+Úsala y pregunta lo que no entiendas. Sus nombres de estilo suelen estar conectados con su proceso de maquetación, así que cambiarlos o crear variantes puede romper pasos posteriores que tú no ves. Copia tu texto como texto sin formato a un documento basado en esa plantilla, aplica sus estilos y revisa las cursivas, que es lo que más se pierde al pegar de ese modo. Si tu libro tiene un elemento que la plantilla no prevé, avisa y acordad cómo marcarlo, sin inventar un estilo por tu cuenta.
+
+### ¿Es lo mismo que el libro se vea bien en pantalla?
+
+No. La pantalla muestra una versión del aspecto en tu equipo, con tus fuentes y tu programa. En otro equipo puede haber sustituciones, y en digital el lector cambia el tamaño de letra. La estructura es lo que sobrevive a esos cambios.
+
+### ¿Cuántos estilos necesito?
+
+Los que correspondan a funciones distintas de tu libro. Una novela puede arreglarse con media docena; un manual con recuadros, advertencias y pasos pedirá más. Si tienes dos estilos que siempre se ven y se usan igual, probablemente sean uno.
 
 ## Fuentes
 
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: descripción histórica y formal de los grupos de letras (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
-- Ellen Lupton, *Thinking with Type*, Princeton Architectural Press. Qué respalda: introducción didáctica a la clasificación y sus límites (ficha confirmada: https://lccn.loc.gov/2023022254; consultada el 2026-12-25; contenido no consultado; 3.ª edición, 2024).
-- Phil Baines y Andrew Haslam, *Type and Typography*, Laurence King. Qué respalda: panorama de clasificaciones y evolución de las formas (ficha confirmada: https://lccn.loc.gov/2005928140; consultada el 2026-12-25; contenido no consultado).
-- Daniel Berkeley Updike, *Printing Types: Their History, Forms, and Use*, Harvard University Press. Qué respalda: historia de los tipos de imprenta europeos (ficha confirmada: https://lccn.loc.gov/62005866; consultada el 2026-12-25; contenido no consultado).
-- Association Typographique Internationale (ATypI). Qué respalda: historia de la adopción y posterior abandono de la clasificación Vox-ATypI (verificada: https://atypi.org/2021/04/27/atypi-de-adopted-the-vox-atypi-typeface-classification-system/; consultada el 2026-12-25).
+- Microsoft, documentación de ayuda de Word sobre estilos, encabezados, notas y referencias. Qué respalda: funciones y ubicación de opciones; cambia por versión. (verificada: https://support.microsoft.com/en-us/word/customize-or-create-new-styles; consultada el 2026-12-25; verificados los estilos, no notas ni referencias).
+- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: representación de estilos y estructura en DOCX. (verificada: https://ecma-international.org/publications-and-standards/standards/ecma-376/; consultada el 2026-12-25).
+- Microsoft, orientación sobre accesibilidad en documentos de Office. Qué respalda: uso de encabezados y texto alternativo. (verificada: https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de estructura y alternativas textuales. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Robert Bringhurst, The Elements of Typographic Style. Qué respalda: criterios tipográficos sobre sangría y jerarquía. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Vienes de Anatomía de la letra y familias tipográficas, que te dio los nombres de las partes. En la parte sobre historia del libro y de la edición podrás situar cada grupo en su contexto técnico y cultural. Con Tipografía para texto, títulos y notas usarás las categorías para combinar letras con funciones distintas.
+Se relaciona con Jerarquía tipográfica interior, con Colaboración y control de cambios y con el bloque de Corrección y edición profesional.
 
-La clase siguiente, Legibilidad y lectura continua, responde la pregunta que esta clase dejó abierta varias veces: de qué depende que una página se lea sin esfuerzo. Lleva tus seis muestras, porque te servirán como material de prueba.
+La siguiente clase, Google Docs, lleva estas ideas a un documento en línea donde varias personas trabajan a la vez.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.01](../../25/01/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.03 →](../../25/03/README.md)**
+**[← Clase 25.01](../../25/01/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.03 →](../../25/03/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

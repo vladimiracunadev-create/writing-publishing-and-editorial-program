@@ -1,406 +1,432 @@
 <div align="center">
 
-# 📗 Clase 35.15 — Costos y modelos de negocio
+# 📗 Clase 35.15 — Investigación de lectores y encuestas
 
-**Bloque 35 · Audiolibro y oralidad · clase 15 de 18**
+**Bloque 35 · Psicología del lector · clase 15 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 35.14](../../35/14/README.md) · [📘 Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.16 →](../../35/16/README.md)**
+**[← Clase 35.14](../../35/14/README.md) · [📘 Bloque 35](../../../partes/35-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.16 →](../../35/16/README.md)**
 
-[⏮ Bloque 34](../../../partes/34-psicologia-del-lector.md) · [Bloque 36 ⏭](../../../partes/36-propiedad-intelectual-y-derechos.md)
+[⏮ Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [Bloque 36 ⏭](../../../partes/36-audiolibro-y-oralidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-De Derechos de audio y contratos con narradores traes las formas de pago. De Mercado y plataformas de audiolibros, los modelos de ingreso y la regla de anotar la fecha de cada condición. De tus sesiones de grabación y edición, algo muy valioso: el tiempo que de verdad te llevó cada minuto de audio.
+En Lectura social: reseñas y recomendaciones viste que quienes opinan no representan al conjunto. En Lectura digital: atención y pantallas, que sin controlar las condiciones se confunden causas. En Investigación y documentación, del bloque anterior del programa, aprendiste a registrar fuentes y a distinguir hechos de interpretaciones. Ahora produces datos propios preguntando a personas.
 
-El caso es inventado. Teresa calcula que producir *Oficios del muelle* «serán unos pocos cientos» porque el audio dura cinco horas y «cinco horas de trabajo no es tanto». Cuando llegan la narración, las sesiones de repaso, la edición, la portada y las licencias, el total triplica la cifra y todavía no está contado su propio tiempo. Entonces alguien dice que «con vender doscientos se recupera», sin haber calculado cuánto llega por cada venta.
+El caso conductor es ficticio. Rosario Pincheira quiere saber si debe publicar en audio la próxima colección de relatos. Redacta una pregunta: «¿No crees que los audiolibros son muy cómodos para quienes no tienen tiempo de leer?». La manda a sus contactos en redes. El noventa por ciento dice que sí. Con ese resultado quiere encargar la grabación.
 
-Tu producto es `presupuesto-y-retorno.md`: un presupuesto de producción y una proyección de retorno de un título, con los supuestos explícitos. Usa una hoja de cálculo.
-
-Todas las cifras de dinero de esta clase son **hipotéticas** y en «unidades monetarias», para que nadie las tome por tarifas. Las reales las pides tú, en tu mercado y con su fecha.
+Vas a producir `encuesta.md`: una encuesta diseñada y probada con diez participantes, con un análisis sencillo de resultados. Necesitas una decisión editorial real o simulada, diez personas dispuestas y papel o un formulario.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Estimar la duración terminada a partir del número de palabras.
-2. Convertir horas terminadas en horas de trabajo por tarea.
-3. Elaborar un presupuesto con costos directos, propios e imprevistos.
-4. Calcular el ingreso por unidad en distintos canales.
-5. Hallar el punto de equilibrio bajo varias formas de pago.
-6. Construir escenarios y analizar qué supuesto pesa más.
-7. Decidir producir, reducir, buscar apoyo o esperar, con razones.
+1. Formular una pregunta de investigación ligada a una decisión.
+2. Definir población y muestra y explicar qué permite afirmar cada tipo.
+3. Redactar preguntas claras, neutras y que la gente pueda contestar.
+4. Probar el cuestionario y corregirlo antes de usarlo.
+5. Proteger a quienes participan con consentimiento, anonimato y minimización de datos.
+6. Analizar resultados con conteos, tablas y medidas simples, declarando los límites.
 
 ## Por qué importa
 
-El audio es caro de una forma poco intuitiva: el producto se mide en horas de escucha, y cada una esconde varias de trabajo. Además, el dinero sale antes de entrar, a veces meses antes. Una editorial pequeña puede comprometer su caja en un título que tardará años en recuperarse o que no lo hará.
+Muchas decisiones editoriales se apoyan en «la gente quiere» sin que nadie haya preguntado bien. Una encuesta mal hecha es peor que ninguna: produce números que parecen ciertos y dan confianza a un error. Una bien hecha, aunque pequeña, revela malentendidos, costumbres y obstáculos.
 
-Un presupuesto no predice. Obliga a escribir lo que se supone, y así permite discutirlo. «Venderemos bastante» no se puede contradecir. «Suponemos ciento veinte ventas en dos años porque el impreso vendió seiscientas y estimamos que una de cada cinco personas querría el audio» sí: alguien puede decir que esa proporción no tiene fundamento, y tendrá razón en pedirlo.
+El problema auténtico es que preguntar parece fácil. La forma de la pregunta, el orden, quién la hace, a quién llega y cómo se cuenta cambian la respuesta. Saberlo permite desconfiar también de las encuestas ajenas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Hora terminada | Unidad de producto | Base de tarifas y tiempos |
-| Proporción de trabajo | Horas de labor por hora de audio | Evita subestimar |
-| Ingreso por unidad | Lo que llega tras canal y reparto | Determina el retorno |
-| Punto de equilibrio | Ventas que cubren la inversión | Da una vara concreta |
-| Escenarios | Variar supuestos | Muestra la fragilidad |
-| Flujo de caja | Momento de pagos y cobros | Evita quedarse sin fondos |
+| Pregunta de investigación | Orienta qué averiguar | Evita preguntar de todo |
+| Muestra | A quién se pregunta | Limita a quién se puede aplicar |
+| Redacción | La forma cambia la respuesta | Evita inducir |
+| Piloto | Prueba antes | Descubre malentendidos |
+| Ética | Consentimiento y datos | Protege a las personas |
+| Análisis | Contar y comparar | Convierte respuestas en decisiones |
 
 ## La idea, paso a paso
 
-### De palabras a horas terminadas
+### Empieza por la decisión
 
-La **hora terminada** es una hora de audio final, editado y masterizado. Se estima dividiendo las palabras por el ritmo de narración y luego por sesenta. Con 45 000 palabras y un ritmo de 150 por minuto salen 300 minutos, cinco horas. Con 165, unas cuatro horas y media.
+Antes de escribir preguntas, escribe la decisión que dependerá de ellas: «publicar en audio o no los relatos en el primer semestre». Después, qué necesitarías saber para decidir: cuántos de tus lectores escuchan audiolibros, en qué momentos, qué esperan, cuánto pagarían, cuáles ya tienen acceso. Cada pregunta del cuestionario debe servir a una de esas necesidades. Si no puedes decir para qué sirve, sobra.
 
-El ritmo debe venir de tu muestra. Recuerda que las notas integradas, las cifras leídas en palabras y los créditos añaden texto, y que un pasaje denso se lee más despacio.
+![Secuencia de seis pasos de una encuesta: decisión a informar, población, preguntas, prueba piloto, recogida y análisis con límites](../../../assets/diagramas/clases/35-15-1.svg)
 
-**Ejemplo.** El manuscrito tenía 45 000 palabras. La versión adaptada, con notas integradas, 46 800. La muestra de Nadia dio 148 por minuto. Duración estimada: 316 minutos, unas cinco horas y cuarto.
+La secuencia une decisión, población, preguntas, piloto, recogida y análisis. Sostiene que el análisis se piensa antes de recoger: sabiendo qué tabla harás, sabes qué preguntar. Deja de valer en estudios exploratorios, donde lo que surja puede cambiar la pregunta, siempre que se declare.
 
-### De horas terminadas a horas de trabajo
+### Población y muestra
 
-Cada tarea consume un múltiplo de la duración final. Se citan proporciones como «varias horas de trabajo por cada hora de audio», pero cambian muchísimo según el texto, la persona, el equipo y la exigencia. No adoptes una ajena como dato.
+La **población** es el conjunto de quienes quieres decir algo, por ejemplo, «lectores adultos de relatos que compran en librerías de la ciudad». La **muestra** es quienes contestan. Entre ambas hay una distancia que determina qué puedes afirmar.
 
-Mide las tuyas. Si tu capítulo de diez minutos pidió cuarenta minutos de grabación, cincuenta de edición, veinte de masterización y verificación y quince de revisión, ya tienes proporciones de partida: 4, 5, 2 y 1,5. Un capítulo de prueba suele ser optimista o pesimista, así que añade margen y actualiza.
+Una **muestra de conveniencia** reúne a quien está disponible. Es barata y sirve para explorar y probar el cuestionario; no permite estimar porcentajes de la población. Una muestra **por cuotas** asegura que haya, por ejemplo, personas de varios grupos de edad, pero quienes entran no se eligen al azar. Una **muestra aleatoria** selecciona al azar desde una lista de la población y permite estimar con un margen de error; exige una lista, respuesta suficiente y trabajo.
 
-Las tareas habituales son: preparación y adaptación, investigación de pronunciaciones, narración, dirección, edición, revisión con texto, repasos, masterización, verificación, metadatos, portada, gestión y promoción. Las que hace la propia editorial también cuestan.
+![Comparación entre muestra de conveniencia, muestra con cuotas y muestra aleatoria según lo que permiten afirmar](../../../assets/diagramas/clases/35-15-3.svg)
 
-![Cinco pasos encadenados: contar palabras, estimar horas terminadas, convertir en horas de trabajo, poner precio a cada tarea y sumar imprevistos](../../../assets/diagramas/clases/35-15-1.svg)
+La comparación muestra que cuanto más azar y control, más se puede afirmar y más cuesta. Sostiene que la mayoría de las encuestas de redes son de conveniencia. Deja de valer si se cree que una muestra aleatoria es perfecta: si la mitad no responde, el problema reaparece.
 
-El flujo muestra que cada cifra sale de la anterior. Sostiene que un error en las palabras o en el ritmo se propaga a todo. Deja de valer para los costos que no dependen de la duración, como una portada, una licencia o una cuota de registro, que se suman aparte.
+El ejemplo de Rosario falla aquí: sus contactos en redes tienen probablemente hábitos digitales distintos de los lectores de librería. Además, contestan quienes quieren contestar.
 
-### Costos directos, propios, fijos y variables
+**Cuántas personas.** Para explorar, pocas, incluso diez, pueden revelar problemas. Para estimar porcentajes con cierta precisión, muchas más; con muestra aleatoria simple, el margen de error disminuye con la raíz del tamaño, por lo que reducirlo a la mitad pide alrededor de cuatro veces más personas. Con diez personas no informes porcentajes como si fueran precisos: di «seis de diez».
 
-**Directos** son los que pagas por este proyecto: narración, estudio, edición a terceros, licencias, portada. **Propios** son las horas de tu equipo, que no generan una factura y sin embargo no son gratis: se valoran con un costo por hora para saber qué estás dejando de hacer.
+### Tipos de preguntas
 
-**Fijos** respecto de las ventas son los que pagas vendas o no: casi toda la producción. **Variables** cambian con cada venta: comisiones, porcentaje de quien narra, del autor, pasarelas de pago. Esta distinción es la que permite calcular el equilibrio.
+**Cerradas:** opciones fijas, fáciles de contar. **Abiertas:** respuesta libre, ricas y difíciles de resumir. **De escala:** grado de acuerdo o frecuencia. **De ordenar:** preferencias relativas, cansadas si son muchas.
 
-El equipo, como un micrófono, sirve para varios títulos. Puedes repartirlo entre los que esperas producir, declarando cuántos. Cargarlo entero al primero lo castiga; ignorarlo oculta un gasto.
+Ofrece opciones que no se solapen y que cubran las posibilidades, incluidas «ninguna», «no sé» y «prefiero no contestar». Las escalas con un punto medio permiten no forzar; decide con criterio y úsalas de forma consistente.
 
-### El margen de imprevistos
+### Redactar sin inducir
 
-Habrá repasos, una sesión perdida, un archivo rechazado. Añade un porcentaje visible y justifica su tamaño según la incertidumbre: mayor en el primer proyecto, menor cuando ya tienes datos. No infles cada línea a escondidas, porque luego no sabrás dónde estaba el error.
+![Cuatro cuadrantes con fallos habituales de preguntas: inductiva, doble, vaga y de memoria difícil](../../../assets/diagramas/clases/35-15-2.svg)
 
-### El ingreso por unidad
+La matriz reúne cuatro fallos. Sostiene que cada uno distorsiona de forma distinta: la inductiva empuja, la doble confunde, la vaga dispersa y la difícil inventa. Deja de valer como lista completa: hay otros, como la jerga o las opciones desequilibradas.
 
-No es el precio. Parte de lo que ve el oyente y resta impuestos incluidos en el precio, promociones, parte del canal y del distribuidor, hasta lo que recibe quien publica. De ahí, resta lo que debe a otros por cada venta: regalías del autor, porcentaje de quien narra.
+**Inductiva.** «¿No crees que los audiolibros son muy cómodos?» invita a asentir. Mejor: «¿Has escuchado un audiolibro en los últimos tres meses?» y, para quienes sí, «¿qué te resultó cómodo y qué incómodo?».
 
-**Ejemplo hipotético.** Precio 12. Tras impuestos, neto 10. El canal paga 40 %: 4. El autor recibe 25 % de lo que ingresa la editorial: 1. Queda 3 por venta. Si además quien narra cobra 30 % de lo ingresado, quedan 1,80.
+**Doble.** «¿Te gustan las portadas y el precio?». Divide en dos.
 
-En suscripciones el ingreso por escucha puede ser distinto y variable. Haz líneas separadas por canal y supón una mezcla: tanto por ciento de ventas directas, tanto de créditos, tanto de biblioteca.
+**Vaga.** «¿Lees a menudo?». Cada quien entiende «a menudo» distinto. Mejor: «La semana pasada, ¿cuántos días leíste algún libro, aunque fuera unos minutos?».
 
-### El punto de equilibrio
+**De memoria difícil.** «¿Cuántas páginas leíste el año pasado?». Nadie lo sabe. Pregunta por un periodo reciente y unidades recordables.
 
-El **punto de equilibrio** es el número de unidades con que lo ingresado cubre lo invertido: costo fijo dividido por el margen por unidad. Si el costo fijo es 1 500 y cada venta deja 3, se necesitan 500 ventas. Si deja 1,80, unas 834.
+**Hipotética.** «¿Comprarías este libro?» suele sobrestimar. Pregunta por conductas pasadas y, si necesitas intención, trátala como intención, no como venta.
 
-Luego pregunta en cuánto tiempo. Quinientas en un mes y quinientas en seis años no son el mismo proyecto. El dinero inmovilizado tiene un costo, y la plataforma, el precio y las reglas pueden cambiar antes.
+**Deseabilidad social.** La gente tiende a presentarse como más lectora o más culta. Redacta sin juicio, permite el anonimato y normaliza las respuestas: «hay semanas en que no se lee nada».
 
-### Tarifa fija frente a reparto
+### Orden
 
-Con **tarifa fija**, el costo inicial sube y cada venta deja más. Con **reparto**, baja la inversión y cada venta deja menos, durante el plazo pactado, aunque ya se haya superado lo que habría costado la tarifa.
+Las primeras preguntas fáciles y no sensibles generan confianza. Lo general antes de lo específico, para que un ejemplo no contamine la opinión general. Las preguntas personales, al final y solo si hacen falta. Alterna el orden de las opciones cuando sea una lista que pueda favorecer a las primeras.
 
-![Comparación del mismo proyecto pagado con tarifa fija, con reparto de regalías o con fórmula mixta, según inversión inicial y ganancia por venta](../../../assets/diagramas/clases/35-15-2.svg)
+### Probar antes
 
-La comparación resume el intercambio. Lo que sostiene es que existe un volumen de ventas en el que ambas fórmulas cuestan lo mismo: por debajo conviene al productor repartir, por encima habría salido mejor pagar fijo. Deja de valer si olvidas que hay dos partes: lo que al productor le conviene en ventas bajas es justo cuando quien narra cobra casi nada por su trabajo.
+Haz una **prueba piloto** con unas pocas personas parecidas a la muestra. Pide que piensen en voz alta al contestar. Esta técnica, llamada entrevista cognitiva, revela que una palabra significa otra cosa, que falta una opción o que una pregunta se salta. Cronometra: un cuestionario largo se abandona o se contesta sin mirar.
 
-Para hallar ese volumen, divide el ahorro inicial del reparto entre lo que se entrega de más por venta. Si repartir ahorra 1 000 al inicio y cuesta 1,20 por venta, se igualan en unas 833 ventas. Haz el cálculo también desde el lado de quien narra: cuántas ventas necesita para cobrar lo que habría cobrado con tarifa, y enséñaselo. Ofrecer un reparto sin ese dato es pedir que apueste a ciegas.
+### Consentimiento y datos
 
-### Estimar la demanda
+Antes de la primera pregunta explica quién eres, para qué se usa, cuánto dura, qué se guardará, cuánto tiempo, quién lo verá, que se puede dejar en cualquier momento y cómo contactar. Recoge solo lo necesario. No pidas nombre o correo si no los usarás. Si ofreces un sorteo, separa los datos de contacto de las respuestas.
 
-Es lo más difícil y donde más se inventa. Apóyate en lo que tienes: ventas de otros formatos, lista de personas interesadas, resultados de títulos parecidos propios, respuestas a una preventa o a una muestra. Cada indicio con su debilidad: quien compró el impreso no necesariamente quiere el audio; quien dice que compraría, a menudo no compra.
+Las leyes de protección de datos, como el Reglamento General de Protección de Datos de la Unión Europea, y las de otros países, establecen obligaciones sobre consentimiento, finalidad y derechos; con menores hay requisitos adicionales. Consulta lo aplicable; esto no es asesoría legal. Verifica también las condiciones de la herramienta de formularios: dónde guarda los datos y quién puede usarlos.
 
-Cuando no hay base, dilo y trabaja al revés: calcula cuántas ventas necesitarías y pregúntate si conoces alguna razón para creer que las habrá.
+### Análisis simple
 
-### Escenarios y sensibilidad
+Empieza contando. Para cada pregunta cerrada, una tabla con frecuencias. Cruza dos variables solo si tiene sentido y hay suficientes casos: «escucha audiolibros» según «lee en trayectos». Con pocos casos, los cruces son anecdóticos.
 
-Construye al menos tres escenarios, bajo, medio y alto, con supuestos escritos. Después mueve **un** supuesto cada vez: precio, comisión, ventas, horas de edición. Observa cuál cambia más el resultado. Ese es el que conviene investigar o proteger.
+Para preguntas abiertas, lee todo, agrupa en categorías, cuenta y guarda un par de frases representativas sin identificar a nadie. Define las categorías por escrito para que otra persona pueda revisarlas.
 
-**Ejemplo.** Si subir un 20 % las horas de edición mueve el equilibrio en 40 unidades y bajar un 20 % el margen por venta lo mueve en 125, el riesgo principal está en el canal, no en la edición.
+Si usas promedios en escalas, muestra también cuántos marcaron cada punto. Una media de tres puede ser todos en el centro o mitad en los extremos.
 
-### El flujo de caja
+### Lo que no se puede decir
 
-Ordena en un calendario cuándo pagas y cuándo cobras. La narración puede pagarse al entregar; la tienda informa semanas o meses después; el distribuidor añade su plazo. El saldo más bajo del calendario es el dinero que necesitas tener. Un proyecto rentable en la hoja puede ser imposible si la caja no llega.
+Una encuesta describe lo que respondieron quienes respondieron. No demuestra causas. «Quienes escuchan audiolibros compran más» puede deberse a que quienes compran mucho tienen más interés en todo. No extrapoles a la población si la muestra no lo permite. Escribe los límites junto a las conclusiones, no en una nota escondida.
 
-### Formas de reducir el costo sin engañarse
+### Informar
 
-Preparar bien el guion, hacer una prueba completa antes, agrupar sesiones, tratar el espacio, reutilizar equipo, pedir apoyo institucional, elegir un texto más breve como primer proyecto. No reducir: la escucha completa, los permisos, el pago justo. Recortar la revisión ahorra al principio y se paga en rechazos y devoluciones.
+Un buen informe dice: la decisión, a quién se preguntó, cuántos, cómo, el cuestionario completo, los resultados, lo que se concluye y lo que no, y la decisión o la siguiente comprobación. Con el cuestionario a la vista, otros pueden juzgar.
 
-La voz sintética cambia el cuadro, con las condiciones y la revisión que ya viste. Preséntala como una opción con sus propios costos, no como línea en cero.
+### Quién no contesta
 
-### Decidir
+Cada encuesta tiene un grupo invisible: quienes recibieron la invitación y no respondieron, y quienes nunca la recibieron. Si tu pregunta es sobre hábitos de lectura, es plausible que quienes leen poco contesten menos. El resultado entonces exagera la lectura. No puedes saber cuánto, pero sí pensar en la dirección del sesgo y escribirlo.
 
-![Cuatro cuadrantes que cruzan costo de producción alto o bajo con demanda probable alta o incierta](../../../assets/diagramas/clases/35-15-3.svg)
+Algunas medidas reducen la no respuesta: explicar por qué la opinión de quien lee poco también interesa, hacer el cuestionario corto, ofrecer varias vías, enviar un recordatorio sin presionar, y preguntar en los lugares donde está la gente y no solo en línea. Anota cuántas personas invitaste y cuántas contestaron; esa proporción es parte del resultado.
 
-La matriz ayuda a pasar de números a decisión. Sostiene que la incertidumbre de demanda pide reducir lo que se arriesga. Deja de valer si el proyecto tiene otros fines, como acceso, patrimonio o posicionamiento de catálogo, que pueden justificar una pérdida prevista. En ese caso, escríbelo como objetivo y como gasto aceptado, no como venta esperada.
+### Escalas y frecuencias
 
-### Pedir presupuestos comparables
+Cuando preguntes con qué frecuencia alguien hace algo, ofrece categorías con números y no solo adverbios. «Varias veces por semana» y «a veces» significan cosas distintas para distintas personas. «Ningún día, uno o dos, tres a cinco, seis o siete» se entiende igual.
 
-Tres ofertas que dicen «producción de audiolibro» pueden incluir cosas muy distintas. Para compararlas, envía a todas el mismo encargo: número de palabras de la versión aprobada, tipo de texto, muestra de las dificultades, calendario, destino de publicación con su especificación y fecha, y lista de tareas que esperas. Pide que respondan partida por partida y que declaren qué no incluyen.
+Cuidado con las categorías que se solapan, como «de uno a tres» y «de tres a cinco»: quien leyó tres días no sabe dónde ponerse. Y con las que dejan huecos.
 
-Fíjate en la unidad: precio por hora terminada, por hora de trabajo, por proyecto o por palabra. Conviértelos todos a un total para tu extensión estimada y anota qué pasa si la duración real es mayor. Pregunta cuántas rondas de correcciones entran, quién paga el estudio, qué archivos se entregan y con qué derechos. La oferta más barata puede ser la que deja fuera la revisión contra el texto, que luego tendrás que hacer tú.
+En escalas de acuerdo, evita frases con negaciones. «No me molesta que no haya índice» obliga a descifrar. Alternar afirmaciones positivas y negativas para evitar la respuesta automática puede confundir más de lo que ayuda en cuestionarios breves.
 
-**Ejemplo ficticio.** Una oferta cobra menos por hora terminada y entrega archivos sin masterizar; otra cobra más e incluye verificación y un envío corregido si el canal rechaza. Sumando el trabajo que Teresa tendría que añadir a la primera, la diferencia desaparece.
+### La respuesta abierta
 
-### El costo de la mala preparación
+Las preguntas abiertas son la puerta a lo que no imaginaste. Úsalas con moderación, porque cansan, y colócalas cuando la persona ya entró en el tema. Una muy útil es «¿hay algo que no te pregunté y quieras contar?».
 
-Hay gastos que no figuran en ninguna oferta. Una duda de pronunciación resuelta en la sala detiene a dos o tres personas. Un cambio de texto tras grabar obliga a repasar, editar, igualar y volver a verificar. Un archivo rechazado retrasa el lanzamiento y con él los ingresos. Ninguno se puede presupuestar con exactitud, pero sí reducir, y el trabajo de reducirlos tiene su propia línea: preparación.
+Al codificar, lee todas primero sin clasificar. Después crea categorías que salgan de las respuestas, no solo de tus expectativas. Si una respuesta no encaja, no la fuerces: crea una nueva o una de «otros» que revisarás. Guarda las frases con un número de participante y sin nombre.
 
-Por eso recortar horas de guion o de prueba suele ser una mala economía. Si necesitas ahorrar, ahorra en alcance, por ejemplo una obra más breve o sin complementos costosos, antes que en los controles que evitan repetir.
+### Mezclar encuesta y entrevista
 
-### El tiempo del dinero y la duración del plazo
+La encuesta dice cuántos; la entrevista, cómo y por qué. Para una decisión editorial pequeña, cinco entrevistas antes de la encuesta ayudan a redactar opciones reales, y dos o tres después ayudan a interpretar lo sorprendente. No son la misma medida y no deben sumarse.
 
-Una venta dentro de tres años vale menos, en la práctica, que una venta hoy: el dinero estuvo parado, el precio pudo cambiar y el canal pudo variar sus condiciones. No hace falta aplicar técnicas financieras avanzadas para tenerlo presente. Basta con fijar un horizonte, por ejemplo dos o tres años, y preguntar si el proyecto se recupera dentro de él. Lo que ingrese después es una posibilidad, no parte del plan.
+En la entrevista, pide relatos de episodios concretos: «cuéntame la última vez que elegiste un audiolibro». Calla mientras la persona piensa. No completes sus frases y no defiendas tu proyecto.
 
-Las ventas de un título tampoco se reparten por igual: suele haber más movimiento alrededor del lanzamiento y de las acciones de promoción, y después un goteo. Si no tienes datos propios, no dibujes una curva precisa. Supón un reparto prudente y revísalo con los informes reales a los tres y a los seis meses.
+### Transparencia al difundir
 
-### Registrar lo gastado y compararlo
+Si publicas resultados de una encuesta, informa quién la hizo, quién la pagó, cuándo, cómo se invitó, cuántas personas contestaron y el texto de las preguntas. Asociaciones profesionales de investigación de opinión, como AAPOR en Estados Unidos, promueven esa transparencia; consulta sus guías vigentes si vas a difundir cifras. Sin esos datos, un titular de encuesta no permite juzgar nada, incluido el tuyo.
 
-El presupuesto sirve dos veces: antes, para decidir, y después, para aprender. Lleva una columna de «real» junto a la de «previsto» y complétala durante la producción, no al final de memoria. Anota horas por tarea, incluso las propias. Al terminar, calcula las desviaciones y su causa.
+### Preguntas frecuentes
 
-Con dos o tres títulos tendrás proporciones tuyas, que valen más que cualquier cifra leída fuera. Guarda también las condiciones de canal usadas en los cálculos, con fecha, para saber si una diferencia en los ingresos vino de tus supuestos o de un cambio ajeno.
+**¿Puedo usar un formulario gratuito?** Sí, si sus condiciones permiten el uso y el tratamiento de datos que necesitas. Léelas y configura el formulario para no recoger correos ni direcciones si no hacen falta.
 
-### Fuentes de apoyo
+**¿Debo ofrecer recompensa?** Puede mejorar la respuesta y también atraer a quien contesta solo por el premio. Si la das, que sea modesta, igual para todos los que participen y sin depender de lo que respondan.
 
-Según el país pueden existir ayudas a la edición, a la accesibilidad o a la cultura local, convocatorias de fundaciones, acuerdos con bibliotecas o asociaciones, preventas y financiación colectiva. Cada una tiene condiciones: plazos, justificación de gastos, derechos que se exigen, obligación de distribuir gratis una parte. Léelas antes de contar con el dinero. Un apoyo solicitado no es un ingreso; en la proyección va como escenario aparte hasta que esté concedido.
+**¿Qué hago con una respuesta absurda o incompleta?** Decide antes las reglas para excluir, por ejemplo, contestar todo igual en segundos. Aplícalas a todas por igual y declara cuántas excluiste.
 
-### Un solo título o una pequeña colección
+### Cómo se escriben las opciones de respuesta
 
-El primer audiolibro carga con el aprendizaje, el equipo y la búsqueda de colaboradores. El segundo suele salir con menos tropiezos, si se documentó el primero. Por eso tiene sentido mirar dos horizontes: el resultado del título y lo que deja para los siguientes. Pero sé estricto al hacerlo. «Lo recuperaremos con el catálogo» solo es un argumento si existe un catálogo concreto, con derechos de audio disponibles, y una capacidad real de producirlo.
+Las opciones son parte de la pregunta. Si ofreces «mucho, bastante, algo», sin «nada», obligas a declarar algún interés. Si ofreces tres elogios y una sola crítica, la balanza está inclinada. Una escala equilibrada tiene tantas categorías favorables como desfavorables, y un punto neutro si hay opinión neutra posible.
 
-Haz una lista de títulos candidatos con cuatro columnas: derechos confirmados, duración estimada, indicios de interés y dificultad de narración. Empieza por uno breve, con permisos claros y público localizable, que enseñe el proceso sin comprometer demasiado dinero. Deja las obras largas, con muchas voces o idiomas, para cuando tengas proporciones propias. Ordenar así el catálogo es parte del modelo de negocio, aunque no aparezca en ninguna fórmula.
+Las listas largas favorecen a las primeras opciones en formularios escritos y a las últimas cuando se leen en voz alta, porque son las que se recuerdan. Rotar el orden, cuando la herramienta lo permite, reparte esa ventaja.
 
-### Elegir el canal también es presupuestar
+Incluye «otro, ¿cuál?» cuando no estés seguro de haber pensado en todo, y revisa esas respuestas: si muchas personas escriben lo mismo, te faltaba una opción. Permite elegir varias cuando la realidad admite varias, y dilo claramente. «Elige hasta tres» obliga a priorizar, lo cual a veces es justo lo que quieres saber.
 
-Cada canal cambia el ingreso por venta, los requisitos técnicos, el plazo de liquidación y a veces la libertad de vender en otros lugares. Una exclusividad puede ofrecer condiciones mejores y cerrar puertas durante un tiempo. Calcula el equilibrio con cada opción por separado y anota qué perderías al elegirla. Las bibliotecas, la venta directa desde tu sitio y los actos presenciales pueden aportar poco por separado y bastante juntos, aunque cada uno exige trabajo de gestión que también se cuenta.
+### Filtros y saltos
 
-Verifica las condiciones en la página oficial el mismo día en que hagas la hoja. Un porcentaje copiado de un artículo antiguo puede invalidar todo el cálculo sin que se note.
+No preguntes por el audiolibro a quien no ha escuchado ninguno. Usa preguntas filtro y saltos: si la respuesta es no, pasa a la pregunta cuatro. En papel, los saltos se indican con claridad; en formularios se configuran y se prueban. Un salto mal puesto deja vacías las respuestas que más te interesaban.
 
-### Cómo leer una hoja que hizo otra persona
+### Cuánto preguntar
 
-A veces recibirás una proyección ya hecha, de un productor, un distribuidor o un colaborador entusiasta. Léela buscando cinco cosas. De dónde sale la duración. Qué tareas faltan, sobre todo dirección, revisión, repasos y gestión. Si la columna de ingresos usa precios o cantidades que llegan de verdad. De dónde salen las ventas previstas. Y qué pasa en el peor caso, que quizá no esté escrito.
+Cada pregunta cuesta tiempo al participante y trabajo a ti. Un cuestionario de diez preguntas bien pensadas suele dar más que uno de treinta que se contesta con prisa. Para comprobarlo, mira en el piloto dónde empiezan las respuestas cortas o repetidas. Ese es el punto donde la atención se acaba, como viste al estudiar la memoria y la fatiga.
 
-Pide las fórmulas, no solo el resultado, y cambia tú un supuesto. Si reducir a la mitad las ventas convierte un beneficio atractivo en una pérdida que no puedes asumir, esa es la información más importante de la hoja. Preguntar por los supuestos no es desconfiar de quien los propone; es la forma normal de compartir un riesgo. Deja por escrito las respuestas junto a la versión de la hoja que usaste para decidir.
+Escribe al principio la duración real, medida en el piloto. Prometer dos minutos y pedir diez molesta y aumenta el abandono del cuestionario.
 
-### Redactar la recomendación
+### Canales y modos
 
-El presupuesto termina en un texto breve que alguien pueda aprobar o rechazar. Ponle: qué se propone, cuánto se arriesga como máximo, cuántas ventas harían falta, qué indicios hay, qué objetivo no económico se persigue si lo hay, qué condiciones deben cumplirse antes de empezar y en qué momento se revisará. Cinco o seis frases bastan.
+El mismo cuestionario en papel en una librería, en línea, por teléfono o en persona puede recibir respuestas distintas. Frente a una persona, la deseabilidad social pesa más; en línea, la distracción. Si combinas canales, anota por cuál llegó cada respuesta y comprueba si difieren antes de sumarlas.
 
-Incluye la opción de no hacerlo, con lo que se pierde y lo que se evita. Una recomendación sin alternativa parece una decisión ya tomada.
+Elige el canal según a quién quieres oír, no según tu comodidad. Si tus lectores mayores no usan formularios en línea, una encuesta solo digital los borra y la conclusión dirá que no existen.
 
-### Los errores de cálculo que más se repiten
+### Qué hacer con un resultado que no te gusta
 
-Antes de fiarte de una hoja, búscalos uno por uno. **Mezclar unidades:** minutos con horas, horas terminadas con horas de trabajo, o precios con impuestos frente a ingresos sin ellos. **Contar dos veces:** una revisión incluida en la oferta de edición y otra vez en tu lista, o el equipo cargado entero y además repartido. **No contar ninguna vez:** la preparación, los repasos, la gestión de la publicación, la promoción y la liquidación a terceros. **Porcentajes en cadena mal aplicados:** el 25 % del autor y el 30 % de quien narra pueden calcularse sobre bases distintas, y sumarlos sin mirar la base da un resultado falso.
+El momento de decidir qué contará como evidencia es antes de mirar. Si escribiste que grabarías el audiolibro solo si más de la mitad de los lectores de relatos escuchaban audio, mantenlo, o explica por qué cambiaste el criterio. Revisar datos hasta encontrar el subgrupo que confirma la idea es una forma de engañarse. Con muestras pequeñas es especialmente fácil: entre tantos cruces alguno saldrá favorable por azar.
 
-Hay comprobaciones sencillas. Calcula la duración por dos caminos, desde las palabras y desde una muestra cronometrada, y mira si se parecen. Divide el costo total entre las horas terminadas y pregúntate si la cifra guarda relación con las ofertas recibidas. Multiplica las ventas de equilibrio por el margen y verifica que vuelve el costo fijo. Pon las ventas en cero y comprueba que la pérdida es exactamente la inversión. Si algo no cuadra, el fallo está en una fórmula, no en la realidad.
+Un resultado contrario es información valiosa que evitó un gasto. Cuéntalo así en el informe.
 
-Separa además las celdas de supuestos de las celdas calculadas, con un color o en una pestaña aparte, y escribe junto a cada supuesto su origen y su fecha. Quien abra la hoja meses después, incluida tú, sabrá qué se puede cambiar y qué no.
+### Conservar y destruir datos
 
-### La promoción dentro del presupuesto
+Decide antes dónde se guardan las respuestas, quién accede y cuándo se borran. Separa los datos de contacto, si los hay, de las respuestas. No envíes el archivo por canales abiertos. Cuando termine el plazo que anunciaste, bórralo de verdad, incluidas las copias en el correo y en la papelera. Cumplir lo prometido es parte del método, y las personas que confiaron en ti volverán a contestar la próxima vez.
 
-Un audiolibro que nadie sabe que existe no se vende. La promoción cuesta dinero, horas o ambas cosas: preparar la muestra, redactar la ficha, avisar a la comunidad, organizar una escucha, medir. Ponla como partida propia y no como algo que «ya se hará». Si decides no gastar en ella, reduce en consecuencia las ventas supuestas.
+### El error de muestreo, sin fórmulas
 
-Incluye también las copias o códigos de cortesía que entregues a quienes participaron, a reseñistas o a instituciones. Cuestan poco en apariencia, y conviene que consten: afectan al trabajo de gestión y, según el acuerdo, a las liquidaciones.
+Imagina que en una librería la mitad de los lectores de relatos escucha audiolibros. Si preguntas a diez elegidos al azar, no siempre te saldrán cinco: a veces tres, a veces siete. Esa variación se debe solo a quién te tocó. Con cien elegidos al azar, los resultados se agruparían mucho más cerca de la mitad. Es el error de muestreo, y disminuye con más casos, pero cada vez más despacio.
 
-### Cuándo parar
+Hay dos cosas que ese error no cubre. No cubre que tu lista de partida dejara fuera a alguien, como quienes no tienen correo. Y no cubre que quienes respondieron sean distintos de quienes no. Por eso una encuesta enorme hecha a quien quiso entrar en un enlace puede estar más equivocada que una pequeña bien sorteada. El tamaño no arregla un sesgo.
 
-Define antes de empezar las condiciones para detener el proyecto o cambiar de plan: que la muestra muestre una duración muy superior, que no se obtengan los permisos, que el apoyo no se conceda antes de una fecha o que la prueba técnica revele que hace falta un estudio. Sitúa esas puertas de decisión antes de los gastos grandes. Parar después de la muestra cuesta una tarde; parar con medio libro grabado cuesta dinero, confianza y un acuerdo que resolver.
+Puedes hacer el experimento en casa con papeles de dos colores en una bolsa: saca diez, anota, devuelve y repite varias veces. Ver cómo salta el resultado enseña más prudencia que cualquier explicación.
 
-Lo ya gastado no debe decidir por ti. La pregunta en cada puerta es cuánto falta por invertir y qué se puede esperar a cambio, no cuánto se ha invertido.
+### Medir conductas, actitudes e intenciones
 
-### Presupuesto en dinero y presupuesto en tiempo
+Conviene saber qué estás preguntando. Una **conducta** es algo que la persona hizo: escuchó un audiolibro la semana pasada. Una **actitud** es lo que opina: le parecen cómodos. Una **intención** es lo que cree que hará: escuchará el próximo. Las tres informan, pero se relacionan de forma imperfecta. Mucha gente tiene buena opinión de cosas que no usa y declara intenciones que no cumple.
 
-En un proyecto pequeño, el límite suele ser el calendario de las personas más que la cifra. Convierte las horas de cada tarea en semanas reales: si editas cuatro horas por semana y la estimación son treinta, son casi ocho semanas, sin contar la espera de correcciones. Haz un calendario con las dependencias. No se edita lo que no se ha grabado ni se envía lo que no se ha verificado.
+Para decidir una inversión, apóyate primero en conductas, usa las actitudes para entender razones y trata las intenciones con la mayor cautela. Cuando puedas, contrasta la encuesta con un dato de comportamiento, como préstamos, descargas o ventas de una muestra, sabiendo que tampoco ese dato cuenta todo.
 
-Señala quién es imprescindible en cada paso y qué pasa si falta dos semanas. Si toda la escucha depende de una sola persona que además lleva otros títulos, ese es un riesgo que merece margen. Cuando la fecha de publicación es fija, por una feria o un aniversario, calcula hacia atrás desde ella y decide desde el principio qué se recortará si el plazo no da: el alcance, nunca la comprobación.
+### La pregunta sobre el precio
 
-### Cuando participan varias partes en los ingresos
+Preguntar «¿cuánto pagarías?» suele dar respuestas poco fiables, porque nadie está pagando y la cifra se inventa en el momento. Se puede preguntar cuánto pagó la última vez por algo parecido, o mostrar un precio concreto y preguntar si lo compraría, aun sabiendo que es una intención. Los métodos especializados de fijación de precios existen y requieren más de lo que abarca esta clase. No fijes un precio solo con diez respuestas.
 
-Si la autora, quien narra y la editorial comparten ingresos, haz la cuenta de cada una. La hoja puede mostrar un proyecto aceptable para quien publica y muy pobre para quien narra, o al revés. Escribe junto a cada parte las horas que aporta, el dinero que adelanta y lo que recibiría en los tres escenarios. Con esa tabla en común la negociación parte de lo mismo para todos, y el acuerdo que salga tendrá menos sorpresas. No obliga a repartir por partes iguales: obliga a que el reparto se vea.
+### El análisis de las respuestas abiertas, con un ejemplo
+
+Supón que ocho personas contestaron a «¿qué te frena a escuchar libros?» con frases propias. Una escribe: «me quedo dormido»; otra: «pierdo el hilo si cocino»; otra: «no sé dónde conseguirlos»; dos mencionan que la voz les molesta; una dice que prefiere subrayar.
+
+Lee todas y propón categorías: atención, acceso, voz, costumbre de anotar. «Me quedo dormido» y «pierdo el hilo» caen en atención, aunque una alude al momento y otra a la tarea simultánea. Si la diferencia importa para tu decisión, sepáralas.
+
+Escribe una definición de una línea por categoría y pide a otra persona que clasifique las mismas frases sin ver las tuyas. Donde difieran, mejora la definición. Al informar, da el conteo y una frase de ejemplo por categoría, parafraseada si es reconocible.
+
+Y piensa en lo que no apareció. Nadie mencionó el precio. No significa que no importe: la pregunta se hizo a personas que quizá nunca llegaron a mirar cuánto cuesta.
+
+### Comprobar que la herramienta hizo lo que crees
+
+Los formularios cometen errores silenciosos: una pregunta marcada como obligatoria que no debía serlo, opciones que no se guardan, respuestas duplicadas. Envía tres respuestas de prueba con valores que recuerdes, descarga el archivo y compara. Comprueba cómo exporta los acentos, las fechas y las respuestas múltiples. Borra esas pruebas antes de recoger datos reales y anótalo.
+
+Guarda una copia sin modificar del archivo original y trabaja sobre otra. Si limpias o recodificas, deja escrito qué cambiaste. Dentro de unos meses no recordarás por qué una fila desapareció.
+
+### De la tabla a la decisión
+
+Un análisis termina cuando dice qué se hará. Redacta la decisión con sus condiciones: qué probarás, con qué medida, durante cuánto tiempo y qué resultado te haría parar. Si los datos no bastan para decidir, la decisión es averiguar más, y conviene decir qué y cuánto cuesta. Lo que no es aceptable es usar la encuesta para justificar una decisión ya tomada y presentar la duda como apoyo.
+
+### Preguntar a menores y a grupos vulnerables
+
+Si tu población incluye menores, personas con discapacidad intelectual, pacientes o personas en situación de dependencia, las exigencias suben. Hace falta permiso de quien corresponda además del acuerdo de la persona, un lenguaje adaptado, más tiempo y la garantía de que negarse no tiene consecuencias. Una alumna a quien pregunta su profesor, o un residente a quien pregunta el personal que lo cuida, puede sentir que no puede decir que no. Quien recoge las respuestas no debería ser quien tiene poder sobre ellas, cuando sea posible.
+
+Pregunta solo lo imprescindible y evita temas sensibles que no sean necesarios para la decisión. Muchas instituciones tienen protocolos propios y a veces comités que deben aprobar la encuesta antes. Averígualo antes de empezar, porque detener un estudio a la mitad desperdicia la confianza de quienes ya contestaron.
+
+### Devolver algo a quien contestó
+
+Cuando sea posible, cuenta a los participantes qué aprendiste y qué decidiste. Basta un párrafo en la biblioteca o un mensaje a quienes pidieron recibirlo. Muestra que sus respuestas sirvieron, permite que corrijan un malentendido y hace más probable que participen de nuevo. No incluyas datos que permitan reconocer a nadie, y no presentes la devolución como publicidad.
+
+### Leer encuestas ajenas
+
+Con lo aprendido puedes juzgar las cifras que te llegan. Ante un titular sobre hábitos de lectura, busca el informe y responde: quién preguntó y quién pagó, a qué población, cómo se eligió a las personas, cuántas contestaron, en qué fechas, con qué palabras exactas y qué contaba como leer. Algunos barómetros oficiales publican todo esto en una ficha técnica; si una cifra no la tiene, úsala con mucha reserva o no la uses.
+
+Compara con cuidado encuestas de años distintos: si cambió la pregunta o la forma de recogida, la diferencia puede venir de ahí. Y no restes porcentajes de países con métodos distintos como si midieran lo mismo. Citar bien una encuesta ajena es citar también sus límites, en la misma frase y no al final del documento.
 
 ## Ejemplo guiado
 
-### Caso 1: el presupuesto de Oficios del muelle
+### Caso 1: la encuesta de Rosario
 
-Cifras hipotéticas en unidades monetarias.
+Datos ficticios.
 
-**Paso 1.** 46 800 palabras, 148 por minuto: 5,3 horas terminadas.
+**Decisión.** Publicar o no en audio los relatos este año.
 
-**Paso 2.** Partidas.
+**Población.** Lectores adultos de relatos que visitan dos librerías y la biblioteca.
 
-| Partida | Cálculo | Importe |
-| --- | --- | --- |
-| Narración | 5,3 h terminadas × 150 | 795 |
-| Edición y masterización | 5,3 h × 90 | 477 |
-| Dirección y revisión propia | 30 h × 12 | 360 |
-| Portada y licencias | estimación pedida | 150 |
-| Equipo repartido | 300 entre 3 títulos | 100 |
-| Imprevistos | 15 % de lo anterior | 282 |
-| Total | | 2 164 |
+**Cuestionario rehecho.**
 
-**Paso 3.** Margen por venta supuesto: 3.
+1. En los últimos tres meses, ¿has escuchado algún audiolibro? Sí / No / No lo recuerdo.
+2. Si sí: ¿en qué momento la última vez? Abierta.
+3. La semana pasada, ¿cuántos días leíste relatos o novela? Cero a siete.
+4. ¿Qué te frena a escuchar libros? Opciones: no tengo cómo, precio, prefiero leer, me distraigo, voz, otro, nada.
+5. Si saliera un audiolibro de relatos, ¿qué tendría que tener para que lo probaras? Abierta.
 
-**Paso 4.** Equilibrio: 2 164 entre 3, unas 722 ventas.
+**Piloto con tres personas.** Una no sabe si un pódcast narrado cuenta. Se añade una definición. Otra pide «no tengo interés» en las opciones.
 
-**Paso 5.** El impreso vendió 600 en dos años. Suponer 722 ventas de audio no tiene apoyo.
+**Recogida con diez.** Cinco escucharon; tres de ellos en trayectos o tareas domésticas. De quienes no, tres dicen preferir leer, uno el precio, uno no tiene cómo.
 
-**Paso 6.** Alternativas. Reparto para la narración: sale la partida de 795 y su parte de imprevistos, unos 119; el fijo queda en 1 250 y el margen baja a 1,80: equilibrio de 695. Apenas mejora y traslada el riesgo a Nadia. Con apoyo cultural que cubra 1 000: fijo 1 164, margen 3, equilibrio de 388.
+**Análisis.** Cinco de diez escucharon; el uso principal ocurre mientras hacen otra cosa. No se puede decir que la mitad de los lectores escuchen. Se decide probar con un solo relato en audio, medir descargas y pedir opinión antes de grabar la colección entera.
 
-**Paso 7.** Decisión: producir solo si se consigue apoyo, y escribir que el objetivo incluye acceso para personas mayores de la zona. Escenario bajo, 100 ventas: ingreso 300, pérdida 864 incluso con apoyo. Se acepta o no se hace.
+**Comparación.** La encuesta original habría llevado a grabar todo sobre la base de una pregunta que sugería la respuesta a contactos propios.
 
-### Caso 2: la cuenta que faltaba
+### Caso 2: una escala mal usada
 
-Alguien propone: «200 ventas a 12 son 2 400, cubrimos». Pero 12 es precio, no ingreso. Con margen de 3 son 600. La diferencia, 1 800, era el error completo.
+Nicanor Vargas pregunta «Del uno al cinco, ¿cuánto te gusta leer?» y reporta media de cuatro. Al preguntar por días leídos la semana pasada, la mitad marca cero o uno. Las dos respuestas miden cosas distintas: actitud y conducta. Informa ambas y no usa la primera como prueba de hábito.
 
-### Caso 3: revisar a los seis meses
+### Caso 3: el orden que cambió la respuesta
 
-Todo sigue siendo ficticio. Teresa produjo el título con un apoyo local. A los seis meses, la hoja dice: previsto, 60 ventas; real, 38 ventas y 45 préstamos de biblioteca. El costo real fue 2 310 frente a 2 164: la diferencia vino de dos sesiones de repaso por cambios del autor.
+Marcial Fuentes pregunta primero: «¿Qué opinas de la cubierta azul del nuevo libro?», con la imagen delante, y después: «¿Qué te hace elegir un libro?». En la segunda, casi todos dicen «la cubierta».
 
-Antes de llamar fracaso o éxito, separa. Las ventas están por debajo; los préstamos no se habían previsto y cumplen el objetivo de acceso que se escribió. La desviación de costo tiene una causa que se puede prevenir cerrando el texto antes de grabar. Teresa actualiza sus proporciones, anota para el siguiente proyecto una línea de repasos por cambios de texto y no extrapola: seis meses de un libro local no dicen cuánto venderá una novela. La hoja ya no es una promesa incumplida; es el primer dato propio de la editorial.
+**Análisis.** La primera pregunta colocó la cubierta en la mente antes de la pregunta general. No se sabe si habrían mencionado la cubierta sin ese estímulo.
 
-### Qué enseñan estos casos
+**Cambio.** Pregunta primero, sin imagen: «La última vez que elegiste un libro, ¿qué te llevó a él?», y al final muestra las cubiertas. En una segunda ronda con personas nuevas, aparecen con más fuerza la recomendación de alguien y el tema.
 
-Los casos enseñan a desconfiar de la primera cifra cómoda. Antes de presentar la tuya, di en voz alta de dónde sale cada número y cuál cambiarías primero si alguien lo pusiera en duda. Si no puedes contestar, todavía es una intuición con formato de tabla, lo cual no la hace inútil, pero sí exige presentarla como tal. Guarda la versión con la que se decidió, sin sobrescribirla, para que dentro de un año puedas comparar lo que creías con lo que ocurrió y aprender algo de la diferencia.
+**Cautela.** Las dos rondas tienen pocas personas y distintas. La diferencia sugiere un efecto de orden, pero no lo demuestra. Aun así, la versión nueva es mejor por razones de diseño que no dependen del resultado.
+
+### Caso 4: la tabla que engañaba
+
+Ofelia Arriagada obtiene veinte respuestas y escribe en su informe: «el ciento por ciento de los mayores de sesenta prefiere papel». Al mirar la tabla, los mayores de sesenta eran dos.
+
+**Corrección.** Escribe el conteo, dos de dos, junto al total de cada grupo, y añade que con tan pocos casos no se puede describir a nadie. Borra el porcentaje.
+
+**Además.** Revisa cómo llegaron esas dos personas: ambas eran familiares de alguien del equipo. Su respuesta se anota, pero se declara el vínculo.
+
+**Lo que queda.** Una pregunta para la siguiente ronda: invitar a más lectores de esa edad en la biblioteca y ver si el patrón se mantiene. Un número pequeño sirve para saber dónde mirar, y para nada más. Cuando la tabla se presente al equipo, la columna de totales va en negrita, para que nadie cite la fila sin su tamaño.
 
 ## Práctica
 
-### Taller: presupuesto y retorno
+**Materiales:** una decisión, hoja o formulario, diez personas, hoja de cálculo o papel.
 
-**Materiales.** Tus tiempos medidos, el número de palabras, condiciones de al menos un canal con fecha, hoja de cálculo.
+**Tiempo total aproximado:** cuatro horas repartidas.
 
-**Tiempo.** Unas dos horas y media.
+**Paso 1 (30 minutos).** Decisión, pregunta de investigación y población.
 
-1. **Duración (15 minutos).**
-2. **Tareas y horas (30 minutos).**
-3. **Costos (30 minutos).** Pide o marca como hipótesis cada tarifa.
-4. **Ingreso por unidad (20 minutos).**
-5. **Equilibrio y formas de pago (25 minutos).**
-6. **Escenarios y sensibilidad (20 minutos).**
-7. **Caja y decisión (10 minutos).**
+**Paso 2 (60 minutos).** Redacta entre seis y diez preguntas, con texto de consentimiento.
 
-**Entregables.** `presupuesto-y-retorno.md` y la hoja de cálculo.
+**Paso 3 (30 minutos).** Piloto con dos o tres personas pensando en voz alta. Corrige y anota los cambios.
+
+**Paso 4 (60 minutos).** Recoge diez respuestas, distintas de las del piloto si puedes.
+
+**Paso 5 (45 minutos).** Frecuencias, categorías y una tabla.
+
+**Paso 6 (15 minutos).** Conclusiones, límites y decisión.
+
+**Entregables:** `encuesta.md` con decisión, consentimiento, cuestionario, cambios del piloto, resultados sin identificadores y límites.
+
+**Antes de empezar.** Toma tu decisión editorial y escríbela arriba de la hoja. Cada ejercicio debería acercarte a ella. Si alguno no tiene relación, anota por qué y qué otra pregunta sí la tendría. Al terminar, tendrás medio cuestionario redactado y revisado, listo para la prueba piloto.
 
 ## Ejercicios
 
-### 1. Duración
+**1. Desinducir.** Reescribe «¿Verdad que las portadas nuevas son más bonitas?». *Criterio de aceptación:* no sugiere respuesta. *Solución comentada:* mostrar ambas en orden alternado y preguntar qué comunica cada una.
 
-Calcula las horas de tres textos de 20 000, 70 000 y 150 000 palabras a 155 por minuto.
+**2. Dividir.** Separa «¿Te parecen claros y útiles los índices?». *Criterio de aceptación:* dos preguntas con opciones propias. *Pista:* claro y útil pueden diferir.
 
-**Criterio:** muestra la operación. **Solución comentada:** aproximadamente 2,2, 7,5 y 16,1 horas.
+**3. Recordable.** Convierte «¿cuánto lees al año?». *Criterio de aceptación:* periodo corto y unidad concreta. *Pista:* la semana pasada.
 
-### 2. Margen
+**4. Población.** Di a quién representa una encuesta difundida en el boletín de la editorial. *Criterio de aceptación:* reconoces quién queda fuera. *Solución comentada:* a suscriptores que abren y responden.
 
-Con precio 15, neto 13, canal 35 %, autor 25 % de lo ingresado.
+**5. Cruce.** Dibuja una tabla de dos variables con tus datos. *Criterio de aceptación:* cuentas, no porcentajes engañosos. *Pista:* indica el total de cada fila.
 
-**Criterio:** ingreso y margen. **Pista:** 4,55 para la editorial y algo más de 3,41 tras el autor.
+**6. Consentimiento.** Redáctalo en cinco líneas. *Criterio de aceptación:* finalidad, uso, plazo, voluntariedad, contacto. *Pista:* lenguaje corriente.
 
-### 3. Punto de indiferencia
+**Revisión antes de enviar.** Contesta tú el cuestionario como si fueras la persona menos parecida a ti de tu población: alguien que casi no lee, que no conoce tu sello, que usa un teléfono viejo y tiene dos minutos. Cada vez que dudes qué significa una pregunta, o que no encuentres tu respuesta entre las opciones, hay un fallo. Pide después a otra persona que haga lo mismo sin explicarle nada. Las explicaciones que te sientas tentado a dar son las frases que faltan en el propio cuestionario.
 
-Fijo 900 frente a reparto del 30 % de 5 por venta.
+**Cuándo no hacer una encuesta.** Si ya tienes la respuesta en datos propios, si la decisión está tomada, si no vas a cambiar nada según lo que salga o si no puedes proteger lo que recojas, no la hagas. Preguntar cuesta tiempo a otras personas y ese coste solo se justifica cuando lo que digan puede influir en algo. A veces observar qué libros se piden, mirar las devoluciones o conversar con tres lectores responde mejor y con menos molestia. Elegir no encuestar también es una decisión de método, y merece quedar escrita con su razón.
 
-**Criterio:** unidades en que se igualan. **Solución comentada:** 900 entre 1,5 son 600.
+Guarda el cuestionario final junto a los resultados, con su fecha y su versión, para que cualquiera pueda repetir la medición en las mismas condiciones y comparar sin adivinar qué palabras se usaron la primera vez.
 
-### 4. Supuesto dominante
+### Lo que queda para la siguiente vez
 
-Varía cuatro supuestos un 20 %.
+Anota al terminar qué pregunta funcionó mejor, cuál produjo respuestas confusas y qué no preguntaste y habrías necesitado. Ese cuaderno de método, de media página por encuesta, hace que la segunda sea mejor que la primera y ayuda a quien tome el relevo. Incluye también cuánto tiempo te llevó cada paso, porque la próxima vez te permitirá decir con honestidad si cabe en el calendario antes de prometer resultados para una fecha.
 
-**Criterio:** identificas el que más mueve el equilibrio. **Pista:** uno cada vez.
-
-### 5. Caja
-
-Haz un calendario de doce meses.
-
-**Criterio:** señalas el saldo mínimo. **Pista:** incluye el retraso de las liquidaciones.
-
-### 6. Dos ofertas
-
-Redacta un encargo único y compara dos ofertas inventadas o reales.
-
-**Criterio:** la tabla muestra qué incluye cada una, el total para tu duración estimada y el trabajo que te quedaría. **Pista:** añade una fila para lo que pasa si el canal rechaza un archivo.
-
-### 7. Previsto y real
-
-Con los tiempos de tu capítulo, completa las dos columnas y explica las tres mayores desviaciones.
-
-**Criterio:** cada desviación tiene causa y una acción para el siguiente proyecto. **Pista:** si nunca estimaste antes de empezar, hazlo ahora para el capítulo siguiente y vuelve después.
-
-### 8. La recomendación
-
-Escribe en seis frases tu recomendación sobre el título.
-
-**Criterio:** incluye pérdida máxima, equilibrio, indicios, condiciones previas y fecha de revisión. **Pista:** pide a alguien que la apruebe o la rechace sin ver la hoja y anota qué le faltó.
-
-### 9. Auditar una hoja
-
-Intercambia tu hoja con otra persona y busca errores de unidades, omisiones y porcentajes sobre bases distintas.
-
-**Criterio:** se entregan las comprobaciones hechas y cada hallazgo con su corrección y su efecto en el equilibrio. **Pista:** empieza poniendo las ventas en cero y comprobando la duración por dos caminos.
+Si la encuesta se repetirá, decide qué preguntas se mantendrán idénticas para poder comparar, y cambia solo las que demostraron fallar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Presupuesto muy bajo | Se cuentan horas de audio como de trabajo | Proporciones medidas por tarea |
-| Retorno inflado | Se usa el precio | Calcular ingreso por unidad |
-| Trabajo propio en cero | No hay factura | Asignar costo por hora |
-| Demanda inventada | Deseo | Indicios y cálculo inverso |
-| Sorpresa de caja | No se miró el calendario | Saldo mensual |
-| Sin margen | Optimismo | Imprevistos visibles |
+| Preguntar a amigos y generalizar | Es cómodo | Declarar conveniencia y ampliar |
+| Preguntas que sugieren | Se busca confirmar | Redacción neutra y piloto |
+| Sin piloto | Prisa | Dos personas en voz alta |
+| Pedir datos innecesarios | Por si acaso | Minimizar |
+| Porcentajes con diez casos | Aparentan precisión | Usar conteos |
+| Leer intención como venta | Se confunde decir con hacer | Preguntar conducta pasada |
+| Omitir el cuestionario en el informe | Se ve como detalle | Incluirlo entero |
 
-El error que hunde proyectos es confundir ingreso bruto con dinero disponible. El que daña relaciones, ofrecer reparto sin enseñar cuánto habría que vender.
+El más grave es recoger datos personales sin finalidad ni protección. Le sigue convertir una muestra de conveniencia en afirmación sobre «los lectores» y gastar dinero con esa base.
+
+Si al revisar tu cuestionario aparecen dos o más de estos síntomas, no lo envíes todavía. Corrige, vuelve a probar con una persona y anota el cambio. Un día de retraso cuesta mucho menos que una decisión tomada sobre respuestas que no significan lo que creías.
+
+Un cuestionario honesto deja sitio para la respuesta que menos te conviene. Comprueba que la tenga antes de enviarlo, y que puedas explicar qué harías si la mayoría la elige.
+
+Y guarda siempre una copia de lo que preguntaste.
 
 ## Autoevaluación
 
-**1. ¿Qué es una hora terminada?**
+1. ¿Por qué empezar por la decisión?
 
 <details><summary>Respuesta</summary>
 
-Una hora de audio final; consume varias horas de trabajo en distintas tareas.
+Porque determina qué hace falta saber y evita preguntas que no cambiarán nada.
 
 </details>
 
-**2. ¿Cómo se calcula el equilibrio?**
+2. ¿Qué permite una muestra de conveniencia?
 
 <details><summary>Respuesta</summary>
 
-Costo fijo dividido por el margen que deja cada unidad tras costos variables.
+Explorar, detectar problemas y generar hipótesis; no estimar porcentajes de la población.
 
 </details>
 
-**3. ¿Por qué valorar el trabajo propio?**
+3. ¿Qué es una pregunta doble?
 
 <details><summary>Respuesta</summary>
 
-Porque consume tiempo que podría dedicarse a otra cosa y afecta a la decisión real.
+La que pide dos juicios y admite una sola respuesta, de modo que no se sabe a cuál responde.
 
 </details>
 
-**4. ¿Qué muestra la sensibilidad?**
+4. ¿Para qué sirve pensar en voz alta en el piloto?
 
 <details><summary>Respuesta</summary>
 
-Qué supuesto cambia más el resultado y por tanto dónde investigar o protegerse.
+Para ver cómo entiende cada quien las preguntas y descubrir palabras confusas u opciones ausentes.
 
 </details>
 
-**5. ¿Cuándo conviene el reparto al productor?**
+5. ¿Qué límite tiene la media de una escala?
 
 <details><summary>Respuesta</summary>
 
-Con ventas por debajo del punto en que ambas fórmulas se igualan, lo que implica que quien narra cobraría menos.
+Oculta la distribución: la misma media puede salir de repartos muy distintos.
 
 </details>
 
-**6. ¿Puede producirse un título que perderá dinero?**
+6. ¿Cuándo no puedes hablar de causa?
 
 <details><summary>Respuesta</summary>
 
-Sí, si hay un objetivo distinto declarado y la pérdida está prevista y se puede asumir.
+En una encuesta observacional como la de la clase: dos cosas pueden aparecer juntas por un tercer factor o por causalidad inversa.
+
+</details>
+
+7. ¿Qué incluye el consentimiento?
+
+<details><summary>Respuesta</summary>
+
+Quién eres, finalidad, qué se guarda y cuánto tiempo, quién lo verá, que es voluntario y cómo contactar.
 
 </details>
 
@@ -408,98 +434,62 @@ Sí, si hay un objetivo distinto declarado y la pérdida está prevista y se pue
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Presupuesto | budget | Estimación ordenada de costos. |
-| Hora terminada | finished hour | Hora de audio final. |
-| Margen por unidad | unit contribution | Lo que queda de cada venta tras costos variables. |
-| Punto de equilibrio | break-even point | Ventas que cubren la inversión. |
-| Escenario | scenario | Conjunto coherente de supuestos. |
-| Sensibilidad | sensitivity analysis | Efecto de variar un supuesto. |
-| Flujo de caja | cash flow | Entradas y salidas de dinero en el tiempo. |
+| Población | population | Conjunto del que se quiere decir algo |
+| Muestra | sample | Parte que contesta |
+| Muestra de conveniencia | convenience sample | La formada por quien está disponible |
+| Muestreo aleatorio | random sampling | Selección al azar desde un marco |
+| Sesgo | bias | Desviación sistemática en los datos |
+| Pregunta inductiva | leading question | La que sugiere la respuesta |
+| Prueba piloto | pilot test | Ensayo previo del instrumento |
+| Entrevista cognitiva | cognitive interview | Pensar en voz alta para revisar preguntas |
+| Deseabilidad social | social desirability | Responder lo que queda bien |
+| Minimización de datos | data minimisation | Recoger solo lo necesario |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un presupuesto de producción y una proyección de retorno con supuestos explícitos.
+El artefacto es `encuesta.md`: encuesta diseñada y probada con diez participantes y análisis simple.
 
 Lista de verificación:
 
-- Duración calculada con ritmo declarado.
-- Tareas, horas y tarifas con origen o marcadas como hipótesis.
-- Trabajo propio e imprevistos visibles.
-- Ingreso por unidad por canal, con fecha.
-- Equilibrio, tres escenarios y un supuesto dominante.
-- Decisión razonada.
+- Decisión y población declaradas.
+- Consentimiento antes de preguntar.
+- Preguntas sin fallos de la matriz.
+- Piloto con cambios anotados.
+- Diez respuestas sin identificadores.
+- Conteos, conclusiones y límites.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Costos | Cifra global | Por partidas | Con tiempos propios medidos |
-| Ingresos | Precio por ventas | Margen real | Mezcla de canales y caja |
-| Decisión | «Saldrá bien» | Con escenarios | Con condiciones para seguir o parar |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Preguntas inductivas y porcentajes sin muestra |
+| Suficiente | Cuestionario correcto, piloto, conteos y límites |
+| Sólido | Además, ajusta tras el piloto, conecta resultados con la decisión y propone la siguiente comprobación |
 
 ## Límites
 
-El método ordena una decisión pequeña y no sustituye una contabilidad. No recoge amortización fiscal, inflación, cambios de moneda, costos de una estructura de empresa ni el valor de oportunidad calculado con rigor. Tampoco captura lo que un libro aporta a una comunidad, a la memoria de un oficio o a una persona que no puede leerlo, y esas razones pueden pesar legítimamente más que el saldo. Lo que sí exige es no disfrazarlas de ventas: se nombran, se les pone un límite de gasto y se revisa después si se cumplieron, preguntando a las personas para quienes se hizo.
+No enseña estadística inferencial. Diez personas no permiten conclusiones generales. Las obligaciones legales dependen del país. Para investigación académica puede requerirse revisión ética.
 
-No se ofrecen tarifas ni ventas reales. No se tratan impuestos, contabilidad formal ni financiación, que dependen del país y requieren asesoría. Una proyección no es una promesa, y esto no es asesoramiento financiero.
-
-Sobre inteligencia artificial: puede armar fórmulas y también inventar tarifas o porcentajes; no aceptes ninguna cifra sin origen y declara el uso. Sobre ética: no presentes el escenario alto a quien va a cobrar por porcentaje como si fuera el esperado. Sobre accesibilidad: si el objetivo es el acceso, busca apoyos específicos y pregunta antes a quienes lo usarían.
-
-### ¿Cuánto cuesta un audiolibro?
-
-No hay una respuesta única. Depende de extensión, idioma, quién narra, quién produce y qué calidad se exige. Pide dos o tres presupuestos que incluyan las mismas tareas y compáralos partida por partida.
-
-### ¿Merece la pena grabarlo yo para ahorrar?
-
-Cuenta tus horas de aprendizaje, narración, edición y repasos, el equipo y el riesgo de rechazo, y compáralo con una oferta. A veces sale a cuenta, sobre todo si es la primera de varias obras y quieres aprender el oficio; a veces cuesta más que contratar y el resultado es peor. La prueba de un capítulo, medida, responde mejor que la intuición.
-
-### ¿Qué hago si no puedo estimar las ventas en absoluto?
-
-Calcula las necesarias para el equilibrio y el máximo que podrías perder. Si esa pérdida es asumible y el proyecto tiene otro valor para ti, decide con eso a la vista. Si no es asumible, reduce el alcance o espera a tener algún indicio.
-
-### ¿Qué precio debo poner?
-
-Depende del canal, que a veces lo fija o limita, de obras comparables que consultes en la fecha y de lo que quieras lograr. No lo calcules repartiendo tus costos entre las ventas que deseas: el oyente no paga por tu presupuesto. Prueba la hoja con dos o tres precios y mira cuánto cambian las ventas necesarias, recordando que un precio distinto puede cambiar también la demanda de un modo que no sabes.
-
-### ¿Cuento la subvención como ingreso?
-
-Cuando está concedida y conoces sus condiciones, puedes restarla del costo que debes recuperar. Mientras solo esté solicitada, muéstrala en un escenario aparte y decide qué harás si no llega.
-
-### ¿Cada cuánto actualizo la proyección?
-
-Cuando llegue el primer informe de un canal y después con una frecuencia fija, por ejemplo cada seis meses durante el horizonte que fijaste. Sustituye supuestos por datos a medida que aparezcan, conserva la versión original para comparar y anota qué cambió. También cuando un canal modifique condiciones o precios, porque entonces el equilibrio calculado ya no describe tu situación aunque las ventas sean las previstas.
-
-### ¿Qué hago con los datos de un solo título?
-
-Úsalos como referencia y con cautela. Un libro local, un lanzamiento con un acto o una temporada concreta pueden explicar buena parte del resultado. Guarda el contexto junto a las cifras.
-
-### ¿Sirve este método para un podcast o una pieza corta?
-
-Sí en lo esencial: duración, tareas, horas, costos y un objetivo declarado. Cambia la parte de ingresos, que quizá no exista por unidad, y entonces la pregunta es cuánto puedes gastar y qué esperas conseguir a cambio. Escríbelo igual, con un máximo y una fecha de revisión.
-
-### ¿Qué pasa si me piden una cifra ya?
-
-Da un rango con sus supuestos y di cuándo tendrás uno mejor, normalmente después de una muestra medida. Evita ofrecer un número único sin base, porque quien lo oye lo recordará como un compromiso y todo lo posterior parecerá un sobrecoste.
+Las formas de preguntar y contestar varían por cultura: en algunos contextos disentir se evita. Traducir un cuestionario pide probarlo de nuevo. Si usas inteligencia artificial para redactar preguntas, revísalas; no la uses para simular respuestas ni introduzcas datos de participantes. En accesibilidad, ofrece contestar en papel, oralmente o con lector de pantalla.
 
 ## Fuentes
 
-- ACX (Audible), materiales sobre producción y pago por hora terminada o reparto. Qué respalda: la existencia de la hora terminada como unidad y de ambos modelos (sugerida, no consultada en esta versión).
-- Amazon KDP, condiciones de audiolibros con voz virtual en beta. Qué respalda: ejemplo de rango de precio y porcentaje propios de una modalidad concreta (oficial, consultada el 2026-12-26).
-- Google Play Books Partner Center, políticas de audiolibros autonarrados. Qué respalda: que las condiciones de precio pueden limitar la estrategia entre canales (oficial, consultada el 2026-12-26).
-- Audio Publishers Association, informes del sector. Qué respalda: contexto de mercado para contrastar supuestos (sugerida, no consultada en esta versión).
-- Cualquier manual introductorio de contabilidad de costos. Qué respalda: costos fijos, variables y punto de equilibrio (sugerida, no consultada en esta versión).
+- Don Dillman, Jolene Smyth y Leah Christian, *Internet, Phone, Mail, and Mixed-Mode Surveys*. Qué respalda: diseño de cuestionarios y muestreo. (sugerida, no consultada en esta versión)
+- Robert Groves y otros autores, *Survey Methodology*. Qué respalda: errores de muestreo, cobertura y no respuesta. (sugerida, no consultada en esta versión)
+- Gordon Willis, *Cognitive Interviewing*. Qué respalda: la prueba de preguntas pensando en voz alta. (sugerida, no consultada en esta versión)
+- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: principios de consentimiento, finalidad y minimización en la Unión Europea. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Las formas de pago vienen de Derechos de audio y contratos con narradores y los canales de Mercado y plataformas de audiolibros. El costo de la voz generada remite a Voces sintéticas: ventajas, riesgos y ética. La promoción, que también tiene presupuesto, se ve en Marketing de audiolibros.
+Retomas Investigación y documentación y Lectura social: reseñas y recomendaciones. Alimenta Datos, analítica y economía editorial.
 
-El siguiente paso es Accesibilidad en audio. Has contado lo que cuesta producir. Ahora conviene preguntarse a quién llega de verdad lo producido y quién queda fuera, y qué habría que prever desde el principio para que no sea un gasto añadido al final.
+Los números describen respuestas; para decidir necesitas imaginar a alguien concreto sin inventarlo. La clase siguiente, Perfil de lector: personas objetivo, convierte encuestas y entrevistas en dos retratos útiles, con evidencia y supuestos marcados.
 
 ---
 
 <div align="center">
 
-**[← Clase 35.14](../../35/14/README.md) · [📘 Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.16 →](../../35/16/README.md)**
+**[← Clase 35.14](../../35/14/README.md) · [📘 Bloque 35](../../../partes/35-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.16 →](../../35/16/README.md)**
 
-[⏮ Bloque 34](../../../partes/34-psicologia-del-lector.md) · [Bloque 36 ⏭](../../../partes/36-propiedad-intelectual-y-derechos.md)
+[⏮ Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [Bloque 36 ⏭](../../../partes/36-audiolibro-y-oralidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

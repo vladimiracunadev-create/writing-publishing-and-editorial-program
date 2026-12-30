@@ -1,409 +1,314 @@
 <div align="center">
 
-# 📗 Clase 32.11 — Imagen y portada con IA
+# 📗 Clase 32.11 — Escrituras CJK
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 11 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 11 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.10](../../32/10/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.12 →](../../32/12/README.md)**
+**[← Clase 32.10](../../32/10/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.12 →](../../32/12/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Vienes de Traducción + revisión humana, donde siempre había un original con el que comparar. En una imagen generada no lo hay: nada te dice cómo debería haber salido, salvo lo que tú decidiste antes. Si cursaste Tipografía, diseño y producción física, traes nociones de cubierta, lomo, sangrado, resolución y color de impresión. De este bloque, la distinción entre asistido y generado, que en imágenes se aplica igual.
+De Tipografía multilingüe y codificación Unicode traes tres ideas que aquí son imprescindibles: un carácter es una unidad abstracta con un código, un glifo es el dibujo con que se muestra, y una fuente contiene un conjunto limitado de glifos. De Escrituras de derecha a izquierda (RTL) traes otra: la dirección de la escritura cambia el libro entero, no solo la línea. Y de la parte de tipografía y producción traes la costumbre de revisar una prueba impresa antes de dar nada por bueno.
 
-El caso es inventado. Sofía Lema autopublica una novela sobre una farera que cuida a su padre. Quiere una cubierta y no tiene presupuesto holgado. Genera cuarenta imágenes en una tarde y elige una preciosa: un faro, una mujer de espaldas, un mar gris. La sube. Una lectora señala que la mujer tiene seis dedos en la mano que apoya en la barandilla; la imprenta avisa de que la imagen no tiene resolución suficiente para el formato, y una compañera le dice que el estilo se parece mucho al de una ilustradora conocida en su círculo.
+El caso conductor es el de Elena Cortés, personaje inventado. Elena edita un libro ilustrado sobre huertos escolares y ha licenciado sus derechos para tres ediciones: una en chino para lectores de China continental, una en japonés y una en coreano. La traductora de cada idioma le entrega el texto. Elena abre la maqueta en español, pega el texto japonés en la caja donde estaba el párrafo original y ve algo que parece razonable. Envía el PDF a la editorial japonesa. La respuesta es breve y amable: hay líneas que comienzan con un punto, la letra de algunos caracteres tiene una forma que allí se percibe como china y el libro debería leerse de derecha a izquierda.
 
-El artefacto de la clase es `brief-y-comparacion-portada.md`: un brief de cubierta, tres opciones con y sin inteligencia artificial y su comparación con criterios de derechos y calidad.
+Elena no cometió errores de traducción. Cometió el error de creer que maquetar es llenar cajas con texto. Cada una de las tres escrituras trae su propia lógica, y esa lógica no se ve si no lees el idioma.
+
+Vas a producir un archivo `ficha-cjk.md`: la ficha técnica de los requisitos de maquetación de uno de estos idiomas, con fuentes, dirección, saltos de línea y la lista de comprobaciones que pedirías a una persona lectora. No necesitas saber chino, japonés ni coreano. Necesitas saber qué preguntar y qué verificar.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Redactar un brief de cubierta que sirva a una persona y a una herramienta.
-2. Comparar encargo, archivo licenciado y generación con criterios explícitos.
-3. Detectar defectos frecuentes en imágenes generadas y problemas de producción.
-4. Identificar las preguntas de derechos, términos de servicio y política de plataforma antes de usar una imagen.
-5. Evaluar la coherencia con el género y la legibilidad en miniatura.
-6. Considerar el efecto sobre ilustradoras, fotógrafos y diseñadores.
-7. Documentar el origen de cada elemento y redactar su declaración.
+1. Distinguir las escrituras del chino, el japonés y el coreano y explicar por qué no se maquetan igual.
+2. Explicar por qué un mismo código puede necesitar un dibujo distinto según el idioma declarado.
+3. Decidir entre escritura horizontal y vertical y deducir sus efectos sobre el orden de páginas.
+4. Describir las reglas básicas de salto de línea y detectar infracciones visibles en una prueba.
+5. Evaluar una fuente según cobertura, formas regionales, licencia y peso de archivo.
+6. Redactar una ficha técnica que permita a una maquetadora ejecutar el trabajo y a una lectora revisarlo.
 
 ## Por qué importa
 
-La cubierta es la primera promesa del libro. Dice de qué género es, a quién se dirige y con qué cuidado se hizo, antes de que nadie lea una línea. Un error en ella se reproduce en cada tienda, catálogo y ejemplar impreso.
+Un lector de japonés que encuentra un punto al principio de una línea reacciona como reaccionarías tú ante una coma al principio de un renglón. No es un detalle estético: comunica que el libro no se cuidó, y esa impresión contamina todo lo demás, incluida la traducción. El daño puede ser mayor que el de una errata, porque se repite en cada página.
 
-La generación de imágenes ha puesto al alcance de cualquiera resultados vistosos. También ha traído problemas nuevos: defectos que se descubren tarde, incertidumbre sobre qué derechos se obtienen, obras que se parecen demasiado a las de personas vivas, lectores que rechazan una cubierta al identificarla como generada y profesionales que ven cómo disminuyen encargos. Ninguno de estos puntos tiene una respuesta única, y todos deben mirarse antes de publicar.
+Hay además riesgos materiales. Una fuente sin cobertura suficiente produce cuadros vacíos en nombres propios. Un PDF con fuentes CJK incrustadas por completo pesa mucho y puede exceder los límites de una plataforma. Un libro impreso encuadernado por el lado equivocado no se arregla después del tiraje.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Brief | Fija propósito y límites antes de ver imágenes | Evita elegir por deslumbramiento |
-| Generación | Compone imagen desde una descripción | Puede fallar en anatomía, objetos y letras |
-| Producción | Exige tamaño, resolución y perfil de color | Una imagen bonita puede no imprimir bien |
-| Derechos | Dependen de ley, términos y parecido | Usar no es lo mismo que ser titular |
-| Plataforma | Define qué debe declararse o está prohibido | Incumplir puede retirar el libro |
-| Oficio ajeno | La decisión afecta a creadores | Es parte del juicio editorial |
+| Repertorio amplio | Miles de caracteres en uso | Una fuente corriente no los cubre |
+| Formas regionales | Un mismo código admite dibujos distintos | El lector percibe el idioma equivocado |
+| Sin espacios entre palabras | El corte de línea se decide por reglas | Puntos o paréntesis mal colocados |
+| Escritura vertical | Columnas de derecha a izquierda | Cambia la encuadernación y el orden |
+| Ruby | Anotación pequeña junto al texto | Pide interlínea y revisión propia |
 
 ## La idea, paso a paso
 
-### Qué hace una cubierta
+### Tres idiomas, no uno
 
-Una cubierta identifica (título, autoría), orienta (género, tono, público) y atrae. En una tienda en línea se ve primero muy pequeña, entre otras. Por eso se juzga a dos tamaños: el de miniatura, donde deben leerse el título y la idea visual, y el real, donde no deben aparecer defectos.
+La sigla CJK reúne chino, japonés y coreano porque comparten un problema técnico: necesitan muchos más signos que un alfabeto latino y ocupan, en general, un cuadrado de tamaño uniforme. Pero son idiomas distintos, con escrituras distintas y públicos distintos. Tratar «lo asiático» como un solo bloque es el primer error, y conviene desmontarlo antes de hablar de fuentes.
 
-La **coherencia de género** es la relación entre lo que la cubierta promete y lo que el libro da. Las convenciones visuales de la novela negra, la romántica o el ensayo ayudan al lector a encontrar lo suyo. Seguirlas sin más produce cubiertas intercambiables; ignorarlas puede atraer a quien se sentirá engañado. Para conocerlas, mira libros recientes del género en tiendas y bibliotecas, sin copiarlos.
+El **chino** escrito usa caracteres llamados han, que representan sobre todo sílabas con significado. Existen dos grandes conjuntos de formas: el simplificado, habitual en China continental y en Singapur, y el tradicional, habitual en Taiwán, Hong Kong y en muchas comunidades fuera de China. No son dos tipografías. Son dos repertorios con diferencias de forma y, a veces, de correspondencia: varios caracteres tradicionales pueden haberse fundido en uno solo simplificado, de modo que convertir automáticamente en una u otra dirección puede producir errores. Además, cambian palabras y usos entre regiones, igual que el español cambia entre países.
 
-### El brief
+El **japonés** combina tres sistemas en la misma línea: kanji, de origen chino, y dos silabarios, hiragana y katakana. A eso se suman letras latinas y cifras, muy frecuentes. Los kanji llevan el peso léxico, el hiragana expresa terminaciones y partículas, y el katakana suele servir para préstamos, nombres extranjeros y énfasis. Una línea japonesa es, por tanto, una mezcla de densidades visuales, y esa mezcla es parte de la lectura.
 
-Un **brief** es el documento de encargo. Se escribe antes de ver una sola imagen y sirve igual para una ilustradora, un diseñador o una sesión con una herramienta. Incluye:
+El **coreano** usa hangul, un alfabeto cuyas letras se agrupan en bloques que corresponden a sílabas. Visualmente cada bloque ocupa un cuadrado, por lo que a simple vista se parece a los otros dos. Pero por dentro funciona como un alfabeto y, a diferencia del chino y del japonés, separa las palabras con espacios.
 
-- el libro en tres líneas y su promesa;
-- el lector al que se dirige y el género;
-- tono y dos o tres ideas o motivos, explicando por qué;
-- lo que no debe aparecer (un desenlace revelado, un tópico, un símbolo equívoco);
-- formatos, medidas y plazos;
-- presupuesto, usos previstos (impreso, digital, promoción, audiolibro) y territorios;
-- qué se declarará sobre herramientas y quién aprueba.
+![Comparación en tres columnas entre chino, japonés y coreano: qué signos usa cada uno, cómo separa palabras y qué cuidado pide al maquetar](../../../assets/diagramas/clases/32-11-1.svg)
 
-Si el texto del brief pudiera valer para cien novelas, falta trabajo. «Un faro melancólico» describe una postal. «La barandilla oxidada que ella pinta cada primavera, porque pintar es lo que hace cuando no puede ayudar» ya contiene una imagen propia.
+La figura resume lo que debes recordar antes de abrir un programa de maquetación: hay tres preguntas distintas. La tabla de signos, la separación de palabras y el cuidado particular cambian de un idioma a otro. La comparación simplifica a propósito. No recoge que en textos chinos y japoneses aparecen palabras latinas con espacios, ni que el coreano puede incluir de vez en cuando caracteres han, por ejemplo en textos académicos o nombres.
 
-### Cómo genera imágenes un modelo
+### El problema del mismo código y otro dibujo
 
-Un modelo de imagen aprendió regularidades visuales de grandes colecciones de imágenes con sus descripciones. Al pedirle algo, compone una imagen estadísticamente coherente con la descripción. No tiene un esqueleto de la figura ni sabe cómo sujeta una mano una barandilla. Por eso aparecen dedos de más, objetos fundidos, sombras incompatibles, ventanas que no corresponden a ningún edificio y letras que parecen letras sin serlo. Los productos mejoran y cambian deprisa; lo que falla en uno puede no fallar en otro, y conviene mirar cada imagen como si fuera la primera.
+Unicode, al codificar los caracteres han, reunió en un solo código muchos caracteres que comparten origen y significado aunque sus formas difieran ligeramente entre países. Esta decisión se conoce como **unificación han**. La consecuencia práctica es importante: el número que está guardado en tu archivo no siempre dice qué dibujo debe verse. Lo dice, sumado a ese número, el **idioma declarado** y la **fuente elegida**.
 
-Dos hábitos ayudan. Ampliar al cien por cien y recorrer la imagen por cuadrantes: manos, ojos, bordes, fondo, reflejos, texto. Y preguntar a alguien que no la haya visto «¿ves algo raro?», porque quien la eligió ya no mira.
+Piénsalo con una analogía modesta. Una letra «a» escrita a mano por dos personas se reconoce como la misma letra y, sin embargo, sus trazos varían. En los caracteres han la variación es más fina y más sistemática: la posición de un punto, la dirección de un trazo, la forma de un radical. Un lector nativo la percibe de inmediato y puede leerla como un texto en otro idioma o como un texto descuidado.
 
-No pidas que la herramienta componga el título dentro de la imagen. La tipografía se hace aparte, con fuentes cuya licencia permita cubiertas, donde puedes corregir, ajustar y comprobar cada letra.
+El mecanismo para resolverlo tiene dos piezas. La primera es etiquetar el idioma del texto con precisión. Las etiquetas de idioma siguen la recomendación conocida como BCP 47, formada en la actualidad por dos documentos de la serie RFC. En ellas puedes distinguir, por ejemplo, `zh-Hans` (chino en escritura simplificada), `zh-Hant` (chino en escritura tradicional), `ja` (japonés) y `ko` (coreano). En una maqueta de HTML o EPUB esa etiqueta va en el atributo `lang`; en un programa de autoedición suele elegirse el idioma como propiedad del estilo de carácter o de párrafo. La segunda pieza es usar una fuente diseñada para esa región, no una fuente «CJK» genérica que se haya dibujado pensando en otro país.
 
-### Calidad de producción
+Contraejemplo: alguien pega el texto japonés en una caja cuyo estilo está configurado como «chino (simplificado)» y con una fuente china. Todo se ve, no hay cuadros vacíos, y sin embargo varios caracteres salen con forma china. La prueba de que un texto «se ve» no demuestra que se vea bien. Este fallo es silencioso para quien no lee el idioma, y por eso es el más peligroso.
 
-Una imagen que se ve bien en pantalla puede no servir para imprimir. Comprueba:
+### Cuántos signos y cuánto pesa
 
-- **Píxeles.** El tamaño real en píxeles frente al tamaño impreso. Muchos servicios de impresión piden alrededor de 300 puntos por pulgada para imágenes; confirma el requisito vigente de tu proveedor.
-- **Sangrado y márgenes.** La imagen debe extenderse más allá del corte, y lo importante quedar lejos del borde.
-- **Color.** La pantalla emite luz y el papel la refleja; los azules y verdes intensos pueden apagarse. Pide una prueba.
-- **Lomo y contracubierta.** Una ilustración generada en formato vertical rara vez resuelve el lomo ni deja espacio para el texto de atrás.
+Una fuente latina suele tener unos cientos de glifos. Una fuente CJK completa tiene muchos miles. No hace falta memorizar cifras; basta con entender las consecuencias.
 
-Ampliar una imagen pequeña con una herramienta inventa detalle. Puede servir, y hay que volver a revisar todo, porque lo inventado no estaba antes.
+La primera es la **cobertura**. Ninguna fuente contiene todo lo que Unicode codifica, y los nombres propios y términos especializados son el lugar donde fallan las fuentes incompletas. Debes probar la fuente con el texto real del libro, no con una muestra de la propia fundición.
 
-### Derechos: cuatro preguntas distintas
+La segunda es el **peso**. Incrustar una fuente CJK entera en un PDF o en un EPUB engorda el archivo. La solución habitual es **subconjuntar**, es decir, incluir solo los glifos que el libro usa. Es razonable, pero trae un riesgo: si alguien corrige el texto después y añade un carácter que no estaba, el glifo faltará. Cada corrección exige volver a generar el subconjunto y revisar. También debes comprobar que la **licencia** de la fuente permite la incrustación y el subconjunto, porque las condiciones varían.
 
-Se suele preguntar «¿puedo usarla?» y son al menos cuatro cuestiones.
+La tercera es la **selección de pesos**. Las familias CJK suelen ofrecer menos variantes que las latinas, y muchas no tienen cursiva. En general la cursiva no es un recurso de énfasis en estas escrituras; se usan otros medios, como un cambio de grosor, de familia o puntos de énfasis junto a los caracteres. Si tu original usa cursiva para títulos de obras o para pensamientos, hay que decidir con la traductora cómo se expresará, porque inclinar artificialmente los caracteres produce formas deformadas.
 
-**¿Qué permiten los términos del servicio?** Uso comercial, número de ejemplares, derechos que se reserva el proveedor, si otros pueden recibir imágenes iguales o usar las tuyas. Cambian entre planes y con el tiempo; guarda la versión que aceptaste.
+Como ejemplos de familias amplias, existen las Noto CJK de Google y las Source Han de Adobe, distribuidas con licencias abiertas. Verifica siempre la licencia y la versión en la fuente oficial antes de incluirlas en un libro comercial.
 
-**¿Está protegida por derechos de autor?** En varios ordenamientos la protección se vincula a la creación humana, y una imagen generada sin aportación humana suficiente puede no quedar protegida: otros podrían usarla. La Oficina del Derecho de Autor de Estados Unidos ha publicado un informe sobre este punto. La respuesta depende del país y de los hechos.
+### Horizontal y vertical
 
-**¿Infringe algo ajeno?** La imagen puede reproducir un personaje, un logotipo, una obra o un rostro reconocible. El generador no te avisa. Una búsqueda inversa de imagen ayuda a detectar parecidos evidentes y no prueba que no los haya.
+El chino, el japonés y el coreano pueden escribirse en horizontal, de izquierda a derecha, o en vertical. En la escritura vertical los caracteres se leen de arriba abajo y las columnas avanzan de derecha a izquierda. Cuál se use depende del país, del género y de la tradición.
 
-**¿Retrata a alguien?** Los derechos sobre la propia imagen protegen a las personas; una cara que se parezca a alguien real es un problema aunque no lo buscaras.
+El documento de requisitos de composición china publicado por el W3C señala que las publicaciones de Taiwán y Hong Kong suelen usar la vertical, mientras que en China continental la mayoría son horizontales. Para el japonés, los requisitos del W3C indican que las novelas suelen componerse en vertical y que esa forma seguirá siendo importante. En coreano la composición horizontal domina en la edición actual, aunque la vertical existe.
 
-Nada de esto es asesoría legal. Si la cubierta va a un proyecto con inversión, consulta.
+La dirección arrastra la **encuadernación**. Un libro japonés compuesto en vertical suele encuadernarse por la derecha, y sus páginas avanzan de derecha a izquierda, como el libro árabe que viste en la clase anterior. Uno compuesto en horizontal suele encuadernarse por la izquierda. No son detalles que puedan decidirse al final: la disposición de cubierta, contracubierta, lomo, márgenes interiores e imposición en la imprenta dependen de ello.
 
-![Matriz que cruza si un problema de la imagen se ve a simple vista con si afecta a derechos o solo a la calidad](../../../assets/diagramas/clases/32-11-3.svg)
+En la composición vertical aparecen problemas que no existen en la horizontal. Las cifras y las siglas latinas pueden colocarse de tres maneras: en pie, girando cada letra; tumbadas, girando toda la secuencia un cuarto de vuelta; o, para grupos muy cortos, horizontales dentro de la columna, técnica que en japonés se llama **tate-chu-yoko**. Si tienes una fecha como «2026» en una columna, la elección cambia cómo se lee. Los paréntesis, las comillas y el guion largo también tienen formas específicas para vertical, y una fuente debe incluirlas.
 
-El cuadro cruza lo que se ve con lo que se arriesga. Sostiene que la revisión visual solo cubre la fila de arriba: resolución, color, términos y parecidos requieren comprobaciones aparte. No sirve para medir probabilidades, y algunos defectos de calidad también tienen consecuencias, como letras que forman por azar una palabra ofensiva.
+![Cuatro cuadrantes que cruzan escritura horizontal o vertical con libro impreso o digital, con la consecuencia principal de cada combinación](../../../assets/diagramas/clases/32-11-3.svg)
 
-### Estilos de personas vivas
+La matriz te ayuda a anticipar consecuencias antes de elegir. Las combinaciones impresas tienen efectos que no se corrigen después; las digitales dependen del dispositivo y obligan a probar en lectores reales. La matriz no dice cuál es «mejor»: la decisión depende del público, del género y de lo que espera la editorial local.
 
-Pedir «al estilo de» una ilustradora concreta es el uso más discutido. El estilo, como tal, no suele estar protegido del mismo modo que una obra, y las leyes difieren. Pero aprovechar el nombre de una persona para obtener algo que compita con su trabajo plantea un problema ético claro y puede plantearlo legal. La recomendación de esta clase es no hacerlo. Describe rasgos visuales: paleta, luz, textura, composición, época. Si quieres su estilo, encárgaselo.
+En EPUB, el orden de avance de las páginas se declara en el paquete del libro y la dirección de la escritura se expresa en la hoja de estilo, con propiedades como `writing-mode`. No todos los lectores las respetan igual, así que la comprobación en dispositivos es obligatoria.
 
-### Plataformas y declaración
+### Cortar líneas sin espacios
 
-La política de contenidos de KDP consultada para este bloque pide informar de las imágenes generadas por inteligencia artificial, incluidas cubiertas e ilustraciones interiores, aunque luego se hayan editado. Otras plataformas, distribuidoras, premios y bibliotecas pueden tener reglas distintas. Verifica la vigente antes de subir.
+En español, la línea se rompe en un espacio o con un guion. En chino y japonés no hay espacios entre palabras, de modo que la línea puede romperse, en principio, entre casi cualquier par de caracteres. La restricción es otra: hay signos que **no pueden empezar** una línea y signos que **no pueden terminarla**.
 
-Además del formulario, decide qué dirás al lector en los créditos. «Cubierta compuesta por N. a partir de una imagen generada y retocada» informa. «Diseño de cubierta: N.», sin más, puede inducir a creer que ilustró.
+El ejemplo más fácil: un punto, una coma o un paréntesis de cierre no deben quedar al comienzo de una línea; un paréntesis de apertura no debe quedar al final. En japonés este conjunto de reglas se conoce como **kinsoku**, y los requisitos del W3C dedican apartados separados a los caracteres que no pueden iniciar y a los que no pueden cerrar línea. También hay grupos que no conviene separar, como los puntos suspensivos o la raya doble: el documento de requisitos chinos indica que no se parten entre líneas.
 
-Existen iniciativas para adjuntar a los archivos información verificable sobre su origen, como la especificación C2PA de credenciales de contenido. Pueden ayudar a la trazabilidad, pero los metadatos se pierden en muchos procesos y su ausencia no significa nada.
+El programa de maquetación resuelve el conflicto de distintas maneras. Puede empujar un carácter a la línea siguiente, comprimir ligeramente los espacios de la puntuación o dejar que un punto sobresalga del margen, recurso llamado puntuación colgante. Cada opción altera el aspecto del párrafo. No eliges entre «bien» y «mal», sino entre varios compromisos que la tradición editorial local acepta en distinto grado.
 
-### El efecto sobre quienes hacen imágenes
+La base técnica de todo esto es un algoritmo publicado por el consorcio Unicode, el anexo estándar número 14, que define clases de caracteres y oportunidades de salto de línea y que puede adaptarse a cada idioma y estilo. No tienes que leerlo entero. Te sirve saber que existe una norma común, que los programas la aplican con ajustes propios y que esos ajustes son los que debes configurar y revisar.
 
-Ilustradoras, fotógrafos y diseñadores han construido el lenguaje visual con el que estas herramientas se entrenaron, muchas veces sin haber sido consultados, y varios de esos usos están en disputa judicial. A la vez, hay autores que sin alternativas baratas no publicarían con cubierta digna. No se resuelve con una regla universal. Sí puedes decidir con los ojos abiertos: comparar de verdad con el encargo y con el archivo licenciado, pagar lo que encargas, acreditar y no hacer pasar una cosa por otra.
+En coreano la situación cambia porque sí hay espacios. El documento de requisitos de hangul del W3C describe que el final de línea puede decidirse por carácter o por palabra, y que se puede elegir para todo el documento o para un párrafo. Romper por palabra suele ser más legible en textos de lectura corrida, a costa de espacios más irregulares. En HTML la propiedad `word-break: keep-all` pide que no se partan las palabras coreanas; comprueba siempre el resultado.
 
-### Tres caminos
+Contraejemplo: activar la partición silábica del español en un texto coreano o dejar que un programa configurado en inglés corte líneas japonesas. El resultado puede ser legible a primera vista y romper normas en cada página.
 
-![Comparación entre encargar a una ilustradora, componer con material de archivo licenciado y generar la imagen con un modelo](../../../assets/diagramas/clases/32-11-2.svg)
+### Puntuación de ancho completo
 
-La comparación resume ventajas y cargas de cada vía. Sostiene que ninguna es gratuita: la más barata en dinero puede ser la más cara en incertidumbre o en tiempo de revisión. No vale como presupuesto; precios y condiciones se piden en cada caso, y las vías se pueden combinar.
+En estas escrituras, muchos signos de puntuación ocupan un cuadrado completo, como un carácter más: el punto japonés y chino es un pequeño círculo, las comas pueden tener formas propias y los paréntesis suelen ser de ancho completo. El documento de requisitos chinos apunta, además, que la posición de la puntuación dentro del cuadrado varía según la región: en Taiwán y Hong Kong suele centrarse, mientras que en China continental suele colocarse junto al texto que marca.
 
-### Composición: lo que la imagen debe dejar hacer a la tipografía
+Las consecuencias son dos. No sustituyas la puntuación de la traductora por signos latinos para «uniformar», porque cambiarás la convención. Y no confíes en el programa para corregirlo: si el texto mezcla puntos de ancho completo y de medio ancho, el problema está en el archivo de origen y conviene resolverlo con quien tradujo.
 
-Una cubierta no es un cuadro con un título encima. La imagen tiene que reservar un lugar donde las letras respiren, con contraste suficiente y sin competir con ellas. Muchas imágenes generadas ocupan todo el encuadre con detalle de igual intensidad, y el título acaba sobre una zona agitada donde no se lee.
+Las comillas merecen atención. En China continental se usan comillas curvas en horizontal y corchetes angulares tipo esquina en vertical; en japonés los corchetes de esquina son los habituales para el diálogo. Que un signo exista en la fuente no significa que sea el adecuado para ese idioma.
 
-Decide antes dónde irán título y nombre, y ponlo en el brief y en el boceto. Piensa en la **jerarquía**: qué se ve primero, qué después. En una autora desconocida suele mandar el título o la imagen; en una con público propio, el nombre. Comprueba la composición convirtiendo la cubierta a escala de grises: si el título desaparece, el contraste dependía del color.
+### Ruby: la anotación junto a la palabra
 
-Deja también sitio para lo que añade la producción: una faja, un sello de premio, el código de barras en la contracubierta. Quien encarga a una persona puede pedirle el archivo por capas para mover estos elementos. De una imagen generada se recibe una sola capa, y separar la figura del fondo exige trabajo de retoque que hay que presupuestar.
+**Ruby** es un texto pequeño colocado junto a otro para indicar su lectura o aclarar su sentido. En japonés se le llama furigana cuando muestra la pronunciación de un kanji. Los requisitos del W3C le dedican una sección entera, lo que da idea de su importancia: se decide a qué caracteres se asocia, qué tamaño tiene, a qué lado va y qué ocurre si la anotación es más larga que la base.
 
-### Series y consistencia visual
+En un libro infantil japonés, muchas palabras pueden llevar furigana porque el lector aún no conoce los caracteres. Elena, con su libro de huertos escolares, debe preguntar a la editorial japonesa para qué edad se destina, porque de ello depende cuánto ruby hace falta. Esa decisión afecta la interlínea: si las anotaciones no caben, las líneas se ven apretadas o irregulares.
 
-Si el libro forma parte de una serie, la cubierta es la primera de varias. Deben reconocerse como hermanas: misma estructura, tipografía y manera de ilustrar. Generar una imagen parecida a otra ya usada es poco fiable: el personaje cambia de rasgos, la luz de dirección, el trazo de grosor. Algunas herramientas permiten partir de imágenes de referencia, con resultados variables que hay que comprobar.
+En HTML existe el elemento `ruby` con sus componentes para asociar anotación y base. En autoedición, las funciones para ruby dependen del programa y de la configuración. No las improvises con texto superpuesto a mano: se desplaza en cuanto cambia una línea.
 
-Antes de elegir un camino, imagina el tercer volumen. Si tu método no permite repetir el estilo dentro de dos años, porque la herramienta cambió o desapareció, quizá la serie quede coja. Un sistema apoyado en tipografía, color y un motivo sencillo resiste mejor que uno que depende de ilustraciones irrepetibles.
+### Cifras, letras latinas y espaciado
 
-### Elementos que parecen inofensivos
+Las obras CJK incluyen con frecuencia palabras latinas, marcas, unidades y cifras. Cada salto entre escrituras necesita un pequeño margen para no verse pegado, y las tradiciones difieren sobre cuánto. Los programas suelen añadirlo de forma automática con ajustes de composición, pero conviene probarlos con el texto real.
 
-Revisa los detalles de fondo. Un cartel con letras casi legibles, un envase que recuerda a una marca, un cuadro en la pared que evoca una obra famosa, una bandera mal dibujada, un uniforme que identifica a un cuerpo real, un mapa con fronteras inventadas. Cada uno puede ofender, confundir o traer una reclamación, y casi nadie los mira porque la atención está en la figura central.
+También importa el tamaño óptico. Un carácter han con muchos trazos a tamaño muy pequeño se convierte en una mancha, especialmente en papel absorbente. El cuerpo, la interlínea y el papel deben probarse juntos; una maqueta que funciona en pantalla puede fallar impresa. En pies de foto y notas, donde se suele reducir el cuerpo, comprueba los caracteres más densos.
 
-En libros de no ficción hay un riesgo añadido: una imagen que parece documental. Una «fotografía» generada de un hecho histórico, de una persona o de un lugar puede tomarse como prueba. No la uses así. Si ilustra, que se note que ilustra y que el crédito lo diga.
+### Índices, orden y búsqueda
 
-### El contrato cuando hay una persona
+El problema no termina en la página corrida. Un libro de no ficción suele tener índice, y ordenar un índice en estas escrituras no es ordenar letras. En japonés es habitual ordenar por la lectura, es decir, por cómo se pronuncia el término, no por la forma escrita del kanji; de ahí que el índice necesite que alguien aporte la lectura de cada entrada. En chino existen varios criterios, como el orden por la romanización pinyin o por número de trazos, y cada mercado tiene preferencias. En coreano se sigue el orden de las letras del hangul.
 
-El camino con ilustradora o fotógrafo no está libre de obligaciones. Por escrito: qué obra se entrega y en qué plazo, cuántas rondas de cambios, qué usos se ceden, por cuánto tiempo y en qué territorios, si se permite modificarla, cómo se acredita, cuánto y cuándo se paga, y si puede o no emplear herramientas generativas y cómo lo declarará. Pregunta también si autoriza que su obra se use como referencia en alguna herramienta; si no lo autoriza, no se hace.
+La consecuencia práctica es clara: no puedes generar el índice de la edición traducida ordenando la columna en una hoja de cálculo y confiar en el resultado. Pide a la traductora el criterio y, si hace falta, una columna con la lectura de cada término. Si el original tiene un índice alfabético en español, su estructura no se conserva: las entradas cambian de lugar, algunas se funden y otras se separan. Presupuesta ese trabajo como indización, no como copia.
 
-Una cesión verbal o un mensaje con un «úsalo como quieras» produce problemas cuando el libro se traduce, se adapta o se imprime en merchandising. Los requisitos formales de la cesión dependen de la ley aplicable.
+La búsqueda en digital plantea algo parecido. Si el texto está codificado correctamente, el lector puede buscar; si una palabra se convirtió en imagen para esquivar un problema de fuente, desaparece de la búsqueda y de la lectura en voz alta.
 
-### Coste real de cada camino
+### De la ficha al trabajo
 
-El precio de la imagen es solo una parte. Suma el tiempo de generar y elegir, el retoque, la composición tipográfica, las pruebas de impresión, la revisión de términos, las posibles consultas y el riesgo de rehacerlo todo. Cuarenta variantes en una tarde parecen gratis y son una tarde. En el encargo suma el tiempo de escribir el brief y de dar respuesta a los bocetos.
+Todo lo anterior se convierte en un orden de decisiones que puedes seguir.
 
-Compara con horas y cantidades propias, anotadas. Para algunos proyectos la generación será lo más barato; para otros, una fotografía tuya bien hecha o una cubierta solo tipográfica lo superan en coste, en claridad y en tranquilidad. La cubierta tipográfica merece figurar siempre como alternativa: bien compuesta, es una solución editorial completa y no una renuncia.
+![Secuencia de cinco pasos para definir una maqueta CJK: fijar idioma y variante, dirección, fuente, reglas de corte y prueba con lectora nativa](../../../assets/diagramas/clases/32-11-2.svg)
 
-### Guardar el expediente
+El flujo pone primero lo que condiciona lo demás: no puedes elegir fuente sin saber la región, ni configurar cortes sin saber la dirección y el idioma. Termina en una revisión con quien lee el idioma, porque ninguna de las comprobaciones anteriores sustituye ese juicio. El flujo no es rígido: una prueba temprana puede devolverte al paso de la fuente.
 
-Por cada elemento de la cubierta (imagen, texturas, tipografías, sellos) anota de dónde viene, bajo qué permiso, con qué fecha y dónde está el comprobante. Si hubo generación, añade herramienta, plan, instrucción, imagen original sin retocar y lista de cambios. Este expediente permite contestar a una plataforma, a una distribuidora o a quien reclame, y hace posible que otra persona rehaga la cubierta para una segunda edición.
+### Lo que puedes verificar sin leer el idioma
 
-### Escribir una descripción que no delegue la decisión
+No leer chino o japonés no te deja sin recursos. Puedes comprobar que no aparezcan cuadros vacíos ni signos de sustitución; que ningún signo de puntuación quede al inicio de línea; que los números coincidan con el original; que las etiquetas de idioma estén declaradas; que la fuente usada sea la indicada y que esté incrustada; que la paginación avance en el sentido decidido; que las cubiertas, el lomo y la numeración correspondan a esa dirección; y que el número de líneas por página no varíe sin motivo.
 
-Si usas un modelo de imagen, la instrucción es parte del brief y no su sustituto. Una descripción útil dice el motivo principal, su relación con el fondo, el encuadre, el punto de vista, la luz, la paleta, la textura y el espacio libre para el título, además de lo que debe evitarse. «Barandilla de hierro en primer plano a la derecha, pintura blanca a medio aplicar sobre óxido, mar gris desenfocado al fondo, luz de mañana nublada, tercio superior despejado» deja menos al azar que «faro triste y bonito».
+Lo que no puedes comprobar es el sentido, la naturalidad, las formas regionales finas ni si las anotaciones son correctas. Para eso se necesita una persona competente en ese idioma y esa región, con tiempo presupuestado para revisar la prueba maquetada, no solo el texto en un documento.
 
-Cambia una cosa cada vez y anota qué cambió en el resultado. Si cambias cinco, no aprendes nada y no podrás repetirlo. Pon de antemano un límite de rondas. La abundancia tiene un efecto conocido por cualquiera que haya elegido fotografías: tras muchas, todas parecen iguales y se termina escogiendo por cansancio.
+### Trabajar con la editorial local y con la imprenta
 
-Desconfía de la imagen que te sorprende con algo que no pediste. Puede ser un hallazgo, y también puede ser una promesa que el libro no cumple: un niño que no está en la historia, una tormenta que sugiere una novela de aventuras, una época equivocada. Vuelve al brief y pregunta si ese elemento es verdad para este libro.
+Cuando la edición la publica una editorial local, esta suele tener criterios propios de composición. Pide su guía de estilo antes de maquetar y respeta sus decisiones aunque te sorprendan. Cuando maquetas tú para vender en ese mercado, contrata una revisión tipográfica de alguien que conozca la tradición.
 
-### Accesibilidad de la cubierta
-
-La cubierta llega a algunas personas solo como texto. El texto alternativo debe decir título, autoría y lo esencial de la imagen. A otras les llega como una forma de bajo contraste: comprueba que el título se distinga del fondo en color y en gris. Las letras muy finas o muy ornamentadas sobre una textura se pierden en miniatura y para quien ve con dificultad. Revisar esto no limita el diseño; lo hace funcionar para más lectores y casi siempre mejora la miniatura.
-
-### Cuando otra persona trae la imagen
-
-A veces el autor llega a la editorial con una imagen hecha y pide que se use. Antes de maquetar, pide por escrito cómo se hizo, con qué herramienta y plan, qué instrucción se dio, si se usó alguna imagen de referencia y de quién era, y si hubo otra persona implicada. Si no puede contestar, la editorial no puede declarar con exactitud ni defender el uso, y es razonable proponer otra vía.
-
-Explica la negativa o las condiciones en términos del proyecto: resolución, riesgo y obligaciones. No en términos de gusto ni de sospecha. El autor suele haber puesto ilusión en esa imagen, y puede conservarla como referencia de ambiente para quien ilustre.
-
-### Retirar o cambiar una cubierta publicada
-
-Conviene saber de antemano qué harías si aparece un problema después: quién decide retirarla, cuál es la cubierta de repuesto, qué ocurre con los ejemplares impresos y cómo se avisa a tiendas y distribuidora. Tener preparada una versión tipográfica sencilla cuesta una hora y permite reaccionar en el día, mientras se aclara una reclamación. Anota en el expediente la fecha del cambio y el motivo.
-
-### Reacciones del público
-
-Algunas comunidades lectoras rechazan las cubiertas generadas y lo dicen en público; otras no lo notan o no les importa. No hay forma honrada de predecirlo en general. Pregunta a lectores de tu género, mira cómo responden sus espacios y decide sabiendo que declarar con claridad suele exponer menos que ser descubierto. Si tu libro trata precisamente sobre oficios creativos, el contraste entre su contenido y su cubierta se notará más.
-
-### El proceso
-
-![Secuencia de seis pasos para una cubierta: redactar el brief, explorar opciones, revisar calidad, revisar derechos y reglas, probar en miniatura y aprobar con registro](../../../assets/diagramas/clases/32-11-1.svg)
-
-La secuencia sitúa los derechos antes de la prueba en miniatura y de la aprobación. Sostiene que descubrir un problema legal con la cubierta ya anunciada es lo más caro. No es rígida: una miniatura ilegible puede devolverte al boceto, y cambiar de imagen obliga a repetir derechos y calidad.
-
-### La prueba en miniatura y con lectores
-
-Reduce la cubierta al tamaño de un resultado de búsqueda, colócala entre cubiertas de su género y mírala cinco segundos. ¿Se lee el título? ¿Qué género dirías? Pide lo mismo a tres personas que no conozcan el libro y anota sus palabras antes de explicar nada. No preguntes cuál les gusta más, sino de qué creen que trata cada opción.
-
-### Imágenes que describen personas y lugares
-
-Las herramientas tienden a representar oficios, edades y orígenes con patrones repetidos. Una «farera» puede salir siempre joven y de cierta apariencia. Revisa que la figura corresponda al personaje y no a la media de lo aprendido. Y si la imagen parece una fotografía de un lugar real que no lo es, dilo donde pueda confundir.
+Con la imprenta hablas de encuadernación por la derecha si procede, de imposición y de papel. Un archivo correcto puede imprimirse mal si la imprenta supone que el libro se abre como los demás. Escríbelo en la orden de producción y pide una prueba encuadernada o, al menos, un plegado de muestra.
 
 ## Ejemplo guiado
 
-### Caso 1: la cubierta de Sofía
+### Caso 1: la línea japonesa con un punto al inicio
 
-Todo es ficticio.
+Elena recibe la observación y revisa su PDF. El texto es ficticio y dice, en su traducción española de partida: «Los niños plantan las semillas y apuntan la fecha.» En la maqueta, la línea se ha cortado justo antes del punto, que aparece solo al comienzo de la línea siguiente.
 
-**Paso 1: brief.** Novela intimista; lectoras y lectores adultos; promesa: cuidar a un padre en un lugar aislado. Motivo: la barandilla que se pinta cada primavera. No debe aparecer la muerte del padre. Formatos impreso y digital. Aprueba Sofía con dos lectoras.
+Paso 1: diagnosticar. Abre el estilo de párrafo y comprueba el idioma. Está definido como «español», heredado de la plantilla original. El programa aplica reglas de salto pensadas para español y, al no haber espacios, deja que el punto baje.
 
-**Paso 2: tres opciones.**
+Paso 2: corregir la causa. Define el idioma del estilo como japonés, activa el conjunto de prohibiciones de inicio y final de línea que ofrece el programa y aplica la fuente japonesa elegida. No inserta saltos manuales para «arreglar» las líneas malas, porque se descolocarían con cualquier corrección.
 
-- **A, sin IA:** fotografía propia de una barandilla oxidada con pintura fresca a medias, y tipografía.
-- **B, sin IA:** boceto de una ilustradora local, con presupuesto y cesión de usos por escrito.
-- **C, con IA:** imagen generada a partir de la descripción, sin nombres de artistas, con título compuesto aparte.
+Paso 3: comprobar. Recorre las páginas buscando líneas que empiecen por punto, coma o paréntesis de cierre, y líneas que terminen con paréntesis de apertura. Anota las que queden y pide a la editorial su criterio: empujar el carácter anterior, comprimir o dejar colgar.
 
-**Paso 3: comparar.**
+Antes: idioma heredado, fuente latina con reemplazo automático, puntos al inicio de línea. Después: idioma japonés declarado, fuente regional incrustada, sin signos prohibidos al inicio. Queda por confirmar el ruby, que solo la editorial puede decidir.
 
-| Criterio | A: foto propia | B: ilustradora | C: generada |
-| --- | --- | --- | --- |
-| Fidelidad al brief | Alta en el motivo | Alta, interpreta | Media; la barandilla parece nueva |
-| Calidad | Falta luz; se puede repetir | Boceto pendiente de acabar | Mano defectuosa en dos variantes |
-| Derechos | Propios; sin personas | Según contrato | Según términos; protección incierta |
-| Producción | Resolución suficiente | A especificar en el encargo | Requiere ampliación y revisión |
-| Declaración | Ninguna especial | Acreditar a la autora | Informar como generada |
-| Coste | Tiempo propio | El más alto | Suscripción y revisión |
+### Caso 2: tres ediciones, tres fichas
 
-**Paso 4: miniatura.** Tres personas miran. De A dicen «memorias» o «ensayo»; de B, «novela familiar»; de C, «fantasía».
+Elena escribe una ficha por idioma. Para el chino de China continental: idioma `zh-Hans`, composición horizontal, encuadernación por la izquierda, fuente de la familia para chino simplificado, puntuación según las convenciones de esa región, revisión por una lectora de esa región. Para el japonés: idioma `ja`, composición que la editorial local debe confirmar (para un libro ilustrado escolar podría ser horizontal; en una novela la expectativa sería otra), prohibiciones de salto activadas, ruby según la edad. Para el coreano: idioma `ko`, horizontal, encuadernación izquierda, corte por palabra, fuente hangul con licencia verificada.
 
-**Paso 5: decidir.** Sofía elige B en versión reducida (una ilustración para la cubierta delantera, fondo plano en lomo y contracubierta) y repite la fotografía A para la promoción. Descarta C porque promete otro género, no porque sea generada: lo anota así.
+Lo que aprende Elena es que la ficha no es la misma plantilla rellenada tres veces. Comparten campos, pero cada campo tiene su propia respuesta y, a veces, su propia pregunta pendiente. Elena anota como pendiente en el japonés «confirmar dirección antes de maquetar cubierta», y no comienza esa cubierta hasta tener la respuesta.
 
-**Antes:** la imagen más vistosa de cuarenta. **Después:** una elección con brief, tres comparaciones y razones que puede contar.
+### Caso 3: el nombre que no aparece
 
-### Caso 2: si hubiera elegido la generada
-
-Ficticio. Supón que las lectoras hubieran identificado el género en C. Sofía tendría que rehacer la mano, componer el título aparte, comprobar resolución tras ampliar, guardar los términos aceptados y la instrucción, hacer búsqueda inversa, informar en la plataforma y redactar el crédito. La tabla no prohíbe ese camino; hace visibles sus tareas.
-
-### Caso 3: la prueba de impresión
-
-Ficticio. Aprobada la ilustración, Sofía pide un ejemplar de prueba antes de publicar. El mar, que en pantalla era de un gris azulado con matices, sale casi plano, y el título queda demasiado cerca del corte superior. Ninguna de las dos cosas se veía en el monitor.
-
-La ilustradora aclara los medios tonos y entrega un archivo nuevo con el perfil que pide la imprenta. Sofía baja el título y revisa el lomo, que había quedado dos milímetros desplazado. Anota en el expediente los cambios y la fecha de la segunda prueba.
-
-El episodio no tiene que ver con quién hizo la imagen. Habría ocurrido igual con una generada, y por eso la prueba física figura en el plazo desde el brief.
+En la edición china, el nombre de una agrónoma ficticia incluye un carácter poco frecuente. En la primera prueba aparece como un cuadro. El texto del archivo es correcto; la fuente no tiene ese glifo. Las soluciones posibles, en orden de preferencia: elegir una fuente con mayor cobertura de la misma familia; usar una fuente de respaldo con diseño compatible solo para ese carácter; o confirmar con la autora si existe una grafía habitual distinta. Cambiar el nombre por uno parecido sin consultar es la única opción inaceptable.
 
 ## Práctica
 
-### Taller: brief y tres opciones
+**Taller: la ficha técnica CJK.** Materiales: un procesador de textos o programa de maquetación que admita fuentes CJK, un párrafo en uno de los tres idiomas obtenido de una fuente que puedas citar, o un texto de prueba como los de las páginas de requisitos del W3C, y una fuente con licencia abierta. Tiempo estimado: dos horas y media.
 
-**Materiales.** Un libro propio o ficticio; cámara o papel para bocetos; acceso a un archivo con licencias claras; herramienta de imagen opcional; editor de imagen.
+1. (15 min) Elige un idioma y una región. Escribe quién leerá el libro y para qué. Declara el idioma con su etiqueta.
+2. (30 min) Lee los apartados pertinentes de los requisitos del W3C para ese idioma: dirección, puntuación y salto de línea. Anota tres reglas concretas, con el apartado de donde salen.
+3. (20 min) Elige una fuente. Registra nombre, versión, licencia y si permite incrustación y subconjunto.
+4. (30 min) Maqueta una página con tu párrafo, un número, una palabra latina y un nombre. Genera el PDF y comprueba que la fuente está incrustada.
+5. (20 min) Reduce la caja para forzar saltos de línea. Busca signos prohibidos al inicio y al final. Anota lo que encuentres y lo que corregiste.
+6. (20 min) Declara la dirección, el lado de encuadernación y el avance de páginas. Si es vertical, muestra cómo tratas las cifras.
+7. (15 min) Escribe la lista de cinco preguntas que harás a la persona lectora.
 
-**Tiempo.** Unas tres horas.
-
-1. **Brief (30 min).** Con los siete puntos.
-2. **Referencias (20 min).** Diez cubiertas del género; anota convenciones sin copiarlas.
-3. **Opción sin IA 1 (30 min).** Boceto o fotografía propia.
-4. **Opción sin IA 2 (20 min).** Imagen de archivo con su licencia copiada, o presupuesto de encargo.
-5. **Opción con IA (30 min).** Sin nombres de artistas ni personas reales. Guarda instrucción y términos. Si prefieres no usarla, describe qué tendrías que comprobar.
-6. **Revisión y miniatura (30 min).** Lista de defectos y prueba con dos o tres personas.
-7. **Comparación y decisión (20 min).** Tabla y razones.
-
-**Entregable.** `brief-y-comparacion-portada.md` con las tres opciones enlazadas como archivos, licencias y términos anotados y la decisión.
-
-### Texto alternativo y crédito
-
-Para la opción elegida, escribe el texto alternativo que acompañará la cubierta en tu web y la línea de créditos. El primero describe en una o dos frases lo que se ve y el título, sin adjetivos de venta. La segunda dice quién hizo qué y, si intervino una herramienta generativa, en qué parte. Léelos a alguien que no haya visto la imagen y pídele que la describa. Si imagina algo muy distinto, o no sabe quién la hizo, reescríbelos. Comprueba después que coincidan con lo declarado en el formulario de la plataforma y en los metadatos que envías a la distribuidora, porque son tres lugares que suelen rellenarse en días distintos y por personas distintas.
-
-### Cómo presentar las tres opciones a quien decide
-
-Presenta las opciones al mismo tamaño, con el mismo título compuesto y sobre el mismo fondo de pantalla, para que se comparen las ideas y no los acabados. No digas en la primera vuelta cuál es generada, cuál encargada y cuál propia: recoge primero las reacciones sobre género y promesa. Después revela el origen de cada una, con sus costes, obligaciones y dudas, y pregunta si algo cambia. Anota ambas respuestas. Si la preferencia se invierte al conocer el origen, conviene saberlo antes de publicar, porque tus lectores también pueden enterarse. No uses esta revisión ciega para ocultar información en la decisión final: quien aprueba debe conocer todo antes de firmar.
-
-Acompaña las imágenes con una tabla breve de una página, con las mismas filas para las tres. Lo que no sepas, escríbelo como pendiente en lugar de dejar la celda en blanco, y asigna a cada pendiente una persona y una fecha.
-
-### Variante para editoriales
-
-Si tienes un catálogo, repite el ejercicio sobre tres cubiertas ya publicadas. Intenta reconstruir el expediente de cada una: origen de la imagen, licencia, cesión de la ilustración, licencia de la tipografía. Lo habitual en un ejercicio así es descubrir huecos que nada tienen que ver con la inteligencia artificial y que conviene cerrar antes de añadir herramientas nuevas. Con lo aprendido, redacta una norma de una página: qué caminos se admiten, qué se exige en cada uno, quién aprueba y qué se declara. Revísala en una fecha fija, porque las condiciones de los proveedores y de las tiendas no se quedan quietas.
+Entregables: `ficha-cjk.md` con las decisiones, `prueba-cjk.pdf` con la página y `preguntas-revision.md`. Si no puedes leer el texto, acláralo en la ficha: es un dato útil, no una debilidad.
 
 ## Ejercicios
 
-### 1. Brief específico
+### 1. Tres etiquetas
 
-Reescribe «quiero una portada elegante y misteriosa» como brief.
+Escribe la etiqueta de idioma que usarías para un libro en chino tradicional destinado a Taiwán, otro en chino simplificado y otro en coreano. **Criterio:** cada etiqueta distingue escritura o idioma sin ambigüedad. *Pista:* revisa cómo se combinan idioma, escritura y región; `zh-Hant-TW` añade la región a la escritura.
 
-**Criterio de aceptación:** contiene lector, promesa, motivo justificado, exclusiones y formatos. **Pista:** pregunta qué objeto del libro solo está en ese libro.
+### 2. La línea rota
 
-### 2. Inspección
+Se te da un párrafo maquetado donde una línea empieza con coma y otra termina con paréntesis de apertura. Propón dos correcciones que no sean insertar saltos manuales. **Criterio:** las correcciones actúan sobre la causa. *Solución:* declarar el idioma y activar las prohibiciones; ajustar compresión de puntuación o puntuación colgante.
 
-Revisa una imagen generada por cuadrantes al cien por cien.
+### 3. Vertical y lomo
 
-**Criterio:** lista localizada de defectos o declaración de que no hallaste, con lo que revisaste. **Solución comentada:** reflejos, manos, texto y uniones entre objetos son buenos sitios para empezar.
+Una editorial quiere una novela japonesa en vertical con cubierta idéntica a la edición española. Explica qué está mal en el plan. **Criterio:** mencionas encuadernación, lomo, orden de páginas e imposición. *Pista:* la cubierta frontal de un libro encuadernado por la derecha no es la misma cara que en tu libro habitual.
 
-### 3. Lee una licencia
+### 4. Cuadros vacíos
 
-Elige un banco de imágenes o un servicio generativo y resume qué permite en una cubierta.
+Aparecen dos cuadros en una maqueta china. Escribe el procedimiento de diagnóstico en cinco pasos. **Criterio:** distingues texto mal codificado de fuente sin glifo. *Solución:* copiar el carácter en otro programa; consultar su código; revisar cobertura de la fuente; cambiar o completar la fuente; repetir la incrustación y revisar.
 
-**Criterio:** cita el apartado, la fecha de consulta y una duda que quede abierta. **Pista:** busca límites de ejemplares, uso en mercancía y cesión a terceros.
+### 5. El ruby que no cabe
 
-### 4. Miniaturas
+En un libro infantil japonés las líneas con anotaciones quedan apretadas. Propón dos decisiones y sus costos. **Criterio:** cada solución nombra lo que sacrifica. *Pista:* interlínea mayor implica más páginas; menos anotaciones implica un texto más difícil para su lector.
 
-Reduce tres cubiertas y pide a tres personas que digan el género.
+### 6. Coreano y cortes
 
-**Criterio:** recoges sus palabras antes de explicar. **Pista:** muestra cada opción pocos segundos y cambia el orden.
-
-### 5. El argumento contrario
-
-Escribe las mejores razones a favor y en contra de usar una imagen generada en tu caso.
-
-**Criterio:** incluye a las personas afectadas y las obligaciones de declaración. **Solución comentada:** si una de las dos columnas sale caricaturesca, todavía no has decidido, solo confirmado.
+Explica por qué no sirven para el coreano las reglas de salto que usarías en japonés. **Criterio:** mencionas los espacios entre palabras y la elección entre corte por carácter o por palabra. *Solución:* el coreano separa palabras, y el corte por palabra suele preferirse en lectura corrida; configura el programa y comprueba los huecos resultantes.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Elegir la más bonita de muchas | Sin brief ni criterios | Escribir el brief antes de ver imágenes |
-| Manos, letras u objetos deformes publicados | Revisión a tamaño pequeño | Ampliar y recorrer por cuadrantes |
-| Rechazo de imprenta | Resolución o sangrado no previstos | Pedir requisitos antes |
-| Creer que pagar la suscripción da la titularidad | Confundir licencia con derechos de autor | Leer términos y consultar |
-| «Al estilo de» una persona viva | Atajo | Describir rasgos o encargar |
-| No declarar la imagen | Creer que retocarla la hace propia | Seguir la regla vigente |
-| Título generado dentro de la imagen | Comodidad | Componer la tipografía aparte |
+| Puntos y comas al inicio de línea | Idioma no declarado o prohibiciones desactivadas | Definir el idioma del estilo y activar las reglas |
+| Formas que parecen de otro idioma | Fuente o etiqueta de otra región | Usar fuente regional y la etiqueta correcta |
+| Cuadros vacíos en nombres | Fuente sin cobertura o subconjunto viejo | Cambiar fuente, regenerar y revisar |
+| Cursiva deformada | Inclinación artificial de glifos | Usar el recurso de énfasis propio del idioma |
+| Libro vertical encuadernado a la izquierda | Plantilla latina heredada | Decidir dirección y lomo antes de diseñar |
+| Archivo demasiado pesado | Fuentes incrustadas completas | Subconjuntar con licencia que lo permita |
 
-El error más grave es publicar sin saber de dónde sale cada elemento. Cuando llega una reclamación, sin licencias, términos ni registro no hay nada que mostrar, y la salida habitual es retirar el libro.
-
-El segundo es confiar en la propia mirada después de elegir. El cariño a una imagen borra sus defectos; por eso la revisión se hace con lista y con otra persona.
-
-### La pregunta que ordena todo lo demás
-
-Antes de aprobar, responde en voz alta: si alguien me pide mañana que explique de dónde sale cada cosa que se ve en esta cubierta y por qué puedo usarla, ¿puedo hacerlo con documentos? Si la respuesta incluye «creo que», «era gratis» o «la generé y ya está», falta trabajo. La pregunta vale para la fotografía propia, el encargo, el archivo licenciado y la imagen generada. Y añade una segunda: ¿qué creerá un lector sobre quién hizo esta imagen, y es cierto? Con las dos contestadas, la elección se puede discutir con calma, incluso con quien habría elegido de otra manera.
-
-### Antes de subir el archivo
-
-Haz una última comprobación sobre el archivo exacto que vas a enviar, no sobre una copia anterior. Ábrelo, amplíalo y compáralo con la versión aprobada: a veces al exportar se pierde una capa, cambia una fuente por otra o vuelve un borrador antiguo con el defecto ya corregido. Verifica medidas, sangrado, resolución y que título y autoría coincidan letra por letra con los metadatos, incluidas tildes y subtítulo. Guarda ese archivo con la fecha y sin sobrescribirlo. Si más adelante alguien señala un problema, sabrás qué versión vio el público y desde cuándo, y podrás distinguir un fallo de diseño de un fallo de exportación.
-
-Después de publicar, mira la cubierta tal como aparece en la tienda, en el móvil y en el ordenador. Las plataformas la redimensionan y la comprimen. Si el título se empasta o el color cambia demasiado, corrígelo pronto, antes de que la campaña difunda la imagen. Pide el ejemplar impreso cuanto antes y compáralo con la prueba aprobada.
+El más grave es el silencioso de las formas regionales, porque nadie del equipo lo advierte y el lector sí. El segundo es la plantilla heredada: copiar el diseño en español y cambiar el texto parece eficiente y produce, a la vez, errores de idioma, de salto, de fuente y de lomo. Empieza cada edición declarando idioma y dirección y construye desde ahí.
 
 ## Autoevaluación
 
-**1. ¿Para qué se escribe el brief antes de generar?**
+1. ¿Por qué no basta con que el texto japonés «se vea» en la maqueta?
 
 <details><summary>Respuesta</summary>
 
-Para fijar propósito y criterios y no elegir por deslumbramiento; además sirve igual para una persona o una herramienta.
+Porque puede verse con una fuente o etiqueta de otra región, con formas de caracteres que un lector percibe como equivocadas, o con saltos de línea prohibidos. Verse es solo el primer filtro.
 
 </details>
 
-**2. ¿Por qué aparecen manos o letras deformes?**
+2. ¿Qué aporta la etiqueta de idioma si el código de carácter ya está guardado?
 
 <details><summary>Respuesta</summary>
 
-Porque el modelo compone según regularidades visuales, sin una estructura de la figura ni del alfabeto.
+Por la unificación han, un mismo código puede corresponder a dibujos distintos según el idioma. La etiqueta permite al programa y a la fuente elegir la forma adecuada, además de aplicar reglas de salto correctas.
 
 </details>
 
-**3. ¿Qué cuatro preguntas de derechos conviene separar?**
+3. ¿Cuál de las tres escrituras separa las palabras con espacios?
 
 <details><summary>Respuesta</summary>
 
-Qué permiten los términos, si la imagen está protegida, si infringe algo ajeno y si retrata a alguien.
+El coreano. El chino y el japonés no suelen separar palabras, así que sus reglas de salto se basan en qué signos pueden empezar o terminar una línea.
 
 </details>
 
-**4. ¿Retocar una imagen generada evita declararla en KDP?**
+4. ¿Qué decisiones arrastra la escritura vertical?
 
 <details><summary>Respuesta</summary>
 
-No, según la política consultada: sigue siendo generada. Hay que verificar la vigencia.
+Lado de encuadernación, orden de páginas, cubierta y lomo, tratamiento de cifras y siglas latinas, formas de paréntesis y comillas, y la imposición en imprenta.
 
 </details>
 
-**5. ¿Qué se prueba en miniatura?**
+5. ¿Qué riesgo trae subconjuntar una fuente?
 
 <details><summary>Respuesta</summary>
 
-Si el título se lee, si el género se reconoce y si la idea visual sobrevive al tamaño pequeño.
+Si se corrige el texto y aparece un carácter nuevo, el subconjunto no lo incluye. Hay que regenerarlo y revisar después de cada cambio, además de comprobar que la licencia lo permite.
 
 </details>
 
-**6. ¿Por qué no componer el título en el generador?**
+6. ¿Qué puedes revisar sin leer el idioma y qué no?
 
 <details><summary>Respuesta</summary>
 
-Porque puede deformar letras y no permite corregir ni controlar la licencia tipográfica como una composición aparte.
+Puedes revisar cuadros vacíos, signos mal colocados, cifras, etiquetas, fuentes incrustadas y paginación. No puedes juzgar sentido, naturalidad ni formas finas; para eso hace falta una persona competente.
 
 </details>
 
-**7. ¿La ausencia de metadatos de origen prueba que la imagen es humana?**
+7. ¿Por qué no debes insertar saltos manuales para arreglar una línea mala?
 
 <details><summary>Respuesta</summary>
 
-No. Los metadatos se pierden o nunca se añadieron.
+Porque arreglan el síntoma en una versión y se descolocan con la siguiente corrección, o cambian al variar el ancho en digital. Hay que corregir la configuración de salto.
 
 </details>
 
-**8. ¿Qué afecta a las ilustradoras y cómo se incorpora a la decisión?**
+8. ¿Qué es el ruby y quién decide cuánto poner?
 
 <details><summary>Respuesta</summary>
 
-El entrenamiento con sus obras y la sustitución de encargos. Se incorpora comparando de verdad, no imitando a personas vivas, pagando lo encargado y acreditando.
+Una anotación pequeña junto al texto base que indica lectura o sentido. Cuánto usar depende del público y de las convenciones locales; lo decide la editorial junto a la traductora.
 
 </details>
 
@@ -411,70 +316,76 @@ El entrenamiento con sus obras y la sustitución de encargos. Se incorpora compa
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Brief | creative brief | Documento de encargo con propósito, público y límites. |
-| Modelo de imagen | image generation model | Sistema que produce imágenes a partir de descripciones u otras imágenes. |
-| Sangrado | bleed | Zona de imagen que sobrepasa la línea de corte. |
-| Resolución | resolution | Densidad de píxeles respecto del tamaño impreso. |
-| Licencia | license | Permiso de uso con condiciones. |
-| Búsqueda inversa | reverse image search | Búsqueda que parte de una imagen para hallar parecidas. |
-| Miniatura | thumbnail | Versión reducida que se ve en tiendas y catálogos. |
-| Credenciales de contenido | content credentials | Información firmada sobre origen y cambios de un archivo. |
+| CJK | CJK | Siglas de chino, japonés y coreano |
+| Carácter han | Han character | Signo de origen chino usado en chino, japonés y en ocasiones coreano |
+| Unificación han | Han unification | Codificación común de caracteres han de formas regionales distintas |
+| Hiragana y katakana | Hiragana, katakana | Silabarios japoneses |
+| Hangul | Hangul | Alfabeto coreano agrupado en bloques silábicos |
+| Kinsoku | Kinsoku shori | Reglas japonesas de inicio y final de línea |
+| Escritura vertical | Vertical writing | Composición en columnas de arriba abajo, de derecha a izquierda |
+| Tate-chu-yoko | Tate-chu-yoko | Grupo corto horizontal dentro de una columna vertical |
+| Ruby | Ruby | Anotación pequeña asociada a un texto base |
+| Subconjunto de fuente | Font subsetting | Inclusión de solo los glifos usados en un archivo |
+| Puntuación colgante | Hanging punctuation | Signo que sobresale del margen de la línea |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `brief-y-comparacion-portada.md`: un brief, tres opciones con y sin IA y su comparación con criterios de derechos y calidad.
+**Artefacto:** `ficha-cjk.md`, acompañada de la prueba en PDF y la lista de preguntas.
 
 Lista de verificación:
 
-- El brief es anterior a las opciones.
-- Hay al menos una opción sin generación.
-- Cada opción dice origen, licencia o términos.
-- Se revisaron defectos, resolución y miniatura.
-- La declaración y el crédito están redactados.
-- La decisión explica por qué se descartan las otras.
+- Declara idioma, escritura y región con su etiqueta.
+- Declara dirección, lado de encuadernación y avance de página.
+- Nombra la fuente, su versión y licencia, y confirma la incrustación.
+- Describe al menos tres reglas de salto o puntuación, con su origen.
+- Incluye una prueba con cifras, palabras latinas y un nombre propio.
+- Indica qué se revisó sin leer el idioma y qué queda para una persona competente.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Comparación | Por gusto | Con criterios comunes | Incluye efectos y dudas abiertas |
-| Derechos | No se miran | Licencias y términos anotados | Parecidos buscados y consulta cuando pesa |
-| Calidad | Solo en pantalla | Ampliada y en miniatura | Prueba con lectores y requisitos de imprenta |
+Rúbrica breve:
+
+- **Insuficiente:** plantilla genérica «para Asia», sin idioma ni dirección, o sin prueba.
+- **Suficiente:** decisiones correctas para el idioma elegido, fuente justificada y prueba sin fallos evidentes.
+- **Sólido:** además, anticipa consecuencias de producción, distingue lo confirmado de lo pendiente y formula preguntas precisas a la lectora.
 
 ## Límites
 
-Esta clase no enseña a diseñar ni a ilustrar. Las capacidades y condiciones de las herramientas, las políticas y el estado de la jurisprudencia cambian; todo dato de ese tipo necesita fecha y nueva comprobación. No determina si una imagen concreta infringe o está protegida.
+Esta clase ofrece un mapa de requisitos para pedir y revisar trabajo, no forma a una maquetadora CJK. Los documentos del W3C son extensos y algunos son borradores de notas que pueden cambiar; revisa la versión vigente. Las convenciones varían entre países, editoriales y géneros, y ninguna regla aquí sustituye la guía de estilo de la editorial local.
 
-Hay un debate abierto sobre el entrenamiento, la remuneración y el futuro de los oficios visuales, y posiciones razonables enfrentadas. En accesibilidad, la cubierta necesita texto alternativo en tiendas y web, contraste suficiente entre título y fondo, y no depender solo del color.
+El soporte de la escritura vertical y del ruby en programas y dispositivos de lectura varía; verifica vigencia y prueba en el entorno real. Las licencias de fuentes dependen de cada contrato y de la ley aplicable; esto no es asesoría legal.
 
-### ¿Puedo usar una imagen generada solo como boceto para la ilustradora?
+La IA puede ayudar a convertir entre simplificado y tradicional o a localizar problemas, pero sus resultados no son fiables sin revisión competente y debes declarar su uso. No envíes texto inédito a servicios cuyas condiciones no hayas leído.
 
-Puede ser una referencia de ambiente si ella acepta trabajar así. Pregúntalo antes, y no le pidas que calque.
+En accesibilidad, declarar correctamente el idioma ayuda a los lectores de pantalla a pronunciar el texto. Las imágenes de texto, comunes cuando una fuente falla, lo vuelven inaccesible; evítalas.
 
-### ¿Y para las ilustraciones interiores?
+### ¿Puedo convertir automáticamente entre simplificado y tradicional?
 
-Se multiplican los problemas de consistencia: el mismo personaje cambia de cara entre páginas. Cada imagen necesita la misma revisión y la misma declaración.
+Puedes usarlo como borrador, sabiendo que la correspondencia no siempre es de uno a uno y que cambia el vocabulario regional. Una persona competente debe revisar.
+
+### ¿Y si la plataforma no admite vertical?
+
+Pregunta a la editorial local si una edición digital horizontal es aceptable. Es una decisión de mercado, no solo técnica, y conviene dejarla escrita.
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, ayuda «Content Guidelines», sección sobre contenido de inteligencia artificial. Qué respalda: la obligación de informar de imágenes generadas, incluidas cubiertas (oficial, consultada el 2026-12-26).
-- U.S. Copyright Office, página «Copyright and Artificial Intelligence». Qué respalda: la existencia del informe sobre protección de obras generadas (oficial, consultada el 2026-12-26).
-- Coalition for Content Provenance and Authenticity, especificación C2PA. Qué respalda: la existencia de un estándar técnico de procedencia para medios (oficial, consultada el 2026-12-26).
-- Reglamento (UE) 2024/1689, obligaciones de transparencia sobre contenido sintético. Qué respalda: el marco europeo aplicable a ciertos contenidos (sugerida, no consultada en esta versión).
-- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: la protección internacional de obras artísticas (sugerida, no consultada en esta versión).
-- Peter Mendelsund, *Cover*. Qué respalda: el proceso de diseño de cubiertas como interpretación de un libro (sugerida, no consultada en esta versión).
+- W3C, *Requirements for Chinese Text Layout*, nota en borrador del grupo de internacionalización. https://www.w3.org/TR/clreq/ Qué respalda: dirección, puntuación y saltos de línea en chino. (oficial, consultada el 2026-12-26)
+- W3C, *Requirements for Japanese Text Layout*, nota de 2020. https://www.w3.org/TR/jlreq/ Qué respalda: kinsoku, ruby, vertical y encuadernación en japonés. (oficial, consultada el 2026-12-26)
+- W3C, *Requirements for Hangul Text Layout and Typography*, nota en borrador. https://www.w3.org/TR/klreq/ Qué respalda: espacios y corte de línea en coreano. (oficial, consultada el 2026-12-26)
+- Consorcio Unicode, *Unicode Standard Annex #14: Unicode Line Breaking Algorithm*. https://www.unicode.org/reports/tr14/ Qué respalda: oportunidades de salto de línea. (oficial, consultada el 2026-12-26)
+- RFC Editor, BCP 47 (RFC 5646 y RFC 4647). https://www.rfc-editor.org/info/bcp47 Qué respalda: etiquetas de idioma. (oficial, consultada el 2026-12-26)
+- W3C, *EPUB 3.3*, recomendación. Qué respalda: declaración del avance de página en el paquete. (sugerida, no consultada en esta versión)
+- Lunde, Ken. *CJKV Information Processing*, O'Reilly. Qué respalda: codificación y tipografía de estas escrituras. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-La producción se trabaja en Tipografía, diseño y producción física; los derechos, en Copyright, procedencia y privacidad; las reglas, en Políticas de plataformas sobre IA; y la representación, en Sesgos y representación en modelos.
-
-El siguiente paso es Voz sintética. De la imagen pasas al sonido, donde la herramienta no dibuja una mano de más, pero puede leer una ironía como si fuera un parte meteorológico, y donde el consentimiento de la persona cuya voz suena ocupa el centro.
+Esta clase se apoya en Tipografía multilingüe y codificación Unicode, que explicó la diferencia entre carácter, glifo y fuente, y prolonga la idea de Escrituras de derecha a izquierda (RTL) de que la dirección cambia el libro. Se conecta con Mercados y territorios editoriales, donde decidirás si conviene una edición en uno de estos idiomas. La siguiente clase, Idiomas con alfabetos no latinos, deja los miles de signos para ocuparse de alfabetos y abugidas como el cirílico, el griego o el devanagari, y del problema que más dolores de cabeza da en ellos: cómo pasar los nombres de una escritura a otra sin perder coherencia.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.10](../../32/10/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.12 →](../../32/12/README.md)**
+**[← Clase 32.10](../../32/10/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.12 →](../../32/12/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

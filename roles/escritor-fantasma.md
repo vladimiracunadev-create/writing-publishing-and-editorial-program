@@ -46,13 +46,13 @@ El/la cliente/a decide el contenido final, la firma y las posiciones que se atri
 ## 📦 Entregables y evidencias
 
 - Propuesta de libro con tesis, estructura, tono y comparables (clase [12.14](../classes/12/14/README.md) como modelo para no ficción).
-- Contrato de servicios con alcance, plazos, pagos, confidencialidad, cesión de derechos y créditos (clases [36.03](../classes/36/03/README.md) y [36.07](../classes/36/07/README.md)).
+- Contrato de servicios con alcance, plazos, pagos, confidencialidad, cesión de derechos y créditos (clases [37.03](../classes/37/03/README.md) y [37.07](../classes/37/07/README.md)).
 - Guion de entrevistas, grabaciones y transcripciones con consentimiento.
 - Hoja de voz del cliente: léxico, ritmo, temas, tabúes.
 - Capítulos entregados en versiones numeradas, con registro de cambios.
 - Registro de verificación de datos y citas.
 - Muestras de trabajo previas, presentables bajo acuerdo de confidencialidad.
-- Nota de transparencia, cuando el contrato o la editorial la exigen (clase [48.07](../classes/48/07/README.md)).
+- Nota de transparencia, cuando el contrato o la editorial la exigen (clase [49.07](../classes/49/07/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -100,18 +100,18 @@ El/la cliente/a decide el contenido final, la firma y las posiciones que se atri
   - [22.08 · Ingresos del autor: regalías, becas, talleres, charlas](../classes/22/08/README.md)
   - [22.15 · Seudónimos y múltiples marcas](../classes/22/15/README.md)
   - [22.16 · Escribir como oficio freelance](../classes/22/16/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
-  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-  - [36.03 · Obra, titularidad y obra por encargo](../classes/36/03/README.md)
-  - [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
-  - [36.19 · Protección de datos de autores y lectores](../classes/36/19/README.md)
-  - [36.21 · Contratos modelo y negociación](../classes/36/21/README.md)
-- **[Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/48/01/README.md)**
-  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
-  - [48.02 · Integridad académica y autoría](../classes/48/02/README.md)
-  - [48.06 · Conflictos de interés](../classes/48/06/README.md)
-  - [48.07 · Transparencia y trato con autores](../classes/48/07/README.md)
-  - [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
+- **[Parte 37 · Propiedad intelectual y derechos](../classes/37/01/README.md)**
+  - [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+  - [37.03 · Obra, titularidad y obra por encargo](../classes/37/03/README.md)
+  - [37.07 · Cesión, licencia y reversión de derechos](../classes/37/07/README.md)
+  - [37.19 · Protección de datos de autores y lectores](../classes/37/19/README.md)
+  - [37.21 · Contratos modelo y negociación](../classes/37/21/README.md)
+- **[Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../classes/49/01/README.md)**
+  - [49.01 · Ética editorial: principios](../classes/49/01/README.md)
+  - [49.02 · Integridad académica y autoría](../classes/49/02/README.md)
+  - [49.06 · Conflictos de interés](../classes/49/06/README.md)
+  - [49.07 · Transparencia y trato con autores](../classes/49/07/README.md)
+  - [49.08 · Transparencia en el uso de IA](../classes/49/08/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -126,19 +126,19 @@ El/la cliente/a decide el contenido final, la firma y las posiciones que se atri
 
 - **Modalidades:** remoto en su mayoría, con sesiones de entrevista presenciales o por videollamada; ciclos de encargo de meses.
 - **Remuneración:** tarifa fija por proyecto con pagos por hitos, honorarios por hora o por jornada, anticipos, participación en regalías cuando se pacta; algunos acuerdos incluyen mención o agradecimiento.
-- **Contratación:** contrato de servicios y de cesión de derechos; cláusulas de confidencialidad, de revisiones incluidas, de cancelación y de uso del material de entrevista (ver [36.06](../classes/36/06/README.md) y [36.21](../classes/36/21/README.md)).
+- **Contratación:** contrato de servicios y de cesión de derechos; cláusulas de confidencialidad, de revisiones incluidas, de cancelación y de uso del material de entrevista (ver [37.06](../classes/37/06/README.md) y [37.21](../classes/37/21/README.md)).
 - **Anonimato:** se pacta por escrito si el/la ghostwriter puede mencionar el trabajo en su portafolio y en qué términos.
 - **Riesgo:** dependencia de pocos clientes y pagos tardíos; conviene cobrar por hitos.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Trabajar sin contrato ni definición de alcance, revisiones y cesión de derechos.
-- Escribir tesis, trabajos de evaluación o textos académicos para que otra persona los presente como propios: vulnera la integridad académica ([48.02](../classes/48/02/README.md)).
-- Atribuir al cliente hechos o declaraciones falsos o no verificados ([33.10](../classes/33/10/README.md)).
-- Difamar o exponer a terceros en memorias ([36.20](../classes/36/20/README.md)).
+- Escribir tesis, trabajos de evaluación o textos académicos para que otra persona los presente como propios: vulnera la integridad académica ([49.02](../classes/49/02/README.md)).
+- Atribuir al cliente hechos o declaraciones falsos o no verificados ([34.10](../classes/34/10/README.md)).
+- Difamar o exponer a terceros en memorias ([37.20](../classes/37/20/README.md)).
 - Incumplir la confidencialidad al mostrar muestras sin autorización.
-- Uso de IA sin acuerdo con el cliente ni transparencia ([48.08](../classes/48/08/README.md) y [32.24](../classes/32/24/README.md)).
-- Plagio o reutilización de textos de otros clientes ([36.14](../classes/36/14/README.md)).
+- Uso de IA sin acuerdo con el cliente ni transparencia ([49.08](../classes/49/08/README.md) y [33.24](../classes/33/24/README.md)).
+- Plagio o reutilización de textos de otros clientes ([37.14](../classes/37/14/README.md)).
 - Aceptar encargos que contradicen sus valores o requisitos legales.
 
 ## ✅ Señales de que estás listo/a

@@ -78,7 +78,7 @@
 
 - [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md)
 - [Parte 11 · Periodismo](../partes/11-periodismo.md)
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md)
+- [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md)
 
 Clases recomendadas:
 

@@ -1,332 +1,410 @@
 <div align="center">
 
-# 📗 Clase 42.01 — Fuentes de datos editoriales
+# 📗 Clase 42.01 — Orígenes: tablillas, rollos y papiros
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 1 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 1 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.22 (otro bloque)](../../41/22/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.02 →](../../42/02/README.md)**
+**[← Clase 41.26 (otro bloque)](../../41/26/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.02 →](../../42/02/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-Esta clase abre el bloque de datos. Traes de las clases de gestión una idea de cómo funciona el negocio: una editorial imprime, distribuye, cobra con demora, recibe devoluciones y paga derechos. De las clases sobre metadatos sabes que un libro viaja por catálogos y tiendas acompañado de información que alguien cargó. Ahora vas a preguntarte de dónde salen los números con los que se decide y cuánto puedes fiarte de ellos.
+Vienes del bloque de Historia del lenguaje y de la escritura, así que ya sabes que escribir no fue un invento de un solo día ni de un solo lugar. Sabes que un sistema de escritura es un conjunto de signos y de convenciones que permite fijar lo que se dice. Aquí damos un paso más: la escritura existe, pero todavía hay que ponerla en algo que se pueda tocar, guardar, transportar y volver a abrir.
 
-El caso conductor es el de **Ediciones Faro de Tinta**, una editorial pequeña e inventada que publica divulgación y narrativa breve. Su editora, Lucía Paredes, también ficticia, tiene que responder el viernes a una pregunta de la gerencia: «¿Conviene publicar otro libro de divulgación sobre el mar el año que viene?». Lucía abre su planilla de ventas, recuerda que un librero le dijo que «ese tema se mueve», encuentra en una noticia una cifra sobre el mercado del libro y siente que ya tiene algo. Tiene, en realidad, tres cosas de naturaleza muy distinta: un registro propio, una opinión de un canal y un titular sin ficha.
+Ese «algo» es el **soporte**: la materia sobre la que se escribe. Esta clase estudia los soportes más antiguos, sobre todo la arcilla y el papiro, y algunos compañeros suyos como la tablilla encerada, el fragmento de cerámica, las tiras de bambú y la piedra. La pregunta que los une es cómo se guardó la palabra antes de que existiera el libro tal como lo conoces.
 
-Vas a construir un **inventario de diez fuentes** (`inventario-fuentes.md`), con tipo, cobertura, fecha, costo, limitaciones y uso posible. No es una lista de enlaces: es un documento que dice para qué sirve cada fuente y para qué no. Lo vas a reutilizar en casi todas las clases que siguen.
+El caso que nos acompañará es este. Tomás Riquelme, personaje inventado, prepara una pequeña exposición en la biblioteca de su pueblo sobre «el primer libro de la historia». Tiene tres vitrinas, un presupuesto modesto y una idea muy clara: en la primera pondrá una réplica de una tablilla, en la segunda un rollo y en la tercera un libro moderno, con un cartel que diga que cada uno fue mejor que el anterior. Una bibliotecaria le pregunta: «¿Mejor para qué?». Tomás no sabe contestar. A lo largo de la clase vas a ayudarle a rehacer sus carteles para que cada soporte se entienda por lo que permitía hacer y por lo que costaba.
+
+Vas a producir un archivo llamado `soportes-antiguos.md`: un cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno, acompañado de una nota sobre lo que no sabes. Guárdalo, porque lo usarás en la clase Códice y libro manuscrito para medir qué cambió.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Clasificar una fuente como propia, de terceros o pública, y explicar qué control tienes sobre cada una.
-2. Describir qué cuenta exactamente una fuente, con unidad, periodo y exclusiones.
-3. Identificar al menos tres sesgos habituales en datos del libro y decir en qué dirección desvían.
-4. Cruzar dos fuentes por título o por categoría sin mezclar definiciones incompatibles.
-5. Registrar la procedencia de cada dato de modo que otra persona pueda reconstruirlo.
-6. Decidir qué fuente es suficiente para una pregunta concreta y cuándo hay que decir «no lo sabemos».
+1. Describir cómo se fabricaba y se usaba al menos tres soportes antiguos de escritura.
+2. Explicar cómo la materia de un soporte condiciona la forma del texto: su extensión, su división y su orden.
+3. Distinguir entre la durabilidad de un material y la supervivencia de los textos escritos en él.
+4. Reconocer prácticas de lectura distintas de las tuyas sin convertirlas en una caricatura.
+5. Comparar soportes según criterios explícitos en lugar de ordenarlos de peor a mejor.
+6. Separar en una afirmación histórica lo documentado, lo inferido y lo que se repite sin apoyo.
+
+Fíjate en que ninguno consiste en memorizar fechas. Las fechas aparecen para situarte, con la cautela de que muchas son aproximadas y se revisan cuando aparecen hallazgos nuevos.
 
 ## Por qué importa
 
-Los errores más caros de una decisión editorial con datos no suelen estar en el cálculo. Están antes: en haber tomado un número que medía otra cosa. Una cifra de «ejemplares vendidos» puede significar libros que compró un lector, libros que salieron de la bodega hacia una librería o libros facturados a una distribuidora. Las tres cosas se llaman igual en una conversación y difieren mucho en una cuenta bancaria.
+Cada vez que hoy discutes si un manual debe publicarse en papel o en pantalla, si una novela larga conviene partirla en dos tomos o si un archivo digital «va a durar», estás haciendo preguntas que tienen antecedentes muy antiguos. Los escribas de Mesopotamia partían obras largas en varias tablillas y anotaban cuál iba después. Los copistas de rollos ajustaban la extensión de una obra a lo que un rollo manejable podía contener. Los administradores guardaban borradores en superficies que se podían borrar. Las soluciones cambiaron; los problemas se parecen más de lo que creemos.
 
-Además, cada fuente fue creada por alguien con un propósito. Un registro de ISBN existe para identificar publicaciones, no para decirte cuántos libros se venden. Un panel de ventas de librerías existe para informar a sus suscriptores sobre los canales que cubre, no sobre los que no cubre. Tu planilla existe para facturar y controlar inventario, y por eso puede no saber nada del lector. Si conoces el propósito de origen, sabes qué preguntas puede contestar.
+Hay además un motivo de oficio. Quien edita o publica toma decisiones sobre formato, y el formato nunca es un envoltorio neutro. Decide qué se puede consultar rápido, qué se puede anotar, qué se puede prestar y qué se va a perder. Ver esas consecuencias en soportes tan lejanos entrena una mirada que después aplicarás a un libro electrónico o a una tirada corta.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Origen del dato | Alguien registra un hecho con una finalidad | La finalidad limita qué puedes concluir |
-| Definición | Se fija qué se cuenta y qué no | Dos fuentes con el mismo nombre pueden no ser comparables |
-| Cobertura | Se observa una parte del universo | Lo no observado no es cero |
-| Actualidad | El dato tiene periodo y fecha de publicación | Un número viejo puede describir otro mercado |
-| Sesgo | La forma de recoger desvía el resultado | Saber la dirección evita decisiones torcidas |
-| Trazabilidad | Se anota de dónde salió cada cifra | Permite revisar, corregir y discutir |
+| Materia del soporte | Cada material admite ciertos instrumentos y gestos | Decide la forma de los signos y el ritmo de escritura |
+| Capacidad | Una superficie guarda una cantidad limitada de texto | Obliga a dividir, numerar y ordenar las obras |
+| Acceso | Desplegar, apilar o girar condiciona cómo se busca | Favorece unas lecturas y dificulta otras |
+| Conservación | El material y el entorno deciden qué sobrevive | Lo que tenemos es una muestra sesgada de lo que hubo |
+| Práctica de lectura | Se lee en voz alta, en grupo, a solas o para otro | Evita proyectar nuestras costumbres sobre el pasado |
 
 ## La idea, paso a paso
 
-### Un dato es un hecho registrado por alguien
+### Antes del libro: guardar la palabra fuera de la cabeza
 
-Un **dato** es el registro de un hecho: «el 3 de marzo salieron doce ejemplares del título tal hacia la librería tal». Para que exista hace falta que alguien haya decidido anotar ese hecho, con cierta unidad, en cierto momento y en cierto sistema. Lo que nadie anotó no está perdido en alguna parte esperando que lo encuentres: simplemente no existe como dato.
+Durante la mayor parte de la historia humana, lo que se quería conservar se guardaba en la memoria de alguien. Los relatos, las genealogías, las fórmulas rituales y las instrucciones de un oficio pasaban de una persona a otra con ayuda del ritmo, la repetición y la ocasión en que se decían. Ese sistema no era pobre: podía transmitir obras extensas con notable estabilidad. Pero dependía de que hubiera alguien vivo que las supiera y de que la cadena no se cortara.
 
-Esto tiene una consecuencia práctica inmediata. Cuando Lucía quiere saber cuántos lectores compraron su libro sobre faros, su planilla no puede responder. Registra lo que la editorial envió a la distribuidora. Entre ese envío y la mano del lector hay una cadena de hechos que otros registran, o no registran. Antes de buscar un número, pregúntate quién pudo haber presenciado el hecho que te interesa. Si la respuesta es «nadie que yo conozca», tienes un hueco de información, no un problema de búsqueda.
+Escribir en un soporte cambia una condición concreta: la palabra puede existir sin que nadie la esté recordando en ese momento. Puede guardarse en un cuarto, enviarse a otra ciudad, compararse con una cuenta anterior o leerse siglos después. A cambio, aparecen problemas nuevos. Hay que fabricar el soporte, aprender a usarlo, decidir dónde ponerlo y saber encontrar lo que se guardó.
 
-El dato crudo tampoco decide nada. Se convierte en **indicador** cuando lo transformas para comparar, y en apoyo de una decisión cuando lo pones frente a una pregunta. Esa cadena dato, indicador, decisión volverá en la clase siguiente. Aquí te ocupas del primer eslabón.
+No significa que la escritura sustituyera a la voz. En muchas sociedades antiguas lo escrito convivió con lo oral durante siglos: se escribía para que alguien leyera en voz alta, para fijar lo que ya se sabía de memoria o para respaldar un acuerdo que también se había pronunciado ante testigos. Pensar que el soporte escrito reemplazó de golpe a la memoria es el primer atajo que conviene evitar.
 
-### Fuentes propias: lo que puedes auditar
+**Contraejemplo.** Un cartel que diga «antes de la escritura no había literatura» confunde obra con objeto. Hubo narraciones y poesía que circularon de viva voz. Lo que no hubo fue un objeto que las fijara con independencia de sus portadores.
 
-Las **fuentes propias** son los registros que produce tu organización o tú como autor: facturas, guías de despacho, inventario, devoluciones recibidas, ventas en ferias, ventas directas desde tu web, suscripciones al boletín, consultas de lectores, presupuestos de imprenta.
+### La arcilla: escribir presionando
 
-Su gran virtud es que puedes revisarlas hasta el origen. Si una cifra te parece rara, puedes abrir la factura, contar cajas o preguntar a quien la digitó. Puedes decidir qué definición usar y mantenerla estable. Su gran debilidad es que solo ven lo que pasa por tus manos. Una editorial que vende casi todo a través de una distribuidora conoce muy bien lo que despacha y muy poco lo que ocurre después.
+En Mesopotamia, la región entre los ríos Tigris y Éufrates, la materia más abundante y barata para escribir fue la arcilla. Los testimonios de escritura más antiguos de la zona se sitúan hacia finales del cuarto milenio antes de nuestra era, en contextos de administración: cuentas de bienes, raciones y entregas. La escritura que se desarrolló allí recibe el nombre de **cuneiforme**, «en forma de cuña», por la huella que deja en la arcilla un instrumento de caña cortada.
 
-Ejemplo: Faro de Tinta vende en tres vías, la distribuidora, las ferias y su tienda en línea. En las dos últimas sabe cuándo se compró y a qué precio. En la primera sabe cuánto entregó y, meses después, cuánto le devolvieron. Si suma las tres cifras como «ventas», mezcla compras reales de lectores con existencias en tránsito. La solución no es renunciar a la planilla, sino separar las columnas y nombrarlas: **venta a lector** (ferias y web) y **entrega a canal** (distribuidora).
+El mecanismo explica la forma de los signos. Trazar curvas sobre barro blando arrastra material y deja bordes sucios. Presionar la punta de una caña es limpio y rápido. Con el tiempo los signos dejaron de parecerse a dibujos y se convirtieron en combinaciones de cuñas. Ese proceso tuvo varias causas, entre ellas la ampliación de la escritura para representar sonidos de la lengua, pero la herramienta y la materia empujaron en una dirección clara.
 
-Contraejemplo: un autor autopublicado guarda capturas de pantalla de su panel de la plataforma y las llama «mis datos». No lo son del todo. Los produce la plataforma con sus definiciones; el autor no puede auditarlos ni corregirlos. Es una fuente de terceros a la que tiene acceso privilegiado.
+La arcilla se escribe mientras está húmeda. Eso impone un ritmo: el escriba prepara una tablilla del tamaño que cree necesitar, escribe antes de que se endurezca y, si calcula mal, se le acaba el espacio. Muchas tablillas se dejaron simplemente secar al aire. Otras se cocieron a propósito. Y una cantidad importante llegó hasta nosotros cocida por accidente, en incendios que destruyeron edificios y, al mismo tiempo, endurecieron sus archivos.
 
-Los datos propios también se degradan. Si dos personas escriben el título de formas distintas, «Faros del sur» y «Los faros del Sur», una tabla contará dos libros. Si alguien anota las devoluciones como ventas negativas y otra persona las anota en una hoja aparte, los totales no cuadran. La calidad de la fuente propia depende de reglas de registro escritas y respetadas.
+El tamaño varía mucho: hay piezas que caben en la palma de la mano, como un recibo, y otras grandes, con varias columnas por cara. Una tablilla grande no se sostiene con comodidad durante horas. Por eso las obras extensas no se escribían en una pieza gigantesca, sino en series.
 
-### Fuentes de terceros: útiles y con letra pequeña
+**Decisiones que impone.** Si una obra ocupa varias tablillas, hay que saber cuál va primero. Los escribas usaron anotaciones al final de la pieza, llamadas **colofones**, que podían indicar el número de la tablilla dentro de la serie, las primeras palabras de la obra, el nombre de quien copió y a veces de dónde se copió. La llamada versión estándar del poema de Gilgamesh, conocida sobre todo por copias de la biblioteca de Asurbanipal en Nínive, se organiza en doce tablillas. Aquí tienes un antecedente muy claro de la numeración de tomos, del título y de los créditos editoriales.
 
-Las **fuentes de terceros** son datos que produce otra organización sobre hechos que también te afectan: informes de tu distribuidora, liquidaciones de una librería en consignación, paneles de ventas que algunas empresas venden por suscripción, informes de plataformas de autopublicación, estadísticas de tiendas en línea, estudios de consultoras, estadísticas de gremios.
+**Límite.** No todo lo escrito en arcilla era literatura ni mucho menos. La mayor parte de lo conservado es documentación práctica: contratos, cartas, listas, cuentas, ejercicios escolares. Si presentas la tablilla como «el primer libro», conviene añadir que la mayoría de las tablillas no se parecen a nada que hoy llamarías libro.
 
-El mecanismo es siempre el mismo: el tercero observa su parte del mundo y la entrega con sus propias reglas. Por eso debes pedir, o buscar, tres cosas. La **cobertura**: qué puntos de venta, países, formatos y canales incluye. La **definición**: si «venta» es el paso por caja, el pedido, el envío o el cobro. La **calidad del cálculo**: si la cifra es un conteo o una estimación construida a partir de una muestra.
+### Archivos y bibliotecas de tablillas
 
-Un panel de librerías, por ejemplo, puede registrar el paso por caja en una red de establecimientos. Será muy informativo sobre lo que ocurre en esa red y silencioso sobre ferias, ventas directas, librerías no adheridas y muchos canales digitales. Si tu libro se vende sobre todo en talleres y ferias, el panel dirá que casi no vende, y estará en lo correcto respecto de lo que observa y equivocado respecto de tu libro.
+Una tablilla suelta es un mensaje. Muchas tablillas juntas, con un orden, son un archivo. En yacimientos como Ebla, en la actual Siria, se hallaron miles de piezas del tercer milenio antes de nuestra era, y la posición en que cayeron al quemarse el edificio permitió deducir que estaban colocadas en estantes. En Nínive, en el siglo séptimo antes de nuestra era, el rey asirio Asurbanipal reunió una colección muy grande que incluía textos religiosos, médicos, adivinatorios, léxicos y literarios.
 
-Las liquidaciones de consignación merecen atención propia. La librería informa periódicamente qué vendió. Si liquida cada tres meses, el dato de marzo te llega en abril o más tarde. Si no liquida, el silencio no significa que no haya vendido. Lucía aprende a marcar en su inventario, para cada librería, la fecha de la última liquidación recibida. Un título sin venta informada en una librería que no liquida desde hace ocho meses no es un título detenido: es un título sin información.
+La causa de reunirlas no fue un amor abstracto por la lectura. Un palacio necesitaba saber cuánto había entregado, qué se le debía, qué decían los presagios antes de una decisión y cómo se realizaba un rito. La consecuencia fue que alguien tuvo que organizar: agrupar por asunto, marcar las series, a veces preparar listas de obras. La catalogación nace de una necesidad muy concreta, encontrar.
 
-### Fuentes públicas: contexto amplio y con retraso
+Este punto conecta con la clase Historia de las bibliotecas. Retén por ahora una idea: el soporte no solo guarda textos; obliga a pensar dónde se ponen y cómo se vuelven a encontrar.
 
-Las **fuentes públicas** son registros y publicaciones accesibles a cualquiera, producidos por bibliotecas, agencias de identificación, organismos estatales, cámaras del libro o institutos de estadística. Incluyen catálogos de bibliotecas nacionales, registros de ISBN, encuestas de consumo cultural, estadísticas de comercio exterior y estudios de organismos regionales dedicados al libro y la lectura.
+### El papiro: una hoja hecha de una planta
 
-Dan perspectiva. Permiten saber, por ejemplo, cuántos títulos se registran en una materia en un país. Sus límites son de dos tipos. Primero, miden lo que su mandato pide: un registro de ISBN cuenta identificadores asignados, que se asignan por publicación y por formato, así que un mismo texto en tapa blanda, EPUB y audiolibro puede aparecer varias veces. Además, hay obras que nunca pidieron ISBN y registros que corresponden a libros que no llegaron a publicarse. Segundo, se publican con retraso: la estadística de un año suele aparecer bien avanzado el siguiente, si no más tarde.
+En Egipto se desarrolló un soporte muy distinto, fabricado a partir de la planta de papiro, que crecía en las zonas pantanosas del Nilo. Su uso está atestiguado desde comienzos del tercer milenio antes de nuestra era. La descripción antigua más conocida del proceso de fabricación es la de Plinio el Viejo, ya en época romana, y debe leerse sabiendo que describe la práctica de su tiempo y que algunos detalles se han discutido.
 
-Cuando cruces títulos entre fuentes, el ISBN es tu mejor llave, porque identifica una publicación en un formato concreto. No identifica «la obra» en abstracto. Si sumas por ISBN, sumas formatos separados; si quieres ventas de la obra, tienes que agrupar tú y dejar escrita la regla.
+El principio es sencillo. Se pelaba el tallo y se cortaba la médula en tiras. Sobre una primera capa de tiras paralelas se disponía una segunda en sentido perpendicular. Al golpear y prensar, las fibras quedaban unidas y, al secar, formaban una hoja flexible. Las hojas se pegaban unas a otras por los bordes hasta formar una tira larga que se enrollaba.
 
-![Tres capas anidadas de fuentes: datos propios en la base, datos de terceros en medio y datos públicos en el nivel exterior de contexto](../../../assets/diagramas/clases/42-01-1.svg)
+![Comparación entre tablilla de arcilla, rollo de papiro y tablilla encerada según cómo se escribe, se guarda y se consulta](../../../assets/diagramas/clases/42-01-1.svg)
 
-La figura ordena las tres familias como capas: en el centro, lo que controlas; alrededor, lo que otros observan de tu actividad; fuera, el paisaje general. Sostiene una regla de trabajo: para decidir sobre un título concreto empiezas por dentro y usas las capas exteriores para situar el resultado. Deja de valer si la lees como una escala de calidad. Un dato propio mal registrado puede ser peor que una estadística pública bien documentada, y en algunas preguntas, como el tamaño de un segmento, la capa exterior es la única que sirve.
+La figura resume la cadena desde la planta hasta la columna escrita. Lo que muestra es que el papiro no es una piel ni un papel: es un tejido de fibras vegetales cruzadas, y de ahí su superficie con dos caras distintas, una con las fibras horizontales, más cómoda para escribir, y otra con las verticales. Sostiene la conclusión de que el rollo era un producto fabricado, con un costo y un proveedor, y no una materia que cualquiera recogiera del suelo. Deja de valer si se toma como receta exacta: las técnicas variaron según la época y el taller, y lo que sabemos se apoya en textos antiguos, en el examen de los fragmentos y en reconstrucciones modernas.
 
-### Primarias, secundarias y el viaje del número
+Sobre el papiro se escribía con un cálamo, una caña preparada, mojado en tinta. La tinta negra solía hacerse con carbón, y la roja se usaba para destacar comienzos o secciones. De esa costumbre de escribir en rojo lo que debe verse viene, a través del latín, la palabra «rúbrica».
 
-Además de propia, de terceros o pública, una fuente puede ser **primaria** (produjo el dato observando o registrando el hecho) o **secundaria** (lo recogió de otra y lo repite, resume o interpreta). Una nota de prensa que dice «el mercado creció» es secundaria respecto del informe que la originó.
+A diferencia de la arcilla, el papiro permite trazos curvos y continuos. La escritura egipcia tuvo formas cursivas, más rápidas, para el uso diario, junto a las formas monumentales que ves en templos y tumbas. Otra vez la materia y la herramienta favorecen una manera de trazar.
 
-El problema de las fuentes secundarias es que el número viaja perdiendo piezas. Primero se cae la unidad, luego el periodo, luego el país, y al final queda «el 30 % de los libros» sin que nadie sepa de qué libros, de dónde ni cuándo. La regla es sencilla y exigente: si vas a apoyar una decisión en una cifra, llega a la fuente primaria o declara que no llegaste. No copies un porcentaje desde un artículo que lo copió de otro.
+### El rollo: leer desenrollando
 
-Lucía encuentra la noticia sobre «el auge de la divulgación» y busca el informe citado. Si lo encuentra, anota qué midió, por ejemplo facturación o unidades, y en qué canales. Si no lo encuentra, escribe en el inventario: «cifra periodística sin fuente localizada; no usar para decidir». Esa línea tiene valor: evita que dentro de un mes alguien vuelva a traer el mismo número como si fuera nuevo.
+El rollo, que los romanos llamaban **volumen** por el verbo que significa «enrollar», fue la forma habitual del libro literario en el mundo griego y romano durante siglos. El texto se disponía en columnas sucesivas. Quien leía sostenía el rollo con una mano mientras iba desplegando con la otra la parte que seguía y recogiendo la ya leída.
 
-### Qué cuenta exactamente: unidad, periodo y alcance
+De ese gesto se derivan consecuencias muy prácticas. La primera: el orden natural de lectura es secuencial. Para volver a un pasaje hay que recorrer lo que está en medio. La segunda: las dos manos están ocupadas, así que anotar al mismo tiempo resulta incómodo. La tercera: la extensión de un rollo tiene un límite manejable, y por eso una obra larga se distribuía en varios. Cuando dices que una obra antigua tiene «veinticuatro libros», la palabra «libro» suele designar esa unidad de división, muy ligada a lo que cabía en un rollo.
 
-Toda cifra necesita tres apellidos. La **unidad**: ejemplares, ISBN, obras, dinero, personas, visitas. El **periodo**: de qué fecha a qué fecha. El **alcance**: qué territorio, canales y formatos abarca. Sin los tres, un número no es comparable con nada.
+Para identificar un rollo sin abrirlo se le podía colgar una etiqueta con el nombre del autor y el título. Los romanos la llamaron *titulus*, y de ahí procede nuestra palabra «título». Algunos rollos se enrollaban alrededor de una varilla y se guardaban en cajas o en estantes.
 
-Mira estas dos frases inventadas: «Vendimos 600 en el año» y «La categoría registró 420 títulos». La primera no dice si son ejemplares entregados o vendidos a lector, ni si el año es calendario o de doce meses hacia atrás. La segunda no dice si son títulos nuevos o todos los disponibles, ni si incluye reediciones y formatos. Si divides una por otra obtienes un número que parece preciso y no significa nada.
+**Ejemplo.** Imagina que quieres comprobar qué dice una ley sobre las lindes de un campo y esa ley está en mitad de un rollo largo. Tienes que desplegar y recoger hasta llegar, orientándote por las columnas y por las marcas que alguien haya puesto. Es posible, y los lectores entrenados lo hacían con destreza, pero el objeto no te ayuda a saltar.
 
-Hay una trampa específica con las unidades monetarias. Una fuente puede informar el precio de venta al público con impuestos; otra, el ingreso neto del editor después del descuento de la librería. Comparar ambas infla o reduce tu resultado sin que cambie nada en la realidad. En la clase sobre economía de la industria verás cómo se reparte el precio; por ahora, anota siempre si una cifra en dinero es precio de tapa, ingreso del editor, margen o regalía.
+**Contraejemplo.** No concluyas que con un rollo era imposible consultar o comparar. Había índices en algunos casos, divisiones en libros, marcas al margen y lectores con excelente memoria del texto. El rollo hacía la consulta más costosa, no la anulaba.
 
-### Cobertura: lo que no se observa no es cero
+### Grandes colecciones y el problema de ordenar
 
-La **cobertura** es la porción del universo que la fuente observa. Si una fuente cubre una parte, tienes dos caminos: decir que tu resultado vale solo para esa parte, o estimar el resto con un supuesto explícito. Lo que no puedes hacer es tratar lo no observado como inexistente.
+La biblioteca de Alejandría, fundada bajo la dinastía de los Tolomeos en el siglo tercero antes de nuestra era, es el símbolo de la ambición de reunir todo lo escrito. Muchos detalles sobre su tamaño y su final se conocen mal y las cifras antiguas de rollos discrepan mucho, así que conviene no repetirlas como si fueran un inventario.
 
-Imagina que el informe de la distribuidora muestra cero ventas de un título infantil en una ciudad. Puede ser que no haya vendido allí, o que la distribuidora no opere en esa ciudad, o que las librerías de allí compren directamente. Cada explicación lleva a una acción distinta. Antes de concluir «allí no interesa», pregunta: «¿podría esta fuente haber visto una venta allí si hubiera ocurrido?». Esta pregunta, muy simple, evita gran parte de los errores de cobertura.
+Sí sabemos que la abundancia creó un problema intelectual. El poeta y erudito Calímaco elaboró unos catálogos conocidos como *Pínakes*, «tablas», que ordenaban autores y obras por géneros e incluían datos de identificación. No han llegado completos. Muestran que reunir sin ordenar no sirve: cuando hay miles de rollos, el saber está también en la lista que dice dónde está cada uno.
 
-La cobertura también es temporal. Un sistema que se implantó a mitad de año no tiene el primer semestre. Si comparas años completos con un año parcial, inventas una caída o un salto.
+Para quien trabaja con libros, aquí hay una lección directa. El catálogo, el título estable, la atribución de autoría y la indicación de la primera línea no son adornos modernos. Son respuestas a la pregunta de cómo distinguir un objeto de otro parecido.
 
-### Sesgos: la dirección del error
+### Superficies para borrar: cera, fragmentos y madera
 
-Un **sesgo** es una desviación sistemática: la fuente se equivoca más en una dirección que en otra, por la forma en que recoge. A diferencia del error aleatorio, no desaparece juntando más datos. Cuatro sesgos aparecen una y otra vez en el mundo del libro.
+No todo se escribía para durar. Los griegos y romanos usaron **tablillas enceradas**: piezas de madera con un rebaje relleno de cera, sobre la que se rayaba con un punzón, el *stilus*. El otro extremo del punzón, ancho y plano, servía para alisar la cera y borrar. Se usaban para ejercicios escolares, borradores, cuentas y mensajes breves.
 
-El **sesgo de canal** ocurre cuando solo ves un canal y lo tomas por el total. Favorece los libros que se venden bien en ese canal y castiga los de nicho.
+Varias tablillas podían unirse por un lado con cordones, como un pequeño cuaderno. Esa unión de piezas planas que se pasan una tras otra suele señalarse como uno de los antecedentes del códice, que estudiarás en la siguiente clase.
 
-El **sesgo de supervivencia** ocurre cuando analizas solo los títulos que siguen activos. Si borraste de la planilla los libros descatalogados, el promedio de tu catálogo parecerá mejor de lo que fue y tus pronósticos para una novedad saldrán optimistas.
+Para anotaciones rápidas también se usaban **óstraca**, fragmentos de cerámica o de piedra caliza. Eran gratuitos porque había vasijas rotas por todas partes. En ellos se conservan recibos, listas, ejercicios y pequeños mensajes. En Atenas, los nombres escritos en fragmentos servían para votar el destierro temporal de un ciudadano, y de ahí la palabra «ostracismo».
 
-El **sesgo de autoselección** aparece en reseñas, encuestas voluntarias y comentarios: responden quienes quieren responder, que suelen ser los muy satisfechos o los muy molestos. Sirven para descubrir problemas y motivos, no para estimar qué porcentaje de lectores piensa algo.
+La causa de estas superficies es económica y práctica. El papiro costaba; la cera se reutilizaba; el tiesto no valía nada. La consecuencia para el historiador es curiosa: los soportes pensados para durar poco a veces nos informan mejor de la vida cotidiana que los solemnes.
 
-El **sesgo de definición cambiante** se produce cuando la fuente cambia qué cuenta: una plataforma redefine una métrica, una encuesta reformula una pregunta, tú empiezas a registrar las ventas de feria en otra columna. El salto en la serie es real en la tabla y falso en el mundo.
+![Secuencia de cinco pasos de la fabricación de un rollo de papiro, desde el corte del tallo hasta la escritura en columnas](../../../assets/diagramas/clases/42-01-2.svg)
 
-Saber la dirección es lo que hace útil al sesgo. Si tus reseñas en línea provienen sobre todo de lectores entusiastas de una comunidad, puedes usarlas para aprender qué valoran los fieles, no para anticipar cómo recibirá el libro un público nuevo.
+La comparación pone frente a frente tres respuestas a necesidades distintas. Se ve que ninguna gana en todo: la arcilla es barata y resistente, pero pesada; el papiro es ligero y admite texto largo, pero es vulnerable; la cera se corrige con facilidad, pero no guarda. La conclusión que sostiene es que la pregunta correcta es «mejor para qué». Deja de valer si se usa como mapa de toda la antigüedad, porque en cada lugar hubo además otros materiales y combinaciones.
 
-![Secuencia de cinco preguntas sobre una fuente: quién la produce, qué cuenta, a quién cubre, cuándo y con qué sesgo](../../../assets/diagramas/clases/42-01-2.svg)
+### Otros caminos: bambú, seda, hoja de palma y corteza
 
-La secuencia de la figura es el interrogatorio mínimo que conviene hacer antes de copiar un número a tu inventario. Lo que muestra es que las preguntas van encadenadas: no puedes juzgar el sesgo si no sabes qué se cuenta ni a quién se cubre. Sostiene la idea de que una fuente se evalúa, no se cree. No vale como sello de aprobación: una fuente puede contestar las cinco preguntas con claridad y aun así ser irrelevante para lo que quieres decidir.
+La historia del soporte no transcurre en una sola línea que va de Mesopotamia a Egipto y de allí a Europa. En China, antes de la difusión del papel, se escribió en tiras de bambú y de madera unidas con cordeles, que podían enrollarse, y también en seda, más ligera y mucho más cara. Las inscripciones más antiguas conocidas en chino están en huesos y caparazones usados en prácticas de adivinación durante la dinastía Shang. La disposición del texto en columnas verticales que se leen de arriba abajo se corresponde bien con la forma estrecha de las tiras.
 
-### Cruzar fuentes sin mezclar definiciones
+En el sur y sudeste de Asia se usaron hojas de palma preparadas, escritas e hilvanadas con un cordón, en un formato alargado que perduró muchísimo tiempo. En Mesoamérica se elaboraron libros plegados sobre papel de corteza y sobre piel, con sistemas de escritura y de representación propios; el papel chino y el de corteza mesoamericano son invenciones independientes.
 
-Cruzar es juntar información de dos fuentes sobre la misma cosa. Para hacerlo necesitas una **llave** común (ISBN, título normalizado, código interno, fecha, territorio) y definiciones compatibles.
+No necesitas dominar cada caso. Necesitas retener que distintas sociedades resolvieron el mismo problema con las materias que tenían y con sus propias prioridades. Si tu línea de tiempo solo incluye el Mediterráneo, dilo en voz alta: es un recorte, no la historia completa.
 
-El ejemplo del temario es el de una editorial que compara sus lanzamientos con el registro de títulos nuevos del país para estimar su **cuota de títulos**. Supón, con cifras inventadas, que Faro de Tinta publicó 14 títulos de divulgación en un año y que, según el registro consultado, se asignaron ISBN a 420 publicaciones de esa materia. La cuenta directa es 14 / 420, aproximadamente 3,3 %. Antes de creerla, revisa: ¿los 14 son obras y los 420 son ISBN? Si cada obra de Faro salió en papel y en digital, serían 28 ISBN, y la cuota por ISBN sería 28 / 420, cerca de 6,7 %. Ninguna de las dos es «la» cuota hasta que declares la unidad. Además, cuota de títulos no es cuota de ventas: puedes publicar el 3 % de los títulos y vender mucho menos o mucho más.
+### Piedra y metal: escribir para que se vea
 
-La **triangulación** es usar dos o tres fuentes imperfectas para comprobar si apuntan en la misma dirección. Si la planilla, las liquidaciones y las consultas de lectores sugieren que un tema tiene demanda, la conclusión es más sólida que con una sola. No es una suma ni un promedio: es un contraste. Si discrepan, la discrepancia es información y conviene entenderla antes de elegir la que más te gusta.
+Junto a los soportes portátiles existieron las inscripciones en piedra y en metal. Leyes, decretos, dedicatorias, epitafios y conmemoraciones se grababan donde pudieran verse. El llamado Código de Hammurabi, rey de Babilonia en el siglo dieciocho antes de nuestra era, se conoce sobre todo por una gran estela de piedra.
 
-### Costo, acceso y condiciones de uso
+La inscripción monumental no es un libro: no se transporta ni se hojea. Pero cumple funciones que hoy asociamos a la publicación: hacer público un contenido, darle autoridad y fijar una versión. La consecuencia editorial es que la forma comunica incluso a quien no puede leer el detalle. Un bloque de piedra lleno de signos dice «esto es oficial y permanente», del mismo modo que hoy una encuadernación de lujo dice algo antes de que abras el libro.
 
-Una fuente tiene un costo, y no siempre es dinero. Puede costar una suscripción, horas de limpieza, una solicitud formal o el compromiso de no redistribuir. Algunos informes comerciales se venden con licencia que prohíbe publicar sus cifras. Algunas plataformas permiten descargar datos para uso propio y restringen otros usos. Lee las condiciones antes de citar una cifra en un informe que circulará, y anota la restricción en el inventario.
+### La piel: un adelanto del pergamino
 
-El costo también se compara con el valor de la decisión. Para decidir una tirada de trescientos ejemplares, pagar un estudio caro no tiene sentido: el estudio costaría más que el riesgo que reduce. Para un lanzamiento grande puede ser razonable. Escribe junto a cada fuente «qué decisión la justifica».
+La piel animal preparada se usó para escribir desde fechas antiguas. Plinio cuenta una historia según la cual el pergamino se habría inventado en la ciudad de Pérgamo cuando Egipto dejó de enviar papiro, por rivalidad entre bibliotecas. Es un buen ejemplo de relato que conviene tratar con cuidado: el nombre «pergamino» sí deriva de Pérgamo, pero la escritura sobre piel es anterior, así que la ciudad pudo destacar en su preparación o en su comercio sin haberla inventado.
 
-### Trazabilidad: la ficha de procedencia
+Entre los manuscritos del mar Muerto, hallados a partir de 1947 cerca de Qumrán, hay rollos de piel y también de papiro. Te sirven para deshacer una simplificación frecuente: «rollo» no significa «papiro», y «pergamino» no significa «códice». Forma y materia son dos variables distintas.
 
-La **trazabilidad** es la posibilidad de rehacer el camino desde una conclusión hasta el registro que la sostiene. Se consigue con un hábito barato. Cada vez que traigas un número, anota: fuente, documento o pantalla concreta, fecha de consulta, periodo medido, definición usada, transformación aplicada y quién lo hizo. Guarda una copia del archivo original sin tocar y trabaja en otra.
+### Forma y materia: dos preguntas separadas
 
-Con esto, cuando alguien pregunte «¿de dónde salió ese 3,3 %?», no tendrás que confiar en tu memoria. Y cuando descubras que una cifra estaba mal, sabrás qué conclusiones dependen de ella. La trazabilidad también protege contra la tentación de ajustar un número hasta que cuadre: si cada cambio deja huella, se ve.
+Este es el concepto más útil de la clase. Cuando describas un soporte, pregunta por separado de qué está hecho y qué forma tiene. La materia puede ser arcilla, fibra vegetal, piel, madera, cera, piedra. La forma puede ser pieza suelta, serie, rollo, conjunto de hojas plegadas, abanico, estela.
 
-### Calidad de la fuente: cinco cosas que revisar
+| Objeto | Materia | Forma | Consecuencia principal |
+| --- | --- | --- | --- |
+| Tablilla de una serie | Arcilla | Pieza plana numerada | La obra se reparte y hay que ordenarla |
+| Rollo literario | Papiro | Tira enrollada en columnas | Lectura continua y consulta costosa |
+| Rollo ritual de piel | Piel preparada | Tira enrollada | Resistencia y uso solemne |
+| Tablillas enceradas unidas | Madera y cera | Hojas rígidas articuladas | Se pasa de una cara a otra y se borra |
+| Libro de tiras | Bambú o madera | Tiras atadas y enrolladas | El texto se organiza en columnas estrechas |
 
-Puedes puntuar cada fuente con una escala sencilla, sin convertirla en ciencia. **Exactitud**: ¿lo registrado coincide con lo ocurrido? Se comprueba con una muestra, por ejemplo veinte facturas contra la planilla. **Completitud**: ¿faltan filas o campos? **Consistencia**: ¿la misma cosa se escribe igual en todas partes? **Actualidad**: ¿sirve para la pregunta de hoy? **Accesibilidad**: ¿podrás volver a obtenerlo el año próximo, o dependes de una captura de pantalla?
+Separar las dos preguntas te protege de errores. Si alguien afirma que «el pergamino permitió hojear», corrígelo: lo que permite hojear es la forma de códice, que se puede hacer con pergamino, con papiro o con papel. La materia influye en cuánto resiste el pliegue y en cuánto cuesta, pero no decide sola.
 
-![Cuatro cuadrantes que cruzan confianza alta o baja en una fuente con utilidad alta o baja para la pregunta planteada](../../../assets/diagramas/clases/42-01-3.svg)
+### Quién escribía y quién leía
 
-El cuadro de la figura cruza confianza con utilidad y obliga a una decisión para cada fuente: apoyarse en ella, usarla como contexto, tratarla como indicio o descartarla. La conclusión que sostiene es que «confiable» y «útil» no son lo mismo: un catálogo de biblioteca puede ser muy exacto y no ayudarte en nada a decidir un precio. Deja de valer si la confianza se asigna por prestigio y no por comprobación. Además, la posición de una fuente cambia con la pregunta: la misma estadística es contexto para una decisión y base para otra.
+Escribir en estos soportes exigía un aprendizaje largo, sobre todo en sistemas con muchos signos. En Mesopotamia y en Egipto hubo formación específica de escribas, y conservamos ejercicios escolares que muestran cómo copiaban listas de signos, palabras y fragmentos de obras. El escriba ocupaba una posición especializada, vinculada a palacios, templos y actividades comerciales.
 
-### Saber decir «no lo sabemos»
+La lectura y la escritura no iban siempre juntas. Una persona podía reconocer algunas fórmulas sin saber redactar, y muchos accedían a los textos escuchando. Sobre cuánta gente sabía leer en cada sociedad antigua hay estimaciones muy distintas, y conviene presentarlas como tales. No pongas porcentajes en un cartel si no puedes explicar de dónde salen.
 
-La última habilidad de esta clase es la más incómoda. Habrá preguntas para las que ninguna fuente disponible alcanza. La respuesta correcta no es rellenar el hueco con la cifra más a mano, sino decir qué falta y qué costaría saberlo. «No tenemos datos de venta a lector en librerías; para tenerlos habría que pactar liquidaciones trimestrales con tres librerías» es una respuesta profesional. Lleva además a una acción.
+### Cómo se leía: la voz y el silencio
 
-Nada de esto exige parálisis. Se puede decidir con información incompleta, siempre que la incompletitud esté escrita y la decisión sea proporcionada: una tirada corta con posibilidad de reimprimir es una manera de decidir sin saber demasiado.
+Se repite a menudo que en la antigüedad todo el mundo leía en voz alta y que leer en silencio era rarísimo. La afirmación tiene una base: muchos textos se escribían para ser recitados, la lectura en voz alta ante otros era muy común y en numerosos manuscritos antiguos las palabras aparecen sin espacios entre ellas, la llamada **escritura continua**, que se resuelve con más facilidad si se pronuncia. Además, un pasaje de las *Confesiones* de Agustín de Hipona describe con cierta sorpresa a su maestro Ambrosio leyendo sin mover la voz.
+
+Pero especialistas en filología han mostrado testimonios que indican que la lectura silenciosa era conocida y posible mucho antes. La conclusión prudente es que la voz tenía un papel mayor que hoy, que convivían varios modos y que la frecuencia de cada uno sigue discutiéndose. Si escribes «los antiguos no sabían leer en silencio», has convertido una tendencia debatida en una ley.
+
+Por qué importa esto para un editor. El texto pensado para la voz usa repeticiones, fórmulas, paralelismos y marcas de ritmo que a un lector silencioso pueden parecerle redundantes. Si vas a editar o adaptar un texto antiguo, esas marcas no son descuidos: responden a una manera de recibirlo.
+
+### Qué sobrevive y qué se pierde
+
+Aquí aparece el error más fácil de cometer. Si hoy tenemos muchísimas tablillas y comparativamente pocos rollos literarios completos, no puedes concluir que en la antigüedad se escribía más en arcilla que en papiro. La supervivencia depende del material y del lugar donde quedó.
+
+La arcilla, sobre todo si se ha cocido, aguanta bajo tierra. El papiro se descompone con la humedad. Por eso buena parte de los papiros antiguos que conocemos proceden de zonas muy secas de Egipto, incluidos antiguos vertederos como los de Oxirrinco, donde aparecieron miles de fragmentos. Un caso excepcional es la villa de Herculaneum conocida como Villa de los Papiros, cuyos rollos quedaron carbonizados por la erupción del Vesubio del año 79; en los últimos años se ha avanzado en leer partes de ellos sin desenrollarlos, con técnicas de imagen y análisis informático.
+
+![Cuatro cuadrantes que cruzan la resistencia del material con las condiciones de conservación para explicar qué textos antiguos nos llegaron](../../../assets/diagramas/clases/42-01-3.svg)
+
+El cuadro cruza la resistencia del material con el lugar en que quedó. Muestra cuatro destinos y deja claro que un material frágil puede sobrevivir en un buen refugio y que uno firme puede perderse. Sostiene la conclusión de que el conjunto conservado es una muestra sesgada, y que todo balance sobre «lo que se escribía» debe contar con lo desaparecido. Deja de valer si se usa para calcular cuánto se perdió: los cuadrantes ordenan causas, no miden cantidades.
+
+Hay un segundo factor, humano. Muchas obras griegas y latinas que hoy leemos llegaron porque alguien las volvió a copiar en soportes y formas posteriores. Lo que no se copió, porque dejó de enseñarse, de interesar o de tener ejemplares a mano, tendió a desaparecer. La conservación no es solo química: es una cadena de decisiones.
+
+### Cómo comparar sin ordenar de peor a mejor
+
+Tomás quería poner los soportes en fila, cada uno mejorando al anterior. El problema de esa fila es que esconde los criterios. Para comparar con honestidad, define antes las preguntas. Cinco suelen bastar.
+
+La primera es **costo y disponibilidad**: ¿de dónde sale la materia y quién la prepara? La segunda es **capacidad y peso**: ¿cuánto texto cabe y cuánto cuesta moverlo? La tercera es **acceso**: ¿cómo se llega a un pasaje concreto? La cuarta es **corrección**: ¿se puede borrar, raspar o hay que rehacer? La quinta es **conservación**: ¿en qué condiciones sobrevive?
+
+Con esas preguntas verás que la arcilla puntúa bien en costo y en conservación y mal en peso; el papiro, bien en peso y capacidad y peor ante la humedad; la cera, excelente en corrección y pobre en conservación. La respuesta a «¿cuál es mejor?» cambia según si quieres llevar un poema en un viaje, guardar un contrato o hacer una suma.
+
+### Lo que heredamos en el vocabulario
+
+Varias palabras del mundo del libro guardan memoria de estos soportes, y revisarlas es una forma agradable de fijar lo aprendido. «Volumen» remite al rollo. «Título» remite a la etiqueta que identificaba un rollo o una inscripción. «Biblioteca» y «bibliografía» se relacionan con el término griego para libro, *biblíon*, asociado a su vez con el nombre del papiro. «Estilo» procede del punzón con el que se escribía en la cera, y de designar el instrumento pasó a designar la manera de escribir. «Rúbrica» remite al color rojo.
+
+Las etimologías son pistas, no argumentos. Que «estilo» venga de un punzón no explica qué es el estilo hoy. Úsalas para recordar, y compruébalas en un diccionario etimológico antes de ponerlas en un cartel.
+
+### Qué cambia según tu papel
+
+Como **lector**, esta clase te ayuda a notar que buscar un pasaje al instante es una comodidad reciente y que condiciona cómo lees. Como **autor**, te recuerda que la extensión y la división de una obra han dependido siempre, en parte, del objeto que la contiene. Como **editor**, te obliga a preguntar qué uso tendrá un libro antes de elegir su forma: consultarlo, leerlo seguido, escribir en él o conservarlo. Como **profesional de la producción**, te muestra que la materia tiene proveedor, precio y fragilidad, y que ninguna de esas tres cosas es un detalle.
+
+Aplicado a la práctica actual, piensa en un recetario de cocina. Si se va a usar junto a los fogones, abrirse plano y resistir salpicaduras pesa más que la elegancia. Es la misma clase de decisión que separaba la tablilla encerada del rollo cuidado.
+
+### De dónde viene lo que sabemos
+
+Antes de cerrar la explicación, conviene preguntarse cómo se sabe todo esto. La historia de los soportes antiguos se construye con tres clases de testimonio, y cada una tiene su fuerza y su punto ciego.
+
+Los **objetos conservados** son el testimonio más directo. Una tablilla muestra el tamaño de las cuñas, las correcciones, el reparto en columnas y a veces las huellas de los dedos. Un fragmento de papiro muestra la dirección de las fibras, las uniones entre hojas y la distancia entre columnas. Su punto ciego ya lo conoces: solo hablan los que sobrevivieron, y muchos aparecen rotos, sueltos y sin el contexto que indicaba dónde estaban.
+
+Las **descripciones antiguas** explican procedimientos y costumbres que el objeto no cuenta por sí solo. El relato de Plinio sobre el papiro es un buen ejemplo. Su punto ciego es que quien describe lo hace desde un tiempo y un lugar, puede repetir lo que leyó en otro autor y puede no haber visto lo que narra. Una descripción romana no prueba cómo se trabajaba en Egipto dos mil años antes.
+
+Las **reconstrucciones modernas** intentan rehacer el proceso: cortar una caña como la del escriba, fabricar una hoja con tallos actuales, probar tintas. Muestran qué es posible y qué gesto resulta cómodo. No demuestran que así se hiciera; descartan hipótesis imposibles y vuelven más verosímiles otras.
+
+Las imágenes añaden una cuarta pista. Hay relieves, pinturas y esculturas que representan a personas escribiendo o sosteniendo rollos y tablillas. Ayudan con las posturas, pero una imagen responde a convenciones artísticas: una figura puede sostener un rollo como símbolo de cultura, sin que eso describa una escena real de lectura.
+
+Cuando en un cartel afirmes algo, pregúntate en cuál de estos apoyos descansa. Si descansa en varios que coinciden, puedes decirlo con firmeza. Si descansa en un solo relato tardío, dilo como relato.
+
+### Recapitulación en una frase por idea
+
+La materia decide qué instrumentos sirven y qué cuesta el soporte. La forma decide cómo se recorre el texto. La capacidad obliga a dividir y la división obliga a ordenar. La acumulación obliga a catalogar. La conservación depende del material, del lugar y de que alguien copie. La lectura antigua incluyó la voz más que la nuestra, sin que eso excluya el silencio. Y ninguna comparación vale sin decir para qué.
 
 ## Ejemplo guiado
 
-### Caso: el inventario de Lucía para la pregunta del mar
+### Caso 1: rehacer los carteles de Tomás
 
-Todo lo que sigue es ficticio y sirve para practicar el razonamiento.
+El texto que sigue es ficticio, escrito para esta clase. Este es el primer borrador de Tomás:
 
-**Paso 1: precisar la pregunta.** La pregunta original, «¿conviene otro libro de divulgación sobre el mar?», es demasiado abierta. Lucía la convierte en dos: «¿Cómo se comportaron nuestros títulos sobre temas marinos en los últimos 24 meses?» y «¿Qué sabemos de la oferta y la demanda de ese tema fuera de nuestros canales?». La primera se responde con fuentes propias; la segunda exige capas exteriores.
+> «La tablilla fue el primer libro. Era muy pesada e incómoda, por eso los egipcios inventaron el papiro, que era mucho mejor. Después llegó el libro moderno, que es el definitivo».
 
-**Paso 2: listar lo que ya tiene.** Anota la planilla de ventas, las liquidaciones de consignación, el registro de ferias, la tienda en línea y el boletín. Para cada una escribe qué cuenta.
+**Paso 1, localizar afirmaciones.** Hay al menos cuatro: que la tablilla fue el primer libro, que era incómoda, que el papiro se inventó a causa de esa incomodidad y que el libro moderno es definitivo.
 
-**Paso 3: examinar la primera fuente.** Antes, su planilla decía solo «ventas: 610». Después de revisar descubre que mezclaba entregas a la distribuidora con ventas directas. La ficha queda así:
+**Paso 2, clasificar cada una.** «Fue el primer libro» depende de qué se entienda por libro; la mayoría de las tablillas eran documentos prácticos. «Era pesada» es razonable para piezas grandes y falso como absoluto, porque había piezas diminutas. «Los egipcios inventaron el papiro porque la tablilla era incómoda» es una causa inventada: no hay razón para suponer que el papiro naciera como respuesta a la arcilla; aprovecha una planta local y se desarrolla en otro contexto. «Es el definitivo» es una predicción disfrazada de hecho.
 
-> Fuente: planilla interna de movimientos. Tipo: propia, primaria. Unidad: ejemplares. Periodo: últimos 24 meses. Contiene: entregas a canal (480) y ventas a lector en ferias y web (130). Excluye: devoluciones pendientes de ingreso. Limitación: la entrega a canal no es venta. Uso: detectar ritmo de reposición; no sirve para estimar demanda por sí sola.
+**Paso 3, definir criterios.** Tomás decide que cada vitrina contestará tres preguntas iguales: de qué está hecho, qué permitía hacer bien y qué hacía difícil.
 
-**Paso 4: examinar una fuente de terceros.** La librería «La Boya», inventada, liquida cada trimestre. La última liquidación es de hace siete meses. Lucía anota que sus cifras están desfasadas y agrega como acción pedir la liquidación pendiente antes del viernes.
+**Paso 4, redactar.** Este es el nuevo cartel de la primera vitrina, también inventado:
 
-**Paso 5: añadir contexto público.** Consulta el catálogo de la biblioteca nacional y el registro de ISBN para contar publicaciones sobre el tema. Anota que cuenta registros, no ventas, y que ha contado por título, agrupando formatos a mano.
+> «Arcilla. En Mesopotamia se escribió presionando una caña sobre barro húmedo. Era un material abundante y, cocido, muy resistente. Las obras largas se repartían en varias piezas numeradas. La mayoría de las tablillas conservadas no contienen poemas, sino cuentas, cartas y contratos».
 
-**Paso 6: descartar.** La noticia sobre el «auge de la divulgación» no cita informe localizable. Va al inventario como descartada, con la razón.
+**Paso 5, marcar la incertidumbre.** En la segunda vitrina añade: «Sabemos cómo se fabricaba el papiro sobre todo por descripciones posteriores y por el estudio de los fragmentos». En la tercera sustituye «definitivo» por «una forma más, con sus ventajas y sus costos».
 
-**Paso 7: redactar la respuesta.** El antes habría sido: «Sí, el tema se mueve». El después es:
+**Antes y después.** El borrador ofrecía una historia de progreso en la que cada objeto existe para superar al anterior. El texto nuevo ofrece tres soluciones a problemas concretos. El visitante puede comparar y sacar su propia conclusión.
 
-> «Con nuestros datos, los dos títulos marinos entregaron al canal 480 ejemplares y vendimos a lector 130 en 24 meses. No sabemos cuántos del canal llegaron a lectores porque falta una liquidación. El registro público muestra oferta existente en el tema, pero no ventas. Recomiendo pedir liquidaciones y decidir en un mes; si hay que decidir ahora, una tirada corta con posibilidad de reimpresión».
+### Caso 2: partir una obra en piezas
 
-La respuesta es menos entusiasta y mucho más útil: dice qué se sabe, qué no y qué hacer.
+La situación y el texto son ficticios. Imagina que una escriba de una ciudad antigua, a la que llamaremos Nadu, debe copiar un himno largo de doscientas cuarenta líneas. Las cifras son inventadas para el ejercicio: cada tablilla del tamaño que maneja admite sesenta líneas.
 
-### Caso breve: un autor y su panel
+**Paso 1, calcular.** Necesita cuatro piezas.
 
-Tomás Vidal, autor ficticio, quiere saber si su libro de cuentos «funciona». Su panel de la plataforma muestra unidades y lecturas. No muestra quién compró ni por qué. Tomás añade dos fuentes: los correos que le escriben lectores, que sirven para entender motivos y están autoseleccionados, y el registro de ventas en mano de sus presentaciones. Anota que ninguna representa a «los lectores en general» y que, para su pregunta real, si le conviene reimprimir ejemplares para vender en talleres, la fuente decisiva es la tercera, la más modesta.
+**Paso 2, decidir los cortes.** Si corta exactamente cada sesenta líneas, una estrofa queda dividida. Puede ajustar el tamaño de la letra, preparar una pieza algo mayor o cortar antes y dejar espacio. Es la misma disyuntiva que tiene hoy quien pagina un libro y no quiere que un verso quede huérfano al comienzo de la página.
+
+**Paso 3, asegurar el orden.** Al pie de cada pieza anota las primeras palabras del himno y el número que le corresponde. En la última añade que la serie está completa y quién la copió.
+
+**Paso 4, prever la pérdida.** Si una tablilla se extravía, las anotaciones permiten saber que falta y cuál es. Sin ellas, alguien podría leer tres piezas creyendo que la obra terminaba allí.
+
+**Comentario.** El colofón no forma parte del himno, pero sin él el objeto pierde sentido. Lo que hoy llamas créditos, numeración de tomo o folio cumple esa misma función de sostener el texto desde fuera. Este caso es verosímil, no documentado: ilustra un mecanismo que sí está atestiguado, el de las series numeradas.
 
 ## Práctica
 
-### Taller: inventario de diez fuentes
+### Taller: tres soportes en tus manos
 
-**Materiales.** Una hoja de cálculo o un archivo de texto, acceso a tus propios registros si los tienes, y conexión para revisar al menos tres fuentes públicas. Si no tienes datos propios, inventa una editorial y marca todo como ficticio.
+**Materiales.** Plastilina o masa de modelar, un palillo o una caña de cortar en bisel, un rollo de papel de cocina o varias hojas pegadas en tira, una tabla o cartón cubierto con una capa fina de plastilina para hacer de cera, un cronómetro y tu cuaderno. No hace falta reproducir los materiales antiguos; el objetivo es experimentar gestos.
 
 **Tiempo.** Unos 90 minutos.
 
-1. **Pregunta (10 min).** Escribe una decisión concreta que quieras apoyar, con verbo y plazo: «decidir antes de fin de mes si reimprimimos X».
-2. **Lluvia de fuentes (15 min).** Anota al menos quince posibles fuentes sin filtrar. Incluye propias, de terceros y públicas.
-3. **Selección (10 min).** Quédate con diez, procurando que haya al menos tres de cada familia.
-4. **Fichas (30 min).** Para cada una registra: nombre, tipo (propia, terceros, pública; primaria o secundaria), qué cuenta y unidad, cobertura, periodo y fecha, costo de acceso, restricciones de uso, sesgo probable con su dirección y uso posible.
-5. **Comprobación (15 min).** Elige una fuente propia y contrasta diez registros contra documentos originales. Anota cuántos coinciden.
-6. **Clasificación (10 min).** Coloca las diez en el cuadro de confianza y utilidad y marca cuál usarás como base de tu pregunta.
+1. **Preparación (10 min).** Elige un texto breve propio, de unas ochenta palabras, por ejemplo instrucciones para regar tus plantas. Escríbelo en tu cuaderno.
+2. **Tablilla (20 min).** Forma una placa de plastilina del tamaño de tu mano y escribe el texto presionando, sin arrastrar. Anota cuántas placas necesitaste y qué signos te costaron.
+3. **Rollo (20 min).** Copia el texto tres veces seguidas en columnas estrechas sobre la tira de papel y enróllala. Pide a otra persona, o hazlo tú con los ojos cerrados antes de empezar, que elija una palabra de la segunda copia. Cronometra cuánto tardas en encontrarla.
+4. **Superficie borrable (15 min).** Escribe el texto en la capa de plastilina, cambia dos frases alisando y observa qué rastro queda.
+5. **Comparación (15 min).** Completa el cuadro con materia, uso, ventajas, límites y un ejemplo histórico documentado de cada soporte.
+6. **Honestidad (10 min).** Debajo del cuadro escribe tres cosas que tu experimento no prueba sobre la antigüedad.
 
-**Entregables.** `inventario-fuentes.md` con la tabla de diez fuentes; `ficha-pregunta.md` con la decisión, la fuente base, las fuentes de contraste y lo que no sabes; y una copia sin modificar de cada archivo original que hayas usado.
+**Entregables.** `soportes-antiguos.md` con el cuadro y las tres cautelas, y una fotografía de tus piezas llamada `prueba-soportes.jpg`.
 
-Anota en la ficha si usaste un asistente de inteligencia artificial para proponer fuentes. Si lo hiciste, verifica que cada una exista y diga lo que se le atribuye: un asistente puede inventar organismos, informes y cifras con apariencia convincente.
+### Variante sin materiales
+
+Si no puedes manipular nada, toma fotografías de tres objetos antiguos en el catálogo en línea de un museo o de una biblioteca patrimonial y anota de cada uno la referencia con la que la institución lo identifica. Completa el mismo cuadro a partir de las fichas. Indica la fecha en que consultaste cada ficha.
 
 ## Ejercicios
 
-### 1. Clasifica ocho fuentes
+### 1. Materia o forma
 
-Clasifica como propia, de terceros o pública: factura de imprenta, panel de ventas por suscripción, catálogo de biblioteca nacional, informe de la distribuidora, encuesta de consumo cultural de un instituto estatal, formulario de tu web, reseñas en una tienda en línea, registro de ferias.
+Clasifica como afirmación sobre la materia, sobre la forma o sobre ambas: (a) «se descompone con la humedad»; (b) «hay que desplegarlo para llegar al final»; (c) «pesa mucho si es grande»; (d) «permite raspar y volver a escribir»; (e) «se numera para no perder el orden».
 
-**Criterio de aceptación:** cada clasificación lleva una frase sobre qué control tienes. **Pista:** que un dato trate sobre tu libro no lo vuelve propio.
+**Criterio de aceptación:** cada clasificación lleva una razón de una frase. **Pista:** (d) depende sobre todo de la materia; (e) aparece cuando una obra se reparte en piezas, sea cual sea el material.
 
-### 2. Los tres apellidos
+### 2. La fila que engaña
 
-Toma tres cifras sobre libros de una noticia o de un informe y reescríbelas con unidad, periodo y alcance. Si falta alguno, escribe «no informado».
+Toma la frase «cada soporte fue mejor que el anterior» y escribe dos contraejemplos, cada uno con el criterio en el que el soporte anterior resulta preferible.
 
-**Criterio:** ninguna cifra queda usada si faltan dos de los tres. **Solución comentada:** «el digital creció un 12 %» podría ser facturación o unidades, de un año o de un trimestre; sin eso solo puedes citar que alguien lo afirmó.
+**Criterio:** cada contraejemplo nombra un uso concreto. **Solución comentada:** para sobrevivir a un incendio, una tablilla supera a un rollo; para corregir un borrador, la cera supera al papiro.
 
-### 3. Dirección del sesgo
+### 3. Sesgo de conservación
 
-Para cada situación indica hacia dónde se desvía el resultado: (a) promedias las ventas solo de títulos vigentes; (b) preguntas en tu boletín si volverían a comprar; (c) usas un panel de librerías para un libro que se vende en talleres.
+Un compañero afirma: «Como casi todo lo que se conserva de cierta época son cuentas, aquella gente no escribía historias». Redacta una respuesta de cinco líneas.
 
-**Criterio:** dirección y motivo. **Pista:** (a) infla el promedio, (b) infla la lealtad, (c) reduce la venta aparente.
+**Criterio:** la respuesta distingue lo conservado de lo que existió y menciona al menos dos causas de pérdida. **Pista:** piensa en el material, en el lugar y en quién copiaba.
 
-### 4. Cuota con dos unidades
+### 4. Colofón moderno
 
-Una editorial ficticia publica 9 obras de poesía, cada una en papel y digital. El registro consultado anota 300 ISBN de poesía en el año. Calcula la cuota por ISBN y explica por qué no puedes calcular la cuota por obras con estos datos.
+Diseña las anotaciones que pondrías en cada entrega de una obra dividida en cuatro cuadernillos para que nadie pueda confundir el orden ni creer que está completa cuando falta uno.
 
-**Criterio:** 18 / 300 = 6 % por ISBN, y explicación de que el registro no agrupa obras. **Pista:** para la cuota por obras necesitarías saber cuántas obras hay detrás de los 300 identificadores.
+**Criterio:** otra persona ordena los cuadernillos desordenados y detecta el que retires, solo con tus anotaciones. **Pista:** incluye número, total, identificación de la obra y señal de cierre.
 
-### 5. Plan para un hueco
+### 5. Cartel honesto
 
-Describe un dato que necesitas y no existe en tus fuentes. Diseña una forma realista de empezar a recogerlo, con responsable, frecuencia y costo aproximado en tiempo.
+Escribe un cartel de museo de no más de sesenta palabras sobre la tablilla encerada, con un hecho, una función y una cautela.
 
-**Criterio:** la propuesta es ejecutable en un mes y recoge solo lo necesario. **Pista:** piensa en el momento en que el hecho ocurre y quién está presente.
+**Criterio:** no contiene superlativos ni causas inventadas, y la cautela es específica. **Pista:** evita «la primera libreta de la historia».
+
+### 6. Lectura en voz alta
+
+Busca un texto actual que esté pensado para oírse, como una canción o un anuncio por altavoz, y señala tres recursos que ayuden al oyente.
+
+**Criterio:** cada recurso se explica por lo que hace al oído. **Solución comentada:** la repetición permite recuperar lo perdido; las frases cortas reducen la carga de memoria; el paralelismo anticipa la estructura.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se llama «venta» a todo lo que sale de bodega | No se distingue canal de lector | Separa columnas y nombra cada tipo de movimiento |
-| Se cita un porcentaje sin saber de qué | Se copió una fuente secundaria | Busca el origen o declara que no se encontró |
-| Se concluye «no interesa» por un cero | La fuente no cubre ese lugar o canal | Pregunta si podría haber observado la venta |
-| Dos totales no cuadran | Definiciones o periodos distintos | Alinea unidad, fechas y devoluciones antes de comparar |
-| El inventario es una lista de enlaces | Falta el uso y el límite de cada fuente | Añade qué contesta y qué no |
-| Nadie puede reconstruir una cifra | No se anotó procedencia | Ficha de origen y copia sin tocar |
+| Ordenar los soportes como una escalera de progreso | Se compara sin criterios declarados | Define preguntas iguales y aplícalas a cada uno |
+| Decir que rollo y papiro son lo mismo | Se confunde forma con materia | Describe por separado de qué está hecho y qué forma tiene |
+| Creer que solo se escribió lo que se conserva | Se ignora el sesgo de supervivencia | Menciona qué materiales y lugares favorecen la conservación |
+| Afirmar que nadie leía en silencio | Una tendencia debatida se vuelve regla | Di que la voz tenía más peso y que hubo varios modos |
+| Llamar «libro» a cualquier tablilla | Se proyecta la categoría actual | Indica el tipo de documento: cuenta, carta, contrato, obra |
+| Repetir cifras de rollos de una biblioteca antigua | Se copian números sin fuente ni crítica | Di que las cifras discrepan o no las incluyas |
+| Explicar un invento como respuesta a otro lejano | Se fabrica una causa para que el relato fluya | Pide la prueba de la conexión antes de escribir «por eso» |
 
-El error más grave es el del cero interpretado como ausencia de demanda, porque lleva a abandonar títulos o zonas sin haber mirado. El segundo es la cifra huérfana: circula en reuniones, se vuelve «sabida» y termina justificando una tirada. Frente a ambos, el remedio es el mismo: antes de usar un número, decir de dónde viene y qué no puede ver.
+El error más grave es el último. «Por eso» es la expresión más peligrosa de la divulgación histórica, porque convierte dos hechos en una historia con intención. Antes de escribirla, pregúntate qué documento muestra que alguien hizo una cosa a causa de la otra. Si no lo tienes, escribe los dos hechos uno al lado del otro y deja la conexión como hipótesis.
+
+El segundo más caro es el sesgo de supervivencia, porque afecta a conclusiones enteras sobre qué le importaba a una sociedad. El remedio es añadir siempre una línea sobre lo que probablemente se ha perdido y por qué.
 
 ## Autoevaluación
 
-**1. ¿Por qué el informe de tu plataforma de autopublicación no es, estrictamente, un dato propio?**
+**1. ¿Por qué los signos cuneiformes tienen forma de cuña?**
 
 <details><summary>Respuesta</summary>
 
-Porque lo produce la plataforma con sus definiciones y reglas de actualización. Tienes acceso a él, pero no puedes auditar el origen ni decidir qué cuenta. Conviene tratarlo como fuente de terceros y anotar la fecha de consulta.
+Porque se trazaban presionando una caña cortada sobre arcilla húmeda. Presionar deja una huella limpia, mientras que arrastrar curvas remueve el barro. La herramienta y la materia favorecieron esa forma, junto con cambios en el propio sistema de escritura.
 
 </details>
 
-**2. Una distribuidora informa cero ventas en una región. ¿Qué preguntas antes de concluir algo?**
+**2. ¿Qué consecuencia tiene que una obra no quepa en una sola tablilla o en un solo rollo?**
 
 <details><summary>Respuesta</summary>
 
-Si la distribuidora opera allí, si el informe incluye todos los canales, qué periodo cubre y si las librerías de esa zona compran por otra vía. El cero solo significa ausencia de demanda si la fuente podía haber registrado una venta.
+Hay que dividirla, decidir dónde cortar e identificar cada parte para mantener el orden. De ahí las numeraciones de series, los colofones y las etiquetas, y también la división de obras antiguas en «libros».
 
 </details>
 
-**3. ¿Qué diferencia hay entre una fuente primaria y una secundaria, y por qué importa?**
+**3. ¿Por qué el rollo dificulta la consulta sin impedirla?**
 
 <details><summary>Respuesta</summary>
 
-La primaria registró el hecho; la secundaria repite o interpreta. Importa porque al pasar de mano se pierden unidad, periodo y alcance. Para decidir conviene llegar al origen o declarar que no se llegó.
+Porque para llegar a un pasaje hay que desplegar y recoger lo intermedio y las dos manos están ocupadas. Aun así, existían divisiones, marcas y lectores muy familiarizados con sus textos.
 
 </details>
 
-**4. ¿Cómo puede el sesgo de supervivencia afectar un pronóstico?**
+**4. Si de una civilización conservamos sobre todo documentos administrativos, ¿qué puedes concluir?**
 
 <details><summary>Respuesta</summary>
 
-Si los títulos comparables se eligen solo entre los que siguen en catálogo, se excluyen los que fracasaron y el promedio sube. La estimación para la novedad queda optimista.
+Que esos documentos se produjeron y que su soporte y su entorno favorecieron la conservación. No puedes concluir que no existieran otros textos: podrían haber estado en materiales perecederos o no haberse vuelto a copiar.
 
 </details>
 
-**5. Divides los títulos publicados por tu editorial entre los ISBN registrados en el país. ¿Qué está mal?**
+**5. ¿Qué diferencia hay entre decir que el nombre «pergamino» viene de Pérgamo y decir que el pergamino se inventó en Pérgamo?**
 
 <details><summary>Respuesta</summary>
 
-Las unidades no coinciden: títulos u obras frente a identificadores, que se asignan por publicación y formato. Hay que convertir ambas cifras a la misma unidad o no calcular la cuota.
+La primera es una afirmación sobre el origen de una palabra. La segunda es una afirmación histórica sobre una invención, apoyada en un relato antiguo que no puede sostenerse tal cual porque la escritura sobre piel es anterior.
 
 </details>
 
-**6. ¿Cuándo no vale la pena pagar por una fuente?**
+**6. ¿Qué es la escritura continua y qué relación tiene con la lectura en voz alta?**
 
 <details><summary>Respuesta</summary>
 
-Cuando su costo supera el riesgo que reduce o cuando no cubre los canales relevantes para la pregunta. Hay que escribir qué decisión justificaría el gasto.
+Es la escritura sin espacios entre palabras. Pronunciar ayuda a reconocer los límites de las palabras, aunque lectores entrenados podían también resolverlos en silencio. Es un factor entre varios, no una prueba de que siempre se leyera en voz alta.
 
 </details>
 
-**7. ¿Qué anotarías para que otra persona pueda reconstruir una cifra?**
+**7. ¿Por qué una tablilla encerada es útil para el historiador aunque se pensara para durar poco?**
 
 <details><summary>Respuesta</summary>
 
-Fuente, documento concreto, fecha de consulta, periodo medido, definición, transformaciones aplicadas, autor del cálculo y copia del original sin modificar.
+Porque las que sobrevivieron, igual que los óstraca, registran usos cotidianos como ejercicios, cuentas y borradores que rara vez pasaban a soportes solemnes.
 
 </details>
 
-**8. Las reseñas de tu libro son muy favorables. ¿Puedes afirmar que gusta a la mayoría de quienes lo compraron?**
+**8. Tomás escribe que el libro actual es «definitivo». ¿Qué problema tiene la palabra?**
 
 <details><summary>Respuesta</summary>
 
-No. Quienes escriben reseñas se eligen a sí mismos y suelen ser los más entusiastas o molestos. Sirven para conocer motivos y problemas, no proporciones.
+Presenta una predicción como hecho. La historia de los soportes muestra convivencias y reemplazos según usos y costos, así que no hay razón para declarar cerrada la serie. Puede decir que es una forma muy extendida y explicar por qué.
 
 </details>
 
@@ -334,76 +412,78 @@ No. Quienes escriben reseñas se eligen a sí mismos y suelen ser los más entus
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Dato | data point | Registro de un hecho con una unidad y un momento. |
-| Fuente propia | first-party source | Registro producido por tu organización o por ti. |
-| Fuente de terceros | third-party source | Dato producido por otra organización sobre hechos que te afectan. |
-| Fuente primaria | primary source | La que observó o registró el hecho. |
-| Cobertura | coverage | Parte del universo que una fuente observa. |
-| Sesgo | bias | Desviación sistemática en una dirección. |
-| Sesgo de supervivencia | survivorship bias | Analizar solo lo que sigue existiendo y olvidar lo desaparecido. |
-| Triangulación | triangulation | Contraste de varias fuentes independientes sobre una misma pregunta. |
-| Trazabilidad | traceability | Posibilidad de reconstruir el origen de una cifra. |
-| Consignación | consignment | Entrega en la que se paga lo vendido y se devuelve el resto. |
+| Soporte | writing medium | Materia u objeto sobre el que se fija un texto. |
+| Cuneiforme | cuneiform | Sistema de escritura con signos formados por impresiones en forma de cuña. |
+| Colofón | colophon | Nota final que identifica una obra o copia, a veces con número y copista. |
+| Papiro | papyrus | Hoja hecha con tiras cruzadas de la médula de la planta del mismo nombre. |
+| Rollo | scroll, roll | Tira larga enrollada con el texto dispuesto en columnas. |
+| Cálamo | reed pen | Caña preparada para escribir con tinta. |
+| Tablilla encerada | wax tablet | Pieza de madera con cera sobre la que se escribe con punzón y se borra. |
+| Óstracon | ostracon | Fragmento de cerámica o piedra usado como superficie de escritura. |
+| Escritura continua | scriptio continua | Escritura sin separación entre palabras. |
+| Sesgo de supervivencia | survivorship bias | Distorsión que aparece al juzgar un conjunto solo por lo que se conservó. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `inventario-fuentes.md` con diez fuentes y su ficha, acompañado de `ficha-pregunta.md`.
+El artefacto es `soportes-antiguos.md`: un cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno.
 
 Lista de verificación:
 
-- Hay al menos tres fuentes de cada familia: propias, de terceros y públicas.
-- Cada fuente tiene unidad, cobertura, periodo, fecha de consulta, costo y restricción de uso.
-- Cada fuente declara un sesgo probable y su dirección.
-- Se comprobó una muestra de una fuente propia contra documentos.
-- La ficha de pregunta dice qué fuente es base, cuáles contrastan y qué falta.
-- Los datos inventados están marcados como tales.
+- Los tres soportes se describen con las mismas columnas.
+- Materia y forma aparecen diferenciadas.
+- Cada ventaja y cada límite se refiere a un uso concreto.
+- Cada ejemplo indica de dónde procede el dato y si lo consultaste o solo lo anotas como sugerencia.
+- Hay una nota sobre conservación que explica qué se ha podido perder.
+- Las fechas van marcadas como aproximadas cuando lo son.
+- Se declara cualquier uso de inteligencia artificial.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de enlaces o nombres sin definiciones ni límites |
-| Suficiente | Diez fichas completas con uso y limitación, y una pregunta concreta |
-| Sólido | Además, comprobación de muestra, sesgos con dirección, triangulación razonada y huecos con plan de recogida |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comparación | Fila de peor a mejor | Criterios iguales para los tres | Muestra un caso en que cada soporte resulta preferible |
+| Evidencia | Datos sin procedencia | Cada ejemplo tiene referencia | Distingue hecho, inferencia y relato tradicional |
+| Cautela | No menciona dudas | Señala al menos una | Explica cómo la conservación sesga el balance |
 
 ## Límites
 
-Esta clase no enseña a calcular indicadores ni a analizar mercados; eso viene en las dos clases siguientes. Tampoco es una guía de proveedores: qué paneles, registros y organismos existen, qué cubren, cuánto cuestan y en qué condiciones se usan depende del país y cambia con el tiempo, así que debes verificar la vigencia antes de citar cualquiera.
+Esta clase ofrece un recorrido selectivo. No estudia en detalle ningún sistema de escritura, tarea que corresponde al bloque de Historia del lenguaje y de la escritura, ni trata los métodos de la arqueología, la papirología o la asiriología, que son disciplinas con formación propia. Las fechas son aproximaciones y pueden cambiar con nuevos hallazgos o dataciones.
 
-Los datos de lectores y compradores pueden ser datos personales. Recoger, cruzar y conservar esos datos está sujeto a la ley aplicable; nada de lo aquí dicho es asesoría legal. La clase Ética y privacidad de datos se ocupa de esto.
+El recorte geográfico es real: se privilegian Mesopotamia, Egipto y el Mediterráneo, con menciones breves de China, del sur de Asia y de Mesoamérica. Otras tradiciones de registro, como los cordones anudados andinos, plantean además la pregunta de qué cuenta como escritura y no se resuelven aquí.
 
-Sobre accesibilidad: un inventario compartido debe poder leerse con un lector de pantalla. Usa tablas con encabezados, sin celdas combinadas, y no transmitas el nivel de confianza solo con colores. Sobre derechos: copiar un informe de pago en un documento que circula puede incumplir su licencia; resume y cita.
+Sobre el uso de inteligencia artificial: un asistente puede darte con mucha seguridad una fecha, una cifra de rollos o una anécdota sin fundamento. Úsalo para plantear preguntas, contrasta cada dato con una obra de referencia y declara el uso.
 
-Sobre uso de IA: puede ayudar a redactar fichas o a proponer dónde buscar, pero no es fuente. Registra su uso y comprueba cada referencia.
+Sobre ética y derechos: muchos objetos antiguos han circulado por expolio y comercio ilícito, y las imágenes de las colecciones tienen condiciones de uso propias que debes revisar antes de reproducirlas; esto depende de la institución y de la ley aplicable, y no es asesoría legal. Sobre accesibilidad: si haces una exposición, acompaña los objetos con texto en tamaño legible, descripciones de las imágenes y, si puedes, réplicas que se puedan tocar.
 
-### ¿Necesito diez fuentes de verdad para una editorial diminuta?
+### ¿Cuál fue entonces el primer libro?
 
-El número es un ejercicio para que exploren las tres familias. En el trabajo diario, tres o cuatro fuentes bien entendidas bastan para la mayoría de las decisiones.
+Depende de tu definición. Si llamas libro a un texto extenso pensado para leerse y conservarse, ya hay candidatos en arcilla y en papiro, pero la elección de uno como «primero» está condicionada por lo que sobrevivió. Es más útil explicar tu definición y mostrar ejemplos que coronar a un ganador.
 
-### ¿Y si mis fuentes se contradicen?
+### ¿Tengo que aprenderme las fechas?
 
-No elijas la que te conviene. Revisa unidad, periodo y cobertura. Si la contradicción sigue, repórtala y decide con la prudencia que corresponda, por ejemplo con una apuesta reversible.
+No. Sitúa los periodos en una línea de tiempo y consúltala. Lo importante es saber qué problema resolvía cada soporte y qué costaba.
 
 ## Fuentes
 
-- Agencia Internacional del ISBN, Manual del usuario del ISBN (edición vigente): respalda que las distintas formas de producto que se publican por separado llevan identificadores distintos (sugerida, no consultada en esta versión).
-- CERLALC, Metodología común para explorar y medir el comportamiento lector, 2011: ejemplo de marco para producir datos comparables sobre lectura entre países (oficial, consultada el 2026-12-26 en la ficha de la publicación).
-- Amazon KDP, ayuda sobre KDP Reports: respalda que una plataforma define sus propias métricas y plazos de actualización; verificar vigencia (oficial, consultada el 2026-12-26).
-- Google Play Books Partner Center, ayuda sobre informes: respalda que los informes de ventas y de ingresos tienen definiciones y plazos distintos (oficial, consultada el 2026-12-26).
-- Cámara Chilena del Libro y organismos equivalentes de cada país, estadísticas del libro y registros de ISBN: fuentes sectoriales para contexto de producción (sugerida, no consultada en esta versión).
-- John B. Thompson, Merchants of Culture: contexto sobre la estructura de la edición comercial angloamericana (sugerida, no consultada en esta versión).
+- Plinio el Viejo, *Historia natural*, libro XIII. Qué respalda: la descripción antigua de la fabricación del papiro y el relato sobre Pérgamo (sugerida, no consultada en esta versión).
+- Frédéric Barbier, *Historia del libro*. Qué respalda: el panorama de soportes y formas antiguas (sugerida, no consultada en esta versión).
+- L. D. Reynolds y N. G. Wilson, *Copistas y filólogos*. Qué respalda: la transmisión de textos griegos y latinos mediante copias (sugerida, no consultada en esta versión).
+- Roger S. Bagnall (ed.), *The Oxford Handbook of Papyrology*. Qué respalda: el estudio de los papiros como soporte y como hallazgo (sugerida, no consultada en esta versión).
+- Karen Radner y Eleanor Robson (eds.), *The Oxford Handbook of Cuneiform Culture*. Qué respalda: la escritura en arcilla, la formación de escribas y los archivos (sugerida, no consultada en esta versión).
+- Guglielmo Cavallo y Roger Chartier (eds.), *Historia de la lectura en el mundo occidental*. Qué respalda: la diversidad de prácticas de lectura en la antigüedad (sugerida, no consultada en esta versión).
+- Irene Vallejo, *El infinito en un junco*, 2019. Qué respalda: una introducción divulgativa al libro en el mundo antiguo, que conviene contrastar con las obras anteriores (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Metadatos, identificadores y descubribilidad, porque el identificador es la llave para cruzar fuentes, y en Cadena de suministro, distribución y ventas, que explica por qué una entrega no es una venta. Prepara Análisis de mercado del libro y Ética y privacidad de datos.
+Lo que has visto se apoya en Historia del lenguaje y de la escritura y reaparece en Historia de las bibliotecas, donde los problemas de ordenar y conservar ocupan toda una clase. La distinción entre materia y forma te servirá en Tipografía, diseño y producción física, donde elegir papel y encuadernación vuelve a ser elegir qué uso tendrá un libro, y en Edición digital y Kindle, donde el texto parece haber perdido la materia sin perder las preguntas.
 
-La siguiente clase, Indicadores de ventas y rotación, toma los registros que acabas de inventariar y los convierte en números comparables: ventas netas, devoluciones, rotación, días de stock y margen. Llega a ella con al menos una fuente propia cuya definición puedas explicar sin dudar.
+El siguiente paso es Códice y libro manuscrito. Allí verás qué ocurre cuando las hojas se pliegan, se cosen y se protegen entre tapas: de pronto se puede abrir por cualquier lugar. Lleva contigo `soportes-antiguos.md` y añade al lado del rollo una pregunta: ¿qué tendría que cambiar en el objeto para que encontrar un pasaje fuera fácil?
 
 ---
 
 <div align="center">
 
-**[← Clase 41.22 (otro bloque)](../../41/22/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.02 →](../../42/02/README.md)**
+**[← Clase 41.26 (otro bloque)](../../41/26/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.02 →](../../42/02/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

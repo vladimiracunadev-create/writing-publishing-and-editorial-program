@@ -1,399 +1,389 @@
 <div align="center">
 
-# 📗 Clase 42.07 — Analítica web y de campañas
+# 📗 Clase 42.07 — Edición renacentista y Aldo Manuzio
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 7 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 7 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.06](../../42/06/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.08 →](../../42/08/README.md)**
+**[← Clase 42.06](../../42/06/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.08 →](../../42/08/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-En la clase anterior leíste informes que otros construyen. Ahora mides lo que ocurre en espacios donde controlas algo más: tu sitio web, tu boletín, tus campañas. De las clases de marketing del libro traes la idea de público, mensaje y canal; de la clase de metadatos, que la descubribilidad depende de cómo te encuentran.
+En Incunables y primeros impresores viste que hacia finales del siglo quince había en Europa muchos talleres, competencia intensa y existencias sin vender. Aprendiste a distinguir texto, edición y ejemplar, y a razonar el riesgo de una tirada. Ahora estudias a un impresor y editor que, en ese mercado, construyó algo reconocible: **Aldo Manuzio**, activo en Venecia desde la última década del siglo quince hasta su muerte en 1515.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Su editora ficticia, Lucía Paredes, va a anunciar un libro a la lista de correo. Tiene dos asuntos en mente. Envía el primero a la mitad de la lista y el segundo a la otra mitad. El segundo obtiene más clics y alguien propone adoptar para siempre esa fórmula. Antes de hacerlo, Lucía necesita saber si la diferencia es real, si se puede atribuir al asunto y si respeta a las personas a quienes escribe.
+No es una vida de santo. Aldo no inventó la imprenta, ni el formato pequeño, ni la filología. Hizo un conjunto de elecciones coherentes sobre qué publicar, con qué calidad de texto, con qué letra, en qué tamaño y bajo qué señal. Esa coherencia es lo que interesa a quien edita hoy.
 
-Vas a producir `plan-medicion.md`: un **plan de medición de una campaña** con objetivo, métricas, fuente de datos y criterio de éxito. Las cifras de los ejemplos son inventadas.
+El caso que nos acompañará es inventado. Benjamín Orellana dirige un pequeño sello que va a lanzar una serie de clásicos breves. Quiere anunciar que «como Aldo Manuzio, inventamos el libro de bolsillo». Su diseñadora le pregunta qué decisiones concretas piensa tomar y cuáles de ellas se parecen de verdad a las del veneciano.
+
+Vas a producir `ficha-manuzio.md`: una ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto, separando lo documentado de lo interpretado.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Formular un objetivo de campaña y elegir las métricas que lo reflejan, descartando las decorativas.
-2. Definir visita, fuente de tráfico, clic, conversión y costo por resultado sin confundirlos.
-3. Diseñar y leer una prueba A/B sencilla con un solo cambio y una regla de decisión escrita antes.
-4. Distinguir correlación de causa y reconocer una muestra demasiado pequeña para concluir.
-5. Etiquetar enlaces para saber de dónde llega cada visita.
-6. Planificar la medición respetando la privacidad, el consentimiento y la accesibilidad.
+1. Situar a Aldo Manuzio en la Venecia de su época y explicar qué condiciones hicieron posible su proyecto.
+2. Describir su programa de clásicos griegos y latinos y el trabajo filológico que exigía.
+3. Analizar la letra cursiva y el formato en octavo como decisiones con ventajas y costos.
+4. Reconocer el papel de socios, grabadores, estudiosos y correctores en una obra atribuida a una persona.
+5. Explicar cómo una marca, un prefacio y un privilegio construyen y protegen una identidad editorial.
+6. Distinguir mérito personal, condiciones de contexto y leyenda posterior.
 
 ## Por qué importa
 
-Promocionar un libro cuesta dinero y sobre todo tiempo. Sin medir, se repite lo que se hace por costumbre y se abandona lo que parece no funcionar sin saberlo. Medir mal es casi peor: atribuir a un anuncio las ventas que habrían ocurrido igual, o sacar una regla de diez clics.
+Las preguntas de Aldo son las de cualquier catálogo: qué obras elegir, qué versión ofrecer, para qué lector diseñar y cómo lograr que ese lector reconozca tus libros. La diferencia entre un sello y un montón de títulos está en la repetición inteligente de criterios.
 
-Además, medir lectores es tratar datos sobre personas. El boletín, las cookies de una web y los enlaces rastreados pueden decir mucho sobre alguien. Un buen plan de medición recoge lo justo para decidir y lo explica con claridad a quien lo recibe.
+Además, muchas cosas que un editor actual maneja tienen aquí un antecedente claro: la colección de textos sin aparato para leer con gusto, la tipografía propia como seña, el aviso contra copias ilegítimas. Entender sus límites evita usar la historia como publicidad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Objetivo | Define qué cambio buscas | Sin él, cualquier cifra sirve |
-| Fuente de tráfico | Indica de dónde llega la visita | Permite invertir donde funciona |
-| Conversión | Proporción que hace lo deseado | Une interés con resultado |
-| Costo por resultado | Gasto dividido por acciones logradas | Compara esfuerzos distintos |
-| Prueba A/B | Compara versiones con grupos al azar | Permite sospechar causa |
-| Privacidad | Limita qué y cómo se mide | Protege a lectores y a la editorial |
+| Programa editorial | Selección sostenida de un tipo de obras | Da identidad y atrae a un lector reconocible |
+| Cuidado del texto | Comparación de manuscritos y corrección | El valor del libro depende de lo que dice |
+| Tipografía | Letras diseñadas para lenguas y usos | Afecta legibilidad, espacio y reconocimiento |
+| Formato | Pliego doblado en octavo y tiradas amplias | Cambia dónde y cómo se lee |
+| Marca y privilegio | Señal visible y exclusiva temporal | Protege reputación e inversión |
+| Contexto | Ciudad, capital y saber disponibles | Explica por qué allí y entonces |
 
 ## La idea, paso a paso
 
-### Empieza por el objetivo
+### El humanismo y la necesidad de buenos textos
 
-Una campaña sin objetivo se evalúa con la cifra que mejor la hace ver. Escribe el objetivo como un cambio observable, con plazo y cantidad aproximada: «conseguir 40 reservas del libro antes del día de lanzamiento», «sumar 150 suscriptores interesados en divulgación antes de la feria». Un objetivo como «dar visibilidad» no dice cómo sabrás si lo lograste.
+Se llama **humanismo** renacentista al movimiento que puso en el centro el estudio de las lenguas y las obras de la antigüedad griega y latina: gramática, retórica, poesía, historia y filosofía moral. Sus practicantes querían leer a los autores antiguos en textos fiables, no solo a través de resúmenes, traducciones indirectas y comentarios acumulados.
 
-Del objetivo sale la **métrica principal**, la que decide si la campaña funcionó, y una o dos **métricas de apoyo** que ayudan a explicar el resultado. Y conviene una **métrica de contrapeso** que vigile el daño posible, por ejemplo las bajas del boletín si envías más correos.
+Esa exigencia tiene una consecuencia editorial. Si imprimes un texto lleno de errores, los multiplicas. La **filología**, el estudio riguroso de los textos y su transmisión, se vuelve parte de la producción. Comparar manuscritos, reconocer corrupciones y proponer enmiendas, lo que viste con los copistas, pasa ahora por el taller.
 
-### El recorrido de la persona
+### Quién era Aldo
 
-Entre el mensaje y el resultado hay pasos. Alguien ve un anuncio o recibe un correo, hace clic, llega a una página, lee y, a veces, reserva. En cada paso se pierde gente. Medir por etapas te permite ver dónde. Si muchas personas hacen clic y casi nadie reserva, quizá la página no cumple lo que prometió el mensaje; si casi nadie hace clic, el problema puede estar en el asunto, el momento o la relevancia.
+Aldo Manuzio nació hacia mediados del siglo quince en el Lacio, estudió latín y griego y fue maestro de jóvenes de familias nobles antes de dedicarse a imprimir. Llegó a Venecia ya adulto, con una formación de erudito y con un proyecto educativo: poner al alcance los textos griegos en su lengua original y en buenas condiciones.
 
-![Secuencia desde que alguien ve un mensaje hasta que compra o se suscribe, pasando por clic, visita a la página y acción deseada](../../../assets/diagramas/clases/42-07-1.svg)
+Instaló su actividad en torno a 1494 y 1495. No trabajó solo: se asoció con Andrea Torresani, impresor y comerciante con experiencia, que con el tiempo fue además su suegro, y el patricio Pierfrancesco Barbarigo participó también en la sociedad. El dato es importante: la empresa que asociamos a un nombre tenía socios que aportaban capital y que conservaban intereses en las decisiones.
 
-La secuencia muestra cinco etapas. La conclusión que sostiene es que cada etapa responde a una pregunta distinta y requiere su propia métrica. Deja de valer si se supone que las personas siguen el camino en línea recta: muchas ven el anuncio hoy, compran en una librería la semana siguiente y ningún sistema lo conecta.
+### El programa griego
 
-### Visitas, sesiones y personas
+El griego era entonces un terreno difícil para un impresor. Había pocos tipos, la escritura manuscrita griega era muy ligada y llena de acentos, espíritus y abreviaturas, y el público que podía leerlo era reducido. Aldo convirtió esa dificultad en su campo. Publicó gramáticas, y entre 1495 y 1498 una gran edición de Aristóteles en varios volúmenes, seguida de autores como Aristófanes, Tucídides, Sófocles, Heródoto o Platón en los años siguientes.
 
-Una **visita** o sesión es un periodo de actividad en tu sitio; una **persona** puede hacer varias, y un mismo navegador puede ser usado por varias personas. Las herramientas de analítica estiman usuarios con identificadores que se pierden al borrar cookies, cambiar de dispositivo o rechazar el seguimiento. Cuando informes «usuarios», escribe que es una estimación de la herramienta.
+Para hacerlo necesitaba tres cosas: manuscritos, personas que supieran griego y tipos. Venecia tenía vínculos antiguos con el mundo bizantino, una colección de manuscritos griegos legada por el cardenal Besarión y una comunidad de griegos instalados en la ciudad, algunos de los cuales colaboraron en los talleres. Alrededor de Aldo se reunió un círculo de estudiosos conocido como la **Neacademia** o Academia Aldina, donde al parecer se discutían textos y se usaba el griego.
 
-Una **página vista** cuenta cargas, no lecturas. Quien abre tu página y la cierra al segundo cuenta igual que quien la lee completa. El tiempo en página y la profundidad de desplazamiento son aproximaciones con sus propios errores. No las conviertas en «interés» sin más.
+Las letras griegas de sus libros imitaban la escritura cursiva de los eruditos, con muchas ligaduras. Fueron influyentes y también criticadas después por su complejidad. Tienes aquí un contraejemplo útil: no toda decisión tipográfica de un gran editor fue la más legible.
 
-### Fuentes de tráfico y enlaces etiquetados
+### Conseguir los manuscritos
 
-La **fuente de tráfico** dice de dónde llega una visita: un buscador, una red social, el boletín, un enlace en otro sitio o la dirección escrita a mano. Las herramientas la deducen y a veces se equivocan o la dejan como «directa» cuando no tienen información.
+Publicar un autor griego empezaba mucho antes de componer. Había que saber dónde existían copias, pedirlas, pagarlas o convencer a su dueño de que las prestara. Algunos poseedores desconfiaban, porque un manuscrito raro perdía parte de su valor cuando su contenido circulaba impreso, y porque el objeto podía volver dañado: era habitual que el ejemplar usado en el taller saliera marcado con las señales del cajista y manchado de tinta.
 
-Para mejorarla se añaden **parámetros de campaña** a los enlaces. La ayuda de Google Analytics, consultada el 2026-12-26, describe los parámetros conocidos como UTM y recomienda incluir siempre la fuente, el medio y el nombre de la campaña, usar nombres coherentes en minúsculas porque distinguen mayúsculas y revisar la información en los informes de adquisición de tráfico. Un ejemplo ficticio de enlace para el boletín podría indicar fuente «boletin», medio «correo» y campaña «lanzamiento-faros».
+Aldo tejió por ello una red de corresponsales y amigos en distintos lugares que le enviaban textos, noticias y lecturas. Ese trabajo de relaciones es editorial en sentido pleno. Hoy lo reconoces cuando un editor busca los derechos, localiza a los herederos o consigue una fotografía de archivo: la calidad de lo que publicas depende de a qué materiales logras acceder.
 
-Dos cuidados. Nunca pongas en la dirección datos personales, como nombres o correos, porque las direcciones quedan registradas en muchos sitios. Y mantén un registro de los enlaces que creaste, con su fecha y su propósito, para no inventar nombres distintos para lo mismo.
+La consecuencia para el texto es que el azar de la disponibilidad influye en lo que se imprime. Si la única copia al alcance era mediocre, la primera edición heredaba sus defectos, por mucho saber que hubiera en el taller.
 
-### Conversión
+### Enseñar la lengua para crear lectores
 
-Una **conversión** es la acción que consideras éxito: compra, reserva, alta. En algunas herramientas el concepto se llama **evento clave**; la ayuda de Google Analytics lo define como un evento que mide una acción especialmente importante para el éxito del negocio. La **tasa de conversión** es conversiones dividido por el número de oportunidades, que puedes definir como visitas, clics o envíos. Dilo siempre: una tasa sobre visitas no es la misma que sobre envíos.
+Un programa de obras en griego tiene un problema evidente: hay pocas personas capaces de leerlas. Aldo atendió también a la formación, con gramáticas y materiales para aprender, incluidos trabajos gramaticales propios sobre el latín y el griego. Publicar el manual junto a los autores es una forma de construir el público que comprará los autores.
 
-Ejemplo ficticio: un correo llega a 1.000 personas, 90 hacen clic y 9 reservan. La tasa de clic sobre envíos es 9 %; la conversión sobre clics, 10 %; sobre envíos, 0,9 %. Las tres cifras son correctas y responden preguntas distintas.
+La estrategia tiene un límite, porque aprender una lengua lleva años y el manual no garantiza que el estudiante llegue a la obra difícil. Aun así, muestra una idea que sigue viva: un catálogo puede acompañar a su lector desde la iniciación hasta el nivel avanzado. Una editorial de divulgación que publica primero introducciones y después obras especializadas hace algo parecido.
 
-### Costo por resultado
+### El cuidado filológico y sus límites
 
-El **costo por resultado** es el gasto total dividido por el número de resultados. Si un anuncio cuesta 120 unidades monetarias y produce 30 clics, el costo por clic es 4. Si de ellos salen 6 ventas, el costo por venta es 20. Si el margen de contribución por ejemplar es 5, cada venta atribuida pierde 15, a menos que la campaña genere valor posterior, como lectores que compran otros títulos. Ese valor futuro es una hipótesis hasta que lo mides.
+Las ediciones aldinas incluyen con frecuencia **prefacios** en forma de carta, donde Aldo explica de dónde sacó el texto, se queja de los manuscritos defectuosos, del ritmo de trabajo y de las interrupciones, y promete nuevos libros. Son documentos magníficos para entender su intención.
 
-Incluye el tiempo cuando sea relevante. Una campaña «gratis» que ocupa tres días de trabajo cuesta tres días. Compararla con un anuncio de pago sin contar esas horas favorece injustamente a la que parece gratuita.
+La **editio princeps** es la primera edición impresa de una obra antigua, y varias salieron de su taller. Conviene entender qué significa: es la primera vez que el texto se imprime, no la mejor versión posible. Se basaba en los manuscritos disponibles, a veces pocos y tardíos, y la corrección se hacía con los medios y los plazos de una empresa. La filología posterior ha corregido muchas de sus lecturas, y el texto impreso, al ser tomado como base por ediciones siguientes, transmitió también sus errores.
 
-### Aperturas de correo y por qué se volvieron poco fiables
+![Secuencia de seis tareas de una edición humanista, desde reunir manuscritos hasta distribuir los ejemplares con la marca del taller](../../../assets/diagramas/clases/42-07-1.svg)
 
-Las herramientas de correo suelen estimar aperturas cargando una imagen invisible. Los clientes de correo pueden bloquear imágenes o cargarlas automáticamente. La guía de Apple sobre Protección de Privacidad de Mail, consultada el 2026-12-26, indica que la función impide que los remitentes vean si se abrió un mensaje y oculta la dirección de red. Por tanto, parte de las aperturas que informa tu herramienta puede no reflejar que alguien leyó, y otra parte puede no registrarse.
+La secuencia muestra que antes de la prensa hay un trabajo intelectual y después un trabajo comercial. Se ve que el diseño y la corrección están dentro de la producción y no al final. Sostiene la conclusión de que la edición se organiza como cadena de decisiones con especialistas distintos. Deja de valer si se entiende como flujo ordenado sin retornos: en la práctica, el texto se corregía mientras se componía, los manuscritos llegaban tarde y las urgencias comerciales acortaban pasos.
 
-La consecuencia práctica es no usar la apertura como métrica principal. El clic sobre un enlace y la acción posterior son señales más sólidas, aunque también imperfectas, porque algunos sistemas de seguridad pueden abrir enlaces de forma automática.
+### La cursiva
 
-### La prueba A/B
+En 1501, Aldo publicó un Virgilio impreso enteramente en una letra inclinada que imitaba la escritura rápida y cuidada de los humanistas. La había grabado **Francesco Griffo**, de Bolonia. Es el origen de lo que hoy llamas **cursiva** o **itálica**, nombre este último que recuerda su procedencia italiana.
 
-Una **prueba A/B** compara dos versiones de algo entre grupos similares. Para que la diferencia se pueda atribuir a la versión, se necesitan cinco condiciones: grupos formados **al azar**, **un solo cambio**, envío en el **mismo momento**, **misma métrica** y **mismo plazo** de observación, y una regla de decisión escrita **antes** de ver los resultados.
+Hoy usas la cursiva para destacar una palabra o marcar un título. Entonces fue la letra de un libro entero, con las mayúsculas todavía rectas. Se le atribuyen dos ventajas: resultaba familiar y elegante para lectores cultos acostumbrados a esa escritura, y al ser más estrecha permitía meter más texto en la línea. Sobre cuánto pesó el ahorro de espacio en la decisión, hay opiniones distintas: es prudente presentarlo como una ventaja probable entre varias.
 
-Dividir la lista en orden alfabético o por antigüedad no es azar: puede separar a los suscriptores más fieles de los recientes. Una hoja de cálculo permite asignar un número aleatorio a cada persona y ordenar por él antes de partir la lista.
+Griffo había grabado antes para Aldo una letra redonda usada en 1496 en *De Aetna*, un diálogo de Pietro Bembo, que siglos después inspiró la tipografía que hoy se conoce como Bembo. La colaboración acabó mal: hubo desacuerdo sobre quién podía usar los diseños, algo que un privilegio a nombre del editor no resolvía a favor del grabador. El ejemplo plantea una cuestión actual: de quién es el diseño de una letra cuando lo encarga una empresa. La respuesta depende hoy de contratos y de la ley aplicable.
 
-![Dos versiones de un mismo correo enviadas a mitades aleatorias de la lista, comparadas con la misma métrica y el mismo plazo](../../../assets/diagramas/clases/42-07-2.svg)
+### El octavo: libros para llevar
 
-La comparación muestra que lo único que debe diferir es la versión. Sostiene la conclusión de que si cambian el asunto y la hora a la vez, no sabrás cuál produjo el efecto. Deja de valer como garantía de causalidad general: la prueba dice algo sobre esa lista, en ese momento, para ese mensaje.
+El Virgilio de 1501 salió en **octavo**, un formato pequeño obtenido doblando tres veces el pliego. Los siguieron otros autores latinos e italianos, con el texto sin el gran comentario que solía rodearlo. Aldo y sus contemporáneos se refirieron a ellos como libros manuales o portátiles.
 
-### ¿La diferencia es real?
+El formato pequeño existía: se usaba sobre todo para libros de devoción. La novedad relativa fue aplicar de modo sistemático ese tamaño, con texto limpio y una letra propia, a los clásicos y a la poesía, dirigidos a lectores que querían leerlos fuera del aula: diplomáticos, cortesanos, funcionarios, personas cultas que viajaban.
 
-El ejemplo: se envían 500 correos con asunto A y 500 con asunto B. A obtiene 40 clics, 8 %; B, 55, 11 %. La diferencia es de 3 puntos. Con grupos de ese tamaño, el azar puede producir diferencias parecidas. Un cálculo estadístico habitual para dos proporciones da un valor z cercano a 1,6, que no alcanza el umbral de 1,96 usado con un 95 % de confianza. Traducido: la diferencia es compatible con que no haya diferencia alguna.
+![Comparación entre una edición grande con comentario alrededor y una edición en octavo con texto limpio en cursiva](../../../assets/diagramas/clases/42-07-2.svg)
 
-Eso no prueba que sean iguales. Prueba que esta prueba no basta para decidir. Lo prudente es repetir en otros envíos, acumular evidencia o quedarse con B como preferencia provisional si no cuesta nada, sin convertirlo en regla. Si las listas fueran de 100 cada una, con 8 y 11 clics, la incertidumbre sería mucho mayor y la conclusión, nula.
+La comparación pone dos proyectos de lectura uno junto a otro. Se ve que no se trata solo de tamaño: al quitar el comentario cambia la relación entre lector y obra, que ahora se enfrenta al texto sin la voz de un intérprete en la misma página. Sostiene la idea de que formato y contenido se deciden juntos. Deja de valer si se concluye que una es mejor: quien estudiaba un pasaje difícil necesitaba las notas, y ambos tipos convivieron en las mismas bibliotecas.
 
-![Cuatro cuadrantes que cruzan lista grande o pequeña con diferencia grande o pequeña entre versiones para decidir qué concluir](../../../assets/diagramas/clases/42-07-3.svg)
+**¿Eran libros baratos?** Más accesibles que un gran folio, sí; populares en el sentido actual, no. Seguían siendo obras en latín, griego o italiano literario para un público instruido. Se habla de tiradas amplias para la época, pero la relación con el libro de bolsillo del siglo veinte es de antecedente, no de identidad. El bolsillo moderno combina precio muy bajo, grandes tiradas y distribución masiva, como verás en Libro de bolsillo y revolución del paperback.
 
-El cuadro cruza el tamaño de la lista y el de la diferencia. Lo que se ve es que solo una esquina ofrece una señal razonablemente clara. Sostiene la regla de no decidir con poco. Deja de valer como frontera exacta: «grande» y «chico» dependen de la variabilidad de la métrica y del costo de equivocarse.
+### El ancla y el delfín
 
-### No mires todo el rato
+Aldo adoptó como marca un delfín enroscado en un ancla. La imagen se asocia a la máxima latina *festina lente*, «apresúrate despacio»: la rapidez del delfín y la firmeza del ancla. La tomó de una moneda romana, y Erasmo la comentó en sus *Adagios*.
 
-Si revisas los resultados cada hora y detienes la prueba cuando B va ganando, aumentas la probabilidad de encontrar una diferencia por casualidad. Define de antemano el plazo y el número de envíos, y decide al final. Lo mismo vale para probar muchas versiones o mirar muchas métricas: cuantas más comparaciones, más fácil hallar una llamativa que no se repetirá.
+Una **marca de editor** cumple varias funciones a la vez: identifica el origen, promete una calidad y permite distinguirse. También puede imitarse. Cuando los libros aldinos tuvieron éxito, en Lyon se produjeron copias que imitaban la cursiva y el formato. En 1503 Aldo publicó un aviso en el que enumeraba cómo reconocerlas, señalando errores que contenían. Las falsificaciones, atentas, corrigieron algunos de esos errores.
 
-### Correlación y causa
+El episodio enseña dos cosas: una identidad reconocible genera valor, y ese valor atrae imitadores aunque existan concesiones de exclusiva. Aldo obtuvo privilegios del Senado veneciano sobre sus tipos y libros, pero su fuerza terminaba donde terminaba la autoridad que los concedía.
 
-Si las ventas subieron la semana de la campaña, puede ser por la campaña, por la temporada, por una reseña, por un feriado o por azar. Que dos cosas coincidan no prueba que una cause la otra. Para sospechar causa, pregunta: ¿la supuesta causa ocurrió antes del efecto?, ¿hay un mecanismo creíble?, ¿se descartaron otras variables?, ¿se repite?
+### Erasmo en el taller
 
-Una prueba A/B bien hecha es de las pocas herramientas que permiten sospechar causa con fundamento, porque el azar reparte entre ambos grupos todo lo que no controlas. Fuera de ella, habla de «coincidencia» o «asociación».
+En 1508, Erasmo de Róterdam trabajó en Venecia mientras el taller de Aldo imprimía una versión muy ampliada de sus *Adagios*, una colección de proverbios antiguos comentados. Erasmo escribía y entregaba hojas mientras se componían las anteriores, con correcciones sobre la marcha.
 
-### Atribución: a quién se le anota la venta
+La escena desmiente la imagen del autor que entrega un manuscrito terminado y se marcha. Autor, correctores y cajistas coincidían en el mismo espacio y el libro se terminaba de hacer en la prensa. También muestra la función de un buen editor como anfitrión de talento: ofrecer manuscritos, conversación y un medio de publicación.
 
-La **atribución** es la regla que asigna un resultado a una acción. «Último clic» anota la venta a lo último en que la persona hizo clic; otras reglas reparten entre varios pasos. Ninguna es la verdad: son convenciones. Una persona puede ver una publicación, buscar el título días después y comprar en una librería física. Ningún sistema lo sabrá.
+### Quién compraba las aldinas
 
-Cuando informes, escribe la regla y la ventana de tiempo, y reconoce lo no medible. Un cupón o código propio para ferias o librerías, o preguntar «¿cómo se enteró?», son formas imperfectas y útiles de capturar parte de lo que no se ve.
+Los libros pequeños encontraron lectores entre personas cultas de Italia y de fuera: estudiosos, miembros de cortes, diplomáticos y aficionados a los libros. Los ejemplares se vendían a menudo sin encuadernar o con cubiertas sencillas, y algunos propietarios los hacían vestir de manera lujosa. El bibliófilo francés Jean Grolier, tesorero al servicio de la monarquía en Italia, reunió muchos y es conocido por sus encuadernaciones con una inscripción que aludía a sus amigos.
 
-### Privacidad, consentimiento y minimización
+Esto complica cualquier imagen sencilla del libro «portátil». El mismo octavo pudo ser compañero de viaje, lleno de anotaciones, o pieza de colección que casi no se tocaba. El formato sugiere un uso; el dueño decide. Cuando analices a tu propio público, distingue entre lo que diseñaste para que ocurriera y lo que la gente hace con el objeto.
 
-Medir implica recoger datos. Recoge lo mínimo necesario para la decisión. Explica en lenguaje claro qué recoges y para qué. Pide consentimiento donde la ley lo exija y ofrece darse de baja en cada correo con un solo paso. Conserva los datos solo el tiempo necesario. El principio de minimización aparece, por ejemplo, en el Reglamento General de Protección de Datos europeo, que pide que los datos personales sean adecuados y limitados a lo necesario; la ley aplicable depende del país y de dónde estén los lectores, y esto no es asesoría legal.
+También hubo ejemplares impresos en vitela para destinatarios especiales, iluminados a mano. Es la misma práctica de repartir calidades dentro de una edición que viste en los incunables, y que hoy sobrevive en las tiradas numeradas y firmadas.
 
-Evita usar datos de lectura para perfilar de forma que la persona no esperaría. Que sea técnicamente posible saber que alguien abrió tres veces un correo sobre duelo no significa que sea correcto usarlo para insistir.
+### Mérito, ciudad y leyenda
 
-### Accesibilidad de lo que mides
+![Capas que sostienen el trabajo de Aldo Manuzio, desde las condiciones de Venecia hasta las decisiones personales sobre cada libro](../../../assets/diagramas/clases/42-07-3.svg)
 
-Un asunto, un correo y una página deben poder leerse con lector de pantalla, con buen contraste y sin depender solo de imágenes. No es solo una obligación ética: si parte de tu público no puede usar la página, tu tasa de conversión mide una barrera, no el interés. Los botones deben tener texto descriptivo, las imágenes texto alternativo y el color no debe ser la única señal.
+Las capas ordenan los factores desde los más generales hasta los personales. Se ve que el criterio propio descansa sobre condiciones que Aldo no creó. Sostiene la conclusión de que su logro fue combinar recursos disponibles con decisiones coherentes. Deja de valer si se lee como determinismo: otros impresores venecianos tenían la misma ciudad y el mismo mercado y no hicieron lo mismo.
 
-### La página de destino
+La posteridad convirtió a Aldo en modelo de editor culto, los coleccionistas buscaron las «aldinas» y su marca fue imitada como símbolo de calidad. Parte de esa fama se apoya en sus libros y en sus propias palabras, que naturalmente presentan su trabajo de la mejor manera. Usa sus prefacios como testimonio de lo que quería, y contrasta lo que logró con los ejemplares y los estudios.
 
-La **página de destino** es la que recibe a quien hizo clic. Es parte de la campaña aunque no se cree para ella. Si el correo promete un primer capítulo y la página pide registrarse, llenar cinco campos y buscar un botón, la conversión medirá el obstáculo. Revisa que la página diga lo mismo que el mensaje, que el precio y el plazo estén visibles, que cargue bien en un teléfono y que la acción deseada se encuentre sin desplazarse demasiado.
+### Los correctores y los cajistas
 
-Antes de lanzar, recórrela tú y pide a otra persona que lo haga sin ayuda. Anota dónde duda. Muchas «bajas conversiones» se deben a un formulario que falla en ciertos navegadores, a un enlace mal escrito o a un botón invisible para un lector de pantalla. Una prueba de cinco minutos las descubre antes de que las lea la estadística.
+La calidad de una página griega dependía de personas cuyos nombres no siempre figuran en la portada. El corrector debía conocer la lengua, las abreviaturas del manuscrito y las posibilidades de los tipos. El cajista, que a veces no entendía lo que componía, tenía que distinguir acentos y signos muy parecidos en una caja mucho más poblada que la latina. Un error de cualquiera de los dos acababa en todos los ejemplares.
 
-### Elegir la métrica principal según el momento
+Esa dependencia explica por qué la corrección se organizaba en varias pasadas cuando había tiempo y por qué aparecen listas de erratas cuando no lo hubo. Es la misma cadena que manejas hoy entre traductor, corrector de estilo, maquetador y corrector de pruebas: cada eslabón ve un tipo de fallo distinto y ninguno los ve todos.
 
-La métrica depende de la fase. Antes de que el libro exista, puede ser el número de personas que piden aviso de disponibilidad. En el lanzamiento, reservas o ventas. Meses después, ventas sostenidas o invitaciones de clubes de lectura. Usar la misma métrica para todo lleva a juzgar mal: una campaña de anticipación que no vende nada puede haber cumplido si reunió interesados, y una de lanzamiento que solo reúne «me gusta» no.
+### Las dificultades del negocio
 
-Cuidado con las **métricas de vanidad**, las que suben con facilidad y no conectan con ninguna decisión: seguidores, impresiones, reacciones. No son inútiles para todo, pero rara vez deberían ser la principal. Pregunta qué harías si bajaran a la mitad. Si la respuesta es «nada», no las uses como criterio de éxito.
+El proyecto no fue un triunfo sin tropiezos. La producción griega era costosa y de venta lenta. Las guerras de la época afectaron a Venecia y el taller interrumpió o redujo su actividad en algunos periodos. Hubo que equilibrar las obras exigentes con títulos latinos e italianos de salida más segura.
 
-### Alcance, frecuencia y saturación
+Tras la muerte de Aldo en 1515, la empresa siguió con los Torresani y después con su hijo Paolo y su nieto. La continuidad de una marca familiar durante decenios es otra señal de que el valor había quedado adherido al nombre.
 
-En las campañas de pago, el **alcance** es cuántas personas distintas reciben un anuncio y la **frecuencia** cuántas veces en promedio. Una frecuencia alta puede mostrar que estás insistiendo al mismo grupo pequeño. El costo por clic puede subir a medida que el anuncio se agota. No son problemas que una tasa única muestre; mira la evolución día a día.
+La tensión es conocida por cualquier editorial: el libro que te define no siempre es el que te paga las cuentas. Sostener un programa requiere combinar títulos, plazos y capital, lo que viste como flujo de caja y lo que volverás a estudiar en La editorial como empresa.
 
-Con el boletín ocurre algo parecido: más envíos producen más clics totales y también más bajas y más correos ignorados. Un plan sensato fija una frecuencia máxima y la respeta, aunque una semana concreta «pida» un envío extra.
+### Cuánto pesa una decisión repetida
 
-### El costo completo de una campaña
+Una decisión aislada apenas se nota; repetida en muchos títulos se convierte en expectativa. Quien había comprado un volumen pequeño del taller sabía qué encontraría en el siguiente: el mismo tamaño, una letra conocida, un texto sin comentario y el emblema que lo avalaba. Esa previsibilidad ahorra al lector el trabajo de evaluar cada libro desde cero y ahorra al taller el de rediseñar cada vez.
 
-Para comparar esfuerzos, reúne todos los gastos: publicidad pagada, diseño, ilustraciones con licencia, herramientas, envíos, ejemplares regalados y horas de trabajo. Si regalas diez ejemplares para reseñas, su costo de impresión y envío es parte de la campaña. Si el diseño sirvió también para el catálogo, reparte el costo con un criterio y escríbelo.
+El costo es la rigidez. Una obra que pide notas abundantes o una disposición especial encaja mal en el molde, y el editor debe decidir si rompe la serie o fuerza el libro. Cuando definas la tuya, escribe también en qué casos aceptarás una excepción y quién la autoriza.
 
-Con el costo completo puedes estimar el **punto de equilibrio** de la acción: cuántas ventas atribuibles harían falta para cubrirlo, dividiendo el gasto por el margen de contribución unitario. Con gasto de 150 y margen de 5, se requieren 30 ventas. Si la campaña espera unas diez, la decisión no puede justificarse por ventas inmediatas, y tendrá que justificarse por otra cosa que también debes nombrar.
+### Qué heredamos y qué no
 
-### Grupos de control sin anuncio
+Heredas la idea de colección coherente, la cursiva, el cuidado de la página y la marca como promesa. No heredas, tal cual, el público reducido y culto, los privilegios concedidos caso por caso ni la composición manual. Si un sello actual se presenta como heredero de Aldo, pídele decisiones: qué obras, qué texto de partida, qué formato y para quién.
 
-A veces no hay dos versiones, sino la pregunta de si la acción sirvió para algo. Una forma es reservar al azar una parte de la lista que no recibe el mensaje y comparar lo que hace cada grupo en el mismo plazo. Si quienes recibieron el correo compran un poco más que quienes no, hay una señal del efecto. Si compran lo mismo, quizá habrían comprado igual.
+### Un catálogo como argumento
 
-Este método tiene un costo: privas a algunas personas del anuncio. Con listas pequeñas, además, las diferencias casi nunca alcanzan a distinguirse del azar. Úsalo cuando la decisión sea grande y la lista lo permita, y explícalo en el informe como una aproximación.
+Mirado en conjunto, lo que un editor publica dice qué considera digno de leerse y en qué compañía. Al reunir bajo una misma marca y un mismo formato a poetas antiguos y a autores italianos como Petrarca y Dante, el taller de Aldo sugería que las obras en lengua vulgar podían tratarse con el mismo cuidado que los clásicos. Es una interpretación razonable de su catálogo, apoyada en la forma común de los volúmenes; presentarla como su programa declarado exigiría buscarlo en sus prefacios.
 
-### Lo que puede salir mal en la recogida
+Puedes hacer el mismo análisis con cualquier sello: anota qué autores comparten diseño, cuáles quedan fuera y qué jerarquía se desprende. Después pregunta a sus responsables, si puedes, si eso era lo que querían decir.
 
-Los datos de analítica fallan de varias maneras. Los bloqueadores de publicidad y las decisiones de no aceptar cookies dejan fuera a parte de la gente. Los programas automáticos visitan páginas y simulan clics. Un fragmento de código instalado dos veces duplica visitas. Una página sin el código deja un hueco que parece una caída. Antes de interpretar un cambio brusco, revisa la instalación y el calendario de cambios técnicos.
+### Qué cambia según tu papel
 
-Cuando el dato dependa de consentimiento, declara que es parcial. No intentes recuperar lo que la persona rechazó con otros métodos para adivinar quién es: sería contrario a su decisión y, según la ley aplicable, puede ser ilícito.
+Como **lector**, fíjate en qué ediciones de un clásico te ofrecen notas y cuáles texto limpio, y elige según tu propósito. Como **autor**, piensa que el formato y la compañía en un catálogo afectan cómo te leerán. Como **editor**, escribe los criterios de tu serie antes del primer título. Como **diseñador**, recuerda que una letra resuelve un problema concreto y puede crear otros. Como **traductor o editor de textos antiguos**, declara siempre de qué versión partes.
 
-### Lo cualitativo como complemento
+### Cómo leer un prefacio de editor
 
-Una pregunta abierta en el formulario de reserva, como «¿qué te animó a reservarlo?», o tres conversaciones con lectores pueden explicar lo que las tasas no. Anota las respuestas con sus palabras. No las conviertas en porcentajes si son pocas. Lo que sí pueden hacer es sugerir la siguiente hipótesis para una prueba.
+Los prefacios son tu mejor puerta de entrada a las intenciones de Aldo, siempre que los leas como lo que son: textos escritos para publicarse, dirigidos a protectores, colegas y compradores. Aplica cuatro preguntas. ¿A quién se dirige y qué espera de esa persona? ¿Qué afirma sobre el texto que ofrece: de dónde salió, quién lo revisó, qué le falta? ¿De qué se queja y para qué sirve la queja? ¿Qué promete para el futuro?
 
-### Informar resultados sin exagerar
+Una queja sobre el exceso de trabajo y las visitas que interrumpen puede ser perfectamente sincera y, a la vez, presentar al editor como alguien muy solicitado. Una disculpa por las erratas protege de la crítica y señala que se ha intentado evitarlas. Ninguna de estas lecturas convierte el testimonio en mentira: te enseña a separar el dato de su presentación, exactamente lo que practicaste al distinguir lo que un texto dice de lo que hace.
 
-El informe de una campaña debería decir cinco cosas: qué se buscaba, qué se hizo, qué se observó, qué no se sabe y qué se hará. Incluye las cifras absolutas junto a los porcentajes, la regla de atribución y la ventana de tiempo. Evita verbos causales cuando solo hay coincidencia: «coincidió con», «después de», no «generó».
+Tus contracubiertas, notas de editor y descripciones de tienda son herederas de ese género. Pregúntate qué pensará de ellas alguien que las estudie dentro de mucho tiempo: cuáles de tus afirmaciones podrá comprobar y cuáles son solo entusiasmo. Un buen ejercicio es subrayar en la contracubierta de un libro que tengas a mano las frases verificables y ver cuántas quedan.
 
-Cuando un resultado sea decepcionante, repórtalo igual. Los equipos que solo publican éxitos repiten errores que ya habían cometido. Una frase como «no detectamos efecto con este tamaño de lista» es un aprendizaje legítimo.
+### La puntuación y la página
 
-### El calendario de la campaña
-
-Ordena en una línea de tiempo cuándo se envía cada mensaje, cuándo se abre la reserva, cuándo llega el libro y cuándo se mide. El plazo de observación debe ser suficiente para que actúe quien necesita más de un día, pero no tan largo que se mezcle con otras acciones. Si el libro llega a librerías dos semanas después del correo, las ventas en tiendas físicas no estarán en tus enlaces: anótalo como parte que no verás y, si puedes, pide a un par de librerías que anoten menciones del anuncio.
-
-### Registro de cambios y contexto
-
-Anota en un diario cada acción: fecha, mensaje, lista, gasto, enlace y cualquier suceso externo relevante. Dentro de un mes no recordarás que ese pico coincidió con una entrevista. El diario es el mejor antídoto contra atribuciones falsas.
-
-### Cuando no hay suficiente volumen
-
-Muchas editoriales pequeñas tienen listas de cientos de personas y visitas de decenas al día. Con ese volumen, las pruebas rara vez concluyen. No finjas lo contrario. Usa las métricas para detectar problemas evidentes, como un enlace roto o una página que no carga, y para aprender cualitativamente: pide a tres lectores que naveguen mientras comentan. Ese método encuentra barreras que ninguna tasa revela.
-
-### Probar algo más que el asunto
-
-El asunto es fácil de probar, pero no siempre es lo que más importa. Puedes comparar dos descripciones del libro en la página, dos textos del botón, dos precios de reserva cuando la ley y las condiciones lo permiten y se informen con claridad, o dos momentos de envío. Cuanto más cercano esté el cambio a la decisión que te interesa, más útil será el resultado. Si tu problema es que la gente hace clic y no reserva, probar asuntos no lo resolverá.
-
-Antes de elegir qué probar, escribe la hipótesis completa: «Creo que mostrar el índice en la página aumentará las reservas porque quien duda podrá ver el contenido. Si no aumentan, buscaré otra causa». Una hipótesis con mecanismo enseña algo tanto si se cumple como si no. Una prueba sin ella solo entrega un ganador sin explicación.
-
-Evita las pruebas que engañan a las personas, como mostrar un descuento falso o una escasez que no existe. Además de dañar la confianza, puede infringir normas de protección al consumidor según el país.
-
-### Repetibilidad y memoria de las pruebas
-
-Guarda cada prueba en una ficha con fecha, hipótesis, versiones, tamaño, métrica, resultado y conclusión. Antes de diseñar la siguiente, revisa las anteriores. Muchas editoriales repiten la misma comparación cada seis meses porque nadie recuerda qué pasó. Con las fichas puedes ver, además, si una preferencia se sostiene a lo largo de varias tandas o si cambió con el tiempo.
-
-Una ficha también registra los fallos: la prueba que se cortó antes, el enlace mal etiquetado, el grupo que recibió ambos correos. Esos errores enseñan a diseñar mejor la siguiente y conviene tratarlos sin culpas.
-
-### Cuando la venta ocurre fuera de internet
-
-Gran parte de la compra de libros impresos sucede en mostradores y ferias que ninguna herramienta digital observa. Para acercarte a esas ventas puedes usar un código o una señal propia, preguntar en la caja cómo conoció el libro, acordar con una o dos librerías que anoten quién llega mencionando el anuncio y comparar las entregas y liquidaciones de las semanas posteriores con las de semanas sin campaña.
-
-Cada método capta una parte distinta y todos tienen huecos. El código solo registra a quien lo recuerda, la pregunta depende de la atención de quien atiende y la comparación de liquidaciones llega con meses de retraso. Preséntalos como indicios que se refuerzan cuando coinciden, nunca como una medición completa. Y explica al equipo que la ausencia de registro no es ausencia de efecto: es un límite de lo que puedes ver.
-
-Si la campaña va dirigida a instituciones, como bibliotecas o establecimientos, el resultado puede tardar meses en aparecer, atado a sus calendarios de compra. Anota el plazo en el plan para que nadie declare un fracaso en la segunda semana.
-
-### Lo que la medición no dice
-
-Una campaña puede construir confianza sin vender esta semana. Un correo generoso puede fortalecer la relación y no producir conversiones. Las métricas miden acciones, no afecto, ni reputación, ni el valor de una comunidad. Decide qué parte de tu objetivo se mide y cuál se juzga de otro modo.
+El taller de Aldo participó además en la fijación de usos de puntuación en los textos impresos, en particular en las ediciones italianas preparadas con Pietro Bembo, donde aparecen de manera cuidada signos como el apóstrofo, los acentos y el punto y coma. No conviene decir que Aldo «inventó» esos signos, porque varios tenían antecedentes; sí que sus libros, muy imitados, ayudaron a extender ciertas costumbres. Es un recordatorio de que la ortotipografía se decide en talleres y sellos, además de en gramáticas, y de que cada libro que publicas enseña a escribir a quien lo lee.
 
 ## Ejemplo guiado
 
-### Caso: los dos asuntos
+### Caso 1: las tres decisiones de Benjamín
 
-Todo es ficticio.
+El sello y sus textos son ficticios.
 
-**Antes.** «El asunto B funcionó mejor. Usaremos siempre preguntas en el asunto».
+**Borrador del anuncio.**
 
-**Paso 1: datos.** A: 500 envíos, 40 clics, 5 reservas. B: 500 envíos, 55 clics, 6 reservas. Textos inventados: A, «Ya está aquí Faros del sur»; B, «¿Sabes quién cuida un faro hoy?».
+> «Como Aldo Manuzio, inventamos el libro de bolsillo: clásicos pequeños, bonitos y baratos, como los quería el maestro».
 
-**Paso 2: verificar condiciones.** La lista se dividió al azar y se envió a la misma hora. Cambió solo el asunto. Bien.
+**Paso 1, contrastar.** Aldo no inventó el formato pequeño, no buscaba un precio masivo y sus libros eran para lectores instruidos.
 
-**Paso 3: tasas.** Clics: 8 % y 11 %. Reservas sobre envíos: 1 % y 1,2 %.
+**Paso 2, extraer decisiones comparables.** Benjamín define tres. Texto: partir de una edición identificada de dominio público y revisarla contra otra, indicando cuál. Formato: un tamaño que quepa en un bolsillo de abrigo, sin notas al pie, con un apéndice breve. Identidad: la misma familia tipográfica y la misma disposición de cubierta.
 
-**Paso 4: incertidumbre.** La diferencia de clics no alcanza el umbral habitual. La de reservas es una sola reserva: no dice nada.
+**Paso 3, anotar costos.** Sin notas, algunos lectores tendrán dificultades; el tamaño pequeño obliga a cuidar el cuerpo de letra; revisar contra una segunda edición cuesta horas.
 
-**Paso 5: contrapeso.** Bajas: 3 en A, 7 en B. Con cifras tan pequeñas tampoco concluye, pero merece vigilarse.
+**Paso 4, reescribir.**
 
-**Paso 6: redacción.**
+> «Clásicos breves para leer en cualquier parte. Cada volumen indica de qué edición parte y qué revisamos. Letra cómoda, sin notas en la página y un glosario al final».
 
-> «B obtuvo más clics (11 % frente a 8 %), pero con 500 envíos por grupo la diferencia puede deberse al azar. Las reservas son prácticamente iguales. No adoptamos regla. Repetiremos la comparación en los dos próximos envíos con la misma estructura y vigilaremos las bajas».
+**Antes y después.** El primer anuncio tomaba prestado el prestigio de un nombre. El segundo dice algo que el lector puede comprobar.
 
-**Después.** La decisión es reversible y honesta. Además, Lucía anota que las preguntas en el asunto no siempre son adecuadas: un libro sobre un tema delicado puede pedir un tono sobrio.
+### Caso 2: elegir el texto de partida
 
-### El plan escrito antes de enviar
+Situación inventada. Benjamín tiene dos ediciones antiguas de un cuento. En la primera, un personaje «calla»; en la segunda, «cae».
 
-Lo que Lucía habría querido tener antes del envío cabe en media página. Texto de muestra, ficticio:
+**Paso 1.** Identifica cada edición y su año, y averigua si la segunda se hizo a partir de la primera.
 
-> **Objetivo:** 25 reservas del libro antes del lanzamiento.
-> **Métrica principal:** reservas sobre envíos. **De apoyo:** clic sobre envíos. **Contrapeso:** bajas.
-> **Fuente:** herramienta de correo y formulario de reservas; enlaces con parámetros de campaña.
-> **Prueba:** un solo cambio, el asunto; lista partida al azar; envío el martes a las diez.
-> **Plazo:** siete días. **Regla:** no adoptar una fórmula por una sola prueba; repetir si la diferencia no supera la incertidumbre.
-> **Privacidad:** solo nombre y correo; baja en un paso.
-> **No mediremos:** ventas en librerías físicas, salvo lo que informen dos librerías.
+**Paso 2.** Lee el contexto: tras el verbo alguien le ofrece una silla. Ambas lecturas caben.
 
-La última línea evita que alguien, después, crea que el plan medía más de lo que medía. Con este texto delante, la discusión del resultado dura cinco minutos.
+**Paso 3.** Busca una publicación anterior revisada en vida del autor, ficticia en este caso, que dice «calla».
 
-### Después del resultado
+**Paso 4.** Adopta «calla» y lo anota en una nota sobre el texto al final del volumen.
 
-La prueba no acaba con la tabla. Lucía anota lo que observó, repite la comparación en los dos envíos siguientes con el mismo diseño y junta los clics de las tres tandas solo si las condiciones fueron equivalentes. Si B sigue por delante en las tres, la evidencia crece; si se alternan, la diferencia inicial probablemente fue azar. En cualquiera de los dos casos, habrá aprendido algo sobre su lista sin comprometer la relación con sus lectores.
+**Comentario.** Es la filología en escala modesta: decidir con razones y dejar rastro. El formato limpio no obliga a ocultar las decisiones.
 
-### Caso breve: un anuncio que parecía barato
+### Caso 3: medir la ventaja de la cursiva
 
-Tomás Vidal, ficticio, paga 60 por un anuncio y obtiene 3 ventas con 4 de margen cada una. Ingreso de margen: 12. Pérdida: 48. El informe de la red dice «costo por clic bajo», que no responde a lo que Tomás quería saber. La decisión es no repetirlo en esa forma y, antes de probar otra, revisar si la página de destino carga bien en móvil.
+Situación y resultados inventados, para que aprendas a no sacar más de lo que una prueba permite. La diseñadora de Benjamín compone una misma página en cursiva y en redonda del mismo cuerpo. En cursiva caben 34 líneas con 2 100 caracteres; en redonda, 34 líneas con 1 950.
+
+**Paso 1.** La diferencia es de 150 caracteres por página, cerca de un ocho por ciento más en cursiva.
+
+**Paso 2.** En un libro de unas 160 páginas en redonda, la cursiva ahorraría unas 11 páginas.
+
+**Paso 3.** Tres personas leen ambas. Dos dicen que la cursiva les cansa antes.
+
+**Paso 4.** Benjamín concluye algo limitado: con estas dos fuentes, en esta caja, la cursiva ahorra algo de espacio, y en su pequeña prueba resultó menos cómoda. No concluye que la cursiva de Aldo ahorrara lo mismo, porque sus letras, sus páginas y sus lectores eran otros.
+
+**Paso 5.** Decide usar redonda para el texto y cursiva para los títulos de poemas, y lo registra.
+
+**Comentario.** Reproducir una decisión histórica con medios actuales sirve para entender el tipo de problema, no para recuperar sus cifras.
 
 ## Práctica
 
-### Taller: plan de medición
+### Taller: ficha y maqueta
 
-**Materiales.** Hoja de cálculo, texto de dos versiones de un mensaje, una lista real con consentimiento o una inventada.
+**Materiales.** Dos hojas grandes, regla, tijeras, un procesador de texto, un texto de dominio público de unas seiscientas palabras, acceso a la imagen de una edición aldina en una biblioteca digital.
 
-**Tiempo.** 100 minutos.
+**Tiempo.** Unos 110 minutos.
 
-1. **Objetivo (10 min).** Cambio observable, cantidad y plazo.
-2. **Métricas (15 min).** Principal, apoyo y contrapeso, con fórmula.
-3. **Enlaces (10 min).** Crea los parámetros de campaña y un registro.
-4. **Prueba (20 min).** Hipótesis, un solo cambio, asignación al azar, plazo, regla de decisión escrita antes.
-5. **Privacidad (15 min).** Qué se recoge, para qué, cuánto tiempo, cómo se da de baja.
-6. **Accesibilidad (10 min).** Revisa asunto, texto, contraste y enlaces.
-7. **Lectura (20 min).** Con cifras inventadas, escribe la conclusión con su incertidumbre.
+1. **Observación (20 min).** Mira una edición aldina digitalizada. Anota referencia, formato, letra, presencia de comentario, marca y fecha de consulta.
+2. **Pliego (15 min).** Dobla una hoja tres veces, numera las dieciséis páginas antes de cortar y comprueba el orden.
+3. **Maqueta A (25 min).** Compón el texto en página grande con notas laterales inventadas por ti.
+4. **Maqueta B (25 min).** Compón el mismo texto en formato pequeño, sin notas, en cursiva completa. Después haz una versión en letra redonda.
+5. **Prueba de lectura (10 min).** Pide a una persona que lea ambas y diga cuál prefiere y para qué.
+6. **Ficha (15 min).** Redacta las tres decisiones de Aldo con su efecto, su costo y la evidencia.
 
-**Entregables.** `plan-medicion.md` y la hoja con la asignación aleatoria y el registro de enlaces.
+**Entregables.** `ficha-manuzio.md` y `maquetas.pdf`.
 
-**Revisión antes de enviar.** Recorre tú mismo el camino completo como si fueras destinatario, en un teléfono y en un computador: abre el correo, haz clic, llega a la página, completa la acción y date de baja. Comprueba que cada enlace lleva los parámetros correctos y que la baja funciona. Corrige antes de enviar; los errores en una campaña no se deshacen.
+### Modelo de entrada para la ficha
+
+Decisión; qué problema atendía; qué se ve en un ejemplar; efecto probable; costo o límite; fuente; grado de certeza.
 
 ## Ejercicios
 
-### 1. Define el objetivo
+### 1. Antecedente o identidad
 
-Convierte «que la gente conozca el libro» en un objetivo medible.
+Di en qué se parecen y en qué difieren un octavo aldino y un libro de bolsillo actual.
 
-**Criterio de aceptación:** cambio observable, cantidad y plazo. **Pista:** elige una acción que puedas contar.
+**Criterio de aceptación:** dos parecidos y tres diferencias verificables. **Solución comentada:** tamaño y texto sin aparato los acercan; público, precio relativo, tirada y canales los separan.
 
-### 2. Tres tasas
+### 2. Criterios de colección
 
-Con 2.000 envíos, 120 clics y 18 compras, calcula clic sobre envíos, compra sobre clics y compra sobre envíos.
+Escribe cinco criterios para una serie imaginaria y un título que quedaría fuera por cada uno.
 
-**Criterio:** con fórmulas. **Solución comentada:** 6 %, 15 % y 0,9 %.
+**Criterio:** cada criterio excluye algo. **Pista:** «buenos libros» no excluye nada.
 
-### 3. Costo por venta
+### 3. Prefacio honesto
 
-Gasto 90, 45 clics, 3 ventas, margen 7. ¿Conviene repetir?
+Redacta un prefacio de ocho líneas que explique de dónde sale tu texto y qué no pudiste comprobar.
 
-**Criterio:** calcula costo por venta y compara con margen. **Solución comentada:** 30 por venta, frente a 7 de margen; pierde 23 por venta atribuida. Solo se justificaría por un valor posterior demostrado.
+**Criterio:** fuente, decisión y límite. **Pista:** imita la función, no el estilo, de una carta al lector.
 
-### 4. Prueba mal hecha
+### 4. Copia e identidad
 
-Alguien envía A el lunes a los antiguos y B el jueves a los nuevos. Enumera qué está mal.
+Un competidor imita tu cubierta. Enumera tres respuestas posibles y el riesgo de cada una.
 
-**Criterio:** al menos tres defectos. **Pista:** azar, momento y composición de los grupos.
+**Criterio:** al menos una no jurídica. **Solución comentada:** aviso público, rediseño y consulta legal; la protección depende de la ley aplicable y esto no es asesoría legal.
 
-### 5. Plan de privacidad
+### 5. Ventaja con costo
 
-Para un formulario de reserva, decide qué campos pedir y justifica cada uno.
+Para la cursiva, el comentario ausente y el formato pequeño, escribe una ventaja y un costo de cada uno.
 
-**Criterio:** cada campo tiene un uso; nada de «por si acaso». **Pista:** pregunta qué harías sin él.
+**Criterio:** el costo afecta a un lector concreto. **Pista:** piensa en alguien con baja visión.
+
+### 6. ¿Mérito o contexto?
+
+Clasifica: comunidad griega en Venecia, marca del delfín, papel disponible, decisión de publicar Aristóteles en griego.
+
+**Criterio:** clasificación razonada. **Solución comentada:** la primera y la tercera son condiciones; las otras, decisiones que aprovechan condiciones.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Funcionó» sin objetivo previo | La métrica se elige después | Escribe objetivo y regla antes |
-| Regla a partir de 100 envíos | Muestra pequeña | Repite y declara incertidumbre |
-| Apertura como éxito | Aperturas distorsionadas | Usa clics y acciones posteriores |
-| Ventas atribuidas a la campaña por coincidir | Correlación tomada por causa | Busca otras causas, prueba controlada |
-| Cambiar asunto, hora y precio a la vez | Sin control de variables | Un cambio por prueba |
-| Pedir datos «por si acaso» | Falta de minimización | Cada campo con su uso |
+| Decir que Aldo inventó el libro de bolsillo | Se busca un origen heroico | Habla de antecedente y señala las diferencias |
+| Atribuirle las letras sin más | Se omite a quien las grabó | Menciona a Francesco Griffo |
+| Suponer textos perfectos | El prestigio de la marca | Recuerda que la filología posterior corrigió lecturas |
+| Creer que eran libros para todos | Se proyecta el público masivo actual | Describe el lector instruido al que iban |
+| Ver la empresa como obra de uno | El nombre absorbe al equipo | Incluye socios, estudiosos y operarios |
+| Tomar los prefacios como prueba de resultados | Son textos con intención | Contrasta con ejemplares y estudios |
+| Usar la historia como eslogan | Se quiere prestigio prestado | Enuncia decisiones propias comprobables |
 
-El error más grave es el de privacidad, porque afecta a personas y no solo a la decisión. El más común es concluir con pocos datos y convertirlo en regla. La regla queda en el equipo años después de que se olvidó de dónde salió.
+El error más tentador para un editor es el último. Invocar a un antecesor ilustre no hace mejor un catálogo y expone a que cualquiera note la inexactitud. Es preferible decir qué haces y por qué.
+
+El segundo es borrar a los colaboradores. En la edición el trabajo invisible sigue siendo la norma, y los créditos completos son una forma sencilla de no repetirlo.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre clic sobre envíos y conversión sobre clics?**
+Responde antes de desplegar cada solución y apóyate en ejemplos concretos: una edición, un formato, una decisión. Si tu respuesta solo contiene elogios o fechas, vuelve a la explicación y busca el problema que la decisión resolvía y lo que costaba.
+
+**1. ¿Qué buscaba el humanismo en los textos antiguos y qué exigía eso al editor?**
 
 <details><summary>Respuesta</summary>
 
-La primera mide cuántos de los contactados hicieron clic; la segunda, cuántos de quienes hicieron clic completaron la acción. Sus denominadores son distintos.
+Leerlos en versiones fiables en su lengua. Exigía reunir manuscritos, comparar lecturas y corregir antes de multiplicar.
 
 </details>
 
-**2. ¿Qué necesita una prueba A/B para sugerir causa?**
+**2. Nombra tres condiciones venecianas que favorecieron el programa griego.**
 
 <details><summary>Respuesta</summary>
 
-Asignación al azar, un solo cambio, mismo momento, misma métrica y plazo, y regla de decisión previa.
+Manuscritos griegos accesibles, estudiosos y hablantes de griego en la ciudad, y capital, papel y redes comerciales.
 
 </details>
 
-**3. Con 8 % y 11 % y 500 por grupo, ¿adoptas B?**
+**3. ¿Qué es una editio princeps y qué no garantiza?**
 
 <details><summary>Respuesta</summary>
 
-No como regla: la diferencia puede deberse al azar. Se repite o se trata como preferencia provisional si no cuesta.
+La primera edición impresa de una obra. No garantiza que su texto sea el mejor, porque depende de los manuscritos y medios disponibles.
 
 </details>
 
-**4. ¿Por qué las aperturas pueden engañar?**
+**4. ¿Quién grabó la cursiva aldina y qué uso tenía?**
 
 <details><summary>Respuesta</summary>
 
-Porque los clientes de correo pueden bloquear o cargar automáticamente las imágenes que las registran y algunas funciones de privacidad ocultan si se abrió.
+Francesco Griffo. Se usó como letra de texto de libros enteros, no solo para destacar palabras.
 
 </details>
 
-**5. ¿Qué no debe ir en un parámetro de enlace?**
+**5. ¿En qué sentido el octavo cambiaba la lectura?**
 
 <details><summary>Respuesta</summary>
 
-Datos personales como nombre o correo, porque las direcciones quedan registradas en sistemas ajenos.
+Permitía llevar el libro y leer fuera del estudio; al carecer de comentario en la página, ponía al lector directamente ante la obra.
 
 </details>
 
-**6. ¿Qué es una métrica de contrapeso?**
+**6. ¿Qué muestra el aviso contra las copias de Lyon?**
 
 <details><summary>Respuesta</summary>
 
-Una que vigila el daño posible, como bajas del boletín o quejas, mientras se persigue la principal.
+Que la identidad aldina tenía valor, que se imitaba y que los privilegios no alcanzaban fuera de su jurisdicción.
 
 </details>
 
-**7. ¿Qué haces con muy poco volumen?**
+**7. ¿Qué significa festina lente y cómo se vincula con la marca?**
 
 <details><summary>Respuesta</summary>
 
-No concluir con tasas; detectar errores evidentes y aprender con observación y conversaciones.
+«Apresúrate despacio». El delfín sugiere rapidez y el ancla, firmeza: actuar con prontitud y cuidado.
+
+</details>
+
+**8. ¿Cómo evitas convertir a Aldo en un héroe solitario?**
+
+<details><summary>Respuesta</summary>
+
+Presentando socios, grabador, estudiosos y operarios, las condiciones de la ciudad y los fracasos o dificultades, además de sus decisiones.
 
 </details>
 
@@ -401,79 +391,72 @@ No concluir con tasas; detectar errores evidentes y aprender con observación y 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Conversión | conversion | Acción considerada éxito. |
-| Evento clave | key event | Acción marcada como importante en una herramienta. |
-| Fuente de tráfico | traffic source | Origen de una visita. |
-| Parámetro de campaña | UTM parameter | Etiqueta en un enlace para identificar la campaña. |
-| Prueba A/B | A/B test | Comparación de dos versiones con grupos al azar. |
-| Costo por resultado | cost per result | Gasto dividido por acciones logradas. |
-| Atribución | attribution | Regla que asigna un resultado a una acción. |
-| Métrica de contrapeso | counter-metric | Medida que vigila efectos no deseados. |
-| Minimización de datos | data minimization | Recoger solo lo necesario. |
+| Humanismo | humanism | Movimiento centrado en el estudio de lenguas y obras clásicas. |
+| Filología | philology | Estudio de los textos, su lengua y su transmisión. |
+| Editio princeps | first printed edition | Primera edición impresa de una obra antigua. |
+| Cursiva o itálica | italic | Letra inclinada inspirada en la escritura manual humanística. |
+| Octavo | octavo | Formato obtenido doblando tres veces el pliego. |
+| Aparato | apparatus | Notas, variantes y comentarios que acompañan un texto. |
+| Aldina | Aldine edition | Edición del taller de Aldo y sus sucesores. |
+| Privilegio | privilege | Exclusiva temporal concedida por una autoridad. |
+| Marca de editor | publisher's mark | Signo que identifica al responsable de la edición. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** plan de medición de una campaña con objetivo, métricas, fuente de datos y criterio de éxito.
+El artefacto es `ficha-manuzio.md`: la ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto.
 
 Lista de verificación:
 
-- Objetivo con cantidad y plazo.
-- Métrica principal, de apoyo y de contrapeso.
-- Fuente y fórmula de cada una.
-- Regla de decisión escrita antes.
-- Apartado de privacidad y accesibilidad.
-- Lectura de resultados con incertidumbre.
+- Tres decisiones, con al menos una sobre el texto y una sobre el formato.
+- Cada una con problema atendido, efecto y costo.
+- Al menos un ejemplar consultado con referencia y fecha.
+- Colaboradores mencionados.
+- Condiciones de contexto separadas de las decisiones.
+- Lo interpretado se marca como tal.
+- Uso de inteligencia artificial declarado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de cifras sin objetivo |
-| Suficiente | Objetivo, métricas con fórmula y criterio de éxito |
-| Sólido | Además, prueba bien diseñada, límites, privacidad y accesibilidad |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Decisiones | Virtudes genéricas | Tres concretas con efecto | Incluye costos y alternativas descartadas |
+| Evidencia | Sin fuentes | Ejemplar y obra de referencia | Contrasta el testimonio de Aldo con otro |
+| Contexto | Genio aislado | Menciona la ciudad | Explica qué condiciones permitieron cada decisión |
 
 ## Límites
 
-La clase no enseña estadística inferencial completa ni configura herramientas concretas; sus nombres, informes y funciones cambian y deben verificarse. El cálculo de la prueba es orientativo. No cubre el detalle legal del envío de correos comerciales ni del uso de cookies, que depende de la ley aplicable; no es asesoría legal.
+Esta clase no estudia la tipografía renacentista en detalle ni compara a Aldo con todos los impresores humanistas, como Froben en Basilea o los Estienne en Francia, que merecen atención propia. No evalúa la calidad filológica de cada edición, tarea de especialistas en cada autor.
 
-Las campañas pueden tentar a presionar: asuntos engañosos, urgencias falsas o segmentaciones invasivas dañan la confianza y pueden incumplir normas. Si usas inteligencia artificial para escribir variantes de un asunto, revisa que no prometan lo que el libro no ofrece, decláralo en la plantilla y no introduzcas listas de correos en servicios sin autorización.
+Sobre la inteligencia artificial: tiende a repetir que Aldo «inventó» la cursiva, el bolsillo y el punto y coma sin matices. Verifica y declara el uso. Sobre derechos: los diseños tipográficos, las cubiertas y las marcas pueden tener protecciones distintas según el país; depende de la ley aplicable y no es asesoría legal. Sobre accesibilidad: la cursiva seguida y el cuerpo pequeño dificultan la lectura a algunas personas, así que una colección actual debería ofrecer alternativas, por ejemplo un libro electrónico con ajuste de letra.
 
-### ¿Vale la pena medir con una lista de 200 personas?
+### ¿Las aldinas eran perfectas en su corrección?
 
-Sí, para detectar errores y aprender de las respuestas; no para sacar reglas de diferencias pequeñas.
+No. Contienen erratas y decisiones discutidas, como cualquier producción con plazos. Su reputación se debe al conjunto del programa y a la ambición de partir de buenos textos.
 
-### ¿Qué hago con quienes no abren nunca?
+### ¿Puedo usar hoy la marca del delfín y el ancla?
 
-No los borres por una señal tan débil como la apertura. Puedes enviar un mensaje preguntando si desean seguir recibiendo, con la baja a la vista, y respetar la respuesta o el silencio según lo que tu política declare y la ley permita.
-
-### ¿Puedo comprar una lista de correos para tener más volumen?
-
-No es una buena idea y puede ser ilícito según la ley aplicable. Las personas de una lista comprada no te pidieron nada, las respuestas serán malas, las quejas pueden dañar tus envíos y el resultado no describirá a tus lectores. Crece con consentimiento, aunque sea más lento.
-
-### ¿Necesito una herramienta de analítica en mi web?
-
-Solo si vas a usar sus datos para decidir. Cada herramienta añade recogida de datos y obligaciones.
+Que un emblema sea antiguo no basta para saber si está libre: puede haber signos registrados que lo usen. Se comprueba en los registros correspondientes y, si hay dudas, con un profesional.
 
 ## Fuentes
 
-- Google Analytics, ayuda sobre parámetros de campaña (UTM) en direcciones de destino (oficial, consultada el 2026-12-26).
-- Google Analytics, ayuda sobre eventos y eventos clave (oficial, consultada el 2026-12-26).
-- Apple, guía de usuario de iPhone sobre Protección de Privacidad de Mail (oficial, consultada el 2026-12-26).
-- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2 (oficial, consultada el 2026-12-26).
-- Reglamento (UE) 2016/679, artículo 5, principios sobre minimización y finalidad (sugerida, no consultada en esta versión en su texto oficial).
-- Manuales introductorios de estadística sobre comparación de proporciones (sugerida, no consultada en esta versión).
+- Martin Lowry, *The World of Aldus Manutius*, 1979. Qué respalda: la empresa, sus socios y sus dificultades (sugerida, no consultada en esta versión).
+- Enric Satué, *El diseño de libros del pasado, del presente, y tal vez del futuro. La huella de Aldo Manuzio*. Qué respalda: la lectura de sus decisiones de diseño (sugerida, no consultada en esta versión).
+- Robert Bringhurst, *Los elementos del estilo tipográfico*. Qué respalda: la historia y el uso de la redonda y la cursiva (sugerida, no consultada en esta versión).
+- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: el contexto del comercio del libro (sugerida, no consultada en esta versión).
+- Anthony Grafton, estudios sobre el humanismo y la corrección de textos, entre ellos *The Culture of Correction in Renaissance Europe*. Qué respalda: la figura del corrector (sugerida, no consultada en esta versión).
+- Erasmo de Róterdam, *Adagios*, comentario sobre *festina lente*. Qué respalda: el sentido de la máxima y el elogio de Aldo (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se enlaza con Marketing del libro y comunidad, con Metadatos, identificadores y descubribilidad y con Ética y privacidad de datos. Los cálculos de incertidumbre se profundizan en Estadística básica para decisiones editoriales.
+El diseño de página y de letra continúa en Tipografía, diseño y producción física. La revisión de textos conecta con Corrección y edición profesional. El formato pequeño reaparecerá en Edición moderna: colecciones y bolsillo y en Libro de bolsillo y revolución del paperback, donde podrás medir las diferencias con datos.
 
-La siguiente clase, Hojas de cálculo para editores, te da la herramienta con que ordenar todo lo que has ido recogiendo: tablas limpias, fórmulas, tablas dinámicas y documentación.
+El siguiente paso es Libro, Reforma y censura. La misma prensa que sirvió a los humanistas multiplicó panfletos religiosos, traducciones y polémicas, y las autoridades respondieron. Verás que quien controla la impresión intenta controlar lo que circula, y que los impresores aprendieron a moverse entre ambas fuerzas.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.06](../../42/06/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.08 →](../../42/08/README.md)**
+**[← Clase 42.06](../../42/06/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.08 →](../../42/08/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

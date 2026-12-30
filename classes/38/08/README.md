@@ -1,381 +1,381 @@
 <div align="center">
 
-# 📗 Clase 38.08 — Gestión de autores clave y relaciones de largo plazo
+# 📗 Clase 38.08 — Anticipos y regalías: impacto financiero
 
-**Bloque 38 · Dirección y gerencia editorial · clase 8 de 22**
+**Bloque 38 · La editorial como empresa · clase 8 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.07](../../38/07/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.09 →](../../38/09/README.md)**
+**[← Clase 38.07](../../38/07/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.09 →](../../38/09/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En las clases anteriores ordenaste el catálogo, creaste un comité, seguiste el presupuesto y cuidaste el equipo. Falta la relación que alimenta todo: la de la casa con sus autores. En el bloque de la editorial como empresa viste cómo afectan anticipos y regalías a la caja. Aquí miras la relación en el tiempo: cómo se cuida, qué se promete, cómo se dice que no.
+En Flujo de caja editorial viste que el dinero sale antes de entrar. Hay dos pagos al autor que hacen visible ese desfase: el anticipo, que sale antes de que exista una sola venta, y las regalías, que llegan según las ventas y las fechas pactadas. Hoy aprenderás a registrarlos, a calcularlos con devoluciones y a explicarlos.
 
-El caso es Puerto Aldaba, editorial inventada. Tres personas sostienen buena parte de su ensayo. La doctora Inés Ferreyra no es pariente de la gerente; escribe sobre ciudades y ha publicado cuatro libros con la casa. Julián Ortega es periodista, vende bien y entrega tarde. Rosa Manrique es investigadora, poco conocida y muy citada, y espera noticias de una liquidación que no entiende. Inés Barahona, gerente, descubre que cada editora guarda sus conversaciones en su propio correo y que nadie sabe qué se le prometió a quién. Todo es ficticio.
+Necesitas saber qué es el precio neto y la base de la regalía, vistos en Precio de venta y márgenes. El caso es Editorial Arrayán, ficticia. La autora del ensayo «Cuadernos del estero», Lucía Ferrer, también ficticia, firmó un anticipo de 900 um y una regalía del 10 % sobre el precio de tapa de 12 um, es decir, 1,20 um por ejemplar. Todas las cifras son inventadas.
 
-El artefacto es `plan-autores-clave.md`: plan de relación con tres autores, con calendario de contacto, compromisos y riesgos.
-
-Prepara tres perfiles de autor, reales o inventados, sin datos sensibles.
+Vas a producir `liquidacion.md`: un modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor. Lo que digamos sobre cláusulas es de orden práctico y no es asesoría legal: lo que se paga, cuándo y cómo depende del contrato y de la ley aplicable.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Identificar qué autores son clave y por qué, sin reducirlo a las ventas.
-2. Diseñar un calendario de contacto proporcionado a cada relación.
-3. Explicar una liquidación y sus devoluciones con claridad y honestidad.
-4. Planificar obra futura sin confundir interés con compromiso.
-5. Comunicar que un texto no está listo sin destruir la confianza.
-6. Registrar compromisos de modo que la relación no dependa de una sola persona.
-7. Detectar señales de deterioro y actuar antes de la ruptura.
+1. Explicar qué es un anticipo y qué significa que sea a cuenta de regalías.
+2. Calcular regalías sobre distintas bases, con escalas y descuentos.
+3. Construir una liquidación con ventas, devoluciones, reserva, anticipo y saldo.
+4. Registrar el efecto de anticipos y regalías sobre la caja y sobre el resultado.
+5. Decidir un anticipo según las ventas esperadas y el riesgo de no recuperarlo.
+6. Explicar un estado de cuenta a un autor en lenguaje claro.
 
 ## Por qué importa
 
-Los autores centrales traen libros, pero también lectores, reputación y otros autores. Una relación cuidada puede durar décadas; una descuidada se rompe por algo pequeño, como una respuesta que nunca llegó. Además, lo que una casa hace con un autor se comenta: la confianza o su falta circula.
+Para quien escribe, la liquidación es a menudo el único contacto con la economía de su libro. Si no la entiende, sospecha. Para la editorial, anticipos y regalías son dinero comprometido que afecta la caja, el margen y la relación con las personas cuyas obras sostienen el catálogo. Un error de cálculo, o una fecha incumplida, se recuerda durante años.
 
-Hay un riesgo propio de estas relaciones: la cercanía. Cuando hay afecto, se promete sin escribir, se aceptan plazos que nadie cree y se evitan las malas noticias. El cuidado real incluye decir la verdad.
+Además, el anticipo cambia la forma de decidir. Un anticipo alto puede atraer a una autora, pero es dinero que se paga sin saber si el libro venderá. La casa puede recuperarlo o quedarse con una pérdida silenciosa, repartida entre varios títulos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Autor clave | Peso en catálogo, identidad y relaciones | Define prioridades de atención |
-| Comunicación regular | Contactos previstos | Evita que solo se hable en las crisis |
-| Transparencia | Liquidaciones explicadas y puntuales | Sostiene la confianza económica |
-| Planificación de obra | Fechas, temas y condiciones | Reduce sorpresas a ambos |
-| Expectativas | Qué se puede y qué no | Previene decepciones |
-| Promesas por escrito | Registro de compromisos | Protege a autor y casa |
+| Anticipo | Pago previo a cuenta de regalías futuras | Sale de la caja antes de vender |
+| Regalía | Porcentaje sobre una base pactada | Define la participación del autor |
+| Recuperación | Las regalías compensan lo anticipado | Hasta completarla no hay pagos nuevos |
+| Reserva | Retención por devoluciones previsibles | Evita pagar lo que luego vuelve |
+| Liquidación | Estado de cuenta periódico | Es la prueba de lo que se debe |
 
 ## La idea, paso a paso
 
-### Quién es un autor clave
+### La regalía
 
-Un **autor clave** es alguien cuya obra o relación pesa de manera especial en la editorial: por las ventas, por la identidad de una colección, por las puertas que abre o por la posibilidad de un proyecto de largo alcance. No es sinónimo de famoso ni de rentable. Una autora muy citada y poco vendida puede ser central para la misión.
+Una **regalía** es la parte de las ventas que corresponde al autor por la explotación de su obra. Se define por tres cosas: una **tasa**, un porcentaje; una **base**, sobre qué importe se aplica; y las **condiciones**, cuándo se calcula y qué ventas cuentan.
 
-La etiqueta tiene un peligro: tratar mal al resto. Todos los autores merecen respuesta, liquidación correcta y cuidado de su texto. Lo que cambia con los clave es la planificación y el tiempo que la dirección les dedica.
+Con la base «precio de tapa», 10 % de 12 es 1,20 por ejemplar, aunque se venda con descuento, salvo que el contrato diga otra cosa. Con la base «ingreso neto», se aplica el 10 % sobre lo que la editorial cobró: 0,54 si cobró 5,40; 1,20 si vendió directo a 12. Las escalas suben la tasa al superar ciertos niveles de venta, y muchos contratos fijan tasas distintas para formatos o ventas especiales. Ninguna de estas formas es la «normal» en todas partes: hay que leer lo pactado.
 
-Define criterios y revísalos. Una persona puede entrar o salir de la lista sin que signifique un juicio sobre su valor.
+### El anticipo
 
-### Elegir los criterios sin engañarte
+Un **anticipo** es un pago que la editorial hace antes, normalmente en la firma, en la entrega o en la publicación, a cuenta de las regalías que se generarán. No es un regalo ni un préstamo común. En la práctica editorial frecuente, si las ventas no alcanzan a cubrirlo, el autor no lo devuelve; pero esto no es automático: depende del contrato y de la ley aplicable, por ejemplo si la obra no se entrega o no cumple lo pactado.
 
-Cuando se pregunta quiénes son los autores clave, cada persona del equipo nombra a los que trata más. Por eso conviene poner criterios escritos y aplicarlos a toda la lista. Pueden ser, por ejemplo, peso en ventas netas de los últimos años, presencia en una colección central, capacidad de atraer a otros autores, proyectos en marcha y relevancia para la misión. Para cada uno, anota la evidencia disponible.
+El anticipo tiene dos funciones. Da al autor un ingreso mientras escribe o espera, y señala el compromiso de la casa. A cambio, la editorial asume el riesgo de no recuperarlo.
 
-El ejercicio suele mostrar dos sorpresas. La primera: un autor muy atendido aporta menos de lo que parecía, y su atención se justifica por costumbre o por lo exigente que es. La segunda: alguien central recibe poco porque no pide nada. Rosa Manrique, en Puerto Aldaba, es un caso así. Nunca llama y, cuando lo hace, es porque ya está molesta.
+### Recuperación
 
-No publiques la lista ni se la enseñes a los autores como una clasificación. Es una herramienta para repartir el tiempo de la dirección. Y revísala cada año, porque las carreras cambian: quien hoy entrega un primer libro puede ser en cinco años la base de una colección.
+Las regalías generadas se restan del anticipo antes de pagar nada nuevo. A eso se le llama **recuperar** o compensar. Si el anticipo fue 900 y las regalías generadas suman 672, quedan 228 sin recuperar y el autor no recibe pago en esa liquidación. Cuando las regalías superan 900, el exceso se paga.
 
-### La relación no es solo de la editora
+![Comparación entre un título cuyas regalías superan el anticipo y genera pagos nuevos y otro cuyas regalías quedan por debajo del anticipo](../../../assets/diagramas/clases/38-08-2.svg)
 
-A menudo la relación vive en una persona. Es natural, porque editar es cercanía. El problema aparece cuando esa persona se enferma, se va o no está disponible. Entonces la casa no sabe qué prometió. La solución no es romper el vínculo, sino sumarle memoria y presencia: un registro compartido, una segunda persona presentada a tiempo y conversaciones que no dependan de un canal personal.
+La comparación muestra los dos casos. En el primero, el anticipo resulta un adelanto de dinero que el autor habría ganado. En el segundo, parte del anticipo es un costo real para la editorial. La figura deja de valer cuando el contrato cruza regalías de varios libros del mismo autor en una sola cuenta, práctica llamada a veces compensación cruzada, que debe pactarse de forma expresa y que puede cambiar mucho lo que recibe el autor.
 
-El autor debe saber quién es su contacto, quién lo sustituye y quién decide cuestiones de dinero. Di con claridad que la editora no puede aprobar sola un anticipo si no puede.
+El **punto de recuperación del anticipo** es el número de ejemplares cuyas regalías igualan lo anticipado: 900 / 1,20 = 750. Si esperas vender 850, recuperarás; si esperas 500, no. No confundas este número con el punto de equilibrio del título, que incluye los demás costos.
 
-### El calendario de contacto
+### Devoluciones
 
-Un **calendario de contacto** fija cuándo se hablará y para qué. No sustituye la conversación espontánea; la asegura. Para un autor central: una reunión anual de balance y proyectos, un contacto al entregar la liquidación, hitos de cada libro en curso y un mensaje de seguimiento cuando hay novedades relevantes, como una traducción o una mención.
+En muchos mercados los libros que no se venden pueden volver. Si se paga regalía sobre lo enviado y luego vuelve, la editorial habrá pagado por ventas que no existieron. Para evitarlo se usa una **reserva por devoluciones**: una parte de la regalía se retiene temporalmente.
 
-La frecuencia se acuerda. Algunas personas quieren noticias mensuales, otras las sienten como presión. Pregunta. Y cumple lo que anuncies: un «te cuento en quince días» que no llega erosiona más que un «no lo sé aún».
+![Ciclo en que se retiene una parte de la regalía, se observan las devoluciones reales y se libera o compensa en la liquidación siguiente](../../../assets/diagramas/clases/38-08-3.svg)
 
-![Ciclo de cuatro momentos con un autor clave: conversar sobre la obra, dar cuentas de ventas y liquidaciones, planificar lo que viene y cumplir lo acordado](../../../assets/diagramas/clases/38-08-1.svg)
+El ciclo muestra que la reserva no es un descuento definitivo: es una retención que se libera o compensa cuando se conocen las devoluciones reales. Deja de valer en ventas que no admiten devolución, como muchas ventas directas, donde retener no tiene razón salvo que lo diga el contrato.
 
-El ciclo muestra que cumplir es lo que alimenta la siguiente conversación. Si no se cumple, la planificación pierde valor. La figura no fija meses; en un libro en producción el ciclo es más corto. Tampoco sirve para una crisis, que exige contacto inmediato.
+El porcentaje de reserva debe estar en el contrato, con el plazo para liberarlo. Una reserva indefinida o sin explicación perjudica al autor y daña la confianza.
 
-### Con agente y sin agente
+### La liquidación
 
-Muchos autores trabajan con una persona que representa sus intereses. En ese caso, las ofertas, los contratos y a veces las liquidaciones pasan por la agencia. Respeta el cauce: no negocies condiciones directamente con el autor para evitar al agente ni hagas promesas que la agencia no conoce. La conversación sobre la obra puede seguir siendo directa, si así se ha acordado; las condiciones, no.
+Una **liquidación** es el estado de cuenta periódico que informa ventas, devoluciones, reserva, regalía generada, anticipo pendiente y pago. Debe poder comprobarse.
 
-Aclara al principio quién recibe qué. Una liquidación enviada solo a la agencia puede llegar tarde al autor, y un aviso de reimpresión enviado solo al autor puede dejar a la agencia sin información necesaria. Escribe la regla en el plan.
+![Secuencia de una liquidación de regalías: ventas enviadas, devoluciones, retención, unidades pagables, regalía generada, anticipo recuperado y pago](../../../assets/diagramas/clases/38-08-1.svg)
 
-Cuando no hay agente, la casa tiene más conocimiento del oficio que la persona y por eso una responsabilidad mayor de explicar. Recomienda que un tercero independiente revise el contrato antes de firmar. No es un gesto de desconfianza, sino una forma de que el acuerdo aguante más tiempo.
+La secuencia muestra el orden de cálculo: se parte de unidades, no de dinero, y el anticipo se resta al final. Cambiar el orden, por ejemplo calcular la reserva después de compensar el anticipo, produce cifras distintas. La figura deja de valer si la base es el ingreso neto: en ese caso hay que sumar el importe cobrado por canal, no solo contar unidades.
 
-### La reunión anual
+### Dos liquidaciones completas
 
-Prepara la reunión: ventas netas por título, devoluciones, liquidaciones hechas, reimpresiones, traducciones o licencias, acciones de promoción realizadas y las previstas, fechas futuras. Envía un resumen antes. En la reunión escucha primero: ¿qué salió bien para el autor?, ¿qué le molestó?, ¿qué quiere escribir?
+**Primera liquidación**, seis meses. La editorial colocó 800 ejemplares y volvieron 100. Ventas netas: 700. El contrato retiene el 20 % de las netas: 140 unidades. Unidades pagables: 560. Regalía: 560 × 1,20 = 672 um. Anticipo pendiente: 900. Se compensan 672. Saldo sin recuperar: 228. Pago: 0.
 
-Di lo que puedes y lo que no. «No podemos hacer campaña para el segundo libro con ese presupuesto» es duro y útil. Cierra con acciones, responsables y fechas, y envíalas por escrito.
+**Segunda liquidación**, seis meses después. Colocados 300, devueltos 60. Netas: 240. Se libera la reserva anterior de 140 unidades y se retiene el 20 % de las netas nuevas: 48. Pagables: 240 − 48 + 140 = 332. Regalía: 332 × 1,20 = 398,40. Primero se recuperan los 228 pendientes. Pago: 170,40 um.
 
-### El resumen después de cada conversación
+Comprueba el conjunto: netas acumuladas, 940; reserva retenida al final, 48; pagables, 892; regalía acumulada, 892 × 1,20 = 1.070,40. Es lo que la autora recibe en total: 900 de anticipo más 170,40. La comprobación del total es la mejor forma de detectar errores.
 
-Lo hablado se recuerda de dos maneras distintas. Una autora sale de la reunión convencida de que el libro saldrá en octubre; la gerente, de que dijo «ojalá en octubre». Ninguna miente. Un resumen enviado en uno o dos días reduce esa distancia. Debe ser corto: qué se decidió, qué quedó pendiente, quién hace cada cosa y cuándo. Termina pidiendo que la otra persona corrija lo que entienda distinto.
+Nota que en la primera liquidación las 100 devoluciones ya se habían restado de las netas, y la reserva es además sobre lo que podría volver después. Si el contrato calcula la reserva sobre lo colocado en lugar de las netas, las cifras cambian. Léelo antes de calcular.
 
-Escribe en el mismo tono de la conversación. Un correo que parece una notificación legal después de un café cordial alarma sin necesidad. Y no uses el resumen para introducir condiciones que no se hablaron: si algo es nuevo, dilo como propuesta y espera respuesta.
+### El efecto en la caja
 
-### Transparencia en liquidaciones
+El anticipo sale en el mes en que se paga, aunque el libro tarde un año en salir. Las regalías salen en la fecha de liquidación, no cuando se vende. En la caja de Arrayán, un anticipo de 900 en marzo y otro de 1.500 en septiembre son salidas fijas que no dependen de ventas. La primera liquidación con pago 0 no toca la caja; la segunda saca 170,40.
 
-La **liquidación de regalías** informa qué se vendió, qué se devolvió, sobre qué base se calculó la regalía, qué anticipo se ha compensado y qué se paga. Los términos exactos dependen del contrato. Muchas decepciones nacen de no entender que un anticipo suele compensarse contra las regalías antes de que haya nuevo pago, o que parte de lo enviado a librerías puede volver y por eso algunas casas retienen una reserva por devoluciones. Verifica qué permite el contrato y la ley; no es asesoría legal.
+Proyecta los pagos esperados con un escenario prudente. Si el libro vende más de lo previsto, las regalías serán mayores, lo cual es buena noticia, pero hay que tener el dinero cuando venzan, porque la cadena puede tardar en liquidar más que el contrato con el autor. Este desfase inverso, deber antes de cobrar, ocurre.
 
-Explica la liquidación en lenguaje claro, con ejemplo si hace falta. Entrega a tiempo. Si hay un error, corrígelo y di qué pasó antes de que lo descubran. La transparencia no significa abrir cifras de otros autores ni secretos comerciales.
+### El efecto en el resultado
 
-### Informar entre liquidación y liquidación
+En el resultado, las regalías generadas por las ventas del periodo son costo de esas ventas. El anticipo no es gasto el día que se paga; es un saldo a recuperar. Si queda claro que no se recuperará, la parte perdida debe reconocerse como costo, con los criterios que use la contabilidad de la casa. No mantengas como activo un anticipo que sabes que no volverá: sobrestima la situación de la empresa. El tratamiento contable depende de las normas aplicables; consulta a quien lleve la contabilidad.
 
-Los autores preguntan cómo va su libro antes de que exista un estado oficial. Puedes compartir información útil sin confundirla con la liquidación: pedidos de librerías, apariciones en medios, reimpresiones, adopciones en cursos. Di siempre de qué fecha es y qué no significa. Un pedido no es una venta y un envío puede volver.
+### Cuánto anticipar
 
-Conviene también avisar de los hechos que afectan a la obra: que se agota y habrá que decidir sobre una reimpresión, que un distribuidor cambia, que un capítulo ha sido citado, que se ha recibido una petición de permiso para reproducir un fragmento. La mayoría de las veces el autor tiene algo que aportar, y en algunos casos el contrato exige su consentimiento.
+El anticipo razonable se relaciona con las ventas esperadas. Una regla de partida es comparar el anticipo con las regalías del escenario probable y del prudente. Para el ensayo, con 850 ventas probables, las regalías serían 1.020; con 550 prudentes, 660. Un anticipo de 900 se recupera en el probable y no en el prudente, que dejaría 240 sin recuperar.
 
-Cuando no haya nada que contar, el contacto previsto puede ser breve. «Este trimestre no hay novedades; la liquidación llega en junio» es un mensaje honesto y preferible al silencio que invita a imaginar lo peor.
+Decide según el riesgo que la casa puede asumir y la caja. Puedes repartir el anticipo en hitos, ofrecer una tasa más alta en lugar de un anticipo mayor o acordar un anticipo bajo con escala generosa. Lo que no conviene es ofrecer anticipos que solo se recuperan con ventas que nadie cree.
 
-### Planificación de obra
+### Los formatos y los derechos cedidos
 
-Hablar del próximo libro es útil y delicado. Distingue tres niveles. **Interés**: «me gustaría leer una propuesta». **Intención**: «podríamos publicarlo en tal periodo si el comité lo aprueba». **Compromiso**: un contrato firmado, con entrega y publicación. Nombra en qué nivel están. Un autor que oye «lo sacamos en otoño» puede planear su año.
+Cuando la casa vende el libro en papel, digital y audio, cada formato puede tener su tasa. Cuando cede derechos a un tercero, por ejemplo una traducción, suele repartirse con el autor el ingreso de la licencia según un porcentaje pactado. La liquidación debe separar cada línea. El contrato debe decir qué formatos y usos cubre; lo no cedido no se puede licenciar.
 
-Las **opciones** o derechos preferentes sobre obras futuras tienen efectos serios para el autor y la casa. Su alcance depende del contrato y de la ley; deben ser claros y acotados.
+**Ejemplo.** Una editorial extranjera paga 1.000 um por los derechos de traducción; el contrato con la autora reparte la mitad. La liquidación muestra 500 como ingreso de licencias para la autora, con la fecha del cobro, separado de las ventas de ejemplares. Si el contrato permite que ese monto compense el anticipo pendiente, debe decirlo.
 
-Ayuda a planificar sin apropiarte del trabajo ajeno. Una obra es del autor; la editorial propone y acompaña. Respeta que alguien quiera publicar otro tema en otra casa si el contrato lo permite.
+### Explicar el estado de cuenta
 
-### La carrera del autor vista a largo plazo
+La parte difícil no es calcular, sino explicar. Una liquidación clara tiene: periodo, libro y contrato; unidades colocadas, devueltas y netas por canal; base y tasa de cada línea; reserva retenida y liberada; regalía generada; anticipo pagado, recuperado y pendiente; monto a pagar y fecha; y una nota en lenguaje corriente.
 
-Planificar obra es también ayudar a pensar qué tipo de trayectoria quiere la persona. Algunos desean un libro cada dos años sobre el mismo campo; otros quieren probar géneros distintos; otros tienen un trabajo principal y escriben cuando pueden. La casa no decide por ellos. Sí puede decir qué encaja con su catálogo, qué plazos son realistas y qué apoyo puede ofrecer.
+La nota puede decir: «En este periodo se vendieron 700 ejemplares después de devoluciones. Retuvimos 140 por posibles devoluciones y generaste 672 um. Como recibiste un anticipo de 900 um, todavía quedan 228 por compensar, así que no hay pago esta vez». Con eso, quien no conoce el término «reserva» puede seguir la cuenta.
 
-Evita dos extremos. Uno es empujar a repetir la fórmula que vendió, aunque la autora ya no tenga nada nuevo que decir. Otro es aceptar cualquier proyecto por temor a perderla, incluso fuera de tu posicionamiento. Ante un proyecto que no encaja, di que no con claridad y, si puedes, sugiere dónde podría encontrar mejor casa. Ese gesto cuida la relación más que una aceptación a disgusto.
+### Errores que dañan la confianza
 
-Registra los proyectos mencionados sin convertirlos en compromisos. «Mencionó un libro sobre agua; sin propuesta; volver a preguntar en otoño» es un apunte útil y prudente.
+Los más comunes son cambiar la base sin aviso, mezclar unidades colocadas y vendidas, no liberar la reserva a tiempo, omitir ventas directas, retrasar pagos y enviar hojas que nadie puede leer. Lo que no sabes, dilo: una distribuidora que informa tarde obliga a marcar cifras provisionales y a corregirlas.
 
-### Manejar expectativas
+### Verificación y derecho a revisar
 
-Las expectativas se forman con lo que se dice y con lo que se calla. Antes de cada libro, explica calendario, extensión, promoción posible, tirada orientativa y quién decide la portada o el título. Distingue lo consultivo de lo decisivo. «Tu opinión sobre la portada nos importa y la decisión final es de la casa, según el contrato» evita peleas al final.
+Muchos contratos permiten al autor pedir información o revisar registros. Guarda los documentos que sustentan cada liquidación: informes de la distribuidora, registros de ventas directas y devoluciones. Si aparece un error, corrígelo en la siguiente liquidación con una explicación y, si es relevante, antes. La transparencia es más barata que una disputa.
 
-Nunca prometas premios, ventas, reseñas ni traducciones. Puedes prometer acciones: enviar el libro a una lista, presentarlo en una feria a la que asistirás, ofrecerlo a editoriales extranjeras.
+### Definir las ventas antes de calcular
 
-### Decir que un texto no está listo
+La palabra «venta» parece clara y no lo es. Para un contrato puede significar ejemplares facturados a librerías, ejemplares cobrados, ejemplares vendidos al público o ejemplares no devueltos pasado un plazo. Cada definición da cifras distintas en el mismo periodo. Si la distribuidora informa colocaciones y el contrato habla de ejemplares efectivamente vendidos al público, la casa no tiene todavía el dato que necesita y deberá pedirlo o acordar una estimación con ajuste posterior.
 
-Es una de las conversaciones más difíciles. Hazla con lectura atenta y propuestas. Primero, lo que funciona, concreto. Después, lo que impide publicarlo ahora, ordenado por importancia. Luego, qué haría falta, con plazo, y qué apoyo puede ofrecer la casa. Por último, qué pasa con el calendario y el contrato.
+También hay salidas que no son ventas. Los ejemplares de cortesía, los enviados a prensa, los depositados en bibliotecas, los dañados y los que el autor recibe gratis suelen quedar fuera de la regalía, pero conviene que el contrato lo diga y que la liquidación los muestre aparte. Si no aparecen, el autor puede notar que se imprimieron 1.000 y solo se le informan 700 vendidos, y preguntará, con razón, dónde están los demás.
 
-No prometas publicar a cambio de cambios que no sabes si bastarán. Y no dejes pasar el texto débil por miedo a perder a la persona: el libro malo daña también a quien lo firma.
+Una tabla de conciliación resuelve la duda: tirada impresa, menos entregados gratis, menos en almacén, menos en manos de librerías, menos vendidos, debe dar cero o una diferencia explicada. Si queda una diferencia sin explicación, hay que investigarla antes de enviar la liquidación.
 
-### Cuando la casa no cumple
+### Ejemplo con dos bases y dos canales
 
-También la editorial falla: una liquidación sale tarde, una portada se cambia sin aviso, la campaña prometida no se hace. La reparación tiene un orden. Reconoce el hecho antes de que lo señalen, si puedes. Explica sin excusas largas qué ocurrió. Di qué vas a hacer para corregirlo, con fecha, y qué cambia para que no se repita. Y cumple esa segunda promesa con más cuidado que la primera.
+Toma la primera liquidación de la autora y añade que, además de las librerías, la casa vendió 120 ejemplares en ferias a 12 um. Con base sobre precio de tapa, la regalía de esas 120 unidades es 144 um, igual que si hubieran salido por librería, aunque la editorial cobrara mucho más. Con base sobre ingreso neto, cada venta de feria pagaría 1,20 y cada venta por librería 0,54.
 
-No ofrezcas compensaciones que no puedes autorizar ni uses la disculpa como forma de cerrar la conversación. Si el incumplimiento puede tener consecuencias legales o económicas, consulta a asesoría antes de reconocer obligaciones por escrito, sin por eso ocultar el hecho ni dejar al autor sin respuesta.
+En la base neta, los 700 ejemplares netos de librería generan 378 um y los 120 de feria, 144: en total 522. En la base de tapa generan 840 y 144, total 984, antes de aplicar la reserva a las ventas de librería. El mismo libro, las mismas ventas y dos pagos muy distintos. Por eso la liquidación debe mostrar cada canal en su propia línea, con su base, para que cualquiera pueda rehacer la cuenta.
 
-### Promoción: acordar el reparto de esfuerzo
+### Escalas en la práctica
 
-Buena parte de los desencuentros nacen en la promoción. El autor espera una campaña amplia y la casa cuenta con que él aporte su presencia. Antes de cada libro, haz una lista de lo que hará cada parte: quién escribe a los medios especializados, quién organiza presentaciones, qué viajes se pagan, cuántos ejemplares de cortesía hay y qué materiales se entregarán y cuándo.
+Imagina una escala con 8 % sobre precio de tapa hasta 1.000 ejemplares netos acumulados y 12 % a partir del 1.001. En un primer periodo se venden 700: la regalía es 700 × 0,96 = 672. En el segundo se venden 500 más, para un total de 1.200. Los primeros 300 de este periodo completan los 1.000 y pagan 0,96 cada uno, 288; los otros 200 pagan 1,44, 288. Total del periodo: 576.
 
-Respeta los límites de la persona. No todos pueden o quieren exponerse en redes o en público, por trabajo, salud, familia o seguridad. Ofrece alternativas, como textos escritos, entrevistas por correo o encuentros pequeños. Y no des a entender que la publicación depende de una disponibilidad que el contrato no exige.
+El error frecuente es aplicar la tasa nueva a todas las ventas del periodo en que se cruza el umbral, o reiniciar el contador en cada liquidación. La escala suele referirse a ventas acumuladas, pero eso debe estar escrito. Lleva en la hoja un contador acumulado de ejemplares y una fórmula que reparta cada periodo entre tramos.
 
-Después de la campaña, revisen juntos qué acciones se hicieron y qué respuesta tuvieron, sin atribuir las ventas a una sola causa. Esa conversación prepara expectativas más realistas para el libro siguiente.
+### La reserva vista con datos
 
-### Cuando el autor no cumple
+El porcentaje de reserva no debe ser el mismo para siempre si la experiencia muestra otra cosa. Si durante tres periodos las devoluciones fueron el 8 % de lo colocado y la casa retiene el 25 %, está demorando dinero que casi con seguridad corresponde al autor. Algunos contratos prevén que la reserva disminuya con el tiempo, por ejemplo más alta en la primera liquidación y más baja después, porque la mayor parte de las devoluciones ocurre en los primeros meses.
 
-Las entregas tardías ocurren. Pregunta temprano y sin reproche, ofrece un plan con entregas parciales y decide qué pasa si la nueva fecha tampoco se cumple. Mira el calendario y la caja. El contrato puede prever consecuencias; antes de invocarlas, revisa con asesoría y considera la relación.
+Anota en la liquidación cuánto se retuvo, cuánto volvió de verdad y cuánto se liberó. Con esa serie de datos se puede negociar y ajustar en el contrato siguiente con argumentos, no con impresiones.
 
-### Cuando las cifras decepcionan
+### Anticipos por hitos
 
-Tarde o temprano un libro central vende menos de lo que ambos esperaban. La tentación de la casa es aplazar la conversación hasta la liquidación, que la hará por sí sola y de la peor manera. Conviene adelantarse cuando ya hay datos suficientes: qué se vendió, en qué periodo, qué se hizo por el libro y qué no se hizo.
+En lugar de pagar todo en la firma, muchos acuerdos reparten el anticipo en varios momentos: una parte al firmar, otra al entregar el original aceptado y otra al publicar. Para la caja, esto aplaza salidas y las acerca al momento en que el libro empieza a generar ingresos. Para la autora, ofrece certidumbre en cada etapa.
 
-Separa hechos de explicaciones. Que las ventas sean bajas es un hecho; que se deba a la portada, a la fecha o al tema es una hipótesis. Di cuáles son tus hipótesis y qué podrías probar, como una presentación, una edición con otro texto de contraportada o una mención en un curso. Di también qué no harás porque su costo no se justifica. No culpes al autor ni ofrezcas un culpable externo para salir del mal momento.
+Los hitos deben definirse con precisión. «Al entregar el original» puede significar el primer borrador, la versión revisada o la que la editorial aprueba. Si la aceptación depende de la editorial, conviene decir en cuánto tiempo responde y qué ocurre si no responde. Un hito ambiguo acaba en discusión justo cuando la autora está esperando el pago.
 
-Escucha su interpretación. Quizá sabe algo de su público que la casa ignoraba. Y habla del siguiente libro solo cuando se haya cerrado la conversación sobre este, para que no parezca que la decepción se compensa con una promesa.
+### El efecto de varios anticipos a la vez
 
-### Cambios que ponen a prueba la relación
+Un anticipo de 900 um no pone en riesgo a una casa. Seis anticipos de 1.500 um firmados el mismo año son 9.000 um comprometidos antes de vender nada, más que el peor saldo que viste en la proyección de Arrayán. Lleva un registro de todos los anticipos pagados y pendientes, con su fecha, el título, el escenario de recuperación y el saldo, y revísalo antes de firmar el siguiente.
 
-Cambios de editora, de dirección, de distribuidor, una nueva política comercial o una crisis reputacional afectan a los autores. Avisa antes de que lo lean por otro lado. Explica qué cambia para su obra y quién será su contacto.
+Ese registro también muestra qué parte de la cartera no se recuperará. Si la suma de saldos sin recuperar crece cada año, la casa está pagando de más por las obras o sobreestimando las ventas, y la conversación debe volver a la ficha de viabilidad.
 
-### El registro de compromisos
+### Qué hace el autor con la liquidación
 
-El registro es la memoria de la relación. Una tabla compartida basta: autor, fecha, quién prometió, qué se prometió, a qué nivel pertenece (interés, intención o compromiso), plazo, estado y dónde está la constancia. Cada conversación relevante termina con un correo breve de resumen que confirma lo acordado: «Quedamos en que envías el índice el día quince y yo confirmo en diez días si pasa al comité».
+Ayuda pensar la hoja desde quien la recibe. Quiere saber tres cosas: cuánto vendió, cuánto ganó y cuándo le pagan. Ponlas arriba, en lenguaje llano, y el detalle debajo. Si usas siglas o términos técnicos, explícalos la primera vez. Envía un formato que se pueda conservar y comparar entre periodos, con las mismas columnas en el mismo orden.
 
-No anotes opiniones sobre la persona ni datos íntimos. El registro puede ser leído por quien lo sustituya y, en muchos lugares, la persona afectada puede pedir conocer los datos que guardas sobre ella. Limita el acceso, define cuánto tiempo se conserva y borra lo que ya no hace falta, según la norma aplicable.
+Y prevé la conversación difícil: el primer año, muchas liquidaciones no traen pago. Anunciarlo al firmar, con un ejemplo, evita que el autor lo descubra como una sorpresa. Una autora que entiende por qué no cobra hoy y cuándo podría cobrar es una autora que vuelve a confiar.
 
-Revisa el registro antes de cada contacto. Nada deteriora más una relación que preguntar a un autor por algo que él ya te contó tres veces, salvo quizá ofrecerle de nuevo algo que la casa ya le negó.
+### Retenciones de impuestos en el pago
 
-### Señales de deterioro
+En muchos países, quien paga regalías debe retener una parte del monto como impuesto y entregarla a la autoridad en nombre del autor. La tasa, los casos exentos y los documentos requeridos dependen de la ley aplicable y, cuando el autor vive en otro país, también de los convenios entre ambos. No es algo que debas suponer ni calcular de memoria.
 
-Respuestas más lentas y breves, consultas sobre cláusulas, quejas repetidas sobre lo mismo, silencio ante propuestas. No son pruebas, son señales. Pregunta directamente y con respeto: «¿hay algo de cómo trabajamos que te esté molestando?».
+Lo práctico es que la liquidación muestre tres cifras: la regalía generada a pagar, la retención aplicada con su concepto y el monto neto transferido. Así el autor puede comprobar y usar el certificado que corresponda en su declaración. Si la retención falta en la proyección de caja, habrá un pago adicional al fisco que no estaba previsto. Pide a quien lleve la contabilidad que confirme la tasa y los plazos antes de la primera liquidación de cada autor, y anótalo en el expediente.
 
-![Cuatro cuadrantes que cruzan la importancia de un autor para el catálogo con la fragilidad de la relación para priorizar la atención](../../../assets/diagramas/clases/38-08-2.svg)
+### Cuando el autor es también de otro país
 
-El cuadro sirve para repartir el tiempo de la dirección cuando no alcanza. Central y frágil pide acción; central y estable pide no descuidar. La figura no autoriza a descuidar a quien está en la fila de abajo y simplifica una relación que puede cambiar en semanas.
+Con un autor extranjero, a las retenciones se suman la moneda de pago, el tipo de cambio que se aplica y las comisiones bancarias. El contrato debe decir quién asume esas comisiones y en qué fecha se toma el tipo de cambio. Una diferencia pequeña repetida en varias liquidaciones se nota, y la confianza depende de que ambas partes sepan cómo se calcula. Si vendes derechos a una editorial de otro país, ocurre el camino inverso: el dinero que recibes puede llegar con retención en origen, y debes reflejarlo antes de calcular la parte del autor.
 
-### La relación con quien representa una herencia
+### Obras con más de un autor
 
-Algunas relaciones continúan después de la muerte de un autor, con sus herederos o con quien administra sus derechos. Cambian las personas y las prioridades: la familia puede no conocer el oficio, tener desacuerdos internos o querer controlar el uso de la obra. Averigua quién tiene autoridad para decidir, pide que se acredite según la norma aplicable y no des por hecho que la persona que conoces puede firmar por todos.
+En una obra con texto de una persona e ilustraciones de otra, o una antología con varios, la regalía puede repartirse en porcentajes o pagarse por separado a cada quien. Cada acuerdo necesita su propia cuenta: un anticipo de uno no debe compensarse con las ventas de otro. Una antología puede pagar honorarios fijos a cada colaborador en lugar de regalías, lo que simplifica la administración pero elimina la participación en el éxito. La elección es legítima si se explica.
 
-Trata la obra con especial cuidado: cambios de texto, portada, textos inéditos o nuevas ediciones pueden requerir autorización y despertar sensibilidades. Explica lo que haces y por qué, con tiempo. La duración de los derechos y su transmisión dependen de la ley de cada país y exigen asesoría.
+### Guardar el expediente de cada obra
 
-### El autor que da más trabajo
+Cada título debería tener un expediente con el contrato firmado y sus anexos, las fechas de pago del anticipo, los informes de ventas y devoluciones, cada liquidación enviada y la correspondencia relevante sobre cifras. Parece burocracia hasta que alguien pregunta por una venta de hace tres años o cambia la persona que llevaba las cuentas. Con el expediente, quien llega puede rehacer cualquier cálculo; sin él, hay que confiar en la memoria.
 
-Hay autores que llaman a diario, discuten cada corrección y esperan respuesta inmediata. Atender sin límites premia la insistencia y quita horas a quien no insiste. Acuerda con respeto un marco: canal, plazo de respuesta, quién contesta y cuántas rondas de revisión incluye el calendario. Explícalo como una forma de cuidar su libro, y cúmplelo tú primero.
+Anota además las decisiones que no están en el contrato: que se acordó no retener reserva en las ventas directas, que un descuento especial se aplicó con conocimiento del autor, que se movió una fecha de liquidación. Cada acuerdo verbal que afecta un pago conviene confirmarlo por escrito, aunque sea en un mensaje breve, porque la memoria de las dos partes suele diferir justo en los detalles que cuestan dinero.
 
-Si la conducta incluye insultos, amenazas o acoso a alguien del equipo, la relación comercial no justifica tolerarlo. La gerencia debe intervenir, proteger a la persona y, si es necesario, limitar el trato o terminarlo con la asesoría que corresponda.
+### El momento de cerrar una obra
 
-### Terminar bien una relación
+Cuando un título deja de venderse, la cuenta no desaparece sola. Puede quedar anticipo sin recuperar, reserva sin liberar y ejemplares en almacén. Decide con fecha qué se hace con cada cosa: liberar la reserva, reconocer la pérdida del anticipo según tus criterios contables, ofrecer al autor las existencias y revisar si los derechos le vuelven según el contrato. Comunica la decisión con la última liquidación, con cifras finales, para que nadie quede esperando un pago que no llegará.
 
-No todas las relaciones duran. Un autor cambia de casa, la estrategia abandona un género o la confianza se rompe sin remedio. Cerrar bien es parte de la gestión. Revisa qué contratos siguen vigentes, qué obligaciones quedan para cada parte, qué pasará con las existencias y los derechos y cuándo llegarán las próximas liquidaciones. Entrega lo que corresponde sin usar los plazos como castigo.
+### Lo que una fórmula no resuelve
 
-Decide quién comunica y qué se dirá fuera, idealmente de acuerdo con la persona. Evita explicaciones que la dejen mal ante librerías o colegas. Al equipo dale la información necesaria para atender consultas, sin comentarios sobre lo ocurrido. Unos meses después, una nota en el registro sobre lo que la casa aprendería para la próxima relación es más útil que la discusión sobre quién tuvo razón.
+Una hoja bien armada calcula sin error lo que le pidas, incluso si la regla que escribiste no es la del contrato. Antes de automatizar, rehaz a mano una liquidación completa con el texto del acuerdo delante y compara. Vuelve a hacerlo cuando cambie un contrato, un canal o un formato. Y pide que otra persona revise una muestra: quien escribió las fórmulas tiende a leer lo que quiso decir y no lo que dice la celda. Si hay una diferencia, la solución correcta está en el contrato, no en la hoja.
 
-### Un mismo estándar mínimo para todos
+### Antes de firmar el siguiente anticipo
 
-La atención especial a unos pocos convive mal con el descuido de los demás. Define un piso común: plazo máximo para contestar un correo, liquidación en la fecha pactada con la misma hoja explicativa, aviso antes de cualquier cambio que afecte la obra y una persona de contacto identificada. Sobre ese piso se suman las reuniones, la planificación y el tiempo de dirección para quienes son centrales. Si el equipo no puede cumplir el mínimo, el problema es de capacidad o de tamaño del catálogo, y la gerencia debe decirlo antes de ofrecer atenciones extraordinarias a nadie. Comprueba ese mínimo con una muestra cada cierto tiempo: elige al azar unos pocos autores que no estén en la lista y mira cuánto tardó la última respuesta que recibieron y si su liquidación llegó en fecha.
+Vuelve a mirar tres cosas: cuánto está pendiente de recuperar en toda la cartera, qué meses de la caja se verán afectados por el nuevo pago y cuántos ejemplares tendría que vender el libro para cubrirlo. Si las tres respuestas caben en el plan, firma con la confianza de saber lo que arriesgas. Si alguna no cabe, propón otra estructura antes de decir que sí: hitos más repartidos, un monto menor con mejor escala o una fecha posterior.
 
-### Ética de la cercanía
-
-Aceptar regalos, deber favores o mezclar amistad y negociación puede torcer decisiones. Declara los vínculos cercanos cuando participes en una decisión. Cuida la confidencialidad: lo que un autor cuenta sobre su salud o su economía no es material de reunión. Los datos personales requieren base legal y protección.
-
-No presiones con la lealtad para pagar menos. La relación larga debe reflejarse también en condiciones que la persona pueda sostener.
+Explica esa conversación al autor como una forma de cuidar la relación. Un anticipo que la casa puede pagar a tiempo vale más que uno grande que después se retrasa o se discute.
 
 ## Ejemplo guiado
 
-### Caso 1: Rosa y la liquidación
+### Caso 1: la liquidación de Lucía Ferrer
 
-Ficticio. Rosa escribe: «Vendieron trescientos ejemplares y no me pagan nada. ¿Me están engañando?». La editora, a punto de contestar con una frase defensiva, pide el extracto.
+El caso es ficticio. Tomás prepara la primera liquidación del ensayo.
 
-El anticipo fue de mil doscientos. La regalía, en este ejemplo, dos por ejemplar neto. Se enviaron trescientos, volvieron cuarenta: netos doscientos sesenta, es decir quinientos veinte generados. Queda anticipo sin compensar de seiscientos ochenta.
+**Paso 1, reunir datos.** Informe de distribuidora: 800 colocados, 100 devueltos. Ventas directas: ninguna en el periodo. Contrato: 10 % sobre precio de tapa, reserva del 20 % sobre netas, anticipo de 900 pagado en dos partes, liquidación semestral.
 
-Respuesta de muestra, inventada: «Rosa, gracias por preguntar. Te adjunto el detalle. Vendimos doscientos sesenta ejemplares netos: enviamos trescientos y las librerías devolvieron cuarenta. Eso genera quinientos veinte de regalías, que se descuentan del anticipo de mil doscientos que ya recibiste. Faltan seiscientos ochenta antes de un nuevo pago. ¿Quieres que lo veamos en una llamada el jueves?».
+**Paso 2, calcular.** Netas 700, reserva 140, pagables 560, regalía 672.
 
-Antes, el extracto era una tabla sin explicación. Después, muestra el cálculo y no deja sospechas. Inés añade a la rutina una hoja explicativa que acompaña cada liquidación.
+**Paso 3, compensar.** 672 contra 900: pendiente 228, pago 0.
 
-### Caso 2: el manuscrito de Julián
+**Paso 4, escribir la nota.** Explica en tres frases y da la fecha de la siguiente.
 
-Ficticio. Julián entrega un borrador con dos capítulos sólidos y tres que son columnas pegadas sin hilo. Quiere salir en tres meses.
+**Paso 5, anotar en caja.** No hay salida. La próxima liquidación se estima entre 0 y 200 según ventas.
 
-Mala respuesta: «Está muy bien, solo ajustes». Respuesta preparada: «Los capítulos uno y dos sostienen una tesis clara. Del tres al cinco leo tres columnas distintas y no veo cómo llevan a tu conclusión. Para publicar necesitamos un hilo común: te propongo reunirnos, acordar la estructura y revisar en dos entregas. Con eso, la fecha realista es en ocho meses. Si necesitas que salga antes, podemos hablar de un libro más corto con los dos capítulos».
+Lucía pregunta por qué no cobra si se vendieron 700. Tomás le muestra los números: el anticipo ya adelantó 900 de lo que habría generado, y 672 todavía no lo cubre. Antes de la liquidación, ella había entendido que el anticipo era un pago aparte; ahora ve la cuenta completa. Tomás anota que el contrato nuevo llevará un ejemplo numérico.
 
-Julián se molesta y luego elige el libro corto. La clave fue ofrecer opciones reales y no ocultar el costo en el calendario.
+### Caso 2: el anticipo que no se recupera
 
-### Caso 3: el plan para Inés Ferreyra
+Una novela, también ficticia, recibió 2.000 um de anticipo con regalía de 1,40 por ejemplar. Vendió 600 en dos años: regalía 840. Quedan 1.160 um sin recuperar. La editorial no los pide de vuelta, porque el contrato no lo prevé y la autora cumplió. En su contabilidad reconoce la pérdida y en la ficha de viabilidad revisa el supuesto: se esperaban 1.500. Decide que los anticipos futuros no superen las regalías del escenario prudente para autores sin historial, salvo decisión escrita de Inés.
 
-El plan incluye: reunión anual en marzo; aviso de liquidación con explicación en junio y diciembre; contacto en hitos del libro en curso; una segunda persona presentada en abril; riesgo anotado, dependencia de una sola editora; compromiso escrito, revisar en septiembre la posibilidad de una traducción, sin prometer que ocurrirá.
+### Caso 3: el error que se corrige a tiempo
 
-### Caso 4: el aviso de un cambio de editora
+Al preparar la segunda liquidación, Tomás descubre que en la primera contó como colocados 820 ejemplares, cuando el informe de la distribuidora decía 800; los 20 adicionales eran muestras de prensa. La primera liquidación real habría sido la que se calculó con 800, pero la que se envió usaba 820: netas 720, reserva 144, pagables 576, regalía 691,20 y saldo 208,80.
 
-Ficticio. La editora de Inés Ferreyra acepta otro trabajo. En lugar de dejar que se entere por un correo automático, la gerencia organiza una llamada de tres. La editora saliente cuenta qué ha quedado pendiente, presenta a quien la sustituirá y menciona lo que sabe de cómo trabaja la autora, con su permiso. La gerente confirma que las condiciones pactadas no cambian y que ella responde por las decisiones de dinero.
+No espera a la siguiente sin decir nada. Escribe a Lucía, explica la diferencia, adjunta la versión corregida, con netas 700 y saldo 228, y dice que el pago de este periodo se calculará con las cifras correctas. Como el error había favorecido el saldo pero no produjo ningún pago, no hay dinero que devolver. Añade a la hoja un control: la suma de colocados, cortesías y existencias debe cuadrar con la tirada antes de cerrar cualquier liquidación.
 
-Después envían un resumen con los compromisos abiertos: índice del nuevo libro para mayo, revisión de la posibilidad de traducción en septiembre y liquidación de junio. La autora añade un punto que nadie tenía anotado: se le había sugerido organizar una presentación en su ciudad. No estaba escrito, así que la gerencia dice que no lo puede confirmar todavía y fija una fecha para responder. La llamada dura media hora y evita meses de malentendidos.
+Para preparar la siguiente liquidación, anota al terminar cada periodo qué dato tardó en llegar, qué pregunta te hizo el autor y qué celda tuviste que corregir. Esa lista es corta y vale mucho: suele señalar el punto exacto donde el proceso falla, como un informe de distribuidora que llega con diferente formato cada vez o una venta directa que nadie registra en el momento. Corregir la causa una vez evita repetir el mismo arreglo en cada liquidación.
 
 ## Práctica
 
-### Taller: tu plan de tres autores
+### Taller: un modelo de liquidación
 
-**Materiales.** Tres perfiles, contratos o resumen de sus condiciones, historial de contactos y una liquidación de ejemplo.
+**Materiales.** Hoja de cálculo, un contrato ficticio con tasa, base, reserva, plazo y anticipo, y datos de ventas y devoluciones de dos periodos.
 
-**Paso 1, 30 minutos.** Explica en `autores-criterios.md` por qué son clave.
+**Tiempo.** Unos 90 minutos.
 
-**Paso 2, 40 minutos.** Anota para cada uno ventas, pendientes, promesas hechas y quién las hizo.
+1. **Contrato (10 min).** Escribe las reglas en una tabla: tasa, base, reserva, anticipo, plazo.
+2. **Datos (10 min).** Colocados, devueltos y ventas directas de dos periodos.
+3. **Cálculo (30 min).** Construye las dos liquidaciones con fórmulas.
+4. **Comprobación (10 min).** Verifica que el total pagado coincide con la regalía acumulada menos la reserva.
+5. **Nota (15 min).** Redacta la explicación en lenguaje corriente.
+6. **Caja (15 min).** Sitúa anticipos y pagos en la proyección de doce meses.
 
-**Paso 3, 30 minutos.** Diseña calendario de doce meses.
+**Entregables.** `liquidacion.md` con las tablas y la nota, y `liquidacion.csv` con las fórmulas.
 
-**Paso 4, 30 minutos.** Escribe una explicación clara de liquidación.
+### Prueba con lector
 
-**Paso 5, 40 minutos.** Redacta la conversación difícil para uno.
+Da la nota a alguien que no conozca el término «reserva» y pídele que explique cuánto cobra el autor y por qué. Si no puede, reescribe.
 
-**Paso 6, 30 minutos.** Evalúa riesgos, ubica en la figura y define acciones. Integra en `plan-autores-clave.md`.
-
-Para terminar el taller, entrega el plan a alguien que no conozca a los autores y pídele que te diga qué haría la próxima semana con cada uno. Si no sabe responder, faltan fechas, responsables o el motivo del contacto. Corrige y vuelve a probar con una sola persona de la lista.
-
-Revisa además el calendario completo de doce meses: cuenta cuántos contactos caen en el mes de más trabajo del equipo y desplaza los que no tengan una razón para estar allí. Un plan que coincide con los cierres se incumplirá, y ese incumplimiento se notará justo en las relaciones que querías cuidar.
-
-### Ejercicio de control del taller
-
-Toma tres compromisos del plan y comprueba su origen: dónde consta, quién tenía autoridad para asumirlo y qué pasa si no se cumple. Si alguno solo existe en la memoria de una persona, confírmalo por escrito con el autor antes de darlo por válido. Si fue asumido por quien no podía hacerlo, habla con quien sí puede y explica al autor la situación con honradez y una fecha de respuesta.
-
-Guarda además una copia fechada de la primera versión del plan. Compararla con la que tengas un año después mostrará qué riesgos acertaste, cuáles no viste venir y qué contactos existían solo sobre el papel.
+Antes de dar la práctica por terminada, compara tu liquidación con las reglas que escribiste al principio y señala cada línea con la cláusula ficticia que la justifica. Si una cifra no tiene regla que la respalde, falta una decisión en el contrato o sobra un cálculo, y en ambos casos conviene saberlo antes de enviar nada a una persona real.
 
 ## Ejercicios
 
-### 1. Interés o compromiso
+### 1. Recuperación
 
-Reescribe cinco frases ambiguas. **Criterio de aceptación:** cada una dice en qué nivel está. **Pista:** ¿quién falta por aprobar?
+Anticipo 1.200, regalía 1,50. ¿Cuántos ejemplares recuperan el anticipo?
 
-### 2. Explicar un anticipo
+**Criterio:** con unidades. **Solución comentada:** 800.
 
-Explica en cinco frases por qué no hay pago aún. **Criterio:** cifras consistentes y sin jerga. **Solución comentada:** anticipo, regalías generadas, saldo y cuándo se revisa.
+### 2. Base
 
-### 3. Segunda persona
+Precio 16, neto 7,20, tasa 10 %. Compara la regalía sobre cada base.
 
-Planifica cómo presentar a la suplente. **Criterio:** sin alarmar y con función clara. **Pista:** preséntalo como respaldo.
+**Criterio:** dos montos y la diferencia. **Solución comentada:** 1,60 y 0,72; 0,88 de diferencia por ejemplar.
 
-### 4. Señales
+### 3. Liquidación
 
-Describe tres señales de deterioro y la acción. **Criterio:** observables. **Solución comentada:** respuestas tardías se preguntan, no se interpretan.
+Colocados 500, devueltos 50, reserva 20 % sobre netas, regalía 1 um, anticipo 300. Calcula pago y saldo.
 
-### 5. Confidencialidad
+**Criterio:** tabla por pasos. **Solución comentada:** netas 450; reserva 90; pagables 360; regalía 360; recupera 300; pago 60.
 
-Un autor cuenta un problema personal. Decide qué registras. **Criterio:** mínimo necesario, con permiso y acceso limitado.
+### 4. Segundo periodo
 
-### 6. Decir no
+Con lo anterior, segundo periodo: colocados 100, devueltos 30, reserva 20 %. Calcula el pago.
 
-Rechaza una petición de campaña imposible. **Criterio:** razón, alternativa y fecha.
+**Criterio:** libera la reserva anterior. **Solución comentada:** netas 70; reserva 14; pagables 70 − 14 + 90 = 146; pago 146.
+
+### 5. Explicar
+
+Escribe en cuatro frases a una autora por qué no hay pago.
+
+**Criterio:** cifras y fecha de la próxima liquidación. **Pista:** empieza por las ventas, no por el anticipo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Solo se habla en las crisis | Sin calendario | Contactos previstos con propósito |
-| Promesas que nadie recuerda | Acuerdos verbales | Resumen escrito y registro |
-| Liquidaciones que generan sospecha | Cifras sin explicación | Hoja clara y canal de preguntas |
-| Se publica un texto flojo | Miedo a perder al autor | Conversación con opciones y plazo |
-| La relación se va con la editora | Vínculo único | Suplente y memoria compartida |
-| Autor sorprendido por cambios | Aviso tardío | Informar primero |
-| Trato desigual visible | Criterios no escritos | Explicar prioridades y respetar mínimos |
+| Pagos sobre libros devueltos | No se retiene ni se ajusta | Aplicar la reserva pactada |
+| Reserva que nunca se libera | Sin plazo en la práctica | Liberarla según contrato y mostrarlo |
+| Anticipo tratado como gasto ya perdido | Confusión contable | Registrarlo como saldo a recuperar |
+| Anticipos según entusiasmo | No se comparan con ventas | Comparar con escenario prudente |
+| Liquidaciones ilegibles | Se envía la hoja interna | Añadir nota en lenguaje corriente |
+| Base cambiada sin aviso | Malentendido del contrato | Aplicar la base escrita y explicarla |
 
-El peor es la promesa dicha con entusiasmo y olvidada. Cuesta poco escribirla y mucho reparar su incumplimiento. El segundo, la liquidación que no se entiende: la desconfianza económica contamina todo lo demás.
+El error más dañino es el de la reserva sin liberar, porque el autor no tiene forma de saber que esperan dinero suyo. Anota la fecha de liberación en el calendario.
 
 ## Autoevaluación
 
-1. ¿Por qué un autor clave no es igual a un autor superventas?
+**1. ¿El anticipo se devuelve si el libro vende poco?**
 
 <details><summary>Respuesta</summary>
 
-Porque puede ser central por identidad, colección, relaciones o proyecto, además de ventas.
+En la práctica frecuente no, si el autor cumplió, pero depende del contrato y de la ley aplicable. No lo supongas.
 
 </details>
 
-2. Distingue interés, intención y compromiso.
+**2. ¿Por qué se retiene una reserva?**
 
 <details><summary>Respuesta</summary>
 
-Interés invita a proponer; intención depende de condiciones y aprobación; compromiso está pactado por escrito.
+Porque parte de lo colocado puede volver, y evita pagar regalías por ventas que no se concretaron.
 
 </details>
 
-3. ¿Qué debe explicar una liquidación?
+**3. ¿Qué es recuperar el anticipo?**
 
 <details><summary>Respuesta</summary>
 
-Ventas, devoluciones, base de cálculo, anticipo compensado, reservas si las hay y pago.
+Compensar las regalías generadas contra lo ya pagado hasta igualarlo; recién después hay pagos nuevos.
 
 </details>
 
-4. ¿Cómo dices que un texto no está listo?
+**4. ¿Cuándo afecta el anticipo a la caja y cuándo al resultado?**
 
 <details><summary>Respuesta</summary>
 
-Con lo que funciona, los problemas principales, lo necesario, apoyo, plazo y efecto en el calendario.
+A la caja, cuando se paga. Al resultado, a medida que se consume con ventas o cuando se reconoce que no se recuperará, según las normas contables aplicables.
 
 </details>
 
-5. ¿Qué riesgo tiene una relación que vive en una sola persona?
+**5. ¿Cómo compruebas dos liquidaciones seguidas?**
 
 <details><summary>Respuesta</summary>
 
-Perder memoria y continuidad si esa persona no está.
+Sumando las netas, restando la reserva vigente y multiplicando por la tasa: debe igualar anticipo más pagos.
 
 </details>
 
-6. ¿Puedes prometer una traducción?
+**6. ¿Qué diferencia hay entre el punto de recuperación y el de equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-No el resultado; sí las gestiones concretas que harás.
+El de recuperación solo mide cuándo las regalías cubren el anticipo; el de equilibrio incluye todos los costos del título.
 
 </details>
 
-7. ¿Qué haces ante un cambio de editora?
+**7. ¿Qué debe decir un contrato sobre la reserva?**
 
 <details><summary>Respuesta</summary>
 
-Avisar pronto, presentar contacto, traspasar compromisos y explicar lo que cambia.
+El porcentaje, la base sobre la que se calcula y el plazo de liberación.
+
+</details>
+
+**8. ¿Cómo tratas los ingresos de una licencia?**
+
+<details><summary>Respuesta</summary>
+
+Se muestran aparte, con el reparto pactado y la fecha de cobro, sin mezclarlos con ventas de ejemplares.
 
 </details>
 
@@ -383,86 +383,77 @@ Avisar pronto, presentar contacto, traspasar compromisos y explicar lo que cambi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Autor clave | key author | Autor de peso especial para el catálogo |
-| Calendario de contacto | contact plan | Momentos previstos de comunicación |
-| Liquidación de regalías | royalty statement | Informe de ventas y cálculo de pago |
-| Anticipo | advance | Pago a cuenta que suele compensarse con regalías |
-| Reserva por devoluciones | reserve against returns | Parte retenida si el contrato lo permite |
-| Opción | option clause | Derecho preferente sobre obra futura según contrato |
-| Expectativa | expectation | Lo que una parte espera que ocurra |
-| Suplente | deputy contact | Segunda persona de referencia |
+| Regalía | royalty | Participación del autor en las ventas según contrato. |
+| Anticipo | advance | Pago previo a cuenta de regalías futuras. |
+| Recuperación | earn out | Cubrir el anticipo con las regalías generadas. |
+| Reserva por devoluciones | reserve against returns | Retención temporal por ventas que podrían volver. |
+| Liquidación | royalty statement | Estado de cuenta periódico al autor. |
+| Base de cálculo | royalty base | Importe sobre el que se aplica la tasa. |
+| Escala | escalator | Subida de tasa al superar niveles de venta. |
+| Licencia | license | Permiso para que un tercero explote un derecho. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `plan-autores-clave.md`, con calendario, compromisos y riesgos de tres autores.
+El artefacto es `liquidacion.md`: modelo de liquidación con anticipo, ventas, devoluciones y saldo para un autor.
 
 Lista de verificación:
 
-- Criterios para considerar clave.
-- Calendario con propósito en cada contacto.
-- Compromisos separados de intereses, con responsable.
-- Explicación de liquidación comprensible.
-- Riesgos y señales con acciones.
-- Suplencia y registro compartido.
-- Cuidado de datos personales.
+- Reglas contractuales escritas.
+- Ventas, devoluciones y reserva por periodo.
+- Anticipo pagado, recuperado y pendiente.
+- Dos periodos con comprobación acumulada.
+- Nota comprensible y efecto en caja.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de nombres y buenos deseos |
-| Suficiente | Calendario, compromisos y riesgos claros |
-| Sólido | Además, conversaciones preparadas, suplencia y datos protegidos |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cálculo | Faltan devoluciones | Correcto en dos periodos | Comprobación acumulada |
+| Claridad | Solo cifras | Nota con explicación | Lector ajeno la entiende |
+| Riesgo | No se analiza | Compara anticipo y ventas | Regla de anticipos escrita |
 
 ## Límites
 
-Las regalías, opciones, rescisiones y datos personales dependen del contrato y la ley; esto no es asesoría legal. Las costumbres de comunicación cambian con culturas y con la forma de representación: si hay agente, respeta los cauces acordados.
+Esta clase no redacta cláusulas ni determina derechos: la cesión, la base, los plazos, la compensación cruzada y la entrega dependen del contrato y la ley aplicable, y conviene revisarlos con un profesional. Las prácticas varían entre países y sectores, por ejemplo en la existencia de devoluciones.
 
-No uses IA con correos o datos sensibles de autores sin autorización. Si ayuda a redactar, revisa tono y hechos y declara el uso cuando corresponda.
+El tratamiento contable de anticipos y regalías depende de las normas de cada jurisdicción. La norma internacional NIIF 15 establece un modelo para reconocer ingresos de contratos con clientes para quienes la aplican; no la uses para decidir sin asesoría cómo registrar tu casa.
 
-Ofrece materiales accesibles y formas de reunión que la persona pueda usar.
+Sobre ética: paga en las fechas pactadas, informa los errores y no escondas ventas. Sobre datos personales: las liquidaciones contienen información sensible del autor; restringe su acceso. Sobre inteligencia artificial: no subas contratos ni datos a servicios sin permiso, y declara su uso.
 
-### Preguntas frecuentes
+### ¿Puedo compensar regalías entre libros del mismo autor?
 
-**¿Puedo ser amigo de un autor?** Sí, con cuidado de separar la decisión y declarar el vínculo cuando importe.
+Solo si el contrato lo permite expresamente y conforme a la ley aplicable. Explica al autor el efecto antes de firmar.
 
-**¿Qué hago si el autor quiere irse?** Escuchar, revisar contrato, ofrecer lo que sea realista y facilitar una salida respetuosa.
+### ¿Qué hago si la distribuidora informa tarde?
 
-**¿Cuántos autores clave puede atender la dirección?** Los que pueda atender de verdad con contactos cumplidos. Si la lista no cabe en la agenda, repártela entre gerencia y edición, con el papel de cada una escrito, o reconoce que no todos son clave.
+Envía la liquidación con cifras marcadas como provisionales, explica la causa y corrige en cuanto llegue el informe. No retrases sin avisar.
 
-**¿Debo compartir las ventas de otros libros del catálogo?** No. Puedes hablar de tendencias generales sin revelar cifras ajenas. La confianza de cada autor incluye saber que las suyas tampoco se comentan con terceros.
+### ¿Puedo ofrecer una liquidación anual en lugar de semestral?
 
-**¿Qué hago si el autor habla mal de la casa en público?** No respondas en caliente. Revisa los hechos, contacta en privado, escucha y corrige lo que esté mal. Si hay afirmaciones falsas con daño serio, consulta a asesoría antes de cualquier respuesta pública.
+El plazo es parte del acuerdo. Una liquidación anual reduce trabajo administrativo, pero alarga la espera del autor y puede tensar la relación. Si ofreces un plazo más largo, compensa con informes parciales claros o con anticipos más repartidos, y respeta lo que diga la ley aplicable sobre periodos mínimos de rendición.
 
-**¿Conviene hacer regalos o invitaciones a los autores clave?** Pueden ser gestos cordiales si son modestos, transparentes y no sustituyen condiciones justas. Revisa las reglas de la organización y las leyes aplicables, sobre todo cuando el autor trabaja en una institución pública que limita lo que puede aceptar.
+### ¿Cómo presento un periodo sin ventas?
 
-**¿Y si no tengo historial de conversaciones?** Empieza con lo que consta en contratos y correos, pregunta a quienes trataron al autor y confirma con él los puntos que sigan abiertos. No des por cierto un recuerdo de tercera mano.
-
-**¿Cómo responder a una oferta que un autor dice tener de otra casa?** Sin presionar y sin improvisar. Pide el plazo real, revisa lo que puedes ofrecer dentro de tus límites y di la verdad sobre lo que no alcanzas. Si decide irse, despídelo con respeto y cumple lo pendiente. La negociación de condiciones tiene su propia preparación.
-
-**¿Cómo tratar a los coautores?** Cada uno es parte del acuerdo y necesita información y liquidación según lo pactado. Acuerden desde el inicio quién recibe las consultas sobre el texto, cómo se decide cuando discrepan y qué pasa si uno abandona. No supongas que hablar con quien contesta más rápido equivale a haber informado a todos.
-
-**¿Con qué frecuencia debo revisar el plan de relación?** Una revisión breve cada trimestre permite ver qué contactos se cumplieron, qué compromisos vencen y qué riesgos cambiaron. Una revisión más amplia al año decide quién sigue en la lista y con qué dedicación. Si ocurre un hecho importante, como un cambio de editora, una disputa o una oferta externa, actualiza el plan en ese momento y anota la fecha, para que quien lo consulte sepa si está viendo información vigente.
+Envía igualmente la hoja, con ceros, el saldo pendiente del anticipo y la reserva si la hay. El silencio parece olvido y obliga al autor a preguntar; un estado breve muestra que la cuenta sigue viva y evita que pequeñas dudas crezcan.
 
 ## Fuentes
 
-- Gill Davies, *Book Commissioning and Acquisition*. Respalda la relación entre editor y autor. (sugerida, no consultada en esta versión)
-- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda el funcionamiento de anticipos y regalías. (sugerida, no consultada en esta versión)
-- Lynette Owen, *Selling Rights*. Respalda la planificación de derechos y licencias. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI). Respalda el marco general de derechos de autor y contratos. (sugerida, no consultada en esta versión)
-- The Authors Guild, orientaciones sobre contratos para autores. Respalda la perspectiva del autor sobre condiciones. (sugerida, no consultada en esta versión)
+- IFRS Foundation, NIIF 15 Ingresos de actividades ordinarias procedentes de contratos con clientes, https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/. Qué respalda: que el ingreso se reconoce al transferir bienes o servicios comprometidos, por el importe esperado, incluyendo estimar importes variables (oficial, consultada el 2026-12-26).
+- Organización Mundial de la Propiedad Intelectual, página del Convenio de Berna, https://www.wipo.int/treaties/en/ip/berne/. Qué respalda: que los autores tienen derechos sobre el uso de sus obras, con niveles mínimos de protección entre países parte (oficial, consultada el 2026-12-26).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: el papel de los anticipos en la competencia por obras y su riesgo (sugerida, no consultada en esta versión).
+- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: regalías y economía del autor (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Contrato de edición, Anticipos, regalías y liquidaciones y Anticipos y regalías: impacto financiero. Se relaciona con Sucesión, continuidad y gestión del conocimiento.
+Se apoya en Precio de venta y márgenes para la base de la regalía y en Flujo de caja editorial para el efecto de los pagos. La mirada del autor está en Autor profesional y negocio. Las devoluciones se tratan a fondo en Gestión de inventario y devoluciones, y los contratos con terceros, en Alianzas, coediciones y distribución.
 
-Cuidar la relación no evita negociar. En Negociación con autores, agentes y distribuidores aprenderás a preparar intereses, alternativas y concesiones.
+El siguiente paso es Presupuesto anual, donde anticipos, regalías, costos e ingresos se juntan en un solo plan con reservas y revisiones trimestrales.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.07](../../38/07/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.09 →](../../38/09/README.md)**
+**[← Clase 38.07](../../38/07/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.09 →](../../38/09/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

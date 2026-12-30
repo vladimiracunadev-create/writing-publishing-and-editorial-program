@@ -83,14 +83,14 @@ El rol importa porque la conversación crítica sostiene el valor simbólico de 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 43 · Crítica y teoría literaria](../classes/43/01/README.md)** (clases 43.01–43.18)
-  - [43.01 · Qué es la crítica literaria](../classes/43/01/README.md)
-  - [43.04 · Narratología](../classes/43/04/README.md)
-  - [43.06 · Hermenéutica y recepción](../classes/43/06/README.md)
-  - [43.12 · Literatura comparada](../classes/43/12/README.md)
-  - [43.16 · Escribir una reseña](../classes/43/16/README.md)
-  - [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md)
-  - [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md)
+- **[Parte 44 · Crítica y teoría literaria](../classes/44/01/README.md)** (clases 44.01–44.18)
+  - [44.01 · Qué es la crítica literaria](../classes/44/01/README.md)
+  - [44.04 · Narratología](../classes/44/04/README.md)
+  - [44.06 · Hermenéutica y recepción](../classes/44/06/README.md)
+  - [44.12 · Literatura comparada](../classes/44/12/README.md)
+  - [44.16 · Escribir una reseña](../classes/44/16/README.md)
+  - [44.17 · Escribir un ensayo crítico](../classes/44/17/README.md)
+  - [44.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/44/18/README.md)
 - **[Parte 05 · Lectura crítica y comprensión](../classes/05/01/README.md)** (clases 05.01–05.22)
   - [05.06 · Lectura de textos argumentativos](../classes/05/06/README.md)
   - [05.07 · Detectar sesgos y posicionamiento del autor](../classes/05/07/README.md)

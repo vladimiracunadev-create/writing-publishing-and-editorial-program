@@ -1,336 +1,362 @@
 <div align="center">
 
-# 📗 Clase 32.15 — Pipeline multiagente + humano
+# 📗 Clase 32.15 — Traducción asistida (TAO) y memorias de traducción
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 15 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 15 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.14](../../32/14/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.16 →](../../32/16/README.md)**
+**[← Clase 32.14](../../32/14/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.16 →](../../32/16/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-En Agentes editoriales definiste un solo puesto: su tarea, sus herramientas, sus permisos y sus puntos de aprobación. Ahora vas a unir varios puestos, unos ocupados por herramientas y otros por personas, en una línea de trabajo que lleva un texto desde el encargo hasta la publicación. Traes también de Alucinaciones y fact-checking el hábito de cotejar cada dato y de Corrección asistida el de aceptar o rechazar cada sugerencia con un motivo.
+De Traducir no ficción y textos técnicos traes el glosario terminológico con fuentes y la idea de que la exactitud y la coherencia mandan cuando el lector va a actuar con el texto. De Revisión de traducción y cotejo traes la distinción entre error, preferencia y falta de coherencia. De Tipografía multilingüe y codificación Unicode, la conciencia de que un archivo puede corromper caracteres sin avisar. En esta clase aprendes a usar las herramientas que guardan y reutilizan traducciones, sin dejarte llevar por ellas.
 
-El caso conductor es inventado. La editorial de Lucía Ferrer prepara una guía práctica sobre cómo montar un club de lectura en una biblioteca de barrio. Tiene notas de tres entrevistas, un reglamento interno de la biblioteca y ocho semanas. Lucía propone usar herramientas para el borrador y para parte de la corrección. Valeria dibuja en la pizarra cinco cajas con flechas. Mateo mira el dibujo y pregunta: «Si en la página cuarenta dice algo que no es verdad, ¿a quién se le escapó?». Nadie sabe contestar, porque el dibujo tiene flechas pero no tiene nombres ni condiciones para pasar de una caja a otra.
+El caso conductor es el de Nuria Beltrán, personaje inventado. Nuria traduce un manual de jardinería comunitaria que se actualiza cada año. La edición anterior la tradujo otra persona, y ella la tiene en un PDF. La nueva edición repite un sesenta por ciento de las frases, o eso parece a simple vista. Nuria empieza copiando y pegando desde el PDF. Al tercer capítulo descubre que «mulch» aparece como «mantillo», «acolchado» y «cobertura»; que una frase copiada contiene un número que la nueva edición cambió; y que no sabe cuánto trabajo le queda.
 
-Vas a producir un archivo llamado `pipeline.md` con un diagrama de etapas, la ficha de cada una (quién, qué entra, qué sale, con qué criterio se acepta), los controles humanos, la ruta de los rechazos y el registro que deja cada paso. Es el plano de una obra, en el sentido de la construcción: permite discutir el proceso antes de que haya un texto que defender.
+Las herramientas de **traducción asistida**, o TAO, existen para situaciones así. Vas a producir tres archivos: `memoria.tmx` o su equivalente en hoja de cálculo, `glosario.csv` e `informe-repeticiones.md`, construidos a partir de un texto de unas dos mil palabras.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Descomponer un proyecto editorial en etapas con entradas, salidas y responsables definidos.
-2. Escribir criterios de paso que otra persona pueda aplicar sin consultarte.
-3. Elegir entre una disposición en cadena, en paralelo o con coordinador, y justificarlo.
-4. Situar controles humanos con poder real de rechazo y con tiempo para ejercerlo.
-5. Reconocer cómo se diluye la responsabilidad y diseñar contra ello.
-6. Definir qué pasa cuando algo se rechaza y cuándo se abandona la vía automática.
-7. Trazar el registro que permite reconstruir el recorrido de cualquier frase.
+1. Explicar cómo se segmenta un texto y cómo una memoria de traducción propone coincidencias.
+2. Distinguir memoria de traducción, glosario y traducción automática.
+3. Construir una memoria y un glosario a partir de un texto y analizar sus repeticiones.
+4. Decidir cuándo aceptar, adaptar o descartar una coincidencia.
+5. Mantener una memoria limpia, con criterios de depuración y de confidencialidad.
+6. Explicar formatos de intercambio y qué se pierde al pasar de una herramienta a otra.
 
 ## Por qué importa
 
-Una sola herramienta usada con cuidado es fácil de vigilar. Cinco encadenadas no lo son, aunque cada una parezca inofensiva. La primera resume las entrevistas y pierde un «solo si»; la segunda redacta a partir del resumen y convierte la condición en afirmación general; la tercera corrige el estilo y la frase queda impecable; la cuarta comprueba la ortografía. Al final hay un texto pulido que afirma algo que nadie dijo, y ninguna etapa ha hecho nada visiblemente mal.
-
-El riesgo no es solo técnico. Cuando muchas manos tocan un texto, cada una puede suponer que otra miró lo importante. La correctora cree que los datos se verificaron antes; quien verificó cree que miraría la frase final; quien firma ve cuatro casillas marcadas. Este fenómeno existe también en equipos sin ninguna máquina. La automatización lo agrava porque añade eslabones que no dudan en voz alta.
-
-Un pipeline bien diseñado no consiste en poner muchas etapas. Consiste en saber para qué está cada una, qué defecto puede detectar y cuál no, y quién decide cuando dos no están de acuerdo.
+La coherencia es difícil de sostener con la memoria humana. En un texto de cien mil palabras, o en una serie que se actualiza, una decisión tomada en el primer capítulo se olvida. La herramienta recuerda. También ayuda a estimar: cuántas frases son nuevas, cuántas se repiten, cuántas se parecen. Pero la misma virtud puede convertirse en un defecto: si guardas un error, lo propondrá una y otra vez, con la autoridad de lo ya aprobado.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Etapa | Transforma una entrada definida en una salida definida | Sin ello no se sabe qué comprobar |
-| Criterio de paso | Condición que la salida cumple para avanzar | Convierte «se ve bien» en algo verificable |
-| Control humano | Persona con autoridad y tiempo para rechazar | Es donde la responsabilidad se sostiene |
-| Ruta de rechazo | Adónde vuelve lo que falla y cuántas veces | Evita parches al final y bucles sin fin |
-| Propagación de errores | Lo que entra mal se elabora y se disimula | Obliga a verificar temprano |
-| Registro | Huella de versiones y decisiones por etapa | Permite localizar dónde nació un fallo |
+| Segmentación | Divide el texto en unidades comparables | Define qué se puede reutilizar |
+| Coincidencias | Puntúa el parecido con lo guardado | Ahorra trabajo y obliga a revisar |
+| Glosario | Impone términos aprobados | Coherencia entre capítulos y personas |
+| Intercambio | Formatos comunes entre herramientas | Evita quedar atado a un programa |
+| Confidencialidad | La memoria contiene el texto | Contratos y datos en riesgo |
 
 ## La idea, paso a paso
 
-### Qué es un pipeline y qué no es
+### Qué hace una herramienta TAO
 
-Un **pipeline** es una secuencia organizada de etapas en la que la salida de una es la entrada de otra. La palabra viene de la conducción de fluidos, y la metáfora engaña un poco: un texto no es agua que pasa sin cambiar. Cada etapa lo transforma, puede añadir y puede perder.
+Una herramienta de traducción asistida es un entorno donde traduces con ayudas. Importa el documento, lo divide en unidades, te muestra cada una junto a un espacio para la traducción y guarda lo que escribes. Cuando aparece una unidad igual o parecida a algo que ya tradujiste, la sugiere. Además, puede resaltar términos del glosario y avisar de cifras que no coinciden, etiquetas perdidas o frases sin traducir.
 
-Cuando se habla de un pipeline **multiagente** se quiere decir que varias de esas etapas las realizan sistemas automáticos, a veces distintos, a veces el mismo modelo con instrucciones diferentes. Conviene no exagerar lo segundo. Si un modelo redacta y el mismo modelo «revisa como editor exigente», tienes dos pasadas, no dos opiniones independientes. Lo que el modelo no sabe, o da por cierto, probablemente tampoco lo note en la segunda.
+Es importante el orden de las palabras: es la persona quien traduce; la herramienta asiste. No es lo mismo que la **traducción automática**, que genera una propuesta nueva mediante un modelo, aunque muchas herramientas permiten conectar un motor de traducción automática y eso borra la frontera en la pantalla. Más adelante volveremos a esa mezcla.
 
-Un pipeline tampoco es un diagrama. El diagrama es su resumen. Lo que lo constituye son las reglas: qué se entrega, en qué formato, con qué criterio se acepta y quién puede decir que no. Valeria dibujó cajas; faltaba todo lo que va escrito dentro de ellas.
+![Comparación en tres columnas entre memoria de traducción, glosario terminológico y traducción automática, según qué guardan o producen](../../../assets/diagramas/clases/32-15-2.svg)
 
-### La ficha de una etapa
+Las tres columnas importan porque responden a preguntas distintas. La memoria pregunta «¿esto ya se dijo?»; el glosario, «¿cómo se llama aquí esta cosa?»; la traducción automática, «¿cómo podría decirse?». Solo las dos primeras nacen de decisiones humanas. La figura simplifica: una memoria puede contener segmentos que alguien aceptó de un motor sin revisarlos, y entonces su origen es mixto.
 
-Cada etapa se describe con seis datos, y si alguno no se puede rellenar, la etapa no está definida.
+### Preparar el archivo antes de importarlo
 
-**Propósito:** qué añade o qué comprueba, en una frase. «Mejorar el texto» no sirve; «detectar afirmaciones sin fuente» sí. **Entrada:** qué recibe exactamente, con su versión. **Salida:** qué entrega y en qué forma, incluyendo lo que no pudo resolver. **Responsable:** un nombre de persona, también en las etapas automáticas, porque alguien las configura y responde de lo que sale. **Criterio de paso:** la condición para avanzar. **Registro:** qué queda escrito.
+La calidad de lo que sale depende de lo que entra. Un documento que fue convertido desde un PDF suele traer saltos de línea en mitad de las frases, guiones de fin de renglón convertidos en guiones reales y cabeceras repetidas intercaladas en el texto. Si lo importas así, el programa creará segmentos rotos que no coincidirán con nada y que ensuciarán la memoria.
 
-La salida merece una atención especial. Una buena etapa entrega su producto y además sus dudas. El borrador automático de la guía puede marcar con corchetes los puntos en que las notas no daban información. La verificación entrega una tabla con cada afirmación, su fuente y su veredicto. Si las dudas no tienen sitio en el formato, desaparecen, y lo que desaparece en una etapa no lo recupera la siguiente.
+Antes de importar, pide el archivo de origen en el formato en que se editó: el del procesador de textos o el de la maqueta. Si solo tienes un PDF, convierte, limpia y compara página por página antes de traducir. Une las frases partidas, elimina los saltos innecesarios, marca los títulos como títulos y las listas como listas, y confirma que las notas al pie no se hayan mezclado con el cuerpo. Es trabajo aburrido y ahorra horas después.
 
-**Ejemplo.** Etapa de borrador de la guía. Propósito: convertir las notas ordenadas en prosa para personas que coordinan clubes. Entrada: `notas-v2` y el reglamento. Salida: capítulos en borrador, con `[FALTA: ...]` donde no haya material y el nombre de la nota que respalda cada apartado. Responsable: Lucía. Criterio de paso: ningún apartado sin nota de respaldo. Registro: instrucción usada, herramienta, fecha y archivo resultante.
+Las marcas de formato, llamadas a menudo etiquetas, también viajan. Una palabra en cursiva o un enlace aparecen como señales dentro del segmento que debes colocar en la traducción. Si las borras, se pierde el formato; si las pones mal, el archivo puede no abrirse. Revisa la exportación abriendo el documento final, no solo la pantalla de traducción.
 
-**Contraejemplo.** «Etapa IA: genera el libro. Responsable: el sistema.» No dice de qué, no dice cuándo está bien y pone como responsable a algo que no puede responder.
+### La segmentación
 
-### Criterios de paso: la puerta entre etapas
+El programa no trabaja con ideas sino con **segmentos**, casi siempre frases delimitadas por puntuación, títulos, celdas de tabla o elementos de lista. Las reglas de segmentación dicen dónde cortar. Parece trivial y no lo es: un punto después de una abreviatura como «aprox.» puede partir una frase en dos; una lista mal marcada puede unir elementos.
 
-Un **criterio de paso** es la condición que una salida debe cumplir para entrar en la etapa siguiente. Es lo que Mateo echaba en falta. Puede ser de tres tipos.
+La segmentación decide qué se reutiliza. Si una frase cambió una sola palabra, la herramienta aún la reconocerá como parecida; si la edición anterior la segmentó distinto, no la encontrará. Por eso, si vas a alinear una traducción antigua con su original para alimentar una memoria, el primer paso es revisar la segmentación.
 
-Los **mecánicos** se comprueban con una regla: cada capítulo tiene título, todos los `[FALTA]` están resueltos, las referencias de la lista aparecen en el texto. Son baratos y conviene tener muchos. Los de **cotejo** comparan contra una fuente: cada cifra coincide con el documento de origen, cada cita textual está en la grabación o en las notas. Los de **juicio** valoran: la voz es la que la editorial quiere, el orden ayuda a quien va a organizar su primera sesión.
+La segmentación también condiciona la traducción. Traducir frase por frase invita a perder la conexión entre ellas: un pronombre que apunta a la frase anterior, una elipsis, una progresión. Lee el párrafo entero antes de traducir sus segmentos, y relee al final sin segmentos a la vista.
 
-El error frecuente es pedir a un criterio mecánico lo que solo decide el juicio, o al revés. Contar que todos los apartados tienen un ejemplo no dice si los ejemplos sirven. Pedir a una persona que compruebe a ojo que no queda ningún corchete desperdicia su atención en algo que una búsqueda hace mejor.
+### Coincidencias: exactas, difusas y de contexto
 
-Escribe los criterios antes de ver el primer resultado. Si los redactas después, tenderás a describir lo que salió, no lo que necesitabas.
+Cuando aparece un segmento, la herramienta lo compara con los guardados y calcula un porcentaje de parecido. Los nombres varían entre programas, pero la lógica es común: una coincidencia **exacta** tiene el mismo texto; una **difusa** se parece en parte; algunas herramientas distinguen la coincidencia **de contexto**, cuando además coinciden los segmentos vecinos o el identificador del texto.
 
-### El contrato entre dos etapas
+El porcentaje no mide calidad ni riesgo. Mide similitud superficial. «Riegue la planta cada día» y «No riegue la planta cada día» comparten casi todo el texto y significan lo contrario. «La junta directiva aprobó el plan» en un contrato de una asociación y «la junta del grifo» en un manual de fontanería comparten una palabra que no significa lo mismo.
 
-Entre una etapa y la siguiente hay un traspaso, y los traspasos son el lugar donde más cosas se pierden. Conviene tratar cada uno como un pequeño contrato: qué se entrega, en qué formato, con qué nombre de archivo, qué campos son obligatorios y qué se hace si falta alguno.
+![Cuatro cuadrantes que cruzan coincidencia alta o baja con contexto igual o distinto, para saber cuánto revisar la sugerencia](../../../assets/diagramas/clases/32-15-3.svg)
 
-En la guía, el traspaso entre el orden de notas y el borrador podría decir así: un archivo por tema; cada nota empieza con un identificador, la persona que lo dijo y la fecha; las condiciones y excepciones van en la misma nota que la afirmación, nunca separadas; lo que la entrevistada pidió no publicar va en otro archivo que la etapa siguiente no recibe.
+La matriz resume la actitud. La combinación más peligrosa es la de alta coincidencia y contexto distinto: la sugerencia parece tan buena que no se lee. La regla práctica es leer el original completo del segmento y sus vecinos antes de mirar la sugerencia, o al menos antes de confirmarla.
 
-La última cláusula muestra que el contrato también sirve para lo que no debe pasar. Una etapa no puede filtrar, citar ni deformar lo que nunca le llegó. Recortar la entrada a lo necesario es más seguro que pedir a la etapa que ignore una parte.
+Contraejemplo: aceptar en bloque todas las coincidencias exactas sin abrirlas. Es rápido y propaga errores anteriores, cifras cambiadas y términos descartados.
 
-Un traspaso mal definido obliga a la etapa receptora a adivinar. Una persona suele preguntar cuando algo no cuadra. Una etapa automática suele continuar, y produce una salida con el mismo aspecto que las demás. Por eso la primera acción de cada etapa debería ser comprobar la entrada: que esté completa, que sea la versión esperada y que no falten campos. Si la comprobación falla, se devuelve sin trabajar.
+### Cómo leer una sugerencia
 
-**Contraejemplo.** «El borrador está en la carpeta compartida» no es un traspaso. En la carpeta hay tres archivos con nombres parecidos, uno de ellos abierto por otra persona. Quien verifica elige el más reciente, que resulta ser una prueba descartada. Toda su tarde de cotejo se hace sobre un texto que no va a publicarse.
+Conviene un pequeño protocolo para que la sugerencia no mande. Primero, lee el segmento original como si no hubiera propuesta, y decide qué dice. Segundo, lee la propuesta y busca las diferencias entre el original nuevo y el que la generó; muchas herramientas las marcan con colores. Tercero, comprueba lo que más cambia de sentido: negaciones, cifras, unidades, nombres, modos verbales como «puede» o «debe», y conectores como «salvo» o «a menos que». Cuarto, adapta la frase al párrafo en que está, porque la coincidencia nació en otro lugar. Solo entonces confirma.
 
-### Dónde pueden verificar las personas, y dónde deben
+El modo verbal merece una nota. En instrucciones y normas, «debe», «puede» y «conviene» crean obligaciones distintas. Una sugerencia que dice «puede» donde el original nuevo ahora dice «debe» es un error pequeño en apariencia y grande en consecuencias, y la puntuación de parecido lo tratará como una diferencia mínima. Cuanto mayor sea la coincidencia, menos atención tenderás a prestar; por eso el protocolo importa justamente en las más altas.
 
-El **control humano** es una etapa o un punto en el que una persona examina y decide. Se suele resumir como «humano en el circuito», y esa frase se ha gastado tanto que conviene precisarla. Para que haya control hacen falta cuatro cosas: que la persona vea lo que necesita para juzgar, que tenga criterio sobre la materia, que tenga tiempo suficiente y que su «no» detenga de verdad el proceso.
+### Penalizaciones y prioridades
 
-Si falta una, hay una firma y no un control. Quien revisa trescientas páginas en una tarde no tiene tiempo. Quien recibe solo el texto final y no las fuentes no puede verificar. Quien sabe que rechazar retrasa la imprenta y se lo reprocharán no tiene autoridad real, aunque el organigrama diga que sí.
+Muchas herramientas permiten **penalizar** coincidencias de ciertas fuentes: una memoria antigua, una de otro cliente, una importada de un documento alineado sin revisar. Penalizar reduce su porcentaje para que te obligue a revisarlas. Puedes usar varias memorias a la vez, con prioridades: la del proyecto primero, la del cliente después, y las de referencia al final.
 
-Sitúa los controles donde un error es más barato de corregir y más difícil de ver más tarde. En la guía son tres: tras el encargo, para aprobar fuentes y criterios; tras el borrador, para verificar datos antes de que el estilo los disimule; y antes de publicar, para firmar el conjunto.
+La prioridad es una decisión editorial: ¿vale más la traducción de la edición anterior o el criterio nuevo del glosario? Si el glosario cambió, la memoria antigua está desactualizada. Declara la jerarquía antes de empezar.
 
-![Secuencia de seis etapas con responsable alterno: preparación humana, borrador automático, verificación, edición humana, corrección asistida y firma final](../../../assets/diagramas/clases/32-15-1.svg)
+### Variables, números y textos que no se traducen
 
-La figura alterna responsables: personas al principio, en el centro y al final, y herramientas donde producen o proponen. Sostiene una idea concreta: la verificación va inmediatamente después del borrador, no al final, porque las etapas posteriores trabajan sobre lo verificado. No vale como plantilla universal. Un poemario, un atlas o un libro de texto escolar tendrán otras etapas, y en muchas obras la mejor decisión es que ninguna herramienta redacte.
+Muchos manuales contienen códigos de pieza, nombres de producto, medidas y marcadores que el programa del cliente sustituye más tarde, como el nombre del usuario en una frase. No se traducen y conviene protegerlos: algunas herramientas permiten bloquearlos; en una hoja, márcalos con un color o una columna.
 
-### Cómo viajan los errores
+Los números, en cambio, sí cambian de forma entre idiomas aunque el valor no cambie: el separador decimal, el de millares, el orden de la fecha y la posición del símbolo de unidad dependen de la convención de llegada. La herramienta puede colocar una coincidencia correcta con la convención equivocada. Ajusta el formato según la variedad del público y comprueba cada unidad. Si una medida se convierte, por ejemplo de galones a litros, esa decisión de localización se documenta y se calcula dos veces; la memoria no sabe aritmética.
 
-Un error que entra temprano no permanece igual. Se **elabora**: la etapa siguiente lo usa como base, le añade consecuencias y lo integra en frases bien construidas. Cuanto más avanza, más se parece a una decisión deliberada y más cuesta detectarlo.
+### El glosario en la herramienta
 
-Sigamos uno. En la entrevista, la bibliotecaria inventada dice que las sesiones pueden usar la sala grande «si no hay actividad infantil». La nota recoge «puede usarse la sala grande». El borrador escribe: «La biblioteca pone a disposición de los clubes su sala grande». La edición lo convierte en una ventaja destacada al principio del capítulo. Cuando llega a la corrección, la frase es excelente.
+El glosario integrado, llamado a veces base terminológica, no es una simple lista de equivalencias. Puede incluir definición, contexto, fuente, estado (propuesto, aprobado, rechazado), género gramatical y términos prohibidos. La herramienta resalta los términos en el segmento original y propone la forma aprobada.
 
-De aquí salen tres reglas. Verifica **contra el origen**, no contra la etapa anterior: cotejar el texto con el resumen solo confirma que el resumen se copió bien. Verifica **temprano**. Y conserva el **enlace** entre cada afirmación y su fuente a lo largo del recorrido, de modo que en la página cuarenta todavía puedas preguntar de dónde salió.
+El estado de cada término evita discusiones repetidas. Si «mulch» queda como «mantillo» aprobado y «cobertura» como rechazado con la razón, cualquiera sabe qué hacer. No conviertas en términos palabras generales: un glosario de quinientas entradas triviales hace ruido y se ignora.
 
-### Cadena, paralelo y coordinador
+Las herramientas suelen emparejar por forma, así que plurales y conjugaciones pueden escaparse. Revisa también los casos que no resaltó.
 
-Las etapas se pueden unir de distintas maneras.
+### Trabajar en equipo
 
-![Comparación de tres topologías: en cadena, en paralelo con comparación y con un coordinador que reparte tareas, con la debilidad de cada una](../../../assets/diagramas/clases/32-15-2.svg)
+Cuando dos o más personas traducen el mismo proyecto, la memoria compartida es a la vez una ventaja y un riesgo. Ventaja, porque las decisiones de una llegan a la otra en el momento. Riesgo, porque un error recién confirmado se propaga antes de que alguien lo revise.
 
-La comparación muestra el precio de cada una. La cadena es la más fácil de seguir y la más expuesta a la propagación. El paralelo, por ejemplo dos correcciones independientes sobre la misma versión, detecta fallos distintos y obliga a alguien a resolver las diferencias. El coordinador, un sistema que decide qué tarea va a quién, se adapta a casos variados y complica la pregunta de Mateo, porque el recorrido cambia de un texto a otro. La comparación deja de ser útil si se toma como ranking: en una misma obra puedes usar cadena para el texto y paralelo para las cifras.
+Define roles: quién puede aprobar términos, quién puede editar la memoria, quién revisa. Reparte por capítulos con sentido y no por segmentos sueltos, para que cada persona pueda leer en contexto. Fija una reunión corta o un canal donde se plantean dudas y se anota la resolución en el glosario, no en un mensaje que se perderá. Y antes de entregar, haz una lectura completa de una sola persona que busque las junturas: cambios de tratamiento, de tiempo verbal o de término entre partes de distintas manos.
 
-Para casi cualquier editorial pequeña, la recomendación prudente es empezar en cadena, con pocas etapas, y añadir complejidad solo cuando un fallo concreto lo justifique. Cada eslabón nuevo es algo más que configurar, probar, registrar y mantener.
+Los estados de cada segmento, como borrador, confirmado o revisado, existen para esto. Úsalos con un significado acordado. Si «confirmado» quiere decir cosas distintas para cada persona, la columna no sirve.
 
-El **paralelo independiente** tiene una condición que se olvida: la independencia. Si la segunda revisora ve las marcas de la primera, o si las dos pasadas usan el mismo modelo con instrucciones casi iguales, tenderán a coincidir en lo que ven y en lo que no ven. Coincidir no es confirmar.
+### Control de calidad automático
 
-### La dilución de la responsabilidad
+Al terminar, casi todas las herramientas pasan verificaciones: segmentos vacíos, números que difieren, etiquetas o marcas de formato perdidas, términos del glosario no usados, espacios dobles, puntuación final distinta. Son útiles porque encuentran lo que el ojo cansado no ve. No detectan sentido invertido, registro inadecuado ni una frase fluida y falsa.
 
-**Dilución de la responsabilidad** es el efecto por el que, al repartir un trabajo, cada participante siente que responde de menos y el resultado queda sin dueño. En un pipeline se reconoce por frases como «eso lo mira la etapa siguiente» o «a mí me llegó así».
+Cada aviso se decide: algunos son falsos positivos, como un número escrito con palabras en el idioma de llegada. No los borres en masa; anota el motivo de los que ignores.
 
-El diseño puede combatirlo. Primero, **una persona firma el resultado completo**. No firma su etapa: firma la obra. Para hacerlo necesita acceso al registro y poder devolver lo que sea. Segundo, cada etapa declara **qué no comprobó**. Una correctora puede escribir: «revisadas ortografía y puntuación; no verificados datos ni citas». Esa línea impide que la siguiente persona suponga lo contrario. Tercero, los defectos graves tienen **dueño asignado**: datos, derechos, datos personales, accesibilidad. Cuarto, nadie se aprueba a sí mismo en lo importante.
+### El flujo completo de un encargo
 
-Las herramientas no entran en este reparto como responsables. Puedes decir que una frase la propuso una herramienta, y es útil registrarlo, pero quien la dejó pasar es una persona.
+Junta las piezas en un orden. Primero recibes el encargo y los archivos de origen, y preguntas por la memoria y el glosario existentes. Segundo, haces el análisis y confirmas plazo y alcance. Tercero, preparas el glosario con los términos críticos y los acuerdas antes de traducir, no después. Cuarto, traduces segmento a segmento leyendo párrafos completos. Quinto, pasas el control automático y decides cada aviso. Sexto, lees el texto exportado, sin la herramienta, como lo leerá su destinatario. Séptimo, incorporas la revisión y la devuelves a la memoria. Octavo, entregas y archivas con fecha, versión y notas.
 
-### Qué pasa cuando algo falla
+El sexto paso es el que más se salta y el que más errores atrapa. Dentro de la herramienta, cada segmento es una casilla; en el documento, es una frase entre otras, junto a una imagen, en una tabla o en un título que se corta. Aparecen pronombres sin referente, repeticiones y textos que no caben. Un título que en inglés ocupaba una línea puede ocupar dos en español y empujar la página.
 
-Un diagrama sin camino de vuelta presupone que todo sale bien. La **ruta de rechazo** dice adónde va lo que no cumple el criterio.
+También conviene calcular la expansión. Un texto traducido puede ser más largo o más corto que el original según el par de idiomas y el género. No des por hecho un porcentaje: mide tu propia muestra y avisa a quien maqueta si el volumen cambia de forma notable.
 
-![Ciclo de cuatro pasos tras un rechazo: anotar el motivo, devolver a la etapa que lo causó, rehacer, y revisar de nuevo, con límite de vueltas](../../../assets/diagramas/clases/32-15-3.svg)
+### Qué hace la herramienta con las frases muy cortas
 
-El ciclo muestra que el rechazo lleva un motivo, vuelve a la etapa que originó el fallo y produce una versión nueva que se revisa otra vez. Lo que sostiene es que corregir al final lo que nació al principio suele dejar restos: se arregla la frase de la página cuarenta y sobrevive la misma idea en el resumen de la contracubierta. No vale para toda errata menor: una coma no justifica volver atrás, y el criterio de qué obliga a regresar también debe estar escrito.
+Los segmentos de una o dos palabras, como títulos de columnas, botones o rótulos de una tabla, merecen un cuidado aparte. «Open» puede ser verbo o adjetivo, y «Spring» puede ser primavera, resorte o manantial. Una coincidencia exacta de una palabra no garantiza nada, porque la herramienta no sabe en qué sentido se usó. Muchas permiten guardar contexto junto a la entrada, como el identificador del texto o una nota; aprovéchalo. Si tu herramienta no lo permite, anota el contexto en el comentario y ten presente que esa entrada corta es poco reutilizable.
 
-Fija un **máximo de vueltas**. Si un capítulo se ha rechazado dos veces por el mismo motivo, la tercera no será más de lo mismo: una persona toma el texto y lo escribe o lo corrige a mano. Insistir con la herramienta cuesta tiempo y produce variaciones que hay que volver a verificar enteras.
+Con los rótulos, además, la longitud importa. Una traducción correcta que no cabe en la celda o en el botón falla igual. Cuando conozcas el límite de caracteres, anótalo en el segmento y respétalo, con abreviaturas solo si el público las reconoce y están acordadas.
 
-Prevé también la **parada general**: una condición que detiene todo, como descubrir que entró un documento con datos personales que no debía salir de la editorial o que una fuente principal no es fiable.
+### Formatos de intercambio
 
-### Muestreo: cuando no se puede revisar todo
+Las herramientas guardan memorias en formatos propios y permiten exportar a formatos comunes. **TMX** se usa para intercambiar memorias de traducción, y **XLIFF** para transportar contenido localizable y sus traducciones entre herramientas; la versión 2.1 de XLIFF es un estándar de OASIS. Los glosarios suelen exportarse a hojas de cálculo o formatos terminológicos.
 
-En proyectos grandes, como un catálogo de cientos de fichas, revisar cada salida a fondo puede ser imposible. La alternativa honrada es el **muestreo**: revisar una parte escogida con criterio y dejar escrito que el resto no se miró.
+Exportar no garantiza que todo sobreviva: pueden perderse estados, notas, contexto o marcas de formato, y distintas herramientas interpretan de forma distinta algunos elementos. Haz una prueba de ida y vuelta antes de depender de ella. Y comprueba la codificación: un archivo con tildes rotas contamina la memoria entera.
 
-La muestra debe incluir casos elegidos al azar, para descubrir lo que no sospechas, y casos elegidos por riesgo, para mirar donde es más probable el daño: fichas con datos escasos, libros con varios autores, traducciones, textos sobre salud o dinero. Si solo revisas los primeros de la lista, estás midiendo cómo se comporta el sistema con los primeros de la lista.
+### Cuando el cliente entrega su propia memoria
 
-Decide antes qué harás según lo encontrado. Por ejemplo: un error grave en la muestra detiene la publicación del lote entero y obliga a revisarlo completo; varios errores leves llevan a ajustar la etapa y repetir. Si decides después de ver los resultados, la tentación de considerar leve lo que retrasa el calendario es fuerte.
+A veces el encargo llega con una memoria y un glosario ajenos y la instrucción de respetarlos. Revísalos antes de aceptar el plazo. Abre una muestra, busca contradicciones, comprueba la variedad de español y la fecha de las entradas. Si encuentras errores, no los corrijas en silencio ni los reproduzcas por obediencia: envía una lista breve con ejemplos, propón la corrección y pregunta quién decide. Deja escrito qué se acordó. El cliente es dueño de sus preferencias, pero tiene derecho a saber que una entrada guardada dice algo distinto de su original, porque después el error llevará su nombre.
 
-El muestreo tiene un límite que no se puede disimular. Que una muestra salga limpia no demuestra que el lote lo esté. Para lo que no admite ningún fallo, como dosis, alérgenos o afirmaciones sobre personas reales, se revisa todo o no se automatiza.
+### Alinear traducciones antiguas
 
-### Cambios en el pipeline
+**Alinear** es emparejar un original con su traducción existente para crear una memoria. Sirve cuando no hay memoria previa, como en el caso de Nuria. La alineación automática falla donde quien tradujo unió o separó frases, omitió o añadió texto. Revisa las parejas antes de cargarlas y penaliza el resultado. También confirma que tienes derecho a usar esa traducción anterior: su autora o la editorial pueden tener derechos sobre ella. Depende del contrato y de la ley aplicable; no es asesoría legal.
 
-Un flujo que funcionó no queda aprobado para siempre. Cambia el modelo que hay detrás de un servicio, cambia la plantilla de las notas, entra una persona nueva o el proyecto siguiente es de otro género. Cualquiera de esos cambios puede alterar lo que cada etapa entrega sin que nadie toque el diagrama.
+### El análisis de repeticiones
 
-Guarda un pequeño conjunto de casos de prueba con respuesta conocida, incluidos errores sembrados, y vuelve a pasarlos cuando algo cambie. Anota la versión del pipeline igual que anotas la de un archivo. Así, cuando un fallo aparezca en un libro publicado meses después, podrás saber con qué flujo se hizo y qué otros libros pasaron por el mismo.
+Antes de empezar, la herramienta puede producir un **análisis**: cuántos segmentos se repiten dentro del texto, cuántos coinciden con la memoria en distintos rangos de parecido y cuántos son nuevos. Sirve para planificar y para acordar tarifas cuando la práctica profesional distingue rangos, algo que se negocia y varía.
 
-### El registro a lo largo del recorrido
+Lee el análisis con cuidado. «Repetido» puede querer decir una frase de tres palabras en una tabla; «nuevo» puede incluir nombres propios sin dificultad. Las cifras dan volumen, no esfuerzo. Un párrafo nuevo sobre un tema delicado puede costar más que diez segmentos repetidos.
 
-Cada etapa deja una línea: fecha, etapa, responsable, herramienta y versión si la hubo, archivo de entrada, archivo de salida, criterio aplicado, resultado y observaciones. Con eso puedes seguir una frase hacia atrás.
+### Medir tu propio ritmo
 
-Usa nombres de archivo que no mientan. `cap3_v2_verificado.md` sirve; `cap3_final_bueno_AHORA.md` no. No sobrescribas versiones: cada salida es un archivo nuevo o un cambio confirmado en un sistema de control de versiones, que guarda quién cambió qué.
+Para planificar con honestidad necesitas un dato que ninguna herramienta te da: cuánto tardas tú. Elige veinte segmentos representativos, unos nuevos, otros parecidos y otros exactos, y cronometra cada grupo por separado, incluyendo la lectura del contexto, la consulta de términos y la confirmación. No midas solo el tecleo. Repite la medición en un momento distinto del día, porque el primer rato de trabajo y el final de una jornada larga rinden de forma diferente.
 
-El registro tiene un coste y hay que presupuestarlo. Un registro tan detallado que nadie lo rellena vale menos que uno breve que se completa siempre. La clase Registro de procedencia de intervenciones profundiza en su forma.
+Con esos tiempos puedes multiplicar por los volúmenes del análisis y obtener una estimación que puedes defender. Añade aparte la revisión, las consultas al cliente, la limpieza del archivo y el control final del documento exportado, que no aparecen en ningún recuento de segmentos. Si el texto incluye un tema que no conoces, reserva tiempo de investigación. Y escribe los supuestos junto a la cifra, para que puedas revisarla cuando el proyecto real los contradiga.
 
-### Calcular antes de construir
+### Mantener la memoria
 
-Antes de adoptar un pipeline, estima el tiempo humano total: configurar, preparar el material, revisar en cada control, resolver rechazos, mantener el registro. Compáralo con hacerlo sin automatizar. A veces la herramienta produce en diez minutos un borrador que exige dos días de verificación, y escribir desde las notas habría llevado día y medio. No hay regla que lo decida de antemano; se mide con un capítulo piloto. La clase Humano vs IA vs humano+IA muestra cómo comparar con honradez.
+Una memoria no se archiva y ya está. Cada proyecto debería cerrarse actualizándola con las correcciones de la revisión; si las correcciones se hicieron en un PDF y nadie las devolvió, la memoria sigue guardando el error. Fecha las entradas, registra quién y para qué cliente, elimina duplicados contradictorios y separa memorias por cliente, dominio o variedad.
+
+Una memoria mezclada de español de España y de México propondrá «ordenador» donde quieres «computadora». Sepáralas o etiquétalas.
+
+### Confidencialidad y propiedad
+
+La memoria contiene el texto del cliente y tu trabajo. Revisa qué dice el contrato sobre quién la posee y si puedes reutilizarla en otros encargos. No subas material inédito a un servicio en línea sin leer sus condiciones ni sin permiso. Elimina datos personales que no necesitas.
+
+![Ciclo de cinco pasos: segmentar el texto, buscar coincidencias, decidir la traducción, confirmar y guardar, y mantener la memoria](../../../assets/diagramas/clases/32-15-1.svg)
+
+El ciclo muestra que la memoria mejora solo si cierra: lo confirmado vuelve a la base y el mantenimiento la limpia. Sin el último paso, el ciclo acumula errores en lugar de acumular acierto. La figura no muestra la revisión por otra persona, que idealmente ocurre antes de dar por buena la memoria.
+
+### Lo que la memoria no puede decidir por ti
+
+Una memoria conserva soluciones, no razones. Ante una frase guardada como «Consulte a una persona especialista», no sabrás si se eligió por el público, por una preferencia del cliente o por prisa. Guarda las razones importantes en el glosario o en una nota de decisiones, porque sin ellas la próxima persona no sabrá si puede cambiar algo.
+
+Tampoco decide cuándo una frase antigua debe cambiar aunque el original no lo haga. La lengua evoluciona, las recomendaciones de una materia se actualizan y el criterio de inclusión de una organización puede cambiar. Si el texto de origen sigue igual y tu criterio no, corrige la memoria y deja constancia de la fecha y del motivo. Una coincidencia exacta no es una garantía de que el texto siga siendo bueno.
+
+### Cuándo no usarla
+
+En una novela, la coincidencia exacta es rara y la frase suelta invita a perder el ritmo. Las herramientas pueden ayudar con nombres y términos, pero no son obligatorias; muchas personas traducen literatura fuera de ellas y usan una ficha de coherencia. La elección depende del texto, del encargo y de tu forma de trabajar.
 
 ## Ejemplo guiado
 
-Caso ficticio completo: la guía del club de lectura.
+### Caso 1: tres segmentos del manual
 
-**Antes.** El plan de Valeria: «IA resume entrevistas → IA redacta → IA corrige → Lucía revisa → publicar».
+Texto ficticio. La memoria de la edición anterior, alineada y revisada, contiene el par: «Add a layer of mulch around the plants.» / «Añada una capa de mantillo alrededor de las plantas.»
 
-Lo analizamos. La primera flecha transforma la fuente antes de que nadie la vea: es el punto donde se perdió el «si no hay actividad infantil». La revisión única está al final, sobre un texto pulido, y no dice qué revisa Lucía. No hay camino de vuelta. Nadie verifica contra las notas.
+Segmento nuevo 1: «Add a layer of mulch around the plants.» Coincidencia exacta. Nuria lee el párrafo, ve que habla del mismo tema, comprueba el glosario y acepta.
 
-**Después.** La versión de `pipeline.md`:
+Segmento nuevo 2: «Add a thin layer of mulch around young plants.» Coincidencia difusa alta. Adapta: «Añada una capa fina de mantillo alrededor de las plantas jóvenes.»
 
-| Etapa | Responsable | Entra | Sale | Criterio de paso |
-| --- | --- | --- | --- | --- |
-| Encargo | Lucía | Idea y público | Ficha y lista de fuentes aprobadas | Cada fuente tiene permiso de uso |
-| Orden de notas | Valeria | Notas originales | Notas por tema, sin resumir condiciones | Cada nota conserva quién lo dijo |
-| Borrador | Herramienta (Lucía responde) | Notas y reglamento | Capítulos con huecos marcados | Ningún apartado sin nota de respaldo |
-| Verificación | Mateo | Borrador y originales | Tabla de afirmaciones con veredicto | Cero afirmaciones sin resolver |
-| Edición | Lucía | Borrador verificado | Versión editada | Cambios de sentido vueltos a verificar |
-| Corrección | Mateo con herramienta | Versión editada | Texto corregido y registro | Cada sugerencia aceptada o rechazada |
-| Firma | Ana, directora invitada | Obra y registro | Visto bueno o devolución | Muestra cotejada y registro completo |
+Segmento nuevo 3: «Do not add mulch around the stem.» Coincidencia baja. La memoria no tiene la negación ni el tallo. Traduce de cero con el término aprobado: «No coloque mantillo alrededor del tallo.»
 
-Fíjate en una fila: la edición puede cambiar el sentido, así que lo cambiado vuelve a verificarse. Sin esa regla, la verificación se hace sobre un texto que ya no existe.
+Antes: copiar y pegar desde un PDF, con tres términos distintos. Después: un término aprobado y cada decisión basada en el original nuevo.
 
-Extracto del registro del capítulo dos:
+### Caso 2: un número que cambió
 
-> Verificación. Versión de entrada `cap2_v1`. Afirmación 7: «la sala grande está disponible para los clubes». Nota original: disponible si no hay actividad infantil. Veredicto: incompleta. Devuelto a borrador. Motivo: se omitió una condición.
+La memoria propone «Riegue dos veces por semana», exacta respecto a la frase inglesa anterior. Pero en la nueva edición el original dice tres veces. El análisis la muestra como coincidencia difusa alta porque solo cambia una palabra. El control de cifras no avisa si el número está escrito con letras. Nuria lo detecta porque lee el original. Añade una regla: todo segmento con cantidades se compara dos veces.
 
-La frase corregida dice: «Los clubes pueden usar la sala grande cuando no hay actividad infantil; conviene confirmarlo antes de cada sesión». La segunda parte es una recomendación que añade Lucía, y se registra como decisión editorial, no como dato de la entrevista.
+### Caso 3: el informe de repeticiones
 
-Mateo responde entonces a su propia pregunta. Si la página cuarenta dice algo falso, el registro muestra en qué versión apareció, si la verificación lo miró y con qué veredicto, y quién firmó. No sirve para buscar culpables: sirve para saber qué etapa hay que cambiar.
+En su texto ficticio de dos mil palabras, el análisis da: 180 segmentos, de ellos 24 repetidos dentro del documento, 40 con coincidencia alta frente a la memoria y 116 sin coincidencia útil. Nuria redacta en `informe-repeticiones.md` qué significan las cifras: que las repeticiones están sobre todo en tablas de advertencias, que las coincidencias altas requieren verificación de cantidades y que los 116 restantes incluyen un capítulo nuevo sobre plagas, con mayor dificultad terminológica. No convierte las cifras en una estimación de horas sin haber medido su propio ritmo en veinte segmentos.
 
-### Segundo caso: las fichas del fondo
+### Caso 4: la alineación que salió torcida
 
-El mismo equipo quiere actualizar las descripciones de ciento veinte libros antiguos, también inventados. Aquí el material es regular y el volumen alto, y el diseño cambia.
+Nuria alinea la traducción antigua con el original. En el capítulo dos, la herramienta empareja la frase inglesa sobre riego con la frase española sobre abonado, porque la traductora anterior había unido dos oraciones en una. Todo lo que sigue queda desplazado. Procedimiento: recorrer las parejas buscando diferencias grandes de longitud; en cada salto, unir o separar a mano; comprobar números como anclas, pues deben coincidir a ambos lados; marcar las parejas dudosas y excluirlas de la memoria. Antes: 180 parejas cargadas sin mirar. Después: 162 revisadas y 18 apartadas. Una memoria más pequeña y fiable vale más que una grande y torcida.
 
-La primera etapa es mecánica: un programa extrae de la hoja de catálogo título, autoría, año, páginas y la descripción vigente, y aparta las filas con campos vacíos, que van a una persona. La segunda es automática: se propone una descripción nueva usando únicamente esos campos y la antigua. La tercera vuelve a ser mecánica: comprueba la extensión, que no aparezcan cifras ni nombres que no estén en la entrada y que no figuren palabras vetadas por la editorial, como «imprescindible» o «el mejor». La cuarta es de Valeria: revisa enteras las fichas apartadas y una muestra del resto, mitad al azar y mitad por riesgo. La quinta es la firma de Lucía, que autoriza cargar el lote en la tienda.
+### Caso 5: un término que cambia a mitad de proyecto
 
-En el piloto de diez fichas, la comprobación mecánica detiene una descripción que menciona un premio. El premio no está en los campos de entrada. Puede que el libro lo tenga y la hoja no lo recoja, o puede que se haya inventado. El pipeline no intenta adivinarlo: la ficha va a Valeria, que busca en el archivo de la editorial. No lo encuentra y lo elimina.
+La editora decide que se use «acolchado» y no «mantillo», porque la asociación lo prefiere. Nuria no corrige solo lo que ve. Cambia el estado de ambos términos en el glosario, busca en la memoria y en el documento todas las formas, incluidas las del plural y las derivadas, revisa cada una en contexto porque algunas pueden requerir otro artículo o concordancia, y vuelve a pasar el control de calidad. Registra en el informe la fecha y quién decidió. Así, la siguiente edición no resucitará el término antiguo.
 
-Otra ficha supera todas las reglas y Valeria la rechaza: describe como novela un libro de crónicas. Ninguna regla mecánica lo habría visto, porque no hay cifra ni nombre nuevo. De ahí salen dos cambios: añadir el género como campo obligatorio de entrada y revisar entera cualquier ficha cuyo género esté vacío. El segundo caso enseña que la etapa mecánica es barata y ciega a todo lo que no se le pidió mirar.
+### Lo que Nuria entrega
+
+Al final del proyecto ficticio, la carpeta contiene la memoria con los pares revisados, un glosario de dieciocho términos con su estado, un informe de repeticiones y una nota de decisiones de media página. La nota dice qué memoria se penalizó y por qué, qué término cambió a mitad de camino y quién lo aprobó, qué parejas de la alineación quedaron fuera y qué frases con cantidades se verificaron dos veces. Una traductora que llegue el año siguiente podrá continuar sin reconstruir nada. Esa es la prueba de que las herramientas ayudaron: no que el trabajo fuera más rápido, sino que las decisiones quedaron visibles y corregibles.
 
 ## Práctica
 
-**Materiales.** Un proyecto real o inventado de extensión corta: un folleto, un capítulo, un catálogo. Papel o editor de texto.
+**Taller: memoria y glosario de dos mil palabras.** Materiales: un texto de unas dos mil palabras con repeticiones (un manual, una guía de uso, unas instrucciones; inventado o con licencia), una herramienta TAO libre o la versión de prueba de una (por ejemplo OmegaT, de código abierto; verifica vigencia) o una hoja de cálculo. Tiempo estimado: cuatro horas.
 
-**Paso 1 (15 minutos).** Escribe en `proyecto.md` el objetivo, el público, las fuentes disponibles y los tres fallos que más te dolería publicar.
+1. (20 min) Lee el texto entero. Marca repeticiones y términos.
+2. (30 min) Crea un glosario de al menos quince términos con estado, definición y fuente.
+3. (20 min) Divide el texto en segmentos, en la herramienta o en la hoja.
+4. (90 min) Traduce las primeras mil palabras, confirmando cada segmento.
+5. (30 min) Modifica diez frases del resto para crear coincidencias difusas, o usa una segunda versión, y traduce observando las sugerencias.
+6. (20 min) Exporta la memoria a TMX o CSV y vuelve a abrirla en otra aplicación; anota qué se perdió.
+7. (30 min) Ejecuta o simula el control de calidad y redacta el informe de repeticiones.
 
-**Paso 2 (20 minutos).** Dibuja entre cuatro y seis etapas. Para cada fallo del paso 1, señala qué etapa puede detectarlo. Si ninguna puede, añade o cambia una.
+Entregables: `memoria.tmx` o `memoria.csv`, `glosario.csv` e `informe-repeticiones.md`.
 
-**Paso 3 (30 minutos).** Rellena la ficha de seis datos de cada etapa. Toda etapa tiene un nombre de persona.
+### Antes de cerrar el encargo
 
-**Paso 4 (15 minutos).** Escribe los criterios de paso, marcando si son mecánicos, de cotejo o de juicio.
-
-**Paso 5 (15 minutos).** Añade rutas de rechazo, máximo de vueltas y condición de parada.
-
-**Paso 6 (25 minutos).** Simulacro: inserta a propósito un error en el material de partida y recorre tu pipeline en papel. Anota en qué etapa se detecta, con qué criterio, y si llegaría a publicarse.
-
-**Entregables:** `proyecto.md`, `pipeline.md` con diagrama y fichas, y `simulacro.md`.
+Una entrega ordenada ahorra problemas al siguiente proyecto. Exporta la memoria actualizada con las correcciones de la revisión, el glosario con sus estados y una nota corta con las decisiones que no caben en ninguno de los dos: la variedad de español elegida, el tratamiento al lector, el criterio sobre unidades y cualquier duda que quedó sin resolver. Nombra los archivos con el proyecto y la fecha, guarda una copia en un lugar acordado y elimina las copias sueltas que contengan texto confidencial y no deban conservarse, según el contrato. Si entregas la memoria al cliente, comprueba que no arrastra pares de otros encargos, un descuido que rompe la confidencialidad de terceros.
 
 ## Ejercicios
 
-**1. Completa la ficha.** A la etapa «la IA revisa el texto» le falta casi todo. Defínela.
-*Criterio de aceptación:* propósito único, entrada con versión, salida con dudas, responsable con nombre, criterio y registro. *Pista:* «revisa» esconde al menos tres tareas distintas.
+### 1. Segmenta a mano
 
-**2. Ordena los controles.** Tienes presupuesto para una sola revisión humana a fondo en un libro de recetas generado en parte con ayuda. ¿Dónde la pones?
-*Criterio de aceptación:* la elección se justifica por la gravedad y visibilidad posterior del error. *Solución comentada:* tras el borrador y contra las recetas originales, porque las cantidades y los alérgenos erróneos son graves y el estilo posterior no los delata. Añade que una sola revisión es poco para este material.
+Divide un párrafo con abreviaturas y una lista. **Criterio:** ninguna frase queda partida por una abreviatura. *Pista:* define una excepción para «aprox.» y «p. ej.».
 
-**3. Cambia la topología.** Una editorial quiere detectar erratas en cifras de un anuario. Diseña una disposición en paralelo.
-*Criterio de aceptación:* las dos comprobaciones son independientes y se dice quién resuelve discrepancias y qué pasa con lo que ninguna marca.
+### 2. Exacta pero falsa
 
-**4. Encuentra la dilución.** «Yo corrijo, los datos los mira quien venga.» Escribe la línea de registro que evita el problema.
-*Criterio de aceptación:* declara lo comprobado y lo no comprobado y nombra a quién corresponde.
+Inventa un par que la memoria devolvería como exacto y que no sirva en su nuevo contexto. **Criterio:** explicas por qué el parecido engaña. *Solución posible:* una palabra con varias acepciones según el dominio, como «planta» en botánica y en industria.
 
-**5. Rechazo bien redactado.** Convierte «este capítulo no está bien» en un rechazo utilizable.
-*Criterio de aceptación:* qué falla, dónde, según qué criterio, a qué etapa vuelve.
+### 3. Difusa con negación
 
-**6. Presupuesto de tiempo.** Estima para tu proyecto las horas humanas con y sin etapas automáticas.
-*Criterio de aceptación:* incluye verificación y registro y declara qué cifras son suposiciones tuyas. *Pista:* el piloto de un capítulo reduce la incertidumbre.
+Escribe dos frases que difieran en una negación y explica por qué el porcentaje no basta. **Criterio:** describes un paso de control que lo detecte.
+
+### 4. Glosario con estado
+
+Propón cinco entradas con término rechazado y motivo. **Criterio:** la razón permite decidir sin preguntar.
+
+### 5. Ida y vuelta
+
+Exporta e importa tu memoria y lista pérdidas. **Criterio:** verificas tildes, notas y estado, no solo el número de pares.
+
+### 6. Política de memoria
+
+Redacta en diez líneas qué entra, qué se borra, quién puede usarla y cuándo se penaliza. **Criterio:** incluye confidencialidad y variedad del idioma.
+
+### 7. Limpia el origen
+
+Toma un texto pegado desde un PDF y lista cinco defectos que corregirías antes de importarlo. **Criterio:** cada defecto se relaciona con un efecto en la memoria. *Solución posible:* saltos en mitad de frase, guiones de división, cabeceras intercaladas, notas mezcladas y listas sin marcar.
+
+### 8. Decide la jerarquía
+
+Tienes una memoria de la edición anterior, un glosario nuevo y una memoria general de otro cliente. Escribe la prioridad y las penalizaciones. **Criterio:** el glosario vigente prevalece sobre coincidencias antiguas y la memoria ajena no se usa sin permiso.
+
+### 9. Mide tu ritmo
+
+Cronometra veinte segmentos de tres tipos y estima el tiempo de un documento de doscientos segmentos con una distribución que tú declares. **Criterio:** incluyes revisión y exportación como partidas separadas y escribes los supuestos. *Pista:* no apliques el mismo tiempo a los tres tipos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Texto pulido con datos falsos | Verificación al final o contra un resumen | Verificar pronto y contra el origen |
-| Todos aprueban y nadie responde | No hay firma del conjunto | Una persona firma con acceso al registro |
-| Revisiones que no rechazan nunca | Sin tiempo, material o autoridad | Dar las tres cosas o no llamarlo control |
-| El mismo fallo vuelve en otra parte | Se parcheó al final | Devolver a la etapa de origen |
-| Vueltas sin fin con la herramienta | No hay máximo | Límite y paso a trabajo manual |
-| No se sabe qué versión se publicó | Archivos sobrescritos | Versiones identificadas y conservadas |
+| La memoria repite un error | Se guardó sin revisión y no se actualizó | Corregir en la memoria y revisar las apariciones |
+| Frases cortadas en dos | Segmentación mal configurada | Ajustar reglas y resegmentar antes de traducir |
+| Texto sin cohesión | Traducir segmento a segmento sin leer el párrafo | Leer antes y releer sin segmentos |
+| Términos cambiantes | No hay glosario o está desactualizado | Aprobar términos y revisar coincidencias antiguas |
+| Variedades mezcladas | Una sola memoria para varios públicos | Separar o etiquetar y penalizar |
+| Material confidencial expuesto | Subida sin revisar condiciones | Usar entornos autorizados y contrato |
 
-Los dos primeros son los que llegan al lector. El tercero es el más difícil de admitir, porque sobre el papel el control existe. Una forma de comprobarlo es preguntar cuándo fue la última vez que ese punto devolvió algo y por qué. Si nunca devolvió nada, puede que todo llegue perfecto, pero es más probable que nadie esté mirando.
+El más grave es el primero porque se multiplica: cada reutilización da al error apariencia de decisión consolidada. El más sutil, la pérdida de cohesión: cada segmento es correcto y el conjunto suena a piezas.
 
 ## Autoevaluación
 
-**1. ¿Por qué dos pasadas del mismo modelo no son dos opiniones independientes?**
+1. ¿Qué diferencia una memoria de un glosario?
 
 <details><summary>Respuesta</summary>
 
-Porque comparten lo que saben y lo que dan por supuesto. Lo que falló en la primera tiene muchas posibilidades de pasar inadvertido en la segunda.
+La memoria guarda pares de segmentos completos ya traducidos; el glosario, términos aprobados con su contexto. Se usan para preguntas distintas.
 
 </details>
 
-**2. ¿Qué seis datos definen una etapa?**
+2. ¿Qué mide el porcentaje de coincidencia?
 
 <details><summary>Respuesta</summary>
 
-Propósito, entrada, salida, responsable, criterio de paso y registro.
+La similitud superficial entre textos, no la calidad ni el riesgo de cambio de sentido.
 
 </details>
 
-**3. ¿Por qué verificar contra el origen y no contra la etapa anterior?**
+3. ¿Por qué hay que leer el párrafo entero?
 
 <details><summary>Respuesta</summary>
 
-Porque la etapa anterior puede haber introducido el error. Cotejar contra ella solo confirma que se copió.
+Porque pronombres, elipsis y progresión conectan frases que la segmentación separa.
 
 </details>
 
-**4. ¿Qué cuatro condiciones hacen real un control humano?**
+4. ¿Qué es penalizar una memoria?
 
 <details><summary>Respuesta</summary>
 
-Información para juzgar, criterio, tiempo y autoridad para detener.
+Bajar la puntuación de sus coincidencias para obligar a revisarlas cuando su origen es menos fiable.
 
 </details>
 
-**5. ¿Qué es la dilución de la responsabilidad y cómo se reduce?**
+5. ¿Qué puede perderse al exportar?
 
 <details><summary>Respuesta</summary>
 
-Cada participante supone que otro respondió. Se reduce con una firma sobre el conjunto, declaraciones de lo no comprobado y dueños para los defectos graves.
+Estados, notas, contexto y marcas de formato; además, puede fallar la codificación.
 
 </details>
 
-**6. ¿Qué pasa si la edición cambia el sentido de una frase verificada?**
+6. ¿Qué no detectan los controles automáticos?
 
 <details><summary>Respuesta</summary>
 
-Deja de estar verificada y debe cotejarse de nuevo.
+El sentido invertido, el registro inadecuado y frases fluidas pero falsas.
 
 </details>
 
-**7. ¿Para qué sirve un máximo de vueltas?**
+7. ¿Qué ocurre si las correcciones de la revisión no vuelven a la memoria?
 
 <details><summary>Respuesta</summary>
 
-Para no gastar tiempo en variaciones que hay que reverificar y para que una persona tome el control cuando la vía automática no resuelve.
+La memoria sigue proponiendo la versión errónea en proyectos futuros.
 
 </details>
 
-**8. ¿Cómo compruebas si un pipeline detecta un tipo de fallo?**
+8. ¿Por qué no convertir el análisis directamente en horas?
 
 <details><summary>Respuesta</summary>
 
-Sembrando ese fallo en material de prueba y observando en qué etapa y con qué criterio se detiene.
+Porque las cifras indican volumen y parecido, no dificultad; hay que medir el propio ritmo en una muestra.
 
 </details>
 
@@ -338,78 +364,78 @@ Sembrando ese fallo en material de prueba y observando en qué etapa y con qué 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Pipeline | pipeline | Secuencia de etapas en la que cada salida alimenta la siguiente |
-| Multiagente | multi-agent | Con varias etapas automáticas que realizan tareas distintas |
-| Etapa | stage | Unidad del flujo con entrada, salida y responsable |
-| Criterio de paso | gate criterion | Condición para avanzar a la etapa siguiente |
-| Humano en el circuito | human in the loop | Persona que revisa y puede detener el proceso |
-| Propagación de errores | error propagation | Un fallo temprano se elabora en las etapas posteriores |
-| Ruta de rechazo | rejection path | Camino definido para lo que no cumple el criterio |
-| Coordinador | orchestrator | Componente que reparte tareas entre etapas |
-| Dilución de la responsabilidad | diffusion of responsibility | Nadie se siente dueño del resultado repartido |
-| Piloto | pilot | Prueba pequeña antes de aplicar el flujo a toda la obra |
+| TAO | CAT | Traducción asistida por ordenador |
+| Memoria de traducción | Translation memory | Base de pares de segmentos traducidos |
+| Segmento | Segment | Unidad en que se divide el texto |
+| Coincidencia exacta | Exact match | Segmento idéntico ya guardado |
+| Coincidencia difusa | Fuzzy match | Segmento parecido en parte |
+| Base terminológica | Termbase | Glosario estructurado integrado |
+| Alineación | Alignment | Emparejar un original con su traducción |
+| TMX | TMX | Formato de intercambio de memorias |
+| XLIFF | XLIFF | Formato de intercambio de localización |
+| Penalización | Penalty | Reducción de puntuación de una fuente menos fiable |
+| Control de calidad | QA check | Verificaciones automáticas de consistencia |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `pipeline.md` con su simulacro. Lista de verificación:
+**Artefacto:** memoria, glosario e informe de repeticiones.
 
-- cada etapa tiene los seis datos y un nombre de persona;
-- hay al menos un control con poder de rechazo antes de que el estilo disimule los datos;
-- la verificación se hace contra las fuentes;
-- existe ruta de rechazo, máximo de vueltas y parada general;
-- una persona firma el conjunto;
-- el registro permite seguir una frase hasta su origen;
-- el simulacro muestra dónde se detiene el error sembrado.
+Lista de verificación:
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Cajas y flechas sin criterios ni responsables |
-| Suficiente | Etapas definidas, controles situados, rechazo previsto y firma |
-| Sólido | Además declara lo no comprobado en cada etapa, prueba con errores sembrados y estima el tiempo humano |
+- La memoria contiene pares alineados y sin errores conocidos.
+- El glosario tiene quince términos o más, con estado y fuente.
+- El informe explica segmentos repetidos, parecidos y nuevos.
+- Se probó una exportación y se anotaron pérdidas.
+- Hay política de mantenimiento y confidencialidad.
+- Se muestran tres decisiones sobre coincidencias, con razón.
+
+Rúbrica breve:
+
+- **Insuficiente:** memoria sin revisión, sin glosario o informe de cifras sin interpretar.
+- **Suficiente:** archivos correctos y coherentes, con decisiones explicadas.
+- **Sólido:** además, detecta riesgos de contexto, gestiona variedades, prueba intercambio y deja reglas reutilizables.
 
 ## Límites
 
-Un buen diagrama puede dar una sensación de control que el trabajo diario no respalda. Con la prisa del calendario, las etapas se saltan, los criterios se aplican a medias y el registro se rellena de memoria el último día. Conviene revisar a mitad de proyecto si lo que se hace coincide con lo que está escrito, preguntando sin reproches a quienes lo ejecutan. Si una etapa se omite una y otra vez, quizá sobra, quizá cuesta demasiado o quizá protege algo que nadie ha explicado. En cualquiera de los tres casos es mejor cambiar el plano de forma explícita que mantener uno que describe un proceso inexistente, porque quien firme al final creerá que se cumplió.
+Esta clase enseña principios, no el manejo detallado de un programa; las funciones, nombres y porcentajes varían entre herramientas y versiones, así que verifica vigencia. Las tarifas por rangos de coincidencia son prácticas comerciales que cambian y se negocian; no se fija ninguna aquí.
 
-Tampoco hay que confundir trazabilidad con calidad. Puedes reconstruir paso a paso cómo se produjo un libro mediocre. El registro dice qué ocurrió; el juicio sobre si la obra sirve a sus lectores se hace leyéndola entera, algo que ninguna etapa parcial sustituye.
+La propiedad de una memoria depende del contrato y de la ley aplicable; no es asesoría legal. La integración de motores de traducción automática en la herramienta exige declarar su uso y revisar todo, como verás en la siguiente clase. En accesibilidad, conserva las etiquetas de idioma y la estructura del documento al importar y exportar, porque de ellas depende que el texto final se lea bien.
 
-La clase propone un diseño de trabajo, no una arquitectura informática. No explica cómo conectar herramientas ni compara productos, cuyas funciones cambian con frecuencia y conviene verificar.
+### ¿Puedo hacer todo esto con una hoja de cálculo?
 
-Los pipelines funcionan mejor con material regular y criterios claros. En obras donde la voz es el valor principal, como buena parte de la literatura, trocear el trabajo puede empobrecerlo, y no hay criterio de paso que mida bien lo que se pierde. En ese terreno la decisión es editorial y artística.
+Para aprender, sí: una columna de origen, otra de traducción, otra de estado y otra de notas reproducen la lógica. Lo que no tendrás es el cálculo de parecido ni la sugerencia automática, que puedes aproximar ordenando las frases alfabéticamente para agrupar las que empiezan igual. Para proyectos reales con repetición, una herramienta específica ahorra errores.
 
-El registro de quién hizo qué afecta también a las personas que trabajan: puede usarse para aprender o para vigilar. Conviene acordar de antemano su uso, y en algunos lugares la ley laboral o de protección de datos impone condiciones. Depende de la ley aplicable; no es asesoría legal.
+### ¿Me quita trabajo una memoria?
 
-La declaración de uso de IA hacia lectores y plataformas tiene reglas propias que se ven en Políticas de plataformas sobre IA. El registro interno es más detallado que esa declaración y le sirve de base.
+Puede quitar repeticiones, pero añade revisión y mantenimiento. El ahorro depende de cuánto se repita el texto y de la calidad de lo guardado.
 
-### Preguntas frecuentes
+### ¿Puedo usar la memoria de un cliente para otro?
 
-**¿Cuántas etapas debe tener?** Las que correspondan a fallos distintos que quieres detectar. Si dos etapas buscan lo mismo con el mismo método, fúndelas.
+Solo si tu contrato y la confidencialidad lo permiten. Por defecto, sepáralas.
 
-**¿Y si trabajo solo?** Puedes separar las etapas en el tiempo y cambiar de soporte: verificar un día, con las fuentes delante, y corregir otro. Es menos independiente que otra persona y mejor que una sola pasada.
+### ¿La herramienta puede empeorar mi estilo?
 
-**¿La firma final debe leerlo todo?** Depende del riesgo. En material sensible, sí. En otros casos puede cotejar una muestra y revisar el registro, dejando escrito qué miró.
+Puede, si trabajas siempre casilla por casilla y aceptas lo que aparece. El riesgo se reduce leyendo párrafos completos, variando la construcción cuando el original no exige repetirla y releyendo el documento exportado como lector. Distingue también qué repeticiones son deliberadas. En unas instrucciones, repetir la misma fórmula ayuda a quien sigue los pasos; en un texto de divulgación, la misma estructura tres veces seguidas cansa. La memoria favorece la igualdad, y eres tú quien decide cuándo la igualdad es una virtud. Si notas que tus traducciones empiezan a sonar todas iguales, traduce de vez en cuando un fragmento sin sugerencias y compara.
 
 ## Fuentes
 
-- NIST, *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1), 2024. Qué respalda: la existencia de riesgos específicos de la IA generativa que requieren controles; se consultó la ficha de la publicación (oficial, consultada el 2026-12-26).
-- OWASP GenAI Security Project, «LLM06:2025 Excessive Agency». Qué respalda: la aprobación humana en acciones de alto impacto y la limitación de permisos (oficial, consultada el 2026-12-26).
-- NIST, *Artificial Intelligence Risk Management Framework* (AI RMF 1.0). Qué respalda: asignar funciones y responsabilidades en la gestión de riesgos (sugerida, no consultada en esta versión).
-- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: la supervisión y responsabilidad humanas como principio (sugerida, no consultada en esta versión).
-- James Reason, *Human Error*, Cambridge University Press. Qué respalda: la idea de que varias barreras imperfectas pueden dejar pasar un fallo cuando sus huecos coinciden (sugerida, no consultada en esta versión).
+- OASIS, *XLIFF Version 2.1*, estándar de 2018. https://docs.oasis-open.org/xliff/xliff-core/v2.1/os/xliff-core-v2.1-os.html Qué respalda: finalidad del formato de intercambio de localización. (oficial, consultada el 2026-12-26)
+- LISA y GALA, especificación *TMX* (Translation Memory eXchange). Qué respalda: intercambio de memorias. (sugerida, no consultada en esta versión)
+- OmegaT, documentación del proyecto. Qué respalda: funciones de una herramienta TAO de código abierto. (sugerida, no consultada en esta versión)
+- ISO 17100, *Translation services — Requirements for translation services*. Qué respalda: proceso, recursos y revisión en servicios de traducción. (sugerida, no consultada en esta versión)
+- Bowker, Lynne. *Computer-Aided Translation Technology*, University of Ottawa Press. Qué respalda: principios de memorias y terminología. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase extiende Agentes editoriales a un flujo completo y usa lo aprendido en Alucinaciones y fact-checking y en Corrección asistida. Prepara Auditoría de obra asistida, que recorrerá el registro hacia atrás, y Registro de procedencia de intervenciones, que le dará forma estable.
-
-Tu pipeline mueve material de un sitio a otro: notas, entrevistas, borradores, a veces originales ajenos. Antes de ponerlo en marcha hay que preguntar de quién es cada cosa, quién puede verla y qué derechos existen sobre lo que sale. Esa es la materia de Copyright, procedencia y privacidad, la clase siguiente.
+Esta clase se apoya en Traducir no ficción y textos técnicos, de donde viene el glosario, y en Revisión de traducción y cotejo, que alimenta la memoria con correcciones. La siguiente clase, Traducción con IA: límites y revisión humana, aborda la tercera columna de la comparación: qué pasa cuando la propuesta no la escribió nadie y suena perfecta.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.14](../../32/14/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.16 →](../../32/16/README.md)**
+**[← Clase 32.14](../../32/14/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.16 →](../../32/16/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

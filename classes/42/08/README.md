@@ -1,423 +1,384 @@
 <div align="center">
 
-# 📗 Clase 42.08 — Hojas de cálculo para editores
+# 📗 Clase 42.08 — Libro, Reforma y censura
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 8 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 8 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.07](../../42/07/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.09 →](../../42/09/README.md)**
+**[← Clase 42.07](../../42/07/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.09 →](../../42/09/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-Hasta ahora has usado la hoja de cálculo como apoyo sin explicar cómo ordenarla. Esta clase la trata como lo que es: la herramienta diaria con la que un editor o un autor registra, comprueba y resume sus datos. De las clases de software y producción editorial traes la idea de versiones y de flujo de trabajo; de las clases anteriores, los indicadores que vas a calcular.
+En Edición renacentista y Aldo Manuzio viste un proyecto editorial dirigido a lectores instruidos, con marca propia y privilegios concedidos por una autoridad. En Gutenberg y la imprenta de tipos móviles aprendiste que la impresión exige inversión y permite multiplicar copias idénticas. Ahora esas dos cosas, la capacidad de multiplicar y la intervención de la autoridad, chocan en el terreno más sensible del siglo dieciséis: la religión y el poder.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. La editora ficticia Lucía Paredes recibe de la distribuidora un archivo de ventas. Las fechas están escritas como texto, el mismo libro aparece con tres nombres distintos, hay filas de subtotales en medio y celdas combinadas en la cabecera. Sumar la columna da un número que no coincide con la factura. Antes de analizar nada tiene que limpiar.
+La **Reforma protestante** fue un conjunto de movimientos que cuestionaron doctrinas, prácticas y la autoridad de la Iglesia de Roma, y dieron lugar a nuevas iglesias. Esta clase no estudia su teología ni juzga quién tenía razón. Estudia qué hizo con los libros cada parte.
 
-Vas a producir `ventas.xlsx` (o su equivalente en la hoja que uses): un **libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación**. Los nombres de las funciones de esta clase son los de las versiones en español de las hojas de cálculo más comunes; cambian según el programa y el idioma, así que verifica los tuyos.
+El caso que nos acompañará es inventado. Vicente Contreras, voluntario en un archivo parroquial, prepara una charla con el título «La imprenta nos hizo libres». En su borrador, los reformadores imprimen y la Iglesia prohíbe. Una asistente le pregunta qué pasaba con quienes publicaban contra los reformadores en las ciudades donde mandaban estos. Vicente no lo había mirado.
+
+Vas a producir `cronologia-control.md`: una cronología comentada de cinco episodios de impresión y control, con fuente y consecuencia de cada uno.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Diseñar una tabla ordenada con una fila por hecho y una columna por atributo.
-2. Limpiar un archivo real: fechas en texto, nombres inconsistentes, duplicados y filas intrusas.
-3. Escribir y explicar fórmulas de suma, promedio, porcentaje, conteo condicional y búsqueda.
-4. Construir una tabla dinámica que resuma ventas por género y mes, e interpretar sus resultados.
-5. Aplicar validación de datos para prevenir errores de entrada.
-6. Documentar fuentes, fórmulas, versiones y decisiones para que otra persona pueda revisar el libro.
+1. Explicar por qué la impresión alteró la escala y la velocidad de las disputas religiosas, sin presentarla como su causa.
+2. Describir los formatos usados en la polémica: tesis, panfletos, hojas con imágenes y traducciones.
+3. Distinguir licencia previa, privilegio, índice, expurgo y castigo posterior.
+4. Reconocer que distintas autoridades, de distintas confesiones y gobiernos, controlaron la imprenta.
+5. Analizar las estrategias de impresores y libreros ante el riesgo.
+6. Construir una cronología que separe hecho documentado, razón declarada y efecto comprobado.
 
 ## Por qué importa
 
-Casi todos los errores en datos de una editorial pequeña nacen en la hoja: una fila que no entra en la suma, una fecha que se entiende al revés, un número escrito como texto que la función ignora sin avisar. La hoja no protesta: entrega un resultado con la misma apariencia de seguridad cuando está mal que cuando está bien.
+Toda editorial toma decisiones sobre qué publicar bajo alguna presión: legal, económica, reputacional o de las plataformas que distribuyen. Los mecanismos que se ensayaron en este siglo, permiso previo, listas, responsabilidad del intermediario, retirada, siguen siendo categorías útiles para analizar una situación actual, aunque los contextos y las garantías sean muy distintos.
 
-Aprender unas pocas reglas de orden evita la mayor parte de esos problemas y, además, hace que el trabajo sobreviva a quien lo hizo. Un libro documentado se puede revisar, corregir y heredar.
+Además, este tema tienta a contar una historia de buenos y malos. Aprender a describir quién controlaba, con qué instrumento, con qué razones declaradas y con qué resultado te protege de la propaganda, propia y ajena. Comprender una razón no equivale a aprobarla.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tabla ordenada | Una fila por hecho, una columna por dato | Permite filtrar, sumar y resumir sin trampas |
-| Limpieza | Unificar tipos, nombres y duplicados | El cálculo parte de datos sucios si no |
-| Fórmulas | Calculan a partir de referencias | Rehacen el resultado al cambiar el dato |
-| Tabla dinámica | Agrupa y resume por campos | Explora sin escribir cada suma |
-| Validación | Restringe lo que se puede escribir | Previene errores en el origen |
-| Documentación | Explica fuentes y decisiones | Permite confiar y heredar |
+| Panfleto | Texto breve, barato y rápido de imprimir | Acelera la polémica y amplía el público |
+| Traducción | Textos sagrados y disputas en lenguas habladas | Cambia quién puede leer y discutir |
+| Licencia previa | Permiso antes de imprimir | Actúa sobre lo que aún no existe |
+| Índice | Lista de obras prohibidas o a corregir | Ordena el control de lo ya publicado |
+| Impresor | Intermediario con capital y riesgo | Se le puede presionar y también se escabulle |
+| Lectura | En voz alta, en grupo, a escondidas | El alcance supera al número de ejemplares |
 
 ## La idea, paso a paso
 
-### Qué es una tabla ordenada
+### Antes de Lutero: el control ya existía
 
-Una **tabla ordenada** tiene una sola fila de encabezados, una columna por atributo y una fila por hecho. En ventas, un hecho es un movimiento: «el 3 de marzo, 12 ejemplares del título X hacia la librería Y». Cada columna contiene un solo tipo de cosa: fecha, ISBN, título, canal, cantidad, precio.
+La preocupación por lo que se imprimía no nació con la Reforma. Las autoridades religiosas vigilaban escritos y enseñanzas desde mucho antes de la imprenta. Con la impresión, algunas reaccionaron pronto: en 1485 el arzobispo de Maguncia estableció un control sobre traducciones impresas; en 1487 el papa Inocencio VIII dictó una bula sobre examen previo; y en 1515 el quinto concilio de Letrán exigió aprobación antes de imprimir libros.
 
-Lo que rompe el orden es habitual en archivos hechos para mirar y no para calcular: celdas combinadas para que «se vea bonito», filas en blanco para separar, subtotales entre los datos, dos tablas en la misma hoja, colores que significan algo sin una columna que lo diga. La regla es separar: una hoja para datos, sin adornos, y otra para presentar.
+Esta secuencia corrige una idea frecuente. La censura de impresos no fue solo una reacción a la herejía protestante. Fue una extensión de una autoridad preexistente a una técnica nueva. Lo que hizo la Reforma fue volverla urgente y generalizada.
 
-El color es el ejemplo más traicionero. Si una fila amarilla significa «devolución», ninguna fórmula lo sabe y quien no vea el color tampoco. Añade una columna «tipo de movimiento» con valores «entrega» y «devolución».
+También hubo control secular. Reyes, príncipes y ciudades concedían privilegios, exigían permisos y castigaban escritos sediciosos o difamatorios. El poder civil y el religioso a veces coincidían y a veces competían por quién decidía.
 
-### Claves que identifican
+### Las tesis y los panfletos
 
-Para unir y agrupar necesitas claves estables. El **ISBN** identifica una publicación en un formato. Para una obra con varios formatos conviene además un **código de obra** propio. El título escrito a mano es una mala clave: un acento, un espacio o una mayúscula lo convierten en otro libro para la hoja.
+En 1517, Martín Lutero, fraile agustino y profesor en Wittenberg, redactó unas tesis para disputar sobre las indulgencias. Que las clavara en la puerta de una iglesia es un relato discutido; lo que está claro es que el texto se difundió, copiado e impreso, mucho más allá del ámbito académico para el que parecía pensado.
 
-Guarda el ISBN como **texto**, no como número. Si la hoja lo interpreta como número puede mostrarlo en notación científica o perder ceros iniciales en otros códigos. Los identificadores no se suman.
+Lutero y sus adversarios usaron el **panfleto**, un escrito breve, normalmente de pocas hojas en cuarto, sin encuadernar. En alemán se le llama *Flugschrift*, «escrito volante». Era barato, rápido de componer, fácil de transportar y de esconder, y un taller podía reimprimirlo en pocos días para su mercado.
 
-### Fechas, números y el problema del idioma
+La causa del auge no fue solo la técnica. Había una disputa que importaba a mucha gente, un autor con notable capacidad para escribir en alemán con fuerza y claridad, ciudades con varios impresores que competían, ausencia de un poder central capaz de frenarlo en todos los territorios y príncipes dispuestos a protegerlo. Quita alguna de esas condiciones y el resultado habría sido otro.
 
-Una fecha puede llegar como texto: «03/04/2026». ¿Es el 3 de abril o el 4 de marzo? Depende de la convención del archivo. Las hojas de cálculo interpretan según su configuración regional y pueden convertir unas fechas y dejar otras como texto, sin aviso. Un indicio: las fechas reales se alinean por defecto de una manera y el texto de otra, y las fórmulas de mes devuelven error.
+Para el impresor, la polémica era además negocio: texto corto, poco capital, venta rápida. Compara con el riesgo de una gran obra erudita y entenderás por qué muchos talleres se volcaron en ella.
 
-Lo mismo ocurre con los números: «1.200» puede ser mil doscientos o uno coma dos. Antes de importar, revisa el separador decimal y de miles, y el separador de campos en archivos de texto separados por comas o por punto y coma. Importa con la opción que permita declarar el tipo de cada columna.
+### Imágenes y voz
 
-Cuando sea posible, escribe las fechas en el formato año-mes-día, que no admite confusión y se ordena bien incluso como texto.
+Buena parte de la población no sabía leer, y eso no la dejaba fuera. Los panfletos y hojas llevaban **xilografías** que ridiculizaban al adversario o contraponían ejemplos. Lucas Cranach y su taller ilustraron en 1521 una obra que enfrentaba, en parejas de imágenes, escenas de la vida de Cristo con la conducta atribuida al papado. Los adversarios respondieron con sus propias imágenes.
 
-### La capa original y la copia limpia
+Además, alguien que sabía leer leía para otros en casas, talleres y tabernas, y los contenidos pasaban al sermón y a la canción. Por eso el número de ejemplares impresos no equivale al número de personas alcanzadas. Tampoco te autoriza a inventar cuántas fueron: di que la circulación oral amplió el alcance, sin cifra.
 
-Nunca edites el archivo tal como llegó. Guárdalo con un nombre que incluya la fecha y trabaja sobre una copia. Si algo sale mal, puedes volver al origen y comparar. Este hábito, que parece burocrático, resuelve las discusiones de «¿esto ya venía así?».
+### La traducción como acontecimiento editorial
 
-![Cuatro capas de un libro de cálculo: datos originales, datos limpios, cálculos y presentación, cada una alimentada por la anterior](../../../assets/diagramas/clases/42-08-1.svg)
+En 1522 se publicó el Nuevo Testamento traducido al alemán por Lutero, conocido como «testamento de septiembre», con grabados. Se reimprimió con rapidez y la Biblia completa apareció en 1534. Ya habían existido biblias impresas en alemán antes; la novedad estuvo en la traducción, hecha a partir de las lenguas originales y en una prosa de gran eficacia, y en el movimiento que la impulsaba.
 
-La figura muestra cuatro capas que se alimentan en una sola dirección. La conclusión que sostiene es que los datos fluyen hacia la presentación y nunca al revés. Deja de valer si alguien escribe un número a mano en la capa de presentación: desde ese momento el libro contiene dos verdades.
+William Tyndale tradujo al inglés el Nuevo Testamento; se imprimió en el continente, en Worms, en 1526, y los ejemplares entraron en Inglaterra de contrabando, donde las autoridades los quemaron. Tyndale fue ejecutado en 1536 cerca de Bruselas. Pocos años después, el gobierno inglés autorizó una Biblia en inglés que aprovechaba en buena parte su trabajo. La misma conducta pasó de delito a política oficial según quién gobernaba y qué le convenía.
 
-### La limpieza paso a paso
+La Iglesia católica no prohibió toda traducción en todo lugar, y hubo traducciones católicas; pero en varios territorios, y en los índices, se restringió con severidad la lectura de la Biblia en lengua vernácula sin permiso. La clase La Biblia y los textos sagrados como objeto histórico-literario estudia ese recorrido con más detalle.
 
-![Secuencia de limpieza: revisar la estructura, tipar fechas y números, unificar nombres, buscar duplicados y comprobar totales](../../../assets/diagramas/clases/42-08-2.svg)
+### Los instrumentos del control
 
-La secuencia propone un orden: primero la estructura, luego los tipos, después los nombres y duplicados, y al final la conciliación. Sostiene la idea de que no sirve buscar duplicados si el mismo libro se escribe de tres maneras. Deja de valer como fórmula fija: algunos archivos exigen volver atrás tras conciliar y descubrir filas mal tipadas.
+Conviene nombrar cada herramienta, porque actúan en momentos diferentes.
 
-**Estructura.** Elimina filas de título, subtotales y filas en blanco de la copia; descombina celdas; deja un encabezado. **Tipos.** Convierte fechas y cantidades; revisa que ninguna celda numérica sea texto. **Nombres.** Recorta espacios sobrantes con la función de limpieza de espacios y unifica con una tabla de correspondencias: «Faros del sur», «Faros del Sur» y «FAROS DEL SUR» deben llevar al mismo código de obra. **Duplicados.** Antes de borrar, comprueba que sean duplicados y no dos entregas iguales el mismo día. **Totales.** Compara la suma limpia con el total del archivo de origen o de la factura.
+La **licencia** o aprobación previa obliga a presentar el original a un examinador antes de imprimirlo. El **privilegio** concede exclusiva sobre una obra y solía ir unido a la licencia: protección comercial y control en un mismo documento. El **registro de talleres** limita quién puede tener prensa. La **inspección** revisa librerías, ferias y cargamentos. El **índice** es una lista de autores y obras prohibidos. El **expurgo** permite que un libro circule si se tachan o suprimen pasajes. Y el **castigo** alcanza a autores, impresores, vendedores y lectores con multas, confiscación, cárcel o, en los casos más graves, la muerte.
 
-Anota cada transformación: «se eliminaron 6 filas de subtotal; se convirtieron 214 fechas; se unificaron 3 variantes de un título; 2 filas marcadas como posible duplicado, confirmadas con la distribuidora».
+![Secuencia de momentos en que una autoridad podía intervenir sobre un libro, antes, durante y después de imprimirlo](../../../assets/diagramas/clases/42-08-1.svg)
 
-### Referencias: relativas y absolutas
+El recorrido muestra que el control puede actuar antes de que exista el libro o mucho después. Se ve que cada punto exige recursos distintos: el examen previo necesita censores; la inspección, agentes y fronteras. Sostiene la conclusión de que la eficacia dependía de la capacidad real de una autoridad y no solo de la norma. Deja de valer si se entiende como secuencia obligatoria: la mayoría de los libros no pasaba por todos los puntos y muchos escapaban a varios.
 
-Una fórmula se escribe apuntando a celdas. Al copiarla, las **referencias relativas** se desplazan: si en la fila 2 dice B2*C2, en la 3 dirá B3*C3. Las **referencias absolutas**, marcadas con el signo de dólar, no se mueven: $H$1 sigue siendo H1 en todas las filas. Usa absolutas para parámetros comunes, como el porcentaje de descuento, y colócalos en una hoja de parámetros con su nombre. Un número fijo dentro de una fórmula, como 0,5, es un parámetro escondido que nadie encontrará cuando cambie el acuerdo.
+### El Edicto de Worms y los índices
 
-### Cinco fórmulas y para qué sirven
+En 1521, tras la dieta celebrada en Worms, un edicto imperial declaró fuera de la ley a Lutero y prohibió imprimir, vender, poseer y leer sus escritos. Su aplicación fue muy desigual, porque el Imperio era un mosaico de territorios con sus propias autoridades. La norma dice lo que se quería; la circulación muestra lo que se logró.
 
-Supón columnas en la hoja «datos»: A fecha, B código de obra, C canal, D tipo de movimiento, E cantidad.
+Hacia mediados de siglo, universidades y autoridades elaboraron **índices**. La Facultad de Teología de París y la Universidad de Lovaina publicaron listas en los años cuarenta. La Inquisición española publicó índices, destacadamente el de 1559 bajo el inquisidor Fernando de Valdés. El mismo año apareció un índice romano promovido por el papa Paulo IV, muy severo; en 1564 se promulgó otro, asociado al concilio de Trento, con reglas generales que sirvieron de base durante mucho tiempo. En 1571 se creó una congregación romana dedicada al índice. La institución del índice romano perduró hasta 1966.
 
-**Suma condicionada.** Para las entregas de la obra FAR01: =SUMAR.SI.CONJUNTO(datos!E:E; datos!B:B; "FAR01"; datos!D:D; "entrega"). Suma E solo donde se cumplen todas las condiciones. La versión con un solo criterio es SUMAR.SI.
+El índice español era distinto del romano: tenía su propia autoridad, sus criterios y sus listas. No los mezcles. En la clase Historia de la censura y del índice verás el recorrido completo; aquí importa su origen.
 
-**Conteo condicionado.** =CONTAR.SI.CONJUNTO(datos!B:B; "FAR01"; datos!D:D; "devolución") cuenta filas de devolución, no ejemplares. Distinguir contar filas de sumar cantidades evita un error frecuente.
+Las listas plantean un problema práctico que todo catalogador entiende. Hay que identificar bien las obras, porque un título parecido o un autor con nombre común pueden arrastrar libros inocentes, y hay que actualizarlas, porque la producción no se detiene.
 
-**Promedio.** =PROMEDIO.SI(datos!D:D; "entrega"; datos!E:E) calcula la cantidad media por movimiento de entrega. No es la venta media por mes; para eso necesitas agrupar por mes primero.
+### El control en territorios protestantes
 
-**Porcentaje.** Si en H2 tienes entregas y en I2 devoluciones, =SI(H2=0; "sin entregas"; I2/H2) devuelve la tasa y evita la división por cero con un mensaje. Da formato de porcentaje a la celda, sin multiplicar por 100 a mano.
+Vicente debe mirar esta parte. Las autoridades de ciudades y territorios reformados también examinaron, prohibieron y castigaron. En Ginebra, donde la influencia de Juan Calvino era grande, se exigía autorización para imprimir; en 1553, Miguel Servet fue condenado y quemado por sus doctrinas, junto con ejemplares de su obra. Los anabaptistas y otros grupos fueron perseguidos por católicos y protestantes. En Inglaterra, la corona controló la imprenta bajo gobiernos de distinta orientación; en 1557 se concedió carta a la compañía de los *Stationers*, el gremio de libreros e impresores de Londres, que administraba un registro y tenía facultades para buscar impresos ilícitos.
 
-**Búsqueda.** Para traer el género de una obra desde la hoja «obras»: =BUSCARV(B2; obras!A:C; 3; FALSO). El FALSO exige coincidencia exacta; sin él puede devolver un valor equivocado sin avisar. En versiones recientes existe BUSCARX, que permite buscar en cualquier dirección y definir qué mostrar si no encuentra. Envuelve la búsqueda con SI.ERROR solo para mostrar un mensaje útil, nunca para ocultar silenciosamente un problema.
+No significa que todos los controles fueran iguales en alcance o dureza. Significa que la frontera entre libertad y censura no coincide con la frontera entre confesiones. Quien defendía su propia libertad de imprimir no siempre defendía la del adversario.
 
-Los separadores entre argumentos, punto y coma o coma, dependen de la configuración regional.
+### Lo que pedían quienes imprimían
 
-### Cuadres y controles automáticos
+No imagines a los impresores como un gremio unido en defensa de la libertad. Muchos pedían privilegios, denunciaban a competidores que imprimían sin permiso y colaboraban con las autoridades cuando eso protegía su negocio. Una regla de licencias podía molestar por las demoras y convenir porque cerraba el paso a recién llegados. El registro de un gremio servía a la vez para vigilar contenidos y para repartir derechos de copia entre sus miembros.
 
-Añade una hoja de controles con fórmulas que deban dar cero o verdadero: suma de la hoja limpia menos total del original; número de filas con género no encontrado; cantidades negativas donde no deberían; fechas fuera del periodo. Cuando un control falle, se ve antes de que lo vea otra persona. Es más fiable que la buena memoria.
+Esa mezcla explica por qué los sistemas de control duraron: encontraban apoyo en parte de los controlados. Al analizar cualquier norma, pregunta quién la padece, quién la aplica y quién gana con ella, sin suponer que son tres grupos distintos.
 
-### Tablas dinámicas
+### La respuesta católica por escrito
 
-Una **tabla dinámica** agrupa los datos por uno o más campos y calcula un resumen: suma, conteo, promedio. La ayuda de Google Sheets consultada el 2026-12-26 explica que sirve para reducir un gran conjunto de datos y examinar relaciones, que requiere encabezados en cada columna y que se actualiza cuando cambian las celdas de origen; otras hojas de cálculo ofrecen la misma idea, con diferencias en cómo se actualizan.
+La Iglesia de Roma y sus defensores no se limitaron a prohibir. Teólogos y polemistas contestaron con tratados, panfletos y predicación. Una dificultad que a menudo se señala es de estrategia: parte de las primeras respuestas se escribió en latín y con el estilo de la disputa académica, mientras el adversario se dirigía en lengua hablada a un público amplio. Contestar en la lengua del lector significaba, además, aceptar que ese lector juzgara una cuestión que se quería reservada a los entendidos.
 
-Para el ejemplo del temario: filas «género», columnas «mes», valores «suma de cantidad», filtro «tipo = entrega». En segundos tienes las entregas por género y mes. Con cifras inventadas, podrías ver que narrativa breve entregó 140 en marzo y 90 en abril, y divulgación 210 y 260. Antes de interpretar: ¿el filtro excluye devoluciones o las resta?, ¿los meses vienen de fechas reales?, ¿hay celdas sin género que aparecen como «(vacío)»?
+Ese dilema interesa a cualquiera que comunique algo especializado. Responder en tus términos preserva el rigor y pierde audiencia; responder en los términos del público la gana y concede que el público opine. No hay salida sin costo, y la elección revela a quién consideras tu interlocutor.
 
-![Dos maneras de resumir datos: fórmulas que calculan casillas concretas y tablas dinámicas que reagrupan la información con pocos clics](../../../assets/diagramas/clases/42-08-3.svg)
+Con el tiempo, la respuesta católica incluyó una producción abundante de obras de devoción, enseñanza y controversia en lenguas vernáculas, de modo que el contraste inicial no describe todo el siglo.
 
-La comparación contrapone la fórmula con la tabla dinámica. Lo que se ve es que una muestra la lógica en la casilla y la otra reagrupa rápido sin escribirla. La conclusión es que se complementan: la dinámica explora, las fórmulas fijan lo que se informará. Deja de valer si la tabla dinámica no se actualiza tras añadir filas: algunas requieren ampliar el rango o refrescar.
+### Las razones declaradas
 
-### Filtros y ordenar sin romper
+Para describir sin caricaturas, pregunta qué decía proteger cada autoridad: la salvación de las almas, el orden público, la unidad religiosa como base de la paz, el honor del príncipe, los fieles sencillos frente a interpretaciones erróneas. En una sociedad donde religión y gobierno estaban entrelazados, disentir en doctrina podía percibirse como amenaza política.
 
-Los filtros ocultan filas para mirar un subconjunto; ojo, las fórmulas normales suman también las ocultas. Para sumar solo lo visible se usan funciones específicas como SUBTOTALES. Al ordenar, selecciona toda la tabla: ordenar una columna sola desordena la relación entre campos y es uno de los errores más difíciles de detectar después.
+Recoger esas razones no las hace aceptables según los criterios actuales de libertad de expresión. Te permite explicar por qué personas de su tiempo apoyaban el control, qué incentivos tenían y por qué no era fácil encontrar defensores de una libertad general de imprenta.
 
-### Validación de datos
+Y contrasta razón declarada con efecto. Un privilegio podía justificarse como garantía de calidad y servir, en la práctica, para asegurar un monopolio.
 
-La **validación** restringe lo que una celda admite: una lista de canales, un número entero mayor que cero, una fecha dentro del periodo. Es la forma más barata de calidad, porque impide el error en el momento de escribir. Para el canal, una lista desplegable con «distribuidora», «feria», «web» evita «Feria», «ferias» y «Fería».
+### Cómo se movían los impresores
 
-Combina validación con una nota que diga qué hacer si el caso no está en la lista. Sin salida, la persona escribirá cualquier cosa para que la celda la deje avanzar.
+El impresor arriesgaba más que un lector: tenía local, herramientas y existencias que se podían confiscar. Sus respuestas fueron variadas.
 
-### Nombres, versiones y colaboración
+![Cuatro cuadrantes que cruzan publicar o no publicar un texto polémico con hacerlo a la vista u ocultando los datos](../../../assets/diagramas/clases/42-08-2.svg)
 
-Nombra los archivos con fecha en formato año-mes-día y una descripción corta: `2026-03-31_ventas_distribuidora_original.csv`. Evita «final», «final2» y «definitivo de verdad». Si trabajas en un servicio en línea, aprende a usar su historial de versiones, pero no confíes solo en él: exporta copias en fechas de cierre.
+El cuadro cruza la decisión de publicar con la de hacerlo a la vista. Se ve que hay opciones intermedias entre obedecer y desafiar. Sostiene la conclusión de que el control no solo eliminaba textos: también los modificaba, los desplazaba y los ocultaba. Deja de valer si se toma como mapa de motivos, porque una misma persona podía publicar con nombre una obra y sin él otra, y la convicción se mezclaba con el interés.
 
-Si varias personas editan, acuerda quién carga qué. Dos personas corrigiendo nombres a la vez, con criterios distintos, deshacen el trabajo.
+El **pie de imprenta falso** atribuía el libro a un impresor inexistente o a una ciudad lejana. El anonimato protegía también a los autores. La **impresión en otro territorio** y el contrabando aprovechaban que las jurisdicciones terminaban en una frontera. El **expurgo** y la autocensura permitían seguir vendiendo.
 
-### La hoja de documentación
+Cristóbal Plantino, establecido en Amberes, muestra la complejidad. Levantó uno de los talleres más importantes de Europa, imprimió con apoyo del rey Felipe II una gran Biblia en varias lenguas y obtuvo el lucrativo suministro de libros litúrgicos, al tiempo que sus vínculos con círculos religiosos poco ortodoxos han sido objeto de estudio. Sobrevivir podía significar mantener relaciones con varios lados.
 
-La primera pestaña explica el libro: propósito, fuentes con fecha de consulta, hojas y su contenido, definiciones de cada columna, lista de transformaciones, fórmulas principales con su explicación, controles y su estado, responsable y fecha de actualización. Un párrafo de «límites»: qué datos faltan y qué no debe concluirse.
+### Polémica, difusión y control
 
-No necesita ser larga. Necesita estar al día. Una documentación que describe el libro de hace tres meses engaña más que la ausencia.
+![Ciclo en que un texto polémico se difunde, provoca respuesta escrita y prohibición, y la circulación clandestina reinicia la disputa](../../../assets/diagramas/clases/42-08-3.svg)
 
-### Funciones de texto y de fecha que ahorran trabajo
+El ciclo resume una dinámica: publicar provoca respuesta, la prohibición puede despertar interés y la demanda alimenta nuevos caminos. Se ve que la censura y la circulación no son dos líneas separadas. Sostiene la idea de que prohibir no equivale a suprimir. Deja de valer como ley: muchas prohibiciones sí tuvieron éxito, obras enteras dejaron de circular, autores callaron y lectores se abstuvieron por miedo. El silencio deja menos huellas que el escándalo, y por eso se subestima.
 
-Muchas limpiezas se resuelven con funciones de texto. **ESPACIOS** recorta espacios sobrantes al principio, al final y repetidos entre palabras. **MAYUSC**, **MINUSC** y **NOMPROPIO** ayudan a comparar variantes, aunque NOMPROPIO puede capitalizar mal preposiciones y siglas: no la uses a ciegas para títulos. **SUSTITUIR** reemplaza una cadena por otra, útil para quitar una coletilla como «(tapa)». **IZQUIERDA**, **DERECHA** y **EXTRAE** toman partes de un código.
+### Francia: carteles, miedo e impresores
 
-Con fechas, **AÑO**, **MES** y **DIA** extraen partes y **FECHA** las compone. Si MES devuelve un error, la celda es texto. Para agrupar por mes en una columna auxiliar es útil construir una clave como «2026-04», que se ordena correctamente. Escribe en la documentación qué columnas auxiliares añadiste y por qué.
+El caso francés muestra lo rápido que podía cambiar el clima. En octubre de 1534 aparecieron en París y otras ciudades unos carteles impresos que atacaban con dureza la misa; el episodio se conoce como el **asunto de los pasquines**. La reacción de la corona de Francisco I fue severa, con persecuciones y ejecuciones, y en enero de 1535 llegó a ordenarse la suspensión de toda impresión, medida que no pudo sostenerse.
 
-Trabaja siempre en una columna nueva y conserva la original. Si una transformación sale mal, comparas y corriges sin haber perdido nada.
+Fíjate en el formato. Un cartel pegado en una pared no necesita comprador ni librería: sale al encuentro de quien pasa. Para una autoridad, eso es especialmente inquietante, porque no hay elección de lectura y el mensaje aparece en el espacio que ella considera suyo.
 
-### Errores de la hoja y cómo leerlos
+Los impresores franceses vivieron las consecuencias. Étienne Dolet, humanista e impresor de Lyon, fue condenado y ejecutado en París en 1546, tras varios procesos en los que sus publicaciones tuvieron peso. Robert Estienne, gran impresor parisino que había preparado ediciones de la Biblia con notas discutidas por los teólogos de la Sorbona, se marchó a Ginebra hacia 1550. Irse era otra respuesta al control, y se llevaba consigo conocimiento, tipos y oficio. Las ciudades que acogían ganaban capacidad editorial; las que expulsaban, la perdían.
 
-Los mensajes de error no son un fracaso; son pistas. **#¡DIV/0!** indica una división por cero o por celda vacía. **#N/A** dice que una búsqueda no encontró el valor, a menudo por un código mal escrito. **#¡VALOR!** aparece cuando se opera con texto. **#¡REF!** señala una referencia a una celda que se borró. **#¿NOMBRE?** suele deberse a un nombre de función mal escrito o de otro idioma.
+### La imprenta al servicio de la enseñanza confesional
 
-La tentación es envolver todo con SI.ERROR y devolver cero. Es una mala idea: un libro no encontrado se convierte en ventas cero sin que nadie lo note. Si usas SI.ERROR, haz que devuelva un texto como «código no encontrado» y cuenta esas celdas en la hoja de controles.
+Sería un error imaginar la imprenta como herramienta solo de la disidencia. Todas las partes la usaron para enseñar su doctrina. Lutero publicó en 1529 sus catecismos, breves y pensados para la memorización en casa y en la escuela. Del lado católico, los catecismos de Pedro Canisio, a partir de 1555, y el catecismo romano posterior al concilio de Trento tuvieron amplísima difusión. Misales y breviarios revisados se imprimieron en grandes cantidades, con privilegios que aseguraban a ciertos talleres un negocio estable.
 
-### Probar fórmulas con casos conocidos
+Para el editor, esta es la otra cara del control: la autoridad no solo prohíbe; también **encarga, recomienda y concede exclusivas**. Un impresor podía depender de ese favor tanto como temer una condena. La influencia sobre lo que se publica se ejerce con castigos y con premios, y los premios se notan menos.
 
-Antes de confiar en una fórmula, pruébala con cinco filas inventadas cuyo resultado calcules a mano. Incluye casos límite: una fila vacía, una devolución sin entregas, una fecha del último día del periodo, un título con dos formatos. Si la fórmula responde bien, extiéndela. Guarda el caso de prueba en una pestaña: servirá cuando cambies algo.
+Cuando analices un caso actual, pregunta por ambas cosas: qué se impide y qué se financia o se promueve. Un catálogo puede orientarse sin que nadie haya prohibido nada.
 
-Este hábito es especialmente útil con fórmulas que sugiere una herramienta automática. La sugerencia puede funcionar en el caso normal y fallar en el límite, que es donde están los errores que cuestan dinero.
+### España y la península
 
-### Calidad de datos: medirla además de limpiarla
+En la monarquía hispánica, una pragmática de 1502 ya exigía licencia para imprimir e importar libros, y otra de 1558 reforzó el sistema: la licencia correspondía al Consejo de Castilla, con requisitos sobre el original y el ejemplar impreso, y penas muy graves para ciertas infracciones. La Inquisición actuaba por su lado sobre la doctrina. De ahí que los libros españoles de la época lleven en sus primeras páginas aprobaciones, licencia, privilegio y tasa, es decir, el precio de venta fijado.
 
-Limpiar una vez no basta si el problema se repite. Mide la calidad en cada carga con cuatro cuentas sencillas: filas con campos obligatorios vacíos, filas con tipos inválidos, variantes nuevas de un título que no están en la tabla de correspondencias y diferencias entre totales. Anótalas en una tabla con la fecha de carga.
+Esas páginas preliminares son un documento excelente para tu evidencia: muestran quién autorizó, cuándo y bajo qué condiciones. Si consultas una edición antigua digitalizada, búscalas antes del texto.
 
-Con el tiempo verás patrones. Si cada mes llegan variantes nuevas del mismo título, conviene pedir a quien lo envía que use el ISBN o un código fijo. Esa conversación ahorra más trabajo que cualquier fórmula. La causa de un dato sucio suele estar en el origen, y corregirla allí es más barato que repararlo después.
+### ¿Fue la imprenta la causa de la Reforma?
 
-### Unir dos archivos
+Una respuesta afirmativa simple no basta. Hubo movimientos de reforma y disidencia anteriores a la imprenta, como los asociados a John Wyclif o Jan Hus, que se difundieron con manuscritos y predicación y fueron condenados. La imprenta no creó el desacuerdo. Sí cambió la velocidad, el volumen y la dificultad de contenerlo.
 
-Con frecuencia necesitas juntar, por ejemplo, las ventas de la distribuidora con las de las ferias. La forma segura es **apilar** ambas en una tabla con las mismas columnas y una columna «fuente», no colocarlas lado a lado. Antes de apilar, alinea nombres de columnas, unidades, formatos de fecha y el significado de cada tipo de movimiento. La columna de fuente permite separar después y detectar qué archivo introdujo un problema.
+La formulación prudente es que la impresión fue una condición que favoreció la difusión de la Reforma, junto con factores religiosos, políticos, sociales y económicos, cuyo peso relativo discuten los historiadores.
 
-Para añadir atributos, como género o formato, usa una tabla de referencia de obras y una búsqueda por código. No escribas el género a mano en cada fila de ventas: terminará con tres grafías y habrá que limpiar de nuevo.
+### La autocensura y el silencio
 
-### Unidades y moneda dentro de la tabla
+El control más difícil de ver es el que ocurre antes de que nadie lo ejerza. Un autor que no escribe un capítulo, un traductor que elige una palabra más tibia o un librero que no expone un título anticipan la reacción y se protegen. La autocensura no deja expediente. Puede sospecharse por comparación, por ejemplo entre un manuscrito y su versión impresa, o entre las ediciones de una obra en territorios con reglas distintas, y a veces por lo que alguien confiesa en una carta.
 
-Cada columna numérica debe indicar su unidad en el encabezado: «cantidad (ejemplares)», «precio (moneda local, con impuestos)». Si hay varias monedas, añade una columna de moneda y no sumes columnas mezcladas. Si conviertes, hazlo en una columna nueva con el tipo de cambio y su fecha en la tabla de parámetros. Nunca sobrescribas el importe original con el convertido.
+Por eso una cronología hecha solo de prohibiciones y procesos retrata la parte visible. Añade una línea final sobre lo que ese método no alcanza a ver.
 
-### Ventas netas y movimientos negativos
+### Qué cambia según tu papel
 
-Hay dos diseños válidos para devoluciones. En el primero, la cantidad siempre es positiva y el tipo dice si es entrega o devolución; las netas se calculan como entregas menos devoluciones con dos sumas condicionadas. En el segundo, las devoluciones llevan cantidad negativa y la suma simple da las netas. El segundo es cómodo y frágil: basta que alguien ingrese una devolución positiva para inflar las ventas. Elige uno, escríbelo en la documentación y añade una validación que lo haga cumplir.
+Como **lector**, fíjate en quién publica y en qué contexto. Como **autor**, recuerda que el anonimato protege y también reduce la responsabilidad visible. Como **editor**, distingue entre rechazar un texto por criterio, que es parte del oficio, y que una autoridad impida publicarlo. Como **distribuidor o plataforma**, verás que los intermediarios son un punto de presión. Lo que hoy permite o prohíbe la ley depende de cada país y esta clase no es asesoría legal.
 
-En el ejemplo de Faro de Tinta se usa el primero, porque permite además contar devoluciones por cliente sin interpretar signos.
+### Cómo se sabe lo que circulaba
 
-### Presentar sin destruir los datos
+Una norma que prohíbe algo prueba que alguien quería impedirlo, y a menudo que ocurría. No prueba cuánto. Para acercarse a la circulación real se combinan fuentes de distinto tipo. Los **ejemplares conservados** muestran ediciones, reimpresiones y a veces tachaduras hechas por un censor. Los **expedientes** de tribunales registran qué libros se encontraron en casa de una persona y cómo dijo haberlos obtenido, con la reserva de que son declaraciones tomadas bajo presión. Los **inventarios** de libreros enumeran existencias. Las **cartas** hablan de envíos, encargos y temores. Las **listas de prohibidos** sirven a veces, paradójicamente, como noticia de que una obra existió, incluso cuando no se conserva ningún ejemplar.
 
-La hoja de resumen puede tener formato, títulos y notas. Puede redondear para mostrar, pero el cálculo debe conservar los decimales: redondear antes de sumar acumula diferencias. Muestra el periodo y la fecha de corte en el encabezado del resumen. Si alguien imprime o exporta a PDF, verá a qué fecha corresponde.
+Cada fuente tiene un sesgo. El expediente retrata al que fue descubierto, no al que pasó inadvertido. El ejemplar tachado muestra que ese libro fue revisado, no que todos lo fueran; y muchos expurgos se hicieron con poco celo, dejando legible lo que debía ocultarse. Cuando en tu cronología escribas «efecto», indica de cuál de estas fuentes sale o admite que no tienes ninguna.
 
-### Compartir el libro
+Un ejercicio breve ayuda a fijarlo. Toma una sola afirmación, por ejemplo «los libros de Lutero circularon a pesar del edicto», y escribe qué fuente la sostendría mejor, qué fuente solo la sugeriría y cuál podría contradecirla. Una reimpresión fechada después de 1521 en una ciudad del Imperio la sostiene con fuerza; una queja de una autoridad la sugiere; un territorio donde las confiscaciones fueron eficaces obliga a precisar que circularon en unos lugares y no en todos. La afirmación mejora cuando pierde generalidad y gana lugar y fecha.
 
-Antes de enviar una hoja a otra persona, revisa tres cosas. Que no contenga datos personales ni confidenciales innecesarios, incluidas pestañas ocultas y comentarios. Que las fórmulas no dependan de archivos en tu computador. Y que se abra en la herramienta de quien la recibe sin perder funciones. Si solo debe leer, envía una copia en formato de solo lectura con la documentación incluida.
-
-### Gráficos dentro de la hoja y sus límites
-
-La hoja puede crear gráficos en pocos clics, y es cómodo para explorar. Antes de enviarlos, revisa que el rango incluya solo lo que quieres, que los ejes tengan unidad y que el título diga qué se ve. Un gráfico que sigue apuntando al rango antiguo puede omitir los datos nuevos sin aviso. La siguiente clase se ocupa de elegir y diseñar gráficos; aquí basta saber que un gráfico es tan bueno como los datos limpios que lo alimentan, y que no debe contener cifras que no existan en una tabla revisable.
-
-### Cuánto tiempo invertir en limpiar
-
-No todo archivo merece la misma dedicación. Si la decisión es menor y reversible, basta limpiar lo que afecta al cálculo que necesitas y declarar el resto como pendiente. Si se trata de regalías que se pagarán a una autora, la limpieza debe ser completa y revisada por una segunda persona, porque un error tiene consecuencias para alguien que confía en tu número. Ajusta el rigor al riesgo y escribe el criterio.
-
-### Proteger datos personales
-
-Una hoja con compradores de tu web contiene datos personales. Guarda solo lo que necesitas, limita quién puede abrir el archivo, no lo envíes por correo sin protección y borra lo que ya no tengas motivo para conservar, según la ley aplicable. Para analizar ventas normalmente no necesitas nombres ni correos: quítalos de la copia de análisis.
-
-### Nombrar rangos y hojas
-
-Los nombres claros ahorran errores. Llama a las hojas «original», «datos», «obras», «parametros», «calculos», «resumen», «controles» y «documentacion», sin espacios ni tildes si vas a intercambiar archivos entre programas. Si tu herramienta permite nombrar rangos, un nombre como «descuento» hace que una fórmula se lea casi como una frase. Cuando los datos crecen, usar la función de «tabla» de tu programa, que extiende fórmulas y rangos automáticamente, evita que la última fila nueva quede fuera de la suma, uno de los fallos más difíciles de notar.
-
-No cambies el nombre de una columna sin revisar las fórmulas y la documentación. Si el proveedor de los datos cambia el encabezado, ajusta la importación en un solo lugar.
-
-### El ritmo de carga y el cierre del periodo
-
-La limpieza se vuelve ligera si tiene un ritmo. Define un día de carga, por ejemplo el primer lunes del mes, y una lista corta: guardar el original, copiar a la capa limpia, aplicar las reglas, ejecutar los controles, actualizar la dinámica y anotar la fecha. Cuando un periodo esté cerrado, consérvalo sin modificaciones y trabaja el siguiente aparte. Si llega una corrección de un mes pasado, regístrala como un movimiento de ajuste con su fecha, no reescribiendo el original: así los informes ya entregados siguen siendo explicables.
-
-Escribe también quién aprueba un cierre. En una editorial de una persona es ella misma, pero la casilla la obliga a mirar los controles antes de dar el dato por bueno.
-
-### Cuándo la hoja ya no basta
-
-Con pocos miles de filas, una hoja funciona bien. Si varias personas capturan a la vez, el volumen crece mucho o necesitas permisos finos, conviene una base de datos o un sistema de gestión editorial. No es un fracaso de la hoja: es haberla superado. Migrar es más fácil si tus datos ya son tablas ordenadas con claves estables.
-
-### Fórmulas sugeridas por inteligencia artificial
-
-Un asistente puede proponer fórmulas y explicar errores. Verifica siempre: pruébala con un caso pequeño cuyo resultado conozcas a mano, mira cómo responde a celdas vacías y a texto, y no pegues datos personales ni confidenciales en servicios sin autorización. Declara el uso en la plantilla. Una fórmula plausible puede estar mal en un detalle, como el tipo de coincidencia de una búsqueda.
+Este razonamiento sirve igual para el presente. Que una plataforma publique una norma sobre contenidos no te dice cómo la aplica, a quién y con qué frecuencia; para eso necesitas casos, cifras con fuente o testimonios, cada uno con sus límites.
 
 ## Ejemplo guiado
 
-### Caso: el archivo de la distribuidora
+### Caso 1: la charla de Vicente
 
-Datos inventados.
+El borrador es ficticio.
 
-**Antes.** El archivo tiene título en la primera fila, encabezados combinados, subtotales por librería y fechas como «3-abr» en unas filas y «04/03/2026» en otras. La suma de la columna de cantidades da 2.380; la factura, 1.190.
+> «La imprenta nos hizo libres. Lutero publicó la verdad y la Iglesia quemó libros para que la gente siguiera ignorante».
 
-**Paso 1: copia.** Lucía guarda el original sin tocar.
+**Paso 1, identificar juicios y hechos.** «Nos hizo libres» y «publicó la verdad» son juicios. «La Iglesia quemó libros» es un hecho parcial. «Para que siguiera ignorante» atribuye una intención.
 
-**Paso 2: estructura.** Elimina título, filas en blanco y subtotales. Al quitar los subtotales, la suma baja de 2.380 a 1.190: la diferencia se explicaba porque los subtotales duplicaban el total.
+**Paso 2, completar actores.** Faltan los controles en territorios protestantes, los poderes civiles y los impresores.
 
-**Paso 3: tipos.** Convierte fechas. Las ambiguas las confirma con la distribuidora, que aclara que usa día-mes-año.
+**Paso 3, reescribir.** Versión inventada:
 
-**Paso 4: nombres.** Crea una tabla de correspondencia:
+> «La imprenta permitió que una disputa religiosa llegara con rapidez a muchas ciudades. Autoridades católicas y protestantes, además de reyes y concejos, trataron de decidir qué podía imprimirse. Algunos libros se prohibieron; otros circularon a escondidas. Las razones que daban iban desde proteger la fe hasta mantener el orden».
 
-| Como venía | Código |
-| --- | --- |
-| Faros del sur | FAR01 |
-| Faros del Sur | FAR01 |
-| FAROS DEL SUR (tapa) | FAR01 |
+**Paso 4, preparar un episodio.** Vicente elige Tyndale y muestra la paradoja de la prohibición y la posterior autorización de una Biblia inglesa.
 
-**Paso 5: tipo de movimiento.** Las devoluciones venían con signo negativo y un color. Añade la columna «tipo» y deja la cantidad en positivo con su tipo.
+**Antes y después.** El primer texto repartía medallas. El segundo permite preguntar quién, con qué herramienta y con qué efecto.
 
-**Paso 6: cuadrar.** Entregas menos devoluciones coincide con lo facturado neto. Los controles dan cero.
+### Caso 2: ficha de un episodio
 
-**Paso 7: tabla dinámica.** Entregas por género y mes, filtradas por tipo.
+Esta ficha usa un hecho documentado en sus líneas generales; los campos muestran el método.
 
-**Después.** La hoja de documentación anota: «Fuente: archivo de la distribuidora del periodo marzo-abril. Transformaciones: se quitaron subtotales y título; 17 fechas confirmadas; 3 variantes unificadas. Límite: los datos son entregas al canal, no ventas a lector».
+> Episodio: Edicto de Worms. Año: 1521. Autoridad: imperial. Mecanismo: proscripción del autor y prohibición de imprimir, vender, poseer y leer. Razón declarada: herejía y perturbación. Efecto: aplicación muy desigual; los escritos siguieron imprimiéndose en varios territorios. Fuente: obra de referencia sobre la Reforma, anotada con página. Lo que no sé: cuántos ejemplares se confiscaron.
 
-### Cómo se ve la hoja de controles
+Observa que el efecto no se deduce de la norma y que la última línea declara un hueco.
 
-Una muestra inventada de la pestaña de controles de Lucía:
+### Caso 3: un impresor ante un encargo
 
-| Control | Fórmula resumida | Esperado | Estado |
-| --- | --- | --- | --- |
-| Total limpio menos total original | suma limpia menos 1.190 | 0 | Correcto |
-| Filas sin código de obra | contar vacíos en la columna de código | 0 | Correcto |
-| Fechas fuera del periodo | contar fechas antes o después | 0 | 2 por revisar |
-| Tipos de movimiento no válidos | contar distintos de entrega o devolución | 0 | Correcto |
+Situación enteramente inventada para practicar el razonamiento. Una impresora de una ciudad que llamaremos Valdemora recibe de un predicador un folleto de ocho páginas contra las autoridades religiosas locales. Le ofrece pago por adelantado.
 
-Las dos fechas fuera del periodo no se borran: son devoluciones de entregas del periodo anterior, así que Lucía las mantiene con una nota y ajusta el control para que las distinga. Un control que avisa de algo legítimo no está mal; obliga a explicarlo una vez.
+**Paso 1, qué arriesga.** Taller, existencias, permiso de ejercer, la libertad de ella y de sus dos operarios.
 
-### La tabla dinámica, leída
+**Paso 2, qué sabe.** Que hay una norma que exige licencia; que en la ciudad vecina rige otra autoridad; que el examinador local tardaría semanas.
 
-La dinámica de entregas por género y mes podría quedar así, con cifras inventadas:
+**Paso 3, opciones.** Pedir licencia y probablemente recibir una negativa; imprimir sin pie; rechazar; proponer al predicador suprimir los ataques personales y presentar la parte doctrinal.
 
-| Género | Marzo | Abril | Total |
-| --- | --- | --- | --- |
-| Narrativa breve | 140 | 90 | 230 |
-| Divulgación | 210 | 260 | 470 |
-| Total | 350 | 350 | 700 |
+**Paso 4, decidir.** Cada opción protege algo y sacrifica algo. No hay respuesta que puedas calificar de correcta desde fuera sin fijar un criterio. Si tu criterio es la seguridad de los operarios, el anonimato es el camino más dudoso, porque ellos conocen el secreto y responden igual.
 
-Lucía anota que el total mensual no cambió, aunque la composición sí. Esta es una buena razón para no mirar solo totales. También escribe el límite: son entregas al canal en dos meses, y dos meses no permiten hablar de tendencia.
-
-### La entrada de documentación, palabra por palabra
-
-Así queda el comienzo de la primera pestaña, como muestra inventada: «Propósito: saber las entregas netas por género y mes de marzo y abril para decidir la próxima entrega. Fuente: archivo de la distribuidora, recibido y guardado sin cambios. Columnas: fecha del movimiento, código de obra, canal, tipo, cantidad en ejemplares. Transformaciones: se quitaron título y subtotales; se confirmaron fechas ambiguas; se unificaron variantes del título. Límite: no son ventas a lector». Quien abra el libro dentro de un año sabrá qué está mirando antes de leer un solo número.
-
-### Caso breve: la planilla de un autor
-
-Ignacio Reyes, ficticio, registra sus ventas en mano en una libreta. Pasa a una hoja con cuatro columnas: fecha, lugar, cantidad, precio cobrado. Añade validación para que la cantidad sea un entero positivo. Con una tabla dinámica por lugar descubre que los talleres venden más que las ferias, con solo seis eventos, de modo que lo anota como indicio y no como regla.
+**Comentario.** El ejercicio sirve para que notes que la frase «los impresores burlaron la censura» oculta decisiones de personas con cosas que perder. Muchas eligieron no arriesgarse, y de esas negativas casi no queda rastro.
 
 ## Práctica
 
-### Taller: limpiar, calcular, documentar
+### Taller: cinco episodios
 
-**Materiales.** Un archivo de ventas propio o inventado con al menos 200 filas y con defectos a propósito: fechas mixtas, nombres inconsistentes, un duplicado, un subtotal.
+**Materiales.** Cuaderno o hoja de cálculo, dos obras de referencia o fuentes institucionales, una edición antigua digitalizada con sus páginas preliminares si la encuentras, temporizador.
 
-**Tiempo.** 150 minutos.
+**Tiempo.** Unos 120 minutos.
 
-1. **Original (5 min).** Guarda la copia intacta.
-2. **Diagnóstico (15 min).** Lista los defectos antes de corregir.
-3. **Limpieza (40 min).** Sigue el orden de la figura y anota cada transformación.
-4. **Validación (10 min).** Agrega listas y restricciones a las columnas de entrada.
-5. **Fórmulas (30 min).** Escribe las cinco y explica cada una en la documentación.
-6. **Tabla dinámica (20 min).** Género por mes, con filtro.
-7. **Controles (15 min).** Crea la hoja de cuadres.
-8. **Documentación (15 min).** Redacta la primera pestaña.
+1. **Selección (15 min).** Elige cinco episodios que incluyan al menos una autoridad católica, una protestante o no católica y una civil.
+2. **Ficha (50 min).** Para cada uno: año, lugar, autoridad, mecanismo, razón declarada, efecto y fuente.
+3. **Contraste (20 min).** Busca una segunda fuente para dos episodios y anota diferencias.
+4. **Panfleto (20 min).** Escribe un panfleto de una cara sobre una disputa inofensiva de tu barrio, con titular e imagen, y otro de respuesta.
+5. **Control simulado (15 min).** Otra persona hace de examinador y decide: aprobar, expurgar o negar. Anota qué cambiaste para que pasara.
 
-**Entregables.** `ventas.xlsx` u hoja equivalente con las pestañas original, limpia, cálculos, resumen, controles y documentación.
+**Entregables.** `cronologia-control.md` con los cinco episodios comentados y `ejercicio-panfleto.md` con los dos textos y la reflexión.
 
-**Comprobación.** Pide a otra persona que cambie una cantidad en la hoja limpia y compruebe que el resumen se actualiza. Si algún número no cambia, busca dónde quedó escrito a mano y reemplázalo por una referencia.
+### Cautela para el taller
 
-**Al terminar.** Cierra el libro, ábrelo de nuevo y lee solo la documentación y el resumen. Si desde allí no puedes decir qué se sumó, de dónde vino y qué falta, completa la documentación antes de dar el trabajo por entregado.
-
-**Si partes de cero.** Puedes generar las 200 filas con una tabla inventada de diez títulos, tres canales y seis meses. Introduce los defectos al final, a mano, y guarda una lista de ellos; después pídele a otra persona que los encuentre sin ver la lista. Comparar ambas listas enseña qué defectos se ocultan mejor.
+El ejercicio de control es una simulación para observar mecanismos. No conviertas en el panfleto a personas reales en objeto de burla.
 
 ## Ejercicios
 
-### 1. Diagnóstico
+### 1. Nombra el instrumento
 
-Ante una tabla inventada con celdas combinadas, dos formatos de fecha y un subtotal, enumera defectos y consecuencias.
+Identifica: (a) se tachan tres líneas y el libro circula; (b) no se puede imprimir sin examen; (c) una lista prohíbe poseer una obra; (d) solo un impresor puede vender un título.
 
-**Criterio de aceptación:** cada defecto con su efecto en un cálculo. **Pista:** piensa en sumar, filtrar y ordenar.
+**Criterio de aceptación:** nombre y momento de actuación. **Solución comentada:** expurgo, después; licencia, antes; índice, sobre lo publicado; privilegio, exclusiva comercial.
 
-### 2. Referencia absoluta
+### 2. Condiciones del panfleto
 
-Escribe la fórmula de ingreso neto en la fila 2 con cantidad en E2, precio en F2 y descuento en la celda H1 de la hoja de parámetros, para copiar hacia abajo.
+Explica tres condiciones que hicieron eficaz el panfleto y qué pasaría sin una de ellas.
 
-**Criterio:** el descuento no se desplaza. **Solución comentada:** =E2*F2*(1-parametros!$H$1).
+**Criterio:** condiciones no solo técnicas. **Pista:** competencia entre talleres, lengua, protección política.
 
-### 3. Contar o sumar
+### 3. Razón y efecto
 
-En devoluciones hay cuatro filas con cantidades 10, 5, 8 y 2. ¿Qué devuelven CONTAR y SUMA?
+Para un episodio de tu cronología, escribe la razón declarada, un interés posible y la prueba que tendrías que buscar para sostenerlo.
 
-**Criterio:** distingues filas de ejemplares. **Solución comentada:** 4 y 25.
+**Criterio:** el interés queda como hipótesis hasta tener prueba. **Pista:** piensa en quién ganaba dinero o autoridad.
 
-### 4. Búsqueda que miente
+### 4. El impresor decide
 
-Explica qué puede pasar con BUSCARV sin el argumento de coincidencia exacta y cómo lo comprobarías.
+Te encargan un texto peligroso. Elige una de las cuatro respuestas y argumenta costos para ti, tus operarios y tus lectores.
 
-**Criterio:** un caso de prueba concreto. **Pista:** busca un código que no exista y observa si devuelve algo.
+**Criterio:** tres afectados. **Pista:** los operarios también corrían riesgo.
 
-### 5. Documenta un libro ajeno
+### 5. Contra el relato simple
 
-Recibe de un compañero una hoja sin documentación y escribe la primera pestaña solo a partir de lo que puedes observar, marcando lo que no sabes.
+Encuentra un ejemplo de alguien que pidió libertad para sus libros y apoyó la prohibición de otros, o explica qué buscarías para encontrarlo.
 
-**Criterio:** separa hechos de suposiciones. **Pista:** escribe preguntas donde no haya respuesta.
+**Criterio:** fuente identificada o plan de búsqueda, sin atribuciones inventadas. **Solución comentada:** las autoridades reformadas que examinaban impresos ofrecen casos.
+
+### 6. Norma y práctica
+
+Explica en cinco líneas por qué el texto de una prohibición no demuestra que se cumpliera.
+
+**Criterio:** nombra una fuente que sí informaría sobre el cumplimiento. **Pista:** procesos, inventarios, reimpresiones.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| La suma no coincide con la factura | Subtotales incluidos o filas fuera del rango | Elimina subtotales y usa columnas completas o tablas |
-| Fechas que no se ordenan | Texto en lugar de fecha | Convierte declarando el formato |
-| Un libro contado tres veces | Nombres distintos | Tabla de correspondencia y código de obra |
-| Resultado cambia al copiar la fórmula | Falta referencia absoluta | Usa el signo de dólar en parámetros |
-| Datos desalineados tras ordenar | Se ordenó solo una columna | Selecciona la tabla entera |
-| Nadie entiende el archivo | Sin documentación | Primera pestaña con fuentes y reglas |
+| Contar la historia como libertad contra opresión | Se asignan bandos morales | Muestra controles en varias confesiones y gobiernos |
+| Decir que la imprenta causó la Reforma | Se confunde condición con causa | Menciona disidencias anteriores y otros factores |
+| Mezclar índice español y romano | Se usa «el índice» como si fuera uno | Indica autoridad y año |
+| Suponer que prohibir era suprimir o que no servía de nada | Se generaliza desde un caso | Examina el efecto de cada episodio |
+| Confundir privilegio y licencia | Aparecían juntos en el mismo libro | Separa exclusiva comercial de permiso |
+| Repetir anécdotas como hechos | Son memorables | Marca lo discutido, como la puerta de Wittenberg |
+| Aplicar categorías legales actuales sin aviso | Presentismo | Describe las normas de entonces y declara tu criterio |
 
-El error más peligroso es la búsqueda aproximada que devuelve un valor verosímil y falso, porque nada avisa. El más frecuente es la mezcla de formatos al importar. Contra ambos, los controles automáticos son la mejor defensa: comparar totales y contar valores no encontrados lleva segundos.
+El error más dañino es el relato de bandos, porque impide ver el mecanismo. Si solo censuran los malos, nunca reconocerás un control ejercido por quienes te parecen razonables. La pregunta útil vale para cualquiera: quién decide, con qué reglas, con qué posibilidad de réplica.
+
+El segundo es deducir el efecto de la norma. Las leyes severas pueden convivir con una circulación amplia, y las presiones informales pueden silenciar sin ninguna norma escrita.
 
 ## Autoevaluación
 
-**1. ¿Qué caracteriza una tabla ordenada?**
+Antes de abrir cada respuesta, intenta nombrar en la tuya una autoridad, un instrumento y un efecto. Si solo puedes decir que «había censura», todavía no has respondido: vuelve al apartado de los instrumentos del control.
+
+**1. ¿Existía control de impresos antes de la Reforma?**
 
 <details><summary>Respuesta</summary>
 
-Un encabezado, una columna por atributo, una fila por hecho y un tipo por columna, sin celdas combinadas ni subtotales intercalados.
+Sí: hay medidas de examen previo a fines del siglo quince y en el concilio de Letrán de 1515, además de controles civiles.
 
 </details>
 
-**2. ¿Por qué guardar el ISBN como texto?**
+**2. ¿Por qué el panfleto era atractivo para un impresor?**
 
 <details><summary>Respuesta</summary>
 
-Porque es un identificador y no se calcula; como número puede mostrarse mal o perder caracteres.
+Exigía poco capital y papel, se componía rápido y se vendía pronto cuando la disputa interesaba.
 
 </details>
 
-**3. ¿Qué diferencia CONTAR de SUMA en devoluciones?**
+**3. ¿Qué diferencia hay entre índice y expurgo?**
 
 <details><summary>Respuesta</summary>
 
-CONTAR cuenta filas o celdas; SUMA suma las cantidades. Cuatro filas pueden representar veinticinco ejemplares.
+El índice enumera obras prohibidas o sujetas a condiciones; el expurgo suprime pasajes para que una obra pueda circular.
 
 </details>
 
-**4. ¿Qué hace una referencia absoluta?**
+**4. ¿Qué enseña el caso de Tyndale?**
 
 <details><summary>Respuesta</summary>
 
-Mantiene fija la celda al copiar la fórmula, útil para parámetros comunes.
+Que la misma actividad podía perseguirse y poco después autorizarse, según quién gobernaba y qué intereses tenía.
 
 </details>
 
-**5. ¿Para qué sirve una tabla dinámica?**
+**5. Menciona dos controles ejercidos fuera del ámbito católico.**
 
 <details><summary>Respuesta</summary>
 
-Para agrupar y resumir datos por campos, como género y mes, sin escribir cada suma, y para explorar combinaciones.
+La exigencia de autorización en Ginebra con la condena de Servet, y el sistema inglés con la compañía de los Stationers.
 
 </details>
 
-**6. ¿Qué previene la validación de datos?**
+**6. ¿Por qué el número de ejemplares subestima el alcance?**
 
 <details><summary>Respuesta</summary>
 
-Errores de entrada como valores fuera de lista, cantidades imposibles o fechas fuera de periodo.
+Porque un ejemplar se leía en voz alta, se prestaba y sus ideas pasaban al sermón, a la canción y a la conversación.
 
 </details>
 
-**7. ¿Qué debe contener la documentación?**
+**7. ¿Qué indican las páginas preliminares de un libro español de la época?**
 
 <details><summary>Respuesta</summary>
 
-Propósito, fuentes con fecha, definiciones, transformaciones, fórmulas, controles, responsable y límites.
+Aprobaciones, licencia, privilegio y tasa: quién autorizó, qué exclusiva se concedió y a qué precio debía venderse.
+
+</details>
+
+**8. ¿Cómo responderías si alguien dice que comprender las razones del censor es justificarlo?**
+
+<details><summary>Respuesta</summary>
+
+Explicar por qué algo se apoyaba es distinto de aprobarlo. La explicación permite reconocer mecanismos parecidos y discutirlos con criterio.
 
 </details>
 
@@ -425,77 +386,72 @@ Propósito, fuentes con fecha, definiciones, transformaciones, fórmulas, contro
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Tabla ordenada | tidy table | Una fila por hecho y una columna por atributo. |
-| Referencia absoluta | absolute reference | Celda que no cambia al copiar la fórmula. |
-| Tabla dinámica | pivot table | Resumen agrupado y reorganizable. |
-| Validación de datos | data validation | Restricción de lo que se puede ingresar. |
-| Clave | key | Campo que identifica de forma estable. |
-| Conciliación | reconciliation | Comprobar que dos totales coinciden. |
-| Duplicado | duplicate | Registro repetido por error. |
-| Control | check | Fórmula que verifica una condición esperada. |
+| Reforma | Reformation | Movimientos del siglo dieciséis que rompieron con la autoridad de Roma. |
+| Panfleto | pamphlet | Escrito breve y sin encuadernar sobre una cuestión de actualidad. |
+| Licencia de impresión | printing licence | Permiso previo para imprimir una obra. |
+| Privilegio | privilege | Exclusiva temporal otorgada por una autoridad. |
+| Índice de libros prohibidos | index of prohibited books | Lista oficial de obras vedadas o sujetas a corrección. |
+| Expurgo | expurgation | Supresión de pasajes para permitir la circulación. |
+| Pie de imprenta falso | false imprint | Datos de lugar o impresor inventados para ocultar el origen. |
+| Censura previa | prior restraint | Control ejercido antes de la publicación. |
+| Tasa | price rate | Precio de venta fijado por la autoridad. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** libro de cálculo con datos limpios, cinco fórmulas explicadas, una tabla dinámica y una hoja de documentación.
+El artefacto es `cronologia-control.md`: una cronología comentada de cinco episodios de impresión y control, con fuente y consecuencia de cada uno.
 
 Lista de verificación:
 
-- Original sin modificar.
-- Datos limpios como tabla ordenada con claves.
-- Cinco fórmulas explicadas en la documentación.
-- Tabla dinámica de género por mes.
-- Controles que dan cero o verdadero.
-- Documentación con fuentes, transformaciones y límites.
+- Cinco episodios fechados y situados.
+- Al menos tres tipos de autoridad.
+- Mecanismo, razón declarada y efecto separados.
+- Fuente identificada por episodio y dos episodios contrastados.
+- Lo discutido y lo desconocido marcado.
+- Sin juicios que sustituyan la descripción.
+- Uso de inteligencia artificial declarado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Números escritos a mano y sin explicación |
-| Suficiente | Datos limpios, fórmulas y dinámica funcionando |
-| Sólido | Además, controles, validación y transformaciones rastreables |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Actores | Un solo bando | Varias autoridades | Incluye impresores y lectores con sus estrategias |
+| Análisis | Lista de fechas | Mecanismo y consecuencia | Distingue norma, práctica y razón declarada |
+| Fuentes | Ausentes | Una por episodio | Contraste explícito y discrepancias anotadas |
 
 ## Límites
 
-No es un curso completo de hoja de cálculo ni de bases de datos, y no cubre automatización con guiones. Los nombres de funciones, separadores y menús cambian entre programas, versiones e idiomas; verifica en la ayuda de tu herramienta. Los datos personales deben tratarse según la ley aplicable, y esto no es asesoría legal.
+La clase se centra en Europa occidental en el siglo dieciséis. No trata el control de los libros en otras civilizaciones, ni la teología de las confesiones, ni la historia completa de la Inquisición. Las cifras de obras prohibidas, procesos o ejemplares requieren estudios especializados y aquí se omiten.
 
-En accesibilidad, usa encabezados reales, evita celdas combinadas, no comuniques con color solamente y describe los gráficos con texto. Respeta las licencias de los datos que te entreguen terceros. La inteligencia artificial puede ayudar, pero cada fórmula se verifica y su uso se declara.
+El tema toca creencias vivas. Describe con respeto, sin atribuir a las personas actuales las decisiones de instituciones de hace siglos. Sobre la inteligencia artificial: puede inventar citas de reformadores o de censores; no uses ninguna que no hayas visto en una fuente identificada y declara el uso. Sobre derechos y ética: las imágenes satíricas de la época pueden contener representaciones ofensivas; preséntalas con contexto y con texto alternativo para quien no las vea. Nada de lo dicho sobre leyes actuales es asesoría legal.
 
-### ¿Qué hago con las filas que no entiendo?
+### ¿La censura de entonces se parece a la moderación de plataformas?
 
-No las borres ni las adivines. Márcalas con una columna de estado, por ejemplo «por confirmar», exclúyelas de la suma principal con un criterio visible y muestra cuántas son y cuánto representan. Pregunta a quien originó el dato. Si nunca obtienes respuesta, decide con una regla escrita y declárala en el informe, de modo que quien lo lea sepa que el total tiene una parte dudosa de cierto tamaño.
+En parte del mecanismo, como la retirada o la regla aplicada por un intermediario. Difiere en quién decide, en las penas, en las garantías y en las alternativas disponibles. Comparar sirve si nombras ambas cosas.
 
-### ¿Excel, LibreOffice o una hoja en línea?
+### ¿Se podía leer un libro prohibido con permiso?
 
-Cualquiera sirve para lo de esta clase. Elige la que puedas compartir con tu equipo y mantener. Comprueba la compatibilidad de fórmulas si intercambian archivos.
-
-### ¿Qué hago si la distribuidora cambia el formato?
-
-Guarda el archivo nuevo como original, compara columnas con el anterior, ajusta la importación y documenta el cambio con su fecha. No intentes forzar el formato nuevo en las columnas viejas sin verificar qué significa cada una; una columna con el mismo nombre puede haber cambiado de contenido.
-
-### ¿Debo automatizar la limpieza?
-
-Si se repite cada mes con el mismo formato, puede convenir. Primero escribe los pasos a mano; automatiza cuando sean estables.
+En algunos casos se concedían licencias a personas concretas, como estudiosos, para leer obras prohibidas. Las condiciones variaban según la autoridad y la época.
 
 ## Fuentes
 
-- Ayuda de Google Sheets sobre tablas dinámicas: qué hacen, requisitos de encabezados y actualización (oficial, consultada el 2026-12-26).
-- Documentación de la hoja de cálculo que uses (Microsoft Excel, LibreOffice Calc u otra): nombres y comportamiento de funciones (sugerida, no consultada en esta versión).
-- Hadley Wickham, «Tidy Data», artículo sobre la organización de datos tabulares: base de la idea de tabla ordenada (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, Manual del usuario del ISBN: el identificador por publicación y formato como clave (sugerida, no consultada en esta versión).
-- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2: criterio sobre no usar solo color, aplicable a presentaciones (oficial, consultada el 2026-12-26).
+- Andrew Pettegree, *Brand Luther*, 2015. Qué respalda: la relación entre Lutero, los impresores de Wittenberg y el panfleto (sugerida, no consultada en esta versión).
+- Mark U. Edwards, *Printing, Propaganda, and Martin Luther*, 1994. Qué respalda: la guerra de panfletos y la respuesta católica (sugerida, no consultada en esta versión).
+- Elizabeth L. Eisenstein, *La revolución de la imprenta en la Edad Moderna europea*. Qué respalda: la tesis sobre imprenta y Reforma (sugerida, no consultada en esta versión).
+- Jesús Martínez de Bujanda (dir.), *Index des livres interdits*. Qué respalda: la edición y el estudio de los índices del siglo dieciséis (sugerida, no consultada en esta versión).
+- Fermín de los Reyes Gómez, *El libro en España y América: legislación y censura (siglos XV-XVIII)*. Qué respalda: las pragmáticas y las licencias (sugerida, no consultada en esta versión).
+- Adrian Johns, *The Nature of the Book*, 1998. Qué respalda: los Stationers y la confianza en los impresos ingleses (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se vincula con Software y producción editorial, con Indicadores de ventas y rotación y con Panel de control editorial, que se construye sobre libros como este.
+Este hilo continúa en Historia de la censura y del índice, con los siglos posteriores y las formas actuales, y en Historia de los derechos de autor, donde privilegio y control toman caminos distintos. Las traducciones enlazan con La Biblia y los textos sagrados como objeto histórico-literario, y las preguntas sobre intermediarios con Ética, sostenibilidad y responsabilidad editorial.
 
-La siguiente clase, Visualización de datos editoriales, toma las tablas limpias y muestra cómo convertirlas en gráficos que se entiendan y no engañen, con escalas, títulos y accesibilidad cuidados.
+El siguiente paso es Imprenta en América. La monarquía que acabas de ver exigiendo licencias llevó la imprenta a sus territorios americanos con fines de gobierno y evangelización, bajo permiso y con papel que venía del otro lado del océano. Allí verás además lenguas y formas de registro que existían antes de que llegara cualquier prensa.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.07](../../42/07/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.09 →](../../42/09/README.md)**
+**[← Clase 42.07](../../42/07/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.09 →](../../42/09/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,426 +1,373 @@
 <div align="center">
 
-# 📗 Clase 45.12 — Guion documental
+# 📗 Clase 45.12 — Derechos audiovisuales, opción, adaptación y derivados
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 12 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 12 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.11](../../45/11/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.13 →](../../45/13/README.md)**
+**[← Clase 45.11](../../45/11/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.13 →](../../45/13/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-En la clase Guion de animación podías decidir cada parpadeo. Aquí ocurre casi lo contrario: el documental trabaja con personas reales que hacen lo que quieren, lugares que cambian y hechos que no esperan. Traes de las clases anteriores la escena, la estructura y la escritura en conducta; y de la parte de investigación y escritura de no ficción, la costumbre de distinguir un hecho de una inferencia.
+Este bloque ya te pidió varias veces que verificaras derechos antes de adaptar. Hoy veremos qué significa eso. Traes de Propiedad intelectual y derechos la distinción entre derechos morales y patrimoniales, el contrato de edición y las nociones de cesión y licencia. Nada de lo que sigue es asesoría legal: las reglas dependen de la ley aplicable y de cada contrato, y antes de firmar algo que importe consulta a un abogado especializado.
 
-El caso conductor es un documental inventado sobre un barrio ficticio, La Ribera. Un mercado que funciona desde hace cuarenta años va a ser derribado para construir un aparcamiento. Cinco personas tienen que decidir qué hacer: Amparo, que vende pescado; Kamal, que arregla zapatos en un puesto pequeño; la presidenta de la asociación de comerciantes, Lourdes; un joven técnico municipal llamado Iván; y la nieta de un antiguo vendedor, Alba, que guarda fotografías en cajas. Nada de esto existe; son herramientas para aprender el método.
+El caso conductor es la posible película basada en *El cuaderno de las mareas*, novela inventada de una autora ficticia, Marina Ríos, publicada por una editorial ficticia. Una productora inventada quiere opcionarla. Las cifras que aparezcan son ejemplos didácticos y no reflejan precios de mercado.
 
-Necesitas un cuaderno, una hoja de cálculo para las fuentes, un grabador y, si vas a hacer pruebas reales, el permiso de quien aparezca. Para esta clase no grabarás a nadie sin consentimiento.
-
-Vas a producir un tratamiento documental con pregunta central, personajes reales o plausibles, fuentes y plan de acceso.
+Vas a producir `tabla-derechos.md`: una tabla de derechos de una obra, con lo cedido, lo reservado y los plazos de ejemplo.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular una pregunta central que se pueda investigar y que admita ser corregida.
-2. Planificar acceso, entrevistas, observación y material de archivo con un plan realista.
-3. Diseñar entrevistas que produzcan relato y no solo opiniones.
-4. Distinguir reconstrucción, recreación e invención y señalar cada una ante el público.
-5. Aplicar criterios de consentimiento, protección de personas vulnerables y verificación.
-6. Redactar un tratamiento que presente la película que esperas hacer sin prometer hechos que no existen.
-7. Prever cómo cambiará la estructura en el montaje.
+1. Explicar qué es una opción y en qué se distingue de la cesión o licencia.
+2. Identificar quién puede autorizar una adaptación y qué verificar antes.
+3. Describir alcance, territorio, plazo, reserva y reversión.
+4. Distinguir derivados como secuelas, remakes y merchandising.
+5. Elaborar una tabla de derechos clara con lo cedido y lo reservado.
+6. Reconocer cuándo el caso exige un profesional.
 
 ## Por qué importa
 
-El documental trabaja con la confianza de dos partes. Las personas filmadas confían en que su imagen no se usará para engañarlas o dañarlas. El público confía en que lo que se le presenta como real lo es, o se le dice cuando no lo es. Ambas confianzas se pueden romper con una mala decisión de montaje.
-
-Hay además un problema práctico: no puedes escribir lo que no ha pasado. Un guion documental no es un guion de ficción con personas reales; es una hipótesis que el rodaje pondrá a prueba. Quien no lo entiende llega al set con una historia que la realidad no cuenta y termina forzándola.
+Un libro puede tener muchos derechos separables: traducción, audio, cine, serie, teatro, videojuego, productos. Quien los firma sin entender su alcance puede entregar mucho más de lo que creía o perder la oportunidad de trabajar con otros. Quien adapta sin verificarlos puede invertir meses en una obra que no podrá mostrar. La información correcta, ordenada, es la defensa más barata.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta central | Orienta qué registrar | Da dirección sin fijar respuesta |
-| Acceso | Permiso y relación con las personas | Sin él no hay película |
-| Entrevistas | Preguntas que abren relato | Producen voz y experiencia |
-| Archivo | Documentos, fotos, grabaciones | Aporta pasado con derechos y contexto |
-| Verificación | Contrastar afirmaciones | Protege a personas y público |
-| Ética | Consentimiento y representación | Evita daño |
+| Titularidad | Quién puede autorizar | Sin ella, el acuerdo no vale |
+| Opción | Derecho temporal a adquirir | Da tiempo para desarrollar |
+| Alcance | Medios, territorio, plazo | Define lo que se entrega |
+| Reserva | Lo que no se cede | Protege otros usos |
+| Reversión | Retorno de derechos | Evita que queden dormidos |
+| Crédito | Cómo se nombra al autor | Reconocimiento y reputación |
 
 ## La idea, paso a paso
 
-### El guion como hipótesis
+### La obra original sigue siendo de su titular
 
-En ficción, el guion decide qué ocurrirá. En documental, decide qué buscarás y cómo podrías ordenarlo. La primera versión es un **tratamiento**: un texto en prosa que describe la película esperada, sus personas, su pregunta y su plan. Puede incluir escenas probables, pero marcadas como tales.
+El Convenio de Berna protege las adaptaciones y otras transformaciones como obras originales, sin perjuicio de los derechos sobre la obra original, y reconoce al autor el derecho exclusivo de autorizar adaptaciones. Además, para el cine, prevé el derecho de autorizar la adaptación cinematográfica. En España, la ley considera derivadas las adaptaciones sin perjuicio de los derechos sobre la original, y la transformación requiere autorización del titular. En Estados Unidos, la protección de una obra derivada cubre lo nuevo y no el material preexistente, y el uso no autorizado puede infringir.
 
-Lo valioso de pensar así es que te preparas para que la realidad te contradiga. Si creías que Amparo quería luchar por el mercado y resulta que desea jubilarse y vender el puesto, tu película no está rota: ha encontrado algo más interesante. Un guionista documental escribe, rueda, vuelve a escribir y monta.
+La idea común, con variaciones según país: adaptar crea una obra nueva encima de otra, y para explotarla necesitas permiso de quien controla la de abajo.
 
-**Contraejemplo.** Alguien decide que el ayuntamiento es el villano antes de hablar con Iván y solo busca imágenes que lo confirmen. El resultado será un panfleto que no resiste la primera pregunta de un espectador informado.
+### Antes de negociar: la cadena de titularidad
 
-### La pregunta central
+La **cadena de titularidad** es el conjunto de documentos que demuestra quién tiene cada derecho desde el autor hasta quien quiere producir. La guía de la OMPI sobre el cine señala que, sin prueba escrita de esa cadena, es muy difícil financiar o vender una película. Incluye el contrato de edición (para saber si la editorial obtuvo los derechos audiovisuales), cesiones anteriores, coautorías, herederos, permisos de citas o imágenes usadas en el libro y los acuerdos con quien escriba el guion.
 
-Una buena pregunta documental es **abierta**, **observable** y **acotada**. «¿Qué le pasa a un barrio cuando pierde su mercado?» es interesante y enorme. «¿Qué hacen cinco personas de La Ribera en los seis meses previos al derribo y qué esperan de cada decisión?» se puede filmar.
+Preguntas mínimas: ¿la autora cedió a la editorial los derechos de adaptación? ¿Hubo una opción anterior que aún corre? ¿Hay coautores o ilustradores? ¿El libro cuenta hechos de personas reales?
 
-La pregunta no debe contener la respuesta. «¿Cómo el ayuntamiento destruye el comercio?» ya juzga. Conviene además que el desenlace pueda ir en varias direcciones.
+### La opción
 
-Junto a la pregunta, escribe tu **posición de partida**: qué crees hoy y qué te haría cambiar de opinión. Esa nota es tu defensa contra el sesgo.
+Una **opción** es un derecho temporal, pagado normalmente, para decidir más tarde si se adquieren o licencian los derechos en condiciones pactadas de antemano. Quien opciona no compra la película: compra el tiempo de intentarlo. Si ejerce la opción dentro del plazo, se activa el acuerdo de adquisición; si no, los derechos quedan libres y, según lo pactado, la suma pagada no se devuelve.
 
-![Ciclo de cuatro fases en el documental: formular una pregunta, planificar el rodaje, registrar lo que ocurre y revisar la pregunta al montar](../../../assets/diagramas/clases/45-12-1.svg)
+Sus elementos habituales: la duración, a menudo con una posible renovación; el precio de la opción y si se descuenta del precio final; las condiciones de la renovación; el precio de ejercicio; lo que se puede hacer durante el plazo (desarrollar, buscar financiación) y el contrato de adquisición anexo, ya redactado.
 
-El ciclo muestra el movimiento propio del documental. Lo que ves es que la realidad devuelve información que modifica la pregunta, y la pregunta nueva orienta otro rodaje. Sostiene que corregir no es fracasar. No vale como calendario: el rodaje de acontecimientos irrepetibles no permite volver a la fase anterior, y hay películas con presupuesto que solo admite una ronda.
+Ejemplo didáctico inventado: dieciocho meses de opción por una suma pequeña, renovable doce meses más con un segundo pago; si se ejerce, un precio pactado. Ningún número aquí es orientación de mercado.
 
-### Investigar antes de filmar
+![Secuencia desde verificar la titularidad hasta la opción, el desarrollo, el ejercicio y la cesión o la reversión de derechos](../../../assets/diagramas/clases/45-12-1.svg)
 
-La investigación previa evita que llegues al rodaje a descubrir lo que cualquier vecino sabía. Empieza por lo público: actas, planos, anuncios oficiales, hemeroteca, registros de asociaciones. Anota la fecha y el origen de cada cosa. Después habla sin cámara con personas que conocen el lugar: no solo con quienes tienen opiniones fuertes, sino con quienes trabajan allí a primera hora, con clientes, con alguien que se marchó.
+El recorrido muestra que la opción es un punto intermedio y no el final. La conclusión es que se negocia la compra junto con la opción, porque quien cede no querrá discutir el precio cuando la productora ya invirtió. Deja de valer en licencias directas sin opción, que también existen.
 
-Esa fase produce tres listas. La de hechos que puedes sostener, la de afirmaciones que circulan y aún no puedes comprobar y la de preguntas que nadie ha contestado. La tercera suele ser la más valiosa para la película, porque señala dónde todavía hay algo que descubrir.
+### Cesión y licencia
 
-Ten presente la diferencia entre investigar y confirmar un sesgo. Si solo lees lo que respalda tu idea, el tratamiento parecerá convincente y el rodaje lo desmentirá en la primera semana. Busca deliberadamente la mejor versión de la postura que menos te convence; en La Ribera, quizá el argumento de que el aparcamiento traería clientela que el mercado hoy no tiene.
+Aunque los términos cambian entre países, conviene distinguir una **cesión** (transferencia de derechos) de una **licencia** (permiso de uso en condiciones). Lo que importa en cada contrato es qué derecho, exclusivo o no, por cuánto tiempo, en qué territorio y para qué modos de explotación. En España la ley establece, entre otras reglas, que la cesión en vida queda limitada a los derechos y modalidades expresamente previstos; que sin plazo fijado dura cinco años y sin territorio se limita al país donde se realiza; y que no alcanza a modalidades de difusión inexistentes o desconocidas al firmar. Otros países siguen reglas distintas, por eso no se trasladan.
 
-### Modos de documentar
+### Alcance: medios, territorio y plazo
 
-Hay muchas maneras de hacer documental. El teórico Bill Nichols propuso distinguir modos (expositivo, de observación, participativo, reflexivo, poético y performativo) que sirven para pensar decisiones: si habrá narrador, si quien filma aparece, si se interviene o se observa. Las categorías se mezclan y no son casillas obligatorias.
+**Medios**: cine, televisión, plataformas, teatro, radio, juego. Di cuáles. Una cláusula de «todos los medios» abarca lo que no imaginas. **Territorio**: un país, varios o el mundo. **Plazo**: cuántos años, contados desde cuándo, y qué pasa si no se produce. **Idiomas**. **Exclusividad**: si se puede autorizar a otro lo mismo.
 
-Elige según la pregunta. Si quieres que el público entienda un proceso legal, quizá un narrador o textos en pantalla ayuden. Si quieres que perciba el ritmo de un mercado, la observación paciente puede decir más que cualquier explicación.
+![Cuatro cuadrantes que cruzan la amplitud de medios cedidos con la duración del permiso](../../../assets/diagramas/clases/45-12-2.svg)
 
-### Las personas no son personajes de ficción
+La matriz cruza amplitud y duración. La conclusión es que el precio y las condiciones deben leerse junto con el alcance. No mide la calidad del acuerdo, que depende también de reversión, crédito y control.
 
-En el tratamiento se habla a menudo de «personajes», pero conviene recordar que son personas con vidas que continúan después de la película. Puedes elegirlas porque enfrentan una decisión, porque saben algo que nadie más sabe o porque su experiencia ilumina una situación. No las elijas por ser pintorescas.
+### Reserva de derechos
 
-En La Ribera: Amparo (tiene que decidir), Kamal (su oficio depende de ese lugar), Lourdes (representa y negocia), Iván (ejecuta una decisión que tal vez no eligió) y Alba (conserva la memoria). Cinco posiciones distintas ante el mismo hecho. Si todos opinan igual, falta una voz.
+Lo que no se cede se reserva, pero conviene decirlo: publicación del libro, audiolibro, teatro, adaptación a cómic, personajes en secuelas, merchandising. Un contrato claro lista lo cedido y lo reservado, y define qué pasa con lo no mencionado. La ley española, por ejemplo, prevé que, salvo pacto, el autor de la obra preexistente conserva los derechos sobre la edición gráfica y la representación escénica al ceder una adaptación audiovisual; en otros países puede no haber una regla así.
 
-### Elegir a quién seguir
+### Derivados: secuela, precuela, remake, productos
 
-Hay muchas personas posibles y poco tiempo. Además de la posición respecto a la pregunta, valora cuatro cosas: que tengan algo en juego en el periodo que filmarás, que estén dispuestas a participar sabiendo de qué se trata, que puedan contar o mostrar su experiencia y que tu presencia no las ponga en peligro. Esta última pesa más que las demás.
+Una **secuela** continúa la historia; una **precuela** cuenta lo anterior; un **remake** rehace una obra audiovisual; un **spin-off** sigue a un secundario. Los **productos** como juguetes, ropa o juegos de mesa suelen negociarse aparte y pueden involucrar marcas. Pregunta por cada uno: quién decide, quién cobra, qué aprobación hay.
 
-No confundas quien habla bien con quien es importante. A menudo el testimonio más elocuente es el de quien menos decide, y la persona que decide es parca. Las dos pueden estar en la película, pero su función es distinta. Anota en el tratamiento qué esperas que aporte cada una y qué perderías si se retira.
+### Reversión
 
-Sé honesto contigo sobre el vínculo. Si una participante es amiga o familiar, tu criterio cambia; dilo y busca a alguien que revise las decisiones delicadas.
+La **reversión** devuelve derechos al titular si no se produce en un plazo, si se deja de explotar o si ocurre algún supuesto pactado. Sin ella, una opción ejercida puede dejar la obra bloqueada durante muchos años. Fija el plazo y las condiciones, y cómo se notifica.
 
-### El acceso
+### Crédito y control
 
-El **acceso** es la posibilidad real de estar, preguntar y registrar. Se construye con tiempo, claridad y coherencia entre lo que dices y lo que haces. Un plan de acceso responde: ¿a quién conozco?, ¿quién puede presentarme?, ¿qué lugares requieren permiso?, ¿qué momentos no se repetirán?, ¿qué hago si alguien se retira?
+El **crédito** es la forma en que se nombra al autor («basada en la novela de»). Algunos gremios tienen reglas sobre créditos de guion, historia y material de partida. El **control creativo** va desde consulta hasta aprobación; la aprobación es poco frecuente y difícil de obtener. Los derechos morales, como el crédito y la integridad, tienen en algunos países un peso legal propio que el contrato no puede eliminar.
 
-El mercado puede ser un espacio privado, público o de titularidad municipal; las condiciones para filmar dependen de ello y de la ley aplicable. No des por hecho que puedes grabar porque la puerta está abierta. Esto no es asesoría legal.
+![Capas de derechos en una adaptación audiovisual: obra original, guion, música y contribuciones, y la producción](../../../assets/diagramas/clases/45-12-3.svg)
 
-Prepara un **plan B**: si Iván no quiere hablar en cámara, ¿puedes documentar el proceso con las actas públicas? Si el derribo se adelanta, ¿qué imagen es irrenunciable?
+Las capas muestran que una adaptación acumula titulares. La conclusión es que no basta con un solo contrato. Deja de valer como orden: la jerarquía legal de cada aporte depende del país.
 
-### La observación
+### Participación económica
 
-Buena parte del material no sale de preguntar sino de mirar. Una jornada en el puesto de pescado, el momento de abrir la persiana, la discusión sobre los precios. Planifica horas y lugares donde es probable que ocurran decisiones, pero no provoques la escena. Si pides a Amparo que repita un gesto, dilo en tus notas y decide si es honesto mostrarlo como espontáneo.
+Además del precio, puede haber una participación en ingresos o en beneficios. La definición de «beneficio neto» puede ser muy estrecha y en la práctica no producir pagos. Pide la definición escrita y asesórate. No confundas lo que se promete con lo que se cobra.
 
-### Preparar y abrir la entrevista
+### Audiovisual en otros casos: producción y autores
 
-Antes de grabar, explica de nuevo de qué se trata, cuánto durará y que se puede parar en cualquier momento. Comprueba el sonido con una frase sin importancia. Empieza por preguntas fáciles y concretas, sobre el oficio o la primera vez, y deja las difíciles para cuando haya confianza. No anuncies «ahora viene lo duro», porque tensa.
+En muchos países las obras audiovisuales tienen un régimen propio. Por ejemplo, la ley española menciona como autores de la obra audiovisual al director, a los autores del argumento, adaptación, guion o diálogos y a los compositores de la música creada para ella, y presume cesiones al productor por el contrato de producción, con ciertas reservas. Esto muestra que la adaptación no es solo un trato entre autora y productora: hay otros autores con derechos.
 
-Escucha más de lo que preguntas. Si una respuesta abre algo inesperado, síguela; la guía es un apoyo y no un guion. Si la persona se emociona, no aproveches el momento para pedir la frase perfecta: pregunta si quiere continuar. La escena más fuerte que puedas obtener no vale un daño.
+### Cuándo pedir ayuda
 
-Al terminar, di qué pasará con la grabación y cuándo volverás a hablar. Anota el mismo día lo que observaste fuera de la grabación, separado de lo que se dijo, para no confundirlos meses después.
+Siempre que haya dinero, exclusividad, plazos largos, personas reales, coautorías, herencias o dos países. Lleva al profesional la tabla que vas a hacer hoy: le ahorrará tiempo y te ayudará a preguntar mejor.
 
-### Entrevistar para que aparezca el relato
+### Cómo se lee una cláusula
 
-Una entrevista documental busca experiencias, no solo opiniones. Las preguntas abiertas y concretas funcionan mejor: «Cuéntame el primer día que abriste el puesto», «¿Qué hiciste cuando te llegó la carta?», «¿Qué no le has contado a tu hija?» (esta última, solo con confianza y sin presión). Evita preguntas que contienen la respuesta: «¿No te parece injusto?».
+Lee cada cláusula con cuatro preguntas. ¿Quién puede hacer qué? ¿Cuándo y dónde? ¿Qué pasa si no lo hace? ¿Quién decide si hay desacuerdo? Si alguna queda sin respuesta, marca la cláusula. Desconfía de las expresiones que abarcan todo, como «cualquier medio conocido o por conocer» o «en perpetuidad», y pregunta su efecto en tu país. No firmes nada que no puedas explicar con tus palabras a otra persona.
 
-Deja silencios: la gente suele completar. Pide detalles sensoriales y secuencias: qué viste, quién estaba. Al final, pregunta si hay algo que no preguntaste.
+### Por qué las categorías se cruzan
 
-Toma notas sobre lo que quieres **verificar**: fechas, cifras, nombres, atribuciones. La memoria humana es honesta y falible.
+Los mismos derechos pueden nombrarse de modos distintos en cada país y en cada contrato. Un «derecho subsidiario» en un contrato de edición puede incluir la adaptación audiovisual que la autora creía conservar, o solo la facultad de la editorial de negociarla en su nombre y repartir lo obtenido. La diferencia es enorme: en el primer caso la editorial decide y firma; en el segundo, actúa como intermediaria y la autora conserva la última palabra, según lo pactado. Por eso, antes de hablar con una productora, busca en tu contrato de edición las palabras adaptación, audiovisual, derivados, subsidiarios, merchandising y también «todos los derechos». Copia cada párrafo en una hoja y escribe debajo, con tus palabras, lo que crees que dice. Si no puedes parafrasear una frase, no la entiendes todavía, y conviene llevarla marcada a quien te asesore.
 
-### Material de archivo
+El reparto de ingresos entre autor y editorial, cuando existe, figura normalmente como porcentaje. No hay un porcentaje universal y no te lo daremos como norma. Lo que sí puedes pedir es que el contrato explique sobre qué base se calcula, cuándo se paga y qué información recibirás.
 
-El **archivo** incluye fotografías, películas, actas, recortes, grabaciones. Cada pieza tiene tres preguntas: ¿qué prueba?, ¿quién es su titular?, ¿en qué contexto se hizo? Una foto del mercado en 1990 no prueba por sí sola que el mercado era próspero; prueba que en ese momento había esas personas y esos puestos.
+### Qué pasa cuando hay varias personas
 
-Las fotos de Alba pertenecen quizá a ella como objeto, pero los derechos sobre la imagen o la fotografía pueden ser de otras personas. Averígualo antes de montar la película alrededor de ellas. Los permisos dependen de la ley aplicable.
+Las obras con coautores exigen acordar entre ellos quién autoriza y cómo se reparte. En algunos países se requiere el consentimiento de todos; en otros, las reglas son distintas. Una novela con ilustraciones tiene además dos autorías, la del texto y la de las imágenes, y adaptar la historia puede requerir o no permiso del ilustrador según lo que se use. Si la adaptación conserva el diseño de los personajes, el ilustrador tiene algo que decir. La muerte de un autor traslada el problema a sus herederos, que pueden ser varios y no estar de acuerdo. Localizarlos puede llevar meses, y ese tiempo debe entrar en el calendario de la opción.
 
-### Verificación
+### Opciones sucesivas y cómo evitar solapamientos
 
-Cada afirmación que la película presente como hecho necesita una base: documento, fuente directa o varias fuentes independientes. Lleva una **tabla de fuentes** con la afirmación, quién la sostiene, cómo se comprueba y su estado (confirmada, pendiente, descartada). Si una persona dice que el ayuntamiento prometió un local provisional, busca el acta o el correo; si no existe, la película puede mostrar que ella lo dice, sin afirmarlo como verdad.
+Una misma obra puede haber sido opcionada antes. Si la opción venció sin ejercerse, los derechos vuelven, pero pueden quedar obligaciones: por ejemplo, el guion que escribió la productora anterior sigue siendo de ella y no puede usarse sin acuerdo, y la nueva productora debe escribir de cero o comprarlo. Pregunta siempre por opciones previas, vencidas o vigentes, y guarda las notificaciones de vencimiento. Si un plazo depende de una notificación, comprueba que se envió como pedía el contrato; un error de forma puede mantener viva una opción que creías extinguida.
 
-La distinción entre «Amparo dice que le prometieron» y «el ayuntamiento prometió» es la frontera entre testimonio y hecho.
+### Obras sobre personas reales
 
-### Reconstruir, recrear, inventar
+Cuando la fuente es unas memorias o una crónica, los derechos de autor son solo parte del asunto. Las personas que aparecen pueden tener derechos sobre su imagen, su intimidad y su honor, y las productoras suelen pedir consentimientos o revisiones legales. Los hechos en sí no suelen pertenecer a nadie, pero la forma en que se cuentan y los materiales usados pueden estar protegidos. No concluyas que puedes usar la vida de alguien porque es pública; depende de la ley aplicable, del interés público y de cómo se presente.
 
-**Reconstruir** es ordenar pruebas sobre lo ocurrido: un plano, un recorrido basado en testimonios y actas, explicando de dónde salen. **Recrear** es representar con actores, objetos o animación algo que no se filmó; puede ser legítimo si se señala con claridad. **Inventar** es presentar como sucedido algo que no sucedió, o manipular para que lo parezca. Eso rompe el pacto.
+### El calendario como herramienta
 
-![Comparación entre reconstruir un hecho con pruebas señaladas, recrear con actores avisando al público e inventar presentando lo falso como real](../../../assets/diagramas/clases/45-12-2.svg)
+Una opción es, sobre todo, un conjunto de fechas: inicio, vencimiento de la opción, fecha límite para notificar la renovación, fecha límite de ejercicio, inicio previsto de rodaje, disparador de reversión. Ponlas en una hoja con aviso anticipado, porque un vencimiento olvidado puede favorecer a una parte o a la otra sin intención. Anota para cada fecha quién debe actuar, cómo se notifica y qué documento prueba que se hizo. Este trabajo, aparentemente administrativo, es la forma más eficaz de no perder derechos por descuido.
 
-La comparación separa tres operaciones que se confunden. Lo que se ve es que la diferencia no está en la técnica sino en lo que se le dice al público y en las pruebas. Sostiene que un recurso de ficción puede usarse con honestidad. No vale para resolver casos límite: un montaje que une dos respuestas dadas en días distintos puede crear un diálogo que nunca existió, y conviene decidirlo con cuidado.
+### Qué pasa con las obras que nacen de la adaptación
 
-### El montaje puede mentir sin inventar
+El guion, el tratamiento, los diseños y la música son obras nuevas. Debe decirse quién es su titular y qué ocurre con ellos si la adaptación no se produce. En la práctica, si la productora paga el guion, suele ser suyo, pero el guionista puede conservar ciertas facultades según la ley y el contrato. Para la autora esto importa porque un guion ajeno basado en su novela no puede explotarse sin ella, pero tampoco ella puede explotarlo sin su autor. El acuerdo debe prever ese bloqueo mutuo.
 
-Con material auténtico se puede engañar. Si cortas la pregunta de Iván, «¿quieres que se cierre?», y muestras su «sí» como respuesta a «¿es inevitable?», falseas. Cambiar el orden para que una reacción parezca responder a otra cosa también. Revisa cada unión preguntando qué entenderá quien no estaba.
+### Derechos morales: lo que el dinero no compra
 
-No toda compresión es engaño: el montaje condensa siempre. La cuestión es si conserva el sentido y la causalidad.
+Junto a los derechos de explotación, que se pueden ceder, muchos ordenamientos reconocen derechos morales. El Convenio de Berna recoge el derecho del autor a reclamar la paternidad de la obra y a oponerse a modificaciones que perjudiquen su honor o reputación, con independencia de los derechos patrimoniales y aun después de cederlos. La ley española declara irrenunciables e inalienables facultades como decidir la divulgación, exigir el reconocimiento de la autoría o el respeto a la integridad de la obra. En otros países el alcance es más limitado o se admiten renuncias. Para una adaptación esto significa que una productora puede tener el derecho de transformar y aun así no tener libertad para atribuir a la autora un contenido que la perjudique, ni para omitir su nombre donde corresponda. No confundas derecho moral con aprobación creativa: una autora puede no tener voz sobre el reparto y sí conservar un límite sobre la integridad.
 
-### Consentimiento
+### El alcance de la exclusividad
 
-El **consentimiento informado** es el acuerdo de una persona que entiende qué se hará con su participación. Explica qué es el proyecto, dónde podría verse, cuánto dura, si habrá rostro y voz, qué pasa si cambia de opinión y quién tiene el material. Comprueba que entendió. Regístralo con las condiciones acordadas.
+Una cesión o licencia puede ser exclusiva, y entonces quien cede tampoco puede autorizar ese uso a otro, o incluso usarlo él mismo, según la redacción; o no exclusiva, y entonces puede autorizar a varios. Para una adaptación audiovisual las productoras suelen pedir exclusividad, porque invierten mucho y no quieren competencia. Para usos pequeños, como una lectura dramatizada, puede bastar un permiso no exclusivo. Si concedes exclusividad, limita su alcance y su duración, y pregunta qué puedes seguir haciendo, por ejemplo publicar fragmentos o anunciar tu libro con referencias a la adaptación.
 
-El consentimiento no lo arregla todo. Una persona puede firmar y no prever el daño; conviene seguir atento a cómo le afecta. Las personas menores, con capacidad reducida o en situación de riesgo requieren protección adicional y permisos específicos. Las normas dependen del país. Un formulario no sustituye a la asesoría legal.
+### Ley aplicable y jurisdicción
 
-![Secuencia de cinco pasos para pedir consentimiento informado a una persona que participará en un documental y respetarlo después](../../../assets/diagramas/clases/45-12-3.svg)
+Cuando las partes están en países distintos, el contrato suele elegir la ley que lo rige y dónde se resolverán las disputas. Es una cláusula que parece formal y puede decidir el resultado. Una ley puede presumir cesiones que otra no presume; un tribunal lejano puede hacer inviable reclamar. Pregunta a quien te asesore cómo te afecta. No dejes esa casilla vacía en tu tabla: escribe la ley propuesta y si está por negociar.
 
-El flujo muestra el consentimiento como un proceso, no como una firma. Lo que ves es que acaba volviendo a preguntar. Sostiene que las condiciones cambian y que lo acordado puede quedar obsoleto. No vale como garantía jurídica: el efecto de un consentimiento depende de la ley y de cómo se obtuvo.
+### Preguntas sobre ingresos
 
-### Representar un grupo
+Cuando hay participación, pregunta cómo se define la base, qué gastos se descuentan antes, con qué frecuencia se informa, si puedes revisar la contabilidad y qué pasa si no hay ingresos. La expresión «beneficios netos» puede admitir deducciones tan amplias que el resultado sea cero incluso en una obra que se vio mucho. Una alternativa es pactar pagos fijos por hitos: inicio de rodaje, estreno, renovación. Se cobran cuando ocurre algo comprobable. No presupongas cuál es mejor: depende del caso y de la fuerza de negociación.
 
-Cuando la película habla de un barrio, un oficio o una comunidad, cada persona filmada puede ser tomada por representante de todas. Conviene mostrar variedad de posiciones y evitar imágenes que confirmen prejuicios por comodidad: el vendedor mayor siempre nostálgico, el funcionario siempre frío. Deja que cada quien tenga contradicciones, humor y decisiones propias.
+### Reversión por falta de explotación
 
-Considera invitar a personas del lugar a revisar partes del material para señalar errores de hecho o riesgos. Explica desde el principio que la decisión editorial es tuya y que esa revisión no otorga control sobre el contenido, salvo acuerdo distinto. La claridad en ese punto evita promesas rotas y conflictos al final.
+Además de la reversión por no producir, algunos contratos prevén que vuelvan derechos si la obra se produce y luego deja de estar disponible. Los límites de esa cláusula varían mucho y en la práctica puede ser difícil demostrar que algo «dejó de explotarse». Define qué significa, por ejemplo, que no esté disponible en ninguna plataforma ni sala durante un número de meses, y cómo se comprueba. Sin definición, la cláusula invita a discutir.
 
-### Ética del retrato
+### Los aportes del equipo y la cadena hacia delante
 
-El informe *Honest Truths*, publicado en 2009 por Patricia Aufderheide, Peter Jaszi y Mridu Chandra, recogió las preocupaciones de documentalistas sobre problemas éticos. Según un balance posterior de una de sus autoras, los participantes compartían tres valores: honrar a sus sujetos vulnerables, honrar al público y honrar a quienes colaboran en la producción, valores que a menudo entran en conflicto. Es una descripción de cómo pensaban esas personas, no un código universal.
+La cadena de titularidad no se cierra con la autora. La productora tendrá que obtener derechos del guionista, del director, de los músicos, del diseñador y de quienes aporten contenido protegido, y conservar esos documentos para que distribuidores y aseguradoras puedan verificarlos. Si te contratan como adaptador, pregunta qué cedes tú, si te acreditan y si puedes usar tu trabajo en tu portafolio. Un adaptador que firma sin leer puede encontrar que no puede mostrar ni una página.
 
-Úsalo como preguntas. ¿Dejas a alguien peor que antes? ¿Engañas al público sobre qué es real o cómo se obtuvo? ¿Cumples lo que prometiste? Cuando las tres tiran en direcciones distintas, documenta tu decisión y por qué.
+### Las licencias abiertas no son lo mismo
 
-Un caso: Kamal pide que no se muestre su dirección ni su situación administrativa. Aunque el dato haría más fuerte la historia, exponerlo puede perjudicarle. Se protege a la persona y se dice en la película, si hace falta, que hay información omitida.
+Algunas obras se publican con licencias que permiten ciertos usos por adelantado, como las de tipo Creative Commons. Permiten o no obras derivadas y usos comerciales según la licencia concreta, y exigen condiciones como atribución. No des por hecho que todo lo marcado como abierto admite una película. Lee la licencia, guarda la versión consultada y la fecha, y verifica que quien la puso tenía derecho a hacerlo.
 
-### Pagos, regalos y amistad
+### Qué significa «basada en»
 
-El trabajo cercano crea vínculos. Decide de antemano si habrá compensación por tiempo o gastos y si se revelará; las convenciones varían. No prometas lo que no puedes cumplir, como que la película cambiará la decisión municipal. Aclara que ves y escribes con criterio propio.
+La frase de crédito es también un mensaje al público sobre la distancia entre obra y fuente. «Basada en» sugiere continuidad; «inspirada en» sugiere libertad. No son categorías jurídicas universales, pero pueden tener efectos en el contrato y en las reglas de gremios. Acuerda la fórmula por escrito y no la cambies al final sin consultar, porque afecta a la reputación de la autora y a la expectativa del público.
 
-### La fecha y la pregunta
+### Negociar con información
 
-Un documental con fecha límite tiene un motor natural, pero también un peligro: que la cuenta atrás se convierta en la película y las personas, en decoración. Comprueba que cada tramo cambie algo en la comprensión de la pregunta y no solo reduzca los días. Si al pasar de enero a febrero nada de lo que sabemos sobre las cinco voces es distinto, el calendario avanza y la película no.
+Negociar no es solo pedir más. Es entender qué necesita la otra parte. Una productora necesita exclusividad y plazo suficiente para financiar; una autora necesita reversión, reservas y crédito. Si cada parte pide lo que necesita con razones, los acuerdos mejoran. Una tabla de derechos hecha antes de la primera reunión permite ofrecer alternativas concretas: en lugar de «no quiero ceder todo», «cedo largometraje, reservo serie, y acordamos derecho de primera oferta sobre serie si se produce la película». Esta última fórmula, la primera oferta, significa que antes de ofrecer a otros se ofrece a esta productora; no obliga a aceptar.
 
-Prevé también los finales posibles. El derribo puede ocurrir, aplazarse o cancelarse. En cada caso debe quedar contestada de alguna manera la pregunta central. Si el final solo funciona cuando el mercado cae, estás deseando un resultado, y conviene saberlo.
+### Riesgos frecuentes de la negociación rápida
 
-### La estructura documental
+La prisa es enemiga. Un plazo corto para firmar no debe sustituir la revisión. Pide tiempo, y si la otra parte no puede darlo, pregunta por qué. Lee el documento completo y los anexos, porque las definiciones de la primera página cambian el sentido de la última. No aceptes anexos que «se enviarán después» si definen el precio o el alcance.
 
-Sin poder dictar el final, puedes prever **estructuras posibles**: una cuenta atrás hacia una fecha, un viaje de cinco voces, una comparación entre antes y después, una investigación que va descubriendo. La estructura del mercado puede ser: la carta, la división entre comerciantes, la reunión, el desenlace. Si el derribo se aplaza, la estructura cambia; prepara una alternativa.
+### Lo que la autora puede pedir aparte del dinero
 
-El material define la estructura final. Una técnica útil es transcribir y convertir cada momento en una tarjeta con quién, qué cambia y prueba. Después ordenas tarjetas como hiciste en la sala.
+Además del precio, hay condiciones que a veces importan más. Recibir copia de los borradores en fechas fijas. Ser consultada sobre el título si cambia. Que se indique en la promoción el título del libro. Que la editorial pueda lanzar una edición con imagen de la adaptación, lo cual requiere permisos sobre las fotografías. Que no se use el nombre de la autora para respaldar productos sin su acuerdo. Cada petición es negociable y ninguna está garantizada. Ordénalas por importancia antes de la reunión, porque pedirlo todo con la misma fuerza hace que se pierda lo principal.
 
-### Ordenar las horas grabadas
+También conviene decidir qué harás si la adaptación cambia mucho la obra. Puedes pactar consulta, renunciar al crédito en el producto si no quieres asociarte, o aceptar la libertad del equipo. La última opción es legítima; la sorpresa tardía es la que daña.
 
-El montaje documental suele partir de mucho más material del que cabe. Sin un sistema, las decisiones se toman por memoria y afecto. Registra cada toma con fecha, persona, lugar, qué ocurre, qué permisos cubre y una nota sobre lo que puede probar. Transcribe las entrevistas y marca los minutos de cada idea.
+### Qué se registra y por qué
 
-Con esa base, haz tarjetas y busca relaciones: quién contradice a quién, qué escena responde a qué pregunta, dónde cambia una posición. A menudo la estructura aparece cuando descubres que dos personas describen el mismo hecho de modos distintos. Ese contraste, si ambas versiones se presentan con su contexto, dice más que cualquier narración.
+En algunos países existen registros de obras que sirven como prueba de fecha y autoría. No crean el derecho, que en muchos sistemas nace con la creación, pero pueden ayudar en una disputa. Conserva también versiones fechadas, correos y el contrato firmado. Para la cadena de titularidad, una carpeta ordenada con cada documento y un índice que diga qué prueba cada uno vale más que la mejor memoria.
 
-Revisa también lo que dejas fuera. Un corte que elimina la única reserva de Lourdes puede convertirla en una defensora sin matices. Antes de cerrar, lee tu montaje preguntando si cada persona reconocería su posición en lo que se ve, aunque no le guste el conjunto.
+### Un ejemplo de cláusula leída despacio
 
-### Narrador y textos
+Frase inventada: «La autora cede a la productora los derechos de adaptación de la obra, en cualquier soporte, incluidos los que se creen en el futuro, para todo el universo y sin limitación temporal». Lee por partes. «Adaptación de la obra»: no dice a qué medios, así que abarca todos. «En cualquier soporte, incluidos los futuros»: en algunas legislaciones la cesión no alcanza a medios desconocidos al firmar, en otras la cláusula puede intentar incluirlos; pide que se quite o se limite. «Todo el universo»: territorio mundial, expresión que además puede sorprender si se discute en un país que exige concretarlo. «Sin limitación temporal»: nada vuelve. La reescritura propuesta sería: «La autora concede a la productora, en exclusiva y para un largometraje de ficción, la facultad de adaptar la obra durante el plazo fijado, en el territorio indicado, reservando los demás usos; si no comienza el rodaje en el plazo pactado, los derechos revierten a la autora». No es un modelo para firmar, solo una demostración de cómo cada expresión cambia el alcance.
 
-Una voz o un texto pueden dar contexto que la imagen no tiene. Úsalos para hechos verificados y breves. No pongas en la voz del narrador lo que no está probado ni emociones que no puedes conocer («Amparo sabe que ha perdido»).
+### Cuando quien adapta eres tú
 
-### Escribir las escenas probables
+Si eres la autora o el autor y quieres adaptar tu propio libro a una obra teatral o un guion, comprueba antes si cediste el derecho a la editorial. Si lo hiciste, incluso tu propia adaptación puede requerir permiso. Si no, puedes hacerlo y conservar el derecho sobre la nueva obra, pero cuando la ofrezcas a un productor tendrás que separar qué entregas: el derecho sobre el libro, sobre tu guion, o ambos. Separarlos te permite negociar cada uno y recuperar el guion si la producción no avanza. Ponlo en tu tabla como dos filas distintas.
 
-En el tratamiento se pueden describir escenas que esperas filmar, pero con un lenguaje que no mienta. Usa «buscaremos», «si se celebra», «hemos visto en las visitas previas», según el caso. No escribas diálogo inventado de personas reales como si ya lo hubieran dicho. Si necesitas ilustrar el tono, describe la situación y la conducta que has observado, o usa citas reales con permiso.
+### Cómo preparar la primera reunión con un profesional
 
-Quien lee el tratamiento quiere sentir la película y saber qué es seguro. Una prosa concreta consigue ambas cosas: el pescado sobre el hielo, el ruido de la persiana, las cajas de fotos, y al lado, en una línea, qué está confirmado. No prometas acceso que no tienes ni imágenes que no existen; un equipo decidirá con base en ese texto.
+Una consulta legal rinde más si llegas con los papeles ordenados. Lleva el contrato de edición completo, cualquier propuesta recibida, la tabla de derechos, un resumen de una página de tu historia y una lista de lo que quieres conseguir y de lo que no estás dispuesto a ceder. Indica los plazos que te han puesto. Pide que te explique los riesgos con ejemplos y que distinga lo que la ley impone de lo que es negociable. Anota las respuestas y quién debe hacer qué antes de cuándo. Si el coste de la consulta te preocupa, pregunta por las asociaciones de autores y entidades de gestión de tu país, que a veces ofrecen orientación; verifica qué incluyen y en qué condiciones.
 
-### El tratamiento
+### Un último criterio para leer cualquier propuesta
 
-El **tratamiento** documental suele incluir: título provisional, logline, pregunta central, por qué ahora, personas y su relación con la pregunta, mirada y modo, escenas probables, fuentes y archivo, plan de acceso, consideraciones éticas y legales, calendario y estado. Su extensión varía según quien lo pide. Escríbelo en presente, con prosa clara, distinguiendo lo confirmado de lo esperado.
+Ante una propuesta que no entiendas del todo, pregunta qué sería lo peor que podría pasar si la firmas tal como está y si podrías vivir con ello. La respuesta ayuda a decidir qué cláusulas negociar primero y cuáles admiten flexibilidad.
 
 ## Ejemplo guiado
 
-### Caso 1: el tratamiento de La Ribera
+Marina Ríos, personaje inventado, recibe una propuesta. Sus derechos según su contrato de edición (ficticio): la editorial publica en papel y digital; la autora conserva adaptaciones audiovisuales, con obligación de informar a la editorial.
 
-Todo el texto es ficticio.
+**Paso 1. Verificar.** El contrato de edición no cede audiovisual. No hay coautor. La ilustración de la cubierta es de otra persona y no se usará.
 
-**Título provisional:** *Lo que queda del mercado*.
+**Paso 2. Propuesta inicial (ficticia).** «Todos los derechos audiovisuales y derivados, en todo el mundo, sin límite de tiempo, a cambio de un pago único».
 
-**Logline:** En los seis meses anteriores al derribo de un mercado, cinco personas deciden qué conservar, qué vender y a quién creer.
+**Paso 3. Lectura crítica.** Todos los medios, mundo entero, sin fin, sin reversión, sin reservas, sin crédito.
 
-**Pregunta central:** ¿Qué hacen cinco personas de La Ribera cuando el lugar que organiza sus vidas tiene fecha de cierre?
+**Paso 4. Contrapropuesta didáctica.** Opción de dieciocho meses, renovable una vez; cesión solo para largometraje; territorio mundial (la productora lo pide para distribuir); reversión si no se inicia rodaje a los cuatro años del ejercicio; reservados libro, audiolibro, teatro y cómic; secuelas sujetas a acuerdo nuevo; crédito «basada en la novela de Marina Ríos»; consulta sobre el guion.
 
-**Posición de partida:** creemos que la unión de los comerciantes es frágil. Nos haría cambiar verlos acordar una alternativa propia.
+**Paso 5. Tabla.**
 
-**Personas:** Amparo (decisión de jubilarse), Kamal (oficio dependiente del puesto), Lourdes (negociación), Iván (ejecución), Alba (memoria).
+| Derecho | Situación | Titular o beneficiario | Plazo de ejemplo |
+| --- | --- | --- | --- |
+| Largometraje | Opción | Productora | 18 meses, renovable 12 |
+| Serie | Reservado | Marina | — |
+| Teatro | Reservado | Marina | — |
+| Cómic | Reservado | Marina | — |
+| Audiolibro | Reservado (revisar contrato de edición) | Marina o editorial | Verificar |
+| Secuelas | Acuerdo futuro | Marina | — |
+| Merchandising | Reservado | Marina | — |
 
-**Escenas probables:** la apertura de la persiana; la asamblea; una conversación de Alba con Amparo sobre las fotos; la visita de Iván con el plano.
+**Paso 6. Dudas para el profesional.** ¿El contrato de edición contiene alguna preferencia sobre audiovisual? ¿Cómo se define ingresos? ¿Qué ley rige y qué jurisdicción?
 
-**Fuentes:** actas municipales públicas, plano del proyecto, registro de la asociación, fotografías de Alba (derechos por confirmar), cinco entrevistas.
+### Un segundo caso: una adaptación teatral
 
-**Plan de acceso:** primera visita sin cámara; presentación por Lourdes; consentimiento individual; permiso para filmar en el mercado por confirmar.
+Una compañía escolar quiere representar una escena de la novela en una muestra sin cobrar entrada. Muchas personas suponen que, al no haber dinero, no hace falta permiso. Esa suposición es arriesgada: las excepciones por educación o actos sin ánimo de lucro, cuando existen, tienen condiciones estrictas y distintas según el país. El camino prudente es pedir autorización por escrito, describiendo qué se usará, cuántas funciones, dónde, sin coste, y si habrá grabación. La autora puede autorizar con condiciones, como citar el origen y no difundir el video. Guarda la autorización junto al programa. Si la compañía luego quiere ampliar la obra o cobrar, el permiso inicial no lo cubre y habrá que negociar de nuevo.
 
-**Ética:** no se muestra documentación personal de Kamal; Iván puede negarse a hablar en cámara; las imágenes de clientes requieren aviso y permiso.
+### Tercer caso: usar una canción en la adaptación
 
-### Caso 2: reescribir una afirmación
-
-**Antes (narrador):** «El ayuntamiento ha engañado a los comerciantes para favorecer a una empresa». **Problema:** afirmación grave sin prueba. **Después:** «Varios comerciantes afirman que se les prometió un local provisional. En las actas publicadas hasta esta fecha no aparece ese compromiso; el ayuntamiento no respondió a nuestra consulta». La versión nueva distingue testimonio, documento y silencio, y cada parte debe ser cierta.
-
-### Caso 3: la realidad corrige
-
-Planificamos la asamblea como clímax. Llega una semana de lluvias y se suspende. Kamal, sin que nadie lo pida, empieza a mudar su herramienta a un portal. La escena del portal, pequeña y verdadera, sustituye al clímax previsto. La pregunta se ajusta: de qué pasa en la asamblea a cómo se prepara cada quien sin ella.
-
-### Caso 4: el acceso que se complica
-
-Ficticio. Lourdes acepta participar, pero pide revisar todo antes de publicar. La guionista tiene tres opciones: aceptar un derecho de veto, rechazar la condición o acordar una revisión limitada a errores de hecho y a datos personales sensibles. La primera convierte la película en un comunicado; la segunda puede costar el acceso; la tercera, escrita y entendida por ambas, protege a las personas sin entregar la mirada. Se decide la tercera y se anota en el plan de acceso.
-
-Unas semanas después Iván se niega a ser filmado. Se busca cómo sostener su punto de vista: las actas públicas, una declaración escrita si la envía, y la constancia honesta de que declinó hablar. No se le reemplaza por un actor sin aviso ni se interpreta su silencio como prueba de nada.
-
-### Antes de salir a preguntar
-
-Repasa tres cosas antes de tu primera visita. Que puedas decir en una frase qué investigas sin adornos ni promesas. Que tengas claro qué harás si alguien te pide no aparecer o que no grabes. Que alguien de confianza sepa dónde vas y cuánto tardarás, sobre todo si la visita es en un lugar desconocido. Con eso, la primera conversación puede ser una escucha y no un interrogatorio, y la relación empieza mejor de lo que empezaría con la cámara ya encendida.
+El guion propone que la madre tararee una canción popular conocida. La canción tiene sus propios titulares de composición, y una grabación concreta tiene otros. Pedir permiso para la novela no sirve para la canción. Tres salidas: conseguir los permisos, sustituirla por una composición original encargada con sus propias cesiones, o usar una canción en dominio público verificada, teniendo en cuenta que un arreglo moderno puede estar protegido. La tabla de derechos debe incluir una fila de música aunque hoy esté vacía, para que no se olvide cuando el equipo ya esté grabando.
 
 ## Práctica
 
-### Taller: tratamiento documental
+**Materiales.** Una obra propia o inventada, o la del caso; `tabla-derechos.md`.
 
-**Materiales.** Cuaderno, hoja de cálculo, grabador, un tema cercano y accesible que puedas investigar sin poner en riesgo a nadie.
+**Tiempo.** Dos horas.
 
-**Tiempo.** Unas cinco horas en varias sesiones.
+1. (20 min) Lista todos los derechos separables de la obra.
+2. (20 min) Anota quién es titular de cada uno y qué documento lo prueba.
+3. (30 min) Diseña una opción de ejemplo con plazo, renovación y ejercicio.
+4. (30 min) Completa la tabla con cedidos, reservados y plazos.
+5. (20 min) Escribe las preguntas para un profesional.
 
-1. **Tema y pregunta (30 min).** Tres preguntas; elige una abierta y observable.
-2. **Posición de partida (15 min).** Qué crees y qué te haría cambiar.
-3. **Personas (30 min).** De tres a cinco posiciones distintas; puede haber personas plausibles si no tienes permiso, marcadas como tales.
-4. **Fuentes (60 min).** Tabla con afirmación, fuente, comprobación y estado.
-5. **Plan de acceso (30 min).** Contactos, permisos, momentos irrepetibles y plan B.
-6. **Ética (30 min).** Riesgos para cada persona y medidas.
-7. **Redacción (90 min).** Tratamiento de tres a cinco páginas.
-8. **Lectura (20 min).** Alguien dice qué es hecho, qué es esperanza y qué podría dañar.
+**Entregable.** `tabla-derechos.md`, con la advertencia de que es un ejercicio y no un contrato.
 
-**Entregables.** `tratamiento-documental.md`, `tabla-fuentes.md`, `plan-acceso.md` y `notas-eticas.md`.
+### Parafrasear una cláusula
+
+Toma una cláusula de un contrato inventado, escríbela con tus palabras y enumera las preguntas que quedan sin respuesta. Compara tu paráfrasis con la de un compañero: donde difieran, la cláusula es ambigua. Propón una redacción más clara y marca que debe revisarla un profesional. El objetivo no es redactar contratos, sino aprender a detectar dónde un texto deja margen para dos lecturas, que es la raíz de la mayoría de los conflictos.
+
+### Calendario de la opción
+
+A partir del ejemplo, construye las fechas de una opción inventada con inicio en un mes concreto, renovación y ejercicio. Indica qué aviso hay que enviar, por qué medio y con cuánta antelación. Intercambia el calendario con un compañero y pide que detecte un vencimiento sin responsable. Corrige hasta que cada fecha tenga a quién le corresponde actuar.
+
+### Releer la propuesta una semana después
+
+Guarda la propuesta inicial y la contrapropuesta, deja pasar unos días y vuelve a leerlas como si las hubiera escrito otra persona. Anota qué cláusula te parece distinta ahora y por qué. La distancia descubre ambigüedades que la prisa ocultó y ayuda a distinguir lo que de verdad te importa de lo que pediste por reflejo. Ajusta la tabla en consecuencia y registra la fecha del cambio.
 
 ## Ejercicios
 
-### 1. Preguntas abiertas
+**1. Opción o cesión.** Clasifica cinco frases de propuestas inventadas. *Criterio:* razón por cada una. *Pista:* pregunta si hay decisión posterior.
 
-Convierte tres preguntas cargadas en preguntas abiertas y observables.
+**2. Alcance.** Reescribe «todos los derechos para siempre» en una cláusula concreta. *Criterio:* medios, territorio, plazo y reserva.
 
-**Criterio de aceptación:** cada una admite más de un desenlace. **Pista:** quita los adjetivos de juicio.
+**3. Reversión.** Propón dos disparadores de reversión. *Criterio:* son comprobables. *Solución comentada:* «no iniciar rodaje en X meses» es comprobable; «no hacer esfuerzos» no.
 
-### 2. Testimonio o hecho
+**4. Cadena.** Dibuja la cadena de titularidad de una obra con coautor. *Criterio:* identifica cada documento.
 
-Clasifica seis frases de una entrevista ficticia y di cómo comprobarías cada una.
+**5. Preguntas.** Redacta ocho preguntas para un abogado sobre una propuesta. *Criterio:* incluyen ley aplicable y definición de ingresos.
 
-**Criterio:** ninguna opinión queda como hecho. **Solución comentada:** «siempre fue así» suele ser testimonio; una fecha es comprobable en documentos.
+### Revisión final de la tabla
 
-### 3. Guía de entrevista
+Antes de entregar tu tabla, recorre cada fila y pregunta si otra persona, sin tu explicación, sabría quién puede autorizar ese uso mañana. Si la respuesta es «depende», escribe de qué depende y qué documento lo resolvería. Una tabla honesta incluye filas con el valor «por verificar». Es mejor que una fila afirmada sin prueba, porque alguien la usará como si fuera cierta.
 
-Escribe diez preguntas sin respuesta implícita.
+### Lo que se pierde al no escribir
 
-**Criterio:** ocho producen relato y no sí o no. **Pista:** empieza por «cuéntame» o «qué pasó».
+Los acuerdos verbales entre amigos son frecuentes en proyectos pequeños y causan los conflictos más dolorosos, porque cada uno recuerda algo distinto. Aunque el proyecto sea modesto, escribe en un correo quién puede usar qué, durante cuánto tiempo y qué pasa si el proyecto se detiene, y pide respuesta de conformidad. No sustituye un contrato ni es válido en todas partes, pero deja constancia de lo que ambos entendieron en ese momento, y si algún día hace falta formalizarlo, será el punto de partida.
 
-### 4. Corte que engaña
+### Releer antes de firmar
 
-Escribe un diálogo de entrevista y dos montajes: uno honesto y uno que falsea. Explica la diferencia.
+El último día antes de firmar, lee el documento completo en voz alta y compara cada cifra, fecha y nombre con lo negociado. Los errores de copia son reales y una vez firmados cuestan mucho. Si algo cambió respecto a la versión anterior, pide que lo señalen y que lo expliquen antes de poner tu nombre.
 
-**Criterio:** señalas la unión que cambia la causa. **Pista:** quitar una pregunta basta.
-
-### 5. Consentimiento en lenguaje claro
-
-Redacta en diez líneas qué aceptaría una persona participante.
-
-**Criterio:** una persona sin experiencia lo explica con sus palabras. **Pista:** di qué pasa si se arrepiente.
-
-### 6. Plan B
-
-Para tu escena más importante, escribe qué filmarás si no ocurre.
-
-**Criterio:** la alternativa conserva la pregunta. **Solución comentada:** la consecuencia de no ocurrir puede ser en sí misma material.
-
-### 7. Posición contraria
-
-Escribe en media página la mejor versión de la postura que menos te convence sobre tu tema, con las pruebas que la sostendrían.
-
-**Criterio de aceptación:** alguien que la defiende la reconocería como justa. **Pista:** evita exagerar o ridiculizar; si no encuentras argumentos, busca a quien los tenga.
-
-### 8. Condiciones de participación
-
-Redacta las condiciones para una persona que pide revisar el material antes de publicar.
-
-**Criterio:** queda claro qué puede pedir que cambie y qué no. **Solución comentada:** errores de hecho y datos sensibles son distintos de la interpretación general.
-
-### 9. Registro de material
-
-Diseña una tabla para registrar diez tomas ficticias con fecha, persona, lugar, acción, permiso y lo que prueban.
-
-**Criterio de aceptación:** cualquiera puede encontrar una toma y saber si puede usarse. **Pista:** añade una columna de condiciones acordadas.
+Y conserva una copia firmada por todas las partes en un lugar distinto del equipo de trabajo, con sus anexos, porque el contrato que no se puede encontrar no protege a nadie cuando surge la duda.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El tratamiento narra el final | Se escribe como ficción | Distingue lo esperado de lo ocurrido |
-| La pregunta ya juzga | Sesgo no examinado | Reformula y anota posición de partida |
-| Entrevistas de opinión sin escenas | No se planificó observación | Busca momentos y lugares de decisión |
-| Afirmaciones sin fuente | Se confía en la memoria | Tabla de fuentes |
-| Consentimiento como trámite | Se firma sin explicar | Explica, comprueba y revisa |
-| Montaje que inventa diálogo | Se busca fuerza | Respeta pregunta y orden causal |
-| Sin plan B | Se confía en un solo acontecimiento | Prevé alternativas |
+| Se firma «todo» | No se leyó el alcance | Lista medios y reservas |
+| Se desarrolla sin opción | Entusiasmo | Verifica y firma antes |
+| Plazos sin reversión | No se previó | Añade disparadores |
+| Titular equivocado | Se asumió que es el autor | Revisa la cadena |
+| Confiar en participación sin definición | Cláusula vaga | Pide definición |
+| Dar por libre lo antiguo | Se ignora país y edición | Verifica dominio público |
 
-El error más grave es presentar como hecho algo que no lo es, porque afecta a personas reales y a la confianza del público, y puede tener consecuencias legales. El segundo, tratar el consentimiento como papeleo. Una firma obtenida sin comprensión no protege a quien la dio ni honra el pacto.
+El más grave es desarrollar sin derechos. El segundo, firmar un alcance que no se comprende. Ambos tienen la misma cura: leer con calma y pedir ayuda.
 
 ## Autoevaluación
 
-**1. ¿Por qué se llama hipótesis al guion documental?**
+**1. ¿Qué compra una opción?**
 
 <details><summary>Respuesta</summary>
 
-Porque plantea qué buscar y cómo ordenarlo, pero el rodaje puede confirmarlo, contradecirlo o desviarlo, y hay que revisar.
+Tiempo y el derecho a decidir después si adquiere o licencia en condiciones pactadas.
 
 </details>
 
-**2. ¿Qué tres cualidades tiene una buena pregunta central?**
+**2. ¿Qué es la cadena de titularidad?**
 
 <details><summary>Respuesta</summary>
 
-Abierta, observable y acotada, sin contener la respuesta.
+Los documentos que prueban quién tiene cada derecho desde el autor hasta quien quiere producir.
 
 </details>
 
-**3. ¿En qué se diferencian reconstruir, recrear e inventar?**
+**3. ¿Por qué importa listar lo reservado?**
 
 <details><summary>Respuesta</summary>
 
-Reconstruir ordena pruebas señalándolas; recrear representa con aviso; inventar presenta como real lo que no ocurrió.
+Para evitar dudas sobre si algo quedó incluido y conservar otros usos.
 
 </details>
 
-**4. ¿Cómo puede engañar un montaje con material auténtico?**
+**4. ¿Qué es la reversión?**
 
 <details><summary>Respuesta</summary>
 
-Uniendo respuestas con otras preguntas, cambiando orden o causalidad, de modo que el público entienda algo que no ocurrió.
+El retorno de los derechos si se cumple el supuesto pactado, como no producir en plazo.
 
 </details>
 
-**5. ¿Qué incluye un consentimiento informado?**
+**5. ¿La adaptación transfiere la obra original?**
 
 <details><summary>Respuesta</summary>
 
-Qué se hará, dónde podrá verse, qué se registra, límites, qué pasa si cambia de opinión y comprobación de que se entendió.
+No: la obra derivada no afecta los derechos sobre la original, que requieren autorización para usarse.
 
 </details>
 
-**6. ¿Qué tres valores recoge el balance sobre Honest Truths?**
+**6. ¿Qué riesgo tiene la participación en beneficios netos?**
 
 <details><summary>Respuesta</summary>
 
-Honrar a los sujetos vulnerables, al público y a quienes colaboran en la producción; describen preocupaciones de documentalistas, no un código universal.
+La definición puede ser tan estrecha que no produzca pagos.
 
 </details>
 
-**7. ¿Cómo tratas una promesa que solo te cuenta una persona?**
+**7. ¿Cuándo consultar a un profesional?**
 
 <details><summary>Respuesta</summary>
 
-Como testimonio atribuido, sin afirmarla como hecho, y buscando documentos o segundas fuentes.
-
-</details>
-
-**8. ¿Para qué sirve un plan de acceso con alternativa?**
-
-<details><summary>Respuesta</summary>
-
-Para no depender de un solo acontecimiento o persona y conservar la pregunta si algo se cancela o alguien se retira.
-
-</details>
-
-**9. ¿Cuándo usar narrador?**
-
-<details><summary>Respuesta</summary>
-
-Para dar contexto verificado y breve que la imagen no tiene, nunca para afirmar emociones o hechos sin prueba.
+Cuando hay dinero, plazos largos, exclusividad, personas reales, coautores, herencias o varios países.
 
 </details>
 
@@ -428,93 +375,65 @@ Para dar contexto verificado y breve que la imagen no tiene, nunca para afirmar 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Tratamiento | treatment | Texto en prosa que describe el proyecto y su plan. |
-| Acceso | access | Posibilidad real de filmar y preguntar. |
-| Material de archivo | archive footage | Documentos e imágenes preexistentes. |
-| Consentimiento informado | informed consent | Acuerdo de quien entiende qué se hará con su participación. |
-| Recreación | reenactment | Representación señalada de un hecho no filmado. |
-| Observación | observational footage | Registro sin intervención directa. |
-| Testimonio | testimony | Lo que una persona afirma haber vivido o sabido. |
-| Verificación | fact-checking | Contraste de afirmaciones con pruebas. |
+| Opción | option | Derecho temporal para decidir adquirir o licenciar |
+| Cesión | assignment | Transferencia de derechos |
+| Licencia | license | Permiso de uso en condiciones |
+| Reserva de derechos | reserved rights | Usos que el titular conserva |
+| Reversión | reversion | Retorno de derechos al titular |
+| Cadena de titularidad | chain of title | Documentos que prueban la propiedad de cada derecho |
+| Derivados | derivative uses | Secuelas, remakes, productos y otras explotaciones |
+| Crédito | credit | Forma de nombrar a quienes contribuyen |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `tratamiento-documental.md`, con pregunta central, personas reales o claramente marcadas como plausibles, fuentes y plan de acceso.
+El artefacto es `tabla-derechos.md`: tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo.
 
 Lista de verificación:
 
-- Pregunta abierta y observable.
-- Posición de partida escrita.
-- Personas con posiciones distintas.
-- Tabla de fuentes con estado.
-- Plan de acceso con permisos y alternativa.
-- Riesgos y consentimiento descritos.
-- Lo confirmado está separado de lo esperado.
+- Indica que los datos son de ejercicio.
+- Cada derecho tiene situación, titular y plazo o motivo de ausencia.
+- Incluye opción con renovación y ejercicio.
+- Hay reserva y reversión.
+- Lista preguntas para un profesional.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Pregunta | Juzga o es inabarcable | Abierta | Con condición de cambio |
-| Fuentes | Ausentes | Listadas | Contrastadas y con estado |
-| Acceso | Deseos | Plan | Plan con alternativas y permisos |
-| Ética | Sin mención | Consentimiento | Riesgos por persona y medidas |
-
-### Guardar el material con cuidado
-
-Las grabaciones, las fotografías y las notas contienen datos de personas. Decide desde el principio dónde se guardan, quién puede verlas, cuánto tiempo y cómo se borran. Haz copias de seguridad, protege los dispositivos y no compartas enlaces abiertos. Si una persona retira su participación según lo acordado, debes poder localizar su material y apartarlo. Las obligaciones sobre datos personales dependen de la ley aplicable; si no las conoces, pide ayuda antes de grabar.
-
-Si al revisar descubres que no puedes señalar ninguna fuente para una afirmación central, detente y reformúlala antes de seguir adelante.
-
-### Releer el tratamiento antes de enviarlo
-
-Haz una última lectura con un marcador de dos colores. Con uno, señala lo que ya observaste o documentaste; con el otro, lo que esperas que ocurra. Si una página entera queda del segundo color, estás vendiendo una película que todavía no existe. Ajusta las frases, mueve lo incierto a las escenas probables y deja explícito qué harás para confirmarlo. Quien lea confiará más en un proyecto que reconoce lo que no sabe que en uno que lo tiene todo resuelto de antemano.
-
-### Qué pide quien financia
-
-Una convocatoria o una productora puede pedir presupuesto, calendario o muestras de material además del tratamiento. No inventes cifras ni adelantes imágenes que no tienes. Si algo está pendiente, escríbelo así y explica cómo lo resolverás. Las condiciones y los formatos varían de una entidad a otra y cambian, de modo que conviene leer las bases vigentes antes de presentar nada.
+| Completitud | Solo «cine» | Varios derechos | Derechos, territorio, plazo y reserva |
+| Verificación | Sin titular | Titular declarado | Documento que lo prueba |
+| Prudencia | Sin advertencias | Advertencia | Preguntas concretas para asesoría |
 
 ## Límites
 
-La clase da un método inicial, no sustituye formación en periodismo, antropología o ética de la investigación. No cubre fotografía, sonido ni montaje como oficios. Las reglas sobre filmar en espacios públicos o privados, derecho a la imagen, datos personales, menores y archivo cambian según país; consulta a un profesional. No es asesoría legal.
+Esto es orientación general. Las leyes sobre derechos de autor, contratos audiovisuales y autoría varían entre países, y las prácticas de la industria cambian. No uses las cifras del ejemplo ni copies cláusulas como modelo. No se cubren impuestos ni el detalle de la negociación.
 
-Sobre inteligencia artificial: puede ayudar a transcribir o resumir, pero comete errores y puede exponer datos personales a servicios ajenos. No subas entrevistas sin consentimiento ni autorización, verifica cada transcripción contra el audio y declara su uso. No generes voces o imágenes de personas reales para hacerlas decir lo que no dijeron.
+Las obras sobre hechos reales añaden derechos de la personalidad, privacidad y difamación, que dependen de la ley. Los documentos que subas a herramientas de inteligencia artificial pueden contener datos confidenciales; no subas contratos sin permiso y declara el uso de estas herramientas. No son fuente de derecho.
 
-Sobre accesibilidad: prevé subtítulos, identificación de quien habla y audiodescripción de textos en pantalla. Ofrece materiales de consentimiento en lenguaje claro y en la lengua de cada participante.
+### ¿Puedo adaptar si el libro está agotado?
 
-Sobre seguridad: si la investigación toca poder, violencia o personas en riesgo, no la hagas solo ni sin asesoramiento.
-
-### ¿Puedo grabar a alguien sin que sepa?
-
-La regla de partida en esta clase es no. Las excepciones que se discuten en periodismo tienen requisitos legales y éticos muy estrictos, dependen del país y no corresponden a un ejercicio.
-
-### ¿Qué hago si la persona se retira a mitad del rodaje?
-
-Escucha el motivo sin presionar, revisa lo pactado sobre el uso del material ya grabado y cumple lo acordado, aunque te obligue a rehacer la estructura. Si no lo pactaste, busca asesoría antes de usar nada. Después, recuerda que las otras personas pueden necesitar saberlo si la retirada afecta a su propia participación o a lo que dijeron sobre ella.
-
-### ¿Puedo cambiar nombres para proteger?
-
-Sí, y dilo en la película. Comprueba además que otros detalles no permitan identificar a la persona.
+Que esté agotado no lo vuelve libre. Sigue protegido mientras no venza el plazo y hay que localizar al titular.
 
 ## Fuentes
 
-- Patricia Aufderheide, Peter Jaszi y Mridu Chandra, *Honest Truths: Documentary Filmmakers on Ethical Challenges in Their Work*, 2009. Qué respalda: las preocupaciones éticas recogidas entre documentalistas (sugerida, no consultada en esta versión).
-- Patricia Aufderheide, balance sobre *Honest Truths* cinco años después, International Documentary Association (documentary.org). Qué respalda: la autoría del informe y los tres valores compartidos (oficial, consultada el 2026-12-26). https://www.documentary.org/feature/honest-truths-looking-groundbreaking-ethics-report-five-years-later
-- Bill Nichols, *Introduction to Documentary*. Qué respalda: los modos documentales (sugerida, no consultada en esta versión).
-- Michael Rabiger, *Directing the Documentary*. Qué respalda: investigación, entrevistas y desarrollo de proyectos documentales (sugerida, no consultada en esta versión).
-- Alan Rosenthal, *Writing, Directing, and Producing Documentary Films and Videos*. Qué respalda: el guion y el tratamiento documental (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículos 2.3, 6 bis, 12, 14 y 14 bis (https://www.wipo.int/wipolex/en/text/283698). Respalda: protección de adaptaciones sin perjuicio del original, derecho moral y derechos de adaptación cinematográfica. (oficial, consultada el 2026-12-26)
+- Boletín Oficial del Estado (España), texto refundido de la Ley de Propiedad Intelectual, artículos 11, 21, 43 y 86 a 89 (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930). Respalda: las reglas españolas sobre obra derivada, cesión y obra audiovisual. (oficial, consultada el 2026-12-26)
+- U.S. Copyright Office, *Circular 14: Copyright in Derivative Works and Compilations*. Respalda: en ese derecho, la protección de la obra derivada cubre lo nuevo. (oficial, consultada el 2026-12-26)
+- Organización Mundial de la Propiedad Intelectual, *How to make a living from movie copyright* (https://www.wipo.int/es/web/copyright/creative-industries/how-to-make-a-living-from-movie-copyright). Respalda: la cadena de titularidad y la distinción entre licencia y cesión. (oficial, consultada el 2026-12-26)
+- Organización Mundial de la Propiedad Intelectual, *Rights, Camera, Action!*, guía sobre propiedad intelectual y producción de cine. Respalda: contexto de opciones y cadena de titularidad. (sugerida, no consultada en esta versión)
+- Writers Guild of America, *Screen Credits Manual* (https://www.wga.org/contracts/credits/manuals/screen-credits-manual). Respalda: la existencia de créditos para historia, guion y material de partida en ese ámbito. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica Lenguaje audiovisual para escritores y la estructura de Estructura del largometraje a un material que no controlas. Se relaciona con Ética en el set y la sala de ensayo y con Montaje y postproducción, en la parte de producción, y con la verificación de hechos de la parte de no ficción.
+Te apoyas en «Cesión, licencia y reversión de derechos», «Derechos subsidiarios: traducción, audio, adaptación», «Derechos audiovisuales y derivados» y «Proyecto: matriz de derechos de un título», del bloque de propiedad intelectual.
 
-El siguiente paso es Guion publicitario y de contenido corporativo, donde la relación con la verdad cambia de nuevo: hay un cliente, un objetivo y normas sobre lo que se puede afirmar. Guarda tu tabla de fuentes; la costumbre de separar lo probado de lo deseado te servirá también allí.
+El siguiente paso es «Industria y cargos de cine, TV, teatro y transmedia»: quién firma, quién decide y quién responde en una producción.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.11](../../45/11/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.13 →](../../45/13/README.md)**
+**[← Clase 45.11](../../45/11/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.13 →](../../45/13/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

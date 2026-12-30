@@ -12,10 +12,10 @@ tipografía, retícula, cubierta, color, PDF/X, EPUB, entrega a imprenta
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 25.01–25.24
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
+- [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · clases 26.01–26.24
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
 - [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) · clases 27.01–27.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -42,12 +42,12 @@ Producir libros bien diseñados, legibles y técnicamente correctos. Al terminar
 Cinco etapas: tipografía y retícula, software, cubierta y color, producción física y digital.
 
 ### Etapa 1 — Tipografía y retícula
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
-- [25.01 · Anatomía de la letra y familias tipográficas](../classes/25/01/README.md)
-- [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-- [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
-- [25.06 · Retícula, mancha y márgenes](../classes/25/06/README.md)
-- [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
+- [26.01 · Anatomía de la letra y familias tipográficas](../classes/26/01/README.md)
+- [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+- [26.05 · Espaciado: interletra, interlínea, justificación](../classes/26/05/README.md)
+- [26.06 · Retícula, mancha y márgenes](../classes/26/06/README.md)
+- [26.07 · Jerarquías y estilos de párrafo](../classes/26/07/README.md)
 - [20.11 · Maquetación: mancha, márgenes y retícula](../classes/20/11/README.md)
 - [20.12 · Jerarquía tipográfica interior](../classes/20/12/README.md)
 - [20.13 · Ilustraciones, figuras y permisos](../classes/20/13/README.md)
@@ -55,56 +55,56 @@ Cinco etapas: tipografía y retícula, software, cubierta y color, producción f
 **Evidencia al cerrar la etapa:** Hoja de estilos de un libro con retícula, jerarquía y justificación de cada decisión.
 
 ### Etapa 2 — Software de maquetación
-**Partes:** [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) — 8 clases del itinerario (≈ 16 h).
-- [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
-- [24.14 · Adobe InDesign](../classes/24/14/README.md)
-- [24.15 · Affinity Publisher](../classes/24/15/README.md)
-- [24.16 · Scribus y alternativas libres](../classes/24/16/README.md)
-- [24.17 · Photoshop, GIMP y tratamiento de imagen](../classes/24/17/README.md)
-- [24.18 · Illustrator, Inkscape y vectores](../classes/24/18/README.md)
-- [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md)
-- [24.28 · Copias de seguridad y gestión de archivos](../classes/24/28/README.md)
+**Partes:** [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) — 8 clases del itinerario (≈ 16 h).
+- [25.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/25/01/README.md)
+- [25.14 · Adobe InDesign](../classes/25/14/README.md)
+- [25.15 · Affinity Publisher](../classes/25/15/README.md)
+- [25.16 · Scribus y alternativas libres](../classes/25/16/README.md)
+- [25.17 · Photoshop, GIMP y tratamiento de imagen](../classes/25/17/README.md)
+- [25.18 · Illustrator, Inkscape y vectores](../classes/25/18/README.md)
+- [25.23 · Automatización editorial: macros, scripts y plantillas](../classes/25/23/README.md)
+- [25.28 · Copias de seguridad y gestión de archivos](../classes/25/28/README.md)
 
 **Evidencia al cerrar la etapa:** Plantilla maestra con estilos de párrafo y carácter, y paquete de trabajo ordenado y respaldado.
 
 ### Etapa 3 — Cubierta y color
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) — 8 clases del itinerario (≈ 16 h).
 - [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md)
 - [20.14 · Diseño de cubierta](../classes/20/14/README.md)
 - [20.15 · Cubierta: briefing con el diseñador](../classes/20/15/README.md)
-- [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
-- [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-- [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
+- [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
+- [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+- [26.10 · Resolución, formatos de imagen y PDF/X](../classes/26/10/README.md)
 - [20.16 · Pruebas de color y ploteado](../classes/20/16/README.md)
 - [20.17 · Originales para imprenta: PDF/X](../classes/20/17/README.md)
 
 **Evidencia al cerrar la etapa:** Brief y cubierta con versiones, prueba de color y PDF/X conforme.
 
 ### Etapa 4 — Producción física
-**Partes:** [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) — 8 clases del itinerario (≈ 16 h).
-- [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
-- [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
-- [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
-- [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
-- [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
-- [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
-- [25.21 · Autopsia de un libro físico defectuoso](../classes/25/21/README.md)
-- [25.24 · Proyecto: especificación técnica para imprenta](../classes/25/24/README.md)
+**Partes:** [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) — 8 clases del itinerario (≈ 16 h).
+- [26.11 · Papel: tipos, gramaje y volumen](../classes/26/11/README.md)
+- [26.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/26/13/README.md)
+- [26.15 · Offset, digital y tirada corta](../classes/26/15/README.md)
+- [26.17 · Preprensa: sangrado, trazado y troquel](../classes/26/17/README.md)
+- [26.18 · Pruebas de color y pruebas de máquina](../classes/26/18/README.md)
+- [26.19 · Cálculo de costos de producción](../classes/26/19/README.md)
+- [26.21 · Autopsia de un libro físico defectuoso](../classes/26/21/README.md)
+- [26.24 · Proyecto: especificación técnica para imprenta](../classes/26/24/README.md)
 
-**Evidencia al cerrar la etapa:** Especificación técnica para imprenta (proyecto 25.24) con cotización comparada.
+**Evidencia al cerrar la etapa:** Especificación técnica para imprenta (proyecto 26.24) con cotización comparada.
 
 ### Etapa 5 — EPUB y accesibilidad
-**Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-- [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
-- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
-- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
-- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
-- [26.09 · PDF accesible](../classes/26/09/README.md)
-- [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
-- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+**Partes:** [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) — 8 clases del itinerario (≈ 16 h).
+- [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+- [27.03 · EPUB reflowable y fixed layout](../classes/27/03/README.md)
+- [27.04 · CSS para ebooks y compatibilidad en lectores](../classes/27/04/README.md)
+- [27.05 · Navegación, tabla de contenido y landmarks](../classes/27/05/README.md)
+- [27.07 · Validación con EPUBCheck](../classes/27/07/README.md)
+- [27.09 · PDF accesible](../classes/27/09/README.md)
+- [27.11 · Texto alternativo y descripciones de imágenes](../classes/27/11/README.md)
+- [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
 
-**Evidencia al cerrar la etapa:** EPUB3 accesible validado (proyecto 26.21) y PDF accesible de prueba.
+**Evidencia al cerrar la etapa:** EPUB3 accesible validado (proyecto 27.21) y PDF accesible de prueba.
 
 ## 🧪 Proyectos y evidencia
 

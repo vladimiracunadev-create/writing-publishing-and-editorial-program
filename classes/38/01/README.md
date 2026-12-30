@@ -1,333 +1,358 @@
 <div align="center">
 
-# 📗 Clase 38.01 — El rol del gerente editorial: mandato y alcance
+# 📗 Clase 38.01 — Modelo de negocio editorial
 
-**Bloque 38 · Dirección y gerencia editorial · clase 1 de 22**
+**Bloque 38 · La editorial como empresa · clase 1 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.24 (otro bloque)](../../37/24/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.02 →](../../38/02/README.md)**
+**[← Clase 37.22 (otro bloque)](../../37/22/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.02 →](../../38/02/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Vienes de estudiar cómo funciona una editorial como empresa: de dónde salen sus ingresos, qué cuesta producir un libro, cómo se mueve la caja y cómo se gobierna una casa. También conoces las funciones que conviven en ella, desde quien recibe manuscritos hasta quien liquida regalías. Este bloque cambia el punto de vista. Ya no se trata de saber qué hace cada puesto, sino de qué responde quien dirige el conjunto.
+Esta es la primera clase del bloque sobre la editorial como empresa. Llegas después de haber visto las funciones y los cargos de una casa tradicional, la economía del autor profesional y las plataformas de autopublicación. De esos recorridos traes tres cosas: sabes que un libro pasa por edición, corrección, diseño, producción y venta; sabes que hay más de una forma de publicar; y sabes que el dinero que paga un lector no llega entero a quien escribió ni a quien editó.
 
-El caso que nos acompañará es una editorial inventada, Puerto Aldaba. Publica unos veinte títulos al año entre ensayo, narrativa y libro práctico. Tiene nueve personas en plantilla, varios colaboradores externos y dos socios que forman su directorio. Todos los nombres y cifras de este caso son ficticios. Inés Barahona, hasta ahora editora sénior, acaba de ser nombrada gerente editorial. El primer lunes en el puesto recibe cuatro pedidos: aprobar la contratación de un libro que le entusiasma, resolver una discusión entre diseño y producción sobre fechas, autorizar una reimpresión urgente y corregir un prólogo que llegó flojo. Nadie le ha dicho cuáles de esas cosas le tocan.
+Aquí damos un paso atrás. En vez de mirar un libro, mirarás la organización que publica muchos libros a la vez y que tiene que seguir existiendo el año que viene. La pregunta es directa: ¿cómo gana dinero una editorial y con quién?
 
-Esa confusión es habitual. El puesto se hereda muchas veces con una frase vaga, «ahora te encargas de lo editorial», y cada persona completa la frase a su manera. Al terminar la clase vas a producir un archivo llamado `mandato-gerencia-editorial.md`, un documento de dos a cuatro páginas con responsabilidades, autoridad, límites de decisión y medidas de éxito del puesto. Lo usarás en todo el bloque, porque cada clase posterior supone que alguien sabe qué le toca.
+El caso que te acompañará durante todo el bloque es Editorial Arrayán, una empresa ficticia. La dirige Inés Valdés, editora, y comparte el trabajo con Tomás Rey, que lleva producción y administración a media jornada. Lo demás lo hacen colaboradores externos. Su catálogo tiene diez títulos: algunos de narrativa breve, algunos de ensayo sobre la región y dos libros conmemorativos hechos por encargo. Todas las cifras de este caso están inventadas y se expresan en «unidades monetarias», que abreviaremos como um, para que nadie las tome como referencia de mercado.
 
-Ten a mano tu propio caso: una editorial real a la que tengas acceso o una imaginaria con equipo, catálogo y un presupuesto coherente.
+Al terminar producirás un archivo llamado `modelo-negocio.md`: una descripción de una página del modelo de negocio de una editorial, real o imaginada, con sus clientes, sus ingresos, sus riesgos y sus recursos clave. Esa página será el cimiento del plan de negocio que construirás al final del bloque.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es un mandato y en qué se diferencia de una descripción de tareas.
-2. Distinguir decidir, delegar y supervisar en situaciones concretas de una editorial.
-3. Fijar límites de decisión con umbrales comprobables de dinero, plazo, riesgo y reversibilidad.
-4. Definir medidas de éxito que combinen lo editorial, lo económico y el equipo sin premiar conductas dañinas.
-5. Identificar el trabajo técnico que debes soltar y planificar su traspaso.
-6. Redactar un documento de mandato que un directorio pueda aprobar y un equipo pueda usar.
-7. Reconocer cuándo una decisión excede tu autoridad y prepararla para quien sí puede tomarla.
+1. Explicar qué es un modelo de negocio editorial sin confundirlo con un catálogo, un género o una declaración de principios.
+2. Distinguir al menos seis formas de obtener ingresos: edición a riesgo propio, servicios a autores, encargos, venta directa, suscripción y derechos subsidiarios.
+3. Identificar, para cada ingreso, quién paga, cuándo paga y quién pierde si las cosas van mal.
+4. Describir los recursos, las actividades y los proveedores de los que depende el modelo.
+5. Detectar la concentración de ingresos o de clientes y explicar por qué es un riesgo.
+6. Redactar en una página un modelo verificable, con supuestos separados de los hechos.
 
 ## Por qué importa
 
-Cuando el mandato no está escrito, el puesto se define por accidente. La gerente acaba decidiendo lo que le llega primero, lo que le resulta cómodo o lo que nadie quiere tocar. Algunas decisiones importantes quedan sin dueño, como revisar si una colección sigue teniendo sentido, y otras tienen tres dueños, como la fecha de salida de un título.
+Imagina que Inés quiere contratar un libro de fotografía sobre los humedales de su región. Es un proyecto bello y caro. Si le preguntas si conviene, su respuesta sincera debería empezar por otra pregunta: ¿cómo vive Arrayán? Si vive de vender novedades en librerías, el libro tiene que venderse. Si vive en buena parte de encargos a instituciones, quizá pueda plantearlo como encargo de un organismo de conservación. Si vende directamente a una comunidad de lectores fieles, tal vez funcione una preventa. El mismo libro es un buen o un mal proyecto según el modelo que lo sostiene.
 
-El daño no es solo interno. Un autor recibe una promesa de la gerente que el directorio luego no respalda. Una imprenta recibe dos órdenes distintas. Una colaboradora externa trabaja sobre un encargo que nadie tenía autoridad para hacer y después nadie quiere pagar. Los efectos jurídicos de esas promesas dependen de la ley aplicable y del contrato; esto no es asesoría legal, pero el problema de confianza aparece en cualquier país.
-
-Hay además una razón personal. Quien no tiene límites escritos termina respondiendo por todo lo que sale mal y sin crédito por lo que sale bien. Un mandato claro protege a la persona que dirige tanto como a la organización.
+Sin un modelo escrito, cada decisión se toma por separado y con optimismo. Se acepta un encargo que desplaza las novedades, se imprime de más porque «este sí se va a vender», se firma una coedición sin saber qué aporta cada parte. Con un modelo escrito puedes preguntar de cada oportunidad si refuerza o debilita la forma en que la casa gana dinero.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Mandato | Acuerdo escrito sobre resultados, autoridad y límites | Sin él, el puesto se define por urgencias |
-| Autoridad | Capacidad reconocida de decidir sin pedir permiso | Evita cuellos de botella y promesas sin respaldo |
-| Umbrales | Cifras o condiciones que obligan a escalar | Vuelven comprobable quién decide |
-| Delegación | Traspaso de una decisión con límites y seguimiento | Libera tiempo para dirigir y forma a otras personas |
-| Medidas de éxito | Señales acordadas antes de juzgar el desempeño | Impiden evaluar por impresiones o por el último libro |
-| Soltar oficio | Dejar de hacer lo que ya no te corresponde | Es lo que más cuesta y lo que más bloquea |
+| Cliente | Alguien decide pagar por algo | El lector, la librería, la institución y el autor exigen cosas distintas |
+| Ingreso | El dinero entra por venta, encargo, servicio o licencia | Cada fuente llega con un calendario y una incertidumbre propios |
+| Riesgo | Quien adelanta dinero puede no recuperarlo | Determina cuánto puede fallar la casa sin quebrar |
+| Recursos | Personas, derechos, relaciones y caja | Sin ellos, el ingreso prometido no se produce |
+| Concentración | Gran parte depende de una sola fuente | Una decisión ajena puede cerrar la empresa |
 
 ## La idea, paso a paso
 
-### Qué es un mandato
+### Qué es un modelo de negocio
 
-Un **mandato** es el encargo que alguien con autoridad entrega a otra persona: qué resultados se le piden, qué puede decidir para lograrlos, con qué recursos cuenta, qué no puede hacer y ante quién responde. No es lo mismo que una descripción de tareas. La descripción dice «coordina la producción». El mandato dice «respondes por que los títulos del plan salgan en las fechas acordadas; puedes reprogramar hasta un mes sin consultar; más allá, propones y el directorio decide».
+Un **modelo de negocio** es la explicación de cómo una organización crea algo que otros valoran, lo entrega y obtiene a cambio lo suficiente para continuar. Es una explicación causal: si hacemos esto para estas personas, entrarán estos ingresos, con estos costos, asumiendo estos riesgos.
 
-La diferencia está en lo que ocurre cuando algo no encaja. Una lista de tareas no te ayuda a resolver un caso nuevo. Un mandato sí, porque declara el resultado que persigues y la frontera de tu autoridad. Ante un problema que nadie previó puedes preguntarte si afecta a un resultado tuyo y si la respuesta está dentro de tus límites.
+No es un catálogo. El catálogo dice qué libros publicas; el modelo dice por qué esos libros, vendidos de esa forma, pagan las cuentas. Dos editoriales pueden tener catálogos de poesía muy parecidos y modelos opuestos: una vive de cobrar a los poetas por publicarlos y otra de vender pocos ejemplares con ayuda de fondos públicos. El lector ve libros similares; la economía es distinta.
 
-Un mandato tiene cinco piezas. La primera es el propósito del puesto, en una o dos frases. La segunda son las responsabilidades, formuladas como resultados. La tercera es la autoridad: qué puedes decidir. La cuarta son los límites: qué requiere acuerdo de otro y quién es ese otro. La quinta son las medidas de éxito y el momento en que se revisan. Si falta una, el documento se vuelve decorativo.
+Tampoco es una declaración de principios. «Publicamos voces necesarias» puede ser una intención valiosa, pero no dice quién paga. Puedes y debes tener principios; el modelo es la parte que explica cómo se financian.
 
-### Ante quién responde la gerencia
+Y no es un plan. El modelo describe el mecanismo; el plan dice qué harás este año para que funcione, con fechas y cifras. Primero se aclara el mecanismo y después se planifica.
 
-La gerencia editorial no responde ante sí misma. Responde ante quien arriesga capital o custodia el propósito de la institución: un propietario, un directorio, una junta universitaria, una fundación, un consejo de cooperativa. La forma cambia; la pregunta es la misma: ¿quién puede nombrarte, evaluarte y corregir tu rumbo?
+Hay una herramienta muy difundida para dibujar modelos, el lienzo de Alexander Osterwalder e Yves Pigneur, que reparte en nueve casillas los clientes, la propuesta de valor, los canales, la relación con el cliente, las fuentes de ingresos, los recursos, las actividades, los socios y los costos. Puedes usarlo si te ayuda a no olvidar nada. Aquí trabajaremos con cinco preguntas que caben en una página.
 
-Conviene saberlo porque distintas instituciones piden cosas distintas. Una editorial universitaria puede valorar la difusión de la investigación aunque un título no recupere su costo. Una empresa familiar puede priorizar la continuidad y la liquidez. Una fundación puede fijar un perfil temático y prohibir otros. Si tomas los criterios de una clase de institución y los aplicas a otra, puedes hacer bien un trabajo que nadie te pidió.
+![Secuencia de cinco preguntas para describir un modelo de negocio editorial: cliente, problema, ingreso, riesgo y recursos clave](../../../assets/diagramas/clases/38-01-2.svg)
 
-En Puerto Aldaba responden ante un directorio de dos socios, Ramiro y Celeste, que se reúnen cada mes. Ramiro mira la caja; Celeste, el prestigio del catálogo. Inés descubre pronto que si cada socio le pide cosas por separado, acaba obedeciendo al último que habló. Por eso su mandato dice que las instrucciones que cambian prioridades o presupuesto se toman en reunión de directorio y quedan en acta. No es desconfianza: es la forma de que el encargo sea uno solo.
+La secuencia muestra un orden de trabajo: primero el cliente y su problema, después el dinero, después el riesgo y al final los recursos. Se ve que los recursos se deducen de lo anterior; no empiezas enumerando lo que tienes, sino lo que el ingreso prometido exige. El orden deja de valer cuando partes de un recurso escaso, por ejemplo un archivo de obras o una red de escuelas: entonces es legítimo preguntar primero qué puedes hacer con él y recorrer las preguntas en sentido inverso.
 
-### Responsabilidad, autoridad y rendición de cuentas
+### El cliente no siempre es el lector
 
-Tres palabras se confunden a menudo. La **responsabilidad** es el resultado que se te encarga. La **autoridad** es la facultad de decidir para lograrlo. La **rendición de cuentas** es la obligación de explicar qué pasó ante quien te dio el encargo.
+En la conversación sobre libros solemos pensar que el cliente es quien lee. A veces lo es. Pero en el sentido económico, **cliente** es quien decide pagarte a ti.
 
-Cuando hay responsabilidad sin autoridad, la persona promete lo que no controla. Es el caso de una gerente a la que se le pide cumplir el calendario pero que no puede rechazar títulos que el socio añade a mitad de año. Cuando hay autoridad sin rendición de cuentas, las decisiones se toman sin que nadie revise sus efectos. Las dos situaciones son inestables.
+Cuando Arrayán vende a través de una distribuidora, su pagador directo es la distribuidora, que a su vez cobra a las librerías, que cobran al lector. El lector es decisivo, porque sin él nadie paga, pero la editorial no lo conoce ni fija sola las condiciones en que compra. Cuando una municipalidad encarga un libro sobre sus cien años, el cliente es la municipalidad; los vecinos serán lectores, quizá sin pagar nada. Cuando un autor contrata servicios de edición, el cliente es el autor.
 
-Regla práctica: por cada responsabilidad que escribas, pregunta qué decisiones necesitas para cumplirla. Si no puedes tomarlas, pide la autoridad o renuncia a prometer el resultado. Esa conversación es incómoda al principio y evita muchas peores después.
+La distinción tiene consecuencias. A cada cliente hay que ofrecerle algo diferente. La librería quiere libros que roten, con buena presentación, condiciones claras y posibilidad de devolver. La institución quiere que el libro salga para una fecha, que respete su información y que pueda justificar el gasto. El autor que paga servicios quiere calidad, transparencia sobre lo que incluye el precio y que no le prometan ventas que nadie controla.
 
-La rendición de cuentas tampoco es un juicio de culpa. Consiste en mostrar qué se decidió, con qué información, qué se esperaba y qué ocurrió. Un libro que vende poco puede haber sido una decisión razonable tomada con los datos disponibles. Un libro que vende mucho puede haber salido de una decisión imprudente con suerte. Dirigir bien exige separar la calidad de la decisión de la calidad del resultado, y mirar ambas.
+**Ejemplo.** Inés descubre que sus dos libros conmemorativos se vendieron poco en librerías. Antes de concluir que fueron un fracaso, mira quién era el cliente: la institución pagó la producción completa y recibió los ejemplares que quería. La venta en librería era un añadido. El proyecto cumplió.
 
-![Cuatro niveles anidados de autoridad: propietario o directorio, gerente editorial, responsables de área y personas que ejecutan cada tarea](../../../assets/diagramas/clases/38-01-1.svg)
+**Contraejemplo.** Una editorial acepta un encargo de una empresa que quiere un libro sobre su historia, pero lo trata como una novedad propia: invierte en promoción dirigida al público general y descuida la reunión de validación con la empresa. El cliente queda descontento aunque el libro tenga buenas reseñas.
 
-Las capas muestran que la autoridad se entrega de fuera hacia dentro: nadie puede delegar más de lo que recibió. Inés no puede autorizar a su jefa de producción a gastar por encima de su propio límite. Lo que sostiene la figura es que los límites de cada nivel deben ser compatibles. Deja de valer en organizaciones muy pequeñas, donde una persona ocupa tres capas a la vez; allí el ejercicio sigue siendo útil, pero consiste en saber con qué sombrero decides cada cosa.
+### De dónde viene el dinero
 
-### Decidir
+Una **fuente de ingreso** es una manera concreta en que entra dinero. Las principales en una editorial pequeña son seis, y conviene mirar cada una por separado.
 
-**Decidir** es elegir entre opciones y asumir las consecuencias. En la gerencia editorial hay decisiones que no conviene repartir: proponer el perfil del catálogo, fijar prioridades cuando dos áreas compiten por el mismo recurso, resolver qué título se aplaza si no hay capacidad, elegir a quién se contrata para un puesto clave.
+La primera es la **edición a riesgo propio**, la forma que muchos llaman tradicional. La editorial elige una obra, paga su preparación y su impresión, a veces adelanta dinero al autor, y recupera la inversión vendiendo ejemplares. El autor no paga; cobra regalías según su contrato. El ingreso es incierto y diferido: primero se gasta, meses después se cobra, y puede que no se cobre lo suficiente.
 
-Una buena decisión de dirección deja rastro: qué se eligió, qué alternativas se descartaron, qué supuestos se usaron y cuándo se revisará. El rastro no sirve para defenderse, sino para aprender. Si a los seis meses la reimpresión autorizada sigue en el almacén, puedes mirar si el supuesto de demanda era frágil o si ocurrió algo imprevisible.
+La segunda son los **servicios a autores**. La editorial o una división suya cobra por editar, corregir, diseñar, maquetar o gestionar la producción de un libro que el autor financia. El ingreso es más seguro y llega antes, pero el valor entregado es trabajo, no la apuesta por una obra. Aquí la ética exige claridad: el autor debe saber que está comprando servicios, qué incluye el precio, qué derechos conserva y que la editorial no puede garantizarle lectores.
 
-No decidir también es una decisión. Si Inés deja sin respuesta la discusión sobre fechas entre diseño y producción, la resolverá quien grite más o quien trabaje de noche. El aplazamiento puede ser correcto cuando falta un dato que llegará pronto; en ese caso dilo y pon fecha: «decido el viernes, cuando tenga la oferta de la imprenta».
+La tercera es la **edición por encargo**. Una organización paga por un libro que necesita: una memoria institucional, un informe ilustrado, un manual, un catálogo de exposición. El ingreso se pacta de antemano, muchas veces en pagos parciales. El riesgo de ventas es pequeño o nulo, pero aparecen otros: cambios de alcance, validaciones lentas, cambios de autoridades que paralizan la aprobación.
 
-### Delegar
+La cuarta es la **venta directa**: la editorial vende al lector en su sitio, en ferias o en presentaciones. No hay intermediario que se quede con una parte del precio, aunque sí costos de cobro, envío, embalaje y atención. Además, la editorial conoce a sus compradores, lo cual es un recurso en sí mismo.
 
-**Delegar** es entregar a otra persona una decisión, no solo una tarea. Si pides a alguien que prepare tres presupuestos de imprenta y luego eliges tú, has repartido trabajo. Si le dices que elija proveedor dentro de un monto y con dos criterios de calidad, has delegado.
+La quinta es la **suscripción**: lectores que pagan por adelantado una serie de libros o una cuota periódica. Convierte ventas inciertas en ingresos conocidos y financia la producción. A cambio, obliga a entregar con regularidad y a sostener el interés; cada retraso se nota y las bajas reducen el ingreso futuro.
 
-Delegar no elimina tu responsabilidad. Sigues respondiendo ante el directorio por lo que ocurra en tu área. Por eso una delegación completa incluye el resultado esperado, los límites, los recursos, cuándo se informa y en qué casos hay que volver a consultarte. Una fórmula que ayuda: «Tú decides esto, hasta aquí, me cuentas así y me llamas antes si pasa tal cosa».
+La sexta son los **derechos subsidiarios** y licencias: ceder a otra empresa la traducción, el audiolibro, la adaptación audiovisual, la edición de bolsillo o la reproducción de fragmentos. Solo puedes licenciar lo que tu contrato con el autor te permite. El ingreso puede ser muy rentable, porque no requiere imprimir, pero es irregular y depende de la obra y de quién la busque.
 
-El ejemplo de la reimpresión lo muestra. Inés puede delegar en la responsable de producción las reimpresiones de títulos de fondo que ya han demostrado venta estable, hasta una tirada y un costo definidos. No delega la reimpresión de un libro con una demanda súbita y dudosa, porque el riesgo de sobrante es alto y el juicio necesita información comercial y financiera.
+A estas seis se suman los **fondos y apoyos**, que financian parte de un proyecto. No son ventas y suelen venir con condiciones, plazos y rendición de cuentas. Trátalos como fuente, pero no como ingreso asegurado hasta que la resolución esté firmada.
 
-El contraejemplo es la delegación fantasma: «hazlo como quieras» seguido de correcciones a cada paso. La persona aprende que la decisión nunca fue suya y deja de decidir. El resultado es que todo vuelve a tu mesa, que era lo que querías evitar.
+### Quién carga el riesgo
 
-### Supervisar
+El **riesgo** es la posibilidad de perder lo que se puso. En cada operación conviene preguntar quién paga antes de saber el resultado y quién se queda con la pérdida.
 
-**Supervisar** es observar que lo delegado avanza dentro de lo acordado e intervenir solo cuando una señal lo justifica. No es revisar todo, ni es desentenderse. Supone elegir de antemano qué señales miras: fecha comprometida de entrega a imprenta, desviación de costo, devoluciones de un título, quejas de un autor.
+![Matriz de cuatro modelos que cruza quién paga la producción con quién carga el riesgo de que el libro no se venda](../../../assets/diagramas/clases/38-01-1.svg)
 
-La frecuencia depende del riesgo y de la experiencia de la persona. A alguien que acaba de asumir la coordinación de producción conviene verlo cada semana; a alguien con años en el puesto quizá baste el informe mensual. Ajustar la distancia no es un juicio sobre la persona, sino sobre la combinación entre su experiencia en esa tarea concreta y lo que costaría un error.
+La matriz cruza dos cosas: quién financia la producción y quién pierde si la venta falla. En la edición a riesgo propio ambas recaen en la editorial; en los servicios a autores recaen sobre todo en el autor; en el encargo paga el cliente; en la coedición se reparten. Sirve para ver de un golpe dónde está expuesta la casa. No vale como clasificación cerrada: un encargo puede incluir un tramo de pago condicionado a ventas, y un servicio a autores puede dejar a la editorial expuesta a reclamos, daño de reputación o cobros que no llegan.
 
-![Tres columnas que comparan decidir, delegar y supervisar según quién elige, quién responde y qué hace el gerente](../../../assets/diagramas/clases/38-01-2.svg)
+Fíjate en que el riesgo y la ganancia posible suelen ir juntos. En la edición a riesgo propio puedes perder todo lo invertido en un título, y también ganar mucho si el libro se vende durante años. En el encargo cobras un precio pactado y no participas si el libro resulta un éxito, a menos que lo negocies. Ninguna forma es moralmente superior. Lo que importa es que la casa sepa cuánto puede perder en un año sin dejar de pagar sueldos.
 
-La comparación ayuda a etiquetar cada asunto de tu semana. Si etiquetas como supervisión algo en lo que en realidad decides tú, el equipo se confunde; si etiquetas como delegado algo que revisas línea a línea, no has delegado. La figura no dice cuál de las tres es mejor: depende del asunto. Tampoco sirve como clasificación permanente, porque una decisión que hoy tomas puede delegarse cuando existan criterios y alguien los domine.
+**Ejemplo con números.** Supón que Arrayán invierte 5.000 um en una novedad entre preparación e impresión. Si el libro genera 3.000 um de ingresos netos, la pérdida es de 2.000 um. Ese mismo trabajo editorial, hecho como encargo por 6.000 um con 5.000 de costo, deja 1.000 um y no expone la inversión a las librerías. Pero el encargo no suma un título propio al catálogo ni derechos que licenciar después.
 
-### Límites de decisión y umbrales
+### Los recursos que hacen posible el ingreso
 
-Un **límite de decisión** es la frontera a partir de la cual no decides sola. Se vuelve útil cuando se expresa con un **umbral** comprobable. «Las contrataciones importantes van al comité» no sirve, porque cada quien decide qué es importante. «Las contrataciones con inversión total estimada superior a cierto monto van al comité» sí sirve.
+Un **recurso clave** es aquello sin lo cual el modelo no funciona. En una editorial hay varios, y no todos aparecen en un inventario de oficina.
 
-Hay cuatro dimensiones que conviene combinar. El dinero: cuánto se compromete en total, no solo el anticipo. El plazo: cuánto tiempo queda atada la editorial, por ejemplo por una serie de cinco volúmenes. El riesgo: si hay personas reales identificables, derechos de terceros o temas sensibles. Y la **reversibilidad**: si puede deshacerse sin gran costo. Imprimir es difícil de revertir; cambiar el día de una reunión, no.
+Están las **personas** y sus capacidades: criterio para elegir, oficio para editar, gestión para producir a tiempo, relaciones con librerías. En una casa de dos personas, una enfermedad larga puede detener todo; ese es un dato del modelo, no una anécdota.
 
-En Puerto Aldaba, con cifras inventadas, Inés puede aprobar proyectos cuya inversión total no supere doce mil unidades monetarias, siempre que estén dentro del plan anual y no tengan riesgo legal señalado. Entre doce mil y treinta mil decide el comité editorial. Por encima, o si abre una línea nueva, decide el directorio. Un libro barato pero con una acusación contra una persona identificable escala igual, porque el dinero no mide ese riesgo.
+Están los **derechos**. El catálogo es valioso porque la editorial tiene contratos que le permiten explotar esas obras. Un libro cuyos derechos expiran o nunca se precisaron no es un activo seguro.
 
-Los umbrales tienen un defecto conocido: se pueden sortear fragmentando. Dos encargos de siete mil que forman un mismo proyecto son un proyecto de catorce mil. Escríbelo así en el mandato: el umbral se aplica al compromiso total relacionado. También pueden quedarse viejos si cambian los costos; fija una revisión anual.
+Están las **relaciones**: con autores, traductores, imprentas, distribuidoras, librerías, instituciones y lectores. Se construyen despacio y se pierden rápido.
 
-### La ruta de una decisión
+Está la **caja**, el dinero disponible para pagar antes de cobrar. Un modelo puede ser rentable en el papel y necesitar más caja de la que la empresa tiene; la clase Flujo de caja editorial se ocupa de ello.
 
-![Secuencia de cinco pasos para saber quién decide: identificar la decisión, medir su alcance, comparar con el límite, decidir o escalar y registrar](../../../assets/diagramas/clases/38-01-3.svg)
+Y están los **proveedores** y herramientas: la imprenta, el maquetador externo, el software, la plataforma de venta. Si uno de ellos es único e insustituible, anótalo como dependencia.
 
-La secuencia convierte el mandato en una herramienta diaria. Ante cualquier pedido, nombra qué se decide, mide su alcance, compáralo con los límites y actúa. El paso de registrar parece burocrático, pero es el que permite revisar. La ruta no resuelve las urgencias extremas, como una amenaza legal o un error grave ya en librerías; para eso el mandato debe nombrar quién puede actuar de inmediato y a quién informa después.
+Junto a los recursos están las **actividades clave**: lo que la organización tiene que hacer bien de forma repetida. Para la edición a riesgo propio son elegir, contratar, producir y vender. Para el encargo, escuchar, cotizar, cumplir plazos y validar con el cliente. Son actividades distintas, y una persona muy buena para una puede no serlo para la otra.
 
-### Escalar bien
+### Los modelos se combinan
 
-**Escalar** es llevar una decisión a quien tiene autoridad. Hacerlo mal consiste en dejar el problema en la mesa del directorio: «¿qué hacemos con esto?». Hacerlo bien consiste en entregar una propuesta que se pueda aprobar o rechazar: qué se decide, opciones, costo de cada una, recomendación, riesgo principal y fecha límite con su motivo.
+Casi ninguna editorial pequeña vive de una sola forma. Lo habitual es una **mezcla**: novedades propias, algo de fondo, algunos encargos, ferias y, a veces, una venta de derechos. La mezcla puede ser una fortaleza, porque las fuentes compensan sus altibajos, o una debilidad, si cada una exige capacidades que no tienes y ninguna alcanza un tamaño suficiente.
 
-Una buena propuesta cabe en una página. Si Inés quiere contratar el libro que la entusiasma y supera su umbral, escribe por qué encaja en el catálogo, qué lector espera, cuánto cuesta en total, qué venta necesitaría para recuperar la inversión y qué pasaría si vende la mitad. Declara además su entusiasmo. Decir «me gusta mucho y por eso he pedido una segunda lectura» protege la decisión.
+Para Arrayán, Inés anota este reparto anual esperado, inventado: ventas a través de distribuidora, 30.000 um; venta directa en web y ferias, 10.000 um; encargos institucionales, 26.000 um; derechos subsidiarios, 3.000 um; fondos concursables, 9.000 um. Total, 78.000 um. Más adelante, en la clase Presupuesto anual, verás esas cifras frente a los costos.
 
-### Soltar el trabajo técnico
+Con ese reparto puedes hacer preguntas útiles. ¿Qué parte depende de decisiones ajenas? Los encargos dependen de presupuestos institucionales y los fondos de concursos. Entre ambos suman 35.000 um, casi la mitad. ¿Qué parte es más estable? El fondo del catálogo, es decir, los libros ya publicados que siguen vendiéndose, si se conocen sus ventas.
 
-Lo que más cuesta al pasar de un oficio a la dirección es dejar de ejercerlo. Inés es una excelente editora de mesa. El prólogo flojo la llama: en dos horas quedaría estupendo. Si lo hace, resuelve un texto y deja sin atender el conflicto de fechas, que afecta a tres títulos. Además, el editor responsable aprende que su trabajo se rehace arriba.
+No basta con sumar ingresos. Cada fuente consume tiempo y caja. Los encargos pueden aportar 26.000 um y ocupar la mitad de las horas de Inés, dejando menos para las novedades que dan identidad a la casa. Esa tensión es parte del modelo y conviene escribirla.
 
-Soltar no significa despreciar el oficio. El conocimiento técnico sigue siendo necesario para juzgar propuestas, detectar riesgos y enseñar. Lo que cambia es el uso: en vez de corregir el prólogo, das al editor un diagnóstico concreto, le preguntas cómo lo abordaría y pactas cuándo lo revisas.
+### Concentración y dependencia
 
-Haz una auditoría de tu semana. Anota en qué gastaste cada bloque de tiempo y clasifícalo en decidir, delegar, supervisar o ejecutar. Lo ejecutado no está mal por sí mismo; en una editorial de tres personas la gerente maqueta y factura. El problema aparece cuando la ejecución ocupa el lugar de las decisiones que solo tú puedes tomar. Para cada tarea técnica pregunta quién podría asumirla, qué le falta para hacerlo y en qué plazo se la traspasas.
+Hay **concentración** cuando una parte grande del ingreso, del cobro o del trabajo depende de una sola fuente: un cliente, una distribuidora, un título, una plataforma, una persona. No hay un porcentaje mágico a partir del cual sea peligrosa; depende de la facilidad para sustituirla y de la caja disponible mientras tanto.
 
-### Medidas de éxito
+Una prueba sencilla es la **simulación de pérdida**. Quita la fuente principal y mira qué queda. Si Arrayán pierde la mitad de sus encargos, 13.000 um, ¿puede cubrir sus gastos fijos? ¿Cuántos meses aguanta? Si la respuesta es «ninguno», el modelo descansa sobre un supuesto que conviene declarar y vigilar.
 
-Sin **medidas de éxito**, el desempeño se juzga por impresiones, por el último libro o por la simpatía. Conviene acordar entre cuatro y siete señales de tres familias. Las editoriales: cumplimiento del plan de catálogo, coherencia de los títulos con la línea, errores graves detectados después de publicar. Las económicas: desviación del presupuesto, margen del conjunto de novedades, caja comprometida en existencias. Las de equipo: rotación no deseada, carga de trabajo sostenida por encima de la capacidad, decisiones tomadas en el nivel que corresponde.
+La concentración también afecta al criterio. Si una sola institución paga la mayor parte de tus ingresos, puede ser más difícil publicar algo que la incomode. Por eso se pacta la independencia editorial de cada encargo y se cuida que ningún cliente tenga, de hecho, poder de veto sobre el resto del catálogo.
 
-Cada medida necesita definición, fuente, frecuencia y una interpretación. «Puntualidad» puede significar fecha de envío a imprenta o fecha de disponibilidad en librerías; si no se define, dos personas medirán cosas distintas. Y una señal sola invita al abuso: si solo premias la puntualidad, se publicarán libros sin corregir. Empareja cada medida con otra que vigile su efecto secundario.
+### Cuándo paga cada cliente
 
-Algunas cosas valiosas no se reducen a un número, como el aporte cultural de una colección. No las excluyas: pide un juicio razonado, con criterios escritos y ejemplos, en lugar de fingir una precisión que no existe. El tablero directivo tendrá su propia clase; aquí basta con acordar qué se mirará.
+Saber cuánto entra no basta; importa cuándo. Las fuentes de ingreso tienen calendarios muy diferentes, y esos calendarios son parte del modelo.
 
-### Pasar de colega a jefatura
+La venta directa en una feria se cobra el mismo día o en pocos días, según el medio de pago. La venta por distribuidora suele liquidarse semanas o meses después, con descuentos y, a veces, con retenciones por posibles devoluciones. El encargo puede pagar una parte al firmar y otra contra entrega, pero también con un pago único que tarda por trámites administrativos. La suscripción cobra antes de producir. La licencia de derechos puede pagar un adelanto a la firma y regalías una vez al año. El fondo público entrega según su convenio, en una o varias cuotas, y a menudo exige haber firmado antes.
 
-Buena parte de las gerencias se cubren desde dentro, y eso trae una dificultad que ningún umbral resuelve. Inés almorzaba con el equipo, compartía quejas sobre el directorio y sabe quién llega siempre tarde. Ahora evalúa a esas personas. Si actúa como si nada hubiera cambiado, sus decisiones parecerán favores o castigos. Si se vuelve distante de un día para otro, perderá la información que tenía.
+**Ejemplo.** Dos encargos de 10.000 um no son iguales si uno paga el 40 % al firmar y el otro todo a sesenta días de la entrega. El primero financia parte de su propia producción; el segundo obliga a la editorial a adelantar la imprenta, el maquetador y la corrección durante meses. Anota el calendario de cada cliente en tu modelo aunque sea con palabras: «antes», «al entregar», «tres meses después de vender».
 
-Lo que funciona es declarar el cambio. En una reunión breve explica qué decide ella desde hoy, qué sigue decidiendo cada persona y qué información ya no podrá compartir, como sueldos o una conversación sobre desempeño. Después conversa a solas con cada integrante: qué le está costando, qué decisión le gustaría tomar sin consultar, qué teme de este cambio. No hace falta prometer nada en esa charla.
+Este dato explica por qué la venta directa puede valer más de lo que sugiere su monto. No solo deja un porcentaje mayor del precio a la editorial: además, lo hace pronto.
 
-Un caso particular es el colega que también aspiraba al puesto. Ignorarlo no ayuda. Reconoce su aporte, acuerda un ámbito de decisión real y habla de su desarrollo con franqueza. No inventes un título para calmarlo: un cargo sin autoridad reproduce el problema que esta clase intenta resolver.
+### Los socios y lo que se delega
 
-### Suplencia y urgencias
+Un **socio** o proveedor clave es alguien externo de cuyo trabajo depende tu promesa. La distribuidora coloca los libros donde tú no llegas. La imprenta convierte los archivos en ejemplares. El corrector asegura la calidad del texto. La coeditora comparte costos en un proyecto. La plataforma de venta en línea procesa pagos.
 
-Un mandato que solo funciona cuando su titular está presente tiene un punto único de falla. Nombra quién decide en tu ausencia, para qué asuntos y con qué tope. La suplencia no necesita igualar tus facultades: puede cubrir reprogramaciones, pagos ya presupuestados y respuestas urgentes, y dejar las contrataciones para tu regreso.
+Delegar no elimina el riesgo; lo cambia. Si la distribuidora concentra tus ventas y cambia sus condiciones, tu modelo cambia sin que hayas decidido nada. Si el único maquetador que entiende tu colección se ausenta, se detiene la producción. Por eso, junto a cada socio clave anota qué harías si fallara y cuánto tardarías en sustituirlo.
 
-Las urgencias necesitan su propia línea. Supón que un viernes por la tarde un tercero alega que un libro reproduce una fotografía suya sin permiso. Alguien tiene que poder detener un envío pendiente, reunir el contrato y el permiso, y avisar al directorio y a la asesoría. Escribe quién es, qué puede suspender y en cuánto tiempo informa. Suspender un envío es reversible; admitir una infracción por escrito quizá no lo sea, y eso no le corresponde a quien está de turno.
+Algunas casas prefieren hacer internamente lo que define su identidad, como la edición, y contratar fuera lo que requiere equipos caros, como la impresión. No hay una regla: hay que comparar costo, calidad, control y flexibilidad. La clase Contratación de freelancers y proveedores desarrolla cómo encargar con claridad.
 
-### El mandato evoluciona
+### Las preguntas que ayudan a no engañarse
 
-Un mandato es un acuerdo vivo. Cambia cuando cambia la estrategia, cuando crece el equipo, cuando una crisis muestra un hueco o cuando la persona gana experiencia. Fija una revisión a los tres meses del nombramiento y luego una anual. Lleva versión y fecha.
+Una descripción del modelo puede sonar coherente y ser falsa. Algunas preguntas sirven para ponerla a prueba. ¿Puedo nombrar tres clientes concretos que pagarían, o al menos que ya han pagado algo parecido? ¿Qué tendría que ocurrir para que el ingreso principal sea la mitad del previsto? ¿Cuánto tiempo de la dirección consume cada fuente, y es compatible con las demás? ¿Qué parte del modelo depende de una persona que puede irse? ¿Qué hago hoy que no cabe en ninguna casilla, y por qué sigo haciéndolo?
 
-En la primera revisión conviene preguntar tres cosas: qué decisiones llegaron arriba y no hacía falta, cuáles se tomaron abajo y debían haber subido, y qué situaciones no estaban previstas. Las respuestas ajustan los umbrales con hechos y no con suposiciones.
+La última pregunta suele revelar actividades por costumbre: un catálogo impreso que nadie usa, una línea que se mantiene porque una vez funcionó, una feria a la que se va sin saber cuánto deja. Escribir el modelo permite decidir sobre ellas en lugar de heredarlas.
+
+### Precisión frente a eslóganes
+
+El mayor obstáculo de esta clase no es el cálculo, sino el lenguaje. Las editoriales suelen describirse con frases sobre su vocación, y esas frases ocupan el lugar donde debería estar el mecanismo.
+
+![Comparación entre una frase publicitaria sobre una editorial y una descripción que permite calcular ingresos y riesgos](../../../assets/diagramas/clases/38-01-3.svg)
+
+La comparación muestra dos descripciones de la misma casa. La primera puede servir en un catálogo, pero no permite calcular nada ni detectar un riesgo. La segunda nombra productos, clientes y canales: se puede preguntar cuánto entra por cada uno y qué pasa si falta. La regla deja de valer si se usa para despreciar la vocación: la primera frase puede convivir con la segunda, solo que no la reemplaza.
+
+Una técnica para pasar de una a otra consiste en exigir a cada afirmación un número, un nombre o una fecha. «Tenemos una comunidad fiel» se convierte en «cuántas personas compraron dos o más libros el último año». «Los encargos nos sostienen» se convierte en «qué clientes, por cuánto, con qué contrato y hasta cuándo». Si no tienes el dato, escribe que es un supuesto y cómo lo comprobarás.
+
+### Separar hechos, estimaciones y supuestos
+
+En la página que vas a escribir cada cifra debe llevar una etiqueta. Un **hecho** es algo que puedes comprobar en tus registros: lo que entró el año pasado, lo que dice un contrato firmado. Una **estimación** es un cálculo con datos: las ventas esperadas de un título parecido a otros. Un **supuesto** es algo que das por cierto para poder razonar: que la municipalidad repetirá el encargo.
+
+Mezclarlos produce planes que parecen sólidos y se caen al primer contratiempo. Si no tienes historia propia, porque la editorial es nueva o imaginaria, casi todo será supuesto. No pasa nada: basta con que esté escrito y con que sepas cuál de ellos, si fallara, te obligaría a cambiar de modelo.
+
+### Cómo cambia un modelo
+
+Un modelo no es para siempre. Cambia cuando cambian los clientes, los canales o las capacidades. Una editorial puede empezar por encargos para financiar su catálogo y, cuando este vende, reducirlos. Otra puede abrir venta directa porque sus lectores están dispersos y las librerías no la reciben. Cada cambio tiene costos: nuevas habilidades, inversión, pérdida temporal de ingresos.
+
+La decisión prudente es probar en pequeño antes de reorganizar la casa. Inés puede ofrecer una suscripción de tres libros a sus lectores actuales y contar cuántos se apuntan, en lugar de anunciar que Arrayán pasa a ser una editorial por suscripción.
 
 ## Ejemplo guiado
 
-### Caso 1: los cuatro pedidos del primer lunes
+### Caso 1: la página de Arrayán
 
-Todo lo que sigue es ficticio. Inés tiene ante sí la contratación que le entusiasma, la disputa de fechas, la reimpresión urgente y el prólogo. Antes de resolver nada, redacta un borrador de límites y se lo lleva a Ramiro y Celeste ese mismo día, porque sin él cualquier respuesta sería provisional.
+Este caso es ficticio y las cifras son hipotéticas.
 
-Con los límites acordados, clasifica. La contratación tiene una inversión total estimada de diecinueve mil: supera su umbral. No la aprueba; prepara una propuesta para el comité y avisa al agente de que la respuesta llegará en quince días, sin prometer nada.
+**Primer borrador de Inés.** «Arrayán es una editorial independiente que publica literatura y ensayo de la región para lectores curiosos. Buscamos crecer manteniendo la calidad».
 
-La disputa de fechas es suya. Escucha a diseño y producción por separado y luego juntas. Descubre que ambas tienen razón: diseño recibió los textos diez días tarde y producción reservó imprenta con la fecha antigua. Decide mover un título tres semanas, está dentro de su margen de un mes, y pide que desde ahora toda entrega tardía active un aviso a quien reserva imprenta.
+**Diagnóstico.** No hay cliente pagador, ni fuente de ingreso, ni riesgo. «Crecer» no dice en qué. «Lectores curiosos» no describe a nadie que se pueda localizar.
 
-La reimpresión es de un manual de cocina de fondo, con ventas estables. Celeste propone que la decida producción. Inés delega: hasta dos mil ejemplares de títulos con venta estable en los últimos doce meses, con informe mensual. Este caso lo aprueba la responsable de producción esa tarde.
+**Paso 1, clientes.** Inés lista quién le pagó el año anterior: la distribuidora, por ventas a librerías; compradores en ferias y en la web; dos instituciones que encargaron libros; una editorial extranjera que licenció un relato para una antología; un fondo que apoyó una traducción.
 
-El prólogo no lo toca. Escribe al editor: «El prólogo explica el libro, pero no dice por qué alguien debería leerlo ahora. ¿Puedes proponer un arranque desde esa pregunta para el jueves?».
+**Paso 2, propuesta para cada uno.** A las librerías, títulos sobre la región que no publican las casas grandes y que se venden en temporada turística. A los lectores directos, libros firmados y ediciones con material adicional. A las instituciones, un equipo que investiga, redacta, diseña y entrega a plazo. A otras editoriales, textos con derechos claros. A los fondos, proyectos con rendición ordenada.
 
-El antes y el después se ven en una línea. Antes, cuatro problemas sobre la misma persona. Después, una decisión tomada, una escalada, una delegada y una devuelta a su dueño.
+**Paso 3, ingresos.** Anota las cinco fuentes y sus montos esperados, que suman 78.000 um. Marca como hecho los montos del año anterior que puede comprobar y como supuesto la repetición de los encargos.
 
-### Caso 2: un fragmento del mandato, antes y después
+**Paso 4, riesgos.** En las novedades propias, la casa adelanta la producción y puede no recuperarla. En los encargos, el riesgo es el alcance y el pago. En los fondos, no ganar el concurso. Riesgo general: Inés concentra la selección, la edición y la relación con clientes.
 
-Este es el primer borrador que escribió Inés, texto de muestra inventado:
+**Paso 5, recursos.** Contratos de cesión vigentes para diez títulos, relación con una imprenta y una distribuidora, red de colaboradores externos y una lista de compradores que consintieron recibir correos.
 
-«La gerente editorial se encarga de todo lo relativo a los libros, coordina al equipo, aprueba los proyectos relevantes y vela por la calidad y la rentabilidad».
+**Versión revisada.** «Arrayán vende narrativa breve y ensayo regional en librerías a través de una distribuidora y directamente en ferias y en su web; además produce libros conmemorativos por encargo para instituciones. Espera 78.000 um anuales, de las cuales casi la mitad depende de encargos y fondos. Arriesga la producción de sus novedades; en los encargos arriesga plazos y cobro. Sus recursos críticos son los derechos de su catálogo, dos personas y la relación con dos instituciones que hoy son sus principales clientes».
 
-Suena razonable y no permite resolver ningún caso. «Todo lo relativo» invade comercial y finanzas sin decirlo. «Relevantes» no tiene umbral. «Vela por» no dice qué puede hacer si la calidad falla.
+La segunda versión es menos bonita y mucho más útil. De ella sale de inmediato una tarea: buscar una tercera institución antes de que termine uno de los contratos actuales.
 
-La versión revisada dice:
+### Caso 2: dos propuestas para el mismo libro
 
-«Propósito: conducir el catálogo y el equipo editorial de Puerto Aldaba dentro de la estrategia aprobada por el directorio. Responde por: cumplimiento del plan anual de títulos, calidad de lo publicado, resultado del presupuesto editorial y desarrollo del equipo. Puede decidir: proyectos incluidos en el plan con inversión total hasta doce mil; reprogramaciones de hasta un mes; elección de colaboradores externos dentro del presupuesto. Requiere comité: proyectos entre doce mil y treinta mil. Requiere directorio: montos superiores, líneas nuevas, despidos, compromisos de más de dos años. Siempre escala: riesgo legal señalado. Revisión: a los tres meses y luego cada año».
+Un autor, también inventado, llega con un libro de memorias sobre la pesca artesanal. Arrayán estudia dos caminos.
 
-La segunda versión ocupa poco más y permite contestar la mayoría de los casos sin interpretar intenciones. Aún le faltan las medidas de éxito, que Inés añade en una tabla con fuente y frecuencia, y el nombre de quien la sustituye en ausencia.
+En el primero, a riesgo propio, la editorial paga 3.000 um de preparación y 2.000 um de impresión, y espera recuperar con ventas. En el segundo, como servicio, el autor paga un presupuesto de 6.500 um por edición, diseño, impresión de 300 ejemplares y entrega, conserva los ejemplares y los derechos, y la editorial no promete venderlos.
+
+Inés compara. El primer camino suma un título al catálogo y puede generar ingresos durante años, pero expone 5.000 um. El segundo deja un margen conocido y no expone inversión, pero el libro no tendrá la distribución de la casa salvo que se pacte aparte. Explica al autor ambas cosas por escrito, sin insinuar que el servicio equivale a ser publicado por la línea editorial. La decisión es del autor y de la casa; el modelo obliga a que sea informada.
 
 ## Práctica
 
-### Taller: tu mandato en tres horas
+### Taller: tu modelo en una página
 
-**Materiales.** El caso elegido, con organigrama, presupuesto anual aproximado, lista de títulos en curso y una semana de agenda real o simulada.
+**Materiales.** Un archivo de texto o una hoja de papel, una lista de ingresos reales o inventados de una editorial y, si es posible, la página web o el catálogo de una editorial pequeña que te interese.
 
-**Paso 1, 30 minutos.** Escribe veinte decisiones que hayan aparecido o puedan aparecer en un mes. Sé concreto: «cambiar la portada ya aprobada», «aceptar un recargo de la imprenta». Guarda la lista en `decisiones-del-mes.md`.
+**Tiempo.** Unos 75 minutos.
 
-**Paso 2, 30 minutos.** Para cada decisión marca quién la toma hoy, quién debería tomarla y por qué. Señala las que no tienen dueño o tienen varios.
+1. **Elige el caso (5 min).** Trabaja con una editorial real de la que puedas observar información pública o con una imaginada. No inventes datos privados de una empresa real: márcalos como supuestos.
+2. **Clientes (10 min).** Escribe quién paga, no quién lee. Al menos tres clientes distintos.
+3. **Propuesta (10 min).** Para cada cliente, una frase con lo que obtiene.
+4. **Ingresos (15 min).** Una tabla con fuente, monto esperado, momento del cobro y etiqueta: hecho, estimación o supuesto.
+5. **Riesgos (15 min).** Para cada fuente, quién adelanta dinero, qué puede fallar y quién pierde.
+6. **Recursos y dependencias (10 min).** Personas, derechos, relaciones, caja y proveedores. Marca los insustituibles.
+7. **Prueba de pérdida (10 min).** Quita la fuente principal y escribe qué harías en los tres meses siguientes.
 
-**Paso 3, 40 minutos.** Define umbrales de dinero, plazo, riesgo y reversibilidad. Comprueba que las veinte decisiones caen en un solo nivel.
+**Entregables.** `modelo-negocio.md` (máximo una página) y `ingresos.csv` con las columnas fuente, cliente, monto, cuándo y etiqueta.
 
-**Paso 4, 40 minutos.** Redacta `mandato-gerencia-editorial.md` con propósito, responsabilidades, autoridad, límites, medidas, suplencia y revisión.
+### Segunda ronda con un lector externo
 
-**Paso 5, 20 minutos.** Pide a otra persona que use tu documento para resolver cinco casos que inventes, sin tu ayuda. Cada duda suya es un defecto del texto.
-
-**Paso 6, 20 minutos.** Corrige y anota en `plan-de-traspaso.md` las tres tareas técnicas que dejarás, a quién y en qué fecha.
-
-**Entregables.** Los tres archivos. Si trabajas con un caso real, retira nombres y cifras confidenciales antes de compartirlos.
+Pide a alguien que no conozca la editorial que lea tu página y responda sin tu ayuda: quién paga, qué pasa si desaparece el cliente mayor y qué se necesita para cumplir. Cada respuesta equivocada señala una frase que hay que reescribir.
 
 ## Ejercicios
 
-### 1. Etiqueta la semana
+### 1. Clasifica los ingresos
 
-Toma diez actividades de una semana de gerencia y márcalas como decidir, delegar, supervisar o ejecutar. **Criterio de aceptación:** cada etiqueta va con una frase que explica quién elige. **Pista:** si tú puedes cambiar el resultado sin avisar, probablemente sigues decidiendo.
+Clasifica en una de las fuentes vistas: (a) un museo paga por el catálogo de una muestra; (b) una escritora paga la corrección y maquetación de su novela; (c) una editorial de otro país compra el derecho de traducción; (d) cien lectores pagan en enero cuatro libros del año; (e) se vende un ejemplar en una feria.
 
-### 2. Repara un umbral
+**Criterio de aceptación:** cada caso indica fuente, cliente y quién carga el riesgo. **Pista:** en (d) piensa también en el riesgo de no cumplir las entregas.
 
-El texto dice: «Los gastos grandes se consultan». Reescríbelo. **Criterio:** dos personas distintas clasificarían igual un gasto dado. **Solución comentada:** indica monto, moneda, si es por proyecto total o por pago, a quién se consulta y qué pasa con lo fraccionado.
+### 2. Reescribe el eslogan
 
-### 3. Escala una decisión
+Convierte «Somos la casa de las nuevas voces» en una descripción verificable de no más de sesenta palabras.
 
-Un autor pide ampliar su libro en cien páginas cuando la maqueta está en marcha y el costo excede tu margen. Prepara la propuesta de una página. **Criterio:** al menos dos opciones, costo y plazo de cada una, recomendación y fecha límite. **Pista:** incluye la opción de no ampliar.
+**Criterio:** nombra productos, canales y al menos una fuente de ingreso, y señala un supuesto. **Pista:** pregunta qué significa «nueva» y cómo llega el libro a quien lo compra.
 
-### 4. Delegación completa
+### 3. Prueba de concentración
 
-Delega la elección de correctores externos. **Criterio:** resultado esperado, límites, frecuencia de informe y situación que obliga a consultarte. **Solución comentada:** un límite útil combina tarifa máxima, prueba previa para colaboradores nuevos y aviso si el plazo compromete la imprenta.
+Una editorial ingresa 100.000 um: 62.000 de un ministerio por encargos, 28.000 de librerías y 10.000 de venta directa. Sus gastos fijos anuales son 55.000 um. Explica qué pasa si el ministerio no renueva.
 
-### 5. Medidas con contrapeso
+**Criterio:** calcula el ingreso restante, compáralo con los fijos y propone dos acciones con plazo. **Solución comentada:** quedan 38.000 um, menos que los fijos, antes incluso de contar costos variables; no basta con «buscar otros clientes», hay que decir cuáles, en qué plazo y qué gasto se reduce mientras tanto.
 
-Propón cuatro medidas de éxito y, para cada una, qué conducta dañina podría provocar. **Criterio:** cada medida tiene una compañera que la vigila. **Pista:** margen alto puede lograrse pagando mal a quienes colaboran.
+### 4. Dos modelos para una obra
 
-### 6. El socio que pide por fuera
+Elige una obra imaginaria y describe cómo cambiaría si la publicas a riesgo propio, como servicio al autor o como coedición con una fundación.
 
-Un socio te encarga directamente publicar el libro de un conocido. Redacta tu respuesta. **Criterio:** cortés, explica el cauce, no acepta ni rechaza el libro sin evaluarlo y deja constancia del posible conflicto de interés. **Solución comentada:** agradece, anuncia que pasará por la misma ficha que cualquier otro y pide que quien tiene relación personal no vote.
+**Criterio:** para cada opción, quién paga, quién conserva qué derechos según el acuerdo propuesto y qué puede salir mal. **Pista:** lo que no esté pactado no se puede suponer; señálalo como punto a negociar.
+
+### 5. Recursos que no se ven
+
+Observa una editorial y enumera tres recursos que no sean oficina ni equipos.
+
+**Criterio:** cada recurso va unido a una fuente de ingreso que se perdería sin él. **Pista:** piensa en derechos, reputación ante librerías y base de compradores.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Todo termina en tu mesa | Autoridad no escrita o delegación ficticia | Publica umbrales y respeta las decisiones tomadas dentro de ellos |
-| Promesas que el directorio desmiente | Se habla con autores antes de tener autoridad | Separa interés de compromiso y di quién aprueba |
-| Sigues corrigiendo textos | El oficio es cómodo y da resultados visibles | Plan de traspaso con fechas y devolución por diagnóstico |
-| Dos jefes con prioridades opuestas | Cada socio instruye por separado | Cambios de prioridad solo en reunión con acta |
-| Umbral burlado por partes | Se aplica al pago y no al proyecto | Aplícalo al compromiso total relacionado |
-| Se cumplen cifras y baja la calidad | Medida única sin contrapeso | Empareja cada señal con otra que vigile su efecto |
-| El mandato nadie lo consulta | Es largo, abstracto o quedó viejo | Dos a cuatro páginas, casos de ejemplo y revisión fechada |
+| El modelo se describe solo con adjetivos | Se confunde identidad con mecanismo | Exigir a cada frase un cliente, un monto o una fecha |
+| Se cuenta al lector como único cliente | No se mira quién paga a la editorial | Listar pagadores directos y sus condiciones |
+| Un encargo se trata como novedad | No se distingue quién asume el riesgo | Definir el éxito según el cliente que paga |
+| Los fondos aparecen como ingreso seguro | Se confunde postular con ganar | Separar lo adjudicado de lo que se espera |
+| Todo depende de una persona o cliente | No se hizo la prueba de pérdida | Anotar la dependencia y preparar una alternativa |
+| Se ofrece un servicio como si fuera publicación a riesgo propio | Lenguaje ambiguo con el autor | Escribir qué se compra, qué no se promete y quién conserva derechos |
 
-El más grave es la delegación ficticia, porque destruye a la vez dos cosas: tu tiempo y el criterio de tu equipo. Cuando revoques una decisión delegada, explica qué límite faltaba y corrige el acuerdo. Si la persona decidió dentro de lo pactado y no te gusta el resultado, la decisión sigue siendo válida; cambia la regla para la próxima vez.
-
-El segundo es prometer antes de tener autoridad. En el trato con autores y agentes, el entusiasmo se oye como compromiso. Usa frases que no dejen dudas: «me interesa y lo llevaré al comité; la respuesta llegará antes de tal fecha».
+El error de tratar todo como edición a riesgo propio es especialmente frecuente. Lleva a gastar en promoción donde nadie la pide y a descuidar la validación donde el cliente la exige. El último de la tabla es grave por otra razón: puede engañar a una persona que confía en que la casa apostará por su libro. La transparencia es una obligación ética y, según el país, también puede tener consecuencias legales.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia a un mandato de una lista de tareas?
+**1. ¿En qué se diferencia un modelo de negocio de un catálogo?**
 
 <details><summary>Respuesta</summary>
 
-El mandato declara resultados, autoridad, límites y ante quién se responde, de modo que permite resolver casos no previstos. La lista de tareas enumera actividades y no dice qué hacer cuando aparece algo que no está en ella.
+El catálogo enumera qué se publica; el modelo explica cómo eso, vendido o financiado de cierto modo, paga los costos y sostiene la organización. Dos catálogos similares pueden descansar en modelos opuestos.
 
 </details>
 
-2. Delegaste la elección de imprenta y la persona eligió una que tú no habrías elegido, dentro de los límites. ¿Qué haces?
+**2. Una institución paga un libro que casi no se vende en librerías. ¿Fue un mal proyecto?**
 
 <details><summary>Respuesta</summary>
 
-Respetas la decisión. Si tienes un criterio que no estaba escrito, lo explicas y lo añades al acuerdo para la próxima ocasión. Revocarla sin motivo enseña que la delegación no era real.
+No necesariamente. El cliente era la institución; si recibió lo pactado, en plazo y con la calidad acordada, y el precio cubrió los costos, cumplió. La venta en librerías era un añadido que habría que valorar aparte.
 
 </details>
 
-3. Un proyecto cuesta poco pero menciona a una persona identificable con una acusación grave. ¿Lo apruebas sola?
+**3. ¿Por qué no basta con decir cuánto ingresa cada fuente?**
 
 <details><summary>Respuesta</summary>
 
-No. El umbral de dinero no mide el riesgo legal ni reputacional. Debe escalar y revisarse con un profesional según la ley aplicable.
+Porque cada fuente tiene su calendario de cobro, su riesgo y su consumo de tiempo. Dos fuentes de igual monto pueden exigir caja y capacidades muy distintas.
 
 </details>
 
-4. ¿Por qué no basta con exigir puntualidad como medida de éxito?
+**4. ¿Qué es la simulación de pérdida?**
 
 <details><summary>Respuesta</summary>
 
-Porque puede cumplirse recortando corrección o sobrecargando al equipo. Necesita un contrapeso, como errores detectados tras publicar o carga sostenida.
+Es quitar la fuente principal, o una persona o proveedor clave, y calcular si lo que queda cubre los gastos fijos y cuánto tiempo aguanta la empresa. Muestra dependencias que el total de ingresos oculta.
 
 </details>
 
-5. ¿Qué debe contener una escalada bien hecha?
+**5. ¿Qué diferencia hay entre una estimación y un supuesto?**
 
 <details><summary>Respuesta</summary>
 
-La decisión que se pide, opciones, costos, recomendación, riesgo principal y fecha límite justificada. Quien la recibe puede aprobar, rechazar o pedir un dato concreto.
+La estimación se calcula a partir de datos, como las ventas de títulos parecidos; el supuesto se da por cierto para razonar y debe comprobarse, como la renovación de un contrato.
 
 </details>
 
-6. ¿Cuándo es correcto que la gerente ejecute una tarea técnica?
+**6. ¿Qué riesgo tiene la suscripción si cobra por adelantado?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el tamaño de la organización lo exige, hay una ausencia puntual o se enseña haciendo. Deja de ser correcto si desplaza decisiones que solo ella puede tomar o si rehace por sistema el trabajo ajeno.
+El de no cumplir: la editorial debe entregar los libros prometidos en plazo y con la calidad esperada. Los retrasos dañan la confianza y pueden provocar bajas o reclamos.
 
 </details>
 
-7. Dos socios te dan instrucciones contradictorias. ¿Cómo procedes?
+**7. ¿Por qué puede ser peligroso un cliente muy grande aunque pague puntualmente?**
 
 <details><summary>Respuesta</summary>
 
-Describes la contradicción a ambos, pides que la resuelvan en la instancia que fija prioridades y, mientras tanto, mantienes lo último aprobado formalmente. No eliges en secreto a uno.
+Porque concentra ingresos y puede influir en el criterio editorial. Si deja de contratar, la casa quizá no cubra sus gastos; y si condiciona contenidos, afecta la independencia.
 
 </details>
 
-8. ¿Qué es la reversibilidad y para qué sirve al fijar límites?
+**8. ¿Cuándo conviene probar en pequeño antes de cambiar de modelo?**
 
 <details><summary>Respuesta</summary>
 
-Es la facilidad de deshacer una decisión y su costo. Las decisiones difíciles de revertir justifican más consulta; las fáciles pueden delegarse con más libertad.
+Casi siempre que el cambio exija inversión o capacidades nuevas. Una prueba acotada, como ofrecer una suscripción corta a lectores actuales, entrega datos sin comprometer la operación completa.
 
 </details>
 
@@ -335,74 +360,73 @@ Es la facilidad de deshacer una decisión y su costo. Las decisiones difíciles 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Mandato | mandate | Encargo escrito de resultados, autoridad y límites de un puesto |
-| Directorio | board of directors | Órgano que orienta, asigna recursos y evalúa a la gerencia |
-| Autoridad | authority | Facultad reconocida para decidir sin pedir permiso |
-| Rendición de cuentas | accountability | Obligación de explicar decisiones y resultados ante quien encargó |
-| Umbral | threshold | Cifra o condición que cambia quién decide |
-| Delegación | delegation | Traspaso de una decisión con límites y seguimiento |
-| Supervisión | oversight | Observación de señales acordadas con intervención justificada |
-| Escalamiento | escalation | Traslado de una decisión a quien tiene autoridad, con propuesta |
-| Reversibilidad | reversibility | Posibilidad y costo de deshacer una decisión |
-| Suplencia | deputising | Designación de quien decide en ausencia del titular |
+| Modelo de negocio | business model | Explicación de cómo una organización crea valor, lo entrega y obtiene lo necesario para continuar. |
+| Cliente pagador | paying customer | Persona u organización que entrega dinero a la editorial. |
+| Fuente de ingreso | revenue stream | Vía concreta por la que entra dinero. |
+| Servicios a autores | author services | Trabajo editorial o de producción que el autor contrata y financia. |
+| Edición por encargo | custom publishing | Libro producido a petición y con financiación de un cliente. |
+| Derechos subsidiarios | subsidiary rights | Usos de la obra que se licencian a terceros, como traducción o audio. |
+| Recurso clave | key resource | Aquello sin lo cual el modelo no funciona. |
+| Concentración | concentration | Dependencia de una parte grande de una sola fuente, cliente o persona. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `mandato-gerencia-editorial.md`, de dos a cuatro páginas, acompañado de la lista de decisiones y el plan de traspaso.
+El artefacto es `modelo-negocio.md`: una página que describe clientes, ingresos, riesgos y recursos clave de una editorial, acompañada de `ingresos.csv`.
 
 Lista de verificación:
 
-- El propósito cabe en dos frases.
-- Cada responsabilidad es un resultado y tiene la autoridad necesaria.
-- Los umbrales combinan dinero, plazo, riesgo y reversibilidad.
-- Está escrito quién decide lo que excede la gerencia.
-- Hay entre cuatro y siete medidas con definición, fuente, frecuencia y contrapeso.
-- Figuran suplencia, versión y fecha de revisión.
-- Cinco casos de prueba se resolvieron sin explicación oral.
+- Cada fuente de ingreso tiene un cliente pagador nombrado o descrito.
+- Cada monto está marcado como hecho, estimación o supuesto.
+- Para cada fuente se indica quién adelanta dinero y quién pierde si falla.
+- Aparecen al menos tres recursos clave y las dependencias insustituibles.
+- Hay una prueba de pérdida de la fuente principal con acciones concretas.
+- No quedan frases que solo expresen intenciones sin mecanismo.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de tareas, sin umbrales ni instancia superior; no permite resolver casos |
-| Suficiente | Responsabilidades, autoridad y límites claros; la mayoría de los casos se resuelve |
-| Sólido | Además, umbrales probados con casos difíciles, medidas con contrapeso, suplencia y traspaso fechado |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Clientes e ingresos | Genéricos o solo «lectores» | Pagadores y montos identificados | Además, momento de cobro y condiciones |
+| Riesgo | No aparece | Riesgo por fuente | Prueba de pérdida con plan y plazos |
+| Honestidad de datos | Cifras sin origen | Etiquetas en las cifras | Cómo y cuándo se comprobará cada supuesto |
 
 ## Límites
 
-Esta clase no define las obligaciones legales de quien administra una sociedad, una fundación o una entidad pública. Esas responsabilidades dependen de la ley aplicable y de los estatutos; esto no es asesoría legal. Tampoco sustituye un contrato de trabajo ni un poder de representación: que el mandato diga que puedes aprobar un proyecto no significa necesariamente que puedas firmarlo en nombre de la entidad.
+Esta clase describe el mecanismo, no calcula la rentabilidad de cada libro ni la caja mensual: eso se hace en clases posteriores. Tampoco cubre la forma jurídica de la empresa, los impuestos ni los contratos laborales, que dependen de la ley aplicable; nada de lo aquí dicho es asesoría legal ni contable.
 
-Los estilos de autoridad varían con la cultura, el tamaño y la forma jurídica. En una cooperativa muchas decisiones son colectivas por principio; en una microeditorial el mandato puede ser media página. Los umbrales del caso son inventados y no sirven como referencia de mercado.
+Los modelos varían mucho entre países. El peso de las librerías, la existencia de precio fijo del libro, los fondos públicos y el papel de las plataformas cambian lo que resulta viable. Antes de copiar un modelo observado en otro mercado, comprueba las condiciones del tuyo y verifica la vigencia de cualquier política comercial.
 
-Si usas IA para redactar un borrador, no le entregues nombres, sueldos ni cifras internas, declara el uso y revisa que no invente funciones habituales en otros sectores. La decisión sobre los límites es humana.
+Sobre ética: las editoriales que cobran a autores deben explicar con claridad qué venden. Sobre datos personales: una lista de compradores es un recurso, pero su uso está sujeto a consentimiento y a la normativa de protección de datos. Sobre la inteligencia artificial: puede ayudarte a ordenar una descripción, pero suele inventar cifras de mercado verosímiles; no las incorpores sin fuente, y declara su uso.
 
-El documento debe ser accesible para todo el equipo: lenguaje claro, encabezados reales y tablas sencillas.
+Sobre accesibilidad: un modelo que incluye libros accesibles, en formatos digitales bien estructurados o en audio, puede abrir lectores e instituciones, pero exige competencias y costos que hay que incluir.
 
-### Preguntas frecuentes
+### ¿Puede una editorial vivir sin vender libros?
 
-**¿Tengo que publicar el mandato a todo el equipo?** Conviene que el equipo conozca qué decides tú y qué deciden ellos. Partes como la evaluación individual pueden reservarse.
+Puede obtener la mayor parte de sus ingresos de servicios o encargos. La pregunta entonces es si sigue siendo una editorial con criterio propio o un estudio de producción. Ambas cosas son legítimas; conviene decir cuál es.
 
-**¿Y si el directorio no quiere escribirlo?** Envía tu propio resumen de lo que entendiste y pide correcciones por escrito. No equivale a una aprobación, pero hace visibles los desacuerdos.
+### ¿Cuántas fuentes debo tener?
+
+No hay número correcto. Dos fuentes sólidas que puedas atender bien suelen valer más que seis pequeñas que dispersan el tiempo.
 
 ## Fuentes
 
-- Peter F. Drucker, *The Effective Executive*. Respalda la atención a la contribución y al uso del tiempo de quien dirige. (sugerida, no consultada en esta versión)
-- Peter F. Drucker, *Management: Tasks, Responsibilities, Practices*. Respalda la formulación de puestos directivos por resultados. (sugerida, no consultada en esta versión)
-- ISO 37000, *Governance of organizations. Guidance*. Respalda la distinción entre gobierno y gestión y la rendición de cuentas. (sugerida, no consultada en esta versión)
-- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda el contexto de funciones y decisiones en una editorial. (sugerida, no consultada en esta versión)
-- Thomas Woll, *Publishing for Profit*. Respalda la relación entre decisiones editoriales y resultado económico. (sugerida, no consultada en esta versión)
+- Alexander Osterwalder e Yves Pigneur, *Business Model Generation*, Wiley, 2010 (edición en español: *Generación de modelos de negocio*, Deusto). Qué respalda: el lienzo para describir clientes, ingresos, recursos y costos (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la organización y la economía de la edición comercial contemporánea (sugerida, no consultada en esta versión).
+- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: el análisis económico de la edición (sugerida, no consultada en esta versión).
+- Jorge Herralde, *Opiniones mohicanas*. Qué respalda: la experiencia de una editorial independiente (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, página del Convenio de Berna, https://www.wipo.int/treaties/en/ip/berne/. Qué respalda: la existencia de un marco internacional de protección de obras, del que parte la licencia de derechos (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Gobernanza y toma de decisiones, que trata cómo se reparte el poder en una casa editorial, y en Editor/a y director/a editorial, que describe la función. Los umbrales reaparecen en Comité editorial: diseño, reglas y decisiones; las medidas de éxito, en Indicadores de gestión y tablero directivo; y la suplencia, en Sucesión, continuidad y gestión del conocimiento.
+Esta clase abre el bloque. Se apoya en Autor profesional y negocio, que mira la economía desde quien escribe, y en Autopublicación y plataformas online, que compara caminos en los que el autor asume el riesgo. Los recursos y actividades que has listado reaparecen en Gestión de proyectos y equipos y en Contratación de freelancers y proveedores, y la concentración volverá en Riesgo editorial y reputación.
 
-Ya sabes de qué respondes. La siguiente pregunta es hacia dónde conduces aquello por lo que respondes. En Estrategia editorial de tres a cinco años aprenderás a elegir un posicionamiento y, lo más difícil, a escribir aquello que no harás.
+El siguiente paso es Plan editorial y de catálogo. Allí decidirás qué libros alimentan el modelo que has descrito, cuándo salen y cuáles sostienen la casa mientras otros asumen apuestas. Guarda `modelo-negocio.md`: cada línea de tu plan deberá ser compatible con él.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.24 (otro bloque)](../../37/24/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.02 →](../../38/02/README.md)**
+**[← Clase 37.22 (otro bloque)](../../37/22/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.02 →](../../38/02/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

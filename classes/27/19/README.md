@@ -1,397 +1,337 @@
 <div align="center">
 
-# 📗 Clase 27.19 — Descubribilidad en buscadores y catálogos
+# 📗 Clase 27.19 — DRM, marca de agua y protección
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 19 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 19 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.18](../../27/18/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.20 →](../../27/20/README.md)**
+**[← Clase 27.18](../../27/18/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.20 →](../../27/20/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-Has trabajado palabras clave y categorías en tiendas, la sinopsis y el SEO, la calidad de los datos, los metadatos internos y el control de nombres. Todo apuntaba a una misma pregunta: cuando alguien busca, ¿aparece tu libro? En esta clase la respondes con una prueba, no con una intuición.
+En las clases anteriores construiste y probaste libros digitales: sabes qué hay dentro de un EPUB, cómo se comprueba, cómo se lee con tecnología de apoyo y qué exige la normativa sobre accesibilidad. Esta clase introduce una capa que no mejora el contenido ni ayuda a leer, pero que condiciona todo lo anterior: la protección contra la copia.
 
-El caso es inventado. Javier Lagos ha publicado *Pan de masa madre en casa*. Está convencido de que su ficha es buena porque, al escribir el título exacto en la tienda donde lo vende, el libro aparece el primero. Su prima, que hornea desde hace un año, buscó «por qué no me sube el pan de masa madre» y no lo vio. Tampoco está en el catálogo de la biblioteca de su ciudad con ese título.
+El caso conductor es inventado. Elena Robledo, autora ficticia de «Recetario de la abuela Ramona», va a vender su libro en línea. Le preocupa que una sola compra termine circulando en un grupo de mensajería. Su distribuidora, también ficticia, le ofrece «activar la protección» con un clic. Elena no sabe qué hace ese clic, ni qué les pasará a las lectoras que amplían mucho la letra o usan un lector de pantalla, ni si las bibliotecas podrán prestar el libro.
 
-Vas a producir `prueba-busqueda.md`: diez consultas, los resultados anotados en condiciones declaradas y una lista de mejoras propuestas, priorizada.
+Vas a producir `proteccion-titulo.md`: un análisis de pros y contras de tres modelos de protección para un título concreto, con una recomendación y sus condiciones.
+
+Una advertencia antes de empezar: el objetivo no es enseñar a romper protecciones, y no lo haremos. Tampoco es una opinión jurídica. Lo que sigue depende de la plataforma, del contrato y de la ley aplicable; no es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Descomponer la descubribilidad en condiciones verificables: existencia, recogida, comprensión, coincidencia y elección.
-2. Distinguir búsquedas de un libro conocido, por necesidad y de exploración, y diseñar consultas para cada una.
-3. Ejecutar una prueba de búsqueda reproducible con condiciones registradas.
-4. Explicar qué son los datos estructurados en una página web y qué no garantizan.
-5. Atribuir un resultado a causas plausibles sin prometer posiciones.
-6. Proponer mejoras ordenadas por esfuerzo y efecto esperado, con una forma de comprobarlas.
+1. Explicar en términos generales cómo funciona el DRM de un libro digital: cifrado, licencia y aplicación compatible.
+2. Distinguir DRM, marca de agua social, otras medidas y simple aviso de derechos.
+3. Prever los efectos de cada modelo sobre accesibilidad, préstamo, portabilidad y conservación.
+4. Probar qué puede y qué no puede hacer un lector con un archivo protegido.
+5. Comparar tres modelos para un título concreto y recomendar uno con condiciones verificables.
+6. Comunicar al lector con claridad qué restricciones tiene lo que compra.
 
 ## Por qué importa
 
-Un libro que existe pero no se encuentra está, para casi todos los efectos, fuera de la conversación. Y la causa rara vez es única. Puede que la palabra que usa el lector no esté en ninguna parte de tu ficha; que esté, pero en un campo que el sistema no consulta; que el sistema no tenga la ficha actualizada; o que aparezca y nadie la elija porque la descripción no dice para quién es.
+Proteger es comprensible: escribir un libro cuesta, y ver que se copia sin permiso duele. Pero la protección tiene un precio que no paga quien copia, sino quien compró. Quien quiere copiar un texto suele encontrar formas; quien quiere leer con su voz sintética habitual puede encontrarse con una puerta cerrada.
 
-También importa lo que no puedes saber. Los sistemas de búsqueda no publican cómo ordenan exactamente los resultados, cambian sin avisar y personalizan según quien busca. Quien te promete «la primera posición» promete algo que no controla. Lo que sí controlas es que el dato exista, sea cierto y esté donde se busca.
+La decisión también es contractual y de largo plazo. Un sistema de protección crea dependencia de una empresa y de un programa. Si el servicio cierra o cambia, ¿sigue funcionando el libro que alguien pagó? Y en la venta a bibliotecas, la protección va de la mano del modelo de préstamo: sin ella muchas editoriales no ofrecen préstamo digital, y con ella el préstamo tiene sus propias reglas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Existencia del dato | El término o hecho está escrito en algún sitio | Sin él no hay coincidencia posible |
-| Recogida | El sistema lo recibe o rastrea | Un dato no recogido no cuenta |
-| Estructura | El sistema distingue qué es cada cosa | Permite mostrarlo y filtrarlo |
-| Lenguaje del lector | La consulta usa sus palabras | Une la necesidad con la ficha |
-| Medición | Prueba repetida en condiciones anotadas | Separa efecto de impresión |
+| Cifrado y licencia | Sin clave no se lee | Controla quién y dónde, y también limita |
+| Marca de agua | Datos visibles o ocultos del comprador | Disuade sin restringir el uso |
+| Accesibilidad | El sistema debe convivir con la tecnología de apoyo | Puede excluir a lectores |
+| Préstamo | La licencia fija plazos y copias | Hace posible prestar y también limita |
+| Conservación | El acceso depende de un servicio | Lo comprado puede dejar de abrirse |
+| Ley | Algunos países prohíben eludir protecciones | El marco afecta a todos los actores |
 
 ## La idea, paso a paso
 
-### Qué es la descubribilidad
+### Qué protege y qué no protege el derecho de autor
 
-La **descubribilidad** es la probabilidad práctica de que una persona que podría querer un libro llegue a él a través de los medios donde busca. No es lo mismo que la visibilidad de una campaña, ni que las ventas. Un libro puede ser muy fácil de encontrar por su título y casi imposible de descubrir por su tema.
+Antes de hablar de tecnología, separa dos cosas. El **derecho de autor** es una protección legal que, en general, nace con la obra y decide quién puede copiarla, distribuirla o adaptarla, con excepciones que varían. Una **medida técnica de protección** es un mecanismo que dificulta hacerlo. La primera existe aunque no uses ninguna medida; la segunda no crea derechos nuevos.
 
-![Secuencia de cinco etapas por las que un libro debe pasar para aparecer: existir, estar recogido, ser entendido, coincidir y ser elegido](../../../assets/diagramas/clases/27-19-1.svg)
+Esto importa porque se oye a menudo «sin DRM cualquiera puede copiarlo legalmente». Falso: que el archivo se pueda copiar no autoriza a distribuirlo. También se oye lo contrario: «con DRM está protegido». Tampoco es cierto en sentido absoluto: la protección reduce la facilidad de copia, no la elimina.
 
-La secuencia muestra las condiciones encadenadas. Sostiene que un fallo en cualquiera corta el recorrido, y que por eso conviene diagnosticar en orden: no tiene sentido pulir la descripción si la ficha no ha llegado al catálogo. No representa un algoritmo: los sistemas mezclan señales de muchas clases y algunas, como el comportamiento de otros compradores, no dependen de tus metadatos.
+Muchos países han adoptado, siguiendo acuerdos internacionales de la Organización Mundial de la Propiedad Intelectual, normas que protegen las medidas técnicas y sancionan eludirlas, con excepciones que varían mucho. Por eso no daremos instrucciones para saltarse nada, y por eso la excepción que conozcas en un país no vale automáticamente en otro.
 
-### Tres formas de buscar
+### Cómo funciona el DRM
 
-![Comparación entre buscar un libro conocido, buscar por tema y explorar sin una meta precisa](../../../assets/diagramas/clases/27-19-2.svg)
+**DRM** es la sigla en inglés de gestión de derechos digitales. En un libro digital, casi todos los sistemas comparten un esquema. El contenido se **cifra**: se transforma con una clave de modo que sin ella es un galimatías. Una **licencia** entrega la forma de descifrarlo a quien tiene derecho: un usuario, un dispositivo o una cuenta. Y una **aplicación compatible** sabe interpretar la licencia, descifrar y mostrar el texto, aplicando además las restricciones.
 
-La comparación distingue tres intenciones que piden datos distintos. Sostiene que una sola ficha debe servir a las tres y que las pruebas deben incluirlas todas. Deja de valer como categorías puras: una persona empieza explorando, recuerda medio título y termina en una búsqueda precisa.
+Las restricciones más habituales son el número de dispositivos, la prohibición o limitación de copiar y pegar, la limitación de impresión, la caducidad de un préstamo y la posibilidad de revocar el acceso.
 
-Quien busca un **libro conocido** escribe el título, el autor o el ISBN, a veces con errores. Importan la coincidencia exacta, las formas de nombre y que no haya fichas duplicadas. Quien busca **por necesidad** escribe su problema: «pan sin amasar», «cuento para niño que no quiere dormir». Importan las palabras de la descripción, las palabras clave y la materia. Quien **explora** entra en una categoría o sigue una serie. Importan la clasificación, los datos de serie y que la portada y el título se entiendan en miniatura.
+![Secuencia de cinco momentos en la vida de un libro con DRM: cifrado, compra o préstamo, licencia, lectura en una aplicación y caducidad o cierre del servicio](../../../assets/diagramas/clases/27-19-2.svg)
 
-### El lenguaje del lector
+El recorrido de la figura muestra que el libro protegido no es un objeto sino una relación que depende de varias piezas. La conclusión importante está en el último paso: hay que preguntar siempre qué queda cuando termina la licencia o el servicio. La figura deja de valer para sistemas sin licencia externa, como una contraseña fija en un PDF, que son mucho más débiles y tienen otros efectos.
 
-La mayor parte de las faltas de coincidencia se deben a que la ficha habla como el editor y la persona habla como la persona. Javier escribió «fermentación natural y desarrollo del gluten»; su prima escribió «no sube». Ambas cosas hablan de lo mismo.
+En un EPUB, la especificación prevé archivos auxiliares dentro del contenedor: uno declara qué recursos están cifrados y otro puede guardar información de derechos. Por eso un EPUB protegido no se abre con cualquier programa: el programa no tiene la clave ni entiende la licencia. Las tiendas grandes usan sus propios sistemas, y los de unas no se leen en las aplicaciones de otras.
 
-Para recoger ese lenguaje, pregunta a lectores reales cómo buscarían, mira las preguntas que te hacen en presentaciones o talleres, fíjate en las sugerencias de autocompletado de los buscadores, sabiendo que varían según quién y desde dónde, y revisa qué dicen reseñas de libros parecidos, sin copiar texto. Anota las frases con su origen.
+No confundas el cifrado de protección con la **ofuscación de fuentes** que permite la especificación EPUB. La ofuscación mezcla el archivo de una tipografía para cumplir ciertas licencias de fuente; no protege el texto del libro.
 
-Después incorpóralas **donde sea verdad**. Si el libro no resuelve por qué no sube el pan, no uses esa frase para atraer. Si lo resuelve en un capítulo, dilo en la descripción: «incluye un capítulo sobre las causas de que la masa no suba». Es una frase legible para una persona y coincide con la consulta.
+### Un estándar abierto: LCP
 
-**Contraejemplo.** Añadir «no sube, no leva, pan plano, problemas pan» en la descripción como lista suelta. Se lee como ruido, puede incumplir las reglas de la tienda y desmerece el libro.
+Existe una alternativa que busca no depender de un solo proveedor. **Readium LCP** (Licensed Content Protection) es un sistema de protección desarrollado por el consorcio EDRLab y publicado, según este, como norma ISO/IEC 23078-2:2024. Usa una frase de acceso del usuario para abrir la publicación y puede usarse en tiendas y bibliotecas.
 
-### Las variantes de una misma búsqueda
+El propio EDRLab afirma que se diseñó para no bloquear las tecnologías de apoyo, porque el texto sigue siendo texto y puede pasar a voz sintética o conservar descripciones y semántica. Es una afirmación del promotor: sirve como punto de partida para probar, no como prueba. Que un sistema respete la accesibilidad en su diseño no garantiza que cada aplicación que lo usa la respete.
 
-La gente escribe sin tildes, con errores, en singular o plural, con sinónimos regionales. Los buscadores toleran parte de eso, pero no todo ni del mismo modo. No llenes la ficha con errores a propósito: deja que el sistema haga lo suyo y cubre, en el texto natural, los sinónimos que de verdad usa tu público. Para un libro de cocina en español, el mismo ingrediente o utensilio puede llamarse de forma distinta en cada país, y si vendes en varios conviene decidir cuál usas en el título y cuáles mencionas en la descripción.
+### Adobe, Amazon, Apple y los demás
 
-### Dónde se busca
+Los principales ecosistemas tienen sus sistemas propios: las aplicaciones de Amazon, de Apple y la tecnología de Adobe usada por muchas tiendas y bibliotecas son ejemplos habituales. Sus detalles técnicos, condiciones y políticas cambian, así que no los describimos aquí: consulta la documentación vigente del que te afecte. Lo que sí es estable es la pregunta que debes hacer: ¿con qué programas y aparatos podrá leer quien compre, y quién decide eso?
 
-Haz una lista de los lugares donde tu público busca de verdad: la tienda en línea donde compra, la web de una librería, el catálogo de la biblioteca, un buscador general, una red social o un foro. Cada lugar tiene sus propios datos. Lo que el catálogo de la biblioteca consulta son sus registros, con sus materias; lo que un buscador general rastrea son páginas web; lo que una tienda consulta son sus fichas.
+Una consecuencia frecuente es el **ecosistema cerrado**: el lector acumula libros en una tienda y le cuesta irse porque su biblioteca no se abre en otro sitio. Desde el punto de vista del editor, el sistema elegido por la tienda se aplica sobre tu libro y tu margen de decisión puede limitarse a activar o desactivar una casilla.
 
-**Decisión.** No puedes estar en todas partes ni controlarlas. Elige las tres o cuatro donde está tu público y ocúpate de que allí el dato sea correcto. Una ficha impecable en un lugar que nadie usa no descubre nada.
+### Marca de agua social
 
-### Cómo recoge cada sistema
+La **marca de agua social**, a veces llamada filigrana digital, no cifra nada. Inserta datos que identifican la compra, como el nombre o un número de pedido, visibles en alguna página o escondidos en el archivo. Quien lo comparte sabe que se puede rastrear.
 
-Una tienda recibe datos de ti o de un distribuidor. Una biblioteca incorpora registros al catalogar. Un buscador general **rastrea** páginas: sigue enlaces, lee el contenido y lo **indexa**, es decir, lo guarda en una estructura para recuperarlo. Si tu página no es accesible, pide registro para verla, bloquea el rastreo o no está enlazada desde ningún sitio, puede no entrar en el índice. Y entrar lleva tiempo: no esperes resultados el mismo día.
+Tiene ventajas claras: el archivo se abre en cualquier programa compatible, la accesibilidad no se ve afectada por el sistema, el lector puede hacer copias para sí según lo permitan la ley y las condiciones, y no hay un servicio que pueda desaparecer. Tiene límites: se puede quitar con esfuerzo, no impide copiar y trata datos personales, por lo que hace falta informar, usar lo mínimo y respetar la normativa de protección de datos. No conviene imprimir el correo o la dirección de quien compra en cada página: además de la privacidad, afea la lectura.
 
-Muchas herramientas de buscadores permiten comprobar si una página está indexada. Úsalas si tienes una web propia; sus condiciones y su funcionamiento cambian, así que lee su documentación vigente.
+Ejemplo de buena práctica inventada: una línea discreta al final: «Ejemplar de compra registrada con el código R-4821. Gracias por apoyar a la autora». Contraejemplo: el nombre completo, correo y dirección en el pie de cada página, que además estorba a quien amplía la letra y deja datos expuestos si el archivo se pierde.
 
-### La página propia del libro
+Cuida que la marca no rompa la accesibilidad: que sea texto marcado correctamente y no interrumpa el orden de lectura a cada párrafo.
 
-Una página propia por libro, con dirección estable, te da un lugar que controlas. Debería tener el título, subtítulo, autoría, descripción, índice o muestra, datos del producto (formato, ISBN, páginas, fecha), cómo conseguirlo y, si hay, un extracto. Cada libro en su página y no todos en una lista, porque una lista larga no dice de qué trata ninguno.
+![Comparación de tres modelos: sin protección, marca de agua social y DRM con cifrado y licencia, con lo que cada uno permite y exige](../../../assets/diagramas/clases/27-19-1.svg)
 
-El texto de la página debe ser texto, no imágenes con letras. Las imágenes llevan texto alternativo. El título de la pestaña nombra el libro. Son cosas modestas que ayudan a la vez a las personas, a los lectores de pantalla y a los buscadores.
+La figura resume el intercambio. A medida que aumentas la restricción, ganas control y pierdes compatibilidad. No es una escala de seguridad en la que más sea mejor. Y no vale para una obra cuya licencia sea abierta: ahí la pregunta de protegerse no se plantea, sino la de cumplir la licencia.
 
-### Datos estructurados
+### Efectos sobre la accesibilidad
 
-Un buscador lee una página y debe adivinar qué palabra es el título y cuál el autor. Los **datos estructurados** le dan esa información en un formato que las máquinas entienden. El vocabulario más extendido para ello es schema.org, que tiene un tipo para libros con propiedades como nombre, autor, ISBN, formato, número de páginas, idioma y editorial.
+Aquí está el núcleo ético de la clase. Un sistema puede afectar a la accesibilidad de varias formas: impidiendo que el lector de pantalla acceda al texto; obligando a usar una aplicación que no es accesible; desactivando la voz sintética; impidiendo cambiar la letra o los colores; exigiendo pasos de instalación o activación que una persona no puede completar sola; o impidiendo exportar notas.
 
-Un ejemplo ilustrativo en JSON-LD, una forma habitual de incluirlos:
+El European Accessibility Act, que estudiaste, incluye entre los requisitos para libros electrónicos que las medidas de gestión de derechos digitales no bloqueen las funciones de accesibilidad. Esa exigencia no prohíbe proteger; exige que proteger no excluya. Cómo se aplica a tu caso depende de la ley nacional y de los hechos.
 
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Book",
-  "name": "Pan de masa madre en casa",
-  "author": {"@type": "Person", "name": "Javier Lagos"},
-  "inLanguage": "es",
-  "workExample": {
-    "@type": "Book",
-    "isbn": "9789569990038",
-    "bookFormat": "https://schema.org/Paperback",
-    "numberOfPages": 176
-  }
-}
-```
+Fuera de Europa, el Tratado de Marrakech pide a los países adheridos que cuiden que las medidas tecnológicas no impidan a las personas beneficiarias disfrutar de las excepciones para copias accesibles. De nuevo, los detalles dependen de cómo cada país lo incorporó.
 
-El ISBN es ficticio. Los datos deben coincidir con lo que la persona ve en la página: marcar un dato que no está visible o que no es cierto puede llevar al buscador a ignorarlos o a penalizar, según sus reglas.
+La accesibilidad no se comprueba leyendo una promesa comercial. Se comprueba con una prueba: abrir el libro protegido con las aplicaciones objetivo, activar el lector de pantalla del sistema, navegar por encabezados, pedir voz en alta, ampliar el texto, cambiar el tema, y repetirlo desde el primer paso de la compra.
 
-Dos límites importantes. Primero, marcar **no garantiza** que el buscador muestre nada especial. Segundo, no todas las funciones enriquecidas están disponibles para cualquiera. La función de libros de Google que permite comprar o tomar prestado desde los resultados, según su documentación consultada, está limitada a proveedores admitidos con un catálogo amplio que envían un flujo de datos; una página de autor no accede a ella solo por añadir marcado. Verifica vigencia.
+### Préstamo y bibliotecas
 
-### Obra, edición y duplicados
+El préstamo digital necesita algún modo de limitar cuántas personas tienen acceso y por cuánto tiempo, porque una copia digital no se gasta. Los modelos habituales en la industria combinan plazos y número de usuarios: una copia por persona a la vez, con lista de espera; un número limitado de préstamos o un plazo tras el que la licencia vence; acceso simultáneo para muchas personas con otro precio; o pago por cada uso. Las condiciones exactas varían entre plataformas y contratos, y cambian; verificar vigencia.
 
-Un lector no debería ver tres fichas sueltas del mismo libro. En tiendas y catálogos, la obra y sus formatos se enlazan mediante datos coherentes: mismo título, misma autoría, ISBN distintos por formato. En el marcado de la página puedes declarar la obra y sus ejemplares, como en el ejemplo. Si el sistema crea fichas duplicadas, suele deberse a diferencias en título o nombre; corrige la fuente y pide la unión.
+Para el autor o sello, elegir sin protección o sin un sistema compatible con préstamo puede cerrar el canal bibliotecario en la práctica, aunque legalmente no sea obligatorio. Pregunta a la biblioteca o distribuidora qué admite antes de decidir. Para el lector, el préstamo con protección implica que el libro dejará de abrirse al vencer el plazo, lo cual es aceptable si se explica.
 
-### Buscar tu libro sin engañarte
+### Compra, licencia y lo que el lector cree tener
 
-Cuando pruebas tú, los resultados pueden estar sesgados: historial, ubicación, sesión iniciada, idioma del dispositivo. Para reducirlo, usa una ventana privada, anota el país o la ciudad desde la que buscas, la fecha y el dispositivo, y, si puedes, pide a una o dos personas que hagan las mismas consultas. Ninguna condición elimina toda variación. Registrarlas permite comparar de forma honesta.
+Muchas tiendas venden en realidad una **licencia de uso**, no una copia que se pueda transferir o revender. La palabra «comprar» del botón puede llevar a creer algo distinto. Las condiciones de cada tienda lo aclaran y cambian. El principio para tu comunicación es simple: di con palabras claras qué puede hacer quien paga. ¿Cuántos dispositivos? ¿Puede leerlo sin conexión? ¿Puede prestarlo a su familia? ¿Qué pasa si cambia de aparato?
 
-Anota de cada consulta: si aparece tu libro, en qué posición aproximada o a partir de qué pantalla, qué datos muestra (título completo, autoría, portada, precio) y qué aparece en su lugar. Ese último dato es muy informativo: los libros que salen dicen qué lenguaje y qué categoría entiende el sistema.
+### Conservación
 
-### El ciclo de la prueba
+Una biblioteca personal o institucional quiere abrir sus libros dentro de veinte años. La protección complica eso porque añade una dependencia: la clave, el servidor de licencias y el programa. Cuando un servicio cierra, a veces se ofrece una solución, y a veces no. Los archivos sin protección y en formatos abiertos tienen mejores posibilidades de seguir abriéndose, aunque ningún formato es eterno.
 
-![Ciclo de cuatro pasos para mejorar la descubribilidad: definir consultas, ejecutarlas, anotar resultados y cambiar un factor](../../../assets/diagramas/clases/27-19-3.svg)
+Como editor, guarda tus propios originales y archivos de producción sin protección en un lugar seguro y con copias. Es la única forma de poder corregir, reeditar o cambiar de proveedor dentro de diez años.
 
-El ciclo convierte la preocupación por «no me encuentran» en una rutina con cuatro pasos. Sostiene la disciplina de cambiar una cosa cada vez y anotar las condiciones, porque sin ambas no se puede comparar una vuelta con otra. Deja de valer como experimento controlado: no puedes fijar lo que hacen los sistemas ni lo que hacen tus competidores entre dos pruebas. Úsalo para aprender y descartar explicaciones, no para demostrar causas.
+### Efectos sobre la experiencia del lector
 
-Fija antes de empezar qué considerarás un avance. Puede ser que el libro aparezca para una consulta donde antes no estaba, que muestre el título completo, que deje de salir una ficha duplicada. Son logros verificables, a diferencia de «estar más arriba».
+Más allá de la accesibilidad, la protección introduce pasos: crear cuentas, instalar aplicaciones, autorizar dispositivos, recordar una frase de acceso. Cada paso es una oportunidad de abandonar y una fuente de consultas. Si vendes directamente, esas consultas llegan a ti. Calcula el tiempo de soporte antes de activar nada.
 
-### Lo que se ve antes de entrar
+Además, la protección puede afectar a usos legítimos, como copiar una cita para un trabajo, hacer anotaciones que se exporten o leer en un dispositivo poco común. Esos usos están regulados por las excepciones de cada país y por las condiciones de la tienda. La tecnología a veces prohíbe lo que la ley permitiría.
 
-Cuando el libro aparece, la persona decide con muy poco: la portada en pequeño, el título, quizá el subtítulo, la autoría, el precio y unas líneas. Esa es la parte de la ficha que más trabaja. Mírala en el teléfono, porque allí se recortan textos que en el ordenador se ven enteros.
+### Quién decide, y en qué momento
 
-Pregúntate: ¿se entiende de qué trata sin abrir nada?, ¿se lee el título en la miniatura?, ¿la primera frase de la descripción dice algo o gasta espacio en elogios? Un título hermoso y opaco puede funcionar si el subtítulo aclara; si el subtítulo se corta, la persona no sabrá que el libro habla de pan. Este es el punto donde las decisiones de diseño y de metadatos se encuentran.
+Rara vez la decisión la toma una sola persona. La autora puede tener en su contrato una cláusula que fije o permita fijar la protección; la editorial decide según su política; la distribuidora ofrece opciones; cada tienda aplica las suyas; y la biblioteca acepta o rechaza. Antes de opinar, averigua quién puede decidir qué y en qué documento está escrito. En el caso de Elena, que autopublica, buena parte depende de la casilla de la distribuidora, pero la tienda de un país puede aplicar su propio sistema encima.
 
-### Recoger el lenguaje con un método sencillo
+El momento importa porque algunas decisiones no se pueden cambiar para los ejemplares ya vendidos. Una vez que un lector compró un archivo protegido, desactivar la protección en tu panel puede no afectar a su copia. Lee las condiciones vigentes del canal sobre este punto antes de publicar y anota la fecha. Decidir antes de publicar, con pruebas en un ejemplar de prueba, es mucho más barato que rectificar después.
 
-Para no depender de tu memoria, haz una lista de unas veinte frases con su origen. Cuatro fuentes bastan para empezar: preguntas que te hacen en persona, mensajes de lectores, sugerencias de autocompletado anotadas con fecha y lugar, y los índices de libros parecidos, leídos para aprender qué temas se nombran, sin copiar nada.
+### La protección desde el punto de vista de cada actor
 
-Agrupa las frases por necesidad: problema, público, situación y objeto. «No sube» y «queda denso» son problema; «primera vez» es público; «sin amasadora» es situación; «hogaza» es objeto. La agrupación revela huecos: si no tienes ninguna frase de situación, quizá tu descripción tampoco la tenga. Después marca cuáles responde el libro de verdad y descarta las demás. Lo que queda alimenta título, subtítulo, descripción, palabras clave y materias, repartido según lo que cada campo admite.
+Conviene escuchar cómo ve el asunto cada quien, porque las discusiones se atascan cuando se habla como si solo hubiera dos bandos. Para quien escribe, la protección responde a un temor concreto: perder ingresos de una obra que costó meses. Para el sello, puede ser una condición para que una distribuidora o una plataforma acepte el título. Para la biblioteca, es el mecanismo que le permite prestar con plazos acordados. Para la tienda, a veces es también un modo de que sus clientes sigan en su programa. Para quien lee, es una serie de pasos que puede no notar o que puede dejarle fuera.
 
-No conviertas la lista en una receta que se repite en todos tus libros. Cada uno responde a necesidades distintas, y repetir los mismos términos genéricos en todo el catálogo hace que ninguno destaque.
+Ninguna de esas posiciones es absurda, y por eso un análisis honesto las escribe todas antes de recomendar. La pregunta que ordena la conversación es quién asume el coste de cada medida. Si el coste cae en personas con discapacidad que pagaron el libro, la medida tiene que justificarse mucho mejor o cambiar. Y si el beneficio es para una sola de las partes, conviene decirlo sin disfrazarlo de protección para todos.
 
-### Datos ajenos sobre tu libro
+### Otras medidas que se confunden con protección
 
-No todo lo que se muestra lo escribiste tú. Las tiendas añaden categorías, los catálogos materias, otras webs copian descripciones antiguas y los buscadores eligen qué fragmento enseñar. Vigilar la descubribilidad incluye mirar qué dicen otros.
+Conviene distinguir medidas menores que a veces se presentan como si fueran DRM. La **contraseña** de un PDF puede impedir abrirlo o limitar la copia, pero una contraseña compartida viaja con el archivo y las restricciones de permisos dependen de que el programa las respete. Algunas de esas restricciones pueden, además, impedir que la tecnología de apoyo lea el texto si no se configura el permiso correspondiente: compruébalo siempre en el PDF que entregas.
 
-Cuando encuentres un dato incorrecto, sigue el orden de la corrección: identifica la fuente de la que se alimenta, corrige allí y avisa a quien lo muestra. Una descripción antigua repetida en varios sitios suele venir de un solo feed que no se actualizó. Si una web copió tu texto sin permiso, es una cuestión de derechos que se trata aparte.
+La **conversión a imágenes** de cada página para que no se pueda copiar destruye la accesibilidad por completo: no hay texto que leer, ampliar con calidad ni buscar. Es la peor protección posible y debe descartarse. El **registro de descargas** limitadas y los enlaces que caducan controlan la entrega, no el archivo; son útiles para reducir el abuso sin afectar la lectura, siempre que el lector pueda volver a descargar lo que pagó cuando tenga un problema.
 
-### Buscadores de respuestas
+El **aviso de derechos** en la primera página no impide nada, pero comunica con claridad qué se permite y qué no, y ofrece un modo de pedir permiso. Es barato, accesible y honesto. A menudo conviene combinarlo con la marca de agua.
 
-Algunas personas ya no miran una lista de enlaces: preguntan a un asistente y reciben un texto. Esas respuestas pueden apoyarse en páginas, en datos estructurados, en catálogos o en ninguna fuente clara, y pueden equivocarse al atribuir un libro a un autor o al describirlo. No conoces con certeza qué usan ni cómo, y cambian con rapidez.
+### Cómo evaluar el riesgo de copia sin inventar datos
 
-Lo sensato es lo mismo que antes: datos ciertos, consistentes, en páginas accesibles y con autoría clara. Puedes incluir en tu prueba una o dos preguntas a un asistente, anotando cuál y la fecha, y comprobar la exactitud de lo que responde. Si afirma algo falso sobre tu libro, documéntalo; no supongas que corregir tu página lo cambiará pronto.
+Es tentador decir «sin protección se venderá la mitad». No hay base para una cifra así, y los estudios sobre el efecto de la protección en las ventas no permiten una conclusión general que puedas aplicar a tu libro. Lo que sí puedes hacer es razonar sobre tu caso: quién es el público, cómo comparte hoy, qué precio tiene, si el libro se copia fácilmente de todos modos, si tienes comunidad que aprecie el apoyo directo, si hay alternativas como precio asequible, acceso fácil y agradecimiento.
 
-### Prioridades cuando el tiempo es poco
+Otra alternativa es el propio servicio: actualizaciones, materiales adicionales o una relación directa que vuelva la copia menos atractiva. No sustituyen la ley, pero reducen el incentivo.
 
-Ordena las tareas en tres niveles. Primero, que el libro se encuentre por título, autor e ISBN en los lugares principales, sin duplicados ni datos erróneos: es lo mínimo y lo más fácil de comprobar. Segundo, que la descripción y la materia respondan a las necesidades que cubre. Tercero, que exista una página propia cuidada, con marcado, si tienes un sitio que mantener.
+![Cuatro cuadrantes que cruzan la exposición a la copia con la diversidad de necesidades y dispositivos del público del libro](../../../assets/diagramas/clases/27-19-3.svg)
 
-Una página que nadie actualizará puede acabar mostrando precios y fechas viejos, y entonces resta. Si no puedes mantenerla, concentra el esfuerzo en las fichas donde ya está tu público.
+La matriz sirve para ordenar la conversación, no para calcular. Coloca el libro según dos preguntas: cuánto riesgo de copia te parece y cuán diversos son los aparatos y necesidades de tu público. Deja de valer si la biblioteca o la plataforma exigen un sistema concreto: en ese caso la decisión se traslada a si aceptas las condiciones.
 
-### Las categorías como caminos
+### Cómo probar un ejemplar protegido, paso a paso
 
-Quien explora no escribe nada: recorre. Entra en «Cocina», baja a «Panadería» y mira lo que hay. Para aparecer en ese recorrido, el libro tiene que estar en el estante virtual correcto. Una categoría demasiado amplia lo entierra entre miles de títulos; una demasiado estrecha o equivocada lo coloca donde nadie con ese interés pasará.
+Una prueba útil recorre el camino completo del lector, no solo la última pantalla. Empieza como si no supieras nada del sistema y anota dónde te detienes.
 
-Para probarlo, recorre tú las categorías que asignaste y mira qué libros hay alrededor. Si son de otro tema, algo falla en tu elección o en cómo la tienda la interpreta. Las tiendas pueden reasignar categorías por su cuenta, así que comprueba la que realmente muestran, no la que enviaste. El recorrido también revela si tu portada y tu título se distinguen junto a sus vecinos.
+1. **Comprar o tomar prestado** con un ejemplar de prueba legítimo. Anota qué cuentas pide, qué datos recoge y si el formulario se completa solo con teclado.
+2. **Instalar o abrir la aplicación.** ¿Está disponible para los sistemas de tu público? ¿Se puede instalar sin ayuda? ¿Los botones tienen nombre para el lector de pantalla?
+3. **Activar la licencia.** ¿Qué pide? ¿Se anuncian los errores? Una frase de acceso mal escrita debe explicarse en texto.
+4. **Leer.** Activa el lector de pantalla y recorre por encabezados, lee una tabla, escucha la descripción de una imagen y abre una nota.
+5. **Ajustar.** Cambia tamaño, fuente, márgenes y tema. Comprueba que nada quede cortado.
+6. **Salir y volver.** ¿Recuerda la posición? ¿Funciona sin conexión?
+7. **Cambiar de aparato.** ¿Puedes leer en otro? ¿Qué hay que hacer y cuántas veces se permite?
+8. **Terminar.** En un préstamo, ¿qué ocurre al vencer y qué se conserva de tus notas?
 
-Las **series** son otro camino. Quien termina un libro suele buscar el siguiente, y la serie con su número es lo que los une. Si los datos de serie difieren entre volúmenes, el enlace se rompe justo cuando el lector está más dispuesto a seguir. Revisa que el nombre sea idéntico y la numeración, sin huecos inexplicados.
+Para cada paso anota resultado, aplicación y versión, sistema y fecha. Un resultado del tipo «no pude completar el paso 3 con teclado» es más útil para decidir que diez párrafos sobre principios. Si no puedes probar un paso porque no tienes el aparato, escribe «no probado» y no lo cuentes como aprobado.
 
-### Cuando hay muchos libros con el mismo título
+Lo ideal es que además una persona que usa tecnología de apoyo cada día haga el recorrido, con consentimiento, tareas claras y compensación justa, como viste en la clase sobre pruebas. Ella puede encontrar en dos minutos una barrera que tú no verás en una hora.
 
-Títulos como «Pan» o «Huerto» coinciden con centenares de obras, canciones y películas. La búsqueda por título deja de ser suficiente. Tienes pocas armas y todas están en los datos: un subtítulo específico, la autoría bien escrita, la materia y el ISBN. En tu página y en tus comunicaciones, acompaña siempre el título con el autor, para que la combinación sea la que se busque.
+### Qué hacer cuando algo falla después de vender
 
-Antes de fijar un título, haz la prueba: búscalo como si ya existiera y mira con qué compite. No se trata de evitar toda coincidencia, que es imposible, sino de saber si tu libro tendrá que ser encontrado por otra vía. Es mucho más barato descubrirlo antes de imprimir.
+La protección crea un tipo de soporte nuevo: alguien escribe que no puede abrir lo que pagó. Prepara una respuesta antes de que ocurra. Debe incluir cómo recibir la incidencia por un canal accesible, qué datos pedir (solo los necesarios), cuánto tardarás en contestar y qué solución ofreces cuando no hay arreglo técnico, como un archivo en otra vía que tus contratos permitan o el reembolso.
 
-### La frecuencia de la revisión
+Ejemplo de mensaje, inventado: «Gracias por avisar. Para ayudarte necesito saber qué programa y sistema usas y en qué paso se detiene. No envíes contraseñas. Si no logramos resolverlo en tres días hábiles, te ofreceremos una alternativa o la devolución». No prometas lo que el contrato con la distribuidora no permite, y anota cada incidencia: tres iguales indican un problema del sistema y no del lector.
 
-No pruebes cada día. Los resultados fluctúan y mirar a diario produce ansiedad y decisiones precipitadas. Un ritmo razonable es repetir la batería tras un cambio, con el plazo que hayas fijado, y además cada pocos meses o cuando haya un hecho relevante: una nueva edición, una campaña, una queja, un cambio de plataforma.
-
-Guarda cada batería con su fecha. Con tres o cuatro rondas verás patrones que una sola no muestra: consultas en las que nunca aparece, consultas que dependen del día, datos que se deterioran solos. Ese registro es también tu defensa cuando alguien pregunte por qué el libro no está donde esperaba: puedes mostrar qué se probó, en qué condiciones y qué se hizo.
-
-### Coste y honestidad del encargo
-
-Si haces este trabajo para otra persona, acuerda por escrito qué entregarás: las consultas, los resultados con sus condiciones, las causas probables y las mejoras. Deja fuera las promesas sobre posiciones o ventas. Explica que parte de lo que se observa depende de terceros y que el informe describe una fotografía.
-
-Quien te contrata suele querer una respuesta simple. Puedes dársela sin mentir: «hoy se encuentra por título y autor; no se encuentra por las tres necesidades que probamos; estas dos cosas están en tu mano y esta otra no». Es más útil que una puntuación y resiste mejor una segunda mirada.
-
-### Qué atribuir a qué
-
-Que no aparezca puede tener varias causas. Si no está ni buscando el título exacto, el problema es de recogida o de ficha: no ha llegado, está retirada o el título difiere. Si aparece por título pero no por necesidad, el problema está en el lenguaje y la materia. Si aparece en una tienda y no en otra, mira qué datos recibió cada una. Si aparece y no lo eligen, revisa portada, descripción y precio.
-
-No concluyas que un cambio produjo un resultado porque vino después. Los resultados se mueven solos. Cambia una cosa, espera un plazo, repite las mismas consultas y describe lo observado con prudencia: «tras añadir la frase, el libro aparece en la primera pantalla para esta consulta en dos de tres pruebas».
-
-### Lo que no conviene hacer
-
-Comprar reseñas, inflar palabras clave, usar nombres de otros autores, crear páginas falsas o repetir términos sin sentido puede dar un efecto pasajero y acabar en sanciones de la plataforma, en la pérdida de confianza de tu público o en problemas legales. Además, degrada el sistema que tú mismo usas como lector.
-
-### La descubribilidad en la biblioteca
-
-El catálogo de una biblioteca permite buscar por título, autor y materia, y a veces por texto de sus registros, no por el contenido del libro. Si tu libro está catalogado con materias acertadas, quien busque «panadería casera» puede hallarlo aunque el título no lo diga. No controlas las materias, pero sí que el registro tenga datos correctos, como viste en la clase sobre bibliotecas, y que tu resumen sea preciso si la institución lo incorpora.
-
-### Qué no dice un buen resultado
-
-Aparecer es una condición, no un objetivo final. Un libro puede salir primero en una consulta que casi nadie hace, o salir en una consulta frecuente y atraer a personas a quienes no sirve, que lo devolverán o lo reseñarán con decepción. Por eso conviene acompañar cada resultado favorable con la pregunta de si la persona que hizo esa búsqueda quedaría satisfecha al recibir el libro.
-
-Tampoco te dice cuántas personas buscan así. Las herramientas que estiman volúmenes de búsqueda dan aproximaciones de origen variable, y para un libro de nicho pueden no tener datos. Si las usas, trata sus cifras como indicios, anota la herramienta y la fecha, y no las conviertas en previsiones de venta.
+Define también el **plan de salida**. Si el proveedor de protección cambia sus condiciones o cierra, ¿cómo recuperas tus archivos y cómo ayudas a los compradores? Si no tienes respuesta, anótalo como riesgo abierto en tu análisis; no es un detalle menor.
 
 ## Ejemplo guiado
 
-### Caso: las diez consultas de Javier
+### Caso: el recetario de Elena
 
-Todo es ficticio, incluidos los resultados.
+Todo es inventado. Elena vende un recetario de sesenta páginas. Su público incluye personas mayores que amplían mucho la letra, una lectora ciega que sigue su blog y cocineros que consultan desde el teléfono en la cocina.
 
-**Paso 1, consultas.** Javier escribe diez, de tres tipos:
+**Paso 1, hechos.** Venta en web propia y en dos tiendas, con intención de ofrecerlo a una biblioteca comarcal. Precio bajo. Contenido con fotografías con texto alternativo y listas de ingredientes marcadas.
 
-| N.º | Consulta | Tipo |
-| --- | --- | --- |
-| 1 | Pan de masa madre en casa | Conocido |
-| 2 | javier lagos pan | Conocido |
-| 3 | por qué no sube el pan de masa madre | Necesidad |
-| 4 | pan sin amasadora | Necesidad |
-| 5 | masa madre para principiantes | Necesidad |
-| 6 | cómo alimentar la masa madre | Necesidad |
-| 7 | libros de panadería casera | Exploración |
-| 8 | regalo para quien hace pan | Exploración |
-| 9 | ISBN del libro | Conocido |
-| 10 | masa madre sin gluten | Control |
+**Paso 2, tres modelos.** Sin protección, marca de agua y DRM.
 
-La última es un control: el libro no trata el pan sin gluten, así que no debería aparecer y, si aparece, la ficha promete algo que no da.
+| Criterio | Sin protección | Marca de agua | DRM |
+| --- | --- | --- | --- |
+| Copia | No se dificulta | Se disuade | Se dificulta |
+| Lector de pantalla | Sin efecto | Sin efecto si es texto correcto | Depende de la aplicación |
+| Ampliación y temas | Sin efecto | Sin efecto | Depende de la aplicación |
+| Biblioteca | Depende de su sistema | Depende de su sistema | Suele ser requisito según plataforma |
+| Soporte al cliente | Bajo | Bajo | Medio o alto |
+| Privacidad | Sin datos | Datos mínimos del comprador | Cuenta y licencia |
+| Conservación | Mejor | Mejor | Depende del servicio |
 
-**Paso 2, ejecutar.** En la tienda y en un buscador, en ventana privada, desde su ciudad, con fecha anotada.
+**Paso 3, probar.** Elena pide a su distribuidora un ejemplar protegido de prueba. Lo abre con la aplicación que la lectora ciega suele usar, activa el lector de pantalla y comprueba que no anuncia el texto del cuerpo, solo los botones de la aplicación. Es un resultado ficticio, pero verosímil: basta un caso así para que la casilla no se active sin más.
 
-**Paso 3, resultados (tienda).** Aparece en 1, 2 y 9; no en 3 a 8. En 10 no aparece, que es correcto. En el buscador general, solo la consulta 1 lleva a la tienda; no tiene página propia.
+**Paso 4, decidir.** Recomienda marca de agua en su web, sin protección añadida en tiendas que lo permitan y, para la biblioteca, el sistema que la plataforma exija solo después de probarlo con tecnología de apoyo.
 
-**Paso 4, diagnóstico.** La descripción dice «fermentación natural y desarrollo del gluten» y no menciona que la masa no suba, que no requiere amasadora ni el nivel. La categoría es «Cocina» general. El libro sí tiene un capítulo de problemas y un recetario sin máquina.
+**Paso 5, comunicar.** Antes y después del texto en la ficha:
 
-**Paso 5, cambios, antes y después.** Antes:
+> Antes: «Libro protegido».
+>
+> Después: «Puedes leer este libro en los programas de EPUB que prefieras. Incluye un código de compra al final. Puedes usarlo en tus propios dispositivos; no está permitido redistribuirlo. Si usas tecnología de apoyo y algo no funciona, escríbenos a la dirección de contacto del libro».
 
-> «Un recorrido por la fermentación natural y el desarrollo del gluten para lograr una miga excelente».
+### Segundo caso breve: el préstamo
 
-Después:
+La biblioteca responde que usa una plataforma que requiere protección. Elena pregunta: ¿qué sistema, qué aplicaciones, cuál es la forma accesible de tomar prestado y leer, y qué pasa al vencer el plazo? Recibe una respuesta parcial y la anota como pendiente. Acuerda probar en la aplicación indicada antes de firmar. La conclusión provisional es «sí, condicionado a prueba», no «sí».
 
-> «¿Tu pan no sube o queda denso? Aprende a cuidar tu masa madre y a hacer pan sin amasadora, paso a paso, aunque sea tu primera vez. Incluye un capítulo sobre los problemas más comunes y cómo resolverlos».
+### Tercer caso: el aviso que sustituye a la protección
 
-Cambia además la categoría a una de panadería, añade palabras clave sobre situación y nivel, y crea una página propia con datos estructurados.
+Un sello ficticio de poesía publica tiradas cortas y conoce a buena parte de sus lectores. Activa protección en todos sus libros por costumbre. Cuando revisa las consultas del año, descubre que la mayoría son de compradores que no logran abrir el archivo en su aparato, y ninguna sobre copias. Decide, en los canales que lo permiten, pasar a marca de agua con un código y un texto amable: «Este ejemplar es tuyo. Si quieres compartirlo, regala otro; así seguimos publicando». Mantiene la protección donde la plataforma la impone.
 
-**Paso 6, repetir.** Tres semanas después, en las mismas condiciones, aparece en la consulta 5 en la segunda pantalla y en la 3 en ninguna. Javier no concluye que el cambio fracasó: la 3 compite con muchos contenidos de recetas en la web; su página está recién creada y aún no sabe si está indexada. Comprueba eso primero y programa otra prueba.
-
-**Paso 7, informe.** Prioriza: (1) confirmar la indexación de la página, (2) pedir a la biblioteca que revise la materia, (3) probar la consulta 4 con un cambio en las palabras clave. Deja fuera la consulta 8, que depende de campañas y no de datos.
-
-### Caso: la novela que se busca por el nombre equivocado
-
-Un segundo caso, también inventado. Una novela juvenil se llama *La isla de Nur*, y su autora firma como «Carmen Ibar». Las lectoras la buscan como «la isla de Nur libro» y algunas como «Nur la isla». En una tienda aparece; en la web de una librería, no.
-
-La editora pide a la librería la ficha que tiene. El título figura como «Isla de Nur, La», con el artículo al final, herencia de una ordenación alfabética antigua, y el buscador interno de esa web no lo entiende así. Además, la autoría figura como «C. Ibar». La editora envía a su distribuidora el título tal como debe mostrarse y la forma de ordenación en su campo aparte, y la forma preferida del nombre.
-
-Tres semanas después repite las consultas. La primera encuentra el libro; la segunda, no. No atribuye la segunda a un fallo de sus datos: invertir las palabras es una consulta que ese buscador quizá no resuelve. Lo anota como límite del sistema y no lo compensa añadiendo «Nur la isla» a la descripción, que sería ruido para quien lee.
-
-El caso muestra que una forma de presentación y una forma de ordenación son dos datos, y que confundirlos puede esconder un libro que está perfectamente descrito.
+Antes de extender la medida, el sello escribe qué observará: consultas de acceso, devoluciones y avisos de copia. No afirma de antemano que venderá más ni menos. Revisará a los seis meses con esos datos, sabiendo que no puede separar el efecto de la medida de todo lo demás que cambie en ese tiempo.
 
 ## Práctica
 
-### Taller: prueba de búsqueda
+Duración: dos horas. Materiales: un título propio o ficticio, dos aplicaciones de lectura, un lector de pantalla gratuito y las condiciones vigentes de una plataforma que te interese.
 
-**Materiales.** Un libro propio o ajeno que conozcas; dos lugares de búsqueda; una ventana privada; una hoja.
+1. **Ficha del título (15 minutos).** Público, canales, precio relativo, usos previstos. Entrega `ficha-titulo.md`.
+2. **Hechos de la plataforma (30 minutos).** Lee las condiciones oficiales sobre protección y préstamo; anota fecha y lo que no dicen.
+3. **Tabla de tres modelos (30 minutos).** Copia el formato del ejemplo y añade criterios que importen a tu público.
+4. **Prueba (30 minutos).** Si dispones de un ejemplar protegido legítimo, ábrelo y prueba con lector de pantalla, ampliación y cambio de tema. Si no, escribe el guion de prueba y señálalo como no ejecutado.
+5. **Recomendación (15 minutos).** Entrega `proteccion-titulo.md` con modelo elegido, condiciones, texto de comunicación y fecha de revisión.
 
-**Tiempo.** Unos 90 minutos, más una repetición en dos o tres semanas.
-
-1. **Lenguaje (15 min).** Pregunta a dos personas cómo lo buscarían sin decirles el título.
-2. **Consultas (15 min).** Escribe diez: tres de libro conocido, cinco por necesidad, una de exploración y una de control.
-3. **Ejecución (30 min).** Registra condiciones y resultados en ambos lugares.
-4. **Diagnóstico (20 min).** Para cada ausencia, la causa más probable y la prueba que la confirmaría.
-5. **Plan (10 min).** Tres mejoras con esfuerzo, efecto esperado, cómo se medirá y cuándo.
-
-**Entregables.** `prueba-busqueda.md` con la tabla de consultas, resultados y mejoras.
+No intentes retirar ni eludir ninguna protección: no es parte del taller.
 
 ## Ejercicios
 
-### 1. Clasifica consultas
+**1. Clasifica medidas.** Di si son DRM, marca de agua, aviso legal u otra: contraseña de apertura en un PDF, número de pedido en la última página, licencia que caduca a las tres semanas, texto «todos los derechos reservados». *Criterio:* una línea de razón en cada uno. *Pista:* pregunta si restringe o solo informa o identifica.
 
-Clasifica «el libro del pan de Lagos», «pan integral fácil», «novedades de cocina».
+**2. Efectos accesibles.** Para cada modelo anota dos efectos posibles en una persona que usa voz sintética. *Criterio:* específicos y verificables. *Solución orientativa:* con DRM, la aplicación puede no exponer el texto; con marca de agua repetida, la voz puede leer el código en cada página.
 
-**Criterio:** tipo y dato de la ficha que más importa para cada una. **Pista:** la primera es un libro conocido con memoria parcial.
+**3. Redacta la ficha.** Escribe en lenguaje sencillo las condiciones de uso de tu libro. *Criterio:* dispositivos, préstamo, sin conexión y contacto. *Pista:* léelas en voz alta a alguien.
 
-### 2. Traduce al lector
+**4. Guion de prueba.** Define seis pasos para probar un libro protegido, desde la compra. *Criterio:* cada paso con resultado esperado. *Orientación:* incluye activar la cuenta solo con teclado.
 
-Convierte «técnicas de laminado para repostería» en cuatro consultas de aficionado.
+**5. Cambio de escenario.** El libro pasa a ser un manual para una universidad. ¿Qué criterios cambian? *Criterio:* al menos préstamo, tecnología de apoyo, acceso simultáneo y conservación.
 
-**Criterio:** frases cotidianas y ciertas para el libro. **Solución comentada:** «cómo hacer hojaldre en casa», «masa de cruasán paso a paso», por ejemplo, si el libro las cubre.
-
-### 3. Diagnostica
-
-El libro sale por título en la tienda pero no en el buscador general. Enumera tres causas y cómo comprobarlas.
-
-**Criterio:** incluye indexación, ausencia de página propia y diferencias de datos. **Pista:** una tienda puede no permitir que todas sus páginas se indexen.
-
-### 4. Mide con prudencia
-
-Tras cambiar la descripción, un resultado mejora. Redacta la conclusión.
-
-**Criterio:** describe observación, condiciones y otras causas posibles; no atribuye con certeza. **Pista:** «en esta prueba se observó», no «el cambio logró».
-
-### 5. Marcado honesto
-
-Corrige unos datos estructurados que declaran una valoración de cinco estrellas inventada y un formato que no existe.
-
-**Criterio:** se eliminan ambos y se explica que el marcado describe lo visible y cierto. **Solución comentada:** las valoraciones solo se marcan si son reales y se muestran, según las reglas del buscador.
+**6. Argumento contrario.** Escribe el mejor argumento contra tu propia recomendación. *Criterio:* uno serio, con la condición que te haría cambiar de decisión.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Aparece primero» y nadie lo encuentra | Solo se probó el título exacto | Probar por necesidad y exploración |
-| Descripción con lista de términos | Se escribe para la máquina | Frases verdaderas que respondan a la consulta |
-| Resultados que no se repiten | No se anotaron condiciones | Registrar fecha, lugar, sesión y dispositivo |
-| Se atribuye todo a un cambio | Sin control ni plazo | Cambiar una cosa y repetir |
-| Marcado sin efecto | Se esperaba un resultado garantizado | Tratarlo como ayuda de comprensión, no como promesa |
-| Dos fichas del mismo libro | Datos distintos entre fuentes | Unificar título y nombre y pedir la unión |
+| Activar la protección sin probar | Comodidad de la casilla | Probar con un ejemplar antes de publicar |
+| «El DRM evita la piratería» | Confundir obstáculo con imposibilidad | Hablar de dificultar y disuadir |
+| Marca de agua con datos sensibles | Exceso de celo | Usar código y el mínimo de datos |
+| Lector de pantalla mudo | La aplicación no expone el texto | Cambiar sistema o desactivarlo |
+| Sin originales propios | Todo se delegó en la plataforma | Guardar archivos sin proteger con copias |
+| Ficha que dice «comprar» sin explicar | Se copia el texto de la tienda | Explicar qué puede hacer el lector |
+| Aplicar la misma receta a todo | Se busca simplicidad | Decidir por título y canal |
 
-El error más común es probarse a uno mismo: escribir el título exacto y quedar satisfecho. La pregunta que importa es cómo busca quien aún no sabe que tu libro existe.
-
-El más dañino es prometer posiciones. Un autor o un cliente que esperaba estar primero sentirá que fallaste aunque hayas hecho bien el trabajo. Promete lo verificable: datos correctos, presencia donde corresponde y pruebas repetidas.
+Los errores más graves dejan a alguien sin acceso a lo que pagó: una protección que bloquea la tecnología de apoyo y un servicio de licencias que se apaga sin alternativa. Ambos se previenen con una prueba y con una pregunta sobre qué pasa al final.
 
 ## Autoevaluación
 
-**1. ¿Qué condiciones encadenadas hacen que un libro se descubra?**
+**1. ¿Qué tres piezas comparten casi todos los sistemas de DRM de libros?**
 
 <details><summary>Respuesta</summary>
 
-Que el dato exista, se recoja, se entienda, coincida con la consulta y permita elegir.
+Cifrado del contenido, licencia que autoriza el descifrado y aplicación compatible que aplica las condiciones.
 
 </details>
 
-**2. ¿Qué datos importan más a quien busca por necesidad?**
+**2. ¿En qué se diferencia la marca de agua del DRM?**
 
 <details><summary>Respuesta</summary>
 
-La descripción, las palabras clave y la materia, escritas con el lenguaje de quien busca.
+La marca identifica la compra sin restringir el uso; el DRM restringe con cifrado y licencia.
 
 </details>
 
-**3. ¿Los datos estructurados garantizan un resultado enriquecido?**
+**3. ¿Por qué el DRM no crea derechos de autor?**
 
 <details><summary>Respuesta</summary>
 
-No. Ayudan al buscador a entender la página, pero mostrar algo especial depende de sus reglas y, para algunas funciones, de haber sido admitido.
+Porque los derechos nacen de la ley; la protección técnica solo dificulta ciertos usos y puede estar amparada por normas contra su elusión.
 
 </details>
 
-**4. ¿Para qué sirve una consulta de control?**
+**4. ¿Qué exige el European Accessibility Act sobre la protección en ebooks?**
 
 <details><summary>Respuesta</summary>
 
-Para detectar que la ficha no promete cosas que el libro no trata y para vigilar el ruido.
+Que las medidas de gestión de derechos no bloqueen las funciones de accesibilidad. Su aplicación concreta depende de la ley nacional.
 
 </details>
 
-**5. ¿Por qué usar ventana privada y anotar condiciones?**
+**5. ¿Por qué conviene probar en la aplicación y no solo confiar en el estándar?**
 
 <details><summary>Respuesta</summary>
 
-Para reducir el sesgo del historial y la personalización y poder comparar pruebas, sin suponer que desaparece.
+Porque que un sistema se diseñe para ser accesible no garantiza que cada aplicación que lo usa lo sea.
 
 </details>
 
-**6. ¿Qué concluyes si el libro aparece en la segunda pantalla tras un cambio?**
+**6. ¿Qué riesgo de conservación introduce la protección?**
 
 <details><summary>Respuesta</summary>
 
-Solo que se observó ahí en esas condiciones. Conviene repetir y considerar otras causas antes de atribuirlo al cambio.
+Depende de un servidor, una clave y un programa; si desaparecen, el libro puede dejar de abrirse.
 
 </details>
 
-**7. ¿Puede un libro estar en el catálogo y no encontrarse por tema?**
+**7. ¿Qué conviene comunicar antes de vender?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si no tiene materias o son genéricas; entonces solo se halla por título o autor.
+Dispositivos admitidos, lectura sin conexión, préstamo, caducidad, datos que se tratan y forma de pedir ayuda.
+
+</details>
+
+**8. ¿Qué dato no deberías inventar al argumentar?**
+
+<details><summary>Respuesta</summary>
+
+El efecto en ventas o en copia: no hay una cifra general aplicable a tu título.
 
 </details>
 
@@ -399,79 +339,79 @@ Sí, si no tiene materias o son genéricas; entonces solo se halla por título o
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Descubribilidad | discoverability | Posibilidad práctica de que quien podría querer un libro llegue a él. |
-| Rastreo | crawling | Recorrido automático de páginas por un buscador. |
-| Indexación | indexing | Almacenamiento organizado de contenido para recuperarlo. |
-| Datos estructurados | structured data | Información marcada con un vocabulario que las máquinas entienden. |
-| Consulta | query | Texto que una persona escribe para buscar. |
-| Búsqueda de libro conocido | known-item search | Búsqueda de un libro que ya se sabe que existe. |
-| JSON-LD | JSON-LD | Formato para incluir datos enlazados en una página. |
+| DRM | digital rights management | Gestión de derechos con cifrado y licencias que restringe el uso |
+| Cifrado | encryption | Transformación que impide leer sin clave |
+| Licencia | license | Autorización de uso con condiciones |
+| Marca de agua social | social watermarking | Datos que identifican la compra sin restringir |
+| Medida técnica de protección | technological protection measure | Mecanismo que dificulta usos no autorizados |
+| LCP | Licensed Content Protection | Sistema de protección del consorcio EDRLab |
+| Ofuscación de fuentes | font obfuscation | Mezcla de archivos de tipografía previstos en EPUB |
+| Préstamo digital | digital lending | Acceso temporal a una publicación por una biblioteca |
+| Ecosistema cerrado | walled garden | Tienda cuyos libros no se abren fuera de sus programas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `prueba-busqueda.md`: una prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas.
+El artefacto es `proteccion-titulo.md`: análisis de pros y contras de tres modelos para un título concreto.
 
 Lista de verificación:
 
-- Hay diez consultas de los tres tipos, con una de control.
-- Cada prueba anota fecha, lugar, sesión y dispositivo.
-- Se registra qué aparece en lugar del libro.
-- Cada ausencia tiene una causa probable y cómo comprobarla.
-- Las mejoras llevan esfuerzo, efecto esperado y fecha de revisión.
-- No se prometen posiciones.
+- Título, público y canales descritos.
+- Tres modelos comparados con criterios de accesibilidad, préstamo, privacidad, conservación y soporte.
+- Condiciones de plataforma con fecha de consulta.
+- Pruebas ejecutadas o declaradas como no ejecutadas.
+- Recomendación con condiciones que la harían cambiar.
+- Texto de comunicación al lector en lenguaje claro.
+- Aclaración de que no es asesoría legal.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Consultas | Solo títulos | Tres tipos | Lenguaje recogido de personas reales |
-| Registro | Impresiones | Condiciones y resultados | Repetido y con segunda persona |
-| Mejoras | Genéricas | Ligadas a causas | Priorizadas y comprobables |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Recomienda por intuición y sin mencionar acceso |
+| Suficiente | Compara tres modelos con efectos sobre lectores y condiciones |
+| Sólido | Además, prueba con tecnología de apoyo y plan de salida |
 
 ## Límites
 
-No explica cómo ordena resultados ningún buscador o tienda, porque no es público y cambia. No cubre publicidad de pago ni estrategia de marketing, que pertenecen al bloque de marketing. Las funciones de buscadores y tiendas, sus condiciones y disponibilidad varían por país y fecha.
+No explicamos cómo funciona la criptografía ni cómo eludir protecciones. Las condiciones de tiendas, sistemas y bibliotecas cambian a menudo; verifica su vigencia. La legalidad de ciertos usos, la protección contra la elusión y las excepciones difieren por país; consulta la ley aplicable, esto no es asesoría legal.
 
-La inteligencia artificial está cambiando cómo algunas personas buscan, mediante respuestas generadas que citan o no las fuentes; no des por hecho su comportamiento. Si la usas para proponer consultas, contrástalas con lectores reales y declara su uso. En accesibilidad, una página de libro debe funcionar con lector de pantalla y teclado. En privacidad, no registres datos de las personas que participan en tus pruebas más allá de lo necesario. En derechos, el texto de la página y los extractos deben ser tuyos o autorizados.
+Privacidad: la marca de agua y las licencias implican datos personales; recoge lo mínimo, informa y protege. Uso de IA: si usas un asistente para comparar condiciones, verifica cada afirmación en la fuente oficial y declara el uso. Accesibilidad: entrega tu análisis con encabezados y tablas correctas. Derechos: si el libro incluye imágenes o textos ajenos, la protección que apliques no puede contradecir sus licencias, especialmente si son abiertas.
 
-### ¿Cuánto tarda en notarse un cambio?
+### ¿La protección afecta también al audio?
 
-Depende del sistema. Algunos actualizan en días, otros en semanas, y un buscador puede tardar en volver a rastrear. Fija una fecha de revisión y no saques conclusiones antes.
+Sí puede. Los audiolibros y los libros con narración sincronizada tienen sus propios sistemas y condiciones, y la aplicación debe permitir controlar velocidad, saltar y usar la tecnología de apoyo. Aplica la misma lista de pruebas al archivo de audio, y en particular comprueba que el índice se pueda navegar sin mirar la pantalla.
 
-### ¿Vale la pena una página propia para un solo libro?
+### ¿Cómo lo explico a mi distribuidora sin discutir?
 
-Si vas a mantenerla, suele valer como lugar estable donde dar datos ciertos y enlazar los puntos de venta. Si no vas a actualizarla, una ficha correcta en los lugares donde está tu público rinde más que una página abandonada.
+Lleva hechos y una pregunta concreta: «Probé el ejemplar en esta aplicación, con esta versión, y el lector de pantalla no anuncia el texto. ¿Qué opciones de protección tienen, cuáles han probado con tecnología de apoyo y cómo desactivarla en este título?». Una pregunta con evidencia abre más puertas que una objeción general.
 
-### ¿Qué hago si mi libro nunca aparece para una consulta que me importa?
+### ¿Puedo proteger un libro con licencia abierta?
 
-Primero comprueba que el libro responda de verdad a esa necesidad; si solo la roza, deja la consulta. Si responde, mira qué aparece en su lugar y qué tienen esos resultados que tú no: palabras en la descripción, una categoría más precisa, una página con más contenido sobre el tema. Algunas consultas están ocupadas por artículos, vídeos o recetas gratuitas, y un libro no siempre puede competir allí. Entonces busca consultas vecinas donde la persona quiera un libro, como «libro para aprender» seguido del tema, o dirige el esfuerzo a otro canal, como la recomendación de una librería o una biblioteca. Anota la decisión para no volver a discutirla cada mes y revísala si cambia el libro o el canal.
+Muchas licencias abiertas prohíben aplicar medidas que impidan a otros ejercer los permisos concedidos. Lee la licencia concreta antes de decidir.
 
-### ¿Sirve de algo pedir a conocidos que busquen y compren?
+### ¿Y si la tienda no me deja desactivarlo?
 
-Buscar para ayudarte a probar, anotando lo que ven, es útil. Simular demanda con compras o clics coordinados puede incumplir las condiciones de la plataforma, distorsiona lo que intentas medir y engaña a otros lectores. Si les pides ayuda, pídeles observación y sinceridad.
-
-### ¿Quién debe hacer la prueba dentro de un equipo?
-
-Conviene que la diseñe quien conoce el libro y la ejecute alguien que no lo tenga tan presente. Así las consultas reflejan el contenido y los resultados se miran sin la expectativa de encontrarlo.
+Entonces tu decisión es si vendes allí. Comunica las condiciones con claridad y ofrece, si puedes, otra vía.
 
 ## Fuentes
 
-- Schema.org, tipo Book. Qué respalda: las propiedades de libro del ejemplo de datos estructurados (sugerida, no consultada en esta versión).
-- Google Search Central, documentación de datos estructurados de libros (https://developers.google.com/search/docs/appearance/structured-data/book). Qué respalda: que las acciones de libros están limitadas a proveedores admitidos (oficial, consultada el 2026-12-26).
-- W3C, JSON-LD 1.1. Qué respalda: el formato del ejemplo (sugerida, no consultada en esta versión).
-- IFLA, modelo de referencia bibliotecaria IFLA LRM. Qué respalda: las tareas de usuario de encontrar e identificar (sugerida, no consultada en esta versión).
+- EDRLab, documentación sobre Readium LCP. Qué respalda: funcionamiento general, publicación como ISO/IEC 23078-2:2024 y afirmaciones de accesibilidad del promotor. (oficial, consultada el 2026-12-26)
+- Unión Europea, Directiva (UE) 2019/882, anexo I, requisitos para libros electrónicos. Qué respalda: que la gestión de derechos no bloquee la accesibilidad. (oficial, consultada el 2026-12-26 en la reproducción del sitio de legislación del Reino Unido)
+- Organización Mundial de la Propiedad Intelectual, Tratado de Marrakech. Qué respalda: relación entre medidas tecnológicas y excepciones de accesibilidad. (sugerida, no consultada en esta versión)
+- Organización Mundial de la Propiedad Intelectual, Tratado sobre Derecho de Autor. Qué respalda: protección jurídica de las medidas tecnológicas. (sugerida, no consultada en esta versión)
+- W3C, EPUB 3.3, apartados de cifrado, derechos y ofuscación de fuentes. Qué respalda: archivos auxiliares del contenedor. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase comprueba el efecto de Palabras clave y categorías en tiendas y de Sinopsis, texto de ventas y SEO, y depende de Calidad de metadatos y auditoría y de Datos de autoridad y control de nombres. Se amplía en el bloque de bibliotecología con los catálogos en línea y el descubrimiento, y en el de marketing con la comunidad.
+Se apoya en «EPUB: estructura y paquete», donde viste el contenedor; en «Normativa de accesibilidad: European Accessibility Act y otras»; y en «Lectores de pantalla y pruebas con usuarios». El bloque de propiedad intelectual y derechos trata a fondo licencias, excepciones y contratos.
 
-El siguiente paso es Gestión de metadatos a escala. Las mejoras que propusiste para un libro son manejables a mano; para cientos hace falta un sistema que las aplique sin contradicciones.
+La siguiente clase, «Apps de lectura y plataformas de préstamo digital», mira desde el otro lado: los programas y servicios donde el lector abre el libro, con y sin protección.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.18](../../27/18/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.20 →](../../27/20/README.md)**
+**[← Clase 27.18](../../27/18/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.20 →](../../27/20/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,6 +1,6 @@
 # 🗂️ Los bloques del programa
 
-Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lugar, mapa de clases en SVG, clase por clase, conceptos, ejemplos, errores, glosario, cierre y fuentes. Total: **50 bloques · 1097 clases**.
+Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lugar, mapa de clases en SVG, clase por clase, conceptos, ejemplos, errores, glosario, cierre y fuentes. Total: **51 bloques · 1123 clases**.
 
 [🏠 README principal](../README.md) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md)
 
@@ -28,31 +28,32 @@ Cada **bloque** (parte) tiene su guía: de qué trata, por qué está en ese lug
 | 20 | [Construcción integral de un libro](20-construccion-integral-de-un-libro.md) | 23 | ~46 | 📘 guía completa |
 | 21 | [Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) | 28 | ~56 | 📘 guía completa |
 | 22 | [Autor profesional y negocio](22-autor-profesional-y-negocio.md) | 20 | ~40 | 📘 guía completa |
-| 23 | [Autopublicación y plataformas online](23-autopublicacion-y-plataformas-online.md) | 25 | ~50 | 📘 guía completa |
-| 24 | [Software y producción editorial](24-software-y-produccion-editorial.md) | 29 | ~58 | 📘 guía completa |
-| 25 | [Tipografía, diseño y producción física](25-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |
-| 26 | [Digital publishing, EPUB y accesibilidad](26-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📘 guía completa |
-| 27 | [Metadatos, identificadores y descubribilidad](27-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📘 guía completa |
-| 28 | [Publicación científica y editorial académica](28-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📘 guía completa |
-| 29 | [Revistas y publicaciones seriadas](29-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📘 guía completa |
-| 30 | [Bibliotecología, catalogación y preservación](30-bibliotecologia-catalogacion-y-preservacion.md) | 24 | ~48 | 📘 guía completa |
-| 31 | [Localización, traducción e internacionalización](31-localizacion-traduccion-e-internacionalizacion.md) | 20 | ~40 | 📘 guía completa |
-| 32 | [IA aplicada al ecosistema editorial](32-ia-aplicada-al-ecosistema-editorial.md) | 26 | ~52 | 📘 guía completa |
-| 33 | [Investigación y documentación](33-investigacion-y-documentacion.md) | 18 | ~36 | 📘 guía completa |
-| 34 | [Psicología del lector](34-psicologia-del-lector.md) | 18 | ~36 | 📘 guía completa |
-| 35 | [Audiolibro y oralidad](35-audiolibro-y-oralidad.md) | 18 | ~36 | 📘 guía completa |
-| 36 | [Propiedad intelectual y derechos](36-propiedad-intelectual-y-derechos.md) | 22 | ~44 | 📘 guía completa |
-| 37 | [La editorial como empresa](37-la-editorial-como-empresa.md) | 24 | ~48 | 📘 guía completa |
-| 38 | [Dirección y gerencia editorial](38-direccion-y-gerencia-editorial.md) | 22 | ~44 | 📘 guía completa |
-| 39 | [Cadena de suministro, distribución y ventas](39-cadena-de-suministro-distribucion-y-ventas.md) | 16 | ~32 | 📘 guía completa |
-| 40 | [Marketing del libro y comunidad](40-marketing-del-libro-y-comunidad.md) | 26 | ~52 | 📘 guía completa |
-| 41 | [Historia del libro y de la edición](41-historia-del-libro-y-de-la-edicion.md) | 22 | ~44 | 📘 guía completa |
-| 42 | [Datos, analítica y economía editorial](42-datos-analitica-y-economia-editorial.md) | 18 | ~36 | 📘 guía completa |
-| 43 | [Crítica y teoría literaria](43-critica-y-teoria-literaria.md) | 18 | ~36 | 📘 guía completa |
-| 44 | [Adaptación, transmedia y narrativa multiformato](44-adaptacion-transmedia-y-narrativa-multiformato.md) | 20 | ~40 | 📘 guía completa |
-| 45 | [Guion, dramaturgia y escritura audiovisual](45-guion-dramaturgia-y-escritura-audiovisual.md) | 24 | ~48 | 📘 guía completa |
-| 46 | [Escena, pantalla y producción de obras](46-escena-pantalla-y-produccion-de-obras.md) | 28 | ~56 | 📘 guía completa |
-| 47 | [Edición educativa, técnica y especializada](47-edicion-educativa-tecnica-y-especializada.md) | 17 | ~34 | 📘 guía completa |
-| 48 | [Ética, sostenibilidad y responsabilidad editorial](48-etica-sostenibilidad-y-responsabilidad-editorial.md) | 14 | ~28 | 📘 guía completa |
-| 49 | [Evaluación, portafolio y simuladores](49-evaluacion-portafolio-y-simuladores.md) | 12 | ~24 | 📘 guía completa |
-| 50 | [Carrera, innovación y proyecto final](50-carrera-innovacion-y-proyecto-final.md) | 19 | ~38 | 📘 guía completa |
+| 23 | [Premios literarios, certámenes internacionales y oportunidades profesionales del escritor](23-premios-literarios-certamenes-internacionales-y-oportunidade.md) | 26 | ~52 | 📝 resumen |
+| 24 | [Autopublicación y plataformas online](24-autopublicacion-y-plataformas-online.md) | 25 | ~50 | 📘 guía completa |
+| 25 | [Software y producción editorial](25-software-y-produccion-editorial.md) | 29 | ~58 | 📘 guía completa |
+| 26 | [Tipografía, diseño y producción física](26-tipografia-diseno-y-produccion-fisica.md) | 24 | ~48 | 📘 guía completa |
+| 27 | [Digital publishing, EPUB y accesibilidad](27-digital-publishing-epub-y-accesibilidad.md) | 22 | ~44 | 📘 guía completa |
+| 28 | [Metadatos, identificadores y descubribilidad](28-metadatos-identificadores-y-descubribilidad.md) | 22 | ~44 | 📘 guía completa |
+| 29 | [Publicación científica y editorial académica](29-publicacion-cientifica-y-editorial-academica.md) | 30 | ~60 | 📘 guía completa |
+| 30 | [Revistas y publicaciones seriadas](30-revistas-y-publicaciones-seriadas.md) | 14 | ~28 | 📘 guía completa |
+| 31 | [Bibliotecología, catalogación y preservación](31-bibliotecologia-catalogacion-y-preservacion.md) | 24 | ~48 | 📘 guía completa |
+| 32 | [Localización, traducción e internacionalización](32-localizacion-traduccion-e-internacionalizacion.md) | 20 | ~40 | 📘 guía completa |
+| 33 | [IA aplicada al ecosistema editorial](33-ia-aplicada-al-ecosistema-editorial.md) | 26 | ~52 | 📘 guía completa |
+| 34 | [Investigación y documentación](34-investigacion-y-documentacion.md) | 18 | ~36 | 📘 guía completa |
+| 35 | [Psicología del lector](35-psicologia-del-lector.md) | 18 | ~36 | 📘 guía completa |
+| 36 | [Audiolibro y oralidad](36-audiolibro-y-oralidad.md) | 18 | ~36 | 📘 guía completa |
+| 37 | [Propiedad intelectual y derechos](37-propiedad-intelectual-y-derechos.md) | 22 | ~44 | 📘 guía completa |
+| 38 | [La editorial como empresa](38-la-editorial-como-empresa.md) | 24 | ~48 | 📘 guía completa |
+| 39 | [Dirección y gerencia editorial](39-direccion-y-gerencia-editorial.md) | 22 | ~44 | 📘 guía completa |
+| 40 | [Cadena de suministro, distribución y ventas](40-cadena-de-suministro-distribucion-y-ventas.md) | 16 | ~32 | 📘 guía completa |
+| 41 | [Marketing del libro y comunidad](41-marketing-del-libro-y-comunidad.md) | 26 | ~52 | 📘 guía completa |
+| 42 | [Historia del libro y de la edición](42-historia-del-libro-y-de-la-edicion.md) | 22 | ~44 | 📘 guía completa |
+| 43 | [Datos, analítica y economía editorial](43-datos-analitica-y-economia-editorial.md) | 18 | ~36 | 📘 guía completa |
+| 44 | [Crítica y teoría literaria](44-critica-y-teoria-literaria.md) | 18 | ~36 | 📘 guía completa |
+| 45 | [Adaptación, transmedia y narrativa multiformato](45-adaptacion-transmedia-y-narrativa-multiformato.md) | 20 | ~40 | 📘 guía completa |
+| 46 | [Guion, dramaturgia y escritura audiovisual](46-guion-dramaturgia-y-escritura-audiovisual.md) | 24 | ~48 | 📘 guía completa |
+| 47 | [Escena, pantalla y producción de obras](47-escena-pantalla-y-produccion-de-obras.md) | 28 | ~56 | 📘 guía completa |
+| 48 | [Edición educativa, técnica y especializada](48-edicion-educativa-tecnica-y-especializada.md) | 17 | ~34 | 📘 guía completa |
+| 49 | [Ética, sostenibilidad y responsabilidad editorial](49-etica-sostenibilidad-y-responsabilidad-editorial.md) | 14 | ~28 | 📘 guía completa |
+| 50 | [Evaluación, portafolio y simuladores](50-evaluacion-portafolio-y-simuladores.md) | 12 | ~24 | 📘 guía completa |
+| 51 | [Carrera, innovación y proyecto final](51-carrera-innovacion-y-proyecto-final.md) | 19 | ~38 | 📘 guía completa |

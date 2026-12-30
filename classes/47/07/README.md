@@ -1,365 +1,453 @@
 <div align="center">
 
-# 📗 Clase 47.07 — Edición jurídica y legislativa
+# 📗 Clase 47.07 — Lectura dramatizada y recital
 
-**Bloque 47 · Edición educativa, técnica y especializada · clase 7 de 17**
+**Bloque 47 · Escena, pantalla y producción de obras · clase 7 de 28**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 47.06](../../47/06/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.08 →](../../47/08/README.md)**
+**[← Clase 47.06](../../47/06/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.08 →](../../47/08/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
+**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Documentación de software y APIs aprendiste que un texto desactualizado engaña con apariencia de autoridad. En el libro jurídico esa frase es casi literal. Traes además de las clases de investigación la distinción entre fuente primaria y secundaria (Tipos de fuente: primaria, secundaria, terciaria), la verificación de citas y la trazabilidad de la nota al texto (Trazabilidad: de la nota al texto final). Hoy se vuelven obligatorias.
+En Actuación para teatro: voz, cuerpo y texto aprendiste a dividir un texto en pensamientos, a dirigir la voz a un destinatario y a comprobar desde lejos que se entiende. En Actuación de voz y doblaje trabajaste el micrófono y la constancia. La lectura dramatizada y el recital usan esas herramientas con muy pocos medios: personas, atril, texto y sala.
 
-El caso conductor es inventado. La editorial prepara una compilación comentada sobre arrendamiento de locales para librerías y talleres, encargada al profesor Ramiro Ríos. Tamara Robledo, editora, recibe un manuscrito donde los artículos se copian de una página de internet sin fecha, las notas dicen «ver la ley reciente» y la portada anuncia «texto actualizado». Cuando pregunta «¿actualizado a cuándo?», nadie lo sabe.
+El caso conductor es ficticio. La escritora Inés Vidal quiere probar ante público tres cuentos breves de un libro que aún no ha publicado, antes de enviarlo a una editorial. La biblioteca de su barrio le cede una sala para treinta personas un jueves por la tarde durante una hora. Participarán ella y dos amigos, Teo y Rosaura. El programa debe durar unos treinta minutos, más una conversación breve.
 
-Vas a producir un archivo llamado `ficha-norma.md`: una plantilla de ficha de norma con fuente oficial, versión, vigencia y fecha de consulta, completada con al menos un caso inventado y claramente señalado, más la nota editorial de una edición que informa al lector qué está leyendo.
+El comienzo de uno de los cuentos, escrito para esta clase, dice así:
+
+> La noche en que cerraron la panadería, el horno siguió caliente hasta las cuatro. Mi padre no quiso dejarlo solo. «Los hornos», decía, «se enfrían mal si nadie los mira».
+
+Vas a producir `programa-lectura.md`, con el orden, los tiempos y el guion de presentación. Es la evidencia de la clase.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir publicación oficial, texto consolidado, compilación, código anotado y doctrina.
-2. Registrar la identidad de una norma y la historia de sus cambios de forma trazable.
-3. Explicar vigencia, derogación, modificación y disposiciones transitorias como problemas editoriales.
-4. Diseñar un sistema de citación, concordancias y remisiones coherente.
-5. Escribir una nota editorial que diga fecha de corte, fuentes usadas y alcance, sin ofrecer asesoría legal.
-6. Planificar la actualización y la gestión de erratas en una obra jurídica.
-7. Preparar un protocolo de cotejo del texto normativo contra la fuente.
+1. Distinguir lectura de autoría, lectura dramatizada y recital y elegir la que conviene.
+2. Seleccionar textos que se comprendan de oído y que contrasten entre sí.
+3. Ordenar un programa con apertura, respiros y cierre, con tiempos medidos.
+4. Preparar un guion de atril con marcas y repartir voces sin confundir al oyente.
+5. Presentar el acto con brevedad y claridad.
+6. Evitar la monotonía variando ritmo, pausa y distancia según el texto.
+7. Identificar los permisos que requiere una lectura pública.
 
 ## Por qué importa
 
-Quien consulta un libro de derecho suele estar por decidir algo: redactar un contrato, presentar un escrito, contestar un requerimiento o preparar un examen. Un artículo citado en la versión anterior, un plazo que ya cambió o una remisión que apunta a otro número puede llevar a una decisión equivocada. Y el libro, al estar impreso y encuadernado, sigue en la estantería después de que la norma cambió.
+Leer en voz alta ante otros es una de las maneras más baratas de probar un texto nuevo. El público revela cosas que el manuscrito calla: dónde se pierde, dónde se ríe, qué nombre confunde, qué final no se oye como final. No es una evaluación literaria fiable por sí sola, pero es una información distinta a la de una lectura silenciosa.
 
-El editor no interpreta la ley ni reemplaza a un abogado. Su responsabilidad es otra y es grande: que el texto reproducido sea fiel a su fuente, que se sepa de qué fecha es, que las capas de autoridad no se confundan y que el lector sepa dónde verificar.
+También es una vía de relación con lectores, bibliotecas y librerías, y una forma de que una compañía pruebe material sin producirlo. Y es una disciplina que exige lo mismo que todo lo anterior: saber para quién se habla.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Fuente oficial | Publica el texto con valor jurídico | Es la referencia frente a cualquier discrepancia |
-| Consolidación | Integra reformas en un solo texto | Facilita leer y puede no tener valor oficial |
-| Vigencia | Determina cuándo se aplica cada texto | Un texto correcto puede no estar en vigor |
-| Concordancias | Relacionan normas entre sí | Ayudan y envejecen con cada reforma |
-| Fecha de corte | Declara hasta cuándo se revisó | Protege al lector de creer que es eterno |
+| Forma del acto | Autoría, dramatizada o recital | Cambia preparación y expectativas |
+| Repertorio | Elegir lo que se entiende al oído | El oyente no puede releer |
+| Programa | Orden y duración | Sostiene la atención |
+| Atril | Marcas y manejo de papel | Libera la mirada |
+| Voz | Variación con sentido | Evita el tono único |
+| Derechos | Autorización para leer en público | Sin ella puede no ser posible |
 
 ## La idea, paso a paso
 
-### Qué distingue una edición jurídica
+### Leer para alguien no es leer en voz alta
 
-Un libro de ensayo puede parafrasear; uno de derecho que reproduce normas no puede. La fidelidad es literal: palabra, puntuación, numeración y estructura. Una coma movida puede cambiar el alcance de una excepción. A la vez, el lector necesita entender, y por eso se añaden títulos de ayuda, notas, índices y comentarios. El oficio consiste en ayudar sin contaminar: que nadie confunda lo que dice la norma con lo que dice quien la edita.
+Se puede pronunciar correctamente cada palabra y no leer para nadie. La diferencia está en que la lectura para un público se organiza en torno a lo que el oyente necesita: saber quién habla, dónde están, cuándo cambió algo y cuándo terminó.
 
-La segunda diferencia es el tiempo. La norma cambia, y el libro debe decir cuándo dejó de mirar. La tercera es la jurisdicción: una obra sirve para un país, una región o un sector. Lo que vale en un lugar no vale en otro, y el título y la nota deben decirlo.
+El oyente tiene una desventaja frente al lector: no puede volver atrás. Si se distrae un segundo, el hilo puede perderse. Todo lo que viene en esta clase responde a esa condición: elegir textos claros de oído, ordenar el programa, pausar donde hace falta y presentar lo mínimo necesario.
 
-### Publicación oficial y texto consolidado
+### Tres formas y sus usos
 
-En muchos países las normas se publican en un diario o gaceta oficial. Esa publicación, o la que la ley designe, es la que hace fe. Cuando una norma se reforma varias veces, leerla en su forma original obliga a buscar cada modificación. Por eso existen los **textos consolidados**, que integran las reformas en una sola versión.
+![Tres columnas que comparan lectura de autoría, lectura dramatizada y recital según voces, preparación y lo que muestran](../../../assets/diagramas/clases/47-07-1.svg)
 
-Consolidar es útil y no equivale a publicar. En España, por ejemplo, el BOE ofrece textos consolidados de las normas más relevantes y advierte que son de carácter informativo y no tienen valor jurídico. Para fines jurídicos hay que acudir a la publicación oficial. Otros países tienen sus propios sistemas y sus propias advertencias; no traslades la de un país a otro, búscala.
+La comparación muestra tres formatos cercanos. La lectura de autoría tiene una voz, la de quien escribió, y suele abrir conversación. La lectura dramatizada reparte voces y deja oír relaciones entre personajes sin escenografía. El recital construye un programa, a veces de poesía o de textos de varios orígenes, donde el orden mismo dice algo. La figura sostiene que la elección depende de qué quieres mostrar. Deja de valer en los híbridos, que son frecuentes: una autora puede leer con un músico, o una lectura dramatizada puede incluir narrador.
 
-Para la edición, la consecuencia es clara: si partes de un texto consolidado, dilo y conserva también la referencia a las publicaciones originales que lo componen. Si la consolidación la hace la editorial, debe declararse como propia, revisarse y no presentarse como oficial.
+En el caso de Inés el propósito es doble: probar cuentos y conversar. Decide que ella leerá la narración y que Teo y Rosaura tomarán las voces de dos personajes en el segundo cuento. No habrá vestuario ni movimiento, solo tres atriles.
 
-### Las capas de autoridad
+### Elegir el repertorio
 
-![Cuatro capas de una edición jurídica anotada, desde la publicación oficial hasta los comentarios del editor, cada una con distinta autoridad](../../../assets/diagramas/clases/47-07-1.svg)
+No todo buen texto funciona de oído. Suele ayudar que haya una situación clara pronto, pocos nombres, frases que se puedan respirar, cambios que se anuncien y un final reconocible. Perjudican las notas al pie, las listas largas, los juegos visuales de la página, los párrafos con muchos incisos y los pronombres que remiten a alguien mencionado mucho antes.
 
-La figura ordena lo que un lector encuentra en la misma página. Lo que se ve es que el texto oficial, la versión consolidada, las concordancias y la doctrina tienen distinto peso. La conclusión es editorial: el diseño debe hacer visible la diferencia, con tipografía, recuadro o posición constantes y una explicación en las páginas preliminares. La figura deja de valer si se entiende como jerarquía jurídica entre normas, que es un asunto distinto y depende del ordenamiento de cada país.
+Elige además por contraste. Tres cuentos melancólicos seguidos se funden en uno. Alterna extensión, tono, número de voces y ritmo. Si hay uno difícil, colócalo después de que el público haya entrado en la voz.
 
-El contraejemplo: un artículo seguido, sin separación, de «esto significa que el arrendador puede...». El lector no sabe dónde termina la ley. La solución es simple: el texto normativo en un estilo y el comentario en otro, con la palabra «Comentario» y el nombre de quien lo firma.
+**Contraejemplo.** Inés quería abrir con su cuento preferido, que tiene seis personajes y saltos temporales. En la página es magnífico. Leído, a los tres minutos Teo preguntó quién era la hermana. Decide no incluirlo y anota que la dificultad quizá sea también del texto.
 
-### Identificar una norma
+### Adaptar para el oído, con permiso de quien escribió
 
-Una norma se nombra por su tipo, número, año, título y fecha de publicación, según la forma del país. «La nueva ley de alquileres» no identifica nada: dentro de dos años habrá otra «nueva». La ficha registra además el diario y el número donde se publicó, y la entrada en vigor, que puede ser distinta de la fecha de publicación.
+A veces basta con cortar un párrafo descriptivo, repetir un nombre donde había un pronombre o separar dos diálogos con una breve indicación. Si el texto es tuyo, decides. Si es de otra persona, los cortes y cambios requieren consultarlos, porque afectan a la obra.
 
-Define una forma de cita para toda la obra y aplícala sin variantes. Las disciplinas jurídicas tienen convenciones propias, que difieren de los estilos de las ciencias; pregúntale al autor cuál se usa en su país y en la obra. Lo que aprendiste sobre Citas y referencias y sobre Gestión de notas y bibliografía se aplica: cada cita debe permitir encontrar la fuente.
+Antes y después, en el guion de Inés:
 
-### Vigencia: el texto correcto en el momento correcto
+> Antes: «Cuando él volvió, ella, que no lo había esperado, siguió amasando sin mirarlo».
+>
+> Después: «Cuando mi padre volvió, mi madre siguió amasando. No lo miró. No lo había esperado».
 
-**Vigencia** es el periodo en que una norma se aplica. Una ley puede publicarse hoy y entrar en vigor en seis meses; puede modificar otra; puede derogarla en todo o en parte; puede tener **disposiciones transitorias** que mantienen reglas antiguas para situaciones ya iniciadas. Todo eso afecta a qué versión necesita quien consulta.
+El segundo da los nombres de la relación y separa las acciones en frases que se pueden decir con pausa.
 
-Un caso ficticio: un contrato de alquiler firmado antes de una reforma puede seguir regido por las reglas anteriores, según lo que digan las transitorias. Si el libro solo muestra el texto nuevo, el lector puede creer que se aplica a su contrato. La edición puede resolverlo mostrando la versión anterior en nota, con las fechas, o advirtiendo que existe. Decidir qué se aplica a un caso concreto es asunto jurídico; advertir que la pregunta existe es asunto editorial.
+### Derechos de lectura pública
 
-### Derogación y modificación
+Leer en público una obra protegida no es lo mismo que leerla en casa. El Convenio de Berna reconoce a los autores de obras literarias el derecho de autorizar la recitación pública de sus obras, incluida su transmisión al público. Cómo se concreta, qué excepciones hay y quién gestiona el permiso depende de la ley de cada país y de los contratos. Si el libro ya tiene editorial, pregunta también qué cedió la autoría. Si vas a grabar o emitir la lectura, es un uso adicional. Esto no es asesoría legal.
 
-Marca claramente lo modificado, lo derogado y lo añadido. Una convención frecuente es una nota bajo el artículo que indica qué norma lo cambió y desde cuándo. Los artículos derogados suelen conservarse con su número y la indicación, para no desplazar la numeración que otros textos citan. Sigue la convención que el país y la obra usen, y explícala al principio.
+Para el programa de Inés no hay problema con sus propios cuentos, todavía no cedidos a nadie. Si quisiera añadir un poema de otro autor vivo, pediría autorización, y si leyera un texto en dominio público comprobaría que la traducción también lo esté.
 
-No confíes en la memoria para saber qué derogó qué. Muchas derogaciones son **tácitas**: una norma posterior contradice la anterior sin nombrarla. Las bases de legislación consolidada suelen recoger solo las modificaciones expresas. Determinar una derogación tácita es interpretación jurídica; el editor la señala como duda para el autor.
+### El orden construye un arco
 
-### Concordancias y remisiones
+Un programa tiene un comienzo que ajusta el oído, un desarrollo, algún respiro y un cierre que se siente como final. Una disposición habitual es abrir con algo breve y claro, poner lo más exigente en la zona media, colocar un texto ligero antes del último y terminar con una pieza de final nítido. No es una ley, sino un punto de partida para probar.
 
-Las **concordancias** remiten de un artículo a otros que se le relacionan. Son una de las grandes ayudas de una edición anotada y una de sus fuentes de error. Una concordancia a un artículo derogado o renumerado conduce a una puerta que ya no existe.
+![Secuencia de cinco pasos para armar un programa: propósito, selección, permisos, orden y prueba cronometrada](../../../assets/diagramas/clases/47-07-2.svg)
 
-Gestiónalas como datos, no como prosa: una tabla con artículo de origen, destino, tipo de relación y fecha de revisión. Al actualizar una norma, se busca en la tabla todo lo que apunta a ella. Las remisiones internas de página se generan automáticamente si es posible y se revisan en pruebas.
+El recorrido de la figura va del propósito a la prueba cronometrada. Sostiene que los permisos se resuelven antes de ordenar, porque un texto no autorizado obliga a rehacer el orden. Deja de valer en lecturas abiertas donde los participantes improvisan el repertorio; incluso entonces conviene fijar el tiempo por persona.
 
-### Códigos, compilaciones y doctrina
+### Calcular el tiempo sin engañarse
 
-![Comparación entre un código anotado, una compilación temática y un manual de doctrina según qué prometen al lector](../../../assets/diagramas/clases/47-07-3.svg)
+El tiempo se mide leyendo en voz alta, con las pausas reales, no contando páginas. Suma las transiciones: sentarse, buscar la hoja, presentar el siguiente texto. Deja margen para la risa y para un tropiezo. En el plan de Inés, los tres cuentos suman veintidós minutos en el primer ensayo, las presentaciones cinco y los cambios dos. Total veintinueve. Si el público ríe, se llegará a treinta. Para la conversación reserva quince, y le quedan algunos minutos para la entrada.
 
-La figura compara tres obras que comparten estantería y prometen cosas distintas. Sostiene que cada una exige un control propio: el código anotado, fidelidad y actualidad del texto; la compilación, criterio de selección declarado; el manual de doctrina, atribución de las opiniones y fuentes. La comparación no es exhaustiva: hay obras mixtas, como comentarios artículo por artículo, que combinan las tres exigencias.
+Si el programa excede el tiempo, corta un texto entero antes que acelerar todos. La prisa se oye y arruina los finales.
 
-La compilación de Tamara selecciona normas sobre arrendamiento de locales. El criterio de selección es parte de la obra: qué se incluye, qué no, y por qué. Un lector que no sabe que se excluyeron las normas municipales puede creer que no hay ninguna.
+### El guion de atril
 
-### Jurisprudencia y doctrina
+El **guion de atril** es la copia preparada para leer. Letra grande, márgenes amplios, páginas numeradas, sin cortes a mitad de frase entre hojas y sin grapas. Marca:
 
-La **jurisprudencia** recoge decisiones de tribunales; su valor y cómo se cita varían mucho según el sistema jurídico. Si se incluyen fragmentos, identifica tribunal, fecha y número, copia de la fuente oficial o de la base autorizada y protege datos personales conforme a la ley aplicable; muchas publicaciones oficiales ya los anonimizan, pero no lo des por supuesto. La **doctrina** es la opinión de estudiosos: se atribuye, se cita y no se presenta como norma.
+- una barra para pausa breve y dos para pausa larga;
+- subrayado en la palabra que lleva el sentido;
+- una inicial al margen cuando cambia la voz;
+- una señal grande antes de un nombre difícil;
+- el tiempo parcial al final de cada texto.
 
-### Cotejo del texto normativo
+No marques demasiado. Un guion lleno de colores obliga a leer las marcas en lugar del texto.
 
-Copiar de la fuente no basta. El **cotejo** compara el texto de la obra, línea por línea, contra la fuente designada. Puede hacerse con herramientas de comparación de documentos y luego con revisión humana de las diferencias. Vigila en especial números, plazos, conjunciones como «y» y «o», negaciones, excepciones y la puntuación de enumeraciones.
+Sostén las hojas sobre el atril o en una carpeta rígida, pásalas en una pausa y desliza en vez de voltear para reducir el ruido. Mira al público en los finales de frase y en los comienzos importantes, no en mitad de cada línea.
 
-Registra quién cotejó, contra qué versión y cuándo. Si la fuente oficial tiene una errata publicada, puede existir una corrección de errores posterior: búscala. No corrijas silenciosamente lo que parezca un error en el texto oficial; consúltalo y, si se mantiene, adviértelo con una nota.
+### Varias voces sin confusión
 
-### Fecha de corte y nota editorial
+En una lectura dramatizada el oyente tiene que saber quién habla sin ver acciones. Ayuda que cada lector tenga un personaje fijo y un lugar fijo, que la narración la lleve una sola voz y que las diferencias se marquen con ritmo, actitud y color suave más que con imitaciones exageradas. Si un personaje aparece una sola vez, puede absorberlo el narrador.
 
-La **fecha de corte** es la última en la que se verificó el contenido. No es la fecha de impresión. Debe estar en un lugar visible, normalmente en las páginas preliminares y, si el formato lo permite, también en la cubierta o la ficha. La nota editorial explica de dónde sale el texto, qué se cotejó, qué capas añade la obra, qué excluye y cómo verificar cambios posteriores.
+Las acotaciones se leen solo cuando el oyente las necesita. «*Entra con una bandeja*» quizá haga falta; «*pausa*» casi nunca, porque la pausa se hace.
 
-Evita «texto actualizado» sin fecha. Es la frase más peligrosa de la edición jurídica porque sigue siendo verdadera solo un instante.
+### Ensayar las transiciones
 
-### Lo que no se puede prometer
+Entre una pieza y otra hay un momento frágil: el público no sabe si aplaudir, si toser o si sigue escuchando. Decide la señal que cierra cada texto, por ejemplo bajar la mirada, esperar unos segundos y levantarla antes de hablar. Ensaya también quién se mueve primero y en qué orden se pasan las hojas. Un cambio resuelto en silencio deja que el final anterior respire; uno torpe lo borra.
 
-Un libro editado no es asesoría legal. Debe decirlo sin usar la advertencia como excusa para publicar sin verificar. Una nota de descargo no corrige un artículo mal copiado. Lo correcto es hacer bien el trabajo y decir además sus límites: el lector debe contrastar la vigencia y consultar a un profesional para su situación.
+Si el público aplaude entre piezas, se agradece con un gesto y se espera a que termine. Si no aplaude, no lo pidas: continúa con la frase de puente.
 
-### Derechos sobre los textos
+### Combatir la monotonía
 
-En muchos países los textos oficiales de normas no están protegidos por derecho de autor o tienen un régimen especial, pero eso depende de la ley aplicable y no incluye comentarios, concordancias originales, selección ni diseño de terceros, que pueden estar protegidos. Copiar un texto consolidado de una base privada puede incumplir sus condiciones. Antes de reutilizar, verifica la licencia o las condiciones vigentes de la fuente. No es asesoría legal.
+La monotonía no es falta de emoción, sino falta de cambio con sentido. Suele venir de terminar todas las frases con la misma caída, de mantener la misma velocidad o de respirar en intervalos fijos.
 
-### El recorrido de una ficha
+Estrategias que puedes probar: decidir en cada párrafo qué es nuevo y dar más peso a eso; acelerar un poco en una enumeración y frenar antes de una revelación; bajar la voz en una confidencia; hacer un silencio antes de la frase que cambia todo. Grábate y escucha solo las terminaciones: si suenan idénticas, tienes la causa.
 
-![Secuencia de seis pasos para registrar una norma: identificar, localizar la publicación oficial, rastrear cambios, fijar vigencia, anotar la consulta y programar revisión](../../../assets/diagramas/clases/47-07-2.svg)
+Evita también el extremo opuesto, la lectura que dramatiza cada palabra. El texto suele pedir que confíes en él.
 
-La secuencia convierte la verificación en un procedimiento repetible: identificar, localizar, rastrear cambios, fijar vigencia, registrar y programar la revisión. Lo que se ve es que la ficha no termina al copiar el texto; termina cuando alguien sabe cuándo volver a mirarlo. Sostiene una conclusión práctica para la producción: cada norma de la obra necesita su ficha, y la suma de fichas es el expediente que permite actualizar sin empezar de cero. La figura deja de valer como garantía: completar los campos no asegura que se hayan visto todas las modificaciones, en especial las tácitas, y ahí se necesita al autor.
+![Ciclo de cuatro pasos para ensayar con atril: marcar, leer en voz alta, escuchar y ajustar](../../../assets/diagramas/clases/47-07-3.svg)
 
-### Dónde mirar para saber si cambió
+El ciclo resume el ensayo: marcar, leer en alto, escuchar, ajustar. Sostiene que las marcas son hipótesis que se corrigen al oírse. Deja de valer si se repite hasta memorizar la melodía: entonces conviene volver a pensar a quién se habla.
 
-Actualizar una obra exige saber dónde aparecen los cambios. Las fuentes habituales son el diario oficial, las bases de legislación consolidada con sus alertas y análisis de modificaciones, los boletines de colegios profesionales y la propia atención del autor. Ninguna sustituye a las otras. Las alertas automáticas por norma son útiles, pero pueden no avisar de una norma nueva que afecta a la tuya sin citarla.
+### La poesía en voz alta
 
-Define en la planificación un calendario de revisión: antes de cada impresión, antes de una nueva edición y ante noticias de reforma. Y define quién decide si un cambio obliga a una hoja de actualización, a una nueva tirada o a un aviso en la web. Esas decisiones tienen costo, así que conviene acordarlas antes de que llegue la primera reforma, no después.
+Leer poesía añade una dificultad propia: el poema organiza el sentido en versos, cortes y repeticiones que la voz puede respetar o ignorar. Si conviertes cada final de verso en una pausa larga, las frases se rompen. Si lees como si fuera prosa, desaparece la forma que la autoría eligió.
 
-### Maquetación al servicio de la consulta
+Un camino prudente es leer primero las frases completas para saber qué dice, y después decidir dónde el corte de verso merece un leve apoyo, una suspensión breve que deje a la palabra final flotar un instante. Los espacios en blanco entre estrofas suelen merecer un silencio mayor. Las repeticiones no se dicen igual: cada vuelta carga con lo que pasó antes.
 
-Un texto jurídico se busca por número de artículo. Las cornisas deben mostrar qué artículos abarca cada página, para que alguien pueda hojear y encontrar el 37 en segundos. Los artículos empiezan con su número destacado, las notas van cerca del texto que comentan y las enumeraciones conservan su estructura. Si las notas al pie ocupan más que el articulado, piensa en moverlas a un comentario tras cada artículo, donde se lee sin saltar.
+Si la autora o el autor está presente o ha dejado grabaciones, escúchalas como una posibilidad y no como la única. Y si lees una traducción, recuerda que las decisiones de ritmo son también de quien tradujo: nómbralo al presentar.
 
-La tipografía pequeña y el papel fino son habituales para que quepa mucho, pero cada punto menos aumenta el cansancio y los errores de lectura. Prueba una página real con alguien que la vaya a consultar antes de fijar el cuerpo. Revisa además que ningún artículo quede partido de forma confusa entre páginas sin indicación de que continúa.
+### Presentar y leer obra ajena con respeto
 
-### Índices que responden preguntas
+Cuando lees textos de otras personas, el programa debe decir quién escribió, quién tradujo y de qué libro procede cada pieza, si corresponde. No es un trámite: es el reconocimiento de quien hizo el trabajo y una ayuda para quien quiera leerlo después.
 
-Además del índice sistemático, que sigue la estructura de las normas, un **índice analítico** permite entrar por la materia: «fianza», «prórroga», «subarriendo». Debe usar las palabras que la gente busca, no solo las de la norma, con remisiones: «garantía, véase fianza». Construirlo exige criterio, porque recoger todas las apariciones de una palabra no informa. El objetivo es que quien tiene un problema encuentre el artículo correcto aunque desconozca el nombre técnico.
+No cortes un texto de manera que cambie su sentido ni lo mezcles con otro para crear una pieza nueva sin autorización. No atribuyas frases a quien no las dijo. Si quieres presentar un fragmento, di que es un fragmento y dónde empieza. Estas prácticas protegen a la autoría y también tu credibilidad como organizadora o intérprete.
 
-Un índice cronológico de normas y otro de derogaciones ayudan en obras grandes. Todos deben generarse de la versión final, porque un índice que apunta a páginas de una prueba anterior es inservible.
+### Música y otros añadidos
 
-### Lenguaje de las ayudas editoriales
+Una nota de guitarra entre textos puede funcionar como respiro. Bajo la voz, casi siempre compite: el oyente atiende a la melodía y pierde palabras. Si la incluyes, pruébala en la sala y pide a alguien del fondo que diga qué entendió.
 
-Los títulos que la editorial añade a los artículos, cuando la norma no los trae, son una ayuda y también una interpretación. «Desalojo» y «terminación del contrato» no dicen lo mismo. Márcalos como editoriales y revisa que no inclinen el sentido. Evita en las ayudas las expresiones absolutas, como «siempre» o «en ningún caso», si el artículo tiene excepciones. El resumen que antepones a un capítulo no puede prometer lo que el texto condiciona.
+La música añade además derechos. Que un músico toque una pieza conocida no la vuelve libre. Averigua quién gestiona la autorización para su ejecución pública en tu país y si la sala ya cuenta con licencia. Imágenes proyectadas tienen la misma cautela: son obras con titular. Antes de añadir cualquier recurso, pregunta si ayuda a oír el texto o solo lo adorna.
 
-El estilo de la prosa explicativa puede ser claro sin traicionar la precisión. Las ideas de lenguaje claro ayudan a ordenar frases y definir términos, pero el texto normativo mismo no se simplifica ni se reescribe: si se ofrece una versión explicada, va en otra capa y se declara como explicación.
+### El cuerpo detrás del atril
 
-### El autor y la editorial: quién responde de qué
+El atril tienta a quedarse hundido sobre el papel. Mantén el peso en los dos pies o, si lees sentado, los pies apoyados y la espalda libre. La hoja a la altura que permita mirar con los ojos y no doblando el cuello. Un atril demasiado bajo cierra la garganta y esconde la cara.
 
-El autor responde del contenido jurídico y de los comentarios; la editorial, del cotejo, la estructura, la coherencia y la producción. En la práctica las fronteras se cruzan. Acuerda por escrito quién comprueba las citas, quién resuelve dudas de vigencia, cuántas rondas habrá y qué se hace si una reforma llega con la obra en imprenta. Incluye en el calendario una ventana final de revisión normativa, justo antes de cerrar el PDF, y guarda el resultado.
+La mirada se reparte. No hace falta buscar ojos en cada frase; conviene levantar la vista en comienzos de párrafo, en nombres propios, en cambios y al final. Para no perderte, sigue la línea con un dedo discreto en el margen. Si te pierdes, vuelve a la última frase completa sin disculpas largas: el público casi nunca percibe lo que tú percibes.
 
-Un caso frecuente: la reforma se publica tres días antes de imprimir. Las opciones son retrasar, incorporar y volver a cotejar, o imprimir con la fecha de corte anterior y un aviso destacado. No hay respuesta única; sí una obligación de decidir con conocimiento y de no presentar la obra como si incluyera lo que no incluye.
+### Los nervios
 
-### Erratas en obra jurídica
+Sentir nervios antes de leer es común. Tratarlos como un fallo los agranda. Ayuda conocer bien las primeras frases, haberlas dicho de pie en la sala, tener agua a mano y decidir qué harás si la voz tiembla: respirar, frenar y seguir. La lentitud al comienzo casi nunca se percibe como error.
 
-Una errata aquí puede cambiar un plazo. Ofrece un canal para avisar, evalúa cada aviso con urgencia proporcional a su gravedad y publica las correcciones en un lugar localizable desde la obra, con fecha, página y texto correcto. En un error grave puede ser necesario retirar ejemplares o insertar una hoja. Decide con quien tenga autoridad en la editorial y con asesoría legal si corresponde.
+Si los nervios son intensos o te impiden participar en actividades que quieres, puede valer la pena buscar apoyo profesional. Y puedes repartir: en una lectura dramatizada no estás solo, y alguien puede llevar la presentación si esa parte te cuesta más.
 
-### Contraejemplo de obra que parece seria
+### Grabar y emitir
 
-Un volumen con tapa dura, índices densos, notas abundantes y ninguna fecha de corte. Cada artículo se copió de fuentes distintas, algunas sin consolidar. El diseño sugiere autoridad; el proceso no la sostiene. Si un lector pregunta de dónde salió un párrafo, nadie lo sabe. La defensa no es más diseño: es el expediente de fichas, cotejos y firmas que permite responder esa pregunta para cualquier página.
+Cada vez es más habitual grabar lecturas para difundirlas. Eso cambia el acto. Las personas del público pueden no querer aparecer; las voces invitadas deben consentir; y los textos pueden requerir una autorización adicional, porque grabar y publicar no es lo mismo que leer una vez en una sala. El Convenio de Berna menciona la transmisión de recitaciones al público entre lo que el autor puede autorizar.
 
-### Obras de estudio y exámenes
+Si decides grabar, avisa en la convocatoria y al empezar, reserva una zona fuera de cámara y acuerda por escrito dónde se publicará y durante cuánto tiempo. Comprueba la calidad del sonido antes: una grabación ininteligible no sirve y sí expone.
 
-Una parte importante de los lectores usa estos libros para preparar exámenes u oposiciones. Tienen una necesidad particular: que el texto coincida con el que se les preguntará, y que sepan qué versión es la exigida, porque las convocatorias a veces fijan una fecha de referencia. No la supongas; si la obra se vende para un examen concreto, comprueba las bases vigentes y declara a qué fecha se ajusta. Un estudiante que aprende el plazo anterior perderá puntos aunque el libro estuviera correcto el día que se imprimió.
+### Preparar el espacio
 
-Los resúmenes, esquemas y preguntas de autoevaluación que se añadan para estudiar deben pasar el mismo control que el texto, porque son lo que más se memoriza. Un esquema que omite una excepción enseña la regla sin su límite.
+La disposición de las sillas cambia la relación. Un semicírculo acerca y permite mirarse; filas rectas dan formalidad y alejan a quienes se sientan al fondo. Con treinta personas, dos filas curvas suelen dejar a todos cerca.
 
-### Formularios y modelos dentro del libro
+Apaga lo que hace ruido, avisa al personal de la sala del horario exacto y acuerda qué se hará si entra alguien tarde. Una persona en la puerta que reciba sin interrumpir es un apoyo pequeño y valioso. Deja visible un reloj para quienes leen, no para el público.
 
-Muchas obras prácticas incluyen modelos de contratos o escritos. Son la parte que el lector copiará sin leer alrededor, y por eso la más delicada. Cada modelo debe indicar para qué situación se redactó, qué huecos hay que completar, qué cláusulas dependen de la jurisdicción y a qué fecha se revisó. Marca los huecos de forma inequívoca para que nadie firme un texto con un nombre de ejemplo. Un modelo sin contexto convierte una ilustración en una trampa; con una nota breve y la recomendación de revisarlo con un profesional, se entiende como punto de partida. El autor responde de su contenido, y la editorial, de que las advertencias lleguen junto al modelo y no cien páginas antes.
+### Probar un texto en lugar de exhibirlo
 
-### Comparar versiones para el lector
+Si el propósito principal es probar, diséñalo así. Elige preguntas antes de la lectura, por ejemplo: ¿se entiende quién es el padre?, ¿el final del tercer cuento se percibe como final?, ¿qué frase sobra? Pide a alguien que anote dónde el público se movió, rió o dejó de mirar. Son indicios, no medidas.
 
-Cuando una reforma cambia mucho un artículo, mostrar antes y después en dos columnas ayuda a quien ya conocía la regla anterior. Señala las diferencias con un recurso que no dependa solo del color, como subrayado y una nota al margen, y fecha cada columna. No mezcles en una sola redacción el texto viejo y el nuevo con tachados si la obra se imprime en blanco y negro y el lector no sabrá cuál rige. La comparación es una ayuda editorial y debe declararse así. También exige cotejo doble, porque cada columna es un texto normativo que puede copiarse, y el error en la versión antigua pasa más inadvertido.
+Distingue lo que viene de la lectura de lo que viene del texto. Un pasaje que se pierde puede tener un problema de escritura o haber sido leído demasiado deprisa. Antes de reescribir, repite la lectura de ese pasaje con otro ritmo. Si sigue sin entenderse, el problema probablemente es del texto.
 
-### Cómo recibe el manuscrito una editora
+### Recital: armar un hilo
 
-Antes de corregir estilo, haz un diagnóstico del material. Toma una muestra de artículos al azar y coteja cada uno con la publicación oficial. Si aparecen diferencias, el problema no se arregla con correcciones puntuales: hay que rehacer la toma del texto desde una fuente fiable. Revisa también de dónde vienen las notas, si hay comentarios sin firma y si las citas de jurisprudencia permiten localizar la resolución. Devuelve al autor un informe con el alcance del problema y un plan, con tiempo y responsable, antes de comprometer fechas de publicación.
+En un recital con textos de orígenes distintos, el hilo da sentido al conjunto: un tema, una época, una voz, una pregunta. No hace falta explicarlo mucho; el orden puede hacerlo. Si el hilo es «casas que se cierran», empezar por la llegada y terminar por la llave produce un recorrido que el público siente.
 
-Este diagnóstico temprano protege también al autor, que a menudo no sabe que la página de internet de la que copió estaba desfasada. Explícaselo sin reproche: el fallo está en la ausencia de un método, y la ficha lo resuelve.
+Evita que el hilo se vuelva una tesis que obligue a leer los textos en una sola dirección. Cada pieza tiene que poder ser ella misma. Y si al armarlo una obra no encaja por forzarla, déjala para otra ocasión.
 
-### Numeración, apartados y letras
+### La presentación
 
-Las normas tienen estructura propia: libros, títulos, capítulos, secciones, artículos, apartados numerados e incisos con letras. Respétala tal cual, sin convertir listas en prosa ni renumerar para que se vea ordenado. Si un apartado fue suprimido, la numeración puede tener saltos que no son erratas; una nota lo aclara. Las sangrías de las enumeraciones anidadas deben permitir ver qué inciso depende de qué apartado, porque de esa dependencia puede pender el sentido de una condición. Al componer en una plantilla digital, usa estructuras de lista reales y no espacios tecleados, para que el orden sobreviva a la conversión a otros formatos.
+La presentación orienta y no resume. Di quién eres, qué se va a oír, cuánto durará, si habrá conversación y si se graba. Entre textos, una frase basta. No expliques el final ni pidas perdón por lo que no está terminado; si es un libro en preparación, dilo como dato.
 
-### Compartir la obra con quien la usa
+Guion de Inés:
 
-Una buena prueba consiste en pedir a una persona del público, por ejemplo una pasante o un estudiante avanzado, que localice tres cosas con la obra cerrada: el artículo sobre un tema, la versión anterior de un artículo reformado y la fecha hasta la que está revisado. Si tarda o no lo encuentra, hay que arreglar índices, cornisas o preliminares. No se prueba aquí si interpreta bien, sino si la obra le permite llegar al texto y saber de cuándo es.
+> «Buenas tardes. Soy Inés Vidal. Hoy leemos tres cuentos de un libro en preparación; son unos treinta minutos y después charlamos. No vamos a grabar. El primero transcurre la noche en que cierra una panadería.»
+
+### La sala, el micrófono y el acceso
+
+Llega antes. Comprueba desde la última silla que se oye, la luz sobre el atril, el agua, el reloj visible para quien lee y la entrada de personas con movilidad reducida. Si habrá micrófono, ensaya con él: la distancia estable y el evitar golpes de aire se aplican igual que en estudio.
+
+Piensa en quién no oye bien: ofrecer copias de los textos, un sistema de amplificación o subtítulos permite participar. Anuncia en la convocatoria cómo pedir apoyos.
+
+### Pausa, ritmo y silencio
+
+La pausa hace en la lectura lo que el blanco y el punto y aparte hacen en la página. Sin ella, el oyente recibe una masa continua y tiene que separar por su cuenta, a menudo tarde. Hay pausas de puntuación, breves, y pausas de sentido, que pueden caer donde no hay ningún signo: antes de una palabra que sorprende o después de una imagen que necesita asentarse.
+
+No todas las pausas largas son buenas. Si cada frase termina en un silencio solemne, ninguno destaca y el acto se vuelve pesado. Reserva los silencios grandes para dos o tres momentos del programa. Y mide con calma: lo que a quien lee le parece eterno suele ser breve para quien escucha.
+
+El ritmo sigue a la acción. En el cuento de la panadería, la descripción del horno puede ir lenta, el diálogo del padre más suelto y la frase del final, despacio y sin subir. Son decisiones que se prueban y se cambian, no una partitura fija.
+
+### Nombres, lugares y palabras difíciles
+
+Un nombre extraño dicho con duda interrumpe a todos. Antes del día, subraya los nombres propios y extranjerismos, averigua su pronunciación y repítelos en voz alta hasta que salgan sin pensar. Si el texto es de otra persona y está disponible, pregunta.
+
+Las cifras, fechas y abreviaturas se preparan también. Decide cómo se leen y escríbelo en el guion tal como lo dirás. Una sigla que en la página se entiende puede sonar a ruido; a veces conviene decir el nombre completo la primera vez, siempre que no se altere un texto ajeno sin permiso.
+
+### Quién hace qué el día del acto
+
+Aunque el acto sea pequeño, repartir tareas evita que quien lee esté resolviendo problemas. Una persona recibe al público y controla la puerta, otra se ocupa del agua, las sillas y el micrófono, y otra lleva el reloj y hace una señal discreta cuando falten cinco minutos. Si no hay equipo, Inés deja todo resuelto media hora antes y pide a la persona responsable de la sala que sepa cómo contactarla.
+
+Acuerda la señal de tiempo de antemano y respétala. Seguir leyendo cuando la sala cierra perjudica a quien presta el espacio y deja sin conversación a quien vino a conversar.
+
+### La invitación
+
+Lo que se anuncia crea expectativas. Di el nombre del acto, quiénes participan, día, hora, lugar, duración, si es gratuito, si se grabará y qué apoyos de acceso hay o cómo pedirlos. Si el contenido trata temas que pueden afectar a algunas personas, menciónalo sin dramatizar. No prometas lo que no controlas, como la firma de ejemplares de un libro que todavía no existe.
+
+Las convocatorias circulan con datos personales: no publiques teléfonos o direcciones de participantes sin consentimiento, y si recoges inscripciones, guarda solo lo necesario.
+
+### Después de la lectura
+
+La conversación da datos, pero hay que leerlos con cuidado. Quien se queda a hablar no es una muestra del público. Haz preguntas concretas, como qué imagen recuerdan o dónde perdieron el hilo, en lugar de si les gustó. Anota sin defender el texto. Luego decide qué cambiar, tú, con calma.
+
+### Lectura con público infantil o en aulas
+
+Si el público son niñas y niños, cambian la duración, la distancia y la forma de la conversación. Los textos con repeticiones y acciones claras se siguen mejor, y conviene prever que habrá movimiento y preguntas a mitad de lectura. Responder brevemente y volver al texto suele funcionar mejor que pedir silencio. En un centro educativo, coordina con quien esté a cargo del grupo, respeta las normas de protección y no grabes ni fotografíes a menores sin las autorizaciones que exija la ley aplicable.
+
+También en un público adulto hay necesidades distintas. Alguien puede tener dificultades para estar sentado una hora, o necesitar salir. Decir al principio que se puede entrar y salir sin molestar, si es así, quita presión a todos.
+
+### Cuándo una lectura no es la herramienta adecuada
+
+No todo se prueba leyendo. Un libro ilustrado depende de la imagen; un ensayo con cuadros y notas pierde estructura al oído; una novela larga no muestra su arco en treinta minutos. En esos casos, una lectura puede presentar un fragmento y despertar interés, pero no sirve para juzgar el conjunto. Para eso hay lectores de prueba con el manuscrito, que se ven en las clases de revisión.
+
+### Conservar lo aprendido
+
+Al día siguiente, con la memoria fresca, escribe media página: qué pieza sostuvo la atención, dónde se dispersó, qué tiempo real tuvo cada parte y qué cambiarías de la sala. Guarda el programa usado con sus marcas. La próxima lectura partirá de datos propios y no de una impresión que con las semanas se vuelve más amable o más dura de lo que fue.
+
+Anota también la fecha de la próxima lectura posible, aunque sea tentativa.
+
+### Si falta alguien el día del acto
+
+Ten decidido quién absorbe cada voz. Marca en el guion de atril de la persona principal las réplicas de las demás con un color discreto, de modo que pueda asumirlas sin buscar otra copia. Avisa al público en una frase y sigue. Una lectura con una voz menos casi siempre funciona si quienes quedan saben qué hacer.
+
+### Preguntas frecuentes sobre lecturas y recitales
+
+**¿Hace falta ser actor?** No. Hace falta preparación y atención al oyente. Puedes pedir ayuda a alguien con experiencia.
+
+**¿Se puede leer desde el teléfono?** Se puede, pero la pantalla se apaga y se pierde el lugar con facilidad. El papel con letra grande suele dar más control.
+
+**¿Cuánto debe durar?** Depende del público y del lugar. Vale más dejar ganas que agotar.
+
+**¿Qué hago si alguien interrumpe?** Detente al final de la frase, mira con calma, deja que quien atiende la puerta se ocupe y retoma desde la frase anterior. No respondas con ironía: la sala recordará eso más que el cuento.
 
 ## Ejemplo guiado
 
-### Caso 1: la ficha de una norma ficticia
+### El programa de Inés, de la primera lista al final
 
-La norma, los números y el diario son inventados.
+**Primera versión.**
 
-| Campo | Contenido |
-| --- | --- |
-| Identificación | Ley 14 de 2023 de arrendamiento de locales culturales (ficticia) |
-| Publicación | Diario Oficial de la Región de Valdemar, número 112, 3 de mayo de 2023 |
-| Entrada en vigor | 1 de julio de 2023 |
-| Modificaciones | Ley 3 de 2025, artículos 6 y 9, en vigor desde el 1 de marzo de 2025 |
-| Transitorias | Contratos firmados antes del 1 de marzo de 2025 conservan el plazo anterior |
-| Fuente usada | Texto consolidado informativo de la región |
-| Consulta | 27 de diciembre de 2026 |
-| Verificó | Editora de la obra; validó el autor |
-| Próxima revisión | Antes de la siguiente impresión o ante nueva reforma |
+> Cuento 1 (el de los seis personajes), cuento 2, cuento 3, poema de un autor contemporáneo. Presentación improvisada. Sin tiempos.
 
-El manuscrito citaba el artículo 6 sin indicar versión. Tamara añade una nota: «Redacción dada por la Ley 3 de 2025. Para contratos anteriores al 1 de marzo de 2025, véase la disposición transitoria». El autor confirma la interpretación; Tamara no la decide sola.
+Problemas: abre con el texto más difícil, incluye un poema sin permiso, no hay duración.
 
-### Caso 2: antes y después de una nota
+**Primer ensayo.** Leen en casa con el teléfono al fondo. Teo se pierde con los nombres. Los dos primeros cuentos terminan con la misma caída de voz. Duración real: treinta y ocho minutos.
 
-**Antes** (portada y prólogo): «Texto actualizado y comentado, imprescindible para resolver cualquier duda».
+**Decisiones.** Se sustituye el cuento de los seis personajes por uno de dos. Se retira el poema. El cuento de la panadería abre porque fija el lugar en la primera frase. El cuento con voces va en el centro. El último, más breve y con un final claro, cierra.
 
-**Después** (nota editorial, ficticia):
+**Programa final.**
 
-> Esta compilación reproduce las normas seleccionadas sobre arrendamiento de locales a partir de los textos consolidados informativos de la región de Valdemar, cotejados con sus publicaciones en el Diario Oficial. Se revisó hasta el 27 de diciembre de 2026. No incluye ordenanzas municipales ni normas fiscales. Los comentarios expresan el criterio de su autor. La obra no constituye asesoramiento jurídico; compruebe la vigencia antes de actuar.
+| Orden | Pieza | Voces | Tiempo medido | Nota |
+| --- | --- | --- | --- | --- |
+| 0 | Presentación | Inés | 2 min | Anunciar duración y conversación |
+| 1 | El horno | Inés | 7 min | Pausa tras «dejarlo solo» |
+| Puente | Frase sobre el cuento 2 | Inés | 1 min | Nombrar a los dos personajes |
+| 2 | La visita | Inés, Teo, Rosaura | 9 min | Teo y Rosaura en los extremos |
+| Puente | Vaso de agua y una frase | Inés | 1 min | Respiro |
+| 3 | La llave de paso | Inés | 6 min | Final sin explicación |
+| 4 | Cierre y conversación | Todos | 15 min | Dos preguntas preparadas |
 
-La frase de venta desaparece porque prometía resolver cualquier duda, algo imposible, y porque no decía fecha ni alcance. Ventas prefería la primera; la nota de Tamara ofrece en su lugar un texto de cubierta honesto: «Normas seleccionadas y comentadas, revisadas hasta diciembre de 2026».
+Suman veintiséis minutos de lectura y presentaciones, con margen para risas y tropiezos, más la conversación.
 
-### Caso 3: la concordancia que quedó colgando
+**Segundo ensayo, con ajustes.** En el guion de atril, Inés añade una pausa larga antes de la cita del padre:
 
-El manuscrito de la compilación remite desde el artículo 4 al «artículo 9 sobre fianzas». La reforma ficticia de 2025 trasladó la fianza al artículo 9 bis y dejó el 9 dedicado al registro de contratos. La remisión no da error visible: el artículo 9 existe, solo que habla de otra cosa. Este es el tipo de fallo que ninguna búsqueda de artículos inexistentes detecta.
+> Mi padre no quiso dejarlo solo. // «Los hornos», / decía, / «se enfrían mal si nadie los mira».
 
-Tamara lo descubre porque la tabla de concordancias tiene una columna de tema. Al comparar el tema anotado con el título editorial del destino, la incoherencia salta. Ramiro Ríos confirma el cambio, se corrige la remisión y se añade la fecha de revisión a la fila. Después Tamara revisa todas las remisiones al artículo 9 en las notas y en el índice analítico, y encuentra una segunda, en la entrada «garantía». El arreglo de una sola habría dejado la otra intacta.
+Rosaura nota que la cita suena a sentencia. Inés la dice más baja, como algo repetido mil veces en casa. La frase gana.
 
-### Caso 4: lo que la compilación excluye
+**El día de la lectura.** Llegan media hora antes, mueven los atriles porque la luz deslumbraba y comprueban desde la última silla. Preguntan al público, después, qué imagen recuerdan. Tres personas mencionan el horno; dos dicen no haber entendido quién hablaba al final del segundo cuento. Inés lo anota: revisará ese final en el texto, no solo en la lectura.
 
-Una librera ficticia compra el libro para saber si puede colocar un cartel en la fachada. No encuentra nada y concluye que no hay regla. La obra, sin embargo, excluyó las ordenanzas municipales, que es donde estaría. La nota editorial lo decía en una línea de las preliminares. Tamara decide repetir la exclusión en la introducción de cada capítulo afectado: «Este capítulo no incluye las ordenanzas municipales sobre rótulos y fachadas; consulte su municipio». La página de más evita una conclusión falsa que el silencio habría provocado.
+### Lo que se prueba en el tercer ensayo
+
+Con la sala vacía de la biblioteca, el día antes, hacen una pasada breve de los comienzos y finales. Descubren que la puerta del pasillo chirría justo cuando Inés suele hacer la pausa larga y piden que permanezca cerrada. Comprueban que Rosaura, desde el extremo derecho, queda oculta para quienes se sientan junto a la columna, y adelantan su atril. No tocan el texto. Cada cambio queda anotado en el programa, con la hora.
+
+Inés escribe además la frase que dirá si el acto se alarga: «Leeremos el último cuento completo y la conversación será más corta». Tenerla preparada evita decidirlo con el reloj encima.
+
+### Lo que decide no cambiar
+
+Entre las observaciones del público hay una que Inés no sigue: alguien sugiere que el primer cuento termine explicando qué pasó con la panadería. Lo anota y lo descarta, porque el cuento quiere dejar al padre junto al horno sin cerrar su destino. Registrar también las sugerencias rechazadas, con el motivo, impide que reaparezcan sin discusión y deja claro que la conversación informa la revisión, pero no la dirige.
 
 ## Práctica
 
-### Taller: plantilla y ficha de una norma
+### Taller: tu lectura de treinta minutos
 
-**Materiales.** Acceso a la publicación oficial de tu país o a un ejemplo ficticio marcado, una hoja de cálculo y un editor de texto.
+**Materiales:** textos propios o autorizados, impresora o archivo, atril o carpeta rígida, teléfono para grabar, una o dos personas de apoyo y un reloj.
 
-**Tiempo.** Unas tres horas.
+**Tiempo orientativo:** 3 horas, repartidas en dos sesiones.
 
-1. **Elegir norma (15 min).** Una norma breve que te interese, sin intención de asesorar a nadie.
-2. **Identificar (25 min).** Completa identificación y publicación desde la fuente oficial.
-3. **Rastrear (40 min).** Busca modificaciones expresas y anota cómo las encontraste y qué no pudiste verificar.
-4. **Vigencia (25 min).** Entrada en vigor, transitorias y dudas para una persona experta.
-5. **Cotejo (30 min).** Compara dos artículos palabra por palabra contra la fuente.
-6. **Nota editorial (30 min).** Alcance, fecha de corte, capas y límites.
-7. **Plan de actualización (15 min).** Qué dispara una revisión y dónde mirar.
+1. **Propósito (15 minutos).** Público, lugar, objetivo y formato.
+2. **Selección (30 minutos).** Lee en alto el comienzo de cada candidato y descarta.
+3. **Permisos (15 minutos).** Lista cada texto, titular, autorización necesaria y estado.
+4. **Guion de atril (30 minutos).** Marca pausas, voces y tiempos.
+5. **Ensayo completo cronometrado (45 minutos).** Grábalo desde el fondo.
+6. **Ajuste (30 minutos).** Corrige orden, cortes y finales.
+7. **Presentación (15 minutos).** Escribe un guion de menos de ciento cincuenta palabras.
 
-**Entregables.** `ficha-norma.md`, `nota-editorial.md` y `dudas.md`.
+Entregable: `programa-lectura.md` con propósito, orden, tiempos, permisos, guion de presentación y preguntas para después. Si grabas a otras personas, pide autorización.
 
 ## Ejercicios
 
-### 1. Capas visibles
+### 1. Elige de oído
 
-Toma una página de un código anotado y marca cada capa.
+Toma tres comienzos y di cuál funciona en voz alta.
 
-**Criterio de aceptación:** cada bloque tiene su origen identificado. **Pista:** si no puedes decir de dónde viene un bloque, es un fallo de la edición.
+**Criterio de aceptación:** cada juicio se apoya en dos rasgos observables.
 
-### 2. Fecha de corte
+**Pista:** cuenta nombres nuevos y distancia entre sujeto y verbo en la primera frase.
 
-Reescribe tres frases como «texto actualizado» o «legislación vigente».
+### 2. Reordena
 
-**Criterio:** cada versión dice hasta cuándo se verificó y sobre qué. **Solución comentada:** si la frase sigue siendo verdadera dentro de diez años sin cambios, probablemente no dice nada.
+Tienes cuatro textos: uno largo y triste, uno breve y cómico, uno de diálogo y uno lírico. Ordénalos.
 
-### 3. Tabla de concordancias
+**Criterio de aceptación:** orden justificado por contraste, respiro y cierre.
 
-Construye diez concordancias con tipo y fecha.
+**Solución comentada:** una posibilidad es breve cómico, diálogo, largo, lírico; otra cierra con lo cómico si quieres salida ligera. La razón importa más que la respuesta.
 
-**Criterio:** dado un artículo modificado, se puede listar todo lo que apunta a él. **Pista:** usa identificadores, no números de página.
+### 3. Frases para el oído
 
-### 4. Cotejo con errores sembrados
+Reescribe una frase propia de tres incisos en dos o tres frases.
 
-Pide a alguien que altere tres detalles de un texto copiado y encuéntralos.
+**Criterio de aceptación:** conserva la información y se puede decir sin perder el sujeto.
 
-**Criterio:** se hallan los tres y se anota el método. **Pista:** compara plazos, conjunciones y negaciones primero.
+### 4. Rompe la melodía
 
-### 5. Duda para el experto
+Graba un párrafo y marca las caídas de voz idénticas.
 
-Redacta tres preguntas jurídicas que surjan de tu ficha sin responderlas.
+**Criterio de aceptación:** al menos dos variaciones motivadas por el sentido y una nueva grabación.
 
-**Criterio:** cada pregunta es precisa y enseña el texto que la origina. **Pista:** transitorias y derogaciones suelen producirlas.
+### 5. Matriz de permisos
+
+Para un programa con un cuento propio, un poema de autor vivo y una traducción, lista qué habría que comprobar.
+
+**Criterio de aceptación:** incluye titular, traducción, grabación y contrato editorial, sin afirmar resultados jurídicos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Actualizado» sin fecha | Se piensa en el momento de escribir | Declara fecha de corte |
-| Comentario mezclado con la norma | Sin estilos distintos | Separa capas y atribuye |
-| Cita a artículo derogado | No se revisaron remisiones | Tabla de concordancias y búsqueda |
-| Texto copiado de fuente anónima | Comodidad | Usa fuente oficial o autorizada y cotéjala |
-| Error corregido en silencio | Se creyó errata | Consultar corrección oficial y anotar |
-| Se promete resolver casos | Presión comercial | Describe alcance y límites |
+| El público pierde quién habla | Demasiados personajes o voces imitadas | Menos voces, lugares fijos y nombres repetidos |
+| Tono uniforme | Caídas y velocidad iguales | Marcar lo nuevo y variar con sentido |
+| Se pasa de tiempo | Se calculó por páginas | Cronometrar la lectura real |
+| Presentaciones más largas que el texto | Se explica en lugar de orientar | Una o dos frases por pieza |
+| Ruido de papeles | Grapas y hojas sueltas | Páginas numeradas sin grapa sobre atril |
+| Lectura no autorizada | Se supuso que era libre | Comprobar titulares antes de programar |
+| Sin acceso para parte del público | No se previó | Preguntar y ofrecer apoyos en la convocatoria |
 
-El error más grave es mostrar como vigente lo que no lo es, porque el lector actuará confiado. El segundo es borrar la frontera entre norma y opinión, que convierte un comentario en falsa autoridad.
+Los errores más graves son el de permisos, que puede obligar a cancelar, y el de tiempo, que daña a todo lo que venga después.
 
 ## Autoevaluación
 
-**1. ¿Un texto consolidado es siempre el texto oficial?**
+**1. ¿Qué desventaja tiene el oyente frente al lector?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. A menudo es informativo, como advierte el BOE sobre sus consolidados. Hay que comprobar qué valor tiene en cada país y acudir a la publicación oficial.
+No puede volver atrás. Por eso se eligen textos claros, se pausa y se presenta lo necesario.
 
 </details>
 
-**2. ¿Qué es la fecha de corte y en qué se distingue de la de impresión?**
+**2. ¿En qué se diferencian lectura dramatizada y recital?**
 
 <details><summary>Respuesta</summary>
 
-Es la última fecha en la que se verificó el contenido. La impresión puede ser posterior sin que se haya revisado nada más.
+La primera reparte voces para mostrar relaciones de un texto; el recital arma un programa donde la selección y el orden construyen el arco.
 
 </details>
 
-**3. ¿Por qué importan las disposiciones transitorias para el editor?**
+**3. ¿Por qué el texto más exigente no conviene al principio?**
 
 <details><summary>Respuesta</summary>
 
-Porque pueden mantener reglas anteriores para situaciones ya iniciadas; mostrar solo el texto nuevo puede inducir a error.
+Porque el oído todavía se está ajustando a la voz y la sala. Se entiende mejor más adelante.
 
 </details>
 
-**4. ¿Qué haces ante una aparente errata en una norma oficial?**
+**4. ¿Cómo calculas la duración?**
 
 <details><summary>Respuesta</summary>
 
-No corregir en silencio: buscar corrección de errores publicada, consultar al autor y, si se mantiene, advertir con una nota.
+Leyendo en voz alta con pausas y sumando presentaciones, cambios y margen.
 
 </details>
 
-**5. ¿Qué añade la tabla de concordancias frente a remisiones escritas a mano?**
+**5. ¿Cuándo se leen las acotaciones?**
 
 <details><summary>Respuesta</summary>
 
-Permite localizar todas las referencias afectadas cuando cambia una norma y fechar su revisión.
+Cuando el oyente las necesita para comprender la acción.
 
 </details>
 
-**6. ¿Una nota de descargo arregla un artículo mal copiado?**
+**6. ¿Qué revisas antes de leer un texto ajeno?**
 
 <details><summary>Respuesta</summary>
 
-No. Informa de límites pero no sustituye la verificación ni repara un error del texto.
+Quién es titular, si hace falta autorización para recitarlo, grabarlo o emitirlo, y las excepciones de la ley aplicable.
 
 </details>
 
-**7. ¿Qué decisión de la compilación debe declararse siempre?**
+**7. ¿Qué pregunta después es más útil que si gustó?**
 
 <details><summary>Respuesta</summary>
 
-El criterio de selección: qué incluye, qué excluye y hasta cuándo.
+Qué imagen recuerdan o dónde perdieron el hilo, porque señala algo que se puede revisar.
 
 </details>
 
@@ -367,78 +455,62 @@ El criterio de selección: qué incluye, qué excluye y hasta cuándo.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Publicación oficial | official publication | Publicación de una norma a la que la ley reconoce valor. |
-| Texto consolidado | consolidated text | Versión que integra las modificaciones posteriores. |
-| Vigencia | legal effect period | Periodo en que una norma se aplica. |
-| Derogación | repeal | Pérdida de vigencia total o parcial de una norma. |
-| Disposición transitoria | transitional provision | Regla para situaciones que cruzan un cambio normativo. |
-| Concordancia | cross-reference | Remisión entre textos relacionados. |
-| Jurisprudencia | case law | Decisiones de tribunales, con valor según el sistema. |
-| Doctrina | legal doctrine | Opinión razonada de estudiosos del derecho. |
+| Lectura dramatizada | Staged reading | Lectura con voces repartidas y pocos medios |
+| Recital | Recital | Programa de textos presentados con voz |
+| Repertorio | Repertoire | Conjunto de textos entre los que se elige |
+| Guion de atril | Reading script | Copia preparada con marcas para leer |
+| Atril | Lectern / music stand | Soporte del texto |
+| Puente | Link / transition | Intervención breve entre piezas |
+| Recitación pública | Public recitation | Lectura de una obra ante un público |
+| Acotación | Stage direction | Indicación no dicha por los personajes |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `ficha-norma.md`: plantilla de ficha de norma con fuente oficial, versión y fecha de consulta.
+El artefacto es un programa de lectura con orden, tiempos y guion de presentación.
 
-Lista de verificación:
+**Lista de verificación**
 
-- La identificación permite encontrar la norma sin ambigüedad.
-- La publicación oficial y la fuente usada están distinguidas.
-- Las modificaciones tienen fecha de entrada en vigor.
-- La fecha de consulta y la persona que verificó constan.
-- Las dudas jurídicas están marcadas y no resueltas por el editor.
-- La nota editorial declara alcance, exclusiones y límites.
-- El ejemplo ficticio está señalado como tal.
+- Propósito, público y formato declarados.
+- Orden con justificación de apertura y cierre.
+- Tiempos medidos en ensayo, con margen.
+- Titulares y permisos por texto.
+- Guion de presentación breve.
+- Apoyos de acceso previstos.
+- Dos preguntas para la conversación.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Trazabilidad | Fuente vaga | Fuente y fecha | Historia de cambios y cotejo registrado |
-| Claridad de capas | Mezcladas | Distinguidas | Explicadas en preliminares y diseño |
-| Actualidad | «Vigente» sin fecha | Fecha de corte | Plan y disparadores de revisión |
+| Selección | Sin criterio | Textos claros | Contraste razonado y probado de oído |
+| Tiempo | Estimado sin leer | Cronometrado | Con márgenes y plan de corte |
+| Presentación | Ausente o explicativa | Clara | Orienta y deja espacio al texto |
+| Derechos | Se ignoran | Se listan | Estado verificado y usos adicionales |
 
 ## Límites
 
-No aprendes derecho ni a resolver casos. Las categorías de normas, el valor de las publicaciones, la jurisprudencia y la forma de citar varían de un país a otro. Todo lo dicho requiere validación por especialistas de la jurisdicción de la obra. Esto no es asesoría legal.
+No trata la organización de festivales ni de giras, ni la técnica de la declamación en verso con profundidad. La poesía oral, el slam y las tradiciones narrativas de transmisión oral tienen reglas propias que merecen estudio aparte.
 
-La inteligencia artificial puede inventar normas, números de artículo y sentencias con gran verosimilitud. En esta materia no se usa como fuente; si se usa para ordenar o resumir, cada elemento se verifica contra la publicación y se declara su uso. No publiques texto normativo que no hayas cotejado.
-
-La accesibilidad importa mucho aquí: índices navegables, texto seleccionable, tablas sencillas y enlaces internos ayudan a consultar a cualquiera, y son imprescindibles para quien usa lector de pantalla.
-
-### ¿Qué hago si el autor cita de memoria?
-
-Devuelve cada cita sin fuente como pendiente, con la frase exacta y el lugar. No la completes tú por intuición. La regla se acuerda al principio: nada de texto normativo entra sin fuente localizable.
-
-### ¿Cada cuánto hay que revisar la obra?
-
-No hay un plazo universal. Depende de la materia, del ritmo de reformas y de la promesa hecha al lector. Lo que sí debe existir es un disparador: una fecha periódica y, además, cualquier noticia de cambio que afecte a las normas de la ficha.
-
-### ¿Puede la editorial resumir un artículo en lenguaje claro?
-
-Puede ofrecer una explicación en otra capa, declarada como ayuda y revisada por el autor. No sustituye el texto ni puede presentarse como su equivalente. Si la explicación y la norma discrepan, manda la norma, y la nota editorial debe decirlo.
-
-### ¿Conviene publicar en formato digital?
-
-Permite actualizar antes, pero obliga a registrar versiones y a no sobrescribir sin dejar rastro: quien actuó con la versión anterior puede necesitarla. Un formato digital sin historial pierde una de las garantías del impreso.
+Los permisos dependen de la ley aplicable y de contratos; no es asesoría legal. La grabación y difusión requieren consentimiento de quienes leen y, en ocasiones, de quienes asisten. Si usas una herramienta de inteligencia artificial para preparar la presentación, revisa que no invente datos sobre autores y declara su uso.
 
 ## Fuentes
 
-- Agencia Estatal Boletín Oficial del Estado, legislación consolidada, https://www.boe.es/buscar/legislacion.php. Qué respalda: que los textos consolidados que ofrece son informativos y sin valor jurídico (oficial, consultada el 2026-12-27).
-- Diarios y gacetas oficiales de cada país. Qué respaldan: la publicación de las normas y sus correcciones (sugerida, no consultada en esta versión).
-- *The Bluebook: A Uniform System of Citation*. Qué respalda: un ejemplo de sistema de citación jurídica usado en Estados Unidos (sugerida, no consultada en esta versión).
-- Real Academia Española y Consejo General del Poder Judicial, *Libro de estilo de la Justicia*. Qué respalda: usos de redacción y estilo en textos jurídicos en español (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: estructura y alternativas en contenido digital (oficial, consultada el 2026-12-27).
+- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas, artículo 11ter — derecho de autorizar la recitación pública de obras literarias (oficial, consultada el 2026-12-26) https://www.wipo.int/wipolex/en/text/283698
+- Cicely Berry, *Voice and the Actor* — voz y lectura de textos (sugerida, no consultada en esta versión).
+- Patsy Rodenburg, *Speaking Shakespeare* — trabajo oral con textos complejos (sugerida, no consultada en esta versión).
+- Walter J. Ong, *Oralidad y escritura* — diferencias entre comprender de oído y por escrito (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Retoma Citas y referencias, Trazabilidad: de la nota al texto final y Documentación de software y APIs en la idea de versiones. La exigencia de actualidad y validación continúa en Edición médica y sanitaria, que es el paso siguiente: allí el error puede causar daño directo en el cuerpo de alguien.
+Se vincula con Actuación para teatro: voz, cuerpo y texto y con Oratoria y entrevista, que trabaja la presencia ante público. Los permisos se amplían en Derechos musicales y de imagen en producción y en la parte de propiedad intelectual.
+
+La siguiente clase, Casting y audiciones, cambia de lugar la pregunta. Ya sabes preparar voces para un texto; ahora verás cómo se elige a quien las dará, con pruebas comparables y un trato justo.
 
 ---
 
 <div align="center">
 
-**[← Clase 47.06](../../47/06/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.08 →](../../47/08/README.md)**
+**[← Clase 47.06](../../47/06/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.08 →](../../47/08/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,425 +1,433 @@
 <div align="center">
 
-# 📗 Clase 37.09 — Presupuesto anual
+# 📗 Clase 37.09 — Derechos audiovisuales y derivados
 
-**Bloque 37 · La editorial como empresa · clase 9 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 9 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.08](../../37/08/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.10 →](../../37/10/README.md)**
+**[← Clase 37.08](../../37/08/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.10 →](../../37/10/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Ya tienes el plan editorial, las fichas de viabilidad, los costos, los precios, el punto de equilibrio y la proyección de caja. El presupuesto junta todo eso en un solo documento que responde una pregunta: si hacemos lo que pensamos hacer este año, ¿cuánto entrará, cuánto saldrá y qué quedará? Necesitas tus archivos `plan-editorial.md`, `costos.csv` y `caja.csv`.
+Has visto qué derechos subsidiarios puede tener una obra. Ahora nos detenemos en el más complejo y el que más expectativas genera: llevar un libro a otro medio, sea cine, televisión, teatro, o convertir sus personajes en objetos, juegos y marcas. Son usos donde intervienen muchas personas y mucho dinero, y donde casi nada ocurre en el orden que el autor imagina.
 
-El caso es Editorial Arrayán, ficticia. Recuerda sus cifras inventadas, en unidades monetarias (um): ingresos esperados de 78.000 entre librerías, venta directa, encargos, derechos y fondos; seis novedades propias con 3.000 de preparación y 2.000 de impresión cada una; encargos con 11.000 de costos; regalías por 6.000; logística, 3.600; estructura, 24.000.
+El caso conductor es ficticio. Loreto Fernández escribió una novela sobre una familia de relojeros. Una productora pequeña le envía un documento de tres páginas titulado «carta de intención» y habla de una «opción». Un grupo de teatro quiere montar una versión en una sala comunitaria. Y una empresa de juegos de mesa pregunta por los personajes. Loreto no sabe qué significa reservar un derecho sin venderlo ni si puede autorizar las tres cosas.
 
-Vas a producir `presupuesto.csv` y `presupuesto-supuestos.md`: un presupuesto anual por título y por mes, con supuestos escritos y una reserva de contingencia.
+Vas a producir `esquema-opcion.md`: un esquema de contrato de opción con plazos, pagos y derechos reservados por el autor.
+
+Los ejemplos de leyes citados no son universales, y los contratos audiovisuales suelen requerir asesoría especializada. Nada de esto es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Construir un presupuesto desde los títulos hacia arriba, no desde una meta.
-2. Separar ingresos, costos directos, estructura y reserva.
-3. Distribuir las cifras por mes y conectarlas con la caja.
-4. Justificar una reserva de contingencia y decidir cuándo usarla.
-5. Revisar cada trimestre lo previsto contra lo real y explicar desviaciones.
-6. Recalcular cuando cambia un supuesto sin forzar las cifras hacia la meta.
+1. Explicar qué es una opción y en qué se diferencia de una cesión.
+2. Identificar los derechos que intervienen en una adaptación audiovisual o teatral.
+3. Reconocer la titularidad sobre personajes, ilustraciones, nombres y marcas.
+4. Diseñar plazos, pagos y condiciones de ejercicio de una opción.
+5. Determinar qué derechos se reserva el autor y con qué alcance.
+6. Valorar con prudencia un derecho que aún no se explota.
+7. Formular preguntas clave antes de firmar un documento de intención.
 
 ## Por qué importa
 
-Sin presupuesto, las decisiones se toman una a una y nadie sabe si caben juntas. Se aprueba la imprenta de un libro, luego una feria, después un anticipo, y en septiembre no hay dinero. Con presupuesto, cada decisión se compara con lo previsto: ¿cabe?, ¿qué desplaza?
+La adaptación puede dar a una obra un público muy superior al de sus lectores, y con él ingresos y visibilidad. También puede bloquearla durante años si se entrega sin condiciones: una opción sin fecha, una cesión con todos los medios, personajes comprometidos para productos que nunca se hacen.
 
-El presupuesto también es una herramienta de conversación. Permite explicar a quien financia, a quien colabora o a un socio por qué se hará cierta cantidad de libros y no más, y qué pasa si las ventas bajan.
+La mayoría de los proyectos que se anuncian no llegan a rodarse. No es un fracaso excepcional sino una característica del sector, que obliga a diseñar contratos para el caso en que nada ocurra: que los derechos vuelvan sin trámite y que la obra siga disponible.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| De abajo arriba | Se suma título por título | Las cifras tienen origen |
-| Costos directos | Existen solo si hay ese proyecto | Muestran qué aporta cada uno |
-| Estructura | Se paga igual | Debe cubrirse con la suma de contribuciones |
-| Reserva | Cantidad apartada | Absorbe lo que no se pudo prever |
-| Revisión | Comparación periódica | Convierte el plan en aprendizaje |
+| Opción | Reserva temporal con pago | Permite desarrollar sin comprar todavía |
+| Cesión de adaptación | Autoriza transformar en otro medio | Define el control sobre la obra |
+| Autoría audiovisual | Varios creadores con reglas legales | Determina quién debe autorizar |
+| Personajes y marcas | Elementos con protección propia | Afectan juegos y productos |
+| Participación del autor | Aprobaciones y créditos | Protege el vínculo con la obra |
+| Plazos y reversión | Fechas y causas de salida | Evitan derechos dormidos |
 
 ## La idea, paso a paso
 
-### Qué es un presupuesto
+### Qué cambia al adaptar
 
-Un **presupuesto** es la traducción del plan a cifras para un periodo: qué se espera ingresar y gastar, por qué y cuándo. No es una predicción exacta ni una promesa. Es una hipótesis ordenada, con supuestos visibles, contra la que se mide lo que ocurre.
+Adaptar es transformar. Una novela que pasa a película deja de ser un texto: hay imágenes, voces, música, ritmo, cortes y personajes encarnados. La transformación exige autorización del titular del derecho correspondiente en la obra original y, además, dará lugar a nuevas obras con sus propios autores.
 
-Conviene distinguirlo de dos documentos cercanos. La **proyección de caja** muestra cuándo se mueve el dinero. El **estado de resultados** muestra lo que de hecho ocurrió en el periodo según la contabilidad. El presupuesto se prepara antes y se compara con ambos.
+El Convenio de Berna reconoce a los autores de obras literarias el derecho exclusivo de autorizar la adaptación y reproducción cinematográficas, la distribución de las obras así adaptadas y su representación o ejecución pública. La película resultante, por su parte, se protege como obra original, sin perjuicio de los derechos del autor de la obra adaptada.
 
-### De abajo hacia arriba
+De ahí se sigue una idea simple: en una adaptación nunca hay un solo permiso. Hay el permiso del libro, el de cada guionista, el de quien compone, el de intérpretes y productores, y cada uno tiene condiciones.
 
-Hay dos formas de presupuestar. **De arriba abajo** parte de una meta: queremos ingresar 100.000. **De abajo arriba** parte de los proyectos: este libro venderá tanto, este encargo paga tanto, y se suma. La primera puede ser útil para fijar ambición; la segunda es la que dice si hay algo que la sostenga.
+### Quién es autor de una obra audiovisual
 
-![Secuencia para construir el presupuesto: plan editorial, ingresos y costos por título, encargos, estructura, reserva y comprobación](../../../assets/diagramas/clases/37-09-1.svg)
+Las leyes resuelven la autoría audiovisual de maneras distintas. La española señala como autores al director o realizador, a los autores del argumento, de la adaptación, del guion y los diálogos, y a los de la música creada especialmente. La chilena dice que el derecho de autor de la obra cinematográfica corresponde a su productor, y que son autores las personas naturales que la realizan creativamente, presumiendo coautores, salvo prueba en contrario, a los autores del argumento, la adaptación, el guion, la música especialmente compuesta y el director; si la obra proviene de otra protegida, sus autores lo son también de la nueva. Berna deja que la ley del país donde se reclama determine los titulares.
 
-La secuencia muestra que el presupuesto empieza en el plan y termina en una comprobación. Si no cuadra, se vuelve al plan y se cambian títulos, fechas o gastos, no se infla el ingreso. Deja de valer en partidas sin proyecto, como los gastos generales, que se estiman a partir del historial o de contratos.
+**Consecuencia.** Preguntar «¿quién es el autor de la película?» no tiene una sola respuesta. Para ti, como autor del libro, importa lo que la ley y el contrato te reconozcan sobre la nueva obra.
 
-### Ingresos por fuente y por título
+### La presunción a favor del productor
 
-Cada línea de ingresos lleva tres cosas: el monto, el supuesto y el origen. Los ingresos de librería se calculan como ejemplares vendidos netos de devoluciones por neto por ejemplar. Los de venta directa, por ejemplares por precio. Los encargos, por contrato o propuesta. Los derechos, por licencias conocidas y una parte muy prudente de las posibles. Los fondos, solo los adjudicados como seguros y los postulados marcados aparte.
+Para que una película pueda explotarse sin pedir permiso a cada colaborador en cada venta, muchas leyes presumen que los autores ceden al productor derechos de explotación mediante el contrato de producción. La española presume cedidos en exclusiva al productor los derechos de reproducción, distribución y comunicación pública, y los de doblaje y subtitulado, con límites, por ejemplo la autorización expresa para ciertas explotaciones de las obras cinematográficas. La chilena indica que el contrato entre autores y productor importa la cesión de todos los derechos a favor de este, quien puede proyectar, emitir, reproducir, arrendar y transferir la obra, sin perjuicio de los derechos de los autores de obras utilizadas en ella.
 
-Para Arrayán: librerías 30.000, venta directa 10.000, encargos 26.000, derechos 3.000 y fondos 9.000. Total, 78.000. Anota que 9.000 de fondos y parte de los 26.000 de encargos todavía no están firmados. Si separas ingresos **seguros** (contratos firmados), **probables** (historial o propuestas avanzadas) y **posibles**, verás cuánto del presupuesto depende de cosas que aún no ocurrieron.
+Sobre la obra preexistente, la española tiene una regla especial: el contrato de transformación presume que el autor cede al productor los derechos de explotación en los términos del contrato de producción, pero salvo pacto en contrario conserva sus derechos a explotarla en edición gráfica y representación escénica, y puede disponer de ella para otra obra audiovisual a los quince años de haber puesto su aportación a disposición del productor.
 
-### Costos directos por título
+Fíjate en la lección: sin pacto, el efecto de la ley puede ser más amplio de lo que imaginas, y en unos países conserva tu derecho de teatro y de libro, mientras en otros depende de lo pactado. Escribe lo que quieres conservar.
 
-Los **costos directos** existen solo porque existe ese proyecto: preparación, impresión, logística, regalías. Para cada novedad, 3.000 de preparación y 2.000 de impresión. En el año, seis novedades suman 18.000 y 12.000.
+### La opción: reservar sin comprar
 
-Las regalías, 6.000, y la logística, 3.600, se reparten por título según ventas. Los costos de encargos, 11.000, van a cada encargo. Si sumas los directos, 30.000 de títulos, 11.000 de encargos, 6.000 de regalías y 3.600 de logística, obtienes 50.600.
+Una **opción** es un acuerdo por el que el titular concede a alguien, durante un periodo, el derecho exclusivo de decidir si adquiere los derechos de adaptación en condiciones previamente pactadas. A cambio paga una cantidad, a menudo pequeña en relación con la compra, que suele descontarse del precio final. Durante la opción, el titular no puede vender el derecho a otra persona.
 
-La diferencia entre ingresos y costos directos, 27.400 um, es la **contribución** total: lo que queda para sostener la estructura y la reserva.
+La opción existe porque desarrollar un proyecto cuesta: guion, presupuesto, fondos, socios. La productora no quiere gastar y descubrir que alguien más compró el libro. El titular no quiere vender de una vez algo que quizá nunca se produzca. La opción reparte ese riesgo.
 
-### Estructura
+**Ejemplo.** Una productora paga una suma por dieciocho meses de opción, con posibilidad de una prórroga de doce meses con un segundo pago, y si ejerce, paga un precio pactado el primer día de rodaje.
 
-Los **costos de estructura** se pagan aunque no salga ningún libro: sueldos, arriendo, servicios, contabilidad, herramientas. En Arrayán, 24.000 al año, 2.000 al mes. Conviene presupuestarlos por concepto, con los contratos vigentes y los aumentos previsibles. No olvides el tiempo de la dirección que no está pagado: si Inés cobra menos de lo que trabaja, anótalo como costo invisible que sostiene el proyecto.
+**Contraejemplo.** «La productora podrá usar la obra cuando consiga financiación», sin plazo ni pago. Eso no es una opción: es un bloqueo sin fecha.
 
-27.400 − 24.000 = 3.400 um. Es el resultado esperado antes de la reserva.
+![Ciclo de una opción desde la firma hasta que se ejerce, se prorroga o vence y los derechos vuelven a ofrecerse](../../../assets/diagramas/clases/37-09-2.svg)
 
-### La reserva de contingencia
+El ciclo muestra que una opción tiene cinco momentos y que todos terminan en ejercer o en recuperar. Sostiene que la fecha de vencimiento y la condición de prórroga son las cláusulas más importantes para el titular. Deja de valer si se piensa que todos los proyectos recorren el ciclo: muchos se abandonan antes y lo correcto es que expiren sin más.
 
-La **reserva de contingencia** es una cantidad apartada para lo que no se pudo prever: una imprenta más cara, una ventaja que no llega, una devolución mayor. No es un colchón para cubrir errores de planificación evidentes, ni una partida que se gasta porque está ahí.
+### Cómo se diseña una opción
 
-Para Arrayán, 3.000 um. Con ella, el resultado previsto baja a 400. Es un margen muy estrecho: cualquiera de los ingresos no firmados que falte lo convierte en pérdida. Ese es un hallazgo, y el presupuesto sirve para verlo.
+Un esquema útil tiene: partes y titularidad garantizada; obra exacta; derechos que se reservan para el comprador; duración de la opción; pago por la opción y si se imputa al precio; prórrogas con su precio y condiciones; forma de ejercicio, por escrito y con fecha; precio y calendario de pago de la compra; contrato de adaptación anexo o sus términos esenciales; créditos; aprobaciones; participación en ingresos; derechos reservados; reversión si no se produce; confidencialidad y resolución de conflictos.
 
-¿Cuánto reservar? No hay porcentaje universal. Puedes partir de la experiencia, medir cuánto se desviaron los costos en años anteriores o sumar los riesgos identificados por probabilidad y efecto. Justifica la cifra y fija quién autoriza su uso.
+Lo importante es que, el día en que se ejerce, no haya que negociar lo esencial. Una opción cuyo precio de compra «se acordará de buena fe» traslada la discusión al momento en que la productora ya invirtió y el autor ya esperó.
 
-### Distribuir por mes
+### Plazo y prórrogas
 
-El presupuesto anual no basta. Cada línea se sitúa en el mes en que ocurre el gasto o el ingreso, no necesariamente en que se paga. La caja hace el segundo movimiento. Si el presupuesto dice que se vende en noviembre y la distribuidora paga en febrero, el resultado y la caja discrepan, y eso es correcto.
+El plazo debe dar tiempo real para desarrollar, y no tanto que congele la obra. Las prórrogas deben ser pocas, tener un pago y una condición, por ejemplo avance demostrable. Cuenta desde cuándo corre y cómo se prueba el ejercicio.
 
-Arrayán concentra preparación e impresión entre febrero y octubre y los ingresos, al final del año. El presupuesto mensual muestra que la contribución se genera tarde y que la estructura corre pareja: el primer semestre aporta menos de lo que consume.
+**Decisión.** Escribe las fechas en tu calendario, con un aviso dos meses antes del vencimiento. Muchas opciones caducan sin que nadie lo note.
 
-### Presupuesto por título
+### El dinero: opción, compra y participación
 
-Cada título tiene su ficha de presupuesto: ingresos previstos, costos directos, contribución y peso en la estructura. Así puedes ver qué libros aportan, cuáles se sostienen por apoyo y cuáles restan. Un título con contribución negativa no es necesariamente malo si es de misión y está decidido, pero debe aparecer como tal.
+Hay tres momentos de pago. La **opción** compensa por reservar. El **precio de compra o licencia** se paga al ejercer, a menudo al inicio de la producción. La **participación** en resultados se paga según la explotación, sobre una base definida.
 
-**Ejemplo.** «Cuadernos del estero»: ingresos, 850 ejemplares netos a 5,40 = 4.590, más apoyo de 2.000, total 6.590. Costos: 3.000 de preparación, 2.000 de impresión, 850 × 1,20 = 1.020 de regalías y 340 de logística, total 6.360. Contribución: 230 um. Se sostiene por el apoyo.
+Las participaciones en «beneficios netos» suelen depender de definiciones contables que deducen muchos conceptos; en la práctica pueden no generar pagos. Si tu contrato habla de ellas, pide la definición completa, ejemplos y derecho a auditar. No asumas cifras de mercado sin fuente; varían mucho.
 
-### Costos que se repiten cada año sin mirar
+**Ejemplo.** Un contrato inventado ofrece una cantidad fija al ejercer y un porcentaje de los ingresos de venta a terceros, definidos como lo recibido menos impuestos y una comisión de distribución explícita. Aunque sea pequeño, es verificable.
 
-La estructura tiende a crecer por acumulación. Una herramienta que se suscribió para un proyecto sigue cobrando, un servicio se renueva solo, un espacio se mantiene por costumbre. Una vez al año conviene revisar cada gasto fijo y preguntar si sigue siendo necesario, si hay una alternativa o si conviene renegociar. No es recortar por recortar: es comprobar que cada gasto tiene una función.
+### Qué medios y qué alcance
 
-También conviene distinguir los gastos que construyen capacidad, como formar a una persona o mejorar los archivos de producción, de los que solo mantienen. Los primeros pueden no dar resultado este año y aun así ser decisiones sensatas. Anótalos aparte para poder defenderlos.
+Define si la cesión es para una película, una serie, teatro, radio, podcast o videojuego. ¿Una temporada o todas? ¿Secuelas, precuelas y derivados de la serie? ¿Qué territorios y por cuánto tiempo? ¿Exclusiva? Cada respuesta cambia el valor.
 
-### El presupuesto y la tentación de cumplir la meta
+Ofrece lo que se usa, no lo que se podría imaginar. Una productora de largometraje puede no necesitar la serie; si la pide, que pague por ella y con plazo para producirla.
 
-Cuando el total no cuadra, la forma más fácil de arreglarlo es subir las ventas esperadas. Cuesta nada en la hoja y mucho después.
+### Reservas del autor
 
-![Comparación entre ajustar el plan cuando la realidad cambia y modificar cifras para que coincidan con una meta deseada](../../../assets/diagramas/clases/37-09-3.svg)
+Los derechos que sueles reservar son la edición en libro y el ebook, el audiolibro, el teatro (si no es parte del acuerdo), la traducción literaria, las secuelas literarias y, a veces, los juegos o productos. También conservas los derechos morales según la ley. Escribe cada reserva de forma expresa: «quedan reservados» es mejor que no decir nada.
 
-La comparación opone dos reacciones ante el mismo número. Ajustar cambia el plan; maquillar cambia la esperanza. La diferencia se comprueba preguntando qué ocurrió en la realidad que justifique la nueva cifra. Deja de valer cuando de verdad aparece información nueva, como un pedido firmado, que justifica subirla.
+![Cuatro capas que se suman en una adaptación: la obra literaria, el guion, las aportaciones de producción y los derivados comerciales](../../../assets/diagramas/clases/37-09-3.svg)
 
-Para resistir la tentación, escribe los supuestos antes del total y no toques un supuesto sin anotar la razón. Que otra persona revise los supuestos sin ver el resultado final ayuda.
+El cuadro ordena las capas que se suman en un proyecto. Sostiene que cada capa puede tener titulares distintos y que autorizar el libro no autoriza el resto. Deja de valer como descripción legal de la autoría, que cambia por país.
 
-### Revisión trimestral
+### Personajes, nombres y mundos
 
-El presupuesto se revisa cada trimestre. No se reescribe de cero: se compara, se explica y se decide.
+Un personaje muy desarrollado, con rasgos, voz e historia, puede estar protegido como expresión de la obra; un nombre corto, por lo general, no. Las ilustraciones de un personaje son obras con su propio titular. Si el título o el nombre de la serie están registrados como marca, hay otra capa, que verás en Marcas, títulos y nombres. Antes de hablar de productos, revisa quién creó cada imagen y qué dice su contrato.
 
-![Ciclo trimestral: comparar previsto y real, explicar desviaciones, decidir, actualizar la proyección y volver a comparar](../../../assets/diagramas/clases/37-09-2.svg)
+**Ejemplo.** Una empresa de juegos quiere usar los retratos de la portada y la contraportada. El diseñador los hizo por encargo y nunca cedió derechos de productos. Primero hay que tratar con él.
 
-El ciclo muestra cuatro pasos que se repiten. Lo central es explicar antes de decidir: una desviación puede ser error de estimación, cambio de plan o azar, y cada una pide una respuesta distinta. El ciclo deja de ser suficiente ante una crisis, que exige revisar fuera de calendario.
+### Teatro
 
-Conviene conservar el **presupuesto original** sin tocar y crear una **proyección actualizada**. Comparar el original con la realidad enseña a estimar; comparar la proyección con la realidad ayuda a decidir lo que queda del año.
+Montar una obra requiere autorización para representar y, si se adapta, para transformar. Aunque sea en una sala comunitaria y sin ánimo de lucro, pide permiso: la pequeñez no convierte el uso en libre, aunque puede justificar una licencia modesta y con menos trámites. Define funciones, fechas, lugar, entradas, texto aprobado, crédito y grabación. Grabar la función es un uso distinto.
 
-### Desviaciones
+### Aprobaciones y créditos
 
-Una **desviación** es la diferencia entre lo previsto y lo ocurrido. Se expresa en dinero y, si ayuda, en porcentaje, y se interpreta según importe y causa. Fija de antemano qué desviación merece conversación, por ejemplo más del 10 % o de 500 um en una línea. Sin un umbral, todo parece igualmente urgente o nada lo parece.
+El autor puede pedir consulta o aprobación sobre guion, reparto o tono. Las productoras conceden con dificultad aprobaciones fuertes porque frenan la producción; una consulta con plazos y sin veto es más realista. El crédito «basada en la novela de» conviene definir: tamaño, lugar y materiales promocionales. El derecho de integridad, cuando exista, sigue en juego.
 
-**Ejemplo.** Las ventas del segundo trimestre por librería fueron 5.000 cuando se esperaban 5.000: sin desviación. La venta directa fue 1.300 frente a 1.900: −600, 32 %. Causa: se canceló una feria. Decisión: sumar dos presentaciones y bajar el supuesto del tercer trimestre.
+### Lo que la ley puede no hacer por ti
 
-### Si una novedad vende menos
+No supongas que el derecho moral te dará control sobre la adaptación. Toda adaptación cambia; lo que puede discutirse es la deformación que perjudique tu reputación según la ley aplicable. Si tienes líneas que no quieres que se crucen, escríbelas en el contrato.
 
-El presupuesto es la herramienta para recalcular. Si la novedad de abril vende 400 en lugar de 700, con 5,40 de neto y descontando regalías y logística, se pierden 300 × 3,80 = 1.140 um de contribución. ¿Cuánto queda para la siguiente? Con la reserva de 3.000, el colchón se reduce a 1.860. Decidir si bajar la tirada siguiente, posponer o buscar apoyo es la discusión que el presupuesto permite a tiempo.
+### Intérpretes, música y producción
 
-### Presupuesto de una casa nueva o sin historial
+Una adaptación usa interpretaciones y música que tienen derechos propios, conexos o de autor. El autor del libro no los controla. Pero sí puede importarle saber si la música original del guion se licenciará, porque afecta a su distribución.
 
-Sin años anteriores, casi todo es supuesto. Usa cotizaciones reales para costos, escenarios amplios para ventas y una reserva mayor. Marca cada cifra con su grado de certeza. El primer año sirve sobre todo para aprender; el presupuesto del segundo debe apoyarse en lo que ocurrió.
+### Valorar un derecho aún no explotado
 
-### Escribir un supuesto que se pueda comprobar
+¿Cuánto vale la opción de una novela poco conocida? Depende del interés, del comprador, de la estrategia y del alcance. Pide referencias a tu asociación o agente, pero no confíes en cifras sueltas. Valora también lo no monetario: visibilidad, control, plazo y posibilidad de recuperar.
 
-Un supuesto útil nombra la cantidad, su origen y cómo se sabrá si fue cierto. «Se venderán bien los libros» no es un supuesto; «el ensayo venderá 850 ejemplares en doce meses, 650 por librerías y 200 directos, según las ventas del título comparable de la casa» sí lo es. Al cabo de tres meses puedes contar cuántos van y preguntar si el ritmo permite llegar.
+### Reversión y abandono
 
-Conviene anotar para cada uno un grado de confianza y lo que ocurre si falla. Algunos pesan mucho y otros casi nada. El precio de imprenta de una cotización vigente es bastante firme; la fecha en que un cliente institucional apruebe un presupuesto lo es mucho menos, aunque se repita cada año. Ordena los supuestos por efecto y revisa con más frecuencia los primeros.
+Prevé qué pasa si la opción vence, si se ejerce pero no se produce en un plazo, si la productora quiebra o cede su contrato, y qué materiales desarrollados (guiones, diseños) se entregan o se licencian. Si el guion desarrollado queda en manos de la productora, puede impedir una nueva adaptación.
 
-No escondas supuestos dentro de las fórmulas. Si una celda multiplica por 0,8 sin decir que es el porcentaje vendido, nadie sabrá cambiarlo y el presupuesto dejará de ser discutible.
+### La carta de intención y el acuerdo verbal
 
-### Ingresos que dependen de otros
+Una carta de intención puede ser solo orientativa o contener obligaciones vinculantes, según su redacción y la ley. No firmes asumiendo que es informal. Pregunta: ¿es vinculante?, ¿qué concede?, ¿cuánto dura?
 
-Algunos ingresos dependen de decisiones ajenas. Un encargo depende del presupuesto de la institución y de sus autoridades. Un fondo depende de la evaluación de una comisión. Una venta de derechos depende de que otra editorial quiera el libro. No son menos reales, pero su calendario y probabilidad son distintos.
+### El recorrido completo de una adaptación
 
-Para estos casos, muestra dos cifras: con el ingreso y sin él. Si el resultado cambia de signo, escribe qué harás si no llega y en qué fecha límite lo sabrás. En Arrayán, la respuesta del fondo llega a fines de marzo; antes de esa fecha no se firma la traducción. Un presupuesto honesto marca estas puertas y no deja que un gasto dependiente avance sin ellas.
+![Secuencia de seis etapas desde que una productora muestra interés hasta que la obra audiovisual se explota, con los derechos que se activan](../../../assets/diagramas/clases/37-09-1.svg)
 
-### Costos variables y el volumen
+El recorrido muestra seis etapas desde el primer interés hasta la explotación. Sostiene que entre la primera llamada y el estreno hay varios momentos en que el proyecto puede detenerse, y que cada uno necesita una respuesta escrita sobre qué pasa con los derechos. Deja de valer como calendario: los proyectos pueden estar años en desarrollo, volver a una etapa anterior o cambiar de productora a mitad de camino.
 
-Las regalías y la logística cambian con las ventas. Si presupuestas 6.000 um de regalías con 850 ejemplares del ensayo y 700 de otros títulos, y las ventas bajan, las regalías bajan también, pero no los fijos de título. Por eso una caída de ventas no reduce los costos en la misma proporción: la contribución cae más rápido que los ingresos.
+Verifica primero. Antes de contestar con entusiasmo, comprueba que tienes el derecho que vas a ofrecer: relee el contrato de edición, las adendas y los contratos con agentes. Si la editorial conserva el audiovisual o una participación, involúcrala. Lo peor que puede pasarle a una negociación es descubrir en la cuarta reunión que el derecho no era tuyo.
 
-Calcula el presupuesto en tres volúmenes. Con el 80 % de las ventas por librería, Arrayán pierde 6.000 um de ingresos, ahorra quizá 700 en regalías y logística y ve su resultado caer unos 5.300 um: de 400 a −4.900. Esa cuenta dice cuánto margen real hay. La reserva de 3.000 no cubre una caída de ese tamaño, y por eso la casa necesita otras medidas, como posponer una novedad o aumentar encargos.
+Luego piensa en quién hará qué. Una productora pequeña puede tener mucho interés y poca capacidad de financiar. Pregunta por proyectos anteriores, socios y plazos. No es desconfianza, es información necesaria para decidir cuánto tiempo le darás.
 
-### Estructura: los costos que nadie presupuesta
+### La preparación del material para una productora
 
-Algunas partidas faltan en los presupuestos de primera vez. La renovación de equipos cada cierto número de años. Las licencias de programas. El seguro. La asesoría contable y legal. La formación. Las vacaciones y los reemplazos. Los impuestos y contribuciones sobre las remuneraciones. Las ferias cuya inscripción se paga con meses de antelación.
+Quien evalúa una adaptación no siempre lee el libro entero al principio. Ayuda un documento breve: sinopsis, personajes, temas, tono, público y lo que la historia ofrece a la pantalla. No inventes comparaciones de mercado ni cifras. Indica qué derechos están disponibles y cuáles no, con la fecha en que lo verificaste.
 
-Una técnica sencilla es revisar los extractos del año anterior y buscar todo lo que se pagó una sola vez y volverá. Otra es preguntar a quien lleva la contabilidad qué pagos no se ven en la operación diaria. Lo que aparezca en la revisión y no estaba, anótalo con su monto y mes.
+Evita enviar el manuscrito inédito sin acuerdo previo. Si la obra no se ha publicado, el derecho de divulgación y la confidencialidad importan más. Un acuerdo de confidencialidad sencillo, con fecha y alcance, puede ser razonable, aunque no sustituye el registro de tus borradores.
 
-### El presupuesto como acuerdo de equipo
+**Ejemplo.** Loreto envía la novela ya publicada y una ficha de dos páginas. No envía su borrador de la segunda parte, porque no está en la opción.
 
-Si solo una persona conoce las cifras, el presupuesto se convierte en una autorización para decir que no sin explicar. Cuando el equipo participa, entiende por qué hay seis libros y no nueve, qué decisiones dependen de un fondo y qué pasa con la reserva. Eso no significa que todo se vote; significa que las restricciones son visibles.
+### Derechos sobre lo que se desarrolla
 
-Acuerda también quién puede autorizar qué. Por ejemplo, un cambio de imprenta dentro del monto previsto lo decide producción; un gasto que excede la línea en más de un umbral requiere a la dirección; el uso de la reserva, una razón escrita. Esos límites pequeños evitan la sorpresa de diciembre.
+Durante la opción la productora puede encargar guiones, diseños y materiales de presentación. ¿De quién son? En principio, de quienes los creen y de quien los contrate según sus acuerdos. Si la opción expira, ¿puede el autor usar esas ideas? En general, no puede tomar la expresión ajena, pero sí seguir usando su propia obra. Si otra productora compra después, podría toparse con un guion anterior.
 
-### Cómo presentar el presupuesto a un financista
+Por eso se pacta que, al vencer, los materiales se entreguen, se licencien al titular por un precio o se destruyan. Al menos, que la productora no pueda usarlos para otra adaptación sin permiso. Decide antes de que exista el material, porque después hay dinero invertido y menos voluntad.
 
-Quien pone dinero quiere entender cuatro cosas: qué se hará, cuánto cuesta, de dónde viene el dinero y qué riesgos hay. Presenta una página con el resumen, la tabla y los supuestos principales, y detalle aparte. No ocultes la dependencia de ingresos sin firma: dila y explica el plan de respaldo. Un financista que descubre un riesgo que no se le contó confía menos que uno que lo ve escrito.
+### Las garantías que pide la producción
 
-No uses cifras que no puedas defender. Si te piden que las proyecciones «se vean mejor», muestra el escenario optimista rotulado como tal, al lado del probable y del prudente, y no reemplaces uno por otro.
+Un productor suele pedir al autor que garantice titularidad, originalidad y que la obra no infringe derechos ni difama a personas reales. En una adaptación, los reclamos se multiplican: una cara conocida, una historia familiar, un lugar identificable. Revisa las garantías con cuidado, limita tu responsabilidad y declara lo que sabes. Si tu novela se inspira en personas reales, dilo antes, no cuando llega el reclamo. La clase Derecho a la información, difamación y privacidad aporta una lista de verificación.
 
-### El cierre del año
+**Contraejemplo.** Garantizar sin reservas que «ningún hecho ni personaje puede relacionarse con nadie» cuando la historia cuenta lo que pasó en tu calle.
 
-Al terminar el año, compara el presupuesto original con lo que ocurrió, línea por línea, y escribe tres cosas que aprendiste. Las cifras de ese cierre serán la base del año siguiente: horas reales por libro, tasa real de devoluciones, costo real de impresión por tirada, proporción de ingresos que efectivamente llegó de lo probable. Con dos o tres años de registros, tus supuestos dejan de ser conjeturas generales y pasan a ser datos propios.
+### El contrato de adaptación que se activa
 
-No uses el cierre para buscar culpables. Si una persona teme explicar una desviación, la ocultará, y la siguiente estimación será peor. Pide la causa con curiosidad y decide qué cambiar.
+Cuando la opción se ejerce, entra en vigor el contrato de compra o licencia. Debería estar anexo a la opción, con los términos esenciales ya resueltos: medios, territorios, duración, derechos cedidos o licenciados, exclusividad, aprobaciones, créditos, pagos y reparto, secuelas, auditoría, incumplimiento y reversión. Si el contrato anexo no existe, la opción te deja atado y sin saber a qué.
 
-### Presupuesto por proyecto y presupuesto de caja juntos
+Algunos contratos audiovisuales usan cesiones amplias y largas porque el comprador necesita explotar la película durante mucho tiempo. No es por fuerza abusivo, pero sí exige compensación y reservas claras. Negocia qué pasa si el proyecto queda sin explotar.
 
-Coloca en la misma hoja, en pestañas separadas, el presupuesto por título y la proyección de caja. Enlaza las fórmulas para que un cambio de fecha de publicación mueva la preparación, la imprenta y los cobros. Cuando las dos están desconectadas, alguien actualiza una y olvida la otra, y el presupuesto dice que hay resultado mientras la caja no tiene fondos en septiembre.
+### Secuelas, precuelas y mundo
 
-### Presupuesto y decisiones durante el año
+Una película de éxito genera pedidos de continuación. ¿Puede la productora escribir una secuela con tus personajes? Si no lo previste, discutirás bajo presión. Define si el derecho de secuela está incluido, con qué pago, qué aprobaciones y si tu propia secuela literaria sigue libre. Muchos autores quieren poder seguir escribiendo sobre sus personajes: reserva ese derecho expresamente.
 
-El presupuesto no termina cuando se aprueba. Cada propuesta nueva se compara con él. Llega una invitación a una feria en otra región: ¿está prevista?, ¿cuánto cuesta en total, incluidos transporte, estadía y ejemplares?, ¿qué ventas la justificarían?, ¿de qué línea sale si no estaba? Responder esas preguntas en la hoja evita que la suma de pequeñas aprobaciones gaste la reserva sin que nadie lo decidiera.
+**Ejemplo.** «Quedan reservadas al autor las obras literarias nuevas con los mismos personajes; la productora tendrá derecho preferente a adaptar esas obras durante un periodo determinado». **Contraejemplo.** Ceder «todos los personajes y sus desarrollos», que puede impedirte escribir la segunda novela.
 
-Una regla útil es que toda decisión no presupuestada tenga una contrapartida: algo que se deja de hacer, un ingreso adicional que se puede documentar o un uso autorizado de la reserva con su razón. No significa que la casa no pueda cambiar de idea. Significa que el cambio se ve.
+### La participación del autor en el proyecto
 
-### El costo del dinero
+Algunos autores quieren escribir el guion o asesorar. Es otra relación, con su contrato, pago y titularidad propios. No la des por incluida en la opción. Si eres asesor, define horas, honorarios y crédito; si escribes guion, qué pasa si reescriben tu versión y cómo se acredita.
 
-Si la casa financia parte del año con un préstamo o una línea de crédito, los intereses y comisiones son un gasto que debe figurar. En la hoja de Arrayán, con la línea supuesta de la clase de flujo de caja, los 400 um de intereses y comisiones por año reducirían el resultado previsto de 400 a cero. No es un detalle: muestra que el financiamiento del valle de septiembre consume todo el margen.
+Recuerda que escribir un guion no garantiza control sobre el resultado. La presunción a favor del productor, según la ley, puede asignarle la explotación; el crédito y la remuneración se deben pactar.
 
-Esa cuenta orienta decisiones. Puede convenir pedir cuotas a la imprenta, adelantar un cobro o posponer un título si cuesta menos que el interés. También puede convenir aceptar el interés si el proyecto lo paga con holgura. La comparación solo es posible si el costo aparece en el presupuesto y no escondido en la cuenta bancaria.
+### La negativa también es una respuesta
 
-### Lo que no cabe en una línea
+No todo proyecto merece una opción. Si la productora no puede explicar cómo desarrollará el libro, pide un precio simbólico por un plazo largo o exige todos los medios, decir que no puede proteger más que un sí. La obra sigue libre para una propuesta mejor.
 
-Algunas cosas importantes no tienen precio fácil. La relación con una librería que acepta presentar a una autora, el aprendizaje de un corrector nuevo, el tiempo de Inés para leer manuscritos sin urgencia. No las inventes como ingresos, pero tampoco las borres. Si el presupuesto elimina por completo el tiempo de lectura porque no factura, la casa deja de tener materia para los años siguientes.
+### Cómo leer un documento de tres páginas
 
-Puedes anotarlas como compromisos no monetarios, con horas. Así, cuando alguien proponga sumar un encargo, se verá que no solo entra dinero: también salen las horas que se habían reservado para otra cosa.
+Muchos proyectos empiezan con un documento corto. Antes de firmarlo, subraya cada verbo que comprometa al autor: reservar, conceder, ceder, no ofrecer, entregar, autorizar. Para cada uno busca tres datos: cuánto dura, qué recibe el autor y cómo termina. Si alguno falta, es una pregunta.
 
-### Cómo explicar el resultado sin asustar ni tranquilizar de más
+Mira además las remisiones: «en los términos habituales», «según contrato definitivo» o «conforme a la práctica». Si lo definitivo no existe, ese documento puede estar dejando los puntos principales para después mientras ya te ata. Verifica también si dice que no es vinculante, salvo ciertas cláusulas, y cuáles son. La confidencialidad y la exclusividad suelen ser vinculantes aunque el resto no lo sea.
 
-Un resultado previsto de 400 um sobre 78.000 es un margen de medio punto porcentual. Dicho así puede parecer alarmante; dicho como «cerramos en positivo» suena tranquilo. Ninguna de las dos frases basta. Di ambas cosas: el plan cierra en positivo con los supuestos actuales, y depende de fondos y un encargo sin firmar, de modo que una sola falla lo lleva a pérdida. Añade la medida que tienes preparada y la fecha en que sabrás si la necesitas.
+**Ejemplo.** Una carta dice que no es vinculante «salvo las cláusulas cuatro y cinco», que imponen exclusividad y confidencialidad. Si firmas, no puedes hablar con otra productora durante el periodo aunque lo demás se caiga.
 
-Esa franqueza cuesta un poco la primera vez y ahorra mucho después. Las personas que toman decisiones contigo pueden aportar ideas si ven la fragilidad; no pueden ayudar si se enteran en noviembre.
+**Contraejemplo.** Firmar porque «solo es una carta» sin haber leído la exclusividad.
 
-### Señales de que el presupuesto no sirve
+### Radio, pódcast y formatos sonoros
 
-Un presupuesto que nadie consulta, que se actualiza una vez al año, que siempre se cumple exactamente o que nunca se cumple merece atención. El que se cumple exacto puede estar ajustado a posteriori. El que nunca se cumple tiene supuestos mal fundados. El que nadie abre quizá es demasiado complejo: simplifica hasta que las personas que toman decisiones puedan leerlo en cinco minutos.
+No todo lo audiovisual es imagen. Un radioteatro o un pódcast de ficción basado en tu novela es una adaptación sonora, con guion, intérpretes y grabación. Puede confundirse con el audiolibro, que es la lectura del texto, pero no es lo mismo: la adaptación corta, dramatiza y añade. Si ya cediste el audiolibro, revisa si ese contrato incluye versiones dramatizadas. Si no lo aclara, pregúntalo antes de firmar la segunda cosa.
 
-### El presupuesto de un título de misión
+El contrato debe decir cuántos episodios, en qué plataformas, por cuánto tiempo, si la música es original o licenciada, quién conserva la grabación y si puede convertirse luego en otra adaptación.
 
-Cuando un título no cubre sus costos, el presupuesto debe decirlo con su propia línea y no diluirlo en el total. Escribe cuánto se espera perder, qué lo compensa y quién lo aprobó. Si el ensayo sobre tejedoras exige 3.000 um de apoyo que aún no está, el presupuesto debe mostrar dos versiones, con fondo y sin fondo, y la regla para seguir adelante.
+### Videojuegos y experiencias interactivas
 
-Esa transparencia protege al proyecto. Cuando los números se ajustan, lo primero que se cancela suele ser lo que no tiene voz en la hoja. Un título de misión escrito, con su costo y su justificación, se puede defender con argumentos; uno escondido se sacrifica sin discusión o, peor, sigue gastando sin que nadie sepa cuánto.
+Los juegos permiten que el usuario decida. El guion se ramifica, los personajes hacen cosas que no estaban en el libro y las actualizaciones cambian el contenido después del lanzamiento. Las aprobaciones previstas para una película no encajan bien. Define un documento de mundo o de estilo que fije los límites: qué pueden hacer los personajes, qué temas no se tocan, cómo se acredita el origen. Acuerda revisiones por hitos.
 
-### Ajustar por cambios de precios
+Define además qué pasa con el juego si la empresa deja de darle soporte. Un título que desaparece de las tiendas no libera automáticamente tus derechos.
 
-Durante el año pueden subir el papel, la energía, los honorarios o el tipo de cambio. El presupuesto original no se corrige retroactivamente, pero la proyección actualizada sí. Cuando una cotización vence, pide otra y anota la diferencia en la línea correspondiente. Si el aumento es general, evalúa si requiere cambiar precio de venta, tirada o calendario, y con qué efecto en las ventas.
+### Edades, público y sensibilidad
 
-Para presupuestar el año siguiente, usa como base los costos reales más recientes y un margen de variación explícito, no una cifra inventada de inflación. Las estadísticas oficiales de precios de tu país pueden orientar, con fecha.
+Una adaptación puede dirigirse a un público distinto del libro. Un relato duro puede convertirse en una serie juvenil, o uno infantil en una pieza para adultos. Si te importa, escríbelo: clasificación de público, temas excluidos, consulta sobre cambios de tono. No es censura, es acordar de antemano qué obra se está haciendo.
 
-### Cuánto detalle hace falta
+Cuida también los datos personales cuando la adaptación usa a personas reales, y avisa a quienes aparecen si es apropiado.
 
-El detalle adecuado depende del tamaño de la casa y de las decisiones que se toman. Para un equipo de dos personas, una línea por título y una docena de gastos de estructura suelen bastar; desglosar el papel por gramaje o las reuniones por hora produce una hoja que nadie mantiene. Para un proyecto con un fondo, en cambio, el financista puede exigir un desglose por partida, y conviene construirlo desde el inicio para no rehacerlo al rendir cuentas.
+### El dinero que no llega
 
-Una prueba práctica: cada línea debe poder cambiar una decisión. Si una cifra nunca haría que hicieras algo distinto, agrúpala con otras. Si una línea agrupada esconde un riesgo, como «otros gastos» de 6.000 um, ábrela.
+Muchas opciones no se ejercen y muchos contratos ejercidos no llegan a producirse. Planifica tus finanzas sin contar con la compra. El pago de la opción es el ingreso probable; el resto es posibilidad. Si has aceptado un precio bajo por la opción a cambio de un precio alto de compra, revisa cuánto tiempo estarás atado por una posibilidad.
 
-### Presupuestar la promoción
+**Ejemplo.** Una autora acepta una opción corta, sin prórroga, con un pago modesto. Cuando vence, la obra está libre y ella tiene además una ficha de adaptación más clara para la siguiente conversación.
 
-La promoción suele ser la línea que se improvisa. Se decide cuando el libro ya está en imprenta, y entonces cualquier gasto parece urgente. Presupuéstala por título desde la ficha: presentaciones, envíos a prensa, materiales, inscripción en ferias y el tiempo de quien coordina. Decide también qué se hará si el libro no responde en las primeras semanas, para no gastar más solo porque cuesta aceptar el resultado. Una promoción pequeña y prevista vale más que una grande decidida en el último momento, porque se puede medir contra lo que se esperaba de ella.
+### Los acuerdos con quienes aportaron imágenes y música
 
-Un buen cierre de esta práctica es escribir las tres decisiones que el presupuesto obliga a tomar antes de una fecha concreta. En el caso de Arrayán serían la traducción según el fondo, la sexta novedad según los encargos y el uso de la reserva si la imprenta sube sus precios. Cada una con quién decide y qué dato espera.
+Si el libro lleva ilustraciones o partituras que la productora quiere usar, anota quién puede autorizarlas y en qué condiciones. Acuerda quién negocia y paga esas licencias. Una adaptación que incluye una canción citada en la novela necesita permiso para usarla en pantalla, distinto del que tuviste para imprimirla. Ese permiso no viaja solo.
+
+### Llevar un registro de conversaciones
+
+Las conversaciones sobre adaptaciones duran meses y cambian de interlocutor. Anota fecha, persona, propuesta y respuesta. Si luego hay dudas sobre qué se ofreció, tendrás huellas. Si firmaste confidencialidad, respétala al anotar y al compartir.
+
+### Cuando la editorial participa
+
+En muchos contratos de edición la editorial conserva la gestión de los derechos audiovisuales, o una parte de sus ingresos. Entonces quien negocia puede no ser el autor, o no solo. Antes de responder a una productora, confirma quién tiene la facultad de firmar y qué reparto se pactó. Si es la editorial, pide que te consulte, que te informe de cada oferta y que las aprobaciones que te importan figuren en el contrato que ella firme, porque el comprador no estará obligado por promesas que solo te hicieron a ti.
+
+Si la editorial no tiene capacidad o interés en vender el audiovisual, es un buen momento para pedir la devolución de ese derecho, con las piezas de la cláusula de reversión que ya conoces. Un derecho audiovisual bloqueado por una editorial que no lo gestiona es una oportunidad que nadie aprovecha.
+
+**Ejemplo.** «La editorial gestionará las ofertas audiovisuales, informará cada semestre y no firmará sin consulta previa del autor; si en tres años no hay oferta, el derecho revierte». Las cifras son inventadas; la estructura sirve.
+
+### Explicar la decisión a quien se ilusiona
+
+Cuando llega un interés audiovisual, el autor suele querer contarlo antes de que exista nada. Conviene esperar. Anunciar un proyecto que luego vence genera expectativas en lectores y puede contrariar cláusulas de confidencialidad. Comunica lo que esté firmado y con lo que la otra parte autorice.
+
+Con tu entorno, traduce la opción en palabras claras: «reservaron la posibilidad de decidir si la compran». Esa frase evita que nadie piense que ya hay película.
+
+### Una pregunta que ordena la negociación
+
+Cuando dudes, vuelve a una sola pregunta: si este proyecto no se hace nunca, ¿en qué situación quedo? Si la respuesta es que recuperas tu obra entera, en una fecha conocida, con el dinero ya recibido y sin materiales que te bloqueen, el acuerdo resiste el peor caso. Si no puedes responder, todavía falta una cláusula. El mejor caso, el del estreno y los aplausos, ya se cuida solo con entusiasmo; el otro necesita papel, fechas y una persona encargada de mirarlas.
+
+### Cuando la historia es de no ficción
+
+Un libro de no ficción también puede interesar a una productora, pero la opción recae sobre tu expresión, no sobre los hechos. Otra persona podrá contar los mismos sucesos a partir de sus propias fuentes, y conviene que la productora lo sepa. Lo que ofreces es tu investigación ordenada, tu estructura, tus entrevistas y tu mirada. Si hay testimonios de personas vivas, revisa qué autorizaron cuando hablaron contigo: aceptar un libro no es aceptar una dramatización de su vida.
+
+**Ejemplo.** Una cronista pide a sus entrevistados una nueva autorización antes de ofrecer su libro para una serie, y explica que habrá escenas recreadas y diálogos inventados.
+
+Acuerda también qué ocurre si una de esas personas cambia de opinión durante el desarrollo, y quién conversará con ella. Resolverlo antes evita que un proyecto avanzado se detenga de golpe y que una relación construida con confianza termine mal.
 
 ## Ejemplo guiado
 
-### Caso 1: el presupuesto de Arrayán
+### Caso: las tres peticiones de Loreto
 
-El caso es ficticio. Inés y Tomás construyen la hoja.
+Todo es ficticio; el texto no es modelo.
 
-**Paso 1, plan.** Seis novedades, tres encargos, ventas de fondo.
+**La productora.** La carta dice: «La Autora reserva a la Productora en exclusiva la posibilidad de adaptar la novela mientras se busque financiamiento». Comentario: sin plazo, sin pago, sin definir medios. Loreto propone un esquema:
 
-**Paso 2, ingresos.** Cinco líneas, total 78.000, con etiqueta seguro, probable o posible. Resultado: 40.000 seguros o con historial, 29.000 probables, 9.000 posibles (los fondos).
+> «1. Opción exclusiva por dieciocho meses para producir un largometraje. 2. Pago de opción a la firma, imputable al precio. 3. Una prórroga de doce meses, con segundo pago y guion entregado. 4. Ejercicio por escrito antes del vencimiento; el precio se paga al inicio del rodaje. 5. Crédito "basada en la novela de Loreto Fernández". 6. Consulta del guion en dos versiones, con diez días para observar. 7. Quedan reservados libro, ebook, audio, teatro, traducción y productos. 8. Si no se rueda en tres años desde el ejercicio, los derechos revierten».
 
-**Paso 3, costos directos.** 50.600.
+Cada cifra temporal es inventada y debe negociarse.
 
-**Paso 4, estructura.** 24.000.
+**El teatro.** Como la carta reserva teatro, puede autorizar al grupo: licencia no exclusiva para una temporada en una sala determinada, versión aprobada, crédito y sin grabación para difusión.
 
-**Paso 5, reserva.** 3.000.
+**El juego de mesa.** Los personajes incluyen dibujos de la portada. Loreto responde que necesita confirmar con el diseñador y con la productora si la opción que negocia afecta productos; en la propuesta deja los productos reservados.
 
-| Línea | um |
-| --- | --- |
-| Ingresos | 78.000 |
-| Preparación de títulos | −18.000 |
-| Impresión | −12.000 |
-| Regalías | −6.000 |
-| Logística | −3.600 |
-| Encargos | −11.000 |
-| Estructura | −24.000 |
-| Reserva | −3.000 |
-| Resultado previsto | 400 |
+| Petición | Qué se concede | Qué se reserva | Pendiente |
+| --- | --- | --- | --- |
+| Productora | Opción de largometraje | Libro, audio, teatro, productos | Precio de compra |
+| Teatro | Licencia no exclusiva | Todo lo demás | Texto aprobado |
+| Juego | Nada todavía | Productos | Derechos del diseñador |
 
-**Paso 6, comprobar.** Sin los fondos, el resultado sería −8.600. Sin un encargo de 12.000 con 5.000 de costos, −6.600. Inés anota dos decisiones condicionadas: la traducción solo se produce con fondo adjudicado, y la sexta novedad se confirma en mayo.
+### Caso 2: la segunda versión de la carta
 
-**Antes y después.** Antes: «queremos publicar ocho libros». Después: «con seis y los supuestos actuales, el resultado es de 400 um, y depende de fondos y un encargo sin firmar».
+La productora responde con un cambio. Acepta el plazo de dieciocho meses, pero pide «todos los medios conocidos y por conocer, incluidas las secuelas», a cambio del mismo pago inicial. Loreto contesta, con texto inventado:
 
-### Caso 2: la revisión de junio
+> «Puedo incluir la serie de ocho episodios como segundo medio, con un precio aparte y plazo propio para producirla. No incluyo secuelas literarias, audio ni productos. Si quieren la película y la serie, propongo que la opción sobre la serie venza a los doce meses si no hay guion».
 
-Al 30 de junio, los ingresos reales son 22.900 contra 29.700 previstos para el semestre. La tabla muestra que la mayor diferencia es un encargo que se firmó tarde: 5.600 que pasan a agosto. No es pérdida, es calendario. Pero las librerías vendieron 1.200 menos y la imprenta costó 400 más. Tomás separa las tres causas. El encargo se mueve en la proyección; para las librerías, baja en un 10 % el supuesto del segundo semestre, que era de 16.000, es decir, 1.600 menos; el sobrecosto de imprenta se carga a la reserva, que ya estaba descontada del resultado. Con esos cambios, el resultado previsto pasa de 400 a −2.400 um. Inés decide posponer una novedad de octubre a febrero, lo que ahorra 5.000 este año, a costa de ingresos posteriores. La razón queda escrita.
-
-### Caso 3: el fondo no llega
-
-A fines de marzo, la comisión no adjudica el fondo de traducción, que en la hoja representaba 4.500 de los 9.000 previstos. Inés no corrige la cifra con otra esperanza. Abre la regla escrita: sin fondo, no hay traducción. Quita sus costos de preparación e impresión, 5.000 um, y sus ingresos previstos de librería, unos 3.200 um, sus regalías y logística, unas 700.
-
-El efecto neto, respecto del presupuesto, es: se pierden 4.500 del fondo y 3.200 de ventas, se ahorran 5.700 en costos. El resultado previsto pasa de 400 a −1.600. Inés decide posponer un gasto de estructura no urgente, de 800, y sumar un encargo pequeño en conversación, que anota como probable sin contarlo como seguro. La cifra que presenta es −1.600, con las dos medidas y sus fechas. Así, en junio, cuando se pregunte por el encargo, nadie creerá que ya estaba en el presupuesto.
+Antes de este intercambio, Loreto habría aceptado o rechazado todo. Observa la técnica: no rechaza en bloque, divide el pedido en partes, pone precio y plazo a cada una y protege lo que quiere seguir haciendo. La productora puede aceptar la película sola, que era lo que de verdad pensaba producir. La respuesta sigue siendo una propuesta: cada cifra es inventada y el texto final debe revisarlo un especialista.
 
 ## Práctica
 
-### Taller: presupuesto anual con revisión
+### Taller: esquema de opción
 
-**Materiales.** Tus hojas de plan, costos, reparto y caja; una hoja de cálculo.
+**Materiales.** Una obra real o simulada, el inventario de subsidiarios, la ley de tu país.
 
-**Tiempo.** Unos 150 minutos.
+**Tiempo.** 100 minutos.
 
-1. **Plan (15 min).** Lista títulos y encargos con fechas.
-2. **Ingresos (30 min).** Por fuente, título y mes, con etiqueta de certeza y supuesto.
-3. **Costos directos (30 min).** Preparación, impresión, logística, regalías y encargos.
-4. **Estructura y reserva (15 min).** Detalle y justificación.
-5. **Comprobación (20 min).** Resultado, sensibilidad a la pérdida de una fuente.
-6. **Revisión simulada (40 min).** Inventa resultados del segundo trimestre, calcula desviaciones y decide.
+1. **Verificación (20 min).** Quién tiene cada derecho de adaptación.
+2. **Alcance (15 min).** Medios, territorios, plazo, exclusividad.
+3. **Dinero (20 min).** Opción, prórroga, compra, participación y su base.
+4. **Reservas (15 min).** Lista expresa.
+5. **Salida (15 min).** Vencimiento, abandono, quiebra.
+6. **Preguntas (15 min).** Lo que llevarías al abogado.
 
-**Entregables.** `presupuesto.csv`, `presupuesto-supuestos.md` y `revision-t2.md`.
+**Entregables.** `esquema-opcion.md`.
 
-### Comprobación cruzada
-
-Verifica que los ingresos y costos del presupuesto coinciden con los de las fichas de cada título y que la suma mensual iguala la anual. Las discrepancias indican una cifra escrita a mano.
-
-Antes de entregar, pide a una persona que no haya construido la hoja que la recorra contigo. Que te pregunte de dónde sale una cifra cualquiera, al azar. Si tienes que buscar la respuesta en tu memoria y no en el archivo de supuestos, ese archivo está incompleto. Que cambie una fecha de publicación y observe cuántas líneas se mueven: si no se mueve ninguna, la hoja no está conectada al plan. Esa prueba toma poco tiempo y muestra los huecos que más tarde costarían dinero.
-
-Revisa también que ninguna cifra del presupuesto aparezca solo en la memoria de alguien. Si un monto viene de una conversación, anota con quién, cuándo y qué condiciones se mencionaron, y pide confirmación escrita antes de que de él dependa un gasto. Ese hábito cuesta poco y convierte los acuerdos en algo que se puede comprobar.
+Antes de cerrar, haz una prueba de fuego: simula que han pasado veinte meses, no hay respuesta de la productora y otra quiere la obra. Según tu esquema, qué puedes hacer el primer día, qué carta envías y qué materiales conservas. Si la respuesta no está en el documento, añádela.
 
 ## Ejercicios
 
-### 1. Contribución
+### 1. Opción o cesión
 
-Ingresos 50.000, directos 32.000, estructura 15.000. ¿Resultado antes de reserva?
+Clasifica: (a) «reserva por doce meses con pago»; (b) «cede a perpetuidad para cine y televisión»; (c) «podrá usar cuando quiera».
 
-**Criterio:** dos pasos. **Solución comentada:** contribución 18.000; resultado 3.000.
+**Criterio:** justifica con plazo y transferencia. **Solución:** (a) opción; (b) cesión amplia; (c) ni siquiera define una opción válida para el titular.
 
-### 2. Reserva
+### 2. Reservas
 
-Con el resultado anterior, propone reserva de 2.000 y justifícala.
+Escribe la cláusula de reservas de un libro ilustrado.
 
-**Criterio:** nombra riesgos. **Pista:** imprenta, devoluciones o atraso de un cliente.
+**Criterio:** menciona ilustraciones y sus titulares. **Pista:** separa texto de imágenes.
 
-### 3. Seguro, probable, posible
+### 3. Base de participación
 
-Clasifica: contrato firmado; ventas de un título según historial; fondo postulado.
+Define «ingresos netos» con tres deducciones explícitas.
 
-**Criterio:** razón. **Solución comentada:** seguro, probable, posible.
+**Criterio:** quien lee puede calcular. **Pista:** evita «y otros gastos».
 
-### 4. Desviación
+### 4. Teatro comunitario
 
-Previsto 8.000, real 6.500. Calcula y escribe tres causas posibles.
+Redacta una licencia breve para una temporada.
 
-**Criterio:** porcentaje y causas distinguibles. **Solución comentada:** −1.500, 19 %. Volumen, precio o calendario.
+**Criterio:** sala, funciones, versión, crédito y grabación. **Pista:** pon fecha de fin.
 
-### 5. Decidir sin maquillar
+### 5. Riesgo de bloqueo
 
-Falta 2.000 para cuadrar. Propón tres opciones sin subir ventas.
+Identifica tres cláusulas que podrían inmovilizar tu obra y reescríbelas.
 
-**Criterio:** cada una con efecto. **Pista:** posponer, reducir tirada, buscar coedición.
+**Criterio:** cada reescritura tiene plazo o condición. **Pista:** busca «mientras».
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Ventas que cuadran el total | Presupuesto desde la meta | Sumar desde los títulos |
-| Ingresos posibles contados como seguros | No se etiqueta certeza | Separar y ver el efecto |
-| Sin reserva | Optimismo | Apartar y justificar |
-| Reserva usada para todo | Sin reglas | Autorización y registro |
-| No se revisa | Se hace una vez | Calendario trimestral |
-| Solo se ve el año | No se distribuye | Desglosar por mes |
+| Opción sin vencimiento | Ilusión por la noticia | Fecha y prórroga condicionada |
+| Ceder todos los medios | Confiar en la promesa | Solo el medio que se producirá |
+| Precio «a negociar después» | Prisa | Pactarlo en la opción |
+| Olvidar ilustraciones | Ver solo el texto | Verificar titulares |
+| Creer que el derecho moral controla el guion | Malentendido | Escribir aprobaciones |
+| Firmar «carta» como si no obligara | Informalidad aparente | Preguntar si es vinculante |
 
-El error más costoso es el primero, porque parece productivo: la hoja queda verde. Lo que queda es un plan que solo funciona en un mundo que no existe.
+El más frecuente en autores noveles es el primero: la noticia de un interés audiovisual nubla la lectura. Poner fecha y pago cambia la conversación sin destruirla.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre presupuesto y caja?**
+**1. ¿Qué diferencia una opción de una cesión?**
 
 <details><summary>Respuesta</summary>
 
-El presupuesto estima ingresos y costos por periodo; la caja, cuándo se cobran y pagan. Pueden discrepar legítimamente.
+La opción reserva por un tiempo la posibilidad de adquirir; la cesión transfiere los derechos pactados.
 
 </details>
 
-**2. ¿Por qué de abajo hacia arriba?**
+**2. ¿Qué reconoce Berna al autor literario frente al cine?**
 
 <details><summary>Respuesta</summary>
 
-Porque cada cifra tiene un proyecto y un supuesto que se puede discutir y comparar.
+El derecho exclusivo de autorizar adaptación y reproducción cinematográfica, distribución y representación pública de la obra adaptada.
 
 </details>
 
-**3. ¿Qué es la contribución total?**
+**3. ¿Quién es autor de una película en España?**
 
 <details><summary>Respuesta</summary>
 
-Ingresos menos costos directos; debe cubrir estructura y reserva.
+El director, los autores del argumento, la adaptación, guion y diálogos, y los de la música creada especialmente.
 
 </details>
 
-**4. ¿Cuándo se usa la reserva?**
+**4. ¿Qué conserva el autor de la obra preexistente en España salvo pacto?**
 
 <details><summary>Respuesta</summary>
 
-Ante imprevistos identificados como tales, con autorización y registro.
+La explotación en edición gráfica y representación escénica y, tras quince años, disponer para otra obra audiovisual.
 
 </details>
 
-**5. ¿Por qué conservar el presupuesto original?**
+**5. ¿Por qué desconfiar de «beneficios netos»?**
 
 <details><summary>Respuesta</summary>
 
-Para medir la calidad de las estimaciones sin que la proyección actualizada borre el error.
+Porque dependen de definiciones que pueden reducirlos a nada; pide la fórmula completa.
 
 </details>
 
-**6. ¿Qué harías si la contribución es menor que la estructura?**
+**6. ¿Autorizar el libro autoriza usar sus dibujos en un juego?**
 
 <details><summary>Respuesta</summary>
 
-Cambiar el plan: menos o distintos títulos, más encargos o fondos, menos estructura, con razones.
+No necesariamente; las ilustraciones pueden tener otro titular.
 
 </details>
 
-**7. ¿Qué es maquillar una cifra?**
+**7. ¿Qué pasa si la opción vence?**
 
 <details><summary>Respuesta</summary>
 
-Modificarla para alcanzar una meta sin información nueva que lo justifique.
-
-</details>
-
-**8. ¿Qué causas puede tener una desviación?**
-
-<details><summary>Respuesta</summary>
-
-Estimación equivocada, cambio de plan, calendario o azar; cada una exige respuesta distinta.
+El titular recupera la libertad de ofrecer el derecho, salvo lo que el contrato diga sobre materiales desarrollados.
 
 </details>
 
@@ -427,71 +435,71 @@ Estimación equivocada, cambio de plan, calendario o azar; cada una exige respue
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Presupuesto | budget | Plan expresado en cifras para un periodo. |
-| Costo directo | direct cost | Gasto que existe por un proyecto concreto. |
-| Estructura | overhead | Gasto general que no depende de un proyecto. |
-| Contribución | contribution | Ingresos menos costos directos. |
-| Reserva de contingencia | contingency reserve | Cantidad apartada para imprevistos. |
-| Desviación | variance | Diferencia entre lo previsto y lo real. |
-| Proyección actualizada | reforecast | Estimación revisada del resto del periodo. |
-| Ingreso probable | likely income | Ingreso con historial o propuesta, sin firma. |
+| Opción | option | Reserva temporal para adquirir derechos. |
+| Adaptación | adaptation | Transformación a otro medio. |
+| Carta de intención | letter of intent | Documento previo, vinculante o no. |
+| Guion | screenplay | Texto para la producción audiovisual. |
+| Productor | producer | Quien asume iniciativa y responsabilidad de la producción. |
+| Participación | participation | Parte de los ingresos o resultados. |
+| Derivados | merchandising | Productos basados en la obra. |
+| Reversión | reversion | Retorno de derechos al titular. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `presupuesto.csv` con `presupuesto-supuestos.md`: presupuesto anual por título y por mes, con supuestos escritos y reserva.
+El artefacto es `esquema-opcion.md`: esquema de contrato de opción con plazos, pagos y derechos reservados.
 
 Lista de verificación:
 
-- Ingresos con etiqueta de certeza y supuesto.
-- Costos directos por título y encargo.
-- Estructura detallada y reserva justificada.
-- Distribución mensual coherente.
-- Revisión trimestral simulada con desviaciones.
+- Obra y titularidad verificadas.
+- Duración, prórroga y forma de ejercicio.
+- Precio de opción, compra y participación con su base.
+- Reservas expresas.
+- Salida y materiales desarrollados.
+- Dudas para el especialista.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Origen | Totales sin desglose | Por título | Con certeza y fuente |
-| Coherencia | No cuadra con fichas | Cuadra | Conectado a la caja |
-| Revisión | Ninguna | Compara | Explica y decide |
+| Plazos | Sin fecha | Fechas y prórroga | Alertas y abandono |
+| Dinero | Cifra suelta | Tres momentos | Base calculable |
+| Reservas | Omitidas | Lista | Con titulares de cada capa |
 
 ## Límites
 
-El presupuesto de gestión no reemplaza la contabilidad ni los estados financieros. No calcula impuestos; las obligaciones se ven en la clase siguiente de obligaciones legales, y dependen de la jurisdicción. No es asesoría financiera ni contable.
+No cubre coproducciones, sindicatos, seguros de errores y omisiones, ni la práctica de ventas internacionales. Las leyes citadas tienen detalles que aquí se resumen. La industria usa convenciones que cambian según país y medio.
 
-Las cifras son inventadas; no indican nivel de ingresos ni costos de ningún mercado. Las prácticas sobre ejercicio fiscal, moneda e inflación cambian y deben considerarse localmente.
+Con inteligencia artificial, no pidas que redacte un contrato para firmarlo sin revisión; declara el uso y no subas guiones ni datos confidenciales. Para accesibilidad, incluye requisitos de subtítulos y audiodescripción si interesan. Sobre ética, trata con cuidado obras basadas en personas reales.
 
-Sobre ética: no uses presupuestos maquillados para obtener apoyo o crédito, porque puede ser engañoso y tener consecuencias legales. Sobre personas: la remuneración no pagada es un costo real aunque no salga de la caja. Sobre inteligencia artificial: puede ayudar a estructurar la hoja, pero no confíes en sus sumas sin comprobarlas y declara su uso.
+Nada de esto es asesoría legal.
 
-### ¿Y si mi casa no tiene historial?
+### ¿Puedo vender la opción a dos productoras?
 
-Trabaja con cotizaciones, escenarios amplios y una reserva mayor, y revisa mensualmente el primer año.
+No si es exclusiva sobre el mismo derecho y periodo.
 
-### ¿Cuánta reserva es suficiente?
+### ¿La opción da derecho a filmar?
 
-La que cubra los riesgos que identificaste, con una razón. Si no puedes explicar la cifra, revisa la lista de riesgos.
-
-Vuelve a mirar el presupuesto cuando termines la clase siguiente. El inventario que tienes en bodega no aparece como gasto en el año en que lo vendes, pero ocupó dinero cuando se imprimió. Si tu hoja de presupuesto trata toda la impresión como gasto del año, anota que es una simplificación de gestión y que la contabilidad puede registrarla de otra forma. La distinción explica por qué el resultado contable y el presupuestado pueden no coincidir sin que nadie haya cometido un error.
+No; da la posibilidad de adquirir. Filmar requiere ejercer y el contrato de adaptación.
 
 ## Fuentes
 
-- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: la elaboración de presupuestos y el análisis de desviaciones (sugerida, no consultada en esta versión).
-- Richard A. Brealey, Stewart C. Myers y Franklin Allen, *Principios de finanzas corporativas*, McGraw-Hill. Qué respalda: la planificación financiera y la liquidez (sugerida, no consultada en esta versión).
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la planificación económica de una editorial (sugerida, no consultada en esta versión).
-- IFRS Foundation, NIC 7 Estado de flujos de efectivo, https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/. Qué respalda: la distinción entre flujos de efectivo y transacciones que no mueven efectivo, útil para no confundir presupuesto y caja (oficial, consultada el 2026-12-26).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículos 14 y 14 bis. Qué respalda: adaptación cinematográfica y protección de la obra resultante (oficial, consultada el 2026-12-26).
+- España, Real Decreto Legislativo 1/1996, artículos 86 a 90. Qué respalda: autoría audiovisual, presunciones y conservación de derechos del autor de la obra preexistente (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336, artículos 25 a 29, texto en WIPO Lex. Qué respalda: productor, coautores y cesión en el contrato de producción (oficial, consultada el 2026-12-26).
+- Estados Unidos, Copyright Law, título 17, sección 101. Qué respalda: que las partes de una obra audiovisual pueden ser objeto de obra hecha por encargo (oficial, consultada el 2026-12-26).
+- OMPI, guías sobre financiación y derechos en la producción audiovisual. Qué respalda: la práctica de la cadena de derechos (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El presupuesto reúne Plan editorial y de catálogo, Costos de producción de un libro, Precio de venta y márgenes, Punto de equilibrio y tirada y Flujo de caja editorial. Sus indicadores se estudian en Indicadores clave de una editorial (KPI) y los riesgos que justifican la reserva, en Riesgo editorial y reputación.
+Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato, donde se trabaja la creación, y con Marcas, títulos y nombres.
 
-El siguiente paso es Gestión de inventario y devoluciones, donde verás qué pasa con los ejemplares que no se venden y cómo afectan el presupuesto.
+El siguiente paso es Copyright, copyleft y Creative Commons. Hasta aquí las autorizaciones han sido bilaterales y de pago; ahora verás licencias públicas que cualquiera puede usar en condiciones fijadas de antemano. Guarda tu inventario y marca qué derechos querrías compartir.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.08](../../37/08/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.10 →](../../37/10/README.md)**
+**[← Clase 37.08](../../37/08/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.10 →](../../37/10/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

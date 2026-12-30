@@ -1,401 +1,325 @@
 <div align="center">
 
-# 📗 Clase 42.12 — Elasticidad de precios
+# 📗 Clase 42.12 — Edición moderna: colecciones y bolsillo
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 12 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 12 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.11](../../42/11/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.13 →](../../42/13/README.md)**
+**[← Clase 42.11](../../42/11/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.13 →](../../42/13/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-En la clase anterior pronosticaste la demanda suponiendo un precio fijo. Ahora preguntas qué pasa cuando ese precio cambia. De economía de la industria del libro traerás más adelante el reparto del precio; por ahora te basta saber que el editor no recibe el precio de venta completo y que cada ejemplar tiene un costo. De estadística básica traes la prudencia ante diferencias pequeñas.
+En la clase Industrialización del libro viste que la máquina hizo posible imprimir mucho y barato. Cuando fabricar deja de ser el cuello de botella, aparece otro: ¿cómo consigue un libro que alguien lo encuentre, lo reconozca y confíe en él? Una de las respuestas más duraderas de la edición moderna es la **colección**: un conjunto de libros que una casa presenta como parte de algo común, con un formato, un diseño y un criterio compartidos.
 
-El caso conductor es el de una autora inventada, **Camila Rojas**, que vende en digital un libro de relatos publicado hace tres años. Baja el precio de 8 a 6 unidades monetarias durante un mes. Las unidades suben de 200 a 300. ¿Fue buena idea? El ingreso total subió, pero cada venta deja menos, hubo una mención en un boletín durante ese mismo mes y no sabe cuánto de la subida se debe al precio.
+También vienes de la clase Edición renacentista y Aldo Manuzio, donde apareció un formato pequeño para clásicos que ya apuntaba a la idea de serie. Aquí verás cómo esa idea se vuelve sistema.
 
-Vas a producir `elasticidad.md`: un **análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites**. Las cifras son ficticias. Las condiciones de precios y comisiones de las plataformas cambian y deben verificarse.
+El caso que nos acompañará es inventado. Rosa Albornoz dirige una librería de barrio y quiere lanzar, con un impresor amigo, una pequeña serie de cuentos de autoras de su región. Tiene cuatro textos y la intención de llamarlos «Colección Orilla». El impresor le propone ponerles la misma cubierta de color y darlo por hecho. Rosa sospecha que una cubierta igual no basta, pero no sabe decir qué falta. Al terminar la clase vas a poder decírselo, y lo harás analizando antes colecciones que existieron.
+
+Tu producto se llamará `analisis-coleccion.md`: un análisis de una colección histórica con su criterio de selección, su diseño y el público al que apuntaba, separando lo que puedes documentar de lo que solo infieres.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué es la elasticidad de precio de la demanda y distinguir demanda sensible y poco sensible.
-2. Calcular una elasticidad aproximada con dos observaciones, por el método simple y por el de punto medio.
-3. Comparar ingreso bruto, ingreso neto y margen antes y después de un cambio de precio.
-4. Determinar cuántas unidades adicionales hacen falta para compensar una rebaja.
-5. Identificar factores distintos del precio que pueden explicar la diferencia observada.
-6. Redactar una conclusión con límites y diseñar una prueba mejor.
+1. Definir colección editorial y distinguirla de una serie de autor, un género o una etiqueta comercial.
+2. Explicar qué problemas económicos y de lectura resuelve una colección, y cuáles crea.
+3. Describir el papel de quien dirige una colección y las decisiones que toma.
+4. Analizar un diseño de colección como un sistema de constantes y variables.
+5. Evaluar si el criterio de una colección es real aplicando pruebas concretas.
+6. Situar algunas colecciones históricas sin atribuirles efectos que no puedes documentar.
 
 ## Por qué importa
 
-El precio es una de las pocas palancas que se pueden mover en un día, y por eso tienta. Bajarlo parece un remedio para las ventas lentas; subirlo, una forma de mejorar el margen. Ambas cosas pueden salir mal. Una rebaja puede vender más y ganar menos; una subida puede no afectar a lectores fieles o alejar a quienes compraban por impulso.
+Cuando entras en una librería y reconoces de lejos el lomo de una serie que te gustó, la colección está haciendo un trabajo por ti: te ahorra parte del esfuerzo de decidir. Cuando una editorial anuncia «una nueva colección de ensayo», está prometiendo algo que tendrá que cumplir con cada título. Y cuando tú prepares un proyecto, propio o ajeno, te preguntarán en qué colección encaja, que es otra manera de preguntar para quién es y junto a qué quieres que se lea.
 
-La elasticidad ofrece una manera de pensarlo: cuánto cambia lo que la gente compra cuando cambia lo que cuesta. No es una constante de la naturaleza y no se lee en una etiqueta; se estima, con mucha incertidumbre, a partir de lo que ha ocurrido.
+Hay además una razón histórica. Gran parte de los lectores de los siglos XIX y XX formó su biblioteca a través de colecciones: clásicos baratos, novelas en series numeradas, manuales de divulgación. El orden en que leyeron, las traducciones que conocieron y los autores que consideraron «importantes» dependieron en parte de quién decidía qué entraba en cada serie.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Elasticidad | Variación de unidades frente a variación de precio | Orienta si subir o bajar |
-| Ingreso total | Precio por unidades | Puede subir o bajar tras un cambio |
-| Margen | Ingreso menos costo por unidad | Es lo que queda, no lo que se vende |
-| Factores de confusión | Promoción, temporada, novedad | Distorsionan la estimación |
-| Pruebas | Cambios controlados y comparables | Mejoran la evidencia |
-| Límites | Público y formato distintos | La cifra no se transfiere sola |
+| Formato común | Repetir medidas y materiales reduce costos y decisiones | Permite precios sostenidos y producción ordenada |
+| Diseño reconocible | Constantes visuales identifican la serie | El lector transfiere confianza de un título a otro |
+| Criterio de selección | Alguien admite y rechaza con razones | Sin él, la colección es solo una cubierta |
+| Numeración y catálogo | Cada tomo remite a los demás | Invita a completar y sostiene el fondo |
+| Dirección de colección | Una persona o equipo responde del conjunto | Da coherencia en el tiempo |
 
 ## La idea, paso a paso
 
-### La relación entre precio y cantidad
+### Qué es una colección y qué no lo es
 
-En la mayoría de los bienes, cuando el precio baja la gente compra más y cuando sube compra menos. La relación entre precio y cantidad se llama **demanda**. No es igual para todos los libros ni para todas las personas. Un lector que necesita un manual para un curso comprará casi igual si sube un poco; quien busca una novela para el fin de semana puede irse a otra si el precio le parece alto.
+Una **colección editorial** es un conjunto abierto o cerrado de libros que una casa publica bajo un nombre y unas reglas comunes. Las reglas suelen cubrir tres cosas: qué textos entran, cómo se ven y a quién se dirigen. «Abierta» significa que puede crecer sin un número final previsto; «cerrada», que se anuncia con un plan limitado, como una serie de doce volúmenes sobre la historia de una región.
 
-Hay excepciones aparentes: un precio muy bajo puede hacer dudar de la calidad y un objeto caro puede atraer como regalo. No supongas que la relación es siempre limpia.
+Conviene separar la colección de tres cosas que se le parecen. Una **saga** o serie de autor reúne libros unidos por la historia o los personajes: la continuidad está en la obra. Un **género** es una familia de textos con convenciones compartidas, que cualquier editorial puede publicar. Un **sello** es una marca editorial que puede contener muchas colecciones distintas. La colección es una decisión de la casa sobre cómo agrupar y presentar libros que, muchas veces, no se escribieron pensando unos en otros.
 
-### Qué es la elasticidad
+**Contraejemplo.** Tres novelas policiales del mismo autor con cubiertas iguales forman una serie de autor bien presentada, pero no necesariamente una colección. Si mañana la casa suma una novela policial de otra autora porque cumple el mismo criterio, con el mismo diseño y bajo el mismo nombre, entonces sí empieza a funcionar como colección.
 
-La **elasticidad de precio de la demanda** mide cuánto cambia, en proporción, la cantidad comprada cuando cambia, en proporción, el precio. Se calcula dividiendo la variación porcentual de unidades por la variación porcentual de precio. Como suelen moverse en sentidos opuestos, el resultado es negativo.
+**Límite.** Las palabras se usan con libertad: hay editoriales que llaman «serie» a lo que aquí llamamos colección, y catálogos donde «colección» nombra una simple categoría administrativa. No discutas por la etiqueta; examina las reglas.
 
-En el ejemplo, el precio pasa de 8 a 6: una caída del 25 %. Las unidades pasan de 200 a 300: un aumento del 50 %. La elasticidad simple es 50 / −25 = −2. En valor absoluto es mayor que 1: la demanda respondió más que proporcionalmente.
+### Antecedentes: la serie barata antes de la edición moderna
 
-Se usa esta clasificación: si el valor absoluto es mayor que 1, la demanda es **elástica**; si es menor que 1, **inelástica**; si es igual a 1, **unitaria**. Son categorías sobre un intervalo y un momento, no propiedades permanentes del libro.
+La colección no nace de golpe. Desde los primeros siglos de la imprenta hubo formatos repetidos y familias de libros. El caso de las ediciones en octavo de Aldo Manuzio es uno: clásicos en un tamaño manejable y con una presentación coherente. En Francia, desde el siglo XVII, circularon los libritos populares que hoy se agrupan bajo el nombre de **Bibliothèque bleue**, por las cubiertas de papel azulado que a menudo los envolvían: relatos, almanaques, textos devotos y prácticos, baratos y vendidos también por buhoneros.
 
-![Comparación de dos libros ante una baja de precio: en uno las unidades crecen mucho y en otro casi no se mueven](../../../assets/diagramas/clases/42-12-1.svg)
+Aquí hay que ser prudente. Esos libritos compartían apariencia y circuito, pero no está claro que respondieran a un criterio de selección como el de una colección moderna; el nombre se usa sobre todo como categoría de los historiadores. Te sirven como antecedente de dos rasgos, precio bajo y aspecto reconocible, no como prueba de que ya existiera todo lo demás.
 
-La comparación contrapone las dos respuestas posibles. La conclusión que sostiene es que una misma rebaja puede ser una buena idea en un libro y una pérdida en otro. Deja de valer si se trata como etiqueta fija: el mismo título puede ser sensible en una campaña y no en otra, según quién lo vea.
+### El siglo XIX: la biblioteca en tomos iguales
 
-### El método del punto medio
+Con la industrialización, varias casas vieron que una serie barata y uniforme podía ofrecer «una biblioteca» a quien no podía reunirla de otro modo. En Leipzig, la casa Tauchnitz publicó durante décadas una colección de autores británicos y estadounidenses en inglés destinada al continente europeo, en formato pequeño. También en Leipzig, la editorial Reclam inició en 1867 la **Universal-Bibliothek**, cuadernos numerados, sobrios y muy económicos, con clásicos y textos de estudio; la serie sigue existiendo, muy transformada.
 
-El cálculo simple da resultados distintos según desde qué punto midas. De 8 a 6 es −25 %, pero de 6 a 8 es +33 %. El **método del punto medio** usa como base el promedio de ambos valores: la variación de unidades es 100 / 250 = 40 % y la del precio es −2 / 7, cerca de −28,6 %. La elasticidad es 0,40 / −0,286, aproximadamente −1,4.
+Fíjate en lo que resolvían. La numeración permitía pedir un título por su número, algo práctico para libreros y lectores. El formato único simplificaba la producción y el almacenamiento. El precio bajo y estable convertía la compra en una decisión pequeña. Y el fondo acumulado hacía que un lector entrara por un título escolar y pudiera encontrar otros cincuenta a su alcance.
 
-Ambos resultados dicen que la demanda fue elástica en ese intervalo, pero con magnitudes distintas. Declara qué método usaste. Y no presentes la cifra con muchos decimales: con dos observaciones y un mes, «alrededor de −1,4 a −2» es mucho más honesto que «−1,400».
+Había también una condición jurídica que conviene nombrar: publicar clásicos cuya protección había vencido abarata, porque no hay que pagar derechos por el texto. Las reglas sobre plazos variaban entre países y épocas, así que no des por hecho que una obra estaba libre en todas partes. Lo verás en Historia de los derechos de autor.
 
-### Ingreso total
+### El siglo XX: clásicos, bolsillo y prestigio
 
-El **ingreso total** es precio por unidades. Antes: 8 × 200 = 1.600. Después: 6 × 300 = 1.800. Subió 200. Con demanda elástica, bajar el precio aumenta el ingreso total; con demanda inelástica, lo reduce. La relación es automática: si el porcentaje de aumento de unidades supera al de la rebaja, el producto crece.
+En 1906 la casa londinense Dent empezó **Everyman's Library**, con la ambición declarada de ofrecer un amplio repertorio de obras de referencia y literatura a precio accesible y con un aspecto cuidado, incluso ornamental. En 1912, la editorial alemana Insel inició la **Insel-Bücherei**, pequeños volúmenes en tapa dura con cubiertas de papel decorado. En Francia, la **Bibliothèque de la Pléiade**, iniciada a comienzos de los años treinta y luego incorporada a Gallimard, tomó otro camino: papel muy fino, encuadernación en piel y aparato crítico, para autores que la colección presenta como clásicos.
 
-Pero el ingreso total no es lo que se queda la autora. Si la plataforma retiene una parte, lo que llega es otra cifra.
+En el ámbito hispano, **Austral**, lanzada por Espasa-Calpe en Buenos Aires en 1937, puso en formato de bolsillo un catálogo amplio de clásicos y modernos, con un sistema de colores para distinguir materias. En Chile, la Editora Nacional Quimantú creó a comienzos de los años setenta colecciones de gran tirada, entre ellas **Quimantú para todos** y los **Minilibros**, una serie de bolsillo de clásicos chilenos y universales, según recoge Memoria Chilena.
 
-### Ingreso neto y margen
+Estos ejemplos muestran que «colección» no equivale a «barato». La Pléiade y Austral son colecciones, y apuntan a usos casi opuestos: una quiere ser el ejemplar que se conserva; la otra, el que se lleva en el bolsillo. Lo común es que ambas definen de antemano qué experiencia ofrecen.
 
-Supón que la plataforma retiene un 30 % del precio; es un número inventado para el ejemplo, porque las condiciones reales varían y deben verificarse. Antes, cada venta deja 5,60 y el ingreso neto es 1.120. Después, cada venta deja 4,20 y el ingreso neto es 1.260. Sigue subiendo, en 140.
+### El criterio de selección: la parte que no se ve
 
-En papel, además, hay costo de impresión o de producción por ejemplar. Si el libro impreso tiene un costo unitario de 3 y la autora vende a 12, el margen es 9 menos comisiones; una rebaja a 10 reduce el margen en 2, una proporción mayor que la rebaja sobre el precio. Cuando hay costos por unidad, la rebaja pesa más de lo que parece.
+El diseño se ve; el criterio se deduce. Un **criterio de selección** es la regla, explícita o no, por la que se admite una obra. Puede basarse en la materia (ensayo sobre ciencia), la procedencia (narrativa de una región), el estado de los derechos (obras de dominio público), el público (lectores de doce a quince años), la forma (textos breves) o el juicio de calidad de quien dirige.
 
-### Unidades necesarias para compensar
+El buen criterio tiene tres propiedades. Permite decir **no**: si todo cabe, no hay criterio. Es **comprobable** por un tercero, al menos en parte. Y **aguanta el tiempo**: el quinto título se reconoce como familia del primero. Un criterio puede cambiar, pero el cambio debe ser una decisión, no una deriva.
 
-Una pregunta muy práctica: ¿cuántas unidades tendría que vender al nuevo precio para ganar lo mismo que antes? Se calcula dividiendo el margen total anterior por el margen unitario nuevo. Antes: 200 ventas × 5,60 = 1.120. Con margen de 4,20, hacen falta 1.120 / 4,20, unas 267 unidades. Se vendieron 300, así que superó ese umbral en 33.
+Piensa en Rosa. «Cuentos de autoras de la región» es un comienzo, pero deja preguntas abiertas. ¿Autoras nacidas allí o que viven allí? ¿Inéditos o también reeditados? ¿Hay un límite de extensión? ¿Entra una traducción desde una lengua originaria de la zona? Cada respuesta excluye algo. Sin respuestas, el quinto libro será «el que llegó».
 
-Calcula este umbral **antes** de bajar el precio. Luego pregunta si es realista vender un tercio más. Si la historia muestra que las rebajas anteriores subieron las ventas un 10 %, no tiene sentido esperar un 33 %.
+**Consecuencia incómoda.** Todo criterio deja fuera. Una colección de «clásicos universales» elegida desde un solo lugar puede presentar como universal lo que es una tradición particular. No es un argumento contra las colecciones, sino a favor de declarar el punto de vista.
 
-### Un contraejemplo inelástico
+### Quien dirige la colección
 
-Supón un libro de texto especializado: a 16 se venden 100 y a 14, 105. El precio baja 12,5 % y las unidades suben 5 %. La elasticidad simple es −0,4. El ingreso total pasa de 1.600 a 1.470: baja. El lector de ese libro compra porque lo necesita; la rebaja regala dinero sin atraer a muchos nuevos. La decisión sensata puede ser no rebajar, o incluso revisar si el precio anterior era bajo, sin olvidar el acceso de quienes lo necesitan.
+El **director o directora de colección** es la persona, a veces externa a la editorial, que responde por la coherencia del conjunto: propone títulos, lee originales, encarga prólogos o traducciones, cuida el orden de aparición y defiende la línea frente a la presión de publicar cualquier cosa vendible. En muchas casas lo hizo un escritor o un académico cuyo nombre aportaba autoridad.
 
-### Separar el precio de lo demás
+Sus decisiones típicas son estas. El **ritmo**: cuántos títulos al año puede sostener la casa sin descuidar ninguno. El **orden**: empezar por obras conocidas que den visibilidad o por las que definen la personalidad de la serie. El **equilibrio**: alternar apuestas seguras y riesgos. El **aparato**: si cada volumen lleva prólogo, notas o cronología, y quién los paga. Y la **salida**: cuándo se cierra una serie que ya no cumple su función.
 
-El ejemplo del temario pone la dificultad: ¿la subida se debe al precio? Ese mes también hubo una mención en un boletín. Pudo haber un cambio de temporada, una novedad del mismo autor, una mejora de la posición en la tienda, una campaña de pago o simplemente variación aleatoria.
+El límite de la figura es que un director fuerte puede convertir la colección en retrato de sus gustos. Por eso ayuda que existan una nota de criterio escrita y alguien que la contraste.
 
-![Secuencia para analizar un cambio de precio: registrar lo que ocurrió, aislar otros factores, calcular unidades e ingreso y concluir con límites](../../../assets/diagramas/clases/42-12-2.svg)
+### El diseño como sistema: constantes y variables
 
-La secuencia obliga a registrar las condiciones y buscar otros factores antes de concluir. Sostiene que la cifra de elasticidad es tan buena como el control de esos factores. Deja de valer si no hay periodo de comparación limpio: entonces el resultado es solo una descripción de dos meses.
+Diseñar una colección no es diseñar una cubierta muchas veces. Es decidir qué permanece igual y qué cambia. Las **constantes** suelen ser el formato, la retícula de la cubierta, la posición del nombre de la serie, la tipografía y el lomo. Las **variables**, el título, la autoría, el color o la imagen de cada volumen.
 
-Para acercarte a un efecto del precio: compara periodos de igual duración; elige un mes anterior sin promociones; anota todas las acciones; repite la prueba en otro momento; y si puedes, compara con un título parecido al que no le cambiaste el precio. Si el título de control también subió, una parte de la subida no fue el precio.
+Si hay demasiadas constantes, los libros se confunden entre sí y el lector no distingue cuál ya tiene. Si hay demasiadas variables, desaparece el parentesco. Un recurso frecuente es un código de color: un tono por materia, como hicieron Penguin en sus primeros años (naranja para ficción, azul para biografía, verde para policial, según la cronología de la propia casa) y otras series. El color informa antes que la lectura del título, pero falla para quien no distingue ciertos tonos, así que conviene acompañarlo con texto o forma.
 
-### El corto plazo y el largo
+![Cuatro capas anidadas de una colección editorial: formato común, diseño reconocible, criterio de selección y promesa al lector en el centro](../../../assets/diagramas/clases/42-12-1.svg)
 
-Una rebaja puede adelantar compras: quienes iban a comprar más adelante compran ahora. Entonces las ventas caen después y el balance de todo el periodo es menor. Mira al menos las semanas posteriores al cambio. También puede ocurrir lo contrario, que la rebaja traiga lectores que después compran otros títulos; es una hipótesis que requiere seguir a quién compró, algo que rara vez permiten los datos.
+La figura ordena las cuatro capas desde la más visible hasta la menos. La conclusión que sostiene es que se puede copiar el formato y el diseño de una colección sin tener la colección: las capas interiores, criterio y promesa, son las que dan sentido a las exteriores. No la tomes como orden de trabajo, porque en la práctica el criterio suele decidirse antes que la cubierta, y el precio objetivo condiciona desde el principio el formato.
 
-### Precio de referencia y percepción
+### La economía del conjunto
 
-Los lectores comparan el precio con lo que esperan pagar. Si tu libro suele estar a 8, verlo a 6 puede parecer oportunidad; si tu libro está siempre en rebaja, 6 se convierte en el precio real y volver a 8 parece subir. Las rebajas frecuentes erosionan la expectativa. Decide cuántas veces al año harás rebajas y con qué motivo.
+Una colección cambia las cuentas de varias maneras. Al repetir formato, la casa negocia papel e impresión para varios títulos, reutiliza plantillas y reduce errores de producción. Al numerar y listar los tomos en las solapas o al final, cada libro anuncia a los otros sin costo adicional de publicidad. Al construir reconocimiento, un título de autor desconocido recibe parte del crédito ganado por los anteriores. Y los tomos que se reimprimen forman el **fondo**, los libros que siguen vendiendo años después de publicados.
 
-### Precios en impreso y sus reglas
+![Ciclo de cinco pasos en el que las ventas de unos títulos sostienen la confianza y financian los siguientes de la colección](../../../assets/diagramas/clases/42-12-2.svg)
 
-El libro impreso tiene restricciones que el digital no: en algunos países existen regulaciones sobre el precio de venta, y las librerías y distribuidoras tienen acuerdos sobre descuentos. Si cambias el precio de un libro ya en el mercado, considera las etiquetas, los ejemplares en manos de librerías y los contratos. Verifica la ley y los acuerdos aplicables; no es asesoría legal.
+El ciclo muestra por qué una colección se piensa a plazo largo: los primeros pasos cuestan y los beneficios llegan cuando el fondo existe. Sostiene la idea de que las apuestas arriesgadas se financian con la confianza acumulada. Deja de valer cuando el ciclo se rompe: si los títulos ancla no venden, si la calidad cae o si los tomos se descatalogan pronto, no hay fondo que sostenga nada, y la uniformidad visual hace entonces que un mal título perjudique a los demás.
 
-### Digital: comisiones y tramos
+Hay costos propios que conviene anotar. La uniformidad limita: un libro que pediría otro formato tiene que adaptarse. Mantener todos los tomos disponibles inmoviliza dinero en existencias. Y cerrar la serie deja a los lectores con una biblioteca incompleta.
 
-Las plataformas de libros digitales suelen aplicar porcentajes distintos según el precio o el mercado. Cuando eso ocurre, una rebaja puede cambiar de tramo y dejar un porcentaje menor, con un efecto sobre el margen mucho mayor que la rebaja. Antes de mover un precio, lee las condiciones vigentes en la fecha de la prueba y calcula el margen con ellas. No las recuerdes de memoria: cambian.
+### Colecciones que educan, colecciones que venden
 
-### Probar precios de forma responsable
+Algunas series nacieron con un proyecto cultural declarado: formar lectores, difundir una literatura nacional, acercar la ciencia. Otras nacieron para ordenar un catálogo comercial de novela de aventuras, sentimental o policial, con números y cubiertas llamativas. No pongas unas «arriba» y otras «abajo» de forma automática. Una serie popular puede tener un criterio estricto y una colección solemne puede ser un montón de textos libres de derechos con prólogos apresurados.
 
-Puedes hacer pruebas: cambiar el precio durante un periodo definido, escribiendo antes qué resultado esperas y qué harás. No muestres precios distintos a personas en la misma tienda al mismo tiempo de forma engañosa o discriminatoria; además de problemas de confianza, puede haber normas sobre ello. Anuncia las ofertas con fecha de inicio y fin verdaderas. Las urgencias inventadas son engaño.
+Lo que sí cambia es la promesa. La serie de género promete un tipo de experiencia: cada mes, una intriga de cierta extensión. La colección formativa promete orientación: esto vale la pena leerlo. Ambas promesas se pueden incumplir.
 
-### El desplazamiento desde otros formatos y títulos
+También hubo colecciones ligadas a proyectos estatales o institucionales, como las de Quimantú, donde el precio y la tirada respondían a un objetivo político y social. En esos casos la continuidad depende del proyecto que las sostiene, y la historia chilena lo muestra con crudeza: la empresa fue cerrada tras el golpe de 1973.
 
-Una rebaja del digital puede quitar ventas al papel: quien iba a comprar el impreso compra el archivo porque ahora la diferencia es mayor. Las unidades digitales suben y las impresas bajan, y el balance total puede ser menor. Lo mismo ocurre entre títulos del mismo autor: la oferta de uno puede restar a otro. Se llama **canibalización** y conviene mirar la obra completa, no solo el formato que cambiaste.
+### Prólogos, traducciones y notas: la colección por dentro
 
-Con datos inventados: el digital pasa de 200 a 300 unidades y el impreso de 40 a 30 en el mismo mes. Si el margen del impreso es de 8 por ejemplar, se perdieron 80 de margen en papel. La ganancia neta del digital de 140 se reduce a 60. No sabes si la caída del impreso se debió a la rebaja o al azar, con cifras tan pequeñas, pero registrarla evita presentar un balance incompleto.
+Dos colecciones pueden publicar la misma obra clásica y ofrecer libros muy distintos. La diferencia está en lo que rodea al texto. Una traducción antigua y libre de derechos abarata el volumen, pero puede traer un lenguaje envejecido o recortes que nadie advierte. Una traducción nueva cuesta dinero y tiempo, y es a menudo la razón principal para preferir una edición. Un prólogo sitúa al lector; uno escrito de prisa repite lo que dice cualquier enciclopedia. Las notas ayudan o estorban según para quién se escriban.
 
-### Segmentos distintos, respuestas distintas
+La colección suele fijar estas cosas como regla: toda obra lleva prólogo de tantas páginas, toda traducción se firma, el texto base se declara. Esa regla es una forma de criterio que no se ve en la cubierta. Cuando analices una serie, abre los volúmenes y mira la página de créditos. Si no dice quién tradujo ni desde qué texto, tienes un dato importante sobre lo que la colección cuidaba y lo que no.
 
-El precio no afecta igual a todos. Estudiantes, regaladores, lectores fieles y compradores casuales reaccionan de modo diferente, y el peso de cada grupo cambia con la temporada. Por eso una elasticidad medida en un momento de regalos puede no repetirse en otro. Cuando no puedas separar segmentos, que es lo habitual, recuerda que tu cifra es un promedio de reacciones opuestas.
+**Ejemplo.** Supón dos series ficticias de teatro clásico. La primera ofrece texto, reparto de personajes y nada más, a precio mínimo, pensada para montajes escolares que necesitan veinte ejemplares. La segunda ofrece introducción, notas y variantes, para estudio. Ninguna es mejor: fallaría la primera si quisiera servir a un filólogo, y la segunda si un taller de teatro tuviera que pagar veinte ejemplares.
 
-Hay además efectos de acceso. Para quien tiene poco presupuesto, una rebaja puede ser la diferencia entre leer o no. Decidir el precio solo por el ingreso ignora a esos lectores. Puedes atenderlos con ofertas en fechas específicas, ediciones económicas, préstamo en bibliotecas o condiciones para instituciones, según lo que permitan tus contratos.
+### Qué aporta la colección a la librería
 
-### Una serie de cambios, no un solo punto
+El librero también usa las colecciones. Una serie numerada con catálogo disponible permite reponer el título que falta sin buscarlo por autor, ofrecer a un cliente otro volumen parecido y armar un expositor con poco esfuerzo. A cambio, una serie amplia exige espacio, y tener los números sueltos y desordenados decepciona al comprador que quiere completar. Por eso las casas han ofrecido a veces muebles expositores, catálogos de mano o condiciones para pedidos de la serie completa. Cuando Rosa piense en su mostrador, tendrá que decidir si los cuatro libros se ven juntos o se pierden entre las novedades: la colección que no se ve reunida pierde buena parte de su efecto.
 
-Con dos observaciones solo puedes dibujar un segmento. Si has probado tres o cuatro precios en momentos distintos y comparables, verás la forma de la relación. Con datos inventados: a 10, 150 ventas; a 8, 200; a 6, 300; a 4, 330. El ingreso total sería 1.500, 1.600, 1.800 y 1.320. Las unidades siguen creciendo cuando el precio baja, pero entre 6 y 4 crecen poco y el ingreso cae. Nada obliga a que la elasticidad sea la misma en cada tramo. En este ejemplo, el ingreso total es mayor alrededor de 6, antes de comisiones.
+### Cómo comprobar si una línea es real
 
-Las pruebas en distintos momentos no son comparables del todo, así que la forma es orientativa. Aun así, enseña a no extrapolar: que rebajar de 8 a 6 haya funcionado no implica que de 6 a 4 funcione.
+Aplica cuatro pruebas. **Exclusión:** ¿puedes nombrar un libro parecido que no entraría y explicar por qué? **Continuidad:** ¿el último tomo se reconoce en la nota de criterio del primero? **Responsabilidad:** ¿hay alguien identificable que decide? **Cuidado:** ¿los rasgos prometidos (notas, traducción, revisión) aparecen en todos los volúmenes?
 
-### El ingreso que más importa
+![Comparación entre una colección con criterio explícito y una etiqueta que solo agrupa libros por apariencia](../../../assets/diagramas/clases/42-12-3.svg)
 
-Si quieres el precio con mayor resultado, mira el margen total, no el ingreso total. Con un costo por ejemplar de 0 y comisión del 30 %, el margen es proporcional al ingreso, y el máximo coincide. Con costo por ejemplar, por ejemplo 2 en papel, el margen por unidad se reduce proporcionalmente más en los precios bajos y el máximo se desplaza hacia arriba. Con los precios 10, 8, 6 y 4, margen unitario de 5, 3,6, 2,2 y 0,8 (7, 5,6, 4,2 y 2,8 de neto menos 2), el margen total sería 750, 720, 660 y 264: el máximo está en 10, no en 6. El mismo comportamiento de la demanda da otra decisión cuando hay costos.
+La comparación resume la diferencia entre agrupar y seleccionar. Permite concluir que la etiqueta de apariencia no es un fraude por sí misma, porque puede servir para ordenar un catálogo, pero no autoriza a afirmar que hay una línea editorial. Deja de ser útil en los casos intermedios, muy comunes, en que una serie empezó con criterio y se fue relajando: ahí conviene analizar por tramos.
 
-### Comunicación de los cambios
+### Cuando una colección cambia de manos o de época
 
-Cuando cambies un precio, piensa en quienes ya compraron. Una rebaja muy poco después de un lanzamiento puede molestar a los primeros compradores. Una subida merece una razón clara, como una edición revisada. Anuncia las ofertas con plazos reales y no anuncies un «precio anterior» que nunca estuvo vigente: es engañoso y puede estar prohibido por la ley de tu país.
+Las colecciones largas no permanecen iguales. Cambian los propietarios de la casa, los directores, los gustos y las técnicas de impresión. Una serie puede renovar la cubierta varias veces, ampliar su criterio para incluir ensayo donde había solo novela, o conservar el nombre mientras abandona casi todo lo que lo definía. Por eso, cuando digas «la colección publicaba tal cosa», añade el periodo: lo que vale para sus primeros diez años puede ser falso treinta años después.
 
-### El precio en la relación con los canales
+El cambio de diseño tiene además un efecto práctico. Quien coleccionó los primeros tomos ve que los nuevos no combinan en el estante. La casa debe decidir si el reconocimiento de hoy compensa la continuidad que rompe. Un recurso intermedio es conservar dos o tres constantes, como la posición del número y el nombre en el lomo, y renovar el resto.
 
-Cambiar un precio afecta a quienes venden tu libro. Las librerías con existencias pueden verse obligadas a remarcar; las distribuidoras, a actualizar catálogos; las bibliotecas e instituciones, a renegociar presupuestos. Avisa con antelación cuando corresponda y coordina la fecha. Un precio distinto en la web propia y en las librerías puede tensar la relación y, según la normativa local, puede no estar permitido.
+La historia también muestra cierres sin relación con el acierto editorial: una quiebra, una intervención política, la pérdida de un contrato de derechos o del acceso al papel. Al analizar una serie que se interrumpe, no concluyas que fracasó con los lectores. Busca primero qué le ocurrió a quien la sostenía. Lo mismo vale en sentido contrario: que una colección haya durado un siglo no prueba que todos sus tomos se leyeran ni que su selección fuera la mejor posible; prueba que hubo alguien con motivos y medios para mantenerla.
 
-### Registrar el historial de precios
+### Errores de lectura histórica
 
-Lleva una tabla con fecha de cada cambio, precio, tienda, motivo y acciones simultáneas. Sin ella, dentro de un año nadie podrá reconstruir por qué un mes vendió más. Es el mismo hábito de trazabilidad que usaste con las fuentes, aplicado a una palanca que se mueve con facilidad y se olvida con la misma rapidez.
-
-### Precio de lanzamiento y precio de fondo
-
-Un libro nuevo y uno de hace tres años no están en la misma situación. En el lanzamiento hay atención, reseñas y un público que espera; en el fondo, las compras llegan por búsqueda y recomendación. Un precio más bajo al inicio puede facilitar que la gente se anime y luego subir, o ser el mismo desde el principio. Lo que importa es decidirlo antes y decirlo cuando corresponda, para que nadie sienta que fue engañado.
-
-En el caso de Camila, el libro tiene tres años. Una rebaja puede servirle para que lectores nuevos lo descubran, con un precio que no espera sostener. Si su meta es esa, la medida no es solo el ingreso del mes sino, quizá, cuántas de esas personas vuelven a buscar su obra. Esa segunda medida no la tiene, así que no puede usarla para justificar nada todavía.
-
-### Ofertas, paquetes y lectura por suscripción
-
-No solo se cambia el precio de un ejemplar. Se puede ofrecer el libro en un paquete con otros, incluirlo en una suscripción, regalar un capítulo o dar una oferta a quienes ya están en el boletín. Cada forma cambia qué se mide. En un paquete, el precio de cada obra es una asignación convencional; en una suscripción, la compra se sustituye por lectura. No mezcles estos resultados con la elasticidad del precio de venta unitaria: son otras cosas y necesitan sus propios indicadores.
-
-### Elasticidad cruzada: cuando manda el precio de otro
-
-La demanda de tu libro también depende del precio de libros que compiten. Si un título comparable rebaja fuerte durante tu prueba, tus ventas pueden caer sin que hayas cambiado nada. Se llama elasticidad cruzada y rara vez puedes medirla. Basta con anotar, al hacer tu prueba, si observas cambios notorios de precio en los comparables de tu segmento, igual que anotas un feriado o una reseña.
-
-### Redondear y el precio psicológico
-
-Se suele decir que un precio terminado en 9 vende más que uno redondo. Puede tener efecto en algunos contextos y no en otros. No lo des por hecho ni bases en ello una decisión grande. Si te interesa, pruébalo como cualquier otro cambio, con periodos comparables y la conclusión limitada a tu caso.
-
-### El tiempo que tarda en verse el efecto
-
-Una rebaja puede no notarse el primer día: las plataformas actualizan precios con demora, las listas de correo responden en varios días y las tiendas muestran el cambio a distinto ritmo. Antes de decidir que no funcionó, espera al menos hasta cubrir un ciclo completo y comprueba que el precio nuevo estuviera realmente visible. Un cambio que nunca llegó a mostrarse no dice nada sobre la demanda.
-
-### Cómo leer la variación antes de atribuirla
-
-Antes de llamar efecto a una diferencia de unidades, compárala con la oscilación habitual del libro. Si en los seis meses anteriores las ventas mensuales variaron entre 170 y 230 sin ningún cambio, un mes de 300 está muy por encima del rango y apunta a que algo ocurrió. Si hubieran variado entre 120 y 310, 300 no diría nada. La misma regla de la clase de estadística básica vale aquí: primero la historia, después la explicación.
-
-Aun cuando el salto sea claro, «algo ocurrió» no equivale a «fue el precio». El salto indica que hay que buscar la causa entre las condiciones que cambiaron, y la mención en el boletín es una candidata tan seria como la rebaja. Por eso la prueba siguiente debe separar ambas.
-
-### Una decisión que se puede deshacer
-
-El precio digital se cambia en poco tiempo y se revierte igual de rápido, y eso permite experimentar. El precio de un libro impreso ya distribuido es más difícil de mover, porque hay ejemplares en manos de otros, etiquetas y acuerdos. Ajusta el tamaño del experimento a la reversibilidad: prueba libremente en lo que puedes deshacer y piensa dos veces antes de tocar lo que no.
-
-### Escribir la regla antes del resultado
-
-Define por adelantado tres cosas: qué resultado te haría mantener el precio nuevo, cuál te haría volver al anterior y cuál te haría repetir la prueba. Con esas tres líneas, la conversación posterior se centra en si se cumplieron las condiciones y no en lo que a cada uno le gustaría que hubiera pasado.
-
-### Costos de producir y costos de vender
-
-El precio debe cubrir en algún plazo lo que costó hacer el libro, pero esos costos ya gastados no cambian con la demanda. Si la corrección y la portada se pagaron hace tres años, no deben influir en cuánto rebajar hoy; lo que sí influye es el margen que cada venta adicional aporta. Confundir ambos lleva a mantener precios altos «porque costó mucho» a un libro que ya casi no se mueve, o a rechazar una rebaja que habría sumado.
-
-Los costos que sí crecen con cada venta, como comisiones, impresión o envío, entran en el cálculo del margen. Haz la lista de cuáles son de cada tipo y revisa que la tabla del margen solo reste los segundos. La recuperación de la inversión se evalúa aparte, con el total de margen acumulado.
-
-### Leer la curva sin extrapolar
-
-Una curva dibujada con cuatro puntos inspira confianza excesiva. Solo conoces lo que ocurrió entre el precio más bajo y el más alto que probaste, y en ciertos momentos. No sabes qué pasaría a 15 ni a 2, y no tienes derecho a prolongar la línea. Marca en el gráfico el rango observado y escribe que fuera de él no hay datos.
-
-Lo mismo aplica a otro formato o a otro público: la elasticidad del digital no dice nada seguro sobre el impreso, ni la de los lectores de tu boletín sobre quienes llegan por una tienda. Cada extrapolación es una nueva hipótesis.
-
-### Cuando el precio no es la razón
-
-A menudo un libro se vende poco y la causa no es el precio. Puede que nadie lo encuentre, que la portada no comunique el contenido, que la descripción no diga para quién es o que simplemente haya pocos interesados. Bajar el precio en esos casos regala margen sin arreglar el problema. Antes de rebajar, pregunta si las personas que llegan a la ficha compran: si casi nadie llega, el problema está en la visibilidad; si llegan y no compran, puede estar en la propuesta o en el precio, y las dos se pueden probar por separado.
-
-### Comunicar la conclusión a quien decide
-
-Quien decide el precio no necesita la fórmula, sino las consecuencias. Presenta en tres líneas qué pasó, cuánto del cambio puede atribuirse al precio y qué pasaría con el ingreso neto en los escenarios que consideras plausibles. Evita decir «la elasticidad es −2» sin explicar que proviene de dos meses y una mención ajena. Si hay un número que cambia la decisión, como el umbral de unidades, ponlo delante: es lo que la persona puede comprobar contra la realidad cuando llegue el siguiente mes.
-
-Incluye también lo que se haría si la nueva prueba contradice la primera. Saberlo de antemano evita defender la primera conclusión por orgullo.
-
-### Preguntas que conviene hacerse antes de rebajar
-
-Cuatro preguntas ordenan la decisión. ¿Qué quiero lograr: ingreso este mes, lectores nuevos, vaciar existencias o dar acceso? ¿Qué número miraré para saberlo y cuándo? ¿Cuál es el peor resultado razonable y puedo asumirlo? ¿Cómo volveré atrás si no funciona? Si no puedes contestar la primera, cualquier resultado parecerá bueno o malo según quién lo mire. Si no puedes contestar la última, la rebaja no es una prueba sino un cambio permanente disfrazado, y merece tratarse con el cuidado que exige uno.
-
-Anota las respuestas junto al registro de precios. Cuando vuelvas a plantearte una rebaja, tendrás delante lo que pensaste la vez anterior y lo que pasó después.
-
-### Guardar la evidencia de la prueba
-
-Conserva las ventas diarias de todo el periodo, no solo los totales. Con ellas podrás rehacer el análisis si cambias de método, excluir una semana anómala con criterio o comparar con la siguiente prueba. Los totales mensuales, en cambio, no permiten volver atrás y esconden justamente los detalles, como una mención o un feriado, que explican la mitad de las diferencias.
-
-### Cuando no hay suficientes ventas
-
-Con diez o veinte ventas al mes, la variación aleatoria es tan grande que una prueba de precio casi nunca decide. Si las unidades pasan de 12 a 15, no puedes hablar de elasticidad. En ese caso, fija el precio con criterio: comparables, costos, valor para el lector y coherencia con tu catálogo, y revisa en un plazo largo.
-
-### El precio también es una promesa
-
-El precio comunica algo sobre el libro y sobre la relación con quienes lo compran. Maximizar el ingreso de un mes no es siempre lo correcto. Bibliotecas, escuelas y lectores con menos recursos merecen consideración; a veces una edición más económica o un préstamo digital cumplen ese fin mejor que rebajar para todos.
-
-![Cuatro cuadrantes que cruzan sensibilidad de la demanda alta o baja con margen por ejemplar alto o bajo para orientar la decisión de precio](../../../assets/diagramas/clases/42-12-3.svg)
-
-El cuadro cruza la sensibilidad con el margen. La conclusión que sostiene es que la decisión requiere ambas cosas. Deja de valer como regla automática: las categorías son aproximaciones y el contexto, como la competencia o el valor cultural, puede pesar más.
+Al estudiar colecciones antiguas es fácil cometer dos errores. El primero es creer que el prospecto publicitario describe lo que la serie fue: el anuncio dice lo que la casa quería que pensaras. Contrasta con la lista real de títulos. El segundo es atribuir a una colección efectos sobre la lectura de un país sin datos de tiradas, ventas o préstamos. Puedes decir que puso ciertos textos a disposición; decir que «formó a una generación» exige otras pruebas.
 
 ## Ejemplo guiado
 
-### Caso: la rebaja de Camila
+### El caso de Rosa: de la cubierta a la colección
 
-Ficticio.
+Todo lo que sigue es ficticio.
 
-**Antes.** «Bajé el precio y vendí 50 % más. Elasticidad −2. Dejo el precio en 6».
+**Primera versión de la nota de Rosa:**
 
-**Paso 1: registro.** Precio 8 durante el mes anterior; 6 durante el mes de prueba. Sin otras promociones pagadas; una mención en un boletín ajeno en la segunda semana.
+> «Colección Orilla. Cuentos bonitos de autoras de por aquí. Todos con la misma tapa verde.»
 
-**Paso 2: cálculo.** Elasticidad simple −2; punto medio −1,4. Ingreso total 1.600 a 1.800. Neto, con la comisión supuesta del 30 %, 1.120 a 1.260.
+El problema no es el tono, sino que no permite decidir nada. «Bonitos» no excluye; «de por aquí» no tiene borde; la tapa verde es la única regla comprobable.
 
-**Paso 3: umbral.** Para ganar lo mismo, 267 ventas. Vendió 300.
+**Paso 1: declarar la promesa.** Rosa responde a la pregunta «¿qué recibe quien compra un tomo sin conocer a la autora?». Contesta: una historia breve que se lee en un trayecto, escrita desde la vida de la comarca.
 
-**Paso 4: factores.** La mención pudo traer parte de las 100 adicionales. En la semana de la mención se vendieron 112 ejemplares, 16 al día; en los otros 23 días, 188, unos 8,2 al día. Eso sugiere que la mención pesó.
+**Paso 2: convertir la promesa en reglas.** Autoras que vivan o hayan vivido al menos cinco años en la comarca; un relato por volumen, de entre ocho y veinte mil palabras; inédito en libro. Para cada regla anota qué deja fuera: una antología de microcuentos, una reedición, un autor varón. Lo último le incomoda, y decide que lo dirá abiertamente en la nota de la serie en lugar de esconderlo en una fórmula vaga.
 
-**Paso 5: estimar sin la mención.** Si el exceso de esa semana sobre el ritmo del resto, unos 55 ejemplares, se atribuye a la mención, quedarían cerca de 245 unidades por precio y ruido. Es una suposición gruesa: 245 queda por debajo del umbral de 267.
+**Paso 3: separar constantes y variables.** Constantes: formato pequeño, cubierta de cartulina sin plastificar, nombre de la serie arriba, número en el lomo. Variables: una ilustración distinta por volumen y un color por año.
 
-**Paso 6: conclusión.**
+**Paso 4: ritmo y responsabilidad.** Dos títulos al año. Una lectora externa y Rosa deciden juntas; si no hay acuerdo, el texto no entra ese año.
 
-> «Con el precio en 6 las ventas fueron 300 frente a 200 el mes anterior. Parte puede deberse a una mención en un boletín. Si se descuenta la semana de la mención, las ventas quedan cerca de 245, bajo el umbral de 267 para mantener el ingreso neto. No puedo afirmar que la rebaja fuera rentable. Repetiré la prueba en un mes sin menciones».
+**Versión final:**
 
-**Después.** Camila vuelve a 8, programa la segunda prueba para un mes corriente y anota el plazo de observación posterior.
+> «Orilla publica relatos inéditos de autoras que han vivido en la comarca. Cada volumen contiene una sola historia, pensada para leerse de una vez. Salen dos al año, numerados. Los eligen la dirección de la serie y una lectora invitada.»
 
-### La segunda prueba, planificada
+Nota que la versión final no promete calidad con adjetivos. Ofrece reglas que un lector, una autora o una librera pueden comprobar.
 
-Para la repetición, Camila deja escrito lo siguiente. Precio 6 durante cuatro semanas sin menciones programadas ni publicidad; comparación con las cuatro semanas anteriores a precio 8; umbral de 267 ventas para mantener el ingreso neto; observación de las tres semanas posteriores. Si aparece una mención inesperada, anota las fechas y analiza el periodo con y sin ella. Si las ventas quedan entre 240 y 290, dirá que no puede distinguir con ese volumen y mantendrá el precio anterior. Fijar ese margen de indecisión antes de ver el resultado impide que cualquier cifra cercana al umbral se lea como victoria.
+### Ficha de una colección histórica: Minilibros
 
-### Caso breve: el manual que no se mueve
+Este segundo caso usa una colección real y muestra cómo separar niveles de certeza.
 
-Ignacio Reyes, ficticio, vende un manual de jardinería de 20 a 18 y las ventas pasan de 40 a 42. La elasticidad simple es −0,5 y, con ventas tan pequeñas, las dos unidades son indistinguibles del azar. Conclusión: no hay evidencia de respuesta y la rebaja cuesta dinero. Vuelve a 20.
+**Documentado** (según Memoria Chilena): fue una serie de bolsillo de clásicos chilenos y universales publicada por Editora Nacional Quimantú, empresa creada en 1971; las tiradas de los títulos de la editorial alcanzaban entre veinte mil y cincuenta mil ejemplares; la venta se hacía en librerías, quioscos y a través de sindicatos y organizaciones.
+
+**Inferido** (razonable, pero no probado por esas fuentes): el formato pequeño buscaba bajar el precio y facilitar la lectura en desplazamientos; el quiosco apuntaba a personas que no entraban en librerías.
+
+**Pendiente**: la lista completa de títulos, el precio de cada uno comparado con un salario de la época y cuántos ejemplares se vendieron efectivamente, que no es lo mismo que la tirada.
+
+**Juicio sobre el criterio.** Con lo documentado se puede sostener una regla provisional: textos literarios de Chile y del mundo, en formato pequeño y gran tirada. Para ponerla a prueba habría que mirar qué se entendió por «clásico», cuántos autores chilenos hubo frente a extranjeros y si aparecen autoras. Cada una de esas preguntas se contesta con la lista de títulos, no con la intuición, y la respuesta puede obligarte a reescribir la regla.
+
+Fíjate también en la última distinción. Tirada es lo que se imprime; venta es lo que alguien adquiere; lectura es otra cosa más. Una ficha honrada no convierte una en otra.
 
 ## Práctica
 
-### Taller: análisis de un cambio de precio
+**Objetivo:** analizar una colección histórica y entregar `analisis-coleccion.md`.
 
-**Materiales.** Ventas diarias o semanales antes y después de un cambio real o inventado, hoja de cálculo.
+**Materiales:** acceso a una biblioteca, librería de viejo o catálogo en línea de una biblioteca nacional; cuaderno; cinta métrica si tienes los ejemplares.
 
-**Tiempo.** 100 minutos.
+1. **Elegir (15 min).** Escoge una colección con al menos cinco títulos que puedas ver o catalogar. Puede ser una de las mencionadas o una de tu casa.
+2. **Inventariar (30 min).** Registra en una tabla número, título, autoría, año de la edición que consultas y fuente del dato. Si no hay año, escribe «sin fecha».
+3. **Observar el diseño (25 min).** Anota constantes y variables. Mide el formato. Fotografía o dibuja el lomo y la cubierta.
+4. **Deducir el criterio (25 min).** Escribe la regla que parece explicar la lista. Busca un título que la contradiga.
+5. **Buscar la voz de la casa (20 min).** Localiza un prólogo, prospecto o catálogo donde se declare el propósito, y compáralo con tu regla.
+6. **Describir el público (15 min).** Indica qué señales te permiten pensar en ese público: precio, canal, aparato de notas, lengua. Marca cada una como documentada o inferida.
+7. **Redactar (40 min).** Une todo en una ficha de entre 600 y 900 palabras, con una sección final «Lo que no sé».
 
-1. **Registro (10 min).** Precios, fechas, tienda, condiciones.
-2. **Comparabilidad (15 min).** Elige periodos y anota otras acciones.
-3. **Cálculo (20 min).** Unidades, ingreso bruto y neto, margen.
-4. **Elasticidad (10 min).** Ambos métodos.
-5. **Umbral (10 min).** Unidades necesarias para compensar.
-6. **Factores (20 min).** Lista y, si puedes, control.
-7. **Conclusión (15 min).** Con límites y próxima prueba.
+**Entregables:** `analisis-coleccion.md` e `inventario-coleccion.csv`.
 
-**Entregables.** `elasticidad.md` y la hoja con datos.
-
-**Si no tienes un cambio propio.** Inventa un mes anterior y uno posterior con ventas diarias, introduce en el posterior una segunda causa sin decírsela a quien revise y pídele que descubra qué parte del aumento no puede atribuirse al precio. El ejercicio enseña por qué conviene registrar las condiciones desde el primer día.
+**Cómo verificarlo:** otra persona debe poder tomar tu regla de selección, aplicarla a tres libros que le propongas y llegar a la misma decisión que tú, o entender por qué duda.
 
 ## Ejercicios
 
-En cada ejercicio escribe el método, los porcentajes y una frase sobre lo que el número no permite afirmar.
+**1. Clasifica.** De estos casos inventados, di cuál es colección, serie de autor, sello o género: a) siete novelas con el mismo detective; b) «Faro», marca que publica poesía, ensayo y cómic; c) «Cuadernos del agua», breves ensayos sobre ríos de autores diversos con diseño común.
+*Criterio:* cada respuesta lleva la regla que la justifica.
+*Solución comentada:* a) serie de autor; b) sello; c) colección, porque hay materia, forma y diseño compartidos más allá de un autor.
 
-### 1. Elasticidad simple
+**2. Rompe un criterio.** Toma la regla «libros importantes para entender el presente» y reescríbela para que permita decir no.
+*Criterio:* la nueva versión excluye al menos tres tipos de libro nombrables.
+*Pista:* acota materia, extensión, fecha de escritura y público.
 
-Precio de 10 a 9; unidades de 500 a 560. Calcula.
+**3. Constantes y variables.** Diseña en un boceto el lomo de una colección de diez guías de oficios.
+*Criterio:* se reconoce la serie y se distingue cada tomo sin depender solo del color.
+*Pista:* combina número, palabra clave grande y color.
 
-**Criterio de aceptación:** porcentajes visibles. **Solución comentada:** +12 % / −10 % = −1,2, elástica.
+**4. Cuentas del formato.** Una casa publica cuatro libros al año en cuatro formatos distintos. Enumera tres ahorros y dos pérdidas si los unifica.
+*Criterio:* cada efecto explica su mecanismo; no basta «sale más barato».
+*Solución comentada:* ahorro en compra de papel, en maquetación por plantillas y en almacenaje; pérdida de libertad para textos con imágenes y riesgo de confusión entre tomos.
 
-### 2. Ingreso
+**5. Lee un prospecto con sospecha.** Escribe un anuncio ficticio de una colección de 1920 y después subraya qué frases son comprobables y cuáles son promesa publicitaria.
+*Criterio:* al menos tres de cada tipo, con la prueba que pedirías.
 
-Con los datos anteriores, ¿sube el ingreso total?
-
-**Criterio:** dos ingresos. **Solución comentada:** 5.000 a 5.040; sube 40, muy poco.
-
-### 3. Umbral
-
-Margen unitario pasa de 6 a 5 y antes vendías 300. ¿Cuántas necesitas?
-
-**Criterio:** cálculo. **Solución comentada:** 1.800 / 5 = 360.
-
-### 4. Confusión
-
-Propón tres factores distintos del precio que podrían explicar una subida en diciembre.
-
-**Criterio:** cada uno comprobable. **Pista:** regalos, promociones, novedades.
-
-### 5. Prueba mejor
-
-Diseña una prueba de precio para un libro con 60 ventas al mes. Di si es posible concluir.
-
-**Criterio:** reconoces el ruido. **Pista:** la raíz de 60 es cerca de 8.
+**6. Decide un cierre.** Una serie de divulgación lleva tres años sin vender sus últimos cuatro títulos. Redacta una nota de media página con la decisión.
+*Criterio:* considera a lectores que ya tienen tomos, a autores contratados y existencias.
+*Pista:* cerrar no obliga a descatalogar de inmediato.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Vendí más, gané más» | Solo se miran unidades | Calcula neto y margen |
-| Atribuir todo al precio | No se registran otros factores | Lista y compara con control |
-| Extrapolar a otro libro | Elasticidad tratada como constante | Mide cada caso |
-| Ignorar tramos de comisión | Se usa una regla recordada | Verifica condiciones vigentes |
-| Rebajas continuas | Se busca el pico inmediato | Plan anual y valor de referencia |
-| Decidir con diez ventas | Ruido | Declara que no se puede concluir |
+| «Tienen la misma tapa, así que es una colección» | Se confunde diseño con criterio | Exigir la regla de selección y un ejemplo de exclusión |
+| Criterio hecho de adjetivos | Miedo a excluir | Sustituir «buenos» o «actuales» por reglas comprobables |
+| Se toma la tirada como número de lectores | Se salta de producción a consumo | Separar tirada, venta, préstamo y lectura |
+| El prólogo publicitario se cita como hecho | Se acepta la voz de la casa | Contrastar con la lista real de títulos |
+| Se llama «la primera» a una colección conocida | Repetición sin verificar | Decir «una de las conocidas» y buscar antecedentes |
+| Diseño tan uniforme que no se distinguen tomos | Exceso de constantes | Dar una variable fuerte a cada volumen |
 
-El error más común es celebrar más unidades sin contar el dinero que queda. El más dañino a largo plazo es convertir la rebaja en hábito, porque baja el precio que los lectores consideran normal.
+El error más grave para tu oficio es el primero, porque produce colecciones que se deshacen al cuarto título: la cubierta se repite, pero nadie sabe qué buscar. El más grave para la historia es el tercero: una cifra de tirada impresiona y se cuela en un texto como si fuera una medida de influencia.
 
 ## Autoevaluación
 
-**1. ¿Qué significa una elasticidad de −2?**
+1. ¿Qué diferencia una colección de una saga?
 
 <details><summary>Respuesta</summary>
 
-Que, en ese intervalo, las unidades cambian en proporción el doble que el precio y en sentido contrario.
+En la saga la continuidad está en la obra, sus personajes o su historia. En la colección la continuidad la decide la casa mediante reglas de selección y presentación, y puede reunir obras sin relación entre sus autores.
 
 </details>
 
-**2. ¿Por qué hay dos métodos?**
+2. ¿Por qué la numeración era útil en series económicas?
 
 <details><summary>Respuesta</summary>
 
-Porque el porcentaje depende de la base; el punto medio usa el promedio para que el resultado no dependa del sentido del cambio.
+Permitía identificar y pedir un título con precisión, ordenaba el almacén y el catálogo, y mostraba al lector que existían más volúmenes. No garantiza nada sobre la calidad de la selección.
 
 </details>
 
-**3. ¿Cuándo baja el ingreso total al rebajar?**
+3. ¿Qué tres propiedades tiene un buen criterio?
 
 <details><summary>Respuesta</summary>
 
-Cuando la demanda es inelástica: las unidades crecen menos en proporción que la rebaja.
+Permite excluir, puede ser comprobado por un tercero y se mantiene en el tiempo, o cambia mediante una decisión consciente.
 
 </details>
 
-**4. ¿Por qué el ingreso total no basta?**
+4. ¿Toda colección busca abaratar?
 
 <details><summary>Respuesta</summary>
 
-Porque importa lo neto tras comisiones y costos por unidad; el margen puede caer aunque el ingreso suba.
+No. La Bibliothèque de la Pléiade es una colección de acabado caro y aparato crítico. Lo común entre colecciones es una experiencia definida de antemano, no el precio bajo.
 
 </details>
 
-**5. Margen antes 4 y 250 ventas; después 3. ¿Umbral?**
+5. ¿Qué riesgo trae la uniformidad además del beneficio del reconocimiento?
 
 <details><summary>Respuesta</summary>
 
-1.000 / 3, unas 334 ventas.
+La reputación se comparte en ambos sentidos: un título descuidado perjudica a la serie. Además limita el formato de obras que necesitarían otro.
 
 </details>
 
-**6. ¿Cómo distinguir precio de una promoción simultánea?**
+6. Si un catálogo antiguo anuncia «la biblioteca de todo hogar», ¿qué puedes afirmar?
 
 <details><summary>Respuesta</summary>
 
-Comparando con periodos sin promoción, con un título de control o repitiendo la prueba sin ella.
+Que la casa quiso presentar la serie así y qué público imaginaba. No puedes afirmar que estuviera en los hogares sin datos de ventas o posesión.
 
 </details>
 
-**7. ¿Qué mirarías después de una rebaja?**
+7. ¿Qué decide quien dirige una colección?
 
 <details><summary>Respuesta</summary>
 
-Las semanas posteriores, por si la rebaja adelantó compras.
+Qué entra, en qué orden y ritmo, qué aparato acompaña cada volumen, cómo se equilibran riesgo y seguridad, y cuándo conviene cerrar.
+
+</details>
+
+8. ¿Por qué un código de color no debe ser la única señal de materia?
+
+<details><summary>Respuesta</summary>
+
+Porque hay personas que no distinguen ciertos colores y porque la impresión puede variar el tono. Conviene reforzar con palabra, número o forma.
 
 </details>
 
@@ -403,78 +327,70 @@ Las semanas posteriores, por si la rebaja adelantó compras.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Demanda | demand | Relación entre precio y cantidad comprada. |
-| Elasticidad de precio | price elasticity | Variación porcentual de cantidad entre la de precio. |
-| Elástica | elastic | Valor absoluto mayor que uno. |
-| Inelástica | inelastic | Valor absoluto menor que uno. |
-| Ingreso total | total revenue | Precio por unidades. |
-| Ingreso neto | net receipts | Lo que queda tras comisiones. |
-| Margen unitario | unit margin | Neto menos costo por ejemplar. |
-| Precio de referencia | reference price | Precio que el comprador espera pagar. |
-| Grupo de control | control group | Sin el cambio, para comparar. |
+| Colección | Collection, series | Libros publicados bajo un nombre y reglas comunes de selección y presentación |
+| Director de colección | Series editor | Persona que responde por la coherencia y la selección de una serie |
+| Criterio de selección | Selection criteria | Regla que determina qué obras se admiten y cuáles no |
+| Fondo | Backlist | Títulos publicados hace tiempo que siguen disponibles y vendiéndose |
+| Título ancla | Anchor title | Obra conocida que da visibilidad a los demás volúmenes |
+| Aparato | Editorial apparatus | Prólogo, notas, cronología y otros materiales que acompañan el texto |
+| Tirada | Print run | Número de ejemplares impresos de una vez |
+| Sello | Imprint | Marca editorial bajo la que se publica un conjunto de libros |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** análisis de un cambio de precio con unidades, ingresos antes y después y una conclusión con límites.
+**Artefacto:** `analisis-coleccion.md` con criterio de selección, diseño y público, acompañado de `inventario-coleccion.csv`.
 
 Lista de verificación:
 
-- Precios, fechas y condiciones registrados.
-- Unidades e ingreso bruto y neto, antes y después.
-- Elasticidad con método declarado.
-- Umbral de unidades compensatorias.
-- Factores alternativos discutidos.
-- Conclusión con límites y próxima prueba.
+- [ ] La colección está identificada con editorial, lugar y fechas aproximadas, o se declara que no se conocen.
+- [ ] Hay al menos cinco títulos con la fuente de cada dato.
+- [ ] El criterio está escrito como regla y se señala un caso límite.
+- [ ] El diseño distingue constantes y variables.
+- [ ] Cada afirmación sobre el público está marcada como documentada o inferida.
+- [ ] Existe una sección «Lo que no sé».
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Solo unidades o causalidad sin reserva |
-| Suficiente | Cálculos correctos y conclusión prudente |
-| Sólido | Además, control de factores, efecto posterior y diseño de una prueba |
+| Insuficiente | Describe cubiertas y repite la publicidad; no hay regla ni fuentes |
+| Suficiente | Regla clara, inventario con fuentes y diseño descrito |
+| Sólido | Prueba la regla contra casos límite, separa niveles de certeza y discute costos y exclusiones |
 
 ## Límites
 
-La estimación con pocas observaciones es muy imprecisa. Los modelos de demanda serios usan más datos y técnicas que aquí no se enseñan. Las reglas de precios, comisiones y regulaciones cambian por país y plataforma; verifica su vigencia. La ley sobre competencia, precio fijo u ofertas puede limitar lo que se puede hacer: no es asesoría legal.
+Esta clase no enseña a diseñar cubiertas ni a calcular un escandallo; eso corresponde a Tipografía, diseño y producción física y a La editorial como empresa. La historia de las colecciones que se presenta es selectiva y se concentra en ejemplos europeos, hispanos y chilenos; hubo tradiciones importantes en otras lenguas que no se tratan. Las fechas de inicio se refieren al lanzamiento conocido de cada serie y algunas series cambiaron de dueño, formato y criterio, de modo que describirlas con una sola frase simplifica.
 
-Considera la equidad y el acceso antes de subir precios que afecten a estudiantes o bibliotecas. No uses datos personales para mostrar precios distintos sin base legal y sin transparencia. Si usas inteligencia artificial para calcular, comprueba las fórmulas y declara el uso.
+Si usas inteligencia artificial para reconstruir un catálogo, trata su lista como hipótesis: es frecuente que invente títulos, números o años plausibles. Verifica cada entrada en un catálogo de biblioteca y declara el uso. Si fotografías cubiertas para tu ficha, recuerda que las ilustraciones pueden tener derechos; usarlas en un trabajo de estudio no autoriza a publicarlas, y eso depende de la ley aplicable. No es asesoría legal. Al diseñar, cuida el contraste y el tamaño de letra del lomo para que sea legible.
 
-### ¿Puedo usar una elasticidad que leí en un estudio?
+### Preguntas frecuentes
 
-Solo como contexto. Corresponde a otro mercado, formato y momento; no la apliques a tu libro sin comprobar.
+**¿Puedo llamar colección a dos libros?** Puedes anunciarla, pero hasta que no haya varios títulos regidos por la misma regla es una intención. Di «primeros dos volúmenes» y publica el criterio.
 
-### ¿Y si el libro casi no tiene costo por ejemplar?
+**¿El director de colección cobra regalías?** Depende del acuerdo. Puede haber honorario fijo, porcentaje o ambos. Conviene dejarlo por escrito.
 
-En digital sin costo variable, maximizar el ingreso neto y el margen coincide salvo por tramos de comisión. Aun así, quedan el valor percibido, la relación con lectores y la compatibilidad con la edición impresa.
-
-### ¿Debo subir el precio si la demanda es inelástica?
-
-No automáticamente. Piensa en el valor para el lector, en el acceso, en la relación con las librerías y en la competencia. La elasticidad estimada es frágil, así que una subida grande sobre una base débil puede salir mal. Si decides probar, hazlo en un tramo moderado, con plazo de revisión y una razón que puedas explicar.
-
-### ¿Cuánto debe durar una prueba?
-
-Lo suficiente para cubrir el ciclo semanal y acumular ventas; con poco volumen, meses.
+**¿Una colección digital existe?** Sí, aunque el lomo desaparece. El reconocimiento pasa a la miniatura de la cubierta, al nombre de la serie en los metadatos y al orden numérico que las tiendas muestren.
 
 ## Fuentes
 
-- Manuales introductorios de microeconomía sobre demanda y elasticidad: definiciones y cálculo por punto medio (sugerida, no consultada en esta versión).
-- Amazon KDP, ayuda sobre KDP Reports: confirma que las regalías estimadas pueden no coincidir con lo que se paga y cuándo se actualizan (oficial, consultada el 2026-12-26).
-- Condiciones de precios y comisiones de cada plataforma que uses, con fecha de consulta (sugerida, no consultada en esta versión).
-- Normativa sobre precio de venta del libro y ofertas en tu país (sugerida, no consultada en esta versión).
-- John B. Thompson, Merchants of Culture: contexto sobre precios y descuentos en la edición comercial angloamericana (sugerida, no consultada en esta versión).
+- Memoria Chilena, Biblioteca Nacional de Chile, «Editora Nacional Quimantú (1971-1973)»: respalda la creación de la empresa, sus colecciones, tiradas, canales y cierre. (oficial, consultada el 2026-12-26) https://www.memoriachilena.gob.cl/602/w3-article-3362.html
+- Penguin Books, cronología de la compañía: respalda el inicio en 1935, el precio de seis peniques y el código de colores. (oficial, consultada el 2026-12-26) https://www.penguin.co.uk/company/about-us/company-history/company-timeline
+- Frédéric Barbier, *Historia del libro*: marco general sobre la edición industrial y sus formatos. (sugerida, no consultada en esta versión)
+- Martyn Lyons, *Books: A Living History*: panorama de formatos populares y series. (sugerida, no consultada en esta versión)
+- Roger Chartier, *El orden de los libros*: relación entre forma material, clasificación y lectura. (sugerida, no consultada en esta versión)
+- Robert Escarpit, *La revolución del libro*: análisis clásico del libro de gran difusión. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Se une a Economía de la industria del libro, a Economía del autor y a Analítica de plataformas de autopublicación. Alimenta la recomendación de tirada de la clase de pronóstico.
+La colección enlaza con Edición renacentista y Aldo Manuzio, que ofreció un antecedente de formato coherente, y con Industrialización del libro, que hizo rentable repetirlo. Mira hacia Libro de bolsillo y revolución del paperback, donde la serie barata sale a los quioscos y cambia de escala, y hacia Edición en el siglo XX: grandes casas, donde las colecciones se vuelven parte de catálogos y prestigios. Fuera de este bloque, se conecta con Dirección y gerencia editorial y con Marketing del libro y comunidad.
 
-La siguiente clase, Análisis de catálogo y portafolio, mira el conjunto de tus títulos para decidir cuáles sostienen la editorial, cuáles revisar y cuáles retirar.
+La siguiente clase, Editoriales latinoamericanas y chilenas: historia, lleva la mirada a la región. Guarda tu ficha: verás que las colecciones fueron una de las herramientas con que varias casas latinoamericanas buscaron lectores, y que su suerte dependió tanto de la política y la economía como del acierto editorial.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.11](../../42/11/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.13 →](../../42/13/README.md)**
+**[← Clase 42.11](../../42/11/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.13 →](../../42/13/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

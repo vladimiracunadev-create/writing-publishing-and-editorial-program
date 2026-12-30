@@ -403,11 +403,11 @@ Las fechas de primeras imprentas y primeras obras a veces se revisan con nuevos 
 
 ## Fuentes
 
-- Lucien Febvre y Henri-Jean Martin, *La aparición del libro* (1958 en francés). Qué respalda: la historia del libro impreso, el taller y el mercado (sugerida, no consultada en esta versión).
-- Elizabeth L. Eisenstein, *La imprenta como agente de cambio* (1979 en inglés). Qué respalda: la tesis sobre los efectos culturales de la imprenta, discutida después (sugerida, no consultada en esta versión).
-- Adrian Johns, *The Nature of the Book* (1998). Qué respalda: la cautela frente a suponer que lo impreso era fiable o estable desde el comienzo (sugerida, no consultada en esta versión).
-- José Toribio Medina, trabajos sobre la historia de la imprenta en América. Qué respalda: la llegada de talleres y primeros impresos (sugerida, no consultada en esta versión).
-- UNESCO, programa Memoria del Mundo, registro del *Jikji*. Qué respalda: la existencia y fecha del impreso coreano (sugerida, no consultada en esta versión).
+- Lucien Febvre y Henri-Jean Martin, *La aparición del libro* (1958 en francés). Qué respalda: la historia del libro impreso, el taller y el mercado. (ficha confirmada: https://openlibrary.org/works/OL15723852W; consultada el 2026-12-27; contenido no consultado).
+- Elizabeth L. Eisenstein, *La imprenta como agente de cambio* (1979 en inglés). Qué respalda: la tesis sobre los efectos culturales de la imprenta, discutida después. (ficha confirmada: https://openlibrary.org/works/OL17488835W; consultada el 2026-12-27; contenido no consultado).
+- Adrian Johns, *The Nature of the Book* (1998). Qué respalda: la cautela frente a suponer que lo impreso era fiable o estable desde el comienzo. (ficha confirmada: https://openlibrary.org/works/OL2744853W; consultada el 2026-12-27; contenido no consultado).
+- José Toribio Medina, trabajos sobre la historia de la imprenta en América. Qué respalda: la llegada de talleres y primeros impresos. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb32437009r; consultada el 2026-12-27; contenido no consultado).
+- UNESCO, programa Memoria del Mundo, registro del *Jikji*. Qué respalda: la existencia y fecha del impreso coreano. (verificada: https://www.bnf.fr/en/jikji-treasure-world-printing; consultada el 2026-12-27; página de la biblioteca que conserva el ejemplar; informa del impreso de 1377 y de su inscripción en 2001; la de la UNESCO no se pudo abrir).
 
 ## Conexiones y siguiente paso
 

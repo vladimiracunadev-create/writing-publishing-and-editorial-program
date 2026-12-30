@@ -1,364 +1,490 @@
 <div align="center">
 
-# 📗 Clase 28.06 — Estructura de un artículo científico
+# 📗 Clase 28.06 — ONIX para libros
 
-**Bloque 28 · Publicación científica y editorial académica · clase 6 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 6 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.05](../../28/05/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.07 →](../../28/07/README.md)**
+**[← Clase 28.05](../../28/05/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.07 →](../../28/07/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-Vienes de recorrer el ecosistema, los tipos de publicación, la revisión por pares, el acceso abierto y la editorial universitaria. En todo ese recorrido el artículo apareció como un paquete que se envía, evalúa y publica. Hoy lo abrirás por dentro para ver cómo se organiza y por qué.
+Ya tienes los ingredientes: identificadores, materias y el criterio de que cada dato vive en una ficha maestra. Esta clase responde al problema de cómo llegan a decenas de receptores sin que alguien los teclee decenas de veces. Ayuda haber visto alguna vez un archivo XML, es decir, un texto con etiquetas que abren y cierran; no necesitas programar.
 
-El caso conductor es ficticio. Belisario Antileo, inventado, es técnico agrícola y trabajó con un grupo de productores en parcelas de ladera. Probaron dejar una cubierta de restos vegetales entre hileras y midieron cuánta tierra bajaba con las lluvias. Tiene un borrador de doce páginas donde todo está mezclado: cuenta cómo empezó la idea, describe las mediciones, da opiniones sobre lo que debería hacer el gobierno, pone resultados entre dos párrafos de historia y termina pidiendo apoyo. La pregunta es cómo ordenarlo para que un lector pueda entender, juzgar y usar lo que hay.
+El caso conductor es inventado. Julia Sandoval, de Ediciones Tres Orillas, envía cada semana a su distribuidora un archivo con los cambios del catálogo. Un lunes, la distribuidora contesta que un producto fue rechazado y que otro «se publica con el precio equivocado». El archivo, abierto con un editor de texto, es una pared de etiquetas. Julia solo sabe leer las primeras líneas.
 
-Vas a producir `esquema-imryd.md`: un esquema de un artículo real con la función de cada sección y su resumen reescrito. Lo usarás al preparar un manuscrito y en el proyecto final.
+Al terminar habrás leído y anotado un registro ONIX de un título, identificando cada bloque y explicando con tus palabras qué dice cada campo importante.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar la función de introducción, métodos, resultados y discusión y el hilo que las une.
-2. Redactar un título informativo y elegir palabras clave que ayuden a encontrar el trabajo.
-3. Escribir un resumen que permita entender el trabajo sin leer el cuerpo.
-4. Detectar material que está en la sección equivocada y reubicarlo.
-5. Reconocer las variantes de la estructura según la disciplina y el tipo de contribución.
-6. Separar resultado, interpretación y recomendación.
-7. Desmontar un artículo publicado e identificar su función sección por sección.
+1. Explicar qué es ONIX para libros y qué problema resuelve.
+2. Describir la estructura de un mensaje: cabecera, productos y bloques.
+3. Leer un campo codificado y buscar su significado en la lista de códigos.
+4. Identificar en un registro el identificador, la forma del producto, el título, la autoría, la materia, la publicación, el suministro y el precio.
+5. Distinguir un error de estructura de un error de sentido.
+6. Explicar por qué se registran la versión de la norma y la de las listas de códigos.
+7. Proponer una corrección en la ficha maestra, no en el archivo aislado.
 
 ## Por qué importa
 
-Un artículo se lee de formas muy distintas. Alguien busca si le sirve y mira título y resumen. Otro quiere el dato y va a una tabla. Otro evalúa el método antes de creer nada. Una estructura reconocible permite a cada lector llegar adonde necesita sin leerlo todo, y permite al autor comprobar que no falta ninguna pieza del razonamiento.
+Sin un formato común, cada tienda pide su propia hoja: la columna «autor» de una se llama «creador» en otra, y el precio aparece con moneda, sin moneda o con impuestos sin decirlo. Un formato compartido permite que la editorial describa una vez y que muchos receptores interpreten de la misma manera. A cambio exige disciplina: un código mal puesto no se ve como error a simple vista, y el receptor lo aplica literalmente.
 
-Cuando las funciones se mezclan, pasan cosas concretas. Un revisor no encuentra cuántas parcelas se midieron porque el número está escondido en la introducción. Un lector toma una opinión por resultado porque aparece junto a las cifras. Una conclusión afirma más de lo que los datos muestran porque nada obligó a separarlas. Ordenar no es un adorno: es parte del razonamiento.
-
-Para quien edita, la estructura es la herramienta de diagnóstico más rápida. Antes de tocar una coma, puedes preguntar a cada párrafo qué función cumple y si está donde debe.
+Saber leer ONIX, aunque no lo escribas a mano, te permite contestar la pregunta que de verdad importa cuando algo falla: ¿el dato está mal en mi origen, en la conversión o en el receptor?
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Introducción | Lleva de lo conocido a la pregunta | Justifica por qué leer |
-| Métodos | Describe qué se hizo | Permite juzgar y repetir |
-| Resultados | Presenta lo obtenido | Separa datos de opiniones |
-| Discusión | Interpreta, compara y limita | Da sentido sin exagerar |
-| Título y resumen | Anuncian el contenido | Deciden si se encuentra y se lee |
-| Variantes | Cada área ajusta la forma | Evita imponer un molde |
+| XML | Etiquetas anidadas con contenido | Permite estructurar y validar |
+| Producto | Un registro por artículo vendible | Cada formato se describe por separado |
+| Bloques | Agrupan datos por función | Facilitan leer y actualizar |
+| Códigos | Listas oficiales y versionadas | Evitan que cada uno escriba a su manera |
+| Validación | Comprobar contra el esquema | Detecta parte de los errores, no todos |
 
 ## La idea, paso a paso
 
-### Por qué existe una estructura
+### Qué es ONIX
+
+**ONIX for Books** es un estándar de intercambio en formato XML para describir productos del comercio del libro y su suministro. Lo mantiene EDItEUR, con la participación de grupos nacionales del sector. No es una base de datos ni una aplicación: es un **acuerdo sobre cómo escribir** la información para que un sistema pueda leerla y otro generarla.
+
+La versión en uso es la de la serie 3. En la fecha de consulta de esta clase, la publicación vigente es la 3.1.3 y la lista de códigos es la emisión número 75. Existió una serie 2.1 que EDItEUR dejó de documentar, aunque algunas organizaciones la siguieron usando durante años. No des por hecho qué versión acepta un receptor: pregúntalo.
+
+El sufijo «para libros» conviene tenerlo presente: hay otras familias ONIX para publicaciones periódicas y derechos. Aquí solo hablamos de libros y productos relacionados.
+
+### XML en cinco minutos
+
+XML es texto con **elementos**. Cada elemento abre con una etiqueta, contiene algo y cierra. Los elementos pueden contener otros, formando un árbol. Un atributo es una información escrita dentro de la etiqueta de apertura.
+
+```xml
+<Contributor>
+  <SequenceNumber>1</SequenceNumber>
+  <ContributorRole>A01</ContributorRole>
+  <PersonName>Berta Ocaña</PersonName>
+</Contributor>
+```
+
+Se lee: hay un colaborador, es el primero, su función tiene el código A01 (que en la lista de funciones significa autoría) y su nombre es Berta Ocaña. El ejemplo es ficticio y está simplificado.
+
+Dos reglas prácticas. Primera, el orden importa: el esquema define qué elementos van antes que otros, y un archivo con los elementos correctos en orden equivocado puede ser rechazado. Segunda, los caracteres especiales del texto, como el signo que abre etiquetas o el ampersand, deben escaparse, o el archivo deja de ser XML bien formado. Las herramientas lo hacen por ti; escribir a mano es donde aparecen estos fallos.
+
+ONIX admite dos formas de nombrar las etiquetas: nombres de referencia legibles, como `PersonName`, y etiquetas cortas. Significan lo mismo; lo que cambia es la legibilidad y el tamaño del archivo. En los ejemplos usaremos las legibles.
+
+### El mensaje y el producto
+
+Un envío es un **mensaje** (`ONIXMessage`) con una cabecera (`Header`) y uno o más productos (`Product`). La cabecera dice quién envía, a quién y cuándo. Cada producto corresponde a **un artículo que se vende**: la tapa blanda es un producto, el EPUB otro.
+
+![Capas anidadas de un mensaje ONIX: el mensaje, el producto, los bloques temáticos y los campos con sus códigos](../../../assets/diagramas/clases/28-06-1.svg)
+
+Las capas muestran que el mensaje contiene productos, que los productos contienen bloques y que los bloques contienen campos. La conclusión es que, para encontrar un dato, bajas por las capas en lugar de buscar una palabra en toda la pantalla. Deja de valer si imaginas que cada bloque es independiente: algunos campos solo tienen sentido leyendo otros, como un precio que depende del territorio y del canal donde se aplica.
+
+Cada producto lleva una **referencia de registro** (`RecordReference`), un identificador del envío que la editorial mantiene constante para ese producto, de modo que una actualización se asocia con el registro anterior. No es el ISBN, aunque a veces se construya a partir de él. Lleva también un **tipo de notificación** (`NotificationType`) que dice si es un aviso anticipado, la información confirmada, una actualización parcial o una retirada. Si te equivocas aquí, el receptor puede ignorar el envío o borrar algo.
+
+### Los bloques
+
+Los datos de un producto se agrupan en bloques. Los que más usarás:
+
+- **Descriptivo** (`DescriptiveDetail`): forma del producto, medidas, título, colaboradores, lengua, extensión y materias.
+- **Colateral** (`CollateralDetail`): textos de apoyo como la descripción, recursos como la cubierta y otros materiales.
+- **Contenido** (`ContentDetail`): la estructura interna, como capítulos, cuando se quiere describir.
+- **Publicación** (`PublishingDetail`): sello, editorial, estado de publicación, fechas y derechos de venta.
+- **Material relacionado** (`RelatedMaterial`): obras o productos vinculados, como otras ediciones.
+- **Suministro** (`ProductSupply`): quién abastece, disponibilidad, precios y condiciones por mercado.
+
+El orden de arriba sigue a grandes rasgos el orden en el archivo. No todos los bloques son obligatorios en todos los envíos; depende del tipo de producto y del receptor, que puede exigir más que la norma.
+
+### Los códigos
+
+Una gran parte de los campos no contiene palabras sino **códigos** de listas numeradas, con un valor y un significado. Por ejemplo, un tipo de identificador 15 corresponde a ISBN-13 y 03 a GTIN-13; un código de forma de producto BC indica libro en rústica, BB tapa dura, y ED una descarga digital. El formato del archivo digital se precisa en un campo de detalle, como E101 para EPUB o E107 para PDF. Estos valores corresponden a las listas de códigos vigentes y **siempre** se comprueban en la lista actual antes de usarlos.
 
-Imagina que cada artículo se organizara a gusto de su autor. Cada lector tendría que aprender un mapa nuevo y adivinar dónde están las respuestas. Las comunidades científicas fueron acordando formas estables que facilitan leer, evaluar y comparar. La más conocida en muchas áreas experimentales y de salud se abrevia **IMRyD** en español, por introducción, métodos, resultados y discusión, o IMRaD en inglés.
+La ventaja de codificar es que el receptor no interpreta palabras sueltas. La desventaja es que un código equivocado parece tan legítimo como uno correcto. La costumbre de leer el significado junto al número evita muchos errores: anota en tu registro comentado «BC, rústica», no solo «BC».
 
-La estructura refleja el orden del razonamiento, no necesariamente el orden en que se hizo la investigación ni en que se escribe. Puedes empezar por los métodos, que ya conoces, luego los resultados, después la discusión y dejar para el final la introducción y el resumen. El lector recibe un recorrido lógico aunque tú lo hayas construido desordenado.
+Las listas se actualizan varias veces al año: se añaden códigos, se precisan descripciones y a veces se marcan como obsoletos. Por eso se registra **qué emisión** usaste.
 
-**Límite.** La estructura no convierte un mal estudio en uno bueno. Un artículo perfectamente ordenado puede tener una pregunta trivial o un método que no la responde. El orden hace visible el fallo, que es útil, pero no lo arregla.
+### Un registro leído bloque a bloque
 
-![Cinco pasos que muestran cómo la pregunta de la introducción se conecta con métodos, resultados, discusión y conclusión](../../../assets/diagramas/clases/28-06-1.svg)
+El siguiente fragmento es ficticio, resumido y no está completo. No lo envíes como está.
 
-La figura muestra el hilo que debe recorrer el texto. Cada eslabón responde al anterior: si la pregunta habla de erosión y los métodos miden rendimiento del cultivo, el hilo está roto. Si la conclusión recomienda una ley y los datos tratan de doce parcelas, el último eslabón se estiró demasiado. El esquema deja de ajustarse en trabajos donde no hay una pregunta única, como ensayos o revisiones, pero la idea de coherencia entre inicio y final sigue valiendo.
+```xml
+<Product>
+  <RecordReference>ES-TRESORILLAS-9788400990015</RecordReference>
+  <NotificationType>03</NotificationType>
+  <ProductIdentifier>
+    <ProductIDType>15</ProductIDType>
+    <IDValue>9788400990015</IDValue>
+  </ProductIdentifier>
+  <DescriptiveDetail>
+    <ProductComposition>00</ProductComposition>
+    <ProductForm>BC</ProductForm>
+    <TitleDetail>
+      <TitleType>01</TitleType>
+      <TitleElement>
+        <TitleElementLevel>01</TitleElementLevel>
+        <TitleText>La sal de los tejados</TitleText>
+        <Subtitle>Una novela de puerto</Subtitle>
+      </TitleElement>
+    </TitleDetail>
+    <Contributor>
+      <SequenceNumber>1</SequenceNumber>
+      <ContributorRole>A01</ContributorRole>
+      <PersonName>Berta Ocaña</PersonName>
+    </Contributor>
+    <Language>
+      <LanguageRole>01</LanguageRole>
+      <LanguageCode>spa</LanguageCode>
+    </Language>
+    <Extent>
+      <ExtentType>00</ExtentType>
+      <ExtentValue>224</ExtentValue>
+      <ExtentUnit>03</ExtentUnit>
+    </Extent>
+    <Subject>
+      <MainSubject/>
+      <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+      <SubjectCode>FV</SubjectCode>
+    </Subject>
+  </DescriptiveDetail>
+  <PublishingDetail>
+    <Publisher>
+      <PublishingRole>01</PublishingRole>
+      <PublisherName>Ediciones Tres Orillas</PublisherName>
+    </Publisher>
+    <PublishingStatus>04</PublishingStatus>
+    <PublishingDate>
+      <PublishingDateRole>01</PublishingDateRole>
+      <Date>20260404</Date>
+    </PublishingDate>
+  </PublishingDetail>
+  <ProductSupply>
+    <SupplyDetail>
+      <Supplier>
+        <SupplierRole>01</SupplierRole>
+        <SupplierName>Ediciones Tres Orillas</SupplierName>
+      </Supplier>
+      <ProductAvailability>20</ProductAvailability>
+      <Price>
+        <PriceType>02</PriceType>
+        <PriceAmount>18.00</PriceAmount>
+        <CurrencyCode>EUR</CurrencyCode>
+      </Price>
+    </SupplyDetail>
+  </ProductSupply>
+</Product>
+```
 
-### La introducción: de lo conocido a la pregunta
+Leamos. La **referencia** identifica el registro. La notificación 03 indica información confirmada. El **identificador** dice que el número que sigue es un ISBN-13. En la **descripción**, ProductComposition 00 indica un artículo de un solo componente y BC, rústica. El **título** tiene tipo 01 (título distintivo) y nivel 01 (nivel del producto); el subtítulo va en su propio campo. La **colaboradora** con función A01 es la autora, primera en orden. La **lengua** 01 es la del texto, con el código de tres letras para castellano. La **extensión** 00 con unidad 03 significa páginas de contenido principal. La **materia** principal está en el esquema 93, que identifica las categorías de Thema, con el código FV, ficción histórica.
 
-La **introducción** contesta por qué este trabajo merece existir. Suele avanzar de lo general a lo particular: el problema, lo que ya se sabe, lo que falta o está en disputa y, al final, qué pregunta se aborda y cómo. No es una historia completa del tema ni un catálogo de lecturas.
+En **publicación**, la función 01 es editorial; el estado 04, activo; la fecha 20260404 sigue el patrón año, mes y día. En **suministro**, se indica quién abastece, que el producto está disponible (20) y un precio de tipo 02, que en la lista corresponde al precio de venta recomendado con impuestos incluidos, en euros.
 
-El mecanismo que sostiene una buena introducción es el **hueco**: algo que se ignora, que se contradice o que no se ha probado en cierto contexto. Si no hay hueco, el lector no sabe para qué seguir. Si el hueco es «nadie lo ha estudiado en mi pueblo», hay que explicar por qué importa que sea en tu pueblo: suelo, clima, cultivo o condiciones que cambian la respuesta.
+Observa lo que **no** dice este fragmento: ni territorios de venta, ni impuestos detallados, ni medidas, ni descripción. Un receptor podría exigirlos.
 
-**Ejemplo.** «Las pérdidas de suelo por lluvia en laderas cultivadas preocupan a los productores de la zona. Las cubiertas vegetales se han recomendado para reducirlas, pero los estudios disponibles se han hecho sobre todo en pendientes suaves y con cultivos distintos. No se sabe cuánto reducen la pérdida en las laderas pronunciadas de esta comarca. En este trabajo comparamos parcelas con y sin cubierta durante dos temporadas». En cuatro frases hay problema, conocimiento, hueco y objetivo.
+### Precio, territorio y fecha: donde más se rompe
 
-**Contraejemplo.** Una introducción que empieza por la historia de la agricultura, recorre tres siglos y llega a la pregunta en la página tres pierde al lector antes de ofrecerle una razón para quedarse.
+El precio es el campo con más condiciones ocultas. El **tipo** dice si incluye impuestos y si es recomendado o fijo; la **moneda** evita confundir pesos con euros; el **territorio** limita dónde aplica; y puede haber precios distintos para distintos mercados o periodos. Un precio sin moneda es ambiguo y muchos receptores lo rechazan. Las reglas sobre precio fijo del libro e impuestos dependen de la ley de cada país; consulta a quien corresponda y no lo deduzcas del formato.
 
-Conviene que las afirmaciones sobre lo conocido vayan citadas y que las citas digan de verdad lo que el texto les atribuye. Verificar eso es una tarea de edición que se trata en las clases de citas y estilos.
+Las fechas también tienen formato y **función**: publicación, fecha de embargo, fecha de puesta a la venta, fecha desde la que rige un precio. Confundir la de puesta a la venta con la de publicación produce librerías que anuncian un libro que no pueden vender.
 
-### Los métodos: lo que permite juzgar
+La **disponibilidad** cambia a menudo y debe actualizarse: próximo, disponible, agotado, fuera de catálogo. Un libro que sigue apareciendo como disponible cuando no lo está genera pedidos que no se pueden servir.
 
-Los **métodos** describen qué se hizo con el detalle suficiente para que otra persona competente pueda evaluarlo y, en lo posible, repetirlo. Incluyen el diseño, los participantes o muestras, cómo se eligieron, qué se midió y cómo, qué se comparó, cómo se analizaron los datos y qué aprobaciones o permisos hubo cuando correspondían.
+### Varios colaboradores y sus funciones
 
-La prueba de suficiencia es concreta: ¿podría un colega saber cuántas parcelas, de qué tamaño, con qué pendiente, en qué fechas, con qué instrumento y cómo se asignó la cubierta? Si Belisario escribe «medimos el suelo perdido», no se puede juzgar. Si escribe cómo colocó recipientes al pie de cada parcela, cuándo los vació y cómo secó y pesó el material, sí.
+Los libros rara vez tienen una sola persona detrás. Autoría, traducción, ilustración, prólogo y edición crítica son funciones distintas, y ONIX las expresa con códigos diferentes en `ContributorRole`. Cada colaborador ocupa su propio elemento `Contributor`, con un número de secuencia que indica el orden en que deben aparecer. No escribas dos nombres en el mismo campo: un receptor tratará la cadena entera como una sola persona y perderás la búsqueda por cualquiera de las dos.
 
-Los métodos no son el lugar para resultados ni para defensas. «Se usaron seis parcelas, que mostraron gran diferencia» mezcla. Tampoco se ocultan las desviaciones: si en una fecha un recipiente se desbordó y el dato se descartó, se dice.
+El orden no es decorativo. En muchas tiendas el primero es el que se muestra junto al título, de modo que si la traductora figura antes que la autora por error, el libro se presentará como suyo. La función determina además a quién se agrupa: un buscador que une las obras de una ilustradora necesita saber que ilustró, no que escribió.
 
-En muchos campos existen **guías de reporte**, listas acordadas de lo que un tipo de estudio debería informar. La red EQUATOR reúne guías para investigación en salud. Úsalas como lista de comprobación si tu área las tiene, sin convertir su cumplimiento en prueba de calidad.
+Cuando hay un identificador de persona, como un ISNI, se puede añadir junto al nombre. No es obligatorio, pero ayuda a no confundir homónimos. Si la persona no quiere que figure, respétalo.
 
-### Los resultados: lo que se obtuvo
+### Forma del producto, medidas y detalle
 
-Los **resultados** presentan los hallazgos en el orden que responde a la pregunta, no necesariamente en el orden en que se obtuvieron. Texto, tablas y figuras se reparten el trabajo: las tablas guardan cifras exactas, las figuras muestran patrones, y el texto dice qué mirar sin repetir cada número.
+La **forma del producto** dice qué se vende; el **detalle de forma** precisa. Dos EPUB con y sin protección pueden compartir la forma general y diferir en otros campos, por ejemplo en los que describen restricciones técnicas. Las medidas y el peso se declaran en un conjunto de elementos de medida: cada uno lleva un tipo (alto, ancho, grosor, peso), un valor y una unidad. Declarar el valor sin la unidad, o mezclar milímetros con pulgadas en el mismo registro, produce medidas absurdas en la ficha de una tienda.
 
-La tentación es interpretar mientras se muestra. Una frase como «la cubierta protegió el suelo gracias a que frenó el agua» combina un resultado con una explicación que quizá no se midió. En resultados: «la pérdida fue menor en las parcelas con cubierta». En discusión: «la cubierta podría frenar el agua y retener partículas».
+Verifica las medidas contra el objeto real, no contra el diseño previsto. La diferencia entre el formato solicitado a imprenta y el entregado suele ser pequeña, pero el grosor depende del papel y puede alterar el cálculo de envío.
 
-![Dos columnas que comparan una frase propia de resultados con una frase propia de la discusión](../../../assets/diagramas/clases/28-06-3.svg)
+### Textos, cubierta y recursos
 
-La comparación muestra el cambio de voz. La primera frase se sostiene con las mediciones; la segunda propone un mecanismo y usa «podría». Deja de funcionar si el estudio sí midió la velocidad del agua: entonces parte de la explicación pasa a ser resultado. La regla no es qué palabras están permitidas en cada sección sino qué se midió.
+El bloque colateral transporta la descripción y otros textos mediante elementos que indican **tipo de texto** y **audiencia**, además del texto. Una misma ficha puede incluir una descripción corta y una larga como tipos diferentes. Los textos admiten a veces formato interno, pero solo si se declara el tipo de formato; pegar etiquetas de una página web sin indicarlo produce símbolos visibles en la tienda.
 
-Informa también lo que no salió como esperabas. Un resultado sin diferencia, o con diferencia contraria, es información. Omitirlo da una imagen falsa del estudio. Y acompaña las cifras con lo necesario para entenderlas: unidades, número de observaciones y medida de variación cuando corresponda.
+Por último, recuerda que las imágenes, como la cubierta, no viajan dentro del XML: se declara un recurso con una dirección donde descargarlo, su tipo y a veces sus fechas de validez. Si la dirección deja de funcionar o el archivo cambia sin aviso, los receptores muestran una cubierta antigua o ninguna. Es otra forma de identificador que requiere mantenimiento.
 
-### La discusión: sentido y límites
+Toda reseña o elogio que incluyas debe tener autorización y atribución. Que el formato tenga un campo para citas no significa que puedas reproducirlas.
 
-La **discusión** responde qué significan los resultados. Suele empezar resumiendo la respuesta a la pregunta en dos o tres frases, compara con trabajos anteriores, propone explicaciones, reconoce límites y sugiere qué investigar después. Algunas revistas separan una sección de conclusiones.
+### Obras relacionadas y series
 
-Los **límites** no son una fórmula de cortesía. Deben decir cómo cada uno podría afectar la conclusión: «medimos dos temporadas, ambas con lluvias por debajo de lo habitual según los registros locales; el efecto en años de lluvias intensas puede ser distinto». Un límite genérico, como «el estudio es pequeño», no orienta al lector.
+El mismo libro puede tener hermanos: la edición anterior, el EPUB, la traducción. El bloque de material relacionado permite enlazarlos diciendo qué relación hay. Esto ayuda a una tienda a mostrar «disponible también en» y a una biblioteca a agruparlos. El error típico es declarar una relación equivocada, como marcar como sustitución lo que es solo otro formato.
 
-Cuidado con los saltos. De «en estas seis parcelas se perdió menos suelo» no se sigue «las cubiertas vegetales resuelven la erosión en la región» ni «el gobierno debe obligar a usarlas». La recomendación puede aparecer como propuesta, rotulada como tal, con sus condiciones.
+Para series y colecciones hay un espacio propio, dentro de la descripción, con el nombre de la serie y el número del volumen. No escribas la serie en el subtítulo: se mostrará duplicada o desordenada, y el número no se podrá usar para ordenar.
 
-### El título
+### Accesibilidad y restricciones
 
-El título es lo más leído. Debe decir de qué trata el trabajo con la precisión necesaria para encontrarlo y sin prometer más de lo que hay. Los títulos informativos suelen nombrar el fenómeno, el contexto y a veces el diseño: «Cubierta de restos vegetales y pérdida de suelo en laderas cultivadas: una comparación de dos temporadas».
+ONIX permite declarar rasgos de accesibilidad de un producto digital mediante códigos específicos, así como restricciones de uso. No se declara «accesible» a secas: se declaran rasgos verificados, como la existencia de textos alternativos o la navegación estructurada, según las listas vigentes. Declarar lo que el archivo no cumple es un error grave para quien compra para una institución. La evidencia se guarda junto a la ficha; el tema se desarrolla en Metadatos de accesibilidad y de derechos.
 
-Un título que anuncia una conclusión, como «Las cubiertas detienen la erosión», afirma más de lo que dos temporadas permiten. Un título ingenioso sin palabras del tema, como «Cuando la tierra se queda», puede no aparecer en ninguna búsqueda. Algunas áreas aceptan subtítulos o juegos; las normas de la revista mandan.
+### Varios mercados, varios precios
 
-### El resumen
+Cuando un libro se vende en más de un país, el bloque de suministro puede repetirse con condiciones distintas. Cada uno declara territorio, quién abastece, disponibilidad y precios. Sin territorio explícito, el receptor puede interpretar que un precio vale en todas partes, o rechazarlo. Cuida también las fechas: un precio nuevo con una fecha de inicio futura debe convivir con el actual sin borrarlo.
 
-El **resumen** es un artículo en miniatura. Quien lo lea debe saber qué se preguntó, cómo se estudió, qué se encontró y qué significa. Muchos lectores no irán más lejos y muchas bases de datos solo muestran el resumen. Algunas revistas piden un resumen **estructurado**, con apartados rotulados; otras, un párrafo corrido.
+La regla de trabajo es escribir en la ficha maestra, para cada mercado, qué precio, qué moneda, desde cuándo y con o sin impuestos. El archivo solo traduce esas decisiones; si la ficha no las contiene, la exportación inventará por ti o dejará huecos.
 
-Reglas útiles: incluir los datos principales, no solo «se discuten los resultados»; no introducir nada que no esté en el cuerpo; no usar siglas sin explicar; evitar citas salvo que la revista lo permita; respetar la extensión pedida.
+### Actualizaciones y borrados
 
-**Contraejemplo.** «Se presenta un estudio sobre las cubiertas vegetales. Se analizan sus efectos y se ofrecen conclusiones de interés para la región». Tres frases que no informan nada.
+Cada vez que cambia algo, se envía de nuevo el producto o el bloque que corresponda, según las reglas que tu receptor admita. La regla práctica es no suponer que el silencio conserva: hay receptores que, al recibir un producto completo sin un campo, lo vacían. Antes de enviar cambios parciales, comprueba cómo los interpreta quien los recibe.
 
-### Palabras clave
+La **retirada** de un registro tiene su propio tipo de notificación y no equivale a «agotado». Un libro agotado sigue existiendo en catálogos; un registro borrado por error puede desaparecer de tiendas y romper historiales.
 
-Las **palabras clave** ayudan a que el trabajo se encuentre. Conviene que añadan términos que no están en el título, que usen vocabulario de la comunidad y, si existe un vocabulario controlado en tu área, que lo tengan en cuenta. Ya viste en el bloque de metadatos que describir bien es parte de publicar.
+### Cómo se valida
 
-### Lectura por capas
+![Secuencia de seis pasos desde la ficha maestra hasta la comprobación de lo publicado, con validación antes de enviar](../../../assets/diagramas/clases/28-06-2.svg)
 
-![Cuatro capas de lectura de un artículo desde el título hasta el texto completo, cada una con más detalle que la anterior](../../../assets/diagramas/clases/28-06-2.svg)
+El flujo coloca la validación de estructura y la revisión de sentido como pasos separados. La conclusión es que ninguna sustituye a la otra y que se comprueba después lo publicado. Deja de valer si se cree que un receptor que acepta un archivo lo da por correcto: aceptar significa que pudo leerlo, no que los datos sean ciertos.
 
-La figura muestra que un artículo se lee por niveles. Cada capa debe ser coherente con las demás: un resumen que anuncia una reducción importante y una tabla que muestra poca diferencia destruyen la confianza. La figura no dice que todos lean en ese orden; algunas personas empiezan por las figuras y otras por los métodos. Lo que sostiene es que cada parte debe entenderse por sí misma y no contradecir a las otras.
+EDItEUR publica esquemas para validar la estructura; hay versiones más estrictas que comprueban además algunas reglas de uso. Un programa puede abrir el archivo y decir que falta un elemento o que un código no existe. No puede saber si la tapa blanda cuesta 18 o 81 euros.
 
-### Figuras y tablas dentro de la estructura
+![Dos columnas que comparan los errores que detecta un validador de esquema con los que solo detecta una revisión de sentido](../../../assets/diagramas/clases/28-06-3.svg)
 
-Cada figura o tabla cumple una función dentro de resultados, a veces de métodos. Debe citarse en el texto, numerarse en orden y poder entenderse con su título y notas. Su diseño ocupa una clase propia; ahora fíjate en que la estructura determina dónde van y qué preguntan.
+Las columnas resumen la diferencia. La conclusión es que la revisión humana de campos críticos (identificador, forma, título, fecha, precio, disponibilidad) sigue siendo necesaria. Deja de valer como división tajante: una validación con reglas de negocio puede detectar algunos errores de sentido, como una fecha de publicación anterior al año en que se fundó la editorial, pero nunca todos.
 
-### Variantes según el área
+### El cabezal: pequeño y decisivo
 
-No todas las disciplinas usan IMRyD. En **humanidades**, el artículo suele organizarse como argumento: introducción con la tesis, apartados temáticos o cronológicos, y conclusión. En **matemáticas**, definiciones, teoremas y demostraciones. En estudios **cualitativos**, resultados y discusión a menudo se entrelazan porque la interpretación es parte del análisis; es legítimo si se declara y si queda claro qué es testimonio y qué es lectura. En **informes de caso**, presentación, intervención, evolución y discusión. En **revisiones**, pregunta, método de búsqueda, síntesis y límites. Algunas revistas colocan los métodos al final. La guía de autores decide.
+La cabecera del mensaje parece un trámite, pero determina cómo se interpreta lo que sigue. Indica quién envía, a veces quién recibe, la fecha y hora de envío y, opcionalmente, valores por defecto, como la moneda o la lengua que se aplicarán cuando un producto no los especifique. Los valores por defecto ahorran repetición y también esconden sorpresas: un producto sin moneda heredará la de la cabecera, aunque en su ficha maestra fuera otra. Si usas valores por defecto, documéntalos y revísalos; si tu catálogo mezcla mercados, puede ser más seguro declarar cada dato en su producto.
 
-**Decisión práctica.** Si no sabes qué estructura usar, abre cinco artículos recientes de la revista destino, anota sus encabezados y busca el patrón. Después lee la guía de autores; si difieren, manda la guía.
+La fecha de envío permite al receptor ordenar actualizaciones cuando llegan dos en desorden. Comprueba que el reloj y la zona horaria de tu sistema sean correctos; un mensaje con fecha atrasada puede ser descartado como obsoleto.
 
-### Secciones que rodean el cuerpo
+### Cómo pedir una corrección a un receptor
 
-Además del cuerpo hay declaraciones que muchas revistas piden: autoría y contribuciones, financiación, conflictos de intereses, aprobaciones éticas y consentimientos, disponibilidad de datos, agradecimientos y referencias. No son relleno: permiten al lector juzgar quién hizo qué, quién pagó y dónde comprobar.
+Cuando lo publicado difiere de lo enviado, el mensaje útil incluye el identificador del producto, la fecha y hora del envío, el nombre del campo o elemento, el valor que enviaste, el valor que se muestra y una captura con fecha. Pregunta de forma concreta si su sistema transforma ese campo, si lo sobrescribe otra fuente y cuándo se actualizará. Si hay varias fuentes, pide saber cuál tiene prioridad. Con esas respuestas sabrás si debes corregir tu archivo, tu mapeo o simplemente esperar.
 
-### Ordenar un borrador desordenado
+### Quién hace qué
 
-Hay un método rápido. Imprime o copia el borrador y marca cada párrafo con una letra: P para problema y antecedentes, M para lo que se hizo, R para lo que se obtuvo, D para interpretación, X para lo que no pertenece, como opiniones políticas o anécdotas. Los párrafos con dos letras se parten. Luego agrupa y ordena. Lo que queda en X se guarda por si sirve para una carta, un informe o una nota de divulgación, pero no se fuerza dentro del artículo.
+La **editorial** es dueña de los datos; la **distribuidora** puede transformarlos y añadir los de suministro; la **tienda** decide qué muestra; el **proveedor de software** genera el XML. Cuando hay un error, pregunta en qué tramo se introdujo comparando el origen con el archivo enviado y con lo publicado. Sin esa comparación, cada parte culpa a otra.
 
-Este método también revela ausencias: si no hay ningún párrafo M que explique cómo se eligieron las parcelas, falta una pieza que ningún reordenamiento creará.
+### Qué no hace ONIX
 
-### La extensión y el reparto
+No almacena tus datos por ti, no los corrige, no garantiza que todos los receptores los usen y no sustituye acuerdos comerciales. Tampoco es el formato de las bibliotecas, que usan MARC y otros modelos, aunque haya correspondencias.
 
-Las revistas suelen fijar límites de extensión, de número de tablas y figuras y de referencias. No son caprichos: el espacio de evaluación y de producción es limitado. Un reparto equilibrado suele dar a métodos y resultados lo que necesiten para ser juzgables y mantiene breve la introducción. Cuando sobra texto, lo primero que suele poder reducirse es la historia del tema y las repeticiones entre resultados y discusión; lo último, la información sin la cual no se puede evaluar el estudio.
+### Leer un archivo grande sin perderse
 
-Si la revista permite material suplementario, úsalo para lo que un lector especialista querrá consultar, como protocolos detallados o tablas extensas, sin esconder allí nada que cambie la conclusión. Un dato adverso desplazado al suplemento es una forma de ocultarlo, aunque técnicamente esté publicado.
+Un envío real puede contener cientos de productos. No lo leas de arriba abajo. Busca primero el identificador del producto que te interesa; ubica la etiqueta de apertura del producto que lo contiene y su cierre; copia solo ese fragmento en un documento aparte. Si tu editor permite plegar elementos, pliega los bloques y ábrelos uno a uno. Anota junto a cada uno su función en una frase. Así convierte una pared de etiquetas en una lista de preguntas: ¿qué producto es?, ¿cómo se llama?, ¿quién lo creó?, ¿está disponible?, ¿cuánto cuesta y dónde?
 
-**Ejemplo.** Belisario tiene las mediciones de cada lluvia. En el cuerpo deja el total por parcela y temporada; en el suplemento, cada episodio, con las fechas en que un recipiente se desbordó.
+Si no tienes un editor que resalte XML, la mayoría de navegadores muestra los archivos con su estructura al abrirlos, lo que ayuda a comprobar que el archivo está bien formado, porque mostrarán un error cuando una etiqueta queda sin cerrar.
 
-### Coherencia entre las partes
+### De la hoja al XML: qué se pierde
 
-La mayoría de los errores estructurales no están dentro de una sección sino entre dos. Conviene revisar parejas. La pregunta del final de la introducción debe ser la misma que responde el primer párrafo de la discusión. Cada procedimiento descrito en métodos debe tener un resultado, y cada resultado, un procedimiento. Las cifras del resumen deben coincidir con las de las tablas. La conclusión debe usar el mismo grado de certeza que los resultados.
+El mapeo de una hoja de cálculo a ONIX no es automático. Una columna «autor» con dos nombres separados por comas debe convertirse en dos colaboradores, cada uno con su función y orden. Una columna «precio» con el símbolo de la moneda debe separarse en importe y código de moneda, y hay que decidir el tipo de precio. Una columna «categoría» en texto libre debe traducirse a un código de un esquema declarado. Escribe esas reglas en un documento de mapeo; sin él, cada exportación improvisa.
 
-Una forma rápida de comprobarlo es hacer cuatro columnas: objetivo, método, resultado y conclusión. Se escribe cada objetivo en una fila y se completa la fila. Una celda vacía señala un hueco; una fila que no encaja señala un objetivo que cambió por el camino.
+### El registro como contrato de lectura entre sistemas
 
-### Lo que ve quien corrige y compone
+Cuando envías un registro, no hablas con una persona sino con un programa que aplicará tus valores al pie de la letra. Si pones el código de tapa dura, el sistema puede calcular el envío como tapa dura y ofrecerla como tal, aunque el subtítulo diga «rústica». Los textos libres no corrigen los códigos. Esta es la razón por la que conviene mirar, antes de enviar, las parejas de campos que se deben confirmar mutuamente: forma del producto con medidas y peso; fecha de publicación con estado; disponibilidad con precio; territorio con moneda. Cuando una pareja no cuadra, no hay que adivinar cuál es la cierta: hay que volver a la ficha maestra y decidir.
 
-La estructura también organiza el trabajo de producción. Los niveles de encabezado deben ser consistentes, porque de ellos salen la navegación y el marcado que estudiarás en las clases sobre XML. Una sección que se convierte en subsección por un descuido de formato puede quedar mal descrita en los metadatos. Los rótulos de las declaraciones, como financiación o disponibilidad de datos, deben aparecer donde la revista los espera, porque algunas herramientas los extraen automáticamente.
+También conviene recordar que el receptor conserva historia. Lo que enviaste el mes pasado puede seguir en su sistema aunque hoy envíes algo distinto, según cómo procese las actualizaciones. Si quieres que un dato desaparezca, comprueba la forma en que ese receptor lo admite en lugar de dejar de enviarlo y esperar.
 
-La corrección de estilo en un artículo respeta la función de cada sección. No unifica los tiempos verbales por comodidad: el pasado de los métodos, el presente con que se suele citar el conocimiento aceptado y la prudencia de la discusión comunican cosas distintas. Si cambias «sugieren» por «demuestran» para que la frase suene más firme, has modificado la conclusión, no el estilo.
+### Cuando tu receptor pide un perfil propio
 
-### El párrafo como unidad
+Muchos receptores no aceptan cualquier archivo que cumpla la norma, sino un **perfil**: un subconjunto de elementos obligatorios, unos códigos preferidos y unas reglas adicionales. Dos archivos igualmente válidos para EDItEUR pueden ser aceptado uno y rechazado otro. Pide el documento del perfil, léelo y añade sus exigencias a tu lista de comprobación. Anota la fecha de la versión que seguiste, porque también cambian.
 
-Dentro de cada sección, el párrafo es la pieza que hace avanzar el razonamiento. Un buen párrafo de un artículo dice una cosa: la anuncia en la primera o segunda frase y la sostiene con las siguientes. Si un párrafo empieza hablando de las parcelas y termina hablando del gobierno, son dos.
-
-Hay una prueba sencilla llamada a veces lectura de las primeras frases: lee solo la primera frase de cada párrafo, en orden, y comprueba si se entiende el argumento. Si el recorrido es incoherente, el problema está en la organización, no en las palabras. Si dos primeras frases dicen lo mismo, hay repetición. Si falta un paso, lo verás como un salto.
-
-**Ejemplo.** En la discusión de Belisario las primeras frases quedan así: «La pérdida fue menor en las parcelas con cubierta. Esta diferencia coincide con lo descrito en pendientes más suaves. Un mecanismo posible es la reducción de la velocidad del agua. Dos temporadas secas limitan el alcance. Se propone repetir la comparación en años lluviosos». Leídas seguidas, cuentan la discusión entera.
-
-### Cifras, unidades y redondeo
-
-Una parte de la estructura es cómo se muestran los números, porque el lector compara entre secciones. Usa siempre las mismas unidades, acompáñalas de su nombre o símbolo correcto y no cambies de unidad entre el resumen, el texto y las tablas. Redondea con un criterio constante: no escribas 4,0832 si tu instrumento mide con mucha menos precisión, porque esa apariencia de exactitud engaña. Indica cuántas observaciones hay detrás de cada cifra y, si excluiste algunas, por qué.
-
-Al informar una diferencia, da las dos cifras y no solo el porcentaje. «Se redujo un 37 por ciento» sin saber de qué cantidad a qué cantidad oculta si el cambio tiene alguna importancia práctica. Con las cifras ficticias del caso, de 4,1 a 2,6 unidades es una diferencia de 1,5, que el lector puede juzgar.
-
-**Límite.** Las comparaciones estadísticas exigen métodos apropiados que no se enseñan aquí. Si no hiciste un análisis, no escribas «significativo»; di lo que observaste y con cuántos casos.
-
-### Cómo cambia la estructura según quien lea
-
-Una revista especializada puede dar por conocidos procedimientos habituales y citarlos sin describirlos. Una revista para profesionales puede pedir un apartado de implicaciones prácticas. Una revista interdisciplinar suele exigir que se explique más el contexto y los términos. La función de cada sección es la misma; cambia cuánto debe incluir para que su lector la entienda. Antes de recortar o ampliar, pregunta quién leerá y qué puede saber ya.
+Cuando las exigencias de dos receptores sean incompatibles, no alteres tus datos de origen para satisfacer a uno. Deja la ficha maestra con la verdad y resuelve la diferencia en la transformación hacia ese destino, documentando la regla.
 
 ## Ejemplo guiado
 
-Borrador, datos y personas son ficticios.
+### Caso 1: el precio equivocado
 
-### Paso 1: el resumen original
+Todo ficticio. La distribuidora dice que la tapa blanda aparece a 8 euros.
 
-Belisario escribió: «La erosión es un grave problema que afecta a nuestros campesinos. En este trabajo, fruto del esfuerzo de muchas personas, se estudian las cubiertas vegetales, que han demostrado ser una solución. Los resultados son muy positivos y se recomienda su uso».
+**Paso 1: localizar.** Julia busca el identificador en el envío y aísla el producto.
 
-El diagnóstico: no hay pregunta, no hay método, no hay cifras, afirma como demostrado lo que aún se investiga, recomienda sin límites y mezcla agradecimiento con contenido.
+**Paso 2: leer el bloque de suministro.** El precio dice `8.00`, tipo 02, EUR. En su ficha maestra dice 18,00.
 
-### Paso 2: reunir los datos ficticios
+**Paso 3: averiguar dónde nació.** La exportación de la hoja convirtió «18,00» con coma decimal en un valor mal leído por un paso intermedio que esperaba punto. El error está en la conversión.
 
-Seis parcelas en una misma ladera, tres con cubierta y tres sin ella, asignadas al azar; dos temporadas; recipientes al pie de cada parcela; pérdida media acumulada por temporada de 4,1 unidades en las parcelas sin cubierta y 2,6 en las que la tenían, según las cifras inventadas del caso; una temporada con un recipiente desbordado cuyo dato se excluyó.
+**Paso 4: corregir.** Ajusta la regla de exportación para convertir la coma en punto, vuelve a generar y compara.
 
-### Paso 3: reescribir
+**Antes y después.**
 
-«En las laderas cultivadas de la comarca no se conoce cuánto reducen las cubiertas de restos vegetales la pérdida de suelo por lluvia. Comparamos tres parcelas con cubierta y tres sin ella, asignadas al azar en una misma ladera, durante dos temporadas, recogiendo el material arrastrado al pie de cada parcela. La pérdida media acumulada fue de 2,6 unidades con cubierta y 4,1 sin ella. Un recipiente desbordado obligó a excluir un dato. La cubierta se asoció con menos pérdida en las condiciones observadas; la escasa lluvia de ambas temporadas y el pequeño número de parcelas impiden generalizar el efecto a años lluviosos o a otras pendientes».
+> Antes: `PriceAmount` 8.00.
+>
+> Después: `PriceAmount` 18.00, con la comprobación automática «precio entre los mínimos y máximos razonables de la colección».
 
-### Paso 4: comprobar coherencia
+**Paso 5: verificar lo publicado.** Dos días después, mira la web del distribuidor, no solo la respuesta de aceptación.
 
-El título se ajusta: «Cubierta vegetal y pérdida de suelo en una ladera cultivada: comparación de seis parcelas en dos temporadas». Las palabras clave añaden «erosión hídrica», «conservación de suelos» y el nombre del cultivo, que no estaban en el título.
+### Caso 2: el producto rechazado
 
-### Paso 5: reubicar
+El rechazo dice «elemento inesperado». El archivo tiene el subtítulo antes del título en ese producto. La estructura es la culpable: el orden importa. Se corrige la plantilla de generación y se valida contra el esquema antes de enviar. Julia anota que la validación previa habría evitado el rechazo.
 
-Los párrafos sobre la política agrícola salen del artículo. La historia de cómo nació la idea se reduce a una frase en la introducción. La recomendación pasa al final de la discusión como sugerencia condicional: ensayar la cubierta en más pendientes y en años lluviosos antes de recomendarla de forma general.
+### Caso 3: una traducción mal presentada
 
-### Antes y después, en una línea
+Ficticio. Una tienda muestra como autor de un ensayo al nombre de la traductora. Julia abre el producto y ve dos elementos `Contributor`: el primero, la traductora, con función de traducción; el segundo, el autor, con función de autoría. Ambos códigos son correctos, pero el orden de secuencia está invertido: la traductora figura con el número 1.
 
-Antes: «los resultados son muy positivos». Después: «la pérdida fue menor con cubierta, en estas condiciones». La segunda es menos entusiasta y mucho más útil, porque permite a otro productor saber si su situación se parece.
+**Análisis.** La tienda muestra el primer colaborador. El dato individual era cierto y el conjunto engañaba.
 
-### Segundo caso: un artículo que no tiene métodos en el sentido experimental
+**Corrección.** En la ficha maestra, el orden se define como campo: autoría primero, traducción después. Se regenera el archivo y se pide a la tienda la actualización.
 
-Fresia Huenchumán, personaje inventado, escribe sobre cómo dos periódicos locales de principios del siglo pasado contaron una huelga portuaria. Su borrador abre con la historia del puerto, sigue con fragmentos de ambos diarios en orden de fecha y termina con una frase: «queda claro que la prensa fue parcial».
-
-El diagnóstico usa la misma lógica, con otros nombres. Falta la pregunta: ¿qué quiere averiguar, además de que hubo parcialidad? La reformula así: «¿qué actores aparecen como responsables del conflicto en cada periódico y cómo cambia esa atribución a lo largo de la huelga?». Falta decir qué fuentes se usaron y cómo se seleccionaron: los dos periódicos, los números consultados, el criterio para elegir fragmentos y qué ejemplares no se conservan. No es una sección de métodos como la de Belisario, pero cumple la misma función y puede ir en la introducción o en una nota.
-
-El cuerpo se reorganiza por las etapas del argumento y no solo por fechas: quién es el responsable en los primeros días, cómo cambia cuando interviene la autoridad y qué silencia cada periódico al final. La conclusión ya no dice que la prensa fue parcial, sino que un diario atribuyó el conflicto a agitadores externos y el otro a las condiciones de trabajo, y que ambos dejaron fuera la voz de las familias. Cada frase puede buscarse en las fuentes.
-
-**Antes:** fragmentos en fila y una sentencia. **Después:** pregunta, fuentes y criterios, argumento en tres pasos, respuesta con sus límites, entre ellos los ejemplares perdidos.
+**Lección.** Algunos errores no están en un valor, sino en la relación entre valores. La revisión de sentido debe incluir el orden y la composición.
 
 ## Práctica
 
-### Taller: desmontar un artículo
+### Taller: leer y anotar un registro
 
-**Materiales.** Un artículo de acceso libre con estructura reconocible, colores o marcas, un documento de texto y unos cien minutos.
+**Materiales.** El fragmento de arriba o un registro real de práctica de tu distribuidora, un editor de texto, la lista de códigos vigente y una hoja para anotaciones.
 
-1. **Identificar (10 min).** Referencia completa y tipo de contribución.
-2. **Mapa de secciones (20 min).** Para cada sección y subsección, escribe en una línea su función. Si un párrafo cumple otra, anótalo.
-3. **Hilo (15 min).** Copia la pregunta, el método central, el resultado principal y la conclusión. ¿Responden entre sí?
-4. **Capas (15 min).** Lee solo el título y escribe qué esperas; luego el resumen; luego las figuras. Anota las contradicciones.
-5. **Resumen reescrito (25 min).** Sin copiar frases, con pregunta, método, resultado con cifra si la hay y significado con límite.
-6. **Palabras clave (5 min).** Cuatro, justificando cada una.
-7. **Revisión (10 min).** Compara con el original y explica tres decisiones tuyas.
+**Tiempo.** Unos 90 minutos.
 
-**Entregables.** `esquema-imryd.md` con el mapa, el hilo, el resumen original citado brevemente en tus palabras y el reescrito.
+1. **Copiar (10 min).** Aísla un producto.
+2. **Marcar bloques (15 min).** Indica dónde empieza y acaba cada uno.
+3. **Traducir códigos (30 min).** Para cada campo codificado, anota lista, código y significado consultado.
+4. **Comparar (15 min).** Contrasta con tu ficha maestra y marca diferencias.
+5. **Huecos (10 min).** Lista tres datos que faltan y que un receptor podría pedir.
+6. **Versión (10 min).** Registra la versión de ONIX y de las listas y la fecha.
+
+**Entregables.** `registro-onix-anotado.xml` (con comentarios) o un `.md` con tabla, y `faltantes.md`.
 
 ## Ejercicios
 
-### 1. ¿En qué sección va?
+### 1. Localiza
 
-Ubica: (a) «las parcelas medían diez metros»; (b) «la pérdida fue mayor sin cubierta»; (c) «este efecto coincide con lo descrito en pendientes suaves»; (d) «no se sabe si funciona en pendientes fuertes».
+En el fragmento, escribe el número de bloque donde están la autoría, el precio y el estado de publicación.
 
-**Criterio de aceptación:** cada ubicación con su razón. **Solución comentada:** métodos, resultados, discusión e introducción; la (d) podría reaparecer en la discusión como límite, con otra redacción.
+**Criterio de aceptación:** los tres bien ubicados. **Solución comentada:** autoría en el descriptivo, precio en suministro y estado en publicación.
 
-### 2. Título
+### 2. Traduce códigos
 
-Escribe tres títulos para un mismo estudio inventado y di cuál elegirías.
+Explica BC, 15, A01 y 93 sin mirar el texto y compruébalos después.
 
-**Criterio:** ninguno promete más que los datos y el elegido nombra fenómeno y contexto. **Pista:** prueba a buscar las palabras de tu título y mira qué aparece.
+**Criterio:** cuatro significados correctos con su lista. **Pista:** los tipos de identificador, forma de producto, función y esquema son listas distintas.
 
-### 3. Resumen sin cifras
+### 3. Errores sembrados
 
-Reescribe «los resultados fueron significativos y prometedores» para que informe.
+Introduce en una copia: un ISBN con un dígito cambiado, un precio sin moneda y una etiqueta sin cerrar. Di cuáles detecta un validador de estructura.
 
-**Criterio:** incluye qué cambió, en qué dirección y bajo qué condiciones; declara si los datos son ficticios. **Pista:** «significativo» tiene un sentido estadístico que no debes usar sin análisis.
+**Criterio:** distingue estructura y sentido. **Pista:** el ISBN alterado pasa la estructura.
 
-### 4. Estructura no IMRyD
+### 4. Orden
 
-Propón los apartados de un artículo de historia sobre una polémica periodística.
+Reordena elementos de un bloque y predice qué pasará.
 
-**Criterio:** la tesis está al inicio, los apartados avanzan el argumento y la conclusión responde. **Pista:** no fuerces una sección de métodos; explica fuentes y criterios donde convenga.
+**Criterio:** explica por qué el orden forma parte del esquema. **Pista:** valida contra el esquema antes de concluir.
 
-### 5. Cazar el salto
+### 5. Retirada o agotado
 
-Encuentra en un texto propio o inventado una conclusión que excede los resultados y ajústala.
+Un título deja de venderse temporalmente. ¿Qué envías?
 
-**Criterio:** muestras el salto y la versión corregida. **Solución comentada:** revisa cambios de «asociado con» a «causa», de una muestra a «todos» y de «podría» a «debe».
+**Criterio:** actualizas disponibilidad, no borras el registro. **Pista:** borrar tiene efectos en catálogos.
 
-### 6. Columnas de coherencia
+### 6. Mapeo
 
-Toma un artículo y completa la tabla de objetivo, método, resultado y conclusión para cada pregunta que declare.
+Escribe cinco reglas para pasar de tu hoja a ONIX.
 
-**Criterio:** cada fila está completa o el hueco queda señalado con una frase. **Pista:** los objetivos suelen estar al final de la introducción; si la discusión responde algo que allí no aparece, anótalo como objetivo añadido por el camino.
+**Criterio:** cada regla dice origen, destino, transformación y qué se pierde.
+
+### 7. Dos colaboradores
+
+Escribe en tu propio lenguaje la estructura de un producto con autora e ilustrador, indicando orden y función.
+
+**Criterio de aceptación:** dos elementos separados, secuencia correcta y función distinta para cada uno. **Pista:** piensa cuál debe mostrarse primero en la tienda.
+
+### 8. Dirección de cubierta
+
+La tienda muestra la cubierta antigua aunque enviaste la nueva. Propón las comprobaciones.
+
+**Criterio:** incluye dirección del recurso, fecha de validez, si el archivo se cambió bajo la misma dirección y qué receptor lo descargó. **Pista:** puede que el receptor conserve una copia.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Resultados en la introducción | Se quiere entusiasmar pronto | Anunciar el objetivo y dejar los datos para su sección |
-| Métodos sin números ni criterios | Se dan por sabidos | Preguntar si un colega podría repetirlo |
-| Interpretaciones mezcladas con datos | Se escribe como se piensa | Separar lo medido de lo propuesto |
-| Resumen que solo anuncia temas | Miedo a revelar el final | Incluir hallazgos y límite |
-| Conclusión mayor que el estudio | Deseo de impacto | Ajustar alcance a la muestra |
-| Título ingenioso sin términos del tema | Gusto literario | Nombrar fenómeno y contexto |
+| Rechazo por elemento inesperado | Orden o etiqueta incorrectos | Validar contra el esquema antes de enviar |
+| Precio disparatado | Separador decimal mal convertido | Regla de conversión y comprobación de rango |
+| Código que parece bien y significa otra cosa | Se escribe de memoria | Consultar la lista vigente y anotar el significado |
+| Productos que desaparecen | Notificación de borrado por error | Revisar el tipo antes de enviar |
+| Descripción vacía tras actualizar | Envío completo sin el campo | Confirmar cómo trata el receptor las actualizaciones |
+| Cambios hechos a mano en el XML | Se corrige el archivo y no la fuente | Corregir la ficha y regenerar |
 
-El más dañino es la conclusión desmedida, porque es lo que más se repite fuera del artículo. Un titular periodístico toma la frase final, no la tabla. El remedio es comparar cada verbo de la conclusión con lo que el diseño permite.
-
-El segundo es el método incompleto. Sin él, el resultado no se puede evaluar ni reutilizar en una síntesis, y el artículo se pierde como evidencia aunque esté publicado.
-
-Un tercero merece atención porque es fácil de cometer sin mala intención: cambiar la pregunta después de ver los resultados y presentarla como si hubiera sido la de partida. Si un análisis surgió al mirar los datos, dilo. Puede ser una pista valiosa para un estudio nuevo, pero no tiene el mismo peso que una hipótesis que se planteó antes.
+El más traicionero es el código plausible pero erróneo, porque pasa toda validación y solo se nota en la tienda. El más habitual es corregir el XML a mano: la siguiente exportación restituye el error.
 
 ## Autoevaluación
 
-**1. ¿Qué función cumple la introducción?**
+**1. ¿Qué es ONIX y qué no es?**
 
 <details><summary>Respuesta</summary>
 
-Presentar el problema, lo sabido, el hueco y la pregunta que se aborda. Justifica por qué leer el trabajo.
+Es un estándar XML para intercambiar datos de productos del libro. No es una base de datos ni corrige datos, y los receptores pueden aplicar sus reglas.
 
 </details>
 
-**2. ¿Cuál es la prueba de unos métodos suficientes?**
+**2. ¿Para qué sirve la referencia de registro?**
 
 <details><summary>Respuesta</summary>
 
-Que una persona competente pueda evaluar y, en lo posible, repetir el procedimiento: muestra, selección, mediciones, comparación y análisis.
+Para que las actualizaciones se asocien con el mismo registro del emisor. No es el ISBN, aunque pueda construirse con él.
 
 </details>
 
-**3. Distingue resultado de interpretación con un ejemplo propio.**
+**3. ¿Qué cambia si escribes mal el tipo de notificación?**
 
 <details><summary>Respuesta</summary>
 
-Resultado: «hubo menos tierra recogida con cubierta». Interpretación: «la cubierta pudo frenar el agua». La primera se midió; la segunda propone un mecanismo.
+El receptor puede tratar una actualización como retirada o ignorarla, con efectos en la visibilidad del producto.
 
 </details>
 
-**4. ¿Qué debe poder saber quien solo lee el resumen?**
+**4. ¿Un validador detecta un precio equivocado?**
 
 <details><summary>Respuesta</summary>
 
-Qué se preguntó, cómo se estudió, qué se encontró y qué significa, incluido el límite principal.
+En general no: comprueba estructura y códigos; la verdad del dato exige compararlo con la fuente.
 
 </details>
 
-**5. ¿Por qué no siempre se usa IMRyD?**
+**5. ¿Por qué registrar la emisión de las listas?**
 
 <details><summary>Respuesta</summary>
 
-Porque cada tipo de conocimiento argumenta de forma distinta; humanidades, matemáticas o estudios cualitativos tienen otras formas. Manda la guía de la revista y la costumbre del área.
+Porque los códigos cambian; un código válido con una emisión puede no existir o haber cambiado en otra.
 
 </details>
 
-**6. ¿Qué hay de malo en «las cubiertas detienen la erosión» como título para el caso?**
+**6. ¿Cómo diagnosticas dónde nació un error?**
 
 <details><summary>Respuesta</summary>
 
-Afirma un efecto total y general que seis parcelas en dos temporadas poco lluviosas no permiten sostener.
+Comparando ficha maestra, archivo enviado y dato publicado.
 
 </details>
 
-**7. ¿Qué hace con un dato excluido?**
+**7. ¿Por qué cada formato es un producto?**
 
 <details><summary>Respuesta</summary>
 
-Se declara en métodos o resultados con su motivo; ocultarlo daría una imagen falsa de la integridad de los datos.
+Porque se identifica, se precia y se suministra por separado; el registro describe artículos vendibles.
+
+</details>
+
+**8. ¿Qué pasa si el orden de los elementos es incorrecto?**
+
+<details><summary>Respuesta</summary>
+
+El archivo puede no validar y ser rechazado, aunque el contenido sea correcto.
+
+</details>
+
+**9. ¿Por qué dos colaboradores deben ir en elementos separados?**
+
+<details><summary>Respuesta</summary>
+
+Porque cada uno tiene función y orden propios. Juntos en un solo campo, los receptores los tratan como una sola persona y la búsqueda falla.
+
+</details>
+
+**10. ¿Qué es un perfil de receptor?**
+
+<details><summary>Respuesta</summary>
+
+Un conjunto de elementos, códigos y reglas que un receptor exige además de la norma. Un archivo válido puede ser rechazado si no lo cumple.
 
 </details>
 
@@ -366,82 +492,80 @@ Se declara en métodos o resultados con su motivo; ocultarlo daría una imagen f
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| IMRyD | IMRaD | Introducción, métodos, resultados y discusión. |
-| Resumen estructurado | structured abstract | Resumen con apartados rotulados. |
-| Hueco de conocimiento | knowledge gap | Lo que no se sabe y justifica la investigación. |
-| Guía de reporte | reporting guideline | Lista de lo que un tipo de estudio debe informar. |
-| Palabra clave | keyword | Término que ayuda a encontrar el trabajo. |
-| Límite del estudio | limitation | Condición que restringe lo que puede concluirse. |
-| Sección | section | Parte del artículo con una función definida. |
-| Material suplementario | supplementary material | Contenido adicional que acompaña al artículo. |
+| ONIX | ONIX for Books | Estándar XML para datos de productos del libro. |
+| Mensaje | message | Archivo con cabecera y productos. |
+| Producto | Product | Registro de un artículo vendible. |
+| Bloque | block | Grupo de datos con una función. |
+| Lista de códigos | code list | Valores permitidos y su significado. |
+| Esquema de validación | schema | Reglas que comprueban estructura y códigos. |
+| Feed | feed | Envío periódico de datos. |
+| Notificación | notification | Indica la naturaleza del envío de un registro. |
+| Mapeo | mapping | Correspondencia entre campos de origen y destino. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `esquema-imryd.md`: el esquema de un artículo real con la función de cada sección y su resumen reescrito.
+El artefacto es un registro ONIX de un título leído y anotado con cada bloque identificado.
 
 Lista de verificación:
 
-- La referencia del artículo está completa.
-- Cada sección tiene su función en una línea.
-- Se señalan los párrafos que cumplen otra función, si los hay.
-- El hilo pregunta, método, resultado y conclusión está expuesto.
-- El resumen reescrito es propio y contiene límite.
-- No agrega datos ausentes en el artículo.
-- Se explican al menos tres decisiones.
+- Cada bloque delimitado y nombrado.
+- Códigos traducidos con su lista y significado.
+- Versión de ONIX, emisión de listas y fecha anotadas.
+- Diferencias con la ficha maestra registradas.
+- Se distinguen errores de estructura y de sentido.
+- Los datos inventados están marcados como tales.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Funciones | Solo encabezados copiados | Función por sección | Detecta mezclas y ausencias |
-| Resumen | Anuncia temas | Cuatro elementos | Claro para un no especialista |
-| Rigor | Añade afirmaciones | Fiel | Ajusta alcance y lo justifica |
+| Lectura | Bloques confundidos | Bloques y campos principales | Explica relaciones entre campos |
+| Códigos | De memoria | Comprobados en la lista | Anota emisión y obsoletos |
+| Diagnóstico | Corrige en el XML | Corrige en el origen | Añade comprobación que lo prevenga |
 
 ## Límites
 
-La estructura descrita es habitual en muchas áreas, pero no universal. Las revistas fijan extensión, apartados y formato del resumen; las guías de reporte se actualizan: verifica la vigente. No enseña estadística ni diseño de estudios, que requieren formación específica.
+No es una guía completa de la norma, que es extensa y detallada: consulta la especificación y las notas de uso de EDItEUR, y las exigencias particulares de cada receptor. El ejemplo está incompleto y no debe usarse en producción. No trata derechos, impuestos ni precio fijo en profundidad: dependen de la ley aplicable y esto no es asesoría legal.
 
-Las cifras del ejemplo son inventadas y no describen ningún suelo real. Sobre accesibilidad, usa encabezados bien jerarquizados, porque los lectores de pantalla navegan por ellos, y describe figuras. Sobre inteligencia artificial: puede sugerir estructuras, pero suele suavizar límites y añadir generalizaciones; compara con tus datos y declara su uso según la revista. Sobre ética: no omitas resultados desfavorables ni presentes como planificado un análisis que se decidió después.
+Las herramientas de IA pueden generar XML que parece válido con códigos inventados; valida siempre contra el esquema y comprueba los códigos en la lista oficial, y declara su uso. No compartas envíos con datos comerciales no autorizados.
 
-### ¿Puedo citar mi propio trabajo anterior en la introducción?
+### ¿Necesito escribir ONIX a mano?
 
-Sí, cuando es parte de lo que ya se sabe o explica por qué haces esta pregunta. Cítalo como el trabajo de cualquiera, con la misma exactitud, sin usarlo para inflar el número de citas. Si parte de los datos o del texto ya se publicó, dilo con claridad: el lector debe saber qué es nuevo. En revisión anónima, la autorreferencia puede necesitar una redacción en tercera persona según las instrucciones de la revista.
+No en el trabajo diario: lo genera el sistema o el distribuidor. Sí conviene saber leerlo para diagnosticar y pedir correcciones.
 
-### ¿Cuánto detalle pongo de un método conocido?
+### ¿ONIX sustituye a mi ficha maestra?
 
-Lo suficiente para saber cuál usaste y en qué te apartaste de él. Si es un procedimiento bien establecido, puedes nombrarlo, citar la descripción original que hayas leído y contar tus cambios: otro instrumento, otra duración, otro criterio de exclusión. Los cambios son precisamente lo que un lector no puede adivinar. Si nadie fuera de tu grupo conoce la técnica, descríbela entera o ofrécela como material suplementario con una versión estable.
+No. Es una salida de ella. La ficha contiene también datos internos que no se envían.
 
-### ¿Qué hago si el artículo tiene dos preguntas?
+### ¿Qué hago cuando un receptor rechaza sin explicar?
 
-Pregunta primero si son realmente dos artículos. Si comparten datos y método y una ayuda a entender la otra, pueden convivir, pero entonces enúncialas en el mismo orden en la introducción, respóndelas en ese orden en resultados y vuelve a ellas en la discusión. Si cada una necesita su propia muestra y su propia historia, separarlas con honestidad, declarando la relación, es mejor que un texto que no logra defender ninguna. Lo que no vale es partir un mismo hallazgo en dos para sumar publicaciones.
+Valida el archivo contra el esquema oficial de la versión que dices usar, envía un solo producto de prueba y pide el motivo por escrito con el nombre del elemento y la regla. Compara con un producto que sí aceptaron: la diferencia suele señalar la causa. Guarda la respuesta junto a la ficha y convierte la regla descubierta en una comprobación de tu generador, para que no se repita con el siguiente título.
 
-### ¿Se puede escribir el resumen al principio?
+### ¿Cómo practico sin un distribuidor real?
 
-Puedes escribir un borrador para orientarte, pero reescríbelo al final. Las cifras y la fuerza de la conclusión suelen cambiar durante la redacción.
+Escribe en un editor de texto el producto de un libro tuyo a partir del fragmento de la clase, con datos ficticios marcados como tales. Valídalo contra el esquema oficial si tienes una herramienta; si no, comprueba al menos que esté bien formado abriéndolo en un navegador. Luego pídele a otra persona que lea tu archivo y conteste, sin preguntarte nada: qué se vende, quién lo creó, cuánto cuesta y cuándo sale. Las preguntas que no pueda contestar son tus huecos. Repite con la siguiente versión y compara cuántos quedan.
 
-### ¿Qué hago si no hay diferencias?
-
-Publicarlo si el estudio era capaz de detectarlas y explicar por qué es informativo. Di qué tamaño de efecto podías haber detectado si lo sabes; si no, decláralo como límite.
+Este ejercicio enseña algo que ninguna validación mide: si el registro se entiende. Un archivo puede pasar todas las reglas y aun así no contar con claridad qué se ofrece, por una descripción pobre o una materia mal elegida. Por eso vale la pena cerrar cada envío con una lectura humana de una muestra pequeña: elige tres productos al azar, léelos como lo haría quien nunca vio el libro y anota lo que te confunda. Esa nota, breve y repetida cada semana, suele detectar lo que ningún esquema de validación puede ver y da al equipo un hábito compartido de mirar lo publicado, no solo lo generado. Con el tiempo verás que los huecos se repiten y que conviene convertirlos en reglas de tu plantilla, para que el siguiente título salga completo desde el primer envío y nadie tenga que recordarlo de memoria la próxima vez que publique otro título.
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: la organización habitual del manuscrito biomédico (sugerida, no consultada en este apartado en esta versión).
-- EQUATOR Network, biblioteca de guías de reporte. Qué respalda: la existencia de listas de información mínima por tipo de estudio (sugerida, no consultada en esta versión).
-- Luciana B. Sollaci y Mauricio G. Pereira, «The introduction, methods, results, and discussion (IMRAD) structure: a fifty-year survey», *Journal of the Medical Library Association*, 2004. Qué respalda: la difusión histórica de la estructura en revistas de medicina (sugerida, no consultada en esta versión).
-- Robert A. Day y Barbara Gastel, *How to Write and Publish a Scientific Paper*. Qué respalda: la función de cada sección y el resumen (sugerida, no consultada en esta versión).
-- John M. Swales, *Genre Analysis*, 1990. Qué respalda: el análisis de los movimientos de la introducción (sugerida, no consultada en esta versión).
+- EDItEUR, ONIX for Books, especificación de la publicación 3.1 (revisión 3.1.3). Qué respalda: estructura del mensaje y bloques (oficial, consultada el 2026-12-26 la página de descargas; la especificación completa no se revisó en esta versión).
+- EDItEUR, listas de códigos ONIX for Books, emisión 75. Qué respalda: la existencia de listas versionadas de valores (oficial, consultada el 2026-12-26 la página de descargas; los códigos citados deben comprobarse uno a uno).
+- EDItEUR, esquemas de validación de ONIX. Qué respalda: la validación de estructura (sugerida, no consultada en esta versión).
+- W3C, Extensible Markup Language (XML) 1.0. Qué respalda: reglas de buena formación (sugerida, no consultada en esta versión).
+- BookNet Canada, avisos sobre nuevas emisiones de listas de códigos. Qué respalda: que las listas se actualizan varias veces al año (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Este esquema prepara Preparar un manuscrito para revisión, donde el texto se ajusta a una revista concreta, y Figuras, tablas y datos suplementarios. El bloque de artículos, ensayo y no ficción ofrece otras formas de argumentar que te ayudarán a comparar. Gestión de revisiones y decisiones editoriales mostrará cómo un editor usa esta estructura en la preselección.
+Esta clase se apoya en ISBN: estructura, asignación y errores y en Clasificaciones temáticas: BISAC, Thema, CDU, Dewey, y es la base de Metadatos para librerías y distribuidores y del Simulador: corregir un feed ONIX defectuoso.
 
-El siguiente paso es Preparar un manuscrito para revisión. Ya sabes cómo se organiza el texto; ahora verás lo que la revista exige además del texto, desde el anonimato hasta las declaraciones. Guarda `esquema-imryd.md`: usarás el mismo método de desmontaje con tu propio borrador.
+El siguiente paso es Registros MARC. Pasarás del mundo del comercio al de las bibliotecas, donde la pregunta no es cómo vender, sino cómo describir y encontrar durante décadas.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.05](../../28/05/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.07 →](../../28/07/README.md)**
+**[← Clase 28.05](../../28/05/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.07 →](../../28/07/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

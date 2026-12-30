@@ -1,253 +1,204 @@
-# 🧱 Glosario del bloque 46: Escena, pantalla y producción de obras
+# 🧱 Glosario del bloque 46: Guion, dramaturgia y escritura audiovisual
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**243 términos**. [Ir a la guía del bloque](../../partes/46-escena-pantalla-y-produccion-de-obras.md).
+**194 términos**. [Ir a la guía del bloque](../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Acción jugable** | Playable action | Verbo que el intérprete puede ejercer sobre alguien | [46.03](../../classes/46/03/README.md) |
-| **Acoso** | harassment | Conducta reiterada o grave que intimida o hostiga | [46.27](../../classes/46/27/README.md) |
-| **Acotación** | Stage direction | Indicación no pronunciada sobre espacio, acción, sonido o tono | [46.01](../../classes/46/01/README.md) · [46.07](../../classes/46/07/README.md) |
-| **Acta de decisión** | minutes | Registro escrito de lo resuelto y sus motivos. | [46.08](../../classes/46/08/README.md) |
-| **Adaptación de diálogo** | Dialogue adaptation | Reescritura para que el texto funcione y sincronice | [46.06](../../classes/46/06/README.md) |
-| **Admisibilidad** | Eligibility | Condiciones mínimas para que se evalúe un expediente | [46.16](../../classes/46/16/README.md) |
-| **Agente de ventas** | Sales agent | Representante que ofrece la obra a compradores | [46.23](../../classes/46/23/README.md) |
-| **Ajuste razonable** | Reasonable adjustment | Adaptación necesaria y proporcionada | [46.26](../../classes/46/26/README.md) |
-| **Alojamiento** | hosting | Servicio que guarda y sirve los archivos | [46.21](../../classes/46/21/README.md) |
-| **Ambiente** | atmosphere | Conjunto de percepciones que cargan de sentido un espacio. | [46.12](../../classes/46/12/README.md) |
-| **Aporte en especie** | In-kind contribution | Bienes o servicios en lugar de dinero | [46.14](../../classes/46/14/README.md) · [46.15](../../classes/46/15/README.md) |
-| **Articulación** | articulation | Formación clara de los sonidos del habla. | [46.04](../../classes/46/04/README.md) |
-| **Atril** | lectern | soporte para apoyar las hojas | [46.07](../../classes/46/07/README.md) |
-| **Audición** | Audition | Prueba en la que alguien muestra su trabajo para un rol | [46.08](../../classes/46/08/README.md) |
-| **Audiodescripción** | Audio description | Narración de la información visual | [46.26](../../classes/46/26/README.md) |
-| **Audiodrama** | Audio drama | Ficción concebida para escucharse, construida con voz, sonido, música y silencio | [46.21](../../classes/46/21/README.md) |
-| **Audiolibro** | audiobook | Obra en audio con orden de lectura y navegación | [46.22](../../classes/46/22/README.md) |
-| **Banda sonora** | Soundtrack | Conjunto del sonido de una obra | [46.12](../../classes/46/12/README.md) |
-| **Bases** | rules or guidelines | condiciones escritas de una convocatoria | [46.16](../../classes/46/16/README.md) |
-| **Biblia de formato** | Format bible | Documento con el saber hacer y las reglas | [46.24](../../classes/46/24/README.md) |
-| **Biblia del universo** | Universe bible | Referencia común de hechos y reglas | [46.25](../../classes/46/25/README.md) |
-| **Bloque** | Time block | Franja reservada para una tarea concreta | [46.02](../../classes/46/02/README.md) |
-| **Bloqueo** | writer's block | Dificultad para producir texto cuando hay intención y ocasión | [46.02](../../classes/46/02/README.md) |
-| **Bucle magnético** | Hearing loop | Sistema que envía sonido a audífonos compatibles | [46.26](../../classes/46/26/README.md) |
-| **Caché** | Performance fee | Pago fijo por una función contratada | [46.20](../../classes/46/20/README.md) |
-| **Camino crítico** | critical path | Cadena de tareas que fija la duración mínima | [46.25](../../classes/46/25/README.md) |
-| **Canal de queja** | Reporting channel | Vía conocida para informar un problema | [46.27](../../classes/46/27/README.md) |
-| **Canal RSS** | RSS feed | Archivo que describe la serie y sus episodios | [46.21](../../classes/46/21/README.md) |
-| **Canon** | canon | Hechos y rasgos establecidos por la obra original | [46.25](../../classes/46/25/README.md) |
-| **Capítulo** | chapter | Tramo que el libro ofrece como unidad de lectura | [46.15](../../classes/46/15/README.md) |
-| **Carpeta de producción** | Production package | Documentos que describen cómo producir una obra | [46.28](../../classes/46/28/README.md) |
-| **Carta de intención** | letter of intent | Documento previo, vinculante o no. | [46.14](../../classes/46/14/README.md) |
-| **Carta de interés** | Letter of interest | Manifestación de interés cuyo alcance depende de su texto | [46.16](../../classes/46/16/README.md) |
-| **Casi accidente** | Near miss | Suceso que pudo dañar y no lo hizo | [46.19](../../classes/46/19/README.md) |
-| **Casting** | casting | Búsqueda y selección de intérpretes. | [46.08](../../classes/46/08/README.md) |
-| **Cesión** | assignment | transferencia de derechos en ciertos términos | [46.17](../../classes/46/17/README.md) |
-| **Circunstancias dadas** | Given circumstances | Hechos y condiciones que rodean la escena | [46.03](../../classes/46/03/README.md) |
-| **Cobertura** | Reach | Conjunto de canales y países a los que se llega de hecho | [46.05](../../classes/46/05/README.md) · [46.09](../../classes/46/09/README.md) |
-| **Cofinanciamiento** | co-funding | Parte del costo aportada por otros. | [46.16](../../classes/46/16/README.md) |
-| **Comisión** | commission | Porcentaje de los ingresos que retiene la agencia | [46.23](../../classes/46/23/README.md) |
-| **Concepto de puesta** | Directorial concept | Idea que organiza y descarta decisiones de una versión | [46.01](../../classes/46/01/README.md) |
-| **consentimiento** | consent | permiso informado para grabar o conservar datos | [46.27](../../classes/46/27/README.md) |
-| **Consentimiento de imagen** | Image release | Autorización de la persona para mostrarla en un contexto | [46.18](../../classes/46/18/README.md) |
-| **Consistencia** | consistency | Ausencia de contradicciones y variaciones sin motivo | [46.22](../../classes/46/22/README.md) |
-| **Contingencia** | contingency | reserva para imprevistos identificables pero no seguros | [46.14](../../classes/46/14/README.md) · [46.15](../../classes/46/15/README.md) |
-| **Continuidad** | continuity | Coherencia de datos, tiempo, reglas y conocimiento | [46.05](../../classes/46/05/README.md) · [46.13](../../classes/46/13/README.md) |
-| **Contraprestación** | Consideration | Lo que se entrega a cambio de la obligación | [46.17](../../classes/46/17/README.md) |
-| **Contrato modelo** | model contract | Texto base reutilizable | [46.17](../../classes/46/17/README.md) |
-| **Control de calidad** | Quality assurance | Procedimientos para comprobar y sostener la calidad | [46.22](../../classes/46/22/README.md) |
-| **Control de coherencia** | Consistency check | Cotejo de datos entre documentos | [46.28](../../classes/46/28/README.md) |
-| **Control de versiones** | version control | Práctica que conserva la historia de cambios y permite recuperarlos | [46.25](../../classes/46/25/README.md) |
-| **Convenio** | Grant agreement | Acuerdo que formaliza la ayuda y sus condiciones | [46.16](../../classes/46/16/README.md) |
-| **Convocatoria** | call for submissions | Llamada pública a presentar obras, propuestas o proyectos | [46.08](../../classes/46/08/README.md) |
-| **Coordinación de intimidad** | Intimacy coordination | Especialidad que acuerda y protege escenas íntimas | [46.03](../../classes/46/03/README.md) · [46.27](../../classes/46/27/README.md) |
-| **Coproducción** | Co-production | Impresión o producción conjunta para compartir costos | [46.14](../../classes/46/14/README.md) · [46.16](../../classes/46/16/README.md) |
-| **Coreografía de violencia** | Fight choreography | Diseño seguro de acciones violentas simuladas | [46.27](../../classes/46/27/README.md) |
-| **Corte final** | Final cut | Decisión última sobre el montaje | [46.17](../../classes/46/17/README.md) |
-| **Costo escalonado** | Step cost | Gasto estable hasta un límite a partir del cual salta | [46.15](../../classes/46/15/README.md) |
-| **Costo fijo** | Fixed cost | Gasto que no depende de las unidades vendidas | [46.15](../../classes/46/15/README.md) |
-| **Costo variable** | Variable cost | Gasto que aumenta con cada unidad | [46.15](../../classes/46/15/README.md) |
-| **Cotización** | Quotation | Oferta de precio y condiciones para un trabajo descrito | [46.15](../../classes/46/15/README.md) |
-| **Créditos** | copyright page | Página con datos de edición y derechos. | [46.22](../../classes/46/22/README.md) |
-| **Decupaje** | Shot breakdown | División de la escena en planos con función | [46.09](../../classes/46/09/README.md) |
-| **Deducible** | Deductible, excess | Parte del daño que paga el asegurado | [46.19](../../classes/46/19/README.md) |
-| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [46.25](../../classes/46/25/README.md) |
-| **Derechos conexos** | related rights | Derechos de intérpretes, productores y emisoras. | [46.18](../../classes/46/18/README.md) |
-| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [46.17](../../classes/46/17/README.md) |
-| **Derivados** | merchandising | Productos basados en la obra. | [46.24](../../classes/46/24/README.md) |
-| **Desglose** | breakdown | Listado por escena de elementos necesarios para producir. | [46.13](../../classes/46/13/README.md) |
-| **Diegético** | Diegetic | Sonido que pertenece al mundo de la historia | [46.12](../../classes/46/12/README.md) |
-| **Dirección de arte** | Art direction | Responsabilidad sobre lo que hay delante de la cámara | [46.10](../../classes/46/10/README.md) |
-| **Dirección de fotografía** | Cinematography | Responsabilidad sobre luz y cámara | [46.10](../../classes/46/10/README.md) |
-| **Dirección de producción** | Production management | Organización de recursos del rodaje | [46.13](../../classes/46/13/README.md) |
-| **Diseño de producción** | Production design | Supervisión del conjunto visual | [46.10](../../classes/46/10/README.md) |
-| **Diseño sonoro** | sound design | Organización de efectos, ambientes y silencios | [46.12](../../classes/46/12/README.md) |
-| **Distribuidor** | distributor | Quien lleva el catálogo de editores a los puntos de venta. | [46.23](../../classes/46/23/README.md) |
-| **Doblaje** | Dubbing | Sustitución de las voces | [46.06](../../classes/46/06/README.md) |
-| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [46.18](../../classes/46/18/README.md) |
-| **Dossier de prensa** | press kit | Conjunto de materiales para informar sobre una obra | [46.23](../../classes/46/23/README.md) |
-| **Eje de acción** | Line of action | Línea que ordena las direcciones en pantalla | [46.09](../../classes/46/09/README.md) |
-| **Empalme** | Punch, splice | Unión de una corrección con la toma | [46.22](../../classes/46/22/README.md) |
-| **Encargo** | brief | Definición de propósito, lector, lugar, extensión y plazo | [46.24](../../classes/46/24/README.md) |
-| **encuadre** | framing | Presentación de un hecho como un tipo determinado de asunto, que orienta las preguntas. | [46.05](../../classes/46/05/README.md) |
-| **Enmienda** | emendation | Corrección que no está en los testimonios. | [46.17](../../classes/46/17/README.md) |
-| **Ensamblaje** | Assembly cut | Primera unión en orden, sin pulir | [46.11](../../classes/46/11/README.md) |
-| **Ensayo general** | Dress rehearsal | Función completa en condiciones de estreno | [46.02](../../classes/46/02/README.md) |
-| **Ensayo técnico** | Technical rehearsal | Ajuste de luz, sonido, cambios y señales | [46.02](../../classes/46/02/README.md) |
-| **Entidad de gestión** | Collecting society | Organización que administra derechos de sus miembros | [46.18](../../classes/46/18/README.md) |
-| **Entrega** | Installment | Porción que el lector recibe cada vez | [46.11](../../classes/46/11/README.md) |
-| **Episodio piloto** | Pilot | Prueba para validar formato y tiempos | [46.21](../../classes/46/21/README.md) |
-| **Escaleta** | step outline | Lista ordenada de escenas con sus datos mínimos | [46.28](../../classes/46/28/README.md) |
-| **Estreno** | Premiere | Primera exhibición en el ámbito definido | [46.23](../../classes/46/23/README.md) |
-| **Etalonaje** | Color grading | Ajuste y estilo del color | [46.11](../../classes/46/11/README.md) |
-| **Exclusión** | Exclusion | Elemento que el precio no cubre | [46.19](../../classes/46/19/README.md) |
-| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [46.17](../../classes/46/17/README.md) |
-| **Extensión** | extension | Sintaxis añadida a la base por una herramienta o variante | [46.25](../../classes/46/25/README.md) |
-| **Festival** | Film festival | Muestra que selecciona y programa obras | [46.23](../../classes/46/23/README.md) |
-| **Ficha de rol** | Character breakdown | Descripción de lo que exige un personaje | [46.08](../../classes/46/08/README.md) |
-| **Ficha técnica** | specification sheet | Descripción de las características del libro a fabricar | [46.20](../../classes/46/20/README.md) |
-| **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [46.14](../../classes/46/14/README.md) · [46.15](../../classes/46/15/README.md) |
-| **Foley** | foley | Sonidos producidos en sincronía con la acción. | [46.12](../../classes/46/12/README.md) |
-| **Fondo concursable** | competitive grant | Apoyo asignado por convocatoria y evaluación. | [46.16](../../classes/46/16/README.md) |
-| **Fonograma** | phonogram | Fijación de sonidos. | [46.18](../../classes/46/18/README.md) |
-| **Formato** | trim size | Tamaño de la página cortada | [46.24](../../classes/46/24/README.md) |
-| **Fuera de campo** | off-screen | Lo que pertenece a la historia y no aparece en el encuadre. | [46.05](../../classes/46/05/README.md) |
-| **Función relajada** | Relaxed performance | Función con estímulos y normas adaptados | [46.26](../../classes/46/26/README.md) |
-| **Gasto admisible** | Eligible expenditure | Gasto que la ayuda permite pagar y justificar | [46.16](../../classes/46/16/README.md) |
-| **Gira** | Tour | Funciones en distintas plazas | [46.20](../../classes/46/20/README.md) |
-| **Golpe de aire** | Plosive / pop | Ruido por una ráfaga de aire sobre el micrófono | [46.06](../../classes/46/06/README.md) |
-| **Guía de pronunciación** | Pronunciation guide | Decisiones sobre cómo decir términos | [46.22](../../classes/46/22/README.md) |
-| **Guion de atril** | Reading script | Copia preparada con marcas para leer | [46.07](../../classes/46/07/README.md) |
-| **Hito** | milestone | Punto del proyecto en que una parte puede mirarse entera | [46.02](../../classes/46/02/README.md) |
-| **Hoja de llamado** | Call sheet | Instrucciones del día de rodaje | [46.13](../../classes/46/13/README.md) |
-| **Hoja de música** | Music cue sheet | Lista de las entradas musicales de una obra | [46.18](../../classes/46/18/README.md) |
-| **Hora terminada** | finished hour | Hora de audio editado, distinta del tiempo de trabajo. | [46.22](../../classes/46/22/README.md) |
-| **Hueco de financiamiento** | Financing gap | Parte del total sin fuente | [46.28](../../classes/46/28/README.md) |
-| **Imagen bloqueada** | Picture lock | Imagen cuya duración y orden ya no cambian | [46.11](../../classes/46/11/README.md) |
-| **Incentivo** | incentive | Algo de valor que motiva una acción | [46.16](../../classes/46/16/README.md) |
-| **Inserto** | Insert | Plano breve de un detalle | [46.09](../../classes/46/09/README.md) |
-| **Labial** | Labial / bilabial | Sonido que implica los labios, como p, b o m | [46.06](../../classes/46/06/README.md) |
-| **Lectura analítica** | Script analysis | Examen del texto para separar datos, inferencias y preguntas | [46.01](../../classes/46/01/README.md) |
-| **Lectura dramatizada** | Staged reading | Lectura con voces repartidas y pocos medios | [46.07](../../classes/46/07/README.md) |
-| **Lectura fácil** | easy read | Textos adaptados con pautas y validación | [46.26](../../classes/46/26/README.md) |
-| **Lengua de señas** | sign language | Lengua completa que se realiza con las manos y el cuerpo. | [46.26](../../classes/46/26/README.md) |
-| **Libre de regalías** | Royalty-free | Sin pago por uso adicional dentro de las condiciones de la licencia | [46.18](../../classes/46/18/README.md) |
-| **Libreto de regiduría** | Prompt book | Copia del texto con marcas y señales | [46.02](../../classes/46/02/README.md) |
-| **Licencia** | licence | Autorización de uso bajo condiciones | [46.17](../../classes/46/17/README.md) |
-| **Licencia de representación** | Performance licence | Autorización para representar una obra protegida, con sus condiciones | [46.01](../../classes/46/01/README.md) |
-| **Línea de mirada** | Eyeline | Dirección de los ojos hacia un interlocutor real o supuesto | [46.05](../../classes/46/05/README.md) |
-| **Llamada de vuelta** | Callback | Segunda prueba para quienes continúan | [46.08](../../classes/46/08/README.md) |
-| **Llamado** | Call time | Hora en que alguien debe presentarse | [46.13](../../classes/46/13/README.md) |
-| **Locación** | location | Lugar donde se rueda una escena. | [46.13](../../classes/46/13/README.md) |
-| **Mapa de medios** | Media map | Esquema de piezas y relaciones | [46.25](../../classes/46/25/README.md) |
-| **Marca** | label | Indicación de registro, época, región o materia | [46.05](../../classes/46/05/README.md) · [46.18](../../classes/46/18/README.md) |
-| **Margen** | buffer | Parte del plazo reservada para imprevistos | [46.02](../../classes/46/02/README.md) · [46.13](../../classes/46/13/README.md) |
-| **Máster** | master | Versión final de referencia. | [46.09](../../classes/46/09/README.md) |
-| **Material en bruto** | Raw footage / rushes | Todo lo filmado sin editar | [46.11](../../classes/46/11/README.md) |
-| **Mecanización** | Going through the motions | Repetición sin intención ni escucha | [46.04](../../classes/46/04/README.md) |
-| **Medida cautelar** | precautionary measure | Acción temporal para reducir daño | [46.27](../../classes/46/27/README.md) |
-| **Mercado** | marketplace | Versión de una tienda para un país o región. | [46.23](../../classes/46/23/README.md) |
-| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [46.22](../../classes/46/22/README.md) |
-| **Mezcla** | mix | Ajuste de niveles y posiciones de las pistas | [46.11](../../classes/46/11/README.md) · [46.12](../../classes/46/12/README.md) |
-| **Momento previo** | Moment before | Lo que el personaje hacía justo antes de la acción | [46.05](../../classes/46/05/README.md) |
-| **Monólogo** | monologue | Discurso de una sola voz ante un público o dentro de una obra. | [46.04](../../classes/46/04/README.md) |
-| **Montaje** | montage | Selección y orden de fragmentos | [46.11](../../classes/46/11/README.md) |
-| **Música temporal** | Temp track | Música provisional usada al montar | [46.12](../../classes/46/12/README.md) |
-| **Narración** | narration | presentación de sucesos en el tiempo con un cambio | [46.22](../../classes/46/22/README.md) |
-| **Nota** | note | Observación sobre un texto para mejorarlo. | [46.03](../../classes/46/03/README.md) |
-| **Nota de adaptación** | Adaptation note | Explicación de decisiones al cambiar de medio | [46.28](../../classes/46/28/README.md) |
-| **Nota de resultado** | Result direction | Petición directa de un efecto o emoción | [46.03](../../classes/46/03/README.md) |
-| **Objetivo** | research goal | Lo que se quiere averiguar para decidir | [46.03](../../classes/46/03/README.md) |
-| **Objeto** | Subject matter | Trabajo o prestación a que se refiere el acuerdo | [46.17](../../classes/46/17/README.md) |
-| **Obra de origen** | Source work | Obra que se adapta | [46.28](../../classes/46/28/README.md) |
-| **Obra musical** | Musical work | Composición de música y letra | [46.18](../../classes/46/18/README.md) |
-| **Obstáculo** | obstacle | Fuerza que vuelve incierto que se logre el deseo | [46.03](../../classes/46/03/README.md) |
-| **Ocupación** | Occupancy | Porcentaje de butacas usadas o vendidas | [46.20](../../classes/46/20/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [46.24](../../classes/46/24/README.md) |
-| **Pago diferido** | Deferred fee | Honorario que se paga más tarde bajo condiciones pactadas | [46.15](../../classes/46/15/README.md) |
-| **Paleta** | Color palette | Colores predominantes y su lógica | [46.10](../../classes/46/10/README.md) |
-| **Panorámica** | pan | Giro de la cámara | [46.09](../../classes/46/09/README.md) |
-| **Parlamento** | Speech | Intervención extensa de un personaje | [46.04](../../classes/46/04/README.md) |
-| **Partida** | Cost item | Línea de gasto identificada dentro de un presupuesto | [46.15](../../classes/46/15/README.md) |
-| **Pasada** | proofreading pass | Recorrido de revisión con un foco determinado. | [46.02](../../classes/46/02/README.md) |
-| **Patrocinio** | sponsorship | Apoyo con contrapartida de visibilidad o actividades. | [46.14](../../classes/46/14/README.md) |
-| **Peligro** | accessibility hazard | Contenido que puede causar daño o malestar: destellos, movimiento o sonido. | [46.19](../../classes/46/19/README.md) |
-| **Perpetuidad** | Perpetuity | Sin plazo de término | [46.24](../../classes/46/24/README.md) |
-| **Pico verdadero** | True peak | Estimación del máximo real de la señal | [46.21](../../classes/46/21/README.md) |
-| **Plan de emergencia** | Emergency plan | Instrucciones para actuar ante un suceso grave | [46.19](../../classes/46/19/README.md) |
-| **Plan de financiamiento** | Finance plan | Fuentes, montos, estados y condiciones | [46.14](../../classes/46/14/README.md) · [46.28](../../classes/46/28/README.md) |
-| **Plan de rodaje** | Shooting schedule | Orden y días de las tomas | [46.13](../../classes/46/13/README.md) |
-| **Plano** | shot | Fragmento continuo de imagen | [46.05](../../classes/46/05/README.md) |
-| **Plano de planta** | Floor plan | Vista superior de espacio, personas y cámaras | [46.09](../../classes/46/09/README.md) |
-| **Pliegues vocales** | vocal folds | Estructuras de la laringe que vibran para producir sonido | [46.04](../../classes/46/04/README.md) |
-| **Pódcast** | Podcast | Serie de audio por episodios escuchable a demanda | [46.21](../../classes/46/21/README.md) |
-| **Póliza** | Insurance policy | Documento del contrato de seguro | [46.19](../../classes/46/19/README.md) |
-| **Preferencia** | preference | Opción entre formas válidas según el gusto | [46.24](../../classes/46/24/README.md) |
-| **Preventa** | presale | Venta antes de publicar, con pago del comprador. | [46.14](../../classes/46/14/README.md) · [46.24](../../classes/46/24/README.md) |
-| **Prima** | Premium | Precio que se paga por la cobertura | [46.19](../../classes/46/19/README.md) |
-| **Primer corte** | Rough cut | Versión con selección e intención provisional | [46.11](../../classes/46/11/README.md) |
-| **Producción ejecutiva** | executive producer | Función de responsabilidad sobre el proyecto, con alcance variable. | [46.14](../../classes/46/14/README.md) |
-| **Programador** | Programmer, presenter | Quien selecciona y contrata la oferta de un espacio | [46.20](../../classes/46/20/README.md) |
-| **Protocolo** | protocol | secuencia de pasos decidida de antemano | [46.27](../../classes/46/27/README.md) |
-| **Proyección** | projection | dirigir la voz para que llegue sin forzar | [46.04](../../classes/46/04/README.md) |
-| **Prueba de cámara** | Camera test | Rodaje preliminar para comprobar decisiones | [46.10](../../classes/46/10/README.md) |
-| **Prueba de combinación** | Chemistry read | Escena compartida para observar la relación | [46.08](../../classes/46/08/README.md) |
-| **Puente** | bridge note | Indicación dejada al cerrar para empezar la siguiente sesión. | [46.07](../../classes/46/07/README.md) |
-| **Puerta de entrada** | Entry point | Pieza comprensible por sí sola | [46.25](../../classes/46/25/README.md) |
-| **Puesta en cámara** | Camera blocking | Disposición y movimiento de actores y cámara | [46.09](../../classes/46/09/README.md) |
-| **Puesta en escena** | Staging | Realización concreta de una obra por un equipo | [46.01](../../classes/46/01/README.md) |
-| **Punto de equilibrio** | break-even point | Ventas necesarias para cubrir los costes | [46.20](../../classes/46/20/README.md) |
-| **Recitación pública** | Public recitation | Lectura de una obra ante un público | [46.07](../../classes/46/07/README.md) |
-| **Recital** | poetry reading | Lectura pública en voz alta | [46.07](../../classes/46/07/README.md) |
-| **Recorrido táctil** | Touch tour | Exploración previa de elementos de la puesta | [46.26](../../classes/46/26/README.md) |
-| **Recuperación de gastos** | Recoupment | Descuento de costos antes de repartir | [46.23](../../classes/46/23/README.md) |
-| **Referencia visual** | Visual reference | Imagen que ilustra una decisión | [46.10](../../classes/46/10/README.md) |
-| **Referencia vocal** | Voice reference | Muestra grabada para recuperar un personaje | [46.06](../../classes/46/06/README.md) |
-| **Regiduría** | Stage management | Coordinación y registro del trabajo de ensayo y función | [46.01](../../classes/46/01/README.md) · [46.20](../../classes/46/20/README.md) |
-| **Registro de cambios** | change log | Lista de decisiones de revisión con su motivo | [46.28](../../classes/46/28/README.md) |
-| **Reglamento** | regulation | Norma que desarrolla una ley. | [46.23](../../classes/46/23/README.md) |
-| **Regrabación** | ADR / post-sync | Grabación posterior de diálogos sobre imagen | [46.06](../../classes/46/06/README.md) |
-| **Rendición** | reporting | Informes y justificación que exige un apoyo recibido | [46.16](../../classes/46/16/README.md) |
-| **Repertorio** | repertoire | Conjunto de obras que la entidad representa | [46.07](../../classes/46/07/README.md) |
-| **Réplica** | rebuttal | Respuesta a una objeción | [46.01](../../classes/46/01/README.md) |
-| **Reposición** | replenishment | Nuevo envío para cubrir lo vendido | [46.20](../../classes/46/20/README.md) |
-| **Represalia** | retaliation | Castigo por avisar | [46.27](../../classes/46/27/README.md) |
-| **Resonancia** | resonance | Efecto por el que una imagen final cambia el sentido de lo leído | [46.04](../../classes/46/04/README.md) |
-| **Responsabilidad civil** | Liability | Deber de reparar daños causados a otros | [46.19](../../classes/46/19/README.md) |
-| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [46.24](../../classes/46/24/README.md) |
-| **Riesgo** | stakes | Lo que puede perderse según el resultado | [46.19](../../classes/46/19/README.md) |
-| **Riesgo residual** | Residual risk | El que queda tras las medidas | [46.19](../../classes/46/19/README.md) |
-| **Ritmo** | rhythm | Distribución temporal de acentos, sílabas y pausas | [46.01](../../classes/46/01/README.md) |
-| **saturación** | saturation | Intensidad de un color. | [46.21](../../classes/46/21/README.md) |
-| **Señal de parada** | Safe word / stop signal | Señal acordada para detener sin justificar | [46.03](../../classes/46/03/README.md) |
-| **Set cerrado** | Closed set | Presencia limitada al personal imprescindible | [46.27](../../classes/46/27/README.md) |
-| **Sincronía labial** | Lip sync | Coincidencia entre voz y movimientos de boca | [46.06](../../classes/46/06/README.md) |
-| **Sincronización** | sync | replicación automática de cambios entre dispositivos | [46.18](../../classes/46/18/README.md) |
-| **Sonoridad** | loudness | Volumen percibido, medido con métodos normalizados. | [46.11](../../classes/46/11/README.md) · [46.12](../../classes/46/12/README.md) · [46.21](../../classes/46/21/README.md) |
-| **Soporte** | medium | Medio en que se recibe el texto: papel, pantalla o sonido | [46.04](../../classes/46/04/README.md) |
-| **Storyboard** | storyboard | Secuencia de dibujos que planifica planos | [46.09](../../classes/46/09/README.md) |
-| **Subtitulado para sordos** | Captions, SDH | Texto con diálogo, hablantes y sonidos | [46.26](../../classes/46/26/README.md) |
-| **Suplente** | deputy contact | Segunda persona de referencia | [46.08](../../classes/46/08/README.md) |
-| **Tablero** | Board, tracker | Registro de tareas, responsables y estados | [46.25](../../classes/46/25/README.md) |
-| **Táctica** | tactic | Forma concreta en que se intenta lograr el objetivo. | [46.03](../../classes/46/03/README.md) |
-| **Taquilla** | Box office | Ingresos por venta de entradas | [46.20](../../classes/46/20/README.md) |
-| **Temperatura de color** | Color temperature | Descripción de la tonalidad cálida o fría de una luz | [46.10](../../classes/46/10/README.md) |
-| **Temporada** | season | Bloque de meses en que se agrupan lanzamientos | [46.20](../../classes/46/20/README.md) |
-| **Terminación** | Termination | Fin del acuerdo y sus consecuencias | [46.17](../../classes/46/17/README.md) |
-| **Testigo activo** | Active bystander | Quien interviene o apoya de forma segura | [46.27](../../classes/46/27/README.md) |
-| **texto alternativo** | alt text | Texto que cumple la función de una imagen para quien no la ve. | [46.26](../../classes/46/26/README.md) |
-| **Textura** | textualis | Letra gótica formal y densa | [46.10](../../classes/46/10/README.md) |
-| **Toma** | take | Cada intento de grabación. | [46.05](../../classes/46/05/README.md) · [46.06](../../classes/46/06/README.md) |
-| **Tono de sala** | room tone | Grabación del fondo del lugar sin voz. | [46.12](../../classes/46/12/README.md) · [46.21](../../classes/46/21/README.md) |
-| **Trabajo de mesa** | Table work | Lectura y análisis compartidos antes o al inicio del ensayo | [46.02](../../classes/46/02/README.md) |
-| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [46.21](../../classes/46/21/README.md) · [46.26](../../classes/46/26/README.md) |
-| **Transmedia** | transmedia storytelling | Relato repartido en medios que aportan cosas distintas | [46.25](../../classes/46/25/README.md) |
-| **Travelling** | dolly, tracking | Desplazamiento de la cámara | [46.09](../../classes/46/09/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [46.28](../../classes/46/28/README.md) |
-| **Umbral de decisión** | decision threshold | Resultado fijado de antemano que cambia la práctica | [46.28](../../classes/46/28/README.md) |
-| **Utilería** | Props | Objetos que se manipulan o completan la escena | [46.01](../../classes/46/01/README.md) · [46.10](../../classes/46/10/README.md) |
-| **Ventana** | Window | Periodo y medio de exhibición | [46.23](../../classes/46/23/README.md) |
-| **Versión íntegra** | unabridged | Grabación que reproduce el texto completo. | [46.22](../../classes/46/22/README.md) |
-| **Video bajo demanda** | Video on demand | Contenido que se ve cuando la persona elige | [46.24](../../classes/46/24/README.md) |
-| **Voz superpuesta** | Voice-over | Voz traducida sobre la original | [46.06](../../classes/46/06/README.md) |
+| **Acceso** | access | Posibilidad efectiva de usar un recurso. | [46.12](../../classes/46/12/README.md) |
+| **Acción** | action | Descripción en presente de lo visible y audible | [46.02](../../classes/46/02/README.md) |
+| **Acotación** | Stage direction | Indicación no pronunciada sobre espacio, acción, sonido o tono | [46.02](../../classes/46/02/README.md) · [46.05](../../classes/46/05/README.md) · [46.14](../../classes/46/14/README.md) |
+| **Acta** | minutes | Registro breve de una reunión | [46.09](../../classes/46/09/README.md) |
+| **Acto** | act | Tramo del relato gobernado por una pregunta dominante | [46.03](../../classes/46/03/README.md) · [46.14](../../classes/46/14/README.md) |
+| **Actuación de voz** | voice acting | Interpretación que se oye y guía al personaje. | [46.11](../../classes/46/11/README.md) |
+| **Agencia** | agency | Percepción de que las propias elecciones tienen efecto | [46.20](../../classes/46/20/README.md) |
+| **Ambiente** | atmosphere | Conjunto de percepciones que cargan de sentido un espacio. | [46.16](../../classes/46/16/README.md) |
+| **Ambiente del lugar** | Room tone | Sonido de un espacio sin habla, útil para unir | [46.17](../../classes/46/17/README.md) |
+| **Animática** | animatic | Storyboard con tiempo y sonido. | [46.11](../../classes/46/11/README.md) |
+| **Antagonista** | antagonist | Personaje o fuerza con voluntad que se opone al protagonista | [46.06](../../classes/46/06/README.md) |
+| **Anticipación** | anticipation | Expectativa sobre lo que viene, revisable según lo que llega. | [46.11](../../classes/46/11/README.md) |
+| **Aprobación** | imprimatur, endorsement | Autorización o aval que ciertas instituciones conceden a algunos textos | [46.10](../../classes/46/10/README.md) |
+| **Apuesta** | stakes | Lo que se gana o se pierde según el resultado | [46.23](../../classes/46/23/README.md) |
+| **Archivo** | archive | Conjunto de documentos conservados que sirven de fuente. | [46.17](../../classes/46/17/README.md) |
+| **Arco** | character arc | Cambio o resistencia al cambio bajo presión. | [46.06](../../classes/46/06/README.md) |
+| **Arco de temporada** | season arc | Línea que se abre y resuelve a lo largo de una temporada | [46.08](../../classes/46/08/README.md) |
+| **Arena** | Theatre in the round | Disposición con público alrededor del espacio de juego | [46.14](../../classes/46/14/README.md) |
+| **Audiodrama** | Audio drama | Ficción concebida para escucharse, construida con voz, sonido, música y silencio | [46.16](../../classes/46/16/README.md) |
+| **Autoconclusivo** | episodic | Cada episodio cierra su problema. | [46.08](../../classes/46/08/README.md) |
+| **Autorregulación** | self-regulation | Decisión del lector sobre su tiempo y modo | [46.13](../../classes/46/13/README.md) |
+| **Bandera** | Ragged setting | Alineación por un solo lado | [46.20](../../classes/46/20/README.md) |
+| **Biblia** | series bible | Documento de referencia de un universo o serie | [46.08](../../classes/46/08/README.md) |
+| **Botella** | Branch and bottleneck | Estructura con ramas que confluyen en puntos obligatorios | [46.20](../../classes/46/20/README.md) |
+| **Briefing** | design brief | Documento que orienta un encargo | [46.13](../../classes/46/13/README.md) |
+| **Calle o medianil** | Gutter | Espacio entre viñetas donde el lector completa la acción | [46.18](../../classes/46/18/README.md) |
+| **Callejón sin salida** | Soft lock | Situación que impide avanzar sin que se quisiera | [46.20](../../classes/46/20/README.md) |
+| **Carpeta de desarrollo** | Development package | Documentos que acompañan un guion y su estado | [46.24](../../classes/46/24/README.md) |
+| **Cartela** | caption | Recuadro para la voz narradora o datos de tiempo y lugar | [46.18](../../classes/46/18/README.md) |
+| **Casting** | casting | Búsqueda y selección de intérpretes. | [46.06](../../classes/46/06/README.md) |
+| **Cesión** | assignment | transferencia de derechos en ciertos términos | [46.22](../../classes/46/22/README.md) |
+| **Cinemática** | Cutscene | Secuencia que se mira sin control | [46.19](../../classes/46/19/README.md) |
+| **Clímax** | climax | Momento en que la cuestión central se decide | [46.03](../../classes/46/03/README.md) |
+| **Coautoría** | co-authorship | Creación de una obra por dos o más personas que comparten su autoría | [46.22](../../classes/46/22/README.md) |
+| **Coherencia** | coherence | Sentido de conjunto que el lector puede construir. | [46.24](../../classes/46/24/README.md) |
+| **Compresión** | compression | Concentrar el conflicto en un instante. | [46.07](../../classes/46/07/README.md) |
+| **Confidencialidad** | confidentiality | Compromiso de no difundir un texto o datos sin permiso | [46.22](../../classes/46/22/README.md) |
+| **Consecuencia diferida** | Delayed consequence | Efecto que aparece mucho después de la elección | [46.20](../../classes/46/20/README.md) |
+| **Consentimiento informado** | informed consent | Acuerdo de quien participa tras saber para qué se usará lo que diga | [46.12](../../classes/46/12/README.md) · [46.17](../../classes/46/17/README.md) |
+| **Consigna** | Prompt | Instrucción dada al público o a un intérprete | [46.15](../../classes/46/15/README.md) |
+| **Consultor** | consultant | Experto que asesora sin decidir la historia. | [46.09](../../classes/46/09/README.md) |
+| **Contenido de marca** | branded content | Pieza influida por un intercambio de valor con una empresa | [46.13](../../classes/46/13/README.md) |
+| **Continuidad** | continuity | Coherencia de datos, tiempo, reglas y conocimiento | [46.08](../../classes/46/08/README.md) · [46.09](../../classes/46/09/README.md) |
+| **Contradicción** | contradiction | Rasgo o acto que convive con otro aparentemente opuesto | [46.06](../../classes/46/06/README.md) |
+| **Convocatoria** | call for submissions | Llamada pública a presentar obras, propuestas o proyectos | [46.23](../../classes/46/23/README.md) |
+| **Cortometraje** | short film | Obra audiovisual de duración breve según las bases que la definan. | [46.07](../../classes/46/07/README.md) |
+| **Creación colectiva** | Devised theatre | Proceso en que el grupo genera y decide el material | [46.15](../../classes/46/15/README.md) |
+| **Delegación** | Delegation | Autoridad concedida dentro de límites | [46.10](../../classes/46/10/README.md) |
+| **Depósito** | consignment | Entrega de ejemplares que se pagan al venderse | [46.22](../../classes/46/22/README.md) |
+| **Derecho de autor** | copyright / author's rights | Protección legal de obras, con alcance según cada país | [46.22](../../classes/46/22/README.md) |
+| **Descartes** | cut file | Archivo donde se guarda lo eliminado | [46.21](../../classes/46/21/README.md) |
+| **Deseo** | want | Meta concreta que el personaje persigue a sabiendas | [46.06](../../classes/46/06/README.md) |
+| **Desglose** | breakdown | Listado por escena de elementos necesarios para producir. | [46.02](../../classes/46/02/README.md) · [46.07](../../classes/46/07/README.md) · [46.24](../../classes/46/24/README.md) |
+| **Diagnóstico** | diagnosis | Identificación de la causa de un problema antes de cambiar el texto. | [46.21](../../classes/46/21/README.md) |
+| **Diálogo expositivo** | on-the-nose / exposition | Líneas que informan al público sin necesidad dentro de la historia. | [46.05](../../classes/46/05/README.md) |
+| **Diseño narrativo** | Narrative design | Integración de historia, mundo y mecánicas en la experiencia de juego | [46.19](../../classes/46/19/README.md) |
+| **Disonancia ludonarrativa** | Ludonarrative dissonance | Contradicción entre lo que cuenta la historia y lo que piden las reglas | [46.19](../../classes/46/19/README.md) |
+| **Doble página** | spread | Las dos páginas visibles al abrir el libro, unidad de composición | [46.18](../../classes/46/18/README.md) |
+| **Documento de diseño** | Design document | Texto que comunica el diseño al equipo | [46.19](../../classes/46/19/README.md) |
+| **Dossier** | dossier | Conjunto ordenado de documentos sobre un objeto para comprenderlo y decidir | [46.23](../../classes/46/23/README.md) |
+| **Dramaturgia** | Dramaturgy | Arte de componer obras y organizar su acción; también el trabajo de análisis de un montaje | [46.15](../../classes/46/15/README.md) |
+| **Efecto** | sound effect | Sonido puntual ligado a una acción. | [46.16](../../classes/46/16/README.md) |
+| **Elipsis** | ellipsis | Omisión de elementos que se sobrentienden. | [46.04](../../classes/46/04/README.md) |
+| **Encabezado de escena** | scene heading | Línea que indica interior o exterior, lugar y momento | [46.02](../../classes/46/02/README.md) |
+| **encuadre** | framing | Presentación de un hecho como un tipo determinado de asunto, que orienta las preguntas. | [46.01](../../classes/46/01/README.md) |
+| **Entrega** | Installment | Porción que el lector recibe cada vez | [46.10](../../classes/46/10/README.md) |
+| **Envío no solicitado** | Unsolicited submission | Material remitido sin que se haya pedido | [46.23](../../classes/46/23/README.md) |
+| **Escaleta** | step outline | Lista ordenada de escenas con sus datos mínimos | [46.03](../../classes/46/03/README.md) · [46.09](../../classes/46/09/README.md) · [46.24](../../classes/46/24/README.md) |
+| **Escaleta inversa** | Reverse outline | Resumen de lo que de hecho ocurre en un borrador | [46.21](../../classes/46/21/README.md) |
+| **Escena** | scene | Acción continua en un lugar y un tiempo que produce un cambio | [46.04](../../classes/46/04/README.md) |
+| **Escena maestra** | master scene | Escena descrita entera, sin dividir en planos. | [46.02](../../classes/46/02/README.md) |
+| **Estado** | state | Memoria del relato: marcas, números y objetos | [46.19](../../classes/46/19/README.md) · [46.20](../../classes/46/20/README.md) |
+| **Evasiva** | Evasion | Aparentar respuesta sin darla | [46.05](../../classes/46/05/README.md) |
+| **Exageración** | exaggeration | Intensificar un gesto para que se lea. | [46.11](../../classes/46/11/README.md) |
+| **Falsa elección** | false choice | Opciones que no difieren en ningún efecto | [46.20](../../classes/46/20/README.md) |
+| **Ficha de personaje** | character sheet | Registro de trabajo del autor sobre un personaje | [46.06](../../classes/46/06/README.md) |
+| **Filmable** | filmable | Que puede registrarse como imagen o sonido. | [46.01](../../classes/46/01/README.md) |
+| **Fragmento** | excerpt | Pasaje breve que se analiza | [46.15](../../classes/46/15/README.md) |
+| **Fragmento o corte** | Clip | Porción de una grabación usada en el montaje | [46.17](../../classes/46/17/README.md) |
+| **Fuera de campo** | off-screen | Lo que pertenece a la historia y no aparece en el encuadre. | [46.01](../../classes/46/01/README.md) · [46.02](../../classes/46/02/README.md) |
+| **Fundido** | fade | Subida o bajada gradual en un borde de audio. | [46.04](../../classes/46/04/README.md) · [46.16](../../classes/46/16/README.md) |
+| **Gag** | gag | Situación cómica con preparación y ruptura. | [46.11](../../classes/46/11/README.md) |
+| **Gancho** | hook | Elemento que invita a seguir leyendo | [46.13](../../classes/46/13/README.md) · [46.17](../../classes/46/17/README.md) |
+| **Giro final** | twist | Revelación que cambia el sentido al final. | [46.07](../../classes/46/07/README.md) |
+| **Globo o bocadillo** | Speech balloon | Contenedor del habla de un personaje | [46.18](../../classes/46/18/README.md) |
+| **Guion a dos columnas** | Two-column script | Formato que alinea lo que se ve con lo que se oye | [46.13](../../classes/46/13/README.md) |
+| **Guion completo** | Full script | Guion que describe cada viñeta y sus textos | [46.18](../../classes/46/18/README.md) |
+| **Guion de lectura** | reading script | documento con orden, introducciones, tiempos y marcas | [46.02](../../classes/46/02/README.md) |
+| **Guion de rodaje** | shooting script | Versión numerada y bloqueada que usa el equipo. | [46.02](../../classes/46/02/README.md) |
+| **Guion de trama** | Plot-first script | Sucesos entregados al dibujante antes de los diálogos | [46.18](../../classes/46/18/README.md) |
+| **Idea central** | central idea | Afirmación única que el discurso quiere dejar en la memoria del público. | [46.07](../../classes/46/07/README.md) |
+| **Incidente** | security incident | Suceso que compromete la información | [46.03](../../classes/46/03/README.md) |
+| **Intención** | intention | Efecto que una réplica busca en quien escucha. | [46.05](../../classes/46/05/README.md) |
+| **Ironía dramática** | dramatic irony | El lector sabe algo que un personaje ignora | [46.14](../../classes/46/14/README.md) |
+| **Jefatura de guion** | head writer | Quien dirige la escritura y decide la línea. | [46.09](../../classes/46/09/README.md) |
+| **Lectura de mesa** | Table read | Lectura en voz alta con varias personas | [46.21](../../classes/46/21/README.md) |
+| **Lectura externa** | Outside read | Lectura de alguien que no participó | [46.24](../../classes/46/24/README.md) |
+| **Legibilidad** | legibility | Facilidad para distinguir las letras | [46.11](../../classes/46/11/README.md) |
+| **Licencia** | licence | Autorización de uso bajo condiciones | [46.22](../../classes/46/22/README.md) |
+| **Línea reactiva** | Bark | Frase breve que un personaje dice ante un suceso | [46.19](../../classes/46/19/README.md) |
+| **Llamada a la acción** | call to action | Frase que indica qué hacer. | [46.13](../../classes/46/13/README.md) |
+| **Locación** | location | Lugar donde se rueda una escena. | [46.07](../../classes/46/07/README.md) |
+| **Logline** | logline | Historia en una o dos frases | [46.23](../../classes/46/23/README.md) |
+| **Maqueta** | mock-up, layout | Prueba de disposición de las páginas | [46.16](../../classes/46/16/README.md) |
+| **Material** | Source material | Elemento que puede entrar en la composición de la pieza | [46.15](../../classes/46/15/README.md) |
+| **Material de archivo** | archive footage | Documentos e imágenes preexistentes. | [46.12](../../classes/46/12/README.md) |
+| **Mecánica** | mechanic | Regla de acción y sus efectos | [46.19](../../classes/46/19/README.md) |
+| **Mensaje único** | Single-minded proposition | La sola cosa que el público debe retener de la pieza | [46.13](../../classes/46/13/README.md) |
+| **Mezcla** | mix | Ajuste de niveles y posiciones de las pistas | [46.16](../../classes/46/16/README.md) |
+| **miniatura** | thumbnail | Versión muy reducida de una imagen. | [46.18](../../classes/46/18/README.md) |
+| **Misión** | Quest | Unidad jugable con meta, desarrollo y cierre | [46.19](../../classes/46/19/README.md) |
+| **Modular** | Storylet or modular | Piezas que se activan según condiciones | [46.20](../../classes/46/20/README.md) |
+| **Monólogo** | monologue | Discurso de una sola voz ante un público o dentro de una obra. | [46.14](../../classes/46/14/README.md) |
+| **Montaje** | montage | Selección y orden de fragmentos | [46.01](../../classes/46/01/README.md) |
+| **Montaje paralelo** | cross-cutting | Alternancia de dos acciones en lugares distintos. | [46.04](../../classes/46/04/README.md) |
+| **Motivo sonoro** | Sound motif | Señal breve y repetida que orienta | [46.17](../../classes/46/17/README.md) |
+| **Narradora o narrador** | Host narrator | Voz que acompaña, sitúa y une | [46.17](../../classes/46/17/README.md) |
+| **Narrativa ambiental** | Environmental storytelling | Historia contada por el espacio y los objetos | [46.19](../../classes/46/19/README.md) |
+| **Necesidad** | need | Carencia cuya falta daña al personaje, la reconozca o no | [46.06](../../classes/46/06/README.md) |
+| **Nota** | note | Observación sobre un texto para mejorarlo. | [46.09](../../classes/46/09/README.md) · [46.21](../../classes/46/21/README.md) |
+| **Nota de intención** | Statement of intent | Explicación del porqué y del cómo | [46.23](../../classes/46/23/README.md) |
+| **Nota de producción** | Production note | Observación sobre viabilidad, coste o logística | [46.21](../../classes/46/21/README.md) |
+| **Objetivo de escena** | scene goal | Lo que un personaje intenta lograr en ese momento | [46.04](../../classes/46/04/README.md) |
+| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [46.22](../../classes/46/22/README.md) |
+| **observación** | finding | Afirmación sobre un punto del texto con cita, efecto y propuesta. | [46.12](../../classes/46/12/README.md) |
+| **Onomatopeya** | sound effect | Representación gráfica de un sonido | [46.18](../../classes/46/18/README.md) |
+| **Opción** | option | Preferencia sobre una obra o derecho futuro | [46.22](../../classes/46/22/README.md) |
+| **Organigrama** | organizational chart | Diagrama de puestos o áreas y sus relaciones de dependencia. | [46.10](../../classes/46/10/README.md) |
+| **Oscuro** | Blackout | Apagado de la luz para marcar un cambio o un final | [46.14](../../classes/46/14/README.md) |
+| **Páginas revisadas** | Revision pages | Páginas marcadas como cambiadas en una producción | [46.21](../../classes/46/21/README.md) |
+| **Partitura** | Performance score | Documento que fija momentos, acciones, señales y márgenes de variación | [46.15](../../classes/46/15/README.md) |
+| **Perspectiva** | Sound perspective | Sensación de distancia y posición de cada fuente | [46.16](../../classes/46/16/README.md) |
+| **Piloto** | pilot issue | Número de ensayo para probar el plan. | [46.08](../../classes/46/08/README.md) |
+| **Pitch** | pitch | Presentación breve de un proyecto | [46.23](../../classes/46/23/README.md) |
+| **Plan de rodaje** | Shooting schedule | Orden y días de las tomas | [46.24](../../classes/46/24/README.md) |
+| **Plano** | shot | Fragmento continuo de imagen | [46.01](../../classes/46/01/README.md) |
+| **Planta** | Ground plan | Dibujo del espacio visto desde arriba | [46.14](../../classes/46/14/README.md) |
+| **Podcast narrativo** | narrative podcast | Serie de audio que cuenta una historia o investigación con guion. | [46.17](../../classes/46/17/README.md) |
+| **Portafolio** | portfolio | Selección comentada de trabajos que muestra capacidades y progreso | [46.24](../../classes/46/24/README.md) |
+| **Posdramático** | Postdramatic | Término para prácticas donde texto e historia no son el eje organizador | [46.15](../../classes/46/15/README.md) |
+| **Pregunta dramática central** | central dramatic question | Duda principal que se abre al inicio y se responde al final. | [46.03](../../classes/46/03/README.md) |
+| **Premisa de serie** | series premise | Situación que genera episodios de forma repetible. | [46.08](../../classes/46/08/README.md) |
+| **Presupuesto declarado** | Declared budget | Recursos que el proyecto dice tener | [46.24](../../classes/46/24/README.md) |
+| **Primera aparición** | introduction | Primera vez que el público conoce al personaje. | [46.06](../../classes/46/06/README.md) |
+| **Producción ejecutiva** | executive producer | Función de responsabilidad sobre el proyecto, con alcance variable. | [46.10](../../classes/46/10/README.md) |
+| **Proscenio** | Proscenium | Disposición con el público frente a un marco escénico | [46.14](../../classes/46/14/README.md) |
+| **Prueba en papel** | Paper prototype | Ensayo del diseño sin programar | [46.19](../../classes/46/19/README.md) |
+| **Público de prueba** | Test audience | Personas que miran una versión para informar lo que percibieron | [46.15](../../classes/46/15/README.md) |
+| **Puente** | bridge note | Indicación dejada al cerrar para empezar la siguiente sesión. | [46.16](../../classes/46/16/README.md) |
+| **Puente sonoro** | sound bridge | Sonido que une dos escenas. | [46.04](../../classes/46/04/README.md) |
+| **Punto de escucha** | Point of audition | Lugar desde el que se percibe la escena | [46.16](../../classes/46/16/README.md) |
+| **Punto de giro** | plot point | Decisión o revelación que cambia el rumbo y el costo | [46.03](../../classes/46/03/README.md) |
+| **Punto medio** | midpoint | Momento central que reorienta la comprensión o la estrategia | [46.03](../../classes/46/03/README.md) |
+| **Ramificación** | branching | Dirección en que se añaden los modificadores respecto del núcleo | [46.20](../../classes/46/20/README.md) |
+| **Recorrido de prueba** | Playthrough | Ejecución de un camino completo para verificarlo | [46.20](../../classes/46/20/README.md) |
+| **Recreación** | recreation | Construcción de un efecto nuevo que cumple la función del original. | [46.12](../../classes/46/12/README.md) |
+| **Reescritura** | rewriting | Volver a decidir contenido, orden o forma de un texto existente | [46.21](../../classes/46/21/README.md) |
+| **Registro** | register | variedad de lengua ajustada a la situación, aquí en su grado de formalidad | [46.22](../../classes/46/22/README.md) |
+| **Registro de cambios** | change log | Lista de decisiones de revisión con su motivo | [46.21](../../classes/46/21/README.md) |
+| **Réplica** | rebuttal | Respuesta a una objeción | [46.05](../../classes/46/05/README.md) · [46.14](../../classes/46/14/README.md) |
+| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [46.22](../../classes/46/22/README.md) |
+| **Romper un episodio** | breaking the story | Descomponerlo en escenas antes de escribir. | [46.09](../../classes/46/09/README.md) |
+| **Rotulación** | lettering | Diseño y colocación del texto | [46.18](../../classes/46/18/README.md) |
+| **Sala de guionistas** | writers' room | Grupo que planifica y escribe una serie en conjunto. | [46.09](../../classes/46/09/README.md) |
+| **Secuencia** | sequence | Grupo de escenas con un objetivo parcial común | [46.03](../../classes/46/03/README.md) · [46.04](../../classes/46/04/README.md) |
+| **Señal** | cue | Situación reconocible que indica que es momento de actuar. | [46.15](../../classes/46/15/README.md) |
+| **Serializado** | serialized | La historia continúa entre episodios. | [46.08](../../classes/46/08/README.md) |
+| **Showrunner** | showrunner | Responsable creativo y de coordinación en muchas industrias | [46.10](../../classes/46/10/README.md) |
+| **Siembra** | planting | Indicio colocado antes para que un hecho posterior resulte creíble | [46.01](../../classes/46/01/README.md) · [46.11](../../classes/46/11/README.md) |
+| **Sinopsis** | synopsis | Resumen del arco completo, con final, en poco espacio | [46.23](../../classes/46/23/README.md) |
+| **Sonido diegético** | diegetic sound | Sonido que pertenece al mundo de la historia. | [46.01](../../classes/46/01/README.md) |
+| **Spot** | Commercial | Pieza publicitaria breve de imagen o sonido | [46.13](../../classes/46/13/README.md) |
+| **Storyboard** | storyboard | Secuencia de dibujos que planifica planos | [46.11](../../classes/46/11/README.md) |
+| **Subtexto** | Subtext | En ficción, lo que se comunica por debajo de las réplicas y el lector reconstruye. | [46.05](../../classes/46/05/README.md) |
+| **Subtrama** | subplot | Línea secundaria con deseo y obstáculo propios | [46.03](../../classes/46/03/README.md) |
+| **Táctica** | tactic | Forma concreta en que se intenta lograr el objetivo. | [46.04](../../classes/46/04/README.md) |
+| **Tagline** | Tagline | Frase promocional evocadora | [46.23](../../classes/46/23/README.md) |
+| **Teatro documental** | Documentary theatre | Teatro construido con materiales de la realidad declarados como tales | [46.15](../../classes/46/15/README.md) |
+| **Tema de superficie** | surface topic | Asunto aparente del que se habla. | [46.05](../../classes/46/05/README.md) |
+| **Testimonio** | testimonial | Relato de una persona sobre su propia experiencia, usado en una comunicación | [46.12](../../classes/46/12/README.md) |
+| **Texto dramático** | Dramatic text | Escritura destinada a ser encarnada en escena | [46.14](../../classes/46/14/README.md) |
+| **Tiempo real** | real time | Duración en pantalla igual a la de la historia. | [46.07](../../classes/46/07/README.md) |
+| **Trama A, B, C** | A, B, C story | Líneas principal y secundarias de un episodio. | [46.08](../../classes/46/08/README.md) |
+| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [46.16](../../classes/46/16/README.md) · [46.17](../../classes/46/17/README.md) |
+| **Tratamiento** | form of address | forma de dirigirse al lector, como tú, vos o usted | [46.12](../../classes/46/12/README.md) · [46.23](../../classes/46/23/README.md) · [46.24](../../classes/46/24/README.md) |
+| **Verificación** | fact-checking | Comprobación de una afirmación contra una fuente | [46.12](../../classes/46/12/README.md) · [46.17](../../classes/46/17/README.md) |
+| **Versión** | version | Etapa cerrada y fechada que puede entregarse y compararse. | [46.21](../../classes/46/21/README.md) |
+| **Versión congelada** | frozen draft | Copia fechada que no se modifica | [46.24](../../classes/46/24/README.md) |
+| **Versión o corte** | Cutdown | Adaptación más breve de una pieza ya concebida | [46.13](../../classes/46/13/README.md) |
+| **Video institucional** | Corporate video | Pieza que presenta una organización o explica su trabajo | [46.13](../../classes/46/13/README.md) |
+| **Viñeta** | panel | Unidad encuadrada de la secuencia | [46.18](../../classes/46/18/README.md) |
+| **Visión** | vision | Criterio explícito de qué es y qué no es la serie. | [46.10](../../classes/46/10/README.md) |
+| **Voz del personaje** | character voice | Patrón reconocible de elecciones verbales de un personaje | [46.05](../../classes/46/05/README.md) |
+| **Voz en off** | voice-over | Voz que se oye sin que quien habla aparezca diciéndola en escena | [46.01](../../classes/46/01/README.md) · [46.02](../../classes/46/02/README.md) |

@@ -1,416 +1,408 @@
 <div align="center">
 
-# 📗 Clase 38.14 — Transformación digital de la editorial
+# 📗 Clase 38.14 — Contratación de freelancers y proveedores
 
-**Bloque 38 · Dirección y gerencia editorial · clase 14 de 22**
+**Bloque 38 · La editorial como empresa · clase 14 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.13](../../38/13/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.15 →](../../38/15/README.md)**
+**[← Clase 38.13](../../38/13/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.15 →](../../38/15/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Traes del bloque de software y producción editorial el conocimiento de flujos de producción, formatos y herramientas. Del bloque de IA aplicada al ecosistema editorial traes criterios para usar asistentes con cautela. De las clases anteriores de este bloque traes un calendario maestro, un tablero y un registro de riesgos. Ahora cambia la pregunta: no se trata de saber usar una herramienta, sino de decidir qué transformar en la organización, en qué orden, a qué costo y con qué riesgos.
+En la clase anterior viste cómo repartir un libro con otra editorial. Ahora mirarás a las personas y empresas que hacen buena parte del trabajo sin ser parte de tu plantilla: quienes corrigen, traducen, diseñan, ilustran, maquetan, indexan, preparan archivos electrónicos, imprimen o gestionan envíos. Ya conoces las etapas de producción de un libro y sus costos; ahora aprenderás a comprarlos bien.
 
-El caso es Puerto Aldaba, editorial inventada de unos veinte títulos al año y nueve personas en plantilla; todas las cifras y situaciones son ficticias. Inés Barahona, la gerente, recibe quejas repetidas. Los manuscritos viajan por correo y aparecen tres versiones «finales». Los datos de cada libro se teclean en una hoja de cálculo, en la web, en el formulario de la distribuidora y en el contrato, y no siempre coinciden. Las ventas directas en la web se registran a mano. Alguien propone comprar un sistema de gestión editorial completo que vio en una presentación.
+Traes además el presupuesto anual y la proyección de caja. Cada encargo es una línea de gasto, una fecha de pago y una dependencia en el calendario. También traes de las clases sobre derechos la idea de que un trabajo creativo puede generar derechos propios y que pagarlo no siempre significa poder usarlo como quieras.
 
-Vas a producir `hoja-ruta-digital.md`: procesos priorizados, herramienta propuesta, costo, riesgo y responsable.
+El caso sigue siendo ficticio: Editorial Arrayán, con Inés Valdés y Tomás Rey. Las cifras están inventadas en unidades monetarias (um). Esta vez Arrayán necesita contratar la corrección y el diseño de cubierta de un libro de ensayo sobre humedales, de unas 62.000 palabras, con salida prevista en la primavera.
 
-Ten a mano el calendario maestro, el tablero y, si puedes, una lista real de los pasos que sigue un libro en tu caso.
+Al terminar producirás dos archivos: `encargo-plantilla.md`, una plantilla de encargo reutilizable, y `comparativa.csv`, una hoja que compara tres presupuestos con un criterio de selección escrito antes de ver los precios.
 
 ## Resultados de aprendizaje
 
-Al finalizar podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir digitalizar un documento de rediseñar un proceso.
-2. Dibujar un proceso actual con sus entradas, salidas, esperas y retrabajos.
-3. Priorizar cambios según beneficio, esfuerzo, riesgo y dependencia.
-4. Calcular un costo total aproximado, incluyendo aprendizaje, migración y salida.
-5. Definir requisitos verificables antes de mirar productos.
-6. Diseñar un piloto con criterio de éxito y vuelta atrás.
-7. Evaluar seguridad, respaldo y dependencia de proveedores en términos que la dirección pueda decidir.
+1. Decidir qué trabajos conviene contratar fuera y cuáles resolver dentro, con razones de costo, calidad, control y disponibilidad.
+2. Describir una necesidad de forma que varios proveedores puedan cotizar lo mismo.
+3. Comparar presupuestos normalizando alcance, unidades, revisiones y plazos, sin elegir solo por precio.
+4. Diseñar una prueba de selección justa y evaluar su resultado con criterios escritos.
+5. Redactar un encargo con alcance, entregables, calendario, revisiones, pago, derechos, confidencialidad y cancelación.
+6. Seguir un trabajo sin microgestionarlo y cerrar el encargo con aceptación, pago y registro.
+7. Reconocer los límites legales y éticos de la contratación independiente y saber cuándo consultar.
 
 ## Por qué importa
 
-Comprar un programa es rápido; cambiar cómo trabaja un equipo es lento. Si no se rediseña el proceso, la herramienta nueva solo reproduce el desorden con más pantallas. El equipo termina manteniendo la hoja antigua «por si acaso», y ahora hay dos verdades en lugar de una.
+Imagina que Inés envía un correo a una diseñadora: «¿Puedes hacer la cubierta del libro de humedales? Cuando puedas, mándame el precio». La diseñadora responde 450 um. Inés acepta. Cuatro semanas después llega una propuesta que a Inés no le convence y pide otra. Llegan tres versiones más. La diseñadora factura 800 um y explica que las versiones adicionales no estaban incluidas. Inés cree que una cubierta incluye «hasta que quede bien». Ninguna actúa de mala fe; nunca acordaron qué se compraba.
 
-A la vez, no digitalizar tiene costo. Buscar la versión correcta de un archivo, volver a teclear los mismos datos o descubrir en imprenta que se usó una cubierta antigua consume tiempo y produce errores caros. La dirección debe distinguir qué problema duele de verdad y cuál es solo incomodidad, sin confundir modernidad con mejora.
+Ahora multiplica eso por cada proveedor de un catálogo de diez libros al año. El presupuesto se desborda por una suma de malentendidos pequeños, los plazos se corren y las relaciones se desgastan. Además, si no se pactó qué uso puede hacer la editorial del trabajo, una reedición o una edición electrónica pueden quedar bloqueadas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Proceso | Pasos con entradas, salidas y criterios | Es lo que se mejora |
-| Archivos y versiones | Nombres, historial y fuente única | Evita trabajar sobre lo equivocado |
-| Ventas en línea | Flujo de pedido, cobro, envío y registro | Afecta caja, datos y clientes |
-| Formatos | Salidas desde una fuente común | Reduce retrabajo y errores |
-| Automatización | Reglas repetitivas ejecutadas por un sistema | Libera horas, pero propaga fallos |
-| Dependencia | Quién controla datos y formatos | Condiciona el futuro |
+| Decidir qué se subcontrata | Comparar costo, control y disponibilidad | Evita pagar fuera lo que da valor propio o hacer dentro lo que no se sabe |
+| Presupuestos comparables | Mismo alcance y muestra para todos | Sin base común, el precio más bajo puede ser el más caro |
+| Encargo escrito | Alcance, entregables y cambios | Reduce disputas y sirve de referencia de aceptación |
+| Derechos | Qué puede hacer la editorial con lo encargado | Una omisión puede impedir reeditar o vender |
+| Pago | Hitos y plazos conocidos | Cuida la caja de la casa y de quien trabaja |
+| Evaluación | Registro de la experiencia | Permite elegir mejor la próxima vez |
 
 ## La idea, paso a paso
 
-### Digitalizar no es transformar
+### Qué es un proveedor editorial
 
-Escanear un contrato es digitalizar un documento. Cambiar cómo nace, se revisa, se firma, se guarda y se consulta es transformar un proceso. Lo segundo es lo que produce beneficios, y también lo que despierta resistencias.
+Un **proveedor** es cualquier persona o empresa a la que la editorial compra un bien o un servicio para producir o vender sus libros. Incluye una imprenta, una distribuidora de envíos, un estudio de diseño y una correctora que trabaja desde su casa. Un **freelancer** o trabajador independiente es un proveedor que es una persona, que vende su trabajo por encargo, organiza cómo lo hace y suele tener varios clientes.
 
-Ejemplo: enviar el manuscrito como archivo adjunto en lugar de papel digitaliza el soporte, pero si cada persona guarda su copia, cambia nombres y hace correcciones sobre versiones distintas, el problema original sigue intacto. Un proceso transformado diría dónde está la versión vigente, quién puede editarla, cómo se anotan los cambios y cuándo se congela para maquetación.
+La diferencia con un empleado no la define el nombre que le pongas. Depende de cómo se presta el trabajo: si hay horario impuesto, subordinación, exclusividad, herramientas de la casa y continuidad, la ley de muchos países puede considerar que existe una relación laboral aunque el papel diga «prestación de servicios». Esto depende de la ley aplicable y no es asesoría legal. La consecuencia práctica es que no debes tratar a un freelancer como a un empleado sin las obligaciones correspondientes.
 
-Contraejemplo de exceso: exigir a una autora que escribe en un procesador de texto que aprenda un lenguaje de marcado porque al equipo le gusta. El beneficio interno puede no compensar la fricción con la persona. La transformación se diseña alrededor de quienes trabajan, no alrededor de la herramienta favorita.
+**Ejemplo.** Una correctora externa recibe el manuscrito, un plazo y una guía de estilo, y entrega cuando quiere dentro del plazo, desde donde quiere. Es un encargo.
 
-### Dibujar el proceso real
+**Contraejemplo.** Una «externa» a quien se le exige conectarse de nueve a cinco, asistir a todas las reuniones y no aceptar otros clientes funciona como plantilla. Llamarla freelancer no cambia lo que ocurre.
 
-Antes de proponer, dibuja lo que ocurre hoy. Toma un título reciente y reconstruye su recorrido: quién lo recibe, qué hace, qué entrega, cuánto espera, qué vuelve atrás. Los pasos que no aparecen en ningún documento suelen ser los más importantes: el aviso por teléfono, la hoja que alguien mantiene en su ordenador, la revisión «rápida» del comercial.
+### Qué conviene hacer fuera
 
-Para cada paso anota: entrada, acción, salida, criterio para dar por terminado, tiempo de trabajo, tiempo de espera y errores típicos. La diferencia entre trabajo y espera sorprende: un original puede llevar tres horas de tarea y doce días esperando una respuesta. En ese caso un programa que acelere la tarea cambia poco; lo que mejora es la regla de quién contesta y en qué plazo.
+La pregunta no es «¿puedo pagar esto?», sino «¿qué pierdo y qué gano si no lo hago yo?». Hay cuatro criterios que se pesan juntos.
 
-Ficticio: en Puerto Aldaba la preparación de la ficha de un título pasa por cuatro personas. Editorial escribe el resumen; producción añade medidas y páginas; comercial pone precio y categoría; administración registra el identificador. Cada uno guarda su trozo y alguien lo junta a mano. El proceso dibujado muestra cuatro copias del título, tres grafías del nombre de la autora y dos precios.
+El **costo** incluye más que la factura. Si haces la maqueta dentro, pagas horas de alguien que podría estar haciendo otra cosa; ese es el costo de oportunidad. La **calidad** depende de la habilidad que exige la tarea y de la frecuencia con que la harás: una tarea que repites cada semana justifica aprenderla, una que aparece dos veces al año probablemente no. El **control** mide cuánto del carácter de la casa pasa por esa tarea: la selección y la edición de fondo suelen quedarse dentro porque definen qué es la editorial. La **disponibilidad** es la capacidad real de tu equipo en las fechas necesarias.
 
-### Simplificar antes de automatizar
+| Tarea | Frecuencia | Cercanía al carácter de la casa | Decisión frecuente |
+| --- | --- | --- | --- |
+| Edición de contenido | Alta | Muy alta | Dentro, con apoyo externo puntual |
+| Corrección de pruebas | Alta | Media | Fuera, con guía de estilo propia |
+| Cubierta | Media | Alta en la dirección, media en la ejecución | Fuera, con dirección dentro |
+| Traducción | Variable | Media | Fuera |
+| Impresión | Media | Baja | Fuera |
+| Gestión de autores | Alta | Muy alta | Dentro |
 
-Automatizar un paso inútil solo lo hace más rápido. Pregunta por cada paso: ¿qué pasaría si no existiera? ¿quién usa su salida? ¿se puede unir con otro? ¿se puede decidir por regla en lugar de consultar cada vez?
+La tabla no es una regla universal. Una microeditorial cuyo valor es el diseño puede hacer la cubierta dentro y contratar fuera la corrección. Lo importante es que la decisión sea consciente y que se revise cuando cambie el equipo.
 
-En el ejemplo de la ficha, antes de cualquier herramienta se decide que el nombre y la biografía de cada autora se escriben una vez en un registro maestro, que comercial propone precio dentro de un rango acordado y que la ficha se considera completa con diez campos definidos. Con eso ya desaparecen dos de las tres grafías. La mejora no costó dinero.
+### Antes de pedir precio: definir la necesidad
 
-### Priorizar
+No puedes comprar bien algo que no sabes describir. Una buena definición de necesidad dice qué material hay, en qué estado está, qué se espera obtener, para qué se usará y cuándo se necesita.
 
-![Matriz de cuatro cuadrantes que cruza el beneficio esperado y el esfuerzo de cambio para priorizar procesos](../../../assets/diagramas/clases/38-14-2.svg)
+Para la corrección: ¿es corrección de estilo, ortotipográfica o de pruebas sobre la maqueta? Son trabajos distintos, con ritmos y precios distintos. ¿Cuántas palabras o caracteres? ¿Hay citas, notas, bibliografía? ¿Qué guía de estilo rige? ¿En qué formato se entrega y cómo se marcan los cambios?
 
-La matriz muestra que el orden no lo decide el entusiasmo, sino el cruce entre beneficio y esfuerzo. La conclusión es empezar por lo que rinde pronto y enseña al equipo que el cambio funciona. El cuadro deja de servir cuando olvidas dependencias: un proyecto de poco beneficio puede ser requisito de otro muy valioso, como ordenar los nombres de archivo antes de automatizar su conversión.
+Para la cubierta: formato cerrado del libro, lomo estimado según páginas y papel, texto exacto de portada, contraportada y solapas, imágenes disponibles con sus permisos, colección a la que pertenece, referencias de estilo y lo que no debe hacer. Di también qué archivos se entregan: impresión, miniatura para tiendas y, si corresponde, el archivo editable.
 
-Estima el beneficio en horas ahorradas, errores evitados, ventas posibles o riesgos reducidos, y el esfuerzo en dinero, horas, aprendizaje y alteración del calendario. No hace falta exactitud. Hace falta que las estimaciones estén escritas y se puedan revisar.
+**Ejemplo.** «Corrección ortotipográfica de ensayo de 62.000 palabras, con 140 notas y bibliografía, en documento de texto con control de cambios, según nuestra guía, en tres semanas desde la recepción, con una ronda de consultas».
 
-Añade dos criterios que la matriz no muestra: urgencia (un sistema que deja de tener soporte) y reversibilidad (si sale mal, ¿se puede volver?). Un cambio irreversible merece más prueba.
+**Contraejemplo.** «Necesitamos una corrección del libro». Cada candidato imaginará un trabajo distinto y cotizará algo distinto.
 
-### Archivos y versiones
+### El recorrido completo
 
-Un flujo editorial produce muchos archivos: original, correcciones, maqueta, cubierta, PDF de imprenta, libro electrónico, materiales de promoción. Las reglas mínimas son estas. Una carpeta por título con una estructura igual para todos. Un nombre que identifique obra, tipo de archivo, versión y fecha. Una sola ubicación para la versión vigente. Un estado explícito: en edición, en corrección, aprobado, enviado a imprenta. Una forma de recuperar versiones anteriores.
+![Secuencia de seis pasos de un encargo editorial: definir necesidad, pedir presupuestos, comparar, acordar, seguir y cerrar con pago y derechos](../../../assets/diagramas/clases/38-14-1.svg)
 
-«Control de versiones» puede significar varias cosas. Puede ser el historial automático de un servicio en la nube, un sistema de gestión de documentos o una herramienta de control de versiones de programación, útil sobre todo cuando el texto se escribe en formatos de texto plano. No necesitas la más sofisticada. Necesitas que dos personas no sobrescriban su trabajo sin saberlo y que puedas responder cuál se imprimió.
+La secuencia muestra que el acuerdo escrito llega después de comparar, y que el cierre incluye registrar la experiencia. Se ve que saltarse el primer paso contamina todos los demás: si la necesidad está mal definida, los presupuestos no se pueden comparar. La figura deja de valer en encargos muy pequeños y repetidos con un proveedor de confianza, donde basta una confirmación corta que remita a condiciones ya acordadas; aun así conviene que esas condiciones existan por escrito.
 
-Ejemplo de convención ficticia: `agua_interior_v07_2026-03-14.pdf`, y en la carpeta `aprobado/` solo el archivo que sale a imprenta. Contraejemplo: `final_final_ahora-si.pdf`, que no dice nada y promete que habrá otro.
+### Pedir presupuestos comparables
 
-### Una fuente, varias salidas
+Para que tres presupuestos sean comparables, los tres deben recibir lo mismo: la misma descripción, la misma muestra, las mismas fechas y las mismas preguntas. Pide que respondan con una estructura fija: precio y unidad, qué incluye, qué no incluye, cuántas rondas de cambios, plazo desde qué momento, forma de pago y vigencia de la oferta.
 
-Cuando el texto se mantiene en una fuente estructurada, se pueden generar PDF y libro electrónico sin rehacer correcciones dos veces. Esto funciona muy bien en algunos tipos de obra y mal en otros con diseño muy particular. La decisión no es ideológica; depende del género, la tirada, la frecuencia de reediciones y el oficio del equipo.
+Pide presupuesto a quienes puedan hacer el trabajo, no a diez desconocidos para comparar cifras. Tres suele bastar para tener referencia sin gastar más horas en comparar que las que ahorras. Y sé honesto: si ya elegiste a alguien, no pidas presupuestos para aparentar comparación; quienes cotizan invierten tiempo.
 
-Pregunta: ¿cuántas veces corriges el mismo error en dos archivos? ¿Cuánto cuesta una reedición? Si las respuestas son bajas, el esfuerzo de estructurar no compensa. Si publicas colecciones repetitivas y reeditas, puede compensar.
+**Normalizar** es convertir ofertas expresadas de manera distinta a la misma base. Una correctora cotiza por palabra, otra por página estándar, otra por precio cerrado. Para compararlas, calcula el total para tu libro y anota qué incluye cada total. Si una define la página estándar como 250 palabras y otra como 2.100 caracteres con espacios, la cuenta cambia.
 
-Recuerda la accesibilidad. Un libro electrónico bien estructurado, con encabezados, texto alternativo y orden de lectura correcto, sirve a más personas. Las pautas WCAG 2.2 del W3C ofrecen criterios de accesibilidad para contenidos web que ayudan como referencia; los requisitos específicos para libros y las obligaciones legales dependen del mercado y de normas propias del libro electrónico.
+![Comparación entre precio por unidad, precio cerrado y precio por hora según qué riesgo asume cada parte cuando el trabajo cambia](../../../assets/diagramas/clases/38-14-2.svg)
 
-### Ventas en línea
+La comparación muestra quién carga el riesgo de la incertidumbre: en la unidad, la editorial paga según el material; en el precio cerrado, el proveedor asume que el trabajo pueda ser más largo, dentro del alcance; por hora, la editorial asume la duración. La conclusión es que conviene la unidad cuando el material está medido, el precio cerrado cuando el alcance es claro y la hora, con tope, cuando no puedes prever. Deja de valer si el proveedor protege el riesgo con un precio cerrado muy alto o si la unidad se calcula sobre una versión del texto que todavía va a crecer.
 
-Vender directamente desde la web no es solo poner un botón. Es un proceso: catálogo actualizado, precios, impuestos, cobro, confirmación, inventario, envío, devoluciones, atención y registro contable. Cada paso tiene proveedor y datos personales.
+**Ejemplo numérico.** Correctora A: 0,012 um por palabra, es decir 744 um para 62.000 palabras, incluye una ronda de consultas. Corrector B: precio cerrado de 640 um, sin bibliografía. Corrector C: 14 um por página estándar de 250 palabras, es decir 248 páginas y 3.472 um. La cifra de C no es comparable de inmediato: quizá ofrece un trabajo de estilo profundo, no de corrección ortotipográfica. Antes de descartarlo, pregúntale qué incluye.
 
-Antes de abrirla, pregunta: ¿quién responde a los pedidos? ¿qué pasa si se vende un libro sin existencias? ¿cómo se concilia con la contabilidad? ¿qué relación tiene con las librerías, a las que no conviene competir con descuentos sin pensar? Las reglas de consumo, impuestos y protección de datos dependen de cada país; no es asesoría legal.
+Si la bibliografía de B cuesta 150 um aparte, su total es 790 um y deja de ser la más barata.
 
-Contraejemplo: una tienda lanzada en dos semanas que acepta pedidos internacionales sin haber calculado envíos puede generar ventas con pérdida y promesas que no se cumplen.
+### El criterio antes del precio
 
-### Automatización
+Escribe cómo vas a elegir antes de abrir los presupuestos. Si decides después de ver los precios, tu criterio se acomodará a la oferta que ya te gusta. Un criterio puede ponderar, por ejemplo, calidad de la prueba, experiencia en el género, plazo, precio y claridad de la propuesta.
 
-Automatizar es que un sistema ejecute una regla repetitiva: avisar de un plazo, generar fichas, convertir formatos, enviar un resumen. Funciona cuando la regla es clara y las excepciones son raras o se detectan.
+| Factor | Peso | Cómo se puntúa de 1 a 5 |
+| --- | --- | --- |
+| Calidad de la prueba | 40 % | Errores encontrados, criterio y respeto a la voz |
+| Plazo compatible | 20 % | Cumple la fecha con holgura, justa o no |
+| Precio total normalizado | 20 % | Menor precio, mayor puntaje, sin extremos |
+| Experiencia pertinente | 10 % | Trabajos parecidos comprobables |
+| Comunicación | 10 % | Preguntas útiles y respuesta clara |
 
-Lo peligroso es que un error automatizado se repite en todos los casos sin que nadie mire. Si el precio de un libro se copia mal en la fuente, se copia mal en la web, en la distribuidora y en la hoja de ventas. Define una comprobación humana en los puntos caros, un registro de lo ejecutado y la manera de detenerlo.
+Los pesos son tuyos y deben reflejar lo que de verdad importa en ese libro. En un título técnico la experiencia pesará más; en un reimpreso simple, el plazo y el precio.
 
-Sobre la IA: puede ayudar a resumir, clasificar o proponer descripciones, pero produce errores convincentes. No entregues originales inéditos ni datos de autores a servicios sin saber cómo se usan y sin autorización. Verifica y declara su uso con la plantilla del programa.
+### La prueba de selección
 
-### Costo total
+Una **prueba** es un fragmento corto del material real, con los errores o dificultades típicos, que los candidatos resuelven en condiciones iguales. Sirve para ver calidad y también método: cómo consultan, cómo marcan, cuánto intervienen.
 
-El precio de la licencia es una fracción. Suma: licencias por usuario y por año, implementación, migración de datos, formación, horas de la persona que lidera el cambio, pérdida temporal de productividad, integración con otros sistemas, soporte y costo de salida.
+Para que sea justa: que sea breve, que se sepa de antemano qué se evalúa, que se pague si toma un tiempo apreciable, que no se use su resultado para publicar sin permiso y pago, y que se dé respuesta a todos. Pedir un capítulo entero gratis a cinco personas es pedir trabajo sin pago y daña tu reputación.
 
-Ejemplo ficticio en unidades: sistema de gestión editorial, licencia anual 3.600; implementación 2.500; migración estimada 40 horas; formación 6 horas para nueve personas; dos meses de productividad reducida. En tres años, las licencias solas suman 10.800. Frente a eso, ordenar la hoja maestra y las carpetas cuesta horas y casi ningún dinero.
+En diseño, una prueba suele tener otra forma: revisar el portafolio y, si hay dos finalistas, pagar bocetos. Pedir propuestas completas gratuitas para elegir una es una práctica que muchos profesionales rechazan.
 
-El beneficio también se estima con cuidado. «Ahorra diez horas por semana» solo vale si esas horas se usan en algo o evitan contratar apoyo. Las horas liberadas que se dispersan no reducen costos.
+**Contraejemplo.** Una editorial manda el mismo capítulo completo a seis correctores, une las seis correcciones y publica. No pagó a ninguno de los no elegidos. Es un abuso, y además las correcciones mezcladas sin criterio producen un texto incoherente.
 
-### Requisitos antes que productos
+### El encargo escrito
 
-Escribe qué necesitas antes de ver demostraciones. Ejemplos: exportar todos los datos en formato abierto; admitir varios usuarios con permisos distintos; registrar quién cambió qué; manejar identificadores y precios por formato; respaldo y restauración probada; soporte en tu idioma; costo previsible.
+El **encargo** es el acuerdo concreto de ese trabajo. Puede ser un documento de una o dos páginas. Sus partes son:
 
-Separa lo imprescindible de lo deseable. Prueba cada producto con tus propios datos, no con los de la demostración. Pide que muestren una operación incómoda: corregir un precio en varios lugares, recuperar una versión, sacar todo para irte.
+- **Partes y contacto.** Quién encarga, quién hace y quién aprueba.
+- **Alcance.** Qué se hará y qué no, con el material de partida identificado por versión.
+- **Entregables.** Archivos, formatos y nombres.
+- **Calendario.** Entregas parciales, plazo de revisión de la editorial y fecha final.
+- **Revisiones.** Cuántas rondas, qué cuenta como ronda y cuánto cuesta una adicional.
+- **Cambios de alcance.** Cómo se piden y aprueban.
+- **Precio y pago.** Monto, unidad, hitos, plazo de pago y medio.
+- **Derechos.** Qué puede hacer la editorial con el resultado, dónde, por cuánto tiempo y en qué formatos.
+- **Crédito.** Cómo y dónde se nombra a quien hizo el trabajo.
+- **Confidencialidad y datos.** Qué material no puede compartir ni subir a servicios externos.
+- **Cancelación.** Qué se paga si se interrumpe.
+- **Uso de IA.** Si se permite, para qué y con qué declaración.
 
-### Dependencia y salida
+El alcance y las revisiones son los dos puntos donde más se discute. «Incluye dos rondas; una ronda es un conjunto de observaciones consolidadas en un solo documento enviado en una fecha» evita que treinta correos dispersos cuenten como una sola ronda o como treinta.
 
-Depender de un proveedor no es malo si es consciente. Pregunta: ¿en qué formato puedo sacar mis datos y archivos? ¿qué pasa si sube el precio o cierra? ¿quién conserva las copias? ¿cuánto tardaría en cambiar?
+### Derechos sobre el trabajo encargado
 
-Evita que una sola persona sea la única que sabe usar el sistema. Documenta las tareas críticas y ten un segundo usuario capacitado.
+Pagar una ilustración no significa necesariamente ser dueño de ella. En muchas legislaciones, la creación es de quien la hizo salvo que se pacte otra cosa o la ley disponga algo distinto para ciertos casos. Por eso el encargo debe decir qué permiso recibe la editorial: puede ser una **licencia** de uso delimitada o una **cesión** más amplia; la palabra correcta y sus efectos dependen de la ley aplicable.
 
-### Seguridad y respaldo
+Como mínimo, contesta: ¿puedo usar la ilustración en reimpresiones? ¿En la edición electrónica? ¿En materiales de promoción? ¿En una traducción licenciada a otra casa? ¿En productos como afiches o bolsas? ¿Por cuánto tiempo? ¿Con exclusividad?
 
-Define accesos por función y quítalos cuando alguien se va. Activa la verificación en dos pasos donde exista. Guarda las claves en un gestor y no en un correo. Haz copias de respaldo en un lugar distinto y prueba restaurarlas: una copia que nunca se restauró es una esperanza. Recuerda que sincronizar no es respaldar, porque un borrado se sincroniza también.
+**Consecuencia.** Si no preguntas y años después quieres licenciar el libro a una editorial extranjera con sus ilustraciones, deberás volver a negociar, quizá con alguien que ya no responde. Si pides todo sin necesidad, pagarás de más o perderás buenos ilustradores, que valoran conservar sus derechos para otros usos. Pide lo que necesitas y paga en proporción.
 
-Para datos personales aplican obligaciones que varían por país; asigna un responsable y consulta a un profesional cuando haya dudas.
+El mismo razonamiento vale para traducciones, fotografías y, según los casos, índices o textos de contraportada. Las correcciones y las maquetas pueden plantear menos cuestiones creativas, pero conviene pactar la entrega del archivo editable.
 
-### Cambiar hábitos
+### Formas de pago y caja
 
-El obstáculo más frecuente no es técnico. Es que las personas saben hacer su trabajo de una forma y la nueva les quita seguridad al principio. Explica qué problema se resuelve, muestra el beneficio para cada área, da tiempo de práctica y designa a quién preguntar. Retira la vía antigua con una fecha, pero solo cuando la nueva funcione en la práctica. Mantener ambas indefinidamente garantiza datos duplicados.
+Los pagos por **hitos** dividen el monto en partes ligadas a entregas: por ejemplo, una parte al aceptar el encargo, otra con la primera entrega y el resto con la aprobación final. Protegen a las dos partes: el proveedor no trabaja meses sin cobrar y la editorial no paga todo por adelantado.
 
-La herramienta es la parte más visible y la más reemplazable.
+El **plazo de pago** es cuántos días pasan desde la factura hasta el pago. Alargarlo alivia tu caja a costa de la caja de quien te provee, que a menudo es más frágil que la tuya. Fija un plazo que puedas cumplir y cúmplelo. Pagar tarde de forma habitual es una forma de financiarte con dinero ajeno sin pedirlo, y los buenos proveedores dejarán de aceptar tus encargos.
 
-![Capas anidadas que muestran que una herramienta descansa en procesos, datos, personas y gobierno de la editorial](../../../assets/diagramas/clases/38-14-3.svg)
+Los impuestos, retenciones y documentos de facturación dependen del país y de la situación de cada proveedor. Tu calendario de obligaciones debe incluirlos y un contador debe confirmarlos.
 
-Las capas indican que la herramienta descansa sobre proceso, datos, personas y gobierno. La conclusión es que cambiar solo el programa mueve la capa más superficial. La figura deja de valer si la lees como jerarquía rígida: a veces una limitación técnica obliga a rediseñar el proceso, y eso está bien mientras sea decisión consciente.
+**Ejemplo.** Arrayán pacta con la diseñadora 500 um: 150 al aceptar, 150 con los bocetos aprobados y 200 con los archivos finales, pagaderos a 15 días. Tomás coloca los tres pagos en la hoja de caja en las semanas que corresponden.
 
-### El piloto
+### Seguir sin ahogar
 
-![Secuencia que empieza por el problema, dibuja el proceso actual, lo simplifica, define requisitos, prueba con un título y solo entonces adopta](../../../assets/diagramas/clases/38-14-1.svg)
+Seguir un encargo no es preguntar cada día «¿cómo va?». Es acordar momentos de control: una confirmación de recepción, una muestra temprana del primer 10 o 20 % del trabajo y la entrega completa. La muestra temprana es la herramienta más barata que existe: si el criterio está mal entendido, se corrige cuando rehacer cuesta poco.
 
-El recorrido muestra que la herramienta aparece casi al final, después de entender el problema y simplificar. La conclusión es que un piloto prueba una hipótesis concreta, no un producto en abstracto. No indica duraciones ni garantiza que el primer intento funcione; descartar también es un resultado válido.
+Usa un solo canal para pedir cambios y consolida las observaciones. Si el autor, la editora y el comité mandan comentarios separados y contradictorios, el proveedor no puede cumplir a todos. Que una persona de la casa sea responsable de reunir, resolver contradicciones y enviar.
 
-Un buen piloto tiene: alcance limitado (un título o una colección), criterio de éxito medible, fecha de evaluación, plan de vuelta atrás y personas representativas, incluida una escéptica. Ejemplo: «La ficha maestra para tres títulos de primavera. Éxito: cero discrepancias de precio y autor entre web, distribuidora y contrato al publicar, y menos de una hora de preparación por título. Vuelta atrás: la hoja anterior se conserva sin cambios hasta el cierre».
+Cuando haya un problema, descríbelo con referencia al encargo: qué se esperaba, qué se recibió y qué se necesita. Evita juicios sobre la persona. «La entrega no aplica el apartado de comillas de la guía en los capítulos 3 a 5» se puede resolver; «está mal hecho» no.
 
-### La hoja de ruta
+### Evaluar y recordar
 
-Una hoja de ruta ordena en el tiempo. Cada línea lleva proceso, problema, cambio, herramienta o regla, costo, riesgo, responsable, fecha y criterio de éxito. Agrupa en trimestres y deja holgura. No planifiques cinco años con detalle: las herramientas cambian; planifica los problemas y revisa las soluciones.
+Al cerrar, anota en una ficha de proveedor: trabajo, fechas previstas y reales, número de rondas, incidencias, calidad observada y si volverías a encargarle. La memoria de una persona se pierde; una ficha ayuda a quien llegue después.
 
-Deja también una lista de lo que no se hará y por qué. Protege al equipo de la próxima moda.
+La evaluación debe ser justa. Si el atraso se debió a que el manuscrito llegó tarde desde la editorial, anótalo así. Y respeta los datos personales: guarda lo necesario para la relación comercial, con acceso limitado, conforme a la ley aplicable.
 
-### Comprar, adaptar o construir
+### La imprenta como proveedor especial
 
-Para cada necesidad caben tres caminos. Comprar un servicio existente es rápido y repartido su mantenimiento, pero te ajustas a su forma de trabajar. Adaptar herramientas que ya tienes, como hojas de cálculo con validaciones o formularios, cuesta poco y el equipo las conoce, aunque se rompen cuando crecen. Construir algo propio da un ajuste exacto, y también una obligación permanente de mantenerlo, documentarlo y reemplazar a quien lo hizo.
+La impresión merece atención aparte porque es, a menudo, la factura más grande de un título y la más difícil de corregir. Un presupuesto de imprenta debe especificar formato, número de páginas, papel de interior y cubierta con su gramaje, color de interior y cubierta, encuadernación, acabados, tirada, variaciones admitidas en la cantidad entregada, embalaje, lugar de entrega y quién paga el transporte.
 
-La pregunta que ordena la elección es qué parte de tu trabajo es distintiva. Liquidar regalías o convertir formatos se parece mucho entre editoriales; conviene usar lo que ya existe. Si tu casa tiene una forma propia y valiosa de preparar ediciones, adapta alrededor de esa fortaleza. Nunca construyas lo que solo una persona podrá arreglar.
+Pide prueba de color o física cuando el libro lo exija y revisa las condiciones sobre errores: quién responde si el archivo estaba bien y la impresión salió mal, y qué ocurre si el error estaba en tu archivo. La aprobación de la prueba suele trasladar a la editorial la responsabilidad de lo que se aprueba: léela con cuidado.
 
-Cuando tu primera solución sea una hoja de cálculo, protégela: un solo archivo, columnas con nombres que no cambian, listas cerradas de valores para categorías y estados, fecha de modificación y un responsable. Es humilde, funciona y prepara la migración futura, porque los datos ya estarán limpios.
+### Encargos de traducción e ilustración: lo que cambia
 
-### Migrar sin perder
+Dos tipos de encargo piden más cuidado porque el resultado es una creación que acompañará al libro durante años. En la **traducción** conviene identificar la edición de partida, decidir cómo se cuentan las unidades (palabras del original o páginas de la traducción), prever una muestra revisada antes de continuar y establecer quién resuelve las consultas sobre nombres, citas y referencias. Las citas de obras ya traducidas necesitan una decisión: usar una traducción existente con permiso o traducir de nuevo, y eso afecta plazo y costo. También conviene pactar qué pasa si la casa hace cambios sustanciales: quien traduce debe poder revisarlos, porque su nombre aparece en el libro.
 
-La migración es la parte que más se subestima. Los datos antiguos tienen huecos, grafías distintas, campos usados para otra cosa y registros duplicados. Mover todo eso a un sistema nuevo no lo arregla. Limpia primero, o al menos define qué se migra y qué se archiva como historia consultable.
+En la **ilustración** hay etapas que conviene separar: bocetos, línea, color y archivos finales. Cada una tiene su aprobación. Un cambio pedido en la etapa de bocetos cuesta poco; el mismo cambio con el color terminado puede obligar a rehacer. Pacta también quién conserva los originales físicos, si los hay, y qué se hace con los bocetos descartados. Si el libro tendrá una serie, pregunta qué pasa con el estilo y los personajes en volúmenes posteriores, porque la casa puede necesitar la continuidad y el ilustrador no estar disponible.
 
-Haz una migración de prueba con una muestra que incluya los casos difíciles: un libro con varios autores, una traducción, una reedición, un título descatalogado. Compara registro a registro contra el origen. Anota lo que no cabe. Fija una fecha de corte y una congelación breve de cambios para que no se edite en ambos sitios a la vez. Conserva el origen intacto hasta que el nuevo demuestre que responde las preguntas habituales.
+**Ejemplo.** Arrayán encarga doce láminas de aves de humedal. El encargo prevé bocetos a lápiz de las doce, una sola ronda de observaciones científicas de una bióloga contratada aparte y, solo después, el color. Las correcciones de anatomía ocurren antes de pintar. **Contraejemplo.** La bióloga ve las láminas ya terminadas y pide cambiar la forma de tres picos; la ilustradora tiene razón al cobrar la repetición, porque la casa no organizó la revisión a tiempo.
 
-### Integraciones: donde se rompen las cosas
+### El presupuesto interno del encargo
 
-Casi ninguna herramienta trabaja sola. La ficha del título pasa a la web, a la distribuidora, a la contabilidad y quizá a una plataforma de libros electrónicos. Cada traspaso es una oportunidad de error: un campo que se trunca, una categoría que no existe en el destino, un precio interpretado en otra moneda, un formato de fecha distinto.
+Además de la factura, cada encargo consume horas de la casa: preparar el material, responder dudas, revisar, consolidar observaciones y pagar. Estima esas horas. Si la comparación de tres ofertas y la prueba te toman doce horas para un trabajo de 300 um, el procedimiento es demasiado grande para el tamaño de la compra. Ajusta la formalidad al riesgo: para compras pequeñas y repetidas, un proveedor habitual y condiciones ya escritas; para las grandes o nuevas, el proceso completo.
 
-Dibuja las integraciones como flechas con tres datos: qué viaja, cada cuánto y quién se entera si falla. La tercera pregunta es la que casi nadie contesta. Una sincronización que se detiene en silencio puede dejar la tienda mostrando libros agotados durante semanas. Exige un aviso visible o, al menos, una revisión periódica con responsable.
+### Construir una red, no una lista
 
-Decide también la dirección de cada flujo. Si dos sistemas pueden escribir el mismo campo, tarde o temprano uno sobrescribirá al otro. La regla sencilla es que cada dato se edite en un solo lugar y los demás lo lean. Cuando un proveedor no permite eso, documenta la excepción y programa una comparación. La clase sobre gobernanza de datos y metadatos desarrolla esa idea a fondo.
+Con el tiempo, lo valioso no es tener muchos nombres sino unos pocos con los que la relación funcione. Una red se construye cumpliendo tus propios plazos de entrega del material, pagando a tiempo, dando crédito, avisando con anticipación de los encargos que vienen y aceptando que alguien diga que no puede. Conviene tener al menos una segunda opción por cada función crítica, porque la dependencia de una sola persona es un riesgo, como verás en la clase de riesgo editorial.
 
-### Quién lidera la transformación
+### Cuando algo sale mal durante el encargo
 
-Una transformación necesita una persona con nombre y horas reservadas. Si se asigna a alguien «además de su trabajo» sin quitar nada, lo urgente diario siempre ganará. No hace falta un especialista contratado; hace falta autoridad para decidir cuando las áreas discrepan y tiempo para acompañar.
+Los desacuerdos se gestionan mejor si se distinguen tres situaciones. La primera es un **defecto**: el trabajo no cumple lo pactado, por ejemplo la guía de estilo no se aplicó. Corresponde pedir que se corrija sin costo adicional dentro de un plazo razonable. La segunda es un **cambio de opinión**: el trabajo cumple el encargo, pero la casa ahora quiere otra cosa. Eso es un cambio de alcance y se paga. La tercera es una **ambigüedad**: el encargo no decía nada. Lo justo es conversar y repartir el costo según quién estaba en mejor posición para aclararlo, y después corregir la plantilla.
 
-Esa persona no decide todo. La gerencia fija prioridades y presupuesto; el equipo aporta el conocimiento del proceso; quien lidera coordina pilotos, registra decisiones y señala cuando algo debe detenerse. Elige, además, un referente en cada área: alguien que prueba antes, explica a sus colegas y trae de vuelta las objeciones. Es más eficaz que un manual largo que nadie lee.
+Antes de acusar, revisa lo que entregaste tú. ¿El manuscrito era la versión final? ¿La guía que enviaste estaba al día? ¿Aprobaste la muestra temprana? Si aprobaste un boceto y luego quieres cambiar la idea base, el costo es tuyo.
 
-En editoriales pequeñas, el referente puede ser la propia gerente. En ese caso el riesgo es que la herramienta dependa de la persona que menos tiempo tiene. Acorta el alcance y apóyate en formación breve y repetida.
+Si el desacuerdo persiste, acude a lo que hayas pactado: un plazo para responder por escrito, una persona que decida en la casa y, si el monto lo justifica, asesoría profesional. Retener un pago completo como presión por un defecto parcial suele empeorar las cosas y puede no estar permitido por la ley aplicable.
 
-### Formar sin suponer
+**Ejemplo.** Un índice onomástico llega con quince nombres duplicados. La casa envía la lista de duplicados y pide corrección en cinco días. La indizadora la entrega en tres. Ningún costo adicional, y la ficha anota que respondió bien, que es información tan útil como la del error.
 
-La formación de una sola sesión suele olvidarse pronto. Funciona mejor un recorrido corto sobre una tarea real, una guía de una página para las acciones frecuentes, práctica con datos de ejemplo y un momento posterior para resolver dudas. Enseña primero lo que cada persona hará todas las semanas, no todas las funciones.
+### Uso de IA por proveedores
 
-Observa quién queda rezagado sin juzgarlo. Puede haber barreras de accesibilidad, de tiempo o de confianza. Una interfaz que solo se maneja con ratón excluye a quien usa teclado; un instructivo en video sin texto excluye a quien no puede oírlo. Pedir que la herramienta sea usable por todo el equipo no es un lujo, es condición para que el proceso nuevo exista.
-
-### Cuando hay que detenerse
-
-Parar un cambio a tiempo es una decisión de dirección, no un fracaso. Define antes de empezar las señales: la carga del equipo supera la capacidad prevista en el calendario, aparecen errores en datos que antes eran fiables, el proveedor no cumple un requisito imprescindible o el piloto no alcanza el criterio tras la corrección acordada.
-
-Si se detiene, aplica la vuelta atrás preparada, recupera la fuente anterior, explica qué se aprendió y decide si el problema sigue merecido. Muchas veces el piloto fallido descubre que el problema era una regla de decisión ausente, que no exigía herramienta. Ese hallazgo ya paga el intento.
-
-El error opuesto es seguir por inercia porque ya se gastó dinero. El dinero gastado no vuelve con la decisión; pregunta únicamente qué se gana y qué se pierde desde hoy.
-
-### El efecto sobre quienes están fuera de la casa
-
-Un cambio interno llega a autores, traductores, ilustradores y proveedores. Un nuevo formulario para entregar originales, una plataforma de revisión o una firma electrónica les exige aprender algo que no pidieron. Avísales con tiempo, explica qué cambia para ellos, ofrece una alternativa razonable durante la transición y no conviertas su dificultad en un incumplimiento. Algunos trabajan con equipos antiguos o conexiones limitadas. Si tu flujo nuevo solo funciona para quien tiene lo último, está mal diseñado para una relación de largo plazo.
-
-Consulta a dos o tres personas externas antes de fijar el proceso. Sus objeciones suelen ser concretas y baratas de resolver cuando todavía no se ha comprado nada.
-
-### Medir si la transformación sirvió
-
-Antes de empezar, toma una línea base: cuántas horas se gastan en preparar una ficha, cuántas discrepancias aparecen por título, cuántos días pasan entre el original y la maqueta, cuántas veces se corrige el mismo error dos veces. Después del cambio, mide lo mismo con el mismo método. Sin línea base, cualquier opinión sobre el éxito es igual de válida.
-
-No todo beneficio aparece rápido. En las primeras semanas es normal que las tareas tarden más. Pacta cuándo se evaluará y qué señal obligaría a parar antes. También pregunta al equipo: una mejora que ahorra minutos pero añade angustia o pasos confusos quizá necesite ajustes antes de extenderse.
-
-### Documentar lo nuevo mientras se construye
-
-El momento de escribir cómo funciona el proceso es cuando se diseña, no seis meses después. Una guía corta por tarea dice qué la inicia, qué pasos siguen, qué hacer cuando algo no encaja y a quién acudir. Incluye capturas solo si se van a mantener, porque una imagen de una pantalla antigua confunde más de lo que ayuda.
-
-Trata la guía como parte del cambio. Si cambia una regla, cambia la guía el mismo día. Asigna un dueño y una fecha de revisión. Esa documentación protege a la editorial cuando alguien se ausenta y permite incorporar a una persona nueva sin depender de la memoria de otra. También facilita abandonar la herramienta: si sabes qué hace el proceso con independencia del programa, puedes trasladarlo.
-
-Pide a quien no participó que siga la guía para una tarea concreta. Donde se atasque, la guía está incompleta. Es la misma prueba que usaste para los indicadores, y funciona porque expone lo que el autor daba por sabido.
-
-### Preguntas que la gerencia debe poder contestar
-
-Antes de aprobar una línea de la hoja de ruta, intenta responder sin mirar la propuesta del proveedor: ¿qué problema resuelve?, ¿quién lo sufre hoy?, ¿qué dejará de hacerse?, ¿cuánto cuesta en tres años?, ¿quién lo mantiene?, ¿cómo salimos si no funciona? Si alguna respuesta es «no lo sabemos», la línea pasa a investigación con plazo y no a compra.
-
-Este filtro también ordena las conversaciones con el directorio. Ramiro, que desconfía de cualquier gasto en tecnología, no necesita que le expliquen qué es una base de datos. Necesita saber qué error de tres meses no se repetirá, cuánto costará y cómo se sabrá si sirvió. Celeste, que quiere innovar deprisa, necesita ver por qué el primer paso es pequeño y qué señal autorizaría el siguiente.
+Algunos proveedores usan herramientas de IA para partes del trabajo. No es en sí mismo un problema, pero el encargo debe decir qué se permite. Importa tres cosas: la confidencialidad del manuscrito, que no debe subirse a servicios externos sin permiso; la procedencia de imágenes generadas, cuyos derechos pueden ser inciertos según el país; y la responsabilidad sobre el resultado, que sigue siendo humana. Pide declaración y verifica como verificarías cualquier entrega.
 
 ## Ejemplo guiado
 
-### Caso 1: la ficha única de Puerto Aldaba
+Caso ficticio con cifras hipotéticas.
 
-Cifras y nombres ficticios. Inés comienza por el problema observable: en tres meses hubo cinco discrepancias de datos; una obligó a reimprimir 300 fajas con un precio viejo. Dibuja el proceso y cuenta esperas.
+### Paso 1: la necesidad
 
-Simplifica primero: diez campos obligatorios, un responsable de cada campo, el registro maestro como única fuente, y la regla de que nadie vuelve a teclear lo que ya está en él. Luego define requisitos: exportable, con permisos y con historial de cambios. Compara tres opciones: hoja de cálculo compartida con validaciones; base de datos sencilla; sistema de gestión editorial.
+Inés escribe: «Corrección ortotipográfica de *Humedales del sur*, ensayo de 62.000 palabras, 140 notas y bibliografía de 90 entradas; guía de estilo Arrayán, versión de este año; control de cambios; entrega en tres semanas desde la recepción, prevista para el primer lunes de agosto; una ronda de consultas al autor».
 
-Estima costo: la hoja cuesta horas; la base, algo más; el sistema, licencias e implementación. Con veinte títulos y nueve personas, elige empezar por la hoja compartida y revisar en un año. La razón queda escrita: el problema es la disciplina de datos más que la falta de funciones; una herramienta grande antes de ordenar datos migraría el desorden.
+### Paso 2: criterio
 
-Piloto con tres títulos, con el criterio de éxito ya citado. Riesgo: alguien mantiene su copia. Control: retirar en fecha los accesos a las hojas antiguas, con archivo de lectura. Responsable: coordinación de producción. Evaluación al cierre del trimestre.
+Antes de pedir precios fija los pesos: prueba 40 %, plazo 20 %, precio 20 %, experiencia en ensayo con aparato crítico 15 %, comunicación 5 %.
 
-Resultado ficticio del piloto: cero discrepancias de precio, una de biografía por un campo sin responsable. Se asigna y se extiende.
+### Paso 3: prueba
 
-### Caso 2: antes y después de una propuesta
+Envía 1.200 palabras con notas y tres entradas de bibliografía mal formadas, plantadas a propósito junto con algunas erratas. Ofrece 25 um por la prueba a cada candidato. Total: 75 um.
 
-Antes: «Comprar el sistema integral para modernizar la editorial».
+### Paso 4: tabla comparativa
 
-Después: «Problema: datos distintos en cuatro lugares. Cambio: registro maestro con un responsable por campo; primera versión en hoja compartida. Costo: horas internas. Riesgo: doble registro. Mitigación: retirar fuentes antiguas en una fecha. Criterio: cero discrepancias en tres títulos. Revisión del sistema integral en doce meses si la hoja no sostiene la carga».
+| Candidato | Total (um) | Plazo | Prueba | Experiencia | Comunicación | Puntaje ponderado |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | 744 | Cumple | 4 | 4 | 5 | Alto |
+| B | 790 con bibliografía | Cumple justo | 5 | 5 | 3 | Alto |
+| C | 1.100 (mismo alcance) | No cumple | 4 | 5 | 4 | Medio |
 
-La segunda se puede aprobar, rechazar o corregir con razones. La primera solo se puede creer.
+Tras aclarar, C revisó su oferta: su primer precio de 3.472 um incluía una corrección de estilo que nadie había pedido. Normalizada al mismo alcance, queda en 1.100 um, pero no llega a la fecha.
 
-### Caso 3: la tienda que casi se abre
+El puntaje de A, con los pesos fijados, es: prueba 4×0,40 = 1,6; plazo 4×0,20 = 0,8; precio 5×0,20 = 1,0; experiencia 4×0,15 = 0,6; comunicación 5×0,05 = 0,25; total 4,25. El de B: 5×0,40 = 2,0; plazo 3×0,20 = 0,6; precio 4×0,20 = 0,8; experiencia 5×0,15 = 0,75; comunicación 3×0,05 = 0,15; total 4,30. Están muy cerca. Inés no decide por cinco centésimas: llama a B, pregunta cómo resolvería el plazo y acepta a B si confirma una muestra temprana a la primera semana.
 
-Ficticio. Comercial propone abrir una tienda en la web antes de la temporada alta. Inés pide dibujar el proceso completo y encuentra tres vacíos: nadie tiene asignado responder a las devoluciones, el inventario de la web no se actualiza con las ventas a librerías y la contabilidad no sabe cómo registrar las comisiones de cobro.
+### Paso 5: antes y después
 
-En lugar de decir que no, fija un alcance pequeño para la primera etapa: solo los diez títulos de fondo con existencias estables, envío nacional, un responsable de pedidos con suplente y una revisión semanal de inventario hecha a mano. Calcula el margen de un pedido típico con embalaje y envío incluidos y descubre que un libro suelto de precio bajo pierde dinero. Se ajusta la política de envío y se define un mínimo.
+**Antes:** «Te encargo la corrección, 790, en tres semanas».
 
-Criterio de éxito al cabo de dos meses: menos de un 2 % de pedidos con incidencia, conciliación contable sin diferencias sin explicar y horas de atención dentro de lo previsto. Vuelta atrás: cerrar la tienda con aviso y devolver a clientes a las librerías. El proyecto se vuelve aprobable porque tiene límites, responsables y una manera honesta de saber si funciona.
+**Después:** «Corrección ortotipográfica del manuscrito versión 7, con notas y bibliografía, según la guía adjunta. Muestra de las primeras 6.000 palabras el 9 de agosto; entrega completa el 23. Una ronda de consultas al autor, que la editorial devuelve en cinco días. Precio cerrado de 790 um, 50 % al aceptar la muestra y 50 % a la aprobación final, a 15 días. Se acredita a la correctora en la página de créditos. El archivo no se sube a servicios externos. Si la editorial cancela, paga el trabajo realizado en proporción».
+
+### Paso 6: la cubierta
+
+Para la cubierta, Inés no hace una prueba gratuita. Revisa tres portafolios, elige a una diseñadora y paga dos bocetos dentro del encargo. La licencia cubre edición impresa y electrónica del título, reimpresiones y material promocional, por el plazo del contrato con el autor. El uso en productos derivados queda excluido y se negociará si surge.
+
+### Paso 7: el cierre
+
+La correctora B entrega la muestra el 9 de agosto. Inés nota que ha unificado las comillas según la guía, pero ha cambiado expresiones regionales que el autor usa a propósito. Lo anota en una sola observación, con tres ejemplos, y pide conservar esas expresiones y consultarlas. La correctora acepta: es exactamente el tipo de malentendido que la muestra sirve para atrapar, y corregirlo cuesta una hora. La entrega final llega el 22, un día antes. Inés aprueba, Tomás paga el segundo hito dentro del plazo y la ficha queda así: «cumplió fechas, una ronda, consultas claras, volvería a contratarla; la guía de estilo debe decir que las voces regionales no se normalizan». La última frase es la más valiosa, porque mejora la guía para el siguiente libro y el siguiente proveedor.
 
 ## Práctica
 
-### Taller: tu hoja de ruta digital
+### Taller: tres presupuestos y una plantilla
 
-**Materiales:** un título de tu caso, calendario maestro, tablero y una pizarra o papel grande.
+**Materiales.** Una hoja de cálculo, un manuscrito real o inventado de tamaño conocido, la guía de estilo de tu casa imaginada y tres presupuestos reales o construidos con supuestos declarados.
 
-**Paso 1 (40 minutos).** Dibuja el recorrido real de un título y anota tiempos de trabajo, de espera y retrabajos. Entregable: `proceso-actual.md`.
+**Tiempo.** Unos 110 minutos.
 
-**Paso 2 (25 minutos).** Simplifica: marca pasos que eliminar, unir o convertir en regla. Entregable: `proceso-propuesto.md`.
+1. **Elige la tarea (5 min).** Una que de verdad subcontratarías.
+2. **Define la necesidad (20 min).** En no más de una página.
+3. **Fija el criterio (10 min).** Factores, pesos y escala, antes de mirar ofertas.
+4. **Diseña la prueba (20 min).** Fragmento breve con dificultades conocidas y rúbrica.
+5. **Construye la comparativa (20 min).** Normaliza totales y marca lo que no incluye cada oferta.
+6. **Elige y justifica (10 min).** Di también qué haría cambiar tu elección.
+7. **Redacta la plantilla (25 min).** Con todos los apartados del encargo y campos para rellenar.
 
-**Paso 3 (30 minutos).** Elige cinco cambios posibles y ubícalos en la matriz beneficio y esfuerzo.
-
-**Paso 4 (30 minutos).** Para dos prioridades, escribe requisitos imprescindibles y deseables.
-
-**Paso 5 (30 minutos).** Calcula costo total a tres años, con supuestos. Entregable: `costo-total.md`.
-
-**Paso 6 (30 minutos).** Redacta un piloto con éxito, vuelta atrás y fecha. Compila `hoja-ruta-digital.md` con responsable por línea.
-
-Verifica que ninguna línea diga solo «comprar»: cada una nombra problema, cambio, costo, riesgo y responsable.
+**Entregables.** `encargo-plantilla.md` y `comparativa.csv` con las columnas candidato, unidad, total, plazo, rondas, exclusiones, puntaje y nota.
 
 ## Ejercicios
 
-### 1. Digitalizar o transformar
+### 1. Corrige una petición
 
-Clasifica: escanear contratos; acordar una carpeta vigente con estados; pasar a firma electrónica sin cambiar la revisión.
+Reescribe «¿Me cotizas la maqueta del libro?» para que dos proveedores puedan cotizar lo mismo.
 
-**Criterio de aceptación:** justifica con entradas y salidas.
+*Criterio:* incluye formato, páginas estimadas, tipo de contenido, entregables, fechas y rondas. *Pista:* piensa en tablas, notas e imágenes.
 
-**Solución comentada:** la primera digitaliza; la segunda transforma; la tercera solo cambia una parte del soporte, aunque puede ahorrar esperas si eso dolía.
+### 2. Normaliza tres ofertas
 
-### 2. Trabajo y espera
+Para 45.000 palabras: una cobra 0,011 um por palabra; otra 12 um por página de 250 palabras; otra 560 um cerrado sin índice, con índice por 90 um. Calcula totales.
 
-Un proceso inventado tiene 5 horas de trabajo y 20 días de espera. Propón dos cambios.
+*Criterio:* tres totales correctos y una observación sobre alcance. *Solución comentada:* 495 um; 180 páginas, 2.160 um; 650 um. La diferencia de la segunda pide preguntar qué incluye.
 
-**Criterio de aceptación:** al menos uno reduce la espera sin comprar nada.
+### 3. Los derechos de una ilustración
 
-**Pista:** plazos de respuesta y suplentes.
+Redacta qué uso pedirías para doce ilustraciones de un libro infantil que quizá licencies al extranjero.
 
-### 3. Costo total
+*Criterio:* formatos, territorios, plazo, exclusividad y usos excluidos. *Pista:* pide lo que probablemente necesitarás, con condiciones de precio para lo demás.
 
-Calcula tres años de una herramienta ficticia de 100 al mes por usuario con cuatro usuarios, 800 de arranque y 30 horas de migración.
+### 4. Una ronda que no termina
 
-**Criterio de aceptación:** separa dinero y horas.
+Un cliente interno envía observaciones en ocho correos durante dos semanas. Redacta la cláusula y el procedimiento que lo evita.
 
-**Solución comentada:** 100 por 4 por 36 meses son 14.400, más 800, igual a 15.200, más 30 horas y formación.
+*Criterio:* define ronda, responsable de consolidar y plazo. *Solución:* la casa designa una persona, que reúne y resuelve contradicciones y envía un único documento en diez días desde la entrega.
 
-### 4. Requisitos verificables
+### 5. Detecta una relación encubierta
 
-Reescribe «que sea fácil y seguro».
+Lee esta descripción ficticia: «freelance» con horario fijo, correo corporativo, exclusividad y vacaciones aprobadas por la casa. ¿Qué harías?
 
-**Criterio de aceptación:** cada requisito se comprueba en una prueba.
+*Criterio:* señala indicios, no afirma una conclusión legal y propone consulta. *Pista:* la respuesta empieza por «depende de la ley aplicable» y sigue con lo que cambiarías mientras consultas.
 
-**Pista:** «un usuario nuevo crea una ficha completa en veinte minutos»; «el acceso exige segundo factor».
+### 6. Pago y caja
 
-### 5. Piloto
+Con un encargo de 1.200 um en tres hitos, ubícalos en tu flujo de caja y di qué pasa si cambia a dos pagos al final.
 
-Diseña un piloto para nombres de archivo.
-
-**Criterio de aceptación:** alcance, éxito medible, fecha y vuelta atrás.
-
-### 6. Lo que no harás
-
-Escribe dos propuestas que descartarías y por qué.
-
-**Criterio de aceptación:** razones ligadas a beneficio, esfuerzo o dependencia.
+*Criterio:* dos proyecciones y efecto para ambas partes. *Solución orientativa:* concentrar al final alivia tu caja inicial y traslada el riesgo al proveedor, que puede rechazar o encarecer.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Herramienta nueva y hoja antigua conviviendo | No se fijó retiro | Fecha de corte y una fuente vigente |
-| Se automatiza un proceso confuso | Falta simplificar | Dibujar y depurar primero |
-| El costo sorprende al año | Solo se miró la licencia | Calcular costo total y salida |
-| Nadie usa lo comprado | No se involucró a quien trabaja | Piloto con usuarios reales y formación |
-| Un borrado se propaga | Se confundió sincronizar con respaldar | Copia separada y restauración probada |
-| Solo una persona sabe usarlo | Sin documentación | Segundo usuario y guía de tareas |
+| Presupuestos imposibles de comparar | Cada uno recibió información distinta | Misma descripción, muestra y preguntas |
+| Elegir el más barato y pagar más | No se miraron exclusiones | Normaliza el total con lo que falta |
+| Versiones infinitas de cubierta | No se definieron rondas | Número, definición de ronda y precio adicional |
+| No poder reeditar | No se pactaron usos | Cláusula de derechos proporcional |
+| Proveedor que desaparece | Pagos tardíos o trato descuidado | Plazos realistas, pago puntual y ficha |
+| Atraso descubierto al final | Sin control intermedio | Muestra temprana e hitos |
 
-Los errores más graves son la coexistencia sin retiro y el respaldo no probado. El primero destruye el propósito de tener una sola verdad; el segundo se descubre el día que más duele. Pon ambos en el registro de riesgos.
+El error que más cuesta es el de los derechos, porque se descubre tarde y a veces no tiene remedio. El que más se repite es empezar sin alcance escrito: cada uno recuerda la conversación a su favor y ambos de buena fe.
 
 ## Autoevaluación
 
-1. ¿Qué distingue digitalizar de transformar?
+1. ¿Por qué el precio más bajo puede resultar el más caro?
 
 <details><summary>Respuesta</summary>
 
-Digitalizar cambia el soporte; transformar rediseña pasos, responsables y criterios.
+Porque puede excluir trabajo que luego se paga aparte, exigir rehacer o retrasar otras etapas. Se compara el total para el mismo alcance y plazo.
 
 </details>
 
-2. ¿Por qué dibujar el proceso real?
+2. ¿Qué define una ronda de revisión?
 
 <details><summary>Respuesta</summary>
 
-Porque muestra pasos informales, esperas y retrabajos que la versión oficial omite.
+Un conjunto consolidado de observaciones enviado en un solo documento en una fecha, que el proveedor resuelve en una nueva entrega.
 
 </details>
 
-3. ¿Qué incluye el costo total?
+3. ¿Por qué fijar el criterio antes de ver precios?
 
 <details><summary>Respuesta</summary>
 
-Licencias, implementación, migración, formación, tiempo, integración, soporte y salida.
+Para evitar que el criterio se ajuste a la oferta preferida y para poder explicar la elección con razones estables.
 
 </details>
 
-4. ¿Cuándo no conviene estructurar el texto para varias salidas?
+4. ¿Pagar una ilustración te permite usarla en afiches?
 
 <details><summary>Respuesta</summary>
 
-Cuando hay pocas reediciones, diseño muy particular o el esfuerzo de aprendizaje supera el retrabajo evitado.
+No necesariamente. Depende de lo pactado y de la ley aplicable. El encargo debe decir qué usos están incluidos.
 
 </details>
 
-5. ¿Qué elementos tiene un piloto?
+5. ¿Para qué sirve una muestra temprana?
 
 <details><summary>Respuesta</summary>
 
-Alcance, criterio de éxito, fecha, vuelta atrás y participantes representativos.
+Para detectar malentendidos de criterio cuando corregir cuesta poco, antes de que se haga todo el trabajo.
 
 </details>
 
-6. ¿Qué pregunta revela dependencia?
+6. ¿Qué convierte a una relación independiente en posible relación laboral?
 
 <details><summary>Respuesta</summary>
 
-Cómo saco mis datos y archivos, en qué formato y cuánto tardaría en cambiar.
+Indicios como horario impuesto, subordinación, exclusividad y continuidad, según la ley aplicable. No lo decide el título del documento.
 
 </details>
 
-7. ¿Sincronizar equivale a respaldar?
+7. ¿Qué debe anotarse al cerrar un encargo?
 
 <details><summary>Respuesta</summary>
 
-No. Un borrado o un daño se puede sincronizar; el respaldo debe conservar versiones separadas y restaurarse.
+Fechas previstas y reales, rondas, incidencias con su causa, calidad y si se volvería a contratar, con los datos necesarios y acceso limitado.
 
 </details>
 
-8. ¿Qué límite tiene la IA en este proceso?
+8. ¿Es legítimo pedir un capítulo completo gratis como prueba?
 
 <details><summary>Respuesta</summary>
 
-Puede asistir, pero sus salidas se verifican, no recibe datos confidenciales sin autorización y su uso se declara.
+No es recomendable: es trabajo sin pago. La prueba debe ser breve, con criterios conocidos y pagada si exige tiempo apreciable.
 
 </details>
 
@@ -418,72 +410,69 @@ Puede asistir, pero sus salidas se verifican, no recibe datos confidenciales sin
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Transformación digital | digital transformation | Rediseño de procesos apoyado en tecnología |
-| Flujo de trabajo | workflow | Secuencia de pasos con entradas y salidas |
-| Control de versiones | version control | Registro de cambios y recuperación de estados |
-| Fuente única de verdad | single source of truth | Lugar autoritativo de un dato |
-| Piloto | pilot | Prueba acotada antes de extender |
-| Costo total | total cost of ownership | Todo lo que cuesta adoptar y sostener |
-| Dependencia del proveedor | vendor lock-in | Dificultad de cambiar de proveedor |
-| Automatización | automation | Ejecución de reglas por un sistema |
-| Accesibilidad | accessibility | Posibilidad de uso por personas con distintas capacidades |
+| Freelancer | Freelancer | Persona que presta servicios por encargo a varios clientes con autonomía |
+| Proveedor | Supplier | Quien vende un bien o servicio a la editorial |
+| Alcance | Scope | Conjunto de tareas incluidas y excluidas en un encargo |
+| Entregable | Deliverable | Producto concreto que se entrega, con formato definido |
+| Ronda de revisión | Revision round | Observaciones consolidadas que generan una nueva entrega |
+| Hito | Milestone | Momento verificable que marca avance y, a veces, un pago |
+| Licencia de uso | License of use | Permiso delimitado sobre una creación |
+| Cesión | Assignment | Transferencia de derechos según lo que permita la ley |
+| Normalizar | Normalize | Llevar ofertas distintas a una base común de comparación |
+| Cancelación | Cancellation fee | Pago previsto si el encargo se interrumpe |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `hoja-ruta-digital.md` con procesos priorizados, herramienta o regla, costo, riesgo, responsable, fecha y criterio de éxito.
+**Artefacto:** `encargo-plantilla.md` y `comparativa.csv`.
 
 Lista de verificación:
 
-- Cada línea parte de un problema observable.
-- El proceso actual está dibujado.
-- La priorización explica beneficio y esfuerzo.
-- El costo total incluye salida y aprendizaje.
-- Hay requisitos verificables y un piloto.
-- Se evalúan seguridad, respaldo y dependencia.
-- Existe una lista de lo que no se hará.
+- La necesidad permite a tres proveedores cotizar lo mismo.
+- El criterio de selección, con pesos, fue escrito antes de comparar.
+- Los totales están normalizados y las exclusiones visibles.
+- La plantilla tiene alcance, entregables, calendario, rondas, cambios, pago, derechos, crédito, confidencialidad, cancelación e IA.
+- La plantilla advierte que depende de la ley aplicable y no es asesoría legal.
+- Las cifras inventadas están marcadas como tales.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Problema | Deseo de modernizar | Problema y afectados | Cuantificado con línea base |
-| Priorización | Orden arbitrario | Matriz razonada | Incluye dependencias y reversibilidad |
-| Costo | Solo licencia | Total a tres años | Supuestos y escenarios |
-| Riesgo | No se menciona | Riesgos con responsable | Respaldo probado y plan de salida |
+| Comparación | Solo precio | Alcance y plazo normalizados | Criterio ponderado y sensibilidad explicada |
+| Encargo | Vago | Alcance y pago claros | Derechos, cambios y cancelación resueltos |
+| Trato | Unilateral | Plazos realistas | Prueba pagada, crédito y registro justo |
 
 ## Límites
 
-La clase no recomienda productos ni asegura ahorros. Funciones, precios y políticas de los servicios cambian; verifica su vigencia y sus condiciones antes de decidir. No entra en la implementación técnica detallada, que requiere oficio específico. La seguridad y la protección de datos pueden exigir especialistas y dependen de la ley aplicable; no es asesoría legal.
+La clase no determina si una relación es laboral o independiente, qué impuestos corresponden ni qué fórmula de cesión es válida. Todo eso depende de la ley aplicable y esto no es asesoría legal; consulta a profesionales antes de usar una plantilla.
 
-La IA puede fallar y debe usarse con cautela y declaración. Ética: antes de automatizar, considera qué trabajo humano cambia y conversa con las personas afectadas sin prometer lo que no puedes. Accesibilidad: exige que las herramientas y los productos se puedan usar con lectores de pantalla y teclado cuando sea necesario. Derechos: al subir materiales a un servicio revisa qué licencia concedes sobre ellos.
+Las tarifas varían según país, idioma, especialidad y urgencia; las cifras de los ejemplos son hipotéticas y no sirven como referencia de mercado. Algunas asociaciones profesionales publican orientaciones de condiciones o tarifas; si las usas, verifica su vigencia.
 
-### Preguntas frecuentes
+En cuanto a ética, no pidas trabajo gratis, paga a tiempo, da crédito y no presiones con plazos imposibles. En accesibilidad, incluye en los encargos de maqueta y archivo electrónico los requisitos de accesibilidad que quieras cumplir, porque añadirlos después cuesta más. Declara el uso de IA con la plantilla de la casa, tanto el tuyo como el que autorices a proveedores.
 
-**¿Cuánto debe durar un piloto?** Lo suficiente para completar el ciclo que quieres probar; para una ficha, unos títulos; para producción, al menos un libro de principio a fin.
+### ¿Un correo basta como contrato?
 
-**¿Y si el equipo se niega?** Escucha la razón. Puede señalar un problema real del diseño. Si persiste, decide con criterios explícitos y acompaña.
-
-**¿Hace falta una persona de tecnología?** No siempre en plantilla, pero alguien debe ser dueño de accesos, respaldo y proveedores.
+Puede ser una prueba de un acuerdo en muchos lugares, pero la validez depende de la ley. Un correo ordenado que liste los apartados del encargo es mucho mejor que una conversación; para derechos y montos importantes, usa un documento revisado.
 
 ## Fuentes
 
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, recomendación del 12 de diciembre de 2024. Respalda la referencia a criterios de accesibilidad de contenidos web. (oficial, consultada el 2026-12-26)
-- George Westerman, Didier Bonnet y Andrew McAfee, *Leading Digital*, Harvard Business Review Press. Respalda la distinción entre invertir en tecnología y transformar la organización. (sugerida, no consultada en esta versión)
-- Michael Hammer, «Reengineering Work: Don't Automate, Obliterate», *Harvard Business Review*. Respalda la idea de rediseñar antes de automatizar. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Book Wars*, Polity Press. Respalda el contexto de la transformación digital del libro. (sugerida, no consultada en esta versión)
-- Organización Internacional de Normalización, *ISO/IEC 27001*. Respalda el marco de gestión de seguridad de la información. (sugerida, no consultada en esta versión)
+- Gill Davies y Richard Balkwill, *The Professionals' Guide to Publishing*, Kogan Page. Qué respalda: la organización del trabajo editorial y su subcontratación (sugerida, no consultada en esta versión).
+- Kelvin Smith y Melanie Ramdarshan Bold, *The Publishing Business: A Guide to Starting Out and Getting On*, Bloomsbury. Qué respalda: funciones editoriales y relación con colaboradores externos (sugerida, no consultada en esta versión).
+- Organización Internacional del Trabajo, Recomendación sobre la relación de trabajo (núm. 198). Qué respalda: la idea de que la existencia de una relación laboral se valora según los hechos (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, materiales sobre derecho de autor y contratos. Qué respalda: la diferencia entre encargar una obra y adquirir derechos sobre ella (sugerida, no consultada en esta versión).
+- The Chicago Manual of Style, University of Chicago Press. Qué respalda: la distinción entre niveles de revisión y corrección editorial (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Software y producción editorial, IA aplicada al ecosistema editorial, Calendario maestro y gestión de capacidad e Indicadores de gestión y tablero directivo. Prepara Gobernanza de datos y metadatos en la organización.
+Esta clase se apoya en Costos de producción de un libro, donde cada trabajo era una línea de costo, y en Alianzas, coediciones y distribución, que te enseñó a repartir aportes por escrito. Se relaciona con las clases de software y producción editorial, porque los formatos de entrega condicionan qué herramientas debe usar cada proveedor, y con las de derechos y contratos.
 
-Una hoja de ruta bien pensada aún puede fracasar si se anuncia mal. En Gestión del cambio y comunicación interna aprenderás a explicar el motivo, escuchar resistencias, probar en pequeño y medir si el cambio funciona.
+El siguiente paso es Gestión de proyectos y equipos. Con varios encargos a la vez, el problema deja de ser cada uno y pasa a ser cómo se encadenan. Lleva tu plantilla y la comparativa: los hitos que pactaste serán las primeras piezas del cronograma.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.13](../../38/13/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.15 →](../../38/15/README.md)**
+**[← Clase 38.13](../../38/13/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.15 →](../../38/15/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

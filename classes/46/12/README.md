@@ -1,438 +1,426 @@
 <div align="center">
 
-# 📗 Clase 46.12 — Música, sonido y diseño sonoro
+# 📗 Clase 46.12 — Guion documental
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 12 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 12 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.11](../../46/11/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.13 →](../../46/13/README.md)**
+**[← Clase 46.11](../../46/11/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.13 →](../../46/13/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Guion radiofónico y audiodrama aprendiste que un relato sonoro se sostiene sin imagen. En Montaje y postproducción trabajaste el corte y dejaste el sonido provisional. Ahora miramos la escena desde los oídos: qué se oye, qué se calla y por qué.
+En la clase Guion de animación podías decidir cada parpadeo. Aquí ocurre casi lo contrario: el documental trabaja con personas reales que hacen lo que quieren, lugares que cambian y hechos que no esperan. Traes de las clases anteriores la escena, la estructura y la escritura en conducta; y de la parte de investigación y escritura de no ficción, la costumbre de distinguir un hecho de una inferencia.
 
-El caso conductor es ficticio. Una escena del cortometraje *El injerto*: Amelia, sola en la cocina, encuentra la navaja del abuelo en un cajón. La imagen, ya montada, dura unos cincuenta segundos. No hay diálogo. Fuera se oye o no se oye el patio. La primera versión tiene encima una música de piano que alguien puso para probar.
+El caso conductor es un documental inventado sobre un barrio ficticio, La Ribera. Un mercado que funciona desde hace cuarenta años va a ser derribado para construir un aparcamiento. Cinco personas tienen que decidir qué hacer: Amparo, que vende pescado; Kamal, que arregla zapatos en un puesto pequeño; la presidenta de la asociación de comerciantes, Lourdes; un joven técnico municipal llamado Iván; y la nieta de un antiguo vendedor, Alba, que guarda fotografías en cajas. Nada de esto existe; son herramientas para aprender el método.
 
-Vas a producir un plano sonoro de una escena, `plano-sonoro.md`, con capas, momentos de silencio y música. Es la evidencia de la clase.
+Necesitas un cuaderno, una hoja de cálculo para las fuentes, un grabador y, si vas a hacer pruebas reales, el permiso de quien aparezca. Para esta clase no grabarás a nadie sin consentimiento.
+
+Vas a producir un tratamiento documental con pregunta central, personajes reales o plausibles, fuentes y plan de acceso.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir diálogo, efectos, ambiente, tono de sala y música y explicar la función de cada uno.
-2. Explicar por qué el sonido grabado en el rodaje condiciona la postproducción.
-3. Construir un plano sonoro con capas y tiempos.
-4. Decidir dónde retirar música y dónde usar silencio.
-5. Describir qué es la mezcla y qué comprobar en el destino.
-6. Reconocer los permisos que requiere la música y otros sonidos ajenos.
-7. Comprobar una decisión comparando dos versiones con oyentes.
+1. Formular una pregunta central que se pueda investigar y que admita ser corregida.
+2. Planificar acceso, entrevistas, observación y material de archivo con un plan realista.
+3. Diseñar entrevistas que produzcan relato y no solo opiniones.
+4. Distinguir reconstrucción, recreación e invención y señalar cada una ante el público.
+5. Aplicar criterios de consentimiento, protección de personas vulnerables y verificación.
+6. Redactar un tratamiento que presente la película que esperas hacer sin prometer hechos que no existen.
+7. Prever cómo cambiará la estructura en el montaje.
 
 ## Por qué importa
 
-El público perdona una imagen imperfecta antes que un diálogo que no entiende. Cuando el sonido es malo, todo parece improvisado. Y cuando es bueno, casi nadie lo nota, porque construye el lugar, anticipa, une y separa sin reclamar atención.
+El documental trabaja con la confianza de dos partes. Las personas filmadas confían en que su imagen no se usará para engañarlas o dañarlas. El público confía en que lo que se le presenta como real lo es, o se le dice cuando no lo es. Ambas confianzas se pueden romper con una mala decisión de montaje.
 
-Para quien escribe, el sonido es una herramienta de guion: una puerta que se cierra fuera de cuadro cuenta más que una frase explicativa. Para quien produce, el sonido exige tiempo en el rodaje y en la postproducción, y la música exige permisos que pueden tardar.
+Hay además un problema práctico: no puedes escribir lo que no ha pasado. Un guion documental no es un guion de ficción con personas reales; es una hipótesis que el rodaje pondrá a prueba. Quien no lo entiende llega al set con una historia que la realidad no cuenta y termina forzándola.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Diálogo | Grabar cerca y limpio | Sin inteligibilidad no hay historia |
-| Ambiente y tono | Fondo continuo del lugar | Une planos y da realidad |
-| Efectos | Sonidos de acciones | Dan cuerpo a lo que se ve y a lo que no |
-| Música | Emoción y estructura | Puede sostener o imponer |
-| Silencio | Retirada de capas | Concentra la atención |
-| Mezcla | Equilibrio final | Decide qué se oye primero |
+| Pregunta central | Orienta qué registrar | Da dirección sin fijar respuesta |
+| Acceso | Permiso y relación con las personas | Sin él no hay película |
+| Entrevistas | Preguntas que abren relato | Producen voz y experiencia |
+| Archivo | Documentos, fotos, grabaciones | Aporta pasado con derechos y contexto |
+| Verificación | Contrastar afirmaciones | Protege a personas y público |
+| Ética | Consentimiento y representación | Evita daño |
 
 ## La idea, paso a paso
 
-### Las cuatro familias y algo más
+### El guion como hipótesis
 
-Conviene separar lo que se oye en familias. El **diálogo** son las voces de los personajes. Los **efectos** son sonidos ligados a acciones: un cajón, pasos, una taza. Los **ambientes** son sonidos continuos del entorno, como lluvia o calle. La **música** puede ser parte de la escena, como una radio, o venir de fuera de ella. Además está el **tono de sala**: el ruido propio de una habitación cuando nadie habla, que se graba unos segundos y sirve para rellenar huecos.
+En ficción, el guion decide qué ocurrirá. En documental, decide qué buscarás y cómo podrías ordenarlo. La primera versión es un **tratamiento**: un texto en prosa que describe la película esperada, sus personas, su pregunta y su plan. Puede incluir escenas probables, pero marcadas como tales.
 
-Se distingue entre sonido **diegético**, el que los personajes podrían oír, y **extradiegético**, el que solo oye el público. La música de la radio de la cocina es diegética; el piano añadido en montaje, no. Se puede pasar de uno a otro: una canción en la radio que crece y ocupa toda la sala del cine.
+Lo valioso de pensar así es que te preparas para que la realidad te contradiga. Si creías que Amparo quería luchar por el mercado y resulta que desea jubilarse y vender el puesto, tu película no está rota: ha encontrado algo más interesante. Un guionista documental escribe, rueda, vuelve a escribir y monta.
 
-![Cuatro niveles anidados de sonido: el silencio de fondo del lugar, el ambiente, los efectos con los diálogos y la música](../../../assets/diagramas/clases/46-12-1.svg)
+**Contraejemplo.** Alguien decide que el ayuntamiento es el villano antes de hablar con Iván y solo busca imágenes que lo confirmen. El resultado será un panfleto que no resiste la primera pregunta de un espectador informado.
 
-La figura anida las capas desde el fondo hasta lo más añadido. Sostiene que se construye desde el lugar hacia fuera: sin tono ni ambiente, los efectos y la música flotan sin espacio. Deja de valer en obras que buscan un vacío artificial o un mundo estilizado, donde la ausencia de fondo es la elección.
+### La pregunta central
 
-### Escuchar antes de diseñar
+Una buena pregunta documental es **abierta**, **observable** y **acotada**. «¿Qué le pasa a un barrio cuando pierde su mercado?» es interesante y enorme. «¿Qué hacen cinco personas de La Ribera en los seis meses previos al derribo y qué esperan de cada decisión?» se puede filmar.
 
-Siéntate dos minutos en una cocina en silencio. Oirás la nevera, un grifo, el tráfico, quizá un vecino, tu respiración. El silencio total casi no existe fuera de condiciones especiales, y en una película un silencio absoluto puede sonar a fallo.
+La pregunta no debe contener la respuesta. «¿Cómo el ayuntamiento destruye el comercio?» ya juzga. Conviene además que el desenlace pueda ir en varias direcciones.
 
-Haz este ejercicio en el lugar que quieres representar y anota lo que oyes por orden de presencia. Luego pregunta cuáles de esos sonidos cuentan algo y cuáles estorban.
+Junto a la pregunta, escribe tu **posición de partida**: qué crees hoy y qué te haría cambiar de opinión. Esa nota es tu defensa contra el sesgo.
 
-### El sonido del rodaje
+![Ciclo de cuatro fases en el documental: formular una pregunta, planificar el rodaje, registrar lo que ocurre y revisar la pregunta al montar](../../../assets/diagramas/clases/46-12-1.svg)
 
-Lo que se graba bien en el set ahorra trabajo y conserva la interpretación original. Algunos principios que se aplican con cualquier equipo: micrófono tan cerca como la imagen permita; una grabación de tono de sala en cada locación; apagar lo que hace ruido y volver a encenderlo después; avisar cuando un ruido exterior estropee una toma; y escuchar con auriculares mientras se graba, no solo mirar los medidores.
+El ciclo muestra el movimiento propio del documental. Lo que ves es que la realidad devuelve información que modifica la pregunta, y la pregunta nueva orienta otro rodaje. Sostiene que corregir no es fracasar. No vale como calendario: el rodaje de acontecimientos irrepetibles no permite volver a la fase anterior, y hay películas con presupuesto que solo admite una ronda.
 
-Cuando el diálogo no sirve, se puede regrabar en estudio, sincronizando la voz con la imagen, como viste en Actuación de voz y doblaje. Cuesta tiempo y no siempre recupera la interpretación.
+### Investigar antes de filmar
 
-**Contraejemplo.** Un equipo rueda junto a una ventana abierta a una avenida y confía en limpiarlo después. Las herramientas de reducción de ruido pueden atenuar un fondo constante, pero un tráfico que cambia se mezcla con la voz y al eliminarlo la voz queda extraña. Cerrar la ventana habría costado un minuto.
+La investigación previa evita que llegues al rodaje a descubrir lo que cualquier vecino sabía. Empieza por lo público: actas, planos, anuncios oficiales, hemeroteca, registros de asociaciones. Anota la fecha y el origen de cada cosa. Después habla sin cámara con personas que conocen el lugar: no solo con quienes tienen opiniones fuertes, sino con quienes trabajan allí a primera hora, con clientes, con alguien que se marchó.
 
-### Editar el diálogo
+Esa fase produce tres listas. La de hechos que puedes sostener, la de afirmaciones que circulan y aún no puedes comprobar y la de preguntas que nadie ha contestado. La tercera suele ser la más valiosa para la película, porque señala dónde todavía hay algo que descubrir.
 
-Antes de cualquier efecto se trabaja la voz: elegir la mejor toma por frase, unir con pequeños fundidos para que no haya chasquidos, igualar el nivel entre tomas y rellenar con tono de sala los huecos. Si el fondo cambia entre planos, el corte se oye aunque la imagen sea perfecta.
+Ten presente la diferencia entre investigar y confirmar un sesgo. Si solo lees lo que respalda tu idea, el tratamiento parecerá convincente y el rodaje lo desmentirá en la primera semana. Busca deliberadamente la mejor versión de la postura que menos te convence; en La Ribera, quizá el argumento de que el aparcamiento traería clientela que el mercado hoy no tiene.
 
-En una conversación, deja que las respiraciones sigan donde tienen sentido. Limpiar cada una produce voces sin cuerpo.
+### Modos de documentar
 
-### Efectos: lo que se ve y lo que no
+Hay muchas maneras de hacer documental. El teórico Bill Nichols propuso distinguir modos (expositivo, de observación, participativo, reflexivo, poético y performativo) que sirven para pensar decisiones: si habrá narrador, si quien filma aparece, si se interviene o se observa. Las categorías se mezclan y no son casillas obligatorias.
 
-Los efectos pueden grabarse sincronizados con la imagen, a la manera del trabajo llamado foley, tomarse de bibliotecas o grabarse en la locación. Para el cajón de la navaja: el tirador, el roce de madera hinchada por la humedad, el choque leve de objetos, el metal al levantarse. No hace falta un sonido para todo; el exceso convierte una cocina en un taller.
+Elige según la pregunta. Si quieres que el público entienda un proceso legal, quizá un narrador o textos en pantalla ayuden. Si quieres que perciba el ritmo de un mercado, la observación paciente puede decir más que cualquier explicación.
 
-Los efectos fuera de cuadro construyen mundo gratis en imagen: una verja que chirría, una manguera, un perro lejano. Cada uno es una promesa. Un golpe en la puerta que no se atiende hará que el público espere.
+### Las personas no son personajes de ficción
 
-Si usas una biblioteca de sonidos, lee la licencia: hay sonidos libres con condiciones y otros que solo permiten ciertos usos.
+En el tratamiento se habla a menudo de «personajes», pero conviene recordar que son personas con vidas que continúan después de la película. Puedes elegirlas porque enfrentan una decisión, porque saben algo que nadie más sabe o porque su experiencia ilumina una situación. No las elijas por ser pintorescas.
 
-### El silencio como decisión
+En La Ribera: Amparo (tiene que decidir), Kamal (su oficio depende de ese lugar), Lourdes (representa y negocia), Iván (ejecuta una decisión que tal vez no eligió) y Alba (conserva la memoria). Cinco posiciones distintas ante el mismo hecho. Si todos opinan igual, falta una voz.
 
-El silencio en pantalla suele ser la retirada de capas, no la ausencia total. Si durante el verano se oían pájaros y agua, y al abrir el cajón todo se reduce a la nevera, el público percibe que algo se detiene. El efecto depende del contraste: no se puede apagar lo que nunca sonó.
+### Elegir a quién seguir
 
-Planifica el silencio con un antes y un después. Anota cuánto dura y qué lo rompe.
+Hay muchas personas posibles y poco tiempo. Además de la posición respecto a la pregunta, valora cuatro cosas: que tengan algo en juego en el periodo que filmarás, que estén dispuestas a participar sabiendo de qué se trata, que puedan contar o mostrar su experiencia y que tu presencia no las ponga en peligro. Esta última pesa más que las demás.
 
-### Música: función antes que belleza
+No confundas quien habla bien con quien es importante. A menudo el testimonio más elocuente es el de quien menos decide, y la persona que decide es parca. Las dos pueden estar en la película, pero su función es distinta. Anota en el tratamiento qué esperas que aporte cada una y qué perderías si se retira.
 
-La música puede anticipar, comentar, unir escenas, marcar un tema que vuelve. También puede decirle al público qué sentir cuando la actuación ya lo estaba construyendo. Pregunta por cada entrada: ¿qué aporta que no aporte la imagen, la voz o el ambiente? ¿Qué pasaría sin ella?
+Sé honesto contigo sobre el vínculo. Si una participante es amiga o familiar, tu criterio cambia; dilo y busca a alguien que revise las decisiones delicadas.
 
-![Dos columnas que comparan una escena de despedida con música triste frente a la misma escena solo con ambiente](../../../assets/diagramas/clases/46-12-3.svg)
+### El acceso
 
-La comparación muestra la escena con y sin música. Sostiene que la música triste reduce la ambigüedad y que el silencio deja participar al público. Deja de valer como juicio general: hay obras donde la música lleva el relato y donde retirarla deja la escena vacía. Se prueba.
+El **acceso** es la posibilidad real de estar, preguntar y registrar. Se construye con tiempo, claridad y coherencia entre lo que dices y lo que haces. Un plan de acceso responde: ¿a quién conozco?, ¿quién puede presentarme?, ¿qué lugares requieren permiso?, ¿qué momentos no se repetirán?, ¿qué hago si alguien se retira?
 
-La **entrada** y la **salida** de la música son decisiones. Una música que empieza antes del gesto lo anuncia; que empieza después lo acompaña. Que termine con un corte brusco en una puerta crea un golpe.
+El mercado puede ser un espacio privado, público o de titularidad municipal; las condiciones para filmar dependen de ello y de la ley aplicable. No des por hecho que puedes grabar porque la puerta está abierta. Esto no es asesoría legal.
 
-La música provisional, usada para montar, tiende a fijar el ritmo y el gusto del equipo. Cuando llega el momento de sustituirla, todo parece peor. Márcala como provisional y decide pronto.
+Prepara un **plan B**: si Iván no quiere hablar en cámara, ¿puedes documentar el proceso con las actas públicas? Si el derribo se adelanta, ¿qué imagen es irrenunciable?
 
-### Componer, licenciar o no usar
+### La observación
 
-Las opciones son encargar música original con un acuerdo que defina usos, usar una biblioteca con licencia, usar obra en dominio público cuyas grabaciones también lo estén, o no usar música. Una canción conocida tiene por lo general derechos sobre la composición y sobre la grabación, que pueden pertenecer a distintos titulares. El detalle depende de la ley aplicable y se trata en Derechos musicales y de imagen en producción; no es asesoría legal.
+Buena parte del material no sale de preguntar sino de mirar. Una jornada en el puesto de pescado, el momento de abrir la persiana, la discusión sobre los precios. Planifica horas y lugares donde es probable que ocurran decisiones, pero no provoques la escena. Si pides a Amparo que repita un gesto, dilo en tus notas y decide si es honesto mostrarlo como espontáneo.
 
-Con un compositor, habla con imágenes: di qué hace la escena y dónde debe callar, no solo un género. Y acuerda plazos, versiones y la entrega de pistas separadas.
+### Preparar y abrir la entrevista
 
-### Mezclar: qué se oye primero
+Antes de grabar, explica de nuevo de qué se trata, cuánto durará y que se puede parar en cualquier momento. Comprueba el sonido con una frase sin importancia. Empieza por preguntas fáciles y concretas, sobre el oficio o la primera vez, y deja las difíciles para cuando haya confianza. No anuncies «ahora viene lo duro», porque tensa.
 
-La **mezcla** equilibra las capas. La prioridad habitual es que el diálogo se entienda, después que los efectos importantes se perciban y que la música no tape. La posición en el espacio, a un lado o alrededor, depende del formato.
+Escucha más de lo que preguntas. Si una respuesta abre algo inesperado, síguela; la guía es un apoyo y no un guion. Si la persona se emociona, no aproveches el momento para pedir la frase perfecta: pregunta si quiere continuar. La escena más fuerte que puedas obtener no vale un daño.
 
-El nivel se ajusta según el destino. Para radiodifusión, la recomendación EBU R 128 fija una sonoridad media de programa de -23 LUFS; las plataformas en línea y los festivales pueden pedir otros valores, así que verifica la especificación vigente. No mezcles solo con auriculares: escucha en altavoces pequeños y en el lugar de exhibición si puedes.
+Al terminar, di qué pasará con la grabación y cuándo volverás a hablar. Anota el mismo día lo que observaste fuera de la grabación, separado de lo que se dijo, para no confundirlos meses después.
 
-![Secuencia de cinco pasos del sonido: grabar en rodaje, editar diálogos, construir efectos y ambientes, añadir música y mezclar](../../../assets/diagramas/clases/46-12-2.svg)
+### Entrevistar para que aparezca el relato
 
-El flujo recorre el sonido desde el rodaje hasta la revisión. Sostiene que los problemas del principio se arrastran: una voz mal grabada complica cada paso. Deja de valer en obras puramente sonoras sin rodaje, donde la grabación es el propio montaje.
+Una entrevista documental busca experiencias, no solo opiniones. Las preguntas abiertas y concretas funcionan mejor: «Cuéntame el primer día que abriste el puesto», «¿Qué hiciste cuando te llegó la carta?», «¿Qué no le has contado a tu hija?» (esta última, solo con confianza y sin presión). Evita preguntas que contienen la respuesta: «¿No te parece injusto?».
 
-### El plano sonoro
+Deja silencios: la gente suele completar. Pide detalles sensoriales y secuencias: qué viste, quién estaba. Al final, pregunta si hay algo que no preguntaste.
 
-Un **plano sonoro** es una tabla con tiempos y capas. Columnas: tiempo, acción, diálogo, efectos, ambiente, música, intención. Se hace antes de buscar sonidos, y luego se ajusta escuchando.
+Toma notas sobre lo que quieres **verificar**: fechas, cifras, nombres, atribuciones. La memoria humana es honesta y falible.
 
-### Cómo se mueve el oído en una escena
+### Material de archivo
 
-Quien escucha no atiende a todo a la vez. Sigue una cosa y el resto queda de fondo. El diseño sonoro decide qué pasa al frente en cada momento, igual que la cámara decide qué está en foco. Mientras Amelia busca, el frente son los ruidos del cajón; cuando encuentra la navaja, el frente es el roce del metal y todo lo demás retrocede.
+El **archivo** incluye fotografías, películas, actas, recortes, grabaciones. Cada pieza tiene tres preguntas: ¿qué prueba?, ¿quién es su titular?, ¿en qué contexto se hizo? Una foto del mercado en 1990 no prueba por sí sola que el mercado era próspero; prueba que en ese momento había esas personas y esos puestos.
 
-Si dos sonidos importantes llegan a la vez, competirán. Sepáralos en el tiempo, aunque sea una fracción de segundo, o dales registros distintos, uno grave y otro agudo. Una voz sobre una música con muchos instrumentos en el mismo rango se entiende mal aunque los niveles parezcan correctos.
+Las fotos de Alba pertenecen quizá a ella como objeto, pero los derechos sobre la imagen o la fotografía pueden ser de otras personas. Averígualo antes de montar la película alrededor de ellas. Los permisos dependen de la ley aplicable.
 
-Un ejercicio para entrenar: escucha un minuto de cualquier película sin mirar y anota qué está al frente en cada momento. Verás que hay muy pocos instantes en que todo pesa igual.
+### Verificación
 
-### La perspectiva del sonido y el punto de escucha
+Cada afirmación que la película presente como hecho necesita una base: documento, fuente directa o varias fuentes independientes. Lleva una **tabla de fuentes** con la afirmación, quién la sostiene, cómo se comprueba y su estado (confirmada, pendiente, descartada). Si una persona dice que el ayuntamiento prometió un local provisional, busca el acta o el correo; si no existe, la película puede mostrar que ella lo dice, sin afirmarlo como verdad.
 
-Así como hay un punto de vista, hay un punto de escucha. La escena puede sonar desde Amelia, con los pájaros apagados porque ella deja de prestarles atención, o desde un observador neutro que los oye igual. Cambiar la perspectiva sin razón confunde; cambiarla con motivo produce efectos fuertes, como cuando el mundo se apaga y solo queda la respiración.
+La distinción entre «Amparo dice que le prometieron» y «el ayuntamiento prometió» es la frontera entre testimonio y hecho.
 
-La distancia sonora debe acompañar la imagen. Un personaje en un plano general no suena como en un primer plano, aunque el micrófono estuviera cerca. Se ajusta en la mezcla con nivel y, si corresponde, con algo de reverberación que evoque el espacio. No abuses: un efecto exagerado suena a baño.
+### Reconstruir, recrear, inventar
 
-### La respiración, los cuerpos y la ropa
+**Reconstruir** es ordenar pruebas sobre lo ocurrido: un plano, un recorrido basado en testimonios y actas, explicando de dónde salen. **Recrear** es representar con actores, objetos o animación algo que no se filmó; puede ser legítimo si se señala con claridad. **Inventar** es presentar como sucedido algo que no sucedió, o manipular para que lo parezca. Eso rompe el pacto.
 
-Algunos de los sonidos más expresivos son los más pequeños: una inspiración antes de abrir el cajón, la tela del vestido al agacharse, los dedos sobre la madera. Grabados con cuidado, acercan al público al personaje. Demasiado altos, resultan incómodos o cómicos.
+![Comparación entre reconstruir un hecho con pruebas señaladas, recrear con actores avisando al público e inventar presentando lo falso como real](../../../assets/diagramas/clases/46-12-2.svg)
 
-Para registrarlos, silencia el entorno y graba cerca, con la persona repitiendo la acción frente a la imagen. Avisa a quien actúa de que se oirán detalles corporales y respeta si prefiere no grabar alguno.
+La comparación separa tres operaciones que se confunden. Lo que se ve es que la diferencia no está en la técnica sino en lo que se le dice al público y en las pruebas. Sostiene que un recurso de ficción puede usarse con honestidad. No vale para resolver casos límite: un montaje que une dos respuestas dadas en días distintos puede crear un diálogo que nunca existió, y conviene decidirlo con cuidado.
 
-### Sonido como puente entre escenas
+### El montaje puede mentir sin inventar
 
-Un sonido puede adelantar la escena siguiente antes de que la veamos, o dejar que la anterior siga sonando sobre la nueva imagen. En *El injerto*, la regadera del verano empieza sobre el plano de la mesa vacía; el público entiende que se va al pasado antes de ver la primera imagen. A la vuelta, el agua se corta con el ruido del cajón cerrándose.
+Con material auténtico se puede engañar. Si cortas la pregunta de Iván, «¿quieres que se cierre?», y muestras su «sí» como respuesta a «¿es inevitable?», falseas. Cambiar el orden para que una reacción parezca responder a otra cosa también. Revisa cada unión preguntando qué entenderá quien no estaba.
 
-Estos puentes se deciden con quien monta, porque afectan la duración y el orden. Anótalos en el plano sonoro con la duración del solapamiento.
+No toda compresión es engaño: el montaje condensa siempre. La cuestión es si conserva el sentido y la causalidad.
 
-### Grabar tus propios sonidos
+### Consentimiento
 
-Una biblioteca pequeña propia da coherencia y evita dudas de licencia. Graba cada sonido varias veces, con distintas intensidades y distancias, anuncia en voz alta qué es antes de cada toma y deja un par de segundos de silencio al principio y al final. Nombra los archivos con objeto, acción y número, y anota dónde se grabó.
+El **consentimiento informado** es el acuerdo de una persona que entiende qué se hará con su participación. Explica qué es el proyecto, dónde podría verse, cuánto dura, si habrá rostro y voz, qué pasa si cambia de opinión y quién tiene el material. Comprueba que entendió. Regístralo con las condiciones acordadas.
 
-Sé prudente con sonidos que implican objetos peligrosos, vehículos o animales. No hace falta un golpe real contra un cristal para sugerirlo, y muchos sonidos se imitan con materiales inofensivos. Pide permiso para grabar en espacios de otras personas y evita registrar voces ajenas o conversaciones privadas.
+El consentimiento no lo arregla todo. Una persona puede firmar y no prever el daño; conviene seguir atento a cómo le afecta. Las personas menores, con capacidad reducida o en situación de riesgo requieren protección adicional y permisos específicos. Las normas dependen del país. Un formulario no sustituye a la asesoría legal.
 
-### Ruidos que no quieres
+![Secuencia de cinco pasos para pedir consentimiento informado a una persona que participará en un documental y respetarlo después](../../../assets/diagramas/clases/46-12-3.svg)
 
-Los enemigos habituales de una grabación son el aire de un equipo, un ventilador, un reloj, el tráfico, el roce del micrófono en la ropa y el viento. Contra cada uno hay una medida sencilla: apagar, alejar, envolver, proteger del viento o esperar. Antes de empezar, escucha con auriculares en silencio durante unos segundos; lo que oigas entonces estará en todas las tomas.
+El flujo muestra el consentimiento como un proceso, no como una firma. Lo que ves es que acaba volviendo a preguntar. Sostiene que las condiciones cambian y que lo acordado puede quedar obsoleto. No vale como garantía jurídica: el efecto de un consentimiento depende de la ley y de cómo se obtuvo.
 
-Lo que se registra mal en la locación y no se puede repetir puede cubrirse en parte con ambiente, pero no desaparece. Anótalo en el parte para que quien mezcle lo sepa.
+### Representar un grupo
 
-### La mezcla como lectura final
+Cuando la película habla de un barrio, un oficio o una comunidad, cada persona filmada puede ser tomada por representante de todas. Conviene mostrar variedad de posiciones y evitar imágenes que confirmen prejuicios por comodidad: el vendedor mayor siempre nostálgico, el funcionario siempre frío. Deja que cada quien tenga contradicciones, humor y decisiones propias.
 
-Mezclar no es subir el volumen de lo que quieres oír. Muchas veces es bajar lo demás. Una forma de trabajar: primero la voz sola hasta que sea cómoda de escuchar; después el ambiente y el tono hasta que acompañe sin notarse; luego los efectos, uno por uno, preguntando si hacen falta; por último la música, muy baja al principio. Haz pausas, porque el oído se acostumbra y deja de distinguir.
+Considera invitar a personas del lugar a revisar partes del material para señalar errores de hecho o riesgos. Explica desde el principio que la decisión editorial es tuya y que esa revisión no otorga control sobre el contenido, salvo acuerdo distinto. La claridad en ese punto evita promesas rotas y conflictos al final.
 
-Escucha el resultado a un volumen bajo: si en esas condiciones el diálogo se sigue entendiendo, es buena señal. Y compara con otra pieza de referencia del mismo tipo, sin intentar copiarla.
+### Ética del retrato
 
-Evita los picos que distorsionan y revisa que el nivel no suba de forma brusca entre escenas, porque el público sube y baja el volumen de su equipo y pierde confianza.
+El informe *Honest Truths*, publicado en 2009 por Patricia Aufderheide, Peter Jaszi y Mridu Chandra, recogió las preocupaciones de documentalistas sobre problemas éticos. Según un balance posterior de una de sus autoras, los participantes compartían tres valores: honrar a sus sujetos vulnerables, honrar al público y honrar a quienes colaboran en la producción, valores que a menudo entran en conflicto. Es una descripción de cómo pensaban esas personas, no un código universal.
 
-### Dirigir al equipo de sonido
+Úsalo como preguntas. ¿Dejas a alguien peor que antes? ¿Engañas al público sobre qué es real o cómo se obtuvo? ¿Cumples lo que prometiste? Cuando las tres tiran en direcciones distintas, documenta tu decisión y por qué.
 
-Quien dirige no necesita dominar la técnica para dar indicaciones útiles. Di lo que la escena debe lograr: «que se note que la casa está viva fuera y que en el cajón todo se detenga». Comparte referencias como sensaciones, no como órdenes de copiar. Pide oír alternativas y decide comparando. Cuando algo no funcione, describe el problema antes que la solución: «no sé si el ruido es del cajón o de fuera» orienta más que «sube el cajón».
+Un caso: Kamal pide que no se muestre su dirección ni su situación administrativa. Aunque el dato haría más fuerte la historia, exponerlo puede perjudicarle. Se protege a la persona y se dice en la película, si hace falta, que hay información omitida.
 
-Reserva tiempo para que quien graba pida silencio y repita un tono de sala al final de cada locación. Treinta segundos que casi nadie concede y que después se agradecen.
+### Pagos, regalos y amistad
 
-### El sonido en la escena teatral
+El trabajo cercano crea vínculos. Decide de antemano si habrá compensación por tiempo o gastos y si se revelará; las convenciones varían. No prometas lo que no puedes cumplir, como que la película cambiará la decisión municipal. Aclara que ves y escribes con criterio propio.
 
-En escena, el sonido se emite en vivo y debe coordinarse con las actrices y actores mediante señales. Los efectos pueden grabarse o producirse en directo por una persona visible o escondida, lo cual también es una decisión estética. La sala tiene su propia acústica y el volumen se prueba con ella. Las señales se anotan en el libreto de regiduría que viste en Dirección teatral: concepto, ensayo y montaje.
+### La fecha y la pregunta
 
-### Intensidad, altura y timbre: lo mínimo que conviene saber
+Un documental con fecha límite tiene un motor natural, pero también un peligro: que la cuenta atrás se convierta en la película y las personas, en decoración. Comprueba que cada tramo cambie algo en la comprensión de la pregunta y no solo reduzca los días. Si al pasar de enero a febrero nada de lo que sabemos sobre las cinco voces es distinto, el calendario avanza y la película no.
 
-Tres palabras bastan para hablar de sonido sin ser técnico. La intensidad es lo fuerte o débil que se percibe. La altura es lo grave o agudo. El timbre es el color que permite distinguir una puerta de madera de una metálica aunque suenen con la misma intensidad. Cuando dos sonidos se estorban, casi siempre comparten altura, y cambiar uno de registro ayuda más que subir el volumen.
+Prevé también los finales posibles. El derribo puede ocurrir, aplazarse o cancelarse. En cada caso debe quedar contestada de alguna manera la pregunta central. Si el final solo funciona cuando el mercado cae, estás deseando un resultado, y conviene saberlo.
 
-También hay que contar con la reverberación, el modo en que el sonido rebota en un lugar. Una cocina de azulejos suena viva y corta; un salón con cortinas, apagado. Si grabas un efecto en otro espacio y lo pegas a la cocina, puede sonar ajeno aunque el objeto sea el correcto. Graba en un lugar parecido o ajusta con moderación en la mezcla.
+### La estructura documental
 
-No hace falta medir estas propiedades con instrumentos para empezar. Hace falta nombrarlas al escuchar, para decir qué está mal en lugar de decir solo que no convence.
+Sin poder dictar el final, puedes prever **estructuras posibles**: una cuenta atrás hacia una fecha, un viaje de cinco voces, una comparación entre antes y después, una investigación que va descubriendo. La estructura del mercado puede ser: la carta, la división entre comerciantes, la reunión, el desenlace. Si el derribo se aplaza, la estructura cambia; prepara una alternativa.
 
-### Sonido y ritmo
+El material define la estructura final. Una técnica útil es transcribir y convertir cada momento en una tarjeta con quién, qué cambia y prueba. Después ordenas tarjetas como hiciste en la sala.
 
-El sonido marca el pulso. Un reloj, un goteo o pasos regulares crean una expectativa de continuidad, y su interrupción se siente como un golpe. Los cortes de imagen pueden apoyarse en sonidos o contradecirlos: cortar justo en el golpe del cajón subraya; dejar que el sonido termine después del corte enlaza.
+### Ordenar las horas grabadas
 
-Si la escena se monta con música temporal, los cortes suelen caer en sus compases sin que nadie lo decida. Al quitarla, el ritmo puede quedarse sin motivo. Por eso conviene revisar el montaje sin música antes de decidir cuál, si alguna, se queda.
+El montaje documental suele partir de mucho más material del que cabe. Sin un sistema, las decisiones se toman por memoria y afecto. Registra cada toma con fecha, persona, lugar, qué ocurre, qué permisos cubre y una nota sobre lo que puede probar. Transcribe las entrevistas y marca los minutos de cada idea.
 
-### Sonoridad y cansancio del público
+Con esa base, haz tarjetas y busca relaciones: quién contradice a quién, qué escena responde a qué pregunta, dónde cambia una posición. A menudo la estructura aparece cuando descubres que dos personas describen el mismo hecho de modos distintos. Ese contraste, si ambas versiones se presentan con su contexto, dice más que cualquier narración.
 
-Una obra muy uniforme en volumen cansa y una con saltos extremos obliga a ajustar el aparato. El rango se decide según dónde se verá: en una sala oscura se toleran diferencias grandes; en un teléfono en un autobús, los pasajes suaves desaparecen. Algunas entregas piden versiones distintas. Pregunta antes de mezclar.
+Revisa también lo que dejas fuera. Un corte que elimina la única reserva de Lourdes puede convertirla en una defensora sin matices. Antes de cerrar, lee tu montaje preguntando si cada persona reconocería su posición en lo que se ve, aunque no le guste el conjunto.
 
-Ten presente a quien tiene sensibilidad al ruido. Avisar de sonidos muy fuertes o de efectos repentinos en la información de la obra es una práctica de cuidado que cuesta poco.
+### Narrador y textos
 
-### Derechos de grabaciones y sonidos ajenos
+Una voz o un texto pueden dar contexto que la imagen no tiene. Úsalos para hechos verificados y breves. No pongas en la voz del narrador lo que no está probado ni emociones que no puedes conocer («Amparo sabe que ha perdido»).
 
-No solo la música tiene dueños. Una grabación de una voz en la radio, una emisión de televisión de fondo, un tono de llamada o un efecto de una biblioteca pueden estar protegidos o sujetos a licencia. Filmar en una calle donde suena una canción en un local cercano también puede crear un problema, además del técnico, porque la canción queda incorporada a tu obra.
+### Escribir las escenas probables
 
-La regla práctica es llevar una lista de todo lo que suena en la versión final con su origen y permiso, y revisarla antes de entregar. Lo que no se puede demostrar, se sustituye. La respuesta concreta depende de la ley aplicable y esto no es asesoría legal.
+En el tratamiento se pueden describir escenas que esperas filmar, pero con un lenguaje que no mienta. Usa «buscaremos», «si se celebra», «hemos visto en las visitas previas», según el caso. No escribas diálogo inventado de personas reales como si ya lo hubieran dicho. Si necesitas ilustrar el tono, describe la situación y la conducta que has observado, o usa citas reales con permiso.
 
-### Trabajar con una compositora
+Quien lee el tratamiento quiere sentir la película y saber qué es seguro. Una prosa concreta consigue ambas cosas: el pescado sobre el hielo, el ruido de la persiana, las cajas de fotos, y al lado, en una línea, qué está confirmado. No prometas acceso que no tienes ni imágenes que no existen; un equipo decidirá con base en ese texto.
 
-Entrega la escena con imagen bloqueada y un documento con la intención de cada momento, los sonidos que ya ocupan el espacio y los lugares donde la música debe callar. Pide un primer boceto corto antes de la composición completa, para ajustar la dirección sin tirar semanas de trabajo. Acuerda qué entrega: mezcla estéreo, pistas separadas, partitura si la hay, y en qué plazos. Y pacta por escrito los usos: en esta obra, en su promoción, en versiones futuras. Sin ese acuerdo, lo que se pagó puede no alcanzar para publicar.
+### El tratamiento
 
-Recibe las propuestas en contexto, sobre la imagen. Una pieza que sola emociona puede competir con la actuación, y otra que parece pobre sola puede ser justo la que hace falta.
-
-### El parte de sonido
-
-Quien graba anota por toma lo que oyó: un avión, un golpe, un susurro que no llegó, el ambiente grabado y en qué archivo está. Esa hoja acompaña al material hasta el montaje y evita escuchar horas buscando un tono de sala. Si trabajas solo, habla al micrófono al final de cada toma: «esta tiene un perro». Más tarde lo agradecerás.
-
-### Sonido en formatos sin imagen
-
-Cuando no hay imagen, todo lo que antes hacía la cámara recae en el oído. Hay que presentar lugares con dos o tres señales claras, distinguir personajes por voz y distancia, y anunciar los cambios de tiempo o espacio. Un ambiente que permanece sin cambios ayuda a situar; uno que cambia anuncia que se pasó a otra parte. El silencio tiene otro peso, porque sin imagen puede parecer un corte de señal: conviene que dure poco o que quede un fondo leve.
-
-La clase Producción de podcast y audiodrama desarrolla este trabajo. Aquí basta con recordar que un plano sonoro para audio necesita más indicios que uno para pantalla, y que escuchar sin mirar es la mejor prueba para cualquiera de los dos.
-
-### Probar con oyentes de fuera
-
-Antes de dar por terminada una escena, pide a alguien que la escuche con los ojos cerrados y describa dónde cree que está, cuántas personas hay y qué acaba de pasar. Después que la vea y la oiga, y cuente qué cambia. La primera respuesta revela cuánta información lleva el sonido por sí solo; la segunda, si ayuda o contradice a la imagen. No tomes una sola opinión como regla, pero si dos personas coinciden en no entender algo, vale la pena revisarlo.
-
-Anota también el equipo con que escucharon. Una nota que se perdió en unos altavoces pequeños puede estar bien en auriculares, y decidir qué destino importa más es parte del trabajo.
-
-### El calendario del sonido
-
-El sonido tiene sus propias fechas. La visita a la locación para escuchar, la grabación en rodaje, la edición de diálogos, la composición si la hay, la grabación de efectos y la mezcla se encadenan. La composición y los permisos suelen ser lo que más tarda, así que se inician temprano aunque la mezcla venga al final. Una entrega de música sin imagen bloqueada obliga a rehacerla.
-
-Escribe junto a cada tarea de quién depende. Si el ambiente del patio se graba un día de lluvia que no llega, hay que saber qué se usará en su lugar.
-
-### Copias y nombres para el sonido
-
-Los archivos de sonido se multiplican deprisa: tomas, tonos de sala, efectos, versiones de música y mezclas. Guárdalos en carpetas separadas por tipo, con nombres que digan escena, contenido y número, y haz dos copias como con la imagen. No sobreescribas una mezcla aprobada; crea otra con fecha. Si un festival pide meses después una versión sin música o con los diálogos aparte, tener las capas guardadas por separado convierte un problema serio en una tarde de trabajo. Acuerda también con quien componga o grabe que te entregue esas capas.
-
-Una última precaución: antes de borrar grabaciones que no se usaron, comprueba qué se prometió a las personas que aparecen en ellas sobre su conservación.
-
-### Un guion que ya suena
-
-Puedes adelantar parte del trabajo desde la escritura o la preparación. Lee la escena y escribe al margen lo que se oye en cada momento, incluido lo que está fuera de cuadro. Donde no sepas qué anotar, quizá el lugar todavía no está imaginado. Ese margen se convierte después en el primer borrador del plano sonoro y avisa a producción de qué habrá que grabar, pedir prestado o autorizar.
-
-### Si el lugar no calla
-
-A veces no hay forma de silenciar la locación: una obra en la calle, un vecino, un motor. Las opciones son cambiar de hora, mover la escena a otra habitación, aceptar el ruido como parte del ambiente y justificarlo en la imagen, o prever desde el principio que el diálogo se regrabará. Cada una tiene un coste distinto y conviene decidirlo con producción antes del día, no cuando el equipo ya está montado.
-
-### Sonido y accesibilidad
-
-Quien no oye o oye poco necesita subtítulos que incluyan los sonidos significativos, como «se oye una verja». Quien no ve depende del sonido y de la audiodescripción. Diseñar capas claras ayuda a ambos. Evita efectos súbitos muy fuertes sin aviso, que pueden dañar o sobresaltar.
-
-### Preguntas frecuentes sobre sonido
-
-**¿Necesito equipo caro?** Para aprender, no. Un grabador sencillo, auriculares y silencio enseñan mucho.
-
-**¿Puedo usar música de internet?** Solo si la licencia cubre tu uso. «Gratis» no siempre significa libre para publicar.
-
-**¿Se puede arreglar el ruido después?** A veces en parte; es mejor evitarlo.
-
-**¿Cuándo se diseña el sonido?** Desde el guion. Anotar en la escritura qué se oye fuera de cuadro da información que luego no habrá que inventar en montaje.
+El **tratamiento** documental suele incluir: título provisional, logline, pregunta central, por qué ahora, personas y su relación con la pregunta, mirada y modo, escenas probables, fuentes y archivo, plan de acceso, consideraciones éticas y legales, calendario y estado. Su extensión varía según quien lo pide. Escríbelo en presente, con prosa clara, distinguiendo lo confirmado de lo esperado.
 
 ## Ejemplo guiado
 
-### El plano sonoro del cajón
+### Caso 1: el tratamiento de La Ribera
 
-**Versión inicial.** Piano desde el comienzo hasta el final; sin ambiente; el cajón sin sonido propio.
+Todo el texto es ficticio.
 
-Ernesto la ve y dice que es bonita. Una persona de fuera dice que sabe desde el primer segundo que algo triste va a pasar y que no le importa mucho el cajón.
+**Título provisional:** *Lo que queda del mercado*.
 
-**Plano sonoro revisado.**
+**Logline:** En los seis meses anteriores al derribo de un mercado, cinco personas deciden qué conservar, qué vender y a quién creer.
 
-| Tiempo | Acción | Efectos | Ambiente | Música | Intención |
-| --- | --- | --- | --- | --- | --- |
-| 0:00 | Amelia entra | Pasos sobre baldosa | Nevera, pájaros lejanos | No | La casa sigue viva fuera |
-| 0:12 | Busca en cajones | Madera, cubiertos | Igual | No | Búsqueda sin rumbo |
-| 0:25 | El cajón atascado | Roce, golpe seco | Pájaros se apagan | No | Algo cambia |
-| 0:32 | Ve la navaja | Metal al tocarla | Solo nevera | No | Silencio, reconocimiento |
-| 0:40 | La abre | Clic de la hoja | Nevera | Nota larga muy baja | Recuerdo sin imagen |
-| 0:48 | Sale al patio | Verja | Regadera y pájaros regresan | Se desvanece | Vuelve la vida |
+**Pregunta central:** ¿Qué hacen cinco personas de La Ribera cuando el lugar que organiza sus vidas tiene fecha de cierre?
 
-**Antes y después.** Antes, la música cubría todo. Después, entra una sola vez, cuando abre la navaja, y es apenas audible; el clic de la hoja se oye.
+**Posición de partida:** creemos que la unión de los comerciantes es frágil. Nos haría cambiar verlos acordar una alternativa propia.
 
-**Prueba.** Dos personas ven ambas versiones. Con la primera dicen que ella está triste. Con la segunda, que reconoce algo de alguien y que quiere salir al patio. La segunda da más información y la emoción no se ha dictado. Son dos opiniones, no una medida, pero señalan la dirección.
+**Personas:** Amparo (decisión de jubilarse), Kamal (oficio dependiente del puesto), Lourdes (negociación), Iván (ejecución), Alba (memoria).
 
-**Lo pendiente.** El clic de la navaja grabado con la de utilería suena plano. Se grabará de nuevo con una navaja parecida, de forma segura, con la hoja manipulada por una persona adulta que sepa hacerlo.
+**Escenas probables:** la apertura de la persiana; la asamblea; una conversación de Alba con Amparo sobre las fotos; la visita de Iván con el plano.
 
-### Lo que se probó y se descartó
+**Fuentes:** actas municipales públicas, plano del proyecto, registro de la asociación, fotografías de Alba (derechos por confirmar), cinco entrevistas.
 
-Gonzalo quiso añadir un latido bajo el momento del reconocimiento. Lo probaron: las dos personas de prueba lo oyeron como un aviso de peligro y esperaban que alguien entrara por la puerta. Lo retiraron. También probaron a dejar el piano de la versión inicial solo en la salida al patio. Sonaba bien, pero competía con la verja y la regadera, que eran las que contaban que la vida volvía. La nota larga de la navaja se conservó porque nadie la identificó como música: la percibieron como parte del silencio.
+**Plan de acceso:** primera visita sin cámara; presentación por Lourdes; consentimiento individual; permiso para filmar en el mercado por confirmar.
 
-El registro del plano anota estas pruebas y su resultado. Cuando Ernesto, días después, pida «algo de música al final», habrá evidencia de lo que ya se intentó y de por qué se quitó.
+**Ética:** no se muestra documentación personal de Kamal; Iván puede negarse a hablar en cámara; las imágenes de clientes requieren aviso y permiso.
 
-### La segunda escucha, en el lugar
+### Caso 2: reescribir una afirmación
 
-Antes de cerrar, Ernesto y Gonzalo proyectan la escena en la sala donde se estrenará, pequeña y con paredes duras. La nota larga casi no se oye y la nevera domina más de lo previsto. Bajan el ambiente en dos puntos, no suben la nota: la escena pide que sea apenas perceptible. Lo anotan como un ajuste de sala, separado de la mezcla general, para no alterar la versión que irá a festivales con otra especificación.
+**Antes (narrador):** «El ayuntamiento ha engañado a los comerciantes para favorecer a una empresa». **Problema:** afirmación grave sin prueba. **Después:** «Varios comerciantes afirman que se les prometió un local provisional. En las actas publicadas hasta esta fecha no aparece ese compromiso; el ayuntamiento no respondió a nuestra consulta». La versión nueva distingue testimonio, documento y silencio, y cada parte debe ser cierta.
 
-También piden a una persona que se siente en la última fila que diga qué oyó. Menciona la verja y la regadera sin que se le pregunte, y no la nota. Es exactamente lo buscado.
+### Caso 3: la realidad corrige
 
-### Lo que queda sin resolver
+Planificamos la asamblea como clímax. Llega una semana de lluvias y se suspende. Kamal, sin que nadie lo pida, empieza a mudar su herramienta a un portal. La escena del portal, pequeña y verdadera, sustituye al clímax previsto. La pregunta se ajusta: de qué pasa en la asamblea a cómo se prepara cada quien sin ella.
 
-El plano sonoro cierra con tres pendientes: regrabar el clic de la hoja, confirmar que la biblioteca de pájaros permite la exhibición prevista y decidir si se preparará una versión con subtítulos que describan la verja y la regadera. Cada uno tiene responsable y fecha, y ninguno cambia la duración de la imagen.
+### Caso 4: el acceso que se complica
 
-### Un imprevisto durante la mezcla
+Ficticio. Lourdes acepta participar, pero pide revisar todo antes de publicar. La guionista tiene tres opciones: aceptar un derecho de veto, rechazar la condición o acordar una revisión limitada a errores de hecho y a datos personales sensibles. La primera convierte la película en un comunicado; la segunda puede costar el acceso; la tercera, escrita y entendida por ambas, protege a las personas sin entregar la mirada. Se decide la tercera y se anota en el plan de acceso.
 
-La última tarde el equipo descubre que una de las grabaciones de ambiente tiene una conversación lejana que se entiende con auriculares. Nadie la había oído en la sala. La sustituyen por otra toma del mismo patio y anotan el motivo, porque conservarla habría incorporado voces de personas que no dieron permiso. El cambio no se percibe en la escena, pero sí habría importado a quienes hablaban.
+Unas semanas después Iván se niega a ser filmado. Se busca cómo sostener su punto de vista: las actas públicas, una declaración escrita si la envía, y la constancia honesta de que declinó hablar. No se le reemplaza por un actor sin aviso ni se interpreta su silencio como prueba de nada.
+
+### Antes de salir a preguntar
+
+Repasa tres cosas antes de tu primera visita. Que puedas decir en una frase qué investigas sin adornos ni promesas. Que tengas claro qué harás si alguien te pide no aparecer o que no grabes. Que alguien de confianza sepa dónde vas y cuánto tardarás, sobre todo si la visita es en un lugar desconocido. Con eso, la primera conversación puede ser una escucha y no un interrogatorio, y la relación empieza mejor de lo que empezaría con la cámara ya encendida.
 
 ## Práctica
 
-### Taller: el sonido de una escena
+### Taller: tratamiento documental
 
-**Materiales:** una escena de treinta a sesenta segundos sin diálogo (propia), grabador o teléfono, auriculares, un programa de audio o video, y dos personas para escuchar.
+**Materiales.** Cuaderno, hoja de cálculo, grabador, un tema cercano y accesible que puedas investigar sin poner en riesgo a nadie.
 
-**Tiempo orientativo:** 3 horas.
+**Tiempo.** Unas cinco horas en varias sesiones.
 
-1. **Escucha del lugar (15 minutos).** Lista de sonidos.
-2. **Plano sonoro (30 minutos).** Tabla con tiempos, capas e intención.
-3. **Grabación (45 minutos).** Tono de sala, ambiente y cuatro efectos propios.
-4. **Montaje (45 minutos).** Coloca y equilibra.
-5. **Dos versiones (20 minutos).** Con música y sin ella.
-6. **Prueba (15 minutos).** Pregunta qué creen que pasa y qué sienten los personajes.
-7. **Cierre (10 minutos).** Actualiza `plano-sonoro.md`.
+1. **Tema y pregunta (30 min).** Tres preguntas; elige una abierta y observable.
+2. **Posición de partida (15 min).** Qué crees y qué te haría cambiar.
+3. **Personas (30 min).** De tres a cinco posiciones distintas; puede haber personas plausibles si no tienes permiso, marcadas como tales.
+4. **Fuentes (60 min).** Tabla con afirmación, fuente, comprobación y estado.
+5. **Plan de acceso (30 min).** Contactos, permisos, momentos irrepetibles y plan B.
+6. **Ética (30 min).** Riesgos para cada persona y medidas.
+7. **Redacción (90 min).** Tratamiento de tres a cinco páginas.
+8. **Lectura (20 min).** Alguien dice qué es hecho, qué es esperanza y qué podría dañar.
 
-Entregables: `plano-sonoro.md` y `escena-mezclada.mp4`. Usa solo música propia o con licencia. No grabes conversaciones ajenas sin permiso.
+**Entregables.** `tratamiento-documental.md`, `tabla-fuentes.md`, `plan-acceso.md` y `notas-eticas.md`.
 
 ## Ejercicios
 
-### 1. Clasifica
+### 1. Preguntas abiertas
 
-Lista los sonidos de una escena de una película que veas y clasifícalos.
+Convierte tres preguntas cargadas en preguntas abiertas y observables.
 
-**Criterio de aceptación:** familia, diegético o no, y función.
+**Criterio de aceptación:** cada una admite más de un desenlace. **Pista:** quita los adjetivos de juicio.
 
-### 2. Quita la música
+### 2. Testimonio o hecho
 
-Reduce la música de una escena propia a cero.
+Clasifica seis frases de una entrevista ficticia y di cómo comprobarías cada una.
 
-**Criterio de aceptación:** describe qué cambia y decide dónde, si en algún lugar, vuelve.
+**Criterio:** ninguna opinión queda como hecho. **Solución comentada:** «siempre fue así» suele ser testimonio; una fecha es comprobable en documentos.
 
-### 3. Cuenta sin mostrar
+### 3. Guía de entrevista
 
-Indica con un sonido que alguien llega.
+Escribe diez preguntas sin respuesta implícita.
 
-**Criterio de aceptación:** un oyente lo identifica sin imagen.
+**Criterio:** ocho producen relato y no sí o no. **Pista:** empieza por «cuéntame» o «qué pasó».
 
-**Pista:** combina un sonido de llegada con un cambio en el ambiente.
+### 4. Corte que engaña
 
-### 4. Silencio con contraste
+Escribe un diálogo de entrevista y dos montajes: uno honesto y uno que falsea. Explica la diferencia.
 
-Diseña un minuto en el que el silencio sea el momento clave.
+**Criterio:** señalas la unión que cambia la causa. **Pista:** quitar una pregunta basta.
 
-**Criterio de aceptación:** capas antes, retirada y qué lo rompe.
+### 5. Consentimiento en lenguaje claro
 
-### 5. Permisos
+Redacta en diez líneas qué aceptaría una persona participante.
 
-Para una canción que quieres usar, lista titulares posibles y preguntas.
+**Criterio:** una persona sin experiencia lo explica con sus palabras. **Pista:** di qué pasa si se arrepiente.
 
-**Criterio de aceptación:** composición, grabación, usos, territorio y plazo, sin suponer respuestas.
+### 6. Plan B
+
+Para tu escena más importante, escribe qué filmarás si no ocurre.
+
+**Criterio:** la alternativa conserva la pregunta. **Solución comentada:** la consecuencia de no ocurrir puede ser en sí misma material.
+
+### 7. Posición contraria
+
+Escribe en media página la mejor versión de la postura que menos te convence sobre tu tema, con las pruebas que la sostendrían.
+
+**Criterio de aceptación:** alguien que la defiende la reconocería como justa. **Pista:** evita exagerar o ridiculizar; si no encuentras argumentos, busca a quien los tenga.
+
+### 8. Condiciones de participación
+
+Redacta las condiciones para una persona que pide revisar el material antes de publicar.
+
+**Criterio:** queda claro qué puede pedir que cambie y qué no. **Solución comentada:** errores de hecho y datos sensibles son distintos de la interpretación general.
+
+### 9. Registro de material
+
+Diseña una tabla para registrar diez tomas ficticias con fecha, persona, lugar, acción, permiso y lo que prueban.
+
+**Criterio de aceptación:** cualquiera puede encontrar una toma y saber si puede usarse. **Pista:** añade una columna de condiciones acordadas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| No se entiende el diálogo | Micrófono lejos o música fuerte | Grabar cerca y dar prioridad a la voz |
-| Saltos audibles en los cortes | Sin tono de sala ni fundidos | Rellenar y suavizar |
-| Música que dicta la emoción | Se pone por defecto | Probar sin ella |
-| Sonidos sin lugar | Faltan ambiente y tono | Construir el fondo primero |
-| Exceso de efectos | Cada gesto suena | Elegir los que significan |
-| Niveles distintos en destino | No se pidió especificación | Consultar y escuchar en el equipo real |
-| Canción sin permiso | Provisional que se quedó | Marcarla y sustituir o licenciar |
+| El tratamiento narra el final | Se escribe como ficción | Distingue lo esperado de lo ocurrido |
+| La pregunta ya juzga | Sesgo no examinado | Reformula y anota posición de partida |
+| Entrevistas de opinión sin escenas | No se planificó observación | Busca momentos y lugares de decisión |
+| Afirmaciones sin fuente | Se confía en la memoria | Tabla de fuentes |
+| Consentimiento como trámite | Se firma sin explicar | Explica, comprueba y revisa |
+| Montaje que inventa diálogo | Se busca fuerza | Respeta pregunta y orden causal |
+| Sin plan B | Se confía en un solo acontecimiento | Prevé alternativas |
 
-El más grave es el diálogo ininteligible, porque no se compensa con nada. El más frecuente es la música por defecto.
+El error más grave es presentar como hecho algo que no lo es, porque afecta a personas reales y a la confianza del público, y puede tener consecuencias legales. El segundo, tratar el consentimiento como papeleo. Una firma obtenida sin comprensión no protege a quien la dio ni honra el pacto.
 
 ## Autoevaluación
 
-**1. ¿Qué es el tono de sala y para qué sirve?**
+**1. ¿Por qué se llama hipótesis al guion documental?**
 
 <details><summary>Respuesta</summary>
 
-El ruido propio del lugar sin acción; sirve para rellenar huecos y unir tomas.
+Porque plantea qué buscar y cómo ordenarlo, pero el rodaje puede confirmarlo, contradecirlo o desviarlo, y hay que revisar.
 
 </details>
 
-**2. ¿Qué diferencia hay entre diegético y extradiegético?**
+**2. ¿Qué tres cualidades tiene una buena pregunta central?**
 
 <details><summary>Respuesta</summary>
 
-Los personajes pueden oír lo diegético; lo extradiegético solo llega al público.
+Abierta, observable y acotada, sin contener la respuesta.
 
 </details>
 
-**3. ¿Por qué importa grabar bien en el rodaje?**
+**3. ¿En qué se diferencian reconstruir, recrear e inventar?**
 
 <details><summary>Respuesta</summary>
 
-Porque conserva la interpretación y evita trabajo de limpieza o regrabación que no siempre funciona.
+Reconstruir ordena pruebas señalándolas; recrear representa con aviso; inventar presenta como real lo que no ocurrió.
 
 </details>
 
-**4. ¿De qué depende el efecto de un silencio?**
+**4. ¿Cómo puede engañar un montaje con material auténtico?**
 
 <details><summary>Respuesta</summary>
 
-Del contraste con lo que sonaba antes y de qué lo rompe.
+Uniendo respuestas con otras preguntas, cambiando orden o causalidad, de modo que el público entienda algo que no ocurrió.
 
 </details>
 
-**5. ¿Qué preguntar antes de poner música?**
+**5. ¿Qué incluye un consentimiento informado?**
 
 <details><summary>Respuesta</summary>
 
-Qué aporta que no den imagen, voz y ambiente, y qué pasa si se quita.
+Qué se hará, dónde podrá verse, qué se registra, límites, qué pasa si cambia de opinión y comprobación de que se entendió.
 
 </details>
 
-**6. ¿Qué hay que autorizar en una canción grabada?**
+**6. ¿Qué tres valores recoge el balance sobre Honest Truths?**
 
 <details><summary>Respuesta</summary>
 
-Por lo general, la composición y la grabación, que pueden tener titulares distintos; depende de la ley y los contratos.
+Honrar a los sujetos vulnerables, al público y a quienes colaboran en la producción; describen preocupaciones de documentalistas, no un código universal.
 
 </details>
 
-**7. ¿Cómo se comprueba una mezcla?**
+**7. ¿Cómo tratas una promesa que solo te cuenta una persona?**
 
 <details><summary>Respuesta</summary>
 
-Escuchando en altavoces y auriculares, en el destino si es posible, y contra la especificación.
+Como testimonio atribuido, sin afirmarla como hecho, y buscando documentos o segundas fuentes.
+
+</details>
+
+**8. ¿Para qué sirve un plan de acceso con alternativa?**
+
+<details><summary>Respuesta</summary>
+
+Para no depender de un solo acontecimiento o persona y conservar la pregunta si algo se cancela o alguien se retira.
+
+</details>
+
+**9. ¿Cuándo usar narrador?**
+
+<details><summary>Respuesta</summary>
+
+Para dar contexto verificado y breve que la imagen no tiene, nunca para afirmar emociones o hechos sin prueba.
 
 </details>
 
@@ -440,62 +428,93 @@ Escuchando en altavoces y auriculares, en el destino si es posible, y contra la 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Diseño sonoro | Sound design | Construcción intencionada de lo que se oye |
-| Ambiente | Ambience | Sonido continuo del entorno |
-| Tono de sala | Room tone | Ruido propio de un espacio sin acción |
-| Foley | Foley | Efectos grabados en sincronía con la imagen |
-| Diegético | Diegetic | Sonido que pertenece al mundo de la historia |
-| Mezcla | Mix | Equilibrio de las capas sonoras |
-| Sonoridad | Loudness | Percepción del volumen, medida en LUFS |
-| Banda sonora | Soundtrack | Conjunto del sonido de una obra |
-| Música temporal | Temp track | Música provisional usada al montar |
+| Tratamiento | treatment | Texto en prosa que describe el proyecto y su plan. |
+| Acceso | access | Posibilidad real de filmar y preguntar. |
+| Material de archivo | archive footage | Documentos e imágenes preexistentes. |
+| Consentimiento informado | informed consent | Acuerdo de quien entiende qué se hará con su participación. |
+| Recreación | reenactment | Representación señalada de un hecho no filmado. |
+| Observación | observational footage | Registro sin intervención directa. |
+| Testimonio | testimony | Lo que una persona afirma haber vivido o sabido. |
+| Verificación | fact-checking | Contraste de afirmaciones con pruebas. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el plano sonoro de una escena con capas, momentos de silencio y música.
+El artefacto es `tratamiento-documental.md`, con pregunta central, personas reales o claramente marcadas como plausibles, fuentes y plan de acceso.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Capas separadas con tiempos.
-- Intención por momento.
-- Al menos un silencio o retirada con contraste.
-- Entradas y salidas de música justificadas.
-- Origen y licencia de cada sonido.
-- Resultado de la comparación con oyentes.
+- Pregunta abierta y observable.
+- Posición de partida escrita.
+- Personas con posiciones distintas.
+- Tabla de fuentes con estado.
+- Plan de acceso con permisos y alternativa.
+- Riesgos y consentimiento descritos.
+- Lo confirmado está separado de lo esperado.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Capas | Todo junto | Separadas | Cada una con función |
-| Silencio y música | Música continua | Decisiones puntuales | Contraste probado |
-| Claridad | Voz tapada | Inteligible | Comprobada en el destino |
-| Derechos | Sin revisar | Lista de fuentes | Licencias archivadas |
+| Pregunta | Juzga o es inabarcable | Abierta | Con condición de cambio |
+| Fuentes | Ausentes | Listadas | Contrastadas y con estado |
+| Acceso | Deseos | Plan | Plan con alternativas y permisos |
+| Ética | Sin mención | Consentimiento | Riesgos por persona y medidas |
+
+### Guardar el material con cuidado
+
+Las grabaciones, las fotografías y las notas contienen datos de personas. Decide desde el principio dónde se guardan, quién puede verlas, cuánto tiempo y cómo se borran. Haz copias de seguridad, protege los dispositivos y no compartas enlaces abiertos. Si una persona retira su participación según lo acordado, debes poder localizar su material y apartarlo. Las obligaciones sobre datos personales dependen de la ley aplicable; si no las conoces, pide ayuda antes de grabar.
+
+Si al revisar descubres que no puedes señalar ninguna fuente para una afirmación central, detente y reformúlala antes de seguir adelante.
+
+### Releer el tratamiento antes de enviarlo
+
+Haz una última lectura con un marcador de dos colores. Con uno, señala lo que ya observaste o documentaste; con el otro, lo que esperas que ocurra. Si una página entera queda del segundo color, estás vendiendo una película que todavía no existe. Ajusta las frases, mueve lo incierto a las escenas probables y deja explícito qué harás para confirmarlo. Quien lea confiará más en un proyecto que reconoce lo que no sabe que en uno que lo tiene todo resuelto de antemano.
+
+### Qué pide quien financia
+
+Una convocatoria o una productora puede pedir presupuesto, calendario o muestras de material además del tratamiento. No inventes cifras ni adelantes imágenes que no tienes. Si algo está pendiente, escríbelo así y explica cómo lo resolverás. Las condiciones y los formatos varían de una entidad a otra y cambian, de modo que conviene leer las bases vigentes antes de presentar nada.
 
 ## Límites
 
-No enseña grabación profesional ni mezcla en sala, que requieren formación y equipo. La música para cine es un campo con sus propias técnicas. Las especificaciones de sonoridad cambian según destino y versión.
+La clase da un método inicial, no sustituye formación en periodismo, antropología o ética de la investigación. No cubre fotografía, sonido ni montaje como oficios. Las reglas sobre filmar en espacios públicos o privados, derecho a la imagen, datos personales, menores y archivo cambian según país; consulta a un profesional. No es asesoría legal.
 
-Los derechos de música, sonidos y voces dependen de la ley aplicable y de los contratos; no es asesoría legal. Cuida el oído: volumen moderado en auriculares y descansos. Sobre inteligencia artificial: las herramientas que generan música o voces plantean dudas de autoría, licencia y consentimiento; lee sus condiciones, no imites a personas reales sin permiso y declara su uso.
+Sobre inteligencia artificial: puede ayudar a transcribir o resumir, pero comete errores y puede exponer datos personales a servicios ajenos. No subas entrevistas sin consentimiento ni autorización, verifica cada transcripción contra el audio y declara su uso. No generes voces o imágenes de personas reales para hacerlas decir lo que no dijeron.
+
+Sobre accesibilidad: prevé subtítulos, identificación de quien habla y audiodescripción de textos en pantalla. Ofrece materiales de consentimiento en lenguaje claro y en la lengua de cada participante.
+
+Sobre seguridad: si la investigación toca poder, violencia o personas en riesgo, no la hagas solo ni sin asesoramiento.
+
+### ¿Puedo grabar a alguien sin que sepa?
+
+La regla de partida en esta clase es no. Las excepciones que se discuten en periodismo tienen requisitos legales y éticos muy estrictos, dependen del país y no corresponden a un ejercicio.
+
+### ¿Qué hago si la persona se retira a mitad del rodaje?
+
+Escucha el motivo sin presionar, revisa lo pactado sobre el uso del material ya grabado y cumple lo acordado, aunque te obligue a rehacer la estructura. Si no lo pactaste, busca asesoría antes de usar nada. Después, recuerda que las otras personas pueden necesitar saberlo si la retirada afecta a su propia participación o a lo que dijeron sobre ella.
+
+### ¿Puedo cambiar nombres para proteger?
+
+Sí, y dilo en la película. Comprueba además que otros detalles no permitan identificar a la persona.
 
 ## Fuentes
 
-- Michel Chion, *La audiovisión* — relación entre sonido e imagen (sugerida, no consultada en esta versión).
-- David Sonnenschein, *Sound Design* — diseño sonoro para narración (sugerida, no consultada en esta versión).
-- Walter Murch, *En el momento del parpadeo* — sonido, ritmo y montaje (sugerida, no consultada en esta versión).
-- EBU, Recomendación R 128, versión 5.0 de noviembre de 2023 — sonoridad objetivo para radiodifusión (oficial, consultada el 2026-12-26) https://tech.ebu.ch/publications/r128
+- Patricia Aufderheide, Peter Jaszi y Mridu Chandra, *Honest Truths: Documentary Filmmakers on Ethical Challenges in Their Work*, 2009. Qué respalda: las preocupaciones éticas recogidas entre documentalistas (sugerida, no consultada en esta versión).
+- Patricia Aufderheide, balance sobre *Honest Truths* cinco años después, International Documentary Association (documentary.org). Qué respalda: la autoría del informe y los tres valores compartidos (oficial, consultada el 2026-12-26). https://www.documentary.org/feature/honest-truths-looking-groundbreaking-ethics-report-five-years-later
+- Bill Nichols, *Introduction to Documentary*. Qué respalda: los modos documentales (sugerida, no consultada en esta versión).
+- Michael Rabiger, *Directing the Documentary*. Qué respalda: investigación, entrevistas y desarrollo de proyectos documentales (sugerida, no consultada en esta versión).
+- Alan Rosenthal, *Writing, Directing, and Producing Documentary Films and Videos*. Qué respalda: el guion y el tratamiento documental (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se relaciona con Guion radiofónico y audiodrama, con Montaje y postproducción y con Derechos musicales y de imagen en producción, donde se trata la licencia de lo que suena.
+Esta clase aplica Lenguaje audiovisual para escritores y la estructura de Estructura del largometraje a un material que no controlas. Se relaciona con Ética en el set y la sala de ensayo y con Montaje y postproducción, en la parte de producción, y con la verificación de hechos de la parte de no ficción.
 
-La siguiente clase, Dirección de producción y plan de rodaje, vuelve al día de rodaje: cómo lograr que todo lo planeado, incluido el sonido limpio, quepa en los días disponibles.
+El siguiente paso es Guion publicitario y de contenido corporativo, donde la relación con la verdad cambia de nuevo: hay un cliente, un objetivo y normas sobre lo que se puede afirmar. Guarda tu tabla de fuentes; la costumbre de separar lo probado de lo deseado te servirá también allí.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.11](../../46/11/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.13 →](../../46/13/README.md)**
+**[← Clase 46.11](../../46/11/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.13 →](../../46/13/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

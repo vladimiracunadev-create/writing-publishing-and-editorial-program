@@ -1,393 +1,456 @@
 <div align="center">
 
-# 📗 Clase 47.13 — Edición de diccionarios y obras de referencia
+# 📗 Clase 47.13 — Dirección de producción y plan de rodaje
 
-**Bloque 47 · Edición educativa, técnica y especializada · clase 13 de 17**
+**Bloque 47 · Escena, pantalla y producción de obras · clase 13 de 28**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 47.12](../../47/12/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.14 →](../../47/14/README.md)**
+**[← Clase 47.12](../../47/12/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.14 →](../../47/14/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
+**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Edición de mapas, atlas y cartografía decidiste qué entra en una página, con qué nombre y bajo qué regla. Un diccionario, una enciclopedia o un repertorio plantean lo mismo a otra escala: miles de entradas que deben parecer escritas por una sola mano. De la parte de lenguaje traes Semántica, pragmática y registro; de Glosario y apéndices, la idea de definir sin circularidad; de Metadatos, identificadores y descubribilidad, la conciencia de que encontrar es parte de la obra.
+En Guion de cortometraje aprendiste a escribir piezas breves con escenas claras. En Dirección cinematográfica: decupaje y puesta en cámara convertiste una escena en planos. Ahora la pregunta es logística y creativa a la vez: ¿cómo se logra que todo lo escrito pueda filmarse en los días disponibles, con las personas, los lugares y el dinero que hay?
 
-El caso conductor es inventado. Un grupo de artesanos encuadernadores quiere publicar un pequeño diccionario del oficio. Han reunido trescientas fichas escritas por seis personas. Una dice «Cabezada: la cabezada es una cabezada que se pone en la cabeza del libro». Otra define «guarda» con tres párrafos de historia y no menciona qué es. «Lomo» aparece dos veces con contenidos distintos. La editora Estela Benítez tiene que convertir ese montón en una obra de consulta.
+El caso conductor es ficticio. Un cortometraje de doce páginas, *El injerto*, ampliado, con ocho escenas, dos locaciones (la casa y un vivero), tres intérpretes (Amelia adulta, Amelia niña y el abuelo), un equipo pequeño y tres días de rodaje. La producción la lleva Marcela. La niña tiene un horario limitado y el vivero solo presta su espacio una tarde.
 
-Vas a producir un archivo llamado `entradas-modelo.md`: cinco entradas con un esquema uniforme y la guía de estilo que las gobierna.
+Vas a producir tres documentos: `desglose.md`, `plan-rodaje.md` y `hoja-llamado.md`. Son la evidencia de la clase.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir macroestructura y microestructura y diseñar ambas para un público.
-2. Definir un criterio de inclusión y aplicarlo con coherencia.
-3. Redactar definiciones claras, sin circularidad y con género próximo y rasgos distintivos.
-4. Organizar sentidos, etiquetas de uso, ejemplos y remisiones.
-5. Elaborar la guía de estilo de una obra de consulta y comprobar su cumplimiento.
-6. Planificar la revisión, la actualización y el registro de cambios.
-7. Probar la obra con tareas de consulta reales.
+1. Desglosar un guion en elementos que se puedan planificar y presupuestar.
+2. Agrupar escenas por locación, hora y disponibilidad, sin perder continuidad.
+3. Construir un plan de rodaje con tiempos, descansos y márgenes.
+4. Redactar una hoja de llamado clara y completa.
+5. Detectar riesgos de calendario y preparar alternativas.
+6. Registrar lo real frente a lo previsto y ajustar.
+7. Reconocer las obligaciones de cuidado hacia las personas, incluidas las menores.
 
 ## Por qué importa
 
-Nadie lee un diccionario como una novela: se entra con una duda y se espera salir con una respuesta. Una entrada inconsistente obliga a adivinar; una definición circular no informa; una remisión rota deja en el vacío. Además, las obras de consulta adquieren autoridad: lo que incluyen parece legítimo, lo que excluyen parece no existir. El criterio con que se decide tiene consecuencias sobre cómo una comunidad ve sus propias palabras.
+Un guion no dice cuánto cuesta filmarlo. La dirección de producción lo traduce en días, personas, lugares y cosas. Si esa traducción es optimista, el rodaje termina con escenas sin filmar, jornadas interminables y gente agotada. Si es exageradamente prudente, se gasta dinero que faltará en otra parte.
+
+También protege a las personas. Un plan realista permite comer, descansar, llegar a casa y no manejar de madrugada con sueño. El descuido aquí no es un detalle administrativo.
+
+Para quien escribe, el plan muestra el precio de cada decisión de guion: una escena en la calle con lluvia cuesta más que una en la cocina. Saberlo permite reescribir con criterio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Lemario | Selecciona las cabeceras | Define el alcance de la obra |
-| Microestructura | Ordena cada entrada | Permite encontrar datos sin releer |
-| Definición | Delimita un sentido | Es el núcleo de la utilidad |
-| Remisión | Conecta entradas | Evita repeticiones y contradicciones |
-| Guía de estilo | Fija decisiones | Permite que muchas manos escriban igual |
+| Desglose | Listar lo que cada escena necesita | Sin lista, nada se puede prever |
+| Agrupación | Reunir por lugar y reparto | Ahorra traslados |
+| Plan | Ordenar en días con tiempos | Hace visible lo que no cabe |
+| Hoja de llamado | Instrucciones del día | Todos saben dónde y cuándo |
+| Márgenes | Tiempo para imprevistos | Evita que un fallo derribe todo |
+| Descansos | Límites a la jornada | Cuidan salud y seguridad |
 
 ## La idea, paso a paso
 
-### Obras de consulta: un género de uso
+### Qué hace la dirección de producción
 
-Una **obra de consulta** está hecha para buscar: diccionarios, glosarios, enciclopedias, repertorios, índices de autores, guías de campo. No se recorre en orden. Por eso su calidad depende de la predictibilidad: el lector aprende el esquema en la primera entrada y lo espera en la milésima.
+La **dirección de producción** organiza los recursos para que la dirección pueda rodar: desglosa, planifica, gestiona locaciones y permisos, contrata proveedores, controla gastos y resuelve imprevistos. En producciones grandes hay además jefatura de producción, ayudantía de dirección, que a menudo arma el plan de rodaje, y coordinación. En pequeñas, una persona hace casi todo.
 
-Los tipos se distinguen por lo que responden. El **diccionario** de lengua dice qué significa y cómo se usa una palabra. El **glosario** define términos de un campo para quien lo necesita. La **enciclopedia** explica cosas, personas y hechos. El **repertorio** reúne datos de un conjunto, como obras de un autor. La obra de los encuadernadores es un glosario especializado, con algo de enciclopedia cuando explica técnicas.
+Los nombres y el reparto de funciones varían por país. Lo que conviene es escribir quién hace cada cosa.
 
-### Macroestructura y microestructura
+![Secuencia de cinco pasos: desglosar el guion, agrupar escenas, comprobar disponibilidades, ordenar por días y emitir la hoja de llamado](../../../assets/diagramas/clases/47-13-1.svg)
 
-![Cuatro capas de un diccionario: macroestructura, lemas y su orden, microestructura de cada entrada y red de remisiones](../../../assets/diagramas/clases/47-13-1.svg)
+La figura recorre las etapas del guion al llamado. Sostiene que la agrupación y la disponibilidad se cruzan antes de fijar días, porque ordenar sin saber quién puede produce planes imposibles. Deja de valer como línea recta: un permiso negado obliga a volver a agrupar.
 
-La figura separa lo que organiza el conjunto de lo que organiza cada entrada. La **macroestructura** es la arquitectura: preliminares, guía de uso, entradas, apéndices, índices, y el orden de las entradas. La **microestructura** es la forma interna de cada una. Lo que sostiene es que las decisiones de arriba condicionan las de abajo: si se ordena alfabéticamente, las relaciones temáticas tendrán que expresarse con remisiones o índices. La figura no representa orden de lectura; el lector entra por el lemario.
+### El desglose
 
-### Orden alfabético o temático
+El **desglose** lista, escena por escena: número, interior o exterior, momento del día, locación, personajes y figuración, utilería, vestuario, maquillaje, vehículos, animales, efectos, sonido especial y observaciones. Se hace leyendo con marcador, subrayando cada cosa que alguien tendrá que conseguir.
 
-El orden alfabético permite encontrar por el nombre, pero separa lo relacionado. El temático agrupa (materiales, herramientas, partes del libro) y ayuda a aprender, pero exige saber dónde buscar. Muchas obras usan un orden principal y un índice para el otro. Para el diccionario del oficio, orden alfabético con un índice temático permite ambas entradas.
+| Escena | Lugar y hora | Personajes | Elementos | Observaciones |
+| --- | --- | --- | --- | --- |
+| 1 | Casa, interior, día | Amelia | Maleta, llaves | Paredes con marcas |
+| 3 | Casa, exterior patio, día | Niña, abuelo | Rosales, navaja, regadera | Menor: horario limitado |
+| 6 | Vivero, exterior, tarde | Amelia | Esquejes, maceta | Solo una tarde |
 
-El alfabetizado tiene decisiones propias: cómo se ordenan las expresiones de varias palabras, si las tildes afectan, dónde va la «ñ», qué pasa con artículos y números. Fija la regla y aplícala automáticamente si es posible.
+El desglose es también una lista de preguntas: ¿hace falta un doble de la navaja?, ¿los rosales soportan el sol?, ¿quién cuida a la niña cuando no rueda?
 
-### El lemario: qué entra
+Además se estima la longitud de cada escena en fracciones de página, una convención usada en muchos equipos para comparar carga, que no equivale a minutos de pantalla.
 
-El **lema** es la forma que encabeza la entrada; el **lemario**, el conjunto de lemas. Decidir qué entra requiere un criterio: por ejemplo, términos propios del oficio de encuadernación usados en los talleres participantes, excluyendo palabras generales salvo que tengan un sentido especial. Un término puede entrar aunque sea raro si se necesita para entender otro.
+### Agrupar para ahorrar
 
-Registra los términos que se rechazan y por qué. Ahorra discusiones repetidas. Y revisa la distribución: si hay cien herramientas y tres materiales, quizá el criterio reflejó quién escribió más.
+Rodar en el orden de la historia suena lógico y es caro. Se agrupa por locación, para no montar y desmontar; por hora del día, para aprovechar la luz; por reparto, para que nadie espere todo el día; y por recursos especiales, como una grúa o un animal.
 
-### La forma del lema
+![Dos columnas que comparan rodar en el orden del relato con rodar agrupando por locación](../../../assets/diagramas/clases/47-13-2.svg)
 
-Fija cómo se escribe cada cabecera: singular o plural, masculino y femenino, infinitivo para acciones, variantes regionales. Una variante puede tener su propia entrada corta que remita a la principal: «capitel, véase cabezada», si así lo confirman quienes usan los términos. No inventes equivalencias: cada variante se comprueba.
+La comparación muestra lo que cambia al agrupar. Sostiene que el orden de producción puede diferir del relato y que la continuidad se protege con registros. Deja de valer cuando la historia requiere que el cuerpo o el espacio cambien de forma irreversible, como un corte de pelo o una pared pintada: entonces el orden debe respetar ese cambio o buscarse otra solución.
 
-### El esquema de la entrada
+### La regla de las condiciones fijas
 
-Un esquema posible para este glosario: lema en negrita, categoría gramatical, área o etiqueta, definición, ejemplo de uso, nota técnica breve cuando haga falta, variantes, remisiones y fuente o informante. No todo es obligatorio, pero el orden sí es fijo. El ejemplo se escribe en cursiva o entre comillas según la guía, y se distingue de la definición.
+Antes de ordenar, anota lo que no se puede mover: el vivero solo el segundo día por la tarde, la niña por la mañana y hasta cierta hora, la casa disponible los tres días, un intérprete que no puede el tercer día. Esas son las piedras. El resto se acomoda alrededor.
 
-### Definir sin circularidad
+Hay que verificar cada condición por escrito. Un «sí» por teléfono para el vivero no basta.
 
-Una definición **circular** usa la palabra definida, o dos entradas se definen una por otra. «La cabezada es una cabezada» no informa. Un esquema clásico y útil es el **género próximo y diferencia específica**: se nombra la clase inmediata a la que pertenece la cosa y lo que la distingue. «Cabezada: cinta o cordón bordado que se coloca en los extremos del lomo, por dentro, para reforzarlo y rematarlo».
+### Construir el plan
 
-Usa palabras más conocidas que la definida, o definidas en la propia obra. Si un término de la definición es del oficio, asegúrate de que tenga entrada y remisión. Verifica con un ejemplo: ¿la definición incluye todos los casos que debe y excluye los que no? «Lomo: parte del libro» incluye también la cubierta, así que es demasiado amplia.
+Un plan por días incluye: hora de llamado, preparación, cada escena con su duración estimada, comidas, pausas, traslados, hora prevista de cierre y margen.
 
-### Definiciones y explicaciones
+La estimación de duración depende del número de planos, los cambios de luz, la complejidad de la acción y la experiencia del equipo. No hay cifra universal. Pide al director y a fotografía su estimación, compárala con la tuya y registra después la real.
 
-Una definición responde qué es. La explicación técnica, cómo se hace o por qué. Mezclarlas alarga y confunde. La definición va primero y breve; la explicación, si aporta, en una nota separada. La historia va al final o en apéndice. El lector que consulta deprisa debe tener la respuesta en la primera línea.
+Un plan para *El injerto*:
 
-### Sentidos múltiples
+| Día | Franja | Trabajo | Condición |
+| --- | --- | --- | --- |
+| 1 | Mañana | Escenas 3 y 4 (niña y abuelo, patio) | Niña dentro de su horario |
+| 1 | Tarde | Escena 2 (abuelo solo, cocina) | Luz lateral |
+| 2 | Mañana | Escenas 1 y 5 (Amelia, casa) | |
+| 2 | Tarde | Escena 6 (vivero) | Espacio prestado |
+| 3 | Mañana | Escenas 7 y 8 (casa) | |
+| 3 | Tarde | Margen y recuperación | |
 
-Una palabra puede tener varios sentidos. Se numeran, con un criterio de orden declarado: del más usado en el oficio al menos, del general al específico o por origen. No crees un sentido por cada contexto: agrupa usos que significan lo mismo. La prueba es sustituir la definición en los ejemplos.
+La tarde del tercer día no se llena a propósito. Es donde caerá lo que falló.
 
-### Etiquetas de uso
+### El cierre del día y los descansos
 
-Las etiquetas informan restricciones: región, registro, técnica, época. «Arcaico», «rioplatense», «en talleres tradicionales». Deben estar definidas en las preliminares y aplicarse con evidencia. Una etiqueta puesta por impresión de una sola persona puede marcar como incorrecto lo que es común en otro lugar. Las etiquetas valorativas merecen especial cuidado: cuando una palabra es ofensiva, decirlo informa y protege.
+La duración de la jornada, los descansos, las horas extraordinarias, el trabajo nocturno y el de menores están regulados en muchas jurisdicciones por ley o convenio, y las exigencias cambian por país. Consulta las que correspondan y planifica con ellas como mínimo, no como máximo. No se trabaja hasta que el plan alcance; se ajusta el plan para que la gente no trabaje sin límite. Esto no es asesoría legal.
 
-### Descriptivo y prescriptivo
+Con menores hay requisitos específicos de autorización, horario, escolaridad y acompañamiento. Averígualos antes de fijar el reparto y ten una persona adulta a cargo presente y dedicada. La niña no es un accesorio del plan.
 
-![Comparación entre una entrada descriptiva, que registra el uso, y una prescriptiva, que recomienda una forma](../../../assets/diagramas/clases/47-13-3.svg)
+### La hoja de llamado
 
-La figura distingue registrar de recomendar. Lo que se ve es que una obra puede hacer ambas cosas y debe decirlo. La conclusión es que el lector necesita saber si «se usa» o «se recomienda». La comparación deja de ser tajante en obras de referencia normativas, que describen usos para luego recomendar; entonces las dos voces se distinguen con fórmulas estables como «también se dice» y «se prefiere».
+La **hoja de llamado** es el documento del día: fecha, direcciones exactas y cómo llegar, hora de llamado de cada persona, escenas del día con su orden, lo que cada área debe traer, contactos, hospital o centro de urgencia más cercano, previsión de clima, comidas, permisos y observaciones de seguridad. Debe caber en una o dos páginas y enviarse con tiempo suficiente.
 
-### Los ejemplos
+Los datos personales, teléfonos o direcciones, se comparten solo con quien los necesita. No publiques la hoja en redes.
 
-Un ejemplo muestra el término en contexto y confirma el sentido. Puede venir de un texto real, con fuente y respeto de los derechos, o ser construido y señalado. «La *cabezada* asoma apenas por el lomo de los tomos encuadernados en piel». Un ejemplo que repite la definición no añade nada. Evita ejemplos con estereotipos.
+![Ciclo de cuatro pasos durante el rodaje: preparar el día, ejecutar, comparar con lo previsto y ajustar los días siguientes](../../../assets/diagramas/clases/47-13-3.svg)
 
-### Remisiones
+El ciclo muestra el control diario: preparar, rodar, comparar y ajustar. Sostiene que el plan es un documento vivo que se corrige con datos reales. Deja de valer si cada ajuste se hace sin avisar: una versión sin fecha, en manos de unos sí y de otros no, desordena más que no tener plan.
 
-Una remisión conecta: «véase», «compárese», «sinónimo», «parte de». Cada una significa algo distinto y se define. Dos reglas: toda remisión apunta a una entrada que existe, y si A dice que B es lo contrario, B no contradice a A. Gestiona las remisiones como datos, como las concordancias jurídicas, y compruébalas automáticamente.
+### Cómo se lee un guion para producir
 
-### Guía de estilo de la obra
+La primera lectura es como público: qué historia es y qué momentos no se pueden perder. La segunda, como quien tiene que conseguirlo todo. Conviene hacerla con la dirección, porque una frase ambigua puede ser cara o barata según cómo se resuelva. «La niña corre por el patio» puede ser un plano de tres segundos o una persecución que exige suelo despejado, un adulto junto a cada extremo y repeticiones que fatiguen a una menor.
 
-Es el documento que hace posible que seis personas escriban como una: criterio de inclusión, forma de lema, orden de campos, puntuación, abreviaturas, etiquetas, tipos de remisión, cómo citar fuentes y cómo tratar nombres propios. Incluye ejemplos correctos e incorrectos. Se actualiza cuando aparece un caso nuevo y se registra el cambio. La de tu obra se relaciona con lo aprendido en Uso de la hoja de estilo editorial.
+Marca también lo que no está escrito pero se sigue de ello: si llueve en la escena 3, la 4, que ocurre después, debe tener el suelo mojado. Si Amelia se ensucia las manos, alguien tendrá que limpiarlas antes de la escena anterior en el orden de rodaje. Estas dependencias se anotan en el desglose y son las que más se olvidan.
 
-### Fuentes y autoridad
+### Estimar duraciones sin engañarse
 
-Cada definición debería poder justificarse: diccionarios generales, obras técnicas, textos del oficio, testimonios de practicantes. Cita con respeto a derechos: no copies definiciones ajenas; redacta las propias y menciona las fuentes consultadas. El Diccionario de la lengua española de la Real Academia y sus Academias es una referencia para la lengua general, no necesariamente para los sentidos del taller.
+Para estimar una escena suma sus partes: preparar la posición de cámara y la luz, ensayar, rodar las tomas de cada plano, mover equipo entre emplazamientos y resolver imprevistos pequeños. Pregunta a cada área por su tiempo y no lo adivines. Con una niña, añade pausas; con un efecto, ensayos; con una planta viva, reposición de agua.
 
-### El recorrido de una entrada
+Si no tienes experiencia, haz una prueba: rueda una escena parecida con el equipo y el espacio y mide. Aunque sea con un teléfono, te dirá cuánto lleva mover una silla y cuánto cambiar de lado. Una estimación con datos propios, aunque pequeños, vale más que una cifra leída en otra parte.
 
-![Secuencia de seis pasos para redactar una entrada: decidir inclusión, reunir ejemplos, delimitar sentidos, definir, revisar coherencia y remitir](../../../assets/diagramas/clases/47-13-2.svg)
+Anota junto a cada tiempo si es cotizado, medido o supuesto. Cuando el plan falle, sabrás qué suposición revisar.
 
-La secuencia muestra que la redacción llega después de decidir y de reunir evidencia. Lo que se ve es que la definición se apoya en usos observados y que la revisión de coherencia es un paso propio, no una lectura de paso. La conclusión es que repartir el trabajo por entradas exige que cada persona siga las mismas etapas, o las diferencias aparecerán al juntar. La figura deja de valer en obras de datos, como un repertorio de fechas, donde el núcleo es la verificación de cada dato más que la definición de sentidos.
+### Horas de luz y clima
 
-Conviene que quien redacta no sea quien revisa la coherencia global. La segunda persona lee muchas entradas seguidas y ve lo que ninguna autora aislada ve: que «herramienta» y «instrumento» se usan como clases distintas sin motivo, que un sentido falta, que dos definiciones se copian.
+En exteriores, la luz es un recurso con horario. Consulta la salida y puesta del sol del día y lugar, y recuerda que el sol bajo cambia rápido y las sombras se mueven. Planifica los planos que deben coincidir en una franja corta y ten algo que rodar si las nubes cambian todo.
 
-### Redactar para una pregunta rápida
+Revisa la previsión la víspera y la mañana misma, con una alternativa bajo techo. Un toldo o una sombra para el equipo no es un lujo en días de calor. La lluvia puede dañar equipo y hacer resbalar; define quién decide suspender.
 
-La primera línea de cada entrada carga el peso. Empieza por el núcleo: la clase de cosa y lo que la distingue. No comiences con «se trata de», «es aquello que» ni con una historia. Evita los paréntesis encadenados y las frases de cinco líneas. Si la explicación técnica exige varios párrafos, crea un apartado claramente separado o una nota, para que la persona que tiene prisa no lo tenga que atravesar.
+### La ayudantía de dirección y el ritmo del set
 
-La extensión de las entradas debe tener un criterio. Si los términos principales tienen entradas largas y los accesorios una línea, está bien; si las longitudes reflejan quién escribió más, está mal. Fija rangos orientativos en la guía y revisa las excepciones.
+La persona que hace ayudantía de dirección, cuando existe, mantiene el plan vivo en el set: avisa la siguiente escena, controla el reloj, coordina silencio y movimientos, y protege las pausas. Da malas noticias pronto: si a las once ya se ve que una escena no cabe, decidir entonces permite recortar con criterio y no a las ocho de la noche.
 
-### Coherencia terminológica dentro de la obra
+Quien dirige y quien produce acuerdan de antemano qué planos se sacrificarían primero, de modo que la decisión no se tome con la presión de ver el reloj.
 
-Los términos que aparecen dentro de las definiciones deben ser los mismos que se usan como lemas. Si la entrada de «guarda» dice «cubierta» y el lemario solo tiene «tapa», el lector no sabrá si son la misma cosa. Construye la lista de términos usados en las definiciones y compárala con el lemario: cada uno es general, y se puede dar por sabido, o especializado, y entonces necesita entrada o una variante que remita.
+### Transporte, comida y lugares de espera
 
-Las clases de cosas, los «géneros próximos», forman un sistema. Si unas herramientas se definen como «utensilio», otras como «instrumento» y otras como «aparato» sin diferencia real, el lector creerá que hay distinciones. Elige un término por clase y justifica las excepciones.
+Lo que no aparece en el guion también cuesta tiempo. Cómo llega cada persona, dónde aparca, dónde se cambia, dónde espera la niña con su acompañante, dónde se come y quién compra el agua. Un equipo sin baño disponible o sin sombra trabaja peor y protesta con razón. Pregunta por alergias y preferencias alimentarias solo lo necesario para la comida y trata esos datos con discreción.
 
-### Las preliminares: cómo usar la obra
+Prevé el regreso: si la jornada termina de noche, quién vuelve cómo y si alguien necesita transporte seguro.
 
-Una página que explique el esquema de una entrada, con una entrada de ejemplo señalada parte por parte, evita que el lector adivine abreviaturas. Lista de abreviaturas y etiquetas, criterio de inclusión, orden alfabético, significado de las marcas de remisión, fecha de cierre y forma de avisar errores. Es la parte que menos se lee y la que más ayuda cuando algo desconcierta; escríbela breve.
+### Equipo y alquileres
 
-### El índice temático
+Cada pieza de equipo tiene un momento de llegada y devolución. Comprueba en la recogida que está completo y funciona, anota daños previos y asigna un responsable. Lleva repuestos de lo barato y crítico, como baterías, tarjetas y cinta. Fijar el plan sin saber cuándo llega la cámara es uno de los fallos que más se repiten en proyectos pequeños.
 
-En un glosario de oficio, el índice por temas permite descubrir lo que no se sabe nombrar. Quien quiere saber qué herramientas hay para coser no conoce los nombres. Agrupa por partes del libro, materiales, herramientas, operaciones. Cada término puede figurar en más de un grupo. El índice se genera de las etiquetas de cada entrada, así que las etiquetas deben ponerse con cuidado desde el principio y no al final.
+### Cambios de guion durante la planificación
 
-### Imágenes en obras de consulta
+Un guion vivo cambia. Numera las versiones y marca las escenas modificadas. Cada cambio se traslada al desglose, al plan y al presupuesto; si no, se descubre el primer día que la escena pide una bicicleta que nadie consiguió. Acuerda una fecha a partir de la cual los cambios se aprueban con su coste.
 
-Una figura de las partes del libro explica en un instante lo que veinte entradas explican a medias. Numera las partes y remite cada número al lema. La imagen necesita la misma verificación que el texto: un rótulo mal colocado enseña un nombre equivocado. Ofrece descripción textual, porque las partes del libro deben poder comprenderse sin ver el dibujo, y asegúrate de que las líneas guía no se crucen.
+### Seguridad como parte del plan
 
-### Gestionar la obra como una base de datos
+Cada día empieza con una breve reunión: dónde está el botiquín, quién sabe usarlo, cómo se sale, dónde se reúne el equipo si hay que evacuar y qué riesgos tiene la jornada, como cables, escaleras o herramientas. Dura cinco minutos y se anota quién asistió. En la casa de *El injerto*, los cables que cruzan el pasillo se fijan y se señalan, y se acuerda que nadie mueve luces calientes sin avisar.
 
-A partir de unas decenas de entradas, un documento corrido se vuelve difícil de mantener. Una hoja de cálculo o una base de datos con campos separados permite filtrar, revisar abreviaturas, detectar entradas sin ejemplo y generar índices. Cada campo tiene reglas de formato. La maqueta se produce desde los datos, y las correcciones se hacen en los datos, nunca solo en la página, porque se perderían en la siguiente generación.
+Cualquier persona puede detener el rodaje si ve algo peligroso, sin necesidad de autorización ni de explicarlo con detalle en el momento. El plan debe poder absorber esa interrupción. Si una producción trata la parada de seguridad como un problema, la gente dejará de usarla, y el primer incidente serio llegará sin aviso. La gestión completa de riesgos y seguros se ve más adelante en esta parte.
 
-Guarda el historial de cambios: quién, qué y por qué. En una obra que se actualiza, saber que una definición cambió y desde cuándo permite responder a quienes la citan.
+### La reunión de producción previa
 
-### Actualizar sin romper
+Una semana antes del rodaje, reúne a quienes tienen responsabilidades y recorre el plan escena por escena en voz alta: quién trae el objeto, quién abre la puerta, a qué hora llega cada persona, dónde se guarda el equipo. Las preguntas que surgen son las que habrían aparecido el primer día, con menos margen. Anota cada tarea con responsable y fecha y revisa la lista dos días antes.
 
-El vocabulario cambia y aparecen términos nuevos. Define disparadores de revisión, como avisos de usuarios, nuevas técnicas o una fecha anual, y el procedimiento para añadir una entrada: verificar el criterio, redactar, revisar coherencia, ajustar remisiones y anotar. Al borrar o fusionar una entrada, deja una remisión desde el lema antiguo, para que quien lo buscaba encuentre el nuevo. La fecha de cierre visible indica hasta cuándo se revisó.
+Pide a alguien que haga de abogado de las dificultades: qué pasa si no llega la cámara, si la niña no puede, si llueve, si el vivero cancela. No hay que resolver todo, sí saber quién decide y cuál es la primera acción.
 
-### Probar una definición
+### Cuando el plan se desvía
 
-Antes de darla por buena, somete cada definición importante a tres pruebas. La de **sustitución**: pon la definición en lugar del término dentro de un ejemplo y comprueba que la frase sigue teniendo sentido, aunque quede larga. La de **inclusión y exclusión**: busca un caso que deba entrar y otro parecido que deba quedar fuera. La de **desconocido**: pide a alguien ajeno al campo que diga con sus palabras qué entendió, o que señale la cosa en una figura. Cada prueba encuentra un tipo de fallo distinto: la primera, errores de categoría gramatical; la segunda, amplitud; la tercera, palabras que solo el especialista entiende.
+Habrá un momento en que el reloj diga que no se llega. La conversación útil tiene tres datos: cuánto falta, qué está comprometido después y qué se puede sacrificar sin perder la historia. Decide con la dirección, comunica a todos y registra. Lo que no conviene es seguir en silencio esperando ganar tiempo, porque al final se descartan planos importantes por azar.
 
-No todas las definiciones merecen las tres. Aplica el esfuerzo a las que sostienen otras, porque si el término «cuadernillo» está mal definido, arrastran el error «costura», «pliego» y todo lo que se define a partir de él.
+Si la desviación se repite en varios días, el problema es la estimación. Recalcula los siguientes con las horas reales y avisa a quien financia si cambia la fecha o el gasto.
 
-### Puntuación y tipografía de la entrada
+### Permisos y locaciones
 
-La tipografía hace el trabajo de guía que el texto no puede hacer. Lema en negrita, categoría en cursiva, ejemplos distinguidos, remisiones con el destino en negrita. Cada recurso tiene una sola función y se usa siempre igual. Si la cursiva marca ejemplos, no la uses también para términos extranjeros sin otra señal. Define además la puntuación: punto tras cada bloque, coma entre variantes, punto y coma entre sentidos. Estas decisiones parecen menores y son las que hacen que la obra se lea de un vistazo.
+Para rodar en un lugar se necesita autorización de quien lo tiene y, en espacios públicos, a menudo permisos de la autoridad local, con plazos propios. Acuerda por escrito horario, áreas, uso de electricidad, ruido, daños, limpieza, seguro y qué se hace si se cancela. Visita antes para ver baños, sombra, agua y lugar para guardar.
 
-En la versión digital las marcas tipográficas deben conservarse como estructura y no solo como aspecto, para que un lector de pantalla distinga lema, definición y ejemplo.
+El vivero, por ejemplo, necesita que el equipo no tape el paso de clientes y que no mueva plantas sin permiso. El plan debe respetarlo.
 
-### Lengua, género y respeto
+### Riesgos y plan B
 
-La forma de las cabeceras y de los ejemplos refleja quién hace las cosas. Un diccionario de oficio donde todos los ejemplos presentan a un «maestro» y a una «ayudante» dice algo que nadie decidió decir. Revisa los ejemplos con esa mirada. Para los nombres de oficios, decide cómo se registran las formas masculina y femenina y aplícalo con regularidad. Cuando un término es despectivo o ha cambiado de sentido, la etiqueta lo informa; eliminarlo puede ocultar la historia, y dejarlo sin aviso puede hacerlo pasar por neutro.
+Anota lo que puede fallar: lluvia en exterior, enfermedad, locación cancelada, equipo que no llega, niña cansada. Para cada uno, una respuesta: escena cubierta que se puede rodar en interior, intérprete alternativo si se previó, orden invertible. La clase Seguros, seguridad y gestión de riesgos en rodaje y escena desarrolla el registro de riesgos.
 
-### Fuentes de uso y memoria de los talleres
+### Comunicación
 
-En un oficio, buena parte del vocabulario no está escrita. La recogida requiere entrevistas: pregunta cómo se llama cada cosa, en qué situación se dice, con qué otras palabras, y pide que señalen. Registra quién informa, su taller, la fecha y el permiso para citar. Cuando dos informantes difieren, no es un problema a resolver sino un dato a registrar. Las grabaciones de voces son datos personales: pide consentimiento, explica el uso y ofrece anonimato.
+Define un canal para cambios y una persona responsable de actualizarlo. Confirma la víspera. En el set, anuncia las prioridades del día y el horario de comida. Un equipo que sabe lo que viene rinde mejor que uno al que se le sorprende.
 
-Atribuye a quienes aportan el vocabulario. Un glosario de artesanos hecho sin su participación y sin reconocimiento toma lo que no le pertenece, aunque las palabras sean de todos.
+### Trabajar con menores: más que un horario
 
-### Extensión del proyecto y ritmo de trabajo
+Cuando hay una niña en el reparto, la planificación gira a su alrededor. Antes de confirmar el rodaje, comprueba qué autorizaciones exige la ley local, quién firma, si se requiere presencia de un adulto responsable, qué horario máximo admite, cómo afecta a la escuela y si hay condiciones especiales sobre las escenas. Guarda esos documentos con la documentación del rodaje y muéstrale a la familia la hoja de llamado con suficiente antelación.
 
-Antes de escribir, calcula. Trescientas entradas a unos minutos de redacción, más revisión, comprobación de remisiones e imágenes, son muchas semanas de varias personas. Haz un lote piloto de veinte, mide cuánto tarda cada etapa y ajusta el alcance. Es preferible una obra de doscientas entradas revisadas a una de quinientas sin coherencia. Acuerda quién decide cuando el equipo no se pone de acuerdo, o las discusiones se repetirán cada semana.
+En el set, explica a la niña con palabras sencillas qué va a ocurrir, dale pausas reales, agua y comida, y un lugar tranquilo. Nadie debe quedarse a solas con ella sin el consentimiento y las condiciones acordadas. Si está cansada o asustada, se detiene, aunque falte un plano. Planifica de modo que el último plano de la niña no sea el más difícil del día.
 
-### Contraejemplo de glosario que parece completo
+Ten un plan alternativo para su ausencia: qué otras escenas se pueden rodar si enferma. Y revisa con la familia cómo se usará su imagen después.
 
-Un glosario ficticio ofrece quinientas entradas en letra apretada. Impresiona por volumen. Pero muchas definiciones son sinónimos en cadena, algunas remiten a términos ausentes, los ejemplos repiten la definición y la mitad de las entradas describen herramientas que nadie usa ya, sin decirlo. El lector que busca una operación concreta no la encuentra porque está nombrada de una forma que solo el autor emplea. La cantidad no compensa la falta de criterio. Una obra pequeña, coherente y probada resuelve más dudas que una enorme que obliga a desconfiar.
+### Animales, plantas, vehículos y efectos
 
-### Siglas, plurales y expresiones
+Cualquier elemento vivo o peligroso cambia el calendario. Los animales requieren responsables propios, descansos y a veces permisos; un vehículo en marcha exige personas que controlen el tráfico y autorización; fuego, agua, humo o armas de utilería requieren especialistas y protocolos. Ninguno se improvisa porque quede tiempo libre.
 
-Decide cómo se ordenan las siglas, si la entrada principal es la sigla o la expresión completa, y crea la remisión desde la otra. Las expresiones de varias palabras, como «costura a la greca», plantean dónde se ponen: bajo «costura» o bajo su primera palabra significativa. No hay respuesta única; sí una regla declarada. Los plurales con sentido propio, como ciertos nombres de materiales, pueden requerir entrada aparte. Anota cada decisión en la guía con un ejemplo, y revisa que no se cree una tercera forma al año siguiente.
+Para *El injerto*, los rosales necesitan sombra entre tomas y la navaja debe ser de utilería sin filo, guardada por una persona concreta que la entrega y la recoge. La niña nunca la manipula sin supervisión. Estas indicaciones se escriben en el desglose y en la hoja de llamado, no se confían a la memoria.
 
-### Derechos de las definiciones
+### Presupuesto de tiempo por escena
 
-Redactar definiciones a partir de otras obras exige cuidado. Los hechos no son propiedad de nadie, pero la forma concreta de una definición puede estar protegida, y copiar un lemario completo con su selección puede vulnerar derechos sobre la compilación según la ley aplicable. Lee varias fuentes, comprende la cosa, cierra las fuentes y redacta. Después compara para detectar coincidencias involuntarias. Guarda la lista de obras consultadas y menciona las que sirvieron de base. Esto no es asesoría legal.
+Una forma de comprobar si el plan es creíble es sumar. Si una mañana tiene cuatro horas útiles, resta preparación inicial, pausas y traslado interno, y compara el resto con la suma de estimaciones. Cuando la suma supere lo disponible, no hay truco: o menos planos, o menos escenas, o más días.
 
-### Revisar el conjunto, no solo las entradas
+| Concepto | Ejemplo ficticio |
+| --- | --- |
+| Franja disponible | 4 horas |
+| Preparación inicial | 45 minutos |
+| Pausa | 15 minutos |
+| Resto para planos | 3 horas |
+| Escenas previstas | 2 escenas, 7 planos estimados en 3 horas y media |
 
-Cuando todas las entradas existen, hace falta una lectura transversal. Ordena por campos y mira columnas: todas las categorías gramaticales juntas, todos los ejemplos, todas las etiquetas. Las irregularidades saltan a la vista, como una categoría escrita de dos formas o un grupo entero sin ejemplos. Busca además las definiciones que empiezan igual, porque pueden esconder un copiar y pegar, y las entradas cuyo lema aparece dentro de su propia definición. Son controles sencillos que una máquina puede hacer y que conviene ejecutar antes de cada entrega.
+El ejemplo muestra una mañana que no cabe. La diferencia de media hora se resuelve antes de salir de casa, quitando un plano de detalle o llevándolo al margen del tercer día. Las cifras son ficticias para enseñar el método, no una guía de cuánto tarda rodar.
 
-Otra pasada útil es la de los pares: sinónimos, antónimos y partes de un todo. Si A es parte de B, B debe mencionarlo o al menos no negarlo. Si dos términos se presentan como sinónimos, sus definiciones no pueden decir cosas distintas; si difieren en algo, no son sinónimos plenos y conviene explicarlo.
+### Contratos y pagos en el calendario
 
-### El formato de la obra
+Las fechas de pago, las firmas y los seguros son hitos tan reales como las escenas. Si el vivero exige un acuerdo firmado y un seguro antes de prestar el espacio, eso entra en el plan con una fecha límite. Si un proveedor cobra por adelantado, el dinero debe estar disponible. La dirección de producción coordina con quien lleve las finanzas para que nada quede pendiente la mañana del rodaje.
 
-El tamaño del libro, el número de columnas, el cuerpo de letra y las cabeceras de página con el primer y último lema de cada página afectan la consulta. Las cornisas son imprescindibles: permiten encontrar una palabra hojeando. Dos columnas estrechas suelen leerse mejor que una línea larga, pero no si el cuerpo es diminuto. Prueba una página compuesta con entradas reales, largas y cortas mezcladas, antes de fijar el diseño, y comprueba que una entrada no quede partida de modo que la definición empiece en una página y siga en la otra sin señal.
+### Qué hacer cuando no todo cabe
 
-### Versiones y ediciones
+Ordena las escenas por lo que la historia no puede perder. Para cada una, identifica el plano mínimo que la cuenta. Si el tiempo se acaba, se rueda ese plano primero y se añaden los demás si queda tiempo. Habla con la dirección de qué se puede resumir con sonido o fuera de cuadro. Y si el recorte cambia el sentido, mejor planear un día adicional y buscar el dinero que terminar una película que no se entiende.
 
-Cada edición declara lo que cambió respecto de la anterior: entradas nuevas, modificadas y retiradas. Quien cita una definición necesita saber cuál. En digital, un identificador estable por entrada permite enlazarla aunque cambie de orden, y la fecha de la versión se muestra con la entrada.
+### Un canal y una sola versión
 
-### Atender a quien consulta desde otra lengua o nivel
+Los mensajes sueltos en grupos de conversación producen errores: alguien recibe la hora vieja. Envía los cambios por un canal acordado, con el documento actualizado adjunto y un número de versión, y pide confirmación a quienes deban actuar. Guarda las versiones anteriores para saber qué se comunicó y cuándo.
 
-No todas las personas que consultan dominan el español de la obra o el vocabulario del oficio. Un aprendiz extranjero puede necesitar la forma en su lengua como remisión o una figura que sustituya la palabra que falta. Un lector curioso puede querer una explicación más sencilla. Decide a quién sirve la obra antes de añadir traducciones, porque cada lengua multiplica el trabajo de verificación. Si ofreces equivalencias, haz que las confirme un practicante que hable esa lengua, ya que las traducciones literales de términos técnicos suelen ser falsas: dos palabras que se parecen pueden nombrar cosas distintas.
+### Gastos ligados al plan
 
-### Cómo saber si la obra ya está lista
+Cada día tiene costes: comida, transporte, alquileres, honorarios. Acortar el plan reduce algunos y puede aumentar otros, como jornadas más largas que se pagan más. El presupuesto se conecta con el plan en Presupuestos audiovisuales y escénicos.
 
-Define criterios de cierre comprobables: todas las entradas con los campos obligatorios, cero remisiones rotas, cero lemas sin definición, etiquetas definidas, muestra de definiciones probadas y al menos una tanda de tareas de consulta superada. Sin criterios, un diccionario nunca termina, porque siempre hay un término más. La fecha de cierre pone límite, y las palabras que lleguen después quedan anotadas para la siguiente edición.
+### Plan de rodaje y producciones escénicas
 
-### Enciclopedias y repertorios: cuando el dato es el centro
+La lógica del desglose sirve también para una función o una grabación de teatro. Allí las condiciones fijas son las horas de sala, el montaje técnico y el desmontaje, y lo que se agrupa son los cambios de escenografía y las señales. Una gira añade transporte y alojamiento. La clase Producción de teatro: sala, gira y público lo trata con detalle; aquí conviene notar que el método es el mismo: escribir lo que se necesita, lo que no se puede mover, el orden y el margen.
 
-En una enciclopedia la entrada explica y en un repertorio enumera datos, como las ediciones de una obra o las fechas de una trayectoria. Cambia el riesgo: un año equivocado se copia como hecho. Cada dato necesita fuente, y las discrepancias se anotan en lugar de resolverse por intuición. Las biografías de personas vivas requieren cuidado adicional con la intimidad y con lo que no esté contrastado. Un esquema fijo, como nombre, fechas, lugar, aportación y obras, permite comparar y también delata las entradas en las que falta algo. Cuando un campo se desconoce, se escribe que se desconoce; dejarlo en blanco parece un olvido y lleva a que alguien lo rellene de memoria.
+En audio, el plan agrupa a las voces por disponibilidad y por fatiga: las escenas de gritos o llanto al final del día de cada persona, las de narración larga en bloques con descansos.
 
-### Las entradas de nombres propios
+### El coste de cambiar tarde
 
-Los nombres de personas y lugares plantean reglas propias: se ordenan por apellido o por nombre según el uso de cada tradición, y los apellidos compuestos o con partículas no se ordenan igual en todas las lenguas. Decide la regla, ponla en las preliminares y crea remisiones desde las formas alternativas.
+Un cambio decidido con un mes de antelación cuesta reordenar una tabla; el mismo cambio el día anterior cuesta llamadas, traslados y quizá pagos comprometidos. Por eso conviene fijar puntos de no retorno: una fecha para cerrar locaciones, otra para el reparto, otra para el guion. Después de esas fechas, cualquier cambio se propone con su efecto en tiempo y dinero y alguien con autoridad lo aprueba.
 
-### Avisar errores y responder
+No es rigidez: es honestidad sobre lo que cuesta. Permite decir que sí a una buena idea sabiendo qué se deja de hacer a cambio.
 
-Ninguna obra de consulta queda libre de fallos. Una obra de consulta invita a que la corrijan. Ofrece un canal visible, pide que el aviso indique la entrada y la fuente en que se apoya, y responde aunque sea para decir que se revisará. Registra los avisos recibidos, la decisión y la fecha. Quien descubre que su corrección se atendió vuelve a ayudar, y la obra mejora con ojos que el equipo no tiene.
+### Lecciones para la siguiente producción
 
-### Cuando la obra es de muchas manos
+Al cerrar, pregunta a cada área qué habría querido saber antes. Las respuestas suelen repetirse: llegada de la comida, acceso a la locación, quién tenía las llaves. Convierte cada una en una línea de la plantilla de desglose o de la hoja de llamado. Así el método mejora con datos propios y deja de depender de que alguien recuerde la anécdota.
 
-Con varios autores, establece un periodo de prueba: cada persona redacta tres entradas, se comparan y se ajusta la guía antes de escribir las demás. Es mucho más barato descubrir en tres entradas que alguien pone la historia primero que hacerlo en sesenta. Celebra reuniones breves para resolver casos dudosos y registra las decisiones con ejemplos en la guía. Atribuye las contribuciones según lo acordado.
+### Un plan que otra persona pueda ejecutar
+
+La prueba de un buen plan es que alguien que no lo escribió pueda dirigir el día si quien lo hizo no puede asistir. Para eso deben estar a la vista las condiciones fijas, los contactos, las decisiones de recorte y el lugar donde se guardan los permisos. Nombra una persona suplente antes del rodaje y dale acceso a los documentos. Depender de la memoria de una sola es un riesgo que no aparece en ningún presupuesto y que puede detener toda la jornada.
+
+### Un plan para quien mira desde fuera
+
+Marcela envía a quien financia una versión resumida del plan: días, locaciones sin direcciones privadas, hitos y principales riesgos. No incluye teléfonos ni datos de la menor. Separar la versión operativa de la informativa evita que información sensible circule más de lo necesario y permite que la otra parte entienda el calendario sin intervenir en la organización diaria.
+
+### Lo que el plan no puede decidir
+
+Un plan ordena recursos, pero no resuelve por sí solo si una escena vale lo que cuesta. Cuando una de ellas consume una jornada entera, devuelve la pregunta a la dirección y a quien escribió: ¿puede contarse desde dentro, con sonido, con un solo objeto? La respuesta puede ser que no, y entonces el plan y el presupuesto deben reconocerlo en lugar de comprimirla hasta que salga mal.
+
+### Preguntas frecuentes sobre planificación
+
+**¿Qué programa uso?** Sirve una hoja de cálculo. Hay programas específicos; el método es el mismo.
+
+**¿Cuántas páginas se ruedan por día?** Depende de la producción. Estima con tu equipo y corrige con datos.
+
+**¿Qué hago si se retrasa el primer día?** Recupera con margen y recorta planos prescindibles antes de alargar la jornada.
+
+**¿Qué hago si alguien del equipo no puede un día?** Revisa qué escenas dependen de esa persona, qué puede cubrir otra con la formación necesaria y cuánto costaría mover el día. Comunícalo antes de decidir y deja constancia.
+
+**¿Es necesario un plan para un corto de una sola jornada?** Sí, aunque quepa en una página. Las jornadas únicas no tienen margen para recuperar y conviene saber el orden, las condiciones fijas y la hora de cierre.
 
 ## Ejemplo guiado
 
-### Caso 1: cinco entradas del oficio
+### Del guion al plan, con un error corregido
 
-Las definiciones son ilustrativas y deberían ser confirmadas por practicantes.
+**Primera versión de Marcela:**
 
-**Antes:** «Cabezada: la cabezada es una cabezada que se pone en la cabeza del libro».
+> «Día 1: escenas 1, 2 y 3. Día 2: escenas 4, 5 y 6. Día 3: escenas 7 y 8. Llamado 8:00 todos.»
 
-**Después:**
+Problemas: rueda en orden de historia, con traslados a la casa y el patio varias veces; el vivero cae el día 2 por casualidad pero por la mañana; la niña aparece toda la jornada; sin comidas ni margen.
 
-> **cabezada** *f.* (Encuadernación) Cordón o cinta, a menudo bordado, que se fija en los extremos del lomo de un libro cosido para reforzarlo y rematarlo. *La cabezada roja asoma sobre los cuadernillos.* Véase **lomo**.
->
-> **cuadernillo** *m.* (Encuadernación) Conjunto de hojas dobladas y encajadas que se cosen juntas. Compárese **pliego**.
->
-> **guarda** *f.* (Encuadernación) Hoja que une el interior del libro con la tapa; una mitad se pega a la tapa y la otra queda libre. Véase **tapa**.
->
-> **lomo** *m.* (Encuadernación) Parte del libro opuesta al corte delantero, donde se unen los cuadernillos o las hojas. Véase **cabezada**.
->
-> **plegadera** *f.* (Encuadernación) Instrumento plano y liso, de hueso u otro material, usado para marcar y asentar dobleces. Véase **pliego**.
+**Segunda versión:** agrupa por las condiciones fijas. La niña entra solo la mañana del primer día. El vivero, la tarde del segundo. Escenas de la casa por zonas. El tercer día tiene margen.
 
-Estela ha reducido la historia de la guarda a una nota aparte y ha fundido las dos entradas de «lomo», conservando la información que se apoyaba en el uso confirmado por dos artesanas. Las entradas de «pliego» y «tapa», remitidas, se añaden al lemario para que no queden rotas.
+**Comprobación con dirección.** Ernesto dice que la escena 3 necesita luz de mañana y la 4 también: caben si no se cambia de lugar de cámara más de cuatro veces. Marcela pide la lista de planos del decupaje y suma estimaciones. Las dos escenas suman más de lo que permite el horario de la niña. Propuesta: rodar primero los planos en que aparece la niña y dejar para el final los detalles del abuelo, que no la necesitan.
 
-### Caso 2: un desacuerdo entre talleres
+**Hoja de llamado del día 1 (extracto):**
 
-Dos talleres llaman de forma distinta a la misma herramienta. Estela no elige en privado. Registra ambos nombres con su región y el número de informantes, escoge como lema el más extendido según el criterio declarado y crea una remisión desde el otro, con etiqueta. Los talleres aceptan la solución porque ninguno desaparece y la regla queda escrita.
+> **Día 1 de 3.** Casa, dirección completa en el documento privado. Llamado equipo 7:30; niña y persona adulta acompañante 8:30, salida 12:00. Comida 13:00. Escenas 3 y 4 (patio), luego 2 (cocina). Traer: rosales, navaja de utilería sin filo, agua. Contacto de urgencia y centro de salud más cercano en la hoja completa. Clima: previsto despejado; si llueve, se adelanta la cocina.
 
-### Caso 3: la prueba de consulta
+**Antes y después:** de «llamado 8:00 todos» a horarios diferenciados. La niña llega con preparación hecha, no espera tres horas.
 
-Estela pide a una aprendiz que encuentre qué es la cinta que se ve arriba del lomo. La aprendiz no conoce «cabezada» y busca «cinta» y «adorno» sin éxito. El índice temático, que agrupaba las partes del libro, la lleva por fin al término. El hallazgo mueve dos decisiones: una entrada «cinta del lomo, véase cabezada» en el lemario, porque así lo llaman quienes empiezan, y una figura con las partes numeradas al principio. Una segunda prueba, con otra persona, resuelve la misma tarea en el primer intento. Con dos personas no se demuestra nada general, pero el cambio responde a un problema observado y queda anotado con su fecha.
+**El día real.** La luz tarda en alcanzar el patio; se rueda primero la cocina, se avisa a la acompañante y la niña llega a las 9:30, dentro de su horario. Al cierre quedan dos planos de detalle del abuelo, que pasan al margen del día 3. Todo registrado.
+
+### La víspera
+
+Marcela confirma por escrito con el vivero, con la casa y con la acompañante. Cambia la hora de llegada de la comida porque el proveedor no puede antes de las 13:15 y lo refleja en la hoja, que vuelve a enviar con un número de versión y una línea que dice qué cambió. Nadie tiene que comparar dos documentos para saberlo. Revisa la previsión y deja preparada la escena de cocina como alternativa, con su luz montada desde la tarde anterior si la casa lo permite.
+
+### El informe de cierre
+
+Al terminar el tercer día escribe qué se filmó, qué quedó fuera, horas reales por escena, dónde acertó y dónde falló la estimación, incidentes y devoluciones pendientes. Entrega a montaje el registro de tomas y a la producción ejecutiva el gasto frente a lo previsto. Ese informe es la base para el siguiente plan y para explicar a quien financia qué ocurrió.
+
+### La escena del vivero, de cerca
+
+La escena 6 tiene una ventana única: el vivero permite rodar de cuatro a siete. Marcela descompone la tarde. Cuarenta minutos para descargar y colocar sin tapar el paso de clientes, veinte para ensayar con la actriz y las plantas, una hora y media para cuatro planos y treinta minutos para recoger. Queda un margen de veinte minutos. Si los clientes obligan a parar, se descartará el plano del cartel del vivero, que no es imprescindible, y se anotará para resolverlo con un sonido.
+
+La misma tarde se necesita que alguien avise al personal del vivero de los momentos de silencio. No se le puede pedir que cierre su negocio; se acuerda antes y por escrito qué se le pedirá, y se agradece con lo pactado.
+
+### Antes de cerrar la hoja
+
+Marcela pide a Ernesto que lea la hoja como si fuera alguien nuevo. Él no encuentra a qué hora llega el equipo de sonido ni quién abre la casa. Se añaden las dos líneas. Luego prueban a llamar al número de contacto de urgencia que figura en la versión privada y confirman que responde. Es un minuto y evita descubrir el error cuando más importa.
+
+Guardan la hoja en el canal acordado y marcan como entregada a quienes confirmaron lectura. Una persona no contesta; la llaman la víspera por la tarde.
+
+### El desglose de la escena 3, completo
+
+Para ver el nivel de detalle, así queda una escena tras la revisión: personajes, la niña y el abuelo; lugar, patio de la casa, exterior día, franja de mañana; utilería, dos rosales en maceta, navaja de utilería sin filo, cordel, regadera; vestuario, camisa de faena y vestido de la niña, con una copia por si se mancha; maquillaje, tierra en las manos; sonido, verja y agua, con tono del patio al final; efectos, ninguno; cuidado, acompañante adulta, agua, sombra, pausa a la hora y horario máximo acordado; permisos, propietaria de la casa. Cada elemento tiene responsable y estado.
 
 ## Práctica
 
-### Taller: cinco entradas y su guía
+### Taller: plan de un cortometraje
 
-**Materiales.** Un campo que conozcas (cocina, jardín, un deporte), papel o editor de texto, al menos una persona practicante a quien preguntar o una fuente documentada.
+**Materiales:** un guion de cuatro a diez páginas (propio o autorizado), hoja de cálculo, calendario y una plantilla de hoja de llamado.
 
-**Tiempo.** Unas tres horas.
+**Tiempo orientativo:** 4 horas.
 
-1. **Público y tarea (15 min).**
-2. **Criterio de inclusión (20 min).** Escribe lo que entra y lo que no.
-3. **Esquema (25 min).** Campos y orden.
-4. **Recoger usos (30 min).** Ejemplos y fuentes.
-5. **Cinco entradas (45 min).** Con remisiones cruzadas.
-6. **Guía de estilo (30 min).** Reglas y contraejemplos.
-7. **Prueba (25 min).** Alguien busca tres respuestas y anota dudas.
+1. **Desglose (60 minutos).** Por escena, con elementos y preguntas.
+2. **Condiciones fijas (20 minutos).** Lista lo que no se puede mover.
+3. **Agrupación (30 minutos).** Por lugar, hora y reparto.
+4. **Plan (60 minutos).** Días, franjas, comidas, margen y estimaciones.
+5. **Riesgos (20 minutos).** Cinco con respuesta.
+6. **Hoja de llamado (30 minutos).** La del primer día.
+7. **Revisión (20 minutos).** Con otra persona que busque huecos.
 
-**Entregables.** `entradas-modelo.md`, `guia-estilo-obra.md` y `prueba-consulta.md`.
+Entregables: `desglose.md`, `plan-rodaje.md` y `hoja-llamado.md`. Usa datos ficticios para teléfonos y direcciones.
 
 ## Ejercicios
 
-### 1. Rompe círculos
+### 1. Desglosa una escena
 
-Reescribe cinco definiciones circulares o vacías.
+Toma una escena con tres personajes y efectos.
 
-**Criterio de aceptación:** ninguna usa el lema ni se cierra en bucle. **Pista:** sigue el género próximo.
+**Criterio de aceptación:** todos los elementos que alguien deba conseguir, incluidos sonido y seguridad.
 
-### 2. Demasiado ancha, demasiado estrecha
+### 2. Reagrupa
 
-Pon a prueba una definición con casos y no casos.
+Te dan ocho escenas en orden de historia y tres locaciones.
 
-**Criterio:** se muestra un caso que excluye mal o incluye mal y la corrección. **Solución comentada:** «silla: mueble para sentarse» incluye también bancos y sofás.
+**Criterio de aceptación:** orden por condiciones fijas, con traslados reducidos y razones.
 
-### 3. Orden de sentidos
+### 3. El imprevisto
 
-Ordena los sentidos de una palabra polisémica con un criterio declarado.
+Cancelan la locación principal la víspera.
 
-**Criterio:** otra persona puede aplicar la regla y obtener el mismo orden. **Pista:** define «más usado» con fuente.
+**Criterio de aceptación:** plan alternativo, a quién avisas y en qué orden.
 
-### 4. Remisiones rotas
+**Solución comentada:** primero seguridad y personas, luego reordenar escenas a otra locación disponible y registrar el cambio.
 
-Revisa veinte entradas de una obra y comprueba sus remisiones.
+### 4. Jornada larga
 
-**Criterio:** lista de destinos inexistentes o contradictorios. **Pista:** haz una tabla de origen y destino.
+El plan exige trabajar catorce horas.
 
-### 5. Añade a la guía
+**Criterio de aceptación:** propuestas para reducirla (planos, días, escenas) y consulta de los límites legales aplicables.
 
-Encuentra un caso que tu guía no resuelve y redacta la regla.
+### 5. Hoja de llamado clara
 
-**Criterio:** la regla se aplica a otros dos casos parecidos sin excepciones. **Pista:** las expresiones de varias palabras suelen producirlos.
+Reescribe una hoja confusa.
+
+**Criterio de aceptación:** alguien que no conoce el proyecto sabe dónde ir, cuándo y a quién llamar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Definición circular | Se define con la propia palabra | Género próximo y diferencia |
-| Entradas desiguales | Sin esquema ni guía | Plantilla obligatoria |
-| Historia antes que significado | Autor entusiasta | Definición primero, nota aparte |
-| Remisiones a la nada | Cambios sin comprobar | Verificación automática |
-| Sesgo de selección | Quién escribió más | Revisar distribución y criterio |
-| Etiquetas arbitrarias | Opinión sin evidencia | Definirlas y documentarlas |
+| Se rueda en orden de historia | Confundir relato con producción | Agrupar por locación y reparto |
+| Jornadas sin fin | Estimaciones optimistas | Márgenes y recorte de planos |
+| Intérpretes esperando horas | Un solo llamado para todos | Llamados escalonados |
+| Menor sin cuidado adulto | No se previó | Acompañante y horario por escrito |
+| Permisos negados en el día | Se confió en un acuerdo verbal | Confirmar por escrito con tiempo |
+| Versiones distintas del plan | Sin fecha ni responsable | Una persona actualiza y avisa |
+| Sin margen | Se llenó todo | Reservar tiempo para recuperar |
 
-El error más dañino es la falta de criterio de inclusión, porque produce una obra que no se puede explicar ni corregir. El más visible, la inconsistencia, que hace dudar de todas las entradas.
+Los más graves afectan a las personas: jornadas excesivas y cuidado insuficiente de menores. El más común es la estimación optimista.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia macroestructura y microestructura?**
+**1. ¿Qué es un desglose?**
 
 <details><summary>Respuesta</summary>
 
-La primera organiza la obra y el orden de entradas; la segunda, la información dentro de cada una.
+La lista, escena por escena, de lo que hay que conseguir y prever.
 
 </details>
 
-**2. ¿Por qué una definición circular no sirve?**
+**2. ¿Por qué no rodar en orden?**
 
 <details><summary>Respuesta</summary>
 
-Porque quien no sabe la palabra no aprende nada: la explicación remite a lo mismo que se pregunta.
+Porque se multiplican traslados y montajes; se agrupa por condiciones, cuidando continuidad.
 
 </details>
 
-**3. ¿Para qué sirve declarar el criterio de inclusión?**
+**3. ¿Qué son las condiciones fijas?**
 
 <details><summary>Respuesta</summary>
 
-Para decidir con coherencia, explicar ausencias y permitir que se discuta y revise.
+Disponibilidades y restricciones que no se pueden mover y alrededor de las cuales se ordena.
 
 </details>
 
-**4. ¿Qué dos comprobaciones debe superar una remisión?**
+**4. ¿Qué incluye una hoja de llamado?**
 
 <details><summary>Respuesta</summary>
 
-Que el destino exista y que la relación anunciada sea coherente con lo que dice esa entrada.
+Fecha, lugares, horarios por persona, escenas, contactos, urgencias, clima, comidas y seguridad.
 
 </details>
 
-**5. ¿Puede una obra describir y prescribir?**
+**5. ¿Para qué el margen?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si distingue con fórmulas estables lo que registra de lo que recomienda.
+Para absorber imprevistos sin sacrificar descanso ni escenas esenciales.
 
 </details>
 
-**6. ¿Cómo tratas un término con nombres distintos en dos regiones?**
+**6. ¿Qué pasa si el plan supera límites de jornada?**
 
 <details><summary>Respuesta</summary>
 
-Con lema según criterio declarado, variante etiquetada y remisión, sin borrar la otra forma.
+Se cambia el plan, no los límites; se consultan la ley y los convenios aplicables.
 
 </details>
 
-**7. ¿Cómo sabes si la obra se puede consultar bien?**
+**7. ¿Qué se registra del día real?**
 
 <details><summary>Respuesta</summary>
 
-Dando tareas de búsqueda a personas del público y observando cuánto tardan y dónde dudan.
+Horas reales, lo que quedó pendiente y la causa, para ajustar.
 
 </details>
 
@@ -395,74 +458,61 @@ Dando tareas de búsqueda a personas del público y observando cuánto tardan y 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Lema | headword | Forma que encabeza una entrada. |
-| Lemario | headword list | Conjunto de lemas de la obra. |
-| Macroestructura | macrostructure | Organización general de una obra de consulta. |
-| Microestructura | microstructure | Orden interno de cada entrada. |
-| Remisión | cross-reference | Envío de una entrada a otra. |
-| Etiqueta de uso | usage label | Marca que indica restricción de uso. |
-| Circularidad | circularity | Definición que se explica con lo que define. |
-| Glosario | glossary | Lista de términos de un campo con sus definiciones. |
+| Dirección de producción | Production management | Organización de recursos del rodaje |
+| Desglose | Script breakdown | Lista de elementos por escena |
+| Plan de rodaje | Shooting schedule | Orden y horarios de las escenas por día |
+| Hoja de llamado | Call sheet | Instrucciones del día de rodaje |
+| Locación | Location | Lugar donde se rueda fuera de estudio |
+| Margen | Buffer | Tiempo reservado para imprevistos |
+| Continuidad | Continuity | Coherencia entre planos rodados en desorden |
+| Llamado | Call time | Hora en que alguien debe presentarse |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `entradas-modelo.md`: cinco entradas con esquema uniforme y guía de estilo.
+El artefacto es el desglose de guion, el plan de rodaje por días y la hoja de llamado.
 
-Lista de verificación:
+**Lista de verificación**
 
-- El criterio de inclusión está escrito.
-- Las cinco entradas siguen el mismo orden de campos.
-- Ninguna definición es circular.
-- Las remisiones apuntan a entradas que existen o se crean.
-- Las etiquetas están definidas.
-- Las fuentes o informantes constan.
-- Hay una prueba de consulta con resultados.
+- Desglose completo con preguntas abiertas.
+- Condiciones fijas escritas y confirmadas o marcadas como supuestos.
+- Plan con descansos, comidas y margen.
+- Menores y personas con necesidades previstas.
+- Hoja de llamado legible con urgencias y contactos.
+- Riesgos con respuesta.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Definiciones | Vagas o circulares | Claras | Probadas con casos y no casos |
-| Coherencia | Entradas desiguales | Esquema uniforme | Guía que cubre casos difíciles |
-| Consulta | Sin prueba | Se encuentra | Se mide con tareas y se corrige |
+| Desglose | Faltan elementos | Completo en lo básico | Incluye riesgos y preguntas |
+| Plan | Orden de historia | Agrupado | Condiciones, márgenes y estimaciones justificadas |
+| Llamado | Vago | Claro | Diferenciado y con seguridad |
+| Seguimiento | Sin registro | Horas reales | Ajustes comunicados y lecciones |
 
 ## Límites
 
-No aprendes lexicografía académica ni gestión de corpus, que tienen métodos propios. Las obras especializadas necesitan expertos del campo. Las definiciones que tocan personas, identidades o grupos exigen sensibilidad y consulta. No copies definiciones protegidas; redacta las tuyas.
+No abarca grandes producciones ni programas específicos de planificación, ni la gestión sindical de cada país. Las normas de trabajo, menores, permisos y seguros cambian; verifica las vigentes en tu lugar. Nada es asesoría legal.
 
-La inteligencia artificial puede producir definiciones fluidas con errores, sentidos inexistentes o ejemplos inventados presentados como citas. No la uses como fuente de uso; verifica cada dato y declara su empleo. En digital, ofrece búsqueda tolerante a tildes y variantes, texto seleccionable y estructura navegable.
-
-### ¿Cuántos ejemplos necesita una entrada?
-
-Los que ayuden a distinguir el sentido. Uno basta en términos claros; dos pueden ser útiles cuando hay una construcción habitual o un matiz. Ejemplos repetidos solo ocupan sitio.
-
-### ¿Qué hago con términos que solo una persona usa?
-
-Regístralos aparte y decide según el criterio. Si la obra describe el vocabulario compartido del oficio, pueden quedar fuera o entrar con una etiqueta que lo diga. No los presentes como de uso general.
-
-### ¿Puedo publicar solo en digital y olvidar el orden alfabético?
-
-La búsqueda reemplaza en parte al orden, pero no la navegación ni las remisiones. Hace falta decidir cómo se descubren términos que la persona no conoce: índices temáticos, entradas relacionadas y categorías.
+Cuida a las personas: descanso, agua, sombra, comida y la posibilidad de decir no a algo inseguro. Planifica accesibilidad para quien integra el equipo. Los datos personales de la hoja de llamado se protegen. Si usas inteligencia artificial para ordenar calendarios, comprueba las restricciones a mano y declara su uso.
 
 ## Fuentes
 
-- Sidney I. Landau, *Dictionaries: The Art and Craft of Lexicography*, Cambridge University Press. Qué respalda: la estructura y la redacción de diccionarios (sugerida, no consultada en esta versión).
-- B. T. Sue Atkins y Michael Rundell, *The Oxford Guide to Practical Lexicography*, Oxford University Press. Qué respalda: planificación, lemario y entrada (sugerida, no consultada en esta versión).
-- Manuel Seco, *Estudios de lexicografía española*. Qué respalda: la definición en lexicografía del español (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: ejemplo de obra con macro y microestructura (sugerida, no consultada en esta versión).
-- ISO 704, *Terminology work. Principles and methods*. Qué respalda: principios de definición terminológica (sugerida, no consultada en esta versión).
+- Eve Light Honthaner, *The Complete Film Production Handbook* — desglose, planificación y hojas de llamado (sugerida, no consultada en esta versión).
+- Ralph S. Singleton, *Film Scheduling* — construcción de planes de rodaje (sugerida, no consultada en esta versión).
+- Organización Internacional del Trabajo, normas internacionales del trabajo — tiempo de trabajo y protección de menores, a contrastar con la ley local (sugerida, no consultada en esta versión).
+- Sidney Lumet, *Making Movies* — producción y calendario desde la dirección (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Semántica, pragmática y registro, en Historia del lenguaje y de la escritura, en Bibliografía, glosario y apéndices y en Metadatos, identificadores y descubribilidad.
+Se vincula con Presupuestos audiovisuales y escénicos y con Seguros, seguridad y gestión de riesgos en rodaje y escena, y parte del guion trabajado en Guion de cortometraje.
 
-El siguiente paso es Edición de libros ilustrados y álbumes. De las entradas uniformes pasas a una obra donde cada doble página es distinta y aun así todo debe conversar.
+La siguiente clase, Producción ejecutiva y financiamiento, pregunta por lo que este plan da por hecho: de dónde sale el dinero que paga cada día.
 
 ---
 
 <div align="center">
 
-**[← Clase 47.12](../../47/12/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.14 →](../../47/14/README.md)**
+**[← Clase 47.12](../../47/12/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.14 →](../../47/14/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

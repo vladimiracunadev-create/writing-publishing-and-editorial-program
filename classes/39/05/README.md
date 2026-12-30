@@ -1,362 +1,382 @@
 <div align="center">
 
-# 📗 Clase 39.05 — Logística y almacenaje
+# 📗 Clase 39.05 — Gestión de presupuestos y control de gestión
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 5 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 5 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.04](../../39/04/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.06 →](../../39/06/README.md)**
+**[← Clase 39.04](../../39/04/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.06 →](../../39/06/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-Hasta aquí el libro se ha movido en diagramas: flechas de la imprenta al distribuidor y de este a las librerías. En Consignación, devolución y descuentos usaste una cifra supuesta de 400 u.m. por cada ejemplar devuelto. En esta clase vas a averiguar de qué está hecha una cifra así, porque mover libros cuesta dinero, tiempo y atención, y esos costos cambian mucho según cómo se agrupen los pedidos.
+En el bloque de la editorial como empresa construiste un presupuesto anual, estudiaste el costo de producir un libro, el flujo de caja y el punto de equilibrio. En este bloque definiste límites de decisión y aprobaste proyectos en un comité. Falta la parte que pone todo en movimiento: seguir lo que se gasta e ingresa, compararlo con lo previsto y actuar a tiempo. Eso es el **control de gestión**.
 
-El caso sigue siendo *Huertos en poco espacio*, de la editorial ficticia Faro Chico: 160 páginas, unos 260 gramos, formato mediano, tirada de 1.000 ejemplares. Tiene que entregar parte de la tirada a un distribuidor, enviar pedidos de un solo libro a compradores de su web y cajas pequeñas a viveros y librerías cercanas. Todas las tarifas y tiempos que verás son inventados para practicar.
+El caso es Puerto Aldaba, editorial inventada con unos veinte títulos al año. En el segundo trimestre la impresión de un ensayo ilustrado cuesta más de lo previsto, una traducción se retrasa al trimestre siguiente, un manual de cocina se vende mejor de lo esperado y los sueldos están como se planeó. Inés Barahona, su gerente, tiene que explicar al directorio qué pasa y qué hará. Todas las cifras son ficticias y sirven solo para razonar.
 
-Vas a producir `costo-logistico.csv` con su explicación: un cálculo de costo logístico por ejemplar para dos tipos de pedido. Conviene tener a mano una balanza de cocina, una regla y, si es posible, las tarifas publicadas de un transportista real de tu país, con la fecha de consulta.
+El artefacto de la clase es `informe-control-trimestral.md`: presupuesto, real, desviaciones explicadas y decisiones tomadas para un trimestre.
+
+Necesitas un presupuesto anual de tu caso, aunque sea simplificado, y una lista de gastos e ingresos reales o inventados de tres meses.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir las operaciones logísticas de un libro y los costos asociados a cada una.
-2. Calcular peso y volumen de un envío, y explicar por qué un transportista puede cobrar por cualquiera de los dos.
-3. Estimar el costo logístico por ejemplar para pedidos de distinto tamaño.
-4. Identificar costos ocultos: almacenaje, seguro, errores, daños y capital inmovilizado.
-5. Fijar condiciones de envío que no destruyan el margen, como mínimos de pedido o cobro al comprador.
-6. Medir y registrar datos logísticos para mejorarlos.
+1. Organizar un presupuesto por título y por área sin contar dos veces el mismo dinero.
+2. Distinguir gasto pagado, gasto devengado y compromiso, y saber por qué importa cada uno.
+3. Calcular desviaciones y descomponerlas en precio, cantidad y calendario.
+4. Diferenciar una desviación puntual de un cambio estructural.
+5. Proponer una reasignación con origen, efecto y aprobación.
+6. Actualizar la previsión sin borrar el presupuesto original.
+7. Redactar un informe breve que permita decidir.
 
 ## Por qué importa
 
-Una pequeña editorial abre una tienda en su web, ofrece envío gratis para animar las ventas y recibe su primer pedido: un libro, a la otra punta del país. El embalaje, la preparación y el transporte suman más que lo que queda después de la impresión y la regalía. La venta, que parecía una buena noticia, pierde dinero. Si el pedido se repite cien veces, la pérdida se repite cien veces.
+Un presupuesto sin seguimiento es una declaración de intenciones. Las editoriales tienen un rasgo que complica el control: el dinero sale mucho antes de que vuelva. Se paga un anticipo, una traducción y una imprenta meses antes de que la librería liquide, y parte de lo enviado puede regresar como devolución. Cuando el problema aparece en la cuenta bancaria, las decisiones que lo causaron se tomaron mucho antes.
 
-El error no estaba en vender un solo libro, sino en no saber cuánto costaba enviarlo. La logística tiene una particularidad: los costos fijos por envío pesan mucho cuando el pedido es pequeño. Entenderlo permite decidir precios de envío, mínimos, puntos de retiro, cajas y calendarios con algo más que intuición.
+El control de gestión no consiste en castigar a quien gastó de más. Consiste en ver pronto, entender la causa y decidir. Una desviación detectada en el mes dos deja opciones; la misma detectada al cerrar el año solo admite explicaciones.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Almacenaje | Los ejemplares ocupan espacio y se deterioran | Determina daños y costos que crecen con el tiempo |
-| Embalaje | Protege y también pesa y cuesta | Un mal embalaje produce devoluciones |
-| Transporte | Se cobra por peso, volumen, distancia y servicio | Cambia el margen según el destino |
-| Agrupación | Varios ejemplares reparten costos fijos | Explica por qué los pedidos pequeños pierden |
-| Registro | Medir permite comparar y corregir | Sin datos no hay mejora |
+| Presupuesto por título | Costos e ingresos atribuidos a cada proyecto | Muestra qué libro se desvía |
+| Presupuesto por área | Gastos de estructura y equipos | Muestra qué cuesta sostener la casa |
+| Compromiso | Gasto ya pactado y aún no pagado | Evita creer que queda dinero libre |
+| Desviación | Diferencia entre previsto y real | Abre una pregunta, no una culpa |
+| Reasignación | Mover recursos con aprobación | Ajusta sin perder control |
+| Previsión | Estimación actualizada del cierre | Permite actuar antes |
 
 ## La idea, paso a paso
 
-### Qué incluye la logística
+### Presupuesto, real y previsión
 
-Llamamos **logística** al conjunto de operaciones que hacen que el producto esté donde debe, en el estado correcto y en el momento acordado. En un libro impreso incluye recibir la tirada, guardarla, preparar pedidos, embalar, transportar, entregar, gestionar incidencias y recibir lo que vuelve. Parece simple y lo es en cada paso, pero la suma de pasos pequeños es donde se pierden tiempo y dinero.
+El **presupuesto** es el plan en cifras que se aprobó para un periodo. Lo **real** es lo que ocurrió. La **previsión** actualizada es lo que ahora esperas que ocurra al cerrar el año, a la luz de lo que ya pasó. Son tres columnas distintas y conviene que sigan siendo distintas.
 
-Todas estas operaciones pueden hacerse en casa, subcontratarse a un operador logístico, o dejarse a un distribuidor. La elección no cambia los pasos; cambia quién los ejecuta, qué se cobra y qué información recibes.
+El error típico es corregir el presupuesto para que coincida con lo real. Entonces las desviaciones desaparecen y con ellas la memoria de lo que se esperaba. El presupuesto aprobado se conserva; la previsión cambia. Si el directorio aprueba un presupuesto nuevo a mitad de año, se guarda como versión 2 y se dice por qué.
 
-### La recepción
+### Dos vistas: por título y por área
 
-Cuando la imprenta entrega, el primer gesto es **recibir**: contar cajas, comparar con el documento de entrega, abrir algunas al azar, mirar cubiertas, pliegos y lomo, y anotar cualquier daño antes de firmar, si es posible. Un reclamo presentado semanas después cuesta mucho más que una nota en la recepción. El registro del **lote**, con fecha, cantidad e identificación de la tirada, permitirá saber más tarde qué ejemplares salieron de cuál, algo que se retoma en Trazabilidad y sostenibilidad logística.
+Por **título**: anticipo, traducción, edición externa, corrección, diseño, ilustración, permisos, impresión, promoción específica e ingresos de ese libro. Por **área**: sueldos, alquiler, programas, seguros, viajes, ferias, promoción general.
 
-Para *Huertos*, si las cajas traen 40 ejemplares, la tirada de 1.000 son 25 cajas de algo más de 10 kilos cada una: 260 gramos por 40 son 10,4 kilos, más el cartón. No es un volumen enorme, pero tampoco es poco: hay que tener dónde ponerlas y alguien que pueda levantarlas sin lesionarse. Si pides las cajas a la imprenta, especifica cuántos ejemplares y qué peso máximo admiten.
+Las dos vistas deben sumar el mismo dinero, sin duplicarlo ni perderlo. Si un corrector en plantilla trabaja en un libro, su sueldo ya está en el área; no lo sumes otra vez en el título salvo que uses un reparto declarado y lo restes en la otra vista. Para decidir sobre un libro, lo más útil suele ser mirar sus costos directos y su margen de contribución, y dejar los gastos generales aparte.
 
-### El almacenaje
+Define centros de costo con nombres que cualquiera entienda. «Varios» es el cajón donde se pierde el control; si crece, conviene partirlo.
 
-Guardar libros parece no costar nada si caben en un cuarto de la casa. Cuesta, aunque no se facture: ocupan un espacio que tiene alquiler, se dañan con la humedad, la luz y los golpes, atraen insectos, y obligan a contar. En una bodega contratada el costo aparece como cargo por metro, por pallet o por unidad de espacio, y suele haber cargos por entrada y salida.
+### Pagado, devengado y comprometido
 
-Las condiciones importan. El papel absorbe humedad y se deforma; el calor y la luz alteran cubiertas. No apoyes cajas directamente en el piso, no las apiles más allá de lo que resista el cartón, y aleja de ventanas y tuberías. Ordena por título y edición y marca las cajas abiertas.
+Tres momentos de un mismo gasto. Está **comprometido** cuando se firma un contrato o se envía una orden: el dinero ya no está libre aunque siga en la cuenta. Está **devengado** cuando se recibe el bien o servicio y nace la obligación de pago. Está **pagado** cuando el dinero sale.
 
-**El tiempo multiplica.** Supón que Faro Chico paga 30.000 u.m. al mes por un espacio donde caben sus 1.000 ejemplares. Si el promedio almacenado durante el año es de 500, el costo anual de 360.000 equivale a 720 u.m. por ejemplar medio guardado. Guardar un libro tres años puede costar más que imprimirlo. Este razonamiento vuelve en Gestión de stock y reimpresiones.
+Ejemplo ficticio: en abril se encarga una traducción por nueve mil, con un tercio al firmar. Se pagan tres mil, quedan seis mil comprometidos. Si el informe muestra solo lo pagado, parece que sobran recursos que ya están gastados de hecho. Muchas sorpresas de fin de año nacen ahí.
 
-### La preparación del pedido
+Las reglas contables para reconocer gastos e ingresos dependen de la normativa de cada país y de quién lleve la contabilidad. El control de gestión puede usar vistas más simples, pero debe decir qué base usa y conciliarla con la contabilidad formal. No es asesoría contable ni tributaria.
 
-**Preparar** es localizar el título, contar, comprobar que la edición sea la correcta y juntar lo que corresponde al destinatario. Para pedidos pequeños, el tiempo por ejemplar es alto: imprimir la etiqueta, buscar la caja, pegar, anotar. Si tardas seis minutos en un pedido de un libro y veinte en uno de veinte libros, el segundo consume un minuto por ejemplar y el primero seis.
+### Armar el presupuesto para poder controlarlo
 
-El tiempo de una persona tiene costo aunque sea tu propia hora. Elige un valor y úsalo con coherencia. En este ejercicio supondremos 6.000 u.m. por hora, es decir, 100 por minuto.
+Un presupuesto difícil de seguir suele haber nacido así. Si las partidas son demasiado grandes, como «producción: 90.000», no podrás saber qué se desvió. Si son demasiado finas, nadie las cargará bien. El nivel útil es el que permite una decisión: por título, las cinco o seis partidas que alguien puede cambiar; por área, los conceptos que tienen un responsable.
 
-### El embalaje
+Escribe los **supuestos** al lado de las cifras. Tirada prevista, precio por ejemplar, páginas, tipo de papel, tarifa por palabra de la traducción, mes en que se espera cada factura, porcentaje de devolución. Sin supuestos, una desviación solo dice que algo fue distinto; con ellos, dice qué fue distinto. Si la imprenta cotizó con 224 páginas y el libro salió con 256, la explicación ya está medio hecha.
 
-El **embalaje** tiene tres tareas: proteger de golpes y humedad, identificar el envío y no desperdiciar material ni peso. Un libro que llega con las esquinas dobladas genera una devolución o una queja, y el costo total de reemplazarlo suele superar lo que habría costado protegerlo. Un sobre acolchado o una caja ajustada con un cartón rígido suelen bastar para un ejemplar; para varios, una caja sin huecos, porque los libros que bailan dentro se golpean entre sí.
+Reparte el presupuesto en el calendario. Una cifra anual no avisa de nada en marzo. Cada partida debe tener el mes en que se compromete y el mes en que se paga. Ese reparto alimenta la previsión de caja y evita que el informe trimestral compare un cuarto del año con un gasto que, por naturaleza, ocurre casi entero antes de una campaña.
 
-El exceso también cuesta. Una caja grande para un libro pequeño paga volumen, material y relleno. La elección correcta se puede probar: dejar caer desde poca altura un paquete con un ejemplar de prueba y mirar las esquinas es una comprobación barata y reveladora.
+Decide también quién puede gastar contra cada partida. Un responsable por línea, con un límite, evita que dos personas encarguen lo mismo o que ambas crean que la otra controla el saldo.
 
-### Peso y volumen
+### El lado de los ingresos
 
-Muchos transportistas calculan el precio por el **peso real** o por el **peso volumétrico**, y cobran el mayor. El peso volumétrico se obtiene multiplicando largo, ancho y alto de la caja y dividiendo por un factor que cada empresa publica. La idea es sencilla: una caja liviana y grande ocupa espacio en el vehículo que también hay que pagar.
+Los ingresos se controlan con igual cuidado y con más cautela. Lo enviado a distribuidoras no es cobro, ni siquiera venta final. Las devoluciones pueden llegar meses después y las liquidaciones tienen su propio ritmo. Separa envíos, ventas liquidadas y dinero cobrado, y estima devoluciones con base en tu historia.
 
-**Ejemplo.** Una caja de 40 por 30 por 25 centímetros tiene 30.000 centímetros cúbicos. Con un factor hipotético de 5.000, su peso volumétrico es 6 kilos. Si el contenido pesa 3 kilos, se cobrará por 6. Con los libros, que son densos, suele ganar el peso real, pero un embalaje holgado puede invertirlo. Antes de elegir cajas, pregunta a tu transportista cómo calcula.
+En un canal de suscripción o en venta digital, la forma de pago puede variar y cambiar de condiciones. Verifica los términos vigentes antes de prever ingresos sobre ellos.
 
-### El transporte
+### El presupuesto de un libro que aún no existe
 
-El precio depende de la distancia, el peso tarifable, la urgencia, el tipo de entrega, el seguro y a veces de zonas remotas. Puede haber recargos por combustible, por intento fallido o por devolución al remitente. La tarifa publicada puede diferir de la que obtienes con un contrato. Pide cotización por escrito y anota su fecha de validez.
+Muchos títulos entran en el plan después de aprobado el presupuesto, o se aprueban con la información escasa de una propuesta. Trátalos como estimaciones con rango. Anota una cifra prudente y una favorable, y revisa en los hitos: cuando llega el manuscrito se conoce la extensión; cuando está maquetado, las páginas; cuando hay cotizaciones, el costo de imprenta.
 
-Los transportistas ofrecen distintos niveles: entrega a domicilio, retiro en sucursal, puntos de recogida, entrega programada. El retiro en un punto puede ser más barato y evitar intentos fallidos. Para viveros cercanos, a veces una ruta semanal en persona cuesta menos que cinco envíos, pero hay que contar el tiempo y el traslado.
+Un libro puede salir del presupuesto de un año y entrar en el siguiente. Si la autora entrega tres meses tarde, parte del gasto y casi todo el ingreso se desplazan. La previsión debe reflejarlo en ambos años, y la gerencia debe preguntarse qué pasa con el equipo y la imprenta que estaban reservados. Las horas libres no se guardan para después.
 
-![Secuencia de seis operaciones logísticas desde la recepción de la tirada en bodega hasta la confirmación de entrega al destinatario](../../../assets/diagramas/clases/39-05-1.svg)
+Cuando un proyecto se cancela, separa lo ya gastado de lo que todavía se puede evitar. Lo gastado no justifica seguir. La pregunta correcta es si, desde hoy, lo que falta invertir tiene sentido frente a lo que se espera recibir, y qué obligaciones con la autora y los colaboradores siguen vigentes.
 
-La secuencia muestra que cada pedido atraviesa las mismas operaciones, sea grande o pequeño. La conclusión es que un error en una etapa temprana, como una recepción sin contar, aparece después como faltante sin explicación. No representa la devolución, que recorre varios de estos pasos en sentido contrario, ni la venta digital, donde casi todos desaparecen.
+### El presupuesto flexible
 
-### La dirección, los datos y la etiqueta
+Comparar el real con un presupuesto fijo puede engañar cuando cambió el volumen. Si vendiste más ejemplares, también gastaste más en impresión, distribución y regalías. Ese mayor gasto no es descontrol: acompaña a un mayor ingreso. La técnica del **presupuesto flexible** recalcula lo que habrías previsto para la cantidad que realmente ocurrió y compara contra eso.
 
-Un envío falla a menudo antes de salir. La dirección está incompleta, falta el número de departamento, el nombre no coincide o el teléfono está mal. Cada error se paga con un segundo intento, un retorno al remitente o un paquete perdido. La corrección más barata ocurre en el formulario de compra: campos separados, comuna o municipio obligatorio, teléfono de contacto y un resumen que el comprador revisa antes de pagar.
+Con cifras inventadas: se previeron 1.000 ejemplares vendidos, con regalías de 1,50 por ejemplar, es decir 1.500. Se vendieron 1.400 y las regalías fueron 2.100. Contra el plan fijo hay 600 de exceso; contra el plan ajustado a 1.400 ejemplares, la desviación es cero. El dato relevante no es que las regalías subieran, sino que las ventas subieron y el acuerdo con la autora funcionó como estaba escrito.
 
-La **etiqueta** debe ser legible, resistente y única. Si reutilizas cajas, tapa las etiquetas antiguas: un código viejo puede desviar el paquete. Anota en la caja, además, algo que te permita saber qué lleva sin abrirla, como el número de pedido. Guarda el comprobante de entrega al transportista, porque es la prueba de que el paquete salió de tus manos si hay reclamo.
+Aplica la flexibilidad solo a lo que varía con el volumen. El alquiler no sube porque se venda más. Las regalías, el costo de impresión de una reimposición o las comisiones de venta sí. Los contratos pueden tener tramos de regalías que cambian al superar cierto número, así que el recálculo debe leer las condiciones reales y no un porcentaje único.
 
-Trata los datos con medida. Pide solo lo necesario para entregar y cobrar, no los copies en hojas que circulan sin control y borra o anonimiza lo que ya no necesites según la norma aplicable. Una lista de direcciones es un activo sensible, y también una responsabilidad.
+### Medir la desviación
 
-### Preparación por lotes
+La **desviación** es la diferencia entre lo real y lo previsto. Exprésala en monto y en porcentaje, y di si es favorable o desfavorable según su efecto en el resultado. Un gasto menor de lo previsto parece bueno y puede significar que el trabajo se retrasó.
 
-Cuando varios pedidos llegan a la vez, preparar uno por uno obliga a repetir cada gesto: ir a buscar el libro, cortar la protección, imprimir la etiqueta. Agrupar tareas reduce el tiempo por pedido. Primero se imprimen todas las etiquetas, luego se cuentan todos los libros, después se embalan en serie y finalmente se verifica cada paquete contra la lista antes de cerrarlo.
+Fija un **umbral de explicación** para no escribir sobre cada centavo: por ejemplo, con cifras inventadas, explicar toda desviación mayor de quinientas unidades o del diez por ciento de la partida, y siempre las que afecten fechas o derechos. El umbral debe combinar monto y porcentaje, porque un diez por ciento de una partida mínima importa poco y un tres por ciento de la impresión anual puede importar mucho.
 
-La verificación final no debe eliminarse para ganar velocidad. Un libro equivocado cuesta un envío de ida, otro de vuelta, uno nuevo y la paciencia del comprador. Una segunda mirada de pocos segundos evita la mayor parte. Si trabajas en pareja, que quien verifica no sea quien preparó; si trabajas solo, deja un rato entre preparar y revisar.
+### Descomponer: precio, cantidad y calendario
 
-Con una preventa grande esto es decisivo. Ciento cincuenta pedidos de un libro, a seis minutos cada uno, son quince horas. Si por lotes bajan a tres minutos, son siete y media. La diferencia es un día de trabajo, que puede ser justo el que falta antes del lanzamiento.
+Una cifra total esconde causas. Si la impresión cuesta más, pregunta qué varió. Puede ser **precio** (la imprenta subió el costo por ejemplar), **cantidad** (se pidió más tirada o más páginas), **especificación** (cambió el papel o el acabado) o **calendario** (un gasto se adelantó o se atrasó).
 
-### La logística de vuelta
+Ejemplo inventado: se previó imprimir 1.500 ejemplares a 3,00 cada uno, total 4.500. Se imprimieron 1.800 a 3,20, total 5.760. La desviación es de 1.260. La parte de cantidad es 300 ejemplares por 3,00, es decir 900; la parte de precio es 0,20 por 1.800, es decir 360. Las dos suman 1.260. Ahora las preguntas son distintas: por qué se aumentó la tirada y quién lo aprobó, y por qué subió el precio.
 
-Las devoluciones de librerías y las de compradores particulares recorren el camino al revés y suelen estar peor organizadas. Al recibir un retorno hay que registrarlo, inspeccionarlo y decidir: vuelve al stock vendible, se separa como dañado o se descarta. Si todo entra a la misma caja, en unos meses nadie sabrá cuántos ejemplares vendibles hay.
+El desplazamiento de fechas merece columna aparte. Una traducción que pasa de junio a julio no ahorra nada: mueve el gasto. Si el informe lo muestra como ahorro, el equipo puede gastar ese dinero dos veces.
 
-El costo de vuelta incluye flete si lo pagas, tiempo de revisión y, a veces, reembalaje. Para un comprador particular, el derecho a devolver en ventas a distancia depende de la normativa de cada país; escribe tu política con claridad y revisa que no contradiga la ley. Pide fotografías ante un daño: ayudan a decidir si el problema fue el embalaje, el transporte o el propio libro.
+### Favorable también se explica
 
-Considera cuándo no conviene pedir que el libro vuelva. Si el retorno cuesta más que el ejemplar, puede ser razonable reponerlo y permitir que el comprador conserve o done el dañado. Esa decisión debe estar prevista, para no improvisarla cada vez y para evitar abusos.
+El informe suele concentrarse en lo que salió mal. Las desviaciones favorables merecen la misma pregunta, porque pueden esconder un problema. Menos gasto en corrección puede significar que se corrigió menos. Más ventas de las previstas puede significar que la tirada quedará corta y habrá una ruptura en plena campaña. Un costo menor de imprenta puede venir de un papel distinto que afecta a la legibilidad o al acabado.
 
-### Subcontratar: qué preguntar
+Pregunta por la causa, por si se repetirá y por qué acción pide. Un ahorro genuino que se repetirá puede incorporarse a la previsión y liberar recursos para una iniciativa de la estrategia. Uno que se debe a una coincidencia no debe gastarse dos veces. Y si las ventas superan lo esperado, la decisión urgente puede ser reimprimir, lo que exige caja ahora para un cobro posterior.
 
-Antes de contratar un operador que almacene y despache, pide por escrito cuánto cobra por recibir, por guardar, por preparar cada pedido y cada unidad, por material y por devolución; cuál es el mínimo mensual; en qué plazo despacha; cómo informa existencias y errores; qué seguro tiene; y cómo se sale. Calcula con esas tarifas los dos pedidos de esta clase y compáralos con hacerlo tú.
+### Puntual o estructural
 
-No olvides que un operador no decide por ti. Si cargas una dirección mal, la enviará mal; si no le avisas de una edición nueva, mezclará ambas. El registro maestro de productos, con identificador, peso, medidas y edición, sigue siendo tu responsabilidad.
+![Comparación entre una desviación puntual, que ocurre una vez, y una estructural, que se repite porque cambió una condición de base](../../../assets/diagramas/clases/39-05-2.svg)
 
-### Seguridad de quien mueve cajas
+La comparación pide decidir qué clase de problema tienes antes de proponer el remedio. Una desviación puntual, como un error de maqueta que obliga a repetir pruebas, se compensa. Un cambio estructural, como un alza sostenida del papel, obliga a rehacer precios, tiradas o formatos. La figura no resuelve los casos intermedios: a veces no se sabe todavía. Entonces se declara la duda, se fija qué señal la resolverá y en qué fecha.
 
-Una caja de libros pesa más de lo que parece. Levantar muchas veces al día, desde el suelo y girando el tronco, produce lesiones. Usa cajas de peso moderado, levanta con las piernas, evita apilar a una altura que obligue a estirarse y usa un carro cuando sea posible. Mantén pasillos libres y salidas despejadas, y no guardes papel cerca de fuentes de calor. Si hay personas contratadas, las obligaciones de seguridad laboral están reguladas en cada país.
+Señales de cambio estructural: la misma desviación aparece en varios títulos; el proveedor avisa de nuevas condiciones; la causa es del entorno y no de un proyecto; el supuesto del presupuesto ya no describe la realidad. Una sola observación rara vez basta.
 
-Este punto parece ajeno al plan de distribución, y no lo es. Una lesión detiene despachos y afecta a una persona. La distribución que funciona es la que se puede sostener sin que nadie se rompa la espalda.
+### Reaccionar: cuatro respuestas
 
-### El costo por ejemplar
+Ante una desviación cabe **corregir** la causa, **compensar** con otra partida, **escalar** si excede tu límite o **aceptar** y actualizar la previsión. No todo se compensa. Forzar recortes para cuadrar puede dañar la calidad o romper compromisos.
 
-La unidad útil es el **costo logístico por ejemplar**: la suma de los costos de un pedido dividida entre los libros que lleva. Mirar solo el total mensual engaña, porque crece con las ventas y no dice si se vende bien o mal.
+Al compensar, pregunta qué se pierde. Recortar la promoción de un libro para pagar el sobrecosto de otro es una decisión editorial, no un asunto de hoja de cálculo. Recortar corrección es un riesgo que aparece después, en erratas y devoluciones. Escribe el sacrificio junto a la cifra.
 
-Tomemos dos pedidos inventados. **Pedido 1**, un ejemplar a un particular: sobre protector 450, preparación de seis minutos 600, transporte 3.500. Total: 4.550 u.m. para un solo libro. **Pedido 2**, una caja con veinte ejemplares para una librería: caja y protección 900, preparación de veinte minutos 2.000, transporte 7.000. Total: 9.900 u.m., o 495 por ejemplar.
+### Reasignar con aprobación
 
-La diferencia es de casi nueve veces por ejemplar. No porque la librería sea «mejor cliente», sino porque los costos de cada envío se reparten entre veinte. Si Faro Chico vende un libro directo a 15.000 y paga 3.000 de impresión, 1.500 de regalía y 4.550 de logística, le quedan 5.950 antes de comisiones de cobro. Si no cobra envío y el destino es caro, la cifra se estrecha.
+![Secuencia de cinco pasos para mover recursos entre partidas: detectar, proponer el origen, estimar el efecto, aprobar según límite y registrar](../../../assets/diagramas/clases/39-05-3.svg)
 
-![Comparación entre el envío de un ejemplar a un particular y el envío de una caja de veinte a una librería según el costo por ejemplar](../../../assets/diagramas/clases/39-05-2.svg)
+La secuencia hace visible que todo dinero movido sale de algún sitio y que alguien con autoridad lo aprueba. No sirve como trámite para aprobar después de gastado: si la reasignación se firma cuando la factura ya llegó, el control no existe y conviene tratarlo como excepción explicada. Tampoco cubre los gastos urgentes por un riesgo legal o de seguridad, que siguen la vía de urgencia del mandato.
 
-La comparación ilustra el efecto de la agrupación. Sirve para decidir dónde poner mínimos y qué canal merece envío gratis. Deja de valer si el pedido grande implica costos propios, como una paletización, una cita de entrega o la devolución de parte de la caja, que también deben sumarse.
+Define una reserva para imprevistos, con quién la puede usar y cómo se informa. Una reserva que se gasta por rutina deja de ser reserva.
 
-### Costos que no se ven en la factura
+### Medidas que acompañan a las cifras
 
-El flete es lo visible. Debajo hay capas. El **material** y el **trabajo** ya los contamos. El **almacenaje** y el **seguro** son periódicos y no acompañan a ningún pedido concreto, así que hay que repartirlos. Los **errores** cuestan: dirección mal escrita, libro equivocado, faltante, paquete perdido; cada uno exige un segundo envío y atención. Y el **capital inmovilizado** es el dinero invertido en ejemplares que todavía no se venden, que no está disponible para otra cosa.
+El dinero llega tarde como señal. Unas pocas medidas operativas anticipan la desviación: semanas de retraso respecto del calendario, número de rondas de corrección por título, porcentaje de entregas a tiempo, páginas reales frente a previstas, pedidos confirmados frente a tirada. Si las páginas crecen en la maqueta, sabes hoy que la impresión costará más mañana.
 
-![Capas anidadas de costos logísticos desde el flete visible hasta los costos de errores, seguros y capital inmovilizado](../../../assets/diagramas/clases/39-05-3.svg)
+Elige pocas y ligadas a una partida. Una medida que no podría cambiar ninguna decisión estorba. Y no las conviertas en una vara contra las personas: si las rondas de corrección se usan para juzgar a quien corrige, pronto habrá menos rondas registradas y las mismas erratas. Se usan para preguntar qué dificultó el proceso.
 
-Las capas enseñan que lo que primero se mira no es lo único que se paga. La conclusión útil es añadir al costo directo un porcentaje o una cantidad por errores y almacenaje, declarada como supuesto. No son capas que se sumen de forma exacta: algunas solo aparecen en ciertos meses y otras se solapan, así que conviene llevarlas en la contabilidad y no en la intuición.
+### Un caso de caja en cifras
 
-**Seguro.** Averigua qué cubre el transportista por defecto, hasta qué monto y en qué plazo hay que reclamar, y si tu bodega tiene seguro de contenidos. Lo que cubre una póliza depende de su texto y de la ley aplicable.
+Ficticio. Puerto Aldaba empieza abril con 20.000. Prevé cobrar 9.000 en abril, 6.000 en mayo y 18.000 en junio. Debe pagar 16.000 en abril, 17.000 en mayo y 12.000 en junio. El saldo sería de 13.000 al cerrar abril, 2.000 al cerrar mayo y 8.000 al cerrar junio. El trimestre termina en positivo y, sin embargo, en mayo queda casi nada.
 
-### Plazos de entrega
+Si el cobro de junio se atrasara un mes, o una devolución redujera el de mayo, habría un descubierto. Inés tiene varias palancas: pedir a la imprenta, por acuerdo, que parte de la factura se pague en junio; escalonar una reimpresión; o usar una línea de crédito si existe y el directorio la autoriza. Escoge la primera con el consentimiento del proveedor y anota el nuevo vencimiento. No retrasa honorarios de colaboradores.
 
-El plazo que promete la tienda no es solo el tiempo en camión. Incluye el día en que se procesa el pago, la preparación, el retiro, el tránsito y posibles fines de semana. Promete un plazo que puedas cumplir en una semana mala, no en tu mejor semana. Para una fecha de lanzamiento, calcula hacia atrás: fecha de venta, tránsito a tiendas, preparación en el distribuidor, recepción en bodega y entrega de la imprenta, con margen.
+El ejemplo muestra que la pregunta útil es cuál es el punto más bajo del periodo, no solo el saldo final. Fija un saldo mínimo que dispare una alerta, con el monto que el directorio considere prudente para sueldos y obligaciones.
 
-### Cómo calcular hacia atrás una fecha
+### La caja manda en el tiempo
 
-Supongamos que Faro Chico quiere que *Huertos* esté en las librerías el 15 de septiembre, al inicio de la temporada de siembra. No sirve contar desde el día en que se termine el diseño. Hay que caminar al revés. Las librerías necesitan recibir unos días antes: fecha límite de llegada, 10 de septiembre. El distribuidor necesita recibir, registrar y preparar: supongamos diez días hábiles, así que la tirada debe estar en su bodega a fines de agosto. La imprenta necesita su plazo de fabricación y transporte: si promete tres semanas, los archivos aprobados deben entregarse a comienzos de agosto. Y la aprobación de pruebas requiere otra semana.
+Un presupuesto que cierra con superávit anual puede dejar sin dinero en mayo. Por eso el control incluye una mirada mensual de **flujo de caja**: cobros y pagos previstos en los próximos meses. Si hay un bache, las opciones son adelantar cobros, negociar plazos de pago con los proveedores sin incumplir, aplazar una tirada o conseguir financiación. Cada una tiene costo.
 
-El resultado es que la fecha de cierre de diseño cae en julio. Cada plazo es un supuesto que debe confirmarse con su responsable. Conviene añadir un margen explícito, por ejemplo una semana, y decidir qué se hace si la imprenta se atrasa: mover la fecha, lanzar en tiendas cercanas con una primera parte o comunicar la nueva fecha a los canales con anticipación. Anunciar una fecha que no se puede cumplir daña la confianza de las librerías mucho más que anunciar una posterior.
+No difieras pagos a colaboradores sin acuerdo. Retrasar honorarios de correctores o traductoras traslada el problema a quien menos puede absorberlo y daña la confianza; además puede incumplir contratos.
 
-### Imprimir y entregar en varios puntos
+### Conversar con quien gastó
 
-La imprenta puede entregar en una sola dirección o repartir entre la bodega, el distribuidor y la oficina. Dividir puede ahorrar un segundo transporte, pero cuesta más si cada punto se cobra aparte y complica el control. Pide cotización para ambas opciones y suma el costo de volver a mover los ejemplares. En el caso, si 600 van directo al distribuidor y 400 a la oficina, evitas trasladar 600 libros, unos 160 kilos, desde un cuarto que además no tiene espacio para ellos.
+Detrás de cada línea hay una persona que tomó una decisión con poco tiempo. Si el informe se escribe sin hablar con ella, las explicaciones serán adivinaciones y la próxima vez se ocultarán los problemas. Antes de redactar, pregunta: qué ocurrió, cuándo lo supiste, qué opciones viste, qué necesitarías para que no se repita.
 
-Acuerda por escrito quién comprueba cada entrega y qué documento se firma. Sin una persona responsable en cada destino, una caja puede quedar sin contar durante semanas y el faltante aparecerá cuando ya no sea reclamable.
+La pregunta de cuándo se supo es la más útil. Una desviación avisada a tiempo es una señal de buen control aunque sea grande. Una pequeña escondida durante meses es un problema de confianza. Haz explícito que avisar pronto se valora, y compórtate en consecuencia cuando llegue el aviso: si la primera reacción es un reproche, no habrá segundo aviso.
 
-### Condiciones de envío que protegen el margen
+No todo exceso es un error. A veces alguien gastó más para salvar un libro, como pagar una revisión urgente porque las pruebas traían un fallo grave. Lo que se discute es si había autoridad y si se informó, no solo si costó más.
 
-Hay varias herramientas. **Cobrar el envío** al comprador, con una tarifa clara antes de pagar. **Envío gratis a partir de un monto**, que anima a comprar dos libros y reparte costos. **Mínimo de pedido** para tiendas, como diez ejemplares. **Días fijos de despacho**, que agrupan la preparación. **Retiro en eventos o puntos**, sin flete. **Paquetes** con dos títulos.
+### El ritmo de seguimiento
 
-Ninguna es gratis en términos comerciales: el envío cobrado puede disuadir y el mínimo puede alejar a una librería pequeña. Elige según tu público y revisa los resultados. Las obligaciones de informar precios y plazos, y el derecho de desistimiento en ventas a distancia, dependen de la normativa de cada país.
+Mensualmente, una revisión corta de caja, compromisos y desviaciones relevantes. Trimestralmente, el informe completo con previsión de cierre. Cuando un proyecto grande pasa un hito, como la entrega del manuscrito o el envío a imprenta, se revisa su presupuesto. Los hitos importan porque son los momentos donde aún se puede cambiar algo.
 
-### Medir para mejorar
+![Ciclo de cuatro momentos del control de gestión: prever, registrar lo real, explicar la desviación y decidir una acción, para volver a prever](../../../assets/diagramas/clases/39-05-1.svg)
 
-Sin registro, la mejora es opinión. Anota por pedido: fecha, cantidad, peso, destino, costo del transporte, material, minutos y resultado, incluidas incidencias. Con un mes de datos sabrás tu costo medio por ejemplar y por tipo de pedido. Con tres, verás qué destinos cuestan más, qué errores se repiten y si cambiar de caja ahorró algo.
+El ciclo muestra que el control vuelve a prever: cada revisión alimenta las siguientes estimaciones. Lo que la figura sostiene es que sin la etapa de decidir el ciclo se convierte en un informe que nadie usa. No indica la frecuencia correcta, que depende del tamaño y del riesgo.
 
-Cuida los datos personales: direcciones y nombres de compradores se usan para lo que se pidieron y se conservan lo necesario, según la norma de protección de datos aplicable.
+### Los datos y sus errores
 
-### Qué indicadores mirar cada mes
+Antes de interpretar, concilia. Compara el registro de gestión con el banco y la contabilidad. Revisa que cada factura esté asignada a un título o área, que no haya facturas duplicadas y que los compromisos anulados se eliminen. Define un responsable de cargar datos y una fecha de corte. Si cada informe corta en un día distinto, las comparaciones engañan.
 
-No necesitas un tablero complejo. Cuatro cifras bastan para una editorial pequeña. El **costo logístico por ejemplar**, separado entre pedidos individuales y en caja. El **plazo de despacho**, días entre el pago y la entrega al transportista. La **proporción de envíos con incidencia**, que incluye daños, errores y pérdidas. Y las **existencias disponibles** frente a lo que dice el registro, comprobadas con un conteo parcial.
+Marca las cifras estimadas. Es preferible «pendiente de factura, estimado 1.200» a un cero que parece real.
 
-Cada cifra debe tener una definición escrita para que no cambie según quién la calcule. ¿El costo por ejemplar incluye el almacenaje o no? ¿El plazo cuenta fines de semana? Cuando compares meses, asegúrate de que la definición sea la misma, y mira el tamaño de la muestra: con ocho pedidos, una sola pérdida parece una crisis que no es.
+### Informar para decidir
 
-Las cifras sirven para preguntar, no para sentenciar. Si el costo sube, busca si cambió la tarifa, el destino o el tamaño de los pedidos antes de concluir que alguien trabaja peor. Anota junto a cada dato lo que pasó ese mes, como una campaña o un cambio de caja, y el registro explicará solo buena parte de las variaciones.
+Un informe directivo empieza por las conclusiones: cómo va el periodo, qué se espera al cierre, qué decisiones se piden. Después, una tabla corta y explicaciones de las desviaciones que superan el umbral. El detalle va en anexos.
+
+Cada explicación tiene tres partes: qué pasó, por qué y qué se hará. «La impresión subió» no es explicación. «La impresión subió 1.260 porque se aumentó la tirada en 300 ejemplares por un pedido anticipado confirmado y el precio unitario subió; proponemos compensar en la tirada del manual de viaje y revisar el precio de la imprenta» sí lo es.
+
+### Control sin asfixia
+
+Todo control tiene un costo: horas de carga, reuniones y la atención que se quita a los libros. Antes de añadir un registro, pregunta quién lo llenará, cuánto tardará y qué decisión cambiará. Una casa de nueve personas no necesita el aparato de un gran grupo. Puede bastar con que cada encargo superior a cierto monto se anote antes de enviarse y que las facturas lleven el título o área al que pertenecen.
+
+El exceso de autorización produce su propia trampa. Si cada gasto de cincuenta unidades pide firma, las personas acumulan compras, las parten o las hacen y avisan después. Ajusta los límites al riesgo y confía en lo pequeño, revisándolo por muestreo. El control se reserva para lo que, si sale mal, duele: compromisos largos, tiradas, anticipos y cualquier gasto que no se pueda deshacer.
+
+Revisa también las reglas de vez en cuando. Una columna que se creó tras un incidente puede haber dejado de servir, y mantenerla enseña que los registros son un rito. Quitar lo inútil ayuda a que lo necesario se haga con cuidado.
+
+### Errores de estimación que se repiten
+
+Un buen control mira también su propio acierto. Si cada año las traducciones se atrasan y las impresiones suben, el presupuesto siguiente debería reflejarlo. No como excusa permanente, sino como dato. Anota, al cierre, la diferencia entre presupuesto inicial y real por tipo de partida durante varios años. Los sesgos optimistas se ven así, y se corrigen mejor con historia que con buena voluntad.
 
 ## Ejemplo guiado
 
-### Caso 1: el costo por ejemplar de dos pedidos
+### Caso 1: el informe del segundo trimestre
 
-Datos ficticios.
+Ficticio, cifras en unidades monetarias.
 
-**Paso 1, pesar y medir.** Un ejemplar pesa 260 gramos; en sobre protector, el paquete pesa 320 gramos. La caja de veinte pesa 5,6 kilos con relleno y mide 35 por 25 por 18 centímetros, 15.750 centímetros cúbicos. Con factor 5.000, su peso volumétrico es 3,15 kilos: se cobra el real.
+| Partida | Presupuesto | Real | Desviación | Nota |
+| --- | --- | --- | --- | --- |
+| Impresión ensayo ilustrado | 4.500 | 5.760 | +1.260 | Cantidad y precio |
+| Traducción | 9.000 | 3.000 | -6.000 | Calendario, pasa a julio |
+| Ventas manual de cocina | 12.000 | 15.300 | +3.300 | Favorable, sin cobrar en parte |
+| Sueldos | 36.000 | 36.000 | 0 | Sin cambios |
 
-**Paso 2, costos directos.** Pedido 1: 450 más 600 más 3.500, 4.550. Pedido 2: 900 más 2.000 más 7.000, 9.900.
+Inés no dice «vamos 1.440 mejor en gastos» (porque el total de gastos sumado parece favorable). Ese «ahorro» viene de que la traducción aún no se factura. Ajusta: los 6.000 están comprometidos y se pagarán en julio. El gasto real del trimestre, por tanto, no mejoró.
 
-**Paso 3, incidencias.** Supongamos que dos de cada cien envíos individuales requieren reenvío. El costo esperado adicional por envío individual es 2 % de 4.550 más un ejemplar de reposición: 91 más 2 % de 3.000, o 60. Total aproximado: 151.
+La impresión excede en 1.260: la descompone en 900 de tirada y 360 de precio. La tirada se amplió por un pedido anticipado de una distribuidora, todavía sin confirmación escrita. Inés señala ese riesgo. El precio subió porque la imprenta cambió la tarifa del papel estucado. No sabe aún si es estructural.
 
-**Paso 4, almacenaje.** Con el costo anual de 360.000 y 800 ejemplares salidos en el año, el reparto es 450 por ejemplar.
+Las ventas del manual superan lo previsto, pero parte está enviada y no liquidada, y puede haber devoluciones. No gasta ese ingreso.
 
-**Paso 5, total.** Pedido 1: 4.550 más 151 más 450, 5.151 u.m. por libro. Pedido 2: 495 más 450 más un pequeño margen por daños, unos 970.
+Decisiones: pedir confirmación escrita del pedido; compensar 900 con la tirada de la guía que se reduce (decisión aprobada por Celeste y por comercial, porque excede el margen de la gerencia sobre tiradas de ese título); pedir a la imprenta dos cotizaciones comparables y revisar el precio en septiembre; mantener la previsión del manual con una tasa de devolución estimada según su historia.
 
-**Decisión.** La editorial cobrará el envío individual, ofrecerá envío gratis a partir de dos ejemplares solo si la tarifa del destino lo permite, y pedirá a los viveros un mínimo de diez. No decide nada definitivo sobre almacenaje hasta tener tres meses de datos.
+### Caso 2: un párrafo antes y después
 
-### Caso 2: un mensaje que ahorra dinero
+Antes: «El trimestre fue razonablemente bueno. Hubo algunos sobrecostos en producción que se compensan con menor gasto en traducción y mejores ventas. Seguiremos atentos».
 
-La primera confirmación de pedido decía solo «Gracias por tu compra». La nueva, ficticia, es esta:
+No dice qué se compensa realmente, ni qué decisión se pide, ni qué riesgo hay.
 
-> «Recibimos tu pedido de 1 ejemplar. Despachamos los martes y viernes. Revisa que esta dirección esté completa, con número de departamento; si no, responde a este correo antes del lunes».
+Después: «El trimestre cierra con dos hechos que cambian la previsión y uno que solo se mueve de fecha. Impresión: sobrecosto de 1.260, dos tercios por mayor tirada y un tercio por precio; compensamos 900 con la tirada de la guía, aprobado el día 8; falta confirmar el precio. Traducción: 6.000 pasan a julio, no hay ahorro. Ventas del manual: 3.300 sobre lo previsto, con devoluciones aún posibles; no se reasigna. Pedimos autorización para buscar cotizaciones y revisar el precio de venta de los ilustrados».
 
-El cambio evita reenvíos por direcciones incompletas. No garantiza nada, pero traslada la verificación al momento en que corregir es gratis.
+La segunda versión se puede discutir y aprobar.
 
-### Caso 3: la semana de la preventa
+### Caso 3: el pedido que no llega
 
-Caso inventado. Faro Chico tiene 150 pedidos de preventa de un ejemplar, que deben salir la semana en que llegan los libros.
+Ficticio. La distribuidora no confirma por escrito el pedido que justificaba la tirada de 1.800. El libro ya está en imprenta. Inés no puede deshacer la orden sin costo y tampoco quiere ocultar que el supuesto falló.
 
-**Paso 1, estimar.** A seis minutos por pedido son 900 minutos, quince horas. Materiales: 150 sobres a 450, 67.500 u.m. Transporte a 3.500 en promedio, 525.000. Trabajo valorado a 100 por minuto, 90.000.
+Primero calcula la exposición: 300 ejemplares adicionales por 3,20 son 960, más almacenaje mientras no se vendan. Después revisa opciones: ofrecer el lote a otra cadena, una venta institucional relacionada con el tema del libro o reducir la primera reimposición. Anota en la previsión el ingreso solo cuando exista un pedido.
 
-**Paso 2, preparar antes.** Antes de que lleguen los libros se imprimen etiquetas, se arman sobres, se valida cada dirección y se ordenan los pedidos por destino. El tiempo de la semana crítica baja, en este supuesto, a tres minutos por pedido: 450 minutos.
+En el informe escribe que la tirada se amplió con un pedido no confirmado, que la decisión la tomó comercial dentro de un margen que no le correspondía y que desde ahora un aumento de tirada requiere confirmación escrita y la firma de la gerencia. No pide una sanción; cambia la regla. El directorio aprueba la regla y fija revisión en dos trimestres para ver si ha frenado pedidos legítimos.
 
-**Paso 3, planificar el retiro.** Se acuerda con el transportista un retiro grande en un día fijo en vez de ir varias veces a la sucursal, y se pregunta si el volumen permite una tarifa distinta. No se supone el descuento: se pide por escrito.
+### Del informe a la reunión
 
-**Paso 4, comunicar.** A los compradores se les escribe: «Los libros llegan a la editorial el lunes. Despacharemos entre el martes y el jueves. Si tu dirección cambió, responde antes del domingo». El texto es ficticio y concreto, y avisa una semana antes.
+Envía el informe dos días antes. En la reunión no se leen las tablas. Se confirma que las cifras se entendieron, se discuten las decisiones pedidas y se cierran con responsable y fecha. Empieza la siguiente sesión revisando esas acciones; un acta que nadie vuelve a abrir enseña que las decisiones son opcionales.
 
-**Paso 5, controlar.** Cada paquete se marca en la lista al cerrarse y otra vez al entregarse al transportista. Al final, pedidos, paquetes y comprobantes deben coincidir. Si faltan dos, se sabe el mismo día y no tres semanas después, cuando el comprador pregunte.
-
-El resultado del ejercicio es que la preventa, que parecía solo dinero por adelantado, exige una semana de trabajo organizado. Ese costo debe figurar en la propuesta de venta directa.
+Cuando el directorio pida algo que no está en el informe, anota la pregunta, responde con lo que sabes y distingue lo que habrá que verificar. No improvises una cifra para salir del paso: acabará citada en la siguiente reunión como si hubiera sido comprobada. Si una petición recurrente resulta útil, incorpórala al formato; si nadie la usa en dos trimestres, retírala.
 
 ## Práctica
 
-### Taller: costo logístico de dos pedidos
+### Taller: un trimestre completo
 
-**Materiales.** Tu libro o una maqueta del mismo formato, balanza, regla, sobre o caja, una hoja de cálculo y una tarifa de transportista con fecha, o tarifas inventadas y marcadas como tales.
+**Materiales.** Presupuesto anual, registro de tres meses (puede ser inventado, con al menos doce partidas), hoja de cálculo y los límites del mandato.
 
-**Tiempo.** Unos 90 minutos.
+**Paso 1, 30 minutos.** Crea `presupuesto-base.csv` con partidas por título y por área y marca la versión aprobada.
 
-1. **Medidas (10 min).** Pesa y mide el libro y dos embalajes.
-2. **Materiales (10 min).** Anota precio de cada material, con origen.
-3. **Tiempo (15 min).** Prepara de verdad un paquete individual y simula una caja de veinte; cronometra.
-4. **Transporte (20 min).** Cotiza dos destinos, uno cercano y uno lejano, con peso real y volumétrico.
-5. **Ocultos (15 min).** Añade almacenaje, incidencias y seguro como supuestos.
-6. **Resultado (10 min).** Costo total y por ejemplar para ambos pedidos.
-7. **Condiciones (10 min).** Define mínimos, cobro de envío y días de despacho.
+**Paso 2, 40 minutos.** Añade columnas de pagado, comprometido y previsión. Concilia contra una lista de facturas.
 
-**Entregables.** `costo-logistico.csv` y `condiciones-envio.md`.
+**Paso 3, 30 minutos.** Fija umbrales de explicación y calcula desviaciones.
 
-### Prueba del paquete
+**Paso 4, 40 minutos.** Descompón las tres mayores en precio, cantidad, especificación o calendario y clasifícalas como puntuales, estructurales o dudosas.
 
-Deja caer el paquete individual desde la altura de una mesa sobre una esquina y revisa el libro. Si se marca, cambia la protección y repite.
+**Paso 5, 30 minutos.** Propón reasignaciones con origen, efecto y quién aprueba.
+
+**Paso 6, 40 minutos.** Redacta `informe-control-trimestral.md` de dos páginas, con conclusiones primero.
+
+**Paso 7, 15 minutos.** Pide a otra persona que diga, tras leer, qué decisiones se le piden.
+
+### Cierre del taller: revisar tu propio informe
+
+Cuando termines, vuelve a leer el informe como si fueras la persona que no estuvo en ninguna conversación. Subraya cada cifra y comprueba de dónde sale. Busca adjetivos como «leve», «razonable» o «controlado» y sustitúyelos por el monto y la condición. Comprueba que las decisiones pedidas aparezcan al principio, no escondidas en la última explicación, y que cada una se pueda contestar con un sí, un no o una pregunta concreta.
+
+También puedes rehacer el ejercicio con un trimestre malo: ventas un tercio por debajo y un cobro atrasado. Observa qué partidas se pueden detener, cuáles ya están comprometidas y cuánto tiempo tendrías antes de tocar el saldo mínimo. La distancia entre lo que creías flexible y lo que de verdad lo es suele ser la lección principal del taller.
 
 ## Ejercicios
 
-### 1. Peso volumétrico
+### 1. Tres momentos
 
-Una caja mide 30 por 30 por 30 y contiene 4 kilos. Con factor 5.000, ¿qué peso se cobra?
+Clasifica diez movimientos como comprometidos, devengados o pagados. **Criterio de aceptación:** coherente con las fechas dadas. **Pista:** la firma compromete; la entrega devenga; el banco paga.
 
-**Criterio de aceptación:** cálculo completo. **Solución:** 27.000 entre 5.000 son 5,4 kilos; se cobra 5,4.
+### 2. Descomponer un sobrecosto
 
-### 2. Margen de un envío gratis
+Se previó un diseño de 20 horas a 40 cada una; hubo 26 horas a 45. Calcula. **Criterio:** separa cantidad y precio y suman la desviación. **Solución comentada:** previsto 800, real 1.170, desviación 370; cantidad 6 por 40 es 240, precio 5 por 26 es 130.
 
-Precio 15.000, impresión 3.000, regalía 1.500, logística 5.151. ¿Cuánto queda?
+### 3. Calendario o ahorro
 
-**Criterio:** resta y comentario. **Solución:** 5.349 u.m. antes de comisiones de cobro, costos de la web e impuestos. No es pérdida, pero es menor que lo que sugiere el precio.
+Una promoción prevista en marzo se hace en abril. ¿Cómo se informa? **Criterio:** se muestra como desplazamiento y la previsión anual no cambia. **Pista:** mira el año completo.
 
-### 3. Mínimo de pedido
+### 4. Compensación honesta
 
-Un envío cuesta 2.900 en material y preparación más 7.000 de flete, sin importar si lleva 5 o 20. ¿Cuál es el costo por ejemplar en cada caso?
+Propón compensar 2.000 de sobrecosto. **Criterio:** dice qué deja de hacerse y su efecto. **Solución comentada:** reducir promoción afecta a ventas previstas; hay que revisar también la previsión de ingresos.
 
-**Criterio:** dos cifras y una decisión. **Solución:** 1.980 y 495. Un mínimo entre ambos puede equilibrar costo y disposición de la tienda a comprar.
+### 5. Estructural o no
 
-### 4. Ruta propia
+El papel sube en dos títulos seguidos. Define la señal que te haría tratarlo como estructural. **Criterio:** señal, plazo y acción. **Pista:** una tarifa nueva del proveedor es una evidencia fuerte.
 
-Cinco viveros a lo largo de una ruta de 40 kilómetros; envío por transportista 4.000 cada uno. Calcula la alternativa de ir en persona con tus propios supuestos de tiempo y traslado.
+### 6. Informe en diez líneas
 
-**Criterio:** incluye horas valoradas y no solo combustible. **Pista:** una visita también sirve para contar existencias y cobrar.
-
-### 5. Checklist de recepción
-
-Redacta una lista de ocho puntos para recibir la tirada.
-
-**Criterio:** cubre cantidad, estado, lote, documento, fotos y plazo de reclamo. **Pista:** pregunta a la imprenta ese plazo antes de la entrega.
+Resume un trimestre en diez líneas. **Criterio:** conclusión, previsión, tres desviaciones y una decisión pedida. **Solución comentada:** si una línea no cambia ninguna decisión, sobra.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Envío gratis que pierde dinero | No se calculó el costo por ejemplar | Cobrar envío o fijar umbral |
-| Libros dañados al llegar | Embalaje holgado o débil | Probar y ajustar la protección |
-| Costo de flete mayor de lo previsto | No se consideró el volumen | Calcular peso volumétrico |
-| Faltantes sin explicación | No se contó al recibir | Registrar lote y conteo |
-| Reenvíos frecuentes | Direcciones incompletas | Validar antes de despachar |
-| Bodega llena de títulos que no salen | Tirada optimista | Revisar cobertura y decidir destino |
+| Sobra dinero a fin de trimestre y falta a fin de año | Se olvidan compromisos | Columna de comprometido obligatoria |
+| Presupuesto que siempre acierta | Se reescribe según lo real | Conserva versión aprobada y previsión aparte |
+| Retrasos informados como ahorro | No se separa calendario | Marca desplazamientos |
+| Envíos contados como ingresos | Se ignoran devoluciones | Separa envío, liquidación y cobro |
+| Recortes en corrección para cuadrar | Se compensa sin mirar efecto | Escribe el sacrificio y su riesgo |
+| El mismo sueldo en dos vistas | Reparto sin regla | Declara el reparto o no lo sumes |
+| Informe que nadie usa | Detalle sin conclusión | Empieza por decisiones pedidas |
 
-El error más grave es no conocer el costo por ejemplar de los pedidos pequeños, porque cuanto mejor funciona la tienda, más se pierde. El más fácil de corregir son las direcciones incompletas, y sin embargo se repite en muchas tiendas nuevas. Un campo obligatorio y una confirmación clara ahorran dinero desde el primer día.
+Lo más serio es la mezcla entre compromiso y saldo libre, porque lleva a gastar dos veces el mismo dinero. Lo sigue la reescritura silenciosa del presupuesto, que borra la posibilidad de aprender de la estimación.
 
 ## Autoevaluación
 
-**1. ¿Por qué un ejemplar solo cuesta mucho más de enviar que uno dentro de una caja?**
+1. ¿Por qué conviene conservar el presupuesto original?
 
 <details><summary>Respuesta</summary>
 
-Porque los costos de cada envío, como preparación, material y parte del flete, no crecen en proporción y se reparten entre más libros en la caja.
+Para comparar lo esperado con lo ocurrido y revisar los supuestos. La previsión actualizada va en otra columna.
 
 </details>
 
-**2. ¿Qué es el peso volumétrico y cuándo importa?**
+2. ¿Qué es un compromiso?
 
 <details><summary>Respuesta</summary>
 
-Un peso calculado a partir de las dimensiones con un factor del transportista. Importa cuando el paquete es grande y liviano, porque se cobra el mayor.
+Un gasto ya pactado que aún no se ha pagado; reduce el dinero disponible aunque siga en la cuenta.
 
 </details>
 
-**3. ¿Cómo repartirías el almacenaje?**
+3. Gastaste menos de lo previsto en traducción. ¿Es una buena noticia?
 
 <details><summary>Respuesta</summary>
 
-Dividiendo el costo del periodo entre los ejemplares salidos o guardados según un criterio declarado, y revisando el criterio con datos.
+No necesariamente. Puede ser un retraso: el gasto ocurrirá después y el calendario del libro puede estar en riesgo.
 
 </details>
 
-**4. ¿Qué comprobarías al recibir una tirada?**
+4. ¿Cómo distingues una desviación estructural?
 
 <details><summary>Respuesta</summary>
 
-Cantidad de cajas y ejemplares, estado de cubiertas, encuadernación y pliegos en una muestra, documento de entrega y registro de lote, anotando daños de inmediato.
+Se repite en varios proyectos, responde a un cambio de condiciones de base y el supuesto del presupuesto deja de ser cierto.
 
 </details>
 
-**5. ¿Por qué el tiempo propio debe entrar en el costo?**
+5. ¿Qué debe traer una propuesta de reasignación?
 
 <details><summary>Respuesta</summary>
 
-Porque esas horas no se dedican a otra cosa. Valorarlas en cero hace que canales caros parezcan rentables.
+Partida de origen, destino, efecto en caja y calidad, y aprobación según el límite de la persona que decide.
 
 </details>
 
-**6. ¿Qué límite tiene el envío gratis por monto?**
+6. ¿Puede cerrar bien el año y faltar dinero en un mes?
 
 <details><summary>Respuesta</summary>
 
-Anima a comprar más, pero puede perder en destinos caros o si el umbral es bajo. Hay que calcularlo por zona y revisarlo.
+Sí, porque los cobros llegan después de los pagos. Por eso se mira el flujo de caja mensual.
 
 </details>
 
-**7. ¿Qué datos registrarías por pedido?**
+7. ¿Qué tres partes tiene una buena explicación de desviación?
 
 <details><summary>Respuesta</summary>
 
-Fecha, cantidad, peso, destino, costos, minutos e incidencias, respetando la protección de datos personales.
+Qué pasó, por qué pasó y qué se hará, con cifra y responsable.
 
 </details>
 
@@ -364,72 +384,78 @@ Fecha, cantidad, peso, destino, costos, minutos e incidencias, respetando la pro
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Logística | logistics | Operaciones que llevan el producto a su destino en buen estado y a tiempo. |
-| Almacenaje | warehousing | Guarda de existencias y los costos asociados. |
-| Preparación de pedidos | picking and packing | Selección, verificación y embalaje de lo pedido. |
-| Peso volumétrico | dimensional weight | Peso calculado desde las dimensiones para tarificar. |
-| Flete | freight | Precio del transporte de la mercancía. |
-| Lote | batch | Conjunto de ejemplares de una misma producción o entrega. |
-| Incidencia | incident | Error, daño o pérdida que exige acción adicional. |
-| Operador logístico | third-party logistics provider | Empresa que almacena y despacha por cuenta de otra. |
+| Control de gestión | management control | Seguimiento de lo previsto y lo real para decidir |
+| Presupuesto | budget | Plan aprobado en cifras para un periodo |
+| Previsión | forecast | Estimación actualizada del cierre |
+| Desviación | variance | Diferencia entre lo real y lo previsto |
+| Compromiso | commitment | Gasto pactado y no pagado |
+| Devengo | accrual | Nacimiento de la obligación al recibir el bien o servicio |
+| Centro de costo | cost centre | Unidad a la que se atribuyen gastos |
+| Reasignación | reallocation | Traslado aprobado de recursos entre partidas |
+| Reserva | contingency | Margen guardado para imprevistos |
+| Flujo de caja | cash flow | Entradas y salidas de dinero en el tiempo |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `costo-logistico.csv` con `condiciones-envio.md`: cálculo del costo logístico por ejemplar para dos tipos de pedido.
+El artefacto es `informe-control-trimestral.md`, con presupuesto, real, desviaciones explicadas y decisiones tomadas.
 
 Lista de verificación:
 
-- Aparecen dos pedidos de tamaño distinto.
-- Cada costo indica su origen: medido, cotizado con fecha o supuesto.
-- Se calcula peso real y volumétrico.
-- Se incluyen almacenaje, incidencias y tiempo.
-- Hay costo total y por ejemplar.
-- Las condiciones de envío se derivan de los números.
+- Presenta presupuesto aprobado, real, comprometido y previsión.
+- Explica toda desviación sobre el umbral.
+- Separa desplazamientos de ahorros y excesos.
+- Clasifica causas y si son puntuales o estructurales.
+- Cada decisión tiene responsable y aprobación.
+- Mira la caja de los próximos meses.
+- Empieza por conclusiones.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Cálculo | Solo flete | Costos directos y ocultos | Con sensibilidad a destino y cantidad |
-| Evidencia | Cifras sin origen | Marcadas y fechadas | Medidas propias y cotizaciones reales |
-| Decisión | No hay | Condiciones coherentes | Plan de medición y revisión |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Tabla de cifras sin explicación ni decisiones |
+| Suficiente | Desviaciones explicadas y decisiones con responsable |
+| Sólido | Además, compromisos conciliados, causas descompuestas, caja y aprendizaje sobre supuestos |
 
 ## Límites
 
-Las tarifas, factores volumétricos, seguros y servicios cambian entre transportistas y países, y con el tiempo. Los valores de esta clase son inventados. No se cubren transporte internacional, que se trata en Exportación e importación de libros, ni manejo de grandes volúmenes en pallets con sus requisitos específicos.
+La clase trata el control para decidir, no la contabilidad formal ni las obligaciones fiscales, que dependen del país y requieren profesionales. Las cifras y umbrales son inventados. En una editorial pública o sin fines de lucro pueden existir reglas de ejecución presupuestaria que restringen las reasignaciones; verifica la norma aplicable.
 
-La venta a distancia tiene obligaciones de información, plazos y devolución que dependen de la ley aplicable; no hay aquí asesoría legal. En accesibilidad, considera que etiquetas e instrucciones legibles y opciones de retiro cercanas facilitan la compra a más personas. En ética y seguridad, respeta límites de peso y levantamiento. Si usas inteligencia artificial para estimar tarifas, no le des crédito: cotiza con la fuente real y declara el uso.
+No pegues datos financieros ni sueldos en herramientas de IA sin autorización. Si la IA calcula o resume, comprueba las sumas y declara el uso: puede equivocarse con aplomo.
 
-### ¿Conviene contratar un operador logístico?
+Las tablas deben poder leerse sin depender de colores para indicar lo favorable y lo desfavorable: añade signos o palabras.
 
-Depende del volumen, de tu tiempo y de cómo cobra. Compara su costo por pedido con tu costo calculado, incluidas tus horas, y pregunta por integraciones, reportes y salida.
+### Preguntas frecuentes
 
-### ¿Qué hago si un paquete se pierde?
+**¿Necesito un programa especial?** No al principio. Una hoja de cálculo con columnas claras y una fecha de corte basta para una casa pequeña.
 
-Primero confirma con el comprador que no lo recibió un vecino o la conserjería y revisa el seguimiento. Pide también que compruebe los datos que escribió al comprar, porque un número de casa equivocado explica bastantes extravíos y cambia a quién corresponde el costo del reenvío según tu política publicada. Después abre el reclamo ante el transportista dentro de su plazo, con el comprobante de entrega. Al comprador no lo hagas esperar el resultado de ese reclamo: decide de antemano si reenvías o devuelves el dinero, según tu política y la normativa aplicable, y comunícalo con una fecha. Registra el caso como incidencia, porque varias pérdidas en la misma zona o con el mismo servicio son una señal para cambiar de opción.
+**¿Qué hago si no hay presupuesto?** Construye uno provisional para lo que queda del año y decláralo así.
 
-### ¿Vale la pena imprimir bolsas o cajas con marca?
+**¿Quién debe ver el informe de control?** El directorio ve el resumen y las decisiones. Cada responsable ve el detalle de sus partidas. Los sueldos individuales y datos sensibles se protegen. Definir los destinatarios evita que una cifra preliminar circule como definitiva.
 
-Puede ayudar a la imagen, pero sube el costo y el inventario de material. Prueba primero con un sello o una tarjeta, y mide si cambia algo.
+**¿Se puede controlar un catálogo con pocas partidas?** Sí. Si tienes diez títulos, una tabla por libro con cinco líneas y otra de estructura es suficiente. Lo importante es que los compromisos estén anotados y que alguien revise la caja cada mes.
+
+**¿Cada cuánto se rehace la previsión?** Como mínimo con cada informe trimestral, y antes si un hecho la cambia de forma clara, como la cancelación de un título o una venta grande confirmada. Rehacerla cada semana con datos inestables agota al equipo y vuelve las cifras menos creíbles.
 
 ## Fuentes
 
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: la distribución física como función de la editorial o del distribuidor (sugerida, no consultada en esta versión).
-- Organización Internacional de Normalización, normas sobre embalaje y ensayos de transporte. Qué respalda: que existen métodos formales para probar embalajes (sugerida, no consultada en esta versión).
-- Cámara Chilena del Libro, información sectorial. Qué respalda: punto de partida para consultar proveedores del sector en Chile (sugerida, no consultada en esta versión).
-- Cámara de Comercio Internacional, reglas Incoterms 2020. Qué respalda: que las responsabilidades, costos y riesgos del transporte pueden pactarse en el contrato de compraventa (oficial, consultada el 2026-12-26).
+- Thomas Woll, *Publishing for Profit*. Respalda el presupuesto y seguimiento de costos en editoriales. (sugerida, no consultada en esta versión)
+- Charles T. Horngren y colaboradores, *Cost Accounting: A Managerial Emphasis*. Respalda el análisis de desviaciones por precio y cantidad. (sugerida, no consultada en esta versión)
+- Jeremy Hope y Robin Fraser, *Beyond Budgeting*. Respalda la discusión sobre las limitaciones de un presupuesto rígido. (sugerida, no consultada en esta versión)
+- Robert S. Kaplan y David P. Norton, *The Balanced Scorecard*. Respalda la conexión entre presupuesto y seguimiento estratégico. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda las particularidades económicas del negocio editorial. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase pone costo físico a lo que viste en Consignación, devolución y descuentos y se conecta con Distribuidores y mayoristas, que pueden asumir estas tareas. El almacenaje vuelve en Gestión de stock y reimpresiones, y el impacto del transporte en Trazabilidad y sostenibilidad logística.
+Se apoya en Presupuesto anual, Costos de producción de un libro y Flujo de caja editorial, y usa los límites de El rol del gerente editorial: mandato y alcance. Alimenta Indicadores de gestión y tablero directivo.
 
-El siguiente paso es Ventas directas y suscripciones. Allí el costo del pedido individual que acabas de calcular deja de ser un detalle y pasa a decidir si un canal directo es viable. Lleva `costo-logistico.csv` y úsalo como primera línea de tu plan operativo.
+El presupuesto lo cumplen personas. En Liderazgo de equipos editoriales verás cómo fijar prioridades, dar retroalimentación y tratar conflictos en un equipo con oficios y ritmos distintos.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.04](../../39/04/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.06 →](../../39/06/README.md)**
+**[← Clase 39.04](../../39/04/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.06 →](../../39/06/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

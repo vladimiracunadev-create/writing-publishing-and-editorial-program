@@ -1,368 +1,360 @@
 <div align="center">
 
-# 📗 Clase 39.02 — Distribuidores y mayoristas
+# 📗 Clase 39.02 — Estrategia editorial de tres a cinco años
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 2 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 2 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.01](../../39/01/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.03 →](../../39/03/README.md)**
+**[← Clase 39.01](../../39/01/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.03 →](../../39/03/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-En Cadena del libro: autor a lector dibujaste el camino de un título y marcaste en él las funciones de cada eslabón. El distribuidor aparecía allí como quien guarda, ofrece, envía, factura y cobra. Ahora miramos ese eslabón de cerca: qué hace realmente, cuánto y cómo cobra, qué te obliga a aceptar y cómo se comparan dos propuestas sin dejarse llevar por el porcentaje.
+En la clase sobre el rol del gerente editorial escribiste un mandato: de qué respondes, qué puedes decidir y cómo se te evaluará. En el bloque sobre la editorial como empresa estudiaste el modelo de negocio, es decir, cómo se crea valor, quién paga y quién carga el riesgo. La estrategia une ambas cosas: dice hacia dónde se conduce ese modelo durante varios años y qué se sacrifica para llegar.
 
-El caso sigue siendo el ficticio de la editorial Faro Chico y su libro *Huertos en poco espacio*, de Elisa Mardones: 160 páginas, rústica, precio de 15.000 u.m. y una primera tirada de 1.000 ejemplares. Faro Chico tiene además dos títulos anteriores y planea dos más el año que viene. Ha recibido dos propuestas de distribución, inventadas para esta clase, a las que llamaremos Oferta Puente y Oferta Ancla. Ninguna corresponde a una empresa real.
+El caso conductor es Puerto Aldaba, editorial inventada con unos veinte títulos al año, nueve personas en plantilla y un directorio de dos socios. Todas sus cifras son ficticias. Publica ensayo, narrativa y libro práctico. Inés Barahona, su gerente, recibe del directorio una petición: «Queremos saber dónde estaremos en cuatro años». La primera respuesta del equipo es una lista de deseos: más títulos, más ventas, entrar en infantil, lanzar audiolibros, ganar premios y cuidar mejor a los autores.
 
-Vas a producir `comparacion-distribuidores.md`: una tabla con dos ofertas, sus condiciones, sus costos estimados con distintos niveles de venta, sus riesgos y una recomendación justificada. Para el ejercicio puedes usar las ofertas del caso o condiciones de dos proveedores reales que hayas conseguido, con la fecha de consulta.
+Esa lista no es una estrategia. No elige, no explica por qué y no dice qué se abandona. Al terminar la clase vas a producir `estrategia-editorial.md`, un documento de cuatro a seis páginas con diagnóstico, posicionamiento, tres objetivos medibles, una lista de renuncias y las iniciativas del primer año.
+
+Necesitarás los datos de tu caso: catálogo con ventas aproximadas por título, estado de la caja, capacidad del equipo y una descripción de tus canales y lectores.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir las funciones de un distribuidor y distinguirlo de un mayorista y de un agregador digital.
-2. Reconocer las formas habituales de cobro: porcentaje, cargos fijos, cargos por servicio y combinaciones.
-3. Calcular el costo efectivo de dos ofertas con distintos volúmenes de venta.
-4. Leer las cláusulas de exclusividad, territorio, plazo, devoluciones, liquidación y salida, y señalar sus riesgos.
-5. Preparar preguntas concretas para una reunión y pedir referencias a otras editoriales.
-6. Decidir, con criterios explícitos, si te conviene distribuir por tu cuenta, con distribuidor o de forma mixta.
+1. Distinguir una estrategia de una aspiración, un plan anual y un presupuesto.
+2. Diagnosticar una editorial separando hechos, interpretaciones y supuestos.
+3. Formular un posicionamiento que diga para quién publicas y por qué podrías hacerlo mejor que otros.
+4. Escribir renuncias concretas y defender su costo.
+5. Convertir el rumbo en no más de tres objetivos con línea base, meta y fecha.
+6. Traducir los objetivos en iniciativas anuales compatibles con la capacidad y la caja.
+7. Definir las señales que obligarían a revisar la estrategia antes de la fecha prevista.
 
 ## Por qué importa
 
-Una editorial pequeña suele llegar a la distribución con una mezcla de prisa y desconfianza. Prisa porque el libro ya está impreso y ocupa una habitación. Desconfianza porque el porcentaje que piden parece enorme: si el distribuidor se queda con casi una quinta parte del precio al público, ¿para qué sirve? La pregunta es buena y merece una respuesta con números, no con reflejos.
+En edición las consecuencias tardan. Un título que se contrata hoy puede publicarse dentro de un año o más, y su vida en el fondo se extiende después. Una colección necesita varios volúmenes para que librerías y lectores la reconozcan. Si cada año se decide desde cero, nada llega a acumularse: ni conocimiento de un lector, ni relaciones con autores de un campo, ni reputación.
 
-Firmar sin entender el acuerdo puede salir caro por vías que no aparecen en el porcentaje: cargos por almacenaje, pagos que tardan, devoluciones que se descuentan meses después, una exclusividad que impide vender en la feria de tu ciudad o un plazo de salida que te deja atado un año más de lo previsto. Rechazar todo intermediario tampoco es gratis: significa hacer cada tarea, con tu tiempo y tu dinero, y en muchos lugares significa no entrar en las librerías que solo compran a través de distribuidores.
+La falta de estrategia no se nota como un error concreto. Se nota como dispersión: propuestas buenas por separado que juntas no construyen nada, un equipo que aprende un canal nuevo cada seis meses, presupuestos que reparten un poco a todo. Cuando todo es prioridad, decide la urgencia.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Funciones | Centraliza almacenaje, venta, envío y cobro | Define qué trabajo dejas de hacer |
-| Remuneración | Porcentaje, cargos fijos o por servicio | El costo real depende del volumen y del comportamiento del título |
-| Exclusividad | Reserva un territorio o canal para un solo proveedor | Condiciona todas tus otras ventas |
-| Liquidación | Informa y paga con un calendario propio | Determina tu caja y tu capacidad de reimprimir |
-| Salida | Plazos y condiciones para terminar | Fija cuánto cuesta equivocarse |
+| Diagnóstico | Explica la situación y nombra el problema central | Sin él, los objetivos son deseos |
+| Posicionamiento | Elige lector, oferta y ventaja | Da un criterio para aceptar o rechazar propuestas |
+| Renuncia | Libera dinero, tiempo y atención | Es la prueba de que se eligió |
+| Objetivo medible | Línea base, meta, fecha y fuente | Permite saber si se avanza |
+| Iniciativa anual | Trabajo concreto con responsable y recursos | Une el rumbo con la semana |
+| Supuesto | Lo que se da por cierto sin poder probarlo | Señala cuándo revisar |
 
 ## La idea, paso a paso
 
-### Qué problema resuelve un distribuidor
+### Qué es y qué no es una estrategia
 
-Piensa en una editorial con tres títulos y sin distribuidor. Para colocar *Huertos en poco espacio* en cuarenta librerías tiene que encontrar a la persona que compra en cada una, presentarle el libro, acordar condiciones, preparar cuarenta paquetes, emitir cuarenta documentos, recordar cuarenta vencimientos y recibir lo que vuelva. Con el segundo título se repite casi todo. La librería, por su parte, tampoco quiere cuarenta proveedores diminutos: cada uno significa una cuenta, una factura y una conversación.
+Una **estrategia** es un conjunto coherente de elecciones sobre cómo lograr un resultado importante con recursos limitados. Las tres partes de la definición importan. Elecciones, porque sin alternativas descartadas no hay decisión. Coherente, porque las elecciones deben reforzarse entre sí. Recursos limitados, porque con dinero y tiempo infinitos no haría falta elegir.
 
-El **distribuidor** resuelve ese problema agregando. Reúne los catálogos de muchas editoriales y ofrece a las librerías un solo interlocutor, un solo envío y una sola cuenta. A las editoriales les ofrece una red ya creada, personal de ventas, bodega y administración. El valor está en repartir costos fijos entre muchos títulos. Una visita a una librería cuesta casi lo mismo si presentas tres libros o trescientos; la diferencia está en cuántos pagan esa visita.
+No es una misión, que declara para qué existe la casa y cambia poco. No es una visión, que describe un futuro deseado. No es un plan anual, que ordena el trabajo de doce meses. No es un presupuesto, que asigna cifras. La estrategia está en medio: explica por qué el plan y el presupuesto tienen esa forma y no otra.
 
-De aquí se sigue una consecuencia incómoda. Tu libro comparte la atención del distribuidor con cientos de otros. El comercial tiene minutos, no horas, con cada librero. Contratar distribución garantiza acceso, no entusiasmo. La promoción y la demanda siguen siendo en buena parte tarea tuya.
+Contraejemplo: «Seremos la editorial de referencia en contenidos de calidad». Ninguna editorial querría lo contrario, así que la frase no descarta nada. Una prueba útil consiste en negar la frase: si la negación resulta absurda, no había elección.
 
-### Las funciones, una por una
+### El horizonte de tres a cinco años
 
-Ningún distribuidor es idéntico a otro, así que conviene tratar cada función como algo que puede estar incluido, cobrarse aparte o no existir.
+Se suele trabajar con un horizonte de tres a cinco años porque los efectos de las decisiones editoriales tardan en verse y, a la vez, el entorno cambia demasiado para pretender precisión a diez. No es una ley. Una editorial escolar atada a ciclos de programas puede necesitar otro marco; una microeditorial recién fundada quizá no pueda mirar más allá de dos.
 
-**Almacenar.** Recibir, contar, ubicar y conservar los ejemplares. Importa saber si hay cargo por volumen o por tiempo, qué seguro cubre la mercadería y quién responde ante un daño, una humedad o un faltante.
+El horizonte no significa que el documento se congele. El primer año se detalla con iniciativas; los siguientes se describen con menos precisión. Lo estable es el posicionamiento y los objetivos; lo flexible, el camino.
 
-**Vender.** Presentar novedades y fondo a los puntos de venta, tomar pedidos, recomendar cantidades. Pregunta cuántos comerciales hay, qué zonas cubren, con qué anticipación necesitan la información de una novedad y qué materiales esperan.
+### Diagnosticar antes de desear
 
-**Servir pedidos.** Preparar, embalar, despachar. Aquí importan el plazo habitual, el pedido mínimo y quién paga el transporte.
+El **diagnóstico** es una explicación de la situación. No es un inventario de todo lo que se sabe, sino una respuesta a la pregunta: ¿cuál es el problema que, si se resuelve, cambia lo demás? El autor Richard Rumelt insiste en que una buena estrategia empieza por ahí, seguida de una orientación para afrontarlo y de acciones coordinadas.
 
-**Facturar y cobrar.** Emitir documentos a las librerías, seguir los vencimientos y reclamar. Es una de las funciones más valiosas y menos visibles. Conviene preguntar qué ocurre si una librería no paga: ¿asume el distribuidor la pérdida o la traslada a la editorial?
+Se construye con tres clases de material. Los **hechos** se pueden comprobar: ventas por título, devoluciones, plazos, horas de trabajo, liquidez. Las **interpretaciones** explican esos hechos: «los ensayos de actualidad se agotan pronto y los reimprimimos tarde». Los **supuestos** son cosas que se dan por ciertas y no se pueden probar todavía: «las librerías seguirán dando espacio al ensayo breve». Escribe las tres en columnas distintas. Mezclarlas es la fuente principal de estrategias que se sienten sólidas y no lo son.
 
-**Gestionar devoluciones.** Recibir lo que vuelve, revisarlo, reponerlo al stock o separarlo por daño. Hay que saber si hay plazos para devolver, quién paga el viaje y qué pasa con los ejemplares no vendibles.
+En Puerto Aldaba, con datos inventados, Inés encuentra esto. El ensayo aporta la mitad de los ingresos con un tercio de los títulos. La narrativa ocupa mucha promoción y sus ventas son muy desiguales. El libro práctico vende de forma estable, pero compite con grandes catálogos. La editorial tiene una red de investigadoras y periodistas que proponen temas antes de que lleguen a otras casas. El problema central no es «vender poco», sino que la atención del equipo se reparte en tres mercados y en ninguno se alcanza la continuidad que la red de ensayo permitiría.
 
-**Informar.** Entregar reportes de ventas, existencias y liquidaciones. La calidad del reporte decide si puedes gestionar tu catálogo o solo adivinar. Se retoma en Datos de ventas: fuentes y uso.
+### Mirar dentro y fuera
 
-![Ciclo de seis tareas de distribución: recibir, ofrecer, servir pedidos, facturar y cobrar, gestionar retornos y liquidar a la editorial](../../../assets/diagramas/clases/39-02-1.svg)
+Un instrumento conocido ordena el diagnóstico en fortalezas, debilidades, oportunidades y amenazas.
 
-El ciclo muestra que la distribución no es un envío único, sino una rueda que se repite cada periodo y que se cierra con una liquidación. Sostiene una conclusión: si una etapa falla, las siguientes heredan el error, así que un ejemplar mal registrado al entrar acabará apareciendo como diferencia al liquidar. No representa plazos ni indica que todas las etapas sean responsabilidad del mismo equipo; en algunos acuerdos el almacenaje o el transporte se subcontratan.
+![Secuencia de cinco pasos: diagnosticar la situación, elegir posicionamiento, declarar renuncias, fijar objetivos y traducirlos en iniciativas anuales](../../../assets/diagramas/clases/39-02-1.svg)
 
-### Distribuidor, mayorista, agregador y servicio de venta
+El cuadro separa lo que depende de ti de lo que no, y lo que ayuda de lo que daña. Sirve para no confundir una oportunidad del mercado con una capacidad propia: que crezca la demanda de cierto tema no significa que tu equipo sepa editarlo. La figura deja de valer si se convierte en una lluvia de ideas con veinte puntos por cuadrante. Exige evidencia para cada entrada y quédate con las que cambian una decisión.
 
-Las palabras se usan con poca disciplina, y conviene preguntar qué hace cada proveedor. El **distribuidor** suele actuar en nombre de la editorial con una labor comercial activa y, a menudo, en exclusiva en un territorio. El **mayorista** compra o almacena libros de muchas editoriales y sirve a quien pide, sin salir a promover cada novedad. El **agregador** envía archivos digitales, o archivos para impresión bajo demanda, a muchas tiendas, y aparece en Draft2Digital y Smashwords o Streetlib y otros agregadores dentro de Autopublicación y plataformas online. Existen además empresas que ofrecen solo logística, sin vender, y otras que venden sin almacenar.
+El análisis externo mira lectores, canales, otras editoriales, proveedores, tecnología y regulación. Pregunta por tendencias sin suponer que continuarán. El interno mira catálogo, personas, relaciones, procesos y caja. Una fortaleza solo cuenta si es difícil de copiar y relevante para quien compra o recomienda. «Tenemos un equipo comprometido» es valioso y casi todas las editoriales pueden decirlo.
 
-**Ejemplo.** Una editorial firma con una empresa que promete «distribución nacional». Al leer el contrato descubre que se trata de almacenaje y envío de pedidos: nadie visitará librerías. El servicio puede ser útil si la editorial ya tiene demanda, por ejemplo por venta directa, y es insuficiente si esperaba presencia en las mesas.
+### Elegir un posicionamiento
 
-### Cómo se cobra
+El **posicionamiento** dice para qué lector publicas, qué le ofreces y por qué puedes hacerlo mejor o de modo distinto. Michael Porter sostuvo que la estrategia trata de elegir actividades diferentes de las de los rivales, o realizarlas de forma diferente. Aplicado a una editorial: no basta con hacer bien lo que todos hacen.
 
-La forma más común es un **porcentaje** sobre el precio al público o sobre el monto facturado. La base cambia mucho el resultado, así que hay que leerla. Un 20 % sobre el precio de 15.000 son 3.000 u.m.; un 20 % sobre lo facturado a la librería, después de un descuento del 40 %, son 1.800.
+Una fórmula de trabajo, que puedes adaptar, es: «Para lectores que [situación o interés], publicamos [tipo de libro] que [aporte], apoyados en [ventaja propia]». Para Puerto Aldaba: «Para lectores que quieren entender debates públicos sin ser especialistas, publicamos ensayo breve escrito por quienes investigan el tema, apoyados en una red propia de autoras y en un proceso editorial rápido y cuidado».
 
-Además o en lugar del porcentaje pueden aparecer **cargos fijos**, como una cuota mensual o de alta; **cargos por unidad**, como almacenaje por ejemplar o por espacio, preparación de pedidos o manipulación de devoluciones; y **cargos por acción**, como catálogos, campañas o presencia en ferias. A veces se exigen **mínimos**: de títulos en catálogo, de novedades por año, de facturación o de existencias.
+Cada parte puede fallar. Si el lector es «todo el mundo», no orienta. Si el aporte es «calidad», no distingue. Si la ventaja no existe todavía, debe aparecer como algo que se construirá, con su costo, y no como un hecho.
 
-El costo efectivo es la suma de todo dividida por lo que se vende. Con pocas ventas, los cargos fijos pesan muchísimo; con muchas, pesa el porcentaje. Por eso una oferta puede ser mejor con 300 ejemplares y peor con 2.000.
+Hay varias formas de posicionarse y ninguna es superior por sí misma. Puedes concentrarte en un tema, en un lector, en un formato, en un territorio o en una forma de trabajar. Una editorial universitaria puede posicionarse por su relación con la investigación; una de libro práctico, por probar cada receta o ejercicio antes de imprimirlo.
 
-### Comparar dos ofertas con números
+### Comprobar la ventaja antes de apoyarse en ella
 
-Las propuestas ficticias del caso son estas. **Oferta Puente**: retiene el 45 % del precio al público como descuento total (incluye el de la librería) más un 15 % del precio al público por distribución, sin cuotas ni mínimos, con liquidación trimestral. **Oferta Ancla**: descuento total del 45 % más un 10 % por distribución, con cargo anual de almacenaje de 240.000 u.m. por el catálogo, una exigencia de al menos cuatro novedades al año y liquidación semestral.
+La palabra «ventaja» se usa con ligereza. Antes de poner una en el centro del posicionamiento, sométela a cuatro preguntas. ¿Existe hoy o es algo que esperas construir? ¿La nota alguien fuera de la casa: un autor, una librería, un lector? ¿Cuánto le costaría a otra editorial tenerla? ¿Depende de una sola persona?
 
-Calculemos sobre *Huertos*. En Puente, cada ejemplar vendido cuesta en distribución 2.250 u.m. En Ancla cuesta 1.500, más los 240.000 anuales repartidos entre lo que venda el catálogo. Si atribuimos todo el cargo a este título, con 300 ejemplares vendidos en un año el costo en Ancla es 1.500 más 800 por ejemplar: 2.300, peor que Puente. Con 600 vendidos es 1.500 más 400: 1.900, mejor. El punto de equilibrio está donde los 750 u.m. de diferencia por ejemplar cubren la cuota: 320 ejemplares.
+La red de autoras de Puerto Aldaba sale bien en las tres primeras con matices y mal en la cuarta. Al revisar los contratos de los últimos tres años, Inés descubre que casi todos los contactos los inició una editora. Si se va, la ventaja se va con ella. Eso no invalida el posicionamiento, pero obliga a una iniciativa: registrar la relación, presentar a una segunda persona y convertir un vínculo individual en una práctica de la casa.
 
-Ese cálculo es útil y todavía incompleto. La cuota es del catálogo y no de un solo título; con varios libros se reparte mejor. La liquidación semestral retrasa la caja y puede obligar a financiar la reimpresión. Y la exigencia de cuatro novedades anuales es un problema para una editorial que planea dos. No es un detalle: si no puede cumplirla, el porcentaje bajo es irrelevante.
+La evidencia de una ventaja puede ser modesta y aun así útil. Propuestas que llegan sin buscarlas, autores que repiten, librerías que piden la colección por nombre, plazos cumplidos que otros no logran. Pide ejemplos fechados. Si nadie puede dar uno, escribe la ventaja como hipótesis y decide cómo la pondrás a prueba en un año con poco dinero, por ejemplo con dos títulos y un resultado esperado declarado de antemano.
 
-![Comparación de dos ofertas ficticias de distribución, una de comisión alta sin mínimos y otra de comisión baja con exigencias de catálogo](../../../assets/diagramas/clases/39-02-2.svg)
+### Las propuestas que tientan
 
-La comparación resume la estructura de cada oferta y no su resultado. Permite ver que una cobra más por unidad y compromete menos, y la otra cobra menos y exige más. Sirve para orientar la primera conversación, y deja de valer en cuanto se conocen volumen, devoluciones y calendarios reales, porque entonces la decisión se toma con la tabla de escenarios.
+La estrategia se prueba cuando llega una oportunidad atractiva que no encaja. Un agente ofrece a Puerto Aldaba la novela de una autora con premio reciente. Vendería bien, probablemente. La estrategia dice que no hay narrativa nueva. ¿Qué se hace?
 
-### Exclusividad y territorio
+Hay dos malas respuestas. Una es aceptar «por esta vez», sin decirlo, lo que enseña al equipo que las renuncias duran hasta la primera tentación. Otra es rechazar de forma automática, como si el documento pensara por ti. La respuesta adecuada es tratar la excepción como una decisión explícita: qué aporta, qué trabajo desplaza, qué señal da a autores y equipo, y quién puede autorizarla. Si la excepción supera el mandato de la gerencia, va al directorio. Si las excepciones se acumulan, quizá el diagnóstico estaba mal y toca revisarlo con honradez.
 
-Un acuerdo **exclusivo** significa que, dentro de un territorio o un canal definido, solo ese distribuidor vende tu catálogo. A cambio suele comprometerse a trabajarlo con más atención. El riesgo es que, si lo hace mal, no tienes otra vía en ese espacio mientras dure el acuerdo.
+Conviene llevar un registro de propuestas rechazadas por la estrategia. Al año siguiente dirá si la renuncia fue una pérdida real o una distracción evitada, y dará material para la revisión sin depender de la memoria de quien defendía cada libro.
 
-Las preguntas clave son de definición. ¿Qué territorio exactamente: una ciudad, un país, varios países? ¿Qué canales: librerías físicas, tiendas en línea, bibliotecas, compras públicas? ¿Quedan fuera la venta directa de la editorial, las ferias y las presentaciones? ¿Incluye el libro electrónico? ¿Se aplica a todo el catálogo presente y futuro o a títulos listados?
+### Cuánto cuesta cambiar
 
-Las exclusiones no escritas son fuente de conflictos. Si Faro Chico firma exclusividad total y luego vende en su web con envío a todo el país, el distribuidor puede reclamar. La solución es prever la reserva: «la editorial conserva la venta directa, en ferias y en presentaciones propias». Si el distribuidor no acepta, la decisión es tuya, pero informada.
+Toda estrategia tiene una transición. Durante uno o dos años conviven lo que se cierra y lo que se abre. La narrativa contratada aún debe editarse, producirse y promoverse, y la línea de ensayo pide trabajo nuevo al mismo tiempo. Si la transición no se presupuesta, el equipo vive el primer año como una suma, no como un cambio, y deja de creer en él.
 
-![Cuatro cuadrantes que cruzan exclusividad o no exclusividad con un territorio amplio o acotado en un acuerdo de distribución](../../../assets/diagramas/clases/39-02-3.svg)
+Dibuja la transición en una tabla por semestre: qué compromisos antiguos quedan, qué iniciativas nuevas empiezan, cuánta capacidad consume cada grupo y cómo evoluciona la caja. La caja suele ser el punto frágil, porque se gasta en los libros nuevos antes de que vendan y se deja de ingresar por lo que se abandona. Si el escenario desfavorable agota el colchón en el tercer semestre, alarga la transición o reduce el ritmo.
 
-El cuadro cruza dos decisiones que suelen negociarse juntas y conviene pensar por separado. Sostiene que una exclusividad acotada es una forma prudente de probar a un proveedor. No decide nada sobre la legalidad de una cláusula: las restricciones a la competencia y la territorialidad dependen de la ley aplicable, y esto no es asesoría legal.
+También hay un costo humano. Una persona especializada en narrativa puede sentir que su oficio deja de importar. Habla con ella antes del anuncio, di con honestidad qué cambia en su puesto, qué formación se le ofrece y qué no puedes garantizar. Las condiciones laborales dependen de la ley aplicable y de su contrato.
 
-### Devoluciones, liquidaciones y caja
+### Misión y estrategia cuando chocan
 
-La mayoría de acuerdos permiten que la librería devuelva lo no vendido bajo ciertas condiciones. La pregunta para la editorial es cómo se reflejan esos retornos en el dinero. Lo habitual es que se descuenten de la liquidación siguiente. Si la editorial ya gastó el pago anterior, puede encontrarse con saldo negativo.
+A veces lo que sostiene la caja y lo que justifica la existencia de la casa no coinciden. Una fundación quiere publicar poesía que no recupera su costo; una universidad necesita tesis convertidas en libros para pocos lectores. La estrategia no resuelve el conflicto negándolo. Declara cuánto se invertirá en lo que no rinde, con qué fuente y con qué criterio se elegirá. Así la apuesta cultural es una elección presupuestada, y no un agujero que aparece al cerrar el año.
 
-Algunos acuerdos prevén una **retención** o reserva: el distribuidor guarda una parte del dinero durante un tiempo para cubrir devoluciones futuras. Puede ser razonable; lo que no es razonable es no saber cuánto, por cuánto tiempo y cuándo se libera. La clase Consignación, devolución y descuentos explica cómo estimar una provisión.
+Puedes separar el catálogo en dos bolsas con reglas distintas: títulos que deben aportar margen y títulos que se publican por misión, con un tope anual. El tope protege a ambos, porque impide que la misión sea lo primero que se recorta cuando la caja aprieta y también que crezca sin control. La clasificación detallada de cada libro es el tema de la clase siguiente.
 
-Sobre la **liquidación**, pide un ejemplo en blanco antes de firmar. Debe permitirte ver, por título y por periodo, ejemplares enviados, vendidos, devueltos, existencias, importe, cargos y saldo. Si solo trae un total, no podrás verificar nada.
+### Renunciar
 
-### El contrato y la salida
+Las **renuncias** son aquello que dejarás de hacer o no harás, aunque sea atractivo. Son la parte más difícil de escribir porque alguien pierde algo: un género que le gusta, un autor cercano, una idea que propuso.
 
-El **plazo** y la **renovación** importan tanto como el precio. Un contrato de un año que se renueva solo salvo aviso con seis meses de anticipación es, en la práctica, de año y medio para quien no anota la fecha. Anota en tu calendario la fecha límite de aviso el día que firmes.
+Una renuncia útil es concreta, tiene fecha y explica qué libera. «No priorizaremos lo que no encaje» no renuncia a nada. «A partir del año que viene no contrataremos narrativa nueva; cumpliremos los tres contratos firmados y mantendremos el fondo que se venda» sí.
 
-La **salida** plantea qué pasa con las existencias: quién paga su retorno, en qué plazo, qué ocurre con las devoluciones que lleguen después y cuándo se hace la liquidación final. También qué ocurre con las librerías que aún deben dinero. Y conviene prever el caso de que el distribuidor cierre o sea comprado: la propiedad de los ejemplares almacenados debe estar clara, porque en un proceso de insolvencia puede discutirse. Cómo se resuelve depende de la ley aplicable.
+Renunciar no autoriza a incumplir. Los contratos vigentes se respetan según sus términos y la ley aplicable. Además, conviene comunicar la decisión a los autores afectados antes de que la conozcan por otra vía.
 
-### Qué espera el distribuidor de ti
+También hay renuncias de crecimiento: no entrar en infantil en este periodo, no abrir oficina en otra ciudad, no producir audio con medios propios. Escribe junto a cada una la condición que haría reconsiderarla. Así la renuncia no suena a dogma.
 
-La relación funciona en dos sentidos. Un distribuidor suele pedir información de cada novedad con meses de antelación: ficha completa, identificador, precio, cubierta, fecha de disponibilidad, público y argumentos de venta. Pide ejemplares de muestra, plazos cumplidos y aviso ante cambios. Una editorial que anuncia un libro en marzo y lo entrega en junio pierde credibilidad y pedidos, porque el comercial ya lo ofreció.
+### Coherencia entre elecciones
 
-El **argumento de venta** es una frase que un comercial pueda decir en treinta segundos. Para *Huertos*: «Guía práctica para cultivar en balcón o ventana, con calendario por estación y fichas de veinte plantas». Si tú no puedes resumirlo, él tampoco.
+Las elecciones deben sostenerse unas a otras. Si eliges ensayo de actualidad, necesitas un ciclo de producción corto, autoras que entreguen a tiempo, capacidad de reimprimir pronto y promoción ligada a la conversación pública. Si al mismo tiempo exiges un proceso de dieciocho meses, la estrategia se contradice.
 
-### La secuencia de una novedad
+Una prueba de coherencia: toma cada elección y pregunta qué exige de edición, diseño, producción, comercial y finanzas. Cuando una exigencia choca con otra, resuélvelo en el papel, no en la semana de imprenta.
 
-Para entender qué pides y qué te piden, sigue el recorrido de una novedad desde dentro del distribuidor. Los tiempos cambian según la empresa, así que aquí importa el orden y no la duración.
+### El fondo como parte del rumbo
 
-Primero, la editorial **anuncia** el título: entrega la ficha, el identificador, el precio, la fecha prevista y la cubierta, aunque el libro todavía esté en producción. El distribuidor lo da de alta en su sistema. Desde ese momento, las librerías pueden verlo como próximo.
+Los posicionamientos suelen escribirse pensando en las novedades y olvidan los libros ya publicados. El fondo es, sin embargo, donde una estrategia deja su huella más duradera: cada título que sigue disponible dice qué casa eres y consume o aporta caja. Al elegir un rumbo, decide qué papel tendrá lo publicado. Puede sostener ingresos mientras las novedades maduran, puede alimentar nuevas ediciones dentro del tema elegido o puede irse cerrando de forma ordenada.
 
-Segundo, el equipo comercial **presenta** la novedad junto con las de otras editoriales. El librero decide cuántos ejemplares pide, a menudo antes de haber visto el libro terminado. Su decisión se apoya en la materia, la autora, la cubierta, los argumentos y lo que vendió en casos parecidos.
+En Puerto Aldaba el libro práctico queda como fondo que aporta estabilidad y no como línea de crecimiento. Eso se traduce en reglas sencillas: se reimprime lo que mantiene venta, se actualiza un manual solo cuando el cambio lo justifica y no se contratan novedades prácticas salvo que sustituyan a un título agotado. Escrita así, la decisión evita que cada reimpresión reabra la discusión sobre si la línea tiene futuro.
 
-Tercero, llegan los ejemplares a la bodega, se cuentan y se preparan los pedidos iniciales, que forman la **colocación**. Aquí se nota cualquier retraso de la imprenta: el comercial prometió una fecha y el librero reservó un hueco.
+### Objetivos medibles
 
-Cuarto, hay un periodo de venta en el que se reciben **reposiciones**. Un libro que agota en una tienda y no se repone pierde ventas que no aparecen en ningún reporte.
+Un **objetivo** describe un resultado, no una actividad. «Lanzar un boletín» es una actividad; «aumentar la venta directa» es una dirección; «pasar la venta directa del ocho al quince por ciento de los ingresos en tres años» es un objetivo, con cifras aquí inventadas.
 
-Quinto, pasadas las semanas, el espacio de la mesa lo ocupan otros y empiezan las **devoluciones**. El título pasa al fondo, donde se vende más despacio y quizá durante años.
+Cada objetivo necesita línea base, meta, plazo, fuente del dato y responsable. Si no conoces la línea base, tu primera iniciativa es medirla y el objetivo queda provisional. No la inventes.
 
-De esta secuencia salen tareas tuyas en cada paso. Antes del anuncio, tener la ficha cerrada. Antes de la colocación, confirmar la fecha real de imprenta. Durante la venta, avisar de apariciones en medios o actividades, para que el distribuidor prevea pedidos. Después, decidir qué hacer con el fondo: mantenerlo, promoverlo con una campaña de temporada o dejar de ofrecerlo. Para *Huertos*, un libro ligado a las estaciones, anunciar con vistas a la primavera importa más que anunciar pronto a secas.
+Limita el número. Tres objetivos obligan a priorizar; doce reproducen la lista de deseos. Y vigila los efectos secundarios: un objetivo de crecimiento sin un objetivo o condición sobre margen y caja puede llevar a publicar más libros que pierden dinero. Las condiciones que no quieres violar se escriben como **restricciones**: «sin superar la capacidad de producción ni bajar de cuatro meses de caja para gastos fijos».
 
-### Elegir por especialidad y alcance
+Los objetivos también pueden ser no económicos: proporción de autoras nuevas en la colección, traducciones conseguidas, presencia en bibliotecas. Deben medirse con la misma seriedad y sin convertir un número en sustituto del juicio.
 
-No todos los distribuidores llegan a los mismos sitios. Uno puede tener buena presencia en librerías generales y ninguna en tiendas de jardinería. Otro puede conocer a fondo las librerías universitarias y poco las de barrio. El alcance declarado en un folleto, por ejemplo «cobertura nacional», no dice con cuántos puntos de venta hubo pedidos el último año.
+### Del objetivo a las iniciativas
 
-Puedes pedir datos concretos sin exigir secretos ajenos: cuántas cuentas activas tienen en tu ciudad, qué tipos de tienda, cuántas editoriales de tu tamaño representan y en qué materias. Pide también ejemplos de libros parecidos al tuyo que hayan trabajado. Si no quieren o no pueden responder, anótalo; la opacidad es información.
+Una **iniciativa** es un trabajo concreto que contribuye a un objetivo: tiene responsable, plazo, recursos y un entregable. Para cada objetivo pregunta qué obstáculo lo impide hoy y qué acción lo remueve. Así evitas iniciativas que se ponen porque suenan modernas.
 
-**Contraejemplo.** Una editorial de poesía elige al distribuidor con más cuentas. La mayoría son supermercados y tiendas de conveniencia, donde la poesía casi no se pide. Uno más pequeño, con relación directa con librerías literarias, habría colocado menos ejemplares y probablemente con menos devoluciones. La cifra de cuentas, sola, engaña.
+![Cuatro cuadrantes que cruzan factores internos y externos con favorables y desfavorables para ordenar el diagnóstico de una editorial](../../../assets/diagramas/clases/39-02-2.svg)
 
-### Indicadores para evaluar la relación
+La secuencia muestra que las iniciativas salen al final, no al principio. Su valor es que cada acción puede rastrearse hasta el diagnóstico. No es un proceso de una sola pasada: al costear las iniciativas descubrirás que una meta no cabe en la capacidad y habrá que volver atrás. Eso es parte del método, no un fracaso.
 
-Contratar no termina la tarea. Conviene fijar desde el inicio qué vas a mirar para saber si funciona. Cuatro indicadores sencillos bastan al principio.
+Antes de cerrar el primer año, suma las horas y el dinero que exigen las iniciativas más el trabajo corriente. Si el total supera lo disponible, quita o aplaza. Un plan que requiere que todos trabajen un treinta por ciento más no es ambicioso: es un plan que fallará en el segundo trimestre.
 
-La **cobertura**: en cuántos puntos de venta está disponible el título, comprobando algunos por teléfono o visita. La **tasa de devolución**: ejemplares devueltos respecto de los colocados en un periodo, sabiendo que las primeras lecturas son parciales porque las devoluciones llegan después. El **plazo de servicio**: cuánto tarda un pedido de reposición en llegar. Y la **puntualidad y exactitud de las liquidaciones**: si llegan en la fecha pactada y si cuadran con tus registros.
+### Escenarios y supuestos
 
-Ningún indicador tiene un valor correcto universal. Un 30 % de devolución puede ser malo en un fondo estable y esperable en una novedad muy colocada. Lo que sirve es comparar contigo mismo en el tiempo y conversar con el proveedor cuando algo cambia. Escribe en el acuerdo, o en un correo posterior, que se reunirán cada cierto periodo para revisar esas cifras. Una reunión prevista es más fácil de pedir que una queja improvisada.
+Nadie conoce el futuro. En lugar de una sola previsión, describe dos o tres **escenarios**: uno esperado, uno desfavorable y quizá uno favorable. No son probabilidades exactas; son formas de preguntar qué harías. Si el escenario desfavorable deja sin caja en el segundo año, la estrategia necesita un colchón, una fuente distinta o un paso más corto.
 
-### Lo que no conviene delegar
+Anota para cada supuesto decisivo una señal y un umbral. «Las librerías dan espacio al ensayo breve» puede vigilarse con la proporción de librerías que aceptan la novedad. Si cae bajo cierto nivel dos semestres, se revisa.
 
-Hay tareas que, aunque el distribuidor ayude, siguen siendo de la editorial. El registro maestro de metadatos debe vivir en tu casa, para que puedas entregarlo igual a cualquier proveedor. El control de existencias propio debe poder reconstruirse sin depender de su sistema. La relación con la autora, las decisiones de precio y de reimpresión, y el contacto con los lectores que te escriben también son tuyos. Delegar la logística es sensato; delegar el conocimiento de tu catálogo te deja sin salida el día que cambies de proveedor.
+![Ciclo de cuatro momentos: ejecutar el año, observar señales, contrastar supuestos y ajustar iniciativas antes de volver a ejecutar](../../../assets/diagramas/clases/39-02-3.svg)
 
-Un hábito útil es conciliar cada liquidación con una hoja propia en la semana en que llega. Anota lo que enviaste, lo que te informan y la diferencia. Las diferencias pequeñas y antiguas son casi imposibles de explicar un año después; las recientes se aclaran con un correo.
+El ciclo enseña que la estrategia se revisa con un ritmo: ajustar iniciativas es normal; cambiar el posicionamiento exige que un supuesto central haya fallado. No sirve ante un cambio brusco, como la pérdida de un distribuidor, que obliga a reunirse de inmediato sin esperar al siguiente giro.
 
-### Antes de firmar: investigar
+### El entorno sin adivinar
 
-No conoces el mercado, y ese es el problema que la clase quiere atacar. Puedes reducirlo con pasos concretos. Pide al distribuidor referencias de dos o tres editoriales de tamaño parecido y habla con ellas: cuánto tardan en cobrar, qué errores ven en los reportes, cuántas devoluciones tienen. Visita librerías y pregunta con qué distribuidores trabajan bien. Revisa si hay catálogo de otras editoriales en tu materia, porque un distribuidor especializado puede entender mejor tu libro. Y pide el borrador de contrato con tiempo, no en la mesa.
+Analizar el entorno no consiste en acertar qué pasará, sino en saber qué cambios te obligarían a actuar. Para cada grupo de actores pregunta algo concreto. Lectores: ¿dónde descubren los libros que compran y qué les hace recomendarlos? Canales: ¿qué parte de tus ingresos depende de cada uno y con qué aviso puede cambiar sus condiciones? Otras editoriales: ¿quién publica para tu mismo lector y qué hace que tú no haces? Proveedores: ¿qué plazo se ha alargado en el último año?
 
-Lo que te digan es experiencia de personas particulares, no una estadística. Anótalo con fecha y contrasta.
+Las respuestas se obtienen de tus liquidaciones, de conversaciones con libreros, de catálogos ajenos que puedes consultar y de las preguntas que llegan a la propia editorial. Cuando uses un estudio de mercado, anota quién lo hizo, con qué muestra y en qué año. Una cifra sin origen repetida en tres presentaciones sigue siendo una cifra sin origen.
 
-### ¿Y si no hay distribuidor?
+Distingue además tendencia de moda. Una tendencia tiene varios años de señales en fuentes distintas; una moda puede desaparecer antes de que tu libro salga. Si un título tarda doce meses en llegar a librerías, pregunta siempre qué pasará con ese tema dentro de doce meses y no qué pasa hoy.
 
-La autodistribución es razonable cuando el catálogo es muy pequeño, el público está localizado, puedes venderle directamente y los puntos de venta afines son pocos y cercanos. Un fanzine, un libro de una comunidad o una guía local pueden funcionar mejor así. Deja de serlo cuando las horas de envíos y cobros impiden editar el siguiente libro.
+### Participación y decisión
 
-El **modelo mixto** es frecuente: distribuidor para librerías y cadenas, gestión propia para venta directa, ferias, instituciones y tiendas especializadas. Exige que el contrato lo permita y que los datos de todos los caminos se junten en un solo registro.
+El diagnóstico mejora cuando participa quien ve partes distintas: comercial sabe qué dicen las librerías; producción, dónde se atasca el trabajo. Pide aportes por escrito antes de la reunión, para que la voz más fuerte no ordene las demás. Después decide quien tiene el mandato y el directorio aprueba. Participar no es votar cada línea. Di desde el comienzo qué se consulta y qué está decidido.
 
-### Márgenes comparados con la autodistribución
-
-Comparemos honestamente. Sin distribuidor, Faro Chico vendería a una librería con un 40 % de descuento y recibiría 9.000 por ejemplar, frente a los 6.000 que le llegan con Puente. La diferencia son 3.000 u.m. Ahora hay que restar embalaje y transporte, que supongamos en 800 por ejemplar en pedidos pequeños, y las horas de gestión. Si preparar, facturar y cobrar consume 20 minutos por ejemplar en promedio, 300 ejemplares son cien horas. Cada editorial debe valorar esas horas; el error es valorarlas en cero.
+Comunica el resultado en una página: a quién servimos, qué haremos más, qué dejaremos, cómo sabremos si funciona. Si el equipo no puede usarla para rechazar una propuesta, falta precisión.
 
 ## Ejemplo guiado
 
-### Caso 1: la decisión de Faro Chico
+### Caso 1: de la lista de deseos a una elección
 
-Datos ficticios, incluidas las ofertas descritas arriba.
+Material ficticio. Inés parte de la lista: más títulos, más ventas, infantil, audio, premios, cuidar autores. Primero pide datos y construye tres columnas. Hechos: ensayo aporta la mitad del ingreso; el equipo de producción está al límite dos meses al año; hay caja para cinco meses de gastos fijos. Interpretaciones: la narrativa consume promoción desproporcionada. Supuestos: el interés por el ensayo breve se mantendrá.
 
-**Paso 1. Criterios antes de mirar precios.** La editorial escribe qué necesita: presencia en librerías de su ciudad y dos ciudades más; conservar la venta directa y las ferias; poder salir en doce meses; reportes por título; cobro al menos trimestral.
+Luego nombra el problema: dispersión de atención en tres mercados, que impide consolidar el único donde hay ventaja. Formula dos caminos para que el directorio compare. El camino A concentra en ensayo y mantiene el libro práctico como fuente estable. El camino B mantiene las tres líneas y añade audio.
 
-**Paso 2. Filtro de requisitos.** Oferta Ancla exige cuatro novedades anuales y Faro Chico planea dos. Queda en condicional: solo seguirá si se elimina el mínimo.
+| Criterio | Camino A | Camino B |
+| --- | --- | --- |
+| Encaja con la ventaja propia | Sí, red de autoras | Solo en parte |
+| Exige capacidad nueva | Poca | Producción de audio y más promoción |
+| Riesgo principal | Depender de un género | Seguir dispersos con más costo |
+| Renuncia visible | Narrativa nueva | Ninguna declarada |
 
-**Paso 3. Escenarios.** Calcula el costo de distribución de *Huertos* con 300, 600 y 900 vendidos. Puente: 675.000, 1.350.000 y 2.025.000. Ancla, cargando la cuota entera a este título: 690.000, 1.140.000 y 1.590.000.
+Elige A. No porque sea más seguro, ya que concentra riesgo, sino porque usa una ventaja existente y la capacidad alcanza. Para atenuar la dependencia mantiene el libro práctico y fija como condición que ningún tema supere cierta proporción de las novedades.
 
-**Paso 4. Riesgos.** Puente: porcentaje alto si el libro funciona. Ancla: cuota con pocas ventas, liquidación semestral e incumplimiento del mínimo.
+### Caso 2: un objetivo, antes y después
 
-**Paso 5. Negociación.** La editorial escribe una propuesta, como muestra ficticia:
+Antes: «Fortalecer nuestra presencia en ensayo».
 
-> «Nos interesa su red en las tres ciudades. Necesitamos conservar venta directa y ferias, y no podemos comprometer cuatro novedades anuales: ofrecemos dos. ¿Podrían proponer una alternativa sin mínimo, aunque el porcentaje sea distinto?».
+Después: «Pasar de siete a doce ensayos nuevos por año al cuarto año, con al menos ocho de cada doce de autoras o autores con relación previa o recomendados por la red, sin superar la capacidad de producción y manteniendo el margen conjunto de la línea igual o superior al actual. Fuente: plan de catálogo y liquidación semestral. Responsable: gerencia editorial».
 
-**Paso 6. Decisión provisional.** Elegirá Puente por un año, con revisión a los nueve meses y una alerta de salida en el calendario. La razón no es que sea la más barata en todos los escenarios, sino que cumple los requisitos y limita el costo de equivocarse.
+La segunda versión se puede incumplir, y por eso sirve. También muestra un límite: publicar doce ensayos con el mismo equipo exige retirar trabajo de narrativa. Si los contratos vigentes ocupan el primer año, la meta debe crecer de forma gradual: ocho, nueve, once, doce.
 
-### Caso 2: leer una cláusula
+Las iniciativas del primer año quedan así: construir un registro de la red de autoras con temas y disponibilidad; reducir el ciclo de un ensayo de once a ocho meses revisando entregas; acordar con la distribuidora un ritmo de reposición; comunicar a los autores de narrativa la decisión y el cumplimiento de sus contratos.
 
-Fragmento ficticio de contrato, solo para practicar:
+### Caso 3: el escenario que cambia la meta
 
-> «El Distribuidor tendrá la exclusiva de venta de las obras del Editor en el territorio. Los retornos se descontarán en la liquidación que el Distribuidor estime oportuna».
+Ficticio. Antes de llevar el plan al directorio, Inés pide a finanzas que simule un año desfavorable: los ensayos nuevos venden un treinta por ciento menos que el promedio reciente y una librería grande retrasa pagos. Con doce títulos al cuarto año la caja aguanta; con un salto a once en el segundo, baja de los cuatro meses fijados como restricción.
 
-**Problemas.** «Obras del Editor» incluye todo, presente y futuro, sin lista. «Territorio» no está definido. «Venta» abarca, tal como está escrita, la venta directa y las ferias. «Que estime oportuna» deja al distribuidor decidir cuándo descontar.
+Ramiro propone quitar la restricción. Celeste propone aplazar la renuncia a la narrativa para tener más ingresos. Inés rechaza las dos cosas y ofrece otra: subir de ocho a nueve en el segundo año, condicionar el paso a once a que la venta media de los ensayos del año anterior no haya caído, y fijar la comprobación en una fecha concreta. El objetivo final se mantiene; el ritmo queda atado a una señal. El acta recoge quién medirá la venta media, con qué definición y qué ocurrirá si el dato no llega.
 
-**Redacción alternativa para proponer**, sin pretensión jurídica:
-
-> «Exclusiva para los títulos listados en el anexo, en librerías y cadenas del país indicado, con exclusión de la venta directa del Editor, ferias y actos propios. Los retornos se descontarán en la liquidación del periodo en que se reciban y se detallarán por título».
-
-La versión final debe revisarla una persona con competencia legal.
-
-### Caso 3: conciliar la primera liquidación
-
-Datos ficticios. Tras tres meses, Faro Chico recibe este resumen de Puente: recibidos 600, enviados a librerías 410, devueltos 35, vendidos 190, existencias en bodega 225.
-
-**Paso 1. Cuadrar ejemplares.** Recibidos 600 menos enviados 410 son 190 en bodega; más 35 devueltos son 225. La bodega cuadra.
-
-**Paso 2. Cuadrar tiendas.** De 410 enviados, se restan 35 devueltos y 190 vendidos: deberían quedar 185 en librerías. El resumen no lo dice. La editorial lo anota como dato calculado y no confirmado.
-
-**Paso 3. Dinero.** Con las condiciones de Puente, cada vendido deja 15.000 menos 45 % y menos 15 %, es decir, 6.000 u.m. Por 190 son 1.140.000. Si la liquidación muestra 1.026.000, faltan 114.000: el equivalente a diecinueve ejemplares. Antes de acusar a nadie, la editorial pregunta si hay retención, cargos o ventas aún no cobradas.
-
-**Paso 4. Mensaje ficticio.**
-
-> «Recibimos la liquidación. Según nuestro cálculo, 190 vendidos corresponden a 1.140.000 u.m. y el saldo informado es menor en 114.000. ¿Pueden detallar retenciones, cargos o impagos por título? Necesitamos también las existencias en librerías».
-
-La respuesta revela, en el ejercicio, una retención del 10 % que nadie había mencionado en la reunión y que sí figuraba en un anexo. La lección no es desconfiar del proveedor, sino leer los anexos y conciliar siempre.
+El aprendizaje del caso es que un escenario no sirve para asustar ni para adivinar. Sirve para escribir de antemano la decisión que se tomaría, cuando todavía nadie está defendiendo un libro concreto ni corriendo contra una fecha.
 
 ## Práctica
 
-### Taller: tabla comparativa de dos ofertas
+### Taller: tu estrategia en una tarde y una mañana
 
-**Materiales.** Dos ofertas reales con fecha de consulta, o las ficticias de esta clase; una hoja de cálculo.
+**Materiales.** Datos del catálogo de los dos o tres últimos años, caja, capacidad del equipo, mandato escrito en la clase anterior y, si puedes, dos personas que conozcan el caso.
 
-**Tiempo.** Unos 100 minutos.
+**Paso 1, 60 minutos.** Crea `diagnostico.md` con tres columnas: hechos, interpretaciones y supuestos. Anota la fuente de cada hecho.
 
-1. **Requisitos (10 min).** Escribe cinco condiciones que tu título y tu editorial necesitan.
-2. **Extracción (20 min).** Para cada oferta, completa: porcentaje y base, cargos fijos, cargos variables, mínimos, territorio, canales, exclusividad, devoluciones, retención, liquidación, plazo, renovación, salida y seguro. Escribe «no dice» donde falte.
-3. **Costos (25 min).** Calcula el costo total y por ejemplar con tres volúmenes. Muestra las fórmulas.
-4. **Caja (15 min).** Dibuja el calendario de pagos y cobros de un año.
-5. **Riesgos (15 min).** Tres riesgos por oferta y cómo reducirlos.
-6. **Preguntas (10 min).** Diez preguntas para la reunión, ordenadas por importancia.
-7. **Recomendación (5 min).** Una página con la elección, sus condiciones y cuándo revisarla.
+**Paso 2, 30 minutos.** Escribe en cinco frases el problema central. Pide a alguien que proponga otra explicación y contrástalas.
 
-**Entregables.** `comparacion-distribuidores.md` y `escenarios.csv`.
+**Paso 3, 45 minutos.** Redacta dos posicionamientos distintos de verdad y compáralos en una tabla con criterios fijados antes.
 
-### Variante con conversación
+**Paso 4, 30 minutos.** Elige y escribe al menos tres renuncias con lo que liberan y la condición de revisión.
 
-Si puedes, pregunta a un librero cómo prefiere comprar a editoriales pequeñas. Anota la fecha, pide permiso para citarlo y no atribuyas a «las librerías» lo que dijo una.
+**Paso 5, 60 minutos.** Formula tres objetivos y las restricciones que no se pueden violar.
+
+**Paso 6, 60 minutos.** Lista iniciativas del primer año con responsable, horas estimadas y costo. Suma y recorta hasta que quepan.
+
+**Paso 7, 30 minutos.** Escribe supuestos, señales y fecha de revisión. Resume en una página para el equipo.
+
+**Entregables.** `diagnostico.md`, `estrategia-editorial.md` y `estrategia-una-pagina.md`.
 
 ## Ejercicios
 
-### 1. Base del porcentaje
+### 1. La prueba de la negación
 
-Calcula cuánto paga Faro Chico por un ejemplar con 18 % sobre precio al público y con 18 % sobre lo facturado tras un descuento del 40 % a la librería.
+Escribe cinco frases estratégicas de tu caso y niégalas. **Criterio de aceptación:** reescribes las que tengan una negación absurda hasta que exista una alternativa razonable. **Pista:** añade lector, formato o renuncia.
 
-**Criterio de aceptación:** dos cifras y su diferencia. **Solución:** 2.700 y 1.620 u.m.; la diferencia es 1.080 por ejemplar.
+### 2. Separar tres materiales
 
-### 2. Punto de equilibrio
+Toma un párrafo de opinión sobre una editorial y clasifica cada afirmación como hecho, interpretación o supuesto. **Criterio:** cada hecho indica cómo se comprobaría. **Solución comentada:** «los jóvenes ya no leen» no es un hecho sin definir edad, lectura y medición.
 
-Una oferta cobra 14 % más una cuota anual de 180.000; otra, 20 % sin cuota. Precio 15.000. ¿Desde cuántos ejemplares conviene la primera?
+### 3. Dos posicionamientos
 
-**Criterio:** muestra la ecuación. **Solución:** la diferencia por ejemplar es 6 % de 15.000, 900 u.m.; 180.000 dividido por 900 son 200 ejemplares. Con más de 200 conviene la primera, sin contar otras condiciones.
+Redacta dos posicionamientos para la misma casa que obliguen a decisiones distintas de catálogo y canal. **Criterio:** al menos tres decisiones cambian entre uno y otro. **Pista:** si ambos admiten las mismas propuestas, son el mismo.
 
-### 3. Preguntas que faltan
+### 4. Renuncia con costo
 
-Lee la cláusula del caso 2 y escribe seis preguntas que no responde.
+Escribe una renuncia y calcula qué ingreso, relación o satisfacción se pierde. **Criterio:** el costo aparece sin maquillaje y se indica qué obligaciones vigentes se cumplen. **Solución comentada:** cerrar una colección puede dejar sin continuidad a lectores fieles; prevé aviso y disponibilidad del fondo.
 
-**Criterio:** cada pregunta se relaciona con una consecuencia. **Pista:** salida, seguro, daños, reportes, impagos y formatos digitales.
+### 5. Objetivo sin línea base
 
-### 4. Funciones huérfanas
+No sabes cuánto vendes directamente. Formula el objetivo. **Criterio:** no inventa la cifra; fija una medición, un plazo y el momento en que se pondrá la meta. **Pista:** la primera iniciativa es de registro.
 
-Para una autodistribución, asigna cada función de la figura del ciclo a una persona y a un día de la semana.
+### 6. Estrés de la estrategia
 
-**Criterio:** ninguna sin responsable y con horas estimadas. **Pista:** reserva tiempo para reclamar pagos, que casi siempre se olvida.
-
-### 5. Mensaje de negociación
-
-Redacta un correo pidiendo que la exclusividad excluya ferias y que la liquidación sea trimestral.
-
-**Criterio:** tono concreto, razón y alternativa que ofreces a cambio. **Pista:** puedes proponer un plazo de prueba de un año.
+Supón que tu canal principal reduce pedidos a la mitad. Describe qué harías en treinta días. **Criterio:** indica señal, decisión, responsable y qué iniciativa se pausa. **Solución comentada:** primero proteges caja y obligaciones; después revisas si falló un supuesto central.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Elegir solo por el porcentaje | Se ignoran cuotas, mínimos y plazos | Calcular costo total con escenarios |
-| No saber qué es la base del porcentaje | Se asume precio al público | Pedir la definición por escrito |
-| Exclusividad sin excepciones | Se firmó el texto estándar | Reservar canales propios antes de firmar |
-| Saldo negativo inesperado | Retornos descontados después | Provisionar y pedir detalle por periodo |
-| Creer que el distribuidor promociona todo | Se confunde acceso con demanda | Planificar la promoción aparte |
-| Olvidar la fecha de aviso de salida | No se agendó al firmar | Poner alerta con margen |
+| La estrategia sirve para aceptar cualquier libro | Posicionamiento genérico | Define lector, aporte y ventaja; prueba con propuestas reales |
+| Lista de veinte prioridades | Miedo a renunciar | Tres objetivos y renuncias escritas con fecha |
+| Objetivos que son actividades | Se confunde hacer con lograr | Pregunta qué cambiará si la actividad sale bien |
+| Metas copiadas de un deseo | No hay línea base | Mide primero o marca la meta como provisional |
+| El plan anual ignora el documento | Iniciativas sin recursos ni dueño | Cada iniciativa con horas, costo y responsable |
+| Cambios de rumbo cada trimestre | Se reacciona al ruido | Revisa iniciativas; el rumbo solo si falla un supuesto |
+| El equipo se entera por rumores | Comunicación posterior | Comunica en una página y conversa con los afectados |
 
-El error más grave es firmar una exclusividad amplia sin salida clara. Todo lo demás se corrige en el periodo siguiente; eso, no. El segundo es evaluar un proveedor sin hablar con nadie que ya trabaje con él. Una conversación de media hora revela problemas de liquidación que ningún folleto menciona, y aunque sea una sola opinión, te da una pregunta más para hacer.
+El más dañino es la estrategia sin renuncias. Produce la ilusión de haber decidido y deja intacta la dispersión; además, el equipo trabaja más para cumplir lo nuevo sin dejar lo viejo. Si no puedes nombrar qué dejas, vuelve al diagnóstico.
+
+El segundo es confundir un documento atractivo con uno útil. Un diseño cuidado y frases brillantes no dicen qué hacer el martes. Prueba tu estrategia con tres propuestas editoriales: una obvia, una dudosa y una tentadora pero fuera de línea.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia práctica hay entre un distribuidor y un mayorista?**
+1. ¿En qué se diferencia la estrategia del plan anual?
 
 <details><summary>Respuesta</summary>
 
-Habitualmente el distribuidor representa al editor y trabaja activamente su catálogo ante los puntos de venta; el mayorista mantiene existencias y sirve pedidos. Los límites varían, así que hay que preguntar qué funciones asume cada proveedor concreto.
+La estrategia explica las elecciones de varios años y sus renuncias; el plan anual ordena el trabajo, los recursos y las fechas de doce meses que las ejecutan.
 
 </details>
 
-**2. ¿Por qué una cuota fija cambia la comparación según el volumen?**
+2. ¿Por qué «publicar libros de calidad» no es un posicionamiento?
 
 <details><summary>Respuesta</summary>
 
-Porque se reparte entre los ejemplares vendidos. Con pocos, el costo por unidad es alto; con muchos, se diluye. Por eso conviene calcular varios escenarios.
+No dice para quién, qué libros ni con qué ventaja, y su negación sería absurda. No sirve para aceptar ni rechazar nada.
 
 </details>
 
-**3. ¿Qué preguntarías sobre una librería que no paga?**
+3. ¿Cuál es la diferencia entre un hecho y un supuesto?
 
 <details><summary>Respuesta</summary>
 
-Quién asume la pérdida, cómo se informa, qué gestiones de cobro se hacen y si el monto se descuenta de la liquidación de la editorial. La respuesta debe figurar en el contrato.
+El hecho se puede comprobar con una fuente. El supuesto se da por cierto para decidir y todavía no puede probarse, así que se vigila con señales.
 
 </details>
 
-**4. ¿Qué riesgo introduce la liquidación semestral?**
+4. ¿Puede una renuncia incumplir un contrato?
 
 <details><summary>Respuesta</summary>
 
-Retrasa el dinero, lo que puede impedir financiar una reimpresión o pagar proveedores. También tarda más en revelar errores o devoluciones.
+No debe. Las obligaciones vigentes se cumplen o se renegocian con acuerdo, según la ley aplicable. La renuncia afecta a decisiones futuras.
 
 </details>
 
-**5. ¿Contratar distribuidor garantiza ventas?**
+5. Tienes un objetivo de crecer en títulos. ¿Qué restricción añadirías?
 
 <details><summary>Respuesta</summary>
 
-No. Garantiza, en el mejor caso, acceso a puntos de venta y servicios. La demanda depende del libro, del público y de la promoción.
+Una sobre margen, caja o capacidad, para que el crecimiento no se logre publicando libros que pierden dinero o sobrecargando al equipo.
 
 </details>
 
-**6. ¿Por qué hay que leer qué canales abarca la exclusividad?**
+6. ¿Cuándo cambiarías el posicionamiento antes de la revisión prevista?
 
 <details><summary>Respuesta</summary>
 
-Porque si no se excluyen expresamente, la venta directa, las ferias, las compras institucionales o el digital pueden quedar comprometidos.
+Cuando un supuesto central deja de ser cierto de forma clara o ocurre un hecho que amenaza la viabilidad. Un mal mes no basta.
 
 </details>
 
-**7. ¿Qué debe permitirte verificar una liquidación?**
+7. ¿Qué haces si las iniciativas exigen más horas de las disponibles?
 
 <details><summary>Respuesta</summary>
 
-Por título y periodo: envíos, ventas, devoluciones, existencias, importes, cargos y saldo. Con eso puedes conciliar con tus propios registros.
+Recortar, aplazar o sumar capacidad con su costo previsto. No se resuelve suponiendo que el equipo rendirá más.
+
+</details>
+
+8. ¿Para qué se comparan dos caminos antes de elegir?
+
+<details><summary>Respuesta</summary>
+
+Para hacer visibles las renuncias y los riesgos de cada uno con los mismos criterios, y para que el directorio decida sabiendo qué descarta.
 
 </details>
 
@@ -370,75 +362,76 @@ Por título y periodo: envíos, ventas, devoluciones, existencias, importes, car
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Distribuidor | distributor | Intermediario que gestiona venta, logística y cobro de catálogos ante puntos de venta. |
-| Mayorista | wholesaler | Proveedor que mantiene existencias de muchas editoriales y sirve pedidos. |
-| Exclusividad | exclusivity | Reserva de un territorio o canal a un solo proveedor. |
-| Liquidación | settlement statement | Informe periódico de ventas, devoluciones, cargos y saldo a pagar. |
-| Retención | reserve | Parte del dinero que se guarda temporalmente para cubrir devoluciones. |
-| Mínimo | minimum commitment | Cantidad exigida de títulos, novedades o ventas. |
-| Argumento de venta | sales pitch | Resumen breve que permite ofrecer un libro. |
-| Fondo editorial | backlist | Títulos publicados antes que siguen disponibles. |
+| Estrategia | strategy | Elecciones coherentes para lograr un resultado con recursos limitados |
+| Diagnóstico | diagnosis | Explicación de la situación que nombra el problema central |
+| Posicionamiento | positioning | Elección de lector, oferta y ventaja propia |
+| Renuncia | trade-off | Opción que se abandona para concentrar recursos |
+| Objetivo | objective | Resultado buscado con línea base, meta y fecha |
+| Línea base | baseline | Valor de partida contra el que se mide |
+| Restricción | constraint | Condición que no puede violarse al perseguir objetivos |
+| Iniciativa | initiative | Trabajo con responsable, recursos y entregable |
+| Supuesto | assumption | Afirmación dada por cierta que debe vigilarse |
+| Escenario | scenario | Descripción de un futuro posible para probar decisiones |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `comparacion-distribuidores.md`: comparación de dos ofertas con condiciones, costos y riesgos señalados.
+El artefacto es `estrategia-editorial.md`, con diagnóstico, posicionamiento, tres objetivos medibles y lista de renuncias, más el resumen de una página.
 
 Lista de verificación:
 
-- Las dos ofertas están en la misma tabla con las mismas filas.
-- Cada condición tiene fuente y fecha, o está marcada como ficticia o supuesta.
-- La base de cada porcentaje está definida o señalada como desconocida.
-- Hay costo total y por ejemplar en al menos tres escenarios.
-- Se analizan exclusividad, devoluciones, liquidación y salida.
-- La recomendación declara sus condiciones y su fecha de revisión.
+- El diagnóstico distingue hechos, interpretaciones y supuestos.
+- El problema central está en pocas frases.
+- El posicionamiento permite rechazar al menos una propuesta atractiva.
+- Hay un máximo de tres objetivos con línea base o plan para obtenerla.
+- Las renuncias son concretas y respetan compromisos vigentes.
+- Las iniciativas del primer año caben en horas y caja.
+- Existen señales y fecha de revisión.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Condiciones | Solo porcentajes | Cláusulas principales completas | Señala huecos y propone redacción |
-| Costos | Un único número | Tres escenarios con fórmulas | Incluye caja y punto de equilibrio |
-| Riesgos | Genéricos | Específicos por oferta | Con medida para reducir cada uno |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Lista de deseos, sin diagnóstico ni renuncias |
+| Suficiente | Elección clara, tres objetivos y renuncias, con iniciativas del primer año |
+| Sólido | Además, alternativa comparada, escenarios, capacidad comprobada y supuestos vigilados |
 
 ## Límites
 
-Las condiciones de distribución cambian entre países, empresas y épocas. Las ofertas, porcentajes y cuotas de esta clase son inventados para calcular y no son referencia de mercado. Antes de decidir, verifica la vigencia de cada condición por escrito.
+La estrategia no garantiza resultados. Una decisión bien razonada puede fallar por cambios que nadie podía prever, y una mala puede salir bien por suerte. Tampoco sustituye el juicio sobre cada libro: el posicionamiento orienta, no evalúa manuscritos.
 
-Los contratos, la exclusividad territorial y las reglas de competencia dependen de la ley aplicable; esto no es asesoría legal. La clase no desarrolla la lectura cláusula por cláusula de un contrato de distribución, que merecería un estudio propio con apoyo profesional.
+Las herramientas citadas, como el cuadro de fortalezas y amenazas, son convenciones de gestión con críticas conocidas, sobre todo cuando se rellenan sin evidencia. Úsalas como apoyo. Las cifras del caso son inventadas y no describen ningún mercado.
 
-Si usas inteligencia artificial para resumir un contrato, comprueba cada cláusula contra el original y no envíes documentos confidenciales a servicios sin revisar sus condiciones. Declara su uso. En accesibilidad, pregunta si el distribuidor maneja metadatos de formatos accesibles, porque sin ellos esas ediciones son difíciles de encontrar.
+Si usas IA para resumir datos o proponer alternativas, no le entregues información confidencial sin autorización, verifica cada cifra contra la fuente y declara el uso. Una respuesta fluida sobre tendencias del mercado puede estar inventada.
 
-### ¿Cuándo conviene volver a comparar?
+Cuida la accesibilidad: el resumen debe leerse sin depender de colores ni gráficos. Y piensa en las personas afectadas por las renuncias antes de anunciarlas.
 
-Cuando cambie algo que sostenía la decisión: el tamaño del catálogo, el número de novedades, los canales donde vendes, la calidad de las liquidaciones o las condiciones del contrato al acercarse la renovación. Comparar no obliga a cambiar. Cambiar de proveedor tiene costos propios, como retirar existencias, avisar a las librerías y convivir un tiempo con devoluciones del anterior, y esos costos deben entrar en la tabla como una fila más. Si la relación actual falla en un punto concreto, plantea primero ese punto por escrito y da un plazo razonable para corregirlo.
+### Preguntas frecuentes
 
-### ¿Puedo tener dos distribuidores?
+**¿Sirve para una editorial de dos personas?** Sí, en una página. Cuanto menos tiempo hay, más cuesta la dispersión.
 
-Sí, si los acuerdos separan claramente territorios o canales. Si se solapan, habrá librerías que reciben dos ofertas y reportes que no coinciden.
+**¿Y si el directorio quiere todo?** Muestra el costo en horas y caja de cada línea y pide que elija cuál se aplaza. La decisión queda en acta.
 
-### ¿Qué hago si nadie me acepta?
-
-Muchos distribuidores piden catálogo mínimo. Puedes autodistribuir en tu zona, buscar un distribuidor especializado o agruparte con otras editoriales pequeñas, lo que requiere acordar quién factura y cómo se reparte el dinero.
+**¿La estrategia se enseña a los autores?** Se les puede explicar qué busca el catálogo y qué no, porque les ahorra enviar propuestas sin destino. Los objetivos económicos, los escenarios y las valoraciones sobre líneas en cierre son información interna. Prepara una versión pública breve y revisa que no anuncie una decisión antes de haber hablado con quienes afecta.
 
 ## Fuentes
 
-- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: las funciones de distribución y servicio comercial (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: la relación entre editoriales, intermediarios y minoristas (sugerida, no consultada en esta versión).
-- CERLALC, publicaciones sobre comercio y circulación del libro en Iberoamérica. Qué respalda: el contexto regional de la distribución (sugerida, no consultada en esta versión).
-- Cámara Chilena del Libro, información sobre el sector editorial. Qué respalda: punto de partida para identificar actores del mercado chileno (sugerida, no consultada en esta versión).
-- EDItEUR, ONIX for Books, versión 3.1 con revisión 3.1.3 en su página de descargas. Qué respalda: que existe un estándar para intercambiar información de producto entre editoriales, distribuidores y minoristas (oficial, consultada el 2026-12-26).
+- Richard Rumelt, *Good Strategy / Bad Strategy*. Respalda la estructura de diagnóstico, orientación y acciones coherentes. (sugerida, no consultada en esta versión)
+- Michael E. Porter, «What Is Strategy?», *Harvard Business Review*. Respalda la idea de posicionamiento y de renuncias. (sugerida, no consultada en esta versión)
+- Roger L. Martin y A. G. Lafley, *Playing to Win*. Respalda la estrategia como cascada de elecciones. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*. Respalda el contexto de las lógicas del campo editorial. (sugerida, no consultada en esta versión)
+- André Schiffrin, *La edición sin editores*. Respalda la discusión sobre rentabilidad y propósito editorial. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase amplía el eslabón que viste en Cadena del libro: autor a lector. Las devoluciones y los descuentos que aquí aparecieron se calculan en Consignación, devolución y descuentos, y el almacenaje y el envío en Logística y almacenaje. Si distribuyes en digital, Ebooks y distribución digital y Distribución multicanal, de Autopublicación y plataformas online, completan el cuadro.
+La estrategia se alimenta de Modelo de negocio editorial y del Plan editorial y de catálogo, y se apoya en el mandato definido en El rol del gerente editorial: mandato y alcance. Sus objetivos se seguirán en Indicadores de gestión y tablero directivo y sus iniciativas en Calendario maestro y gestión de capacidad.
 
-El siguiente paso es Librerías: independientes, cadenas y online. El distribuidor lleva tu libro hasta ellas, pero quien decide ponerlo en una mesa es la librería. Conserva `comparacion-distribuidores.md`: en la próxima clase verás qué condiciones de compra esperan los puntos de venta y podrás comprobar si las ofertas que comparaste las hacen posibles.
+Elegiste un rumbo. Ahora hay que mirar el catálogo que ya existe y el que viene, y decidir qué conserva su lugar. En Gestión de portafolio de títulos y colecciones clasificarás cada título por lo que aporta y tomarás decisiones que la estrategia vuelve necesarias.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.01](../../39/01/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.03 →](../../39/03/README.md)**
+**[← Clase 39.01](../../39/01/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.03 →](../../39/03/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

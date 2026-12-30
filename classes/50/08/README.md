@@ -1,386 +1,406 @@
 <div align="center">
 
-# 📗 Clase 50.08 — Nuevos formatos: suscripción, serialización, audio, interactivo
+# 📗 Clase 50.08 — Simulador: crisis editorial
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 8 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 8 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 50.07](../../50/07/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.09 →](../../50/09/README.md)**
+**[← Clase 50.07](../../50/07/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.09 →](../../50/09/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-En la clase anterior aprendiste a preguntar qué hay de cierto detrás de una afirmación sobre el futuro del sector. Ahora vas a mirar de cerca varias formas de que un contenido llegue a las personas, más allá del libro que se compra una vez: la suscripción, la serialización, el audio, lo interactivo y las combinaciones de todos ellos.
+En el simulador anterior dirigiste una editorial con meses para pensar. Ahora tienes horas. Traes de Ética, sostenibilidad y responsabilidad editorial la idea de que rectificar es parte del oficio, y de Cadena de suministro, distribución y ventas, cómo circula un libro por distribuidores, librerías y tiendas digitales: eso decide qué tan lejos puede haber llegado un problema. También traes tu registro de errores y la clase sobre gestión de crisis de Dirección y gerencia editorial.
 
-Traes del bloque de audiolibro y oralidad que la versión sonora es una producción con voz, dirección y control de calidad, no una lectura grabada de cualquier manera. Traes del bloque de adaptación y transmedia que pasar una obra a otro medio obliga a decidir qué se conserva y qué se transforma. Traes de los bloques de derechos que cada uso se autoriza.
+El caso conductor es inventado. Editorial Peumo publicó un libro de conservas caseras. Un lector escribe: el tiempo de procesado indicado para una receta de vegetales en frasco parece demasiado corto. Hay 2.300 ejemplares distribuidos y una versión digital en venta. Si el lector tiene razón, alguien podría enfermar. Todavía no sabes si la tiene. Ese «todavía no lo sé» es donde empieza el trabajo.
 
-El caso es el de Marcos Ledesma, personaje inventado, autor de una novela policial terminada llamada *La hora del sereno*. Ha leído que las suscripciones son el futuro, que el audio crece y que las historias interactivas enganchan. Quiere hacer las tres cosas a la vez, con sus ahorros y en cuatro meses. No sabe cuánto cuesta ninguna, ni si tiene derecho a usar la canción que aparece en el capítulo seis.
-
-Producirás `ficha-formatos.md`: dos formatos nuevos aplicados a un título, cada uno con su encaje, su coste, sus derechos, sus riesgos y una condición de parada.
+Las cifras, plazos y nombres son ficticios y sirven para entrenar. Vas a producir `plan-respuesta.md`, `comunicados.md` e `informe-posterior.md`.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir formato, modelo de cobro y canal, y explicar por qué se deciden por separado.
-2. Describir suscripción, serialización, audio, libro interactivo e híbridos, con sus exigencias.
-3. Juzgar si un contenido gana algo en un formato o solo se traslada.
-4. Calcular el coste completo de producir y mantener, con supuestos visibles.
-5. Identificar los derechos adicionales que cada formato requiere.
-6. Reconocer los riesgos de depender de una plataforma y preparar la salida.
-7. Proponer una prueba pequeña y una condición de parada antes de comprometerte.
+1. Distinguir un incidente de una crisis y clasificar su gravedad.
+2. Separar hechos, hipótesis e incógnitas, y decidir con información incompleta.
+3. Diseñar una respuesta por fases con responsables y horas.
+4. Redactar mensajes claros y veraces para cada público afectado.
+5. Coordinar contención en la cadena de distribución.
+6. Escribir un informe posterior que convierta el incidente en cambios verificables.
 
 ## Por qué importa
 
-Un formato nuevo puede abrir lectores que no habrían llegado al libro: quien escucha mientras camina, quien prefiere leer un episodio a la semana, quien necesita una versión sonora porque no puede leer en papel. También puede absorber todo el tiempo y el dinero de un proyecto sin devolver nada, y atar la obra a condiciones que su autor no entendió.
+Los problemas editoriales graves no son habituales, y por eso casi nadie los practica. Cuando llegan, aparecen con presión, correos, opiniones públicas y miedo a perder reputación o dinero. En esas condiciones se toman malas decisiones: negar, minimizar, borrar sin explicar, culpar a un colaborador o publicar un mensaje que hay que desdecir al día siguiente.
 
-La diferencia no suele estar en lo atractivo de la idea, sino en el trabajo que viene después del lanzamiento. Una serie semanal no termina cuando se publica el primer capítulo; empieza. Una suscripción no se vende una vez; se renueva cada mes.
+Ensayar antes ayuda a que la primera hora no sea de improvisación. Un plan no predice la crisis concreta, pero deja decidido quién decide, quién habla, qué se revisa y qué no se hace.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Suscripción | Pago periódico por acceso | Exige valor continuo |
-| Serialización | Obra publicada por partes | El ritmo es parte de la obra |
-| Audio | Interpretación sonora del texto | Añade producción y derechos de voz |
-| Interactivo | El lector actúa y la obra responde | Multiplica rutas, pruebas y mantenimiento |
-| Híbrido | Combinación de formatos y cobros | Suma ventajas y también obligaciones |
+| Triaje | Gravedad y certeza fijan la primera acción | No todo exige la misma velocidad |
+| Hechos | Se separan de hipótesis | Evita afirmar lo que no sabes |
+| Contención | Se detiene la propagación | Reduce daño mientras se verifica |
+| Comunicación | Mensaje por público y momento | Orienta y protege la confianza |
+| Revisión posterior | Causas y cambios | Evita que se repita |
 
 ## La idea, paso a paso
 
-### Tres decisiones que suenan como una
+### Cómo usar el simulador
 
-Cuando alguien dice «quiero sacarlo en suscripción», está mezclando tres cosas. El **formato** es la forma en que existe el contenido: texto en papel, EPUB, audio, aplicación. El **modelo de cobro** es cómo y cuándo entra el dinero: venta por unidad, pago periódico, pago por entrega, aportación voluntaria, licencia a instituciones, gratuidad financiada por otra vía. El **canal** es por dónde llega: librería, plataforma, boletín propio, biblioteca, web.
+No leas la solución antes de responder. Toma el escenario, escribe tus primeras decisiones con hora y solo después compáralas con el ejemplo guiado. La comparación útil no es si coincidiste, sino qué información usaste, cuál ignoraste y qué habría cambiado tu respuesta. Si juegas en grupo, que una persona reparta los datos a cuentagotas, como llegan en la realidad: el aviso primero, el cotejo después, el dictamen más tarde. Recibir todo de golpe convierte la crisis en un ejercicio de redacción y esconde lo difícil, que es actuar sin saber todavía.
 
-Un mismo formato admite varios modelos y canales: un audio puede venderse suelto, entrar en un catálogo por suscripción o prestarse en bibliotecas. Separar las tres decisiones permite cambiar una sin rehacer las otras y ver dónde está realmente el problema.
+### Incidente y crisis
 
-![Comparación entre la venta unitaria, la suscripción y la serialización según qué paga el lector, qué asume quien publica y dónde está el riesgo](../../../assets/diagramas/clases/50-08-1.svg)
+Un **incidente** es un hecho no deseado que exige atención: una errata, un envío equivocado, un retraso. Se vuelve **crisis** cuando amenaza algo importante, como la seguridad de personas, derechos de terceros, la continuidad del negocio o la confianza, y no puede resolverse con la rutina. No es el ruido lo que la define. Una discusión ruidosa en redes puede ser un incidente; un error silencioso en una dosis puede ser una crisis que nadie ha visto aún.
 
-La comparación contrasta tres modelos de relación con quien lee. La venta unitaria concentra el esfuerzo en el lanzamiento; la suscripción lo reparte en una promesa permanente; la serialización ata a la obra a un calendario. La conclusión es que cambiar de modelo cambia el trabajo de quien escribe y edita, no solo la forma de cobrar. La figura simplifica: hay series que se venden como libro al final y suscripciones que incluyen compras.
+La palabra importa porque determina quién participa. Un incidente lo resuelve el responsable del área. Una crisis convoca a dirección, asesoría, comunicación y a quien conozca la materia.
 
-### Suscripción
+### Los tipos que vas a practicar
 
-En un modelo de **suscripción**, las personas pagan de forma periódica por acceder a algo. Hay varias familias. Los **catálogos de plataforma** ofrecen muchas obras por una cuota; quien aporta una obra cobra según las reglas de esa plataforma, que pueden basarse en lecturas, escuchas o un reparto, y que cambian. La **suscripción propia** ofrece tus contenidos a tus suscriptores, por ejemplo un boletín con textos. Los **clubes** envían cada periodo un libro o una selección, con logística física.
+Tres familias cubren mucho: un **error grave en una tirada** (datos peligrosos, nombres o hechos que afectan a terceros, páginas faltantes), una **polémica pública** (acusaciones sobre un autor o un contenido, representación ofensiva, denuncia de plagio) y un **retraso de cadena** (imprenta, transporte, proveedor) que pone en riesgo compromisos. Cada una pide cosas distintas. La primera exige hechos y contención; la segunda, escuchar y no precipitarse en juicios; la tercera, reprogramar y comunicar con honestidad.
 
-La suscripción exige responder cada periodo a una pregunta: ¿por qué seguiría pagando? Quien publica mucho al principio y luego se queda sin material pierde suscriptores. Importan las altas y las bajas; una lista que crece puede esconder que casi todos se van a los dos meses.
+### Triaje: gravedad y certeza
 
-Hay obligaciones hacia el consumidor: informar el precio y la renovación, permitir cancelar y proteger los datos de pago. La normativa varía por país; no es asesoría legal, y conviene comprobarla antes de cobrar nada.
+![Cuatro cuadrantes que cruzan la gravedad posible del daño con el grado de certeza sobre los hechos para decidir la primera acción](../../../assets/diagramas/clases/50-08-2.svg)
 
-**Cuándo tiene sentido:** cuando tienes una producción constante y un público que quiere acompañarla. **Cuándo no:** cuando tienes una sola obra terminada y ningún plan para lo siguiente. Marcos, con una novela, no tiene con qué llenar un segundo año.
+El cuadro cruza cuánto daño podría haber con cuánto sabes. Lo que se ve es que la certeza baja no justifica inacción cuando el daño posible es grave: contienes mientras verificas. Sostiene que la prudencia se reparte según consecuencias. Deja de valer si se usa para escudarse: clasificar algo como «leve y sin confirmar» porque conviene no lo hace leve. Quien clasifica debe escribir la razón.
 
-### Serialización
+Para estimar gravedad, pregunta: ¿puede alguien sufrir un daño físico, económico o de derechos?, ¿a cuántas personas puede llegar y por qué vías?, ¿se puede revertir?, ¿hay menores o personas vulnerables?, ¿existe una obligación legal de avisar a alguna autoridad? La última depende del país y del tipo de producto. No la adivines: consulta.
 
-**Serializar** es publicar una obra por entregas sucesivas. No es un invento digital: la novela por entregas en prensa fue muy común en el siglo XIX. Lo que cambia hoy son los canales y la posibilidad de ver la reacción casi de inmediato.
+En el caso de las conservas, la gravedad posible es alta aunque la certeza sea baja: cuadrante «grave sin confirmar».
 
-Escribir o adaptar para entregas tiene exigencias propias. Cada episodio necesita una unidad: una pregunta que se abre o se resuelve. El final debe invitar a volver sin engañar; un suspense artificial repetido cansa. Hay que recordar lo suficiente para quien leyó hace una semana sin aburrir a quien lee seguido.
+### La primera hora
 
-La decisión más importante es si la obra está **terminada** antes de empezar. Con la obra completa puedes editarla entera, corregir la coherencia y cumplir el calendario. Escribir sobre la marcha permite responder a los lectores, pero arriesga incoherencias que ya no se pueden retirar, agotamiento y abandono. Para quien empieza, tener escritas y revisadas varias entregas por delante es una protección barata.
+Algunas acciones casi siempre conviene hacerlas al principio:
 
-Las **reacciones** de una comunidad son información valiosa y también presión. Decide de antemano qué puede cambiar por lo que digan y qué no. Modera los comentarios y ten normas visibles.
+1. Registrar el aviso con fecha, hora, texto exacto y contacto.
+2. Agradecer a quien avisó y decirle que se está verificando, sin conclusiones.
+3. Designar quién coordina.
+4. Localizar la fuente: la receta, sus versiones, quién la escribió y quién la revisó.
+5. Buscar a alguien con competencia en el tema para verificar.
+6. Guardar copias de todo lo publicado antes de cambiarlo.
 
-Antes de publicar en una plataforma, lee qué derechos le concedes, si exige exclusividad, durante cuánto tiempo y qué ocurre si la retira o cierra. Algunas editoriales consideran publicado lo que ya apareció por entregas; si piensas presentarlo después, compruébalo.
+El último punto es fácil de olvidar. Si borras o sobrescribes sin copia, pierdes la prueba de qué estuvo publicado y cuándo, y podrías parecer que ocultas.
 
-### Audio
+### Hechos, hipótesis, incógnitas y decisiones
 
-El **audiolibro** es una interpretación sonora. Elige entre narración por el autor, por un profesional o, donde se admita, por voz sintética. Cada opción tiene consecuencias. El autor aporta intención, pero no necesariamente técnica ni resistencia. Un narrador profesional aporta oficio y necesita contrato. La voz sintética abarata, con límites de calidad expresiva, condiciones de plataformas que cambian y cuestiones abiertas de derechos y consentimiento, sobre todo si imita una voz real. Si se usa, debe decirse.
+![Cuatro capas de información en una crisis: hechos comprobados, hipótesis, incógnitas y decisiones tomadas con esa información](../../../assets/diagramas/clases/50-08-3.svg)
 
-Una hora de audio terminado requiere varias de trabajo: preparación del guion de pronunciación, grabación, edición, escucha de control, correcciones y masterización según las especificaciones del distribuidor. Verifica esas especificaciones antes de grabar; regrabar es caro.
+La figura ordena la información por su grado de firmeza, y termina en las decisiones que se toman sobre ella. Lo que se ve es que cada decisión depende de capas que pueden cambiar. Sostiene que una buena respuesta dice en voz alta qué es hipótesis. Deja de valer si las capas se rellenan una vez y no se actualizan: en una crisis, la tabla se revisa cada pocas horas y cada cambio se fecha.
 
-El texto puede necesitar **adaptación**: tablas, notas, esquemas e imágenes no se escuchan solos. Hay que decidir si se leen, se resumen, se describen o se ofrecen en un archivo complementario.
+Un ejemplo:
 
-El audio es además una vía de acceso para personas con baja visión o dificultades de lectura, aunque no sustituye a un libro digital accesible: no permite de la misma forma buscar, deletrear o ajustar.
+- **Hecho:** la receta indica un tiempo determinado (copia del libro, página 84).
+- **Hecho:** el manuscrito original indicaba un tiempo mayor.
+- **Hipótesis:** se alteró en la maquetación al copiar una columna de otra receta.
+- **Incógnita:** si el tiempo del manuscrito es seguro. Lo revisará un especialista.
+- **Decisión:** suspender venta y avisar a distribuidores hoy, aunque la verificación siga abierta.
 
-### Libros interactivos
+Fíjate en que ni siquiera el manuscrito original es prueba de seguridad. Que difiera demuestra un error de composición; no demuestra que el texto original fuera correcto.
 
-En una obra **interactiva**, quien lee actúa y la obra responde: elige caminos, consulta mapas, resuelve algo, activa contenidos. Hay un abanico amplio, desde un libro impreso de elecciones con páginas numeradas hasta una aplicación.
+### El equipo y el portavoz
 
-La interacción tiene sentido cuando es parte de la experiencia: decidir por un personaje, practicar un ejercicio con respuesta, explorar datos. Añadir animaciones a una novela no la mejora por sí mismo y puede distraer.
+Una crisis necesita roles claros aunque sean pocas personas: quien **coordina** y decide, quien **verifica** la materia, quien **gestiona la cadena** (distribuidores, tiendas, imprenta), quien **comunica**, y quien **registra** hora a hora. En una editorial de dos, una persona puede llevar varios, pero deben estar nombrados.
 
-El coste crece deprisa. Dos decisiones binarias consecutivas pueden producir cuatro recorridos; diez, muchísimos, si no se reúnen las ramas. Hay que diseñar el **mapa de rutas**, escribir cada una, probar todas y cuidar que no queden callejones por error. En formatos digitales hay además dispositivos, actualizaciones de sistemas y compatibilidad: una aplicación que hoy funciona puede dejar de abrirse. El mantenimiento es parte del presupuesto.
+Conviene un **portavoz** principal. Si tres personas responden a la vez, habrá versiones distintas. El resto del equipo necesita saber qué decir cuando le pregunten: «lo estamos revisando; la persona que responde es...». La instrucción no es silenciar a nadie, sino evitar afirmaciones que nadie verificó. Las obligaciones de confidencialidad de cada persona dependen de su contrato y de la ley.
 
-La accesibilidad debe entrar en el diseño: navegación por teclado, compatibilidad con lectores de pantalla, alternativas a sonido e imagen, control del movimiento. Añadirlo al final es caro y suele quedar mal.
+Piensa también en el autor o la autora. Puede estar asustado, ser atacado públicamente o tener información decisiva. Avísale pronto, antes de que lo lea en redes, y no le traslades la culpa en público.
 
-### Modelos híbridos
+### Contener en la cadena
 
-Un **híbrido** combina formatos o cobros: serie gratuita con venta del volumen final; suscripción que da acceso anticipado; libro impreso con material en línea; financiación colectiva previa a la tirada. Permiten que cada público entre por donde prefiera y repartir riesgos.
+La contención de un libro impreso es más lenta que la de un archivo. Los ejemplares están en librerías, distribuidor, casas de lectores, bibliotecas y quizá en una tienda extranjera. Según la gravedad, las opciones van desde pausar envíos, pedir que se retiren de la venta, comunicar una **fe de erratas**, poner una etiqueta correctora, ofrecer reemplazo o reembolso, hasta una **retirada** completa.
 
-También suman calendarios, derechos y atención. Una campaña de financiación previa crea obligaciones concretas con quienes pagaron, con fechas, envíos y posibles devoluciones; su tratamiento legal y fiscal depende del lugar. Y lo que se regala en un canal puede chocar con las condiciones de exclusividad de otro.
+Para el digital, puede sustituirse el archivo, pero quien ya lo descargó no siempre recibe la actualización: verifica cómo funciona cada plataforma, porque cambia. No asumas que «lo cambiamos» llega a todo lector.
 
-### ¿La obra gana o solo se traslada?
+Haz un inventario de exposición: cuántos ejemplares, dónde, en qué estado y con qué contacto. Ese inventario es la base de cualquier acción y suele revelar cosas que nadie sabía, como un envío a una feria o ventas directas sin registro de correo.
 
-![Secuencia de seis preguntas para decidir un formato: contenido, público, derechos, coste completo, canal y condición de parada](../../../assets/diagramas/clases/50-08-2.svg)
+### Comunicar: qué, a quién, cuándo
 
-La secuencia ordena las preguntas para no empezar por el canal de moda. Sostiene que la primera es sobre la obra: si no gana nada, el resto apenas importa. No es un filtro absoluto: a veces un formato se elige por acceso, como el audio para quien no puede leer el impreso, aunque no transforme la obra; eso ya es ganar algo.
+Cada público necesita algo distinto y todos necesitan la verdad.
 
-Haz la prueba con una página. Léela en voz alta: ¿se entiende quién habla sin ver las comillas? Córtala como episodio: ¿hay un punto de corte natural cada dos mil palabras? Imagina una elección: ¿cambiaría algo importante o sería decorativa?
+- **Lectores:** qué pasa, qué riesgo hay, qué deben hacer **ahora** y cómo contactar.
+- **Autor:** hechos, pasos y su papel en la comunicación.
+- **Librerías y distribuidores:** acción concreta, referencias del libro y plazo.
+- **Equipo:** qué se sabe, quién habla y cómo derivar preguntas.
+- **Medios:** hechos verificados, acción tomada y próxima actualización.
+- **Autoridad o entidad pertinente:** si corresponde, según la ley.
 
-### Coste completo y punto de equilibrio
+Un mensaje útil suele tener cuatro partes: **qué ocurrió** (solo lo verificado), **qué riesgo implica** y a quién, **qué hacer** (instrucción clara, primero) y **qué sigue** (cuándo habrá más información y cómo contactar). Pon la instrucción de seguridad al principio, no después de tres párrafos de disculpas.
 
-![Cuatro cuadrantes que cruzan coste inicial alto o bajo con coste de mantenimiento alto o bajo, con un ejemplo de formato en cada uno](../../../assets/diagramas/clases/50-08-3.svg)
+Evita las frases que suenan a defensa: «en caso de que alguien se haya sentido afectado», «lamentamos el malestar generado por las interpretaciones». Evita también prometer lo que no sabes: «no hay ningún riesgo» antes de verificar.
 
-El cuadro separa lo que cuesta nacer de lo que cuesta seguir viva, y muestra que la segunda columna se olvida. Los ejemplos son orientativos: un audiolibro puede requerir mantenimiento si cambian las especificaciones, y un boletín puede ser barato de mantener para quien ya escribe cada semana.
+### El mensaje provisional
 
-El **coste completo** incluye producción, herramientas, comisiones, atención al público, correcciones, almacenamiento, renovaciones y el tiempo propio. Pon el tiempo aunque no lo cobres.
+Cuando aún no hay respuesta, el silencio deja espacio a los rumores. Un mensaje provisional dice qué se sabe, qué se está haciendo y cuándo volverás a informar. Por ejemplo, para nuestro caso inventado:
 
-El **punto de equilibrio** es cuántas ventas o suscripciones cubren los costes. Se calcula dividiendo el coste fijo entre lo que queda por cada unidad tras restar comisiones y coste variable. Con cifras ficticias: si producir un audio cuesta 900 unidades monetarias y cada venta deja 6 netas, hacen falta 150 ventas. La pregunta útil no es si la cuenta sale, sino de dónde vendrían 150 personas. No inventes porcentajes de comisión: consúltalos en las condiciones vigentes y anota la fecha.
+> «Hemos recibido un aviso sobre el tiempo de procesado de una receta de vegetales en el libro de conservas. Mientras lo verificamos, pedimos no preparar esa receta. Hemos pausado la venta del libro. Publicaremos una actualización mañana antes de las 18:00 con el resultado de la revisión. Contacto: (dirección ficticia)».
 
-### Derechos adicionales
+Es corto, pide una acción prudente, no asegura lo que no sabe y fija una hora. Y hay que cumplirla: si mañana no hay resultado, se publica que no lo hay y cuándo lo habrá.
 
-Cada formato puede usar derechos que el anterior no usaba. El audio implica la interpretación del narrador y posiblemente música; lo interactivo, imágenes, sonidos y programas; una traducción o adaptación, autorizaciones propias. Si firmaste un contrato de edición, mira qué formatos cediste: quizá el audio ya no sea tuyo para decidirlo.
+### Disculparse
 
-Haz una tabla por elemento: texto, cada imagen, cada música, voz, tipografías, código. Para cada uno: quién es titular, qué permite, para qué formato, territorio y plazo. Una canción citada en una novela impresa plantea una cosa; sonar en el audiolibro, otra muy distinta. No es asesoría legal: consulta los casos dudosos.
+Una disculpa clara reconoce el hecho, el efecto y la acción. Una disculpa vacía habla de «errores que pudieron haberse producido» y de «sensibilidades». Pero en algunos contextos, admitir responsabilidad tiene consecuencias legales y conviene consultar antes de formularlo. No es una razón para no decir la verdad ni para retrasar una instrucción de seguridad: la seguridad va primero; la redacción sobre responsabilidades puede revisarse.
 
-### Plataformas y dependencia
+### Los rumores y lo que se dice de ti
 
-Las plataformas traen público y servicios a cambio de reglas que pueden cambiar. Antes de entrar, lee: cómo se calcula el pago, exclusividad y duración, derechos concedidos, datos a los que accedes, causas de retirada, cómo salir. Guarda copia de las condiciones con fecha.
+Cuando no hay información oficial, la gente la reconstruye con lo que tiene. No persigas cada rumor, pero sí corrige los que cambien lo que alguien debería hacer. Si circula que «todo el libro es peligroso» y el problema está en una receta y su sección, aclara el alcance. Si circula que no pasa nada y sí pasa, repite la instrucción de seguridad.
 
-Prepara la salida desde el principio: conserva tus archivos maestros, tus textos originales y, con consentimiento, una forma propia de contactar con tu público. Si la relación con tus lectores vive entera en una plataforma, no es tuya.
+Corrige con hechos, sin repetir más de lo necesario la versión falsa. Empieza por lo cierto: «la receta afectada es la de la página 84 y la sección de conservas en frasco; las demás están en revisión». Acepta también cuando quien te corrige tiene razón: una rectificación rápida de tu propio comunicado cuesta menos que sostener un dato que se vuelve insostenible. Publica la corrección con su fecha y deja visible que corriges, en lugar de editar el mensaje anterior en silencio.
 
-### Del libro al episodio: qué se toca en el texto
+### La polémica pública
 
-Adaptar no es cortar con tijeras. Cuando una obra pensada para leerse seguida pasa a entregas, hay que revisar al menos cinco cosas. La **presentación de personajes**: en un libro puedes recordar quién es alguien pasando unas páginas atrás; en una serie, quien lee quizá no lo haga, así que conviene una seña breve y natural al reaparecer. Las **referencias internas**: «como vimos al principio» deja de funcionar si el principio fue hace dos meses. La **extensión**: episodios muy desiguales desconciertan, salvo que la irregularidad sea parte del pacto. El **ritmo**: un tramo lento que en el libro se atraviesa sin problema puede ser, como entrega suelta, el lugar donde se abandona. Y los **paratextos**: un resumen de lo anterior, el número de entrega y la fecha de la siguiente.
+Si la crisis es una acusación o una crítica, la tentación es responder de inmediato. Antes, verifica: ¿qué se afirma exactamente?, ¿qué hechos puedes comprobar?, ¿a quién afecta? Escucha a quienes reclaman y distingue lo que señalan sobre el libro de lo que se dice sobre personas. No publiques correos, datos ni conversaciones privadas. No prometas retirar ni defender un libro antes de revisar. Y considera que no toda polémica exige respuesta pública: a veces conviene responder en privado a quien tiene una queja concreta.
 
-Cada cambio se registra. Si después publicas el volumen completo, tendrás que decidir si vuelves al texto original o conservas los añadidos, y sin registro no sabrás cuáles eran.
+No borres comentarios críticos solo porque molesten; sí puedes aplicar reglas sobre insultos, amenazas o datos personales, publicadas de antemano.
 
-### Del texto a la voz: preparar el guion
+### El retraso de imprenta
 
-Antes de grabar, haz una pasada solo para el oído. Marca los nombres y palabras de pronunciación dudosa y decide cómo se dicen; anota los cambios de interlocutor que el texto confía a la disposición visual; localiza siglas, cifras, abreviaturas, direcciones web y notas al pie, y decide una forma oral para cada una. Las cursivas que indican pensamiento o ironía necesitan una instrucción para quien narra.
+Aquí no hay riesgo físico, pero sí compromisos. Qué se sabe del nuevo plazo y con qué certeza; qué fechas dependen de él (presentación, preventa, envíos); a quién hay que avisar y en qué orden. La honestidad es comunicar el nuevo plazo cuando lo tengas, ofrecer alternativas (cambiar la fecha del evento, avisar a compradores, reembolso si lo piden) y no anunciar otra fecha que sabes dudosa.
 
-Con ello se prepara una **hoja de pronunciación y de criterios**, hermana de la hoja de estilo. Sirve para que la voz sea coherente entre sesiones separadas por semanas y para que una corrección posterior suene igual que el resto.
+### Preparar antes: lo que un plan deja resuelto
 
-Graba primero un fragmento difícil, con diálogo y alguna palabra complicada, escúchalo con otra persona y con los auriculares y en un altavoz, y comprueba que el archivo cumple las especificaciones del distribuidor elegido. Ese ensayo cuesta una tarde y puede ahorrar regrabar el libro.
+La mitad del trabajo de una crisis se hace cuando no la hay. Un plan de preparación, que ocupa pocas páginas, deja escrito:
 
-### Atender a quien paga
+- Quién decide y quién reemplaza a esa persona si no está.
+- Contactos del distribuidor, imprenta, plataformas, asesoría y especialistas, con horarios.
+- Dónde está el registro de ejemplares por canal y las ventas directas, y quién puede consultarlo.
+- Dónde se publican las actualizaciones: un lugar estable en el sitio, además de redes.
+- Plantillas de mensaje provisional, con huecos para los hechos.
+- Qué decisiones puede tomar cada persona sin consultar, como pausar la venta.
 
-Los formatos de relación continua añaden un trabajo que la venta unitaria casi no tiene: responder. Habrá quien no reciba la entrega, quien quiera cancelar, quien pregunte por un cobro o pida un formato accesible. Decide antes por qué canal se atiende, en cuánto tiempo y quién lo hace.
+La última línea importa mucho. Si pausar la venta requiere una reunión de dirección que tarda dos días, la contención llega tarde. Delegar de antemano acciones reversibles y de bajo coste es una de las decisiones más útiles que se toman con calma.
 
-Las cancelaciones deben ser fáciles. Dificultarlas genera reclamaciones y desconfianza, y en muchos lugares está prohibido o regulado. Cuando alguien se va, una pregunta opcional y breve sobre el motivo da información útil; insistir para retenerlo, no.
+El plan se prueba con simulacros como el de esta clase y se revisa cuando cambian personas, canales o productos. Un plan con un teléfono que ya no existe da una seguridad falsa.
 
-Guarda solo los datos que necesitas. Cada dato personal que acumulas es una responsabilidad: hay que protegerlo, justificarlo y borrarlo cuando corresponda. Usar un servicio de pagos de terceros reduce lo que manejas tú, pero no elimina tus deberes.
+### Decidir con información incompleta
 
-### Qué medir en cada formato
+Casi nunca tendrás certeza a tiempo. Un método sencillo consiste en escribir, para cada decisión urgente, tres líneas: qué pasa si actúo y el problema no existe; qué pasa si no actúo y el problema existe; cuán reversible es cada acción.
 
-Cada modelo tiene indicadores propios, y conviene definirlos antes del lanzamiento. En una **serie**: cuántas personas llegan a cada entrega y en cuál se produce la caída más fuerte. En una **suscripción**: altas, bajas y cuánto tiempo permanece la gente. En **audio**: unidades o escuchas y, si el canal lo ofrece, hasta dónde se escucha. En **interactivo**: qué ramas se recorren y dónde se abandona.
+En las conservas: si pausas la venta y el tiempo era correcto, pierdes ventas unos días y das una explicación. Si no la pausas y era incorrecto, alguien puede enfermar y el daño no se revierte. La asimetría decide. En cambio, una retirada completa con destrucción de stock es cara y difícil de revertir: puede esperar a la verificación. Se escalona la respuesta: primero lo reversible y barato, después lo costoso cuando haya más datos.
 
-No compares cifras entre formatos como si midieran lo mismo: una escucha iniciada no equivale a un libro comprado. Y distingue lo que la plataforma llama de una manera de lo que tú crees que significa; lee la definición. Muchas métricas cuentan aperturas, no lecturas.
+Esa lógica tiene un límite: si cada aviso sin verificar detiene todo, la editorial se paraliza y la gente deja de creer en las alertas. Por eso se exige una razón escrita para cada contención y una fecha para revisarla.
 
-Ten en cuenta los números pequeños. Si tu serie tiene treinta seguidores y pierde seis entre la tercera y la cuarta entrega, puede ser el episodio, unas vacaciones o el azar. Mira varias entregas antes de reescribir.
+### Revisar el antes: cómo llegó hasta aquí
 
-### Exclusividad: lo que cuesta un sí
+Mientras gestionas, alguien puede empezar a reconstruir cómo se produjo el problema, pero sin repartir responsabilidades todavía. Reunir archivos, correos y fechas pronto evita que se pierdan. Lo que no debe ocurrir es que esa reconstrucción retrase la contención o que se convierta en el centro de las reuniones mientras el libro sigue en venta.
 
-Algunas condiciones ofrecen mejor pago o mayor visibilidad a cambio de exclusividad. Antes de aceptarla, escribe qué dejas de poder hacer: vender en tu web, prestar en bibliotecas, publicar fragmentos, ofrecer otro formato, presentarte a un premio. Anota la duración, si se renueva sola y cómo se rescinde.
+Una precaución: si la asesoría indica conservar documentos porque puede haber un reclamo, no se borra nada, ni siquiera borradores que parezcan irrelevantes. Eso depende de cada caso y ley; pregunta antes.
 
-Compara la mejora ofrecida con lo que pierdes, usando tus propios datos cuando los tengas. Si no los tienes, un periodo corto y revisable es preferible a uno largo. Y recuerda que una exclusividad sobre el formato de audio no tiene por qué incluir el texto: lee a qué obra, formato y territorio se refiere. Ante la duda, pregunta por escrito y conserva la respuesta, y si el importe o el plazo importan, consulta a un profesional.
+### Comunicar en distintos canales
 
-### Cuando la respuesta es no cambiar de formato
+El mismo mensaje no funciona en todos lados. En una web, una página estable con fecha y actualizaciones sirve de referencia. En una red social, un texto breve que enlace con esa página. En correo a compradores, la instrucción en el asunto. En librerías, un aviso de una página que puedan colocar junto al mostrador. Por teléfono, un guion corto para que quien atienda no improvise.
 
-Hay obras cuya mejor forma es la que ya tienen. Un manual de consulta con tablas puede perder en audio; un poemario muy visual puede romperse en entregas por correo; una novela breve puede no sostener una suscripción. Decidirlo después de probar una página es un resultado válido de esta clase.
+Comprueba que las versiones coinciden. Si la web dice viernes y el correo dice lunes, el público creerá que ocultas algo aunque fuera un descuido. Una única fuente de verdad interna, con la versión vigente de los hechos y mensajes, evita la divergencia.
 
-También puede haber una forma intermedia más barata: en lugar de un audiolibro completo, una lectura de fragmentos para presentar la obra, si los derechos lo permiten; en lugar de una aplicación, un anexo web accesible con los mapas. Lo importante es que la elección responda a una necesidad de quien lee o a una ganancia de la obra, y no al miedo a quedarse fuera.
+### Medir si el mensaje llegó
 
-### Calendario y capacidad
+Enviar no es comunicar. Pregunta: ¿se abrió el correo?, ¿llamó la librería confirmando que apartó el stock?, ¿la tienda digital retiró la ficha?, ¿cuántos ejemplares quedan sin localizar? Lleva una tabla de acciones con estado: pendiente, enviado, confirmado. La columna «confirmado» es la que importa; lo «enviado» puede haber quedado en una bandeja que nadie mira.
 
-Un formato continuo se planifica al revés que un libro. No basta con saber cuándo estará terminado; hay que saber cuánto ocupa cada semana y qué pasa cuando esa semana falla. Escribe la cadena de una entrega completa: escribir o preparar, revisar, corregir, maquetar o montar, programar, anunciar y responder. Cronométrala con dos entregas de prueba antes de anunciar la frecuencia.
+Para lectores que compraron en librerías, no hay lista de contacto: tu aviso público, el aviso en librerías y, si el riesgo lo justifica, los medios son los caminos. Reconoce que habrá ejemplares que no localices y mantén la información disponible a largo plazo.
 
-Después mira tu calendario real: exámenes, temporada alta del trabajo, vacaciones, cuidados. Coloca ahí las entregas y comprueba cuántas necesitas adelantadas para cruzar cada tramo. Elegir una frecuencia quincenal que cumples vale más que una semanal que rompes al segundo mes.
+### Cuando la crisis es interna
 
-Si intervienen otras personas, como narradora, ilustrador o correctora, sus plazos son parte de la cadena. Acuerda fechas de entrega y de revisión, y quién puede sustituir a quién. Una serie que depende de una sola persona sin margen tiene un punto único de fallo, y conviene nombrarlo como riesgo en la ficha.
+No toda crisis se ve desde fuera. La pérdida de archivos, un acceso no autorizado a manuscritos inéditos o a datos de clientes, o la salida abrupta de una persona clave con conocimientos no documentados son crisis internas. Siguen las mismas fases, con diferencias: la comunicación con afectados puede estar regulada, sobre todo si hay datos personales; la contención implica cambiar accesos; y la continuidad exige que más de una persona sepa dónde están las cosas. No intentes investigar un incidente de seguridad por tu cuenta si no tienes competencia: pide ayuda especializada.
 
-### Bibliotecas e instituciones
+### Cuidar a las personas
 
-No todo el acceso pasa por la compra individual. Las bibliotecas adquieren o licencian libros, audios y contenidos digitales con condiciones propias, que varían según el proveedor y el país: número de préstamos simultáneos, duración de la licencia, plataforma admitida. Algunas instituciones exigen requisitos de accesibilidad y de metadatos para incorporar un producto.
+Las crisis desgastan. Fija turnos, pausas y alguien que reemplace al portavoz. Protege a la persona señalada públicamente, especialmente si hay amenazas: el acoso no es una opinión y puede requerir ayuda externa. No conviertas la sala de crisis en un tribunal interno: habrá tiempo para analizar causas con calma. Y avisa al equipo cuando la fase aguda haya terminado, para que puedan descansar sin sentir que abandonan a nadie; luego agradece el trabajo concreto que hizo cada persona.
 
-Para una obra pequeña, puede ser una vía de lectores que no depende de la publicidad. Investiga cómo compran las bibliotecas de tu entorno y por medio de quién, antes de dar por hecho que un archivo subido a una tienda llegará también allí. Y si tu contrato de exclusividad con una plataforma impide el préstamo, tenlo presente al decidir.
+### El registro hora a hora
 
-### Precio y valor percibido
+El registro es la memoria de la crisis. Cada entrada lleva hora, qué se supo o hizo, quién lo confirmó y qué decisión salió. No es un relato literario ni el lugar para opiniones sobre culpas; es un rastro que permitirá reconstruir sin discusión. Cuando dos personas recuerden de forma distinta cuándo se pausó la venta, el registro responde.
 
-Poner precio en un formato nuevo tienta a copiar al vecino. Mira referencias comparables para situarte, pero calcula desde tus costes y piensa en lo que recibe quien paga: extensión, acabado, frecuencia, posibilidad de conservar el archivo. Una serie que cobra por entrega debe sumar un total que no resulte absurdo frente al libro completo, o explicar qué añade.
+Anota también las decisiones de no actuar, con su razón. Si a las tres de la tarde se descartó una retirada completa porque faltaba el dictamen del especialista, escríbelo: más tarde alguien preguntará por qué no se hizo antes, y la respuesta estará fechada y con el dato que faltaba. Encarga el registro a alguien que no esté redactando mensajes ni llamando al distribuidor, porque quien hace ambas cosas a la vez acaba sin hacer ninguna bien.
 
-No uses precios engañosos, como anunciar un descuento sobre un importe que nunca se cobró; además de dañar la confianza, puede estar prohibido. En algunos países hay normas de precio del libro que alcanzan a determinados formatos y no a otros: compruébalo antes de fijar ofertas o paquetes. Y anota cada precio con la fecha en que lo decidiste y la razón, para revisarlo con datos y no por impulso tras una mala semana.
+### Cerrar la crisis
 
-### La condición de parada
+Una crisis se cierra cuando el riesgo está controlado, los afectados tienen respuesta y las acciones de reparación están en marcha o hechas. No cuando deja de hablarse de ella. Comunica el cierre con lo que se hizo y lo que se cambiará.
 
-Antes de empezar, escribe qué resultado y en qué plazo te harán detener o cambiar, y cómo cumplirás lo prometido a quienes ya pagaron o siguen la serie. Una serie abandonada sin aviso daña la confianza para el siguiente proyecto. Terminar antes, con un cierre digno, es preferible a desaparecer.
+Antes del cierre, confirma también con quien avisó primero qué se hizo y agradéceselo de nuevo. Esa persona suele ser la primera en juzgar si la editorial la escuchó, y su respuesta te dice si la comunicación fue comprensible para alguien que no conoce la jerga del oficio.
 
-### Mantener lo que lanzas
+Luego, el **informe posterior**: línea de tiempo, decisiones con la información disponible, qué funcionó, qué falló, causas y cambios con responsable y fecha. Juzga las decisiones con lo que se sabía entonces, como aprendiste en el registro de errores.
 
-Un formato nuevo no se termina al publicarlo. La suscripción exige entregas en fecha y atención a bajas y cobros; la serialización, continuidad y correcciones visibles; el audio, archivos que reponer si hay un error; lo interactivo, pruebas cada vez que cambian los programas donde funciona.
+![Secuencia de seis fases de respuesta: detectar, evaluar, contener, decidir y comunicar, reparar y aprender del incidente](../../../assets/diagramas/clases/50-08-1.svg)
 
-Antes de lanzar, escribe quién hará cada una de esas tareas, cuántas horas al mes pide y durante cuánto tiempo te comprometes. Súmalo a la hoja de costos. Muchos proyectos calculan la producción y olvidan el año siguiente.
-
-Define también el cierre amable: cómo avisarás, con cuánta antelación, qué ocurrirá con lo ya pagado, dónde quedará accesible el contenido y qué derechos vuelven a cada participante. Las obligaciones hacia quien paga dependen de las condiciones que ofreciste y de la ley aplicable, así que no prometas «para siempre» nada que dependa de una plataforma ajena.
-
-Una prueba útil antes de abrir pagos es preparar por adelantado varias entregas y simular un mes con un imprevisto, como una enfermedad o un archivo rechazado. Si el plan no resiste esa simulación sobre el papel, reduce la frecuencia o la ambición ahora, cuando todavía nadie ha confiado su dinero en el calendario.
+La secuencia muestra que decidir y comunicar ocupan el centro y no el comienzo: antes se evalúa y se contiene. Lo que se ve es que el aprendizaje es una fase con el mismo rango que las demás. Sostiene que responder no termina al apagar el incendio. Deja de valer si se lee como camino recto: nuevos datos devuelven a evaluar, y a veces contener y comunicar ocurren a la vez.
 
 ## Ejemplo guiado
 
-### Caso: Marcos elige dos formatos
+Todo es ficticio, incluidos el libro, los plazos y los mensajes.
 
-Todo lo que sigue es ficticio, incluidas las cifras, que se expresan en unidades monetarias imaginarias (u.m.).
+### Caso: las conservas de Editorial Peumo
 
-**Paso 1, inventario de la obra.** *La hora del sereno*: 70.000 palabras, terminada y corregida, 28 capítulos cortos que acaban en un hallazgo, mucho diálogo, una canción citada.
+**Hora 0.** Aviso de un lector. Se registra y se agradece: «Gracias por escribir; estamos verificando y mientras tanto le recomendamos no preparar esa receta. Responderemos antes de mañana a las 12:00».
 
-**Paso 2, descartar.** Lo interactivo exigiría reescribir la investigación con ramas: la obra no lo pide. La suscripción propia requiere producir de forma continua y no hay segunda obra. Quedan serialización y audio.
+**Hora 1.** Rodolfo Carvajal, coordinador, convoca a Jimena Salas (producción), a la autora y a un especialista externo en conservas. Se guardan copias del libro y del archivo digital.
 
-**Paso 3, texto de muestra.** Final de un capítulo, antes y después de adaptarlo a entrega:
+**Hora 3.** Comparación: el manuscrito entregado por la autora indica un tiempo superior al impreso. Se revisa la maquetación: la columna de tiempos se copió de una receta de fruta. Hipótesis con evidencia. Sigue abierta la pregunta de si el tiempo del manuscrito es seguro.
 
-> Antes: «El sereno guardó la llave. Bastida anotó el dato y se fue a cenar. Ya en casa, repasó las declaraciones hasta que le venció el sueño».
->
-> Después: «El sereno guardó la llave. Bastida anotó el dato, dio tres pasos y se detuvo: la puerta del almacén, la que todos juraban cerrada desde el lunes, estaba entornada».
+**Hora 4.** Decisión: pausar venta, pedir a distribuidor y tiendas que retiren el libro de la venta temporalmente, sustituir el digital. Primer mensaje público provisional. Motivo: riesgo posible grave; una pausa es reversible y el daño a la salud no.
 
-El cambio no añade un truco: mueve al final un hecho que estaba dos páginas después. Si no hubiera existido ese hecho, forzar un sobresalto habría empeorado el texto.
+**Hora 24.** El especialista indica que el método descrito necesita revisión completa antes de publicar un tiempo corregido. Se amplía la medida: la receta se retira y las de la misma sección se revisan.
 
-**Paso 4, fichas.**
+**Hora 30.** Comunicado principal:
 
-| Aspecto | Serie semanal | Audiolibro |
-| --- | --- | --- |
-| Encaje | Capítulos cortos con cierre | Mucho diálogo, pocos elementos visuales |
-| Coste inicial (ficticio) | 120 u.m. | 900 u.m. |
-| Mantenimiento | 2 h por semana durante 28 semanas | Revisiones puntuales |
-| Derechos | Texto propio; revisar condiciones del canal | Narrador y canción |
-| Riesgo | Abandono del público o del autor | No recuperar la inversión |
-| Parada | Menos de 40 seguidores en la entrega 8 | No grabar sin 60 reservas |
+> «Detectamos un error en el libro de conservas: la receta de la página 84 no debe prepararse tal como está impresa. Si la preparó, no consuma el producto y consulte las indicaciones de salud de su país. Retiramos el libro de la venta. Ofrecemos reembolso o un ejemplar corregido cuando haya sido revisado por un especialista. Escriba a (dirección ficticia). Actualizaremos esta información el viernes».
 
-**Paso 5, derechos.** La canción pertenece a terceros. Marcos decide sustituirla por una inventada en todos los formatos, en lugar de grabarla sin permiso.
+Fíjate en el orden: instrucción, riesgo, acción y contacto. No explica todavía de quién fue el error.
 
-**Paso 6, secuencia.** No hará ambos a la vez. Primero la serie, que es barata y dice si hay oyentes potenciales; el audio se decide después con ese dato. Antes tenía tres proyectos simultáneos sin números; después, uno con condición de parada y otro pendiente de evidencia.
+**Mensaje a librerías:** «Retirar de la venta el título (referencia ficticia) y apartar el stock. No destruir: les enviaremos instrucciones de devolución antes del lunes. Si han vendido ejemplares, agradecemos entregar el aviso adjunto».
 
-### Caso 2: la octava entrega
+**Semana 2.** Revisión completa de recetas, aviso al canal, reemplazos. Se mantiene un registro de contactos.
 
-Sigue la ficción. La serie de Marcos empezó con 55 seguidores. En la octava entrega hay 46, por encima de su umbral de 40, de modo que continúa. Pero la caída se concentra entre la tercera y la quinta, que corresponden a los capítulos de interrogatorios.
+**Seguimiento (semana 3).** Peumo revisa la tabla de acciones: el distribuidor confirmó la retirada de 1.400 ejemplares; 600 siguen en librerías sin respuesta; 300 se vendieron directamente a lectores de los que se tiene correo. Los 600 sin respuesta motivan una segunda ronda, esta vez telefónica. El recuento no cierra del todo: los ejemplares regalados o prestados no se pueden rastrear, y el aviso público queda permanente en el sitio para alcanzar a quien los tenga.
 
-Antes de tocar nada descarta otras causas: ¿coincidieron esas semanas con un festivo?, ¿falló el envío?, ¿cambió el día de publicación? Revisa el registro de envíos y comprueba que no. Entonces mira el texto.
+**Informe posterior (extracto).** Causa de origen: copia entre columnas en maquetación. Causa de detección: ninguna revisión contrastaba cifras con el manuscrito; no había revisión técnica de las recetas. Cambios: tabla de datos sensibles separada, verificación por especialista antes de imprenta y cotejo de cifras en la revisión de pruebas. Verificación: en el próximo libro de cocina, adjuntar la firma del especialista al expediente.
 
-No reescribe lo ya publicado. Relee esas entregas y ve que en tres seguidas no cambia lo que el lector sabe: se confirma varias veces la misma coartada. Como la obra completa aún puede editarse para el volumen y el audio, anota el problema, ajusta las entregas futuras de estructura parecida y avisa a sus seguidores solo de lo que les afecta.
+**Antes:** «Contestemos que hemos tomado nota y veamos si alguien más reclama». **Después:** contención en cuatro horas y aviso en treinta.
 
-> «Una observación mía: los interrogatorios repiten información. Para lo que falta, fundiré los capítulos 19 y 20. La serie tendrá 27 entregas en lugar de 28; la fecha final no cambia».
+### Variante: la polémica
 
-El dato no le dijo qué estaba mal. Le señaló dónde mirar; el diagnóstico lo hizo leyendo. Y con 46 seguidores sabe que las 60 reservas para el audio no llegarán todavía. Mantiene la regla escrita: no graba.
+Una reseña viral acusa a un ensayo de la editorial de copiar pasajes de un trabajo académico. Peumo no afirma ni niega en la primera hora. Pide al denunciante las referencias, compara los pasajes, escucha al autor y publica: «Hemos recibido el señalamiento; estamos comparando los textos y responderemos antes del jueves». Si la copia se confirma, se decide con el autor y asesoría: rectificación, cita correcta en nueva edición o retirada. Si no se confirma, se publica la explicación sin burlarse de quien preguntó.
+
+### Variante: el retraso de imprenta
+
+La imprenta avisa de que las 1.000 copias de una antología de poesía no estarán para la presentación, prevista en nueve días. No hay riesgo para nadie; hay compromisos. Peumo anota lo que sabe: el aviso dice «unas dos semanas». Hipótesis: un fallo de maquinaria. Incógnita: si es posible un envío parcial de 100 ejemplares. Decisión: pedir por escrito fecha y opciones antes de anunciar nada, y preparar el aviso.
+
+La imprenta confirma un envío parcial de 120 ejemplares dos días antes del evento. Peumo decide mantener la presentación con esa cantidad, avisar a las librerías que la preventa se entregará en la semana siguiente y escribir a quienes compraron con la nueva fecha y la opción de reembolso. El mensaje dice: «La tirada completa llegará después de lo previsto. El día del evento habrá ejemplares limitados. Si compró en preventa, su envío saldrá la semana del día que le indicamos abajo; si prefiere el reembolso, respóndanos». No se culpa a la imprenta en público, ni se promete una fecha que ella no confirmó.
 
 ## Práctica
 
-### Taller: ficha de dos formatos
+### Taller: la primera jornada de la crisis
 
-**Materiales.** Un título propio, o uno ficticio descrito en media página; acceso a las condiciones de al menos un canal; una hoja de cálculo.
+**Materiales.** El escenario elegido (conservas, polémica o retraso), una persona árbitro si es posible, un reloj, hoja de línea de tiempo.
 
-**Tiempo.** Unas tres horas.
+**Tiempo.** Tres horas, con un reloj ficticio: cada diez minutos reales es una hora de la crisis.
 
-1. **Retrato de la obra (20 min).** Extensión, estructura, elementos visuales, público y estado.
-2. **Preselección (20 min).** Recorre las seis preguntas con cuatro formatos y quédate con dos.
-3. **Prueba de página (30 min).** Adapta una página a cada formato; grábala o córtala.
-4. **Coste (40 min).** Inicial y de mantenimiento, con supuestos y fecha de lo verificado.
-5. **Derechos (30 min).** Tabla por elemento.
-6. **Condiciones del canal (30 min).** Pago, exclusividad, derechos, datos y salida.
-7. **Riesgos y parada (20 min).** Tres riesgos, mitigación y condición escrita.
+1. **Preparación (20 min).** Escribe contactos, roles y exposición estimada.
+2. **Triaje (15 min).** Gravedad, certeza y razón.
+3. **Tabla (20 min).** Hechos, hipótesis, incógnitas y decisiones.
+4. **Plan por fases (30 min).** Acciones, responsables y horas.
+5. **Comunicados (45 min).** Lectores, canal, autor y equipo.
+6. **Inyección de novedad (20 min).** El árbitro añade un dato que cambia algo; reajusta.
+7. **Informe posterior (30 min).**
 
-**Entregables.** `ficha-formatos.md`, `derechos-por-formato.csv` y `prueba-pagina/`.
+**Entregables.** `plan-respuesta.md`, `comunicados.md` y `informe-posterior.md`. Marca todo como simulado. Si una herramienta de IA redactó borradores, verifica cada afirmación y declara el uso.
 
 ## Ejercicios
 
-### 1. Separa las tres decisiones
+### 1. Triaje de cinco avisos
 
-Analiza «queremos un pódcast de pago en una plataforma».
+Clasifica: una tilde en portada, una dosis errónea sin confirmar, un comentario insultante, una factura duplicada, una dirección personal publicada.
 
-**Criterio de aceptación:** identificas formato, cobro y canal y propones una variante cambiando solo uno. **Pista:** ¿se puede cobrar sin esa plataforma?
+**Criterio de aceptación:** cuadrante y primera acción con razón. **Solución comentada:** la dirección personal es grave y confirmada: se retira y se avisa a la persona.
 
-### 2. Corta por episodios
+### 2. Mensaje provisional
 
-Divide un cuento de 6.000 palabras en tres entregas.
+Redacta un mensaje de menos de ochenta palabras para la crisis de retraso.
 
-**Criterio:** cada corte se justifica por el contenido y la segunda recuerda lo necesario en menos de tres frases. **Solución comentada:** si el corte natural no existe, la obra quizá no pida serie.
+**Criterio:** dice qué se sabe, qué se hace y cuándo habrá más. **Pista:** no prometas fecha de entrega sin confirmación.
 
-### 3. Equilibrio
+### 3. Corrige una disculpa
 
-Con un coste fijo de 600 u.m. y 4 u.m. netas por venta, calcula y comenta.
+Mejora: «Lamentamos si a alguien le pudo molestar lo que se interpretó».
 
-**Criterio:** 150 ventas y dos preguntas sobre su origen. **Pista:** añade tu tiempo y recalcula.
+**Criterio:** reconoce el hecho, el efecto y la acción sin atribuir culpa al lector. **Pista:** quita «si», «pudo» e «interpretó».
 
-### 4. Mapa de ramas
+### 4. Exposición
 
-Diseña una historia con tres decisiones que no produzca ocho finales.
+Construye un inventario para un libro con 1.500 ejemplares, venta directa y digital.
 
-**Criterio:** muestras dónde se reúnen las ramas y ningún camino queda sin salida. **Pista:** dibuja nodos.
+**Criterio:** canales, cantidades, contactos y acción posible para cada uno. **Pista:** incluye muestras, ferias y depósito.
 
-### 5. Lee las condiciones
+### 5. Línea de tiempo
 
-Elige un canal y resume en diez líneas qué concedes.
+Ordena los hechos del caso y marca dos momentos en que se decidió con incertidumbre.
 
-**Criterio:** cita dónde está cada punto y la fecha de consulta. **Pista:** busca «exclusiv», «licencia», «terminación».
+**Criterio:** dice qué se sabía y qué dato cambió la decisión. **Pista:** separa «se supo» de «se confirmó».
+
+### 6. Informe sin culpables
+
+Escribe causas y cambios del caso de la polémica.
+
+**Criterio:** tres cambios verificables y ninguna frase sobre la persona. **Pista:** pregunta qué control habría detectado el problema.
+
+**Variante adicional: decide qué delegarías.** Escribe tres acciones que una persona de turno pueda tomar sin consultar a nadie cuando llegue un aviso grave.
+
+**Criterio:** cada una es reversible, tiene límite claro y obliga a avisar después. **Pista:** pausar una venta suele cumplirlo; publicar una explicación de causas, no. **Solución comentada:** si una acción de tu lista cuesta mucho deshacerla, sácala y pásala a la persona que coordina.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tres formatos a la vez | Entusiasmo sin calendario | Secuencia y decide cada uno con datos |
-| Serie que se interrumpe | Se empezó sin margen de entregas | Termina o adelanta varias antes |
-| Audio regrabado | No se leyeron especificaciones | Verifícalas y graba una prueba |
-| Música o imagen sin permiso | Se creyó cubierto por el libro | Inventaría por elemento y formato |
-| Presupuesto sin mantenimiento | Solo se mira el lanzamiento | Presupuesta un año completo |
-| Todo el público en una plataforma | Comodidad | Conserva archivos y una vía propia consentida |
+| Silencio de varios días | Miedo a equivocarse | Publica un mensaje provisional con hora |
+| «No hay riesgo» sin verificar | Deseo de calmar | Di solo lo comprobado |
+| Disculpa sin instrucción | Se prioriza la imagen | Pon primero qué hacer |
+| Cambios sin copia | Prisa | Guarda versiones antes de tocar |
+| Varias voces contradictorias | Sin portavoz | Nombra uno y da guía al equipo |
+| Se culpa a un colaborador | Se busca salida rápida | Investiga causas en privado |
+| Se olvida el canal | Se piensa solo en redes | Inventario de exposición |
 
-El error más caro es presupuestar el nacimiento y no la vida. El más irreversible, conceder derechos sin leer: un lanzamiento se puede retirar, pero una cesión firmada puede durar años.
+El error más grave es retrasar una instrucción de seguridad por proteger la reputación. La reputación se recupera mejor cuando se ve que se actuó a tiempo, pero la razón principal es otra: puede haber alguien en riesgo.
+
+Otro error frecuente es celebrar el final demasiado pronto. El día que bajan los comentarios, todavía puede haber ejemplares sin localizar, reembolsos pendientes y un autor que no ha recibido explicación. Revisa la tabla de acciones antes de declarar nada cerrado, y asigna a alguien que mire el correo de contacto durante las semanas siguientes.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre formato, modelo de cobro y canal?**
+**1. ¿Cuándo un incidente es crisis?**
 
 <details><summary>Respuesta</summary>
 
-El formato es la forma del contenido, el modelo es cómo se paga y el canal es por dónde llega. Se combinan y se deciden por separado.
+Cuando amenaza seguridad, derechos, continuidad o confianza y la rutina no basta; no depende del volumen de ruido.
 
 </details>
 
-**2. ¿Por qué una sola novela casa mal con una suscripción propia?**
+**2. ¿Qué haces ante un riesgo grave sin confirmar?**
 
 <details><summary>Respuesta</summary>
 
-Porque la suscripción exige razones para seguir pagando periodo tras periodo, y una obra única se agota.
+Contener con prudencia mientras verificas, registrando que la base aún es incierta.
 
 </details>
 
-**3. ¿Qué ventaja tiene terminar la obra antes de serializarla?**
+**3. ¿Por qué el manuscrito original no prueba seguridad?**
 
 <details><summary>Respuesta</summary>
 
-Permite editar la coherencia, cumplir el calendario y reducir el riesgo de abandono.
+Porque solo muestra qué había antes de maquetar; el dato original también puede ser erróneo y requiere verificación experta.
 
 </details>
 
-**4. ¿Sustituye el audiolibro a un libro digital accesible?**
+**4. ¿Qué va primero en un mensaje a lectores?**
 
 <details><summary>Respuesta</summary>
 
-No del todo: amplía el acceso, pero no ofrece las mismas posibilidades de búsqueda, deletreo o ajuste.
+Qué deben hacer para protegerse, seguido del riesgo, la acción tomada y el contacto.
 
 </details>
 
-**5. ¿Por qué crece tan deprisa el coste de lo interactivo?**
+**5. ¿Qué se guarda antes de corregir un archivo?**
 
 <details><summary>Respuesta</summary>
 
-Las decisiones multiplican recorridos que hay que escribir, probar y mantener, además de dispositivos y actualizaciones.
+Una copia fechada de lo publicado, para saber qué circuló y cuándo.
 
 </details>
 
-**6. ¿Qué es una condición de parada y cuándo se escribe?**
+**6. ¿Basta con sustituir el archivo digital?**
 
 <details><summary>Respuesta</summary>
 
-El resultado y plazo que harían detener o cambiar el proyecto. Se escribe antes de empezar, con un plan para cumplir lo prometido.
+No necesariamente: quien ya lo tiene puede no recibir la actualización. Verifica cómo opera cada plataforma y avisa.
 
 </details>
 
-**7. ¿Qué revisarías en las condiciones de una plataforma?**
+**7. ¿Cuándo se cierra la crisis?**
 
 <details><summary>Respuesta</summary>
 
-Forma de pago, exclusividad y duración, derechos concedidos, acceso a datos, retirada y salida, con fecha de consulta.
+Cuando el riesgo está controlado, los afectados tienen respuesta y la reparación está en marcha; no cuando deja de comentarse.
 
 </details>
 
@@ -388,77 +408,83 @@ Forma de pago, exclusividad y duración, derechos concedidos, acceso a datos, re
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Suscripción | subscription | Pago periódico por acceso a contenidos o envíos. |
-| Serialización | serialization | Publicación de una obra por entregas. |
-| Audiolibro | audiobook | Versión sonora interpretada de una obra. |
-| Libro interactivo | interactive book | Obra que responde a acciones de quien lee. |
-| Modelo híbrido | hybrid model | Combinación de formatos o formas de cobro. |
-| Punto de equilibrio | break-even point | Volumen en que los ingresos netos cubren los costes. |
-| Exclusividad | exclusivity | Compromiso de no ofrecer la obra por otras vías. |
-| Archivo maestro | master file | Versión fuente de la que salen las demás. |
+| Incidente | incident | Hecho no deseado que exige atención. |
+| Crisis | crisis | Situación que amenaza algo importante y excede la rutina. |
+| Triaje | triage | Priorización según gravedad y certeza. |
+| Portavoz | spokesperson | Persona designada para comunicar hacia fuera. |
+| Contención | containment | Acciones para detener la propagación del daño. |
+| Fe de erratas | erratum | Aviso que corrige errores de una publicación. |
+| Retirada | recall | Recuperación de ejemplares ya distribuidos. |
+| Mensaje provisional | holding statement | Comunicado breve mientras se verifica. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una ficha de dos formatos aplicados a un título.
+El artefacto son el plan de respuesta, los comunicados y el informe posterior de una crisis simulada. El criterio: plan por fases, mensajes claros para los públicos afectados e informe posterior.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Cada formato explica qué gana la obra o quién accede gracias a él.
-- Se distinguen formato, cobro y canal.
-- Hay coste inicial y de mantenimiento con supuestos.
-- La tabla de derechos cubre cada elemento añadido.
-- Las condiciones del canal tienen fecha o marca de no verificadas.
-- Hay tres riesgos y una condición de parada por formato.
+- Triaje con razón.
+- Tabla de hechos, hipótesis, incógnitas y decisiones con horas.
+- Roles y portavoz designados.
+- Inventario de exposición.
+- Mensajes para al menos cuatro públicos, con instrucción primero.
+- Mensaje provisional con hora de actualización.
+- Informe con causas y cambios verificables.
+- Todo rotulado como simulación.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Descripción entusiasta sin costes ni derechos |
-| Suficiente | Dos formatos con costes, derechos y riesgos |
-| Sólido | Además, prueba de página, equilibrio comentado, salida prevista y secuencia razonada |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Evaluación | Sin gravedad | Triaje justificado | Actualiza con datos nuevos |
+| Acción | Lista sin dueños | Fases y responsables | Prevé canal y reversibilidad |
+| Mensajes | Vagos o defensivos | Claros por público | Instrucción, honestidad y seguimiento |
+| Aprendizaje | Sin informe | Causas y cambios | Cambios con verificación |
 
 ## Límites
 
-No se recomiendan plataformas concretas ni se dan comisiones, porque cambian y deben verificarse. No se enseña a programar obras interactivas ni la técnica completa de grabación, que tienen sus propios bloques y oficios. Los ejemplos de costes son inventados.
+Esta clase es un entrenamiento. No sustituye protocolos de una organización, asesoría legal, sanitaria o de comunicación especializada. Las obligaciones de avisar, retirar o indemnizar dependen de la ley aplicable, del tipo de producto y de los contratos, y esto no es asesoría legal.
 
-Las obligaciones hacia suscriptores, el tratamiento fiscal, la protección de datos y la validez de las licencias dependen del país; no es asesoría legal ni fiscal.
+Los datos de salud del ejemplo son ficticios: no uses recetas ni tiempos de este material. Las reglas de tiendas y plataformas sobre archivos y retiradas cambian; verifica vigencia.
 
-Sobre inteligencia artificial: las voces sintéticas y la generación de contenidos plantean cuestiones de consentimiento, atribución y confianza. Declara su uso, no imites la voz de una persona sin autorización y comprueba qué admite cada canal en la fecha en que publiques.
+Las expectativas de disculpa y transparencia varían entre países y comunidades. Sobre ética: el derecho a informar de un error no autoriza a exponer a quien lo cometió. Sobre IA: no permitas que una herramienta publique mensajes sin revisión. Sobre accesibilidad: el aviso debe poder leerse con lector de pantalla y no solo en una imagen.
 
-### Preguntas frecuentes
+### ¿Quién puede publicar en nombre de la editorial?
 
-**¿Puedo publicar gratis por entregas y vender el libro después?** A veces. Depende de las condiciones del canal y de lo que acepten librerías o editoriales posteriores; compruébalo antes.
+Quien el plan designe. Deja claro que las cuentas de redes y el sitio tienen acceso controlado y que alguien más puede publicar si la persona titular no está. Durante la crisis, detén las publicaciones programadas que podrían parecer insensibles: un anuncio alegre del mismo libro en plena retirada daña mucho.
 
-**¿Puedo financiar el audio con aportaciones previas?** Puede ser una forma de comprobar el interés antes de gastar. Define la meta, la fecha, qué recibe cada persona y qué pasa si no se alcanza. Lee las condiciones de la plataforma de financiación y consulta el tratamiento fiscal. Recuerda que cada aportación es un compromiso que tendrás que cumplir aunque el coste suba.
+### ¿Debo responder a cada comentario?
 
-**¿Qué hago con el contenido si cierro la suscripción?** Decídelo antes de abrirla y dilo en las condiciones: si quienes pagaron conservan acceso, durante cuánto tiempo, si pueden descargar sus materiales y cómo se devuelve lo cobrado por periodos no entregados. Avisa con antelación suficiente y borra los datos que ya no necesites según la normativa aplicable.
+No. Responde a preguntas y afectados; publica la información principal en un lugar estable y remite a él. Si hay una instrucción de seguridad, que sea fácil de encontrar.
 
-**¿Cuánto material debo tener antes de lanzar una serie?** No hay una cifra universal. Ten revisadas las entregas suficientes para cubrir tu peor mes previsible y escrito un plan para el caso de que aun así se agoten.
+### ¿Y si el autor quiere responder por su cuenta?
 
-**¿Qué formato tiene más demanda?** Depende del público y del momento. Usa el método de la clase anterior en lugar de una respuesta general.
+Puede hacerlo, es su voz y su nombre. Acuerda con él o ella antes, con calma, qué hechos se pueden afirmar y que la instrucción de seguridad no cambie. Si dos mensajes se contradicen, el público sufre. Cuando no haya acuerdo, publica el tuyo con los hechos verificados y no discutas en público con quien escribió el libro.
 
-**¿Debo anunciar que un formato es una prueba?** Sí, cuando afecta a quien paga o invierte tiempo en seguirlo. Di que es una primera temporada o una edición piloto, cuánto durará con seguridad y qué ocurre al terminar. La franqueza reduce el enfado si decides no continuar, y suele atraer a quienes disfrutan ayudando a afinar algo nuevo. Lo que no puedes hacer es llamar prueba a un producto que cobras como definitivo y abandonar sin cumplir.
+### ¿Y si al final no había error?
+
+Comunícalo con la misma claridad con que avisaste, explica cómo se comprobó y agradece el aviso. Contener mientras verificabas fue la decisión correcta con lo que sabías.
 
 ## Fuentes
 
-- World Wide Web Consortium, EPUB Accessibility 1.1. Qué respalda: los requisitos de accesibilidad de publicaciones EPUB, incluidos los metadatos de accesibilidad. (oficial, consultada el 2026-12-27)
-- Organización Mundial de la Propiedad Intelectual (OMPI), materiales sobre derecho de autor. Qué respalda: la existencia de derechos de reproducción, grabación y adaptación que se autorizan por separado. (oficial, consultada el 2026-12-27)
-- Audio Publishers Association, materiales sobre producción de audiolibros. Qué respalda: que la producción sonora comprende preparación, grabación, edición y control. (sugerida, no consultada en esta versión)
-- Marie-Laure Ryan, Narrative as Virtual Reality. Qué respalda: las formas de interactividad narrativa y sus límites. (sugerida, no consultada en esta versión)
-- Condiciones de uso de cada plataforma de suscripción, serie o audio que consideres. Qué respalda: pagos, exclusividad y derechos vigentes. (sugerida, no consultada en esta versión)
+- W. Timothy Coombs, *Ongoing Crisis Communication*, SAGE. Qué respalda: las fases de una crisis y la comunicación con públicos (sugerida, no consultada en esta versión).
+- Steven Fink, *Crisis Management: Planning for the Inevitable*, 1986. Qué respalda: la idea de fases de desarrollo de una crisis (sugerida, no consultada en esta versión).
+- William L. Benoit, *Accounts, Excuses, and Apologies*, 1995. Qué respalda: el análisis de estrategias de reparación de imagen (sugerida, no consultada en esta versión).
+- Organización Internacional de Normalización, ISO 22361, orientaciones sobre gestión de crisis. Qué respalda: la existencia de un marco de referencia para organizar la respuesta (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica Tendencias: lectura, tecnología y mercados y recurre a los bloques de audiolibro, adaptación y transmedia, y propiedad intelectual.
+Lo practicado aquí vale para incidentes mucho más pequeños: contener primero, decir solo lo comprobado y registrar lo decidido.
 
-La siguiente, Innovación editorial y experimentación, convierte la condición de parada en un método completo de experimentos pequeños.
+Se apoya en Ética, sostenibilidad y responsabilidad editorial, en Gestión de errores y rectificación pública, en Cadena de suministro, distribución y ventas y en Registro de errores y mejora continua. El informe posterior será evidencia en tu portafolio y en la certificación.
+
+El siguiente paso es Simulador: manuscrito problemático. La urgencia baja, pero la decisión sigue siendo delicada: tendrás que diagnosticar un original con problemas y comunicarlo a la persona que lo escribió, antes de que nada llegue a publicarse.
 
 ---
 
 <div align="center">
 
-**[← Clase 50.07](../../50/07/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.09 →](../../50/09/README.md)**
+**[← Clase 50.07](../../50/07/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.09 →](../../50/09/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

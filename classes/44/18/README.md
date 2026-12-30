@@ -1,407 +1,409 @@
 <div align="center">
 
-# 📗 Clase 44.18 — Pitch de adaptación, dossier, tratamiento y paquete
+# 📗 Clase 44.18 — Proyecto: lectura crítica de una obra con marco teórico
 
-**Bloque 44 · Adaptación, transmedia y narrativa multiformato · clase 18 de 20**
+**Bloque 44 · Crítica y teoría literaria · clase 18 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 44.17](../../44/17/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.19 →](../../44/19/README.md)**
+**[← Clase 44.17](../../44/17/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.01 (otro bloque) →](../../45/01/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
+**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
 
 ## Antes de empezar
 
-Ya sabes identificar el núcleo de una fuente, escribir una logline y un tratamiento, planificar imágenes y comprobar la situación de derechos. Ahora tienes que explicar el proyecto a otra persona que no lo conoce, tiene poco tiempo y puede decir que no. Esta clase trata de presentar una adaptación con claridad y sin prometer lo que no está en tu mano.
+Esta es la última clase del bloque y no añade una teoría nueva. Te pide reunir las que ya tienes: la pregunta de lectura y la reconstrucción de argumentos, la voz, el tiempo y la focalización, la historia literaria, la recepción, los enfoques sociales y culturales, la comparación, el corpus, la retórica y las dos clases de escritura que acabas de cursar. En Escribir un ensayo crítico sostuviste una tesis en mil quinientas palabras. Ahora tendrás entre dos mil y tres mil, y una exigencia más: **justificar el marco** con el que lees.
 
-El caso es la adaptación al cine de *El cuaderno de las mareas*, novela inventada: Nora Vidal vuelve a Puerto Cal a vender la casa de su madre y descubre en un cuaderno de mareas que su tío Teo falseó la historia del naufragio en el que murió Dani, hermano de su amigo Bruno. La productora Faro Films, también inventada, ha aceptado escucharla.
+El caso conductor es este. Constanza Riquelme, personaje inventado, quiere hacer su proyecto sobre *Las cartas de la azotea*, una novela ficticia de Rosaura Ulloa. Cuenta cómo Elena, que cuida a una anciana en una ciudad extranjera, escribe a su hija cartas que no envía; los capítulos alternan las cartas con un relato en tercera persona de sus jornadas. Constanza llega con una frase: «voy a aplicar la teoría poscolonial a la novela». No sabe aún qué quiere averiguar.
 
-Vas a producir `pitch-adaptacion.md`, con un pitch de tres minutos, y `dossier-adaptacion.md`, de cuatro páginas.
+Estos pasajes, escritos para la clase, son parte de su evidencia:
+
+> (carta, p. 18) «Aquí me llaman Elena, que es más fácil. Tú no sabes que me llamo así ahora».
+>
+> (relato, p. 41) «Elena subió la compra, ordenó las pastillas por colores y esperó a que la señora se durmiera para sentarse».
+>
+> (carta, p. 96) «No te cuento lo de las pastillas porque preguntarías quién me enseñó, y me enseñé sola, mirando».
+
+Vas a producir `proyecto-lectura-critica.md`: un ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Diferenciar logline, pitch, dossier, tratamiento y paquete.
-2. Escribir y ensayar un pitch de tres minutos.
-3. Organizar un dossier de cuatro páginas con una visión clara.
-4. Explicar el estado de los derechos con exactitud.
-5. Responder preguntas difíciles sin inventar.
-6. Ajustar la propuesta según quién escucha.
+1. Delimitar un proyecto de lectura crítica que quepa en su extensión y en tu plazo.
+2. Elegir y justificar un marco teórico a partir de una pregunta, no al revés.
+3. Combinar, si hace falta, dos instrumentos sin confundir sus supuestos.
+4. Sostener la tesis con análisis textual y discutir al menos una lectura alternativa.
+5. Verificar citas y fuentes, declarar límites y registrar el uso de inteligencia artificial.
+6. Evaluar tu propio trabajo y el de otra persona con criterios explícitos.
 
 ## Por qué importa
 
-Un buen proyecto mal explicado se queda en un cajón. Quien decide necesita entender en minutos qué historia es, por qué merece ese medio, para quién, qué falta y qué riesgos hay. Un dossier largo y vago transmite que ni tú lo sabes. Uno breve y concreto permite decir sí a la siguiente conversación, que es casi siempre lo que de verdad se pide.
+Un ejercicio corto permite ensayar una destreza. Un proyecto obliga a tomar decisiones encadenadas sin que nadie te las dé hechas: qué obra, qué pregunta, qué marco, qué dejar fuera, cuándo parar. Eso es lo que se hace al escribir un artículo, un prólogo, un informe de fondo para un catálogo o un trabajo de grado.
+
+El documento que entregues puede además servirte de muestra. Para que sirva, quien lo lea debe poder comprobar lo que afirmas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Logline | Protagonista, deseo, obstáculo | Fija la historia en segundos |
-| Pitch | Relato breve y vivo | Despierta preguntas |
-| Dossier | Documento para releer | Permite defenderlo ante otros |
-| Derechos | Estado real y documentado | Sin ellos no hay proyecto |
-| Petición | Siguiente paso concreto | Convierte interés en acción |
+| Delimitación | Pregunta, corpus y plazo | Hace el proyecto terminable |
+| Marco | Conceptos y supuestos elegidos | Permite ver y obliga a justificar |
+| Análisis | Pasajes que prueban | Ata la teoría al texto |
+| Alternativa | Otra lectura considerada | Mide la solidez |
+| Verificación | Cotejo de citas y fuentes | Permite confiar |
+| Declaración | Registro del uso de herramientas | Transparencia y responsabilidad |
 
 ## La idea, paso a paso
 
-### Cada documento hace una cosa
+### Qué es un proyecto de lectura crítica
 
-La **logline** condensa la historia en una o dos frases. El **pitch** es la presentación, a menudo oral. El **dossier**, también llamado *pitch deck* cuando es visual, reúne la información para leer después. El **tratamiento** cuenta la historia completa en prosa. El **paquete** es el conjunto de elementos ya asociados al proyecto, como un guion, una directora, una intérprete o una financiación, que lo hacen más viable. Los nombres y extensiones varían entre países, empresas y formatos, así que pregunta siempre qué espera quien lo pide.
+Es un ensayo crítico con sus materiales a la vista: la obra y la edición, la pregunta, el marco y por qué se eligió, el análisis, la discusión de una alternativa, los límites, la bibliografía y la declaración de uso de herramientas. No necesita ser original respecto de todo lo que se ha escrito en el mundo. Necesita ser tu razonamiento, apoyado y honesto.
 
-![Capas de una propuesta de adaptación: logline, pitch oral, dossier, tratamiento y materiales del paquete](../../../assets/diagramas/clases/44-18-1.svg)
+![Secuencia de seis fases del proyecto: elegir obra y edición, observar, formular la pregunta, elegir el marco, argumentar y verificar con declaración de IA](../../../assets/diagramas/clases/44-18-1.svg)
 
-Las capas van de lo más breve a lo más extenso. La conclusión es que cada una debe poder funcionar sola y coincidir con las demás. Deja de valer como orden de escritura: a menudo descubres la logline después de escribir el tratamiento.
+Las fases ordenan el trabajo. Sostienen que las observaciones vienen antes del marco, que es la decisión que más cambia el resultado. La figura deja de valer si se entiende como camino sin retorno: el marco puede llevarte a nuevas observaciones, y la escritura, a reformular la pregunta. Lo que conviene evitar es cerrar el marco antes de haber mirado.
 
-### La logline de una adaptación
+### Qué traes de cada clase
 
-Una logline útil nombra a quien actúa, lo que quiere, lo que se opone y lo que está en juego. Para el caso: «Una mujer que vuelve a su pueblo para vender la casa de su madre descubre que el tío que la crió mintió sobre un naufragio, y debe elegir entre cerrar la venta o romper la única familia que le queda». Se entiende sin conocer el libro, no usa nombres propios que no dicen nada todavía y plantea una elección.
+Antes de empezar, haz inventario de tus instrumentos, porque es fácil olvidar los de las primeras semanas. De la lectura crítica, la diferencia entre lo que un texto dice, lo que sugiere y lo que tú le pones. De la narratología, quién habla, quién percibe, en qué orden y con qué duración. De la teoría, que todo enfoque mira desde unos supuestos. De la historia y la literatura comparada, que un rasgo solo parece nuevo o raro respecto de algo, y que ese algo hay que nombrarlo.
 
-Evita los adjetivos de autoelogio. «Conmovedora», «única» o «imprescindible» no informan y quien escucha las descuenta.
+De la recepción, que el sentido se discute entre texto y lectores situados en un tiempo. De los enfoques sociales y culturales, preguntas sobre quién puede hablar, quién es hablado y qué se da por natural. Del corpus, que «a menudo» se puede contar. De la retórica y el ensayo, cómo se sostiene una tesis. Y de la reseña, la costumbre de no dar por hecho que el lector sabe.
 
-### El pitch de tres minutos
+No tienes que usar todo. Escribe al lado de cada instrumento si tu obra lo pide y con qué pasaje. Los que no puedas unir a un pasaje, déjalos. Ese descarte, hecho a tiempo, ahorra páginas.
 
-Tres minutos son unas cuatrocientas palabras habladas a ritmo tranquilo, aunque depende de cada persona; mide el tuyo. No cabe la novela. Elige el gancho, la situación, el choque principal, una imagen que se pueda ver, la razón del medio, el público, el estado de los derechos y lo que pides.
+### Elegir obra y edición
 
-![Orden de un pitch de tres minutos: gancho, protagonista y conflicto, por qué esta adaptación, público y petición concreta](../../../assets/diagramas/clases/44-18-2.svg)
+Elige una obra que hayas leído entera, que puedas releer y de la que tengas ejemplar. Te acompañará semanas. Una que te resiste suele dar más que una que te resulta transparente. Evita las enormes si tu plazo es corto, o delimita una parte y justifica la elección.
 
-El recorrido reparte el tiempo. La conclusión es que la historia ocupa el centro y los datos la rodean. Deja de valer en reuniones que empiezan por preguntas: si la otra persona quiere conversar, el guion previo es un mapa, no un monólogo.
+Anota la edición, el traductor si lo hay y el año. Si lees una traducción, di qué afirmaciones tuyas dependen de las palabras exactas y si puedes cotejarlas con el original; lo viste en Literatura comparada.
 
-### Por qué esta adaptación
+Comprueba si hay crítica disponible. No es obligatorio que la haya, y en una obra reciente puede no haberla. En ese caso apoyarás el marco en trabajos sobre el problema o el procedimiento.
 
-No basta decir que la novela es buena. Di qué gana la historia en el nuevo medio. En el caso: la novela vive en la memoria de Nora; la película puede poner en el mismo plano el cuaderno, las manos de Teo y la ventana al puerto, y hacer que el público descubra la mentira antes de que se diga. Es una propuesta de lenguaje, no un elogio.
+### Observar antes de teorizar
 
-![Comparación entre un pitch que resume el libro y otro que propone la experiencia en el nuevo medio](../../../assets/diagramas/clases/44-18-3.svg)
+Haz una lectura de observación sin decidir el enfoque. Apunta asimetrías, repeticiones con cambio, rupturas, tensiones y resistencias. Constanza anota: el nombre cambia según quién habla; las cartas callan cosas que el relato muestra; el relato nunca dice lo que Elena piensa; las tareas se describen con gran detalle.
 
-La comparación muestra el cambio de enfoque. La conclusión es que quien escucha compra una película posible. Deja de valer si la fama de la fuente es el principal valor para esa empresa: entonces conviene dar datos verificables sobre ella, sin que sustituyan a la propuesta.
+### De la observación a la ficha
 
-### El dossier de cuatro páginas
+Cada observación merece una ficha con cuatro datos: página, pasaje copiado con exactitud, qué noto y qué pregunto. Separa la tercera de la cuarta. «El nombre Elena aparece en boca de la señora y en el relato» es algo que se ve. «¿Quién eligió ese nombre?» es una pregunta, y quizá el texto no la responda.
 
-Una organización que funciona, sin ser la única: la primera página con título, logline, formato y una imagen de tono propia o con permiso; la segunda con la historia y los personajes principales; la tercera con la visión, el tratamiento de la adaptación, las referencias y el público; la cuarta con derechos, equipo, estado del proyecto, plan y contacto. Deja aire. Un dossier denso no se lee.
+Cuando tengas entre veinte y treinta fichas, agrúpalas en la mesa o en la pantalla. No las ordenes por capítulos, sino por lo que hacen juntas. Aparecerán montones grandes, que son candidatos a problema, y fichas sueltas. Mira las sueltas antes de retirarlas: a veces una de ellas es la resistencia que más tarde obligará a cambiar la tesis.
 
-### Referencias sin copiar
+Marca además qué pasajes conoces de memoria porque te gustan. Son los que tenderás a usar aunque no sirvan.
 
-Las referencias sitúan: «el ritmo de un drama familiar de costa, contenido, con pocos escenarios». Si citas películas conocidas, explica qué tomas de cada una, porque «una mezcla de dos éxitos» no dice nada y promete resultados que no controlas. No pegues en el dossier fotogramas, fotografías o ilustraciones ajenas sin permiso, sobre todo si va a circular.
+### La pregunta
 
-### Público y mercado sin inventar
+La pregunta nace de las observaciones y tiene que caber. Demasiado grande: «¿cómo representa la literatura la migración?». Demasiado pequeña: «¿cuántas veces aparece la palabra pastilla?». Con medida: «¿Qué relación construye la novela entre lo que Elena calla en sus cartas y lo que el relato muestra de su trabajo, y qué efecto tiene esa relación sobre nuestra idea de quién es ella?».
 
-Describe a quién puede interesar por lo que la obra es: espectadores de dramas de secretos familiares, lectores de la novela si existen. No escribas cifras de audiencia, ventas o presupuesto que no puedas sostener. Si tienes datos de la edición, cita la fuente y la fecha. Si no, di que están por confirmar.
+Una pregunta útil empieza a menudo por «cómo» o «qué hace», permite respuestas rivales y señala qué partes del texto habrá que mirar.
 
-### La cadena de derechos
+### El marco teórico
 
-Quien produce necesita saber de quién es cada cosa y poder demostrarlo. Se llama a menudo cadena de titularidad: el recorrido documentado desde la autora hasta quien quiere producir. La organización mundial de la propiedad intelectual lo destaca al explicar cómo se vive del derecho de autor en el cine, junto con la diferencia entre ceder y licenciar. Para el dossier, di una de estas cosas con exactitud: soy la autora y los derechos audiovisuales están libres; tengo una opción firmada hasta tal fecha; he pedido permiso y no hay respuesta; la obra está en dominio público en tales países según esta verificación. No digas «tengo los derechos» si solo tienes una conversación.
+El **marco teórico** es el conjunto de conceptos y supuestos desde los que formulas y respondes la pregunta. No es la lista de autores que te gustan ni un capítulo de historia de una escuela. Para cada concepto pregúntate qué te permite ver que sin él no verías, qué da por supuesto y qué dejaría fuera.
 
-### Paquete y apoyos
+Constanza tiene tres candidatos. La **narratología** permite describir con precisión la diferencia entre la primera persona de las cartas y una tercera que ve desde fuera. Los **enfoques sobre género y trabajo de cuidados** preguntan qué se reconoce como saber y quién lo realiza. La **perspectiva poscolonial** interroga relaciones de poder heredadas entre lugares y quién nombra a quién; requiere saber si la novela sitúa sus países en una relación de ese tipo. En la ficción que manejamos, el país de destino y el de origen no se nombran. Aplicar el marco sin ese dato sería ponerlo ella.
 
-Si alguien se ha comprometido, di en qué términos. Una directora que leyó el texto y mostró interés no está adjunta. Poner su nombre sin permiso rompe confianza y puede tener consecuencias. Un paquete pequeño y cierto vale más que uno grande e imaginado.
+Decide por la pregunta. Constanza escoge la narratología como instrumento principal y los estudios sobre cuidados como marco que da alcance a lo observado. Deja la lectura poscolonial como alternativa que discutirá.
 
-### A quién se lo cuentas
+![Cuatro cuadrantes que cruzan si el marco permite ver algo nuevo y si la obra puede contradecirlo](../../../assets/diagramas/clases/44-18-2.svg)
 
-A una productora le importa viabilidad y derechos; a una plataforma, encaje con lo que programa; a un fondo, sus bases, que a menudo exigen documentos y formatos concretos; a una editorial que negocia, la estrategia de la obra. Lee las condiciones vigentes antes de enviar y respeta los canales: muchas empresas no aceptan material no solicitado.
+La matriz cruza dos preguntas: si el marco permite ver algo y si la obra puede desmentirte. Sostiene que un enfoque que confirma todo no está leyendo. Deja de valer como prueba mecánica: la posibilidad de fallar se aprecia al buscar de verdad el contraejemplo, y no al rellenar el cuadrante.
 
-### El ensayo en voz alta
+### Cómo comparar dos marcos antes de decidir
 
-Un pitch leído en silencio siempre parece más corto y más claro de lo que es. Dilo en voz alta, de pie, con un cronómetro a la vista. La primera vez suele sobrar un minuto. No hables más deprisa para que quepa: quita una idea entera. Marca en el texto dónde respiras y dónde quieres que la otra persona se quede pensando. La pausa después de la palabra del cuaderno vale más que una frase explicativa.
+Haz una prueba de media hora con cada candidato sobre el mismo pasaje. Con la narratología, la frase de la compra muestra una mirada externa y una serie sin pensamiento. Con los estudios sobre cuidados, muestra una competencia, ordenar medicación, que organiza el día y que no recibe nombre. Con la perspectiva poscolonial, invita a preguntar por qué una extranjera cuida y con qué nombre, pero para responder harían falta datos sobre la relación entre los dos países que la novela no ofrece.
 
-Grábate y escucha sin mirar el texto. Anota las muletillas, los nombres que aparecen sin presentación y los momentos en que tu voz baja. Luego ensaya con alguien que te interrumpa, porque en la sala te interrumpirán. Si después de una pregunta no sabes volver al hilo, ten una frase de retorno: «y eso nos lleva a la decisión que tiene que tomar».
+La prueba no decide cuál es verdadero. Dice cuál responde a tu pregunta con la evidencia que tienes. Guarda las tres notas: la que descartes puede ser tu lectura alternativa o el primer límite que declares.
 
-No memorices palabra por palabra. Memoriza el orden y las dos o tres frases exactas, como la logline y la petición. Un recitado rígido se rompe ante el primer imprevisto.
+### Combinar marcos
 
-### Las preguntas que van a llegar
+Dos instrumentos pueden trabajar juntos si cada uno responde a una parte distinta: uno describe cómo está hecho el texto y otro por qué eso importa. Los problemas aparecen cuando sus supuestos se contradicen y no se advierte, por ejemplo si uno busca la intención de la autora y otro sostiene que no es pertinente. Más marcos no hacen el trabajo más profundo. Con tres mil palabras, dos es mucho.
 
-Prepara respuestas cortas para las previsibles. ¿Cómo termina? Se dice: quien evalúa no es un público al que proteger de la sorpresa. ¿Por qué película y no serie? Porque hay una sola elección, una semana y pocos personajes; si alguien propone serie, pregunta qué se añadiría y no aceptes en el momento una transformación que no has pensado. ¿Quién la dirigiría? Puedes describir el tipo de mirada que buscas sin nombrar a nadie que no haya aceptado. ¿Cuánto cuesta? Di qué escenas encarecen, como la noche del temporal en el mar, y cómo podrían resolverse desde el muelle.
+### Un párrafo de marco, antes y después
 
-Cuando una sugerencia te desagrade, no discutas de inmediato. Pregunta qué problema intenta resolver. A menudo la persona ha detectado una debilidad real y propone una mala solución. Agradece, anota y responde después.
+Versión de partida, ficticia: «La narratología es una disciplina muy importante que estudia los relatos. Muchos autores han escrito sobre ella y la focalización es uno de sus conceptos». No define nada ni dice para qué.
 
-### Adaptar el pitch según el tiempo
+Versión revisada: «Distingo quién cuenta de desde dónde se percibe. En las cartas, Elena cuenta y percibe; en el relato, una voz en tercera persona registra lo que hace sin entrar en lo que piensa. Esa diferencia permite comparar lo que ella dice saber con lo que se la ve saber. No me dirá si la autora aprueba su silencio».
 
-Conviene tener tres tamaños: una frase para un pasillo, treinta segundos para una presentación y tres minutos para una reunión. Los tres cuentan la misma historia. Si la frase habla del mar y la de tres minutos de la herencia, algo está sin decidir. Escribe los tres en el mismo archivo y compáralos cada vez que cambies uno.
+El segundo párrafo define lo necesario con palabras de trabajo, lo ata a la obra y declara un límite. La referencia a la fuente de la distinción se añade con la página que hayas leído. Si tu explicación del concepto no mencionara nunca la novela, podría pertenecer a cualquier ensayo, y esa es la señal para rehacerla.
 
-### El dossier como objeto de lectura
+### Exponer el marco en el ensayo
 
-Quien lo recibe lo abrirá quizá en un teléfono y lo reenviará. Cada página debe tener un título que diga su conclusión, como «Una elección en una semana», en lugar de «Sinopsis». El tamaño de letra debe leerse sin ampliar. Exporta a un formato que conserve el diseño y comprueba que el texto se pueda seleccionar y que las imágenes tengan descripción. Nombra el archivo con el título del proyecto y la fecha, para que nadie confunda versiones.
+Dedícale poco espacio propio, entre una quinta y una cuarta parte como orientación, y hazlo volver durante el análisis. Define cada concepto con la fuente que has leído, di por qué lo eliges y qué no te permitirá decir. Una justificación sirve si otra persona podría discutirla: «uso la noción de focalización porque la diferencia entre lo que sé por las cartas y lo que veo en el relato es el objeto de mi pregunta».
 
-Incluye en la última página una forma de contacto profesional y la versión. No pongas información personal que no quieras que circule.
+### Fuentes críticas y teóricas en un proyecto
 
-### Personajes en el dossier
+Distingue tres clases de fuente. La obra que estudias es la fuente primaria. La crítica sobre ella, si existe, te dice qué se ha discutido. La teoría te da conceptos. Un proyecto con mucha teoría y nada sobre la obra ni sobre el problema corre el riesgo de repetir lo que la teoría ya sabía.
 
-No escribas fichas psicológicas extensas. Para cada personaje central, dos o tres líneas con lo que quiere, lo que oculta y cómo cambia. «Teo quiere que la casa se venda antes de que se revisen papeles; oculta que recibió un aviso; acaba teniendo que decirlo o perder a su sobrina». Con eso, quien lee ve el motor y puede imaginar un intérprete. Los secundarios se nombran solo si cambian algo.
+Lee cada fuente con una pregunta. No necesitas un libro entero para usar un concepto, pero sí el capítulo completo donde se define, para no tomar una frase al revés. Anota también lo que la fuente no dice. Una autora que estudió el cuidado en instituciones no estaba hablando de cartas en una novela: el traslado lo haces tú y debes justificarlo.
 
-### El tono, mostrado
+Cuando dos fuentes discrepen en la definición de un término, elige una, dilo y mantén el uso. Cambiar de sentido a mitad del ensayo es el equívoco que viste entre las falacias.
 
-En lugar de escribir que es «intimista y tenso», incluye un párrafo de muestra con la voz de la película: lo que se ve en la primera escena, escrito en presente y en pocas líneas. O un fragmento breve de diálogo. La muestra permite juzgar; los adjetivos solo piden fe.
+### El análisis
 
-### Imágenes de apoyo
+Organízalo por las afirmaciones que sostienen la tesis. En cada sección, pasaje, descripción precisa, interpretación y vínculo con la pregunta. Alterna la mirada cercana, unas líneas, con la de conjunto, la distribución de cartas y relato. Si afirmas que algo ocurre «siempre», cuéntalo; si no lo has contado, di «con frecuencia en los pasajes examinados».
 
-Una fotografía propia de un puerto, un boceto tuyo o una viñeta del storyboard pueden fijar el tono. Si las encargas, acuerda el uso y el crédito. Las imágenes generadas automáticamente pueden sugerir rostros y lugares que no podrás producir o que recuerdan a personas y obras reales; si las usas, dilo y no presentes una imagen como diseño aprobado.
+### De dónde sacar una alternativa de verdad
 
-### Cuando presentas la obra de otra persona
+Si no se te ocurre ninguna lectura rival, búscala en cuatro sitios. Cambia de sujeto: qué vería quien mirase desde la hija, desde la anciana o desde el narrador. Cambia de marco y repite la prueba sobre tus tres mejores pasajes. Pregunta a alguien que haya leído la obra qué entendió, antes de contarle tu idea. Y revisa las fichas sueltas que no encajaban en ningún montón.
 
-Si adaptas algo que no escribiste, el pitch debe decir de quién es y con qué permiso lo presentas. Sin autorización puedes hablar de tu interés con quien tiene los derechos, pero no ofrecer a terceros lo que no controlas. Una opción tiene plazo y condiciones: comprueba que sigue vigente el día de la reunión y que te permite enseñar material a otras empresas.
+Una alternativa merece espacio cuando explica algo que tu tesis explica peor. Si solo niega la tuya sin dar cuenta de ningún pasaje, no te pone a prueba. En el caso de Constanza, la lectura de la protección sirve porque ilumina las cartas sobre el cansancio y el dinero, y obliga a decir por qué no basta para las que rozan el oficio.
 
-### Confidencialidad
+### La lectura alternativa
 
-Algunas reuniones piden firmar antes de leer; otras empresas piden que tú firmes que no reclamarás por ideas parecidas. Lee antes de firmar y consulta si no entiendes el alcance. Envía el material por el canal indicado y guarda registro de a quién, cuándo y qué versión. Esa lista ayuda a hacer seguimiento sin insistir a ciegas.
+Exige al menos una, presentada en su mejor forma. Puede venir de otro marco, de un crítico o de un lector. Di qué pasajes la apoyan, qué explica mejor que la tuya y por qué, aun así, sostienes la tuya o la modificas. Que dos lecturas convivan es un resultado legítimo si dices en qué se separan.
 
-### Después de la reunión
+### El sujeto de cada afirmación
 
-Manda en uno o dos días un mensaje breve: agradece, resume lo acordado y envía lo prometido. Si prometiste el tratamiento, que coincida con lo que contaste. Si no hay respuesta, un recordatorio cortés pasado un tiempo razonable es suficiente. Un no con razones es información; anótalas y busca si se repiten en varias reuniones antes de cambiar el proyecto.
+En un proyecto largo se cuelan cambios de sujeto que alteran lo que se afirma. «Rosaura Ulloa denuncia», «la novela denuncia», «el relato muestra», «Elena se queja» y «el lector puede entender» son cinco afirmaciones distintas y piden pruebas distintas. La primera necesita documentos sobre la intención; la última, al menos un argumento sobre cómo el texto orienta, y para hablar de lectores reales, sus testimonios.
 
-### El tratamiento que acompaña la propuesta
+Repasa tu borrador subrayando los sujetos de los verbos de opinión. Donde pusiste «la autora quiere» casi siempre querías decir «el texto hace». Y donde pusiste «el lector siente», quizá solo puedas decir que la disposición del pasaje invita a esperar o a juzgar algo.
 
-El tratamiento es el documento que más se pide después de un pitch que interesa. Cuenta la historia completa, en presente, con el final, en la extensión que te indiquen. No es el dossier alargado ni el guion resumido. Cada párrafo avanza por causas: porque Nora encuentra el cuaderno, pregunta; porque pregunta, Teo acelera la venta; porque él acelera, ella busca a Bruno. Si puedes sustituir «porque» por «y luego» sin que se note, la historia todavía es una lista.
+### Los límites
 
-Comprueba la coherencia entre documentos con una tabla pequeña: nombres, edades, fechas, lugares y la decisión final. Las contradicciones entre el pitch y el tratamiento aparecen en la segunda lectura, justo cuando alguien empieza a tomarte en serio. Cambiar un detalle en un archivo obliga a revisar los otros dos.
+Los límites declarados no son disculpas. Di qué no miraste, de qué depende tu conclusión y qué la refutaría. Una sola obra no autoriza conclusiones sobre un género; una traducción limita lo que puedes decir del estilo; una búsqueda bibliográfica parcial impide afirmar novedad.
 
-### La visión de adaptación en una página
+![Capas de abajo arriba: ejemplar y fuentes verificadas, análisis textual, marco y alternativa, y tesis con límites declarados](../../../assets/diagramas/clases/44-18-3.svg)
 
-La tercera página del dossier es la que distingue tu propuesta de una sinopsis. Responde tres cosas. Qué se conserva: la elección de Nora y la relación con Teo. Qué cambia: la memoria contada se vuelve objetos y escenas presentes, y los saltos de tiempo se reducen. Qué se añade: una escena en la lonja que reúne lo que en el libro estaba repartido. Cada decisión lleva su motivo en una frase. Quien lee entiende que has pensado en lo que no cabe y no prometes la novela entera.
+Las capas resumen la construcción. Sostienen que la tesis no puede ser más firme que su base. No debe leerse como orden de redacción: escribirás casi siempre el análisis primero y la introducción al final.
 
-Menciona también el riesgo principal y cómo piensas abordarlo, por ejemplo que el conflicto es interior y que la respuesta es el objeto del cuaderno y el control de la venta. Nombrar el problema antes que la otra persona transmite oficio.
+### La hoja de verificación
 
-### Formato y escala del proyecto
+El archivo `verificacion.md` es el testigo de tu cuidado. Basta una tabla con una fila por cita o dato: número, texto tal como aparece en tu ensayo, fuente, página, fecha de cotejo y resultado. Los datos sobre el mundo, una fecha de publicación, un premio, una declaración, van en la misma hoja que las citas.
 
-Decir película, serie, corto o podcast condiciona todo. Indica duración aproximada o número de episodios si lo has decidido, número de localizaciones principales y de personajes, y épocas. Esos datos permiten estimar el tamaño sin que tú calcules un presupuesto. «Dos tiempos, tres localizaciones y una noche en el mar» dice más que «producción contenida».
+Hazla mientras escribes y ciérrala al final. Cada vez que modifiques un párrafo con cita, marca la fila como pendiente. Las paráfrasis también se comprueban, aunque de otra manera: vuelve al pasaje original y pregúntate si quien lo escribió aceptaría tu versión.
 
-Si el proyecto podría existir en dos formatos, presenta uno como propuesta principal. Ofrecer todo a la vez sugiere que no sabes qué historia quieres contar.
+Con las fuentes consultadas en línea, anota la dirección y el día, y guarda lo que las normas y la ley permitan. Una página puede cambiar o desaparecer. Si no pudiste acceder a un texto que querías usar, no lo cites; puedes mencionar en los límites que existe y no lo has consultado.
 
-### El estado del proyecto
+### Citas verificadas y bibliografía
 
-Una línea honesta ahorra malentendidos: novela publicada o inédita, tratamiento terminado, guion en primera versión o sin empezar, muestra disponible. Añade lo que sigue y en cuánto tiempo, si puedes cumplirlo. No llames «guion terminado» a un borrador que aún no has releído.
+«Verificada» significa cotejada por ti con la fuente: las palabras, la puntuación, la página y la edición. Una cita que no puedas cotejar no entra. La bibliografía separa, si tu norma lo pide, la obra estudiada de la crítica y la teoría, y sigue un único estilo.
 
-### Pedir algo que se pueda conceder
+Lleva desde el primer día un registro de fuentes: referencia, dónde la consultaste, fecha si es en línea, qué tomaste. Las referencias reconstruidas al final son la vía más común a los errores.
 
-La petición más útil es pequeña y concreta: que lean el tratamiento, una reunión con desarrollo, una carta de interés para una convocatoria o una conversación sobre una opción. Pedir «producir la película» en la primera reunión obliga a la otra persona a decir que no. Piensa qué puede decidir quien te escucha; alguien que evalúa proyectos quizá solo pueda recomendar a otra persona, y entonces tu petición es que lo haga y tu trabajo, darle un documento que pueda defender sin ti.
+### Privacidad y materiales de otros
 
-### Cuando el dossier viaja sin ti
+Antes de introducir cualquier texto en un servicio externo, comprueba si tienes derecho a hacerlo y qué hace el servicio con lo que recibe. La obra que estudias suele estar protegida. El borrador de un compañero no es tuyo. Un testimonio puede contener datos personales. Las condiciones de cada servicio cambian: verifica las vigentes.
 
-Imagina que la persona de la reunión reenvía el archivo a su jefa, que no oyó nada. ¿Entiende en un minuto qué es? ¿Sabe quién eres y cómo contactarte? ¿Puede saber que los derechos están libres? Haz la prueba con alguien ajeno: dale cinco minutos con el dossier y pídele que presente él el proyecto a una tercera persona. Lo que omita o deforme señala qué página no funciona. Es la prueba más parecida a lo que ocurrirá.
+Si una persona leyó tu borrador y aportó una idea importante, reconócela en una nota. La transparencia que pides a la herramienta vale también para la ayuda humana.
 
-### Cómo se revisa la honestidad del texto
+### La declaración de uso de inteligencia artificial
 
-Recorre el dossier y marca cada afirmación verificable: derechos, personas, premios, ventas, fechas. Junto a cada una debe haber un documento o una fuente en tu carpeta. Lo que no lo tenga se reescribe como intención («busco», «me gustaría», «está por confirmar») o se quita. También revisa lo implícito: una fotografía de una actriz junto al nombre de un personaje sugiere que participa. Evítalo.
+Entrega con el ensayo una declaración que diga si usaste herramientas de inteligencia artificial y, en caso afirmativo, cuál, con qué versión si la conoces, cuándo, para qué, qué aceptaste o descartaste y cómo comprobaste el resultado. Si no la usaste, dilo. El repositorio ofrece una plantilla de declaración de uso de IA.
 
-### Si te rechazan
+La herramienta no es fuente. Puede sugerir objeciones que tú evalúas o señalar un párrafo confuso. No debe inventarte la bibliografía, las citas ni la lectura. La responsabilidad del texto es de quien lo firma. Si tu institución o publicación tiene normas propias, mandan.
 
-El rechazo es habitual y puede deberse a razones ajenas al proyecto: calendario, línea editorial, presupuesto del año. Pide, con tacto, una sola razón si la relación lo permite, y no discutas. Guarda el registro y actualiza el dossier solo cuando varias respuestas apunten a lo mismo. Mientras tanto, mejora la muestra de guion; una escena excelente suele convencer más que otra versión del folleto.
+### Saber cuándo cambiar de rumbo
 
-### La primera frase
+Fija al final de la segunda semana un momento de decisión. Si para entonces la pregunta no tiene respuesta provisional, no sigas acumulando lecturas. Reduce: una parte de la obra, un solo marco, un procedimiento. Si la obra entera no da, cámbiala ahora, no la víspera.
 
-Los primeros segundos deciden si la otra persona escucha o mira el reloj. Hay varias entradas legítimas. La situación con plazo: «Tiene una semana para vender la casa donde creció». La imagen: «En el margen de un cuaderno de mareas hay una sola palabra». La pregunta: «¿Qué harías si quien te crió hubiera mentido sobre la noche en que murió tu amigo?». Elige la que más se parezca al tono de la obra y pruébalas. La pregunta directa puede sonar a anuncio; la imagen exige que la siguiente frase sitúe enseguida a la protagonista, o quien escucha no sabrá de quién hablas.
+Conserva versiones con fecha. Permiten recuperar un párrafo eliminado y, sobre todo, mostrar cómo evolucionó la tesis, algo que un lector de tu proceso, un tutor o una editora, puede querer ver.
 
-Antes del gancho conviene un dato de orientación muy corto, el título y el formato, para que nadie pase el primer minuto preguntándose si hablas de un documental.
+### Planificar el tiempo
 
-### Nombres propios y vocabulario
+Con un plazo de cuatro semanas, una distribución posible: la primera, relectura y observaciones; la segunda, fuentes, pregunta y plan; la tercera, borrador; la cuarta, objeción, revisión y verificación. Reserva margen: la verificación ocupa más de lo que se cree y una fuente puede tardar en llegar. Si se acorta el plazo, reduce la pregunta, no la verificación.
 
-En un pitch, cada nombre ocupa memoria. Usa uno, quizá dos, y llama al resto por su relación: su tío, su amigo de infancia, la antigua farera. «Teo», «Bruno», «Amparo» y «Dani» seguidos en veinte segundos son cuatro desconocidos. Evita también los términos internos de tu mundo que aún no has explicado. En el dossier puedes nombrarlos a todos, con una línea cada uno.
+### Cómo saber que has terminado
 
-### Referencias honradas al origen
+Haz cinco preguntas antes de entregar. ¿Puedo decir la tesis sin mirar? ¿Cada sección hace algo que las otras no hacen? ¿Hay un lugar donde un lector informado diría «eso no está en el texto»? ¿La alternativa está contada de modo que alguien la defendería? ¿He cotejado cada cita con la edición que figura en la bibliografía?
 
-Si la novela tiene una acogida que puedas demostrar, como una edición publicada o una reseña, una línea con su fuente ayuda. No la conviertas en el argumento principal y no recortes una cita de manera que cambie su sentido. Si la obra está inédita, no hace falta disimularlo: lo que se evalúa es la propuesta.
-
-### Negociar no es parte del pitch
-
-No discutas cifras ni condiciones en la presentación. Si alguien las plantea, agradece el interés y propón tratarlas por escrito, con tiempo para consultarlo. Una frase dicha con entusiasmo, como «podéis quedaros con todo», puede complicar la conversación posterior. Lo mismo vale para cambios creativos: puedes mostrarte abierta a escuchar sin conceder en la sala.
-
-### Presentar en pareja
-
-Si vais dos, repartid de antemano quién cuenta la historia, quién responde sobre derechos y quién cierra. No os corrijáis delante de quien escucha; anotad y aclarad después por escrito. Una sola voz para la historia mantiene el tono, y la otra puede observar en qué momento cambia la atención.
-
-### Presentaciones a distancia
-
-En una videollamada, la pantalla compartida compite con tu cara. Cuenta el pitch mirando a la cámara y enseña el dossier solo si lo piden o al final. Comprueba antes el sonido y el enlace, y ten el archivo listo para enviarlo. Si el pitch se manda grabado, respeta la duración exacta de las bases y revisa que los subtítulos sean correctos.
-
-### Un banco de decisiones
-
-Guarda en un documento aparte lo que decidiste no contar y por qué: la subtrama de Amparo, el piso de Nora en la ciudad, la infancia con Bruno. Cuando alguien pregunte por ellos tendrás respuesta, y si el proyecto crece a serie, ahí estará el material. Ese documento no se envía; es tu reserva.
-
-### La historia en cinco oraciones
-
-Cuando el minuto central del pitch se atasca, prueba a reducirlo a cinco oraciones con un trabajo cada una. La primera presenta a la protagonista y su situación. La segunda, lo que rompe esa situación. La tercera, lo que ella intenta. La cuarta, lo que se lo pone más difícil. La quinta, la elección final y lo que cuesta cada lado. En el caso: vuelve a vender; encuentra el margen del cuaderno; pregunta sin acusar; su tío adelanta la firma y su amigo pide la verdad para la placa; debe decidir entre la venta tranquila y la lectura en voz alta. Si una oración no cambia nada respecto a la anterior, sobra o está mal elegida.
-
-Después vuelve a vestirlas con una o dos imágenes. El esqueleto garantiza la causa; la imagen hace que se recuerde.
-
-### Los temas, al final y en una línea
-
-La memoria, la culpa y la lealtad pueden aparecer en el dossier, pero como consecuencia de la historia. «Una historia sobre cuánto cuesta decir la verdad a quien te crió» funciona si ya contaste el caso. Al principio, los temas suenan intercambiables y podrían pertenecer a cientos de proyectos.
-
-### Qué no prometer sobre la adaptación
-
-No prometas fidelidad total, que es imposible y además no suele ser lo que interesa. Tampoco anuncies continuaciones que no has pensado, ni un universo entero a partir de una historia cerrada. Si hay posibilidades para otros medios, menciona una en una frase y deja claro que la propuesta presente se sostiene sola.
-
-### La versión del dossier para cada reunión
-
-Mantén un archivo maestro y deriva copias con cambios pequeños, fechadas y con el destinatario en el nombre. Anota qué cambiaste en cada una. Así evitas mandar a una empresa una petición dirigida a otra, y puedes saber qué versión tiene cada persona cuando te llame.
-
-### Los nervios y el cuerpo
-
-Hablar ante alguien que decide pone nervioso, y eso se maneja con preparación más que con consejos de actitud. Lleva la primera frase muy ensayada, porque es cuando más cuesta arrancar. Ten agua. Si te pierdes, di dónde estabas y sigue; casi nadie recuerda una pausa y todos recuerdan una disculpa larga. No necesitas actuar la película: hablar con calma de algo que conoces bien transmite más que un entusiasmo forzado. Y deja que la otra persona hable. Un silencio después de la petición es normal; esperar unos segundos evita que retires lo que acabas de pedir.
-
-### Tomar notas y escuchar
-
-Lleva una libreta y anota las objeciones con sus palabras. Si vais dos, que una se dedique a ello. Al terminar, escribe el mismo día qué preguntas hubo, en qué momento aumentó o cayó la atención y qué prometiste. Ese registro convierte cada reunión, haya o no acuerdo, en material para mejorar la siguiente.
+Si las cinco tienen respuesta satisfactoria, los cambios que quedan son de acabado. Si una falla, ahí está el trabajo, y es preferible entregar con un límite declarado que disimular el hueco con una frase segura.
 
 ## Ejemplo guiado
 
-**Versión descartada del pitch, inicio.** «Mi novela tiene trescientas páginas y cuenta muchas cosas sobre la memoria, el mar y las mujeres de una familia a lo largo de décadas. Todo empieza cuando la protagonista, que se llama Nora, recuerda su infancia…»
+### Caso 1: de «aplicar una teoría» a una propuesta
 
-Problemas: empieza por el formato de la fuente, enumera temas y no muestra ningún choque.
+La propuesta inicial de Constanza era una línea. Después de observar, escribe esta:
 
-**Versión propuesta, completa en esquema hablado.**
+> **Obra:** Rosaura Ulloa, *Las cartas de la azotea* (novela ficticia del ejemplo).
+> **Pregunta:** ¿qué hace la alternancia entre cartas y relato con el saber de Elena sobre su trabajo?
+> **Tesis provisional:** las cartas minimizan un saber que el relato exhibe; la novela hace que el lector reconozca como oficio lo que la protagonista no puede presentar así a su hija.
+> **Marco:** focalización y voz; trabajo de cuidados como trabajo que pide conocimiento.
+> **Alternativa:** lectura de la omisión como protección de la hija, sin relación con el valor del trabajo.
+> **Límites:** una obra; no se estudia la recepción; no se afirma nada sobre la autora.
 
-«Una mujer vuelve a su pueblo para vender la casa de su madre muerta. Tiene una semana. Su tío, que la crió, quiere que firme cuanto antes. Vaciando el trastero, ella encuentra un cuaderno de mareas donde su madre anotó, la noche de un naufragio, una sola palabra: Aviso. Ese naufragio mató al hermano de su amigo de infancia. Y el tío lleva veinte años contando que nadie pudo saber que venía el temporal.
+Una tutora ficticia, Natalia Arrieta, devuelve una sola pregunta: «¿Qué pasaje te haría abandonar la tesis?». Constanza responde: una carta en la que Elena describiera su trabajo como oficio aprendido y con orgullo sin reservas. Vuelve a releer las cartas buscándolo.
 
-Ella puede firmar, irse y dejar que la versión de la familia siga en pie. O puede leer el cuaderno en voz alta y quedarse sin la única familia que le queda.
+### Caso 2: el pasaje que obliga a precisar
 
-En el libro todo ocurre dentro de su cabeza. En la película ocurre en una cocina: un hombre corta pan, ella envuelve tazas y hablan de la inmobiliaria mientras el público ya sabe lo que él ignora.
+Encuentra algo cercano en la página 96: «me enseñé sola, mirando». Elena sí sabe que aprendió. Lo que no hace es contarlo. La tesis no se derrumba y debe cambiar: no es que Elena ignore su saber, sino que sabe y decide no enviarlo, ni siquiera escrito. La nueva formulación:
 
-Es un drama contenido, pocos personajes, un puerto y una casa, para quien disfruta los secretos que se ven antes de decirse. Los derechos audiovisuales son de la autora y están libres. Busco una productora que quiera desarrollar el guion conmigo y me gustaría enviarles el tratamiento esta semana».
+> «La novela separa saber algo y poder contarlo: el relato muestra la competencia, las cartas la reconocen apenas para retirarla, y el hecho de no enviarlas deja al lector como único destinatario de ambas cosas».
 
-**Paso 1.** La situación y el plazo aparecen en tres frases.
-**Paso 2.** La palabra del cuaderno es la imagen que se recuerda.
-**Paso 3.** La elección cierra la historia sin contar el final, que sí va en el tratamiento.
-**Paso 4.** El párrafo del medio justifica la adaptación con una escena.
-**Paso 5.** La petición es pequeña y posible.
+Es mejor que la primera y nació de buscar en contra.
 
-**Revisión.** «Veinte años» debe coincidir con la cronología del tratamiento; si la biblia dice otra cifra, se corrige. «Los derechos están libres» es cierto solo en este caso inventado: en el tuyo se sustituye por tu situación real.
+### Caso 3: un párrafo de análisis
 
-**Página de derechos del dossier.** «Obra: novela inédita de la autora. Derechos audiovisuales: en poder de la autora, sin opciones ni cesiones firmadas. Colaboraciones: ninguna persona adjunta todavía».
+> «El relato describe el trabajo en series de verbos: "Elena subió la compra, ordenó las pastillas por colores y esperó a que la señora se durmiera para sentarse" (p. 41). No hay adjetivos ni pensamiento; el narrador la mira desde fuera. El orden importa: sentarse es lo último y está condicionado al sueño de otra persona. Los colores indican además un método, que nadie en la escena le ha dado. La carta de la página 96 confirmará de dónde viene, y explicará por qué no lo cuenta: la pregunta de la hija, "quién me enseñó", llevaría a una respuesta que Elena presenta como carencia».
 
-### Segundo caso: la versión de treinta segundos
+Observa los límites del párrafo: «que nadie en la escena le ha dado» se refiere a la escena; para decir que nadie en la novela se lo da habría que revisarla entera.
 
-«Es una película sobre una mujer que vuelve a vender la casa de su madre y encuentra la prueba de que su tío mintió sobre un naufragio. Tiene una semana para decidir si firma y calla o habla y pierde a su familia. Los derechos están libres y tengo el tratamiento. ¿Puedo enviárselo?» Son cuatro frases: historia, elección, estado y petición. Se ha sacrificado el cuaderno como imagen concreta; si el tiempo permite una frase más, es la primera que conviene recuperar. Compara con la logline: coinciden en protagonista, obstáculo y apuesta, que es la prueba de que las tres versiones hablan del mismo proyecto.
+### Caso 4: la alternativa
 
-### Tercer caso: presentar para una serie
+La lectura rival dice que Elena calla para no preocupar a su hija. Tiene apoyo: varias cartas evitan el cansancio y el dinero. Constanza la concede en lo que explica y muestra lo que no: una carta protectora podría presumir de lo que sabe hacer, que no preocupa a nadie. El silencio sobre la competencia pide otra explicación. No demuestra que la suya sea la única; muestra que la protección no basta.
 
-Si la productora pregunta por una serie, no basta con repetir el pitch más despacio. Una versión posible diría que cada episodio corresponde a un día de la semana de venta y sigue una mirada distinta sobre la noche del naufragio. Hay que comprobar que cada mirada aporta una información nueva y que la elección de Nora no se diluye. Escribe en el comentario qué se gana, como el espacio para Amparo, y qué se arriesga, como la urgencia. No presentes esta variante si no la has trabajado; di que puedes explorarla y en qué plazo.
+### Caso 5: la verificación encuentra un error
 
-### Qué entra en cada archivo
+En la última ronda, Constanza coteja la carta de la página 18. Su borrador dice «Aquí me dicen Elena»; el ejemplar dice «me llaman». Es una palabra y el argumento no cambia, pero revisa todas las citas que copió la misma tarde y halla otra con una coma desplazada. Las corrige y anota en `verificacion.md` cuáles cotejó, cuándo y con qué edición.
 
-En `pitch-adaptacion.md` pon el texto hablado, su duración medida, las pausas marcadas, las versiones de una frase y de treinta segundos, y las respuestas a cinco preguntas. En `dossier-adaptacion.md` pon las cuatro páginas, separadas con un título cada una, y al final la versión y la fecha. Las notas internas, como el banco de decisiones, van en otro lugar para que no se envíen por descuido.
+Encuentra además una afirmación sin apoyo en la conclusión: que la novela «fue recibida como un libro sobre la migración». Lo recordaba de una conversación. No tiene ninguna reseña a la vista. La elimina. En su lugar escribe que la recepción queda fuera de este estudio.
+
+El ensayo final es más modesto que el borrador en dos líneas y más fiable en todas. Nadie habría notado el primer cambio; quien sí lo hubiera notado habría dudado de lo demás.
+
+### Caso 6: la declaración
+
+Constanza había pedido a un asistente de inteligencia artificial objeciones a su plan. Escribe: herramienta utilizada, fecha, que le dio cinco objeciones, que una coincidía con la de la protección de la hija, que otra citaba un estudio que no pudo encontrar y descartó, y que ninguna frase del ensayo procede de la herramienta. La declaración ocupa un párrafo y permite a quien evalúa saber qué fue suyo y cómo lo comprobó.
 
 ## Práctica
 
-**Materiales.** El proyecto que adaptaste, su tratamiento, la situación de derechos, un cronómetro, dos archivos.
+### Taller: el proyecto
 
-**Tiempo.** Tres a cuatro horas.
+**Materiales.** La obra, su ficha, tus lecturas críticas y teóricas, la plantilla de declaración y tus entregas anteriores del bloque.
 
-1. (20 min) Escribe tres loglines y elige una.
-2. (40 min) Redacta el pitch y cronométralo.
-3. (15 min) Recorta hasta tres minutos.
-4. (90 min) Monta el dossier de cuatro páginas.
-5. (20 min) Ensaya con una persona que pregunte.
-6. (20 min) Corrige lo que no entendió.
+**Tiempo.** Unas veinticinco horas repartidas, sin contar la primera lectura.
 
-**Entregable.** `pitch-adaptacion.md` y `dossier-adaptacion.md`.
+1. **Propuesta de una página (2 h).** Obra, pregunta, tesis provisional, marco, alternativa y límites.
+2. **Observaciones (4 h).** Fichas con página.
+3. **Fuentes (5 h).** Al menos tres leídas, registradas.
+4. **Plan (2 h).** Primera frase de cada sección y palabras previstas.
+5. **Borrador (6 h).** Análisis primero.
+6. **Lectura ajena (1 h).** Que alguien resuma tu tesis y marque dónde se pierde.
+7. **Revisión y verificación (4 h).** Tres rondas; cotejo completo.
+8. **Declaración y entrega (1 h).**
+
+**Entregables.** `proyecto-lectura-critica.md`, con su bibliografía y su declaración de IA; aparte, `propuesta.md` y `verificacion.md`.
+
+### Reparto orientativo de palabras
+
+Para 2.500: introducción 300, marco 450, tres secciones de análisis de 400, alternativa 300 y conclusión con límites 250. Ajusta según la pregunta.
 
 ## Ejercicios
 
-**1. Logline.** Escribe una sin nombres propios ni adjetivos de elogio. *Criterio:* se entiende deseo, obstáculo y apuesta.
+### 1. Tres preguntas
 
-**2. Treinta segundos.** Cuenta el proyecto a alguien y pide que lo repita. *Criterio:* conserva la elección. *Pista:* si repite el tema y no la historia, falta conflicto.
+Escribe una demasiado amplia, una demasiado estrecha y una con medida sobre tu obra.
 
-**3. Una escena.** Escribe el párrafo «por qué este medio» con una imagen concreta. *Criterio:* no usa «visual» ni «cinematográfico» como argumento.
+**Criterio de aceptación:** explicas qué texto habría que mirar para la tercera. **Pista:** si no sabes dónde buscar, es demasiado amplia.
 
-**4. Derechos.** Redacta tu situación en tres líneas. *Criterio:* cada afirmación tiene documento o se declara pendiente.
+### 2. Justificar el marco
 
-**5. Preguntas duras.** Responde «¿por qué ahora?», «¿cuánto cuesta?» y «¿qué pasa si cambiamos el final?». *Criterio:* sin inventar. *Solución comentada:* para el coste, puedes decir qué lo encarece y que no tienes presupuesto elaborado.
+En 150 palabras, di qué permite ver, qué supone y qué deja fuera.
 
-### Tres destinatarios
+**Criterio:** menciona un pasaje concreto. **Solución comentada:** «lo elijo porque es importante» no justifica nada.
 
-Reescribe la última frase del pitch para una productora, para una convocatoria de desarrollo y para tu editora. *Criterio:* cada petición es algo que esa persona puede conceder. Compara qué cambia en lo demás y explica por qué la historia se mantiene igual.
+### 3. El pasaje refutador
 
-### Oír el propio pitch contado por otro
+Describe qué encontrarías si tu tesis fuera falsa y búscalo.
 
-Haz tu pitch a alguien y, al día siguiente, pídele que lo cuente sin notas. Escribe lo que recuerda, lo que inventa y lo que olvida. Lo inventado suele llenar un hueco que dejaste; lo olvidado quizá no era necesario. Cambia una sola cosa y repite con otra persona.
+**Criterio:** informas del resultado, aunque sea negativo, y de dónde miraste. **Pista:** revisa los capítulos que menos has citado.
 
-### Auditar un dossier propio antiguo
+### 4. La mejor alternativa
 
-Toma una propuesta que hayas escrito antes, aunque sea de otro proyecto, y marca en ella adjetivos de elogio, afirmaciones sin respaldo y peticiones vagas. Reescribe una página. Comparar ambas enseña tus hábitos mejor que una lista de reglas.
+Redáctala como si fuera tuya, en 200 palabras.
 
-Repite la auditoría con el dossier de esta clase una semana después de terminarlo, cuando ya no recuerdes por qué escribiste cada frase y puedas leerlo casi como quien lo recibe.
+**Criterio:** usa evidencia textual. **Pista:** empieza por el pasaje que más te incomoda.
+
+### 5. Auditoría de citas
+
+Cambia tu ensayo con otra persona y cotejad cinco citas y dos fuentes cada uno.
+
+**Criterio:** registro de coincidencias y errores. **Solución comentada:** un solo error sistemático, como otra edición, obliga a revisar todas.
+
+### 6. Defensa en tres minutos
+
+Expón pregunta, tesis, evidencia principal y límite.
+
+**Criterio:** quien escucha puede formular una objeción pertinente. **Pista:** no cuentes el argumento de la novela.
+
+### 7. Revisión con la rúbrica
+
+Puntúa tu propio proyecto con los cuatro criterios de la rúbrica de esta clase y pide a otra persona que haga lo mismo sin ver tu puntuación.
+
+**Criterio de aceptación:** cada nota va acompañada de un pasaje del ensayo que la justifica, y las discrepancias se comentan. **Pista:** empieza por el criterio en que te sientes más seguro. **Solución comentada:** una diferencia grande suele indicar que algo estaba en tu cabeza y no en la página.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Contar todo el argumento | Miedo a omitir | Elige el choque principal |
-| Temas en vez de historia | Falta conflicto | Nombra deseo y obstáculo |
-| «Es como dos éxitos juntos» | Se busca atajo | Di qué tomas de cada uno |
-| Cifras sin fuente | Querer impresionar | Quítalas o cita |
-| Derechos ambiguos | Se da por hecho | Estado exacto y documento |
-| Sin petición | Se espera que adivinen | Pide un paso concreto |
+| Mitad teoría, mitad resumen | El marco no está unido a una pregunta | Haz que cada concepto aparezca en el análisis |
+| Todo confirma el enfoque | No se buscó en contra | Define el pasaje refutador |
+| Proyecto que no se termina | Pregunta enorme | Reduce obra, parte o pregunta |
+| Alternativa despachada en dos líneas | Se incluye por requisito | Dale evidencia y concede lo que explica |
+| Citas sin cotejar | Verificación al final y sin tiempo | Coteja al copiar y otra vez al cerrar |
+| Conclusión sobre toda una literatura | Salto de escala | Ajusta al corpus estudiado |
+| Declaración genérica sobre IA | Falta de registro | Anota cada uso cuando ocurre |
+| Autora confundida con personaje | Atajo biográfico | Distingue en cada frase quién dice qué |
 
-El error que más daña la confianza es afirmar un apoyo o un derecho que no existe. El más frecuente, hablar del libro en vez de la película.
-
-### Una revisión antes de enviar
-
-Abre el dossier en otro dispositivo, comprueba que las cuatro páginas se ven como esperas, que los enlaces funcionan y que no quedan comentarios ocultos ni nombres de archivos anteriores. Lee en voz alta la última página: es la que más prisa lleva y la que suele conservar erratas en el correo o en la fecha.
-
-Guarda también la versión enviada tal cual salió, sin retocarla después, para que cualquier conversación posterior parta del mismo texto que la otra persona tiene delante.
-
-Si al volver a leerla encuentras un fallo, corrígelo en el maestro, anota la nueva versión y decide con calma si merece la pena reenviarla.
-
-Lo importante es que nadie tenga que adivinar cuál es la versión vigente.
+El error más propio de un proyecto final es querer mostrar todo lo aprendido. Un ensayo con narratología, recepción, ecocrítica, corpus y comparación en tres mil palabras no integra: exhibe. Elegir bien incluye dejar fuera herramientas que sabes usar.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre pitch y dossier?**
+**1. ¿Por qué observar antes de elegir el marco?**
 
 <details><summary>Respuesta</summary>
 
-El pitch es la presentación breve, a menudo oral; el dossier es el documento que se relee y comparte.
+Para que la pregunta salga del texto y el enfoque se escoja por lo que permite ver, no para que seleccione solo lo que lo confirma.
 
 </details>
 
-**2. ¿Qué debe tener una logline?**
+**2. ¿Qué incluye una justificación del marco?**
 
 <details><summary>Respuesta</summary>
 
-Quién actúa, qué quiere, qué se opone y qué se juega.
+Qué permite ver en relación con la pregunta, qué supone y qué deja fuera.
 
 </details>
 
-**3. ¿Qué es la cadena de titularidad?**
+**3. ¿Cuándo es arriesgado combinar marcos?**
 
 <details><summary>Respuesta</summary>
 
-El recorrido documentado de los derechos desde la autoría hasta quien quiere usarlos.
+Cuando sus supuestos se contradicen sin advertirlo o cuando se acumulan sin que cada uno responda a algo distinto.
 
 </details>
 
-**4. ¿Qué es un paquete?**
+**4. ¿Qué significa cita verificada?**
 
 <details><summary>Respuesta</summary>
 
-Los elementos y personas ya comprometidos que hacen el proyecto más viable.
+Cotejada por ti con la fuente: palabras, puntuación, página y edición.
 
 </details>
 
-**5. ¿Puedes nombrar a una directora que mostró interés?**
+**5. ¿Para qué sirve definir qué refutaría tu tesis?**
 
 <details><summary>Respuesta</summary>
 
-Solo con su permiso y describiendo exactamente el grado de compromiso.
+Para buscarlo de verdad y comprobar que la tesis afirma algo que el texto puede desmentir.
 
 </details>
 
-**6. ¿Qué haces si no sabes una respuesta?**
+**6. En el caso, ¿qué cambió con la página 96?**
 
 <details><summary>Respuesta</summary>
 
-Decirlo, explicar cómo la averiguarás y cuándo responderás.
+La tesis pasó de decir que las cartas minimizan el saber a distinguir entre saberlo y poder o querer contarlo.
 
 </details>
 
-**7. ¿Cómo justificas la adaptación?**
+**7. ¿Qué debe decir la declaración de IA?**
 
 <details><summary>Respuesta</summary>
 
-Mostrando qué gana la historia en el nuevo medio con una imagen o escena concreta.
+Si se usó, qué herramienta, cuándo, para qué, qué se aceptó y cómo se comprobó; si no se usó, que no se usó.
+
+</details>
+
+**8. ¿Los límites debilitan el ensayo?**
+
+<details><summary>Respuesta</summary>
+
+No. Fijan el alcance de la conclusión y permiten confiar en ella dentro de él.
 
 </details>
 
@@ -409,65 +411,92 @@ Mostrando qué gana la historia en el nuevo medio con una imagen o escena concre
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Logline | logline | Historia en una o dos frases |
-| Pitch | pitch | Presentación breve de un proyecto |
-| Dossier | pitch deck, bible | Documento que reúne la propuesta |
-| Tratamiento | treatment | Historia contada en prosa |
-| Paquete | package | Elementos asociados al proyecto |
-| Opción | option | Derecho temporal y exclusivo para decidir adquirir |
-| Cadena de titularidad | chain of title | Documentación del recorrido de los derechos |
+| Lectura crítica | critical reading | Lectura que pregunta, argumenta y comprueba. |
+| Marco teórico | theoretical framework | Conceptos y supuestos desde los que se investiga. |
+| Pregunta de lectura | research question | Interrogante que el ensayo responde. |
+| Análisis textual | textual analysis | Examen de rasgos y pasajes. |
+| Lectura alternativa | alternative reading | Interpretación rival considerada. |
+| Delimitación | scope | Fijación de lo que entra y lo que no. |
+| Verificación | verification | Cotejo de datos y citas con sus fuentes. |
+| Declaración de uso de IA | AI use statement | Registro transparente del empleo de estas herramientas. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `pitch-adaptacion.md` y `dossier-adaptacion.md`: pitch de tres minutos y dossier de cuatro páginas de una adaptación propuesta.
+El artefacto es `proyecto-lectura-critica.md`: un ensayo crítico de dos mil a tres mil palabras con marco teórico, citas verificadas, bibliografía y declaración de IA.
 
 Lista de verificación:
 
-- Logline clara.
-- Pitch cronometrado en tres minutos.
-- Cuatro páginas como máximo.
-- Razón del medio con imagen concreta.
-- Derechos exactos.
-- Petición final.
-- Ensayo con preguntas.
+- Obra y edición identificadas.
+- Pregunta y tesis claras.
+- Marco justificado y aplicado.
+- Cada afirmación principal con evidencia.
+- Al menos una lectura alternativa discutida.
+- Límites declarados.
+- Citas cotejadas y bibliografía coherente, con fuentes leídas.
+- Declaración de uso de IA.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Claridad | Resumen confuso | Historia y conflicto | Elección memorable |
-| Adaptación | Solo elogia la fuente | Explica cambios | Muestra el nuevo lenguaje |
-| Honestidad | Promesas | Estado real | Riesgos y pendientes declarados |
+| Tesis | Vaga o descriptiva | Clara y apoyada | Precisada por la evidencia en contra |
+| Marco | Adorno | Justificado y usado | Se muestra también lo que no alcanza |
+| Análisis | Resumen | Pasajes explicados | Detalle y conjunto se sostienen |
+| Rigor | Citas sin comprobar | Verificadas y atribuidas | Reproducible por otro lector |
 
 ## Límites
 
-No se enseña financiación, presupuesto ni negociación de contratos. Los formatos y expectativas cambian según país, empresa y convocatoria; verifica la vigencia de cada base. No es asesoría legal: antes de firmar una opción o cesión, consulta.
+Este proyecto es un ejercicio de formación. No equivale a una investigación académica con revisión por pares ni exige una aportación nueva al campo. No cubre archivo, entrevistas ni estudios empíricos de recepción; si trabajas con personas, necesitarás consentimiento y atender a las normas aplicables.
 
-No incluyas datos personales de terceros sin motivo y permiso, ni material ajeno protegido. Si usas inteligencia artificial para borradores o imágenes, decláralo, respeta las bases que la limiten y no subas manuscritos confidenciales a servicios cuyas condiciones desconozcas. Prepara el dossier legible: buen contraste, texto seleccionable y descripción de imágenes.
+Los enfoques sobre cuidados, género o relaciones coloniales tratan de experiencias reales. Evita usar una novela como prueba de cómo son las personas de un grupo, y evita hablar por ellas.
 
-### ¿Debo registrar la obra antes de presentarla?
+Cita lo que el análisis necesite; el alcance de la cita lícita y la posibilidad de publicar materiales dependen de la ley aplicable, y esto no es asesoría legal. Entrega un documento con encabezados reales, tablas sencillas y texto alternativo en las figuras.
 
-Depende del país. Guardar versiones fechadas y conocer el registro disponible ayuda; no impide por sí solo que otros tengan ideas parecidas.
+### ¿Puedo estudiar una película, una serie o un videojuego?
+
+Si las reglas del curso lo admiten, sí, con las herramientas propias del medio. Cita minutos, episodios o partidas con la misma exactitud, y no traslades sin más los conceptos pensados para el texto escrito.
+
+### ¿Y si no llego a las dos mil palabras?
+
+Mira si falta análisis o falta pregunta. Rellenar con biografía o resumen no ayuda. Añade un pasaje que todavía no has explicado, desarrolla la alternativa o precisa los límites.
+
+### ¿Puedo reutilizar el ensayo de la clase anterior?
+
+Puedes partir de él si las reglas lo permiten, y declarándolo. No basta con añadirle un apartado de teoría al principio. El proyecto pide que el marco cambie lo que ves, de modo que tendrás que volver a la obra, ampliar la pregunta o someter la tesis anterior a una alternativa que antes no discutiste.
+
+### ¿Qué pasa si mi lectura coincide con la de un crítico que encuentro al final?
+
+Dilo y cítalo. No has perdido el trabajo: muestra qué añades, un pasaje, una precisión, una objeción. Descubrir que alguien llegó antes a algo parecido es habitual. Ocultarlo, una vez que lo sabes, sería presentar como propio lo que ya estaba dicho.
+
+### ¿Cómo preparo el texto para que lo lea otra persona?
+
+Pon al principio título, tu nombre, la fecha y el número de palabras. Usa encabezados que digan qué hace cada parte y no rótulos genéricos como «desarrollo». Numera las páginas y deja la bibliografía y la declaración al final. Un lector que puede orientarse dedica su atención a tu argumento.
+
+### ¿Qué hago al terminar?
+
+Deja pasar unos días y escribe media página sobre el proceso: qué decisión cambió más el resultado, dónde perdiste tiempo y qué harías antes la próxima vez. No forma parte de la entrega. Es tu punto de partida para el siguiente encargo, que probablemente tendrá un plazo más corto y menos instrucciones.
+
+Archiva juntos el ensayo, la hoja de verificación y la declaración. Si alguien pregunta meses después por una cita o por el uso de una herramienta, podrás responder con lo que anotaste y no con lo que creas recordar.
 
 ## Fuentes
 
-- OMPI, información sobre cómo vivir del derecho de autor en el cine (https://www.wipo.int/es/web/copyright/creative-industries/how-to-make-a-living-from-movie-copyright). Respalda: cadena de titularidad y diferencia entre licencia y cesión. (oficial, consultada el 2026-12-26)
-- Writers Guild of America, *Screen Credits Manual* (https://www.wga.org/contracts/credits/manuals/screen-credits-manual). Respalda: que los créditos por material fuente y guion siguen reglas específicas en ese ámbito. (oficial, consultada el 2026-12-26)
-- Michael Hauge, *Selling Your Story in 60 Seconds*. Respalda: brevedad y foco del pitch. (sugerida, no consultada en esta versión)
-- Blake Snyder, *Save the Cat!*. Respalda: el uso de la logline como prueba de la historia. (sugerida, no consultada en esta versión)
-- Linda Hutcheon, *A Theory of Adaptation*. Respalda: que la adaptación cambia de modo de contar y no solo de soporte. (sugerida, no consultada en esta versión)
+- Gérard Genette, *Figuras III*, 1972. Qué respalda: las nociones de voz, modo y tiempo del relato (sugerida, no consultada en esta versión).
+- Joan C. Tronto, *Moral Boundaries: A Political Argument for an Ethic of Care*, 1993. Qué respalda: el cuidado como práctica que exige competencia y está distribuida de forma desigual (sugerida, no consultada en esta versión).
+- Terry Eagleton, *Una introducción a la teoría literaria*. Qué respalda: que todo enfoque descansa en supuestos (sugerida, no consultada en esta versión).
+- Umberto Eco, *Los límites de la interpretación*, 1990. Qué respalda: que la interpretación admite pluralidad sin que todo valga (sugerida, no consultada en esta versión).
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: la planificación de preguntas, argumentos y fuentes (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Te apoyas en «Novela a largometraje: tratamiento, secuencias y guion», en «Dossier de prensa y nota de prensa» y en «Derechos audiovisuales y derivados». El bloque de guion tiene «Pitch, logline y dossier de guion».
+El proyecto reúne todo el bloque: Lectura crítica y comprensión, Narratología, Teoría literaria: panorama, Literatura comparada, Retórica, argumentación y falacias y Escribir un ensayo crítico, entre otras.
 
-El siguiente paso es «Simulador: adaptar una misma obra a tres medios», donde pondrás a prueba tus decisiones en paralelo.
+El siguiente paso ya no está en este bloque. La atención a cómo cambia una historia según su medio se prolonga en Adaptación, transmedia y narrativa multiformato, y la disciplina de fuentes y verificación te acompañará en cualquier trabajo de edición. Guarda tu propuesta y tu registro de fuentes: muestran cómo pensaste, y eso también se puede enseñar.
 
 ---
 
 <div align="center">
 
-**[← Clase 44.17](../../44/17/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.19 →](../../44/19/README.md)**
+**[← Clase 44.17](../../44/17/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.01 (otro bloque) →](../../45/01/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -76,7 +76,7 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 
 ### Etapa 4 · Escribas, imprenta y estándar
 
-**Partes:** [Parte 16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) y [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md)
+**Partes:** [Parte 16](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) y [Parte 42 · Historia del libro y de la edición](../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 - [16.12 · Escribas, copistas y scriptoria](../classes/16/12/README.md)
 - [16.13 · Ortografía y estandarización](../classes/16/13/README.md)
@@ -149,7 +149,7 @@ Perfiles completos en el [índice de roles](../roles/README.md).
 - [Parte 16 · Historia del lenguaje y de la escritura](../partes/16-historia-del-lenguaje-y-de-la-escritura.md) · clases 16.01–16.16
 - [Parte 15 · La Biblia y los textos sagrados como objeto histórico-literario](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md) · clases 15.01–15.12
 - [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
-- [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md) · clases 41.01–41.22
+- [Parte 42 · Historia del libro y de la edición](../partes/42-historia-del-libro-y-de-la-edicion.md) · clases 42.01–42.22
 - [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
 <!-- partes:fin -->
 

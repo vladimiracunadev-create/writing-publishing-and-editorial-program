@@ -1,140 +1,411 @@
 {
-"parte": 41,
-"resumen": "Aprenderás cómo el libro cambió de soporte, técnica y negocio, desde las tablillas hasta lo digital, y qué enseña esa historia sobre las decisiones editoriales de hoy.",
-"trata": [
-"Este bloque cuenta cómo se ha fabricado, copiado, vendido, vigilado y guardado el libro a lo largo de la historia. No es una colección de fechas ni una galería de inventos geniales. Es una historia de soportes (arcilla, papiro, pergamino, papel, pantalla), de técnicas (copia a mano, tipos móviles, industrialización), de oficios (copista, impresor, editor, librero, bibliotecario) y de reglas (censura, privilegios, derechos de autor). La pregunta que lo recorre es sencilla: ¿qué cambió cada vez que cambió el libro, y quién ganó o perdió con ello?",
-"La primera mitad cubre desde los orígenes hasta la imprenta y su expansión. Parte de las tablillas, los rollos y los papiros; sigue con el códice y el libro manuscrito, con los scriptoria y las bibliotecas medievales, y con la llegada del papel. Después se detiene en Gutenberg, en los incunables y en los primeros impresores, en la edición renacentista de Aldo Manuzio, en el choque entre libro, Reforma y censura, y en la imprenta en América.",
-"La segunda mitad recorre desde el siglo XVIII hasta hoy. Se estudian la prensa y la alfabetización, la industrialización del libro, las colecciones y el bolsillo, la historia de las editoriales latinoamericanas y chilenas, las grandes casas del siglo XX y la revolución del paperback. Luego aparecen la edición independiente y la contracultura, la edición digital y el Kindle, la autopublicación y las plataformas.",
-"Tres clases transversales atraviesan todo el recorrido y se leen mejor con el resto ya conocido: la historia de la censura y del índice, la historia de las bibliotecas y la historia de los derechos de autor. Cada una muestra un hilo largo: quién decide qué se publica, quién conserva lo publicado y quién cobra por ello. El bloque cierra con escenarios de futuro, que se presentan como hipótesis razonadas y no como predicciones.",
-"El bloque sirve para que entiendas las prácticas actuales como resultado de decisiones pasadas. Los formatos de libro, los contratos, el catálogo, la distribución y hasta las quejas sobre la lectura tienen antecedentes. Conocerlos evita dos errores: creer que todo lo nuevo es inédito y creer que todo lo antiguo era mejor. No se enseña historia general: se enseña historia del libro con atención a las decisiones de quienes lo hicieron."
-],
-"lugar": [
-"Este bloque se apoya en Historia del lenguaje y de la escritura, donde se estudió cómo nacieron los sistemas de escritura. Aquí se da por sabido que la escritura existe y se pregunta cómo se convirtió en objetos que circulan. También se beneficia de Literatura mundial y tradiciones y de Autores, obras y escuelas, porque el libro es el vehículo de esas obras y la historia de sus soportes explica qué textos se conservaron y cuáles se perdieron.",
-"Está colocado en la zona de contexto del programa, después de las partes de práctica editorial (Corrección y edición profesional, Construcción integral de un libro, Editorial tradicional y cargos, Autopublicación y plataformas online, Propiedad intelectual y derechos), y no al principio. La razón es pedagógica: el recorrido histórico se entiende mejor cuando ya conoces los oficios y los problemas actuales, y puedes reconocer en cada época versiones antiguas de ellos.",
-"Lo que habilita después es el análisis con perspectiva. Datos, analítica y economía editorial se leen con más criterio al saber cómo se formaron los mercados; Crítica y teoría literaria gana contexto material; Ética, sostenibilidad y responsabilidad editorial se apoya en la historia de la censura y de los derechos; y Carrera, innovación y proyecto final puede plantear escenarios de futuro con base en lo ocurrido."
-],
-"prerrequisitos": [14, 16, 20],
-"antes": [
-"Necesitas un cuaderno de trabajo con una línea de tiempo que irás ampliando clase a clase y una libreta de preguntas abiertas. No hace falta memorizar fechas: conviene saber ubicar épocas y orden de sucesos. Es útil tener acceso a una biblioteca o a archivos digitales de libros antiguos, porque ver una página de incunable o de pliego suelto enseña más que cualquier descripción. Si puedes visitar un museo del libro, una biblioteca patrimonial o una imprenta tradicional, hazlo al menos una vez durante el bloque.",
-"Usa las plantillas del repositorio para registrar fuentes y para declarar el uso de IA. En historia es muy fácil que un asistente repita datos con seguridad y se equivoque en fechas, nombres o atribuciones; por eso toda afirmación importante debe contrastarse con una obra de referencia o una fuente primaria antes de entrar en tu línea de tiempo. Distingue siempre entre hecho documentado, interpretación de historiadores y relato popular, y anótalo."
-],
-"fases": [
-{"nombre": "Del manuscrito a la imprenta", "desde": 1, "hasta": 9, "color": "amber"},
-{"nombre": "Industria, colecciones y editoriales", "desde": 10, "hasta": 14, "color": "blue"},
-{"nombre": "Bolsillo, independencia y digital", "desde": 15, "hasta": 18, "color": "green"},
-{"nombre": "Censura, bibliotecas, derechos y futuro", "desde": 19, "hasta": 22, "color": "violet"}
-],
-"clases": [
-{"t": "Orígenes: tablillas, rollos y papiros", "d": "Responde a cómo se guardó la palabra antes del libro tal como lo conocemos. Compara soportes: tablillas de arcilla, rollos de papiro y otros materiales, con sus ventajas de durabilidad, peso y manejo. Un ejemplo: leer un rollo exige desenrollarlo con las dos manos, lo que hace incómodo consultar un pasaje concreto. Lo que cuesta es no proyectar nuestras costumbres de lectura sobre esas sociedades, donde leer muchas veces era leer en voz alta y en grupo. Se conecta con Historia del lenguaje y de la escritura y prepara Códice y libro manuscrito, donde la consulta cambia de forma.", "e": "Cuadro comparativo de tres soportes antiguos con material, uso, ventajas, límites y un ejemplo de cada uno."},
-{"t": "Códice y libro manuscrito", "d": "Responde a por qué el códice, páginas cosidas entre tapas, desplazó al rollo. La idea central es que el códice permite abrir por cualquier página, escribir por ambas caras y guardar más texto en menos espacio, lo que favorece el estudio, el derecho y la liturgia. Un ejemplo: buscar un artículo de una ley en un códice es inmediato; en un rollo, lento. Cuesta entender que un cambio de formato altera cómo se organiza el saber. Se vincula con La Biblia y los textos sagrados como objeto histórico-literario y con Scriptoria, copistas y bibliotecas medievales.", "e": "Esquema anatómico de un códice con partes, materiales y una explicación de por qué mejoró la consulta."},
-{"t": "Scriptoria, copistas y bibliotecas medievales", "d": "Responde a quién copiaba los libros en la Edad Media y con qué consecuencias. Se estudian monasterios, copistas, iluminadores y bibliotecas, el costo del pergamino y el trabajo, y los errores de copia que viajan de manuscrito en manuscrito. Un ejemplo: dos copias del mismo texto pueden diferir en una palabra, y los filólogos reconstruyen la versión original comparándolas. Cuesta imaginar una cultura donde cada ejemplar es único. Se enlaza con Corrección y edición profesional, que hereda la pregunta del error, y con Historia de las bibliotecas.", "e": "Ficha de un manuscrito medieval real con soporte, copista, contenido y tipo de errores esperables."},
-{"t": "Papel y su difusión", "d": "Responde a cómo el papel abarató la escritura y preparó la imprenta. Se sigue su origen en Asia, su paso por el mundo islámico y su llegada a Europa, con la instalación de molinos y la fabricación a partir de trapos. Un ejemplo: un libro en papel cuesta una fracción del pergamino, lo que amplía su público. Lo difícil es no reducirlo a una línea recta de difusión, porque hubo rutas, intermediarios y resistencias. Se relaciona con Tipografía, diseño y producción física, donde el papel sigue siendo una decisión central, y con Gutenberg y la imprenta de tipos móviles.", "e": "Mapa o línea de tiempo de la difusión del papel con fuentes citadas para cada etapa."},
-{"t": "Gutenberg y la imprenta de tipos móviles", "d": "Responde a qué inventó realmente Gutenberg y por qué importó. La idea central es que la imprenta de tipos móviles combinó piezas metálicas reutilizables, tinta adecuada y prensa, lo que permitió producir muchos ejemplares iguales. Un ejemplo: un taller que antes copiaba una Biblia en años podía producir una edición mayor en menos tiempo. Cuesta separar el mito del inventor solitario de la historia de una técnica con antecedentes, en Asia y en Europa. Se une a Papel y su difusión y abre Incunables y primeros impresores, donde se ve el negocio.", "e": "Diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda."},
-{"t": "Incunables y primeros impresores", "d": "Responde a cómo era el libro impreso en sus primeras décadas. Los incunables, impresos antes de 1501, imitaban el manuscrito, con ornamentos añadidos a mano, y los impresores eran a la vez técnicos, empresarios y a veces editores. Un ejemplo: un taller financiaba una tirada y debía venderla rápido para no quebrar. Cuesta ver que la imprenta no fue éxito inmediato, sino negocio arriesgado con muchas quiebras. Se enlaza con La editorial como empresa, que trata esos mismos dilemas de capital, y con Edición renacentista y Aldo Manuzio.", "e": "Análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito."},
-{"t": "Edición renacentista y Aldo Manuzio", "d": "Responde a cómo se profesionalizó la edición en el Renacimiento. Se estudia la figura de Aldo Manuzio en Venecia: ediciones de clásicos, formato pequeño y manejable, tipos más legibles, cuidado filológico y un equipo de colaboradores. Un ejemplo: un libro en formato de bolsillo para llevar a pasear, precedente del libro portátil. Cuesta distinguir el mérito personal de las condiciones de su ciudad y de su mercado. Se relaciona con Tipografía, diseño y producción física y con Corrección y edición profesional, además de ser un antecedente de Libro de bolsillo y revolución del paperback.", "e": "Ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto."},
-{"t": "Libro, Reforma y censura", "d": "Responde a cómo la imprenta alimentó los conflictos religiosos y políticos del siglo XVI. Se ve cómo la Reforma usó panfletos y traducciones, cómo las autoridades respondieron con licencias, control previo y listas de libros prohibidos, y cómo los impresores se adaptaron. Un ejemplo: un impresor que publica un sermón polémico se arriesga a multas o cierre. Cuesta evitar el relato simple de libertad contra opresión, porque ambos bandos usaron el control. Se conecta con Historia de la censura y del índice y con La Biblia y los textos sagrados como objeto histórico-literario.", "e": "Cronología comentada de cinco episodios de impresión y control con fuente y consecuencia de cada uno."},
-{"t": "Imprenta en América", "d": "Responde a cómo y para qué llegó la imprenta al continente. Se estudian los primeros talleres de la época colonial, ligados a la administración y a la evangelización, la producción de catecismos, gramáticas y documentos, y la dependencia de importaciones. Un ejemplo: un impresor colonial necesitaba licencia y papel traído de Europa. Cuesta evitar el eurocentrismo y reconocer también la circulación de libros y las culturas indígenas de escritura. Se vincula con Historia del lenguaje y de la escritura y con Editoriales latinoamericanas y chilenas: historia, donde se retoma el hilo.", "e": "Línea de tiempo de los primeros talleres de imprenta en América con fuentes y lenguas impresas."},
-{"t": "Del siglo XVIII al XIX: prensa y alfabetización", "d": "Responde a cómo se amplió el público lector. Se estudia el auge de periódicos, gacetas y folletines, las bibliotecas de préstamo, la ampliación de la escuela y el cruce entre prensa y literatura, con novelas publicadas por entregas. Un ejemplo: un lector espera cada semana el nuevo capítulo de una novela en el periódico. Cuesta medir la alfabetización con datos de épocas en que no se registraba. Se relaciona con Periodismo y con Industrialización del libro, que aporta la maquinaria, y con Historia de los derechos de autor.", "e": "Informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura."},
-{"t": "Industrialización del libro", "d": "Responde a cómo la máquina transformó la producción. Se tratan la prensa mecánica, el papel de pulpa, la composición mecánica, la encuadernación en serie, el ferrocarril y la reducción del precio. Un ejemplo: una editorial puede pasar de tiradas de cientos a miles con costos unitarios menores. Cuesta ver que la industrialización cambió también el oficio: aparecen departamentos, jornadas y catálogos masivos. Se une a Tipografía, diseño y producción física, a Cadena de suministro, distribución y ventas y a La editorial como empresa, que formalizan lo que aquí surge.", "e": "Esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector."},
-{"t": "Edición moderna: colecciones y bolsillo", "d": "Responde a cómo la edición se organizó en colecciones con identidad. Se explican las colecciones temáticas, la serie con diseño reconocible, el director de colección y la selección de obras con criterio. Un ejemplo: una colección de clásicos con diseño uniforme se vende como conjunto y fideliza lectores. Cuesta distinguir línea editorial real de simple etiqueta. Se conecta con Dirección y gerencia editorial, donde se decide el catálogo, con Marketing del libro y comunidad y con Libro de bolsillo y revolución del paperback, que continúa la historia.", "e": "Análisis de una colección histórica con criterio de selección, diseño y público al que apuntaba."},
-{"t": "Editoriales latinoamericanas y chilenas: historia", "d": "Responde a cómo se formó el mundo editorial de la región y de Chile. Se revisan los primeros talleres y la prensa decimonónica, las casas que crecieron en el siglo XX, el papel del Estado en la edición, y los vaivenes entre expansión, censura y crisis. Un ejemplo: una editorial estatal puede llegar a lectores masivos, pero depende de la política del momento. Cuesta encontrar fuentes confiables y evitar generalizar de un país a otro. Se une a Imprenta en América, a Edición en el siglo XX: grandes casas y a Historia de la censura y del índice; los datos específicos deben verificarse.", "e": "Línea de tiempo de la edición en Chile con cinco hitos, fuente de cada uno y una pregunta pendiente."},
-{"t": "Edición en el siglo XX: grandes casas", "d": "Responde a cómo surgieron los grandes grupos y sellos prestigiosos. Se estudia la construcción de catálogos de autor, la figura del editor como descubridor, la profesionalización de los agentes literarios y la concentración en conglomerados. Un ejemplo: una casa que apuesta por un autor desconocido y lo acompaña durante años forma un fondo valioso. Cuesta separar el mito del editor genial de las condiciones económicas de su éxito. Se vincula con Editorial tradicional y cargos, con La editorial como empresa y con Economía de la industria del libro.", "e": "Estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes."},
-{"t": "Libro de bolsillo y revolución del paperback", "d": "Responde a cómo el libro barato y portátil amplió el público. Se estudian los formatos económicos, la venta en quioscos y estaciones, la edición en rústica de gran tirada y colecciones que llevaron los clásicos y la novedad a más lectores. Un ejemplo: un título conocido sale en rústica a un precio bajo y llega a nuevas audiencias. Cuesta distinguir popularización de pérdida de calidad, un debate recurrente. Se conecta con Edición moderna: colecciones y bolsillo, con Edición en el siglo XX: grandes casas y con Cadena de suministro, distribución y ventas.", "e": "Ficha de un sello de bolsillo con formato, precio relativo, canales de venta y catálogo inicial."},
-{"t": "Edición independiente y contracultura", "d": "Responde a cómo pequeños sellos y circuitos alternativos publicaron lo que las casas grandes no. Se ven las editoriales de resistencia, fanzines, imprentas artesanales, revistas literarias, ediciones de poesía y los modelos cooperativos. Un ejemplo: un colectivo imprime plaquettes con baja tirada y las vende en ferias y librerías amigas. Cuesta sostener económicamente esos proyectos y a la vez mantener independencia. Se relaciona con Poesía y antipoesía, con Revistas y publicaciones seriadas y con Editoriales latinoamericanas y chilenas: historia, y anticipa Autopublicación y plataformas.", "e": "Ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos."},
-{"t": "Edición digital y Kindle", "d": "Responde a cómo el libro digital cambió la producción y la venta. Se explican los formatos y lectores electrónicos, el papel de las grandes tiendas en línea, la política de precios, los cambios en la lectura y la convivencia con el papel. Un ejemplo: una novela se publica en papel y en digital con el mismo texto y precios distintos. Cuesta evitar pronósticos extremos, como la desaparición del papel, que no se cumplieron. Se une a Digital publishing, EPUB y accesibilidad, a Metadatos, identificadores y descubribilidad y a Autopublicación y plataformas; las políticas comerciales requieren verificar vigencia.", "e": "Resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con fecha de consulta."},
-{"t": "Autopublicación y plataformas", "d": "Responde a cómo y por qué creció la publicación sin editorial. Se estudian las plataformas de impresión bajo demanda, las tiendas digitales, la edición por suscripción y la aparición de comunidades de autores. Un ejemplo: un autor publica por su cuenta, controla el precio y paga por edición, diseño y promoción. Cuesta distinguir autopublicación de calidad y simple volumen sin criterio. Se enlaza con Autopublicación y plataformas online, con Autor profesional y negocio y con Economía de plataformas y algoritmos; las condiciones de cada plataforma cambian y se verifican.", "e": "Cuadro con tres plataformas de autopublicación: modelo, condiciones, derechos y fecha de consulta."},
-{"t": "Historia de la censura y del índice", "d": "Responde a cómo los poderes han controlado qué se imprime y qué se lee. Se estudian licencias previas, listas de libros prohibidos, quema de libros, censuras políticas modernas y formas actuales, como presiones económicas y moderación en plataformas. Un ejemplo: un libro prohibido aumenta su fama y circula en copias clandestinas. Cuesta tratar el tema sin simplificar: no toda restricción tiene el mismo origen ni la misma legitimidad. Se vincula con Libro, Reforma y censura, con Ética, sostenibilidad y responsabilidad editorial y con Propiedad intelectual y derechos.", "e": "Tabla de cinco casos de censura con época, autoridad, mecanismo y efecto sobre la circulación."},
-{"t": "Historia de las bibliotecas", "d": "Responde a quién ha guardado el conocimiento y cómo se ha organizado. Recorre bibliotecas antiguas, monásticas, universitarias, nacionales, populares y digitales, y los criterios para reunir, catalogar y prestar. Un ejemplo: una biblioteca pública permite el acceso a lectores que no pueden comprar libros. Cuesta evitar el relato de un único gran incendio, porque la pérdida del saber fue gradual y compleja. Se une a Bibliotecología, catalogación y preservación, a Scriptoria, copistas y bibliotecas medievales y a Metadatos, identificadores y descubribilidad.", "e": "Línea de tiempo comparada de cinco tipos de biblioteca con función, público y modo de organización."},
-{"t": "Historia de los derechos de autor", "d": "Responde a cómo se llegó a reconocer al autor como titular de derechos. Se estudian los privilegios de impresión, las primeras leyes de copyright, la propiedad literaria del siglo XIX, los convenios internacionales y los debates actuales sobre plazos y digital. Un ejemplo: una ley antigua protegía al impresor, no al autor. Cuesta reconocer que las reglas varían por país y época; no es asesoría legal. Se conecta con Propiedad intelectual y derechos, con Historia de la censura y del índice y con Economía del autor, donde el derecho se convierte en ingreso.", "e": "Cronología comentada de cinco hitos de derechos de autor con propósito y beneficiarios de cada uno."},
-{"t": "Futuro del libro: escenarios", "d": "Responde a cómo pensar el futuro del libro sin adivinar. Propone construir escenarios: cambios posibles en soportes, hábitos de lectura, inteligencia artificial, distribución y regulación, con señales a vigilar y supuestos explícitos. Un ejemplo: un escenario donde la lectura se fragmenta y otro donde se concentra en pocos formatos premium. Cuesta evitar profecías definitivas; la historia del bloque muestra que casi todas fallan. Se une a IA aplicada al ecosistema editorial, a Datos, analítica y economía editorial y a Carrera, innovación y proyecto final.", "e": "Documento de tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial."}
-],
-"conceptos": [
-{"t": "Soporte y forma de lectura", "d": "Cada soporte impone una manera de leer. Un rollo se lee de corrido, un códice permite saltar, un libro impreso se compara con otros ejemplares idénticos y una pantalla permite buscar. Para analizar un caso, pregúntate: ¿cómo se consulta?, ¿cuánto pesa o cuesta?, ¿quién puede copiarlo? y ¿qué cambia en el texto? Al responder verás que un cambio técnico no es neutro: modifica el género, el público y el modo de aprender."},
-{"t": "Texto, ejemplar y edición", "d": "Un texto es el contenido; un ejemplar, un objeto concreto; una edición, el conjunto de ejemplares hechos a partir de la misma composición. En el manuscrito cada ejemplar era distinto; con la imprenta, los ejemplares de una edición son casi idénticos. Eso permitió citar por página, comparar versiones y fijar un texto. También llevó a nuevos problemas: errores que se repiten en toda la tirada y ediciones piratas."},
-{"t": "Economía del libro como negocio", "d": "El libro siempre tuvo costos: materia prima, trabajo, capital y distribución. En cada época alguien asume el riesgo: el monasterio, el impresor, el editor, el autor. Para analizar un periodo, pregunta quién pagaba, quién cobraba y cómo se recuperaba la inversión. Verás que muchas decisiones de contenido y de formato se explican por la economía y no solo por el gusto: tiradas, precios y colecciones responden a cuentas concretas."},
-{"t": "Control y circulación", "d": "Quien controla la impresión controla lo que circula. Los poderes ensayaron licencias, privilegios, listas de prohibiciones y presiones económicas. Los editores y lectores respondieron con impresión clandestina, traducciones, copias y circuitos alternativos. Estudiar un caso exige anotar quién controlaba, con qué instrumento y con qué efecto, para evitar explicaciones simples de buenos y malos y atender las razones de cada actor."},
-{"t": "Fuentes primarias y secundarias", "d": "Una fuente primaria es un testimonio de la época: un libro, un contrato, un catálogo, una carta. Una secundaria es un estudio posterior que lo interpreta. En historia del libro conviene partir de una secundaria fiable para ubicarte y contrastar con la primaria cuando sea posible. Anota siempre qué tipo de fuente usas y qué grado de certeza ofrece; así distingues lo documentado de lo supuesto."},
-{"t": "Continuidad y ruptura", "d": "Cada cambio de la historia del libro combina algo nuevo con algo heredado: los primeros impresos imitaban al manuscrito y los primeros libros digitales imitaron al impreso. Para evaluar una innovación, separa qué mantiene de la forma anterior y qué rompe. Esta distinción evita dos errores: considerar toda novedad una revolución total y pensar que nada cambia realmente."}
-],
-"ejemplos": [
-{"t": "Ejemplo: leer un incunable como documento", "d": "Se quiere entender cómo era un libro del siglo XV. 1) Se elige un incunable digitalizado por una biblioteca patrimonial y se anota su signatura. 2) Se identifican impresor, lugar y fecha, si constan en el colofón. 3) Se observa el formato, el tipo de letra y si hay ornamentos pintados a mano. 4) Se compara con un manuscrito del mismo texto: ¿se parece en la mancha de página y en las abreviaturas? 5) Se anotan hallazgos y dudas. 6) Se contrasta con una obra de referencia sobre el periodo. Conclusión: el libro impreso temprano heredaba rasgos del manuscrito, y verlo directamente corrige la idea de un corte brusco."},
-{"t": "Ejemplo: construir una línea de tiempo con fuentes", "d": "Una estudiante quiere ordenar la historia de la imprenta en su país. 1) Anota una pregunta guía: ¿quién imprimía y con qué permiso? 2) Reúne tres fuentes secundarias y las compara en fechas y nombres. 3) Donde discrepan, marca la discrepancia con un signo de interrogación y no elige al azar. 4) Añade hitos de contexto: política, papel, escuela. 5) Cita cada dato con autor y año. 6) Revisa que ninguna afirmación dependa de una sola fuente dudosa. Conclusión: una línea de tiempo útil muestra también lo que se ignora, y las dudas visibles hacen más confiable el trabajo."},
-{"t": "Ejemplo: comparar dos formatos de edición", "d": "Se desea comparar una edición de lujo con una de bolsillo del mismo título. 1) Se reúnen ambas y se miden tamaño, papel y encuadernación. 2) Se compara el precio relativo con otros bienes de consumo cotidiano. 3) Se anota el canal de venta de cada una: librería especializada, quiosco, tienda en línea. 4) Se mira el prólogo y las notas. 5) Se formula una hipótesis sobre el público de cada edición. 6) Se contrasta con lo estudiado sobre colecciones y paperback. Conclusión: el formato es una decisión editorial que responde a un público y a un costo, y se puede leer como argumento."},
-{"t": "Ejemplo: armar un escenario de futuro", "d": "Un equipo editorial quiere pensar cómo será su catálogo en diez años. 1) Elige dos incertidumbres clave, por ejemplo cómo leerá la gente y qué papel tendrá la IA. 2) Combina los extremos en cuatro escenarios y les da nombre. 3) Para cada uno describe cómo cambiarían formatos, precios y canales. 4) Anota señales tempranas que indicarían que ese escenario avanza. 5) Identifica una decisión que serviría en todos. 6) Revisa los supuestos con lo aprendido de la historia. Conclusión: los escenarios no predicen, entrenan para decidir con incertidumbre, y la historia ayuda a descartar supuestos ingenuos."}
-],
-"errores": [
-{"error": "Atribuir a Gutenberg la invención de la imprenta en general", "causa": "Se repite el relato popular del inventor único.", "correccion": "Precisa que hablamos de la imprenta de tipos móviles metálicos en Europa y reconoce antecedentes y técnicas de impresión previas en Asia."},
-{"error": "Creer que el libro impreso desplazó de inmediato al manuscrito", "causa": "Se piensa la historia como cortes bruscos.", "correccion": "Muestra que ambos convivieron durante generaciones y que los primeros impresos imitaban al manuscrito."},
-{"error": "Proyectar la lectura actual sobre otras épocas", "causa": "Se da por supuesto que leer siempre fue silencioso e individual.", "correccion": "Investiga las prácticas de cada época: lectura en voz alta, en grupo o ritual, y corrige tu descripción."},
-{"error": "Repetir fechas y nombres de memoria o de un asistente de IA sin contrastar", "causa": "Los datos históricos se citan con aparente seguridad y se copian errores.", "correccion": "Contrasta cada dato con una obra de referencia, anota la fuente y declara el uso de IA."},
-{"error": "Explicar toda la censura como lucha simple entre libertad y poder", "causa": "Se aplica un esquema moral sin examinar los casos.", "correccion": "Analiza quién controlaba, con qué razones declaradas y con qué efectos, sin justificar ni condenar sin evidencia."},
-{"error": "Generalizar la historia de un país a toda Latinoamérica", "causa": "Falta de fuentes específicas.", "correccion": "Especifica país y periodo, y marca como pendiente lo que no pudiste verificar."},
-{"error": "Presentar predicciones del futuro del libro como certezas", "causa": "Se confunde tendencia con destino.", "correccion": "Formula escenarios con supuestos y señales observables; recuerda que muchas predicciones anteriores fallaron."},
-{"error": "Tratar las políticas de plataformas como estables", "causa": "Se olvida que son productos comerciales.", "correccion": "Indica fecha de consulta y marca que las condiciones deben verificarse antes de usar la información."}
-],
-"glosario": [
-{"es": "códice", "en": "codex", "def": "Libro formado por hojas plegadas y cosidas entre tapas, que reemplazó al rollo."},
-{"es": "pergamino", "en": "parchment", "def": "Soporte de escritura hecho con piel de animal tratada."},
-{"es": "papiro", "en": "papyrus", "def": "Soporte de escritura elaborado con tiras de una planta, usado en forma de rollos."},
-{"es": "scriptorium", "en": "scriptorium", "def": "Taller, sobre todo monástico, donde se copiaban manuscritos."},
-{"es": "tipo móvil", "en": "movable type", "def": "Pieza metálica reutilizable con una letra en relieve, que se combina para componer páginas."},
-{"es": "incunable", "en": "incunabulum", "def": "Libro impreso en Europa antes de 1501."},
-{"es": "colofón", "en": "colophon", "def": "Nota al final del libro con datos de impresor, lugar y fecha."},
-{"es": "colección editorial", "en": "book series", "def": "Serie de libros con criterio, diseño y público comunes bajo un mismo nombre."},
-{"es": "folletín", "en": "serial novel", "def": "Novela publicada por entregas en un periódico."},
-{"es": "índice de libros prohibidos", "en": "index of prohibited books", "def": "Lista elaborada por una autoridad religiosa con obras cuya lectura se prohibía."},
-{"es": "privilegio de impresión", "en": "printing privilege", "def": "Permiso exclusivo otorgado por una autoridad para imprimir una obra durante un tiempo."},
-{"es": "bolsillo", "en": "pocket edition", "def": "Formato pequeño y económico, pensado para una venta masiva y portátil."},
-{"es": "impresión bajo demanda", "en": "print on demand", "def": "Sistema en que cada ejemplar se imprime cuando alguien lo compra."},
-{"es": "derecho de autor", "en": "copyright", "def": "Conjunto de derechos que la ley reconoce a quien crea una obra sobre su uso y explotación."}
-],
-"al_terminar": [
-"Podrás explicar con ejemplos cómo cambió la lectura del rollo al códice y del manuscrito al impreso.",
-"Podrás distinguir lo que se sabe de Gutenberg, de los incunables y de la edición renacentista de lo que es leyenda.",
-"Podrás describir la llegada y el papel de la imprenta en América y en Chile con fuentes.",
-"Podrás explicar cómo la industrialización, las colecciones y el bolsillo ampliaron el público lector.",
-"Podrás comparar la edición tradicional, la independiente, la digital y la autopublicación con criterios históricos.",
-"Podrás reconstruir un caso de censura indicando autoridad, mecanismo y efecto.",
-"Podrás relacionar la historia de las bibliotecas y de los derechos de autor con los problemas actuales del sector.",
-"Podrás construir una línea de tiempo con fuentes citadas y dudas marcadas.",
-"Podrás formular tres escenarios de futuro del libro con supuestos y señales observables."
-],
-"hilo": [
-"El bloque se lee como una historia de tres preguntas que se repiten: dónde se escribe, quién lo copia y quién decide. Las primeras clases (Orígenes: tablillas, rollos y papiros, Códice y libro manuscrito, Scriptoria, copistas y bibliotecas medievales) muestran un mundo en que cada ejemplar es único y su custodia depende de instituciones. Papel y su difusión baja el costo y prepara el terreno para Gutenberg y la imprenta de tipos móviles.",
-"Con la imprenta aparece el negocio del libro: Incunables y primeros impresores y Edición renacentista y Aldo Manuzio muestran a técnicos y editores tomando riesgos. Libro, Reforma y censura e Imprenta en América enseñan que ese poder atrae control y se expande con los imperios. Del siglo XVIII al XIX: prensa y alfabetización e Industrialización del libro convierten el libro en producto de masas, y las colecciones y las editoriales (Edición moderna: colecciones y bolsillo, Editoriales latinoamericanas y chilenas: historia, Edición en el siglo XX: grandes casas) lo organizan como industria.",
-"La última parte reúne las tensiones del presente. Libro de bolsillo y revolución del paperback, Edición independiente y contracultura, Edición digital y Kindle y Autopublicación y plataformas muestran cómo cada oleada abarata o desplaza intermediarios. Las tres clases transversales (Historia de la censura y del índice, Historia de las bibliotecas, Historia de los derechos de autor) recogen quién decide, quién conserva y quién cobra, y Futuro del libro: escenarios usa todo lo anterior para pensar sin profetizar."
-],
-"debates": [
-"Una discusión clásica es cuánto cambió la imprenta el mundo. Algunos historiadores hablan de una revolución que transformó la ciencia, la religión y la política; otros prefieren hablar de cambios graduales y señalan que el manuscrito siguió vivo mucho tiempo. Este bloque no resuelve esa discusión: te pide que presentes los argumentos de cada lado y que distingas lo documentado de lo interpretado.",
-"También hay controversias sobre la cronología y la centralidad de Europa. Las técnicas de impresión existieron antes en Asia, y la historia del libro en América, África y otras regiones se ha escrito durante mucho tiempo desde miradas externas. Muchos datos locales, incluidos los de Chile, están en estudios especializados y conviene verificarlos antes de afirmarlos con seguridad. La historia de la edición en cada país tiene fuentes y debates propios.",
-"En temas como censura y derechos de autor, la valoración depende del contexto político y legal. Una medida que hoy se condena pudo tener justificaciones en su época, y una protección que parece justa puede perjudicar el acceso. El bloque describe mecanismos y consecuencias, pero no es asesoría legal: ante un caso real, depende de la ley aplicable. Las afirmaciones sobre plataformas y mercados deben leerse con fecha de consulta, y las sobre el futuro del libro son hipótesis, no promesas."
-],
-"estudiar": [
-"Estudia este bloque con una línea de tiempo viva que ampliarás en cada clase, y con una pregunta de investigación por semana. Un buen ritmo es leer una clase, buscar una fuente primaria o una imagen de apoyo, y escribir una nota de media página con lo que te llamó la atención y lo que dudas. Ese ritmo permite avanzar sin saturarte de datos y retener los cambios de fondo, que son lo importante.",
-"Si te pierdes en los datos, vuelve a las tres preguntas del hilo: dónde se escribe, quién lo copia y quién decide. Si una fecha no coincide entre dos fuentes, no la resuelvas por tu cuenta: anota ambas y busca una tercera. Si una clase te resulta lejana, trata de conectarla con un oficio actual, como el corrector o el distribuidor, y con una decisión que ese oficio toma hoy.",
-"Usa la evidencia de cada clase como una pieza de tu portafolio, con fuentes citadas y con declaración de uso de IA cuando corresponda. Al terminar, haz una autoevaluación: elige un cambio histórico y explícalo en una página a alguien que no sabe del tema, citando tres fuentes. Si no puedes, regresa a las clases implicadas y repasa los conceptos de soporte, control y economía."
-],
-"cierre": [
-"Existe una línea de tiempo propia con al menos veinte hitos, cada uno con fuente citada.",
-"Se marcaron como dudosos los datos en que las fuentes discrepan, sin resolverlos arbitrariamente.",
-"Hay una ficha de análisis de un incunable o de un impreso histórico consultado directamente.",
-"Existe un estudio de caso sobre la edición en Chile o en otro país latinoamericano con fuentes verificadas.",
-"Hay una tabla de casos de censura y una cronología de derechos de autor con propósito de cada hito.",
-"Existe un documento de tres escenarios de futuro con supuestos y señales observables.",
-"Todas las afirmaciones sobre plataformas llevan fecha de consulta y la declaración de IA está completa."
-],
-"referencias": [
-{"ref": "Elizabeth L. Eisenstein, La revolución de la imprenta en la Edad Moderna europea", "uso": "Estudio clásico y debatido sobre el impacto de la imprenta; sirve para la clase de Gutenberg y los debates del bloque.", "estado": "sugerida"},
-{"ref": "Lucien Febvre y Henri-Jean Martin, La aparición del libro", "uso": "Obra de referencia sobre los primeros siglos del libro impreso y su economía.", "estado": "sugerida"},
-{"ref": "Roger Chartier, estudios sobre historia de la lectura y de la cultura escrita", "uso": "Respaldan la idea de que cada soporte cambia las prácticas de lectura.", "estado": "sugerida"},
-{"ref": "Frédéric Barbier, Historia del libro", "uso": "Panorama general que sirve para ubicar épocas y contrastar fechas.", "estado": "sugerida"},
-{"ref": "Convenio de Berna para la protección de las obras literarias y artísticas", "uso": "Referencia sobre el marco internacional de derechos de autor tratado en la clase correspondiente.", "estado": "oficial"},
-{"ref": "Biblioteca Nacional de Chile, colecciones patrimoniales y catálogos", "uso": "Fuente para consultar impresos históricos chilenos y verificar datos de la edición en el país.", "estado": "oficial"},
-{"ref": "Robert Darnton, trabajos sobre historia del libro y circulación de libros prohibidos", "uso": "Apoya los casos de censura, clandestinidad y negocio editorial en la época moderna.", "estado": "sugerida"}
-],
-"propuestas": [
-{"titulo": "Historia de la traducción y de la circulación internacional de libros", "motivo": "El bloque describe soportes e industrias, pero no trata cómo las obras viajaron entre lenguas, un hilo central de la edición.", "despues_de": "Imprenta en América"},
-{"titulo": "Historia del diseño del libro y de la ilustración", "motivo": "Falta una clase que siga la evolución de la página, la ilustración y la cubierta, que explican decisiones actuales de diseño.", "despues_de": "Edición moderna: colecciones y bolsillo"},
-{"titulo": "Historia de la librería y de la venta de libros", "motivo": "Se explica la producción y la edición, pero poco el comercio minorista y sus transformaciones.", "despues_de": "Libro de bolsillo y revolución del paperback"}
-]
+ "parte": 41,
+ "resumen": "Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados.",
+ "trata": [
+  "Este bloque trata de cómo un libro encuentra a sus lectores. Marketing editorial no es adornar un producto: es entender a quién le sirve el libro, decirlo con claridad y poner el libro donde esas personas puedan encontrarlo. Sirve a autores independientes, a editoriales pequeñas y a quien trabaja en comunicación o ventas.",
+  "La primera mitad construye la base: principios del marketing editorial, público y posicionamiento, título, subtítulo y portada, sinopsis y textos de venta, dossier y nota de prensa, relación con medios, calendario de lanzamiento, presentaciones y eventos, ferias y festivales, y el trabajo con creadores de contenido y redes sociales.",
+  "La segunda mitad desarrolla los canales y los casos: boletín por correo, sitio web y buscadores, publicidad paga, reseñas y lectores previos, comunidad y clubes, librerías y bibliotecas, premios, marketing de fondo, de no ficción, de infantil y de poesía, merchandising, ética y medición. Termina con un plan de marketing de lanzamiento completo.",
+  "El bloque no promete ventas. Ofrece método para decidir qué hacer con recursos limitados, para no engañar al lector y para medir si algo funcionó. Las plataformas, algoritmos y precios de publicidad cambian con rapidez, así que lo que se enseña son principios y comprobaciones, no trucos."
+ ],
+ "lugar": [
+  "Este bloque viene después de La editorial como empresa (parte 38), porque un plan de marketing necesita un presupuesto y un precio coherentes, y de Autor profesional y negocio (parte 22), que enseña a pensar el libro como parte de una carrera. También usa Metadatos, identificadores y descubribilidad (parte 28), pues muchas ventas dependen de que el libro se encuentre en buscadores y catálogos.",
+  "Da por sabido que entiendes cómo se produce y distribuye un libro y que sabes leer un presupuesto sencillo. No exige experiencia previa en redes sociales ni en publicidad; los canales se explican desde cero.",
+  "Habilita Cadena de suministro, distribución y ventas (parte 40), donde se une la promoción con la disponibilidad, Datos, analítica y economía editorial (parte 43), que profundiza la medición, y Ética, sostenibilidad y responsabilidad editorial (parte 49), que amplía la discusión sobre reseñas falsas y manipulación."
+ ],
+ "prerrequisitos": [
+  22,
+  28,
+  38
+ ],
+ "antes": [
+  "Necesitas un libro sobre el que trabajar: uno propio, uno que edites o uno publicado que te interese. Con él construirás en cada clase una pieza real: público, sinopsis, calendario, plan de canales. Reúne los datos básicos del libro, su precio, el formato y el presupuesto disponible, aunque sea pequeño.",
+  "Adopta tres hábitos: escribir para una persona concreta y no para «todo el mundo», registrar cada acción con su costo y su resultado, y no afirmar en un texto de venta nada que no puedas sostener. Usa las plantillas del repositorio para el plan de marketing y la nota de prensa. Si usas IA para redactar textos de venta o ideas de campaña, declara su uso con la plantilla de declaración de uso de IA y revisa que no invente reseñas, cifras ni premios."
+ ],
+ "fases": [
+  {
+   "nombre": "Base: público, textos y lanzamiento",
+   "desde": 1,
+   "hasta": 8,
+   "color": "amber"
+  },
+  {
+   "nombre": "Canales y creadores",
+   "desde": 9,
+   "hasta": 15,
+   "color": "blue"
+  },
+  {
+   "nombre": "Comunidad, alianzas y largo plazo",
+   "desde": 16,
+   "hasta": 22,
+   "color": "green"
+  },
+  {
+   "nombre": "Ética, medición y proyecto",
+   "desde": 23,
+   "hasta": 26,
+   "color": "violet"
+  }
+ ],
+ "clases": [
+  {
+   "t": "Marketing editorial: principios",
+   "d": "¿Qué es promocionar un libro con honestidad? La clase presenta los principios: conocer al lector, comunicar el valor del libro, estar presente donde esa persona busca y medir. Un libro no se vende solo por existir, y tampoco por gritar más fuerte. Ejemplo: un ensayo sobre jardinería urbana se promueve en comunidades de jardinería y no en foros generales. Lo que cuesta es renunciar a la fantasía de que un solo canal lo resolverá. Se conecta con Público objetivo y posicionamiento y con Autor profesional y negocio (parte 22).",
+   "e": "Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto."
+  },
+  {
+   "t": "Público objetivo y posicionamiento",
+   "d": "¿Para quién es este libro y por qué lo elegiría? La clase enseña a describir al lector concreto: qué lee, dónde se informa, qué problema o deseo tiene. El posicionamiento resume qué lugar ocupa el libro frente a otros. Ejemplo: una novela negra ambientada en un puerto se dirige a lectores de novela negra regional, no a todos los de novela. Lo habitual es definir públicos demasiado amplios. Se usa evidencia, no suposiciones. Prepara Título, subtítulo y portada como marketing y Sinopsis, solapas y textos de venta.",
+   "e": "Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento."
+  },
+  {
+   "t": "Título, subtítulo y portada como marketing",
+   "d": "El título, el subtítulo y la portada son lo primero que ve el lector y tienen que decir de qué trata, para quién y qué tono tiene. La clase examina cómo se prueban: comparando con libros del género, mostrando versiones a lectores objetivo y mirando cómo se ven en miniatura en una tienda en línea. Ejemplo: un subtítulo que aclara el tema en un ensayo de título poético. Lo difícil es separar el gusto propio del efecto en el lector. Se conecta con Tipografía, diseño y producción física (parte 26).",
+   "e": "Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada."
+  },
+  {
+   "t": "Sinopsis, solapas y textos de venta",
+   "d": "El texto de venta convence en pocos segundos. La clase enseña a escribir una frase gancho, una sinopsis de cien palabras y otra de trescientas, una biografía de autor y el texto de solapa y contraportada. Ejemplo: contar el conflicto central sin desvelar el final. Se evitan superlativos vacíos y se cuida que cada afirmación pueda sostenerse. Lo habitual es resumir la trama en lugar de mostrar por qué leerlo. Los textos se reutilizan en metadatos. Se une con Metadatos, identificadores y descubribilidad (parte 28).",
+   "e": "Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa."
+  },
+  {
+   "t": "Dossier de prensa y nota de prensa",
+   "d": "Un dossier de prensa reúne lo que un periodista necesita: ficha del libro, sinopsis, biografía, imágenes, citas verificables, contacto. La nota de prensa anuncia una novedad con un titular claro y datos útiles en el primer párrafo. Ejemplo: enviar una nota que explica por qué el libro importa esta semana. Lo difícil es escribir como noticia y no como publicidad. Se verifican todos los datos antes de enviar. Se conecta con Periodismo (parte 11) y con Relaciones con medios y reseñistas.",
+   "e": "Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados."
+  },
+  {
+   "t": "Relaciones con medios y reseñistas",
+   "d": "¿Cómo se consigue que alguien hable de un libro? La clase trata cómo elaborar una lista de medios y personas afines, cómo escribir un primer contacto breve y personal, cómo hacer seguimiento sin presionar y cómo agradecer. Ejemplo: enviar el libro solo a quien reseña ese género. Lo habitual es enviar mensajes masivos. No hay garantía de cobertura. Se respeta la independencia del reseñista y no se pagan reseñas encubiertas. Se une con Dossier de prensa y nota de prensa y con Ética del marketing: reseñas falsas y manipulación.",
+   "e": "Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento."
+  },
+  {
+   "t": "Lanzamiento: calendario y plan",
+   "d": "Un lanzamiento reúne acciones en torno a una fecha. La clase enseña a planificar desde tres meses antes hasta tres meses después: anuncio, preventa, envío de ejemplares, reseñas, presentación, publicidad y balance. Ejemplo: concentrar las acciones la semana de salida para generar visibilidad. Lo difícil es evitar saturar al público o agotar el presupuesto al principio. Se define qué éxito se espera. Se coordina con la distribución. Se une con Cadena de suministro, distribución y ventas (parte 40) y Medición de campañas.",
+   "e": "Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles."
+  },
+  {
+   "t": "Presentaciones y eventos",
+   "d": "Una presentación de libro es una conversación pública que da razones para leer. La clase trata cómo elegir el lugar, quién acompaña al autor, cómo estructurar el acto, cuánto debe durar, cómo convocar y cómo aprovechar la presencia para vender y recoger contactos. Ejemplo: una presentación breve con lectura de un fragmento y preguntas. Lo habitual es hablar demasiado del autor y poco del libro. También se cuidan accesibilidad y costos. Se relaciona con Oratoria y entrevista (parte 18) y con Ferias, festivales y circuitos literarios.",
+   "e": "Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos."
+  },
+  {
+   "t": "Ferias, festivales y circuitos literarios",
+   "d": "Las ferias y festivales concentran lectores, libreros y prensa, pero tienen costos y condiciones. La clase enseña a evaluar si conviene participar según público, costo, ventas posibles y contactos, a preparar un espacio y a atender. Ejemplo: elegir un festival pequeño de la propia región antes que una gran feria costosa. Las tarifas y calendarios cambian y se verifican. Lo difícil es medir el retorno. Se une con Presentaciones y eventos y con Alianzas con librerías y bibliotecas.",
+   "e": "Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión."
+  },
+  {
+   "t": "Booktubers, bookstagram y booktok",
+   "d": "Los creadores de contenido recomiendan libros a comunidades que confían en su gusto. La clase explica cómo identificarlos por afinidad y no por tamaño, cómo contactarlos con respeto, qué condiciones proponer y cómo declarar los acuerdos. Ejemplo: un creador pequeño de un género específico puede llegar mejor que uno enorme y generalista. Las plataformas y su alcance cambian rápido. Lo difícil es preservar su independencia. La publicidad debe señalarse según las normas aplicables. Se une con Redes sociales para libros.",
+   "e": "Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo."
+  },
+  {
+   "t": "Redes sociales para libros",
+   "d": "Las redes sirven para mostrar el libro, conversar con lectores y construir presencia, no solo para anunciar. La clase enseña a elegir una o dos plataformas según el público, a definir qué se publica, con qué frecuencia y con qué tono, y a no depender de una sola cuenta. Ejemplo: compartir fragmentos, procesos de escritura y recomendaciones, no solo enlaces de compra. Las normas y alcances de cada red cambian. Lo habitual es abandonar a las pocas semanas. Se conecta con Newsletter y marketing de correo.",
+   "e": "Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo."
+  },
+  {
+   "t": "Newsletter y marketing de correo",
+   "d": "Un boletín por correo llega a personas que dieron su permiso y no depende de un algoritmo. La clase trata cómo reunir suscriptores con consentimiento, qué enviar, con qué frecuencia y cómo medir apertura y clics. Ejemplo: un boletín mensual con adelantos, recomendaciones y noticias de lanzamiento. Las normas de privacidad y consentimiento dependen de la ley aplicable y no es asesoría legal. Lo difícil es sostener el ritmo. Se une con Sitio web y SEO y con Comunidad de lectores y clubes.",
+   "e": "Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados."
+  },
+  {
+   "t": "Sitio web y SEO",
+   "d": "El sitio web es la casa propia del libro y del autor. La clase enseña qué debe tener: página de cada libro, enlaces de compra, biografía, contacto y suscripción. SEO es el conjunto de prácticas que ayudan a que una página aparezca en buscadores: títulos claros, textos útiles, datos estructurados y velocidad. Ejemplo: una página de libro con sinopsis, reseñas verificables y enlaces a varias tiendas. Los algoritmos cambian. Se vincula con Metadatos, identificadores y descubribilidad (parte 28).",
+   "e": "Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO."
+  },
+  {
+   "t": "Publicidad paga: Amazon Ads, Meta y otras",
+   "d": "La publicidad paga compra visibilidad. La clase explica cómo funcionan las subastas por palabras clave y por segmentación, cómo definir un presupuesto pequeño, cómo escribir un anuncio, qué medir y cuándo parar. Ejemplo: empezar con una cifra baja, probar dos anuncios y comparar el costo por venta. Las plataformas, reglas y precios cambian y se verifican. Lo difícil es no gastar sin medir. No hay garantía de retorno. Se une con Medición de campañas y con Marketing de fondo y largo plazo.",
+   "e": "Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro."
+  },
+  {
+   "t": "Reseñas y prelectores (ARC)",
+   "d": "Los lectores previos reciben el libro antes de salir y pueden ofrecer reseñas honestas. La clase trata cómo reunir un grupo de prelectores, qué enviar, qué plazos pedir, cómo pedir reseña sin condicionar el sentido de la opinión y cómo agradecer. Ejemplo: enviar el archivo a veinte lectores del género seis semanas antes. Se declara la gratuidad del ejemplar según la norma de cada plataforma. Lo difícil es no presionar. Se relaciona con Ética del marketing: reseñas falsas y manipulación.",
+   "e": "Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas."
+  },
+  {
+   "t": "Comunidad de lectores y clubes",
+   "d": "Una comunidad es un grupo que comparte intereses y se habla entre sí, más allá de comprar. La clase enseña a participar en clubes de lectura, ofrecer guías de lectura, crear espacios propios y escuchar. Ejemplo: preparar preguntas de discusión para clubes y ofrecer una charla con el autor. Una comunidad crece despacio y no se compra. Lo habitual es hablar solo de ventas. Se respeta la privacidad de los miembros. Se une con Newsletter y marketing de correo y con Psicología del lector (parte 35).",
+   "e": "Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura."
+  },
+  {
+   "t": "Alianzas con librerías y bibliotecas",
+   "d": "Las librerías y bibliotecas son puntos de encuentro con lectores y prescriptores. La clase trata cómo presentar un libro a un librero, cómo ofrecer condiciones claras, cómo organizar actividades conjuntas y cómo acercarse a bibliotecas, con sus programas de adquisición y sus clubes. Ejemplo: proponer una presentación en una librería de barrio con ejemplares en depósito. Los acuerdos comerciales varían. Lo difícil es sostener la relación después. Se conecta con Cadena de suministro, distribución y ventas (parte 40).",
+   "e": "Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades."
+  },
+  {
+   "t": "Premios y reconocimientos",
+   "d": "Los premios dan visibilidad, pero tienen costos, bases y probabilidades bajas. La clase enseña a revisar bases, plazos, derechos exigidos y reputación del premio, a decidir a cuáles postular y a usar los resultados en la comunicación. Ejemplo: escoger tres premios afines al género en lugar de postular a todos. Las convocatorias cambian cada año y se verifican. Se desconfía de los que cobran por premiar. Se une con Relaciones con medios y reseñistas.",
+   "e": "Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación."
+  },
+  {
+   "t": "Marketing de fondo y largo plazo",
+   "d": "El libro que salió hace dos años sigue vendiendo si alguien lo mantiene visible. La clase trata campañas de fondo: reediciones, nuevos formatos, temporadas, aniversarios, ofertas temporales y revisión de metadatos y portada. Ejemplo: relanzar un libro cuando una película o noticia vuelve actual el tema. Lo difícil es sostener un esfuerzo sin la energía de la novedad. Se prioriza con datos de ventas. Se une con Gestión de portafolio de títulos y colecciones de la parte 39 y con Metadatos, identificadores y descubribilidad (parte 28).",
+   "e": "Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado."
+  },
+  {
+   "t": "Marketing de no ficción y autoridad",
+   "d": "En no ficción, el autor vende también su credibilidad. La clase enseña a construir autoridad con artículos, charlas, entrevistas, cursos y recursos útiles, y a vincular el libro con esa presencia. Ejemplo: un autor de finanzas personales ofrece una guía gratuita y usa el libro como profundización. Se cuidan la exactitud y la humildad: la autoridad se pierde con un error. No se prometen resultados al lector. Se une con Investigación para no ficción (parte 34) y con Artículos, ensayo y no ficción (parte 12).",
+   "e": "Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno."
+  },
+  {
+   "t": "Marketing de literatura infantil",
+   "d": "Quien compra y quien lee un libro infantil no son la misma persona. La clase trata cómo dirigirse a madres, padres, docentes y bibliotecarios, y a la vez cuidar lo que ven los niños. Ejemplo: ofrecer fichas de actividades para el aula junto al libro. Se tiene especial cuidado con la privacidad de menores y con las normas sobre publicidad dirigida a ellos, que dependen de la ley aplicable. Lo difícil es mostrar el valor sin infantilizar. Se une con Psicología del lector (parte 35).",
+   "e": "Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores."
+  },
+  {
+   "t": "Marketing de poesía y nichos",
+   "d": "La poesía y otros nichos tienen públicos pequeños, fieles y muy conectados. La clase enseña a trabajar con recitales, revistas, redes de talleres, ferias específicas y suscripción. Ejemplo: vender un poemario en lecturas y por correo a una comunidad que ya sigue al autor. Se acepta que las cifras serán modestas y se mide de otro modo: relaciones y continuidad. Lo difícil es no copiar estrategias de bestsellers. Se vincula con Poesía y antipoesía (parte 9).",
+   "e": "Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual."
+  },
+  {
+   "t": "Merchandising y extensiones de marca",
+   "d": "El merchandising y las extensiones, como marcapáginas, láminas, ediciones especiales o experiencias, pueden aumentar el vínculo con el libro, pero no siempre dejan ganancia. La clase enseña a calcular costo, margen, inventario y riesgo, y a decidir si el producto refuerza la obra. Ejemplo: una edición limitada para lectores fieles con tirada corta. Se respetan derechos de ilustraciones y licencias. Lo habitual es producir demasiado. Se une con Costos de producción de un libro de la parte 38.",
+   "e": "Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro."
+  },
+  {
+   "t": "Ética del marketing: reseñas falsas y manipulación",
+   "d": "Prometer lo que el libro no es, comprar reseñas, crear cuentas falsas o manipular clasificaciones daña al lector y al sector. La clase traza la frontera entre persuadir y engañar, revisa las normas de plataformas y de consumo, que cambian y dependen de la ley aplicable, y propone un código propio. Ejemplo: pedir reseñas a lectores reales sin condicionar su sentido es legítimo; pagarlas sin declararlo, no. Se usa IA con transparencia. Se amplía en Ética, sostenibilidad y responsabilidad editorial (parte 49).",
+   "e": "Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias."
+  },
+  {
+   "t": "Medición de campañas",
+   "d": "Sin medición, no se sabe qué funcionó. La clase enseña a fijar una meta antes de actuar, a elegir indicadores como alcance, visitas, suscripciones, ventas y costo por venta, y a leer resultados con cautela: correlación no es causa. Ejemplo: comparar ventas de las semanas con y sin campaña, teniendo en cuenta otros factores. Los datos de plataformas son parciales. Lo difícil es resistirse a medir solo lo fácil. Se une con Datos, analítica y economía editorial (parte 43).",
+   "e": "Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir."
+  },
+  {
+   "t": "Proyecto: plan de marketing de lanzamiento",
+   "d": "Es la integración del bloque. Entregas el plan de marketing de lanzamiento de un libro real o hipotético: público y posicionamiento, paquete de textos, título y portada probados, dossier de prensa, calendario semanal, selección de canales con presupuesto, plan de prelectores, código de ética y sistema de medición con metas. Criterio de aceptación: cada acción tiene responsable, fecha, costo y manera de medirse, y ninguna afirmación del texto de venta carece de sustento. Se declara el uso de IA. Reúne Público objetivo y posicionamiento, Lanzamiento: calendario y plan y Medición de campañas.",
+   "e": "Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA."
+  }
+ ],
+ "conceptos": [
+  {
+   "t": "Lector concreto, no «todo el mundo»",
+   "d": "Cuando un libro se dirige a todos, no llega a nadie. Describir a un lector concreto, con lo que lee, dónde se informa y qué busca, permite elegir canales, tono y mensaje. No excluye a otros lectores: simplemente evita malgastar recursos. Una descripción útil se puede contrastar: si no puedes nombrar tres lugares donde esa persona se encuentra, la descripción todavía es vaga."
+  },
+  {
+   "t": "Posicionamiento",
+   "d": "Es el lugar que ocupa el libro en la mente del lector frente a otros que ya conoce. Se expresa con una frase que dice qué es, para quién y qué lo distingue, apoyada en comparaciones verdaderas con libros similares. Un buen posicionamiento ayuda a escribir la sinopsis, elegir la portada y decidir qué canales usar. Si no se puede decir en una frase, el libro corre riesgo de confundir."
+  },
+  {
+   "t": "Embudo de atención",
+   "d": "El lector pasa por etapas: conoce el libro, se interesa, lo considera, lo compra y quizá lo recomienda. Cada etapa necesita acciones distintas. Pensar así evita ofrecer el enlace de compra a quien aún no sabe qué es el libro, o contar la historia entera a quien ya decidió comprar. Sirve también para ver en qué etapa se pierde la gente y qué arreglar."
+  },
+  {
+   "t": "Canal propio y canal alquilado",
+   "d": "El canal propio, como un boletín o un sitio web, te pertenece y depende de ti. El canal alquilado, como una red social o una tienda, depende de las reglas y algoritmos de otro. Conviene usar ambos, pero construir el propio, porque el alquilado puede cambiar sin aviso. Una lista de suscriptores es un activo que sobrevive a una red que desaparece."
+  },
+  {
+   "t": "Persuadir frente a engañar",
+   "d": "Persuadir es dar razones verdaderas para que alguien elija el libro. Engañar es provocar una decisión con información falsa o incompleta: reseñas inventadas, premios que no existen, promesas que el libro no cumple. La frontera se comprueba con una pregunta: si el lector supiera todo lo que sé yo, ¿seguiría pensando que fue bien tratado? Si no, hay engaño."
+  },
+  {
+   "t": "Medir antes de repetir",
+   "d": "Una acción de marketing es una prueba. Se define una meta, se actúa, se mide y se decide si repetir, ajustar o abandonar. Sin esa secuencia, solo se acumulan acciones. Medir exige cuidado: las ventas pueden subir por otra causa y los datos de las plataformas son parciales. Se concluye con cautela y se registran los resultados."
+  }
+ ],
+ "ejemplos": [
+  {
+   "t": "Ejemplo: afinar el público de una novela",
+   "d": "Una autora tiene una novela de misterio ambientada en un pueblo de montaña. 1) Escribe su primera idea de público: «lectores de misterio». 2) Se pregunta dónde se encuentran esas personas y descubre que son demasiado diversas. 3) Observa qué libros parecidos se recomiendan juntos en tiendas y clubes. 4) Afina: lectores de misterio rural con ambiente cerrado y ritmo lento. 5) Identifica tres lugares: clubes de lectura de novela negra, blogs de misterio y librerías especializadas. 6) Escribe el posicionamiento: «para quien disfruta de misterios de pueblo, con personajes que se conocen demasiado». Conclusión: el público más concreto da canales y tono de mensaje."
+  },
+  {
+   "t": "Ejemplo: calendario de lanzamiento con presupuesto pequeño",
+   "d": "Una editorial pequeña lanza un ensayo con un presupuesto de unas cifras hipotéticas. 1) Fija la meta: vender la mitad de la tirada en tres meses. 2) Tres meses antes: página de libro, boletín y lista de prelectores. 3) Seis semanas antes: envío de ejemplares a prelectores y a diez reseñistas afines. 4) Cuatro semanas antes: preventa con un pequeño beneficio. 5) Semana de salida: presentación en una librería, nota de prensa y publicaciones coordinadas. 6) Después: publicidad de prueba y seguimiento de reseñas. 7) A los tres meses: balance con ventas y costos. Conclusión: la secuencia distribuye el esfuerzo y deja una medida de éxito."
+  },
+  {
+   "t": "Ejemplo: decidir si una reseña pagada es aceptable",
+   "d": "Un autor recibe una oferta: pagar a un blog por una reseña positiva sin indicarlo. 1) Identifica el problema: el lector creerá que es una opinión libre. 2) Revisa las normas de la plataforma donde se publicará y la ley de publicidad aplicable. 3) Considera la alternativa: enviar el libro gratis sin condicionar la opinión. 4) Si se paga por visibilidad, exige que la colaboración se declare como publicidad. 5) Rechaza la reseña pagada encubierta. 6) Registra la decisión en su código de ética. Conclusión: la práctica legítima es transparente; la que se esconde suele ser la engañosa."
+  }
+ ],
+ "errores": [
+  {
+   "error": "Dirigirse a «todo el público»",
+   "causa": "Se teme excluir lectores posibles.",
+   "correccion": "Describe dos perfiles concretos con lugares donde encontrarlos y concentra ahí los esfuerzos."
+  },
+  {
+   "error": "Resumir la trama en lugar de vender la lectura",
+   "causa": "Se piensa que contar más convence más.",
+   "correccion": "Muestra el conflicto, el tono y a quién le sirve, sin desvelar el final."
+  },
+  {
+   "error": "Afirmar en el texto de venta lo que no puede sostenerse",
+   "causa": "Se usan superlativos y promesas para llamar la atención.",
+   "correccion": "Comprueba cada afirmación con una fuente y elimina lo que no puedas respaldar."
+  },
+  {
+   "error": "Enviar mensajes masivos a medios y creadores",
+   "causa": "Se confunde cantidad de contactos con calidad.",
+   "correccion": "Elige pocas personas afines y escribe un mensaje personal que explique por qué les interesa."
+  },
+  {
+   "error": "Gastar el presupuesto en la semana de salida",
+   "causa": "Se concentra todo en el lanzamiento y se olvida el seguimiento.",
+   "correccion": "Reparte el gasto antes, durante y después y reserva una parte para probar y ajustar."
+  },
+  {
+   "error": "Abrir muchas redes y abandonarlas",
+   "causa": "Se subestima el tiempo que exige cada canal.",
+   "correccion": "Elige una o dos plataformas, define una frecuencia sostenible y construye un canal propio."
+  },
+  {
+   "error": "Interpretar una subida de ventas como efecto de la campaña",
+   "causa": "No se consideran otras causas, como un artículo, una fecha o un precio.",
+   "correccion": "Fija meta, compara periodos y revisa otros factores antes de concluir."
+  },
+  {
+   "error": "Comprar reseñas o inflar valoraciones",
+   "causa": "Se busca visibilidad rápida.",
+   "correccion": "Pide reseñas a lectores reales sin condicionar su sentido y declara toda colaboración remunerada."
+  }
+ ],
+ "glosario": [
+  {
+   "es": "Posicionamiento",
+   "en": "positioning",
+   "def": "Lugar que ocupa un libro frente a otros en la percepción del lector."
+  },
+  {
+   "es": "Sinopsis",
+   "en": "synopsis",
+   "def": "Resumen breve de un libro escrito para dar razones de lectura."
+  },
+  {
+   "es": "Dossier de prensa",
+   "en": "press kit",
+   "def": "Conjunto de materiales que se entrega a periodistas sobre un libro o autor."
+  },
+  {
+   "es": "Nota de prensa",
+   "en": "press release",
+   "def": "Texto breve que anuncia una novedad con datos verificables."
+  },
+  {
+   "es": "Lector previo",
+   "en": "advance reader",
+   "def": "Persona que recibe el libro antes de su salida para leerlo y opinar."
+  },
+  {
+   "es": "ARC",
+   "en": "advance reader copy",
+   "def": "Ejemplar o archivo de lectura previa enviado antes de la publicación."
+  },
+  {
+   "es": "SEO",
+   "en": "search engine optimization",
+   "def": "Prácticas que ayudan a que una página aparezca en los resultados de un buscador."
+  },
+  {
+   "es": "Boletín por correo",
+   "en": "newsletter",
+   "def": "Mensaje periódico que se envía a personas que se suscribieron."
+  },
+  {
+   "es": "Preventa",
+   "en": "pre-order",
+   "def": "Venta de un libro antes de su fecha de publicación."
+  },
+  {
+   "es": "Segmentación",
+   "en": "targeting",
+   "def": "Selección del grupo de personas al que se dirige un anuncio."
+  },
+  {
+   "es": "Costo por venta",
+   "en": "cost per acquisition",
+   "def": "Dinero gastado en publicidad dividido entre las ventas que se atribuyen a ella."
+  },
+  {
+   "es": "Marketing de fondo",
+   "en": "backlist marketing",
+   "def": "Acciones para mantener la venta de libros publicados hace tiempo."
+  },
+  {
+   "es": "Mediador",
+   "en": "gatekeeper",
+   "def": "Persona que decide o recomienda qué libros llegan a otro lector, como docente o librero."
+  }
+ ],
+ "al_terminar": [
+  "Podrás describir un público concreto y escribir una frase de posicionamiento.",
+  "Podrás probar título y portada con lectores del público objetivo.",
+  "Podrás redactar un paquete de textos de venta honestos y verificables.",
+  "Podrás preparar un dossier y una nota de prensa y contactar medios con criterio.",
+  "Podrás planificar un lanzamiento con calendario, presupuesto y responsables.",
+  "Podrás elegir canales según público y recursos y justificar lo que descartas.",
+  "Podrás diseñar un programa de prelectores y una relación con librerías y bibliotecas.",
+  "Podrás aplicar un código de ética que distinga persuadir de engañar.",
+  "Podrás definir metas, medir una campaña y decidir con cautela qué repetir."
+ ],
+ "hilo": [
+  "El bloque comienza con una pregunta: ¿quién es el lector y qué le ofrece este libro? De ahí salen el público, el posicionamiento y las piezas que lo expresan: título, portada, sinopsis y dossier. Son los materiales que acompañarán al libro en todas las acciones posteriores, por eso se hacen primero y se hacen bien.",
+  "Con los materiales listos se planifica el lanzamiento y se eligen canales: prensa, eventos, ferias, creadores, redes, correo, sitio web y publicidad. Cada canal se evalúa por su afinidad con el público y por su costo, y se aprende a combinar los propios con los alquilados. Después se pasa a las relaciones de más largo plazo: lectores previos, clubes, librerías, bibliotecas y premios.",
+  "El tramo final adapta el marketing a casos concretos, como el fondo, la no ficción, la infantil y los nichos, y plantea la ética y la medición como condiciones de todo lo anterior. El proyecto reúne todo en un plan que puede ejecutarse, medirse y revisarse con honestidad."
+ ],
+ "debates": [
+  "Se discute cuánto debe un autor hacer su propio marketing. Para algunos, la promoción forma parte del oficio hoy; para otros, recae en la editorial y el autor debe poder dedicarse a escribir. Las expectativas varían por país, tamaño de la casa y género. Un acuerdo explícito en el contrato sobre quién hace qué evita malentendidos y frustraciones.",
+  "Las plataformas cambian sus algoritmos, políticas de publicidad y reglas de reseñas con frecuencia, y lo que funcionaba un año deja de funcionar al siguiente. Por eso el bloque insiste en principios y en canales propios. También se debate el papel de la IA en la promoción: puede ayudar a borradores y variantes de texto, pero no debe inventar reseñas, cifras ni perfiles, y su uso se declara.",
+  "Hay límites éticos y legales. La publicidad encubierta, la recolección de datos de lectores, la comunicación a menores y las reseñas incentivadas están reguladas de distinto modo según el país y la plataforma; esto no es asesoría legal y conviene consultar la norma aplicable. Tampoco hay garantía de ventas: el marketing mejora las probabilidades, pero ningún método asegura resultados."
+ ],
+ "estudiar": [
+  "Estudia con un libro concreto y cada semana produce una pieza: público, textos, calendario, boletín, plan de canales. Al final del bloque tendrás un plan armado con piezas que probaste. Evita leer todo de seguido: el marketing se aprende haciendo cosas pequeñas, mirando qué ocurre y ajustando.",
+  "Si algo se resiste, reduce el alcance. Si no sabes quién es tu lector, entrevista a tres personas que compraron un libro parecido y pregúntales cómo lo encontraron. Si los textos de venta te suenan vacíos, léelos en voz alta a alguien y pregúntale qué entendió. Si una campaña no funciona, no la repitas mayor; revisa si el público, el mensaje o el canal fallaron.",
+  "Registra cada acción con fecha, costo, resultado y lo que aprendiste. Ese registro es tu evidencia y también tu mejor material de estudio. Al cerrar el bloque, vuelve sobre los resultados y decide qué conservarías si tuvieras la mitad de recursos: esa pregunta separa lo esencial de lo accesorio."
+ ],
+ "cierre": [
+  "Tienes una ficha de público con dos perfiles y una frase de posicionamiento.",
+  "Tu paquete de textos de venta no contiene afirmaciones sin sustento.",
+  "Tienes dossier y nota de prensa con datos verificados.",
+  "Tu calendario de lanzamiento tiene responsables, fechas, costos y metas.",
+  "Elegiste canales con justificación y descartaste otros por escrito.",
+  "Tu código de ética distingue prácticas permitidas y prohibidas.",
+  "Definiste indicadores y metas antes de actuar y registraste resultados de una prueba.",
+  "Declaraste el uso de IA y revisaste que no se inventen reseñas ni cifras."
+ ],
+ "referencias": [
+  {
+   "ref": "Philip Kotler y Kevin Lane Keller, Dirección de marketing, Pearson, edición vigente",
+   "uso": "Fundamentos de público, posicionamiento y mezcla de marketing.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Seth Godin, La vaca púrpura, edición en español",
+   "uso": "Reflexión sobre distinguirse en un mercado saturado.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "John B. Thompson, Merchants of Culture, Polity Press, 2.ª ed.",
+   "uso": "Contexto del mercado del libro y su promoción.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Reglamento (UE) 2016/679, Reglamento General de Protección de Datos",
+   "uso": "Ejemplo de marco de consentimiento para listas de correo; aplicar la norma local.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Federal Trade Commission, Guías sobre endosos y testimonios en publicidad",
+   "uso": "Ejemplo de regulación sobre colaboraciones remuneradas y reseñas; verificar vigencia y norma local.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Documentación de ayuda de las plataformas publicitarias y de venta",
+   "uso": "Reglas y funciones de anuncios; verificar vigencia y fecha de consulta.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
+   "uso": "Marco de derechos al usar textos, imágenes y citas en promoción.",
+   "estado": "oficial"
+  }
+ ],
+ "propuestas": [
+  {
+   "titulo": "Marketing de libros digitales y suscripción",
+   "motivo": "Las promociones, precios temporales y catálogos de suscripción tienen dinámica propia que el bloque solo menciona.",
+   "despues_de": "Publicidad paga: Amazon Ads, Meta y otras"
+  }
+ ]
 }

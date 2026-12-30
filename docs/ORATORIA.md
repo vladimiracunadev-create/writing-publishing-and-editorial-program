@@ -76,7 +76,7 @@
 ## 🎓 Dónde se aprende en el programa
 
 - [Parte 18 · Oratoria y entrevista](../partes/18-oratoria-y-entrevista.md)
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md)
+- [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md)
 - [Parte 01 · Fundamentos de lectura y escucha](../partes/01-fundamentos-de-lectura-y-escucha.md)
 
 Clases recomendadas:

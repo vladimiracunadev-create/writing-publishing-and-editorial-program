@@ -1,354 +1,375 @@
 <div align="center">
 
-# 📗 Clase 41.05 — Gutenberg y la imprenta de tipos móviles
+# 📗 Clase 41.05 — Dossier de prensa y nota de prensa
 
-**Bloque 41 · Historia del libro y de la edición · clase 5 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 5 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.04](../../41/04/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.06 →](../../41/06/README.md)**
+**[← Clase 41.04](../../41/04/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.06 →](../../41/06/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En Papel y su difusión viste que en la Europa del siglo quince había molinos capaces de fabricar hojas en cantidad. En Códice y libro manuscrito aprendiste la estructura de cuadernos, y en Scriptoria, copistas y bibliotecas medievales, que cada copia era un trabajo nuevo con sus errores propios. Esta clase estudia la técnica que permitió producir muchos ejemplares con un mismo texto compuesto: la **imprenta de tipos móviles** asociada a Johannes Gutenberg, de Maguncia.
+Traes de Sinopsis, solapas y textos de venta un paquete de textos verificados y de Título, subtítulo y portada como marketing una cubierta decidida. De las clases de Periodismo traes la idea de noticia, de fuente y de verificación, y la costumbre de separar hechos de opiniones. Aquí esos materiales se ordenan para alguien que tiene poco tiempo y muchas propuestas: una persona que trabaja en un medio.
 
-La pregunta conductora es concreta: ¿qué inventó realmente? La respuesta de sobremesa, «la imprenta», es demasiado grande. Ya se imprimía en Asia siglos antes, y en Europa se estampaban imágenes con bloques de madera. Lo que se asocia a Gutenberg es un conjunto de soluciones que funcionaron juntas y a escala de libro.
+El caso es inventado. La pequeña editorial Cal y Canto publica *Los nombres del secano*, un ensayo de Elena Vidal sobre las palabras con que una comarca agrícola nombraba la lluvia, la tierra y la sequía. La responsable de comunicación, que es también la correctora, redacta una nota que comienza así: «Cal y Canto tiene el orgullo de presentar una obra excepcional de una autora imprescindible». El ISBN de la nota no coincide con el del libro, la fecha dice «próximamente» y la única fotografía es un recorte de una red social.
 
-El caso que nos acompañará es inventado. Matías Vergara, profesor de secundaria, prepara una clase con el título «El hombre que inventó los libros». Un estudiante levanta la mano: «¿Y antes no había libros?». Otra pregunta: «¿Y en China?». Matías decide convertir su clase en una investigación sobre qué está documentado y qué se cuenta por costumbre.
-
-Vas a producir `proceso-imprenta.md`: un diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda.
+Vas a producir dos archivos: `dossier-prensa.pdf`, de dos páginas, y `nota-prensa.md`, de una, acompañados de una hoja de verificación donde conste de dónde sale cada dato.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar el funcionamiento de la impresión con tipos móviles, desde el punzón hasta la hoja impresa.
-2. Identificar qué problema resolvía cada componente: tipo, molde, tinta, prensa y organización del taller.
-3. Situar antecedentes asiáticos y europeos sin convertirlos en una cadena de causas no probada.
-4. Separar, sobre Gutenberg, lo documentado, lo inferido, lo discutido y lo legendario.
-5. Razonar cuándo compensa imprimir y cuándo copiar, con el concepto de costo fijo y costo por ejemplar.
-6. Describir qué cambió y qué no cambió de inmediato con la nueva técnica.
+1. Distinguir la función de una nota de prensa, un dossier y un correo de presentación.
+2. Encontrar el ángulo de actualidad o de interés de un libro sin forzarlo.
+3. Redactar un titular y un primer párrafo que contengan la noticia y los datos esenciales.
+4. Reunir un dossier completo, ordenado y accesible, con imágenes y citas autorizadas.
+5. Verificar cada dato, cita, imagen y enlace antes de enviar y corregir un error ya enviado.
+6. Reconocer la diferencia entre información y publicidad y escribir como la primera.
 
 ## Por qué importa
 
-La impresión introdujo en el libro europeo una lógica que sigue mandando hoy: un gran esfuerzo antes de obtener el primer ejemplar y un esfuerzo pequeño para cada ejemplar adicional. Esa es la razón de que una tirada tenga un número mínimo razonable, de que una errata se multiplique y de que sobren libros en un almacén. Cuando decides entre imprimir en digital bajo demanda o encargar una tirada en offset, estás haciendo la misma cuenta.
+Un periodista o una responsable de una sección cultural recibe más propuestas de las que puede atender. No está esperando tu libro. Decide en segundos si hay algo para su público, y si lo hay, necesita datos que pueda usar sin perseguirte. Una nota confusa se descarta; una nota con un dato erróneo puede terminar publicada con el error y dañar la confianza en quien la envió.
 
-También importa porque Gutenberg es el ejemplo favorito de los relatos de invención. Aprender a tratarlo con rigor te vacuna contra frases como «la primera vez en la historia» o «todo cambió de golpe», tan frecuentes en la promoción de cualquier novedad.
+La dificultad de fondo es de punto de vista. Para ti, que el libro salga ya es un acontecimiento. Para el medio, se publican libros todos los días. La noticia está en otra parte: en lo que el libro descubre, en el momento en que sale, en el lugar al que afecta, en la conversación en la que puede entrar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tipo móvil | Piezas sueltas con una letra, combinables y reutilizables | Permite componer cualquier texto con el mismo juego |
-| Molde y matriz | Fundición repetida de piezas de medidas coherentes | Hace posible la línea y la página regulares |
-| Tinta y prensa | Adherencia al metal y presión uniforme | Convierte la composición en impresión legible |
-| Costo fijo | Se paga antes de vender nada | Explica el riesgo y la necesidad de tiradas |
-| Antecedentes | Impresión con bloques y tipos en Asia | Sitúa la novedad en su justa medida |
-| Fuentes | Pleitos, cartas y ejemplares | Separan lo sabido de lo contado |
+| Ángulo | Une el libro con un interés del público del medio | Da razón para publicar ahora |
+| Titular | Dice la noticia | Decide si se sigue leyendo |
+| Primer párrafo | Concentra los datos esenciales | Permite usar la nota aunque se corte |
+| Dossier | Reúne materiales listos | Ahorra trabajo y errores |
+| Verificación | Cada dato contra su fuente | Protege credibilidad |
+| Accesibilidad | Texto real y alternativas | Todos pueden leerlo y copiarlo bien |
 
 ## La idea, paso a paso
 
-### Imprimir antes de Gutenberg
+### Tres piezas que se confunden
 
-**Imprimir**, en sentido amplio, es transferir a una superficie una forma preparada de antemano, de modo que se pueda repetir. Los sellos hacen eso desde la antigüedad.
+![Comparación de la función de la nota de prensa, del dossier de prensa y del correo que presenta el envío](../../../assets/diagramas/clases/41-05-2.svg)
 
-En China se desarrolló la **xilografía**: el texto de una página se tallaba en relieve e invertido en una tabla de madera, se entintaba y se frotaba una hoja encima. El ejemplar impreso fechado más célebre es un rollo del *Sutra del diamante*, con fecha correspondiente al año 868, conservado en la British Library. Hay además impresos budistas anteriores en Asia oriental. La técnica sostuvo durante siglos una producción editorial enorme.
+La comparación asigna a cada pieza un momento. El correo abre la puerta y es personal. La nota dice qué ocurre. El dossier responde a quien ya se interesó. La separación no es una ley: en proyectos pequeños, el correo puede incluir la nota en el cuerpo y enlazar el dossier. Lo que no conviene es mandar veinte páginas adjuntas a quien no te conoce.
 
-También en China se ensayaron los tipos móviles. El escritor Shen Kuo describió en el siglo once el procedimiento de un artesano llamado Bi Sheng, con tipos de arcilla cocida. Más tarde se usaron tipos de madera. En Corea se imprimió con tipos metálicos antes que en Europa; el libro conocido como *Jikji*, impreso en 1377 y conservado en la Biblioteca Nacional de Francia, es el testimonio más antiguo que se conserva de un libro impreso con ellos.
+Una **nota de prensa** es un texto breve que anuncia una novedad con datos verificables, escrito de modo que alguien pueda basarse en él para informar. Un **dossier de prensa** es el conjunto de materiales sobre el libro y su autor. No son folletos de venta, aunque compartan datos con ellos.
 
-¿Significa esto que Gutenberg copió? No hay prueba de una transmisión directa del conocimiento de los tipos asiáticos a su taller. Lo que puedes afirmar es que hubo invenciones anteriores en Asia y que no está demostrada la conexión. Las dos partes de la frase son importantes.
+### Encontrar el ángulo
 
-**Por qué la xilografía fue tan útil en Asia oriental.** Con un sistema de escritura que requiere miles de signos distintos, tallar la página completa podía ser más práctico que fabricar, almacenar y buscar miles de tipos. Con un alfabeto de pocas decenas de letras, aun sumando mayúsculas, abreviaturas y variantes, la combinación de piezas sueltas resulta mucho más atractiva. La escritura influye en qué técnica compensa; no lo decide todo.
+El **ángulo** es el punto de vista desde el que un hecho interesa a un público. Un mismo libro admite varios. *Los nombres del secano* puede ser noticia como rescate de un vocabulario que se pierde, como mirada a la sequía desde el habla, como trabajo de una vecina de la comarca o como material para docentes de lengua. Cada ángulo apunta a medios distintos.
 
-En Europa, antes de mediados del siglo quince, se estampaban con madera imágenes religiosas y naipes, y también se usaban prensas de tornillo para la uva, el aceite o el papel. Había orfebres que dominaban el grabado y la fundición. Cada ingrediente tenía historia.
+Para encontrarlos pregunta: ¿qué sabe este libro que no se sabía o no estaba reunido? ¿A quién afecta? ¿Hay una fecha, una conmemoración, una conversación pública en la que encaje sin forzar? ¿Hay un vínculo local? ¿Hay una historia verificable detrás de su elaboración?
 
-### Quién fue Gutenberg
+El ángulo debe ser cierto y proporcionado. Unir un libro a una desgracia reciente para ganar atención puede resultar oportunista y herir. Si el vínculo necesita tres frases de justificación, probablemente no existe. Y si no hay ninguna novedad más allá de la publicación, dilo con sencillez: una nota de «novedad editorial» bien hecha sirve a las secciones que reseñan libros.
 
-Johannes Gutenberg nació en Maguncia hacia 1400 y murió en 1468. Sabemos de él sobre todo por documentos administrativos y judiciales. Pasó años en Estrasburgo, donde un pleito muestra que trabajaba con socios en empresas técnicas descritas con cierta reserva. De regreso en Maguncia, tomó préstamos de Johann Fust, comerciante acomodado, para su obra de impresión.
+El contraejemplo es el ángulo que solo interesa a quien publica: «nuestra editorial cumple su quinto título». Puede importar a un boletín del sector, casi nunca al lector general.
 
-En 1455 Fust lo demandó por la devolución del dinero. El acta notarial de ese proceso, conocida como instrumento de Helmasperger, es una fuente fundamental: habla de préstamos, de gastos en materiales y de una «obra de los libros». Tras el pleito, Fust continuó el negocio de impresión con Peter Schöffer, que había trabajado con Gutenberg, y ambos publicaron en 1457 un salterio en el que figuran sus nombres y la fecha.
+### El titular
 
-Observa la ironía documental: conocemos bien el nombre de quienes firmaron sus libros y el de Gutenberg no aparece impreso en la obra que se le atribuye. La atribución descansa en la convergencia de documentos, testimonios posteriores y análisis de los ejemplares. Es una atribución sólida, y sigue siendo una inferencia.
+El titular informa. Contiene quién o qué y lo que pasa: «Un ensayo reúne más de trescientas palabras del secano que casi no se usan». Si la cifra es cierta y está contada en el libro, es un buen titular. «Una joya imprescindible de nuestra tierra» no informa de nada.
 
-### La Biblia de 42 líneas
+Evita mayúsculas sostenidas, signos de exclamación y juegos que solo se entienden después de leer. Una **bajada** o subtitular de una o dos líneas puede añadir el dato que no cupo: autora, sello, fecha.
 
-La gran obra asociada a su taller es una Biblia en latín, en dos volúmenes, con la página a dos columnas y en la mayoría de ellas cuarenta y dos líneas, de donde procede su nombre habitual. Se fecha hacia 1454 y 1455. Una carta de Eneas Silvio Piccolomini, quien después fue el papa Pío II, menciona que en Fráncfort había visto en 1454 cuadernos de una Biblia de letra muy limpia, y que se había dicho que los ejemplares estaban ya comprometidos antes de terminarse.
+Escribe también el asunto del correo, que es el primer titular que se ve. Debe decir de qué va sin engañar: no simules una respuesta con «Re:» ni una urgencia que no existe.
 
-Se imprimió parte de la tirada en papel y parte en vitela. Las estimaciones habituales hablan de una tirada de alrededor de ciento ochenta ejemplares; se conservan menos de cincuenta, completos o no. Presenta estas cifras como estimaciones y conteos que la investigación puede ajustar.
+### El primer párrafo y la pirámide
 
-Fíjate en un detalle técnico que dice mucho: la Biblia imita un manuscrito de calidad. La letra reproduce una escritura gótica formal, con muchas variantes y abreviaturas, y los espacios para iniciales y rúbricas se dejaron para completar a mano. El objetivo no parecía ser que el libro se viera «moderno», sino que se viera bien según las expectativas de sus compradores.
+El periodismo informativo usa a menudo la **pirámide invertida**: lo más importante primero y después, en orden decreciente, los detalles. Sirve a quien lee deprisa y a quien recorta desde el final.
 
-### El tipo: punzón, matriz y molde
+![Cuatro niveles de una nota de prensa en orden de importancia: titular, primer párrafo, desarrollo y datos de referencia](../../../assets/diagramas/clases/41-05-1.svg)
 
-El corazón del sistema es poder producir miles de piezas con letras, todas con la misma altura y ajustadas entre sí. El método que describen los talleres posteriores es este.
+La figura muestra que los niveles superiores deben sostenerse solos. Si solo se publican el titular y el primer párrafo, el lector sabrá qué libro es, de quién, cuándo sale y por qué importa. La figura deja de valer en textos narrativos, como un reportaje propio o una carta de autor, donde el orden es otro; no la impongas a todo.
 
-Un grabador talla en la punta de una barra de metal duro una letra en relieve e invertida: el **punzón**. Con él golpea una pieza de metal más blando y deja la letra hundida: la **matriz**. La matriz se coloca en un **molde de mano** ajustable, en el que se vierte metal fundido. Sale un **tipo**: un pequeño prisma con la letra en relieve en un extremo. El molde permite variar la anchura, porque una eme y una i no ocupan lo mismo, y mantener constantes las demás medidas.
+El primer párrafo responde qué, quién, cuándo, dónde y por qué. Para el caso: «Cal y Canto publica el 14 de abril *Los nombres del secano*, de Elena Vidal, un ensayo que recoge el vocabulario con que los agricultores de una comarca interior describían la lluvia y la tierra, a partir de conversaciones con vecinos y documentos municipales». Si el libro no se basa en documentos municipales, esa frase no va.
 
-La aleación habitual combinaba plomo, estaño y antimonio, que funde a temperatura relativamente baja y llena bien el molde. Las proporciones variaron.
+### El desarrollo y la cita
 
-Aquí aparece un debate técnico. Estudios de las formas de las letras en impresos muy tempranos han señalado variaciones difíciles de explicar si todas las piezas de una letra salieran de la misma matriz metálica, y han propuesto que los primeros procedimientos pudieron ser distintos, quizá con matrices menos duraderas. La cuestión está abierta. Puedes explicar el método clásico como el que se consolidó en los talleres, sin afirmar que Gutenberg lo tuviera completo desde el primer día.
+Dos o tres párrafos amplían: cómo se hizo, qué contiene, un ejemplo concreto. El ejemplo vale más que la descripción: citar tres palabras del glosario y lo que significan muestra el libro mejor que llamarlo «fascinante».
 
-![Secuencia de siete pasos del proceso de impresión con tipos móviles, desde grabar el punzón hasta redistribuir las letras usadas](../../../assets/diagramas/clases/41-05-1.svg)
+La **cita** es el lugar de la valoración. Se atribuye a una persona con nombre y función, suena como se habla y aporta algo que el resto no dice. «Estamos muy contentos de publicar esta obra» no aporta nada. Una frase de la autora sobre una palabra que solo una vecina recordaba aporta escena y motivo. La cita debe haber sido dicha o aprobada por quien se atribuye. No se inventan citas «en nombre de».
 
-El diagrama recorre el ciclo completo del taller. Se ve que las tres primeras operaciones se hacen una vez y sirven para muchas obras, las tres siguientes se repiten para cada página y la última devuelve el material al principio de la composición. Sostiene la conclusión de que la ventaja está en la reutilización. Deja de valer si se toma como retrato exacto del primer taller de Maguncia, porque describe el procedimiento tal como se conoce por tradiciones y manuales de época posterior.
+### Cifras que ayudan y cifras que estorban
 
-### Componer, imponer y entintar
+Un número concreto da peso a una nota cuando el lector puede entender qué cuenta y cómo se obtuvo: entradas de un glosario, años que abarca una crónica, personas entrevistadas. Estorba cuando es un adorno, como los miles de horas de trabajo que nadie midió, o cuando necesita explicación para no inducir a error. Antes de incluirlo, escribe al margen qué contaste, con qué criterio y en qué versión del archivo. Si no puedes escribir esas tres cosas en una línea, la cifra no está lista para salir y es mejor describir con palabras.
 
-El **cajista** o componedor toma las letras de una caja con compartimentos y las ordena, una a una y en espejo, en una pequeña regla llamada componedor. Ajusta los espacios para que las líneas tengan el mismo ancho: eso es **justificar**. Reúne líneas en páginas, y coloca las páginas en un marco, la **forma**, en el orden necesario para que, impreso y plegado el pliego, se lean seguidas. Es la imposición que hiciste a mano al construir tu códice.
+### La ficha técnica y el contacto
 
-La tinta de escribir, acuosa, resbala sobre el metal. Se necesitaba una tinta espesa, con un vehículo oleoso, emparentada con las preparaciones de los pintores, que se adhiriera al tipo y pasara al papel. Se aplicaba golpeando la forma con unas almohadillas de cuero.
+Al final, en bloque y sin adornos: título y subtítulo exactos, autor y otros colaboradores, sello, ISBN de cada formato que corresponda, número de páginas, formato, precio con moneda y país, fecha de publicación, idioma y puntos de venta si es relevante. Y el contacto: una persona con nombre, correo y, si lo acepta, teléfono, que de verdad conteste.
 
-La **prensa** de tornillo daba una presión fuerte y pareja. El papel se humedecía ligeramente para que recibiera mejor la tinta. Se imprimía una cara, se dejaba secar, se imprimía la otra, procurando que las dos cajas coincidieran.
+Si el texto debe no publicarse antes de una fecha, se indica un **embargo** de forma clara, con día, hora y zona horaria. Un embargo es un acuerdo de cortesía con quien lo acepta, no una obligación automática; no envíes información que te perjudicaría si saliera antes.
 
-Cada uno de estos pasos resuelve un problema. Sin tipos de medidas coherentes la forma no se sostiene; sin tinta adecuada la letra sale manchada o pálida; sin presión uniforme una esquina imprime y otra no. Por eso se habla de un **sistema**, y por eso buscar «la» pieza inventada lleva a confusión.
+### Qué lleva el dossier
 
-### Las personas del taller
+Un dossier manejable tiene dos páginas y enlaces a materiales descargables: ficha del libro; sinopsis corta y larga; biografía en dos tamaños; presentación del ángulo o temas de conversación; preguntas posibles para entrevista; citas y opiniones verificables con autorización; imágenes (cubierta y retrato) en alta y baja resolución con crédito y condiciones de uso; fragmento autorizado; calendario de actos y contacto.
 
-Un libro de cientos de páginas no salía de unas solas manos. Alguien preparaba el texto de partida, a menudo marcando en él dónde cortar las páginas. Los cajistas componían. Uno o dos operarios trabajaban la prensa: quien entintaba y quien colocaba el papel y accionaba la palanca. Alguien leía las pruebas. Otros humedecían, colgaban y ordenaban los pliegos. Fuera del taller quedaban quienes suministraban papel, metal y tinta, quien prestaba el dinero y quienes después rubricaban, iluminaban y encuadernaban cada ejemplar.
+Las **preguntas sugeridas** ayudan a quien tiene poco tiempo, sin obligarle a usarlas. No incluyas respuestas que la autora no pueda sostener improvisando.
 
-Ese reparto tiene una consecuencia práctica: el ritmo de cada puesto condiciona a los demás. Si la composición se atrasa, la prensa se detiene y los salarios siguen corriendo. Si faltan hojas, ocurre lo mismo. Coordinar una cadena así es un problema de gestión, además de técnico, y reaparece en cualquier producción editorial con calendario.
+Las imágenes necesitan **crédito** y permiso. Quien hizo el retrato suele ser titular de derechos sobre la foto; pide por escrito la autorización para difusión en prensa. Si aparecen otras personas, considera también su consentimiento. Depende de la ley aplicable y no es asesoría legal. Nombra los archivos con sentido, por ejemplo `vidal-elena-retrato-credito.jpg`, para que no se pierdan en una carpeta ajena.
 
-También cambia lo que significa la responsabilidad sobre el texto. En una copia manuscrita, una persona respondía de su trabajo. En el taller, una errata puede venir del original, del cajista, de una corrección mal hecha o de una letra mal devuelta a la caja. Por eso la revisión necesita un momento propio y alguien que la tenga a su cargo.
+### Escribir como noticia y no como publicidad
 
-### Costo fijo y costo por ejemplar
+Este es el punto difícil. La publicidad valora; la noticia informa y atribuye las valoraciones. Para convertir una en otra, aplica tres reglas. Sustituye cada adjetivo de elogio por el hecho que lo motivaba. Si quieres conservar una valoración, ponla en boca de alguien identificado. Escribe en tercera persona, sin «te invitamos» ni «no te pierdas».
 
-Para entender el negocio, separa dos gastos. El **costo fijo** es lo que pagas antes de tener un solo ejemplar: fabricar tipos, preparar la prensa, componer las páginas. El **costo por ejemplar** es lo que añade cada copia: papel, tinta, tiempo de prensa.
+Antes: «Una obra excepcional que emocionará a todos». Después: «El libro incluye un glosario de trescientas doce entradas y relatos de dieciséis vecinos sobre los años secos». Las cifras son del ejemplo ficticio; en tu nota, solo las que hayas contado.
 
-Supón, con unidades inventadas, que componer una obra cuesta 1000 y cada ejemplar impreso cuesta 2. Con 10 ejemplares, cada uno sale a 102. Con 500, a 4. Ahora supón que copiar a mano cada ejemplar cuesta 40, sin costo previo. Para 10 ejemplares conviene copiar; para 500, imprimir. El punto de equilibrio está donde 1000 más 2 por ejemplar iguala 40 por ejemplar, poco más de 26.
+Tampoco escribas la nota como si fuera una reseña de un tercero. Si un medio la reproduce tal cual, el lector debe poder saber que la información viene de la editorial; si pagas por su publicación, es publicidad y ha de señalarse conforme a las normas aplicables.
 
-La consecuencia tiene dos filos. La imprenta abarata cada copia solo si se venden muchas, y obliga a gastar primero. Quien se equivoca de título o de cantidad se queda con hojas impresas y deudas. Gutenberg mismo conoció el problema del capital.
+### Verificar antes de enviar
 
-![Comparación entre copia manuscrita, impresión con bloques de madera e impresión con tipos móviles según preparación, reutilización y conveniencia](../../../assets/diagramas/clases/41-05-2.svg)
+![Secuencia de cinco comprobaciones previas al envío: datos del libro, citas, imágenes, enlaces y lectura por otra persona](../../../assets/diagramas/clases/41-05-3.svg)
 
-La comparación ordena tres maneras de obtener varias copias. Se ve que la diferencia no es de calidad, sino de dónde se concentra el trabajo. La madera tiene una ventaja que a menudo se olvida: las tablas talladas se guardan y se reimprime cuando haya demanda, sin volver a componer. Los tipos, en cambio, se deshacen para usarlos en otra página, así que una reimpresión exige componer de nuevo. La figura deja de valer si se usa para decidir cuál es «superior»: depende de la escritura, del número de copias y del mercado.
+El flujo pone la comprobación de datos antes que la de estilo, porque un error de fecha cuesta más que una frase torpe. No elimina todos los errores, y su límite está en que verificar contra una fuente equivocada confirma el error: el ISBN se contrasta con el asignado por la agencia o el que aparece en el archivo final, no con un correo antiguo.
 
-### Qué cambió con la impresión y qué no
+Haz la hoja de verificación como tabla: dato, valor, fuente, quién comprobó, fecha. Para cifras de contenido, cuenta en el archivo definitivo. Para cargos y premios de personas, pide documento o fuente pública. Para frases como «el primer libro sobre…», desconfía: casi nunca puedes demostrar que no existe otro. Escribe «un estudio dedicado a» en su lugar.
 
-Cambió la **escala**: en el tiempo en que antes se hacían unas pocas copias, un taller podía obtener cientos. Cambió la **identidad entre ejemplares**: los de una misma edición comparten texto y disposición, de modo que dos personas en ciudades distintas pueden referirse al mismo lugar de la misma página. Cambió la **economía**, con inversión previa y necesidad de vender lejos.
+### Formato y accesibilidad
 
-No todo quedó idéntico. Durante la impresión se detenía a veces la prensa para corregir errores, y las hojas ya tiradas no se desechaban, así que ejemplares de una misma edición pueden tener pequeñas diferencias. No desaparecieron los manuscritos, que siguieron produciéndose durante generaciones. No se extendió la lectura de inmediato a toda la población. Y el error no desapareció: se multiplicó por la tirada.
+La nota va en el cuerpo del correo y, si se quiere, en un documento. Un documento hecho de imagen no se puede copiar ni leer con un lector de pantalla. Usa texto real, encabezados marcados, textos alternativos en las imágenes y un contraste suficiente. Comprueba el peso del archivo: muchos buzones rechazan o penalizan adjuntos grandes, y los enlaces de descarga deben abrirse sin pedir cuenta.
 
-Algunos historiadores, como Elizabeth Eisenstein, han defendido que la imprenta transformó profundamente la conservación y la difusión del saber. Otros han subrayado las continuidades y han advertido que la fijeza de los primeros impresos se ha exagerado. Puedes presentar ambas posiciones: la técnica creó condiciones, y los efectos dependieron de instituciones, mercados y usos.
+### Quién lee tu nota y en qué condiciones
 
-### Cómo se atribuye un impreso sin firma
+Ayuda imaginar el recorrido real de tu mensaje. Llega a un buzón entre muchos otros. La persona mira el remitente y el asunto, abre algunos, lee dos o tres líneas y decide: descartar, guardar para más tarde o responder. Si guarda, quizá vuelva semanas después buscando «aquel ensayo sobre la sequía»; para entonces necesita encontrarlo por palabras que estén en el asunto o el cuerpo. Si decide escribir, necesita datos, imagen y contacto sin tener que pedirlos.
 
-Si la Biblia de 42 líneas no dice quién la hizo, ¿cómo se le asigna un taller y una fecha? El razonamiento combina indicios que por separado no bastan. Los **documentos** sitúan en Maguncia, en esos años, una empresa de libros financiada con préstamos. El **testimonio** de la carta de 1454 confirma que circulaban cuadernos de una Biblia. Las **anotaciones** hechas a mano en algún ejemplar indican cuándo se terminó de rubricar y encuadernar: un volumen así anotado tuvo que imprimirse antes de esa fecha. El **análisis del papel**, mediante las filigranas que estudiaste, orienta sobre las existencias usadas. Y la **comparación de tipos** permite relacionar unas impresiones con otras que sí tienen lugar, fecha o nombre.
+Cada etapa exige algo. El asunto ha de permitir reconocer el tema. Las primeras líneas, decir la noticia. El cuerpo, ser copiable sin arrastrar formatos raros. El archivo, llamarse de modo que se entienda fuera de su contexto. Y el contacto, responder pronto, porque un periodista con plazo no esperará tres días.
 
-Observa la lógica de la anotación manuscrita, porque es muy útil: no dice cuándo se imprimió, sino antes de cuándo. Los historiadores llaman a ese límite *terminus ante quem*. El límite contrario, después de cuándo, puede darlo un texto que menciona un hecho conocido. Con dos límites se cierra un intervalo, que es una respuesta honesta aunque no sea un día exacto.
+No todos los lectores de tu nota son periodistas. Puede llegar a una bibliotecaria, a quien organiza un ciclo o a un creador de contenido. Los principios valen para ellos, aunque el ángulo cambie.
 
-El estudio del libro como objeto físico para establecer cómo se produjo se llama **bibliografía material** o analítica. Te interesa como editor porque enseña que cada decisión de producción deja huella: un cambio de papel a mitad de tirada, una línea apretada para que quepa el texto, una página con un renglón de más. Lo que el impresor quiso ocultar con habilidad, el examen lo puede mostrar.
+### Lo que no es noticia, y qué hacer con ello
 
-**Contraejemplo.** «Está en letra gótica, luego es de Gutenberg» no vale: muchos talleres posteriores usaron letras góticas. Un rasgo general no identifica; identifican las coincidencias específicas y acumuladas.
+Muchas cosas importan a quien publica y no sirven como anuncio: que la portada quedó preciosa, que costó tres años, que el equipo está emocionado. No las descartes; cambia de canal. El proceso de tres años puede ser un buen texto para el boletín o las redes propias, donde te leen quienes ya quieren saber de ti. La emoción del equipo cabe en una publicación personal. La nota se reserva para lo que un tercero podría contar a su público.
 
-### Documentado, inferido, discutido y legendario
+Hay un caso intermedio: la historia de cómo se hizo el libro a veces es el ángulo. Si la autora reconstruyó un vocabulario grabando a vecinos mayores, el modo de trabajar explica el valor del resultado. La condición es que sea verificable y que quienes participaron estén de acuerdo en que se cuente.
 
-Este es el instrumento central de la evidencia que vas a producir. Un hecho **documentado** tiene un testimonio de época que lo dice. Una **inferencia** combina testimonios para concluir algo que ninguno afirma por sí solo. Un punto **discutido** tiene especialistas en desacuerdo con razones. Una **leyenda** se repite sin apoyo o contra la evidencia.
+### Citas de terceros y fragmentos
 
-![Cuatro cuadrantes que ordenan afirmaciones sobre Gutenberg según estén documentadas, inferidas, discutidas o sean leyenda](../../../assets/diagramas/clases/41-05-3.svg)
+El dossier puede incluir opiniones sobre el libro. Cada una necesita autor identificable, función, permiso y contexto. Indica si esa persona tiene relación con la editorial o con la autora: un prologuista que opina del libro no es una voz independiente, y presentarlo como tal engaña. Las opiniones de lectores dejadas en una tienda no son material libre; pertenecen a sus autores y las reglas de la plataforma pueden restringir su uso. Pide permiso o no las uses.
 
-El cuadro aplica las cuatro categorías a Gutenberg. Se ve que una atribución muy aceptada puede seguir siendo inferida y que lo discutido no es lo mismo que lo falso. Sostiene la idea de que cada frase sobre el pasado tiene un grado de apoyo que conviene declarar. Deja de valer si se toma como lista cerrada: un hallazgo de archivo o un análisis material puede mover una afirmación de un cuadrante a otro.
+El **fragmento** es una muestra autorizada del libro que un medio puede reproducir. Define cuál, hasta qué extensión, con qué mención y hasta cuándo. Elige uno que se entienda solo y que no contenga la revelación principal ni datos sensibles de terceros. En una obra con varios titulares de derechos, como un texto con ilustraciones ajenas o poemas citados, comprueba que puedes autorizarlo: quizá la licencia obtenida para el libro no cubra la difusión en prensa. Depende de la ley aplicable y de los contratos, y esto no es asesoría legal.
 
-Un ejemplo de leyenda: que Gutenberg se arruinó por completo y murió en la miseria. Perdió el pleito y con él material, pero hay indicios de actividad posterior, y en 1465 el arzobispo de Maguncia le concedió un reconocimiento con beneficios materiales. La historia del genio traicionado es más dramática que los documentos.
+### La biografía y el retrato para prensa
 
-### La difusión del oficio
+El dossier pide una biografía en tercera persona, en dos tamaños, con datos que un periodista pueda repetir sin comprobar cada línea por su cuenta: nombre como quiere ser citada, dedicación, obras previas con año, vínculo con el tema. Indica la pronunciación si el nombre suele decirse mal en radio. Evita los juicios y los rangos vagos como «amplia trayectoria».
 
-El oficio salió pronto de Maguncia, llevado en buena parte por impresores alemanes que viajaban. En las décadas siguientes hubo talleres en ciudades de Italia, Francia, los Países Bajos, España, Inglaterra y otros lugares. El saqueo de Maguncia en 1462, en un conflicto por el arzobispado, suele citarse entre los motivos de la dispersión de artesanos; es razonable, pero no fue la única causa, porque la demanda y las oportunidades comerciales empujaban en la misma dirección.
+Para el retrato, envía una versión grande apta para impresión y otra ligera para web, con el crédito escrito en el nombre del archivo y en el propio dossier. Si la foto tiene restricciones, como no recortarla o usarla solo en relación con ese libro, dilo. Un retrato sin permiso claro puede obligar al medio a descartar la pieza o a buscar otra imagen por su cuenta.
 
-La clase Incunables y primeros impresores estudia esos talleres. Retén que un invento se propaga cuando hay personas que saben hacerlo, herramientas que se pueden transportar o reconstruir y clientes que paguen.
+### El correo que acompaña
 
-### Cómo recibieron la técnica quienes copiaban
+El correo es la parte que más se personaliza y la que más se descuida. Cuatro elementos bastan: una línea que muestre por qué escribes a esa persona, la noticia en dos frases, qué ofreces (ejemplar, entrevista, fragmento) y cómo contestar. No copies la nota entera antes del saludo ni adjuntes archivos pesados. Si envías a varias personas, hazlo por separado; poner a todos en copia visible expone sus direcciones y muestra que es un envío masivo.
 
-Es fácil imaginar una pelea entre copistas e impresores con un vencedor inmediato. La situación fue más mezclada. Hubo quienes desconfiaron de los impresos, por sus errores o porque los consideraban menos dignos. El abad Juan Tritemio escribió a finales del siglo quince un elogio de los copistas en el que defendía que la copia a mano seguía teniendo valor; el texto, significativamente, se difundió impreso. Otras personas del oficio del manuscrito pasaron a trabajar con los impresores, iluminando, rubricando, corrigiendo o diseñando letras.
+Ejemplo inventado: «Marta, en tu sección del sábado contaste cómo ha cambiado el riego en la vega. Elena Vidal acaba de reunir las palabras con que los agricultores de secano hablaban de la lluvia; sale el 14 de abril. Puedo enviarte un ejemplar y ella puede conversar contigo esa semana. ¿Te interesa?». La clase siguiente desarrolla la relación; aquí importa que el correo y la nota no digan cosas distintas.
 
-De ahí puedes sacar una pauta útil para pensar los cambios técnicos de tu propio tiempo. Cuando aparece una técnica, las posturas no se reparten en dos bandos limpios: la misma persona puede criticarla y usarla. Describe lo que cada cual hizo, además de lo que dijo.
+### Dónde alojar los materiales
 
-### Qué cambia según tu papel
+Una página de prensa en el sitio de la editorial o de la autora permite actualizar sin reenviar. Debe abrirse sin registro, mostrar la fecha de actualización y ofrecer las descargas por separado y juntas. Si usas un servicio de almacenamiento, comprueba los permisos desde una ventana sin sesión: es común que el enlace pida autorización y que nadie te lo diga, simplemente no usan el material.
 
-Como **lector**, das por hecho que todos los ejemplares de tu novela son iguales; es una propiedad construida. Como **autor**, piensa que una errata impresa vive tanto como la tirada. Como **editor**, haces la cuenta de costo fijo cada vez que decides una edición. Como **responsable de producción**, ejecutas en software pasos que antes eran físicos: componer, justificar, imponer. Los nombres de muchas cosas que manejas, como caja, cuerpo, interlínea, vienen de ese taller.
+Conserva una sola versión maestra de cada dato. Los errores más frecuentes nacen de documentos duplicados: la nota dice un precio, el dossier otro y la tienda un tercero. Una pequeña hoja de datos del libro, de la que copien todos, evita casi todos esos casos.
 
-### El vocabulario del taller que todavía usas
+### Varios medios, varios ángulos, un solo conjunto de hechos
 
-Varias palabras de cualquier programa de maquetación nacieron junto a los tipos de metal. La **caja alta** y la **caja baja** designan las mayúsculas y las minúsculas porque, en la disposición tradicional de las cajas de los talleres, unas quedaban arriba y otras abajo. El **interlineado** se llama así por las tiras de metal que se intercalaban entre líneas para separarlas. El **cuerpo** de la letra era la medida física de la pieza, y por eso dos tipos del mismo cuerpo pueden verse de distinto tamaño: el dibujo de la letra no tiene por qué ocupar toda la cara. Una **fuente** o **póliza** era un surtido completo de piezas de un tipo y tamaño, con muchas más unidades de las letras frecuentes que de las raras.
+Puedes escribir versiones de la nota para la prensa comarcal, para una revista especializada y para centros educativos. Cambian el titular, el primer párrafo y el ejemplo elegido. No cambian los hechos, las cifras ni la fecha. Si una versión necesita afirmar algo que las otras no, verifica que no esté estirando el libro para ajustarse al destinatario.
 
-Esa última idea explica una restricción que hoy no sientes. Con un surtido limitado, el taller no podía tener compuestas a la vez todas las páginas de un libro largo: componía una parte, la imprimía, deshacía las páginas y devolvía las letras a la caja para seguir. Por eso el cajista y los prensistas tenían que coordinar su ritmo, y por eso corregir una línea tarde podía obligar a recorrer las siguientes y, a veces, la página entera.
+Ofrecer una exclusiva, es decir, dar primero a un medio un material o entrevista, es una posibilidad. Si la ofreces, cúmplela y avisa con claridad de qué es exclusivo y hasta cuándo. Prometer lo mismo a dos es la forma más rápida de perder a ambos.
 
-Cuando en tu programa añades una frase y todo el capítulo se reacomoda en un instante, disfrutas de algo que en el taller costaba horas. La decisión editorial de fondo se conserva: a partir de cierto momento del proceso, cada cambio es caro porque arrastra a otros. Fijar ese momento, y avisar al autor, sigue siendo parte del oficio.
+### El calendario interno del envío
+
+Una nota buena enviada tarde sirve de poco, y el retraso casi nunca viene de la escritura. Viene de las aprobaciones: la autora revisa la cita, la fotógrafa tarda en autorizar, la distribuidora no confirma la fecha. Haz un calendario hacia atrás desde el día del envío y pon nombre a cada permiso. Deja al menos unos días para correcciones. Si una autorización no llega, envía sin ese elemento en lugar de usarlo por si acaso.
+
+Fija también el momento en que los datos se congelan. A partir de ahí, cualquier cambio de precio, fecha o título se comunica a quien mantiene el dossier antes que a nadie. Sin ese acuerdo, diseño, ventas y prensa acaban trabajando con hojas distintas.
+
+Piensa además en quién contesta. Una entrevista pedida un viernes para el lunes exige saber si la autora está disponible, en qué horarios y por qué medios. Prepara con ella tres ideas que quiera transmitir y las preguntas difíciles que podrían surgir: por qué ese tema, qué no sabe el libro, a quién se ha consultado. Prepararse no es memorizar un guion, sino evitar improvisar afirmaciones que luego no se sostengan. Si no quiere hablar de algo personal, acordadlo antes y decidid cómo se declina con cortesía. Las destrezas de la entrevista se trabajan en Oratoria y entrevista; para la nota basta con no prometer una disponibilidad que no existe.
+
+### Libros que no son novedad
+
+También se puede escribir sobre un libro que lleva tiempo publicado, si hay un motivo actual verdadero: una nueva edición con cambios que puedes enumerar, una traducción, un premio, una exposición o una conversación pública a la que aporta algo. La nota debe decir con claridad que la obra no es nueva e indicar la fecha de la primera publicación. Presentar una reimpresión como novedad confunde a librerías y lectores y suele notarse. El ángulo de un libro de fondo pide más trabajo, porque compite sin la ventaja de la actualidad editorial, pero a veces llega mejor que el día de la salida: el tema de *Los nombres del secano* puede interesar mucho más durante un verano sin lluvias que en la semana de su lanzamiento, siempre que se trate con respeto hacia quienes la padecen.
+
+Para autores que se autopublican vale todo lo anterior con una diferencia práctica: el emisor y el autor son la misma persona. Escribe igualmente en tercera persona, identifica quién edita el libro sin inventar un sello que aparente una estructura mayor y deja claro que el contacto es tuyo. La modestia verificable resulta más creíble que una fachada.
+
+### Medir si sirvió
+
+Anota a quién enviaste, cuándo, qué respondió y qué se publicó. Con pocos envíos no hay estadística, pero sí aprendizaje: qué ángulo obtuvo respuesta, qué dato preguntaron y faltaba, qué imagen usaron. Si tres personas piden lo mismo, ponlo en el dossier. Si nadie contesta, revisa la afinidad de la lista y el asunto antes de concluir que el libro no interesa. No prometas a la autora un número de apariciones: puedes comprometer el trabajo de difusión, no la decisión ajena.
+
+### Cuando ya se envió con un error
+
+Ocurre. Envía pronto una corrección breve, a las mismas personas, con «Corrección» en el asunto, el dato erróneo y el correcto. No reenvíes toda la nota sin señalar qué cambió. Si un medio ya publicó el dato, pide la enmienda con cortesía. Corrige el dossier y el documento maestro, y anota la causa para que no se repita: suele ser que había dos versiones en circulación.
+
+Si el error afecta a una persona, como una cita mal atribuida, discúlpate con ella antes que con nadie.
+
+### Cuándo enviar
+
+El momento depende del tipo de medio. Algunas revistas preparan sus contenidos con meses de antelación; una radio local, con días. No hay un plazo universal: pregunta o mira con qué anticipación anuncian los eventos. Para reseñas, los ejemplares deben llegar semanas antes de la fecha. Para una presentación, la nota va unos días antes, con un recordatorio si procede.
+
+### Archivo de lo enviado
+
+Guarda cada envío tal como salió, con fecha y destinatarios, y junto a él las autorizaciones de citas e imágenes. Si meses después alguien reclama por una fotografía o pregunta de dónde salió una cifra, la respuesta estará a mano. El archivo también ahorra trabajo en la reimpresión o en el libro siguiente: sabrás qué fotógrafa autorizó qué, qué frase aprobó la autora y qué datos hubo que corregir. Limita el acceso a las carpetas con datos de contacto y borra lo que ya no necesites, de acuerdo con la norma de protección de datos que te corresponda.
+
+Cuando cambie la persona responsable de prensa, ese archivo y la hoja de datos son lo primero que conviene entregarle. Así no tendrá que reconstruir los permisos a partir de correos sueltos ni volver a pedir a la autora lo que ya entregó.
 
 ## Ejemplo guiado
 
-### Caso 1: la diapositiva de Matías
+Todo el contenido es ficticio.
 
-El texto es ficticio.
+### Antes
 
-> «Gutenberg inventó la imprenta en 1440 y así nacieron los libros. Antes solo había manuscritos que nadie podía leer».
+«NOTA DE PRENSA. Cal y Canto tiene el orgullo de presentar una obra excepcional de una autora imprescindible. Elena Vidal nos regala un viaje mágico a las raíces que no dejará a nadie indiferente. Próximamente en librerías. ¡No te lo pierdas!».
 
-**Paso 1, detectar problemas.** «Inventó la imprenta» omite antecedentes; 1440 es una fecha convencional de ensayos, no un acto documentado de invención; los libros existían; los manuscritos sí se leían.
+No dice de qué trata, cuándo sale, dónde comprarlo ni a quién llamar.
 
-**Paso 2, precisar el objeto.** Lo que se asocia a Gutenberg es un sistema europeo de impresión con tipos móviles metálicos, tinta adecuada y prensa, puesto en práctica en Maguncia a mediados del siglo quince.
+### Decidir el ángulo
 
-**Paso 3, reescribir.**
+La editora y la autora listan tres: vocabulario que se pierde, sequía contada por quienes la vivieron, material de aula. Para la prensa comarcal eligen el segundo y el primero unidos; la versión docente irá en un correo distinto a centros y bibliotecas.
 
-> «Hacia 1450, en Maguncia, Gutenberg y su taller lograron imprimir libros con letras de metal reutilizables. En Asia ya se imprimía desde siglos antes, con madera y también con tipos. No sabemos que él conociera esas técnicas».
+### Después
 
-**Paso 4, preparar la respuesta a las preguntas.** Para «¿antes no había libros?», Matías mostrará su códice casero. Para «¿y en China?», una línea de tiempo con el sutra de 868, los tipos descritos por Shen Kuo y el *Jikji*.
+Titular: «Un ensayo recupera las palabras con que el secano nombraba la sequía».
 
-**Paso 5, comprobar.** Pide a cada estudiante clasificar tres frases como documentadas, inferidas o legendarias y justificar una.
+Bajada: «Elena Vidal publica el 14 de abril en Cal y Canto un libro con testimonios de dieciséis vecinos y un glosario».
 
-**Antes y después.** La primera diapositiva no admitía preguntas. La segunda las provoca y ofrece con qué contestarlas.
+Primer párrafo: el citado más arriba, con lugar y fecha.
 
-### Caso 2: ¿imprimir o copiar un boletín?
+Segundo: tres ejemplos de palabras y su sentido, tomados del libro.
 
-Situación y unidades inventadas. Una asociación quiere distribuir un boletín de una hoja. Preparar la impresión en un taller cuesta 30 unidades y cada copia, 0,1. Fotocopiar no tiene preparación y cuesta 0,4 por copia.
+Cita: «Una vecina me explicó que no toda lluvia contaba: había un nombre para la que mojaba la piedra y no llegaba a la raíz», dice Elena Vidal, autora. La autora revisó y aprobó la frase.
 
-**Paso 1.** Plantear: taller, 30 más 0,1 por copia; fotocopia, 0,4 por copia.
+Cierre: presentación el 18 de abril en la biblioteca municipal, ficha técnica y contacto de la responsable.
 
-**Paso 2.** Igualar: la diferencia por copia es 0,3, y 30 dividido por 0,3 da 100.
+### Verificación
 
-**Paso 3.** Decidir: con menos de cien copias conviene fotocopiar; con más, el taller.
+| Dato | Fuente | Resultado |
+| --- | --- | --- |
+| ISBN | Archivo final y registro de la agencia | La nota tenía el de la edición digital como si fuera impresa; se ponen los dos |
+| Dieciséis vecinos | Índice de testimonios | Son catorce con nombre y dos anónimos: se mantiene dieciséis y se aclara |
+| Fecha | Confirmación de imprenta y distribuidora | 14 de abril |
+| Retrato | Correo de la fotógrafa | Autoriza prensa con crédito |
+| Precio | Tarifa de la editorial | Se añade moneda y país |
 
-**Paso 4.** Añadir lo que la cuenta no ve: plazos, calidad, posibilidad de corregir entre tandas y riesgo de que sobren.
+### Envío y seguimiento
 
-**Comentario.** Es la misma estructura que separaba al copista del impresor. Las cifras son inventadas; antes de decidir en la realidad hay que pedir presupuestos.
+Se envía personalizado a ocho destinos, no a una lista de trescientos. Una radio comarcal pide entrevista y usa dos preguntas sugeridas. Un periódico no contesta; se envía un único recordatorio con la fecha de la presentación. Todo queda anotado.
+
+La diferencia entre antes y después no es de brillo. La segunda nota puede publicarse.
+
+### Segundo caso breve: una nota que no debía enviarse así
+
+El caso es ficticio. Una autora va a publicar memorias de sus años como cuidadora. El borrador de nota abre con el nombre y la enfermedad de la persona cuidada, porque «eso engancha». La familia no lo sabe. La responsable detiene el envío.
+
+La versión revisada habla del libro como relato sobre cuidar a un familiar mayor, sin identificar diagnóstico ni datos que la persona no haya autorizado, y ofrece a la autora como voz sobre el agotamiento de quien cuida, un asunto en el que puede hablar de sí misma. El ángulo pierde morbo y gana en algo importante: puede sostenerse en una entrevista sin que la autora tenga que exponer a nadie. Antes de difundir, la editorial revisa qué dice el propio libro sobre terceros y busca asesoramiento jurídico, porque publicar y promocionar son actos distintos y la nota llega a más personas que no lo habrían leído.
+
+La pregunta útil antes de cualquier nota con materia delicada es esta: si la frase más llamativa fuera el único texto que alguien lee, ¿quién podría resultar dañado?
 
 ## Práctica
 
-### Taller: tipos de goma y diagrama
+**Materiales:** los textos de la clase anterior, archivo final o datos del libro, cubierta, un retrato autorizado, una persona para la lectura en frío. **Tiempo orientativo:** tres horas.
 
-**Materiales.** Gomas de borrar o trozos de corcho, un cúter con protección, tinta de sello o témpera espesa, una tabla pequeña y un libro pesado como prensa, papel, regla, cronómetro. Si prefieres no cortar, usa letras adhesivas en relieve o sellos ya hechos.
+1. **Ángulos (30 minutos).** Lista cinco y para cada uno el tipo de medio. Elige dos.
+2. **Titular y primer párrafo (30 minutos).** Cinco titulares y dos entradas; elige.
+3. **Nota completa (40 minutos).** Una página, con cita aprobada y ficha.
+4. **Dossier (50 minutos).** Dos páginas con materiales enlazados y créditos.
+5. **Verificación (20 minutos).** Tabla dato a dato.
+6. **Lectura en frío (10 minutos).** Pide que te digan la noticia sin mirar el texto.
 
-**Tiempo.** Unos 120 minutos.
+**Entregables:** `nota-prensa.md`, `dossier-prensa.pdf`, `verificacion-prensa.csv` y carpeta `imagenes-prensa` con créditos.
 
-1. **Punzones (30 min).** Talla las letras de una palabra de cuatro o cinco, en espejo. Corta siempre alejando la hoja de tus dedos.
-2. **Composición (10 min).** Ordénalas y sujétalas con una goma elástica. Anota qué error cometiste con la orientación.
-3. **Impresión (20 min).** Entinta y estampa diez veces. Numera las pruebas.
-4. **Corrección (10 min).** Cambia una letra después de la quinta copia y observa que ahora tienes dos estados de una misma tirada.
-5. **Cuentas (15 min).** Mide el tiempo de preparación y el tiempo por copia, compáralo con escribir la palabra a mano y calcula desde cuántas copias compensa tu sello.
-6. **Diagrama (20 min).** Dibuja el proceso histórico en siete pasos, indicando qué problema resuelve cada uno.
-7. **Párrafo de certeza (15 min).** Escribe cuatro frases sobre Gutenberg, una por categoría.
+### Revisión cruzada en pareja
 
-**Entregables.** `proceso-imprenta.md` con el diagrama, las cuentas y el párrafo; `pruebas-impresas.jpg`.
+Si trabajas con alguien, intercambiad las notas y revisadlas con un papel definido: una persona actúa como periodista con diez minutos y solo puede preguntar lo que no está. ¿Cuánto cuesta? ¿Cuándo se puede entrevistar a la autora? ¿De dónde sale esa cifra? Cada pregunta que el texto no responde es una corrección. Quien ha escrito no puede explicar de palabra; si tiene que hacerlo, falta una frase. Después cambiad los papeles y anotad qué fallos se repiten en ambas notas, porque suelen ser hábitos y no descuidos.
+
+Comprueba al final que el dossier cumple también su promesa de brevedad: si pasa de dos páginas, mueve a enlaces lo que un periodista no necesita para decidir, como la trayectoria completa o las imágenes adicionales, y deja delante la ficha, la sinopsis, el ángulo y el contacto.
 
 ## Ejercicios
 
-### 1. Ordena el taller
+**1. Titulares.** Reescribe «Gran éxito asegurado: llega la novela del año».
+*Criterio:* informa quién, qué y un rasgo verificable, sin predicciones.
 
-Ordena: distribuir tipos, entintar, grabar punzón, imponer, fundir, componer líneas, presionar, golpear la matriz.
+**2. Ángulo local.** Un libro de recetas de una autora nacida en un pueblo y residente en otro país. Propón dos ángulos y sus medios.
+*Criterio:* ambos ciertos y distintos. *Pista:* memoria local y vida migrante son públicos diferentes.
 
-**Criterio de aceptación:** orden correcto y una dependencia explicada. **Solución comentada:** punzón, matriz, fundición, composición, imposición, entintado, presión y distribución; sin matriz no hay tipos iguales.
+**3. Información o elogio.** Clasifica cinco frases de una nota real tuya o inventada y convierte los elogios en hechos o citas atribuidas.
+*Criterio:* ninguna valoración queda sin atribuir.
 
-### 2. Clasifica afirmaciones
+**4. Primer párrafo recortable.** Escribe una entrada de sesenta palabras que funcione sola.
+*Criterio:* contiene título, autor, sello, fecha y razón de interés.
 
-Clasifica: «Fust demandó a Gutenberg en 1455»; «Gutenberg imprimió la Biblia de 42 líneas»; «usó exactamente el molde descrito en manuales posteriores»; «nadie había pensado antes en imprimir».
+**5. Corrección.** Se envió la presentación con el día equivocado. Redacta el correo.
+*Criterio:* asunto claro, dato malo y bueno, disculpa breve, sin excusas largas. *Solución posible:* «Corrección: la presentación es el jueves 18, no el viernes 19».
 
-**Criterio:** categoría y razón. **Pista:** el pleito está en un acta; la última contradice los testimonios asiáticos y la xilografía europea.
-
-### 3. Punto de equilibrio
-
-Preparación 600, costo por copia 1, copia manual 25. Calcula desde cuántos ejemplares conviene imprimir y explica qué supuesto podría cambiar el resultado.
-
-**Criterio:** ecuación y supuesto. **Solución comentada:** 600 dividido por 24 da 25; con 26 o más conviene imprimir, siempre que se vendan.
-
-### 4. Madera contra tipos
-
-Describe un proyecto en el que la tabla tallada sea mejor que los tipos móviles.
-
-**Criterio:** se apoya en reimpresión, escritura o imagen. **Pista:** una estampa que se vende poco a poco durante años.
-
-### 5. Errores multiplicados
-
-Compara las consecuencias de una errata en una copia manuscrita y en una tirada de quinientos, y propone dos momentos para detectarla.
-
-**Criterio:** menciona prueba antes de tirar y corrección durante la tirada. **Pista:** la fe de erratas es un tercer recurso.
-
-### 6. Titular honesto
-
-Escribe un titular de no más de doce palabras para la clase de Matías sin usar «primero», «inventó la imprenta» ni «cambió todo».
-
-**Criterio:** dice algo verificable. **Solución posible:** «Maguncia, 1450: letras de metal para imprimir libros en serie».
+**6. Cifra dudosa.** La autora dice que el libro tiene «unas quinientas palabras». El glosario tiene trescientas doce entradas. ¿Qué escribes?
+*Criterio:* usas lo contado y explicas la diferencia si hay palabras fuera del glosario.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Atribuir a Gutenberg la invención de la imprenta en general | Relato popular del inventor único | Precisa que se trata de tipos móviles metálicos en Europa |
-| Decir que copió a China o Corea | Se supone conexión a partir de la precedencia | Afirma la precedencia y que la transmisión no está demostrada |
-| Reducir el invento a la prensa | La prensa es la pieza más visible | Describe el sistema completo |
-| Creer que todos los ejemplares eran idénticos | Se proyecta la industria actual | Menciona las correcciones en prensa |
-| Pensar que el manuscrito desapareció enseguida | Se imagina un corte | Señala la convivencia durante generaciones |
-| Imprimir es siempre más barato | Se olvida el costo fijo | Calcula el punto de equilibrio |
-| Dar cifras de tirada como exactas | Las estimaciones pierden su cautela al copiarse | Escribe «se estima» y la fuente |
+| Nota que parece anuncio | Se escribe desde el orgullo del emisor | Hechos en el cuerpo, valoraciones atribuidas |
+| No se entiende qué pasa | Falta ángulo o se entierra al final | Noticia en titular y primer párrafo |
+| ISBN o fecha erróneos | Se copió de una versión antigua | Tabla de verificación contra fuente |
+| Fotos sin crédito | Se recogieron de redes | Pide archivo y permiso a quien las hizo |
+| Adjuntos enormes | Se manda todo | Enlaces de descarga sin registro |
+| Nadie responde al contacto | Buzón genérico sin responsable | Nombra persona y turno |
+| «El primero en…» | Deseo de destacar | Elimina lo que no puedas demostrar |
 
-El error del inventor solitario es el más resistente porque es cómodo: una persona, una fecha, una consecuencia. El remedio no consiste en quitarle mérito a Gutenberg, sino en describirlo con más exactitud: reunió, adaptó y perfeccionó técnicas, con socios, capital prestado y trabajadores cuyos nombres en buena parte no conocemos.
-
-El segundo más frecuente es confundir precedencia con influencia. Que algo ocurriera antes en otro lugar no prueba que causara lo posterior. Necesitas un camino documentado.
+El más grave es el dato falso, porque puede publicarse y repetirse fuera de tu control. El segundo es la cita inventada o no aprobada: rompe la confianza de la persona citada y del medio a la vez.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre xilografía y tipos móviles?**
+**1. ¿Para qué sirve el primer párrafo?**
 
 <details><summary>Respuesta</summary>
 
-En la xilografía se talla la página entera en un bloque; con tipos móviles se arma a partir de piezas sueltas que luego se reutilizan.
+Para dar la noticia con sus datos esenciales de modo que funcione aunque no se lea ni se publique el resto.
 
 </details>
 
-**2. ¿Para qué sirven la matriz y el molde?**
+**2. ¿Qué es un ángulo y cuándo es forzado?**
 
 <details><summary>Respuesta</summary>
 
-Para producir muchas piezas iguales de cada letra, con altura constante y anchura adecuada a cada signo.
+Es el punto de vista que hace interesante el libro para un público. Es forzado cuando el vínculo necesita mucha justificación, no se sostiene con el contenido o explota una desgracia.
 
 </details>
 
-**3. ¿Por qué hacía falta una tinta distinta de la de escribir?**
+**3. ¿Dónde van las valoraciones?**
 
 <details><summary>Respuesta</summary>
 
-Porque la tinta acuosa no se adhiere bien al metal; se necesitaba una preparación espesa de base oleosa.
+En citas atribuidas a personas identificadas que las dijeron o aprobaron.
 
 </details>
 
-**4. ¿Qué es el costo fijo en una edición impresa?**
+**4. ¿Qué imágenes incluyes en el dossier?**
 
 <details><summary>Respuesta</summary>
 
-El gasto previo al primer ejemplar, como tipos, composición y preparación. Se reparte entre los ejemplares vendidos.
+Cubierta y retrato con permiso, crédito y resoluciones útiles para impresión y web.
 
 </details>
 
-**5. ¿Qué documento de 1455 es clave y qué muestra?**
+**5. ¿Por qué no basta con que la nota se vea bien?**
 
 <details><summary>Respuesta</summary>
 
-El acta del pleito entre Fust y Gutenberg, conocida como instrumento de Helmasperger: muestra préstamos, gastos y una empresa de libros.
+Porque si es una imagen no se puede copiar ni leer con tecnología de apoyo, y porque lo que decide es la exactitud y la utilidad.
 
 </details>
 
-**6. ¿Se puede afirmar que Gutenberg se inspiró en la imprenta coreana?**
+**6. ¿Obliga un embargo?**
 
 <details><summary>Respuesta</summary>
 
-No con la evidencia habitual. La impresión coreana con tipos metálicos es anterior, pero no está demostrada la transmisión.
+Es un acuerdo con quien lo acepta. Puede incumplirse, así que no envíes así lo que no puedas permitirte ver publicado antes.
 
 </details>
 
-**7. ¿Por qué dos ejemplares de una misma edición antigua pueden diferir?**
+**7. ¿Qué haces ante un error ya enviado?**
 
 <details><summary>Respuesta</summary>
 
-Porque se corregía mientras se imprimía y las hojas ya tiradas se aprovechaban, además de las intervenciones a mano posteriores.
-
-</details>
-
-**8. ¿Cómo contestarías «antes de Gutenberg no había libros»?**
-
-<details><summary>Respuesta</summary>
-
-Con ejemplos: códices manuscritos en Europa y libros impresos con madera en Asia. Lo que cambió en Europa fue la forma de producir copias en serie.
+Corregir pronto a las mismas personas, señalando qué cambia, actualizar los documentos y anotar la causa.
 
 </details>
 
@@ -356,74 +377,62 @@ Con ejemplos: códices manuscritos en Europa y libros impresos con madera en Asi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Xilografía | woodblock printing | Impresión a partir de una tabla tallada en relieve. |
-| Tipo móvil | movable type | Pieza suelta y reutilizable con un signo en relieve. |
-| Punzón | punch | Barra con la letra grabada en relieve que sirve para hacer la matriz. |
-| Matriz | matrix | Pieza con la letra hundida de la que se funden tipos. |
-| Molde de mano | hand mould | Instrumento ajustable para fundir tipos. |
-| Componedor | composing stick | Regla donde se arman las líneas. |
-| Forma | forme | Conjunto de páginas compuestas y fijadas en un marco para imprimir. |
-| Imposición | imposition | Disposición de las páginas para que queden en orden al plegar. |
-| Tirada | print run | Número de ejemplares impresos de una vez. |
-| Costo fijo | fixed cost | Gasto que no depende del número de ejemplares. |
+| Nota de prensa | press release | Texto breve que anuncia una novedad con datos verificables |
+| Dossier de prensa | press kit | Conjunto de materiales para quien informa sobre el libro |
+| Ángulo | angle | Punto de vista que hace pertinente un tema para un público |
+| Entradilla | lead | Primer párrafo, con la información esencial |
+| Embargo | embargo | Acuerdo de no publicar antes de una fecha |
+| Crédito | credit line | Mención de la autoría de una imagen o texto |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `proceso-imprenta.md`: un diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda.
+El artefacto es el dossier de dos páginas y la nota de una, con datos verificados.
 
 Lista de verificación:
 
-- El diagrama incluye punzón, matriz, fundición, composición, entintado, presión y distribución.
-- Cada paso dice qué problema resuelve.
-- El párrafo marca cada afirmación como documentada, inferida, discutida o legendaria.
-- Se mencionan antecedentes asiáticos sin afirmar transmisión no probada.
-- Las cifras van como estimaciones y con fuente.
-- Las cuentas del taller declaran sus supuestos.
-- El uso de inteligencia artificial queda anotado.
+- Ángulo declarado y destinatarios.
+- Titular informativo y primer párrafo autónomo.
+- Cita atribuida y aprobada.
+- Ficha técnica completa y contacto real.
+- Imágenes con crédito y permiso.
+- Tabla de verificación firmada con fecha.
+- Documentos con texto seleccionable y alternativas.
+- Enlaces probados desde otro equipo.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Proceso | Solo menciona la prensa | Pasos completos en orden | Explica dependencias y reutilización |
-| Certeza | Todo como hecho | Distingue hecho y leyenda | Usa cuatro categorías con razones |
-| Contexto | Inventor aislado | Antecedentes citados | Explica qué condiciones europeas influyeron |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Texto publicitario, datos sin comprobar, sin contacto |
+| Suficiente | Nota informativa y dossier completo y verificado |
+| Sólido | Además adapta el ángulo por destino, documenta permisos y prevé la corrección de errores |
 
 ## Límites
 
-La clase no reconstruye en detalle el taller de Maguncia, sobre el que hay una bibliografía técnica especializada y puntos abiertos. No trata a fondo la historia de la impresión en China, Corea o Japón, que merece estudio propio. El cálculo de costos es un modelo didáctico y omite intereses, plazos, devoluciones y gastos de distribución.
+La clase no garantiza cobertura: un medio decide con criterios propios. No trata la gestión de crisis ni la comunicación corporativa de una editorial. Las costumbres cambian entre países y entre medios; algunos prefieren un formulario, otros rechazan adjuntos. Averígualo antes.
 
-Sobre la inteligencia artificial: los asistentes suelen mezclar fechas y añadir anécdotas sobre Gutenberg con gran aplomo. Contrasta cada una antes de usarla y declara el uso. Sobre ética: citar antecedentes de otras culturas no es un gesto decorativo, sino exactitud. Sobre derechos: las imágenes de ejemplares conservados tienen condiciones de reutilización propias; revísalas, porque depende de la institución y de la ley aplicable. Sobre seguridad y accesibilidad: el taller usa cuchillas, así que puede sustituirse por sellos ya hechos; acompaña tu diagrama con una versión en texto.
+Cuando un libro cuenta hechos sobre personas reales, la nota puede amplificar un daño. Revisa con especial cuidado las acusaciones y los datos sensibles; busca asesoramiento si hay riesgo de difamación o de vulnerar la intimidad. Lo jurídico depende de la ley aplicable y esto no es asesoría legal.
 
-### ¿Cuál es el libro impreso más antiguo?
-
-Depende de qué entiendas por libro y de qué se haya conservado. Para Asia se cita el *Sutra del diamante* de 868 como impreso fechado, con testimonios anteriores sin la misma fecha explícita. Para Europa con tipos metálicos, las obras de Maguncia.
-
-### ¿Trabajaba Gutenberg solo?
-
-No. Los documentos mencionan socios, prestamistas y colaboradores, y una obra como la Biblia requería varias personas en composición y prensa. Cuando hables de «la Biblia de Gutenberg», recuerda que el nombre resume un trabajo colectivo.
+Si usas inteligencia artificial para borradores, no dejes que complete cifras, fechas o citas. Declara el uso. No introduzcas datos personales de contactos en herramientas cuyas condiciones no hayas revisado.
 
 ## Fuentes
 
-- Albert Kapr, *Johann Gutenberg: The Man and His Invention*. Qué respalda: la biografía y los documentos conocidos (sugerida, no consultada en esta versión).
-- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: las condiciones técnicas y económicas de la imprenta europea (sugerida, no consultada en esta versión).
-- Elizabeth L. Eisenstein, *La revolución de la imprenta en la Edad Moderna europea*. Qué respalda: la tesis sobre los efectos culturales de la impresión (sugerida, no consultada en esta versión).
-- Philip Gaskell, *A New Introduction to Bibliography*. Qué respalda: el proceso de taller en la imprenta manual (sugerida, no consultada en esta versión).
-- British Library, ficha y materiales sobre el *Sutra del diamante*. Qué respalda: la fecha del ejemplar impreso de 868 (sugerida, no consultada en esta versión).
-- Biblioteca Nacional de Francia, ejemplar del *Jikji*. Qué respalda: la impresión coreana con tipos metálicos de 1377 (sugerida, no consultada en esta versión).
-- Gutenberg-Museum de Maguncia, materiales divulgativos. Qué respalda: la demostración del proceso de impresión (sugerida, no consultada en esta versión).
+- Federación de Asociaciones de Periodistas de España (FAPE), Código Deontológico. Qué respalda: la separación entre información y publicidad como principio profesional. Estado: (sugerida, no consultada en esta versión).
+- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como disciplina central de la información. Estado: (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: que cada formato de publicación se identifica por separado. Estado: (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: la alternativa textual para contenido no textual. Estado: (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Lo que has armado conecta con Tipografía, diseño y producción física, donde composición, caja y justificación siguen vigentes en otra tecnología, y con Industrialización del libro, que mecanizará cada paso del diagrama. La distinción entre documentado y legendario te acompañará en todas las clases del bloque.
+Retoma Sinopsis, solapas y textos de venta y los criterios de Periodismo. Alimenta Lanzamiento: calendario y plan, Sitio web y SEO, donde el dossier puede alojarse, y Presentaciones y eventos.
 
-El siguiente paso es Incunables y primeros impresores. Ya sabes cómo se imprimía; ahora toca ver cómo eran esos libros, quién los pagaba y por qué tantos talleres duraron poco. Lleva tu cálculo de punto de equilibrio: allí se convertirá en una cuestión de supervivencia.
+Tener buenos materiales no basta: hay que hacerlos llegar a quien puede querer usarlos. En Relaciones con medios y reseñistas construirás una lista afín, escribirás el primer contacto y aprenderás a hacer seguimiento sin presionar.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.04](../../41/04/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.06 →](../../41/06/README.md)**
+**[← Clase 41.04](../../41/04/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.06 →](../../41/06/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

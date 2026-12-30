@@ -96,17 +96,17 @@ La automatización puede ayudar con metadatos, conversiones, QA y campañas, per
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md).
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) para derechos e IA.
+- [Parte 33 · IA aplicada al ecosistema editorial](../partes/33-ia-aplicada-al-ecosistema-editorial.md).
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) para derechos e IA.
 - Clases recomendadas:
-  - [32.01 · IA y edición: panorama y vocabulario](../classes/32/01/README.md)
-  - [32.02 · IA asistida vs generada](../classes/32/02/README.md)
-  - [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
-  - [32.16 · Copyright, procedencia y privacidad](../classes/32/16/README.md)
-  - [32.17 · Políticas de plataformas sobre IA](../classes/32/17/README.md)
-  - [32.18 · Humano vs IA vs humano+IA](../classes/32/18/README.md)
-  - [32.25 · Registro de procedencia de intervenciones](../classes/32/25/README.md)
-  - [32.26 · Proyecto humano+IA auditable](../classes/32/26/README.md)
+  - [33.01 · IA y edición: panorama y vocabulario](../classes/33/01/README.md)
+  - [33.02 · IA asistida vs generada](../classes/33/02/README.md)
+  - [33.09 · Alucinaciones y fact-checking](../classes/33/09/README.md)
+  - [33.16 · Copyright, procedencia y privacidad](../classes/33/16/README.md)
+  - [33.17 · Políticas de plataformas sobre IA](../classes/33/17/README.md)
+  - [33.18 · Humano vs IA vs humano+IA](../classes/33/18/README.md)
+  - [33.25 · Registro de procedencia de intervenciones](../classes/33/25/README.md)
+  - [33.26 · Proyecto humano+IA auditable](../classes/33/26/README.md)
 
 ## 👥 Roles relacionados
 

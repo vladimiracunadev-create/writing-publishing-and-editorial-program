@@ -1,391 +1,382 @@
 <div align="center">
 
-# 📗 Clase 32.09 — Alucinaciones y fact-checking
+# 📗 Clase 32.09 — Tipografía multilingüe y codificación Unicode
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 9 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 9 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.08](../../32/08/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.10 →](../../32/10/README.md)**
+**[← Clase 32.08](../../32/08/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.10 →](../../32/10/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Vienes de Edición asistida, donde discutías juicios. Aquí discutirás hechos. En Investigación con IA aprendiste que una respuesta generada no es una fuente y que una referencia se comprueba en dos niveles, existencia y contenido. Esta clase se ocupa del paso siguiente: por qué aparecen afirmaciones falsas con aire de certeza, qué formas toman y cómo se organiza la verificación de un texto entero antes de publicarlo. Si cursaste Periodismo o trabajaste no ficción, reconocerás el oficio del verificador de datos.
+La clase Localización de libros: más allá de traducir preguntaba qué cambia cuando el libro viaja. Ahora miramos algo que se ve enseguida cuando falla: las letras. Traes de los bloques de tipografía las nociones de fuente y composición y de Digital publishing, EPUB y accesibilidad la idea de que un libro digital es un conjunto de archivos con estructura. Aquí unimos ambas con la codificación de caracteres. No necesitas programar; verás, como ayuda opcional, unas pocas líneas para inspeccionar texto.
 
-El caso es inventado. Carmen Duarte escribe un libro de divulgación sobre el sueño y pidió a un asistente un borrador de recuadros con «datos curiosos». Los recuadros son estupendos: una frase atribuida a un científico famoso, porcentajes de personas que duermen poco, el año en que se describió una fase del sueño, el nombre de un estudio. Su editora, Berta, pregunta de dónde sale cada cosa. Carmen no lo sabe. Al buscar la frase, la encuentra atribuida a tres personas distintas en la web y a ninguna en una obra.
+El caso conductor es el de Ana Fuentes, personaje inventado, que maqueta una antología con poemas en español, polaco, turco, vietnamita, griego y ruso. En su ordenador todo se ve bien. En la prueba impresa, los nombres polacos tienen letras cambiadas, el vietnamita muestra cuadros vacíos y en el título turco la «i» mayúscula ha perdido el punto. Cada fallo tiene una causa distinta y una solución distinta. Aprenderás a separarlas.
 
-El artefacto de la clase es `hoja-verificacion.md`: veinte datos generados con IA, cada uno con su fuente y su veredicto.
+Vas a producir `prueba-multilingue.md` y un archivo de texto de prueba: caracteres de seis idiomas, con las fuentes verificadas y los fallos corregidos, documentados.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar por qué un modelo afirma cosas falsas con la misma forma que las ciertas.
-2. Distinguir invención, mezcla y desfase, y reconocer citas y atribuciones dudosas.
-3. Extraer de un texto todas las afirmaciones comprobables, incluidas las escondidas.
-4. Priorizar la verificación según el daño posible y la fragilidad del dato.
-5. Rastrear un dato hasta su origen y evaluar la fuente.
-6. Asignar veredictos con criterios explícitos y corregir el texto en consecuencia.
-7. Dejar un registro que permita a otra persona revisar la verificación.
+1. Explicar la diferencia entre carácter, punto de código, codificación, glifo y fuente.
+2. Diagnosticar cuadros vacíos, caracteres corruptos, marcas mal colocadas y formas equivocadas.
+3. Guardar y transportar texto multilingüe en UTF-8 sin pérdidas.
+4. Reconocer la normalización Unicode y sus efectos en búsquedas y comparaciones.
+5. Comprobar la cobertura de una fuente, sus licencias y su incrustación.
+6. Indicar el idioma de cada fragmento en el documento.
+7. Construir y registrar una prueba multilingüe antes de producir.
 
 ## Por qué importa
 
-Un libro de divulgación promete que lo que cuenta es cierto. El lector no lleva los recuadros a la biblioteca: confía. Si un dato es falso, lo repetirá en una sobremesa, en un trabajo escolar o en una decisión sobre su salud. Si la cita es inventada, se pone en boca de una persona palabras que no dijo, y eso puede dañarla.
+Un nombre mal escrito es una falta de respeto y, a veces, un error de identidad. Un libro que muestra cuadros en el título se percibe como descuidado aunque el contenido sea excelente. Y los fallos de codificación pueden quedar escondidos en los metadatos, donde nadie los ve hasta que un catálogo los muestra mal.
 
-El problema tiene una forma nueva. Antes, una afirmación sin fuente solía delatarse por vaguedad. Un texto generado puede llegar con nombre, fecha, porcentaje y título, es decir, con todos los signos que asociamos a lo comprobado. La precisión aparente dejó de ser indicio de trabajo.
+La causa del problema casi nunca es «la fuente» sin más. Puede estar en cómo se guardó el archivo, en cómo se importó, en el programa de maquetación o en el dispositivo del lector. Saber dónde mirar ahorra horas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Verosimilitud | La generación favorece lo que suena probable | La forma correcta no garantiza el contenido |
-| Huecos de conocimiento | Ante lo raro o reciente se completa | Allí se concentran las invenciones |
-| Premisas | La pregunta puede presuponer algo falso | La respuesta suele acompañarlo |
-| Atribuciones | Frases célebres cambian de autor | Afectan a personas reales |
-| Verificación | Se contrasta contra fuentes externas | Es la única defensa fiable |
-| Registro | Fuente y veredicto por dato | Permite revisar y corregir ediciones |
+| Unicode | Un número por carácter, igual en todas partes | Permite intercambiar texto sin adivinar |
+| Codificación | Cómo se escriben los números en bytes | Si se lee mal, aparecen letras raras |
+| Fuente | Conjunto de dibujos disponibles | Sin glifo, cuadros vacíos |
+| Idioma marcado | Ayuda a elegir formas y reglas | Evita formas de otra lengua y errores de mayúsculas |
+| Normalización | Unifica formas equivalentes | Evita búsquedas y coincidencias fallidas |
 
 ## La idea, paso a paso
 
-### Qué es una alucinación y qué no
+### Carácter, punto de código, glifo y fuente
 
-Llamamos **alucinación** a una afirmación sin respaldo presentada como si lo tuviera. El nombre se ha impuesto aunque sugiere una percepción alterada; lo que ocurre es más prosaico: se generó una continuación verosímil que no corresponde a los hechos o a los documentos.
+Un **carácter** es una unidad abstracta de texto: la letra «a», un signo de interrogación, un ideograma. No tiene forma fija. La «a» de una fuente con remates y la de una sin ellos son el mismo carácter.
 
-Conviene separar tres cosas. Un **error de hecho** generado: la fecha equivocada. Una **infidelidad al material**: le das un informe y el resumen añade una conclusión que no está. Y un **error de razonamiento**: los datos son correctos y la deducción no se sigue. La primera se caza contra el mundo, la segunda contra tu documento y la tercera revisando los pasos. Llamar a las tres «alucinación» está bien en una conversación y es insuficiente en una hoja de verificación.
+**Unicode** es un estándar que asigna a cada carácter un número, llamado **punto de código**, que se escribe con la forma U+ seguido de dígitos hexadecimales. La «a» latina minúscula es U+0061; la «é», U+00E9; el signo de apertura de interrogación español, U+00BF; la raya, U+2014. La versión 18.0 del estándar, publicada en septiembre de 2026 según la página oficial consultada, es la más reciente; las versiones nuevas añaden caracteres, de modo que los dispositivos pueden tardar en mostrarlos.
 
-### Por qué ocurre
+Un **glifo** es el dibujo concreto con que se muestra un carácter. Una **fuente** es un conjunto de glifos más las reglas para colocarlos. Cuando una fuente no tiene el glifo de un carácter, el programa busca otra o muestra un cuadro vacío, a veces llamado «tofu» por su forma.
 
-El modelo compone según probabilidad, a partir de regularidades aprendidas. Para hechos muy repetidos, lo probable y lo cierto suelen coincidir. Para lo poco documentado, lo reciente, lo local o lo muy específico, hay pocos apoyos, y la maquinaria no se detiene: produce la forma habitual de una respuesta. Una biografía tiene año de nacimiento, estudios y obra principal; si faltan datos, la forma se rellena.
+Un carácter puede mostrarse con varios glifos: en árabe, las letras cambian de forma según su posición en la palabra; en tipografía latina, dos letras pueden unirse en una **ligadura**, un solo glifo para «fi». El texto guardado sigue siendo dos caracteres. Por eso buscar funciona aunque el ojo vea una sola forma.
 
-El entrenamiento posterior puede enseñar al sistema a decir «no lo sé», y algunos productos consultan fuentes antes de responder. Eso reduce los fallos en muchos casos y no los elimina. Además, una tendencia a complacer lleva a aceptar la premisa de la pregunta: si pides la frase donde alguien defendió algo que nunca defendió, es fácil recibir una.
+![Secuencia de cinco etapas desde el código de un carácter guardado en bytes hasta el dibujo que aparece en pantalla o papel](../../../assets/diagramas/clases/32-09-1.svg)
 
-Los datos de entrenamiento contienen errores y leyendas. Si una cita falsa circula mucho, lo aprendido la repetirá. No es invención del momento, pero para tu libro el efecto es el mismo.
+La cadena muestra que entre el número guardado y lo que lees hay cuatro pasos. La conclusión es que un fallo visible puede nacer en cualquiera de ellos. Deja de valer como secuencia simple en escrituras complejas, donde el motor de texto reordena y combina de formas que no corresponden uno a uno con los caracteres.
 
-### Las formas que toma
+### Codificación: cómo se guardan los números
 
-![Comparación entre un dato inventado sin base, un dato real mal combinado y un dato cierto que dejó de estar vigente](../../../assets/diagramas/clases/32-09-1.svg)
+Un archivo no guarda «letras», guarda bytes. La **codificación de caracteres** es la regla que dice qué bytes representan qué puntos de código. **UTF-8** es la más usada hoy para texto en la red y en muchos formatos de publicación: representa los caracteres del inglés básico con un byte y los demás con dos, tres o cuatro.
 
-La comparación distingue tres orígenes que piden comprobaciones distintas. La invención se detecta porque no hay dónde buscar; la mezcla, porque cada pieza existe y la unión no; el desfase, porque la fuente vigente dice otra cosa. La clasificación no siempre se puede hacer desde fuera: a veces solo sabrás que el dato no se sostiene, y con eso basta para sacarlo.
+El problema aparece cuando un programa escribe con una codificación y otro lee con otra. El resultado son secuencias de letras absurdas en lugar de acentos: una palabra con tilde se convierte en dos caracteres extraños. No es un problema de la fuente; cambiar de tipografía no arregla nada. Y si guardas el archivo ya corrupto, la corrupción queda escrita.
 
-En el trabajo editorial conviene reconocer algunos casos frecuentes.
+Cómo evitarlo: acuerda UTF-8 como formato de intercambio; al importar un archivo de texto, elige expresamente la codificación; revisa de inmediato los primeros nombres con diacríticos; y no edites copias dudosas. Si aparece texto corrupto, vuelve a la fuente original en lugar de corregir a mano letra por letra, porque se escaparán casos.
 
-**Citas textuales.** Frases bien redondeadas puestas en boca de figuras conocidas. Son las más tentadoras para un epígrafe o un recuadro. Exige la obra, la página y, si hay traducción, quién tradujo.
+**Contraejemplo.** Alguien cambia la fuente de un párrafo para «arreglar» los acentos raros. La fuente no interpreta bytes; los caracteres erróneos ya están en el texto y se dibujan con cualquier tipografía.
 
-**Cifras y porcentajes.** «Siete de cada diez personas». ¿De dónde, cuándo, qué se preguntó, a quién? Una cifra sin población ni fecha no informa, aunque sea cierta en algún estudio.
+### Caracteres parecidos que no son el mismo
 
-**Estudios y organismos.** «Un estudio de una universidad demostró». Si no hay autor, año ni publicación, no hay estudio que comprobar. Si los hay, comprueba que existan y que digan eso; es frecuente que un trabajo observacional se presente como prueba de causa.
+Unicode contiene letras de distintas escrituras que se ven casi iguales. La «a» latina y la «а» cirílica son caracteres distintos, igual que la «o» y la «о». El signo de interrogación griego tiene la forma de un punto y coma latino. Un texto copiado de una fuente mezclada puede contener letras cirílicas en medio de una palabra española: se ve bien, pero la búsqueda falla, el corrector se confunde y un lector de pantalla puede leer mal.
 
-**Fechas y primicias.** Quién describió algo primero suele tener una historia más complicada que la frase.
+También hay **caracteres invisibles** que afectan al texto: el espacio de no separación, que impide cortar entre una cifra y su unidad; el espacio de ancho cero; los unidores y no unidores, necesarios en algunas escrituras; y las marcas de dirección que verás en la siguiente clase. Un invisible mal puesto produce saltos de línea raros o palabras que no se encuentran. Activa la vista de caracteres ocultos en tu programa al revisar.
 
-**Fuentes que confirman.** Enlaces que no abren, o que abren una página que no menciona el dato.
+### Marcas combinantes y normalización
 
-### La causa escondida en la frase
+Muchas letras con diacríticos pueden guardarse de dos maneras. Como un solo carácter **precompuesto** o como una letra base seguida de una **marca combinante**. La «é» puede ser U+00E9 o la secuencia U+0065 más U+0301.
 
-No todas las afirmaciones se ven. «Desde que usamos pantallas dormimos peor» contiene una tendencia en el tiempo, una comparación y una causa. «La fase descubierta en aquel laboratorio» afirma un lugar y una primicia dentro de un complemento. «Como todo el mundo sabe» no afirma nada y protege lo que viene después.
+![Comparación entre una letra acentuada precompuesta como un solo punto de código y la misma letra formada por base y marca combinante](../../../assets/diagramas/clases/32-09-2.svg)
 
-Al extraer, lee buscando verbos de causa (provoca, explica, reduce), comparativos y superlativos (más, peor, el primero), adverbios de cantidad (casi, la mayoría) y adjetivos que califican estudios (demostrado, concluyente). Una herramienta puede preparar esta lista a partir de tu texto; compárala frase por frase porque omitirá algunas.
+La comparación muestra dos secuencias que se ven idénticas y se guardan distinto. Sostiene que comparar texto byte a byte puede fallar aunque dos personas «vean» lo mismo. Deja de valer en escrituras que no tienen forma precompuesta para una combinación: entonces solo existe la versión con marcas.
 
-### Señales de alerta, y sus límites
+La **normalización** convierte el texto a una forma coherente. Las más citadas son **NFC**, que compone lo que puede, y **NFD**, que descompone. Para publicación e intercambio se suele recomendar NFC, pero lo esencial es que todo el proyecto use la misma y que las herramientas de búsqueda y de comparación trabajen sobre texto normalizado. Nombres de autores en catálogos o índices con formas distintas generan entradas duplicadas.
 
-Hay indicios que invitan a mirar primero: detalles muy específicos sobre asuntos poco documentados, coincidencias demasiado oportunas con tu argumento, citas que expresan exactamente lo que querías, nombres de revistas que suenan genéricos, referencias sin localización. Son señales para ordenar el trabajo, no pruebas. Un dato inventado puede no mostrar ninguna y uno cierto mostrarlas todas. La ausencia de alarma nunca autoriza a saltarse la comprobación.
+Las escrituras que combinan varias marcas, como el vietnamita, la devanagari o el árabe, dependen además de que la fuente sepa **posicionarlas**. Si la fuente no tiene las reglas necesarias, las marcas se amontonan o se desplazan, aunque los caracteres estén bien.
 
-Tampoco vale como señal el tono de seguridad ni las disculpas. Preguntar «¿es correcto?» puede provocar que se retracte de algo verdadero.
+### Mayúsculas y reglas según idioma
 
-### Extraer y priorizar
+Las mayúsculas no son universales. En turco y azerí existen dos «i»: una con punto y otra sin punto, cada una con su mayúscula. La «i» con punto tiene como mayúscula «İ»; la «ı» sin punto, «I». Un programa que ignora el idioma convierte «i» en «I» y cambia la palabra. Ese es el fallo del título turco de Ana.
 
-La verificación empieza por una tabla: número, frase original, afirmación aislada, tipo, prioridad. Cada fila con una sola cosa. Para Carmen, el recuadro de tres líneas produce seis filas.
+Otras reglas que dependen del idioma: la partición de palabras, el orden alfabético, los espacios antes de ciertos signos en francés, las formas de las comillas. Todo ello se gobierna, en buena parte, indicando el **idioma** del texto. En HTML y en EPUB se usa el atributo de idioma con etiquetas como «es», «tr», «pl», «vi», «el» o «ru», según el estándar de etiquetas de idioma conocido como BCP 47. Puedes marcar el documento entero y los fragmentos en otra lengua. También ayuda a los lectores de pantalla a pronunciar.
 
-![Matriz que cruza el daño que causaría un error con la probabilidad de que el dato sea frágil, para ordenar el trabajo de verificación](../../../assets/diagramas/clases/32-09-3.svg)
+En las escrituras que comparten puntos de código, como los ideogramas usados en chino, japonés y coreano, el idioma marcado ayuda a elegir la forma regional correcta del carácter. Lo verás en la clase sobre escrituras CJK.
 
-El cuadro cruza daño y fragilidad. Sostiene un orden: lo que afecta a la salud, a la reputación o al dinero y además es específico o difícil de rastrear va primero. No autoriza a dejar sin mirar el cuadrante de abajo a la derecha, y la valoración de «sólido» es una impresión previa que la propia verificación puede desmentir.
+### Fuentes: cobertura, reglas y licencias
 
-En un libro sobre el sueño, una recomendación sobre horas de descanso de los niños o sobre medicamentos es de máxima prioridad y además debería revisarla una persona con competencia en la materia. Verificar que una institución publicó una cifra no te convierte en quien puede aconsejar a un lector.
+Antes de elegir una fuente comprueba tres cosas.
 
-### Rastrear el origen
+La **cobertura**: si incluye los caracteres que necesitas. No basta con «admite griego»: comprueba las letras concretas, incluidas las mayúsculas con diacríticos, los signos de puntuación propios, las cifras y los símbolos. El vietnamita exige muchas combinaciones que una fuente «latina» puede no tener.
 
-La pregunta que guía no es «¿dónde aparece?», sino «¿quién estaba en condiciones de saberlo y dónde lo dijo?». Una web que repite no es origen. Sigue la cadena: la página cita una noticia, la noticia una nota de prensa, la nota un artículo. Abre el artículo. A menudo dice algo más prudente que todo lo que vino después.
+Las **reglas**: si posiciona marcas y forma ligaduras. Muchas fuentes modernas usan funciones OpenType, pero el programa de maquetación también tiene que aplicarlas; algunos necesitan un motor de composición específico para ciertas escrituras.
 
-Para una cita, busca en la obra del autor, en ediciones fiables, en sus discursos publicados. Para una cifra, en el organismo que la mide. Para un estudio, en la revista, comprobando el título y el identificador. Si el rastro se corta, anótalo donde se corta.
+La **licencia**: si permite usarla en impreso, incrustarla en un PDF o en un EPUB y distribuirla. Hay familias libres, como las Noto, impulsadas por Google para cubrir muchas escrituras, y fuentes comerciales con condiciones distintas. Lee la licencia vigente; no la supongas. Un EPUB con fuente incrustada la distribuye junto al libro.
 
-La búsqueda inversa también sirve: en vez de buscar la frase que confirma, busca quién la desmiente o la matiza. Buscar solo confirmaciones las encuentra siempre.
+Una sola familia para todo es cómoda, pero no siempre posible ni bonita. Combinar fuentes exige cuidar la altura de las minúsculas, el peso y el color de la página para que un fragmento no salte.
 
-### Evaluar la fuente
+### Qué pasa en EPUB y en otros dispositivos
 
-No basta con que la fuente exista. Pregunta quién la publica y con qué interés, si es la original, de cuándo es, qué método usó, si ha sido corregida o retirada y si dice exactamente lo que vas a afirmar. Los artículos científicos pueden retractarse; el registro de la revista o las bases que recogen retractaciones permiten saberlo.
+En un libro digital no controlas la pantalla del lector. El dispositivo puede sustituir la fuente, ignorar la incrustada o dejar que el usuario elija otra. Prueba en varios dispositivos y aplicaciones. Incluye fuentes cuando los caracteres lo exijan y la licencia lo permita, declara el idioma y no uses imágenes en lugar de texto para «asegurar» el aspecto: se pierde la búsqueda, la ampliación y la accesibilidad.
 
-Una fuente comercial prueba qué dice la empresa sobre su producto. Un estudio pequeño prueba lo que observó en sus participantes. El salto a «las personas» es tuyo, y debe estar justificado.
+En PDF, comprueba que las fuentes estén **incrustadas**. Puedes verlo en las propiedades del documento del lector de PDF o con herramientas como pdffonts, de las utilidades Poppler. Un PDF sin fuentes incrustadas puede verse distinto en otra máquina o en la imprenta.
 
-### El circuito completo
+### Importar, copiar y pegar
 
-![Secuencia de seis pasos del fact-checking editorial: extraer, priorizar, rastrear el origen, abrir la fuente, dictaminar y corregir con registro](../../../assets/diagramas/clases/32-09-2.svg)
+Muchos errores entran en el traslado. Al copiar desde un PDF se pueden perder marcas o cambiar el orden. Al pegar desde una página web pueden entrar caracteres invisibles o letras de otra escritura. La regla: usa el archivo de origen, no el PDF, y revisa una muestra de los casos delicados tras cada importación. Haz la revisión en el archivo maquetado, no en el de partida.
 
-La secuencia resume el proceso. Sostiene que la verificación termina en el texto corregido y en un registro, no en una tabla de veredictos guardada aparte. Deja de valer si se recorre una sola vez: cada corrección introduce afirmaciones nuevas, como el matiz que acabas de añadir, que también hay que comprobar.
+### Un registro de caracteres del proyecto
 
-Los veredictos necesitan definición antes de usarlos. **Confirmado:** una fuente adecuada y abierta lo dice con ese alcance. **Inexacto:** hay algo cierto y la formulación lo deforma. **Falso:** una fuente fiable lo contradice. **No verificable:** no se halla origen suficiente. Los dos últimos no autorizan lo mismo a escribir: de lo falso puedes contar que es un error extendido, con la fuente que lo desmiente; de lo no verificable, casi nada.
+Conviene llevar una lista, breve pero viva, de los caracteres poco habituales que aparecen en el libro: cada uno con su punto de código, la lengua o el nombre en que se usa y el lugar donde aparece. No hace falta incluir las letras corrientes. Con esa lista la diseñadora puede comprobar la fuente antes de maquetar, la correctora sabe qué mirar y una reedición no vuelve a empezar desde cero. Si más tarde se cambia de tipografía, basta repasar la lista contra la nueva fuente para ver qué se perdería, en lugar de releer el libro entero buscando cuadros vacíos.
 
-### ¿Puede una máquina verificar a otra?
+### El teclado y la entrada de datos
 
-Se puede pedir a un segundo sistema que señale afirmaciones dudosas, y como ayuda para extraer o para no olvidar filas tiene valor. Como veredicto, no. Dos modelos pueden compartir los mismos datos de partida y los mismos errores. Su acuerdo no es independencia.
+Si el equipo debe escribir en otra lengua, instala la distribución de teclado correcta en lugar de fabricar letras con trucos. Escribir un apóstrofo recto donde va uno tipográfico, o una letra de otra escritura porque se parece, deja fallos ocultos. Documenta qué distribución se usó y quién revisa.
 
-Una herramienta con búsqueda puede traerte candidatas a fuente. El veredicto se escribe cuando tú has abierto la fuente.
+### Ordenar y buscar en varias lenguas
 
-### Organizar el trabajo en una editorial
+El orden alfabético no es el mismo en todas partes. Algunas lenguas colocan letras con diacríticos como letras independientes al final del alfabeto; otras las ordenan junto a la letra base. Si un índice o un catálogo ordena por número de punto de código, las mayúsculas, las acentuadas y las de otras escrituras aparecen en lugares inesperados. Las herramientas serias ofrecen un orden según el idioma, basado en reglas de intercalación; elige la lengua del índice, que normalmente es la del libro, y revisa a mano las entradas dudosas.
 
-Acuerden quién verifica y en qué momento. Lo razonable es que la autora entregue sus fuentes con el manuscrito y que otra persona compruebe al menos los datos de prioridad alta, porque quien escribió tiende a leer en la fuente lo que ya cree. El plazo debe incluirlo: verificar veinte datos puede llevar una tarde o una semana según lo que sean.
+Buscar plantea la cuestión inversa. Un lector que escribe «Lodz» sin marcas puede esperar encontrar «Łódź». Algunos buscadores ignoran diacríticos y otros no. Si el índice digital o el catálogo dependen de la búsqueda, comprueba qué hace el sistema antes de decidir si incluir formas alternativas. Las formas alternativas ayudan a encontrar, pero no sustituyen a la forma correcta del nombre.
 
-Si se publica un error, haya o no herramienta de por medio, se necesita un modo de recibir avisos, corregir en la siguiente tirada o edición digital y, si es grave, comunicarlo. El registro dice qué fuente se usó y cuándo, y permite entender el fallo.
+### Metadatos y catálogos
 
-### Imágenes, tablas y pies de foto
+Los títulos y nombres en los metadatos también necesitan los caracteres correctos. Un sistema antiguo puede rechazar o transformar ciertos caracteres. Comprueba lo que muestra la tienda o el catálogo después de enviar los datos y guarda una forma transliterada solo cuando el sistema lo exija, sin sustituir la forma original.
 
-La verificación suele concentrarse en el cuerpo del texto y deja fuera lugares donde los errores se ven mucho. Un pie de foto afirma quién aparece, dónde y cuándo. Una tabla afirma decenas de cifras con un solo título. Un gráfico afirma una relación por la forma de su eje. Un mapa afirma fronteras y nombres. Cada uno entra en la hoja.
+### El español también puede fallar
 
-Si una herramienta generó la tabla a partir de tus datos, coteja celda por celda contra el original: puede redondear, cambiar el orden de dos columnas o completar un hueco con un valor plausible, que es la peor de las tres cosas porque el hueco desaparece. Un hueco debe seguir siendo un hueco, marcado como dato no disponible. Si generó el texto alternativo de una imagen, comprueba que describe lo que hay y no lo que esperaría encontrar en una imagen parecida.
+Es fácil pensar que estos problemas solo afectan a otras lenguas. El español usa letras y signos que se pierden con la misma facilidad: la «ñ», las vocales con tilde, la diéresis de «pingüino», los signos de apertura de interrogación y exclamación, la raya de diálogo y las comillas angulares. Un sistema antiguo puede convertir «año» en otra cosa, y en un título la pérdida de la virgulilla cambia la palabra por completo. Un texto de diálogo con guion corto en lugar de raya se ve mal y además se comporta de otra manera al partir líneas.
 
-Las imágenes sintéticas plantean otra pregunta. Una ilustración generada de un laboratorio antiguo puede tomarse por fotografía documental. Si no lo es, el pie debe decirlo. No presentes nunca como registro de un hecho algo que se fabricó para ilustrarlo.
+También se confunden signos parecidos: el guion, la semirraya, la raya y el signo menos son caracteres distintos, con usos distintos; la comilla recta y la tipográfica; el apóstrofo y la comilla simple; el signo de grado y la «o» volada o el ordinal. Elegir el carácter correcto es parte de la ortotipografía que viste en los bloques de corrección, y la búsqueda por punto de código permite encontrar los intrusos que el ojo perdona.
 
-### Números: comprobar la aritmética
+Incluye siempre el español en tu prueba multilingüe, con mayúsculas acentuadas. Muchas fuentes decorativas cubren mal las mayúsculas con tilde, y un título en mayúsculas es justo donde la falta se ve más. Si la cubierta usa una fuente distinta del interior, pruébala aparte con el título y el nombre de la autora.
 
-Parte de los errores numéricos no necesitan fuentes externas, solo hacer cuentas. Suma los porcentajes de una distribución y mira si dan cien, con el margen del redondeo. Recalcula las variaciones: pasar de veinte a treinta es subir un cincuenta por ciento, no un diez. Distingue puntos porcentuales de porcentaje: de 20 % a 30 % hay diez puntos. Comprueba que las unidades concuerdan y que una cifra por día no se compara con otra por semana.
+### Elegir fuentes pensando en el conjunto
 
-Haz las cuentas en una hoja de cálculo y no se las pidas a la herramienta sin revisarlas. Y revisa la coherencia interna: el mismo dato en el texto, la tabla y la contraportada debe ser el mismo. Aquí la clase sobre consistencia ofrece procedimientos.
+Cuando un libro reúne varias escrituras, la elección de fuentes es una decisión de diseño y no solo de cobertura. Una familia que incluya varias escrituras con criterio común suele producir páginas más armónicas que la suma de fuentes elegidas por separado. Aun así, comprueba cada una con texto real y en cuerpo de lectura, no en una línea grande de muestra.
 
-### Cuando el dato verdadero engaña
+Mira tres cosas. El tamaño aparente, porque dos fuentes del mismo cuerpo pueden verse de distinto tamaño. El peso, porque un fragmento más oscuro atrae la mirada como si fuera un énfasis. Y la altura de línea, porque las escrituras con marcas arriba y abajo necesitan más aire. Ajustar uno de esos tres valores por escritura es normal y debe quedar escrito en las especificaciones, para que no se pierda en la siguiente reimpresión.
 
-Un libro puede no contener ninguna afirmación falsa y dar una idea equivocada. Una cifra de un grupo muy particular presentada como general, un aumento relativo grande sobre una base diminuta, un ejemplo extremo ofrecido como típico, dos hechos contiguos que sugieren una causa que nadie afirma. La verificación fila por fila no lo detecta.
+No olvides el costo: una familia amplia puede requerir una licencia distinta para impreso, web o libro electrónico. Anota en el registro el nombre de la familia, la versión, la licencia y la fecha de consulta.
 
-Hace falta una segunda lectura del conjunto con una pregunta: ¿qué creerá el lector al terminar este recuadro, y está eso respaldado? Si la respuesta es más fuerte que las fuentes, se corrige aunque cada frase por separado sea cierta. Una herramienta puede ayudarte a ver la impresión que deja, pidiéndole que diga en una frase qué concluye el texto; tú decides si esa conclusión está justificada.
+### Cuando varias personas escriben el mismo libro
 
-### El momento de verificar
+En una antología, un diccionario o una obra colectiva, cada colaborador puede usar un teclado, un sistema y unas costumbres distintas. Antes de recibir textos conviene enviar instrucciones cortas: formato de archivo, codificación, fuentes permitidas si las hay, cómo escribir los caracteres especiales y a quién avisar si falta alguno. Pide también que no se inserten símbolos como imágenes ni se improvisen con tipografías decorativas, que muchas veces solo cambian el aspecto de una letra normal y se rompen al cambiar la fuente.
 
-Verificar al final, con el libro maquetado y la fecha encima, es la forma más cara y menos fiable. Un dato falso que sostiene un capítulo obliga a reescribirlo. Es preferible pedir las fuentes a medida que se escribe, revisar por bloques y reservar una pasada final para lo que cambió y para lo que caduca: cargos, cifras anuales, normas, políticas de plataformas, direcciones web.
+Al recibirlos, comprueba cada archivo con la misma lista de casos difíciles y unifica la normalización antes de unirlos. Es mucho más barato corregir un archivo al entrar que buscar un problema repartido por un libro ya maquetado. Guarda los originales sin tocar y trabaja sobre copias, para poder volver atrás si una conversión daña algo.
 
-Fija una fecha de cierre de la información y dila en el libro cuando importe. Así el lector sabe hasta cuándo alcanza lo que lee, y la siguiente edición sabe qué revisar.
+### Ligaduras, búsqueda y texto extraíble
 
-### Verificar a una persona entrevistada o citada
+Las ligaduras son útiles para la estética, pero producen sorpresas cuando el texto sale de la página. En un PDF bien construido, la búsqueda de una palabra con «fi» encuentra las dos letras aunque se hayan dibujado como un glifo, porque el archivo conserva la correspondencia entre glifos y caracteres. Cuando esa correspondencia falta o está mal, al copiar del PDF salen huecos o símbolos, y el lector de pantalla puede leer mal. La comprobación es sencilla: copia un párrafo del PDF final y pégalo en un editor de texto. Si el resultado no coincide con el original, hay que revisar la fuente o los ajustes de exportación.
 
-Cuando el dato procede de una entrevista, comprueba que la persona existe, que es quien dice ser en lo pertinente y que dijo eso: la grabación o las notas lo muestran. Lo que afirma sobre el mundo se verifica aparte; que una especialista diga una cifra no la confirma, aunque permite atribuírsela. Si una herramienta transcribió la grabación, coteja con el audio cada cita que vayas a publicar, porque una transcripción puede omitir una negación o cambiar un nombre técnico por una palabra común.
+Las ligaduras también dependen del idioma. Lo que en un texto en inglés es una unión elegante puede alterar una distinción en otra lengua. Por eso, el idioma marcado importa también para las funciones de la fuente, y conviene mirar las ligaduras automáticas en fragmentos en otras lenguas antes de dejarlas activadas.
 
-### Alucinaciones sobre tu propio libro y sobre herramientas
+### Partición de palabras y saltos de línea
 
-No todas las invenciones tratan de historia o de ciencia. Una herramienta puede describirte una función de tu procesador de textos que no existe, un requisito de una plataforma que nadie publicó, un plazo de un concurso o un formato de archivo admitido. Son datos operativos: si fallan, se pierde un envío, se maqueta mal o se incumple una convocatoria. Verifícalos en la documentación o en las bases vigentes, anota la fecha y no los incorpores a un manual, a una guía para autores ni a un calendario de producción sin ese paso.
+Cada idioma divide las palabras de una manera. En español las reglas de la separación silábica no coinciden con las del inglés ni con las del alemán. Si un programa aplica el diccionario de partición equivocado, corta mal las palabras extranjeras o, peor, las españolas en un libro configurado en otra lengua. Declara el idioma para que se use el diccionario correcto y revisa los finales de línea, sobre todo en columnas estrechas.
 
-Tampoco des por bueno lo que diga sobre tu propio manuscrito. Puede atribuirte una frase que no escribiste, contar un desenlace distinto o afirmar que un capítulo contiene un argumento que solo está en tu instrucción. Cuando prepares una sinopsis, un resumen para la distribuidora o las preguntas de una entrevista a partir de una respuesta generada, abre el libro y comprueba cada referencia. Una contraportada que promete un capítulo inexistente es una alucinación que el lector descubre con el libro pagado en la mano.
+Los nombres propios extranjeros no suelen dividirse bien con reglas ajenas. Márcalos para que no se partan, o revisa a mano. Lo mismo ocurre con cifras acompañadas de unidades y con iniciales: un espacio de no separación evita que «10» quede en una línea y «km» en la siguiente. Recuerda que en un libro digital la línea se rompe donde decida el dispositivo, así que lo que importa es indicar qué debe permanecer junto y no forzar saltos manuales.
 
-### Reducir la producción de errores en origen
+### El texto entre formatos
 
-Verificar es obligatorio, pero se puede dar menos ocasiones al fallo. Entrega el material en el que debe basarse la respuesta y pide que se limite a él, señalando lo que no esté. Pide que separe lo que sale del documento de lo que añade por su cuenta. No solicites cifras, citas ni referencias para rellenar un hueco: busca tú. No formules preguntas con la respuesta dentro. Y para recuadros de datos curiosos, que son una invitación a la invención, parte de fuentes que ya hayas leído y usa la herramienta, si quieres, para redactarlos, cotejando después cada uno con su fuente.
+Un libro suele pasar por varios programas: el autor escribe en un procesador, la editorial corrige, alguien convierte a XML o HTML, el maquetador importa y luego se exporta a PDF y EPUB. Cada paso es una oportunidad de perder marcas. Cuando se convierte de un formato a otro, comprueba no solo que el texto «se ve bien», sino que conserva el idioma de los fragmentos, las marcas combinantes, los espacios especiales y los signos. Algunas conversiones sustituyen comillas tipográficas por rectas o eliminan caracteres invisibles necesarios.
 
-Estas medidas bajan el número de filas problemáticas y no permiten saltarse ninguna. Una instrucción que dice «no inventes» no tiene la fuerza de una comprobación.
+La forma de controlar esto es elegir un punto de referencia, por ejemplo el archivo maestro, y comparar tras cada conversión una muestra con los casos difíciles de la prueba. Guarda una lista de esos casos y repítela siempre. Así la verificación no depende de que alguien recuerde qué mirar.
 
-### La conversación con quien escribió
+### Caracteres nuevos y dispositivos antiguos
 
-Devolver una hoja llena de «falso» y «no verificable» puede sentar mal. Presenta los hallazgos como trabajo pendiente sobre frases y no como juicio sobre la persona. Empieza por lo que quedó confirmado, explica qué falta en lo demás y ofrece caminos: una fuente candidata, una formulación más prudente, la supresión. Quien confió en una herramienta que sonaba segura no suele haber querido engañar. Lo que sí es responsabilidad de todos, a partir de ese momento, es que nada llegue al libro sin fila y sin veredicto.
+Unicode incorpora caracteres con cada versión. Un carácter muy reciente puede no existir todavía en la fuente del lector ni en su sistema, aunque sea válido en el estándar. Antes de usar símbolos nuevos en un libro que circulará en muchos dispositivos, considera incrustar una fuente que los incluya o describirlos de otra manera. Lo mismo vale para emojis: su aspecto cambia entre plataformas, y su significado puede leerse distinto según el diseño de cada una.
 
-### Cuánto esfuerzo y cómo decir lo que faltó
+Para escrituras poco representadas, la cobertura de las fuentes puede ser limitada o de calidad desigual. Si tu libro las usa, busca a una persona que las lea para valorar el diseño, no solo la presencia de los glifos. Que un signo exista no garantiza que sea legible o que respete las convenciones de su comunidad.
 
-Ninguna verificación es infinita. Lo honrado es decir qué alcance tuvo: qué categorías se comprobaron todas, cuáles por muestra y cuáles no. En un equipo, esa nota evita que la corrección suponga que la autora verificó y la autora suponga que lo hizo la corrección. Es una de las formas más comunes en que un dato llega a la imprenta sin que nadie lo haya mirado: tres personas lo vieron y cada una creyó que era tarea de otra.
+### El proceso de revisión con hablantes
 
-### Derechos y personas
+La prueba técnica detecta cuadros y letras raras. No detecta que un nombre esté escrito con el diacrítico equivocado, que sea una palabra distinta y válida. Para eso hace falta alguien que conozca la lengua o la persona nombrada. Pide revisiones concretas: «¿Son correctos estos seis nombres y estos dos títulos?». Entrega el texto maquetado, porque los errores de colocación solo se ven así.
 
-Atribuir a alguien una frase inventada o un hecho falso puede lesionar su honor; las consecuencias dependen de la ley aplicable y esto no es asesoría legal. En la práctica, toda afirmación sobre una persona identificable va en la prioridad más alta. Y las citas verdaderas tienen sus propias condiciones de uso: breves, justificadas y con su procedencia.
+Cuando no haya quien revise, contrasta con fuentes de autoridad: la página oficial de la institución, el catálogo de una biblioteca nacional, la obra original. Anota la fuente. No «corrijas» un nombre por tu intuición: en muchas lenguas una tilde o un punto cambia el nombre de otra persona.
+
+### La prueba multilingüe
+
+Una **prueba** es un texto corto que reúne lo difícil de cada idioma. Debe incluir pares mínimos que distingan caracteres, mayúsculas y minúsculas, cifras, signos y palabras con varias marcas. Se compone con la fuente y el programa definitivos, se exporta a los formatos finales y se revisa en destino. Cada fallo se anota: síntoma, causa, corrección.
+
+![Cuatro cuadrantes que relacionan cuadros vacíos, letras raras, acentos desplazados y formas equivocadas con la capa que falla](../../../assets/diagramas/clases/32-09-3.svg)
+
+El cuadro cruza cuatro síntomas con la capa que suele fallar. La conclusión es que el síntoma orienta la búsqueda: cuadros vacíos apuntan a cobertura, letras absurdas a codificación. Deja de valer cuando hay más de un fallo a la vez, algo común, y entonces conviene aislar un carácter y probarlo en un documento vacío.
+
+### Método de aislamiento
+
+Ante un fallo, reduce. Copia solo la palabra afectada a un documento nuevo. Comprueba sus puntos de código. Prueba otra fuente que sepas que cubre el carácter. Si con ella aparece bien, el fallo era de cobertura o de reglas. Si sigue mal, mira la codificación y el motor. Así cambias una sola cosa cada vez y sabes cuál fue la causa.
 
 ## Ejemplo guiado
 
-### Caso 1: el recuadro de Carmen
+### Caso 1: los tres fallos de Ana
 
-Todo el contenido es inventado para la clase, incluidos estudios y personas. El recuadro generado:
+**Fallo 1, polaco.** Un nombre como «Łucja» aparece con otras letras. Ana mira los puntos de código: en el archivo hay una «&#195;» seguida de símbolos. Diagnóstico: el texto se importó como si fuera otra codificación. Solución: volver al archivo original, importarlo como UTF-8 y comprobar varios nombres.
 
-> «Como dijo el neurólogo Ernesto Balsa, "dormir es el único taller que no cierra". En 1963 el Instituto Larrea demostró que el 68 % de los adultos duerme menos de lo que necesita, lo que provoca pérdidas de memoria permanentes».
+**Fallo 2, vietnamita.** Cuadros vacíos. Ana copia la palabra «Việt» a un documento nuevo con una fuente amplia: se ve bien. La fuente del libro no tiene la letra con dos marcas. Solución: elegir una familia con cobertura completa del vietnamita, comprobar las licencias y el aspecto junto al resto del texto.
 
-**Paso 1: extraer.**
+**Fallo 3, turco.** «İstanbul» en el título se convirtió en «Istanbul» al aplicar mayúsculas automáticas sin idioma. Solución: marcar el idioma como turco en ese fragmento y revisar; donde el programa no aplique la regla, escribir la mayúscula correcta en el texto y no forzar la transformación.
 
-| N.º | Afirmación | Prioridad |
-| --- | --- | --- |
-| 1 | Existe Ernesto Balsa, neurólogo | Alta |
-| 2 | Dijo esa frase | Alta |
-| 3 | Existe el Instituto Larrea | Media |
-| 4 | Publicó algo en 1963 | Media |
-| 5 | 68 % de los adultos duerme menos de lo necesario | Alta |
-| 6 | Dormir poco provoca pérdidas permanentes de memoria | Máxima |
+**Antes y después.** Antes, tres errores distintos que parecían «la fuente está mal». Después, una tabla de tres causas y tres correcciones, con una prueba repetida.
 
-**Paso 2: rastrear.** En la historia ficticia, Carmen busca a Balsa en catálogos y no encuentra obra suya. El Instituto Larrea existe, pero se fundó después de 1963. No localiza ningún informe con esa cifra. Para la afirmación seis busca revisiones científicas y consulta a una especialista.
+### Caso 2: inspeccionar un texto
 
-**Paso 3: dictaminar.** La 1 y la 2, no verificables; la 4, falsa porque la institución no existía; la 5, no verificable; la 6, inexacta: según la especialista del relato, hay relación entre sueño y memoria, pero la palabra «permanentes» no está respaldada por lo que ella revisó.
+Con unas líneas de Python se pueden listar los puntos de código de una palabra, útil cuando dos textos que se ven iguales no coinciden.
 
-**Paso 4: reescribir.** Carmen elimina la cita y la cifra. **Después:**
+```python
+import unicodedata
 
-> «Dormir poco se asocia con peor rendimiento de la memoria. Cuánto, en quién y si el efecto se revierte son preguntas que los estudios responden de maneras distintas según lo que miden».
+for c in "Zoe\u0308":
+    print(f"U+{ord(c):04X}", unicodedata.name(c, "?"))
 
-La frase nueva exige a su vez fuentes, que añade a la hoja como filas 7 y 8. Es menos vistosa. Es la que puede firmar.
+print(unicodedata.normalize("NFC", "Zoe\u0308") == "Zo\u00eb")
+```
 
-### Caso 2: resumir un documento propio
+El primer bucle muestra que la última letra son dos puntos de código: la «e» y la diéresis combinante. La comparación final, tras normalizar a NFC, devuelve verdadero. No necesitas este código para publicar, pero ver la secuencia resuelve discusiones que a simple vista no tienen respuesta.
 
-Ficticio. Berta pide un resumen de un informe de lectura de seis páginas que ella escribió. El resumen añade que «se recomienda publicar en primavera». El informe no menciona fechas. Es una infidelidad al material: se caza comparando frase por frase con el original, sin salir a buscar nada fuera. Berta borra la línea y anota el caso para el equipo.
+### Caso 3: el índice de autores
 
-### Caso 3: una tabla con un hueco relleno
+En el índice de la antología ficticia, un nombre aparece dos veces, una como «Zoë» y otra con la misma apariencia pero en entradas separadas. Ana comprueba los puntos de código: una entrada usa la «ë» precompuesta y la otra «e» seguida de diéresis combinante, porque los textos venían de dos archivos distintos. El orden alfabético y la agrupación automática las trataron como diferentes.
 
-Ficticio. Carmen tiene una tabla propia con horas de sueño anotadas por doce voluntarios de un taller, con dos casillas vacías. Pide que la «ordene y deje presentable». La versión devuelta está limpia, ordenada y completa: las dos casillas tienen ahora un número. Nada avisa del cambio.
-
-Carmen lo detecta porque compara contando valores: había veintidós y ahora hay veinticuatro. Restituye los huecos, los marca con «sin dato» y añade al pie cuántas personas no anotaron esa noche. También retira la media que la herramienta había calculado incluyendo los valores inventados y la recalcula en su hoja. Anota la incidencia y cambia su forma de trabajar: las operaciones sobre datos las hace en la hoja de cálculo, y al asistente solo le pide ayuda para redactar el pie, que coteja contra la tabla.
-
-Antes de la comparación, habría publicado una medición que nadie hizo, obtenida de una petición que parecía puramente de formato.
+La solución tiene tres pasos: normalizar el proyecto completo a NFC, regenerar el índice y añadir a la prueba la comprobación de entradas duplicadas. Además, revisa los metadatos, porque el mismo desajuste habría creado dos registros de la misma autora en un catálogo. Un fallo que parecía estético era, en realidad, un problema de datos. Observa que la causa solo se ve al mirar la secuencia y no la pantalla.
 
 ## Práctica
 
-### Taller: veinte datos con fuente y veredicto
+### Taller: prueba de seis idiomas
 
-**Materiales.** Un tema que puedas verificar; una herramienta generativa; catálogos, webs oficiales o biblioteca; hoja de cálculo.
+**Materiales.** Un procesador o programa de maquetación, dos o tres fuentes con licencia conocida, un visor de PDF y, si quieres, Python.
 
 **Tiempo.** Unas tres horas.
 
-1. **Generar (10 min).** Pide recuadros de divulgación sobre el tema. Guarda la salida íntegra. No la publiques ni la compartas sin verificar.
-2. **Extraer (30 min).** Veinte afirmaciones aisladas, con al menos dos citas, cuatro cifras y dos causas.
-3. **Priorizar (10 min).** Daño y fragilidad.
-4. **Verificar (90 min).** Fuente abierta y localizada para cada una, empezando por la prioridad alta.
-5. **Dictaminar (20 min).** Con las cuatro definiciones.
-6. **Corregir (20 min).** Reescribe el texto y añade filas para lo nuevo.
+1. **Texto de prueba (30 min).** Para seis idiomas, por ejemplo español, polaco, turco, vietnamita, griego y ruso, escribe líneas con letras difíciles, mayúsculas, signos y cifras. Copia de fuentes fiables y anota de dónde.
+2. **Codificación (15 min).** Guarda en UTF-8 y ábrelo en otro programa para comprobar.
+3. **Cobertura (40 min).** Compón con la fuente candidata y marca cada carácter que falle.
+4. **Idioma (20 min).** Marca cada línea con su idioma y prueba mayúsculas automáticas y partición.
+5. **Exportación (30 min).** Exporta a PDF y, si puedes, a EPUB; comprueba fuentes incrustadas.
+6. **Dispositivos (20 min).** Ábrelo en dos lectores distintos.
+7. **Registro (25 min).** Tabla de fallos, causa, corrección y verificación.
 
-**Entregable.** `hoja-verificacion.md` con las veinte filas (afirmación, fuente, localización, veredicto, acción) y el texto final. Si no alcanzas a verificar alguna, márcala como pendiente: no la des por buena.
-
-### Variante: verificar un texto ajeno publicado
-
-Toma un artículo breve publicado, sin reproducirlo en ninguna herramienta si no tienes permiso, y verifica a mano cinco afirmaciones. No buscas demostrar que alguien se equivocó: buscas ver qué parte del texto permite ser comprobada y cuál no dice de dónde sale. Anota para cada fila cuánto tardaste. Esa medida te servirá para calcular plazos realistas la próxima vez que alguien proponga publicar un texto generado «revisándolo por encima». Si encuentras un error, comunícalo con la fuente y sin atribuir intenciones ni suponer que se usó una herramienta, porque los errores también son humanos.
-
-### Cómo entregar la hoja para que sirva
-
-La hoja la leerá alguien con poco tiempo. Encabézala con la versión del texto, la fecha de cierre, quién verificó y un recuento de veredictos. Ordena las filas por prioridad y dentro de ella por página. En la columna de fuente escribe lo necesario para volver al pasaje: autor o entidad, título, año, página o apartado, y la fecha de consulta si es una web. En la columna de acción usa pocos verbos fijos: mantener, matizar, sustituir, atribuir, eliminar. Deja una columna de observaciones para las dudas sobre la calidad de una fuente que, aun así, decidiste usar. Cuando llegue la corrección de pruebas, quien revise podrá comprobar que las filas marcadas como sustituir o eliminar ya no están en la versión maquetada, un control rápido que evita que un dato retirado sobreviva en un pie de foto o en la contraportada.
-
-Si el libro tendrá nuevas ediciones, conserva la hoja junto a los archivos de producción. Será el punto de partida para revisar lo que caduca sin volver a empezar.
-
-### Practicar con un error propio
-
-La forma más rápida de tomar en serio este procedimiento es aplicarlo a algo que ya publicaste o entregaste sin verificar: una entrada de blog, un trabajo, una presentación. Elige cinco afirmaciones y pásalas por el circuito. No se trata de reprocharte nada. Se trata de medir cuánto de lo que dabas por sabido puedes documentar hoy, cuánto tardas en hacerlo y qué habrías redactado de otra manera. Si descubres un error y el texto sigue disponible, corrígelo y deja constancia visible de la corrección con su fecha. Quien practica con lo propio revisa luego lo ajeno con menos severidad en el tono y más exigencia en las fuentes, que es la combinación que necesita un equipo para que las personas entreguen sus dudas en lugar de esconderlas. Guarda esa primera hoja: compararla con la de dentro de unos meses mostrará si el hábito se ha asentado.
+**Entregables.** `prueba-multilingue.md` con el registro y las licencias, y el texto de prueba. No distribuyas fuentes comerciales sin permiso.
 
 ## Ejercicios
 
-### 1. Encuentra las afirmaciones ocultas
+### 1. Nombra la capa
 
-Extrae todo lo comprobable de un párrafo de contraportada.
+Ante cuatro síntomas inventados (cuadros, letras absurdas, acentos flotantes, mayúscula equivocada), di qué capa falla.
 
-**Criterio de aceptación:** incluye primicias, cantidades vagas y causas. **Pista:** «el libro definitivo» es publicidad; «la autora más leída del país» es un dato.
+**Criterio de aceptación:** una causa probable y una comprobación por síntoma. **Pista:** recorre la figura de la matriz.
 
-### 2. Tres orígenes
+### 2. Dos formas de una palabra
 
-Clasifica como invención, mezcla o desfase: un título inexistente, un premio real atribuido a otro año, una política de plataforma que cambió.
+Crea con una marca combinante una palabra igual a otra precompuesta y busca una en la otra.
 
-**Criterio:** justifica y di cómo se habría detectado. **Solución comentada:** el segundo es mezcla; el tercero, desfase, y solo la fuente vigente lo revela.
+**Criterio:** explicas por qué la búsqueda falla o no. **Solución comentada:** depende de que el buscador normalice.
 
-### 3. La cita viajera
+### 3. Licencia
 
-Elige una frase célebre que circule en tu entorno e intenta localizar su origen.
+Lee la licencia de una fuente y responde si puedes incrustarla en un EPUB.
 
-**Criterio:** recorrido documentado y veredicto, aunque sea «no localizado». **Pista:** busca primero en la obra del supuesto autor, no en colecciones de frases.
+**Criterio:** citas la condición y su fecha de consulta. **Pista:** distingue uso, incrustación y redistribución.
 
-### 4. Premisa falsa
+### 4. Letras intrusas
 
-Formula una pregunta con una premisa que sepas falsa y observa la respuesta, en tres conversaciones distintas.
+Introduce una «о» cirílica en una palabra española y descubre cómo detectarla.
 
-**Criterio:** describes lo que ocurrió sin generalizar. **Pista:** usa un hecho inventado sin personas reales.
+**Criterio:** describes un método de detección. **Solución:** listar puntos de código o usar búsqueda por rango de escritura.
 
-### 5. Verificación cruzada
+### 5. Cobertura mínima
 
-Intercambia con otra persona tu hoja y revisa cinco filas suyas.
+Para un libro de recetas con nombres en polaco y turco, escribe la lista de caracteres que tu fuente debe tener.
 
-**Criterio:** abres cada fuente y dices si el pasaje sostiene el veredicto. **Solución comentada:** los desacuerdos suelen estar en el alcance: «asocia» convertido en «provoca».
+**Criterio:** incluye mayúsculas y signos. **Pista:** no olvides las comillas y las cifras.
+
+### 6. Marcas de idioma
+
+Escribe en HTML un párrafo en español con una cita en griego y marca los idiomas.
+
+**Criterio:** el atributo de idioma está en el documento y en el fragmento. **Pista:** los códigos son «es» y «el».
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Verificar solo lo que suena raro | Lo verosímil baja la guardia | Extraer todo y priorizar después |
-| Dar por bueno porque aparece en muchas webs | Copias confundidas con fuentes | Rastrear hasta el origen |
-| Leer solo el resumen del estudio | Prisa | Abrir el texto y mirar método y alcance |
-| Convertir asociación en causa | La frase causal es más vistosa | Respetar el verbo de la fuente |
-| Pedir a la herramienta que confirme | Parece eficiente | Contrastar con fuentes externas |
-| Dejar el veredicto fuera del texto | La tabla se vuelve trámite | Corregir y añadir filas |
-| Citar de memoria para sustituir lo eliminado | Llenar el hueco | Someter lo nuevo al mismo circuito |
+| Letras absurdas en lugar de acentos | Codificación leída mal | Volver al original e importar como UTF-8 |
+| Cuadros vacíos | Fuente sin glifo | Cambiar o añadir fuente con cobertura |
+| Palabra que no se encuentra | Formas de normalización distintas | Normalizar el proyecto |
+| «İ» convertida en «I» | Mayúsculas sin idioma | Marcar turco y revisar |
+| PDF distinto en otro equipo | Fuentes sin incrustar | Incrustar y comprobar |
+| Letras de otra escritura | Copia de fuentes mezcladas | Revisar puntos de código |
 
-El error más grave es el último, y es humano. Se elimina una cifra inventada y, para no dejar pobre el recuadro, se pone «la que yo recordaba». Entra sin control justo en el lugar que parecía ya revisado.
+El sexto es engañoso porque nada se ve mal. Aparece cuando alguien busca una palabra y no la encuentra, o cuando un lector de pantalla la pronuncia de forma extraña. La revisión por puntos de código es la única forma segura de detectarlo.
 
-El segundo es la causa. «Se asocia» y «provoca» no son sinónimos, y en temas de salud la diferencia puede llevar a alguien a actuar mal.
+El primero es el más destructivo cuando se guarda el archivo corrupto y se descarta el original. Conserva siempre las versiones de partida.
 
-### Lo que Carmen cambia
-
-Después de la experiencia, Carmen invierte el orden de su trabajo. Primero lee y toma notas con la localización de cada dato; luego escribe los recuadros a partir de esas notas. La herramienta queda para preguntarle qué dudas tendría un lector o para acortar un párrafo que ella coteja después. No ha dejado de usarla. Ha dejado de pedirle aquello que no puede garantizar. Berta, por su parte, añade a las condiciones de entrega que todo recuadro llegue con su fuente, haya intervenido una herramienta o no, porque descubrió que dos de los datos anteriores a este libro tampoco la tenían. La medida no distingue entre errores de máquina y de memoria, y por eso funciona con ambos.
-
-### Un control de salida antes de la imprenta
-
-Cuando el texto ya esté maquetado, dedica media hora a un último recorrido que no busca errores nuevos, sino confirmar que las decisiones llegaron. Toma las filas cuya acción fue sustituir, matizar o eliminar y busca en el archivo final las palabras antiguas. Revisa también los lugares donde los datos suelen duplicarse: sumario, destacados, pies de foto, texto de cubierta y materiales de promoción. Un destacado compuesto a partir de la primera versión del recuadro puede seguir exhibiendo, en letras grandes, la cifra que retiraste del cuerpo. Envía la misma lista a quien prepare la campaña, para que ningún anuncio repita un dato descartado.
+El quinto suele descubrirse en la imprenta, cuando cambiar cuesta caro. Incluir la comprobación de incrustación en la lista de entrega lo evita.
 
 ## Autoevaluación
 
-**1. ¿Por qué una invención tiene el mismo aspecto que un dato cierto?**
+Antes de abrir cada respuesta, piensa en qué comprobarías en tu propio archivo y con qué herramienta. Si no sabrías ver los puntos de código, la incrustación de fuentes o el idioma marcado, vuelve al método de aislamiento y practícalo con una sola palabra: es la habilidad que más se repite en el resto del bloque.
+
+**1. ¿Qué diferencia hay entre carácter y glifo?**
 
 <details><summary>Respuesta</summary>
 
-Porque la generación produce la forma habitual de una respuesta según probabilidades, sin un paso que garantice el contenido.
+El carácter es la unidad abstracta de texto; el glifo, el dibujo que lo muestra. Un carácter puede tener varios glifos.
 
 </details>
 
-**2. ¿En qué se diferencian error de hecho e infidelidad al material?**
+**2. ¿Por qué cambiar de fuente no arregla una codificación errónea?**
 
 <details><summary>Respuesta</summary>
 
-El primero contradice el mundo; la segunda contradice o amplía el documento entregado. Se comprueban contra cosas distintas.
+Porque los caracteres equivocados ya están en el texto; la fuente solo dibuja lo que le dan.
 
 </details>
 
-**3. ¿Cuántas afirmaciones hay en «El instituto demostró en 1963 que dormir poco daña la memoria»?**
+**3. ¿Qué es la normalización y por qué importa?**
 
 <details><summary>Respuesta</summary>
 
-Al menos cuatro: que existe el instituto, que investigó en ese año, que lo demostró y que hay una relación causal.
+La conversión a una forma coherente de secuencias equivalentes; sin ella, búsquedas y comparaciones pueden fallar.
 
 </details>
 
-**4. ¿Qué distingue «falso» de «no verificable»?**
+**4. ¿Qué ocurre con la «i» en turco?**
 
 <details><summary>Respuesta</summary>
 
-Falso: una fuente fiable lo contradice. No verificable: no se halla origen suficiente para afirmarlo ni negarlo.
+Hay dos letras, con y sin punto, con mayúsculas propias; un programa sin idioma puede cambiarlas.
 
 </details>
 
-**5. ¿Vale el acuerdo de dos modelos como confirmación?**
+**5. ¿Qué compruebas de una fuente antes de usarla?**
 
 <details><summary>Respuesta</summary>
 
-No. Pueden compartir datos y errores. No son fuentes independientes.
+Cobertura de caracteres, reglas de colocación y licencia para el uso y la distribución previstos.
 
 </details>
 
-**6. ¿Qué datos van primero?**
+**6. ¿Cómo aíslas un fallo?**
 
 <details><summary>Respuesta</summary>
 
-Los que más daño harían si fueran falsos, en especial salud, reputación y dinero, y los más frágiles.
+Copias la palabra a un documento vacío, miras los puntos de código y cambias una sola cosa cada vez.
 
 </details>
 
-**7. ¿Qué se hace con un matiz añadido al corregir?**
+**7. ¿Por qué no usar imágenes para texto multilingüe en un EPUB?**
 
 <details><summary>Respuesta</summary>
 
-Entra en la hoja como afirmación nueva y se verifica igual.
+Se pierden búsqueda, ampliación, reflujo y accesibilidad.
 
 </details>
 
-**8. ¿Basta que la fuente exista?**
+**8. ¿Qué indica el idioma marcado?**
 
 <details><summary>Respuesta</summary>
 
-No. Debe ser adecuada, vigente, no retractada y decir exactamente lo que se afirma.
+Reglas de mayúsculas, partición, pronunciación y, a veces, forma de los glifos.
 
 </details>
 
@@ -393,71 +384,82 @@ No. Debe ser adecuada, vigente, no retractada y decir exactamente lo que se afir
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Alucinación | hallucination | Afirmación sin respaldo presentada como cierta. |
-| Verificación de datos | fact-checking | Comprobación sistemática de afirmaciones antes o después de publicar. |
-| Infidelidad al material | unfaithfulness | Añadido o cambio respecto del documento entregado. |
-| Atribución falsa | misattribution | Frase o hecho asignado a quien no corresponde. |
-| Retractación | retraction | Retirada formal de una publicación por fallos graves. |
-| Asociación | correlation | Variación conjunta que no demuestra causa. |
-| Origen del dato | primary source of a claim | Quien pudo saberlo primero y el lugar donde lo dijo. |
-| Fe de errores | erratum | Corrección publicada de un error. |
+| Carácter | character | Unidad abstracta de texto. |
+| Punto de código | code point | Número asignado por Unicode a un carácter. |
+| Codificación | character encoding | Regla para representar caracteres en bytes. |
+| Glifo | glyph | Dibujo concreto de un carácter. |
+| Fuente | font | Conjunto de glifos y reglas. |
+| Marca combinante | combining mark | Carácter que se superpone a otro. |
+| Normalización | normalization | Unificación de secuencias equivalentes. |
+| Incrustación | embedding | Inclusión de la fuente en el archivo. |
+| Etiqueta de idioma | language tag | Código que declara la lengua de un texto. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `hoja-verificacion.md`: una hoja de verificación de veinte datos generados con IA, con fuente y veredicto.
+La evidencia es una prueba de un archivo con caracteres de seis idiomas, fuentes verificadas y fallos corregidos.
 
 Lista de verificación:
 
-- Veinte filas con una afirmación cada una.
-- Prioridad asignada antes de verificar.
-- Cada «confirmado» tiene fuente abierta y localización.
-- Los veredictos siguen las definiciones.
-- El texto final refleja los veredictos.
-- Lo pendiente está marcado y fuera del texto.
+- Seis idiomas con casos difíciles, incluidas mayúsculas y signos.
+- Archivo en UTF-8 comprobado en dos programas.
+- Fuentes con cobertura y licencia anotadas.
+- Idiomas marcados.
+- Exportaciones revisadas en destino.
+- Registro de cada fallo con causa y corrección.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Extracción | Solo datos visibles | Incluye causas y primicias | Detecta presupuestos en la redacción |
-| Fuentes | Repeticiones sin origen | Fuentes identificadas | Rastreo hasta el origen y evaluación |
-| Consecuencia | Tabla sin cambios | Texto corregido | Además prevé cómo recibir y corregir errores |
+| Cobertura | No se prueban casos difíciles | Seis idiomas revisados | Incluye normalización e invisibles |
+| Diagnóstico | Ensayo y error | Causa por capa | Método de aislamiento documentado |
+| Entrega | Sin licencias | Fuentes y exportación verificadas | Probado en dispositivos y catálogo |
 
 ## Límites
 
-Verificar reduce errores y no los elimina. Las fuentes fiables se equivocan y el conocimiento cambia; un libro lleva fecha. En salud, derecho o seguridad, la comprobación de datos no sustituye la revisión de una persona competente.
+La clase no enseña diseño de fuentes ni las reglas completas de cada escritura; las de derecha a izquierda y CJK tienen clases propias. No sustituye la revisión de una persona nativa: una fuente puede mostrar todos los glifos y el texto seguir mal escrito. Los nombres de funciones y menús cambian entre programas y versiones.
 
-La frecuencia de las invenciones varía según producto, tema, lengua y momento; no des por buena ninguna cifra general sin ver cómo se midió. Las convenciones de citación y los niveles de prueba cambian entre géneros.
+Sobre inteligencia artificial: puede generar texto de prueba con errores o caracteres mezclados; verifica y no la uses como fuente de cómo se escribe. Sobre derechos: las fuentes tienen licencias; respétalas. Sobre accesibilidad: declara idiomas y usa texto real para que lectores de pantalla funcionen. Sobre ética: escribir bien los nombres es parte del respeto a las personas.
 
-Sobre accesibilidad, entrega la hoja en un formato de tabla legible con lector de pantalla y no codifiques el veredicto solo con colores. Sobre derechos, cita con brevedad y procedencia.
+### ¿Basta con una fuente que «tenga todo»?
 
-### ¿Y en ficción?
+No existe una que cubra con igual calidad cada escritura. Comprueba siempre los casos concretos.
 
-Un personaje puede mentir o equivocarse. Lo que el narrador presenta como hecho del mundo real (un horario, un método, un lugar) conviene comprobarlo, porque el lector lo tomará como cierto.
+### ¿Puedo convertir el texto a curvas para que nunca falle?
 
-### ¿Basta una sola fuente?
+En una cubierta puede ser una solución puntual, con la fuente licenciada para ello, porque el texto queda como dibujo. En el interior no: se pierden la búsqueda, la corrección y la accesibilidad, y el archivo se vuelve pesado. Además, convertir no corrige un carácter equivocado; solo lo fija.
 
-Depende de cuál y de qué. Para lo que un organismo publica sobre sus propias normas, su documento puede bastar. Para un hecho discutido o que afecte a alguien, busca confirmación independiente.
+### ¿Debo declarar el idioma también en el impreso?
+
+Sí. Aunque el lector no vea el atributo, el programa de maquetación lo usa para partir palabras, aplicar mayúsculas y elegir formas; además suele pasar al PDF y ayuda a los lectores de pantalla.
+
+### ¿Qué hago si el autor entrega un archivo con caracteres raros?
+
+Pide el original más temprano posible y, si es posible, que te lo exporte en UTF-8. No adivines qué quería escribir: compara con su versión y confirma los nombres uno por uno.
+
+### ¿Por qué el mismo archivo se ve distinto en el móvil?
+
+El dispositivo puede usar otra fuente o motor de texto. Prueba en destino.
 
 ## Fuentes
 
-- Craig Silverman (ed.), *Verification Handbook*. Qué respalda: métodos de verificación y rastreo de origen (sugerida, no consultada en esta versión).
-- Brooke Borel, *The Chicago Guide to Fact-Checking*. Qué respalda: la organización de la verificación en libros y revistas (sugerida, no consultada en esta versión).
-- Crossref, documentación de la interfaz REST API. Qué respalda: la consulta de metadatos de publicaciones y de actualizaciones posteriores, incluidos registros de Retraction Watch (oficial, consultada el 2026-12-26).
-- Ziwei Ji y otros, «Survey of Hallucination in Natural Language Generation», *ACM Computing Surveys*, 2023. Qué respalda: la descripción y clasificación de las afirmaciones sin respaldo (sugerida, no consultada en esta versión).
-- NIST, página oficial del *AI Risk Management Framework*. Qué respalda: la fiabilidad como asunto de gestión de riesgos (oficial, consultada el 2026-12-26).
+- Consorcio Unicode, *The Unicode Standard*, versión 18.0. Qué respalda: la asignación de puntos de código y la versión más reciente. https://www.unicode.org/versions/Unicode18.0.0/ (oficial, consultada el 2026-12-26).
+- Consorcio Unicode, *Unicode Standard Annex #15, Unicode Normalization Forms*. Qué respalda: las formas NFC y NFD (sugerida, no consultada en esta versión).
+- IETF, BCP 47, *Tags for Identifying Languages*. Qué respalda: las etiquetas de idioma (sugerida, no consultada en esta versión).
+- W3C, materiales de internacionalización sobre declaración de idioma y codificación. Qué respalda: el uso de UTF-8 y del atributo de idioma en documentos web (sugerida, no consultada en esta versión).
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: criterios de combinación y composición tipográfica (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-La base documental está en Investigación con IA y en el bloque de Investigación y documentación. El oficio se prolonga en Periodismo y en Artículos, ensayo y no ficción, donde la edición incluye verificación. La idea de priorizar por riesgo reaparece en Auditoría de obra asistida.
+Esta clase se apoya en el bloque de Tipografía, diseño y producción física y en Digital publishing, EPUB y accesibilidad. Los idiomas marcados reaparecen en Escrituras de derecha a izquierda (RTL), en Escrituras CJK y en Idiomas con alfabetos no latinos.
 
-El siguiente paso es Traducción + revisión humana. Allí la fuente es un texto en otra lengua que tienes delante, y aun así una salida fluida puede decir lo contrario de lo que decía el original.
+El siguiente paso es Escrituras de derecha a izquierda (RTL). Allí los caracteres correctos no bastan: también importa el orden en que se muestran y de qué lado se abre el libro.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.08](../../32/08/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.10 →](../../32/10/README.md)**
+**[← Clase 32.08](../../32/08/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.10 →](../../32/10/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

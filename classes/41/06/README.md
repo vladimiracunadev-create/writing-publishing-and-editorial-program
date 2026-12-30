@@ -1,381 +1,376 @@
 <div align="center">
 
-# 📗 Clase 41.06 — Incunables y primeros impresores
+# 📗 Clase 41.06 — Relaciones con medios y reseñistas
 
-**Bloque 41 · Historia del libro y de la edición · clase 6 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 6 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.05](../../41/05/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.07 →](../../41/07/README.md)**
+**[← Clase 41.05](../../41/05/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.07 →](../../41/07/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En Gutenberg y la imprenta de tipos móviles aprendiste cómo se componía e imprimía una página y calculaste desde cuántos ejemplares compensaba hacerlo. Ahora miras los resultados: los libros que salieron de las prensas europeas durante sus primeras décadas y las personas que arriesgaron dinero en ellos.
+Traes de Dossier de prensa y nota de prensa los materiales verificados y el ángulo del libro. De Público objetivo y posicionamiento, los comparables y la descripción de tu lector, que ahora te servirán para buscar a quien le habla a ese lector. De Periodismo, la comprensión de que quien informa o critica tiene su propio criterio, sus plazos y su responsabilidad ante su público.
 
-Esos libros se llaman **incunables**. Por convención, son los impresos en Europa con tipos móviles antes del 1 de enero de 1501. La palabra viene del latín *incunabula*, «pañales» o «cuna», y alude a la infancia de la imprenta. La fecha de corte es una decisión de bibliógrafos posteriores: un libro impreso en diciembre de 1500 no se diferencia en nada esencial de uno de enero de 1501.
+El caso es inventado. Víctor Salas ha publicado con una editorial pequeña *Cuaderno del faro apagado*, una novela breve sobre el último encargado de un faro que se niega a abandonar la casa. La responsable de comunicación, Noor, tiene en una hoja cuatrocientas direcciones copiadas de directorios: deportes, economía, moda, cultura. Ha preparado un mensaje que empieza con «Estimado/a comunicador/a» y lleva el PDF completo adjunto. Antes de pulsar enviar te pide una opinión.
 
-El caso que nos acompañará es inventado. Josefina Lagos estudia edición y quiere escribir sobre un «bestseller del siglo quince». Encuentra en línea un ejemplar digitalizado, no ve portada, no entiende las abreviaturas y concluye que el archivo está incompleto. Su tutora le sugiere leer las últimas páginas. Allí está, en pocas líneas, casi todo lo que buscaba.
-
-Vas a producir `analisis-incunable.md`: el análisis de un incunable consultado en línea, con impresor, lugar, formato y rasgos heredados del manuscrito.
+Vas a producir `lista-medios.csv`, con veinte contactos y el criterio de afinidad de cada uno; `mensaje-modelo.md`, con un primer contacto personalizado; y `registro-seguimiento.csv`, donde quedará cada intercambio.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir qué es un incunable y explicar por qué la fecha de corte es convencional.
-2. Localizar en un impreso temprano los datos de identificación donde no hay portada.
-3. Reconocer rasgos heredados del manuscrito y explicar a qué expectativa responden.
-4. Describir los distintos papeles de impresor, editor, financiador y librero, y cómo se combinaban.
-5. Analizar por qué imprimir era un negocio arriesgado, con un razonamiento de flujo de dinero.
-6. Describir un ejemplar distinguiendo lo que es propio de la edición de lo que se añadió a esa copia.
+1. Construir una lista corta de medios y personas afines a partir de lo que publican.
+2. Escribir un primer contacto breve, personal y con una petición clara.
+3. Hacer un seguimiento proporcionado y reconocer cuándo dejar de escribir.
+4. Ofrecer ejemplares y entrevistas sin condicionar la opinión de quien reseña.
+5. Distinguir cobertura editorial, publicidad declarada y reseña pagada encubierta.
+6. Registrar los contactos con respeto por sus datos y responder con criterio a una reseña negativa.
 
 ## Por qué importa
 
-El negocio que ves nacer en el siglo quince tiene la forma que conoces: alguien adelanta dinero para fabricar una cantidad de ejemplares que quizá se vendan. Las respuestas que se probaron entonces, encargos pagados por adelantado, socios que reparten el riesgo, catálogos de oferta, privilegios, especialización en un tipo de lector, siguen vivas con otros nombres.
+Un libro del que habla alguien en quien el lector confía llega con una recomendación que ningún anuncio da. Pero esa confianza pertenece a quien habla y depende de que hable libremente. La relación con medios consiste en facilitarle el trabajo y aceptar su decisión.
 
-Además, aprender a describir un incunable te obliga a separar el texto, la edición y el ejemplar. Esa distinción la usarás al hablar con un distribuidor, al registrar un ISBN, al anunciar una reimpresión o al comprar un libro antiguo.
+El error más extendido es tratar la atención como un problema de volumen: si de cien contestan dos, de mil contestarán veinte. No funciona así. El mensaje genérico se reconoce, se borra o se marca como correo no deseado, y perjudica los siguientes envíos, incluso los que sí eran pertinentes.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Identificación | Colofón, incipit y marcas en lugar de portada | Sin ella no sabes qué tienes delante |
-| Herencia | El impreso imita lo que el comprador reconoce | Explica cómo se introduce una novedad |
-| Riesgo | Gasto antes de la venta y cobro lento | Muchos talleres duraron poco |
-| Oficios | Impresor, editor, financiador y librero | El reparto de tareas define responsabilidades |
-| Mercado | Demanda religiosa, universitaria, jurídica y popular | Decide qué se imprime |
-| Ejemplar | Cada copia acumula su propia historia | Evita atribuir a la edición lo de un solo libro |
+| Afinidad | Se comprueba en lo ya publicado | Predice mejor que el tamaño |
+| Personalización | Explica por qué a esa persona | Distingue de un envío masivo |
+| Petición clara | Una pregunta fácil de contestar | Reduce el costo de responder |
+| Seguimiento | Un recordatorio útil | Cubre olvidos sin acosar |
+| Independencia | No se compra ni se exige opinión | Sostiene el valor de la reseña |
+| Registro | Se anota lo mínimo necesario | Permite aprender y respetar |
 
 ## La idea, paso a paso
 
-### Texto, edición y ejemplar
+### Quién puede hablar de un libro
 
-Antes de abrir un incunable, fija tres palabras. El **texto** es la obra: lo que dice. La **edición** es el conjunto de ejemplares impresos a partir de una misma composición tipográfica. El **ejemplar** es el objeto concreto que está en un estante.
+Bajo la palabra «medios» hay figuras distintas. La prensa cultural publica reseñas y entrevistas con criterios de redacción. La radio y los pódcast buscan conversación. La crítica especializada juzga desde un campo. Los blogs y cuentas de lectores recomiendan desde el gusto personal. Las revistas de asociaciones o de oficio llegan a un grupo concreto. Los boletines de bibliotecas y librerías orientan a sus usuarios.
 
-Cuando una biblioteca digitaliza un incunable, digitaliza un ejemplar. Las iniciales pintadas, las notas en los márgenes, las hojas que faltan o la encuadernación son de ese ejemplar. El nombre del impresor, la disposición de las páginas y los tipos son de la edición. Confundirlos lleva a escribir que «esta edición tiene miniaturas azules» cuando las tiene una sola copia.
+Cada figura decide de una manera. A una redacción le interesa la actualidad y el interés de su público. A un pódcast, que la persona invitada sepa conversar. A quien reseña en un blog, que el libro sea de los que disfruta. Un mismo envío no sirve para todos, porque no están haciendo el mismo trabajo.
 
-### Cuántos fueron
+Los creadores de contenido en plataformas de video e imagen tienen una clase propia más adelante. Los principios de esta valen para ellos.
 
-El catálogo internacional de referencia es el **Incunabula Short Title Catalogue**, mantenido en torno a la British Library y disponible a través del consorcio de bibliotecas europeas de investigación. Registra del orden de treinta mil ediciones. El número exacto cambia con los hallazgos y las correcciones, así que cítalo como orden de magnitud y con fecha.
+### Afinidad antes que tamaño
 
-De muchas ediciones se conservan pocos ejemplares, y de algunas ninguno conocido: sabemos que existieron por anuncios o referencias, o no sabemos nada. Las piezas pequeñas y muy usadas, como hojas sueltas, cartillas escolares o calendarios, son las que más se han perdido. Recuerda el sesgo de supervivencia: lo que un estante conserva privilegia los volúmenes grandes que alguien guardó.
+La **afinidad** es la probabilidad razonable de que alguien quiera ocuparse de un libro así, para un público que coincida con tu lector. No se deduce del nombre de la sección. Se comprueba leyendo o escuchando: ¿ha tratado en los últimos meses libros de este género, de este tema, de editoriales de este tamaño?, ¿qué tono tiene?, ¿acepta propuestas y cómo?
 
-### Un libro sin portada
+![Cuatro cuadrantes que cruzan afinidad alta o baja con alcance grande o pequeño para decidir el orden de los contactos](../../../assets/diagramas/clases/41-06-2.svg)
 
-La portada, con título, autor, editor y fecha reunidos al principio, se generalizó poco a poco. En un manuscrito, la obra solía comenzar directamente con una fórmula del tipo «aquí empieza el libro de tal sobre tal cosa», llamada **incipit**, y terminar con otra, el **explicit**. Los primeros impresos siguieron esa costumbre.
+La matriz ordena por afinidad primero y por alcance después. Su valor está en que hace visible la tentación del cuadrante inferior derecho: mucho público que no tiene motivo para interesarse. Deja de ser útil cuando la afinidad es una conjetura; en ese caso, antes de colocar el contacto, investiga más.
 
-Los datos de producción se ponían, si se ponían, al final, en el **colofón**: nombre del impresor, ciudad, fecha, a veces quién corrigió o financió la obra y alguna alabanza de la nueva técnica o de la exactitud del texto. Muchos incunables no dicen nada de esto, y los catálogos los atribuyen a un taller comparando tipos, papel y otros indicios.
+Para el faro de Víctor, son candidatos una sección que reseña narrativa breve de sellos independientes, un programa de radio costero que habla de oficios, una bitácora de lectores de novelas sobre soledad y mar, una revista de patrimonio marítimo y la librería local con boletín. No lo son la redacción de deportes ni una revista de inversión.
 
-A fines de siglo se hizo frecuente la **marca del impresor**, un emblema grabado que identificaba el taller, como un antecedente del logotipo de un sello. Y aparecieron portadas sencillas, en parte porque una primera hoja en blanco protegía el texto y resultaba útil rotularla para reconocer el libro en el almacén.
+### De dónde sale una lista honrada
 
-**Ejemplo.** Josefina busca el título al comienzo y no lo encuentra. Al final hay unas líneas en latín abreviado con un nombre de persona, una ciudad y un año en números romanos. No era un archivo incompleto: era el orden habitual de entonces.
+Busca quién reseñó tus comparables. Revisa las secciones y los créditos de los artículos. Pregunta en librerías y bibliotecas. Mira las indicaciones que muchos medios y reseñistas publican sobre cómo recibir propuestas. Anota el nombre de la persona, no solo el buzón.
 
-**Contraejemplo.** No des por bueno cualquier dato de un colofón. Algunos se copiaron de ediciones anteriores, algunos fechan según calendarios que comienzan el año en otro día y algunas impresiones piratas imitaron marcas ajenas. El catálogo suele avisar.
+Usa direcciones que se hayan facilitado para ese fin profesional. No compres listas ni extraigas direcciones de forma automática: además de ineficaz, puede incumplir normas de protección de datos o de comunicaciones comerciales. Las obligaciones dependen de la ley aplicable y esto no es asesoría legal. En el registro anota solo lo necesario: nombre profesional, medio, canal, por qué entra en la lista, qué se envió y qué contestó. Evita comentarios sobre la vida personal o juicios que no querrías que esa persona leyera. Si pide que no le escribas más, cúmplelo y anótalo para no repetirlo.
 
-### Rasgos heredados del manuscrito
+Veinte contactos investigados son un buen ejercicio. No es un número mágico: un libro muy especializado puede tener ocho que merezcan la pena.
 
-Un comprador del siglo quince sabía cómo era un buen libro: el que había visto copiado a mano. Los impresores ofrecieron algo que se ajustara a esa expectativa.
+### El primer contacto
 
-Las **letras** reproducían escrituras manuscritas: góticas de distintos grados de formalidad para libros litúrgicos, jurídicos o en lengua vernácula, y letras redondas inspiradas en la escritura humanística para los clásicos en Italia. Se mantenían **abreviaturas** y letras unidas. Se dejaban **huecos para las iniciales**, a veces con una letrita guía en el centro para que el rubricador supiera cuál pintar. Se añadían a mano los **calderones**, signos de párrafo, y los subrayados en rojo. Algunos ejemplares se iluminaron como manuscritos de lujo. Y la disposición en dos columnas, con amplios márgenes, repetía la de muchos códices.
+Un mensaje que se contesta suele tener cuatro partes y menos de ciento cincuenta palabras. **Por qué tú**: una referencia precisa a algo que la persona hizo. **Qué es el libro**: una o dos frases, con el ángulo que a ella le toca. **Qué ofreces y qué pides**: ejemplar, fragmento, entrevista; una pregunta que se conteste con sí o no. **Cómo continuar**: datos, plazo si lo hay, firma.
 
-![Comparación de cómo se identifican, decoran y presentan un manuscrito, un impreso anterior a 1501 y un impreso ya asentado](../../../assets/diagramas/clases/41-06-1.svg)
+La referencia debe ser verdadera. Fingir que se ha leído un artículo mirando solo el título se descubre enseguida. Tampoco hace falta halagar: «me encanta tu maravilloso trabajo» es otra forma de genérico. Basta con señalar la relación: «reseñaste en marzo una novela sobre un guardagujas; esta trata también del último en su oficio».
 
-La comparación coloca tres momentos. Se ve que el incunable no está a medio camino por torpeza: responde a la vez a lo que la prensa hacía bien y a lo que el lector esperaba. Sostiene la conclusión de que una tecnología nueva suele presentarse con la apariencia de la anterior. Deja de valer si se entiende como tres estantes separados: hay manuscritos con portada, incunables que ya la tienen y libros posteriores que dejan color para añadir a mano. La frontera es gradual.
+El asunto dice de qué va: «Propuesta de reseña: novela breve sobre el último farero». No finjas conversación previa ni urgencia.
 
-### Lo que la imprenta fue cambiando
+No adjuntes el libro completo sin permiso. Pregunta en qué formato lo prefiere. Enviar un archivo pesado a quien no lo pidió ocupa espacio, activa filtros y deja el texto circulando sin control.
 
-A lo largo de esas décadas aparecen soluciones propias. Las **signaturas** impresas, letras y números al pie de ciertas hojas, indican al encuadernador el orden de los cuadernos; los manuscritos ya usaban recursos parecidos, escritos a mano y a menudo recortados después. La **foliación** y, más tarde, la paginación impresas facilitan la cita. Las **tablas** e índices se vuelven más útiles porque todos los ejemplares de la edición reparten igual el texto. Las ilustraciones en **xilografía** se imprimen junto a los tipos, en la misma pasada.
+### Probar el mensaje antes de enviarlo
 
-La Crónica de Núremberg, publicada en 1493 en el taller de Anton Koberger, en latín y en alemán, con un gran número de grabados procedentes del taller de Michael Wolgemut y Wilhelm Pleydenwurff, muestra hasta dónde llegó la integración de texto e imagen. Se conservan contratos y bocetos relacionados con su preparación, que permiten ver un proyecto editorial planificado, con financiadores y acuerdos.
+Envíate el correo a ti mismo y ábrelo en el teléfono. Mira cuánto del asunto se ve, si la primera línea dice algo o se gasta en saludos, y si los enlaces se pulsan sin ampliar la pantalla. Después léelo imaginando que no conoces la editorial: ¿sabrías qué es el libro, por qué te lo mandan y qué tienes que hacer? Si alguna de las tres respuestas exige conocer algo que no está escrito, añádelo o quita lo que estorba. Revisa también la firma: nombre, función, editorial y una forma de contacto bastan; las imágenes pesadas y las citas inspiradoras debajo del nombre no ayudan a nadie y a veces hacen que el mensaje acabe en la carpeta de correo no deseado.
 
-### Los formatos
+Comprueba por último los nombres propios. Un apellido mal escrito o el nombre de otra persona, restos de una plantilla copiada, anulan de golpe todo el trabajo de personalización. Si usas una plantilla, marca en color las partes que deben cambiar y no envíes mientras quede alguna marcada.
 
-El **formato** bibliográfico indica cuántas veces se pliega el pliego. En **folio** se dobla una vez y da dos hojas; en **cuarto**, dos veces y da cuatro; en **octavo**, tres veces y da ocho. El tamaño final depende además del tamaño del pliego original, así que dos libros en cuarto pueden medir distinto.
+### El ejemplar y sus condiciones
 
-El folio predominaba en obras grandes de teología, derecho o consulta; el cuarto y el octavo, en textos más manejables. La elección combina costo de papel, uso previsto y prestigio. Cuando anotes el formato de tu ejemplar, toma el dato del catálogo y añade las medidas si constan.
+Cuando alguien acepta, envía pronto y como pidió. Incluye una nota con fecha de salida, datos, contacto y, si hay embargo, la fecha. Indica si es una prueba sin corregir.
 
-### Quién hacía qué
+El ejemplar no compra nada. No pidas una reseña positiva, no pidas ver el texto antes de publicar, no pidas cambiar una opinión. Puedes pedir que respete una fecha y que avise si publica, sabiendo que es una petición. Quien reseña puede no terminar el libro, no escribir o escribir en contra.
 
-Las palabras de hoy no encajan del todo. El **impresor** tenía la prensa y los tipos. La función de **editor**, quien decide qué publicar y arriesga el dinero, la podía asumir el mismo impresor, un comerciante, un librero, una institución religiosa, una universidad o un autor. El **librero** vendía, a veces importaba y a veces encargaba. El **corrector** preparaba el texto, con frecuencia un estudioso. Alrededor trabajaban fundidores de tipos, grabadores, papeleros y encuadernadores.
+Recibir un producto gratis es, en algunos marcos, una relación que conviene o debe declararse. La guía de la Comisión Federal de Comercio de Estados Unidos sobre endosos lo indica para su ámbito. Pregunta o recuerda con naturalidad que mencionen que el ejemplar fue enviado por la editorial, y respeta las normas aplicables donde estés.
 
-Anton Koberger es un buen ejemplo de integración: imprimió, editó y distribuyó a gran escala con una red de agentes. Muchos otros talleres eran pequeños, itinerantes y dependientes de un encargo tras otro.
+### Cobertura, publicidad y engaño
 
-### El dinero y el riesgo
+![Comparación entre enviar un ejemplar sin condiciones, pagar un contenido declarado como publicidad y pagar una reseña encubierta](../../../assets/diagramas/clases/41-06-3.svg)
 
-Ya conoces el costo fijo. Ahora añade el **tiempo**. El impresor paga papel, salarios y metal durante semanas o meses; vende después, en muchas ciudades, a través de intermediarios que liquidan tarde. El papel solía ser uno de los gastos más pesados de una edición.
+La comparación separa tres cosas que a veces se mezclan en una misma oferta. En la primera no hay precio por opinar. En la segunda hay precio por un espacio y el público lo sabe. En la tercera hay precio y se oculta. La frontera entre la segunda y la tercera es la declaración visible. El límite del esquema: hay casos intermedios, como honorarios por el tiempo de conducir un club o afiliaciones que dan comisión por venta; también ahí hay una relación que debe hacerse saber.
 
-![Ciclo económico de una edición temprana desde conseguir capital hasta cobrar las ventas y volver a invertir en otra obra](../../../assets/diagramas/clases/41-06-2.svg)
+Si un medio te responde «publicamos la reseña con una colaboración», pregunta qué se paga exactamente, cómo se identificará para el lector y si la opinión es libre. Si la respuesta es que parecerá una reseña normal y será favorable, di que no.
 
-El ciclo muestra que el peligro no está solo en vender poco, sino en vender despacio. Se ve que si el último paso se retrasa, el primero de la obra siguiente no puede empezar. Sostiene la conclusión de que un taller podía quebrar con los almacenes llenos de libros correctos. Deja de valer para los trabajos por encargo pagados con anticipos, como indulgencias, formularios o libros litúrgicos pedidos por una diócesis, que reducían el riesgo y sostenían a muchos talleres.
+### Seguimiento sin presión
 
-Hay un testimonio elocuente. Conrad Sweynheym y Arnold Pannartz, que habían introducido la imprenta en Italia, en Subiaco y luego en Roma, dirigieron en 1472 una súplica al papa en la que explicaban que tenían acumulada una gran cantidad de volúmenes sin vender y necesitaban ayuda. Habían impreso clásicos y obras eruditas en tiradas que el mercado no absorbía, mientras otros talleres competían con los mismos autores.
+El silencio es la respuesta más común y no siempre es un no: el mensaje pudo perderse entre otros. Un **seguimiento** a los siete o diez días, como orientación y no como regla, es razonable. Que aporte algo: una fecha de presentación, un fragmento, una disponibilidad para entrevista. Que sea corto y sin reproche: nunca «no he recibido respuesta a mi anterior correo» en tono de deuda.
 
-La lección es triple. Imprimir lo que otros imprimen satura. Una obra prestigiosa no es necesariamente vendible en cantidad. Y la técnica que multiplica copias no multiplica compradores.
+Después de un seguimiento, para. Si más adelante hay una novedad verdadera y pertinente, puedes volver a escribir. Los mensajes por varios canales a la vez, o a la cuenta personal de alguien que solo publica un correo profesional, se sienten como persecución.
 
-### Cómo se protegían
+Un no es información útil. Agradece, y si la persona explica por qué, anótalo. No discutas su criterio.
 
-Frente al riesgo aparecieron varias respuestas. Los **encargos** aseguraban el cobro. Las **sociedades** repartían capital. La **especialización** permitía conocer a un público, por ejemplo juristas o escuelas. Los **anuncios impresos**, hojas con la lista de libros disponibles, servían para ofrecerlos en una ciudad a la que llegaba un agente. Y los **privilegios**, concesiones de una autoridad que reservaban a alguien el derecho de imprimir o vender algo por un tiempo, buscaban frenar la competencia. En Venecia, Juan de Spira obtuvo en 1469 un monopolio de la imprenta por cinco años, que quedó sin efecto con su muerte al año siguiente.
+### Un guion para la respuesta afirmativa
 
-El privilegio no es el derecho de autor actual: protege sobre todo una inversión y lo otorga una autoridad caso por caso. La clase Historia de los derechos de autor desarrolla esa diferencia.
+El momento en que alguien dice que sí es el que peor se prepara. Ten listo un procedimiento breve. Contesta en el día o al siguiente, confirma formato y dirección solo si hacen falta para el envío, indica cuándo saldrá el ejemplar y adjunta o enlaza los materiales que no tiene. Anota en el registro la fecha comprometida. Si se trata de una entrevista, envía una sola confirmación con día, hora, zona horaria, medio de conexión y un teléfono de respaldo, y recuérdalo a la autora la víspera.
 
-### Qué se imprimía
+Si piden algo que no tienes, como una fotografía horizontal o un dato sobre tiradas, di cuándo podrás darlo o que no puedes. Una negativa rápida permite a la otra persona resolverlo de otro modo. Y si por tu parte algo se cae, avisa antes de la fecha, no después. La fiabilidad en estos detalles es lo que una redacción recuerda al recibir tu siguiente propuesta.
 
-Una parte muy grande de la producción fue religiosa: biblias, misales, breviarios, libros de horas, sermones y manuales para confesores. Hubo mucha gramática escolar, derecho, filosofía, medicina, clásicos latinos, calendarios, pronósticos y obras de entretenimiento. El latín predominaba, y las lenguas vernáculas ocupaban una parte creciente, desigual según el país.
+También conviene preparar la respuesta a quien pregunta por cifras de ventas o por el anticipo. No estás obligado a darlas y puedes decir con naturalidad que no se comunican. Lo que no conviene es inflarlas para parecer más noticiable.
 
-En la península ibérica, el impreso más antiguo conservado que se suele reconocer es el *Sinodal de Aguilafuente*, impreso en Segovia hacia 1472 por Juan Párix: las actas de una reunión eclesiástica. Fíjate en el tipo de documento: un encargo institucional con lectores definidos. En Inglaterra, William Caxton, comerciante y traductor, instaló su prensa en 1476 y apostó en buena medida por textos en inglés.
+### Preparar la entrevista
 
-### Hojas sueltas, formularios y trabajos de encargo
+Si aceptan conversar, ayuda a la persona autora: a quién va dirigido el programa, cuánto durará, en directo o grabado, qué preguntas son probables. Ensayen tres ideas claras y una anécdota verdadera que no exponga a terceros. Facilita de antemano cómo se pronuncian nombres y el dato de dónde conseguir el libro.
 
-Si solo miras los grandes volúmenes, te formas una idea torcida de lo que hacía un taller. Buena parte del trabajo cotidiano fueron piezas pequeñas: **indulgencias** con un espacio en blanco para escribir el nombre de quien la obtenía, calendarios, avisos, disposiciones de una autoridad, cartillas para aprender a leer, hojas con una imagen y una oración. Se imprimían deprisa, se pagaban a menudo por adelantado y no exigían distribuirlas a ciudades lejanas.
+No hay derecho a aprobar la edición salvo que se haya acordado, y es raro. Lo que sí puede hacerse es corregir con cortesía un error de hecho.
 
-Desde el punto de vista económico, esas piezas eran oxígeno. Ocupaban la prensa entre dos proyectos largos, ponían dinero en la caja y conectaban al taller con clientes institucionales. Desde el punto de vista histórico, son las que peor sobrevivieron: se usaban, se pegaban en una puerta, se tiraban. Muchas se conocen porque terminaron como material de refuerzo dentro de encuadernaciones de otros libros, donde alguien las encontró siglos después.
+### Agradecer
 
-La indulgencia impresa muestra además una novedad conceptual: el **formulario**, un texto fijo con huecos para rellenar. La imprenta no solo multiplicó libros; multiplicó documentos que administran personas. Cuando hoy rellenas una plantilla, usas una descendiente de esa idea.
+Agradecer es parte del trabajo y casi nadie lo hace bien. Una línea después de la publicación, haya sido elogiosa o no, y compartir el enlace citando al autor de la reseña. No agradezcas con regalos de valor: pueden comprometer su independencia o ir contra las normas de su medio.
 
-### Las rutas del libro
+Recuerda lo que esa persona aprecia. La próxima vez, quizá con otro libro de la editorial, escribirás con fundamento. Las relaciones se construyen en años, y consisten sobre todo en no hacer perder el tiempo.
 
-Un libro en latín podía interesar a lectores dispersos por media Europa, y esa dispersión era a la vez la oportunidad y el problema. Los pliegos sin encuadernar viajaban en toneles o fardos, por río y por camino, expuestos al agua y a los retrasos. Los talleres grandes mantenían agentes o socios en otras ciudades; los pequeños dependían de mercaderes. En las ferias comerciales, con Fráncfort como punto destacado para el libro, impresores y libreros se encontraban, intercambiaban existencias y saldaban cuentas.
+### Cuando la reseña es negativa
 
-El intercambio de libros por libros era práctica habitual y tiene una lógica clara: si tienes muchas copias de una obra y yo de otra, ambos ampliamos el surtido sin mover dinero. También puede dejar a los dos cargados de títulos que nadie pide.
+Léela entera y espera antes de reaccionar. Si es una opinión, no se contesta en público para refutarla. Si contiene un error de hecho, como atribuir al libro algo que no dice, puede pedirse una corrección con datos y sin adjetivos. Si hay insultos o ataques a la persona, documenta y valora los canales de queja.
 
-Para quien hoy publica, la enseñanza es directa. Fabricar es solo una parte; hacer llegar, cobrar y devolver son el resto. Una obra especializada puede tener suficientes lectores en el mundo y muy pocos en tu ciudad.
+No pidas a amigos que respondan ni que bajen la valoración de la reseña. No amenaces. En algunos marcos, la supresión de opiniones mediante intimidación está expresamente prohibida. Y aprovecha lo que haya de cierto: una crítica concreta puede mejorar la próxima edición o el texto de venta que creó una expectativa equivocada.
 
-### El lugar del autor
+Con la autora o el autor conviene haberlo hablado antes: qué esperar, quién responde y que no habrá réplicas en caliente.
 
-En buena parte de los incunables el autor había muerto hacía siglos: clásicos, padres de la Iglesia, juristas y teólogos medievales. El impresor no tenía que acordar nada con ellos. Cuando el autor vivía, podía costear la edición, buscar un protector que la pagara y dedicársela, o entregar el texto a cambio de ejemplares. No existía un sistema general de regalías ni un derecho de autor como el actual.
+### El registro como herramienta de trabajo
 
-La **dedicatoria** a una persona poderosa cumplía funciones que hoy repartimos entre varias cosas: agradecer una ayuda, pedir otra, prestar autoridad a la obra y sugerir protección frente a críticas. Léela como documento económico además de literario.
+Una hoja con seis columnas basta al principio: contacto, razón de afinidad, fecha de envío, respuesta, próxima acción con su fecha y notas profesionales. La columna de próxima acción es la que evita los olvidos. Si está vacía, o ese contacto está cerrado o has perdido el hilo, y conviene saber cuál de las dos cosas. Revisa la hoja un día fijo de la semana durante la campaña y otra vez al terminar.
 
-Que no hubiera un sistema de derechos no significa que a los autores les diera igual lo que ocurría con sus textos. Algunos se quejaron de ediciones descuidadas o no autorizadas. La imprenta hizo visible un problema que se discutiría durante siglos: quién responde de un texto que circula en cientos de copias y quién se beneficia de él.
+Distingue los estados con palabras constantes: propuesto, aceptado, enviado, publicado, declinado, sin respuesta, no contactar. Si cada persona del equipo escribe a su manera, no podrás filtrar ni contar. Al cierre, el registro permite responder preguntas útiles: qué tipo de contacto contestó más, cuánto tardaron en publicar desde que recibieron el libro, qué materiales pidieron. Con esas respuestas ajustarás el calendario y la lista del libro siguiente. No sirven, en cambio, para calificar a las personas: que alguien no haya contestado no dice nada sobre su trabajo.
 
-### Quién compraba
+Conserva el registro mientras tenga un propósito claro y protégelo con acceso limitado. Si alguien pregunta qué datos tienes de él o pide que los borres, debes poder encontrarlos y actuar conforme a la norma aplicable.
 
-Los compradores más claros eran instituciones religiosas, universidades, juristas, médicos, maestros y estudiantes, y un público creciente de laicos acomodados y de comerciantes que leían en su lengua. Los inventarios de bienes, las listas de librería y las marcas de propiedad permiten asomarse a quién tuvo qué, siempre de forma parcial: un inventario dice que alguien poseía un libro, no que lo leyera.
+### Coordinarse para no chocar
 
-No todo comprador era lector silencioso y solitario. Un libro podía leerse en voz alta en una casa, un convento o un taller, y alcanzar así a personas que no sabían leer. Cuando estimes el público de una obra temprana, separa poseedores, lectores y oyentes.
+En una editorial pequeña varias personas hablan con el mismo mundo: quien lleva prensa, la editora, la comercial que visita librerías y la propia autora. Sin una fuente común, una periodista puede recibir dos propuestas distintas del mismo libro con una semana de diferencia, o una exclusiva prometida a otro. Acordad quién es el interlocutor de cada contacto y dejadlo escrito en la hoja. Si alguien tiene una relación previa, que sea esa persona quien escriba, con los mismos datos y el mismo calendario que el resto. Y cuando una petición llegue por un lado inesperado, como un mensaje directo a la autora, que se reenvíe al responsable el mismo día. La coordinación no necesita reuniones largas: necesita una sola hoja, una persona que la mantenga y la costumbre de anotarlo todo.
 
-### Venecia y la competencia
+Cierra la campaña con una nota breve para quien venga después: qué contactos respondieron con interés, cuáles pidieron no recibir más propuestas y qué prometiste que aún no has entregado. Esa última lista es la más importante, porque una promesa olvidada pesa sobre toda la editorial y no solo sobre el libro que la originó.
 
-A finales del siglo, Venecia fue el mayor centro impresor de Europa. Tenía capital, rutas comerciales, papel cercano, una población culta y conexiones con muchos mercados. La concentración trajo competencia intensa: talleres que copiaban ediciones ajenas, bajaban precios o apresuraban la corrección. La clase Edición renacentista y Aldo Manuzio muestra cómo alguien construyó allí una identidad que distinguía sus libros.
+### Preguntas frecuentes del primer envío
 
-### Qué precio tenía un libro impreso
+**¿Puedo escribir a la misma persona por dos libros distintos en el mismo mes?** Puedes si ambos le atañen, pero mejor en un solo mensaje que los ordene por interés. Dos correos seguidos compiten entre sí.
 
-Los impresos resultaron en general bastante más baratos que un manuscrito comparable, pero «barato» es relativo. Para un estudiante o un artesano, un volumen grande podía seguir siendo una compra seria. Además, el precio visible no era el precio final: a los pliegos había que sumar encuadernación y, si se quería, decoración. Por eso un mismo título podía tener un costo muy distinto según lo que el comprador añadiera.
+**¿Y si pide el libro alguien que no está en mi lista?** Comprueba quién es y dónde publica antes de enviar un ejemplar físico. Hay peticiones legítimas y también cuentas inventadas que buscan archivos gratis. Una comprobación breve y cortés no ofende a quien de verdad reseña.
 
-No conviertas una cifra suelta de una ciudad y un año en «el precio de un incunable». Las monedas y los salarios no se pueden comparar sin estudio. Si quieres expresar el esfuerzo que suponía, busca en una obra especializada una relación con el salario de un oficio en ese mismo lugar y momento, y cítala entera.
+### No hay garantía
 
-El precio también ayuda a entender el formato. Un texto escolar breve, en pocas hojas y sin adornos, podía venderse a muchos. Un comentario jurídico en varios volúmenes en folio apuntaba a unos pocos con recursos o a instituciones. Cada libro lleva inscrita una idea de quién iba a pagarlo.
+Puedes hacerlo todo bien y no obtener una sola reseña. Las secciones culturales tienen poco espacio y reseñan según criterios que no controlas. No prometas cobertura al autor, ni la escribas como meta. Las metas que sí dependen de ti son: contactos investigados, mensajes personalizados, materiales completos, respuestas atendidas en plazo. Lo que ocurra con ellas se mide y se aprende.
 
-### El ejemplar después de la venta
+Ten además un plan para la falta de respuesta: librerías, bibliotecas, clubes, tu propio boletín. La prensa es un camino entre varios.
 
-Un incunable se vendía muchas veces sin encuadernar, en pliegos. El comprador elegía tapas y decoración. Por eso dos ejemplares de la misma edición pueden parecer libros distintos: uno sobrio y lleno de notas de estudio, otro con letras doradas. Luego vienen siglos de propietarios, con sellos, firmas, exlibris, censuras tachadas y restauraciones.
+### Organizar el trabajo en el tiempo
 
-Esa **procedencia**, la cadena de dueños, es un campo de estudio propio. Te informa sobre la circulación y la lectura, y también sobre pérdidas y apropiaciones. En tu análisis, anótala cuando la biblioteca la describa.
+Las publicaciones con cierre largo necesitan el libro antes de que salga; los programas y medios digitales, pocas semanas o días. Agrupa los contactos por antelación y reparte los envíos. Escribir veinte mensajes personales lleva horas: cuéntalas en el presupuesto, porque investigar cada afinidad puede costar más que redactar.
 
-### Cómo examinar uno en línea
+Si no puedes atender veinte, atiende ocho bien. Un interesado que responde y no recibe el ejemplar en dos semanas recordará el descuido más que la propuesta.
 
-![Secuencia de cinco preguntas para describir un incunable consultado en línea, desde identificarlo hasta anotar lo que no se sabe](../../../assets/diagramas/clases/41-06-3.svg)
+### El recorrido completo, de un vistazo
 
-Las cinco preguntas ordenan el trabajo. Se ve que la identificación precede a la interpretación y que la última pregunta es parte del análisis, no un apéndice. Sostiene la conclusión de que puedes hacer una descripción útil sin ser especialista, si no afirmas más de lo que ves o lees en el catálogo. Deja de valer para cuestiones que exigen el objeto físico, como la estructura de los cuadernos, las filigranas en detalle o las intervenciones ocultas por la costura.
+![Secuencia de cinco pasos de una relación con medios: investigar afinidad, escribir, enviar el libro, hacer un seguimiento y agradecer](../../../assets/diagramas/clases/41-06-1.svg)
 
-Con las imágenes, cuida tres trampas. El color de la pantalla no es fiable. El tamaño no se percibe sin escala. Y un visor puede omitir guardas y encuadernación.
+El flujo muestra que escribir es solo el segundo paso y que el último ocurre haya o no resultado. Ninguna flecha lleva de «seguimiento» a «cobertura», porque esa decisión está fuera del esquema y fuera de tu control. El dibujo representa un contacto aislado; en la práctica tendrás veinte en fases distintas, y por eso el registro con fechas es lo que impide olvidar a quien ya dijo que sí.
 
-### Lo que los incunables no resuelven
+### Criterios para una lista equilibrada
 
-Estos libros tempranos permiten estudiar talleres, inversiones y gustos, pero no contestan solos preguntas sobre la sociedad entera. Que aumentara el número de ejemplares no demuestra cuánto creció la proporción de personas que leían, ni que las ideas contenidas se aceptaran. Para eso se necesitan otras fuentes: registros escolares, inventarios, cartas, testimonios. Cuando pases de «se imprimió» a «se leyó» o a «influyó», has dado dos saltos, y cada uno pide su propia prueba.
+Una lista de veinte puede ser afín y estar mal repartida. Revisa que no dependa de un solo tipo de canal. Si dieciocho son suplementos de cierre largo, un retraso de imprenta la anula entera. Si todos son cuentas pequeñas de una misma plataforma, un cambio de sus reglas te deja sin nada. Mezcla, cuando la afinidad lo permita, medios de la zona, especialistas del tema, voces de lectura general y mediadores como librerías y bibliotecas.
 
-### Qué cambia según tu papel
+Revisa también quién falta. A menudo se repiten los mismos nombres visibles y quedan fuera revistas de asociaciones, radios comunitarias o publicaciones en otras lenguas del territorio, que pueden tener lectores muy atentos. Y piensa en la accesibilidad del intercambio: hay reseñistas que leen con lector de pantalla o solo en letra grande y necesitan un archivo adecuado.
 
-Como **lector**, agradeces la portada, el número de página y el índice porque alguien tuvo que acordar que estarían allí. Como **autor**, recuerda que el colofón y la portada atribuyen responsabilidades. Como **editor**, el caso de Sweynheym y Pannartz te pide estimar demanda antes de decidir tirada. Como **librero**, reconoces que un ejemplar usado puede contener una historia que añade o quita valor. Como **catalogador**, distingues siempre edición y ejemplar.
+Añade a cada fila una columna de prioridad y otra de antelación. La primera decide el orden de tu trabajo; la segunda, el calendario de envíos. No son lo mismo: un contacto de prioridad media y cierre largo debe salir antes que uno prioritario que publica en dos días.
 
-### La corrección antes de que existiera el departamento
+### Qué vale la pena ofrecer
 
-Muchos colofones presumen de un texto cuidadosamente enmendado, y a veces nombran al estudioso que lo revisó. Era un argumento de venta: entre dos ediciones del mismo autor, la que prometía menos errores podía preferirse. La promesa no siempre se cumplía. Preparar un clásico exigía elegir un manuscrito de partida, y a menudo se tomó el que había a mano, sin comparar. Una vez impreso, ese texto se copiaba en la edición siguiente, y la comodidad de partir de un impreso dio larga vida a lecturas dudosas.
+El ejemplar no es lo único. Puedes ofrecer una conversación sobre el asunto del libro, datos verificados que la autora reunió, una visita al lugar que describe, un fragmento para adelanto o fotografías con permiso. La oferta buena es la que ayuda a esa persona a hacer su trabajo y no solo el tuyo. Para una sección local, la autora como fuente sobre un oficio desaparecido puede interesar más que una reseña.
 
-Aquí se cruzan dos cosas que ya sabes. El cotejo de testigos, que viste con los copistas, se vuelve una tarea editorial pagada o ahorrada según el presupuesto. Y el error, al imprimirse, gana autoridad: parece fijo y por eso correcto. Cuando hoy reutilizas un archivo anterior para una nueva edición, haces lo mismo que aquellos talleres. La pregunta que conviene hacer es de dónde salió ese archivo y contra qué se comprobó.
+El límite: no ofrezcas lo que no puedes entregar. Si la autora no quiere entrevistas en directo, no las prometas. Si el fragmento requiere permiso de un ilustrador, consíguelo antes. Y no ofrezcas viajes, obsequios o favores que pongan a la otra persona en deuda; muchos medios tienen normas internas que se lo impiden.
 
-Para remediar lo que se detectaba tarde se usaron la corrección a mano en cada ejemplar, los trocitos de papel pegados sobre una palabra y la **fe de erratas** al final del volumen. Si ves alguna de estas intervenciones en tu ejemplar, anótala: es una huella directa del trabajo de taller.
+### Segundo seguimiento, novedades y silencio
+
+A veces ocurre algo después de haber dejado de escribir: un premio, una fecha que vuelve el tema actual, una presentación en la ciudad de esa persona. Puedes escribir de nuevo si la novedad es real y le atañe, y conviene reconocerlo con sencillez: «te escribí en mayo; ahora hay una razón nueva». Lo que no vale es inventar la novedad para repetir la petición, ni reenviar el mensaje antiguo con un asunto nuevo.
+
+Cuando alguien aceptó el libro y no publica, el margen de insistencia es aún menor. Una pregunta amable sobre si llegó bien el envío, pasado un tiempo prudente, es suficiente. Recibir un ejemplar no crea una deuda. Si tu presupuesto no soporta ejemplares que no producen reseña, envía menos y elige mejor; no conviertas la cortesía en una factura moral.
+
+### Trabajar con la autora
+
+Muchos autores quieren saber cada respuesta y otros prefieren no enterarse. Acuerda qué se le comunica y cuándo. Pregunta a qué medios tiene relación previa, para no escribir dos veces desde dos lados, y qué temas no quiere tratar. Pídele que no envíe por su cuenta mensajes masivos ni responda a críticas sin conversarlo.
+
+Si la autora escribe ella misma, como sucede al autopublicar, las reglas no cambian y la dificultad aumenta, porque el silencio se vive como rechazo personal. Ayuda separar tareas en el tiempo: un día para investigar, otro para escribir y un momento fijo para revisar respuestas, en lugar de mirar el buzón a cada hora. Y conviene que otra persona lea las críticas duras primero, si es posible.
+
+### Lo que la relación no puede arreglar
+
+Los contactos no convierten en noticia un libro sin ángulo ni hacen que guste lo que no gusta. Tampoco compensan una ficha sin ejemplares disponibles: si una entrevista se emite y el libro no puede pedirse, la atención se pierde. Antes de la primera propuesta comprueba que hay fecha firme, distribución o venta directa funcionando y una página donde informarse. La coordinación con la cadena de suministro es parte de la comunicación, aunque la hagan personas distintas.
+
+### Cómo leer un medio en media hora
+
+Investigar la afinidad asusta cuando se imagina como un estudio. En la práctica basta un método corto. Abre las últimas diez piezas de la sección o de la cuenta. Anota qué géneros aparecen, de qué editoriales, con qué extensión y si la persona escribe en primera persona o desde una redacción. Busca si trató algo parecido a tu libro y cómo lo valoró. Lee la página donde explica qué recibe: muchas dicen que no aceptan autopublicados, que solo quieren papel o que cierran la recepción en ciertos meses. Respeta esas condiciones aunque creas que tu libro es la excepción.
+
+Con eso puedes escribir una frase de afinidad concreta. Si al terminar no se te ocurre ninguna, el contacto no entra, por prestigioso que sea. Anota la fecha de tu revisión, porque las personas cambian de sección, los programas desaparecen y los blogs se abandonan: una lista de hace dos años está llena de direcciones que ya no responden.
+
+### Cuando la afinidad es personal
+
+En comunidades pequeñas, quien reseña puede conocer al autor o a la editora. No es necesariamente un problema, pero el lector debe poder saberlo. Si una amiga del autor quiere escribir sobre el libro en un periódico, que lo diga, y que su editor decida. No pidas favores que la persona no pueda rechazar sin incomodidad, ni a subordinados, alumnos o proveedores que dependan de ti.
 
 ## Ejemplo guiado
 
-### Caso 1: el ejemplar de Josefina
+Personajes, medios y mensajes son ficticios.
 
-El libro descrito aquí es ficticio; sirve para mostrar el método. Lo llamaremos *Compendio de agricultura*, de un impresor inventado.
+### Antes
 
-**Paso 1, identificar.** La ficha imaginaria indica biblioteca, signatura y edición de 1497 en octavo.
+Asunto: «¡¡NOVEDAD IMPERDIBLE!!». Texto: «Estimado/a comunicador/a: nos complace presentar una obra maestra que sin duda querrá reseñar. Adjuntamos el libro completo. Quedamos a la espera de su publicación». Enviado a cuatrocientas direcciones en copia oculta.
 
-**Paso 2, buscar los datos en el objeto.** La primera página empieza: «Aquí comienza el compendio de las labores del campo». No hay portada. La última dice:
+### Paso 1: recortar la lista
 
-> «Acábase el presente libro, enmendado con diligencia, en la ciudad de Villaclara, por Hernando Ruiz, impresor, a diez días de marzo de mil cuatrocientos noventa y siete».
+Noor aplica dos preguntas a cada dirección: ¿ha tratado algo parecido en el último año?, ¿puede su público ser mi lector? Sobreviven treinta y una. Investiga a fondo y se queda con veinte, con una razón escrita para cada una.
 
-**Paso 3, herencias.** Letra gótica con abreviaturas; hueco de tres líneas para la inicial, con la letra guía visible; calderones pintados en rojo.
+| Contacto (ficticio) | Razón de afinidad | Qué pedirle | Antelación |
+| --- | --- | --- | --- |
+| Sección de narrativa de una revista digital | Reseñó dos novelas breves de oficios | Reseña | Cuatro semanas |
+| Programa de radio costero | Serie sobre oficios del mar | Entrevista | Dos semanas |
+| Bitácora de una lectora | Etiqueta propia de novelas de soledad | Lectura, si le apetece | Seis semanas |
+| Boletín de la asociación de faros | Público interesado en patrimonio | Nota breve | Un mes |
 
-**Paso 4, soluciones propias.** Signaturas impresas al pie; tabla de capítulos con referencia a las hojas; dos grabados de aperos.
+### Paso 2: el mensaje
 
-**Paso 5, propio del ejemplar.** Una nota manuscrita sobre la siembra y un sello de una biblioteca conventual.
+Asunto: «Novela breve sobre el último farero: ¿te interesa leerla?».
 
-**Paso 6, límites.** La ficha no da la tirada ni el precio. Josefina no puede llamar «bestseller» a la obra. Sí puede comprobar en el catálogo cuántas ediciones registra del mismo texto, que es un indicio de demanda.
+«Hola, Irene: en tu reseña de febrero sobre la novela del guardagujas decías que te interesan los oficios contados desde dentro de la casa. Víctor Salas publica el 6 de junio *Cuaderno del faro apagado*, sobre el último encargado de un faro que se niega a dejar la vivienda. Son ciento cuarenta páginas. ¿Quieres un ejemplar en papel o en digital? Si no es para ti, no hace falta que expliques nada. Gracias, Noor».
 
-**Antes y después.** Su primera nota decía «archivo incompleto, sin datos». La segunda tiene identificación, cuatro observaciones heredadas o nuevas, dos del ejemplar y dos preguntas abiertas.
+### Paso 3: respuestas y seguimiento
 
-### Caso 2: decidir una tirada en un taller
+Seis contestan en una semana: cuatro sí, dos no. A los nueve días se envía un único recordatorio a los catorce restantes con la fecha de la presentación; dos más piden ejemplar. Doce no responden nunca y se dejan.
 
-Escenario y cifras inventados. Un impresor puede producir 300 o 900 copias de un manual. Preparar la edición cuesta 500 unidades; cada copia, 1. Vende a 4 y estima colocar unas 100 copias al año.
+### Paso 4: una oferta dudosa
 
-**Paso 1.** Con 300 copias gasta 800; con 900, 1400.
+Una cuenta responde: «Por una tarifa publico reseña de cinco estrellas». Noor contesta que la editorial no paga opiniones y que, si ofrecen publicidad identificada, puede enviar condiciones. No hay respuesta.
 
-**Paso 2.** Recupera 800 al vender 200 copias, en dos años; recupera 1400 al vender 350, en tres años y medio.
+### Paso 5: balance
 
-**Paso 3.** El costo por copia baja de unas 2,7 a unas 1,6, pero la tirada grande tarda nueve años en agotarse, si la demanda se mantiene y nadie publica otra edición.
+Se publican dos reseñas, una con reparos sobre el final, y hay una entrevista de radio. Noor agradece las tres, comparte la crítica con reparos igual que la otra y anota que la asociación de faros pidió fotografías: el dossier siguiente las incluirá. No sabe cuántas ventas produjo cada aparición y no lo afirma.
 
-**Paso 4.** Elige 300 y, si se agotan, vuelve a componer.
+### Segundo caso breve: un ensayo técnico
 
-**Comentario.** El menor costo unitario es una tentación cuando no se mira el tiempo. El mismo razonamiento vale para una editorial pequeña de hoy.
+El caso es ficticio. Hugo Aranda publica un ensayo sobre la conservación de fotografías familiares. Su editora propone enviarlo a las secciones de cultura de los grandes diarios. Al revisar quién trató libros parecidos aparecen otros destinos: una revista de archiveros, el boletín de una red de bibliotecas, un programa de radio sobre memoria local y dos cuentas que enseñan a ordenar documentos en casa.
+
+El mensaje a la revista de archiveros dice qué procedimientos describe el libro y pide que alguien del oficio valore si interesa a sus socios. El de la radio propone una conversación práctica sobre qué hacer con una caja de fotos húmedas, con la advertencia de que no sustituye a un restaurador. La revista responde que las reseñas salen con seis meses de plazo; se anota y se envía igualmente, porque un libro así se seguirá vendiendo. Un diario contesta tres semanas tarde pidiendo imágenes para un reportaje sobre archivos domésticos, y las autorizaciones ya estaban en el dossier.
+
+La enseñanza: la prensa general no era imposible, pero llegó por un camino que no era una reseña, y la preparación permitió aprovecharlo. La afinidad orienta el primer esfuerzo y no clausura sorpresas.
 
 ## Práctica
 
-### Taller: análisis de un incunable en línea
+**Materiales:** dossier y nota, ficha de público, cuatro comparables, una hoja de cálculo. **Tiempo orientativo:** cuatro horas.
 
-**Materiales.** Acceso a una colección digitalizada de una biblioteca patrimonial, el catálogo de incunables, una hoja de cálculo o cuaderno. Varias bibliotecas nacionales y universitarias ofrecen ejemplares; elige uno cuya ficha identifique la edición.
+1. **Rastreo (90 minutos).** Busca quién habló de tus comparables y reúne candidatos.
+2. **Afinidad (45 minutos).** Aplica el método de las diez piezas a los más prometedores y completa veinte filas.
+3. **Priorización (20 minutos).** Coloca en la matriz y ordena por antelación.
+4. **Mensaje (30 minutos).** Redacta el modelo y tres personalizaciones reales.
+5. **Lectura en frío (15 minutos).** Otra persona los lee como destinatario y dice si contestaría.
+6. **Registro y protocolo (20 minutos).** Diseña las columnas, la regla de seguimiento y qué harás ante una negativa.
 
-**Tiempo.** Unos 100 minutos.
-
-1. **Elección (15 min).** Selecciona un ejemplar y copia biblioteca, signatura, enlace y fecha de consulta.
-2. **Identificación (20 min).** Busca colofón, incipit y marca. Contrasta con el catálogo.
-3. **Descripción (25 min).** Anota formato, columnas, líneas, letra, ilustraciones.
-4. **Herencias (20 min).** Señala al menos cuatro rasgos que vengan del manuscrito, con la imagen donde se ven.
-5. **Ejemplar (10 min).** Separa decoración manual, notas y sellos.
-6. **Límites (10 min).** Escribe tres preguntas que el visor no responde.
-
-**Entregables.** `analisis-incunable.md` con la descripción y `capturas/` solo si las condiciones de uso de la biblioteca lo permiten; en caso contrario, indica los folios.
-
-### Ampliación
-
-Compara el ejemplar con un manuscrito de la misma obra o del mismo género y describe la mancha de página de ambos, es decir, el aspecto del conjunto de texto y blancos visto a distancia. Anota en dos columnas qué se parece y qué difiere: número de columnas, proporción de los márgenes, forma de marcar los comienzos, presencia de color y ayudas para encontrar un pasaje. Termina con una frase sobre cuál de las diferencias se debe a la técnica y cuál podría deberse simplemente a dos casas o dos fechas distintas. Si no puedes decidirlo, escríbelo así: una comparación de dos objetos no basta para generalizar sobre miles.
+**Entregables:** `lista-medios.csv`, `mensaje-modelo.md` y `registro-seguimiento.csv`. No envíes nada como parte de la práctica si el libro no existe o no tienes autorización.
 
 ## Ejercicios
 
-### 1. Edición o ejemplar
+**1. Afinidad o fama.** Entre un suplemento muy leído que no reseña poesía y una revista pequeña que sí, ¿a quién escribes primero tu poemario?
+*Criterio:* justificas con público y antecedentes, y dices qué comprobarías. *Solución:* a la revista; al suplemento solo si hay un motivo concreto y alguien que lo trate.
 
-Clasifica: tipo de letra, sello de propietario, orden de capítulos, inicial dorada, ciudad del colofón, hoja arrancada.
+**2. Mensaje.** Reduce a menos de ciento veinte palabras un correo tuyo de trescientas.
+*Criterio:* conserva razón personal, libro, petición y salida fácil.
 
-**Criterio de aceptación:** cada una justificada. **Solución comentada:** edición para letra, orden y ciudad; ejemplar para sello, hoja arrancada y la inicial si es pintada.
+**3. Seguimiento.** Redacta el recordatorio para una productora de radio.
+*Criterio:* aporta algo nuevo, no reprocha y es el último.
 
-### 2. Lee un colofón
+**4. Condiciones.** Alguien dice: «Te envío la reseña antes para que la apruebes». ¿Qué respondes?
+*Criterio:* declinas aprobar la opinión, ofreces verificar datos si lo desea. *Pista:* distingue hechos de juicios.
 
-Redacta un colofón ficticio y entrégalo a otra persona para que extraiga quién, dónde, cuándo y qué promete.
+**5. Reseña dura.** Una crítica afirma que el libro «copia» a otro autor. ¿Qué haces?
+*Criterio:* distingues opinión sobre influencia de acusación concreta, reúnes hechos, pides corrección o asesoramiento si procede y evitas la réplica pública en caliente.
 
-**Criterio:** los cuatro datos se recuperan. **Pista:** incluye una alabanza para que se vea que también era publicidad.
-
-### 3. Flujo de caja
-
-Con cifras inventadas, dibuja mes a mes los pagos y cobros de una edición y señala el punto de mayor deuda.
-
-**Criterio:** el máximo se identifica y se propone una medida. **Pista:** un anticipo de un encargante cambia la curva.
-
-### 4. Herencia digital
-
-Nombra tres rasgos de un libro electrónico actual que imiten al impreso y di a qué expectativa responden.
-
-**Criterio:** cada uno con una función y un costo. **Solución posible:** paginación simulada, portada en imagen, animación de pasar hoja.
-
-### 5. Atribución prudente
-
-Un impreso no tiene colofón y el catálogo lo asigna a un taller por sus tipos. Escribe cómo lo dirías.
-
-**Criterio:** la frase indica que es atribución y su fundamento. **Pista:** usa «atribuido a» y «según».
-
-### 6. Superventas sin cifras de venta
-
-Propón dos indicios que sugieran que una obra tuvo demanda y la debilidad de cada uno.
-
-**Criterio:** indicios observables. **Solución comentada:** muchas ediciones, aunque no sabes si se agotaron; ejemplares muy usados, aunque pueden deberse a un solo dueño.
+**6. Datos.** Encuentras en tu hoja la anotación «es antipático y se acaba de divorciar». ¿Qué haces?
+*Criterio:* la borras, explicas por qué y fijas qué campos se permiten.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Buscar portada y dar el libro por incompleto | Se proyecta el impreso actual | Revisa incipit, colofón y ficha |
-| Atribuir a la edición la decoración de una copia | No se separa ejemplar de edición | Anota qué es manual y propio |
-| Creer que la imprenta fue un éxito seguro | Se juzga por el resultado final | Estudia quiebras, deudas y existencias sin vender |
-| Llamar editor actual al impresor | Los oficios se combinaban de otro modo | Describe quién financió, imprimió y vendió |
-| Tratar el privilegio como derecho de autor | Se confunden protecciones | Di quién lo concedía, a quién y para qué |
-| Aceptar sin más la fecha del colofón | Calendarios, copias y errores | Contrasta con el catálogo |
-| Llamar superventas a una obra sin datos | Se busca un titular | Presenta indicios y su límite |
+| Cientos de envíos sin respuesta | Lista sin afinidad | Recorta e investiga |
+| Mensaje intercambiable | No hay razón personal | Cita algo concreto y verdadero |
+| Varios recordatorios | Se confunde silencio con olvido | Uno y parar |
+| Se pide «una buena reseña» | Se cree que el ejemplar obliga | Ofrece sin condiciones |
+| Se paga sin declarar | Prisa por tener opiniones | Solo publicidad identificada |
+| Se discute una crítica | Herida personal | Protocolo acordado y espera |
+| Se olvida enviar lo prometido | Sin registro | Fecha y responsable por fila |
 
-El error de fondo es leer la historia desde su final: como la imprenta se impuso, se supone que cada impresor prosperó. La realidad fue la de muchos intentos, algunos brillantes y muchos breves. Cuando describas una innovación, pregunta también por quienes la adoptaron y perdieron.
-
-El segundo es la confusión entre edición y ejemplar, que produce afirmaciones falsas con apariencia de precisión. Una regla sencilla ayuda: si algo pudo hacerse con la mano después de imprimir, asúmelo propio del ejemplar hasta que se demuestre lo contrario.
+El más grave es comprar opiniones o fabricarlas: engaña a los lectores, puede sancionarse y destruye la relación con quien sí trabaja con independencia. El segundo es el envío masivo, porque cierra puertas que luego cuesta reabrir.
 
 ## Autoevaluación
 
-Intenta contestar cada pregunta en voz alta o por escrito antes de abrir la respuesta. Si fallas una, vuelve al apartado correspondiente de la explicación y añade a tu análisis la distinción que te faltaba.
-
-**1. ¿Qué es un incunable y por qué el límite de 1501 es convencional?**
+**1. ¿Cómo compruebas la afinidad?**
 
 <details><summary>Respuesta</summary>
 
-Un impreso europeo con tipos móviles anterior a 1501. El límite lo fijaron bibliógrafos posteriores; no marca un cambio técnico brusco.
+Leyendo o escuchando lo que la persona publicó recientemente, sus condiciones de recepción y a quién se dirige.
 
 </details>
 
-**2. ¿Dónde buscarías impresor y fecha si no hay portada?**
+**2. ¿Qué partes tiene un primer contacto?**
 
 <details><summary>Respuesta</summary>
 
-En el colofón, al final; después en la marca del impresor y en el catálogo, que puede atribuir el taller por sus tipos.
+Por qué a esa persona, qué es el libro, qué se ofrece y pide, y cómo continuar.
 
 </details>
 
-**3. ¿Por qué se dejaban huecos para las iniciales?**
+**3. ¿Cuántos seguimientos?**
 
 <details><summary>Respuesta</summary>
 
-Para que un rubricador o iluminador las pintara, siguiendo lo que el comprador esperaba de un buen libro y sin complicar la impresión en color.
+Uno suele bastar, tras un plazo prudente y con algo útil. Más adelante, solo si hay una novedad verdadera.
 
 </details>
 
-**4. ¿Por qué un taller podía quebrar teniendo libros en el almacén?**
+**4. ¿Qué puedes pedir a cambio de un ejemplar?**
 
 <details><summary>Respuesta</summary>
 
-Porque había pagado antes y cobraba lentamente; las existencias inmovilizaban el capital necesario para seguir.
+Nada sobre la opinión. Se puede pedir respetar una fecha y que declare el envío.
 
 </details>
 
-**5. ¿Qué muestra la súplica de Sweynheym y Pannartz?**
+**5. ¿Cuándo un pago es publicidad y cuándo engaño?**
 
 <details><summary>Respuesta</summary>
 
-Que la sobreproducción y la competencia dejaban obras sin vender aun en los primeros años y con textos prestigiosos.
+Es publicidad si se identifica claramente como pagada. Es engaño si se presenta como opinión independiente.
 
 </details>
 
-**6. ¿Qué es un privilegio de impresión?**
+**6. ¿Qué datos anotas en el registro?**
 
 <details><summary>Respuesta</summary>
 
-Una concesión de una autoridad que reservaba por un tiempo el derecho de imprimir o vender algo. Protege una inversión y no equivale al derecho de autor.
+Los profesionales necesarios: nombre, medio, canal, razón, envíos, respuestas y peticiones de no contacto.
 
 </details>
 
-**7. ¿Qué no puede decirte un visor en línea?**
+**7. ¿Qué meta puedes comprometer?**
 
 <details><summary>Respuesta</summary>
 
-Entre otras cosas, la estructura física de los cuadernos, el tamaño real sin escala, detalles del papel y partes que no se fotografiaron.
-
-</details>
-
-**8. ¿Cómo sostendrías que un texto fue muy demandado?**
-
-<details><summary>Respuesta</summary>
-
-Con varios indicios, como reediciones en poco tiempo y en varias ciudades, declarando que no equivalen a cifras de venta.
+Las acciones propias y su calidad. La cobertura depende de terceros.
 
 </details>
 
@@ -383,72 +378,61 @@ Con varios indicios, como reediciones en poco tiempo y en varias ciudades, decla
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Incunable | incunabulum | Libro impreso en Europa antes de 1501. |
-| Incipit | incipit | Primeras palabras con que comienza un texto. |
-| Colofón | colophon | Nota final con datos de producción. |
-| Marca de impresor | printer's device | Emblema que identifica un taller. |
-| Signatura de cuaderno | signature | Marca al pie para ordenar los cuadernos. |
-| Formato | bibliographical format | Número de pliegues del pliego: folio, cuarto, octavo. |
-| Privilegio | privilege | Concesión exclusiva otorgada por una autoridad. |
-| Procedencia | provenance | Historia de los propietarios de un ejemplar. |
-| Rubricador | rubricator | Persona que añadía letras y signos en color. |
+| Reseñista | reviewer | Persona que valora libros para un público |
+| Propuesta | pitch | Mensaje que ofrece un tema o libro a un medio |
+| Seguimiento | follow-up | Recordatorio posterior al primer contacto |
+| Ejemplar de cortesía | review copy | Libro enviado sin cargo para su posible reseña |
+| Publicidad nativa | native advertising | Contenido pagado con forma parecida al editorial, que debe identificarse |
+| Embargo | embargo | Acuerdo de no publicar antes de una fecha |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-incunable.md`: el análisis de un incunable consultado en línea con datos de impresor, lugar, formato y rasgos heredados del manuscrito.
+El artefacto es la lista de veinte contactos con criterio, el mensaje modelo y el registro.
 
 Lista de verificación:
 
-- Ejemplar identificado con biblioteca, signatura, enlace y fecha de consulta.
-- Impresor, lugar y fecha, indicando si constan en el libro o son atribución.
-- Formato y disposición de página.
-- Al menos cuatro rasgos heredados con su localización.
-- Separación entre rasgos de edición y de ejemplar.
-- Preguntas abiertas declaradas.
-- Uso de inteligencia artificial anotado.
+- Veinte filas con razón de afinidad comprobable y fecha de revisión.
+- Canal de contacto publicado para uso profesional.
+- Mensaje de menos de ciento cincuenta palabras con tres personalizaciones.
+- Regla de seguimiento escrita.
+- Política sobre ejemplares, pagos y declaraciones.
+- Protocolo ante reseña negativa.
+- Registro sin datos innecesarios.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Identificación | Sin referencia | Referencia completa | Contrasta objeto y catálogo y explica diferencias |
-| Análisis | Lista de rasgos | Rasgos con localización | Explica la expectativa o el problema de cada uno |
-| Cautela | Afirma sin base | Marca atribuciones | Declara qué exigiría ver el objeto |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Lista copiada, mensaje genérico, sin registro |
+| Suficiente | Contactos justificados, mensaje personal y seguimiento definido |
+| Sólido | Además prioriza por antelación y afinidad, documenta permisos y aprende de las respuestas |
 
 ## Límites
 
-No aprenderás a catalogar un incunable con las normas profesionales ni a identificar tipografías antiguas. El panorama es europeo; la impresión en Asia en esos mismos años siguió caminos propios. El cálculo de tiradas es un modelo simplificado.
+La clase no enseña relaciones públicas de gran escala ni gestión de crisis. Las costumbres de contacto difieren entre países, idiomas y géneros: en literatura académica, por ejemplo, las reseñas siguen circuitos de revistas con plazos muy largos. Las normas sobre comunicaciones comerciales, datos y publicidad dependen de la ley aplicable; esto no es asesoría legal.
 
-Las convenciones de descripción difieren entre catálogos, incluidos el modo de indicar hojas sin numerar y el de datar. Sobre la inteligencia artificial: puede inventar signaturas, impresores o ejemplares; verifica cada referencia en la institución y declara el uso. Sobre derechos: aunque la obra sea antigua, la reutilización de sus imágenes puede estar sujeta a condiciones de la biblioteca; depende de esas condiciones y de la ley aplicable, y esto no es asesoría legal. Sobre accesibilidad: describe en texto lo que tus capturas muestran.
+Quien reseña sin cobrar hace un trabajo que merece respeto. No presiones a personas que leen por afición como si fueran un servicio. Considera la accesibilidad de lo que envías: un archivo que no funciona con lector de pantalla excluye a algunos reseñistas.
 
-### ¿Un incunable es siempre muy valioso?
-
-No hay regla. El valor económico depende de la obra, la edición, el estado, la procedencia y la demanda. Esta clase no trata la tasación.
-
-### ¿Tengo que leer latín?
-
-Ayuda, pero no es imprescindible para una descripción básica. Apóyate en la ficha del catálogo para los datos y declara qué no pudiste leer.
+Si usas inteligencia artificial para personalizar mensajes, comprueba cada referencia: puede inventar artículos que la persona nunca escribió. Declara su uso y no introduzcas tu lista de contactos en herramientas sin revisar sus condiciones.
 
 ## Fuentes
 
-- Incunabula Short Title Catalogue, consorcio CERL y British Library. Qué respalda: el registro de ediciones anteriores a 1501 (sugerida, no consultada en esta versión).
-- Konrad Haebler, *Introducción al estudio de los incunables*. Qué respalda: las características y la descripción de los primeros impresos (sugerida, no consultada en esta versión).
-- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: el comercio y la financiación de los primeros talleres (sugerida, no consultada en esta versión).
-- Julián Martín Abad, *Los primeros tiempos de la imprenta en España*. Qué respalda: los talleres peninsulares y el *Sinodal de Aguilafuente* (sugerida, no consultada en esta versión).
-- Adrian Wilson, *The Making of the Nuremberg Chronicle*. Qué respalda: la preparación de la Crónica de Núremberg (sugerida, no consultada en esta versión).
-- Catálogo de la biblioteca que conserve el ejemplar elegido. Qué respalda: la identificación y descripción de tu análisis (sugerida, no consultada en esta versión).
+- Federal Trade Commission, guía de preguntas frecuentes sobre endosos, https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking. Qué respalda: la revelación de relaciones materiales, incluidos productos recibidos sin costo, en ese marco. Estado: (oficial, consultada el 2026-12-26).
+- Federal Trade Commission, preguntas y respuestas sobre la norma de reseñas y testimonios, https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers. Qué respalda: la prohibición de incentivos condicionados a un sentido y de la supresión de opiniones mediante intimidación. Estado: (oficial, consultada el 2026-12-26).
+- Scott M. Cutlip, Allen H. Center y Glen M. Broom, *Effective Public Relations*, Pearson. Qué respalda: nociones generales de relación con medios. Estado: (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: un ejemplo de marco para conservar datos de contacto. Estado: (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Los dilemas de capital que viste reaparecen en La editorial como empresa. La distinción entre edición y ejemplar te servirá en Metadatos, identificadores y descubribilidad. Los privilegios se retoman en Historia de los derechos de autor, y la descripción de ejemplares en Historia de las bibliotecas.
+Continúa Dossier de prensa y nota de prensa y se completa con Booktubers, bookstagram y booktok, Reseñas y prelectores (ARC) y Ética del marketing: reseñas falsas y manipulación.
 
-El siguiente paso es Edición renacentista y Aldo Manuzio. En un mercado lleno de talleres que imprimían lo mismo, alguien hizo de la selección, la corrección, la letra y el formato una identidad reconocible. Conserva tu análisis: te servirá para comparar un libro grande de consulta con uno pensado para llevar consigo.
+Los contactos con medios tienen plazos que deben encajar con el resto. En Lanzamiento: calendario y plan reunirás todas las acciones alrededor de una fecha, con responsables, presupuesto y metas.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.05](../../41/05/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.07 →](../../41/07/README.md)**
+**[← Clase 41.05](../../41/05/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.07 →](../../41/07/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

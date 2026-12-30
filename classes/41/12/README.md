@@ -1,325 +1,401 @@
 <div align="center">
 
-# 📗 Clase 41.12 — Edición moderna: colecciones y bolsillo
+# 📗 Clase 41.12 — Newsletter y marketing de correo
 
-**Bloque 41 · Historia del libro y de la edición · clase 12 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 12 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.11](../../41/11/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.13 →](../../41/13/README.md)**
+**[← Clase 41.11](../../41/11/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.13 →](../../41/13/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En la clase Industrialización del libro viste que la máquina hizo posible imprimir mucho y barato. Cuando fabricar deja de ser el cuello de botella, aparece otro: ¿cómo consigue un libro que alguien lo encuentre, lo reconozca y confíe en él? Una de las respuestas más duraderas de la edición moderna es la **colección**: un conjunto de libros que una casa presenta como parte de algo común, con un formato, un diseño y un criterio compartidos.
+Traes de Redes sociales para libros la distinción entre canales propios y alquilados, y la costumbre de preparar con antelación. De Sinopsis, solapas y textos de venta, el hábito de verificar lo que afirmas. De clases anteriores, el permiso explícito para recoger contactos en actos. No necesitas haber usado nunca un programa de envíos.
 
-También vienes de la clase Edición renacentista y Aldo Manuzio, donde apareció un formato pequeño para clásicos que ya apuntaba a la idea de serie. Aquí verás cómo esa idea se vuelve sistema.
+El caso es inventado. Cecilia Romo escribe novelas policiales ambientadas en ciudades de provincia. Tiene una hoja con trescientas direcciones: compañeros de un antiguo trabajo, personas que le escribieron una vez, asistentes a una feria que dejaron una tarjeta y contactos copiados de correos colectivos. Quiere enviarles mañana el anuncio de su libro. Las cifras son del ejemplo.
 
-El caso que nos acompañará es inventado. Rosa Albornoz dirige una librería de barrio y quiere lanzar, con un impresor amigo, una pequeña serie de cuentos de autoras de su región. Tiene cuatro textos y la intención de llamarlos «Colección Orilla». El impresor le propone ponerles la misma cubierta de color y darlo por hecho. Rosa sospecha que una cubierta igual no basta, pero no sabe decir qué falta. Al terminar la clase vas a poder decírselo, y lo harás analizando antes colecciones que existieron.
-
-Tu producto se llamará `analisis-coleccion.md`: un análisis de una colección histórica con su criterio de selección, su diseño y el público al que apuntaba, separando lo que puedes documentar de lo que solo infieres.
+Vas a producir `boletin.md`, con el diseño del formulario de alta, el texto de confirmación y bienvenida, un calendario de envíos y tres números redactados.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir colección editorial y distinguirla de una serie de autor, un género o una etiqueta comercial.
-2. Explicar qué problemas económicos y de lectura resuelve una colección, y cuáles crea.
-3. Describir el papel de quien dirige una colección y las decisiones que toma.
-4. Analizar un diseño de colección como un sistema de constantes y variables.
-5. Evaluar si el criterio de una colección es real aplicando pruebas concretas.
-6. Situar algunas colecciones históricas sin atribuirles efectos que no puedes documentar.
+1. Explicar qué aporta un boletín frente a una red y qué obligaciones crea.
+2. Diseñar un alta con consentimiento claro, confirmación y baja sencilla.
+3. Escribir una bienvenida y tres envíos que cumplan lo prometido.
+4. Fijar una frecuencia sostenible y un calendario.
+5. Reconocer qué condiciones técnicas afectan a que el correo llegue.
+6. Interpretar aperturas, clics y bajas conociendo sus límites.
 
 ## Por qué importa
 
-Cuando entras en una librería y reconoces de lejos el lomo de una serie que te gustó, la colección está haciendo un trabajo por ti: te ahorra parte del esfuerzo de decidir. Cuando una editorial anuncia «una nueva colección de ensayo», está prometiendo algo que tendrá que cumplir con cada título. Y cuando tú prepares un proyecto, propio o ajeno, te preguntarán en qué colección encaja, que es otra manera de preguntar para quién es y junto a qué quieres que se lea.
+Un **boletín** llega a personas que lo pidieron, a un buzón que consultan, sin depender de que un sistema de recomendación decida mostrarlo. La lista, si está bien obtenida y cuidada, acompaña a un autor de un libro a otro y de una plataforma a otra.
 
-Hay además una razón histórica. Gran parte de los lectores de los siglos XIX y XX formó su biblioteca a través de colecciones: clásicos baratos, novelas en series numeradas, manuales de divulgación. El orden en que leyeron, las traducciones que conocieron y los autores que consideraron «importantes» dependieron en parte de quién decidía qué entraba en cada serie.
+Esa ventaja se pierde si la lista se llena sin permiso. Escribir a quien no lo pidió genera quejas, daña la entrega de todos los envíos posteriores y puede incumplir la ley. Y trata a las personas como direcciones.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Formato común | Repetir medidas y materiales reduce costos y decisiones | Permite precios sostenidos y producción ordenada |
-| Diseño reconocible | Constantes visuales identifican la serie | El lector transfiere confianza de un título a otro |
-| Criterio de selección | Alguien admite y rechaza con razones | Sin él, la colección es solo una cubierta |
-| Numeración y catálogo | Cada tomo remite a los demás | Invita a completar y sostiene el fondo |
-| Dirección de colección | Una persona o equipo responde del conjunto | Da coherencia en el tiempo |
+| Consentimiento | La persona pide recibirlo | Base legal y de confianza |
+| Confirmación | Un clic desde su buzón | Evita direcciones ajenas o erróneas |
+| Promesa | Se dice qué y cada cuánto | Reduce bajas y quejas |
+| Entrega | Autenticación y reputación | Sin llegar no hay lectura |
+| Baja | Fácil e inmediata | Derecho y señal de respeto |
+| Métricas | Señales imperfectas | Evita conclusiones falsas |
 
 ## La idea, paso a paso
 
-### Qué es una colección y qué no lo es
+### Qué es y qué no es
 
-Una **colección editorial** es un conjunto abierto o cerrado de libros que una casa publica bajo un nombre y unas reglas comunes. Las reglas suelen cubrir tres cosas: qué textos entran, cómo se ven y a quién se dirigen. «Abierta» significa que puede crecer sin un número final previsto; «cerrada», que se anuncia con un plan limitado, como una serie de doce volúmenes sobre la historia de una región.
+Un boletín es un mensaje periódico enviado a una lista de personas suscritas. No es un correo personal a muchos en copia, que expone direcciones y no permite gestionar bajas. No es publicidad enviada a direcciones compradas. Y no es un diario íntimo que se manda cuando apetece, si prometiste otra cosa.
 
-Conviene separar la colección de tres cosas que se le parecen. Una **saga** o serie de autor reúne libros unidos por la historia o los personajes: la continuidad está en la obra. Un **género** es una familia de textos con convenciones compartidas, que cualquier editorial puede publicar. Un **sello** es una marca editorial que puede contener muchas colecciones distintas. La colección es una decisión de la casa sobre cómo agrupar y presentar libros que, muchas veces, no se escribieron pensando unos en otros.
+Frente a la red, tiene menos alcance espontáneo, porque nadie se tropieza con él, y más estabilidad. Puedes cambiar de proveedor y llevarte la lista, si conservas los registros de permiso.
 
-**Contraejemplo.** Tres novelas policiales del mismo autor con cubiertas iguales forman una serie de autor bien presentada, pero no necesariamente una colección. Si mañana la casa suma una novela policial de otra autora porque cumple el mismo criterio, con el mismo diseño y bajo el mismo nombre, entonces sí empieza a funcionar como colección.
+### Permiso: la base de todo
 
-**Límite.** Las palabras se usan con libertad: hay editoriales que llaman «serie» a lo que aquí llamamos colección, y catálogos donde «colección» nombra una simple categoría administrativa. No discutas por la etiqueta; examina las reglas.
+El **consentimiento** es una autorización libre, informada y clara para un fin concreto. En el Reglamento General de Protección de Datos de la Unión Europea es una de las bases posibles para tratar datos, con requisitos propios; otras leyes de comunicaciones comerciales y de datos, en otros países, fijan los suyos. Depende de la ley aplicable y esto no es asesoría legal.
 
-### Antecedentes: la serie barata antes de la edición moderna
+Como práctica prudente: la casilla no viene marcada; el texto dice quién escribe y para qué; apuntarse al boletín no es condición para comprar ni para asistir a un acto; y se puede demostrar cuándo y cómo se dio. Haber escrito una vez, dejado una tarjeta o figurar en un correo colectivo no es pedir un boletín.
 
-La colección no nace de golpe. Desde los primeros siglos de la imprenta hubo formatos repetidos y familias de libros. El caso de las ediciones en octavo de Aldo Manuzio es uno: clásicos en un tamaño manejable y con una presentación coherente. En Francia, desde el siglo XVII, circularon los libritos populares que hoy se agrupan bajo el nombre de **Bibliothèque bleue**, por las cubiertas de papel azulado que a menudo los envolvían: relatos, almanaques, textos devotos y prácticos, baratos y vendidos también por buhoneros.
+¿Qué hace Cecilia con sus trescientas direcciones? No importarlas. Puede escribir individualmente a quienes tengan con ella una relación real, contarles que abre un boletín y enlazar el formulario, sin añadir a nadie que no se apunte. Antes debe comprobar si incluso ese mensaje es admisible donde está. A quienes no tienen relación, nada.
 
-Aquí hay que ser prudente. Esos libritos compartían apariencia y circuito, pero no está claro que respondieran a un criterio de selección como el de una colección moderna; el nombre se usa sobre todo como categoría de los historiadores. Te sirven como antecedente de dos rasgos, precio bajo y aspecto reconocible, no como prueba de que ya existiera todo lo demás.
+### El formulario
 
-### El siglo XIX: la biblioteca en tomos iguales
+Pide lo mínimo: la dirección, y el nombre solo si vas a usarlo. Junto al botón, en palabras corrientes: «Recibirás un correo al mes con adelantos, lecturas recomendadas y avisos de publicaciones de Cecilia Romo. Puedes darte de baja en cada envío». Enlaza el aviso de privacidad, que explica responsable, finalidad, proveedor, conservación y derechos, según lo que la norma exija.
 
-Con la industrialización, varias casas vieron que una serie barata y uniforme podía ofrecer «una biblioteca» a quien no podía reunirla de otro modo. En Leipzig, la casa Tauchnitz publicó durante décadas una colección de autores británicos y estadounidenses en inglés destinada al continente europeo, en formato pequeño. También en Leipzig, la editorial Reclam inició en 1867 la **Universal-Bibliothek**, cuadernos numerados, sobrios y muy económicos, con clásicos y textos de estudio; la serie sigue existiendo, muy transformada.
+No escondas otras finalidades. Si quieres además pasar datos a la editorial, pide permiso aparte.
 
-Fíjate en lo que resolvían. La numeración permitía pedir un título por su número, algo práctico para libreros y lectores. El formato único simplificaba la producción y el almacenamiento. El precio bajo y estable convertía la compra en una decisión pequeña. Y el fondo acumulado hacía que un lector entrara por un título escolar y pudiera encontrar otros cincuenta a su alcance.
+### Confirmación
 
-Había también una condición jurídica que conviene nombrar: publicar clásicos cuya protección había vencido abarata, porque no hay que pagar derechos por el texto. Las reglas sobre plazos variaban entre países y épocas, así que no des por hecho que una obra estaba libre en todas partes. Lo verás en Historia de los derechos de autor.
+En el alta con **doble confirmación**, la persona recibe un mensaje y pulsa un enlace antes de quedar en la lista. Evita que alguien apunte una dirección ajena, reduce errores de tecleo y deja prueba. Algunas normas o proveedores la piden o la recomiendan; aun donde no es obligatoria, es una buena costumbre. Pierdes a quien no confirma: es un coste aceptable.
 
-### El siglo XX: clásicos, bolsillo y prestigio
+![Secuencia de cinco pasos de un alta correcta: formulario claro, confirmación, registro del permiso, bienvenida y envíos según lo prometido](../../../assets/diagramas/clases/41-12-1.svg)
 
-En 1906 la casa londinense Dent empezó **Everyman's Library**, con la ambición declarada de ofrecer un amplio repertorio de obras de referencia y literatura a precio accesible y con un aspecto cuidado, incluso ornamental. En 1912, la editorial alemana Insel inició la **Insel-Bücherei**, pequeños volúmenes en tapa dura con cubiertas de papel decorado. En Francia, la **Bibliothèque de la Pléiade**, iniciada a comienzos de los años treinta y luego incorporada a Gallimard, tomó otro camino: papel muy fino, encuadernación en piel y aparato crítico, para autores que la colección presenta como clásicos.
+El recorrido muestra que el permiso se registra antes del primer número y que la bienvenida forma parte del alta. Deja de valer como descripción si las altas se recogen en papel: ahí hay que conservar la hoja con el texto que se aceptó y enviar igualmente la confirmación.
 
-En el ámbito hispano, **Austral**, lanzada por Espasa-Calpe en Buenos Aires en 1937, puso en formato de bolsillo un catálogo amplio de clásicos y modernos, con un sistema de colores para distinguir materias. En Chile, la Editora Nacional Quimantú creó a comienzos de los años setenta colecciones de gran tirada, entre ellas **Quimantú para todos** y los **Minilibros**, una serie de bolsillo de clásicos chilenos y universales, según recoge Memoria Chilena.
+### La bienvenida
 
-Estos ejemplos muestran que «colección» no equivale a «barato». La Pléiade y Austral son colecciones, y apuntan a usos casi opuestos: una quiere ser el ejemplar que se conserva; la otra, el que se lleva en el bolsillo. Lo común es que ambas definen de antemano qué experiencia ofrecen.
+Es el mensaje más esperado, porque la persona acaba de actuar. Agradece, recuerda qué recibirá y cuándo, entrega lo prometido si ofreciste algo, y dice cómo salir. Puede incluir una pregunta: «¿Qué fue lo último que leíste con un buen detective?». Las respuestas enseñan y ayudan a la conversación.
 
-### El criterio de selección: la parte que no se ve
+Si ofreces un obsequio a cambio del alta, como un relato, que sea tuyo o con permiso, entrégalo tal como lo describiste y di con claridad que después llegarán envíos.
 
-El diseño se ve; el criterio se deduce. Un **criterio de selección** es la regla, explícita o no, por la que se admite una obra. Puede basarse en la materia (ensayo sobre ciencia), la procedencia (narrativa de una región), el estado de los derechos (obras de dominio público), el público (lectores de doce a quince años), la forma (textos breves) o el juicio de calidad de quien dirige.
+### El papel también cuenta
 
-El buen criterio tiene tres propiedades. Permite decir **no**: si todo cabe, no hay criterio. Es **comprobable** por un tercero, al menos en parte. Y **aguanta el tiempo**: el quinto título se reconoce como familia del primero. Un criterio puede cambiar, pero el cambio debe ser una decisión, no una deriva.
+Muchas altas nacen lejos de la pantalla: en una mesa de firma, al final de un libro o en el mostrador de una librería. Si recoges direcciones a mano, la hoja debe llevar impreso el mismo texto que el formulario digital, con quién escribe, qué enviará, con qué frecuencia y cómo salir. Pide letra clara y, al pasar los datos, no adivines lo que no se lee: una dirección mal transcrita puede pertenecer a otra persona. Envía la confirmación en los días siguientes, mientras recuerdan haberse apuntado, y menciona el lugar donde os conocisteis. Guarda la hoja como prueba solo el tiempo que tenga sentido según la norma aplicable y destrúyela después de forma que no pueda leerse.
 
-Piensa en Rosa. «Cuentos de autoras de la región» es un comienzo, pero deja preguntas abiertas. ¿Autoras nacidas allí o que viven allí? ¿Inéditos o también reeditados? ¿Hay un límite de extensión? ¿Entra una traducción desde una lengua originaria de la zona? Cada respuesta excluye algo. Sin respuestas, el quinto libro será «el que llegó».
+En el propio libro, imprime una dirección corta que controles y que puedas redirigir. Un libro impreso dura años y los servicios cambian: si escribes la dirección de un proveedor concreto, un día llevará a ninguna parte. Una página de tu dominio que apunte al formulario vigente resuelve el problema, y de paso permite saber cuántas personas llegan desde el libro, si lo mides e informas de ello. Comprueba esa dirección cada cierto tiempo, porque nadie te avisará de que dejó de funcionar.
 
-**Consecuencia incómoda.** Todo criterio deja fuera. Una colección de «clásicos universales» elegida desde un solo lugar puede presentar como universal lo que es una tradición particular. No es un argumento contra las colecciones, sino a favor de declarar el punto de vista.
+### Qué enviar
 
-### Quien dirige la colección
+La pregunta es qué quiere recibir quien se apuntó a tu nombre. Ideas: un adelanto con contexto; el origen de una escena; una recomendación de otro libro con razón; una noticia de publicación o acto; una respuesta a una duda de lectores. Una estructura fija ahorra trabajo: una pieza principal, una recomendación y un aviso breve.
 
-El **director o directora de colección** es la persona, a veces externa a la editorial, que responde por la coherencia del conjunto: propone títulos, lee originales, encarga prólogos o traducciones, cuida el orden de aparición y defiende la línea frente a la presión de publicar cualquier cosa vendible. En muchas casas lo hizo un escritor o un académico cuyo nombre aportaba autoridad.
+El anuncio de venta tiene su sitio, con claridad. Lo que cansa es que todo sea anuncio.
 
-Sus decisiones típicas son estas. El **ritmo**: cuántos títulos al año puede sostener la casa sin descuidar ninguno. El **orden**: empezar por obras conocidas que den visibilidad o por las que definen la personalidad de la serie. El **equilibrio**: alternar apuestas seguras y riesgos. El **aparato**: si cada volumen lleva prólogo, notas o cronología, y quién los paga. Y la **salida**: cuándo se cierra una serie que ya no cumple su función.
+### El asunto y la forma
 
-El límite de la figura es que un director fuerte puede convertir la colección en retrato de sus gustos. Por eso ayuda que existan una nota de criterio escrita y alguien que la contraste.
+El asunto dice lo que hay dentro. Sin falsas respuestas, urgencias inventadas ni nombres que no son. Un remitente reconocible y constante. Dentro, texto real, párrafos cortos, un enlace principal con palabras descriptivas, no «clic aquí». Imágenes con texto alternativo y nunca como único soporte del mensaje. Versión legible en teléfono. Pie con identidad de quien envía, forma de contacto y baja.
 
-### El diseño como sistema: constantes y variables
+### El número uno, desmontado
 
-Diseñar una colección no es diseñar una cubierta muchas veces. Es decidir qué permanece igual y qué cambia. Las **constantes** suelen ser el formato, la retícula de la cubierta, la posición del nombre de la serie, la tipografía y el lomo. Las **variables**, el título, la autoría, el color o la imagen de cada volumen.
+Para ver cómo encajan las decisiones, mira un número completo del ejemplo. **Remitente:** Cecilia Romo, desde una dirección de su dominio. **Asunto:** el de la farmacia de guardia. **Primera línea visible:** la de la ventanilla. **Cuerpo:** tres párrafos sobre el origen de la escena y uno breve del capítulo, marcado como fragmento sin corregir. **Recomendación:** una novela ajena descrita con palabras propias, sin copiar su contracubierta. **Aviso:** la fecha aproximada del libro, dicha como aproximada porque lo es. **Petición:** una sola, contestar con un lugar de la ciudad del lector, explicando que no usará esos relatos sin preguntar. **Pie:** quién envía, cómo contactar y baja.
 
-Si hay demasiadas constantes, los libros se confunden entre sí y el lector no distingue cuál ya tiene. Si hay demasiadas variables, desaparece el parentesco. Un recurso frecuente es un código de color: un tono por materia, como hicieron Penguin en sus primeros años (naranja para ficción, azul para biografía, verde para policial, según la cronología de la propia casa) y otras series. El color informa antes que la lectura del título, pero falla para quien no distingue ciertos tonos, así que conviene acompañarlo con texto o forma.
+Faltan cosas a propósito. No hay botón de compra, porque el libro todavía no está disponible. No hay seis noticias, porque competirían entre sí. No hay imágenes imprescindibles. Cada ausencia responde a la promesa del formulario y a lo que la autora puede sostener cada mes.
 
-![Cuatro capas anidadas de una colección editorial: formato común, diseño reconocible, criterio de selección y promesa al lector en el centro](../../../assets/diagramas/clases/41-12-1.svg)
+### Frecuencia y calendario
 
-La figura ordena las cuatro capas desde la más visible hasta la menos. La conclusión que sostiene es que se puede copiar el formato y el diseño de una colección sin tener la colección: las capas interiores, criterio y promesa, son las que dan sentido a las exteriores. No la tomes como orden de trabajo, porque en la práctica el criterio suele decidirse antes que la cubierta, y el precio objetivo condiciona desde el principio el formato.
+Elige el ritmo que puedas sostener y anúncialo. Mensual es un punto de partida razonable para muchos autores, no una norma. Si vas a escribir más durante un lanzamiento, avisa antes: «en mayo serán tres». Un silencio de ocho meses seguido de una venta hace que muchos no recuerden haberse apuntado y marquen el correo como no deseado.
 
-### La economía del conjunto
+Planifica con un número de reserva ya escrito.
 
-Una colección cambia las cuentas de varias maneras. Al repetir formato, la casa negocia papel e impresión para varios títulos, reutiliza plantillas y reduce errores de producción. Al numerar y listar los tomos en las solapas o al final, cada libro anuncia a los otros sin costo adicional de publicidad. Al construir reconocimiento, un título de autor desconocido recibe parte del crédito ganado por los anteriores. Y los tomos que se reimprimen forman el **fondo**, los libros que siguen vendiendo años después de publicados.
+### Un calendario de seis meses, comentado
 
-![Ciclo de cinco pasos en el que las ventas de unos títulos sostienen la confianza y financian los siguientes de la colección](../../../assets/diagramas/clases/41-12-2.svg)
+Escribir el calendario obliga a mirar de frente lo que se promete. Tomemos el de Cecilia, también ficticio. En marzo sale el número sobre el origen de una escena; en abril, el fragmento corregido y la fecha; en mayo, por el lanzamiento, dos envíos anunciados en abril: dónde conseguirlo y la invitación al acto; en junio, la crónica de la presentación con permiso de quienes aparecen y una pregunta de lectores contestada; en julio, tres libros ajenos para el verano; en agosto, descanso avisado en el número de julio.
 
-El ciclo muestra por qué una colección se piensa a plazo largo: los primeros pasos cuestan y los beneficios llegan cuando el fondo existe. Sostiene la idea de que las apuestas arriesgadas se financian con la confianza acumulada. Deja de valer cuando el ciclo se rompe: si los títulos ancla no venden, si la calidad cae o si los tomos se descatalogan pronto, no hay fondo que sostenga nada, y la uniformidad visual hace entonces que un mal título perjudique a los demás.
+El descanso escrito es parte del plan. La persona sabe que no habrá correo y quien escribe no vive con una deuda. Junto a cada número figura quién lo redacta, cuándo debe estar el borrador, quién revisa y qué permisos faltan. Los borradores se cierran una semana antes, porque una fecha de acto o un precio que se confirma tarde puede obligar a cambiar el envío entero.
 
-Hay costos propios que conviene anotar. La uniformidad limita: un libro que pediría otro formato tiene que adaptarse. Mantener todos los tomos disponibles inmoviliza dinero en existencias. Y cerrar la serie deja a los lectores con una biblioteca incompleta.
+Deja un número comodín que no dependa de la actualidad: una escena eliminada, una lista de lecturas, una respuesta a la pregunta más repetida. Cuando algo falle, sale ese. Y revisa al terminar el semestre si la frecuencia fue la correcta, comparando lo que costó con lo que devolvió en respuestas, clics y conversaciones, no solo en ventas.
 
-### Colecciones que educan, colecciones que venden
+### Accesibilidad en el correo
 
-Algunas series nacieron con un proyecto cultural declarado: formar lectores, difundir una literatura nacional, acercar la ciencia. Otras nacieron para ordenar un catálogo comercial de novela de aventuras, sentimental o policial, con números y cubiertas llamativas. No pongas unas «arriba» y otras «abajo» de forma automática. Una serie popular puede tener un criterio estricto y una colección solemne puede ser un montón de textos libres de derechos con prólogos apresurados.
+Muchos mensajes comerciales son difíciles de leer para quien usa lector de pantalla o amplía el texto. Usa encabezados reales si tu herramienta los permite, una sola columna, contraste alto y un tamaño de letra cómodo. No escribas frases importantes en mayúsculas sostenidas ni con letras separadas. Describe los enlaces por su destino: «ver dónde conseguir el libro» se entiende fuera de contexto, «aquí» no. Ofrece la versión de solo texto, que muchos servicios generan y conviene revisar, porque la automática puede quedar llena de direcciones ilegibles.
 
-Lo que sí cambia es la promesa. La serie de género promete un tipo de experiencia: cada mes, una intriga de cierta extensión. La colección formativa promete orientación: esto vale la pena leerlo. Ambas promesas se pueden incumplir.
+Prueba además a leerlo con el modo oscuro del teléfono: un logotipo negro sobre fondo transparente puede desaparecer. Son comprobaciones de minutos que deciden si una parte de tus lectores puede leerte.
 
-También hubo colecciones ligadas a proyectos estatales o institucionales, como las de Quimantú, donde el precio y la tirada respondían a un objetivo político y social. En esos casos la continuidad depende del proyecto que las sostiene, y la historia chilena lo muestra con crudeza: la empresa fue cerrada tras el golpe de 1973.
+### Que llegue
 
-### Prólogos, traducciones y notas: la colección por dentro
+![Cuatro niveles necesarios para que un correo sea recibido y leído: permiso, autenticación técnica, reputación y contenido](../../../assets/diagramas/clases/41-12-2.svg)
 
-Dos colecciones pueden publicar la misma obra clásica y ofrecer libros muy distintos. La diferencia está en lo que rodea al texto. Una traducción antigua y libre de derechos abarata el volumen, pero puede traer un lenguaje envejecido o recortes que nadie advierte. Una traducción nueva cuesta dinero y tiempo, y es a menudo la razón principal para preferir una edición. Un prólogo sitúa al lector; uno escrito de prisa repite lo que dice cualquier enciclopedia. Las notas ayudan o estorban según para quién se escriban.
+Las capas muestran que un buen texto no sirve si el correo no es entregado. La **autenticación** se configura en el dominio con registros llamados SPF, DKIM y DMARC, que permiten a quien recibe comprobar que el envío está autorizado. Las directrices de Google para remitentes hacia Gmail exigen a todos autenticar con SPF o DKIM y mantener baja la tasa de correo marcado como no deseado; a quienes envían grandes volúmenes, más de 5.000 mensajes diarios, les exigen además los tres mecanismos y la baja con un solo clic. Otros proveedores de buzón tienen sus propias reglas. Verifica las vigentes.
 
-La colección suele fijar estas cosas como regla: toda obra lleva prólogo de tantas páginas, toda traducción se firma, el texto base se declara. Esa regla es una forma de criterio que no se ve en la cubierta. Cuando analices una serie, abre los volúmenes y mira la página de créditos. Si no dice quién tradujo ni desde qué texto, tienes un dato importante sobre lo que la colección cuidaba y lo que no.
+Para una lista pequeña, en la práctica: usa un servicio de envío especializado, envía desde un dominio propio con la autenticación que el servicio indique y no desde una dirección gratuita, limpia direcciones que rebotan y no compres listas. La figura tiene un límite: aun con todo correcto, un mensaje puede acabar en otra carpeta.
 
-**Ejemplo.** Supón dos series ficticias de teatro clásico. La primera ofrece texto, reparto de personajes y nada más, a precio mínimo, pensada para montajes escolares que necesitan veinte ejemplares. La segunda ofrece introducción, notas y variantes, para estudio. Ninguna es mejor: fallaría la primera si quisiera servir a un filólogo, y la segunda si un taller de teatro tuviera que pagar veinte ejemplares.
+### Entrega: diagnóstico cuando algo no llega
 
-### Qué aporta la colección a la librería
+Si varias personas dicen no haber recibido un número, no lo reenvíes a toda la lista. Comprueba primero en el informe del servicio si el mensaje se entregó, rebotó o se marcó. Pide a una de ellas que mire en otras carpetas y que añada tu dirección a sus contactos. Revisa que los registros del dominio sigan en su sitio, porque un cambio de proveedor de alojamiento puede borrarlos sin avisar. Mira si el número tenía algo distinto: muchos enlaces, un archivo adjunto, un acortador de direcciones o un asunto exagerado.
 
-El librero también usa las colecciones. Una serie numerada con catálogo disponible permite reponer el título que falta sin buscarlo por autor, ofrecer a un cliente otro volumen parecido y armar un expositor con poco esfuerzo. A cambio, una serie amplia exige espacio, y tener los números sueltos y desordenados decepciona al comprador que quiere completar. Por eso las casas han ofrecido a veces muebles expositores, catálogos de mano o condiciones para pedidos de la serie completa. Cuando Rosa piense en su mostrador, tendrá que decidir si los cuatro libros se ven juntos o se pierden entre las novedades: la colección que no se ve reunida pierde buena parte de su efecto.
+Cambia una cosa cada vez y prueba con direcciones tuyas en proveedores distintos, sabiendo que la prueba es orientativa. Si la tasa de correo no deseado es alta, la solución no es técnica: es enviar menos, a quienes de verdad quieren, con lo que prometiste. La reputación se recupera despacio.
 
-### Cómo comprobar si una línea es real
+Anota en tu registro cada incidencia con su fecha y lo que hiciste. Con dos o tres casos empezarás a ver si el problema está en un proveedor concreto, en una clase de mensaje o en direcciones antiguas que conviene retirar.
 
-Aplica cuatro pruebas. **Exclusión:** ¿puedes nombrar un libro parecido que no entraría y explicar por qué? **Continuidad:** ¿el último tomo se reconoce en la nota de criterio del primero? **Responsabilidad:** ¿hay alguien identificable que decide? **Cuidado:** ¿los rasgos prometidos (notas, traducción, revisión) aparecen en todos los volúmenes?
+### Trabajar con otros autores
 
-![Comparación entre una colección con criterio explícito y una etiqueta que solo agrupa libros por apariencia](../../../assets/diagramas/clases/41-12-3.svg)
+Los envíos cruzados, en los que dos autoras se recomiendan ante sus listas, pueden ser útiles cuando los libros comparten lectores. La regla es que cada una escriba a su propia lista: no se intercambian direcciones. Se recomienda lo que se ha leído, se dice que es un acuerdo mutuo si lo es, y se evita que el número entero parezca un anuncio ajeno. Acordad fecha, texto, enlace y qué ocurre si una no cumple. Si después de una recomendación suben las bajas, probablemente la afinidad era menor de lo que parecía, y ese dato vale para elegir a la siguiente persona. Una antología o un acto conjunto ofrecen ocasiones naturales para estos cruces sin forzarlos.
 
-La comparación resume la diferencia entre agrupar y seleccionar. Permite concluir que la etiqueta de apariencia no es un fraude por sí misma, porque puede servir para ordenar un catálogo, pero no autoriza a afirmar que hay una línea editorial. Deja de ser útil en los casos intermedios, muy comunes, en que una serie empezó con criterio y se fue relajando: ahí conviene analizar por tramos.
+### La baja
 
-### Cuando una colección cambia de manos o de época
+Visible, sin contraseña, sin preguntas obligatorias y sin demora. Quien se va no te traiciona. No vuelvas a añadirlo aunque figure en otra hoja: conserva una lista de exclusión con lo mínimo necesario para respetarlo. Atiende también las peticiones de acceso o borrado.
 
-Las colecciones largas no permanecen iguales. Cambian los propietarios de la casa, los directores, los gustos y las técnicas de impresión. Una serie puede renovar la cubierta varias veces, ampliar su criterio para incluir ensayo donde había solo novela, o conservar el nombre mientras abandona casi todo lo que lo definía. Por eso, cuando digas «la colección publicaba tal cosa», añade el periodo: lo que vale para sus primeros diez años puede ser falso treinta años después.
+### Medir con cuidado
 
-El cambio de diseño tiene además un efecto práctico. Quien coleccionó los primeros tomos ve que los nuevos no combinan en el estante. La casa debe decidir si el reconocimiento de hoy compensa la continuidad que rompe. Un recurso intermedio es conservar dos o tres constantes, como la posición del número y el nombre en el lomo, y renovar el resto.
+Los servicios informan de **aperturas**, **clics**, rebotes, bajas y quejas. La apertura se detecta normalmente con una imagen diminuta que se descarga al abrir. Desde que Apple ofrece en su aplicación de correo la Protección de Privacidad en Mail, que descarga el contenido remoto en segundo plano aunque el mensaje no se abra, muchas aperturas registradas no indican lectura. Otros bloquean imágenes y ocurre lo contrario. Trata la apertura como dato muy débil.
 
-La historia también muestra cierres sin relación con el acierto editorial: una quiebra, una intervención política, la pérdida de un contrato de derechos o del acceso al papel. Al analizar una serie que se interrumpe, no concluyas que fracasó con los lectores. Busca primero qué le ocurrió a quien la sostenía. Lo mismo vale en sentido contrario: que una colección haya durado un siglo no prueba que todos sus tomos se leyeran ni que su selección fuera la mejor posible; prueba que hubo alguien con motivos y medios para mantenerla.
+![Cuatro cuadrantes que cruzan aperturas y clics altos o bajos para interpretar con cautela un envío de boletín](../../../assets/diagramas/clases/41-12-3.svg)
 
-### Errores de lectura histórica
+El cruce sirve para hacer preguntas, no para dictaminar. Un clic puede hacerlo un filtro de seguridad que revisa enlaces. Con listas pequeñas, dos personas mueven los porcentajes. Más útiles: respuestas, clics en enlaces concretos, ventas con un código y la evolución a lo largo de varios números.
 
-Al estudiar colecciones antiguas es fácil cometer dos errores. El primero es creer que el prospecto publicitario describe lo que la serie fue: el anuncio dice lo que la casa quería que pensaras. Contrasta con la lista real de títulos. El segundo es atribuir a una colección efectos sobre la lectura de un país sin datos de tiradas, ventas o préstamos. Puedes decir que puso ciertos textos a disposición; decir que «formó a una generación» exige otras pruebas.
+El seguimiento de aperturas y clics es también tratamiento de datos; informa de él y desactívalo si no vas a usarlo.
+
+### Archivo y continuidad
+
+Guarda cada número con su fecha, su asunto y los datos que observaste. Ese archivo evita repetir temas sin querer, sirve de cantera para la página del libro y permite a quien te sustituya mantener la voz y la promesa. Anota también lo que prometiste dentro de un número, como enviar una fecha o responder una duda común, y cúmplelo en el siguiente. Una promesa pequeña cumplida construye más confianza que una campaña vistosa. Si el archivo se publica en tu sitio, revisa antes que no contenga nombres de lectores, códigos personales ni ofertas caducadas que alguien pueda creer vigentes.
+
+Revisa una vez al año el formulario y el aviso de privacidad. Si cambiaste de proveedor, de frecuencia o de finalidad, los textos antiguos ya no dicen la verdad, y quien se apunta hoy tiene derecho a saber lo que ocurre hoy.
+
+### Proveedores y datos
+
+Al usar un servicio, das datos de tus lectores a un tercero. Lee sus condiciones: dónde se almacenan, qué puede hacer con ellos, cómo se exportan y borran, cuánto cuesta al crecer. Guarda una copia de la lista con fechas y origen, protegida. Cambiar de proveedor es posible si tienes esos registros.
+
+### Limpiar la lista
+
+De vez en cuando, revisa quién lleva mucho sin dar señales. Como las aperturas engañan, no borres solo por ellas. Puedes escribir preguntando si quieren seguir y retirar a quien no responda ni haya pulsado nada en un periodo largo que fijes. Una lista menor y atenta vale más que una grande indiferente.
+
+### Cómo consigue suscriptores un boletín honrado
+
+Una lista crece despacio y eso está bien. Las fuentes legítimas son las que ponen a la persona ante una decisión informada: un formulario visible en tu página y junto a cada ficha de libro; una línea al final de la novela, con una dirección fácil de teclear; una hoja en las presentaciones, con el texto que se acepta; la mención en tu perfil de redes; una recomendación de una librería que lo conoce. Cada una pide su propio registro de origen, que luego te dirá de dónde viene la gente que se queda.
+
+Los sorteos y las promociones conjuntas con otros autores multiplican altas y atraen a muchas personas que querían el premio. Si participas en uno, cada persona debe saber exactamente a qué listas se apunta y poder elegir cada una por separado. Un intercambio en el que te entregan direcciones de gente que se apuntó «a un sorteo» sin nombrarte no es permiso para ti.
+
+No midas el éxito por el tamaño. Una lista de ochenta personas que responden enseña más y vende mejor, en proporción, que una de miles conseguida con premios. Y cuesta menos, porque muchos servicios cobran según el número de direcciones.
+
+### Escribir como carta, no como cartel
+
+El buzón es un lugar personal. Un boletín funciona cuando suena a alguien que escribe a un lector: en primera persona, con una sola idea central, sin columnas ni botones por todas partes. Puedes tener diseño, pero pregúntate qué pasa si las imágenes no se cargan. Si el mensaje desaparece, estaba en el sitio equivocado.
+
+Cuida la extensión. Quien abre en el teléfono quiere saber pronto de qué va. Si tienes mucho que contar, resume y enlaza. La primera línea, que muchos programas muestran junto al asunto, no debería ser «si no ves este correo, haz clic aquí».
+
+Ejemplo inventado de apertura: «La farmacia de guardia de mi barrio tiene una ventanilla a la altura del pecho. Una noche de enero, mientras esperaba, pensé que por ahí solo se ve medio cliente, y de esa mitad salió el testigo del capítulo cuatro». Sitúa, muestra y deja una curiosidad, sin anunciar nada todavía.
+
+### Segmentar sin complicar
+
+**Segmentar** es enviar cosas distintas a partes de la lista. Puede tener sentido: quien vive en una ciudad recibe el aviso de un acto allí; quien se apuntó por tu libro práctico no quiere necesariamente adelantos de tu novela. Pero cada segmento es trabajo y datos que guardar. Empieza con una sola lista y añade una pregunta voluntaria solo cuando vayas a usar la respuesta.
+
+No deduzcas rasgos sensibles a partir de lo que alguien pulsa. No etiquetes a una persona como interesada en una enfermedad porque abrió un número que la mencionaba.
+
+### Vender desde el boletín
+
+Está permitido y es esperable si lo dijiste. Haz que el anuncio sea claro: qué libro, qué precio si procede, dónde conseguirlo, hasta cuándo dura una condición real. Ofrece la librería además de la tienda grande. Si usas enlaces de afiliación, dilo junto al enlace. No inventes urgencias ni escasez.
+
+Después del anuncio, no insistas tres veces en la misma semana. Un recordatorio antes de que termine una preventa es razonable; más suele costar bajas.
+
+### Errores de envío
+
+Algún día mandarás un enlace roto, una fecha equivocada o dos veces el mismo número. No entres en pánico. Si afecta a una decisión, envía una corrección breve con el dato bueno. Si es un detalle, corrígelo en la página enlazada. Antes de cada envío, una lista corta evita casi todo: asunto, remitente, enlaces pulsados uno a uno, fecha, segmento elegido, texto alternativo, baja visible y prueba enviada a tu propio correo.
+
+Si el fallo expone direcciones u otros datos, es un asunto distinto y serio: detén los envíos, documenta, avisa a tu proveedor y consulta qué obligaciones de notificación establece la norma aplicable, que pueden tener plazos cortos.
+
+### El costo en horas y dinero
+
+El servicio puede ser gratuito con pocas direcciones y de pago al crecer; las condiciones cambian, así que verifica antes de elegir. Hay además un dominio, quizá una imagen o una corrección, y sobre todo tiempo. Un número cuidado puede llevar dos o tres horas al principio. Ponlo en el calendario como cualquier otro trabajo.
+
+Decide de antemano qué harás en los meses sin libro nuevo. Es cuando el boletín demuestra si tiene algo que ofrecer: lecturas, hallazgos, el proceso del siguiente. Si no quieres escribir en esos meses, promete «aviso cuando haya novedades» en lugar de una periodicidad, y cumple esa otra promesa.
+
+### Canal propio no significa sin obligaciones
+
+Conviene decirlo sin rodeos: tener una lista te convierte en responsable de datos de otras personas. Debes saber dónde están, quién accede, para qué se usan y cuándo se borran. Si trabajas con una editorial y ambas queréis escribir a los mismos lectores, decidid antes de quién es la lista, qué puede hacer cada parte y qué pasa al terminar el contrato. Un autor que descubre que sus suscriptores se quedan en la casa, o una editorial que ve cómo se los llevan, tiene un conflicto que se evitaba con una cláusula clara y con un formulario que dijera quién recoge los datos. No traspases una lista a otra persona o empresa sin base para hacerlo y sin informar a quienes están en ella.
+
+Protege el acceso con contraseña propia y verificación en dos pasos, limita quién puede exportar, borra las copias que ya no necesitas y no mandes la lista por correo para que alguien la mire. Estas medidas no exigen conocimientos especiales y evitan la mayoría de los disgustos.
+
+### Lectores menores
+
+Si escribes para niños o adolescentes, el boletín requiere otra decisión. Las normas sobre consentimiento de menores varían y en muchos lugares exigen el de sus responsables por debajo de cierta edad. Lo más sencillo y prudente suele ser dirigir el boletín a las personas adultas, como familias y docentes, decirlo así en el formulario y no pedir edad ni datos de criaturas. No ofrezcas premios que empujen a un menor a entregar su dirección. Consulta la norma aplicable antes de diseñar el alta.
+
+### Contestar es parte del boletín
+
+Cuando alguien responde, hay una persona esperando. Usa una dirección de remitente que acepte respuestas; las direcciones de «no responder» cierran justo lo más valioso del canal. Calcula el tiempo para contestar en tu presupuesto. Si recibes muchas, agradece y responde a las preguntas, sin prometer correspondencia.
+
+No publiques respuestas de lectores en el número siguiente sin permiso explícito, aunque sean elogios. Pregunta cómo quieren que se les nombre y acepta el anonimato. Guarda las respuestas solo lo necesario. Y si alguien cuenta una situación de riesgo, contesta con humanidad y orienta hacia ayuda profesional de su zona, sin convertirte en algo que no eres.
+
+### Leer las bajas
+
+Las bajas son normales. Mira cuándo se concentran. Si aumentan tras el número de venta insistente, ya sabes algo. Si suben tras un mes con tres envíos, revisa el ritmo. Si hay muchas quejas de correo no deseado, detente: algo falla en el permiso o en las expectativas. Un formulario de salida con una pregunta opcional puede ayudar, siempre que la baja se complete sin contestarla.
+
+No compares tus cifras con supuestos promedios de la industria sin saber cómo se calcularon, para qué tipo de listas y con qué sistema de medida. Tu comparación útil es tu propia serie, número a número, con las cautelas sobre aperturas y clics.
+
+### Preguntas que suelen surgir
+
+**¿Cuándo empiezo?** Antes de necesitarlo. Una lista abierta el mes del lanzamiento casi no tiene tiempo de formarse.
+
+**¿Puedo publicar el mismo texto en mi web?** Sí, y ayuda a que quien duda vea cómo es antes de apuntarse. Si prometiste algo exclusivo, cúmplelo.
+
+**¿Debo ofrecer un regalo?** No es necesario. Si lo haces, que se relacione con tu trabajo; un premio genérico atrae a quien no quiere leerte.
+
+**¿Sirve una red social en lugar de boletín?** Cumplen funciones distintas. Si solo puedes sostener uno, elige según dónde esté tu lector y cuánto te importe no depender de un tercero.
+
+**¿Y si dejo de escribir?** Avisa en un último número, di qué harás con los datos y bórralos cuando ya no haya motivo para conservarlos, respetando las obligaciones que existan.
 
 ## Ejemplo guiado
 
-### El caso de Rosa: de la cubierta a la colección
+Todo es ficticio.
 
-Todo lo que sigue es ficticio.
+### Antes
 
-**Primera versión de la nota de Rosa:**
+Trescientas direcciones mezcladas, un correo con todas en copia oculta: «Compra mi nueva novela». Sin baja.
 
-> «Colección Orilla. Cuentos bonitos de autoras de por aquí. Todos con la misma tapa verde.»
+### Paso 1: decidir
 
-El problema no es el tono, sino que no permite decidir nada. «Bonitos» no excluye; «de por aquí» no tiene borde; la tapa verde es la única regla comprobable.
+Cecilia no importa la hoja. Escribe uno a uno a veintidós personas con relación real y reciente; el resto queda fuera.
 
-**Paso 1: declarar la promesa.** Rosa responde a la pregunta «¿qué recibe quien compra un tomo sin conocer a la autora?». Contesta: una historia breve que se lee en un trayecto, escrita desde la vida de la comarca.
+### Paso 2: formulario y confirmación
 
-**Paso 2: convertir la promesa en reglas.** Autoras que vivan o hayan vivido al menos cinco años en la comarca; un relato por volumen, de entre ocho y veinte mil palabras; inédito en libro. Para cada regla anota qué deja fuera: una antología de microcuentos, una reedición, un autor varón. Lo último le incomoda, y decide que lo dirá abiertamente en la nota de la serie en lugar de esconderlo en una fórmula vaga.
+Texto del formulario: el citado arriba, mensual. Mensaje de confirmación: «Alguien, esperamos que tú, pidió el boletín de Cecilia Romo con esta dirección. Para confirmar, pulsa aquí. Si no fuiste, ignora este correo y no recibirás nada más».
 
-**Paso 3: separar constantes y variables.** Constantes: formato pequeño, cubierta de cartulina sin plastificar, nombre de la serie arriba, número en el lomo. Variables: una ilustración distinta por volumen y un color por año.
+### Paso 3: bienvenida
 
-**Paso 4: ritmo y responsabilidad.** Dos títulos al año. Una lectora externa y Rosa deciden juntas; si no hay acuerdo, el texto no entra ese año.
+«Gracias por apuntarte. El primer jueves de cada mes te escribiré con una escena o su historia, un libro ajeno que recomiendo y las novedades. Aquí tienes el relato prometido. Si respondes, leo. Y si te cansas, abajo está la baja».
 
-**Versión final:**
+### Paso 4: tres números
 
-> «Orilla publica relatos inéditos de autoras que han vivido en la comarca. Cada volumen contiene una sola historia, pensada para leerse de una vez. Salen dos al año, numerados. Los eligen la dirección de la serie y una lectora invitada.»
+| Número | Asunto | Contenido | Llamada |
+| --- | --- | --- | --- |
+| 1 | La farmacia de guardia que dio origen a una escena | Fragmento y contexto; recomendación | Responder con un lugar de su ciudad |
+| 2 | Lo que borré del capítulo tres | Antes y después de un párrafo; fecha de salida | Ver la ficha |
+| 3 | Ya está en librerías | Dónde conseguirlo, acto y biblioteca | Reservar plaza en el acto |
 
-Nota que la versión final no promete calidad con adjetivos. Ofrece reglas que un lector, una autora o una librera pueden comprobar.
+### Paso 5: resultados
 
-### Ficha de una colección histórica: Minilibros
+A los tres meses: 41 altas confirmadas de 55 solicitudes, una baja, nueve respuestas y catorce clics en la ficha del número 3. El servicio muestra un porcentaje de apertura muy alto que Cecilia no usa para decidir. No sabe cuántos compraron por el boletín salvo los tres que usaron el código de la librería.
 
-Este segundo caso usa una colección real y muestra cómo separar niveles de certeza.
+La lista es siete veces menor que la hoja original y está compuesta por personas que quieren leerla.
 
-**Documentado** (según Memoria Chilena): fue una serie de bolsillo de clásicos chilenos y universales publicada por Editora Nacional Quimantú, empresa creada en 1971; las tiradas de los títulos de la editorial alcanzaban entre veinte mil y cincuenta mil ejemplares; la venta se hacía en librerías, quioscos y a través de sindicatos y organizaciones.
+### Segundo caso breve: el boletín de una librería de viejo
 
-**Inferido** (razonable, pero no probado por esas fuentes): el formato pequeño buscaba bajar el precio y facilitar la lectura en desplazamientos; el quiosco apuntaba a personas que no entraban en librerías.
+El caso es ficticio. Un librero mandaba cada semana, desde su correo personal, la lista de entradas a unas doscientas direcciones en copia oculta, acumuladas durante años. Algunos mensajes rebotaban y varios clientes decían no recibirlos. No había forma clara de salir.
 
-**Pendiente**: la lista completa de títulos, el precio de cada uno comparado con un salario de la época y cuántos ejemplares se vendieron efectivamente, que no es lo mismo que la tirada.
+El cambio se hace en tres pasos. Primero avisa de que abrirá un boletín con un servicio de envío y pide que se apunte quien quiera seguir; no traslada direcciones por su cuenta porque no puede demostrar cómo las obtuvo. Segundo, ofrece dos ritmos, semanal con la lista y mensual con tres libros comentados. Tercero, configura el dominio según las instrucciones del servicio.
 
-**Juicio sobre el criterio.** Con lo documentado se puede sostener una regla provisional: textos literarios de Chile y del mundo, en formato pequeño y gran tirada. Para ponerla a prueba habría que mirar qué se entendió por «clásico», cuántos autores chilenos hubo frente a extranjeros y si aparecen autoras. Cada una de esas preguntas se contesta con la lista de títulos, no con la intuición, y la respuesta puede obligarte a reescribir la regla.
-
-Fíjate también en la última distinción. Tirada es lo que se imprime; venta es lo que alguien adquiere; lectura es otra cosa más. Una ficha honrada no convierte una en otra.
+Se apuntan sesenta y siete personas. Parece una pérdida de dos tercios. A los dos meses, las reservas de libros por respuesta al correo son parecidas a las de antes y ya no hay reclamaciones de mensajes que no llegan. El librero no concluye que la lista pequeña venda más: concluye que sabe quién quiere recibirla y que puede escribir sin temor a molestar.
 
 ## Práctica
 
-**Objetivo:** analizar una colección histórica y entregar `analisis-coleccion.md`.
+**Materiales:** tus textos, un servicio de envío en modo de prueba o un documento, una dirección propia. **Tiempo orientativo:** tres horas y media.
 
-**Materiales:** acceso a una biblioteca, librería de viejo o catálogo en línea de una biblioteca nacional; cuaderno; cinta métrica si tienes los ejemplares.
+1. **Promesa (20 minutos).** Qué, cada cuánto, para quién.
+2. **Formulario y aviso (40 minutos).** Textos y campos.
+3. **Confirmación y bienvenida (30 minutos).**
+4. **Calendario (20 minutos).** Seis meses.
+5. **Tres números (75 minutos).**
+6. **Prueba (25 minutos).** Envíate los mensajes, léelos en teléfono, prueba enlaces y baja.
 
-1. **Elegir (15 min).** Escoge una colección con al menos cinco títulos que puedas ver o catalogar. Puede ser una de las mencionadas o una de tu casa.
-2. **Inventariar (30 min).** Registra en una tabla número, título, autoría, año de la edición que consultas y fuente del dato. Si no hay año, escribe «sin fecha».
-3. **Observar el diseño (25 min).** Anota constantes y variables. Mide el formato. Fotografía o dibuja el lomo y la cubierta.
-4. **Deducir el criterio (25 min).** Escribe la regla que parece explicar la lista. Busca un título que la contradiga.
-5. **Buscar la voz de la casa (20 min).** Localiza un prólogo, prospecto o catálogo donde se declare el propósito, y compáralo con tu regla.
-6. **Describir el público (15 min).** Indica qué señales te permiten pensar en ese público: precio, canal, aparato de notas, lengua. Marca cada una como documentada o inferida.
-7. **Redactar (40 min).** Une todo en una ficha de entre 600 y 900 palabras, con una sección final «Lo que no sé».
+**Entregables:** `boletin.md`, `aviso-privacidad-borrador.md` y `calendario-boletin.csv`. El aviso es un borrador que debe revisar quien conozca la norma aplicable.
 
-**Entregables:** `analisis-coleccion.md` e `inventario-coleccion.csv`.
-
-**Cómo verificarlo:** otra persona debe poder tomar tu regla de selección, aplicarla a tres libros que le propongas y llegar a la misma decisión que tú, o entender por qué duda.
+Antes del primer envío real, pide a una persona de confianza que se apunte como si no te conociera y que narre en voz alta lo que ve en cada paso, desde el formulario hasta la baja. No la ayudes. Donde dude, falta una frase. Repite la prueba cuando cambies de herramienta.
 
 ## Ejercicios
 
-**1. Clasifica.** De estos casos inventados, di cuál es colección, serie de autor, sello o género: a) siete novelas con el mismo detective; b) «Faro», marca que publica poesía, ensayo y cómic; c) «Cuadernos del agua», breves ensayos sobre ríos de autores diversos con diseño común.
-*Criterio:* cada respuesta lleva la regla que la justifica.
-*Solución comentada:* a) serie de autor; b) sello; c) colección, porque hay materia, forma y diseño compartidos más allá de un autor.
+**1. ¿Puedo escribirle?** Clasifica cinco orígenes: formulario confirmado, tarjeta en feria, comprador de tu tienda, lista comprada, lector que envió un correo.
+*Criterio:* razonas cada uno y señalas qué depende de la ley. *Solución:* solo el primero autoriza claramente el boletín; la lista comprada no.
 
-**2. Rompe un criterio.** Toma la regla «libros importantes para entender el presente» y reescríbela para que permita decir no.
-*Criterio:* la nueva versión excluye al menos tres tipos de libro nombrables.
-*Pista:* acota materia, extensión, fecha de escritura y público.
+**2. Formulario.** Corrige: casilla marcada, «acepto todo», cuatro datos obligatorios.
+*Criterio:* mínimo, claro y separado.
 
-**3. Constantes y variables.** Diseña en un boceto el lomo de una colección de diez guías de oficios.
-*Criterio:* se reconoce la serie y se distingue cada tomo sin depender solo del color.
-*Pista:* combina número, palabra clave grande y color.
+**3. Asuntos.** Reescribe «Re: urgente» y «No creerás esto».
+*Criterio:* describen el contenido.
 
-**4. Cuentas del formato.** Una casa publica cuatro libros al año en cuatro formatos distintos. Enumera tres ahorros y dos pérdidas si los unifica.
-*Criterio:* cada efecto explica su mecanismo; no basta «sale más barato».
-*Solución comentada:* ahorro en compra de papel, en maquetación por plantillas y en almacenaje; pérdida de libertad para textos con imágenes y riesgo de confusión entre tomos.
+**4. Frecuencia.** Tienes una hora y media al mes. Diseña.
+*Criterio:* ritmo sostenible y número de reserva.
 
-**5. Lee un prospecto con sospecha.** Escribe un anuncio ficticio de una colección de 1920 y después subraya qué frases son comprobables y cuáles son promesa publicitaria.
-*Criterio:* al menos tres de cada tipo, con la prueba que pedirías.
+**5. Métricas.** 80 % de aperturas y 1 % de clics. Explica.
+*Criterio:* al menos dos hipótesis y qué comprobarías.
 
-**6. Decide un cierre.** Una serie de divulgación lleva tres años sin vender sus últimos cuatro títulos. Redacta una nota de media página con la decisión.
-*Criterio:* considera a lectores que ya tienen tomos, a autores contratados y existencias.
-*Pista:* cerrar no obliga a descatalogar de inmediato.
+**6. Baja.** Alguien pide que borres todo lo que tienes. Redacta respuesta y pasos.
+*Criterio:* confirmas, ejecutas en proveedor y copias, y respetas obligaciones de conservación si existen.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Tienen la misma tapa, así que es una colección» | Se confunde diseño con criterio | Exigir la regla de selección y un ejemplo de exclusión |
-| Criterio hecho de adjetivos | Miedo a excluir | Sustituir «buenos» o «actuales» por reglas comprobables |
-| Se toma la tirada como número de lectores | Se salta de producción a consumo | Separar tirada, venta, préstamo y lectura |
-| El prólogo publicitario se cita como hecho | Se acepta la voz de la casa | Contrastar con la lista real de títulos |
-| Se llama «la primera» a una colección conocida | Repetición sin verificar | Decir «una de las conocidas» y buscar antecedentes |
-| Diseño tan uniforme que no se distinguen tomos | Exceso de constantes | Dar una variable fuerte a cada volumen |
+| Muchas quejas | Direcciones sin permiso | Solo altas confirmadas |
+| Correos no entregados | Sin autenticación o listas sucias | Dominio configurado y limpieza |
+| Bajas tras cada envío | No coincide con la promesa | Ajusta contenido o anuncia cambios |
+| Silencios largos | Ritmo irreal | Menos frecuencia y reserva |
+| Se decide por aperturas | Se ignora su error | Mira respuestas y clics |
+| Direcciones visibles | Envío manual en copia | Servicio de envío |
+| Baja difícil | Miedo a perder | Un clic |
 
-El error más grave para tu oficio es el primero, porque produce colecciones que se deshacen al cuarto título: la cubierta se repite, pero nadie sabe qué buscar. El más grave para la historia es el tercero: una cifra de tirada impresiona y se cuela en un texto como si fuera una medida de influencia.
+El más grave es añadir personas sin permiso. El segundo es descuidar los datos: una lista expuesta daña a quienes confiaron.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia una colección de una saga?
+**1. ¿Qué hace válido un permiso como práctica prudente?**
 
 <details><summary>Respuesta</summary>
 
-En la saga la continuidad está en la obra, sus personajes o su historia. En la colección la continuidad la decide la casa mediante reglas de selección y presentación, y puede reunir obras sin relación entre sus autores.
+Libre, informado, para un fin concreto, con acto claro de la persona y prueba de cuándo y cómo; los requisitos legales dependen del país.
 
 </details>
 
-2. ¿Por qué la numeración era útil en series económicas?
+**2. ¿Para qué sirve la doble confirmación?**
 
 <details><summary>Respuesta</summary>
 
-Permitía identificar y pedir un título con precisión, ordenaba el almacén y el catálogo, y mostraba al lector que existían más volúmenes. No garantiza nada sobre la calidad de la selección.
+Para evitar direcciones ajenas o mal escritas y dejar constancia.
 
 </details>
 
-3. ¿Qué tres propiedades tiene un buen criterio?
+**3. ¿Qué debe decir un formulario?**
 
 <details><summary>Respuesta</summary>
 
-Permite excluir, puede ser comprobado por un tercero y se mantiene en el tiempo, o cambia mediante una decisión consciente.
+Quién escribe, qué enviará, con qué frecuencia, cómo salir y dónde está el aviso de privacidad.
 
 </details>
 
-4. ¿Toda colección busca abaratar?
+**4. ¿Qué son SPF, DKIM y DMARC, en términos sencillos?**
 
 <details><summary>Respuesta</summary>
 
-No. La Bibliothèque de la Pléiade es una colección de acabado caro y aparato crítico. Lo común entre colecciones es una experiencia definida de antemano, no el precio bajo.
+Registros y políticas del dominio que ayudan a quien recibe a comprobar que el correo está autorizado y qué hacer si no.
 
 </details>
 
-5. ¿Qué riesgo trae la uniformidad además del beneficio del reconocimiento?
+**5. ¿Por qué la apertura es un dato débil?**
 
 <details><summary>Respuesta</summary>
 
-La reputación se comparte en ambos sentidos: un título descuidado perjudica a la serie. Además limita el formato de obras que necesitarían otro.
+Porque algunos sistemas descargan contenido sin que nadie lea y otros bloquean las imágenes.
 
 </details>
 
-6. Si un catálogo antiguo anuncia «la biblioteca de todo hogar», ¿qué puedes afirmar?
+**6. ¿Puedes importar los contactos de un acto?**
 
 <details><summary>Respuesta</summary>
 
-Que la casa quiso presentar la serie así y qué público imaginaba. No puedes afirmar que estuviera en los hogares sin datos de ventas o posesión.
+Solo los de quienes pidieron el boletín con información clara.
 
 </details>
 
-7. ¿Qué decide quien dirige una colección?
+**7. ¿Qué haces si cambias la frecuencia?**
 
 <details><summary>Respuesta</summary>
 
-Qué entra, en qué orden y ritmo, qué aparato acompaña cada volumen, cómo se equilibran riesgo y seguridad, y cuándo conviene cerrar.
-
-</details>
-
-8. ¿Por qué un código de color no debe ser la única señal de materia?
-
-<details><summary>Respuesta</summary>
-
-Porque hay personas que no distinguen ciertos colores y porque la impresión puede variar el tono. Conviene reforzar con palabra, número o forma.
+Avisar antes y facilitar la baja o una opción de menor frecuencia.
 
 </details>
 
@@ -327,70 +403,60 @@ Porque hay personas que no distinguen ciertos colores y porque la impresión pue
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Colección | Collection, series | Libros publicados bajo un nombre y reglas comunes de selección y presentación |
-| Director de colección | Series editor | Persona que responde por la coherencia y la selección de una serie |
-| Criterio de selección | Selection criteria | Regla que determina qué obras se admiten y cuáles no |
-| Fondo | Backlist | Títulos publicados hace tiempo que siguen disponibles y vendiéndose |
-| Título ancla | Anchor title | Obra conocida que da visibilidad a los demás volúmenes |
-| Aparato | Editorial apparatus | Prólogo, notas, cronología y otros materiales que acompañan el texto |
-| Tirada | Print run | Número de ejemplares impresos de una vez |
-| Sello | Imprint | Marca editorial bajo la que se publica un conjunto de libros |
+| Boletín | newsletter | Mensaje periódico a personas suscritas |
+| Doble confirmación | double opt-in | Alta que se completa desde el propio buzón |
+| Tasa de apertura | open rate | Proporción de envíos registrados como abiertos |
+| Tasa de clics | click rate | Proporción con clic en algún enlace |
+| Rebote | bounce | Envío devuelto por no poder entregarse |
+| Entregabilidad | deliverability | Capacidad de llegar al buzón |
+| Lista de exclusión | suppression list | Direcciones a las que no debe escribirse |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `analisis-coleccion.md` con criterio de selección, diseño y público, acompañado de `inventario-coleccion.csv`.
+El artefacto es el diseño del boletín con formulario, bienvenida, calendario y tres envíos.
 
 Lista de verificación:
 
-- [ ] La colección está identificada con editorial, lugar y fechas aproximadas, o se declara que no se conocen.
-- [ ] Hay al menos cinco títulos con la fuente de cada dato.
-- [ ] El criterio está escrito como regla y se señala un caso límite.
-- [ ] El diseño distingue constantes y variables.
-- [ ] Cada afirmación sobre el público está marcada como documentada o inferida.
-- [ ] Existe una sección «Lo que no sé».
+- Promesa clara y coherente con los envíos.
+- Casilla sin marcar y datos mínimos.
+- Confirmación y registro del permiso.
+- Baja en cada envío.
+- Tres números completos y accesibles.
+- Calendario realista.
+- Indicadores con sus límites.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Describe cubiertas y repite la publicidad; no hay regla ni fuentes |
-| Suficiente | Regla clara, inventario con fuentes y diseño descrito |
-| Sólido | Prueba la regla contra casos límite, separa niveles de certeza y discute costos y exclusiones |
+| Insuficiente | Lista sin permiso o sin baja |
+| Suficiente | Alta correcta y tres envíos |
+| Sólido | Además prueba en dispositivos, autentica, protege datos y revisa con prudencia |
 
 ## Límites
 
-Esta clase no enseña a diseñar cubiertas ni a calcular un escandallo; eso corresponde a Tipografía, diseño y producción física y a La editorial como empresa. La historia de las colecciones que se presenta es selectiva y se concentra en ejemplos europeos, hispanos y chilenos; hubo tradiciones importantes en otras lenguas que no se tratan. Las fechas de inicio se refieren al lanzamiento conocido de cada serie y algunas series cambiaron de dueño, formato y criterio, de modo que describirlas con una sola frase simplifica.
+No sustituye el asesoramiento en protección de datos ni en comunicaciones comerciales, que varían por país y afectan especialmente a menores. No enseña la configuración técnica de cada proveedor. Los requisitos de entrega cambian.
 
-Si usas inteligencia artificial para reconstruir un catálogo, trata su lista como hipótesis: es frecuente que invente títulos, números o años plausibles. Verifica cada entrada en un catálogo de biblioteca y declara el uso. Si fotografías cubiertas para tu ficha, recuerda que las ilustraciones pueden tener derechos; usarlas en un trabajo de estudio no autoriza a publicarlas, y eso depende de la ley aplicable. No es asesoría legal. Al diseñar, cuida el contraste y el tamaño de letra del lomo para que sea legible.
-
-### Preguntas frecuentes
-
-**¿Puedo llamar colección a dos libros?** Puedes anunciarla, pero hasta que no haya varios títulos regidos por la misma regla es una intención. Di «primeros dos volúmenes» y publica el criterio.
-
-**¿El director de colección cobra regalías?** Depende del acuerdo. Puede haber honorario fijo, porcentaje o ambos. Conviene dejarlo por escrito.
-
-**¿Una colección digital existe?** Sí, aunque el lomo desaparece. El reconocimiento pasa a la miniatura de la cubierta, al nombre de la serie en los metadatos y al orden numérico que las tiendas muestren.
+Declara el uso de inteligencia artificial y revisa que no invente hechos ni testimonios. No reproduzcas textos ajenos sin permiso. Cuida la accesibilidad y la frecuencia: el buzón de otra persona es un espacio prestado.
 
 ## Fuentes
 
-- Memoria Chilena, Biblioteca Nacional de Chile, «Editora Nacional Quimantú (1971-1973)»: respalda la creación de la empresa, sus colecciones, tiradas, canales y cierre. (oficial, consultada el 2026-12-26) https://www.memoriachilena.gob.cl/602/w3-article-3362.html
-- Penguin Books, cronología de la compañía: respalda el inicio en 1935, el precio de seis peniques y el código de colores. (oficial, consultada el 2026-12-26) https://www.penguin.co.uk/company/about-us/company-history/company-timeline
-- Frédéric Barbier, *Historia del libro*: marco general sobre la edición industrial y sus formatos. (sugerida, no consultada en esta versión)
-- Martyn Lyons, *Books: A Living History*: panorama de formatos populares y series. (sugerida, no consultada en esta versión)
-- Roger Chartier, *El orden de los libros*: relación entre forma material, clasificación y lectura. (sugerida, no consultada en esta versión)
-- Robert Escarpit, *La revolución del libro*: análisis clásico del libro de gran difusión. (sugerida, no consultada en esta versión)
+- Google, directrices para remitentes de correo, https://support.google.com/a/answer/81126. Qué respalda: los requisitos de autenticación, tasa de correo no deseado y baja para envíos a Gmail. Estado: (oficial, consultada el 2026-12-26).
+- Apple, información legal sobre Mail Privacy Protection, https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/. Qué respalda: que el contenido remoto se descarga en segundo plano y el remitente no puede saber cuándo se lee. Estado: (oficial, consultada el 2026-12-26).
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: el consentimiento como base de tratamiento con condiciones propias. Estado: (sugerida, no consultada en esta versión).
+- Directiva 2002/58/CE sobre privacidad en las comunicaciones electrónicas. Qué respalda: la existencia de normas específicas sobre comunicaciones comerciales por correo en la Unión Europea. Estado: (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-La colección enlaza con Edición renacentista y Aldo Manuzio, que ofreció un antecedente de formato coherente, y con Industrialización del libro, que hizo rentable repetirlo. Mira hacia Libro de bolsillo y revolución del paperback, donde la serie barata sale a los quioscos y cambia de escala, y hacia Edición en el siglo XX: grandes casas, donde las colecciones se vuelven parte de catálogos y prestigios. Fuera de este bloque, se conecta con Dirección y gerencia editorial y con Marketing del libro y comunidad.
+Se une con Sitio web y SEO, donde vivirá el formulario, con Comunidad de lectores y clubes y con Medición de campañas.
 
-La siguiente clase, Editoriales latinoamericanas y chilenas: historia, lleva la mirada a la región. Guarda tu ficha: verás que las colecciones fueron una de las herramientas con que varias casas latinoamericanas buscaron lectores, y que su suerte dependió tanto de la política y la economía como del acierto editorial.
+El boletín necesita un lugar propio donde apuntarse y donde quien busca el libro encuentre información fiable. En Sitio web y SEO construirás ese lugar.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.11](../../41/11/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.13 →](../../41/13/README.md)**
+**[← Clase 41.11](../../41/11/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.13 →](../../41/13/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

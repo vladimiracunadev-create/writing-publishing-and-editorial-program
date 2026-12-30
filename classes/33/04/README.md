@@ -1,385 +1,368 @@
 <div align="center">
 
-# 📗 Clase 33.04 — Búsqueda avanzada y operadores
+# 📗 Clase 33.04 — Investigación con IA
 
-**Bloque 33 · Investigación y documentación · clase 4 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 4 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.03](../../33/03/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.05 →](../../33/05/README.md)**
+**[← Clase 33.03](../../33/03/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.05 →](../../33/05/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-En la clase Búsqueda en catálogos y bases de datos aprendiste qué contiene cada recurso, cómo buscar por campos y cómo registrar lo que haces. Aquí vas a hablarle al buscador con más precisión. No hace falta saber programar ni memorizar fórmulas: hace falta entender qué le pides a una máquina y qué entiende ella.
+Vienes de Ideación con IA con una pregunta propia y una lista de comprobaciones pendientes. Ya sabes que un modelo compone texto verosímil, que la sensación de claridad no prueba nada y que no certifica si algo existe. Esta clase aplica todo eso al momento en que la tentación de creer es mayor: cuando necesitas saber algo y la respuesta llega completa, ordenada y en tu idioma.
 
-El caso conductor es el de Inés Carballo, personaje inventado, que prepara un libro de divulgación sobre la conservación de pescado en un pueblo costero ficticio, Cala Fría. Escribe «conservas» en un buscador y le salen recetas, tiendas y precios. Nada sobre cómo se trabajaba en las fábricas hacia 1920. Cambia a «historia conservas» y aparecen empresas actuales contando su propia leyenda. Inés tiene la sensación de que hay algo que no encuentra porque no sabe pedirlo.
+El caso es inventado. Tomás Ibarra, maestro jubilado, escribe la historia del mercado cubierto de su ciudad. Sabe mucho de oídas: que se inauguró «antes de la guerra», que hubo un incendio, que una vendedora llamada Remedios encabezó una protesta. Pregunta a un asistente y recibe tres párrafos con fecha de inauguración, nombre del arquitecto, causa del incendio y una bibliografía de cinco títulos. Se pone contentísimo. Al ir a la biblioteca, dos de los libros no aparecen en ningún catálogo y el arquitecto citado había muerto años antes de la obra.
 
-Vas a producir `cuaderno-consultas.md`: cinco consultas refinadas, con la cadena exacta que usaste y cuántos resultados útiles dio cada una.
+Vas a producir un informe llamado `contraste-investigacion.md` que toma diez afirmaciones de una respuesta generada, las contrasta con fuentes primarias o fiables y señala las que no existen o no se sostienen.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Traducir una pregunta a una cadena de búsqueda con conceptos separados y sinónimos.
-2. Usar frase exacta, exclusión, restricción por sitio, por tipo de archivo y por fecha, comprobando que el servicio las admite.
-3. Combinar condiciones con lógica Y, O y NO y predecir su efecto.
-4. Distinguir ruido de silencio y elegir el ajuste correcto para cada uno.
-5. Buscar con vocabulario de época y en otras lenguas para alcanzar fuentes antiguas.
-6. Registrar consultas y resultados de modo que otra persona las repita.
-7. Reconocer los límites de los operadores y del orden de los resultados.
+1. Explicar por qué una respuesta generada no es una fuente, aunque acierte.
+2. Usar una herramienta para orientarte: vocabulario, términos de búsqueda, tipos de archivo y preguntas.
+3. Distinguir fuente primaria, secundaria y terciaria en tu propio tema.
+4. Comprobar que una referencia existe y que dice lo que se le atribuye.
+5. Reconocer los errores típicos: referencia inventada, mezcla de datos ciertos, desfase temporal y falso consenso.
+6. Documentar una búsqueda de modo que otra persona pueda repetirla.
+7. Decidir qué hacer con lo que no se puede verificar.
 
 ## Por qué importa
 
-La diferencia entre una buena y una mala consulta no es el ingenio: es la claridad sobre lo que quieres. Una cadena vaga devuelve lo más popular, y lo popular rara vez es lo que un libro necesita. Una cadena precisa lleva a la tesis que citó el documento, al informe institucional en formato archivo, a la noticia antigua.
+En un libro, una afirmación impresa adquiere autoridad. Alguien la citará, otro libro la repetirá y, dentro de unos años, un buscador la devolverá como si estuviera establecida. Si Tomás publica un arquitecto equivocado, puede fijar el error en la memoria de su ciudad justamente porque nadie más ha escrito sobre ese mercado.
 
-También hay un motivo de honestidad. Si tu libro afirma que «no hay estudios», el lector merece saber cómo los buscaste. Un cuaderno de consultas convierte una frase de impresión en una afirmación con alcance.
+El riesgo de una herramienta generativa en la investigación no es que se equivoque: las enciclopedias, los periódicos y las personas también se equivocan. Es que sus errores no dejan el rastro habitual. Un libro equivocado se puede localizar, fechar y discutir. Una respuesta compuesta en el momento mezcla lo cierto, lo aproximado y lo inventado con la misma sintaxis, y a menudo no hay de dónde tirar.
+
+La utilidad también es real. Puede decirte cómo se llaman las cosas en los archivos, qué tipo de documento registraría una obra pública, qué preguntas no te habías hecho o cómo leer una abreviatura antigua. Bien usada, acorta el camino hasta la fuente. Lo que no hace es sustituir el último tramo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Frase exacta | Las palabras juntas y en orden | Elimina coincidencias sueltas |
-| Exclusión | Quitar un término que arrastra ruido | Limpia sin reescribir |
-| Restricción por sitio o tipo | Limitar el origen o el formato | Acerca a instituciones y documentos |
-| Sinónimos con O | Unir variantes de un concepto | Recupera lo descrito con otras palabras |
-| Iteración | Cambiar una cosa y observar | Aprende cómo responde el servicio |
+| Orientación | Propone términos, fuentes posibles y preguntas | Ahorra tiempo al empezar |
+| No es fuente | Compone sin garantizar origen | No se cita como prueba |
+| Referencias | Puede fabricar títulos y autores plausibles | Hay que comprobar existencia y contenido |
+| Búsqueda conectada | Recupera páginas y las resume | Añade enlaces que también hay que leer |
+| Triangulación | Varias fuentes independientes | La repetición no es independencia |
+| Registro de búsqueda | Qué, dónde y cuándo | Permite repetir y declarar |
 
 ## La idea, paso a paso
 
-### Qué hace un buscador con tus palabras
+### Qué significa que algo sea una fuente
 
-Cuando escribes una consulta, el sistema no comprende tu intención como lo haría una persona. Compara tus términos con un índice, aplica reglas propias de coincidencia y ordena los resultados según criterios que incluyen relevancia estimada, popularidad, idioma, ubicación e historial, entre otros. Puede añadir sinónimos, corregir lo que cree que es un error o ignorar palabras muy comunes.
+Una **fuente** es algo a lo que puedes remitir a otra persona para que compruebe por sí misma: un documento, una obra, un registro, un testimonio identificado, un objeto. Sus rasgos útiles son que se puede localizar, que permanece razonablemente estable y que tiene un origen: alguien lo produjo, en un momento y por un motivo que se pueden examinar.
 
-Por eso una consulta es una hipótesis: «creo que si pido esto me devolverá aquello». El resultado la confirma o la desmiente. El oficio consiste en leer la respuesta para corregir la pregunta, no en esperar que acierte a la primera.
+Una respuesta generada no cumple bien ninguno. No la puede localizar otra persona, porque quizá reciba otra distinta. Su origen es una mezcla que ni el proveedor puede descomponer frase por frase. No tiene un motivo que puedas interrogar. Por eso no es fuente primaria ni, en sentido estricto, secundaria. Si citas una respuesta porque es ella misma tu objeto de estudio (por ejemplo, un ensayo sobre cómo describen las herramientas los mercados), entonces sí es un documento, y se guarda con fecha e instrucción. Para saber cuándo se inauguró un mercado, no.
 
-Las reglas varían según el servicio y cambian con el tiempo. Lo que funciona en un buscador web puede no funcionar en un catálogo o en una base de artículos. La costumbre sana es mirar la ayuda del servicio que usas y probar el operador con un caso cuyo resultado conoces.
+Que acierte no cambia la categoría. Un rumor acertado sigue siendo un rumor hasta que alguien encuentra el acta.
 
-### Descomponer la pregunta en conceptos
+### Primaria, secundaria, terciaria
 
-Antes de escribir, parte tu pregunta en **conceptos**. La de Inés es: ¿cómo se conservaba el pescado en las fábricas de Cala Fría hacia 1920 y quién trabajaba en ellas? Los conceptos son: el producto (pescado, sardina), el proceso (conservación, salazón, escabeche, lata), el lugar (Cala Fría, la comarca), el periodo (hacia 1920) y las personas (operarias, trabajadoras, jornaleras).
+Una **fuente primaria** es la más cercana al hecho: el acta del ayuntamiento que aprueba la obra, el plano firmado, el periódico de aquellos días, la carta de una vendedora, el testimonio de quien lo vivió. Una **secundaria** analiza o interpreta fuentes primarias: un libro de historia local, un artículo académico. Una **terciaria** resume lo anterior: una enciclopedia, un manual, una cronología.
 
-Para cada concepto escribe una lista de formas de decirlo. No solo sinónimos actuales: también palabras de época, plurales, femeninos, nombres comerciales y términos en otras lenguas. Esa lista es el material con el que construirás cadenas. Sin ella, tu búsqueda depende de la primera palabra que se te ocurrió.
+La categoría depende de la pregunta. El periódico de la época es primario para saber qué se dijo entonces, y puede no ser fiable para la causa del incendio, porque al día siguiente nadie la conocía. El testimonio de la nieta de Remedios es primario sobre lo que se cuenta en la familia y secundario sobre lo que ocurrió en la protesta. Primaria no quiere decir verdadera. Quiere decir cercana, y la cercanía hay que juzgarla.
 
-### Frase exacta
+![Capas anidadas desde el documento original hasta la respuesta generada, mostrando que cada capa añade una mediación y una posibilidad de error](../../../assets/diagramas/clases/33-04-2.svg)
 
-Las comillas piden que las palabras aparezcan juntas y en ese orden. «fábrica de conservas» evita páginas donde «fábrica» y «conservas» aparecen lejos y sin relación. Es útil para nombres, títulos, expresiones fijas y frases cuya procedencia quieres rastrear.
+Las capas muestran cómo cada mediación aleja del hecho y añade ocasiones de error. La respuesta generada aparece fuera del rastro: mezcla capas sin decir cuál usa. La figura sostiene que conviene bajar hacia el centro cuanto más pese la afirmación. No vale como escala de calidad: una buena monografía puede ser mucho más fiable que un documento primario aislado, escrito por alguien con interés en mentir.
 
-Su límite es que descarta variaciones. Si el documento dice «fábrica de las conservas» o «fábricas conserveras», la frase exacta no lo encuentra. Úsala para lo que sabes que se escribe así; para lo incierto, combina varias frases con O o quita las comillas.
+### Para qué sí sirve: orientarte
 
-Un uso muy potente: pegar entre comillas una oración sospechosa de haber sido copiada para ver dónde aparece. Puede mostrar el origen de una frase repetida o, al menos, que circula de forma idéntica. Comprueba la fecha de cada aparición antes de decidir cuál fue primero; los buscadores no garantizan la fecha.
+Hay usos en los que el error de la herramienta es barato porque lo vas a comprobar enseguida.
 
-### Excluir
+**Vocabulario del tema.** Tomás no sabe que un mercado cubierto puede aparecer en los archivos como «plaza de abastos», «mercado de abastos» o por el nombre de la calle. Preguntar por sinónimos históricos le abre búsquedas que no se le habrían ocurrido.
 
-El signo menos pegado al término, en los buscadores que lo admiten, quita los resultados que lo contienen: conservas -receta. Es la forma más rápida de limpiar un ruido constante. Si tu término es ambiguo («banco», «cabo»), excluir el sentido que no quieres ayuda mucho.
+**Mapa de fuentes posibles.** «¿Qué tipos de documentos suele generar una obra municipal y dónde acostumbran a guardarse?» La respuesta típica incluirá actas de plenos, expedientes de obra, licencias, boletines oficiales, hemeroteca y fotografías. No prueba que existan en su ciudad. Le dice qué pedir en el archivo.
 
-Cuidado: excluir es destructivo. Una página sobre la fábrica que mencione de pasada una receta desaparecerá. Excluye palabras que casi solo aparezcan en lo que no quieres y, después, compara con la búsqueda sin exclusión para ver qué perdiste.
+**Preguntas que faltan.** «Hazme preguntas que un historiador haría sobre este mercado.» Aparecen la propiedad de los puestos, el precio del alquiler, quién quedó fuera al inaugurarse, qué había antes en el solar.
 
-### Restringir por sitio y por tipo de archivo
+**Ayuda para leer.** Explicar una fórmula administrativa, convertir una medida antigua, resumir un texto largo que tú le entregas para decidir si lo lees entero. En todos los casos vuelves al original antes de afirmar nada.
 
-El operador site: limita los resultados a un dominio o a una terminación. Puede servirte para buscar solo en la web de una universidad, de un archivo o de un organismo: sardina salazón site:una-universidad.ejemplo. Es como preguntar a una sola institución.
+Lo común a estos usos es que la salida no entra en el libro. Te mueve hacia donde está la prueba.
 
-El operador filetype: pide un formato, por ejemplo PDF. Muchos informes, tesis e inventarios se publican así. conservas industriales filetype:pdf suele acercar a documentos más extensos que las páginas corrientes, aunque un PDF no es por ello más fiable.
+### La referencia inventada
 
-La documentación de ayuda de Google consultada para esta clase describe las comillas, site:, el signo menos, filetype:, before: y after:, y advierte que no debe dejarse espacio entre el operador y su término. Verifica su vigencia antes de fiarte, y no asumas que otros buscadores usan la misma sintaxis.
+El fallo más conocido es la **referencia fabricada**: un título que suena exacto, un autor verosímil, una editorial que existe, un año razonable. A veces es del todo inexistente. Con más frecuencia y más peligro es una mezcla: el autor existe y escribe sobre el tema, el título es parecido a otro, el año no corresponde. O la obra existe y no contiene lo que se le atribuye.
 
-### Fechas
+Comprobar tiene dos niveles, y hay que superar los dos.
 
-Restringir por fecha parece perfecto para una investigación histórica y suele confundir. En un buscador web, la fecha se refiere a la publicación o actualización de la página, no al momento de los hechos. Una página de este año puede tratar de 1920. Limitar la búsqueda a páginas antiguas no te dará documentos antiguos.
+El primer nivel es la **existencia**. Busca en el catálogo de una biblioteca nacional o en catálogos colectivos; para artículos, en bases de datos y registros de identificadores. Los que tienen DOI se pueden consultar en Crossref, cuya interfaz pública devuelve los metadatos que depositan los editores; un DOI que no resuelve o que lleva a otro título es una señal clara. No todo está catalogado: un folleto local puede existir y no aparecer. En ese caso anota «no localizado» y pregunta al archivo o a la biblioteca de la zona. «No localizado» no es «inexistente», pero tampoco permite citarlo.
 
-Para periodos históricos, pon el periodo en las palabras («1920», «años veinte») y usa recursos con fecha del documento: hemerotecas digitales, bibliotecas, archivos. En las bases de artículos, el filtro de fecha es del año de publicación del estudio.
+El segundo nivel es el **contenido**. Abre la obra, busca el pasaje y comprueba que dice eso, con ese alcance. Este paso es el que casi todo el mundo se salta, porque encontrar el libro en el catálogo produce alivio. Una referencia real usada para sostener algo que no dice es un error tan grave como una inventada, y mucho más difícil de detectar.
 
-### Lógica: Y, O, NO
+No pidas a la herramienta que verifique sus propias referencias como si fuera un control. Puede confirmar con aplomo lo que acaba de inventar, o «corregirlo» por otra invención.
 
-La mayoría de buscadores combinan por defecto las palabras como **Y**: quieren todas. Muchas bases de datos permiten escribir los operadores AND, OR y NOT, a veces en mayúsculas y con paréntesis.
+### Las mezclas, el desfase y el falso consenso
 
-**O** sirve para sinónimos: (sardina OR boquerón) amplía. **Y** sirve para cruzar conceptos: (sardina OR boquerón) AND (salazón OR escabeche) AND (fábrica OR conservera). **NO** sirve para excluir. Los paréntesis agrupan, igual que en aritmética: sin ellos, el sistema puede interpretar otra cosa.
+Más traicionero que lo completamente falso es el dato **mezclado**. Una inauguración real de un mercado de otra ciudad con el mismo nombre. Un incendio que ocurrió, con una causa tomada de otro. Un arquitecto que sí trabajó en la ciudad, pero décadas antes. Cada pieza es plausible y el conjunto es falso.
 
-![Comparación de tres operadores lógicos: intersección, unión y exclusión, con su efecto sobre el número de resultados](../../../assets/diagramas/clases/33-04-3.svg)
+El **desfase temporal** aparece con lo que cambia: el nombre de una calle, la denominación de un archivo, una norma, el horario de consulta. La herramienta puede describir como actual lo que dejó de serlo. Verifica en la web oficial y anota la fecha.
 
-La figura compara los tres operadores por su efecto. Sostiene la regla de diseño más útil: O dentro de un concepto, Y entre conceptos. Deja de valer si se da por supuesto que todos los servicios respetan los paréntesis o las mayúsculas; algunos los ignoran sin avisar, y conviene probarlo con una consulta de control.
+El **falso consenso** ocurre cuando la respuesta presenta una sola versión sin decir que hay otras. Sobre hechos discutidos, o poco estudiados, el tono uniforme borra la duda. Pregunta expresamente «¿qué versiones hay y qué apoya cada una?», y aun así trata la lista como pistas. Desconfía en especial de «los historiadores coinciden en que» sin nombres.
 
-### Truncamiento y comodines
+Y hay una cuarta forma: la **confirmación inducida**. Si preguntas «¿verdad que el incendio fue provocado por los dueños?», es fácil que la respuesta acompañe la premisa. Formula preguntas neutras, «¿qué se sabe sobre la causa del incendio?», y después comprueba igualmente.
 
-Muchas bases de datos permiten truncar: conserv* recupera conserva, conservas, conservero, conservación. Algunas usan el asterisco para un número variable de caracteres y el signo de interrogación para uno. Útil para plurales y derivados, especialmente en catálogos y bases académicas.
+### Con búsqueda y con documentos propios
 
-Riesgo: conserv* también recupera «conservador» y «conservatorio». Cuanto más corta la raíz, más ruido. Si tu buscador no admite truncamiento, escribe las formas a mano con O. No todos los buscadores generales admiten comodines como tú esperas; compruébalo.
+Muchos productos buscan en la web antes de responder o trabajan sobre archivos que les das. Eso reduce la invención pura y no elimina el trabajo.
 
-### Proximidad
+![Comparación entre preguntar a un modelo sin documentos, usar uno con búsqueda web y usarlo sobre documentos que tú le entregas](../../../assets/diagramas/clases/33-04-3.svg)
 
-Algunas bases permiten pedir que dos términos aparezcan cerca, con operadores del tipo NEAR o W/n, según el servicio. Es intermedio entre la frase exacta y el Y suelto: «sardina» a pocas palabras de «salazón» suele indicar relación. No es universal; consulta la ayuda.
+La comparación muestra qué cambia en cada modo. Con búsqueda obtienes enlaces, pero la frase puede no corresponder a la página enlazada, la página puede copiar a otra y la selección puede favorecer lo que está mejor posicionado sobre lo más fiable. Sobre tus documentos, la respuesta se ciñe más, pero puede saltarse un pasaje, unir dos que hablan de cosas distintas o completar un hueco con lo aprendido. Las tres columnas terminan en el mismo sitio: abrir y leer. La figura no ordena productos concretos, que cambian deprisa.
 
-### Vocabulario de época
+Con documentos propios aplica una prueba: pide la cita literal y la página de cada afirmación, y coteja. Si la cita no aparece tal cual, desconfía del resto.
 
-Las fuentes antiguas usan sus palabras. Para una fábrica de 1920 puede haber «conservería», «fábrica de salazón», «aceitado», «envasado», «operarias», «obreras». Los nombres de oficios, enfermedades, unidades y lugares cambian. Extrae términos de documentos de la época que ya tengas y de estudios sobre ella. Cada documento leído alimenta la siguiente consulta.
+### Verificar: de la frase a la prueba
 
-Atención a la ortografía: textos antiguos pueden tener grafías distintas y el reconocimiento de caracteres en hemerotecas puede leer mal palabras. Prueba variantes plausibles del error de lectura, como confundir «rn» con «m».
+Una respuesta larga no se verifica «en conjunto». Se descompone.
 
-### Ruido y silencio
+![Secuencia de cinco pasos para convertir una respuesta generada en una afirmación usable: aislar, localizar la fuente, abrirla, cotejar y anotar el veredicto](../../../assets/diagramas/clases/33-04-1.svg)
 
-**Ruido** es recibir muchos resultados que no sirven. **Silencio** es no recibir los que existen. Se curan con movimientos opuestos, y confundirlos es el error más habitual.
+La secuencia convierte un párrafo en líneas comprobables. Sostiene que el veredicto recae sobre una afirmación concreta y no sobre el texto entero, de modo que un párrafo puede tener dos confirmadas, una corregida y una inexistente. No alcanza para juicios e interpretaciones («fue un edificio decisivo para el barrio»), que no se confirman con un documento: se argumentan.
 
-Contra el ruido: frase exacta, exclusión, un concepto más con Y, restricción por sitio o tipo, término más específico. Contra el silencio: quitar restricciones, sinónimos con O, truncamiento, otra lengua, otro recurso, términos más generales.
+Aislar significa escribir una cosa por línea. «El mercado se inauguró en tal año, obra de tal arquitecto, y ardió una década después por un fallo eléctrico» son al menos cuatro afirmaciones: inauguración, autoría, incendio y causa. Si las verificas juntas, encontrarás la fecha y darás por buena la causa.
 
-![Cuatro cuadrantes que cruzan muchos o pocos resultados con alta o baja pertinencia para decidir el siguiente ajuste](../../../assets/diagramas/clases/33-04-2.svg)
+### Triangular sin engañarse
 
-La matriz sitúa cuatro situaciones y la acción de cada una. Sostiene que el diagnóstico va antes del ajuste. Deja de valer si se miden solo cifras: cien resultados pertinentes pueden ser demasiados para un día y dos pueden bastar para una subpregunta menor.
+**Triangular** es apoyar una afirmación en fuentes independientes. La palabra importante es independientes. Diez páginas que repiten la misma frase con los mismos errores son una sola fuente copiada diez veces. Hoy parte de ese contenido repetido puede haber sido generado, lo que hace la trampa más frecuente. Busca de dónde toma cada una el dato. Si todas remiten a lo mismo, o a nada, tienes una fuente o ninguna.
 
-### Una cosa cada vez
+Cuando las fuentes independientes discrepan, no promedies. Di que discrepan, explica cuál te parece más sólida y por qué. «Según el acta, las obras se recibieron en marzo; la prensa habla de una inauguración en mayo» es mejor historia que una fecha elegida en silencio.
 
-Para aprender de una búsqueda, cambia una sola cosa entre una consulta y la siguiente. Si añades comillas, excluyes dos palabras y cambias el sitio a la vez, no sabrás qué produjo el resultado. Anota la cadena, el recurso, la fecha, cuántos resultados te parecieron útiles entre los primeros veinte y qué viste de nuevo.
+### El diario de búsqueda
 
-![Ciclo de cinco pasos en el que se lanza una consulta, se leen resultados, se diagnostica el ruido o el silencio y se reformula](../../../assets/diagramas/clases/33-04-1.svg)
+Anota cada búsqueda: fecha, lugar (catálogo, archivo, base), términos, resultados útiles y vacíos. Los vacíos cuentan: «no hay expediente de obra en el archivo municipal para esos años, según respuesta del personal» es un dato. El diario te evita repetir, permite que otra persona compruebe y es la base de una declaración honrada sobre el uso de herramientas.
 
-El ciclo muestra la iteración. Sostiene que el final de una consulta es el comienzo de la siguiente. Deja de valer cuando alcanzas la saturación: si varias vueltas no traen nada nuevo, cambia de recurso o da por buena la cobertura y escríbelo.
+Guarda las respuestas generadas que usaste como orientación, separadas de tus notas de fuentes. La regla material más útil de la clase es esta: **lo generado nunca vive en la misma carpeta que lo verificado**. Los errores entran en los libros cuando, meses después, ya no sabes si una frase de tus notas salió de un acta o de una conversación.
 
-### El buscador no es neutral
+### Qué hacer con lo que no se verifica
 
-El orden de resultados favorece lo enlazado, lo reciente o lo comercialmente optimizado. Las respuestas resumidas automáticas pueden mezclar o inventar y no sustituyen a la fuente. Si un buscador muestra un resumen, ábrelo como pista y verifica en el documento original. Si usas un asistente conversacional para sugerir cadenas, pruébalas tú: puede proponer operadores que no existen.
+Tienes cuatro salidas. Eliminarlo, que es la correcta para un dato accesorio. Atribuirlo como lo que es: «en el barrio se cuenta que». Dejarlo como pregunta abierta, lo que a menudo es lo más interesante del libro. O seguir buscando, con un plazo. La que no existe es escribirlo en indicativo porque suena bien y sería una pena perderlo.
 
-Varía además la ventana: usa otro buscador, una sesión sin historial o un catálogo. Lo que dos herramientas distintas recuperan es menos dependiente de una sola manera de ordenar.
+### Cifras, citas y superlativos: las tres zonas de peligro
 
-### Leer la página de resultados
+No todas las afirmaciones tienen el mismo riesgo. Tres clases merecen que les dediques atención aunque el resto del párrafo te parezca sólido.
 
-La respuesta a una consulta es un documento que también se lee. Mira la dirección antes de hacer clic: dice quién publica. Mira el fragmento que muestra: ¿coinciden tus términos en la misma frase o están dispersos? Mira qué tipos de sitio dominan: si casi todo son tiendas, tu término tiene un sentido comercial que domina el índice y necesitas otro. Si dominan páginas que repiten la misma frase, sospecha un origen común.
+Las **cifras** parecen exactas y por eso se creen. Un número de puestos, un coste de obra o un porcentaje generado puede no proceder de ninguna parte. Una cifra necesita además unidad, fecha y definición: «ochenta puestos» puede contar los del interior, los de la calle o las licencias concedidas. Cuando verifiques, copia la cifra con su unidad y con lo que la fuente dice que cuenta. Desconfía de los porcentajes sin base: «creció un tercio» no significa nada si no sabes respecto de qué.
 
-Los anuncios se distinguen de los resultados ordinarios con una etiqueta, a veces discreta. No son una señal de calidad. Las sugerencias de búsquedas relacionadas son, en cambio, una fuente útil de sinónimos.
+Las **citas textuales** son la zona más delicada. Una frase entre comillas atribuida a una persona afirma que dijo exactamente eso. Una herramienta puede componer una frase con el tono de alguien, y suena mejor que las auténticas porque está hecha a la medida de tu argumento. No publiques entre comillas nada que no hayas visto en el original o en una fuente que lo reproduzca y diga de dónde lo toma. Si solo tienes una paráfrasis, escríbela como paráfrasis. Y si la cita está en otra lengua, anota quién la tradujo.
 
-### Buscar en otras lenguas
+Los **superlativos y las primicias** («el primer mercado cubierto de la provincia», «la única mujer», «nunca antes») obligan a haber mirado todos los demás casos. Casi nadie lo ha hecho. A menudo el superlativo se origina en un folleto de la época o en el orgullo local y se repite sin examen. Puedes escribir «uno de los primeros que he documentado», que dice lo que sabes, o atribuir la primicia a quien la proclamó.
 
-Para muchos temas hay investigación en inglés, portugués, francés o italiano. Traduce conceptos y no palabras: un traductor automático puede elegir el sentido equivocado de «conserva». Comprueba el término en un título o resumen académico. Anota en tu cadena la lengua usada y, si no puedes leer un resultado, anótalo como «identificado, no leído», en lugar de ignorarlo.
+### Verificar en proporción
 
-### Guardar lo encontrado
+Comprobar tiene un coste, y en un libro largo no puedes dedicar una mañana a cada dato. Ordena las afirmaciones por dos preguntas: qué pasa si está mal y cuánto depende de ella lo que dices. Una afirmación que sostiene un capítulo, que afecta a la reputación de alguien, que puede influir en la salud o el dinero de un lector, o que nadie ha publicado antes, exige la mejor fuente disponible y a ser posible dos independientes. Un dato de ambiente, comprobable en una buena obra de referencia, puede resolverse con ella.
 
-Un resultado puede desaparecer. Cuando algo importe, guarda la referencia completa, la fecha de consulta y, si es lícito, una copia. El servicio Wayback Machine del Internet Archive tiene una función para archivar una página concreta a petición; según su ayuda, guarda esa página una vez, no el sitio entero. Comprueba después que la copia existe y que se ve completa.
+La proporción no es permiso para dejar cosas sin mirar. Es un orden de trabajo. Empieza por lo que más daño haría y reserva tiempo para el final, cuando aparecen las afirmaciones que no sabías que estabas haciendo: el pie de una foto, el texto de contraportada, la frase de una entrevista promocional.
 
-### Del lenguaje de la pregunta al lenguaje del documento
+### Lo que una herramienta puede hacer con la lista, y lo que no
 
-Una pregunta está escrita como tú hablas; un documento está escrito como hablaba quien lo produjo. Entre ambos hay un salto que se salva con una pregunta intermedia: ¿qué palabras usaría el autor del texto que quiero encontrar? Quien redactó una licencia industrial no escribiría «trabajo femenino precario», escribiría tal vez «establecimiento para el aderezo y envasado de pescados». Un periodista escribiría «las obreras de las salazones». Un estudioso actual, «mano de obra femenina en la industria conservera».
+Es razonable pedirle que te ayude a preparar la verificación: «enumera las afirmaciones comprobables de este párrafo mío, una por línea, sin juzgar si son ciertas». Ahorra tiempo y suele detectar supuestos que se te escaparon, como una relación de causa escondida en un «por eso». Comprueba la lista contra el párrafo, porque puede omitir líneas o añadir alguna que no escribiste.
 
-Haz tres columnas: la palabra de tu pregunta, la del documento de la época y la del estudio actual. Cada columna alimenta un recurso distinto: la de época, las hemerotecas y los archivos; la académica, las bases de artículos; la corriente, el buscador general. Si usas solo la tercera, los archivos parecerán vacíos; si usas solo la primera, los estudios modernos no aparecerán.
+También puede sugerir qué tipo de fuente resolvería cada línea. Lo que no debes delegar es el veredicto. La columna de veredicto es tuya, se escribe con el documento delante y lleva su localización: obra y página, expediente, fecha del periódico. Si en el espacio del apoyo solo puedes escribir «confirmado», no has confirmado nada que otra persona pueda revisar.
 
-### Consultas de identidad: nombres, lugares y organizaciones
+### Cuando las herramientas cambian la web que consultas
 
-Buscar una persona o una empresa tiene sus reglas. El nombre completo entre comillas es un buen comienzo, pero las variantes son muchas: apellido antes que nombre, iniciales, grafías alternativas, nombre de casada, razón social que cambió. La fábrica «Conservas Hermanos Ríos» pudo llamarse antes «Ríos y Compañía». Busca ambas y anota de dónde sacaste la variante.
+Investigas en un entorno donde parte de las páginas pueden haber sido compuestas automáticamente. Algunas señales invitan a la cautela: texto fluido y vacío, ausencia de autor y de fecha, fuentes que no se nombran, el mismo párrafo repetido en sitios sin relación. Ninguna es prueba de generación, y un texto escrito por una persona puede tener todas. No necesitas saber quién lo escribió para aplicar el criterio de siempre: ¿de dónde lo saca y puedo llegar hasta allí? Una página que no permite responder no apoya nada, la haya escrito quien la haya escrito.
 
-Para lugares, considera nombres antiguos, divisiones administrativas que han cambiado y formas en otra lengua. Cruza el nombre del lugar con un segundo dato (oficio, fecha, institución) para evitar homónimos. Cuando dos personas o dos pueblos comparten nombre, el dato de contexto es lo único que los separa, y sin él acabarás atribuyendo a uno los hechos del otro.
+Guarda copia o anota la fecha de consulta de las páginas que sí uses, porque pueden cambiar o desaparecer.
 
-### Consultas de origen: frases, imágenes y cifras
+### Personas, archivos y permisos
 
-No siempre buscas un tema; a veces buscas de dónde salió algo. Para una frase atribuida, busca su texto entre comillas y también una parte pequeña y distintiva, porque la atribución puede cambiar la redacción. Para una cifra, busca el número junto con las unidades y el sujeto («ocho mil cajas» con «sardina»), y también escrito con letras. Para una imagen, algunos buscadores permiten buscar por ella; úsalo para hallar usos anteriores, sabiendo que no garantiza el primero.
+La investigación toca a personas. No entregues a un servicio externo testimonios, cartas familiares ni datos de vivos sin permiso y sin saber qué hará el servicio con ellos. Los archivos tienen además condiciones de reproducción. Y una afirmación falsa sobre una persona identificable, por ejemplo atribuirle el incendio, puede dañar y tener consecuencias legales que dependen de la ley aplicable. En esos puntos, el listón de prueba sube y la consulta a un profesional está justificada.
 
-El objetivo de estas consultas es llegar a un origen identificable. Cuando encuentres la aparición más antigua que puedas, sigue sin afirmar que es el origen: puede haber otra no digitalizada.
+### Cómo hablar con un archivo después de preguntar a una máquina
 
-### Consultas en bases de datos
+Las personas que atienden archivos y bibliotecas son la ayuda que más rinde y la que más se olvida. Llega con preguntas concretas y con lo que ya sabes distinguido de lo que supones: «busco documentos sobre la construcción del mercado; una fuente sin comprobar me da este año y este nombre; no los he confirmado». Di que la pista es generada si lo es. Ahorrarás a quien te ayuda el tiempo de buscar un libro fantasma y evitarás que tu suposición contamine la búsqueda.
 
-En una base de artículos o un catálogo, las consultas se construyen con campos: título, resumen, autor, materia, año. Buscar en «título» es más estricto que en «todo el texto»: menos resultados y más centrados. Prueba primero en título y resumen; si apenas hay resultados, amplía al texto completo.
-
-Muchas permiten guardar la consulta y repetirla, o avisarte cuando aparezcan documentos nuevos. Guarda la cadena como texto en tu cuaderno además de en el servicio, porque las cuentas se cierran y las interfaces cambian. Cuando exportes resultados, anota el número total y la fecha: dentro de seis meses la cifra será otra y tu registro debe explicar cuál era la de ahora.
-
-### Lo que los operadores no hacen
-
-Un operador ajusta la coincidencia, no la calidad. Una frase exacta en un sitio dudoso sigue siendo dudosa. Restringir a un tipo de archivo no vuelve fiable un documento. Y ningún operador te muestra lo que no está indexado: documentos tras un formulario, contenidos en imágenes sin texto, fondos sin digitalizar o páginas que piden no ser rastreadas.
-
-Por eso el cuaderno de consultas tiene una última columna: «qué no pudo encontrar este método». Para Inés: no ve las actas municipales en papel, ni las fotografías sin descripción textual, ni las grabaciones sin transcripción. Esa columna le dice qué canal abrir después.
-
-### Ética y cortesía de la consulta
-
-Una consulta queda registrada en muchos servicios. Si investigas un asunto sensible (salud, delitos, datos de personas), piensa qué escribes y desde dónde, y no incluyas datos personales de terceros en la cadena si no hace falta. Cuando un sitio pide que no se automaticen consultas o limita el acceso, respétalo: recoger resultados en masa con programas puede violar sus condiciones. La investigación para un libro rara vez necesita automatizar nada.
-
-### Construir una cadena paso a paso
-
-Para que no parezca magia, mira cómo se arma una cadena completa para la subpregunta «qué operarias trabajaban en las conserveras de la comarca». Primero, los conceptos: la persona (operaria, obrera, trabajadora), la actividad (conserva, salazón) y el lugar (Cala Fría, la comarca). Segundo, las variantes de cada uno unidas con O: (operaria OR obrera OR trabajadora), (conserva OR conservería OR salazón). Tercero, el cruce con Y entre grupos. Cuarto, el ajuste a la sintaxis del recurso: en un buscador web quizá no hagan falta los Y, porque combina por defecto; en una base, probablemente sí.
-
-Antes de lanzarla, pregúntate qué resultado esperas ver. Si esperas actas y obtienes recetas, la cadena pide algo que el índice interpreta de otro modo, y sabrás por dónde ajustar. Si no esperas nada en concreto, cualquier cosa parecerá buena.
-
-### Cuando el resultado parece demasiado bueno
-
-A veces la primera búsqueda devuelve justo la frase que querías: «las operarias ganaban la mitad que los hombres». Es el momento de desconfiar. Una consulta formulada con tu hipótesis dentro atrae las páginas que la afirman, porque el buscador premia la coincidencia de palabras, no la verdad. Si escribes «abandono de los enfermos», aparecerán textos sobre abandono; los que describen cuidado usarán otras palabras y quedarán fuera.
-
-El remedio es lanzar siempre una segunda consulta que no contenga la conclusión: «salarios operarias conserveras», «jornal obreras salazón». Y una tercera con la hipótesis contraria. Compara qué aparece en cada una y anótalo. Si solo la consulta cargada encuentra apoyo, tienes una pista muy débil. Si las tres coinciden en una fuente con datos, has ganado algo de confianza.
-
-### Cambiar de idioma y de formato dentro de la misma estrategia
-
-Para asegurar que no dependes de un solo tipo de documento, repite la cadena central con distintos formatos: páginas, documentos descargables, imágenes, noticias. Cada formato tiene su población: las noticias dan hechos recientes y declaraciones; los documentos descargables, informes y tesis; las imágenes, objetos y lugares. Un mismo asunto puede estar ausente en uno y abundante en otro.
-
-Si tu tema se discutió en otra lengua, adapta también los operadores a lo que admita el servicio y prueba los términos en ambas. No es raro que un estudio en portugués o en italiano sobre industrias conserveras compare con casos españoles y te dé un marco que la literatura local no ofrece. Anótalo como comparación, no como prueba de lo que pasó en tu lugar.
-
-### Alertas y búsquedas que se repiten
-
-Un libro tarda meses y la literatura sigue creciendo. Muchos buscadores y bases ofrecen avisos cuando aparece algo nuevo para una consulta. Activa uno o dos con tus cadenas más productivas y revisa lo que llega en una fecha fija, no cada vez que suene. Si el servicio no ofrece avisos, anota en tu calendario repetir las consultas antes de entregar el manuscrito. Compara el resultado con el registro anterior para ver solo lo nuevo.
-
-La repetición final sirve también como control: si aparece un estudio que contradice tu tesis, es mucho mejor encontrarlo tú antes de publicar que leerlo en una reseña. Escribe en el método de tu libro la fecha de la última búsqueda, porque fija hasta dónde llega lo que afirmas.
-
-### Un error de lectura del reconocimiento de texto
-
-En las hemerotecas digitales conviene un truco más: mirar la imagen de una página en la que sabes que aparece tu término y ver qué texto reconoció el sistema, si ofrece esa capa. Puede que «conserva» haya quedado como «conferva» o que una palabra partida al final de línea se haya leído como dos. Con dos o tres ejemplos de esos fallos puedes construir variantes que recuperen noticias invisibles para la búsqueda normal. Anótalas en la lista de vocabulario, marcadas como «lectura errónea», para no confundirlas con formas que de verdad se usaban.
-
-Del mismo modo, los titulares y los anuncios se leen peor que el cuerpo del texto, porque usan tipografías llamativas. Si buscas publicidad de una fábrica, hojea las páginas de anuncios de unas cuantas fechas en lugar de confiar en el buscador, y anota qué fechas revisaste.
-
-### Cuándo pedir ayuda
-
-Hay un momento en que refinar más no rinde: la consulta está bien, el vocabulario es amplio y sigue el silencio. Entonces el problema puede no ser la cadena, sino que la información no está indexada o no existe. Antes de seguir, pregunta a una persona: un bibliotecario de referencia, el archivo municipal, una asociación de estudios locales. Lleva tu cuaderno. Verán enseguida qué recurso no probaste, qué término usa su fondo o qué documento nunca se digitalizó. Cinco líneas bien escritas sobre lo intentado valen más que una hora de consultas nuevas.
-
-### Comparar dos consultas para aprender
-
-Una forma sencilla de mejorar es ejecutar dos versiones de la misma consulta y mirar qué cambia. Deja fija la pregunta y altera una sola cosa: un sinónimo, unas comillas, un filtro de sitio. Anota qué resultados aparecen en una y no en la otra y pregúntate por qué. Con pocas comparaciones descubrirás qué palabras usa de verdad tu tema y cuáles solo usas tú. Guarda la versión que mejor responda y, junto a ella, una línea sobre lo que deja fuera, para no confundir una búsqueda afinada con una búsqueda completa.
+Pregunta también por lo que no está: fondos sin catalogar, documentos en otro organismo, colecciones particulares, inventarios en papel. Buena parte de lo que necesita una historia local no está en internet ni, por tanto, en lo que un modelo pudo aprender. Esa ausencia es la razón más fuerte para no confundir la respuesta con el estado del conocimiento.
 
 ## Ejemplo guiado
 
-Inés refina una consulta. Los resultados descritos son ficticios.
+### Caso: los tres párrafos de Tomás
 
-**Consulta 1.** conservas Cala Fría. Resultados: tiendas, turismo, una página de una marca. Útiles en los primeros veinte: 1. Diagnóstico: ruido comercial.
+Los datos, nombres y documentos son ficticios. La respuesta recibida decía, resumida:
 
-**Consulta 2.** «fábrica de conservas» «Cala Fría» -tienda -receta. Útiles: 4, incluida una página de una asociación vecinal con fotos. Cambió: frase exacta y dos exclusiones. Nota: repetir sin exclusiones para ver qué se perdió.
+> «El mercado se inauguró en 1928, proyecto del arquitecto Julián Ferrándiz. Sufrió un incendio en 1941 a causa de un cortocircuito. La vendedora Remedios Alcaraz lideró en 1952 una protesta por las tasas. Véanse: A. Soler, *Mercados de la provincia*; M. Vidal, *Hierro y abastos*…»
 
-**Consulta 3.** («salazón» OR «conservería») «Cala Fría». Aparece un artículo sobre salazones en la comarca. Útiles: 5.
+**Paso 1: aislar.** Tomás escribe diez líneas: año de inauguración; arquitecto; que hubo incendio; año del incendio; causa; que Remedios Alcaraz existió; que lideró una protesta; año de la protesta; existencia del libro de Soler; existencia del libro de Vidal.
 
-**Consulta 4.** conservas «Cala Fría» filetype:pdf. Un inventario municipal ficticio en PDF que menciona licencias industriales entre 1915 y 1930. Útiles: 2, pero muy buenos.
+**Paso 2: decidir dónde mirar.** Para la obra, actas de plenos y expediente. Para el incendio, hemeroteca. Para Remedios, padrón accesible según las normas del archivo, prensa y familia. Para los libros, catálogo nacional y biblioteca provincial.
 
-**Consulta 5.** En una hemeroteca digital: operarias conservas Cala. Sin resultados. Prueba: «obreras» y «fábrica de salazón». Aparece una noticia de 1919 sobre un paro. Útiles: 1, decisivo.
+**Paso 3: abrir y cotejar.** Las actas muestran la recepción de la obra en 1931. El plano está firmado por una arquitecta municipal, Pilar Ronda. La prensa confirma un incendio, pero en 1943, y dice que «se desconocen las causas». Una hoja sindical menciona en 1952 una reclamación de vendedoras sin nombrar a nadie. La familia Alcaraz recuerda que la abuela «dio la cara». El libro de Soler no aparece; el de Vidal existe y trata de otra provincia, sin mencionar este mercado.
 
-La tabla final de Inés:
+**Paso 4: veredictos.**
 
-| N.º | Cadena exacta | Recurso | Útiles de 20 | Qué aprendió |
-| --- | --- | --- | --- | --- |
-| 1 | conservas Cala Fría | buscador | 1 | El término arrastra tiendas |
-| 2 | «fábrica de conservas» «Cala Fría» -tienda -receta | buscador | 4 | La frase exacta limpia |
-| 3 | («salazón» OR «conservería») «Cala Fría» | buscador | 5 | La industria se nombra como salazón |
-| 4 | conservas «Cala Fría» filetype:pdf | buscador | 2 | Hay un inventario municipal |
-| 5 | obreras «fábrica de salazón» | hemeroteca | 1 | El vocabulario de época es «obreras» |
+| Afirmación | Veredicto | Apoyo |
+| --- | --- | --- |
+| Inauguración en 1928 | Corregida: recepción en 1931 | Acta de pleno |
+| Arquitecto Ferrándiz | Corregida: firma Pilar Ronda | Plano del expediente |
+| Hubo incendio | Confirmada | Prensa |
+| Incendio en 1941 | Corregida: 1943 | Prensa |
+| Causa eléctrica | Sin verificar; la prensa la desconoce | Ningún documento |
+| Remedios Alcaraz existió | Confirmada | Familia y padrón |
+| Lideró la protesta | Sin verificar; solo memoria familiar | Testimonio |
+| Protesta en 1952 | Confirmada la reclamación | Hoja sindical |
+| Libro de Soler | No localizado | Catálogos |
+| Libro de Vidal | Existe y no dice nada de esto | Lectura del índice |
 
-Su lista inicial de términos tenía tres palabras; al terminar, once. La quinta consulta no habría salido nunca sin la tercera, que le enseñó el vocabulario.
+**Paso 5: reescribir.** Antes: «El mercado, obra de Julián Ferrándiz, se inauguró en 1928». Después: «El ayuntamiento recibió la obra en 1931, según el acta del pleno; el plano lleva la firma de la arquitecta municipal Pilar Ronda».
 
-**Lo que Inés revisa después.** Repite la segunda consulta sin las exclusiones y descubre que una de ellas había borrado una página de un antiguo empleado que mencionaba, de paso, una receta de escabeche que se hacía en la fábrica. La guarda: era un testimonio con nombres de secciones de trabajo que no aparecían en ningún otro sitio. Desde entonces anota junto a cada exclusión «probada sin ella: sí o no».
+Sobre la protesta, Tomás escribe: «En 1952 las vendedoras reclamaron por las tasas. En su familia se recuerda a Remedios Alcaraz como quien dio la cara; no he encontrado un documento que la nombre». La frase es más larga, más honrada y, para un lector, más viva.
 
-**El hallazgo del inventario.** El PDF municipal menciona licencias, no operarias. Inés no lo estira: anota que prueba la existencia de establecimientos autorizados en esos años, no cuántas personas trabajaban ni cómo. Para eso necesitará padrones, nóminas o testimonios, que irán a su lista de búsqueda en archivos.
+Observa el balance. La respuesta acertó en algo importante (hubo incendio, hubo reclamación) y habría llevado al libro cuatro errores y dos referencias inútiles. Su valor estuvo en decirle qué buscar.
 
-**La noticia del paro.** La hemeroteca da un recorte de 1919. Antes de usarlo, lee el número siguiente y el anterior: la primera nota hablaba de «incidentes» y la segunda corregía la hora y el número de establecimientos afectados. Cita la versión corregida y deja constancia de la primera.
+### Segundo caso breve: preguntar de otra manera
 
-Un segundo caso breve. Un autor quiere localizar el origen de la frase «leer es el viaje más barato». La busca entre comillas, encuentra muchas apariciones sin autor y algunas con tres autores distintos. Busca después «el viaje más barato» con cada nombre y con «libro», sin encontrar una obra concreta que la contenga. Conclusión provisional: atribución dudosa; no la citará como de nadie sin una fuente que la documente, y si la usa dirá que circula sin autor verificado.
+En una segunda consulta, Tomás no pide hechos. Pide: «¿Con qué nombres podría figurar un mercado cubierto en actas municipales y qué series documentales convendría pedir?». Usa la lista para redactar su solicitud al archivo. No hay nada que verificar antes de usarla, porque el archivo mismo dirá qué existe.
 
-Un tercer caso, sobre silencio. Una investigadora busca «mujeres lectoras siglo dieciocho» y obtiene muy poco en una base. Prueba con «lectoras», «público femenino» y «biblioteca de señoras», añade el nombre de una región y aparecen estudios sobre inventarios de bienes. La pregunta era buena; las palabras, no.
+### Cómo quedó la sesión en la declaración
+
+Ficticio. En la nota final de su libro, Tomás escribe: «Usé un asistente de texto para obtener nombres con los que buscar en los archivos y para preparar listas de preguntas. Ningún dato de este libro procede de sus respuestas sin haber sido comprobado en un documento o testimonio identificado. Lo que no pude comprobar aparece atribuido a quien me lo contó». La nota describe un uso, un límite y un método, y cada frase puede contrastarse con su diario de búsqueda. No presume de infalibilidad: puede haber errores de lectura o de transcripción, y dice a quién escribir para corregirlos.
 
 ## Práctica
 
-**Materiales:** tu pregunta y sus subpreguntas, un buscador general, un catálogo o base y una hemeroteca o biblioteca digital si la hay; 90 minutos.
+### Taller: diez afirmaciones contra las fuentes
 
-**Paso 1 (15 minutos).** Descompón una subpregunta en conceptos y escribe variantes de cada uno.
+**Materiales.** Un tema que puedas comprobar (local, familiar no sensible o de tu oficio); una herramienta generativa; acceso a catálogos, a una biblioteca o a webs oficiales; una hoja.
 
-**Paso 2 (10 minutos).** Escribe la cadena de partida, ingenua, y anota sus resultados.
+**Tiempo.** Unas dos horas y media, quizá en dos días si visitas un archivo.
 
-**Paso 3 (30 minutos).** Haz cuatro consultas más, cambiando una cosa cada vez: frase exacta, exclusión, O entre sinónimos, restricción por sitio o tipo.
+1. **Preguntas neutras (15 min).** Escribe tres preguntas sin premisas. Pide respuesta con referencias.
+2. **Aislar (20 min).** Numera al menos diez afirmaciones comprobables, incluidas dos referencias.
+3. **Plan (15 min).** Para cada una, anota qué fuente la resolvería y dónde está.
+4. **Buscar y abrir (60 min).** Comprueba existencia y contenido. Lleva el diario de búsqueda.
+5. **Veredictos (20 min).** Confirmada, corregida, inexistente o no localizada, o sin verificar; con el apoyo de cada una.
+6. **Reescribir (15 min).** Escribe un párrafo de ciento cincuenta palabras usando solo lo confirmado y atribuyendo lo dudoso.
+7. **Balance (5 min).** Cuenta cuántas de cada veredicto y escribe qué te habría pasado sin comprobar.
 
-**Paso 4 (15 minutos).** Prueba un recurso distinto con el mejor vocabulario hallado.
+**Entregables.** `contraste-investigacion.md` con la tabla y el párrafo, y `diario-busqueda.md`. Guarda la respuesta original en un archivo aparte, `respuesta-sin-verificar.txt`.
 
-**Paso 5 (10 minutos).** Repite la consulta con exclusión sin la exclusión y compara.
+### Si dos personas verifican el mismo párrafo
 
-**Paso 6 (10 minutos).** Redacta un párrafo con lo aprendido y qué falta.
+Cuando trabajes con alguien, haced la descomposición por separado antes de buscar nada. Las diferencias entre las dos listas son instructivas: una persona habrá visto una causa donde la otra vio solo una fecha, o habrá tomado por opinión un dato comprobable. Acordad la lista común, repartid las líneas y revisad cruzado una muestra: cada una abre tres de las fuentes de la otra y comprueba que el pasaje dice lo anotado. No es desconfianza. Es la forma más barata de descubrir que un número se copió mal o que una paráfrasis fue más lejos que el documento. Anotad también las discrepancias que no resolváis, con las dos lecturas, para que quien edite el libro decida sabiendo que existen.
 
-**Entregables:** `cuaderno-consultas.md` con cinco consultas como la tabla de Inés y la lista de vocabulario antes y después.
+### Qué escribir cuando la respuesta fue útil
 
-**Cómo valorar un resultado útil.** Define el criterio antes de contar, para que las cifras de distintas consultas sean comparables: útil es el resultado que aporta un dato, un documento o un término nuevo para tu subpregunta. Una página que repite lo que ya tienes no cuenta, aunque sea correcta. Una que solo te regala una palabra de época sí cuenta, y conviene marcarlo aparte, porque su valor es para la siguiente consulta.
-
-Cuidado: antes de afirmar que un operador funciona, compruébalo con un caso cuyo resultado conozcas.
+Conviene reconocer también los aciertos, porque el objetivo no es demostrar que la herramienta falla. En tu balance, anota qué pista te llevó a un documento que no habrías encontrado solo y cuánto tiempo costó comprobar las que no llevaban a ninguna parte. Con dos o tres investigaciones así tendrás una idea propia, fundada en tu tema y no en la publicidad ni en el miedo, de para qué te sirve consultarla y para qué no. Esa idea puede cambiar de un asunto a otro: donde hay mucho publicado en tu lengua, las orientaciones tienden a ser más útiles que sobre un mercado de barrio del que casi nadie escribió. Trátalo como una hipótesis de trabajo y vuelve a ponerla a prueba en cada proyecto.
 
 ## Ejercicios
 
-**Ejercicio 1.** Escribe tres versiones de una consulta sobre tu tema: ancha, media y estrecha. Criterio: cada una cambia un elemento y anotas el efecto. Pista: empieza por quitar o añadir un concepto.
+### 1. Cuenta las afirmaciones
 
-**Ejercicio 2.** Construye una cadena con paréntesis para «efectos de la lectura en voz alta en niños pequeños». Criterio: O dentro de cada concepto, Y entre conceptos. Solución orientativa: («lectura en voz alta» OR «lectura compartida») AND (niños OR infancia OR preescolar) AND (lenguaje OR vocabulario), ajustada a la sintaxis del recurso.
+Toma un párrafo generado de ochenta palabras y descomponlo.
 
-**Ejercicio 3.** Toma una frase repetida en internet y busca su origen con frase exacta. Criterio: registras tres apariciones con su fecha y dices qué no puedes concluir.
+**Criterio de aceptación:** cada línea contiene una sola cosa que podría ser falsa por sí sola. **Solución comentada:** fechas, lugares, nombres, relaciones causales y superlativos («el primero», «el mayor») son afirmaciones separadas; los superlativos se olvidan y suelen ser los menos sostenibles.
 
-**Ejercicio 4.** Explica por qué filtrar por «páginas anteriores a 1950» no sirve para hallar periódicos de 1920. Criterio: distingues fecha de publicación de la página y fecha del documento.
+### 2. Caza la referencia
 
-**Ejercicio 5.** Diagnostica: 30 000 resultados sobre «cabo» cuando investigas un cabo geográfico. Propón dos ajustes. Criterio: uno añade contexto y otro excluye, con su riesgo.
+Pide cinco referencias sobre un asunto muy específico y comprueba cada una en dos niveles.
 
-**Ejercicio 6.** Entrega tu cuaderno a otra persona y pídele repetir dos consultas. Criterio: explicas las diferencias que encuentre.
+**Criterio:** para cada una, resultado de existencia y de contenido, con el lugar consultado. **Pista:** buscar solo el título en un buscador general no basta; usa un catálogo.
+
+### 3. Primaria para qué
+
+Para tres documentos de tu tema, di para qué pregunta son primarios y para cuál no.
+
+**Criterio:** al menos un documento cambia de categoría según la pregunta. **Pista:** piensa en quién lo escribió, cuándo y qué podía saber.
+
+### 4. Pregunta inducida
+
+Formula la misma cuestión con premisa («¿por qué fue provocado?») y sin ella. Compara.
+
+**Criterio:** describes la diferencia observada o dices que no la hubo, sin generalizar de una prueba. **Pista:** abre conversaciones separadas para que una no condicione la otra.
+
+### 5. La frase honrada
+
+Reescribe tres afirmaciones sin verificar de modo que puedan publicarse sin engañar.
+
+**Criterio:** el lector sabe quién lo dice y qué falta. **Solución comentada:** «se dice» sin sujeto es débil; «la familia recuerda» o «una hoja sindical afirma» permiten juzgar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Miles de resultados genéricos | Término ambiguo o único | Añadir concepto y frase exacta |
-| Ningún resultado | Restricciones excesivas | Retirar filtros uno a uno |
-| Faltan documentos conocidos | Falta vocabulario de época | Añadir variantes con O |
-| Desaparecen textos buenos | Exclusión demasiado amplia | Comparar con y sin exclusión |
-| Filtro de fecha inútil | Se confunde fecha de página y de hechos | Usar hemerotecas y términos de periodo |
-| No se sabe qué funcionó | Se cambian varias cosas a la vez | Iterar de a una y anotar |
+| Citar libros que no existen | La forma de la referencia parece garantía | Comprobar existencia y contenido antes de anotarla |
+| Encontrar el libro y darlo por bueno | Alivio al ver que existe | Abrirlo y localizar el pasaje |
+| Contar copias como confirmaciones | Se confunde cantidad con independencia | Rastrear de dónde toma cada una el dato |
+| Pedir a la herramienta que se verifique | Parece un segundo control | Verificar fuera |
+| Mezclar notas generadas y verificadas | Comodidad | Carpetas separadas y etiqueta de origen |
+| Preguntar confirmando lo que se quiere oír | Premisa dentro de la pregunta | Reformular en neutro |
+| Escribir en indicativo lo dudoso | No querer perder la anécdota | Atribuir o dejar como pregunta |
 
-El más grave es suponer que la sintaxis que funciona en un sitio funciona en todos. Un catálogo puede ignorar tus comillas o tratar el signo menos como texto, sin avisar. La prueba de control con un caso conocido cuesta un minuto.
+El error más grave es el segundo. Quien descubre que hay referencias inventadas aprende a buscar en el catálogo, y muchos se detienen allí. Pero una obra real con un contenido atribuido falsamente supera esa comprobación y llega a imprenta con aspecto impecable. La regla es simple y laboriosa: no se cita lo que no se ha visto.
 
-El segundo es tomar el resumen automático o el primer resultado como la respuesta. La búsqueda termina cuando abres la fuente y compruebas que dice lo que parecía.
+El de mezclar carpetas es el más silencioso. No duele el día que ocurre; aparece cuando ya no puedes reconstruir de dónde vino una frase y tienes que elegir entre borrarla o volver a investigar.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia hay entre ruido y silencio?
+**1. ¿Por qué una respuesta generada no es una fuente aunque acierte?**
 
 <details><summary>Respuesta</summary>
 
-Ruido: muchos resultados que no sirven. Silencio: no recuperas documentos pertinentes que existen. Se corrigen con ajustes opuestos.
+Porque otra persona no puede localizarla ni rastrear de dónde sale cada frase, y puede variar. El acierto se establece con una fuente, no la sustituye.
 
 </details>
 
-2. ¿Dónde se usa O y dónde Y?
+**2. ¿Cuáles son los dos niveles de comprobación de una referencia?**
 
 <details><summary>Respuesta</summary>
 
-O entre sinónimos de un mismo concepto; Y entre conceptos distintos.
+Que la obra exista con esos datos y que contenga lo que se le atribuye, con ese alcance.
 
 </details>
 
-3. ¿Qué riesgo tiene excluir un término?
+**3. ¿«No localizado» equivale a «inexistente»?**
 
 <details><summary>Respuesta</summary>
 
-Se eliminan documentos útiles que lo mencionan de pasada. Conviene comparar la búsqueda con y sin exclusión.
+No. Algunas publicaciones locales no están catalogadas. Pero mientras no se localice y se lea, no se puede citar.
 
 </details>
 
-4. ¿Qué significa restringir por sitio?
+**4. Cinco webs dan la misma fecha con la misma redacción. ¿Cuántas fuentes tienes?**
 
 <details><summary>Respuesta</summary>
 
-Limitar los resultados a un dominio o terminación concretos, por ejemplo el de una institución, si el buscador admite ese operador.
+Probablemente una, o ninguna si no dicen de dónde viene. La repetición no es independencia.
 
 </details>
 
-5. ¿Por qué cambiar una sola cosa entre consultas?
+**5. ¿Qué usos de la herramienta tienen poco riesgo en investigación?**
 
 <details><summary>Respuesta</summary>
 
-Para saber qué produjo el cambio y aprender cómo responde el servicio.
+Los que no introducen su salida en la obra y se comprueban enseguida: términos de búsqueda, tipos de documentos posibles, preguntas y ayuda para leer un texto que luego se coteja.
 
 </details>
 
-6. ¿Qué hay que comprobar antes de fiarse de un operador?
+**6. ¿Qué mejora y qué no la búsqueda conectada?**
 
 <details><summary>Respuesta</summary>
 
-Que el servicio lo admite y con qué sintaxis, en su ayuda vigente y con una consulta de control.
+Aporta enlaces y reduce la invención sin base. No garantiza que la frase corresponda a la página, ni que la página sea fiable o independiente.
 
 </details>
 
-7. ¿Cómo aprovechas un documento antiguo para buscar mejor?
+**7. ¿Qué haces con una anécdota valiosa sin documento?**
 
 <details><summary>Respuesta</summary>
 
-Extrayendo de él nombres de oficios, procesos y lugares tal como se escribían y añadiéndolos como variantes.
+Atribuirla a quien la cuenta, dejarla como pregunta abierta o seguir buscando. No afirmarla como hecho.
 
 </details>
 
-8. ¿Qué indica que has llegado a la saturación?
+**8. ¿Para qué sirve anotar las búsquedas sin resultados?**
 
 <details><summary>Respuesta</summary>
 
-Varias consultas con términos y recursos distintos ya no traen documentos nuevos pertinentes; conviene escribir ese criterio.
+Para no repetirlas, para que otra persona sepa qué se consultó y para poder decir con honradez que no se halló documentación.
 
 </details>
 
@@ -387,66 +370,75 @@ Varias consultas con términos y recursos distintos ya no traen documentos nuevo
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Operador | search operator | Símbolo o palabra que ajusta cómo se interpreta la consulta |
-| Frase exacta | exact phrase | Palabras juntas y en orden, entre comillas |
-| Operadores lógicos | boolean operators | Y, O, NO para combinar condiciones |
-| Truncamiento | truncation | Recuperar varias terminaciones de una raíz |
-| Proximidad | proximity search | Exigir que dos términos estén cerca |
-| Ruido | noise | Resultados no pertinentes |
-| Silencio | missed results | Documentos pertinentes no recuperados |
-| Saturación | saturation | Punto en que nuevas búsquedas no aportan |
+| Fuente primaria | primary source | Documento o testimonio cercano al hecho que se estudia. |
+| Fuente secundaria | secondary source | Obra que analiza o interpreta fuentes primarias. |
+| Fuente terciaria | tertiary source | Síntesis de referencia sobre lo ya estudiado. |
+| Referencia fabricada | fabricated citation | Cita de una obra inexistente o con datos inventados. |
+| Triangulación | triangulation | Apoyo de una afirmación en fuentes independientes. |
+| DOI | digital object identifier | Identificador persistente de un objeto digital, habitual en artículos. |
+| Diario de búsqueda | search log | Registro de qué se buscó, dónde, cuándo y con qué resultado. |
+| Atribución | attribution | Indicación de quién sostiene una afirmación. |
+| Premisa inducida | leading question | Suposición incluida en la pregunta que orienta la respuesta. |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `cuaderno-consultas.md` con cinco consultas refinadas, la cadena exacta y los resultados útiles de cada una.
+El artefacto es `contraste-investigacion.md`: un informe que contrasta diez afirmaciones de una IA con fuentes primarias y señala las inexistentes.
 
 Lista de verificación:
 
-- Cada consulta anota cadena literal, recurso y fecha.
-- Se cambió una cosa por vez y se dice cuál.
-- Hay al menos un uso de frase exacta, uno de O y uno de restricción o exclusión.
-- El vocabulario final es más amplio que el inicial.
-- Se indica qué quedó sin encontrar.
+- Hay al menos diez afirmaciones aisladas, numeradas.
+- Cada una tiene veredicto y apoyo localizable.
+- Las referencias se comprobaron en existencia y contenido.
+- Lo no localizado se distingue de lo desmentido.
+- El diario de búsqueda permite repetir el trabajo.
+- El párrafo final no afirma nada sin verificar.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Consultas sueltas sin cadena exacta ni conteo. |
-| Suficiente | Cinco consultas registradas con operadores básicos. |
-| Sólido | Además, diagnóstico de ruido y silencio, comparación con exclusiones y vocabulario de época. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Descomposición | Párrafos enteros con un veredicto | Una afirmación por línea | Incluye causas y superlativos |
+| Fuentes | Páginas sin origen | Fuentes identificadas y abiertas | Primarias donde el peso lo exige, con discrepancias explicadas |
+| Honradez | Oculta vacíos | Los marca | Propone cómo resolverlos |
 
 ## Límites
 
-La sintaxis y el comportamiento de los buscadores cambian; lo descrito es orientativo y debe verificarse en la ayuda de cada servicio. Los conteos aproximados de resultados que muestran algunos buscadores no son fiables como medida; cuenta tú los útiles en una muestra. Los ejemplos del pueblo, las fábricas y los documentos son inventados.
+La clase enseña a no confundir una respuesta con una prueba. No sustituye la formación en historia, periodismo o documentación, ni la crítica de fuentes en profundidad, que se trabaja en el bloque de Investigación y documentación.
 
-No uses operadores para acceder a información que no está destinada a ser pública ni a datos personales; que algo sea encontrable no autoriza a usarlo. La protección de datos y el acceso dependen de la ley aplicable y no es asesoría legal. Declara la ayuda de herramientas de inteligencia artificial y verifica cada propuesta. Presenta las cadenas en texto, no como capturas, para que sean legibles con lector de pantalla.
+No todo es verificable. Hay hechos sin rastro y archivos perdidos. Reconocerlo forma parte del resultado. Los criterios de prueba varían entre disciplinas y géneros: una memoria personal admite el recuerdo como recuerdo; un reportaje exige confirmación independiente.
 
-### Preguntas frecuentes
+Las capacidades de búsqueda y de cita de los productos cambian deprisa. No asumas que una función se comporta igual que la última vez. Sobre acceso: no todo el mundo puede desplazarse a un archivo; muchos atienden consultas por correo o teléfono, y pedir copias accesibles es legítimo.
 
-**¿Sirve buscar imágenes?** Sí, como pista: una imagen puede llevar a un fondo o a una publicación. Localiza siempre el origen y sus condiciones de uso.
+Sobre derechos y privacidad, cita con brevedad, respeta las condiciones de reproducción y no entregues a terceros testimonios que te confiaron. Nada de esto es asesoría legal.
 
-**¿Cuántos resultados hay que revisar?** No hay un número universal. Fija uno por consulta, por ejemplo veinte, para poder comparar consultas entre sí.
+### ¿Puedo citar la herramienta en la bibliografía?
 
-**¿Conviene guardar las cadenas que fallaron?** Sí. Una cadena fallida con su explicación evita repetirla y enseña cómo nombra las cosas el recurso. Además, si tu libro dice que no se encontró algo, las consultas fallidas son parte de la prueba de que lo intentaste con seriedad.
+Como apoyo de un hecho, no. Si la respuesta es objeto de tu estudio o la regla que te aplica exige declarar el uso, se describe con fecha, producto e instrucción en una nota o en la declaración.
+
+### ¿Y si el tema es tan pequeño que no hay fuentes secundarias?
+
+Entonces tu trabajo es precisamente crear la primera. Apóyate en documentos y testimonios identificados, di lo que no consta y conserva tu diario para quien venga después.
 
 ## Fuentes
 
-- Google, ayuda de búsqueda web sobre cómo refinar búsquedas. Qué respalda: los operadores de frase exacta, exclusión, sitio, tipo de archivo y fechas y la regla de no dejar espacio. (oficial, consultada el 2026-12-26) https://support.google.com/websearch/answer/2466433
-- Internet Archive, ayuda sobre el uso de la Wayback Machine. Qué respalda: la función de archivar una página a petición y su alcance. (oficial, consultada el 2026-12-26) https://help.archive.org/help/using-the-wayback-machine/
-- Cochrane, Cochrane Handbook for Systematic Reviews of Interventions, capítulo sobre búsqueda y selección de estudios. Qué respalda: combinar con O dentro de un concepto y con Y entre conceptos, y la cautela ante NO. (oficial, consultada el 2026-12-26) https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04
-- Ayuda de las bases de datos académicas que uses. Qué respalda: truncamiento, proximidad y sintaxis propios. (sugerida, no consultada en esta versión)
-- Umberto Eco, Cómo se hace una tesis, edición en español. Qué respalda: la búsqueda paulatina a partir de lo encontrado. (sugerida, no consultada en esta versión)
+- Crossref, documentación de la interfaz REST API. Qué respalda: que los metadatos depositados con DOI pueden consultarse públicamente para comprobar referencias (oficial, consultada el 2026-12-26).
+- NIST, página oficial del *AI Risk Management Framework*. Qué respalda: la atención a la fiabilidad y al contexto de uso de los sistemas (oficial, consultada el 2026-12-26).
+- Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams y otros, *The Craft of Research*. Qué respalda: el paso de la pregunta a la evidencia y el uso de fuentes primarias y secundarias (sugerida, no consultada en esta versión).
+- Umberto Eco, *Cómo se hace una tesis*. Qué respalda: la disciplina de citar solo lo consultado y distinguir lo visto de segunda mano (sugerida, no consultada en esta versión).
+- Craig Silverman (ed.), *Verification Handbook*. Qué respalda: métodos de verificación de contenidos y de rastreo de origen (sugerida, no consultada en esta versión).
+- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: la supervisión humana y la transparencia (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Ya sabes pedir con precisión en buscadores y bases. Hay un saber que no está en ninguno: cartas, registros, periódicos antiguos y recuerdos. Archivos, hemerotecas y fuentes orales enseña a llegar a él. Después, Gestión de notas y bibliografía te ayudará a no perder lo hallado, y Revisión sistemática y estado del arte mostrará cómo se formaliza una estrategia de búsqueda.
+La verificación se desarrolla en Alucinaciones y fact-checking. El bloque de Investigación y documentación profundiza en preguntas, tipos de fuente, catálogos y archivos, y Bibliotecología, catalogación y preservación explica cómo se describen las obras que buscas. El diario de hoy alimenta Registro de procedencia de intervenciones.
+
+El siguiente paso es Consistencia con IA. Cambia la dirección de la mirada: en lugar de preguntar si algo es cierto en el mundo, preguntarás si tu texto se contradice a sí mismo, que es una tarea donde la herramienta tiene el material delante y, aun así, hay que vigilarla.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.03](../../33/03/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.05 →](../../33/05/README.md)**
+**[← Clase 33.03](../../33/03/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.05 →](../../33/05/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

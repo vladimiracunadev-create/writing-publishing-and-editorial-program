@@ -1,425 +1,424 @@
 <div align="center">
 
-# 📗 Clase 25.11 — Papel: tipos, gramaje y volumen
+# 📗 Clase 25.11 — Reedsy Studio
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 11 de 24**
+**Bloque 25 · Software y producción editorial · clase 11 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.10](../../25/10/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.12 →](../../25/12/README.md)**
+**[← Clase 25.10](../../25/10/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.12 →](../../25/12/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Hasta aquí trabajaste con lo que se imprime: letras, páginas, colores e imágenes. Ahora toca aquello sobre lo que se imprime. En la clase de legibilidad viste que el tono y la opacidad del soporte afectan la lectura; en la de color, que el papel absorbe tinta y modifica los tonos. Aquí aprenderás a nombrar esas propiedades y a pedirlas.
+En las clases anteriores pasaste de procesadores a herramientas de texto plano: Markdown, Pandoc, LaTeX y Git. Ganaste control y pagaste con aprendizaje. Esta clase mira hacia el otro extremo: un entorno en línea, pensado para producir libros, donde escribes en el navegador, ordenas las partes, eliges un estilo y descargas los archivos. Traes de «Elegir herramientas: criterios y flujo de trabajo» el método para juzgarlo, y de «Pandoc y conversión de formatos» la costumbre de no creer en ninguna salida sin abrirla.
 
-El caso conductor es el de Tobías Lemunao, personaje inventado, que produce *Cuentos del paradero*, una colección ficticia de relatos de 192 páginas. Quiere que el libro «se sienta con cuerpo» en la mano, sin que se encarezca ni pese demasiado, porque lo venderá en ferias y lo enviará por correo.
+Reedsy Studio es el editor en línea de Reedsy, una empresa que además mantiene un mercado de profesionales editoriales, como correctores y diseñadores. El editor se conoció antes con otro nombre, como editor de libros de Reedsy. Combina escritura, organización por capítulos, un formato guiado y exportación a formatos de libro.
 
-Vas a producir un conjunto de **muestras de tres papeles con su tipo, gramaje y volumen, y el cálculo de grosor para un libro**. Las muestras pueden ser recortes que consigas en una imprenta o papelería, o incluso hojas de libros que ya no uses, con sus datos marcados como desconocidos cuando no los tengas.
+Una advertencia que gobierna toda la clase: las funciones, las plantillas, los límites y las condiciones de un servicio comercial cambian, y no se consultaron para esta versión. Lo que se describe aquí es el tipo de herramienta y la manera de evaluarla. Cada afirmación concreta sobre lo que hoy permite debes comprobarla en su sitio oficial y dentro de la propia aplicación, anotando la fecha.
+
+El caso conductor es ficticio. Nicanora Valdivia terminó una colección de cuentos breves y quiere un EPUB para enviarlo a lectores y un PDF para imprimir unos ejemplares. No quiere aprender órdenes ni pagar un programa antes de saber si le sirve. Vas a producir un libro de prueba exportado a EPUB y PDF, con una nota de los límites que detectaste.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al finalizar podrás:
 
-1. Distinguir papeles estucados y sin estucar, blancos y ahuesados, vírgenes y reciclados.
-2. Explicar qué miden el gramaje y el volumen y por qué no son lo mismo.
-3. Estimar el grosor del bloque y el peso de un libro a partir de sus datos.
-4. Relacionar opacidad y absorción con la calidad de la lectura y de la imagen.
-5. Reconocer la dirección de fibra y sus efectos.
-6. Pedir un papel con datos verificables y preguntar por sustitutos.
+1. Describir qué resuelve un editor de libros en línea y qué deja fuera.
+2. Preparar un manuscrito para importarlo con estructura limpia.
+3. Organizar preliminares, cuerpo y finales y explicar la función de cada parte.
+4. Exportar a EPUB y PDF y revisar cada archivo según su destino.
+5. Detectar y documentar límites de personalización mediante pruebas con casos difíciles.
+6. Evaluar riesgos de dependencia: cuenta, conexión, condiciones, datos y salida.
+7. Recomendar o descartar la herramienta para un proyecto concreto, con fecha y evidencia.
 
 ## Por qué importa
 
-El papel es, en muchos libros, una parte grande del costo de producción y casi la totalidad de lo que se toca. Decide si el libro pesa, si abre con gusto, si las fotos brillan o se apagan, si la página de atrás se trasluce y si el lomo admite un título.
+El problema auténtico es la distancia entre tener un manuscrito y tener un libro. Muchas personas escriben bien y se atascan en la página de derechos, los márgenes, la tabla de contenido o el archivo digital. Un editor guiado promete acortar esa distancia. Puede cumplirlo para muchos libros y fallar justo en el tuyo.
 
-También es fuente de malentendidos. Dos personas dicen «papel de ochenta gramos» y esperan el mismo grosor, y reciben libros que difieren en varios milímetros. El diseñador hizo la cubierta para un lomo que ya no existe. Ese tipo de fallo se evita con dos datos más y una confirmación.
+La pregunta útil no es si la herramienta es buena, sino si el resultado que produce es aceptable para tu libro, tu lector y tu canal de publicación. Eso solo se sabe probando con tu material, incluidas sus partes más incómodas.
 
 | Tema | Mecanismo | Por qué importa |
-| --- | --- | --- |
-| Tipo de superficie | El estuco sella y alisa las fibras | Cambia color, detalle y brillo |
-| Gramaje | Peso por unidad de superficie | Fija el peso y parte del precio |
-| Volumen | Espesor en relación con el gramaje | Fija el lomo y la sensación de grosor |
-| Opacidad | Cuánto tapa lo que hay detrás | Evita que se transparente el reverso |
-| Fibra | Orientación preferente de las fibras | Afecta apertura y ondulación |
-| Origen | Fibra virgen o recuperada, certificada o no | Permite decidir y declarar con honestidad |
+|---|---|---|
+| Editor en el navegador | El trabajo se guarda en servidores del proveedor | Comodidad y dependencia van juntas |
+| Importación | Traduce tu archivo a la estructura interna | Lo que no entienda se altera |
+| Partes del libro | Preliminares, capítulos, finales | Ordenan la lectura y la navegación |
+| Plantillas de estilo | Decisiones de diseño ya tomadas | Rapidez a cambio de libertad |
+| Exportación | Genera EPUB y PDF | Son productos distintos que se revisan distinto |
+| Salida del servicio | Lo que puedes descargar | Define cuánto te costará cambiar |
 
 ## La idea, paso a paso
 
-### De qué está hecho
+### Qué es un editor de libros en línea
 
-El papel es una red de fibras, sobre todo de celulosa procedente de madera, que se depositan desde una suspensión en agua, se prensan y se secan. A la pasta se le añaden cargas minerales, colas y a veces tintes o blanqueantes. Cada elección del fabricante se traduce en una propiedad que tú percibes.
+Un editor de libros en línea es una aplicación que funciona en el navegador y que entiende la forma de un libro. A diferencia de un procesador de uso general, que te ofrece una página en blanco y cientos de funciones, te propone una estructura: capítulos en una lista, lugares para la portadilla o los agradecimientos, un conjunto reducido de elementos de texto y unos estilos entre los que elegir.
 
-La forma de obtener las fibras importa. La pasta **química** separa las fibras disolviendo buena parte de la lignina, el material que las une en la madera; da papeles más estables. La pasta **mecánica** muele la madera y conserva la lignina; rinde más y da volumen y opacidad, pero tiende a amarillear con la luz y el tiempo. Un periódico viejo es el ejemplo que todos han visto. Si tu libro debe durar, pregunta por papeles de conservación; existe la norma ISO 9706 sobre requisitos de permanencia del papel para documentos.
+Esa reducción es su virtud y su límite. Hay menos maneras de estropear el formato porque hay menos maneras de dar formato. No puedes llenar el manuscrito de veinte fuentes. Tampoco puedes, si la aplicación no lo previó, colocar una ilustración que envuelva el texto de una forma particular o diseñar una apertura de capítulo que no esté entre las ofrecidas.
 
-La fibra **reciclada** proviene de papel ya usado. Puede ser una parte o el total de la mezcla. Hoy existen reciclados de aspecto muy variado, desde grisáceos con motas hasta casi indistinguibles del virgen. No presupongas el aspecto: pide muestra.
+Entiéndelo como un taller con pocas herramientas bien elegidas. Para hacer una estantería sencilla es ideal. Para tallar un mueble a medida, no.
 
-### Estucado y sin estucar
+### Qué no es
 
-Un papel **sin estucar**, a veces llamado *offset* por el proceso para el que se fabrica o *bond* en algunos usos comerciales, deja las fibras a la vista. Es poroso: la tinta penetra. Al tacto se siente áspero o suave según el acabado mecánico.
+Conviene separar el editor de tres cosas con las que se confunde. No es una editorial: que el archivo salga de una plataforma no significa que alguien haya aceptado, corregido o distribuido tu libro. No es una tienda: producir un EPUB no lo pone a la venta en ningún sitio; para eso hay que darlo de alta en un canal, con sus propias condiciones. Y no es un servicio de corrección: el texto sale tan bien escrito como entró.
 
-Un papel **estucado**, o cuché, recibe una capa de pigmentos minerales y aglutinante que rellena los huecos. La tinta se queda arriba, los puntos se mantienen definidos y los colores se ven más densos. Puede ser brillante, semimate o mate. El brillante realza la imagen y refleja las lámparas; el mate reduce reflejos y suele ser más cómodo cuando hay texto junto a las imágenes, aunque algunos mates marcan con el roce de la tinta.
+Tampoco conviene confundir el editor con el mercado de profesionales de la misma empresa. Puedes usar uno sin el otro. Si contratas a alguien, el acuerdo, el alcance y los plazos se discuten como en cualquier encargo, y lo que ofrezca la plataforma como intermediaria, incluidas sus comisiones o garantías, hay que leerlo en sus condiciones vigentes.
 
-Un matiz de nomenclatura: «offset» nombra a la vez un sistema de impresión y, en el habla de muchas imprentas, un tipo de papel sin estucar. Un papel llamado offset puede usarse en una máquina digital, siempre que el fabricante y la máquina lo admitan. Cuando pidas, di «sin estucar» y evitas la confusión.
+Esta distinción importa porque la comodidad de un entorno integrado puede dar la sensación de que todo el proceso está cubierto. Un autor que exporta sus archivos todavía tiene pendiente la corrección, la cubierta, los identificadores cuando correspondan, los metadatos comerciales, el precio y la difusión.
 
-### Blanco, ahuesado y reflejo
+### La cuenta y lo que implica
 
-El **tono** va del blanco muy frío, con blanqueantes ópticos que devuelven un matiz azulado, al crema intenso. En narrativa se usan a menudo ahuesados o cremas porque reducen el deslumbramiento, aunque la preferencia es en parte costumbre. En libros con fotografías en color, un papel crema entibia todo: los cielos pierden frialdad y las pieles viran hacia el amarillo. Si quieres ambas cosas, texto descansado y fotos fieles, tendrás que elegir prioridades o imprimir un cuadernillo de imágenes en otro papel.
+Para usar un servicio así creas una cuenta. Antes de hacerlo lee las condiciones de uso y la política de privacidad. Busca respuestas a preguntas concretas: ¿quién conserva los derechos sobre lo que subes?, ¿pueden usar tu texto para algún fin además de prestarte el servicio?, ¿qué pasa con tus libros si cierras la cuenta o si el servicio deja de ofrecerse?, ¿dónde se guardan los datos? Las respuestas cambian, y no se consultaron para esta versión. Guarda la fecha y, si puedes, una copia de lo que leíste.
 
-No confundas **blancura** con calidad. Son propiedades distintas. Un papel muy blanco puede ser mediocre y uno crema, excelente.
+Usa una contraseña única y, si se ofrece, un segundo factor de verificación. Tu manuscrito inédito vive detrás de ese acceso. Quien pierde el correo asociado puede perder también la puerta de entrada.
 
-![Cuatro cuadrantes que cruzan papel estucado o sin estucar con tono blanco o ahuesado y describen para qué suele convenir cada uno](../../../assets/diagramas/clases/25-11-2.svg)
+![Cuatro capas anidadas de dependencia al usar un servicio web: conexión, cuenta, condiciones del proveedor y formatos de salida](../../../assets/diagramas/clases/25-11-3.svg)
 
-La matriz cruza las dos decisiones más visibles. La conclusión es que superficie y tono se eligen según el contenido y el uso, y que no hay un cuadrante ganador. No vale como regla: hay libros de arte en papel sin estucar, elegido por su tacto y aceptando que el color será más suave, y hay novelas en blanco que se leen muy bien.
+La figura ordena las dependencias desde la más inmediata a la que más pesa a largo plazo. La conexión puede fallar un rato; las condiciones pueden cambiar para siempre; y los formatos de salida deciden cuánto te costaría marcharte. El esquema no mide la probabilidad de cada fallo: te sirve para preguntar, capa por capa, qué harías.
 
-### Gramaje
+### Preparar el manuscrito antes de importar
 
-El **gramaje** es el peso de un metro cuadrado de papel, en gramos. Se escribe g/m². Es la medida habitual en gran parte del mundo. En otros mercados, especialmente en Estados Unidos, se usan «libras» referidas al peso de una resma de cierto tamaño básico, que cambia según la categoría del papel; por eso una cifra en libras no se compara directamente con otra de distinta categoría. Pide gramos o una tabla de conversión del proveedor.
+La importación traduce tu archivo a la estructura de la aplicación. Como toda traducción, funciona mejor cuanto más claro es el original. Antes de subir nada:
 
-En interiores de libro de texto son frecuentes gramajes de entre unos 60 y 100 g/m²; en libros ilustrados, de unos 100 a 170; en cubiertas de rústica, cartulinas de unos 220 a 350. Son rangos orientativos para saber qué preguntar, no especificaciones.
+Usa estilos de título reales para cada capítulo, y ningún título hecho a base de negrita grande. Quita las líneas vacías usadas para empujar texto, las tabulaciones de sangría y los espacios dobles. Acepta o rechaza los cambios registrados y resuelve los comentarios, porque no sabes cómo los tratará. Convierte en notas reales las que escribiste a mano. Marca las separaciones de escena de una sola manera. Y guarda una copia intacta.
 
-El gramaje es peso, **no grosor**. Este es el punto que hay que fijar. Un metro cuadrado de 80 gramos puede estar muy compactado y fino, o esponjoso y grueso.
+Después de importar, no des nada por hecho. Cuenta los capítulos, mira el primero y el último párrafo de cada uno, busca una cursiva que sabes que existe, una nota, una raya de diálogo, unas comillas angulares. Los fallos de importación son silenciosos: nadie te avisa de que un párrafo se unió a otro.
 
-### Volumen y calibre
+### Los elementos del texto corriente
 
-El **calibre** es el espesor de una hoja, normalmente en micras o milésimas de milímetro. El **volumen** específico relaciona ese espesor con el gramaje: cuánto espacio ocupa cada gramo. En el habla de imprenta se expresa a menudo como un número sin unidad visible, por ejemplo «volumen 1,5», que significa 1,5 centímetros cúbicos por gramo.
+Dentro de un capítulo, un editor de este tipo trabaja con un repertorio cerrado: párrafos, subtítulos de algunos niveles, citas, listas, notas, imágenes, separadores de escena, cursivas y negritas. Antes de escribir mucho, averigua cuál es el repertorio en la versión que tienes, porque determina cómo debes resolver cada necesidad de tu texto.
 
-La relación es sencilla: espesor en micras igual a gramaje por volumen. Un papel de 80 g/m² con volumen 1,25 mide unas 100 micras. Uno de 80 con volumen 1,8 mide unas 144. Mismo peso, casi un 45 por ciento más de grosor.
+Para cada función de tu libro pregunta qué elemento la representa. Una carta dentro de un cuento puede ser una cita en bloque. Un mensaje de teléfono quizá también, y entonces cartas y mensajes se verán iguales. Si la diferencia importa para entender la historia, resuélvela en el texto, con una línea que presente cada una, en lugar de confiar en un matiz visual que no puedes crear.
 
-La consecuencia editorial es clara. Con un papel de mucho volumen, un libro corto parece más sustancioso sin pesar más. Con uno compacto, un libro muy largo se vuelve manejable. Pero el papel voluminoso suele ser más poroso y blando: puede recibir peor las imágenes y aplastarse más. Cada propiedad tiene precio.
+Las notas tienen su propia complicación. En papel pueden ir al pie o al final del capítulo; en digital suelen convertirse en enlaces. Comprueba dónde las coloca la herramienta en cada salida y si puedes elegir. En un libro con muchas notas largas, esa decisión cambia la experiencia de lectura.
 
-Ojo con la palabra «volumen» en catálogos: algunos hablan de «mano», en inglés *bulk*, y algunos proveedores extranjeros expresan la relación al revés, como páginas por pulgada (*pages per inch*). Pregunta siempre la unidad.
+Las imágenes piden tres comprobaciones: que la resolución baste para imprimir al tamaño elegido, que puedas escribir texto alternativo y que su posición sea razonable en ambos formatos. Si la aplicación no deja describirlas, anótalo como límite de accesibilidad, no como detalle.
 
-### Calcular el grosor del bloque
+### La anatomía del libro dentro del editor
 
-Primero, hojas y no páginas. Una hoja tiene dos páginas. Un libro de 192 páginas tiene 96 hojas. Cuentan todas: portadillas, blancas y créditos.
+Un libro tiene tres zonas. Los preliminares van antes del texto: portadilla, página de derechos, dedicatoria, epígrafe, prólogo. El cuerpo son los capítulos o relatos. Los finales van después: agradecimientos, nota sobre el autor, otras obras.
 
-Segundo, el espesor por hoja: gramaje por volumen, dividido entre 1.000 para pasar de micras a milímetros.
+La herramienta suele ofrecer plantillas para varias de esas piezas. No incluyas una porque existe. Cada página antes del primer cuento es una página que el lector debe pasar, y en la versión digital las muestras de lectura que ofrecen algunas tiendas pueden gastarse en preliminares. Coloca delante lo necesario y lleva al final lo que puede esperar.
 
-Tercero, multiplicar.
+La página de derechos merece atención. Una plantilla puede sugerir fórmulas genéricas. Lo que debe decir tu página, y qué identificadores o menciones se exigen, depende del país, del canal y de tu situación; no es asesoría legal y conviene verificarlo. Nunca inventes un número de identificación ni copies el de otro libro.
 
-Para *Cuentos del paradero*, con un papel de 80 g/m² y volumen 1,5: 80 por 1,5 son 120 micras, es decir, 0,12 milímetros por hoja. Por 96 hojas, 11,5 milímetros de bloque. Con un papel de 90 y volumen 1,25: 112,5 micras, unos 10,8 milímetros. Observa que el segundo pesa más y ocupa menos.
+### Escribir dentro o pegar al final
 
-![Cinco pasos para estimar el grosor del bloque de páginas a partir de hojas, gramaje y volumen, y confirmarlo con la imprenta](../../../assets/diagramas/clases/25-11-1.svg)
+Puedes usar el editor como lugar de escritura desde el primer borrador o solo como paso final para dar forma. Escribir dentro te ahorra una conversión y hace visible la estructura desde el principio. Pasar el texto al final te deja escribir con la herramienta que prefieras, a costa de una importación y de dos lugares donde el texto existe.
 
-La secuencia termina en una confirmación y esa es su conclusión principal: el cálculo sirve para planificar, no para fabricar. El espesor real varía con la humedad, la presión de encuadernación y la tolerancia del fabricante, y a la cubierta hay que sumarle lo suyo. La figura no sirve para tapa dura, donde el lomo depende además de cartones, redondeo y otros elementos que la imprenta calcula.
+Lo importante es que en cada momento haya un solo maestro. Si tras importar corriges una errata en el editor, ese es ahora el original; si la corriges en el documento del que partiste, tendrás que volver a importar y repetir ajustes. Decide cuándo cambia el mando y anótalo.
 
-### Calcular el peso
+Algunos editores en línea ofrecen invitar a colaboradores y registrar cambios. Comprueba qué permisos puedes dar, qué ve la persona invitada y si conserva acceso después. Pregunta también a tu correctora si quiere trabajar allí; obligar a alguien a aprender una herramienta para una sola revisión suele salir caro.
 
-El peso interesa para envíos, ferias y almacenamiento. Calcula el área de una hoja en metros cuadrados, multiplica por el gramaje y por el número de hojas. Para una página de 14 por 21 centímetros: 0,14 por 0,21 son 0,0294 metros cuadrados. Por 80 gramos, 2,35 gramos por hoja. Por 96 hojas, unos 226 gramos de interior. Súmale la cubierta: una cartulina de 300 g/m² con un desarrollo de unos 29 por 21 centímetros son 0,061 metros cuadrados, unos 18 gramos. Total aproximado: 245 gramos más adhesivo y acabado.
+### Estilos y plantillas
 
-Los transportistas cobran por tramos de peso y por dimensiones, con tarifas que cambian y no se consultaron aquí; revísalas y anota la fecha. Un libro que queda unos gramos por encima de un tramo puede encarecer cada envío.
+En lugar de definir cada estilo, eliges un conjunto que determina tipografía, apertura de capítulo, separadores y otros detalles, con algunas variantes. El trabajo de diseño ya está hecho, y eso evita los desastres habituales del principiante.
 
-### Opacidad y traspaso
+Juzga una plantilla leyendo, no mirando la miniatura. Exporta y lee tres páginas seguidas. ¿Se cansan los ojos? ¿Las rayas de diálogo quedan bien? ¿Los títulos largos de tus cuentos se parten en un sitio feo? ¿Los versos del cuarto relato conservan sus cortes? Una plantilla elegante con un título corto puede fallar con uno de doce palabras.
 
-La **opacidad** es la capacidad de la hoja de ocultar lo que tiene detrás. Si es baja, las líneas del reverso se ven como sombras entre las tuyas y la lectura se enturbia. Depende del gramaje, las cargas, el tipo de fibra y el volumen. Las fichas técnicas la expresan en porcentaje.
+Recuerda además que el aspecto elegido no se comporta igual en los dos formatos. En PDF es fijo. En EPUB la aplicación de lectura puede cambiar la fuente, el tamaño y los márgenes según las preferencias del lector. No prometas a nadie que su pantalla se verá como tu vista previa.
 
-Conviene distinguir dos fenómenos. La **transparencia** o traspaso visual es ver el reverso a través del papel. El **repinte** en profundidad, cuando la tinta atraviesa la hoja, es otro problema, más propio de tintas líquidas en papeles muy absorbentes.
+### Metadatos
 
-Hay dos ayudas de diseño: alinear las líneas de ambas caras, para que las sombras caigan donde ya hay texto, y evitar manchas grandes de tinta detrás de páginas de lectura.
+Los metadatos son los datos que identifican el libro: título, subtítulo, autoría, idioma, editorial o sello si lo hay, identificador cuando corresponda, descripción. En el archivo digital sirven para que la aplicación de lectura lo muestre correctamente en la biblioteca y para que las tecnologías de apoyo pronuncien bien. Comprueba qué campos te deja rellenar el editor y ábrelo después en un lector para ver qué aparece.
 
-Para probar, pon la hoja impresa por ambos lados sobre otra página blanca y mírala a la luz normal. Sobre una mesa oscura o a contraluz todas parecen transparentes.
+Los metadatos del archivo no son los de la ficha de la tienda, aunque deban coincidir. Si el título del EPUB dice una cosa y el catálogo otra, el lector lo nota y algunos canales pueden reclamarlo. Mantén una ficha única fuera de la herramienta con los datos oficiales del libro y cópialos desde allí a todos los sitios. Cuando cambie el subtítulo, sabrás qué actualizar.
 
-### Absorción, humedad y ondulación
+### Exportar: dos productos distintos
 
-El papel intercambia humedad con el aire. Si gana humedad, las fibras se hinchan sobre todo a lo ancho, y si la pierde, encogen. Cuando los bordes y el centro se ajustan a ritmos distintos, aparece ondulación. Por eso las imprentas dejan aclimatar el papel y por eso los libros almacenados en un lugar húmedo se deforman.
+El EPUB es reajustable. El texto fluye y no hay páginas fijas. Lo que importa es la estructura: capítulos separados, índice que funcione, idioma declarado, metadatos, imágenes con descripción, notas que enlacen. El PDF para imprimir es un conjunto de páginas fijas. Importan el tamaño final, los márgenes, incluido el interior que se traga la encuadernación, los encabezados, la numeración, las líneas sueltas al principio o al final de página y las fuentes incrustadas.
 
-La absorción también condiciona la técnica. Las impresoras de inyección de alta velocidad necesitan papeles que admitan tinta acuosa; con mucha cobertura, un papel inadecuado se arruga. Las máquinas de tóner, en cambio, calientan la hoja para fijar el polvo. No cualquier papel sirve en cualquier máquina: pregunta cuáles tiene probados tu proveedor.
+Antes de exportar el PDF hay que elegir el tamaño del libro, y esa elección depende de quién lo vaya a imprimir. Las imprentas y los servicios de impresión bajo demanda publican medidas, márgenes mínimos según el número de páginas y requisitos de archivo. Esas especificaciones cambian, no se consultaron para esta versión y debes revisarlas en la fuente oficial, anotando la fecha, antes de generar el archivo definitivo. Si la aplicación no ofrece el tamaño que necesitas, has encontrado un límite decisivo.
 
-### Dirección de fibra
+La portada suele ser un archivo aparte, sobre todo en impresión, donde cubierta, lomo y contracubierta forman una pieza cuyo ancho de lomo depende de las páginas y del papel. No des por hecho que el editor de interiores la resuelve.
 
-Al fabricarse sobre una malla en movimiento, las fibras tienden a orientarse en el sentido de avance. Esa es la **dirección de fibra**. El papel se dobla con más facilidad a lo largo de las fibras que a través de ellas, y se expande más a través.
+### Revisar la salida
 
-En un libro, la fibra debería correr **paralela al lomo**, de arriba abajo. Así las hojas pasan y caen con naturalidad y las variaciones de humedad no empujan contra la encuadernación. Con la fibra cruzada, el libro se resiste a quedar abierto, se ondula junto al lomo y el adhesivo sufre.
+Para el EPUB, ábrelo en al menos dos aplicaciones distintas y, si puedes, en un dispositivo físico. Usa el índice, sigue las notas y vuelve, aumenta mucho la letra, activa el modo oscuro. Pásalo por EPUBCheck o por el validador que tengas. Una revisión de accesibilidad básica incluye escuchar una parte con un lector de pantalla y comprobar que los títulos se anuncian como títulos.
 
-![Comparación del comportamiento de un libro cuando la fibra del papel corre paralela al lomo o perpendicular a él](../../../assets/diagramas/clases/25-11-3.svg)
+Para el PDF, pasa todas las páginas a doble página, que es como se verá el libro abierto. Busca capítulos que empiezan donde no esperas, páginas casi vacías, una línea aislada al final de un cuento, guiones repetidos en líneas seguidas, ríos de espacio en texto justificado. Imprime una decena de páginas a tamaño real y, antes de una tirada, pide una prueba física. La pantalla engaña sobre el tamaño de la letra y los márgenes.
 
-La comparación expresa una preferencia de fabricación bastante asentada. Explica qué pedir y qué revisar en un defecto. No garantiza por sí sola una buena apertura, que depende también del gramaje, el formato y el tipo de encuadernación.
+### Probar los límites a propósito
 
-Puedes comprobarlo sin instrumentos. Corta dos tiras de la misma hoja, una en cada sentido, sujétalas juntas por un extremo y mira cuál cae más: la que cae menos tiene las fibras a lo largo. O humedece un cuadrado pequeño por una cara: se enrollará alrededor de un eje paralelo a la fibra.
+![Secuencia de seis pasos para evaluar un editor en línea con un libro de prueba, desde los requisitos hasta la decisión documentada](../../../assets/diagramas/clases/25-11-1.svg)
 
-### Cubiertas
+La secuencia convierte una impresión vaga en una evaluación. Su corazón es el material de prueba: incluye lo que más probablemente falle. El último paso exige una vía de salida, porque adoptar sin saber cómo marcharse es aceptar un riesgo a ciegas. El diagrama no dice cuánto probar; un libro sencillo pide menos que uno con tablas y fórmulas.
 
-La cubierta de rústica suele ser una cartulina, a menudo estucada a una sola cara: lisa por fuera para recibir la imagen, sin estucar por dentro para que el adhesivo agarre. Se especifica por gramaje o por grosor. Demasiado fina, se comba; demasiado rígida, el libro cuesta abrirlo y la cubierta puede agrietarse en el pliegue. La fibra, también aquí, paralela al lomo.
+Construye un texto de tortura: un título muy largo, un poema con sangrías escalonadas, una tabla, una imagen apaisada, una nota muy extensa, una cita dentro de otra, palabras en otra escritura, una escena separada por un signo propio. Anota para cada elemento si se puede crear, cómo se ve en EPUB y cómo en PDF. Un «no se puede» es un resultado tan valioso como un «funciona».
 
-### Origen y certificaciones
+Distingue tres tipos de límite. El que puedes aceptar, como no elegir el adorno del separador. El que puedes rodear sin engañar al formato, como convertir una tabla en una lista clara. Y el que rompe el proyecto, como un poema cuya disposición es parte de su sentido y que se deshace. Ante el último, no fuerces con espacios repetidos: cambia de herramienta.
 
-Las certificaciones forestales, como las de Forest Stewardship Council y PEFC, se refieren a la gestión del origen de la fibra y a su trazabilidad a lo largo de la cadena. Que un papel tenga certificación no significa automáticamente que tu libro pueda exhibir el logotipo: el uso de las marcas tiene reglas y suele exigir que la cadena, incluida la imprenta, esté certificada. Las condiciones cambian; no se consultaron para esta versión, así que verifícalas y anota la fecha.
+### Trabajar en línea sin sustos
 
-Tampoco deduzcas que «reciclado» o «certificado» resumen el impacto ambiental. Lo verás en la clase de sostenibilidad.
+Que la aplicación guarde sola no significa que no puedas perder trabajo. Antes de cerrar, confirma que el indicador de guardado, si lo hay, terminó. No edites el mismo libro en dos pestañas o en dos equipos a la vez sin saber cómo lo resuelve el servicio. Con conexión inestable, evita reescrituras largas directamente en el navegador.
 
-### Leer una ficha técnica
+Ten un punto de retorno antes de cada cambio grande. Si la herramienta ofrece historial o versiones, pruébalo con un cambio sin importancia para entender qué recupera; si no lo ofrece o no lo entiendes, descarga una copia antes de reorganizar. La pregunta que trajiste de la clase de Git sigue siendo la buena: si algo sale mal, ¿cómo vuelvo atrás? Respóndela con una prueba y no con una suposición.
 
-Los fabricantes publican para cada papel una ficha con propiedades medidas. No necesitas entender todas, pero sí distinguir las que afectan tu decisión. **Gramaje** y **espesor** o volumen ya los conoces. La **opacidad** aparece en porcentaje: cuanto más alta, menos se trasluce. La **blancura** suele darse como un índice, con nombres como blancura CIE o ISO, que no son intercambiables entre sí; compara solo cifras del mismo tipo. La **lisura** o la rugosidad indican cómo es la superficie, y el **brillo**, cuánta luz refleja en una dirección.
+Cuida también el equipo que usas. En un ordenador compartido, cierra la sesión y no dejes guardada la contraseña. Un manuscrito inédito abierto en un navegador ajeno queda a disposición de quien venga después.
 
-Junto a cada cifra suele haber una tolerancia o la advertencia de que son valores nominales. Significa que una partida real puede desviarse un poco. Para casi todo eso da igual; para un lomo muy ajustado, con un título que ocupa casi todo el ancho, no. Deja holgura en el diseño.
+### La salida: llevarte tu libro
 
-Una ficha no dice cómo se verá tu libro. Dos papeles con cifras parecidas pueden tener un tacto, un tono y una respuesta a la tinta claramente distintos. Las cifras sirven para descartar y para calcular; la muestra impresa, para decidir. Guarda la ficha con su fecha, porque el fabricante puede reformular un papel y conservar el nombre.
+Antes de depender de un servicio, comprueba qué puedes descargar. El EPUB y el PDF son productos terminados. Lo que necesitas para seguir trabajando en otra parte es un formato editable. Verifica si la aplicación permite exportar a un documento de procesador u otro formato editable, y prueba esa exportación ahora, no el día que la necesites.
 
-Contraejemplo: alguien elige en una tabla el papel con mayor opacidad y mayor volumen sin pedir muestra. Recibe una hoja áspera, gris, con motas, correcta en cada número pedido y completamente inadecuada para el regalo que quería publicar. Los números no estaban mal; faltaba mirar.
+Si no hubiera una vía cómoda, un EPUB puede convertirse con herramientas como Pandoc a texto estructurado, con pérdidas que habrá que limpiar. Es una salida de emergencia, no un plan. El plan es conservar tus propias copias: el manuscrito que importaste, las correcciones posteriores exportadas en formato editable y cada archivo que publicaste, con nombre y fecha.
 
-### Cuánto papel se compra
+### Precio y modelo de negocio
 
-Quien edita rara vez compra el papel, pero conviene entender la cuenta porque explica los precios. El papel en hojas se vende en tamaños grandes, y de cada uno salen varias páginas tras plegar y cortar. El peso de una cantidad de papel se obtiene igual que antes: superficie de la hoja grande por gramaje por número de hojas. Mil hojas de 70 por 100 centímetros y 80 g/m² pesan 0,7 por 80 por 1.000, es decir, 56 kilos.
+Pregunta siempre de dónde sale el dinero. Un servicio puede ser gratuito en lo básico y cobrar por funciones adicionales, puede ofrecer servicios de terceros desde la propia plataforma, o cambiar de modelo. Nada de eso es bueno o malo en sí. Influye en lo que verás recomendado y en lo que puede cambiar mañana. No se consultaron precios ni planes para esta versión: revísalos y anota la fecha.
 
-A la cantidad teórica se le añade la **merma**: las hojas que se gastan en ajustar la máquina, las que salen defectuosas y las que se pierden en la encuadernación. La merma no crece en proporción exacta a la tirada: el ajuste inicial gasta una cantidad parecida para trescientos ejemplares que para tres mil. Por eso pesa más, en proporción, en las tiradas cortas. Los porcentajes dependen del taller y del trabajo; si necesitas saberlo, pregúntalo en lugar de suponerlo.
+Si el proveedor conecta con profesionales, evalúalos como evaluarías a cualquier otro: experiencia verificable, muestra de trabajo, alcance, plazos y condiciones por escrito. Que aparezcan en un catálogo no sustituye tu criterio.
 
-De esta cuenta sale también una decisión editorial. Si tu libro tiene 196 páginas y la imprenta pliega en cuadernillos de 16, la última entrada queda incompleta. Quizá puedas ajustar a 192 recortando preliminares y blancas, o a 208 y aprovechar para una nota o un índice. Antes de hacerlo, pregunta cómo pliega esa máquina, porque en impresión digital las restricciones suelen ser otras, a menudo múltiplos de dos o de cuatro.
+### Cuándo conviene y cuándo no
 
-### Conservación y envejecimiento
+![Cuatro cuadrantes que cruzan libro de estructura sencilla o compleja con necesidad baja o alta de personalizar el diseño](../../../assets/diagramas/clases/25-11-2.svg)
 
-Un libro puede tener que durar un fin de semana o un siglo. El amarilleo, la fragilidad y las manchas dependen de la composición del papel, de la luz, del calor y de la humedad. Para un folleto de feria, preocuparse por la permanencia sería desproporcionado. Para la memoria de una comunidad que irá a una biblioteca o un archivo, es parte del encargo: pide un papel con declaración de permanencia o libre de ácido y conserva la ficha. No lo anuncies en los créditos si no puedes documentarlo.
+La matriz sirve para situar tu libro antes de invertir horas. La mayoría de las novelas y colecciones de cuentos sin ilustraciones caen en el primer cuadrante. Los manuales con figuras y tablas, los libros ilustrados y la poesía visual tiran hacia los otros. Los cuadrantes son una orientación: la única confirmación es la prueba, porque una aplicación puede haber añadido o retirado funciones desde que alguien la describió.
 
-### Cómo pedir papel
+Conviene, además, cuando trabajas solo o con pocas personas, quieres un resultado digno sin aprender maquetación y aceptas alojar tu texto en un servicio. No conviene si necesitas trabajar sin conexión, si tu contrato o tu material impiden subirlo a terceros, si el diseño es parte del libro o si tu editorial ya tiene un flujo establecido.
 
-Una petición útil dice: tipo de superficie, tono, gramaje, volumen, certificación requerida, proceso de impresión y uso. Y añade dos preguntas: «¿Está disponible en la fecha?» y «Si falta, ¿qué sustituto proponen y con qué volumen?». La segunda es decisiva. Las imprentas sustituyen papeles por falta de existencias, y un sustituto de igual gramaje y distinto volumen cambia el lomo cuando la cubierta ya está diseñada. Exige que te avisen antes.
+### Comparar con justicia
 
-### Ordenar las prioridades
+Una evaluación solo dice algo si tiene con qué compararse. Si tienes dudas, haz la misma prueba con otra vía que ya conozcas, por ejemplo tu procesador de texto o una conversión con Pandoc, usando el mismo material y la misma lista de requisitos. Mide tres cosas: cuánto tardaste hasta obtener un archivo aceptable, cuántos requisitos quedaron sin cumplir y cuánto te costaría aplicar una corrección de última hora. La tercera suele decidir más que la primera, porque las correcciones siempre llegan.
 
-Ningún papel lo tiene todo, así que conviene decidir el orden antes de mirar muestras. Escribe tres requisitos imprescindibles y dos deseables. Para una guía de viaje los imprescindibles podrían ser peso bajo, opacidad suficiente y que aguante el manoseo; deseable, un tono cálido. Para un catálogo de acuarelas, fidelidad de color y ausencia de reflejos fuertes; deseable, tacto natural. Cuando lleguen las opciones, descarta primero las que fallan en un imprescindible y compara el resto por lo deseable y el precio.
-
-Este orden evita que gane la muestra más vistosa sobre la mesa. También facilita explicar la elección a un autor que prefería otra: no se trata de su gusto contra el tuyo, sino de requisitos que ambos aceptaron antes de ver los papeles. Si una prioridad cambia, se anota y se vuelve a comparar.
-
-Vale además para revisar un sustituto con prisa: en vez de preguntarte si «se parece», compruebas si cumple cada imprescindible y qué cifra del lomo cambia.
+Escribe el resultado aunque confirme lo que ya pensabas, e incluye lo que no probaste. Una recomendación honrada dice hasta dónde llega: «sirve para esta colección, en la versión probada en tal fecha; no la he probado con tablas».
 
 ## Ejemplo guiado
 
-El caso es ficticio. Tobías escribe a una imprenta inventada:
+El material es ficticio. Las observaciones sobre la aplicación son hipotéticas y sirven para mostrar el método; no describen el comportamiento actual de Reedsy Studio.
 
-> «Hola. Quiero un libro de cuentos de 192 páginas, 14 por 21, con papel cremita y gordito, que no salga caro. Cubierta normal».
+### La colección de Nicanora
 
-**Paso 1. Traducir.** «Cremita» es tono ahuesado; «gordito», alto volumen; «cubierta normal» no es nada. Reescribe su petición con datos y pide tres opciones de papel con ficha.
+Nicanora tiene nueve cuentos en un documento. Antes de importar escribe sus requisitos: índice de cuentos, rayas de diálogo, un cuento con forma de cartas, un poema breve con versos sangrados, EPUB para quince lectores y PDF para una tirada corta.
 
-**Paso 2. Recibir las opciones.** La imprenta, en este ejemplo, ofrece:
+Limpia el original. Encuentra títulos en negrita, tres líneas vacías antes de cada cuento y diálogos con guion corto. Antes:
 
-| Opción | Tipo | Gramaje | Volumen |
-| --- | --- | --- | --- |
-| A | Sin estucar blanco | 90 | 1,25 |
-| B | Sin estucar ahuesado | 80 | 1,5 |
-| C | Sin estucar ahuesado voluminoso | 70 | 2,0 |
+```text
+EL RELOJ DE MI PADRE (negrita, centrado a mano)
 
-**Paso 3. Calcular.** Con 96 hojas. A: 112,5 micras, 10,8 milímetros. B: 120 micras, 11,5. C: 140 micras, 13,4. Peso del interior en formato 14 por 21: A, unos 254 gramos; B, 226; C, 198. La opción C es la más gruesa y la más liviana.
 
-**Paso 4. Probar.** Tobías pide muestras y, si se puede, un bloque en blanco con las 96 hojas: un **maquetón** o *dummy*. Con él en la mano nota que C es agradablemente ligero, pero que las hojas se aplastan y se traslucen un poco al imprimir por ambas caras una prueba. A no le gusta por el tono. B queda en medio.
+- No lo toques -dijo ella.
+```
 
-**Paso 5. Decidir y escribir.** Antes: «Vamos con el cremita gordito». Después: «Interior en sin estucar ahuesado de 80 g/m², volumen 1,5, fibra paralela al lomo. Lomo estimado de bloque, 11,5 milímetros; confirmar medida con cubierta antes de diseñar. Si no hay existencias, avisar y enviar ficha del sustituto antes de imprimir».
+Después, con estilo de título y raya:
 
-**Paso 6. El imprevisto.** Dos semanas después avisan que no hay B y proponen un papel de 80 con volumen 1,3. Tobías recalcula: 104 micras, unos 10 milímetros. El lomo pierde milímetro y medio. Pide la nueva plantilla y corrige la cubierta, cuyo título del lomo ahora quedaría rozando los bordes. Lo que pudo ser un título descentrado en quinientos ejemplares fue un correo y media hora.
+```text
+El reloj de mi padre (estilo de título)
 
-### Segundo caso: el cuadernillo de fotos
+—No lo toques —dijo ella.
+```
 
-También inventado. Para una segunda obra, con memorias familiares, hay 160 páginas de texto y 16 de fotografías. Imprimir todo en estucado daría buenas fotos y una lectura con reflejos, además de más peso. Tobías propone interior en ahuesado y un cuadernillo central de 16 páginas en estucado mate. La imprenta le explica que el cuadernillo debe tener un número de páginas compatible con su forma de plegar y colocarse entre pliegos, no en cualquier punto. Tobías ajusta las referencias del texto para que digan «véase el cuadernillo central» y no «en esta página».
+Importa una copia. Cuenta los cuentos: hay ocho. El quinto se unió al cuarto porque su título no llevaba estilo. Lo corrige en el original, vuelve a importar y ahora son nueve. Anota que la corrección se hizo antes de cambiar el maestro.
 
-Calcula además el lomo con los dos papeles por separado: 80 hojas del ahuesado y 8 del estucado, cada grupo con su espesor, y suma. Esta operación por partes es la que se olvida cuando alguien multiplica el total de hojas por un solo calibre.
+Reordena dos cuentos, pone delante solo la portadilla y la página de derechos, y lleva los agradecimientos al final. Elige un estilo y exporta.
 
-### Tercer caso: la página que se trasluce
+### La nota de límites
 
-También ficticio. Una autora entrega a Tobías un libro de poemas de 64 páginas y pide un papel «muy fino y delicado». La primera prueba, en 60 g/m², es agradable al tacto, pero los poemas cortos dejan grandes blancos donde se ve, en sombra, el poema del reverso. En prosa apretada habría pasado casi inadvertido; en poesía, con tanto espacio vacío, distrae.
+En su prueba hipotética, el poema pierde las sangrías escalonadas en el EPUB; uno de los títulos largos se parte dejando una sola palabra en la segunda línea; el tamaño de impresión que le pidió su imprenta está disponible o no según lo que muestre la aplicación ese día, y ella lo registra como dato a confirmar. Redacta así:
 
-Tobías considera tres salidas. Subir a 90 g/m² resuelve la sombra y además engrosa un libro que, con 32 hojas, era un cuadernillo: con volumen 1,3 pasa de unas 78 micras por hoja a 117, y el bloque, de 2,5 a 3,7 milímetros. Alinear los versos de ambas caras ayuda poco, porque cada poema empieza y termina a distinta altura. Cambiar a un papel del mismo gramaje con más opacidad depende de que el proveedor lo tenga.
+| Elemento | Resultado observado | Tipo de límite | Decisión |
+|---|---|---|---|
+| Poema con sangrías | Versos alineados a la izquierda en EPUB | Rompe el sentido | Probar imagen con texto alternativo o cambiar de herramienta |
+| Título largo | Palabra suelta en la segunda línea | Aceptable o rodeable | Acortar el título solo si el autor quiere |
+| Cartas | Se distinguen con cita en bloque | Rodeable | Aceptar |
+| Tamaño de impresión | Por confirmar con la imprenta | Potencialmente decisivo | No exportar la versión final hasta saberlo |
 
-Elige la primera y explica a la autora, con las dos pruebas en la mano, que la delicadeza puede venir del formato, de la tipografía y de los márgenes, sin depender de una hoja que deja ver lo que viene después. Además, los 3,7 milímetros siguen sin permitir un título cómodo en el lomo, y eso se anota para quien diseñe la cubierta.
+Sobre el poema no decide a la ligera. Una imagen conservaría la forma, pero el texto no se podría ampliar ni leer bien con un lector de pantalla si la descripción es pobre. Escribe las dos consecuencias y lo consulta con dos de sus lectores. Termina la nota con la fecha de la prueba, el navegador usado y un párrafo de decisión: usará el editor para el borrador de lectores y decidirá el interior impreso cuando conozca las medidas.
+
+### Segundo caso: la revisión del PDF en papel
+
+Nicanora imprime diez páginas a tamaño real en su impresora de casa y las recorta. En pantalla la letra le parecía amplia; en la mano le parece apretada hacia el lomo cuando dobla dos hojas enfrentadas. No sabe aún cuál es el margen mínimo de su imprenta para ese número de páginas, así que no concluye que esté mal: anota la impresión, pide el requisito y pregunta si la aplicación permite ajustar el margen interior.
+
+También descubre que un cuento termina con una sola línea en la última página. Busca si existe una opción para controlar las líneas sueltas. Si no la encuentra, tiene dos caminos honestos: ajustar mínimamente el texto, con permiso del autor, que en este caso es ella, o aceptar la línea. No mete párrafos vacíos ni cambia espacios para empujarla, porque el mismo texto alimenta el EPUB y el apaño aparecería allí.
+
+Por último compara el índice impreso con las páginas reales. Parece obvio y es una de las comprobaciones que más se omiten. Cualquier cambio posterior, incluso de una línea, obliga a exportar de nuevo y a repetir la revisión de cortes, números e índice. Por eso la prueba definitiva se hace con el texto ya cerrado, y las anteriores sirven para descubrir límites cuando todavía es barato cambiar de herramienta.
 
 ## Práctica
 
-**Materiales.** Tres muestras de papel distintas, una regla, una balanza de cocina precisa al gramo, un calibre o micrómetro si lo tienes, agua, tijeras, una impresora que admita las muestras según su manual y una hoja de cálculo.
+**Materiales:** un navegador actualizado, una cuenta creada tras leer las condiciones (o, si no quieres crearla, la misma prueba en un equivalente sin cuenta, declarándolo), un manuscrito de prueba propio de unas dos mil palabras con el texto de tortura, una imagen propia, dos aplicaciones lectoras y un visor de PDF.
 
-**Tiempo estimado.** Unas dos horas.
+**Tiempo orientativo:** dos a tres horas.
 
-**Paso 1 (15 minutos).** Identifica cada muestra: estucada o sin estucar, tono, datos conocidos. Escribe «desconocido» donde no sepas.
+1. **Requisitos (15 minutos).** Escribe cinco cosas que tu libro debe cumplir.
+2. **Condiciones (20 minutos).** Lee términos y privacidad. Anota respuestas y fecha.
+3. **Limpieza e importación (35 minutos).** Prepara el original, impórtalo y comprueba la estructura contra una lista.
+4. **Estructura y estilo (25 minutos).** Ordena las partes y elige un estilo.
+5. **Exportación (15 minutos).** Genera EPUB y PDF, si las opciones disponibles lo permiten.
+6. **Revisión (40 minutos).** Aplica las comprobaciones de cada formato.
+7. **Salida (15 minutos).** Intenta obtener un archivo editable y ábrelo.
+8. **Informe (15 minutos).** Redacta la nota de límites y tu recomendación.
 
-**Paso 2 (25 minutos).** Estima gramaje: pesa varias hojas iguales de tamaño conocido y divide el peso total entre la superficie total. Anota la incertidumbre de tu balanza.
+No subas material de terceros ni inédito sujeto a compromisos de confidencialidad. Usa texto escrito para la prueba.
 
-**Paso 3 (20 minutos).** Estima calibre midiendo un taco de 100 hojas, si tienes suficientes, o de las que tengas, sin apretar en exceso, y divide. Calcula el volumen: calibre en micras entre gramaje.
-
-**Paso 4 (20 minutos).** Comprueba la fibra con las tiras o el agua.
-
-**Paso 5 (20 minutos).** Imprime texto por ambas caras y observa traspaso y absorción. No uses papel no apto para tu impresora.
-
-**Paso 6 (20 minutos).** Calcula lomo y peso de un libro ficticio de 200 páginas con cada papel.
-
-**Entregables.** `muestras-papel`, con las tres muestras pegadas o en sobre y etiquetadas, y `calculo-lomo-peso`, con fórmulas visibles y supuestos.
+**Entregables:** «prueba.epub», «prueba.pdf», «limites.md» con tabla, fecha y entorno, y «condiciones.md» con lo que leíste.
 
 ## Ejercicios
 
-**Ejercicio 1. Lomo básico.** Libro de 320 páginas, papel de 80 y volumen 1,3. *Criterio de aceptación:* muestras hojas, micras y milímetros. *Solución comentada:* 160 hojas; 104 micras; 16,6 milímetros de bloque.
+**1. Requisitos verificables.** Convierte «que quede bonito» en tres requisitos comprobables. *Criterio de aceptación:* cada uno puede contestarse con sí o no mirando el archivo. *Pista:* habla de elementos concretos, como la apertura de capítulo o el índice.
 
-**Ejercicio 2. Mismo peso, otro grosor.** Compara 70 g con volumen 1,8 y 90 g con volumen 1,1. *Criterio:* calculas ambos calibres y dices cuál pesa más y cuál abulta más. *Solución:* 126 frente a 99 micras; el segundo pesa más y abulta menos.
+**2. Preparar.** Limpia una página con títulos falsos, tabulaciones y guiones de diálogo. *Criterio:* no queda ninguno de los tres. *Solución comentada:* usa la vista de caracteres ocultos de tu procesador y la búsqueda para localizar guiones al inicio de párrafo; revisa uno a uno.
 
-**Ejercicio 3. Peso de envío.** Calcula el peso aproximado de tu libro favorito con sus datos estimados y compáralo con la balanza. *Criterio:* explicas la diferencia. *Pista:* cubierta, adhesivo y humedad.
+**3. Control de importación.** Diseña una lista de seis comprobaciones tras importar. *Criterio:* al menos una detecta capítulos unidos y otra pérdida de cursivas. *Pista:* cuenta y muestrea.
 
-**Ejercicio 4. La petición vaga.** Reescribe «papel bueno, blanco y firme» como especificación. *Criterio:* incluye superficie, tono, gramaje, volumen o calibre, proceso, sustitutos y lo que debe proponer la imprenta.
+**4. Clasificar límites.** Clasifica cuatro límites que encuentres como aceptable, rodeable o decisivo. *Criterio:* cada clasificación cita el efecto sobre el lector. *Solución comentada:* un mismo límite puede ser aceptable en una novela y decisivo en un poemario.
 
-**Ejercicio 5. Diagnóstico.** Un libro nuevo se ondula junto al lomo. *Criterio:* propones al menos dos causas posibles y cómo comprobarlas sin afirmar ninguna. *Pista:* fibra y humedad.
+**5. Plan de salida.** Describe qué harías si el servicio cerrara con un mes de aviso. *Criterio:* nombras archivos que descargarías, formato, orden y comprobación. *Pista:* prueba uno de los pasos hoy.
 
-**Ejercicio 6. Elegir por uso.** Recomienda papel para un cuaderno de ejercicios donde se escribe con lápiz y bolígrafo. *Criterio:* justificas superficie, gramaje y opacidad y describes la prueba de escritura que harías.
+**6. Recomendación.** Asesora a alguien con un recetario fotografiado. *Criterio:* formulas preguntas antes de responder y propones una prueba concreta. *Solución comentada:* preguntaría tamaño, color, disposición de fotos y canal de impresión; probaría dos recetas completas antes de decidir, con la expectativa de que un maquetador resulte más apropiado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-| --- | --- | --- |
-| Lomo distinto del previsto | Se calculó con gramaje sin volumen, o cambió el papel | Pedir calibre y aviso de sustitutos |
-| Texto del reverso visible | Opacidad insuficiente | Subir gramaje o cambiar de papel y alinear líneas |
-| Fotos apagadas y oscuras | Papel absorbente sin compensación | Ajustar el perfil o usar estucado |
-| Libro que no abre | Fibra cruzada, gramaje alto o encuadernación rígida | Revisar fibra y probar un maquetón |
-| Reflejos molestos | Estucado brillante en texto largo | Elegir mate o sin estucar |
-| Páginas onduladas | Cambios de humedad o fibra mal orientada | Aclimatar, almacenar seco y especificar fibra |
-| Peso que encarece envíos | Gramaje alto no necesario | Calcular peso antes de decidir |
+|---|---|---|
+| Capítulos unidos tras importar | Títulos sin estilo en el original | Corregir el original y reimportar antes de ajustar |
+| Correcciones que se pierden | Dos maestros a la vez | Declarar dónde se corrige |
+| PDF rechazado por la imprenta | Tamaño o márgenes sin comprobar | Consultar especificaciones vigentes antes de exportar |
+| Versos o sangrías deshechos | La plantilla no prevé esa disposición | Probar pronto; cambiar de vía |
+| Espacios repetidos para colocar texto | Se fuerza el aspecto | Usar el elemento previsto o renunciar |
+| No puedes recuperar tu texto editable | No se probó la salida | Exportar y guardar copias desde el inicio |
+| Preliminares interminables | Se rellenaron todas las plantillas | Conservar solo lo que sirve al lector |
 
-El error más frecuente es confundir gramaje con grosor. El más caro es diseñar la cubierta con un lomo calculado por uno mismo y no confirmado. El número propio sirve para el boceto; el de la imprenta, para el archivo final.
+El error más grave es confundir un archivo que se descarga sin mensajes de error con un libro revisado. La aplicación genera lo que le diste. El segundo es creer una reseña antigua sobre funciones o precio. El tercero es subir sin pensar lo que no es tuyo.
 
 ## Autoevaluación
 
-**1. ¿Qué mide el gramaje?**
+**1. ¿Qué gana y qué pierde un editor guiado?**
 
 <details><summary>Respuesta</summary>
 
-El peso de un metro cuadrado de papel en gramos. No indica directamente el grosor.
+Gana rapidez, consistencia y menos ocasiones de estropear el formato. Pierde libertad para diseños no previstos y añade dependencia del proveedor.
 
 </details>
 
-**2. ¿Cómo obtienes el espesor por hoja?**
+**2. ¿Por qué limpiar el original antes de importar?**
 
 <details><summary>Respuesta</summary>
 
-Multiplicando el gramaje por el volumen específico, lo que da micras; dividiendo entre mil, milímetros.
+Porque la importación traduce la estructura que existe. Títulos falsos, tabulaciones y líneas vacías producen capítulos unidos o formatos erróneos, a menudo sin aviso.
 
 </details>
 
-**3. ¿Cuántas hojas tiene un libro de 240 páginas?**
+**3. ¿En qué se diferencia la revisión de un EPUB de la de un PDF de impresión?**
 
 <details><summary>Respuesta</summary>
 
-120, porque cada hoja tiene dos páginas, contando blancas y preliminares.
+En el EPUB se revisan estructura, navegación, metadatos y comportamiento al cambiar preferencias; en el PDF, páginas fijas, márgenes, cortes, encabezados y fuentes.
 
 </details>
 
-**4. ¿Por qué el estucado reproduce mejor las imágenes?**
+**4. ¿Qué límite es decisivo?**
 
 <details><summary>Respuesta</summary>
 
-La capa de estuco alisa y sella la superficie, de modo que la tinta queda arriba y el punto se expande menos.
+El que destruye algo que forma parte del sentido del libro o impide cumplir un requisito del canal, y no puede resolverse sin falsear la estructura.
 
 </details>
 
-**5. ¿Cómo debe ir la fibra?**
+**5. ¿Qué preguntas harías a las condiciones de uso?**
 
 <details><summary>Respuesta</summary>
 
-Paralela al lomo, para que las hojas doblen con facilidad y las variaciones de humedad no fuercen la encuadernación.
+Derechos sobre lo subido, usos permitidos del texto, conservación y borrado, qué ocurre al cerrar la cuenta o el servicio, y privacidad.
 
 </details>
 
-**6. ¿Qué haces si la imprenta propone un sustituto del mismo gramaje?**
+**6. ¿Por qué anotar la fecha de la prueba?**
 
 <details><summary>Respuesta</summary>
 
-Pedir su volumen, tono y ficha, recalcular lomo y peso y aprobar por escrito antes de imprimir.
+Porque funciones, precios y condiciones cambian. El resultado vale para lo que había ese día.
 
 </details>
 
-**7. ¿Puedo poner un logotipo de certificación porque el papel está certificado?**
+**7. ¿El EPUB se verá igual que la vista previa?**
 
 <details><summary>Respuesta</summary>
 
-No sin más. El uso de las marcas tiene reglas propias que suelen alcanzar a la imprenta y la cadena. Hay que verificarlas.
+No necesariamente. La aplicación de lectura y las preferencias del lector pueden cambiar fuente, tamaño y márgenes.
 
 </details>
 
-**8. ¿Cómo evalúas la opacidad sin instrumentos?**
+**8. ¿Qué archivos conservarías fuera del servicio?**
 
 <details><summary>Respuesta</summary>
 
-Imprimiendo por ambas caras y leyendo la hoja apoyada sobre papel blanco, con la luz habitual.
+El original importado, las exportaciones editables tras las correcciones y cada EPUB y PDF publicado, con nombre y fecha.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-| --- | --- | --- |
-| Gramaje | Grammage, basis weight | Peso por metro cuadrado |
-| Calibre | Caliper | Espesor de una hoja |
-| Volumen específico | Bulk | Espacio que ocupa cada gramo de papel |
-| Estucado | Coated | Papel con capa mineral en la superficie |
-| Sin estucar | Uncoated | Papel sin esa capa |
-| Ahuesado | Cream, off-white | Tono ligeramente amarillento |
-| Opacidad | Opacity | Capacidad de ocultar lo que hay detrás |
-| Dirección de fibra | Grain direction | Orientación preferente de las fibras |
-| Pasta mecánica | Mechanical pulp | Fibra obtenida por molienda, con lignina |
-| Resma | Ream | Paquete de hojas, habitualmente quinientas |
-| Maquetón | Dummy | Libro en blanco con el papel y formato previstos |
-| Lomo | Spine | Canto donde se unen las páginas |
+|---|---|---|
+| Editor en línea | web-based editor | Aplicación de escritura que funciona en el navegador |
+| Preliminares | front matter | Páginas anteriores al cuerpo del libro |
+| Finales | back matter | Páginas posteriores al cuerpo del libro |
+| Plantilla de estilo | theme | Conjunto predefinido de decisiones de diseño |
+| EPUB reajustable | reflowable EPUB | Libro digital cuyo texto se adapta a la pantalla y preferencias |
+| PDF de impresión | print-ready PDF | Archivo de páginas fijas preparado según requisitos de imprenta |
+| Margen interior | gutter | Margen del lado de la encuadernación |
+| Importación | import | Traducción de un archivo externo a la estructura de la aplicación |
+| Dependencia del proveedor | vendor lock-in | Dificultad de cambiar de servicio sin perder trabajo o funciones |
+| Prueba física | print proof | Ejemplar impreso de revisión antes de una tirada |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son **tres muestras de papel con tipo, gramaje y volumen, y el cálculo de grosor para un libro**.
+El artefacto es un libro de prueba exportado a EPUB y PDF con una nota de los límites detectados.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- Tres muestras identificadas y conservadas.
-- Cada dato indica si es del fabricante o estimado por ti.
-- El cálculo usa hojas, no páginas.
-- Las unidades están escritas.
-- Se anota dirección de fibra o se declara que no se pudo determinar.
-- Hay una recomendación con motivo y con lo que falta confirmar.
+- Requisitos escritos antes de probar.
+- Estructura comprobada después de importar.
+- EPUB abierto en dos aplicaciones y PDF revisado página a página.
+- Tabla de límites con tipo y decisión.
+- Fecha, navegador y condiciones consultadas.
+- Prueba de salida editable, o constancia de que no fue posible.
+- Recomendación justificada.
 
 | Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Muestras sin datos o cálculo con páginas y sin volumen |
-| Suficiente | Datos completos con origen declarado y cálculo correcto |
-| Sólido | Además, peso, opacidad probada, pregunta por sustitutos y maquetón o justificación de su ausencia |
+|---|---|
+| Insuficiente | Archivos exportados sin revisión ni límites |
+| Suficiente | Revisión de ambos formatos y nota con límites concretos |
+| Sólido | Además, pruebas difíciles, plan de salida y recomendación ligada a los requisitos |
 
 ## Límites
 
-No estudias aquí fabricación de papel ni ensayos normalizados de laboratorio. Tus mediciones caseras son estimaciones. La disponibilidad, los nombres comerciales, los precios y las certificaciones de cada papel cambian; no se consultaron para esta versión, así que revísalos con el proveedor y anota la fecha.
+La clase no es un manual de la interfaz ni certifica qué funciones ofrece hoy Reedsy Studio. No compara precios. Las medidas y requisitos de imprentas y tiendas cambian y no se consultaron para esta versión: revísalos en la fuente oficial y anota la fecha antes de producir un archivo final.
 
-Las unidades varían entre regiones. Si recibes cifras en libras o en páginas por pulgada, pide la conversión a quien las da en lugar de improvisarla.
-
-Si usas una herramienta de inteligencia artificial para calcular, verifica la fórmula y las unidades a mano y declara su uso; los errores de factor mil son fáciles de pasar por alto. Sobre ética, no declares como reciclado o certificado lo que no puedas documentar. Sobre accesibilidad, el peso y el reflejo afectan a personas con poca fuerza en las manos o con sensibilidad a la luz, y un libro que no abre es difícil de usar con un atril.
+Una plantilla no sustituye a un diseñador cuando el libro lo necesita ni a un corrector en ningún caso. Sobre derechos, ten presente las licencias de imágenes y tipografías y la autorización de cualquier texto ajeno; depende de la ley aplicable y esto no es asesoría legal. Si la aplicación ofrece funciones de IA, léelas con cuidado, decide si tu texto puede procesarse así y declara el uso que hagas. Sobre accesibilidad, un archivo generado automáticamente necesita comprobación, en especial los textos alternativos, que solo tú puedes escribir con sentido.
 
 ### Preguntas frecuentes
 
-**¿Más gramaje es siempre mejor?** No. Aumenta peso y precio y puede hacer el libro rígido. Elige el que resuelva opacidad y tacto.
+**¿Puedo publicar directamente el archivo exportado?** Depende de la plataforma de destino y de lo que exija en ese momento. Revisa sus requisitos y prueba la carga antes de anunciar fechas.
 
-**¿Puedo usar en el interior el papel que sobre de otro trabajo?** Puede ser razonable si conoces sus datos, la fibra y la compatibilidad con la máquina. Si no, el ahorro puede salir caro.
-
-**¿Qué pasa si mezclo dos papeles en el interior?** Es posible y a veces conveniente, como en el cuadernillo de fotografías. Complica la producción, obliga a calcular lomo y peso por partes y exige acordar dónde se coloca cada grupo de páginas. Asegúrate de que ambos tengan la fibra en el mismo sentido.
-
-**¿Por qué mi libro pesa más en la balanza que en mi cálculo?** Porque el cálculo del interior no incluye la cubierta completa, el adhesivo ni el acabado, el gramaje real tiene tolerancia y el papel contiene humedad. Una diferencia moderada es normal. Una grande pide revisar el formato y el papel que de verdad se usó.
-
-**¿Conviene guardar muestras después de publicar?** Sí. Un ejemplar sin abrir, guardado seco y a la sombra, con la especificación y la fecha, permite comparar una reimpresión y sostener una reclamación con algo más que la memoria.
-
-**¿El maquetón cuesta dinero?** Depende de la imprenta. Pregúntalo; en proyectos con lomo ajustado o tirada larga suele compensar.
+**¿Necesito el mercado de profesionales para usar el editor?** Son cosas distintas. Puedes evaluar el editor por sí mismo y contratar a quien quieras.
 
 ## Fuentes
 
-- ISO 536, papel y cartón: determinación del gramaje. Qué respalda: definición y medición del gramaje (oficial; ficha confirmada: https://committee.iso.org/standard/77583.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 534, papel y cartón: determinación del espesor, la densidad y el volumen específico. Qué respalda: relación entre calibre y volumen (oficial; ficha confirmada: https://committee.iso.org/standard/53060.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 2471, papel y cartón: determinación de la opacidad. Qué respalda: existencia de una medida normalizada de opacidad (oficial; ficha confirmada: https://committee.iso.org/standard/39771.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 9706, papel para documentos: requisitos de permanencia. Qué respalda: criterios de papel duradero (oficial; ficha confirmada: https://committee.iso.org/standard/17562.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 1994 está retirada, sustituida por ISO 9706:2025).
-- Forest Stewardship Council y PEFC, estándares de cadena de custodia. Qué respalda: certificación de origen y reglas de marca (oficial; verificada: https://fsc.org/en/chain-of-custody , https://cdn.pefc.org/pefc.org/media/2020-02/66954288-f67f-4297-9912-5a62fcc50ddf/23621b7b-3a5d-55c9-be4d-4e6a5f61c789.pdf; consultada el 2026-12-25).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: papel y decisiones de producción (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
+- Reedsy, sitio oficial y centro de ayuda de Reedsy Studio. Qué respalda: la existencia del editor y sus funciones, que deben comprobarse en el momento. (oficial; verificada: https://reedsy.com/studio/; consultada el 2026-12-25; el centro de ayuda no se consultó).
+- Reedsy, condiciones de uso y política de privacidad. Qué respalda: los derechos, el tratamiento de datos y las condiciones del servicio. (sin confirmar: no se pudo abrir la página de condiciones ni la de privacidad).
+- W3C, EPUB 3. Qué respalda: la naturaleza y estructura del formato digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, EPUBCheck. Qué respalda: la validación técnica del archivo. (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: estructura, alternativas textuales y comprobación de accesibilidad. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- The Chicago Manual of Style. Qué respalda: el orden habitual de las partes de un libro, con variaciones según la tradición editorial. (ficha confirmada: https://www.chicagomanualofstyle.org/home.html; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Color: RGB, CMYK y Pantone, donde viste cómo el soporte altera los tonos, y en Legibilidad y lectura continua, donde el papel aparecía como parte del contraste. Alimenta Encuadernación: rústica, tapa dura, cosido, hot-melt, porque lomo, fibra y gramaje condicionan cómo se une el libro, y Sostenibilidad: papel, tintas y logística.
+Esta clase se relaciona con «Elegir herramientas: criterios y flujo de trabajo», de donde viene el método, con «Pandoc y conversión de formatos» como vía de conversión y salida, y con la parte sobre autopublicación y plataformas en línea, donde se ven los requisitos de cada canal.
 
-El papel llega en pliegos y rollos de medidas determinadas, y el formato de tu libro decide cuánto se aprovecha de cada uno. En Formatos y tamaños de libro verás esa relación.
+La siguiente clase es «Atticus», otra aplicación orientada a autores independientes, con un modelo y un flujo propios. Conserva tu texto de prueba y tu tabla de límites: usarlos sin cambiarlos es la única forma de comparar las dos herramientas con justicia.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.10](../../25/10/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.12 →](../../25/12/README.md)**
+**[← Clase 25.10](../../25/10/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.12 →](../../25/12/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -3,13 +3,13 @@
 
 # 📘 Bloque 18 — Oratoria y entrevista
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-18%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-18%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-18-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-36-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 17 Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [19 Corrección y edición profesional →](19-correccion-y-edicion-profesional.md)**
+**[← 17 Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [19 Corrección y edición profesional →](19-correccion-y-edicion-profesional.md)**
 
 </div>
 
@@ -359,7 +359,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 17 Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [19 Corrección y edición profesional →](19-correccion-y-edicion-profesional.md)**
+**[← 17 Escritura avanzada y voz propia](17-escritura-avanzada-y-voz-propia.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [19 Corrección y edición profesional →](19-correccion-y-edicion-profesional.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

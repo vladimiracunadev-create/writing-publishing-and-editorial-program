@@ -1,349 +1,447 @@
 <div align="center">
 
-# 📗 Clase 25.20 — Cotización y trato con imprentas
+# 📗 Clase 25.20 — Sigil
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 20 de 24**
+**Bloque 25 · Software y producción editorial · clase 20 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.19](../../25/19/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.21 →](../../25/21/README.md)**
+**[← Clase 25.19](../../25/19/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.21 →](../../25/21/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-En Cálculo de costos de producción construiste una hoja con partidas, supuestos y tres tiradas. Muchas de sus cifras eran estimaciones. Ahora toca sustituirlas por precios de verdad, y eso exige pedirlos bien. De Preprensa traes el vocabulario de los archivos; de Pruebas de color y pruebas de máquina, la idea de que lo que se aprueba se firma.
+Hasta aquí has generado libros digitales desde un procesador, desde herramientas guiadas y desde un programa de maquetación. En todos los casos el programa escribía los archivos y tú mirabas el resultado. Cuando algo salía mal, corregías en el origen y volvías a exportar. Esta clase te enseña a **mirar dentro** y a corregir un EPUB directamente.
 
-El caso conductor es el de Fabián Millaqueo, personaje inventado, que produce para una editorial pequeña un libro ficticio, *Cartas desde la cordillera*: 176 páginas, una tinta, rústica cosida y cubierta a color con solapas. Ha escrito a dos talleres un mensaje de tres líneas preguntando «cuánto sale un libro así». Ha recibido dos cifras muy distintas y no sabe qué significa la diferencia.
+No necesitas saber programar. Te ayudará recordar que los estilos declaran la función de cada párrafo y que un libro reajustable no tiene páginas fijas. En el bloque siguiente de este tema profundizarás en HTML y CSS para EPUB; aquí verás solo lo necesario para reparar y entender.
 
-Vas a producir una **solicitud de cotización con especificaciones y un cuadro comparativo de dos presupuestos**. Los talleres del ejemplo se llaman Norte y Sur, son inventados y sus cifras, en unidades monetarias imaginarias, u. m., solo ilustran el método. Los precios, plazos y condiciones de pago reales cambian y se deben verificar con cada proveedor, anotando la fecha.
+El caso conductor es ficticio. Sergio Campos ha recibido el EPUB de «Atlas de oficios perdidos», un libro de divulgación que otra persona preparó y ya no está disponible. La tabla de contenido no navega bien: algunas entradas llevan al capítulo anterior, un apartado no aparece y en la lista figura una línea que no es un título. No tiene el documento original.
+
+Vas a producir un EPUB corregido con una tabla de contenido funcional y una lista de los cambios que hiciste en el código. La herramienta es **Sigil**, un editor de EPUB de código abierto. Su interfaz y sus funciones cambian entre versiones; descárgalo del sitio oficial del proyecto y consulta su documentación.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Redactar una solicitud de cotización que se pueda responder sin preguntas básicas.
-2. Separar requisitos obligatorios de aspectos en los que aceptas alternativas.
-3. Identificar en un presupuesto lo que incluye, lo que omite y lo que sustituye.
-4. Poner dos ofertas sobre la misma base antes de compararlas.
-5. Negociar precio y plazo sabiendo qué pierde el libro con cada concesión.
-6. Dejar por escrito el acuerdo, sus cambios y el procedimiento de reclamación.
+1. Describir las piezas de un EPUB y para qué sirve cada una.
+2. Abrir un EPUB en Sigil y orientarte entre archivos, código y presentación.
+3. Distinguir el manifiesto, el orden de lectura y la tabla de contenido.
+4. Corregir una tabla de contenido arreglando sus causas en el marcado.
+5. Editar estilos y marcado sin romper la sintaxis.
+6. Validar el archivo y probarlo fuera del editor.
+7. Registrar los cambios de forma que otra persona pueda revisarlos o repetirlos.
 
 ## Por qué importa
 
-Un presupuesto es la respuesta a una pregunta. Si la pregunta es vaga, cada taller la completa a su manera: uno imagina un papel, otro otro; uno incluye el envío, otro no. Las cifras llegan con aspecto de ser comparables y no lo son. La editorial elige la más baja y descubre la diferencia al recibir el libro.
+La tabla de contenido es la forma principal de moverse por un libro digital. Si falla, el lector no puede volver al capítulo donde estaba, no puede consultar y, si usa un lector de pantalla, pierde una de sus herramientas esenciales de navegación. Es además un fallo muy visible, que una tienda puede señalar y que un lector menciona.
 
-Pedir bien también ahorra tiempo a la imprenta, que responde antes y con menos margen de protección frente a lo desconocido. Y deja un documento al que volver: si el libro llega con un papel distinto, la conversación empieza en lo que se pidió y se aceptó, no en lo que cada uno recuerda.
-
-La relación con un taller es además continuada. Un buen proveedor avisa de que el lomo quedará muy delgado para imprimir texto, propone un formato que desperdicia menos o advierte que la fecha no es realista. Ese consejo vale dinero y aparece cuando hay confianza y claridad por ambas partes.
+Saber abrir un EPUB también cambia tu relación con las herramientas. Deja de ser una caja cerrada. Cuando un conversor produce algo raro, puedes ver qué escribió y decidir si arreglas el origen, los ajustes o el archivo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Solicitud | Documento único enviado a todos | Permite comparar |
-| Tiradas alternativas | Varias cantidades en la misma petición | Muestra cómo se comporta el precio |
-| Vigencia | Plazo durante el que se mantiene la oferta | Evita decidir con precios caducados |
-| Exclusiones | Lo que el precio no cubre | Previene gastos sorpresa |
-| Condiciones de pago | Cuándo y cómo se paga | Afecta a la caja y al riesgo |
-| Aceptación | Constancia escrita de lo pactado | Es la referencia ante un desacuerdo |
+| Paquete | Un ZIP con estructura definida | Todo el libro viaja junto |
+| Manifiesto | Lista de todos los recursos | Lo que falta o sobra causa errores |
+| Orden de lectura | Secuencia de documentos | Determina qué viene después |
+| Navegación | Documento con enlaces a destinos | Es la tabla de contenido |
+| Marcado semántico | Etiquetas según la función | Permite índice, accesibilidad y estilos |
 
 ## La idea, paso a paso
 
-### Qué es una cotización
+### Un EPUB es un conjunto de archivos
 
-Una **cotización** o presupuesto es la oferta de un proveedor para hacer un trabajo descrito, a un precio y en unas condiciones, durante cierto tiempo. Una **solicitud de cotización** es el documento con el que la pides. Conviene no confundir ninguna de las dos con el **pedido** u orden de compra, que es la aceptación y pone en marcha el trabajo, ni con la **factura**, que cobra lo hecho.
+Un archivo EPUB es, por dentro, un **archivo comprimido** de tipo ZIP que reúne varios documentos con una organización establecida por la especificación. Si haces una copia y la abres con un descompresor, verás carpetas y archivos legibles.
 
-Qué obliga a cada parte y desde cuándo depende de lo escrito y de la ley aplicable; un correo puede tener consecuencias. Trata cada aceptación como algo serio y, si el importe o el riesgo son altos, consulta con quien sepa. Esto no es asesoría legal.
+![Niveles anidados de un EPUB: el paquete comprimido, el archivo de paquete con su manifiesto y orden, los documentos XHTML y sus estilos e imágenes](../../../assets/diagramas/clases/25-20-1.svg)
 
-![Ciclo de cinco momentos que van de especificar a pedir, comparar, acordar y revisar el resultado para la siguiente petición](../../../assets/diagramas/clases/25-20-1.svg)
+Los niveles muestran que el texto está en el interior y que alrededor hay archivos que dicen qué es cada cosa. La figura simplifica dos piezas: en la raíz hay un archivo llamado `mimetype`, que identifica el tipo, y una carpeta `META-INF` con `container.xml`, que señala dónde está el documento de paquete. No conviene descomprimir y volver a comprimir con cualquier programa: el archivo `mimetype` debe ir el primero y sin compresión, y un compresor corriente puede no respetarlo. Un editor de EPUB se ocupa de ello.
 
-La figura presenta la cotización como un ciclo y no como un trámite. Lo que aprendes al revisar una entrega cambia la próxima especificación. La secuencia se acorta en trabajos repetidos con un mismo taller, pero ningún momento desaparece: también una reimpresión necesita confirmar qué se pide y comprobar qué llega.
+El **documento de paquete**, que suele llamarse `content.opf`, tiene tres partes que te importan. Los **metadatos**: título, autor, idioma, identificador. El **manifiesto**: una lista de cada recurso del libro, con un identificador, su ruta y su tipo. Y el **orden de lectura**, llamado en inglés *spine*: la secuencia de documentos que se recorren al pasar de pantalla.
 
-### Antes de escribir: decidir qué sabes
+Así, en forma reducida y con datos inventados:
 
-Una solicitud refleja decisiones. Si no has elegido el papel, tienes dos salidas honradas: tomarlas antes, con muestras, o decir qué buscas y pedir propuestas identificadas. «Papel ahuesado, opaco, de unos 80 gramos; indiquen marca, gramaje y volumen de lo que proponen» es una buena petición. «Papel bueno» no lo es.
+```xml
+<manifest>
+  <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+  <item id="c01" href="Text/cap01.xhtml" media-type="application/xhtml+xml"/>
+  <item id="c02" href="Text/cap02.xhtml" media-type="application/xhtml+xml"/>
+</manifest>
+<spine>
+  <itemref idref="c01"/>
+  <itemref idref="c02"/>
+</spine>
+```
 
-Separa tres grupos. Lo **obligatorio**, que no admite cambios, como el formato de una colección. Lo **preferido**, que admite alternativas razonadas, como la marca del papel. Y lo **abierto**, donde quieres consejo, como el tipo de embalaje. Escribir esa diferencia permite a la imprenta aportar sin reescribir tu libro.
+Manifiesto y orden son listas distintas. El manifiesto dice qué hay; el orden dice en qué secuencia se lee. Un archivo en el manifiesto y fuera del orden existe pero no se alcanza pasando páginas. Un archivo usado y no declarado es un error.
 
-### Los campos de una solicitud
+### La navegación
 
-Una solicitud completa para un libro recoge, en este orden aproximado, lo siguiente.
+En EPUB 3 la tabla de contenido vive en un **documento de navegación**, un XHTML marcado como tal en el manifiesto, con un bloque `nav` de tipo `toc` que contiene una lista ordenada de enlaces. En EPUB 2 se usaba un archivo aparte, el NCX, y muchos libros incluyen ambos para aparatos antiguos. Si corriges uno y no el otro, distintos lectores mostrarán índices distintos.
 
-**Identificación:** quién pide, persona de contacto, nombre del proyecto y versión del documento. **Producto:** formato cerrado, con el ancho antes que el alto y la unidad; número de páginas; orientación. **Interior:** tintas, papel con gramaje y volumen, si hay imágenes a sangre. **Cubierta:** material, gramaje, tintas por cara, solapas con su medida, guardas si es tapa dura. **Acabados:** tipo exacto y dónde va. **Encuadernación:** cosida o fresada, lomo recto o redondo. **Archivos:** qué entregarás y en qué formato. **Pruebas:** cuáles quieres y quién las aprueba. **Cantidades:** la principal y sus alternativas. **Empaque y entrega:** ejemplares por caja, dirección, acceso y si hay que descargar. **Fechas:** entrega de archivos, respuesta a pruebas y recepción. **Condiciones:** qué quieres que declaren sobre precio, vigencia, pagos, tolerancias y reclamaciones.
+```xml
+<nav epub:type="toc" id="toc">
+  <h1>Contenido</h1>
+  <ol>
+    <li><a href="Text/cap01.xhtml#afilador">El afilador</a></li>
+    <li><a href="Text/cap02.xhtml#aguador">El aguador</a></li>
+  </ol>
+</nav>
+```
 
-El lomo no se pide como dato inventado: depende del papel. Indícalo como estimación o pide a la imprenta que lo calcule antes de que se monte la cubierta.
+Cada enlace apunta a un archivo y, opcionalmente, a un punto dentro de él mediante el símbolo `#` seguido de un **identificador**. Ese identificador es un atributo `id` en algún elemento del documento de destino. Si el identificador no existe, el lector suele llevarte al principio del archivo. Si está en el lugar equivocado, al lugar equivocado. Aquí están dos de las causas del fallo de Sergio.
 
-### Cantidades alternativas y reimpresión
+### Orientarse en Sigil
 
-Pide al menos tres cantidades. Con ellas podrás ver cómo se comporta el precio y estimar el fijo y el variable. Elige cantidades que de verdad podrías encargar; pedir 10 000 cuando vas a hacer 400 gasta el tiempo de ambos.
+Al abrir un EPUB, Sigil muestra un panel con los archivos, organizados por tipo: texto, estilos, imágenes, fuentes y otros. Al seleccionar uno, aparece su contenido. La ventana principal permite ver y editar el código, y hay un panel de vista previa que muestra una presentación aproximada.
 
-Si prevés reimprimir, pregunta cuánto costaría una reposición sin cambios y si el precio se calcula como trabajo nuevo. Pregunta también si se pueden pedir unidades adicionales en la misma tanda, es decir, cuánto cuesta cada cien más.
+Una nota sobre materiales antiguos. Versiones anteriores de Sigil tenían una vista de libro en la que se editaba como en un procesador; versiones posteriores la retiraron y dejaron la edición en código con vista previa, y existe un editor visual aparte del mismo proyecto. Si un tutorial muestra botones que no ves, puede ser por eso. Comprueba lo que ofrece tu versión.
 
-### Lo que la cifra deja ver
+Dato consultado el 25 de diciembre de 2026: el sitio oficial de Sigil indica que la retirada de la vista de libro es definitiva, y ofrece PageEdit como editor visual aparte (sigil-ebook.com, «Tips» y «PageEdit»).
 
-Con las tres cantidades puedes hacer una comprobación rápida. Supón una respuesta ficticia de 1 600 u. m. por 300 ejemplares, 2 150 por 500 y 2 960 por 800. Entre 300 y 500 cada libro adicional cuesta 2,75; entre 500 y 800, 2,70. Los dos valores se parecen, así que el taller está calculando con un fijo y un variable bastante estables, cercanos a 775 y 2,75 en el primer tramo.
+![Comparación entre editar el código de un EPUB y mirar su presentación, con lo que cada vista permite descubrir](../../../assets/diagramas/clases/25-20-3.svg)
 
-Si el segundo valor hubiera sido mayor que el primero, convendría preguntar. Puede haber una razón legítima, como un flete que salta de tramo o una máquina distinta, o puede ser un error al copiar. En ambos casos es mejor saberlo antes de aceptar. Esta lectura no sirve para discutirle al taller su margen; sirve para entender qué estás comprando y para detectar cifras que no encajan.
+La comparación indica qué pregunta responde cada vista. La presentación te dice si algo se ve raro; el código te dice por qué. La vista de presentación no es un lector de verdad: usa su propio motor y no reproduce las preferencias de cada aparato. Por eso nunca es la última comprobación.
 
-### Condiciones que deben aparecer
+### Leer XHTML sin ser programador
 
-Pide que cada oferta declare: **vigencia**, porque el papel cambia de precio; **qué incluye y qué no**, con mención de impuestos y flete; **plazo**, contado desde un hecho concreto, como la aprobación de la prueba; **forma de pago**, con anticipos y vencimientos; **tolerancia de cantidad**, y cómo se facturan los excesos o faltantes; **propiedad y conservación** de archivos, planchas y troqueles; y **plazo y forma para reclamar**.
+El texto está en documentos **XHTML**, que son HTML escrito con reglas estrictas. Cada elemento se abre con una **etiqueta** y se cierra. Las etiquetas se anidan sin cruzarse. Las que más verás:
 
-El plazo merece atención. «Quince días» puede significar hábiles o naturales, desde el pedido, desde los archivos o desde la última prueba aprobada. Una fecha de entrega escrita, ligada a una fecha de aprobación también escrita, deja mucho menos espacio al malentendido.
+- `<h1>` a `<h6>`: encabezados, por niveles.
+- `<p>`: párrafo.
+- `<em>` y `<strong>`: énfasis e importancia.
+- `<ul>`, `<ol>`, `<li>`: listas.
+- `<blockquote>`: cita en bloque.
+- `<img>`: imagen, con su atributo `alt`.
+- `<a>`: enlace.
 
-Cuando intervienen envíos internacionales, se usan a menudo los términos Incoterms de la Cámara de Comercio Internacional para repartir costes y riesgos del transporte. Si aparecen en una oferta, consulta la versión citada y no des por sabido qué significa cada sigla.
+Los **atributos** dan información extra: `class` para aplicar un estilo, `id` para nombrar un punto, `href` para enlazar. La regla estricta tiene consecuencias: una etiqueta sin cerrar puede impedir que el documento se abra. Sigil suele avisar y ofrecer reparar. **No aceptes una reparación automática sin mirar qué cambió**, porque puede cerrar etiquetas en un lugar que no era.
 
-### Conocer al taller antes de pedir
+### De dónde sale la tabla de contenido
 
-No todos los talleres hacen de todo. Algunos imprimen y encargan fuera la encuadernación; otros dominan el libro y otros el folleto publicitario. Antes de enviar la solicitud, averigua qué procesos hacen en casa y cuáles subcontratan. Subcontratar no es un defecto, pero añade un traslado, un plazo y un responsable más.
+Sigil puede **generar la tabla de contenido a partir de los encabezados**. Recorre los documentos en el orden de lectura, recoge los `<h1>`, `<h2>` y siguientes que correspondan y crea las entradas, añadiendo identificadores si hacen falta.
 
-Si el proveedor es nuevo para ti, pide ver libros parecidos al tuyo. Ábrelos por la mitad, mira cómo vuelven a cerrarse, pasa el dedo por el lomo y observa el corte y la densidad del negro a lo largo de las páginas. Una visita, cuando es posible, enseña más que un catálogo: cómo se apilan los pliegos, quién revisa y dónde se guarda el papel.
+De esto se deduce el método: **si el índice está mal, lo normal es que el marcado esté mal**. Editar a mano el documento de navegación arregla el síntoma, y la siguiente regeneración lo deshace.
 
-También conviene preguntar quién será tu contacto. Una respuesta rápida y concreta a la primera duda suele anticipar cómo se resolverá un problema a mitad de trabajo. No es una garantía, así que anótalo como un indicio y no como una prueba.
+Las causas habituales:
 
-### Enviar la solicitud
+- Un título marcado como párrafo con letra grande, que no aparece.
+- Un párrafo que no es título marcado como encabezado, que sobra.
+- Niveles incoherentes, como un capítulo en `h2` y otro en `h1`.
+- Un título partido en dos encabezados, que produce dos entradas.
+- Un identificador repetido o puesto antes del final del capítulo anterior.
+- Dos capítulos en un mismo archivo sin identificadores.
 
-Envía el mismo documento a todos, en la misma fecha y con el mismo plazo de respuesta. Dos o tres talleres suelen bastar para comparar sin convertirlo en un concurso interminable. Adjunta lo que ayude: una muestra física si existe, fotografías de un libro de referencia, la plantilla de cubierta.
+![Seis pasos en secuencia para arreglar una tabla de contenido que no navega: copiar, reproducir, localizar, corregir en los encabezados, regenerar y validar](../../../assets/diagramas/clases/25-20-2.svg)
 
-Si un taller hace una pregunta que cambia la comprensión del trabajo, responde a todos con la misma aclaración y sube la versión del documento. No compartas con un proveedor el precio o la propuesta de otro sin permiso: además de dañar la confianza, puede estar prohibido por acuerdos o normas.
+El recorrido pone la reproducción del fallo antes de tocar nada. Sin ella no sabrás si lo arreglaste. El penúltimo paso regenera y el último comprueba fuera del editor. El esquema no cubre un índice deliberadamente distinto de los encabezados, por ejemplo con textos abreviados; en ese caso hay que mantenerlo a mano y anotarlo como paso fijo.
 
-### Leer una oferta
+### Encabezados: una jerarquía, no un tamaño de letra
 
-Lee primero lo que no es el precio. Busca el formato, las páginas, el papel, la encuadernación y los acabados, y compara cada uno con tu solicitud. Las diferencias suelen ser de tres clases.
+El fallo de Sergio tiene una raíz frecuente: alguien eligió las etiquetas por cómo se veían. Si quería letra grande, ponía un encabezado; si le parecía demasiado grande, usaba un párrafo con una clase. El resultado visual podía ser correcto y la estructura, falsa.
 
-Una **omisión** es algo que pediste y no aparece: las solapas, la prueba de color, el flete. Una **sustitución** es algo distinto de lo pedido: otro gramaje, fresado en vez de cosido. Una **condición añadida** es algo que no habías previsto: un recargo por archivos que requieran corrección, o un anticipo alto.
+Los niveles de encabezado expresan **subordinación**. En un libro con partes y capítulos, la parte puede ser `h1`, el capítulo `h2` y el apartado `h3`. En un libro sin partes, el capítulo puede ser `h1`. Lo que importa es la coherencia en todo el libro y no saltar niveles sin motivo. Un apartado marcado como `h3` directamente bajo un `h1` deja a quien navega por encabezados preguntándose qué falta.
 
-Ninguna es necesariamente mala fe. Puede que el taller no trabaje ese papel, o que proponga algo mejor. Lo importante es que la diferencia se vea y se decida.
+Separa siempre las dos preguntas. La primera es qué es esto, y la respondes con la etiqueta. La segunda es cómo debe verse, y la respondes en la hoja de estilo. Cuando las mantienes separadas puedes cambiar todo el aspecto del libro sin tocar su índice.
 
-### Poner las ofertas sobre la misma base
+Hay casos límite que piden decisión. Un título con subtítulo, como «El sereno» seguido de «guardián de la noche», son una sola entrada: no uses dos encabezados. Puedes poner el subtítulo dentro del mismo encabezado, separado por un salto o en un elemento interior con su estilo, o en un párrafo aparte justo después. Comprueba cómo aparece en el índice generado, porque un salto dentro del encabezado puede pegar las dos partes sin espacio en la entrada.
 
-![Secuencia de cinco pasos para convertir dos presupuestos distintos en cifras comparables sobre la misma base](../../../assets/diagramas/clases/25-20-2.svg)
+Un capítulo que solo tiene número, «VII», produce entradas poco útiles. Si el libro lo permite, el texto de la entrada puede incluir el número y las primeras palabras, o un título descriptivo. Eso ya es una decisión editorial que debe aprobar quien responde del libro.
 
-Normalizar es el trabajo de convertir dos respuestas distintas en dos cifras que describen el mismo libro puesto en el mismo lugar. La figura muestra el orden: primero cotejar, después preguntar y solo al final valorar. Lo ideal es que el taller recotice; si sumas tú una estimación para lo que falta, márcala como tuya. El método no elimina las diferencias de calidad que no se pueden expresar en la especificación, y para eso están las muestras.
+### Semántica más allá del índice
 
-Con dinero de por medio en fechas distintas, el total tampoco lo es todo. Dos ofertas iguales, una con pago íntegro por adelantado y otra con la mitad a la entrega, reparten el riesgo de manera muy diferente.
+El documento de navegación puede contener además otras listas. La de **puntos de referencia** (*landmarks*) señala lugares como la tabla de contenido o el comienzo del cuerpo, y ayuda a que un lector abra el libro donde empieza la lectura. La **lista de páginas** relaciona posiciones del libro digital con las páginas de una edición impresa, útil cuando un grupo cita por páginas de papel. No las inventes: una lista de páginas solo tiene sentido si corresponde a una edición concreta, que además conviene identificar en los metadatos.
 
-### Un cuadro que se lee de un vistazo
+Algunos elementos admiten un atributo que declara su función, como `epub:type` para marcar un capítulo, una nota o el propio bloque de navegación. Los roles de accesibilidad cumplen un papel parecido. No los repartas al azar: un atributo equivocado informa mal, y eso es peor que no informar. Añádelos cuando sepas qué declaran y el validador no proteste.
 
-El cotejo sirve para pensar; la decisión necesita además un resumen que otra persona entienda en un minuto. Puedes añadir bajo el cuadro tres líneas por oferta: total normalizado, dinero que hay que adelantar y riesgo principal.
+El idioma se declara en los metadatos y también en los documentos mediante el atributo de idioma. Un fragmento en otra lengua, como una cita en gallego o un término en inglés, puede marcarse con su propio idioma para que una voz sintética lo pronuncie mejor y la partición sea correcta, en la medida en que el lector lo respete.
 
-Algunas organizaciones puntúan las ofertas asignando un peso a precio, plazo, calidad de la muestra y condiciones. Puede ayudar a explicitar prioridades, con dos cautelas. Los pesos se fijan antes de abrir las respuestas, porque después es demasiado fácil ajustarlos para que gane la favorita. Y lo obligatorio no puntúa: una oferta que no cumple un requisito obligatorio queda fuera o pide una nueva cotización, por muy barata que sea. Una puntuación no convierte un juicio en una medida objetiva; solo lo deja a la vista para discutirlo.
+### Notas, imágenes y enlaces internos
 
-### Negociar sin romper el libro
+Una **nota** en un EPUB es un par de enlaces: la llamada en el texto apunta al identificador de la nota, y la nota apunta de vuelta al identificador de la llamada. Cuando un libro se ha dividido o unido, o ha pasado por un conversor, es habitual que la ida funcione y la vuelta no. Comprueba las dos.
 
-Negociar es buscar un acuerdo que sirva a ambos, no arrancar el precio más bajo posible. Empieza preguntando: «¿qué parte de esta especificación encarece más el trabajo?» y «¿qué cambiaría usted sin que el libro pierda?». Las respuestas suelen ser concretas: otro tamaño que aprovecha mejor la hoja, un papel que el taller compra en volumen, una fecha menos apurada o una sola entrega.
+```xml
+<p>El sereno cantaba las horas.<a id="ref1" href="notas.xhtml#n1" epub:type="noteref">1</a></p>
+```
 
-![Cuatro cuadrantes que cruzan el ahorro posible con el daño al libro para decidir qué pedir al negociar](../../../assets/diagramas/clases/25-20-3.svg)
+```xml
+<aside id="n1" epub:type="footnote"><p><a href="cap01.xhtml#ref1">1.</a> No en todas las localidades.</p></aside>
+```
 
-La matriz sirve para clasificar cada propuesta. El primer cuadrante se acepta casi siempre. El segundo es el peligroso: un papel más fino ahorra y deja ver el texto de la cara de atrás. Antes de aceptar un cambio de ese cuadrante, pide muestra. Los otros dos no merecen energía. La ubicación depende del libro: un fresado que no daña una novela de lectura única puede dañar un manual de consulta diaria.
+Los identificadores deben ser únicos dentro de su documento, y es buena práctica que no se repitan en el libro, porque al unir archivos chocarían. Nombres como `n1` repetidos en cada capítulo son una bomba de tiempo; `c03-n1` evita el problema.
 
-Hay concesiones que no se deben pedir porque trasladan el problema a otra persona, como exigir un plazo que solo se cumple con turnos agotadores, o precios que no permiten al taller hacer el trabajo bien. Lo barato mal hecho se paga en reclamaciones.
+Las **imágenes** se declaran en el manifiesto y se insertan con `img`. Cada una necesita un atributo `alt`: con descripción si aporta información, vacío si es puramente decorativa, para que el lector de pantalla la salte. Un `alt` que diga «imagen» o el nombre del archivo es ruido. Si Sergio encuentra cuarenta imágenes con `alt` igual a «img», no puede arreglarlas con un reemplazo global: cada una pide que alguien la mire.
 
-### El acuerdo y los cambios
+Si sustituyes una imagen, usa la función del editor para reemplazar el recurso o cuida que la ruta y el tipo declarado sigan coincidiendo. Cambiar la extensión de un archivo no cambia su formato.
 
-Al elegir, responde con un texto que diga qué oferta aceptas, con su número y fecha, la versión de la especificación, las aclaraciones posteriores, la cantidad, el precio, las fechas y los pagos. Pide confirmación.
+### Cómo actúa la hoja de estilo
 
-Todo cambio posterior se trata como un cambio: se describe, se pide su efecto en precio y plazo, y se aprueba por escrito antes de ejecutarlo. Una llamada telefónica se resume en un mensaje el mismo día. Designa a una sola persona que pueda aprobar, para que el taller no reciba instrucciones cruzadas.
+Cuando una regla parece no hacer nada, casi siempre hay otra más específica que la vence. En CSS, un selector con clase pesa más que uno de solo etiqueta, y uno con identificador pesa más que uno de clase. Entre dos de igual peso gana el que aparece después. Los libros convertidos suelen traer decenas de clases con nombres sin sentido, como `calibre7`, cada una con sus propias propiedades.
 
-### Si el papel cambia de precio
+Antes de añadir reglas, mira qué clase lleva el elemento y busca esa clase en las hojas. Es preferible corregir la regla que molesta que añadir otra encima. Si decides limpiar clases, hazlo por grupos, con copia, y mirando el resultado en varios capítulos, porque dos clases con nombres distintos pueden tener el mismo aspecto y funciones diferentes.
 
-Entre que recibes la oferta y entregas los archivos pueden pasar semanas, sobre todo si la corrección se alarga. Cuando la vigencia vence, el taller puede mantener el precio o revisarlo. No lo des por hecho en ninguno de los dos sentidos.
+Usa unidades relativas, como `em` o porcentajes, para tamaños y márgenes. Un tamaño fijo en puntos o píxeles puede impedir que el texto se adapte a lo que el lector ha elegido. Y no fuerces colores de texto: un negro declarado sobre el fondo oscuro de un lector puede dejar el libro ilegible.
 
-Si prevés un retraso, avisa antes de que venza y pide una prórroga por escrito. Pregunta también qué partidas son más variables y si puede reservarse el papel, y qué ocurriría con esa reserva si el proyecto se cancela. Para un trabajo pequeño esto es una conversación de cinco minutos; descubrirlo al recibir una factura distinta consume mucho más.
+### Dividir y unir documentos
 
-### Lo que tú también debes cumplir
+Cada documento suele empezar en pantalla nueva. Por eso es habitual un archivo por capítulo. Sigil permite **dividir** un documento en el punto del cursor y **unir** varios. Al hacerlo actualiza el manifiesto, el orden y, por lo general, los enlaces internos, pero comprueba siempre los enlaces y las notas después, porque es el punto donde se rompen.
 
-El acuerdo obliga en las dos direcciones. Si prometiste archivos completos el día 3, una cubierta que llega el día 7 mueve toda la cadena, y la fecha de entrega pactada puede dejar de sostenerse. Lo mismo ocurre con una prueba que espera tres días la firma de alguien que está de viaje, o con un anticipo que tarda en autorizarse.
+### Estilos
 
-Antes de aceptar, reparte tus propias tareas en el calendario: quién cierra cada archivo, quién revisa la prueba y quién lo sustituye si falta, y quién autoriza el pago. Pregunta al taller qué considera un archivo correcto y cuánto cobra por corregirlo si no lo es. Un proveedor suele tratar con más flexibilidad a quien entrega a tiempo y contesta pronto, aunque no esté obligado a ello.
+El aspecto se define en hojas **CSS**. Una regla dice a qué elementos se aplica y con qué propiedades:
 
-### Recibir y reclamar
+```css
+p { text-indent: 1.2em; margin: 0; }
+p.primero { text-indent: 0; }
+h1 { text-align: left; margin: 2em 0 1em; }
+```
 
-Cuando llegan las cajas, no las apiles sin mirar. Cuenta, anota cajas dañadas en el documento del transportista si corresponde, abre varias de distintas partes del envío y compara con la prueba y la especificación. Guarda un ejemplar de referencia.
+La primera sangra los párrafos; la segunda quita la sangría a los de clase `primero`; la tercera trata los títulos de primer nivel. Cambia estilos en la hoja y no con atributos en cada párrafo. Ten presente que los lectores respetan las hojas de estilo de forma desigual y que las preferencias del usuario pueden imponerse.
 
-Si hay un problema, descríbelo con hechos: cuántos ejemplares revisaste, cuántos fallan, en qué, con fotografías. Comunícalo dentro del plazo acordado. Propón una solución, como reposición, reparación o descuento, y conserva las unidades afectadas hasta que se resuelva. Antes de culpar al taller, comprueba que el defecto no estuviera en tu archivo.
+### Buscar y reemplazar con prudencia
+
+Sigil permite buscar en todos los documentos, incluso con **expresiones regulares**, que describen patrones. Son potentes: convertir cien falsos títulos en párrafos lleva un instante. Y destruirlo todo, también. Guarda una copia, busca primero sin reemplazar, revisa los resultados, reemplaza y vuelve a mirar. Evita patrones que puedan abarcar de más, como los que toman «cualquier cosa» entre dos etiquetas sin límite.
+
+### Validar
+
+**EPUBCheck** es el validador de referencia del formato. Comprueba que el archivo cumpla la especificación: rutas, identificadores, tipos, marcado. Sigil puede usarlo mediante un complemento, o puedes ejecutarlo aparte. Lee los mensajes de arriba abajo: un solo error de sintaxis puede producir muchos mensajes derivados.
+
+Un EPUB válido no es necesariamente un buen libro. El validador no sabe que un enlace lleva al capítulo equivocado si el destino existe. Eso solo lo descubres pulsando.
+
+### Leer los mensajes del validador
+
+Un mensaje de validación suele indicar un código, un archivo, una línea y una descripción. Empieza por el archivo y la línea. Si el mensaje dice que un fragmento de enlace no está definido, el enlace apunta a un identificador que no existe. Si dice que un recurso no está declarado, falta en el manifiesto. Si habla de un elemento no permitido en ese lugar, el anidamiento es incorrecto, por ejemplo un párrafo dentro de otro.
+
+Corrige un grupo de mensajes, guarda y vuelve a validar. No intentes resolver ochenta a la vez. Los errores de sintaxis van primero, porque ocultan y multiplican otros. Distingue **error** de **advertencia**: el primero incumple la especificación; la segunda señala algo dudoso que debes entender antes de aceptar. Anota las advertencias aceptadas con su razón.
+
+Sigil ofrece además informes sobre el contenido del libro, como qué archivos usan qué clases o imágenes. Sirven para encontrar recursos sin usar y estilos huérfanos. Antes de borrar nada, comprueba que no se use de una forma que el informe no vea, y vuelve a validar después.
+
+### Libros antiguos y versiones
+
+Puede que el EPUB de Sergio sea de la versión 2. Lo reconoces en el documento de paquete, que declara la versión, y en la presencia del NCX como único índice. Un EPUB 2 sigue abriéndose en muchos lectores. Convertirlo a la versión 3 es posible con complementos o herramientas, pero es un cambio mayor: decide si tu encargo es reparar o actualizar, y no mezcles ambas cosas en una misma entrega sin decirlo. Qué versión acepta cada canal depende de sus requisitos vigentes.
+
+### Metadatos
+
+Al abrir el paquete, revisa título, autor, idioma e identificador. El idioma afecta la partición de palabras y la voz sintética. No cambies el identificador sin motivo: algunos sistemas lo usan para reconocer el libro. Sigil tiene un editor de metadatos que evita escribir el XML a mano.
+
+### Un orden de trabajo para reparar
+
+Cuando un libro ajeno llega con problemas, la tentación es arreglar lo primero que se ve. Conviene un orden, porque algunas reparaciones deshacen otras.
+
+Primero, **valida el original** tal como llegó y guarda el resultado. Es tu punto de partida y demuestra qué errores ya estaban. Segundo, arregla lo que impide que los documentos se abran: sintaxis y archivos que faltan o no están declarados. Tercero, decide la división en documentos, porque cambiarla después mueve identificadores. Cuarto, corrige los encabezados. Quinto, regenera la tabla de contenido. Sexto, repasa notas y enlaces internos. Séptimo, toca el aspecto. Al final, valida de nuevo y prueba.
+
+El aspecto va casi al final a propósito. Si empiezas por los estilos, cada cambio de etiqueta posterior puede obligarte a repetirlos. Y si el encargo es solo el índice, resiste el impulso de rediseñar. Anota lo demás que veas como hallazgos para quien te lo pidió, con su gravedad, y deja que decida si quiere que lo arregles. Un arreglo no pedido puede alterar algo que alguien había aprobado.
+
+Entrega con el archivo un resumen de pocas líneas: qué se pidió, qué se corrigió, qué se vio y no se tocó, qué se probó y en qué lectores. Quien reciba el libro no tendrá que leer el código para saber en qué estado está.
+
+### Cambios que se pueden revisar
+
+Guarda una copia del original con nombre distinto y no la toques. Anota cada cambio: archivo, qué había, qué quedó y por qué. Si usaste reemplazo global, escribe el patrón y cuántos casos afectó. Puedes incluso descomprimir las dos versiones y compararlas con una herramienta de diferencias, o ponerlas bajo control de versiones como texto.
+
+Ten presente una limitación de fondo: si el libro tiene un original en otro sitio, tus arreglos en el EPUB se perderán en la siguiente exportación. Aquí Sergio no lo tiene, y por eso el EPUB corregido pasa a ser la fuente. Decídelo y déjalo escrito.
+
+### Permisos sobre el archivo
+
+Editar un EPUB que preparaste o que te han encargado es legítimo. Modificar un libro ajeno, redistribuirlo o eliminar protecciones anticopia puede no serlo; depende de la ley aplicable y de los contratos, y esto no es asesoría legal. Sergio trabaja con autorización de la editorial titular.
 
 ## Ejemplo guiado
 
-Todo lo que sigue es ficticio. Fabián abandona el mensaje de tres líneas y redacta una solicitud.
+El caso es inventado.
 
-**La versión anterior:** «Hola, ¿cuánto sale un libro de unas 180 páginas, tapa blanda, 500 copias? Lo necesito pronto».
+**Paso 1. Copia y reproducción.** Sergio guarda `atlas-original.epub` y trabaja en `atlas-corr.epub`. Abre el original en un lector y anota: «"El aguador" lleva al final del capítulo anterior; falta "El pregonero"; aparece la entrada "Recuadro: herramientas"».
 
-**La versión nueva**, resumida en sus campos:
+**Paso 2. Mirar.** En Sigil, abre el documento del segundo capítulo y encuentra:
 
-> Solicitud de cotización, versión 2. Proyecto: Cartas desde la cordillera.
-> Formato cerrado: 140 por 210 milímetros, vertical. Interior: 176 páginas, una tinta negra, papel ahuesado de 80 gramos; indiquen marca y volumen.
-> Cubierta: cartulina estucada a una cara de 300 gramos, cuatro tintas por fuera, solapas de 80 milímetros, laminado mate.
-> Encuadernación: rústica cosida. Obligatorio: cosido y solapas. Preferido: el papel descrito, con alternativas razonadas.
-> Archivos: PDF/X interior y cubierta. Prueba de color de la cubierta y un ejemplar de muestra encuadernado antes de la tirada.
-> Cantidades: 300, 500 y 800. Entrega en una sola dirección, con acceso a vehículo pequeño.
-> Fechas: archivos el día 3 del mes; necesitamos recibir los libros antes del día 28.
-> Indiquen vigencia, exclusiones, impuestos, flete, pagos, tolerancia de cantidad y plazo de reclamación.
+```xml
+<p class="final">…y así se fue apagando el oficio.</p>
+<p id="aguador"></p>
+<h2 class="titulo">El aguador</h2>
+```
 
-**Las respuestas para 500 ejemplares.** Norte cotiza 2 150 u. m. Sur cotiza 1 780. A primera vista, Sur ahorra 370.
+El identificador está en un párrafo vacío que pertenece, por la división de archivos, al final del texto anterior. En el tercer capítulo, el título es un párrafo:
 
-**El cotejo.** Fabián construye este cuadro.
+```xml
+<p class="titulo-grande">El pregonero</p>
+```
 
-| Requisito | Norte | Sur |
-| --- | --- | --- |
-| Papel interior | 80 g, como se pidió | 75 g, otra marca |
-| Encuadernación | Cosida | Fresada |
-| Solapas | Sí | Sí |
-| Prueba de color | Incluida | No mencionada |
-| Muestra encuadernada | Incluida | No mencionada |
-| Flete | Incluido | No incluido |
-| Vigencia | 30 días | No indica |
-| Pago | Mitad al pedido, mitad a la entrega | Todo al pedido |
-| Plazo | 15 días hábiles desde aprobación | «Unas dos semanas» |
+Y el recuadro usa un encabezado:
 
-**La pregunta a Sur.** Fabián escribe: «Gracias por la oferta. Para compararla necesitamos que recoticen con rústica cosida y el gramaje pedido, o que indiquen que no pueden hacerlo; que incluyan prueba, muestra y flete; y que precisen vigencia, pagos y fecha de entrega».
+```xml
+<h2 class="recuadro">Recuadro: herramientas</h2>
+```
 
-**La respuesta.** Sur contesta que el cosido lo encarga fuera. Su nueva oferta es: 1 780 más 260 por cosido, 40 por el papel de 80 gramos, 70 por prueba y muestra y 120 de flete, en total 2 270. Vigencia de quince días, pago del 70 % al pedido y veinte días hábiles.
+**Paso 3. Corregir.** Después:
 
-**La comparación ya justa.** Norte, 2 150; Sur, 2 270. El orden se ha invertido. Además, Norte entrega antes y pide menos dinero al principio: 1 075 frente a 1 589.
+```xml
+<h1 class="titulo" id="aguador">El aguador</h1>
+```
 
-**El calendario.** Si la prueba se aprueba el día 6, quince días hábiles llevan hacia el final del mes. Cuántos días naturales son depende de fines de semana y festivos, así que Fabián pide a Norte una fecha, no un número. Norte confirma el día 27. Es un margen de un solo día antes del 28, y lo anota como riesgo.
+```xml
+<h1 class="titulo">El pregonero</h1>
+```
 
-**Negociación.** Fabián pregunta a Norte qué encarece más y qué alternativa ve. El taller responde que, si acepta entregar la cubierta junto con el interior el día 3 sin correcciones posteriores, puede garantizar el 26, y que un formato 5 milímetros más estrecho no cambiaría el precio en su máquina. Fabián no cambia el formato, porque no gana nada, y adelanta el cierre de la cubierta.
+```xml
+<p class="recuadro-titulo">Recuadro: herramientas</p>
+```
 
-**La nota de decisión.** «Elegimos Norte para 500 ejemplares, 2 150 u. m. con flete, oferta vigente 30 días. Motivos: cumple lo obligatorio, incluye muestra y flete y reparte el pago. Riesgo: fecha ajustada. Condición: archivos completos el día 3 y aprobación el 6. Pendiente: confirmar por escrito tolerancia de cantidad y plazo de reclamación».
+Además, divide el documento para que «El aguador» empiece el suyo. Unifica los capítulos en `h1` y ajusta la hoja de estilo para que `h1.titulo` conserve el aspecto anterior, y da a `.recuadro-titulo` negrita.
 
-**Contraejemplo.** Si el libro fuera un folleto extenso para un solo encuentro, sin vida posterior, el fresado y el gramaje de Sur podrían ser adecuados y sus 1 780 más prueba y flete, la mejor opción. No hay una oferta buena sin un uso que la juzgue.
+**Paso 4. Regenerar.** Genera la tabla de contenido desde los encabezados y revisa: doce entradas, en orden. Actualiza también el NCX si el libro lo incluye, para que ambos coincidan.
 
-### Segundo caso: un cambio a mitad de camino
+**Paso 5. Validar.** El validador señala un identificador repetido en dos documentos de notas y una imagen en el manifiesto que ya no existe. Corrige ambos y repite hasta que no hay errores; queda un aviso que investiga y documenta.
 
-También es inventado. Aprobada la oferta de Norte, la autora de *Cartas desde la cordillera* añade un epílogo el día 4. El interior pasa de 176 a 184 páginas.
+**Paso 6. Probar.** En dos lectores, pulsa las doce entradas una por una. Comprueba las notas y el paso de capítulo.
 
-La tentación es enviar el archivo nuevo con una nota: «he sustituido el PDF». Fabián hace otra cosa. Escribe a Norte: «Proponemos un cambio a la orden aceptada: ocho páginas más en el interior. Todavía no lo aprobamos. Indiquen efecto en precio, lomo, fecha de entrega y si ya hay material preparado que se pierda».
+**Registro.** `cambios.md` lista: tres encabezados, un documento dividido, una clase añadida al CSS, dos identificadores, una entrada del manifiesto, tabla de contenido regenerada y resultado de la validación.
 
-El taller responde, en este caso ficticio, que medio cuadernillo adicional cuesta 110 u. m. para 500 ejemplares, que el lomo crece algo menos de medio milímetro según su cálculo, que la cubierta debe ajustarse y que puede mantener el día 27 si recibe todo el día 5. El total pasaría a 2 260.
+### Segundo caso: la nota que no vuelve
 
-Fabián presenta a la editora dos opciones. Aceptar el epílogo, con 110 u. m. más y un día menos de margen para revisar. O ajustar la maqueta para que el texto quepa en 176 páginas reduciendo las hojas finales en blanco y el aire de la portadilla, sin coste de imprenta, pero con trabajo de diseño y otra lectura de control. La editora elige la segunda al comprobar que el epílogo ocupa seis páginas y que hay ocho disponibles entre blancos y preliminares. Fabián confirma al taller que no habrá cambio de paginación y envía el archivo con su número de versión.
+Al probar, Sergio descubre otro problema en el mismo libro inventado. La nota del capítulo del sereno abre, pero el número de la nota no devuelve al texto. En el código:
 
-Lo importante no es cuál opción ganó. Es que el coste y el plazo se conocieron antes de decidir, que una sola persona habló con el taller y que quedó escrito qué versión se imprime.
+```xml
+<a href="../Text/cap01.xhtml#ref1">1.</a>
+```
 
-### Cómo revisar la entrega sin abrir todas las cajas
+El capítulo se había dividido y la llamada vive ahora en `cap01b.xhtml`. El enlace apunta a un archivo que existe, pero el identificador ya no está en él. El validador lo señala como fragmento no definido. Sergio cambia la ruta:
 
-El día 27 llegan las cajas. Fabián no puede hojear 500 libros, así que toma ejemplares de la parte superior, media e inferior de cajas distintas, porque los problemas suelen venir agrupados: una tanda mal encolada o un tramo de cubiertas con el corte movido. Revisa cubierta, lomo, corte, orden de las páginas, registro y apertura, y anota cuántos miró y qué encontró.
+```xml
+<a href="cap01b.xhtml#ref1">1.</a>
+```
 
-Ese muestreo informal no garantiza que no haya defectos en lo no revisado. Sirve para detectar problemas extendidos a tiempo de reclamar. Si aparece un fallo, amplía la revisión en las cajas cercanas antes de describir su alcance. Y si el acuerdo fija un procedimiento de inspección, síguelo.
+Luego busca el mismo patrón en el resto de notas: hay tres más afectadas. No usa un reemplazo global, porque no todas las llamadas se movieron. Revisa una por una, valida y pulsa cada par de ida y vuelta. Añade a su lista de pruebas un punto permanente: después de dividir o unir, comprobar notas.
 
-### Lo que se guarda al terminar
-
-Cierra el trabajo con una carpeta: solicitud enviada, ofertas recibidas, cuadro, aclaraciones, aceptación, cambios, prueba aprobada, albarán, factura y un ejemplar de referencia. Añade una nota breve con lo que repetirías y lo que no: el plazo real frente al prometido, la calidad de la comunicación, las incidencias.
-
-Cuando dentro de un año haya que reimprimir, esa carpeta responde preguntas que la memoria habrá borrado: qué papel era exactamente, qué versión del archivo se usó y qué precio se pagó. También permite que otra persona haga el pedido sin empezar de cero, que es una buena prueba de que la especificación estaba bien escrita.
-
-### Cuando la respuesta es «no podemos»
-
-Un taller puede declinar, y esa respuesta también informa. Pregunta el motivo si no lo dice. Si es la fecha, sabrás que el calendario es apretado para otros también. Si es un acabado o el cosido, conviene comprobar si tu especificación pide algo poco común en tu zona y si ese requisito es de verdad obligatorio. Agradece la respuesta y no la conviertas en reproche: quien hoy no puede quizá sea la mejor opción para el siguiente libro.
-
-El silencio se trata de otra manera. Envía un recordatorio antes de que venza el plazo que fijaste y, si no hay contestación, sigue con las ofertas recibidas. Esperar sin límite consume el margen del calendario, que es precisamente lo que una buena solicitud intenta proteger.
+La lección es que un arreglo puede crear otro fallo en un sitio distinto. Por eso la prueba final recorre el libro y no solo lo que tocaste.
 
 ## Práctica
 
-**Materiales:** la especificación de la clase de costos o la de un libro que tengas, procesador de texto y hoja de cálculo. No es necesario contactar a ninguna imprenta: puedes simular las respuestas. Si decides escribir a talleres reales, di con claridad si es una consulta orientativa.
+**Materiales.** Un EPUB propio o generado por ti desde el texto de prueba, Sigil instalado desde su sitio oficial, EPUBCheck (como complemento o aparte) y dos lectores. Si tu EPUB no tiene fallos, introdúcelos tú en una copia: un título como párrafo, un párrafo como encabezado y un identificador mal situado.
 
-**Tiempo orientativo:** dos horas y media.
+**Tiempo estimado.** Unas tres horas.
 
-1. **Clasificar decisiones (15 minutos).** Obligatorio, preferido y abierto.
-2. **Redactar (40 minutos).** Escribe `solicitud-cotizacion.md` con todos los campos y número de versión.
-3. **Prueba de lectura (15 minutos).** Otra persona anota qué preguntaría. Incorpora las respuestas.
-4. **Dos presupuestos (20 minutos).** Usa reales, con fecha, o inventa dos con al menos tres diferencias ocultas.
-5. **Cuadro comparativo (30 minutos).** Una fila por requisito y condición, en `comparativo-presupuestos.xlsx` o en tabla.
-6. **Aclaraciones (10 minutos).** Redacta el mensaje de preguntas.
-7. **Decisión (20 minutos).** Nota de una página con elección, motivos, riesgos y pendientes, y borrador de aceptación que no se envía.
+1. **Copia y exploración (20 minutos).** Identifica paquete, manifiesto, orden y navegación. Anótalo en `mapa.md`.
+2. **Reproducir (20 minutos).** Describe cada fallo del índice.
+3. **Corregir el marcado (60 minutos).**
+4. **Regenerar índice (20 minutos).**
+5. **Estilos (20 minutos).** Ajusta una regla y comprueba su efecto.
+6. **Validar (20 minutos).** Guarda `validacion.txt`.
+7. **Probar y registrar (30 minutos).** Redacta `cambios.md`.
 
-**Entregables:** los tres archivos citados. La prueba de calidad es que la persona del paso 3 pueda rehacer tu elección leyendo solo esos documentos.
+**Entregables.** EPUB original, EPUB corregido, `mapa.md`, `validacion.txt` y `cambios.md`.
 
 ## Ejercicios
 
-**1. Precisar.** Reescribe «papel bueno y tapa resistente» en términos cotizables. *Aceptación:* material, gramaje o alternativa pedida y uso previsto. *Pista:* añade para qué servirá el libro.
+**1. Mapa del paquete.** Localiza el documento de paquete y lista tres elementos del manifiesto y su posición en el orden.
 
-**2. Clasificar diferencias.** Ante una oferta sin flete, con fresado en vez de cosido y con recargo por revisar archivos, clasifica cada punto. *Aceptación:* omisión, sustitución y condición añadida, con la pregunta que harías.
+*Criterio de aceptación:* señalas uno declarado que no está en el orden, si existe, y para qué sirve.
 
-**3. Normalizar.** Oferta A: 1 500 con todo. Oferta B: 1 300 más flete de 140 y prueba de 90. *Aceptación:* cifra comparable. *Solución:* B suma 1 530; A es 30 menor, siempre que papel y encuadernación coincidan.
+*Pista:* hojas de estilo e imágenes están en el manifiesto y no en el orden.
 
-**4. Plazos.** Una oferta dice «entrega en 10 días». Escribe la versión sin ambigüedad. *Aceptación:* tipo de días, hecho desde el que cuentan y fecha prevista.
+**2. Entrada sobrante.** Convierte un falso encabezado en párrafo conservando su aspecto.
 
-**5. Negociar.** Propón dos ahorros que no dañen un libro de cocina y uno que sí. *Aceptación:* justificación por el uso. *Pista:* piensa en apertura, manchas y consulta repetida.
+*Criterio de aceptación:* el índice regenerado no lo incluye y se ve igual o casi.
 
-**6. Reclamar.** De 400 libros recibidos, en 40 revisados hay 6 con la cubierta cortada de forma visible. Redacta el aviso. *Aceptación:* hechos, muestra revisada, evidencia, solución propuesta y sin acusaciones. *Solución comentada:* no afirmes que hay 60 defectuosos; di que encontraste 6 en 40 y que pides revisar el resto o acordar cómo hacerlo.
+*Solución comentada:* cambia la etiqueta, asigna una clase y define en el CSS tamaño y peso.
+
+**3. Destino equivocado.** Mueve un identificador a un lugar incorrecto, pulsa el enlace y corrige.
+
+*Criterio de aceptación:* explicas qué hacía el lector antes y después.
+
+**4. Niveles.** Organiza un índice con partes y capítulos en dos niveles.
+
+*Criterio de aceptación:* la lista anidada refleja la jerarquía del libro y los encabezados la respetan.
+
+*Pista:* parte como `h1`, capítulo como `h2`, sin saltar niveles.
+
+**5. Patrón seguro.** Escribe una búsqueda que encuentre párrafos con una clase concreta y cuenta resultados antes de reemplazar.
+
+*Criterio de aceptación:* indicas cuántos revisaste y por qué el patrón no abarca otros.
+
+**6. Validación y lectura.** Introduce un enlace que apunte a un capítulo equivocado pero existente, valida y observa.
+
+*Criterio de aceptación:* explicas por qué no lo detecta el validador y qué control lo detecta.
+
+*Solución comentada:* el destino existe, así que cumple la regla; solo una persona sabe que no es el pretendido.
+
+**7. La regla que no obedece.** En una copia, añade una regla de estilo para párrafos y observa uno que ya tenga una clase con la misma propiedad.
+
+*Criterio de aceptación:* explicas cuál gana y por qué, y propones el cambio más pequeño que logre el aspecto deseado.
+
+*Pista:* mira la clase del elemento antes de mirar tu regla.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Precios muy dispares | Cada taller supuso cosas distintas | Enviar una especificación única |
-| Se cobra el flete aparte | No se leyeron las exclusiones | Pedir precio puesto en destino |
-| Llega otro papel | La sustitución pasó inadvertida | Cotejar línea a línea antes de aceptar |
-| La fecha se incumple | Plazo sin punto de partida | Escribir fechas de aprobación y entrega |
-| Precio distinto al pedir | La oferta había caducado | Anotar vigencia y confirmar antes del pedido |
-| Instrucciones contradictorias | Varias personas hablan con el taller | Una persona que aprueba por escrito |
-| La reclamación se rechaza | Se avisó tarde o sin pruebas | Revisar al recibir y documentar |
+| Entrada que lleva a otro sitio | Identificador mal colocado | Ponerlo en el encabezado de destino |
+| Falta un capítulo | Título marcado como párrafo | Marcarlo como encabezado y regenerar |
+| Entradas de más | Recuadros como encabezados | Cambiar etiqueta y conservar estilo |
+| Índice que vuelve a fallar | Se editó la navegación y no el marcado | Corregir los encabezados |
+| Dos índices distintos | NAV y NCX sin sincronizar | Regenerar o actualizar ambos |
+| El libro no abre | Etiqueta sin cerrar o ZIP rehecho a mano | Validar y guardar con el editor |
+| Arreglos perdidos | Se volvió a exportar desde el origen | Fijar la fuente y documentarlo |
 
-El más grave es comparar ofertas sin normalizarlas, porque conduce a elegir precisamente la que dejó más cosas fuera. El siguiente es aprobar cambios de palabra: cuando surge el desacuerdo no hay a qué volver, y la relación se deteriora aunque nadie haya querido engañar.
+El más engañoso es el índice que se arregla a mano: funciona hoy y vuelve roto en la próxima edición. El más destructivo es un reemplazo global sin copia. Ambos se evitan con el mismo hábito: copiar, cambiar poco, mirar.
 
 ## Autoevaluación
 
-1. ¿Por qué enviar el mismo documento a todos?
+**1. ¿En qué se diferencian manifiesto y orden de lectura?**
 
 <details><summary>Respuesta</summary>
 
-Para que las diferencias de precio reflejen diferencias entre talleres y no entre interpretaciones de lo pedido.
+El manifiesto enumera todos los recursos; el orden indica la secuencia de documentos al leer.
 
 </details>
 
-2. ¿Qué diferencia hay entre cotización y pedido?
+**2. ¿Por qué no rehacer el ZIP con cualquier compresor?**
 
 <details><summary>Respuesta</summary>
 
-La cotización es la oferta del proveedor. El pedido es la aceptación que pone en marcha el trabajo. Sus efectos dependen de lo pactado y de la ley aplicable.
+Porque la especificación exige que el archivo de tipo vaya primero y sin comprimir, y un compresor corriente puede incumplirlo.
 
 </details>
 
-3. ¿Para qué pedir varias cantidades?
+**3. Una entrada lleva al principio del archivo en vez de al apartado. ¿Qué miras?**
 
 <details><summary>Respuesta</summary>
 
-Para ver cómo cambia el precio, estimar coste fijo y variable y decidir la tirada con datos.
+Si el identificador del enlace existe en el documento de destino y está en el elemento correcto.
 
 </details>
 
-4. ¿Qué haces si una oferta propone otro papel?
+**4. ¿Por qué arreglar encabezados en vez del índice?**
 
 <details><summary>Respuesta</summary>
 
-Pedir ficha y muestra, preguntar el motivo y el precio con el papel solicitado, y decidir de forma explícita.
+Porque el índice se genera desde ellos y porque también sirven para la accesibilidad y los estilos.
 
 </details>
 
-5. ¿Por qué «dos semanas» es un plazo insuficiente?
+**5. ¿Qué no detecta un validador?**
 
 <details><summary>Respuesta</summary>
 
-No dice desde cuándo cuenta ni qué fecha resulta. Puede empezar en el pedido, en los archivos o en la prueba aprobada.
+Que el contenido sea correcto: un enlace a un destino existente pero equivocado, un texto alternativo inútil o un capítulo en mal orden.
 
 </details>
 
-6. ¿Es siempre mejor la oferta con menor total normalizado?
+**6. ¿Qué debe contener la lista de cambios?**
 
 <details><summary>Respuesta</summary>
 
-No. Pesan el plazo, los pagos, las muestras, la comunicación y el riesgo, según las prioridades del proyecto.
+Archivo, estado anterior, estado nuevo, razón, patrones usados y resultado de la validación y las pruebas.
 
 </details>
 
-7. ¿Qué pregunta abre mejor una negociación?
+**7. ¿Cuándo conviene corregir en el origen y no en el EPUB?**
 
 <details><summary>Respuesta</summary>
 
-Qué parte de la especificación encarece más y qué alternativa propondría el taller sin perjudicar el uso del libro.
+Siempre que exista y se vaya a volver a exportar desde él.
 
 </details>
 
@@ -351,72 +449,84 @@ Qué parte de la especificación encarece más y qué alternativa propondría el
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Solicitud de cotización | Request for quotation | Documento que describe un trabajo y pide precio y condiciones |
-| Cotización | Quotation | Oferta de precio y condiciones para un trabajo descrito |
-| Orden de compra | Purchase order | Documento con el que se encarga el trabajo |
-| Vigencia | Validity period | Tiempo durante el que se mantiene una oferta |
-| Exclusión | Exclusion | Elemento que el precio no cubre |
-| Anticipo | Deposit | Parte del precio pagada antes de la entrega |
-| Tolerancia de cantidad | Quantity tolerance | Exceso o falta de ejemplares admitido y su facturación |
-| Reclamación | Claim | Comunicación formal de un incumplimiento o defecto |
-| Orden de cambio | Change order | Modificación aprobada de lo ya acordado |
+| documento de paquete | package document | Archivo con metadatos, manifiesto y orden |
+| manifiesto | manifest | Lista de los recursos del libro |
+| orden de lectura | spine | Secuencia de documentos del libro |
+| documento de navegación | navigation document | XHTML que contiene la tabla de contenido |
+| NCX | Navigation Control file for XML | Índice usado en EPUB 2 |
+| identificador | id | Nombre único de un elemento, usado como destino |
+| marcado semántico | semantic markup | Etiquetas que declaran la función del contenido |
+| validador | validator | Programa que comprueba el cumplimiento de una especificación |
+| expresión regular | regular expression | Patrón de búsqueda |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** solicitud de cotización con especificaciones y cuadro comparativo de dos presupuestos.
+El artefacto es un EPUB corregido con tabla de contenido funcional y la lista de cambios en el código.
 
-**Lista de verificación:**
+Lista de verificación:
 
-- La solicitud tiene versión, contacto y todos los campos del producto.
-- Distingue lo obligatorio de lo que admite alternativas.
-- Pide varias cantidades, vigencia, exclusiones, plazo, pagos y reclamaciones.
-- El cuadro coteja requisito por requisito.
-- Las cifras comparadas están sobre la misma base y las estimaciones propias se señalan.
-- La decisión declara riesgos y pendientes.
+- El original se conserva sin modificar.
+- Cada entrada del índice lleva a su destino en dos lectores.
+- Los encabezados reflejan la estructura del libro.
+- Navegación y NCX, si hay, coinciden.
+- La validación no muestra errores; los avisos están explicados.
+- La lista de cambios permite repetirlos.
+- Consta la autorización para editar el archivo.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Petición vaga o comparación limitada al total |
-| Suficiente | Solicitud completa y ofertas normalizadas con decisión justificada |
-| Sólido | Añade calendario, caja, alternativas negociadas, gestión de cambios y plan de recepción |
+Rúbrica:
+
+- **Insuficiente:** índice parcheado a mano sin causa identificada o sin validación.
+- **Suficiente:** índice funcional, archivo válido y cambios registrados.
+- **Sólido:** además, causas explicadas, estilos conservados, pruebas en dos lectores y plan para no perder los arreglos.
 
 ## Límites
 
-La clase no es una guía de contratación ni sustituye el asesoramiento jurídico. Contratos, impuestos, comercio exterior, protección al consumidor y reglas de compra pública varían según el país y la organización; una entidad pública puede estar obligada a un procedimiento propio que aquí no se describe. La validez de una aceptación depende de la ley aplicable.
+La clase no es un curso de XHTML ni de CSS, ni cubre EPUB de diseño fijo, audio sincronizado ni programación dentro del libro. Los nombres de menús y complementos de Sigil cambian entre versiones; verifícalos. La especificación EPUB también evoluciona: consulta la versión vigente del W3C.
 
-Los precios, plazos, anticipos, tolerancias y políticas comerciales de imprentas y plataformas cambian. No se consultó ninguno para esta clase: revisa los que te correspondan y anota la fecha.
+El soporte de estilos y funciones varía entre lectores, y las convenciones de índice, como incluir o no los preliminares, varían entre editoriales.
 
-Si usas inteligencia artificial para redactar la solicitud o resumir ofertas, verifica cada campo contra los originales y declara el uso. No subas a un servicio externo presupuestos, datos de contacto o condiciones confidenciales sin autorización.
+Un asistente de IA puede explicarte un mensaje de validación o proponer un patrón, pero revisa su efecto en una copia y no subas un libro inédito o ajeno. Declara su uso.
 
-En lo ético, trata con honradez: no inventes ofertas de la competencia para presionar ni pidas trabajo de preparación detallado a quien sabes que no contratarás. En accesibilidad, incluye en la solicitud las variantes previstas, como letra grande, y ofrece tus documentos en formatos legibles. En derechos, declara que los archivos se entregan para este encargo y aclara qué puede hacer el taller con ellos.
+En accesibilidad, encabezados correctos, idioma declarado, texto alternativo y orden lógico son básicos; un índice funcional no basta para declarar un libro accesible. En derechos, edita solo lo que estés autorizado a editar y no retires protecciones anticopia.
 
 ### Preguntas frecuentes
 
-**¿Debo decir mi presupuesto máximo?** Puede ayudar a recibir propuestas viables y también orientar el precio hacia ese techo. Decídelo según la confianza y el tipo de encargo.
+**¿Puedo crear un libro desde cero en Sigil?** Sí, aunque escribir un libro largo en él es incómodo. Su punto fuerte es revisar y reparar.
 
-**¿Basta una sola oferta de un taller de confianza?** En reposiciones pequeñas puede bastar. Conviene contrastar de vez en cuando y siempre confirmar la especificación y la vigencia.
+**¿Sirve para archivos de otras plataformas?** Sigil trabaja con EPUB. Otros formatos requieren sus propias herramientas o una conversión, con posibles pérdidas.
+
+**¿Puedo editar en Sigil un EPUB que generé con Pandoc?** Puedes, y es una buena forma de estudiar lo que escribió. Pero si vas a volver a generarlo, lleva el arreglo al origen, a la hoja de estilo o a las opciones de conversión. Sigil te sirve entonces para diagnosticar y el origen para corregir.
+
+**¿Cómo pruebo el libro si solo tengo un aparato?** Usa además una aplicación de lectura de otro proveedor en el ordenador o el teléfono. Dos motores distintos descubren más que uno. Anota cuáles usaste, con su versión y la fecha, para que quien revise sepa hasta dónde llegó la prueba y qué entornos quedaron sin mirar.
+
+**¿Qué hago si no sé la causa de un fallo?** Reduce el libro. En una copia, elimina capítulos hasta dejar el mínimo en el que el problema sigue apareciendo. Con tres archivos es mucho más fácil ver qué está mal que con cuarenta, y si necesitas pedir ayuda podrás describir el caso sin compartir el libro, sustituyendo el texto por frases inventadas.
+
+**¿Cuándo está terminada la reparación?** Cuando el encargo está cumplido, el archivo valida, las entradas del índice llegan a su destino en los lectores que anotaste y lo que no arreglaste consta por escrito. Seguir puliendo sin un criterio de cierre suele acabar introduciendo cambios que nadie pidió ni revisará.
+
+**¿Qué hago si el archivo tiene protección anticopia?** No intentes eliminarla. Pide el archivo sin protección a quien tenga los derechos.
 
 ## Fuentes
 
-- Adrian Bullock, *Book Production*, Routledge. Qué respalda: especificación, petición de presupuestos y relación con proveedores (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
-- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: campos de una especificación de fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
-- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: fases y responsabilidades de un encargo gráfico (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
-- Cámara de Comercio Internacional, reglas Incoterms. Qué respalda: existencia de términos normalizados sobre entrega y transporte (verificada: https://iccwbo.org/business-solutions/incoterms-rules/; consultada el 2026-12-25).
-- ISO 15930, PDF/X para intercambio de datos de preimpresión. Qué respalda: referencia para pedir archivos normalizados (ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- W3C, EPUB 3.3. Respalda el paquete, el manifiesto, el orden de lectura y el documento de navegación. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, HTML, sintaxis XML. Respalda las reglas del marcado XHTML. (oficial; verificada: https://html.spec.whatwg.org/multipage/ , https://www.w3.org/TR/xml/; consultada el 2026-12-25; la sintaxis XML de HTML la define hoy el estándar de WHATWG).
+- W3C, especificaciones de CSS. Respalda las hojas de estilo. (oficial; verificada: https://www.w3.org/Style/CSS/; consultada el 2026-12-25).
+- Documentación oficial de EPUBCheck. Respalda la validación y sus mensajes. (verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- Documentación oficial de Sigil. Respalda paneles, generación de índice y búsqueda. (ficha confirmada: https://sigil-ebook.com/sigil/guide/; consultada el 2026-12-25; contenido no consultado; la página confirma la guía oficial; no se revisó su contenido).
+- W3C, EPUB Accessibility 1.1. Respalda los requisitos de accesibilidad de publicaciones digitales. (oficial; verificada: https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Esta clase convierte en precios la hoja de Cálculo de costos de producción. Usa el vocabulario de Preprensa: sangrado, trazado y troquel y las aprobaciones de Pruebas de color y pruebas de máquina. Más adelante, La editorial como empresa y Cadena de suministro, distribución y ventas sitúan estos acuerdos dentro del negocio.
+Se relaciona con EPUB: estructura y paquete y Tabla de contenido, navegación y semántica, del bloque de publicación digital, y con Pandoc y conversión de formatos, que genera muchos de los archivos que acabarás revisando. Prepara HTML/CSS para EPUB.
 
-Aun con una buena petición, a veces un libro sale mal. La siguiente clase, Autopsia de un libro físico defectuoso, enseña a rastrear la causa en el diseño, el archivo, el papel, la impresión o la encuadernación. Guarda tu especificación: será la referencia para saber qué falló.
+La siguiente, Calibre, mira el libro digital desde fuera: cómo organizar una colección, editar metadatos y convertir entre formatos, y por qué una conversión automática puede exigir después exactamente la clase de reparación que acabas de aprender.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.19](../../25/19/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.21 →](../../25/21/README.md)**
+**[← Clase 25.19](../../25/19/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.21 →](../../25/21/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

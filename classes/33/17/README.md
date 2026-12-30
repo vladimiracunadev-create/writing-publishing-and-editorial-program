@@ -1,417 +1,349 @@
 <div align="center">
 
-# 📗 Clase 33.17 — Revisión sistemática y estado del arte
+# 📗 Clase 33.17 — Políticas de plataformas sobre IA
 
-**Bloque 33 · Investigación y documentación · clase 17 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 17 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.16](../../33/16/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.18 →](../../33/18/README.md)**
+**[← Clase 33.16](../../33/16/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.18 →](../../33/18/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Sabes buscar con operadores, evaluar fuentes, anotar y trazar. Ahora aplicarás todo a una pregunta sobre lo que otros ya han estudiado. No es buscar hasta que te canses: es definir antes cómo vas a buscar y decidir.
+De IA asistida vs generada traes la distinción entre ayudar sobre un texto humano y producir contenido nuevo. De Copyright, procedencia y privacidad traes una idea que aquí se vuelve práctica: cumplir la ley no basta, porque además aceptas las reglas de cada servicio donde publicas. Esas reglas son contratos privados, cada empresa las redacta a su manera y puede modificarlas.
 
-El caso conductor es el de Teresa Olmo, personaje inventado, que escribe un libro de divulgación sobre cómo leemos en pantalla y en papel. Su primer capítulo dice que «los estudios demuestran que en papel se comprende mejor». Lo leyó en dos artículos de prensa y un libro. Su editor le pregunta: ¿qué estudios, con qué lectores, qué textos, y qué dicen los que no encontraron diferencias? Teresa no lo sabe.
+El caso conductor es inventado. La editorial de Lucía Ferrer va a publicar una guía práctica de jardinería en macetas. El texto lo escribió una autora, Valeria pidió a una herramienta que señalara repeticiones y erratas, Jorge generó tres ilustraciones pequeñas que luego retocó, y el índice alfabético lo propuso una herramienta y lo corrigió Mateo. Quieren venderla en varias tiendas. En la reunión, alguien dice: «Con poner que se usó IA, listo». Nadie ha abierto todavía ninguna política.
 
-Vas a producir `protocolo.md`: un protocolo de revisión con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos.
+Vas a producir un archivo llamado `politicas-plataformas.md`: un cuadro de tres plataformas con la fecha de consulta, la dirección de la fuente, lo que exigen o prohíben en sus propios términos y las acciones que tu obra necesita en cada una. Los ejemplos de políticas que verás en esta clase se consultaron el 26 de diciembre de 2026. Léelos como ejemplos de cómo leer, no como el estado actual: verifica la vigencia antes de publicar.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir estado del arte, revisión de alcance y revisión sistemática.
-2. Formular una pregunta de revisión delimitada.
-3. Fijar criterios de inclusión y exclusión antes de buscar.
-4. Construir cadenas reproducibles y documentarlas.
-5. Cribar registros en dos pasos y anotar motivos de exclusión.
-6. Extraer datos homogéneos y sintetizar sin inflar conclusiones.
-7. Reconocer cuándo una revisión propia es insuficiente y decirlo.
+1. Localizar la política oficial de una plataforma y distinguirla de resúmenes de terceros.
+2. Anotar una consulta con fecha, dirección y el texto que sostiene cada conclusión.
+3. Aplicar las definiciones de una plataforma a cada elemento de una obra.
+4. Comparar al menos tres enfoques de regulación y sus consecuencias prácticas.
+5. Convertir una política en acciones concretas, con responsable.
+6. Mantener el cuadro al día y saber qué hacer ante un rechazo o una duda.
 
 ## Por qué importa
 
-Quien lee una afirmación como «los estudios demuestran» no puede saber si hubo selección a favor. Una revisión con método permite saber qué se buscó, qué quedó fuera y por qué, y que otra persona repita el proceso. Para un libro, evita afirmar consensos que no existen y descubre dónde hay desacuerdo interesante.
+Las tiendas y distribuidoras deciden qué aceptan. Un libro puede ser perfectamente legal y ser rechazado, retirado o provocar la suspensión de una cuenta por incumplir una regla de la casa. Para una editorial pequeña, perder el acceso a un canal puede pesar más que una multa.
+
+Además, las plataformas no hablan el mismo idioma. Lo que una llama «generado» otra ni lo nombra; una pide declarar imágenes y otra se fija en si el resultado es repetitivo o engañoso. Resumirlo en «se puede» o «no se puede» produce errores en las dos direcciones: declarar lo que no hace falta, con posibles efectos sobre cómo se presenta el libro, o callar lo que sí se pide.
+
+Y cambian. Un cuadro sin fecha es un rumor con formato de tabla. La competencia que vas a adquirir no es memorizar reglas, sino encontrarlas, leerlas y convertirlas en trabajo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta | Delimita qué entra | Evita acumular |
-| Protocolo | Reglas antes de mirar | Reduce sesgo de selección |
-| Búsqueda | Cadenas anotadas | Reproducible |
-| Cribado | Motivos de exclusión | Transparente |
-| Síntesis | Juicio con límites | No inflar |
+| Política de plataforma | Condiciones que aceptas al publicar | Se aplica aunque la ley no diga nada |
+| Definiciones propias | Cada empresa define sus términos | La misma obra se clasifica de formas distintas |
+| Declaración | Información que das al subir el libro | Omitirla puede tener consecuencias en la cuenta |
+| Reglas de calidad | Prohíben lo repetitivo, ilegible o engañoso | Alcanzan a la IA sin nombrarla |
+| Fecha de consulta | Momento en que leíste la regla | Sin ella no sabes si sigue valiendo |
+| Registro | Qué se hizo en cada elemento | Permite responder con precisión |
 
 ## La idea, paso a paso
 
-### Tres cosas parecidas
+### Qué es una política de plataforma
 
-Un **estado del arte** es una exposición de cómo está un campo: líneas, autores, debates. Suele ser narrativo y depende del criterio de quien escribe. Una **revisión de alcance** explora qué existe sobre un tema amplio y cómo se ha estudiado. Una **revisión sistemática** responde una pregunta concreta con un método explícito y reproducible de búsqueda, selección y síntesis.
+Una **plataforma**, en este contexto, es un servicio que publica, distribuye o vende tu obra: una tienda de libros electrónicos, un sistema de autopublicación, una distribuidora, un servicio de audiolibros. Su **política de contenido** es el conjunto de reglas sobre lo que admite y lo que pide al subirlo. Forma parte del contrato que aceptas al abrir la cuenta.
 
-![Comparación entre estado del arte, revisión de alcance y revisión sistemática según pregunta y rigor de selección](../../../assets/diagramas/clases/33-17-2.svg)
+Se distingue de la ley en tres cosas. La dicta una empresa, que puede cambiarla según sus condiciones. La aplica esa misma empresa, a veces con revisión automática, y los mecanismos de reclamación son los que ella ofrezca. Y se refiere a su servicio: que una tienda acepte algo no dice nada sobre otra, ni sobre su licitud.
 
-La comparación sitúa las tres. Sostiene que la diferencia principal está en cuánto está fijado de antemano el método. Deja de valer como jerarquía absoluta: un estado del arte honesto puede ser muy útil, y una sistemática mal hecha no lo es.
+Se distingue también de la ética editorial. Puedes decidir declarar a tus lectores más de lo que la tienda exige. Eso es una decisión tuya, legítima, que conviene tomar aparte.
 
-No uses «revisión sistemática» si no cumpliste sus requisitos. Si trabajas solo, con pocas bases y sin registro, llámala revisión narrativa o búsqueda documentada y explica sus límites. La honestidad en el nombre es parte del rigor.
+### Dónde está la fuente
 
-### La pregunta
+La fuente es la página oficial de ayuda, las condiciones o las normas de contenido publicadas por la propia plataforma, idealmente leídas en el idioma original si la traducción genera dudas. No son fuente una entrada de blog, un vídeo, un foro ni la respuesta de un asistente de IA, aunque acierten.
 
-Delimita población, fenómeno o intervención, comparación y resultado cuando aplique. «¿Se lee mejor en papel?» no es respondible. «En adultos, ¿difiere la comprensión de textos expositivos leídos en pantalla frente a papel?» sí. Añade periodo y tipo de estudio. Una pregunta demasiado amplia produce miles de registros; una demasiado estrecha, ninguno.
+Los resúmenes de terceros sirven para saber que algo cambió y qué buscar. Al preparar esta clase, por ejemplo, algunos resúmenes de terceros daban versiones contradictorias sobre si cierta distribuidora tenía o no una regla sobre IA. La página oficial de la distribuidora resolvió la duda. Ese es el hábito: usar lo secundario como pista y lo primario como prueba.
 
-### El protocolo
+Anota la dirección exacta, la fecha, el título de la página y la frase o el apartado que respalda tu conclusión. Guarda una copia local del fragmento, para uso interno. Si la página no muestra cuándo se actualizó, tu fecha de consulta es la única referencia.
 
-Antes de buscar, escribe: pregunta, criterios de inclusión y exclusión, fuentes, cadenas, cómo se cribará, qué datos se extraerán y cómo se sintetizará. Fíjale fecha. Si cambias algo después, anótalo con motivo. Así evitas elegir las reglas según los resultados que te gustan.
+### Primer ejemplo: distinguir generado de asistido
 
-### Criterios
+La guía de contenido de Kindle Direct Publishing, de Amazon, consultada el 26 de diciembre de 2026, distingue dos categorías. Llama generado a las imágenes, textos o traducciones creados por una herramienta basada en IA, y añade que siguen considerándose así aunque después se editen de forma sustancial. Pide informar de ese contenido al publicar un libro nuevo y al republicar uno existente tras editarlo. Llama asistido a lo que has creado tú y luego has editado, mejorado o revisado con herramientas de IA, e incluye el usarlas para generar ideas si el texto o las imágenes los creaste tú; ese uso no pide informarlo. En ambos casos, quien publica responde de que el contenido cumpla todas las normas, incluidas las de propiedad intelectual.
 
-Los **criterios de inclusión** dicen qué debe cumplir un estudio: población, idioma, fechas, diseño, resultado medido. Los de **exclusión**, qué lo descarta. Deben poder aplicarse por dos personas con el mismo resultado. «De calidad» no es un criterio; «con grupo de comparación y medida de comprensión» sí. El idioma es una decisión delicada: restringirlo puede sesgar; si lo haces, dilo.
+Aplica eso a la guía de jardinería. El texto de la autora con repeticiones y erratas señaladas: asistido, según esas definiciones. Las tres ilustraciones creadas por una herramienta y retocadas por Jorge: generadas, porque la edición posterior no las reclasifica. El índice propuesto por la herramienta y corregido: es un caso que la definición no nombra expresamente. Es texto, pero derivado del libro. La lectura prudente es tratar la propuesta como generada o, mejor, preguntar a la plataforma y guardar la respuesta.
 
-### Fuentes y cadenas
+Fíjate en que la categoría no depende de cuánto trabajó Jorge, sino de quién creó la imagen. Quien crea que «la retoqué tanto que ya es mía» está aplicando su definición y no la de la plataforma.
 
-Usa varias bases o catálogos de tu área, además de listas de referencias y citas. Construye conceptos con sinónimos unidos por OR y combina conceptos con AND, como se recomienda en guías de revisión. Evita NOT salvo que entiendas qué elimina. Anota por cada búsqueda la base, la cadena exacta, los filtros, la fecha y el número de resultados.
+### Segundo ejemplo: restringir según el origen
 
-![Secuencia de seis pasos desde la pregunta y el protocolo hasta la síntesis de los estudios incluidos](../../../assets/diagramas/clases/33-17-1.svg)
+Las normas de contenido de Draft2Digital, distribuidora de libros autopublicados, consultadas el mismo día, dicen que apoyan el contenido asistido por IA, pero no aceptan el generado enteramente por modelos sin una edición humana extensa, ni el producido solo por máquinas o procesos automáticos, que tratan junto al contenido fabricado en masa.
 
-El flujo ordena el proceso. Sostiene que el protocolo precede a la búsqueda y que la síntesis cierra, no abre. Deja de valer como línea estricta: la búsqueda piloto suele obligar a ajustar cadenas antes de fijar el protocolo, y eso debe registrarse.
+El enfoque es distinto del anterior. No se centra en una casilla de declaración, sino en qué se admite. Y usa una expresión que requiere juicio, «edición extensa». Para la guía de jardinería, con texto humano, la distinción no parece problemática. Para un recetario armado a partir de instrucciones y publicado casi sin tocar, sí.
 
-### Cribado
+Cuando una regla usa palabras de grado, no inventes un porcentaje. La política no dice que cambiar cierta proporción baste. Documenta qué hizo una persona y, si la duda es real, pregunta antes de subir.
 
-Primero quita duplicados. Después revisa título y resumen con los criterios; luego, el texto completo de los que pasan. En el segundo paso, anota un motivo de exclusión por cada uno. Si puedes, pide que otra persona revise una parte y resuelvan juntas los desacuerdos. Con una sola persona, el riesgo de error y sesgo es mayor y debe declararse.
+### Tercer ejemplo: reglas que no nombran la IA
 
-![Capas decrecientes desde todos los registros hallados hasta los estudios incluidos en la síntesis](../../../assets/diagramas/clases/33-17-3.svg)
+La política de contenido para editores de Google Play Libros, consultada el 26 de diciembre de 2026, no menciona la inteligencia artificial para los libros. Sí prohíbe el texto sin sentido o repetitivo que no aporte valor, el contenido disponible gratis en la red o sin profundidad, los archivos con problemas graves de formato o ilegibles, los audios narrados por máquina de baja calidad o poco claros, y los libros que induzcan a error, por ejemplo con títulos o cubiertas confundibles con otros o resúmenes presentados como la obra completa.
 
-La figura muestra el estrechamiento. Sostiene que informar los números de cada paso permite juzgar la selección. Deja de valer si los números no cuadran o si se omiten los motivos.
+La conclusión correcta no es «allí la IA está permitida». Es que no hay una regla específica en esa página y que las reglas de calidad y engaño se aplican a cualquier libro, venga de donde venga. Además, puede haber otras condiciones del mismo programa que no leíste. Anota exactamente eso: «no encontrada mención en la página consultada».
 
-### Extracción
+![Comparación de tres enfoques que puede adoptar una plataforma: pedir declaración, limitar lo generado sin edición humana o juzgar por calidad sin nombrar la IA](../../../assets/diagramas/clases/33-17-2.svg)
 
-Para cada estudio incluido, anota los mismos campos: cita, país, población, texto usado, tarea, condiciones, medida, resultado principal, limitaciones declaradas y observaciones propias. Rellénalos a partir del texto, no del resumen. Lo que un estudio no informa, márcalo como «no informado».
+La comparación resume los tres enfoques: pedir que declares, restringir por cómo se produjo y juzgar el resultado. Sostiene que una sola estrategia interna, como «ponemos una nota y ya», no cubre los tres. No vale como clasificación permanente de ninguna empresa: una plataforma puede combinar enfoques y cambiar de uno a otro.
 
-### Evaluar los estudios
+### Otros canales y formatos
 
-No todos pesan igual. Pregunta por el diseño, el tamaño, el control de variables, la medida y el riesgo de sesgo. Existen listas de comprobación por tipo de diseño. No conviertas la evaluación en una suma de puntos que oculte razones: explica qué debilidad importa.
+El audio merece atención propia. Algunos servicios de audiolibros exigen narración humana salvo autorización, otros aceptan voz sintética con aviso y algunos ofrecen sus propias voces. Las condiciones difieren y cambian; antes de producir un audio, lee las del canal donde quieres venderlo, porque el coste de equivocarte es rehacer horas de grabación. La clase Voz sintética desarrolla el formato.
 
-### Sintetizar
+También cuentan las distribuidoras que envían tu libro a muchas tiendas. Pueden aplicar sus reglas y, además, las de cada destino. Y las librerías, bibliotecas, premios, revistas o plataformas de financiación colectiva tienen a menudo sus propias condiciones sobre IA. Si el libro va a un concurso, lee las bases.
 
-La síntesis responde a la pregunta con sus límites. Si los estudios son comparables, puedes describir tendencias; combinar números requiere métodos estadísticos que no se improvisan. Agrupa por condiciones: texto corto frente a largo, lectura con límite de tiempo frente a libre. Señala los estudios que contradicen y busca explicaciones sin forzarlas. Termina con «lo que sabemos», «lo que no sabemos» y «lo que haría falta».
+No olvides las promociones. Los anuncios y las publicaciones en redes pueden tener reglas sobre imágenes generadas y sobre afirmaciones engañosas, distintas de las que rigen el libro.
 
-### Informar la revisión
+### Lo que la plataforma puede hacer si no cumples
 
-Existen guías de reporte, como PRISMA, con lista de verificación y diagrama de flujo, pensadas para informar revisiones sistemáticas. Un libro de divulgación no necesita cumplirlas todas, pero son una buena referencia de qué debe poder verse: pregunta, búsqueda, selección, estudios y límites.
+Las consecuencias posibles las fija cada contrato y van desde pedir una corrección hasta rechazar el libro, retirar uno ya publicado, limitar la cuenta o cerrarla. Antes de publicar, busca en las condiciones qué ocurre con las regalías pendientes, qué proceso de reclamación existe y si una infracción en un título puede afectar a los demás. Esa última respuesta cambia la forma de arriesgar: probar suerte con un libro dudoso puede poner en juego todo el catálogo alojado en la misma cuenta.
 
-### Actualizar
+Ten presente que la revisión puede ser automática y equivocarse. Un texto escrito por una persona puede activar un filtro de repetición, por ejemplo un cuaderno de ejercicios con instrucciones idénticas en cada página. Por eso el registro protege en ambas direcciones: sirve para corregir lo que hiciste mal y para explicar lo que hiciste bien.
 
-La literatura avanza. Pon fecha de la última búsqueda y, antes de publicar, repítela. Guarda las cadenas para hacerlo en minutos.
+Anticipa además los libros de estructura repetitiva legítima, como diarios, agendas o cuadernos para colorear. Algunas plataformas tienen reglas específicas para este tipo de publicaciones. Léelas antes de diseñar el interior, no después del rechazo.
 
-### Por qué una búsqueda corriente no basta
+### Clasificar la obra por elementos
 
-Cuando investigas como lectora, buscas hasta encontrar algo convincente y sigues escribiendo. Ese modo sirve para orientarte y es un mal método para afirmar qué dice la literatura. Tiende a encontrar lo más visible, lo más citado y lo que usa las palabras que ya tenías en la cabeza. Si crees que el papel es mejor, buscarás «ventajas de leer en papel» y hallarás ventajas. Los estudios sin diferencias suelen ser menos llamativos y más difíciles de encontrar con esa frase. Una revisión con método está diseñada para resistir ese impulso: las reglas se fijan antes, la búsqueda usa términos neutros y la selección se anota.
+Una obra no es «con IA» o «sin IA». Es un conjunto de elementos: texto principal, traducción, ilustraciones, cubierta, índice, sinopsis, descripción comercial, palabras clave, audio. Cada uno tiene su historia. Para clasificar, haz un inventario y apunta para cada elemento quién lo creó, qué herramienta intervino y en qué momento.
 
-Esto no convierte la revisión en neutral del todo. Elegir la pregunta, los idiomas y las bases ya es una decisión. Lo que hace es dejar las decisiones a la vista para que otra persona pueda discutirlas.
+Ese inventario sale del registro de procedencia. Si no existe, reconstruirlo meses después depende de la memoria, que no distingue bien entre «me sugirió la idea» y «me escribió el párrafo». La falta de registro lleva a dos fallos opuestos: negar lo que se usó o declarar todo por si acaso.
 
-### La búsqueda piloto
+Incluye las herramientas que no parecen IA. Un corrector integrado, un eliminador de objetos en un programa de imagen o una función de «ampliar fondo» pueden generar contenido. Pregunta qué hace realmente cada función.
 
-Antes de cerrar el protocolo, haz una búsqueda de prueba. Sirve para aprender el vocabulario del campo, descubrir sinónimos, medir el volumen y detectar términos ambiguos. Toma dos o tres estudios que ya conozcas y comprueba que tu cadena los encuentra. Si no aparecen, falta un sinónimo o sobra una restricción. Esos estudios conocidos funcionan como control. Anota los ajustes y, una vez fijado el protocolo, no vuelvas a tocarlo sin registrar el cambio.
+### Cómo leer una página de política
 
-No confundas la piloto con la revisión: sus resultados no entran si no pasan luego por el proceso completo.
+Una política no se lee como un artículo, de arriba abajo y una vez. Se lee buscando cosas concretas. Empieza por las **definiciones**, porque todo lo demás depende de ellas. Sigue por las **obligaciones**, que suelen reconocerse por verbos como «debes» o «te pedimos». Luego las **prohibiciones**, las **consecuencias** del incumplimiento y, por último, las **remisiones** a otras páginas, que a menudo contienen la mitad del asunto.
 
-### Construir la cadena con paciencia
+Presta atención a tres palabras pequeñas. «Incluido» amplía una categoría: si la guía dice que el contenido generado comprende texto, imágenes y traducciones, una traducción automática queda dentro aunque tú la llames de otro modo. «Salvo» abre excepciones que hay que leer enteras. Y «puede» indica una facultad de la empresa, no un derecho tuyo: «podemos rechazar» no promete que lo harán en un caso y no en otro.
 
-Descompón la pregunta en conceptos, en general dos o tres. Para cada concepto, reúne sinónimos, variantes de ortografía, traducciones y términos del lenguaje de tu campo. Une dentro del concepto con OR y entre conceptos con AND. Si una base admite truncamiento o frases entre comillas, úsalo según su documentación, que cambia de una a otra: la misma cadena no siempre funciona igual en todas. Escribe la versión exacta para cada base.
+Lee también lo que la página no define. Si pide declarar traducciones generadas, ¿qué pasa con una traducción humana que consultó una herramienta en tres frases? Según las categorías expuestas antes, parecería asistencia, pero la conclusión es tuya, y por eso la escribes como interpretación y no como cita.
 
-No metas en la cadena el resultado que esperas. «Comprensión» está bien; «ventaja del papel» no. Ten cuidado con filtros automáticos de fecha, idioma o tipo de documento: cada uno excluye y debe justificarse.
+Si lees en un idioma que no es el tuyo, anota el término original junto a tu traducción. «Assisted» y «generated» se traducen sin dificultad; otras palabras de grado o de calidad pierden matices, y la duda debe quedar visible.
 
-### Fuentes complementarias
+**Contraejemplo.** Alguien lee el título del apartado, ve las palabras «inteligencia artificial» y la frase «no es necesario informar», y deja de leer. No vio que esa frase se refería solo a la categoría asistida. La página decía lo contrario para su caso dos párrafos más arriba.
 
-Las bases no lo contienen todo. Revisa las listas de referencias de los estudios incluidos, busca quién los cita, consulta repositorios y tesis si tus criterios lo permiten, y pregunta a alguien que conozca el área si falta algo. Anota de dónde salió cada registro; así podrás decir cuántos vinieron de la búsqueda y cuántos por otras vías. Si un experto te sugiere un estudio, pasa por los mismos criterios que los demás.
+### De la política a la acción
 
-### El sesgo de publicación
+![Secuencia de cinco pasos para convertir la política de una plataforma en acciones: localizar la fuente, fechar, extraer definiciones, clasificar la obra y decidir y guardar](../../../assets/diagramas/clases/33-17-1.svg)
 
-Los estudios con resultados llamativos tienen más probabilidad de publicarse y de citarse que los que no encuentran diferencias. Si solo buscas en revistas, puedes ver un efecto más claro del que existe. No puedes eliminar el problema, pero puedes buscar literatura gris cuando tus criterios lo admiten, mirar estudios registrados si el área lo usa y decir en la síntesis que el panorama puede estar inclinado.
+El flujo muestra que la lectura termina en una acción anotada, no en una opinión. Sostiene que la clasificación de tu obra viene después de extraer las definiciones: si clasificas primero con tus palabras, forzarás el texto de la política para que encaje. No sirve cuando la plataforma no publica reglas claras; entonces la acción es preguntar y esperar, o no publicar allí.
 
-### Cribar con reglas y con paciencia
+Las acciones posibles son pocas: declarar en el formulario; sustituir un elemento, por ejemplo cambiar una ilustración generada por una dibujada; editar más a fondo y documentarlo; añadir un aviso al lector; consultar a la plataforma; o no publicar en ese canal. Cada una con responsable y fecha.
 
-En el primer paso, ante la duda, incluye: es preferible leer un texto de más que perder uno pertinente. En el segundo, con el texto completo, sé estricto. Registra la decisión y el motivo en una columna con códigos cortos, por ejemplo E1 «sin comparación», E2 «población distinta», E3 «sin medida de comprensión». Con códigos se cuentan los motivos sin escribir párrafos.
+### Varias plataformas, un solo libro
 
-Si trabajas con otra persona, decidan por separado sobre una parte y comparen antes de discutir. Los desacuerdos suelen revelar criterios ambiguos; reescríbelos y vuelve a aplicar la regla corregida a los registros ya vistos.
+Publicar en varios canales obliga a decidir si haces una sola edición o varias. Una sola edición, que cumpla la regla más exigente de todos, es más fácil de mantener: un archivo, unos créditos, un registro. Varias ediciones permiten aprovechar lo que cada canal admite, a cambio de vigilar que no se crucen y de gestionar identificadores y metadatos distintos cuando corresponda.
 
-### Cuando no puedes leer un texto
+Para una editorial pequeña, la primera opción suele ser la sensata. El criterio de la más exigente tiene, sin embargo, una trampa: no siempre hay una más exigente en todo. Una tienda puede pedir más declaración y otra más restricciones de origen. Hay que cumplir la unión de las reglas, no elegir una ganadora.
 
-A veces no consigues el texto completo. No lo incluyas ni lo descartes en silencio: anótalo como «no recuperado», con lo que intentaste. Pregunta a una biblioteca, escribe a la autora o usa las vías legales de préstamo. Si son muchos, dilo en los límites, porque pueden cambiar el panorama. No extraigas resultados de un resumen y los presentes como si hubieras leído el estudio.
+Cuando no sea posible cumplirlas todas con la misma obra, la decisión es comercial: qué canales pesan más para este libro. Escríbela con su razón. Meses después alguien preguntará por qué el libro no está en cierta tienda, y «no nos aceptaron las imágenes y preferimos no cambiarlas» es una respuesta que permite revisar la decisión si la regla cambia.
 
-### Varios informes de un mismo estudio
+Ten en cuenta también la coherencia de los metadatos. Si en una ficha figura como ilustrador quien solo retocó imágenes generadas, o si el nombre de una herramienta aparece como coautora porque el formulario tenía un campo libre, estarás diciendo algo inexacto. Los criterios de autoría y los créditos se deciden con el equipo y las reglas de cada canal, no con lo que quepa en una casilla.
 
-Un mismo trabajo puede aparecer como ponencia, tesis y artículo. Contarlos tres veces infla la evidencia. Agrupa los informes por muestra y autores, elige el más completo como principal y anota los demás. La unidad de una revisión es el estudio, no la publicación.
+### Cuando la regla es ambigua
 
-### Plantilla de extracción
+Las políticas se escriben para millones de casos y dejan huecos. Ante un hueco, procede en este orden. Relee las definiciones y los ejemplos de la propia página. Busca las preguntas frecuentes oficiales. Pregunta a la plataforma por un canal que deje constancia, describiendo el caso con precisión. Mientras no haya respuesta, elige la interpretación que no te obligue a ocultar nada.
 
-Prepara la plantilla antes de leer y pruébala con dos estudios. Los campos habituales son identificación, contexto, muestra, materiales, tarea, medida, resultados con la cifra o descripción tal como se informa, limitaciones que declaran sus autores y tus observaciones, separadas. Si un resultado se describe solo en palabras, cópialo con cautela y marca que no hay dato numérico. Anota la página de cada extracción, para que puedas volver: es la trazabilidad aplicada a la revisión.
+No publiques primero para «ver si pasa». Que un libro supere una revisión automática no significa que cumpla: puede revisarse después, por una queja o por un cambio de criterio.
 
-### Valorar sin puntuar a ciegas
+### Rechazos, retiradas y reclamaciones
 
-Para cada estudio, contesta: ¿las condiciones comparadas son realmente equivalentes salvo en lo que se estudia? ¿La medida capta lo que dice medir? ¿La muestra permite generalizar a quienes te interesan? ¿Informan las pérdidas y lo que no salió? Resume cada respuesta en una frase. Dos estudios con la misma puntuación pueden tener debilidades muy distintas y solo una puede afectar a tu pregunta.
+Si una plataforma rechaza un libro, lee el motivo tal como lo da y localiza la regla. Responde con hechos: qué elementos se crearon cómo, qué revisión hubo, qué estás dispuesto a cambiar. Un registro ordenado convierte una discusión de impresiones en una explicación.
 
-### Sintetizar sin inflar
+No vuelvas a subir el mismo archivo con otro título o desde otra cuenta. Suele estar prohibido y agrava el problema. Y si la retirada es un error, usa el proceso de apelación y guarda la correspondencia.
 
-Antes de escribir, ordena la tabla por condiciones y observa. Busca patrones y excepciones. Cuando varios estudios discrepen, pregunta si difieren en texto, tarea, tiempo, población o medida. Ofrece explicaciones como hipótesis, no como resultados, a menos que alguno de los estudios las haya puesto a prueba. Evita «la mayoría demuestra» cuando no sabes qué peso tiene cada uno. Di cuántos, con qué diseños y con qué límites.
+### Comparar dos versiones de una regla
 
-Una buena síntesis tiene tres frases de fondo: qué parece sostenerse, en qué condiciones; qué es inconsistente; qué no se ha estudiado. Si tu libro necesita una respuesta más clara que la que hay, la respuesta honesta es que no la hay.
+Cuando vuelvas a consultar y el texto haya cambiado, no te limites a sustituir la copia. Pon las dos una junto a otra y marca qué frases aparecieron, cuáles desaparecieron y cuáles cambiaron una palabra. Después pregunta a cada cambio tres cosas: si modifica una definición, si añade o quita una obligación y si alcanza a libros ya publicados. La respuesta a la tercera no siempre está escrita; si no lo está, anótalo y pregunta.
 
-### Cuando el tema es de humanidades
+Un cambio de una sola palabra puede importar más que un párrafo nuevo. Pasar de «recomendamos informar» a «debes informar», o añadir «traducciones» a una lista, altera tu lista de acciones. Guarda la versión anterior: es la prueba de qué regla seguiste cuando publicaste.
 
-No toda revisión compara intervenciones. Sobre cómo se ha interpretado un autor o una época, el método puede ser el de un estado del arte: definir corpus y periodo, justificar la selección, agrupar por posiciones y explicar el desarrollo del debate. Aplica lo que sirve del protocolo, como criterios visibles y búsqueda anotada, sin forzar diagramas ni etiquetas que no corresponden.
+### Mantener el cuadro al día
 
-### Llevar la cuenta desde el primer minuto
+![Ciclo de mantenimiento en cuatro momentos: consultar antes de publicar, anotar cambios, ajustar libros y procedimientos, y programar la siguiente revisión](../../../assets/diagramas/clases/33-17-3.svg)
 
-Los números de una revisión no se reconstruyen bien a posteriori. Anota en una hoja, en el momento, cuántos registros devolvió cada base, cuántos quedaron tras quitar duplicados, cuántos descartaste en cada paso y cuántos incluiste. Comprueba que las restas cuadran: registros menos duplicados es igual a cribados; cribados menos excluidos es igual a los que pasan a texto completo; y así hasta el final. Si una cifra no cuadra, encuéntralo antes de escribirla en el libro, porque un lector atento la sumará.
+El ciclo coloca la consulta antes de cada publicación y también antes de cada actualización de un libro ya publicado, porque algunas plataformas piden declarar al republicar. Muestra además que comparar con la copia anterior es lo que permite saber a qué libros afecta un cambio. Deja de valer si la revisión se hace solo cuando hay un lanzamiento: un catálogo vivo puede quedar fuera de norma sin que nadie toque nada.
 
-Usa un gestor de referencias para importar los resultados y marcar duplicados, pero revisa sus propuestas: dos ediciones o dos informes pueden parecerse mucho y no ser lo mismo, o ser lo mismo con títulos distintos.
+Nombra a una persona responsable. «Todos estamos atentos» significa que nadie lo mira. Una revisión trimestral de diez minutos, con fecha anotada aunque no haya cambios, es suficiente para muchas editoriales pequeñas, y antes de cada lanzamiento se consulta de nuevo.
 
-### Qué se conserva de cada exclusión
+### Lo que se escribe en el formulario
 
-Guarda la referencia y el motivo de cada exclusión a texto completo. Sirve para responder cuando un lector o un revisor pregunte por un estudio que esperaba ver: «lo leímos y quedó fuera porque no comparaba soportes». Esa respuesta demuestra que no lo ignoraste. Sin registro, la única respuesta posible es que no lo recuerdas, lo cual es mucho peor para la confianza.
+El momento de subir el libro es el peor para pensar. Hay prisa, el formulario ofrece opciones cerradas y quien lo rellena a veces no participó en la producción. Prepara antes una **hoja de subida** por canal con las respuestas ya decididas: cada pregunta copiada tal como aparece, la respuesta elegida, el elemento del inventario que la justifica y quién la aprobó.
 
-### Cuando los resultados no responden
+Si el formulario cambia y aparece una pregunta que la hoja no prevé, se detiene la subida y se resuelve. Elegir la opción que parece menos problemática para salir del paso es exactamente cómo se producen las declaraciones inexactas. Al terminar, guarda una captura o una nota de lo que se declaró, con fecha, porque tiempo después el formulario puede ser distinto y no podrás reconstruir qué contestaste.
 
-A veces, tras el proceso, los estudios incluidos son pocos, muy distintos entre sí o de calidad débil. Es un resultado, no un fracaso. Puedes escribir que la pregunta, tal como está planteada, no tiene respuesta suficiente, y explicar qué haría falta para tenerla. También puedes estrechar la pregunta o ampliarla, pero registrando que es un cambio posterior y por qué. No mezcles estudios heterogéneos para obtener un titular que ninguno sostiene.
+### La declaración hacia los lectores
 
-### Cifras y gráficos en la síntesis
+Declarar a la plataforma no es lo mismo que informar al lector. La casilla del formulario puede no mostrarse al público. Si quieres que quien compra lo sepa, escríbelo en los créditos, con palabras concretas: «Las ilustraciones de los capítulos 2, 4 y 7 se generaron con una herramienta de IA y se retocaron a mano». Es más útil que «este libro puede contener IA», que no informa de nada.
 
-Si muestras cifras de varios estudios juntas, asegúrate de que miden lo mismo y con la misma unidad. Una tabla con puntuaciones de pruebas distintas colocadas en la misma columna invita a compararlas sin sentido. Cuando no sean comparables, describe la dirección de cada resultado y su contexto. Los métodos estadísticos que combinan resultados requieren formación y supuestos que hay que comprobar; si no los dominas, no los simules con un promedio.
-
-### Del protocolo al capítulo
-
-El protocolo y la tabla no van enteros al libro. En el texto, una frase o un párrafo pueden decir cómo se buscó y qué límites tiene la síntesis; en una nota de fuentes, la lista de estudios. El material completo se conserva y puede ofrecerse a quien lo pida o a la editorial. Cuida los verbos: si la revisión dice que los estudios son pocos y diversos, el capítulo no puede decir que está demostrado.
-
-### Tiempo y alcance realistas
-
-Una revisión sistemática completa suele requerir equipo y meses. Si tu libro necesita saber qué hay sobre un punto y tienes unas semanas, haz una revisión acotada y nómbrala así. Recorta la pregunta antes que el rigor: menos preguntas, una población precisa, un periodo definido. Es preferible una respuesta limitada y sólida a un panorama enorme sin método.
-
-### Leer un estudio para extraer, no para admirar
-
-Lee primero la pregunta del estudio, después el método y solo al final la discusión. La discusión suele ser donde los autores generalizan más de lo que sus datos permiten. Anota el resultado tal como aparece en la sección de resultados y compara con lo que afirman el resumen y las conclusiones. Cuando no coincidan, extrae el resultado y anota la discrepancia: es información útil para tu lector.
-
-Busca también lo que no está: cuántas personas abandonaron, qué medidas no dieron efecto, si se preparó el plan de análisis antes. La ausencia no prueba nada, pero justifica una nota de cautela.
-
-### Revisiones ya hechas
-
-Antes de empezar, busca si alguien ya revisó tu pregunta. Una revisión reciente y bien hecha puede ahorrarte mucho, siempre que la leas con los mismos criterios: cómo buscó, qué incluyó, hasta cuándo y si sus conclusiones responden tu pregunta. No la cites solo por su resumen. Si es antigua, comprueba qué se publicó después. Si discrepa de otra, investiga por qué: a menudo incluyeron estudios distintos. En tu libro puedes apoyarte en ella diciendo que te basas en la revisión de otros y sus límites.
-
-### Comprender qué mide cada estudio
-
-Antes de juntar resultados, pregunta qué entiende cada estudio por lo que mide. «Comprensión» puede significar recordar datos, identificar la idea principal, inferir lo no dicho o resolver un problema con lo leído. Un soporte podría no afectar al recuerdo de datos y sí a la inferencia, o al revés. Si la tabla solo dice «comprensión», escondes la diferencia más importante. Añade una columna con la tarea exacta y agrupa los resultados según ella.
-
-Lo mismo con la condición: «pantalla» puede ser un teléfono, una tableta o un monitor; el texto puede tener desplazamiento o páginas; la persona puede poder subrayar o no. Estas diferencias quizá expliquen lo que parece una contradicción. No las supongas: busca si el estudio las describe y, si no, anótalo como dato no informado.
-
-### Generalizar con cuidado
-
-Los resultados valen para poblaciones y condiciones parecidas a las estudiadas. Si casi todos los participantes son universitarios, no puedes afirmar lo mismo para niños, personas mayores o lectores con poca práctica en pantalla. Si los textos son cortos y expositivos, no sabes nada de novelas. Escribe las fronteras en la síntesis con la misma claridad que los resultados, y en el libro usa frases que las respeten: «en adultos jóvenes leyendo textos expositivos».
-
-### Conflictos de interés y financiación
-
-Anota quién financió cada estudio y qué relación tienen sus autores con lo evaluado, si lo declaran. Un estudio pagado por un fabricante de dispositivos no es falso por eso, y merece una lectura atenta del diseño y de la medida. Incluye también tus propios intereses: si tu libro defiende el papel, dilo al describir el método y esfuérzate en buscar lo que contradice tu posición. La pregunta que te ayuda es: ¿qué encontraría alguien que quisiera demostrar lo contrario?
-
-### Correcciones y retractaciones
-
-Antes de citar, comprueba que cada estudio incluido no ha sido corregido o retirado. Las revistas suelen marcarlo en la página del artículo, y algunas bases lo indican. Repite la comprobación al cierre del libro. Un estudio retractado no se borra de la lista sin más: se anota como excluido por retractación, con la fecha en que lo supiste, y se revisa la síntesis para ver si cambiaba algo.
-
-### Presentar el desacuerdo sin dramatizar
-
-Cuando los resultados discrepan, evita dos tentaciones: declarar ganador al grupo más numeroso o concluir que «la ciencia no sabe nada». Describe qué distingue a los estudios, cuáles son más sólidos para tu pregunta y qué se mantiene incierto. Un lector agradece saber que hay condiciones en las que aparece un efecto y otras en las que no, porque eso le da algo que hacer con la información.
-
-### La trazabilidad de la síntesis
-
-Cada frase de la síntesis debe poder apoyarse en filas concretas de la tabla. Usa los códigos de los estudios en tu borrador: «ventaja del papel en textos largos [S02, S03]». Luego quita los códigos o convértelos en notas. Si una frase no apunta a ninguna fila, es opinión tuya y conviene que se note. Es la misma técnica de la clase de trazabilidad aplicada a la literatura.
-
-### Cuidar a quien lee el protocolo
-
-El protocolo puede leerlo alguien que no conoce tu campo: tu editora, un corrector o tu yo de dentro de un año. Escribe los términos técnicos con una definición breve, numera los criterios para citarlos por código, pon fechas en formato inequívoco y explica en una línea por qué elegiste cada base. Un protocolo que solo entiendes tú no es reproducible. Antes de ejecutar la búsqueda, pide a otra persona que lea los criterios y decida sobre tres registros inventados: si duda, el criterio está mal escrito y todavía estás a tiempo de corregirlo sin contaminar la selección.
-
-### Organizar los archivos de la revisión
-
-Crea una carpeta con subcarpetas para el protocolo, las exportaciones de cada base, la lista sin duplicados, las decisiones de cribado, la extracción y la síntesis. Nombra cada exportación con la base y la fecha, y no modifiques los archivos originales: trabaja sobre copias. Así, si una cifra no cuadra, puedes volver al punto de partida. Es un trabajo de diez minutos al empezar que evita horas de reconstrucción al final. Guarda también las versiones del protocolo con su fecha, para que cualquier cambio de reglas sea visible y explicable.
-
-### Qué preguntar a un especialista
-
-Cuando el tema está fuera de tu formación, una conversación breve con alguien del área ahorra errores de base. Llega con el protocolo y preguntas concretas: ¿qué términos usa el campo que me faltan?, ¿hay una base que no estoy consultando?, ¿qué diseño consideras más informativo para esta pregunta?, ¿qué discusión conocida debería reflejar? No pidas que te confirme tu conclusión. Anota sus sugerencias y decide si cambian criterios, con la fecha del cambio. Si te recomienda un estudio propio, trátalo como cualquier otro.
-
-### Decirle al lector qué tipo de evidencia es
-
-Muchas discusiones se resuelven describiendo de dónde sale lo que se afirma. Un experimento controlado, una encuesta de hábitos, un estudio de caso y un ensayo de opinión responden a preguntas diferentes. En la síntesis y en el libro di cuál es cuál. Una encuesta sobre preferencias dice qué creen o prefieren las personas, no si comprenden mejor. Confundirlo es un error frecuente y fácil de evitar si la columna de diseño está llena.
-
-### Actualizar una revisión sin empezar de cero
-
-Meses después, al cerrar el libro, repite las cadenas tal como las dejaste, restringidas si la base lo permite al periodo desde la última búsqueda. Quita lo que ya habías visto, criba lo nuevo con los mismos criterios y añade a la tabla lo que entre, con la fecha. Revisa si los nuevos resultados cambian la síntesis. Si la cambian, ajusta el capítulo y avisa a la editora; si no, anota que se comprobó. No amplíes los criterios en esta pasada solo porque apareció algo atractivo: si hacen falta criterios nuevos, es otra revisión y debe decirse así.
-
-### Cuánto contar en el libro
-
-La tentación de mostrar todo el trabajo es grande, sobre todo después de semanas de cribado. El lector de divulgación no necesita los códigos de exclusión; necesita saber qué se sostiene y cuánto confiar. Un párrafo honesto sobre el método, unas pocas condiciones bien explicadas y las salvedades en su sitio valen más que una tabla reproducida sin contexto. El detalle queda en tus archivos y en una nota para quien quiera comprobarlo. Si el capítulo se entiende sin las cifras de cribado, probablemente está bien escrito.
-
-### Una lista de autocomprobación antes de afirmar
-
-Antes de escribir en el libro que algo está demostrado, contesta en voz alta: ¿busqué también lo contrario? ¿Puedo decir en qué bases, con qué palabras y en qué fecha? ¿Sé cuántos estudios quedaron fuera y por qué? ¿Leí completos los que cito? ¿La frase dice para quién y en qué condiciones vale? ¿Comprobé que ninguno fue retirado? Si alguna respuesta es no, ajusta la frase o completa el trabajo. La lista ocupa un minuto y evita la mayoría de las afirmaciones infladas que un lector informado detectaría enseguida.
-
-Guarda la respuesta junto al protocolo. Si meses después alguien discute la frase, podrás explicar no solo qué afirmaste, sino con qué cuidado llegaste a ello y dónde pusiste tú mismo los límites.
-
-### Qué hacer con el hallazgo incómodo
-
-A veces la revisión contradice la idea que dio origen al capítulo. No la escondas ni la rodees de salvedades hasta que no se note. Puede ser el mejor material del libro: contar qué creías, qué encontraste al mirar con método y por qué la respuesta depende de las condiciones es más interesante que repetir una certeza. Ajusta la promesa del libro si hace falta y habla con tu editora cuanto antes, porque cambiar una tesis a tiempo cuesta mucho menos que defender una que no se sostiene.
-
-### Aprender leyendo revisiones de otros
-
-Antes de diseñar la tuya, lee con calma una o dos revisiones publicadas sobre un tema cercano. No te fijes en las conclusiones, sino en la forma: cómo formulan la pregunta, qué criterios fijan, cómo cuentan lo que descartan y cómo escriben los límites. Copia la estructura que te sirva, adaptada a tu escala, y apunta lo que te resultó imposible de entender. Eso es lo que debes evitar en la tuya. Una hora dedicada a mirar cómo lo hacen otros ahorra decisiones improvisadas a mitad del cribado.
-
-Ten presente, además, el destino de tu síntesis: no es lo mismo apoyar una frase de un capítulo que recomendar a alguien una conducta. Cuanto más pueda influir lo que escribas en decisiones sobre salud, dinero o educación, más cuidado exigen el método, la revisión por alguien del área y la claridad sobre lo que no se sabe. Si no puedes garantizar ese cuidado, limita la afirmación a describir qué se ha estudiado.
+Usa la plantilla de declaración de uso de IA del repositorio como base interna y adapta la versión pública. Cuida que ambas sean compatibles entre sí y con lo declarado a cada tienda. Tres relatos distintos sobre el mismo libro son un problema aunque cada uno, por separado, parezca razonable.
 
 ## Ejemplo guiado
 
-Teresa rehace su capítulo. Los estudios son inventados.
+Caso ficticio, con las políticas reales descritas arriba según la consulta del 26 de diciembre de 2026.
 
-**Pregunta.** En adultos, ¿difiere la comprensión de textos expositivos en pantalla y en papel?
+**Antes.** La nota de Valeria en el calendario: «Subir guía. Marcar IA: sí».
 
-**Criterios.** Incluye: adultos, textos expositivos, comparación de soportes, medida de comprensión, 2000 en adelante, español o inglés. Excluye: niños, textos literarios, sin grupo de comparación, opiniones.
+Problemas: no dice a qué tiendas, no distingue elementos, «sí» no corresponde a ninguna pregunta concreta y no hay fecha de consulta.
 
-**Cadena.** (screen OR digital) AND (paper OR print) AND (reading comprehension); variantes en español.
+**Después.** Primero, el inventario:
 
-**Selección.** 412 registros, 310 sin duplicados, 48 a texto completo, 11 incluidos. Exclusiones a texto completo: 20 sin comparación, 9 con niños, 8 sin medida de comprensión.
+| Elemento | Quién lo creó | Herramienta | Revisión |
+| --- | --- | --- | --- |
+| Texto | Autora | Señaló repeticiones y erratas | Autora y Mateo |
+| Ilustraciones (3) | Herramienta | Generación a partir de instrucción | Retocadas por Jorge |
+| Índice | Propuesta automática | Generó la lista inicial | Mateo la rehízo en parte |
+| Sinopsis | Valeria | Ninguna | Lucía |
+| Cubierta | Jorge | Ninguna | Lucía |
 
-| Id | Muestra | Texto | Resultado declarado | Límite |
-| --- | --- | --- | --- | --- |
-| S01 | Universitarios, 80 | Expositivo corto | Sin diferencia | Poco tiempo |
-| S02 | Universitarios, 120 | Largo | Ventaja del papel | Un solo texto |
-| S03 | Adultos, 60 | Largo con límite de tiempo | Ventaja del papel | Muestra pequeña |
+Después, el cuadro:
 
-**Síntesis.** En estos estudios inventados, las ventajas del papel aparecen más en textos largos y con tiempo limitado, y varias comparaciones no muestran diferencias. La muestra es mayoritariamente universitaria.
+| Plataforma | Regla pertinente | Acción |
+| --- | --- | --- |
+| KDP | Informar de texto, imágenes o traducción generados; lo asistido no | Declarar las ilustraciones; consultar el caso del índice |
+| Draft2Digital | No admite lo generado sin edición humana extensa | Texto humano: sin cambios; documentar el retoque de imágenes y preguntar |
+| Google Play Libros | Sin mención de IA en la página; reglas de calidad y engaño | Revisar legibilidad en el visor y que las imágenes no confundan |
 
-**Frase nueva.** «En varios estudios con adultos, el papel dio mejores resultados en textos largos y con poco tiempo; en otros no se hallaron diferencias».
+Lucía añade una decisión propia: incluir en los créditos la frase sobre las ilustraciones, con independencia de lo que cada tienda muestre.
 
-Teresa escribe además que revisó ella sola, en dos bases y dos idiomas: no es una revisión sistemática completa.
+Mientras preparan la subida, Jorge propone redibujar a mano las tres ilustraciones para «quitarse el problema». Calculan dos días de trabajo. Deciden hacerlo para una, la de la portadilla, y declarar las otras dos. Es una decisión de coste, imagen y calendario, y queda escrita.
 
-**La búsqueda piloto de Teresa.** Antes de fijar la cadena prueba con «paper» y «screen» y no aparece un estudio que ya conocía, porque usa «digital reading». Añade el sinónimo y lo anota. También descubre que «print» trae artículos sobre impresión de documentos; no los excluye con NOT, los descarta en el cribado con su motivo.
+El cuadro lleva al pie: fecha de consulta, direcciones, responsable Valeria, próxima revisión antes de cualquier actualización del archivo.
 
-**Lo que Teresa cambia en el índice.** Separa el capítulo en dos apartados, textos cortos y textos largos, porque la tabla muestra resultados distintos. Añade un recuadro que explica que las muestras son sobre todo universitarias y que no se sabe lo mismo de otras edades.
+### Segundo caso: la actualización de un libro antiguo
 
-**La conversación con el editor.** El editor pide una frase de titular. Teresa le muestra la tabla: la respuesta depende del tipo de texto y del tiempo, y casi todo son universitarios. Proponen un título de capítulo en forma de pregunta y una nota de fuentes que dice cómo buscó, cuándo y con qué límites. Fija además repetir la búsqueda antes de entregar la versión final.
+La editorial quiere corregir un recetario publicado hace tiempo, también inventado: veinte erratas y una cubierta nueva. Las erratas las detectó una herramienta y las confirmó Mateo. La cubierta la propuso Jorge a partir de una imagen generada.
 
-Segundo caso breve: un autor llama «sistemática» a una búsqueda de una tarde sin registro. Se renombra y se documenta.
+Valeria está tentada de no mirar nada: el libro ya fue aceptado. Pero la guía de KDP consultada pide informar del contenido generado también al republicar tras editar, y lo que se aceptó entonces se aceptó con las reglas y los archivos de entonces. Abre el cuadro, compara con la copia de la política guardada y revisa el inventario del libro antiguo. No existe. Lo reconstruyen para lo nuevo, que es lo que pueden saber con certeza, y preguntan a la autora por el texto original, cuya historia solo ella conoce.
+
+Resultado: las correcciones son asistencia; la cubierta se declara como imagen generada. Para la distribuidora, el texto no cambia de naturaleza por veinte erratas corregidas. Para la tercera tienda revisan legibilidad y que la cubierta nueva no se confunda con la de otro recetario conocido, porque la primera propuesta se parecía demasiado a una colección popular en tipografía y composición. Jorge la cambia antes de subirla.
+
+El caso deja dos procedimientos nuevos: el cuadro se consulta también en las actualizaciones y todo libro nuevo abre su inventario el primer día, para no tener que reconstruirlo cuando ya nadie recuerda.
 
 ## Práctica
 
-**Materiales:** acceso a dos bases o catálogos y una hoja de cálculo; cuatro a seis horas.
+**Materiales.** Acceso a internet, una obra real o inventada con al menos cuatro elementos y tres plataformas que te interesen.
 
-**Paso 1 (30 minutos).** Redacta la pregunta.
+**Paso 1 (15 minutos).** Haz `inventario.md` con cada elemento, su creador, las herramientas y la revisión.
 
-**Paso 2 (45 minutos).** Fija criterios.
+**Paso 2 (30 minutos).** Localiza la página oficial de cada plataforma. Anota dirección, fecha y título. Si no la encuentras en diez minutos, anótalo y sigue.
 
-**Paso 3 (45 minutos).** Escribe y prueba cadenas.
+**Paso 3 (30 minutos).** Extrae en `politicas-plataformas.md` las definiciones y obligaciones con tus palabras, sin añadir nada, y marca cada hueco.
 
-**Paso 4 (60 minutos).** Ejecuta y registra números.
+**Paso 4 (20 minutos).** Clasifica cada elemento en cada plataforma y escribe la acción con responsable.
 
-**Paso 5 (60 minutos).** Criba por título y texto completo.
+**Paso 5 (15 minutos).** Redacta la frase pública de los créditos y una consulta a una plataforma sobre un hueco. No la envíes si la práctica es ficticia.
 
-**Paso 6 (60 minutos).** Extrae datos y sintetiza.
+**Paso 6 (10 minutos).** Fija la próxima revisión.
 
-**Control de coherencia.** Antes de entregar, suma los números de cada etapa, comprueba que cada frase de la síntesis apunta a filas de la tabla y que el nombre del tipo de revisión coincide con lo que de verdad hiciste.
-
-**Entregables:** `protocolo.md` con pregunta, criterios, cadenas y tabla de estudios incluidos, más la lista de excluidos con motivo.
+**Entregables:** `inventario.md`, `politicas-plataformas.md` con copia de los fragmentos pertinentes, `creditos.md` y `consulta.md`.
 
 ## Ejercicios
 
-**Ejercicio 1.** Reformula tres preguntas vagas. Criterio: población, comparación y resultado.
+**1. Fuente o rumor.** Tienes un vídeo, una entrada de blog, la página de ayuda oficial y la respuesta de un asistente. Ordénalos y di para qué sirve cada uno.
+*Criterio de aceptación:* solo la página oficial respalda una acción; los demás orientan la búsqueda.
 
-**Ejercicio 2.** Escribe cinco criterios aplicables. Criterio: otra persona obtiene las mismas decisiones en diez registros.
+**2. Clasifica.** Según las definiciones de KDP expuestas: una traducción automática revisada a fondo; un prólogo tuyo al que una herramienta corrigió comas; una imagen generada y redibujada encima.
+*Criterio de aceptación:* cita la regla aplicada. *Solución comentada:* la traducción sigue siendo generada; el prólogo es asistido; la imagen creada por la herramienta es generada aunque se edite. Si el dibujo nuevo no conserva nada de ella, argumenta y consulta.
 
-**Ejercicio 3.** Construye una cadena con sinónimos. Criterio: OR dentro de concepto, AND entre conceptos.
+**3. Silencio.** Una página no menciona la IA. Escribe la anotación correcta.
+*Criterio de aceptación:* no concluye «permitido»; dice qué se leyó, qué no se encontró y qué reglas generales aplican.
 
-**Ejercicio 4.** Criba veinte registros. Criterio: motivo de cada exclusión.
+**4. Palabra de grado.** «Edición humana extensa.» Describe qué documentarías.
+*Criterio de aceptación:* no inventa porcentajes; enumera tipos de intervención y conserva versiones. *Pista:* reescritura, comprobación de datos, estructura.
 
-**Ejercicio 5.** Extrae datos de tres estudios. Criterio: mismos campos y «no informado» donde toque. Solución: no completes con suposiciones.
+**5. Respuesta a un rechazo.** Un libro se rechaza por «contenido repetitivo». Redacta la respuesta.
+*Criterio de aceptación:* reconoce el motivo, aporta hechos, propone cambios concretos y no resube sin corregir.
 
-**Ejercicio 6.** Escribe una síntesis de diez líneas. Criterio: incluye desacuerdos, condiciones y límites, y ninguna frase sin filas que la sostengan. Pista: empieza por lo que se sostiene, sigue con lo inconsistente y termina con lo no estudiado.
+**6. Mantenimiento.** Diseña el recordatorio de revisión.
+*Criterio de aceptación:* responsable, frecuencia, disparadores y dónde se anota el resultado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Criterios cambiados sin decirlo | Se miran resultados | Protocolo fechado |
-| Solo estudios a favor | Sesgo | Buscar en contra |
-| Sin números de cribado | No se registra | Contar en cada paso |
-| «Sistemática» sin método | Prestigio | Nombrar lo hecho |
-| Extracción del resumen | Prisa | Leer texto completo |
-| Conclusión sin límites | Deseo de rotundidad | Añadir alcance |
+| El cuadro no tiene fechas | Se trata la política como fija | Fechar cada consulta y revisar |
+| Se cita un blog como regla | Era lo primero que salía | Abrir la fuente oficial |
+| «Retocado, luego asistido» | Se aplica una definición propia | Usar las palabras de la plataforma |
+| «No dice nada, luego vale todo» | Se confunde silencio con permiso | Aplicar reglas generales y preguntar |
+| Declaraciones distintas en cada sitio | No hay inventario común | Partir de un mismo registro |
+| Libros antiguos sin revisar | Solo se mira al lanzar | Revisar al actualizar y periódicamente |
 
-El más grave es decidir los criterios después de ver los resultados.
-
-El segundo es contar estudios como votos: once frente a tres no dice cuál es mejor.
+El más grave es afirmar en un formulario algo que el registro desmiente. Una declaración falsa compromete la cuenta y la confianza, y suele nacer de la prisa, no de la mala fe. Se evita haciendo que quien sube el libro tenga delante el inventario y no tenga que recordar.
 
 ## Autoevaluación
 
-1. ¿Qué distingue una revisión sistemática?
+**1. ¿En qué se diferencia una política de plataforma de una ley?**
 
 <details><summary>Respuesta</summary>
 
-Método explícito y reproducible de búsqueda, selección y síntesis, fijado de antemano.
+La dicta y aplica una empresa como parte de un contrato, puede cambiarla según sus condiciones y solo rige su servicio.
 
 </details>
 
-2. ¿Por qué escribir el protocolo antes?
+**2. ¿Qué cuatro datos anotas en cada consulta?**
 
 <details><summary>Respuesta</summary>
 
-Para no ajustar las reglas a los resultados preferidos.
+Dirección, fecha, título de la página y el fragmento o apartado que sostiene la conclusión.
 
 </details>
 
-3. ¿Cómo se combinan conceptos y sinónimos?
+**3. En la guía de KDP consultada, ¿una imagen generada y muy editada es asistida?**
 
 <details><summary>Respuesta</summary>
 
-OR entre sinónimos y AND entre conceptos.
+No. Se considera generada aunque se edite de forma sustancial. Verifica que siga vigente.
 
 </details>
 
-4. ¿Qué se anota en cada exclusión a texto completo?
+**4. ¿Qué admite y qué rechaza Draft2Digital según la consulta?**
 
 <details><summary>Respuesta</summary>
 
-El motivo según los criterios.
+Apoya lo asistido y no admite lo generado enteramente sin edición humana extensa ni lo producido solo por máquinas.
 
 </details>
 
-5. ¿Qué se hace con datos no informados?
+**5. Si una política no menciona la IA, ¿qué concluyes?**
 
 <details><summary>Respuesta</summary>
 
-Se marcan como tales, sin suponer.
+Que no encontraste una regla específica en esa página; las de calidad y engaño siguen aplicando y puede haber otras condiciones.
 
 </details>
 
-6. ¿Puedes contar estudios como votos?
+**6. ¿Por qué clasificar por elementos?**
 
 <details><summary>Respuesta</summary>
 
-No; importan diseño, tamaño y sesgos.
+Porque texto, imágenes, índice o audio tienen historias distintas y las reglas pueden tratarlos de forma distinta.
 
 </details>
 
-7. ¿Qué límite declara quien trabaja solo?
+**7. ¿Declarar a la tienda informa al lector?**
 
 <details><summary>Respuesta</summary>
 
-Mayor riesgo de error y sesgo por falta de segunda revisión.
+No necesariamente. Si quieres informar al lector, escríbelo donde lo vea.
 
 </details>
 
-8. ¿Por qué repetir la búsqueda antes de publicar?
+**8. ¿Cuándo vuelves a consultar?**
 
 <details><summary>Respuesta</summary>
 
-La literatura cambia y puede haber estudios nuevos o correcciones.
+Antes de cada publicación y actualización, ante avisos de cambio y en la fecha de revisión fijada.
 
 </details>
 
@@ -419,68 +351,83 @@ La literatura cambia y puede haber estudios nuevos o correcciones.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Estado del arte | state of the art | Panorama de un campo |
-| Revisión sistemática | systematic review | Síntesis con método explícito |
-| Revisión de alcance | scoping review | Mapa de lo estudiado |
-| Protocolo | protocol | Plan fijado antes de buscar |
-| Criterios de inclusión | inclusion criteria | Condiciones para entrar |
-| Cribado | screening | Selección por pasos |
-| Extracción de datos | data extraction | Registrar los mismos campos |
-| Sesgo | bias | Desviación sistemática |
+| Plataforma | platform | Servicio que publica, distribuye o vende la obra |
+| Política de contenido | content guidelines | Reglas sobre qué se admite y qué debe informarse |
+| Contenido generado | AI-generated content | Según la plataforma, el creado por una herramienta de IA |
+| Contenido asistido | AI-assisted content | El creado por una persona con ayuda de herramientas |
+| Declaración | disclosure | Información sobre el uso de IA dada al publicar |
+| Fecha de consulta | access date | Día en que se leyó la fuente |
+| Distribuidora | distributor | Intermediaria que envía la obra a varias tiendas |
+| Retirada | takedown | Eliminación de una obra por la plataforma |
+| Apelación | appeal | Proceso para discutir un rechazo o retirada |
+| Contenido en masa | mass-produced content | Material producido en serie sin valor propio |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `protocolo.md` con pregunta, criterios, cadenas de búsqueda y tabla de estudios incluidos.
+El artefacto es `politicas-plataformas.md`, con su inventario. Verifica que:
 
-Lista de verificación:
-
-- Pregunta delimitada y fecha del protocolo.
-- Criterios aplicables.
-- Cadenas exactas con base, fecha y resultados.
-- Números de cada paso y motivos de exclusión.
-- Tabla de extracción y síntesis con límites.
-- Nombre del tipo de revisión ajustado a lo hecho.
+- hay tres plataformas con fuente oficial, dirección y fecha;
+- cada obligación se apoya en un fragmento localizado;
+- los huecos aparecen como huecos;
+- cada elemento de la obra está clasificado por plataforma;
+- cada acción tiene responsable;
+- hay fecha de próxima revisión;
+- la declaración pública no contradice las privadas.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de lecturas sin método. |
-| Suficiente | Protocolo, cadenas y tabla. |
-| Sólido | Además, cribado contado, desacuerdos, límites y repetición posible. |
+| Insuficiente | Resumen de memoria o de terceros, sin fechas |
+| Suficiente | Tres fuentes oficiales fechadas y acciones por elemento |
+| Sólido | Además señala ambigüedades, redacta consultas, compara con versiones anteriores y planifica la revisión |
 
 ## Límites
 
-No sustituye una revisión sistemática hecha por un equipo con métodos específicos ni asesoramiento estadístico. Las bases y sus sintaxis cambian; verifica su vigencia. El caso y sus estudios son inventados y no describen la investigación real sobre lectura.
+El cuadro que construyes es una fotografía tomada desde fuera. No ves cómo revisa cada empresa, qué señales usa ni cómo interpreta sus propias palabras en casos dudosos. Dos libros parecidos pueden recibir respuestas distintas y la explicación puede no llegar nunca. Planifica con esa incertidumbre: no fijes una campaña, una imprenta o un evento contando con que la aprobación sea inmediata, y conserva siempre tus archivos y metadatos fuera de cualquier plataforma, para poder publicar por otra vía si una puerta se cierra.
 
-No reproduzcas artículos enteros ni compartas copias sin permiso; depende de la ley aplicable y no es asesoría legal. La inteligencia artificial puede sugerir sinónimos o resumir, pero puede inventar estudios; verifica cada referencia en su fuente y declara el uso. Presenta la tabla con encabezados claros.
+Tampoco conviertas el cuadro en la política de tu editorial. Si mañana una tienda deja de pedir declaración, eso no obliga a dejar de informar a tus lectores ni cambia lo que acordaste con tus autoras. Las reglas ajenas marcan un mínimo para estar en su escaparate; lo que consideras correcto lo decides tú, lo escribes aparte y lo revisas con quienes crean contigo.
+
+Las políticas descritas aquí pueden haber cambiado desde la consulta, y algunas pueden variar según país o programa. No se leyeron todas las condiciones de cada empresa, solo las páginas citadas. No uses esta clase como referencia de vigencia.
+
+Tampoco cubre las obligaciones legales de transparencia, que pueden sumarse a las de las plataformas y dependen de la ley aplicable; no es asesoría legal. Para derechos sobre lo generado, vuelve a Copyright, procedencia y privacidad.
+
+Usar un asistente de IA para resumir políticas es cómodo y arriesgado: puede mezclar versiones, plataformas y fechas. Si lo usas para orientarte, abre después la fuente y cita solo lo que leíste.
+
+Por accesibilidad, escribe el cuadro con encabezados claros y sin depender de colores para indicar estados.
+
+Hay por último una cuestión de criterio. Cumplir la regla mínima de cada tienda no responde a qué quiere la editorial ofrecer a sus lectores ni qué trato quiere dar a quienes ilustran. Esa política propia se escribe aparte y puede ser más exigente.
 
 ### Preguntas frecuentes
 
-**¿Necesito registrar el protocolo en un repositorio público?** En ámbitos como salud suele recomendarse; para un libro basta fecharlo y conservarlo.
+**¿Declarar perjudica las ventas?** No hay un dato general que puedas dar por cierto. Decide según tus obligaciones y tu relación con los lectores, no según rumores.
 
-**¿Y si encuentro un estudio después de cerrar?** Aplícale los mismos criterios, anota que llegó después y actualiza la tabla y los números con su fecha; no lo metas solo porque confirma tu idea.
+**¿Y si la tienda no permite explicar matices?** Responde a lo que pregunta con sus definiciones y explica los matices en los créditos.
 
-**¿Cuántas bases son suficientes?** No hay un número fijo; depende del tema. Usa las principales de tu área y explica por qué.
+**¿Quién debe leer las políticas si hay una agencia o un prestador que sube los libros?** Quien sube actúa en tu nombre, pero tú sigues respondiendo de la obra ante tus autoras y lectores, y probablemente ante la plataforma. Acuerda por escrito quién consulta, con qué frecuencia y cómo te avisa de los cambios. Pide ver la hoja de subida antes del envío y conserva una copia propia de lo declarado; si cambias de prestador, esa información no debe irse con él. Comprueba también a nombre de quién está la cuenta, porque de eso depende quién puede responder a un rechazo.
 
-**¿Puedo incluir literatura gris?** Sí, si los criterios lo prevén y la evalúas.
+**¿Vale mi cuadro para otra editorial?** Sirve como modelo de trabajo, no como respuesta. Su inventario, sus canales y sus fechas serán otros.
+
+**¿Sirve la respuesta de soporte como permiso?** Es una evidencia útil de tu diligencia. No cambia la política publicada ni la ley; guárdala con fecha.
 
 ## Fuentes
 
-- Cochrane, Cochrane Handbook for Systematic Reviews of Interventions, capítulo sobre búsqueda y selección de estudios. Qué respalda: OR dentro de concepto, AND entre conceptos, evitar NOT y documentar la búsqueda. (oficial, consultada el 2026-12-26) https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04
-- PRISMA, guía PRISMA 2020. Qué respalda: lista de verificación y diagramas de flujo para informar revisiones. (oficial, consultada el 2026-12-26) https://www.prisma-statement.org/prisma-2020
-- Andrew Booth, Anthea Sutton y Diana Papaioannou, Systematic Approaches to a Successful Literature Review. Qué respalda: tipos de revisión y sus usos. (sugerida, no consultada en esta versión)
-- Maria J. Grant y Andrew Booth, artículo sobre tipología de revisiones, 2009. Qué respalda: distinciones entre tipos. (sugerida, no consultada en esta versión)
+- Amazon Kindle Direct Publishing, «Content Guidelines». Qué respalda: las definiciones de contenido generado y asistido, la obligación de informar y la responsabilidad de quien publica (oficial, consultada el 2026-12-26). https://kdp.amazon.com/en_US/help/topic/G200672390
+- Draft2Digital, «Content Guidelines». Qué respalda: la aceptación de contenido asistido y el rechazo del generado sin edición humana extensa (oficial, consultada el 2026-12-26). https://www.draft2digital.com/content-guidelines/
+- Google Play Books Partner Center, «Publisher Content Policies for Google Play Books». Qué respalda: las reglas de calidad, legibilidad, audio narrado por máquina y engaño, y la ausencia de mención específica de IA en esa página (oficial, consultada el 2026-12-26). https://support.google.com/books/partner/answer/1067634
+- ACX, requisitos de envío de audio. Qué respalda: que las condiciones de narración en audiolibros son propias de cada canal; no se pudo leer su texto, así que no se afirman detalles (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-La revisión muestra lo que se sabe en la literatura. El Proyecto: dossier de investigación para un libro integra esta habilidad con las demás del bloque. Más adelante, Publicación científica y editorial académica profundiza en cómo se informan y evalúan los trabajos.
+Esta clase aplica IA asistida vs generada a reglas concretas y completa Copyright, procedencia y privacidad. Se relaciona con Metadatos para plataformas de autopublicación y prepara Voz sintética, ya vista, para su publicación, así como Registro de procedencia de intervenciones, que es de donde sale el inventario.
+
+Ahora sabes qué puedes publicar y cómo declararlo. Queda una pregunta anterior a todas: para una tarea concreta, ¿conviene hacerla con una persona, con IA o con las dos? Humano vs IA vs humano+IA te enseñará a compararlo con un criterio fijado de antemano, en lugar de decidirlo por entusiasmo o por miedo.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.16](../../33/16/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.18 →](../../33/18/README.md)**
+**[← Clase 33.16](../../33/16/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.18 →](../../33/18/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

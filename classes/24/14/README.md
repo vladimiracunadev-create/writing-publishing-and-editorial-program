@@ -1,334 +1,347 @@
 <div align="center">
 
-# 📗 Clase 24.14 — Adobe InDesign
+# 📗 Clase 24.14 — Smashwords, Streetlib y otros agregadores
 
-**Bloque 24 · Software y producción editorial · clase 14 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 14 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.13](../../24/13/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.15 →](../../24/15/README.md)**
+**[← Clase 24.13](../../24/13/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.15 →](../../24/15/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-Has trabajado con estilos en un procesador, has maquetado con herramientas guiadas y has visto dónde se quedan cortas. Ahora entras en un programa de maquetación profesional, donde casi todo se puede decidir. Conviene que recuerdes tres ideas: un estilo describe la función de un elemento, hay una fuente única de contenido y un archivo no está terminado hasta que lo has revisado fuera del programa que lo creó.
+Ya sabes qué es un agregador por las clases Draft2Digital y Apple Books, Kobo y Google Play Books: un intermediario que recibe tu libro una vez y lo lleva a varios sitios. Traes también la ficha de metadatos, la diferencia entre ISBN propio y gratuito y la cuenta de umbral entre vender directo o por intermediario.
 
-El caso conductor es ficticio. La pequeña editorial Orilla Norte prepara un libro de ensayo, «Cartografías de la espera», de Daniel Rivas: ocho capítulos, notas al pie, doce fotografías en blanco y negro, dos tablas y un índice de nombres. Te encargan preparar una maqueta de muestra de ocho páginas que sirva para aprobar el diseño antes de componer el libro completo. Esa muestra debe incluir una apertura de capítulo, páginas de texto corrido con notas, una página con imagen y otra con tabla.
+Ahora vas a comparar intermediarios entre sí. Tomaremos como referencias tres nombres que aparecen a menudo en conversaciones de autores. **Smashwords** fue durante años un distribuidor y tienda de libros digitales independiente; en 2022 Draft2Digital anunció su adquisición, y desde entonces su funcionamiento se ha ido integrando. **StreetLib** es una empresa de origen italiano que ofrece distribución internacional de libros digitales y de audio. **PublishDrive** es otro servicio de distribución conocido. El estado exacto de cada uno hoy es algo que debes comprobar: precisamente esa es una de las lecciones de la clase.
 
-Vas a producir la maqueta con páginas maestras y estilos, un PDF conforme a una norma de intercambio para imprenta y un informe de la comprobación previa, lo que en el oficio se llama **preflight**.
+El caso conductor es inventado. Ana Quispe coordina un pequeño proyecto editorial comunitario que ha reunido relatos de tradición oral de su región, con permiso de quienes los contaron, en una edición en español con un glosario de términos locales. Quiere que el libro digital pueda encontrarse en bibliotecas y en países donde hay comunidades emigradas. No tiene equipo para administrar muchas cuentas.
 
-InDesign es un producto comercial de Adobe que se ha ofrecido por suscripción. La página oficial, consultada el 2026-12-25, lo vende por suscripción. Sus condiciones, sus precios, los nombres de sus menús y sus funciones cambian, y no se reproducen aquí. Revisa la documentación oficial antes de contratar nada y anota la fecha de consulta. Si no tienes acceso, haz el taller con otra herramienta de maquetación que ofrezca los mismos conceptos, que son lo que se evalúa.
+Vas a producir un archivo llamado `agregadores.md`: un cuadro comparativo con cobertura, forma de cobro del intermediario, condiciones de salida y la fecha en que verificaste cada casilla, seguido de una elección razonada y un plan de salida.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar la herencia entre documento, página maestra, marco y estilo.
-2. Crear un documento a partir de especificaciones de imprenta consultadas y fechadas.
-3. Definir estilos de párrafo y de carácter que gobiernen todo el texto sin ajustes manuales.
-4. Hacer fluir un texto largo por marcos enlazados y colocar imágenes vinculadas.
-5. Ejecutar una comprobación previa e interpretar sus avisos, incluidos los que no detecta.
-6. Exportar un PDF para imprenta y entender qué exige la variante elegida.
-7. Preparar la maqueta para una exportación a EPUB con orden de lectura coherente.
+1. Explicar qué hace un agregador, qué no hace y por dónde pasa el dinero.
+2. Comparar modelos de cobro (porcentaje por venta, cuota, cargo por publicación) sobre un mismo escenario.
+3. Verificar la cobertura real de un servicio, canal por canal, en lugar de fiarte del número de tiendas anunciado.
+4. Detectar cláusulas de riesgo: permanencia, retirada lenta, identificadores ligados al servicio y cambios unilaterales.
+5. Comprobar el estado actual de una empresa antes de confiarle un catálogo.
+6. Redactar un plan de salida que permita mover tu catálogo sin perder archivos ni datos.
 
 ## Por qué importa
 
-Un libro de ensayo con notas, imágenes y tablas tiene demasiadas piezas para resolverlas página a página. Cambia una nota y se mueven tres páginas. La editorial pide un cuerpo mayor y hay que reajustar ochenta títulos. La imprenta rechaza el archivo porque una fotografía está en un espacio de color que no admite. Un programa de maquetación existe para que esos cambios se hagan una sola vez, en el lugar correcto, y se propaguen.
+Un agregador resuelve un problema real: publicar en muchos lugares sin abrir muchas cuentas. Pero concentra en un solo punto tu catálogo, tus informes y tu cobro. Si el servicio cambia sus condiciones, se fusiona con otro, deja de atender un canal o cierra, el efecto te alcanza en todas las tiendas a la vez.
 
-Esa promesa solo se cumple si la maqueta está bien construida. Un documento de InDesign lleno de cajas sueltas y formatos aplicados a mano es tan frágil como un documento de oficina desordenado, y más difícil de arreglar porque parece profesional.
+Además, las comparaciones que circulan suelen envejecer. Una tabla de «el mejor agregador» escrita hace unos años puede mencionar canales que ya no existen, porcentajes que cambiaron o empresas que ahora pertenecen a otra. La habilidad que vale no es recordar quién ganaba la comparación, sino saber construirla tú con datos fechados.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Páginas maestras | Elementos definidos una vez y heredados | Consistencia de folios, cabeceras y márgenes |
-| Estilos | Reglas con nombre, con herencia entre ellas | Permiten cambiar el diseño sin recorrer el libro |
-| Marcos enlazados | El texto fluye de un contenedor al siguiente | Los cambios se recolocan solos |
-| Vínculos | La imagen se referencia, no se copia dentro | Hay que controlar el archivo real y su estado |
-| Preflight y PDF/X | Reglas automáticas y una norma de intercambio | Reducen rechazos, no sustituyen la revisión |
+| Modelo de cobro | Porcentaje, cuota o cargo por libro | Cambia el coste según cuánto vendas |
+| Cobertura | Acuerdos del agregador con cada canal | Decide dónde puede aparecer el libro |
+| Formatos y conversión | Acepta archivo listo o lo transforma | Afecta la calidad que ve el lector |
+| Identificadores | ISBN propio o facilitado por el servicio | Condiciona quién figura y qué puedes llevarte |
+| Pagos e informes | Calendario, mínimo, moneda y detalle | Determina si puedes conciliar |
+| Salida | Retirada, plazos y conservación de reseñas | Mide tu dependencia real |
 
 ## La idea, paso a paso
 
-### Qué distingue a un maquetador
+### Qué es agregar y qué no es
 
-Un procesador de texto piensa en un **flujo continuo**: escribes y las páginas aparecen detrás. Un maquetador piensa en **objetos colocados sobre páginas**: marcos de texto, marcos de imagen, líneas, formas. El texto vive dentro de marcos y los marcos viven en páginas. Tú decides dónde está cada contenedor y cómo se comporta lo que contiene.
+**Agregar** es reunir en una sola relación lo que de otro modo serían muchas. El agregador firma acuerdos con canales, recibe tu archivo y tus datos, los entrega a cada uno en el formato que pide, recibe el dinero de las ventas y te paga tu parte.
 
-Esa diferencia explica las dos caras del programa. Puedes hacer un diseño que un procesador no permite: una foto que ocupa dos páginas, un texto que rodea una figura, una columna de notas marginales. Pero nada se coloca solo si no se lo has indicado. La libertad es responsabilidad.
+No es una editorial: no suele invertir en tu libro, no asume la edición ni te ofrece promoción por defecto, y no decide tu contenido más allá de aceptar o rechazar según sus normas. Tampoco es un titular de derechos: normalmente le concedes una autorización limitada para distribuir, no le vendes la obra. Comprueba en el contrato que sea así: busca qué derechos concedes, si la autorización es exclusiva o no, en qué territorios y cómo termina. La lectura de esas cláusulas depende de la ley aplicable; no es asesoría legal.
 
-![Cuatro niveles anidados de una maqueta: el documento, la página maestra, el marco y el texto con estilos, cada uno dentro del anterior](../../../assets/diagramas/clases/24-14-1.svg)
+Tampoco es una garantía de presencia. Enviar un libro a un canal no significa que el canal lo acepte, ni que lo muestre, ni que una biblioteca lo compre.
 
-La figura muestra la jerarquía que da sentido a todo lo que sigue. Cada nivel hereda del que lo contiene, de modo que la pregunta ante cualquier problema es en qué nivel debe resolverse. Si el folio está mal en todas las páginas, el arreglo está en la maestra, no en cada página. Si todas las citas se ven mal, está en el estilo. La figura simplifica: en la práctica hay capas, estilos de objeto, de tabla y de celda que no aparecen en ella.
+![Secuencia de cinco pasos que sigue un libro desde la subida al agregador hasta que el pago vuelve al autor](../../../assets/diagramas/clases/24-14-1.svg)
 
-### Antes de abrir el programa: las especificaciones
+La figura sigue el libro a la ida y el dinero a la vuelta. Lo que se ve es que entre tu carga y tu cobro hay varios actores, cada uno con su calendario y su descuento. La conclusión es que un informe tardío o un cambio de ficha lento no siempre son culpa del mismo actor. La figura simplifica: en algunos canales de bibliotecas hay además un proveedor intermedio entre el agregador y la biblioteca, y la cadena es más larga.
 
-El primer paso no se hace en InDesign. Se hace preguntando. Necesitas saber el tamaño final de página, si el interior es en negro o en color, qué papel se usará, cuánta **sangre** pide la imprenta, qué variante de PDF acepta, qué perfil de color y cuál es el margen mínimo interior. La sangre es la franja que se imprime por fuera de la línea de corte para que, si la guillotina se desvía un poco, no aparezca un filete blanco.
+### Smashwords: una historia útil
 
-Esas respuestas dependen de la imprenta o del servicio y cambian. Pídelas por escrito o anota la página consultada con su fecha. Un valor frecuente de sangre es de tres milímetros, pero no lo uses por costumbre: usa el que te den.
+Smashwords nació a finales de la década de 2000 como tienda y distribuidor de libros digitales de autores independientes. Fue conocido, entre otras cosas, por un sistema de conversión a partir de documentos de texto con reglas de formato muy precisas y por herramientas como cupones de descuento en su propia tienda.
 
-Para la edición digital necesitas saber otra cosa: en qué tiendas se distribuirá, qué formato aceptan y si hay requisitos de accesibilidad que cumplir. En algunos mercados existen obligaciones legales sobre accesibilidad de libros digitales; cuáles se aplican depende de la ley del lugar y conviene consultarlo, porque esto no es asesoría legal.
+Su adquisición por Draft2Digital, anunciada en 2022, ilustra algo que ocurre en este sector: empresas que competían pasan a ser una sola, los catálogos se migran, algunas funciones se conservan y otras cambian. Para un autor, una fusión puede ser inocua o puede exigir revisar precios, identificadores, métodos de pago y canales activos. Si encuentras una guía que trata a Smashwords como un servicio separado con sus reglas antiguas, contrástala con la documentación actual: según la propia tienda, consultada el 2026-12-25, desde enero de 2026 Smashwords es solo una tienda de libros digitales, y sus antiguos autores gestionan la publicación en Draft2Digital.
 
-Con las respuestas en la mano, creas el documento: tamaño de página, páginas enfrentadas, márgenes, número de columnas y sangre. Comprueba las unidades. Un documento creado en una unidad equivocada o con el tamaño de la sangre sumado al de la página produce un libro entero mal dimensionado.
+La lección no es que las fusiones sean malas. Es que tu proceso debe soportarlas: conservar tus archivos originales, tu ficha maestra y tus informes fuera del panel de cualquier intermediario.
 
-### Páginas maestras
+### StreetLib y la distribución internacional
 
-Una **página maestra** es una plantilla de página. En versiones recientes del programa Adobe usa otra denominación, como páginas principales o de origen según el idioma, así que verifica el nombre en la tuya. Lo que pongas en ella aparece en todas las páginas a las que se aplica: el marcador de folio, la cabecera, una línea decorativa, los marcos base.
+StreetLib se presenta como una plataforma de distribución con orientación internacional, con canales en varios países y servicios para libros digitales y audiolibros. Un servicio así puede interesar a quien busca mercados donde las grandes tiendas anglosajonas no son el centro, o donde hay tiendas locales y proveedores de bibliotecas específicos.
 
-Para «Cartografías de la espera» harían falta al menos tres: una para páginas de texto corriente, con autor en la izquierda y título del capítulo en la derecha; una para la apertura de capítulo, sin cabecera y quizá con el folio abajo; y una vacía para páginas en blanco. Puedes basar una maestra en otra, de modo que la de apertura herede los márgenes de la general y solo cambie lo necesario.
+La pregunta que debes hacer no es «¿es internacional?», sino «¿a qué canales concretos envía hoy, en qué países venden esos canales y en qué idiomas aceptan catálogo?». Para Ana, por ejemplo, importa saber si el servicio llega a proveedores de préstamo digital que usen bibliotecas de los países donde vive su comunidad. Ese dato se busca en la lista oficial de canales y, si hay dudas, se pregunta por escrito al soporte.
 
-Dos detalles evitan problemas. El folio se escribe con el **marcador automático** de número de página, no tecleando un número. Y la cabecera con el título del capítulo puede tomarse automáticamente del texto mediante **variables de texto** que leen el párrafo con cierto estilo. Si la tecleas a mano en cada capítulo, un cambio de título te obligará a buscar todas las copias.
+### PublishDrive y los modelos de cobro
 
-**Contraejemplo.** Alguien coloca el folio a mano, como texto, en cada página, porque la primera maqueta solo tenía cuatro. Cuando el libro llega a doscientas y se insertan dos páginas al principio, todos los números están mal.
+PublishDrive es útil como ejemplo para hablar de dinero, porque ha ofrecido modelos distintos del porcentaje clásico, como planes de suscripción en los que se paga una cuota y se conserva una parte mayor o completa de la regalía del canal. Los planes y precios cambian; no los des por vigentes.
 
-### Estilos de párrafo y de carácter
+Hay al menos tres formas de cobrar. **Porcentaje por venta**: el agregador se queda con una fracción de cada ingreso. Si no vendes, no pagas; si vendes mucho, pagas mucho. **Cuota periódica**: pagas cada mes o cada año, vendas o no. Favorece volúmenes altos y castiga catálogos quietos. **Cargo por publicación o por cambio**: pagas al subir o modificar un título. Penaliza las correcciones frecuentes.
 
-Ya conoces los estilos, y aquí se vuelven más potentes. Un **estilo de párrafo** reúne letra, tamaño, interlínea, sangrías, espacio antes y después, alineación, partición y opciones de separación entre páginas. Un **estilo de carácter** se aplica a parte de un párrafo: una cursiva de título de obra, una versalita.
+Veamos un ejemplo con cifras ficticias. El canal entrega al intermediario 5,00 por cada venta. El servicio A retiene el 10 por ciento: te llegan 4,50. El servicio B no retiene nada pero cobra 12,00 al mes. Con 10 ventas mensuales, A te deja 45,00 y B te deja 50,00 menos 12,00, es decir, 38,00. Con 40 ventas, A deja 180,00 y B deja 188,00. El punto en que se igualan es el que cumple 0,50 por venta multiplicado por las ventas igual a 12,00: 24 ventas al mes.
 
-Los estilos pueden basarse en otros. Si «Texto sin sangría» se basa en «Texto base» y solo cambia la sangría, al modificar la letra del base cambia en los dos. Es herencia útil, y también una fuente de sorpresas si no sabes de quién depende cada uno.
+La conclusión no es qué modelo es mejor, sino que la respuesta depende del volumen, y que debes calcular con tus propias ventas y con varios escenarios, incluido el de vender cero.
 
-Define el juego antes de colocar el texto largo. Para el ensayo bastarían: texto base, primer párrafo, título de capítulo, número de capítulo, epígrafe, cita en bloque, nota al pie, pie de foto, encabezado de tabla, celda de tabla, cabecera, folio e índice. Cada uno tiene una función. No crees «Texto base copia 3».
+### Cobertura: contar canales no sirve
 
-La **interlínea** y la **rejilla base** merecen atención. Si las líneas de dos páginas enfrentadas no quedan a la misma altura, el ojo lo nota. Alinear el texto a una rejilla de líneas base lo resuelve, a cambio de que todos los espacios verticales deban ser múltiplos de la interlínea. Es una disciplina que conviene decidir al principio.
+«Distribuimos a cientos de tiendas» es una frase comercial. Muchas de esas tiendas pueden ser minoristas pequeños de un mismo proveedor, o no vender en tu idioma, o no llegar a los países que te importan.
 
-La **partición y justificación** se configura en el estilo: cuántas letras como mínimo antes y después del guion, cuántos guiones seguidos, cuánto puede abrirse o cerrarse el espacio entre palabras. Declara el idioma correcto en el estilo, porque el diccionario de partición depende de él. Una palabra en otro idioma puede llevar un estilo de carácter con su propio idioma para que no se corte mal.
+Para verificar cobertura, construye una lista de **canales prioritarios** antes de mirar ningún agregador: las tiendas donde tus lectores compran, los proveedores de préstamo que usan sus bibliotecas y los servicios de suscripción que aceptarías. Después, para cada servicio, marca si llega o no a cada uno, con la fuente. Un agregador que llega a tus cinco canales es mejor para ti que otro que anuncia muchísimos y solo llega a dos.
 
-Hay dos recursos que ahorran mucho: los **estilos anidados**, que aplican un estilo de carácter automáticamente a la primera palabra o hasta cierto signo, y los estilos basados en patrones de búsqueda, conocidos como estilos **GREP**, que aplican formato donde encuentran un patrón. Sirven, por ejemplo, para que una sigla salga siempre en versalitas. Úsalos con prueba: un patrón demasiado amplio formatea lo que no querías.
+Las bibliotecas merecen una nota. El préstamo digital funciona a través de proveedores que venden licencias o préstamos a las bibliotecas; OverDrive es uno de los más extendidos. Aparecer en el catálogo del proveedor permite que una biblioteca adquiera el libro, no obliga a ninguna a hacerlo. A menudo el precio para bibliotecas y el modelo de préstamo se configuran aparte. Si tu objetivo es que una biblioteca concreta tenga el libro, habla con la biblioteca.
 
-### Colocar texto y enlazar marcos
+**Contraejemplo.** Ana elige el servicio con la lista de canales más larga. Meses después descubre que ninguno de sus proveedores de bibliotecas prioritarios está en ella. Había contado, no comprobado.
 
-El texto se importa desde el archivo del procesador con la orden de colocar. En las opciones de importación puedes decidir qué se conserva: estilos, formato local, saltos. Lo recomendable es conservar los estilos y **mapearlos**, es decir, indicar que el estilo «Heading 1» del original corresponde a «Título de capítulo» de la maqueta. Así las cursivas y las notas llegan, y el formato decorativo del original no contamina.
+### Formatos, conversión e identificadores
 
-Los **marcos enlazados** forman una cadena. Cuando un marco se llena, el texto sigue en el siguiente. El programa indica con un aviso visible que queda texto sin colocar al final de la cadena; a ese texto se le suele llamar **texto desbordado**. Es uno de los errores más graves porque no se ve en el PDF: simplemente falta el final.
+Algunos servicios piden un EPUB terminado; otros convierten desde un documento de texto. La conversión ahorra trabajo en un texto lineal y puede fallar con glosarios, poemas, sangrías significativas, caracteres de lenguas originarias, tablas o notas. El libro de Ana tiene un glosario con letras y marcas poco frecuentes: debe subir un EPUB propio, validado y revisado, y comprobar que la tipografía del lector muestra esos signos. Si no los muestra, puede que haya que incrustar una fuente con la licencia adecuada y aun así algunas aplicaciones la ignorarán.
 
-Un capítulo puede vivir en un documento propio y los documentos reunirse en un **libro**, una función que sincroniza estilos y numeración. Para una obra larga con varios colaboradores ayuda; para una muestra de ocho páginas sobra.
+Sobre identificadores, muchos agregadores ofrecen un ISBN sin coste si no traes uno. Es práctico y tiene consecuencias: el registro puede figurar a nombre del servicio, y no necesariamente podrás usarlo si te marchas. Para un proyecto editorial que quiere existir como sello, conviene ISBN propio gestionado por la agencia de su país. La clase ISBN, ASIN, sello y ediciones lo desarrolla.
 
-Para los ajustes finos tienes opciones de separación: mantener un título con el párrafo siguiente, evitar que una sola línea quede al principio o al final de una página, forzar que un título de capítulo empiece en página impar. Define esas reglas en el estilo, no con saltos manuales.
+### Pagos, informes y conciliación
 
-### Notas, tablas e índice
+Pregunta cuatro cosas: cuándo paga (y con cuánto retraso respecto de la venta), cuál es el mínimo, por qué medios y en qué monedas, y qué detalle tienen los informes. Un informe que solo da un total mensual por tienda, sin título ni país, te impide saber dónde se lee tu libro.
 
-Las **notas al pie** se numeran solas y se colocan al pie del marco donde está su llamada. Configura su estilo, la separación y si la numeración reinicia en cada capítulo. Si una nota es muy larga puede partirse entre páginas; decide si lo toleras.
+Los retrasos se encadenan: el canal reporta al agregador semanas después de la venta, y el agregador te paga en su siguiente ciclo. Un lanzamiento de marzo puede no verse en el banco hasta bien entrado el semestre. No presupuestes gastos con dinero que aún no ha llegado.
 
-Las **tablas** viven dentro de un marco de texto. Define estilos de tabla y de celda, marca la fila de encabezado como tal para que se repita si la tabla continúa y para que la estructura llegue a las exportaciones. Una tabla hecha con tabuladores parece una tabla y no lo es.
+El medio de cobro puede ser decisivo desde algunos países: comisiones de transferencia, conversión de moneda o servicios intermediarios pueden reducir mucho un importe pequeño. Y los formularios fiscales del país del agregador pueden implicar retenciones; consulta a un profesional.
 
-El **índice** de nombres se construye con marcadores en el texto, no escribiendo los números de página a mano. Las páginas cambian hasta el último día. El índice se genera al final y se regenera si algo se mueve. La selección de entradas es un trabajo intelectual que el programa no hace.
+### Las cláusulas de salida
 
-La **tabla de contenido** se genera a partir de los estilos de título. Si un título no usa el estilo, no aparece. Otra vez la estructura declarada.
+La mejor forma de medir un intermediario es preguntar cómo se sale. Busca en las condiciones: si hay permanencia mínima; cuánto tarda una retirada en aplicarse en todos los canales; qué pasa con las ventas posteriores a la solicitud; si tienen derecho a seguir ofreciendo copias ya adquiridas por lectores o bibliotecas (es habitual que quien ya compró conserve el acceso); si cobran por retirar; si puedes descargar informes históricos.
 
-### Imágenes vinculadas
+Pregunta también por los cambios unilaterales: cómo se notifican y qué puedes hacer si no los aceptas. Casi todos los contratos de plataforma permiten modificar condiciones; lo que varía es el aviso previo y la facilidad de marcharte.
 
-Al colocar una imagen, InDesign guarda por defecto un **vínculo** al archivo y muestra una vista de resolución reducida. El archivo real sigue fuera. Si lo mueves, renombras o modificas, el programa lo señala como ausente o desactualizado. El panel de vínculos es el inventario de las imágenes del libro.
+![Matriz de cuatro cuadrantes que cruza facilidad de salida con peso del canal en los ingresos para priorizar precauciones](../../../assets/diagramas/clases/24-14-2.svg)
 
-Fíjate en dos valores que suele mostrar: la **resolución real** del archivo y la **resolución efectiva**, que es la que resulta después de escalarlo en la página. Una foto de buena resolución ampliada al doble tiene la mitad de resolución efectiva. La que importa para imprimir es la efectiva.
+La matriz cruza dos preguntas: cuánto pesa ese intermediario en tus ingresos o en tu misión, y lo difícil que sería salir. Sirve para repartir atención: no todo merece un plan detallado. La prioridad es el cuadrante de peso alto y salida difícil. No vale como medida exacta: la dificultad de salir a menudo solo se conoce cuando se intenta, así que conviene ensayar al menos la parte reversible, como exportar datos.
 
-No estires una imagen de manera no proporcional. Mantén las proporciones y recorta con el marco. Y coloca imágenes con su derecho de uso ya resuelto: en la ficha de cada una debe constar quién la hizo, con qué permiso y cómo debe citarse.
+### Verificar que un servicio sigue vivo
 
-### Preflight: comprobar antes de entregar
+Antes de confiar un catálogo, dedica veinte minutos a comprobar el estado de la empresa. ¿El sitio tiene avisos recientes? ¿La documentación de ayuda menciona fechas actuales? ¿Hay un anuncio de adquisición, cambio de nombre o cierre de alguna línea? ¿Responde el soporte a una pregunta concreta en un plazo razonable? ¿Aparecen quejas repetidas y recientes sobre pagos en foros de autores? Las quejas aisladas no prueban nada; un patrón de impagos merece cautela.
 
-El **preflight** es una comprobación automática contra un perfil de reglas: fuentes ausentes, texto desbordado, vínculos rotos, resolución por debajo de un mínimo, espacios de color no permitidos, objetos sin sangre suficiente. El programa trae un perfil básico y permite crear perfiles a medida.
+Guarda lo que encuentres con fecha. Una captura de la página de condiciones y del mensaje del soporte te servirá cuando algo cambie y necesites saber qué aceptaste.
 
-El perfil básico detecta poco. Crea uno con los requisitos de tu imprenta. Aun así, ningún preflight sabe si la foto correcta está en el sitio correcto, si un pie dice la verdad, si una línea ha quedado fea o si falta un párrafo que nunca se importó. **Cero errores significa que se cumplen las reglas comprobadas, nada más.**
+Los cierres ocurren también en programas dentro de empresas grandes: un servicio de publicación por entregas de una de las mayores tiendas se anunció cerrado hacia finales de 2024. El tamaño del dueño no asegura la permanencia de un producto.
 
-Para recoger el trabajo existe la función de **empaquetar**, que reúne documento, fuentes permitidas por su licencia, imágenes vinculadas y un informe. Sirve para archivar o entregar. Revisa la licencia de las fuentes antes de enviar copias a terceros.
+![Ciclo de revisión periódica de un agregador que pasa por verificar su estado, sus condiciones, los informes y el plan de salida](../../../assets/diagramas/clases/24-14-3.svg)
 
-### Exportar para imprenta: PDF/X
+El ciclo muestra que la elección no termina con el alta. Comprobar, releer, conciliar y respaldar se repiten, por ejemplo cada seis meses. Lo que sostiene es que el riesgo de un intermediario se gestiona, no se elimina. Deja de servir si se convierte en ritual sin consecuencias: cada vuelta debe poder terminar en «seguimos» o en «activamos la salida».
 
-**PDF/X** es una familia de normas ISO que restringe el PDF para intercambio en artes gráficas. Exige, entre otras cosas, que las fuentes estén incrustadas y que se declare la condición de impresión prevista. Las variantes difieren: PDF/X-1a, más antigua y restrictiva, trabaja con colores de cuatricromía y tintas planas y no admite transparencias activas; PDF/X-4 admite transparencias y gestión de color más flexible. Cuál usar lo decide la imprenta, no tu preferencia.
+### Varios agregadores a la vez
 
-Al exportar, activa la sangre si el libro la requiere, incluye las marcas de corte solo si las piden y comprueba el perfil de salida. Después abre el PDF en un visor, mira el número de páginas, el tamaño, las fuentes incrustadas y las primeras y últimas páginas. Si dispones de herramientas de verificación de PDF, valida la conformidad.
+Es posible usar más de uno, cada uno para canales distintos, si ninguno exige exclusividad. La condición es estricta: un canal, un solo camino. Lleva una tabla con todos los canales y, para cada uno, quién lo alimenta. Si dos servicios envían el mismo libro a la misma tienda, habrá conflicto, rechazo o duplicado.
 
-### Exportar a EPUB
+Más agregadores significan más paneles e informes, justo lo que querías evitar. Para un solo título, uno suele bastar. Dos se justifican cuando un canal importante solo lo cubre el segundo y ese canal pesa lo suficiente para pagar el trabajo.
 
-Desde la misma maqueta se puede exportar un EPUB reajustable, pero no sale bueno por accidente. El programa necesita saber el **orden de lectura**, que puede derivar de la disposición de las páginas o de un panel de artículos; qué etiqueta HTML corresponde a cada estilo de párrafo; dónde empieza cada archivo; y qué texto alternativo lleva cada imagen.
+### Accesibilidad y datos que viajan
 
-Configura el mapeo de etiquetas en los estilos: el título de capítulo como encabezado de primer nivel, la cita como cita en bloque, la lista como lista. Ancla las imágenes dentro del flujo de texto en el punto donde deben aparecer. Las cabeceras y los folios no deben pasar al EPUB, porque en un libro reajustable no tienen sentido.
+Cuando un agregador transforma o reenvía tu libro, puede perder información: el texto alternativo, el idioma declarado, los metadatos de accesibilidad o la estructura de encabezados. Compara el archivo que subiste con el que se vende, cuando puedas obtener una copia. Si tu mercado incluye países europeos, recuerda que la normativa de accesibilidad puede alcanzar a los libros digitales; verifica cómo aplica a tu caso y si el canal pide datos de accesibilidad en la ficha.
 
-![Comparación de lo que InDesign debe entregar en un PDF para imprenta y en un EPUB reajustable desde la misma maqueta](../../../assets/diagramas/clases/24-14-3.svg)
+### El precio cuando hay un intermediario
 
-La comparación recuerda que son dos entregables con exigencias distintas aunque salgan del mismo documento. Una página impecable en PDF puede producir un EPUB con las notas al final de todo, las fotos agrupadas o los títulos sin jerarquía. La comparación no contempla el EPUB de diseño fijo, que conserva la página y tiene sus propias limitaciones.
+Con un agregador sueles fijar un precio de lista, a veces en una sola moneda que el servicio convierte, a veces con precios separados por moneda y por tipo de canal. Cada opción tiene consecuencias. La conversión automática es cómoda y puede producir cifras poco naturales o que se mueven con el tipo de cambio. Los precios manuales dan control y obligan a revisarlos cuando cambian las monedas o las normas.
 
-### El orden de trabajo y las correcciones
+Antes de fijar nada, averigua tres cosas. Primera: sobre qué base se calcula tu parte, si sobre el precio de lista, sobre el precio sin impuestos o sobre lo que el canal efectivamente entrega al intermediario. Dos servicios pueden anunciar el mismo porcentaje y pagarte cantidades distintas porque lo aplican sobre bases diferentes. Segunda: si el canal puede rebajar el precio por su cuenta y cómo afecta eso a tu parte. Tercera: cuánto tarda en aplicarse un cambio, porque una promoción que empieza el lunes no sirve si el precio nuevo llega a la tienda el jueves siguiente.
 
-Con los conceptos a la vista, conviene ordenarlos en el tiempo. Muchos problemas de una maqueta no vienen de desconocer una función, sino de haberla usado tarde.
+Un ejemplo ficticio. El precio de lista es 8,00, con un impuesto incluido de 1,00. El canal se queda con el 30 por ciento del precio sin impuesto, es decir, 2,10 de 7,00, y entrega 4,90. El intermediario retiene el 10 por ciento de lo que recibe, 0,49. Te llegan 4,41. Si hubieras calculado el 90 por ciento del 70 por ciento del precio con impuesto, habrías esperado 5,04 y habrías presupuestado de más. Las proporciones son inventadas; lo que debes copiar es el orden de las restas.
 
-![Seis pasos en secuencia: definir especificaciones, crear documento y maestras, definir estilos, colocar texto e imágenes, ajustar y verificar, y exportar](../../../assets/diagramas/clases/24-14-2.svg)
+En bibliotecas la lógica puede ser otra: un precio específico, con préstamos simultáneos limitados, por número de préstamos o por un periodo. Si el servicio permite configurarlo, no copies sin pensar el precio de venta al público. Pregunta cómo lo entiende el proveedor y qué modelo aplica a tu título.
 
-La secuencia pone las especificaciones y los estilos antes del texto largo porque son las decisiones que más cuesta cambiar después. El penúltimo paso no es el final: tras exportar se abre el archivo fuera del programa, y lo que se descubra allí devuelve el trabajo a un paso anterior. La figura es lineal para que se lea bien, pero en la práctica hay vueltas, sobre todo entre ajustar y colocar.
+### Cómo preguntar al soporte
 
-Las correcciones de texto llegan cuando la maqueta ya existe. Decide quién es dueño del texto a partir de ese momento. Lo habitual es que, una vez maquetado, **las correcciones se hagan en la maqueta** y el archivo del procesador quede como antecedente. Si el autor sigue cambiando su documento, habrá que volver a colocar y se perderán los ajustes. Comunícalo con claridad: se entrega un PDF, se marca sobre él y una persona integra.
+Buena parte de lo que no aparece en las páginas comerciales se obtiene escribiendo. Una consulta útil es corta, numerada y se puede contestar sin interpretar. Este es un modelo ficticio:
 
-Para que los ajustes finos no se conviertan en trampas, hazlos al final y de atrás hacia delante solo cuando sea necesario. Un salto forzado colocado para cuadrar la página 12 estorbará cuando entre una línea nueva en la página 9. Si tienes que forzar algo, usa opciones de separación en el párrafo y anota el caso.
+> Publico un libro en español con ISBN propio. Antes de abrir la cuenta necesito saber:
+>
+> 1. ¿Envían hoy a tal proveedor de préstamo y en qué países?
+>
+> 2. Si pido retirar el título, ¿en qué plazo desaparece de los canales y qué ventas se me siguen liquidando?
+>
+> 3. ¿Puedo excluir canales concretos?
+>
+> 4. ¿Sobre qué base calculan su retención?
+>
+> 5. ¿Puedo descargar el detalle por título, canal, país y mes?
 
-La orden de **buscar y cambiar** es poderosa y peligrosa a la vez. Puede buscar texto, patrones GREP, glifos y formatos. Antes de un cambio global, busca primero y revisa algunos resultados; guarda una copia del documento; y después comprueba una muestra. Un patrón que elimina dobles espacios es seguro. Uno que sustituye guiones por rayas no lo es, porque hay guiones de palabras compuestas, de intervalos y de cortes que deben quedarse.
+La respuesta también es una prueba del servicio. Una contestación precisa, con enlaces a las condiciones, dice algo bueno. Una respuesta genérica que no toca ninguna pregunta, o el silencio, dice algo sobre lo que ocurrirá cuando tengas un problema con un pago. No sustituye la lectura del contrato: si el soporte afirma una cosa y las condiciones dicen otra, prevalece normalmente lo firmado, y conviene pedir que aclaren la contradicción por escrito.
 
-Antes de dar la maqueta por cerrada, haz una lectura en papel o en pantalla a página completa dedicada solo a la forma. No leas el contenido: mira huecos, líneas sueltas, columnas descuadradas, pies separados de su imagen, tablas cortadas. Leer para entender y mirar para maquetar son tareas distintas y, hechas a la vez, ambas salen peor.
+### Cuando un canal rechaza el libro
 
-Archiva también la historia. Guarda la versión del programa, el perfil de preflight, las fuentes usadas con su licencia y el PDF que se envió a imprenta, con un nombre que incluya la fecha. Cuando haya una reimpresión, necesitarás saber cuál fue exactamente el archivo que se imprimió, no el último que abriste.
+El rechazo puede venir del agregador, en su revisión, o del canal, después. Las causas habituales son defectos técnicos del archivo, una portada que no cumple medidas o contiene referencias no permitidas, metadatos que no coinciden con la portada, enlaces a otras tiendas, contenido que la tienda no admite o sospechas sobre derechos.
 
-### Coste y complejidad
+El procedimiento es siempre el mismo: pedir el motivo concreto, distinguir si es un problema de forma o de fondo, corregir en el archivo maestro (no en una copia suelta), volver a validar y anotar la incidencia. Cuando el motivo es un dato de derechos, reúne la documentación antes de responder. En una antología como la de Ana, eso significa tener localizables las autorizaciones de cada relato y de cada fotografía.
 
-La interfaz es amplia y se aprende por capas. No intentes aprenderlo todo: aprende lo que tu libro pide. El coste económico depende del plan vigente, que debes consultar, y se justifica con el volumen de trabajo y con la necesidad de intercambiar archivos con quienes usan la misma herramienta. Para un solo libro de texto corrido, casi siempre hay opciones más baratas. Para una editorial que compone varios títulos ilustrados, la situación es otra.
+No respondas a un rechazo subiendo el mismo archivo con pequeños cambios hasta que pase. Además de no resolver el problema, puede dañar la cuenta.
 
-Considera también la compatibilidad hacia atrás. Un documento guardado en una versión nueva puede no abrirse en una anterior; existe un formato de intercambio, IDML, que ayuda a pasar entre versiones y hacia algunos programas, con pérdidas posibles que hay que revisar.
+### Comparar sin engañarte
+
+Un cuadro comparativo parece objetivo y puede no serlo. Tres trampas frecuentes. La primera es **comparar cosas distintas**: la cuota anual de un servicio contra la mensual de otro, o una retención sobre lista contra una retención sobre neto. Convierte todo a una misma base antes de ponerlo en la tabla.
+
+La segunda es **rellenar huecos con suposiciones favorables** para el servicio que ya te gustaba. La casilla vacía se escribe «no confirmado» y cuenta como desventaja hasta que se aclare.
+
+La tercera es **dar el mismo peso a todo**. Para Ana, la cobertura de bibliotecas y la salida pesan más que la rapidez de publicación. Decide los pesos antes de rellenar, no después de ver quién va ganando. La clase Comparativa de plataformas convierte esta idea en una matriz ponderada.
 
 ## Ejemplo guiado
 
-El caso es inventado. Se compone la muestra de «Cartografías de la espera».
+Todo lo que sigue es ficticio y los nombres de los servicios se sustituyen por «A», «B» y «C» para no atribuir condiciones a empresas reales.
 
-**Paso 1. Especificaciones.** La imprenta ficticia responde: corte de 140 por 215 milímetros, interior en negro, sangre de 3 milímetros, PDF/X-4, margen interior mínimo indicado para menos de trescientas páginas. Se archiva el correo con su fecha.
+**Antes.** La nota de Ana dice: «Usar el que más tiendas tenga. El ISBN que den gratis. Así queda resuelto».
 
-**Paso 2. Documento y maestras.** Páginas enfrentadas, márgenes con el interior más ancho que el exterior. Maestra «Texto» con folio automático y cabeceras; maestra «Apertura» basada en la anterior, sin cabecera.
+**Paso 1: objetivo.** Ana escribe: «Que el libro pueda adquirirse por bibliotecas y comprarse en tiendas accesibles en tres países donde viven personas de la comunidad. Ingreso secundario».
 
-**Paso 3. Estilos.** Se crean doce. Fragmento de muestra del original, escrito para este ejemplo:
+**Paso 2: canales prioritarios.** Lista dos proveedores de préstamo que su consulta a bibliotecas identificó, tres tiendas y ningún servicio de suscripción, porque no quiere que el libro dependa de cuotas.
 
-> Esperar no es estar quieto. Quien aguarda en un andén ordena mentalmente las horas, calcula, se corrige.
->
-> La sala de un consultorio tiene su propia geografía: la silla junto a la puerta, la que mira al reloj, la que nadie quiere.
+**Paso 3: cuadro.** Para A, B y C anota cobertura de esos cinco canales, modelo de cobro, identificador, forma de salida, medio de pago en su país y fecha de cada dato. A cubre cuatro canales y cobra porcentaje. B cubre tres y cobra cuota. C cubre cinco pero no explica cómo retirar y el soporte no respondió en tres semanas.
 
-El primer párrafo recibe «Primer párrafo», sin sangría; el segundo, «Texto base».
+**Paso 4: descarte.** C queda fuera por ahora, pese a la cobertura: no puede evaluar la salida. B queda fuera porque las ventas esperadas son bajas y la cuota se comería el ingreso.
 
-**Paso 4. Colocación.** Se importa el capítulo y se mapean estilos. Aparecen dos títulos de sección que en el original estaban en negrita manual; llegan como texto base. Se corrigen en el original y se vuelve a colocar, para no arreglarlo solo en la maqueta.
+**Paso 5: decisión.** A, con ISBN propio obtenido en la agencia de su país y EPUB propio. El quinto canal queda pendiente; Ana preguntará a la biblioteca si hay otra vía, como adquirir a través de un proveedor que sí cubra A.
 
-**Paso 5. Imagen.** La foto del andén tiene buena resolución real, pero al ampliarla a página completa la resolución efectiva cae por debajo del mínimo del perfil. Opciones: usarla a media página o pedir el archivo original mayor. Daniel envía el original y se sustituye el vínculo.
+**Paso 6: plan de salida.** Guarda el EPUB final, la portada, la ficha en un archivo de texto, el contrato aceptado con fecha y los informes mensuales descargados. Anota que, para irse, pedirá retirada, esperará a que las fichas desaparezcan y solo entonces subirá a otro.
 
-**Paso 6. Tabla.** La tabla de tiempos de espera tiene cinco columnas. Con el ancho disponible los encabezados se parten. Se reduce el cuerpo de la tabla un punto y se abrevian dos encabezados, explicando la abreviatura en una nota de tabla.
+**Después.**
 
-**Paso 7. Preflight.** El perfil propio marca un texto desbordado en la última página, que no se veía, y una fuente ausente en un pie importado. Se agrega una página y se sustituye la fuente por la del estilo.
+> Servicio elegido: A. Cubre cuatro de cinco canales prioritarios. Cobro por porcentaje; sin coste si no hay ventas. ISBN propio. Retirada documentada por escrito el día de la consulta. Revisión cada seis meses o ante aviso de cambios.
 
-**Paso 8. Exportación y revisión.** Se exporta PDF/X-4 con sangre. Al abrirlo, la cabecera de la apertura no aparece, como debía; una línea de una nota se parte entre dos páginas. Se ajusta el interlineado de notas y se reexporta. Se guarda el informe con la lista de avisos resueltos y pendientes.
+El resultado es menos vistoso que «el que más tiendas tiene» y mucho más defendible ante las personas que confiaron sus relatos.
 
-**Antes y después.** Antes: cuatro cajas de texto independientes, folios tecleados y una foto incrustada sin referencia. Después: una cadena de marcos, folios automáticos y vínculos controlados. El aspecto puede ser idéntico. La diferencia se ve al cambiar el cuerpo de letra: en la segunda, el libro se recompone; en la primera, se rompe.
+### Segundo caso: una fusión a mitad de camino
+
+Un autor ficticio recibe un correo: su distribuidor ha sido adquirido y el catálogo se migrará. Con su respaldo y su tabla de canales, hace tres cosas: compara las nuevas condiciones con las que guardó, anota qué canales se mantienen y cuáles cambian, y revisa después de la migración cada ficha pública: precio, portada, descripción, serie. Encuentra que la serie perdió la numeración en una tienda y que el precio en una moneda cambió. Lo corrige en una tarde. Sin la tabla previa, habría tardado semanas en notarlo.
 
 ## Práctica
 
-**Materiales.** El texto de prueba del bloque, dos imágenes propias o de licencia libre con su ficha, InDesign u otra herramienta de maquetación a la que tengas acceso legítimo y un visor de PDF.
+**Materiales:** acceso a internet, hoja de cálculo, tu ficha maestra y un EPUB de prueba.
 
-**Tiempo estimado.** Unas cuatro horas.
+**Tiempo estimado:** dos horas y cuarto.
 
-1. **Especificaciones (30 minutos).** Elige un servicio de impresión real o uno ficticio declarado. Anota en `especificaciones.md` tamaño, sangre, color, PDF exigido y fecha.
-2. **Documento y maestras (40 minutos).** Crea dos maestras como mínimo, con folio automático.
-3. **Estilos (40 minutos).** Define al menos ocho estilos de párrafo y dos de carácter. Documenta de cuál depende cada uno.
-4. **Contenido (60 minutos).** Coloca el texto en ocho páginas con marcos enlazados, una imagen, una tabla y una nota.
-5. **Perfil y preflight (30 minutos).** Crea un perfil con tus reglas, ejecútalo y guarda el informe `preflight.txt`.
-6. **Exportación (20 minutos).** Genera `muestra.pdf` con la variante elegida y, si la herramienta lo permite, `muestra.epub`.
-7. **Prueba de cambio (20 minutos).** Aumenta el cuerpo del estilo base un punto, observa qué se descuadra y anota dónde había formato manual.
+1. **Objetivo y canales (20 minutos).** Escribe en `objetivo.md` qué quieres lograr y entre tres y seis canales prioritarios, con la razón de cada uno.
+2. **Estado de tres servicios (30 minutos).** Elige tres agregadores y anota en `estado.md` señales de actividad, cambios de dueño o nombre y avisos, con fuente y fecha.
+3. **Cuadro (40 minutos).** En la hoja: cobertura de cada canal, modelo de cobro, coste en tres escenarios de venta (cero, bajo, alto, con tus supuestos), ISBN, formatos, pagos, informes y salida.
+4. **Cláusulas (25 minutos).** Lee las condiciones de uno y copia en `clausulas.md`, con tus palabras, lo que dice sobre derechos concedidos, exclusividad, retirada y cambios. Marca lo que no entiendas como pregunta.
+5. **Decisión y salida (20 minutos).** Completa `agregadores.md` con la elección, los descartes razonados y el plan de salida.
 
-**Entregables.** `especificaciones.md`, el archivo de maqueta, `muestra.pdf`, `preflight.txt` y, si aplica, `muestra.epub`.
+No aceptes contratos ni subas archivos para hacer esta práctica.
 
 ## Ejercicios
 
-**1. Dónde arreglarlo.** Para cada síntoma, di el nivel que hay que tocar: el folio tiene letra equivocada; una cita suelta tiene distinta sangría; todos los pies de foto se ven pequeños; una página tiene un margen diferente.
+### 1. Qué concedes
 
-*Criterio de aceptación:* cada respuesta señala maestra, estilo, ajuste local o documento, con razón.
+En las condiciones de un servicio, localiza qué autorización le das y redáctala en dos frases propias.
 
-*Solución comentada:* folio en la maestra o en su estilo; cita suelta con formato local que hay que borrar; pies en el estilo de pie; margen en la maestra aplicada o en un ajuste de página.
+**Criterio de aceptación:** dices alcance, exclusividad, territorios y cómo termina, o señalas cuál no encontraste.
 
-**2. Herencia.** Diseña tres estilos en los que dos dependan del primero y predice qué cambia al modificar el tamaño del base.
+**Pista:** busca los apartados sobre licencia, derechos concedidos y terminación; no te quedes con la página comercial.
 
-*Criterio de aceptación:* la predicción se comprueba y las diferencias se explican.
+### 2. Punto de equilibrio entre modelos
 
-*Pista:* un atributo redefinido en el hijo deja de heredarse.
+El canal paga 3,00 por venta. Servicio A retiene el 15 por ciento. Servicio B cobra 9,00 al mes sin retener (cifras ficticias). ¿A partir de cuántas ventas mensuales conviene B?
 
-**3. Desbordamiento.** Provoca texto desbordado y descubre cómo lo señala el programa y el preflight.
+**Criterio de aceptación:** muestras la diferencia por venta y el resultado redondeado.
 
-*Criterio de aceptación:* describes el aviso y explicas por qué no se ve en el PDF.
+**Solución:** A retiene 0,45 por venta. 9,00 dividido por 0,45 da 20. Con 20 ventas empatan; desde 21 conviene B, si las ventas son estables.
 
-**4. Resolución efectiva.** Coloca una imagen y escálala al 50 % y al 200 %. Calcula la resolución efectiva en cada caso.
+### 3. La lista inflada
 
-*Criterio de aceptación:* cálculo mostrado y contrastado con el panel de vínculos.
+Un servicio anuncia 300 puntos de venta. Diseña tres preguntas que te digan si eso importa.
 
-*Solución comentada:* al reducir a la mitad se duplica; al duplicar se divide entre dos, porque los mismos píxeles cubren más superficie.
+**Criterio de aceptación:** las preguntas se pueden responder con sí o no, o con un nombre concreto.
 
-**5. Lectura del EPUB.** Exporta la muestra y abre el archivo en un lector. Compara el orden con el de la página.
+**Pista:** piensa en país, idioma y en si el punto de venta está entre tus prioritarios.
 
-*Criterio de aceptación:* lista de diferencias y el ajuste que corregiría cada una.
+### 4. Aviso de cambio
 
-*Pista:* mira dónde quedaron las imágenes y las notas.
+Recibes un aviso de que la comisión subirá en treinta días. Escribe tu procedimiento de decisión.
 
-**6. Lo que preflight no ve.** Introduce tres errores que el perfil no detecte, como un pie equivocado, y propón cómo detectarlos.
+**Criterio de aceptación:** recalcula el escenario, compara con una alternativa, comprueba plazo de retirada y deja escrita la decisión antes de la fecha.
 
-*Criterio de aceptación:* cada error tiene un control humano asignado.
+**Solución comentada:** si la retirada tarda más que el aviso, puede que no alcances a salir antes del cambio; ese dato debe estar en tu cuadro desde el inicio.
 
-**7. Buscar y cambiar con seguridad.** Planea la sustitución de guiones que abren diálogo por rayas en un fragmento que también contenga palabras compuestas e intervalos de años.
+### 5. Ensayo de salida
 
-*Criterio de aceptación:* el patrón no altera los guiones legítimos, se prueba sobre una copia y registras cuántos resultados revisaste.
+Simula que tu agregador cierra en sesenta días. Lista lo que necesitas descargar y el orden de la migración.
 
-*Pista:* un diálogo se reconoce por la posición del signo al comienzo del párrafo; los incisos del narrador requieren revisarlos uno a uno.
+**Criterio de aceptación:** incluye archivos, ficha, identificadores, informes, lista de canales y aviso a lectores si hay enlaces que cambiarán.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Folios equivocados | Números tecleados a mano | Usar el marcador automático en la maestra |
-| Falta el final de un capítulo | Texto desbordado sin revisar | Revisar el aviso y el preflight antes de exportar |
-| Cambiar la letra no afecta a partes | Formato local sobre los estilos | Borrar las anulaciones y volver al estilo |
-| Imagen borrosa impresa | Resolución efectiva baja | Sustituir por un original mayor o reducir el tamaño |
-| Aviso de vínculo ausente | Se movió o renombró el archivo | Mantener carpeta de vínculos y volver a enlazar |
-| Filete blanco en el borde | Imagen sin llegar a la sangre | Extenderla hasta el borde de sangre |
-| EPUB desordenado | Sin orden de lectura ni mapeo de etiquetas | Anclar objetos y configurar estilos para exportar |
+| El libro no está donde esperabas | Se contó el número de canales sin comprobarlos | Lista de prioritarios y verificación uno a uno |
+| Cuota que supera los ingresos | Modelo elegido sin escenarios de venta baja | Calcular también con cero ventas |
+| No puedes reutilizar el ISBN | Era un identificador facilitado por el servicio | Usar ISBN propio cuando importe el sello |
+| Caracteres o glosario dañados | Conversión automática no revisada | Subir EPUB propio y comprobar en aplicaciones |
+| Informes que no permiten conciliar | No se revisó su detalle antes de elegir | Pedir un informe de muestra o su descripción |
+| Guía antigua que ya no aplica | Fusión o cambio de condiciones | Verificar en fuente oficial y fechar |
 
-El texto desbordado encabeza la lista por su silencio: nada se ve mal, solo falta. Junto a él, el formato local es el problema que más horas consume, porque cada anulación resiste los cambios globales y aparece de una en una. El programa puede señalar qué párrafos tienen anulaciones respecto de su estilo; úsalo antes de entregar.
+El error más serio es entregar un catálogo a un servicio del que no sabes salir. El más frecuente es elegir por una comparación ajena sin fecha. Ambos se previenen con el mismo hábito: cuadro propio, fuentes oficiales y fecha en cada casilla.
 
-El tercero es crear el documento sin especificaciones y descubrir al final que el tamaño no coincide con el de la imprenta. Cambiar el formato de un libro ya compuesto obliga a revisar cada página.
+Atención también a las ofertas que piden un pago alto por «distribución» y a cambio prometen ventas. Un agregador serio no puede prometer ventas. Si te piden mucho dinero por adelantado, exclusividad larga y derechos amplios, detente y busca consejo.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre el flujo de un procesador y el de un maquetador?**
+**1. ¿En qué se diferencia un agregador de una editorial?**
 
 <details><summary>Respuesta</summary>
 
-El procesador crea páginas a medida que escribes. El maquetador coloca contenedores sobre páginas y hace fluir el texto por los marcos que tú enlazas.
+El agregador distribuye y liquida; no suele invertir en el libro, editarlo ni promocionarlo, y recibe normalmente una autorización limitada de distribución. Una editorial adquiere derechos de explotación y asume trabajo y riesgo de publicación. La diferencia concreta está en el contrato.
 
 </details>
 
-**2. ¿Por qué se definen los estilos antes de colocar el texto largo?**
+**2. ¿Cuándo conviene una cuota fija frente a un porcentaje?**
 
 <details><summary>Respuesta</summary>
 
-Porque permite mapear los estilos del original al importar y evita aplicar formato a mano sobre cientos de párrafos.
+Cuando las ventas previsibles son lo bastante altas y estables para que el porcentaje retenido supere la cuota. Con ventas bajas o inciertas, el porcentaje evita pagar sin ingresar.
 
 </details>
 
-**3. ¿Qué significa que el preflight no muestre errores?**
+**3. ¿Por qué no basta que un libro se envíe a un proveedor de bibliotecas?**
 
 <details><summary>Respuesta</summary>
 
-Que el documento cumple las reglas del perfil usado. No garantiza que el contenido sea correcto ni que se cumplan requisitos que el perfil no incluye.
+Porque cada biblioteca decide qué adquiere según su presupuesto y política. Estar en el catálogo del proveedor hace posible la adquisición, no la produce.
 
 </details>
 
-**4. ¿Quién decide la variante de PDF/X?**
+**4. ¿Qué tres cosas debes conservar fuera del panel del agregador?**
 
 <details><summary>Respuesta</summary>
 
-La imprenta o el servicio de impresión, según su flujo de producción. Hay que preguntarlo y fecharlo.
+Archivos finales, ficha maestra con identificadores y los informes descargados; además, copia fechada de las condiciones aceptadas y la tabla de canales.
 
 </details>
 
-**5. ¿Qué es la resolución efectiva y por qué importa más que la del archivo?**
+**5. ¿Qué hace arriesgado usar dos agregadores?**
 
 <details><summary>Respuesta</summary>
 
-Es la densidad de píxeles que resulta al tamaño colocado en la página. Es la que verá la máquina de imprimir.
+Que ambos envíen el mismo título al mismo canal y generen duplicados o conflictos. Se evita asignando cada canal a una sola vía y comprobando las fichas públicas.
 
 </details>
 
-**6. ¿Qué hay que preparar para que un EPUB salga bien?**
+**6. Un servicio tiene buena cobertura pero no explica la retirada. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Orden de lectura, correspondencia entre estilos y etiquetas, imágenes ancladas con texto alternativo y exclusión de elementos propios de la página impresa.
+Preguntar por escrito. Sin una respuesta clara no puedes evaluar la dependencia, así que lo razonable es dejarlo en espera o usarlo solo para algo de bajo peso y fácil de reemplazar.
 
 </details>
 
-**7. ¿Cuándo no compensa usar esta herramienta?**
+**7. ¿Qué enseña una adquisición entre distribuidores?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el libro es de texto corrido, se publica uno de vez en cuando y una herramienta más sencilla cumple las especificaciones con menor coste y aprendizaje.
+Que las condiciones, funciones y canales pueden cambiar sin que tú lo decidas. Conviene tener respaldo, tabla de canales y una revisión posterior de cada ficha.
 
 </details>
 
@@ -336,74 +349,70 @@ Cuando el libro es de texto corrido, se publica uno de vez en cuando y una herra
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| página maestra | parent page, master page | Plantilla cuyos elementos heredan las páginas |
-| marco de texto | text frame | Contenedor por el que discurre el texto |
-| texto desbordado | overset text | Texto que no cabe en la cadena de marcos |
-| vínculo | link | Referencia a un archivo externo colocado |
-| sangre | bleed | Zona impresa fuera de la línea de corte |
-| comprobación previa | preflight | Revisión automática contra un perfil de reglas |
-| PDF/X | PDF/X | Familia de normas de PDF para intercambio gráfico |
-| resolución efectiva | effective resolution | Píxeles por pulgada al tamaño colocado |
-| IDML | InDesign Markup Language | Formato de intercambio entre versiones y programas |
+| Agregador | Aggregator | Intermediario que distribuye un libro a varios canales y liquida las ventas |
+| Canal | Channel | Tienda, proveedor o servicio donde el libro puede venderse o prestarse |
+| Cobertura | Reach | Conjunto de canales y países a los que se llega de hecho |
+| Préstamo digital | Digital lending | Acceso temporal a un libro digital mediante una biblioteca |
+| Cuota | Subscription fee | Pago periódico por usar un servicio, con independencia de las ventas |
+| Plan de salida | Exit plan | Pasos y respaldos para dejar un proveedor sin perder datos |
+| Cambio unilateral | Unilateral change | Modificación de condiciones decidida por una sola parte, con aviso |
+| Respaldo | Backup | Copia propia de archivos y datos fuera de la plataforma |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una maqueta de ocho páginas con páginas maestras y estilos, su PDF/X y el informe de preflight.
+**Artefacto:** `agregadores.md` con su cuadro comparativo.
 
-Lista de verificación:
+- [ ] Hay un objetivo y una lista de canales prioritarios.
+- [ ] Tres servicios comparados en cobertura, cobro, identificadores, pagos y salida.
+- [ ] Cada casilla con datos externos tiene fuente y fecha de verificación.
+- [ ] El coste se calcula en al menos tres escenarios, incluido cero ventas.
+- [ ] La elección explica los descartes.
+- [ ] Existe un plan de salida con respaldos concretos.
 
-- Las especificaciones están escritas, con origen y fecha.
-- Los folios y cabeceras salen de las maestras.
-- No quedan anulaciones de formato sin justificar.
-- No hay texto desbordado ni vínculos ausentes.
-- El PDF tiene el tamaño, la sangre y la variante acordados y se abrió fuera del programa.
-- El informe distingue errores resueltos, avisos aceptados con razón y comprobaciones humanas.
-- Las imágenes tienen ficha de procedencia y permiso.
-
-Rúbrica:
-
-- **Insuficiente:** la muestra se ve correcta pero está construida con formato manual o sin informe.
-- **Suficiente:** maestras, estilos y exportación correctos, con preflight interpretado.
-- **Sólido:** resiste un cambio global sin descuadres graves, documenta decisiones y señala qué no comprobó la máquina.
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Comparación copiada, sin fechas ni canales propios |
+| Suficiente | Cuadro verificado y decisión justificada |
+| Sólido | Además, escenarios numéricos, lectura de cláusulas y salida ensayada |
 
 ## Límites
 
-La clase no es un curso completo del programa ni describe menús concretos. No cubre color avanzado, imposición, encuadernación ni automatización con scripts, que se tratan en otros lugares o requieren formación específica. Las especificaciones usadas en el ejemplo son ficticias y no sirven para un encargo real.
+La clase no recomienda ninguna empresa ni reproduce sus porcentajes. Los datos sobre propiedad, canales y planes pueden haber cambiado: verificar vigencia. Los audiolibros tienen distribuidores y contratos propios que aquí solo se mencionan. Los contratos, los impuestos y los derechos sobre relatos de tradición oral o conocimientos de una comunidad dependen de la ley aplicable y de acuerdos éticos que van más allá de la ley; no es asesoría legal.
 
-Las convenciones de maquetación varían: la posición del folio, el tratamiento de las notas o el inicio de capítulo en página impar dependen de la colección y del país. Sigue el manual de estilo de la editorial cuando exista.
+En casos como el de Ana, publicar en más canales aumenta la exposición de relatos ajenos. El permiso debe cubrir expresamente la distribución comercial e internacional, y las personas deben poder entender qué significa que retirar un libro no borra las copias ya adquiridas.
 
-Un asistente de IA puede ayudarte a redactar una expresión GREP o a explicar un aviso, pero prueba el patrón sobre una copia y no subas originales sin permiso. Declara su uso.
-
-En accesibilidad, el PDF de imprenta no es un documento accesible por sí mismo; si se distribuye para lectura, necesita etiquetas y orden de lectura. En derechos, las fuentes, fotografías y plantillas tienen licencias con condiciones sobre incrustación y redistribución que hay que leer.
+Si usas inteligencia artificial para resumir contratos, no la tomes como lectura del contrato; regístralo en tu declaración de uso.
 
 ### Preguntas frecuentes
 
-**¿Tengo que maquetar en este programa si la imprenta me pide PDF/X?** No. La imprenta pide un archivo que cumpla una norma, no un programa. Otras herramientas pueden generarlo; lo que importa es verificar el resultado.
+**¿Puedo tener ventas directas en una tienda y el resto por agregador?** Sí, si excluyes esa tienda en el agregador.
 
-**¿Puedo maquetar mientras el texto aún se está corrigiendo?** Puedes preparar maestras, estilos y una muestra, como en esta clase. Componer el libro completo antes de cerrar la corrección suele duplicar trabajo, porque cada cambio de fondo desplaza páginas, obliga a rehacer ajustes y puede alterar el índice.
+**¿Un agregador mejora la visibilidad?** Por sí solo, no. Pone el libro a disposición; que lo encuentren depende de la ficha, del público y de tu trabajo de difusión.
+
+**¿Qué hago si un canal rechaza el libro?** Pide el motivo por escrito, corrígelo si procede y registra la decisión. Algunos rechazos se deben a requisitos del canal y no del agregador.
 
 ## Fuentes
 
-- Documentación oficial de Adobe InDesign. Respalda funciones, nombres de paneles y opciones de exportación. (verificada: https://helpx.adobe.com/indesign/desktop.html , https://www.adobe.com/products/indesign.html; consultada el 2026-12-25).
-- ISO 15930, intercambio de datos digitales de preimpresión mediante PDF (PDF/X). Respalda los requisitos de las variantes. (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 32000, Portable Document Format. Respalda la base del formato PDF. (oficial; ficha confirmada: https://committee.iso.org/standard/75839.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
-- W3C, EPUB 3.3. Respalda estructura y orden de lectura del libro digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
-- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
-- Jost Hochuli y Robin Kinross, Designing Books: Practice and Theory. Respalda el diseño del libro como conjunto. (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D952797496&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado).
+- Draft2Digital, comunicaciones y ayuda oficial sobre la integración de Smashwords. Qué respalda: la adquisición y el estado actual del servicio. (verificada: https://draft2digital.com/blog/draft2digital-has-acquired-smashwords/ , https://www.smashwords.com/about; consultada el 2026-12-25).
+- StreetLib, documentación y condiciones oficiales. Qué respalda: canales, formatos, cobro y salida. (verificada: https://help.streetlib.com/article/727-book-distribution , https://help.streetlib.com/article/677-earnings , https://help.streetlib.com/article/425-create-modify-delete-account; consultada el 2026-12-25).
+- PublishDrive, documentación y condiciones oficiales. Qué respalda: canales y modelos de cobro vigentes. (verificada: https://publishdrive.com/terms-and-conditions.html , https://publishdrive.com/pricing; consultada el 2026-12-25).
+- OverDrive, información para editores y bibliotecas. Qué respalda: funcionamiento del préstamo digital a través de un proveedor. (verificada: https://company.overdrive.com/publishers/; consultada el 2026-12-25; la página confirma el servicio a editores y bibliotecas, sin detallar el préstamo).
+- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: titularidad y uso de identificadores. (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
+- W3C, especificación EPUB 3 y EPUB Accessibility. Qué respalda: estructura y metadatos de accesibilidad del archivo. (oficial; verificada: https://www.w3.org/TR/epub-33/ , https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Continúa lo aprendido en Word y estilos y contrasta con Vellum y herramientas de maquetación sencillas. Se enlaza con Originales para imprenta: PDF/X y Maquetación: mancha, márgenes y retícula, de la construcción del libro, y con QA digital, que sistematiza la revisión fuera del programa.
+Retoma Draft2Digital, que mostró un agregador en detalle, y Apple Books, Kobo y Google Play Books, donde comparaste directo e intermediario. Se relaciona con Ebooks y distribución digital en Cadena de suministro, distribución y ventas, con ISBN, ASIN, sello y ediciones y con Distribución multicanal.
 
-La siguiente clase, Affinity Publisher, estudia una alternativa de maquetación con los mismos conceptos. Lo que has aprendido aquí sobre maestras, estilos, vínculos y preflight te permitirá comparar con criterios y no con impresiones.
+El siguiente paso es Plataformas de lectura por suscripción. Varios agregadores permiten incluir un libro en servicios donde el lector paga una cuota: antes de marcar esa casilla necesitas saber cómo se calcula lo que recibes.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.13](../../24/13/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.15 →](../../24/15/README.md)**
+**[← Clase 24.13](../../24/13/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.15 →](../../24/15/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

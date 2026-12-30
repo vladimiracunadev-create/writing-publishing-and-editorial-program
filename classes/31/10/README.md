@@ -1,374 +1,409 @@
 <div align="center">
 
-# 📗 Clase 31.10 — Escrituras de derecha a izquierda (RTL)
+# 📗 Clase 31.10 — Préstamo, circulación y derechos de acceso
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 10 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 10 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.09](../../31/09/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.11 →](../../31/11/README.md)**
+**[← Clase 31.09](../../31/09/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.11 →](../../31/11/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-En Tipografía multilingüe y codificación Unicode aprendiste que un carácter correcto puede verse mal por la fuente, la codificación o el idioma sin marcar. Aquí se añade un problema distinto: los caracteres están bien, la fuente los tiene y aun así la línea se lee en un orden imposible. Traes además de Localización de libros: más allá de traducir la idea de que las imágenes y la estructura del libro también se adaptan.
+En Colecciones: selección, desarrollo y expurgo decidiste qué forma parte de la colección. Ahora toca decidir cómo circula: quién puede usar cada cosa, en qué condiciones y con qué límites. Necesitas recordar la diferencia entre tener un recurso y tener derecho a hacer algo con él, que viste al hablar de licencias, y los tipos de biblioteca de la clase Tipos de bibliotecas y repositorios, porque las reglas cambian con la institución.
 
-No necesitas leer árabe ni hebreo. Sí necesitas asumir un límite: podrás construir una maqueta y detectar muchos fallos estructurales, pero **no podrás aprobar el texto**. Para eso hace falta una persona nativa o competente en la lengua.
+No se pide ningún conocimiento jurídico previo. De hecho, una de las cosas que aprenderás es a no improvisar respuestas jurídicas. El bloque de propiedad intelectual y derechos las desarrolla; aquí basta con saber dónde están las fronteras.
 
-El caso conductor es el de Irene Prado, personaje inventado, que prepara un folleto bilingüe en español y árabe para un museo. En la versión árabe, el número de teléfono aparece al revés, los paréntesis parecen cambiados de sitio, el punto final salta al principio de la línea y el folleto se abre por el lado equivocado. El texto árabe lo tradujo una profesional y es correcto. Lo que falló es la composición.
-
-Vas a producir `maqueta-rtl.md`: una maqueta de una página bilingüe con texto de derecha a izquierda (RTL) y de izquierda a derecha (LTR), con revisión de dirección y puntuación.
+El caso es inventado. La biblioteca pública de Valle Sereno presta libros en papel desde hace años y este año ha contratado una plataforma de libros electrónicos. Hugo Aravena, responsable de sala, recibe tres preguntas en una semana: una usuaria quiere renovar un libro que otra persona ha reservado; un señor pregunta por qué no puede descargar más de dos libros digitales a la vez; una profesora pide fotocopiar entero un manual agotado. Vas a producir `politica-prestamo.md`: una política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar la diferencia entre orden lógico y orden visual en un texto bidireccional.
-2. Predecir qué pasa con números, signos y fragmentos latinos dentro de una línea RTL.
-3. Indicar la dirección con marcado o con caracteres de control según el contexto.
-4. Identificar los cambios de maqueta: márgenes, listas, tablas, imágenes, encuadernación y paginación.
-5. Construir una página bilingüe y una batería de pruebas de dirección y puntuación.
-6. Preparar la revisión por una persona competente en la lengua.
-7. Reconocer lo que una maqueta propia no puede garantizar.
+1. Describir el ciclo de circulación y los datos mínimos que necesita.
+2. Definir tipos de usuario, plazos, renovaciones, reservas y sanciones con criterios justificables.
+3. Explicar en qué se diferencia el préstamo físico del acceso digital bajo licencia.
+4. Identificar quién y qué manda sobre un uso concreto: ley, licencia o política interna.
+5. Proteger la privacidad de la persona usuaria en la circulación.
+6. Reconocer cuándo una petición requiere asesoría jurídica o permiso del titular.
 
 ## Por qué importa
 
-Un libro mal orientado es desconcertante para sus lectores: números y direcciones erróneas, frases que se leen en orden invertido, un objeto que se hojea al contrario. En textos informativos puede provocar errores graves, como un teléfono invertido o una dosis mal presentada. Y muchos equipos descubren estos fallos tarde, porque quienes maquetan no leen la lengua y el archivo «parece» bien.
+El préstamo es el servicio más visible y el que más roces produce. Una regla mal pensada deja libros inactivos en casa de alguien mientras otra persona espera; una sanción desproporcionada expulsa a quien menos puede pagarla; una condición digital no explicada se vive como un capricho.
 
-Además, millones de personas leen en escrituras de derecha a izquierda. Tratar su composición como un detalle de última hora es una forma de excluirlas.
+Para quien publica, las condiciones de préstamo digital determinan si sus libros llegan a las bibliotecas y cómo. Para autoras y autores, el préstamo puede tener implicaciones económicas según el país. Y para todos, lo que se anota al prestar es un dato sensible: qué lee una persona.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Orden lógico y visual | El algoritmo reordena por tramos | Explica fallos que parecen aleatorios |
-| Dirección base | Marca el sentido del párrafo | Decide dónde quedan signos y alineación |
-| Aislamiento | Separa fragmentos de dirección contraria | Evita que un fragmento desordene a sus vecinos |
-| Maqueta espejada | Márgenes, orden y lomo invertidos | El libro se comporta como espera su lector |
-| Revisión nativa | Juicio sobre forma y sentido | Detecta lo que el código no ve |
+| Circulación | Registra préstamo, devolución y reserva | Permite compartir lo escaso |
+| Plazos | Tiempo por material y usuario | Equilibran uso y disponibilidad |
+| Licencia | Condiciones de un recurso digital | Fija qué puede hacerse |
+| Excepciones legales | Usos permitidos sin licencia | Varían según el país |
+| Privacidad | Datos mínimos y retención corta | Protege la libertad de lectura |
+| Accesibilidad | Formatos y apoyos | Evita excluir |
 
 ## La idea, paso a paso
 
-### Escrituras de derecha a izquierda
+### Qué es la circulación
 
-El árabe y el hebreo se escriben de derecha a izquierda. El árabe se usa además, con letras adicionales, en otras lenguas como el persa y el urdu. El hebreo se usa para el hebreo y para lenguas como el yidis. Hay más escrituras RTL, pero estas son las más frecuentes en proyectos editoriales.
+La **circulación** es el conjunto de procesos que registran el movimiento de los materiales: préstamo, devolución, renovación, reserva y, cuando procede, envío entre sedes o bibliotecas. Su objetivo es repartir un recurso limitado entre muchas personas de modo justo y saber dónde está.
 
-La escritura **árabe** es cursiva: las letras de una palabra se unen y cambian de forma según estén al principio, en medio, al final o aisladas. La computadora guarda la letra base; el motor de texto elige la forma. Si el programa no hace ese trabajo, las letras aparecen sueltas y en orden inverso, un síntoma inconfundible. El **hebreo** no une las letras, aunque algunas tienen una forma distinta al final de la palabra y puede llevar puntos vocálicos que exigen buen posicionamiento de marcas.
+![Ciclo de cinco pasos: identificar usuario y ejemplar, registrar el préstamo, seguir el plazo, recibir la devolución y reponer o reservar](../../../assets/diagramas/clases/31-10-1.svg)
 
-Las vocales breves en árabe y hebreo se escriben a menudo sin marcar en textos corrientes. Cuando se marcan, como en libros infantiles, poesía o textos religiosos, la fuente debe colocar las marcas con precisión y conviene dejar más interlínea.
+El ciclo muestra que un préstamo no termina al entregarse. Sostiene que la reserva y la devolución forman parte del mismo proceso y que un fallo en el registro de devolución deja al catálogo mintiendo. Deja de valer para la consulta en sala, que no implica salida, y para los recursos digitales con acceso continuo.
 
-### Orden lógico y orden visual
+### Los datos mínimos
 
-La idea que resuelve la mayoría de las confusiones: el texto se **guarda en orden lógico**, es decir, en el orden en que se lee y se pronuncia, no en el orden en que se ve. La primera letra de una palabra árabe es la primera del archivo y aparece a la derecha.
+Para prestar hace falta saber quién, qué, cuándo y hasta cuándo. No hace falta saber por qué. El principio de minimización aconseja no registrar lo que no se necesita y borrar el historial individual cuando deje de ser necesario, respetando la ley de protección de datos aplicable. El código de ética de la IFLA para quienes trabajan en bibliotecas incluye la privacidad entre sus principios.
 
-Cuando en una misma línea se mezclan escrituras, el **algoritmo bidireccional de Unicode** (documento conocido como UAX #9) determina el **orden visual**. No es necesario que conozcas sus reglas en detalle. Sí que entiendas que trabaja por tramos, según las propiedades de dirección de cada carácter y la **dirección base** del párrafo.
+Los avisos también cuidan la privacidad: un mensaje que dice «ya puede recoger su libro» es mejor que uno que anuncia el título a quien comparta el teléfono.
 
-![Secuencia de cuatro etapas: texto guardado en orden de lectura, tipo de dirección de cada carácter, algoritmo que reordena y línea mostrada](../../../assets/diagramas/clases/31-10-1.svg)
+### Tipos de usuario y plazos
 
-La cadena muestra los cuatro pasos entre lo guardado y lo mostrado. La conclusión es que si la línea se ve desordenada, el texto guardado puede estar perfectamente, y que el remedio suele estar en la dirección indicada, no en reescribir las letras. Deja de valer cuando alguien ha escrito el texto «al revés» a mano para que se vea bien en un programa que no soporta RTL: entonces el archivo está corrupto y hay que reescribirlo.
+Una política distingue usuarios cuando hay razones: público general, menores, investigadores, personal docente, personas con dificultades de movilidad, instituciones. Para cada tipo fija cuántos ejemplares, por cuánto tiempo y cuántas renovaciones.
 
-**Contraejemplo.** Invertir una cadena árabe carácter por carácter para que un programa antiguo la muestre «bien» rompe la búsqueda, la copia, la accesibilidad y la corrección. El síntoma desaparece en la pantalla y el problema queda dentro del libro.
+El plazo depende también del material. Las novedades muy demandadas pueden tener plazos más cortos; las obras de referencia, no salir; los materiales frágiles, solo consulta. Un plazo de catorce días para libros y menor para películas es habitual en muchos sitios, pero no es una norma: cada biblioteca decide según su colección y su demanda.
 
-### Caracteres fuertes, débiles y neutros
+**Ejemplo.** Hugo propone: tres semanas para narrativa, dos para novedades, siete días para audiovisuales, renovable una vez si nadie ha reservado. Lo justifica con la frecuencia de reservas.
 
-Los caracteres tienen propiedades de dirección. Las letras árabes, hebreas o latinas son **fuertes**: tienen dirección propia. Las cifras son **débiles**: siguen reglas particulares, y los números se leen habitualmente de izquierda a derecha incluso dentro de una frase árabe o hebrea. Los espacios, la mayoría de la puntuación y algunos símbolos son **neutros**: toman la dirección del contexto.
+### Renovaciones y reservas
 
-De aquí nacen los fallos típicos. Un punto final en una frase árabe compuesta con dirección base LTR puede quedar en el lado equivocado. Un número de teléfono con guiones puede mostrarse con los grupos en otro orden. Un nombre de producto latino seguido de paréntesis puede «saltar» de posición. No son caprichos: el algoritmo aplica reglas a neutros que no tienen dirección propia.
+La renovación favorece a quien tiene el libro; la reserva, a quien lo espera. Cuando chocan, gana la reserva, porque es la razón para limitar los plazos. Una regla clara evita discusiones en el mostrador: «no se renueva si hay reserva».
 
-Las **cifras** tienen además formas. En muchos países árabes se usan cifras árabe-índicas (٠ a ٩); en otros, como buena parte del Magreb, las cifras europeas. La elección es editorial y depende del público; no la asumas.
+La reserva necesita también límites: cuántas simultáneas, cuánto tiempo se guarda el ejemplar avisado, qué pasa si nadie lo recoge.
 
-### La puntuación y los signos
+### Sanciones y recordatorios
 
-La escritura árabe tiene signos propios: la coma ، el punto y coma ؛ y el signo de interrogación ؟. Deben ser los caracteres árabes y no los latinos girados a mano. En hebreo se usa en general la puntuación latina, con particularidades propias para abreviaturas y para citar.
+Las multas por retraso son discutidas. Pueden incentivar la devolución, y también alejar a quien no puede pagar y que ahora evita volver aunque tenga el libro. Muchas bibliotecas usan alternativas: suspensión temporal de préstamos, avisos previos, renovación automática si no hay reserva o perdón periódico de deudas. La decisión es local y puede depender de normas presupuestarias: hay que verificarlas.
 
-Los **paréntesis, corchetes y ángulos** son signos pareados que el algoritmo y la fuente reflejan según la dirección. Por eso, si se ven al revés, probablemente la dirección base o el aislamiento están mal; no los sustituyas por el signo opuesto, porque en otro dispositivo se verán mal.
+La pregunta de diseño es qué se quiere conseguir. Si es que el material vuelva, los recordatorios antes del vencimiento suelen ser más útiles que la sanción posterior.
 
-### La dirección base y el marcado
+### Materiales que no se prestan
 
-La **dirección base** es la dirección general de un párrafo o bloque. Determina la alineación y el comportamiento de los neutros. En documentos HTML y en EPUB se indica con el atributo dir («rtl» o «ltr») y se acompaña del atributo de idioma. En programas de maquetación hay controles equivalentes de dirección de párrafo y de documento, cuyos nombres varían.
+Algunas obras se consultan en sala: únicas, frágiles, de referencia, locales. La política explica por qué y ofrece alternativas, como una reproducción cuando la ley y el estado del objeto lo permiten, o un horario de consulta.
 
-Para un **fragmento** de dirección contraria dentro de un párrafo, como un título en español dentro de una frase árabe, conviene **aislarlo**: decirle al algoritmo que ese trozo se ordena por dentro y no altera a sus vecinos. En HTML se usa un elemento con su propio dir, o el elemento bdi, pensado para textos cuya dirección no se conoce de antemano, como un nombre introducido por un usuario.
+### El préstamo digital es otra cosa
 
-![Comparación entre indicar la dirección con marcado del documento y usar caracteres de control invisibles en texto plano](../../../assets/diagramas/clases/31-10-3.svg)
+Con un libro en papel, la biblioteca compra un ejemplar y lo presta. Con un libro electrónico, a menudo no adquiere un ejemplar, sino una **licencia** de acceso con condiciones: número de usos simultáneos, total de préstamos antes de renovar, duración del contrato, plataforma obligatoria, límite de descargas, dispositivos compatibles.
 
-La comparación opone el marcado a los caracteres de control. La recomendación del W3C es usar marcado siempre que se pueda, sobre todo para bloques, y recurrir a controles cuando no hay marcado, por ejemplo en texto plano o en un atributo. La comparación deja de valer si el programa de destino no admite los controles: entonces hay que probar, no confiar.
+![Comparación entre prestar un ejemplar en papel y dar acceso a un libro electrónico según licencia o ley](../../../assets/diagramas/clases/31-10-2.svg)
 
-### Controles invisibles
+La comparación explica por qué la pregunta del señor tiene sentido: el sistema puede limitar préstamos a la vez porque la licencia lo establece o porque la biblioteca lo decidió. Sostiene que las reglas digitales pueden depender de un contrato más que del criterio local. Deja de valer en los recursos sin restricciones, como obras en dominio público o con licencias abiertas, donde el límite no viene del titular.
 
-Cuando necesites caracteres de control, los que tanto Unicode como el W3C recomiendan para fragmentos incrustados son los de **aislamiento**: U+2067 (aislamiento de derecha a izquierda), U+2066 (de izquierda a derecha), U+2068 (según la primera letra fuerte) y U+2069, que cierra cualquiera de ellos. Los antiguos controles de **incrustación** (como U+202A o U+202B) actúan con demasiada fuerza sobre el entorno. Existen además las marcas U+200E y U+200F, que aportan una dirección puntual, por ejemplo después de un signo neutro, y que rara vez se necesitan si los fragmentos están bien aislados.
+Los modelos de licencia varían y cambian: uno por usuario, uso medido por préstamos, acceso durante un tiempo, paquetes de títulos. Las condiciones comerciales hay que verificarlas en el contrato vigente.
 
-Son invisibles: si no los ves, puedes borrarlos sin querer o dejar uno sin cerrar. Activa la vista de caracteres ocultos y documenta dónde los pusiste. Comprueba que el formato de destino los conserve.
+Las protecciones técnicas, como los sistemas de gestión de derechos digitales, pueden impedir que ciertas personas lean con su tecnología. Antes de contratar, conviene probar con lector de pantalla.
 
-### Cómo diagnosticar una línea desordenada
+### Lo que manda sobre un uso
 
-Cuando una línea se ve mal, no empieces por editar el texto. Primero confirma que los caracteres guardados son los correctos: copia la línea a un editor que muestre el texto en orden lógico o revisa sus puntos de código, como hiciste en la clase de Unicode. Si el orden guardado es correcto, el problema está en la dirección o en el aislamiento. Segundo, mira la dirección base del párrafo: un párrafo árabe o hebreo declarado como LTR explica la mayoría de los signos fuera de sitio. Tercero, localiza el fragmento de dirección contraria y aíslalo. Cuarto, vuelve a exportar y compara en el destino.
+![Cuatro capas anidadas que condicionan lo que puede hacerse con un material: ley, licencia, política de la biblioteca y caso concreto](../../../assets/diagramas/clases/31-10-3.svg)
 
-Cambia una sola cosa cada vez. Si aplicas a la vez una fuente nueva, un control invisible y otra alineación, no sabrás cuál resolvió el fallo ni cuál creó el siguiente. Anota lo que probaste: la próxima línea parecida se resolverá en minutos.
+Las capas muestran el orden en que conviene preguntar. Sostienen que la política interna no puede autorizar lo que la ley o la licencia prohíben, y que puede ser más estricta por razones propias. Deja de valer como fórmula automática: hay situaciones donde la relación entre ley y contrato es discutida y depende del país; por ejemplo, si un contrato puede anular una excepción legal no tiene una respuesta universal.
 
-### La maqueta se refleja
+### Copias, excepciones y derechos
 
-Un libro RTL no es un libro LTR con letras distintas. Muchos elementos se reflejan:
+Muchas legislaciones permiten a las bibliotecas realizar ciertas copias, por ejemplo para conservación o para investigación privada, dentro de límites. Otras cosas requieren permiso del titular. La fotocopia íntegra de un manual agotado no se deduce de que sea útil ni de que no se venda. La respuesta correcta es informar de lo que la norma local permite, derivar al asesoramiento que corresponda y explorar alternativas: préstamo entre bibliotecas, una edición accesible, contacto con el titular o una copia parcial si la ley lo ampara.
 
-![Cuatro capas desde el carácter hasta el objeto físico que cambian al maquetar un libro de derecha a izquierda](../../../assets/diagramas/clases/31-10-2.svg)
+Esta clase no es asesoría legal.
 
-Las capas van de la letra al objeto físico. La conclusión es que corregir solo la dirección del párrafo deja el libro incompleto. Deja de valer como regla mecánica: no todo se refleja, como verás enseguida.
+### Acceso para personas con dificultad para leer impreso
 
-El **lomo** queda a la derecha y el libro se abre de izquierda a derecha: la primera página está donde un lector de español vería la última. Márgenes interiores y exteriores se intercambian; los números de página y los encabezados cambian de lado; las columnas se leen de derecha a izquierda; las listas llevan sus viñetas a la derecha; las tablas ordenan sus columnas al revés; las sangrías pasan al otro lado.
+El Tratado de Marrakech, adoptado en 2013 en el marco de la Organización Mundial de la Propiedad Intelectual, facilita que entidades autorizadas produzcan y distribuyan copias en formatos accesibles para personas ciegas o con otras dificultades para acceder al texto impreso, incluso a través de fronteras. Su aplicación depende de que el país lo haya ratificado y de su legislación. Si atiendes a personas con estas necesidades, averigua qué entidades autorizadas existen y qué procedimiento siguen.
 
-En EPUB, la dirección de avance de páginas se declara en el paquete (el atributo page-progression-direction con valor «rtl»), y los lectores pueden tratarlo de forma distinta: pruébalo en varios.
+### Préstamo entre bibliotecas
 
-### Lo que no se refleja
+El **préstamo interbibliotecario** permite obtener de otra institución lo que no tienes. Se rige por acuerdos, puede tener costes y suele enviar un ejemplar o una copia cuando la ley lo permite. Los tiempos deben comunicarse con franqueza.
 
-No todo se voltea. Una fotografía de personas no se espeja, porque cambiaría la escena y quizá el texto visible en ella. Los relojes, los logotipos, las partituras, las notaciones científicas y muchos números mantienen su orientación. Los íconos que representan dirección, como una flecha de «siguiente», suelen reflejarse; los que representan objetos reales, no necesariamente. Un mapa nunca se refleja: la geografía no cambia de lado.
+### Renumeración de derechos por préstamo
 
-La regla práctica: pregunta si la imagen representa el **orden de lectura** o representa el **mundo**. Lo primero se adapta; lo segundo se respeta. Pide criterio a la persona de la cultura de destino y al titular de las imágenes.
+En algunos países existe una remuneración a autores y otros titulares por el préstamo público. En la Unión Europea, una directiva sobre alquiler y préstamo regula el derecho y permite excepciones y remuneración, y cada Estado lo aplica a su manera. No generalices: consulta la norma del país y las entidades de gestión.
 
-### Libros bilingües
+### El préstamo digital en los tribunales
 
-Una página con dos direcciones pide decisiones: ¿columnas paralelas, texto enfrentado o páginas alternas?, ¿qué lengua queda a la derecha?, ¿por dónde se abre el libro? Si el libro es principalmente en español con un apéndice en árabe, se abre como un libro LTR y el apéndice puede tener su propia dirección dentro de la página. Si es bilingüe a partes iguales, algunas ediciones se abren por ambos lados, cada lengua desde su portada. Cada opción afecta a la paginación y al índice.
+Se discute cómo encaja la copia digital en el préstamo. El Tribunal de Justicia de la Unión Europea, en 2016 en el asunto C-174/15, consideró que el préstamo de una copia electrónica bajo un modelo de una copia y un usuario puede quedar comprendido, en determinadas condiciones, en la excepción de préstamo público. En Estados Unidos, un caso sobre préstamos digitales de una biblioteca en línea se resolvió en 2024 en contra de la entidad que prestaba copias escaneadas. Las decisiones dependen de la ley de cada lugar: no extrapoles.
 
-Las dos escrituras no tienen la misma altura, peso ni densidad. Ajusta el cuerpo y el interlineado de cada una hasta que el color de la página se vea equilibrado, y no fuerces un mismo número. El texto árabe puede ocupar más o menos espacio que el español según el contenido.
+### Las obras abiertas y las de dominio público
 
-### Justificación y partición
+No todo lo digital viene con restricciones. Una obra en dominio público puede usarse sin permiso del titular, aunque conviene distinguir la obra de la edición concreta, que puede tener aportaciones nuevas, como una traducción o un prólogo, protegidas por separado. Una obra publicada con una licencia abierta permite ciertos usos en las condiciones que la licencia declare, que varían: unas exigen atribución, otras impiden usos comerciales o la modificación. Antes de ofrecerla, lee la licencia concreta y anótala en el registro. Para la persona usuaria, una etiqueta que diga qué puede hacer, como copiar, imprimir o compartir, vale más que una sigla sin explicación.
 
-La justificación en árabe no funciona como en español: no se suelen partir palabras con guiones, y la línea se puede ajustar con el espacio entre palabras o alargando ciertas uniones (**kashida**), según las convenciones y las capacidades de la fuente y del programa. Un programa preparado para LTR puede estirar el texto de forma que moleste. Revisa líneas justificadas con alguien que lea la lengua.
+### Cómo se escribe una regla
 
-### Números, fechas, porcentajes y monedas
+Una regla útil responde: qué se puede, cuánto, quién, qué pasa si no se cumple y cómo se pide una excepción. Usa lenguaje claro y publica las condiciones donde se ven: en el carné, en la web, en la pantalla de préstamo.
 
-Los datos numéricos concentran los problemas porque mezclan caracteres de distinto comportamiento. Un porcentaje, un precio con símbolo de moneda, un rango como «10–18», una temperatura con su signo o una dirección con número y letra pueden mostrarse de formas inesperadas si no se piensa en la dirección. Dos preguntas ordenan las decisiones. La primera es editorial: ¿qué formato esperan los lectores de este país?, ¿qué cifras usan, dónde va el símbolo de moneda, cómo se escriben las fechas y qué calendario aparece? La segunda es técnica: ¿se muestra así en el archivo exportado?
+### Calcular la disponibilidad
 
-Las fechas merecen especial cuidado. En varios países de habla árabe conviven el calendario gregoriano y el islámico en ciertos contextos; en el ámbito hebreo aparece también el calendario hebreo. No conviertas fechas por tu cuenta: es una decisión del encargo y del especialista. Cuando un dato sea importante, como una cita o un plazo, pide que lo compruebe la persona revisora en la página ya compuesta.
+Los plazos no son una cuestión de gusto: determinan cuánto espera la siguiente persona. Con un razonamiento sencillo puedes anticiparlo. Supón, con cifras inventadas, que una novela tiene dos ejemplares y ocho reservas. Si cada préstamo dura veintiún días y la gente apura el plazo, la octava persona esperará cerca de doce semanas, porque cada ejemplar atiende a cuatro personas por turno de tres semanas. Si el plazo se reduce a catorce días para las novedades con reserva, la espera baja a ocho semanas. Si se compra un tercer ejemplar, baja aún más.
 
-Los rangos tienen una trampa añadida. «10–18» puede leerse en una línea RTL como si empezara por el dieciocho si se fragmenta. Aislar el rango completo como fragmento LTR, o redactar «de las 10 a las 18» en la lengua de destino, son salidas distintas; la primera es técnica, la segunda, de redacción, y ambas deben aprobarse.
+El cálculo no decide por ti, pero muestra el precio de cada opción. Comprar cuesta dinero y espacio; acortar plazos cuesta comodidad a quien lee despacio; no hacer nada cuesta paciencia a quien espera. Una política honesta dice qué precio elige y a quién afecta.
 
-### Listas, tablas y gráficos
+En el préstamo digital la aritmética es parecida, con la particularidad de que la devolución es automática y puntual, y de que la licencia puede limitar el número total de préstamos. Entonces cada préstamo consume parte de un recurso finito, y la pregunta pasa a ser cuántos préstamos quedan antes de tener que renovar.
 
-En una tabla RTL, la primera columna está a la derecha. Si el programa no refleja la tabla y solo alinea el texto a la derecha, el orden de las columnas queda como en el original y el lector lee primero lo último. Comprueba siempre la tabla completa, no una celda. Los gráficos con ejes plantean otra pregunta: ¿el eje horizontal representa tiempo que avanza en el sentido de lectura? En muchos contextos RTL el tiempo se dibuja de derecha a izquierda; en otros se conserva el sentido habitual de los gráficos científicos. No hay regla universal, así que decide con la revisora y aplica el mismo criterio en todo el libro.
+### Devoluciones, daños y pérdidas
 
-Las listas numeradas colocan el número a la derecha del texto, con el punto o paréntesis en la posición que corresponda. Los pasos de una instrucción, si van acompañados de ilustraciones, deben ordenar las imágenes en el mismo sentido que se leen los pasos. Una secuencia de cuatro dibujos colocada de izquierda a derecha en una página RTL invita a seguirlos al revés, y en una instrucción eso puede causar un error.
+Al recibir un material se revisa su estado. Un daño se anota con descripción y fecha para no discutir después quién lo causó. Las páginas sueltas o la cubierta rota se reparan antes de que empeoren; el moho se aísla y no vuelve a la estantería junto a los demás.
 
-### Fuentes para árabe y hebreo
+Cuando algo se pierde, la política dice qué se pide: sustituirlo por el mismo título, abonar un importe o hacer otra cosa. Conviene prever situaciones de vulnerabilidad, como un incendio, una mudanza forzosa o una enfermedad, con un criterio de exención que no dependa de la confianza de quien atiende. Y conviene revisar el catálogo: un ejemplar perdido debe figurar como tal, no como disponible.
 
-Elige fuentes diseñadas para la escritura, no una latina que incluya unas pocas letras como añadido. Comprueba la calidad de las uniones y de las formas finales, el posicionamiento de las vocales y otros signos, y la legibilidad en cuerpo pequeño. Las escrituras árabes tienen estilos caligráficos diversos; un estilo decorativo puede ser adecuado en un título y muy cansado en un texto largo. La preferencia de estilo varía entre regiones y públicos, así que no la decidas solo por estética.
+### La entrada de las normas en el mostrador
 
-Revisa la licencia igual que con cualquier fuente, en particular la incrustación en PDF y EPUB. Y verifica que la fuente elegida cubre las letras que usa la lengua concreta: el persa y el urdu añaden letras que el árabe no tiene, y una fuente que sirve para uno puede fallar con otro.
+Las reglas se viven en una conversación. Una regla bien explicada suele aceptarse; la misma regla citada como un artículo parece arbitraria. Entrena respuestas que expliquen el motivo en una frase y que ofrezcan una alternativa: «No podemos renovarlo porque hay alguien esperando; si quieres, te lo reservamos para cuando vuelva».
 
-### Orden alfabético e índices
+Quien atiende necesita también margen y saber hasta dónde llega. Sin margen, el servicio se vuelve rígido; con margen sin criterio, se vuelve desigual: el que se atreve a pedir obtiene lo que otros no. La solución es escribir en qué casos se puede hacer una excepción y registrarla.
 
-El índice de una obra en árabe o hebreo se ordena según el alfabeto de la lengua, no según el latino. Las reglas sobre artículos y prefijos, como el artículo árabe, varían según la convención; no las improvises. Si el libro incluye un índice de nombres propios en ambas lenguas, decide si habrá dos índices o uno con equivalencias, y quién fija la transliteración, asunto que verás en Idiomas con alfabetos no latinos. Los números de página del índice dependen de la maqueta RTL y deben rehacerse al final.
+### Los usuarios que no pueden venir
 
-### Probar por etapas
+No todos los usuarios pueden ir a la biblioteca. Personas mayores, con movilidad reducida o que cuidan a alguien pueden necesitar préstamo a domicilio, por correo o por medio de otra persona autorizada. Estos servicios exigen reglas específicas: quién recoge, cómo se protege la privacidad de los títulos y qué pasa si el material no se devuelve a tiempo.
 
-No dejes la prueba para el final. Antes de traducir todo el libro, haz una muestra con un capítulo que contenga los casos difíciles: diálogos, listas, una tabla, cifras, nombres latinos, una cita en otra lengua y una imagen con texto. Con esa muestra eliges programa, fuente y criterios, y los dejas por escrito. Luego, con el texto completo, revisa primero la estructura (dirección base, márgenes, paginación), después los fragmentos mezclados y al final los detalles de forma. Cada vez que se exporte de nuevo, repite la batería: un cambio en la versión del programa o en el formato puede alterar lo que antes estaba bien.
+Lo mismo ocurre con centros sin biblioteca propia, como una residencia o una escuela pequeña, que pueden tener un préstamo colectivo a nombre de una persona responsable. La regla debe aclarar de quién es la responsabilidad y cómo se distribuye dentro.
 
-### La cubierta y el lomo
+### Recursos en sala y recursos en línea
 
-La cubierta de un libro RTL no es una cubierta LTR con el título traducido. Si el libro se abre desde el otro lado, la portada está donde un libro en español tendría la contracubierta, y el orden en que se ven los elementos en la pantalla de una tienda también puede cambiar. El título del lomo sigue la convención de la lengua para escribirse de arriba abajo o al revés, algo que conviene confirmar con la imprenta y con la persona revisora en lugar de copiar la costumbre propia. Pide a la imprenta una prueba física del conjunto de cubierta antes de la tirada: es el único momento en que se ve el libro como objeto, con su pliegue, su lomo y su orden reales.
+No todo lo digital se presta. Una base de datos contratada puede consultarse sin límite de tiempo desde los equipos de la biblioteca, o desde casa con identificación, según la licencia. Un recurso abierto se consulta sin condiciones del titular y se señala en el catálogo. Un libro digitalizado por la propia biblioteca se rige por los derechos de la obra: si está protegida, la biblioteca no puede ofrecerlo en línea solo porque tiene el papel.
 
-### Comillas, abreviaturas y otros detalles
+Distinguir estas tres situaciones en la pantalla evita decepciones: «disponible en línea para todos», «disponible con carné», «consulta solo en sala». Las etiquetas vagas, como «digital», no informan.
 
-Cada lengua tiene sus convenciones para citar, abreviar y marcar énfasis, y no coinciden con las del español. En árabe conviven comillas angulares y otras formas según el país y la editorial; en hebreo se usan signos específicos, el geresh y el gershayim, para abreviaturas y siglas, que no son lo mismo que la comilla simple o doble latina, aunque se parezcan. Sustituirlos por el apóstrofo común es un error que un lector nativo ve de inmediato.
+### Medir el préstamo
 
-El énfasis también cambia. La cursiva no forma parte natural de la tradición árabe ni de la hebrea, y aplicar una inclinación artificial a letras que no la tienen produce resultados extraños. Lo habitual es usar peso, color, tamaño u otros recursos según la convención editorial. Lo mismo ocurre con las mayúsculas, que estas escrituras no tienen: un título en mayúsculas del original necesita otro modo de jerarquizar, y debe decidirse en la hoja de estilo, no improvisarse en cada página.
+Las estadísticas de circulación ayudan a ajustar plazos y compras. Las útiles son las agregadas: préstamos por material, tiempo medio de espera, proporción de renovaciones, reservas que nadie recoge. No hace falta saber qué leyó cada persona para saber qué sección está tensionada.
 
-Los espacios alrededor de la puntuación siguen reglas propias. Comprueba en las pruebas que no queden signos sueltos al comienzo de una línea y que las abreviaturas no se partan.
+Un indicador que conviene observar es el número de reservas que expiran sin recogerse. Si es alto, quizá el aviso llega mal, el plazo de recogida es corto o la gente ya no quiere el libro cuando llega. Cada hipótesis sugiere un cambio distinto.
 
-### Libros electrónicos y ajustes del lector
+### Contratos digitales: qué leer
 
-En un libro digital, el lector puede cambiar tamaño de letra, márgenes, fuente e incluso, en algunos dispositivos, la alineación. Eso significa que la composición debe resistir cambios: no uses saltos de línea forzados para alinear fragmentos, no simules columnas con espacios y no dependas de que una línea quede en un ancho concreto. Declara la dirección en el marcado y deja que el motor reordene.
+Cuando la biblioteca negocia o renueva una licencia, hay preguntas que evitan sorpresas. ¿Qué pasa al terminar: se pierde el acceso o queda una copia? ¿Cuántos usos simultáneos o préstamos incluye? ¿Se puede usar en préstamo entre bibliotecas? ¿Qué datos de los usuarios recoge la plataforma y con qué fin? ¿Funciona con los dispositivos y ayudas técnicas de la comunidad? ¿Cómo y con qué aviso cambian las condiciones? ¿Qué ley y qué tribunales rigen el contrato?
 
-Algunas aplicaciones de lectura gestionan mejor que otras el texto bidireccional y la paginación RTL. La compatibilidad cambia con las versiones, así que anota qué probaste, en qué aplicación y en qué fecha, y no prometas un comportamiento que no hayas visto.
-
-### Cómo pedir la revisión y qué hacer con la respuesta
-
-Una revisión útil empieza con un archivo compuesto y exportado, no con un documento de texto. Explica qué quieres comprobar: forma de las letras, saltos de línea, puntuación, cifras, orden de elementos y lectura de fragmentos en otra lengua. Pide que señale el problema sobre la página y, si puede, que describa el efecto, por ejemplo «aquí se lee como si el horario terminara antes de empezar». Con esa descripción puedes buscar la causa.
-
-Cuando lleguen las observaciones, separa las que son de composición, que corriges tú, de las que son de texto, que vuelven a la traductora, y de las que son de estilo o convención, que decide la editorial. Vuelve a exportar y pide verificación de lo corregido: un ajuste de dirección puede mover otra cosa que ya estaba bien.
-
-### Herramientas y sus límites
-
-No todos los programas de maquetación admiten escrituras RTL; algunos necesitan una configuración o una edición regional concreta. Comprueba la documentación vigente antes de comprometer el proyecto y haz una prueba con texto real. Prueba también la exportación a PDF y EPUB y la búsqueda dentro del archivo final.
-
-### La revisión nativa
-
-La maqueta correcta en sentido técnico puede tener errores de forma que solo verá quien lee: letras que no unen como deberían, marcas mal puestas, un número con formato inusual, saltos de línea torpes, una convención editorial de otra región. La revisión debe hacerse sobre las pruebas maquetadas y exportadas, con preguntas concretas. Anota quién revisó, qué dijo y qué se corrigió.
+Quien no puede negociar, porque acepta unas condiciones estándar, al menos debe saber qué aceptó. Guarda una copia de la versión vigente con su fecha, porque las condiciones en línea cambian sin que nadie avise a la estantería.
 
 ## Ejemplo guiado
 
-### Caso 1: una página bilingüe del museo
+### Caso 1: las tres preguntas de Hugo
 
-Texto español inventado: «Horario: de 10 a 18 h. Reservas: (+34) 900 000 000. Sala «Ríos».»
+Todo es ficticio.
 
-La traducción al árabe la entrega una profesional; aquí solo trabajamos la composición y no reproducimos el texto árabe. Representamos la frase árabe por partes entre corchetes: [etiqueta árabe de horario] 10–18; [etiqueta de reservas] (+34) 900 000 000; [etiqueta de sala] «Ríos».
+**Renovación con reserva.** La regla dice que no se renueva si hay reserva. Hugo lo explica: otra persona espera. Ofrece reservar de nuevo o avisar cuando vuelva. No hace excepción porque sería injusta con quien espera.
 
-**Paso 1, síntomas.** En la primera versión, el teléfono muestra los grupos en otro orden, el paréntesis inicial queda al final y el punto final salta a la derecha.
+**Dos libros digitales a la vez.** Hugo revisa el contrato de la plataforma: el límite de dos es una decisión de la biblioteca para repartir licencias, que son por usuario simultáneo. Lo explica y anota que revisará el límite si hay licencias libres sin usar. Si hubiera sido una condición del contrato, lo habría dicho así.
 
-**Paso 2, causas.** El párrafo árabe tenía dirección base LTR y el número, con signos neutros, se dividió en tramos.
+**Fotocopia del manual agotado.** No decide sin base. Consulta la norma aplicable a la biblioteca y lo que permite la licencia o el ejemplar; informa a la profesora que la copia íntegra no puede presumirse autorizada, le ofrece pedirlo por préstamo entre bibliotecas, buscar una edición disponible o escribir a la editorial para pedir permiso. Registra la consulta como asunto a resolver con asesoría.
 
-**Paso 3, correcciones.** Se declara el párrafo como RTL con idioma «ar». El número de teléfono se envuelve como fragmento LTR aislado. El nombre «Ríos», en español, se aísla también con su propio idioma.
+**Antes:** respuestas improvisadas. **Después:** tres respuestas con fundamento, una regla que se revisará y una duda jurídica derivada.
 
-```html
-<p lang="ar" dir="rtl">
-  [etiqueta árabe] <bdi dir="ltr">(+34) 900 000 000</bdi> —
-  <span lang="es" dir="ltr">Ríos</span>
-</p>
-```
+### Caso 2: borrador de política
 
-El código es un esquema con marcadores: en tu maqueta sustituye los corchetes por el texto aprobado. **Paso 4, verificación.** Se exporta, se abre en dos lectores y se envía a la traductora. Ella señala que las cifras del horario, en su país de destino, suelen ir en la forma árabe-índica; el museo decide mantener las europeas para coincidir con la señalética, y lo registra.
+Un extracto inventado:
 
-**Antes y después.** Antes, un teléfono inservible. Después, número intacto, paréntesis en su sitio y una decisión de cifras documentada.
+«Las personas adultas pueden tener hasta seis materiales en préstamo. Plazo: veintiún días para libros, siete para audiovisuales y catorce para novedades. Una renovación si no hay reserva. Los libros electrónicos: dos a la vez durante catorce días; se devuelven solos. Los retrasos no generan multa; tras tres avisos se suspende el préstamo hasta la devolución. El historial individual se borra a los noventa días de la devolución, salvo que la persona pida conservarlo».
 
-### Caso 2: la encuadernación
+Hugo prueba el texto con dos compañeros. Uno pregunta qué pasa si alguien pierde un libro: no estaba. Añade reposición, pago o sustitución y exenciones.
 
-El folleto ficticio se imprime grapado. El equipo coloca la portada árabe donde estaría la portada española. Al hojear, el lector árabe encuentra las páginas en orden inverso. Solución: decidir si es una pieza con dos portadas, una por lengua, cada una con su dirección, y pedir a la imprenta una maqueta física para comprobar antes de tirar. Una maqueta plegada con números de página escritos a mano cuesta minutos y evita el desastre.
+### Caso 3: el libro que se agota
 
-### Caso 3: una tabla de horarios
+Cambia la situación. La plataforma avisa de que a una novela muy pedida le quedan cuatro préstamos antes de que la licencia caduque, y hay once reservas. Hugo tiene que decidir. Las opciones son comprar otra licencia, avisar a las siete personas que quedarán fuera y ofrecer el ejemplar en papel, o repartir las cuatro con un criterio de orden de reserva.
 
-El mismo folleto ficticio incluye una tabla con tres columnas: día, horario y sala. En la primera maqueta, la versión árabe conserva el orden de columnas del español y solo alinea el texto a la derecha. Una persona que lea de derecha a izquierda encuentra primero la sala, luego el horario y al final el día, y la tabla parece invertida.
+Lo que no puede hacer es dejar la cola creciendo sin aviso. Consulta el precio de renovar y el presupuesto, comprueba que la biblioteca tiene ejemplares en papel, y decide comprar la licencia porque el uso lo justifica, anotando cuánto costó cada préstamo efectivo para la próxima negociación. A las personas que esperan les manda un mensaje sin mencionar títulos en el asunto.
 
-La corrección es declarar la dirección de la tabla completa, no solo de cada celda. En HTML, poner dir en el elemento de la tabla hace que las columnas se ordenen desde la derecha. Después se revisa cada celda con horarios como «10–18», aislando el rango como fragmento LTR si se fragmenta. Por último, se comprueba en el PDF exportado, porque algunas conversiones pierden la dirección de la tabla aunque el texto quede bien. La revisora confirma el orden y señala que prefiere los nombres de los días sin abreviar. Se registra la decisión en la hoja de localización.
+Este caso muestra algo que en papel no ocurre: la colección digital puede desaparecer aunque nadie la haya retirado. Por eso la política digital debe incluir un seguimiento de caducidades con suficiente anticipación.
+
+### Caso 4: el menor y el título para adultos
+
+Un adolescente quiere llevarse una novela clasificada en la sección de adultos. La política de Valle Sereno no tiene restricción de préstamo por edad, pero distingue salas. Un voluntario quiere negarse. Hugo explica que la regla no lo impide y que negar por criterio propio sería arbitrario. Si la institución quiere restricciones, debe decidirlas, escribirlas y publicar su razón, respetando la ley aplicable sobre menores. Mientras no exista la norma, presta, y propone que el tema se discuta con criterios y no en el mostrador.
 
 ## Práctica
 
-### Taller: maqueta bilingüe
+### Taller: redactar y probar una política
 
-**Materiales.** Un editor de texto o un archivo HTML, un navegador o un programa de maquetación que admita RTL, y un fragmento en árabe o hebreo obtenido de una fuente fiable o proporcionado por alguien que la lea. No escribas la lengua por tu cuenta ni uses traducción automática sin revisión declarada.
+**Materiales.** Una política de préstamo publicada como referencia; datos inventados o propios sobre demanda; hoja de texto. Tiempo: 100 minutos.
 
-**Tiempo.** Unas tres horas.
+1. **Usuarios y materiales (15 min).** Tabla de tipos de usuario y materiales.
+2. **Plazos y límites (20 min).** Propón y justifica cada número.
+3. **Reservas, renovaciones y retrasos (15 min).** Regla y alternativa a la multa.
+4. **Digital (20 min).** Lee las condiciones de un recurso o inventa un contrato señalado como ficticio. Anota usos simultáneos, plazo, dispositivos y accesibilidad.
+5. **Privacidad (10 min).** Qué se guarda, cuánto y quién lo ve.
+6. **Prueba (20 min).** Resuelve cinco casos difíciles escritos por otra persona.
 
-1. **Plan (20 min).** Decide disposición: columnas, enfrentado o alterno; lengua principal; lado del lomo.
-2. **Texto (20 min).** Reúne párrafos, un número de teléfono, una fecha, un precio, un nombre latino y una lista.
-3. **Composición (50 min).** Declara idioma y dirección; aísla los fragmentos contrarios.
-4. **Batería (30 min).** Prueba punto final, paréntesis, comillas, cifras, porcentaje y una dirección web.
-5. **Imágenes (20 min).** Clasifica cada una: refleja orden de lectura o refleja el mundo.
-6. **Exportación (20 min).** PDF y, si puedes, EPUB; copia un párrafo y compara.
-7. **Revisión (20 min).** Prepara preguntas para una persona competente y registra su respuesta si la obtienes.
+**Entregables.** `politica-prestamo.md` y `casos.md` con las respuestas y los huecos detectados.
 
-**Entregables.** `maqueta-rtl.md` con el plan, el código o capturas, la tabla de pruebas y lo que queda sin verificar.
+**Límite.** No copies cláusulas reales de contratos confidenciales y no presentes la política como asesoría jurídica.
 
 ## Ejercicios
 
-### 1. Lógico o visual
+### 0. Calcula la espera
 
-Explica con un ejemplo qué se guarda y qué se ve en una línea con un nombre latino dentro de una frase hebrea.
+Con tres ejemplares, doce reservas y plazo de catorce días, estima cuándo recibirá el libro la duodécima persona y propone dos cambios.
 
-**Criterio de aceptación:** distingues orden de archivo y de pantalla. **Pista:** el nombre latino se lee de izquierda a derecha dentro de la línea.
+**Criterio de aceptación:** muestra el razonamiento y el coste de cada cambio. **Pista:** reparte las reservas entre los ejemplares. **Solución comentada:** cuatro turnos de dos semanas por ejemplar, unas ocho semanas si todos apuran el plazo; acortar plazo o sumar ejemplares reduce la espera, con costes distintos.
 
-### 2. Predice el fallo
+### 1. Plazo justificado
 
-Un párrafo árabe con dirección base LTR termina en un punto. ¿Dónde aparecerá probablemente?
+Elige un material muy demandado y propone su plazo con un argumento.
 
-**Criterio:** propones la causa y la corrección. **Solución comentada:** el punto es neutro; la solución es declarar RTL en el párrafo, no mover el punto.
+**Criterio:** menciona demanda y número de ejemplares. **Pista:** si hay cinco reservas, un mes es mucho.
 
-### 3. Refleja o no
+### 2. Reserva frente a renovación
 
-Clasifica: flecha «siguiente», foto de una calle, reloj, mapa, icono de libro abierto.
+Resuelve un conflicto y redacta la frase que dirías.
 
-**Criterio:** cada uno con razón. **Pista:** orden de lectura frente a mundo.
+**Criterio:** regla y alternativa, sin culpar.
 
-### 4. Aislamiento
+### 3. Lee una licencia
 
-Aísla con marcado un nombre de usuario de dirección desconocida dentro de una frase.
+En una licencia ficticia con «uso por una persona a la vez, 40 préstamos, dos años», calcula cuándo se agota y qué pasa.
 
-**Criterio:** usas un elemento que no altere a sus vecinos. **Pista:** bdi.
+**Criterio:** identifica que puede agotarse por número o por fecha, lo que ocurra antes según el texto. **Solución comentada:** si el contrato dice «lo primero que ocurra», con cuarenta préstamos en un año se termina antes del plazo; si no lo dice, hay que preguntar.
 
-### 5. Maqueta física
+### 4. Privacidad
 
-Dobla hojas y numera para simular una pieza RTL y compara con una LTR.
+Escribe un aviso de reserva y una regla de borrado.
 
-**Criterio:** dibujas dónde queda el lomo y la primera página. **Pista:** hazlo con una portada escrita a mano.
+**Criterio:** el aviso no revela el título a terceros.
 
-### 6. Preguntas a la revisora
+### 5. ¿Quién manda?
 
-Redacta cinco preguntas concretas para quien revise.
+Clasifica tres restricciones en ley, licencia o política.
 
-**Criterio:** cada una se responde mirando la prueba. **Pista:** cifras, marcas, saltos, signos y convenciones.
+**Criterio:** justifica cada una y señala qué no sabes.
+
+### 6. Acceso alternativo
+
+Una persona no puede usar la plataforma. Diseña dos caminos.
+
+**Criterio:** incluye una vía de accesibilidad y una de préstamo tradicional, sin prometer lo que no existe.
+
+### Acceso, coste y equidad
+
+Una política de préstamo reparte algo más que libros: reparte oportunidades. Si el préstamo digital exige un teléfono reciente, una cuenta de correo y conexión en casa, quien carece de ellos queda fuera aunque la plataforma sea gratuita. Si las reservas solo se hacen en línea, las personas sin acceso no reservan y esperan más sin saberlo. Si la biblioteca solo abre en horario de oficina, el buzón de devoluciones y el préstamo en otras sedes se vuelven necesarios.
+
+Revisa cada regla preguntando a quién perjudica sin querer. Haz la lista de barreras, que puede incluir lengua, discapacidad, horario, distancia, coste y desconfianza hacia las instituciones, y busca un camino alternativo para cada una. No todas se podrán resolver, pero nombrarlas evita creer que un servicio es universal porque nadie reclama. Quien no pudo entrar no suele presentar una queja.
+
+### Lo que se comunica al prestar
+
+Cada préstamo es una ocasión para informar sin saturar: la fecha de devolución, cómo renovar, a quién acudir y qué pasa si algo se complica. Un recibo con esos cuatro datos evita la mayoría de las consultas posteriores. Para los recursos digitales, añade cómo se abre el libro en el dispositivo de la persona, qué hacer si no abre y si la devolución es automática.
+
+La forma de decirlo importa tanto como el contenido. Frases cortas, sin abreviaturas internas y con la opción de leerlas en voz alta o en letra grande hacen que la norma llegue a quien la necesita. Si la biblioteca atiende a personas que hablan otras lenguas, traduce al menos las reglas principales y pide que alguien las revise.
+
+### Cuando dos reglas chocan
+
+A veces una misma situación cae bajo dos reglas que dicen cosas distintas, por ejemplo la que permite renovar a investigadores dos veces y la que impide renovar cuando hay reserva. La política debe decir cuál gana. Un criterio habitual es que las reglas de reparto, como la reserva, se imponen a los privilegios por categoría, porque protegen a otra persona concreta. Si tu institución decide lo contrario, escríbelo y explica por qué.
+
+Prueba cada combinación antes de que ocurra en el mostrador. Una tabla pequeña, con los tipos de usuario en filas y las situaciones en columnas, muestra enseguida las casillas vacías y las contradicciones.
+
+### Autenticación sin vigilancia
+
+Para dar acceso a recursos con licencia, la biblioteca suele tener que comprobar que quien entra pertenece a su comunidad. Esa comprobación puede hacerse de varias maneras, con un número de carné, una cuenta institucional o un servicio intermediario. Cuanto más datos pide, más riesgos añade: datos que pueden filtrarse, cruzarse o usarse para otros fines.
+
+El principio es que la plataforma reciba lo imprescindible para saber que hay derecho de acceso, y no la identidad completa ni el historial. Antes de contratar, pregunta qué se envía y qué se guarda, y si el proveedor puede saber qué lee cada persona. Si la respuesta no es clara, pídela por escrito. Y ofrece a quien no quiera identificarse en línea la alternativa que exista, como consultar desde un equipo de la sala.
+
+### Qué revisar cada año
+
+La política de préstamo envejece como todo lo demás. Una revisión anual mira las reservas sin atender, las quejas recurrentes, las exenciones concedidas y los cambios en las licencias y la ley. Si una excepción se repite muchas veces, quizá la regla está mal y la excepción debería ser la norma. Si una regla nunca se aplica, pregunta si hace falta.
+
+Deja por escrito qué cambió y por qué, con la fecha. Quien atiende el mostrador necesita saber cuál es la versión vigente, y quien usa la biblioteca también. Publica los cambios con antelación y en lenguaje claro, especialmente cuando reducen un derecho que antes existía.
+
+### La transición a lo digital no sustituye el mostrador
+
+Con la llegada de una plataforma, es tentador pensar que el mostrador tendrá menos trabajo. En realidad cambia: aparecen contraseñas olvidadas, dispositivos que no abren el archivo, dudas sobre por qué un libro «no está» y sobre los plazos automáticos. Prever esa ayuda, con instrucciones impresas y alguien que sepa acompañar, evita que la plataforma quede sin usar por personas que sí querrían leer en ella. Anota las preguntas que más se repiten durante los primeros meses, porque te dirán qué instrucciones faltan, qué pasos sobran y qué límites de la plataforma conviene comunicar antes de que alguien se tope con ellos.
+
+### Probar la política con quien la va a sufrir
+
+Antes de aprobarla, muestra el texto a una persona de cada tipo de usuario y pídele que explique con sus palabras qué puede hacer y qué no. Donde se equivoque, el texto está mal escrito, aunque para ti sea claro. Pregunta también qué le preocupa: suelen salir situaciones que el equipo no imaginó, como el préstamo para un curso entero, el libro que se necesita en vacaciones o el miedo a una deuda antigua.
+
+Recoge las respuestas sin prometer que todo cambiará, y anota qué decidiste sobre cada una. Esa tabla será útil la próxima vez que alguien proponga revisar las normas, porque recordará por qué quedaron como están y qué se descartó con motivo. Si algo quedó sin decidir, anótalo como pendiente con una persona responsable y una fecha, para que no se convierta en costumbre improvisada.
+
+### Lo que queda escrito para la próxima persona
+
+Junto a la política, deja una hoja breve para quien atiende: las tres excepciones más frecuentes y cómo se resuelven, a quién se deriva una duda jurídica y dónde está la copia vigente de cada licencia. No sustituye la política; la hace usable en el minuto en que alguien pregunta. Sin esa hoja, las respuestas dependen de la memoria y cambian con el turno, que es justo lo que la política intentaba evitar. Revísala cada vez que cambie una regla o un contrato, y pon en ella la fecha de la última revisión.
+
+En el préstamo entre varias sedes añade cómo se pide un traslado, cuánto suele tardar y quién avisa cuando llega, porque es la pregunta que más se hace y la que más fácil queda sin respuesta cuando cambia el turno.
+
+### Un recordatorio final sobre el tono
+
+La norma más justa se percibe injusta si se comunica con desconfianza. Escribe los avisos como se hablaría a un vecino al que se quiere volver a ver: informa del hecho, ofrece la solución y deja la puerta abierta. «Tienes un libro con fecha vencida; puedes devolverlo en cualquier sede o pedir más tiempo si nadie lo espera» consigue más que una advertencia en mayúsculas. Revisa también las pantallas y carteles con esa mirada, porque son la voz de la biblioteca cuando nadie está detrás del mostrador para suavizarla. Un tono respetuoso no debilita la regla; hace más probable que se cumpla y que la persona vuelva, que es lo que toda política de circulación busca en último término: que el material circule entre más manos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Letras árabes sueltas y al revés | El programa no admite la escritura | Cambiar de herramienta o configurar RTL |
-| Signos en el lado equivocado | Dirección base errónea | Declarar dir en el párrafo |
-| Teléfono o fecha reordenados | Neutros divididos en tramos | Aislar el fragmento |
-| Paréntesis «al revés» | Sustituidos a mano | Usar el signo lógico y la dirección correcta |
-| Libro que se abre al revés | No se reflejó la paginación | Declarar avance RTL y probar maqueta física |
-| Imagen espejada con texto | Reflejo automático | Clasificar imágenes antes de reflejar |
+| Reglas sin razón | Se copian de otra biblioteca | Ajustar a demanda y comunidad |
+| Sanciones que expulsan | Se prioriza el castigo | Recordatorios y alternativas |
+| Tratar digital como papel | Se ignora la licencia | Leer condiciones vigentes |
+| Afirmar derechos sin base | Se quiere dar respuesta | Derivar e informar límites |
+| Guardar historial indefinido | Se guarda por si acaso | Minimizar y borrar |
+| Avisos con títulos | Comodidad | Mensajes discretos |
+| No probar accesibilidad | Se confía en el proveedor | Probar antes de contratar |
 
-El sexto aparece cuando se aplica una opción de reflejo a todo el documento de una vez. Voltear en bloque ahorra minutos y deja textos ilegibles dentro de las imágenes, así que conviene revisar cada ilustración antes de aceptarlo.
-
-El primero revela que no se probó antes de elegir herramienta, y suele descubrirse cuando ya hay calendario comprometido. El cuarto es insidioso: parece arreglado en el equipo de quien maqueta y falla en el del lector.
+El más grave suele ser guardar más datos de lectura de los necesarios, porque el daño aparece tarde y no se revierte. El que más frecuente genera conflicto es la regla sin explicación: la misma regla, explicada con su motivo, se acepta mucho mejor.
 
 ## Autoevaluación
 
-Contesta imaginando que no lees la lengua: qué comportamiento observarías en la pantalla, qué probarías para aislar la causa y a quién preguntarías lo que no puedes juzgar. Esa distinción entre lo comprobable por ti y lo que necesita a otra persona es el centro de la clase.
-
-**1. ¿Qué es el orden lógico?**
+**1. ¿Qué datos necesita un préstamo?**
 
 <details><summary>Respuesta</summary>
 
-El orden en que se guardan los caracteres, igual al de lectura, independiente de cómo se muestran en la línea.
+Quién, qué ejemplar, cuándo y hasta cuándo; no el motivo de la lectura.
 
 </details>
 
-**2. ¿Por qué un número puede quedar mal en una frase árabe?**
+**2. ¿Por qué gana la reserva sobre la renovación?**
 
 <details><summary>Respuesta</summary>
 
-Las cifras son débiles y los signos neutros se ordenan según el contexto; sin aislamiento, un número con signos puede fragmentarse.
+Porque el plazo existe para que otros puedan usar el material, y quien reserva es una de esas personas.
 
 </details>
 
-**3. ¿Qué preferir: marcado o controles?**
+**3. ¿Puede una biblioteca fijar un límite digital?**
 
 <details><summary>Respuesta</summary>
 
-Marcado donde exista, sobre todo para bloques; controles solo donde no haya marcado, y preferiblemente los de aislamiento.
+Sí, dentro de la licencia, por razones de reparto; hay que distinguirlo del límite contractual y explicarlo.
 
 </details>
 
-**4. ¿Qué no se refleja?**
+**4. ¿Puedes autorizar copiar un libro agotado?**
 
 <details><summary>Respuesta</summary>
 
-Fotografías, mapas, logotipos, relojes, notaciones y todo lo que representa el mundo y no el orden de lectura.
+No por el solo hecho de estar agotado; depende de la ley aplicable y de los derechos. Se ofrecen alternativas y se deriva.
 
 </details>
 
-**5. ¿Dónde queda el lomo de un libro RTL?**
+**5. ¿Qué es el Tratado de Marrakech, en una frase?**
 
 <details><summary>Respuesta</summary>
 
-A la derecha; se abre de izquierda a derecha respecto de la costumbre LTR.
+Un tratado de 2013 que facilita copias en formatos accesibles para personas con dificultad para acceder al texto impreso, según su aplicación nacional.
 
 </details>
 
-**6. ¿Por qué no invertir caracteres a mano?**
+**6. ¿Qué riesgo tiene una multa?**
 
 <details><summary>Respuesta</summary>
 
-Corrompe el archivo: rompe búsqueda, copia, accesibilidad y corrección.
+Que la persona deje de usar la biblioteca y no devuelva el material; las alternativas pueden conseguir el mismo fin.
 
 </details>
 
-**7. ¿Qué no puedes garantizar sin revisión nativa?**
+**7. ¿Qué probar antes de contratar una plataforma?**
 
 <details><summary>Respuesta</summary>
 
-La corrección de la lengua, las formas y las convenciones; la maqueta solo comprueba comportamiento técnico.
+Accesibilidad con lector de pantalla, dispositivos compatibles, datos que recoge y condiciones de uso y renovación.
 
 </details>
 
-**8. ¿Cómo se declara la dirección en HTML?**
+**8. ¿Cómo redactar una excepción?**
 
 <details><summary>Respuesta</summary>
 
-Con el atributo dir, acompañado del atributo de idioma.
+Con quién la concede, en qué casos y cómo se registra, para que no dependa del humor de cada día.
 
 </details>
 
@@ -376,78 +411,68 @@ Con el atributo dir, acompañado del atributo de idioma.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| RTL | right-to-left | Escritura de derecha a izquierda. |
-| Bidireccional | bidirectional (bidi) | Texto con tramos de ambas direcciones. |
-| Orden lógico | logical order | Orden de almacenamiento y lectura. |
-| Dirección base | base direction | Dirección general de un párrafo o bloque. |
-| Aislamiento | isolation | Separación de un fragmento para que no afecte a sus vecinos. |
-| Carácter neutro | neutral character | Sin dirección propia; la toma del contexto. |
-| Cifras árabe-índicas | Arabic-Indic digits | Formas de dígitos usadas en muchos países árabes. |
-| Kashida | kashida | Alargamiento de una unión para justificar en árabe. |
-| Avance de página | page progression | Sentido en que se pasan las páginas. |
+| Circulación | circulation | Registro del movimiento de materiales. |
+| Préstamo | loan | Entrega temporal de un material. |
+| Renovación | renewal | Ampliación del plazo. |
+| Reserva | hold | Petición para recibir un material cuando vuelva. |
+| Licencia | licence | Permiso de uso con condiciones. |
+| Uso simultáneo | concurrent use | Número de accesos permitidos a la vez. |
+| Préstamo interbibliotecario | interlibrary loan | Obtención desde otra institución. |
+| DRM | digital rights management | Controles técnicos sobre el uso de un recurso digital. |
+| Excepción | exception | Uso permitido por ley sin licencia, con límites. |
+| Minimización de datos | data minimisation | Recoger solo lo necesario. |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es una maqueta de una página bilingüe con texto RTL y LTR, con revisión de dirección y puntuación.
+El artefacto es `politica-prestamo.md`: una política de préstamo con tipos de usuario, plazos y condiciones para material físico y digital.
 
 Lista de verificación:
 
-- Idioma y dirección declarados en cada bloque.
-- Fragmentos contrarios aislados.
-- Batería de signos, cifras, teléfono, fecha y paréntesis probada.
-- Disposición y paginación justificadas.
-- Imágenes clasificadas antes de reflejar.
-- Se declara qué revisó una persona competente y qué no.
+- Tipos de usuario y materiales con plazos justificados.
+- Renovación, reserva, retraso y pérdida regulados.
+- Condiciones digitales distinguidas de las físicas.
+- Privacidad y borrado de historial definidos.
+- Accesibilidad y alternativas.
+- Casos difíciles resueltos y dudas jurídicas marcadas.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Dirección | Invertido o improvisado | Marcado correcto | Probado en varios destinos |
-| Maqueta | Solo cambia el texto | Márgenes, listas y lomo | Maqueta física y pruebas de imagen |
-| Revisión | No se declara | Preguntas preparadas | Revisión nativa registrada |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Plazos sin razón y sin distinguir lo digital. |
+| Suficiente | Reglas claras para físico y digital con privacidad. |
+| Sólido | Además prueba casos, explica quién manda sobre cada uso y prevé exclusiones. |
 
 ## Límites
 
-La clase no enseña árabe ni hebreo ni sus normas ortotipográficas completas, ni el detalle del algoritmo bidireccional. Los comportamientos de programas y lectores cambian con las versiones; comprueba la documentación vigente. **No sustituye la revisión de una persona nativa.**
+Las normas sobre préstamo, copias, privacidad y remuneración dependen del país y cambian; nada aquí es asesoría legal. Las condiciones de las plataformas son comerciales: verificar vigencia. Las referencias a sentencias resumen un punto muy concreto y no sustituyen la lectura de las resoluciones.
 
-Las convenciones de cifras, puntuación y justificación varían entre países y editoriales. Sobre inteligencia artificial: no aceptes texto árabe o hebreo generado sin revisión, porque puede parecer correcto y no serlo, y declara su uso. Sobre derechos: las imágenes que se reflejen o modifiquen requieren permiso. Sobre accesibilidad: declarar idioma y dirección es lo que permite a los lectores de pantalla pronunciar bien. Sobre ética: trata estas lenguas con el mismo cuidado que la tuya.
+### ¿Qué pasa si un usuario pide ayuda para saltar una protección?
 
-### ¿Si solo hay una cita en árabe, necesito todo esto?
+No se ayuda a eludir controles técnicos ni a copiar sin derecho. Se ofrece la vía legítima: formato accesible, préstamo alternativo o petición al titular.
 
-Necesitas idioma, dirección y aislamiento del fragmento, además de una fuente con cobertura y una revisión de la cita.
-
-### ¿Debo traducir el folleto entero antes de probar la maqueta?
-
-No. Basta una muestra con los casos difíciles: un párrafo mezclado, un número de teléfono, una lista, una tabla y una imagen. Con ella se eligen herramienta, fuente y disposición, y se descubren los problemas cuando cambiar todavía es barato. Pide a la traductora esa muestra primero y acuerda que se le paga o se incluye en el encargo, para no convertirla en trabajo gratuito.
-
-### ¿Quién decide si las cifras van en forma árabe-índica?
-
-La editorial, con el consejo de la persona competente y considerando el público. No es una decisión que deba tomar el programa de maquetación por defecto ni quien no conoce la costumbre del país de destino. Anótala en la hoja de estilo para que se aplique igual en todo el libro y en la próxima reimpresión.
-
-### ¿Por qué el archivo se ve bien en mi programa y mal en el lector?
-
-Cada programa aplica el algoritmo y la fuente a su manera. Prueba en destino.
+Sobre uso de IA, no introduzcas datos de préstamos en herramientas externas. Sobre ética, trata por igual a quien se retrasa por descuido y a quien no pudo, con la misma regla y excepciones justificables.
 
 ## Fuentes
 
-- Consorcio Unicode, *Unicode Standard Annex #9, Unicode Bidirectional Algorithm* (versión 18.0.0, revisión 52). Qué respalda: el orden visual y la preferencia por aislamientos. https://www.unicode.org/reports/tr9/ (oficial, consultada el 2026-12-26).
-- W3C, *Arabic and Persian Layout Requirements* (alreq), nota de grupo en borrador de 2 de octubre de 2025. Qué respalda: requisitos de composición en escritura árabe. https://www.w3.org/TR/alreq/ (oficial, consultada el 2026-12-26).
-- W3C, «How to use Unicode controls for bidi text», artículo de internacionalización. Qué respalda: preferir marcado y aislamientos. https://www.w3.org/International/questions/qa-bidi-controls (oficial, consultada el 2026-12-26).
-- Consorcio Unicode, *The Unicode Standard*, versión 18.0. Qué respalda: la codificación de los caracteres de estas escrituras (sugerida, no consultada en esta versión).
-- W3C, especificación EPUB vigente. Qué respalda: la declaración del avance de página (sugerida, no consultada en esta versión).
+- IFLA, *Code of Ethics for Librarians and other Information Workers* (2012). Qué respalda: privacidad y acceso. (sugerida, no consultada en esta versión)
+- OMPI, *Tratado de Marrakech* (2013). Qué respalda: copias accesibles. (oficial; adopción en 2013 comprobada en fuentes de OMPI e IFLA el 2026-12-26)
+- Directiva 2006/115/CE sobre derechos de alquiler y préstamo. Qué respalda: el derecho de préstamo y sus excepciones en la Unión Europea. (sugerida, no consultada en esta versión)
+- Tribunal de Justicia de la Unión Europea, asunto C-174/15, sentencia de 2016. Qué respalda: el préstamo digital de una copia por usuario en ciertas condiciones. (sugerida, no consultada en esta versión)
+- Tribunal de Apelaciones del Segundo Circuito de Estados Unidos, Hachette contra Internet Archive (2024). Qué respalda: la decisión sobre préstamo de copias escaneadas. (sugerida, no consultada en esta versión)
+- IFLA, principios sobre préstamo electrónico en bibliotecas. Qué respalda: la posición del sector sobre licencias. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Se apoya en Tipografía multilingüe y codificación Unicode y en Localización de libros: más allá de traducir. Las convenciones de otras escrituras siguen en Escrituras CJK y en Idiomas con alfabetos no latinos. La accesibilidad de estos archivos se relaciona con Digital publishing, EPUB y accesibilidad.
+Las licencias se retoman en Bibliotecas y editoriales: compras y licencias, los derechos en el bloque de propiedad intelectual y la privacidad en Ética bibliotecaria: censura y libre acceso. El acceso a materiales especiales conecta con Preservación física: conservación y restauración.
 
-El siguiente paso es Escrituras CJK. Allí la dificultad no es la dirección habitual sino el número de caracteres, los saltos de línea sin espacios y la posibilidad de escribir en vertical.
+La siguiente clase, Bibliotecas digitales y repositorios, amplía la circulación a colecciones que nacen o se convierten en digitales, donde la pregunta ya no es quién tiene el ejemplar, sino qué se puede abrir, quién lo cuida y con qué derechos.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.09](../../31/09/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.11 →](../../31/11/README.md)**
+**[← Clase 31.09](../../31/09/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.11 →](../../31/11/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

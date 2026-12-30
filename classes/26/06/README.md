@@ -1,396 +1,336 @@
 <div align="center">
 
-# 📗 Clase 26.06 — Imágenes, fuentes y multimedia en EPUB
+# 📗 Clase 26.06 — Retícula, mancha y márgenes
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 6 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 6 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.05](../../26/05/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.07 →](../../26/07/README.md)**
+**[← Clase 26.05](../../26/05/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.07 →](../../26/07/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-Sabes abrir un EPUB y declarar recursos en el manifiesto, como viste en EPUB: estructura y paquete, y escribir un estilo que no desborde imágenes, según CSS para ebooks y compatibilidad en lectores. De la parte 24 traes la experiencia de preparar imágenes en Photoshop, GIMP y tratamiento de imagen y de dibujar vectores en Illustrator, Inkscape y vectores. Aquí juntas todo eso para decidir qué entra en el libro, con qué peso, con qué permiso y con qué alternativa.
+Vienes de afinar la letra y el blanco que hay dentro del texto. En Legibilidad y lectura continua aprendiste a contar caracteres por línea; en Espaciado: interletra, interlínea, justificación, a fijar un interlineado y a reconocer una columna demasiado estrecha. Ahora decides dónde se coloca ese bloque de texto sobre el papel y cuánto aire lo rodea.
 
-El caso es inventado. Marina Ortiz prepara *Cuaderno de aves de la laguna*, una guía ilustrada de la autora ficticia Elena Soto. El EPUB de prueba pesa demasiado, tarda en abrir en un aparato modesto y las fotografías son enormes, algunas tomadas directamente del teléfono. El libro además usa una tipografía que alguien «encontró» en una computadora y una grabación del canto de un ave que nadie sabe de quién es.
+Solo necesitas saber sumar, restar y medir con una regla. Los cálculos de esta clase son sencillos; lo delicado es recordar que una página de libro no es una hoja suelta. Vive frente a otra, se dobla en un lomo, la sujetan unas manos y la corta una guillotina que no es exacta al décimo de milímetro.
 
-Vas a producir un EPUB con imágenes optimizadas, una fuente incrustada con su licencia y una ficha de pesos `ficha-recursos.md` donde consten origen, derechos, tamaño antes y después y alternativa de cada recurso.
+El caso conductor es el de Fermín Llanquileo, personaje inventado, que edita un libro de relatos de 200 páginas. Su primera maqueta tiene márgenes iguales en los cuatro lados, copiados del procesador de texto. Cuando recibe una prueba encuadernada, descubre que para leer el final de cada línea de las páginas pares y el comienzo de las impares hay que forzar el libro hasta que cruje.
+
+La evidencia de la clase es una **plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto**.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Elegir un formato de imagen según su contenido y justificarlo.
-2. Reducir dimensiones y peso sin perder lo que la imagen debe comunicar.
-3. Declarar correctamente imágenes, fuentes y audio o vídeo en el paquete.
-4. Comprobar si una fuente puede incrustarse y documentar la licencia.
-5. Acompañar cada recurso multimedia con una alternativa textual o temporal.
-6. Registrar en una ficha el origen, los derechos y el peso de cada recurso.
+1. Nombrar las partes de la página doble: formato, mancha, márgenes, lomo, corte, cabeza y pie.
+2. Calcular el ancho y el alto de la mancha a partir del formato y los márgenes.
+3. Ajustar la altura de la mancha a un número entero de líneas.
+4. Decidir el margen interior teniendo en cuenta el número de páginas y la encuadernación.
+5. Construir una retícula de una o varias columnas y explicar para qué sirve.
+6. Comparar esquemas de márgenes por su efecto en lectura, apariencia y extensión.
+7. Comprobar una plantilla con una maqueta física antes de entregarla.
 
 ## Por qué importa
 
-Un libro que pesa mucho se descarga mal, ocupa memoria y puede atascar un aparato de lectura sencillo. Además, algunas tiendas cobran o limitan según el tamaño del archivo, de acuerdo con sus condiciones vigentes. Optimizar no es un capricho: es respetar a quien lee con una conexión lenta o un aparato antiguo.
+Los márgenes parecen espacio desperdiciado y son, a la vista del presupuesto, lo primero que se quiere recortar. Sin embargo cumplen trabajos concretos. Dejan sitio para los pulgares, para que el texto no se hunda en el lomo, para que un corte algo desviado no se coma una letra y para que el ojo encuentre dónde empieza y dónde acaba cada línea.
 
-Los recursos también traen riesgos que el texto no tiene. Una fotografía, una tipografía o una grabación suelen tener titular, y usarlos sin permiso es un problema que no se arregla con una buena maquetación. Una editorial responsable sabe de dónde viene cada pieza.
-
-Y hay un problema de acceso: cuanto más dice un libro con imágenes y sonidos, más personas quedan fuera si no hay alternativas. Un canto de ave que se ofrece solo como audio no existe para quien no oye, y un mapa sin descripción no existe para quien no ve.
+La retícula, por su parte, ahorra miles de decisiones pequeñas. Si las imágenes, los títulos y las notas se colocan sobre las mismas líneas, el libro se ve ordenado y quien maqueta no tiene que inventar cada página.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Formato de imagen | Cada uno comprime de manera distinta | El mismo dibujo puede pesar diez veces más |
-| Dimensiones | Píxeles que no se verán pesan igual | Descargas lentas sin ganancia |
-| Fuentes incrustadas | Archivo de tipografía dentro del libro | Exige licencia y puede ser sustituida |
-| Audio y vídeo | Recursos con tiempo que el lector controla | Necesitan subtítulos o transcripción |
-| Derechos | Cada recurso tiene titular y condiciones | Publicar sin permiso tiene consecuencias |
+| Mancha | Resulta del formato menos los márgenes | Define medida, líneas y número de páginas |
+| Margen de lomo | Parte queda curvada y oculta | Sin reserva, el texto se esconde |
+| Márgenes exteriores | Dan agarre y tolerancia de corte | Protegen lectura y acabado |
+| Retícula | Líneas invisibles que repiten posiciones | Da coherencia y rapidez |
+| Ritmo vertical | Altura en múltiplos del interlineado | Alinea páginas enfrentadas |
 
 ## La idea, paso a paso
 
-### Todo recurso es un archivo declarado
+### La unidad es la doble página
 
-En un EPUB, una imagen no está «dentro» del capítulo: es un archivo aparte, guardado en una carpeta y mencionado desde el documento. Cada archivo se declara en el manifiesto con su tipo de medio. El capítulo lo llama con una etiqueta:
+Cuando abres un libro ves dos páginas a la vez. La izquierda lleva número par y la derecha impar, en los libros que se leen de izquierda a derecha. Se llaman a menudo **verso** y **recto**. Diseñar una página aislada es un error, porque en el libro abierto los dos márgenes interiores se suman en el centro.
 
-```xml
-<figure>
-  <img src="../imagenes/garza-gris.jpg"
-       alt="Garza de perfil, plumaje gris y cuello en forma de S."/>
-  <figcaption>Figura 4. La garza gris de la laguna.</figcaption>
-</figure>
-```
+Cada página tiene cuatro márgenes. El de **cabeza** es el superior; el de **pie**, el inferior; el de **lomo** o interior es el que da al doblez, y el de **corte** o exterior, el que da al borde por donde se pasa la hoja. En las páginas enfrentadas, interior y exterior se reflejan como en un espejo. Por eso los programas permiten definir «páginas enfrentadas» y hablar de margen interior y exterior en lugar de izquierdo y derecho.
 
-Tres cosas trabajan juntas. El archivo da la imagen. El texto alternativo, en `alt`, la describe para quien no la ve. El pie, en `figcaption`, aporta lo que todos deben leer. No son intercambiables: repetir el pie en el texto alternativo hace que se escuche dos veces.
+La **mancha**, también llamada caja, es el rectángulo que ocupa el texto. Folios y cornisas suelen quedar fuera de ella, en los márgenes. Esta convención varía: algunas editoriales los incluyen al hablar de caja. Cuando des una medida, di qué incluye.
 
-La especificación fija un conjunto de **tipos de medios básicos** que los programas deben manejar. Entre las imágenes están GIF, JPEG, PNG, SVG y WebP en la versión 3.3; la versión 3.4, que a la fecha de esta clase es Recomendación Candidata, añade AVIF y JPEG XL. Que un formato figure como básico no garantiza que todos los programas en uso lo abran, sobre todo los más antiguos. Si tu público usa aparatos viejos, los formatos clásicos son la elección prudente.
+![Niveles anidados de una página desde el sangrado exterior hasta las líneas de texto, pasando por el formato, los márgenes, la mancha y las columnas](../../../assets/diagramas/clases/26-06-1.svg)
 
-### Elegir el formato
+La primera figura muestra la página como niveles, desde lo que se cortará hasta la línea de texto. La conclusión es que cada medida se define dentro de la anterior, de modo que un cambio de formato se propaga hacia dentro. La figura deja de valer para diseños en los que imágenes o fondos rompen la mancha a propósito y llegan al borde: allí el nivel exterior pasa a ser protagonista.
 
-La elección depende de lo que hay en la imagen.
+### Formato final y sangrado
 
-**JPEG** comprime descartando detalle que el ojo suele notar poco. Funciona bien con fotografías, con sus transiciones suaves. Con texto, líneas finas o colores planos produce manchas alrededor de los bordes. Además, cada vez que guardas un JPEG vuelves a descartar información, así que trabaja desde el original.
+El **formato final** o refilado es el tamaño de la página terminada, expresado como ancho por alto: 140 por 210 milímetros, por ejemplo. Los formatos habituales se estudian en la clase sobre formatos y tamaños de libro.
 
-**PNG** comprime sin perder nada. Es ideal para capturas de pantalla, dibujos de línea, áreas de color plano y cuando se necesita transparencia. Con una fotografía suele pesar mucho más que un JPEG de calidad equivalente a la vista.
+La imprenta imprime en pliegos grandes, los pliega y los corta. Ese corte tiene una pequeña variación. Si un fondo de color debe llegar justo al borde, hay que prolongarlo más allá: es el **sangrado**, que con mucha frecuencia se pide de unos 3 milímetros, aunque cada proveedor fija el suyo. Por la misma razón, el texto y los elementos importantes deben quedar separados del borde por un margen de seguridad. Si un folio está a 3 milímetros del corte, una desviación pequeña lo dejará pegado o mutilado, y además se verá que salta de una página a otra.
 
-**SVG** no guarda píxeles sino formas descritas. Escala sin perder nitidez y en esquemas sencillos pesa muy poco. Puede contener texto que la voz alcanza, aunque el soporte varía. Un SVG generado por un programa de dibujo puede arrastrar capas ocultas y miles de puntos, y conviene limpiarlo. Se escribe en texto y se declara en el manifiesto como los demás recursos.
+### Calcular la mancha
 
-**GIF** conserva pocos colores y admite animación. Para animaciones con sentido hay que pensar en el control de quien lee, como verás más abajo.
+La cuenta básica es una resta. El ancho de la mancha es el ancho de la página menos el margen interior y el exterior. El alto es el alto de la página menos la cabeza y el pie.
 
-![Cuatro cuadrantes con formatos según el tipo de imagen: fotografía, dibujo lineal, captura con texto y esquema escalable](../../../assets/diagramas/clases/26-06-1.svg)
+Ejemplo, con cifras inventadas para el libro de Fermín: formato de 140 por 210; interior 20, exterior 16, cabeza 16, pie 22. Ancho: 140 menos 36, es decir, 104 milímetros. Alto: 210 menos 38, es decir, 172 milímetros.
 
-La matriz cruza el tipo de contenido con el formato. La conclusión es que no existe el mejor formato en abstracto: la foto y el esquema piden cosas distintas. Deja de valer en los casos mixtos, como una foto con etiquetas, donde conviene dejar la foto en su formato y añadir las etiquetas como texto o como leyenda numerada en lugar de pintarlas encima.
+Luego ajustas el alto a líneas. Con un interlineado de 13 puntos, y sabiendo que un punto de autoedición mide unos 0,353 milímetros, cada línea ocupa alrededor de 4,59 milímetros. En 172 milímetros caben 37 líneas completas y sobra algo: 37 por 4,59 son unos 169,7. Puedes dejar la mancha en esa altura y pasar el resto al pie, que queda en unos 24,3. Los programas calculan la posición exacta de la primera línea de base, así que comprueba en el tuyo que caben las líneas previstas.
 
-### Dimensiones, resolución y peso
+Esta operación evita que una página tenga 37 líneas y la de enfrente 36 con un hueco, y permite que los renglones coincidan a ambos lados del lomo, lo que además disimula la transparencia del papel.
 
-Conviene separar tres cosas que se confunden. Las **dimensiones** son cuántos píxeles tiene la imagen de ancho y de alto. La **resolución** expresada en puntos por pulgada relaciona esos píxeles con un tamaño impreso, y en pantalla lo que cuenta son los píxeles. El **peso** es cuánto ocupa el archivo, y depende de dimensiones, formato y compresión.
+### Del texto a la página, y no al revés
 
-La imprenta de la que viene la imagen pide muchos píxeles para que no se vea borrosa en papel. La pantalla suele necesitar bastantes menos, porque la imagen se mostrará en un ancho limitado. Si pasas al libro digital el archivo de imprenta tal cual, llevas píxeles que nadie verá.
+Puedes empezar por los márgenes o por la medida. En un libro de lectura continua es más seguro empezar por la medida. Elige la letra y el cuerpo, decide cuántos caracteres quieres por línea, mide el ancho que eso supone y luego reparte lo que queda del formato. Así los márgenes no dictan una línea demasiado larga.
 
-¿Cuántos píxeles hacen falta? Depende de la pantalla y de si la persona ampliará. Una imagen decorativa puede ser pequeña. Un mapa que se ampliará para leer nombres necesita más. La guía de cada plataforma puede recomendar medidas y limitar el peso, y esas cifras cambian: verifica la vigencia antes de fijarlas.
+Si el ancho ideal no cabe, tienes tres salidas: cambiar de formato, ajustar cuerpo o letra, o aceptar menos caracteres. Cada una tiene consecuencias en la extensión. Un ejemplo: estrechar la mancha de 104 a 98 milímetros mantiene la misma letra, baja los caracteres por línea y suma páginas, en una proporción cercana a la reducción de ancho, alrededor de un seis por ciento, antes de contar comienzos de capítulo y finales de párrafo.
 
-El método que funciona es: decide dónde se verá, fija las dimensiones, exporta con distintos niveles de calidad, compara a tamaño real y elige el más ligero que no muestra defectos. Anota el peso antes y después. Ese registro es la parte que más se olvida y la que más ayuda cuando alguien pregunta por qué el libro pesa lo que pesa.
+### El margen de lomo
 
-También hay metadatos dentro de las fotos. Un archivo de teléfono puede llevar la fecha, el modelo del aparato e incluso la ubicación donde se tomó. Publicarlo así puede exponer a personas o lugares, por ejemplo nidos de especies sensibles. Limpia esos datos antes de incluir la imagen.
+Es el más traicionero. En una maqueta plana todo el margen interior se ve. En el libro encuadernado, parte de la hoja se curva hacia el lomo y otra puede quedar pegada o cosida. Lo que la persona percibe como margen es menor que el que dibujaste.
 
-### Color y contraste
+¿Cuánto se pierde? Depende de varias cosas: el número de páginas, porque un libro grueso curva más; el tipo de encuadernación; la rigidez del papel y la dirección de su fibra, es decir, la orientación predominante de las fibras, que afecta a cómo se deja doblar, y el formato, porque un libro pequeño y grueso cuesta más de abrir.
 
-Las imágenes hechas para imprenta suelen usar el modelo de color de tinta, mientras las pantallas usan el de luz. Convierte a un espacio de color de pantalla antes de incluirlas y revisa que los tonos no se hayan apagado. Muchos aparatos muestran en escala de grises: si un mapa distingue zonas solo por color, en esos aparatos se confunden. Añade tramas, etiquetas o símbolos.
+![Comparación entre un libro cosido que abre bastante y un libro encolado que abre menos y necesita más margen de lomo](../../../assets/diagramas/clases/26-06-2.svg)
 
-En una imagen con texto, el contraste de las letras contra el fondo importa igual que en el texto normal. Pero la mejor solución sigue siendo que ese texto exista como texto.
+La comparación recoge una tendencia: los libros cosidos suelen abrir mejor que los simplemente encolados. La conclusión práctica es reservar más margen interior cuando el libro es grueso o encolado. No vale como ley, porque el tipo de adhesivo, el papel y la calidad de la fabricación cambian el comportamiento. La forma de saberlo es pedir una muestra en blanco, llamada a menudo **maqueta** o monstruo, con el mismo papel, páginas y encuadernación.
 
-### Imágenes en el estilo
+Las plataformas de impresión bajo demanda publican márgenes mínimos que suelen depender del número de páginas. Esas condiciones cambian y no se consultaron para esta versión: revisa la documentación vigente de la que vayas a usar, anota la fecha de consulta y no confundas un mínimo de aceptación técnica con un margen cómodo.
 
-La hoja de estilo debe impedir que una imagen desborde la pantalla:
+### Los márgenes exteriores, de cabeza y de pie
 
-```css
-img { max-width: 100%; height: auto; }
-```
+El margen de corte es donde descansan los pulgares. Si es muy estrecho, los dedos tapan texto. El de pie suele ser mayor que el de cabeza. Hay una razón óptica, porque un bloque centrado con exactitud geométrica tiende a verse caído, y otra práctica, porque muchas personas sujetan el libro por abajo.
 
-En un aparato de texto que fluye, una imagen alta puede quedar en otra pantalla que su pie. Puedes pedir que la figura no se parta:
+En el margen de cabeza o en el de pie viven la cornisa y el folio. Reserva su sitio desde el principio y fija la distancia al texto, en general de al menos una línea, para que no parezcan parte del párrafo. El folio en el pie exterior se encuentra con facilidad al hojear; centrado, es discreto. Ambas soluciones son válidas.
 
-```css
-figure { break-inside: avoid; page-break-inside: avoid; }
-```
+### Proporciones clásicas
 
-Es una petición, no una orden. Prueba con la letra grande, cuando el texto empuja la figura de un sitio a otro.
+Existe una tradición de construcciones geométricas para situar la mancha. Una de las más citadas, asociada a los estudios de J. A. van de Graaf y difundida por Jan Tschichold, produce en una página de proporción 2 a 3 márgenes en relación 2, 3, 4 y 6 para interior, cabeza, exterior y pie, con una mancha cuya altura iguala el ancho de la página.
 
-### Fuentes incrustadas y licencias
+Aplicada a 140 por 210, da aproximadamente: interior 15,6; cabeza 23,3; exterior 31,1; pie 46,7; mancha de 93 por 140. Es una página muy generosa y armoniosa. Para el libro de Fermín supondría bastantes más páginas y, además, el interior de 15,6 podría quedar corto en un volumen encolado.
 
-Una **fuente incrustada** es un archivo de tipografía que viaja dentro del EPUB y se declara en la hoja de estilo con `@font-face`:
+La conclusión es que estas proporciones son un punto de partida para mirar, no una obligación. Nacieron para libros concretos, con sus papeles y encuadernaciones. Úsalas para entender cómo se relacionan los cuatro márgenes y ajusta según uso y costo.
 
-```css
-@font-face {
-  font-family: "Titular";
-  src: url("../fuentes/titular.woff2");
-}
-h1 { font-family: "Titular", serif; }
-```
+### Folios, cornisas y arranques
 
-La fuente se declara también en el manifiesto, con su tipo de medio. Entre los tipos básicos están TrueType, OpenType, WOFF y WOFF2.
+Los elementos repetidos son los que más delatan una plantilla mal pensada, porque el lector los ve en cada vuelta de hoja. Decide para cada uno tres cosas: dónde va en la página par, dónde en la impar y en qué páginas desaparece.
 
-Antes de cualquier cuestión técnica está la **licencia**. Una tipografía es obra con titular, y la licencia de escritorio que permite usarla para componer un libro impreso no siempre permite incrustarla en un archivo que se distribuye. Algunas licencias, como la SIL Open Font License, permiten el uso y la redistribución con condiciones que hay que leer; otras son comerciales y distinguen entre usos. Guarda el texto de la licencia junto al proyecto y anota qué cubre. Si no puedes averiguar de quién es la fuente, no la incluyas. Lo que corresponda jurídicamente depende de la ley aplicable y del contrato; esto no es asesoría legal.
+Lo habitual es que el folio no se imprima en las páginas en blanco, en la portada ni en otras preliminares, y que la cornisa se omita en la página donde arranca un capítulo, porque el título ya orienta. Las preliminares pueden numerarse aparte o simplemente contarse sin mostrar el número, según la norma de la editorial. Lo que no puede ocurrir es que una página aparezca vacía salvo por una cornisa y un número, como si faltara el texto.
 
-El formato EPUB prevé una **ofuscación** de fuentes, que dificulta extraerlas. No es una protección fuerte y no sustituye a la licencia. Úsala solo si la licencia lo pide.
+El **arranque de capítulo** es otra posición fija. Muchos libros bajan el comienzo varias líneas para que se perciba una pausa. Esa bajada se mide en líneas enteras y se mantiene en todos los capítulos. Si además cada capítulo empieza en página impar, aparecerán páginas pares en blanco que cuentan para el total: en un libro de 24 relatos cortos, por ejemplo, podrían ser una docena. Permitir que empiecen en cualquier página ahorra papel; empezar en impar da más solemnidad. Es una decisión con costo, y conviene tomarla antes de estimar la extensión.
 
-Pregunta además si la incrustación aporta. El lector puede sustituir la fuente, algunos programas la ignoran y cada archivo suma peso. Para el cuerpo del texto suele bastar la tipografía del programa. Tiene sentido incrustar cuando la fuente expresa algo, por ejemplo un título de colección, o cuando contiene caracteres que otras no tienen.
+Los finales de capítulo merecen una mirada. Una última página con dos líneas se ve como un descuido. Se resuelve con los ajustes de párrafo que viste en la clase sobre espaciado, con una línea más o menos en la doble página o con un cambio acordado en el texto, nunca encogiendo la plantilla de ese capítulo.
 
-Puedes reducir el archivo de una fuente dejando solo los caracteres que usas, lo que se llama crear un subconjunto, si la licencia permite modificarla. Cuidado: al añadir texto nuevo, por ejemplo una errata corregida con una letra distinta, puede faltar el carácter y aparecer un cuadro vacío.
+### Imágenes dentro de la retícula
 
-### Audio y vídeo
+Cuando hay ilustraciones, decide los tamaños permitidos antes de maquetar. En una página de una sola columna pueden bastar dos: el ancho de la mancha, o la página completa a sangre. En una retícula con columnas y filas habrá más combinaciones, pero siempre definidas. Una imagen de un ancho arbitrario, centrada a ojo, rompe el orden aunque sea de pocos milímetros.
 
-El audio y el vídeo se incrustan con las etiquetas `audio` y `video`. Entre los tipos básicos de audio están MP3, AAC en contenedor MP4 y Opus. El vídeo no tiene un tipo básico obligatorio en la especificación, así que no hay garantía de que un programa dado lo reproduzca.
+El pie necesita sitio propio. Si la imagen ocupa toda la mancha en alto, el pie caerá en el margen o no cabrá. Reserva las líneas del pie dentro del módulo. Y no coloques rostros ni detalles esenciales en el centro de una doble página: el lomo los parte. Las imágenes que cruzan de una página a la otra necesitan conocer la encuadernación y, en muchos casos, una compensación que te indicará la imprenta.
 
-```xml
-<audio controls="controls" src="../audio/canto-garza.mp3">
-  <p>Tu aplicación no reproduce audio. Descripción: graznido
-  grave y repetido en series cortas.</p>
-</audio>
-```
+### Márgenes y número de páginas
 
-El atributo `controls` da a la persona el botón de reproducir y detener. No pongas sonido que arranque solo: sorprende, puede tapar la voz de un lector de pantalla y en un lugar público avergüenza. El texto entre las etiquetas es la salida si el programa no lo reproduce.
+El total de páginas suele tener que ajustarse a múltiplos, porque los pliegos se doblan en grupos, con frecuencia de 8, 16 o 32 según el método y la máquina. Pregunta cuál usa tu proveedor. Esto convierte la plantilla en una herramienta de presupuesto: si el libro sale de 210 páginas y el múltiplo es 16, tendrás que elegir entre llegar a 224, con páginas sobrantes, o bajar a 208.
 
-El peso del audio y del vídeo crece con la duración y la calidad. Un solo minuto de vídeo puede pesar más que todo el texto del libro. Antes de incluirlo, pregunta si aporta comprensión o es un adorno.
+Bajar dos páginas puede lograrse recortando texto o uniendo preliminares. Bajar treinta exige tocar la plantilla: medida, líneas por página o cuerpo. Cada cambio afecta a la lectura, así que compara las opciones con una prueba impresa y no solo con la calculadora. Un ejemplo ilustrativo: si cada página tiene 35 líneas y el libro 6.300 líneas de texto, salen 180 páginas de texto corrido; con 37 líneas, unas 170. A eso hay que sumar preliminares, aperturas y finales. Las cifras son inventadas; el razonamiento sirve para cualquier proyecto.
 
-Algunas plataformas no admiten multimedia o lo limitan. Si tu libro depende de ella, comprueba cada destino antes de producir.
+### Qué es una retícula
 
-### Alternativas para lo que tiene tiempo
+Una **retícula** es una estructura de líneas invisibles que divide la página en zonas y dice dónde pueden empezar y terminar las cosas. En una novela puede ser muy simple: una mancha, una posición para el folio, otra para la cornisa y un arranque de capítulo siempre a la misma altura. En un manual con fotografías puede tener varias columnas y filas.
 
-Para un audio, la alternativa habitual es una **transcripción** o una descripción textual equivalente. Para un vídeo con habla, subtítulos que transcriban lo dicho y los sonidos relevantes; para lo que se ve y no se dice, una audiodescripción o un texto que lo cuente. Las pautas WCAG recogen estos casos en sus criterios sobre contenido multimedia, con distintos niveles de conformidad.
+Las **columnas** son divisiones verticales. El espacio entre ellas se llama **corondel** o calle; en algunos contextos también «medianil», palabra que otros reservan para el margen interior, así que aclara. Una regla útil es que el corondel sea claramente mayor que el espacio entre palabras, para que nadie lea de una columna a otra; con frecuencia se usa alrededor de una línea de interlineado.
 
-Los contenidos que parpadean con rapidez pueden provocar crisis en algunas personas; evítalos. Los movimientos que se repiten sin parar distraen y deben poder detenerse.
+Los **módulos** son las celdas que resultan de cruzar columnas y filas. Permiten que una imagen ocupe uno, dos o cuatro y que siempre quede alineada con el texto. Las filas deben calcularse en múltiplos de la línea de texto, o las imágenes quedarán a medio renglón.
 
-El canto del ave de la guía pide una descripción que diga lo que aporta: cómo suena, cuándo se oye. Una descripción como «sonido de garza» no sirve a nadie.
+### Cuántas columnas
 
-### La portada y las imágenes repetidas
+Una columna conviene a la prosa continua. Dos pueden servir en formatos grandes, donde una sola daría una medida excesiva, y en índices o glosarios. Tres o más, en revistas, catálogos y obras de consulta, con letra pequeña y en bandera. También existe la solución de una columna principal y una estrecha al costado para notas, pies o definiciones, útil en manuales y ensayos ilustrados, a costa de papel.
 
-La portada es la imagen que más se ve: en la biblioteca, en la tienda, en pequeño. Su archivo se declara con la propiedad `cover-image` y debe leerse bien reducida. Algunas plataformas piden además su propio archivo de portada, con medidas que fijan ellas.
+La medida manda. En 104 milímetros, dos columnas con 4 de corondel dan 50 milímetros cada una: con letra de texto, poco más de treinta caracteres, demasiado estrecho para justificar. El contraejemplo típico es dividir en dos columnas un libro pequeño «para que parezca serio».
 
-Los adornos que se repiten, como un separador o una viñeta, se guardan una sola vez y se reutilizan. Si son puramente decorativos, su texto alternativo debe estar vacío, `alt=""`, para que la voz los pase por alto. Un texto alternativo ausente no es lo mismo que uno vacío: el primero puede hacer que la herramienta lea el nombre del archivo.
+### El ritmo vertical
 
-### Figuras complejas: gráficos, mapas y esquemas
+Todo lo que ocupa altura debería sumar líneas enteras del texto. Si un subtítulo usa su propio interlineado y un espacio arbitrario, las líneas que siguen quedan desplazadas respecto a las de la página de enfrente. La solución es que la suma de espacio anterior, altura del título y espacio posterior sea un múltiplo del interlineado base.
 
-Una fotografía se describe con una frase o dos. Un gráfico con datos necesita más: la conclusión y los valores. La solución habitual es un texto alternativo breve que diga qué es y qué muestra, y a continuación, en el cuerpo del libro, la información completa como tabla o como párrafo. La tabla además sirve a quien ve con dificultad y prefiere leer números a comparar barras.
+No todo debe alinearse a rajatabla. Las notas y las citas en cuerpo menor pueden seguir su propio ritmo y recuperar el registro al volver al texto.
 
-Un mapa pide decidir qué se quiere que la persona averigüe. Si el mapa muestra dónde viven tres especies, el texto puede decir en qué zonas está cada una. Si sirve para orientarse en un sendero, hacen falta referencias de paso en orden. La descripción no copia el dibujo: traduce su función. La clase sobre texto alternativo desarrolla el método.
+### Comprobar antes de entregar
 
-Un esquema con muchas flechas se entiende mejor si el texto lo recorre como secuencia. Marina ensaya con el esquema de vuelo de la guía: «El ave sube en círculos, planea hacia el este y desciende sobre el agua». Si la voz puede contarlo, el esquema cumple su función sin la vista.
+![Secuencia de seis pasos para definir formato, medida, márgenes, número de líneas y comprobación física de la plantilla](../../../assets/diagramas/clases/26-06-3.svg)
 
-### Animaciones y movimiento
+El orden va de las decisiones que condicionan a las que se ajustan. La conclusión es que la maqueta física es el juez: detecta lo que ninguna cifra anticipa. La secuencia no es de un solo sentido; lo habitual es volver a la medida cuando las cuentas de extensión no cuadran con el presupuesto.
 
-Un GIF animado o un vídeo corto en bucle atraen la mirada y pueden impedir leer el texto de al lado. La persona debe poder detenerlos, y el libro debe seguir teniendo sentido sin el movimiento. Si la animación explica un proceso, una serie de imágenes fijas numeradas suele decir lo mismo con menos riesgos y se comporta de igual modo en todos los aparatos, incluidos los que no animan.
+Para la maqueta casera, imprime varias dobles páginas a tamaño real, recorta al formato, apílalas con hojas en blanco hasta el grosor aproximado y sujétalas por el lomo con una pinza o pégalas. No reproduce la encuadernación, pero revela márgenes mezquinos, folios pegados al borde y una mancha que parece caerse.
 
-Los aparatos de tinta electrónica son un caso claro: su pantalla se refresca despacio y el movimiento se ve entrecortado o no se ve. Si tu público los usa, no cuentes con la animación para transmitir nada esencial.
+### Cuando la retícula estorba
 
-### Tipos de medio y extensiones
-
-El tipo de medio declarado debe corresponder al contenido real del archivo. Cambiar la extensión de un archivo no cambia su formato: un PNG renombrado a `.jpg` seguirá siendo PNG, el manifiesto dirá otra cosa y algunos programas fallarán. Lo mismo ocurre con audios exportados con una extensión que no corresponde a su contenido.
-
-```xml
-<item id="garza" href="imagenes/garza-gris.jpg" media-type="image/jpeg"/>
-<item id="mapa" href="imagenes/mapa-laguna.svg" media-type="image/svg+xml"/>
-<item id="titular" href="fuentes/titular.woff2" media-type="font/woff2"/>
-<item id="canto" href="audio/canto-garza.mp3" media-type="audio/mpeg"/>
-```
-
-Cuando un documento contiene SVG insertado en el propio XHTML, el manifiesto debe marcar ese documento con la propiedad correspondiente. Las herramientas lo suelen hacer solas; si escribes a mano, la validación te lo recordará.
-
-### Recursos remotos
-
-Un EPUB puede enlazar ciertos recursos fuera del paquete, pero eso significa que dependen de la red y de que el servidor siga existiendo. Además, pedir un recurso remoto puede permitir a un tercero saber que alguien está leyendo. Para un libro, que debe funcionar dentro de diez años y sin conexión, lo prudente es incluir lo necesario en el paquete. Si decides usar algo remoto, comprueba qué admite la especificación para ese tipo de recurso, decláralo como tal y ofrece una alternativa local.
-
-### Lo que la tienda hace con tus archivos
-
-Las plataformas suelen transformar los recursos al publicar: recomprimen imágenes, sustituyen fuentes o retiran multimedia. El libro que probaste no es necesariamente el que recibe la persona. Por eso conviene revisar la vista previa oficial de cada destino y, cuando sea posible, comprar o descargar un ejemplar de prueba después de publicar. La clase Ebooks en Kindle y conversión muestra cómo se hace en un caso concreto.
-
-### Qué pasa si el recurso no carga
-
-Prevé el fallo. Un formato no admitido, una ruta rota o una fuente rechazada no deben borrar información. Las figuras con texto alternativo conservan el sentido; el audio con descripción dentro de la etiqueta muestra algo; la fuente con una familia genérica de respaldo se sustituye. Comprueba cada caso renombrando temporalmente un archivo y mirando qué queda.
-
-### Presupuesto de peso
-
-Antes de optimizar archivo por archivo, ayuda fijar un **presupuesto**: cuánto puede pesar el libro y cómo se reparte. No hay una cifra correcta para todos; depende del público, de la plataforma y del tipo de obra. Una guía ilustrada admite más que una novela. Lo importante es decidirlo antes y revisar si se cumple.
-
-El presupuesto cambia las conversaciones. En lugar de discutir si una foto es «demasiado grande», se pregunta si cabe en lo asignado a fotos y qué habría que sacrificar. Si la autora quiere añadir veinte fotos más, se ve de inmediato su coste. También ayuda a detectar el exceso de recursos decorativos, que suman sin aportar.
-
-Marina reparte en su ficha una parte para fotografías, otra para la fuente, otra para el audio y deja un margen. Cuando al final sobra, no se llena por llenar.
-
-### Quién decide qué se recorta
-
-Reducir calidad es una decisión editorial y no solo técnica. Una fotografía que muestra el patrón del plumaje, que es justo lo que la guía quiere enseñar, no admite la misma compresión que una foto ambiental. Quien escribe el libro y quien lo edita deben decir qué detalle importa, y quien produce debe mostrar el resultado a tamaño real antes de aprobarlo.
-
-Para las imágenes importantes conviene guardar una copia de mayor calidad y ofrecerla como recurso aparte, si la plataforma lo permite y el peso lo justifica. No des por hecho que la persona podrá ampliar: depende de su programa.
-
-### La ficha de recursos
-
-La ficha reúne por cada recurso: nombre del archivo, qué es, de dónde viene, quién tiene los derechos y con qué permiso, peso antes y después, dimensiones, alternativa y estado de la prueba. Parece burocracia y es la memoria del libro. Cuando haya que hacer una segunda edición, una traducción o responder una reclamación, estará ahí.
-
-![Secuencia de seis pasos desde el original hasta la prueba en lectores: derechos, copia, tamaño, formato, alternativa y ficha](../../../assets/diagramas/clases/26-06-2.svg)
-
-El flujo ordena las decisiones desde el derecho de uso hasta la prueba. La conclusión es que un recurso sin permiso o sin alternativa no llega al libro, por bonito que sea. Deja de valer como secuencia rígida en el trabajo real, donde probar puede obligar a volver a exportar, y ese regreso es normal.
-
-### Medir el conjunto
-
-El peso total del libro es la suma de todo. Antes de optimizar, averigua qué pesa. Abre el paquete descomprimido y ordena por tamaño: con frecuencia unas pocas imágenes o una fuente sin subconjunto explican la mayor parte. Actúa sobre lo grande; recortar decimales a veinte iconos no cambia nada.
-
-Después de reducir, revisa en el aparato más modesto que tengas. Observa cuánto tarda en abrir, en pasar de capítulo y en ampliar una imagen. El peso es un indicio; la experiencia es la prueba.
-
-### Actualizar sin perder el hilo
-
-Cuando cambie un recurso, por ejemplo una foto nueva o una grabación por fin autorizada, actualiza la ficha, el pie y la alternativa a la vez. Es habitual sustituir la imagen y dejar la descripción antigua, que entonces contradice lo que se ve. Borra además el archivo anterior y su declaración para que no viaje sin uso dentro del paquete.
-
-### Una revisión final de lo que no es texto
-
-Antes de entregar, recorre el libro mirando solo los recursos. Abre cada figura con la letra grande y comprueba que el pie sigue a su lado o, al menos, que la relación se entiende. Activa la voz y escucha qué dice en cada una. Reproduce cada audio con auriculares y sin ellos y detén cada vídeo a mitad de camino. Desactiva la red y abre el libro de nuevo para confirmar que nada falta. Marca en la ficha el resultado de cada comprobación y la fecha. Esta pasada lleva poco tiempo y atrapa fallos que ni la validación ni una lectura rápida descubren.
-
-### Resolver dónde guardar y cómo nombrar
-
-Ordena las carpetas por tipo, como `imagenes`, `fuentes` y `audio`, y usa nombres en minúsculas sin espacios que digan qué es cada cosa, por ejemplo `garza-gris.jpg` en lugar de `IMG_4821.JPG`. Un nombre descriptivo ayuda a quien revisa y evita confundir versiones. Conserva fuera del paquete una carpeta de originales, para no guardar en el libro lo que es material de trabajo.
+La retícula ayuda a decidir, no decide. En un libro álbum, en poesía visual o en un catálogo de arte, habrá páginas que la rompan con intención. Y en la publicación digital reflujable no existe una página fija: márgenes y columnas dependen del aparato y de la persona. La plantilla de esta clase es para impreso o página fija.
 
 ## Ejemplo guiado
 
-Marina y Lucía Ferrer, editora ficticia, revisan la guía de aves. Las cifras del caso son inventadas, solo para mostrar el registro.
+El caso es ficticio. Fermín prepara «Relatos del canal», 200 páginas estimadas, 140 por 210, encuadernación rústica encolada.
 
-**Inventario.** Cuarenta fotografías, un mapa, tres esquemas de vuelo, una fuente de título y un audio. Al ordenar por tamaño, las fotos de teléfono encabezan la lista.
+**Antes.** Márgenes de 18 milímetros en los cuatro lados, iguales en todas las páginas. Mancha de 104 por 174. Folio a 5 milímetros del borde inferior. En la prueba encuadernada, parte del margen interior desaparece y el final de los renglones de la izquierda se curva.
 
-**Fotos.** La foto `IMG_4821.JPG` mide varios miles de píxeles de ancho y pesa varios megabytes. Se decide el ancho en el que se verá en el libro, se redimensiona la copia, se exporta en JPEG con calidad media y se compara a tamaño real. Se renombra `garza-gris.jpg`. Antes: 4,1 MB (dato ficticio). Después: 180 KB (dato ficticio). Se borran los datos de ubicación.
+**Paso 1: la medida.** Con su letra a 10,5 puntos, quiere alrededor de 65 caracteres. Compone diez líneas de un párrafo propio y comprueba que eso ocurre con unos 102 milímetros. El texto de prueba dice:
 
-**Mapa.** Venía como imagen con nombres pintados. Marina lo rehace en SVG con las zonas marcadas por trama además de color y deja los nombres como texto. Añade debajo una lista de las zonas, que se escucha sin ver el mapa.
+> La compuerta chirriaba antes de abrirse, y ese chirrido era la señal para que los niños corrieran a la orilla. Nadie sabía quién la accionaba a esas horas. Mi madre decía que el canal tenía su propio turno de noche.
 
-**Fuente.** La tipografía «encontrada» no tiene licencia conocida. Lucía no la admite. Eligen una con licencia abierta que permite incrustar, guardan el texto de la licencia en el proyecto y la usan solo en los títulos.
+**Paso 2: reservar el lomo.** Decide 21 milímetros interiores, a la espera de la maqueta en blanco de la imprenta.
 
-**Audio.** Nadie sabe de quién es la grabación. Se retira hasta localizar al titular. Mientras tanto, el texto describe el canto con palabras. Cuando consigan una grabación con permiso escrito, la añadirán con controles y la misma descripción.
+**Paso 3: repartir.** Exterior: 140 menos 102 menos 21 da 17. Cabeza: 16. Deja el pie para el final.
 
-**Antes y después.** Antes: libro pesado, con recursos sin origen. Después: peso reducido de forma clara, todas las piezas con titular y condiciones anotadas, y una prueba en un aparato de tinta electrónica en el que las fotos se ven en grises y el mapa se distingue por las tramas.
+**Paso 4: líneas.** Con 10,5 sobre 13,5, cada línea mide unos 4,76 milímetros. Quiere 35 líneas: 166,7 milímetros. Pie: 210 menos 16 menos 166,7, unos 27,3.
 
-### Segundo caso: la portada que se ve borrosa en la tienda
+**Paso 5: servicio.** Cornisa en el margen de cabeza, a una línea del texto. Folio al pie exterior, a una distancia cómoda del borde, no menor de la que la imprenta indique como segura.
 
-Lucía recibe un aviso: la portada de la guía se ve nítida al abrir el libro y borrosa en la biblioteca de una aplicación. Comprueba y ve que el paquete señala como portada una imagen pequeña que se generó como miniatura durante una prueba, mientras la página inicial muestra la grande. La propiedad de portada apuntaba al archivo equivocado.
+**Paso 6: retícula.** Una columna. Arranque de cada relato en la línea octava, con el título en las líneas anteriores sumando un número entero de renglones.
 
-Antes: la miniatura declarada como portada. Después: la propiedad pasa al archivo grande, la miniatura se borra junto con su declaración y se revisa que el título siga legible cuando la aplicación lo reduce. Para la tienda, preparan el archivo de portada que la plataforma pide según sus condiciones vigentes, sin suponer que coincide con el del paquete. El caso enseña a mirar cada lugar donde aparece la imagen y no solo el que tienes delante.
+**La plantilla:**
+
+| Elemento | Medida |
+| --- | --- |
+| Formato final | 140 × 210 mm |
+| Margen de lomo | 21 mm |
+| Margen de corte | 17 mm |
+| Margen de cabeza | 16 mm |
+| Margen de pie | 27,3 mm |
+| Mancha | 102 × 166,7 mm |
+| Columnas | 1 |
+| Texto base | 10,5 / 13,5 puntos, 35 líneas |
+| Sangrado | El que pida la imprenta, por confirmar |
+
+**Comprobación de sumas.** Horizontal: 21 más 102 más 17 son 140. Vertical: 16 más 166,7 más 27,3 son 210. Hazla siempre; un error de un dígito pasa inadvertido en pantalla.
+
+**Paso 7: maqueta y después.** Recorta seis dobles páginas y las sujeta con 100 hojas de grosor. Con 21 el texto se lee sin forzar en su simulación; la encuadernación real puede comportarse de otra forma, así que escribe a la imprenta: «Solicito maqueta en blanco de 200 páginas en el papel y encuadernación cotizados para verificar apertura y lomo».
+
+**Segundo formato: la versión con notas.** La editorial estudia una edición escolar en 170 por 240 con columna lateral para vocabulario. Fermín no estira la plantilla anterior. Calcula otra: interior 20, exterior 14, columna principal de 95, corondel de 6 y columna lateral de 35; la suma da 170. Las definiciones van en la lateral, a la altura de la línea donde aparece la palabra. En la prueba descubre que en las páginas con muchas voces difíciles las definiciones no caben y se desplazan, así que fija un máximo por página y lo acuerda con el editor.
+
+### Segundo caso: recortar papel sin ahogar la página
+
+Este caso también es inventado. La editorial pide a Fermín reducir el libro de relatos de 200 a 184 páginas para bajar el costo. La primera propuesta que recibe es quitar 5 milímetros a cada margen. Sobre el papel parece inocua: la mancha crece, caben más caracteres y más líneas.
+
+Fermín revisa los efectos uno por uno. El margen de lomo bajaría de 21 a 16 y el libro, encolado, volvería a esconder texto. El ancho de la mancha pasaría de 102 a 112 milímetros, y la media de caracteres subiría de unos 65 a algo más de 70, todavía aceptable. Decide entonces no tocar el lomo, restar solo 2 al corte, sumar dos líneas por página rebajando el pie y revisar los arranques de relato, que en la plantilla anterior bajaban siete líneas.
+
+La mancha queda en 104 milímetros de ancho y 37 líneas. Con el ancho ganado y las dos líneas, cada página admite alrededor de un 8 por ciento más de texto, porque 104 entre 102 por 37 entre 35 da cerca de 1,08. Eso llevaría las 200 páginas a unas 186; acortar los arranques aporta el resto. Son estimaciones: solo la maqueta completa dirá el número final.
+
+Su respuesta a la editorial presenta las dos alternativas, con lo que cada una sacrifica, y una pregunta: cuánto se ahorra de verdad al pasar de 200 a 184 con esa imprenta y esa tirada. Si el ahorro resulta pequeño, quizá no compense apretar. La plantilla se decide con la cifra en la mano y no con la sensación de que menos páginas siempre es mucho más barato.
 
 ## Práctica
 
-**Materiales.** Un libro de prueba con al menos cinco imágenes (propias o con licencia clara), un editor de imagen, un editor de EPUB, una fuente con licencia que permita incrustación y un audio propio de pocos segundos. Tiempo estimado: tres horas y media.
+**Materiales.** Regla, calculadora, programa de maquetación o papel milimetrado, impresora, tijeras o cúter con cuidado, pinza, tres libros de formatos distintos.
 
-1. (20 minutos) Haz el inventario: cada recurso, su origen, su licencia y su peso.
-2. (60 minutos) Redimensiona y exporta las imágenes, comparando dos calidades.
-3. (20 minutos) Convierte un esquema a SVG o crea uno sencillo.
-4. (30 minutos) Incrusta la fuente con respaldo genérico y guarda la licencia.
-5. (30 minutos) Añade el audio con controles y su descripción.
-6. (20 minutos) Declara todo en el manifiesto y valida.
-7. (30 minutos) Prueba en dos lectores, anota fallos y completa la ficha.
+**Tiempo estimado.** Unas dos horas y media.
 
-**Entregables.** `libro-recursos.epub`, `ficha-recursos.md` y la carpeta `licencias/`. Anota programas, versiones y fecha.
+**Paso 1 (30 minutos).** Mide en tus tres libros formato, cuatro márgenes, mancha, líneas por página y cómo abren. Anota la encuadernación si la reconoces.
+
+**Paso 2 (20 minutos).** Elige un proyecto y un formato. Escribe quién lo lee, cómo lo sujeta y cuántas páginas tendrá.
+
+**Paso 3 (30 minutos).** Fija letra e interlineado, mide el ancho para los caracteres deseados y calcula márgenes, mancha y líneas. Comprueba las sumas.
+
+**Paso 4 (20 minutos).** Dibuja la doble página con columnas, folio, cornisa y arranque de capítulo.
+
+**Paso 5 (30 minutos).** Imprime, recorta, simula el lomo y lee. Ajusta y anota qué cambiaste y por qué.
+
+**Paso 6 (20 minutos).** Estima la extensión del libro completo con un capítulo de prueba y compara con la plantilla alternativa que descartaste.
+
+**Entregable.** `plantilla-de-pagina`: archivo o dibujo acotado, tabla de medidas y nota de comprobación.
 
 ## Ejercicios
 
-**1. Elegir formato.** Para una foto de un paisaje, una captura de una hoja de cálculo, un logotipo y un diagrama de flujo, elige formato. *Criterio de aceptación:* cada elección cita una propiedad del contenido. *Pista:* piensa en bordes y en degradados.
+**Ejercicio 1. Restar.** Página de 150 por 230 con interior 22, exterior 18, cabeza 18 y pie 26. Calcula la mancha. *Criterio de aceptación:* operaciones visibles. *Solución:* ancho 150 menos 40, 110; alto 230 menos 44, 186 milímetros.
 
-**2. Adelgazar.** Toma una foto grande y produce tres versiones. *Criterio de aceptación:* tabla con dimensiones, peso y defecto observado a tamaño real. *Solución comentada:* la más pequeña sin defectos visibles suele bastar; si amplías mapas o detalles, conserva más píxeles.
+**Ejercicio 2. Líneas enteras.** En esa mancha, con interlineado de 14 puntos, calcula cuántas líneas caben. *Criterio:* conviertes a milímetros y redondeas hacia abajo. *Solución comentada:* unos 4,94 milímetros por línea; 186 entre 4,94 da algo más de 37; son 37 líneas, cerca de 182,7, y el sobrante va al pie.
 
-**3. Leer una licencia.** Elige una fuente y resume en cinco líneas qué permite respecto de incrustar, modificar y vender el libro. *Criterio de aceptación:* citas el apartado de la licencia y señalas lo que no queda claro. *Pista:* lo que no está permitido por escrito no lo des por hecho.
+**Ejercicio 3. Canon.** Calcula los márgenes 2, 3, 4, 6 para una página de 160 por 240 usando novenos. *Criterio:* cuatro medidas y mancha. *Solución:* interior 17,8; cabeza 26,7; exterior 35,6; pie 53,3; mancha cercana a 106,7 por 160.
 
-**4. Describir un sonido.** Escribe la alternativa de una grabación de lluvia en un libro infantil. *Criterio de aceptación:* dice lo que aporta a la historia. *Solución comentada:* «lluvia fina que se hace fuerte y cubre la voz de la abuela» informa; «sonido de lluvia» no.
+**Ejercicio 4. Lomo.** Explica qué cambiarías si el libro pasa de 120 a 480 páginas. *Criterio:* consideras margen interior, encuadernación y maqueta. *Pista:* piensa también en el peso y el formato.
 
-**5. Simular un fallo.** Renombra un archivo de imagen y describe qué recibe la persona. *Criterio de aceptación:* indicas si queda información suficiente y corriges si no. *Pista:* mira el texto alternativo y el pie.
+**Ejercicio 5. Columnas.** Para una mancha de 130 milímetros y corondel de 5, calcula dos y tres columnas y decide para un glosario. *Criterio:* medidas y caracteres aproximados con tu letra. *Solución comentada:* 62,5 y 40 milímetros; la elección depende de la longitud de las definiciones.
+
+**Ejercicio 6. Auditar.** Recibe una plantilla inventada: página de 140 de ancho, interior 14, exterior 14, mancha de 116. Señala el error aritmético y el de diseño. *Criterio:* ambos. *Solución:* 14 más 116 más 14 son 144, no 140; además el interior es estrecho para un libro encolado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El libro pesa mucho y abre lento | Imágenes de imprenta o de teléfono sin reducir | Redimensionar, comprimir y medir |
-| Texto borroso en un esquema | Exportado como JPEG | Usar PNG o SVG |
-| Cuadro vacío en lugar de letra | Subconjunto de fuente incompleto | Regenerar el subconjunto o la fuente completa |
-| Zonas de un mapa iguales en grises | Solo se diferenciaban por color | Añadir tramas y etiquetas |
-| Sonido que irrumpe al abrir | Reproducción automática | Quitarla y dejar controles |
-| La voz lee el nombre del archivo | Falta el atributo alternativo | Poner descripción o dejarlo vacío si es decorativa |
+| Texto que se hunde en el centro | Margen de lomo calculado en plano | Ampliarlo y pedir maqueta en blanco |
+| Folios cortados o desiguales | Demasiado cerca del borde | Respetar la zona segura de la imprenta |
+| Filo blanco en imágenes a borde | Falta de sangrado | Prolongar el fondo según las indicaciones |
+| Líneas que no coinciden entre páginas | Espacios fuera del ritmo | Ajustar a múltiplos del interlineado |
+| Márgenes iguales y aspecto caído | Copia de valores de oficina | Diseñar la doble página |
+| Columnas ilegibles | Demasiadas para la medida | Reducir columnas o cambiar formato |
+| Presupuesto desbordado | Márgenes generosos sin estimar páginas | Componer un capítulo y extrapolar antes |
 
-El error más serio es incluir un recurso sin saber de quién es. Los demás se arreglan con una nueva exportación; este puede obligar a retirar el libro. El segundo es olvidar la alternativa, porque excluye a parte del público sin que la editorial lo note.
+El más grave es cambiar el formato o los márgenes cuando el libro ya está maquetado. Todo se recompone: líneas, páginas, índice, referencias, lomo y cubierta. Decide la plantilla con un capítulo representativo, apruébala y solo entonces maqueta el resto.
+
+El segundo es entregar a la imprenta un archivo en tamaño de hoja de oficina con el libro «en medio». El tamaño de página del archivo debe ser el formato final, con el sangrado y las marcas que el proveedor pida.
 
 ## Autoevaluación
 
-**1. ¿Por qué un esquema con líneas finas no debe ir en JPEG?**
+**1. ¿Qué es la mancha?**
 
 <details><summary>Respuesta</summary>
 
-Porque la compresión con pérdida produce manchas alrededor de bordes nítidos. PNG o SVG conservan las líneas.
+El rectángulo de la página ocupado por el texto. Se obtiene restando los márgenes al formato. Conviene aclarar si incluye folio y cornisa.
 
 </details>
 
-**2. ¿Qué diferencia hay entre dimensiones y peso?**
+**2. ¿Por qué el margen interior dibujado no es el que se ve?**
 
 <details><summary>Respuesta</summary>
 
-Las dimensiones son los píxeles de ancho y alto; el peso es lo que ocupa el archivo, que depende además del formato y de la compresión.
+Porque la hoja se curva hacia el lomo y parte queda cosida o encolada. Cuánto, depende de encuadernación, grosor, papel y formato.
 
 </details>
 
-**3. ¿Basta tener licencia para usar una fuente en el papel?**
+**3. ¿Para qué ajustar el alto a líneas enteras?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. La licencia debe permitir incrustarla en un archivo que se distribuye. Hay que leerla.
+Para que todas las páginas tengan el mismo número de renglones y coincidan entre enfrentadas y a ambos lados de la hoja.
 
 </details>
 
-**4. ¿Qué diferencia hay entre no poner texto alternativo y ponerlo vacío?**
+**4. ¿Qué es el sangrado?**
 
 <details><summary>Respuesta</summary>
 
-Vacío indica que la imagen es decorativa y puede saltarse. Ausente puede hacer que la herramienta anuncie el nombre del archivo o una etiqueta sin sentido.
+La prolongación de fondos o imágenes más allá del corte para que no queden filos blancos. Su medida la indica el proveedor.
 
 </details>
 
-**5. ¿Por qué no usar reproducción automática?**
+**5. ¿Las proporciones clásicas son obligatorias?**
 
 <details><summary>Respuesta</summary>
 
-Porque interrumpe, puede tapar la voz de una tecnología de apoyo y quita el control a la persona.
+No. Son un punto de partida; hay que ajustarlas al uso, la encuadernación y el costo.
 
 </details>
 
-**6. ¿Qué alternativa acompaña a un vídeo con diálogo?**
+**6. ¿Cuándo usarías dos columnas?**
 
 <details><summary>Respuesta</summary>
 
-Subtítulos con lo dicho y los sonidos relevantes, y una descripción de lo visual que no se deduzca del audio.
+Cuando el formato daría una línea demasiado larga o en material de consulta, siempre que cada columna conserve una medida legible.
 
 </details>
 
-**7. ¿Qué datos ocultos revisas en una foto?**
+**7. ¿Qué comprueba una maqueta en blanco?**
 
 <details><summary>Respuesta</summary>
 
-Los metadatos: fecha, aparato y sobre todo ubicación, que pueden exponer personas o lugares.
+Grosor, peso, apertura y sensación del libro con el papel y la encuadernación previstos.
 
 </details>
 
-**8. ¿Por qué probar con un aparato modesto?**
+**8. ¿Un margen aceptado por una plataforma es un buen margen?**
 
 <details><summary>Respuesta</summary>
 
-Porque el peso y la complejidad se notan ahí antes que en una computadora potente.
-
-</details>
-
-**9. ¿Qué anota una ficha de recursos?**
-
-<details><summary>Respuesta</summary>
-
-Archivo, origen, titular y permiso, dimensiones, peso antes y después, alternativa y resultado de la prueba.
-
-</details>
-
-**10. Un recurso remoto ahorra peso. ¿Qué pierdes?**
-
-<details><summary>Respuesta</summary>
-
-Funcionamiento sin conexión, permanencia a largo plazo y privacidad, porque el servidor puede saber quién pide el archivo. Además exige declararlo y ofrecer alternativa.
+No necesariamente; es un requisito técnico. La comodidad se prueba, y las condiciones vigentes se consultan en cada caso.
 
 </details>
 
@@ -398,77 +338,80 @@ Funcionamiento sin conexión, permanencia a largo plazo y privacidad, porque el 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Compresión con pérdida | lossy compression | Reducción de peso que descarta información de la imagen. |
-| Compresión sin pérdida | lossless compression | Reducción de peso que permite recuperar exactamente el original. |
-| Gráfico vectorial | vector graphics | Imagen descrita con formas que se escalan sin perder nitidez. |
-| Incrustar | embed | Incluir un archivo, como una fuente, dentro del libro. |
-| Subconjunto | subset | Versión de una fuente con solo algunos de sus caracteres. |
-| Ofuscación | obfuscation | Alteración que dificulta extraer una fuente, sin protegerla con fuerza. |
-| Transcripción | transcript | Texto que recoge lo que dice o suena en un audio. |
-| Subtítulos | captions | Texto sincronizado con el habla y los sonidos de un vídeo. |
+| Formato final | Trim size | Tamaño de la página ya cortada |
+| Mancha o caja | Type area | Zona ocupada por el texto |
+| Lomo (margen de) | Inside or gutter margin | Margen junto al doblez |
+| Corte (margen de) | Outside margin | Margen junto al borde exterior |
+| Cabeza y pie | Head and foot | Márgenes superior e inferior |
+| Retícula | Grid | Estructura que ordena las posiciones |
+| Corondel | Column gutter | Espacio entre columnas |
+| Módulo | Module | Celda formada por columnas y filas |
+| Sangrado | Bleed | Excedente que se corta |
+| Zona segura | Safe area | Área alejada del corte |
+| Maqueta en blanco | Blank dummy | Libro de muestra sin imprimir |
+| Recto y verso | Recto and verso | Página derecha e izquierda |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el EPUB con imágenes optimizadas, fuente incrustada con licencia y la ficha de pesos.
+El artefacto es una **plantilla de página con medidas de márgenes, mancha y columnas para un formato concreto**.
 
 Lista de verificación:
 
-- Cada recurso figura en el manifiesto y en la ficha.
-- Hay peso antes y después de cada imagen.
-- La licencia de la fuente está guardada y permite el uso.
-- Todo lo sonoro y visual tiene alternativa.
-- No queda ubicación ni dato personal en las fotos.
-- Se probó en al menos dos lectores.
+- Formato y uso declarados.
+- Cuatro márgenes, mancha y columnas acotados en milímetros.
+- Sumas horizontal y vertical correctas.
+- Número entero de líneas con cuerpo e interlineado indicados.
+- Posición de folio y cornisa.
+- Supuesto de encuadernación y lo pendiente de confirmar.
+- Maqueta impresa y ajuste anotado.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Recursos sin origen ni alternativa. |
-| Suficiente | Imágenes optimizadas, licencia documentada y alternativas. |
-| Sólido | Además, comparación de calidades, simulación de fallos y ficha que otra persona puede auditar. |
+| Insuficiente | Medidas que no suman o sin doble página |
+| Suficiente | Plantilla coherente y justificada |
+| Sólido | Además, maqueta física, estimación de extensión y alternativa comparada |
 
 ## Límites
 
-La clase no es un curso de tratamiento de imagen ni de producción de audio o vídeo. No cubre la sincronización de narración con texto, que se estudia en Audiolibros accesibles y sincronización, ni los libros interactivos. Las condiciones de peso, medidas y multimedia cambian entre plataformas: verifica la vigencia.
+No se cubre la imposición de pliegos ni la compensación del desplazamiento que sufren las páginas interiores en cuadernillos gruesos o grapados; eso se habla con la imprenta. Las cifras de los ejemplos son inventadas y no son recomendaciones universales.
 
-Los derechos sobre imágenes, voces y tipografías dependen de la ley aplicable y de cada licencia; esto no es asesoría legal. Si en una foto o grabación aparecen personas, pueden existir derechos de imagen y obligaciones de consentimiento. Sobre inteligencia artificial: las imágenes o voces generadas también pueden tener condiciones de uso y deben declararse; además, una descripción generada puede inventar detalles, así que revísala.
+Los márgenes mínimos, sangrados y tolerancias son condiciones de cada proveedor y cambian. No se consultaron para esta versión: revísalos en la fuente vigente y anota la fecha. Si una herramienta de inteligencia artificial te calcula una plantilla, rehaz las sumas y verifica los requisitos en el proveedor; declara su uso.
 
-Sobre ética: no alteres una fotografía documental de forma que cambie lo que muestra, y si lo haces, dilo.
+En accesibilidad, márgenes amplios y un libro que abre bien ayudan a quien usa atril, lupa o tiene poca fuerza en las manos. Las construcciones geométricas clásicas son de uso libre como método, pero un diseño concreto ajeno puede estar protegido según la ley aplicable; no es asesoría legal.
 
-### ¿Qué hago con una imagen que no puedo describir bien?
+### Preguntas frecuentes
 
-Pregunta a quien la hizo o a quien escribió el libro qué quiso mostrar. Si nadie puede decirlo, quizá la imagen no aporta y conviene retirarla o marcarla como decorativa. Una descripción inventada es peor que una honesta y breve: no atribuyas a la imagen detalles que no ves ni afirmes identidades de personas o especies sin confirmarlas.
+**¿Puedo tener márgenes distintos en algunos capítulos?** Es posible y rara vez conviene en prosa. Se justifica en anexos o secciones de consulta, con una plantilla propia y prevista.
 
-### ¿Y si la autora insiste en una fuente sin permiso?
+**¿Qué unidad uso?** Milímetros para formato y márgenes y puntos para letra e interlineado es una combinación habitual. Indica siempre la unidad.
 
-Explica que publicarla expone a la editorial y a ella misma, y ofrece alternativas parecidas con licencia clara. Muestra los dos resultados en pantalla. Si no hay acuerdo, el libro puede salir con la tipografía del programa: la obra sigue siendo la misma y nadie habrá usado algo ajeno.
+**¿La cubierta usa la misma plantilla?** No. Tiene lomo, sangrado y zonas propias que dependen del grosor final.
 
-### ¿Uso imágenes de dominio público sin preocuparme?
+**¿Cómo entrego la plantilla a quien maqueta?** Como archivo con páginas enfrentadas configuradas y, además, como una tabla de medidas en texto. El archivo evita transcripciones y la tabla permite comprobarlo, reconstruirlo en otro programa y entenderlo años después. Añade la fecha, la versión y las preguntas que aún esperan respuesta de la imprenta.
 
-Comprueba que realmente lo sean en el territorio donde publicas y que la reproducción concreta que tomas no tenga condiciones propias. Anota la fuente.
-
-### ¿Conviene usar siempre el formato más nuevo?
-
-No. Un formato reciente puede pesar menos y no abrirse en parte de los aparatos. Elige según tu público y prueba.
+**¿Debo medir el libro impreso cuando llegue?** Sí. Toma varios ejemplares, mide márgenes en páginas del comienzo, del centro y del final, y compara con la plantilla. Las diferencias pequeñas son normales; si son grandes o desiguales, fotografíalas con la regla visible y habla con la imprenta. Lo que aprendas servirá para fijar márgenes en el siguiente proyecto.
 
 ## Fuentes
 
-- W3C, EPUB 3.3, Recomendación. Qué respalda: los tipos de medios básicos de imagen, audio y fuentes, y la necesidad de alternativas para recursos externos a ellos (oficial, consultada el 2026-12-26).
-- W3C, EPUB 3.4, borrador de Recomendación Candidata. Qué respalda: la incorporación de AVIF y JPEG XL como tipos básicos (oficial, consultada el 2026-12-26).
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: los criterios sobre contenido multimedia, control de audio y destellos (oficial, consultada el 2026-12-26).
-- SIL International, SIL Open Font License, versión 1.1. Qué respalda: un ejemplo de licencia que permite incrustar y redistribuir fuentes con condiciones (sugerida, no consultada en esta versión).
-- W3C, Scalable Vector Graphics (SVG). Qué respalda: la descripción vectorial de imágenes (sugerida, no consultada en esta versión).
+- Jan Tschichold, *The Form of the Book*, Hartley & Marks. Qué respalda: proporciones de página y construcción de la mancha en la tradición del libro (ficha confirmada: https://lccn.loc.gov/91033828; consultada el 2026-12-25; contenido no consultado).
+- Josef Müller-Brockmann, *Sistemas de retículas*, Gustavo Gili. Qué respalda: principios de la retícula por columnas y módulos (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22Sistemas+de+ret%C3%ADculas%22&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado).
+- Andrew Haslam, *Book Design*, Laurence King. Qué respalda: formatos, márgenes, retículas y su relación con la producción (ficha confirmada: https://lccn.loc.gov/2005035900; consultada el 2026-12-25; contenido no consultado).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: relación entre proporciones, mancha y ritmo vertical (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- ISO 216, formatos de papel de las series A y B. Qué respalda: la existencia de tamaños normalizados de referencia, que no obligan a los formatos de libro (oficial; ficha confirmada: https://committee.iso.org/standard/36631.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica Photoshop, GIMP y tratamiento de imagen e Illustrator, Inkscape y vectores al libro digital, y se apoya en EPUB: estructura y paquete. Las descripciones se trabajan a fondo en Texto alternativo y descripciones de imágenes, y los permisos reaparecen en el bloque sobre propiedad intelectual y derechos. En la siguiente, Validación con EPUBCheck, comprobarás que todo lo que has declarado existe y cumple la especificación.
+Esta clase usa la medida estudiada en Legibilidad y lectura continua y el interlineado de Espaciado: interletra, interlínea, justificación. Se completará con las clases sobre formatos y tamaños de libro y sobre encuadernación rústica, tapa dura, cosido y hot-melt, donde verás por qué un libro abre como abre. También enlaza con las herramientas de maquetación de la parte sobre software.
+
+Ya tienes la página: su letra, su blanco y su lugar. En Jerarquías y estilos de párrafo convertirás esas decisiones en un sistema de estilos que se pueda aplicar a cientos de páginas y modificar sin rehacerlas a mano.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.05](../../26/05/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.07 →](../../26/07/README.md)**
+**[← Clase 26.05](../../26/05/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.07 →](../../26/07/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

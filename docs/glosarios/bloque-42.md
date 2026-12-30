@@ -1,153 +1,190 @@
-# 🧱 Glosario del bloque 42: Datos, analítica y economía editorial
+# 🧱 Glosario del bloque 42: Historia del libro y de la edición
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**143 términos**. [Ir a la guía del bloque](../../partes/42-datos-analitica-y-economia-editorial.md).
+**180 términos**. [Ir a la guía del bloque](../../partes/42-historia-del-libro-y-de-la-edicion.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [42.06](../../classes/42/06/README.md) · [42.16](../../classes/42/16/README.md) |
-| **Alerta** | alert | Señal de que algo requiere atención. | [42.05](../../classes/42/05/README.md) |
-| **Algoritmo** | algorithm | Pasos automáticos para ordenar o seleccionar. | [42.16](../../classes/42/16/README.md) |
-| **Anonimización** | anonymisation | Quitar o alterar datos que permitan identificar a una persona | [42.17](../../classes/42/17/README.md) |
-| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [42.14](../../classes/42/14/README.md) · [42.15](../../classes/42/15/README.md) |
-| **Atribución** | attribution | indicación de la fuente de la que procede algo | [42.06](../../classes/42/06/README.md) · [42.07](../../classes/42/07/README.md) |
-| **Autopublicación** | self-publishing | publicación donde el autor asume decisiones y costos | [42.15](../../classes/42/15/README.md) |
-| **Autoselección** | self-selection | Participan quienes deciden hacerlo | [42.04](../../classes/42/04/README.md) |
-| **Bitácora de limpieza** | cleaning log | Registro de cambios a los datos. | [42.18](../../classes/42/18/README.md) |
-| **canal** | channel | Medio por el que circula el texto, como el papel, el correo o la pantalla. | [42.03](../../classes/42/03/README.md) |
-| **Catálogo** | list, backlist | Conjunto de obras que publica una editorial | [42.13](../../classes/42/13/README.md) |
-| **Causalidad** | causality | Vínculo por el que un hecho provoca o complica otro | [42.10](../../classes/42/10/README.md) |
-| **Clasificación ABC** | ABC analysis | Grupos según aporte acumulado. | [42.13](../../classes/42/13/README.md) |
-| **Clave** | answer key | relación de respuestas esperadas y razones | [42.08](../../classes/42/08/README.md) |
-| **Cobertura** | Reach | Conjunto de canales y países a los que se llega de hecho | [42.01](../../classes/42/01/README.md) |
-| **Comparable** | comparable title | Libro parecido usado como referencia | [42.03](../../classes/42/03/README.md) · [42.11](../../classes/42/11/README.md) |
-| **Concentración** | concentration | Dependencia de una parte grande de una sola fuente, cliente o persona. | [42.16](../../classes/42/16/README.md) |
-| **Conciliación** | Reconciliation | Comprobación de que el registro coincide con el banco | [42.08](../../classes/42/08/README.md) |
-| **consentimiento** | consent | permiso informado para grabar o conservar datos | [42.17](../../classes/42/17/README.md) |
-| **Consignación** | consignment | Entrega de ejemplares que se pagan solo si se venden. | [42.01](../../classes/42/01/README.md) · [42.14](../../classes/42/14/README.md) |
-| **Contingencia** | contingency | reserva para imprevistos identificables pero no seguros | [42.16](../../classes/42/16/README.md) |
-| **Contrapeso** | counter-metric | Indicador que detecta el efecto indeseado de otro | [42.05](../../classes/42/05/README.md) |
-| **Contraste** | foil | Línea o personaje que hace visible algo por oposición | [42.09](../../classes/42/09/README.md) |
-| **Control** | Control | Acción que previene o detecta | [42.08](../../classes/42/08/README.md) |
-| **Conversión** | conversion | Transformación de un documento a otro formato. | [42.07](../../classes/42/07/README.md) |
-| **Correlación** | correlation | Tendencia de dos variables a variar juntas. | [42.10](../../classes/42/10/README.md) |
-| **Costo fijo** | Fixed cost | Gasto que no depende de las unidades vendidas | [42.14](../../classes/42/14/README.md) |
-| **Costo por resultado** | cost per result | Gasto dividido por acciones logradas. | [42.07](../../classes/42/07/README.md) |
-| **Dato** | datum | Algo observable o registrado que otros pueden comprobar | [42.01](../../classes/42/01/README.md) |
-| **Dato personal** | personal data | Información sobre una persona identificada o identificable. | [42.17](../../classes/42/17/README.md) |
-| **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [42.18](../../classes/42/18/README.md) |
-| **Demanda** | demand | Relación entre precio y cantidad comprada. | [42.12](../../classes/42/12/README.md) |
-| **Descatalogar** | to put out of print | Retirar un título de la oferta | [42.13](../../classes/42/13/README.md) |
-| **Descuento comercial** | Trade discount | Parte del precio de lista que se deja al vendedor | [42.14](../../classes/42/14/README.md) |
-| **Deseabilidad social** | social desirability | Responder lo que queda bien | [42.04](../../classes/42/04/README.md) |
-| **Desviación típica** | standard deviation | Distancia habitual respecto de la media. | [42.10](../../classes/42/10/README.md) |
-| **Devolución** | return | Ejemplar no vendido que regresa según las condiciones pactadas. | [42.02](../../classes/42/02/README.md) · [42.14](../../classes/42/14/README.md) |
-| **Días de stock** | days of inventory | Días que dura el inventario al ritmo actual. | [42.02](../../classes/42/02/README.md) |
-| **Distribuidora** | distributor | Empresa que almacena, envía, factura y gestiona devoluciones. | [42.14](../../classes/42/14/README.md) |
-| **Duplicado** | duplicate | Dos entradas del mismo documento | [42.08](../../classes/42/08/README.md) |
-| **eje truncado** | truncated axis | Eje que no comienza en cero. | [42.09](../../classes/42/09/README.md) |
-| **Elástica** | elastic | Valor absoluto mayor que uno. | [42.12](../../classes/42/12/README.md) |
-| **Elasticidad de precio** | price elasticity | Variación porcentual de cantidad entre la de precio. | [42.12](../../classes/42/12/README.md) |
-| **Error de pronóstico** | forecast error | Diferencia entre estimado y real. | [42.11](../../classes/42/11/README.md) |
-| **Escenario** | scenario | Hipótesis coherente de resultados | [42.11](../../classes/42/11/README.md) · [42.18](../../classes/42/18/README.md) |
-| **Estacionalidad** | seasonality | Variación que se repite según la época del año | [42.03](../../classes/42/03/README.md) |
-| **Etiqueta directa** | direct label | Nombre o valor junto al elemento. | [42.09](../../classes/42/09/README.md) |
-| **Evento clave** | key event | Acción marcada como importante en una herramienta. | [42.07](../../classes/42/07/README.md) |
-| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [42.16](../../classes/42/16/README.md) |
-| **Fecha de cobro** | earnings date | Momento en que el editor recibe el pago. | [42.06](../../classes/42/06/README.md) |
-| **Fecha de corte** | cut-off date | Límite tras el cual una contribución queda fuera. | [42.05](../../classes/42/05/README.md) |
-| **Fecha de transacción** | transaction date | Momento de la compra o reembolso. | [42.06](../../classes/42/06/README.md) |
-| **Ficha de indicador** | metric definition | Documento con fórmula, fuente y responsables. | [42.05](../../classes/42/05/README.md) |
-| **Ficha técnica** | specification sheet | Descripción de las características del libro a fabricar | [42.04](../../classes/42/04/README.md) |
-| **Finalidad** | purpose | Para qué se recogieron y se usan los datos. | [42.17](../../classes/42/17/README.md) |
-| **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [42.15](../../classes/42/15/README.md) |
-| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [42.13](../../classes/42/13/README.md) |
-| **Fuente de terceros** | third-party source | Dato producido por otra organización sobre hechos que te afectan. | [42.01](../../classes/42/01/README.md) |
-| **Fuente de tráfico** | traffic source | Origen de una visita. | [42.07](../../classes/42/07/README.md) |
-| **fuente primaria** | primary source | Material original respecto de la pregunta que se investiga. | [42.01](../../classes/42/01/README.md) |
-| **Fuente propia** | first-party source | Registro producido por tu organización o por ti. | [42.01](../../classes/42/01/README.md) |
-| **Gráfico de barras** | bar chart | Compara categorías por longitud. | [42.09](../../classes/42/09/README.md) |
-| **Gráfico de líneas** | line chart | Muestra cambio en el tiempo. | [42.09](../../classes/42/09/README.md) |
-| **Grupo de control** | control group | Sin el cambio, para comparar. | [42.12](../../classes/42/12/README.md) |
-| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [42.11](../../classes/42/11/README.md) · [42.15](../../classes/42/15/README.md) |
-| **Incidente de seguridad** | data breach | Pérdida o acceso indebido. | [42.17](../../classes/42/17/README.md) |
-| **Indicador** | indicator | Señal observable que ayuda a comparar, sin decidir sola | [42.18](../../classes/42/18/README.md) |
-| **Indicador adelantado** | leading indicator | Señal previa a un resultado. | [42.05](../../classes/42/05/README.md) |
-| **Indicador rezagado** | lagging indicator | Medida de lo ya ocurrido. | [42.05](../../classes/42/05/README.md) |
-| **Inelástica** | inelastic | Valor absoluto menor que uno. | [42.12](../../classes/42/12/README.md) |
-| **Ingreso neto** | net receipts | Lo que recibe la editorial tras las deducciones definidas | [42.02](../../classes/42/02/README.md) · [42.12](../../classes/42/12/README.md) |
-| **Ingreso total** | total revenue | Precio por unidades. | [42.12](../../classes/42/12/README.md) |
-| **Licencia** | licence | Autorización de uso bajo condiciones | [42.15](../../classes/42/15/README.md) |
-| **Margen de contribución** | Contribution margin | Ingreso neto menos costos variables | [42.02](../../classes/42/02/README.md) |
-| **Margen de error** | margin of error | Rango de incertidumbre de una medición | [42.04](../../classes/42/04/README.md) |
-| **Margen directo** | direct margin | Ingreso menos costos atribuibles. | [42.13](../../classes/42/13/README.md) |
-| **Margen por ejemplar** | unit margin | Lo que queda de cada venta tras sus costos | [42.15](../../classes/42/15/README.md) |
-| **Margen unitario** | unit margin | Lo que te queda por ejemplar antes de publicidad | [42.12](../../classes/42/12/README.md) |
-| **media** | mean | Suma de los valores dividida por su número. | [42.10](../../classes/42/10/README.md) |
-| **mediana** | median | Valor central de los datos ordenados. | [42.10](../../classes/42/10/README.md) |
-| **Mercado** | marketplace | Versión de una tienda para un país o región. | [42.03](../../classes/42/03/README.md) |
-| **Mercado atendible** | serviceable available market | Parte del total que tu oferta puede alcanzar. | [42.03](../../classes/42/03/README.md) |
-| **Mercado total** | total addressable market | Toda la demanda de la categoría definida. | [42.03](../../classes/42/03/README.md) |
-| **Métrica de contrapeso** | counter-metric | Medida que vigila efectos no deseados. | [42.07](../../classes/42/07/README.md) |
-| **Minimización de datos** | data minimisation | Recoger solo lo necesario. | [42.07](../../classes/42/07/README.md) · [42.17](../../classes/42/17/README.md) |
-| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [42.04](../../classes/42/04/README.md) · [42.10](../../classes/42/10/README.md) |
-| **Muestra aleatoria** | random sample | Subconjunto elegido de modo que cada elemento tenga la misma posibilidad. | [42.04](../../classes/42/04/README.md) |
-| **No respuesta** | nonresponse | Personas seleccionadas que no contestan. | [42.04](../../classes/42/04/README.md) |
-| **Novedad** | new release | Título recién publicado o a punto de salir | [42.13](../../classes/42/13/README.md) |
-| **Nube de puntos** | scatter plot | Muestra pares de valores. | [42.09](../../classes/42/09/README.md) |
-| **Página normalizada** | standard page | Unidad de extensión definida por caracteres o palabras | [42.06](../../classes/42/06/README.md) |
-| **Panel de control** | dashboard | Vista con pocos indicadores para seguir un negocio. | [42.05](../../classes/42/05/README.md) |
-| **Parámetro de campaña** | UTM parameter | Etiqueta en un enlace para identificar la campaña. | [42.07](../../classes/42/07/README.md) |
-| **Pedido procesado** | processed order | Compra que la tienda ya validó según su regla. | [42.06](../../classes/42/06/README.md) |
-| **Pequeños múltiplos** | small multiples | Gráficos repetidos con la misma escala. | [42.09](../../classes/42/09/README.md) |
-| **Periodo de recuerdo** | recall period | Plazo sobre el que se pregunta. | [42.04](../../classes/42/04/README.md) |
-| **Plataforma** | platform | Servicio que publica, distribuye o vende la obra | [42.16](../../classes/42/16/README.md) |
-| **Plazo de reposición** | lead time | Tiempo entre pedir y disponer de los ejemplares. | [42.02](../../classes/42/02/README.md) |
-| **Población** | Population | Conjunto del que se quiere afirmar algo | [42.04](../../classes/42/04/README.md) |
-| **Ponderación** | weighting | Ajuste del peso de cada respuesta para corregir desequilibrios. | [42.04](../../classes/42/04/README.md) |
-| **Porción obtenible** | serviceable obtainable market | Lo que puedes ganar con tus recursos y plazo. | [42.03](../../classes/42/03/README.md) |
-| **Portafolio** | portfolio | Selección comentada de trabajos que muestra capacidades y progreso | [42.13](../../classes/42/13/README.md) |
-| **Precio de referencia** | reference price | Precio que el comprador espera pagar. | [42.12](../../classes/42/12/README.md) |
-| **Precio de venta al público** | retail price | Importe que paga quien compra el libro. | [42.14](../../classes/42/14/README.md) |
-| **Pregunta de decisión** | decision question | Pregunta que orienta una acción. | [42.18](../../classes/42/18/README.md) |
-| **Preventa** | presale | Venta antes de publicar, con pago del comprador. | [42.11](../../classes/42/11/README.md) |
-| **Principio de Pareto** | Pareto principle | Idea de que pocos elementos concentran gran parte. | [42.13](../../classes/42/13/README.md) |
-| **Pronóstico** | Forecast | Estimación de un resultado con datos y margen | [42.11](../../classes/42/11/README.md) |
-| **Prueba A/B** | A/B test | Comparación de dos versiones con grupos distintos. | [42.07](../../classes/42/07/README.md) |
-| **Punto de equilibrio** | break-even point | Ventas necesarias para cubrir los costes | [42.14](../../classes/42/14/README.md) · [42.15](../../classes/42/15/README.md) |
-| **Punto de pedido** | reorder point | Nivel de existencias que activa un nuevo encargo | [42.02](../../classes/42/02/README.md) |
-| **Rango** | range | Máximo menos mínimo. | [42.10](../../classes/42/10/README.md) |
-| **Ranking** | Sales rank | Posición relativa de un título dentro de una lista y un momento | [42.16](../../classes/42/16/README.md) |
-| **Reedición** | new edition | Nueva versión con cambios. | [42.13](../../classes/42/13/README.md) |
-| **Reembolso** | refund | Devolución del dinero de una compra. | [42.06](../../classes/42/06/README.md) |
-| **Referencia absoluta** | absolute reference | Celda que no cambia al copiar la fórmula. | [42.08](../../classes/42/08/README.md) |
-| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [42.14](../../classes/42/14/README.md) · [42.15](../../classes/42/15/README.md) |
-| **Regalía estimada** | estimated royalty | Cálculo provisional antes del cierre o pago. | [42.06](../../classes/42/06/README.md) |
-| **Regresión a la media** | regression to the mean | Vuelta hacia el promedio tras un extremo. | [42.10](../../classes/42/10/README.md) |
-| **Reidentificación** | re-identification | Volver a saber de quién es un dato. | [42.17](../../classes/42/17/README.md) |
-| **Reimpresión** | reprint | Nueva producción del mismo producto sin cambios que lo distingan. | [42.11](../../classes/42/11/README.md) |
-| **Rotación de inventario** | inventory turnover | Ventas respecto del stock en un periodo. | [42.02](../../classes/42/02/README.md) |
-| **saturación** | saturation | Intensidad de un color. | [42.03](../../classes/42/03/README.md) |
-| **Segmento** | Segment | Unidad en que se divide el texto | [42.03](../../classes/42/03/README.md) |
-| **Sesgo** | bias | Inclinación que distorsiona un juicio sin ser advertida. | [42.01](../../classes/42/01/README.md) |
-| **Sesgo de supervivencia** | survivorship bias | Mirar solo a quienes tuvieron éxito | [42.01](../../classes/42/01/README.md) |
-| **Seudonimización** | pseudonymization | Sustituir identificadores conservando una clave aparte | [42.17](../../classes/42/17/README.md) |
-| **Tabla dinámica** | pivot table | Resumen agrupado y reorganizable. | [42.08](../../classes/42/08/README.md) |
-| **Tabla ordenada** | tidy table | Una fila por hecho y una columna por atributo. | [42.08](../../classes/42/08/README.md) |
-| **Tasa de devolución** | Return rate | Devueltos sobre entregados de un lote o acumulado | [42.02](../../classes/42/02/README.md) |
-| **Tendencia** | trend | Cambio sostenido en varios periodos. | [42.03](../../classes/42/03/README.md) |
-| **texto alternativo** | alt text | Texto que cumple la función de una imagen para quien no la ve. | [42.09](../../classes/42/09/README.md) · [42.18](../../classes/42/18/README.md) |
-| **Tirada** | print run | Número de ejemplares impresos en una vez | [42.11](../../classes/42/11/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [42.01](../../classes/42/01/README.md) · [42.05](../../classes/42/05/README.md) · [42.18](../../classes/42/18/README.md) |
-| **Triangulación** | triangulation | Apoyo de una afirmación en fuentes independientes. | [42.01](../../classes/42/01/README.md) |
-| **Umbral** | threshold | valor mínimo acordado | [42.05](../../classes/42/05/README.md) |
-| **Validación de datos** | data validation | Restricción de lo que se puede ingresar. | [42.08](../../classes/42/08/README.md) |
-| **Valor esperado** | expected value | Promedio ponderado por probabilidades supuestas. | [42.11](../../classes/42/11/README.md) |
-| **Variable de confusión** | confounder | Factor que influye en las dos variables observadas. | [42.10](../../classes/42/10/README.md) |
-| **Venta bruta** | gross sales | Unidades entregadas al canal en un periodo. | [42.02](../../classes/42/02/README.md) |
-| **Venta neta** | net sales | Ventas después de restar devoluciones. | [42.02](../../classes/42/02/README.md) |
-| **Ventana de atribución** | attribution window | Plazo en que se cuenta esa asignación. | [42.06](../../classes/42/06/README.md) |
-| **Visibilidad** | Visibility | Presencia y reconocimiento de quien traduce | [42.16](../../classes/42/16/README.md) |
+| **Agente literario** | literary agent | Intermediario que representa a autores y negocia derechos | [42.14](../../classes/42/14/README.md) |
+| **Aldina** | Aldine edition | Edición del taller de Aldo y sus sucesores. | [42.07](../../classes/42/07/README.md) |
+| **Alfabetización** | literacy | Capacidad de leer y escribir, con distintos grados. | [42.10](../../classes/42/10/README.md) |
+| **Amate** | amate, bark paper | Superficie de corteza golpeada usada en Mesoamérica. | [42.04](../../classes/42/04/README.md) |
+| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [42.14](../../classes/42/14/README.md) |
+| **Aparato** | apparatus | Notas, variantes y comentarios que acompañan un texto. | [42.07](../../classes/42/07/README.md) · [42.12](../../classes/42/12/README.md) |
+| **Arte de la lengua** | grammar | Gramática de una lengua, en el uso de la época. | [42.09](../../classes/42/09/README.md) |
+| **autocensura** | self-censorship | Exclusión preventiva sin petición | [42.13](../../classes/42/13/README.md) · [42.19](../../classes/42/19/README.md) |
+| **Autopublicación** | self-publishing | publicación donde el autor asume decisiones y costos | [42.18](../../classes/42/18/README.md) |
+| **Biblioteca circulante** | circulating library | Servicio de préstamo de libros por cuota. | [42.10](../../classes/42/10/README.md) |
+| **Biblioteca pública** | public library | Biblioteca abierta a toda la población de un territorio. | [42.20](../../classes/42/20/README.md) |
+| **Bifolio** | bifolium | Hoja doblada que forma dos folios | [42.02](../../classes/42/02/README.md) |
+| **Bolsillo de masas** | Mass-market paperback | Edición pequeña y económica de gran tirada | [42.15](../../classes/42/15/README.md) |
+| **Caja de escritura** | written area | Zona de la página destinada al texto. | [42.02](../../classes/42/02/README.md) |
+| **Cálamo** | reed pen | Caña preparada para escribir con tinta. | [42.01](../../classes/42/01/README.md) |
+| **Canibalización** | cannibalization | Ventas que una obra quita a otra del mismo autor. | [42.15](../../classes/42/15/README.md) |
+| **Cartonera** | Cardboard publisher | Proyecto que encuaderna con cubiertas de cartón pintadas a mano | [42.16](../../classes/42/16/README.md) |
+| **Catálogo** | list, backlist | Conjunto de obras que publica una editorial | [42.20](../../classes/42/20/README.md) |
+| **Celulosa** | cellulose | Componente fibroso de las plantas que forma la hoja. | [42.04](../../classes/42/04/README.md) |
+| **censura** | censorship | Impedir el acceso a ideas | [42.19](../../classes/42/19/README.md) |
+| **Censura previa** | prior restraint | Control que impide difundir antes de publicar. | [42.08](../../classes/42/08/README.md) · [42.13](../../classes/42/13/README.md) · [42.19](../../classes/42/19/README.md) |
+| **Clasificación** | classification | Ordenación de documentos por tema mediante un sistema de símbolos. | [42.20](../../classes/42/20/README.md) |
+| **Códice** | Codex | Libro manuscrito; en América incluye libros pictográficos | [42.02](../../classes/42/02/README.md) |
+| **Códice mesoamericano** | Mesoamerican codex | Libro plegado o en tira con imágenes y signos. | [42.09](../../classes/42/09/README.md) |
+| **Colección** | series | Conjunto de libros bajo un nombre editorial común. | [42.12](../../classes/42/12/README.md) |
+| **colofón** | colophon | nota final sobre la impresión o fabricación | [42.01](../../classes/42/01/README.md) · [42.03](../../classes/42/03/README.md) · [42.06](../../classes/42/06/README.md) · [42.13](../../classes/42/13/README.md) |
+| **Componedor** | composing stick | Regla donde se arman las líneas. | [42.05](../../classes/42/05/README.md) |
+| **Concentración** | concentration | Dependencia de una parte grande de una sola fuente, cliente o persona. | [42.14](../../classes/42/14/README.md) |
+| **Conglomerado** | Conglomerate | Grupo que reúne empresas de varios negocios | [42.14](../../classes/42/14/README.md) |
+| **Consignación** | consignment | Entrega de ejemplares que se pagan solo si se venden. | [42.16](../../classes/42/16/README.md) |
+| **Contaminación** | contamination | Mezcla en una copia de lecturas de varios modelos. | [42.03](../../classes/42/03/README.md) |
+| **Control de autoridad** | Authority control | Forma normalizada de nombres y materias | [42.20](../../classes/42/20/README.md) |
+| **Cooperativa** | Cooperative | Organización propiedad de sus miembros con reglas propias | [42.16](../../classes/42/16/README.md) |
+| **Copyright** | Copyright | Derecho de copia de tradición anglosajona | [42.21](../../classes/42/21/README.md) |
+| **Costo fijo** | Fixed cost | Gasto que no depende de las unidades vendidas | [42.05](../../classes/42/05/README.md) · [42.15](../../classes/42/15/README.md) |
+| **Costo marginal** | marginal cost | Costo adicional de producir un ejemplar más. | [42.17](../../classes/42/17/README.md) |
+| **Costo unitario** | unit cost | Costo de fabricación dividido por ejemplares recibidos | [42.15](../../classes/42/15/README.md) |
+| **Criterio de selección** | selection criterion | Regla explícita para decidir qué entra | [42.12](../../classes/42/12/README.md) |
+| **Cuaderno** | quire, gathering | Grupo de bifolios cosidos juntos | [42.02](../../classes/42/02/README.md) |
+| **Cuneiforme** | cuneiform | Escritura de signos en forma de cuña impresos en arcilla u otras superficies | [42.01](../../classes/42/01/README.md) |
+| **Cursiva o itálica** | italic | Letra inclinada inspirada en la escritura manual humanística. | [42.07](../../classes/42/07/README.md) |
+| **Decisión robusta** | Robust decision | Decisión útil en varios futuros | [42.22](../../classes/42/22/README.md) |
+| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [42.20](../../classes/42/20/README.md) |
+| **Derecho de autor** | copyright / author's rights | Protección legal de obras, con alcance según cada país | [42.21](../../classes/42/21/README.md) |
+| **Derechos morales** | moral rights | Facultades ligadas a la persona del autor, como la autoría y la integridad | [42.21](../../classes/42/21/README.md) |
+| **Derechos patrimoniales** | economic rights | Explotación de la obra | [42.21](../../classes/42/21/README.md) |
+| **Descuento mayorista** | wholesale discount | Rebaja del precio de lista concedida a la cadena de venta. | [42.18](../../classes/42/18/README.md) |
+| **Devolución** | return | Ejemplar no vendido que regresa según las condiciones pactadas. | [42.15](../../classes/42/15/README.md) |
+| **Director de colección** | Series editor | Persona que responde por la coherencia y la selección de una serie | [42.12](../../classes/42/12/README.md) |
+| **Distribuidora intermediaria** | Aggregator | Servicio que envía un libro a varias tiendas | [42.18](../../classes/42/18/README.md) |
+| **Doctrina cristiana** | catechism | Libro de enseñanza de la fe, a menudo en preguntas y respuestas. | [42.09](../../classes/42/09/README.md) |
+| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [42.21](../../classes/42/21/README.md) |
+| **Economía de escala** | economy of scale | Reducción del costo unitario al producir más. | [42.11](../../classes/42/11/README.md) |
+| **Edición pagada por el autor** | Vanity press | Empresa que publica cobrando al autor | [42.18](../../classes/42/18/README.md) |
+| **Editio princeps** | first printed edition | Primera edición impresa de una obra antigua. | [42.07](../../classes/42/07/README.md) |
+| **Editorial** | leading article, editorial | Texto de opinión que expresa la posición institucional de un medio. | [42.13](../../classes/42/13/README.md) |
+| **Editorial estatal** | State publisher | Casa propiedad del Estado con fines definidos por él | [42.13](../../classes/42/13/README.md) |
+| **Editorial independiente** | independent press | sello que opera fuera de grandes grupos, con criterio propio | [42.16](../../classes/42/16/README.md) |
+| **Ejemplar modelo** | exemplar | Copia que se toma como fuente para hacer otra. | [42.03](../../classes/42/03/README.md) |
+| **Encolado** | sizing | Tratamiento que controla la absorción de tinta | [42.04](../../classes/42/04/README.md) |
+| **Encuadernación editorial** | publisher's binding | Cubierta que el editor entrega con el libro. | [42.11](../../classes/42/11/README.md) |
+| **EPUB** | EPUB | Formato abierto de publicación digital pensado para adaptarse | [42.17](../../classes/42/17/README.md) |
+| **Escenario** | scenario | Hipótesis coherente de resultados | [42.22](../../classes/42/22/README.md) |
+| **Escritura continua** | scriptio continua | Escritura sin separación entre palabras. | [42.01](../../classes/42/01/README.md) |
+| **Estema** | stemma | Esquema de relaciones entre testimonios. | [42.03](../../classes/42/03/README.md) |
+| **Estereotipia** | stereotyping | Impresión desde planchas fundidas de una composición | [42.11](../../classes/42/11/README.md) |
+| **Estudio de caso** | Case study | Situación concreta examinada para aprender o investigar | [42.14](../../classes/42/14/README.md) |
+| **Excepción** | exception | Caso que se aparta de una regla. | [42.21](../../classes/42/21/README.md) |
+| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [42.18](../../classes/42/18/README.md) |
+| **Expurgo** | weeding | Retirada razonada de materiales de la colección. | [42.08](../../classes/42/08/README.md) · [42.20](../../classes/42/20/README.md) |
+| **Fanzine** | zine | Publicación autogestionada de bajo costo y tirada pequeña. | [42.16](../../classes/42/16/README.md) |
+| **Filigrana** | watermark | Marca de agua del papel | [42.04](../../classes/42/04/README.md) |
+| **Filología** | philology | Estudio de la lengua y la historia de los textos | [42.07](../../classes/42/07/README.md) |
+| **Folio** | folio, leaf | Hoja con dos caras | [42.02](../../classes/42/02/README.md) |
+| **Folletín** | serialized fiction | Obra con final previsto que se publica por partes. | [42.10](../../classes/42/10/README.md) |
+| **Fomento del libro** | Book promotion policy | Medidas públicas de apoyo a creación, edición y lectura | [42.13](../../classes/42/13/README.md) |
+| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [42.12](../../classes/42/12/README.md) · [42.14](../../classes/42/14/README.md) |
+| **Forma** | forme | Conjunto de páginas compuestas y fijadas en un marco para imprimir. | [42.05](../../classes/42/05/README.md) |
+| **Formato** | trim size | Tamaño de la página cortada | [42.06](../../classes/42/06/README.md) |
+| **Gaceta** | gazette | Publicación periódica de noticias, a menudo autorizada por el gobierno. | [42.10](../../classes/42/10/README.md) |
+| **Gestión de derechos digitales** | Digital rights management (DRM) | Mecanismo técnico que restringe copia y uso de un archivo | [42.17](../../classes/42/17/README.md) |
+| **Glosa** | glosa | Composición que desarrolla y cita los versos de una estrofa inicial | [42.02](../../classes/42/02/README.md) |
+| **Grupo editorial** | publishing group | Organización propietaria de varios sellos y recursos comunes. | [42.13](../../classes/42/13/README.md) |
+| **Hemeroteca** | newspaper archive | Colección de periódicos y revistas | [42.10](../../classes/42/10/README.md) |
+| **Horizonte** | scope | Criterio de término del proyecto | [42.22](../../classes/42/22/README.md) |
+| **Humanismo** | humanism | Movimiento centrado en el estudio de lenguas y obras clásicas. | [42.07](../../classes/42/07/README.md) |
+| **Iluminación** | illumination | Decoración de un manuscrito con colores y metales. | [42.03](../../classes/42/03/README.md) |
+| **Imposición** | imposition | Disposición de las páginas en el pliego | [42.05](../../classes/42/05/README.md) |
+| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [42.18](../../classes/42/18/README.md) |
+| **Incertidumbre crítica** | Critical uncertainty | Factor de gran efecto y resultado desconocido | [42.22](../../classes/42/22/README.md) |
+| **Incipit** | incipit | Primeras palabras con que comienza un texto. | [42.06](../../classes/42/06/README.md) |
+| **Incunable** | incunable | Libro impreso con tipos móviles antes del año 1501. | [42.06](../../classes/42/06/README.md) |
+| **Índice** | index | Estructura preparada para encontrar registros. | [42.19](../../classes/42/19/README.md) |
+| **Índice de libros prohibidos** | index of prohibited books | Lista de obras vetadas por una autoridad religiosa | [42.08](../../classes/42/08/README.md) |
+| **Interpolación** | Interpolation | Añadido del citante, entre corchetes, dentro de una cita | [42.03](../../classes/42/03/README.md) |
+| **Libro electrónico** | E-book | Obra preparada para leerse en un aparato con pantalla | [42.17](../../classes/42/17/README.md) |
+| **Licencia** | licence | Autorización de uso bajo condiciones | [42.09](../../classes/42/09/README.md) |
+| **Licencia de imprenta** | Printing license | Permiso exigido para imprimir | [42.19](../../classes/42/19/README.md) |
+| **Licencia de impresión** | printing licence | Permiso previo para imprimir una obra. | [42.08](../../classes/42/08/README.md) |
+| **Licencia de reedición** | Reprint license | Permiso para publicar una obra en otra edición a cambio de pago | [42.15](../../classes/42/15/README.md) |
+| **Lignina** | lignin | Componente de la madera que favorece el amarilleo | [42.11](../../classes/42/11/README.md) |
+| **Linotipia** | Linotype | Máquina que funde líneas enteras a partir de un teclado. | [42.11](../../classes/42/11/README.md) |
+| **Máquina Fourdrinier** | Fourdrinier machine | Máquina que fabrica papel en banda continua. | [42.11](../../classes/42/11/README.md) |
+| **Marca de editor** | publisher's mark | Signo que identifica al responsable de la edición. | [42.07](../../classes/42/07/README.md) |
+| **Marca de impresor** | printer's device | Emblema que identifica un taller. | [42.06](../../classes/42/06/README.md) |
+| **Matriz** | matrix | Molde del que se funde la letra | [42.05](../../classes/42/05/README.md) |
+| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [42.17](../../classes/42/17/README.md) |
+| **Mimeógrafo** | Mimeograph | Duplicador que imprime a través de una matriz perforada | [42.16](../../classes/42/16/README.md) |
+| **Modelo de agencia** | Agency model | El editor fija el precio y la tienda cobra comisión | [42.17](../../classes/42/17/README.md) |
+| **Moderación de contenido** | Content moderation | Aplicación de reglas por una plataforma | [42.19](../../classes/42/19/README.md) |
+| **Molde** | mould | Bastidor con rejilla que recoge la capa de fibras. | [42.04](../../classes/42/04/README.md) |
+| **Molde de mano** | hand mould | Instrumento ajustable para fundir tipos. | [42.05](../../classes/42/05/README.md) |
+| **Monotipia** | Monotype | Sistema que funde caracteres sueltos con teclado y cinta. | [42.11](../../classes/42/11/README.md) |
+| **Novela por entregas** | Serial novel | Obra publicada en partes sucesivas | [42.10](../../classes/42/10/README.md) |
+| **Objeción** | objection, counterargument | razón en contra que el argumento debe atender | [42.19](../../classes/42/19/README.md) |
+| **Obscenidad** | Obscenity | Categoría jurídica variable con la que se han prohibido obras; su alcance depende de la ley aplicable | [42.19](../../classes/42/19/README.md) |
+| **Octavo** | octavo | Formato obtenido doblando tres veces el pliego. | [42.07](../../classes/42/07/README.md) |
+| **Opción** | option | Preferencia sobre una obra o derecho futuro | [42.14](../../classes/42/14/README.md) |
+| **Óstracon** | ostracon | Fragmento de cerámica o piedra usado para escribir | [42.01](../../classes/42/01/README.md) |
+| **Palimpsesto** | palimpsest | Soporte reutilizado sobre un texto borrado. | [42.02](../../classes/42/02/README.md) |
+| **Panfleto** | Tract | Texto que antepone la consigna al examen | [42.08](../../classes/42/08/README.md) |
+| **Papel de trapo** | rag paper | Papel hecho con fibras de tejidos usados. | [42.04](../../classes/42/04/README.md) |
+| **Papiro** | papyrus | Soporte vegetal; por extensión, manuscrito sobre él | [42.01](../../classes/42/01/README.md) |
+| **Pasta** | pulp | Suspensión de fibras en agua de la que se hace el papel. | [42.04](../../classes/42/04/README.md) |
+| **Pasta mecánica** | Mechanical pulp | Fibra obtenida por molienda, con lignina | [42.11](../../classes/42/11/README.md) |
+| **Pecia** | pecia | Cuaderno de un modelo alquilado para copiar | [42.03](../../classes/42/03/README.md) |
+| **Periodicidad** | publication frequency | Ritmo declarado de publicación | [42.10](../../classes/42/10/README.md) |
+| **Pie de imprenta falso** | false imprint | Datos de lugar o impresor inventados para ocultar el origen. | [42.08](../../classes/42/08/README.md) |
+| **Plaquette** | chapbook | Cuadernillo breve de poemas o textos | [42.16](../../classes/42/16/README.md) |
+| **Pliego suelto** | broadside, chapbook | Impreso breve y barato de circulación popular. | [42.10](../../classes/42/10/README.md) |
+| **Pragmática** | royal decree | Disposición real con fuerza de ley. | [42.09](../../classes/42/09/README.md) |
+| **Preliminares** | front matter | Páginas previas al texto: portada, créditos, índice | [42.09](../../classes/42/09/README.md) |
+| **Prensa de cilindro** | cylinder press | Máquina que imprime presionando con un cilindro. | [42.11](../../classes/42/11/README.md) |
+| **Preservación** | preservation | Conservación del contenido a largo plazo | [42.20](../../classes/42/20/README.md) |
+| **Préstamo interbibliotecario** | interlibrary loan | Servicio por el que una biblioteca obtiene materiales de otra. | [42.20](../../classes/42/20/README.md) |
+| **Preventa** | presale | Venta antes de publicar, con pago del comprador. | [42.18](../../classes/42/18/README.md) |
+| **Privilegio** | privilege | Concesión exclusiva otorgada por una autoridad. | [42.06](../../classes/42/06/README.md) · [42.07](../../classes/42/07/README.md) · [42.08](../../classes/42/08/README.md) |
+| **Privilegio de impresión** | printing privilege | Concesión de una autoridad para imprimir en exclusiva | [42.21](../../classes/42/21/README.md) |
+| **Procedencia** | provenance | Recorrido de un documento desde su origen hasta quien lo examina. | [42.06](../../classes/42/06/README.md) |
+| **Pronóstico** | Forecast | Estimación de un resultado con datos y margen | [42.22](../../classes/42/22/README.md) |
+| **Puntizones y corondeles** | laid lines and chain lines | Líneas que deja la rejilla del molde. | [42.04](../../classes/42/04/README.md) |
+| **Punto de equilibrio** | break-even point | Ventas necesarias para cubrir los costes | [42.15](../../classes/42/15/README.md) |
+| **Punzón** | punch | Barra con el signo tallado para estampar la matriz | [42.05](../../classes/42/05/README.md) |
+| **Quipu** | khipu | Conjunto de cordones anudados para registrar información en los Andes. | [42.09](../../classes/42/09/README.md) |
+| **Recto y verso** | recto and verso | Cara delantera y trasera del folio | [42.02](../../classes/42/02/README.md) |
+| **Reforma** | Reformation | Movimientos del siglo dieciséis que rompieron con la autoridad de Roma. | [42.08](../../classes/42/08/README.md) |
+| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [42.18](../../classes/42/18/README.md) |
+| **Registro de embarque** | ship manifest | Lista de mercancías cargadas en un barco. | [42.09](../../classes/42/09/README.md) |
+| **Resma** | Ream | Paquete de hojas, habitualmente quinientas | [42.04](../../classes/42/04/README.md) |
+| **Rollo** | scroll | Libro en forma de tira enrollada | [42.01](../../classes/42/01/README.md) |
+| **Rotativa** | rotary press | Prensa en que la forma es cilíndrica y gira. | [42.11](../../classes/42/11/README.md) |
+| **Rúbrica** | rubric | Criterios y niveles explícitos para calificar un desempeño | [42.03](../../classes/42/03/README.md) |
+| **Rubricador** | rubricator | Persona que añadía letras y signos en color. | [42.06](../../classes/42/06/README.md) |
+| **Rústica** | paperback | Encuadernación con cubierta flexible | [42.15](../../classes/42/15/README.md) |
+| **Samizdat** | Samizdat | Copia y circulación clandestina de textos prohibidos o no publicables | [42.16](../../classes/42/16/README.md) |
+| **Scriptorium** | scriptorium | Espacio dedicado a la copia de manuscritos | [42.03](../../classes/42/03/README.md) |
+| **Sello** | imprint | Marca editorial con catálogo e identidad propios. | [42.12](../../classes/42/12/README.md) |
+| **Sentido de fibra** | grain direction | Orientación predominante de las fibras en la hoja. | [42.04](../../classes/42/04/README.md) |
+| **Señal** | cue | Situación reconocible que indica que es momento de actuar. | [42.22](../../classes/42/22/README.md) |
+| **sesgo de confirmación** | confirmation bias | Tendencia a favorecer lo que confirma una creencia previa. | [42.22](../../classes/42/22/README.md) |
+| **Sesgo de supervivencia** | survivorship bias | Mirar solo a quienes tuvieron éxito | [42.01](../../classes/42/01/README.md) · [42.14](../../classes/42/14/README.md) |
+| **Signatura de cuaderno** | signature | Marca al pie para ordenar los cuadernos. | [42.06](../../classes/42/06/README.md) |
+| **Soporte** | medium | Medio en que se recibe el texto: papel, pantalla o sonido | [42.01](../../classes/42/01/README.md) |
+| **supuesto** | assumption | Dato que se da por cierto sin haberlo comprobado. | [42.22](../../classes/42/22/README.md) |
+| **Suscripción** | subscription | Pago periódico por acceso a un catálogo | [42.10](../../classes/42/10/README.md) |
+| **Sustitución de importaciones** | Import substitution | Producir en el país lo que antes se traía de fuera | [42.13](../../classes/42/13/README.md) |
+| **Tablilla encerada** | wax tablet | Pieza de madera con cera sobre la que se escribe con punzón y se borra. | [42.01](../../classes/42/01/README.md) |
+| **Taller sucursal** | branch workshop | Taller que depende de una empresa situada en otro lugar. | [42.09](../../classes/42/09/README.md) |
+| **Tasa** | rate | Cantidad referida a una base común, como habitantes. | [42.08](../../classes/42/08/README.md) |
+| **Testigo** | witness | Manuscrito, versión o cita que informa sobre una lectura. | [42.03](../../classes/42/03/README.md) |
+| **Texto adaptable** | reflowable | Contenido que se recompone según la pantalla | [42.17](../../classes/42/17/README.md) |
+| **Tinta electrónica** | e-ink | Pantalla que simula la reflexión del papel | [42.17](../../classes/42/17/README.md) |
+| **Tipo móvil** | movable type | Pieza individual con un signo en relieve, reutilizable | [42.05](../../classes/42/05/README.md) |
+| **Tirada** | print run | Número de ejemplares impresos en una vez | [42.05](../../classes/42/05/README.md) · [42.12](../../classes/42/12/README.md) |
+| **Título ancla** | Anchor title | Obra conocida que da visibilidad a los demás volúmenes | [42.12](../../classes/42/12/README.md) |
+| **Título corriente** | running title | Título repetido en la parte superior de las páginas para orientar. | [42.02](../../classes/42/02/README.md) |
+| **Trato nacional** | national treatment | Dar a autores extranjeros la misma protección que a los propios. | [42.21](../../classes/42/21/README.md) |
+| **Variante** | variant | una de varias formas posibles de lo mismo | [42.03](../../classes/42/03/README.md) |
+| **Volumen facticio** | composite volume | Códice formado por partes de origen distinto reunidas después. | [42.02](../../classes/42/02/README.md) |
+| **Xilografía** | woodblock printing | Impresión a partir de bloques de madera tallados. | [42.05](../../classes/42/05/README.md) |

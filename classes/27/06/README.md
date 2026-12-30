@@ -1,490 +1,396 @@
 <div align="center">
 
-# 📗 Clase 27.06 — ONIX para libros
+# 📗 Clase 27.06 — Imágenes, fuentes y multimedia en EPUB
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 6 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 6 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.05](../../27/05/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.07 →](../../27/07/README.md)**
+**[← Clase 27.05](../../27/05/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.07 →](../../27/07/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-Ya tienes los ingredientes: identificadores, materias y el criterio de que cada dato vive en una ficha maestra. Esta clase responde al problema de cómo llegan a decenas de receptores sin que alguien los teclee decenas de veces. Ayuda haber visto alguna vez un archivo XML, es decir, un texto con etiquetas que abren y cierran; no necesitas programar.
+Sabes abrir un EPUB y declarar recursos en el manifiesto, como viste en EPUB: estructura y paquete, y escribir un estilo que no desborde imágenes, según CSS para ebooks y compatibilidad en lectores. De la parte 25 traes la experiencia de preparar imágenes en Photoshop, GIMP y tratamiento de imagen y de dibujar vectores en Illustrator, Inkscape y vectores. Aquí juntas todo eso para decidir qué entra en el libro, con qué peso, con qué permiso y con qué alternativa.
 
-El caso conductor es inventado. Julia Sandoval, de Ediciones Tres Orillas, envía cada semana a su distribuidora un archivo con los cambios del catálogo. Un lunes, la distribuidora contesta que un producto fue rechazado y que otro «se publica con el precio equivocado». El archivo, abierto con un editor de texto, es una pared de etiquetas. Julia solo sabe leer las primeras líneas.
+El caso es inventado. Marina Ortiz prepara *Cuaderno de aves de la laguna*, una guía ilustrada de la autora ficticia Elena Soto. El EPUB de prueba pesa demasiado, tarda en abrir en un aparato modesto y las fotografías son enormes, algunas tomadas directamente del teléfono. El libro además usa una tipografía que alguien «encontró» en una computadora y una grabación del canto de un ave que nadie sabe de quién es.
 
-Al terminar habrás leído y anotado un registro ONIX de un título, identificando cada bloque y explicando con tus palabras qué dice cada campo importante.
+Vas a producir un EPUB con imágenes optimizadas, una fuente incrustada con su licencia y una ficha de pesos `ficha-recursos.md` donde consten origen, derechos, tamaño antes y después y alternativa de cada recurso.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué es ONIX para libros y qué problema resuelve.
-2. Describir la estructura de un mensaje: cabecera, productos y bloques.
-3. Leer un campo codificado y buscar su significado en la lista de códigos.
-4. Identificar en un registro el identificador, la forma del producto, el título, la autoría, la materia, la publicación, el suministro y el precio.
-5. Distinguir un error de estructura de un error de sentido.
-6. Explicar por qué se registran la versión de la norma y la de las listas de códigos.
-7. Proponer una corrección en la ficha maestra, no en el archivo aislado.
+1. Elegir un formato de imagen según su contenido y justificarlo.
+2. Reducir dimensiones y peso sin perder lo que la imagen debe comunicar.
+3. Declarar correctamente imágenes, fuentes y audio o vídeo en el paquete.
+4. Comprobar si una fuente puede incrustarse y documentar la licencia.
+5. Acompañar cada recurso multimedia con una alternativa textual o temporal.
+6. Registrar en una ficha el origen, los derechos y el peso de cada recurso.
 
 ## Por qué importa
 
-Sin un formato común, cada tienda pide su propia hoja: la columna «autor» de una se llama «creador» en otra, y el precio aparece con moneda, sin moneda o con impuestos sin decirlo. Un formato compartido permite que la editorial describa una vez y que muchos receptores interpreten de la misma manera. A cambio exige disciplina: un código mal puesto no se ve como error a simple vista, y el receptor lo aplica literalmente.
+Un libro que pesa mucho se descarga mal, ocupa memoria y puede atascar un aparato de lectura sencillo. Además, algunas tiendas cobran o limitan según el tamaño del archivo, de acuerdo con sus condiciones vigentes. Optimizar no es un capricho: es respetar a quien lee con una conexión lenta o un aparato antiguo.
 
-Saber leer ONIX, aunque no lo escribas a mano, te permite contestar la pregunta que de verdad importa cuando algo falla: ¿el dato está mal en mi origen, en la conversión o en el receptor?
+Los recursos también traen riesgos que el texto no tiene. Una fotografía, una tipografía o una grabación suelen tener titular, y usarlos sin permiso es un problema que no se arregla con una buena maquetación. Una editorial responsable sabe de dónde viene cada pieza.
+
+Y hay un problema de acceso: cuanto más dice un libro con imágenes y sonidos, más personas quedan fuera si no hay alternativas. Un canto de ave que se ofrece solo como audio no existe para quien no oye, y un mapa sin descripción no existe para quien no ve.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| XML | Etiquetas anidadas con contenido | Permite estructurar y validar |
-| Producto | Un registro por artículo vendible | Cada formato se describe por separado |
-| Bloques | Agrupan datos por función | Facilitan leer y actualizar |
-| Códigos | Listas oficiales y versionadas | Evitan que cada uno escriba a su manera |
-| Validación | Comprobar contra el esquema | Detecta parte de los errores, no todos |
+| Formato de imagen | Cada uno comprime de manera distinta | El mismo dibujo puede pesar diez veces más |
+| Dimensiones | Píxeles que no se verán pesan igual | Descargas lentas sin ganancia |
+| Fuentes incrustadas | Archivo de tipografía dentro del libro | Exige licencia y puede ser sustituida |
+| Audio y vídeo | Recursos con tiempo que el lector controla | Necesitan subtítulos o transcripción |
+| Derechos | Cada recurso tiene titular y condiciones | Publicar sin permiso tiene consecuencias |
 
 ## La idea, paso a paso
 
-### Qué es ONIX
+### Todo recurso es un archivo declarado
 
-**ONIX for Books** es un estándar de intercambio en formato XML para describir productos del comercio del libro y su suministro. Lo mantiene EDItEUR, con la participación de grupos nacionales del sector. No es una base de datos ni una aplicación: es un **acuerdo sobre cómo escribir** la información para que un sistema pueda leerla y otro generarla.
-
-La versión en uso es la de la serie 3. En la fecha de consulta de esta clase, la publicación vigente es la 3.1.3 y la lista de códigos es la emisión número 75. Existió una serie 2.1 que EDItEUR dejó de documentar, aunque algunas organizaciones la siguieron usando durante años. No des por hecho qué versión acepta un receptor: pregúntalo.
-
-El sufijo «para libros» conviene tenerlo presente: hay otras familias ONIX para publicaciones periódicas y derechos. Aquí solo hablamos de libros y productos relacionados.
-
-### XML en cinco minutos
-
-XML es texto con **elementos**. Cada elemento abre con una etiqueta, contiene algo y cierra. Los elementos pueden contener otros, formando un árbol. Un atributo es una información escrita dentro de la etiqueta de apertura.
+En un EPUB, una imagen no está «dentro» del capítulo: es un archivo aparte, guardado en una carpeta y mencionado desde el documento. Cada archivo se declara en el manifiesto con su tipo de medio. El capítulo lo llama con una etiqueta:
 
 ```xml
-<Contributor>
-  <SequenceNumber>1</SequenceNumber>
-  <ContributorRole>A01</ContributorRole>
-  <PersonName>Berta Ocaña</PersonName>
-</Contributor>
+<figure>
+  <img src="../imagenes/garza-gris.jpg"
+       alt="Garza de perfil, plumaje gris y cuello en forma de S."/>
+  <figcaption>Figura 4. La garza gris de la laguna.</figcaption>
+</figure>
 ```
 
-Se lee: hay un colaborador, es el primero, su función tiene el código A01 (que en la lista de funciones significa autoría) y su nombre es Berta Ocaña. El ejemplo es ficticio y está simplificado.
+Tres cosas trabajan juntas. El archivo da la imagen. El texto alternativo, en `alt`, la describe para quien no la ve. El pie, en `figcaption`, aporta lo que todos deben leer. No son intercambiables: repetir el pie en el texto alternativo hace que se escuche dos veces.
 
-Dos reglas prácticas. Primera, el orden importa: el esquema define qué elementos van antes que otros, y un archivo con los elementos correctos en orden equivocado puede ser rechazado. Segunda, los caracteres especiales del texto, como el signo que abre etiquetas o el ampersand, deben escaparse, o el archivo deja de ser XML bien formado. Las herramientas lo hacen por ti; escribir a mano es donde aparecen estos fallos.
+La especificación fija un conjunto de **tipos de medios básicos** que los programas deben manejar. Entre las imágenes están GIF, JPEG, PNG, SVG y WebP en la versión 3.3; la versión 3.4, que a la fecha de esta clase es Recomendación Candidata, añade AVIF y JPEG XL. Que un formato figure como básico no garantiza que todos los programas en uso lo abran, sobre todo los más antiguos. Si tu público usa aparatos viejos, los formatos clásicos son la elección prudente.
 
-ONIX admite dos formas de nombrar las etiquetas: nombres de referencia legibles, como `PersonName`, y etiquetas cortas. Significan lo mismo; lo que cambia es la legibilidad y el tamaño del archivo. En los ejemplos usaremos las legibles.
+### Elegir el formato
 
-### El mensaje y el producto
+La elección depende de lo que hay en la imagen.
 
-Un envío es un **mensaje** (`ONIXMessage`) con una cabecera (`Header`) y uno o más productos (`Product`). La cabecera dice quién envía, a quién y cuándo. Cada producto corresponde a **un artículo que se vende**: la tapa blanda es un producto, el EPUB otro.
+**JPEG** comprime descartando detalle que el ojo suele notar poco. Funciona bien con fotografías, con sus transiciones suaves. Con texto, líneas finas o colores planos produce manchas alrededor de los bordes. Además, cada vez que guardas un JPEG vuelves a descartar información, así que trabaja desde el original.
 
-![Capas anidadas de un mensaje ONIX: el mensaje, el producto, los bloques temáticos y los campos con sus códigos](../../../assets/diagramas/clases/27-06-1.svg)
+**PNG** comprime sin perder nada. Es ideal para capturas de pantalla, dibujos de línea, áreas de color plano y cuando se necesita transparencia. Con una fotografía suele pesar mucho más que un JPEG de calidad equivalente a la vista.
 
-Las capas muestran que el mensaje contiene productos, que los productos contienen bloques y que los bloques contienen campos. La conclusión es que, para encontrar un dato, bajas por las capas en lugar de buscar una palabra en toda la pantalla. Deja de valer si imaginas que cada bloque es independiente: algunos campos solo tienen sentido leyendo otros, como un precio que depende del territorio y del canal donde se aplica.
+**SVG** no guarda píxeles sino formas descritas. Escala sin perder nitidez y en esquemas sencillos pesa muy poco. Puede contener texto que la voz alcanza, aunque el soporte varía. Un SVG generado por un programa de dibujo puede arrastrar capas ocultas y miles de puntos, y conviene limpiarlo. Se escribe en texto y se declara en el manifiesto como los demás recursos.
 
-Cada producto lleva una **referencia de registro** (`RecordReference`), un identificador del envío que la editorial mantiene constante para ese producto, de modo que una actualización se asocia con el registro anterior. No es el ISBN, aunque a veces se construya a partir de él. Lleva también un **tipo de notificación** (`NotificationType`) que dice si es un aviso anticipado, la información confirmada, una actualización parcial o una retirada. Si te equivocas aquí, el receptor puede ignorar el envío o borrar algo.
+**GIF** conserva pocos colores y admite animación. Para animaciones con sentido hay que pensar en el control de quien lee, como verás más abajo.
 
-### Los bloques
+![Cuatro cuadrantes con formatos según el tipo de imagen: fotografía, dibujo lineal, captura con texto y esquema escalable](../../../assets/diagramas/clases/27-06-1.svg)
 
-Los datos de un producto se agrupan en bloques. Los que más usarás:
+La matriz cruza el tipo de contenido con el formato. La conclusión es que no existe el mejor formato en abstracto: la foto y el esquema piden cosas distintas. Deja de valer en los casos mixtos, como una foto con etiquetas, donde conviene dejar la foto en su formato y añadir las etiquetas como texto o como leyenda numerada en lugar de pintarlas encima.
 
-- **Descriptivo** (`DescriptiveDetail`): forma del producto, medidas, título, colaboradores, lengua, extensión y materias.
-- **Colateral** (`CollateralDetail`): textos de apoyo como la descripción, recursos como la cubierta y otros materiales.
-- **Contenido** (`ContentDetail`): la estructura interna, como capítulos, cuando se quiere describir.
-- **Publicación** (`PublishingDetail`): sello, editorial, estado de publicación, fechas y derechos de venta.
-- **Material relacionado** (`RelatedMaterial`): obras o productos vinculados, como otras ediciones.
-- **Suministro** (`ProductSupply`): quién abastece, disponibilidad, precios y condiciones por mercado.
+### Dimensiones, resolución y peso
 
-El orden de arriba sigue a grandes rasgos el orden en el archivo. No todos los bloques son obligatorios en todos los envíos; depende del tipo de producto y del receptor, que puede exigir más que la norma.
+Conviene separar tres cosas que se confunden. Las **dimensiones** son cuántos píxeles tiene la imagen de ancho y de alto. La **resolución** expresada en puntos por pulgada relaciona esos píxeles con un tamaño impreso, y en pantalla lo que cuenta son los píxeles. El **peso** es cuánto ocupa el archivo, y depende de dimensiones, formato y compresión.
 
-### Los códigos
+La imprenta de la que viene la imagen pide muchos píxeles para que no se vea borrosa en papel. La pantalla suele necesitar bastantes menos, porque la imagen se mostrará en un ancho limitado. Si pasas al libro digital el archivo de imprenta tal cual, llevas píxeles que nadie verá.
 
-Una gran parte de los campos no contiene palabras sino **códigos** de listas numeradas, con un valor y un significado. Por ejemplo, un tipo de identificador 15 corresponde a ISBN-13 y 03 a GTIN-13; un código de forma de producto BC indica libro en rústica, BB tapa dura, y ED una descarga digital. El formato del archivo digital se precisa en un campo de detalle, como E101 para EPUB o E107 para PDF. Estos valores corresponden a las listas de códigos vigentes y **siempre** se comprueban en la lista actual antes de usarlos.
+¿Cuántos píxeles hacen falta? Depende de la pantalla y de si la persona ampliará. Una imagen decorativa puede ser pequeña. Un mapa que se ampliará para leer nombres necesita más. La guía de cada plataforma puede recomendar medidas y limitar el peso, y esas cifras cambian: verifica la vigencia antes de fijarlas.
 
-La ventaja de codificar es que el receptor no interpreta palabras sueltas. La desventaja es que un código equivocado parece tan legítimo como uno correcto. La costumbre de leer el significado junto al número evita muchos errores: anota en tu registro comentado «BC, rústica», no solo «BC».
+El método que funciona es: decide dónde se verá, fija las dimensiones, exporta con distintos niveles de calidad, compara a tamaño real y elige el más ligero que no muestra defectos. Anota el peso antes y después. Ese registro es la parte que más se olvida y la que más ayuda cuando alguien pregunta por qué el libro pesa lo que pesa.
 
-Las listas se actualizan varias veces al año: se añaden códigos, se precisan descripciones y a veces se marcan como obsoletos. Por eso se registra **qué emisión** usaste.
+También hay metadatos dentro de las fotos. Un archivo de teléfono puede llevar la fecha, el modelo del aparato e incluso la ubicación donde se tomó. Publicarlo así puede exponer a personas o lugares, por ejemplo nidos de especies sensibles. Limpia esos datos antes de incluir la imagen.
 
-### Un registro leído bloque a bloque
+### Color y contraste
 
-El siguiente fragmento es ficticio, resumido y no está completo. No lo envíes como está.
+Las imágenes hechas para imprenta suelen usar el modelo de color de tinta, mientras las pantallas usan el de luz. Convierte a un espacio de color de pantalla antes de incluirlas y revisa que los tonos no se hayan apagado. Muchos aparatos muestran en escala de grises: si un mapa distingue zonas solo por color, en esos aparatos se confunden. Añade tramas, etiquetas o símbolos.
+
+En una imagen con texto, el contraste de las letras contra el fondo importa igual que en el texto normal. Pero la mejor solución sigue siendo que ese texto exista como texto.
+
+### Imágenes en el estilo
+
+La hoja de estilo debe impedir que una imagen desborde la pantalla:
+
+```css
+img { max-width: 100%; height: auto; }
+```
+
+En un aparato de texto que fluye, una imagen alta puede quedar en otra pantalla que su pie. Puedes pedir que la figura no se parta:
+
+```css
+figure { break-inside: avoid; page-break-inside: avoid; }
+```
+
+Es una petición, no una orden. Prueba con la letra grande, cuando el texto empuja la figura de un sitio a otro.
+
+### Fuentes incrustadas y licencias
+
+Una **fuente incrustada** es un archivo de tipografía que viaja dentro del EPUB y se declara en la hoja de estilo con `@font-face`:
+
+```css
+@font-face {
+  font-family: "Titular";
+  src: url("../fuentes/titular.woff2");
+}
+h1 { font-family: "Titular", serif; }
+```
+
+La fuente se declara también en el manifiesto, con su tipo de medio. Entre los tipos básicos están TrueType, OpenType, WOFF y WOFF2.
+
+Antes de cualquier cuestión técnica está la **licencia**. Una tipografía es obra con titular, y la licencia de escritorio que permite usarla para componer un libro impreso no siempre permite incrustarla en un archivo que se distribuye. Algunas licencias, como la SIL Open Font License, permiten el uso y la redistribución con condiciones que hay que leer; otras son comerciales y distinguen entre usos. Guarda el texto de la licencia junto al proyecto y anota qué cubre. Si no puedes averiguar de quién es la fuente, no la incluyas. Lo que corresponda jurídicamente depende de la ley aplicable y del contrato; esto no es asesoría legal.
+
+El formato EPUB prevé una **ofuscación** de fuentes, que dificulta extraerlas. No es una protección fuerte y no sustituye a la licencia. Úsala solo si la licencia lo pide.
+
+Pregunta además si la incrustación aporta. El lector puede sustituir la fuente, algunos programas la ignoran y cada archivo suma peso. Para el cuerpo del texto suele bastar la tipografía del programa. Tiene sentido incrustar cuando la fuente expresa algo, por ejemplo un título de colección, o cuando contiene caracteres que otras no tienen.
+
+Puedes reducir el archivo de una fuente dejando solo los caracteres que usas, lo que se llama crear un subconjunto, si la licencia permite modificarla. Cuidado: al añadir texto nuevo, por ejemplo una errata corregida con una letra distinta, puede faltar el carácter y aparecer un cuadro vacío.
+
+### Audio y vídeo
+
+El audio y el vídeo se incrustan con las etiquetas `audio` y `video`. Entre los tipos básicos de audio están MP3, AAC en contenedor MP4 y Opus. El vídeo no tiene un tipo básico obligatorio en la especificación, así que no hay garantía de que un programa dado lo reproduzca.
 
 ```xml
-<Product>
-  <RecordReference>ES-TRESORILLAS-9788400990015</RecordReference>
-  <NotificationType>03</NotificationType>
-  <ProductIdentifier>
-    <ProductIDType>15</ProductIDType>
-    <IDValue>9788400990015</IDValue>
-  </ProductIdentifier>
-  <DescriptiveDetail>
-    <ProductComposition>00</ProductComposition>
-    <ProductForm>BC</ProductForm>
-    <TitleDetail>
-      <TitleType>01</TitleType>
-      <TitleElement>
-        <TitleElementLevel>01</TitleElementLevel>
-        <TitleText>La sal de los tejados</TitleText>
-        <Subtitle>Una novela de puerto</Subtitle>
-      </TitleElement>
-    </TitleDetail>
-    <Contributor>
-      <SequenceNumber>1</SequenceNumber>
-      <ContributorRole>A01</ContributorRole>
-      <PersonName>Berta Ocaña</PersonName>
-    </Contributor>
-    <Language>
-      <LanguageRole>01</LanguageRole>
-      <LanguageCode>spa</LanguageCode>
-    </Language>
-    <Extent>
-      <ExtentType>00</ExtentType>
-      <ExtentValue>224</ExtentValue>
-      <ExtentUnit>03</ExtentUnit>
-    </Extent>
-    <Subject>
-      <MainSubject/>
-      <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
-      <SubjectCode>FV</SubjectCode>
-    </Subject>
-  </DescriptiveDetail>
-  <PublishingDetail>
-    <Publisher>
-      <PublishingRole>01</PublishingRole>
-      <PublisherName>Ediciones Tres Orillas</PublisherName>
-    </Publisher>
-    <PublishingStatus>04</PublishingStatus>
-    <PublishingDate>
-      <PublishingDateRole>01</PublishingDateRole>
-      <Date>20260404</Date>
-    </PublishingDate>
-  </PublishingDetail>
-  <ProductSupply>
-    <SupplyDetail>
-      <Supplier>
-        <SupplierRole>01</SupplierRole>
-        <SupplierName>Ediciones Tres Orillas</SupplierName>
-      </Supplier>
-      <ProductAvailability>20</ProductAvailability>
-      <Price>
-        <PriceType>02</PriceType>
-        <PriceAmount>18.00</PriceAmount>
-        <CurrencyCode>EUR</CurrencyCode>
-      </Price>
-    </SupplyDetail>
-  </ProductSupply>
-</Product>
+<audio controls="controls" src="../audio/canto-garza.mp3">
+  <p>Tu aplicación no reproduce audio. Descripción: graznido
+  grave y repetido en series cortas.</p>
+</audio>
 ```
 
-Leamos. La **referencia** identifica el registro. La notificación 03 indica información confirmada. El **identificador** dice que el número que sigue es un ISBN-13. En la **descripción**, ProductComposition 00 indica un artículo de un solo componente y BC, rústica. El **título** tiene tipo 01 (título distintivo) y nivel 01 (nivel del producto); el subtítulo va en su propio campo. La **colaboradora** con función A01 es la autora, primera en orden. La **lengua** 01 es la del texto, con el código de tres letras para castellano. La **extensión** 00 con unidad 03 significa páginas de contenido principal. La **materia** principal está en el esquema 93, que identifica las categorías de Thema, con el código FV, ficción histórica.
+El atributo `controls` da a la persona el botón de reproducir y detener. No pongas sonido que arranque solo: sorprende, puede tapar la voz de un lector de pantalla y en un lugar público avergüenza. El texto entre las etiquetas es la salida si el programa no lo reproduce.
 
-En **publicación**, la función 01 es editorial; el estado 04, activo; la fecha 20260404 sigue el patrón año, mes y día. En **suministro**, se indica quién abastece, que el producto está disponible (20) y un precio de tipo 02, que en la lista corresponde al precio de venta recomendado con impuestos incluidos, en euros.
+El peso del audio y del vídeo crece con la duración y la calidad. Un solo minuto de vídeo puede pesar más que todo el texto del libro. Antes de incluirlo, pregunta si aporta comprensión o es un adorno.
 
-Observa lo que **no** dice este fragmento: ni territorios de venta, ni impuestos detallados, ni medidas, ni descripción. Un receptor podría exigirlos.
+Algunas plataformas no admiten multimedia o lo limitan. Si tu libro depende de ella, comprueba cada destino antes de producir.
 
-### Precio, territorio y fecha: donde más se rompe
+### Alternativas para lo que tiene tiempo
 
-El precio es el campo con más condiciones ocultas. El **tipo** dice si incluye impuestos y si es recomendado o fijo; la **moneda** evita confundir pesos con euros; el **territorio** limita dónde aplica; y puede haber precios distintos para distintos mercados o periodos. Un precio sin moneda es ambiguo y muchos receptores lo rechazan. Las reglas sobre precio fijo del libro e impuestos dependen de la ley de cada país; consulta a quien corresponda y no lo deduzcas del formato.
+Para un audio, la alternativa habitual es una **transcripción** o una descripción textual equivalente. Para un vídeo con habla, subtítulos que transcriban lo dicho y los sonidos relevantes; para lo que se ve y no se dice, una audiodescripción o un texto que lo cuente. Las pautas WCAG recogen estos casos en sus criterios sobre contenido multimedia, con distintos niveles de conformidad.
 
-Las fechas también tienen formato y **función**: publicación, fecha de embargo, fecha de puesta a la venta, fecha desde la que rige un precio. Confundir la de puesta a la venta con la de publicación produce librerías que anuncian un libro que no pueden vender.
+Los contenidos que parpadean con rapidez pueden provocar crisis en algunas personas; evítalos. Los movimientos que se repiten sin parar distraen y deben poder detenerse.
 
-La **disponibilidad** cambia a menudo y debe actualizarse: próximo, disponible, agotado, fuera de catálogo. Un libro que sigue apareciendo como disponible cuando no lo está genera pedidos que no se pueden servir.
+El canto del ave de la guía pide una descripción que diga lo que aporta: cómo suena, cuándo se oye. Una descripción como «sonido de garza» no sirve a nadie.
 
-### Varios colaboradores y sus funciones
+### La portada y las imágenes repetidas
 
-Los libros rara vez tienen una sola persona detrás. Autoría, traducción, ilustración, prólogo y edición crítica son funciones distintas, y ONIX las expresa con códigos diferentes en `ContributorRole`. Cada colaborador ocupa su propio elemento `Contributor`, con un número de secuencia que indica el orden en que deben aparecer. No escribas dos nombres en el mismo campo: un receptor tratará la cadena entera como una sola persona y perderás la búsqueda por cualquiera de las dos.
+La portada es la imagen que más se ve: en la biblioteca, en la tienda, en pequeño. Su archivo se declara con la propiedad `cover-image` y debe leerse bien reducida. Algunas plataformas piden además su propio archivo de portada, con medidas que fijan ellas.
 
-El orden no es decorativo. En muchas tiendas el primero es el que se muestra junto al título, de modo que si la traductora figura antes que la autora por error, el libro se presentará como suyo. La función determina además a quién se agrupa: un buscador que une las obras de una ilustradora necesita saber que ilustró, no que escribió.
+Los adornos que se repiten, como un separador o una viñeta, se guardan una sola vez y se reutilizan. Si son puramente decorativos, su texto alternativo debe estar vacío, `alt=""`, para que la voz los pase por alto. Un texto alternativo ausente no es lo mismo que uno vacío: el primero puede hacer que la herramienta lea el nombre del archivo.
 
-Cuando hay un identificador de persona, como un ISNI, se puede añadir junto al nombre. No es obligatorio, pero ayuda a no confundir homónimos. Si la persona no quiere que figure, respétalo.
+### Figuras complejas: gráficos, mapas y esquemas
 
-### Forma del producto, medidas y detalle
+Una fotografía se describe con una frase o dos. Un gráfico con datos necesita más: la conclusión y los valores. La solución habitual es un texto alternativo breve que diga qué es y qué muestra, y a continuación, en el cuerpo del libro, la información completa como tabla o como párrafo. La tabla además sirve a quien ve con dificultad y prefiere leer números a comparar barras.
 
-La **forma del producto** dice qué se vende; el **detalle de forma** precisa. Dos EPUB con y sin protección pueden compartir la forma general y diferir en otros campos, por ejemplo en los que describen restricciones técnicas. Las medidas y el peso se declaran en un conjunto de elementos de medida: cada uno lleva un tipo (alto, ancho, grosor, peso), un valor y una unidad. Declarar el valor sin la unidad, o mezclar milímetros con pulgadas en el mismo registro, produce medidas absurdas en la ficha de una tienda.
+Un mapa pide decidir qué se quiere que la persona averigüe. Si el mapa muestra dónde viven tres especies, el texto puede decir en qué zonas está cada una. Si sirve para orientarse en un sendero, hacen falta referencias de paso en orden. La descripción no copia el dibujo: traduce su función. La clase sobre texto alternativo desarrolla el método.
 
-Verifica las medidas contra el objeto real, no contra el diseño previsto. La diferencia entre el formato solicitado a imprenta y el entregado suele ser pequeña, pero el grosor depende del papel y puede alterar el cálculo de envío.
+Un esquema con muchas flechas se entiende mejor si el texto lo recorre como secuencia. Marina ensaya con el esquema de vuelo de la guía: «El ave sube en círculos, planea hacia el este y desciende sobre el agua». Si la voz puede contarlo, el esquema cumple su función sin la vista.
 
-### Textos, cubierta y recursos
+### Animaciones y movimiento
 
-El bloque colateral transporta la descripción y otros textos mediante elementos que indican **tipo de texto** y **audiencia**, además del texto. Una misma ficha puede incluir una descripción corta y una larga como tipos diferentes. Los textos admiten a veces formato interno, pero solo si se declara el tipo de formato; pegar etiquetas de una página web sin indicarlo produce símbolos visibles en la tienda.
+Un GIF animado o un vídeo corto en bucle atraen la mirada y pueden impedir leer el texto de al lado. La persona debe poder detenerlos, y el libro debe seguir teniendo sentido sin el movimiento. Si la animación explica un proceso, una serie de imágenes fijas numeradas suele decir lo mismo con menos riesgos y se comporta de igual modo en todos los aparatos, incluidos los que no animan.
 
-Por último, recuerda que las imágenes, como la cubierta, no viajan dentro del XML: se declara un recurso con una dirección donde descargarlo, su tipo y a veces sus fechas de validez. Si la dirección deja de funcionar o el archivo cambia sin aviso, los receptores muestran una cubierta antigua o ninguna. Es otra forma de identificador que requiere mantenimiento.
+Los aparatos de tinta electrónica son un caso claro: su pantalla se refresca despacio y el movimiento se ve entrecortado o no se ve. Si tu público los usa, no cuentes con la animación para transmitir nada esencial.
 
-Toda reseña o elogio que incluyas debe tener autorización y atribución. Que el formato tenga un campo para citas no significa que puedas reproducirlas.
+### Tipos de medio y extensiones
 
-### Obras relacionadas y series
+El tipo de medio declarado debe corresponder al contenido real del archivo. Cambiar la extensión de un archivo no cambia su formato: un PNG renombrado a `.jpg` seguirá siendo PNG, el manifiesto dirá otra cosa y algunos programas fallarán. Lo mismo ocurre con audios exportados con una extensión que no corresponde a su contenido.
 
-El mismo libro puede tener hermanos: la edición anterior, el EPUB, la traducción. El bloque de material relacionado permite enlazarlos diciendo qué relación hay. Esto ayuda a una tienda a mostrar «disponible también en» y a una biblioteca a agruparlos. El error típico es declarar una relación equivocada, como marcar como sustitución lo que es solo otro formato.
+```xml
+<item id="garza" href="imagenes/garza-gris.jpg" media-type="image/jpeg"/>
+<item id="mapa" href="imagenes/mapa-laguna.svg" media-type="image/svg+xml"/>
+<item id="titular" href="fuentes/titular.woff2" media-type="font/woff2"/>
+<item id="canto" href="audio/canto-garza.mp3" media-type="audio/mpeg"/>
+```
 
-Para series y colecciones hay un espacio propio, dentro de la descripción, con el nombre de la serie y el número del volumen. No escribas la serie en el subtítulo: se mostrará duplicada o desordenada, y el número no se podrá usar para ordenar.
+Cuando un documento contiene SVG insertado en el propio XHTML, el manifiesto debe marcar ese documento con la propiedad correspondiente. Las herramientas lo suelen hacer solas; si escribes a mano, la validación te lo recordará.
 
-### Accesibilidad y restricciones
+### Recursos remotos
 
-ONIX permite declarar rasgos de accesibilidad de un producto digital mediante códigos específicos, así como restricciones de uso. No se declara «accesible» a secas: se declaran rasgos verificados, como la existencia de textos alternativos o la navegación estructurada, según las listas vigentes. Declarar lo que el archivo no cumple es un error grave para quien compra para una institución. La evidencia se guarda junto a la ficha; el tema se desarrolla en Metadatos de accesibilidad y de derechos.
+Un EPUB puede enlazar ciertos recursos fuera del paquete, pero eso significa que dependen de la red y de que el servidor siga existiendo. Además, pedir un recurso remoto puede permitir a un tercero saber que alguien está leyendo. Para un libro, que debe funcionar dentro de diez años y sin conexión, lo prudente es incluir lo necesario en el paquete. Si decides usar algo remoto, comprueba qué admite la especificación para ese tipo de recurso, decláralo como tal y ofrece una alternativa local.
 
-### Varios mercados, varios precios
+### Lo que la tienda hace con tus archivos
 
-Cuando un libro se vende en más de un país, el bloque de suministro puede repetirse con condiciones distintas. Cada uno declara territorio, quién abastece, disponibilidad y precios. Sin territorio explícito, el receptor puede interpretar que un precio vale en todas partes, o rechazarlo. Cuida también las fechas: un precio nuevo con una fecha de inicio futura debe convivir con el actual sin borrarlo.
+Las plataformas suelen transformar los recursos al publicar: recomprimen imágenes, sustituyen fuentes o retiran multimedia. El libro que probaste no es necesariamente el que recibe la persona. Por eso conviene revisar la vista previa oficial de cada destino y, cuando sea posible, comprar o descargar un ejemplar de prueba después de publicar. La clase Ebooks en Kindle y conversión muestra cómo se hace en un caso concreto.
 
-La regla de trabajo es escribir en la ficha maestra, para cada mercado, qué precio, qué moneda, desde cuándo y con o sin impuestos. El archivo solo traduce esas decisiones; si la ficha no las contiene, la exportación inventará por ti o dejará huecos.
+### Qué pasa si el recurso no carga
 
-### Actualizaciones y borrados
+Prevé el fallo. Un formato no admitido, una ruta rota o una fuente rechazada no deben borrar información. Las figuras con texto alternativo conservan el sentido; el audio con descripción dentro de la etiqueta muestra algo; la fuente con una familia genérica de respaldo se sustituye. Comprueba cada caso renombrando temporalmente un archivo y mirando qué queda.
 
-Cada vez que cambia algo, se envía de nuevo el producto o el bloque que corresponda, según las reglas que tu receptor admita. La regla práctica es no suponer que el silencio conserva: hay receptores que, al recibir un producto completo sin un campo, lo vacían. Antes de enviar cambios parciales, comprueba cómo los interpreta quien los recibe.
+### Presupuesto de peso
 
-La **retirada** de un registro tiene su propio tipo de notificación y no equivale a «agotado». Un libro agotado sigue existiendo en catálogos; un registro borrado por error puede desaparecer de tiendas y romper historiales.
+Antes de optimizar archivo por archivo, ayuda fijar un **presupuesto**: cuánto puede pesar el libro y cómo se reparte. No hay una cifra correcta para todos; depende del público, de la plataforma y del tipo de obra. Una guía ilustrada admite más que una novela. Lo importante es decidirlo antes y revisar si se cumple.
 
-### Cómo se valida
+El presupuesto cambia las conversaciones. En lugar de discutir si una foto es «demasiado grande», se pregunta si cabe en lo asignado a fotos y qué habría que sacrificar. Si la autora quiere añadir veinte fotos más, se ve de inmediato su coste. También ayuda a detectar el exceso de recursos decorativos, que suman sin aportar.
 
-![Secuencia de seis pasos desde la ficha maestra hasta la comprobación de lo publicado, con validación antes de enviar](../../../assets/diagramas/clases/27-06-2.svg)
+Marina reparte en su ficha una parte para fotografías, otra para la fuente, otra para el audio y deja un margen. Cuando al final sobra, no se llena por llenar.
 
-El flujo coloca la validación de estructura y la revisión de sentido como pasos separados. La conclusión es que ninguna sustituye a la otra y que se comprueba después lo publicado. Deja de valer si se cree que un receptor que acepta un archivo lo da por correcto: aceptar significa que pudo leerlo, no que los datos sean ciertos.
+### Quién decide qué se recorta
 
-EDItEUR publica esquemas para validar la estructura; hay versiones más estrictas que comprueban además algunas reglas de uso. Un programa puede abrir el archivo y decir que falta un elemento o que un código no existe. No puede saber si la tapa blanda cuesta 18 o 81 euros.
+Reducir calidad es una decisión editorial y no solo técnica. Una fotografía que muestra el patrón del plumaje, que es justo lo que la guía quiere enseñar, no admite la misma compresión que una foto ambiental. Quien escribe el libro y quien lo edita deben decir qué detalle importa, y quien produce debe mostrar el resultado a tamaño real antes de aprobarlo.
 
-![Dos columnas que comparan los errores que detecta un validador de esquema con los que solo detecta una revisión de sentido](../../../assets/diagramas/clases/27-06-3.svg)
+Para las imágenes importantes conviene guardar una copia de mayor calidad y ofrecerla como recurso aparte, si la plataforma lo permite y el peso lo justifica. No des por hecho que la persona podrá ampliar: depende de su programa.
 
-Las columnas resumen la diferencia. La conclusión es que la revisión humana de campos críticos (identificador, forma, título, fecha, precio, disponibilidad) sigue siendo necesaria. Deja de valer como división tajante: una validación con reglas de negocio puede detectar algunos errores de sentido, como una fecha de publicación anterior al año en que se fundó la editorial, pero nunca todos.
+### La ficha de recursos
 
-### El cabezal: pequeño y decisivo
+La ficha reúne por cada recurso: nombre del archivo, qué es, de dónde viene, quién tiene los derechos y con qué permiso, peso antes y después, dimensiones, alternativa y estado de la prueba. Parece burocracia y es la memoria del libro. Cuando haya que hacer una segunda edición, una traducción o responder una reclamación, estará ahí.
 
-La cabecera del mensaje parece un trámite, pero determina cómo se interpreta lo que sigue. Indica quién envía, a veces quién recibe, la fecha y hora de envío y, opcionalmente, valores por defecto, como la moneda o la lengua que se aplicarán cuando un producto no los especifique. Los valores por defecto ahorran repetición y también esconden sorpresas: un producto sin moneda heredará la de la cabecera, aunque en su ficha maestra fuera otra. Si usas valores por defecto, documéntalos y revísalos; si tu catálogo mezcla mercados, puede ser más seguro declarar cada dato en su producto.
+![Secuencia de seis pasos desde el original hasta la prueba en lectores: derechos, copia, tamaño, formato, alternativa y ficha](../../../assets/diagramas/clases/27-06-2.svg)
 
-La fecha de envío permite al receptor ordenar actualizaciones cuando llegan dos en desorden. Comprueba que el reloj y la zona horaria de tu sistema sean correctos; un mensaje con fecha atrasada puede ser descartado como obsoleto.
+El flujo ordena las decisiones desde el derecho de uso hasta la prueba. La conclusión es que un recurso sin permiso o sin alternativa no llega al libro, por bonito que sea. Deja de valer como secuencia rígida en el trabajo real, donde probar puede obligar a volver a exportar, y ese regreso es normal.
 
-### Cómo pedir una corrección a un receptor
+### Medir el conjunto
 
-Cuando lo publicado difiere de lo enviado, el mensaje útil incluye el identificador del producto, la fecha y hora del envío, el nombre del campo o elemento, el valor que enviaste, el valor que se muestra y una captura con fecha. Pregunta de forma concreta si su sistema transforma ese campo, si lo sobrescribe otra fuente y cuándo se actualizará. Si hay varias fuentes, pide saber cuál tiene prioridad. Con esas respuestas sabrás si debes corregir tu archivo, tu mapeo o simplemente esperar.
+El peso total del libro es la suma de todo. Antes de optimizar, averigua qué pesa. Abre el paquete descomprimido y ordena por tamaño: con frecuencia unas pocas imágenes o una fuente sin subconjunto explican la mayor parte. Actúa sobre lo grande; recortar decimales a veinte iconos no cambia nada.
 
-### Quién hace qué
+Después de reducir, revisa en el aparato más modesto que tengas. Observa cuánto tarda en abrir, en pasar de capítulo y en ampliar una imagen. El peso es un indicio; la experiencia es la prueba.
 
-La **editorial** es dueña de los datos; la **distribuidora** puede transformarlos y añadir los de suministro; la **tienda** decide qué muestra; el **proveedor de software** genera el XML. Cuando hay un error, pregunta en qué tramo se introdujo comparando el origen con el archivo enviado y con lo publicado. Sin esa comparación, cada parte culpa a otra.
+### Actualizar sin perder el hilo
 
-### Qué no hace ONIX
+Cuando cambie un recurso, por ejemplo una foto nueva o una grabación por fin autorizada, actualiza la ficha, el pie y la alternativa a la vez. Es habitual sustituir la imagen y dejar la descripción antigua, que entonces contradice lo que se ve. Borra además el archivo anterior y su declaración para que no viaje sin uso dentro del paquete.
 
-No almacena tus datos por ti, no los corrige, no garantiza que todos los receptores los usen y no sustituye acuerdos comerciales. Tampoco es el formato de las bibliotecas, que usan MARC y otros modelos, aunque haya correspondencias.
+### Una revisión final de lo que no es texto
 
-### Leer un archivo grande sin perderse
+Antes de entregar, recorre el libro mirando solo los recursos. Abre cada figura con la letra grande y comprueba que el pie sigue a su lado o, al menos, que la relación se entiende. Activa la voz y escucha qué dice en cada una. Reproduce cada audio con auriculares y sin ellos y detén cada vídeo a mitad de camino. Desactiva la red y abre el libro de nuevo para confirmar que nada falta. Marca en la ficha el resultado de cada comprobación y la fecha. Esta pasada lleva poco tiempo y atrapa fallos que ni la validación ni una lectura rápida descubren.
 
-Un envío real puede contener cientos de productos. No lo leas de arriba abajo. Busca primero el identificador del producto que te interesa; ubica la etiqueta de apertura del producto que lo contiene y su cierre; copia solo ese fragmento en un documento aparte. Si tu editor permite plegar elementos, pliega los bloques y ábrelos uno a uno. Anota junto a cada uno su función en una frase. Así convierte una pared de etiquetas en una lista de preguntas: ¿qué producto es?, ¿cómo se llama?, ¿quién lo creó?, ¿está disponible?, ¿cuánto cuesta y dónde?
+### Resolver dónde guardar y cómo nombrar
 
-Si no tienes un editor que resalte XML, la mayoría de navegadores muestra los archivos con su estructura al abrirlos, lo que ayuda a comprobar que el archivo está bien formado, porque mostrarán un error cuando una etiqueta queda sin cerrar.
-
-### De la hoja al XML: qué se pierde
-
-El mapeo de una hoja de cálculo a ONIX no es automático. Una columna «autor» con dos nombres separados por comas debe convertirse en dos colaboradores, cada uno con su función y orden. Una columna «precio» con el símbolo de la moneda debe separarse en importe y código de moneda, y hay que decidir el tipo de precio. Una columna «categoría» en texto libre debe traducirse a un código de un esquema declarado. Escribe esas reglas en un documento de mapeo; sin él, cada exportación improvisa.
-
-### El registro como contrato de lectura entre sistemas
-
-Cuando envías un registro, no hablas con una persona sino con un programa que aplicará tus valores al pie de la letra. Si pones el código de tapa dura, el sistema puede calcular el envío como tapa dura y ofrecerla como tal, aunque el subtítulo diga «rústica». Los textos libres no corrigen los códigos. Esta es la razón por la que conviene mirar, antes de enviar, las parejas de campos que se deben confirmar mutuamente: forma del producto con medidas y peso; fecha de publicación con estado; disponibilidad con precio; territorio con moneda. Cuando una pareja no cuadra, no hay que adivinar cuál es la cierta: hay que volver a la ficha maestra y decidir.
-
-También conviene recordar que el receptor conserva historia. Lo que enviaste el mes pasado puede seguir en su sistema aunque hoy envíes algo distinto, según cómo procese las actualizaciones. Si quieres que un dato desaparezca, comprueba la forma en que ese receptor lo admite en lugar de dejar de enviarlo y esperar.
-
-### Cuando tu receptor pide un perfil propio
-
-Muchos receptores no aceptan cualquier archivo que cumpla la norma, sino un **perfil**: un subconjunto de elementos obligatorios, unos códigos preferidos y unas reglas adicionales. Dos archivos igualmente válidos para EDItEUR pueden ser aceptado uno y rechazado otro. Pide el documento del perfil, léelo y añade sus exigencias a tu lista de comprobación. Anota la fecha de la versión que seguiste, porque también cambian.
-
-Cuando las exigencias de dos receptores sean incompatibles, no alteres tus datos de origen para satisfacer a uno. Deja la ficha maestra con la verdad y resuelve la diferencia en la transformación hacia ese destino, documentando la regla.
+Ordena las carpetas por tipo, como `imagenes`, `fuentes` y `audio`, y usa nombres en minúsculas sin espacios que digan qué es cada cosa, por ejemplo `garza-gris.jpg` en lugar de `IMG_4821.JPG`. Un nombre descriptivo ayuda a quien revisa y evita confundir versiones. Conserva fuera del paquete una carpeta de originales, para no guardar en el libro lo que es material de trabajo.
 
 ## Ejemplo guiado
 
-### Caso 1: el precio equivocado
+Marina y Lucía Ferrer, editora ficticia, revisan la guía de aves. Las cifras del caso son inventadas, solo para mostrar el registro.
 
-Todo ficticio. La distribuidora dice que la tapa blanda aparece a 8 euros.
+**Inventario.** Cuarenta fotografías, un mapa, tres esquemas de vuelo, una fuente de título y un audio. Al ordenar por tamaño, las fotos de teléfono encabezan la lista.
 
-**Paso 1: localizar.** Julia busca el identificador en el envío y aísla el producto.
+**Fotos.** La foto `IMG_4821.JPG` mide varios miles de píxeles de ancho y pesa varios megabytes. Se decide el ancho en el que se verá en el libro, se redimensiona la copia, se exporta en JPEG con calidad media y se compara a tamaño real. Se renombra `garza-gris.jpg`. Antes: 4,1 MB (dato ficticio). Después: 180 KB (dato ficticio). Se borran los datos de ubicación.
 
-**Paso 2: leer el bloque de suministro.** El precio dice `8.00`, tipo 02, EUR. En su ficha maestra dice 18,00.
+**Mapa.** Venía como imagen con nombres pintados. Marina lo rehace en SVG con las zonas marcadas por trama además de color y deja los nombres como texto. Añade debajo una lista de las zonas, que se escucha sin ver el mapa.
 
-**Paso 3: averiguar dónde nació.** La exportación de la hoja convirtió «18,00» con coma decimal en un valor mal leído por un paso intermedio que esperaba punto. El error está en la conversión.
+**Fuente.** La tipografía «encontrada» no tiene licencia conocida. Lucía no la admite. Eligen una con licencia abierta que permite incrustar, guardan el texto de la licencia en el proyecto y la usan solo en los títulos.
 
-**Paso 4: corregir.** Ajusta la regla de exportación para convertir la coma en punto, vuelve a generar y compara.
+**Audio.** Nadie sabe de quién es la grabación. Se retira hasta localizar al titular. Mientras tanto, el texto describe el canto con palabras. Cuando consigan una grabación con permiso escrito, la añadirán con controles y la misma descripción.
 
-**Antes y después.**
+**Antes y después.** Antes: libro pesado, con recursos sin origen. Después: peso reducido de forma clara, todas las piezas con titular y condiciones anotadas, y una prueba en un aparato de tinta electrónica en el que las fotos se ven en grises y el mapa se distingue por las tramas.
 
-> Antes: `PriceAmount` 8.00.
->
-> Después: `PriceAmount` 18.00, con la comprobación automática «precio entre los mínimos y máximos razonables de la colección».
+### Segundo caso: la portada que se ve borrosa en la tienda
 
-**Paso 5: verificar lo publicado.** Dos días después, mira la web del distribuidor, no solo la respuesta de aceptación.
+Lucía recibe un aviso: la portada de la guía se ve nítida al abrir el libro y borrosa en la biblioteca de una aplicación. Comprueba y ve que el paquete señala como portada una imagen pequeña que se generó como miniatura durante una prueba, mientras la página inicial muestra la grande. La propiedad de portada apuntaba al archivo equivocado.
 
-### Caso 2: el producto rechazado
-
-El rechazo dice «elemento inesperado». El archivo tiene el subtítulo antes del título en ese producto. La estructura es la culpable: el orden importa. Se corrige la plantilla de generación y se valida contra el esquema antes de enviar. Julia anota que la validación previa habría evitado el rechazo.
-
-### Caso 3: una traducción mal presentada
-
-Ficticio. Una tienda muestra como autor de un ensayo al nombre de la traductora. Julia abre el producto y ve dos elementos `Contributor`: el primero, la traductora, con función de traducción; el segundo, el autor, con función de autoría. Ambos códigos son correctos, pero el orden de secuencia está invertido: la traductora figura con el número 1.
-
-**Análisis.** La tienda muestra el primer colaborador. El dato individual era cierto y el conjunto engañaba.
-
-**Corrección.** En la ficha maestra, el orden se define como campo: autoría primero, traducción después. Se regenera el archivo y se pide a la tienda la actualización.
-
-**Lección.** Algunos errores no están en un valor, sino en la relación entre valores. La revisión de sentido debe incluir el orden y la composición.
+Antes: la miniatura declarada como portada. Después: la propiedad pasa al archivo grande, la miniatura se borra junto con su declaración y se revisa que el título siga legible cuando la aplicación lo reduce. Para la tienda, preparan el archivo de portada que la plataforma pide según sus condiciones vigentes, sin suponer que coincide con el del paquete. El caso enseña a mirar cada lugar donde aparece la imagen y no solo el que tienes delante.
 
 ## Práctica
 
-### Taller: leer y anotar un registro
+**Materiales.** Un libro de prueba con al menos cinco imágenes (propias o con licencia clara), un editor de imagen, un editor de EPUB, una fuente con licencia que permita incrustación y un audio propio de pocos segundos. Tiempo estimado: tres horas y media.
 
-**Materiales.** El fragmento de arriba o un registro real de práctica de tu distribuidora, un editor de texto, la lista de códigos vigente y una hoja para anotaciones.
+1. (20 minutos) Haz el inventario: cada recurso, su origen, su licencia y su peso.
+2. (60 minutos) Redimensiona y exporta las imágenes, comparando dos calidades.
+3. (20 minutos) Convierte un esquema a SVG o crea uno sencillo.
+4. (30 minutos) Incrusta la fuente con respaldo genérico y guarda la licencia.
+5. (30 minutos) Añade el audio con controles y su descripción.
+6. (20 minutos) Declara todo en el manifiesto y valida.
+7. (30 minutos) Prueba en dos lectores, anota fallos y completa la ficha.
 
-**Tiempo.** Unos 90 minutos.
-
-1. **Copiar (10 min).** Aísla un producto.
-2. **Marcar bloques (15 min).** Indica dónde empieza y acaba cada uno.
-3. **Traducir códigos (30 min).** Para cada campo codificado, anota lista, código y significado consultado.
-4. **Comparar (15 min).** Contrasta con tu ficha maestra y marca diferencias.
-5. **Huecos (10 min).** Lista tres datos que faltan y que un receptor podría pedir.
-6. **Versión (10 min).** Registra la versión de ONIX y de las listas y la fecha.
-
-**Entregables.** `registro-onix-anotado.xml` (con comentarios) o un `.md` con tabla, y `faltantes.md`.
+**Entregables.** `libro-recursos.epub`, `ficha-recursos.md` y la carpeta `licencias/`. Anota programas, versiones y fecha.
 
 ## Ejercicios
 
-### 1. Localiza
+**1. Elegir formato.** Para una foto de un paisaje, una captura de una hoja de cálculo, un logotipo y un diagrama de flujo, elige formato. *Criterio de aceptación:* cada elección cita una propiedad del contenido. *Pista:* piensa en bordes y en degradados.
 
-En el fragmento, escribe el número de bloque donde están la autoría, el precio y el estado de publicación.
+**2. Adelgazar.** Toma una foto grande y produce tres versiones. *Criterio de aceptación:* tabla con dimensiones, peso y defecto observado a tamaño real. *Solución comentada:* la más pequeña sin defectos visibles suele bastar; si amplías mapas o detalles, conserva más píxeles.
 
-**Criterio de aceptación:** los tres bien ubicados. **Solución comentada:** autoría en el descriptivo, precio en suministro y estado en publicación.
+**3. Leer una licencia.** Elige una fuente y resume en cinco líneas qué permite respecto de incrustar, modificar y vender el libro. *Criterio de aceptación:* citas el apartado de la licencia y señalas lo que no queda claro. *Pista:* lo que no está permitido por escrito no lo des por hecho.
 
-### 2. Traduce códigos
+**4. Describir un sonido.** Escribe la alternativa de una grabación de lluvia en un libro infantil. *Criterio de aceptación:* dice lo que aporta a la historia. *Solución comentada:* «lluvia fina que se hace fuerte y cubre la voz de la abuela» informa; «sonido de lluvia» no.
 
-Explica BC, 15, A01 y 93 sin mirar el texto y compruébalos después.
-
-**Criterio:** cuatro significados correctos con su lista. **Pista:** los tipos de identificador, forma de producto, función y esquema son listas distintas.
-
-### 3. Errores sembrados
-
-Introduce en una copia: un ISBN con un dígito cambiado, un precio sin moneda y una etiqueta sin cerrar. Di cuáles detecta un validador de estructura.
-
-**Criterio:** distingue estructura y sentido. **Pista:** el ISBN alterado pasa la estructura.
-
-### 4. Orden
-
-Reordena elementos de un bloque y predice qué pasará.
-
-**Criterio:** explica por qué el orden forma parte del esquema. **Pista:** valida contra el esquema antes de concluir.
-
-### 5. Retirada o agotado
-
-Un título deja de venderse temporalmente. ¿Qué envías?
-
-**Criterio:** actualizas disponibilidad, no borras el registro. **Pista:** borrar tiene efectos en catálogos.
-
-### 6. Mapeo
-
-Escribe cinco reglas para pasar de tu hoja a ONIX.
-
-**Criterio:** cada regla dice origen, destino, transformación y qué se pierde.
-
-### 7. Dos colaboradores
-
-Escribe en tu propio lenguaje la estructura de un producto con autora e ilustrador, indicando orden y función.
-
-**Criterio de aceptación:** dos elementos separados, secuencia correcta y función distinta para cada uno. **Pista:** piensa cuál debe mostrarse primero en la tienda.
-
-### 8. Dirección de cubierta
-
-La tienda muestra la cubierta antigua aunque enviaste la nueva. Propón las comprobaciones.
-
-**Criterio:** incluye dirección del recurso, fecha de validez, si el archivo se cambió bajo la misma dirección y qué receptor lo descargó. **Pista:** puede que el receptor conserve una copia.
+**5. Simular un fallo.** Renombra un archivo de imagen y describe qué recibe la persona. *Criterio de aceptación:* indicas si queda información suficiente y corriges si no. *Pista:* mira el texto alternativo y el pie.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Rechazo por elemento inesperado | Orden o etiqueta incorrectos | Validar contra el esquema antes de enviar |
-| Precio disparatado | Separador decimal mal convertido | Regla de conversión y comprobación de rango |
-| Código que parece bien y significa otra cosa | Se escribe de memoria | Consultar la lista vigente y anotar el significado |
-| Productos que desaparecen | Notificación de borrado por error | Revisar el tipo antes de enviar |
-| Descripción vacía tras actualizar | Envío completo sin el campo | Confirmar cómo trata el receptor las actualizaciones |
-| Cambios hechos a mano en el XML | Se corrige el archivo y no la fuente | Corregir la ficha y regenerar |
+| El libro pesa mucho y abre lento | Imágenes de imprenta o de teléfono sin reducir | Redimensionar, comprimir y medir |
+| Texto borroso en un esquema | Exportado como JPEG | Usar PNG o SVG |
+| Cuadro vacío en lugar de letra | Subconjunto de fuente incompleto | Regenerar el subconjunto o la fuente completa |
+| Zonas de un mapa iguales en grises | Solo se diferenciaban por color | Añadir tramas y etiquetas |
+| Sonido que irrumpe al abrir | Reproducción automática | Quitarla y dejar controles |
+| La voz lee el nombre del archivo | Falta el atributo alternativo | Poner descripción o dejarlo vacío si es decorativa |
 
-El más traicionero es el código plausible pero erróneo, porque pasa toda validación y solo se nota en la tienda. El más habitual es corregir el XML a mano: la siguiente exportación restituye el error.
+El error más serio es incluir un recurso sin saber de quién es. Los demás se arreglan con una nueva exportación; este puede obligar a retirar el libro. El segundo es olvidar la alternativa, porque excluye a parte del público sin que la editorial lo note.
 
 ## Autoevaluación
 
-**1. ¿Qué es ONIX y qué no es?**
+**1. ¿Por qué un esquema con líneas finas no debe ir en JPEG?**
 
 <details><summary>Respuesta</summary>
 
-Es un estándar XML para intercambiar datos de productos del libro. No es una base de datos ni corrige datos, y los receptores pueden aplicar sus reglas.
+Porque la compresión con pérdida produce manchas alrededor de bordes nítidos. PNG o SVG conservan las líneas.
 
 </details>
 
-**2. ¿Para qué sirve la referencia de registro?**
+**2. ¿Qué diferencia hay entre dimensiones y peso?**
 
 <details><summary>Respuesta</summary>
 
-Para que las actualizaciones se asocien con el mismo registro del emisor. No es el ISBN, aunque pueda construirse con él.
+Las dimensiones son los píxeles de ancho y alto; el peso es lo que ocupa el archivo, que depende además del formato y de la compresión.
 
 </details>
 
-**3. ¿Qué cambia si escribes mal el tipo de notificación?**
+**3. ¿Basta tener licencia para usar una fuente en el papel?**
 
 <details><summary>Respuesta</summary>
 
-El receptor puede tratar una actualización como retirada o ignorarla, con efectos en la visibilidad del producto.
+No necesariamente. La licencia debe permitir incrustarla en un archivo que se distribuye. Hay que leerla.
 
 </details>
 
-**4. ¿Un validador detecta un precio equivocado?**
+**4. ¿Qué diferencia hay entre no poner texto alternativo y ponerlo vacío?**
 
 <details><summary>Respuesta</summary>
 
-En general no: comprueba estructura y códigos; la verdad del dato exige compararlo con la fuente.
+Vacío indica que la imagen es decorativa y puede saltarse. Ausente puede hacer que la herramienta anuncie el nombre del archivo o una etiqueta sin sentido.
 
 </details>
 
-**5. ¿Por qué registrar la emisión de las listas?**
+**5. ¿Por qué no usar reproducción automática?**
 
 <details><summary>Respuesta</summary>
 
-Porque los códigos cambian; un código válido con una emisión puede no existir o haber cambiado en otra.
+Porque interrumpe, puede tapar la voz de una tecnología de apoyo y quita el control a la persona.
 
 </details>
 
-**6. ¿Cómo diagnosticas dónde nació un error?**
+**6. ¿Qué alternativa acompaña a un vídeo con diálogo?**
 
 <details><summary>Respuesta</summary>
 
-Comparando ficha maestra, archivo enviado y dato publicado.
+Subtítulos con lo dicho y los sonidos relevantes, y una descripción de lo visual que no se deduzca del audio.
 
 </details>
 
-**7. ¿Por qué cada formato es un producto?**
+**7. ¿Qué datos ocultos revisas en una foto?**
 
 <details><summary>Respuesta</summary>
 
-Porque se identifica, se precia y se suministra por separado; el registro describe artículos vendibles.
+Los metadatos: fecha, aparato y sobre todo ubicación, que pueden exponer personas o lugares.
 
 </details>
 
-**8. ¿Qué pasa si el orden de los elementos es incorrecto?**
+**8. ¿Por qué probar con un aparato modesto?**
 
 <details><summary>Respuesta</summary>
 
-El archivo puede no validar y ser rechazado, aunque el contenido sea correcto.
+Porque el peso y la complejidad se notan ahí antes que en una computadora potente.
 
 </details>
 
-**9. ¿Por qué dos colaboradores deben ir en elementos separados?**
+**9. ¿Qué anota una ficha de recursos?**
 
 <details><summary>Respuesta</summary>
 
-Porque cada uno tiene función y orden propios. Juntos en un solo campo, los receptores los tratan como una sola persona y la búsqueda falla.
+Archivo, origen, titular y permiso, dimensiones, peso antes y después, alternativa y resultado de la prueba.
 
 </details>
 
-**10. ¿Qué es un perfil de receptor?**
+**10. Un recurso remoto ahorra peso. ¿Qué pierdes?**
 
 <details><summary>Respuesta</summary>
 
-Un conjunto de elementos, códigos y reglas que un receptor exige además de la norma. Un archivo válido puede ser rechazado si no lo cumple.
+Funcionamiento sin conexión, permanencia a largo plazo y privacidad, porque el servidor puede saber quién pide el archivo. Además exige declararlo y ofrecer alternativa.
 
 </details>
 
@@ -492,80 +398,77 @@ Un conjunto de elementos, códigos y reglas que un receptor exige además de la 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| ONIX | ONIX for Books | Estándar XML para datos de productos del libro. |
-| Mensaje | message | Archivo con cabecera y productos. |
-| Producto | Product | Registro de un artículo vendible. |
-| Bloque | block | Grupo de datos con una función. |
-| Lista de códigos | code list | Valores permitidos y su significado. |
-| Esquema de validación | schema | Reglas que comprueban estructura y códigos. |
-| Feed | feed | Envío periódico de datos. |
-| Notificación | notification | Indica la naturaleza del envío de un registro. |
-| Mapeo | mapping | Correspondencia entre campos de origen y destino. |
+| Compresión con pérdida | lossy compression | Reducción de peso que descarta información de la imagen. |
+| Compresión sin pérdida | lossless compression | Reducción de peso que permite recuperar exactamente el original. |
+| Gráfico vectorial | vector graphics | Imagen descrita con formas que se escalan sin perder nitidez. |
+| Incrustar | embed | Incluir un archivo, como una fuente, dentro del libro. |
+| Subconjunto | subset | Versión de una fuente con solo algunos de sus caracteres. |
+| Ofuscación | obfuscation | Alteración que dificulta extraer una fuente, sin protegerla con fuerza. |
+| Transcripción | transcript | Texto que recoge lo que dice o suena en un audio. |
+| Subtítulos | captions | Texto sincronizado con el habla y los sonidos de un vídeo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un registro ONIX de un título leído y anotado con cada bloque identificado.
+El artefacto es el EPUB con imágenes optimizadas, fuente incrustada con licencia y la ficha de pesos.
 
 Lista de verificación:
 
-- Cada bloque delimitado y nombrado.
-- Códigos traducidos con su lista y significado.
-- Versión de ONIX, emisión de listas y fecha anotadas.
-- Diferencias con la ficha maestra registradas.
-- Se distinguen errores de estructura y de sentido.
-- Los datos inventados están marcados como tales.
+- Cada recurso figura en el manifiesto y en la ficha.
+- Hay peso antes y después de cada imagen.
+- La licencia de la fuente está guardada y permite el uso.
+- Todo lo sonoro y visual tiene alternativa.
+- No queda ubicación ni dato personal en las fotos.
+- Se probó en al menos dos lectores.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Lectura | Bloques confundidos | Bloques y campos principales | Explica relaciones entre campos |
-| Códigos | De memoria | Comprobados en la lista | Anota emisión y obsoletos |
-| Diagnóstico | Corrige en el XML | Corrige en el origen | Añade comprobación que lo prevenga |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Recursos sin origen ni alternativa. |
+| Suficiente | Imágenes optimizadas, licencia documentada y alternativas. |
+| Sólido | Además, comparación de calidades, simulación de fallos y ficha que otra persona puede auditar. |
 
 ## Límites
 
-No es una guía completa de la norma, que es extensa y detallada: consulta la especificación y las notas de uso de EDItEUR, y las exigencias particulares de cada receptor. El ejemplo está incompleto y no debe usarse en producción. No trata derechos, impuestos ni precio fijo en profundidad: dependen de la ley aplicable y esto no es asesoría legal.
+La clase no es un curso de tratamiento de imagen ni de producción de audio o vídeo. No cubre la sincronización de narración con texto, que se estudia en Audiolibros accesibles y sincronización, ni los libros interactivos. Las condiciones de peso, medidas y multimedia cambian entre plataformas: verifica la vigencia.
 
-Las herramientas de IA pueden generar XML que parece válido con códigos inventados; valida siempre contra el esquema y comprueba los códigos en la lista oficial, y declara su uso. No compartas envíos con datos comerciales no autorizados.
+Los derechos sobre imágenes, voces y tipografías dependen de la ley aplicable y de cada licencia; esto no es asesoría legal. Si en una foto o grabación aparecen personas, pueden existir derechos de imagen y obligaciones de consentimiento. Sobre inteligencia artificial: las imágenes o voces generadas también pueden tener condiciones de uso y deben declararse; además, una descripción generada puede inventar detalles, así que revísala.
 
-### ¿Necesito escribir ONIX a mano?
+Sobre ética: no alteres una fotografía documental de forma que cambie lo que muestra, y si lo haces, dilo.
 
-No en el trabajo diario: lo genera el sistema o el distribuidor. Sí conviene saber leerlo para diagnosticar y pedir correcciones.
+### ¿Qué hago con una imagen que no puedo describir bien?
 
-### ¿ONIX sustituye a mi ficha maestra?
+Pregunta a quien la hizo o a quien escribió el libro qué quiso mostrar. Si nadie puede decirlo, quizá la imagen no aporta y conviene retirarla o marcarla como decorativa. Una descripción inventada es peor que una honesta y breve: no atribuyas a la imagen detalles que no ves ni afirmes identidades de personas o especies sin confirmarlas.
 
-No. Es una salida de ella. La ficha contiene también datos internos que no se envían.
+### ¿Y si la autora insiste en una fuente sin permiso?
 
-### ¿Qué hago cuando un receptor rechaza sin explicar?
+Explica que publicarla expone a la editorial y a ella misma, y ofrece alternativas parecidas con licencia clara. Muestra los dos resultados en pantalla. Si no hay acuerdo, el libro puede salir con la tipografía del programa: la obra sigue siendo la misma y nadie habrá usado algo ajeno.
 
-Valida el archivo contra el esquema oficial de la versión que dices usar, envía un solo producto de prueba y pide el motivo por escrito con el nombre del elemento y la regla. Compara con un producto que sí aceptaron: la diferencia suele señalar la causa. Guarda la respuesta junto a la ficha y convierte la regla descubierta en una comprobación de tu generador, para que no se repita con el siguiente título.
+### ¿Uso imágenes de dominio público sin preocuparme?
 
-### ¿Cómo practico sin un distribuidor real?
+Comprueba que realmente lo sean en el territorio donde publicas y que la reproducción concreta que tomas no tenga condiciones propias. Anota la fuente.
 
-Escribe en un editor de texto el producto de un libro tuyo a partir del fragmento de la clase, con datos ficticios marcados como tales. Valídalo contra el esquema oficial si tienes una herramienta; si no, comprueba al menos que esté bien formado abriéndolo en un navegador. Luego pídele a otra persona que lea tu archivo y conteste, sin preguntarte nada: qué se vende, quién lo creó, cuánto cuesta y cuándo sale. Las preguntas que no pueda contestar son tus huecos. Repite con la siguiente versión y compara cuántos quedan.
+### ¿Conviene usar siempre el formato más nuevo?
 
-Este ejercicio enseña algo que ninguna validación mide: si el registro se entiende. Un archivo puede pasar todas las reglas y aun así no contar con claridad qué se ofrece, por una descripción pobre o una materia mal elegida. Por eso vale la pena cerrar cada envío con una lectura humana de una muestra pequeña: elige tres productos al azar, léelos como lo haría quien nunca vio el libro y anota lo que te confunda. Esa nota, breve y repetida cada semana, suele detectar lo que ningún esquema de validación puede ver y da al equipo un hábito compartido de mirar lo publicado, no solo lo generado. Con el tiempo verás que los huecos se repiten y que conviene convertirlos en reglas de tu plantilla, para que el siguiente título salga completo desde el primer envío y nadie tenga que recordarlo de memoria la próxima vez que publique otro título.
+No. Un formato reciente puede pesar menos y no abrirse en parte de los aparatos. Elige según tu público y prueba.
 
 ## Fuentes
 
-- EDItEUR, ONIX for Books, especificación de la publicación 3.1 (revisión 3.1.3). Qué respalda: estructura del mensaje y bloques (oficial, consultada el 2026-12-26 la página de descargas; la especificación completa no se revisó en esta versión).
-- EDItEUR, listas de códigos ONIX for Books, emisión 75. Qué respalda: la existencia de listas versionadas de valores (oficial, consultada el 2026-12-26 la página de descargas; los códigos citados deben comprobarse uno a uno).
-- EDItEUR, esquemas de validación de ONIX. Qué respalda: la validación de estructura (sugerida, no consultada en esta versión).
-- W3C, Extensible Markup Language (XML) 1.0. Qué respalda: reglas de buena formación (sugerida, no consultada en esta versión).
-- BookNet Canada, avisos sobre nuevas emisiones de listas de códigos. Qué respalda: que las listas se actualizan varias veces al año (sugerida, no consultada en esta versión).
+- W3C, EPUB 3.3, Recomendación. Qué respalda: los tipos de medios básicos de imagen, audio y fuentes, y la necesidad de alternativas para recursos externos a ellos (oficial, consultada el 2026-12-26).
+- W3C, EPUB 3.4, borrador de Recomendación Candidata. Qué respalda: la incorporación de AVIF y JPEG XL como tipos básicos (oficial, consultada el 2026-12-26).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: los criterios sobre contenido multimedia, control de audio y destellos (oficial, consultada el 2026-12-26).
+- SIL International, SIL Open Font License, versión 1.1. Qué respalda: un ejemplo de licencia que permite incrustar y redistribuir fuentes con condiciones (sugerida, no consultada en esta versión).
+- W3C, Scalable Vector Graphics (SVG). Qué respalda: la descripción vectorial de imágenes (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en ISBN: estructura, asignación y errores y en Clasificaciones temáticas: BISAC, Thema, CDU, Dewey, y es la base de Metadatos para librerías y distribuidores y del Simulador: corregir un feed ONIX defectuoso.
-
-El siguiente paso es Registros MARC. Pasarás del mundo del comercio al de las bibliotecas, donde la pregunta no es cómo vender, sino cómo describir y encontrar durante décadas.
+Esta clase aplica Photoshop, GIMP y tratamiento de imagen e Illustrator, Inkscape y vectores al libro digital, y se apoya en EPUB: estructura y paquete. Las descripciones se trabajan a fondo en Texto alternativo y descripciones de imágenes, y los permisos reaparecen en el bloque sobre propiedad intelectual y derechos. En la siguiente, Validación con EPUBCheck, comprobarás que todo lo que has declarado existe y cumple la especificación.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.05](../../27/05/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.07 →](../../27/07/README.md)**
+**[← Clase 27.05](../../27/05/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.07 →](../../27/07/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

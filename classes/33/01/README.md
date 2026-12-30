@@ -1,317 +1,355 @@
 <div align="center">
 
-# 📗 Clase 33.01 — Preguntas de investigación
+# 📗 Clase 33.01 — IA y edición: panorama y vocabulario
 
-**Bloque 33 · Investigación y documentación · clase 1 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 1 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.26 (otro bloque)](../../32/26/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.02 →](../../33/02/README.md)**
+**[← Clase 32.20 (otro bloque)](../../32/20/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.02 →](../../33/02/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Esta clase abre el bloque de investigación. Traes de clases anteriores tres cosas que te servirán: saber leer distinguiendo lo que un texto dice de lo que tú añades, saber qué exige un texto de no ficción a quien lo escribe y haber pensado en un libro como proyecto con un lector, una promesa y unos límites. Aquí no necesitas fuentes todavía. Necesitas un tema que de verdad te importe y disposición para recortarlo.
+Esta clase abre el bloque sobre inteligencia artificial en el trabajo editorial. Traes de bloques anteriores la idea de cómo recorre un libro el camino desde el original hasta el lector: alguien escribe, alguien edita, alguien corrige, alguien diseña y alguien publica y promociona. Si ya cursaste Corrección y edición profesional, sabes además que cada intervención sobre un texto tiene un responsable. No necesitas saber programar ni haber usado antes una herramienta de inteligencia artificial.
 
-El caso que nos acompañará es el de Tomás Arrieta, un personaje inventado. Trabaja como enfermero, lee novela histórica y quiere escribir un libro sobre «la peste». Lleva dos meses reuniendo artículos, vídeos y un par de libros voluminosos. Tiene una carpeta llena y no tiene capítulo. Cuando alguien le pregunta de qué trata su libro, responde «de la peste», y la conversación se apaga, porque «la peste» no dice nada que se pueda discutir.
+El caso que nos acompañará es inventado. Lucía Ferrer coordina una editorial de cuatro personas que publica guías prácticas y algo de narrativa. Un lunes, en la reunión de equipo, propone «usar IA para ir más rápido». Mateo, que corrige, contesta que ni hablar de que una máquina reescriba los manuscritos. Valeria, que lleva la promoción, dice que ella ya la usa todos los días. Jorge, el diseñador, pregunta si hablan de las imágenes. Al cabo de media hora han discutido mucho y no han decidido nada, porque cada persona llamaba «IA» a una cosa distinta.
 
-Lo que Tomás necesita no es más material. Necesita una pregunta. Vas a producir un archivo llamado `preguntas-investigacion.md` con una pregunta central sobre tu tema, cinco subpreguntas y, para cada una, el tipo de fuente que podría responderla. Ese archivo guiará las búsquedas de las clases siguientes y será la primera pieza de tu dossier.
+Ese es el problema que vas a resolver: tener palabras precisas. Con ellas podrás decir qué herramienta se usa, qué entra en ella, qué sale, quién lo revisa y qué se guarda. Vas a producir un archivo llamado `glosario-ia-editorial.md` con quince términos, cada uno con una definición sencilla y un ejemplo editorial propio. Ese glosario te servirá en todas las clases del bloque, y en las reuniones de tu equipo si lo tienes.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir un tema de una pregunta de investigación y explicar la diferencia con un ejemplo propio.
-2. Convertir un interés vago en una pregunta acotada por lugar, tiempo, grupo y aspecto.
-3. Clasificar una pregunta como descriptiva, explicativa o de decisión y prever qué evidencia exige cada tipo.
-4. Dividir una pregunta grande en subpreguntas que puedan contestarse con fuentes concretas.
-5. Detectar preguntas cargadas, preguntas sin respuesta posible y preguntas que solo piden confirmar lo que ya crees.
-6. Decidir cuándo renunciar o modificar una pregunta porque no hay acceso a las fuentes que necesita.
-7. Anotar el historial de cambios de tu pregunta para poder justificar tus decisiones después.
+1. Distinguir un modelo, un producto que lo usa y un flujo de trabajo que incluye personas.
+2. Explicar con palabras propias por qué un modelo de lenguaje produce texto verosímil sin consultar una verdad.
+3. Diferenciar modelos de lenguaje, modelos de imagen, voz sintética y sistemas que combinan herramientas.
+4. Usar con precisión los términos instrucción, contexto, salida, entrenamiento, alucinación, agente y procedencia.
+5. Separar lo que una herramienta hace de lo que aparenta hacer, mediante una prueba concreta.
+6. Describir un uso de IA en una sola frase que diga tarea, material, resultado y responsable.
+7. Redactar un glosario de quince términos con un ejemplo editorial de cada uno.
+
+Fíjate en que ninguno pide saber construir un modelo. Piden hablar de él sin magia y sin miedo, que es lo que hace falta para decidir.
 
 ## Por qué importa
 
-Imagina que envías a alguien a una biblioteca con la instrucción «averigua cosas sobre la peste». Volverá cargado y sin saber si ha terminado. No puede saberlo, porque no existe un estado en que «las cosas sobre la peste» estén completas. En cambio, si le pides que averigüe cómo se organizó el aislamiento de enfermos en un puerto concreto durante un brote concreto, sabrá qué buscar, qué descartar y cuándo tiene bastante.
+Una palabra demasiado amplia produce decisiones malas. Si la política de una editorial dice «no se permite usar IA», quedan prohibidos, leído al pie de la letra, el corrector ortográfico del procesador de textos, el dictado del teléfono y el filtro de correo no deseado. Nadie quiso decir eso. Si dice «se permite usar IA», cabe desde pedir un sinónimo hasta subir un manuscrito inédito a un servicio gratuito cuyas condiciones nadie ha leído. Tampoco quiso decir eso nadie.
 
-La pregunta hace tres trabajos que nada más hace. Selecciona: te permite decir «esto no entra» sin sentirte culpable. Ordena: te dice qué buscar primero. Y cierra: te avisa de cuándo puedes dejar de leer y empezar a escribir. Sin pregunta, la lectura es agradable y no termina nunca. Muchos proyectos de libro mueren ahí, no por falta de talento sino porque el autor siempre siente que le falta un libro más.
+El vocabulario tiene además consecuencias fuera de la editorial. Las plataformas de venta, algunos contratos y algunas normas distinguen entre contenido generado y contenido asistido, o exigen informar de ciertas salidas sintéticas. Para cumplir cualquiera de esas reglas primero tienes que poder describir lo que hiciste. Quien no tiene palabras para su proceso declara de más, de menos o al azar.
+
+Hay, por último, una razón de oficio. Buena parte del entusiasmo y del rechazo descansa en imaginar que la máquina «sabe», «entiende», «busca» o «decide» como una persona. A veces hace algo que se parece mucho al resultado de saber. Parecerse no es lo mismo, y la diferencia se paga en erratas, en citas inexistentes y en promesas que el libro no cumple.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Acotar | Fijar lugar, periodo, grupo y aspecto | Convierte un territorio infinito en una búsqueda finita |
-| Tipo de pregunta | El verbo determina qué prueba hace falta | Evita buscar anécdotas cuando necesitas causas |
-| Subpreguntas | Partir en trozos contestables | Permite repartir el trabajo y ver huecos |
-| Acceso | Comprobar que hay fuentes alcanzables | Ahorra meses dedicados a algo imposible |
-| Revisión | Cambiar la pregunta con lo que aprendes | Impide forzar la evidencia a una idea inicial |
+| Modelo y producto | El producto añade instrucciones, filtros y memoria al modelo | La misma pregunta puede dar resultados distintos en dos servicios |
+| Entrenamiento | Los parámetros se ajustan con ejemplos previos | Explica lo que el modelo conoce y lo que no |
+| Generación | La salida se compone por probabilidad | Lo verosímil puede ser falso |
+| Contexto | Lo que entra en la conversación condiciona la salida | Sin tu material, la herramienta rellena |
+| Alucinación | Afirmación inventada con forma correcta | Obliga a verificar datos, citas y nombres |
+| Agente | Encadena pasos y usa herramientas | Un error se propaga y puede ejecutar acciones |
 
 ## La idea, paso a paso
 
-### Tema, problema y pregunta
+### Antes del nombre: tres preguntas sobre cualquier herramienta
 
-Un **tema** es un territorio: la peste, la imprenta, la lectura, las abejas. No se puede responder porque no pide nada. Un **problema** es una tensión dentro de ese territorio: algo que no encaja, que se desconoce o que se discute. Una **pregunta de investigación** es la formulación precisa de ese problema en una frase que admite respuestas y que permite reconocer cuándo una respuesta es buena.
+Deja por un momento la sigla. Ante cualquier programa que te ofrezca «inteligencia», hazte tres preguntas: ¿qué le doy?, ¿qué me devuelve? y ¿cómo se fabricó la regla que convierte lo primero en lo segundo?
 
-Mira la progresión en el caso de Tomás. Tema: la peste. Problema: él sabe, por su trabajo, que aislar a un enfermo es difícil hasta con hospitales modernos, y le intriga cómo lo hacía una ciudad sin ellos. Pregunta inicial: ¿cómo se aislaba a los enfermos? Todavía le falta precisión, pero ya pide algo. Ya se puede imaginar un documento que la conteste y otro que no.
+En un programa clásico, alguien escribió la regla. Si el corrector marca dos espacios seguidos, es porque una persona le dijo: cuando veas dos espacios, avisa. Puedes leer la regla, discutirla y predecir qué hará siempre.
 
-La prueba más sencilla para saber si tienes una pregunta es intentar imaginar su respuesta. No la respuesta correcta, que aún no conoces, sino la forma que tendría. Si la respuesta a «¿cómo se aislaba a los enfermos en el puerto de mi ciudad?» tendría la forma «se les trasladaba a tal sitio, con tales vigilantes, pagados por tal institución, durante tanto tiempo», es una pregunta. Si no puedes imaginar ninguna forma, sigues en el tema.
+En los sistemas de aprendizaje automático, nadie escribe la regla completa. Se le muestran muchos ejemplos y un procedimiento matemático ajusta millones de números internos, llamados parámetros, hasta que las salidas se parecen a lo esperado. El resultado es una regla que funciona y que nadie puede leer como se lee una norma ortográfica. Puedes observar qué hace, probarlo, medirlo; no puedes abrirlo y encontrar la línea que dice por qué escogió esa palabra.
 
-Hay un contraejemplo frecuente: «¿Qué importancia tuvo la peste?». Tiene signos de interrogación y no sirve. «Importancia» puede ser demográfica, económica, religiosa, artística o médica; en cualquier lugar y cualquier siglo. Los signos de interrogación no convierten un tema en pregunta. Lo que la convierte es la precisión sobre qué contaría como respuesta.
+De ahí salen dos consecuencias prácticas. La primera: la confianza en una herramienta de este tipo se gana probándola en tu tarea y con tu material, no leyendo su publicidad. La segunda: puede acertar noventa veces y fallar la siguiente de un modo raro, que un programa de reglas jamás produciría.
 
-### Por qué cuesta tanto acotar
+### Inteligencia artificial: un nombre paraguas
 
-Acotar duele porque cada límite deja fuera algo que te atraía. Tomás quería hablar de la medicina medieval, de los cuadros con calaveras, de las ratas, de los médicos con máscaras de pico y de las epidemias actuales. Cada uno de esos asuntos le parece imprescindible. La sensación es comprensible, pero parte de una confusión: cree que acotar significa empobrecer. Ocurre lo contrario. Un libro sobre un puerto concreto puede contar las ratas, las máscaras y la medicina cuando aparezcan en ese puerto, y entonces tendrán cuerpo y consecuencias, no serán una lista.
+**Inteligencia artificial** es un nombre amplio para sistemas que realizan tareas que asociamos con capacidades humanas: reconocer, clasificar, predecir, generar, planificar. No designa una tecnología única ni un producto. El filtro de correo no deseado, el reconocimiento de caracteres que convierte una página escaneada en texto y la herramienta que redacta una contraportada caben todos bajo el paraguas, y no plantean los mismos riesgos.
 
-Además, acotar no es definitivo. Es una decisión provisional que puedes revisar. Te permite empezar hoy. Si después descubres que el periodo elegido no dejó documentos, lo cambias y anotas por qué.
+Por eso conviene no usarlo solo. En una frase útil, el paraguas se cambia por la función: «un modelo que transcribe audio», «un clasificador que ordena manuscritos por género», «un asistente que propone títulos». La decisión editorial cambia con la función. Transcribir una entrevista grabada para luego cotejarla no se parece a puntuar automáticamente qué originales merecen lectura, porque lo segundo afecta a personas y puede dejar fuera a quien escribe de forma menos habitual.
 
-### Las cuatro coordenadas de la acotación
+**Inteligencia artificial generativa** es la parte del paraguas que produce contenido nuevo: texto, imagen, audio, video o código. Nuevo quiere decir que la salida no estaba almacenada tal cual esperando tu pregunta. No quiere decir original en sentido literario ni jurídico, ni garantiza que no se parezca mucho a algo existente.
 
-Para acotar, pasa tu tema por cuatro coordenadas.
+### El modelo de lenguaje
 
-El **lugar** responde a dónde: una ciudad, una institución, una región, un tipo de espacio (imprentas, escuelas rurales, cocinas domésticas). El **periodo** responde a cuándo: un año, una década, el intervalo entre dos hechos. El **grupo** responde a quiénes: enfermos, médicos, comerciantes, niñas escolarizadas. El **aspecto** responde a qué parte del fenómeno: el aislamiento, el coste, el lenguaje con que se hablaba de ello.
+Un **modelo de lenguaje** es un sistema entrenado para producir texto a partir de texto. Su operación básica se puede describir sin fórmulas: dado lo que hay hasta ahora, calcula qué fragmentos podrían venir después y con qué probabilidad, escoge uno, lo añade y repite. Esos fragmentos se llaman **unidades** o, en inglés, *tokens*: pueden ser una palabra corta, un trozo de palabra o un signo.
 
-Tomás pasa «la peste» por las cuatro. Lugar: el puerto ficticio de Santa Olalla del Mar. Periodo: el brote de 1599 que mencionan las actas municipales ficticias que ha visto citadas en un folleto local. Grupo: los enfermos pobres, que no podían aislarse en sus casas. Aspecto: dónde los alojaban y quién pagaba. La pregunta queda así: «¿Dónde se alojó a los enfermos pobres de Santa Olalla durante el brote de 1599 y quién sostuvo ese alojamiento?». Es larga y es fea. No importa. La frase bonita vendrá con el libro; la pregunta de trabajo tiene que ser exacta.
+Piensa en la frase «La editora revisó el manuscrito y devolvió sus». Lo probable es «notas», «comentarios», «correcciones»; lo improbable, «zanahorias». El modelo no ha visto a esa editora ni ese manuscrito. Sabe, en el sentido estadístico, qué continuaciones encajan con esa forma de decir las cosas.
 
-Fíjate en que no hay que forzar las cuatro coordenadas cuando no tienen sentido. Un ensayo sobre cómo se corrige un verbo en español actual no necesita un puerto. Su acotación puede venir del tipo de texto (prensa, manuales), de la variedad de la lengua y del fenómeno. Las coordenadas son una lista de comprobación, no un formulario obligatorio.
+Que la operación sea simple de describir no significa que el resultado lo sea. Para continuar bien un argumento jurídico o un diálogo irónico, los parámetros tienen que recoger regularidades muy complejas de la lengua y del mundo descrito en los textos. Por eso estos sistemas resumen, traducen, cambian de registro y razonan sobre problemas con una soltura que habría parecido imposible hace pocos años. Sería un error decir que «solo adivinan la siguiente palabra» como si eso los volviera inútiles.
 
-### Tres clases de pregunta
+El error contrario es concluir que consultan la verdad. La generación, por sí sola, no incluye un paso de comprobación contra los hechos. Si la continuación más verosímil coincide con lo cierto, acierta. Si lo cierto es raro, reciente o está mal representado en lo que aprendió, puede producir con el mismo aplomo algo falso. La fluidez de la frase no informa sobre su verdad.
 
-El verbo de tu pregunta decide qué evidencia necesitas. Conviene reconocer tres familias.
+**Ejemplo.** Pides: «¿En qué año se fundó la imprenta Hermanos Solana de mi pueblo?». La imprenta es inventada y el modelo no tiene nada sobre ella. Una buena respuesta dice que no lo sabe. Una mala respuesta ofrece un año redondo y una breve historia de la familia. Ambas se escriben con la misma sintaxis impecable.
 
-Una pregunta **descriptiva** pide saber qué ocurre u ocurrió: ¿quiénes dirigían el lazareto?, ¿qué se publicaba en la primera imprenta de tal villa?, ¿cuántas veces aparece una palabra en un conjunto de cartas? Se responde reuniendo testimonios, registros, recuentos y descripciones. Su riesgo es la acumulación: puedes describir sin fin si no decides para qué.
+**Contraejemplo.** Pides que convierta en plural una frase que le pegas. Aquí no necesita saber nada del mundo: la tarea se resuelve con el material que tiene delante, y el fallo posible es de ejecución, visible al cotejar.
 
-Una pregunta **explicativa** pide saber por qué o cómo: ¿por qué la ciudad cerró el puerto tarde?, ¿cómo influyó el precio del papel en el formato de los folletos? Se responde relacionando hechos, proponiendo causas y descartando causas alternativas. Es más exigente, porque dos hechos seguidos en el tiempo no demuestran que uno causara el otro. Si el puerto se cerró después de una carta del gobernador, puede haber sido por la carta, por las primeras muertes, por ambas cosas o por algo que aún no conoces.
+![Secuencia de cinco pasos: entrenamiento con ejemplos, ajuste, instrucción del usuario, generación trozo a trozo y revisión humana de la salida](../../../assets/diagramas/clases/33-01-2.svg)
 
-Una pregunta **de decisión** pide saber qué conviene hacer: ¿debo incluir nombres reales de enfermos en mi libro?, ¿qué estilo de cita usar para lectores generales?, ¿merece la pena visitar el archivo o bastan las copias digitales? No se contesta solo con hechos. Hay que declarar criterios (rigor, coste, respeto, legibilidad), comparar opciones y aceptar lo que se pierde en cada una.
+La secuencia muestra el recorrido desde los ejemplos de entrenamiento hasta lo que lees en pantalla. Sostiene una idea central: entre tu instrucción y la respuesta no aparece ningún paso que garantice la verdad, y por eso la revisión está dibujada como parte del proceso y no como un extra. La figura deja de valer en los productos que añaden una búsqueda o una consulta a documentos antes de generar; ese paso reduce ciertos errores, pero introduce otros, como resumir mal lo encontrado o elegir una página poco fiable.
 
-![Comparación entre preguntas descriptivas, explicativas y de decisión según lo que piden y la evidencia que exigen](../../../assets/diagramas/clases/33-01-2.svg)
+### Entrenamiento, fecha de corte y contexto
 
-La figura compara los tres tipos por lo que piden. Sostiene una idea práctica: antes de buscar, lee tu verbo, porque determina qué clase de documento te servirá. Deja de valer si la tomas como clasificación cerrada. Muchas preguntas reales son mixtas: explicar por qué la ciudad actuó así exige antes describir qué hizo. En ese caso, divide la pregunta en una parte descriptiva y otra explicativa y contéstalas en ese orden.
+El **entrenamiento** es el proceso por el que se ajustan los parámetros con ejemplos. Ocurre antes de que tú llegues. Los **datos de entrenamiento** son esos ejemplos, y su origen es hoy materia de disputa legal y ética, que se trata en la clase Datos de entrenamiento y licencias.
 
-### Preguntas que engañan
+Como el entrenamiento termina en algún momento, el modelo tiene una **fecha de corte**: lo ocurrido después no está en sus parámetros. Si la herramienta no consulta nada externo, una política de plataforma cambiada el mes pasado sencillamente no existe para ella, y puede describirte la anterior como si siguiera vigente.
 
-Hay preguntas que parecen de investigación y en realidad son otra cosa. Las tres más habituales se reconocen con facilidad cuando las conoces.
+El **contexto** es todo lo que el modelo tiene disponible al generar una respuesta: tu instrucción, lo conversado antes, los archivos que adjuntaste y las instrucciones que el producto añade sin mostrártelas. Tiene un tamaño máximo. En un documento largo puede ocurrir que parte quede fuera o reciba poca atención, y la respuesta no siempre te avisa de ello.
 
-La **pregunta cargada** trae la respuesta escondida: «¿Por qué las autoridades abandonaron a los pobres durante la peste?». Da por hecho el abandono. Si no lo hubo, o fue parcial, toda la búsqueda irá torcida. La versión limpia sería: «¿Qué hicieron las autoridades con los enfermos pobres y qué se quejó la población de que no hacían?». Esta deja abierta la posibilidad de que hubiera ayuda, negligencia o ambas.
+Conviene separar con cuidado dos cosas que la gente mezcla. Que un texto esté en el contexto no significa que el modelo lo haya aprendido para siempre. Y que el proveedor guarde tus conversaciones, o las use para entrenar versiones futuras, depende de sus condiciones y de la configuración de tu cuenta, no de cómo funciona el modelo en abstracto. Antes de pegar un manuscrito, lee esas condiciones; son cambiantes y hay que verificar su vigencia.
 
-La **pregunta de confirmación** solo admite un sí: «¿No es verdad que la imprenta trajo la libertad de pensamiento a mi ciudad?». Quien la formula buscará los casos favorables y dejará de ver los contrarios. Cámbiala por una pregunta que pueda salir mal: «¿Qué efectos tuvo la imprenta sobre lo que se podía publicar, incluidos los controles que se crearon?».
+### La instrucción
 
-La **pregunta imposible** pide una evidencia que no puede existir: «¿Qué sintió exactamente una madre al ver morir a su hijo en 1599?». Puede que haya alguna carta excepcional, pero no puedes reconstruir la emoción exacta de una persona de la que no quedan escritos. Puedes preguntar cómo se expresaba el duelo en los documentos disponibles, y eso sí es investigable. La novela, después, puede imaginar la emoción, siempre que no la presente como hallazgo.
+La **instrucción**, o *prompt*, es el texto con el que pides la tarea. No es un conjuro. Es un encargo, y se mejora como se mejora cualquier encargo: diciendo para quién es, qué material usar, qué forma debe tener el resultado, qué no tocar y qué hacer si falta un dato.
 
-Una cuarta familia, más sutil, es la **pregunta contrafáctica** sin control: «¿Qué habría pasado si la ciudad hubiera cerrado el puerto antes?». Puede ser un buen ejercicio de ficción, pero como investigación solo admite conjeturas, porque no existe la ciudad paralela para comparar. Si te interesa, reformúlala: «¿Qué consideraban los contemporáneos que podía haberse evitado con un cierre más temprano?».
+Compara «mejora este texto» con «señala las concordancias dudosas de este párrafo, sin reescribirlo; para cada una, cita la frase y explica la duda; si no hay ninguna, dilo». La segunda reduce el margen para que la herramienta cambie la voz del autor, produce una salida revisable línea a línea y le ofrece una salida honrosa cuando no encuentra nada, lo que disminuye la tentación de inventar hallazgos.
 
-### Dividir en subpreguntas
+Aun así, una instrucción precisa no obliga. El modelo puede reescribir aunque le pidas que no lo haga. La instrucción baja la probabilidad de ese desvío; el cotejo es el que lo detecta.
 
-Una pregunta central rara vez se contesta de una sola vez. Se parte en **subpreguntas**, cada una lo bastante pequeña para que una fuente o un grupo de fuentes pueda contestarla. La regla práctica es esta: si al leer una subpregunta no puedes decir en qué tipo de documento buscarías, todavía es demasiado grande.
+Guarda tus instrucciones. La misma tarea con otra formulación, otro modelo o incluso en otro momento puede dar otra salida. Sin la instrucción, la fecha y el nombre de la herramienta no puedes explicar después cómo se obtuvo un texto.
 
-Tomás divide su pregunta así. Primera: ¿qué lugares de aislamiento se mencionan en los documentos del brote? Segunda: ¿quién decidía el traslado de un enfermo? Tercera: ¿de dónde salía el dinero para alimentos y vigilantes? Cuarta: ¿cuánto tiempo permanecía una persona aislada y qué condición ponía fin al encierro? Quinta: ¿qué quejas o resistencias aparecen? Cada una apunta a una fuente distinta: actas del cabildo, cuentas municipales, ordenanzas sanitarias, peticiones de particulares y, para el contexto, estudios históricos sobre epidemias en puertos comparables.
+### Modelos de imagen, voz sintética y sistemas multimodales
 
-Observa que las subpreguntas cubren la pregunta central sin salirse de ella. Puedes comprobarlo al revés: si contestas las cinco, ¿queda contestada la principal? Si falta algo, añade una subpregunta. Si alguna no contribuye, elimínala o trasládala a una lista de «para otro libro». Esa lista es muy útil, porque te libra de la angustia de perder ideas sin dejar que invadan el proyecto.
+No todo lo generativo es lenguaje. Un **modelo de imagen** produce una ilustración o una fotografía aparente a partir de una descripción o de otra imagen. Aprendió regularidades visuales, no anatomía ni física, y por eso puede dar una mano con un dedo de más o un libro cuyas páginas se abren hacia ningún sitio. También puede escribir letras deformes dentro de la imagen, un problema serio en una portada.
 
-### El mapa de evidencia esperada
+La **voz sintética** es habla producida por un sistema, sin que una persona grabe esas frases. Puede partir de voces genéricas del proveedor o imitar una voz concreta, lo que se llama clonación de voz y exige consentimiento de la persona imitada. Sus fallos son de otro tipo: acentos mal puestos en nombres propios, siglas leídas como palabras, ironías dichas con tono de manual.
 
-Junto a cada subpregunta conviene anotar tres cosas: qué respondería, qué tipo de fuente podría contenerlo y cómo sabrías que has terminado. La última es la que casi nadie escribe y la que más ayuda.
+Un modelo **multimodal** admite o produce más de un tipo de contenido: recibe una foto de una página y te devuelve el texto, o escucha una grabación y la resume. Para la editorial eso significa que un solo producto puede tocar texto, imagen y audio, con riesgos distintos en cada uno. La política interna tiene que mirar la tarea, no la marca.
 
-Para la subpregunta sobre el dinero, Tomás escribe: respondería una partida de gasto o un acuerdo del cabildo; podría estar en libros de cuentas o en actas; habré terminado cuando identifique al menos quién autorizaba el gasto y si había aportaciones de una cofradía u otra institución, o cuando haya revisado los libros del periodo y no aparezca, en cuyo caso escribiré que no consta en lo consultado.
+Y hay sistemas que no generan nada y que conviene nombrar aparte: **clasificadores** que ordenan o etiquetan, **recomendadores** que sugieren libros, **reconocimiento óptico de caracteres**, **transcripción**. Muchos llevan años en el sector. Meterlos en la misma discusión que la generación de capítulos confunde.
 
-Fíjate en esa última posibilidad. «No consta» es un resultado legítimo, siempre que digas dónde miraste. Decir «no se pagó nada» a partir de no haber encontrado nada es un error serio: la ausencia en tus documentos no es ausencia en la realidad. La clase Verificación de datos y cifras volverá sobre este punto.
+### Modelo, producto y flujo
 
-![Secuencia de seis pasos que transforma un interés difuso en una pregunta acotada con subpreguntas y evidencia prevista](../../../assets/diagramas/clases/33-01-1.svg)
+Aquí está la distinción que más discusiones ahorra. El **modelo** es el sistema que calcula. El **producto** es lo que usas: una página web, una aplicación, una función dentro del procesador de textos. El producto envuelve al modelo con instrucciones propias, filtros, memoria, conexión a buscadores, límites de uso y unas condiciones legales. El **flujo** es cómo encaja todo eso en tu trabajo: quién pide, con qué material, quién revisa, qué se guarda y quién firma.
 
-La figura recorre los seis pasos, del interés a la prueba de acceso. Sostiene una conclusión: la pregunta se construye antes de buscar en serio, pero se termina de ajustar cuando miras qué fuentes existen. Deja de valer si lees la secuencia como una escalera de un solo sentido. En la práctica vuelves atrás varias veces, y eso es señal de que estás investigando, no de que has fallado.
+![Capas anidadas: el modelo en la base, encima el producto que lo envuelve, después las herramientas conectadas y arriba el flujo editorial con personas](../../../assets/diagramas/clases/33-01-1.svg)
 
-### La prueba de acceso
+Las capas muestran que cada nivel contiene al anterior y añade decisiones. Sostienen una conclusión práctica: evaluar «el modelo» no basta para aprobar un uso, porque el riesgo de confidencialidad está en el producto y el riesgo de publicar un error está en el flujo. La imagen deja de valer si se toma como una jerarquía de importancia, o si se olvida que algunas organizaciones ejecutan modelos en sus propios equipos, donde las capas existen pero las condiciones las fija quien administra la máquina.
 
-Una pregunta puede ser precisa, interesante y sin embargo imposible para ti, porque las fuentes están en otro país, en una lengua que no lees, cerradas al público o desaparecidas. Antes de comprometerte, haz una **prueba de acceso**: una exploración corta, de unas pocas horas, para comprobar que existe algo alcanzable para cada subpregunta.
+**Ejemplo.** Mateo prueba la misma corrección en dos servicios que anuncian usar modelos parecidos. Uno conserva el voseo; el otro lo normaliza. La diferencia puede estar en las instrucciones ocultas de cada producto. Su conclusión correcta no es «este modelo es mejor», sino «en esta tarea, con esta configuración y esta fecha, este producto respetó la variedad».
 
-No se trata de investigar ya, sino de responder: ¿hay catálogos que mencionen estos documentos?, ¿alguien ha escrito sobre ellos?, ¿están digitalizados o hay que ir?, ¿necesito leer letra antigua?, ¿qué plazo y coste tiene una copia? Tomás descubre, en su escenario inventado, que las actas se conservan pero en letra procesal que no sabe leer, y que las cuentas municipales del periodo tienen lagunas. No abandona. Modifica: añade una subpregunta sobre qué investigaciones locales han transcrito esas actas y reduce su ambición sobre las cuentas a «indicar lo que consta».
+### Alucinación
 
-![Cuatro cuadrantes que cruzan preguntas estrechas o amplias con fuentes accesibles o inaccesibles para decidir qué hacer](../../../assets/diagramas/clases/33-01-3.svg)
+**Alucinación** es el nombre habitual para una afirmación falsa o inventada que el sistema presenta con apariencia de verdad. El término es cómodo y algo engañoso: sugiere una percepción perturbada, cuando lo que ocurre es que la generación produjo una continuación verosímil sin respaldo. Algunas personas prefieren decir «invención» o «fabulación». Usa el que quieras, pero define qué incluye.
 
-La matriz cruza alcance y acceso. Sostiene una regla de decisión: solo el cuadrante de pregunta acotada con fuentes permite avanzar sin reservas, y cada uno de los otros pide un movimiento distinto. Deja de valer como juicio definitivo, porque el acceso cambia: un fondo se digitaliza, un estudio aparece o alguien te ayuda a leer un documento difícil. Vuelve a mirar el cuadrante cada cierto tiempo.
+Incluye referencias bibliográficas que no existen, frases atribuidas a quien nunca las dijo, fechas y cifras sin base, resúmenes de documentos que añaden lo que no estaba y descripciones de funciones que un programa no tiene. No incluye una opinión discutible ni un estilo pobre.
 
-### La pregunta cambia y debe quedar registro
+Lo peligroso es su forma. Una referencia inventada suele tener autor plausible, título plausible, año y editorial. Nada en su aspecto la distingue de una real. La única defensa es salir de la conversación y buscar la fuente: en un catálogo, en el documento original, en la web oficial. Preguntarle a la misma herramienta «¿estás segura?» no es una comprobación; produce otra continuación, que puede disculparse por algo correcto o reafirmar algo falso.
 
-Investigar modifica la pregunta. Si encuentras que no hubo un único lugar de aislamiento sino una red de casas vigiladas, la pregunta «¿dónde se alojó a los enfermos?» conviene que pase a «¿cómo se repartió el aislamiento entre casas, hospital y un recinto extramuros?». Cambiar la pregunta ante la evidencia es correcto. Lo incorrecto es cambiarla a escondidas para que parezca que siempre supiste lo que ibas a encontrar.
+### Agentes y pipelines
 
-Lleva un historial con fecha. Basta con una tabla de tres columnas: fecha, versión de la pregunta y motivo del cambio. Te servirá para escribir el prólogo, para justificar decisiones ante un editor y para no volver sin darte cuenta a una versión que ya habías descartado.
+Un **agente** es un sistema que, para cumplir un objetivo, encadena varios pasos, decide cuál viene después y usa herramientas: buscar, abrir un archivo, ejecutar una operación, escribir un resultado. Un **pipeline** es una cadena de pasos fijada de antemano por una persona. La diferencia está en quién decide el orden.
 
-### Qué hace una pregunta buena
+Importa porque cambia la naturaleza del riesgo. Cuando un asistente te responde mal, lees un texto malo. Cuando un agente con permisos se equivoca, puede haber modificado un archivo, enviado un mensaje o publicado algo. Cuantos más pasos encadenados, más lugares donde un error inicial se convierte en premisa de los siguientes. Las clases Agentes editoriales y Pipeline multiagente + humano desarrollan el diseño.
 
-Con todo lo anterior, puedes evaluar una pregunta con cinco criterios. **Claridad**: otra persona entiende qué se pregunta sin que se lo expliques. **Alcance**: se puede contestar con el tiempo y las fuentes disponibles. **Apertura**: admite más de una respuesta, incluidas las que no te gustan. **Relevancia**: la respuesta cambia algo para tu lector. **Comprobabilidad**: puedes señalar qué evidencia la apoyaría y cuál la debilitaría.
+### Humano en el circuito, responsabilidad y procedencia
 
-La relevancia merece una nota. No hace falta que la pregunta sea trascendental. Hace falta que alguien concreto tenga motivos para querer la respuesta. El libro de Tomás interesará a quien quiera entender cómo se organiza el cuidado cuando faltan recursos, a vecinos de puertos con historias parecidas y a lectores de historia local. Si no puedes nombrar a nadie, quizá la pregunta te interesa solo a ti, lo cual está bien para un cuaderno personal y es arriesgado para un libro.
+**Humano en el circuito** nombra un diseño con puntos donde una persona revisa y puede detener el proceso. El nombre promete más de lo que a veces cumple. Si quien revisa tiene treinta segundos por página, no conoce el tema o no puede rechazar sin que la culpen del retraso, hay una firma, no un control.
 
-### Preguntas de ficción
+La **responsabilidad** no se delega en una herramienta. Ante el lector, el autor o la ley responde alguien: una persona o una organización. Cómo se reparte en términos jurídicos depende de la ley aplicable y de los contratos, y aquí no se da asesoría legal. En términos de oficio, la regla de trabajo del bloque es que cada salida usada tiene una persona identificable que la revisó.
 
-Quien escribe novela también formula preguntas, aunque no las publique. «¿Qué comía un vigilante de lazareto?», «¿cómo se anunciaba un bando?», «¿qué palabras usaba la gente para la enfermedad?». Son preguntas de ambientación, muy concretas, que sirven a una escena. Su riesgo es distinto: no la falta de acotación, sino la tentación de contestarlas todas. La clase Documentación para novela histórica trata cómo decidir cuáles merecen tiempo.
+La **procedencia** es la historia documentada de cómo llegó un contenido a su forma: quién hizo qué, con qué herramienta y cuándo. No es un adorno burocrático. Permite localizar de dónde salió un error, repetir lo que funcionó y declarar con exactitud.
 
-### Cómo pasa una pregunta del papel a la búsqueda
+### Lo que hace y lo que parece hacer
 
-Una pregunta bien hecha ya contiene las palabras con las que buscar, y conviene sacarlas antes de abrir ningún buscador. Subraya en tu pregunta los sustantivos que nombran el fenómeno, el lugar, el grupo y el periodo. Para cada uno, escribe cómo lo llamaría un historiador actual y cómo lo habría llamado un escribiente de la época. Tomás anota para «aislamiento» las variantes «cuarentena», «encierro», «recogimiento de enfermos», «lazareto» y «casa de apestados»; para «enfermos pobres», «pobres enfermos», «pobres de solemnidad» y «contagiados».
+La interfaz conversacional invita a tratar la herramienta como a un colega. Responde en primera persona, agradece, se disculpa, dice «he revisado el documento». Esas frases son parte de la salida y no prueban que la revisión haya ocurrido como la imaginas.
 
-Esa lista no es un adorno. Los documentos no usan tus palabras. Si buscas solo «aislamiento», puedes concluir que no hay nada cuando lo que hay está bajo otro nombre. La clase Búsqueda avanzada y operadores desarrolla este trabajo de vocabulario, pero empieza aquí, porque la pregunta es la primera fuente de términos.
+![Cuatro cuadrantes que cruzan la apariencia de competencia con la capacidad comprobada, para separar lo fiable de lo que solo suena bien](../../../assets/diagramas/clases/33-01-3.svg)
 
-Anota también lo que no quieres encontrar. Si tu periodo es 1599, los estudios sobre brotes de otros siglos pueden servir de comparación, pero no de prueba. Decidirlo ahora evita que más tarde, por abundancia, un dato de otro siglo acabe descrito como si fuera de tu puerto.
+El cuadro cruza la apariencia de competencia con lo que puedes comprobar. El cuadrante que más daño hace es el de lo que parece y no hace, porque desactiva tu vigilancia: una bibliografía bien formateada da menos ganas de revisar que una desordenada. No sirve para clasificar herramientas de una vez y para siempre; una tarea puede cambiar de cuadrante con otro producto, otro idioma o un archivo más largo. Sirve para recordarte que la celda se decide con una prueba.
 
-### Cuántas preguntas caben en un libro
+Hay una prueba barata que puedes aplicar hoy. Antes de confiar en una función, dale un caso en el que conozcas la respuesta y que incluya una trampa. Si quieres que revise nombres en un capítulo, siembra tú dos variaciones y mira si las encuentra y cuántas inventa. Pide que resuma una cláusula con una excepción y comprueba si la excepción sobrevive. Lo que aprendas vale para esa tarea; no lo extiendas al resto sin probar.
 
-Un libro de no ficción suele sostener una pregunta central y varias subordinadas que se convierten, a menudo, en capítulos o apartados. Cuando descubres que tienes tres preguntas centrales que no dependen unas de otras, probablemente tienes tres proyectos, o uno cuya pregunta unificadora aún no has encontrado. Haz la prueba: intenta escribir una sola frase que contenga las tres. Si sale una frase con sentido, esa es tu pregunta central. Si sale una lista separada por comas, elige.
+### Una frase que describe un uso
 
-Hay libros que legítimamente no responden una sola pregunta: una antología, un recetario, un manual de consulta. Aun así, cada sección necesita una pregunta que ordene la documentación. «¿Qué necesita saber una persona para hacer esta receta sin fallar?» es una pregunta humilde y muy exigente, porque obliga a probar, medir y escribir lo que normalmente se da por sabido.
+Con todo lo anterior puedes construir la herramienta más útil de la clase: la frase de uso. Tiene cinco huecos.
 
-### Hipótesis y respuesta provisional
+> Para **[tarea]**, se entrega a **[producto y versión si consta]** el **[material]**; produce **[salida]**, que **[persona]** revisa contra **[criterio]** antes de **[destino]**.
 
-Muchas personas tienen, junto a la pregunta, una sospecha sobre la respuesta. Tomás cree que la mayor parte de los enfermos pobres se quedaba en sus casas. Escribir esa sospecha como **hipótesis** es útil, porque te obliga a decir qué verías si fuera cierta y qué verías si fuera falsa. Si fuera cierta, esperarías acuerdos sobre vigilantes en las puertas y reparto de alimentos a domicilio. Si fuera falsa, esperarías gastos en un recinto colectivo y traslados registrados.
+Aplícala a Valeria: «Para preparar el boletín, se entrega a un asistente de texto la sinopsis ya aprobada y el calendario; produce diez asuntos de correo, que Valeria revisa contra el contenido real del libro antes de enviar». De pronto la discusión es concreta. Se ve que no entra ningún manuscrito ajeno, que la salida es corta y revisable y que hay responsable.
 
-La condición para que una hipótesis ayude es que puedas perderla. Si interpretas cualquier hallazgo como confirmación («si no hay traslados registrados es que no se anotaban»), la hipótesis te está dirigiendo. Escribe antes de buscar qué resultado te haría abandonarla. Y no hace falta tener hipótesis: en una pregunta descriptiva abierta basta con saber qué quieres describir.
+Ahora imagina otra: «Para acelerar, se suben a un servicio gratuito los originales recibidos; produce una puntuación, que nadie revisa, antes de contestar a sus autores». La misma sigla, «IA», cubría ambas. La frase deja a la vista permisos que faltan, personas afectadas y ausencia de revisión.
+
+Cuando no puedas rellenar un hueco, no tienes un uso definido. Tienes una idea, y conviene no aprobarla todavía.
+
+### Decidir con el vocabulario en la mano
+
+El vocabulario no decide por ti, pero ordena las preguntas. Para cada uso mira el material (¿es tuyo, ajeno, confidencial, con datos personales?), la salida (¿es interna o la verá el público?), la reversibilidad (¿se puede deshacer?) y la verificación (¿puedes comprobar el resultado y cuánto cuesta hacerlo?). Si comprobar cuesta más que hacer la tarea a mano, la ganancia prometida no existe, por impresionante que sea la demostración.
+
+También hay razones para no usar la herramienta aunque funcione: un contrato que lo prohíbe, un autor que no consiente, una tarea que es precisamente lo que quieres aprender a hacer. Decir «no, en este caso» es una decisión técnica tan legítima como decir que sí.
 
 ## Ejemplo guiado
 
-Sigue a Tomás desde el principio. Todos los documentos mencionados son ficticios y sirven solo para mostrar el método.
+### Caso 1: la reunión de Lucía, traducida a frases de uso
 
-**Paso 1. Interés.** Escribe: «la peste». Nada más.
+Los personajes y diálogos son ficticios. Lucía pide repetir la reunión con una condición: nadie puede decir «IA» a secas.
 
-**Paso 2. Inventario.** Hace tres columnas. Sabe: que la peste se transmite a través de pulgas y roedores, según lo estudiado en su formación; que los puertos eran puntos de entrada de enfermedades; que hubo lazaretos. Supone: que los pobres eran los peor tratados; que las autoridades ocultaban los brotes para no perder comercio. Ignora: qué pasó en su ciudad, cuándo, quién decidía, cómo se pagaba. Marca con un signo cada suposición para no olvidar que lo es.
+**Paso 1: recoger lo que cada persona quería decir.** Lucía anota las frases originales. Lucía: «Usar IA para ir más rápido». Mateo: «Que no reescriba manuscritos». Valeria: «Yo ya la uso». Jorge: «¿Imágenes también?».
 
-**Paso 3. Primera acotación.** Lugar: su ciudad. Periodo: «la peste», que descarta por vago. Lee un folleto local ficticio que menciona un brote en 1599. Adopta ese año como punto de partida, con la advertencia de que el folleto no cita de dónde lo saca.
+**Paso 2: preguntar por la tarea.** ¿Ir más rápido en qué? Lucía responde, tras pensar, que en contestar a quienes envían originales y en preparar fichas de catálogo. Mateo teme una corrección que cambie frases sin marcarlo. Valeria redacta publicaciones. Jorge a veces hace bocetos de ambientación para hablar con los autores.
 
-**Paso 4. Primera pregunta.** «¿Qué pasó en Santa Olalla en 1599?» Demasiado amplia y descriptiva sin criterio.
+**Paso 3: completar la frase de uso.** El equipo rellena cuatro:
 
-**Paso 5. Segunda versión.** «¿Cómo se aisló a los enfermos pobres en Santa Olalla en 1599?» Ya tiene lugar, periodo, grupo y aspecto.
+- Para redactar el acuse de recibo, se entrega a un asistente la plantilla propia sin datos del remitente; produce una versión más clara que Lucía revisa antes de guardarla como plantilla.
+- Para detectar erratas, se entrega a una función de corrección un capítulo autorizado por escrito; produce marcas, que Mateo acepta o rechaza una a una antes de pasar a pruebas.
+- Para las publicaciones, se entrega a un asistente la ficha aprobada del libro; produce borradores que Valeria contrasta con el libro antes de programarlos.
+- Para bocetos internos, se entrega a un modelo de imagen una descripción sin nombres de artistas; produce ambientes que Jorge muestra al autor como referencia, nunca como arte final.
 
-**Paso 6. Subpreguntas.** Escribe las cinco descritas antes. Junto a cada una pone fuente probable y criterio de cierre.
+**Paso 4: mirar lo que la frase revela.** En la segunda aparece una condición que nadie tenía: autorización escrita del autor. En la primera, que no hace falta enviar ningún dato personal. En la cuarta, un límite de destino. Las puntuaciones automáticas de originales, que Lucía había insinuado al principio, no sobreviven al ejercicio: nadie quiso poner su nombre como revisor de una nota que no sabrían justificar.
 
-**Paso 7. Prueba de acceso.** En una tarde busca en el catálogo de la biblioteca municipal ficticia y en el inventario del archivo. Halla que las actas existen, que hay un estudio de una historiadora local, Berta Sanz (ficticia), que transcribió parte, y que las cuentas del año están incompletas.
+**Antes:** «Vamos a usar IA». **Después:** «Aprobamos tres usos con revisor y destino definidos, uno de ellos sujeto a permiso, y descartamos puntuar originales». Nadie ha cambiado de opinión sobre la tecnología en general. Han dejado de discutir sobre ella.
 
-**Paso 8. Ajuste.** La pregunta final: «¿Cómo se organizó el aislamiento de los enfermos pobres en Santa Olalla durante el brote de 1599, según las actas conservadas y los estudios disponibles?». La coletilla final es honesta: promete lo que las fuentes permiten.
+### Caso 2: una respuesta que parece una consulta
 
-Antes y después, en una sola mirada:
+El intercambio siguiente es inventado para mostrar el mecanismo.
 
-> Antes: «Quiero escribir un libro sobre la peste».
->
-> Después: «Quiero explicar, con las actas conservadas y los estudios disponibles, cómo se organizó el aislamiento de los enfermos pobres en un puerto concreto en 1599, y qué límites tiene lo que puedo saber».
+> Persona: ¿Has revisado mi archivo de estilo?
+> Herramienta: Sí, lo he revisado. Recomiendas la raya para incisos y las comillas angulares.
 
-El segundo enunciado permite a un editor hacer preguntas útiles: ¿hay material para un libro o para un artículo largo? ¿Qué lector lo quiere? ¿Qué pasa si las actas dicen poco? Con «la peste» no podía preguntar nada.
+Jorge nunca adjuntó el archivo. La respuesta suena a confirmación y describe convenciones frecuentes en español, así que tiene muchas posibilidades de coincidir con la realidad por azar estadístico.
 
-Un segundo caso, breve y de decisión. Marta, también ficticia, prepara una guía de jardinería y se pregunta si debe incluir dosis de tratamientos. Reformula: «¿Debo publicar cantidades concretas de productos en la guía, o remitir a la etiqueta del fabricante?». Criterios: seguridad del lector, vigencia de la información, responsabilidad legal según la ley aplicable y utilidad. Opciones: dar cifras, dar rangos con fuente, remitir a la etiqueta. Evidencia que necesita: qué dicen las normas sobre etiquetado de esos productos en su país, con fecha de consulta, y qué recomiendan organismos competentes. Aquí la investigación no busca un hecho del pasado, sino información suficiente para decidir bien.
+**Diagnóstico.** La herramienta produjo una continuación coherente con la pregunta. No hubo lectura, porque no había nada que leer en el contexto.
+
+**Prueba.** Jorge abre una conversación nueva, adjunta el archivo y añade una norma extravagante e inventada: los títulos de capítulo terminan siempre en dos puntos. Pide que cite textualmente las tres primeras normas y que indique si no puede leer el archivo. Si la cita coincide letra por letra, el contenido entró en el contexto. Si la norma extravagante no aparece cuando la busca, algo falla.
+
+**Lección para el glosario.** Bajo «contexto» escribe: «lo que la herramienta tiene delante al responder; que diga que leyó algo no demuestra que lo tuviera».
 
 ## Práctica
 
-**Materiales:** cuaderno o documento digital, tu tema, acceso a un catálogo o buscador y cuarenta a noventa minutos.
+### Taller: tu glosario y tu mapa de usos
 
-**Paso 1 (10 minutos).** Escribe tu tema en una línea. Debajo, haz las tres columnas: sé, supongo, ignoro. No te censures; las suposiciones son útiles siempre que estén marcadas.
+**Materiales.** Un archivo de texto; la lista de términos de esta clase; acceso opcional a una herramienta generativa; las condiciones de privacidad de esa herramienta si decides usarla. No subas textos ajenos ni datos personales.
 
-**Paso 2 (10 minutos).** Aplica las cuatro coordenadas. Escribe al menos dos opciones para cada una y elige una, indicando por qué.
+**Tiempo.** Unos noventa minutos.
 
-**Paso 3 (10 minutos).** Redacta tres versiones de la pregunta: una descriptiva, una explicativa y una de decisión. Elige la que mejor sirve a tu libro.
+1. **Inventario (10 min).** Anota todos los programas de tu trabajo o estudio que creas que usan inteligencia artificial. Junto a cada uno escribe qué le das y qué devuelve.
+2. **Clasificación (10 min).** Etiqueta cada uno: genera, clasifica, recomienda, reconoce o no lo sé. «No lo sé» es una respuesta válida que señala qué investigar.
+3. **Primera versión del glosario (30 min).** Escribe quince términos sin consultar herramientas: inteligencia artificial, IA generativa, modelo, modelo de lenguaje, entrenamiento, instrucción, contexto, salida, alucinación, agente, humano en el circuito, procedencia, voz sintética, multimodal y condiciones de uso. Cada uno con definición de una o dos frases y un ejemplo editorial.
+4. **Prueba de circularidad (10 min).** Subraya las definiciones que usan la palabra definida o un sinónimo sin explicarlo. Reescríbelas.
+5. **Prueba con otra persona (15 min).** Lee cinco definiciones a alguien ajeno y pídele un ejemplo nuevo de cada una. Si no puede, corrige.
+6. **Frases de uso (15 min).** Escribe tres frases completas con sus cinco huecos, una de ellas sobre un uso que rechazarías, y explica por qué.
 
-**Paso 4 (15 minutos).** Divide la elegida en cinco subpreguntas. Para cada una, anota fuente probable y criterio de cierre.
+**Entregables.** `glosario-ia-editorial.md` con los quince términos y `frases-de-uso.md` con las tres frases y el inventario.
 
-**Paso 5 (20 a 30 minutos).** Haz la prueba de acceso: una búsqueda corta por subpregunta. Anota qué encontraste y qué no.
+### Si no puedes o no quieres usar una herramienta
 
-**Paso 6 (10 minutos).** Revisa la pregunta con los cinco criterios (claridad, alcance, apertura, relevancia, comprobabilidad). Ajústala y registra la versión con fecha.
-
-**Entregables:** `preguntas-investigacion.md` (inventario, pregunta central, cinco subpreguntas con tipo de fuente y criterio de cierre) y `historial-pregunta.md` (tabla de versiones con motivo del cambio).
-
-Pide a otra persona que lea tu pregunta y te diga, con sus palabras, qué crees que vas a averiguar. Si su respuesta no coincide con la tuya, la pregunta todavía es ambigua.
+Todo el taller funciona sin ella. Para la prueba de lo que parece y lo que hace, pide a una persona que escriba cuatro respuestas breves a preguntas sobre un libro que no ha leído, procurando sonar segura, y marca qué indicios te habrían permitido sospechar. Comprobarás que casi ninguno está en la forma del texto.
 
 ## Ejercicios
 
-**Ejercicio 1.** Convierte en preguntas estos temas: «la lectura infantil», «las librerías de barrio», «el café». Criterio de aceptación: cada pregunta nombra lugar, periodo o grupo y deja claro qué contaría como respuesta. Pista: pregúntate qué verías en un documento que la contestara.
+### 1. Sustituye el paraguas
 
-**Ejercicio 2.** Clasifica como descriptiva, explicativa o de decisión: «¿Cuántas bibliotecas abrió el municipio entre dos fechas?», «¿Por qué cerraron varias librerías en el mismo barrio?», «¿Conviene incluir fotografías en mi memoria familiar?». Criterio: clasificación correcta y una frase sobre la evidencia que exige. Solución comentada: la primera es descriptiva; la segunda, explicativa, y exige descartar causas rivales como alquiler, demanda o jubilación de propietarios; la tercera, de decisión, y necesita criterios sobre permisos, coste y valor narrativo.
+Reescribe estas frases sin la sigla: «La IA corrigió el libro», «Usamos IA en marketing», «La portada es de IA», «La IA leyó los originales».
 
-**Ejercicio 3.** Limpia estas preguntas cargadas: «¿Por qué la televisión destruyó el hábito de leer?», «¿Cómo engañan las editoriales a los autores noveles?». Criterio: la versión nueva admite que la premisa sea falsa o parcial. Pista: separa el hecho supuesto de la causa supuesta y pregunta primero por el hecho.
+**Criterio de aceptación:** cada reescritura dice qué tipo de sistema, sobre qué material y quién revisó; si falta información, lo dice en lugar de suponerla. **Pista:** «la portada es de IA» puede querer decir que se generó entera, que se amplió el fondo o que se retocó un objeto.
 
-**Ejercicio 4.** Toma tu pregunta central y escribe, para cada subpregunta, qué resultado te haría cambiar de idea. Criterio: cada resultado es concreto y observable. Solución: si no puedes escribirlo, la subpregunta probablemente sea de confirmación.
+### 2. Modelo, producto o flujo
 
-**Ejercicio 5.** Una autora quiere preguntar: «¿Qué soñaban las lavanderas de un barrio en 1900?». Propón dos preguntas investigables que conserven su interés. Criterio: cada una indica un tipo de fuente plausible. Pista: piensa en qué dejaron escrito otros sobre ellas y qué dejaron escrito ellas, si algo.
+Asigna cada problema a una capa: (a) el servicio conserva las conversaciones; (b) nadie comprueba las citas antes de imprimir; (c) la salida cambia una forma regional; (d) la aplicación no admite archivos largos; (e) se aprueba sin tiempo para leer.
 
-**Ejercicio 6.** Haz el cuadrante de alcance y acceso para tus cinco subpreguntas y decide una acción para cada una que no esté en el cuadrante favorable. Criterio: cada acción es distinta de «buscar más».
+**Criterio:** cada asignación con una razón y una medida posible. **Solución comentada:** (c) puede deberse al modelo o a las instrucciones del producto; lo honrado es decir que sin probar no puedes separarlos.
+
+### 3. Verosímil o verificado
+
+Toma cinco afirmaciones de cualquier origen sobre un libro o una editorial y clasifícalas en verificadas, no verificadas o falsas. Indica dónde comprobaste cada una.
+
+**Criterio:** ninguna se marca como verificada sin una fuente que hayas abierto. **Pista:** «aparece en muchas webs» no identifica el origen; todas pueden copiar la misma página.
+
+### 4. Diseña una prueba con trampa
+
+Elige una función que te gustaría usar y escribe un caso de prueba con respuesta conocida, una dificultad escondida y un criterio de aprobado fijado antes de probar.
+
+**Criterio:** otra persona podría ejecutarlo y llegar al mismo veredicto. **Pista:** si el criterio es «que quede bien», todavía no hay criterio.
+
+### 5. Explica sin metáforas humanas
+
+Explica en ciento cincuenta palabras cómo produce texto un modelo de lenguaje sin usar «sabe», «piensa», «entiende» ni «quiere».
+
+**Criterio:** la explicación menciona ejemplos de entrenamiento, probabilidad, contexto y ausencia de comprobación automática. **Solución comentada:** puedes escribir «calcula», «ajusta», «produce» y «recibe». Si te cuesta, has descubierto cuánto del lenguaje habitual presupone una mente.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Carpeta llena y ningún capítulo | Se busca sin pregunta | Escribe la pregunta antes de abrir más pestañas |
-| La pregunta empieza con «la importancia de» | Sigue siendo un tema | Sustituye por un verbo que pida un resultado concreto |
-| Todo lo que encuentras confirma tu idea | La pregunta está cargada | Reformúlala para que pueda salir mal |
-| Meses buscando algo que no aparece | No hubo prueba de acceso | Comprueba la existencia de fuentes en pocas horas |
-| La pregunta no coincide con el libro escrito | Cambió sin registro | Lleva historial de versiones y revisa el índice |
-| Cinco subpreguntas que no suman | Se dividió por asuntos sueltos | Comprueba que juntas contestan la central |
+| «La IA dice que…» usado como argumento | Se trata la salida como fuente | Buscar la fuente original o presentarlo como borrador sin valor de prueba |
+| Una política que prohíbe o permite «la IA» | Término paraguas sin funciones | Enumerar usos con material, salida, revisor y destino |
+| Creer que la herramienta recuerda para siempre lo pegado | Confusión entre contexto y entrenamiento | Leer condiciones y ajustes de la cuenta antes de entregar nada |
+| Preguntar «¿estás segura?» para verificar | Se confunde insistencia con comprobación | Contrastar fuera de la conversación |
+| Generalizar de una demostración | La prueba fue fácil o elegida por quien vende | Probar con material propio y trampas |
+| Llamar control humano a una firma | La persona no tiene tiempo ni autoridad | Definir qué revisa, cuánto tarda y que puede rechazar |
 
-El error más costoso es el de la pregunta cargada, porque no se nota desde dentro. Todo lo que hallas parece apoyarte, porque solo buscaste lo que apoyaba. La vacuna es escribir de antemano qué encontrarías si estuvieras equivocado y buscarlo con el mismo empeño.
+El error más grave del cuadro es el primero, porque convierte una frase sin respaldo en autoridad. En una reunión, «lo dijo la herramienta» cierra discusiones que deberían abrirse; en un libro, deja una afirmación sin origen que alguien tendrá que defender cuando un lector la cuestione. Trata cada salida como trataría una nota anónima: puede ser útil, pero todavía no prueba nada.
 
-El segundo más grave es confundir no haber encontrado con no existir. Cuando cierres una subpregunta sin resultado, escribe dónde buscaste y con qué términos. Así tu lector, y tú mismo dentro de un año, sabréis cuánto vale ese silencio.
+El segundo en importancia es la política de una sola palabra. Parece prudente y produce el efecto contrario: como no se puede cumplir literalmente, cada persona interpreta por su cuenta y nadie declara lo que hace por miedo a haber incumplido.
 
 ## Autoevaluación
 
-1. ¿En qué se diferencia un tema de una pregunta de investigación?
+**1. ¿Qué diferencia un modelo de un producto?**
 
 <details><summary>Respuesta</summary>
 
-El tema es un territorio que no pide nada concreto. La pregunta pide una respuesta cuya forma puedes imaginar y que permite reconocer cuándo una evidencia la contesta.
+El modelo calcula una salida a partir de una entrada. El producto lo envuelve con interfaz, instrucciones propias, filtros, memoria, herramientas y condiciones de uso. Por eso dos productos pueden comportarse de forma distinta aunque partan de modelos parecidos.
 
 </details>
 
-2. ¿Cuáles son las cuatro coordenadas de acotación y siempre hacen falta todas?
+**2. ¿Por qué un texto fluido y seguro puede ser falso?**
 
 <details><summary>Respuesta</summary>
 
-Lugar, periodo, grupo y aspecto. No siempre hacen falta todas; son una lista de comprobación. Un estudio sobre un fenómeno lingüístico actual puede acotarse por tipo de texto y variedad de la lengua.
+Porque la generación compone continuaciones verosímiles y no incluye por sí misma una comprobación contra los hechos. La corrección de la forma no depende de la verdad del contenido.
 
 </details>
 
-3. ¿Qué evidencia exige una pregunta explicativa que no exige una descriptiva?
+**3. Una herramienta afirma haber leído tu archivo. ¿Cómo lo compruebas?**
 
 <details><summary>Respuesta</summary>
 
-Exige relacionar hechos y descartar explicaciones alternativas. Que un suceso siga a otro no prueba que lo causara; hay que mirar qué otras causas podrían producir lo mismo.
+Pidiendo algo que solo pueda saberse leyéndolo, como citar un detalle singular que hayas puesto, y cotejando letra por letra. La afirmación de haber leído forma parte de la salida y no prueba nada.
 
 </details>
 
-4. ¿Qué falla en «¿Por qué las autoridades abandonaron a los enfermos?»?
+**4. ¿Qué distingue un agente de un pipeline?**
 
 <details><summary>Respuesta</summary>
 
-Da por hecho el abandono. Conviene preguntar primero qué hicieron y qué quejas se registraron, para que la investigación pueda mostrar ayuda, negligencia o ambas.
+En el pipeline una persona fija de antemano la secuencia de pasos. El agente decide qué paso sigue y qué herramienta usa para alcanzar un objetivo. Esa autonomía exige limitar permisos y prever aprobaciones.
 
 </details>
 
-5. ¿Para qué sirve escribir un criterio de cierre por subpregunta?
+**5. ¿Pegar un texto en una conversación implica que el modelo lo aprende?**
 
 <details><summary>Respuesta</summary>
 
-Para saber cuándo dejar de buscar, incluso si el resultado es que no consta en lo consultado. Sin criterio, la búsqueda se prolonga indefinidamente.
+No necesariamente. Entra en el contexto de esa respuesta. Que se conserve o se use para entrenar depende de las condiciones y la configuración del servicio, que hay que leer y que pueden cambiar.
 
 </details>
 
-6. ¿Es correcto cambiar la pregunta a mitad de la investigación?
+**6. ¿Qué cinco datos contiene una frase de uso?**
 
 <details><summary>Respuesta</summary>
 
-Sí, cuando la evidencia lo pide. Lo importante es registrar la fecha y el motivo y no presentar la última versión como si hubiera sido la inicial.
+Tarea, herramienta, material entregado, salida con su revisor y criterio, y destino. Si falta alguno, el uso no está definido todavía.
 
 </details>
 
-7. ¿Qué es una prueba de acceso?
+**7. ¿Cuándo un control humano es de pura formalidad?**
 
 <details><summary>Respuesta</summary>
 
-Una exploración corta para comprobar que hay fuentes alcanzables para cada subpregunta: que existen, que puedes llegar a ellas y que puedes leerlas, antes de comprometer meses.
+Cuando quien revisa no dispone de tiempo, conocimiento o autoridad para rechazar. Existe la firma pero no la posibilidad real de detener un error.
 
 </details>
 
-8. Tienes una sospecha sobre la respuesta. ¿Cómo evitas que dirija la investigación?
+**8. ¿Es toda inteligencia artificial generativa?**
 
 <details><summary>Respuesta</summary>
 
-Escribiéndola como hipótesis, anotando qué verías si fuera falsa y buscando esa evidencia contraria con el mismo cuidado que la favorable.
+No. Hay sistemas que clasifican, recomiendan, reconocen caracteres o transcriben sin producir contenido creativo nuevo. Mezclarlos en una misma regla genera confusiones.
 
 </details>
 
@@ -319,69 +357,78 @@ Escribiéndola como hipótesis, anotando qué verías si fuera falsa y buscando 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Tema | topic | Territorio de interés que todavía no pide una respuesta concreta |
-| Pregunta de investigación | research question | Formulación precisa de un problema que admite respuestas evaluables |
-| Subpregunta | sub-question | Parte de la pregunta que una fuente o grupo de fuentes puede contestar |
-| Acotación | scoping | Fijación de lugar, periodo, grupo y aspecto |
-| Hipótesis | hypothesis | Respuesta provisional que puede resultar falsa |
-| Pregunta cargada | loaded question | Pregunta que da por hecho algo discutible |
-| Prueba de acceso | feasibility check | Exploración breve sobre disponibilidad de fuentes |
-| Criterio de cierre | stopping rule | Condición que indica cuándo dejar de buscar |
+| Modelo | model | Sistema ajustado con ejemplos que convierte una entrada en una salida. |
+| Modelo de lenguaje | language model | Modelo que produce texto componiendo fragmentos según probabilidades. |
+| Unidad o fragmento | token | Trozo de texto con el que el modelo opera: palabra, parte de palabra o signo. |
+| Entrenamiento | training | Ajuste de los parámetros del modelo a partir de ejemplos. |
+| Instrucción | prompt | Encargo escrito que orienta la salida. |
+| Contexto | context window | Material disponible para generar una respuesta, con un tamaño máximo. |
+| Fecha de corte | knowledge cutoff | Límite temporal de lo aprendido en el entrenamiento. |
+| Alucinación | hallucination | Afirmación inventada presentada con apariencia de verdad. |
+| Multimodal | multimodal | Que admite o produce varios tipos de contenido. |
+| Voz sintética | synthetic voice | Habla producida por un sistema sin grabar esas frases a una persona. |
+| Agente | agent | Sistema que decide y encadena pasos usando herramientas. |
+| Procedencia | provenance | Historia documentada de cómo se creó y modificó un contenido. |
 
 ## Evidencia y criterio de aceptación
 
-Entrega el archivo `preguntas-investigacion.md` con una pregunta central y cinco subpreguntas, cada una con el tipo de fuente que la respondería, y el `historial-pregunta.md`.
+El artefacto es `glosario-ia-editorial.md`: quince términos con definición sencilla y un ejemplo editorial de cada uno.
 
 Lista de verificación:
 
-- La pregunta central nombra al menos dos de las cuatro coordenadas.
-- El verbo deja claro si es descriptiva, explicativa o de decisión.
-- Cada subpregunta tiene fuente probable y criterio de cierre.
-- Juntas, las subpreguntas contestan la central.
-- Hay al menos una evidencia que te haría cambiar de idea.
-- El historial registra al menos una versión anterior con su motivo.
+- Hay quince términos y ninguno se define con su propio nombre.
+- Cada ejemplo ocurre en una tarea editorial reconocible.
+- Las definiciones no atribuyen a la herramienta intenciones ni comprensión sin matizar.
+- Se distinguen al menos modelo, producto y flujo.
+- Al menos cinco definiciones se han probado con otra persona.
+- Lo que no pudiste comprobar está marcado como duda.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | La pregunta sigue siendo un tema o da por hecho la respuesta; las subpreguntas no indican fuente. |
-| Suficiente | Pregunta acotada y cinco subpreguntas con fuente probable; hay prueba de acceso básica. |
-| Sólido | Además, criterios de cierre, evidencia contraria prevista y ajustes registrados tras la prueba de acceso. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Precisión | Definiciones vagas o circulares | Cada término se distingue de los vecinos | Incluye un contraejemplo en los términos confusos |
+| Ejemplos | Genéricos o repetidos | Uno editorial por término | Muestran material, salida y revisor |
+| Honestidad | Afirma sin base | Marca dudas | Indica cómo resolver cada duda y con qué fuente |
 
 ## Límites
 
-Esta clase enseña a formular preguntas, no a diseñar un estudio científico. En disciplinas con métodos experimentales o estadísticos, la pregunta se acompaña de un diseño, una población y un plan de análisis que requieren formación específica; consulta a alguien de esa área antes de extraer conclusiones causales.
+Esta clase da vocabulario de trabajo, no una explicación técnica del aprendizaje automático. La descripción de un modelo que compone texto por probabilidades es correcta en lo esencial y omite muchos detalles de arquitectura y ajuste que no necesitas para decidir en una editorial.
 
-Las tres familias de pregunta son una herramienta pedagógica; otras tradiciones usan clasificaciones distintas. El ejemplo del brote de 1599, su puerto, sus documentos y sus personas son inventados y no deben citarse como historia.
+Las palabras varían. «Asistente», «copiloto», «agente» o «autónomo» se usan de forma distinta en cada producto, a veces con fines comerciales. Las definiciones legales tampoco coinciden necesariamente con las de oficio: una norma puede definir «sistema de IA» a su manera, y para cumplirla manda su texto, no tu glosario.
 
-Si usas un asistente de inteligencia artificial para proponer preguntas, trátalo como un compañero de lluvia de ideas: puede sugerir acotaciones, pero no sabe qué fuentes existen realmente para tu caso y puede inventarlas. Declara su uso y verifica.
+El uso de estas herramientas plantea cuestiones de empleo, consentimiento de quienes crearon los datos de entrenamiento, consumo de recursos y acceso desigual. No se resuelven con un glosario, y se retoman en otras clases. En accesibilidad, algunas funciones como la transcripción o la lectura en voz alta abren posibilidades reales a muchas personas; rechazarlas en bloque también tiene un coste.
 
-Ética: algunas preguntas afectan a personas vivas o a descendientes. Preguntar por la enfermedad, la deuda o la conducta de alguien identificable exige cuidado, y la protección de datos depende de la ley aplicable. No es asesoría legal.
+Lo que afirmes sobre condiciones de un servicio debe llevar fecha de consulta. Y nada de esta clase es asesoría legal.
 
-### Preguntas frecuentes
+### ¿El corrector de mi procesador de textos es inteligencia artificial?
 
-**¿Y si escribo sin saber todavía qué quiero preguntar?** Es legítimo explorar un tiempo. Ponle un plazo, por ejemplo dos semanas, y al terminar escribe tres preguntas candidatas. La exploración sin plazo se confunde con investigación.
+Depende de cómo esté construido y de qué definición uses. Algunos combinan reglas escritas y modelos aprendidos. Para tu política interna importa menos la etiqueta que dos preguntas: si cambia texto sin que lo apruebes y si envía el contenido fuera de tu equipo.
 
-**¿Puede haber una pregunta demasiado pequeña?** Sí, si la respuesta no interesa a nadie o cabe en una línea sin consecuencias. En ese caso, conviértela en subpregunta de una mayor.
+### ¿Debo decir «la herramienta escribió» o «escribí con la herramienta»?
+
+Elige la formulación que deje claro quién decidió y quién revisó. Atribuir autoría a la herramienta oscurece la responsabilidad; borrar su intervención puede incumplir una obligación de declarar. La frase de uso evita ambos extremos.
 
 ## Fuentes
 
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la progresión de tema a pregunta y el papel de la evidencia en un argumento. (sugerida, no consultada en esta versión)
-- Umberto Eco, Cómo se hace una tesis, edición en español. Qué respalda: la utilidad de acotar el tema y de organizar la investigación en torno a él. (sugerida, no consultada en esta versión)
-- Marc Bloch, Introducción a la historia, edición en español. Qué respalda: que las fuentes responden según las preguntas que se les hacen. (sugerida, no consultada en esta versión)
-- R. G. Collingwood, Idea de la historia, edición en español. Qué respalda: la idea de investigar mediante preguntas concretas. (sugerida, no consultada en esta versión)
-- Cochrane, Cochrane Handbook for Systematic Reviews of Interventions, capítulo sobre búsqueda y selección de estudios. Qué respalda: la conveniencia de estructurar la búsqueda a partir de los elementos de la pregunta. (oficial, consultada el 2026-12-26) https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04
+- Unión Europea, Reglamento (UE) 2024/1689 de Inteligencia Artificial. Qué respalda: que existe un marco legal con definiciones propias y obligaciones de transparencia (sugerida, no consultada en esta versión).
+- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: el calendario de aplicación y las obligaciones de informar y marcar contenido sintético (oficial, consultada el 2026-12-26).
+- NIST, *Artificial Intelligence Risk Management Framework* (AI RMF 1.0) y su página oficial. Qué respalda: la gestión de riesgos por funciones y contexto de uso; la página anuncia además un borrador de revisión (oficial, consultada el 2026-12-26).
+- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: la supervisión humana y la transparencia como principios (oficial, consultada el 2026-12-26).
+- Emily M. Bender, Timnit Gebru, Angelina McMillan-Major y Margaret Mitchell, «On the Dangers of Stochastic Parrots», 2021. Qué respalda: la advertencia sobre confundir fluidez con comprensión (sugerida, no consultada en esta versión).
+- Ashish Vaswani y otros, «Attention Is All You Need», 2017. Qué respalda: la arquitectura en la que se basan muchos modelos de lenguaje actuales (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Tu pregunta y tus subpreguntas apuntan ya a distintas fuentes. La clase Tipos de fuente: primaria, secundaria, terciaria te enseña a distinguir la cercanía de cada una al hecho y a no tratar un resumen como si fuera un testigo. Más adelante, Búsqueda avanzada y operadores convertirá tu vocabulario en consultas; Revisión sistemática y estado del arte mostrará cómo se formaliza una pregunta cuando quieres revisar todo lo publicado; y el Dossier de documentación recogerá tu pregunta, sus cambios y lo que quedó sin responder.
+El glosario de hoy se usa en todo el bloque. La distinción entre salida y verdad se desarrolla en Alucinaciones y fact-checking; la de modelo, producto y flujo reaparece en Seguridad y confidencialidad de manuscritos; agente y pipeline se trabajan en Agentes editoriales y en Pipeline multiagente + humano; y procedencia tiene su clase propia en Registro de procedencia de intervenciones.
+
+El siguiente paso es IA asistida vs generada. Ahora que puedes decir qué herramienta hace qué, toca decidir cuándo ha ayudado sobre tu texto y cuándo lo ha producido. Lleva contigo tus tres frases de uso: serán el primer material que clasificarás.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.26 (otro bloque)](../../32/26/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.02 →](../../33/02/README.md)**
+**[← Clase 32.20 (otro bloque)](../../32/20/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.02 →](../../33/02/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

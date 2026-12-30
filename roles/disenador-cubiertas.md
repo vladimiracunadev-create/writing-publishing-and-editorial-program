@@ -81,18 +81,18 @@ La aprobación final es del editor/a o publisher; en autopublicación, del autor
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
-  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-  - [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
-  - [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-  - [25.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/25/13/README.md)
-  - [25.14 · Acabados: laminado, barniz, estampado](../classes/25/14/README.md)
-  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
-- [Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)
-  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
-  - [40.03 · Título, subtítulo y portada como marketing](../classes/40/03/README.md)
-  - [40.04 · Sinopsis, solapas y textos de venta](../classes/40/04/README.md)
-  - [40.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/40/14/README.md)
+- [Parte 26 · Tipografía, diseño y producción física](../classes/26/01/README.md)
+  - [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+  - [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
+  - [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+  - [26.13 · Encuadernación: rústica, tapa dura, cosido, hot-melt](../classes/26/13/README.md)
+  - [26.14 · Acabados: laminado, barniz, estampado](../classes/26/14/README.md)
+  - [26.17 · Preprensa: sangrado, trazado y troquel](../classes/26/17/README.md)
+- [Parte 41 · Marketing del libro y comunidad](../classes/41/01/README.md)
+  - [41.02 · Público objetivo y posicionamiento](../classes/41/02/README.md)
+  - [41.03 · Título, subtítulo y portada como marketing](../classes/41/03/README.md)
+  - [41.04 · Sinopsis, solapas y textos de venta](../classes/41/04/README.md)
+  - [41.14 · Publicidad paga: Amazon Ads, Meta y otras](../classes/41/14/README.md)
 - [Parte 20 · Construcción integral de un libro](../classes/20/01/README.md)
   - [20.05 · Portada, contraportada y solapas](../classes/20/05/README.md)
   - [20.14 · Diseño de cubierta](../classes/20/14/README.md)
@@ -123,7 +123,7 @@ Empleadores típicos: editoriales, estudios de diseño, plataformas de autopubli
 - Calcular mal el lomo o no considerar el gramaje real del papel.
 - Usar imágenes de banco con licencias que no cubren venta comercial o tiradas altas.
 - Copiar una cubierta existente o reutilizar imágenes de otra obra sin permiso.
-- Usar imagen generada con IA sin conocer su procedencia ni las políticas de plataformas (clases 32.11 y 32.17).
+- Usar imagen generada con IA sin conocer su procedencia ni las políticas de plataformas (clases 33.11 y 33.17).
 - Estereotipos o apropiación cultural en las imágenes.
 
 ## ✅ Señales de que estás listo/a

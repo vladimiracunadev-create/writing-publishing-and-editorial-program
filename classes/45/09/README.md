@@ -1,426 +1,395 @@
 <div align="center">
 
-# 📗 Clase 45.09 — Sala de guionistas y trabajo colaborativo
+# 📗 Clase 45.09 — Libro a podcast y ficción sonora
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 9 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 9 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.08](../../45/08/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.10 →](../../45/10/README.md)**
+**[← Clase 45.08](../../45/08/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.10 →](../../45/10/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Traes de Guion de series: biblia y arco de temporada la biblia de *Mostrador cuatro* y la idea de que muchas personas escriben episodios distintos de una misma historia. Ahora verás el método con el que eso se hace sin que la obra se convierta en una suma de voces incompatibles.
+En el cómic el lector veía la página entera y avanzaba a su ritmo. En el sonido no hay página ni imagen: la historia pasa una sola vez, en orden, y muchas veces mientras quien escucha camina, cocina o viaja. Traes de clases anteriores la lectura en voz alta y la prosodia, los principios del audiolibro y la adaptación al oído, y la noción de guion. No necesitas equipo de grabación: un teléfono basta para probar.
 
-El caso conductor es una sesión de sala inventada. Están Marisa, que dirige el equipo de guion; Daniela y Joaquín, guionistas con estilos distintos; Sofi, asistente que toma el acta; y Andrés, un consultor que trabajó cinco años en una oficina municipal. Deben fijar la escaleta del episodio tres, el de las fotos publicadas sin permiso. Tienen dos horas y una discrepancia: Joaquín quiere que las fotos provoquen un escándalo; Daniela quiere que dañen a una sola persona concreta.
+El caso conductor es *El cuaderno de las mareas*, novela inventada en la que Nora, de vuelta en Puerto Cal para vender la casa de su madre, halla indicios de que su tío Teo ocultó la verdad sobre el naufragio donde murió Dani, hermano de Bruno. Es una historia de silencios y de papel, y hoy veremos qué hace con ellos el oído.
 
-Necesitas tu biblia, tu lista de episodios posibles y, si puedes, dos o tres personas dispuestas a sentarse contigo noventa minutos. Si trabajas solo, puedes simular los roles, sabiendo que eso no sustituye a la experiencia de discutir con otras cabezas.
-
-Vas a producir un acta de una sesión de sala con decisiones, responsables y la escaleta resultante.
+Vas a producir `guion-sonoro.md`: el guion de un episodio con diálogos, efectos y música indicados.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir el recorrido de un episodio desde la discusión hasta el borrador revisado.
-2. Explicar los roles habituales en una sala y en qué varían según producción y país.
-3. Preparar una sesión con pregunta, materiales y límites de tiempo.
-4. Dar y recibir notas que describan efectos y ubicaciones.
-5. Separar la idea de quien la propone para decidir por lo que sirve a la historia.
-6. Redactar un acta con decisiones, motivos, responsables, plazos y pendientes.
-7. Proteger la confidencialidad y la atribución de las aportaciones según lo acordado.
+1. Explicar qué aporta el sonido y qué pierde frente a la imagen y la página.
+2. Elegir entre narración, dramatización y formato de grabación.
+3. Diseñar un lugar con pocos sonidos reconocibles.
+4. Mantener la orientación del oyente entre voces, espacios y tiempos.
+5. Escribir un guion sonoro que un equipo pueda grabar.
+6. Prever accesibilidad y derechos en una producción de audio.
 
 ## Por qué importa
 
-Una serie es larga y el tiempo de escritura, corto. Trabajar en grupo permite repartir, probar ideas contra otras ideas y detectar errores antes de que cuesten dinero. Pero un grupo sin método puede pasar dos horas hablando sin decidir nada, o decidir por cansancio, o dar la razón a la voz más alta.
-
-Además, una sala es un espacio de trabajo con personas que arriesgan. Proponer una mala idea en voz alta es parte del proceso; si las ideas malas se castigan, las buenas dejan de aparecer. El método y la forma de tratarse importan tanto como la estructura de los episodios.
+El audio tiene una cercanía especial: la voz llega sin intermediarios visibles y el oyente construye el mundo en su cabeza. Eso permite intimidad y economía, y por eso muchas historias interiores funcionan en sonido. A la vez exige mucho al guion, porque lo que no se oye no existe. El error más común de quien adapta es leer la novela en voz alta con música de fondo y llamarlo ficción sonora. No lo es: es una lectura musicalizada, que puede ser válida como audiolibro pero no aprovecha lo que el medio permite.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta de sesión | Se sabe qué hay que decidir | Evita la conversación circular |
-| Roles | Alguien dirige, alguien registra, otros proponen | Distribuye tareas y responsabilidad |
-| Escaleta compartida | Escenas visibles para todos | Coordina borradores distintos |
-| Notas | Descripción de efectos | Permiten mejorar sin imponer |
-| Acta | Decisión, motivo, responsable | Evita reabrir y perder acuerdos |
-| Normas de trato | Respeto y confidencialidad | Permiten proponer sin miedo |
+| Voz | Primer plano del relato | Lleva la información y la emoción |
+| Ambiente | Sitúa el lugar | Sustituye el decorado |
+| Efectos | Hacen visible una acción | Muestran sin describir |
+| Música | Marca tono y transición | Puede manipular si abunda |
+| Silencio | Deja espacio a lo no dicho | Es la herramienta más fuerte |
 
 ## La idea, paso a paso
 
-### Qué es una sala de guionistas
+### Contar sin imagen
 
-Una **sala de guionistas** es el grupo que planifica y escribe una serie de forma colaborativa, con reuniones regulares. No es siempre una sala física: puede ser en línea o mixta. Tampoco todas las series la usan; algunas las escriben una o dos personas. Cómo se organiza depende de la producción, del país, del convenio aplicable y del presupuesto.
+Cuando no hay imagen, el oyente completa. Un sonido de cubiertos y una silla que arrastra bastan para que imagine una cocina. Eso es una ventaja: la imaginación es barata y personal. Pero es ambiguo: el mismo ruido puede ser una puerta o un cajón. La solución es que un sonido llegue acompañado de contexto, una palabra o una reacción, la primera vez, y que después pueda actuar solo.
 
-En Estados Unidos, el convenio de 2023 entre el sindicato de guionistas y los estudios distingue salas de desarrollo, antes de que una serie tenga luz verde, y salas posteriores, y fija mínimos de personal para ciertos casos dentro de su ámbito. Otros países tienen acuerdos, costumbres y leyes propias. No des por universal ninguna cifra ni ningún reparto.
+El tiempo es lineal. El oyente no puede volver atrás con facilidad, de modo que un dato importante debe decirse con claridad y, a veces, volver de forma discreta. La repetición que en un libro sobra, en audio orienta.
 
-### Los roles, con cautela
+### Tres formatos
 
-Los nombres cambian, pero suelen aparecer estas funciones.
+La **narración con efectos**: una voz cuenta, el sonido acompaña. Es la más cercana al audiolibro y conserva la voz de la novela. La **dramatización**: los personajes actúan la escena; la voz narrativa aparece poco o nada. La **grabación hallada**: la historia se presenta como registros, mensajes de voz, cintas. Permite omitir y dejar huecos con verosimilitud. Cada uno pide decisiones distintas y puede combinarse.
 
-La **jefatura de guion** (en muchos contextos, la persona showrunner o la jefa de guion) decide la dirección creativa, reparte y aprueba. Tiene la última palabra sobre lo que entra en la historia, aunque la escuche.
+![Comparación entre narración con efectos, dramatización y ficción en episodios](../../../assets/diagramas/clases/45-09-2.svg)
 
-Los **guionistas** proponen, discuten, escriben borradores y revisan. Pueden tener distintos niveles de experiencia y cargo.
+La comparación ordena las tres opciones según quién conduce el relato. La conclusión es que la elección del formato fija qué se puede saber y cómo. Deja de valer en obras experimentales donde la frontera entre formatos es parte del juego.
 
-La **asistencia** registra lo que se decide, mantiene la continuidad y gestiona documentos. Es un puesto de aprendizaje frecuente y de mucha responsabilidad: si el acta falla, la sala pierde memoria.
+Para la novela del caso, la grabación hallada tiene un atractivo: la madre anota mareas, pero podría haber grabado. Sin embargo, introducir cintas cambia la novela. Una alternativa fiel: Nora, como narradora interna que habla bajo mientras empaqueta, y la voz de la madre leyendo sus propias anotaciones con un sonido distinto, más pequeño, como un recuerdo.
 
-Puede haber **consultores** expertos en un oficio o tema, que no deciden pero evitan errores. Andrés sabe cómo se registran los objetos; Marisa decide qué se cuenta.
+### El lugar en tres sonidos
 
-Verás la figura del showrunner con detalle en la clase Showrunner: rol y responsabilidades.
+Para construir un espacio, escoge pocos sonidos que se puedan identificar y que se repitan. La cocina de Ilse: el hervor de una olla, el reloj, el goteo del grifo. El muelle: el golpeteo de cabos contra los mástiles, una gaviota lejana, agua contra piedra. La casa vacía: eco y pasos. No apiles diez sonidos; el oído se satura y no distingue ninguno.
 
-**Límite.** En muchas producciones las funciones se mezclan. Una persona puede ser jefa de guion y autora de episodios. Lo importante es que cada tarea tenga un responsable, aunque sea la misma persona con dos sombreros.
+Cada lugar recurrente puede tener una **firma sonora**: el mismo sonido que aparece al entrar. El oyente aprende en dos episodios que el goteo es la cocina.
 
-### Antes de sentarse: preparar la sesión
+![Capas de sonido de una escena de ficción: voz, acciones, ambiente y música, con el silencio alrededor](../../../assets/diagramas/clases/45-09-1.svg)
 
-Una sesión útil empieza antes. La persona que dirige envía la biblia o la versión vigente, el punto en que va el arco, la pregunta a decidir y el tiempo disponible. Cada quien llega con dos o tres ideas.
+Las capas muestran cómo se superponen los sonidos sin taparse. Lo que se ve es que la voz va delante y el resto retrocede. La conclusión es que si un efecto compite con una frase importante, baja o se mueve. Deja de valer en pasajes donde el ruido debe ganar a la voz a propósito, como cuando el temporal ahoga una confesión.
 
-La **pregunta de sesión** debe ser resoluble. «Hablar del episodio tres» no lo es. «Fijar la escaleta del episodio tres, decidiendo quién sufre las consecuencias de la publicación y cómo afecta al cierre de la oficina» sí.
+### Voces y orientación
 
-Prepara también las restricciones: cuántas escenas se pueden rodar, qué actores están disponibles, qué locaciones existen. Una idea brillante que requiere un estadio cuando la serie transcurre en una oficina desperdicia tiempo.
+Sin caras, el oyente distingue por el timbre, el ritmo, el vocabulario y la posición en el espacio sonoro. Con muchos personajes, la confusión es el riesgo mayor. Decide cuántas voces hablan en cada escena, da a cada una una firma verbal y haz que se nombren cuando importa. Teo dice «ya veremos»; Bruno habla en medidas; Nora contesta con dos palabras. El oyente las reconoce antes de que digan su nombre.
 
-### Qué se decide y qué se deja abierto
+Evita que dos voces parecidas compartan la mayor parte de una escena, y evita introducir más de dos personajes nuevos en un tramo corto.
 
-No todas las preguntas deben resolverse en la sala. Si se discute cada detalle de vestuario o cada verbo de un diálogo, se gasta el tiempo colectivo en lo que una sola persona puede hacer mejor. Conviene separar tres clases de asuntos. Los **estructurales** (qué cambia, qué sabe cada quién, cómo se conecta con el arco) se deciden en grupo, porque afectan a varios episodios. Los **de ejecución** (cómo suena una réplica, qué gesto) quedan para quien escribe. Los **de investigación** (cómo se registra un objeto, qué puede exigir un ayuntamiento) se asignan a alguien para que los verifique.
+![Pasos para que un oyente no se pierda: nombrar, distinguir voces, fijar el lugar, repetir discretamente y probar sin guion](../../../assets/diagramas/clases/45-09-3.svg)
 
-Cuando surja un asunto que no pertenece a la pregunta, anótalo en una lista visible de temas aparcados y sigue. Esa lista no es un cementerio: al final se revisa y cada punto recibe un responsable o se descarta con su motivo. Quien lo planteó ve que no se perdió, y la sesión conserva su rumbo.
+El recorrido resume las ayudas a la orientación. La conclusión es que situar pronto y probar a ciegas detectan casi todo. No sustituye la interpretación de los actores, que puede distinguir lo que el guion no distingue, pero el guion no debe depender de ello.
 
-Los asuntos de investigación merecen especial cuidado. Si la sala decide una escena apoyada en un dato que nadie ha comprobado, escribe en el acta que es una suposición. Así nadie la convierte en hecho por repetición.
+### El silencio
 
-### Cómo se discute
+El silencio en sonido es arriesgado y potente. Un silencio de dos segundos tras «Tu madre llegó empapada» pesa más que cualquier música. Si dura demasiado, el oyente cree que se cortó el archivo. Se resuelve manteniendo debajo un sonido mínimo, como el reloj, para que el silencio sea de voces y no del mundo.
 
-Muchas salas separan dos momentos. Primero se **abre**: se proponen ideas sin evaluarlas de inmediato, para que aparezcan caminos. Después se **cierra**: se comparan las opciones con criterios y se decide. Mezclar ambas fases hace que la gente defienda su primera idea o que nadie se atreva a decir una nueva.
+### La música
 
-Algunas reglas que ayudan:
+La música hace dos cosas: transita y colorea. Úsala en transiciones y en momentos donde el tono lo pida, con la conciencia de que impone una emoción. Una melodía que subraya cada recuerdo anula la contención de Nora. Una sola frase musical breve asociada a la madre, que vuelve transformada en el final, puede bastar.
 
-- Construir sobre lo dicho antes de descartarlo: «¿y si, además...?».
-- Criticar la idea, no a la persona.
-- Decir qué problema resuelve una propuesta.
-- Permitir ideas malas en la fase de apertura, porque a veces llevan a una buena.
-- Dar voz a quien habla poco, preguntando directamente.
-- Poner un límite de tiempo a cada asunto y anotar lo que quede pendiente.
+Los derechos de la música son independientes de los de la historia: usar canciones ajenas requiere permisos. No las incorpores sin saber si puedes.
 
-La última regla evita el agujero negro, el asunto que se traga la sesión porque nadie quiere soltarlo.
+### Narrar lo que no se puede oír
 
-### Separar la idea de quien la propone
+Algunas cosas no suenan: un gesto, un color, una palabra escrita. Hay tres salidas: que un personaje lo diga con motivo («¿Por qué has tapado el cuaderno?»), que la narradora lo cuente, o que un sonido lo sugiera, como papel deslizándose bajo tela. Evita que los personajes se describan a sí mismos en voz alta sin razón («Me levanto y abro la puerta»), el defecto más reconocible de la ficción sonora mal escrita.
 
-Cuando una idea se vuelve propiedad de alguien, se defiende como si fuera su autoestima. La sala funciona mejor si las ideas se escriben en la pizarra sin nombre y se evalúan por lo que hacen a la historia. Algunas salas usan frases como «la opción del escándalo» y «la opción de la víctima concreta», en lugar de «lo de Joaquín» y «lo de Daniela».
+### El cuaderno en audio
 
-Eso no significa borrar la autoría. La atribución formal de créditos es otro asunto, regulado por contratos y, en algunos países, por convenios que incluyen procedimientos específicos. No confundas la discusión fluida con el acuerdo de quién figura como autor: conviene que esté claro desde antes.
+Las anotaciones de la madre pueden ser una voz. Distíngela con una cualidad constante, más seca, sin eco, con el roce de un lápiz. Lee cifras y fechas. Cuando aparece «Teo sale», cambia solo la respiración. Nora puede interrumpirla. La voz de la madre nunca conversa: es registro. Si de pronto contesta a Nora, se rompe la regla y el oyente entiende que entra en la imaginación de ella; que sea una vez y en el momento elegido.
 
-![Ciclo de cinco fases: discutir ideas, fijar la escaleta, repartir la escritura, leer el borrador y registrar notas y decisiones](../../../assets/diagramas/clases/45-09-1.svg)
+### Formato y escritura del guion sonoro
 
-El ciclo muestra el camino de un episodio. Lo que ves es que no termina en el borrador: las notas y decisiones vuelven a alimentar la discusión de los siguientes. Sostiene que saltarse el registro rompe el ciclo, porque la próxima sesión discutirá de nuevo lo ya decidido. No vale como calendario: en la práctica varios episodios están a la vez en fases distintas.
+No hay un formato único. Lo común es separar con claridad nombres de personajes, texto, indicaciones de interpretación breves y entradas de sonido y música con su duración aproximada o su relación con las voces. Numera las escenas y las pistas para que la mezcla sea posible. Ejemplo ficticio:
 
-### Moderar una conversación creativa
+> ESCENA 2. COCINA DE ILSE. FIRMA: GOTEO.
+>
+> SFX: cinta de embalar, dos tirones.
+>
+> NORA (cerca, baja): La grande va a la caja.
+>
+> TEO (lejos, pela patatas): La grande, para mí.
+>
+> SFX: el cuchillo se detiene. Cesa el goteo un instante.
 
-Quien modera tiene una tarea distinta de quien decide, aunque a veces sea la misma persona. Moderar es cuidar el tiempo, repartir la palabra, devolver a la pregunta y resumir antes de avanzar. Una frase útil es: «Entonces tenemos dos opciones, esta y esta; ¿alguien ve otra antes de compararlas?». Resumir en voz alta hace que todos estén discutiendo lo mismo, porque es común que dos personas creen discrepar cuando hablan de cosas distintas.
+### Duración y episodios
 
-Algunas señales indican que la conversación se atasca: se repiten los mismos argumentos, alguien sube el tono, la gente mira el móvil. Cambia la forma de trabajar: cinco minutos de escritura en silencio, cada uno propone una solución por escrito y después se comparan. El silencio escrito da espacio a quienes piensan más despacio y evita que la primera propuesta marque el resto.
+La duración de un episodio varía con el formato y la plataforma. Para planificar, mide leyendo en voz alta, incluyendo los sonidos y las pausas; no calcules solo por palabras. Los episodios necesitan su propio inicio que sitúe, aunque el anterior se oyera hace semanas.
 
-Si la discusión es sobre valores (qué es justo mostrar de la madre del abrigo), dilo abiertamente. No se resuelve con criterios técnicos, y fingir que sí solo pospone el conflicto hasta el rodaje, donde es más caro.
+### Accesibilidad
 
-### Un ejemplo de apertura bien guiada
+El audio excluye a quien no oye. Ofrece una transcripción fiel que indique quién habla y qué sonidos significan algo. La norma técnica de accesibilidad web incluye alternativas para contenido solo de audio pregrabado. Publicar transcripción también ayuda a la búsqueda y a quien aprende el idioma.
 
-Supón que la pregunta es qué hace Valeria cuando descubre las fotos. Marisa abre pidiendo tres reacciones distintas, no la mejor. Daniela propone que las imprima y las guarde en un cajón, como hace con los objetos que no sabe soltar. Joaquín propone que exija la baja inmediata de Bruno. Andrés señala que, en una oficina así, habría que avisar a un responsable. Sofi las anota sin comentarios. Solo después se comparan: la primera alimenta el secreto de Valeria, la segunda rompe el equipo demasiado pronto y la tercera obliga a introducir una nueva autoridad. Ninguna se descarta por quién la dijo, sino por lo que le hace a la temporada.
+### La voz narradora como personaje
 
-### Romper la historia
+Cuando conservas la primera persona, la narradora es un personaje con su propia situación de habla. ¿A quién le habla Nora? Puede hablarse a sí misma, dirigirse a la madre o contar después, desde un futuro que el oyente desconoce. Cada opción cambia la tensión. Si habla después, el público sabe que sobrevivió y que decidió algo; si habla en el momento, todo está abierto. Fija la regla y no la cambies sin motivo, porque una voz que de pronto sabe el futuro desconcierta.
 
-En la jerga anglosajona se habla de **romper** un episodio: descomponer la historia en escenas antes de escribirlo. Se suele hacer con tarjetas o una pizarra. Cada tarjeta lleva una escena con lugar, quién quiere qué y qué cambia, como la tabla que viste en la clase de escena. Mover tarjetas es más barato que reescribir páginas.
+La cercanía del micrófono también narra. Una voz pegada al oído se oye como pensamiento; una a cierta distancia, con la habitación alrededor, como habla. Cambiar entre ambas sin avisar puede expresar el paso de lo que Nora piensa a lo que dice, y no requiere ninguna etiqueta. Anota en el guion la distancia de cada línea.
 
-Comprueba con la escaleta que la trama principal y la secundaria se crucen, que el episodio cumpla la promesa de la serie y que el final deje la huella acordada para el arco.
+### El oyente y la memoria
 
-### Repartir la escritura
+Quien escucha retiene menos nombres y cifras que quien lee. Las anotaciones de mareas con horas y alturas pueden ser largas listas en el libro y deben ser breves en audio: dos cifras bastan para transmitir la sensación de registro. La fecha del naufragio, que sí importa, se dice varias veces en contextos distintos: una vez en el margen, otra cuando Teo evita el mes y una tercera en la placa. La repetición no resulta pesada porque cambia quién la pronuncia y con qué intención.
 
-Cuando la escaleta está fijada, se asigna a una o dos personas el borrador. El encargo debe incluir la escaleta, el estado del arco, la biblia, la voz de los personajes y el plazo. A veces también la versión de escaleta detallada con diálogos esbozados.
+Los datos complejos, como la relación entre Ilse, Teo y Amparo, se plantan con una conversación que los necesita, no con un resumen. Si el oyente no capta quién es Amparo, pon en la primera escena a alguien que la llame «la del faro» y luego por su nombre.
 
-La persona que escribe conserva margen para descubrir cosas. Si al escribir una escena no funciona, la devuelve a la sala con la razón, no la cambia en silencio de forma que afecte a otros episodios.
+### El episodio: apertura, desarrollo y cierre
 
-### Continuidad entre borradores
+Cada episodio necesita situar, avanzar y dejar algo pendiente. La apertura puede ser un sonido que reconozca el oyente habitual seguido de una frase que informe al nuevo. El desarrollo alterna escenas activas y quietas para que no haya cuatro minutos seguidos de explicación. El cierre funciona mejor cuando cambia algo: una llamada que no esperábamos, una frase de Teo que contradice otra, el sonido del motor cuando se suponía que el barco no salía. Si el episodio termina igual que empezó, el oyente no tiene razón para volver.
 
-Los episodios escritos en paralelo chocan con facilidad. Uno da a Valeria una hermana, otro la presenta como hija única. Para evitarlo, quien dirige decide qué datos son firmes antes de repartir, y la asistencia distribuye una hoja de datos vigentes con fecha. Quien necesite inventar un dato nuevo lo avisa antes de escribir la escena, no después.
+Haz una escaleta de episodio con minuto aproximado, escena, voces y sonidos principales. Te permitirá detectar que hay cinco escenas seguidas en interior o que Bruno desaparece a mitad de la temporada.
 
-También conviene fijar qué sabe cada personaje al comienzo de cada episodio. Si el cuarto asume que Hernán conoce las fotos y en el tercero no se le muestra enterándose, habrá un hueco. La tabla de conocimiento que usaste en la clase de diálogo sirve aquí a escala de temporada.
+### Mezcla pensada desde el guion
 
-### Leer borradores
+No mezclarás tú, pero el guion puede facilitarlo. Separa en la partitura lo que debe sonar delante y lo que queda detrás. Indica si un sonido entra antes de la voz o sobre ella. Evita pedir sonidos que no se distinguen entre sí, como lluvia y fritura, sin contexto: ambos son ruido continuo. Si el guion dice «lluvia», añade un canalón o un paraguas para que se reconozca. Prueba con auriculares y con un altavoz pequeño, porque muchos oyentes escuchan en el segundo y allí se pierden las sutilezas.
 
-Leer un borrador en grupo requiere orden. Una opción: todos leen antes y anotan; en la sesión, primero se dice qué funciona, con lugar; después se plantean problemas por escenas; solo al final se proponen soluciones. La persona que escribió escucha sin defenderse de inmediato y pregunta para entender.
+### Grabaciones reales y privacidad
 
-Decir qué funciona no es cortesía: protege lo que no debe cambiarse en la reescritura.
+Si usas sonido grabado en lugares reales, con voces de personas, necesitas pensar en su consentimiento y en su privacidad. Una conversación ajena captada en el muelle no es un ambiente inocente. Graba tú el ambiente sin voces reconocibles, o usa material con licencia que lo permita, y guarda constancia de dónde proviene cada archivo, con su licencia. Esa hoja de fuentes de sonido te ahorrará problemas cuando quieras publicar.
 
-### Dar notas que sirven
+### Cuando la novela pide silencio largo
 
-Una **nota** es una observación sobre un texto para mejorarlo. La nota útil tiene tres partes: **dónde** (escena o página), **qué efecto** produjo («creí que Valeria ya sabía lo de las fotos») y **qué se pierde** si sigue así («la escena del final no sorprende»). Puede añadir una pregunta o una sugerencia, dejando claro que es opcional.
+Hay pasajes en la prosa cuyo valor es la lentitud: veinte líneas de Nora recorriendo la casa. En audio, veinte líneas de narración pueden ser un minuto y medio de monólogo. Antes de cortarlas, prueba a sustituir parte por sonido: cada habitación con su eco, un cajón, una puerta, la radio de la madre que alguien nunca apagó. El recorrido se vuelve una escena, y la narradora solo dice lo que el sonido no puede, como el recuerdo de quién dormía en el cuarto del fondo.
 
-Las notas vagas («falta fuerza», «no me convence») no permiten actuar. Las impositivas («pon una pelea») resuelven sin diagnosticar y, muchas veces, resuelven el problema equivocado. Cuando recibas una así, pregunta qué le hizo pensar eso: detrás suele haber un efecto concreto.
+### Ejemplo de orientación fallida
 
-![Comparación entre una nota que describe un efecto concreto con lugar y propone preguntas, y una nota que juzga de forma vaga](../../../assets/diagramas/clases/45-09-2.svg)
+Primera maqueta del episodio: Teo, Bruno y el funcionario de la lonja hablan sobre la placa. El oyente de prueba no supo quién proponía qué. Se corrigió con tres cambios: el funcionario habla desde lejos y con un fondo de teléfono; Bruno pronuncia cifras de la lancha; Teo interrumpe siempre con «vamos». Se eliminó además una cuarta voz innecesaria, cuyo dato pasó a Bruno. La nueva maqueta se entendió a la primera. La lección es que la claridad se diseña y se comprueba, no se supone.
 
-La comparación muestra tres formas de nota. Lo que se ve es que solo la primera da información para actuar y deja al autor la solución. Sostiene que describir el efecto suele ser más útil que prescribir. No vale como prohibición de proponer: en una sala las propuestas son bienvenidas, siempre que se distingan de la observación.
+### Sonido y ética del susto
 
-### Notas de producción y de guion
+El audio puede asustar o conmover con muy poco, y por eso conviene ser prudente con ruidos de accidente, gritos o sirenas, que pueden alarmar a quien escucha conduciendo o tiene experiencias difíciles. Si el episodio incluye un naufragio, avisa al comienzo y sugiere el hecho sin reconstrucción estridente. La contención de la novela ya apunta en esa dirección: un golpe sordo, agua, silencio y la voz de la madre anotando la altura. Es suficiente.
 
-En una serie llegan notas de varios lados: la jefatura, producción, un canal o plataforma, a veces un asesor legal o un consultor de sensibilidad. No tienen el mismo peso ni el mismo objetivo. Una nota de producción puede decir que no hay presupuesto para una escena en la calle; una nota de contenido, que un tratamiento puede resultar dañino; una nota editorial, que el personaje parece demasiado frío.
+### Versiones de prueba antes de grabar en serio
 
-Antes de responder, clasifica: ¿es una restricción, un riesgo o una preferencia? Las restricciones se resuelven con ingenio, los riesgos con información y las preferencias con conversación. Agrupa las notas que apuntan al mismo problema desde distintos sitios, porque suele indicar un defecto real. Si dos notas se contradicen, quien decide debe elegir y explicar; no dejes que el autor intente satisfacer a ambas en una sola escena.
+Grabar con actores cuesta. Antes, lee el guion con dos personas en una habitación y anota dónde se ríen, dónde preguntan y dónde miran el papel para saber quién habla. Esta lectura de mesa sin micrófono detecta la mayoría de los problemas. Después, la maqueta con el teléfono comprueba los sonidos. Solo entonces tiene sentido buscar actores y estudio, y saber cuántas sesiones harán falta, porque ya habrás eliminado las escenas que sobraban.
 
-### Recibir notas
+### La percepción de la distancia y del espacio
 
-Escucha hasta el final. Pregunta para aclarar. No expliques tu intención como respuesta: si el lector no la captó, la explicación no estará en la pantalla. Separa lo que es un error de lo que es una preferencia. Apunta todo, decide después, y avisa de lo que no harás y por qué, para que no parezca que se perdió.
+El oído localiza a partir de volumen, reverberación y claridad. Una voz que suena con más eco se percibe lejos o en un espacio grande; una seca y cercana, al lado. Con estas tres variables puedes colocar personajes sin describirlos: Teo entra por la puerta y su voz crece, Bruno habla desde la calle con un filtro apagado. En una escucha estereofónica se puede situar a izquierda o derecha, pero no des por hecho que el oyente usa auriculares: muchas personas escuchan con un solo altavoz, donde esa posición se pierde. La distancia y el volumen resisten mejor que la posición.
 
-### Decidir cuando hay desacuerdo
+La reverberación también define el lugar. Una casa vacía con muebles retirados suena distinta de la misma casa habitada, y ese cambio puede contar la mudanza sin que nadie lo diga. Si en el primer episodio la casa suena llena y en el último resuena, el oyente percibe la pérdida.
 
-No todo se resuelve por consenso. Si la sala está dividida, la jefatura decide tras escuchar, y el acta registra la decisión y el motivo. Quien no estaba de acuerdo tiene derecho a que su preocupación quede anotada, especialmente si es un riesgo de continuidad o de trato a personas reales.
+### Qué dice un diálogo que no dice la prosa
 
-Buscar unanimidad en todo suele producir la opción más inofensiva. Decidir sin escuchar produce errores. El punto está en hacer visible el criterio.
+En la prosa, el narrador puede añadir que Teo mintió. En el audio, la mentira tiene que sonar: una pausa que llega tarde, una frase demasiado fluida, un cambio de tema tras un nombre. El guion puede indicar la intención sin dictar la entonación exacta: «(demasiado rápido)», «(ha preparado esta frase)». El actor hará el resto. Evita indicaciones de emoción genéricas, como «(triste)», que producen interpretaciones planas, y prefiere indicaciones de intención, como «(para que ella no pregunte más)».
 
-![Secuencia de cuatro pasos que convierte una conversación en un documento con decisiones, responsables, plazos y asuntos pendientes](../../../assets/diagramas/clases/45-09-3.svg)
+### La tensión con poco material
 
-La secuencia muestra cómo una conversación se convierte en documento. Lo que ves es que la decisión va acompañada de su motivo y de un responsable. Sostiene que anotar solo conclusiones es insuficiente: semanas después nadie recordará por qué se descartó una opción. Deja de valer si el acta se convierte en transcripción: recoge lo que permite actuar, no cada frase.
+Una historia sin persecuciones puede tener suspense sonoro. Repite un sonido asociado al peligro y hazlo aparecer antes de que Nora sepa por qué. El motor de la furgoneta de Teo, oído tres veces antes de que el oyente conozca su relevancia, se vuelve amenaza. Si luego falta en el momento en que se espera, el silencio trabaja. Este uso de la expectativa es más eficaz que aumentar el volumen y no requiere ningún efecto especial.
 
-### Cerrar la sesión en voz alta
+### Créditos y colaboración en audio
 
-Los últimos diez minutos se reservan para cerrar. Quien modera lee las decisiones, los nombres y los plazos; cada responsable confirma. Se pregunta si alguien tiene una objeción que no dijo. Se fija la fecha de la siguiente sesión y qué debe traer cada quien. Una sesión sin cierre termina cuando la gente se levanta, y cada persona se va con una versión distinta de lo acordado.
+El episodio tiene guion, interpretación, dirección, diseño sonoro, música y mezcla. Cada oficio puede tener derechos y reconocimiento según el contrato y la ley aplicable. Anota desde el guion quién aporta qué y pide que los créditos aparezcan en la ficha del programa y en la transcripción. Cuando una persona improvisa una línea que se queda, regístralo; las improvisaciones también son aportes.
 
-Si no se llegó a una decisión, también se registra, con quién la tomará y cuándo. Decir «queda pendiente» sin responsable equivale a posponer indefinidamente.
+### La fidelidad cuando se cambia de formato
 
-### El acta
+Adaptar para el oído reabre las cuatro fidelidades. Los sucesos pueden reordenarse para abrir con un sonido que enganche; el tono depende ahora de la voz de una persona concreta, que puede ser más dura o más cálida de lo que imaginó la autora; el sentido puede desplazarse si la música acentúa la culpa o el consuelo; y la experiencia cambia porque el oyente está a menudo haciendo otra cosa. Escribe qué capa priorizas antes de elegir actriz. Una voz joven y vulnerable hará de Nora una víctima; una voz seca y madura, alguien que ya ha decidido algo. No es una elección menor de reparto, es una decisión de adaptación.
 
-El **acta** de sala es un documento breve. Contiene: fecha, asistentes, pregunta de la sesión, decisiones con motivo, opciones descartadas relevantes, escaleta resultante, tareas con responsable y plazo, pendientes y riesgos. Debe poder leerla quien no estuvo.
+Comparte con quien dirija la grabación una nota de una página con el núcleo, el tono y dos ejemplos de la prosa original que orienten la interpretación. Las actrices y los actores trabajan mejor cuando saben qué se quiere conservar, y la nota evita que el silencio de un personaje se convierta en un titubeo.
 
-La asistencia la redacta pronto, mientras la memoria está fresca, y la comparte para correcciones. Un acta que nadie revisa termina discutiéndose en la sesión siguiente.
+### Los mensajes de voz como recurso
 
-### Continuidad y archivo
+Las notas de voz y las llamadas son naturales en el audio porque el oyente ya las escucha en su vida. Una llamada de la compradora con ruido de oficina ofrece un plazo sin explicación; un mensaje que Nora no escucha y vuelve a sonar aumenta la presión. La ventaja es que incluyen a alguien sin necesidad de escena. La desventaja es la tentación de usarlas como recurso fácil para informar. Cada mensaje debe pedir una respuesta o cambiar algo; si solo entrega datos, es exposición disfrazada. Define también cómo suena un mensaje grabado, con un filtro leve y constante, para que se distinga sin anuncios del resto.
 
-Las decisiones que cambian datos de la serie van además al registro de continuidad de la biblia. Numera las versiones de la escaleta y de los borradores con fecha. Si usas documentos compartidos, fija quién puede editar el texto maestro.
+### Repetición diseñada
 
-### Tarjetas y documentos compartidos
+En audio la repetición es una herramienta de composición. La frase «nadie pudo preverlo» de Teo puede sonar en la cocina, en el coro de la lonja que Nora oye desde fuera y en la voz de Bruno cuando recita lo que le enseñaron de niño. Tres bocas, una misma frase, y el oyente entiende que no es de nadie: es la versión del pueblo. Cuando Nora diga otra cosa, el contraste será evidente sin explicación. La regla es que la repetición crezca o cambie; repetida igual, cansa.
 
-El soporte importa poco, pero hay que elegirlo. Las tarjetas de papel permiten moverse y ver el conjunto de un golpe; un documento o tablero compartido permite trabajar en remoto, conservar versiones y buscar. Si se usan tarjetas, fotografíalas al final y pásalas a texto el mismo día; las fotos ilegibles son acuerdos perdidos. Si se usa un documento compartido, una persona escribe en la versión maestra y las demás proponen en comentarios, para que no se sobrescriban las decisiones.
+### Lo que el oyente completa
 
-Codifica con sobriedad: un color o una etiqueta para la trama A, otro para la B, una marca para las escenas que dependen de un dato sin verificar. Muchas salas añaden demasiados códigos y acaban discutiendo el sistema en vez de la historia. La pregunta para cada código es simple: ¿ayuda a decidir algo?
+Cada sonido deja huecos y el oyente los llena con su propia experiencia. Eso es una ventaja para las escenas de recuerdo: un roce de tela, una puerta que se cierra despacio y una respiración bastan para que alguien imagine a una madre volviendo tarde. También es un riesgo, porque dos oyentes pueden imaginar cosas distintas y ambos creer que la obra lo dijo. Si un hecho debe ser único, como que el barco salió, no lo dejes a la imaginación: que alguien lo diga o que un registro lo confirme. Reserva la ambigüedad para estados, intenciones y atmósferas.
 
-### Confianza, confidencialidad y trato
+La prueba es pedir a tres personas que describan la escena tal como la vieron con los oídos. Las coincidencias muestran lo que el guion transmite; las diferencias, lo que deja abierto. Si las diferencias aparecen donde querías certeza, corrige. Si aparecen donde querías misterio, has acertado. Guarda las tres descripciones: servirán para hablar con quien dirija sobre qué conviene dejar así y qué no.
 
-En una sala se habla de experiencias personales que alimentan la ficción. Conviene un acuerdo claro sobre qué sale de ahí y qué no. Lo que alguien cuente no debe aparecer en la serie de forma identificable sin su permiso. El material no publicado suele tener además obligaciones contractuales de confidencialidad que dependen del acuerdo firmado.
+### Nombres y pronunciación
 
-El trato importa: interrupciones sistemáticas, burlas o comentarios sobre la identidad de alguien no son parte del método. Debe haber una persona a quien acudir si ocurre algo así, y eso se trata desde el lado de la producción en Ética en el set y la sala de ensayo. Esto no es asesoría legal; las obligaciones de prevención del acoso dependen de la ley aplicable.
-
-### Trabajar en remoto
-
-Las sesiones en línea necesitan más disciplina: turnos explícitos, documento visible con la escaleta, alguien que modere y pausas. Acuerden qué se graba, si algo se graba, y con consentimiento de todos.
-
-### Cuando la sala eres tú
-
-Si escribes solo, puedes reproducir parte del método: separar una fase de apertura y una de cierre, escribir las tarjetas, pedir notas a una o dos personas con las tres preguntas (dónde, efecto, pérdida) y dejar un acta de tus propias decisiones. Lo que no se sustituye es la fricción real; por eso vale la pena buscar lectores.
+Los nombres propios, los lugares y los términos náuticos pueden pronunciarse de varias formas. Un guion útil incluye una hoja de pronunciación para que todas las voces digan «Puerto Cal», «lonja» o el apellido de Nora igual en todos los episodios. Si los personajes tienen acentos locales, decide con cuidado cuánto marcarlos: exagerados caricaturizan y borrados pueden quitar lugar. Consulta a personas de la zona si la adaptación representa un habla real, y no imites acentos para hacer reír a costa de una comunidad.
 
 ## Ejemplo guiado
 
-### Caso 1: la sesión del episodio tres
+Fragmento original, inventado:
 
-Todo lo que sigue es ficticio.
+> «Envolví la taza azul en el periódico del domingo. Mamá la usaba cuando no quería hablar. No pensaba en eso. A las doce venía la mujer de la inmobiliaria.»
 
-**Pregunta:** ¿a quién daña la publicación de las fotos y cómo afecta al cierre?
+**Paso 1. Efecto.** Contención que se quiebra.
 
-**Apertura.** Joaquín propone que las fotos se vuelvan virales y la ciudad critique la oficina. Daniela propone que una sola mujer reconozca el abrigo de su hijo fallecido. Andrés advierte que la oficina no puede publicar datos de propietarios y que eso puede tener consecuencias serias. Sofi anota.
+**Paso 2. Qué se oye.** Papel, cerámica, respiración. El reloj marca la urgencia.
 
-**Cierre.** Criterios: coherencia con la premisa (devolver importa), posibilidad de rodaje (una oficina y una casa), huella para el punto medio. La opción viral requiere pantallas, multitudes y prensa; la opción concreta toca el tema y se rueda con dos actores. Marisa elige la segunda y conserva de la primera una consecuencia: una concejala ve la foto.
+**Paso 3. Primera versión, lectura.** La narradora lee el párrafo sobre una música de piano. Todo está; nada ocurre.
 
-**Decisión con motivo.** «La publicación daña a una persona concreta porque el tema es qué significa devolver; el escándalo grande diluye eso y excede recursos. Se conserva la reacción institucional para preparar el punto medio».
+**Paso 4. Versión sonora.**
 
-### Caso 2: acta y escaleta resultante
+> SFX: reloj. Papel de periódico que se arruga. Cerámica. Papel. Cerámica.
+>
+> NORA (cerca, sin emoción): Las once y diez.
+>
+> SFX: papel. Pausa. Un golpe seco de taza sobre madera.
+>
+> NORA: ...Las once y diez. (Se interrumpe.) Ya lo he dicho.
+>
+> VOZ DE ILSE (pequeña, seca): Nueve y cuarenta. Altura dos con tres.
+>
+> SFX: papel rasgado de golpe. Timbre.
+>
+> NORA (voz de visita): ¡Pasa! Estaba terminando.
 
-**Acta — sala de *Mostrador cuatro*, episodio 3.** Presentes: Marisa, Daniela, Joaquín, Andrés, Sofi.
+**Paso 5. Revisión.** La repetición de la hora sustituye al «no pensaba en eso»; la voz de la madre hace presente el recuerdo; el timbre corta. Se pierde la información de que la madre usaba la taza para no hablar: se recupera antes, cuando Teo diga «Tu madre cogía esa cuando no quería que le preguntaran».
 
-**Decisiones.** (1) La madre reconoce el abrigo en una foto. (2) Bruno publicó sin permiso y sin malicia. (3) Valeria no lo denuncia todavía. (4) La concejala entra al final. **Motivo** de (3): la relación Valeria-Bruno debe romperse en el episodio 5.
+**Paso 6. Prueba.** Una persona escucha sin guion y debe decir: Nora empaqueta, está nerviosa, algo la interrumpe, espera a alguien. Si no lo dice, faltan sonidos o una palabra.
 
-**Escaleta.** 1) Bruno sube una foto; se ve el número de registro. 2) La madre llega con la foto impresa. 3) Valeria se entera por ella. 4) Trama B: Hernán prepara el informe y cuenta devoluciones de más. 5) Bruno quiere pedir perdón; Iris se lo impide. 6) La madre pide el abrigo y no se lo lleva. 7) La concejala aparece, mira la foto en su móvil.
+### Un segundo caso: la confesión de Amparo
 
-**Tareas.** Daniela: borrador 1 en diez días. Joaquín: trama B. Andrés: confirmar el procedimiento de registro. Sofi: actualizar biblia.
+La escena de la cocina de Amparo es la más delicada, porque la prosa la resolvía con una charla sobre humedad y una frase dicha sin mirar. En audio no se puede mostrar que ella no mira. La primera versión usaba una narradora que decía «Amparo no me miró»; funcionaba, pero la intimidad se rompía. La versión elegida traslada el gesto al sonido: Amparo bate algo en un cuenco con ritmo constante. Cuando pronuncia la frase clave, el batido no se interrumpe, y ese «no interrumpirse» es exactamente lo que dice que no quiere darle importancia.
 
-**Pendientes.** ¿Cómo se entera la concejala? **Riesgo.** Representación del duelo sin morbo.
+> SFX: tenedor contra cuenco, constante.
+>
+> AMPARO (de espaldas, algo lejos): Se te va a cortar esa puerta abierta. Cierra.
+>
+> NORA: ¿Vino aquí mi madre el doce?
+>
+> AMPARO: La humedad de esta casa me mata. (El batido sigue.) Llegó empapada. Había llamado al puerto.
+>
+> SFX: el batido continúa solo, tres segundos. Se detiene. Una gota en el grifo.
+>
+> NORA (muy cerca, casi sin aire): ¿Y?
+>
+> AMPARO: Y la mayonesa no liga.
 
-Observa que cada tarea tiene nombre y que el pendiente no se esconde.
+El cambio de lo «constante» a «detenido» es el equivalente sonoro del gesto de no mirar y de mirar. Se perdió la observación de Nora sobre la espera de veinte años, que se recupera en la escena siguiente con la voz de la narradora en una sola frase. La prueba a ciegas mostró que el oyente entendió que algo importante se había dicho porque el ritmo se rompió.
 
-### Caso 3: una nota reescrita
+### Planificar una temporada sonora
 
-**Antes:** «La escena 5 está floja». **Después:** «En la escena 5 entendí que Bruno está arrepentido desde la primera línea, así que no hay cambio; la conversación con Iris podría ser el momento en que descubre que el perdón no lo arregla».
-
-### Caso 4: el mismo desacuerdo, resuelto de dos maneras
-
-Vuelve a Joaquín y Daniela. En una versión, cada uno defiende su idea durante treinta minutos, Marisa decide por agotamiento y el acta dice: «se hará lo del escándalo». Nadie recuerda por qué y en el borrador aparecen escenas de prensa que no se pueden rodar.
-
-En la otra versión, Marisa pide que cada opción responda a tres preguntas: qué aporta al tema, qué se puede rodar y qué huella deja para el episodio cinco. La respuesta de Joaquín a la segunda es «mucho material de multitudes», y la de Daniela «una foto y una casa». A la tercera, Joaquín reconoce que el escándalo resolvería demasiado pronto la amenaza de cierre. La decisión se toma en ocho minutos y queda escrita.
-
-La diferencia no está en quién tenía más razón, sino en que la segunda sala hizo visibles los criterios. Eso permite que quien perdió la discusión entienda el porqué y siga aportando.
-
-### Los primeros minutos de una sesión
-
-Los primeros cinco minutos fijan el tono. Quien modera lee la pregunta y las restricciones, recuerda las reglas de trato y aclara cuánto tiempo hay para cada fase. Nombra quién toma el acta y quién puede intervenir para avisar que se está saliendo del tema. Esta apertura parece formal, pero ahorra discusiones sobre el método a mitad de la sesión, cuando ya hay opiniones enfrentadas y cuesta más acordar cómo hablar. En una sala pequeña basta con decirlo en voz alta; en una grande conviene dejarlo visible en la pizarra durante toda la reunión.
+Si la adaptación tendrá varios episodios, necesitas la misma estructura que en una serie: premisa, arco y conflicto por entrega. La diferencia es que aquí los recuerdos sonoros son la memoria de la temporada. El goteo de la cocina, la frase de Teo, la señal del barco se convierten en señas que el oyente reconoce y que puedes usar para recapitular sin un resumen hablado. Define en una página qué sonidos son marcas de la serie, cuáles de episodio y cuáles no volverán. Esa página evita que alguien cambie el sonido de la nevera en el cuarto episodio y rompa un sistema que el público ya aprendió.
 
 ## Práctica
 
-### Taller: una sesión de sala con acta
+**Materiales.** Una escena propia o de dominio público, un teléfono para grabar, dos o tres voces si es posible, `guion-sonoro.md`.
 
-**Materiales.** Biblia, lista de episodios, tarjetas o documento compartido, reloj, dos o tres participantes.
+**Tiempo.** Tres horas.
 
-**Tiempo.** Dos horas: veinte minutos de preparación, noventa de sesión, diez de cierre.
+1. (20 min) Define formato, personajes y firma sonora de cada lugar.
+2. (60 min) Escribe el guion del episodio, con entradas de sonido y música.
+3. (20 min) Lee en voz alta y cronometra.
+4. (40 min) Graba una maqueta con lo que tengas.
+5. (20 min) Haz la prueba a ciegas y corrige.
+6. (20 min) Escribe la transcripción accesible de la escena.
 
-1. **Preparar (20 min).** Envía biblia y pregunta. Define restricciones.
-2. **Roles (5 min).** Quién dirige, quién registra, quién propone.
-3. **Apertura (25 min).** Ideas sin juzgar, escritas sin nombre.
-4. **Cierre (30 min).** Criterios, comparación y decisión.
-5. **Escaleta (25 min).** Tarjetas de escenas con cambio.
-6. **Tareas (10 min).** Responsable y plazo.
-7. **Acta (después, el mismo día).** Redactar y enviar para corrección.
+**Entregable.** `guion-sonoro.md`, con guion, transcripción y nota de la prueba.
 
-**Entregables.** `acta-sala.md` con decisiones, responsables y escaleta; `notas-de-sesion.md` con dos observaciones sobre el proceso.
+### Hoja de sonidos
+
+Antes de terminar, prepara una tabla con cada sonido del episodio: nombre, función, dónde aparece, origen y licencia. Si un sonido no tiene función escrita, quítalo. Si no tiene origen claro, sustitúyelo por uno que puedas grabar. La hoja permite a quien mezcle trabajar sin preguntarte todo y a quien publique saber qué puede usar. Añade al final una línea con los sonidos que se repiten en más de dos escenas, para revisar que mantengan el mismo sentido cada vez que aparecen.
+
+### Escucha analítica
+
+Escucha cinco minutos de una ficción sonora que conozcas y anota, segundo a segundo, qué entra y qué sale: voces, ambientes, efectos y música. No la evalúes todavía. Al terminar, subraya los sonidos que te dijeron algo que las palabras no decían y los que solo ilustraban. Compara con tu guion: ¿qué proporción tienes de unos y otros? Si la mayoría ilustra, revisa la escena donde más hay.
+
+### Comparar dos firmas
+
+Diseña dos firmas sonoras para un mismo lugar y grábalas. Reproduce cada una a una persona y pregunta dónde cree estar y qué espera que pase. Conserva la que sitúe sin ayuda y anota la razón de la elección junto a la otra, por si más tarde conviene usarla para un estado distinto del mismo lugar, como la casa de noche o la casa ya vacía.
 
 ## Ejercicios
 
-### 1. Pregunta de sesión
+**1. Tres sonidos.** Describe un lugar con solo tres sonidos. *Criterio:* un oyente lo identifica. *Pista:* elige uno continuo y dos puntuales.
 
-Convierte «vamos a hablar del piloto» en tres preguntas resolubles.
+**2. Voces.** Escribe un diálogo de tres personas sin acotaciones de nombre. *Criterio:* se distinguen por el habla. *Solución comentada:* cada una con su muletilla, ritmo y vocabulario.
 
-**Criterio de aceptación:** cada una admite una decisión en una hora. **Pista:** añade qué se decide y con qué restricción.
+**3. Sin decirlo.** Muestra que alguien esconde algo solo con sonido y una frase. *Criterio:* un oyente lo deduce.
 
-### 2. Reescribir notas
+**4. Silencio.** Coloca una pausa en tu escena y justifica su duración. *Criterio:* tiene algo debajo.
 
-Transforma cinco notas vagas en notas con lugar, efecto y pérdida.
+**5. Transcripción.** Transcribe tu maqueta de modo que se entienda sin oírla. *Criterio:* identifica voces y sonidos significativos.
 
-**Criterio:** un autor sabría qué revisar. **Solución comentada:** «aburrido» suele significar que no hay cambio; di en qué escena y qué no cambió.
+### Escuchar en condiciones reales
 
-### 3. Criterios de decisión
+Prueba tu maqueta donde escuchará tu público: caminando, en un autobús o mientras cocinas. Anota en qué momento dejaste de seguirla. Esos puntos revelan frases demasiado largas, voces demasiado parecidas o sonidos que tapan. Corregirlos cambia más la calidad que añadir efectos nuevos. Repite la prueba con los auriculares de otra persona y compara notas.
 
-Define tres criterios para elegir entre dos tramas de tu biblia.
+### Lista final antes de entregar
 
-**Criterio:** los criterios se aplican a las dos opciones. **Pista:** coherencia con la premisa, recursos y huella en el arco.
+Antes de entregar el guion, responde cuatro preguntas. ¿Se entiende quién habla en cada línea sin mirar el papel? ¿Hay alguna frase que solo existe para contar lo que un sonido ya muestra? ¿Cada música tiene un motivo escrito? ¿La transcripción permite seguir la historia a quien no oye? Una respuesta negativa en cualquiera basta para revisar la escena correspondiente y volver a probar.
 
-### 4. Escaleta con cruces
+### Guardar la versión que se grabó
 
-Escribe una escaleta de ocho tarjetas con trama A y B que se crucen dos veces.
+El guion que se escribió y el audio que sale no siempre coinciden: una frase se recorta, un sonido se cambia, una improvisación se conserva. Antes de publicar, actualiza el guion y la transcripción para que correspondan a lo que se oye. Una transcripción que dice otra cosa que el audio confunde a quien no oye y desconcierta a quien traduce. Guarda ambas versiones con fecha, la de escritura y la de emisión, y anota quién aprobó los cambios. Parece un trabajo administrativo, y lo es, pero evita que dentro de un año nadie sepa qué se publicó de verdad.
 
-**Criterio:** quitar la B cambia la A. **Pista:** un dato de B debe usarse en A.
-
-### 5. Acta para quien no estuvo
-
-Redacta un acta de media página y pide a alguien que te diga qué le toca hacer.
-
-**Criterio:** responde sin preguntarte. **Pista:** nombres, plazos y pendientes visibles.
-
-### 6. Protocolo de trato
-
-Escribe cinco reglas de convivencia para una sala y cómo se resuelve un incumplimiento.
-
-**Criterio:** cada regla es observable. **Pista:** evita frases como «ser respetuosos» sin ejemplo.
-
-### 7. Clasificar notas
-
-Toma seis notas sobre un guion y clasifícalas como restricción, riesgo o preferencia. Para cada una, escribe la acción siguiente.
-
-**Criterio de aceptación:** ninguna nota queda sin clasificar ni sin acción. **Solución comentada:** una misma nota puede contener dos cosas, por ejemplo una preferencia con una restricción escondida; sepáralas.
-
-### 8. Temas aparcados
-
-Durante la práctica, mantén la lista de temas aparcados y revísala al final.
-
-**Criterio:** cada tema termina con responsable o con descarte motivado. **Pista:** los que requieren verificar datos van a alguien con fecha.
-
-### 9. Apertura en silencio
-
-Antes de discutir un problema de tu biblia, dedica cinco minutos a que cada participante escriba dos soluciones por separado y luego compártelas sin nombres.
-
-**Criterio de aceptación:** aparece al menos una opción que ninguna persona habría dicho primero en voz alta. **Pista:** si todas coinciden, reformula la pregunta o añade una restricción.
-
-### 10. Cierre en voz alta
-
-Termina una sesión leyendo decisiones, nombres y plazos, y pide a cada persona que repita con sus palabras la tarea que le toca.
-
-**Criterio de aceptación:** no hay dos versiones distintas de la misma tarea. **Pista:** si las hay, el acta se corrige antes de salir de la sala.
+Conviene también conservar la maqueta original: comparar lo que se probó con lo que se emitió muestra qué decisiones resistieron la grabación y cuáles se sostenían solo en el papel, y esa comparación mejora el guion siguiente.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Dos horas sin decisión | No había pregunta resoluble | Define qué se decide antes |
-| Se defiende la idea propia | Ideas con nombre propio | Escríbelas sin autor y usa criterios |
-| Nadie propone nada raro | Crítica inmediata | Separa apertura y cierre |
-| Acta que es un resumen vago | Se anotó la charla | Registra decisión, motivo, responsable |
-| Se reabren acuerdos | No hay acta ni continuidad | Comparte y actualiza la biblia |
-| Notas que imponen soluciones | No se diagnosticó | Pide lugar y efecto |
-| Una voz domina | No hay moderación | Turnos y preguntas directas |
+| Lectura con música | No se dramatizó | Elige formato y da acción al sonido |
+| Voces que se confunden | Sin firma verbal | Diferencia ritmo y léxico |
+| Personajes que describen sus gestos | Miedo a que no se entienda | Usa sonido o una pregunta con motivo |
+| Saturación de efectos | Se quiso ilustrar todo | Conserva los que informan |
+| Música que impone emoción | Uso continuo | Redúcela a transiciones |
+| Sin transcripción | Se olvida al oyente sordo | Prepárala desde el guion |
 
-El error que más daña es confundir discusión con decisión: la sala sale animada y sin escaleta. El segundo, el acta sin motivos, que obliga a reabrir lo ya pensado. Ambos se corrigen con la misma disciplina: antes de terminar, leer en voz alta las decisiones y los nombres.
+El error más grave es creer que el audiolibro y la ficción sonora son lo mismo; comparten oficio pero no decisiones. El segundo, el guion que se entiende leyendo y no escuchando: pruébalo sin papel.
+
+### Un mal hábito: explicar el cierre
+
+Muchos guiones acaban un episodio con una frase de la narradora que resume lo ocurrido y anuncia lo que vendrá. Es comprensible en un formato informativo y casi siempre débil en ficción: quita al oyente el placer de relacionar. Prueba a terminar con un sonido o con una línea inconclusa y comprueba con alguien qué espera. Si espera algo concreto, el cierre funciona. Si no sabe qué pasó, falta claridad en la escena, no en el final, y el arreglo está antes.
 
 ## Autoevaluación
 
-**1. ¿Qué hace resoluble una pregunta de sesión?**
+**1. ¿Qué puede hacer un sonido que no puede una frase?**
 
 <details><summary>Respuesta</summary>
 
-Que nombre qué decidir, sobre qué y con qué restricciones, de modo que al terminar se pueda decir sí, no o esta opción.
+Situar y mostrar acciones sin explicarlas, dejando que el oyente complete.
 
 </details>
 
-**2. ¿Por qué separar apertura y cierre?**
+**2. ¿Cuándo conviene la grabación hallada?**
 
 <details><summary>Respuesta</summary>
 
-Porque evaluar de inmediato inhibe propuestas y hace defender las primeras; separar permite generar y luego comparar con criterios.
+Cuando los huecos y la voz registrada son parte del sentido y el formato puede sostenerse sin violar la fuente.
 
 </details>
 
-**3. ¿Qué tres partes tiene una nota útil?**
+**3. ¿Cómo se orienta al oyente con muchos personajes?**
 
 <details><summary>Respuesta</summary>
 
-Dónde ocurre, qué efecto produjo en el lector y qué se pierde si continúa así. La solución es opcional.
+Con firmas verbales, nombres en momentos clave, pocas voces por escena y sonidos fijos de lugar.
 
 </details>
 
-**4. ¿Qué incluye un acta de sala?**
+**4. ¿Por qué el silencio puede parecer un fallo?**
 
 <details><summary>Respuesta</summary>
 
-Fecha y asistentes, pregunta, decisiones y motivos, opciones descartadas relevantes, escaleta, tareas con responsable y plazo, pendientes y riesgos.
+Porque sin sonido de fondo el oyente cree que se interrumpió el audio.
 
 </details>
 
-**5. ¿Qué diferencia la discusión de ideas de la autoría y el crédito?**
+**5. ¿Qué debe incluir una transcripción accesible?**
 
 <details><summary>Respuesta</summary>
 
-La discusión es un método para mejorar; la autoría y el crédito dependen de contratos y convenios y deben acordarse aparte.
+Quién habla, lo que dice y los sonidos o música que aportan significado.
 
 </details>
 
-**6. ¿Qué hace una jefatura de guion ante un desacuerdo?**
+**6. ¿Qué pasa con los derechos de la música?**
 
 <details><summary>Respuesta</summary>
 
-Escucha, aplica los criterios acordados, decide y deja constancia del motivo y de las objeciones importantes.
+Son independientes de los de la historia; requieren permisos según la ley y contratos.
 
 </details>
 
-**7. ¿Por qué no dar por universales los mínimos de personal de un convenio?**
+**7. ¿Cómo se mide la duración?**
 
 <details><summary>Respuesta</summary>
 
-Porque se aplican dentro de su ámbito; otros países y producciones tienen acuerdos, leyes y costumbres distintas.
-
-</details>
-
-**8. ¿Qué parte del método se pierde si trabajas solo?**
-
-<details><summary>Respuesta</summary>
-
-La fricción y los puntos de vista ajenos. Puedes separar fases y registrar, pero conviene buscar lectores.
+Leyendo en voz alta con pausas y sonidos, no contando palabras.
 
 </details>
 
@@ -428,92 +397,67 @@ La fricción y los puntos de vista ajenos. Puedes separar fases y registrar, per
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Sala de guionistas | writers' room | Grupo que planifica y escribe una serie en conjunto. |
-| Jefatura de guion | head writer | Quien dirige la escritura y decide la línea. |
-| Romper un episodio | breaking the story | Descomponerlo en escenas antes de escribir. |
-| Escaleta | outline / beat sheet | Lista ordenada de escenas con su función. |
-| Nota | note | Observación sobre un texto para mejorarlo. |
-| Acta | minutes | Registro de decisiones y tareas. |
-| Continuidad | continuity | Coherencia de datos entre episodios. |
-| Consultor | consultant | Experto que asesora sin decidir la historia. |
+| Ficción sonora | audio drama | Relato dramatizado para escuchar |
+| Efecto sonoro | sound effect (SFX) | Sonido que representa una acción o un objeto |
+| Ambiente | ambience | Sonido continuo que sitúa un lugar |
+| Firma sonora | sonic signature | Sonido constante que identifica un lugar o personaje |
+| Cortinilla | sting, bumper | Música breve de transición |
+| Mezcla | mix | Ajuste de niveles y posiciones de las pistas |
+| Transcripción | transcript | Versión escrita del audio |
+| Maqueta | demo | Grabación provisional de prueba |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `acta-sala.md`: acta de una sesión con decisiones, responsables y la escaleta resultante.
+El artefacto es `guion-sonoro.md`: guion de un episodio con diálogos, efectos y música indicados.
 
 Lista de verificación:
 
-- Hay pregunta de sesión y restricciones.
-- Cada decisión lleva motivo.
-- Cada tarea tiene responsable y plazo.
-- La escaleta resultante indica qué cambia en cada escena.
-- Constan pendientes y riesgos.
-- Quien no asistió entiende qué hacer.
+- El lugar se entiende en los primeros segundos.
+- Cada voz tiene firma propia.
+- Sonido y música están indicados y tienen función.
+- No hay personajes que describan gestos sin motivo.
+- Prueba a ciegas realizada.
+- Transcripción incluida.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Decisiones | Ausentes o vagas | Concretas | Con motivos y alternativas descartadas |
-| Responsabilidad | Sin nombres | Nombres y plazos | Además dependencias señaladas |
-| Escaleta | Lista de temas | Escenas | Escenas con cambio y cruces |
-| Trato | No considerado | Reglas básicas | Reglas observables y vía de queja |
-
-### Qué conservar después de la sesión
-
-Guarda juntos la pregunta, el acta, la escaleta, la foto o exportación de las tarjetas y la versión vigente de la biblia. Nombra los archivos con fecha y número de episodio. Cuando meses después alguien pregunte por qué Valeria no denunció a Bruno, abrirás el acta y leerás el motivo, en lugar de reconstruir de memoria una discusión que cada asistente recuerda distinta.
-
-Este archivo también protege a la persona que escribe el borrador: puede mostrar que la escena respondía a un acuerdo y no a una ocurrencia propia, y puede pedir que se cambie el acuerdo, no solo el texto. Las reglas sobre conservación de documentos y datos personales dependen de la producción y de la ley aplicable.
-
-### Cómo saber si la sesión fue buena
-
-No la midas por el entusiasmo. Comprueba cuatro cosas: ¿la pregunta inicial quedó respondida o tiene responsable y fecha?, ¿alguien ausente podría escribir a partir del acta?, ¿las preocupaciones minoritarias quedaron registradas?, ¿habló cada participante al menos una vez? Si tres de cuatro fallan, el problema está en el método y no en las personas. Ajusta una sola cosa para la siguiente sesión y observa el efecto; cambiarlo todo a la vez impide saber qué funcionó.
-
-### Si la sala se rompe
-
-A veces el método no basta: hay conflictos personales, desigualdad de cargo o una decisión que alguien considera dañina. En ese caso, la sesión creativa no es el lugar para resolverlo. Suspende el punto, habla a solas con quien corresponda y vuelve cuando haya condiciones. Seguir discutiendo la escena con la persona herida presente solo agrava ambas cosas, y el borrador que salga de ahí cargará con el conflicto. Deja constancia en privado de lo que se habló, sin mezclarlo con el acta de la historia.
+| Orientación | Se pierde el oyente | Se sigue | Se sigue sin esfuerzo y con intriga |
+| Sonido | Decorado | Informa | Sustituye explicación |
+| Adaptación | Lectura | Escenas | Reparto consciente de voz, ruido y silencio |
 
 ## Límites
 
-La forma de trabajar descrita es orientativa. Las salas varían mucho en tamaño, jerarquía, duración y método, y en muchas producciones el trabajo lo hacen una o dos personas. Los convenios, los créditos, las condiciones laborales y la confidencialidad dependen de la ley aplicable y de los contratos; no es asesoría legal.
+No se enseña grabación, mezcla ni masterización, que se tratan en el bloque de audiolibro. Las especificaciones de entrega de plataformas cambian; verifica vigencia antes de producir. La duración, el formato del guion y la jerga varían por país y equipo.
 
-Sobre inteligencia artificial: algunos acuerdos colectivos y contratos regulan su uso en la escritura, y las condiciones difieren y cambian. Antes de usarla en una sala, comprueba lo que se haya pactado, no compartas material confidencial en servicios sin autorización y declara su uso.
+Adaptar una obra protegida requiere autorización; los derechos de audio pueden estar cedidos por separado, así que revisa el contrato. No es asesoría legal. Obtén consentimiento de las personas que graban y protege sus datos.
 
-Sobre ética: las experiencias personales compartidas en sala no son material libre. Pide permiso y altera lo identificable.
+Si usas voces sintéticas, informa al oyente y respeta el consentimiento de las personas cuyas voces se imiten; no clones voces sin permiso. Declara el uso de inteligencia artificial.
 
-Sobre accesibilidad: comparte documentos en formatos legibles y ofrece alternativas para personas que no pueden seguir conversaciones rápidas, como turnos escritos o material anticipado.
+### ¿Puedo convertir mi audiolibro en ficción sonora?
 
-### ¿Qué hago con una idea que se descartó y sigo creyendo buena?
-
-Anótala en tus notas personales, sin insistir en la sala. A veces vuelve a servir en otro episodio, cuando las circunstancias cambian. Si crees que descartarla introduce un riesgo serio, dilo una vez con claridad, pide que conste en el acta y después trabaja con lo decidido. Sabotear la decisión en el borrador daña la confianza más que la propia idea.
-
-### ¿Qué hago si nunca participo en las decisiones?
-
-Lleva ideas escritas, pide un turno y habla en la fase de apertura. Si el problema persiste, comunícalo a quien modera con ejemplos concretos.
-
-### ¿Puede haber acta si solo somos dos?
-
-Sí, y conviene: la memoria de dos personas difiere con facilidad. Media página basta.
+Como punto de partida, sí; pero habrá que reescribir: muchas frases narrativas se volverán acción sonora o desaparecerán.
 
 ## Fuentes
 
-- Writers Guild of America, resumen del convenio de 2023 (wgacontract2023.org). Qué respalda: la distinción entre salas de desarrollo y posteriores y mínimos de personal dentro de su ámbito (oficial, consultada el 2026-12-26). https://www.wgacontract2023.org/the-campaign/summary-of-the-2023-wga-mba
-- Pamela Douglas, *Writing the TV Drama Series*. Qué respalda: la dinámica de sala y el reparto de episodios (sugerida, no consultada en esta versión).
-- Ellen Sandler, *The TV Writer's Workbook*. Qué respalda: trabajo con notas y escaletas en televisión (sugerida, no consultada en esta versión).
-- Daniel Coyle, *The Culture Code*. Qué respalda: la relación entre seguridad psicológica y colaboración en grupos (sugerida, no consultada en esta versión).
-- Amy Edmondson, *The Fearless Organization*. Qué respalda: la seguridad psicológica para proponer y advertir errores (sugerida, no consultada en esta versión).
+- Tim Crook, *Radio Drama: Theory and Practice*. Respalda: principios de la dramaturgia radiofónica. (sugerida, no consultada en esta versión)
+- Michel Chion, *La audiovisión*. Respalda: el vocabulario para analizar el sonido y su relación con la escucha. (sugerida, no consultada en esta versión)
+- Mario Kaplún, *Producción de programas de radio*. Respalda: oficio del guion radiofónico en español. (sugerida, no consultada en esta versión)
+- W3C, *Web Content Accessibility Guidelines 2.2* (https://www.w3.org/TR/WCAG22/). Respalda: la alternativa para contenido solo de audio pregrabado (criterio 1.2.1, nivel A). (oficial, consultada el 2026-12-26)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículo 14 y artículo 12 (https://www.wipo.int/wipolex/en/text/283698). Respalda: derecho a autorizar adaptaciones. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase usa la biblia de Guion de series: biblia y arco de temporada y la tabla de escenas de Escena, secuencia y transiciones visuales. El trato y la escucha se relacionan con la parte de lectura y escucha del programa, y con Ética en el set y la sala de ensayo. Las notas vuelven en Reescrituras, notas de producción y desarrollo.
+Te apoyas en «Adaptar un texto para el oído», «Podcast narrativo y ficción sonora» y «Radioteatro y dramatización», del bloque de audiolibro, y en «Lectura en voz alta y prosodia». El bloque de guion tiene «Guion radiofónico y audiodrama» y «Guion de podcast narrativo».
 
-El siguiente paso es Showrunner: rol y responsabilidades, la persona que decide cuando la sala no llega sola a un acuerdo y que responde además ante producción. Guarda el acta: servirá para discutir qué decisiones le corresponden.
+El siguiente paso invierte el recorrido: «Novelización: cine, serie, juego o podcast hacia libro». Allí se trata de poner en prosa lo que el sonido o la imagen hacían.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.08](../../45/08/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.10 →](../../45/10/README.md)**
+**[← Clase 45.08](../../45/08/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.10 →](../../45/10/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

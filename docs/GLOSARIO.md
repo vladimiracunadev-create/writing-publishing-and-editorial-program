@@ -63,34 +63,34 @@ El mismo término puede cambiar de sentido según el área.
 | [20 · Construcción integral de un libro](glosarios/bloque-20.md) | 186 |
 | [21 · Editorial tradicional y cargos](glosarios/bloque-21.md) | 224 |
 | [22 · Autor profesional y negocio](glosarios/bloque-22.md) | 157 |
-| [23 · Autopublicación y plataformas online](glosarios/bloque-23.md) | 165 |
-| [24 · Software y producción editorial](glosarios/bloque-24.md) | 233 |
-| [25 · Tipografía, diseño y producción física](glosarios/bloque-25.md) | 237 |
-| [26 · Digital publishing, EPUB y accesibilidad](glosarios/bloque-26.md) | 167 |
-| [27 · Metadatos, identificadores y descubribilidad](glosarios/bloque-27.md) | 154 |
-| [28 · Publicación científica y editorial académica](glosarios/bloque-28.md) | 240 |
-| [29 · Revistas y publicaciones seriadas](glosarios/bloque-29.md) | 106 |
-| [30 · Bibliotecología, catalogación y preservación](glosarios/bloque-30.md) | 191 |
-| [31 · Localización, traducción e internacionalización](glosarios/bloque-31.md) | 174 |
-| [32 · IA aplicada al ecosistema editorial](glosarios/bloque-32.md) | 228 |
-| [33 · Investigación y documentación](glosarios/bloque-33.md) | 139 |
-| [34 · Psicología del lector](glosarios/bloque-34.md) | 173 |
-| [35 · Audiolibro y oralidad](glosarios/bloque-35.md) | 119 |
-| [36 · Propiedad intelectual y derechos](glosarios/bloque-36.md) | 162 |
-| [37 · La editorial como empresa](glosarios/bloque-37.md) | 192 |
-| [38 · Dirección y gerencia editorial](glosarios/bloque-38.md) | 176 |
-| [39 · Cadena de suministro, distribución y ventas](glosarios/bloque-39.md) | 109 |
-| [40 · Marketing del libro y comunidad](glosarios/bloque-40.md) | 184 |
-| [41 · Historia del libro y de la edición](glosarios/bloque-41.md) | 180 |
-| [42 · Datos, analítica y economía editorial](glosarios/bloque-42.md) | 143 |
-| [43 · Crítica y teoría literaria](glosarios/bloque-43.md) | 172 |
-| [44 · Adaptación, transmedia y narrativa multiformato](glosarios/bloque-44.md) | 139 |
-| [45 · Guion, dramaturgia y escritura audiovisual](glosarios/bloque-45.md) | 194 |
-| [46 · Escena, pantalla y producción de obras](glosarios/bloque-46.md) | 243 |
-| [47 · Edición educativa, técnica y especializada](glosarios/bloque-47.md) | 124 |
-| [48 · Ética, sostenibilidad y responsabilidad editorial](glosarios/bloque-48.md) | 107 |
-| [49 · Evaluación, portafolio y simuladores](glosarios/bloque-49.md) | 92 |
-| [50 · Carrera, innovación y proyecto final](glosarios/bloque-50.md) | 138 |
+| [24 · Autopublicación y plataformas online](glosarios/bloque-24.md) | 165 |
+| [25 · Software y producción editorial](glosarios/bloque-25.md) | 233 |
+| [26 · Tipografía, diseño y producción física](glosarios/bloque-26.md) | 237 |
+| [27 · Digital publishing, EPUB y accesibilidad](glosarios/bloque-27.md) | 167 |
+| [28 · Metadatos, identificadores y descubribilidad](glosarios/bloque-28.md) | 154 |
+| [29 · Publicación científica y editorial académica](glosarios/bloque-29.md) | 240 |
+| [30 · Revistas y publicaciones seriadas](glosarios/bloque-30.md) | 106 |
+| [31 · Bibliotecología, catalogación y preservación](glosarios/bloque-31.md) | 191 |
+| [32 · Localización, traducción e internacionalización](glosarios/bloque-32.md) | 174 |
+| [33 · IA aplicada al ecosistema editorial](glosarios/bloque-33.md) | 228 |
+| [34 · Investigación y documentación](glosarios/bloque-34.md) | 139 |
+| [35 · Psicología del lector](glosarios/bloque-35.md) | 173 |
+| [36 · Audiolibro y oralidad](glosarios/bloque-36.md) | 119 |
+| [37 · Propiedad intelectual y derechos](glosarios/bloque-37.md) | 162 |
+| [38 · La editorial como empresa](glosarios/bloque-38.md) | 192 |
+| [39 · Dirección y gerencia editorial](glosarios/bloque-39.md) | 176 |
+| [40 · Cadena de suministro, distribución y ventas](glosarios/bloque-40.md) | 109 |
+| [41 · Marketing del libro y comunidad](glosarios/bloque-41.md) | 184 |
+| [42 · Historia del libro y de la edición](glosarios/bloque-42.md) | 180 |
+| [43 · Datos, analítica y economía editorial](glosarios/bloque-43.md) | 143 |
+| [44 · Crítica y teoría literaria](glosarios/bloque-44.md) | 172 |
+| [45 · Adaptación, transmedia y narrativa multiformato](glosarios/bloque-45.md) | 139 |
+| [46 · Guion, dramaturgia y escritura audiovisual](glosarios/bloque-46.md) | 194 |
+| [47 · Escena, pantalla y producción de obras](glosarios/bloque-47.md) | 243 |
+| [48 · Edición educativa, técnica y especializada](glosarios/bloque-48.md) | 124 |
+| [49 · Ética, sostenibilidad y responsabilidad editorial](glosarios/bloque-49.md) | 107 |
+| [50 · Evaluación, portafolio y simuladores](glosarios/bloque-50.md) | 92 |
+| [51 · Carrera, innovación y proyecto final](glosarios/bloque-51.md) | 138 |
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 

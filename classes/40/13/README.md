@@ -1,417 +1,385 @@
 <div align="center">
 
-# 📗 Clase 40.13 — Sitio web y SEO
+# 📗 Clase 40.13 — Gestión de stock y reimpresiones
 
-**Bloque 40 · Marketing del libro y comunidad · clase 13 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 13 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.12](../../40/12/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.14 →](../../40/14/README.md)**
+**[← Clase 40.12](../../40/12/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.14 →](../../40/14/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-Traes de Sinopsis, solapas y textos de venta los textos verificados, de Dossier de prensa y nota de prensa los materiales descargables, de Newsletter y marketing de correo el formulario y el aviso de privacidad, y de Metadatos, identificadores y descubribilidad la noción de que un libro se encuentra por sus datos. No necesitas saber programar.
+En Precios fijos y políticas de descuento calculaste el piso de cada venta. En Consignación, devolución y descuentos viste que lo enviado no es lo vendido y en Logística y almacenaje que guardar cuesta. Ahora juntas las tres cosas para una pregunta que parece sencilla y es de las que más dinero mueve: ¿cuántos ejemplares tengo, cuántos necesito y cuándo debo pedir más?
 
-El caso es inventado. Mariela Santos ha publicado una novela y un libro de relatos. Su sitio tiene una portada con una fotografía enorme, la palabra «Bienvenidos», un reproductor de música y un menú con «Mi mundo», «Creaciones» y «Rincón». Quien busca el título de su novela encuentra primero una tienda y después una reseña; el sitio de la autora no aparece a la vista. La página de la novela es una imagen de la cubierta sin texto.
+El caso sigue siendo *Huertos en poco espacio*, de la editorial ficticia Faro Chico. Tiene 1.000 ejemplares de primera tirada, y después de ocho meses quedan menos de los que parece. La imprenta tarda varias semanas y la primavera se acerca. Los números de la clase son de ejercicio.
 
-Vas a producir `pagina-libro.md` o una página maquetada o publicada, con metadatos, textos pensados para quien busca y una lista de verificación de SEO y accesibilidad.
+Vas a producir `control-stock.csv` y su explicación: una tabla de control de stock de un título con punto de reimpresión y justificación. Necesitas una hoja de cálculo y, si es posible, ventas mensuales reales de algún título o las simuladas aquí.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Decidir qué páginas necesita un sitio de autor o editorial pequeña y qué contiene cada una.
-2. Construir una página de libro completa, verificable y con vías claras para conseguirlo.
-3. Explicar en términos sencillos cómo un buscador descubre y muestra una página.
-4. Escribir títulos, descripciones y encabezados para personas que buscan.
-5. Añadir datos estructurados básicos sin prometer resultados que no dependen de ti.
-6. Comprobar rapidez, accesibilidad, privacidad y mantenimiento.
+1. Distinguir existencias físicas, disponibles, comprometidas y en tránsito.
+2. Calcular rotación y cobertura con ventas netas.
+3. Determinar un punto de reimpresión a partir de demanda, plazo y colchón.
+4. Comparar tirada grande, tiradas cortas e impresión bajo demanda con sus costos.
+5. Registrar conteos y diferencias y conciliar con los reportes.
+6. Decidir qué hacer con un título que no rota, incluido no reimprimirlo.
 
 ## Por qué importa
 
-El sitio es el lugar donde tú decides qué se dice del libro, en qué orden y durante cuánto tiempo. Las redes muestran y olvidan; las tiendas venden con sus reglas. Una página propia puede reunir los datos correctos, las vías de compra y préstamo, el material de prensa y el alta al boletín, y ser el destino de todos tus enlaces.
+Quedarse sin libros justo cuando la demanda sube es perder ventas que quizá no vuelvan: la librería pide, no llega y ofrece otro título. Sobrar es lo contrario: dinero encerrado en cajas que se dañan y terminan saldadas o destruidas. Entre los dos errores hay una zona razonable que no se encuentra por intuición, sino con un registro simple y una regla.
 
-Tenerla no hace que la encuentren. Un buscador tiene que poder leerla, entender de qué trata y considerar que responde a lo que alguien busca, frente a otras páginas. No hay forma de garantizar una posición.
+Además, la impresión tiene un plazo. Cuando te das cuenta de que se acaban, ya es tarde si la imprenta tarda cinco semanas. El punto de reimpresión existe para avisarte antes.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Dominio propio | La dirección es tuya | Los enlaces sobreviven a un cambio de servicio |
-| Página de libro | Reúne datos y vías | Responde a quien ya se interesó |
-| Rastreo e indexación | El buscador visita y guarda | Sin ello no aparece |
-| Títulos y textos | Dicen de qué trata cada página | Ayudan a elegir el resultado |
-| Datos estructurados | Describen para máquinas | Aclaran qué es cada cosa |
-| Accesibilidad y rapidez | Todos pueden usarla | Se queda quien llega |
+| Existencias | Lo que hay, dónde y en qué estado | Base de toda decisión |
+| Cobertura | Meses que dura el stock al ritmo actual | Indica urgencia |
+| Punto de pedido | Umbral que dispara la decisión | Evita quedarse corto |
+| Tirada | Cantidad y costo por unidad | Equilibra costo y riesgo |
+| Conciliación | Comparar registro con conteo | Evita decidir con datos falsos |
 
 ## La idea, paso a paso
 
-### La casa propia
+### El dinero que está en las cajas
 
-![Cuatro niveles de un sitio de autor: dominio y alojamiento, estructura de páginas, contenido de cada libro y señales que ayudan a encontrarlo](../../../assets/diagramas/clases/40-13-1.svg)
+Antes de las definiciones, conviene entender qué representa una caja en la bodega. Cada ejemplar impreso es dinero que salió de la cuenta y todavía no volvió. Mil ejemplares a 3.000 u.m. son 3.000.000 que no se pueden usar para pagar al corrector del próximo libro. Además, esas cajas ocupan espacio, se pueden dañar y envejecen: un libro con datos o precios antiguos pierde valor aunque el papel esté intacto.
 
-Las capas muestran que las señales de búsqueda descansan sobre contenido y estructura. Ajustar palabras en una página que no dice nada no la mejora. El dibujo deja fuera lo externo, como los enlaces que otros ponen hacia ti y la competencia por la misma búsqueda, que pesan y no controlas del todo.
+Por eso gestionar stock no es una tarea de bodega, sino de finanzas y de oferta a la vez. Preguntar cuántos quedan es preguntar cuánto dinero está dormido, cuánto tiempo falta para quedarse sin producto y si conviene gastar más. La respuesta afecta al catálogo entero, porque lo que se imprime de un título no se puede imprimir de otro.
 
-El **dominio** es la dirección, como el nombre seguido de una terminación. Regístralo a tu nombre o al de la editorial, con un correo que controles, y anota cuándo vence. Quien registra un dominio por ti es, a efectos prácticos, quien puede retenerlo. El **alojamiento** es el servicio donde están los archivos.
+También afecta a quienes venden. Una librería que no encuentra el libro cuando lo necesita pierde una venta y quizá deja de pedirlo; un distribuidor con demasiadas cajas cobrará almacenaje o las devolverá. El control de existencias es, en el fondo, una forma de cumplir promesas a toda la cadena.
 
-![Comparación entre una página única en un constructor, un sitio con gestor de contenidos y un sitio estático hecho a mano o con generador](../../../assets/diagramas/clases/40-13-3.svg)
+### Qué se llama stock
 
-La elección depende de habilidades, presupuesto y ganas de mantener. Pregunta siempre si puedes llevarte tus textos y redirigir direcciones si te vas. Las condiciones y precios de los servicios cambian; verifícalos.
+El **stock** o existencias son los ejemplares que una editorial tiene para vender, con su ubicación y estado. Parece evidente y esconde distinciones importantes. Las **existencias físicas** son lo que se puede contar en una bodega. Las **disponibles** son las que se pueden vender ya: físicas menos las apartadas para pedidos, preventas, ferias o compras comprometidas, y menos las dañadas. Las **en consignación** están en tiendas, propias en términos del acuerdo pero fuera de tu alcance inmediato. Las **en tránsito** viajan entre puntos.
 
-### Cuando el sitio no es la respuesta
+Para *Huertos*, supón que el registro dice 340 en la oficina, 80 en el distribuidor y 120 en consignación en viveros y librerías. No tienes 540 para vender mañana. Si 50 están reservados para una compra institucional y 10 están rayados, lo disponible en la oficina es 280.
 
-Puede que hoy no te convenga construir un sitio completo. Si publicas un solo libro, no puedes actualizarlo y tu editorial ya tiene una buena página, lo sensato es comprobar que sus datos son correctos, pedir las mejoras que falten y enlazarla. Un dominio propio que redirija a esa página te deja cambiar de destino más adelante sin reimprimir nada. La decisión se revisa cuando haya una segunda obra, un canal de venta propio o una necesidad que la página ajena no cubre. Lo que no conviene es abrir un sitio para tener uno y dejar que envejezca con datos falsos, porque quien lo encuentre no sabrá que está abandonado y creerá lo que lee. Anota en el plan de lanzamiento cuál de las dos opciones elegiste, con su razón y la fecha en que volverás a mirarla.
+### Por qué un mismo libro está en muchos sitios
 
-### Qué páginas necesita
+El recorrido que dibujaste en Cadena del libro: autor a lector reparte los ejemplares. Cada ubicación tiene su propio dueño del dato: tú sabes lo que hay en tu oficina; el distribuidor, lo de su bodega; la tienda, lo de sus estantes. Cuando alguien pregunta cuántos libros quedan, la respuesta correcta casi siempre es una suma con fechas: «en oficina, 280 al día de hoy; en el distribuidor, 80 según su informe del mes pasado; en tiendas, unas 120 según nuestro último contacto».
 
-Un sitio pequeño funciona con pocas: **inicio**, que dice en una frase quién eres y muestra el libro actual; **libros**, con una página por cada uno; **sobre**, con la biografía; **contacto** y **prensa**; **suscripción**; y el aviso de privacidad y los textos legales que la norma exija. Nombres corrientes: «Libros», no «Creaciones».
+Esa mezcla de fechas es inevitable. Lo importante es anotarlas, porque un dato de hace dos meses sobre una tienda con buena venta puede ya no ser cierto. Una hoja con una columna «actualizado el» evita creer que se sabe más de lo que se sabe.
 
-Cada libro tiene su propia dirección, legible y estable: algo como la palabra «libros» seguida del título con guiones. No la cambies; si es inevitable, redirige la antigua a la nueva.
+También hay ejemplares que no están para vender aunque existan: el que se guarda como muestra, el depósito legal donde la ley lo exija, los de prensa entregados y no devueltos, los que se reservan para premios o la autora según contrato. Decídelos al recibir la tirada y regístralos como salidas con su razón.
 
-### La página de un libro
+### La ecuación de existencias
 
-En orden, para quien llega sin contexto: título y subtítulo en texto; autor; cubierta con texto alternativo; una frase gancho; cómo conseguirlo; sinopsis; datos (formatos, ISBN de cada uno, editorial, fecha, páginas, idioma); muestra o fragmento; opiniones verificables con su fuente; material relacionado; alta al boletín.
+Cada periodo cumple una igualdad: stock final igual a stock inicial, más entradas, menos salidas. Las entradas son reimpresiones y devoluciones reingresadas; las salidas son ventas, envíos a canales, regalos, muestras y bajas por daño. Si el conteo físico no coincide con la ecuación, hay una diferencia que explicar. Llevar esta cuenta por título y periodo es la base de todo lo demás.
 
-**Vías para conseguirlo.** Ofrece varias: la librería o el buscador de librerías, la tienda en línea, la venta directa si existe, la biblioteca. Si algún enlace te paga comisión, dilo. Comprueba que cada uno lleve al formato correcto y revísalos periódicamente, porque se rompen.
+Cuidado con las devoluciones. Entran de nuevo solo si se revisan y están vendibles. Contarlas automáticamente como stock bueno infla las existencias.
 
-**Opiniones.** Solo reales, con permiso o cita breve atribuida según la ley aplicable, enlazando la fuente cuando se pueda y sin recortar hasta cambiar el sentido. No copies reseñas de tiendas. Si alguien recibió el libro o tiene relación contigo, que se sepa.
+### Cómo reingresar una devolución
 
-Anota junto a cada dato de la ficha de dónde procede y cuándo se comprobó, igual que hiciste con la nota de prensa. La página es la copia que más personas consultan y la que más tiempo permanece, así que un ISBN equivocado o un precio antiguo en ella se propaga a quienes copian de allí, desde un bibliotecario hasta un periodista con prisa.
+Cuando vuelve una caja, no pases su contenido al stock sin mirar. Cuenta, compara con el aviso de devolución, revisa cubierta, esquinas, lomo, páginas y marcas de precio o etiquetas. Clasifica en tres grupos: **vendible**, que vuelve al disponible; **reacondicionable**, que necesita limpiar o quitar una etiqueta; y **no vendible**, que se separa. Anota cantidades y causa.
 
-### Cómo encuentra un buscador
+Con ese registro aprendes dos cosas. Una, cuánto del retorno se pierde de verdad. Otra, si hay un problema repetido, como cajas mal cerradas o una tienda que devuelve ejemplares muy manipulados. El primero cambia tu cálculo de margen; el segundo, tu conversación con el proveedor.
 
-A grandes rasgos hay tres pasos. **Rastreo**: un programa sigue enlaces y visita páginas. **Indexación**: el buscador analiza y guarda lo que considera. **Presentación**: ante una búsqueda, ordena resultados. Puedes facilitar los dos primeros y aportar buenas señales para el tercero. No puedes comprar ni asegurar una posición en los resultados no pagados.
+Los no vendibles necesitan destino: reclamo si hay responsable, venta como defectuoso si la ley lo permite, donación o reciclaje. Dejarlos en una esquina ocupa espacio, se mezclan con los buenos y falsean el conteo.
 
-**SEO**, optimización para motores de búsqueda, es el conjunto de prácticas que ayudan a que una página sea entendida y elegida. La guía básica de Google para SEO insiste en contenido útil y fiable escrito para personas, y advierte que cumplirla no garantiza aparecer. También indica que los cambios pueden tardar desde horas hasta meses en notarse.
+### Ventas netas y promedio
 
-Para saber si tus páginas están indexadas, los buscadores ofrecen herramientas para propietarios; en Google se llama Search Console. Un mapa del sitio, un archivo que lista las direcciones, ayuda en sitios nuevos. Comprueba que ninguna configuración esté pidiendo no indexar.
+La demanda se estima con **ventas netas**, ventas menos devoluciones, por periodo. Un promedio de los últimos seis meses es un punto de partida, pero esconde dos cosas: la **estacionalidad**, meses que venden más, y los **eventos**, una campaña o una compra institucional que no se repetirá. Marca esos meses y calcula el promedio con y sin ellos.
 
-### Qué busca la gente
+Para *Huertos* supongamos ventas netas mensuales de 40, 45, 70, 90, 60 y 55 en los últimos seis meses, con la primavera en el centro. El promedio es 60. Con solo seis datos, la cifra es frágil: dilo.
 
-Piensa en tres clases de búsqueda. Por **nombre**: el título o el autor. Es la que más probablemente puedes atender bien. Por **tema o problema**: «cómo reparar una ventana de madera». Por **recomendación**: «novelas de pueblo con misterio», donde compites con listas y medios.
+### Demanda que no se ve
 
-Averigua las palabras de tu lector: cómo pregunta en la librería, qué escribe en un foro, qué sugiere el propio buscador al teclear. Úsalas donde sean verdad. Repetirlas sin sentido perjudica la lectura y va contra las políticas sobre correo basura de Google.
+Las ventas registran lo que se vendió, no lo que se quiso comprar. Si el libro estuvo agotado tres semanas, ese mes mostrará menos ventas de las que habría habido. Usar ese número para decidir la tirada lleva a repetir el agotamiento. Anota los periodos sin stock y trátalos como datos incompletos. Las consultas de librerías, pedidos pendientes y mensajes de lectores son señales de demanda no atendida, imperfectas pero útiles.
 
-### Títulos, descripciones y encabezados
+Ocurre lo contrario con una compra grande de una sola vez, como la institucional de la clase Ventas institucionales y compras públicas: infla el promedio y no se repetirá el mes que viene. Sácala del promedio habitual y anótala aparte. Si hay indicios de que habrá otra, trátala como un escenario y no como base.
 
-El **título de la página** es el que suele verse en la pestaña y puede usarse como enlace del resultado. Que sea único y claro: título del libro, tipo de obra y autor. La **metadescripción** es un resumen que el buscador puede usar como texto bajo el enlace, o no. Escríbela breve y propia de cada página. Los **encabezados** ordenan el contenido: uno principal con el título del libro y subtítulos que se entiendan solos.
+Cuando tengas un título parecido con más historial, puedes mirar su forma: cuánto cayó tras el lanzamiento y cómo se comporta por temporada. No copies las cifras; usa la forma como hipótesis y corrígela con tus ventas.
 
-La etiqueta de palabras clave que algunos aún rellenan no la usa Google, según su guía.
+### Cobertura y rotación
 
-### Enlazar por dentro
+La **cobertura** es cuánto dura lo disponible al ritmo actual: disponible dividido por venta media. Con 360 ejemplares disponibles, entre oficina y distribuidor, y 60 al mes, hay seis meses. La **rotación** mide cuántas veces se renueva el stock en un periodo: ventas anuales divididas por stock medio. Si vende 720 al año con un stock medio de 450, rota 1,6 veces.
 
-Los enlaces entre tus propias páginas guían a las personas y también a los programas que rastrean. Desde la biografía, enlaza cada libro; desde cada libro, los relacionados, la prensa y la suscripción; desde un artículo, la ficha a la que se refiere. Usa como texto del enlace el nombre de lo que hay al otro lado. Una página a la que no lleva ningún enlace es como un libro en un almacén: existe, pero nadie pasa por delante. Cuando crees una nueva, anota desde qué dos lugares se llegará a ella.
+Ninguna cifra es buena por sí sola. Seis meses de cobertura puede ser mucho para un título estacional que se agota en primavera y poco para un fondo de venta lenta con reimpresión difícil.
 
-No conviertas esto en una maraña. Tres enlaces pertinentes ayudan más que veinte al pie de cada párrafo. Revisa de vez en cuando las direcciones que devuelven error, porque suelen aparecer tras cambiar un título o una plantilla, y decide para cada una si se redirige o se corrige el enlace que la pedía.
+### El plazo de reposición
 
-Las páginas de error también son tuyas. Una que explique que la dirección no existe, ofrezca la lista de libros y un buscador o el contacto evita que la visita termine ahí. Compruébala escribiendo a propósito una dirección falsa: muchas plantillas muestran un mensaje en otro idioma o una página en blanco que nadie había visto nunca.
+El **plazo de reposición** es el tiempo entre decidir y tener el libro disponible donde se vende. Suma actualizar archivos y corregir erratas, cotizar, aprobar, imprimir, transportar, recibir y que el distribuidor registre. La promesa de la imprenta es solo una parte. Mide lo real: la última vez, ¿cuánto tardó de principio a fin?
 
-### Datos estructurados
+Si el papel escasea o la imprenta tiene carga de temporada, el plazo crece. Prevé una banda, por ejemplo entre cinco y siete semanas, y usa la más larga para decidir en épocas de riesgo.
 
-Los **datos estructurados** son una descripción en formato legible por máquinas que dice «esto es un libro, este es su autor, este su ISBN». El vocabulario Schema.org tiene un tipo Book con propiedades como el autor, el ISBN, el formato y la relación entre una obra y sus ediciones. Se suelen incluir en la página en un formato llamado JSON-LD.
+### El punto de reimpresión
 
-Añadirlos puede ayudar a que se entienda la página. No garantiza un aspecto especial en los resultados. La función de acciones de libros de Google, que muestra opciones de compra o préstamo, está limitada a proveedores con un catálogo amplio que se incorporan por un proceso propio; una autora no debe esperar obtenerla por añadir un código. Los datos deben coincidir con lo visible: no declares una valoración que no está ni un premio que no existe. Comprueba el formato con un validador.
+El **punto de reimpresión** o de pedido es el nivel de disponibilidad en el que hay que decidir, porque si esperas más el libro se agotará antes de que llegue la nueva tirada. Se calcula como demanda durante el plazo más un **colchón** o stock de seguridad.
 
-### Rapidez y uso en el teléfono
+Con 60 ejemplares al mes y un plazo de 1,5 meses, la demanda durante el plazo es 90. Si el colchón es de 40, el punto es 130. Cuando lo disponible baje de 130, se activa la decisión. El colchón cubre variaciones de demanda y atrasos: ¿cuánto más venderías en un mes fuerte, o cuánto si la imprenta tarda dos meses? Con 90 en el mes fuerte, el plazo de 1,5 meses exige 135, y el punto sube a unos 175 si mantienes los 40.
 
-Muchas visitas llegan desde el teléfono. Las **métricas web esenciales** que describe Google miden carga, respuesta a la interacción y estabilidad visual; como referencia, considera bueno que el elemento principal aparezca en 2,5 segundos o menos, que la respuesta a una pulsación no pase de 200 milisegundos y que el desplazamiento inesperado de la página se mantenga en 0,1 o menos. En sitios con pocas visitas puede no haber datos reales y habrá que usar pruebas de laboratorio.
+![Secuencia de cinco pasos para decidir una reimpresión: contar existencias, medir ventas, estimar plazo, comparar con el punto de pedido y decidir cantidad](../../../assets/diagramas/clases/40-13-1.svg)
 
-Las causas habituales en un sitio de autor son imágenes enormes, reproductores, tipografías y complementos. Reduce la cubierta al tamaño en que se muestra y quita lo que no sirva.
+La secuencia muestra que el umbral se compara con lo disponible y no con lo que figura en la bodega. Sostiene que la decisión se toma antes de agotar. No sirve sola para estrenos sin historia de ventas, donde el plan se apoya en hipótesis y seguimiento semanal.
 
-### Accesibilidad
+### Cuando el plazo también varía
 
-Contraste suficiente, texto que se amplía, navegación con teclado, encabezados ordenados, texto alternativo, formularios con etiquetas, enlaces descriptivos, subtítulos en video y nada que suene solo. Las pautas WCAG 2.2, recomendación del W3C, ordenan estos criterios. En algunos países y actividades son obligatorias; depende de la norma.
+El colchón protege contra dos incertidumbres a la vez: que se venda más y que la reposición tarde más. Conviene separarlas para saber cuál pesa. Si la demanda es estable pero la imprenta se retrasa a veces, el colchón debe cubrir semanas extra de venta normal. Si la imprenta es puntual pero las ventas saltan, debe cubrir el salto.
 
-Muchas mejoras de accesibilidad ayudan también a los buscadores, porque ambos dependen de texto y estructura.
+Una tabla de dos entradas lo hace visible: demanda normal o alta en las columnas, plazo normal o largo en las filas. Con 60 o 90 ejemplares al mes y 1,5 o 2,25 meses, los cuatro resultados son 90, 135, 135 y 203, redondeando. El punto de reimpresión de 147 cubre los tres primeros y no el peor. Si ese peor caso es plausible en tu temporada, sube el umbral o acuerda con la imprenta un plazo prioritario.
 
-### Privacidad y seguridad
+La tabla también ayuda a conversar con quien imprime. Preguntar cuánto tardaría una entrega parcial urgente, o si puede reservar papel, puede reducir el peor escenario sin aumentar el inventario. Toda respuesta se anota con su fecha, porque las capacidades de un proveedor cambian.
 
-Recoge lo mínimo. Si usas herramientas de medición o contenidos incrustados, pueden colocar identificadores y exigir aviso o consentimiento según la ley. Usa conexión cifrada, actualiza el gestor y sus complementos, activa verificación en dos pasos y haz copias que hayas probado a restaurar.
+### La estacionalidad cambia el umbral
 
-### Mantener
+El punto de reimpresión no es fijo. Antes de la primavera la demanda sube, así que conviene calcularlo con la venta esperada de la temporada. Después baja. Un calendario anual con el umbral de cada mes es más útil que un número único. Sin historial, pregunta a tus librerías y usa las fechas conocidas del tema, marcando que son supuestos.
 
-Un sitio envejece: fechas pasadas, enlaces rotos, «próximamente» de hace dos años. Fija una revisión cada tres o seis meses y después de cada cambio de precio, edición o disponibilidad.
+### Cómo elegir el colchón
 
-### Medir
+El colchón no tiene una fórmula única para una editorial pequeña. Se decide preguntando qué pasa si fallan los supuestos. ¿Cuánto más venderías en un buen mes? ¿Cuánto se atrasa la imprenta en sus peores entregas? ¿Cuánto cuesta quedarse sin libro, en ventas y en relación con las librerías? ¿Cuánto cuesta guardar ese excedente?
 
-Mira búsquedas que muestran tu página y clics, visitas a la página del libro, pulsaciones en las vías de compra y altas. Son pocos números y aproximados. Que alguien pulse en una tienda no significa que comprara.
+Un método práctico: toma la venta del mes más fuerte que hayas visto, multiplícala por el plazo más largo que hayas sufrido y resta la demanda promedio en el plazo habitual. Con 90 de venta fuerte y un plazo largo de 1,75 meses, son 157; menos 90 del caso normal, el colchón sería 67. Comparado con el de 40, protege más y obliga a tener más dinero en papel. Es una decisión, no una verdad, y conviene revisarla tras cada temporada.
 
-### Escribir para quien llega de lejos
+### Cuánto reimprimir
 
-Quien entra en una página de libro suele venir de un enlace y no ha visto el resto del sitio. No sabe si eres la autora, una tienda o un blog. La página debe decirlo sola: «soy quien lo escribió» o «somos la editorial». Evita las referencias que solo entiende un seguidor, como «ya sabéis de lo que hablo».
+Decidido que hay que actuar, la pregunta es la cantidad. La imprenta cobra **costos fijos** de preparación y costos por unidad. Con más ejemplares, el fijo se reparte y el unitario baja; a cambio, aumentan el dinero inmovilizado, el almacenaje y el riesgo de que no se vendan.
 
-Las primeras líneas resuelven tres preguntas: qué es, de qué trata y cómo conseguirlo. Todo lo demás puede venir debajo. No hagas esperar con una animación ni tapes la página con una ventana que pide el correo antes de que se haya leído nada. Además de molestar, los avisos intrusivos son una de las cosas que la guía de Google desaconseja.
+Ejemplo de ejercicio: preparar la máquina cuesta 250.000 y cada ejemplar, 2.500. Imprimir 200 cuesta 750.000, 3.750 por unidad; 500, 1.500.000, 3.000 por unidad; 1.000, 2.750.000, 2.750 por unidad. Pasar de 500 a 1.000 ahorra 250 por ejemplar, 125.000 en los primeros 500, pero exige 1.250.000 más y meses de almacenaje.
 
-Si el libro es para un problema concreto, di a quién no sirve. «Trata ventanas de madera; no cubre carpintería de aluminio» evita una compra equivocada y suele aumentar la confianza de quien sí lo necesita. En narrativa, los avisos sobre temas sensibles, discretos y sin revelar la trama, cumplen una función parecida.
+Existe una fórmula clásica de **lote económico** que busca el equilibrio entre el costo fijo de pedir y el de guardar. La cantidad es la raíz de dos por la demanda anual por el costo de pedido, dividida por el costo de guardar un ejemplar un año. Con 720 de demanda, 250.000 de costo fijo y 720 de almacenaje anual por ejemplar, da unos 707. Es una guía que supone demanda constante y costos estables, cosa que un libro rara vez cumple. Úsala para saber el orden de magnitud y ajusta.
 
-### Una página para la biografía que no sea un currículo
+### Tiradas cortas, bajo demanda o nada
 
-La página «Sobre» recibe visitas de periodistas, programadores de festivales y lectores curiosos. Dales lo que necesitan sin obligarlos a buscar: un párrafo corto y otro largo, una fotografía descargable con crédito, los libros con año, los temas sobre los que puede hablar la persona y cómo contactarla. La fecha de la última actualización ayuda a saber si sigue vigente.
+![Comparación entre tirada grande, tirada corta repetida e impresión bajo demanda según costo unitario, inventario y riesgo](../../../assets/diagramas/clases/40-13-2.svg)
 
-No publiques domicilio, teléfono personal ni datos de familia. Para el contacto, un formulario o una dirección específica del dominio permiten filtrar y cambiar sin perder mensajes. Si usas formulario, prueba cada cierto tiempo que los mensajes llegan; es un fallo que puede pasar meses sin que nadie lo note.
+La comparación recuerda que hay tres caminos además de elegir un número. La conclusión es que el costo unitario más bajo no es el costo total más bajo cuando los ejemplares no se venden. No todos los libros admiten impresión bajo demanda: el color, el formato o la calidad pueden impedirlo. La clase POD versus tirada, de Autopublicación y plataformas online, desarrolla la comparación.
 
-### La editorial pequeña: catálogo
+No reimprimir es también una decisión legítima: si la demanda bajó, si hay una edición nueva en preparación o si los derechos se acaban. Comunícalo a canales y lectores para que no lo sigan pidiendo.
 
-Con varios libros, la dificultad es encontrar. Agrupa por lo que el lector reconoce, como género o tema, además de por colección, cuyo nombre solo conocen los de casa. Cada libro conserva su página aunque esté agotado: indica su estado y, si lo hay, la edición vigente, en lugar de borrarla y dejar enlaces rotos en medios y bibliotecas. Los libros fuera de catálogo pueden seguir siendo buscados durante años.
+### Calcular con varias cantidades
 
-Define una plantilla de página y un documento de datos por libro del que salgan la web, la nota de prensa y los envíos a distribuidores. Así un cambio de precio se hace en un sitio y se copia, no se redacta de nuevo. Asigna a alguien la revisión.
+Antes de decidir, arma una tabla con dos o tres cantidades y compara lo que de verdad cambia. Supón las del ejercicio: 300, 500 y 1.000. Con costo fijo de 250.000 y 2.500 por ejemplar, cuestan 1.000.000, 1.500.000 y 2.750.000, o 3.333, 3.000 y 2.750 por unidad. Con 60 ventas al mes, duran cinco, algo más de ocho y casi diecisiete meses, sin contar lo que ya queda.
 
-### Enlaces que otros ponen hacia ti
+Ahora suma el almacenaje, por ejemplo 720 al año por ejemplar en promedio. El stock medio de una tirada es, aproximadamente, la mitad: 150, 250 y 500. El costo anual de guardar sería 108.000, 180.000 y 360.000. La tirada de 1.000 ahorra en el unitario y paga más en espacio y en dinero quieto. Y si la demanda cae a 30 al mes, tardará casi tres años en venderse.
 
-Los buscadores usan los enlaces para descubrir páginas y como una señal entre otras. Los que valen llegan porque hay algo que enlazar: un medio que reseña, una biblioteca que anuncia un acto, una asociación que recoge tu guía, un fragmento útil. Puedes facilitarlo dando en el dossier la dirección exacta de la página y pidiendo, con naturalidad, que la usen.
+Una regla prudente para un título incierto es preferir la cantidad que cubra hasta la próxima decisión con holgura, no la que cubra todo lo que sueñas vender.
 
-No compres enlaces ni participes en intercambios masivos para engañar al buscador; sus políticas lo consideran manipulación y el riesgo es que la página pierda visibilidad. Tampoco llenes comentarios ajenos con tu dirección.
+### Antes de reimprimir: qué revisar
 
-### Cuando el título se confunde con otra cosa
+Revisa los **derechos**: que sigan vigentes y que la autora no tenga condiciones sobre reimpresiones. Reúne las **erratas** y actualiza la página de créditos, el precio y los datos. Decide si es la misma edición o una nueva; una nueva con cambios sustantivos necesita otro identificador. Confirma papel y acabado, pide prueba si cambió la imprenta y anota la nueva tirada en el registro.
 
-Algunos títulos son palabras comunes o coinciden con una canción o un lugar. Buscarlos devuelve cualquier cosa. No puedes cambiar un libro ya publicado, pero sí acompañar el título, en la página y en sus enlaces, con el tipo de obra y el autor. Lo mismo ocurre con nombres de autor muy frecuentes: una firma constante, con la inicial o el segundo apellido, y la misma biografía en los distintos sitios ayudan a distinguir.
+![Cuatro cuadrantes que cruzan demanda estable o incierta con plazo de reposición corto o largo](../../../assets/diagramas/clases/40-13-3.svg)
 
-Es un motivo más para buscar el título antes de fijarlo, como viste en Título, subtítulo y portada como marketing.
+El cuadro ordena cuánto cuidado exige un título según dos fuentes de riesgo. Sostiene que la regla de reposición debe adaptarse al título y no ser única para el catálogo. No asigna cantidades: esas se calculan con los datos.
 
-### Varias lenguas y varios países
+### El calendario de la reimpresión
 
-Si el libro se vende en más de un país, di dónde y en qué moneda, o deja la moneda a la tienda. Si traduces la página, haz una dirección por lengua y enlázalas; no mezcles idiomas en el mismo texto ni redirijas a la fuerza según la ubicación, porque la persona puede querer otra. Una traducción automática sin revisar puede convertir la sinopsis en algo absurdo.
+Escribe las fechas de una reimpresión como se escribe las de un lanzamiento. Semana uno: confirmar el disponible con un conteo, reunir erratas y revisar derechos. Semana dos: actualizar archivos, página de créditos y precio; pedir cotización. Semana tres: aprobar presupuesto y prueba si corresponde; pagar el anticipo. Semanas cuatro a seis: fabricación. Semana siete: transporte, recepción, conteo y alta en el distribuidor. Cada línea lleva un responsable.
 
-Los husos horarios y los formatos de fecha también confunden. Escribe el mes con letras y añade la zona en los actos en línea.
+El calendario revela dependencias que la promesa de la imprenta oculta. Si la autora debe aprobar correcciones y está de viaje, el plazo empieza cuando responde. Si el distribuidor tarda en registrar ingresos, hay una semana más antes de que las librerías puedan pedir. Compara al final las fechas reales con las previstas y usa las reales la próxima vez.
 
-### Comprobar con una persona, no solo con herramientas
+Comunica durante el proceso. Si habrá un periodo sin libro, avisa a las librerías con la fecha estimada, ofrece reservar pedidos y no prometas lo que dependa de un tercero. Un librero que sabe que en tres semanas habrá ejemplares puede esperar; uno que descubre el vacío al pedir, no.
 
-Los validadores dicen si el código está bien escrito y las pruebas de rendimiento dan números. Ninguno dice si alguien entiende la página. Pide a una persona que no la conozca que haga una tarea en voz alta: «averigua de qué trata este libro y consíguelo en papel». Cronometra sin ayudar. Observa dónde duda, qué pulsa creyendo que es otra cosa y qué pregunta. Con tres personas suelen aparecer los tropiezos más gruesos, aunque no es una medida estadística.
+### Conteo y conciliación
 
-Repite la tarea en un teléfono modesto y con una conexión lenta si puedes, y pide a alguien que use lector de pantalla o ampliación que la intente. Lo que para ti es evidente, porque construiste la página, puede no serlo: un botón que dice «Aquí», un precio al final, una tienda que no envía a su país. Cada observación se convierte en un cambio pequeño y verificable.
+El registro se desvía de la realidad: un ejemplar regalado sin anotar, una devolución sin revisar, un envío duplicado. Haz un **inventario físico** periódico, al menos una o dos veces al año, y conteos parciales de los títulos que más se mueven. Ante una diferencia, anota cantidad, causa probable y acción. No la borres ajustando el número sin explicación.
 
-Deja constancia en tu lista de verificación de quién probó, cuándo y qué se corrigió. La próxima vez que modifiques la plantilla, esas tareas son tu prueba de que nada se rompió.
+Compara también con el reporte del distribuidor. Si ellos dicen 80 y tú 100, averigua antes de pedir más.
 
-### Preguntas frecuentes sobre el sitio
+### Cómo justificar la decisión ante otra persona
 
-**¿Necesito sitio si ya tengo una página en una tienda?** No es obligatorio. Aporta control sobre los datos, varias vías de acceso y un destino estable. Si no vas a mantenerlo, una sola página sencilla es mejor que un sitio grande abandonado.
+La tabla termina en una decisión que alguien debe aprobar: la socia, quien administra el dinero o tú mismo dentro de unos meses. Una buena justificación cabe en pocas líneas y contiene cinco datos. Cuánto hay disponible y a qué fecha. Cuánto se vende y con qué periodo se calculó. Cuánto tarda reponer y de dónde sale ese plazo. Qué cantidad se propone, cuánto cuesta y en cuánto tiempo se espera vender. Y qué pasaría si la venta fuera la mitad o el doble.
 
-**¿Debo tener un blog?** Solo si tienes algo que contar y tiempo. Un blog con dos entradas de hace tres años no ayuda.
+Para *Huertos*, la nota podría decir: «Disponibles 280 al cierre de mayo; venta media de 68 en tres meses; plazo de seis a siete semanas según la última tirada. No se pide hoy. Se pedirá cotización de 500 si a fines de julio quedan menos de 200. Con venta a la mitad, lo actual alcanza hasta después de la primavera; con el doble, no llega a la temporada y habría que adelantar la decisión a junio». Esa última frase obliga a mirar los escenarios antes de que ocurran y da una señal clara para actuar.
 
-**¿Publico el primer capítulo?** Si el contrato lo permite y sirve para decidir. Elige un formato legible, sin obligar a descargar un programa.
+### Más de un título
 
-**¿Cuánto tarda en aparecer?** No hay plazo asegurado. Puede ser rápido o tardar semanas. Comprueba con la herramienta del buscador y, mientras, envía a la gente el enlace directo.
+Con un catálogo, la atención no alcanza para todos por igual. Una clasificación simple ayuda: los pocos títulos que concentran la mayor parte de las ventas se revisan cada semana o quincena; los intermedios, cada mes; y los de venta lenta, cada trimestre. La idea, conocida como análisis ABC, reparte la vigilancia según importancia, sin descuidar títulos que, aunque vendan poco, son clave por razones de catálogo o de compromiso.
 
-### El camino de quien busca
+La clasificación se hace con un criterio claro, por ejemplo ventas netas o margen de los últimos doce meses, y se revisa porque los libros cambian de grupo. Un título que sube por una mención pública puede pasar en una semana de la revisión trimestral a la semanal. Define quién mira y qué señal obliga a actuar, para que no dependa de que alguien se acuerde.
 
-Antes de ajustar nada conviene mirar el recorrido completo, porque cada paso puede perder a la persona.
+### Errores de registro que se repiten
 
-![Secuencia de cinco momentos desde que alguien busca hasta que consigue el libro, con un punto de abandono posible en cada uno](../../../assets/diagramas/clases/40-13-2.svg)
+Algunos fallos aparecen en casi cualquier editorial pequeña y conviene prevenirlos con reglas concretas. El ejemplar que sale «un momento» para mostrar y no vuelve: regla, toda salida se anota, aunque sea temporal, con nombre y fecha de retorno. La venta en efectivo en un evento que se anota en un papel suelto: regla, se traspasa a la tabla el mismo día. La caja abierta de la que todos sacan: regla, una sola caja abierta por título y se cuenta al cerrarla. El envío que se prepara y se cancela: regla, el estado del pedido se actualiza antes de guardar el libro.
 
-El flujo muestra que aparecer es solo el segundo momento. Una página puede ocupar un buen lugar y fallar porque el resultado no dice de qué trata, porque tarda en abrirse o porque no hay forma de conseguir el libro. Cada fallo se arregla en un sitio distinto, así que antes de «mejorar el SEO» hay que saber en qué paso se corta. El esquema simplifica: muchas personas van y vuelven, preguntan a alguien, comparan y compran días después en una librería sin dejar rastro que puedas ver.
+Ninguna de estas reglas exige programas especiales. Exige que quien mueve un libro lo diga, y que haya un lugar único donde decirlo. Si varias personas usan la misma hoja, acuerden quién la modifica o usen un formulario que añada filas sin borrar las anteriores, porque una celda sobrescrita no deja rastro. Guarda una copia mensual: cuando algo no cuadre, poder comparar con el mes anterior ahorra horas de memoria y discusiones.
 
-Para diagnosticar, recorre los cinco momentos tú mismo desde un teléfono y sin haber iniciado sesión. Busca el título y el nombre del autor, lee los resultados como si no los conocieras, abre tu página, intenta informarte y llega hasta el pedido sin pagarlo. Anota cada duda. Ese ejercicio de diez minutos suele encontrar problemas que ningún informe señala, como un enlace que lleva a la edición equivocada.
+### Cuando sobra
 
-### Imágenes que pesan y que hablan
+Las señales de sobrante son cobertura de más de un año, ventas en caída y espacio lleno. Las opciones son promocionar, mover ejemplares a canales donde rotan, ofrecer paquetes, vender con descuento si la ley lo permite, donar, saldar o reciclar. Antes de destruir, revisa contratos y considera el impacto. La decisión se anota para que la siguiente tirada sea más prudente.
 
-La cubierta suele ser el archivo más pesado de una página de libro. El original para imprenta no sirve para la web. Guarda una versión del ancho en que se mostrará, con algo de margen para pantallas densas, en un formato comprimido actual, y declara sus dimensiones para que el texto no salte cuando cargue. Nombra el archivo con palabras, como el título y «cubierta», en lugar de un código.
+### Cuando los números contradicen la intuición
 
-El texto alternativo describe lo que la imagen aporta. Para una cubierta: qué libro es y, si es relevante, qué se ve. No empieces por «imagen de» ni lo llenes de palabras de búsqueda. Las imágenes puramente decorativas llevan la alternativa vacía, para que un lector de pantalla las salte. Las fotografías de la autora o de actos requieren permiso y crédito, igual que en el dossier.
+A veces quien conoce el libro cree que se venderá mucho y la tabla dice que no. Ninguna de las dos cosas es infalible. La intuición puede saber de una aparición en un medio que todavía no aparece en las ventas; la tabla puede recordar tres meses flojos que la intuición ya olvidó. La salida no es elegir una, sino escribir la razón de cada una y decidir un tamaño de apuesta acorde.
 
-No pongas la sinopsis, las opiniones ni los precios dentro de imágenes. Se ven bonitas en el diseño y desaparecen para quien no las ve y para quien necesita copiar un dato.
-
-### Vender desde el propio sitio
-
-Añadir un botón de compra directa parece sencillo y abre responsabilidades. Hay que cobrar con un proveedor seguro, emitir los comprobantes e impuestos que correspondan, decidir coste y zonas de envío, empaquetar, atender devoluciones conforme a los derechos del consumidor y guardar datos de compradores. Calcula el margen con todo ello y las horas. Para pocos pedidos, a veces es mejor enviar a una librería que ya sabe hacerlo.
-
-Si vendes, muestra antes del pago el precio total, el plazo real y la identidad de quien vende. Ofrece también otras vías: no todos quieren dar su dirección a un sitio pequeño. Las normas de comercio electrónico y de precio del libro varían; consúltalas. No es asesoría legal.
-
-Para el libro electrónico y el audio, revisa además qué permite tu contrato y el de la plataforma: una exclusividad firmada puede impedir venderlo por tu cuenta durante un tiempo.
-
-### El mantenimiento tiene calendario
-
-Haz una tabla corta: cada mes, probar formularios y enlaces de compra; cada trimestre, revisar precios, disponibilidad y fechas; cada año, el vencimiento del dominio, los textos legales, las biografías y las copias de seguridad, restaurando una para comprobar que sirve. Asigna responsable. Las actualizaciones de seguridad no esperan al calendario.
-
-Cuando el sitio pase a otra persona, entrega una hoja con dónde está registrado el dominio, dónde el alojamiento, cómo se accede y quién paga, guardada de forma segura. Muchos sitios de autores se pierden porque solo una persona sabía esto.
-
-### Leer un resultado antes de escribirlo
-
-Un resultado de búsqueda es un texto de venta diminuto: una línea de título, una dirección y dos o tres líneas. Antes de escribir los tuyos, busca un libro comparable y mira qué muestran los distintos sitios. La tienda enseña precio y valoraciones; la editorial, a veces una frase de catálogo; el autor, con frecuencia, solo «Inicio». Pregúntate cuál pulsarías y por qué.
-
-Tu página no tiene que competir con la tienda en lo que la tienda hace. Puede ofrecer lo que ella no: una muestra con contexto, respuestas sobre la obra, la vía de la librería y la biblioteca, material para clubes. Dilo en el título o en la descripción cuando sea cierto: «novela, primer capítulo y guía para clubes». El buscador puede elegir otro texto de la página para mostrar, de modo que conviene que los primeros párrafos también se entiendan solos.
-
-No prometas en el resultado lo que la página no tiene. Quien pulsa esperando una descarga gratuita y encuentra un botón de compra se va, y con razón.
-
-### Contenido que mantiene vivo el sitio
-
-Más allá de las fichas, hay contenidos que responden preguntas reales y siguen sirviendo años: una guía de conversación para clubes, una cronología de la época de la novela, las correcciones de un manual, una lista de lecturas relacionadas, los materiales para docentes. Cada uno es una razón para volver y para que otros enlacen. Las páginas de erratas, en particular, son un servicio que pocos ofrecen y que transmite cuidado: di qué edición las tiene, cuál las corrige y cómo avisar de una nueva.
-
-Antes de crear un contenido, calcula quién lo mantendrá. Un calendario de actos sin actos desde hace un año comunica abandono. Es preferible no tenerlo o sustituirlo por una frase que remita al boletín. Lo que se publique con fecha debe seguir siendo comprensible cuando esa fecha quede atrás.
-
-### Retirar con orden
-
-Los libros salen de catálogo, los derechos revierten, una autora cambia de editorial. No borres la página sin más: indica la situación, dónde conseguir la obra si aún es posible y enlaza la edición nueva cuando exista. Retira textos, imágenes o fragmentos cuyo permiso haya terminado, y comprueba los contratos para saber qué puedes seguir mostrando. Si cierras el sitio entero, avisa con antelación, entrega o elimina los datos personales según corresponda y redirige el dominio durante un tiempo razonable, para que los libros que llevan la dirección impresa no apunten a un espacio que otra persona pueda ocupar.
+Si la apuesta optimista se basa en una campaña concreta, pide una tirada que la cubra y prevé qué harás si no llega. Si se basa en una sensación, imprime lo que sostienen los datos y revisa pronto. Después compara lo que ocurrió con lo que cada uno dijo, sin reproches, para ajustar la próxima vez. Ese registro es la mejor manera de que el juicio de la editorial mejore con los años.
 
 ## Ejemplo guiado
 
-El caso y los textos son ficticios; las direcciones usan un dominio de ejemplo.
+### Caso 1: la tabla de control de Huertos
 
-### Antes
+Ficticio.
 
-Título de la pestaña: «Inicio». Página de la novela: una imagen. Menú poético. Música automática. Sin ISBN ni enlaces de compra.
+| Mes | Stock inicial | Entradas | Salidas netas | Stock final |
+| --- | --- | --- | --- | --- |
+| Marzo | 660 | 0 | 90 | 570 |
+| Abril | 570 | 0 | 60 | 510 |
+| Mayo | 510 | 10 | 55 | 465 |
 
-### Paso 1: estructura
+Las 10 entradas de mayo son devoluciones revisadas y vendibles.
 
-Inicio, Libros, Sobre Mariela, Prensa y contacto, Boletín. Se elimina la música.
+**Lectura.** De los 465, hay 50 reservados para una compra, 120 en consignación y 15 dañados: disponibles, 280.
 
-### Paso 2: la página del libro
+**Cálculo.** Venta media de los últimos tres meses: 68. Plazo, 1,5 meses; demanda en plazo, 102. Colchón, 45. Punto de reimpresión, 147. Cobertura, 280 entre 68, unos 4,1 meses.
 
-Dirección: `https://example.com/libros/la-sal-del-regreso`.
+**Decisión.** No hay que pedir hoy. Se programa revisión en un mes, con una alerta: en septiembre empieza la temporada y se espera mayor venta. Si a fines de julio lo disponible baja de 200, se pide cotización de 500.
 
-Título de página: «La sal del regreso, novela de Mariela Santos».
+### Caso 2: la cotización
 
-Descripción: «Una mujer vuelve al pueblo salinero para vender la casa de su madre y encuentra cuentas que nadie quiere revisar. Novela, 2025. Dónde conseguirla».
+Muestra ficticia del mensaje a la imprenta:
 
-Encabezado principal: el título. Debajo, el gancho, tres vías (librería asociada, tienda, biblioteca), la sinopsis de cien palabras, una ficha técnica en tabla, un fragmento, dos opiniones con permiso y fuente y el formulario.
+> «Necesitamos cotizar una reimpresión de *Huertos en poco espacio*, mismas especificaciones que la primera tirada, en 300 y en 500 ejemplares, con plazo de entrega en nuestra oficina y en la bodega del distribuidor. Enviaremos archivos corregidos antes del viernes. Indiquen vigencia del precio».
 
-Texto alternativo de la cubierta: «Cubierta de La sal del regreso: salinas al atardecer y una casa al fondo».
+La solicitud pide dos cantidades para comparar y fija plazo y vigencia, que son los datos que la decisión necesita.
 
-### Paso 3: datos estructurados
+### Caso 3: la diferencia de 23 ejemplares
 
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Book",
-  "name": "La sal del regreso",
-  "author": {"@type": "Person", "name": "Mariela Santos"},
-  "inLanguage": "es",
-  "workExample": {
-    "@type": "Book",
-    "bookFormat": "https://schema.org/Paperback",
-    "isbn": "978-0-000-00000-0"
-  }
-}
-```
+Ficticio. El conteo de junio encuentra 257 disponibles cuando el registro dice 280.
 
-El ISBN es un marcador de ejemplo: en una página real va el asignado a esa edición.
+**Paso 1, no ajustar todavía.** Se vuelve a contar, incluidas cajas abiertas y muestras.
 
-### Paso 4: verificación
+**Paso 2, buscar salidas sin registrar.** Se revisan pedidos, el cuaderno de la feria y los mensajes. Aparecen 12 ejemplares llevados a un taller y vendidos sin anotar en la tabla, con su dinero recibido.
 
-Se prueba en un teléfono, se navega solo con teclado, se valida el código, se revisan los enlaces y se pide a una persona que consiga el libro desde la página sin ayuda. Encuentra que la librería asociada exige escribir el título otra vez; se cambia al enlace directo a la ficha.
+**Paso 3, buscar devoluciones y daños.** Tres ejemplares rayados estaban en la caja de no vendibles sin baja. Cinco se entregaron a prensa y a la autora sin registrar.
 
-### Paso 5: lo que se puede afirmar
+**Paso 4, cierre.** Quedan tres sin explicación. Se registran como diferencia, con fecha, y se cambia la práctica: toda salida se anota en el momento, con una casilla de motivo.
 
-A las seis semanas la herramienta del buscador muestra que la página está indexada y aparece cuando se busca el título. No hay forma de saber cuánto durará ni de atribuir ventas; Mariela anota los clics hacia cada vía.
+El ajuste es: menos 12 de venta, menos 3 de baja, menos 5 de cortesía y menos 3 de diferencia, 23 en total. El saldo correcto es 257, y el punto de reimpresión se recalcula con él. La diferencia sin explicar es pequeña, pero muestra dónde se pierde el control.
 
-### Segundo caso breve: un libro práctico que se busca por el problema
-
-El caso es ficticio. Norberto Lagos publica una guía para conservar herramientas de madera. Su página repite el título, que es metafórico, y nadie llega salvo quien ya lo conoce. En la librería y en un foro de oficios las preguntas son otras: cómo quitar moho de un mango, qué aceite usar, cómo guardar en un sitio húmedo.
-
-No llena la página de esas frases. Escribe tres artículos breves y completos, cada uno resolviendo de verdad una de las preguntas con un extracto de su método, sus límites y cuándo conviene consultar a un profesional, y al final una mención al libro. La página del libro incorpora un índice visible con las mismas palabras que usa la gente. Cada artículo se sostiene solo aunque nadie compre.
-
-A los cuatro meses la herramienta del buscador muestra visitas a uno de los artículos por una de esas preguntas; los otros dos casi no reciben. Norberto no puede saber por qué con certeza. Decide revisar los títulos de los dos, comprobar que responden en el primer párrafo y esperar otro periodo. Lo que no hace es publicar veinte textos de relleno para ocupar más búsquedas: no ayudarían a nadie y él tendría que mantenerlos.
+La lectura del conteo también debe compartirse con quien mueve los libros, no solo con quien lleva la contabilidad. Explicar qué se encontró y qué cambia en la rutina evita que la corrección quede como reproche y que el mismo descuido vuelva en el siguiente evento.
 
 ## Práctica
 
-**Materiales:** textos y datos de un libro, cubierta, un editor de texto o constructor en modo borrador, un teléfono y una persona que pruebe. **Tiempo orientativo:** cuatro horas.
+### Taller: tabla de control con punto de reimpresión
 
-1. **Mapa (30 minutos).** Páginas y direcciones.
-2. **Búsquedas (30 minutos).** Diez frases de tu lector, clasificadas.
-3. **Página (90 minutos).** Contenido completo.
-4. **Metadatos (30 minutos).** Título, descripción, encabezados y datos estructurados.
-5. **Comprobación (60 minutos).** Teléfono, teclado, contraste, enlaces, validador y prueba con una persona.
+**Materiales.** Ventas mensuales de un título, reales o las de la clase; hoja de cálculo; cotización de imprenta o supuestos.
 
-**Entregables:** `pagina-libro.md` o maqueta, `datos-estructurados.json` y `verificacion-seo.csv`.
+**Tiempo.** Unos 100 minutos.
 
-Cuando cierres la primera versión, guarda una captura de cada página tal como se ve en el teléfono, con su fecha. Te servirá para comprobar después qué cambió, para mostrar a quien herede el sitio cómo debía verse y para detectar que una actualización del sistema movió un botón o escondió la forma de conseguir el libro sin que nadie lo notara. Es una costumbre de dos minutos que evita discusiones de memoria.
+1. **Columnas (15 min).** Mes, stock inicial, entradas, salidas, stock final, reservas, consignación, dañados, disponible.
+2. **Fórmulas (20 min).** Que el stock final se calcule solo.
+3. **Demanda (15 min).** Promedio con y sin eventos.
+4. **Umbral (20 min).** Plazo, colchón y punto, justificados.
+5. **Cantidad (20 min).** Dos o tres opciones con costo total y unitario.
+6. **Calendario (10 min).** Revisiones y alertas de temporada.
 
-Junto a las capturas anota qué versión de los textos y qué datos estructurados tenía la página ese día. Si más adelante algo deja de aparecer como esperabas, podrás comparar en lugar de reconstruir de memoria qué había antes.
+**Entregables.** `control-stock.csv` y `justificacion-stock.md`.
+
+### Comprobación
+
+Cambia las ventas de un mes y verifica que el punto, la cobertura y la alerta se actualizan.
 
 ## Ejercicios
 
-**1. Menú.** Renombra «Mi rincón», «Huellas» y «Universo».
-*Criterio:* nombres que anticipan el contenido.
+### 1. Disponible
 
-**2. Título de página.** Escribe tres para libros distintos.
-*Criterio:* únicos, con tipo de obra y autor.
+Físicos 420, reservados 60, consignación 90 incluidos en los físicos, dañados 8.
 
-**3. Orden.** Ordena los bloques de una página de libro práctico y justifica.
-*Criterio:* lo necesario para decidir aparece primero.
+**Criterio de aceptación:** cálculo. **Solución:** 262 si la consignación está dentro de los 420.
 
-**4. Datos.** Alguien añade al código una valoración de cinco estrellas sin reseñas. Explica.
-*Criterio:* debe coincidir con lo visible y ser real. *Pista:* además de engañar, puede sancionarse por el buscador.
+### 2. Punto de pedido
 
-**5. Rapidez.** Una página tarda nueve segundos. Lista tres causas y pruebas.
-*Criterio:* causas comprobables y orden de actuación.
+Ventas 45 al mes, plazo 2 meses, colchón 30.
 
-**6. Promesa.** Un proveedor ofrece «primer puesto en una semana». Responde.
-*Criterio:* explicas por qué no puede garantizarse y qué preguntarías.
+**Criterio:** fórmula. **Solución:** 120.
+
+### 3. Costo unitario
+
+Fijo 200.000, variable 2.800, tiradas de 250 y 1.000.
+
+**Criterio:** dos cifras. **Solución:** 3.600 y 3.000.
+
+### 4. Cobertura estacional
+
+Con 300 disponibles y un invierno de 20 al mes frente a una primavera de 100, ¿qué dirías?
+
+**Criterio:** no promediar sin más. **Solución comentada:** en invierno son 15 meses y en primavera 3; hay que usar la venta del periodo que viene.
+
+### 5. No reimprimir
+
+Redacta el aviso a librerías de que no habrá reimpresión hasta la nueva edición.
+
+**Criterio:** fecha y alternativa. **Pista:** no prometas fecha que no tienes.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| No aparece ni por el título | Bloqueo, sitio nuevo o sin texto | Revisa indexación y añade texto |
-| Cubierta sin información | Texto dentro de imagen | Escríbelo |
-| Todas las pestañas dicen «Inicio» | Plantilla sin ajustar | Título propio por página |
-| Enlaces rotos | Sin revisión | Calendario de comprobación |
-| Palabras repetidas sin sentido | Creencia en trucos | Escribe para quien lee |
-| Lenta en el teléfono | Imágenes y complementos | Reduce y quita |
-| Dominio a nombre de otro | Se delegó sin revisar | Titularidad propia |
+| «Teníamos» libros que no están | Stock físico y disponible mezclados | Registrar reservas y consignación |
+| Agotado en temporada | Sin punto de pedido | Calcular con plazo real y colchón |
+| Cajas sin salida | Tirada guiada por el precio unitario | Comparar costo total y riesgo |
+| Registro que no cuadra | Sin conteos | Inventario periódico |
+| Devoluciones infladas | No se revisó el estado | Clasificar al reingresar |
+| Reimpresión con erratas | No se consolidaron correcciones | Lista antes de aprobar |
 
-El más grave es perder el control del dominio o de los accesos. El segundo es mostrar opiniones o datos falsos.
+El error más grave es decidir sobre un número falso: una diferencia no explicada entre registro y bodega convierte cualquier fórmula en adorno. El más costoso en dinero suele ser imprimir de más porque el unitario bajaba, sin preguntar en cuánto tiempo se venderían.
 
 ## Autoevaluación
 
-**1. ¿Qué debe tener la página de un libro?**
+**1. ¿Qué diferencia hay entre físico y disponible?**
 
 <details><summary>Respuesta</summary>
 
-Título, autor, cubierta descrita, sinopsis, datos por formato, vías para conseguirlo, muestra u opiniones verificables y contacto o suscripción.
+El disponible resta lo reservado, comprometido, dañado y lo que no está al alcance para vender.
 
 </details>
 
-**2. ¿Qué diferencia rastreo de indexación?**
+**2. ¿Cómo se calcula la cobertura?**
 
 <details><summary>Respuesta</summary>
 
-Rastrear es visitar; indexar es analizar y guardar para poder mostrar.
+Disponible dividido por la venta media del periodo relevante.
 
 </details>
 
-**3. ¿Garantiza el SEO una posición?**
+**3. ¿Qué dispara el punto de pedido?**
 
 <details><summary>Respuesta</summary>
 
-No. Ayuda a ser entendido y elegido; el orden depende del buscador y de la competencia.
+Que la disponibilidad llegue al nivel que cubre la demanda durante el plazo más un colchón.
 
 </details>
 
-**4. ¿Para qué sirven los datos estructurados?**
+**4. ¿Por qué el costo unitario no basta?**
 
 <details><summary>Respuesta</summary>
 
-Para describir a las máquinas qué es cada elemento. No aseguran un formato especial.
+Porque una tirada grande inmoviliza dinero, cuesta guardar y puede no venderse.
 
 </details>
 
-**5. ¿Qué tres experiencias miden las métricas web esenciales?**
+**5. ¿Qué supone el lote económico?**
 
 <details><summary>Respuesta</summary>
 
-Carga del contenido principal, respuesta a la interacción y estabilidad visual.
+Demanda constante y costos estables; sirve como orientación y no como orden.
 
 </details>
 
-**6. ¿Por qué usar texto y no imágenes de texto?**
+**6. ¿Qué revisas antes de reimprimir?**
 
 <details><summary>Respuesta</summary>
 
-Porque lo leen personas con tecnología de apoyo y buscadores, se amplía y se copia.
+Derechos, erratas, datos y precio, si es la misma edición, y especificaciones.
 
 </details>
 
-**7. ¿Qué haces si cambias una dirección?**
+**7. ¿Cuándo es razonable no reimprimir?**
 
 <details><summary>Respuesta</summary>
 
-Redirigir la antigua a la nueva y actualizar los enlaces internos.
+Si la demanda cayó, viene una edición nueva o terminan los derechos.
 
 </details>
 
@@ -419,62 +387,84 @@ Redirigir la antigua a la nueva y actualizar los enlaces internos.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Dominio | domain name | Dirección registrada de un sitio |
-| Alojamiento | hosting | Servicio que guarda y sirve los archivos |
-| SEO | search engine optimization | Prácticas para que una página sea entendida y elegida en buscadores |
-| Indexación | indexing | Inclusión de una página en el índice del buscador |
-| Metadescripción | meta description | Resumen de página que puede mostrarse en resultados |
-| Datos estructurados | structured data | Descripción legible por máquinas |
-| Redirección | redirect | Envío de una dirección antigua a otra |
+| Existencias | stock | Ejemplares que se tienen para vender. |
+| Disponible | available to sell | Lo que puede venderse de inmediato. |
+| Cobertura | weeks or months of cover | Tiempo que dura el stock al ritmo de venta. |
+| Rotación | stock turnover | Veces que se renueva el stock en un periodo. |
+| Punto de pedido | reorder point | Nivel que activa la decisión de reponer. |
+| Stock de seguridad | safety stock | Colchón ante variaciones y atrasos. |
+| Lote económico | economic order quantity | Cantidad que equilibra costo de pedir y de guardar bajo supuestos. |
+| Inventario físico | physical count | Conteo real de los ejemplares. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es la página de libro publicada o maquetada, con metadatos y lista de verificación.
+El artefacto es `control-stock.csv` con `justificacion-stock.md`: tabla de control de stock de un título con punto de reimpresión y justificación.
 
 Lista de verificación:
 
-- Texto real y completo, coherente con la ficha del libro.
-- Vías de acceso probadas.
-- Título, descripción y encabezados propios.
-- Datos estructurados válidos y coincidentes.
-- Prueba en teléfono y con teclado.
-- Contraste y texto alternativo.
-- Aviso de privacidad y enlaces legales necesarios.
-- Fecha de próxima revisión.
+- La tabla cuadra por periodo con la ecuación de existencias.
+- Se distingue físico, reservado, consignación, dañado y disponible.
+- La demanda usa ventas netas y señala eventos y temporada.
+- El punto de pedido declara plazo y colchón.
+- Se comparan al menos dos cantidades de reimpresión.
+- Hay fechas de revisión y conteo.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Imagen de cubierta sin datos ni vías |
-| Suficiente | Página completa, legible y enlazada |
-| Sólido | Además accesible, rápida, verificada con una persona y mantenida |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Registro | Solo stock final | Movimientos completos | Conciliado con conteo |
+| Umbral | Sin razón | Calculado | Estacional y con escenarios |
+| Decisión | Intuitiva | Justificada | Con alternativas y revisión |
 
 ## Límites
 
-No enseña programación, analítica avanzada ni campañas de enlaces. Los buscadores cambian sus sistemas y requisitos; lo descrito debe verificarse. Los asistentes que responden con texto generado modifican cómo se llega a las páginas y su efecto no está asentado.
+La clase usa métodos sencillos de inventario. No cubre modelos estadísticos de pronóstico ni gestión de grandes catálogos. Los costos, plazos y ventas son inventados. La valoración contable del inventario y su tratamiento tributario tienen reglas propias; consulta a un profesional.
 
-Las obligaciones legales sobre identificación del titular, privacidad, cookies, comercio electrónico y accesibilidad dependen del país; no es asesoría legal. Vender desde el sitio añade impuestos, envíos y devoluciones. Declara el uso de inteligencia artificial y revisa que no invente datos, opiniones ni ISBN.
+En contratos, las reimpresiones y saldos pueden tener cláusulas; no es asesoría legal. En sostenibilidad, imprimir de menos y reponer puede reducir desperdicio, aunque aumente transportes; hay que mirar ambos. Si usas inteligencia artificial para pronosticar, trata el resultado como hipótesis, revisa los datos de entrada y declara su uso.
+
+### ¿Cada cuánto actualizo la tabla?
+
+Las salidas, el mismo día; las ventas de canales, cuando llegue cada reporte; el cálculo de cobertura y punto de pedido, al menos una vez al mes y antes de cada temporada o campaña.
+
+### ¿Con cuánta historia puedo confiar en el promedio?
+
+Depende del título y de la estacionalidad. Pocos meses dan una señal débil; un año permite ver temporadas. Con menos, usa rangos.
+
+### ¿Qué hago con los ejemplares de varias ediciones?
+
+Sepáralos por identificador y marca las cajas con edición y tirada. Mezclar ediciones produce envíos equivocados y reportes que no se pueden conciliar. Decide qué se hace con la anterior antes de que llegue la nueva: venderla primero, saldarla o retirarla, respetando contratos y normas.
+
+### ¿Qué hago si me agoto antes de lo previsto?
+
+Primero, informa: a librerías, distribuidor y lectores, con una fecha estimada solo si la tienes confirmada. Segundo, reúne pedidos pendientes para dimensionar la demanda real, que hasta entonces no podías ver. Tercero, pide a la imprenta una entrega parcial o rápida y compara su costo con las ventas que perderías. Cuarto, mira si hay ejemplares en canales que no rotan y se pueden mover de forma acordada. Al cerrar el episodio, anota qué supuesto falló, el de demanda o el de plazo, y cambia el punto de reimpresión con esa información. Un agotamiento es caro, pero el dato que deja vale si se escribe.
+
+### ¿Puedo dejar la decisión al distribuidor?
+
+Puede aportar datos y alertas, y algunos ofrecen sugerencias de reposición. La decisión y el dinero siguen siendo de la editorial, que además conoce cosas que el distribuidor no ve, como la venta directa, los eventos, los derechos o una edición nueva en camino. Usa su información como una entrada más de tu tabla.
+
+### ¿Debo reimprimir porque una librería pide?
+
+No por un pedido aislado. Mira la demanda total, el disponible y si ese pedido se repetirá. Puede bastar mover ejemplares de otro canal.
 
 ## Fuentes
 
-- Google Search Central, guía básica de SEO, https://developers.google.com/search/docs/fundamentals/seo-starter-guide. Qué respalda: contenido para personas, títulos, descripciones, ausencia de garantías, no uso de la etiqueta de palabras clave y plazos variables. Estado: (oficial, consultada el 2026-12-26).
-- Schema.org, tipo Book, https://schema.org/Book. Qué respalda: las propiedades para describir libros y ediciones. Estado: (oficial, consultada el 2026-12-26).
-- Google Search Central, datos estructurados de libros, https://developers.google.com/search/docs/appearance/structured-data/book. Qué respalda: que las acciones de libros están limitadas a proveedores incorporados. Estado: (oficial, consultada el 2026-12-26).
-- web.dev, métricas web esenciales, https://web.dev/articles/vitals. Qué respalda: las tres métricas y sus umbrales. Estado: (oficial, consultada el 2026-12-26).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: los criterios de accesibilidad citados. Estado: (oficial, consultada el 2026-12-26).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: la gestión de tiradas y reimpresiones como decisión editorial (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: el papel de las reimpresiones y del inventario en la economía de las editoriales (sugerida, no consultada en esta versión).
+- Ford W. Harris, artículo clásico de 1913 sobre la cantidad económica de fabricación. Qué respalda: el origen de la fórmula de lote económico (sugerida, no consultada en esta versión).
+- CERLALC, estudios sobre producción editorial en Iberoamérica. Qué respalda: contexto regional de tiradas (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se une con Metadatos, identificadores y descubribilidad, con Newsletter y marketing de correo y con Medición de campañas.
+Esta clase usa lo visto en Consignación, devolución y descuentos y en Logística y almacenaje, y se relaciona con POD versus tirada. El análisis de demanda se profundiza en el bloque Datos, analítica y economía editorial.
 
-El sitio espera a quien busca. Cuando quieres que alguien que no está buscando vea tu libro, puedes pagar por ello. En Publicidad paga: Amazon Ads, Meta y otras aprenderás a probar con presupuesto pequeño y a leer los resultados sin engañarte.
+El siguiente paso es Datos de ventas: fuentes y uso. Tu tabla de stock depende de ventas netas que alguien informa tarde y en formatos distintos; allí aprenderás a reunirlas y a saber cuánto confiar en ellas.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.12](../../40/12/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.14 →](../../40/14/README.md)**
+**[← Clase 40.12](../../40/12/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.14 →](../../40/14/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

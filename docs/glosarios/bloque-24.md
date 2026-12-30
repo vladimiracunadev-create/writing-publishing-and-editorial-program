@@ -1,243 +1,175 @@
-# 🧱 Glosario del bloque 24: Software y producción editorial
+# 🧱 Glosario del bloque 24: Autopublicación y plataformas online
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**233 términos**. [Ir a la guía del bloque](../../partes/24-software-y-produccion-editorial.md).
+**165 términos**. [Ir a la guía del bloque](../../partes/24-autopublicacion-y-plataformas-online.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Activo digital** | digital asset | Archivo con valor de reutilización, descrito y con derechos conocidos | [24.24](../../classes/24/24/README.md) |
-| **Alcance de licencia** | licence scope | Usos, soportes, territorios y plazos autorizados | [24.24](../../classes/24/24/README.md) |
-| **Ancestro común** | common ancestor | Última versión compartida antes de divergir | [24.26](../../classes/24/26/README.md) |
-| **Anclaje** | anchoring | Punto del documento al que se une una imagen u objeto | [24.04](../../classes/24/04/README.md) |
-| **apertura de capítulo** | chapter opening | Disposición de la primera página de un capítulo | [24.13](../../classes/24/13/README.md) |
-| **Archivador** | binder | Panel con el árbol de carpetas y documentos del proyecto | [24.05](../../classes/24/05/README.md) |
-| **Archivo binario** | binary file | Archivo que no es texto legible y no se compara línea a línea | [24.10](../../classes/24/10/README.md) |
-| **Archivo de ajustes** | defaults file | Descripción en un archivo de las opciones de una conversión | [24.08](../../classes/24/08/README.md) |
-| **Archivo maestro** | master file | Única copia reconocida como texto vigente | [24.15](../../classes/24/15/README.md) · [24.24](../../classes/24/24/README.md) |
-| **Área de preparación** | staging area | Conjunto de cambios elegidos para la próxima confirmación | [24.10](../../classes/24/10/README.md) |
-| **arrastre** | creep | Desplazamiento de las hojas interiores en un cuadernillo | [24.15](../../classes/24/15/README.md) |
-| **Aseguramiento de la calidad** | quality assurance | Actividades para comprobar que un producto cumple lo acordado | [24.27](../../classes/24/27/README.md) |
-| **Automatización** | automation | Ejecución de una tarea por una máquina según reglas explícitas | [24.23](../../classes/24/23/README.md) |
-| **Base bibliográfica** | bibliography database | Archivo con los datos de las obras citables | [24.09](../../classes/24/09/README.md) |
-| **Biblioteca** | library | Carpeta gestionada con los libros, sus datos y una base de datos que los registra | [24.21](../../classes/24/21/README.md) |
-| **Bloque de código** | code block | Fragmento mostrado tal cual, sin interpretar marcas | [24.07](../../classes/24/07/README.md) |
-| **Bloqueo** | writer's block | Dificultad para producir texto cuando hay intención y ocasión | [24.25](../../classes/24/25/README.md) |
-| **Bóveda** | vault | Carpeta de notas y adjuntos sobre la que trabaja Obsidian | [24.06](../../classes/24/06/README.md) |
-| **Cadena de producción** | toolchain | Herramientas y pasos encadenados | [24.29](../../classes/24/29/README.md) |
-| **Camino crítico** | critical path | Cadena de tareas que fija la duración mínima | [24.25](../../classes/24/25/README.md) |
-| **Campo** | Field | El tema y la finalidad de la interacción. | [24.02](../../classes/24/02/README.md) |
-| **capa de ajuste** | adjustment layer | Corrección que se aplica sin alterar la imagen base | [24.17](../../classes/24/17/README.md) |
-| **Capitular** | drop cap | Letra inicial de gran tamaño que abarca varias líneas | [24.13](../../classes/24/13/README.md) |
-| **Cascada** | cascade | Criterios que resuelven conflictos entre reglas | [24.22](../../classes/24/22/README.md) |
-| **Caso de prueba** | test case | Comprobación descrita con pasos y resultado esperado | [24.27](../../classes/24/27/README.md) |
-| **Cifrado** | encryption | Protección que exige una clave para leer | [24.28](../../classes/24/28/README.md) |
-| **Clase** | document class | Definición del diseño de un tipo de documento | [24.09](../../classes/24/09/README.md) |
-| **Codificación** | character encoding | Regla para representar caracteres como bytes | [24.23](../../classes/24/23/README.md) |
-| **código abierto** | open source | Software cuyo código se publica con licencia que permite usarlo y modificarlo | [24.16](../../classes/24/16/README.md) |
-| **Coedición** | co-edition | Publicación compartida por dos o más editoriales | [24.03](../../classes/24/03/README.md) |
-| **Comentario** | comment | Nota anclada a un tramo que no forma parte del texto | [24.26](../../classes/24/26/README.md) |
-| **Comentario anclado** | Anchored comment | Nota ligada a un fragmento del texto | [24.03](../../classes/24/03/README.md) |
-| **Comparación de archivos** | diff | Vista de las diferencias entre dos versiones | [24.23](../../classes/24/23/README.md) |
-| **Compilación** | compile | Reunión y formato de los documentos elegidos en un archivo de salida | [24.05](../../classes/24/05/README.md) |
-| **Compilar** | to compile | Convertir la fuente en el documento de salida | [24.09](../../classes/24/09/README.md) |
-| **Complemento** | plugin | Módulo que añade funciones al programa | [24.06](../../classes/24/06/README.md) |
-| **compresión con pérdida** | lossy compression | Reducción de tamaño que descarta información | [24.17](../../classes/24/17/README.md) |
-| **Comprobación previa** | preflight | Análisis del archivo contra reglas antes de producir | [24.14](../../classes/24/14/README.md) |
-| **Condición de salida** | exit criterion | Lo que debe cumplirse para pasar de etapa | [24.25](../../classes/24/25/README.md) |
-| **Confirmación** | commit | Estado registrado con un mensaje | [24.10](../../classes/24/10/README.md) |
-| **Conflicto** | conflict | Oposición entre lo que alguien quiere o cuida y algo que lo impide | [24.10](../../classes/24/10/README.md) · [24.26](../../classes/24/26/README.md) |
-| **contorno** | stroke | Línea que recorre una forma | [24.18](../../classes/24/18/README.md) |
-| **Control de cambios** | track changes | función que marca y permite aceptar o rechazar cambios | [24.04](../../classes/24/04/README.md) · [24.26](../../classes/24/26/README.md) |
-| **Conversión** | conversion | Transformación de un documento a otro formato. | [24.21](../../classes/24/21/README.md) |
-| **convertir a trazados** | convert to outlines | Transformar letras en formas | [24.18](../../classes/24/18/README.md) |
-| **Copia de seguridad** | backup | duplicado guardado en otro lugar para recuperar tras una pérdida | [24.28](../../classes/24/28/README.md) |
-| **Copia desconectada** | offline copy | Copia no accesible desde el equipo de trabajo | [24.28](../../classes/24/28/README.md) |
-| **Copia externa** | off-site copy | Copia guardada en otro lugar físico | [24.28](../../classes/24/28/README.md) |
-| **Coste total** | Total cost of ownership | Suma de todos los gastos y esfuerzos durante la vida de uso | [24.01](../../classes/24/01/README.md) |
-| **Criterio de aceptación** | acceptance criterion | Condición verificable para dar por cumplida la entrega. | [24.27](../../classes/24/27/README.md) |
-| **curva de Bézier** | Bézier curve | Curva controlada por puntos y manejadores | [24.18](../../classes/24/18/README.md) |
-| **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [24.29](../../classes/24/29/README.md) |
-| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [24.25](../../classes/24/25/README.md) |
-| **Dependencia del proveedor** | Vendor lock-in | Dificultad de abandonar una herramienta o servicio | [24.01](../../classes/24/01/README.md) · [24.11](../../classes/24/11/README.md) |
-| **Depuración de conversión** | debug pipeline | Guardado de las etapas intermedias para localizar un defecto | [24.21](../../classes/24/21/README.md) |
-| **Derivado** | derived word | Palabra formada a partir de otra con prefijos o sufijos. | [24.24](../../classes/24/24/README.md) |
-| **Diferencia** | diff | Comparación entre dos estados de un archivo | [24.10](../../classes/24/10/README.md) |
-| **Diseño de sección** | section layout | Reglas de presentación que se aplican a un tipo al compilar | [24.05](../../classes/24/05/README.md) |
-| **Documento autónomo** | standalone document | Salida con todo lo necesario para abrirse por sí sola | [24.08](../../classes/24/08/README.md) |
-| **Documento de navegación** | navigation document | Archivo del EPUB con el índice que usa la aplicación | [24.20](../../classes/24/20/README.md) |
-| **Documento de paquete** | package document | Declaración de metadatos, recursos y orden | [24.20](../../classes/24/20/README.md) |
-| **Documento de referencia** | reference doc | Archivo cuyos estilos se copian a un DOCX generado | [24.08](../../classes/24/08/README.md) |
-| **Editor en línea** | web-based editor | Aplicación de escritura que funciona en el navegador | [24.11](../../classes/24/11/README.md) |
-| **Ejecución en seco** | dry run | Simulación que muestra los cambios sin aplicarlos | [24.23](../../classes/24/23/README.md) |
-| **Elemento** | element | Unidad de marcado con su etiqueta, atributos y contenido | [24.22](../../classes/24/22/README.md) |
-| **encuadernación a caballete** | saddle stitching | Grapado por el centro de hojas plegadas | [24.15](../../classes/24/15/README.md) |
-| **Enlace interno** | internal link | Vínculo de una nota a otra por su nombre | [24.06](../../classes/24/06/README.md) |
-| **Entorno** | environment | Bloque delimitado por una orden de inicio y otra de fin | [24.09](../../classes/24/09/README.md) |
-| **Entorno de prueba** | test environment | Combinación de aparato, aplicación, versión y ajustes | [24.27](../../classes/24/27/README.md) |
-| **Entregable** | deliverable | Resultado concreto y comprobable | [24.25](../../classes/24/25/README.md) |
-| **EPUB reajustable** | reflowable EPUB | Libro digital cuyo texto se adapta a la pantalla y preferencias | [24.11](../../classes/24/11/README.md) |
-| **Escapar** | escaping | Indicar que un signo debe tomarse literalmente | [24.07](../../classes/24/07/README.md) |
-| **Escritor** | writer | Parte que produce el formato de salida | [24.08](../../classes/24/08/README.md) |
-| **Especificación** | specification | Descripción comprobable de una característica del producto. | [24.29](../../classes/24/29/README.md) |
-| **Especificidad** | specificity | Grado de precisión de un selector | [24.22](../../classes/24/22/README.md) |
-| **Esquema** | Outline | Argumento ordenado en frases completas antes de redactar | [24.05](../../classes/24/05/README.md) |
-| **Estado** | state | Memoria del relato: marcas, números y objetos | [24.25](../../classes/24/25/README.md) |
-| **Estilo de carácter** | character style | Atributos con nombre aplicados a una porción de texto | [24.02](../../classes/24/02/README.md) · [24.04](../../classes/24/04/README.md) |
-| **Estilo de página** | page style | En Writer, definición de márgenes, encabezados y orientación de un tipo de página | [24.04](../../classes/24/04/README.md) |
-| **Estilo de párrafo** | paragraph style | Atributos con nombre aplicados a un párrafo | [24.02](../../classes/24/02/README.md) · [24.04](../../classes/24/04/README.md) |
-| **Estrofa** | stanza | Grupo de versos que forma una unidad, separado por un blanco. | [24.16](../../classes/24/16/README.md) |
-| **Etiqueta** | tag | Palabra clave estable para agrupar y recuperar registros. | [24.06](../../classes/24/06/README.md) · [24.10](../../classes/24/10/README.md) |
-| **Exportación** | Export | Generación de una copia en otro formato | [24.03](../../classes/24/03/README.md) |
-| **Expresión regular** | regular expression | Patrón que describe un conjunto de cadenas para buscarlas | [24.20](../../classes/24/20/README.md) · [24.23](../../classes/24/23/README.md) |
-| **Extensión** | extension | Sintaxis añadida a la base por una herramienta o variante | [24.07](../../classes/24/07/README.md) |
-| **falsa familiaridad** | false familiarity | Suponer que algo parecido se comporta igual | [24.15](../../classes/24/15/README.md) |
-| **Filtro** | filter | restricción por país, época, medio o tema | [24.08](../../classes/24/08/README.md) |
-| **Finales** | back matter | Páginas posteriores al cuerpo del libro | [24.11](../../classes/24/11/README.md) |
-| **Flotante** | float | Figura o tabla que el sistema puede desplazar | [24.09](../../classes/24/09/README.md) |
-| **Flujo de trabajo** | workflow | secuencia de etapas y herramientas desde la idea hasta la versión final | [24.01](../../classes/24/01/README.md) |
-| **Folio** | folio, leaf | Hoja con dos caras | [24.13](../../classes/24/13/README.md) |
-| **Formato abierto** | open format | formato de especificación pública que varias herramientas pueden leer | [24.01](../../classes/24/01/README.md) · [24.04](../../classes/24/04/README.md) |
-| **formato de intercambio** | interchange format | Archivo pensado para pasar trabajo entre programas | [24.15](../../classes/24/15/README.md) |
-| **Formato directo** | local formatting | Cambio aplicado a mano, fuera de los estilos | [24.02](../../classes/24/02/README.md) |
-| **Formato reajustable** | reflowable format | Formato cuyo texto se acomoda a la pantalla y a las preferencias de lectura | [24.21](../../classes/24/21/README.md) |
-| **Fuente incrustada** | embedded font | Tipografía incluida dentro del archivo | [24.29](../../classes/24/29/README.md) |
-| **fuente única** | single source | Archivo desde el que se generan todas las versiones | [24.12](../../classes/24/12/README.md) · [24.29](../../classes/24/29/README.md) |
-| **Fusión** | merge | Unión de los cambios de una rama en otra | [24.10](../../classes/24/10/README.md) · [24.26](../../classes/24/26/README.md) |
-| **Gama** | gamut | Conjunto de colores que un sistema puede reproducir | [24.17](../../classes/24/17/README.md) |
-| **Ganancia de punto** | dot gain | Crecimiento del punto de trama al imprimir | [24.17](../../classes/24/17/README.md) |
-| **Gestión de activos digitales** | digital asset management | Sistema para almacenar, describir, buscar y controlar archivos | [24.24](../../classes/24/24/README.md) |
-| **GPL** | GNU General Public License | Licencia libre que exige mantener las libertades al redistribuir | [24.16](../../classes/24/16/README.md) |
-| **Gráfico** | graph view | Representación visual de notas y enlaces | [24.06](../../classes/24/06/README.md) |
-| **gráfico vectorial** | vector graphic | Dibujo descrito mediante formas y trazados matemáticos | [24.18](../../classes/24/18/README.md) |
-| **Guion** | hyphen | Trazo corto que une o divide palabras | [24.08](../../classes/24/08/README.md) |
-| **Hallazgo** | Finding | Afirmación que relaciona datos y lleva prueba, alcance y duda | [24.27](../../classes/24/27/README.md) |
-| **Herencia** | Inheritance | Transmisión de propiedades de un estilo base a otro | [24.02](../../classes/24/02/README.md) · [24.22](../../classes/24/22/README.md) |
-| **herramienta de plataforma** | platform tool | Programa de un distribuidor para preparar libros según sus reglas | [24.19](../../classes/24/19/README.md) |
-| **histograma** | histogram | Gráfico de distribución de luminosidad | [24.17](../../classes/24/17/README.md) |
-| **Historial de versiones** | version history | Conjunto conservado de las etapas de un texto. | [24.03](../../classes/24/03/README.md) |
-| **Hoja de estilo** | style sheet | Registro de decisiones para un texto concreto | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) |
-| **Idempotencia** | idempotence | Propiedad de dar igual resultado al repetir la operación | [24.23](../../classes/24/23/README.md) |
-| **Identificador** | Identifier | Código estable que señala una fila | [24.20](../../classes/24/20/README.md) |
-| **IDML** | InDesign Markup Language | Formato de intercambio entre versiones y programas | [24.14](../../classes/24/14/README.md) |
-| **Importación** | import | Traducción de un archivo externo a la estructura de la aplicación | [24.11](../../classes/24/11/README.md) |
-| **Imposición** | imposition | Disposición de las páginas en el pliego | [24.15](../../classes/24/15/README.md) |
-| **Incrustación de fuentes** | font embedding | Inclusión de las tipografías en el archivo. | [24.16](../../classes/24/16/README.md) |
-| **Incrustar metadatos** | embed metadata | Escribir los datos descriptivos dentro del propio archivo | [24.21](../../classes/24/21/README.md) |
-| **Instantánea** | snapshot | Copia del texto de un documento en un momento dado | [24.05](../../classes/24/05/README.md) |
-| **Integración** | integration | Grado en que el elemento participa en la acción y las relaciones | [24.26](../../classes/24/26/README.md) |
-| **interlínea** | leading | Distancia vertical entre líneas de base | [24.13](../../classes/24/13/README.md) |
-| **KPF** | Kindle Package Format | Formato de paquete asociado a Kindle Create; verificar vigencia | [24.19](../../classes/24/19/README.md) |
-| **Lector** | reader | Parte de Pandoc que interpreta el formato de entrada | [24.08](../../classes/24/08/README.md) |
-| **Lenguaje de marcas** | markup language | Sistema de señales dentro del texto que describen sus partes | [24.07](../../classes/24/07/README.md) |
-| **Línea de órdenes** | command line | Interfaz en la que se escriben instrucciones para el sistema | [24.08](../../classes/24/08/README.md) |
-| **Macro** | macro | Secuencia de acciones guardada dentro de un programa | [24.23](../../classes/24/23/README.md) |
-| **Mancha** | type area | Rectángulo de la página donde se compone el texto principal | [24.13](../../classes/24/13/README.md) · [24.29](../../classes/24/29/README.md) |
-| **Manifiesto** | manifesto | Texto que declara los principios de un movimiento | [24.20](../../classes/24/20/README.md) |
-| **maquetación guiada** | guided formatting | Composición en la que la herramienta calcula la disposición a partir de estructura y tema | [24.12](../../classes/24/12/README.md) |
-| **Marcado semántico** | semantic markup | Etiquetas que describen la función de cada parte del texto. | [24.20](../../classes/24/20/README.md) |
-| **marco de texto** | text frame | Contenedor por el que discurre el texto | [24.14](../../classes/24/14/README.md) |
-| **Margen** | buffer | Parte del plazo reservada para imprevistos | [24.25](../../classes/24/25/README.md) |
-| **Margen interior** | inside margin | Blanco entre la mancha y el lomo | [24.11](../../classes/24/11/README.md) · [24.12](../../classes/24/12/README.md) |
-| **Matriz ponderada** | Weighted decision matrix | Tabla que combina pesos y puntuaciones para comparar opciones | [24.01](../../classes/24/01/README.md) |
-| **Metadato** | metadata | Dato que describe una obra o un producto, como autoría, idioma o formato. | [24.05](../../classes/24/05/README.md) |
-| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [24.07](../../classes/24/07/README.md) · [24.19](../../classes/24/19/README.md) · [24.21](../../classes/24/21/README.md) |
-| **Modo de sugerencias** | suggesting mode | Forma de Google Docs de proponer cambios sin aplicarlos | [24.03](../../classes/24/03/README.md) |
-| **Motor** | engine | Programa que compone las páginas | [24.09](../../classes/24/09/README.md) |
-| **NCX** | Navigation Control file for XML | Índice usado en EPUB 2 | [24.20](../../classes/24/20/README.md) |
-| **nodo** | node, anchor point | Punto que define un trazado | [24.18](../../classes/24/18/README.md) |
-| **Objetivo de punto de recuperación** | recovery point objective | Cuánto trabajo se acepta perder | [24.28](../../classes/24/28/README.md) |
-| **Objetivo de tiempo de recuperación** | recovery time objective | Cuánto se acepta tardar en volver | [24.28](../../classes/24/28/README.md) |
-| **Orden de lectura** | reading order | Secuencia en que se presentan los documentos del libro | [24.20](../../classes/24/20/README.md) |
-| **Página fija** | fixed layout | Formato que conserva la posición de cada elemento en la página | [24.21](../../classes/24/21/README.md) |
-| **Página maestra** | master page | Plantilla con los elementos que se repiten | [24.14](../../classes/24/14/README.md) |
-| **páginas finales** | back matter | Piezas que siguen al texto principal | [24.12](../../classes/24/12/README.md) |
-| **Panel de navegación** | Navigation pane | Vista del mapa de encabezados | [24.02](../../classes/24/02/README.md) |
-| **Paquete** | package | Módulo que añade o modifica funciones | [24.09](../../classes/24/09/README.md) |
-| **Paráfrasis** | paraphrase | Reformulación fiel de una idea ajena con palabras propias | [24.06](../../classes/24/06/README.md) |
-| **PDF de impresión** | print-ready PDF | Archivo de páginas fijas preparado según requisitos de imprenta | [24.11](../../classes/24/11/README.md) |
-| **PDF etiquetado** | tagged PDF | PDF con estructura lógica interna | [24.04](../../classes/24/04/README.md) |
-| **PDF/X** | PDF/X | Subconjunto normalizado de PDF para artes gráficas | [24.14](../../classes/24/14/README.md) |
-| **Perfil de color** | colour profile | Descripción de cómo un dispositivo o condición reproduce el color | [24.16](../../classes/24/16/README.md) · [24.17](../../classes/24/17/README.md) |
-| **Perfil de salida** | output profile | Conjunto de supuestos sobre la pantalla de destino | [24.21](../../classes/24/21/README.md) |
-| **Permiso de acceso** | Access permission | Lo que una persona puede hacer con un documento | [24.03](../../classes/24/03/README.md) · [24.24](../../classes/24/24/README.md) |
-| **píxel** | pixel | Unidad mínima de una imagen rasterizada | [24.17](../../classes/24/17/README.md) |
-| **Plan de salida** | Exit plan | Pasos y respaldos para dejar un proveedor sin perder datos | [24.13](../../classes/24/13/README.md) |
-| **Plantilla** | Template | Documento base con estilos y ajustes reutilizables | [24.02](../../classes/24/02/README.md) · [24.06](../../classes/24/06/README.md) · [24.08](../../classes/24/08/README.md) · [24.23](../../classes/24/23/README.md) |
-| **Plantilla de estilo** | theme | Conjunto predefinido de decisiones de diseño | [24.11](../../classes/24/11/README.md) |
-| **ppi** | pixels per inch | Densidad de píxeles al tamaño mostrado | [24.17](../../classes/24/17/README.md) |
-| **Preámbulo** | preamble | Parte inicial donde se configura el documento | [24.09](../../classes/24/09/README.md) |
-| **Preliminares** | front matter | Páginas previas al texto: portada, créditos, índice | [24.11](../../classes/24/11/README.md) · [24.12](../../classes/24/12/README.md) |
-| **previsualizador** | previewer | Aplicación o función que simula la presentación | [24.19](../../classes/24/19/README.md) |
-| **Procedencia** | provenance | Recorrido de un documento desde su origen hasta quien lo examina. | [24.06](../../classes/24/06/README.md) |
-| **Procesador de Markdown** | Markdown parser | Programa que interpreta las marcas y produce una estructura | [24.07](../../classes/24/07/README.md) |
-| **Propiedad** | property | Dato con nombre guardado al inicio de una nota | [24.06](../../classes/24/06/README.md) |
-| **Protección anticopia** | digital rights management | Medida técnica que restringe dónde y cómo se abre un archivo | [24.21](../../classes/24/21/README.md) |
-| **Proyecto** | project | Carpeta que reúne textos, material y ajustes de un libro en Scrivener | [24.05](../../classes/24/05/README.md) |
-| **Prueba de regresión** | regression test | Repetición de pruebas tras un cambio | [24.27](../../classes/24/27/README.md) |
-| **Prueba física** | proof copy | Ejemplar impreso para revisar antes de publicar. | [24.11](../../classes/24/11/README.md) |
-| **Rama** | Branch | Corriente diferenciada dentro de un conjunto | [24.10](../../classes/24/10/README.md) · [24.26](../../classes/24/26/README.md) |
-| **reajustable** | reflowable | Contenido que se adapta a pantalla y preferencias | [24.19](../../classes/24/19/README.md) |
-| **Referencia cruzada** | cross-reference | Remisión de un lugar del libro a otro | [24.02](../../classes/24/02/README.md) · [24.09](../../classes/24/09/README.md) |
-| **Registro** | register | variedad de lengua ajustada a la situación, aquí en su grado de formalidad | [24.09](../../classes/24/09/README.md) |
-| **registro de problemas** | issue log | Lista de hallazgos con lugar, causa y estado | [24.19](../../classes/24/19/README.md) |
-| **Relleno** | clutter, padding | expresión prescindible sin efecto pertinente en lo que el lector sabe, hace o siente | [24.18](../../classes/24/18/README.md) |
-| **Remoto** | remote | Copia del repositorio en otro lugar con la que se sincroniza | [24.10](../../classes/24/10/README.md) |
-| **Remuestreo** | resampling | Cambio del número de píxeles de una imagen | [24.17](../../classes/24/17/README.md) |
-| **réplica impresa** | print replica | Libro digital que conserva la disposición de la página | [24.19](../../classes/24/19/README.md) |
-| **Repositorio** | repository | Carpeta de proyecto junto con su historia registrada | [24.10](../../classes/24/10/README.md) |
-| **Representación interna** | abstract syntax tree | Árbol de elementos del documento usado entre lectura y escritura | [24.08](../../classes/24/08/README.md) |
-| **Reproducibilidad** | reproducibility | Que otra persona obtenga el mismo resultado | [24.29](../../classes/24/29/README.md) |
-| **Requisito** | Requirement | Condición sin la cual el proyecto no puede entregarse | [24.01](../../classes/24/01/README.md) |
-| **Resolución efectiva** | effective resolution | Píxeles por pulgada al tamaño de impresión | [24.14](../../classes/24/14/README.md) |
-| **Restauración** | restore | Recuperación de datos desde una copia | [24.28](../../classes/24/28/README.md) |
-| **Retención** | Withholding | Parte que el pagador entrega a la administración a cuenta de tu impuesto | [24.28](../../classes/24/28/README.md) |
-| **Retroenlace** | backlink | Referencia a una nota desde otra, vista desde la nota citada | [24.06](../../classes/24/06/README.md) |
-| **Salida** | output | Archivo generado a partir de la fuente | [24.29](../../classes/24/29/README.md) |
-| **Sangrado** | bleed | Zona de imagen que excede el corte para llegar al borde | [24.29](../../classes/24/29/README.md) |
-| **Sangre** | bleed | Zona de imagen que sobrepasa el corte de la página | [24.14](../../classes/24/14/README.md) |
-| **sangría colgante** | hanging indent | La primera línea empieza antes que las siguientes | [24.16](../../classes/24/16/README.md) |
-| **sangría de primera línea** | first-line indent | Espacio al inicio de un párrafo | [24.13](../../classes/24/13/README.md) |
-| **Script** | script | Programa breve que procesa archivos o encadena órdenes | [24.23](../../classes/24/23/README.md) |
-| **Selector** | selector | Parte de una regla CSS que indica a qué se aplica | [24.22](../../classes/24/22/README.md) |
-| **Semántica** | semantics | Significado que la etiqueta atribuye a un fragmento | [24.22](../../classes/24/22/README.md) |
-| **separación de color** | color separation | Descomposición de la imagen en las tintas de impresión | [24.15](../../classes/24/15/README.md) |
-| **Severidad** | severity | Gravedad de las consecuencias de un fallo | [24.27](../../classes/24/27/README.md) |
-| **Sincronización** | sync | replicación automática de cambios entre dispositivos | [24.03](../../classes/24/03/README.md) · [24.28](../../classes/24/28/README.md) |
-| **Sinopsis** | synopsis | Resumen del arco completo, con final, en poco espacio | [24.05](../../classes/24/05/README.md) |
-| **Sistema de gestión editorial** | publishing management system | Sistema que administra datos de títulos, contratos y calendario | [24.24](../../classes/24/24/README.md) |
-| **Sobreimpresión** | overprint | Impresión de una tinta sobre otra sin vaciado | [24.18](../../classes/24/18/README.md) |
-| **Software libre** | free software | Programa cuya licencia permite usarlo, estudiarlo, modificarlo y redistribuirlo | [24.04](../../classes/24/04/README.md) |
-| **Sugerencia** | suggestion | Entrega de datos cuya conexión completa quien lee | [24.26](../../classes/24/26/README.md) |
-| **Suite ofimática** | office suite | Conjunto de programas para texto, cálculo, presentaciones y otras tareas de oficina | [24.04](../../classes/24/04/README.md) |
-| **Sustitución de fuentes** | font substitution | Uso de otra tipografía cuando la pedida no está instalada | [24.04](../../classes/24/04/README.md) |
-| **SVG** | Scalable Vector Graphics | Formato vectorial basado en XML | [24.18](../../classes/24/18/README.md) |
-| **Tabla de contenido** | table of contents | Lista de divisiones en orden de aparición, con su ubicación | [24.19](../../classes/24/19/README.md) |
-| **Tablero de fichas** | corkboard | Vista en que cada documento aparece como tarjeta reordenable | [24.05](../../classes/24/05/README.md) |
-| **Tablero kanban** | kanban board | Vista de columnas por etapa con tarjetas | [24.25](../../classes/24/25/README.md) |
-| **tamaño de corte** | trim size | Dimensión final de la página impresa | [24.12](../../classes/24/12/README.md) |
-| **Tema** | topic | Asunto del que trata un texto, sin indicar para qué. | [24.12](../../classes/24/12/README.md) |
-| **texto alternativo** | alt text | Texto que cumple la función de una imagen para quien no la ve. | [24.07](../../classes/24/07/README.md) · [24.22](../../classes/24/22/README.md) · [24.27](../../classes/24/27/README.md) |
-| **texto desbordado** | overset text | Texto que no cabe en la cadena de marcos | [24.14](../../classes/24/14/README.md) |
-| **Texto plano** | plain text | Archivo que solo contiene caracteres, sin formato oculto | [24.07](../../classes/24/07/README.md) |
-| **texto reajustable** | reflowable text | Texto que se redistribuye según pantalla y preferencias | [24.12](../../classes/24/12/README.md) |
-| **tinta plana** | spot color | Tinta premezclada de color definido | [24.18](../../classes/24/18/README.md) |
-| **Tipo de sección** | section type | Función que se asigna a un documento para decidir cómo se compila | [24.05](../../classes/24/05/README.md) |
-| **Trabajo en curso** | Work in progress | Tareas empezadas y aún no terminadas | [24.25](../../classes/24/25/README.md) |
-| **Traspaso** | handover | Entrega que permite a otra persona continuar sin explicación oral | [24.01](../../classes/24/01/README.md) |
-| **Unidad relativa** | relative unit | Medida que depende de otra, como el tamaño de letra | [24.22](../../classes/24/22/README.md) |
-| **UTF-8** | UTF-8 | Codificación de caracteres que permite representar los de casi todas las lenguas | [24.07](../../classes/24/07/README.md) |
-| **Validación** | validation | Comprobación automática de conformidad con un estándar. | [24.27](../../classes/24/27/README.md) |
-| **Validador** | validator | Programa que comprueba que un archivo cumple las reglas de un formato | [24.20](../../classes/24/20/README.md) |
-| **verificador** | preflight verifier | Herramienta que revisa el documento antes de exportar | [24.16](../../classes/24/16/README.md) |
-| **Versalitas** | small capitals | Mayúsculas de la altura de las minúsculas. | [24.13](../../classes/24/13/README.md) |
-| **Versión limpia** | clean copy | Texto sin marcas ni comentarios pendientes | [24.26](../../classes/24/26/README.md) |
-| **Versión principal** | Source of truth | Copia única de referencia en una etapa | [24.01](../../classes/24/01/README.md) |
-| **Verso** | line of verse | Línea cuya extensión y corte decide quien escribe, no el ancho de la página. | [24.16](../../classes/24/16/README.md) |
-| **Vínculo** | relationship | Lazo de expectativas y trato entre personajes | [24.14](../../classes/24/14/README.md) |
-| **Vista previa** | previewer | Simulación del libro antes de publicarlo. | [24.13](../../classes/24/13/README.md) |
-| **Viuda y huérfana** | widow and orphan | Líneas aisladas de su párrafo por un salto. | [24.12](../../classes/24/12/README.md) |
-| **Vocabulario controlado** | Controlled vocabulary | Lista de valores permitidos y definidos para un campo | [24.24](../../classes/24/24/README.md) |
-| **XHTML** | XHTML | Variante de HTML que sigue las reglas estrictas de XML | [24.22](../../classes/24/22/README.md) |
+| **Agregador** | aggregator | Intermediario que envía archivos digitales a varias tiendas. | [24.12](../../classes/24/12/README.md) · [24.13](../../classes/24/13/README.md) · [24.14](../../classes/24/14/README.md) · [24.21](../../classes/24/21/README.md) |
+| **Algoritmo de recomendación** | Recommendation algorithm | Reglas y modelos que ordenan qué se muestra a cada usuario | [24.23](../../classes/24/23/README.md) |
+| **Análisis de sensibilidad** | sensitivity analysis | Cambiar supuestos o pesos para ver si cambia la conclusión. | [24.01](../../classes/24/01/README.md) · [24.20](../../classes/24/20/README.md) |
+| **Archivo maestro** | master file | Única copia reconocida como texto vigente | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) |
+| **ASIN** | Amazon Standard Identification Number | Código interno del catálogo de Amazon. | [24.06](../../classes/24/06/README.md) |
+| **Auditoría prepublicación** | Pre-publication audit | Comprobación ordenada y con evidencia antes de vender un libro | [24.24](../../classes/24/24/README.md) |
+| **Autopublicación** | self-publishing | publicación donde el autor asume decisiones y costos | [24.01](../../classes/24/01/README.md) |
+| **BISAC** | BISAC Subject Headings | Esquema de materias usado sobre todo en Estados Unidos. | [24.08](../../classes/24/08/README.md) |
+| **Bisagra** | transition | Enlace entre dos partes consecutivas. | [24.05](../../classes/24/05/README.md) |
+| **Bloqueante** | Blocker | Hallazgo que impide publicar | [24.24](../../classes/24/24/README.md) |
+| **Boletín** | newsletter | Envío periódico a personas suscritas | [24.16](../../classes/24/16/README.md) |
+| **Cadencia** | Release schedule | Frecuencia prometida de publicación | [24.16](../../classes/24/16/README.md) |
+| **Cambio unilateral** | Unilateral change | Modificación de condiciones decidida por una sola parte, con aviso | [24.14](../../classes/24/14/README.md) |
+| **canal** | channel | Medio por el que circula el texto, como el papel, el correo o la pantalla. | [24.12](../../classes/24/12/README.md) · [24.14](../../classes/24/14/README.md) · [24.20](../../classes/24/20/README.md) |
+| **Canal directo** | Direct channel | Tienda donde quien publica tiene cuenta propia y cobra de ella | [24.21](../../classes/24/21/README.md) |
+| **Canibalización** | cannibalization | Ventas que una obra quita a otra del mismo autor. | [24.15](../../classes/24/15/README.md) |
+| **Capital inmovilizado** | Tied-up capital | Dinero convertido en existencias aún no vendidas | [24.17](../../classes/24/17/README.md) |
+| **Catálogo** | list, backlist | Conjunto de obras que publica una editorial | [24.11](../../classes/24/11/README.md) |
+| **Categoría** | category | Ubicación temática dentro de una tienda o estándar. | [24.08](../../classes/24/08/README.md) |
+| **Ceja** | square | Parte de la tapa que sobresale respecto del bloque de páginas. | [24.05](../../classes/24/05/README.md) |
+| **Certeza del dato** | Data confidence | Grado en que una cifra o condición está verificada | [24.20](../../classes/24/20/README.md) |
+| **Cobertura** | Reach | Conjunto de canales y países a los que se llega de hecho | [24.14](../../classes/24/14/README.md) |
+| **Colchón** | backlog | Volúmenes preparados antes de su fecha | [24.16](../../classes/24/16/README.md) |
+| **Comisión** | commission | Porcentaje de los ingresos que retiene la agencia | [24.12](../../classes/24/12/README.md) |
+| **Compensación** | compensation | Recuperación en otro lugar de un efecto perdido. | [24.11](../../classes/24/11/README.md) |
+| **Comprobante anual** | Annual tax statement | Documento que resume lo pagado y retenido en un año | [24.22](../../classes/24/22/README.md) |
+| **Conciliación** | Reconciliation | Comprobación de que el registro coincide con el banco | [24.13](../../classes/24/13/README.md) · [24.21](../../classes/24/21/README.md) · [24.22](../../classes/24/22/README.md) |
+| **Congelar la versión** | Version freeze | Fijar los archivos candidatos antes de revisar | [24.24](../../classes/24/24/README.md) |
+| **Consignación** | consignment | Entrega de ejemplares que se pagan solo si se venden. | [24.11](../../classes/24/11/README.md) · [24.17](../../classes/24/17/README.md) |
+| **Contenido asistido por IA** | AI-assisted content | Obra propia en la que una herramienta ayudó a editar o idear. | [24.02](../../classes/24/02/README.md) |
+| **Contenido generado por IA** | AI-generated content | Texto, imagen o traducción creados por una herramienta. | [24.02](../../classes/24/02/README.md) |
+| **Control de calidad** | Quality assurance | Procedimientos para comprobar y sostener la calidad | [24.18](../../classes/24/18/README.md) |
+| **Convenio de doble tributación** | Tax treaty | Acuerdo entre países para repartir la potestad de gravar y evitar la doble carga | [24.22](../../classes/24/22/README.md) |
+| **Conversión** | conversion | Transformación de un documento a otro formato. | [24.12](../../classes/24/12/README.md) |
+| **Coste fijo** | fixed cost | Gasto que no varía con el número de ejemplares | [24.17](../../classes/24/17/README.md) |
+| **Coste variable** | variable cost | Coste que crece con cada ejemplar | [24.17](../../classes/24/17/README.md) |
+| **Costo de impresión** | printing cost | Costo de fabricar cada ejemplar bajo demanda. | [24.09](../../classes/24/09/README.md) |
+| **Costo fijo** | Fixed cost | Gasto que no depende de las unidades vendidas | [24.25](../../classes/24/25/README.md) |
+| **Costo variable** | Variable cost | Gasto que aumenta con cada unidad | [24.25](../../classes/24/25/README.md) |
+| **Cribado de reseñas** | Review gating | Filtrar quién puede llegar a reseñar según su opinión | [24.23](../../classes/24/23/README.md) |
+| **Criterio de salida** | exit criterion | Condición que decide no continuar. | [24.10](../../classes/24/10/README.md) · [24.16](../../classes/24/16/README.md) |
+| **Criterio eliminatorio** | Knock-out criterion | Requisito cuyo incumplimiento descarta una opción | [24.20](../../classes/24/20/README.md) |
+| **Cuota** | Subscription fee | Pago periódico por usar un servicio, con independencia de las ventas | [24.14](../../classes/24/14/README.md) |
+| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [24.10](../../classes/24/10/README.md) · [24.25](../../classes/24/25/README.md) |
+| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [24.06](../../classes/24/06/README.md) |
+| **Derechos de traducción** | translation rights | Autorización contractual para publicar en otra lengua | [24.19](../../classes/24/19/README.md) |
+| **Descubribilidad** | discoverability | Posibilidad de que un libro sea encontrado por quien puede interesarse en él. | [24.08](../../classes/24/08/README.md) |
+| **Descuento** | discount | Margen que se concede al punto de venta sobre una base pactada | [24.09](../../classes/24/09/README.md) |
+| **Descuento comercial** | Trade discount | Parte del precio de lista que se deja al vendedor | [24.21](../../classes/24/21/README.md) |
+| **Descuento mayorista** | wholesale discount | Rebaja del precio de lista concedida a la cadena de venta. | [24.11](../../classes/24/11/README.md) |
+| **Devolución** | return | Ejemplar no vendido que regresa según las condiciones pactadas. | [24.11](../../classes/24/11/README.md) |
+| **Diseño fijo** | fixed layout | Formato digital que conserva la posición de los elementos | [24.03](../../classes/24/03/README.md) |
+| **Distribución** | distribution | Hacer que un libro pueda pedirse o comprarse en ciertos canales. | [24.01](../../classes/24/01/README.md) |
+| **Distribución amplia** | wide distribution | Venta del libro en varios canales. | [24.10](../../classes/24/10/README.md) |
+| **Distribución multicanal** | Multichannel distribution o wide distribution | Venta de una obra por varias vías coordinadas | [24.21](../../classes/24/21/README.md) |
+| **Distribuidor** | distributor | Quien lleva el catálogo de editores a los puntos de venta. | [24.11](../../classes/24/11/README.md) |
+| **Dominio público** | public domain | Obras sin derechos patrimoniales vigentes | [24.02](../../classes/24/02/README.md) |
+| **Dossier** | dossier | Conjunto ordenado de documentos sobre un objeto para comprenderlo y decidir | [24.25](../../classes/24/25/README.md) |
+| **EAN** | European Article Number | Código de barras comercial que puede representar el ISBN-13. | [24.06](../../classes/24/06/README.md) |
+| **Ebook** | e-book | Libro en archivo que se lee con aplicación o dispositivo. | [24.03](../../classes/24/03/README.md) |
+| **Edición** | edition | Conjunto de ejemplares de una publicación con un texto y presentación definidos. | [24.06](../../classes/24/06/README.md) |
+| **Edición tradicional** | traditional publishing | El sello selecciona, financia y paga regalías según contrato. | [24.01](../../classes/24/01/README.md) |
+| **Ejemplar de avance** | Advance review copy | Copia entregada antes del lanzamiento para lectura o crítica | [24.23](../../classes/24/23/README.md) |
+| **Encuadernación fresada** | Perfect binding | Hojas unidas al lomo con adhesivo | [24.18](../../classes/24/18/README.md) |
+| **Entrega** | Installment | Porción que el lector recibe cada vez | [24.16](../../classes/24/16/README.md) |
+| **Envoltura** | wrap | Borde del forro que se pliega hacia el interior de la tapa. | [24.05](../../classes/24/05/README.md) |
+| **EPUB** | EPUB | Formato abierto de publicación digital pensado para adaptarse | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) · [24.13](../../classes/24/13/README.md) |
+| **Escala** | scale | Relación entre distancia en el dibujo y tiempo transcurrido | [24.20](../../classes/24/20/README.md) |
+| **Escenario** | scenario | Hipótesis coherente de resultados | [24.25](../../classes/24/25/README.md) |
+| **Estilo** | style | Conjunto de elecciones recurrentes de léxico, sintaxis, ritmo e imagen | [24.12](../../classes/24/12/README.md) |
+| **Etiqueta de idioma** | Language tag | Código normalizado que declara lengua y variedad | [24.19](../../classes/24/19/README.md) |
+| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [24.10](../../classes/24/10/README.md) · [24.15](../../classes/24/15/README.md) · [24.19](../../classes/24/19/README.md) · [24.21](../../classes/24/21/README.md) |
+| **Ficha duplicada** | duplicate listing | Dos registros del mismo producto en una tienda. | [24.12](../../classes/24/12/README.md) |
+| **Ficha maestra** | master record | Documento único del que se copian los datos hacia todos los canales. | [24.08](../../classes/24/08/README.md) · [24.21](../../classes/24/21/README.md) |
+| **Fondo común** | global fund | Cantidad que se reparte entre autores según la lectura. | [24.10](../../classes/24/10/README.md) · [24.15](../../classes/24/15/README.md) |
+| **Formato de corte** | trim size | Ancho y alto finales del libro. | [24.04](../../classes/24/04/README.md) |
+| **Gestión de derechos digitales** | Digital rights management (DRM) | Mecanismo técnico que restringe copia y uso de un archivo | [24.13](../../classes/24/13/README.md) |
+| **Guardas** | endpapers | Hojas que unen la cubierta con el interior | [24.05](../../classes/24/05/README.md) |
+| **Hallazgo** | Finding | Afirmación que relaciona datos y lleva prueba, alcance y duda | [24.24](../../classes/24/24/README.md) |
+| **Identificación tributaria** | Taxpayer identification number | Número con que una administración identifica a un contribuyente | [24.22](../../classes/24/22/README.md) |
+| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [24.04](../../classes/24/04/README.md) · [24.17](../../classes/24/17/README.md) |
+| **Impuesto al consumo** | Value added tax / sales tax | Gravamen sobre ventas o servicios que se cobra al cliente | [24.22](../../classes/24/22/README.md) |
+| **Incrustación** | embedding | Inclusión de la fuente dentro del archivo | [24.07](../../classes/24/07/README.md) |
+| **Incrustación de fuentes** | font embedding | Inclusión de las tipografías en el archivo. | [24.04](../../classes/24/04/README.md) |
+| **Ingreso neto por ejemplar** | net revenue per copy | Lo que queda de cada venta tras costes y comisiones del canal. | [24.01](../../classes/24/01/README.md) |
+| **ISBN** | ISBN | identificador internacional de una publicación monográfica en una forma concreta | [24.06](../../classes/24/06/README.md) |
+| **KDP** | Kindle Direct Publishing | Servicio de Amazon para publicar ebooks e impresos bajo demanda. | [24.02](../../classes/24/02/README.md) |
+| **Lector de avance** | Advance reader | Persona que recibe el libro antes de su salida | [24.23](../../classes/24/23/README.md) |
+| **Lectura por suscripción** | subscription reading | Acceso a muchos libros a cambio de una cuota periódica. | [24.10](../../classes/24/10/README.md) |
+| **Lectura social** | Social reading | Lectura con comentarios, votos y seguimiento visibles | [24.16](../../classes/24/16/README.md) |
+| **Licencia** | licence | Autorización de uso bajo condiciones | [24.16](../../classes/24/16/README.md) |
+| **Línea base** | Baseline | Datos anteriores a un cambio con los que comparar | [24.15](../../classes/24/15/README.md) |
+| **Líneas viudas y huérfanas** | Widows and orphans | Líneas de un párrafo aisladas al inicio o final de página | [24.18](../../classes/24/18/README.md) |
+| **Liquidación** | royalty statement | Informe periódico de ventas, cálculos y pagos | [24.09](../../classes/24/09/README.md) · [24.13](../../classes/24/13/README.md) |
+| **Lista de verificación** | checklist | preguntas ordenadas para revisar | [24.24](../../classes/24/24/README.md) |
+| **Lomo** | spine | Canto del libro donde se unen las páginas | [24.04](../../classes/24/04/README.md) · [24.18](../../classes/24/18/README.md) |
+| **Marcado semántico** | semantic markup | Etiquetas que describen la función de cada parte del texto. | [24.03](../../classes/24/03/README.md) |
+| **Margen interior** | inside margin | Blanco entre la mancha y el lomo | [24.18](../../classes/24/18/README.md) |
+| **Matriz de decisión** | decision matrix | Comparación de opciones por criterios ponderados. | [24.01](../../classes/24/01/README.md) |
+| **Matriz ponderada** | Weighted decision matrix | Tabla que combina pesos y puntuaciones para comparar opciones | [24.20](../../classes/24/20/README.md) |
+| **Mayorista** | wholesaler | Intermediario que compra en cantidad y revende a puntos de venta. | [24.11](../../classes/24/11/README.md) |
+| **Medianil** | gutter | Zona central donde se unen las páginas y puede perderse imagen | [24.04](../../classes/24/04/README.md) |
+| **Merma** | Spoilage | Ejemplares perdidos, dañados o no vendibles | [24.17](../../classes/24/17/README.md) |
+| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [24.02](../../classes/24/02/README.md) · [24.08](../../classes/24/08/README.md) · [24.13](../../classes/24/13/README.md) |
+| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [24.10](../../classes/24/10/README.md) |
+| **Muro de pago** | Paywall | Límite a partir del cual el contenido requiere pago | [24.16](../../classes/24/16/README.md) |
+| **Obra derivada** | derivative work | Obra creada a partir de otra, como continuación, adaptación o traducción | [24.19](../../classes/24/19/README.md) |
+| **Offset** | Offset printing | Impresión con planchas, con preparación fija y bajo coste por unidad en volumen | [24.17](../../classes/24/17/README.md) |
+| **ONIX** | ONIX for Books | Formato de intercambio estructurado de información sobre libros. | [24.08](../../classes/24/08/README.md) |
+| **página de créditos** | copyright page | página con los datos legales y de edición | [24.06](../../classes/24/06/README.md) |
+| **Página normalizada** | standard page | Unidad de extensión definida por caracteres o palabras | [24.15](../../classes/24/15/README.md) |
+| **Palabra clave** | pivot word / trigger | La que obliga a reinterpretar lo anterior | [24.08](../../classes/24/08/README.md) |
+| **Paso de lectura** | Series read-through | Proporción de lectores que continúa con el tomo siguiente | [24.15](../../classes/24/15/README.md) |
+| **Peso** | Weight | Importancia relativa asignada a un criterio | [24.20](../../classes/24/20/README.md) |
+| **Plan de salida** | Exit plan | Pasos y respaldos para dejar un proveedor sin perder datos | [24.14](../../classes/24/14/README.md) |
+| **Política** | policy | Regla de la plataforma, modificable, con consecuencias si se incumple. | [24.02](../../classes/24/02/README.md) |
+| **Portabilidad** | portability | Posibilidad de llevar archivos y datos a otro proveedor. | [24.12](../../classes/24/12/README.md) |
+| **Precio de lista** | list price | Precio de referencia fijado para el producto. | [24.09](../../classes/24/09/README.md) · [24.21](../../classes/24/21/README.md) |
+| **Precio fijo** | Fixed book price | Régimen legal que obliga a respetar un precio de venta fijado | [24.19](../../classes/24/19/README.md) |
+| **Precio mínimo** | minimum list price | Precio en el que la regalía calculada resulta cero. | [24.05](../../classes/24/05/README.md) · [24.09](../../classes/24/09/README.md) |
+| **Préstamo digital** | library lending | Acceso a un ebook a través de una biblioteca. | [24.12](../../classes/24/12/README.md) · [24.14](../../classes/24/14/README.md) |
+| **Prueba física** | proof copy | Ejemplar impreso para revisar antes de publicar. | [24.11](../../classes/24/11/README.md) · [24.18](../../classes/24/18/README.md) |
+| **Publicación directa** | Direct publishing | Publicar en una tienda con cuenta propia, sin intermediario de distribución | [24.13](../../classes/24/13/README.md) |
+| **Publicación por entregas** | Serialization | Publicar una obra en partes sucesivas a lo largo del tiempo | [24.16](../../classes/24/16/README.md) |
+| **Punto de decisión** | Decision gate | Momento en que se evalúa evidencia para continuar, ajustar o detener | [24.25](../../classes/24/25/README.md) |
+| **Punto de equilibrio** | break-even point | Ventas necesarias para cubrir los costes | [24.01](../../classes/24/01/README.md) · [24.09](../../classes/24/09/README.md) · [24.17](../../classes/24/17/README.md) |
+| **Punto de recuperación** | earn out | Momento en que las regalías cubren el anticipo | [24.25](../../classes/24/25/README.md) |
+| **Ranking** | Sales rank | Posición relativa de un título dentro de una lista y un momento | [24.23](../../classes/24/23/README.md) |
+| **Reflowable** | reflowable | Contenido que se recompone según pantalla y ajustes. | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) |
+| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [24.02](../../classes/24/02/README.md) · [24.09](../../classes/24/09/README.md) · [24.22](../../classes/24/22/README.md) |
+| **Reimpresión** | reprint | Nueva producción del mismo producto sin cambios que lo distingan. | [24.06](../../classes/24/06/README.md) |
+| **Renovación automática** | auto-renewal | Continuación del periodo sin acción del titular. | [24.10](../../classes/24/10/README.md) |
+| **Reseña de cliente** | Customer review | Opinión publicada por un usuario en una tienda | [24.23](../../classes/24/23/README.md) |
+| **Reseña incentivada** | Incentivised review | Opinión obtenida a cambio de algo | [24.23](../../classes/24/23/README.md) |
+| **Residencia fiscal** | Tax residence | Vínculo que determina qué país puede gravar, en general, tus ingresos | [24.22](../../classes/24/22/README.md) |
+| **Respaldo** | Backup | Segunda copia o segundo registro que cubre un fallo del primero | [24.14](../../classes/24/14/README.md) |
+| **Retención en origen** | Withholding tax | Parte de un pago que el pagador descuenta y entrega a su Estado | [24.22](../../classes/24/22/README.md) |
+| **Reversión** | reversion of rights | Retorno de los derechos al autor por las causas previstas | [24.19](../../classes/24/19/README.md) |
+| **Riesgo de dependencia** | Lock-in risk | Exposición a las decisiones de un proveedor del que cuesta salir | [24.20](../../classes/24/20/README.md) |
+| **Sangrado** | bleed | Zona de imagen que excede el corte para llegar al borde | [24.04](../../classes/24/04/README.md) · [24.07](../../classes/24/07/README.md) · [24.18](../../classes/24/18/README.md) · [24.24](../../classes/24/24/README.md) |
+| **Sello editorial** | imprint | Nombre bajo el que se publica un libro. | [24.06](../../classes/24/06/README.md) |
+| **Sensibilidad** | sensitivity analysis | Prueba de cómo cambia el resultado al variar un supuesto. | [24.09](../../classes/24/09/README.md) |
+| **Servicios editoriales** | author services | Tareas de edición o producción contratadas por el autor. | [24.01](../../classes/24/01/README.md) |
+| **Sobrecubierta** | dust jacket | Cubierta suelta que envuelve el libro | [24.05](../../classes/24/05/README.md) |
+| **Suma de control** | checksum | Valor derivado del contenido que permite comparar copias. | [24.07](../../classes/24/07/README.md) |
+| **Suma de verificación** | Checksum | Valor calculado de un archivo para comprobar que no ha cambiado | [24.24](../../classes/24/24/README.md) |
+| **Suscripción de lectura** | Reading subscription | Acceso a un catálogo a cambio de una cuota periódica | [24.15](../../classes/24/15/README.md) |
+| **Suspensión** | account suspension | Interrupción de la cuenta o de títulos por la plataforma. | [24.02](../../classes/24/02/README.md) |
+| **Tapa blanda** | paperback | Libro con cubierta flexible pegada al lomo. | [24.04](../../classes/24/04/README.md) |
+| **Tapa dura** | hardcover, case bound | Encuadernación con tapas rígidas unidas al bloque de páginas. | [24.05](../../classes/24/05/README.md) |
+| **Tapa laminada** | case laminate | Cubierta impresa, laminada y pegada sobre el cartón. | [24.05](../../classes/24/05/README.md) |
+| **Territorio** | territory | Ámbito geográfico de un permiso | [24.13](../../classes/24/13/README.md) · [24.19](../../classes/24/19/README.md) |
+| **texto alternativo** | alt text | Texto que cumple la función de una imagen para quien no la ve. | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) |
+| **Thema** | Thema subject scheme | Esquema internacional de materias para el comercio del libro. | [24.08](../../classes/24/08/README.md) |
+| **Tirada** | print run | Número de ejemplares impresos en una vez | [24.17](../../classes/24/17/README.md) |
+| **Tolerancia** | tolerance | Variación admitida en la fabricación. | [24.04](../../classes/24/04/README.md) · [24.18](../../classes/24/18/README.md) |
+| **Traspaso** | handover | Entrega que permite a otra persona continuar sin explicación oral | [24.18](../../classes/24/18/README.md) |
+| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [24.25](../../classes/24/25/README.md) |
+| **Umbral de lectura** | Read-through threshold | Porcentaje que debe alcanzarse para que una lectura genere pago | [24.15](../../classes/24/15/README.md) |
+| **Validación** | validation | Comprobación automática de conformidad con un estándar. | [24.03](../../classes/24/03/README.md) · [24.07](../../classes/24/07/README.md) · [24.13](../../classes/24/13/README.md) |
+| **Validador** | validator | Programa que comprueba que un archivo cumple las reglas de un formato | [24.24](../../classes/24/24/README.md) |
+| **Valoración** | evaluative meaning | Signo favorable o desfavorable incorporado a una expresión. | [24.23](../../classes/24/23/README.md) |
+| **Variedad** | language variety | Forma de una lengua propia de un lugar, grupo o situación. | [24.19](../../classes/24/19/README.md) |
+| **Vista previa** | previewer | Simulación del libro antes de publicarlo. | [24.02](../../classes/24/02/README.md) · [24.13](../../classes/24/13/README.md) |
+| **Zona segura** | safe area | Área donde el contenido no corre riesgo de corte. | [24.04](../../classes/24/04/README.md) |

@@ -1,410 +1,362 @@
 <div align="center">
 
-# 📗 Clase 30.04 — Encabezamientos de materia y tesauros
+# 📗 Clase 30.04 — Convocatorias y calendarios
 
-**Bloque 30 · Bibliotecología, catalogación y preservación · clase 4 de 24**
+**Bloque 30 · Revistas y publicaciones seriadas · clase 4 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 30.03](../../30/03/README.md) · [📘 Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.05 →](../../30/05/README.md)**
+**[← Clase 30.03](../../30/03/README.md) · [📘 Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.05 →](../../30/05/README.md)**
 
-[⏮ Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [Bloque 31 ⏭](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+[⏮ Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [Bloque 31 ⏭](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
 
 ## Antes de empezar
 
-En la clase Sistemas de clasificación: Dewey y CDU decidiste en qué lugar de la estantería iba un libro. Allí había una restricción física: un ejemplar, un sitio. Ahora aparece la libertad del catálogo: un libro puede tener varias materias, y una persona puede llegar a él por cualquiera. Esa libertad tiene un precio. Si cada quien nombra los temas a su manera, las puertas se multiplican y ninguna conduce a todo.
+Tienes una línea editorial y un ritmo. Ahora necesitas textos. Una convocatoria es el puente entre lo que has decidido publicar y las personas que pueden escribirlo, y un calendario es la promesa de que ese puente tiene plazos en ambas direcciones: tú pides para una fecha y respondes en otra.
 
-Recuerda también la clase Palabras clave y categorías en tiendas, del bloque de metadatos. Allí las palabras se elegían pensando en cómo busca un comprador y en las reglas de cada plataforma. Aquí se eligen pensando en que un catálogo siga siendo coherente durante décadas. No son lo mismo y conviene no mezclarlas.
+El caso de esta clase es inventado. La revista Sobremesa, que dirige Jimena Venegas, prepara un número sobre cocina y memoria. El primer aviso que escribió decía: «Envíanos tus textos sobre comida. Fecha límite: pronto. ¡Los esperamos!». Llegaron recetas sueltas, un ensayo de cuarenta páginas, un video y muchas preguntas. Y luego, dos meses de silencio porque nadie sabía quién debía leer qué. Vas a ver cómo se convierte ese aviso en una convocatoria y en un calendario que otra persona pueda ejecutar.
 
-El caso conductor es ficticio: la biblioteca de una asociación de vecinos ha catalogado durante años a ojo. En su catálogo aparecen «Cocina», «cocinar», «recetas», «Gastronomia» sin tilde y «comida de casa». Marta Solís, voluntaria, tiene que ordenarlo. Tu producto será `materias.md`: una lista de encabezamientos para cinco libros, con los términos amplios y específicos relacionados.
+Vas a producir dos archivos: `convocatoria.md`, con el texto público, y `calendario-inverso.md`, con fechas, hitos y responsables, calculado desde la salida.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar qué es un vocabulario controlado y qué problemas de sinonimia y ambigüedad resuelve.
-2. Distinguir encabezamientos de materia, tesauros, palabras clave libres y categorías comerciales.
-3. Leer y construir relaciones de equivalencia, jerarquía y asociación.
-4. Asignar materias con la especificidad adecuada a partir del análisis del contenido.
-5. Usar subdivisiones de lugar, época y forma sin inventar combinaciones.
-6. Revisar términos obsoletos u ofensivos sin romper la recuperación.
+1. Elegir entre convocatoria abierta, temática o encargo según el objetivo del número.
+2. Redactar una convocatoria completa con tema, requisitos, plazos, condiciones y contacto.
+3. Construir un calendario inverso desde la fecha de salida con márgenes justificados.
+4. Asignar responsables y sustitutos a cada hito.
+5. Cumplir plazos de respuesta y comunicar cambios con honestidad.
+6. Difundir la convocatoria llegando a quienes normalmente no la verían.
 
 ## Por qué importa
 
-Quien busca no sabe cómo catalogaste. Una persona escribe «medio ambiente», otra «ecología» y otra «naturaleza». Si cada término recupera un conjunto distinto de libros, el catálogo miente por omisión: dice que hay tres cosas sobre un tema cuando hay treinta repartidas entre sinónimos.
+La convocatoria filtra antes de que leas nada. Un aviso preciso reduce los envíos que no encajan y aumenta los que sí. Un aviso vago produce una pila que hay que leer entera y una lista de personas decepcionadas. Además, es el primer contacto de muchas autoras con tu publicación: la forma en que pides dice cómo tratarás a quien responda.
 
-El problema contrario también existe. La palabra «mercurio» puede referirse a un metal, a un planeta o a un dios. «Banco» puede ser una entidad financiera o un asiento. Sin control, los resultados mezclan cosas que nada tienen que ver.
-
-Para una editorial, las materias de sus libros deciden quién los encuentra en bibliotecas, mucho tiempo después de la campaña comercial. Para una autora que investiga, saber usar el vocabulario del catálogo multiplica lo que encuentra.
+El calendario importa por la razón inversa: protege el tiempo. Sin él, la lectura se hace cuando se puede, la maquetación empieza tarde y las pruebas se revisan la víspera. Los errores que aparecen en un número impreso suelen nacer semanas antes, en una etapa que no tuvo fecha.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Sinonimia | Una forma preferida y remisiones desde las demás | Reúne lo disperso |
-| Ambigüedad | Calificadores y contexto | Separa lo que comparte palabra |
-| Jerarquía | Genérico y específico | Permite ampliar o afinar la búsqueda |
-| Asociación | Términos relacionados | Sugiere lo cercano sin ser lo mismo |
-| Especificidad | El término tan preciso como el contenido | Evita ruido y silencio |
-| Actualización | Revisión documentada | Evita términos obsoletos sin perder registros |
+| Convocatoria | Anuncio público con condiciones | Atrae lo que la línea puede publicar |
+| Plazos de envío | Cierre de recepción fechado | Permite planificar lectura y producción |
+| Plazo de respuesta | Fecha comprometida con quien envía | Permite a la autora disponer de su texto |
+| Calendario inverso | Se cuenta desde la salida hacia atrás | Descubre a tiempo que algo no cabe |
+| Responsables | Cada hito tiene una persona y un sustituto | Evita que la tarea sea de todos y de nadie |
 
 ## La idea, paso a paso
 
-### El lenguaje natural es generoso y desordenado
+### Qué es una convocatoria
 
-En una conversación, los sinónimos enriquecen. En un sistema de búsqueda, fragmentan. Llamamos **sinonimia** a que varias expresiones designen el mismo concepto, y **polisemia** u **homonimia** a que una expresión designe conceptos distintos. Ambas producen dos fallos de recuperación que conviene nombrar.
+Una **convocatoria** es un anuncio público que invita a enviar colaboraciones y declara las condiciones bajo las que se recibirán y decidirán. Sus dos mitades son igual de importantes. La invitación dice qué se busca y por qué. Las condiciones dicen cómo, cuándo y con qué efectos. Si falta la primera, la convocatoria es un formulario; si falta la segunda, es un deseo.
 
-El **silencio** es no encontrar lo que existe: buscas «automóviles» y los libros están bajo «coches». El **ruido** es encontrar lo que no buscas: escribes «banco» y aparecen mobiliario urbano y sistemas financieros mezclados.
+No es un contrato por sí sola, aunque lo que ofrece puede tener consecuencias: si prometes pago, ejemplares o publicación, las personas actúan confiando en ello. Las obligaciones que nacen de una convocatoria dependen de la ley aplicable y de lo que se acuerde después; no es asesoría legal, pero sí un motivo para escribir con cuidado.
 
-Un **vocabulario controlado** es una lista de términos elegidos, con reglas sobre su forma y su uso, que reduce ambos fallos. No pretende decir cuál es la palabra correcta en la lengua; decide cuál se usará en este sistema, y conserva las demás como caminos hacia ella.
+### Abierta, temática o por encargo
 
-**Contraejemplo.** Una lista de etiquetas donde cada colaboradora añade la suya a voluntad no es un vocabulario controlado, aunque tenga cientos de términos. Falta la decisión de qué forma prevalece y la regla para no crear duplicados.
+![Comparación entre convocatoria abierta, convocatoria temática y encargo directo según alcance, control y esfuerzo que exigen](../../../assets/diagramas/clases/30-04-2.svg)
 
-### El término preferido y las remisiones
+La comparación muestra tres maneras con sus costos. La convocatoria abierta amplía la variedad y exige mucha lectura. La temática concentra los envíos en un eje y permite construir un número coherente, pero puede dejar fuera textos excelentes que no tratan el tema. El encargo te da control y responsabilidad: si pides un asunto concreto, has de responder por el resultado. La figura no dice cuál es mejor. Muchas publicaciones mezclan los tres: un tema central por convocatoria, una sección abierta y uno o dos encargos para cubrir lo que no llegará solo.
 
-El **término preferido**, o encabezamiento autorizado, es el que se usa en los registros. Desde los términos no preferidos se remite a él. En las convenciones en español suele expresarse con «USE» desde el término no usado y con «UP», usado por, desde el preferido.
+La elección depende de tu capacidad de lectura. Si el equipo puede evaluar treinta textos en un mes, una convocatoria abierta con difusión amplia puede sobrepasarlo. Calcula antes: minutos por texto en primera lectura, por el número probable de envíos, más la segunda lectura de los que pasan. Si no conoces la cifra probable, usa el primer número como medición y no prometas plazos apretados.
 
-Por ejemplo, con términos de práctica que Marta decide para su biblioteca:
+### Elegir un tema que genere textos
 
-- recetas USE Cocina.
-- Cocina UP recetas; gastronomía casera.
+Un tema útil es lo bastante concreto para unir y lo bastante abierto para admitir varias entradas. «La comida» es demasiado amplio. «La receta de mi abuela» es demasiado estrecho y predecible. «Cocina y memoria: lo que se transmite en una mesa y lo que se pierde» admite ensayo, relato y crónica, y sugiere un conflicto, que es lo que mueve un texto.
 
-Quien busque «recetas» llega a «Cocina», y quien catalogue no vuelve a crear una etiqueta paralela.
+Puedes acompañar el tema con preguntas orientadoras, sin convertirlas en obligatorias: ¿qué plato cambió al emigrar tu familia?, ¿qué silencio había en la cocina?, ¿qué sabor quedó sin nombre? Las preguntas ayudan a quien no sabe por dónde entrar. No pidas, en cambio, que respondan a una tesis fijada por ti, salvo que sea un encargo y así lo digas.
 
-¿Cómo se elige la forma preferida? Con criterios explícitos: la que usa la lista oficial que la biblioteca ha adoptado, la forma más frecuente en la comunidad usuaria, la que no resulta ofensiva, la que no se confunde con otra. Si la biblioteca forma parte de una red, la elección suele estar hecha y conviene respetarla.
+### Lo que debe decir el texto de la convocatoria
 
-### Encabezamientos de materia
+Una convocatoria completa contiene: quién convoca, con su nombre y forma de contacto; qué se busca y para quién; géneros, temas y exclusiones; extensión mínima y máxima, contada en palabras o caracteres, indicando si incluye notas; formato de archivo y manera de enviar; si se admiten textos ya publicados o enviados a la vez a otro sitio; plazo de envío con fecha y hora, indicando zona horaria si hay lectores de varios países; plazo de respuesta; cómo se evalúa, en líneas generales; condiciones: pago, ejemplares, derechos que se piden y para qué; qué ocurre con los datos personales; y qué hacer si se necesita adaptación por accesibilidad.
 
-Un **encabezamiento de materia** es un término normalizado que indica de qué trata un recurso. Hay listas mantenidas por grandes instituciones. La más conocida internacionalmente son los Library of Congress Subject Headings, y en el ámbito hispanohablante existen listas como la de la Biblioteca Nacional de España y la lista de encabezamientos de materia para bibliotecas compilada por Carmen Rovira y Jorge Aguayo, además de adaptaciones nacionales y locales.
+Sobre los **derechos**, di con claridad qué pides. No es lo mismo autorizar la publicación en un número que ceder todos los derechos. La formulación exacta depende de la ley aplicable y merece revisión profesional si hay dinero o reediciones. Di también si la autora conserva la posibilidad de publicar el texto después y desde cuándo.
 
-Los encabezamientos suelen admitir **subdivisiones** que precisan el término principal: geográfica, cronológica, de forma o temática. Un ejemplo de estructura, inventado para mostrar la lógica, sería «Cocina — Chile — Historia», donde el primer elemento es el tema, el segundo el lugar y el tercero el aspecto. La puntuación y el orden exacto dependen de la lista y del formato en que se registre.
+Sobre **envíos simultáneos**, decide. Prohibirlos cuando tardas seis meses en responder es severo, porque inmoviliza el texto. Admitirlos con el compromiso de avisar de inmediato si se acepta en otro lugar suele ser razonable.
 
-La gran virtud es que una búsqueda puede recorrer las subdivisiones: todo lo de cocina, o solo lo de cocina de un lugar. El gran riesgo es la tentación de combinar a gusto. Las listas indican qué subdivisiones se aplican a qué tipo de encabezamiento, y conviene respetarlo.
+Sobre **datos personales**, pide solo los necesarios, di para qué se usan y cuánto se guardan. Las obligaciones concretas dependen de la ley de protección de datos aplicable.
 
-### Tesauros: añadir las relaciones
+### El tono
 
-Un **tesauro** es un vocabulario controlado que, además de elegir términos, declara relaciones entre ellos. La norma internacional ISO 25964 trata de tesauros y su interoperabilidad. Las tres relaciones fundamentales son estas.
+El tono puede ser cercano sin perder precisión. Evita el entusiasmo sin contenido, las exclamaciones repetidas y las promesas como «todos los textos recibirán comentarios personalizados» si no vas a poder. Escribe frases cortas y ordena la información de modo que alguien encuentre el plazo en diez segundos. Si la fecha es lo más urgente, ponla arriba.
 
-**Equivalencia**: términos que se consideran sinónimos o casi sinónimos a efectos del sistema. Es la relación de USE y UP.
+![Cuatro cuadrantes que cruzan convocatorias claras o confusas con atractivas o frías, para ver qué hay que arreglar en cada caso](../../../assets/diagramas/clases/30-04-3.svg)
 
-**Jerarquía**: un término es más amplio que otro. En español se usan habitualmente «TG», término genérico, y «TE», término específico. Cuidado: no toda cercanía es jerarquía. Una regla útil es preguntar si todo lo que es el específico es también un ejemplo o una parte del genérico. Todo gorrión es un ave; no todo libro sobre aves es un libro sobre gorriones.
+La matriz cruza claridad y atractivo, que no son lo mismo. Una convocatoria clara y fría se arregla explicando por qué el tema importa a la publicación. Una confusa y atractiva es la más peligrosa, porque trae muchos envíos inadecuados y genera frustración. La matriz no mide la calidad de los textos que recibirás, solo la del aviso.
 
-**Asociación**: términos relacionados que no son ni equivalentes ni jerárquicos, marcados como «TR», término relacionado. «Cocina» y «Nutrición» se relacionan sin que uno contenga al otro.
+### El calendario inverso
 
-A esto se suman las **notas de alcance**, que explican cómo se usa un término en ese vocabulario, por ejemplo «Úsese para obras sobre la preparación de alimentos; para la ciencia de los alimentos, véase Nutrición». Son el antídoto contra las interpretaciones personales.
+El **calendario inverso** empieza en la fecha de salida y resta etapas. No calcula cuándo quieres terminar, sino cuándo debes empezar. Si la salida es fija, las etapas consumen el tiempo hacia atrás, y el cierre de recepción aparece como resultado, no como deseo.
 
-Un ejemplo de entrada de práctica:
+Las etapas habituales, en orden inverso, son: distribución o publicación en línea; impresión; aprobación final y preparación de archivos; revisión de pruebas; maquetación; corrección; edición con las autoras; decisión y respuesta; lectura; cierre de recepción; difusión de la convocatoria. Cada una tiene duración, responsable y entregable.
 
-- Cocina.
-- NA: preparación de alimentos, técnicas y recetas.
-- UP: recetas.
-- TG: Economía doméstica.
-- TE: Repostería.
-- TR: Nutrición.
+![Secuencia de seis hitos contados hacia atrás desde la salida: distribución, imprenta, pruebas, maquetación, evaluación y cierre de recepción](../../../assets/diagramas/clases/30-04-1.svg)
 
-Los nombres y relaciones son de la biblioteca ficticia; no los tomes como los de ninguna lista oficial.
+El flujo muestra los grandes bloques de tiempo desde la salida. Su utilidad está en descubrir pronto que no cabe: si la suma excede el plazo disponible, tienes que mover la salida, reducir el número o cambiar el proceso, y eso se decide antes de publicar la convocatoria, no después. La figura presenta etapas en fila, pero varias pueden solaparse, como la corrección de un texto mientras otro aún está en lectura. El solapamiento acorta, pero también confunde si no se sabe en qué estado está cada texto.
 
-![Cuatro capas anidadas de control creciente: palabra libre, lista controlada, encabezamientos con subdivisiones y tesauro con relaciones](../../../assets/diagramas/clases/30-04-1.svg)
+### Duraciones y márgenes
 
-La figura ordena los instrumentos por grado de control. Sostiene que cada capa añade trabajo y a cambio añade capacidad: reunir sinónimos, subdividir, navegar entre conceptos. Deja de valer si se interpreta como escalera obligatoria: una biblioteca pequeña puede funcionar bien con una lista controlada sencilla y no necesita construir un tesauro propio. Construir un tesauro es caro, y usar uno existente suele ser preferible.
+No copies las duraciones de otra publicación. Mídelas o estímalas con quien hará el trabajo. La imprenta te dará su plazo, que puede cambiar en épocas de mucha demanda. Las autoras tardan más en responder cambios de lo que imaginas, sobre todo si nadie fijó una fecha.
 
-### La especificidad
+El margen se coloca antes de los hitos críticos, no solo al final. Un margen único al final se gasta sin darse cuenta. Pon unos días tras la lectura, otros tras la edición y otros antes de la imprenta. Y cuenta los días reales: fines de semana, festivos y periodos de exámenes. Un plazo de cinco días que cae entre dos festivos puede ser de dos.
 
-El principio más útil al asignar materias es la **especificidad**: elige el término tan amplio o tan preciso como el contenido. Un libro sobre gorriones se indiza como gorriones, no solo como aves; un libro general sobre aves no se indiza con cada especie que menciona.
+### Responsables y sustitutos
 
-Si eliges demasiado amplio, el libro se pierde entre cientos. Si eliges demasiado estrecho, quien busca el tema general no lo verá, salvo que el sistema recorra la jerarquía. Por eso las relaciones ayudan: se asigna el específico y el catálogo puede ofrecer el genérico.
+Cada línea del calendario tiene un nombre. Si la tarea es «de todos», nadie la hará a tiempo. Asigna además un sustituto para las etapas sin las cuales el número se detiene: recepción, decisión, envío a imprenta. El sustituto no necesita saberlo todo, sino encontrar las instrucciones y los accesos.
 
-**Ejemplo.** Un libro sobre pan de masa madre recibe «Pan» o el término más preciso que la lista admita, no solo «Cocina». Un libro sobre toda la panadería artesanal recibe el término de panadería.
+### Difundir sin perder la justicia
 
-**Contraejemplo.** Poner «Cocina» a todo libro que contiene una receta. Una novela en la que alguien guisa no trata de cocina.
+La convocatoria solo sirve si llega. Difúndela donde estén quienes la línea quiere encontrar, no solo en tus redes. Piensa en bibliotecas, asociaciones, talleres, listas de correo, centros de estudio y medios comunitarios. Si solo la ven tus amistades, el número reflejará tus amistades. Pide permiso cuando vayas a usar listas de correo de terceros.
 
-### Cuántas materias
+Indica un canal para preguntas y publica las respuestas frecuentes, de modo que todos tengan la misma información. Si respondes en privado a una persona con una pista que no das a las demás, creas ventaja.
 
-No hay una cifra única. Conviene tantas como temas sustanciales tenga el libro, y no una por cada mención. Una práctica prudente es preguntarse si alguien que buscara ese término quedaría satisfecho al encontrar el libro. Si la respuesta es «solo aparece en dos páginas», no es materia.
+### Cumplir las fechas, y qué hacer si no
 
-### El procedimiento
+El plazo de respuesta es la parte que más cuesta. Si dices seis semanas, cuenta seis semanas desde el cierre, no desde que empiezas a leer. Si prevés que no llegarás, avisa antes de la fecha, con la nueva fecha y la razón en términos sencillos. No pidas disculpas largas; informa y, si el texto puede haber sido retenido demasiado, ofrece a la autora retirarlo sin consecuencias.
 
-![Secuencia de cinco pasos: analizar el contenido, formular conceptos, traducirlos al vocabulario, comprobar especificidad y registrar la decisión](../../../assets/diagramas/clases/30-04-2.svg)
+Ampliar el plazo de envío es una decisión que afecta a quienes cumplieron. Si lo haces, hazlo por una razón, comunícalo a todos y no solo a quien preguntó. Una ampliación anunciada el último día perjudica a quien se esforzó por llegar.
 
-El flujo recorre la decisión desde el libro hasta el registro. Sostiene que la elección del término viene después de entender el contenido y no antes. Deja de valer si se omite el último paso: una materia sin fuente ni fecha de decisión no se puede revisar. También hay casos donde la lista no ofrece un término y habrá que proponer uno según las reglas de la institución.
+### La recepción ordenada
 
-Detrás de cada paso hay una pregunta. Al analizar: ¿qué ocupa la mayor parte? Al formular conceptos con tus palabras: ¿de qué diría una persona que trata? Al traducir: ¿cuál es el término autorizado y qué remisiones tiene? Al ajustar: ¿es demasiado general o demasiado estrecho? Al registrar: ¿qué lista y qué fecha?
+El cierre no basta. Cada envío debe recibir un acuse con fecha y un código interno, y quedar en un registro con autora, título, género, extensión, fecha, estado y lector asignado. Si usas correo, define una dirección solo para envíos. Si usas un formulario, prueba que funciona y que no pierde archivos. La clase Gestión de colaboraciones y evaluación desarrolla el flujo desde ese registro.
 
-### Materias, palabras clave y categorías
+### Preguntas que la convocatoria debe anticipar
 
-Tres cosas que se parecen y sirven a fines distintos.
+La mejor manera de revisar un aviso es imaginar el mensaje que escribirá quien tiene una duda. Casi siempre son las mismas: ¿puedo enviar más de un texto?, ¿cuenta el título en la extensión?, ¿se aceptan traducciones propias?, ¿tengo que ser de la ciudad?, ¿se publicará mi nombre o puedo usar seudónimo?, ¿cómo sabré que llegó?, ¿se cobra por enviar?
 
-![Comparación de tres formas de nombrar un tema según quién controla el vocabulario y para qué sirve](../../../assets/diagramas/clases/30-04-3.svg)
+Cada una tiene una respuesta corta. El seudónimo suele ser posible, pero conviene decir que la redacción necesita un nombre y un contacto reales para tratar acuerdos y pagos, y explicar cómo se protege esa información. Si cobras una cuota por envío, dilo en primer lugar y explica para qué sirve; muchas personas no pueden pagarla, y eso altera quién participa. La pregunta sobre residencia revela si tu línea tiene un límite territorial que habías dado por supuesto y no habías escrito.
 
-La comparación muestra quién gobierna las palabras. Sostiene que el encabezamiento está pensado para que un catálogo sea coherente, la palabra clave para hablar como habla quien busca y la categoría comercial para colocar el libro a la venta. No vale como separación absoluta: muchos catálogos permiten buscar por cualquier palabra del registro, y una editorial puede enviar materias y palabras clave en el mismo envío de metadatos, en campos distintos.
+Recorre además las condiciones desde el punto de vista de quien no domina tu lenguaje de oficio. Palabras como «paginación», «cesión», «pruebas» o «cierre» necesitan una explicación breve o una alternativa. Una convocatoria que solo entiende quien ya trabaja en una revista deja fuera a las voces que quizá más querías escuchar.
 
-La práctica recomendable es tener las tres y no confundirlas. En la ficha de una editorial, las palabras de sus lectores van en el campo de palabras clave; los encabezamientos, en el campo de materias con la lista identificada; la categoría comercial, en su propio campo. Si se mezclan, el catálogo pierde coherencia y la tienda pierde claridad.
+### Extensión, formato y la forma de contar
 
-### Vocabularios y sus sesgos
+La extensión parece un dato simple y es una fuente constante de malentendidos. Decide si la cuentas en palabras o en caracteres, con o sin espacios, y si el título, el resumen, las notas y la bibliografía entran en la cuenta. Di además qué harás con un texto que se pase: rechazarlo sin leer, pedir que se recorte o admitir un pequeño exceso. Cualquiera de las tres es defendible si la aplicas a todos.
 
-Un vocabulario es una construcción histórica. Algunos términos envejecen, otros reflejan prejuicios y otros no contemplan formas de nombrar de determinadas comunidades. Las instituciones los revisan, a veces con debates intensos, porque cambiar un término afecta a muchos registros.
+El rango importa más que el máximo. Un mínimo evita textos tan breves que no desarrollan nada; un máximo protege el número de páginas. Calcula el máximo desde tu maqueta. Si una página de texto de tu diseño admite unas 400 palabras, un ensayo de 3.000 ocupa siete u ocho páginas, y en un número de 48 páginas solo caben unos pocos como él, después de portada, índice, editorial y créditos. Las cifras son de ejemplo: mide las tuyas con una página compuesta de prueba.
 
-Lo correcto en un catálogo local es no improvisar en silencio. Si un término resulta ofensivo, se documenta el problema, se consulta la lista vigente y la comunidad afectada, se decide un término preferido nuevo, se conserva el antiguo como remisión cuando convenga a la recuperación y se actualizan los registros. Así quien busca con la palabra antigua no queda sin resultados, y quien lee el registro no encuentra la expresión ofensiva como nombre oficial.
+Sobre el formato de archivo, pide uno que tu equipo abra y edite sin conversiones arriesgadas, y explica cómo nombrar el fichero. Si la lectura será anónima, pide que el nombre de la autora no aparezca en el documento ni en sus propiedades, y explica cómo hacerlo de forma sencilla. No obligues a instalar programas de pago para enviar.
 
-**Límite.** No todo desacuerdo sobre una palabra tiene una solución única. Puede haber comunidades que prefieran distintos términos. La transparencia de la decisión vale más que la pretensión de haber zanjado el debate.
+### Condiciones económicas sin ambigüedad
 
-### Vocabularios como datos
+Decir si hay pago es una cuestión de respeto. Si pagas, indica la cantidad o el modo de calcularla, cuándo se paga, qué ocurre si el número se retrasa o se cancela, y qué documentos serán necesarios, con la advertencia de que las obligaciones fiscales dependen de cada país. Si no pagas, dilo con la misma claridad y explica qué recibe la autora: ejemplares, acceso, difusión. No presentes la ausencia de pago como un honor.
 
-Hoy los vocabularios suelen publicarse como datos que los programas pueden leer. El modelo SKOS, recomendado por el W3C, permite expresar conceptos, etiquetas preferidas y alternativas y relaciones, de modo que un sistema pueda usar la jerarquía. No necesitas aprenderlo aquí: basta saber que un término puede tener un identificador, y que ese identificador evita que dos palabras iguales se confundan.
+Ten cuidado con las frases como «pago a convenir», que obligan a las personas a preguntar y favorecen a quien negocia mejor. Si el dinero depende de una ayuda que aún no está concedida, dilo así: «pagaremos tal cantidad si se concede la ayuda a la que hemos postulado; si no, ofreceremos ejemplares». Y no olvides que las condiciones de ayudas y subvenciones cambian entre convocatorias, por lo que debes verificar su vigencia antes de prometer nada sobre ellas.
 
-### Mantener la lista
+### El calendario como tablero vivo
 
-Un vocabulario es un documento vivo. Alguien debe tener la responsabilidad de aceptar términos nuevos, de fusionar duplicados y de anotar cada cambio con fecha. Sin esa persona o ese equipo, la lista se degrada: cada urgencia añade una palabra y, al cabo de un año, hay tres formas para lo mismo.
+El calendario inverso se escribe una vez y se actualiza siempre. Conviene una columna de estado para cada hito: pendiente, en curso, entregado, atrasado. Cuando algo se atrasa, se anota la causa en pocas palabras y la fecha nueva, sin borrar la anterior. Así el calendario conserva la historia del número, que es la materia prima de la revisión posterior.
 
-Una buena costumbre es revisar periódicamente los términos con un solo registro, porque suelen esconder errores o duplicados, y los que acumulan demasiados, porque quizá necesitan dividirse.
+Fija una reunión corta y regular para mirarlo, por ejemplo quincenal. La pregunta no es «¿cómo vamos?», que invita a respuestas optimistas, sino «¿qué hito vence antes de la próxima reunión y qué le falta?». Quien tiene la tarea responde con hechos: «faltan las pruebas de dos textos». Si la respuesta es vaga, el hito está en riesgo aunque aún no haya vencido.
 
-### Problemas del español que aparecen en las listas
+También hay hitos invisibles que conviene hacer visibles: pedir las biografías de las autoras, obtener el permiso de una fotografía, confirmar el papel disponible en la imprenta, preparar el texto de la contracubierta. Ninguno es grande y cualquiera puede detener el número. Añádelos en el primer borrador del calendario.
 
-Cada lengua plantea dificultades propias y el español tiene algunas que conviene prever.
+### Las biografías, los permisos y lo que llega al final
 
-La primera es el **número**. Las listas suelen preferir el plural para clases de cosas contables, como «Aves» o «Libros», y el singular para disciplinas, procesos o materias no contables, como «Cocina» o «Nutrición». La regla exacta depende de la lista; lo que no se puede es alternar «Libro» y «Libros» como si fueran dos materias.
+Muchas publicaciones piden al aceptar lo que podrían pedir al convocar. Si cada autora debe entregar una biografía breve, una foto opcional y la confirmación de que es titular de los derechos de su texto, dilo en la convocatoria como aviso: «si aceptamos tu texto, te pediremos esto antes de tal fecha». Así no hay sorpresas y el calendario puede incluirlo.
 
-La segunda es la **variación regional**. Lo que en un país se llama de una manera, en otro se llama de otra, y ambos usos son correctos. La biblioteca elige la forma de su comunidad como preferida y registra la otra como remisión. Así no impone ninguna variedad y tampoco pierde búsquedas.
+Si un texto reproduce letras de canciones, poemas ajenos o imágenes de terceros, hace falta decidir quién gestiona el permiso y quién paga. No des por hecho que una cita breve siempre es libre: los límites legales varían. Avisa en la convocatoria de que las autoras deben señalar cualquier material ajeno y de que no publicarás lo que no se pueda autorizar. Esta clase no sustituye la revisión jurídica.
 
-La tercera son las **tildes y la ortografía**. Un catálogo que distingue «Gastronomia» de «Gastronomía» produce dos conjuntos. La corrección ortográfica no es un adorno: afecta a la recuperación. Algunos buscadores ignoran las tildes y otros no, y no conviene confiar en ello.
+### Cerrar la convocatoria y comunicar resultados
 
-La cuarta son los **extranjerismos y neologismos**. Un fenómeno nuevo llega con un nombre en otra lengua y a veces compite con un calco. La lista oficial puede tardar en decidir. Mientras tanto, la biblioteca adopta uno, registra el otro como remisión y marca la decisión para revisarla.
+El día del cierre ocurre una pequeña operación. Se comprueba que el buzón o formulario deja de aceptar envíos o que los tardíos reciben un aviso automático; se cuenta lo recibido; se verifica que todos tengan acuse; se asignan lecturas y se publica, si quieres, un mensaje de agradecimiento con el número de envíos y la fecha de respuesta. Publicar la cifra ayuda a las autoras a entender la competencia, sin exponer a nadie.
 
-La quinta es el **orden de las palabras**. En listas antiguas aparecen encabezamientos invertidos, con el sustantivo delante y el calificativo detrás, pensados para fichas ordenadas alfabéticamente. La búsqueda por palabra hace menos necesaria esa inversión, pero muchos registros heredados la conservan. No la corrijas a mano sin saber qué regla usa tu catálogo.
+Cuando respondas, cumple la fecha a todos, también a quienes rechazas. No envíes solo las aceptaciones y dejes a los demás en silencio hasta que se den cuenta por el número publicado. Si hay textos en reserva para otro número, dilo como tal, con la fecha prevista y el derecho a retirarlos.
 
-### El vocabulario y la comunidad
+### Tres convocatorias comparadas
 
-Un vocabulario demasiado técnico protege la coherencia y espanta a quien busca; uno demasiado coloquial acerca al usuario y complica el intercambio con otras bibliotecas. La salida habitual es combinar: término preferido de la lista adoptada y remisiones desde las palabras de la comunidad. Las consultas reales del mostrador son una fuente excelente de esas remisiones. Si varias personas piden «libros para la ansiedad» y el catálogo dice otra cosa, la biblioteca no necesita cambiar su encabezamiento, pero sí añadir el camino.
+Imagina tres versiones para el mismo número de Sobremesa. La primera pide «textos sobre comida»: la lectora no sabe si cabe una receta, un poema o un reportaje. La segunda pide «ensayos académicos sobre alimentación y sociedad»: es precisa, pero deja fuera al taller de la vecina que narra mejor que nadie las comidas de los obreros. La tercera, la que escribió Jimena, fija géneros, extensión y preguntas orientadoras sin imponer una tesis ni un registro. La diferencia entre la segunda y la tercera no es de rigor, sino de a quién se invita. Ambas son coherentes; solo una coincide con la línea de una revista de lectores no especialistas.
 
-### Precisión y exhaustividad
+El ejercicio de escribir tres versiones y compararlas es útil antes de publicar. Te obliga a ver qué decisiones habías tomado sin notarlo y qué personas quedaban fuera por una palabra.
 
-Cuando evalúes un vocabulario, piensa en dos cualidades de una búsqueda. La **exhaustividad** mide cuánto de lo pertinente que existe aparece en los resultados. La **precisión** mide cuánto de lo que aparece es pertinente. Ambas importan y suelen tirar en direcciones opuestas.
+### La convocatoria permanente
 
-Si asignas muchas materias, con criterios generosos, encontrarás casi todo lo relacionado, pero también mucho que no servía. Si asignas pocas y muy estrictas, los resultados serán limpios y faltarán cosas. No hay un equilibrio universal: quien hace una revisión de un tema para una investigación quiere que no se le escape nada; quien busca una lectura para esta tarde quiere pocas opciones buenas.
+Algunas publicaciones mantienen una convocatoria abierta todo el año, sin tema ni fecha de cierre. Es cómoda para quien escribe y exige disciplina a quien lee. La forma de no convertirla en un pozo sin fondo es establecer ventanas de lectura y plazos propios: lo recibido hasta tal día se lee en tal mes y se responde antes de tal otro. Sin ventanas, los envíos se acumulan y los más antiguos esperan indefinidamente porque siempre hay algo más urgente.
 
-Imagina que la biblioteca tiene veinte libros pertinentes sobre huertos urbanos y una búsqueda devuelve quince resultados, de los cuales doce son pertinentes. La exhaustividad es doce de veinte y la precisión, doce de quince. Los números son inventados, pero el razonamiento es el que usarás para justificar tus criterios: ¿qué falló, faltaron libros porque estaban bajo otro término o sobraron porque se asignó materia a menciones?
+Puedes combinarla con temas: una sección abierta todo el año y un dosier temático con fecha. En ese caso, declara de forma visible qué envíos van a cada lugar y no muevas un texto de una vía a otra sin avisar a su autora, porque las expectativas de plazo son distintas. Revisa al menos una vez al año si la ventana sigue funcionando: si el plazo de respuesta real supera al anunciado de manera repetida, el anuncio miente, y es preferible cerrarla un tiempo y decirlo.
 
-El vocabulario controlado ayuda sobre todo con los que faltaban por sinónimos y con los que sobraban por homonimia. La especificidad y la regla de presencia sustancial actúan sobre el resto. No hay herramienta que mejore las dos a la vez sin trabajo humano.
+### Lo que una convocatoria enseña al equipo
 
-### Materias para obras de ficción
+Después del cierre, mira lo recibido como información, no solo como material. ¿Qué géneros dominan? ¿Cuántos envíos se salieron de las condiciones y en qué punto? Si muchos superan la extensión, quizá el límite no se veía; si llegan poemas a una convocatoria que los excluía, la exclusión estaba enterrada en el último párrafo. Cada error repetido de las autoras señala algo que corregir en el texto, no en ellas.
 
-La ficción merece un párrafo aparte porque el concepto de «trata de» se vuelve resbaladizo. Una novela sobre un pueblo minero puede contener amor, huelgas, enfermedad y migración. ¿Cuáles son materias?
+Anota también de dónde llegaron los envíos, si puedes preguntarlo sin pedir datos innecesarios. Con ello sabrás qué canales de difusión funcionan y a quién no estás alcanzando. Esta hoja de aprendizaje, de media página por convocatoria, hace que la siguiente sea mejor sin depender de la memoria de nadie, y es un insumo directo para la revisión anual de la línea y del calendario.
 
-Muchas bibliotecas separan tres preguntas: ¿qué forma o género es (novela, cuento, poesía, teatro)?, ¿para qué público se escribió?, ¿qué temas, lugares o épocas son tan centrales que una persona los buscaría? Las dos primeras se indizan casi siempre; la tercera depende de la política. Una política prudente evita convertir cada episodio en materia y reserva los temas para cuando sostienen la obra.
+### Antes de publicar, una prueba de envío
 
-La recomendación no es una preferencia mía: es una decisión que la institución debe tomar y escribir. Lo que no funciona es que unas novelas tengan seis materias y otras ninguna según quién las catalogó.
+Recorre tú mismo el camino que pedirás. Escribe un archivo de prueba, mándalo a la dirección o formulario, comprueba que llega, que recibes el acuse, que se puede abrir en el equipo de quien leerá y que el nombre del fichero no rompe nada. Hazlo también desde un teléfono, porque muchas personas escriben y envían desde él. Luego pide a alguien que no conozca el sistema que repita el proceso mientras tú observas sin intervenir.
 
-### Cuando dos catálogos se juntan
+Esta prueba de diez minutos detecta direcciones mal escritas, límites de tamaño, formularios que no guardan y respuestas automáticas que prometen lo contrario de lo que dice la convocatoria. Descubrirlo después del cierre significa que hubo personas que creyeron haber enviado y no llegaron a hacerlo, sin modo de saber cuántas fueron ni de reparar el daño con justicia. Anota el resultado de la prueba junto al calendario y repítela si cambias de herramienta.
 
-Las bibliotecas intercambian registros. Si cada una usó una lista distinta, un catálogo colectivo mostrará términos duplicados con ligeras diferencias. Hay dos estrategias: elegir una lista común y adaptar los registros, o mantener varias y declarar en cada registro cuál se usó, de modo que el sistema las trate por separado o las relacione mediante correspondencias.
-
-Las correspondencias entre vocabularios son tablas que dicen que un término de una lista equivale, aproximadamente o de modo más amplio, a uno de otra. Son útiles y falibles: dos términos que parecen iguales pueden tener alcances distintos. Cuando se usan, se revisan los casos dudosos y no se presentan como equivalencias exactas si no lo son.
-
-Para quien publica, esto explica por qué en sus metadatos conviene identificar siempre la lista de origen. Un término sin lista es una palabra suelta; el mismo término con su lista es un dato que otro sistema puede interpretar.
-
-### Un error frecuente al traducir listas
-
-Muchas bibliotecas parten de listas en inglés. Traducirlas palabra por palabra produce encabezamientos que nadie buscaría. Además, algunos conceptos no tienen equivalente exacto y otros tienen dos en español según el país. La adaptación seria compara alcances, consulta listas en español y decide caso por caso, con una nota que indique la correspondencia y sus diferencias. Es un trabajo lento, pero evita que el catálogo hable un idioma que sus usuarios no hablan.
-
-### Cómo se ve todo esto en la pantalla
-
-Un vocabulario bien mantenido se nota cuando una persona usa el catálogo. Escribe una palabra coloquial y el sistema le muestra, sin regañarla, el término que se emplea y cuántos libros hay. Abre el registro de un libro y puede tocar una materia para ver los demás de ese tema. Si el tema es muy amplio, encuentra los específicos ordenados; si es muy estrecho y hay poco, puede subir al genérico.
-
-Nada de eso ocurre por magia. Cada salto depende de una relación que alguien registró o de una remisión que alguien escribió. Cuando una de esas conexiones falta, el usuario no sabe que existía: simplemente concluye que la biblioteca no tiene nada. Es el fallo más silencioso de todos, y por eso las consultas sin resultados son un material de trabajo tan valioso. Revisarlas permite añadir remisiones, detectar términos nuevos y reconocer huecos de la colección, que son problemas distintos con soluciones distintas: los dos primeros se arreglan en el vocabulario y el último en la selección.
-
-Al leer una lista de consultas fallidas, conviene no confundir las causas. Una búsqueda sin resultados de «compostaje» puede deberse a que se usa otro término, a que no hay ningún libro o a que quien buscó escribió con una errata. Comprueba las tres antes de tocar nada, y deja por escrito cuál fue, porque el mismo síntoma volverá y ahorrarás el análisis.
+Cuando tengas dos o tres convocatorias cerradas, compáralas en una sola hoja: fecha de publicación, plazo anunciado, envíos recibidos, envíos que cumplían las condiciones y fecha real de respuesta. La comparación muestra, mejor que la memoria, cuánto plazo necesita tu comunidad y cuánto tiempo de lectura conviene reservar la próxima vez.
 
 ## Ejemplo guiado
 
-### Caso 1: Marta ordena las etiquetas de cocina
+Continuamos con Sobremesa; todos los datos son inventados.
 
-El caso es ficticio.
+**Antes.** «Envíanos tus textos sobre comida. Fecha límite: pronto.»
 
-**Antes.** En el catálogo hay: «Cocina» (14 registros), «cocinar» (6), «recetas» (22), «Gastronomia» (3) y «comida de casa» (5).
+**Paso 1: propósito del número.** Jimena escribe: «Queremos saber cómo la cocina guarda la memoria de las familias y los barrios, también cuando la memoria es incómoda».
 
-**Paso 1, mirar los libros.** Marta toma cinco de cada etiqueta. La mayoría son recetarios. Tres de «Gastronomia» son ensayos sobre la cultura de la comida.
+**Paso 2: tipo de convocatoria.** Temática, con un encargo para una historiadora local sobre los mercados del barrio, porque nadie lo enviará solo.
 
-**Paso 2, elegir lista.** La asociación adopta como referencia la lista de encabezamientos que usa la biblioteca municipal cercana, para poder intercambiar registros. Marta anota su nombre y la fecha de consulta.
+**Paso 3: fecha de salida y calendario inverso.** La salida es el 30 de junio. Jimena, Juan (maquetación) y Sara (lectura) calculan:
 
-**Paso 3, decidir.** «Cocina» queda como preferido para preparación y recetas; los ensayos culturales reciben el término de gastronomía que la lista ofrezca, con una nota de alcance que explique la diferencia. «cocinar», «recetas» y «comida de casa» pasan a remisiones.
+| Hito | Fecha límite | Responsable |
+| --- | --- | --- |
+| Distribución | 30 de junio | Juan |
+| Entrega a imprenta | 12 de junio | Juan |
+| Aprobación de pruebas | 5 de junio | Jimena |
+| Maqueta lista | 25 de mayo | Juan |
+| Textos editados y corregidos | 10 de mayo | Sara |
+| Respuesta a las autoras | 5 de abril | Sara |
+| Cierre de recepción | 25 de febrero | Jimena |
+| Publicación de la convocatoria | 25 de enero | Jimena |
 
-**Paso 4, aplicar.** Reasigna los registros y comprueba que ninguno quede con la forma antigua.
+Entre el cierre y la respuesta hay seis semanas; Sara estima treinta envíos a veinte minutos en primera lectura, unas diez horas, más la segunda de los diez mejores. Cabe.
 
-**Paso 5, probar.** Busca «recetas» y llegan los recetarios. Busca «gastronomía» y llegan los ensayos. Un recetario regional lleva además la subdivisión de lugar.
+**Paso 4: texto público.** «Sobremesa prepara su número de junio sobre cocina y memoria. Buscamos ensayo, crónica y relato de 1.500 a 3.000 palabras, inéditos, sobre lo que se transmite en una mesa y lo que se pierde. No publicamos recetas sin relato ni poesía. Envía un documento editable a la dirección de envíos con el asunto "Memoria" antes del 25 de febrero a las 23:59, hora local. Responderemos antes del 5 de abril. Pedimos autorización para publicar tu texto en este número y en su versión digital; conservas tus derechos para otros usos, según el acuerdo que firmaremos. No hay pago; cada autora recibirá dos ejemplares. Usamos tus datos solo para gestionar tu envío. Si necesitas enviarlo en otro formato por accesibilidad, escríbenos».
 
-**Después.** Dos términos preferidos, tres remisiones, una nota de alcance y un documento de decisiones de una página.
+**Paso 5: revisar.** Juan lee como autor y pregunta: ¿se admiten envíos simultáneos?, ¿se cuentan las notas en la extensión? Las respuestas se añaden: sí se admiten, avisando; las notas cuentan.
 
-El error que evitó fue fusionar todo en «Cocina», que habría borrado la diferencia entre aprender a guisar y estudiar lo que la comida significa.
+**Después.** El aviso nuevo es más largo, pero ahorra mensajes. Y el calendario tiene nombres: el 5 de abril no es una esperanza, sino un compromiso de Sara.
 
-### Caso 2: cinco libros, cinco fichas
+**Paso 6: prever el fallo.** ¿Qué pasa si al cierre hay ocho envíos? Sara acuerda no ampliar en silencio: el 26 de febrero decidirán si encargan dos textos a personas concretas, lo que no afecta a quienes ya enviaron.
 
-Libros ficticios, con términos de práctica que habría que cotejar con la lista oficial:
+### Segundo caso: un calendario que se rompe y se repara
 
-1. *Guía de aves del humedal*. Materia principal: Aves, con subdivisión de lugar. TG: Zoología. TR: Humedales.
-2. *Cómo se hace un fanzine*. Materia: Fanzines o el término que la lista admita. TG: Publicaciones. TR: Edición independiente.
-3. *Memorias de una maestra rural*. Materia: Maestros, con lugar y época; la forma, autobiografía. TR: Educación rural.
-4. *Huertos en el balcón*. Materia: Horticultura urbana. TG: Horticultura. TR: Agricultura en la ciudad.
-5. *Cuentos para antes de dormir* (narrativa). En una obra de ficción, muchas bibliotecas indizan forma y público más que tema: cuentos infantiles; materias temáticas solo si la lista lo prevé.
+El 10 de marzo, Sara informa de que llegaron cuarenta y ocho envíos en lugar de treinta. El cálculo de lectura pasa de unas diez horas a dieciséis, más la segunda ronda. El hito de respuesta del 5 de abril está en riesgo.
 
-El quinto caso muestra que la ficción plantea dificultades: un cuento sobre la amistad puede o no llevar esa materia según la política local. Marta anota la suya: en literatura infantil, máximo dos materias temáticas cuando el tema es claro.
+**Paso 1: medir.** Faltan seis horas extra de primera lectura y cuatro de segunda. Sara dispone de cuatro horas semanales; en las tres semanas y media que quedan hay unas catorce. No alcanza.
 
-### Caso 3: el ruido de una palabra
+**Paso 2: opciones.** Sumar una lectora externa con instrucciones, aplazar la respuesta dos semanas o reducir la segunda ronda a menos textos. Jimena descarta reducir la segunda ronda porque debilita los criterios. Invita a una lectora con la ficha, que declara no conocer a ninguno de los finalistas.
 
-En el catálogo de la asociación, «Mercurio» recupera un libro de química, uno de astronomía y una novela con un personaje así llamado. Marta añade calificadores según la lista, como el del metal y el del planeta, y no asigna materia a la novela por el nombre del personaje. Una búsqueda que antes traía tres cosas mezcladas ofrece ahora dos entradas claramente separadas.
+**Paso 3: comunicar.** No hace falta aviso si la fecha se cumple; en caso contrario, el 25 de marzo enviarán el aviso de nueva fecha.
 
-### Caso 4: una editorial propone materias
+**Paso 4: aprender.** Anotan que la estimación de envíos fue la causa y que para el próximo número usarán cuarenta y ocho como referencia, no treinta.
 
-Una editorial ficticia envía a la biblioteca la ficha de *Volver al barro: alfarería doméstica* con estas «materias»: «barro, manualidades top, relax, cerámica, regalo ideal, hazlo tú mismo».
-
-Marta separa. «Relax», «manualidades top» y «regalo ideal» no son materias: son argumentos de venta y, a lo sumo, palabras clave de tienda. «Barro» es demasiado ambiguo y describe un material. «Cerámica» y «alfarería» sí describen el contenido; debe comprobar cuál es el preferido en la lista y si el otro es una remisión. «Hazlo tú mismo» describe el enfoque práctico y quizá la lista tenga un término de forma o público que lo represente.
-
-La respuesta a la editorial no es un reproche. Le propone enviar tres campos separados: materias con la lista indicada, palabras clave libres y categoría comercial. Y le muestra el resultado esperado con un ejemplo. La editorial recibe así una instrucción que puede aplicar a todo su catálogo.
-
-**Antes:** seis etiquetas mezcladas. **Después:** dos materias controladas candidatas, tres palabras clave identificadas como tales y la decisión pendiente, escrita, sobre el término preferido.
+El caso muestra que un buen calendario no evita las sorpresas, pero permite detectarlas a tiempo, cuando todavía hay opciones.
 
 ## Práctica
 
-### Taller: construir un microtesauro y asignar materias
+**Materiales.** Tu línea editorial, un calendario, tu estimación de horas y una persona que lea la convocatoria como posible autora.
 
-**Materiales.** Cinco libros de tu colección o ficticios señalados; acceso a una lista de encabezamientos en línea de una biblioteca nacional o a un tesauro público, como el de la UNESCO; hoja de cálculo. Tiempo: 90 minutos.
+**Tiempo.** Unos 110 minutos.
 
-1. **Análisis (25 min).** Para cada libro, escribe con tus palabras tres conceptos.
-2. **Búsqueda (20 min).** Traduce cada concepto al término autorizado. Anota la lista, el término y la fecha de consulta. Si no hay término, escribe «sin equivalente» y no inventes.
-3. **Relaciones (20 min).** Para cada término, registra un genérico, un específico y un relacionado cuando la lista los ofrezca.
-4. **Remisiones (10 min).** Escribe tres palabras de usuario que deberían llevar a cada término.
-5. **Prueba (10 min).** Simula búsquedas: ¿qué encontraría quien escriba la palabra coloquial?
-6. **Cierre (5 min).** Anota dos dudas y quién podría resolverlas.
+1. **Propósito del número (10 min).** Dos frases.
+2. **Tipo y tema (15 min).** Elige y justifica.
+3. **Texto de la convocatoria (30 min).** Con todos los elementos de la lista.
+4. **Calendario inverso (30 min).** Desde la salida, con márgenes y responsables.
+5. **Lectura externa (15 min).** Pide que anote dudas sin explicaciones previas.
+6. **Revisión (10 min).** Responde las dudas en el texto y ajusta fechas.
 
-**Entregables.** `materias.md` con los cinco libros, `microtesauro.md` con los términos y sus relaciones.
-
-**Criterio de honestidad.** Separa los términos que copiaste de una lista de los que propusiste tú.
+**Entregables.** `convocatoria.md` y `calendario-inverso.md`.
 
 ## Ejercicios
 
-### 1. Sinonimia y ruido
+### 1. Lo que falta
 
-Para cada palabra, di si el problema sería silencio o ruido si no se controla: «coche y automóvil», «banco», «planta», «TV y televisión».
+Toma «Buscamos poemas, fecha límite en marzo» y escribe la lista de datos ausentes.
 
-**Criterio:** cada respuesta explica el mecanismo. **Pista:** dos palabras para una cosa provocan silencio; una palabra para dos cosas, ruido.
+**Criterio de aceptación:** al menos ocho, con la consecuencia de cada ausencia. **Pista:** piensa en quien quiere enviar y en quien debe leer.
 
-### 2. ¿Jerarquía o asociación?
+### 2. Calendario que no cabe
 
-Clasifica: «aves – gorriones», «cocina – nutrición», «árboles – bosques», «novela – novela histórica».
+La salida es en tres meses; lectura 6 semanas, edición 4, maquetación 3, pruebas 2, imprenta 3. Propón una solución.
 
-**Criterio:** justifica con la prueba «todo lo que es el específico es un caso del genérico». **Solución comentada:** la primera y la cuarta son jerárquicas; las otras dos son asociativas, porque un bosque no es un tipo de árbol.
+**Criterio de aceptación:** no ocultas el problema. **Solución comentada:** las etapas suman 18 semanas y solo hay unas 13; hay que mover la salida, reducir el número, encargar menos textos o solapar etapas con control.
 
-### 3. Especificidad
+### 3. Aviso de retraso
 
-Asigna materia a un libro sobre la restauración de sillas antiguas y explica por qué no basta «Muebles».
+Redacta el mensaje a quienes enviaron porque no cumplirás la fecha de respuesta.
 
-**Criterio:** menciona el nivel más preciso disponible y lo que perderían quienes busquen solo el general. **Pista:** piensa en dos usuarias con necesidades distintas.
+**Criterio de aceptación:** incluye nueva fecha y posibilidad de retirar. **Pista:** una sola razón, sin excusas.
 
-### 4. Nota de alcance
+### 4. Temática o abierta
 
-Redacta la nota de alcance para un término que dos voluntarios usarían de forma distinta.
+Elige para un primer número de una revista con dos lectoras y justifica.
 
-**Criterio:** dice qué incluye, qué excluye y adónde remite lo excluido.
+**Criterio de aceptación:** se apoya en capacidad de lectura y en coherencia. **Pista:** calcula minutos por texto.
 
-### 5. Revisar un término
+### 5. Difusión justa
 
-Elige un término que consideres desfasado y escribe cómo lo actualizarías.
+Lista cinco lugares de difusión que alcancen a personas fuera de tu círculo.
 
-**Criterio:** incluye documentación, consulta, remisión desde el antiguo y actualización de registros. **Pista:** no borres el camino de quien busca con la palabra vieja.
-
-### 6. Mide una búsqueda
-
-Con cinco o más registros propios, inventa una pregunta, decide qué libros serían pertinentes y ejecuta la búsqueda por materia. Calcula exhaustividad y precisión y explica las causas de cada fallo.
-
-**Criterio de aceptación:** se dan las dos fracciones, la lista de fallos y una corrección propuesta para cada tipo. **Pista:** decide qué es pertinente antes de buscar, o ajustarás el juicio al resultado. **Solución comentada:** si la exhaustividad es baja, revisa sinónimos y remisiones; si la precisión es baja, revisa materias asignadas a menciones.
-
-### Retomar el caso de Marta seis meses después
-
-Seis meses después, Marta revisa lo que pasó. Encuentra que dos voluntarios nuevos crearon «Cocina casera» y «Recetario» sin mirar la lista. No fue mala voluntad: el documento de decisiones existía, pero nadie lo tenía a mano al catalogar. La corrección no consiste en repetir la norma, sino en ponerla donde se trabaja: una hoja junto al puesto de catalogación, con los términos más usados, sus remisiones y la persona a quien preguntar. Además acuerda revisar una vez al mes los términos nuevos.
-
-La lección es que un vocabulario controlado es tanto un acuerdo entre personas como una lista. Si las reglas no están al alcance de quien cataloga, el control dura lo que dura la memoria de la última persona que las aprendió.
+**Criterio de aceptación:** cada lugar nombra a quién llega. **Pista:** piensa en quién no usa las redes que tú usas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Varias formas para un mismo tema | No se consulta la lista antes de crear | Buscar siempre el término y sus remisiones |
-| Materias demasiado generales | Comodidad | Aplicar especificidad |
-| Materia por una palabra del título | No se analizó el contenido | Leer índice e introducción |
-| Mezclar palabras clave y encabezamientos | Ambos describen el tema | Usar campos distintos |
-| Combinar subdivisiones a gusto | Falta leer reglas de la lista | Verificar aplicación permitida |
-| Cambiar un término en un solo registro | Falta de procedimiento | Actualizar todos y añadir remisión |
-| Jerarquías falsas | Confundir cercanía con inclusión | Aplicar la prueba de inclusión |
-| Indizar menciones pasajeras | Se cree que más materias ayudan | Exigir presencia sustancial |
+| Llegan textos que no sirven | Aviso vago | Declarar géneros, extensión y exclusiones |
+| Nadie sabe cuándo se responde | No hay plazo de respuesta | Fijar fecha y cumplirla o avisar |
+| El cierre es «pronto» | No se hizo calendario inverso | Calcular desde la salida |
+| Pruebas la víspera | Sin margen | Colocar colchones por etapa |
+| Se amplía el plazo sin aviso | Se atiende solo a quien pregunta | Comunicar a todos, con motivo |
+| Los derechos se discuten después | No se dijo qué se pide | Explicar usos y acordar por escrito |
 
-Los dos primeros son los que más degradan un catálogo con el tiempo y los menos visibles, porque cada registro aislado parece razonable. Solo al buscar se descubre que el tema está repartido. La prevención es simple y disciplinada: consultar antes de crear, y revisar de vez en cuando los términos con un solo registro.
+El error más grave es el silencio. Quien envió un texto y no recibe nada durante meses no sabe si llegó, si fue rechazado o si puede enviarlo a otra parte. Un acuse automático y una fecha cumplida cambian la experiencia por completo.
+
+El segundo es prometer lo que no se puede, como comentarios extensos a todos. Es preferible ofrecer menos y hacerlo bien.
 
 ## Autoevaluación
 
-**1. ¿Qué problema resuelve un vocabulario controlado?**
+**1. ¿Qué es un calendario inverso?**
 
 <details><summary>Respuesta</summary>
 
-Reduce el silencio producido por sinónimos y el ruido producido por palabras ambiguas, al fijar una forma preferida y remisiones, y al distinguir significados.
+Un plan que parte de la fecha de salida y resta etapas hacia atrás para saber cuándo debe empezar cada una.
 
 </details>
 
-**2. ¿Qué diferencia hay entre un encabezamiento y un tesauro?**
+**2. ¿Por qué declarar si se admiten envíos simultáneos?**
 
 <details><summary>Respuesta</summary>
 
-El encabezamiento es un término normalizado de una lista; el tesauro es un vocabulario que además declara relaciones de equivalencia, jerarquía y asociación entre términos.
+Porque condiciona lo que la autora puede hacer con su texto mientras espera y evita conflictos si otro lugar lo acepta.
 
 </details>
 
-**3. ¿Cómo sabes si dos términos tienen relación jerárquica?**
+**3. ¿Dónde se colocan los márgenes?**
 
 <details><summary>Respuesta</summary>
 
-Si todo lo que cae bajo el específico es un ejemplo o una parte del genérico. Si solo son cercanos, la relación es asociativa.
+Antes de los hitos críticos, repartidos, no solo al final.
 
 </details>
 
-**4. ¿Qué significa especificidad?**
+**4. ¿Qué dos mitades tiene una convocatoria?**
 
 <details><summary>Respuesta</summary>
 
-Elegir el término tan preciso como el contenido: ni más amplio, que diluye, ni más estrecho, que excluye parte de la obra.
+La invitación, que dice qué se busca y por qué, y las condiciones, que dicen cómo, cuándo y con qué efectos.
 
 </details>
 
-**5. ¿Por qué una mención no basta como materia?**
+**5. ¿Qué haces si no podrás responder en plazo?**
 
 <details><summary>Respuesta</summary>
 
-Porque quien busca ese tema espera que la obra lo trate con sustancia; las menciones producen ruido.
+Avisar antes del vencimiento con la nueva fecha y ofrecer retirar el texto.
 
 </details>
 
-**6. ¿Para qué sirve una nota de alcance?**
+**6. ¿Por qué cuidar dónde difundes?**
 
 <details><summary>Respuesta</summary>
 
-Explica cómo se usa un término en ese vocabulario, qué incluye y qué remite a otro, evitando interpretaciones personales.
+Porque quien ve el aviso determina quién puede enviar; una difusión estrecha reproduce el círculo del equipo.
 
 </details>
 
-**7. ¿Qué haces si la lista no tiene el término que necesitas?**
+**7. ¿Cuándo usarías un encargo?**
 
 <details><summary>Respuesta</summary>
 
-Buscar un término más amplio aceptado, anotar la duda y seguir el procedimiento de la institución para proponer uno nuevo, sin inventarlo y mezclarlo en silencio.
-
-</details>
-
-**8. ¿Cómo actualizar un término ofensivo sin perder resultados?**
-
-<details><summary>Respuesta</summary>
-
-Documentar, decidir un preferido nuevo, mantener el antiguo como remisión cuando ayude a recuperar y actualizar todos los registros.
+Cuando necesitas un asunto o una voz que probablemente no llegará por convocatoria, asumiendo las condiciones que ofreces.
 
 </details>
 
@@ -412,72 +364,81 @@ Documentar, decidir un preferido nuevo, mantener el antiguo como remisión cuand
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Vocabulario controlado | controlled vocabulary | Lista de términos con reglas de forma y uso. |
-| Encabezamiento de materia | subject heading | Término normalizado que indica el tema. |
-| Tesauro | thesaurus | Vocabulario controlado con relaciones entre términos. |
-| Término preferido | preferred term | Forma que se usa en los registros. |
-| Remisión | cross-reference | Envío de un término no usado al preferido. |
-| Término genérico | broader term | Término más amplio que incluye a otro. |
-| Término específico | narrower term | Término incluido en uno más amplio. |
-| Término relacionado | related term | Término asociado sin jerarquía. |
-| Nota de alcance | scope note | Explicación del uso de un término. |
-| Especificidad | specificity | Ajuste de la precisión del término al contenido. |
+| Convocatoria | call for submissions | Anuncio que invita a enviar textos con condiciones. |
+| Encargo | commission | Petición directa de un texto a una persona. |
+| Calendario inverso | backward schedule | Plan calculado desde la fecha de salida hacia atrás. |
+| Hito | milestone | Fecha en que debe completarse una etapa con un entregable. |
+| Margen | buffer | Tiempo reservado para imprevistos entre etapas. |
+| Envío simultáneo | simultaneous submission | Texto enviado a la vez a varios lugares. |
+| Acuse de recibo | acknowledgment | Confirmación de que un envío llegó. |
+| Plazo de respuesta | response time | Fecha comprometida para decidir sobre un envío. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `materias.md`: una lista de encabezamientos para cinco libros, con términos amplios y específicos relacionados.
+El artefacto es `convocatoria.md` junto con `calendario-inverso.md`: el texto de la convocatoria y el calendario desde la fecha de salida, con responsables.
 
 Lista de verificación:
 
-- Cinco libros identificados, con análisis de contenido.
-- Materias con la lista de referencia y la fecha de consulta.
-- Al menos un genérico y un específico o relacionado por libro, cuando exista.
-- Remisiones desde palabras de usuario.
-- Distinción entre términos tomados y términos propuestos.
-- Una nota de alcance y una duda abierta.
+- Todos los elementos de la convocatoria están presentes.
+- Plazos de envío y de respuesta con fecha.
+- Derechos, pago y datos explicados con claridad.
+- El calendario cuenta desde la salida y tiene márgenes.
+- Cada hito tiene responsable y los críticos sustituto.
+- Una persona externa leyó el texto y sus dudas se resolvieron.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Palabras libres sin lista ni relaciones. |
-| Suficiente | Materias coherentes con fuente y relaciones básicas. |
-| Sólido | Además prueba búsquedas, justifica especificidad y documenta sesgos o huecos de la lista. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Convocatoria | Incompleta o vaga | Completa y legible | Anticipa dudas y accesibilidad |
+| Calendario | Sin fechas o sin orden | Inverso con responsables | Con márgenes, sustitutos y alternativas |
+| Trato | No se compromete respuesta | Fecha de respuesta | Plan de aviso ante incumplimiento |
 
 ## Límites
 
-Las listas de encabezamientos y sus reglas varían por país y por institución; esta clase no reproduce ninguna y los términos de los ejemplos son de práctica. No enseñamos a construir un tesauro completo ni a modelar datos en SKOS. La adaptación de listas extranjeras requiere trabajo lingüístico: una traducción literal no siempre es el término natural en español, y los usos cambian entre países.
+Esta clase no define la ficha de evaluación ni las respuestas, que llegan en la siguiente. Las cláusulas de derechos, los pagos y el tratamiento de datos dependen de la ley aplicable y de cada acuerdo; no es asesoría legal y conviene revisarlos con quien sepa. Las bases de concursos y premios tienen reglas propias y no son lo mismo que una convocatoria de revista.
 
-### ¿Puedo pedir a una IA las materias?
+Las plataformas para recibir envíos cambian sus funciones y condiciones: verifica su vigencia. Si usas inteligencia artificial para redactar el aviso, comprueba cada fecha y condición, porque puede inventar requisitos, y decláralo. No cargues textos ni datos de autoras en servicios externos sin autorización. Para la accesibilidad, publica la convocatoria como texto en una página, no solo como imagen o cartel, y ofrece una vía alternativa de envío.
 
-Puede sugerir candidatos útiles para orientar la búsqueda, pero con frecuencia produce encabezamientos con apariencia oficial que no existen en la lista. Si la usas, decláralo y comprueba cada término en la fuente. No cargues nada sin verificar.
+### ¿Cobrar por enviar es aceptable?
 
-### ¿Sirve una lista propia inventada por la biblioteca?
+Depende de la comunidad y la publicación; genera debate. Si lo haces, explica el destino del dinero, ofrece exenciones y no lo presentes como condición de publicación si no lo es.
 
-Puede servir en una colección muy pequeña y aislada, siempre que tenga reglas escritas, remisiones y una persona responsable. Su coste aparece al crecer o al compartir: los registros no se entienden fuera y habrá que convertirlos. Por eso suele ser mejor adoptar una lista existente y añadir solo las remisiones y los pocos términos locales que de verdad falten, marcados como locales.
+### ¿Cuánto debe durar el plazo de envío?
 
-Sobre accesibilidad e inclusión: ofrece remisiones desde las palabras que usan las personas de tu comunidad, incluidas las formas regionales, y evita que el catálogo obligue a conocer jerga. Sobre derechos: las listas y tesauros pueden tener condiciones de reutilización; consúltalas antes de copiar grandes partes.
+Lo suficiente para que alguien que no tenía el texto escrito pueda hacerlo; la duración adecuada depende del género y la extensión. Pregunta a autoras de tu comunidad.
+
+### ¿Puedo publicar la convocatoria antes de saber la imprenta?
+
+Puedes, si la salida está holgada, pero no prometas detalles que dependan de ella, como el formato exacto o los ejemplares. Pide el presupuesto y el plazo de impresión antes de fijar la fecha de salida.
+
+### ¿Qué hago si casi nadie envía?
+
+Revisa primero dónde y cuándo difundiste, y si el plazo fue suficiente. Luego revisa si el tema era demasiado estrecho. Encargar es legítimo; rebajar los criterios en silencio no lo es. Si decides ampliar, hazlo con un aviso general y antes del cierre.
+
+### ¿Y si alguien envía fuera de plazo?
+
+Decide antes y aplica a todos. Lo más claro es no admitirlo y ofrecer la siguiente convocatoria. Si decides admitir un envío tardío por una causa acreditada, hazlo con una regla escrita que valga para cualquiera en la misma situación.
 
 ## Fuentes
 
-- ISO 25964-1 y 25964-2, *Information and documentation. Thesauri and interoperability with other vocabularies*. Qué respalda: estructura y relaciones de tesauros. (sugerida, no consultada en esta versión)
-- W3C, *SKOS Simple Knowledge Organization System Reference*, recomendación de 2009. Qué respalda: la representación de vocabularios como datos. (sugerida, no consultada en esta versión)
-- Library of Congress, *Library of Congress Subject Headings*. Qué respalda: la existencia de una lista de referencia internacional. (sugerida, no consultada en esta versión)
-- Biblioteca Nacional de España, encabezamientos de materia. Qué respalda: una lista en español de uso institucional. (sugerida, no consultada en esta versión)
-- Carmen Rovira y Jorge Aguayo, *Lista de encabezamientos de materia para bibliotecas*. Qué respalda: la tradición hispanoamericana de listas. (sugerida, no consultada en esta versión)
-- UNESCO, *UNESCO Thesaurus*. Qué respalda: un tesauro público con relaciones para practicar. (sugerida, no consultada en esta versión)
+- Committee on Publication Ethics (COPE), *Core Practices*. Qué respalda: procesos editoriales transparentes y comunicados a las autoras (sugerida, no consultada en esta versión).
+- Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: la publicación visible de instrucciones para autores, cargos y licencias en revistas académicas (oficial, consultada el 2026-12-26).
+- The University of Chicago Press, *The Chicago Manual of Style*, edición vigente. Qué respalda: la relación entre autoras, editores y calendarios de producción (sugerida, no consultada en esta versión).
+- Judith Butcher, Caroline Drake y Maureen Leach, *Butcher's Copy-editing*, Cambridge University Press. Qué respalda: la planificación de etapas de edición y pruebas (sugerida, no consultada en esta versión).
+- Creative Commons, sitio oficial de la organización sobre sus licencias. Qué respalda: las opciones de licencia que pueden pedirse o ofrecerse (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Los vocabularios controlados se cruzan con Control de autoridades, que aplica la misma lógica de forma preferida y remisiones a nombres de personas y entidades, y con Indexación de libros: índices analíticos, que la lleva al interior de un libro. La relación con la venta se estudió en Palabras clave y categorías en tiendas.
+Esta clase usa el ritmo de Periodicidad, números y volúmenes y los criterios de Línea editorial y consejo editorial. Su continuación natural es Gestión de colaboraciones y evaluación, donde los envíos se registran, se leen y se responden, y Producción de un número, que consume el calendario que acabas de construir.
 
-La siguiente clase, Catalogación descriptiva: RDA e ISBD, pasa de decir de qué trata un libro a registrar qué es: su título, su responsabilidad, su edición y todo lo que permite identificar esta manifestación y no otra.
+Antes de avanzar, pide a alguien que encuentre en tu convocatoria la fecha límite en menos de diez segundos. Si no puede, reordena el texto.
 
 ---
 
 <div align="center">
 
-**[← Clase 30.03](../../30/03/README.md) · [📘 Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.05 →](../../30/05/README.md)**
+**[← Clase 30.03](../../30/03/README.md) · [📘 Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 30.05 →](../../30/05/README.md)**
 
-[⏮ Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [Bloque 31 ⏭](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+[⏮ Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [Bloque 31 ⏭](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

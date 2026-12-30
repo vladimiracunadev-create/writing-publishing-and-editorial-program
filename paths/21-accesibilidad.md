@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md) · clases 25.01–25.24
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
-- [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) · clases 35.01–35.18
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) · clases 27.01–27.22
+- [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md) · clases 26.01–26.24
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 49.01–49.14
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
+- [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md) · clases 36.01–36.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -39,75 +39,75 @@ Seis etapas que recorren digital, impreso, audio, gestión y auditoría.
 
 ### Etapa 1 · Principios y marco normativo
 
-**Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
+**Partes:** [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
-- [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
-- [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md)
-- [26.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/26/16/README.md)
-- [26.01 · Del libro físico al libro digital](../classes/26/01/README.md)
-- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
+- [27.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/27/10/README.md)
+- [27.14 · Dislexia, baja visión y otras necesidades](../classes/27/14/README.md)
+- [27.16 · Normativa de accesibilidad: European Accessibility Act y otras](../classes/27/16/README.md)
+- [27.01 · Del libro físico al libro digital](../classes/27/01/README.md)
+- [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+- [27.12 · Estructura semántica y orden de lectura](../classes/27/12/README.md)
 
 **Evidencia al cerrar la etapa:** resumen comentado de los principios WCAG y de EPUB Accessibility, y mapa de obligaciones según mercado (verificar normativa vigente).
 
 ### Etapa 2 · EPUB accesible
 
-**Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
+**Partes:** [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
-- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
-- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
-- [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
-- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
-- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
-- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [27.04 · CSS para ebooks y compatibilidad en lectores](../classes/27/04/README.md)
+- [27.05 · Navegación, tabla de contenido y landmarks](../classes/27/05/README.md)
+- [27.11 · Texto alternativo y descripciones de imágenes](../classes/27/11/README.md)
+- [27.15 · Metadatos de accesibilidad](../classes/27/15/README.md)
+- [27.07 · Validación con EPUBCheck](../classes/27/07/README.md)
+- [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
 
 **Evidencia al cerrar la etapa:** EPUB con texto alternativo, navegación completa, metadatos de accesibilidad y validación sin errores.
 
 ### Etapa 3 · PDF, tipografía e impreso adaptado
 
-**Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) y [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md)
+**Partes:** [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) y [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
-- [26.09 · PDF accesible](../classes/26/09/README.md)
-- [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-- [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
-- [25.08 · Cubierta: composición, color y lectura](../classes/25/08/README.md)
-- [25.23 · Libros accesibles impresos: braille y letra grande](../classes/25/23/README.md)
+- [27.09 · PDF accesible](../classes/27/09/README.md)
+- [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+- [26.05 · Espaciado: interletra, interlínea, justificación](../classes/26/05/README.md)
+- [26.08 · Cubierta: composición, color y lectura](../classes/26/08/README.md)
+- [26.23 · Libros accesibles impresos: braille y letra grande](../classes/26/23/README.md)
 
 **Evidencia al cerrar la etapa:** PDF etiquetado con orden de lectura y propuesta de edición en letra grande o braille.
 
 ### Etapa 4 · Audio y oralidad accesibles
 
-**Partes:** [Parte 35 · Audiolibro y oralidad](../partes/35-audiolibro-y-oralidad.md) y [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
+**Partes:** [Parte 36 · Audiolibro y oralidad](../partes/36-audiolibro-y-oralidad.md) y [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
-- [35.03 · Adaptar un texto para el oído](../classes/35/03/README.md)
-- [26.17 · Audiolibros accesibles y sincronización](../classes/26/17/README.md)
-- [35.16 · Accesibilidad en audio](../classes/35/16/README.md)
-- [35.09 · Estándares técnicos de entrega (ACX y otros)](../classes/35/09/README.md)
-- [35.10 · Metadatos y archivos de audio](../classes/35/10/README.md)
-- [35.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/35/13/README.md)
+- [36.03 · Adaptar un texto para el oído](../classes/36/03/README.md)
+- [27.17 · Audiolibros accesibles y sincronización](../classes/27/17/README.md)
+- [36.16 · Accesibilidad en audio](../classes/36/16/README.md)
+- [36.09 · Estándares técnicos de entrega (ACX y otros)](../classes/36/09/README.md)
+- [36.10 · Metadatos y archivos de audio](../classes/36/10/README.md)
+- [36.13 · Voces sintéticas: ventajas, riesgos y ética](../classes/36/13/README.md)
 
 **Evidencia al cerrar la etapa:** capítulo con audio y texto sincronizado (conceptual) y ficha técnica de entrega.
 
 ### Etapa 5 · Ética, gestión y calidad
 
-**Partes:** [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) y [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md)
+**Partes:** [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) y [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md)
 
-- [48.01 · Ética editorial: principios](../classes/48/01/README.md)
-- [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md)
-- [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md)
-- [48.14 · Política institucional de ética editorial](../classes/48/14/README.md)
-- [24.27 · QA digital](../classes/24/27/README.md)
-- [24.23 · Automatización editorial: macros, scripts y plantillas](../classes/24/23/README.md)
+- [49.01 · Ética editorial: principios](../classes/49/01/README.md)
+- [49.03 · Representación, diversidad e inclusión](../classes/49/03/README.md)
+- [49.04 · Sensibilidad cultural y lectores sensibles](../classes/49/04/README.md)
+- [49.14 · Política institucional de ética editorial](../classes/49/14/README.md)
+- [25.27 · QA digital](../classes/25/27/README.md)
+- [25.23 · Automatización editorial: macros, scripts y plantillas](../classes/25/23/README.md)
 
 **Evidencia al cerrar la etapa:** política de accesibilidad de una editorial y procedimiento de control de calidad.
 
 ### Etapa 6 · Pruebas con usuarios y auditoría
 
-**Partes:** [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
+**Partes:** [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
-- [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md)
-- [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md)
-- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [27.13 · Lectores de pantalla y pruebas con usuarios](../classes/27/13/README.md)
+- [27.22 · Auditoría de accesibilidad de un libro existente](../classes/27/22/README.md)
+- [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
 
 **Evidencia al cerrar la etapa:** informe de auditoría con hallazgos priorizados y plan de corrección.
 

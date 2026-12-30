@@ -1,373 +1,403 @@
 <div align="center">
 
-# 📗 Clase 48.06 — Conflictos de interés
+# 📗 Clase 48.06 — Documentación de software y APIs
 
-**Bloque 48 · Ética, sostenibilidad y responsabilidad editorial · clase 6 de 14**
+**Bloque 48 · Edición educativa, técnica y especializada · clase 6 de 17**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 48.05](../../48/05/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.07 →](../../48/07/README.md)**
+**[← Clase 48.05](../../48/05/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.07 →](../../48/07/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
 
 ## Antes de empezar
 
-En Ética editorial: principios aprendiste que la independencia del juicio es uno de los principios que una editorial debe proteger. En Censura, autocensura y libertad de expresión viste que la presión puede venir de fuera. Esta clase trata de la presión que viene de dentro, a veces sin que nadie la note: el interés propio de quien decide. De Edición institucional y corporativa traes la idea de que quien paga un libro puede querer influir en él, y de Integridad académica y autoría, que la firma debe reflejar el trabajo y no los favores.
+En Edición técnica: manuales y documentación escribiste un procedimiento para alguien frente a un objeto. Ahora el objeto es un programa, quien lee suele ser otra persona que programa, y el producto puede cambiar cada semana. Vas a necesitar la idea de una acción por paso y la de probar el texto, además del control de versiones que se trató en Control de cambios en Word y Google Docs y las herramientas de texto plano como Markdown que viste en la parte de software editorial.
 
-El caso conductor es inventado. Carmen Ríos dirige una colección de ensayo y forma parte del comité que decide qué se publica. Lleva dos años trabajando en un libro propio sobre ciudades y le gustaría que apareciera en la colección que ella dirige. Además, el prologuista propuesto es su antiguo director de tesis, y el diseño de la cubierta lo haría la empresa de su pareja. Nada de esto es ilegal en el ejemplo. Todo es sospechoso de poder influir.
+El caso conductor, inventado. Una biblioteca municipal ofrece a otras instituciones una interfaz para consultar su catálogo. La programadora Sara Ortiz entrega a la editora Tamara Robledo un archivo que dice: «GET /libros devuelve libros. Acepta filtros. Ver código». Un equipo de una escuela intentó usarlo y abrió once consultas al soporte, casi todas sobre lo mismo: cómo buscar por título y qué pasa cuando no hay resultados.
 
-Vas a producir `registro-intereses.md`: un registro de intereses de un equipo editorial con medidas de gestión. Lo que se evalúa no es si tienes intereses, porque todos los tenemos, sino si sabes verlos, declararlos y neutralizar su efecto.
+Vas a producir un archivo llamado `doc-endpoint.md`: la página de un punto de acceso con propósito, petición, respuesta, errores, versión y ejemplo probado, más una nota de versión y la lista de cómo se mantendrá.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Definir conflicto de interés y distinguir conflicto real, potencial y percibido.
-2. Identificar intereses económicos, personales, profesionales e intelectuales en un equipo editorial.
-3. Explicar por qué declarar no equivale a resolver ni a confesar culpa.
-4. Elegir una medida proporcionada: declaración, segunda revisión, abstención, separación de funciones o renuncia.
-5. Redactar una declaración clara y un registro con fecha, decisión y responsable.
-6. Detectar señales de un conflicto oculto y responder sin prejuzgar.
-7. Diseñar una regla de colección que permita publicar obras de quien la dirige con garantías.
+1. Distinguir tutorial, guía práctica, referencia y explicación, y decidir qué necesita quien lee.
+2. Explicar qué es una API, una petición, una respuesta y un código de estado a alguien que no programa.
+3. Documentar un punto de acceso con parámetros, ejemplos, errores y versión.
+4. Escribir ejemplos de código que se puedan ejecutar y mantener sin exponer secretos.
+5. Aplicar un versionado y redactar notas de cambios que permitan decidir si actualizar.
+6. Organizar la edición de documentación en texto plano con revisión y control de cambios.
+7. Planificar la prueba de la documentación con alguien que no conozca el producto.
 
 ## Por qué importa
 
-Una decisión editorial mueve dinero, prestigio y trabajo: qué libro se publica, a quién se encarga una traducción, qué autor recibe el mejor calendario, qué proveedor imprime. Cuando la persona que decide se beneficia de una de las opciones, el lector, el autor rechazado y los compañeros no pueden saber si ganó la mejor o la más conveniente. La desconfianza daña incluso cuando la elección fue buena.
+La documentación es parte del producto. Una interfaz sin ella obliga a cada integrador a adivinar, a preguntar o a leer el código. Las consultas repetidas al soporte son el síntoma más barato de medir: cada una señala algo que el texto no dijo o no dejó encontrar.
 
-Además, el sesgo suele ser invisible para quien lo tiene. Uno cree haber juzgado con rigor y encuentra cualidades donde quiere encontrarlas. Por eso los procedimientos no confían en la buena voluntad: crean distancia.
+El problema específico de este campo es el tiempo. Un libro impreso se corrige en la siguiente edición; una documentación desactualizada engaña hoy. Un ejemplo que ya no funciona hace que la persona desconfíe de todos los demás.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Interés secundario | Beneficio o vínculo ajeno al criterio de la decisión | Puede inclinar el juicio sin que se note |
-| Declaración | Se informa por escrito antes de decidir | Permite aplicar medidas y revisar |
-| Abstención | La persona se aparta de la decisión | Rompe la vía de influencia |
-| Revisión independiente | Otra persona sin vínculo evalúa | Aporta un juicio no capturado |
-| Registro | Lista viva de intereses y medidas | Deja trazabilidad y evita olvidos |
-| Percepción | Lo que un observador razonable creería | La confianza también importa |
+| Tipo de documento | Responde a una necesidad concreta | Evita mezclar enseñar, resolver y consultar |
+| Referencia | Describe de forma completa y uniforme | Permite confiar sin leer el código |
+| Ejemplo ejecutable | Muestra una petición y su respuesta reales | Se copia y se adapta con menos errores |
+| Versión | Identifica qué texto corresponde a qué producto | Evita seguir instrucciones obsoletas |
+| Docs como código | Texto y cambios en el mismo flujo | Reduce el desfase |
 
 ## La idea, paso a paso
 
-### Qué es un conflicto de interés
+### Qué es una API, explicado sin programar
 
-Un **conflicto de interés** es una situación en la que un interés secundario, como dinero, relación, reputación o convicción, puede influir en un juicio que debe guiarse por un interés principal, como la calidad del libro, la veracidad de una obra o el trato justo a las personas. El International Committee of Medical Journal Editors (ICMJE) lo describe en esos términos para la publicación biomédica y añade que la percepción de un conflicto importa tanto como el conflicto real.
+Una **interfaz de programación de aplicaciones**, o API, es un acuerdo sobre cómo un programa puede pedirle algo a otro. En el caso de la biblioteca, el programa de la escuela pregunta «dame los libros cuyo título contenga "río"» y el programa de la biblioteca contesta con una lista. No hace falta abrir la web ni hacer clic: la conversación ocurre entre programas.
 
-Fíjate en las palabras «puede influir». No dicen «influyó» ni «la persona hizo algo mal». El conflicto es un riesgo, una estructura, no una falta. Una persona honrada puede tenerlo y gestionarlo bien. Lo reprochable suele ser esconderlo, no tenerlo.
+En las API web que siguen el estilo más común, la pregunta es una **petición** con un método, que indica la intención, como GET para consultar; una ruta, que indica el recurso, como /libros; y, a veces, parámetros. La **respuesta** lleva un **código de estado**, un número que resume el resultado, y un cuerpo con datos, a menudo en formato JSON. Un 200 suele significar que la consulta salió bien; la familia de los 400 señala un problema con la petición; la de los 500, un problema del servidor.
 
-El interés principal cambia según el oficio. Para un comité de selección, es elegir buenas obras con criterios iguales para todas. Para un corrector, es servir al texto. Para quien asigna encargos, es elegir a la persona adecuada en condiciones justas. Cuando nombres un conflicto, di siempre frente a qué deber se produce. «Carmen tiene un conflicto» no dice nada; «Carmen tiene interés en que su libro se publique y participa en la decisión de qué se publica» dice exactamente qué hay que resolver.
+Quien edita no necesita programar la API. Sí necesita entender qué se pide, qué se obtiene y qué puede salir mal, lo suficiente para detectar que el texto no lo dice.
 
-### Por qué el juicio se inclina sin avisar
+### Cuatro tipos de documentación
 
-Las personas no suelen notar el peso de su propio interés. Lo más común no es decir «voy a favorecer a mi amiga», sino leer su manuscrito con una paciencia que no darías a otro. Encuentras en sus defectos una intención, das más tiempo a sus argumentos, aceptas sus plazos, interpretas su silencio como confianza. Al otro extremo, con un rival, cada error confirma lo que pensabas de él. El mecanismo es el mismo: el vínculo decide antes y la lectura busca razones.
+![Cuatro cuadrantes según el marco Diátaxis: tutorial, guía práctica, referencia y explicación, cada uno para una necesidad distinta](../../../assets/diagramas/clases/48-06-1.svg)
 
-Por eso un remedio basado en «esfuérzate por ser neutral» funciona mal. Quien más convencido está de su imparcialidad puede ser quien menos la revisa. Las medidas útiles no piden virtud: cambian quién ve qué y quién decide. Una rúbrica escrita antes de leer también ayuda, porque obliga a puntuar aspectos concretos y deja menos sitio para preferencias que aparecen después.
+La figura recoge la distinción que propone el marco Diátaxis: tutoriales orientados al aprendizaje, guías prácticas orientadas a una tarea, referencia orientada a la información y explicación orientada a la comprensión. Lo que se ve es que responden a preguntas diferentes de una misma persona en momentos distintos. La conclusión para Tamara es que la frase «Ver código» no cubre ninguno. La matriz es una herramienta de organización, no un molde obligatorio: un proyecto pequeño puede tener una sola página con secciones bien separadas, y algunos contenidos quedan en una frontera.
 
-**Ejemplo.** Un editor evalúa dos manuscritos sobre el mismo tema, uno de un antiguo socio. Con rúbrica y puntuaciones por separado, la comparación muestra que otorgó al socio más puntos en «potencial» y menos exigencia en «fuentes». La rúbrica no elimina el sesgo, pero lo hace visible para una segunda persona.
+Un **tutorial** lleva de la mano por un camino seguro: «consulta tu primer libro». Una **guía práctica** resuelve algo concreto: «cómo paginar una búsqueda grande». La **referencia** enumera cada parámetro sin dramatismo. La **explicación** cuenta por qué los resultados se ordenan por relevancia y no por fecha.
 
-**Contraejemplo.** Un comité decide por conversación abierta, sin criterios. El miembro con interés habla primero y con entusiasmo; los demás ajustan su juicio al suyo. Aunque no vote, su voz ha decidido. Aquí ni la declaración ni la abstención formal evitan la influencia.
+Mezclarlos produce el texto que todos conocen: la referencia interrumpida por historias, o el tutorial que se desvía a enumerar veinte opciones antes de dejarte probar una.
 
-### Qué tipos de interés existen
+### Explicar y referir
 
-**Económico.** Participación en una empresa, honorarios, regalías, comisiones, un contrato de consultoría. Es el más fácil de ver y, aun así, muchos se omiten porque parecen pequeños.
+La referencia se escribe con uniformidad casi austera: cada parámetro con su nombre, tipo, si es obligatorio, valor por defecto, límites y ejemplo. La explicación puede discutir alternativas, advertir sobre malentendidos y contar el diseño. Cambia el tono y cambia la forma de leer: la referencia se consulta buscando un nombre; la explicación se lee seguida.
 
-**Personal.** Pareja, familia, amistad íntima, enemistad. Una rivalidad distorsiona tanto como un afecto. Quien evalúa el libro de alguien con quien tuvo un pleito no está en posición neutral.
+Un defecto frecuente en referencia es la descripción que repite el nombre: «limit: el límite». Dice mejor: «limit: cantidad máxima de resultados por página. Entero entre 1 y 100. Si se omite, se devuelven 20». Los valores de este ejemplo son inventados; en un proyecto real se toman del código o de quien lo mantiene y se verifican.
 
-**Profesional.** Relaciones de dependencia: antiguos directores de tesis, jefes, colaboradores recientes, personas que pueden decidir sobre tu carrera. También la competencia: evaluar un proyecto que trata el mismo tema que el tuyo.
+### La página de un punto de acceso
 
-**Intelectual o de convicción.** Una posición firme en un debate puede hacerte juzgar con dureza a quien la contradice. No es ilegítimo tener ideas; conviene reconocerlo cuando evalúas un libro que las ataca.
+![Secuencia de lectura de una página de documentación de un punto de acceso: propósito, autenticación, petición, respuesta, errores y versión](../../../assets/diagramas/clases/48-06-3.svg)
 
-**Institucional.** La editorial misma tiene intereses: un patrocinador, un accionista, una universidad que la financia. Una guía de salud pagada por un laboratorio tiene un conflicto aunque ningún empleado gane nada.
+La secuencia muestra el orden en que suele leer quien integra: para qué sirve, cómo identificarse, qué enviar, qué recibir y qué puede salir mal. Lo que sostiene es que la respuesta y los errores son tan parte del contrato como la petición. La figura deja de valer en interfaces que no son de petición y respuesta, como las que envían eventos; ahí habrá que describir cuándo llegan y en qué orden.
 
-### Real, potencial y percibido
+La página de Tamara debe decir: propósito; método y ruta; autenticación; parámetros con tipo, obligatoriedad y límites; ejemplo de petición; ejemplo de respuesta; descripción de los campos; errores con causa y solución; paginación; límites de uso si existen; y versión.
 
-Un conflicto es **real** cuando el interés ya toca una decisión en curso. Es **potencial** cuando podría tocarla si las circunstancias cambian: Carmen todavía no ha presentado su libro, pero lo hará. Es **percibido** cuando un observador razonable, con la información disponible, creería que puede influir, aunque en los hechos no lo haga.
+### Ejemplos ejecutables
 
-![Comparación entre un conflicto real, uno potencial y uno percibido, para saber qué respuesta corresponde a cada uno](../../../assets/diagramas/clases/48-06-3.svg)
+Un ejemplo vale cuando se puede copiar, pegar y ver algo. Usa datos ficticios pero verosímiles y marcados como tales. Nunca incluyas claves, contraseñas o tokens reales: usa marcadores evidentes como TU_CLAVE, y explica de dónde se obtiene la propia. Publicar un secreto en un ejemplo es un incidente, no una errata; se revoca, no solo se borra.
 
-La comparación ordena los tres estados. Sostiene que la respuesta se adapta: ante lo real, una medida inmediata; ante lo potencial, una preparada; ante lo percibido, al menos transparencia y una explicación. No debe leerse como si lo percibido fuera menos serio: la confianza de autores y lectores también se protege. Deja de valer cuando «percibido» se usa para descartar un reproche sin mirar los hechos.
+Muestra la petición completa y la respuesta correspondiente, de modo que se puedan comparar campo por campo. Muestra además el caso vacío: cuando no hay resultados, la respuesta de la biblioteca es una lista vacía con código 200, no un error. Esta frase habría evitado varias de las once consultas.
 
-### Cómo detectar lo que nadie declara
+Los ejemplos deben ejecutarse regularmente. Muchos equipos los prueban de forma automática contra un entorno de prueba; aunque sea manual, registra la fecha y la versión en que se probaron.
 
-Muchas personas no declaran porque no saben que deben hacerlo o porque no reconocen su vínculo como interés. Conviene preguntar en concreto. En lugar de «¿tienes conflictos?», prueba: ¿conoces a alguna de las personas implicadas fuera del trabajo?, ¿has trabajado o trabajas con ellas?, ¿ganas algo si este libro se publica, se traduce o se imprime en cierto lugar?, ¿has tomado una posición pública sobre el tema?, ¿has recibido un regalo o una invitación de alguna parte?
+### Errores que ayudan
 
-Las preguntas concretas traen recuerdos que la pregunta general no trae. Acompáñalas de una frase que normalice: «Casi todas las personas tienen alguno; declararlo nos ayuda a decidir bien».
+Un apartado de errores útil asocia cada código y mensaje con su causa probable y con lo que puede hacer la persona. «400: el parámetro limit supera el máximo. Envíe un valor entre 1 y 100». No basta con la lista de códigos estándar: interesa lo que esta interfaz devuelve y en qué circunstancias. Incluye también los errores que no dependen de quien consulta, como una interrupción, y qué conviene hacer, por ejemplo reintentar con espera.
 
-Hay señales que piden atención sin probar nada: preferencia constante por un proveedor sin comparar, urgencia inusual por un proyecto, resistencia a que otra persona lea, o una decisión que rompe los criterios habituales sin explicación. Cuando aparezcan, revisa el caso concreto antes de sospechar de la persona.
+### Especificaciones que describen la interfaz
 
-### Por qué declarar no es resolver
+Para interfaces HTTP existe la especificación OpenAPI, que describe en un archivo estructurado las rutas, operaciones, parámetros y respuestas; la versión 3.2.1 está fechada en septiembre de 2026. Con ese archivo se pueden generar referencias navegables y comprobar coherencia. No genera buenas explicaciones por sí sola: las descripciones de cada campo siguen siendo texto que alguien debe escribir y editar. Si el equipo ya usa OpenAPI, la edición se hace sobre las descripciones de ese archivo, y no sobre un documento aparte que se quedará atrás. Comprueba qué versión de la especificación admiten las herramientas del proyecto antes de usar rasgos recientes.
 
-La **declaración** es informar por escrito del interés a quien debe saberlo: el comité, la dirección, el autor afectado o el lector. Es el primer paso y no el último. Si Carmen declara que el libro es suyo y luego dirige la reunión, habla, opina y vota, la declaración solo informa del sesgo sin reducirlo.
+### Versiones y compatibilidad
 
-Peor: a veces declarar da una falsa sensación de limpieza. «Ya lo dije» funciona como permiso. Las medidas son las que cambian la estructura de la decisión.
+Los programas de los demás dependen de que la interfaz se comporte como la documentación dice. Por eso los cambios se clasifican. El **versionado semántico** 2.0.0 usa tres números, mayor, menor y parche: el mayor sube con cambios incompatibles, el menor al añadir funciones compatibles y el parche al corregir errores sin romper. No todos los proyectos lo siguen; lo importante es que el criterio esté escrito y se cumpla.
 
-### El abanico de medidas
+La documentación debe indicar a qué versión corresponde y conservar la de versiones todavía en uso. Si un parámetro se va a retirar, la página lo marca como obsoleto, dice desde cuándo, qué lo sustituye y cuándo dejará de funcionar.
 
-De menor a mayor alejamiento:
+### Notas de versión que permiten decidir
 
-**Declarar y registrar.** Basta cuando el vínculo es débil y la persona no decide.
+Una nota de cambios no es el historial de confirmaciones del repositorio. Quien integra quiere saber: ¿esto me afecta?, ¿tengo que cambiar algo?, ¿qué gano? Agrupa en «cambios que rompen», «novedades», «correcciones» y «obsoleto». Cada entrada dice qué cambia desde el punto de vista de quien usa y qué hacer. «Refactor del módulo de búsqueda» no le dice nada; «La búsqueda por título ahora ignora tildes» sí.
 
-**Segunda revisión.** Otra persona independiente evalúa con los mismos criterios. Útil cuando no hay sustituto para quien tiene la experiencia.
+### Texto plano y control de versiones
 
-**Abstención.** La persona no recibe los documentos de evaluación, no está en la reunión cuando se decide y no vota. La abstención parcial, en la que se queda pero no vota, es débil: su presencia condiciona lo que otros dicen.
+Muchos equipos escriben documentación en **Markdown** u otro formato de texto plano, guardado junto al código en un sistema de control de versiones. La práctica se conoce como **documentación como código**. Permite ver qué cambió línea por línea, revisar antes de publicar y publicar automáticamente.
 
-**Separación de funciones.** Quien elige no es quien paga ni quien aprueba la factura. Se aplica a proveedores y a presupuestos.
+Para editar así necesitas unas habilidades concretas: leer una comparación de cambios, proponer modificaciones en una rama o sugerencia, comentar sin reescribir y respetar la convención del equipo. No necesitas ser especialista en la herramienta, pero sí no enviar un documento adjunto que alguien tenga que transcribir.
 
-**Sustitución.** Otra persona toma por completo el papel para ese asunto.
+### Mantener al día
 
-**Renuncia al interés.** Vender una participación, rechazar el encargo o no presentar el manuscrito en la propia colección.
+![Ciclo de cinco pasos para mantener documentación al día: cambiar el producto, actualizar el texto, revisar, probar ejemplos y publicar con versión](../../../assets/diagramas/clases/48-06-2.svg)
 
-![Cuatro cuadrantes que cruzan la intensidad del interés con la capacidad de la persona para decidir el resultado](../../../assets/diagramas/clases/48-06-2.svg)
+El ciclo muestra que la documentación se actualiza como parte del cambio, no después. Sostiene que un cambio visible para quien integra no está terminado hasta que su texto está revisado. Deja de valer si la revisión se vuelve un trámite: aprobar sin probar el ejemplo mantiene el ritmo y deja pasar errores. Una práctica útil es que quien cambia el producto escriba el primer borrador, porque sabe qué cambió, y que quien edita lo vuelva legible para quien no lo sabe.
 
-El cuadro une la intensidad del interés con el poder de decisión. La conclusión que sostiene es que dos personas con el mismo vínculo pueden requerir medidas distintas según lo que puedan hacer. Deja de valer si la intensidad se valora a la ligera: un vínculo pequeño puede ser grande en un equipo de tres personas donde la opinión de una pesa mucho.
+Asigna dueños: cada página tiene una persona o equipo responsable y una fecha de última verificación. Las páginas sin dueño se pudren primero.
 
-![Secuencia de cinco pasos para gestionar un conflicto: detectar el interés, declararlo, valorar su peso, aplicar una medida y revisar el registro](../../../assets/diagramas/clases/48-06-1.svg)
+### Encontrar y ser encontrado
 
-La secuencia une los pasos que, hechos por separado, fallan. Se ve que declarar es solo el segundo y que el registro cierra el proceso. Sostiene que la gestión exige una valoración antes de la medida, para no aplicar la misma receta a todo. Deja de valer cuando la decisión es urgente y no hay tiempo de completar el circuito; en ese caso se aplica la medida más prudente, apartarse, y se registra después.
+La documentación se entra por cualquier sitio, muchas veces desde un buscador. Cada página necesita un título que diga qué resuelve, una frase inicial que confirme que es la correcta, su versión y enlaces a lo anterior y lo siguiente. Los mensajes de error, escritos literalmente, ayudan a quien los pega en la búsqueda. Comprueba la búsqueda interna con las palabras de los usuarios y no solo con los nombres internos.
 
-### Cómo valorar el peso
+### Lenguaje y consistencia
 
-Cuatro preguntas orientan. ¿Qué tan cercano es el vínculo? ¿Cuánto hay en juego, en dinero o prestigio? ¿Cuánto decide esta persona? ¿Qué creería alguien de fuera? Si dos o más son altas, la declaración sola no basta.
+Fija el vocabulario: «consulta», «petición», «solicitud» y «llamada» no deben alternarse al azar para la misma cosa. Los nombres de parámetros y campos se escriben exactamente como en el código, con su mayúscula, en formato de código. No traduzcas identificadores. Usa la segunda persona de forma constante y evita prometer lo que no está garantizado, como «siempre» o «instantáneo».
 
-Añade una quinta: ¿el interés se puede reducir? Si el conflicto es permanente y afecta muchas decisiones, ninguna abstención puntual lo arregla. Es un conflicto estructural y pide cambiar el puesto o la relación. Una directora de colección que publica en ella una obra cada año no tiene un conflicto de ocasión, sino un modelo que reescribir.
+### Accesibilidad en documentación
 
-### Cómo redactar una declaración útil
+Los ejemplos de código deben ser texto seleccionable, no capturas. Las tablas necesitan encabezados. Los diagramas requieren descripción. El resaltado de sintaxis no debe depender solo del color para comunicar algo importante. Las animaciones de interfaz, si existen, se acompañan con pasos escritos.
 
-Una declaración útil responde a cinco preguntas en pocas líneas: qué relación o beneficio existe, desde cuándo, qué decisión afecta, qué medida se propone y quién lo decide. Las declaraciones vacías («tengo algún vínculo») dejan a los demás adivinando. Las excesivas, que cuentan toda la vida de alguien, ofenden la intimidad y distraen.
+### Probar la documentación
 
-Protege la privacidad: basta «relación personal cercana» si el dato preciso no cambia la medida. No es necesario contar el motivo de una enemistad; alcanza con decir que existe un antecedente que impide una evaluación neutral. La persona que gestiona el registro debe saber lo suficiente para elegir la medida, y los demás solo lo necesario.
+Pide a alguien que no conozca la interfaz que complete una tarea solo con el texto: «encuentra los libros cuyo título contenga "río" y muéstrame la segunda página». Cronometra, observa y anota dónde se detiene. Si abre el código para entender, falta documentación. Si prueba tres cosas que la página no describe, falta un caso. Compara después con las consultas al soporte, que son otra fuente de datos.
 
-Guarda las declaraciones con fecha. Si alguien pregunta más tarde, la fecha muestra que el vínculo se conoció antes de la decisión y no apareció cuando ya había un problema.
+### Qué no puede garantizar el texto
 
-### Publicar en la colección que uno dirige
+La documentación describe un comportamiento, no lo asegura. Si la respuesta real difiere de lo descrito, hay un error en uno de los dos, y alguien tiene que decidir cuál. La edición no arbitra eso sola: avisa, registra y pide confirmación. Tampoco sustituye las condiciones de uso, licencias o acuerdos de servicio, que tienen autores y valor propios.
 
-Es un caso frecuente. No siempre hay que prohibirlo: puede haber pocas personas que conozcan un tema o una colección académica pequeña donde quien dirige también investiga. Lo que hace falta son garantías: el manuscrito se evalúa como cualquier otro, por dos lectores sin vínculo, con la misma rúbrica; la directora no conoce de antemano quiénes son ni participa en la elección; otra persona decide; el contrato sigue las condiciones habituales, sin privilegios de calendario; y se declara en el libro o en la web de la colección.
+### La guía de inicio: los primeros diez minutos
 
-El riesgo que queda es que el comité no quiera disgustar a quien dirige. Por eso la garantía incluye que la decisión la firme alguien sin dependencia jerárquica. Si no existe, no hay garantía real, y conviene que la obra vaya a otra casa.
+El documento que más decide si alguien se queda es la guía de inicio. Promete algo pequeño y real: hacer la primera consulta y ver una respuesta. Para cumplirlo debe declarar lo que hace falta tener (una clave, una herramienta para enviar peticiones), dar los pasos en orden y mostrar qué se verá al acertar. No explica todas las opciones ni la arquitectura. Cada desvío es una ocasión de perder a la persona.
 
-### Conflictos en la red de encargos
+Un buen criterio de edición es preguntar en cada párrafo si hace falta para llegar al primer resultado. Lo que no hace falta va a otra página con un enlace al final. El contraejemplo es la guía que empieza con la historia del proyecto, sigue con cómo instalar cuatro lenguajes distintos y recién en la página cinco muestra una petición: quien venía a probar ya se fue.
 
-El conflicto más frecuente no está en los grandes libros, sino en pequeños encargos: la traductora que es hermana del editor, el diseñador que es socio de la jefa, la imprenta de un amigo. Muchas veces son buenos profesionales. El problema es que nadie compara y que el resto no puede decir nada. Las medidas sencillas: pedir presupuestos comparables, dejar que otra persona elija, publicar internamente la relación y revisar la calidad con los criterios de siempre.
+Prueba la guía desde cero, en un equipo limpio o pidiendo a alguien que nunca la usó. Los pasos que el autor da por sentados, como instalar una herramienta o configurar una variable, aparecen allí.
 
-### Patrocinios y libros pagados
+### Paginación y grandes cantidades
 
-Cuando una institución o empresa paga un libro, hay un conflicto de origen: quien financia quiere cierto contenido. La editorial debe fijar por escrito qué puede y qué no puede decidir el patrocinador (por ejemplo, puede sugerir datos, no puede suprimir hallazgos), declarar el patrocinio en el libro y conservar la decisión editorial final. Las recomendaciones del ICMJE advierten contra acuerdos que limiten el acceso de los autores a los datos o su libertad para publicar. La idea vale también para muchos libros corporativos.
+Cuando una respuesta puede tener miles de elementos, la interfaz la entrega por páginas. La documentación tiene que decir cómo se pide la siguiente, cómo se sabe que no quedan más, cuál es el tamaño máximo y qué pasa si los datos cambian mientras se recorren. Este último punto se olvida: si la biblioteca añade un libro entre la página uno y la dos, un elemento puede repetirse o saltarse, según cómo esté construida la interfaz. No hace falta que quien edita lo resuelva; sí que pregunte y que el texto lo advierta.
 
-Un libro de encargo puede ser legítimo como comunicación de la empresa, siempre que no se presente como investigación independiente.
+Explica la paginación con un ejemplo que tenga más de una página, por pequeño que sea. Un ejemplo con un solo resultado oculta justo lo que la persona va a necesitar.
 
-### Conflictos en premios, concursos y reseñas
+### Límites de uso y buen comportamiento
 
-Los premios son terreno fértil. Un jurado puede tener discípulos entre los participantes, una editorial puede organizar un concurso que termina premiando a autores de su catálogo y un reseñista puede escribir sobre la obra de quien lo publica. La confianza en el premio depende de reglas visibles: bases que definan quién no puede participar o juzgar, obras anonimizadas cuando sea posible, jurados que se aparten y una nota de vínculos en la publicación de resultados.
+Muchas interfaces limitan cuántas peticiones se pueden hacer en un tiempo. La página debe decir el límite si existe, cómo se informa al superarlo y qué hacer, por ejemplo esperar antes de reintentar. No inventes cifras ni las copies de otro servicio: tómalas de quien administra la interfaz y anota la fecha. Recomendar reintentos sin espera puede empeorar una sobrecarga.
 
-En las reseñas, la transparencia es la medida principal: decir que el libro llegó gratis de la editorial, que quien reseña conoce al autor o que trabaja para un competidor permite al lector pesar la opinión. En algunos países, la publicidad encubierta está regulada; depende de la ley aplicable. Lo mismo vale para promociones en redes con ejemplares regalados.
+### Autenticación y datos sensibles
 
-### Regalos, invitaciones y favores
+Explica cómo se obtiene la credencial, dónde se envía y cómo protegerla, sin convertir la página en un curso de seguridad. Di claramente que no se incluya en la dirección, en repositorios públicos ni en capturas compartidas, y a quién avisar si se expuso. Si los datos devueltos contienen información de personas, la documentación debe indicar qué restricciones de uso tienen; la ley aplicable y los acuerdos con el titular deciden cuáles. No hagas de la ausencia de una nota una autorización implícita.
 
-Los conflictos también se construyen poco a poco. Un proveedor envía una caja en fiestas, un agente paga la cena de la feria, una autora regala un viaje a una presentación. Cada gesto parece cortesía. Juntos, generan una sensación de deuda que dificulta decir que no. La regla habitual es fijar un valor máximo para aceptar regalos, registrar los que pasen de cierta cantidad y rechazar lo que coincida con una decisión pendiente. El valor concreto lo decide cada organización y puede estar regulado si trabajas en el sector público.
+### Guías prácticas que parten de una tarea
 
-### Los intereses del autor hacia la editorial y el lector
+Una buena guía práctica tiene un título con forma de tarea: «Cómo mostrar solo los libros disponibles». Empieza diciendo qué supone que ya sabes, da los pasos con las peticiones correspondientes y termina con una comprobación. No enseña los fundamentos ni describe todos los parámetros. Si necesita mucha explicación previa, quizá debería dividirse.
 
-El conflicto no es solo de quien evalúa. Un autor puede tener intereses que el lector necesite conocer: recibe honorarios de la empresa cuyo producto recomienda, es socio de la marca que aparece en sus recetas, o escribe un libro sobre inversiones mientras vende el servicio que allí elogia. La editorial puede pedir una declaración del autor como parte de la entrega y decidir qué va a la página de créditos o al prólogo.
+Las guías se escogen según las tareas que la gente intenta. Las consultas al soporte, los foros del proyecto y la observación de una prueba son buenas fuentes. Escribir guías sobre lo que al equipo le parece interesante llena el sitio y deja sin respuesta lo que se pregunta a diario.
 
-Aquí la declaración sí tiene efecto directo, porque permite al lector juzgar el peso de la recomendación. Aun así, no lo resuelve todo: si el interés es muy fuerte y el texto presenta como neutral lo que no lo es, el remedio puede ser cambiar el texto, añadir una comparación con alternativas o pedir una revisión independiente de las afirmaciones. Declarar no convierte un folleto en un manual.
+### Explicaciones que valen la espera
 
-**Ejemplo.** En una guía de jardinería, la autora vende el sustrato que recomienda en tres capítulos. La editorial pide la declaración, la incluye en la introducción y exige que cada recomendación diga qué otra opción cumple la misma función. El libro sigue siendo suyo y el lector sabe desde dónde habla.
+La explicación responde a «por qué»: por qué la búsqueda ignora tildes, por qué los identificadores no son correlativos, por qué hay dos versiones activas. No es una disculpa ni un anuncio. Puede mostrar alternativas descartadas y sus costos, lo que ayuda a que quien integra tome decisiones compatibles. Su lugar es una página propia, enlazada desde la referencia, para que no interrumpa a quien busca un dato.
 
-### Lo que no es conflicto
+### Cómo revisar una documentación ajena
 
-No todo interés es un conflicto. Que te guste un género no te impide evaluar libros de ese género. Que conozcas a alguien de una conferencia, sin más relación, no es un vínculo que distorsione. Convertir cada coincidencia en sospecha paraliza a equipos pequeños y termina con personas que dejan de declarar porque todo parece grave. El criterio es si el vínculo puede pesar en una decisión concreta.
+Cuando te encargan editar documentación existente, no empieces por el estilo. Haz primero un inventario: qué páginas hay, de qué tipo es cada una, qué versión describen y cuándo se tocaron. Después elige las tres tareas más frecuentes y recórrelas. Anota dónde fallan, qué falta y qué contradice al producto. Solo entonces ordena el vocabulario y las formas.
 
-Tampoco es conflicto el interés principal mismo: querer que un libro venda es legítimo para quien gestiona ventas. Se vuelve conflicto cuando esa persona decide además qué se afirma en él o qué autor merece publicarse.
+Entrega un informe con problemas clasificados por gravedad: comportamiento falso, ejemplo roto, información ausente, confusión de tipos, estilo. Quien tiene un equipo ocupado actuará sobre los dos primeros; los demás pueden planificarse. Un informe que mezcla comas con credenciales expuestas no permite priorizar.
 
-### Quién custodia el registro
+### Cambios sugeridos frente a reescritura
 
-El registro necesita un responsable que no sea, a la vez, parte interesada en sus entradas principales. Si la directora de la editorial es también la persona con más vínculos, conviene que la custodie otra persona o que una segunda revise las medidas de la primera. De lo contrario, quien juzga sus propios intereses es quien los tiene.
+En un repositorio, proponer cambios pequeños y explicados facilita la revisión. Una reescritura completa de cien líneas obliga a quien programa a releerlo todo y puede introducir errores técnicos sin que nadie los vea. Cambia un tema cada vez, explica el motivo en la propuesta y marca las dudas como preguntas, no como correcciones. «¿Seguro que devuelve 200 con lista vacía?» protege más que cambiar la frase por intuición.
 
-Decide también qué se hace con la información. Algunas declaraciones deben ser visibles para el comité; otras solo para quien aplica las medidas; unas pocas deben publicarse en el libro, porque el lector las necesita para juzgar. Escribe esa distinción en una columna del propio registro, con el título «visibilidad». Así nadie improvisa al preguntar alguien de fuera, y la persona que declara sabe de antemano a quién llegará lo que cuenta.
+### Tipos de dato que confunden
 
-Conserva las entradas el tiempo necesario para poder explicar una decisión pasada, no indefinidamente. Los plazos de conservación de datos personales los marca la normativa aplicable.
+Los campos de una respuesta necesitan descripción precisa. Una fecha debe decir su formato y su zona horaria, porque «03/04» se lee de dos maneras según el país; un formato internacional como año, mes y día evita la ambigüedad. Un valor booleano debe explicar qué significa cada estado: «disponible: true» puede querer decir que hay un ejemplar en la sala o que la obra puede pedirse. Un campo que a veces falta o llega vacío se declara así, con la diferencia entre ausente, nulo y cadena vacía si el sistema la hace.
 
-### Cuando aparece tarde
+Los identificadores merecen una frase sobre su estabilidad. Si pueden cambiar al migrar el catálogo, quien integra no debería guardarlos como referencia permanente. Ese dato, que solo conoce quien mantiene el sistema, puede ahorrar meses de errores a las escuelas.
 
-Si el conflicto se descubre después de decidir, no se borra. Se informa, se revisa la decisión por alguien sin vínculo, se corrige si afectó el resultado y se anota la causa del fallo: quizá el formulario no preguntaba, quizá la persona no entendió que debía declarar. Si el libro ya está publicado y el vínculo altera la confianza del lector, puede necesitarse una nota; Gestión de errores y rectificación pública desarrolla el modo.
+### Idempotencia y efectos
 
-Ante la sospecha de que alguien oculta algo, pregunta antes de acusar, con hechos concretos y en privado. Una relación puede ser desconocida para quien la tiene como importante, o ya declarada en otro sitio.
+Las consultas como la búsqueda no cambian nada: repetirlas es inofensivo. Las operaciones que crean, modifican o borran sí tienen efectos, y la documentación debe decirlo antes del ejemplo. Si repetir una petición de reserva crea dos reservas, hay que advertirlo y explicar cómo evitarlo cuando la interfaz lo permita. Es la misma lógica de la advertencia antes del paso que aprendiste con el purificador, aplicada a un programa.
+
+Ofrece siempre un entorno de prueba cuando exista, y di claramente si los ejemplos van contra él o contra los datos reales. Copiar un ejemplo de borrado que apunta al sistema real es un accidente que la documentación puede prevenir.
+
+### Cómo se publica y se archiva
+
+El sitio de documentación suele tener un selector de versiones. Comprueba que la página que encuentra un buscador no sea una antigua sin aviso: muchas veces la versión más visitada es la que ya no debería usarse. Coloca en las antiguas una franja visible que diga qué versión describen y dónde está la vigente. Cuando retires una versión, conserva un archivo consultable si hay quien todavía la usa, y anuncia la fecha con margen suficiente para que las instituciones planifiquen el cambio.
+
+Un registro de redirecciones evita que los enlaces guardados en correos o manuales ajenos terminen en una página vacía. Si renombras una sección, deja que la dirección anterior lleve a la nueva.
+
+### Medir sin engañarse
+
+Los sitios de documentación suelen ofrecer cifras de visitas. Una página muy visitada puede ser muy útil o muy confusa, porque la gente vuelve a ella sin encontrar la respuesta. Combina las cifras con consultas al soporte y observación directa antes de decidir. Los botones de «¿te sirvió?» aportan una señal débil: responde poca gente y casi siempre la que está enfadada o muy satisfecha.
+
+### Un repaso antes de publicar
+
+Antes de dar por buena una página, léela como quien llega desde un buscador sin contexto. ¿Sabe en las tres primeras líneas qué hace, a qué versión se refiere y qué necesita para probarlo? Abre cada enlace, copia cada ejemplo tal cual aparece publicado, porque la conversión a la web a veces altera comillas, guiones o sangrías y el texto que funcionaba en el borrador deja de funcionar en pantalla. Revisa también el ancho: un bloque de código que se sale de un teléfono obliga a desplazarse y a perder la línea. Estas comprobaciones llevan minutos y evitan que el primer lector sea quien las haga.
+
+### Contraejemplo de página engañosa
+
+Imagina una página con título claro, tabla ordenada y ejemplo bonito, fechada hace dos versiones. El parámetro que muestra ya no existe. Es peor que una página pobre, porque inspira confianza. La defensa no es escribir mejor, sino mostrar la versión, asignar un responsable y probar el ejemplo cada vez que cambia el producto. La apariencia de cuidado sin verificación es el riesgo característico de este género.
+
+### Traducir documentación
+
+Si la documentación se publica en más de un idioma, decide cuál es la fuente y cómo se marca el desfase. Una traducción que se quedó una versión atrás debe decirlo en la propia página. Los códigos, nombres de campos y rutas no se traducen; los comentarios dentro de los ejemplos sí pueden traducirse si no alteran la ejecución. Mantén el glosario bilingüe para que «deprecated» sea siempre el mismo término en castellano.
+
+### Documentar para agentes y para personas
+
+Cada vez más la documentación se lee también por herramientas automáticas que ayudan a programar. Eso no cambia las reglas básicas y las refuerza: nombres exactos, ejemplos correctos, errores descritos y versiones visibles. Un texto ambiguo se interpreta mal en cadena y la herramienta puede presentar el error con seguridad. No escribas para la herramienta a costa de la persona; escribe de forma que ambas puedan comprobar lo que dices.
 
 ## Ejemplo guiado
 
-### Caso 1: el libro de Carmen
+### Caso 1: la página de la búsqueda
 
-Los datos son ficticios. Carmen escribe su declaración antes de la reunión:
+Todo lo que sigue es ficticio.
 
-> «Declaro que soy autora del manuscrito "Ciudades para quedarse", que presento a la colección que dirijo. Propongo como prologuista a Ramiro Solís, mi antiguo director de tesis, y la cubierta se encargaría a la empresa de mi pareja. No participaré en la evaluación, no conoceré la identidad de los lectores antes del informe y no votaré. Propongo que la jefa editorial designe lectores y decida. La cubierta se licitará con otros dos presupuestos, elegidos por otra persona».
+**Antes:** «GET /libros devuelve libros. Acepta filtros. Ver código».
 
-La jefa editorial, Ana Delgado, responde con medidas. Dos lectores externos, sin relación académica ni laboral con Carmen, evalúan con la rúbrica de siempre. El prólogo se revisa como cualquier paratexto y Ana decide si el vínculo debe declararse en él. La cubierta pide tres presupuestos. Carmen recibe el informe solo después de la decisión, sin datos que identifiquen a los lectores, si la política es de lectura anónima.
+**Después**, el comienzo de la página:
 
-Resultado inventado: un informe favorable y otro con reservas. Ana pide una reescritura de dos capítulos antes de decidir, como a cualquiera. El registro anota: interés económico y personal, medida de abstención y lectores externos, decisión por Ana, cubierta adjudicada a otro proveedor con motivo (precio y plazo), declaración en la página de créditos: «La directora de la colección es autora de esta obra y no participó en su evaluación».
+> **Buscar libros por título.** Devuelve libros del catálogo cuyo título contiene el texto indicado, en páginas.
+>
+> Método y ruta: GET /libros
+>
+> Autenticación: envíe su clave en la cabecera Authorization. Pídala a la biblioteca; no la incluya en la dirección.
 
-Antes y después de la nota de créditos:
+Y una tabla de parámetros:
 
-> Antes: sin ninguna mención.
+| Nombre | Tipo | Obligatorio | Descripción |
+| --- | --- | --- | --- |
+| titulo | texto | no | Fragmento del título; no distingue mayúsculas ni tildes |
+| pagina | entero | no | Empieza en 1; por defecto 1 |
+| limit | entero | no | De 1 a 100; por defecto 20 |
 
-> Después: «La autora dirige esta colección. La obra fue evaluada por lectores externos y aprobada por la jefatura editorial».
+El ejemplo de petición y respuesta:
 
-La frase no presume de independencia absoluta; describe las garantías aplicadas, que es verificable.
+```json
+GET /libros?titulo=rio&limit=2
+Authorization: Bearer TU_CLAVE
 
-### Caso 2: el proveedor amigo
+200
+{
+  "total": 1,
+  "pagina": 1,
+  "resultados": [
+    { "id": "lib-014", "titulo": "El río lento", "disponible": true }
+  ]
+}
+```
 
-Un jefe de producción encarga siempre a la misma imprenta, dirigida por un amigo de la universidad. No cobra nada. Las calidades son buenas. ¿Hay conflicto? Sí, personal y potencial: nadie comparó en tres años. No requiere sanción. Se declara, se piden dos presupuestos comparables una vez al año, otra persona elige y se revisan incidencias. Si la imprenta del amigo gana con criterios escritos, sigue. La confianza sale reforzada y el equipo sabe por qué.
+Debajo, el caso vacío: si no hay coincidencias, total es 0 y resultados es una lista vacía, con estado 200. Luego, los errores: 401 si falta la clave o no es válida; 400 si limit está fuera de rango.
 
-### Caso 3: el traductor que también juzga
+Tamara pregunta a Sara dos cosas que el código resolvía y el texto no: si la búsqueda ignora tildes y qué pasa al pedir una página inexistente. Sara comprueba: ignora tildes; la página inexistente devuelve lista vacía. Ambas respuestas se anotan con su fecha.
 
-Una editorial pequeña convoca una traducción y pide a Ramiro, traductor de confianza y miembro del comité, que evalúe las muestras. Él también envió una muestra, porque nadie le dijo que no podía. Cuando lo nota la jefa editorial, Ramiro responde que su muestra es la mejor y que eso debe decidirlo el comité.
+**Prueba.** Un voluntario consigue la primera consulta en pocos minutos, pero pregunta cómo sabe cuántas páginas hay. Se añade: «número de páginas = total dividido por limit, redondeado hacia arriba».
 
-Aplican el método. El interés es económico y directo, y él decide. La medida: se aparta por completo, sus evaluaciones previas se descartan y otra persona las revisa; su muestra se evalúa con las demás, sin nombre, por dos lectoras sin vínculo. Si no hay forma de anonimizarla porque el comité conoce su estilo, se incorpora una lectora externa. La editorial anota la causa: el formulario no prohibía participar a quienes evalúan. Se añade la regla. Nadie acusa a Ramiro de mala fe; el procedimiento no lo había previsto.
+### Caso 2: una nota de versión
+
+Sara renombra «limit» a «tamano» en la versión siguiente. Su nota inicial decía: «Renombrado parámetro». Tamara la reescribe: «Cambio que rompe: el parámetro limit pasa a llamarse tamano. Las peticiones con limit devolverán error 400 a partir de la versión 3.0.0. Cambie el nombre en su código antes de actualizar». Y propone que durante una versión menor se admitan ambos con aviso. Sara acepta, porque el costo de soportar dos nombres un tiempo es menor que romper las integraciones de las escuelas sin aviso.
+
+### Caso 3: las once consultas
+
+Tamara pide a soporte las consultas sin datos personales y las clasifica. Seis preguntan cómo buscar por título, tres qué significa una lista vacía, una pide el límite máximo y una reporta un error real de codificación de caracteres en los títulos. Esa clasificación decide el orden de trabajo: el ejemplo de búsqueda y el caso vacío van arriba de la página; el límite entra en la tabla; el error se envía a Sara como defecto del sistema, no como texto pendiente.
+
+Un mes después, con la página nueva, se vuelve a contar. Si las preguntas sobre búsqueda bajan, hay un indicio favorable, sin atribuir toda la causa al texto, porque pueden haber cambiado también los usuarios o la temporada.
 
 ## Práctica
 
-**Objetivo.** Elaborar `registro-intereses.md` de un equipo editorial.
+### Taller: documenta un punto de acceso
 
-**Materiales.** Un equipo ficticio de cinco personas (dirección, edición, producción, ventas, comité externo) o el propio con datos anonimizados.
+**Materiales.** Una API pública con documentación que puedas consultar, o una inventada con respuestas que definas tú y declares ficticias; un editor de texto; opcionalmente una herramienta para enviar peticiones; una persona ajena.
 
-**Tiempo.** Noventa minutos.
+**Tiempo.** Unas tres horas.
 
-1. Define qué decisiones toma cada persona (15 minutos).
-2. Diseña un formulario de declaración con categorías y preguntas claras (20 minutos).
-3. Rellena cinco declaraciones ficticias con al menos un interés de cada tipo (15 minutos).
-4. Para cada interés, valora el peso y elige una medida con motivo (20 minutos).
-5. Redacta la regla para publicar obras de quien dirige una colección (10 minutos).
-6. Define cuándo se actualiza el registro y quién lo ve (10 minutos).
+1. **Necesidad (15 min).** Escribe la tarea que alguien quiere lograr y el tipo de documento que corresponde.
+2. **Explorar (30 min).** Haz las peticiones o define las respuestas, incluido el caso vacío y dos errores.
+3. **Página (50 min).** Redacta las partes de la figura 3 en Markdown.
+4. **Ejemplo (25 min).** Prueba o comprueba cada ejemplo y anota fecha y versión.
+5. **Nota de versión (15 min).** Simula un cambio incompatible y redacta la nota.
+6. **Prueba (25 min).** Pide completar la tarea sin ayuda.
+7. **Plan de mantenimiento (20 min).** Dueño, fecha de revisión y disparadores.
 
-**Entregables.** `registro-intereses.md` y `formulario-declaracion.md`. Limita el acceso a los datos personales y no publiques información sensible de nadie.
+**Entregables.** `doc-endpoint.md`, `nota-version.md` y `plan-mantenimiento.md`.
 
 ## Ejercicios
 
-### 1. ¿Conflicto o no?
+### 1. Clasifica
 
-(a) Evalúas un manuscrito de una antigua compañera de clase a quien no ves desde hace quince años. (b) Decides sobre un libro que critica tu tesis. (c) Tu hija se presenta a un premio que organizas. (d) Te gusta la poesía y lees poesía para la colección.
+Toma diez fragmentos de documentación y di si son tutorial, guía, referencia o explicación.
 
-**Criterio de aceptación:** cada caso con nivel, razón y medida si la hay. **Pista:** en (a) la distancia temporal pesa; en (c) el vínculo es alto y decides: hay que apartarse.
+**Criterio de aceptación:** cada clasificación con una razón. **Pista:** pregunta qué quiere hacer quien lee en ese momento.
 
-### 2. Mejora una declaración
+### 2. Arregla una descripción circular
 
-Reescribe: «Conozco a la autora, pero soy objetivo».
+Reescribe cinco descripciones del tipo «status: el estado».
 
-**Criterio:** dice qué relación, desde cuándo, qué decisión afecta y qué medida propones. **Solución comentada:** la afirmación de objetividad no es verificable; la medida sí.
+**Criterio:** cada una dice valores posibles, significado y efecto. **Solución comentada:** si no conoces los valores, el ejercicio es escribir la pregunta que harías a quien programa.
 
-**Ejemplo de respuesta al ejercicio de la declaración.** «Trabajé con la autora en la misma oficina entre hace seis y hace cuatro años y seguimos teniendo amistad. Mi informe decidiría si se contrata su manuscrito. Propongo no evaluarlo y que lo lea otra persona; si el comité necesita mi conocimiento del tema, lo aportaré por escrito antes de conocer los informes». Observa que no promete objetividad: ofrece una estructura que no depende de ella.
+### 3. Caso vacío y errores
 
-### 3. El patrocinador
+Documenta tres situaciones distintas del éxito.
 
-Redacta una cláusula de independencia editorial para un libro pagado por una asociación sectorial.
+**Criterio:** cada una tiene estado, ejemplo y acción. **Pista:** clave caducada, parámetro mal escrito, lista vacía.
 
-**Criterio:** separa lo que el patrocinador puede sugerir de lo que no puede decidir y obliga a declarar la financiación. **Pista:** piensa en hallazgos negativos.
+### 4. Nota de cambios
 
-### 4. Regalos
+Convierte cinco mensajes de confirmación en una nota para integradores.
 
-Propón una regla sobre regalos y comidas para un equipo de ocho personas.
+**Criterio:** se distingue lo que rompe de lo que no. **Pista:** elimina lo que no afecte a quien usa.
 
-**Criterio:** fija un umbral, un registro y una excepción prohibida cuando hay decisión pendiente. **Pista:** no hace falta que sea perfecta; que se pueda cumplir.
+### 5. Encuentra el secreto
 
-**Pista para la regla de regalos.** Prueba la regla con tres situaciones: una caja de bombones en diciembre, una cena pagada por un agente la semana en que se decide su propuesta y un viaje ofrecido por una imprenta. Si tu texto no permite resolver las tres sin discusión, falta precisar el umbral o la excepción.
+Revisa un ejemplo y localiza datos que no deberían publicarse.
 
-### 5. Descubrimiento tardío
-
-Describe qué harías si se sabe, tres meses después, que el evaluador era primo del autor.
-
-**Criterio:** revisión independiente, comunicación proporcionada y corrección del formulario. **Pista:** no presumas mala fe.
-
-**Cómo comprobar tu respuesta sobre el descubrimiento tardío.** Lee tu plan y pregunta si el autor rechazado, al conocerlo, podría decir que se revisó su caso con las mismas reglas. Si el plan solo corrige el formulario hacia el futuro y no mira la decisión ya tomada, le falta una parte. Si, en cambio, anula todo sin revisar si el vínculo influyó, castiga al autor elegido por un fallo que no fue suyo.
-
-### 6. Estructural o puntual
-
-Explica con un ejemplo cuándo un conflicto es estructural.
-
-**Criterio:** muestra por qué las abstenciones repetidas no lo resuelven. **Pista:** cuenta cuántas veces al año habría que apartarse.
+**Criterio:** lista de datos y sustitutos. **Pista:** claves, correos reales, rutas internas, identificadores de personas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Lo declaré, así que sigo decidiendo» | Se confunde informar con gestionar | Añadir una medida estructural |
-| Se declaran solo los intereses de dinero | Se olvida lo personal e intelectual | Preguntar por categorías |
-| Formulario anual que nadie mira | Trámite sin uso | Revisar en cada decisión relevante |
-| Abstenerse pero quedarse en la sala | Cortesía mal entendida | Salir de la deliberación |
-| Sospechar de toda relación | Falta de umbral | Valorar peso y poder de decisión |
-| Ocultar para no parecer culpable | Miedo al juicio | Explicar que declarar protege |
+| «Ver código» como documentación | Se escribió para quien ya sabe | Describe propósito, petición, respuesta y errores |
+| Ejemplo que falla | Nadie lo ejecutó tras el último cambio | Probarlo en el flujo de publicación |
+| Referencia con anécdotas | Se mezclaron tipos | Separar explicación en su página |
+| Clave real en un ejemplo | Copiado desde una sesión | Marcadores y revocación inmediata |
+| Cambios sin aviso | No hay criterio de versiones | Escribir política y notas por versión |
+| Caso vacío omitido | Solo se probó el éxito | Documentar vacíos y errores |
 
-El error más dañino es «declaré y decido». Da la apariencia de transparencia y conserva intacto el sesgo. La corrección es comprobar, después de cada declaración, qué cambió en el proceso. Si la respuesta es «nada», no hubo gestión.
-
-El segundo es la cultura que castiga al que declara. Si quien menciona un vínculo queda señalado, la próxima vez callará. Agradece la declaración en la reunión, registra la medida y sigue. Que sea un acto rutinario y no una confesión.
-
-Otro fallo, menos vistoso, es tratar el registro como un archivo que se rellena al contratar y nunca se vuelve a abrir. Las relaciones cambian: un antiguo colaborador se vuelve socio, una autora entra en el comité, una imprenta cambia de dueño. Fija un momento de revisión y, sobre todo, una pregunta breve antes de cada decisión relevante: «¿alguien aquí tiene algo que declarar sobre esta?». Cuesta veinte segundos y evita explicaciones de meses.
+Los dos más graves son la credencial publicada, porque abre el sistema a terceros, y la documentación que describe un comportamiento que ya no existe, porque engaña con apariencia de autoridad.
 
 ## Autoevaluación
 
-**1. ¿Puede haber conflicto sin mala conducta?**
+**1. ¿Qué diferencia a un tutorial de una guía práctica?**
 
 <details><summary>Respuesta</summary>
 
-Sí. Es una situación de riesgo sobre el juicio. La mala conducta aparece cuando se oculta, se ignora o se aprovecha.
+El tutorial enseña a quien empieza con un camino seguro; la guía ayuda a quien ya sabe a resolver una tarea concreta.
 
 </details>
 
-**2. ¿Por qué importa el conflicto percibido?**
+**2. ¿Por qué documentar el caso sin resultados?**
 
 <details><summary>Respuesta</summary>
 
-Porque la confianza de autores, lectores y colegas depende también de lo que razonablemente pueden creer, y el ICMJE señala que pesa como el real en su ámbito.
+Porque quien integra necesita saber si la lista vacía es éxito o error, y escribir su programa en consecuencia.
 
 </details>
 
-**3. ¿Qué diferencia una abstención de quedarse sin votar?**
+**3. Un equipo borra una clave publicada por error. ¿Basta?**
 
 <details><summary>Respuesta</summary>
 
-La abstención completa aparta de documentos, deliberación y voto. Quedarse condiciona lo que otros dicen y permite influir sin votar.
+No. Pudo copiarse y queda en historiales. Hay que revocarla y generar otra, además de retirarla.
 
 </details>
 
-**4. ¿Qué garantías pedirías si una directora publica en su colección?**
+**4. ¿Qué indica subir el número mayor en versionado semántico?**
 
 <details><summary>Respuesta</summary>
 
-Lectores externos, misma rúbrica, decisión de alguien sin dependencia, condiciones de contrato ordinarias y declaración en la obra.
+Que hay cambios incompatibles con la versión anterior, que pueden obligar a modificar el código de quien integra.
 
 </details>
 
-**5. ¿Puede tener conflicto la propia editorial?**
+**5. ¿Qué aporta escribir documentación en texto plano con control de versiones?**
 
 <details><summary>Respuesta</summary>
 
-Sí: un patrocinador, accionista o cliente puede influir en lo que se publica aunque ningún empleado gane nada. Se gestiona con cláusulas de independencia y declaración.
+Permite ver y revisar cambios línea por línea, atarlos a cambios del producto y conservar el historial.
 
 </details>
 
-**6. ¿Cómo se valora el peso de un interés?**
+**6. ¿Qué debe saber una nota de cambios desde la perspectiva de quien lee?**
 
 <details><summary>Respuesta</summary>
 
-Por cercanía, cuantía, poder de decisión y percepción externa, además de si puede reducirse o es estructural.
+Si le afecta, qué tiene que cambiar, desde cuándo y qué obtiene.
 
 </details>
 
-**7. ¿Qué haces si sospechas que alguien no declaró?**
+**7. ¿Qué señales indican que la documentación falla?**
 
 <details><summary>Respuesta</summary>
 
-Preguntar en privado con hechos, escuchar, pedir declaración y revisión independiente, sin acusar antes de saber.
-
-</details>
-
-**8. ¿Por qué no basta un formulario anual?**
-
-<details><summary>Respuesta</summary>
-
-Porque los intereses cambian y las decisiones son concretas: hay que preguntar también cuando llega un asunto relevante.
+Consultas repetidas al soporte, personas que leen el código para entender, ejemplos que fallan y tareas que no se completan en la prueba.
 
 </details>
 
@@ -375,74 +405,75 @@ Porque los intereses cambian y las decisiones son concretas: hay que preguntar t
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Conflicto de interés | conflict of interest | Riesgo de que un interés secundario influya en un juicio que debe servir a otro. |
-| Interés secundario | secondary interest | Beneficio, vínculo o convicción distinto del criterio de la decisión. |
-| Declaración | disclosure | Información escrita sobre el interés a quien corresponde. |
-| Abstención | recusal | Apartarse de documentos, deliberación y voto. |
-| Separación de funciones | separation of duties | Reparto de pasos entre personas distintas. |
-| Conflicto percibido | perceived conflict | El que un observador razonable creería que existe. |
-| Conflicto estructural | structural conflict | El que afecta de forma permanente a un puesto. |
-| Patrocinio | sponsorship | Financiación de una obra por un tercero. |
+| API | application programming interface | Acuerdo para que un programa solicite funciones o datos a otro. |
+| Endpoint | endpoint | Ruta concreta a la que se envían peticiones. |
+| Parámetro | parameter | Dato que modifica una petición. |
+| Código de estado | status code | Número que resume el resultado de una petición HTTP. |
+| Referencia | reference documentation | Descripción completa y uniforme para consultar. |
+| Documentación como código | docs as code | Escribir y revisar documentación con las herramientas del desarrollo. |
+| Obsoleto | deprecated | Funcionalidad que sigue pero se retirará. |
+| Token | token | Credencial que autoriza el acceso y no debe publicarse. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `registro-intereses.md`: registro de intereses de un equipo editorial con medidas de gestión.
+El artefacto es `doc-endpoint.md`: página de un punto de acceso con ejemplo, errores y versión.
 
 Lista de verificación:
 
-- Cada persona tiene decisiones asignadas y declaraciones fechadas.
-- Hay al menos cinco intereses de tipos distintos.
-- Cada interés tiene valoración y medida con motivo.
-- Existe la regla para obras de quien dirige.
-- Se define quién ve el registro y cuándo se actualiza.
-- Los datos personales están limitados a lo necesario.
+- Propósito en una frase y método y ruta correctos.
+- Parámetros con tipo, obligatoriedad, límites y valor por defecto.
+- Ejemplo de petición y respuesta que coinciden y se comprobaron.
+- Caso vacío y al menos dos errores con acción.
+- Ningún secreto real.
+- Versión, fecha y responsable.
+- Prueba con persona ajena registrada.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Detección | Solo dinero | Varios tipos | Incluye institucionales y percibidos |
-| Medidas | Declarar y nada más | Proporcionadas | Verificables y con sustituto previsto |
-| Registro | Lista sin fecha | Con fecha y responsable | Con revisión y protección de datos |
+| Completitud | Solo éxito | Errores y vacíos | Límites, paginación y obsolescencia |
+| Ejemplos | No comprobados | Comprobados y fechados | Comprobados en el flujo de publicación |
+| Utilidad | Requiere leer el código | Tarea completable | Tarea completable por alguien nuevo sin ayuda |
 
 ## Límites
 
-Las reglas concretas sobre conflictos de interés varían entre publicación académica, editoriales comerciales, fondos públicos y países. Algunos marcos tienen obligaciones legales, sobre todo en el sector público; depende de la ley aplicable y esto no es asesoría legal. El ICMJE se refiere a revistas médicas y sus criterios no se trasladan sin adaptación.
+No aprendes aquí a diseñar ni a programar APIs, ni seguridad de sistemas. La autenticación, el tratamiento de datos y los límites de uso requieren especialistas y, a veces, revisión legal. Los formatos y herramientas cambian; verifica versiones antes de afirmar compatibilidad.
 
-No se cubren en detalle los regímenes sancionadores, la corrupción ni el derecho de la competencia. Sobre datos: un registro de intereses contiene información personal (relaciones, ingresos) y debe protegerse conforme a la normativa aplicable; recoge solo lo necesario y limita el acceso. Sobre IA: si la usas para redactar formularios, no le entregues datos de personas reales y declara su uso.
+Los ejemplos con personas o instituciones son ficticios. Si usas inteligencia artificial para redactar, comprueba cada parámetro, código y comportamiento contra el sistema real: las herramientas inventan opciones que suenan lógicas. No pegues en servicios externos código ni claves de un cliente sin autorización.
 
-En accesibilidad, el formulario debe poder completarse sin depender de colores o de una herramienta concreta, y con instrucciones en lenguaje claro. En derechos, las rúbricas y modelos que tomes de otros se citan y adaptan con permiso cuando corresponda.
+### ¿Basta con la referencia generada automáticamente?
 
-### ¿Y en un equipo de dos personas?
+Sirve para la exactitud de nombres y tipos, si el archivo de origen está al día. No basta para quien empieza, que necesita un camino, un ejemplo con contexto y una explicación de los errores probables.
 
-No siempre hay sustituto interno. Se puede recurrir a un lector o asesor externo para la decisión concreta, pactado de antemano, o renunciar a la operación. Un equipo pequeño no está exento; necesita soluciones más sencillas.
+### ¿Cuántos ejemplos en cuántos lenguajes?
 
-### ¿Qué pasa si el interés es de mi jefe?
+Empieza con uno en el formato más neutro, que suele ser la petición HTTP, y añade lenguajes solo cuando puedas mantenerlos todos. Cinco ejemplos desactualizados son peores que uno correcto, porque la persona no sabe cuál creer.
 
-Es el caso más difícil, porque quien debería apartarse tiene poder sobre quien debe pedirlo. La regla escrita ayuda: si la política dice que nadie decide sobre un asunto en el que tiene interés, no hace falta que una subordinada lo plantee como reproche; basta con aplicar la regla. Prevé además una vía fuera de la línea jerárquica, por ejemplo una persona de administración, un consejo o un asesor externo, a quien pueda avisarse sin represalias. Si esa vía no existe, anota en la política que es una debilidad pendiente. Una norma que solo se aplica a los de abajo no gestiona conflictos: los reparte.
+### ¿Quién debería escribir el primer borrador?
 
-### ¿El amor por un libro es un conflicto?
-
-No. El entusiasmo por la obra es parte del oficio. Lo que se vigila es el beneficio o vínculo ajeno al juicio sobre la obra.
+Normalmente quien implementa el cambio, porque lo conoce. La persona editora lo vuelve útil para quien no lo conoce, pregunta lo implícito y comprueba la coherencia. Funciona mejor como revisión conjunta que como traspaso.
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors (ICMJE), *Recommendations*, apartado sobre responsabilidades de autores y conflictos de interés, https://www.icmje.org. Qué respalda: definición de conflicto, peso de la percepción, tipos de relación y advertencia sobre acuerdos que limiten a los autores (oficial, consultada el 2026-12-27).
-- Committee on Publication Ethics (COPE), guías sobre intereses en competencia. Qué respalda: orientaciones para editores sobre declaración y gestión (sugerida, no consultada en esta versión).
-- Organización para la Cooperación y el Desarrollo Económicos, *Guidelines for Managing Conflict of Interest in the Public Service*, 2003. Qué respalda: la distinción entre conflicto real, potencial y aparente en el sector público (sugerida, no consultada en esta versión).
-- Institute of Medicine (Estados Unidos), *Conflict of Interest in Medical Research, Education, and Practice*, 2009. Qué respalda: la definición de conflicto como circunstancia de riesgo sobre el juicio (sugerida, no consultada en esta versión).
+- Diátaxis, marco para organizar documentación, https://diataxis.fr/. Qué respalda: la distinción entre tutoriales, guías, referencia y explicación (oficial, consultada el 2026-12-27).
+- OpenAPI Initiative, *OpenAPI Specification*, versión 3.2.1, https://spec.openapis.org/oas/latest.html. Qué respalda: la descripción estructurada de rutas, operaciones y respuestas (oficial, consultada el 2026-12-27).
+- *Semantic Versioning 2.0.0*, https://semver.org/. Qué respalda: el significado de las cifras mayor, menor y parche (oficial, consultada el 2026-12-27).
+- IETF, RFC 9110, *HTTP Semantics*. Qué respalda: métodos y códigos de estado de HTTP (sugerida, no consultada en esta versión).
+- Anne Gentle, *Docs Like Code*. Qué respalda: el trabajo de documentación con herramientas de desarrollo (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: texto real y alternativas en contenido web (oficial, consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
-Esta clase cierra la primera fase de la parte junto a Integridad académica y autoría y Censura, autocensura y libertad de expresión. Se apoya en Edición institucional y corporativa para los libros patrocinados y prepara Transparencia y trato con autores, donde la información clara pasa a ser una obligación también hacia quien publica contigo.
+Continúa Edición técnica: manuales y documentación y se apoya en Markdown, Pandoc y flujos de texto plano de la parte de software editorial y en Verificación de datos y citas. La idea de versiones reaparece en Edición jurídica y legislativa.
 
-El siguiente paso es Transparencia y trato con autores. Allí declararás costos, plazos, derechos y cambios en una carta comprensible. Guarda `registro-intereses.md`; lo volverás a abrir al redactar la política institucional.
+El siguiente paso es Edición jurídica y legislativa. Cambia el objeto, pero sigue la pregunta central: qué versión de la verdad está leyendo la persona y cómo lo sabe.
 
 ---
 
 <div align="center">
 
-**[← Clase 48.05](../../48/05/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.07 →](../../48/07/README.md)**
+**[← Clase 48.05](../../48/05/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.07 →](../../48/07/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

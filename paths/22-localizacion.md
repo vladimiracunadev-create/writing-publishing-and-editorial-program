@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 31.01–31.20
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · clases 32.01–32.20
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
 - [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md) · clases 26.01–26.22
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md) · clases 27.01–27.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -39,60 +39,60 @@ Seis etapas, del oficio de traducir al lanzamiento multilingüe.
 
 ### Etapa 1 · Oficio y calidad de la traducción
 
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
-- [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
-- [31.02 · Traducir ficción](../classes/31/02/README.md)
-- [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md)
-- [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)
-- [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
-- [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
+- [32.01 · Traducción literaria: panorama y oficio](../classes/32/01/README.md)
+- [32.02 · Traducir ficción](../classes/32/02/README.md)
+- [32.03 · Traducir no ficción y textos técnicos](../classes/32/03/README.md)
+- [32.04 · Revisión de traducción y cotejo](../classes/32/04/README.md)
+- [32.15 · Traducción asistida (TAO) y memorias de traducción](../classes/32/15/README.md)
+- [32.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/32/17/README.md)
 
 **Evidencia al cerrar la etapa:** nota de traducción de un fragmento con decisiones justificadas y revisión por cotejo.
 
 ### Etapa 2 · Derechos y negociación
 
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) y [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) y [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
-- [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
-- [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
-- [31.07 · Ferias internacionales de derechos](../classes/31/07/README.md)
-- [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
-- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-- [36.13 · Permisos de imágenes, textos y música](../classes/36/13/README.md)
+- [32.05 · Traducción y derechos: licencias y contratos](../classes/32/05/README.md)
+- [32.06 · Cómo vender derechos de traducción](../classes/32/06/README.md)
+- [32.07 · Ferias internacionales de derechos](../classes/32/07/README.md)
+- [37.07 · Cesión, licencia y reversión de derechos](../classes/37/07/README.md)
+- [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+- [37.13 · Permisos de imágenes, textos y música](../classes/37/13/README.md)
 
 **Evidencia al cerrar la etapa:** ficha de oferta de derechos de traducción de un título con territorio, plazos y condiciones.
 
 ### Etapa 3 · Escrituras, tipografía y formatos
 
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) y [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) y [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
-- [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md)
-- [31.10 · Escrituras de derecha a izquierda (RTL)](../classes/31/10/README.md)
-- [31.11 · Escrituras CJK](../classes/31/11/README.md)
-- [31.12 · Idiomas con alfabetos no latinos](../classes/31/12/README.md)
-- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
-- [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md)
+- [32.09 · Tipografía multilingüe y codificación Unicode](../classes/32/09/README.md)
+- [32.10 · Escrituras de derecha a izquierda (RTL)](../classes/32/10/README.md)
+- [32.11 · Escrituras CJK](../classes/32/11/README.md)
+- [32.12 · Idiomas con alfabetos no latinos](../classes/32/12/README.md)
+- [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+- [27.04 · CSS para ebooks y compatibilidad en lectores](../classes/27/04/README.md)
+- [32.14 · Subtitulado y adaptación cultural](../classes/32/14/README.md)
 
 **Evidencia al cerrar la etapa:** prueba técnica de un fragmento en RTL y en CJK con codificación y fuentes correctas.
 
 ### Etapa 4 · Metadatos, mercados y adaptación
 
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) y [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) y [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
-- [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md)
-- [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)
-- [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md)
-- [23.19 · Territorios e idiomas](../classes/23/19/README.md)
-- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
-- [27.06 · ONIX para libros](../classes/27/06/README.md)
+- [32.08 · Localización de libros: más allá de traducir](../classes/32/08/README.md)
+- [32.13 · Metadatos y precios internacionales](../classes/32/13/README.md)
+- [32.18 · Mercados y territorios editoriales](../classes/32/18/README.md)
+- [24.19 · Territorios e idiomas](../classes/24/19/README.md)
+- [28.01 · Qué son los metadatos y por qué importan](../classes/28/01/README.md)
+- [28.06 · ONIX para libros](../classes/28/06/README.md)
 
 **Evidencia al cerrar la etapa:** metadatos y precios para tres territorios, con justificación de decisiones.
 
 ### Etapa 5 · Literatura mundial y circulación
 
-**Partes:** [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) y [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+**Partes:** [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) y [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 - [14.29 · Traducción y circulación de la literatura mundial](../classes/14/29/README.md)
 - [14.19 · Literatura poscolonial](../classes/14/19/README.md)
@@ -105,12 +105,12 @@ Seis etapas, del oficio de traducir al lanzamiento multilingüe.
 
 ### Etapa 6 · IA, riesgos y proyecto final
 
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
-- [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md)
-- [32.10 · Traducción + revisión humana](../classes/32/10/README.md)
-- [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
-- [31.20 · Simulador: lanzar un título en tres idiomas](../classes/31/20/README.md)
+- [32.16 · Traducción con IA: límites y revisión humana](../classes/32/16/README.md)
+- [33.10 · Traducción + revisión humana](../classes/33/10/README.md)
+- [32.19 · Proyecto: dossier de localización](../classes/32/19/README.md)
+- [32.20 · Simulador: lanzar un título en tres idiomas](../classes/32/20/README.md)
 
 **Evidencia al cerrar la etapa:** dossier de localización completo y simulación de lanzamiento en tres idiomas.
 

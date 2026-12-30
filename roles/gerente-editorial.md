@@ -84,19 +84,19 @@ Este rol importa porque las decisiones de portafolio son lentas y caras de rever
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 38 · Dirección y gerencia editorial](../classes/38/01/README.md)**
-  - [38.01 · El rol del gerente editorial: mandato y alcance](../classes/38/01/README.md)
-  - [38.02 · Estrategia editorial de tres a cinco años](../classes/38/02/README.md)
-  - [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md)
-  - [38.05 · Gestión de presupuestos y control de gestión](../classes/38/05/README.md)
-  - [38.13 · Indicadores de gestión y tablero directivo](../classes/38/13/README.md)
-  - [38.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/38/22/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
-  - [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
-  - [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
-  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-  - [37.17 · Gobernanza y toma de decisiones](../classes/37/17/README.md)
-  - [37.24 · Proyecto: plan de negocio de una editorial](../classes/37/24/README.md)
+- **[Parte 39 · Dirección y gerencia editorial](../classes/39/01/README.md)**
+  - [39.01 · El rol del gerente editorial: mandato y alcance](../classes/39/01/README.md)
+  - [39.02 · Estrategia editorial de tres a cinco años](../classes/39/02/README.md)
+  - [39.04 · Comité editorial: diseño, reglas y decisiones](../classes/39/04/README.md)
+  - [39.05 · Gestión de presupuestos y control de gestión](../classes/39/05/README.md)
+  - [39.13 · Indicadores de gestión y tablero directivo](../classes/39/13/README.md)
+  - [39.22 · Proyecto: plan de dirección editorial a 12 meses](../classes/39/22/README.md)
+- **[Parte 38 · La editorial como empresa](../classes/38/01/README.md)**
+  - [38.01 · Modelo de negocio editorial](../classes/38/01/README.md)
+  - [38.04 · Costos de producción de un libro](../classes/38/04/README.md)
+  - [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+  - [38.17 · Gobernanza y toma de decisiones](../classes/38/17/README.md)
+  - [38.24 · Proyecto: plan de negocio de una editorial](../classes/38/24/README.md)
 - **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
   - [21.03 · Organigrama editorial](../classes/21/03/README.md)
   - [21.04 · Editor/a y director/a editorial](../classes/21/04/README.md)

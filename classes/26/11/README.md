@@ -1,340 +1,342 @@
 <div align="center">
 
-# 📗 Clase 26.11 — Texto alternativo y descripciones de imágenes
+# 📗 Clase 26.11 — Papel: tipos, gramaje y volumen
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 11 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 11 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.10](../../26/10/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.12 →](../../26/12/README.md)**
+**[← Clase 26.10](../../26/10/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.12 →](../../26/12/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-En las clases anteriores aparecieron varias veces las imágenes: al incluirlas en el EPUB, al etiquetar un PDF y al revisar un libro contra las pautas. En todas se repetía la misma instrucción: que tengan texto alternativo. Es fácil de enunciar y difícil de hacer bien. Escribir «imagen», «foto» o el nombre del archivo satisface a una máquina y no dice nada a una persona.
+Hasta aquí trabajaste con lo que se imprime: letras, páginas, colores e imágenes. Ahora toca aquello sobre lo que se imprime. En la clase de legibilidad viste que el tono y la opacidad del soporte afectan la lectura; en la de color, que el papel absorbe tinta y modifica los tonos. Aquí aprenderás a nombrar esas propiedades y a pedirlas.
 
-El caso es inventado. Teresa Quiroga escribe un libro de divulgación sobre el agua en la ciudad, con un mapa de la red de alcantarillado, tres gráficos, fotografías antiguas, dibujos de herramientas, una infografía del ciclo del agua y algunas viñetas de adorno. Su editor, Samuel Ortiz, le pide «los alt» antes de maquetar. Teresa responde en una tarde con frases como «mapa», «gráfico de consumo» y «foto histórica». Samuel tiene que explicarle por qué eso no sirve y cómo se piensa una descripción.
+El caso conductor es el de Tobías Lemunao, personaje inventado, que produce *Cuentos del paradero*, una colección ficticia de relatos de 192 páginas. Quiere que el libro «se sienta con cuerpo» en la mano, sin que se encarezca ni pese demasiado, porque lo venderá en ferias y lo enviará por correo.
 
-Vas a producir `descripciones.md`: diez imágenes de distinto tipo, cada una con su clasificación, su descripción breve, su descripción larga si la necesita y una frase que justifique las decisiones. Puedes usar imágenes propias o de licencia que lo permita.
+Vas a producir un conjunto de **muestras de tres papeles con su tipo, gramaje y volumen, y el cálculo de grosor para un libro**. Las muestras pueden ser recortes que consigas en una imprenta o papelería, o incluso hojas de libros que ya no uses, con sus datos marcados como desconocidos cuando no los tengas.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Clasificar una imagen como decorativa, informativa, funcional, de texto o compleja según su papel en el contexto.
-2. Escribir alternativas breves que cumplan el mismo propósito que la imagen.
-3. Construir descripciones largas para gráficos, mapas y diagramas con estructura y datos.
-4. Evitar repetir pie y texto cercano, completando solo lo que falta.
-5. Decidir cuánto decir sobre personas, arte y contenido sensible sin inventar.
-6. Comprobar tus descripciones con una prueba de uso, no solo de presencia.
+1. Distinguir papeles estucados y sin estucar, blancos y ahuesados, vírgenes y reciclados.
+2. Explicar qué miden el gramaje y el volumen y por qué no son lo mismo.
+3. Estimar el grosor del bloque y el peso de un libro a partir de sus datos.
+4. Relacionar opacidad y absorción con la calidad de la lectura y de la imagen.
+5. Reconocer la dirección de fibra y sus efectos.
+6. Pedir un papel con datos verificables y preguntar por sustitutos.
 
 ## Por qué importa
 
-Quien no ve una imagen necesita obtener de otro modo lo que la imagen aporta. No es un añadido amable: en un libro de texto, un gráfico sin descripción puede hacer imposible responder el ejercicio; en un manual, un dibujo sin descripción puede impedir montar la pieza. Las pautas de accesibilidad lo recogen como criterio de nivel A, es decir, de los más básicos.
+El papel es, en muchos libros, una parte grande del costo de producción y casi la totalidad de lo que se toca. Decide si el libro pesa, si abre con gusto, si las fotos brillan o se apagan, si la página de atrás se trasluce y si el lomo admite un título.
 
-El beneficio va más allá de la ceguera. Una descripción aparece cuando la imagen no carga, ayuda a quien usa lectura en voz alta mientras cocina o viaja, facilita la búsqueda y obliga al autor a preguntarse para qué puso la imagen. A veces la respuesta es «para nada», y el libro mejora sin ella.
+También es fuente de malentendidos. Dos personas dicen «papel de ochenta gramos» y esperan el mismo grosor, y reciben libros que difieren en varios milímetros. El diseñador hizo la cubierta para un lomo que ya no existe. Ese tipo de fallo se evita con dos datos más y una confirmación.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Propósito | La alternativa sustituye la función, no los píxeles | Evita descripciones literales inútiles |
-| Contexto | El mismo objeto informa cosas distintas según el libro | No hay alternativa válida para todos los usos |
-| Decorativas | Se ocultan con alternativa vacía | Evita ruido que cansa y confunde |
-| Complejas | Breve más larga, con datos consultables | Un gráfico no cabe en una frase |
-| Coherencia | La descripción no contradice pie ni texto | Dos versiones distintas hacen dudar de ambas |
-| Veracidad | Solo se describe lo que se ve o se sabe | Inventar información engaña a quien no puede comprobar |
+| Tipo de superficie | El estuco sella y alisa las fibras | Cambia color, detalle y brillo |
+| Gramaje | Peso por unidad de superficie | Fija el peso y parte del precio |
+| Volumen | Espesor en relación con el gramaje | Fija el lomo y la sensación de grosor |
+| Opacidad | Cuánto tapa lo que hay detrás | Evita que se transparente el reverso |
+| Fibra | Orientación preferente de las fibras | Afecta apertura y ondulación |
+| Origen | Fibra virgen o recuperada, certificada o no | Permite decidir y declarar con honestidad |
 
 ## La idea, paso a paso
 
-### Qué es el texto alternativo
+### De qué está hecho
 
-El **texto alternativo** es un texto asociado a una imagen que cumple su propósito cuando la imagen no se puede percibir. En los documentos web y en el EPUB se escribe en el atributo de alternativa del elemento de imagen; en procesadores y maquetadores hay un campo específico; en el PDF se guarda en la etiqueta de la figura. La persona que usa un lector de pantalla suele oír que hay una imagen y a continuación ese texto.
+El papel es una red de fibras, sobre todo de celulosa procedente de madera, que se depositan desde una suspensión en agua, se prensan y se secan. A la pasta se le añaden cargas minerales, colas y a veces tintes o blanqueantes. Cada elección del fabricante se traduce en una propiedad que tú percibes.
 
-La palabra importante es propósito. La alternativa no es una descripción fotográfica exhaustiva ni el título de la imagen: es lo que pondrías en su lugar si no pudieras incluirla. Imagina que lees el libro en voz alta a alguien por teléfono y llegas a la imagen. ¿Qué dirías para que no se pierda nada de lo que el texto necesita? Eso es.
+La forma de obtener las fibras importa. La pasta **química** separa las fibras disolviendo buena parte de la lignina, el material que las une en la madera; da papeles más estables. La pasta **mecánica** muele la madera y conserva la lignina; rinde más y da volumen y opacidad, pero tiende a amarillear con la luz y el tiempo. Un periódico viejo es el ejemplo que todos han visto. Si tu libro debe durar, pregunta por papeles de conservación; existe la norma ISO 9706 sobre requisitos de permanencia del papel para documentos.
 
-### Las categorías y sus reglas
+La fibra **reciclada** proviene de papel ya usado. Puede ser una parte o el total de la mezcla. Hoy existen reciclados de aspecto muy variado, desde grisáceos con motas hasta casi indistinguibles del virgen. No presupongas el aspecto: pide muestra.
 
-La guía de imágenes del consorcio web distingue varios tipos que sirven como mapa. **Informativas**: fotografías o ilustraciones que transmiten algo; necesitan al menos una descripción breve de la información esencial. **Decorativas**: solo adornan; llevan alternativa vacía, que indica al programa que las salte. **Funcionales**: actúan como enlace o botón; se describe la acción, no el dibujo. **De texto**: imágenes que contienen palabras; se evitan salvo logotipos y, si existen, la alternativa las reproduce. **Complejas**: gráficos y diagramas; se ofrece un equivalente completo en texto. **Grupos**: varias imágenes que transmiten una sola idea; una lleva la descripción del conjunto y las otras se ocultan.
+### Estucado y sin estucar
 
-La categoría no está en la imagen. La pone el uso. Una fotografía de una hoja enferma es informativa en un manual de cultivo y decorativa como fondo de una portadilla. Un icono de lupa es funcional si abre la búsqueda y decorativo si acompaña la palabra «buscar».
+Un papel **sin estucar**, a veces llamado *offset* por el proceso para el que se fabrica o *bond* en algunos usos comerciales, deja las fibras a la vista. Es poroso: la tinta penetra. Al tacto se siente áspero o suave según el acabado mecánico.
 
-![Secuencia de cinco preguntas para clasificar una imagen: si aporta algo, si tiene función, si contiene texto, si es compleja y qué dice ya el texto cercano](../../../assets/diagramas/clases/26-11-1.svg)
+Un papel **estucado**, o cuché, recibe una capa de pigmentos minerales y aglutinante que rellena los huecos. La tinta se queda arriba, los puntos se mantienen definidos y los colores se ven más densos. Puede ser brillante, semimate o mate. El brillante realza la imagen y refleja las lámparas; el mate reduce reflejos y suele ser más cómodo cuando hay texto junto a las imágenes, aunque algunos mates marcan con el roce de la tinta.
 
-La secuencia de preguntas va desde la más barata a la más exigente, y la última, sobre el entorno, se aplica en todos los casos. Sostiene que la mayoría de las decisiones se toman antes de escribir una palabra. No sirve como árbol cerrado: hay imágenes que cumplen dos papeles, como un botón que además muestra una portada, y entonces debe comunicarse la acción y, si importa, la identidad de lo que se muestra.
+Un matiz de nomenclatura: «offset» nombra a la vez un sistema de impresión y, en el habla de muchas imprentas, un tipo de papel sin estucar. Un papel llamado offset puede usarse en una máquina digital, siempre que el fabricante y la máquina lo admitan. Cuando pidas, di «sin estucar» y evitas la confusión.
 
-### Decorativa: el valor de callar
+### Blanco, ahuesado y reflejo
 
-Marcar una imagen como decorativa es una decisión, no un olvido. En un archivo web o EPUB, la forma habitual es una alternativa vacía, escrita como comillas sin nada dentro; en un PDF, marcar el objeto como artefacto. Si en cambio se omite el atributo por completo, muchos lectores anuncian el nombre del archivo, y la persona oye algo como «guion bajo cero siete punto jota pe ge».
+El **tono** va del blanco muy frío, con blanqueantes ópticos que devuelven un matiz azulado, al crema intenso. En narrativa se usan a menudo ahuesados o cremas porque reducen el deslumbramiento, aunque la preferencia es en parte costumbre. En libros con fotografías en color, un papel crema entibia todo: los cielos pierden frialdad y las pieles viran hacia el amarillo. Si quieres ambas cosas, texto descansado y fotos fieles, tendrás que elegir prioridades o imprimir un cuadernillo de imágenes en otro papel.
 
-¿Cuándo es decorativa? Cuando quitarla no quita información, ni instrucción, ni tono que el lector necesite. Las orlas, separadores, texturas y viñetas repetidas suelen serlo. Una ilustración de ambiente en una novela puede no serlo: si fija el aspecto de un lugar que el texto no describe, aporta algo. Ante la duda razonable, una descripción corta es preferible a un silencio que oculta contenido; pero no conviertas cada adorno en un párrafo.
+No confundas **blancura** con calidad. Son propiedades distintas. Un papel muy blanco puede ser mediocre y uno crema, excelente.
 
-**Contraejemplo.** Teresa describe la viñeta de gota de agua que encabeza cada capítulo: «Pequeña gota azul con brillo en la parte superior que simboliza la vida». Quien escucha oye esto doce veces. Es decorativa: alternativa vacía.
+![Cuatro cuadrantes que cruzan papel estucado o sin estucar con tono blanco o ahuesado y describen para qué suele convenir cada uno](../../../assets/diagramas/clases/26-11-2.svg)
 
-### Informativa: decir lo que importa
+La matriz cruza las dos decisiones más visibles. La conclusión es que superficie y tono se eligen según el contenido y el uso, y que no hay un cuadrante ganador. No vale como regla: hay libros de arte en papel sin estucar, elegido por su tacto y aceptando que el color será más suave, y hay novelas en blanco que se leen muy bien.
 
-Para una imagen informativa, escribe lo esencial en una o dos frases, empezando por lo más importante. No anuncies «imagen de», porque el lector de pantalla ya dice que es una imagen; sí conviene indicar el tipo cuando cambia el sentido, como «dibujo técnico», «mapa» o «fotografía de 1912».
+### Gramaje
 
-Compara estas tres alternativas para un dibujo de una llave de paso cortada por la mitad. «Llave». «Dibujo de una llave de paso con varias partes de colores». «Llave de paso en corte: al girar la manilla, un disco interior se coloca de través y detiene el flujo». La primera no informa, la segunda describe el aspecto, la tercera transmite lo que la imagen enseña: el mecanismo.
+El **gramaje** es el peso de un metro cuadrado de papel, en gramos. Se escribe g/m². Es la medida habitual en gran parte del mundo. En otros mercados, especialmente en Estados Unidos, se usan «libras» referidas al peso de una resma de cierto tamaño básico, que cambia según la categoría del papel; por eso una cifra en libras no se compara directamente con otra de distinta categoría. Pide gramos o una tabla de conversión del proveedor.
 
-La longitud depende del propósito. No hay un número mágico de caracteres, aunque la alternativa breve conviene que sea breve porque muchos programas la leen de una vez, sin poder detenerse ni navegar dentro de ella. Si necesitas más de un par de frases, es señal de que hace falta una descripción larga aparte.
+En interiores de libro de texto son frecuentes gramajes de entre unos 60 y 100 g/m²; en libros ilustrados, de unos 100 a 170; en cubiertas de rústica, cartulinas de unos 220 a 350. Son rangos orientativos para saber qué preguntar, no especificaciones.
 
-### El contexto decide
+El gramaje es peso, **no grosor**. Este es el punto que hay que fijar. Un metro cuadrado de 80 gramos puede estar muy compactado y fino, o esponjoso y grueso.
 
-Una fotografía de un puente antiguo dice cosas distintas en tres libros. En una guía de viaje interesa reconocerlo y saber que se cruza a pie. En un manual de restauración, el tipo de arco y las grietas visibles en el apoyo izquierdo. En una novela ilustrada, la niebla y la soledad que prolongan el capítulo. La misma imagen, tres alternativas legítimas, y ninguna sirve en los otros dos libros.
+### Volumen y calibre
 
-![Comparación de la descripción de una misma fotografía de un puente según aparezca en una guía de viaje, un manual de ingeniería o una novela ilustrada](../../../assets/diagramas/clases/26-11-2.svg)
+El **calibre** es el espesor de una hoja, normalmente en micras o milésimas de milímetro. El **volumen** específico relaciona ese espesor con el gramaje: cuánto espacio ocupa cada gramo. En el habla de imprenta se expresa a menudo como un número sin unidad visible, por ejemplo «volumen 1,5», que significa 1,5 centímetros cúbicos por gramo.
 
-La comparación muestra que el objeto fotografiado no basta para escribir: hay que saber qué libro es y qué hace la imagen en esa página. La conclusión práctica es que las descripciones las escriben mejor quienes conocen el texto, o al menos con el texto delante, y que reutilizarlas entre libros exige revisarlas. No significa que la descripción pueda inventar lo que el contexto desearía ver: el puente sin niebla no se vuelve brumoso porque la novela lo pida.
+La relación es sencilla: espesor en micras igual a gramaje por volumen. Un papel de 80 g/m² con volumen 1,25 mide unas 100 micras. Uno de 80 con volumen 1,8 mide unas 144. Mismo peso, casi un 45 por ciento más de grosor.
 
-### No repetir el pie ni el párrafo
+La consecuencia editorial es clara. Con un papel de mucho volumen, un libro corto parece más sustancioso sin pesar más. Con uno compacto, un libro muy largo se vuelve manejable. Pero el papel voluminoso suele ser más poroso y blando: puede recibir peor las imágenes y aplastarse más. Cada propiedad tiene precio.
 
-El **pie de figura** y la alternativa hacen trabajos distintos. El pie lo ven y oyen todos: identifica, atribuye, comenta. La alternativa sustituye a la imagen. Si el pie dice «Figura 3. Consumo de agua por barrio en 2024», la alternativa no debe repetirlo; debe decir lo que muestran las barras. Si el párrafo anterior ya enumera los valores, la alternativa puede remitir: «gráfico de barras con los datos del párrafo anterior; el barrio norte duplica al centro».
+Ojo con la palabra «volumen» en catálogos: algunos hablan de «mano», en inglés *bulk*, y algunos proveedores extranjeros expresan la relación al revés, como páginas por pulgada (*pages per inch*). Pregunta siempre la unidad.
 
-Cuidado con la trampa contraria: fiarse del pie y dejar la alternativa vacía. Un pie como «La antigua casa de bombas» no permite imaginar lo que la fotografía enseña. Y si la imagen queda oculta, la persona oye un pie que habla de algo que no puede recibir.
+### Calcular el grosor del bloque
 
-### Imágenes de texto
+Primero, hojas y no páginas. Una hoja tiene dos páginas. Un libro de 192 páginas tiene 96 hojas. Cuentan todas: portadillas, blancas y créditos.
 
-Un cartel, una captura de pantalla, una cita compuesta como diseño: cuando las palabras están dentro de la imagen, no existen para los programas. La regla es evitarlas y usar texto real con estilo. Cuando son inevitables, como en un documento histórico reproducido, la alternativa o un bloque contiguo transcribe el contenido. En un manuscrito fotografiado, transcribe respetando su ortografía y señala las partes ilegibles con una marca acordada, sin adivinarlas.
+Segundo, el espesor por hoja: gramaje por volumen, dividido entre 1.000 para pasar de micras a milímetros.
 
-Para una captura de pantalla de un programa, no transcribas todos los menús: transcribe lo que el texto quiere que veas, por ejemplo «ventana de exportación con la casilla de crear PDF etiquetado marcada».
+Tercero, multiplicar.
 
-### Complejas: gráficos, mapas, diagramas e infografías
+Para *Cuentos del paradero*, con un papel de 80 g/m² y volumen 1,5: 80 por 1,5 son 120 micras, es decir, 0,12 milímetros por hoja. Por 96 hojas, 11,5 milímetros de bloque. Con un papel de 90 y volumen 1,25: 112,5 micras, unos 10,8 milímetros. Observa que el segundo pesa más y ocupa menos.
 
-Un gráfico es un argumento hecho imagen. Describirlo bien es describir el argumento y permitir consultar los datos. El patrón que funciona tiene tres niveles: qué es, qué muestra y con qué datos. La alternativa breve cubre los dos primeros; la descripción larga, los tres.
+![Cinco pasos para estimar el grosor del bloque de páginas a partir de hojas, gramaje y volumen, y confirmarlo con la imprenta](../../../assets/diagramas/clases/26-11-1.svg)
 
-Para un gráfico de líneas de ejemplo, ficticio: breve, «Gráfico de líneas del consumo mensual en dos barrios durante un año; el barrio norte consume más todos los meses y la diferencia crece en verano». Larga: un párrafo que indique ejes y unidades, seguido de una tabla con los doce valores de cada barrio. No menciones que la línea es roja salvo que el texto se refiera a «la línea roja»; en ese caso, di ambas cosas: «la línea roja, barrio norte».
+La secuencia termina en una confirmación y esa es su conclusión principal: el cálculo sirve para planificar, no para fabricar. El espesor real varía con la humedad, la presión de encuadernación y la tolerancia del fabricante, y a la cubierta hay que sumarle lo suyo. La figura no sirve para tapa dura, donde el lomo depende además de cartones, redondeo y otros elementos que la imprenta calcula.
 
-Los **mapas** exigen pensar qué relación importa. Si es la ruta, descríbela como recorrido, en orden. Si es la distribución, agrupa por zonas. Si es una ubicación, di dónde está respecto de referencias comunes. Un mapa de alcantarillado completo no se narra calle por calle: se dice la idea y se ofrece, si hace falta, una lista de los colectores principales y lo que recogen.
+### Calcular el peso
 
-Los **diagramas de flujo** se vuelven listas ordenadas con sus bifurcaciones: «Si el agua supera el nivel, se abre el aliviadero; si no, sigue a la planta». Los **ciclos** se narran empezando por un punto y diciendo que vuelve a él. Las **infografías** se descomponen en secciones con encabezado, para que la persona pueda saltar entre ellas.
+El peso interesa para envíos, ferias y almacenamiento. Calcula el área de una hoja en metros cuadrados, multiplica por el gramaje y por el número de hojas. Para una página de 14 por 21 centímetros: 0,14 por 0,21 son 0,0294 metros cuadrados. Por 80 gramos, 2,35 gramos por hoja. Por 96 hojas, unos 226 gramos de interior. Súmale la cubierta: una cartulina de 300 g/m² con un desarrollo de unos 29 por 21 centímetros son 0,061 metros cuadrados, unos 18 gramos. Total aproximado: 245 gramos más adhesivo y acabado.
 
-![Tres niveles para describir un gráfico, desde la identificación y la tendencia principal hasta los datos completos en tabla](../../../assets/diagramas/clases/26-11-3.svg)
+Los transportistas cobran por tramos de peso y por dimensiones, con tarifas que cambian y no se consultaron aquí; revísalas y anota la fecha. Un libro que queda unos gramos por encima de un tramo puede encarecer cada envío.
 
-Las tres capas muestran que se puede dar mucho sin obligar a escucharlo todo. Sostienen una decisión de diseño: la alternativa da el mensaje y la descripción larga permite profundizar. Deja de valer en gráficos cuyo interés es la distribución completa de cientos de puntos: ahí una tabla íntegra puede ser inmanejable y conviene resumir patrones y ofrecer los datos en un archivo aparte.
+### Opacidad y traspaso
 
-### Dónde colocar la descripción larga
+La **opacidad** es la capacidad de la hoja de ocultar lo que tiene detrás. Si es baja, las líneas del reverso se ven como sombras entre las tuyas y la lectura se enturbia. Depende del gramaje, las cargas, el tipo de fibra y el volumen. Las fichas técnicas la expresan en porcentaje.
 
-Hay varias opciones. En el cuerpo, como texto visible que acompaña a la figura: beneficia a todos y es la más robusta. En una sección al final del capítulo o del libro, con enlace de ida y vuelta: despeja la página. En un desplegable de tipo resumen y detalle: compacto, aunque su soporte en aplicaciones de lectura varía y hay que probarlo. Existen mecanismos de referencia desde la imagen hacia un texto largo, con soporte desigual; no confíes en ellos sin probar.
+Conviene distinguir dos fenómenos. La **transparencia** o traspaso visual es ver el reverso a través del papel. El **repinte** en profundidad, cuando la tinta atraviesa la hoja, es otro problema, más propio de tintas líquidas en papeles muy absorbentes.
 
-En el PDF, la opción más fiable suele ser texto visible o un apéndice con enlaces. Sea cual sea, menciona en la alternativa breve que hay descripción extensa y dónde.
+Hay dos ayudas de diseño: alinear las líneas de ambas caras, para que las sombras caigan donde ya hay texto, y evitar manchas grandes de tinta detrás de páginas de lectura.
 
-### Fórmulas y notación
+Para probar, pon la hoja impresa por ambos lados sobre otra página blanca y mírala a la luz normal. Sobre una mesa oscura o a contraluz todas parecen transparentes.
 
-Las ecuaciones como imagen son un caso difícil. En un EPUB se prefiere marcarlas con el lenguaje de marcado matemático, que permite a algunos programas navegarlas, pero el soporte varía según lector. Si quedan como imagen, la alternativa las verbaliza sin ambigüedad: «fracción cuyo numerador es a más b y cuyo denominador es c», no «a más b entre c», que puede leerse de dos maneras. Con partituras y química el problema es parecido y puede exigir ayuda especializada.
+### Absorción, humedad y ondulación
 
-### Personas, identidad y contenido sensible
+El papel intercambia humedad con el aire. Si gana humedad, las fibras se hinchan sobre todo a lo ancho, y si la pierde, encogen. Cuando los bordes y el centro se ajustan a ritmos distintos, aparece ondulación. Por eso las imprentas dejan aclimatar el papel y por eso los libros almacenados en un lugar húmedo se deforman.
 
-Cuando hay personas, describe lo que es pertinente para el propósito. Si el libro dice quiénes son y tienes permiso, nómbralas. Si no, no adivines identidad, nacionalidad, edad exacta, orientación ni estado de salud a partir del aspecto. «Una mujer mayor con delantal sostiene una palangana» describe; «una humilde abuela triste» interpreta. Los rasgos físicos como color de piel se mencionan cuando importan para el contenido, por ejemplo en un libro sobre representación en la prensa, y de forma coherente para todas las personas, no solo para algunas.
+La absorción también condiciona la técnica. Las impresoras de inyección de alta velocidad necesitan papeles que admitan tinta acuosa; con mucha cobertura, un papel inadecuado se arruga. Las máquinas de tóner, en cambio, calientan la hoja para fijar el polvo. No cualquier papel sirve en cualquier máquina: pregunta cuáles tiene probados tu proveedor.
 
-Las imágenes duras, de violencia o enfermedad, se describen con la misma honestidad que las demás, avisando cuando el libro lo haga con los lectores que ven. No suavices hasta ocultar ni añadas crudeza que la imagen no tiene.
+### Dirección de fibra
 
-### Arte e ilustración
+Al fabricarse sobre una malla en movimiento, las fibras tienden a orientarse en el sentido de avance. Esa es la **dirección de fibra**. El papel se dobla con más facilidad a lo largo de las fibras que a través de ellas, y se expande más a través.
 
-Una obra de arte admite dos necesidades: saber qué hay y tener una experiencia de ella. La alternativa puede dar la primera, y el cuerpo del libro la segunda. Describe composición, figuras, luz y color cuando el texto habla de ellos. Evita presentar tu interpretación como hecho: «la figura mira al suelo» es observable; «la figura se arrepiente» es lectura, y si la incluyes atribúyela.
+En un libro, la fibra debería correr **paralela al lomo**, de arriba abajo. Así las hojas pasan y caen con naturalidad y las variaciones de humedad no empujan contra la encuadernación. Con la fibra cruzada, el libro se resiste a quedar abierto, se ondula junto al lomo y el adhesivo sufre.
 
-En álbumes y cómics, la imagen cuenta parte de la historia. La descripción debe entregar esa parte en el ritmo del relato, con escenas, no con inventarios. Es casi un trabajo de adaptación y conviene que participe el autor o el ilustrador.
+![Comparación del comportamiento de un libro cuando la fibra del papel corre paralela al lomo o perpendicular a él](../../../assets/diagramas/clases/26-11-3.svg)
 
-### Proceso editorial: quién escribe y cuándo
+La comparación expresa una preferencia de fabricación bastante asentada. Explica qué pedir y qué revisar en un defecto. No garantiza por sí sola una buena apertura, que depende también del gramaje, el formato y el tipo de encuadernación.
 
-Las descripciones escritas al final, con prisa, por quien no conoce el texto, son las que dicen «gráfico». Conviene pedirlas al autor junto con las imágenes, con una plantilla que incluya función, alternativa breve, descripción larga y fuente. El editor revisa coherencia, y producción comprueba que se hayan incrustado. Anota en el manifiesto de imágenes de tu proyecto las que son decorativas, para que nadie las rellene después por cumplir.
+Puedes comprobarlo sin instrumentos. Corta dos tiras de la misma hoja, una en cada sentido, sujétalas juntas por un extremo y mira cuál cae más: la que cae menos tiene las fibras a lo largo. O humedece un cuadrado pequeño por una cara: se enrollará alrededor de un eje paralelo a la fibra.
 
-Las herramientas de inteligencia artificial pueden proponer borradores. Reconocen objetos generales y suelen fallar en el propósito, en los datos de gráficos y en lo que no se ve: pueden inventar texto, cifras o identidades. Úsalas, si las usas, como punto de partida y revisa cada una contra la imagen; declara el uso.
+### Cubiertas
 
-### Cómo probar una descripción
+La cubierta de rústica suele ser una cartulina, a menudo estucada a una sola cara: lisa por fuera para recibir la imagen, sin estucar por dentro para que el adhesivo agarre. Se especifica por gramaje o por grosor. Demasiado fina, se comba; demasiado rígida, el libro cuesta abrirlo y la cubierta puede agrietarse en el pliegue. La fibra, también aquí, paralela al lomo.
 
-La mejor prueba es de uso. Lee el texto alrededor y la alternativa sin mirar la imagen y contesta la pregunta que el libro espera que el lector pueda contestar. O pide a alguien que no haya visto la imagen que lo haga. Si el libro pide comparar dos barrios y la alternativa solo dice «gráfico de consumo», la prueba falla, por muy bien escrita que esté. Luego mira la imagen y busca contradicciones.
+### Origen y certificaciones
 
-### Ejemplos de mejora en serie
+Las certificaciones forestales, como las de Forest Stewardship Council y PEFC, se refieren a la gestión del origen de la fibra y a su trazabilidad a lo largo de la cadena. Que un papel tenga certificación no significa automáticamente que tu libro pueda exhibir el logotipo: el uso de las marcas tiene reglas y suele exigir que la cadena, incluida la imprenta, esté certificada. Las condiciones cambian; no se consultaron para esta versión, así que verifícalas y anota la fecha.
 
-Practicar con versiones sucesivas enseña más que memorizar reglas. Toma la fotografía ficticia de una obra en la calle. Versión uno: «Obra». No dice nada. Versión dos: «Fotografía en color de varios trabajadores con cascos amarillos y una máquina grande junto a un hoyo en la calzada». Describe el aspecto. Versión tres: depende del libro. En el capítulo sobre reparación de tuberías: «Trabajadores sustituyen un tramo de tubería al fondo de una zanja abierta en la calzada». En el capítulo sobre el impacto de las obras en el comercio: «Una zanja corta la acera frente a tres tiendas y obliga a los peatones a rodearla». Ambas describen la misma foto, y ambas son correctas porque sirven al texto que las rodea.
+Tampoco deduzcas que «reciclado» o «certificado» resumen el impacto ambiental. Lo verás en la clase de sostenibilidad.
 
-Haz el mismo ejercicio con un diagrama. «Diagrama del ciclo» no informa. «Diagrama con flechas azules y un sol arriba» describe el dibujo. «Ciclo del agua en la ciudad: captación en el embalse, potabilización, distribución, uso doméstico, alcantarillado, depuración y retorno al río» entrega la secuencia, que es lo que el autor quería enseñar. Fíjate en que desaparecen el sol y el color, salvo que el texto se apoye en ellos.
+### Leer una ficha técnica
 
-### Errores de formato que anulan una buena descripción
+Los fabricantes publican para cada papel una ficha con propiedades medidas. No necesitas entender todas, pero sí distinguir las que afectan tu decisión. **Gramaje** y **espesor** o volumen ya los conoces. La **opacidad** aparece en porcentaje: cuanto más alta, menos se trasluce. La **blancura** suele darse como un índice, con nombres como blancura CIE o ISO, que no son intercambiables entre sí; compara solo cifras del mismo tipo. La **lisura** o la rugosidad indican cómo es la superficie, y el **brillo**, cuánta luz refleja en una dirección.
 
-Una descripción excelente puede no llegar. Comprueba que el campo correcto la recibió: a veces se escribe en el título de la imagen, que muchos programas no anuncian, o en el pie, mientras la alternativa queda vacía. Comprueba que la conversión la conservó: al exportar de un maquetador a EPUB o PDF, la alternativa puede perderse según la opción elegida. Y comprueba que no quedó en un comentario interno o en metadatos del archivo de imagen que el libro no usa.
+Junto a cada cifra suele haber una tolerancia o la advertencia de que son valores nominales. Significa que una partida real puede desviarse un poco. Para casi todo eso da igual; para un lomo muy ajustado, con un título que ocupa casi todo el ancho, no. Deja holgura en el diseño.
 
-La manera de verificarlo es abrir el archivo final, no el original. En un EPUB puedes descomprimir una copia y buscar los elementos de imagen en los documentos de contenido; en un PDF, mirar las propiedades de cada figura en el panel de etiquetas. Lo que no está en el archivo entregado no existe para el lector.
+Una ficha no dice cómo se verá tu libro. Dos papeles con cifras parecidas pueden tener un tacto, un tono y una respuesta a la tinta claramente distintos. Las cifras sirven para descartar y para calcular; la muestra impresa, para decidir. Guarda la ficha con su fecha, porque el fabricante puede reformular un papel y conservar el nombre.
 
-### Coherencia a lo largo del libro
+Contraejemplo: alguien elige en una tabla el papel con mayor opacidad y mayor volumen sin pedir muestra. Recibe una hoja áspera, gris, con motas, correcta en cada número pedido y completamente inadecuada para el regalo que quería publicar. Los números no estaban mal; faltaba mirar.
 
-Un libro con sesenta imágenes necesita criterios comunes, o cada descripción sonará escrita por una persona distinta. Acuerda cómo se nombran los tipos (mapa, dibujo, fotografía), el orden en que se mencionan los elementos, cómo se indican las unidades en los gráficos y si las personas se identifican por nombre o por función. Recoge esas reglas en la misma hoja de estilo editorial que ya usas para mayúsculas y cifras. Revisar las descripciones juntas, sin las imágenes, delata las repeticiones y los tonos discordantes.
+### Cuánto papel se compra
 
-### Libros de texto y ejercicios: cuando describir puede revelar la respuesta
+Quien edita rara vez compra el papel, pero conviene entender la cuenta porque explica los precios. El papel en hojas se vende en tamaños grandes, y de cada uno salen varias páginas tras plegar y cortar. El peso de una cantidad de papel se obtiene igual que antes: superficie de la hoja grande por gramaje por número de hojas. Mil hojas de 70 por 100 centímetros y 80 g/m² pesan 0,7 por 80 por 1.000, es decir, 56 kilos.
 
-En material educativo aparece un dilema propio. Si una pregunta pide identificar qué instrumento aparece en un dibujo, una alternativa que diga «brújula» entrega la respuesta; una que no la describa deja al estudiante sin posibilidad de contestar. La salida es describir lo observable con el mismo nivel de detalle que ofrece la imagen a quien la ve: «instrumento redondo con una aguja que gira sobre una esfera marcada con letras en los cuatro extremos». El estudiante tiene entonces que reconocerlo, igual que su compañera.
+A la cantidad teórica se le añade la **merma**: las hojas que se gastan en ajustar la máquina, las que salen defectuosas y las que se pierden en la encuadernación. La merma no crece en proporción exacta a la tirada: el ajuste inicial gasta una cantidad parecida para trescientos ejemplares que para tres mil. Por eso pesa más, en proporción, en las tiradas cortas. Los porcentajes dependen del taller y del trabajo; si necesitas saberlo, pregúntalo en lugar de suponerlo.
 
-Lo mismo ocurre con un gráfico cuya tendencia se pide interpretar. La alternativa no debe decir «muestra que el consumo se estanca», sino dar los valores para que la persona deduzca. Esto exige coordinar la descripción con quien redactó el ejercicio, y revisar la prueba con la pregunta delante. Una descripción útil en el capítulo puede ser una descripción tramposa en la evaluación.
+De esta cuenta sale también una decisión editorial. Si tu libro tiene 196 páginas y la imprenta pliega en cuadernillos de 16, la última entrada queda incompleta. Quizá puedas ajustar a 192 recortando preliminares y blancas, o a 208 y aprovechar para una nota o un índice. Antes de hacerlo, pregunta cómo pliega esa máquina, porque en impresión digital las restricciones suelen ser otras, a menudo múltiplos de dos o de cuatro.
 
-Hay un caso límite: actividades que dependen esencialmente de ver, como emparejar tonos de color. Allí conviene ofrecer una actividad equivalente que persiga el mismo objetivo de aprendizaje, y decirlo en el libro, en lugar de forzar una descripción que no puede sostener la tarea.
+### Conservación y envejecimiento
 
-### El idioma, los símbolos y las abreviaturas en la alternativa
+Un libro puede tener que durar un fin de semana o un siglo. El amarilleo, la fragilidad y las manchas dependen de la composición del papel, de la luz, del calor y de la humedad. Para un folleto de feria, preocuparse por la permanencia sería desproporcionado. Para la memoria de una comunidad que irá a una biblioteca o un archivo, es parte del encargo: pide un papel con declaración de permanencia o libre de ácido y conserva la ficha. No lo anuncies en los créditos si no puedes documentarlo.
 
-La alternativa la lee una voz sintética. Escribe de modo que suene bien: unidades completas o abreviaturas que el programa pronuncie correctamente, números sin formatos ambiguos, sin flechas ni símbolos decorativos. Una flecha escrita como carácter puede anunciarse de forma extraña o no anunciarse; di «conduce a» o «sube». Las siglas poco conocidas se desarrollan la primera vez. Si la imagen contiene texto en otro idioma, transcríbelo y señala el idioma, porque muchos campos de alternativa no permiten marcar un cambio de lengua dentro de ellos.
+### Cómo pedir papel
 
-La puntuación también importa. Las comas y los puntos producen pausas y ayudan a entender una enumeración. Una alternativa de tres líneas sin puntuación se oye como un torrente.
+Una petición útil dice: tipo de superficie, tono, gramaje, volumen, certificación requerida, proceso de impresión y uso. Y añade dos preguntas: «¿Está disponible en la fecha?» y «Si falta, ¿qué sustituto proponen y con qué volumen?». La segunda es decisiva. Las imprentas sustituyen papeles por falta de existencias, y un sustituto de igual gramaje y distinto volumen cambia el lomo cuando la cubierta ya está diseñada. Exige que te avisen antes.
 
-### Cuando hay muchas imágenes iguales
+### Ordenar las prioridades
 
-Los catálogos, los atlas de especies o los recetarios con una fotografía por plato plantean el problema de la repetición. Treinta alternativas que digan «plato servido» no sirven, y treinta párrafos detallados cansan. Pregunta qué distingue cada imagen para la tarea del lector. En un recetario, quizá el aspecto final que permite saber si salió bien: «lentejas espesas, con trozos de zanahoria visibles y sin caldo suelto». En un atlas, los rasgos que separan especies parecidas, siempre en el mismo orden para poder compararlas. El orden fijo, por ejemplo forma, color, tamaño relativo, rasgo diagnóstico, permite a quien escucha saltar directamente a lo que busca.
+Ningún papel lo tiene todo, así que conviene decidir el orden antes de mirar muestras. Escribe tres requisitos imprescindibles y dos deseables. Para una guía de viaje los imprescindibles podrían ser peso bajo, opacidad suficiente y que aguante el manoseo; deseable, un tono cálido. Para un catálogo de acuarelas, fidelidad de color y ausencia de reflejos fuertes; deseable, tacto natural. Cuando lleguen las opciones, descarta primero las que fallan en un imprescindible y compara el resto por lo deseable y el precio.
 
-Si la imagen repite lo que el texto ya detalla, puede bastar identificarla: «Fotografía del plato terminado». Esa frase es legítima cuando el libro no pide nada más de la foto, y conviene decidirlo conscientemente en lugar de aplicarla a todas por comodidad.
+Este orden evita que gane la muestra más vistosa sobre la mesa. También facilita explicar la elección a un autor que prefería otra: no se trata de su gusto contra el tuyo, sino de requisitos que ambos aceptaron antes de ver los papeles. Si una prioridad cambia, se anota y se vuelve a comparar.
+
+Vale además para revisar un sustituto con prisa: en vez de preguntarte si «se parece», compruebas si cumple cada imprescindible y qué cifra del lomo cambia.
 
 ## Ejemplo guiado
 
-### Caso 1: tres imágenes de Teresa
+El caso es ficticio. Tobías escribe a una imprenta inventada:
 
-Todo lo siguiente es ficticio.
+> «Hola. Quiero un libro de cuentos de 192 páginas, 14 por 21, con papel cremita y gordito, que no salga caro. Cubierta normal».
 
-**Imagen A, mapa de la red.** Versión de Teresa: «Mapa». Paso 1: ¿informa? Sí; el texto explica que el agua de lluvia y la residual van juntas en la parte antigua. Paso 2: la relación importante es por zonas. Paso 3, escribe la breve: «Mapa de la red de alcantarillado: en el casco antiguo un solo conducto recoge lluvia y aguas residuales; en los barrios nuevos hay dos separados. Descripción extensa a continuación». Paso 4, la larga nombra las zonas, los dos colectores principales y el punto donde llegan a la depuradora. Teresa verifica en el mapa que no ha cambiado ningún nombre.
+**Paso 1. Traducir.** «Cremita» es tono ahuesado; «gordito», alto volumen; «cubierta normal» no es nada. Reescribe su petición con datos y pide tres opciones de papel con ficha.
 
-**Imagen B, fotografía antigua.** Versión de Teresa: «Foto histórica». El texto habla de cómo se acarreaba el agua antes de las cañerías. La fotografía muestra a dos personas con cántaros junto a una fuente. Nueva alternativa: «Fotografía en blanco y negro: dos mujeres llenan cántaros en una fuente de piedra mientras otra persona espera con un recipiente». No dice el año porque la fuente de la imagen no lo da con seguridad; el pie indica «fecha aproximada, sin confirmar».
+**Paso 2. Recibir las opciones.** La imprenta, en este ejemplo, ofrece:
 
-**Imagen C, gráfico de barras.** Versión de Teresa: «Gráfico de consumo». Datos inventados: cuatro décadas y litros por persona y día: 110, 160, 190, 140. Breve: «Gráfico de barras del consumo diario por persona en cuatro décadas: sube hasta la tercera y baja en la cuarta». Larga: tabla con los cuatro valores y una frase sobre el cambio. Teresa descubre que su texto decía «el consumo no ha dejado de crecer». La descripción la obligó a leer su propio gráfico y corrigió la frase.
+| Opción | Tipo | Gramaje | Volumen |
+| --- | --- | --- | --- |
+| A | Sin estucar blanco | 90 | 1,25 |
+| B | Sin estucar ahuesado | 80 | 1,5 |
+| C | Sin estucar ahuesado voluminoso | 70 | 2,0 |
 
-### Caso 2: un botón y una portada
+**Paso 3. Calcular.** Con 96 hojas. A: 112,5 micras, 10,8 milímetros. B: 120 micras, 11,5. C: 140 micras, 13,4. Peso del interior en formato 14 por 21: A, unos 254 gramos; B, 226; C, 198. La opción C es la más gruesa y la más liviana.
 
-Ficticio. En la edición digital, al final hay una imagen de la portada del siguiente libro de la autora, que enlaza a una tienda. Primera propuesta: «Portada verde con letras blancas y dibujo de un río». Problema: la imagen es un enlace. Alternativa correcta: «Ver la ficha de "Ríos bajo la calle" en la tienda». El diseño de la portada no es lo que la persona necesita para decidir si pulsa. Si además el texto comentara la ilustración, se describiría en el cuerpo.
+**Paso 4. Probar.** Tobías pide muestras y, si se puede, un bloque en blanco con las 96 hojas: un **maquetón** o *dummy*. Con él en la mano nota que C es agradablemente ligero, pero que las hojas se aplastan y se traslucen un poco al imprimir por ambas caras una prueba. A no le gusta por el tono. B queda en medio.
 
-Samuel añade una prueba: recorre el libro escuchando solo las imágenes. Oye tres veces «enlace, imagen, ver», y lo corrige en la página de recursos, donde los tres iconos repetidos no se distinguían entre sí.
+**Paso 5. Decidir y escribir.** Antes: «Vamos con el cremita gordito». Después: «Interior en sin estucar ahuesado de 80 g/m², volumen 1,5, fibra paralela al lomo. Lomo estimado de bloque, 11,5 milímetros; confirmar medida con cubierta antes de diseñar. Si no hay existencias, avisar y enviar ficha del sustituto antes de imprimir».
 
-### Caso 3: el mismo dibujo, antes de pedir ayuda
+**Paso 6. El imprevisto.** Dos semanas después avisan que no hay B y proponen un papel de 80 con volumen 1,3. Tobías recalcula: 104 micras, unos 10 milímetros. El lomo pierde milímetro y medio. Pide la nueva plantilla y corrige la cubierta, cuyo título del lomo ahora quedaría rozando los bordes. Lo que pudo ser un título descentrado en quinientos ejemplares fue un correo y media hora.
 
-Ficticio. Teresa tiene un dibujo de una bomba manual y no sabe qué escribir. Samuel le propone contestar tres preguntas en voz alta, como si hablara por teléfono. ¿Para qué está el dibujo en la página? Para que se entienda por qué el agua sube al mover la palanca. ¿Qué partes necesita nombrar el texto? La palanca, el pistón y las dos válvulas. ¿Qué ocurre, en orden? Al bajar la palanca sube el pistón, se abre la válvula inferior y entra agua; al subirla, se cierra esa válvula y el agua pasa por la superior hacia el caño.
+### Segundo caso: el cuadernillo de fotos
 
-La alternativa breve resume: «Bomba manual en corte: al mover la palanca, un pistón y dos válvulas hacen subir el agua hasta el caño». La larga recoge la secuencia en dos pasos numerados. Teresa nota que el párrafo del libro nunca nombraba las válvulas, aunque la figura dependía de ellas, y añade una frase al texto. Otra vez la descripción mejoró el libro para todos.
+También inventado. Para una segunda obra, con memorias familiares, hay 160 páginas de texto y 16 de fotografías. Imprimir todo en estucado daría buenas fotos y una lectura con reflejos, además de más peso. Tobías propone interior en ahuesado y un cuadernillo central de 16 páginas en estucado mate. La imprenta le explica que el cuadernillo debe tener un número de páginas compatible con su forma de plegar y colocarse entre pliegos, no en cualquier punto. Tobías ajusta las referencias del texto para que digan «véase el cuadernillo central» y no «en esta página».
+
+Calcula además el lomo con los dos papeles por separado: 80 hojas del ahuesado y 8 del estucado, cada grupo con su espesor, y suma. Esta operación por partes es la que se olvida cuando alguien multiplica el total de hojas por un solo calibre.
+
+### Tercer caso: la página que se trasluce
+
+También ficticio. Una autora entrega a Tobías un libro de poemas de 64 páginas y pide un papel «muy fino y delicado». La primera prueba, en 60 g/m², es agradable al tacto, pero los poemas cortos dejan grandes blancos donde se ve, en sombra, el poema del reverso. En prosa apretada habría pasado casi inadvertido; en poesía, con tanto espacio vacío, distrae.
+
+Tobías considera tres salidas. Subir a 90 g/m² resuelve la sombra y además engrosa un libro que, con 32 hojas, era un cuadernillo: con volumen 1,3 pasa de unas 78 micras por hoja a 117, y el bloque, de 2,5 a 3,7 milímetros. Alinear los versos de ambas caras ayuda poco, porque cada poema empieza y termina a distinta altura. Cambiar a un papel del mismo gramaje con más opacidad depende de que el proveedor lo tenga.
+
+Elige la primera y explica a la autora, con las dos pruebas en la mano, que la delicadeza puede venir del formato, de la tipografía y de los márgenes, sin depender de una hoja que deja ver lo que viene después. Además, los 3,7 milímetros siguen sin permitir un título cómodo en el lomo, y eso se anota para quien diseñe la cubierta.
 
 ## Práctica
 
-### Taller: diez descripciones con criterio
+**Materiales.** Tres muestras de papel distintas, una regla, una balanza de cocina precisa al gramo, un calibre o micrómetro si lo tienes, agua, tijeras, una impresora que admita las muestras según su manual y una hoja de cálculo.
 
-**Materiales.** Diez imágenes: al menos dos fotografías, un gráfico, un mapa o diagrama, una decorativa, una con texto, una funcional y una con personas. El texto donde irán. Un lector de pantalla o la función de lectura de tu sistema.
+**Tiempo estimado.** Unas dos horas.
 
-**Tiempo.** Unas dos horas y media.
+**Paso 1 (15 minutos).** Identifica cada muestra: estucada o sin estucar, tono, datos conocidos. Escribe «desconocido» donde no sepas.
 
-1. **Inventario (15 min).** Numera las imágenes y anota para qué está cada una.
-2. **Clasificación (15 min).** Asigna categoría y justifica en una frase.
-3. **Borrador breve (30 min).** Escribe las alternativas sin mirar el pie, luego compáralas.
-4. **Descripciones largas (35 min).** Para el gráfico y el mapa, estructura y tabla.
-5. **Prueba de uso (30 min).** Pide a alguien que responda una pregunta por imagen usando solo texto y descripción.
-6. **Incrustación (20 min).** Colócalas en un EPUB o documento y escucha el recorrido.
-7. **Revisión (10 min).** Anota qué cambiaste y por qué.
+**Paso 2 (25 minutos).** Estima gramaje: pesa varias hojas iguales de tamaño conocido y divide el peso total entre la superficie total. Anota la incertidumbre de tu balanza.
 
-**Entregables.** `descripciones.md` con tabla por imagen y, si incrustaste, el archivo actualizado.
+**Paso 3 (20 minutos).** Estima calibre midiendo un taco de 100 hojas, si tienes suficientes, o de las que tengas, sin apretar en exceso, y divide. Calcula el volumen: calibre en micras entre gramaje.
+
+**Paso 4 (20 minutos).** Comprueba la fibra con las tiras o el agua.
+
+**Paso 5 (20 minutos).** Imprime texto por ambas caras y observa traspaso y absorción. No uses papel no apto para tu impresora.
+
+**Paso 6 (20 minutos).** Calcula lomo y peso de un libro ficticio de 200 páginas con cada papel.
+
+**Entregables.** `muestras-papel`, con las tres muestras pegadas o en sobre y etiquetadas, y `calculo-lomo-peso`, con fórmulas visibles y supuestos.
 
 ## Ejercicios
 
-### 1. Decorativa o no
+**Ejercicio 1. Lomo básico.** Libro de 320 páginas, papel de 80 y volumen 1,3. *Criterio de aceptación:* muestras hojas, micras y milímetros. *Solución comentada:* 160 hojas; 104 micras; 16,6 milímetros de bloque.
 
-Decide para seis adornos y fotos de un libro imaginario: una greca, el logotipo del sello, un retrato del autor, una textura de papel, un icono de advertencia junto a un párrafo, una ilustración de capítulo.
+**Ejercicio 2. Mismo peso, otro grosor.** Compara 70 g con volumen 1,8 y 90 g con volumen 1,1. *Criterio:* calculas ambos calibres y dices cuál pesa más y cuál abulta más. *Solución:* 126 frente a 99 micras; el segundo pesa más y abulta menos.
 
-**Criterio:** justificación por función. **Solución comentada:** greca y textura, decorativas; el icono de advertencia comunica que el párrafo es un aviso, de modo que necesita alternativa o que la palabra «aviso» esté en el texto; el logotipo, si identifica al sello, dice su nombre.
+**Ejercicio 3. Peso de envío.** Calcula el peso aproximado de tu libro favorito con sus datos estimados y compáralo con la balanza. *Criterio:* explicas la diferencia. *Pista:* cubierta, adhesivo y humedad.
 
-### 2. Tres contextos
+**Ejercicio 4. La petición vaga.** Reescribe «papel bueno, blanco y firme» como especificación. *Criterio:* incluye superficie, tono, gramaje, volumen o calibre, proceso, sustitutos y lo que debe proponer la imprenta.
 
-Describe la misma fotografía para tres libros distintos que inventes.
+**Ejercicio 5. Diagnóstico.** Un libro nuevo se ondula junto al lomo. *Criterio:* propones al menos dos causas posibles y cómo comprobarlas sin afirmar ninguna. *Pista:* fibra y humedad.
 
-**Criterio:** las tres difieren en lo que priorizan y ninguna inventa elementos. **Pista:** escribe antes la pregunta que cada libro quiere responder.
-
-### 3. Gráfico a texto
-
-Toma un gráfico propio y escribe la breve y la larga.
-
-**Criterio:** otra persona puede redibujarlo de modo aproximado a partir de la larga. **Pista:** ejes, unidades, valores, tendencia.
-
-### 4. Quitar lo que sobra
-
-Reduce a la mitad esta alternativa sin perder información pertinente: «En esta imagen se puede ver una fotografía en la que aparece un perro de color marrón que está sentado, bastante tranquilo, en la puerta de una casa de color blanco».
-
-**Criterio:** conserva lo que importa según un contexto que declares. **Solución:** por ejemplo, «Perro marrón sentado ante la puerta de una casa blanca».
-
-### 5. Personas sin suposiciones
-
-Describe una fotografía con varias personas.
-
-**Criterio:** no atribuyes identidad, emoción ni rasgos que no puedas sostener. **Pista:** marca cada adjetivo y pregunta si se ve o si lo supones.
-
-### 6. Auditar un capítulo
-
-Escucha un capítulo ajeno o propio con imágenes y anota cada fallo.
-
-**Criterio:** cada hallazgo dice qué se oyó, qué debería haberse entendido y propuesta. **Pista:** las imágenes sin alternativa suelen delatarse por el nombre del archivo.
+**Ejercicio 6. Elegir por uso.** Recomienda papel para un cuaderno de ejercicios donde se escribe con lápiz y bolígrafo. *Criterio:* justificas superficie, gramaje y opacidad y describes la prueba de escritura que harías.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se oye el nombre del archivo | Falta el atributo de alternativa | Añadir descripción o alternativa vacía |
-| «Imagen de imagen de...» | Se repite lo que el programa anuncia | Empezar por el contenido |
-| Adornos descritos sin fin | Confundir presencia con información | Marcarlos como decorativos |
-| La alternativa copia el pie | No se distinguen funciones | Completar lo que el pie no dice |
-| Gráfico descrito por colores | Se describe el dibujo, no el dato | Contar tendencia, valores y ofrecer tabla |
-| Identidades o emociones supuestas | Se interpreta como si fuera un hecho | Describir lo observable y atribuir lo demás |
-| Alternativas generadas sin revisar | Confianza en la herramienta | Verificar cada una contra la imagen y el texto |
+| Lomo distinto del previsto | Se calculó con gramaje sin volumen, o cambió el papel | Pedir calibre y aviso de sustitutos |
+| Texto del reverso visible | Opacidad insuficiente | Subir gramaje o cambiar de papel y alinear líneas |
+| Fotos apagadas y oscuras | Papel absorbente sin compensación | Ajustar el perfil o usar estucado |
+| Libro que no abre | Fibra cruzada, gramaje alto o encuadernación rígida | Revisar fibra y probar un maquetón |
+| Reflejos molestos | Estucado brillante en texto largo | Elegir mate o sin estucar |
+| Páginas onduladas | Cambios de humedad o fibra mal orientada | Aclimatar, almacenar seco y especificar fibra |
+| Peso que encarece envíos | Gramaje alto no necesario | Calcular peso antes de decidir |
 
-El error más dañino es la descripción falsa, peor que la ausente. Quien no ve la imagen no puede comprobarla y creerá lo que oye. Un valor inventado en un gráfico descrito puede acabar citado en un trabajo. El segundo es la descripción genérica, que cumple el comprobador y no la persona.
+El error más frecuente es confundir gramaje con grosor. El más caro es diseñar la cubierta con un lomo calculado por uno mismo y no confirmado. El número propio sirve para el boceto; el de la imprenta, para el archivo final.
 
 ## Autoevaluación
 
-**1. ¿Qué significa que la alternativa sustituya la función de la imagen?**
+**1. ¿Qué mide el gramaje?**
 
 <details><summary>Respuesta</summary>
 
-Que entrega lo que la imagen aporta en esa página: información, acción o tono necesario, y no un inventario de su aspecto.
+El peso de un metro cuadrado de papel en gramos. No indica directamente el grosor.
 
 </details>
 
-**2. ¿Qué ocurre si omites el atributo de alternativa en una imagen decorativa?**
+**2. ¿Cómo obtienes el espesor por hoja?**
 
 <details><summary>Respuesta</summary>
 
-Muchos programas anuncian el nombre del archivo. La forma correcta es declarar la alternativa vacía o marcarla como artefacto, según el formato.
+Multiplicando el gramaje por el volumen específico, lo que da micras; dividiendo entre mil, milímetros.
 
 </details>
 
-**3. ¿Por qué no repetir el pie?**
+**3. ¿Cuántas hojas tiene un libro de 240 páginas?**
 
 <details><summary>Respuesta</summary>
 
-La persona oiría dos veces lo mismo y seguiría sin recibir lo que la imagen muestra. El pie identifica; la alternativa sustituye.
+120, porque cada hoja tiene dos páginas, contando blancas y preliminares.
 
 </details>
 
-**4. ¿Cómo describirías un gráfico complejo?**
+**4. ¿Por qué el estucado reproduce mejor las imágenes?**
 
 <details><summary>Respuesta</summary>
 
-Con una alternativa breve que diga qué es y qué muestra, y una descripción larga con ejes, unidades, datos en tabla y la conclusión, mencionando dónde encontrarla.
+La capa de estuco alisa y sella la superficie, de modo que la tinta queda arriba y el punto se expande menos.
 
 </details>
 
-**5. Una imagen enlaza a otra página. ¿Qué escribes?**
+**5. ¿Cómo debe ir la fibra?**
 
 <details><summary>Respuesta</summary>
 
-La acción o el destino del enlace, porque eso es lo que la persona necesita para decidir si lo activa.
+Paralela al lomo, para que las hojas doblen con facilidad y las variaciones de humedad no fuercen la encuadernación.
 
 </details>
 
-**6. ¿Qué harías con la fecha de una foto antigua que no conoces?**
+**6. ¿Qué haces si la imprenta propone un sustituto del mismo gramaje?**
 
 <details><summary>Respuesta</summary>
 
-No inventarla. Omitirla o indicar que no está confirmada, y describir lo que sí se ve.
+Pedir su volumen, tono y ficha, recalcular lomo y peso y aprobar por escrito antes de imprimir.
 
 </details>
 
-**7. ¿Cómo pruebas que una descripción sirve?**
+**7. ¿Puedo poner un logotipo de certificación porque el papel está certificado?**
 
 <details><summary>Respuesta</summary>
 
-Alguien que no ve la imagen responde, con texto y descripción, la pregunta que el libro espera que se pueda responder.
+No sin más. El uso de las marcas tiene reglas propias que suelen alcanzar a la imprenta y la cadena. Hay que verificarlas.
+
+</details>
+
+**8. ¿Cómo evalúas la opacidad sin instrumentos?**
+
+<details><summary>Respuesta</summary>
+
+Imprimiendo por ambas caras y leyendo la hoja apoyada sobre papel blanco, con la luz habitual.
 
 </details>
 
@@ -342,70 +344,82 @@ Alguien que no ve la imagen responde, con texto y descripción, la pregunta que 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Texto alternativo | alt text | Texto que cumple el propósito de una imagen que no se percibe. |
-| Alternativa vacía | empty alt | Indicación de que una imagen es decorativa y debe saltarse. |
-| Descripción larga | long description | Explicación extensa de una imagen compleja, fuera de la alternativa breve. |
-| Imagen informativa | informative image | Imagen que transmite contenido necesario. |
-| Imagen funcional | functional image | Imagen que actúa como control o enlace. |
-| Pie de figura | caption | Texto visible que identifica o comenta la imagen. |
-| Imagen de texto | image of text | Palabras representadas como gráfico. |
-| Imagen compleja | complex image | Gráfico, mapa o diagrama cuyo contenido no cabe en una frase. |
+| Gramaje | Grammage, basis weight | Peso por metro cuadrado |
+| Calibre | Caliper | Espesor de una hoja |
+| Volumen específico | Bulk | Espacio que ocupa cada gramo de papel |
+| Estucado | Coated | Papel con capa mineral en la superficie |
+| Sin estucar | Uncoated | Papel sin esa capa |
+| Ahuesado | Cream, off-white | Tono ligeramente amarillento |
+| Opacidad | Opacity | Capacidad de ocultar lo que hay detrás |
+| Dirección de fibra | Grain direction | Orientación preferente de las fibras |
+| Pasta mecánica | Mechanical pulp | Fibra obtenida por molienda, con lignina |
+| Resma | Ream | Paquete de hojas, habitualmente quinientas |
+| Maquetón | Dummy | Libro en blanco con el papel y formato previstos |
+| Lomo | Spine | Canto donde se unen las páginas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `descripciones.md` con diez imágenes.
+El artefacto son **tres muestras de papel con tipo, gramaje y volumen, y el cálculo de grosor para un libro**.
 
 Lista de verificación:
 
-- Cada imagen tiene categoría y justificación.
-- Las decorativas están marcadas como tales.
-- Las informativas describen lo pertinente en el contexto.
-- Las complejas tienen breve y larga con datos consultables.
-- Ninguna descripción repite el pie ni contradice el texto.
-- Se registra una prueba de uso con su resultado.
-- Se indica la procedencia y el permiso de las imágenes.
+- Tres muestras identificadas y conservadas.
+- Cada dato indica si es del fabricante o estimado por ti.
+- El cálculo usa hojas, no páginas.
+- Las unidades están escritas.
+- Se anota dirección de fibra o se declara que no se pudo determinar.
+- Hay una recomendación con motivo y con lo que falta confirmar.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Clasificación | Todas iguales | Categorías justificadas | Resuelve casos mixtos con razón |
-| Contenido | Genérico o literal | Cumple el propósito | Además se probó con otra persona |
-| Complejas | Solo una frase | Breve y larga | Datos estructurados y navegables |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Muestras sin datos o cálculo con páginas y sin volumen |
+| Suficiente | Datos completos con origen declarado y cálculo correcto |
+| Sólido | Además, peso, opacidad probada, pregunta por sustitutos y maquetón o justificación de su ausencia |
 
 ## Límites
 
-Esta clase no cubre la audiodescripción de vídeo ni las transcripciones de audio, que tienen convenciones propias, ni la producción de gráficos táctiles, que requiere especialistas. Las preferencias sobre extensión y estilo varían entre personas y comunidades usuarias; cuando puedas, pregunta.
+No estudias aquí fabricación de papel ni ensayos normalizados de laboratorio. Tus mediciones caseras son estimaciones. La disponibilidad, los nombres comerciales, los precios y las certificaciones de cada papel cambian; no se consultaron para esta versión, así que revísalos con el proveedor y anota la fecha.
 
-El soporte de los mecanismos de descripción larga varía entre aplicaciones; prueba. Las normas y guías cambian, verifica vigencia. Sobre derechos: describir una imagen no te da permiso para reproducirla. Sobre privacidad: en fotografías de personas reales, la descripción puede revelar datos; aplica el mismo cuidado que al publicar la imagen. Sobre inteligencia artificial: no subas imágenes con datos personales a servicios sin autorización, verifica cada borrador y declara el uso.
+Las unidades varían entre regiones. Si recibes cifras en libras o en páginas por pulgada, pide la conversión a quien las da en lugar de improvisarla.
 
-### ¿Cuántos caracteres debe tener una alternativa?
+Si usas una herramienta de inteligencia artificial para calcular, verifica la fórmula y las unidades a mano y declara su uso; los errores de factor mil son fáciles de pasar por alto. Sobre ética, no declares como reciclado o certificado lo que no puedas documentar. Sobre accesibilidad, el peso y el reflejo afectan a personas con poca fuerza en las manos o con sensibilidad a la luz, y un libro que no abre es difícil de usar con un atril.
 
-No hay un límite universal que garantice calidad. Algunas herramientas recomiendan frases cortas. Escribe lo necesario en la breve y traslada lo extenso a la larga.
+### Preguntas frecuentes
 
-### ¿Se describe el color?
+**¿Más gramaje es siempre mejor?** No. Aumenta peso y precio y puede hacer el libro rígido. Elige el que resuelva opacidad y tacto.
 
-Cuando transmite información o el texto lo menciona. Muchas personas ciegas conocen el significado cultural de los colores y los agradecen cuando importan.
+**¿Puedo usar en el interior el papel que sobre de otro trabajo?** Puede ser razonable si conoces sus datos, la fibra y la compatibilidad con la máquina. Si no, el ahorro puede salir caro.
+
+**¿Qué pasa si mezclo dos papeles en el interior?** Es posible y a veces conveniente, como en el cuadernillo de fotografías. Complica la producción, obliga a calcular lomo y peso por partes y exige acordar dónde se coloca cada grupo de páginas. Asegúrate de que ambos tengan la fibra en el mismo sentido.
+
+**¿Por qué mi libro pesa más en la balanza que en mi cálculo?** Porque el cálculo del interior no incluye la cubierta completa, el adhesivo ni el acabado, el gramaje real tiene tolerancia y el papel contiene humedad. Una diferencia moderada es normal. Una grande pide revisar el formato y el papel que de verdad se usó.
+
+**¿Conviene guardar muestras después de publicar?** Sí. Un ejemplar sin abrir, guardado seco y a la sombra, con la especificación y la fecha, permite comparar una reimpresión y sostener una reclamación con algo más que la memoria.
+
+**¿El maquetón cuesta dinero?** Depende de la imprenta. Pregúntalo; en proyectos con lomo ajustado o tirada larga suele compensar.
 
 ## Fuentes
 
-- W3C, Web Accessibility Initiative, *Images Tutorial*, https://www.w3.org/WAI/tutorials/images/ . Qué respalda: las categorías de imágenes y sus alternativas (oficial, consultada el 2026-12-26).
-- W3C, *WCAG 2.2*, criterio de contenido no textual, https://www.w3.org/TR/WCAG22/ . Qué respalda: la exigencia de alternativas textuales (oficial, consultada el 2026-12-26).
-- DAISY Consortium, materiales sobre descripción de imágenes en publicaciones accesibles. Qué respalda: prácticas para imágenes complejas y flujo editorial (sugerida, no consultada en esta versión).
-- National Center for Accessible Media (NCAM), pautas de descripción de imágenes para materiales científicos y educativos. Qué respalda: descripciones de gráficos y diagramas (sugerida, no consultada en esta versión).
-- W3C, *MathML*, especificación del lenguaje de marcado matemático. Qué respalda: la alternativa de marcar fórmulas en lugar de usarlas como imagen (sugerida, no consultada en esta versión).
+- ISO 536, papel y cartón: determinación del gramaje. Qué respalda: definición y medición del gramaje (oficial; ficha confirmada: https://committee.iso.org/standard/77583.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 534, papel y cartón: determinación del espesor, la densidad y el volumen específico. Qué respalda: relación entre calibre y volumen (oficial; ficha confirmada: https://committee.iso.org/standard/53060.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 2471, papel y cartón: determinación de la opacidad. Qué respalda: existencia de una medida normalizada de opacidad (oficial; ficha confirmada: https://committee.iso.org/standard/39771.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 9706, papel para documentos: requisitos de permanencia. Qué respalda: criterios de papel duradero (oficial; ficha confirmada: https://committee.iso.org/standard/17562.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 1994 está retirada, sustituida por ISO 9706:2025).
+- Forest Stewardship Council y PEFC, estándares de cadena de custodia. Qué respalda: certificación de origen y reglas de marca (oficial; verificada: https://fsc.org/en/chain-of-custody , https://cdn.pefc.org/pefc.org/media/2020-02/66954288-f67f-4297-9912-5a62fcc50ddf/23621b7b-3a5d-55c9-be4d-4e6a5f61c789.pdf; consultada el 2026-12-25).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: papel y decisiones de producción (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase completa Imágenes, fuentes y multimedia en EPUB y el tratamiento de figuras de PDF accesible; se relaciona con Ilustraciones, figuras y permisos, del bloque de producción, y con el bloque de inteligencia artificial aplicada al ecosistema editorial cuando se usan generadores de descripciones.
+Esta clase se apoya en Color: RGB, CMYK y Pantone, donde viste cómo el soporte altera los tonos, y en Legibilidad y lectura continua, donde el papel aparecía como parte del contraste. Alimenta Encuadernación: rústica, tapa dura, cosido, hot-melt, porque lomo, fibra y gramaje condicionan cómo se une el libro, y Sostenibilidad: papel, tintas y logística.
 
-La siguiente es Estructura semántica y orden de lectura. Has descrito lo que no se puede ver; ahora verás cómo hacer que la estructura del texto también se pueda percibir sin mirar la página.
+El papel llega en pliegos y rollos de medidas determinadas, y el formato de tu libro decide cuánto se aprovecha de cada uno. En Formatos y tamaños de libro verás esa relación.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.10](../../26/10/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.12 →](../../26/12/README.md)**
+**[← Clase 26.10](../../26/10/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.12 →](../../26/12/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

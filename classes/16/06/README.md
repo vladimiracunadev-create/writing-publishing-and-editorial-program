@@ -392,12 +392,12 @@ No. Ayudan a localizar, a recordar y a quienes leen con dificultad. Lo que convi
 
 ## Fuentes
 
-- John DeFrancis, *Visible Speech: The Diverse Oneness of Writing Systems*, University of Hawaii Press, 1989. Qué respalda: la crítica a la idea de escrituras puramente ideográficas (sugerida, no consultada en esta versión).
-- Denise Schmandt-Besserat, *Before Writing*, University of Texas Press, 1992. Qué respalda: la hipótesis de las fichas de arcilla como antecedente (sugerida, no consultada en esta versión).
-- Florian Coulmas, *Writing Systems*, Cambridge University Press, 2003. Qué respalda: tipología de sistemas y principio fonético (sugerida, no consultada en esta versión).
-- Steven Roger Fischer, *A History of Writing*, Reaktion Books, 2001. Qué respalda: panorama histórico de protoescritura y sistemas antiguos (sugerida, no consultada en esta versión).
-- ISO 7001, Graphical symbols, public information symbols. Qué respalda: existencia de símbolos normalizados y probados para el público (oficial).
-- Otto Neurath, *International Picture Language*, 1936. Qué respalda: el método Isotype y sus propósitos (sugerida, no consultada en esta versión).
+- John DeFrancis, *Visible Speech: The Diverse Oneness of Writing Systems*, University of Hawaii Press, 1989. Qué respalda: la crítica a la idea de escrituras puramente ideográficas. (ficha confirmada: https://openlibrary.org/works/OL1238172W; consultada el 2026-12-27; contenido no consultado).
+- Denise Schmandt-Besserat, *Before Writing*, University of Texas Press, 1992. Qué respalda: la hipótesis de las fichas de arcilla como antecedente. (ficha confirmada: https://openlibrary.org/works/OL2966259W; consultada el 2026-12-27; contenido no consultado).
+- Florian Coulmas, *Writing Systems*, Cambridge University Press, 2003. Qué respalda: tipología de sistemas y principio fonético. (ficha confirmada: https://openlibrary.org/works/OL25675793W; consultada el 2026-12-27; contenido no consultado).
+- Steven Roger Fischer, *A History of Writing*, Reaktion Books, 2001. Qué respalda: panorama histórico de protoescritura y sistemas antiguos. (ficha confirmada: https://openlibrary.org/works/OL2651175W; consultada el 2026-12-27; contenido no consultado).
+- ISO 7001, Graphical symbols, public information symbols. Qué respalda: existencia de símbolos normalizados y probados para el público. (oficial; verificada: https://committee.iso.org/standard/77442.html; consultada el 2026-12-27; edición vigente abierta: ISO 7001:2023; la ficha no describe las pruebas de los símbolos).
+- Otto Neurath, *International Picture Language*, 1936. Qué respalda: el método Isotype y sus propósitos. (ficha confirmada: https://openlibrary.org/works/OL1207917W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

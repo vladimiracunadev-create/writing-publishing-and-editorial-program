@@ -109,7 +109,7 @@
   },
   {
    "id": 9,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "El ISBN vigente desde 2007 tiene…",
    "opciones": [
     "10 dígitos",
@@ -122,7 +122,7 @@
   },
   {
    "id": 10,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "¿Una edición impresa y su edición en ebook comparten ISBN?",
    "opciones": [
     "Sí, siempre",
@@ -135,7 +135,7 @@
   },
   {
    "id": 11,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "El ISSN identifica…",
    "opciones": [
     "Libros",
@@ -148,7 +148,7 @@
   },
   {
    "id": 12,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "Un DOI es…",
    "opciones": [
     "Un código de barras",
@@ -161,7 +161,7 @@
   },
   {
    "id": 13,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "ONIX para libros es…",
    "opciones": [
     "Un formato de imagen",
@@ -174,7 +174,7 @@
   },
   {
    "id": 14,
-   "parte": 27,
+   "parte": 28,
    "pregunta": "¿Qué es Thema?",
    "opciones": [
     "Una plataforma de venta",
@@ -187,7 +187,7 @@
   },
   {
    "id": 15,
-   "parte": 26,
+   "parte": 27,
    "pregunta": "Un archivo EPUB es, en esencia…",
    "opciones": [
     "Un PDF cifrado",
@@ -200,7 +200,7 @@
   },
   {
    "id": 16,
-   "parte": 26,
+   "parte": 27,
    "pregunta": "¿Para qué sirve EPUBCheck?",
    "opciones": [
     "Para diseñar portadas",
@@ -213,7 +213,7 @@
   },
   {
    "id": 17,
-   "parte": 26,
+   "parte": 27,
    "pregunta": "El texto alternativo de una imagen sirve principalmente para…",
    "opciones": [
     "Reducir el peso del archivo",
@@ -226,7 +226,7 @@
   },
   {
    "id": 18,
-   "parte": 26,
+   "parte": 27,
    "pregunta": "¿Cuándo conviene un EPUB de maquetación fija (fixed layout)?",
    "opciones": [
     "En novelas de solo texto",
@@ -239,7 +239,7 @@
   },
   {
    "id": 19,
-   "parte": 36,
+   "parte": 37,
    "pregunta": "Los derechos morales del autor…",
    "opciones": [
     "Se venden siempre con la obra",
@@ -252,7 +252,7 @@
   },
   {
    "id": 20,
-   "parte": 36,
+   "parte": 37,
    "pregunta": "La licencia CC BY-NC-SA 4.0 exige…",
    "opciones": [
     "Solo no comercializar",
@@ -265,7 +265,7 @@
   },
   {
    "id": 21,
-   "parte": 36,
+   "parte": 37,
    "pregunta": "Un contrato de opción de adaptación…",
    "opciones": [
     "Cede la obra para siempre",
@@ -278,7 +278,7 @@
   },
   {
    "id": 22,
-   "parte": 36,
+   "parte": 37,
    "pregunta": "Una obra de dominio público es aquella…",
    "opciones": [
     "Que nadie puede citar",
@@ -291,7 +291,7 @@
   },
   {
    "id": 23,
-   "parte": 36,
+   "parte": 37,
    "pregunta": "Citar un fragmento breve de una obra ajena, con atribución…",
    "opciones": [
     "Es siempre plagio",
@@ -317,7 +317,7 @@
   },
   {
    "id": 25,
-   "parte": 37,
+   "parte": 38,
    "pregunta": "El punto de equilibrio de un título es…",
    "opciones": [
     "El precio de portada",
@@ -330,7 +330,7 @@
   },
   {
    "id": 26,
-   "parte": 25,
+   "parte": 26,
    "pregunta": "Para imprimir en offset se trabaja normalmente en modo de color…",
    "opciones": [
     "RGB",
@@ -343,7 +343,7 @@
   },
   {
    "id": 27,
-   "parte": 25,
+   "parte": 26,
    "pregunta": "El sangrado (bleed) es…",
    "opciones": [
     "El margen interior",
@@ -356,7 +356,7 @@
   },
   {
    "id": 28,
-   "parte": 25,
+   "parte": 26,
    "pregunta": "PDF/X es…",
    "opciones": [
     "Un PDF accesible",
@@ -369,7 +369,7 @@
   },
   {
    "id": 29,
-   "parte": 28,
+   "parte": 29,
    "pregunta": "IMRyD significa…",
    "opciones": [
     "Introducción, Métodos, Resultados y Discusión",
@@ -382,7 +382,7 @@
   },
   {
    "id": 30,
-   "parte": 28,
+   "parte": 29,
    "pregunta": "Un preprint es…",
    "opciones": [
     "Un artículo ya retractado",
@@ -395,7 +395,7 @@
   },
   {
    "id": 31,
-   "parte": 28,
+   "parte": 29,
    "pregunta": "Es una señal de alerta de revista depredadora…",
    "opciones": [
     "Un comité editorial identificable",
@@ -408,7 +408,7 @@
   },
   {
    "id": 32,
-   "parte": 28,
+   "parte": 29,
    "pregunta": "En la revisión por pares «doble ciego»…",
    "opciones": [
     "Autores y revisores se conocen",
@@ -421,7 +421,7 @@
   },
   {
    "id": 33,
-   "parte": 32,
+   "parte": 33,
    "pregunta": "La IA generativa, como fuente de un dato en una obra publicada, debe tratarse como…",
    "opciones": [
     "Fuente primaria",
@@ -434,7 +434,7 @@
   },
   {
    "id": 34,
-   "parte": 32,
+   "parte": 33,
    "pregunta": "Una «alucinación» de un modelo de lenguaje es…",
    "opciones": [
     "Un error de impresión",
@@ -447,7 +447,7 @@
   },
   {
    "id": 35,
-   "parte": 32,
+   "parte": 33,
    "pregunta": "Una buena práctica de transparencia en el uso de IA es…",
    "opciones": [
     "Ocultarlo siempre",
@@ -460,7 +460,7 @@
   },
   {
    "id": 36,
-   "parte": 30,
+   "parte": 31,
    "pregunta": "MARC 21 es…",
    "opciones": [
     "Un formato de registro bibliográfico legible por máquina",
@@ -473,7 +473,7 @@
   },
   {
    "id": 37,
-   "parte": 30,
+   "parte": 31,
    "pregunta": "El control de autoridades sirve para…",
    "opciones": [
     "Imprimir libros",
@@ -486,7 +486,7 @@
   },
   {
    "id": 38,
-   "parte": 30,
+   "parte": 31,
    "pregunta": "La Clasificación Decimal Dewey organiza…",
    "opciones": [
     "Libros por orden alfabético de autor",
@@ -564,7 +564,7 @@
   },
   {
    "id": 44,
-   "parte": 45,
+   "parte": 46,
    "pregunta": "Un logline es…",
    "opciones": [
     "Un registro de edición",
@@ -577,7 +577,7 @@
   },
   {
    "id": 45,
-   "parte": 45,
+   "parte": 46,
    "pregunta": "La «biblia» de una serie contiene…",
    "opciones": [
     "El texto sagrado del canal",
@@ -590,7 +590,7 @@
   },
   {
    "id": 46,
-   "parte": 41,
+   "parte": 42,
    "pregunta": "Se llama incunables a los libros…",
    "opciones": [
     "Escritos a mano",
@@ -603,7 +603,7 @@
   },
   {
    "id": 47,
-   "parte": 41,
+   "parte": 42,
    "pregunta": "El códice supuso respecto al rollo…",
    "opciones": [
     "Menor capacidad",
@@ -642,7 +642,7 @@
   },
   {
    "id": 50,
-   "parte": 35,
+   "parte": 36,
    "pregunta": "Al adaptar un texto para audiolibro hay que tener presente que…",
    "opciones": [
     "El oyente puede releer fácilmente",
@@ -655,7 +655,7 @@
   },
   {
    "id": 51,
-   "parte": 48,
+   "parte": 49,
    "pregunta": "¿Qué es un lector de sensibilidad?",
    "opciones": [
     "Un editor de estilo",

@@ -27,15 +27,15 @@
 
 ## 🔧 Cómo se hace
 
-1. **Identifica el tipo de biblioteca** destinataria y su política de colección (ver [30.02 · Tipos de bibliotecas y repositorios](../classes/30/02/README.md)).
+1. **Identifica el tipo de biblioteca** destinataria y su política de colección (ver [31.02 · Tipos de bibliotecas y repositorios](../classes/31/02/README.md)).
 2. **Prepara metadatos amigables**: datos bibliográficos completos, ISBN por formato, materias y resumen (ver [METADATOS](METADATOS.md) e [IDENTIFICADORES](IDENTIFICADORES.md)).
-3. **Cumple el depósito legal** en el plazo y la forma que fije la normativa local — verificar (ver [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md)).
-4. **Ofrece condiciones de licencia claras** para ebooks: acceso simultáneo, préstamo, perpetuidad o suscripción (ver [30.21 · Bibliotecas y editoriales: compras y licencias](../classes/30/21/README.md)).
-5. **Entiende cómo cataloga la biblioteca**: descripción, clasificación, materias y autoridades (ver [30.05 · Catalogación descriptiva: RDA e ISBD](../classes/30/05/README.md) y [30.06 · Registros MARC en la práctica](../classes/30/06/README.md)).
-6. **Cuida los nombres**: forma preferida de cada autor y vínculos a identificadores (ver [30.07 · Control de autoridades](../classes/30/07/README.md)).
-7. **Verifica la visibilidad** en el catálogo y en descubrimiento (ver [30.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/30/08/README.md)).
-8. **Considera repositorios** para producción académica y acceso abierto (ver [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md)).
-9. **Respeta principios éticos**: libre acceso y no censura (ver [30.22 · Ética bibliotecaria: censura y libre acceso](../classes/30/22/README.md)).
+3. **Cumple el depósito legal** en el plazo y la forma que fije la normativa local — verificar (ver [31.12 · Depósito legal y bibliotecas nacionales](../classes/31/12/README.md)).
+4. **Ofrece condiciones de licencia claras** para ebooks: acceso simultáneo, préstamo, perpetuidad o suscripción (ver [31.21 · Bibliotecas y editoriales: compras y licencias](../classes/31/21/README.md)).
+5. **Entiende cómo cataloga la biblioteca**: descripción, clasificación, materias y autoridades (ver [31.05 · Catalogación descriptiva: RDA e ISBD](../classes/31/05/README.md) y [31.06 · Registros MARC en la práctica](../classes/31/06/README.md)).
+6. **Cuida los nombres**: forma preferida de cada autor y vínculos a identificadores (ver [31.07 · Control de autoridades](../classes/31/07/README.md)).
+7. **Verifica la visibilidad** en el catálogo y en descubrimiento (ver [31.08 · Catálogos en línea (OPAC) y descubrimiento](../classes/31/08/README.md)).
+8. **Considera repositorios** para producción académica y acceso abierto (ver [31.11 · Bibliotecas digitales y repositorios](../classes/31/11/README.md)).
+9. **Respeta principios éticos**: libre acceso y no censura (ver [31.22 · Ética bibliotecaria: censura y libre acceso](../classes/31/22/README.md)).
 10. **Mide y retroalimenta**: pedidos, préstamos, consultas y errores detectados.
 
 ## ⚖️ Decisiones y criterios
@@ -74,16 +74,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Parte de referencia: [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md).
+Parte de referencia: [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md).
 
-- [30.01 · Qué es una biblioteca y qué hace](../classes/30/01/README.md)
-- [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md)
-- [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md)
-- [30.09 · Colecciones: selección, desarrollo y expurgo](../classes/30/09/README.md)
-- [30.10 · Préstamo, circulación y derechos de acceso](../classes/30/10/README.md)
-- [30.20 · Bibliotecas escolares y fomento lector](../classes/30/20/README.md)
-- [30.23 · Proyecto: catalogar una colección pequeña](../classes/30/23/README.md)
-- [30.24 · Simulador: auditoría de un catálogo](../classes/30/24/README.md)
+- [31.01 · Qué es una biblioteca y qué hace](../classes/31/01/README.md)
+- [31.03 · Sistemas de clasificación: Dewey y CDU](../classes/31/03/README.md)
+- [31.04 · Encabezamientos de materia y tesauros](../classes/31/04/README.md)
+- [31.09 · Colecciones: selección, desarrollo y expurgo](../classes/31/09/README.md)
+- [31.10 · Préstamo, circulación y derechos de acceso](../classes/31/10/README.md)
+- [31.20 · Bibliotecas escolares y fomento lector](../classes/31/20/README.md)
+- [31.23 · Proyecto: catalogar una colección pequeña](../classes/31/23/README.md)
+- [31.24 · Simulador: auditoría de un catálogo](../classes/31/24/README.md)
 
 ## 👥 Roles relacionados
 

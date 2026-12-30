@@ -1,353 +1,374 @@
 <div align="center">
 
-# 📗 Clase 28.20 — Retractaciones y correcciones
+# 📗 Clase 28.20 — Gestión de metadatos a escala
 
-**Bloque 28 · Publicación científica y editorial académica · clase 20 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 20 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.19](../../28/19/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.21 →](../../28/21/README.md)**
+**[← Clase 28.19](../../28/19/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.21 →](../../28/21/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-En Integridad: plagio, fabricación y revistas depredadoras aprendiste a actuar ante una sospecha sin convertirla en veredicto. Allí el caso de los párrafos sin cita terminaba en una corrección. Ahora estudiamos en detalle qué son esos avisos, cuándo corresponde cada uno y cómo se redactan y publican.
+A lo largo del bloque has construido fichas, auditado muestras, fijado nombres y probado búsquedas. Todo ello con un libro o con unas decenas. Aquí el número crece, y con él cambia la naturaleza del problema.
 
-El caso conductor es ficticio. Tomasa Quilodrán, ya con su artículo publicado en *Cuadernos de Cuencas*, descubre que una columna de la hoja de datos tenía un error: en dos tramos los valores de ancho de franja estaban intercambiados. Aparte, en la misma revista, otro artículo de un autor inventado, Jacinto Alcoreza, recibe una alerta grave: las fotografías de sus muestras parecen repetidas y no puede aportar los archivos originales. Ximena Antilef, la editora técnica, tiene que preparar dos avisos muy distintos.
+El caso es inventado. Editorial Cumbre tiene cerca de mil títulos, muchos con tapa blanda, tapa dura y electrónico, que suman unos dos mil quinientos productos. La editora de catálogo, Beatriz Solano, recibe la orden de subir un 6 por ciento los precios de una colección de ciento veinte libros antes del primero de mes. Hoy el precio está en la hoja de cálculo de producción, en el sistema de la distribuidora, en tres tiendas y en la web de la editorial, y no siempre coincide. Su compañero propone repartirse las fichas y cambiarlas a mano entre los dos.
 
-Aprenderás a distinguir fe de erratas, corrección, expresión de preocupación y retractación, a decidir con criterios, a redactar avisos claros y a mantener visible la historia del artículo en la web, en el PDF, en el XML y en las bases. Producirás un aviso de corrección y otro de retractación para dos casos simulados.
+Vas a producir `flujo-metadatos.md`: el diseño de un flujo con fuente maestra, validaciones, responsables, control de versiones y calendario.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir los tipos de aviso y explicar qué afirma cada uno sobre el artículo.
-2. Decidir qué aviso corresponde a partir del alcance del problema y de las pruebas.
-3. Redactar un aviso con hechos, sin eufemismos ni acusaciones innecesarias.
-4. Publicar el aviso de forma enlazada y visible, sin borrar el original.
-5. Actualizar metadatos, versiones y destinos para que el estado sea conocido.
-6. Manejar desacuerdos de autores, presiones y plazos con un proceso claro.
-7. Explicar qué pasa con las citas a un artículo corregido o retractado.
+1. Explicar por qué los problemas de metadatos crecen más deprisa que el catálogo y qué los frena.
+2. Diseñar una base maestra con un modelo de datos, identificadores y relaciones entre obras y productos.
+3. Definir validaciones automáticas y distinguirlas de las decisiones que exigen una persona.
+4. Asignar responsabilidades por dato y establecer un control de versiones.
+5. Planificar cambios masivos con prueba, aprobación, envío y posibilidad de volver atrás.
+6. Fijar indicadores y un calendario que mantengan el sistema vivo.
+
+No diseñarás un programa informático. Diseñarás un proceso, que puede apoyarse en una hoja de cálculo, en una base de datos o en un sistema especializado de gestión de títulos. Elegir herramienta viene después de saber qué debe hacer.
 
 ## Por qué importa
 
-Todo registro contiene errores. La diferencia entre una publicación fiable y una que no lo es no está en la ausencia de equivocaciones, sino en lo que hace cuando aparecen. Una revista que corrige con claridad enseña que el registro se cuida. Una que sustituye archivos en silencio o esconde retractaciones para proteger su reputación deja a lectores y bases creyendo cosas que se saben falsas.
+Con diez libros, puedes recordar. Con mil, no. Los errores dejan de ser accidentes aislados y se vuelven sistemáticos: un mismo fallo se repite en cientos de fichas, y corregirlo a mano cuesta más de lo que el equipo puede dar. Además, las correcciones a mano introducen errores nuevos.
 
-Para Tomasa la corrección es incómoda, pero importante: alguien podría usar el ancho de franja para recomendar un diseño. Para el artículo de Jacinto, el riesgo es mayor: si las imágenes no son lo que dicen, otros podrían construir sobre algo inexistente.
+Beatriz hace una cuenta rápida. Ciento veinte libros por dos formatos y cinco lugares dan mil doscientos campos que cambiar. A un minuto por campo, son veinte horas, sin contar comprobaciones ni los errores de copiar. Con una fuente única, una fórmula y exportaciones, el mismo cambio es una tarde, sobre todo de revisión.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Aviso | Publicación propia que informa del problema | Se puede citar y encontrar |
-| Enlace doble | Artículo y aviso se remiten entre sí | Quien llega a uno ve el otro |
-| Visibilidad | Marca en web y PDF y en metadatos | Evita usar lo que ya no vale |
-| Historia | El original se conserva | Se sabe qué se afirmó y cuándo |
-| Proporción | El aviso responde al alcance | No condena de más ni minimiza |
+| Base maestra | Un valor vigente por dato | Acaba con las copias divergentes |
+| Modelo de datos | Entidades y campos definidos | Permite automatizar |
+| Validación | Reglas antes de salir | Detiene errores masivos |
+| Roles | Cada dato tiene quien decide | Evita cambios contradictorios |
+| Versiones | Se sabe qué cambió y cuándo | Permite volver atrás |
+| Calendario | Revisiones con fecha | Los datos no envejecen solos |
 
 ## La idea, paso a paso
 
-### Corregir el registro no es reescribirlo
+### Qué cambia cuando crecen los números
 
-El **registro** es el conjunto de lo publicado tal como quedó a disposición de todos. Otras personas lo citan, lo copian y deciden a partir de él. Por eso, una vez publicada, una versión no se modifica a escondidas: si cambia algo que afecta el sentido, se anuncia.
+El esfuerzo de mantener datos no crece solo con el número de títulos. Crece con títulos por formatos por canales por frecuencia de cambio. Añadir un canal multiplica el trabajo de todas las fichas; vender en otro país añade precios, idiomas y territorios. Por eso un equipo que iba bien con doscientos títulos puede hundirse con seiscientos sin haber hecho nada distinto.
 
-Los retoques que no cambian nada sustantivo, como un espacio de más, pueden corregirse según la política de la revista, preferiblemente registrándose. Pero la frontera debe fijarse antes, no según la conveniencia del momento. Una pregunta ayuda: ¿alguien que citó la versión anterior se equivocaría por no saber este cambio? Si la respuesta es sí, hace falta un aviso.
+La consecuencia es que hay que mover el esfuerzo desde la corrección hacia la prevención, y desde las fichas hacia las reglas. Una regla bien escrita trabaja en todas las fichas a la vez.
 
-**Contraejemplo.** Una cifra de la tabla principal está mal. El editor sube un PDF nuevo sin decir nada y con la misma fecha. Quien descargó antes tiene una versión; quien descarga después, otra; ambas parecen idénticas. Nadie puede saber cuál es la buena. Eso es peor que el error.
+**Límite.** No todo equipo necesita un sistema grande. La señal no es el número, sino los síntomas: no saber cuál es el valor bueno, arreglar lo mismo dos veces, miedo a cambiar algo, depender de la memoria de una persona.
 
-### Error de quién: autor, editorial o sistema
+### La fuente de verdad
 
-Antes de elegir el aviso conviene saber dónde nació el problema, porque afecta la redacción y la responsabilidad. Puede ser de la autora, como una cifra mal transcrita; de la editorial, como una tabla mal compuesta al maquetar o un nombre mal escrito en los metadatos; o de un sistema, como una conversión que perdió signos al generar la versión web. A veces hay varios a la vez: la autora entregó una cifra ambigua y la maqueta la empeoró.
+La **base maestra** es el único lugar donde un dato se decide y se cambia. Todo lo demás son copias generadas desde allí. No significa que sea el único lugar donde se ve.
 
-Identificar el origen no sirve para buscar culpables sino para corregir la causa. Si el error fue de producción, la revista debe revisar su puerta de control, como viste en el flujo de producción: quizá haga falta comparar tablas originales y compuestas. Si fue de la autora, la revista puede mejorar sus instrucciones o pedir los datos. Y si el aviso dice que el error fue de producción, protege a la autora, que de otro modo cargaría con una sospecha que no le corresponde.
+![Comparación entre corregir a mano en cada tienda y corregir una vez en la base maestra y volver a exportar](../../../assets/diagramas/clases/28-20-2.svg)
 
-También hay que distinguir los errores en los **metadatos**: un apellido mal separado o una afiliación incorrecta no altera los hallazgos, pero sí afecta a la persona y a cómo se la encuentra. Se corrigen y se comunican según la política, y se vuelven a enviar a los destinos.
+La comparación contrasta las dos respuestas ante un error urgente. Sostiene que el arreglo en el canal tiene una vida corta: la siguiente exportación lo pisa. No vale cuando el canal no toma tus datos, por ejemplo una ficha creada a mano por una tienda; allí hay que corregir en el canal y, además, registrarlo, porque nadie lo actualizará por ti.
 
-### Los tipos de aviso
+La regla práctica es: corrige en la base y exporta. Si una urgencia obliga a tocar un canal, abre una tarea para reflejar el cambio en la base ese mismo día. Lo que no está en la base se perderá.
 
-![Comparación en tres columnas entre corrección, expresión de preocupación y retractación, según lo que se sabe y lo que se afirma sobre el artículo](../../../assets/diagramas/clases/28-20-1.svg)
+### El modelo de datos
 
-La comparación ordena los tres avisos principales según lo que se sabe. Sostiene que la elección depende del alcance del problema y del estado de las pruebas, no de la incomodidad del equipo. Deja de valer en los nombres: distintas editoriales llaman de formas distintas a sus notas, así que lo que importa es qué afirma cada una.
+Antes de cargar mil registros, decide qué entidades tienes. Como mínimo: **obra**, el contenido intelectual; **producto**, cada edición y formato con su ISBN; **persona o entidad**, con su registro de autoridad; y **serie** o colección. Cada producto pertenece a una obra; cada obra tiene personas con funciones.
 
-La **fe de erratas** y la **corrección** reparan errores acotados. Muchas editoriales distinguen la primera, por fallos introducidos en la producción, de la segunda, por errores de los autores; otras usan un solo término. Conviene que la revista defina los suyos y explique en el aviso quién introdujo el error cuando se sepa.
+Separar obra y producto ahorra mucho. La descripción, la autoría y la materia son de la obra y se escriben una vez. El precio, las medidas, la disponibilidad son del producto. Si repites la autoría en cada formato, algún día tendrás tres grafías.
 
-La **expresión de preocupación** alerta de una duda seria que aún no se ha podido resolver: hay razones para pensar que algo falla, pero la investigación tarda o no es concluyente. Las guías de COPE la tratan como un instrumento con criterios propios; no es una retractación suave ni una forma de evitar decidir. Debe revisarse cuando haya nueva información.
+Para cada campo, define: nombre, tipo, si es obligatorio y cuándo, valores admitidos, quién decide, de dónde viene y a qué campo de cada salida va. Esa lista se llama **diccionario de datos**. Es un documento pequeño y es el que más trabajo ahorra.
 
-La **retractación** declara que los hallazgos no deben considerarse fiables, sea por error grave, por mala conducta, por publicación duplicada, por falta de derechos o por un proceso de revisión comprometido, entre otras razones. Una retractación no es un castigo: es una advertencia sobre el contenido. Un error honrado puede requerirla.
+**Ejemplo.** «precio_publico: número con dos decimales; obligatorio para productos activos; moneda en campo aparte; decide dirección comercial; sale en tienda, distribuidor y web; no sale en biblioteca».
 
-También existe la **retirada**, a veces usada para versiones todavía no asignadas a un número, y en casos muy excepcionales, como riesgos legales o de daño, se restringe el contenido. Aun entonces debe quedar constancia de que existió y por qué se restringió, en la medida en que la ley lo permita.
+### Identificadores internos
 
-### Razones de retractación que no son fraude
+Cada registro necesita una clave propia, estable, que no cambie aunque cambien título o ISBN. Sirve para enlazar tablas, para seguir el historial y para comparar con exportaciones. El ISBN es un excelente identificador externo, pero un libro en preparación puede no tenerlo todavía, y algunos objetos de tu catálogo, como un pack o un material promocional, pueden no llevarlo.
 
-Conviene tener presente la variedad de motivos, porque el lector que ve «retractado» tiende a imaginar lo peor. Un error honrado en el análisis que cambia el resultado. Una contaminación de muestras descubierta después. Una publicación duplicada por un fallo de la revista, que publicó el mismo artículo dos veces. La falta de autorización para usar datos o materiales, o de aprobación ética cuando era necesaria. Un proceso de revisión comprometido por terceros sin que los autores lo supieran. Un problema de derechos sobre una parte sustancial del contenido.
+### Validación automática
 
-El aviso debe nombrar la razón real. Si todos los avisos usan la misma fórmula genérica, el lector no puede distinguir al equipo que detectó su propio error y lo comunicó del que fabricó datos, y esa confusión desanima justamente la conducta que más se quiere fomentar. Decir con claridad que la retractación se debe a un error detectado por los propios autores es justo y alienta a otros a hacer lo mismo.
+Las reglas que viste en la auditoría se convierten en **controles de entrada** y de salida. En la entrada impiden guardar lo imposible: un ISBN con dígito de control erróneo, una fecha que no existe, un producto activo sin precio. En la salida impiden enviar un archivo que no cumpla el esquema del destino o que incluya cambios no aprobados.
 
-### Cómo decidir
+Distingue tres niveles de severidad. **Bloqueo**: no se puede guardar ni exportar. **Aviso**: se puede continuar tras confirmar. **Información**: queda en un informe. Si todo bloquea, la gente busca atajos; si nada bloquea, las reglas no sirven.
 
-Para elegir, responde cuatro preguntas en orden. ¿Qué se ha comprobado? ¿Afecta las conclusiones principales? ¿Se puede arreglar sin rehacer el artículo? ¿Hay dudas pendientes que requieren otra instancia?
+Las reglas entre campos son las más valiosas: fecha de publicación posterior a la de creación, formato electrónico sin peso, precio de tapa dura no inferior al de blanda salvo marca explícita, territorio coherente con el contrato. Y las reglas sobre el conjunto: dos productos con el mismo ISBN, dos series con nombres casi iguales.
 
-Para el caso de Tomasa: el intercambio de anchos está comprobado en la hoja original; se recalcula el análisis y la conclusión sobre la vegetación se mantiene, aunque cambia una frase sobre el ancho; se arregla con una tabla corregida; no hay dudas pendientes. Es una corrección.
+**Contraejemplo.** Una regla «la descripción debe tener al menos doscientos caracteres» se cumple con doscientas letras cualesquiera. Sirve para señalar vacíos, no para asegurar calidad.
 
-Para Jacinto: las zonas repetidas están comprobadas por dos personas; las imágenes son la evidencia central; el autor no aporta originales; hay que consultar a su institución. Si la respuesta tarda, una expresión de preocupación; si la institución confirma o las pruebas son suficientes, retractación. No se decide por la sola sospecha.
+### Lo que decide una persona
 
-Si el error afecta las conclusiones pero el autor propone una versión reanalizada, algunas revistas publican retractación con republicación, con nueva revisión. No todas lo hacen, y debe quedar claro qué pasa con cada versión.
+Una regla no sabe si la descripción es fiel, si la categoría es la adecuada o si la accesibilidad declarada se cumple. Para eso hay **aprobación**: una persona revisa y firma con su nombre y fecha. Reserva la aprobación para lo que de verdad exige juicio; si todo necesita firma, las firmas se vuelven automáticas.
 
-### La expresión de preocupación con cuidado
+Puede haber aprobación por lotes: ante un cambio de precio por fórmula, se revisa la fórmula, una muestra de resultados y los extremos, no los ciento veinte uno a uno.
 
-La expresión de preocupación merece un párrafo propio porque es la más fácil de usar mal. No sirve para señalar una sospecha débil ni para quedar bien con quien denunció: difundir una duda sin fundamento puede dañar tanto como una acusación. Debe basarse en hechos concretos y en una expectativa razonable de que la aclaración tardará o no llegará.
+### Roles y responsabilidades
 
-El texto explica qué se cuestiona, qué se está haciendo y qué no se sabe aún, sin anticipar el resultado. Una forma útil es: «La redacción tiene dudas sobre las imágenes de la figura 3 y ha pedido información a la institución del autor. Mientras no se resuelva, se recomienda interpretar esos resultados con cautela. Se actualizará este aviso cuando haya novedades». Y hay que cumplir la última frase: un aviso de preocupación que nadie actualiza queda como una sombra permanente sobre el artículo y las personas. Cada cierto plazo, alguien debe revisar el estado y decidir si se retira el aviso, se corrige o se retracta.
+Escribe quién puede hacer qué con cada grupo de datos. Un reparto habitual: edición decide título, autoría, descripción y materia; producción, medidas, peso y páginas; comercial, precio, descuento y disponibilidad; derechos, territorios y licencias; una persona de catálogo vela por el conjunto, las reglas y las exportaciones. En un equipo de dos, una persona ocupa varios papeles, pero conviene saber con qué sombrero actúa.
 
-### Quién decide y quién firma
+Cada dato debe tener **un solo dueño**. Cuando dos personas pueden cambiar la fecha de publicación, la fecha tendrá dos versiones. Los demás pueden proponer cambios.
 
-La decisión suele ser del editor responsable o de la revista, con la colaboración de los autores y, cuando corresponde, de su institución. No depende de que los autores estén de acuerdo: una retractación puede publicarse sin su firma, indicando quién está de acuerdo y quién no. Las guías de COPE contemplan esta situación; verifica la versión vigente.
+### Control de versiones e historial
 
-El aviso debe decir quién lo emite: autores, editor o ambos. Un lector no puede juzgar un aviso anónimo y sin fecha.
+Un sistema a escala debe contestar: ¿qué valía este campo el lunes?, ¿quién lo cambió?, ¿qué archivo enviamos a la distribuidora? Para eso se guarda el **historial de cambios** por registro y una copia fechada de cada exportación.
 
-### Escuchar antes de decidir
+Con una hoja de cálculo, al menos: copia fechada antes de un cambio masivo, una pestaña de registro y ningún borrado sin anotar. Con una base de datos, los cambios se registran automáticamente si se diseña para ello. Lo importante es poder **volver atrás**: un cambio masivo equivocado sin copia previa es de los errores más costosos.
 
-Antes de escribir cualquier aviso conviene abrir una conversación ordenada con quienes firman. La redacción envía los hechos concretos, con los pasajes o datos señalados, pide explicación y documentos en un plazo razonable y explica qué opciones existen. No se anticipa el resultado. Si hay varios autores, se escribe a todos o se confirma que el autor de correspondencia informó a los demás, porque a veces solo una persona conoce el problema y las demás tienen derecho a saberlo.
+### Cambios masivos sin desastres
 
-La respuesta puede aportar lo que la redacción no tenía: un registro original, una explicación técnica, una autorización que nadie había visto. También puede no llegar. El silencio no paraliza el proceso: se anota, se insiste una vez con un plazo claro y, si sigue sin respuesta, se consulta a la institución o se decide con lo que hay. Lo que no se hace es esperar para siempre ni decidir sin haber dado la oportunidad.
+Un cambio masivo se planifica como una pequeña operación. Primero, define el alcance con una consulta, y revisa la lista resultante: ¿son exactamente los ciento veinte libros? Segundo, define la regla: subir 6 por ciento y redondear a dos decimales, o a la cifra que use tu mercado. Tercero, prueba en una copia y compara antes y después. Cuarto, revisa extremos: el más barato, el más caro, los que tengan precio vacío o especial. Quinto, aprueba. Sexto, aplica y exporta. Séptimo, verifica en destino una muestra. Octavo, anota.
 
-Para los casos que exigen investigación institucional, la revista comunica a la institución los hechos observados y pide información, respetando la confidencialidad. La institución puede tardar y puede no contestar; por eso la política debe prever qué hace la revista mientras tanto.
+![Secuencia de cinco etapas: entrada en la base maestra, validación automática, aprobación, exportación por canal y verificación en destino](../../../assets/diagramas/clases/28-20-1.svg)
 
-### Redactar el aviso
+La secuencia muestra por qué la validación y la aprobación preceden a la exportación. Sostiene que la verificación final no es opcional, porque un archivo enviado puede no aplicarse. Deja de valer como línea recta: un error en destino obliga a volver a la base, corregir y repetir desde la validación, no a parchear en el final.
 
-Un buen aviso responde seis preguntas: qué artículo (título, autores, datos de publicación, identificador), qué tipo de aviso, qué problema, qué afecta y qué no, quién lo decide y en qué fecha. Es breve, concreto y sin lenguaje evasivo.
+Cuida la fecha de efecto. Cambiar el precio en la base el día 20 con efecto el día 1 requiere que los canales admitan precios programados o que alguien envíe el día adecuado. Averigua cómo actúa cada destino.
 
-Compara. «Los autores desean aclarar algunos aspectos menores» no informa. «En la tabla 2, los valores de ancho de franja de los tramos 4 y 7 aparecen intercambiados. El análisis se recalculó; la diferencia entre tramos con y sin vegetación se mantiene, pero ya no se observa relación con el ancho» informa, y el lector sabe qué hacer.
+### Exportaciones y sincronización
 
-Evita adjetivos sobre las personas. Si hubo una investigación que concluyó algo, cítalo con precisión; si no hubo, no insinúes. No difames: un hecho comprobado es distinto de una conjetura, y la ley aplicable a la difamación varía; no es asesoría legal.
+Cada canal recibe lo que necesita en el formato que admite: un feed ONIX, una hoja de cálculo, un formulario. Las exportaciones se generan desde la base con un **mapeo** documentado. No se editan a mano; si un canal pide un valor distinto, se define una regla o un campo específico en la base, con su motivo.
 
-El aviso también puede reconocer a quien advirtió el problema, si esa persona lo acepta.
+Decide si envías el catálogo completo o solo los cambios. El completo es simple y corrige divergencias, pero pesa más. El incremental es ligero, pero un envío perdido deja huecos que no se notan. Muchas cadenas combinan ambos: cambios frecuentes y un envío completo periódico. La especificación ONIX permite indicar el tipo de notificación de cada registro, incluida la baja.
 
-### Publicar de modo que se vea
+Registra qué se envió, cuándo y qué respondió el destino. Los informes de error de los receptores son datos: léelos.
 
-El aviso es una publicación propia, con su identificador y sus metadatos, y debe poder leerse sin pago aunque el artículo lo requiera. El artículo original y el aviso se enlazan en los dos sentidos. En la web, una marca visible arriba del texto. En el PDF, una marca que no se confunda con decoración. En la referencia bibliográfica, el aviso aparece como relacionado.
+### Indicadores y calendario
 
-![Cuatro capas que muestran que el texto original se conserva, marcado como retractado, con su aviso enlazado y con los metadatos actualizados alrededor](../../../assets/diagramas/clases/28-20-3.svg)
+Unos pocos indicadores bastan: porcentaje de productos activos sin campo obligatorio, errores de validación por semana, reclamaciones por tipo, tiempo desde que se detecta un error hasta que se corrige en destino. Compara con tu línea base de la auditoría.
 
-Las capas muestran que el original permanece en el centro, rodeado de señales cada vez más externas. Sostienen que retractar no es borrar. Deja de aplicarse cuando una obligación legal o un riesgo serio exige restringir el contenido; aun entonces conviene que quede constancia del motivo.
+El calendario mantiene vivo el sistema: diario o semanal, disponibilidad y errores de envío; mensual, muestra de calidad; trimestral, revisión de reglas y listas de códigos; anual, revisión de roles y diccionario; y antes de cada lanzamiento, los campos de ese título. Pon cada tarea a nombre de alguien.
 
-### Metadatos, versiones y destinos
+### Las personas y el sistema
 
-Publicar en tu web no basta. Las bases, los repositorios y los buscadores muestran lo que recibieron. Actualiza los metadatos con la relación entre artículo y aviso, usando los mecanismos que ofrezca la agencia de registro del identificador; envía de nuevo a los directorios; avisa al repositorio institucional donde esté depositada una copia. En XML, la relación puede marcarse con elementos de artículo relacionado. Verifica después, porque algunas copias no se actualizan solas.
+Los sistemas fallan cuando se imponen sin enseñar. Documenta los pasos en una página, explica por qué existe cada regla y recoge las quejas: si una validación se salta constantemente, quizá esté mal. Evita que solo una persona sepa hacer las exportaciones; prevé quién la sustituye.
 
-Los gestores bibliográficos y algunas herramientas pueden avisar de retractaciones, pero no todas ni a tiempo. Por eso quien cita debe comprobar el estado antes de enviar un manuscrito, como viste en la clase sobre citas.
+### Lo que sostiene todo lo demás
 
-Conviene conservar las versiones con fecha, como aprendiste en el flujo de producción, para poder decir exactamente qué se leyó y cuándo.
+![Cuatro niveles de un sistema de metadatos desde los acuerdos entre personas hasta las salidas de cada canal](../../../assets/diagramas/clases/28-20-3.svg)
 
-### Avisar a quien lo necesita
+Las capas muestran el sistema desde la base hasta lo que se ve. Sostiene que las salidas, que es lo visible, dependen de la base, que depende del modelo y de las reglas, que dependen de acuerdos entre personas. Cuando algo falla en una ficha de tienda, la causa puede estar varias capas más abajo. Deja de valer como orden de construcción estricto: en la práctica se descubren reglas nuevas al exportar, y se vuelve a subir y bajar muchas veces. Lo que conserva su validez es que ningún programa compensa la falta de acuerdo sobre quién decide.
 
-Publicar un aviso es necesario, pero algunas personas se enteran mejor si alguien se lo cuenta. Los autores deben conocer el texto final antes de publicarse, aunque no lo aprueben. Los revisores que evaluaron el trabajo pueden ser informados si la política lo contempla, sin exponer su identidad. Quien advirtió el problema merece saber que se actuó. Y si el resultado erróneo pudo orientar decisiones con riesgo, como una recomendación técnica, la revista puede escribir a las entidades que se sabe que lo usaron, sin añadir al aviso afirmaciones que no estén comprobadas.
+### Los campos que cambian y los que no
 
-Cuando los coautores no sabían del problema, la comunicación personal tiene además un valor humano: les permite preparar su propia explicación ante su institución y revisar otros trabajos en los que hayan usado los mismos datos.
+No todos los datos envejecen al mismo ritmo, y tratarlos igual desperdicia esfuerzo. Los **estables**, como título, autoría, ISBN o número de páginas de una edición, se fijan con mucho cuidado una vez y apenas se tocan. Los **periódicos**, como precio, fecha prevista, disponibilidad o descripción promocional, cambian con frecuencia y conviene que su actualización sea rápida y segura. Los **externos**, como las reseñas o las categorías que asigna una tienda, no los decides.
 
-### Proceso, plazos y presiones
+Clasifica tus campos así en el diccionario de datos. Para los estables, el control fuerte va en la creación. Para los periódicos, en la automatización y la verificación. Para los externos, en la vigilancia. Un sistema que pide tres firmas para cambiar la disponibilidad llegará siempre tarde; uno que permite cambiar un ISBN con un clic está esperando un accidente.
 
-![Seis pasos para pasar de una alerta sobre un artículo publicado a un aviso enlazado, con los metadatos actualizados y el expediente cerrado](../../../assets/diagramas/clases/28-20-2.svg)
+### Altas: el momento en que se evita casi todo
 
-El flujo muestra que el aviso no nace al escribirlo. Sostiene que registrar y comunicar son partes del trabajo, y que termina cuando los destinos se actualizan. Deja de ser secuencial cuando la urgencia obliga a advertir antes de que la investigación termine.
+La mayor parte de los errores nacen cuando se crea el registro. Ahí se decide qué se copia, qué se teclea y qué se hereda. Una **plantilla de alta** con campos obligatorios, listas cerradas y valores por defecto solo donde de verdad son siempre iguales reduce la mayoría de los fallos antes de que existan.
 
-Las presiones aparecen pronto: el autor que pide que no se publique nada, la institución que pide esperar, el equipo que teme dañar la reputación de la revista. Una política escrita ayuda: plazos orientativos para cada paso, quién decide y cómo apelar. El tiempo importa porque cada mes sin aviso es un mes en que el error se cita.
+No copies un libro anterior como punto de partida salvo que la copia vacíe lo específico. La descripción arrastrada de otro título es un clásico, como viste en la auditoría. Si varias obras comparten datos, como la serie o el sello, que se hereden de la entidad serie y no se copien.
 
-Hay que pensar también en las personas. Una retractación puede afectar carreras, incluidas las de coautores sin responsabilidad. Se puede ser claro y justo a la vez: distinguir lo comprobado, decir quién no participó cuando sea verificable y permitir una respuesta.
+Define también estados de registro: borrador, en revisión, aprobado, publicado, retirado. Un borrador no se exporta. Un publicado no cambia sin dejar rastro. Los estados evitan que una ficha a medias llegue a una tienda porque alguien pulsó exportar demasiado pronto.
 
-### Qué pasa con quien citó
+### Bajas y libros que se retiran
 
-Un artículo retractado sigue en la literatura que lo citó. Quien lo usó como apoyo puede tener que revisar su propio trabajo. La revista puede informar cuando detecta citas en sus propios artículos y, si afectan conclusiones, evaluar una corrección. Los índices pueden tratar de forma especial esas citas; como viste, algunos indicadores han cambiado el cómputo de citas a artículos retractados.
+Sacar un libro del catálogo también es un cambio a escala. No se borra la fila: se cambia su estado y se comunica a los destinos con el tipo de notificación que cada uno admita. El historial conserva el registro, porque las facturas, las devoluciones y las bibliotecas lo seguirán necesitando.
 
-Citar un artículo retractado puede ser legítimo, por ejemplo para estudiar el caso, pero debe decirse que está retractado.
+Revisa dependencias: un pack que incluye el libro retirado, una serie que queda con un hueco, una página web que todavía ofrece comprarlo. Un sistema que entiende relaciones puede listar esos casos; una hoja obliga a buscarlos a mano, y hay que escribir el paso en el procedimiento.
 
-### Errores de la propia revista
+### Importar datos de otros
 
-Las revistas también se equivocan: publican una versión anterior a las pruebas aprobadas, cambian el orden de los autores al componer, pierden un párrafo en la conversión a la web. La tentación de arreglarlo sin decir nada es fuerte porque el fallo es propio. Es justamente cuando más importa la claridad. El aviso dice que el error fue de la revista, qué se corrigió y desde cuándo está la versión correcta. Si los autores ya habían compartido la versión errónea, la revista puede escribirles para que lo sepan.
+A escala se importan datos: de imprentas, de colaboradores, de un distribuidor, de una editorial que se adquiere. Trátalos como mercancía sin revisar. Antes de incorporarlos, comprueba el formato, los identificadores, las fechas y la codificación de caracteres; empareja por ISBN y muestra las diferencias en lugar de sobrescribir.
 
-Además, conviene revisar el circuito que falló. Si se publicó una versión equivocada, quizá faltaba una puerta que comparase el archivo publicado con el aprobado. Un aviso corrige el caso; el cambio en el proceso evita el siguiente.
+Decide para cada campo qué fuente gana en caso de conflicto, y escríbelo. La imprenta suele mandar en las medidas reales, comercial en el precio, edición en la autoría. Cargar un archivo entero con la regla «lo último gana» es la forma más rápida de borrar correcciones hechas a mano durante años.
 
-### Alcance de la marca y lectura en otras partes
+Cuidado con las codificaciones: un archivo abierto con la codificación equivocada convierte las tildes y la eñe en signos extraños, y si se guarda así el daño se propaga. Comprueba unas cuantas filas con caracteres especiales antes y después de cada importación.
 
-Un lector puede llegar al artículo por muchos caminos: el buscador, el PDF que guardó hace un año, una cita en otro trabajo, una copia en un repositorio, una presentación que alguien compartió. La marca en tu web solo alcanza a quien entra por la puerta principal. Por eso la propagación a metadatos y destinos no es un lujo. Aun así, habrá copias que no cambien nunca.
+### Trabajar en equipo sin pisarse
 
-La revista puede reducir ese problema con medidas sencillas: poner en la portada del PDF la fecha y la versión, ofrecer una dirección estable donde consultar el estado actual y enviar el aviso a quienes pidieron el artículo o lo citaron en ella cuando sea razonable y respete la privacidad. Ninguna medida llega a todos, y es mejor decirlo que suponer que el registro quedó limpio.
+Dos personas editando la misma hoja producen versiones que se sobrescriben. Las soluciones van desde acordar turnos hasta usar un sistema con permisos y registro de cambios. En cualquier caso, avisa cuando empieces un cambio masivo, para que nadie exporte a mitad.
 
-### Plantilla mínima para no olvidar nada
+Un tablero sencillo de tareas, con estado, responsable y fecha, evita que un problema detectado se quede en un correo. Cada reclamación de un destino se convierte en tarea, con el valor correcto y la evidencia. Al cerrarla, anota si fue un caso aislado o si apunta a una regla que falta.
 
-Antes de publicar un aviso, comprueba estos puntos como quien revisa una lista de vuelo: identificación completa del artículo; tipo de aviso escrito en el título; descripción del problema en lenguaje comprensible; efecto sobre los resultados; quién lo emite y quiénes están de acuerdo o no; fecha; acceso libre; enlace desde y hacia el artículo; marca visible en web y PDF; metadatos enviados; copias de repositorio avisadas; expediente guardado. Ningún punto es difícil; lo difícil es recordarlos todos cuando hay presión.
+### Cuánto automatizar primero
 
-### Qué no hacer con el PDF y la web
+Empieza por lo que más duele y más se repite. Si el precio cambia a menudo, automatiza su exportación; si el ISBN se teclea mal, pon la validación del dígito de control en el alta. Automatizar un proceso confuso solo produce confusión más rápida, así que antes escríbelo en pasos y pruébalo a mano. Después cambia una pieza cada vez y mide con los indicadores si mejoró.
 
-Hay soluciones que parecen elegantes y esconden el problema. Reemplazar el PDF conservando el mismo nombre y fecha borra la historia. Añadir el aviso solo al final del documento hace que muchos no lo vean. Ponerlo en una página de novedades sin enlazar el artículo no llega a quien entra por el buscador. Marcar la retractación con una banda de color sin texto no llega a quien no ve el color ni a un lector de pantalla. Cambiar el título del artículo sin dejar el original altera las referencias que otros ya escribieron.
+Guarda también un modo manual para emergencias, documentado, con la obligación de reflejar después en la base lo que se tocó. Un sistema que no admite excepciones acaba rodeado de excepciones ocultas.
 
-La práctica prudente es sumar, no sustituir: el original conservado, la versión corregida identificada como tal si la hay, el aviso enlazado y la marca visible y legible. Cada versión con su fecha. Así, quien citó hace un año puede saber qué leyó y qué cambió.
+### Cómo medir si el sistema mejora algo
 
-### Cuando la política no existe
+Antes de cambiar el proceso, anota unas pocas cifras: cuánto se tarda hoy en aplicar un cambio de precio a una colección, cuántas fichas salen con errores en una muestra y cuántas reclamaciones llegan por datos en un mes. No hace falta que sean exactas; hace falta que se midan igual después. Tres meses más tarde, vuelve a mirarlas con los mismos criterios.
 
-Muchas revistas pequeñas descubren su primer caso sin tener nada escrito. No es motivo para paralizarse. En ese momento conviene tomar tres decisiones provisionales y dejarlas por escrito: quién coordina el caso, qué plazo se da para responder y dónde se guarda el expediente. Después, sirviéndose de las guías de ética reconocidas, se decide el caso con prudencia y se anota lo que faltaba para convertirlo en política cuando haya calma.
+Cuidado con las cifras que se pueden cumplir sin mejorar. Si el objetivo es «cero campos vacíos», alguien rellenará con guiones. Si es «cero errores de validación», alguien relajará la regla. Acompaña cada indicador de forma con una comprobación de contenido, aunque sea una muestra pequeña, y pregunta a quienes reciben los datos si notan diferencia. Ellos ven lo que tus informes no.
 
-Lo que no conviene es inventar reglas a medida del resultado que se desea. Si la revista nunca pensó qué hacer con un autor conocido del comité, el primer caso no es el momento de decidir que se trata distinto. La igualdad de trato se defiende precisamente cuando cuesta, y quien está implicado por amistad o por interés se aparta y lo dice.
+Si las cifras no se mueven, no defiendas el diseño: busca dónde se rompe. Suele ser en un paso que nadie hace porque es incómodo, como la verificación en destino. Simplifícalo o repártelo antes de añadir más reglas.
+
+### Elegir herramienta
+
+Una hoja de cálculo bien diseñada sirve para catálogos pequeños: tablas separadas, listas desplegables, fórmulas de validación y copia fechada. Sus límites aparecen con la edición simultánea, el historial y las relaciones entre tablas. Una base de datos o un sistema de gestión editorial resuelven eso a cambio de coste, migración y aprendizaje. Antes de decidir, escribe los requisitos y prueba con datos reales tuyos, incluidos los difíciles: apellidos compuestos, series, ediciones retiradas.
+
+No migres datos sucios sin limpiarlos ni medirlos. El sistema nuevo no los arregla solo.
+
+### Cómo es una hoja que hace de base maestra
+
+Si empiezas con una hoja de cálculo, dale la forma de una base y no de un listado. Una pestaña para obras, otra para productos, otra para personas, otra para series. Cada fila tiene su clave; los productos guardan la clave de su obra, y las obras la de sus autorías. Ninguna pestaña repite lo que vive en otra: el nombre de la autora se escribe una vez, en personas, y se trae con una fórmula de búsqueda.
+
+Añade una pestaña de diccionario, con la definición de cada columna, y otra de listas, con los valores admitidos para formato, estado, disponibilidad o idioma. Las celdas de entrada ofrecen esas listas y rechazan lo demás. Una columna de «última modificación» y otra de «quién» no sustituyen a un historial, pero ayudan. Las columnas calculadas para validar, como «ISBN correcto» o «falta precio», pueden filtrarse para ver de golpe lo pendiente.
+
+Separa las pestañas de salida: cada una toma de las demás lo que un destino necesita, con sus nombres de columna. Nadie escribe en ellas. Si alguien necesita cambiar algo que ve en una salida, va a la pestaña de origen. Esta disciplina permite, más adelante, trasladar todo a una base de datos sin rehacer el diseño, porque el diseño ya estaba.
+
+### Versiones del propio modelo
+
+No solo cambian los datos: cambia la forma de guardarlos. Un día añades un campo de accesibilidad, o divides «medidas» en tres columnas, o una lista de códigos publica una entrega nueva. Trata esos cambios como cambios de sistema: descríbelos, pruébalos con datos reales, actualiza el diccionario y los mapeos y avisa a quien consume las salidas. Guarda la fecha a partir de la cual rige cada versión.
+
+Los formatos externos también evolucionan. Anota en cada exportación qué versión del estándar y qué entrega de listas de códigos utilizaste. Cuando un destino rechace un archivo que antes aceptaba, esa nota te dirá por dónde empezar. Revisa periódicamente las novedades del organismo que mantiene cada estándar y decide con calma cuándo adoptarlas, sin esperar a que un rechazo te obligue.
+
+Un detalle que se olvida: cuando retiras un campo, comprueba que ninguna salida lo use todavía. Los mapeos rotos no siempre dan error; a veces exportan una columna vacía y nadie lo ve hasta que una tienda muestra un libro sin materia.
 
 ## Ejemplo guiado
 
-Todo es ficticio. **Caso A: corrección.** Tomasa escribe a Ximena: descubrió el intercambio al preparar un nuevo análisis.
+### Caso: la subida de precios de Cumbre
 
-**Paso 1: registrar.** Se anota la fecha, la alerta y la versión publicada.
+Todo es ficticio.
 
-**Paso 2: comprobar.** Ximena compara la hoja cruda con la tabla publicada; confirma el intercambio. Tomasa rehace el análisis.
+**Paso 1, situación inicial.** Beatriz descarga las cinco fuentes y las empareja por ISBN. De los doscientos cuarenta productos afectados, veintitrés tienen precios distintos entre la hoja de producción y la distribuidora.
 
-**Paso 3: decidir.** Corrección: la conclusión principal se sostiene, cambia una frase.
+**Paso 2, decidir la fuente.** Con dirección comercial acuerda que la hoja de la distribuidora refleja lo cobrado y se toma como punto de partida para los que difieren, revisados uno a uno. Se carga todo en la base maestra con el origen anotado.
 
-**Paso 4: redactar.**
+**Paso 3, regla.** Precio nuevo igual al anterior por 1,06, redondeado a la decena de céntimo más próxima. La colección tiene tres libros con precio especial de campaña: se excluyen con una marca y un motivo.
 
-> **Corrección.** En «Vegetación de orilla y arrastre de sedimento en un río pequeño», de Tomasa Quilodrán, los valores de ancho de franja de los tramos 4 y 7 aparecen intercambiados en la tabla 2. Con los valores correctos, la diferencia entre tramos con y sin vegetación se mantiene. La relación descrita entre ancho de franja y sedimento no se observa; la frase correspondiente en la discusión queda corregida. El error fue de la autora al transcribir la hoja de campo. La autora y la redacción aprueban este aviso. Fecha.
+**Paso 4, prueba.** En una copia calcula los nuevos precios y revisa los extremos. Detecta un producto sin precio, activo por error: era una edición descatalogada. Corrige su estado.
 
-**Paso 5: publicar.** Aviso propio con identificador ficticio, marca en el artículo, PDF corregido con nota que remite al aviso, XML actualizado.
+**Paso 5, aprobación.** Dirección comercial revisa la fórmula, veinte casos al azar y todos los extremos, y firma con fecha de efecto el día 1.
 
-**Paso 6: cerrar.** Envían los metadatos nuevos y comprueban el directorio y el repositorio.
+**Paso 6, exportación.** Genera el archivo para la distribuidora y las actualizaciones para tiendas y web. Una tienda no admite programar el cambio; queda una tarea para el día 1 con responsable.
 
-**Caso B: retractación.** Para Jacinto, la institución responde que no encontró archivos originales y que las imágenes no pueden respaldar el resultado.
+**Paso 7, verificación.** El día 2 comprueba una muestra de treinta productos en cada destino. Dos conservan el precio antiguo en una tienda; reclama con el archivo enviado como evidencia.
 
-> **Retractación.** La redacción retracta el artículo «Muestras de suelo y cobertura en una quebrada», de Jacinto Alcoreza. Las fotografías presentadas como muestras distintas en la figura 3 contienen zonas idénticas y el autor no ha podido aportar los archivos originales. La institución del autor informó que los registros disponibles no permiten respaldar las observaciones. Por ello, los resultados del artículo no deben considerarse fiables. El autor no está de acuerdo con la retractación. Fecha.
+**Paso 8, diseño resultante.** Antes, el dato vivía en seis sitios. Después, el flujo escrito dice: el precio lo decide comercial, se guarda en la base, se valida (número positivo, moneda presente, coherencia entre formatos), se aprueba en lotes de más de diez, se exporta por un mapeo y se verifica en destino. Se revisa cada trimestre.
 
-**Lo que no dice.** No afirma que hubo intención de engañar, porque nadie lo ha determinado. Dice lo comprobado y por qué el resultado no es fiable.
+El cambio de precios fue la excusa. Lo que queda es un proceso que servirá para el próximo cambio, sea de precio, de fecha o de territorio.
 
-**Antes y después.** El primer borrador de Ximena decía «imágenes manipuladas fraudulentamente». La versión final es más precisa y más defendible.
+### Caso: la migración que arrastró una columna
 
-**Caso C: la preocupación que no se resolvió.** Ficticio también. Meses después, *Cuadernos* sigue esperando respuesta sobre un tercer artículo. La redacción había publicado una expresión de preocupación y había fijado revisarla a los seis meses. Llegado el plazo, la institución informa que no puede localizar los registros porque el equipo se disolvió. Ximena presenta al comité lo que se sabe y lo que no. El comité decide que las dudas afectan la evidencia central y que no habrá forma de despejarlas: retracta, y explica que la causa es la imposibilidad de verificar los datos, sin afirmar fraude. Si las dudas hubieran sido periféricas, habría podido actualizar el aviso y mantener el artículo. La fecha de revisión, escrita de antemano, evitó que la preocupación se quedara eternamente en un limbo.
+Segundo caso, inventado. Cumbre pasa de hojas sueltas a una base única. Quien importa asigna la columna «Fecha» de la hoja de producción a «fecha de publicación». Era la fecha de entrega a imprenta. La validación no protesta: son fechas posibles. Las tiendas reciben publicaciones adelantadas en un mes para todo lo que está en preparación.
+
+El error se detecta porque una librera pregunta por un libro que la ficha da por publicado. Beatriz lo resuelve en orden. Primero detiene las exportaciones. Después restaura la copia anterior a la importación, que había guardado con fecha. Define las columnas en el diccionario de datos, con ejemplos, separa las dos fechas y prueba la importación con veinte registros que conoce de memoria. Solo entonces vuelve a cargar y exportar, y avisa a los destinos de los valores correctos.
+
+Lo que añade al procedimiento es concreto: toda columna importada se mapea a un campo con definición escrita, y nadie exporta después de una importación sin comparar una muestra. Una regla que compara la fecha de publicación con la de entrega a imprenta habría avisado, y la incorpora.
 
 ## Práctica
 
-**Taller: dos avisos y su circuito.** Duración orientativa: dos horas y media.
+### Taller: diseña tu flujo
 
-**Materiales.** Un artículo real o inventado; las guías vigentes de COPE sobre retractación y expresión de preocupación, si puedes consultarlas; un editor de texto.
+**Materiales.** Una hoja de cálculo o papel; una lista de veinte libros, reales o inventados, con dos formatos en algunos; las fichas anteriores.
 
-**Pasos.**
+**Tiempo.** Unas dos horas.
 
-1. (20 minutos) Escribe una política de una página: tipos, criterios, quién decide, plazos y visibilidad, en `politica.md`.
-2. (30 minutos) Simula dos casos con pruebas y fechas inventadas en `casos.md`.
-3. (30 minutos) Redacta `aviso-correccion.md`.
-4. (30 minutos) Redacta `aviso-retractacion.md`.
-5. (25 minutos) Escribe la lista de actualizaciones: web, PDF, XML, identificador, directorios, repositorio, con responsable y comprobación, en `circuito.md`.
-6. (15 minutos) Pide a otra persona que lea cada aviso y diga qué partes del artículo siguen siendo fiables. Si no puede, reescribe.
+1. **Entidades (20 min).** Dibuja obra, producto, persona y serie y sus relaciones.
+2. **Diccionario (30 min).** Define quince campos con tipo, obligatoriedad, dueño y salidas.
+3. **Reglas (20 min).** Escribe diez validaciones con su severidad.
+4. **Roles y versiones (15 min).** Quién cambia qué y cómo se guarda el historial.
+5. **Simulacro (25 min).** Planifica un cambio masivo de fecha o precio y ejecútalo sobre una copia.
+6. **Calendario (10 min).** Tareas, frecuencia y responsable.
 
-**Entregables.** Los cinco archivos.
-
-Usa nombres y revistas ficticios; no redactes avisos sobre personas reales como ejercicio.
-
-**Ensayo en voz alta.** Antes de entregar, lee cada aviso como si fueras el autor afectado, luego como un lector apurado y por último como alguien que quiere usar el resultado para una decisión práctica. El primero detecta injusticias de tono; el segundo, frases que no se entienden; el tercero, omisiones sobre qué sigue siendo válido. Anota en `lectura-tres-veces.md` qué cambiaste en cada pasada.
-
-**Extensión opcional.** Prepara el marcado mínimo de la relación entre tu artículo simulado y su aviso, usando la estructura que aprendiste en las clases sobre JATS. No hace falta validar todo un documento: basta un fragmento que identifique el aviso y a qué artículo se refiere, con un comentario que explique qué querrías que leyera un sistema externo. Guarda el fragmento como `relacion.xml`.
+**Entregables.** `flujo-metadatos.md` con el diseño y el registro del simulacro.
 
 ## Ejercicios
 
-**1. Elegir aviso (básico).** Seis situaciones inventadas. *Criterio:* tipo y razón. *Pista:* mira qué se sabe y qué se ve afectado.
+### 1. Cuenta el esfuerzo
 
-**2. Quitar eufemismos (básico).** Reescribe tres avisos vagos. *Criterio:* el lector sabe qué cambia. *Solución comentada:* nombra tabla, cifra y efecto.
+Con 300 obras, dos formatos por obra y cuatro canales, calcula cuántos cambios manuales exigen una actualización de todas las descripciones y otra de todos los precios.
 
-**3. Autor en desacuerdo (intermedio).** Redacta la respuesta a un autor que se opone. *Criterio:* explica el proceso, ofrece plazo y no amenaza. *Pista:* separa lo comprobado de lo que él discute.
+**Criterio:** declaras la unidad de cada dato y el supuesto sobre cómo organiza cada canal sus fichas. **Solución comentada:** hay 600 productos, así que los precios suman 2400 cambios en los canales. Las descripciones son 1200 si cada canal tiene una ficha por obra y 2400 si tiene una por producto. Con base maestra cambias 300 descripciones y 600 precios, o una sola fórmula para los precios, y el resto lo hacen las exportaciones.
 
-**4. Preocupación (intermedio).** Redacta una expresión de preocupación cuya investigación sigue. *Criterio:* dice qué se revisa y que habrá actualización. *Solución comentada:* no concluye.
+### 2. Clasifica reglas
 
-**5. Circuito roto (avanzado).** El repositorio sigue mostrando el original sin marca. Diseña cómo detectarlo y arreglarlo. *Criterio:* responsable, frecuencia y comprobación. *Pista:* busca por el identificador.
+Di si bloquean, avisan o informan: ISBN inválido; descripción corta; tapa dura más barata que blanda.
 
-**6. Cadena de citas (avanzado).** Un artículo de la propia revista se apoya en el retractado. Decide qué hacer. *Criterio:* evalúa peso de la cita y propone acción. *Solución comentada:* si la conclusión depende de él, correspondería revisar y quizá corregir.
+**Criterio:** justifica con el daño posible. **Pista:** el último puede ser una decisión legítima.
 
-**Cierre del taller.** Relee la política que escribiste al principio y compara con lo que hiciste en los casos. Si un caso te obligó a improvisar, la política tiene un hueco: rellénalo ahora, cuando todavía no hay presión real. Las políticas que se escriben después de una crisis suelen reaccionar a ese caso concreto y olvidan los demás.
+### 3. Un dueño
 
-Comprueba también los dos avisos contra la lista de la sección anterior, uno por uno, y marca lo que falte antes de entregar. Un olvido en una práctica es gratis; en una revista real se convierte en un artículo que sigue circulando sin señal alguna.
+Asigna dueño a título, peso, precio y territorio, y di quién puede proponer.
 
-Si el ejercicio se hace en grupo, repartan los papeles de autor, editor y lector, y roten en el segundo caso: cambiar de lugar enseña qué información necesita cada uno y en qué momento, algo que una sola perspectiva no muestra.
+**Criterio:** uno solo decide cada dato. **Pista:** quien propone no es quien aprueba.
 
-Anota por último, junto a los demás entregables, cuánto tardaste en cada aviso: esa cifra, propia y modesta, ayudará a fijar plazos realistas en tu política, que de otro modo serían una simple suposición sobre el trabajo que cuesta redactar bien y comprobar cada una de las afirmaciones.
+### 4. Vuelta atrás
+
+Describe cómo deshacer un cambio masivo de precios ya enviado.
+
+**Criterio:** incluye copia previa, nueva exportación, verificación y aviso a destinos. **Pista:** enviar la versión anterior no anula ventas hechas con el precio erróneo.
+
+### 5. Elige herramienta
+
+Lista cinco requisitos que te harían dejar la hoja de cálculo.
+
+**Criterio:** son comprobables. **Solución comentada:** varias personas editando, historial automático, relaciones entre tablas, exportaciones programadas, permisos por dato.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| PDF sustituido en silencio | Miedo a admitir el error | Publica aviso y conserva la versión |
-| Aviso vago | Deseo de no incomodar | Di qué, dónde y qué afecta |
-| Aviso escondido tras pago | No se configuró el acceso | Hazlo libre |
-| Original borrado | Se confunde retractar con eliminar | Conserva y marca |
-| Destinos desactualizados | Falta circuito | Actualiza y comprueba |
-| Acusaciones no probadas | Indignación | Limita a lo comprobado |
-| Demora de años | No hay plazos ni responsable | Fija ambos |
+| Arreglos que vuelven a romperse | Se corrigió en el canal | Corregir en la base y exportar |
+| Nadie sabe cuál es el precio bueno | Varias fuentes activas | Declarar una base maestra y su dueño |
+| Cambio masivo equivocado sin remedio | No había copia | Copia fechada y prueba previa |
+| Validaciones que todos saltan | Demasiados bloqueos | Ajustar severidad y revisar reglas |
+| Envíos que no se aplican y nadie nota | No se verifica en destino | Muestra de comprobación y lectura de errores |
+| Sistema que solo entiende una persona | Sin documentación | Escribir pasos y designar suplente |
 
-El error más grave es ocultar. Una revista que esconde sus avisos para proteger su nombre termina perdiendo exactamente lo que quería proteger, porque alguien siempre descubre la diferencia. El segundo es la demora indefinida: esperar a que la institución decida durante años deja el error circulando sin advertencia, que es para lo que existe la expresión de preocupación.
+El más peligroso es el cambio masivo sin prueba: una fórmula mal aplicada llega a cientos de fichas y a clientes en pocas horas. El remedio cuesta una copia y veinte minutos de revisión.
 
-Cuando dudes entre corregir y retractar, escribe primero el aviso de corrección y pregúntate si, leyéndolo, alguien podría seguir confiando en las conclusiones principales. Si el texto necesita explicar que casi nada se sostiene, probablemente no es una corrección. Ese ejercicio de escritura ayuda a decidir mejor que una discusión abstracta sobre categorías.
-
-Otro error menos visible es tratar el aviso como un asunto de una sola persona. Quien redacta necesita una segunda lectura, quien publica necesita saber qué actualizar y quien mantiene el sitio necesita comprobar que la marca no desaparece con la próxima actualización de la plantilla.
+El más lento y persistente es la erosión: poco a poco se vuelve a editar en los canales, porque es más rápido, hasta que la base deja de ser verdad. Se combate con auditorías periódicas y haciendo que corregir en la base sea fácil.
 
 ## Autoevaluación
 
-**1. ¿Una retractación implica fraude?**
+**1. ¿Qué es la base maestra?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente; también cubre errores honrados que invalidan resultados.
+El único lugar donde un dato se decide y se cambia; las demás copias se generan desde allí.
 
 </details>
 
-**2. ¿Cuándo usarías una expresión de preocupación?**
+**2. ¿Por qué separar obra y producto?**
 
 <details><summary>Respuesta</summary>
 
-Ante una duda seria que aún no se ha resuelto, con seguimiento y sin concluir.
+Porque algunos datos son comunes a todos los formatos y otros propios de cada uno. Separarlos evita repetirlos y que diverjan.
 
 </details>
 
-**3. ¿Qué debe decir un aviso de corrección?**
+**3. ¿Qué debe decidir una persona y no una regla?**
 
 <details><summary>Respuesta</summary>
 
-Qué artículo, qué error, dónde, qué afecta y qué no, quién lo aprueba y cuándo.
+Lo que exige juicio, como la fidelidad de una descripción, la adecuación de una categoría o el respaldo de una declaración.
 
 </details>
 
-**4. ¿Se borra el artículo retractado?**
+**4. ¿Qué pasos mínimos lleva un cambio masivo?**
 
 <details><summary>Respuesta</summary>
 
-En general no; se conserva marcado y enlazado al aviso, salvo obligaciones legales o riesgos que exijan restringirlo.
+Alcance, regla, prueba en copia, revisión de extremos, aprobación, aplicación, exportación, verificación y registro.
 
 </details>
 
-**5. ¿Qué haces si un autor no está de acuerdo?**
+**5. ¿Qué riesgo tiene enviar solo cambios?**
 
 <details><summary>Respuesta</summary>
 
-Escucharlo, seguir el proceso, decidir con pruebas e indicar su desacuerdo en el aviso si corresponde.
+Que un envío perdido deje huecos inadvertidos; se compensa con un envío completo periódico y con verificación.
 
 </details>
 
-**6. ¿Por qué actualizar metadatos?**
+**6. ¿Qué es un diccionario de datos?**
 
 <details><summary>Respuesta</summary>
 
-Porque bases y buscadores muestran lo recibido; sin actualizar, el estado no se conoce.
+La definición de cada campo: tipo, obligatoriedad, valores, responsable, origen y destino en cada salida.
 
 </details>
 
-**7. ¿Puede citarse un artículo retractado?**
+**7. ¿Qué indica que ya no basta la hoja de cálculo?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si se declara su estado y la razón de citarlo, por ejemplo para analizarlo.
-
-</details>
-
-**9. Un aviso de preocupación lleva un año sin novedades. ¿Qué haces?**
-
-<details><summary>Respuesta</summary>
-
-Revisar el estado, pedir información de nuevo y decidir: actualizar el aviso, retirarlo, corregir o retractar, explicando por qué. Dejarlo sin seguimiento deja una sombra sin resolver.
+Síntomas como ediciones simultáneas que se pisan, falta de historial o relaciones que no se pueden mantener.
 
 </details>
 
@@ -355,67 +376,89 @@ Revisar el estado, pedir información de nuevo y decidir: actualizar el aviso, r
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Fe de erratas | erratum | Aviso de error de producción |
-| Corrección | correction | Aviso de error acotado que se repara |
-| Expresión de preocupación | expression of concern | Alerta sobre una duda sin resolver |
-| Retractación | retraction | Declaración de que los hallazgos no son fiables |
-| Retirada | withdrawal | Sacar un texto de circulación, a veces previo a número |
-| Registro publicado | scholarly record | Conjunto de lo publicado y sus cambios |
-| Artículo relacionado | related article | Vínculo entre artículo y aviso |
-| Versión de registro | version of record | Versión publicada definitiva |
-| Republicación | retraction and republication | Retractar y publicar versión revisada |
-| Identificador | identifier | Código persistente que localiza el aviso |
+| Base maestra | master database | Fuente única donde se deciden y cambian los datos. |
+| Diccionario de datos | data dictionary | Definición de cada campo y sus reglas. |
+| Validación | validation | Comprobación automática de reglas antes de guardar o enviar. |
+| Exportación | export | Archivo o ficha generado desde la base para un destino. |
+| Envío incremental | delta feed | Archivo que contiene solo lo cambiado. |
+| Historial de cambios | change log | Registro de qué cambió, cuándo y quién. |
+| Vuelta atrás | rollback | Restauración de una versión anterior de los datos. |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es un **aviso de corrección y otro de retractación redactados para dos casos simulados**.
+El artefacto es `flujo-metadatos.md`: un diseño de flujo de metadatos con fuente maestra, validación, responsables y frecuencia.
 
 Lista de verificación:
 
-- Cada aviso identifica artículo, problema, alcance, quién decide y fecha.
-- El tipo corresponde a las pruebas descritas.
-- No hay juicios sobre intenciones no probadas.
-- Se indica el enlace entre artículo y aviso y cómo se ve.
-- Se listan destinos a actualizar con responsable.
-- Un lector sabe qué sigue siendo fiable.
+- Entidades y relaciones definidas.
+- Diccionario con dueño único por campo.
+- Validaciones con severidad.
+- Historial y copia antes de cambios masivos.
+- Exportaciones generadas, no editadas.
+- Verificación en destino prevista.
+- Calendario con responsables.
+- Simulacro documentado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Aviso vago o con acusaciones, sin circuito |
-| Suficiente | Dos avisos claros y tipos correctos |
-| Sólido | Además, política, circuito verificable y trato justo a las personas |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Fuente | Varias fuentes activas | Base maestra declarada | Con historial y vuelta atrás |
+| Control | Sin reglas | Validaciones y roles | Severidades probadas y aprobación por lotes |
+| Operación | Cambios a mano | Exportación y calendario | Verificación e indicadores |
 
 ## Límites
 
-Las definiciones, plazos y formas varían entre editoriales y disciplinas, y las guías se actualizan: verifica la versión vigente de las que sigas. La presente clase no pudo abrir el texto completo de las guías de retractación de COPE, así que no atribuye detalles que dependan de ellas. Las consecuencias legales dependen de la ley aplicable; esto no es asesoría legal. Ante amenazas o riesgos de difamación, pide apoyo jurídico antes de publicar.
+No enseña a programar ni a administrar bases de datos, ni compara productos comerciales de gestión de títulos. La elección de herramienta depende del tamaño, el presupuesto y los destinos. Las condiciones de los canales para precios programados, envíos y bajas varían: verifica vigencia. Los cambios de precio pueden estar sujetos a la ley aplicable; no es asesoría legal.
 
-La IA puede ayudar a redactar un borrador, pero no debe decidir ni inventar hechos; revisa cada afirmación contra el expediente y declara el uso según la política. Cuida la accesibilidad de la marca de retractación: no puede depender solo de un color o de una imagen que un lector de pantalla no anuncie. Protege los datos personales y la identidad de quien avisó.
+Si usas inteligencia artificial para generar o completar campos en masa, el riesgo se multiplica por el número de registros: exige revisión por muestra, marca el origen y nunca generes precios, fechas, ISBN ni derechos. Declara su uso. Protege la base: contiene condiciones comerciales y datos personales, así que limita accesos y haz copias de seguridad. En accesibilidad, las pantallas y hojas compartidas deben poder usarse sin depender del color.
 
-### ¿Cuánto tiempo después se puede retractar?
+### ¿Se puede automatizar todo?
 
-No hay un límite natural: el registro se corrige cuando se sabe que está mal, aunque pasen años, según la política de la revista y lo que la ley permita.
+No. Se automatiza la comprobación de forma y el transporte. Decidir qué es cierto y qué conviene decir sigue siendo de personas.
+
+### ¿Qué pasa si el equipo es una sola persona?
+
+El diseño sigue sirviendo, reducido. Una base maestra, un diccionario corto, unas pocas reglas, una copia antes de cada cambio masivo y un calendario. Los roles son sombreros que te pones por turnos: separa el momento de decidir del momento de revisar, idealmente en días distintos, y pide a otra persona que mire los cambios que no se pueden deshacer. Documenta lo suficiente para que alguien pueda continuar si faltas.
+
+### ¿Y si un destino solo admite formularios manuales?
+
+Trátalo como una salida más, con su columna de mapeo. Genera desde la base una hoja con exactamente lo que hay que copiar, en el orden del formulario, y registra quién la cargó y cuándo. No resuelve el esfuerzo, pero evita que cada carga sea una decisión nueva.
+
+### ¿Cómo se convence a quien prefiere editar en la tienda?
+
+Con un ejemplo propio. Muestra una corrección hecha en un canal que desapareció tras el siguiente envío. Después haz que corregir en la base sea igual de cómodo: acceso sencillo, respuesta rápida y exportación frecuente. La disciplina dura cuando no cuesta más que el atajo.
+
+### ¿Cuándo conviene revisar el diseño completo?
+
+Cuando cambie algo que el diseño daba por supuesto: un canal nuevo con exigencias distintas, una línea de productos que no encaja en las entidades, como audio o material didáctico, una fusión de catálogos o la salida de la persona que lo mantenía. Revisa entonces entidades, diccionario y roles antes de añadir parches. Fuera de esos momentos, una revisión anual breve, con quienes usan los datos en la mesa, basta para retirar reglas que ya no sirven y añadir las que las reclamaciones han ido pidiendo. Deja por escrito qué decidieron y por qué, para que la siguiente revisión parta de ahí y no de la memoria.
+
+### ¿Qué documentación mínima debo dejar?
+
+El diccionario de datos, la lista de reglas, el mapeo de cada salida, los pasos de un cambio masivo y el nombre de quien decide cada grupo. Cabe en pocas páginas y conviene que quien llega nuevo pueda seguirla sin ayuda.
+
+### ¿Puede convivir una base maestra con sistemas antiguos?
+
+Sí, durante una transición, si declaras para cada campo cuál manda mientras tanto y fijas una fecha para apagar la copia antigua. Sin esa fecha, la convivencia se vuelve permanente.
 
 ## Fuentes
 
-- Committee on Publication Ethics (COPE), *Retraction Guidelines* (actualizadas en 2025) y guía sobre expresiones de preocupación. Respalda la distinción entre avisos y el papel del editor. (sugerida, no consultada en esta versión; no se pudo abrir el texto)
-- ICMJE, *Recommendations*, apartado sobre correcciones y retractaciones. Respalda el enlace entre aviso y artículo. (sugerida, no consultada en esta versión)
-- NISO, recomendación sobre comunicación de retractaciones y avisos (CREC). Respalda la conveniencia de propagar el estado en metadatos. (sugerida, no consultada en esta versión)
-- Crossref, documentación sobre actualizaciones de registro (Crossmark). Respalda la comunicación de cambios a través de metadatos. (sugerida, no consultada en esta versión)
-- NISO, ANSI/NISO Z39.96-2024, *JATS*. Respalda los elementos de relación entre artículos. (sugerida, no consultada en esta versión)
+- EDItEUR, especificación ONIX para libros. Qué respalda: el envío de registros de producto, el tipo de notificación y las actualizaciones (sugerida, no consultada en esta versión).
+- EDItEUR, lista de códigos de ONIX sobre estado editorial (https://ns.editeur.org/onix/en/64). Qué respalda: los estados citados de forma general (oficial, consultada el 2026-12-26).
+- DAMA International, Data Management Body of Knowledge (DMBOK). Qué respalda: la idea de fuente única, roles y calidad de datos (sugerida, no consultada en esta versión).
+- ISO 8000, serie sobre calidad de datos. Qué respalda: la gestión de la calidad de datos maestros (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Continúa Integridad: plagio, fabricación y revistas depredadoras y se apoya en Flujo de producción con XML para mantener las versiones. Se relaciona con Ética, errores y rectificaciones, del periodismo, por la misma responsabilidad con lo publicado, y con Citas, referencias y gestores bibliográficos, porque quien cita debe comprobar el estado.
+Esta clase lleva Calidad de metadatos y auditoría a un sistema permanente y usa Datos de autoridad y control de nombres como una de sus tablas. Depende de ONIX para libros para las salidas y prepara el bloque de datos, analítica y economía editorial.
 
-La siguiente clase, Derechos de autor y licencias Creative Commons en ciencia, aborda quién puede copiar, adaptar y redistribuir lo publicado, incluido un aviso, y cómo elegir las condiciones sin sorpresas.
+El siguiente paso es el Proyecto: ficha de metadatos completa multicanal. Allí aplicarás el diseño a un título concreto y entregarás una ficha maestra y cuatro versiones coherentes.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.19](../../28/19/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.21 →](../../28/21/README.md)**
+**[← Clase 28.19](../../28/19/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.21 →](../../28/21/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

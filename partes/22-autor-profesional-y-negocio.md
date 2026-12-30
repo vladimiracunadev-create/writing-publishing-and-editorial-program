@@ -3,13 +3,13 @@
 
 # 📘 Bloque 22 — Autor profesional y negocio
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-22%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-22%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-20-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-40-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 21 Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [23 Autopublicación y plataformas online →](23-autopublicacion-y-plataformas-online.md)**
+**[← 21 Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [23 Premios literarios, certámenes internacionales y oportunidades profesionales del escritor →](23-premios-literarios-certamenes-internacionales-y-oportunidade.md)**
 
 </div>
 
@@ -36,7 +36,7 @@ Casi todo en este bloque depende del país, del género y del momento. Por eso s
 
 Este bloque sigue a la parte 20, Construcción integral de un libro, y a la parte 21, Editorial tradicional y cargos. Da por sabido que entiendes cómo se hace un libro y cómo funciona una editorial por dentro. Desde ahí, el foco cambia: ya no se mira la casa editorial, sino la posición del autor frente a ella y frente al mercado.
 
-Habilita la parte 23, Autopublicación y plataformas online, donde asumes tú mismo las funciones editoriales; la parte 36, Propiedad intelectual y derechos, que profundiza lo jurídico; la parte 40, Marketing del libro y comunidad; y la parte 50, Carrera, innovación y proyecto final, donde se integra todo en un proyecto personal.
+Habilita la parte 23, Premios literarios, certámenes internacionales y oportunidades profesionales del escritor, donde conviene mirar antes de publicar, porque muchos concursos exigen obra inédita; la parte 24, Autopublicación y plataformas online, donde asumes tú mismo las funciones editoriales; la parte 37, Propiedad intelectual y derechos, que profundiza lo jurídico; la parte 41, Marketing del libro y comunidad; y la parte 51, Carrera, innovación y proyecto final, donde se integra todo en un proyecto personal.
 
 ## 🎒 Antes de empezar
 
@@ -95,13 +95,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 02. Marca de autor y posicionamiento
 
-¿Cómo se explica en pocas palabras qué escribes y para quién? La clase define la marca de autor como la promesa coherente que unen tu temática, tu tono y tu imagen pública, y el posicionamiento como el lugar que ocupas frente a otros autores. Un ejemplo: una autora de novela histórica sobre mujeres artesanas que resume su propuesta en una frase y la usa en todos sus textos. Cuesta decidir un foco sin renunciar a la creatividad. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 40, Marketing del libro y comunidad.
+¿Cómo se explica en pocas palabras qué escribes y para quién? La clase define la marca de autor como la promesa coherente que unen tu temática, tu tono y tu imagen pública, y el posicionamiento como el lugar que ocupas frente a otros autores. Un ejemplo: una autora de novela histórica sobre mujeres artesanas que resume su propuesta en una frase y la usa en todos sus textos. Cuesta decidir un foco sin renunciar a la creatividad. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Declaración de marca de autor con frase de posicionamiento, público y tres referentes. · [Abrir la clase →](../classes/22/02/README.md)
 
 ### 03. Plataforma de autor: sitio, boletín y redes
 
-¿Dónde se encuentran tus lectores contigo y qué te pertenece de ese espacio? La clase compara sitio web propio, boletín por correo y redes sociales: qué controlas, qué alquilas y cuánto esfuerzo exige cada uno, y propone empezar con un núcleo mínimo. Un ejemplo: una página con biografía, libros y un formulario de boletín, y una sola red elegida. Cuesta mantener la constancia sin agotarte. Se conecta con Relación con lectores y comunidad, con Marca de autor y posicionamiento y con la parte 40, Marketing del libro y comunidad.
+¿Dónde se encuentran tus lectores contigo y qué te pertenece de ese espacio? La clase compara sitio web propio, boletín por correo y redes sociales: qué controlas, qué alquilas y cuánto esfuerzo exige cada uno, y propone empezar con un núcleo mínimo. Un ejemplo: una página con biografía, libros y un formulario de boletín, y una sola red elegida. Cuesta mantener la constancia sin agotarte. Se conecta con Relación con lectores y comunidad, con Marca de autor y posicionamiento y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Plan mínimo de plataforma con sitio, boletín y una red, con calendario mensual. · [Abrir la clase →](../classes/22/03/README.md)
 
@@ -119,13 +119,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 06. Contratos: cláusulas clave
 
-¿Qué debe mirar un autor antes de firmar? La clase repasa la cesión de derechos, el territorio, la duración, los formatos, el anticipo, los porcentajes, la obligación de publicar, la opción sobre próximas obras, la reversión y la rescisión. Un ejemplo: una cláusula de cesión por toda la vida legal de la obra frente a una de siete años renovable. Cuesta leer con calma un documento largo. Esto no es asesoría legal; depende de la ley aplicable. Se conecta con Contrato de edición, de la parte 21, y con la parte 36, Propiedad intelectual y derechos.
+¿Qué debe mirar un autor antes de firmar? La clase repasa la cesión de derechos, el territorio, la duración, los formatos, el anticipo, los porcentajes, la obligación de publicar, la opción sobre próximas obras, la reversión y la rescisión. Un ejemplo: una cláusula de cesión por toda la vida legal de la obra frente a una de siete años renovable. Cuesta leer con calma un documento largo. Esto no es asesoría legal; depende de la ley aplicable. Se conecta con Contrato de edición, de la parte 21, y con la parte 37, Propiedad intelectual y derechos.
 
 **Evidencia:** Tabla de cláusulas clave de un contrato modelo con riesgos y preguntas al profesional. · [Abrir la clase →](../classes/22/06/README.md)
 
 ### 07. Derechos y licencias subsidiarias
 
-¿Qué derechos puede vender o conservar un autor además de la edición principal? La clase distingue derechos de traducción, audiolibro, adaptación audiovisual, ediciones de bolsillo, club de lectores, extractos y formato digital, y explica la lógica de cederlos por separado, por territorio y por plazo. Un ejemplo: un autor que cede la edición en papel pero conserva el audiolibro. Cuesta seguir qué se cedió y a quién. Se conecta con Responsable de derechos, de la parte 21, con Contratos: cláusulas clave y con la parte 36.
+¿Qué derechos puede vender o conservar un autor además de la edición principal? La clase distingue derechos de traducción, audiolibro, adaptación audiovisual, ediciones de bolsillo, club de lectores, extractos y formato digital, y explica la lógica de cederlos por separado, por territorio y por plazo. Un ejemplo: un autor que cede la edición en papel pero conserva el audiolibro. Cuesta seguir qué se cedió y a quién. Se conecta con Responsable de derechos, de la parte 21, con Contratos: cláusulas clave y con la parte 37.
 
 **Evidencia:** Inventario de derechos de una obra con estado, titular, territorio y plazo. · [Abrir la clase →](../classes/22/07/README.md)
 
@@ -161,13 +161,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 13. Relación con lectores y comunidad
 
-¿Cómo se construye una relación duradera con quienes te leen? La clase trata el contacto directo mediante boletín, clubes de lectura, redes y eventos, con atención a la privacidad y a los límites personales. Un ejemplo: un boletín mensual que comparte avances y lecturas, no solo anuncios de venta. Cuesta mantener una conversación honesta con límites sanos. Se conecta con Plataforma de autor: sitio, boletín y redes, con Community manager editorial, de la parte 21, y con la parte 34, Psicología del lector.
+¿Cómo se construye una relación duradera con quienes te leen? La clase trata el contacto directo mediante boletín, clubes de lectura, redes y eventos, con atención a la privacidad y a los límites personales. Un ejemplo: un boletín mensual que comparte avances y lecturas, no solo anuncios de venta. Cuesta mantener una conversación honesta con límites sanos. Se conecta con Plataforma de autor: sitio, boletín y redes, con Community manager editorial, de la parte 21, y con la parte 35, Psicología del lector.
 
 **Evidencia:** Plan de comunicación con lectores con canal, frecuencia, tipos de contenido y reglas. · [Abrir la clase →](../classes/22/13/README.md)
 
 ### 14. Reseñas, prensa y reputación
 
-¿Cómo se manejan las críticas y la presencia en medios? La clase explica cómo solicitar reseñas de manera ética, cómo responder a críticas sin discutir, qué hacer ante una reseña injusta y por qué no se compran reseñas. Un ejemplo: agradecer una reseña crítica sin responder en público y usarla para revisar un punto. Cuesta tomar distancia emocional. Se conecta con Prensa y relaciones públicas, de la parte 21, con la parte 43, Crítica y teoría literaria, y con la parte 48, Ética, sostenibilidad y responsabilidad editorial.
+¿Cómo se manejan las críticas y la presencia en medios? La clase explica cómo solicitar reseñas de manera ética, cómo responder a críticas sin discutir, qué hacer ante una reseña injusta y por qué no se compran reseñas. Un ejemplo: agradecer una reseña crítica sin responder en público y usarla para revisar un punto. Cuesta tomar distancia emocional. Se conecta con Prensa y relaciones públicas, de la parte 21, con la parte 44, Crítica y teoría literaria, y con la parte 49, Ética, sostenibilidad y responsabilidad editorial.
 
 **Evidencia:** Protocolo de reseñas con solicitud, respuesta a críticas y reglas éticas propias. · [Abrir la clase →](../classes/22/14/README.md)
 
@@ -179,19 +179,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 16. Escribir como oficio freelance
 
-¿Cómo se trabaja por encargo con clientes? La clase trata propuestas, presupuestos, contratos de servicios, plazos, rondas de cambios, derechos sobre el texto y cómo decir que no a un encargo inviable. Un ejemplo: un presupuesto por proyecto con alcance cerrado y dos rondas de revisión incluidas. Cuesta valorar el propio trabajo sin cifras de referencia universales. Se conecta con la parte 2, Fundamentos de escritura, con Ingresos del autor: regalías, becas, talleres, charlas y con la parte 48 para encargos con dilemas éticos.
+¿Cómo se trabaja por encargo con clientes? La clase trata propuestas, presupuestos, contratos de servicios, plazos, rondas de cambios, derechos sobre el texto y cómo decir que no a un encargo inviable. Un ejemplo: un presupuesto por proyecto con alcance cerrado y dos rondas de revisión incluidas. Cuesta valorar el propio trabajo sin cifras de referencia universales. Se conecta con la parte 2, Fundamentos de escritura, con Ingresos del autor: regalías, becas, talleres, charlas y con la parte 49 para encargos con dilemas éticos.
 
 **Evidencia:** Modelo de presupuesto y contrato de servicios con alcance, plazos y revisiones. · [Abrir la clase →](../classes/22/16/README.md)
 
 ### 17. Crowdfunding y mecenazgo
 
-¿Se puede financiar un libro con apoyo directo de lectores? La clase compara campañas puntuales de crowdfunding y apoyo recurrente, con cómo diseñar recompensas, calcular costes reales de cumplirlas y comunicar con transparencia, sabiendo que las condiciones de cada plataforma deben verificarse. Un ejemplo: una campaña con ejemplares firmados cuyo envío casi se come el margen por no calcular el correo. Cuesta prometer solo lo que puedes cumplir. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 23, Autopublicación y plataformas online.
+¿Se puede financiar un libro con apoyo directo de lectores? La clase compara campañas puntuales de crowdfunding y apoyo recurrente, con cómo diseñar recompensas, calcular costes reales de cumplirlas y comunicar con transparencia, sabiendo que las condiciones de cada plataforma deben verificarse. Un ejemplo: una campaña con ejemplares firmados cuyo envío casi se come el margen por no calcular el correo. Cuesta prometer solo lo que puedes cumplir. Se conecta con Plataforma de autor: sitio, boletín y redes y con la parte 24, Autopublicación y plataformas online.
 
 **Evidencia:** Presupuesto de campaña con costes de recompensas, envíos, comisiones y plan de entrega. · [Abrir la clase →](../classes/22/17/README.md)
 
 ### 18. Autor híbrido: tradicional y autopublicado
 
-¿Se puede publicar por ambas vías a la vez? La clase explica el modelo híbrido: ceder unas obras a una editorial y publicar otras por cuenta propia, cuidando cláusulas de exclusividad y de opción, calendarios y coherencia de marca. Un ejemplo: un autor que publica su serie con una editorial y sus relatos breves en autopublicación. Cuesta reconocer que no es lo mismo «híbrido» como estrategia que servicios de pago que se presentan con ese nombre. Se conecta con Contratos: cláusulas clave, con Seudónimos y múltiples marcas y con la parte 23.
+¿Se puede publicar por ambas vías a la vez? La clase explica el modelo híbrido: ceder unas obras a una editorial y publicar otras por cuenta propia, cuidando cláusulas de exclusividad y de opción, calendarios y coherencia de marca. Un ejemplo: un autor que publica su serie con una editorial y sus relatos breves en autopublicación. Cuesta reconocer que no es lo mismo «híbrido» como estrategia que servicios de pago que se presentan con ese nombre. Se conecta con Contratos: cláusulas clave, con Seudónimos y múltiples marcas y con la parte 24.
 
 **Evidencia:** Matriz de decisión por obra con vía, razones, riesgos y cláusulas a vigilar. · [Abrir la clase →](../classes/22/18/README.md)
 
@@ -203,7 +203,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 20. Plan de carrera a cinco años
 
-Esta clase integra el bloque. Se entrega un plan escalonado: metas anuales de escritura, publicación y ingresos, con acciones trimestrales, presupuesto, riesgos y puntos de revisión. Un ejemplo: un autor que fija terminar un manuscrito, enviar propuestas y ahorrar un fondo en el primer año. Criterio de aceptación: metas medibles y realistas, hipótesis explícitas de ingresos sin cifras inventadas, dependencias identificadas y revisión anual escrita. Cuesta no prometer lo que no se controla. Reúne todo el bloque y prepara la parte 50, Carrera, innovación y proyecto final.
+Esta clase integra el bloque. Se entrega un plan escalonado: metas anuales de escritura, publicación y ingresos, con acciones trimestrales, presupuesto, riesgos y puntos de revisión. Un ejemplo: un autor que fija terminar un manuscrito, enviar propuestas y ahorrar un fondo en el primer año. Criterio de aceptación: metas medibles y realistas, hipótesis explícitas de ingresos sin cifras inventadas, dependencias identificadas y revisión anual escrita. Cuesta no prometer lo que no se controla. Reúne todo el bloque y prepara la parte 51, Carrera, innovación y proyecto final.
 
 **Evidencia:** Plan quinquenal con metas, acciones trimestrales, presupuesto, riesgos y revisiones. · [Abrir la clase →](../classes/22/20/README.md)
 
@@ -366,7 +366,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 21 Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [23 Autopublicación y plataformas online →](23-autopublicacion-y-plataformas-online.md)**
+**[← 21 Editorial tradicional y cargos](21-editorial-tradicional-y-cargos.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [23 Premios literarios, certámenes internacionales y oportunidades profesionales del escritor →](23-premios-literarios-certamenes-internacionales-y-oportunidade.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

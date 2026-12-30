@@ -3,13 +3,13 @@
 
 # 📘 Bloque 01 — Fundamentos de lectura y escucha
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-01%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-01%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-14-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-28-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**⛔ primer bloque · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [02 Fundamentos de escritura →](02-fundamentos-de-escritura.md)**
+**⛔ primer bloque · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [02 Fundamentos de escritura →](02-fundamentos-de-escritura.md)**
 
 </div>
 
@@ -38,7 +38,7 @@ Es una guía de estudio y no sustituye a las clases. Puedes leerla entera o volv
 
 Es el primer bloque del programa y no tiene prerrequisitos. Está al inicio porque todas las demás partes suponen que sabes leer con intención. Fundamentos de escritura (parte 2) pide que hayas observado cómo están hechos los textos que lees. Lengua: gramática, ortografía y puntuación (parte 3) usa la lectura atenta para reconocer reglas en uso real.
 
-Lo que da por sabido es solo lo mínimo: saber leer de corrido en tu lengua. Lo demás se construye aquí. A cambio, habilita varios bloques posteriores: Lectura crítica y comprensión (parte 5) profundiza el análisis, Psicología del lector (parte 34) explica por qué leemos como leemos, y Corrección y edición profesional (parte 19) exige una lectura muy fina del texto ajeno.
+Lo que da por sabido es solo lo mínimo: saber leer de corrido en tu lengua. Lo demás se construye aquí. A cambio, habilita varios bloques posteriores: Lectura crítica y comprensión (parte 5) profundiza el análisis, Psicología del lector (parte 35) explica por qué leemos como leemos, y Corrección y edición profesional (parte 19) exige una lectura muy fina del texto ajeno.
 
 ## 🎒 Antes de empezar
 
@@ -103,7 +103,7 @@ Escuchar no es oír. La clase explica qué distingue a quien escucha activamente
 
 ### 04. Tipos de lector: curioso, estudiante, crítico, profesional
 
-No todos leemos con el mismo fin. La clase describe cuatro perfiles: el lector curioso, que explora; el estudiante, que debe retener; el crítico, que evalúa; y el profesional, que lee para producir algo (corregir, editar, traducir). Un ejemplo: la misma novela la lee distinto quien disfruta del viaje y quien debe redactar un informe de lectura. Lo que cuesta es reconocer que cambias de perfil según el encargo. Se conecta con Proyecto: diagnóstico personal de lector y con la parte 34, Psicología del lector.
+No todos leemos con el mismo fin. La clase describe cuatro perfiles: el lector curioso, que explora; el estudiante, que debe retener; el crítico, que evalúa; y el profesional, que lee para producir algo (corregir, editar, traducir). Un ejemplo: la misma novela la lee distinto quien disfruta del viaje y quien debe redactar un informe de lectura. Lo que cuesta es reconocer que cambias de perfil según el encargo. Se conecta con Proyecto: diagnóstico personal de lector y con la parte 35, Psicología del lector.
 
 **Evidencia:** Mapa personal que ubica tus lecturas recientes en uno o más de los cuatro perfiles. · [Abrir la clase →](../classes/01/04/README.md)
 
@@ -115,13 +115,13 @@ Entiendes un texto en la medida en que conoces sus palabras y las ideas que hay 
 
 ### 06. Lectura en voz alta y prosodia
 
-Leer en voz alta obliga a decidir cómo suena el texto: dónde pausar, qué subir, qué bajar. La clase explica la prosodia (ritmo, entonación, énfasis) y cómo la puntuación la guía. Un ejemplo: la misma frase con una coma desplazada cambia de sentido al leerla en voz alta. Suele costar el pudor de oírse y mantener un ritmo natural. Sirve a quien corrige, porque el oído detecta tropiezos que el ojo perdona, y prepara para la parte 35, Audiolibro y oralidad.
+Leer en voz alta obliga a decidir cómo suena el texto: dónde pausar, qué subir, qué bajar. La clase explica la prosodia (ritmo, entonación, énfasis) y cómo la puntuación la guía. Un ejemplo: la misma frase con una coma desplazada cambia de sentido al leerla en voz alta. Suele costar el pudor de oírse y mantener un ritmo natural. Sirve a quien corrige, porque el oído detecta tropiezos que el ojo perdona, y prepara para la parte 36, Audiolibro y oralidad.
 
 **Evidencia:** Grabación breve leyendo un texto y una nota con tres decisiones de pausa o énfasis. · [Abrir la clase →](../classes/01/06/README.md)
 
 ### 07. Anotar, subrayar y registrar lo leído
 
-Subrayar todo es no subrayar nada. La clase propone un sistema simple de marcas (idea central, duda, cita, desacuerdo) y distingue anotar en el margen de registrar fuera del libro. Un ejemplo: ante un capítulo de ensayo, subrayas solo la tesis y los argumentos y resumes el resto en tus palabras. Cuesta resistir el subrayado decorativo. Es la base de Bitácora de lectura y ficha de obra, y de la parte 33, Investigación y documentación.
+Subrayar todo es no subrayar nada. La clase propone un sistema simple de marcas (idea central, duda, cita, desacuerdo) y distingue anotar en el margen de registrar fuera del libro. Un ejemplo: ante un capítulo de ensayo, subrayas solo la tesis y los argumentos y resumes el resto en tus palabras. Cuesta resistir el subrayado decorativo. Es la base de Bitácora de lectura y ficha de obra, y de la parte 34, Investigación y documentación.
 
 **Evidencia:** Una página anotada con tu sistema de marcas y una leyenda que lo explique. · [Abrir la clase →](../classes/01/07/README.md)
 
@@ -133,13 +133,13 @@ Un cuento y un informe piden contratos de lectura distintos. En ficción aceptas
 
 ### 09. Lectura en pantalla, papel y audio
 
-El soporte influye en cómo lees. La clase compara pantalla, papel y audio en atención, retención, comodidad y accesibilidad. Un ejemplo: un artículo largo leído en el móvil entre notificaciones frente al mismo texto impreso. No hay un soporte ganador: depende del texto y del propósito, y de si tienes una discapacidad visual o de lectura. Lo que cuesta es probar sin prejuicios. Prepara el camino a la parte 26, Digital publishing, EPUB y accesibilidad, y a la parte 35, Audiolibro y oralidad.
+El soporte influye en cómo lees. La clase compara pantalla, papel y audio en atención, retención, comodidad y accesibilidad. Un ejemplo: un artículo largo leído en el móvil entre notificaciones frente al mismo texto impreso. No hay un soporte ganador: depende del texto y del propósito, y de si tienes una discapacidad visual o de lectura. Lo que cuesta es probar sin prejuicios. Prepara el camino a la parte 27, Digital publishing, EPUB y accesibilidad, y a la parte 36, Audiolibro y oralidad.
 
 **Evidencia:** Registro de una misma lectura en dos soportes con tu valoración de atención y comprensión. · [Abrir la clase →](../classes/01/09/README.md)
 
 ### 10. Lectura en lengua materna y en segunda lengua
 
-Leer en otro idioma exige más recursos: vocabulario, gramática y referencias culturales. La clase explica estrategias para no ahogarse: leer por gist primero, inferir palabras, usar diccionario con moderación y releer. Un ejemplo: un artículo en inglés sobre derechos de autor, leído en dos pasadas. Suele costar la paciencia y el miedo a no entenderlo todo. Es útil para la parte 31, Localización, traducción e internacionalización, y para consultar fuentes que no están en tu lengua.
+Leer en otro idioma exige más recursos: vocabulario, gramática y referencias culturales. La clase explica estrategias para no ahogarse: leer por gist primero, inferir palabras, usar diccionario con moderación y releer. Un ejemplo: un artículo en inglés sobre derechos de autor, leído en dos pasadas. Suele costar la paciencia y el miedo a no entenderlo todo. Es útil para la parte 32, Localización, traducción e internacionalización, y para consultar fuentes que no están en tu lengua.
 
 **Evidencia:** Resumen en español de un texto breve en otra lengua, con las palabras clave que te frenaron. · [Abrir la clase →](../classes/01/10/README.md)
 
@@ -151,7 +151,7 @@ Un hábito se construye con condiciones concretas, no con propósitos vagos. La 
 
 ### 12. Bitácora de lectura y ficha de obra
 
-¿Cómo recuerdas dentro de un año lo que leíste hoy? La clase presenta dos herramientas. La bitácora es el diario cronológico: fecha, título, impresión, ideas. La ficha de obra es el registro estable de una obra: autoría, edición, tema, estructura y citas útiles. Un ejemplo: la ficha de una novela con tres escenas clave y dos frases memorables con su página. Cuesta mantener el registro constante. Será material para la parte 5, Lectura crítica y comprensión, y la parte 43, Crítica y teoría literaria.
+¿Cómo recuerdas dentro de un año lo que leíste hoy? La clase presenta dos herramientas. La bitácora es el diario cronológico: fecha, título, impresión, ideas. La ficha de obra es el registro estable de una obra: autoría, edición, tema, estructura y citas útiles. Un ejemplo: la ficha de una novela con tres escenas clave y dos frases memorables con su página. Cuesta mantener el registro constante. Será material para la parte 5, Lectura crítica y comprensión, y la parte 44, Crítica y teoría literaria.
 
 **Evidencia:** Una bitácora de dos semanas y tres fichas de obra completas con la plantilla. · [Abrir la clase →](../classes/01/12/README.md)
 
@@ -317,7 +317,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**⛔ primer bloque · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [02 Fundamentos de escritura →](02-fundamentos-de-escritura.md)**
+**⛔ primer bloque · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [02 Fundamentos de escritura →](02-fundamentos-de-escritura.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

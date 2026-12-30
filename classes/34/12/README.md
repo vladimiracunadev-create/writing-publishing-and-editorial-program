@@ -1,436 +1,408 @@
 <div align="center">
 
-# 📗 Clase 34.12 — Fatiga y abandono de lectura
+# 📗 Clase 34.12 — Investigación para no ficción
 
-**Bloque 34 · Psicología del lector · clase 12 de 18**
+**Bloque 34 · Investigación y documentación · clase 12 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.11](../../34/11/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.13 →](../../34/13/README.md)**
+**[← Clase 34.11](../../34/11/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.13 →](../../34/13/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Atención, memoria y comprensión viste cómo una página sobrecargada agota. En Motivación y hábito lector, que la costumbre se rompe cuando cambian las señales. En Lectura social: reseñas y recomendaciones, que muchas opiniones mencionan el momento en que alguien dejó de leer. Ahora estudias ese momento.
+Vienes de Evaluación de fuentes, de Verificación de datos y cifras y, si trabajaste el bloque sobre artículos y ensayo, de la idea de que un texto de no ficción promete decir algo cierto de una manera legible. Aquí aprendes a sostener una idea entera, no un dato suelto.
 
-El caso conductor es ficticio. Tránsito Fuentes publicó con un autor una novela de travesía. Cinco lectores de prueba la recibieron. Tres se detuvieron en el capítulo tres, donde el narrador explica durante veinte páginas la historia del puerto antes de que el barco zarpe. Otro la terminó. Otro la dejó en el capítulo nueve. El autor dice que quien no aguanta el capítulo tres no es su lector. Tránsito quiere saber si tiene razón.
+El caso conductor es el de Héctor Luna, personaje inventado, que escribe un ensayo sobre la lectura en pantallas. Su tesis, antes de leer nada, es rotunda: «las pantallas destruyen la comprensión lectora». Tiene tres artículos que la apoyan y ninguno en contra, porque no los buscó. Un amigo le dice que ha leído lo contrario. Héctor siente la tentación de responder con un artículo más.
 
-Vas a producir `punto-de-abandono.md`: el diagnóstico de un posible punto de abandono en un libro y una propuesta de ajuste. Necesitas un libro o manuscrito del que puedas hablar y, si es posible, algún lector.
+Vas a producir `mapa-evidencia.md`: un mapa de evidencia de una tesis, con fuentes a favor, en contra y los límites reconocidos.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Describir causas frecuentes de abandono de lectura relacionadas con el libro, el lector y el contexto.
-2. Distinguir fatiga puntual, pérdida de interés y abandono definitivo.
-3. Aceptar el abandono como conducta normal y leerlo como información.
-4. Localizar puntos probables de abandono con varias fuentes.
-5. Proponer un ajuste que respete la intención de la obra y probarlo.
-6. Declarar los límites de lo que un abandono permite concluir.
+1. Formular una tesis que pueda resultar falsa y desglosarla en razones.
+2. Ordenar fuentes por peso según su pertinencia y solidez.
+3. Buscar y presentar evidencia contraria a tu tesis.
+4. Distinguir hecho, interpretación y opinión en tu texto y en el ajeno.
+5. Explicar qué mide un estudio y qué no puede decir.
+6. Ajustar la tesis a la evidencia y declarar límites.
+7. Construir un párrafo argumentativo que un lector pueda comprobar.
 
 ## Por qué importa
 
-Un libro abandonado no cumple lo que prometía a ese lector en ese momento. A veces no importa: se probó, no era para él y ya está. Otras veces revela un problema que también tendrán muchos: un comienzo sin conflicto, una sección que rompe el ritmo, una estructura que confunde. Para quien edita, el abandono es una de las señales más honestas, porque se expresa con hechos y no con cortesía.
+El lector de no ficción confía en que lo que lee sea cierto. No puede verificarlo todo. Si descubre que se le ocultó la mitad de la discusión, dejará de creer el resto, y con razón. Además, un argumento que solo muestra lo favorable es frágil: cualquier objeción conocida lo derriba.
 
-El problema auténtico es cultural además de editorial. Mucha gente vive dejar un libro como un fracaso, se obliga a terminarlo o no empieza otro. Y muchos editores atribuyen el abandono al lector. Ninguna de las dos actitudes ayuda.
+Trabajar con evidencia contraria no debilita un libro. Lo convierte en un libro que ya ha pensado las objeciones del lector.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Fatiga | Cansancio acumulado | Es pasajera y depende del momento |
-| Pérdida de interés | Deja de haber pregunta abierta | Apunta a ritmo y conflicto |
-| Dificultad | Exige más de lo disponible | Apunta a claridad y apoyo |
-| Expectativa | No es lo prometido | Apunta al paratexto |
-| Interrupción | Se rompe la continuidad | Apunta a reentrada |
-| Fuentes de dato | Lectores, plataformas, devoluciones | Ninguna basta sola |
+| Tesis | Afirmación que puede fallar | Orienta la búsqueda |
+| Razones | Partes que la sostienen | Localizan dónde flaquea |
+| Peso | Pertinencia y solidez | No todo cuenta igual |
+| Contraevidencia | Lo que va en contra | Evita autoengaño |
+| Límites | Lo que no se sabe | Honestidad y credibilidad |
 
 ## La idea, paso a paso
 
-### Abandonar es normal
+### La tesis
 
-Las personas dejan libros por muchas razones: porque no les gustan, porque no es el momento, porque necesitan otra cosa, porque encontraron lo que buscaban, porque se perdieron. Daniel Pennac puso entre los derechos del lector el de no terminar un libro. No es un fracaso moral. Terminar todo por obligación puede incluso alejar de la lectura.
+Una **tesis** es la afirmación que tu libro o capítulo intenta sostener. Para servirte, debe poder ser falsa. «La lectura es importante» no puede ser falsa de forma útil y no orienta nada. «En lectura de textos informativos largos, leer en papel produce en adultos una comprensión mayor que leer en pantalla» sí puede fallar y dice qué buscar.
 
-También hay quien deja un libro y vuelve años después y lo disfruta. El mismo texto, otro lector.
+Empieza con una tesis **provisional** y trátala como hipótesis. El objetivo no es defenderla, sino averiguar qué parte de ella resiste.
 
-**Consecuencia para editores.** El objetivo no es que nadie abandone nunca. Es que no abandonen por razones evitables y que quien lo haga pueda volver sin dificultad si quiere.
+### Las razones y sus supuestos
 
-### Fatiga, desinterés y abandono
+Desglosa la tesis en razones: ¿qué tendría que ser cierto para que se sostuviera? Para Héctor: que existan diferencias medibles; que no se expliquen por otras causas; que ocurran en textos y lectores como los que le interesan; que sean grandes o relevantes. Cada razón busca su evidencia. Y cada una esconde supuestos: que «comprensión» se mida de la misma manera, que las pantallas de un estudio se parezcan a las que usa el lector.
 
-No son lo mismo. La **fatiga** es cansancio: la atención cae aunque el libro guste. Se arregla descansando. El **desinterés** es que ya no quieres saber qué pasa o qué se concluye. El **abandono** es la decisión, explícita o por desgaste, de no seguir. Una pausa larga puede convertirse en abandono sin que nadie lo decida.
+### Qué mide un estudio
 
-![Secuencia desde una fricción inicial hasta una pausa que se alarga y termina en abandono, con posibilidad de retorno](../../../assets/diagramas/clases/34-12-1.svg)
+Antes de citar un estudio, averigua: ¿quiénes participaron y cuántos?, ¿qué leyeron y en qué dispositivo?, ¿cuánto tiempo?, ¿qué preguntas se les hicieron para medir la comprensión?, ¿hubo grupo de comparación asignado al azar?, ¿qué tamaño tuvo la diferencia? Un estudio con estudiantes que leen textos cortos en un laboratorio dice algo sobre eso, y no sobre un niño que lee una novela durante un verano.
 
-La figura muestra el paso de una fricción a sesiones más cortas, pausa, hilo perdido y decisión. Sostiene que muchos abandonos no ocurren en un instante y que hay margen para ayudar antes, por ejemplo facilitando la vuelta. Deja de valer para los abandonos inmediatos, como cerrar un libro en la primera página porque el tono no gusta.
+Fíjate en el **tamaño del efecto**, no solo en si hubo diferencia. Una diferencia puede ser real y tan pequeña que apenas importe para tu lector.
 
-### Causas en el libro
+### Revisiones y síntesis
 
-**Comienzo que no abre ninguna pregunta.** El lector no sabe qué está en juego ni por qué seguir. No significa que haga falta una explosión en la primera página.
+Un metaanálisis o una revisión sistemática reúne muchos estudios con un método explícito. Suele pesar más que un estudio aislado, siempre que su método sea bueno y los estudios sean comparables. Lee qué incluyó, qué excluyó y si detectó que los resultados dependían del tipo de texto o del tiempo. La clase Revisión sistemática y estado del arte trata cómo se hacen.
 
-**Ritmo sostenido sin variación.** Tanto la acción continua como la descripción continua cansan.
+### Ordenar por peso
 
-**Exposición antes de necesidad.** Se explica el pasado del mundo antes de que el lector quiera saberlo.
+No todas las fuentes pesan igual. Considera la **pertinencia** (¿responde a tu razón concreta?) y la **solidez** (método, tamaño, independencia, transparencia). Una revisión con método explícito sobre tu pregunta pesa más que una opinión de un experto, y una opinión de experto informa más que un comentario anónimo. Pero un estudio pequeño y muy pertinente puede importar más que una gran revisión que trata de otra cosa.
 
-**Confusión.** Demasiados personajes, saltos sin señal, nombres parecidos.
+![Cuatro cuadrantes que cruzan dirección de la evidencia y su solidez para ordenar el mapa de una tesis](../../../assets/diagramas/clases/34-12-3.svg)
 
-**Dificultad sin recompensa.** Un estilo exigente que no da nada a cambio del esfuerzo.
+La matriz cruza dirección y solidez. Sostiene que la contraevidencia sólida cambia la tesis, no se despacha en una frase. Deja de valer si se asignan las casillas según gustos: define antes de buscar qué considerarás sólido.
 
-**Repetición.** En no ficción, capítulos que vuelven a decir lo mismo con otras palabras.
+### Buscar lo contrario
 
-**Promesa incumplida.** La cubierta o la sinopsis anunciaban otra cosa.
+Para no oír solo lo favorable, busca expresamente lo contrario: «sin diferencias», «ventaja de la pantalla», «condiciones en que». Mira las referencias de los estudios que te apoyan: a veces mencionan resultados contrarios. Pregunta a alguien que sostenga la otra postura cuáles considera sus mejores argumentos, y trátalos en su versión más fuerte, no en la más fácil de refutar.
 
-**Errores y mala composición.** Erratas, saltos en el archivo digital, tipografía ilegible.
+### Qué hacer con las posturas enfrentadas
 
-### Causas en el lector y en el contexto
+Cuando hay desacuerdo real, averigua por qué. Pueden medir cosas distintas, usar poblaciones distintas o partir de supuestos diferentes. Explicarlo al lector es más útil que declarar un ganador. «En textos informativos largos con tiempo limitado, varias revisiones encuentran ventaja del papel; en narrativa o con tiempo libre, las diferencias se reducen o desaparecen» sería un ejemplo de redacción condicionada, que solo puedes escribir si tus fuentes lo dicen así.
 
-El momento vital, el cansancio, la salud, la falta de tiempo, las interrupciones, otras lecturas que compiten, el soporte y las pantallas. Muchas no tienen que ver con la calidad. La clase Lectura digital: atención y pantallas se ocupa de la distracción.
+No inventes un equilibrio falso. Si la evidencia es claramente desigual, preséntalo así. Dar el mismo espacio a una posición sin apoyo que a una respaldada engaña.
 
-![Cuatro cuadrantes que cruzan causa en el libro o en el contexto del lector con posibilidad de que la edición la modifique](../../../assets/diagramas/clases/34-12-2.svg)
+### Hecho, interpretación y opinión
 
-La matriz cruza el origen con la capacidad de actuar. Sostiene que solo una parte de las causas se corrige con edición y otra con formatos; el resto se respeta. Deja de valer cuando hay varias causas a la vez, que es lo habitual: un capítulo lento puede ser tolerable con descanso y letal tras una jornada larga.
+Un **hecho** puede comprobarse: en tal estudio, el grupo de papel respondió correctamente más preguntas. Una **interpretación** explica: quizá porque en papel se recuerda mejor la posición de la información. Una **opinión** valora: conviene que las escuelas mantengan libros en papel. Las tres tienen lugar en un ensayo si el lector sabe cuál es cuál.
 
-### La curiosidad como motor
+![Comparación entre tres tipos de enunciado según cómo se comprueba cada uno en un texto de no ficción](../../../assets/diagramas/clases/34-12-2.svg)
 
-Los lectores siguen porque quieren saber algo: qué pasará, cómo pudo ocurrir, si el argumento se sostiene. George Loewenstein propuso que la curiosidad surge cuando percibimos un hueco entre lo que sabemos y lo que queremos saber. Es un modelo que ayuda a diagnosticar: en el punto de abandono, ¿había alguna pregunta abierta que importara? ¿Se había cerrado la anterior sin abrir otra?
+La figura separa los tres tipos por la forma de comprobarlos. Sostiene que las frases deben señalarlo con sus verbos. Deja de valer en la práctica cuando un enunciado mezcla dos cosas; sepáralo en dos frases.
 
-**Ejemplo.** Un capítulo termina resolviendo el único misterio y el siguiente empieza con un repaso de la geografía. El lector ya no tiene nada pendiente.
+### Causalidad y generalización
 
-**Contraejemplo.** Terminar cada capítulo en suspenso puede agotar o parecer truco; la curiosidad también se sostiene con ideas y personajes.
+No afirmes causa donde hay asociación ni generalices de un grupo a todos. Escribe la población y la condición. «Los universitarios de ciertos estudios» no es «los lectores». Si tu fuente habla de niños pequeños, no la uses para adultos.
 
-### Las expectativas y el coste hundido
+### Ajustar la tesis
 
-Hay quienes siguen un libro que no disfrutan porque ya han leído mucho o pagaron por él. Se llama a veces falacia del coste hundido cuando lo ya invertido pesa en la decisión más que lo que queda. No es raro, y no convierte ese final en éxito: terminar no es igual a disfrutar.
+Al final del mapa, decide: mantener, matizar, acotar o cambiar. Una tesis acotada («en lectura de textos informativos con tiempo limitado») es más modesta y mucho más defendible. Registrar el cambio, con fecha y razón, evita que te engañes creyendo que siempre pensaste así.
 
-### Cómo localizar puntos de abandono
+### La estructura de un capítulo argumentativo
 
-**Lectores de prueba.** Pide que anoten dónde pararon cada vez y dónde sintieron que no querían seguir, con una palabra. Mejor si lo anotan en el momento que de memoria.
+Presenta la pregunta, da tu respuesta, muestra las razones con su evidencia, plantea la mejor objeción, contéstala o concédela y termina con los límites. No entierres la objeción al final: si es importante, afróntala donde el lector la está pensando.
 
-**Preguntas después.** «¿Hasta dónde llegaste y qué pasaba en tu vida y en el libro ahí?» Separa las dos cosas.
+![Secuencia de seis pasos desde la tesis provisional hasta el texto con sus límites declarados](../../../assets/diagramas/clases/34-12-1.svg)
 
-**Datos de plataformas.** Algunas plataformas de lectura digital o de publicación por entregas ofrecen a autores información sobre lecturas por capítulo o páginas leídas; qué miden y cómo varía según el servicio y cambia con el tiempo. No asumas que un número de páginas leídas equivale a lectores. Y respeta la privacidad: usa datos agregados.
+El flujo resume el proceso. Sostiene que el texto viene después del ajuste, no antes. Deja de valer si se lee como lineal: al escribir aparecen huecos que devuelven a la búsqueda.
 
-**Reseñas.** «Lo dejé en la mitad» con razón concreta.
+### El ejemplo y la anécdota
 
-**Tu propia lectura.** Relee como si no conocieras el final, idealmente tras un descanso. Es la fuente más débil, porque sabes adónde va.
+Las historias atraen y ayudan a entender. No prueban. Úsalas para ilustrar una razón que ya tiene evidencia, y dilo así. Un caso llamativo que contradice la tendencia tampoco la desmiente, pero puede señalar un límite.
 
-Ninguna basta. Cuando varias señalan el mismo tramo, hay algo que mirar.
+### El punto de partida: qué creías antes
 
-### Sobre cifras de abandono
+Antes de buscar, escribe lo que crees y por qué. Héctor anota que su convicción nace de su propia experiencia, leer en el teléfono y distraerse, y de dos artículos de opinión. No es un reproche: es el origen de la idea. Saberlo ayuda después, porque permite preguntar si los estudios que encuentra miden lo que a él le pasa. La distracción por notificaciones no es lo mismo que la diferencia de comprensión entre soportes; quizá su experiencia habla de lo primero y su tesis de lo segundo.
 
-Circulan listas de «los libros que más se abandonan» o porcentajes de lectores que no terminan. Algunas proceden de datos parciales de un servicio concreto. Antes de repetirlas, pregunta de dónde salen, quién está en la muestra y qué contó como abandono.
+Este inventario también limita el autoengaño. Cuando al final la tesis cambie, podrás comparar lo que creías y lo que la evidencia permite, y contar al lector el recorrido, que suele ser más interesante que la conclusión.
 
-### Analizar el tramo
+### Definir las palabras que cargan el argumento
 
-Con el punto localizado, lee desde unas páginas antes. Pregunta: ¿qué pregunta está abierta?, ¿qué cambió respecto de lo anterior?, ¿cuántas cosas nuevas entran?, ¿cuánto hace que no ocurre algo que importe?, ¿hay algo que el lector necesita y no tiene?, ¿la voz o el ritmo cambian sin aviso?
+Muchas discusiones son desacuerdos sobre palabras sin que nadie lo note. «Comprensión», «lectura», «pantalla», «destruir»: cada una puede significar cosas distintas. ¿Comprender es recordar datos, hacer inferencias, seguir un argumento? ¿Una pantalla es un teléfono pequeño, un lector de tinta electrónica o un monitor grande? Define cada término en tu texto y comprueba que las fuentes usan el mismo sentido. Si un estudio mide memoria de datos y tu tesis habla de interpretación, el estudio apoya menos de lo que parece.
 
-A veces el problema no está donde se detuvo sino antes: se sostuvo por inercia y el desgaste apareció más tarde.
+Escribe una tabla de definiciones al principio del mapa. Cuando cambies una definición, revisa las casillas de la matriz, porque lo que pesaba puede dejar de pesar.
 
-### Ajustar sin destruir
+### Las fuentes de autoridad y la tentación de citarlas
 
-![Ciclo de localizar el punto, formular una hipótesis, cambiar una cosa y probarla con lectores nuevos](../../../assets/diagramas/clases/34-12-3.svg)
+Una frase de una persona prestigiosa decora un párrafo y no prueba nada. Cítala si aporta una formulación o una idea que vas a discutir, y no como sustituto de la evidencia. Pregúntate siempre qué investigó esa persona y si su afirmación se refiere a lo mismo que tu tesis. Una autoridad en literatura que opina sobre cómo aprenden los niños está opinando fuera de su campo.
 
-El ciclo muestra localizar, formular, cambiar una cosa y probar con lectores nuevos. Sostiene que un ajuste es una hipótesis. Deja de valer si se aplica en bucle hasta que nadie abandone: eso puede volver el libro anodino.
+Del mismo modo, el número de personas que sostienen algo no prueba que sea cierto, aunque el consenso de especialistas informados sobre su propio campo tiene peso. Cuando hables de consenso, di quiénes y dónde consta.
 
-Ajustes posibles: mover la exposición a escenas posteriores, acortar, introducir una pregunta antes, dividir el capítulo, añadir un recordatorio, aclarar referentes, cambiar la sinopsis para que atraiga a quien disfrutará ese ritmo. La última opción es legítima: a veces el libro está bien y lo que falla es la promesa.
+### Una tabla de fuentes para el capítulo
 
-### Facilitar la vuelta
+Además del mapa por razones, lleva una tabla por fuente: código, tipo, población, medida, dirección del resultado, solidez, pertinencia y una frase con lo que aporta. La tabla permite ver de un vistazo si toda la evidencia favorable viene del mismo grupo de autores o de la misma clase de diseño. Si es así, tu base es más estrecha de lo que parece. La clase Gestión de notas y bibliografía te dio los códigos; aquí sirven para unir cada casilla del mapa con su fuente.
 
-Para lectores interrumpidos: capítulos con final reconocible, inicios que sitúen, repartos, índices informativos, marcadores que guardan el punto en digital, resúmenes breves en obras por entregas. Para no ficción, permitir leer capítulos sueltos.
+### Representar el desacuerdo con justicia
 
-### Mediar el abandono
+Un buen resumen de la postura contraria debería ser aceptado por quien la defiende. Escribe su argumento, sus mejores datos y lo que reconoce como límite. Luego responde. Si no puedes contestar, dilo: la honestidad de «esto no lo he resuelto» es más valiosa que una respuesta débil. Evita los muñecos de paja: atribuir a otros una versión exagerada para derribarla se nota y destruye confianza.
 
-Quien recomienda puede decir: «Si a las cincuenta páginas no te atrapa, déjalo sin culpa y me cuentas». Esa frase reduce la presión y recoge información. En una biblioteca o un club, hablar de los libros abandonados suele ser tan rico como hablar de los terminados.
+También evita adjetivos que juzgan antes de razonar. «El absurdo estudio de tal» convence a quien ya estaba convencido y aleja a los demás. Describe el método y deja que el lector juzgue la limitación.
 
-### El comienzo como promesa
+### Explicar la incertidumbre
 
-El primer tramo de un libro hace un trabajo particular: convence de que merece la pena seguir y enseña a leer lo que viene. Si la voz es irónica, conviene que se note pronto. Si la obra alterna dos épocas, la alternancia se aprende mejor cuando las primeras veces está bien señalada.
+La incertidumbre tiene grados y conviene decir cuál. Puede no haber estudios, haberlos pequeños, haberlos contradictorios o haberlos sobre otra población. Cada situación pide una frase distinta: «no se ha estudiado», «los estudios son escasos», «los resultados no coinciden», «lo estudiado es otra cosa». Decir solo «no está claro» oculta la razón, que al lector le importa.
 
-No hay una forma obligatoria de empezar. Algunas obras abren con una escena, otras con una reflexión, otras con una descripción. Lo que el lector necesita es un motivo para confiar: una pregunta, una voz, una idea, una promesa de placer. Cuando falta todo, confía solo en la reputación del autor o en la recomendación recibida, y esa paciencia se acaba.
+### Ordenar el texto según la fuerza del apoyo
 
-**Contraejemplo.** Reescribir cualquier comienzo para que arranque con una persecución produce un libro que promete lo que no es. Quienes llegan por ese comienzo abandonarán más tarde, cuando el ritmo real aparezca.
+Empieza cada capítulo con lo mejor establecido y deja lo conjetural para después, señalado. El lector tiende a recordar lo primero y lo último; no coloques allí tus afirmaciones más frágiles. Cuando hagas una especulación, márcala: «a modo de hipótesis». Un autor puede especular; lo que no puede es presentar la especulación como conclusión.
 
-### El medio del libro
+### Las fuentes primarias dentro de la no ficción
 
-Muchos abandonos ocurren en la mitad, cuando la novedad del comienzo se ha gastado y el final aún queda lejos. En ficción suele ayudar que el conflicto cambie de forma: un descubrimiento que complica, una alianza que se rompe, un coste que sube. En no ficción, que cada capítulo responda a una pregunta nueva y muestre cómo se relaciona con la tesis.
+Si tu tema es histórico o social, los documentos, testimonios y datos propios son parte de la evidencia. Aplica las clases sobre tipos de fuente, evaluación y archivos: distingue qué registran y qué sostienen. Un testimonio ilustra una experiencia y no una frecuencia; un registro puede contar un fenómeno y no explicar por qué.
 
-Para detectarlo, haz un mapa de una línea por capítulo con dos columnas: qué cambia y qué queda pendiente. Las filas donde no cambia nada son candidatas a fundirse, acortarse o moverse. No todas: un capítulo de reposo puede ser necesario tras varios intensos.
+### El lector como verificador
 
-### No ficción: otra clase de abandono
+Escribe de manera que un lector curioso pueda comprobar lo importante. Referencias visibles, con las páginas, o una nota final por capítulo que diga de dónde sale cada afirmación clave. La prueba práctica: elige tres frases fuertes y comprueba que desde ellas se llega a la fuente en pocos pasos. Si la referencia no lleva a lo que dice la frase, corrígela.
 
-En libros de ideas o de consejos, el lector puede sentir que ya entendió la tesis en los dos primeros capítulos y que el resto la repite con más ejemplos. Deja el libro satisfecho o frustrado, según lo que buscaba. Si la editorial quiere que continúe, cada parte tiene que aportar algo: un caso que ponga a prueba la idea, un límite, una aplicación distinta.
+### Cuando tu evidencia cambia tu libro
 
-A veces la respuesta honesta es hacer el libro más corto. Alargar para alcanzar un número de páginas es una causa de abandono que se puede evitar desde el encargo.
+A veces el ajuste es tan grande que el título y la promesa ya no sirven. «Cómo las pantallas destruyen la lectura» no se sostiene si lo que hallaste es un efecto moderado y condicionado. Avisa a tu editorial pronto y propón otra promesa, quizá una más honesta y también más atractiva: en qué condiciones se lee mejor en cada soporte. Un título que el libro no puede cumplir genera decepción y críticas.
 
-### Cuándo el abandono es una buena noticia
+### Actualidad y fecha de corte
 
-Un lector que deja un libro porque comprendió que no era para él ha decidido bien. Si la cubierta, la sinopsis y la muestra le permitieron decidirlo antes de comprar, mejor. Por eso reducir el abandono no siempre significa cambiar el texto: a veces significa informar mejor para que lleguen quienes van a disfrutarlo.
+La investigación avanza. Escribe la fecha de tu última búsqueda y, en temas que cambian rápido, dilo en el texto o en una nota. Antes de entregar, repite las consultas principales y comprueba que nada nuevo cambia tus casillas. Si aparece algo que lo hace, mejor saberlo ahora.
 
-También hay abandonos pedagógicos: un estudiante deja un capítulo porque ya lo sabe. Ofrecer una forma de saltar, con un resumen o un diagnóstico al comienzo, respeta su tiempo.
+### El peso de la experiencia propia
 
-### Cómo preguntar por un abandono sin incomodar
+Tu experiencia puede abrir el capítulo y orientar las preguntas. Preséntala como tal: «Yo me distraigo cuando leo en el teléfono». Después separa: «los estudios no miden eso, sino la comprensión en condiciones controladas». La transición muestra al lector que no confundes lo que te pasa con lo que pasa en general, y ese gesto da credibilidad a todo lo que sigue.
 
-La pregunta «¿por qué no lo terminaste?» suena a reproche. Funciona mejor: «¿Hasta dónde llegaste y qué recuerdas de ahí?», seguida de «¿Qué estaba pasando contigo esos días?» y «¿Hay algo que te haría volver?». La última no presupone que deba volver.
+### Cómo leer un resumen y un método
 
-Acepta respuestas como «no sé». No las rellenes con tu hipótesis. Anota las palabras exactas, porque «se me hizo largo» y «me perdí» apuntan a tramos de diagnóstico distintos aunque suenen parecido.
+El resumen de un estudio es una puerta, no el estudio. Puede destacar lo favorable y dejar los límites para el final. Para decidir si sostiene tu razón, lee al menos tres partes: el método, para saber qué se hizo; los resultados, para ver la magnitud y no solo la conclusión; y la discusión de limitaciones, donde los propios autores suelen decir hasta dónde llega. Si no puedes acceder al texto completo, anótalo como «solo resumen» y no afirmes detalles de método que no viste.
 
-### Relatos, series y entregas
+Ojo con la diferencia entre lo que el estudio midió y lo que el artículo de divulgación le atribuye. Muchos libros repiten la versión de la prensa. Cuando vayas al original, puede que encuentres que la diferencia observada era pequeña, que solo apareció en un subgrupo o que la tarea no era la que te interesa.
 
-En colecciones de relatos, el lector puede dejar el libro entre un cuento y otro sin sensación de pérdida. El orden importa: el primero abre la puerta y uno muy distinto en segundo lugar puede desconcertar. Probar dos órdenes con lectores es barato.
+### Quién financia y quién firma
 
-En series, el abandono puede ocurrir entre volúmenes. Quien terminó el primero y no empieza el segundo quizá quedó satisfecho, quizá tuvo que esperar demasiado o quizá no recuerda lo suficiente para volver. Un resumen breve al inicio del nuevo tomo, separado y fácil de saltar, resuelve el último caso.
+El origen del dinero no invalida un resultado, pero es una pieza de información que el lector merece cuando hay un interés claro, por ejemplo un estudio sobre dispositivos pagado por quien los fabrica. Revisa la declaración de financiación y conflictos de interés si la hay. Si no la hay, no supongas ni el interés ni su ausencia. La clase Evaluación de fuentes ofrece las preguntas y aquí conviene aplicarlas a cada fuente central.
 
-En publicación por entregas, cada capítulo compite con los demás intereses del día en que aparece. La regularidad ayuda a crear una señal, como viste al estudiar los hábitos, y las pausas largas sin aviso rompen la costumbre. Los comentarios ofrecen pistas inmediatas, con la advertencia de que comentan los más activos y no quienes se fueron en silencio.
+### Cuando los datos son tuyos
 
-En audiolibros, la voz del narrador puede ser causa de abandono por sí sola: ritmo, pronunciación, cómo distingue personajes. Conviene ofrecer una muestra suficiente antes de comprar y revisar el audio con oyentes antes de publicar.
+Puede que quieras hacer tu propio pequeño estudio o sondeo. Es legítimo como ilustración y para formular preguntas, y muy delicado como prueba. Pide consentimiento a las personas, no prometas resultados, no recojas datos que no necesites y explica al lector cómo lo hiciste y qué no permite concluir. Si hay menores o datos de salud, las exigencias éticas y legales crecen; consulta antes de empezar. Un sondeo entre conocidos no dice nada sobre «los lectores».
 
-### Libros de estudio y de oficio
+### La comparación adecuada
 
-Quien estudia deja un libro cuando no ve progreso, cuando un capítulo presupone algo que no tiene o cuando los ejercicios no se pueden comprobar. Aquí las causas suelen ser visibles y corregibles.
+Todo efecto se entiende frente a algo. ¿Papel frente a qué pantalla? ¿Lectura en silencio frente a escucha? Si tu libro compara, define la alternativa y comprueba que los estudios comparan exactamente eso. Una fuente que contrasta una tableta con notificaciones activas y un libro impreso no mide solo el soporte. Di qué varía y qué permanece.
 
-Un mapa de requisitos al inicio de cada capítulo, con dónde repasar, ayuda a quien tiene un hueco. Las soluciones de al menos parte de los ejercicios permiten saber si se avanza. Los capítulos con una tarea alcanzable en una sesión dan sensación de logro. Ninguna medida garantiza que se termine, y en muchos cursos terminar el libro entero no es el objetivo.
+### Las preguntas que un editor hará
 
-### Separar la causa de la racionalización
+Prepárate para estas: ¿quién discrepa y con qué argumentos? ¿Cuál es la fuente más fuerte contra tu tesis? ¿Qué parte del libro dependería de un estudio que no se ha replicado? ¿Qué pasa si la tesis es falsa? Contestarlas por escrito en el mapa antes de que las pregunte nadie mejora el capítulo y reduce las sorpresas de la revisión editorial.
 
-Cuando alguien explica por qué dejó un libro, construye una razón después. Puede decir «era muy largo» cuando lo dejó porque empezó un trabajo nuevo. No es mentira; es la explicación que tiene a mano. Por eso conviene combinar lo que dice con datos del contexto y con lo que otras personas señalan en el mismo tramo.
+### Mostrar el método sin abrumar
 
-Una técnica útil es pedir que describa el último momento de lectura: dónde estaba, qué leyó, qué hizo después. El relato de un momento concreto contiene más información que un juicio general.
+El lector no necesita todos los detalles en el cuerpo del texto. Puedes dar una frase sobre cómo seleccionaste las fuentes en la introducción y reservar lo demás para una nota final: dónde buscaste, qué quedó fuera y hasta qué fecha. Con ese párrafo, alguien que quiera discutirte sabe de qué material partes. Esa transparencia suele ser mejor defensa que cualquier adjetivo de seguridad.
 
-### El autor ante el abandono
+### El título y la solapa también argumentan
 
-Para quien escribió el libro, saber que varias personas lo dejaron en el mismo sitio duele. Presentarlo como dato sobre un tramo, con las palabras de los lectores sin nombres, ayuda más que un veredicto. Ofrece opciones con sus costes y deja que el autor decida las que afectan la intención. Si decide no cambiar, deja anotado el motivo: es una decisión editorial legítima y, dentro de un tiempo, se podrá contrastar con la recepción real.
+El argumento no acaba en el cuerpo del libro. El título, el subtítulo, la contracubierta y las entrevistas promocionales afirman cosas, a veces con más fuerza que cualquier capítulo. Si el texto dice «en textos informativos leídos con prisa hay una ventaja moderada» y la solapa dice «la ciencia demuestra que las pantallas nos vuelven torpes», el lector recordará la solapa y juzgará el libro por ella. Pide ver los textos de promoción antes de que se cierren y compáralos con tu tesis ajustada. Propón alternativas concretas en lugar de vetar adjetivos: una formulación atractiva y verdadera suele encontrarse si se busca.
 
-Recuerda también que el autor suele haber leído el tramo decenas de veces y ya no puede sentirlo como nuevo. Por eso la observación de fuera no es una intromisión en su oficio: es información que él no puede producir.
+Lo mismo ocurre con las preguntas de los periodistas, que piden una frase corta. Prepara una que puedas decir sin salvedades falsas, por ejemplo una que nombre la condición principal. Es parte de la documentación y conviene dejarla escrita en el mapa.
 
-### Preguntas frecuentes
+### Cuando alguien ya contó tu tesis
 
-**¿Hay un punto del libro en el que si se llega se termina?** No hay una regla. Depende del libro y del lector.
+Al buscar lo publicado puedes descubrir que otra persona sostuvo lo mismo antes. No es un desastre. Cítala, di en qué coincides y qué aportas: datos más recientes, otra población, otra lengua, una síntesis legible. Presentar como novedad algo ya dicho es un error que un lector informado nota y que además priva al otro de su mérito. La clase Citas, paráfrasis y plagio y la revisión del estado del arte sirven para ambas cosas.
 
-**¿Los libros cortos se abandonan menos?** Exigen menos inversión para llegar al final, pero un libro corto que no interesa también se deja.
+### Gestionar el desacuerdo con uno mismo
 
-**¿Se puede saber si un abandono es temporal?** Solo con el tiempo o preguntando. No lo cuentes como definitivo por defecto.
+Habrá momentos en que la evidencia te incomode. Es normal: has invertido tiempo en una idea y aparece algo que la debilita. Antes de reaccionar, escribe el dato en la casilla de contraevidencia tal como es y deja pasar un día. Luego pregunta: si fuera un autor de la postura contraria quien hubiera presentado este estudio, ¿lo habría considerado igual de sólido? Aplicar el mismo criterio a lo propio y a lo ajeno es la regla más útil del método. Si descubres que tu vara de medir cambia según la conclusión, ya sabes dónde está el problema.
 
-### Dónde mirar antes de tocar el texto
+### Del mapa al índice
 
-Antes de reescribir, repasa una lista corta de causas que no requieren cambiar ni una frase. ¿La edición se lee con comodidad? ¿El archivo digital se ajusta a la pantalla y conserva los saltos de capítulo? ¿El índice permite volver? ¿Los lectores recibieron el libro en un momento de poco tiempo, como un cierre de trimestre? ¿La sinopsis les hizo esperar otra cosa?
+El mapa puede ordenar el libro. Las razones bien apoyadas se convierten en capítulos; las objeciones fuertes, en apartados que las afrontan; los huecos, en un apartado final sobre lo que falta. Antes de fijar el índice, comprueba que ningún capítulo descansa sobre una sola fuente y que ninguna conclusión importante aparece solo en la introducción sin respaldo posterior. Si un capítulo se queda sin evidencia al construir el mapa, es preferible fusionarlo o reducirlo que rellenarlo con opiniones presentadas como hallazgos.
 
-Si alguna respuesta señala un problema, resuélvelo primero y vuelve a probar. Reescribir un capítulo para compensar un archivo mal hecho es gastar el esfuerzo en el sitio equivocado.
+### Los números dentro del argumento
 
-Después mira la estructura en grande antes que la frase. Un tramo lento rara vez se arregla recortando adjetivos; suele pedir mover información, unir dos capítulos o adelantar una decisión. La corrección de estilo llega al final, cuando ya sabes que el pasaje se queda.
+Cuando cites resultados, da la cantidad junto a su población y comparación. «Una diferencia de tantos puntos en una prueba de veinte preguntas» dice más que «una diferencia significativa», palabra que en estadística tiene un sentido técnico que la mayoría de lectores no conoce y que suena a «grande». Si usas la palabra en sentido técnico, explícala; si no, escribe «apreciable» o da la cifra. La clase Verificación de datos y cifras te ayuda a no exagerar.
 
-### Cómo comparar dos versiones con pocos lectores
+### Distinguir evidencia de ilustración en la maqueta
 
-Con cuatro o seis personas por versión no puedes calcular diferencias fiables, pero sí observar. Entrega a cada una solo una versión, sin decir cuál es la nueva. Pide la hoja de paradas y, al final, dos preguntas de comprensión y una sobre ganas de seguir. Busca cambios grandes y explicables: nadie se detiene donde antes se detenían casi todos, o aparece una confusión que no existía.
+En un libro, la forma también comunica peso. Un recuadro destacado, un gráfico grande o una cita a toda página atraen la mirada y parecen decir «esto es lo importante». Si colocas una anécdota en un recuadro y la revisión en una nota al pie, el lector entenderá lo contrario de lo que sabes. Pide que los elementos gráficos respeten la jerarquía de la evidencia: los resultados sólidos visibles, las ilustraciones marcadas como ejemplos.
 
-Si las diferencias son pequeñas, escribe que no permiten decidir. Entonces decide el autor con la editora por criterio, sabiendo que es criterio y no resultado. Anota también si la versión nueva perdió algo que los lectores anteriores valoraban, como la voz o el humor, porque un ajuste que retiene a unos puede desalentar a otros.
+Para los gráficos, evita ejes recortados que exageren diferencias pequeñas, incluye la población y la fuente en el pie y no mezcles en la misma barra estudios que midieron cosas distintas. Un gráfico así puede parecer una prueba contundente y ser solo una suma sin sentido.
 
-### La pausa también se diseña
+### Cómo concluir sin prometer de más
 
-Puesto que casi todo el mundo interrumpe, pregúntate qué pasa al volver. Abre tu libro por tres puntos al azar y cronometra cuánto tardas en saber dónde estás, quién habla y qué está pendiente. En una novela, los indicios pueden ser una voz reconocible y un objeto ligado al conflicto. En un ensayo, un subtítulo que nombre la pregunta. En un manual, el número y el nombre del procedimiento en la cabecera. Son detalles de composición y de redacción que cuestan poco.
+El final de un capítulo argumentativo invita a la contundencia. Resístela cuando la evidencia no la sostiene. Una buena conclusión dice qué se puede afirmar, en qué condiciones, qué queda abierto y qué podría hacer el lector con esa información. «Si tienes que estudiar un texto difícil con poco tiempo, merece la pena probar en papel y comparar» es una recomendación prudente, útil y compatible con lo que sabes. No promete un resultado y respeta que las personas son distintas.
 
-### El abandono en la mediación y en la escuela
+Puedes añadir qué estudio te gustaría ver hecho. Es una forma honesta de cerrar: muestra que la conversación sigue y que tu libro es un punto de ella, no el último.
 
-En un aula o un club, el abandono suele esconderse: se finge haber leído, se comenta de oídas, se busca un resumen. Cuando quien media penaliza reconocerlo, pierde la única información que le permitiría ajustar. Cambiar la pregunta de «¿lo terminaste?» a «¿hasta dónde llegaste y qué te pareció eso?» permite participar a quien se quedó en la mitad.
+### Cuando el libro trata de personas concretas
 
-Puede acordarse también una alternativa: leer una parte seleccionada, cambiar a otra obra o escuchar el resto en audio. No toda obra admite fragmentarse sin daño, y esa es una discusión que merece la pena tener con el grupo en lugar de decidirla en silencio.
+Si tu argumento se apoya en lo que hicieron o dijeron personas reales, cada caso es una pieza de evidencia y también alguien. Comprueba los hechos con al menos un documento o testimonio identificable, distingue lo que la persona afirmó de lo que tú concluyes de ello y, cuando el juicio sea desfavorable, ofrécele la posibilidad de responder antes de publicar. Anota esa respuesta, o el silencio, en tu mapa. Un ejemplo aislado y desfavorable no debe presentarse como representativo de un grupo, porque el lector tomará el caso por la regla.
 
-Cuando varios abandonan la misma lectura asignada, la observación útil no es que el grupo falle, sino que algo en la combinación de texto, momento y apoyo no funcionó. La causa puede estar en el vocabulario, en la extensión para el plazo dado o en la falta de una razón compartida para leerla.
+También conviene preguntarse si el caso es necesario. Si la razón ya está sostenida por una revisión, un nombre propio añade color y riesgo. A veces un caso anónimo o compuesto, claramente declarado como tal, ilustra mejor y no perjudica a nadie, aunque nunca puede presentarse como un testimonio real.
 
-### Lo que el abandono no te dice
+### Releer tu capítulo como un adversario
 
-No te dice si el libro es bueno. Obras que muchos dejan son apreciadas por quienes las completan, y libros que casi nadie abandona pueden olvidarse al día siguiente. No te dice cómo reaccionarán lectores muy distintos de los que probaron. Y no te dice por sí solo qué cambiar: señala dónde mirar, y el resto es oficio.
+Antes de cerrar, lee el texto con la actitud de quien quiere encontrarle un fallo. Subraya cada frase que afirme algo y pregunta en voz alta de dónde sale. Las que no puedas contestar en un minuto son las que revisarás primero. Busca también las palabras absolutas, como «siempre», «nadie» o «todos», y sustitúyelas por lo que de verdad sabes, casi siempre una condición o una población. Es una revisión corta que evita la mayoría de las objeciones más previsibles.
 
-Si conservas estas tres negaciones a la vista mientras redactas el informe, evitarás la mayor parte de las conclusiones exageradas que rodean este tema, incluidas las tuyas.
+### Actualizar el mapa con el tiempo
 
-### Decidir qué no medir
+El mapa no se cierra al entregar. Si el libro se reedita o se traduce, vuelve a repetir las búsquedas principales con las mismas cadenas y la misma vara de medir, y marca qué casillas cambiaron. Una nota que diga que la conclusión se revisó en una fecha concreta informa al lector y protege tu credibilidad. Si algo nuevo derriba una razón central, corrige el capítulo sin disimular el cambio: explicar por qué se piensa ahora de otro modo es parte de la honestidad que la no ficción promete.
 
-La facilidad de recoger datos tienta a vigilar cada parada: cuántos segundos en cada página, a qué hora, desde dónde. Para mejorar un libro casi nunca hace falta tanto, y recogerlo afecta a la intimidad de quien lee. La lectura es, para muchas personas, un espacio privado.
+Guarda también las búsquedas que no dieron nada. Dentro de un año te ahorrarán repetirlas, y si alguien te reprocha haber omitido un trabajo, podrás mostrar dónde y cómo lo buscaste.
 
-Define antes qué pregunta quieres responder y recoge lo mínimo que la contesta. Para saber dónde se detienen tus lectores de prueba basta su propia anotación voluntaria. Si usas datos de una plataforma, quédate con cifras agregadas, lee qué autoriza el usuario y no intentes identificar a nadie. Las normas sobre protección de datos varían según el país y deben revisarse con quien corresponda.
+### Una última comprobación de la promesa
 
-Declara además a tus lectores de prueba qué harás con sus hojas y cuándo las destruirás. Una persona que sabe que su pausa no se va a juzgar ni a archivar indefinidamente contesta con más franqueza, y esa franqueza vale más que cualquier cronómetro.
+Antes de dar el capítulo por terminado, escribe en una sola frase qué promete al lector y compárala con tu mapa. Si la frase promete certeza y el mapa muestra indicios, cambia la frase. Si promete una recomendación y no evaluaste riesgos ni alternativas, cambia la recomendación o complétala. Este pequeño ejercicio, hecho con honestidad, detecta a tiempo la mayoría de los excesos que después provocan críticas justificadas. También ayuda a redactar la introducción, porque obliga a decidir qué clase de libro estás escribiendo: uno que informa, uno que argumenta o uno que aconseja, y a no confundirlos entre sí.
 
-### Una revisión antes de publicar
+### Pedir una lectura contraria
 
-Antes de cerrar la edición, haz una última pasada con la mirada de quien está a punto de dejarlo. Elige los tres tramos que más te preocupaban y comprueba si los cambios siguen ahí después de correcciones y maquetación. A veces una línea en blanco que marcaba un salto de tiempo desaparece al componer, y la confusión que habías resuelto vuelve sin que nadie la note.
+Antes de dar por cerrado el argumento, pide a alguien que no comparta tu tesis que lo lea y señale la afirmación que menos le convence. No discutas en el momento. Comprueba si la objeción tiene apoyo, y si lo tiene, incorpórala en el texto con su peso o ajusta la tesis. Ese ensayo previo cuesta una conversación y evita que la primera persona en hacer la objeción sea un reseñista.
 
 ## Ejemplo guiado
 
-### Caso 1: el capítulo tres
+Héctor arma su mapa. Los estudios que aparecen son inventados.
 
-Datos ficticios.
+**Tesis inicial:** las pantallas destruyen la comprensión.
 
-**Paso 1, hechos.** Tres de cinco paran en el tres; uno dice «quería que zarparan», otro «me perdí con las fechas», otro «me dio sueño».
+**Razones:** hay diferencia; no se explica por otra cosa; se aplica a sus lectores; es grande.
 
-**Paso 2, lectura del tramo.** El capítulo uno presenta una carta que amenaza a la protagonista; el dos prepara el viaje. El tres detiene todo para narrar un siglo de historia del puerto. La pregunta abierta, qué dice la carta, no avanza.
+**Búsqueda.** Encuentra una revisión ficticia de Ramos y colaboradores sobre 40 estudios: ventaja moderada del papel en textos informativos con límite de tiempo, sin diferencia clara en narrativa. Un estudio ficticio de Ortega con 30 niños: ventaja de la tableta cuando tiene actividades. Un ensayo ficticio de Vidal que argumenta, sin datos, que todo depende de la costumbre.
 
-**Paso 3, hipótesis.** La exposición llega antes de que importe.
+**Mapa.**
 
-**Paso 4, propuesta.** Zarpar al final del capítulo dos. Repartir la historia del puerto en tres momentos donde afecte una decisión. Conservar la voz evocadora.
+| Razón | A favor | En contra | Límite |
+| --- | --- | --- | --- |
+| Hay diferencia | Revisión de Ramos (textos informativos) | Narrativa sin diferencia | No estudia lectura prolongada |
+| No es por costumbre | Sin evidencia suficiente | Ensayo de Vidal (hipótesis) | Falta estudio con usuarios habituales |
+| Sirve para sus lectores | Adultos en la revisión | Niños: resultados mixtos | Pocos estudios de ocio |
+| Es grande | Efecto moderado | | Depende del tipo de texto |
 
-**Antes:** «El puerto de Lárice había sido fundado, según las crónicas, por tres familias de pescadores...»
+**Ajuste.** Héctor reescribe: «La evidencia que he revisado sugiere que, en textos informativos leídos con prisa, el papel ofrece una ventaja moderada; en narrativa no está claro, y casi no sabemos nada de las lecturas largas por gusto».
 
-**Después:**
+Pierde la frase rotunda. Gana un capítulo que puede preguntar por qué la prisa cambia las cosas.
 
-> «Cuando soltaron amarras, Vera vio por primera vez desde el agua la torre quemada.
->
-> —La encendieron los de tu abuela —dijo el patrón—. Para que no atracara nadie.
->
-> Vera apretó la carta en el bolsillo».
+**Párrafo resultante, con sus tres tipos de enunciado.** Hecho: la revisión encontró una diferencia moderada. Interpretación: la prisa podría favorecer al papel porque orienta mejor. Opinión: por eso, para estudiar contrarreloj, él recomendaría imprimir los textos difíciles.
 
-La historia llega cuando tiene consecuencia.
+**La objeción que Héctor no puede contestar.** Vidal sostiene que las diferencias se deben a que los participantes estudiaron en papel toda su vida. Ninguna de sus fuentes separa costumbre y soporte. Héctor la escribe entera y admite: «Es una explicación razonable que no puedo descartar con lo que he leído». Añade qué estudio permitiría distinguirlas: comparar personas habituadas desde la infancia a cada soporte, con la misma tarea y el mismo tiempo.
 
-**Paso 5, probar.** Cuatro lectores nuevos. Se anota dónde paran. Si dos abandonan en el siguiente capítulo, quizá el problema era otro.
+**La relectura del capítulo.** Comprueba tres frases fuertes. La primera lleva a la revisión y coincide. La segunda, sobre los niños, atribuía a Ortega una conclusión general que el estudio no formula; la acota a su muestra y su tarea. La tercera era su opinión sobre imprimir textos difíciles, y la marca como recomendación propia.
 
-**Sobre el autor.** No está equivocado en que no todo libro es para todos. Lo que no puede saber sin probar es si el capítulo tres selecciona a sus lectores o los pierde por una razón que ni él quería.
+**Lo que cuenta al lector.** Abre con la distracción que él experimentaba, explica por qué eso no es lo que miden los estudios, presenta lo que sí encuentran y cierra con lo que falta por saber. La pregunta inicial ha cambiado, y el capítulo lo dice.
 
-### Caso 2: un manual que nadie termina
-
-Eleazar Vargas revisa un manual ficticio de autoedición. Los lectores dejan la lectura en el capítulo de formatos. Al preguntar, descubre que nunca pensaron leerlo entero: consultaban. La «tasa de abandono» no medía un problema, sino un uso. La acción fue mejorar el índice y las tablas, no acortar.
-
-### Caso 3: un abandono por el soporte
-
-Segundo Retamal, lector de prueba ficticio, deja un libro de relatos a la tercera entrega. Dice que «no engancha». Ofelia pregunta dónde leía y cuándo: en el teléfono, en el autobús, con el texto en un archivo que no se ajustaba y le obligaba a mover la pantalla de lado a lado.
-
-**Análisis.** La causa no está en los relatos sino en el archivo. Ofelia prepara un EPUB con texto reajustable y se lo envía. Él lee dos relatos más y dice que el segundo le gustó y el primero no.
-
-**Lección.** La frase «no engancha» mezclaba incomodidad física y juicio sobre el contenido, y el propio lector no las había separado. Antes de tocar el texto, comprueba las condiciones de lectura. Y no conviertas el resultado en triunfo: un relato sigue sin gustarle, lo que es perfectamente legítimo.
-
-### Registro de paradas: una hoja sencilla
-
-Para que los datos sean comparables, entrega a todos la misma hoja con columnas: fecha, página o capítulo donde paraste, motivo en tus palabras, qué pasaba a tu alrededor y ganas de seguir del uno al cinco. Explica que la escala es personal. Pide que la rellenen al cerrar el libro, no al final de la semana, porque la memoria reconstruye razones. Recógela aunque no terminen: las hojas incompletas son las más informativas.
+Segundo caso breve. Una autora sostiene que las bibliotecas escolares mejoran los resultados. Encuentra una correlación y ningún diseño que separe el efecto de los recursos de la escuela. Escribe la asociación y los motivos por los que no puede afirmar causa.
 
 ## Práctica
 
-**Materiales:** un libro o manuscrito, marcadores, de dos a cinco lectores si es posible.
+**Materiales:** tu tesis provisional, acceso a catálogos y bases, fichas de evaluación; tres a cuatro horas.
 
-**Tiempo total aproximado:** tres horas más el tiempo de lectura de los participantes.
+**Paso 1 (20 minutos).** Escribe la tesis y sus razones y di qué la haría falsa.
 
-**Paso 1 (20 minutos).** Define para quién es el libro y qué promete.
+**Paso 2 (60 minutos).** Busca apoyo para cada razón.
 
-**Paso 2 (40 minutos).** Recorre los capítulos y anota en una línea la pregunta abierta al final de cada uno. Marca donde no haya.
+**Paso 3 (60 minutos).** Busca expresamente lo contrario.
 
-**Paso 3 (variable).** Lectores de prueba anotan paradas y una razón.
+**Paso 4 (30 minutos).** Evalúa y coloca cada fuente en la matriz.
 
-**Paso 4 (45 minutos).** Cruza fuentes y elige un tramo. Analízalo con las preguntas de la clase.
+**Paso 5 (30 minutos).** Ajusta la tesis y escribe los límites.
 
-**Paso 5 (45 minutos).** Propón un ajuste con antes y después.
+**Paso 6 (30 minutos).** Redacta un párrafo que separe hecho, interpretación y opinión.
 
-**Paso 6 (30 minutos).** Diseña la comprobación y escribe los límites.
+**Control final.** Entrega el mapa a alguien que sostenga lo contrario, o que simule sostenerlo, y pídele que marque qué argumento suyo falta o aparece debilitado. Corrige antes de dar el ejercicio por terminado. También comprueba que cada casilla vacía diga por qué está vacía.
 
-**Entregables:** `punto-de-abandono.md` con fuentes, tramo, hipótesis, propuesta, comprobación y límites.
-
-Explica a los lectores que abandonar está permitido y que su parada es útil. Sin ese permiso, seguirán por cortesía.
-
-**Antes de empezar los ejercicios.** Recupera la hoja de paradas y úsala contigo mismo durante una semana con cualquier lectura. Verás cuánto cuesta recordar el motivo exacto de una interrupción si no lo anotas en el momento, y eso te dará paciencia con las respuestas vagas de otras personas. Observa también cuántas pausas no tenían nada que ver con el texto.
-
-### Una advertencia sobre los números
-
-Cuando informes de «tres de cinco», no lo conviertas en «sesenta por ciento de los lectores». Cinco personas elegidas por cercanía no representan a nadie más que a sí mismas. El dato sirve para señalar un lugar que merece atención, y ese es un valor real: te ahorra revisar el libro entero a ciegas y te da una pregunta precisa para la siguiente ronda.
+**Entregables:** `mapa-evidencia.md` con razones, fuentes a favor, en contra, límites y tesis ajustada.
 
 ## Ejercicios
 
-**1. Tu último abandono.** Anota dónde, por qué y qué pasaba en tu vida. *Criterio de aceptación:* separa causa del libro y del contexto. *Pista:* revisa el marcador.
+**Ejercicio 1.** Convierte «los libros son mejores que las series» en tesis falsable. Criterio: define comparación, población y medida. Pista: ¿mejores para qué?
 
-**2. Pregunta abierta.** Para cinco capítulos, escribe la pregunta que sostiene el paso al siguiente. *Criterio de aceptación:* si no hay, lo señalas. *Solución comentada:* en no ficción, la pregunta puede ser «¿cómo se aplica?».
+**Ejercicio 2.** Desglosa una tesis en tres razones. Criterio: cada una pide una evidencia distinta.
 
-**3. Permiso.** Redacta la instrucción para lectores de prueba. *Criterio de aceptación:* autoriza abandonar y pide el punto. *Pista:* evita «ojalá llegues al final».
+**Ejercicio 3.** Separa hecho, interpretación y opinión en un párrafo de prensa. Criterio: cada frase clasificada con su motivo.
 
-**4. Ajuste mínimo.** Propón un cambio de una sola cosa. *Criterio de aceptación:* sabrías qué produjo el efecto. *Pista:* mover, no reescribir todo.
+**Ejercicio 4.** Escribe la mejor objeción a tu tesis. Criterio: alguien de la postura contraria la reconocería como justa.
 
-**5. Uso frente a abandono.** Da un caso donde no terminar no sea problema. *Criterio de aceptación:* explica el uso. *Solución comentada:* diccionario, recetario, manual.
+**Ejercicio 5.** Reescribe un enunciado causal como asociación. Criterio: nombra la población y sin verbos causales.
 
-**6. Reentrada.** Escribe el inicio de un capítulo que sitúe a quien vuelve tras una semana. *Criterio de aceptación:* no suena a resumen escolar. *Pista:* empieza en una acción que recuerde el conflicto.
-
-**Informe al autor y al equipo.** Ordena el diagnóstico de lo observado a lo supuesto. Primero dónde se detuvieron y con qué palabras lo contaron. Después tu lectura del tramo y la hipótesis, marcada como tal. Luego el ajuste propuesto, lo que conserva de la intención original y lo que arriesga. Cierra con la prueba que harás y el resultado que te haría abandonar la hipótesis. Un informe así permite discrepar: el autor puede sostener que la causa es otra y proponer su propia prueba, y la conversación deja de ser quién tiene mejor gusto para convertirse en qué vamos a observar. Fija un plazo para volver a hablar y guarda las dos versiones, de modo que la decisión sea reversible mientras el libro no se haya impreso.
-
-Si no hubo lectores, dilo en la primera línea y presenta todo como lectura tuya pendiente de comprobar.
-
-### Del diagnóstico a la siguiente obra
-
-Guarda lo aprendido donde sirva antes de escribir. Si varias veces la exposición temprana ha frenado a tus lectores, inclúyelo en las orientaciones para autores como pregunta y no como prohibición: ¿el lector necesita esto ahora? Si el problema fue el archivo, añade una comprobación a la lista de producción. Si fue la promesa, revisa cómo escribes las sinopsis. Así el abandono deja de ser una mala noticia sobre un libro y se convierte en conocimiento del equipo, sin que nadie tenga que aplicar recetas que borren las diferencias entre obras.
-
-Revisa esas orientaciones cada cierto tiempo, porque una pregunta útil puede convertirse en norma rígida si nadie recuerda de qué caso salió. Junto a cada una deja el ejemplo que la originó y las condiciones en que se observó, para que quien llegue después pueda decidir si su libro se parece.
-
-Escribe también cuándo darás el asunto por cerrado, para no seguir retocando indefinidamente un tramo que ya funciona.
+**Ejercicio 6.** Lee el resumen y el método de un estudio y enumera qué no puede decir. Criterio: al menos tres límites.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «No es su lector» sin comprobar | Defensa del texto | Probar con lectores del público |
-| Atribuir todo al libro | Se ignora el contexto | Preguntar qué pasaba en su vida |
-| Pedir que terminen como favor | Se quiere que guste | Permitir abandonar |
-| Poner suspenso en cada final | Receta mecánica | Sostener preguntas variadas |
-| Cambiar muchas cosas a la vez | Urgencia | Un cambio por prueba |
-| Contar páginas leídas como lectores | Se confunde la métrica | Entender qué mide cada dato |
-| Medir abandono en libros de consulta | Uso no considerado | Definir cómo se usa |
+| Solo apoyos | No se buscó lo contrario | Consultas expresas en contra |
+| Todo pesa igual | No hay criterio de solidez | Definir pertinencia y método |
+| Causa sin diseño | Se confunde asociación | Verbo prudente |
+| Generalizar de un grupo | Se omite población | Escribirla |
+| Opinión disfrazada de hecho | Verbos ambiguos | Declararla |
+| Equilibrio falso | Se da igual espacio a todo | Reflejar la distribución de apoyo |
 
-Los más graves son culpar al lector sin mirar el tramo y ajustar hasta borrar lo propio de la obra. El primero mantiene problemas evitables; el segundo sacrifica el libro por una cifra.
+El más grave es ignorar la contraevidencia conocida. El lector especializado la conoce y concluirá que ocultas o ignoras.
 
-Si reconoces alguno de estos errores en un informe anterior tuyo, corrige la conclusión por escrito y explica qué cambió en tu método desde entonces.
-
-El abandono, bien leído, es una conversación que el lector empezó sin decir nada.
+El segundo es dejar la tesis intacta después de encontrar evidencia en contra, cambiando los criterios para descartarla. La ficha con criterios escritos antes ayuda a no hacerlo.
 
 ## Autoevaluación
 
-1. ¿Qué distingue fatiga de desinterés?
+1. ¿Qué hace buena una tesis?
 
 <details><summary>Respuesta</summary>
 
-La fatiga es cansancio aunque el libro guste y se alivia con descanso; el desinterés es que ya no importa lo que viene.
+Que pueda resultar falsa y que señale qué evidencia buscar.
 
 </details>
 
-2. ¿Por qué el lector de prueba debe tener permiso de abandonar?
+2. ¿Para qué desglosar en razones?
 
 <details><summary>Respuesta</summary>
 
-Porque si no, puede terminar por cortesía y ocultar el dato que se busca.
+Para saber dónde es fuerte o débil y qué evidencia requiere cada parte.
 
 </details>
 
-3. ¿Qué pregunta del modelo de curiosidad ayuda en el diagnóstico?
+3. ¿Qué distingue pertinencia de solidez?
 
 <details><summary>Respuesta</summary>
 
-Si había en ese punto un hueco que el lector quisiera llenar.
+Si responde a tu cuestión y si está bien hecho.
 
 </details>
 
-4. ¿Cuándo la solución es cambiar la sinopsis?
+4. ¿Cómo tratas la objeción fuerte?
 
 <details><summary>Respuesta</summary>
 
-Cuando el libro cumple lo que quiere ser y atrae a quien esperaba otra cosa.
+En su mejor versión, donde el lector la piensa, concediendo lo que corresponda.
 
 </details>
 
-5. ¿Por qué no basta un dato de páginas leídas?
+5. ¿Qué es un equilibrio falso?
 
 <details><summary>Respuesta</summary>
 
-Porque cada servicio mide de forma distinta, puede incluir saltos y no explica la razón.
+Presentar como iguales posiciones con apoyo muy desigual.
 
 </details>
 
-6. ¿Por qué probar con lectores nuevos?
+6. ¿Qué preguntas haces a un estudio?
 
 <details><summary>Respuesta</summary>
 
-Porque quienes leyeron la versión anterior conocen el contenido y no viven el ajuste como primera vez.
+Quiénes, qué, cómo se midió, con qué comparación, qué tamaño de efecto.
 
 </details>
 
-7. ¿Qué es la falacia del coste hundido en la lectura?
+7. ¿Qué es un hecho frente a una interpretación?
 
 <details><summary>Respuesta</summary>
 
-Seguir por lo que ya se ha invertido y no por lo que queda por obtener.
+El hecho se comprueba; la interpretación lo explica y se discute.
+
+</details>
+
+8. ¿Sirve una anécdota como prueba?
+
+<details><summary>Respuesta</summary>
+
+Ilustra; no prueba tendencias.
 
 </details>
 
@@ -438,62 +410,70 @@ Seguir por lo que ya se ha invertido y no por lo que queda por obtener.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Abandono | abandonment | Decisión o desgaste que deja el libro sin terminar |
-| Fatiga lectora | reading fatigue | Cansancio que reduce la atención |
-| Exposición | exposition | Información de contexto entregada al lector |
-| Ritmo | pacing | Velocidad y variación con que avanza el texto |
-| Hueco de información | information gap | Diferencia entre lo sabido y lo que se quiere saber |
-| Punto de abandono | drop-off point | Lugar donde varios lectores dejan de leer |
-| Reentrada | re-entry | Vuelta a un libro tras una pausa |
-| Coste hundido | sunk cost | Inversión pasada que influye en la decisión |
-| Lector de prueba | test reader | Persona que lee antes de publicar para informar |
-| Datos agregados | aggregate data | Cifras sumadas sin identificar personas |
+| Tesis | thesis | Afirmación principal que se quiere sostener |
+| Evidencia | evidence | Datos o testimonios que apoyan o debilitan |
+| Contraevidencia | counterevidence | Lo que va en contra de la tesis |
+| Tamaño del efecto | effect size | Magnitud de una diferencia |
+| Metaanálisis | meta-analysis | Combinación estadística de estudios |
+| Falsable | falsifiable | Que puede resultar falso |
+| Mapa de evidencia | evidence map | Tabla de razones, apoyos, objeciones y límites |
+| Equilibrio falso | false balance | Igualar posiciones de apoyo desigual |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `punto-de-abandono.md`: diagnóstico de un punto de abandono y propuesta de ajuste.
+Entrega `mapa-evidencia.md` con tesis, razones, fuentes a favor, en contra, límites y tesis ajustada.
 
 Lista de verificación:
 
-- Lector y promesa definidos.
-- Al menos dos fuentes de señal.
-- Tramo identificado y analizado.
-- Hipótesis explícita.
-- Ajuste de una cosa con antes y después.
-- Forma de comprobar y límites.
+- La tesis puede ser falsa.
+- Cada razón tiene apoyo y objeción o dice que no halló.
+- Las fuentes están evaluadas.
+- Se declaran límites y lo que no se sabe.
+- El ajuste está registrado.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Opinión de que «se hace lento» sin ubicar ni probar |
-| Suficiente | Tramo, hipótesis y ajuste coherentes |
-| Sólido | Además, varias fuentes, prueba con lectores nuevos y límites |
+| Insuficiente | Solo apoyos y tesis intocable. |
+| Suficiente | Mapa con a favor, en contra y límites. |
+| Sólido | Además, objeción fuerte, criterio de peso y tesis ajustada con historia. |
 
 ## Límites
 
-El abandono no es una medida de calidad. Pocos lectores de prueba dan indicios, no proporciones. Los datos de plataformas cambian y tienen límites de privacidad. No diagnostiques problemas de atención de nadie.
+No sustituye la formación en métodos de investigación o estadística; para juzgar estudios complejos, consulta a especialistas. Los estudios, nombres y resultados del caso son inventados y no sirven como evidencia sobre pantallas y lectura; para escribir sobre ese tema, busca revisiones reales.
 
-Las costumbres sobre terminar libros varían entre personas y culturas. Si usas inteligencia artificial para señalar pasajes «lentos», trátalo como una opinión sin experiencia de lectura y no subas manuscritos ajenos sin permiso. En accesibilidad, pregunta si la causa del abandono fue el formato. En derechos, reescribe solo lo tuyo o con permiso del autor.
+Publicar juicios sobre personas o instituciones puede tener consecuencias legales según la ley aplicable; no es asesoría legal. La inteligencia artificial puede inventar estudios: verifica cada referencia y declara su uso. Si usas gráficos, descríbelos en el texto.
+
+### Preguntas frecuentes
+
+**¿Cuánta contraevidencia debo incluir?** La suficiente para que un lector informado no sienta que le falta lo principal. No hace falta enumerar cada estudio en contra; basta con representar las objeciones fuertes, explicar su alcance y decir dónde puede consultar el resto quien lo desee.
+
+**¿Puedo usar un estudio que todavía no ha pasado revisión por pares?** Puedes mencionarlo como trabajo preliminar, diciéndolo así, y evitar que sostenga solo una afirmación importante. Vuelve a consultarlo antes de entregar, porque puede haber cambiado o publicarse con conclusiones distintas.
+
+**¿Debo publicar mi mapa de evidencia?** No es obligatorio, pero guardarlo permite responder críticas, actualizar la obra y defender ante tu editorial por qué ciertas frases llevan las salvedades que llevan.
+
+**¿Puedo tener tesis en un ensayo personal?** Sí; la honestidad exige distinguir tu experiencia de lo generalizable.
+
+**¿Y si la evidencia es escasa?** Dilo. Un capítulo puede explicar por qué no se sabe y qué haría falta.
 
 ## Fuentes
 
-- Daniel Pennac, *Como una novela*, 1992. Qué respalda: el derecho a no terminar un libro. (sugerida, no consultada en esta versión)
-- George Loewenstein, «The psychology of curiosity», *Psychological Bulletin*, 1994. Qué respalda: la idea de hueco de información. (sugerida, no consultada en esta versión)
-- Maryanne Wolf, *Reader, Come Home*, 2018. Qué respalda: la reflexión sobre atención y lectura sostenida. (sugerida, no consultada en esta versión)
-- Hal Arkes y Catherine Blumer, «The psychology of sunk cost», 1985. Qué respalda: el concepto de coste hundido. (sugerida, no consultada en esta versión)
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: tesis, razones, evidencia y respuesta a objeciones. (sugerida, no consultada en esta versión)
+- Stephen Toulmin, Los usos de la argumentación, edición en español. Qué respalda: la estructura de afirmación, datos, garantías y refutación. (sugerida, no consultada en esta versión)
+- Cochrane, Cochrane Handbook for Systematic Reviews of Interventions, capítulo sobre búsqueda y selección de estudios. Qué respalda: la necesidad de una búsqueda amplia y documentada para no sesgar la evidencia. (oficial, consultada el 2026-12-26) https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04
+- International Fact-Checking Network, Código de principios. Qué respalda: aplicar el mismo criterio a todas las afirmaciones. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
+- Maryanne Wolf, trabajos sobre lectura y cerebro. Qué respalda: la discusión sobre lectura en distintos soportes. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Atención, memoria y comprensión, Motivación y hábito lector y Lectura social: reseñas y recomendaciones.
-
-Uno de los sospechosos habituales del abandono es la pantalla. La clase siguiente, Lectura digital: atención y pantallas, examina qué se sabe de leer en pantalla frente a papel, qué pasa con las notificaciones y qué decisiones de maquetación ayudan.
+Ya sabes construir un argumento. Muchas evidencias vienen de personas: la clase Entrevistas como fuente enseña a obtenerlas y contrastarlas. La Revisión sistemática y estado del arte formaliza la búsqueda, y el Dossier de documentación reunirá tu mapa con las demás piezas.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.11](../../34/11/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.13 →](../../34/13/README.md)**
+**[← Clase 34.11](../../34/11/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.13 →](../../34/13/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

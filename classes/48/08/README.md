@@ -1,385 +1,359 @@
 <div align="center">
 
-# 📗 Clase 48.08 — Transparencia en el uso de IA
+# 📗 Clase 48.08 — Edición médica y sanitaria
 
-**Bloque 48 · Ética, sostenibilidad y responsabilidad editorial · clase 8 de 14**
+**Bloque 48 · Edición educativa, técnica y especializada · clase 8 de 17**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 48.07](../../48/07/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.09 →](../../48/09/README.md)**
+**[← Clase 48.07](../../48/07/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.09 →](../../48/09/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
 
 ## Antes de empezar
 
-En Transparencia y trato con autores viste que informar bien es dar a tiempo lo que otra persona necesita para decidir. Ahora esa idea se aplica a las herramientas automáticas. De la parte IA aplicada al ecosistema editorial traes que un modelo generativo produce texto verosímil sin garantía de que sea verdadero, que puede reproducir sesgos y que lo que se le entrega puede quedar almacenado fuera de tu control. De Integridad académica y autoría, que la responsabilidad no se delega en una máquina.
+En Edición jurídica y legislativa viste que un texto puede ser fiel a su fuente y aun así estar desfasado, y que la ficha de verificación es el instrumento para saberlo. Aquí el mecanismo es parecido y el riesgo es otro: un número mal puesto puede acabar en el cuerpo de una persona. De Verificación de datos y citas traes el método de contrastar con fuente primaria; de Corrección de tablas, listas y elementos gráficos, la sospecha ante las columnas.
 
-El caso conductor es inventado. Matías Salazar prepara con Natalia Bravo un capítulo de un manual sobre archivos familiares. Usó una herramienta de IA de varias formas: le pidió un esquema, tradujo dos párrafos de una fuente en otro idioma, generó un primer borrador de una sección sobre conservación de fotografías, corrigió erratas y le pidió tres referencias bibliográficas. Una de las referencias no existe. Natalia quiere saber qué se declara, a quién y con qué palabras.
+El caso conductor es inventado, y los nombres de medicamentos también, para que nadie lo tome como información clínica. La editorial prepara una guía de cuidados en casa para personas que cuidan a familiares mayores, escrita por la enfermera Estela Benítez. Ramiro Solís, editor, encuentra en el capítulo de medicación una tabla donde dice que de un fármaco ficticio, la «sanolina», se toman «5 mg». En otra página, del mismo fármaco, se lee «0,5 g». No son la misma cantidad: medio gramo es quinientos miligramos, cien veces más.
 
-Vas a producir `declaracion-uso-ia.md`: una declaración de uso de IA completa de un proyecto, con tareas, supervisión y datos. Usarás la plantilla del repositorio y aprenderás a adaptarla al destinatario.
+Vas a producir un archivo llamado `verificacion-datos-criticos.md`: la lista de verificación de datos críticos con fuente, revisor y fecha, aplicada a un fragmento ficticio, con la política de fecha de actualización y avisos de la obra.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir asistencia, generación y análisis automático, con ejemplos del flujo editorial.
-2. Registrar cada uso con herramienta, versión, tarea, datos, verificación y decisión.
-3. Identificar los riesgos de error, sesgo, confidencialidad y derechos de cada tarea.
-4. Argumentar un umbral de declaración adecuado al contexto y revisarlo.
-5. Redactar declaraciones distintas para autor, equipo, lector y plataforma.
-6. Verificar políticas vigentes antes de afirmar qué exige una editorial o plataforma.
-7. Responder a preguntas sobre el uso sin ocultar ni exagerar la supervisión.
+1. Identificar datos críticos en un texto sanitario y clasificarlos por gravedad y facilidad de detección.
+2. Contrastar cada uno con una fuente adecuada y registrar versión, fecha y responsable.
+3. Detectar errores de unidades, decimales, nombres parecidos, población y vía de administración.
+4. Organizar la revisión por especialistas sin delegarles toda la responsabilidad editorial.
+5. Diseñar tablas y cuadros que reduzcan errores de lectura.
+6. Redactar avisos de uso, fecha de actualización y vía de reporte de errores.
+7. Proteger datos personales y declarar conflictos de interés en materiales clínicos.
 
 ## Por qué importa
 
-Quien lee un libro supone cosas: que alguien verificó los datos, que las citas existen, que las fotografías muestran lo que dicen, que el autor responde del texto. La IA puede romper cada suposición sin que se note. Quien escribe para otro supone también que su manuscrito no se entregó a un servicio que lo conserve. Informar permite a cada persona ajustar su confianza y sus decisiones.
+En casi cualquier libro, una errata se corrige en la reimpresión. En uno de salud, una errata puede copiarse en una libreta, pegarse en la puerta de la nevera y aplicarse durante meses. La persona que cuida confía en el libro precisamente porque no sabe más que él.
 
-La transparencia tiene además un efecto sobre quien trabaja. Cuando sabes que declararás lo que hiciste, registras mejor, verificas más y distingues lo que aportaste de lo que aceptaste sin leer. No es un gesto de culpa. Es parte del oficio.
+A la vez, el conocimiento clínico cambia: nuevas evidencias, retiradas de medicamentos, cambios de recomendación. Una guía honesta debe decir cuándo se revisó y dónde buscar lo más reciente, y debe recordar que informa pero no sustituye la atención de un profesional que conoce a la persona concreta.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tipos de uso | Asistir, generar y analizar | Cada uno pide un control distinto |
-| Registro | Ficha por cada intervención | Sin él no se puede declarar con verdad |
-| Verificación humana | Contraste con fuentes y lectura | La herramienta no garantiza nada |
-| Datos y confidencialidad | Qué se cargó y bajo qué condiciones | Protege a autores y personas citadas |
-| Derechos | Originalidad y uso de obras ajenas | Depende de la ley y del contrato |
-| Umbral de declaración | Criterio según contenido y riesgo | Evita tanto el silencio como el ruido |
+| Dato crítico | Su error puede causar daño | Define dónde poner doble control |
+| Unidades y decimales | Cambian la cantidad en órdenes de magnitud | Son errores frecuentes y graves |
+| Fuente vigente | Respalda lo afirmado en una fecha | Sin ella no hay trazabilidad |
+| Revisión especialista | Aporta juicio clínico independiente | El editor no puede validar la medicina solo |
+| Aviso de uso | Sitúa el alcance del libro | Evita que se use como prescripción |
 
 ## La idea, paso a paso
 
-### Qué se quiere informar
+### Qué es un dato crítico en salud
 
-Declarar el uso de IA es explicar **qué herramienta**, **para qué tarea**, **con qué datos**, **con qué supervisión** y **quién responde**. Si falta una de esas piezas, la frase suena a transparencia sin serlo. «Este libro se hizo con ayuda de inteligencia artificial» no dice si se corrigieron comas o si la mitad del texto salió de una máquina sin revisar.
+Un **dato crítico** es aquel cuyo error puede causar daño o invalidar la obra. En salud incluye dosis, concentraciones, unidades, frecuencia, vía de administración, duración, población a la que se aplica, contraindicaciones, interacciones, alergias, umbrales de alarma, nombres de fármacos, procedimientos de emergencia y teléfonos de ayuda. También la negación: «no suspender» y «suspender» se parecen mucho en la pantalla.
 
-Conviene además separar tres tipos de uso, porque el riesgo y la información necesaria cambian.
+No todo en un libro de salud es crítico. La historia de una institución puede tener una errata sin consecuencias. Distinguir permite gastar el esfuerzo donde importa sin tratar todo con la misma intensidad, que acaba en tratar todo con poca.
 
-**Asistencia.** La persona produce y la herramienta ayuda: sugiere sinónimos, detecta erratas, ordena una bibliografía, propone un esquema que se descarta o reescribe. El texto sigue siendo en lo sustancial humano.
+### Priorizar por gravedad y por detectabilidad
 
-**Generación.** La herramienta produce contenido que entra, aunque sea revisado: párrafos, imágenes, resúmenes, traducciones, preguntas de ejercicios. Hay que saber qué pasajes y cómo se comprobaron.
+![Cuatro cuadrantes que cruzan gravedad del daño posible y facilidad para detectar el error, para ordenar el esfuerzo de revisión](../../../assets/diagramas/clases/48-08-2.svg)
 
-**Análisis.** La herramienta examina datos o textos para decidir algo: clasificar originales, detectar temas, predecir ventas, comparar coincidencias. Aquí importa que el resultado puede afectar a personas, como un manuscrito rechazado por una puntuación automática.
+El cuadro cruza cuánto daño puede causar un error con lo fácil que es notarlo. Lo que se ve es que lo más peligroso no es lo más visible: un decimal mal puesto pasa la lectura porque la frase sigue pareciendo correcta. La conclusión es que esos casos necesitan controles específicos, no solo otra lectura atenta. La figura es un criterio de reparto, no una escala clínica; quién decide qué es grave es un profesional, y muchos casos caen en más de un cuadrante.
 
-Los límites se cruzan. Una corrección de «estilo» que reescribe frases ya genera contenido. La pregunta práctica es cuánto de lo que aparece lo pensó una persona.
+### Unidades, decimales y notación
 
-### Quién usa qué en la cadena
+Los errores de unidades son clásicos. Miligramos y gramos, mililitros y gotas, unidades internacionales y miligramos no son intercambiables. Algunas prácticas de seguridad recomiendan escribir un cero antes de la coma decimal («0,5» y no «,5») y evitar el cero sobrante («5» y no «5,0»), porque la coma puede perderse al imprimir o al copiar a mano y multiplicar la cantidad por diez. Confirma la convención que usa el sector en el país de la obra y aplícala en todo el libro.
 
-El uso de IA no está solo en la mesa del autor. Puede aparecer en muchas etapas y la editorial debe saber en cuáles, porque cada una tiene sus riesgos y destinatarios.
+Decide además el separador decimal según el público y no lo mezcles. En un texto en español suele usarse la coma; fuentes en inglés usan el punto y traducir sin convertir produce errores. Cada cifra va unida a su unidad con un espacio que no permita separarlas al final de línea.
 
-En **adquisición**, un sistema puede resumir originales o puntuarlos. El riesgo es que un resumen omita lo esencial o que una puntuación perjudique a un estilo poco frecuente. Quien envió el manuscrito merece saber si fue así. En **edición**, sirve para detectar repeticiones, proponer cambios de registro o revisar coherencia; puede alterar sentido sin que se note. En **traducción**, produce borradores fluidos que ocultan omisiones. En **diseño**, genera imágenes o variantes de cubierta. En **producción y metadatos**, redacta descripciones y palabras clave; una descripción inventada puede engañar al comprador. En **accesibilidad**, propone textos alternativos que deben comprobarse contra la imagen, porque pueden describir cosas que no están. En **atención al autor o al lector**, responde mensajes; quien escribe debe saber si habla con una persona.
+### Nombres: genéricos, comerciales y parecidos
 
-Dibuja el flujo de tu editorial y marca los puntos. Verás usos que nadie había declarado porque venían integrados en un programa: un corrector que reescribe, un sistema de correo que redacta respuestas, un gestor de imágenes que amplía fotos. Pregunta a cada persona qué activa sin pensarlo.
+Un mismo principio activo puede venderse con muchos nombres comerciales distintos según el país. Para estabilizar el texto, muchas obras usan la denominación común internacional, que la Organización Mundial de la Salud selecciona para identificar de forma única las sustancias farmacéuticas, y que se conoce también como nombre genérico. Si se menciona un nombre comercial, indica a qué país corresponde y evita que parezca una recomendación.
 
-### El registro es la base de la declaración
+Algunos nombres se parecen tanto que se confunden al leer o al teclear. Trabaja con una lista de pares parecidos de la obra, revisa cada aparición con búsqueda y pide que la especialista confirme que el nombre es el que corresponde a la indicación. En el caso ficticio, «sanolina» y «sanorina» serían un par peligroso.
 
-No se puede declarar bien lo que se hizo si no se anotó. La memoria falla y tiende a recordar el uso como menor. La plantilla del repositorio pide por cada intervención: herramienta o modelo y versión, propósito, resumen de la entrada sin datos sensibles, salida, qué verificó la persona, qué se descartó y decisión final con responsable. Además registra qué datos se cargaron, en qué servicio y con qué condiciones, y las verificaciones factuales.
+### La población importa tanto como la cifra
 
-Anota en el momento. Cinco minutos de registro al terminar una sesión evitan reconstrucciones inventadas semanas después. Si no tienes la versión exacta, escribe la fecha y el nombre del servicio y di que la versión no constaba. No rellenes.
+Una dosis no significa nada sin su destinatario y condiciones: adulto o niño, peso, edad avanzada, función renal o hepática, embarazo, lactancia. Trasladar una pauta de una población a otra es un error grave que no se ve como errata. La ficha de cada dato registra la población. Si el libro es para cuidadores, muchas veces la opción más segura es no publicar dosis y decir que sigan la prescripción y la ficha del medicamento; decidirlo corresponde a la autoría y a la revisión clínica, pero la edición puede proponerlo cuando vea que la cifra no aporta más que riesgo.
 
-**Ejemplo.** «3 de marzo. Asistente conversacional del servicio X. Tarea: traducir dos párrafos de un folleto en inglés sobre conservación. Entrada: los párrafos, de una fuente pública. Salida: borrador de traducción. Verificación: comparé con el original; corregí un término técnico. Decisión: se conserva con cambios, responsable Matías».
+### Fuentes adecuadas
 
-**Contraejemplo.** «Usamos IA durante el proyecto para varias cosas y todo fue revisado». No permite saber qué pasajes, qué datos ni quién revisó.
+Una fuente adecuada es la que tiene autoridad para lo que se afirma y está vigente: guías clínicas de organismos competentes, fichas técnicas o prospectos autorizados por la agencia de medicamentos del país, documentos de organismos de salud, revisiones sistemáticas evaluadas. Una página sin autoría, un foro o el recuerdo de una persona no lo son. Tampoco un resumen generado por inteligencia artificial.
 
-### Antes de usar: la pregunta que evita el problema
+Registra para cada dato la fuente, su versión o fecha, la página o apartado y la fecha de consulta. Si dos fuentes reputadas discrepan, no elijas tú: anota la discrepancia y llévala a la autoría y a la revisión. Puede tratarse de poblaciones distintas o de una actualización reciente.
 
-Antes de cargar algo, responde cuatro preguntas. ¿Tengo derecho a entregar este material? ¿Contiene datos personales, información no publicada o algo que me confiaron? ¿Sé qué hará el servicio con ello y durante cuánto tiempo? ¿Puedo hacer la tarea con una versión reducida o anonimizada? Si la respuesta a la primera es no, se acabó. Si no conoces la tercera, trata el material como si fuera a quedar expuesto.
+### El recorrido de un dato
 
-Anonimizar no es solo cambiar nombres. Un texto sobre una familia en un pueblo pequeño sigue identificando aunque se cambien los apellidos. Quita lo que permite reconocer, o no uses el material.
+![Secuencia de seis pasos para verificar un dato clínico: detectar, localizar fuente primaria, contrastar, registrar, validar por especialista y releer en pruebas](../../../assets/diagramas/clases/48-08-1.svg)
 
-![Secuencia de cinco pasos que va de registrar cada uso de IA a verificar el resultado, elegir qué informar y a quién y publicar la declaración](../../../assets/diagramas/clases/48-08-1.svg)
+La secuencia muestra que la verificación termina después de la maqueta, no antes. Lo que sostiene es que componer la página puede alterar un dato: una tabla que desplaza una fila, un signo que se pierde al cambiar de tipografía, una coma que queda al final de línea. La figura deja de valer si se convierte en un trámite de casillas: validar significa que alguien comparó de verdad y puede responder por ello.
 
-La secuencia muestra que la declaración no empieza al final, sino en el primer uso. Lo que sostiene es que sin registro no hay declaración honrada ni verificación posible. Deja de valer si se usa una herramienta integrada que no permite saber qué hizo; entonces el registro debe decirlo y la supervisión reforzarse sobre el resultado completo.
+### Revisión por especialistas
 
-### Lo que puede salir mal
+La revisión especialista es una segunda lectura independiente de quien escribió. Para que sirva, da instrucciones concretas: qué capítulos, qué datos marcados, qué plazo, cómo anotar y qué hacer si algo es inseguro. Entrega el texto con las fichas. Pide que declare sus posibles conflictos de interés, como vínculos con fabricantes de productos mencionados.
 
-**Errores presentados con seguridad.** Un modelo de lenguaje puede inventar fechas, cifras, citas y referencias con forma impecable. La tercera referencia de Matías parecía un artículo real y no existía. Toda fuente se busca y se abre; si no se encuentra, no entra.
+La revisión no borra la responsabilidad editorial. Si el revisor señala dudas y nadie las resuelve, el libro sale con dudas. Y un revisor no lee, por ser especialista, con el ojo del corrector: puede no ver una tabla descuadrada. Las dos miradas son necesarias. El bloque de Revisión por pares, en la parte científica, profundiza en la revisión independiente.
 
-**Sesgos.** Las salidas reflejan patrones de sus datos: atribuyen oficios a un género, presentan una región como norma, repiten tópicos sobre grupos. Representación, diversidad e inclusión te da criterios para revisarlos.
+![Comparación de las responsabilidades de la autoría clínica, la edición y la revisión especializada en una obra sanitaria](../../../assets/diagramas/clases/48-08-3.svg)
 
-**Confidencialidad.** Pegar un manuscrito inédito, datos personales o un informe de lectura en un servicio puede sacarlos del control de quien los confió. Las condiciones sobre conservación y uso para entrenamiento cambian y varían según el plan contratado: verifícalas en la fecha en que uses el servicio.
+La comparación separa tres responsabilidades que a menudo se confunden. Se ve que cada una mira algo distinto, y la conclusión es que ninguna sustituye a otra. Deja de valer en equipos pequeños donde una persona hace dos papeles: entonces hace falta, al menos, separar en el tiempo las lecturas y que alguien externo revise los datos críticos.
 
-**Derechos.** No está claro en todos los lugares qué protección tiene el contenido generado ni qué responsabilidad hay si reproduce obras ajenas. Depende de la ley aplicable y del contrato; no es asesoría legal. Comprueba además las imágenes y textos generados frente a parecidos evidentes con obras conocidas.
+### Cuadros y tablas que no confunden
 
-**Pérdida de voz y de responsabilidad.** Un texto revisado deprisa puede volverse plano y uniforme, y nadie se siente dueño de él. «Revisado» significa leído entero, no hojeado.
+Las tablas de medicación son lugares de error. Alinea los números, repite la unidad en el encabezado o junto a cada cifra, evita celdas combinadas, usa líneas o fondos que guíen el ojo por filas, repite los encabezados si la tabla pasa de página y no dejes celdas vacías ambiguas: escribe «no se aplica». Si una condición va en nota al pie de la tabla, el lector puede no verla; cuando la condición afecta a la seguridad, va dentro de la fila.
 
-![Cuatro capas anidadas de responsabilidad: datos que entran, salida de la herramienta, verificación humana y decisión sobre lo que se publica](../../../assets/diagramas/clases/48-08-3.svg)
+Para lectores mayores o con baja visión, un cuerpo pequeño y un contraste débil son barreras. Y no uses solo el color para señalar «nunca tomar juntos».
 
-Las capas muestran que la herramienta produce solo un borrador dentro de una cadena en la que alguien decidió qué entraba, comprobó la salida y firmó. La conclusión es que ningún resultado llega al lector sin pasar por decisiones humanas y que la declaración debe describirlas. Deja de valer si la verificación es nominal; en ese caso las capas existen en el papel y no en la práctica.
+### Claridad sin simplificar mal
 
-### Verificar según el tipo de contenido
+El lector cuidador puede no saber qué es «vía oral» o «en ayunas». Explica los términos en contexto. Sustituye «posología» por «cuánto y cada cuánto». Pero no simplifiques quitando condiciones: «tome la sanolina cuando le duela» no es lo mismo que «cuando le duela, sin superar la cantidad indicada por su médico y respetando el intervalo». Lo claro es completo.
 
-No hay una sola verificación. Cada clase de salida falla de una forma propia.
+Las ideas de lenguaje claro ayudan a ordenar: la información más urgente primero, frases cortas, pasos numerados y señales de alarma visibles con qué hacer. La prueba con personas del público muestra si entienden qué es una señal para llamar a urgencias.
 
-En una **traducción** automática, las omisiones y los falsos amigos son lo peor, porque el resultado fluye. Se compara oración por oración, se cuentan los párrafos, se revisan cifras, nombres y negaciones. En un **resumen**, se vuelve al original y se comprueba cada afirmación; un resumen puede atribuir a la fuente una conclusión que no tiene. En **texto informativo**, cada hecho se rastrea en una fuente que alguien abrió. En **código** o fórmulas, se ejecutan o se recalculan. En **imágenes**, se miran a tamaño grande, se comprueban manos, texto incrustado, sombras, herramientas y épocas, y se preguntan posibles parecidos con personas reales. En **índices y metadatos**, se prueban las páginas y se lee la descripción como comprador.
+### Procedimientos de emergencia
 
-La verificación tiene costo, y conviene presupuestarlo. A veces revisar un borrador generado cuesta más que escribirlo. Si el ahorro desaparece al verificar bien, no había ahorro: había riesgo sin contar.
+Las instrucciones para una emergencia deben poder leerse con miedo y con prisa. Primero, llamar al servicio de emergencias, con el número correspondiente al país de la obra, verificado; después, los pasos en orden, breves. No las entierres en un capítulo largo. Las recomendaciones de primeros auxilios cambian; verifica la versión vigente de la fuente que la autoría use.
 
-**Ejemplo.** Un borrador afirma que las fotografías deben guardarse a una temperatura exacta. La verificación encuentra que la guía del archivo consultado habla de rangos y de estabilidad, no de un número único. Se cambia la frase y se cita la guía.
+### Fecha de actualización y vigencia
 
-### Supervisión que se puede describir
+Toda obra sanitaria lleva fecha de última revisión clínica, visible. Si la obra se revisa por partes, cada capítulo puede tener la suya. Define un plan de revisión: periódica y ante alertas, como la retirada de un medicamento. Si no se puede garantizar, dilo; no prometas vigilancia continua.
 
-«Con supervisión humana» es una fórmula que se usa mucho y dice poco. Describe qué se revisó, cómo y por quién. Algunas formas concretas: comparación frase por frase de una traducción con el original; búsqueda y apertura de cada referencia; comprobación de cifras en fuente primaria; lectura completa por una segunda persona; consulta a un especialista para contenido de salud; revisión de imágenes generadas para detectar manos, textos o detalles imposibles.
+Indica cómo avisar de un posible error y quién responde. Ante un error grave, la editorial necesita un procedimiento: evaluar con especialista, publicar corrección visible, informar a puntos de venta y, si procede, retirar. Lo verás también en Gestión de errores y rectificación pública.
 
-La supervisión debe ser posible. Si una persona tiene dos horas para revisar doscientas páginas generadas, no hay supervisión real, y declararla sería falso. La cantidad generada debe ajustarse a lo que se puede verificar.
+### Avisos de uso
 
-### Consentimiento de las personas implicadas
+El aviso dice para quién es el libro, para qué sirve, qué no sustituye y cuándo consultar. Debe ser breve y claro. «Este libro no reemplaza la indicación de su médica o enfermera. Ante dudas sobre una dosis, no la adivine: pregunte». Un aviso largo en letra mínima no protege a nadie. Las obligaciones legales sobre advertencias dependen del país y del tipo de publicación; no es asesoría legal.
 
-Cuando la herramienta trabaja sobre la obra o los datos de alguien, informar después llega tarde. La autora de un manuscrito puede no querer que se cargue en un servicio; la traductora puede no querer que su traducción sirva para entrenar nada; las personas de un archivo fotográfico no imaginaron ese destino. El permiso debe pedirse antes y nombrar el servicio, la tarea y lo que pasa con los datos.
+### Datos personales y casos
 
-Si un contrato prohíbe o condiciona el uso de IA, se cumple. Si no dice nada, no supongas permiso: la ausencia de cláusula no autoriza a entregar material confiado. La legalidad concreta depende de la ley aplicable y del contrato.
+Los casos clínicos enseñan mucho y pueden identificar a alguien aun sin nombre: edad, localidad, fecha y una enfermedad rara bastan a veces. Si se usan, se necesita consentimiento cuando corresponda, anonimización revisada y, muchas veces, casos compuestos declarados como ficticios. La protección de datos de salud suele ser especialmente estricta; consulta la ley aplicable.
 
-### El umbral: qué se declara
+### Traducción y adaptación
 
-No hay consenso sobre qué uso exige declaración. Algunas organizaciones piden declarar cualquier asistencia en la redacción; otras distinguen entre generar y corregir; otras solo piden avisar cuando hay contenido generado. El ICMJE, en su ámbito biomédico, pide a los autores declarar el uso de tecnologías asistidas por IA, señalar la ayuda de escritura en agradecimientos y describir en métodos los usos en datos o análisis, y no admite la IA como autora. Las políticas de editoriales y plataformas cambian; verifica la que te afecte.
+Traducir un libro sanitario no es traducir palabras. Nombres comerciales, unidades, teléfonos, sistemas de salud y recomendaciones cambian entre países. La adaptación la revisa un especialista del país de destino. Los números se cotejan uno por uno contra el original y contra las fuentes del nuevo mercado.
 
-Puedes construir un criterio razonado cruzando dos preguntas: ¿cuánto del contenido lo produjo la herramienta? y ¿qué daño puede causar un error?
+### Tipos de obra sanitaria y qué exige cada una
 
-![Cuatro cuadrantes que cruzan cuánto contenido produce la herramienta con cuánto riesgo tiene un error para lectores o terceros](../../../assets/diagramas/clases/48-08-2.svg)
+No es lo mismo un manual para estudiantes de enfermería, una guía para pacientes, un libro de divulgación sobre el sueño o un compendio de consulta para profesionales. El manual de estudio necesita exactitud y progresión; la guía para pacientes, claridad, acciones y alarmas; la divulgación, rigor sobre la evidencia y cuidado con las promesas; el compendio, localización rápida y actualización frecuente. Antes de aplicar una lista de verificación, pregunta qué obra tienes delante y quién la usará para decidir qué.
 
-El cuadro ayuda a decidir el detalle. Sostiene que el nivel de declaración crece con el contenido generado y con el riesgo, y que el registro interno existe siempre. No debe usarse como tabla legal: una plataforma o un contrato pueden exigir más que cualquiera de los cuadrantes. Si dudas entre dos, elige el que informa más, sin convertir la declaración en un muro de texto.
+La divulgación de salud tiene un riesgo propio: la promesa. «Cómo curar la ansiedad en siete días» no es un título que la edición pueda defender con un aviso al final. El editor pide la evidencia de cada afirmación causal y distingue «se asocia con» de «causa», como aprendiste al revisar datos de investigación. Si la autoría afirma más de lo que sus fuentes sostienen, la frase se ajusta o se retira.
 
-### Sesgos: cómo buscarlos en una salida
+### Grados de certeza y cómo escribirlos
 
-Buscar sesgos pide método, porque una salida fluida no los anuncia. Pide a la herramienta que describa a distintas personas y mira quién recibe qué oficio, qué carácter y qué verbo. Lee los ejemplos de un ejercicio generado y cuenta quién hace, quién cuida y quién es atendido. Revisa los nombres y los lugares: si siempre son los mismos, la herramienta está reproduciendo una costumbre. En una traducción, comprueba cómo resolvió un género no marcado en la lengua de partida; a menudo elige el masculino para un cargo y el femenino para otro sin que el original lo diga.
+No todo lo que dice una guía clínica tiene el mismo respaldo. Algunas recomendaciones se basan en estudios sólidos; otras, en el acuerdo de expertos. Las guías suelen declarar el nivel de evidencia o la fuerza de la recomendación con sistemas como GRADE. Si la obra resume una recomendación, conserva el matiz: «se recomienda» y «puede considerarse» no son lo mismo. El corrector que unifica verbos para que suene mejor puede borrar la diferencia sin advertirlo. Fija en la hoja de estilo qué verbos expresan qué grado y revísalos con la autoría.
 
-No bastará con corregir la frase visible. Si detectas un patrón, revisa el resto de las salidas de la misma tarea y cambia la instrucción o el método. Anota en el registro qué encontraste: es información útil para la próxima persona y una prueba de que la supervisión existió.
+### Cifras de riesgo que se entienden
 
-### Cada destinatario necesita una versión
+Decir que algo «duplica el riesgo» asusta y no informa si el riesgo inicial era ínfimo. Las frecuencias naturales, como «de cada mil personas, dos en lugar de una», suelen comprenderse mejor que los porcentajes relativos; Gerd Gigerenzer ha escrito ampliamente sobre este problema. Cuando la obra presenta riesgos, pide el valor absoluto, la población y el periodo, y comprueba que la gráfica no exagere con un eje recortado. El mismo cuidado vale para las pruebas diagnósticas: un resultado positivo no significa siempre enfermedad.
 
-**El autor**, cuando la editorial usa IA sobre su obra, necesita saber antes de que ocurra, con su permiso cuando el contrato o la ley lo exijan. **El equipo** necesita el registro completo para verificar y continuar el trabajo. **El lector** necesita saber lo que afecta su confianza: si hay imágenes generadas, traducciones automáticas revisadas o contenido informativo redactado por una herramienta. **La plataforma o distribuidor** puede pedir datos en campos específicos; sus definiciones de generado y asistido pueden no coincidir con las tuyas. **El financiador o la revista** puede tener exigencias propias.
+### La maqueta como fuente de errores
 
-No copies la misma frase en todas partes. Haz una declaración corta para el lector, una ficha para el equipo y un anexo si lo pide una institución.
+Muchos errores sanitarios nacen en producción. Un cambio de tipografía puede convertir un símbolo de micro en una eme, o perder un signo mayor o menor. Una columna demasiado estrecha parte una cifra y deja la unidad en la línea siguiente. Un editor de textos puede corregir automáticamente un nombre de fármaco a una palabra común. Desactiva las correcciones automáticas en los términos técnicos, añade los nombres al diccionario personalizado y pide una prueba de cotejo específica de símbolos en el PDF final, leyendo cada tabla contra el manuscrito aprobado.
 
-### Un registro que el equipo sí va a usar
+En la versión digital, comprueba que las tablas conserven la relación entre fila y columna al adaptarse a una pantalla estrecha. Si una tabla de dos columnas se apila, una cifra puede quedar junto a la condición equivocada.
 
-El mejor formato es el que se llena sin pereza. Si cada intervención exige media hora de papeleo, la gente dejará de anotar y el registro mentirá por omisión. Empieza con pocas columnas obligatorias, fecha, tarea, herramienta, datos entregados y quién revisó, y deja las demás para los usos de generación o de análisis que afecten a personas. Guarda el archivo junto al proyecto, no en la cuenta personal de nadie, para que sobreviva a un cambio de equipo.
+### Índice de datos críticos
 
-Revisa el registro en un momento fijo, por ejemplo antes de enviar a maqueta. En esa revisión alguien pregunta por cada fila de generación: ¿está verificada?, ¿se declara?, ¿a quién? Lo que no tenga respuesta se resuelve entonces, cuando aún se puede cambiar el texto. Después de imprimir, la misma duda se convierte en una rectificación.
+Mantén, además de las fichas, una tabla maestra con cada dato, su ubicación y su estado: detectado, con fuente, contrastado, validado, comprobado en pruebas. El estado permite responder de un vistazo qué falta antes de imprimir, y bloquear la publicación si queda algo sin validar. Cuando llega una actualización de la fuente, la tabla dice en qué páginas impacta. Esta tabla es el equivalente, en salud, de la tabla de concordancias de la edición jurídica.
 
-### Cómo se redacta para el lector
+### Cómo pedir una revisión que sirva
 
-Una buena frase es concreta y no publicitaria. «La traducción de los capítulos 4 y 5 partió de un borrador generado por un sistema de traducción automática; María Delgado lo revisó íntegramente contra el original» es mejor que «Hecho con tecnología de vanguardia y revisión experta». Indica ubicación: página de créditos, nota al pie de una sección, pie de una imagen. Una imagen generada se indica donde se ve, no solo al final del libro.
+El encargo a la especialista cabe en una página. Dice qué obra es y para quién, qué capítulos revisa, qué datos están marcados y con qué fuente, qué no se le pide, como corregir estilo, y en qué formato devolver: cada observación con página, gravedad y propuesta. Incluye el plazo y cómo consultar dudas. Si hay datos que la autoría sabe que son discutibles, dilo, porque orienta la atención. Al recibir la devolución, responde una por una: aceptada, discutida con la autoría o pendiente, con el motivo. Ese registro protege a todos y permite que la siguiente edición no vuelva a discutir lo ya resuelto.
 
-Evita prometer lo que no garantizas: «sin errores», «totalmente verificado». Di qué se hizo y dónde informar un error.
+Paga y reconoce ese trabajo. Una revisión pedida como favor, sin plazo ni alcance, suele acabar en una lectura rápida y en una firma que aparenta más seguridad de la que hubo.
 
-### Ubicar el aviso donde importa
+### Lo que se promete en la cubierta
 
-Un aviso correcto puede fallar por su sitio. El lector que abre un manual por la mitad no lee la página de créditos. Cuando la intervención afecta a una sección concreta, la nota va allí: al inicio del capítulo traducido, junto a la figura generada, en la ficha del audiolibro narrado con voz sintética. Quien escucha no puede ver un aviso impreso, así que un audio debe decirlo al comenzar. En una ficha de tienda, la información relevante para comprar va visible y no al final.
+El texto de contracubierta y la ficha comercial se escriben a menudo sin pasar por la revisión clínica, y son lo primero que se lee. Frases como «avalado por especialistas», «con las últimas recomendaciones» o «todo lo que necesitas saber» son afirmaciones que alguien debe poder sostener. Di quién revisó, hasta cuándo y qué cubre, o no lo digas. Somete esos textos al mismo cotejo que el interior: un título de capítulo exagerado en una tienda en línea puede circular mucho más que la página cuidadosa que lo matiza. Si ventas propone una frase más contundente, lleva la discusión a la evidencia disponible y registra la decisión.
 
-Tampoco conviene sobrecargar. Si todo el libro repite la misma frase, el lector deja de leerla. Un aviso general en los créditos más notas en los puntos afectados suele funcionar. Lo importante es que la persona pueda encontrarlo antes de fiarse de lo que necesita fiarse.
+### La hoja que se arranca
 
-### Preguntas sensibles
+Muchas guías para cuidadores incluyen una hoja para pegar en la nevera o llevar a la consulta. Esa hoja viaja sola, sin el prólogo, sin los avisos y sin la fecha. Debe bastarse: título claro, para quién es, fecha de revisión, teléfono de emergencia verificado y ninguna cifra que dependa de una explicación que quedó en otra página. Verifica que al fotocopiarla en blanco y negro se sigan distinguiendo las alarmas.
 
-¿Hay que declarar la corrección ortográfica de un procesador de textos? La mayoría la considera herramienta habitual; el umbral está en si el sistema genera contenido. ¿Y una búsqueda que resume resultados? Si el resumen entra en la obra, sí. ¿Y una idea de título propuesta por la máquina y elegida por el autor? Es discutible: si el título es central, muchos preferirían saberlo; si fue una lista de la que se descartó todo, basta el registro. Lo que no vale es cambiar de criterio según convenga.
+### Referencias que el lector pueda seguir
 
-### Cómo se conserva la prueba
+En una obra sanitaria las referencias no son adorno académico: permiten a otra persona comprobar. Cada recomendación importante debe poder rastrearse hasta su fuente, con autoría u organismo, título, año o versión y, en recursos en línea, fecha de consulta. Comprueba que las referencias dicen lo que se les atribuye; abrir una y descubrir que trata de otra población es más frecuente de lo que parece. En una guía para cuidadores, las referencias pueden ir al final de cada capítulo o en un anexo, para no interrumpir la lectura, pero no desaparecer. Añade a cada una una línea que diga para qué sirve, de modo que quien quiera profundizar sepa cuál abrir primero.
 
-El registro interno vale lo que valen las pruebas que lo acompañan. Conviene guardar, cuando sea posible y legítimo, las versiones del texto antes y después de la intervención, las salidas que se aceptaron y las notas de verificación, con fecha y sin datos que no deban conservarse. No es para vigilar a nadie: es para que, si dentro de dos años alguien cuestiona una cifra, puedas saber de dónde salió.
+### Archivo de respaldo
 
-El historial de una conversación con un servicio puede borrarse, cambiar de plan o dejar de estar accesible. No lo trates como archivo. Exporta lo necesario a tu propio sistema, con las precauciones de datos que correspondan. Y decide cuánto tiempo lo guardas, porque conservar indefinidamente también es un riesgo.
+Guarda junto a la obra el expediente completo: fichas, fuentes consultadas con su versión, devoluciones de la especialista, firmas y pruebas cotejadas. Si dentro de un año alguien pregunta por qué una página dice lo que dice, la respuesta debe encontrarse sin depender de la memoria de quien ya no está en el equipo. Define cuánto tiempo se conserva y quién tiene acceso, sobre todo si hay datos personales.
 
-Si trabajas con colaboradores externos, pide el registro en el encargo, con un formato sencillo. Una traductora puede declarar que usó un sistema para un primer borrador y detallar cómo lo revisó. Si nadie lo pidió, después no podrás reconstruirlo. Y si lo pides, ofrece que declararlo no cambie el pago ni el crédito pactados, salvo acuerdo distinto: la penalización empuja a ocultar.
+### Cuándo detener la publicación
 
-### Cuando un autor no quiere declarar
+Hay situaciones en que lo correcto es no publicar todavía: un dato sin fuente que no puede eliminarse, una revisión especialista pendiente, una discrepancia sin resolver o una presión para mantener una afirmación que la evidencia no respalda. Decirlo cuesta, sobre todo con el calendario encima. Acuerda al empezar el proyecto quién tiene autoridad para detenerlo y bajo qué criterios, para que la decisión no dependa de quién se atreva en el último momento.
 
-Algunos temen perder crédito o que el libro se considere menor. La editorial puede explicar que declarar protege al autor ante reclamos y que la falta de declaración, cuando hay contrato o política que la exige, puede tener consecuencias. Si se niega y el uso es sustancial, la editorial puede decidir no publicar. Para eso debe haberlo pactado antes: el contrato o las bases deben decir qué se espera.
+### Abreviaturas y símbolos
 
-Detectar uso de IA con programas es poco fiable y produce falsos positivos. No acuses a nadie con el resultado de un detector. Pregunta, pide el registro y los borradores, y verifica los datos.
+Cada abreviatura es una oportunidad de confusión. Las que ahorran dos letras y obligan a adivinar no compensan en un libro para cuidadores: escribe «cada ocho horas» en lugar de siglas latinas, y «microgramos» con todas las letras. Si la obra es para profesionales y usa abreviaturas, incluye la lista, defínelas en su primera aparición y prohíbe las que la especialista considere propensas a error. Revisa que la misma sigla no tenga dos sentidos en capítulos distintos.
 
-### Responder cuando alguien pregunta
+### Conflictos de interés en la obra
 
-Antes o después de publicar, alguien puede preguntar: «¿esto lo escribió una máquina?». La peor respuesta es la evasiva. Contesta con lo que consta: qué pasajes, qué herramienta, qué revisión y quién responde. Si no lo sabes, dilo y comprométete a averiguarlo en un plazo. No minimices («solo fue un poco») ni exageres la revisión. Si al investigar descubres que se declaró mal, corrige la declaración como cualquier otro dato publicado.
+Un capítulo sobre pañales escrito con apoyo de un fabricante de pañales puede ser excelente, y el lector tiene derecho a saberlo. La obra declara financiación, vínculos de la autoría y de los revisores y cualquier contenido patrocinado. Comprueba que las menciones de productos sean necesarias y que no aparezca solo el de quien financia. El bloque de Ética editorial trata los conflictos de interés con más profundidad.
 
-Conviene preparar esas respuestas en equipo, con una persona designada, para que autor, editorial y comunicación no den tres versiones. El registro interno es la fuente única de la respuesta.
+### Escribir para quien cuida cansado
 
-### Revisar la política
+Quien cuida a otra persona suele leer con sueño, preocupación y poco tiempo. Edita para esa lectura: una idea por párrafo, títulos que sean preguntas reales («¿Qué hago si no quiere comer?»), listas cortas de acciones, espacios para anotar y remisiones claras a cuándo pedir ayuda. Incluye también a quien cuida: reconocer el agotamiento y decir dónde buscar apoyo puede ser parte del libro, con fuentes y servicios verificados y fechados. Un teléfono de ayuda equivocado o desactivado es un dato crítico como cualquier dosis.
 
-Las herramientas y las reglas cambian deprisa. Cualquier política de la editorial debe llevar fecha y una revisión prevista. Anota la fuente consultada de cada exigencia externa. Cuando no puedas verificarla, escribe que está sin verificar.
+### Imágenes y figuras anatómicas
+
+Una fotografía de una postura para levantar a alguien o de una herida puede enseñar y puede engañar. Cada imagen clínica necesita la validación de la especialista, rótulos coherentes con el texto, indicación de lo que no debe hacerse cuando corresponda y consentimiento si muestra a una persona identificable. Un dibujo simplificado puede ser más seguro que una fotografía, porque elimina detalles que distraen. Las flechas deben indicar el movimiento sin ambigüedad y la descripción textual debe bastar para quien no ve la imagen.
+
+Comprueba también que las imágenes representen la diversidad de cuerpos y tonos de piel cuando la observación de un signo dependa de ellos. Una erupción descrita solo como «enrojecimiento» puede no reconocerse en todas las pieles; la revisión especialista puede señalarlo y ampliar la descripción.
+
+### El vocabulario del cuidado
+
+Elige palabras que respeten a la persona cuidada. «Paciente», «la persona mayor», «tu madre» no son intercambiables. Un lenguaje que reduce a alguien a su enfermedad, como «los diabéticos», puede reemplazarse por «las personas con diabetes». Decide la forma en la hoja de estilo, consulta a quienes serán representados cuando sea posible y sé coherente. El respeto también es legibilidad: quien se siente tratado como un objeto lee menos.
 
 ## Ejemplo guiado
 
-### Caso 1: el capítulo de Matías
+### Caso 1: la sanolina
 
-Todo es ficticio. Natalia pide el registro. Matías reconstruye desde el historial las cinco intervenciones y marca lo que no recuerda.
+Todo en este caso es inventado y no debe usarse para nada real.
 
-| # | Tarea | Entrada | Verificación | Qué pasó |
-| --- | --- | --- | --- | --- |
-| 1 | Esquema | Título y público | No aplica | Se reescribió por completo |
-| 2 | Traducción de dos párrafos | Folleto público | Cotejo con original | Se corrigió un término |
-| 3 | Borrador de sección | Instrucciones generales | Contraste parcial | Se rehizo y falta verificar un dato |
-| 4 | Corrección de erratas | Capítulo completo | Lectura final | Se aceptaron cambios menores |
-| 5 | Tres referencias | Tema | Búsqueda de cada una | Una no existía; se eliminó |
+**Detección.** Ramiro busca el nombre del fármaco en todo el manuscrito y encuentra cuatro apariciones: dos dicen «5 mg», una «0,5 g» y una «5mg» sin espacio.
 
-Dos hallazgos incomodan. En la intervención 4 Matías pegó el capítulo completo, que incluía una carta de una familia real citada como ejemplo, con nombres. En la 3 hay una cifra sobre humedad sin fuente. Natalia aplica el método de la primera clase: hechos, afectados, principios. Retira la carta del servicio si es posible, avisa a la familia de acuerdo con lo que la normativa aplicable requiera y verifica la cifra en una fuente de conservación; si no se sostiene, se elimina.
+**Fuente.** La autora cita como fuente una ficha técnica ficticia de la agencia reguladora de Valdemar, versión de marzo de 2026. La ficha indica 5 mg para adultos, con un intervalo mínimo de horas.
 
-Declaración para el lector, antes y después:
+**Contraste.** La cifra «0,5 g» no figura en ningún sitio. Estela explica que copió una tabla de otro medicamento. El error no habría sido detectado leyendo solo esa página, porque 0,5 g parece un número como cualquier otro.
 
-> Antes: «Este libro se ha beneficiado de la inteligencia artificial».
+**Registro.** La ficha anota: dato, página, fuente y versión, población adulta, comprobó Ramiro, validó la médica revisora ficticia Dra. Ríos, fecha 27 de diciembre de 2026.
 
-> Después: «En la preparación del capítulo sobre conservación se usó un asistente de texto para proponer un borrador de una sección y traducir dos párrafos de una fuente pública. El autor reescribió la sección y contrastó los datos; el responsable del contenido es Matías Salazar. Si detectas un error, escríbenos».
+**Decisión de edición.** Estela y la revisora deciden que la guía para cuidadores no incluya cifras de dosis: «Dé la cantidad que figura en la receta o la ficha de su medicamento. Si no coincide con lo que recuerda, no la adivine: llame a la farmacia o al médico».
 
-La versión interna es más larga e incluye la tabla, la incidencia de la carta y la referencia inexistente.
+**Antes y después.** Antes: «Sanolina 5 mg cada 8 horas para el dolor». Después, en la ficha de la persona cuidada que el libro propone completar: «Medicamento (escrito en la receta): ____. Cantidad y horario (copiados de la receta): ____. Quién lo indicó: ____».
 
-### Caso 2: una decisión sobre una imagen
+### Caso 2: la señal de alarma enterrada
 
-Para la portada de un libro de cuentos, la diseñadora propone una imagen generada. Debe responderse: ¿permite la licencia del servicio el uso comercial previsto?, ¿la imagen imita un estilo o personaje reconocible?, ¿la ilustradora cuyo trabajo quizá se sustituye fue considerada?, ¿se indica al lector? La editorial decide encargar la portada a una ilustradora y usar la imagen generada solo como referencia de composición, registrada. La decisión combina derechos, condiciones de trabajo y transparencia, no solo estética.
+El capítulo sobre caídas termina, tras tres páginas, con «si hay pérdida de conocimiento, acuda al médico». Ramiro propone, y la revisora aprueba, un recuadro al principio del capítulo: «Llame a emergencias si la persona no responde, no puede moverse o se golpeó la cabeza y está confundida», con el número del país. El contenido del recuadro lo validó la especialista; la posición la decidió la edición pensando en cómo se lee en una crisis.
 
-### Caso 3: el manuscrito puntuado
+### Caso 3: la tabla que se desplazó
 
-Una editorial recibe doscientas propuestas. Un miembro del equipo, con buena intención, carga los resúmenes en un sistema para que los ordene por «potencial comercial». Los últimos ni se leen. Una autora pregunta por qué su libro fue rechazado en tres días.
+En la prueba de imprenta, la tabla ficticia de horarios de la persona cuidada tiene tres columnas: momento del día, medicamento y observaciones. Al reducir el cuerpo para que cupiera, una fila se partió y la observación «con comida» quedó al lado del medicamento de la noche en lugar del de la mañana. El manuscrito estaba correcto y validado.
 
-Aplica el método. Hechos: el orden lo produjo una herramienta con un criterio que nadie definió. Afectados: autoras que entregaron su resumen sin saberlo, la editorial y los libros que no encajan en el patrón. Principios: trato justo, transparencia, confidencialidad. Alternativas: seguir, usar la herramienta solo para agrupar por tema, o volver a la lectura humana con rúbrica. La editorial decide no usar puntuaciones para descartar, permitir agrupar por tema, informar en las bases de recepción y releer por una persona los rechazados. Además revisa si podía cargar los resúmenes según su política de datos. La respuesta a la autora dice la verdad: hubo una herramienta, se corrigió el procedimiento y su propuesta se volverá a leer.
+Ramiro lo detecta porque su lista de pruebas exige releer cada tabla fila por fila contra el original aprobado, en voz alta y con una segunda persona. Pide al maquetador que la tabla no se pueda partir entre columnas ni páginas y que, si no cabe, se divida en dos tablas con encabezados repetidos. La revisora vuelve a firmar esa página. El dato de la ficha pasa de «validado» a «comprobado en pruebas» solo después.
 
 ## Práctica
 
-**Objetivo.** Completar `declaracion-uso-ia.md` de un proyecto real o inventado.
+### Taller: lista de verificación de datos críticos
 
-**Materiales.** La plantilla de declaración de uso de IA del repositorio, un proyecto con al menos cuatro usos, los archivos de salida si existen.
+**Materiales.** Un texto divulgativo de salud inventado por ti o un fragmento público que solo analizarás (sin publicar correcciones como médicas), una hoja de cálculo y, si es posible, una persona con formación sanitaria.
 
-**Tiempo.** Unas dos horas.
+**Tiempo.** Unas tres horas. No elabores recomendaciones reales.
 
-1. Lista todos los momentos en que se usó una herramienta, incluidos los pequeños (20 minutos).
-2. Rellena una fila por intervención con lo que puedas documentar; marca lo desconocido (30 minutos).
-3. Revisa qué datos salieron del equipo y con qué permiso (15 minutos).
-4. Verifica al menos tres datos o referencias producidos o usados (25 minutos).
-5. Clasifica cada uso en el cuadro y decide qué se declara (10 minutos).
-6. Redacta dos declaraciones: una para el lector y otra para el equipo (20 minutos).
+1. **Marcar (25 min).** Subraya cada dato crítico y clasifícalo con la figura 2.
+2. **Fichas (45 min).** Una por dato con los campos del caso 1.
+3. **Fuentes (30 min).** Localiza qué fuente oficial correspondería y anota cuáles no pudiste consultar.
+4. **Consistencia (20 min).** Busca cada nombre y unidad en todo el texto.
+5. **Tabla (25 min).** Rediseña una tabla para que se lea sin confusión.
+6. **Avisos (20 min).** Aviso de uso, fecha de revisión y vía de reporte.
+7. **Revisión (15 min).** Simula la devolución a la autoría con dudas priorizadas.
 
-**Entregables.** `declaracion-uso-ia.md` y `declaracion-lector.txt`. No pegues en una herramienta externa datos reales de terceros para hacer la práctica.
+**Entregables.** `verificacion-datos-criticos.md`, `dudas-para-especialista.md` y `aviso-y-fecha.md`.
 
 ## Ejercicios
 
-### 1. Clasifica
+### 1. Caza de unidades
 
-(a) Sugerir sinónimos. (b) Redactar la contraportada. (c) Puntuar manuscritos recibidos. (d) Resumir actas de reunión con nombres.
+En un párrafo con diez cifras, encuentra las ambigüedades.
 
-**Criterio de aceptación:** tipo de uso, riesgo y control. **Pista:** (c) es análisis con efecto sobre personas; (d) pone el problema en los datos.
+**Criterio de aceptación:** cada cifra queda con unidad, población y condición o marcada pendiente. **Pista:** mira comas, puntos y «unidades».
 
-**Pista ampliada para la clasificación.** En cada caso escribe qué pasaría si la herramienta se equivocara y quién lo notaría primero. Si nadie lo notaría hasta que el daño esté hecho, como en una puntuación que descarta manuscritos, el control debe ser mayor que en una lista de sinónimos que tú mismo vas a leer.
+### 2. Pares parecidos
 
-### 2. Frase honesta
+Inventa tres pares de nombres ficticios fáciles de confundir y propón controles.
 
-Mejora «Revisado por expertos y potenciado con IA».
+**Criterio:** cada control es comprobable. **Solución comentada:** destacar letras distintas ayuda, pero la búsqueda sistemática y la validación son el control real.
 
-**Criterio:** dice tarea, quién revisó y dónde reportar errores, sin adjetivos de venta. **Solución comentada:** si no sabes quién revisó, no puedes escribirlo.
+### 3. Tabla segura
 
-**Cómo saber si tu frase es honesta.** Entrégasela a alguien que no participó y pregunta qué cree que hizo la máquina y qué hizo una persona. Si su respuesta no coincide con el registro, la frase sugiere algo distinto de lo ocurrido, aunque cada palabra sea cierta. Reescribe hasta que coincida.
+Rediseña una tabla con nota al pie peligrosa.
 
-### 3. Referencia fantasma
+**Criterio:** la condición de seguridad está en la fila. **Pista:** imagina que alguien recorta solo la tabla.
 
-Explica cómo comprobarías una referencia que parece real.
+### 4. Discrepancia entre fuentes
 
-**Criterio:** busca en catálogo o fuente del editor y abre el texto. **Pista:** comprobar el título no basta: puede existir otro autor o año.
+Redacta la nota que enviarías cuando dos fuentes no coinciden.
 
-**Pista para la comprobación de la referencia.** Anota dónde la buscaste, qué encontraste y en qué página o apartado está el dato que la obra le atribuye. Una referencia que existe pero no dice lo que se le hace decir es tan dañina como una inventada, y solo se descubre leyendo el pasaje citado.
+**Criterio:** expone ambas, con fecha y población, sin elegir. **Pista:** pregunta qué diferencia podría explicarlas.
 
-### 4. Umbral
+### 5. Aviso honesto
 
-Redacta el umbral de una editorial de manuales escolares.
+Reescribe un descargo largo en menos de cincuenta palabras.
 
-**Criterio:** dice qué se declara siempre, qué no y quién decide los casos dudosos. **Pista:** el riesgo es alto por el público.
-
-**Cómo afinar el umbral.** Prueba tu regla con tres casos límite: un ejercicio generado que un docente corrigió a fondo, un título elegido de una lista propuesta por la herramienta y un resumen automático usado solo para que el equipo decida. Si dos personas responden distinto sobre si se declara, falta una frase que lo resuelva.
-
-### 5. Datos que no salen
-
-Escribe una regla de qué no puede cargarse en herramientas externas.
-
-**Criterio:** incluye manuscritos inéditos sin permiso, datos personales e informes confidenciales. **Pista:** prevé excepciones autorizadas y por quién.
-
-**Orientación para la regla de datos.** Escribe la regla como una pregunta que cualquiera pueda contestar antes de pegar algo: «¿Esto es público o tengo permiso escrito para entregarlo a este servicio?». Si la respuesta no es un sí claro, no se carga. Añade quién autoriza una excepción y cómo queda constancia.
-
-### 6. Conversación difícil
-
-Un autor dice que no quiere declarar un borrador generado.
-
-**Criterio:** explica razones, pacto previo y alternativas sin acusar. **Pista:** vuelve al contrato.
+**Criterio:** dice para quién, qué no sustituye y cuándo consultar. **Pista:** evita lenguaje defensivo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Declaración genérica | No hubo registro | Anotar tarea, herramienta y revisión |
-| «Revisado» sin lectura | Volumen excesivo | Ajustar la cantidad generada a lo verificable |
-| Referencias sin abrir | Confianza en el formato | Comprobar cada una en la fuente |
-| Manuscritos pegados en servicios | Comodidad | Regla de datos y permiso previo |
-| Aviso solo al final del libro | Se cumple de forma mínima | Indicar junto al contenido afectado |
-| Acusar con un detector | Se cree que detecta | Pedir registro y contrastar datos |
+| Cifra sin unidad o ambigua | Se copió sin revisar | Unidad siempre, convención única |
+| Dos dosis distintas del mismo fármaco | Sin búsqueda en todo el texto | Índice de datos y cotejo global |
+| Fuente sin fecha | Ficha incompleta | Versión y fecha de consulta obligatorias |
+| Alarma al final del capítulo | Se ordenó por lógica del tema | Recuadro visible al principio |
+| Revisor que solo «lee por encima» | Sin instrucciones ni fichas | Encargo claro con datos marcados |
+| Tabla rota en la maqueta | No se releyó en pruebas | Cotejo de tablas en cada prueba |
 
-El error más grave es la referencia inventada que llega al libro. Destruye la confianza y obliga a rectificar. Se evita con una regla simple: ninguna fuente entra sin que alguien la haya visto.
-
-El segundo, la declaración como adorno. Si nadie puede saber qué se hizo, no hay transparencia. Si el equipo no puede reconstruir una decisión, no hubo control.
-
-Un tercer fallo aparece cuando la política se redacta para una sola herramienta. Dentro de un año habrá otra, o la misma cambiará de funciones, y la regla quedará muda. Redacta por tareas y por riesgos, no por marcas: «no se carga material inédito sin permiso» sigue valiendo aunque el servicio cambie de nombre.
+El error más peligroso es la cifra verosímil y equivocada, porque no provoca sospecha. La defensa es comparar contra la fuente y no confiar en que «suena bien». El segundo, la población equivocada: un dato correcto para quien no es el lector.
 
 ## Autoevaluación
 
-**1. ¿Qué cinco datos hacen útil una declaración?**
+**1. ¿Por qué un decimal mal puesto es especialmente peligroso?**
 
 <details><summary>Respuesta</summary>
 
-Herramienta, tarea, datos usados, supervisión y responsable. Con ellos el destinatario puede ajustar su confianza.
+Porque puede multiplicar o dividir la cantidad por diez o más sin que la frase parezca incorrecta, y solo se detecta comparando con la fuente.
 
 </details>
 
-**2. ¿Por qué distinguir asistencia de generación?**
+**2. ¿Qué datos registra la ficha de un dato crítico?**
 
 <details><summary>Respuesta</summary>
 
-Porque cambia cuánto del contenido es humano y qué verificación y aviso hacen falta.
+El dato, su ubicación, fuente y versión, población y condiciones, fecha de consulta, quién comprobó y quién validó.
 
 </details>
 
-**3. ¿Qué haces con un dato generado sin fuente?**
+**3. ¿Qué haces si dos fuentes reputadas discrepan?**
 
 <details><summary>Respuesta</summary>
 
-Verificarlo en una fuente fiable o eliminarlo. No se publica como hecho.
+Documentar ambas y trasladar la decisión a la autoría clínica y a la revisión especializada; no elegir por cuenta propia.
 
 </details>
 
-**4. ¿Puede figurar la IA como autora?**
+**4. ¿Por qué releer en pruebas si ya se verificó el manuscrito?**
 
 <details><summary>Respuesta</summary>
 
-En las recomendaciones del ICMJE, no, porque no puede responder del trabajo. La responsabilidad recae en personas; otras entidades tienen sus reglas, que hay que verificar.
+Porque la maquetación puede desplazar filas, perder signos o separar cifras de unidades.
 
 </details>
 
-**5. ¿Por qué no basta un detector para acusar?**
+**5. ¿Basta un descargo de responsabilidad para publicar con datos sin verificar?**
 
 <details><summary>Respuesta</summary>
 
-Porque sus resultados son poco fiables y producen falsos positivos; hay que revisar evidencias y datos.
+No. El aviso informa de límites; no sustituye la verificación ni reduce el daño que puede causar un dato falso.
 
 </details>
 
-**6. ¿Qué información necesita un autor cuando la editorial usa IA sobre su obra?**
+**6. ¿Cómo puede un caso sin nombre identificar a alguien?**
 
 <details><summary>Respuesta</summary>
 
-Qué herramienta, para qué, con qué datos y condiciones, antes de hacerlo y con su permiso si corresponde.
+La combinación de edad, lugar, fecha y condición poco frecuente puede bastar. Hay que anonimizar con cuidado o usar casos compuestos declarados.
 
 </details>
 
-**7. ¿Por qué fechar la política?**
+**7. ¿Por qué a veces conviene no publicar cifras de dosis en una guía para cuidadores?**
 
 <details><summary>Respuesta</summary>
 
-Porque herramientas, condiciones y exigencias cambian, y la fecha permite saber qué se sabía y cuándo revisar.
-
-</details>
-
-**8. ¿Qué riesgo tiene generar más de lo que se puede revisar?**
-
-<details><summary>Respuesta</summary>
-
-Que la supervisión declarada sea ficticia y entren errores o sesgos sin que nadie responda con conocimiento.
+Porque dependen de la persona y la prescripción, y una cifra general puede aplicarse donde no corresponde. La decisión la toman la autoría y la revisión clínica.
 
 </details>
 
@@ -387,72 +361,77 @@ Que la supervisión declarada sea ficticia y entren errores o sesgos sin que nad
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| IA generativa | generative AI | Sistemas que producen texto, imagen, audio o código. |
-| Asistencia | assistance | La persona produce y la herramienta ayuda. |
-| Generación | generation | La herramienta produce contenido que se usa. |
-| Declaración de uso | disclosure statement | Informe de herramienta, tarea, datos, supervisión y responsable. |
-| Alucinación | hallucination | Salida verosímil que es falsa o inventada. |
-| Supervisión humana | human oversight | Revisión descrita y posible por una persona responsable. |
-| Umbral de declaración | disclosure threshold | Criterio que decide qué usos se informan y cuánto. |
+| Dato crítico | critical data point | Dato cuyo error puede causar daño. |
+| Denominación común internacional | international nonproprietary name | Nombre único y público de una sustancia farmacéutica. |
+| Posología | dosage | Cantidad, frecuencia y duración de una pauta. |
+| Contraindicación | contraindication | Situación en la que un tratamiento no debe usarse. |
+| Ficha técnica | summary of product characteristics | Documento autorizado que describe un medicamento. |
+| Revisión especialista | expert review | Lectura independiente por profesional competente. |
+| Fecha de revisión | review date | Última fecha en que se verificó el contenido. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `declaracion-uso-ia.md`: declaración de uso de IA completa de un proyecto con tareas, supervisión y datos.
+El artefacto es `verificacion-datos-criticos.md`: lista de verificación de datos críticos con fuente, revisor y fecha.
 
 Lista de verificación:
 
-- Cada intervención tiene herramienta, propósito, entrada, verificación y decisión.
-- Se indican datos cargados, servicio y condiciones conocidas.
-- Las referencias y cifras se comprobaron.
-- Hay responsable con nombre.
-- Existe una versión para lector, concreta y sin publicidad.
-- Se señala lo desconocido como desconocido.
+- Cada dato crítico del fragmento tiene ficha.
+- Unidades, población y vía constan.
+- Se buscaron nombres y cifras en todo el texto.
+- Las discrepancias están registradas y sin resolver por el editor.
+- Hay revisor identificado, o el estado dice «pendiente de validación».
+- El aviso y la fecha de revisión son visibles.
+- El ejemplo está marcado como ficticio.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Registro | Generalidades | Filas completas | Incluye lo descartado |
-| Verificación | Dice «revisado» | Describe el método | Se puede repetir |
-| Declaración | Promocional | Concreta | Adaptada al destinatario y ubicada |
+| Detección | Solo dosis | Dosis, unidades, población | Además alarmas y nombres parecidos |
+| Trazabilidad | Sin fecha | Fuente y fecha | Fuente, versión, verificador y validador |
+| Seguridad de diseño | Tabla confusa | Tabla legible | Probada con personas del público |
 
 ## Límites
 
-No se indica qué exige ninguna plataforma o editorial concreta, salvo lo señalado sobre el ICMJE, que es un ámbito biomédico. Las obligaciones legales sobre transparencia de contenido generado varían por país y están cambiando; verifica la ley aplicable y la fecha. No es asesoría legal.
+No aprendes medicina ni enfermería, y nada de esta clase es información clínica. No sustituye atención profesional. Las normas sobre publicidad de medicamentos, datos de salud y productos sanitarios varían y requieren asesoría.
 
-No se cubre el funcionamiento interno de los modelos ni la evaluación de herramientas concretas, que verás en la parte sobre IA. Sobre ética y sostenibilidad, el uso de servicios de IA tiene costos de energía difíciles de medir; no hagas afirmaciones sin datos. En accesibilidad, la declaración debe ser texto legible, no solo un icono, y las imágenes generadas necesitan texto alternativo como cualquier otra. En derechos, no uses herramientas para imitar a un autor o ilustrador vivo sin permiso.
+La inteligencia artificial puede producir cifras, referencias y contraindicaciones falsas con apariencia experta. No debe ser fuente ni validador de un dato clínico. Si se usa en tareas de forma, declara el uso y no introduzcas datos de pacientes.
 
-### ¿Y si la IA se usó solo para una idea que descarté?
+### ¿Puede incluirse una experiencia personal de la autora?
 
-Anótalo en el registro interno. Normalmente no requiere aviso al lector, salvo que una norma o contrato lo exija.
+Puede, si se presenta como experiencia y no como recomendación general, y si no contradice las fuentes sin decirlo. La especialista debe revisar que no induzca a imitar algo arriesgado.
 
-### ¿Cómo declarar una herramienta integrada que no explica qué hace?
+### ¿Sirve probar el libro con cuidadores si el contenido ya está validado?
 
-Di lo que sabes: el nombre del programa, la función que activaste, la fecha y que no constan más detalles. Luego refuerza la verificación del resultado completo, porque no puedes apoyarte en entender el proceso. Si la función afecta contenido sensible y no puedes saber qué hizo con tus datos, lo prudente es desactivarla.
+Sí, porque miden cosas distintas. La validación clínica dice que el contenido es correcto; la prueba dice si la persona lo encuentra, lo entiende y sabe cuándo pedir ayuda. Un dato correcto mal entendido sigue siendo un riesgo.
 
-### ¿Puedo declarar «sin IA»?
+### ¿Qué pasa si la recomendación cambia justo después de publicar?
 
-Solo si puedes sostenerlo, incluyendo servicios integrados en tus programas. Una afirmación falsa de no uso es peor que no decir nada.
+Se evalúa con la autoría y la especialista si el cambio afecta a la seguridad. Si afecta, se publica una corrección visible, se avisa a quienes venden y, si hace falta, se retira la obra. Si no, se anota para la próxima edición con su fecha.
+
+### ¿Puede un editor sin formación sanitaria trabajar en estas obras?
+
+Sí, en su función editorial: trazabilidad, coherencia, forma, alertas y gestión de revisiones. No puede validar el contenido clínico, y debe decirlo con claridad. Saber preguntar y negarse a publicar lo que no tiene respaldo es parte de su competencia.
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors (ICMJE), *Recommendations*, apartado sobre autoría y contribución, https://www.icmje.org. Qué respalda: declaración del uso de tecnologías asistidas por IA, ubicación y que la IA no puede ser autora (oficial, consultada el 2026-12-27).
-- Committee on Publication Ethics (COPE), posición sobre autoría y herramientas de IA. Qué respalda: la responsabilidad humana y la declaración en publicación académica (sugerida, no consultada en esta versión).
-- UNESCO, *Recomendación sobre la ética de la inteligencia artificial*, 2021. Qué respalda: principios de transparencia y supervisión humana en sistemas de IA (sugerida, no consultada en esta versión).
-- National Institute of Standards and Technology (EE. UU.), *AI Risk Management Framework*. Qué respalda: un marco para identificar y gestionar riesgos de sistemas de IA (sugerida, no consultada en esta versión).
-- Reglamento de Inteligencia Artificial de la Unión Europea. Qué respalda: la existencia de obligaciones de transparencia en ciertos casos; verificar alcance y vigencia (sugerida, no consultada en esta versión).
+- Organización Mundial de la Salud, programa de denominaciones comunes internacionales, https://www.who.int/teams/health-product-and-policy-standards/inn. Qué respalda: qué son los nombres genéricos únicos y para qué sirven (oficial, consultada el 2026-12-27).
+- Agencia reguladora de medicamentos del país de la obra, fichas técnicas y prospectos autorizados. Qué respalda: la información oficial de cada medicamento (sugerida, no consultada en esta versión).
+- Institute for Safe Medication Practices, recomendaciones sobre abreviaturas y notación propensas a error. Qué respalda: evitar ceros sobrantes y abreviaturas confusas (sugerida, no consultada en esta versión).
+- International Committee of Medical Journal Editors, *Recommendations*. Qué respalda: la declaración de conflictos de interés y la responsabilidad de autoría (sugerida, no consultada en esta versión).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: no depender solo del color y ofrecer alternativas (oficial, consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en la parte IA aplicada al ecosistema editorial, continúa Transparencia y trato con autores y completa Integridad académica y autoría con la responsabilidad sobre la asistencia automática. Se conecta con Gestión de errores y rectificación pública cuando un fallo de la herramienta ya se publicó.
+Se une a Edición técnica: manuales y documentación, a Verificación de datos y citas y a Ética editorial: principios. La idea de fecha de corte viene de Edición jurídica y legislativa.
 
-El siguiente paso es Sostenibilidad ambiental del libro. Pasarás de informar sobre tus herramientas a preguntar qué costos ambientales tienen tus decisiones de producción. Guarda `declaracion-uso-ia.md` como modelo para la política institucional.
+El siguiente paso es Edición de libros de cocina y estilo de vida. Allí el daño posible es menor en general, pero aparece un riesgo muy concreto, los alérgenos, y una exigencia que ya conoces: que alguien pueda seguir las instrucciones y obtener lo prometido.
 
 ---
 
 <div align="center">
 
-**[← Clase 48.07](../../48/07/README.md) · [📘 Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.09 →](../../48/09/README.md)**
+**[← Clase 48.07](../../48/07/README.md) · [📘 Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 48.09 →](../../48/09/README.md)**
 
-[⏮ Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [Bloque 49 ⏭](../../../partes/49-evaluacion-portafolio-y-simuladores.md)
+[⏮ Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [Bloque 49 ⏭](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

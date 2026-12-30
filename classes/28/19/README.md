@@ -1,327 +1,397 @@
 <div align="center">
 
-# 📗 Clase 28.19 — Integridad: plagio, fabricación y revistas depredadoras
+# 📗 Clase 28.19 — Descubribilidad en buscadores y catálogos
 
-**Bloque 28 · Publicación científica y editorial académica · clase 19 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 19 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.18](../../28/18/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.20 →](../../28/20/README.md)**
+**[← Clase 28.18](../../28/18/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.20 →](../../28/20/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-En Indicadores bibliométricos y su crítica viste que cuando una cifra decide carreras, algunas personas la persiguen con malas artes. Antes, en Citas, referencias y gestores bibliográficos, apareció la cita descuidada, y en Figuras, tablas y datos suplementarios, la tentación de ajustar una imagen. Ahora reunimos todo eso bajo un nombre: integridad.
+Has trabajado palabras clave y categorías en tiendas, la sinopsis y el SEO, la calidad de los datos, los metadatos internos y el control de nombres. Todo apuntaba a una misma pregunta: cuando alguien busca, ¿aparece tu libro? En esta clase la respondes con una prueba, no con una intuición.
 
-El caso conductor es ficticio. *Cuadernos de Cuencas* recibe dos asuntos el mismo mes. Una persona avisa por correo de que un artículo publicado hace un año reproduce varios párrafos de un informe institucional sin citarlo. Y un investigador, Efraín Huilcapán, pregunta a Tomasa Quilodrán si conoce una revista que le ha invitado a publicar en una semana y le ofrece figurar como coautor en otro trabajo por una cuota. Ximena Antilef, editora técnica, tiene que ayudar a responder a ambos sin acusar a nadie sin prueba.
+El caso es inventado. Javier Lagos ha publicado *Pan de masa madre en casa*. Está convencido de que su ficha es buena porque, al escribir el título exacto en la tienda donde lo vende, el libro aparece el primero. Su prima, que hornea desde hace un año, buscó «por qué no me sube el pan de masa madre» y no lo vio. Tampoco está en el catálogo de la biblioteca de su ciudad con ese título.
 
-Aprenderás a distinguir error de mala conducta, a reconocer plagio, fabricación, falsificación, manipulación de imágenes y problemas de autoría, a evaluar revistas dudosas y a actuar ante una sospecha con prudencia. Producirás una lista de verificación para evaluar una revista y un caso de integridad analizado.
-
-El tema toca reputaciones de personas reales. Los casos de esta clase son inventados a propósito.
+Vas a producir `prueba-busqueda.md`: diez consultas, los resultados anotados en condiciones declaradas y una lista de mejoras propuestas, priorizada.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir error honrado, práctica cuestionable y mala conducta.
-2. Reconocer las formas principales de falta: plagio, autoplagio, fabricación, falsificación, autoría ficticia o comprada.
-3. Interpretar un informe de similitud sin confundirlo con un veredicto.
-4. Evaluar una revista con criterios verificables y detectar señales de revista depredadora.
-5. Actuar ante una sospecha con un procedimiento que proteja a todas las partes.
-6. Redactar comunicaciones que describan hechos sin acusar.
-7. Proponer medidas de prevención en el flujo editorial.
+1. Descomponer la descubribilidad en condiciones verificables: existencia, recogida, comprensión, coincidencia y elección.
+2. Distinguir búsquedas de un libro conocido, por necesidad y de exploración, y diseñar consultas para cada una.
+3. Ejecutar una prueba de búsqueda reproducible con condiciones registradas.
+4. Explicar qué son los datos estructurados en una página web y qué no garantizan.
+5. Atribuir un resultado a causas plausibles sin prometer posiciones.
+6. Proponer mejoras ordenadas por esfuerzo y efecto esperado, con una forma de comprobarlas.
 
 ## Por qué importa
 
-El sistema científico se sostiene en una confianza que no puede verificarse entera. Los lectores dan por hecho que los datos se obtuvieron, que las imágenes muestran lo que dicen, que quienes firman trabajaron y que la revista evaluó. Cuando se descubre una falta, el daño excede a un artículo: se duda de los que lo citaron, de la revista y de la institución.
+Un libro que existe pero no se encuentra está, para casi todos los efectos, fuera de la conversación. Y la causa rara vez es única. Puede que la palabra que usa el lector no esté en ninguna parte de tu ficha; que esté, pero en un campo que el sistema no consulta; que el sistema no tenga la ficha actualizada; o que aparezca y nadie la elija porque la descripción no dice para quién es.
 
-Las consecuencias pueden ser también muy concretas. Un resultado fabricado puede orientar decisiones sobre salud, obras o recursos. Una persona que publica en una revista sin revisión real puede pagar y perder la posibilidad de publicar ese trabajo en otra. Una acusación mal hecha puede arruinar a alguien inocente.
-
-Quien edita está en un lugar incómodo y útil: ve patrones que otros no ven, tiene que actuar y no es juez ni policía. Su deber es proteger el registro y el proceso justo.
+También importa lo que no puedes saber. Los sistemas de búsqueda no publican cómo ordenan exactamente los resultados, cambian sin avisar y personalizan según quien busca. Quien te promete «la primera posición» promete algo que no controla. Lo que sí controlas es que el dato exista, sea cierto y esté donde se busca.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Plagio | Apropiación de ideas o palabras sin crédito | Atenta contra la autoría y engaña al lector |
-| Fabricación y falsificación | Datos inventados o alterados | El conocimiento resulta falso |
-| Autoría | Quién firma y por qué | Reparte crédito y responsabilidad |
-| Revista depredadora | Cobro sin revisión ni transparencia | Engaña a autores y contamina el registro |
-| Procedimiento | Pasos para sospechas | Protege a quien avisa y a quien es señalado |
+| Existencia del dato | El término o hecho está escrito en algún sitio | Sin él no hay coincidencia posible |
+| Recogida | El sistema lo recibe o rastrea | Un dato no recogido no cuenta |
+| Estructura | El sistema distingue qué es cada cosa | Permite mostrarlo y filtrarlo |
+| Lenguaje del lector | La consulta usa sus palabras | Une la necesidad con la ficha |
+| Medición | Prueba repetida en condiciones anotadas | Separa efecto de impresión |
 
 ## La idea, paso a paso
 
-### Error, práctica cuestionable y mala conducta
+### Qué es la descubribilidad
 
-No todo problema es fraude. Un **error honrado** es una equivocación sin intención de engañar: una fórmula mal copiada, una muestra confundida. Puede ser grave para el resultado, y aun así no es mala conducta. Las **prácticas cuestionables** son conductas que debilitan la confianza sin encajar claramente en lo que se define como fraude: omitir resultados incómodos, partir un estudio en trozos para publicar más, firmar sin haber contribuido. La **mala conducta** en sentido estricto suele definirse como fabricación, falsificación y plagio, aunque las definiciones y los procedimientos varían entre países e instituciones.
+La **descubribilidad** es la probabilidad práctica de que una persona que podría querer un libro llegue a él a través de los medios donde busca. No es lo mismo que la visibilidad de una campaña, ni que las ventas. Un libro puede ser muy fácil de encontrar por su título y casi imposible de descubrir por su tema.
 
-![Cuatro cuadrantes que cruzan error honrado o conducta deliberada con efecto leve o grave sobre el registro, para elegir la respuesta adecuada](../../../assets/diagramas/clases/28-19-1.svg)
+![Secuencia de cinco etapas por las que un libro debe pasar para aparecer: existir, estar recogido, ser entendido, coincidir y ser elegido](../../../assets/diagramas/clases/28-19-1.svg)
 
-La matriz separa dos preguntas que se suelen mezclar: ¿hubo intención?, ¿cuánto se daña el registro? Sostiene que un error sin mala fe puede exigir una retractación, porque el registro debe ser correcto. Deja de valer como guía de culpa: la intención la determina una investigación con garantías, no la impresión de quien edita.
+La secuencia muestra las condiciones encadenadas. Sostiene que un fallo en cualquiera corta el recorrido, y que por eso conviene diagnosticar en orden: no tiene sentido pulir la descripción si la ficha no ha llegado al catálogo. No representa un algoritmo: los sistemas mezclan señales de muchas clases y algunas, como el comportamiento de otros compradores, no dependen de tus metadatos.
 
-### Por qué ocurre
+### Tres formas de buscar
 
-Entender las causas no excusa la falta, pero ayuda a prevenirla. Hay presiones reales: publicar para conservar un empleo, para graduarse o para acceder a fondos; plazos que no dejan margen; jefaturas que esperan resultados positivos; culturas de laboratorio en las que se aprende que cierta firma se regala. También hay ignorancia: personas que nunca recibieron formación sobre cómo citar, qué se puede ajustar en una imagen o quién merece figurar como autor. Y hay quienes actúan con cálculo, conscientes de lo que hacen.
+![Comparación entre buscar un libro conocido, buscar por tema y explorar sin una meta precisa](../../../assets/diagramas/clases/28-19-2.svg)
 
-La distinción importa para la respuesta. Una persona que no sabía que reutilizar su propio texto requiere aviso necesita una explicación y una corrección; una organización que fabrica artículos requiere investigación y coordinación con otras revistas. Tratar ambos casos igual es injusto en un extremo e ingenuo en el otro. Las revistas pueden reducir las causas que dependen de ellas: instrucciones claras, ejemplos, tiempos realistas para correcciones y ningún premio a la cantidad por sí sola.
+La comparación distingue tres intenciones que piden datos distintos. Sostiene que una sola ficha debe servir a las tres y que las pruebas deben incluirlas todas. Deja de valer como categorías puras: una persona empieza explorando, recuerda medio título y termina en una búsqueda precisa.
 
-### Plagio
+Quien busca un **libro conocido** escribe el título, el autor o el ISBN, a veces con errores. Importan la coincidencia exacta, las formas de nombre y que no haya fichas duplicadas. Quien busca **por necesidad** escribe su problema: «pan sin amasar», «cuento para niño que no quiere dormir». Importan las palabras de la descripción, las palabras clave y la materia. Quien **explora** entra en una categoría o sigue una serie. Importan la clasificación, los datos de serie y que la portada y el título se entiendan en miniatura.
 
-**Plagiar** es presentar como propias ideas, palabras, datos o imágenes de otra persona. Incluye copiar texto sin comillas ni cita, parafrasear muy de cerca sin reconocer la fuente, usar un argumento ajeno como si fuera propio o reutilizar una figura sin crédito. La traducción sin atribuir también es plagio: cambiar de lengua no cambia el origen.
+### El lenguaje del lector
 
-No toda coincidencia es plagio. Una frase hecha, el nombre de un método, una definición normativa citada o la descripción casi obligada de un instrumento pueden repetirse sin problema. El contexto y la cantidad importan.
+La mayor parte de las faltas de coincidencia se deben a que la ficha habla como el editor y la persona habla como la persona. Javier escribió «fermentación natural y desarrollo del gluten»; su prima escribió «no sube». Ambas cosas hablan de lo mismo.
 
-El **autoplagio** o reutilización de texto propio consiste en volver a publicar material sin avisar, como si fuera nuevo. Puede tener excepciones acordadas, por ejemplo una traducción autorizada con indicación expresa del original, o la reutilización de una descripción de método con cita. La **publicación duplicada** es presentar el mismo estudio en dos revistas sin decirlo, y distorsiona lo que se sabe: quien suma estudios contará el mismo dos veces.
+Para recoger ese lenguaje, pregunta a lectores reales cómo buscarían, mira las preguntas que te hacen en presentaciones o talleres, fíjate en las sugerencias de autocompletado de los buscadores, sabiendo que varían según quién y desde dónde, y revisa qué dicen reseñas de libros parecidos, sin copiar texto. Anota las frases con su origen.
 
-### Casos fronterizos de plagio
+Después incorpóralas **donde sea verdad**. Si el libro no resuelve por qué no sube el pan, no uses esa frase para atraer. Si lo resuelve en un capítulo, dilo en la descripción: «incluye un capítulo sobre las causas de que la masa no suba». Es una frase legible para una persona y coincide con la consulta.
 
-Los casos claros son los menos frecuentes. Más comunes son los dudosos, y conviene ejercitar el juicio con ellos. Un estudiante toma la estructura argumental completa de un artículo, con las mismas fuentes en el mismo orden, y escribe con palabras propias: no hay copia literal, pero sí apropiación del trabajo intelectual de selección y organización si no lo reconoce. Una autora reproduce la definición de un concepto de un diccionario sin comillas, convencida de que es de dominio común: depende de cuánto copie y de si la definición tiene autoría reconocible. Un equipo repite en dos artículos un párrafo casi idéntico de métodos: puede ser aceptable con cita y siempre que la revista lo permita.
+**Contraejemplo.** Añadir «no sube, no leva, pan plano, problemas pan» en la descripción como lista suelta. Se lee como ruido, puede incumplir las reglas de la tienda y desmerece el libro.
 
-En cada uno, pregúntate qué creería un lector. Si creerá que las palabras o la organización son del autor cuando no lo son, hay un problema que corregir. La respuesta proporcionada puede ir desde una cita añadida antes de publicar hasta una corrección o una retractación cuando ya está publicado, según la extensión y el peso de lo copiado.
+### Las variantes de una misma búsqueda
 
-### Los programas de similitud
+La gente escribe sin tildes, con errores, en singular o plural, con sinónimos regionales. Los buscadores toleran parte de eso, pero no todo ni del mismo modo. No llenes la ficha con errores a propósito: deja que el sistema haga lo suyo y cubre, en el texto natural, los sinónimos que de verdad usa tu público. Para un libro de cocina en español, el mismo ingrediente o utensilio puede llamarse de forma distinta en cada país, y si vendes en varios conviene decidir cuál usas en el título y cuáles mencionas en la descripción.
 
-Muchas revistas usan programas que comparan un texto con grandes colecciones y entregan un porcentaje de **similitud** y las coincidencias marcadas. Ese porcentaje no es un porcentaje de plagio. Las referencias, las citas entre comillas y las fórmulas habituales elevan la cifra sin problema; un plagio traducido o parafraseado puede pasar sin ser detectado.
+### Dónde se busca
 
-La regla es leer las coincidencias una por una: dónde están, cuánto abarcan, si hay cita, si la coincidencia es un párrafo argumental o una frase técnica. Un umbral automático que rechaza por encima de cierto número es tentador e injusto en ambos sentidos.
+Haz una lista de los lugares donde tu público busca de verdad: la tienda en línea donde compra, la web de una librería, el catálogo de la biblioteca, un buscador general, una red social o un foro. Cada lugar tiene sus propios datos. Lo que el catálogo de la biblioteca consulta son sus registros, con sus materias; lo que un buscador general rastrea son páginas web; lo que una tienda consulta son sus fichas.
 
-### Ideas, revisiones y confidencialidad
+**Decisión.** No puedes estar en todas partes ni controlarlas. Elige las tres o cuatro donde está tu público y ocúpate de que allí el dato sea correcto. Una ficha impecable en un lugar que nadie usa no descubre nada.
 
-Hay apropiaciones que ningún programa de similitud detecta, porque no comparan textos publicados sino conductas. Un revisor que recibe un manuscrito en confianza y usa su idea para un proyecto propio comete una falta grave aunque no copie una frase. Lo mismo ocurre con quien lee una propuesta de financiación y la reproduce, o con quien presenta como propia una idea escuchada en un seminario.
+### Cómo recoge cada sistema
 
-La defensa descansa en reglas que todos conocen: la revisión es confidencial, no se usa lo que se conoce por ella, no se comparte el manuscrito sin permiso y, si el revisor quiere consultar a alguien, lo pide al editor. Esto incluye las herramientas en línea: subir un manuscrito ajeno a un servicio externo para resumirlo puede romper la confidencialidad. La política de la revista debe decirlo expresamente, para que nadie lo haga creyendo que es un atajo inocuo.
+Una tienda recibe datos de ti o de un distribuidor. Una biblioteca incorpora registros al catalogar. Un buscador general **rastrea** páginas: sigue enlaces, lee el contenido y lo **indexa**, es decir, lo guarda en una estructura para recuperarlo. Si tu página no es accesible, pide registro para verla, bloquea el rastreo o no está enlazada desde ningún sitio, puede no entrar en el índice. Y entrar lleva tiempo: no esperes resultados el mismo día.
 
-### Fabricación y falsificación
+Muchas herramientas de buscadores permiten comprobar si una página está indexada. Úsalas si tienes una web propia; sus condiciones y su funcionamiento cambian, así que lee su documentación vigente.
 
-**Fabricar** es inventar datos, resultados o registros que no existieron. **Falsificar** es manipular materiales, equipos, procesos o datos de modo que el registro no refleje la investigación. Borrar los puntos que no encajan sin declararlo, mover valores, alterar fechas, presentar un experimento como repetido cuando no lo fue: todo eso es falsificación.
+### La página propia del libro
 
-Las señales que hacen preguntar incluyen números demasiado regulares, desviaciones imposibles, totales que no cuadran, fechas que no encajan con la capacidad del laboratorio o de la temporada de campo. Una señal no es prueba. Los datos crudos, los registros de instrumento y las libretas son lo que permite aclarar, y por eso la clase sobre datos abiertos importa tanto aquí.
+Una página propia por libro, con dirección estable, te da un lugar que controlas. Debería tener el título, subtítulo, autoría, descripción, índice o muestra, datos del producto (formato, ISBN, páginas, fecha), cómo conseguirlo y, si hay, un extracto. Cada libro en su página y no todos en una lista, porque una lista larga no dice de qué trata ninguno.
 
-### Cómo se ven los datos inventados
+El texto de la página debe ser texto, no imágenes con letras. Las imágenes llevan texto alternativo. El título de la pestaña nombra el libro. Son cosas modestas que ayudan a la vez a las personas, a los lectores de pantalla y a los buscadores.
 
-No existe un detector infalible de invenciones, y quien edita no debería creer que lo tiene. Sí hay preguntas sensatas. ¿Coinciden las cifras de las tablas con las del texto y los porcentajes con los totales? ¿Son plausibles las desviaciones, o todos los grupos tienen la misma variabilidad exacta? ¿El número de participantes es compatible con el periodo y el lugar descritos? ¿Los métodos explican cómo se obtuvo cada dato? ¿Los datos suplementarios permiten recalcular algo?
+### Datos estructurados
 
-Para el artículo de Tomasa, por ejemplo, ocho tramos y tres lluvias dan veinticuatro mediciones; si una tabla muestra treinta, hay algo que aclarar, y lo más probable es un error de copia. La buena práctica es preguntar con la cifra delante y sin suponer. Muchas discrepancias tienen explicaciones inocentes. Las que no las tienen suelen aparecer porque la explicación no encaja con los registros, y eso lo determina quien puede acceder a ellos.
+Un buscador lee una página y debe adivinar qué palabra es el título y cuál el autor. Los **datos estructurados** le dan esa información en un formato que las máquinas entienden. El vocabulario más extendido para ello es schema.org, que tiene un tipo para libros con propiedades como nombre, autor, ISBN, formato, número de páginas, idioma y editorial.
 
-### Manipulación de imágenes
+Un ejemplo ilustrativo en JSON-LD, una forma habitual de incluirlos:
 
-En muchas disciplinas la imagen es evidencia. Es aceptable, si se declara, ajustar brillo o contraste de forma uniforme en toda la imagen sin ocultar ni crear información. No lo es clonar, borrar, duplicar zonas, unir partes de fotos distintas sin marcarlo, realzar selectivamente o reutilizar una misma imagen para representar condiciones distintas. El original sin procesar debe conservarse y estar disponible si se pide.
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Pan de masa madre en casa",
+  "author": {"@type": "Person", "name": "Javier Lagos"},
+  "inLanguage": "es",
+  "workExample": {
+    "@type": "Book",
+    "isbn": "9789569990038",
+    "bookFormat": "https://schema.org/Paperback",
+    "numberOfPages": 176
+  }
+}
+```
 
-Las revistas pueden usar programas que señalan duplicaciones, pero la decisión requiere juicio y, a veces, expertos. Una coincidencia de dos fondos puede venir de un mismo montaje legítimo.
+El ISBN es ficticio. Los datos deben coincidir con lo que la persona ve en la página: marcar un dato que no está visible o que no es cierto puede llevar al buscador a ignorarlos o a penalizar, según sus reglas.
 
-### Autoría: ficticia, omitida y comprada
+Dos límites importantes. Primero, marcar **no garantiza** que el buscador muestre nada especial. Segundo, no todas las funciones enriquecidas están disponibles para cualquiera. La función de libros de Google que permite comprar o tomar prestado desde los resultados, según su documentación consultada, está limitada a proveedores admitidos con un catálogo amplio que envían un flujo de datos; una página de autor no accede a ella solo por añadir marcado. Verifica vigencia.
 
-La autoría reparte crédito y también responsabilidad. Muchas comunidades siguen criterios como los del Comité Internacional de Editores de Revistas Médicas, que piden contribuir de forma sustancial, participar en la redacción o revisión, aprobar la versión final y aceptar responder por el trabajo. Otras disciplinas tienen sus propias reglas.
+### Obra, edición y duplicados
 
-Las faltas incluyen la **autoría honorífica** (firmar por cargo sin contribuir), la **autoría fantasma** (contribuir y no figurar, a veces para ocultar un interés) y la **compra de autorías**, en la que se paga por aparecer en un artículo que otros escribieron. Esta última está asociada a las llamadas **fábricas de artículos**, organizaciones que venden manuscritos, a veces con datos inventados, y plazas de autor. Las señales son cambios de autoría tardíos sin explicación, correos institucionales falsos, revisores sugeridos que no se pueden verificar y estilos repetidos entre envíos de grupos sin relación. Ninguna es concluyente por sí sola.
+Un lector no debería ver tres fichas sueltas del mismo libro. En tiendas y catálogos, la obra y sus formatos se enlazan mediante datos coherentes: mismo título, misma autoría, ISBN distintos por formato. En el marcado de la página puedes declarar la obra y sus ejemplares, como en el ejemplo. Si el sistema crea fichas duplicadas, suele deberse a diferencias en título o nombre; corrige la fuente y pide la unión.
 
-### Fábricas de artículos: señales y límites
+### Buscar tu libro sin engañarte
 
-Las organizaciones que venden manuscritos se han convertido en una preocupación de muchas revistas. Operan a escala: un mismo grupo puede enviar trabajos de temas distintos con plantillas parecidas, imágenes recicladas y autores que cambian. Además de las señales ya mencionadas, pueden aparecer revisores propuestos por el envío que responden con sospechosa rapidez y en términos elogiosos, o correos de dominios gratuitos para supuestos investigadores de universidades.
+Cuando pruebas tú, los resultados pueden estar sesgados: historial, ubicación, sesión iniciada, idioma del dispositivo. Para reducirlo, usa una ventana privada, anota el país o la ciudad desde la que buscas, la fecha y el dispositivo, y, si puedes, pide a una o dos personas que hagan las mismas consultas. Ninguna condición elimina toda variación. Registrarlas permite comparar de forma honesta.
 
-Las defensas son de proceso: verificar la identidad de autores y revisores con fuentes independientes, no dejar que la propia autora elija sin control a quien la evalúa, conservar el historial de envíos, pedir datos cuando el diseño lo permita y compartir alertas con otras editoriales solo por canales legítimos y respetando la privacidad. Ninguna señal basta, y una persona honrada puede usar un correo personal porque su institución no le da uno. Comprueba antes de rechazar.
+Anota de cada consulta: si aparece tu libro, en qué posición aproximada o a partir de qué pantalla, qué datos muestra (título completo, autoría, portada, precio) y qué aparece en su lugar. Ese último dato es muy informativo: los libros que salen dicen qué lenguaje y qué categoría entiende el sistema.
 
-### Conflictos de interés
+### El ciclo de la prueba
 
-Un **conflicto de interés** es una situación en que un interés secundario, como dinero, relación personal, competencia profesional o convicción intensa, puede influir o parecer influir en el juicio. No es en sí una falta: es frecuente y gestionable. La falta aparece cuando se oculta o cuando se decide bajo su influencia sin que nadie lo sepa.
+![Ciclo de cuatro pasos para mejorar la descubribilidad: definir consultas, ejecutarlas, anotar resultados y cambiar un factor](../../../assets/diagramas/clases/28-19-3.svg)
 
-Afecta a autores, a revisores y a editores. Una autora financiada por una empresa interesada en el resultado debe declararlo; un revisor que compite con el equipo debe abstenerse o revelarlo; un editor no debería decidir sobre el artículo de su propia tesista y debe pasarlo a otra persona. La declaración publicada permite al lector valorar el contexto. Para *Cuadernos*, donde la comunidad es pequeña y todos se conocen, la pregunta no es si habrá conflictos, sino cómo se anotan y quién decide cuando el editor está implicado.
+El ciclo convierte la preocupación por «no me encuentran» en una rutina con cuatro pasos. Sostiene la disciplina de cambiar una cosa cada vez y anotar las condiciones, porque sin ambas no se puede comparar una vuelta con otra. Deja de valer como experimento controlado: no puedes fijar lo que hacen los sistemas ni lo que hacen tus competidores entre dos pruebas. Úsalo para aprender y descartar explicaciones, no para demostrar causas.
 
-### Revistas depredadoras
+Fija antes de empezar qué considerarás un avance. Puede ser que el libro aparezca para una consulta donde antes no estaba, que muestre el título completo, que deje de salir una ficha duplicada. Son logros verificables, a diferencia de «estar más arriba».
 
-Una **revista depredadora** se presenta como académica pero prioriza el cobro y no ofrece la evaluación que dice, con información falsa o engañosa. El término es discutido porque existe un continuo: hay revistas nuevas y modestas con problemas legítimos que no son engañosas. Por eso conviene evaluar con criterios verificables y no por apariencia.
+### Lo que se ve antes de entrar
 
-![Comparación entre señales de alerta y señales de confianza al evaluar una revista antes de enviar un artículo](../../../assets/diagramas/clases/28-19-3.svg)
+Cuando el libro aparece, la persona decide con muy poco: la portada en pequeño, el título, quizá el subtítulo, la autoría, el precio y unas líneas. Esa es la parte de la ficha que más trabaja. Mírala en el teléfono, porque allí se recortan textos que en el ordenador se ven enteros.
 
-La comparación resume qué buscar. Sostiene que la decisión nace del conjunto de señales y no de una sola. Deja de valer si se usa como lista de puntos que se suman sin mirar el contexto.
+Pregúntate: ¿se entiende de qué trata sin abrir nada?, ¿se lee el título en la miniatura?, ¿la primera frase de la descripción dice algo o gasta espacio en elogios? Un título hermoso y opaco puede funcionar si el subtítulo aclara; si el subtítulo se corta, la persona no sabrá que el libro habla de pan. Este es el punto donde las decisiones de diseño y de metadatos se encuentran.
 
-La iniciativa *Think. Check. Submit.* propone preguntas útiles, y vale la pena usarlas: si conoces la revista, si puedes identificar y contactar a la editora, si el proceso de revisión está claro y si no promete aceptación ni revisión muy rápida, si los artículos se indexan y preservan, si los cargos y su momento están explicados, si hay normas para autores y políticas de conflictos de interés y si pertenece a iniciativas reconocidas, como el Committee on Publication Ethics o el directorio DOAJ cuando corresponde.
+### Recoger el lenguaje con un método sencillo
 
-La pertenencia a una organización o un índice debe verificarse en el sitio de esa organización y no en la web de la revista: un logotipo se copia en un segundo. Desconfía también de nombres que imitan a revistas conocidas y de direcciones parecidas.
+Para no depender de tu memoria, haz una lista de unas veinte frases con su origen. Cuatro fuentes bastan para empezar: preguntas que te hacen en persona, mensajes de lectores, sugerencias de autocompletado anotadas con fecha y lugar, y los índices de libros parecidos, leídos para aprender qué temas se nombran, sin copiar nada.
 
-### Conferencias y congresos engañosos
+Agrupa las frases por necesidad: problema, público, situación y objeto. «No sube» y «queda denso» son problema; «primera vez» es público; «sin amasadora» es situación; «hogaza» es objeto. La agrupación revela huecos: si no tienes ninguna frase de situación, quizá tu descripción tampoco la tenga. Después marca cuáles responde el libro de verdad y descarta las demás. Lo que queda alimenta título, subtítulo, descripción, palabras clave y materias, repartido según lo que cada campo admite.
 
-El mismo esquema existe en congresos: invitaciones masivas a presentar en eventos de temas muy amplios, aceptaciones sin evaluación y actas publicadas sin control. Las preguntas son las mismas: quién organiza, quién evalúa, qué se publica y dónde, qué se paga y qué se recibe.
+No conviertas la lista en una receta que se repite en todos tus libros. Cada uno responde a necesidades distintas, y repetir los mismos términos genéricos en todo el catálogo hace que ninguno destaque.
 
-### Cómo verificar una revista paso a paso
+### Datos ajenos sobre tu libro
 
-Evaluar una revista toma menos de una hora y puede ahorrar años de disgusto. Empieza por el origen: escribe tú la dirección o llega desde una fuente fiable, no desde el enlace del correo. Comprueba el ISSN en el portal oficial y que el título coincida. Busca en los sitios de los directorios que la web afirma tener. Lee varios artículos publicados: ¿muestran revisión, son coherentes con el tema de la revista, tienen fechas de recepción y aceptación creíbles? Elige tres nombres del comité y confirma en la página de su institución que existen; si tienes dudas, puedes preguntarles si de verdad forman parte.
+No todo lo que se muestra lo escribiste tú. Las tiendas añaden categorías, los catálogos materias, otras webs copian descripciones antiguas y los buscadores eligen qué fragmento enseñar. Vigilar la descubribilidad incluye mirar qué dicen otros.
 
-Lee la política de cargos y cuándo se cobran, la de derechos y la de revisión. Pregunta a la biblioteca de tu institución, que suele conocer casos y criterios locales. Anota fecha y hallazgos. El resultado puede ser «sin señales preocupantes», «con dudas que aclarar» o «no enviar», y los tres deben poder explicarse con hechos.
+Cuando encuentres un dato incorrecto, sigue el orden de la corrección: identifica la fuente de la que se alimenta, corrige allí y avisa a quien lo muestra. Una descripción antigua repetida en varios sitios suele venir de un solo feed que no se actualizó. Si una web copió tu texto sin permiso, es una cuestión de derechos que se trata aparte.
 
-### Actuar ante una sospecha
+### Buscadores de respuestas
 
-![Seis pasos para actuar con prudencia cuando surge una duda de integridad: registrar, comprobar, pedir explicación, escalar, decidir e informar](../../../assets/diagramas/clases/28-19-2.svg)
+Algunas personas ya no miran una lista de enlaces: preguntan a un asistente y reciben un texto. Esas respuestas pueden apoyarse en páginas, en datos estructurados, en catálogos o en ninguna fuente clara, y pueden equivocarse al atribuir un libro a un autor o al describirlo. No conoces con certeza qué usan ni cómo, y cambian con rapidez.
 
-El flujo propone un orden. Sostiene que la comprobación y la explicación preceden a la conclusión. Deja de ser lineal cuando hay riesgo inmediato, por ejemplo un dato que puede causar daño, caso en que se advierte pronto mientras continúa la revisión.
+Lo sensato es lo mismo que antes: datos ciertos, consistentes, en páginas accesibles y con autoría clara. Puedes incluir en tu prueba una o dos preguntas a un asistente, anotando cuál y la fecha, y comprobar la exactitud de lo que responde. Si afirma algo falso sobre tu libro, documéntalo; no supongas que corregir tu página lo cambiará pronto.
 
-Reglas de conducta: **escribe hechos, no juicios** («los párrafos tres a cinco de la introducción coinciden casi literalmente con el informe tal, sin cita»), protege la **confidencialidad**, especialmente de quien avisa, no investigues en redes ni difundas la sospecha, da a los autores la oportunidad de responder, respeta plazos razonables y documenta cada paso. El Committee on Publication Ethics (COPE) publica guías y diagramas para estos casos; consúltalos en su versión vigente.
+### Prioridades cuando el tiempo es poco
 
-La revista no es un tribunal. Cuando se requiere determinar hechos, como si los datos existieron, eso suele corresponder a la institución de los autores. La revista decide sobre el registro publicado: corregir, advertir, retractar. Ese es el tema de la clase siguiente.
+Ordena las tareas en tres niveles. Primero, que el libro se encuentre por título, autor e ISBN en los lugares principales, sin duplicados ni datos erróneos: es lo mínimo y lo más fácil de comprobar. Segundo, que la descripción y la materia respondan a las necesidades que cubre. Tercero, que exista una página propia cuidada, con marcado, si tienes un sitio que mantener.
 
-### Comunicar sin destruir
+Una página que nadie actualizará puede acabar mostrando precios y fechas viejos, y entonces resta. Si no puedes mantenerla, concentra el esfuerzo en las fichas donde ya está tu público.
 
-Cuando un caso se confirma, la comunicación tiene que ser precisa: qué se observó, qué se revisó, qué se decidió y qué significa para quien lea el artículo. No hace falta narrar intenciones que no se probaron ni añadir adjetivos. Un aviso escrito con sobriedad protege más el registro que una condena.
+### Las categorías como caminos
 
-También hay que pensar en quienes no tienen culpa: coautoras que desconocían lo que hizo otra persona, estudiantes que firmaron por indicación de un superior, instituciones que colaboraron. Cuando sea posible y verificado, el aviso puede decir quién no participó en el problema. La protección de quien avisó es igual de importante: su identidad no se publica sin consentimiento, y se vigila que no sufra represalias dentro de lo que la revista puede controlar.
+Quien explora no escribe nada: recorre. Entra en «Cocina», baja a «Panadería» y mira lo que hay. Para aparecer en ese recorrido, el libro tiene que estar en el estante virtual correcto. Una categoría demasiado amplia lo entierra entre miles de títulos; una demasiado estrecha o equivocada lo coloca donde nadie con ese interés pasará.
 
-### Prevenir
+Para probarlo, recorre tú las categorías que asignaste y mira qué libros hay alrededor. Si son de otro tema, algo falla en tu elección o en cómo la tienda la interpreta. Las tiendas pueden reasignar categorías por su cuenta, así que comprueba la que realmente muestran, no la que enviaste. El recorrido también revela si tu portada y tu título se distinguen junto a sus vecinos.
 
-Mejor que reaccionar es poner barreras antes: una declaración de contribuciones y de conflictos de interés, confirmación de autoría por todas las personas, verificación de correos institucionales, política clara sobre IA y sobre imágenes, comprobación de similitud leída por una persona, petición de datos cuando sea pertinente, identificadores de autor y una vía visible para reportar problemas. Y formar: muchas faltas nacen de no saber, sobre todo en quienes empiezan.
+Las **series** son otro camino. Quien termina un libro suele buscar el siguiente, y la serie con su número es lo que los une. Si los datos de serie difieren entre volúmenes, el enlace se rompe justo cuando el lector está más dispuesto a seguir. Revisa que el nombre sea idéntico y la numeración, sin huecos inexplicados.
 
-### Qué guardar y cuánto tiempo
+### Cuando hay muchos libros con el mismo título
 
-Un caso de integridad puede reabrirse meses o años después, cuando quizá ya no está quien lo llevó. Conviene conservar, en un expediente con acceso restringido, la denuncia o el aviso, las comunicaciones con las fechas, los documentos comparados, las respuestas, las decisiones y sus razones y, si hubo, las referencias a las guías consultadas. No se guarda todo para siempre sin criterio: las leyes sobre datos personales limitan qué puede conservarse y durante cuánto tiempo, así que la revista debe fijar una política compatible con la ley aplicable.
+Títulos como «Pan» o «Huerto» coinciden con centenares de obras, canciones y películas. La búsqueda por título deja de ser suficiente. Tienes pocas armas y todas están en los datos: un subtítulo específico, la autoría bien escrita, la materia y el ISBN. En tu página y en tus comunicaciones, acompaña siempre el título con el autor, para que la combinación sea la que se busque.
 
-El expediente no es un arma ni un rumor. Su acceso se limita a quienes tienen que actuar, y lo que sale de él hacia el público es el aviso decidido, no las conversaciones. Un buen expediente, ordenado y completo, protege al autor señalado, porque muestra que se le escuchó; a quien avisó, porque muestra que se le tomó en serio; y a la revista, porque permite explicar por qué actuó como actuó.
+Antes de fijar un título, haz la prueba: búscalo como si ya existiera y mira con qué compite. No se trata de evitar toda coincidencia, que es imposible, sino de saber si tu libro tendrá que ser encontrado por otra vía. Es mucho más barato descubrirlo antes de imprimir.
 
-### Cuando el aviso llega por canales informales
+### La frecuencia de la revisión
 
-No todas las sospechas llegan como un correo ordenado. Pueden aparecer en una red social, en un comentario en un sitio de discusión, en una conversación de pasillo o en un mensaje anónimo. El procedimiento no cambia: lo que se evalúa es el contenido, no el tono ni el canal. Un aviso anónimo con datos comprobables merece atención; uno firmado y sin datos, preguntas.
+No pruebes cada día. Los resultados fluctúan y mirar a diario produce ansiedad y decisiones precipitadas. Un ritmo razonable es repetir la batería tras un cambio, con el plazo que hayas fijado, y además cada pocos meses o cuando haya un hecho relevante: una nueva edición, una campaña, una queja, un cambio de plataforma.
 
-Lo que sí cambia es la prudencia. No contestes en público con detalles del caso ni discutas en los comentarios. Responde brevemente que la revista revisa las inquietudes que reciba por su canal y ofrece ese canal. Guarda capturas con fecha, porque los mensajes pueden borrarse. Y distingue lo verificable de la opinión: una afirmación sobre el carácter de alguien no es un hecho que la revista pueda investigar, mientras que dos párrafos iguales sí lo son.
+Guarda cada batería con su fecha. Con tres o cuatro rondas verás patrones que una sola no muestra: consultas en las que nunca aparece, consultas que dependen del día, datos que se deterioran solos. Ese registro es también tu defensa cuando alguien pregunte por qué el libro no está donde esperaba: puedes mostrar qué se probó, en qué condiciones y qué se hizo.
 
-Tampoco conviene prometer a quien avisa un resultado concreto ni un desenlace que todavía no puedes conocer. Puede decirse que se revisará, en qué plazo aproximado habrá una respuesta y qué información quizá se necesite de su parte, y cumplir lo que se ofrezca, aunque sea para decir que todavía no hay conclusión.
+### Coste y honestidad del encargo
+
+Si haces este trabajo para otra persona, acuerda por escrito qué entregarás: las consultas, los resultados con sus condiciones, las causas probables y las mejoras. Deja fuera las promesas sobre posiciones o ventas. Explica que parte de lo que se observa depende de terceros y que el informe describe una fotografía.
+
+Quien te contrata suele querer una respuesta simple. Puedes dársela sin mentir: «hoy se encuentra por título y autor; no se encuentra por las tres necesidades que probamos; estas dos cosas están en tu mano y esta otra no». Es más útil que una puntuación y resiste mejor una segunda mirada.
+
+### Qué atribuir a qué
+
+Que no aparezca puede tener varias causas. Si no está ni buscando el título exacto, el problema es de recogida o de ficha: no ha llegado, está retirada o el título difiere. Si aparece por título pero no por necesidad, el problema está en el lenguaje y la materia. Si aparece en una tienda y no en otra, mira qué datos recibió cada una. Si aparece y no lo eligen, revisa portada, descripción y precio.
+
+No concluyas que un cambio produjo un resultado porque vino después. Los resultados se mueven solos. Cambia una cosa, espera un plazo, repite las mismas consultas y describe lo observado con prudencia: «tras añadir la frase, el libro aparece en la primera pantalla para esta consulta en dos de tres pruebas».
+
+### Lo que no conviene hacer
+
+Comprar reseñas, inflar palabras clave, usar nombres de otros autores, crear páginas falsas o repetir términos sin sentido puede dar un efecto pasajero y acabar en sanciones de la plataforma, en la pérdida de confianza de tu público o en problemas legales. Además, degrada el sistema que tú mismo usas como lector.
+
+### La descubribilidad en la biblioteca
+
+El catálogo de una biblioteca permite buscar por título, autor y materia, y a veces por texto de sus registros, no por el contenido del libro. Si tu libro está catalogado con materias acertadas, quien busque «panadería casera» puede hallarlo aunque el título no lo diga. No controlas las materias, pero sí que el registro tenga datos correctos, como viste en la clase sobre bibliotecas, y que tu resumen sea preciso si la institución lo incorpora.
+
+### Qué no dice un buen resultado
+
+Aparecer es una condición, no un objetivo final. Un libro puede salir primero en una consulta que casi nadie hace, o salir en una consulta frecuente y atraer a personas a quienes no sirve, que lo devolverán o lo reseñarán con decepción. Por eso conviene acompañar cada resultado favorable con la pregunta de si la persona que hizo esa búsqueda quedaría satisfecha al recibir el libro.
+
+Tampoco te dice cuántas personas buscan así. Las herramientas que estiman volúmenes de búsqueda dan aproximaciones de origen variable, y para un libro de nicho pueden no tener datos. Si las usas, trata sus cifras como indicios, anota la herramienta y la fecha, y no las conviertas en previsiones de venta.
 
 ## Ejemplo guiado
 
-Todo es ficticio. **Caso A: los párrafos sin cita.** El aviso dice que un artículo de *Cuadernos* copia un informe institucional.
+### Caso: las diez consultas de Javier
 
-**Paso 1: registrar.** Ximena guarda el correo y anota fecha y hechos descritos. Agradece a quien avisa sin prometer resultado.
+Todo es ficticio, incluidos los resultados.
 
-**Paso 2: comprobar.** Obtiene el informe desde el sitio de la institución y compara. Coinciden tres párrafos de la introducción, casi palabra por palabra, sin comillas ni cita. El informe es anterior. No hay coincidencias en métodos ni resultados.
+**Paso 1, consultas.** Javier escribe diez, de tres tipos:
 
-**Paso 3: pedir explicación.** Escribe al autor de correspondencia, adjuntando los pasajes en paralelo, sin calificar, y pide respuesta en un plazo de tres semanas. El autor responde que colaboró en el informe y creyó que podía reutilizar el texto.
+| N.º | Consulta | Tipo |
+| --- | --- | --- |
+| 1 | Pan de masa madre en casa | Conocido |
+| 2 | javier lagos pan | Conocido |
+| 3 | por qué no sube el pan de masa madre | Necesidad |
+| 4 | pan sin amasadora | Necesidad |
+| 5 | masa madre para principiantes | Necesidad |
+| 6 | cómo alimentar la masa madre | Necesidad |
+| 7 | libros de panadería casera | Exploración |
+| 8 | regalo para quien hace pan | Exploración |
+| 9 | ISBN del libro | Conocido |
+| 10 | masa madre sin gluten | Control |
 
-**Paso 4: evaluar.** La colaboración no elimina la obligación de citar ni define quién tiene los derechos. Se consulta a la institución. No parece afectar datos ni conclusiones, pero sí atribución.
+La última es un control: el libro no trata el pan sin gluten, así que no debería aparecer y, si aparece, la ficha promete algo que no da.
 
-**Paso 5: decidir.** El editor responsable, con las guías de ética a la vista, decide una corrección que cite el informe y señale los pasajes. Si hubiera coincidencia extensa en resultados o no existiera derecho a reutilizar, habría considerado la retractación.
+**Paso 2, ejecutar.** En la tienda y en un buscador, en ventana privada, desde su ciudad, con fecha anotada.
 
-**Paso 6: informar.** Se publica el aviso de corrección enlazado al artículo. Se informa a quien avisó que se actuó, sin detalles privados.
+**Paso 3, resultados (tienda).** Aparece en 1, 2 y 9; no en 3 a 8. En 10 no aparece, que es correcto. En el buscador general, solo la consulta 1 lleva a la tienda; no tiene página propia.
 
-**Caso B: la invitación.** Efraín reenvía la invitación. Ximena y Tomasa aplican la lista: la revista promete aceptación en una semana, el comité tiene nombres sin afiliación verificable, el cargo aparece solo al final, el logotipo de un índice no figura en el sitio de ese índice y se ofrece coautoría en otro trabajo por una cuota. La oferta de autoría pagada es por sí misma una falta que Efraín debe rechazar, además de las señales de la revista. Le explican el riesgo, le sugieren revisar las políticas de su institución y no afirman cosas que no pueden probar sobre la revista: describen lo observado.
+**Paso 4, diagnóstico.** La descripción dice «fermentación natural y desarrollo del gluten» y no menciona que la masa no suba, que no requiere amasadora ni el nivel. La categoría es «Cocina» general. El libro sí tiene un capítulo de problemas y un recetario sin máquina.
 
-**Antes y después.** Antes, el impulso era contestar al informante que «es plagio» y decirle a Efraín que la revista es «falsa». Después, hay dos documentos que describen hechos, fuentes consultadas y decisiones, que podrán sostenerse si alguien pregunta.
+**Paso 5, cambios, antes y después.** Antes:
 
-**Caso C: una imagen repetida.** Meses después, una revisora nota que dos fotografías de un envío, presentadas como tramos distintos del río, muestran la misma piedra con la misma sombra. Ximena no concluye nada. Pide a la autora los archivos originales con sus datos de captura y le describe qué se observó, señalando las zonas coincidentes. La autora responde que al preparar la figura insertó por error dos veces el mismo archivo y envía el original correcto del segundo tramo. Ximena compara, confirma que difieren y pide al segundo revisor que verifique que la figura nueva respalda lo que dice el texto. El envío sigue su curso con la figura corregida y una nota en el expediente. Era un error honrado, detectado a tiempo, y el procedimiento evitó tanto la acusación como el descuido de publicarlo.
+> «Un recorrido por la fermentación natural y el desarrollo del gluten para lograr una miga excelente».
+
+Después:
+
+> «¿Tu pan no sube o queda denso? Aprende a cuidar tu masa madre y a hacer pan sin amasadora, paso a paso, aunque sea tu primera vez. Incluye un capítulo sobre los problemas más comunes y cómo resolverlos».
+
+Cambia además la categoría a una de panadería, añade palabras clave sobre situación y nivel, y crea una página propia con datos estructurados.
+
+**Paso 6, repetir.** Tres semanas después, en las mismas condiciones, aparece en la consulta 5 en la segunda pantalla y en la 3 en ninguna. Javier no concluye que el cambio fracasó: la 3 compite con muchos contenidos de recetas en la web; su página está recién creada y aún no sabe si está indexada. Comprueba eso primero y programa otra prueba.
+
+**Paso 7, informe.** Prioriza: (1) confirmar la indexación de la página, (2) pedir a la biblioteca que revise la materia, (3) probar la consulta 4 con un cambio en las palabras clave. Deja fuera la consulta 8, que depende de campañas y no de datos.
+
+### Caso: la novela que se busca por el nombre equivocado
+
+Un segundo caso, también inventado. Una novela juvenil se llama *La isla de Nur*, y su autora firma como «Carmen Ibar». Las lectoras la buscan como «la isla de Nur libro» y algunas como «Nur la isla». En una tienda aparece; en la web de una librería, no.
+
+La editora pide a la librería la ficha que tiene. El título figura como «Isla de Nur, La», con el artículo al final, herencia de una ordenación alfabética antigua, y el buscador interno de esa web no lo entiende así. Además, la autoría figura como «C. Ibar». La editora envía a su distribuidora el título tal como debe mostrarse y la forma de ordenación en su campo aparte, y la forma preferida del nombre.
+
+Tres semanas después repite las consultas. La primera encuentra el libro; la segunda, no. No atribuye la segunda a un fallo de sus datos: invertir las palabras es una consulta que ese buscador quizá no resuelve. Lo anota como límite del sistema y no lo compensa añadiendo «Nur la isla» a la descripción, que sería ruido para quien lee.
+
+El caso muestra que una forma de presentación y una forma de ordenación son dos datos, y que confundirlos puede esconder un libro que está perfectamente descrito.
 
 ## Práctica
 
-**Taller: lista de verificación y caso.** Duración orientativa: tres horas.
+### Taller: prueba de búsqueda
 
-**Materiales.** Acceso a la lista de *Think. Check. Submit.*, al sitio de DOAJ y a una revista real que quieras evaluar; dos textos propios o inventados para comparar; un editor de texto.
+**Materiales.** Un libro propio o ajeno que conozcas; dos lugares de búsqueda; una ventana privada; una hoja.
 
-**Pasos.**
+**Tiempo.** Unos 90 minutos, más una repetición en dos o tres semanas.
 
-1. (40 minutos) Crea `lista-revista.md` con al menos doce preguntas verificables, cada una con cómo comprobarla y qué respuesta preocuparía.
-2. (40 minutos) Aplícala a una revista. Registra la fecha y la fuente de cada verificación. No publiques una acusación; anota dudas.
-3. (30 minutos) Inventa un caso con personas y revistas ficticias: similitud, imagen, autoría o datos.
-4. (40 minutos) Analízalo en `caso.md`: hechos, explicaciones posibles, pasos, plazos, quién decide, qué se publicaría.
-5. (30 minutos) Redacta la primera comunicación a los autores sin calificativos.
-6. (20 minutos) Intercambia o relee al día siguiente buscando juicios escondidos y corrígelos.
+1. **Lenguaje (15 min).** Pregunta a dos personas cómo lo buscarían sin decirles el título.
+2. **Consultas (15 min).** Escribe diez: tres de libro conocido, cinco por necesidad, una de exploración y una de control.
+3. **Ejecución (30 min).** Registra condiciones y resultados en ambos lugares.
+4. **Diagnóstico (20 min).** Para cada ausencia, la causa más probable y la prueba que la confirmaría.
+5. **Plan (10 min).** Tres mejoras con esfuerzo, efecto esperado, cómo se medirá y cuándo.
 
-**Entregables.** `lista-revista.md`, `caso.md` y `carta.md`.
-
-No apliques nombres reales a conductas sospechosas en ejercicios. No subas manuscritos ajenos a programas de similitud sin autorización.
-
-**Para cerrar el taller**, prepara una hoja de una página que resuma a quién avisar, qué guardar y qué no hacer ante una sospecha en tu revista inventada. Imagina que la lee a las once de la noche alguien que acaba de recibir un correo de denuncia: debe saber su primer paso sin interpretar nada. Guarda la hoja como `protocolo.md` y revísala con la persona que hizo de autora en el ejercicio.
-
-**Variante de autor.** Cambia de silla: imagina que eres el autor que recibe la primera carta sobre tus párrafos. Redacta tu respuesta, honesta y con los documentos que podrías aportar. Luego compara con la carta que escribiste como editora. Suele revelar frases de la primera carta que sonaban a sentencia sin parecerlo, y muestra por qué conviene dar plazos razonables y explicar qué pasará después de la respuesta.
+**Entregables.** `prueba-busqueda.md` con la tabla de consultas, resultados y mejoras.
 
 ## Ejercicios
 
-**1. Clasificar (básico).** Ocho situaciones inventadas: error, práctica cuestionable o mala conducta. *Criterio:* justificas y señalas qué dato cambiaría la respuesta. *Pista:* la intención rara vez se ve.
+### 1. Clasifica consultas
 
-**2. Leer similitud (básico).** Describe cómo leerías un informe del 30 % con la mayoría en referencias. *Criterio:* distingues tipos de coincidencia. *Solución comentada:* excluir referencias y citas entre comillas y leer el resto.
+Clasifica «el libro del pan de Lagos», «pan integral fácil», «novedades de cocina».
 
-**3. Carta sin juicio (intermedio).** Reescribe «usted ha plagiado» como hecho comprobable. *Criterio:* cita pasajes, fuente y plazo. *Pista:* quita todo adjetivo.
+**Criterio:** tipo y dato de la ficha que más importa para cada una. **Pista:** la primera es un libro conocido con memoria parcial.
 
-**4. Autoría dudosa (intermedio).** Un coautor aparece tras la revisión sin explicación. Di qué pides. *Criterio:* pides consentimiento de todos y contribución declarada. *Solución comentada:* no se añade sin acuerdo y justificación.
+### 2. Traduce al lector
 
-**5. Revista nueva o engañosa (avanzado).** Diseña un caso de revista pequeña y honrada que parezca sospechosa. *Criterio:* explicas cómo no confundirla. *Pista:* transparencia y respuesta a preguntas.
+Convierte «técnicas de laminado para repostería» en cuatro consultas de aficionado.
 
-**6. Política preventiva (avanzado).** Redacta media página de política para *Cuadernos* con prevención, canal de aviso y protección. *Criterio:* asigna responsables y plazos. *Solución comentada:* un canal sin responsable no sirve.
+**Criterio:** frases cotidianas y ciertas para el libro. **Solución comentada:** «cómo hacer hojaldre en casa», «masa de cruasán paso a paso», por ejemplo, si el libro las cubre.
 
-Antes de cerrar la práctica, relee tu lista de verificación como si fueras el equipo de una revista pequeña y honrada que la recibe. Comprueba que ninguna pregunta castigue lo que es simplemente modesto, como una web sencilla o pocos números publicados. Las señales que de verdad importan son la opacidad y el engaño, no la falta de recursos.
+### 3. Diagnostica
 
-**Revisión final.** Antes de dar por terminado el ejercicio, pide a alguien que lea tu caso sin conocer tu opinión y que diga qué se ha probado, qué se sospecha y qué se ignora. Si las tres categorías se confunden en su respuesta, reordena el documento. Esa separación es, probablemente, la habilidad más útil que puedes llevarte de esta clase, porque sirve igual para una denuncia, para una respuesta a un revisor y para una conversación difícil con una autora.
+El libro sale por título en la tienda pero no en el buscador general. Enumera tres causas y cómo comprobarlas.
+
+**Criterio:** incluye indexación, ausencia de página propia y diferencias de datos. **Pista:** una tienda puede no permitir que todas sus páginas se indexen.
+
+### 4. Mide con prudencia
+
+Tras cambiar la descripción, un resultado mejora. Redacta la conclusión.
+
+**Criterio:** describe observación, condiciones y otras causas posibles; no atribuye con certeza. **Pista:** «en esta prueba se observó», no «el cambio logró».
+
+### 5. Marcado honesto
+
+Corrige unos datos estructurados que declaran una valoración de cinco estrellas inventada y un formato que no existe.
+
+**Criterio:** se eliminan ambos y se explica que el marcado describe lo visible y cierto. **Solución comentada:** las valoraciones solo se marcan si son reales y se muestran, según las reglas del buscador.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Rechazo por porcentaje de similitud | Se trata como veredicto | Lee cada coincidencia |
-| Acusación en la primera carta | Indignación | Describe hechos y pide explicación |
-| Informante expuesto | Se reenvía su correo | Protege su identidad |
-| Se cree el logotipo de un índice | No se verifica en origen | Consulta el sitio del índice |
-| Caso archivado sin respuesta | No hay responsable ni plazo | Asigna y registra |
-| Autoría cambiada sin control | Se acepta un correo | Exige acuerdo firmado de todos |
-| Silencio ante error propio | Miedo al daño | Corrige con aviso visible |
+| «Aparece primero» y nadie lo encuentra | Solo se probó el título exacto | Probar por necesidad y exploración |
+| Descripción con lista de términos | Se escribe para la máquina | Frases verdaderas que respondan a la consulta |
+| Resultados que no se repiten | No se anotaron condiciones | Registrar fecha, lugar, sesión y dispositivo |
+| Se atribuye todo a un cambio | Sin control ni plazo | Cambiar una cosa y repetir |
+| Marcado sin efecto | Se esperaba un resultado garantizado | Tratarlo como ayuda de comprensión, no como promesa |
+| Dos fichas del mismo libro | Datos distintos entre fuentes | Unificar título y nombre y pedir la unión |
 
-El error más grave es actuar como juez sin proceso: publicar o difundir una sospecha antes de comprobarla puede dañar de manera irreparable. El segundo es el opuesto, archivar por incomodidad. El registro queda contaminado y quien avisó aprende que avisar no sirve.
+El error más común es probarse a uno mismo: escribir el título exacto y quedar satisfecho. La pregunta que importa es cómo busca quien aún no sabe que tu libro existe.
 
-Recuerda que casi todos estos errores se agravan con la prisa. Cuando un caso parezca urgente, separa lo que hay que hacer hoy, como registrar y acusar recibo, de lo que requiere tiempo, como comprobar y escuchar. Responder pronto no es lo mismo que concluir pronto.
+El más dañino es prometer posiciones. Un autor o un cliente que esperaba estar primero sentirá que fallaste aunque hayas hecho bien el trabajo. Promete lo verificable: datos correctos, presencia donde corresponde y pruebas repetidas.
 
 ## Autoevaluación
 
-**1. ¿Un error honrado puede exigir retractación?**
+**1. ¿Qué condiciones encadenadas hacen que un libro se descubra?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si invalida los resultados; la retractación protege el registro y no implica mala fe.
+Que el dato exista, se recoja, se entienda, coincida con la consulta y permita elegir.
 
 </details>
 
-**2. ¿Un 40 % de similitud prueba plagio?**
+**2. ¿Qué datos importan más a quien busca por necesidad?**
 
 <details><summary>Respuesta</summary>
 
-No. Hay que leer qué coincide y dónde; referencias y citas elevan la cifra.
+La descripción, las palabras clave y la materia, escritas con el lenguaje de quien busca.
 
 </details>
 
-**3. ¿Es plagio traducir sin citar?**
+**3. ¿Los datos estructurados garantizan un resultado enriquecido?**
 
 <details><summary>Respuesta</summary>
 
-Sí; el origen de las ideas y las palabras no cambia por cambiar de lengua.
+No. Ayudan al buscador a entender la página, pero mostrar algo especial depende de sus reglas y, para algunas funciones, de haber sido admitido.
 
 </details>
 
-**4. ¿Qué haces ante una invitación que promete aceptación?**
+**4. ¿Para qué sirve una consulta de control?**
 
 <details><summary>Respuesta</summary>
 
-No enviar sin verificar editor, proceso, cargos, comité y directorios en su origen.
+Para detectar que la ficha no promete cosas que el libro no trata y para vigilar el ruido.
 
 </details>
 
-**5. ¿Quién investiga si los datos existieron?**
+**5. ¿Por qué usar ventana privada y anotar condiciones?**
 
 <details><summary>Respuesta</summary>
 
-Normalmente la institución de los autores; la revista decide sobre su registro publicado.
+Para reducir el sesgo del historial y la personalización y poder comparar pruebas, sin suponer que desaparece.
 
 </details>
 
-**6. ¿Qué es autoría honorífica?**
+**6. ¿Qué concluyes si el libro aparece en la segunda pantalla tras un cambio?**
 
 <details><summary>Respuesta</summary>
 
-Firmar sin haber contribuido lo suficiente, por cargo o cortesía.
+Solo que se observó ahí en esas condiciones. Conviene repetir y considerar otras causas antes de atribuirlo al cambio.
 
 </details>
 
-**7. ¿Por qué describir y no calificar en una carta?**
+**7. ¿Puede un libro estar en el catálogo y no encontrarse por tema?**
 
 <details><summary>Respuesta</summary>
 
-Porque los hechos se pueden comprobar y la calificación adelanta una conclusión sin proceso y puede ser injusta.
+Sí, si no tiene materias o son genéricas; entonces solo se halla por título o autor.
 
 </details>
 
@@ -329,69 +399,79 @@ Porque los hechos se pueden comprobar y la calificación adelanta una conclusió
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Integridad científica | research integrity | Prácticas que protegen la confianza en la investigación |
-| Plagio | plagiarism | Apropiación sin crédito de lo ajeno |
-| Autoplagio | text recycling | Reutilización de texto propio sin avisar |
-| Fabricación | fabrication | Invención de datos o resultados |
-| Falsificación | falsification | Alteración que deforma lo ocurrido |
-| Autoría honorífica | honorary authorship | Firma sin contribución suficiente |
-| Autoría fantasma | ghost authorship | Contribución sin firma |
-| Fábrica de artículos | paper mill | Organización que vende manuscritos o autorías |
-| Revista depredadora | predatory journal | Revista que cobra con información engañosa |
-| Similitud | similarity | Coincidencia textual detectada por un programa |
+| Descubribilidad | discoverability | Posibilidad práctica de que quien podría querer un libro llegue a él. |
+| Rastreo | crawling | Recorrido automático de páginas por un buscador. |
+| Indexación | indexing | Almacenamiento organizado de contenido para recuperarlo. |
+| Datos estructurados | structured data | Información marcada con un vocabulario que las máquinas entienden. |
+| Consulta | query | Texto que una persona escribe para buscar. |
+| Búsqueda de libro conocido | known-item search | Búsqueda de un libro que ya se sabe que existe. |
+| JSON-LD | JSON-LD | Formato para incluir datos enlazados en una página. |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es una **lista de verificación para evaluar una revista y un caso de integridad analizado**.
+El artefacto es `prueba-busqueda.md`: una prueba de búsqueda con diez consultas, resultados anotados y mejoras propuestas.
 
 Lista de verificación:
 
-- La lista tiene preguntas verificables y forma de comprobarlas.
-- La evaluación de la revista registra fuentes y fechas.
-- El caso separa hechos, explicaciones posibles y decisión.
-- La carta describe sin calificar y ofrece plazo de respuesta.
-- Se protege la confidencialidad.
-- Se indica quién decide y qué se publica.
+- Hay diez consultas de los tres tipos, con una de control.
+- Cada prueba anota fecha, lugar, sesión y dispositivo.
+- Se registra qué aparece en lugar del libro.
+- Cada ausencia tiene una causa probable y cómo comprobarla.
+- Las mejoras llevan esfuerzo, efecto esperado y fecha de revisión.
+- No se prometen posiciones.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Acusaciones sin evidencia o lista basada en impresiones |
-| Suficiente | Lista útil y caso ordenado |
-| Sólido | Proceso con garantías, fuentes verificadas y medidas de prevención |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Consultas | Solo títulos | Tres tipos | Lenguaje recogido de personas reales |
+| Registro | Impresiones | Condiciones y resultados | Repetido y con segunda persona |
+| Mejoras | Genéricas | Ligadas a causas | Priorizadas y comprobables |
 
 ## Límites
 
-Esta clase no convierte a nadie en investigador de fraudes. Las definiciones de mala conducta, los procedimientos y las consecuencias cambian según país, institución y disciplina; los asuntos legales dependen de la ley aplicable y esto no es asesoría legal. Ante una acusación seria, busca el apoyo de quienes tienen competencia institucional.
+No explica cómo ordena resultados ningún buscador o tienda, porque no es público y cambia. No cubre publicidad de pago ni estrategia de marketing, que pertenecen al bloque de marketing. Las funciones de buscadores y tiendas, sus condiciones y disponibilidad varían por país y fecha.
 
-Las listas de revistas sospechosas que circulan pueden estar desactualizadas o tener sesgos contra revistas de ciertas regiones; no las uses como única prueba.
+La inteligencia artificial está cambiando cómo algunas personas buscan, mediante respuestas generadas que citan o no las fuentes; no des por hecho su comportamiento. Si la usas para proponer consultas, contrástalas con lectores reales y declara su uso. En accesibilidad, una página de libro debe funcionar con lector de pantalla y teclado. En privacidad, no registres datos de las personas que participan en tus pruebas más allá de lo necesario. En derechos, el texto de la página y los extractos deben ser tuyos o autorizados.
 
-Sobre la IA: los textos generados pueden contener referencias inventadas y los detectores de texto generado no son fiables como prueba; no acuses por su resultado. La política de la revista debe decir qué usos se permiten y cómo se declaran, y una herramienta no puede ser autora porque no puede asumir responsabilidad. Protege los datos personales en toda investigación y cuida que las comunicaciones sean claras y accesibles para quien las recibe.
+### ¿Cuánto tarda en notarse un cambio?
 
-### ¿Qué hago si soy yo quien descubre un error propio?
+Depende del sistema. Algunos actualizan en días, otros en semanas, y un buscador puede tardar en volver a rastrear. Fija una fecha de revisión y no saques conclusiones antes.
 
-Avisa a la revista con los hechos y la evidencia. Corregir a tiempo suele fortalecer la confianza. Ocultar un error que después se descubre es mucho peor.
+### ¿Vale la pena una página propia para un solo libro?
+
+Si vas a mantenerla, suele valer como lugar estable donde dar datos ciertos y enlazar los puntos de venta. Si no vas a actualizarla, una ficha correcta en los lugares donde está tu público rinde más que una página abandonada.
+
+### ¿Qué hago si mi libro nunca aparece para una consulta que me importa?
+
+Primero comprueba que el libro responda de verdad a esa necesidad; si solo la roza, deja la consulta. Si responde, mira qué aparece en su lugar y qué tienen esos resultados que tú no: palabras en la descripción, una categoría más precisa, una página con más contenido sobre el tema. Algunas consultas están ocupadas por artículos, vídeos o recetas gratuitas, y un libro no siempre puede competir allí. Entonces busca consultas vecinas donde la persona quiera un libro, como «libro para aprender» seguido del tema, o dirige el esfuerzo a otro canal, como la recomendación de una librería o una biblioteca. Anota la decisión para no volver a discutirla cada mes y revísala si cambia el libro o el canal.
+
+### ¿Sirve de algo pedir a conocidos que busquen y compren?
+
+Buscar para ayudarte a probar, anotando lo que ven, es útil. Simular demanda con compras o clics coordinados puede incumplir las condiciones de la plataforma, distorsiona lo que intentas medir y engaña a otros lectores. Si les pides ayuda, pídeles observación y sinceridad.
+
+### ¿Quién debe hacer la prueba dentro de un equipo?
+
+Conviene que la diseñe quien conoce el libro y la ejecute alguien que no lo tenga tan presente. Así las consultas reflejan el contenido y los resultados se miran sin la expectativa de encontrarlo.
 
 ## Fuentes
 
-- Committee on Publication Ethics (COPE), guías y diagramas de actuación sobre plagio, datos y autoría. Respalda el procedimiento de actuación y el papel de la revista. (sugerida, no consultada en esta versión)
-- ICMJE, *Recommendations*, criterios de autoría y uso de IA. Respalda los criterios de autoría citados. (sugerida, no consultada en esta versión)
-- Think. Check. Submit., lista de verificación para revistas. Respalda las preguntas de evaluación. (oficial, consultada el 2026-12-26)
-- DOAJ, guía de postulación. Respalda los requisitos de transparencia sobre revisión y cargos. (oficial, consultada el 2026-12-26)
-- National Academies of Sciences, Engineering, and Medicine, *Fostering Integrity in Research*, 2017. Respalda la distinción entre mala conducta y prácticas perjudiciales. (sugerida, no consultada en esta versión)
+- Schema.org, tipo Book. Qué respalda: las propiedades de libro del ejemplo de datos estructurados (sugerida, no consultada en esta versión).
+- Google Search Central, documentación de datos estructurados de libros (https://developers.google.com/search/docs/appearance/structured-data/book). Qué respalda: que las acciones de libros están limitadas a proveedores admitidos (oficial, consultada el 2026-12-26).
+- W3C, JSON-LD 1.1. Qué respalda: el formato del ejemplo (sugerida, no consultada en esta versión).
+- IFLA, modelo de referencia bibliotecaria IFLA LRM. Qué respalda: las tareas de usuario de encontrar e identificar (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Figuras, tablas y datos suplementarios, Datos abiertos y reproducibilidad y Citas, referencias y gestores bibliográficos, donde están las defensas cotidianas. Se relaciona con Ética, errores y rectificaciones, del periodismo, por el deber de corregir, y con Ética, sostenibilidad y responsabilidad editorial.
+Esta clase comprueba el efecto de Palabras clave y categorías en tiendas y de Sinopsis, texto de ventas y SEO, y depende de Calidad de metadatos y auditoría y de Datos de autoridad y control de nombres. Se amplía en el bloque de bibliotecología con los catálogos en línea y el descubrimiento, y en el de marketing con la comunidad.
 
-La siguiente clase, Retractaciones y correcciones, responde qué se hace con el artículo cuando se confirma un problema: qué aviso corresponde, cómo se redacta y cómo se deja visible sin borrar la historia.
+El siguiente paso es Gestión de metadatos a escala. Las mejoras que propusiste para un libro son manejables a mano; para cientos hace falta un sistema que las aplique sin contradicciones.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.18](../../28/18/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.20 →](../../28/20/README.md)**
+**[← Clase 28.18](../../28/18/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.20 →](../../28/20/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

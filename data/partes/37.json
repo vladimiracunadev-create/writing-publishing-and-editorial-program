@@ -1,406 +1,140 @@
 {
  "parte": 37,
- "resumen": "Aprendes a ver una editorial como empresa: modelo, costos, precios, caja, impuestos, riesgos y equipo, hasta formular un plan de negocio con números coherentes.",
+ "resumen": "Entender los derechos que recaen sobre una obra y manejarlos con método: titularidad, contratos, licencias, permisos, límites, infracciones y datos personales.",
  "trata": [
-  "Este bloque trata de la editorial como organización que debe sostenerse económicamente sin perder su criterio editorial. Un catálogo bonito que no paga sus cuentas se cierra; una editorial que solo mira cifras pierde lo que la hace valiosa. Aquí aprenderás a poner ambas cosas en la misma conversación: qué publicar, cuánto cuesta, cómo se financia y qué riesgos se corren.",
-  "La primera parte cubre el modelo de negocio, el plan de catálogo, la selección de títulos, los costos de producción, el precio y los márgenes, el punto de equilibrio y la tirada, el flujo de caja, los anticipos y regalías, el presupuesto anual y el inventario con devoluciones. Cada clase usa cálculos sencillos que puedes reproducir en una hoja de cálculo.",
-  "La segunda parte trata impuestos y obligaciones, financiamiento, alianzas y coediciones, proveedores, gestión de proyectos, indicadores, gobierno de decisiones, riesgo y reputación, crisis y errores, modelos de editorial independiente, la microeditorial, los equipos y el plan de negocio. Termina con el proyecto de plan de negocio de una editorial.",
-  "El bloque no promete rentabilidad ni sustituye a un contador o abogado. Enseña a razonar con supuestos explícitos y a revisar el plan cuando la realidad lo contradice. Las cifras de los ejemplos son hipotéticas y sirven para practicar el método, no como referencia de mercado."
+  "Este bloque explica los derechos que nacen cuando alguien crea una obra y cómo se gestionan en el mundo del libro. No convierte a nadie en abogado. Enseña a reconocer qué derechos existen, quién los tiene, cómo se ceden o se licencian, cuándo hacen falta permisos y cuándo conviene consultar a un profesional del derecho.",
+  "La primera mitad cubre los fundamentos: principios del derecho de autor, derechos morales y patrimoniales, titularidad y obra por encargo, plazos de protección y dominio público, y las excepciones y límites como la cita, la parodia y la educación. Con esas bases se entiende por qué un autor conserva ciertas facultades aun después de firmar un contrato.",
+  "La segunda mitad pasa a la práctica contractual y comercial. Se estudian las cláusulas del contrato de edición, la diferencia entre cesión y licencia, los derechos subsidiarios de traducción, audio y adaptación, los derechos audiovisuales, las licencias abiertas, los registros y la gestión colectiva. También se trata cómo pedir permisos para imágenes, textos y música.",
+  "El bloque aborda además temas actuales: plagio, apropiación e inspiración, marcas y títulos, piratería, plataformas digitales, inteligencia artificial, protección de datos y derechos de información, difamación y privacidad. Cierra con contratos modelo, negociación y un proyecto en el que se construye la matriz de derechos de un título.",
+  "Las leyes cambian según el país y la época, y las decisiones judiciales matizan su aplicación. Por eso el bloque enseña a identificar la pregunta jurídica y a contrastar con la ley aplicable, sin ofrecer respuestas universales. Nada de lo que aquí se explica es asesoría legal."
  ],
  "lugar": [
-  "Este bloque llega después de Editorial tradicional y cargos (parte 21), porque para pensar el negocio hay que conocer las funciones de la organización, y de Autor profesional y negocio (parte 22), que enseña la economía desde el lado del autor. También usa lo visto en Autopublicación y plataformas online (parte 23) para comparar caminos.",
-  "Da por sabido que conoces las etapas de producción de un libro y que sabes hacer cuentas básicas y usar una hoja de cálculo. No exige formación contable; los conceptos financieros se explican con ejemplos.",
-  "Habilita Dirección y gerencia editorial (parte 38), que añade liderazgo y estrategia a este marco, Cadena de suministro, distribución y ventas (parte 39), que detalla cómo el libro llega al lector, y Datos, analítica y economía editorial (parte 42), que profundiza en medición. También sirve a Carrera, innovación y proyecto final (parte 50)."
+  "Este bloque se apoya en Construcción integral de un libro, Autor profesional y negocio y Autopublicación y plataformas online, donde aparecen ya contratos, identificadores, permisos y condiciones de plataformas. Da por sabido que has trabajado con un libro real o simulado y que reconoces las etapas de producción.",
+  "Habilita La editorial como empresa y Dirección y gerencia editorial, que dependen de la gestión de catálogo y de derechos. También se relaciona con Localización, traducción e internacionalización, con Adaptación, transmedia y narrativa multiformato y con Ética, sostenibilidad y responsabilidad editorial, porque cada una requiere saber qué se puede hacer con una obra y qué no.",
+  "Conviene cursarlo antes de firmar o redactar contratos, de pedir permisos o de publicar contenido ajeno, y repasarlo cuando se prepara una traducción, una adaptación o la edición de un libro con muchas imágenes."
  ],
- "prerrequisitos": [
-  21,
-  22,
-  23
- ],
+ "prerrequisitos": [20, 22, 24],
  "antes": [
-  "Necesitas una hoja de cálculo y la disposición a trabajar con números pequeños y claros. Elige una editorial real o imaginaria, con un catálogo de unos diez títulos, y úsala como caso de todo el bloque. Reúne cotizaciones reales de imprenta, o estimaciones razonadas, para que tus costos tengan origen.",
-  "Mantén tres hábitos: escribir cada supuesto en una celda aparte, separar lo que sabes de lo que estimas y fechar los datos externos. Usa las plantillas del repositorio para presupuestos y fichas de título. Si usas IA para proyectar o redactar, declara su uso con la plantilla de declaración de uso de IA y comprueba los cálculos tú mismo, porque puede equivocarse con las cuentas."
+  "Necesitas una carpeta con un título real o simulado y todos sus materiales: manuscrito, ilustraciones, citas, imágenes y cualquier contrato existente. Ten a mano la ley de propiedad intelectual de tu país y un tratado internacional de referencia. Lleva un registro de fuentes con fecha de consulta, porque las normas cambian. Prepara también una hoja de cálculo para la matriz de derechos.",
+  "Usa las plantillas del programa para la matriz de derechos, la solicitud de permiso y la lista de verificación de contrato. Si empleas inteligencia artificial para resumir leyes o redactar cláusulas, decláralo en tu bitácora y recuerda que estos sistemas pueden inventar artículos o confundir países: toda afirmación jurídica debe comprobarse en la norma. Nada de lo que prepares sustituye la revisión de un abogado."
  ],
  "fases": [
-  {
-   "nombre": "Modelo, costos y precio",
-   "desde": 1,
-   "hasta": 6,
-   "color": "amber"
-  },
-  {
-   "nombre": "Caja, contratos y control financiero",
-   "desde": 7,
-   "hasta": 12,
-   "color": "blue"
-  },
-  {
-   "nombre": "Alianzas, equipos e indicadores",
-   "desde": 13,
-   "hasta": 18,
-   "color": "green"
-  },
-  {
-   "nombre": "Modelos, emprendimiento y plan",
-   "desde": 19,
-   "hasta": 24,
-   "color": "violet"
-  }
+  {"nombre": "Fundamentos: derechos, titularidad, plazos y límites", "desde": 1, "hasta": 5, "color": "amber"},
+  {"nombre": "Contratos, cesiones y derechos derivados", "desde": 6, "hasta": 12, "color": "blue"},
+  {"nombre": "Permisos, infracciones y entornos digitales", "desde": 13, "hasta": 20, "color": "green"},
+  {"nombre": "Negociación e integración", "desde": 21, "hasta": 22, "color": "violet"}
  ],
  "clases": [
-  {
-   "t": "Modelo de negocio editorial",
-   "d": "¿Cómo gana dinero una editorial y con quién? La clase describe los modelos principales: edición tradicional que asume el riesgo, servicios a autores, edición por encargo, venta directa, suscripción y derechos subsidiarios. Cada uno define de dónde viene el ingreso, quién asume el riesgo y qué recursos necesita. Ejemplo: una editorial que vive de encargos institucionales tiene ingresos más predecibles que una que depende de novedades. Lo que cuesta es describir el modelo con precisión en vez de con eslóganes. Prepara Plan editorial y de catálogo y Plan de negocio editorial.",
-   "e": "Descripción de una página del modelo de negocio con clientes, ingresos, riesgos y recursos clave."
-  },
-  {
-   "t": "Plan editorial y de catálogo",
-   "d": "El plan editorial responde qué se publicará, cuándo y por qué. La clase enseña a construir un catálogo con líneas, colecciones y calendario, equilibrando títulos que sostienen el flujo de caja con apuestas de mayor riesgo. Ejemplo: una colección de narrativa corta y otra de ensayo local, con tres novedades por trimestre. Lo difícil es decir que no a un buen libro que no encaja. Se relaciona con Selección de títulos y análisis de viabilidad y con Presupuesto anual.",
-   "e": "Plan editorial de doce meses con líneas, títulos, fechas y justificación de cada colección."
-  },
-  {
-   "t": "Selección de títulos y análisis de viabilidad",
-   "d": "Decidir qué libro publicar combina criterio literario, mercado y cuentas. La clase presenta una ficha de viabilidad: valor del texto, público, competencia, costo, precio estimado, ventas razonables y riesgos. Ejemplo: un ensayo excelente para un público muy pequeño puede publicarse con tirada corta y coedición, o no publicarse. Lo habitual es sobreestimar las ventas. La ficha obliga a escribir los supuestos. Usa Plan editorial y de catálogo y prepara Costos de producción de un libro.",
-   "e": "Ficha de viabilidad completa de tres títulos con decisión y supuestos de ventas justificados."
-  },
-  {
-   "t": "Costos de producción de un libro",
-   "d": "Un libro tiene costos fijos de título, como edición, corrección, diseño y maquetación, y costos variables por ejemplar, como papel, impresión y encuadernación. La clase enseña a separarlos y a calcular el costo total y por ejemplar para distintas tiradas. Ejemplo: al duplicar la tirada, el costo por ejemplar baja porque los fijos se reparten. Lo difícil es no olvidar costos como almacenamiento y envíos. Enlaza con Precio de venta y márgenes y con Punto de equilibrio y tirada.",
-   "e": "Tabla de costos de un título con fijos, variables y costo por ejemplar en tres tiradas."
-  },
-  {
-   "t": "Precio de venta y márgenes",
-   "d": "El precio sale de lo que cuesta, de lo que el mercado acepta y de lo que se reparte con la cadena. La clase explica cómo el precio de tapa se divide entre librería, distribuidor, autor y editorial, y cómo se calcula el margen real. Ejemplo: con descuentos de canal altos, un precio aparentemente rentable deja poco. Los porcentajes dependen de cada acuerdo. Cuesta distinguir margen de ganancia. Se une con Costos de producción de un libro y con Cadena de suministro, distribución y ventas (parte 39).",
-   "e": "Cálculo del reparto del precio de tapa entre cuatro actores para un título y un canal."
-  },
-  {
-   "t": "Punto de equilibrio y tirada",
-   "d": "¿Cuántos ejemplares hay que vender para no perder? La clase define el punto de equilibrio como el nivel de venta donde los ingresos igualan los costos, y muestra cómo se calcula con costos fijos, costo variable y precio neto. Ejemplo: con unos costos fijos y un margen por ejemplar dados, se obtiene cuántos libros se deben vender antes de ganar. Sirve para elegir tirada, no solo para predecir. Lo difícil es aceptar que vender todo no siempre significa ganar. Prepara Flujo de caja editorial.",
-   "e": "Hoja de cálculo con punto de equilibrio de un título para tres tiradas y su análisis."
-  },
-  {
-   "t": "Flujo de caja editorial",
-   "d": "Una editorial rentable en papel puede quedarse sin dinero porque paga antes de cobrar. La clase enseña a proyectar entradas y salidas mes a mes: imprenta, honorarios, ventas con pago diferido y devoluciones. Ejemplo: un libro impreso en marzo se paga en abril, pero la distribuidora liquida meses después. Verás cómo detectar los meses de tensión. Lo habitual es confundir ganancia con dinero disponible. Se relaciona con Punto de equilibrio y tirada y con Anticipos y regalías: impacto financiero.",
-   "e": "Proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos."
-  },
-  {
-   "t": "Anticipos y regalías: impacto financiero",
-   "d": "Los anticipos adelantan dinero al autor y las regalías son el porcentaje que le corresponde por ventas. La clase muestra cómo se registran, cuándo se recuperan y cómo afectan la caja. Ejemplo: un anticipo mayor que las regalías generadas deja un saldo a favor de la editorial que quizá no se recupere. Los porcentajes y condiciones se pactan por contrato y varían. Cuesta explicar al autor un estado de cuenta. Se vincula con Autor profesional y negocio (parte 22) y con Flujo de caja editorial.",
-   "e": "Modelo de liquidación de regalías con anticipo, ventas, devoluciones y saldo para un autor."
-  },
-  {
-   "t": "Presupuesto anual",
-   "d": "El presupuesto traduce el plan editorial a cifras: ingresos esperados, costos por título y gastos generales. La clase enseña a construirlo desde los títulos hacia arriba, a incluir reservas y a revisarlo cada trimestre. Ejemplo: si una novedad vende menos de lo previsto, se recalcula cuánto hay para la siguiente. Lo difícil es resistir la tentación de ajustar los números a la meta. Se alimenta de Plan editorial y de catálogo y de Costos de producción de un libro. Informa Indicadores clave de una editorial (KPI).",
-   "e": "Presupuesto anual por título y por mes con supuestos escritos y reserva de contingencia."
-  },
-  {
-   "t": "Gestión de inventario y devoluciones",
-   "d": "Los libros guardados cuestan espacio y capital, y los que vuelven de librerías cambian las cuentas. La clase explica cómo medir existencias y rotación, qué hacer con ejemplares de baja venta, cómo funciona la consignación y cómo se provisionan las devoluciones. Ejemplo: contar como ingreso definitivo una venta en consignación sobrestima el resultado. Los términos dependen de cada acuerdo. Cuesta decidir cuándo liquidar. Se relaciona con Cadena de suministro, distribución y ventas (parte 39).",
-   "e": "Informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título."
-  },
-  {
-   "t": "Impuestos y obligaciones legales",
-   "d": "Una editorial tiene obligaciones fiscales, laborales y de registro que dependen del país y de su forma jurídica. La clase da el mapa general: tipo de sociedad o actividad, impuestos sobre ventas y rentas, retenciones a autores y colaboradores, depósitos legales y registros. Ejemplo: saber qué retención aplicar al pagar regalías. Esto no es asesoría legal ni contable; se necesita un profesional local. Lo que cuesta es llevar los registros al día. Se conecta con Anticipos y regalías: impacto financiero.",
-   "e": "Calendario de obligaciones de tu país con responsable, fecha y documento, validado por un profesional."
-  },
-  {
-   "t": "Financiamiento y fondos concursables",
-   "d": "Una editorial puede financiarse con capital propio, crédito, preventas, mecenazgo y fondos públicos o privados. La clase explica cómo se evalúa cada fuente por costo, plazo y condiciones, y cómo se prepara una postulación: objetivos, presupuesto, cronograma y resultados medibles. Ejemplo: un fondo para traducción cubre parte del costo, pero exige rendición de cuentas. Las convocatorias cambian cada año. Lo difícil es depender de un solo fondo. Prepara Plan de negocio editorial.",
-   "e": "Postulación borrador a un fondo con presupuesto, cronograma, indicadores y plan de rendición de cuentas."
-  },
-  {
-   "t": "Alianzas, coediciones y distribución",
-   "d": "Ninguna editorial hace todo sola. La clase trata la coedición, el reparto de costos y derechos con otra casa, los acuerdos con distribuidores y las alianzas con instituciones. Ejemplo: dos editoriales de países distintos comparten el costo de una traducción y cada una vende en su territorio. Se pacta quién maneja derechos, plazos y liquidaciones. Lo que cuesta es poner por escrito el reparto de decisiones. Se vincula con Localización, traducción e internacionalización (parte 31).",
-   "e": "Borrador de acuerdo de coedición con costos, territorios, derechos, plazos y responsables."
-  },
-  {
-   "t": "Contratación de freelancers y proveedores",
-   "d": "Gran parte del trabajo editorial se subcontrata: corrección, traducción, diseño, ilustración, maquetación. La clase enseña a pedir presupuestos comparables, a redactar un encargo claro con alcance, plazos y forma de pago, y a evaluar proveedores. Ejemplo: un encargo sin límite de revisiones suele terminar en desacuerdo. Las condiciones laborales dependen de la ley aplicable y esto no es asesoría legal. Lo habitual es no pactar los derechos del trabajo realizado. Se relaciona con Software y producción editorial (parte 24).",
-   "e": "Plantilla de encargo y hoja comparativa de tres presupuestos con criterio de selección."
-  },
-  {
-   "t": "Gestión de proyectos y equipos",
-   "d": "Cada libro es un proyecto con fechas, personas y dependencias. La clase presenta cronograma, hitos, responsables, control de cambios y reuniones cortas de seguimiento. Ejemplo: un retraso de la corrección mueve la maquetación y la imprenta, y se ve antes en un cronograma con dependencias. Lo difícil es sostener el seguimiento sin burocracia. Se aplican herramientas simples. Se une con Presupuesto anual y con Formación de equipos y cultura editorial.",
-   "e": "Cronograma de un título con hitos, responsables, dependencias y ruta crítica marcada."
-  },
-  {
-   "t": "Indicadores clave de una editorial (KPI)",
-   "d": "Los indicadores resumen la marcha del negocio en pocos números. La clase propone medir ventas por título, rotación de inventario, margen, tiempo de producción, devoluciones y cumplimiento de fechas, y explica cuándo un indicador engaña. Ejemplo: tirar de ventas totales sin mirar devoluciones oculta el problema. Cada indicador se define por escrito. Lo que cuesta es elegir pocos. Usa Presupuesto anual y se continúa en Datos, analítica y economía editorial (parte 42).",
-   "e": "Tablero de cinco indicadores con definición, fórmula, fuente del dato y umbral de alerta."
-  },
-  {
-   "t": "Gobernanza y toma de decisiones",
-   "d": "¿Quién decide qué publicar, cuánto invertir y cuándo parar? La clase trata roles, comités, reglas de decisión, registro de decisiones y manejo de conflictos de interés. Ejemplo: una editorial pequeña acuerda que cualquier título sobre cierto costo requiere dos aprobaciones. Lo difícil es separar el gusto del fundador de la decisión de negocio. Se vincula con Selección de títulos y análisis de viabilidad y prepara Dirección y gerencia editorial (parte 38).",
-   "e": "Documento de reglas de decisión con roles, montos de aprobación y registro de decisiones."
-  },
-  {
-   "t": "Riesgo editorial y reputación",
-   "d": "Los riesgos de una editorial son financieros, legales, de calidad y de imagen. La clase enseña a listarlos, estimar su probabilidad e impacto y definir qué hacer: evitar, reducir, trasladar o aceptar. Ejemplo: publicar una biografía sin verificar hechos expone a reclamaciones y daña la confianza. La reputación se construye con coherencia y se pierde con rapidez. Lo habitual es no revisar el mapa de riesgos. Se conecta con Crisis: errores, retiradas y fe de erratas.",
-   "e": "Matriz de riesgos con probabilidad, impacto, responsable y medida para cada uno."
-  },
-  {
-   "t": "Crisis: errores, retiradas y fe de erratas",
-   "d": "Un error serio puede aparecer cuando el libro ya está en venta: una cita falsa, un dato peligroso, una imagen sin permiso. La clase explica cómo evaluar la gravedad, decidir entre fe de erratas, corrección en nueva edición o retirada, comunicar con transparencia y registrar lo aprendido. Ejemplo: una errata de fecha se corrige con nota; una imagen sin derechos puede exigir retirada. Lo que cuesta es actuar rápido sin improvisar. Los efectos legales dependen de la ley aplicable. Usa Riesgo editorial y reputación.",
-   "e": "Protocolo de crisis de una página con niveles de gravedad, responsables, comunicado modelo y registro."
-  },
-  {
-   "t": "Editorial independiente: casos y modelos",
-   "d": "Las editoriales independientes eligen caminos muy distintos: catálogos de autor, de nicho, cooperativos, de traducción o de proximidad. La clase analiza modelos desde su estructura, sin tratarlos como recetas, y pregunta qué los sostiene: público fiel, financiamiento, bajo costo fijo o alianzas. Ejemplo: una casa pequeña que vive de traducciones con ayudas y venta directa. Lo difícil es separar el caso del relato épico. Se compara con Modelo de negocio editorial.",
-   "e": "Análisis comparativo de tres editoriales independientes con modelo, fuentes de ingreso y riesgos, con fuentes citadas."
-  },
-  {
-   "t": "Emprender una microeditorial",
-   "d": "Una microeditorial arranca con pocos recursos y mucho trabajo personal. La clase explica cómo definir una propuesta clara, empezar con pocos títulos, controlar la inversión, elegir impresión bajo demanda o tiradas cortas y poner límite al riesgo. Ejemplo: lanzar tres títulos con una tirada pequeña y una preventa. Lo habitual es subestimar el tiempo de gestión y venta. No hay garantía de éxito. Se apoya en Punto de equilibrio y tirada y en Flujo de caja editorial.",
-   "e": "Plan de lanzamiento de una microeditorial con tres títulos, inversión máxima y criterio de pausa."
-  },
-  {
-   "t": "Formación de equipos y cultura editorial",
-   "d": "La cultura editorial es el conjunto de criterios que un equipo comparte sobre qué publicar y cómo trabajar. La clase trata cómo definir roles, cómo repartir tareas, cómo dar retroalimentación sobre textos y trabajo, y cómo documentar el estilo de la casa. Ejemplo: un manual de estilo interno evita discusiones repetidas. Lo difícil es sostener la cultura al crecer. Se relaciona con Gestión de proyectos y equipos y con Dirección y gerencia editorial (parte 38).",
-   "e": "Documento de cultura y estilo de la casa con criterios editoriales y reglas de trabajo."
-  },
-  {
-   "t": "Plan de negocio editorial",
-   "d": "El plan de negocio reúne en un documento claro quién eres, qué publicas, para quién, cómo lo produces y vendes, cuánto cuesta y cómo se financia. La clase enseña su estructura, cómo ordenar los supuestos y cómo escribir escenarios prudente, probable y optimista. Ejemplo: proyectar tres años con ventas distintas y ver cuándo se agota el capital. Lo que cuesta es redactar con honestidad. Integra Modelo de negocio editorial, Presupuesto anual y Flujo de caja editorial.",
-   "e": "Plan de negocio con resumen, mercado, operación, finanzas en tres escenarios y riesgos."
-  },
-  {
-   "t": "Proyecto: plan de negocio de una editorial",
-   "d": "Es la integración del bloque. Entregas el plan de negocio completo de una editorial real o imaginaria: modelo, plan de catálogo de doce meses, fichas de viabilidad de tres títulos, costos y precios, punto de equilibrio, flujo de caja en tres escenarios, presupuesto anual, matriz de riesgos y calendario de obligaciones. Criterio de aceptación: cada cifra remite a un supuesto escrito y la hoja de cálculo recalcula al cambiar uno. Se declara el uso de IA. Reúne Costos de producción de un libro, Flujo de caja editorial y Riesgo editorial y reputación.",
-   "e": "Plan de negocio con hoja de cálculo vinculada, tres escenarios, matriz de riesgos y declaración de IA."
-  }
+  {"t": "Derecho de autor: principios", "d": "¿Qué protege el derecho de autor y qué no? Se explica que protege la expresión original de una obra, no las ideas, los hechos ni los métodos, y que la protección nace con la creación en la mayoría de los sistemas. Ejemplo: dos novelas pueden tratar de un naufragio, pero solo cada texto concreto está protegido. Cuesta separar idea de expresión. Se presentan el Convenio de Berna y las leyes nacionales como marco. Abre el bloque y se conecta con Derechos morales y patrimoniales.", "e": "Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido"},
+  {"t": "Derechos morales y patrimoniales", "d": "¿Qué facultades tiene un autor sobre su obra? Los derechos morales protegen el vínculo personal: reconocimiento de autoría e integridad de la obra, entre otros. Los patrimoniales permiten explotar la obra económicamente: reproducir, distribuir, comunicar, traducir. Ejemplo: un autor cede la edición pero sigue figurando como tal. Cuesta que el alcance de los derechos morales varía según el país. Se conecta con Cesión, licencia y reversión de derechos y con Contrato de edición: cláusulas.", "e": "Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno"},
+  {"t": "Obra, titularidad y obra por encargo", "d": "¿Quién es el titular de una obra? Generalmente el autor, pero hay casos de obra colectiva, coautoría, obra por encargo y creación en relación laboral. Ejemplo: un diseñador que realiza una portada por encargo de la editorial. Cuesta que las reglas varían según el país y que el contrato debe aclarar lo que la ley deja abierto. Depende de la ley aplicable. Se conecta con Contrato de edición: cláusulas y con Permisos de imágenes, textos y música.", "e": "Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos"},
+  {"t": "Plazos de protección y dominio público", "d": "¿Hasta cuándo dura la protección y qué pasa después? En muchos países el plazo general es la vida del autor más un número de años que varía por ley, y luego la obra pasa al dominio público. Ejemplo: reeditar una novela cuyo autor falleció hace muchas décadas. Cuesta que traducciones, ediciones críticas e ilustraciones pueden tener titulares distintos. Hay que verificar el plazo en el país correspondiente. Se conecta con Excepciones y límites: cita, parodia, educación y con Copyright, copyleft y Creative Commons.", "e": "Tabla de plazos de tres países para un mismo autor con fuente legal citada"},
+  {"t": "Excepciones y límites: cita, parodia, educación", "d": "¿Cuándo se puede usar una obra sin permiso? La ley establece excepciones, como la cita con fines de crítica o estudio, usos educativos, parodia y accesibilidad para personas con discapacidad, siempre con condiciones. Ejemplo: citar un párrafo breve con su fuente en un ensayo. Cuesta que la extensión, el fin y el país cambian lo permitido. No hay un número mágico de palabras. Se conecta con Plagio, apropiación e inspiración y con Permisos de imágenes, textos y música.", "e": "Análisis de cinco casos de uso con decisión, fundamento y duda pendiente"},
+  {"t": "Contrato de edición: cláusulas", "d": "¿Qué dice un contrato entre autor y editorial? Se estudian objeto, derechos cedidos, territorio, idioma, plazo, remuneración, anticipo, entrega, obligaciones de publicar, cuentas, devoluciones y terminación. Ejemplo: una cláusula de territorio que limita la venta a un país. Cuesta leer con atención y no firmar bajo presión. Los contratos se negocian y la ley fija mínimos en algunos países. Es la base de Cesión, licencia y reversión de derechos y de Contratos modelo y negociación.", "e": "Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor"},
+  {"t": "Cesión, licencia y reversión de derechos", "d": "¿Se vende la obra o se autoriza su uso? La cesión transfiere derechos y la licencia autoriza usos concretos, con alcance, plazo y territorio. La reversión devuelve los derechos al autor, por ejemplo si el libro se agota o no se explota. Ejemplo: licencia exclusiva por cinco años. Cuesta distinguir exclusiva de no exclusiva y entender qué queda con el autor. Se conecta con Derechos subsidiarios: traducción, audio, adaptación.", "e": "Redacción de una cláusula de reversión con condiciones y plazos justificados"},
+  {"t": "Derechos subsidiarios: traducción, audio, adaptación", "d": "¿Qué otros derechos tiene una obra además de la edición impresa? Se tratan traducción, audiolibro, edición digital, club de lectores, extractos y adaptación. Ejemplo: vender los derechos de traducción a una editorial extranjera mediante una agencia. Cuesta decidir qué derechos ceder con el contrato principal y cuáles reservar. Se conecta con Localización, traducción e internacionalización y con Audiolibro y oralidad.", "e": "Inventario de derechos subsidiarios de un título con estado, titular y posible comprador"},
+  {"t": "Derechos audiovisuales y derivados", "d": "¿Qué se necesita para llevar un libro al cine, la televisión, el teatro o a productos derivados? Se revisan opciones, cesiones, participación del autor, derechos de personajes y de marca. Ejemplo: un contrato de opción que reserva la obra por un tiempo para desarrollar un proyecto. Cuesta valorar un derecho que aún no se explota. Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato.", "e": "Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor"},
+  {"t": "Copyright, copyleft y Creative Commons", "d": "¿Qué licencias permiten compartir y reutilizar? Se compara el modelo de reserva de derechos, el copyleft que obliga a compartir bajo las mismas condiciones y las licencias Creative Commons con sus condiciones de atribución, uso no comercial, sin obra derivada y compartir igual. Ejemplo: publicar un libro de texto con licencia abierta. Cuesta elegir una licencia sin entender sus efectos. Se conecta con Plazos de protección y dominio público y con Edición educativa, técnica y especializada.", "e": "Elección razonada de una licencia para un título con pros, contras y texto de aviso"},
+  {"t": "Registros de obra y depósito", "d": "¿Hay que registrar una obra para protegerla? En general la protección nace sin registro, pero registrar facilita la prueba de autoría y de titularidad, y el depósito legal cumple una función de preservación. Ejemplo: registro en el organismo de derechos intelectuales y depósito en la biblioteca nacional según la ley aplicable. Cuesta distinguir registro de depósito legal e ISBN. Se conecta con ISBN, ASIN, sello y ediciones y con Bibliotecología, catalogación y preservación.", "e": "Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados"},
+  {"t": "Gestión colectiva y sociedades de autores", "d": "¿Quién cobra por usos que el autor no puede controlar uno a uno? Las sociedades de gestión colectiva administran derechos como reprografía, préstamo, copia privada y ejecución pública, según el país. Ejemplo: fotocopias de un libro en una universidad. Cuesta saber cuándo afiliarse y qué se cede. Se conecta con Excepciones y límites: cita, parodia, educación y con Bibliotecas, escuela y mediación lectora.", "e": "Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones"},
+  {"t": "Permisos de imágenes, textos y música", "d": "¿Cómo se pide autorización para incluir material ajeno? Se identifica el titular, se define uso, territorio, plazo, medios y formato, se negocia el precio y se guarda constancia. Ejemplo: pedir permiso para reproducir un poema entero en un libro. Cuesta rastrear titulares y reconocer que el permiso de una imagen no siempre incluye su uso comercial. Se conecta con Obra, titularidad y obra por encargo y con la Auditoría prepublicación en Autopublicación y plataformas online.", "e": "Carta de solicitud de permiso y registro de permisos para un libro con material ajeno"},
+  {"t": "Plagio, apropiación e inspiración", "d": "¿Dónde termina la influencia y empieza la copia? Se distinguen plagio, copia sustancial, apropiación artística, homenaje e inspiración, y se muestran criterios habituales de análisis. Ejemplo: dos textos con una trama parecida pero distinta expresión. Cuesta separar el ámbito jurídico del ético y del académico. Se conecta con Ética básica: autoría, citas y plagio en Fundamentos de escritura y con Derecho de autor: principios.", "e": "Informe comparativo de dos textos con criterios de similitud y conclusión prudente"},
+  {"t": "Marcas, títulos y nombres", "d": "¿Se puede proteger un título o un nombre de personaje? Los títulos sueltos suelen tener protección limitada por derecho de autor, pero pueden protegerse como marca o por competencia desleal en ciertos casos. Ejemplo: una colección con nombre registrado como marca. Cuesta que la protección depende del país y de la clase de producto. Se conecta con Derechos audiovisuales y derivados y con Metadatos, identificadores y descubribilidad.", "e": "Búsqueda previa de un título y nombre de colección con resultados y riesgos"},
+  {"t": "Piratería y gestión de infracciones", "d": "¿Qué se hace cuando alguien copia o distribuye un libro sin permiso? Se revisan formas de infracción, avisos de retirada a plataformas, cartas de requerimiento y acciones legales, y el costo y el efecto real de cada una. Ejemplo: solicitar la baja de un archivo en un sitio de descargas. Cuesta decidir cuándo vale la pena actuar. Se conecta con Derechos y plataformas digitales y con Cadena de suministro, distribución y ventas.", "e": "Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada"},
+  {"t": "Derechos y plataformas digitales", "d": "¿Cómo se aplican los derechos en tiendas, redes y servicios de contenido? Se tratan términos de servicio, licencias que el autor otorga a la plataforma, filtros, mecanismos de notificación y retirada, y responsabilidad de intermediarios. Ejemplo: leer qué licencia concede un autor al subir un texto a una plataforma de lectura. Cuesta que los términos cambian. Hay que verificar vigencia. Se conecta con Autopublicación y plataformas online.", "e": "Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta"},
+  {"t": "Derechos e inteligencia artificial", "d": "¿Qué ocurre con la autoría y los derechos cuando interviene una IA? La clase presenta preguntas abiertas: entrenamiento con obras protegidas, autoría de textos o imágenes generadas, uso de voces y estilos, y políticas de plataformas. Ejemplo: contrato que prohíbe usar el libro para entrenar modelos. Cuesta que la ley y la jurisprudencia están en evolución y varían por país. Se conecta con IA aplicada al ecosistema editorial y con Plagio, apropiación e inspiración.", "e": "Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso"},
+  {"t": "Protección de datos de autores y lectores", "d": "¿Cómo se manejan los datos personales en una editorial? Se tratan principios de legalidad, finalidad, consentimiento, minimización, seguridad y derechos de las personas, y casos como listas de correo, ventas directas y contratos con autores. Ejemplo: recoger correos para un boletín con consentimiento claro. Cuesta que la ley varía según el país y que algunas se aplican fuera de su territorio. Se conecta con Ventas directas y suscripciones y con Investigación de lectores y encuestas.", "e": "Registro de tratamientos de datos de una editorial con finalidad, base y plazo"},
+  {"t": "Derecho a la información, difamación y privacidad", "d": "¿Hasta dónde se puede contar la vida de personas reales? Se estudia el equilibrio entre libertad de expresión, derecho a la información, honra, vida privada e imagen. Ejemplo: una biografía o una novela con personajes reconocibles. Cuesta que las reglas y la jurisprudencia varían, y que la verdad no siempre basta. Se recomienda revisión legal previa en casos sensibles. Se conecta con Periodismo y con Ética, sostenibilidad y responsabilidad editorial.", "e": "Lista de verificación de riesgo legal para un manuscrito con personas reales"},
+  {"t": "Contratos modelo y negociación", "d": "¿Cómo se prepara y se negocia un contrato? Se revisan modelos de contratos de edición, de cesión, de traducción y de ilustración, y se enseña a identificar puntos negociables, a priorizar y a documentar acuerdos. Ejemplo: negociar plazo de reversión y territorio. Cuesta separar lo irrenunciable de lo flexible. Un modelo no reemplaza el asesoramiento de un abogado. Retoma Contrato de edición: cláusulas y Cesión, licencia y reversión de derechos.", "e": "Contrato modelo comentado con puntos negociables y propuesta alternativa"},
+  {"t": "Proyecto: matriz de derechos de un título", "d": "Entrega una matriz de derechos de un título real o simulado. Debe listar cada elemento (texto, traducción, portada, ilustraciones, citas, fotos, música, datos personales), su titular, la base jurídica del uso, el permiso o contrato, el territorio, el plazo, las licencias y los riesgos pendientes. Criterio de aceptación: cada fila con fuente o documento de respaldo y un resumen de pasos antes de publicar. Cuesta ser exhaustivo. Usa todo lo visto desde Derecho de autor: principios.", "e": "Matriz de derechos completa con documentos de respaldo y plan de riesgos"}
  ],
  "conceptos": [
-  {
-   "t": "Costo fijo y costo variable",
-   "d": "El costo fijo de un título no depende de cuántos ejemplares imprimas: edición, corrección, diseño, maquetación. El costo variable crece con cada ejemplar: papel, impresión, encuadernación. Separarlos explica por qué una tirada mayor reduce el costo por ejemplar, pero también obliga a inmovilizar más dinero. Toda decisión de tirada empieza por esta separación."
-  },
-  {
-   "t": "Margen y precio neto",
-   "d": "El precio de tapa no llega entero a la editorial. De él se descuentan lo que se queda la librería, lo que cobra el distribuidor y los impuestos aplicables. Lo que resta es el precio neto, y de él se paga el costo del libro y la regalía. El margen es lo que queda tras restar los costos al precio neto. Los porcentajes dependen de cada acuerdo."
-  },
-  {
-   "t": "Punto de equilibrio",
-   "d": "Es la cantidad de ejemplares vendidos donde los ingresos netos igualan los costos totales. Se calcula dividiendo los costos fijos entre el margen por ejemplar, es decir, precio neto menos costo variable y regalía. No predice ventas; muestra cuánto hay que vender para no perder y permite comparar tiradas con un criterio común."
-  },
-  {
-   "t": "Flujo de caja frente a resultado",
-   "d": "El resultado dice si en el periodo se gana o se pierde. El flujo de caja dice si hay dinero en el momento de pagar. Una editorial puede ganar en el resultado y quedarse sin caja si paga imprenta hoy y cobra en meses. Por eso se proyectan ambos y se vigilan los meses de tensión."
-  },
-  {
-   "t": "Supuestos explícitos y escenarios",
-   "d": "Todo plan descansa en supuestos: cuánto se venderá, a qué precio, con qué devoluciones. Escribirlos en celdas separadas permite cambiarlos y ver qué ocurre. Los escenarios prudente, probable y optimista no adivinan el futuro, muestran qué tan frágil es el plan. Si el plan solo funciona en el escenario optimista, no es un plan, es una esperanza."
-  },
-  {
-   "t": "Riesgo: probabilidad e impacto",
-   "d": "Cada riesgo se describe por qué tan posible es y cuánto daña. Un riesgo muy probable y de poco daño se gestiona con rutina; uno poco probable y muy dañino, con plan de contingencia. Escribir ambos valores obliga a priorizar y a decidir si se evita, reduce, traslada o acepta."
-  }
+  {"t": "Idea frente a expresión", "d": "El derecho de autor protege la forma en que una idea se expresa, no la idea misma. Una premisa como la de un amor imposible entre familias rivales es de todos. Lo protegido es el texto concreto, con sus frases, estructura y detalles originales. Este principio explica por qué se puede escribir sobre temas conocidos y por qué copiar páginas enteras es un problema."},
+  {"t": "Cesión y licencia", "d": "Ceder es transferir un derecho, y licenciar es autorizar un uso sin transferir la titularidad. Ambas pueden ser exclusivas o no, con alcance de territorio, idioma, formato y duración. Lo que no se menciona en el contrato suele quedar con el autor, pero las reglas cambian por país. Por eso se leen las cláusulas de alcance con tanto cuidado como las de pago."},
+  {"t": "Permiso documentado", "d": "Un permiso útil consta por escrito, identifica al titular, la obra y el uso, y fija territorio, plazo, formato y pago. Si falta uno de estos datos, el permiso puede quedar corto para una nueva edición o para un ebook. Guarda siempre copia y fecha. Un permiso verbal es difícil de probar."},
+  {"t": "Dominio público", "d": "Una obra está en el dominio público cuando ya no tiene derechos patrimoniales vigentes, y cualquiera puede usarla respetando derechos morales donde existan. Pero una edición moderna, una traducción reciente o un prólogo pueden estar protegidos. Verifica siempre qué versión usas y en qué país."},
+  {"t": "Derechos territoriales", "d": "Los derechos se conceden por territorios, y lo permitido en un país puede no serlo en otro. Un libro en español puede venderse por territorios distintos con editoriales diferentes. Antes de vender en línea, revisa si tienes derechos para los países donde llegará el libro."},
+  {"t": "Debida diligencia", "d": "Es el hábito de comprobar antes de publicar: quién es el titular, qué permisos existen, qué riesgos hay con personas reales y qué plazos aplican. Una lista de verificación y una matriz de derechos permiten dejar constancia. No evita todo problema, pero reduce los previsibles y muestra buena fe."}
  ],
  "ejemplos": [
-  {
-   "t": "Ejemplo: punto de equilibrio de un título",
-   "d": "Una editorial evalúa una novela con cifras hipotéticas. 1) Costos fijos de título: 3.000 unidades monetarias entre edición, corrección, diseño y maquetación. 2) Costo variable de impresión: 2 por ejemplar. 3) Precio de tapa: 12; tras descuentos del canal queda un neto de 7,2. 4) Regalía al autor: 0,72 por ejemplar. 5) Margen por ejemplar: 7,2 menos 2 menos 0,72, es decir 4,48. 6) Punto de equilibrio: 3.000 divididos entre 4,48, unos 670 ejemplares. 7) Si la tirada es de 1.000 y se vende el 60 %, se pierde. Conclusión: el cálculo no pronostica, pero obliga a decidir si hay público para 670 ejemplares."
-  },
-  {
-   "t": "Ejemplo: por qué una editorial rentable se queda sin caja",
-   "d": "Una editorial imprime un título en marzo con cifras hipotéticas. 1) Paga la imprenta al recibir los libros: 4.000. 2) La distribuidora liquida a noventa días y retiene parte por devoluciones posibles. 3) Los gastos fijos de abril y mayo suman 3.000. 4) En la hoja de caja, abril y mayo quedan en negativo, aunque el resultado anual será positivo. 5) Opciones: negociar pago parcial a la imprenta, pedir preventa, reducir tirada o aplazar la siguiente novedad. 6) Se elige preventa más pago en dos cuotas. Conclusión: la rentabilidad futura no paga las cuentas de hoy; la caja se planifica."
-  },
-  {
-   "t": "Ejemplo: decidir una crisis tras una imagen sin permiso",
-   "d": "Un lector avisa de que una fotografía de un libro recién publicado pertenece a otro titular. 1) Se verifica el origen de la imagen y se revisa el registro de permisos. 2) Se confirma que no hay autorización. 3) Se clasifica la gravedad: afecta derechos de terceros y es visible. 4) Se consulta a un profesional sobre la ley aplicable. 5) Se contacta al titular para pedir licencia o acordar retiro. 6) Se detiene la venta de ejemplares en tanto se resuelve. 7) Se comunica con transparencia y se corrige en la siguiente edición. Conclusión: la rapidez ordenada y el registro de permisos reducen el daño."
-  }
+  {"t": "Ejemplo: incluir un poema en un ensayo", "d": "Una autora quiere citar un poema completo de una poeta contemporánea. Pasos: 1) Verifica si el poema está en dominio público; no lo está. 2) Evalúa si la cita puede ampararse en una excepción: al ser el poema entero, es dudoso. 3) Identifica al titular, que puede ser la autora o su editorial. 4) Redacta una solicitud con uso, tirada, territorio, formatos y plazo. 5) Negocia la tarifa. 6) Guarda el permiso firmado. 7) Si no hay respuesta, reduce a un fragmento y cita la fuente. Conclusión: nunca se publica con la expectativa de que no habrá reclamo."},
+  {"t": "Ejemplo: revisar un contrato de edición", "d": "Un autor recibe un contrato para su primer libro. Pasos: 1) Lee todo el texto con una lista de cláusulas. 2) Marca derechos cedidos: ¿incluyen audiolibro, traducción y adaptación? 3) Revisa territorio, idioma y plazo. 4) Comprueba la remuneración, las cuentas y los plazos de pago. 5) Revisa obligaciones de publicar y la reversión. 6) Escribe preguntas y propuestas de cambio. 7) Pide revisión de un abogado o de una asociación de autores. Conclusión: el autor sabe qué cede y puede negociar con información."},
+  {"t": "Ejemplo: construir la matriz de un título", "d": "Un título tiene texto, traducción de poemas, tres fotos de archivo y una portada ilustrada. Pasos: 1) Haz una fila por cada elemento. 2) Identifica al titular de cada uno. 3) Anota el instrumento que habilita el uso: contrato, licencia, permiso o dominio público. 4) Registra territorio, plazo y formatos. 5) Señala lo que falta: el permiso de una foto no cubre el ebook. 6) Asigna responsable y fecha para cerrar los pendientes. Conclusión: antes de imprimir, ninguna fila queda en blanco o con riesgo crítico."}
  ],
  "errores": [
-  {
-   "error": "Confundir ganancia con dinero disponible",
-   "causa": "Se mira el resultado y no el calendario de pagos y cobros.",
-   "correccion": "Proyecta el flujo de caja mensual y marca los meses en que faltaría dinero."
-  },
-  {
-   "error": "Sobreestimar las ventas de un título",
-   "causa": "El entusiasmo por el libro sustituye al análisis de público y competencia.",
-   "correccion": "Escribe el supuesto de ventas con su justificación y evalúa también un escenario prudente."
-  },
-  {
-   "error": "Olvidar costos como almacenamiento, envío y devoluciones",
-   "causa": "Se calculan solo los costos de producción.",
-   "correccion": "Añade a la ficha de costos los de logística, inventario y provisión de devoluciones."
-  },
-  {
-   "error": "Fijar el precio solo a partir del costo",
-   "causa": "No se considera lo que el mercado acepta ni lo que se reparte en la cadena.",
-   "correccion": "Calcula el precio neto tras descuentos y compáralo con precios de libros similares."
-  },
-  {
-   "error": "Contar la consignación como venta definitiva",
-   "causa": "Se confunde entregar ejemplares con venderlos.",
-   "correccion": "Registra ventas confirmadas y provisiona las devoluciones previsibles."
-  },
-  {
-   "error": "Depender de un solo fondo o un solo cliente",
-   "causa": "Se simplifica el modelo para que cuadre.",
-   "correccion": "Diversifica fuentes y evalúa qué pasa si la principal desaparece."
-  },
-  {
-   "error": "Encargar sin alcance ni derechos pactados",
-   "causa": "Se confía en acuerdos verbales.",
-   "correccion": "Redacta un encargo con alcance, plazos, revisiones, pago y cesión de derechos, revisado por un profesional."
-  },
-  {
-   "error": "Ocultar o demorar el aviso de un error grave",
-   "causa": "Se teme el daño a la imagen.",
-   "correccion": "Evalúa, comunica con claridad y corrige; el silencio suele agravar el daño de reputación."
-  }
+  {"error": "Creer que lo que está en internet se puede usar libremente", "causa": "La facilidad de copiar se confunde con permiso.", "correccion": "Buscar al titular y la licencia; usar solo material con permiso, licencia abierta o dominio público verificado."},
+  {"error": "Pensar que una idea queda protegida si se registra", "causa": "Se confunde idea con expresión.", "correccion": "Recordar que se protege la expresión original; documentar la autoría del texto, no de la premisa."},
+  {"error": "Firmar un contrato sin entender el alcance de la cesión", "causa": "Urgencia o confianza excesiva.", "correccion": "Leer cláusulas de derechos, territorio y plazo, preguntar y pedir revisión profesional antes de firmar."},
+  {"error": "Usar una imagen porque es gratuita", "causa": "Se confunde acceso gratuito con licencia que permita uso comercial.", "correccion": "Leer los términos de la licencia, comprobar uso comercial y atribución, y guardar prueba."},
+  {"error": "Suponer que el dominio público alcanza a toda edición", "causa": "Se olvida que traducciones y ediciones pueden estar protegidas.", "correccion": "Verificar la versión exacta y el país, y citar la fuente utilizada."},
+  {"error": "Escribir sobre personas reales sin revisar riesgos", "causa": "Se cree que la verdad o el cambio de nombre protegen siempre.", "correccion": "Aplicar la lista de riesgo legal y pedir revisión jurídica en casos sensibles."},
+  {"error": "Olvidar los datos personales en listas y ventas directas", "causa": "No se percibe como un tema legal.", "correccion": "Registrar tratamientos, pedir consentimiento claro y revisar la ley aplicable."},
+  {"error": "Tomar los modelos de contrato como definitivos", "causa": "Parecen oficiales.", "correccion": "Adaptarlos al caso y a la ley, y someterlos a revisión de un abogado."}
  ],
  "glosario": [
-  {
-   "es": "Costo fijo",
-   "en": "fixed cost",
-   "def": "Gasto de un título que no cambia con el número de ejemplares impresos."
-  },
-  {
-   "es": "Costo variable",
-   "en": "variable cost",
-   "def": "Gasto que crece con cada ejemplar producido."
-  },
-  {
-   "es": "Tirada",
-   "en": "print run",
-   "def": "Cantidad de ejemplares que se imprimen de una vez."
-  },
-  {
-   "es": "Precio de tapa",
-   "en": "cover price",
-   "def": "Precio de venta al público indicado para el libro."
-  },
-  {
-   "es": "Punto de equilibrio",
-   "en": "break-even point",
-   "def": "Cantidad de ventas en la que los ingresos igualan a los costos."
-  },
-  {
-   "es": "Flujo de caja",
-   "en": "cash flow",
-   "def": "Movimiento de entradas y salidas de dinero a lo largo del tiempo."
-  },
-  {
-   "es": "Anticipo",
-   "en": "advance",
-   "def": "Pago adelantado al autor a cuenta de regalías futuras."
-  },
-  {
-   "es": "Regalía",
-   "en": "royalty",
-   "def": "Porcentaje de las ventas que corresponde al autor según contrato."
-  },
-  {
-   "es": "Consignación",
-   "en": "consignment",
-   "def": "Entrega de ejemplares que se pagan solo cuando se venden."
-  },
-  {
-   "es": "Coedición",
-   "en": "co-publishing",
-   "def": "Publicación conjunta de una obra por dos o más editoriales con costos y derechos repartidos."
-  },
-  {
-   "es": "KPI",
-   "en": "key performance indicator",
-   "def": "Número que resume el avance de un aspecto importante de la actividad."
-  },
-  {
-   "es": "Fe de erratas",
-   "en": "errata",
-   "def": "Lista o aviso que corrige errores detectados en un libro ya publicado."
-  },
-  {
-   "es": "Rotación de inventario",
-   "en": "inventory turnover",
-   "def": "Frecuencia con que se vende y repone el stock en un periodo."
-  }
+  {"es": "derecho de autor", "en": "copyright", "def": "Conjunto de derechos que la ley reconoce a quien crea una obra original."},
+  {"es": "derechos morales", "en": "moral rights", "def": "Derechos personales del autor, como ser reconocido y proteger la integridad de su obra."},
+  {"es": "derechos patrimoniales", "en": "economic rights", "def": "Derechos de explotación económica de una obra, como reproducirla o distribuirla."},
+  {"es": "cesión", "en": "assignment", "def": "Transferencia de derechos de una persona a otra."},
+  {"es": "licencia", "en": "license", "def": "Autorización para usar una obra bajo condiciones determinadas."},
+  {"es": "dominio público", "en": "public domain", "def": "Estado de una obra cuyos derechos patrimoniales ya no están vigentes."},
+  {"es": "obra por encargo", "en": "work made for hire", "def": "Obra creada por encargo de otra persona, cuya titularidad depende de la ley y del contrato."},
+  {"es": "reversión de derechos", "en": "reversion of rights", "def": "Retorno de los derechos al autor por las causas previstas en el contrato o la ley."},
+  {"es": "copyleft", "en": "copyleft", "def": "Modelo de licencia que permite reutilizar una obra si las nuevas versiones se comparten igual."},
+  {"es": "Creative Commons", "en": "Creative Commons", "def": "Familia de licencias estandarizadas para compartir obras con condiciones claras."},
+  {"es": "gestión colectiva", "en": "collective management", "def": "Administración de derechos de muchos autores por una entidad que cobra y reparte."},
+  {"es": "depósito legal", "en": "legal deposit", "def": "Entrega obligatoria de ejemplares a una institución para conservar la producción editorial."},
+  {"es": "datos personales", "en": "personal data", "def": "Información que identifica o permite identificar a una persona."},
+  {"es": "difamación", "en": "defamation", "def": "Afirmación falsa que daña la reputación de una persona."}
  ],
  "al_terminar": [
-  "Podrás describir el modelo de negocio de una editorial con ingresos, riesgos y recursos.",
-  "Podrás evaluar un título con una ficha de viabilidad y supuestos escritos.",
-  "Podrás calcular costos, precio neto, margen y punto de equilibrio de un libro.",
-  "Podrás proyectar un flujo de caja mensual y detectar meses de tensión.",
-  "Podrás modelar una liquidación de regalías con anticipo y devoluciones.",
-  "Podrás elaborar un presupuesto anual y un tablero de indicadores.",
-  "Podrás redactar un encargo a un proveedor y un acuerdo de coedición para revisión profesional.",
-  "Podrás construir una matriz de riesgos y un protocolo de crisis.",
-  "Podrás entregar un plan de negocio con tres escenarios y supuestos trazables."
+  "Podrás explicar qué protege el derecho de autor y qué queda fuera de su protección.",
+  "Podrás diferenciar derechos morales y patrimoniales y reconocer cuáles conserva un autor tras ceder derechos.",
+  "Podrás identificar titulares de cada elemento de un libro y los instrumentos que habilitan su uso.",
+  "Podrás leer un contrato de edición, señalar cláusulas críticas y preparar preguntas para un abogado.",
+  "Podrás preparar una solicitud de permiso completa y llevar un registro de permisos.",
+  "Podrás elegir una licencia abierta adecuada y explicar sus efectos.",
+  "Podrás aplicar una lista de verificación de riesgo legal a un manuscrito con personas reales.",
+  "Podrás explicar en términos generales los temas de IA, plataformas y datos personales y saber dónde verificar la ley aplicable.",
+  "Podrás construir una matriz de derechos de un título con pendientes y responsables."
  ],
  "hilo": [
-  "El bloque sigue una pregunta: ¿cómo se sostiene una editorial sin traicionar su criterio? Empieza con el modelo y el catálogo, que definen qué se publica y para quién; después baja a los números de un libro: costos, precio, margen y punto de equilibrio. Cada cálculo es pequeño, pero juntos permiten decidir una tirada con razones.",
-  "Luego se pasa del libro a la empresa. El flujo de caja, los anticipos, el presupuesto, el inventario y los impuestos muestran que no basta con que cada libro cuadre: hay que pagar a tiempo, cumplir obligaciones y financiarse. Las alianzas, los proveedores y la gestión de proyectos reparten el trabajo y los riesgos, y los indicadores permiten ver cómo va todo.",
-  "El tramo final mira hacia el futuro y hacia lo que sale mal: gobierno, riesgo, crisis, modelos independientes, la microeditorial y la cultura del equipo. El plan de negocio y el proyecto reúnen todo en un documento donde cada número tiene su supuesto y el plan resiste los tres escenarios."
+  "El bloque empieza por lo básico: qué es una obra, qué se protege y qué derechos tiene su autor. Sobre esa base se entiende quién es el titular, cuánto dura la protección y qué usos están permitidos sin permiso. Estas primeras clases forman el mapa mental sobre el que se apoya el resto.",
+  "Después se pasa a los contratos, donde esos derechos se ceden o se licencian. Cada cláusula afecta cuánto control conserva el autor y cuánto puede explotar la editorial. Los derechos subsidiarios, los audiovisuales y las licencias abiertas muestran cuántas vidas puede tener una obra. Los registros y la gestión colectiva completan el ecosistema.",
+  "La parte final aborda la práctica y los problemas actuales: permisos, plagio, marcas, piratería, plataformas, IA, datos y privacidad. El bloque termina con la negociación y con una matriz de derechos que reúne todos los controles necesarios para publicar con seguridad."
  ],
  "debates": [
-  "Se discute cuánto debe pesar el cálculo en la decisión de publicar. Unos sostienen que una editorial con vocación cultural debe asumir pérdidas en ciertos títulos y compensarlas con otros; otros advierten que sin disciplina financiera no habrá catálogo que defender. Una postura razonable es decidir de antemano cuánto riesgo se acepta y cuánto se destina a apuestas, y registrarlo.",
-  "Los modelos varían por país y época: el peso de la librería frente a la venta directa, el sistema de precio fijo del libro o de precio libre, los fondos públicos, el costo de impresión y el papel de las plataformas. Un modelo que funciona en un mercado puede no funcionar en otro, y las cifras de los ejemplos de este bloque son hipotéticas, no representativas.",
-  "Los límites son claros. El bloque no sustituye a un contador, un abogado ni un asesor financiero; los impuestos, contratos laborales y de cesión, y las obligaciones legales dependen de la ley aplicable y no es asesoría legal. Tampoco asegura que un plan bien hecho sea exitoso: muestra los supuestos para que puedas revisarlos y cambiar de rumbo a tiempo. Las condiciones de distribuidores, plataformas y fondos cambian y deben verificarse."
+  "Este campo está lleno de debates abiertos. Se discute la duración de los plazos de protección, el equilibrio entre derechos de autor y acceso a la cultura, el alcance de las excepciones, la responsabilidad de las plataformas y el tratamiento de las obras huérfanas. En inteligencia artificial hay preguntas sin resolver sobre entrenamiento con obras protegidas y sobre la autoría de contenido generado, y la respuesta puede variar según el país y el tribunal.",
+  "Las leyes, los plazos y los modelos de contrato cambian entre países y con el tiempo. Lo que aquí se explica es un marco general y no cubre todos los sistemas jurídicos. Depende de la ley aplicable; no es asesoría legal. Para decisiones concretas, como firmar un contrato, publicar sobre personas reales o usar material de terceros, conviene consultar a un abogado especializado en propiedad intelectual o a una asociación de autores o de editores."
  ],
  "estudiar": [
-  "Estudia con una sola editorial, real o imaginaria, y úsala en todas las clases. Cada una añade una hoja a un mismo libro de cálculo: modelo, catálogo, costos, caja, presupuesto, riesgos. Reserva el último tramo para revisar que las hojas se hablen entre sí y que un cambio de supuesto se propague.",
-  "Si los números te resultan difíciles, trabaja primero con un solo título y valores redondos. Cuando entiendas el efecto de cada variable, añade complejidad. Si un resultado te parece sorprendente, cambia un supuesto a la vez y observa; así aprendes cuáles pesan más. Pide a una persona del sector que revise tus supuestos de venta y costo.",
-  "Toma tu evidencia de cada clase como parte del plan final. Al terminar, vuelve a leer tu plan buscando frases sin cifra o cifras sin supuesto. Cada una que encuentres es una fragilidad. Corrígelas antes de dar por cerrado el bloque."
+  "Estudia con casos concretos. En cada clase, aplica la idea a un libro real o simulado y anota qué derechos hay, quién es titular y qué documento falta. Una pregunta útil es: ¿qué pasaría si mañana alguien reclamara este uso? Responderla te acerca a la mirada de quien gestiona derechos.",
+  "Lee la ley de tu país, no solo resúmenes. Subraya los artículos que cita cada clase y escribe con tus palabras qué dicen. Si algo no queda claro, anótalo como pregunta para un abogado, en vez de rellenar con suposiciones. Evita copiar plantillas sin entenderlas.",
+  "Usa la evidencia de cada clase para armar la matriz de derechos desde el inicio. Antes de entregar el proyecto, repasa con una lista de autoevaluación: ¿cada fila tiene fuente? ¿hay permisos vigentes? ¿marqué lo que debe revisar un profesional?"
  ],
  "cierre": [
-  "Tienes un modelo de negocio descrito en una página con ingresos, riesgos y recursos.",
-  "Cada título del plan tiene ficha de viabilidad con supuestos escritos.",
-  "Puedes calcular y explicar el punto de equilibrio de un libro con tus propios números.",
-  "Tu flujo de caja de doce meses muestra los meses críticos y opciones para cubrirlos.",
-  "La hoja de cálculo del plan recalcula todo al cambiar un supuesto.",
-  "Tienes una matriz de riesgos y un protocolo de crisis revisados.",
-  "Las obligaciones legales y fiscales fueron validadas por un profesional local.",
-  "Declaraste cualquier uso de IA con la plantilla correspondiente."
+  "Tienes un resumen propio de principios del derecho de autor con ejemplos de lo protegido y lo no protegido.",
+  "Elaboraste una lista comentada de cláusulas de un contrato de edición con preguntas para un abogado.",
+  "Registraste permisos de al menos tres materiales ajenos con titular, uso, territorio y plazo.",
+  "Elegiste y justificaste una licencia para un título propio o simulado.",
+  "Aplicaste una lista de verificación de riesgo legal a un manuscrito con personas reales.",
+  "Preparaste un protocolo de respuesta a infracciones y un registro de tratamientos de datos.",
+  "Construiste la matriz de derechos de un título con pendientes asignados y revisión profesional indicada."
  ],
  "referencias": [
-  {
-   "ref": "Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, The Culture and Commerce of Publishing in the 21st Century, Stanford University Press",
-   "uso": "Marco general de la economía de la edición.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "John B. Thompson, Merchants of Culture, Polity Press, 2.ª ed.",
-   "uso": "Análisis del negocio editorial contemporáneo.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Jorge Herralde, Opiniones mohicanas, Anagrama",
-   "uso": "Experiencia de una editorial independiente.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), publicaciones sobre economía del libro",
-   "uso": "Datos y estudios regionales sobre el sector.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Unión Internacional de Editores (IPA), informes sobre el sector",
-   "uso": "Contexto internacional de la industria.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Alexander Osterwalder e Yves Pigneur, Generación de modelos de negocio, Deusto",
-   "uso": "Herramienta para describir modelos de negocio.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
-   "uso": "Marco de derechos al hablar de coediciones y cesiones.",
-   "estado": "oficial"
-  }
+  {"ref": "Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas", "uso": "Marco internacional del derecho de autor", "estado": "oficial"},
+  {"ref": "OMPI, Tratado sobre Derecho de Autor (WCT), 1996", "uso": "Derechos en el entorno digital", "estado": "oficial"},
+  {"ref": "Chile, Ley N.º 17.336 sobre Propiedad Intelectual", "uso": "Marco legal chileno de derechos de autor", "estado": "oficial"},
+  {"ref": "Creative Commons, textos de las licencias y guía de uso", "uso": "Licencias abiertas y sus condiciones", "estado": "oficial"},
+  {"ref": "Servicio Nacional del Patrimonio Cultural de Chile, Departamento de Derechos Intelectuales", "uso": "Registro de obras en Chile", "estado": "oficial"},
+  {"ref": "CERLALC, materiales sobre derecho de autor y contratos editoriales en Iberoamérica", "uso": "Prácticas contractuales en el ámbito iberoamericano", "estado": "sugerida"},
+  {"ref": "International Publishers Association, materiales sobre copyright y derechos", "uso": "Posición y práctica de la industria editorial", "estado": "sugerida"},
+  {"ref": "Agencia internacional del ISBN, International ISBN Agency, Manual del usuario del ISBN", "uso": "Distinción entre ISBN, registro y depósito", "estado": "oficial"}
  ],
  "propuestas": [
-  {
-   "titulo": "Contabilidad básica para editores",
-   "motivo": "El bloque usa estados de cuenta, resultado y caja sin enseñar los fundamentos contables.",
-   "despues_de": "Presupuesto anual"
-  },
-  {
-   "titulo": "Contratos editoriales: estructura y cláusulas",
-   "motivo": "Anticipos, coediciones y encargos se apoyan en contratos que merecen una clase propia.",
-   "despues_de": "Anticipos y regalías: impacto financiero"
-  }
+  {"titulo": "Obras huérfanas y búsqueda diligente de titulares", "motivo": "Muchos libros históricos incluyen material cuyo titular no se localiza y falta un procedimiento.", "despues_de": "Permisos de imágenes, textos y música"},
+  {"titulo": "Derecho de autor en bibliotecas y préstamo digital", "motivo": "El préstamo, la digitalización y el acceso en bibliotecas tienen reglas propias.", "despues_de": "Gestión colectiva y sociedades de autores"},
+  {"titulo": "Derechos de traductores e ilustradores", "motivo": "Traductores e ilustradores tienen contratos y derechos específicos que no se tratan por separado.", "despues_de": "Derechos subsidiarios: traducción, audio, adaptación"},
+  {"titulo": "Cumplimiento y gestión de riesgos legales en la editorial", "motivo": "Una editorial necesita procedimientos internos para revisar riesgos antes de publicar.", "despues_de": "Derecho a la información, difamación y privacidad"}
  ]
 }

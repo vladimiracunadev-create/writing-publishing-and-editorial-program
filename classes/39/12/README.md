@@ -1,364 +1,368 @@
 <div align="center">
 
-# 📗 Clase 39.12 — Precios fijos y políticas de descuento
+# 📗 Clase 39.12 — Gestión de riesgos editoriales y legales
 
-**Bloque 39 · Cadena de suministro, distribución y ventas · clase 12 de 16**
+**Bloque 39 · Dirección y gerencia editorial · clase 12 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 39.11](../../39/11/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.13 →](../../39/13/README.md)**
+**[← Clase 39.11](../../39/11/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.13 →](../../39/13/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
+**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
 
 ## Antes de empezar
 
-En Consignación, devolución y descuentos calculaste cómo el descuento que recibe cada eslabón reparte el precio. En Comercio electrónico y marketplace apareció la tentación de rebajar para competir. Falta la pregunta que está detrás de ambas: ¿quién decide el precio al que se vende un libro, y hasta dónde se puede rebajar?
+Traes varias piezas de clases anteriores. El mandato te dijo qué puedes decidir solo y qué debes escalar. El comité te dio una ficha donde cada propuesta declara sus riesgos. El calendario maestro te mostró que cada título ocupa horas y fechas que no se pueden estirar sin costo. En el bloque de la editorial como empresa estudiaste además el riesgo editorial y la reputación. Ahora vas a convertir esas piezas en un procedimiento: una revisión que ocurre antes de publicar, con responsables con nombre.
 
-La respuesta depende del país. Algunos tienen leyes de **precio fijo**, por las que el editor o el importador establece un precio de venta al público que los vendedores deben respetar dentro de ciertos márgenes. Otros dejan el precio libre. Esta clase explica la lógica de ambos, muestra un ejemplo de texto legal consultado y te enseña a escribir una política que no dependa de la improvisación.
+El caso sigue siendo Puerto Aldaba, editorial inventada de unos veinte títulos al año, nueve personas en plantilla y un directorio de dos socios, Ramiro y Celeste. Todos los datos, personas y libros de esta clase son ficticios. Inés Barahona, la gerente, tiene sobre la mesa un libro llamado *Los dueños del agua*, una crónica sobre la gestión del riego en un valle. El manuscrito nombra a autoridades locales, describe a una agricultora con detalles que permitirían identificarla, incluye tres fotografías tomadas por un vecino y reproduce fragmentos de una canción. La portada ya se anunció en el catálogo de temporada y hay reservas de dos librerías.
 
-El caso es ficticio: la editorial Faro Chico prepara *Huertos en poco espacio* a 15.000 u.m. y recibe tres propuestas de rebaja: una librería quiere hacer un 20 % en la primera semana, un marketplace sugiere bajar para ganar la opción principal y una biblioteca pide un descuento institucional. Vas a producir `politica-precios.md`: política de precios y descuentos de un título con límites y justificación.
+Todo lo que se dice aquí sobre difamación, derechos, privacidad o contratos depende de la ley aplicable y no es asesoría legal. Lo que vas a aprender es a organizar el trabajo para que las preguntas jurídicas lleguen a tiempo a quien sabe responderlas, con la información que esa persona necesita.
+
+Al terminar tendrás un archivo `revision-previa-publicacion.md` con el procedimiento, la lista de verificación y el responsable de cada control.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al finalizar podrás hacer lo siguiente, y podrás demostrarlo con tu documento.
 
-1. Explicar qué es el precio fijo, qué busca y qué críticas recibe.
-2. Distinguir precio de tapa, descuento al canal, rebaja al lector y promoción.
-3. Calcular el precio mínimo con el que un título no pierde dinero en cada canal.
-4. Leer una norma de precio y extraer reglas, excepciones y sujetos obligados.
-5. Diseñar una política de descuentos con límites, autorizaciones y fechas.
-6. Anticipar el efecto de una rebaja sobre las librerías, los lectores y el margen.
+1. Distinguir las familias de riesgo editorial y legal que aparecen en un manuscrito y señalar en qué páginas están.
+2. Valorar cada riesgo por probabilidad y gravedad, escribiendo el razonamiento y no solo una etiqueta.
+3. Diseñar una revisión previa con controles, responsables, plazos y criterio para detener la publicación.
+4. Decidir qué dudas resuelve la edición, cuáles la gerencia y cuáles requieren un profesional.
+5. Preparar una consulta jurídica útil, con preguntas concretas y material ordenado.
+6. Revisar las cláusulas contractuales que reparten responsabilidades y detectar sus huecos.
+7. Documentar cada decisión de modo que otra persona entienda por qué se publicó, se cambió o se retiró algo.
 
 ## Por qué importa
 
-Una librería de barrio compra *Huertos* con 40 % de descuento. Una semana después lo ve en una tienda en línea a un precio que ni siquiera cubre lo que ella pagó. La librera no discutirá el mercado en abstracto: retirará el libro de la mesa, y quizá no vuelva a pedir a esa editorial. Al revés, una editorial que no puede hacer ninguna oferta puede quedarse con la bodega llena.
+La dirección responde por lo que la editorial pone en circulación. No escribe cada página, pero decide que la página salga. Cuando un libro atribuye a una persona identificable un delito que no está probado, reproduce una foto sin permiso o revela un dato de salud, el daño no se queda en el autor. Alcanza a la editorial, a su distribuidora, a las librerías y a las personas afectadas.
 
-El precio comunica y reparte. Comunica valor y posición: un libro muy barato puede parecer menor, uno muy caro puede quedar fuera de alcance. Reparte el dinero de toda la cadena. Y en muchos países está regulado, de modo que equivocarse puede tener consecuencias legales.
+El problema auténtico no suele ser la mala intención. Es el calendario. La duda aparece tarde, cuando la portada ya se anunció, la imprenta tiene hueco reservado y alguien ha prometido fecha a una librería. En ese momento frenar cuesta dinero y orgullo, y la tentación de decir «seguramente no pasa nada» es enorme. La revisión previa existe para mover las preguntas difíciles al principio, cuando cambiar una frase cuesta una tarde y no una tirada.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Precio fijo | La ley impone un precio de referencia al vendedor final | Limita la competencia por precio |
-| Precio libre | Cada vendedor fija su precio | Permite ofertas y también guerras |
-| Descuento al canal | Margen para quien revende | Financia el servicio del punto de venta |
-| Rebaja al lector | Reducción del precio final | Puede mover ventas y erosionar margen |
-| Política | Reglas propias escritas | Evita decisiones contradictorias |
+| Difamación y honor | Afirmaciones sobre personas identificables que dañan su reputación | Puede generar demandas, retiradas y daño a terceros |
+| Derechos de terceros | Textos, imágenes, música o diseños ajenos sin permiso | La obra puede no poder venderse legalmente |
+| Privacidad | Datos o escenas que exponen la vida privada | Daña a personas que no eligieron estar en el libro |
+| Errores de hecho | Datos incorrectos que el lector toma por ciertos | Afecta la confianza y a veces la seguridad |
+| Incumplimientos | Plazos, pagos o límites pactados que no se respetan | Rompe relaciones y abre reclamaciones |
+| Contenido sensible | Temas que pueden causar daño o rechazo si se tratan sin cuidado | Exige decisiones de contexto y acompañamiento |
+
+La tabla no es un catálogo completo. Es un mapa para leer un manuscrito con preguntas distintas. Un mismo párrafo puede activar varias filas a la vez: la descripción de la agricultora de Puerto Aldaba toca privacidad, honor y, si la fotografía la muestra, derechos de imagen.
 
 ## La idea, paso a paso
 
-### Cuatro cosas que se llaman «precio»
+### Qué es un riesgo editorial y cuándo es legal
 
-Conviene no mezclarlas. El **precio de tapa** o precio de venta al público es la cifra con la que se ofrece el libro al lector, a veces impresa o publicada por la editorial. El **precio de cesión** o a librería es lo que paga quien lo revende, resultado de restar el descuento. El **precio efectivo** es lo que el lector paga realmente después de rebajas, cupones o envíos. Y el **ingreso neto** de la editorial es lo que le queda tras descuentos, comisiones y devoluciones.
+Un riesgo es la posibilidad de que ocurra algo que dañe un objetivo o a una persona. En una editorial los objetivos son publicar obras de calidad, cumplir los compromisos y sostener la confianza de lectores y autores. Un riesgo editorial afecta esa confianza aunque no exista ninguna norma que lo prohíba: un capítulo que presenta como seguro un dato dudoso, un título que promete lo que el libro no cumple, una traducción que distorsiona el sentido.
 
-Una frase como «vendemos a 15.000» puede referirse a cualquiera de las cuatro. En una conversación comercial, pregunta siempre cuál.
+Un riesgo legal es aquel en que una persona o una autoridad puede reclamar con apoyo en una norma o en un contrato. Las categorías se cruzan. Un error de hecho sobre una empresa puede ser solo un problema de calidad o puede convertirse en una reclamación, según quién sea la empresa, qué se diga y dónde se publique. La consecuencia práctica es esta: la dirección no clasifica para resolver el derecho, sino para saber a quién debe llegar cada duda.
 
-### Cómo se forma un precio de tapa
+Contraejemplo para entender el límite: un libro de poemas sin personas reales ni materiales ajenos puede tener un riesgo editorial importante (nadie lo compra) y casi ningún riesgo legal. No inventes controles jurídicos para lo que no los necesita. El exceso de revisión también tiene costo, porque enlentece y enseña al equipo a rellenar listas sin mirar.
 
-Antes de saber si se puede rebajar, hay que saber de dónde salió la cifra. Una editorial suele cruzar tres miradas. La primera es la de **costos**: cuánto hay que cobrar para recuperar edición, fabricación, regalías y un margen con los canales previstos. La segunda es la de **mercado**: qué cuestan libros comparables en tema, extensión, formato y público. La tercera es la de **valor percibido**: qué está dispuesto a pagar quien lo necesita, algo que se estima observando y preguntando con cuidado.
+### Los tres momentos en que se detecta
 
-Las tres rara vez coinciden. Si el costo pide 17.000 y los comparables rondan 13.000, no basta con poner 17.000 y esperar. Se puede revisar la extensión, el papel, el color, la tirada, el canal o el proyecto. A veces la respuesta honesta es que ese libro, así diseñado, no es viable al precio que el público pagará. La clase Precio, impresión y regalías desarrolla los componentes del costo.
+Los riesgos se pueden detectar al contratar, durante la edición y justo antes de imprimir o publicar. Cuanto más temprano, más opciones quedan.
 
-El precio también envía señales. Un número redondo se recuerda, una cifra muy baja puede leerse como liquidación y una muy alta exige que el objeto y la promesa la sostengan. No hay reglas universales sobre terminaciones ni «precios psicológicos», y conviene desconfiar de quien las presente como leyes.
+Al contratar puedes cambiar el enfoque, exigir documentación, ajustar garantías o no firmar. Durante la edición puedes pedir fuentes, reescribir pasajes, obtener permisos o anonimizar. Antes de imprimir casi solo puedes corregir detalles, aplazar o cancelar. Por eso la primera alerta vive en la ficha que se presenta al comité: una casilla que obligue a responder «¿aparecen personas reales identificables?», «¿hay imágenes o textos ajenos?», «¿se dan consejos de salud, dinero o seguridad?».
 
-### Qué es el precio fijo
+En Puerto Aldaba, la ficha de *Los dueños del agua* decía «crónica local, sin riesgos». Nadie mintió; simplemente nadie preguntó con suficiente detalle. Esa casilla vacía es la causa del apuro actual, y la corrección no es regañar a quien la llenó, sino cambiar las preguntas.
 
-En un sistema de **precio fijo** o único, la ley obliga a que un libro se venda al público a un precio determinado por el editor o el importador, con los descuentos que la propia ley permita. El objetivo declarado suele ser proteger la diversidad: que las librerías pequeñas no tengan que competir por precio con grandes superficies, que los libros de venta lenta sigan teniendo espacio y que el lector encuentre el mismo precio en distintos lugares.
+### Difamación y honor
 
-Sus críticas son igualmente serias: que encarece el libro para el consumidor, que dificulta ofertas, que protege ineficiencias o que no impide el peso de las grandes plataformas. La evaluación de sus efectos es materia de discusión y depende del país y del periodo. Aquí no se resuelve: se enseña a operar dentro del sistema que te toque y a no presentar como hecho lo que es debate.
+En términos generales, se habla de difamación cuando se atribuyen a una persona identificable hechos o conductas que dañan su reputación. Las definiciones, las defensas posibles (por ejemplo, la veracidad o el interés público), los plazos y las consecuencias cambian mucho de un país a otro. Aquí no vamos a resolverlas. Vamos a preparar el material para quien las resuelva.
 
-### Las preguntas para leer una norma de precio
+Tres preguntas ordenan la lectura. La primera es si la persona es identificable. No basta con quitar el nombre: un cargo único en un pueblo pequeño, una profesión con una dirección, o una combinación de edad, barrio y oficio pueden señalar a alguien. La segunda es si la frase afirma un hecho o expresa una opinión. «El alcalde desvió fondos» es una afirmación comprobable; «a mí me pareció una gestión lamentable» es un juicio. La frontera no siempre es limpia, porque una opinión puede esconder una acusación. La tercera es qué prueba hay: documento, testimonio, registro público, o solo lo que alguien contó.
 
-Cuando abras el texto legal de cualquier país, responde en orden. **¿Qué productos** alcanza: libros impresos, electrónicos, audiolibros, importados, usados? **¿Quién fija** el precio y dónde debe constar o registrarse? **¿Qué vendedores** quedan obligados, incluidas las tiendas en línea y las ventas desde el extranjero? **¿Qué margen** puede aplicar el vendedor? **¿Qué excepciones** hay y con qué condiciones: ferias, instituciones, saldos, clubes, ediciones especiales? **¿Cuánto dura** la obligación desde la publicación? **¿Qué sanciones** y quién fiscaliza? **¿Cuándo cambió** por última vez?
+Ejemplo de texto inventado y señalado como ficticio: «Todo el valle sabe que Aurelio Pinto compra las actas de reparto». La frase nombra, acusa de un acto concreto y se apoya en un rumor. Una reescritura que describe lo que sí se puede sostener sería: «Las actas de reparto de 2019 muestran que las parcelas de la familia Pinto recibieron turnos que otros regantes reclamaron; el afectado no respondió a nuestras preguntas». Incluso así, la versión nueva requiere que las actas existan, que se hayan leído bien, que se haya preguntado de verdad al afectado y que un profesional confirme que la redacción es adecuada en esa jurisdicción.
 
-Escribe cada respuesta con el número del artículo. Lo que no encuentres, anótalo como pendiente y no lo rellenes con lo que te contaron. Las normas reglamentarias y las resoluciones posteriores pueden detallar o modificar lo que dice la ley principal, así que busca también en la publicación oficial si hay versiones consolidadas.
+Error frecuente: creer que un «supuestamente» o un «según dicen» protege. Esas palabras no convierten un rumor en hecho y, según el lugar, pueden no cambiar nada. Lo que protege, cuando protege, es el trabajo de verificación, la proporcionalidad y la oportunidad de responder.
 
-### Un ejemplo leído: España
+### Derechos de terceros
 
-La Ley 10/2007, de la lectura, del libro y de las bibliotecas, consultada para esta clase en el Boletín Oficial del Estado, establece en su artículo 9 que quien edita, importa o reimporta libros está obligado a fijar un precio de venta al público, y que el precio de venta al consumidor puede oscilar entre el 95 % y el 100 % de ese precio. El artículo 10 excluye categorías, como libros de bibliófilo, antiguos, usados o descatalogados, ciertas ediciones institucionales o promocionales, los libros de texto de la enseñanza obligatoria, y libros editados o importados hace al menos dos años que se hayan ofrecido durante un mínimo de seis meses, bajo condiciones. El artículo 11 permite hasta un 10 % de descuento en el Día del Libro y en ferias o congresos del libro, y hasta un 15 % a bibliotecas, archivos, museos, centros escolares, universidades e instituciones científicas cuando son consumidores finales, además de prever acuerdos sectoriales.
+Un libro suele llevar cosas que no son del autor: citas largas, letras de canciones, poemas, fotografías, mapas, gráficos, ilustraciones, tipografías, diseños de portada. Cada una puede tener un titular distinto. El principio de trabajo es simple: lo que no es propio necesita una base para usarse, que puede ser un permiso escrito, una licencia, una excepción legal aplicable o el dominio público verificado. Ninguna de esas bases se presume.
 
-El ejemplo muestra la anatomía de una norma de precio: quién fija, qué margen hay para el vendedor, qué queda fuera y qué excepciones se permiten. No es una guía para otros países ni asesoría legal. Las normas se modifican: léela en su versión consolidada vigente.
+El Convenio de Berna fija principios y niveles mínimos de protección de las obras literarias y artísticas entre los Estados que forman parte de él, pero las excepciones, los plazos y los detalles se concretan en cada legislación nacional. Por eso «está en internet» no significa «es libre», y «pasaron muchos años» no basta sin saber qué país, qué autor y qué tipo de material.
 
-### Otros países
+Mecanismo práctico: crea un inventario de materiales ajenos con una fila por pieza. Columnas: qué es, página, autor o titular, origen, base de uso, alcance del permiso (idiomas, territorios, soportes, tirada, plazo), costo, estado y archivo donde está la prueba. Para las tres fotografías del vecino, Inés necesita saber quién las tomó, si autoriza su publicación en papel y digital, si las personas que aparecen consintieron, y si la autorización incluye usarlas en la promoción. El fragmento de canción es otra fila distinta: aunque sean pocos versos, muchas editoriales no los usan sin permiso porque la tolerancia varía. Si no se obtiene, la opción más barata es parafrasear con honestidad o quitarlo.
 
-Francia tiene precio único desde la ley de 1981 conocida como ley Lang; Alemania tiene su ley de precio fijo de los libros; en América Latina, Argentina cuenta con la Ley 25.542 de defensa de la actividad librera y México con la Ley de Fomento para la Lectura y el Libro, que incorpora el precio único. Los detalles, como la duración de la obligación, los descuentos permitidos o la inclusión del libro electrónico, difieren y han sido objeto de reformas y debates. Verifica en la fuente oficial antes de actuar. En muchos otros mercados, como el del Reino Unido, donde desapareció un antiguo acuerdo de precios en los años noventa, o el de Estados Unidos, el precio al lector es en general libre.
+Límite: un permiso mal redactado crea la ilusión de cubierto. Un correo que dice «sí, úsalas, suerte con el libro» no dice para qué soportes ni por cuánto tiempo. Pide un texto concreto y guárdalo junto al contrato.
 
-![Comparación entre un mercado con precio fijo por ley y un mercado de precio libre según quién decide y qué rebajas se permiten](../../../assets/diagramas/clases/39-12-1.svg)
+### Privacidad y datos personales
 
-La comparación resume la diferencia de quién decide. Sostiene que la política de precios de una editorial no puede ser la misma en todos los mercados. Es una simplificación: dentro de «precio fijo» hay grados y excepciones, y en «precio libre» existen otras normas, como las de competencia y publicidad.
+La privacidad protege aspectos de la vida de una persona que no tienen por qué hacerse públicos. Los marcos varían; en la Unión Europea el Reglamento General de Protección de Datos regula el tratamiento de datos personales y tiene reglas especiales para categorías como la salud, y en otros países las leyes son distintas. La dirección no memoriza la norma: detecta cuándo entra en juego.
 
-### Argumentos a favor y en contra, sin elegir por ti
+Señales de alarma: información de salud, orientación sexual, situación migratoria, antecedentes, menores de edad, direcciones, conversaciones privadas, fotos de personas en momentos de vulnerabilidad. En una memoria o una crónica, el autor puede tener derecho a contar su propia experiencia, pero esa experiencia incluye a otros que no eligieron aparecer.
 
-Quienes defienden el precio fijo sostienen que la competencia por precio favorece a quienes venden gran volumen, que así desaparecen librerías que ofrecen catálogo amplio y recomendación, y que los libros de poca venta pierden espacio. Añaden que el lector sale beneficiado a largo plazo por la diversidad. Quienes lo critican responden que impide que el consumidor pague menos, que no está probado que salve librerías frente a las grandes plataformas, que las ventas en línea y las importaciones abren huecos y que existen otras políticas de apoyo, como compras públicas o ayudas directas.
+La respuesta editorial tiene grados. Se puede pedir consentimiento informado, que explique qué se contará y dónde circulará. Se puede anonimizar, cambiando más que el nombre. Se puede fusionar personajes en narrativa, avisándolo al lector. Se puede quitar lo que no aporta a la historia. La pregunta útil no es «¿podemos?», sino «¿qué pierde el libro si esto no está y qué pierde la persona si está?».
 
-Para evaluar estas afirmaciones harían falta datos comparables antes y después, con control de otros factores como el ingreso, la digitalización o la pandemia. Cuando alguien te presente una cifra, pregunta quién la produjo, con qué método y qué periodo cubre. Un estudio que encuentra precios más altos en libros de precio fijo no demuestra por sí solo que la ley los causó ni mide la diversidad que se buscaba proteger.
+En la crónica de Puerto Aldaba, la agricultora aparece con la dirección de su finca y el diagnóstico de su marido. El diagnóstico no explica el conflicto por el agua. Se elimina. La finca se describe de manera general. Luego se le escribe para contarle qué se publicará. Ese último paso no siempre es obligatorio; suele ser una práctica respetuosa que además descubre errores.
 
-Para tu trabajo basta con esto: no digas «el precio fijo salva a las librerías» ni «el precio fijo arruina al lector» como si fueran hechos; di qué norma se aplica, qué permite y qué efecto observas en tu caso.
+### Errores de hecho y contenidos que pueden causar daño
 
-### El piso: cuánto puedes bajar
+No todo error produce una reclamación, pero algunos pueden dañar: una dosis mal escrita en un libro de salud, una instrucción eléctrica incorrecta, una planta comestible confundida con una tóxica. Aquí la gravedad manda sobre la probabilidad. La verificación debe ser proporcional: un libro práctico con instrucciones que afectan a la seguridad pide revisión de alguien competente en la materia, además de la corrección habitual.
 
-Antes de discutir descuentos, calcula tu **piso**: el precio por debajo del cual cada venta pierde dinero. Con *Huertos*, supón que impresión cuesta 3.000, regalía 10 % del precio y que por distribuidor la editorial recibe el 42 % del precio final, que corresponde a 40 % de librería y 18 % de distribución. El ingreso neto por ejemplar, después de regalía, es 0,42 veces el precio menos 0,10 veces el precio: 0,32. Para cubrir 3.000 de impresión hace falta un precio de 9.375.
+La clave está en definir qué es una afirmación sensible y exigir para ella una fuente. No hace falta verificar cada adjetivo de una novela. Sí hace falta comprobar cifras, fechas, nombres, cargos, citas atribuidas y causalidades en un libro que se presenta como información. Conviene pedir al autor, desde el contrato, una carpeta de respaldo. Esa carpeta ahorra semanas.
 
-Ese piso no incluye edición ni estructura. Si quieres recuperar 1.500.000 de edición con 800 vendidos, hay 1.875 más por ejemplar, que requieren 5.860 adicionales de precio con el mismo 0,32. El precio con el que no pierdes queda cerca de 15.235. El dato dice que el precio de 15.000 ya es ajustado y que una rebaja del 20 % no puede salir del bolsillo de la editorial sin pérdida.
+El contenido sensible es otra cosa: violencia, abuso, suicidio, discriminación. Publicarlo puede ser necesario y valioso. La dirección no censura por prudencia; decide con qué contexto, advertencias, lectores de sensibilidad si aportan y apoyo editorial. Un lector de sensibilidad es una persona que revisa un texto desde una experiencia concreta para señalar problemas. Su informe es un insumo, no un veto automático.
 
-Calcula el piso por canal. En venta directa, el margen es mucho mayor, y el piso, más bajo.
+### El contrato como mapa de responsabilidades
 
-### El piso no es el precio
+El contrato de edición reparte tareas y riesgos entre autor y editorial. Conviene mirar, con quien asesore, al menos estos puntos: la garantía de que la obra es original y no vulnera derechos; la obligación de obtener permisos y quién los paga; el deber de colaborar en la verificación; la facultad de pedir cambios por razones legales; qué pasa si la editorial decide no publicar; quién responde si hay una reclamación; qué datos personales se tratan y cómo.
 
-Que un libro no pierda dinero a partir de cierta cifra no significa que esa cifra sea la correcta. El piso es una frontera: por debajo, cada venta empeora las cosas; por encima, hay un rango en el que decides según el mercado, el público y tu estrategia. Confundir ambas cosas lleva a poner precios mínimos «para vender más», sin margen para devoluciones, envíos más caros o una subida del papel.
+Una cláusula de garantía no es un escudo mágico. El afectado puede dirigirse igual contra la editorial, y el autor quizá no tenga medios para compensar. La garantía reparte entre las partes firmantes; no hace desaparecer el daño ante terceros. Por eso la revisión previa no se sustituye por una firma.
 
-Añade al piso un **colchón** declarado. Si el piso calculado es 9.375 sin edición, y esperas devoluciones, incidencias y alguna promoción, un precio muy cercano a él deja sin defensa al título. El colchón no es codicia: es lo que permite que un error no convierta el libro en pérdida. Revisa además el piso cuando cambien costos, porque una reimpresión más corta suele costar más por ejemplar que la primera tirada.
+Revisa también los compromisos que la editorial asumió. Un plazo de publicación pactado, una tirada mínima o una aprobación de portada por el autor pueden volverse incumplimientos si se aplaza el libro por motivos de revisión. Antes de anunciar el cambio, lee el contrato: a veces prevé el aplazamiento por causas justificadas y a veces no, y la conversación cambia.
 
-### Elasticidad sin ilusiones
+### Valorar probabilidad y gravedad
 
-La **elasticidad** es cuánto cambia la cantidad vendida cuando cambia el precio. Con pocos datos, no sabrás la tuya. Se puede observar lo que ocurre en una promoción, sabiendo que hay otras causas: temporada, mención en medios, stock. Una regla útil es preguntar cuánto tendrían que subir las ventas para compensar la rebaja. Si el margen por ejemplar baja de 4.800 a 1.800, hay que vender 2,7 veces más para ganar lo mismo. Si no esperas eso, la rebaja cuesta dinero.
+Para priorizar se cruzan dos preguntas: qué tan probable es que ocurra y qué tan grave sería. No hacen falta decimales. Con cuatro cuadrantes basta.
 
-### Descuento, canal y conflicto
+![Matriz de cuatro cuadrantes que cruza probabilidad y gravedad de un riesgo para decidir qué respuesta recibe](../../../assets/diagramas/clases/39-12-2.svg)
 
-Cuando distintos canales pagan precios distintos, todos preguntarán por qué. Una respuesta sólida apoya cada diferencia en un servicio o en un riesgo: la librería que compra en firme recibe más porque asume más; el distribuidor, porque almacena y cobra; la institución, porque compra volumen y la ley lo prevé. Lo que no se puede explicar, tarde o temprano se vuelve un reclamo.
+La matriz muestra que la respuesta cambia según el cruce: lo probable y grave detiene el proceso, mientras que lo poco probable pero grave pide experto y plan de respuesta. La conclusión que sostiene es que la gravedad no se puede compensar con optimismo. Deja de valer cuando no conoces la probabilidad en absoluto: en ese caso trata la duda como seria hasta aclararla, porque la casilla «poco probable» no es un lugar para esconder ignorancia.
 
-Registra cada excepción con fecha, motivo y quién la autorizó. Si la concedes una vez «porque sí», dejará de ser excepción. Y revisa que la suma de concesiones no rompa el piso: un 40 % estándar, más 5 % por volumen, más un ejemplar de regalo, más envío incluido, puede producir un descuento real muy superior al que nadie aprobó como total.
+Escribe siempre el porqué. «Probabilidad alta: la frase nombra a una persona y no tenemos documento; gravedad alta: acusa de un delito y es vecino de la zona donde se venderá el libro». Esa frase se puede discutir y corregir. «Riesgo medio» no dice nada.
 
-### Los tipos de rebaja
+Además, considera tres agravantes: el daño a una persona en situación vulnerable, la irreversibilidad (una tirada distribuida no vuelve del todo) y la visibilidad (un tema que la prensa ya sigue). Ninguno es una fórmula; son razones para subir el nivel.
 
-El **descuento de lanzamiento** busca ventas rápidas al inicio. La **promoción temporal** responde a una fecha o campaña. El **paquete** vende varios libros juntos con un precio conjunto. El **cupón** aplica a un grupo. La **liquidación** saca stock antiguo. El **descuento institucional** responde a compras de organismos. Cada una tiene efectos y límites legales distintos, y en algunos países el paquete o el regalo pueden considerarse rebaja encubierta.
+### Las respuestas posibles
 
-Para cada rebaja, define cinco cosas: quién puede autorizarla, a quién alcanza, en qué fechas, con qué piso y cómo se medirá.
+Ante un riesgo caben cinco salidas. **Evitar**: no incluir ese contenido o no publicar. **Reducir**: verificar, reescribir, anonimizar, obtener permiso. **Transferir o compartir**: garantías, seguro de responsabilidad si existe y cubre el caso, reparto contractual. **Aceptar**: publicar sabiendo el riesgo, con decisión registrada. **Aplazar**: dar tiempo a verificar, con fecha nueva y comunicada.
 
-![Secuencia de cinco pasos para fijar una política de precios: costos, referencias, ley aplicable, límites de descuento y revisión](../../../assets/diagramas/clases/39-12-2.svg)
+Aceptar es legítimo. Un libro de investigación valioso puede tener riesgo real y la editorial decidir publicarlo por razones de interés público. Lo que no es legítimo es aceptar sin saberlo. La aceptación se escribe: qué riesgo, por qué se asume, quién lo autoriza, qué se hará si se materializa.
 
-La secuencia muestra que la ley se revisa antes de escribir la política, no después de anunciar la oferta. Cada paso puede obligar a volver atrás. No sustituye una revisión jurídica cuando el riesgo es alto.
+Sobre los seguros: algunas editoriales contratan pólizas de responsabilidad relacionadas con contenidos. Qué cubren, con qué exclusiones y con qué obligaciones de aviso depende de cada póliza y país. No asumas cobertura; léela con quien sepa antes de publicar.
 
-### El descuento al canal
+### Quién decide cuando hay duda
 
-El descuento que das a la librería o al distribuidor no es lo mismo que la rebaja al lector. Es el margen con el que ellos operan. Puede variar por volumen, por modalidad, por plazo de pago y por servicios. Aplícalo con criterios escritos y aplica criterios iguales a situaciones iguales: diferencias arbitrarias generan conflictos y, según la ley de competencia aplicable, riesgos.
+Sin un responsable, la duda flota. Cada persona cree que otra la vio. Por eso el procedimiento asigna niveles.
 
-No impongas precios finales a tus clientes en mercados donde eso está prohibido. En muchos países, fuera del régimen legal de precio fijo, acordar el precio de reventa puede infringir las normas de competencia. El mismo acto puede ser obligatorio en un país y prohibido en otro. Consulta.
+![Niveles anidados de decisión: el editor resuelve dudas menores, la gerencia las relevantes y el directorio las que comprometen a la casa](../../../assets/diagramas/clases/39-12-3.svg)
 
-### Medir una promoción
+Las capas indican que las dudas suben según su alcance y no según quién tenga más miedo. La conclusión es que la edición no debe cargar sola con decisiones que comprometen a toda la casa. El esquema deja de valer en editoriales diminutas, donde la misma persona ocupa tres niveles; allí conviene al menos una segunda mirada externa en los casos graves, para no decidir sobre el propio trabajo.
 
-Antes de lanzar una promoción, anota cuántos ejemplares vendías en un periodo comparable y qué esperas vender durante ella. Después compara unidades, margen total y, si puedes, ventas de las semanas siguientes, porque una rebaja puede adelantar compras que igual habrían ocurrido. Si en la promoción vendes 60 con margen de 1.800 en lugar de 20 con margen de 4.800, obtienes 108.000 frente a 96.000. Parece bueno. Si en las dos semanas posteriores vendes 8 en lugar de 20, perdiste 57.600 y el balance es negativo en 45.600 respecto de no haber hecho nada.
+Define también la regla de desempate y la de urgencia. Si el autor no está de acuerdo con un cambio por razones de riesgo, ¿quién tiene la última palabra según el contrato? Si la duda aparece a las pocas horas de imprimir, ¿quién puede detener la máquina? Esta facultad de detener debe estar escrita, porque en el momento nadie quiere ser quien diga que no.
 
-Estos cálculos son aproximados, porque no sabrás qué habría pasado sin la rebaja. Dilo al informar. Lo que sí se puede hacer es evitar celebrar solo las unidades, mirar el margen total y repetir la observación en más de una promoción antes de generalizar.
+### El procedimiento completo
 
-### Precio en preventa y en lanzamiento
+![Secuencia de seis controles desde la alerta temprana al contratar hasta la autorización final registrada antes de imprimir](../../../assets/diagramas/clases/39-12-1.svg)
 
-Una preventa con beneficio para quien compra antes puede servir para financiar y medir, pero en mercados de precio fijo la rebaja sobre el precio puede no estar permitida, o solo dentro del margen legal o de excepciones expresas como la suscripción previa a la publicación que la norma española menciona entre sus exclusiones. Lee la condición completa antes de anunciarla. En cualquier mercado, anuncia cuándo termina el beneficio y cuál será el precio después, y cumple lo anunciado.
+La secuencia muestra que la autorización final es el último eslabón de un trabajo que empezó al contratar. Si saltas los primeros, el paso final solo puede mirar lo que le llega a tiempo. La figura no representa plazos ni bucles: en la práctica el dictamen puede obligar a volver a la verificación o a la redacción.
 
-### La relación con las librerías
+Cada control tiene cuatro datos: qué se revisa, quién lo hace, cuándo en el calendario y qué prueba queda. Una casilla marcada sin prueba vale poco. «Permisos: sí» no sirve; «Permisos: tres fotografías, autorización firmada del 4 de marzo, archivo en la carpeta del título» sí.
 
-Aun donde la rebaja es legal, avisa. Planifica las promociones con las tiendas, permíteles participar en las mismas condiciones y evita que tu web compita agresivamente con ellas. Una librería que conoce la campaña puede prepararse y sumarse.
+La lista se adapta al tipo de obra. Para una crónica: personas reales, documentos, imágenes, entrevistas, respuesta de los afectados. Para un libro de cocina: recetas, fotografías, alergias y afirmaciones sobre salud. Para narrativa con hechos reales: identificabilidad. Una sola lista genérica para todo acaba llena de «no aplica» y enseña a no leer.
 
-![Cuatro cuadrantes que cruzan si la ley permite la rebaja con si la rebaja mejora el resultado esperado del título](../../../assets/diagramas/clases/39-12-3.svg)
+### Preparar la consulta profesional
 
-El cuadro cruza dos preguntas que suelen responderse en el orden equivocado. La conclusión es que la conveniencia no habilita lo prohibido, y que lo permitido no siempre conviene. No reemplaza el análisis de margen ni el juicio sobre la relación con los canales.
+Un abogado no puede ayudar con «mira el libro». Ordena la consulta. Incluye una descripción del libro y su público; dónde y en qué soportes circulará; la lista de pasajes marcados con página; para cada uno, qué prueba existe y quién la aportó; las preguntas concretas; el calendario y qué decisiones dependen de la respuesta; el contrato. Pide que la respuesta distinga qué es obligatorio, qué es recomendable y qué es opinión sobre riesgo.
 
-### Ediciones distintas, precios distintos
+Guarda el dictamen y la decisión por separado. El abogado aconseja; la dirección decide. Si decides no seguir un consejo, escribe la razón. Si el dictamen cambia tras nuevas pruebas, registra la versión.
 
-Una forma legítima de ofrecer un precio menor es crear un producto distinto: una edición de bolsillo, una edición en rústica sencilla después de una de tapa dura, una edición institucional con condiciones propias o una edición digital. Cada una necesita su identificador, su ficha y, si la ley de precio lo exige, su propio precio fijado. La diferencia debe ser real; cambiar un detalle mínimo para esquivar una norma puede ser una maniobra ilícita.
+Cuida la confidencialidad. No pegues el manuscrito ni los datos de terceros en herramientas de IA sin saber dónde se almacenan y sin autorización; una revisión automática no es dictamen y puede inventar normas o fallar en lo más delicado.
 
-Estas decisiones también tienen calendario. Publicar la edición económica demasiado pronto puede quitar ventas a la anterior y molestar a quien la compró; hacerlo demasiado tarde puede perder el interés. Pregunta a tus canales, mira libros parecidos y revisa lo que dicen los contratos, porque la autora puede tener derecho a opinar o a recibir una regalía distinta por cada edición.
+### Registro y memoria
 
-### Alternativas a rebajar
+El registro de riesgos es una tabla viva: título, riesgo, página, valoración, respuesta, responsable, fecha, estado y enlace a la prueba. Se revisa en la reunión de seguimiento. Tiene dos usos. En el presente evita que se olvide un permiso pendiente. En el futuro muestra qué riesgos se repiten y dónde conviene mejorar la ficha, el contrato o la formación del equipo.
 
-Si la rebaja no conviene o no se puede, hay otros incentivos: envío incluido a partir de cierta cantidad, material complementario, dedicatoria, actividad asociada, ediciones especiales con identificador y precio propios, contenido adicional. Verifica que no sean descuentos encubiertos según tu ley.
+No borres lo resuelto. Cierra con la forma de resolución. Cuando dos años después alguien pregunte por qué se omitió un nombre, la respuesta estará escrita.
 
-### Publicidad de precios y ofertas
+### Frenar lo que ya se anunció
 
-Anunciar una oferta también está regulado en muchos lugares. Las normas de consumo suelen exigir que la rebaja sea real, que el precio anterior que se tacha se haya cobrado efectivamente, que las condiciones y el plazo se informen y que el anuncio no confunda. Un «antes 20.000, ahora 15.000» cuando el libro nunca se vendió a 20.000 es engaño, además de un posible incumplimiento.
+Cuesta frenar un título anunciado. Hay dinero gastado, reservas, un autor ilusionado y la sensación de que aplazar es fracasar. Para decidir bien, separa lo que ya se gastó (no vuelve, se publique o no) de lo que todavía se puede perder. Compara el costo del aplazamiento con el costo de publicar y tener que retirar, que suele incluir recoger ejemplares, reimprimir, gestionar la reclamación y explicar el problema.
 
-Escribe las condiciones donde se vean: fechas, stock si es limitado, canales que participan y exclusiones. Guarda la evidencia del precio anterior y de la fecha de la oferta. Si dos canales anuncian ofertas distintas, coordina para que el comprador no sienta que fue engañado al descubrir la otra.
+Luego comunica con sencillez. A las librerías y distribuidora: nueva fecha, sin especular. Al autor: qué se está revisando y qué se necesita de él. Al equipo: qué se detiene y qué sigue. Evita acusar a nadie en público, porque la revisión no prejuzga.
 
-### Impuestos y moneda
+Contraejemplo: aplazar todo libro con cualquier duda también daña. El procedimiento sirve para discriminar. Si una duda se resuelve con un cambio de redacción en una tarde, se resuelve y se sigue.
 
-El precio al público suele incluir impuestos en muchos países; en otros se suman al pagar. Un libro puede tener tasa reducida, general o exenta según la jurisdicción. Calcula siempre sobre el ingreso sin impuesto. Si vendes en varias monedas, revisa los precios cuando el cambio se mueva, respetando las leyes de cada destino.
+### El riesgo que no está en el manuscrito
 
-### Vender a otros países
+La revisión se concentra en el texto, pero muchos problemas aparecen alrededor. La cubierta puede usar una imagen con una licencia que no cubre portadas. El texto de contracubierta puede atribuir al autor un título o un logro que no tiene. La nota de prensa puede exagerar lo que el libro demuestra y convertir una hipótesis en denuncia. La publicidad en redes puede citar una frase fuera de contexto. Todos esos materiales son de la editorial, a menudo escritos deprisa y sin la revisión que recibió el interior.
 
-Una misma editorial puede vender en mercados con reglas opuestas. Para cada destino anota si hay precio fijo, quién debe fijarlo cuando el libro se importa, qué impuesto se aplica y cómo se anuncian las ofertas. En el texto español consultado, por ejemplo, la obligación de fijar precio alcanza también a quien importa o reimporta. Si exportas a un distribuidor, probablemente sea él quien cumpla esas obligaciones en su país, pero conviene que el contrato lo diga.
+Por eso el procedimiento incluye un control específico de los textos y materiales de promoción. Quien escribe la campaña no suele haber leído el dictamen; basta con que reciba una lista breve de lo que no puede afirmarse y de los nombres que no deben usarse. En Puerto Aldaba, la nota de prensa de la crónica decía «la red que roba el agua». El libro, tras la revisión, hablaba de turnos discutidos y registros incompletos. La frase de prensa habría deshecho todo el trabajo anterior. Se reescribió como «quién decide el agua de un valle».
 
-En las tiendas en línea que venden a varios países, revisa qué precio muestra cada una según el lugar del comprador. La conversión automática puede situar tu libro por debajo de un mínimo legal o por encima de cualquier comparable. Fija precios por mercado cuando la plataforma lo permita y revisa los resultados en lugar de suponer que la herramienta conoce la ley. La clase Ebooks y distribución digital trata ese punto para archivos.
+El mismo criterio vale para eventos. En una presentación, el autor puede decir de viva voz lo que se quitó del texto. No puedes controlarlo todo, pero sí conversar antes: qué está probado, qué es opinión suya y qué preguntas conviene no responder con acusaciones.
 
-### Un ejemplo de compensación por volumen
+### Reclamaciones después de publicar
 
-Una librería pide subir su descuento de 40 a 45 % si compra 30 ejemplares en firme en lugar de 10 en consignación. Con el precio de 15.000, el ingreso de Faro Chico por ejemplar en venta directa a la tienda baja de 9.000 a 8.250, pero cobra 30 seguros: 247.500, frente a un máximo de 90.000 si los diez de la consignación se vendieran todos. A cambio de 750 u.m. menos por unidad, desaparece el riesgo de retorno y se adelanta el cobro. La oferta puede convenir, siempre que la tienda sea capaz de venderlos y no termine rebajándolos o dejando de pedir, y que un descuento igual se ofrezca a quien compre en las mismas condiciones.
+Ninguna revisión elimina la posibilidad de que alguien reclame. El procedimiento termina prediciendo qué se hará cuando llegue. Define quién recibe el mensaje y lo registra con fecha, quién avisa a la gerencia, cuándo se llama al asesor, qué no debe responder nadie por su cuenta y cómo se conserva el material. Contestar de inmediato con una disculpa amplia o con un desmentido airado son dos formas de empeorar las cosas.
 
-### Cambiar el precio
-
-Subir o bajar el precio de tapa exige avisar a distribuidor y tiendas, actualizar metadatos, etiquetas y, en mercados de precio fijo, cumplir los procedimientos. Los ejemplares ya en tiendas pueden tener el precio anterior. Fija una fecha y comunica por adelantado. Cambios frecuentes desgastan la confianza.
-
-### Quién autoriza y cómo se registra
-
-En una editorial de tres personas todo parece decidirse conversando, y por eso las excepciones se multiplican. Nombra a una sola persona que autoriza descuentos fuera de la política y a una suplente. Cada autorización se anota en una línea: fecha, cliente o canal, condición concedida, razón, vencimiento. Quien atiende un pedido consulta la política y, si no está prevista, pregunta antes de prometer.
-
-Ese registro ayuda en dos momentos. Cuando un cliente pide «lo mismo que el año pasado», se sabe qué se le dio y por qué. Y al revisar la política, muestra qué excepciones se repiten: si la mitad de los pedidos piden 45 %, quizá la condición estándar no refleja cómo se vende, o quizá alguien está concediendo demasiado.
+También decide de antemano qué remedios existen: corrección en la siguiente impresión, nota en la versión digital, fe de erratas, suspensión de la venta mientras se revisa o retirada. Cada uno tiene costo y alcance distinto, y en ventas digitales la actualización llega o no llega a quien ya compró según la plataforma, algo que conviene verificar antes de prometerlo. La gestión de una crisis mayor se estudia en otra clase; aquí basta con que ninguna reclamación se quede sin dueño.
 
 ## Ejemplo guiado
 
-### Caso 1: tres peticiones
+### Caso 1: la crónica del agua, paso a paso
 
-Todo ficticio. La editorial opera en un país inventado, Valle Claro, donde no hay precio fijo.
+Todo es ficticio. Inés recibe el manuscrito corregido de *Los dueños del agua* tres semanas antes de imprenta. Recorre el procedimiento.
 
-**Petición de la librería: 20 % al lector la primera semana.** La librería absorbe la rebaja de su propio margen. Faro Chico no impone el precio, pero conversa sobre la fecha. Pide que se anuncie como promoción temporal.
+Primero, la alerta. Con la editora, marca cuarenta y una menciones de personas reales y las reduce a las que atribuyen conductas: nueve. Segundo, el contrato. Tiene garantía de originalidad y obligación de obtener permisos, pero no dice quién paga permisos de imágenes ni qué pasa si la editorial pide cambios por razones legales. Se anota como hueco a resolver por escrito, con acuerdo del autor.
 
-**Petición del marketplace: bajar precio.** La editorial calcula el piso en ese canal. Con envío y comisiones, el margen desaparece bajo 12.500. Decide no bajar de 14.000 y revisar la ficha en lugar de competir por precio.
+Tercero, verificación. De las nueve afirmaciones, seis tienen actas o resoluciones; dos descansan en un solo testimonio; una es rumor. El rumor se elimina. Las dos de un testimonio se reescriben como relato atribuido, y se busca una segunda fuente para una de ellas.
 
-**Petición de la biblioteca: descuento.** Ofrece 10 % por pedidos de 20 o más, con entrega única. El margen se mantiene positivo porque no hay costo de librería.
+Cuarto, derechos y privacidad. El vecino firma autorización para las tres fotos; en una aparecen dos personas, y una no consiente: la foto se sustituye. El diagnóstico del marido de la agricultora se quita. El fragmento de canción se reemplaza por una descripción.
 
-**Justificación escrita.** Cada respuesta tiene su razón de margen y de relación, y su fecha de revisión.
+Quinto, dictamen. Inés envía al asesor un cuadro con las ocho afirmaciones restantes, las pruebas y tres preguntas concretas. El asesor propone dos cambios de redacción y pide que se envíe a los mencionados un cuestionario con plazo razonable. Se hace.
 
-### Caso 2: la misma petición en un país con precio fijo
+Sexto, autorización. Como el asunto toca a un funcionario local y el libro circulará en el valle, Inés lo lleva al directorio. La fecha se mueve cuatro semanas. El acta registra: cambios realizados, pruebas archivadas, respuestas recibidas o no recibidas, y quién puede detener la impresión si llega una respuesta nueva antes del cierre.
 
-Si Faro Chico vendiera en España, la librería no podría aplicar un 20 %: el artículo 9 limita el margen al 95 % del precio fijado, salvo excepciones previstas. El marketplace tampoco podría rebajar más. La biblioteca, en cambio, puede recibir hasta un 15 % según el artículo 11. La misma empresa necesita tres respuestas distintas en dos países.
+El costo del aplazamiento, con cifras inventadas: se pierde el hueco en imprenta (recargo de 450), se reprograma la presentación y una librería reduce la reserva de 60 a 45 ejemplares. Es un costo visible. Frente a él, una retirada después de distribuir habría sido mayor y menos controlable.
 
-### Caso 3: la política escrita
+### Caso 2: un antes y después de la ficha de riesgo
 
-Muestra ficticia de `politica-precios.md`:
+Antes (texto inventado): «Riesgos: ninguno relevante. El autor conoce bien el tema».
 
-> «Precio de tapa: 15.000. Rebajas al lector en tienda propia: solo en fechas anunciadas, máximo 10 %, con aviso previo a las librerías. Descuento a librerías: 40 % estándar; 45 % desde 30 ejemplares en firme. Instituciones: hasta 10 % desde 20 ejemplares. Liquidación: a partir de 24 meses y con aprobación de la dirección. Autoriza: la editora. Revisión: cada seis meses. Antes de vender fuera del país se verifica la norma local».
+Después: «Personas identificables: sí, nueve con conductas atribuidas. Materiales ajenos: tres fotografías, un fragmento de canción. Datos sensibles: salud de un familiar de una entrevistada. Calendario: portada anunciada, imprenta reservada. Controles necesarios: verificación documental, permisos, consulta legal, respuesta de los afectados. Responsable: editora del título; decide gerencia; informa a directorio si queda alguna acusación sin prueba documental».
 
-### Caso 4: liquidar sobrantes sin romper nada
-
-Ficticio. Dos años después, Faro Chico tiene 300 ejemplares de *Huertos* sin rotar y va a publicar una edición revisada.
-
-**Paso 1, costo hundido.** La impresión ya está pagada. Cada ejemplar vendido aporta lo que entre, menos regalía, envío y comisión. Eso no significa que cualquier precio sirva: hay que respetar la ley y la relación con quienes venden el libro.
-
-**Paso 2, ley.** En un país con precio fijo, se comprueban las condiciones de exclusión para saldos, como antigüedad y tiempo de oferta, y el modo de anunciarlos. En Valle Claro no hay restricción legal, pero sí contratos.
-
-**Paso 3, contratos.** El de Elisa puede exigir avisarle antes de saldar, ofrecerle ejemplares a un precio especial y pagar una regalía distinta. Se lee antes de decidir.
-
-**Paso 4, canales.** Se avisa a las librerías, que pueden devolver o sumarse. Se evita que la liquidación de la edición vieja se confunda con la nueva.
-
-**Paso 5, alternativas.** Donar a bibliotecas o programas que los quieran, usar en talleres o reciclar. Cada opción tiene costo de traslado y gestión, que se calcula.
-
-**Decisión.** Ofrecer 200 en una venta anunciada como edición anterior, reservar 50 para talleres y donar 50 con un convenio. Se revisa a los tres meses lo que no se movió.
-
-La política, por lo demás, no debe leerse como promesa eterna. Sirve para el periodo que declara y se revisa con las ventas, los costos y la norma en la mano. Cuando cambie, se comunica a quienes la conocían, con la fecha desde la que rige, para que nadie descubra la nueva condición en una factura.
+La segunda no resuelve ningún riesgo. Hace que todos sean visibles, asignables y fechables. Esa es su función.
 
 ## Práctica
 
-### Taller: política de precios
+### Taller: tu revisión previa
 
-**Materiales.** Datos de costo del título, `margenes.csv`, texto de la norma vigente de tu país o la constancia de que no hay precio fijo.
+**Materiales:** un manuscrito propio, inventado o de dominio público (unas veinte páginas con personas, imágenes o datos), tu mandato, tu calendario maestro y la plantilla de tabla de riesgos.
 
-**Tiempo.** Unos 120 minutos.
+**Paso 1 (30 minutos).** Lee el texto marcando cada persona identificable, material ajeno, dato sensible y afirmación que se pueda comprobar. Usa un color por familia. Entregable: `marcas.md`.
 
-1. **Norma (30 min).** Busca si hay precio fijo; anota sujetos, márgenes, excepciones y fecha de consulta.
-2. **Piso (20 min).** Calcula por canal.
-3. **Comparables (20 min).** Cinco libros parecidos y sus precios.
-4. **Reglas (30 min).** Precio, descuentos, promociones, autorizaciones.
-5. **Escenarios (20 min).** Tres peticiones posibles y tu respuesta.
+**Paso 2 (30 minutos).** Construye la tabla: riesgo, página, probabilidad, gravedad, razón y respuesta propuesta. Máximo doce filas; si hay más, agrupa. Entregable: `registro-riesgos.md`.
 
-**Entregables.** `politica-precios.md` y `pisos.csv`.
+**Paso 3 (40 minutos).** Redacta el procedimiento en seis controles, cada uno con responsable, momento en el calendario y prueba que queda. Entregable: parte principal de `revision-previa-publicacion.md`.
 
-### Revisión cruzada
+**Paso 4 (30 minutos).** Escribe las reglas de decisión: qué decide edición, qué gerencia y qué directorio, quién puede detener la impresión y con qué aviso.
 
-Pide a otra persona que te haga una petición difícil y responde solo con lo escrito. Si tienes que inventar la regla, falta en la política.
+**Paso 5 (20 minutos).** Redacta una consulta jurídica de una página con las preguntas concretas sobre los dos riesgos más serios. No la envíes a nadie; es para practicar.
+
+**Paso 6 (15 minutos).** Pide a otra persona que haga de afectada o de autor que se opone a los cambios. Anota sus objeciones y responde una por una.
+
+Verifica que cada fila del registro tenga responsable y fecha, que ningún riesgo grave quede sin una respuesta y que la lista no tenga más de dos controles que no sepas describir con su prueba.
 
 ## Ejercicios
 
-### 1. Piso por canal
+### 1. Clasifica las señales
 
-Impresión 3.000, regalía 10 %, canal directo con 3 % de comisión y 1.000 de preparación. ¿Precio mínimo sin contar edición?
+Toma estas frases inventadas: «El doctor Lima receta sin ver al paciente», «La receta lleva nueces», «La foto es de un blog», «Mi vecina estuvo internada». Indica la familia de riesgo de cada una y la primera pregunta.
 
-**Criterio de aceptación:** ecuación. **Solución:** 0,87 del precio debe cubrir 4.000; unos 4.598.
+**Criterio de aceptación:** cada frase tiene familia y una pregunta verificable.
 
-### 2. Compensación
+**Solución comentada:** la primera toca honor (¿qué prueba hay?, ¿es identificable?); la segunda, seguridad y alergias (¿está advertido y revisado?); la tercera, derechos (¿quién es el titular y qué permiso hay?); la cuarta, privacidad y salud (¿consintió?, ¿aporta?).
 
-El margen baja de 6.000 a 4.000. ¿Cuánto deben crecer las ventas?
+### 2. Reescribe sin encubrir
 
-**Criterio:** cálculo. **Solución:** hay que vender 1,5 veces lo anterior, 50 % más.
+Reescribe «Todos saben que la constructora soborna al concejo» de modo que solo afirme lo que un documento inventado permite.
 
-### 3. Leer una norma
+**Criterio de aceptación:** no acusa de un delito sin prueba y dice de dónde sale cada dato.
 
-Con el ejemplo de España, di si un libro editado hace tres años y ofrecido durante un año puede venderse bajo el precio fijo.
+**Pista:** describe los hechos registrados (fechas, votos, contratos) y la respuesta o silencio del mencionado.
 
-**Criterio:** condición completa. **Solución comentada:** el artículo 10 prevé la exclusión para libros de al menos dos años ofrecidos al menos seis meses, con condiciones como exhibirlos aparte; hay que leer el texto vigente.
+### 3. Ubica en la matriz
 
-### 4. Promoción
+Sitúa en los cuadrantes: una errata en un apellido, una dosis equivocada, una cita larga sin permiso en un libro de tirada mínima y una foto de un menor sin consentimiento.
 
-Diseña una promoción lícita para tu país o para Valle Claro.
+**Criterio de aceptación:** cada ubicación tiene razón escrita.
 
-**Criterio:** fecha, alcance, piso y medición. **Pista:** define cómo termina.
+**Pista:** la gravedad no depende del tamaño de la tirada cuando hay una persona vulnerable.
 
-### 5. Carta a una librería
+### 4. Contrato con huecos
 
-Explica por qué habrá una promoción en tu web.
+Lee una cláusula inventada: «El autor garantiza que la obra no infringe derechos». Enumera tres preguntas que no responde.
 
-**Criterio:** honestidad y propuesta para la librería. **Pista:** ofrece que participe.
+**Criterio de aceptación:** las preguntas se refieren a permisos, costos, cambios o reclamaciones.
+
+**Solución comentada:** ¿quién obtiene y paga permisos?, ¿puede la editorial exigir cambios?, ¿cómo se avisa y defiende una reclamación? Un profesional debe redactar la cláusula.
+
+### 5. Decide el nivel
+
+Asigna a edición, gerencia o directorio: actualizar una fecha errónea, incluir un testimonio anónimo sobre un abuso, publicar un libro sobre un juicio en curso.
+
+**Criterio de aceptación:** cada caso tiene nivel y motivo; ninguno de los dos últimos queda solo en edición.
+
+### 6. El título anunciado
+
+Faltan diez días para imprenta y aparece una duda grave. Escribe el mensaje a la librería y al autor.
+
+**Criterio de aceptación:** informa nueva fecha o fecha para saberla, no especula ni acusa y dice qué se necesita.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Rebaja que pierde dinero | Sin piso calculado | Calcular por canal |
-| Librerías molestas | Promoción sin aviso | Planificar y avisar |
-| Infracción legal | Se copió la práctica de otro país | Leer la norma local |
-| Precios distintos en cada canal | Sin política | Escribir reglas y autorizaciones |
-| Promoción permanente | Sin fecha de término | Poner inicio y fin |
-| Imposición de precio de reventa | Desconocimiento de competencia | Consultar antes |
+| Las dudas aparecen la semana de imprenta | La ficha inicial no pregunta por riesgos | Añadir preguntas concretas al comité y al contrato |
+| Se confía en que el autor «garantiza» | Se toma la cláusula por protección total | Verificar y documentar además de pactar |
+| Se anonimiza solo cambiando el nombre | Se olvidan otros rasgos identificadores | Revisar oficio, lugar, fechas y combinaciones |
+| La lista está toda marcada y nada archivado | La marca sustituye a la prueba | Exigir archivo o referencia por cada control |
+| Nadie se atreve a parar la impresión | No hay facultad escrita de detener | Asignar quién puede y cómo avisa |
+| Se manda el libro entero al abogado | No se prepararon preguntas | Ordenar pasajes, pruebas y preguntas |
 
-El error más grave es copiar reglas de un país a otro: lo obligatorio en uno puede ser ilícito en el siguiente. El más frecuente es rebajar sin calcular, porque las ventas visibles tapan la pérdida por unidad hasta que se revisan las cuentas.
+Los dos errores más graves son el primero y el penúltimo. El primero convierte cada riesgo en una emergencia cara. El penúltimo hace que un procedimiento excelente falle justo cuando importa, porque la persona que ve el problema no sabe si tiene permiso para detener el proceso. Protege a quien levanta la mano: si decir «no estoy seguro» se castiga, dejará de decirse.
 
 ## Autoevaluación
 
-**1. ¿Qué busca una ley de precio fijo y qué se le critica?**
+1. ¿Por qué un riesgo editorial puede no ser legal?
 
 <details><summary>Respuesta</summary>
 
-Busca proteger la diversidad y la red librera evitando la competencia por precio; se le critica que puede encarecer el libro y limitar ofertas. Sus efectos se discuten.
+Porque puede dañar la confianza, la calidad o a lectores sin que exista una norma o un contrato que permita reclamar. Sigue siendo responsabilidad de la dirección.
 
 </details>
 
-**2. ¿Qué diferencia hay entre descuento al canal y rebaja al lector?**
+2. ¿En qué momento es más barato atender un riesgo?
 
 <details><summary>Respuesta</summary>
 
-El primero es el margen de quien revende; la segunda reduce lo que paga el comprador.
+Al contratar, porque se puede cambiar el enfoque, exigir documentación o no firmar. Cerca de la imprenta quedan pocas opciones y son caras.
 
 </details>
 
-**3. ¿Qué margen permite al vendedor el artículo 9 consultado?**
+3. ¿Es suficiente quitar el nombre para anonimizar?
 
 <details><summary>Respuesta</summary>
 
-Entre el 95 % y el 100 % del precio fijo, sin perjuicio de excepciones; debe comprobarse la versión vigente.
+No siempre. Cargo, lugar, edad, fechas y otros detalles combinados pueden identificar. Hay que mirar quién podría reconocer a la persona.
 
 </details>
 
-**4. ¿Qué es el piso?**
+4. ¿Qué hace una garantía contractual y qué no hace?
 
 <details><summary>Respuesta</summary>
 
-El precio por debajo del cual cada venta no cubre sus costos, según lo que se incluya en el cálculo.
+Reparte responsabilidades entre quienes firman. No impide que un tercero reclame contra la editorial ni asegura que el autor pueda compensar.
 
 </details>
 
-**5. ¿Puede una editorial imponer a una librería su precio de venta en un país de precio libre?**
+5. ¿Por qué se escribe el porqué de una valoración?
 
 <details><summary>Respuesta</summary>
 
-En muchos lugares no, porque las normas de competencia lo restringen. Hay que verificar la ley aplicable.
+Porque permite discutirla, corregirla cuando cambian los hechos y entender la decisión más tarde.
 
 </details>
 
-**6. ¿Cómo estimas si una rebaja conviene?**
+6. ¿Qué lleva una consulta jurídica útil?
 
 <details><summary>Respuesta</summary>
 
-Calculando cuánto deben crecer las ventas para igualar la ganancia anterior y comparándolo con lo que razonablemente esperas.
+Descripción del libro y su circulación, pasajes con página, pruebas, preguntas concretas, calendario, decisiones pendientes y contrato.
 
 </details>
 
-**7. ¿Qué elementos mínimos tiene una promoción?**
+7. ¿Aceptar un riesgo es un error?
 
 <details><summary>Respuesta</summary>
 
-Autorización, alcance, fechas, piso, comunicación y forma de medir.
+No, si es una decisión informada, autorizada por quien corresponde, registrada y con plan de respuesta. El error es aceptarlo sin saberlo.
+
+</details>
+
+8. ¿Por qué una sola lista genérica funciona mal?
+
+<details><summary>Respuesta</summary>
+
+Porque acumula casillas que no aplican, enseña a marcar sin leer y puede omitir riesgos propios de un tipo de obra.
 
 </details>
 
@@ -366,77 +370,74 @@ Autorización, alcance, fechas, piso, comunicación y forma de medir.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Precio fijo | fixed book price | Régimen legal que obliga a vender al precio fijado, con excepciones. |
-| Precio de tapa | cover price | Precio de venta al público indicado por la editorial. |
-| Precio de reventa | resale price | Precio al que un revendedor vende al público. |
-| Descuento institucional | institutional discount | Rebaja para compradores como bibliotecas o escuelas. |
-| Elasticidad | price elasticity | Sensibilidad de la demanda al precio. |
-| Piso de precio | price floor | Mínimo que cubre costos definidos. |
-| Liquidación | clearance | Venta rebajada de existencias antiguas. |
+| Riesgo editorial | editorial risk | Posibilidad de daño a la confianza, calidad o personas por lo que se publica |
+| Difamación | defamation | Atribución a una persona identificable de hechos que dañan su reputación; su definición legal varía |
+| Derechos de terceros | third-party rights | Derechos de personas distintas del autor sobre materiales incluidos |
+| Permiso | permission | Autorización escrita para usar un material, con alcance definido |
+| Privacidad | privacy | Protección de aspectos de la vida de una persona frente a su difusión |
+| Garantía | warranty | Declaración contractual por la que una parte asegura un hecho |
+| Matriz de riesgos | risk matrix | Cruce de probabilidad y gravedad para priorizar |
+| Dictamen | legal opinion | Opinión de un profesional sobre una cuestión concreta |
+| Lector de sensibilidad | sensitivity reader | Persona que revisa un texto desde una experiencia específica |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `politica-precios.md`: política de precios y descuentos de un título con límites y justificación.
+**Artefacto:** `revision-previa-publicacion.md`, con el procedimiento de revisión, la lista de verificación por tipo de obra, el registro de riesgos de tu caso y las reglas de decisión.
 
 Lista de verificación:
 
-- Norma aplicable identificada con fuente y fecha, o ausencia declarada con la búsqueda hecha.
-- Piso calculado por canal.
-- Precio y descuentos con justificación.
-- Reglas de promoción con fechas y autorización.
-- Respuestas a tres peticiones.
-- Fecha de revisión.
+- Cada control tiene qué se revisa, responsable, momento y prueba.
+- Hay un inventario de materiales ajenos con base de uso y alcance.
+- Se marcan las personas identificables y los datos sensibles.
+- Las valoraciones tienen razón escrita.
+- Está escrito quién puede detener la publicación.
+- La consulta profesional formula preguntas concretas.
+- Se declara qué se consultó y qué depende de la ley aplicable.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Norma | No se consultó | Identificada | Excepciones y sujetos aplicados |
-| Números | Sin piso | Piso por canal | Sensibilidad y compensación |
-| Política | Frases vagas | Reglas claras | Casos límite resueltos |
+| Detección | Solo señala lo evidente | Cubre las familias principales con página | Anticipa identificabilidad indirecta y usos en promoción |
+| Valoración | Etiquetas sin razón | Probabilidad y gravedad razonadas | Incluye agravantes y revisión cuando cambian los hechos |
+| Responsables | «El equipo» | Persona y momento por control | Niveles de decisión, facultad de detener y suplencia |
+| Evidencia | Casillas marcadas | Prueba archivada o referenciada | Registro que otra persona puede auditar |
 
 ## Límites
 
-La clase no es un estudio de derecho comparado. Tampoco resuelve cómo se aplican las reglas de precio a casos complejos, como las ventas desde el extranjero a un comprador local, los paquetes que mezclan libros con otros productos o las membresías que incluyen descuentos, donde la respuesta depende del texto de cada norma y de cómo la interpretan las autoridades y los tribunales. Ante uno de esos casos, anota la duda y busca asesoría antes de anunciar. Las leyes citadas cambian y algunas se mencionan sin haberse consultado su texto vigente para esta versión; solo la española se revisó. La normativa de competencia, consumo, impuestos y publicidad de ofertas depende de la jurisdicción; no es asesoría legal.
+Esta clase no enseña derecho ni reemplaza a un profesional. Las reglas sobre difamación, honor, privacidad, derechos de autor, excepciones, plazos y responsabilidad varían según el país y a veces según el soporte y el lugar donde se vende el libro. Lo que aquí aparece es un procedimiento de organización; su contenido jurídico debe revisarlo quien conozca la ley aplicable.
 
-No se cubre la fijación de precios en mercados de ocasión, saldos o segunda mano, que tienen circuitos propios. En ética, evita precios de referencia inflados para fingir descuentos. En accesibilidad, considera que el precio también es una barrera: bibliotecas y ediciones asequibles amplían el acceso. Si usas inteligencia artificial para resumir normas, contrasta siempre con el texto oficial y declara el uso.
+Tampoco garantiza que no haya reclamaciones. Un libro puede ser revisado con cuidado y aun así recibir una demanda, fundada o no. El procedimiento reduce errores, mejora la respuesta y deja prueba del cuidado puesto. Las editoriales que publican investigación periodística suelen necesitar apoyo especializado y protocolos más exigentes que los de este bloque.
 
-### ¿Qué hago si un cliente pide un descuento que no está en la política?
+La IA puede ayudar a ordenar una lista de pasajes, pero no verificar hechos ni dictaminar. No entregues manuscritos inéditos ni datos personales a servicios sin autorización y revisa toda salida. Accesibilidad: el procedimiento y la lista deben poder leerse con lectores de pantalla, con encabezados y tablas simples. Derechos: en los ejercicios usa textos propios o de dominio público verificado y nunca copies obras protegidas para practicar.
 
-No respondas en el momento. Di cuándo contestarás, calcula el margen con la condición pedida, comprueba que la ley la permita y piensa qué pasará si otro cliente pide lo mismo. Puedes ofrecer a cambio algo que mejore el acuerdo para ti, como compra en firme, pago anticipado, una sola entrega o mayor cantidad. Si la respuesta es no, explica el límite sin discutir la persona. Si es sí, anótala como excepción con vencimiento.
+### Preguntas frecuentes
 
-### ¿Puedo regalar ejemplares con la compra?
+**¿Cuánto tiempo debe tomar la revisión?** Depende del riesgo. Un poemario puede pasar en una hora; una investigación puede pedir semanas. Por eso se reserva tiempo en el calendario según el tipo de obra.
 
-Depende de la ley. Donde hay precio fijo, un regalo puede considerarse rebaja encubierta y estar limitado o prohibido; en precio libre, se rige por las normas de consumo y promoción. Calcula además su costo: un ejemplar regalado cuesta impresión, envío y quizá regalía, según el contrato.
+**¿El autor puede negarse a un cambio?** Depende del contrato y la ley. La editorial puede decidir no publicar, con las consecuencias que el contrato prevea. Conviene tener esa conversación pronto y por escrito.
 
-### ¿El precio fijo incluye los libros electrónicos?
-
-Depende del país y de la norma. Algunos los incluyen y otros no, y hay reformas en curso en distintos lugares. Verifica antes de publicar en digital.
-
-### ¿Qué pasa si encuentro a un vendedor que rompe el precio?
-
-Reúne pruebas y averigua la norma. Algunas leyes prevén mecanismos de reclamación o sanción; otras vías son comerciales. Consulta antes de acusar públicamente.
+**¿Qué hago si la editorial es muy pequeña?** Acorta la lista, pero conserva la segunda mirada y el registro. Puedes pactar con un profesional una revisión puntual de los títulos de mayor riesgo.
 
 ## Fuentes
 
-- España, Ley 10/2007, de 22 de junio, de la lectura, del libro y de las bibliotecas, artículos 9 a 11, Boletín Oficial del Estado. Qué respalda: el ejemplo de precio fijo, exclusiones y descuentos (oficial, consultada el 2026-12-26).
-- Francia, Loi n° 81-766 du 10 août 1981 relative au prix du livre. Qué respalda: la existencia del precio único en Francia (sugerida, no consultada en esta versión).
-- Argentina, Ley 25.542 de defensa de la actividad librera. Qué respalda: la existencia de un régimen de precio uniforme (sugerida, no consultada en esta versión).
-- México, Ley de Fomento para la Lectura y el Libro. Qué respalda: el precio único de venta al público (sugerida, no consultada en esta versión).
-- Alemania, Gesetz über die Preisbindung für Bücher. Qué respalda: la existencia del precio fijo en Alemania (sugerida, no consultada en esta versión).
-- CERLALC, estudios sobre políticas del libro en Iberoamérica. Qué respalda: contexto regional del debate sobre precio (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, *Convenio de Berna para la Protección de las Obras Literarias y Artísticas*. Respalda que existen principios y niveles mínimos de protección internacional de obras. (oficial, consultada el 2026-12-26)
+- Unión Europea, *Reglamento (UE) 2016/679, General de Protección de Datos*. Respalda el ejemplo de un marco sobre tratamiento de datos personales y categorías especiales. (sugerida, no consultada en esta versión)
+- Organización Internacional de Normalización, *ISO 31000, Gestión del riesgo. Directrices*. Respalda el enfoque de identificar, valorar, tratar y registrar riesgos. (sugerida, no consultada en esta versión)
+- Lynette Owen, *Selling Rights*, Routledge. Respalda la gestión de permisos y derechos en el libro. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Respalda el papel del contrato y de la responsabilidad editorial. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Consignación, devolución y descuentos y completa Precio, impresión y regalías. Las compras de organismos aparecen en Ventas institucionales y compras públicas y la presencia en plataformas en Comercio electrónico y marketplace.
+Se apoya en Riesgo editorial y reputación, en Comité editorial: diseño, reglas y decisiones y en Calendario maestro y gestión de capacidad. Alimenta Gestión de crisis y reputación, donde verás qué hacer cuando un riesgo se materializa a pesar de todo, y Ética directiva y cumplimiento.
 
-El siguiente paso es Gestión de stock y reimpresiones. El precio decide cuánto entra por cada ejemplar; el stock decide cuántos hay para vender. Lleva tu piso de precio: te dirá cuánto puedes rebajar si algún día te sobran libros.
+El registro de riesgos te dice qué vigilar en cada título. La dirección necesita además ver el conjunto de la casa de un vistazo y saber cuándo intervenir. En Indicadores de gestión y tablero directivo elegirás pocas medidas, las definirás sin ambigüedad y aprenderás a leer tendencias.
 
 ---
 
 <div align="center">
 
-**[← Clase 39.11](../../39/11/README.md) · [📘 Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.13 →](../../39/13/README.md)**
+**[← Clase 39.11](../../39/11/README.md) · [📘 Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 39.13 →](../../39/13/README.md)**
 
-[⏮ Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [Bloque 40 ⏭](../../../partes/40-marketing-del-libro-y-comunidad.md)
+[⏮ Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [Bloque 40 ⏭](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

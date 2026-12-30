@@ -81,20 +81,20 @@ El presupuesto y la elección final de proveedor suelen corresponder al gerente 
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)
-  - [25.09 · Color: RGB, CMYK y Pantone](../classes/25/09/README.md)
-  - [25.10 · Resolución, formatos de imagen y PDF/X](../classes/25/10/README.md)
-  - [25.11 · Papel: tipos, gramaje y volumen](../classes/25/11/README.md)
-  - [25.15 · Offset, digital y tirada corta](../classes/25/15/README.md)
-  - [25.17 · Preprensa: sangrado, trazado y troquel](../classes/25/17/README.md)
-  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
-  - [25.19 · Cálculo de costos de producción](../classes/25/19/README.md)
-  - [25.21 · Autopsia de un libro físico defectuoso](../classes/25/21/README.md)
-- [Parte 39 · Cadena de suministro, distribución y ventas](../classes/39/01/README.md)
-  - [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md)
-  - [39.05 · Logística y almacenaje](../classes/39/05/README.md)
-  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
-  - [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md)
+- [Parte 26 · Tipografía, diseño y producción física](../classes/26/01/README.md)
+  - [26.09 · Color: RGB, CMYK y Pantone](../classes/26/09/README.md)
+  - [26.10 · Resolución, formatos de imagen y PDF/X](../classes/26/10/README.md)
+  - [26.11 · Papel: tipos, gramaje y volumen](../classes/26/11/README.md)
+  - [26.15 · Offset, digital y tirada corta](../classes/26/15/README.md)
+  - [26.17 · Preprensa: sangrado, trazado y troquel](../classes/26/17/README.md)
+  - [26.18 · Pruebas de color y pruebas de máquina](../classes/26/18/README.md)
+  - [26.19 · Cálculo de costos de producción](../classes/26/19/README.md)
+  - [26.21 · Autopsia de un libro físico defectuoso](../classes/26/21/README.md)
+- [Parte 40 · Cadena de suministro, distribución y ventas](../classes/40/01/README.md)
+  - [40.01 · Cadena del libro: autor a lector](../classes/40/01/README.md)
+  - [40.05 · Logística y almacenaje](../classes/40/05/README.md)
+  - [40.13 · Gestión de stock y reimpresiones](../classes/40/13/README.md)
+  - [40.15 · Trazabilidad y sostenibilidad logística](../classes/40/15/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -117,9 +117,9 @@ Empleadores típicos: imprentas, editoriales, distribuidoras con producción pro
 - Aprobar pruebas sin comparar con la referencia acordada.
 - Aceptar cotizaciones sin especificar tolerancias de color, mermas y plazos.
 - No conservar especificaciones, lo que impide reproducir la calidad en una reimpresión.
-- Ocultar un defecto de producción para evitar conflicto; el tema se aborda en la clase 25.21.
-- Elegir papel o tintas por precio sin considerar sostenibilidad y certificaciones (clase 25.22).
-- Aceptar comisiones o beneficios personales de proveedores sin declararlos; ver conflictos de interés (clase 48.06).
+- Ocultar un defecto de producción para evitar conflicto; el tema se aborda en la clase 26.21.
+- Elegir papel o tintas por precio sin considerar sostenibilidad y certificaciones (clase 26.22).
+- Aceptar comisiones o beneficios personales de proveedores sin declararlos; ver conflictos de interés (clase 49.06).
 - No verificar los derechos de uso de fuentes e imágenes incrustadas.
 
 ## ✅ Señales de que estás listo/a

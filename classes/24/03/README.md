@@ -1,412 +1,389 @@
 <div align="center">
 
-# 📗 Clase 24.03 — Google Docs
+# 📗 Clase 24.03 — Kindle y ebook
 
-**Bloque 24 · Software y producción editorial · clase 3 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 3 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.02](../../24/02/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.04 →](../../24/04/README.md)**
+**[← Clase 24.02](../../24/02/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.04 →](../../24/04/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-En Word y estilos aprendiste a declarar qué es cada párrafo para que un programa pueda ayudarte. Aquí llevas esa idea a un documento en línea, en el que varias personas pueden estar a la vez. También traes de Elegir herramientas: criterios y flujo de trabajo las nociones de versión principal, traspaso y prueba de salida, que hoy pondrás en práctica.
+En la clase anterior viste cómo entra un libro en KDP y que la vista previa no garantiza calidad. Ahora miras el objeto digital: qué es un ebook por dentro y cómo se prepara para pantallas y aplicaciones que tú no eliges. Lo que aprendas vale para cualquier tienda, no solo para Kindle.
 
-El caso conductor es inventado. Valentina Paredes termina un libro de crónicas y trabaja con un corrector, Tomás Ríos, que vive en otra ciudad. Han estado enviándose archivos por correo: `cronicas-final.docx`, `cronicas-final-v2.docx`, `cronicas-final-v2-TOMAS.docx`. Nadie sabe ya cuál es el bueno.
+El caso conductor es inventado. Bárbara Benítez tiene una novela en un procesador de textos. Para marcar capítulos agrandó la letra y puso negrita; para empezar página nueva pulsó la tecla de salto de línea muchas veces; las sangrías las hizo con espacios. En su computador se ve impecable. Convierte el archivo y lo abre en el teléfono: los capítulos empiezan a mitad de pantalla, no hay índice, las sangrías bailan y una escena separada por un asterisco queda sola al pie.
 
-Vas a producir un documento compartido con comentarios, sugerencias y una versión exportada y verificada.
-
-Las funciones, los nombres de los menús, los límites y las condiciones de Google Docs cambian, y no se reproducen en esta clase. Compruébalos en la ayuda oficial y anota la fecha. Puedes hacer la clase con otro editor colaborativo equivalente.
+Vas a producir un archivo llamado `informe-ebook.md`, acompañado de un ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos, con el registro de fallos y correcciones.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Decidir cuándo un documento en línea compartido conviene y cuándo no.
-2. Asignar permisos según la tarea de cada persona.
-3. Distinguir comentario, sugerencia y edición directa, y usar cada uno.
-4. Ordenar una ronda de revisión con reglas, versiones nombradas y cierre.
-5. Exportar y verificar qué se conserva fuera del servicio.
-6. Reconocer los riesgos de dependencia, privacidad y conexión, y mitigarlos.
+1. Explicar qué es un ebook reflowable y en qué se diferencia de una página fija.
+2. Preparar un manuscrito con estructura semántica en lugar de apariencia manual.
+3. Construir un índice navegable, enlaces internos y notas que funcionen.
+4. Incorporar imágenes con texto alternativo y decidir qué hacer con tablas y contenidos complejos.
+5. Probar un ebook en tres entornos con ajustes distintos y registrar los fallos.
+6. Decidir cuándo un libro no es buen candidato para un ebook reflowable.
 
 ## Por qué importa
 
-El trabajo editorial es conversación sobre un texto. Cuando esa conversación ocurre en copias sueltas, se pierden respuestas, se aplican dos veces los mismos cambios y alguien corrige sobre una versión vieja. Un documento compartido concentra el texto y la conversación en un lugar. Pero trae riesgos propios: permisos demasiado amplios, cambios sin rastro visible, dependencia de una cuenta y conversaciones que no sobreviven a la exportación.
+El ebook cuesta poco de reproducir, se entrega al instante, ocupa nada en una mochila y permite a muchas personas ampliar la letra, cambiar el contraste o escuchar el texto. Para algunos lectores es la única forma cómoda de leer. Ese potencial se pierde cuando el archivo imita una página de papel a base de trucos.
+
+Además, un ebook defectuoso se devuelve, recibe reseñas sobre el formato y puede ser señalado por la tienda. Los errores no se ven en tu pantalla porque tu pantalla es solo una de miles de combinaciones posibles.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Coedición | Varias personas en el mismo archivo | Evita copias divergentes |
-| Permisos | Define qué puede hacer cada quien | Protege el texto y la privacidad |
-| Sugerencias | Cambios propuestos, pendientes de aceptar | Mantiene la decisión en quien corresponde |
-| Comentarios | Conversación anclada al texto | Documenta dudas y acuerdos |
-| Historial | Versiones anteriores recuperables | Permite volver atrás |
-| Exportación | Copia en otro formato | Es la salida y la prueba de conservación |
+| Reflujo | El texto se recompone según pantalla y ajustes | No hay páginas fijas que controlar |
+| Semántica | Cada elemento se marca por lo que es | La aplicación puede mostrarlo y navegarlo bien |
+| Navegación | Índice y enlaces conectan partes | Permite orientarse sin hojear |
+| Imágenes y tablas | No se adaptan como el texto | Son la fuente habitual de fallos |
+| Accesibilidad | Estructura, alternativas y orden de lectura | Permite leer con tecnologías de apoyo |
+| Pruebas | Varios lectores y ajustes | Revela lo que una sola pantalla oculta |
 
 ## La idea, paso a paso
 
-### Qué cambia cuando el documento vive en un servidor
+### Qué es un ebook
 
-Un documento en línea no es un archivo que se envía: es un documento alojado en el servicio, al que las personas acceden desde el navegador o una aplicación. Hay una sola copia principal y todos ven sus cambios, casi al momento.
+Un **ebook** es un libro en forma de archivo que se lee con una aplicación o un dispositivo. El formato abierto de referencia es **EPUB**, cuyo estándar mantiene el consorcio de la web, el W3C. En esencia, un EPUB es un paquete comprimido que contiene documentos parecidos a páginas web, imágenes, hojas de estilo, un índice de navegación y un archivo que declara qué hay dentro y en qué orden se lee.
 
-Esto resuelve el problema de las copias divergentes y crea otras condiciones. Dependes de una cuenta, de la conexión, o del modo sin conexión si lo configuraste, y de las decisiones de la empresa sobre funciones y límites. Lo que ganas en coordinación lo pagas en control. Ninguna de las dos cosas es buena o mala por sí misma: depende del proyecto.
+Las tiendas pueden aceptar EPUB y convertirlo a su formato interno. Amazon, por ejemplo, usa formatos propios para Kindle a partir de lo que cargas. No necesitas conocerlos: necesitas entregar un archivo bien estructurado y revisar el resultado.
 
-### Cuándo conviene
+Un PDF no es lo mismo. Conserva la página tal como se diseñó, lo que es útil para imprimir y molesto en un teléfono. Verás los archivos con detalle más adelante en este bloque.
 
-Conviene cuando dos o más personas necesitan el mismo texto en la misma etapa, cuando la conversación sobre el texto es parte del trabajo, cuando necesitas acceder desde varios equipos y cuando el aspecto final no es el asunto. Borradores, rondas de corrección de contenido, planificación de una antología o un proyecto de aula se ajustan bien.
+### Reflujo: perder el control de la página
 
-Conviene menos para maquetar un interior, controlar tipografía fina, trabajar con documentos muy largos con muchas imágenes, o manejar material muy sensible cuyas condiciones de alojamiento no puedes aceptar. En esos casos puedes usarlo solo para una etapa.
+En un ebook **reflowable**, o de texto fluido, no existen páginas fijas. La aplicación calcula en cada momento cuánto texto cabe, según el tamaño de la pantalla, la letra, los márgenes, el interlineado y la orientación que eligió el lector. Lo que en tu archivo estaba en la página doce puede estar en la pantalla treinta o en la siete.
 
-### Cuenta, propiedad y carpeta
+De aquí salen reglas. No puedes pedir que el lector vea «la tabla de la izquierda». No puedes confiar en saltos de línea para separar capítulos. No puedes alinear columnas con espacios. No conviene fijar el tipo de letra ni el tamaño en unidades absolutas, porque quien necesita ampliar lo necesita de verdad.
 
-Antes de crear el documento, decide en qué cuenta vivirá. La persona propietaria controla el archivo. Si lo crea el corrector y deja de colaborar, o si usas una cuenta de trabajo que perderás al cambiar de empleo, puedes quedarte sin acceso. Para tu libro, usa una cuenta tuya, protegida, y coloca el documento en una carpeta del proyecto con nombres claros.
+Cuesta aceptarlo si te gusta la maqueta. La compensación es que el mismo libro funciona para una persona con visión reducida en una tableta y para otra que lee en el autobús.
 
-Un documento por unidad razonable suele funcionar mejor que un libro entero en uno solo si es muy extenso: capítulos o partes, con un documento índice. La contrapartida es que la numeración de notas y las referencias no se coordinan entre archivos. Si tu libro depende de ellas, mantenlo junto o resuélvelo en la etapa de composición.
+![Comparación entre un ebook reflowable, que se adapta a la pantalla, y uno de diseño fijo, que conserva la posición de cada elemento](../../../assets/diagramas/clases/24-03-1.svg)
 
-### Permisos
+La comparación muestra dos contratos distintos con el lector. El reflowable promete adaptación a cambio de control; el diseño fijo promete composición a cambio de adaptación. La mayoría de las novelas y ensayos de texto piden lo primero. La frontera no es absoluta: hay libros mixtos, y un reflowable puede incluir imágenes grandes bien tratadas.
 
-![Comparación entre los permisos de lectura, comentario y edición de un documento compartido según lo que cada persona puede hacer](../../../assets/diagramas/clases/24-03-1.svg)
+### Semántica: decir qué es cada cosa
 
-La figura resume tres niveles de acceso habituales. La conclusión práctica es dar a cada persona lo mínimo que su tarea requiere: quien va a opinar no necesita poder borrar. Deja de valer como descripción completa porque un editor puede tener capacidades adicionales, como compartir con otros, según la configuración, y las cuentas de organización pueden tener reglas propias. Revisa las opciones de compartir antes de enviar.
+**Marcar semánticamente** es indicar la función de cada elemento: esto es un título de capítulo, esto un párrafo, esto una cita, esto una lista, esto una nota. La apariencia se define aparte, en estilos.
 
-El **enlace** abierto es el riesgo más común. «Cualquier persona con el enlace puede editar» significa exactamente eso: el enlace puede reenviarse, pegarse en un grupo o quedar en un historial. Para un manuscrito inédito, invita a personas concretas. Revisa la lista de acceso al terminar cada etapa y retira lo que ya no hace falta.
+En un procesador de textos la herramienta son los **estilos**. En vez de poner negrita grande a un título, le aplicas «Título 1». En vez de sangrar con espacios, defines la sangría en el estilo del párrafo. Para que un capítulo empiece en pantalla nueva, configuras el salto de página en el estilo del título o insertas un salto de página, no una fila de líneas vacías.
 
-### Estructura y estilos
+Las consecuencias son enormes. El convertidor construye el índice a partir de los títulos. El lector de pantalla puede saltar de capítulo en capítulo. Puedes cambiar toda la apariencia en un solo lugar. Y el mismo maestro sirve para exportar varios formatos.
 
-Docs tiene estilos de texto normal, título, subtítulo y varios niveles de encabezado. Sirven para lo mismo que en la clase anterior: declarar estructura. Los encabezados alimentan el esquema lateral y la tabla de contenido. Puedes aplicar formato a un párrafo y pedir que el estilo se actualice para coincidir, lo que cambia los demás de ese nivel.
+Ejemplo. Bárbara aplica estilos: título de capítulo, primer párrafo sin sangría, párrafo normal, separador de escena. Contraejemplo: texto que «parece» título porque está centrado y grande; para la máquina es un párrafo más y no aparecerá en el índice.
 
-El control es más limitado que en un procesador de escritorio o en un programa de maquetación. No esperes herencias complejas ni ajuste fino de líneas. Usa los niveles con coherencia, inserta notas al pie con la función correspondiente y saltos de página donde toquen; evita construir maquetación con espacios.
+Los separadores de escena merecen cuidado. Una línea en blanco puede desaparecer en la conversión o caer al final de una pantalla y volverse invisible. Es más seguro un signo visible, centrado, con su propio estilo.
 
-### Editar, sugerir, comentar
+### Estilos de una novela, uno por uno
 
-Hay tres gestos distintos, y confundirlos es el origen de muchos problemas.
+Para que la idea no quede en abstracto, este es un juego mínimo de estilos para un texto narrativo, con la razón de cada uno.
 
-**Editar** cambia el texto directamente. No pide permiso a nadie. Sirve para quien tiene la decisión sobre el texto.
+**Título de capítulo**, como encabezado de nivel 1, con salto de página previo: alimenta el índice. **Subtítulo**, nivel 2, solo si el libro tiene apartados reales. **Primer párrafo**, sin sangría, porque tras un título la sangría no separa nada. **Párrafo corriente**, con sangría de primera línea y sin espacio entre párrafos, que es la costumbre en narrativa; en ensayo técnico puede preferirse espacio y sin sangría, pero no ambas cosas. **Separador de escena**, centrado, con un signo visible. **Cita o carta**, con margen a ambos lados, para que se distinga sin depender de la cursiva. **Lista**, hecha con la función de listas y no con guiones escritos a mano.
 
-**Sugerir** propone un cambio que queda marcado y espera aceptación o rechazo. Es el modo de trabajo del corrector y de quien revisa. Se activa en el propio documento; comprueba antes de escribir que estás en modo de sugerencias, porque es fácil creer que sugieres mientras editas.
+Las cursivas y negritas puntuales sí se aplican al texto, con moderación, porque expresan énfasis o títulos de obras. Lo que no debe hacerse es usarlas para fabricar jerarquías.
 
-**Comentar** abre una conversación sobre un fragmento, sin cambiarlo. Sirve para preguntar, explicar una duda o señalar un problema de fondo que no se resuelve con una sustitución.
+Deja que el lector mande en lo demás. Si tu hoja de estilos impone color de texto y color de fondo, en modo oscuro puede aparecer texto negro sobre negro. Lo prudente es no fijar colores salvo que tengan una función, y aun entonces acompañarlos de otra señal.
 
-Regla útil: si puedes proponer el texto exacto, sugiere; si necesitas una decisión, comenta; si eres quien decide y la corrección es mecánica y acordada, edita.
+### Caracteres, idioma y puntuación
 
-### Comentarios que sirven
+Usa los caracteres correctos: la raya de diálogo en español, las comillas que elijas de forma uniforme, los signos de apertura. Declara el idioma del libro y marca los fragmentos en otra lengua cuando sea posible, porque afecta la división de palabras, el diccionario y la voz del lector de pantalla.
 
-Un comentario bueno se entiende sin la persona presente. Compara dos ejemplos inventados.
+No insertes guiones para partir palabras a mano: al reacomodar el texto aparecerán en medio de una línea. Evita los espacios múltiples y las tabulaciones. Antes de convertir, activa la vista de caracteres no imprimibles y mira qué hay realmente en tu archivo: a menudo sorprende.
 
-> Raro esto.
+### Qué hay dentro
 
-> Aquí dices que la feria empezó en marzo, y en la crónica anterior, en mayo. ¿Cuál es correcta? Si es marzo, cambio la anterior.
+Un ebook bien hecho combina cuatro cosas: contenido con estructura, un orden de lectura y navegación, metadatos y estilos.
 
-El segundo nombra el problema, da la evidencia y propone un paso. Puedes mencionar a una persona o asignarle una tarea, si tu versión lo permite, para que le llegue un aviso. Cuando se resuelve, márcalo como resuelto, pero antes deja escrita la decisión. «Resuelto» sin respuesta borra el porqué.
+![Cuatro capas de un libro electrónico desde el contenido con estructura hasta la presentación, pasando por navegación y metadatos](../../../assets/diagramas/clases/24-03-2.svg)
 
-Distingue además consultas al autor, decisiones de estilo y notas para después. Un prefijo acordado, como «CONSULTA», «ESTILO» o «PENDIENTE», permite buscarlas.
+Las capas sirven para diagnosticar. Si el índice falla, mira la estructura antes que los estilos. Si un lector de pantalla lee en desorden, mira la secuencia. La figura es un esquema de funciones, no el árbol de archivos de un EPUB, que tiene sus propias reglas técnicas.
 
-### Aceptar y rechazar
+### Navegación, enlaces y notas
 
-Las sugerencias no se aplican hasta que alguien las acepta. Acepta una por una las que cambian sentido, voz o datos; las puramente mecánicas pueden aceptarse en bloque si confías y ya revisaste una muestra. Rechazar también es legítimo: el corrector propone, la autora decide, salvo acuerdo distinto. Si rechazas un cambio que volverá a aparecer, explica la razón en un comentario o anótala en una **hoja de estilo** del proyecto, donde quedan decisiones como grafías de nombres, números y mayúsculas.
+El **índice de navegación** es el menú que la aplicación ofrece para saltar entre partes. Conviene que incluya capítulos y apartados importantes, con nombres que se entiendan fuera de contexto. Puede haber además un índice visible dentro del texto, con enlaces.
 
-### La hoja de estilo compartida
+Los **enlaces internos** llevan de un punto a otro: una remisión a un capítulo, una nota, un término del glosario. Las notas al pie del papel no existen como tales en un texto fluido; suelen convertirse en notas enlazadas, con ida y vuelta. Prueba ambas direcciones. Una nota que te lleva y no te devuelve deja al lector perdido.
 
-Muchas sugerencias repetidas son una sola decisión sin tomar. ¿Se escribe «el Mercado» o «el mercado»? ¿Los números hasta qué cifra van en letras? ¿«Solo» lleva tilde en este libro? La **hoja de estilo** reúne esas respuestas para que el corrector no pregunte veinte veces y la autora no conteste veinte cosas distintas.
+El índice alfabético con números de página pierde sentido sin páginas. Puede rehacerse con enlaces, lo que es trabajo, o sustituirse por la búsqueda de la aplicación, que no distingue entre una mención y un tratamiento. En un libro de consulta, esa diferencia importa.
 
-Puede ser otro documento compartido, breve, con tres columnas: caso, decisión y ejemplo. Añade una lista de nombres propios con su grafía exacta y, en no ficción, de fechas y cargos verificados. El corrector la consulta antes de sugerir y la actualiza cuando surge algo nuevo; la autora confirma. Cuando dos normas sean válidas, la hoja no necesita decir cuál es la correcta en general, sino cuál se usa aquí.
+Los enlaces externos caducan. Incluye solo los necesarios, con un texto que diga adónde llevan, y recuerda que algunas tiendas restringen enlaces a competidores.
 
-| Caso | Decisión | Ejemplo |
-| --- | --- | --- |
-| Nombre del mercado | Siempre «La Vega» | Fuimos a La Vega |
-| Habla local en citas | Se conserva | La forma del vendedor no se corrige |
-| Horas | En cifras | a las 7 de la mañana |
+### Páginas iniciales y finales
 
-La hoja también protege la voz del libro. Sin ella, un corrector puede normalizar un giro que la autora eligió a propósito, y ella puede no darse cuenta si acepta en bloque.
+El libro impreso abre con portadilla, portada, créditos y a veces varias páginas en blanco. En una pantalla, cada una es un toque más antes de llegar al texto, y muchas tiendas muestran a quien explora una muestra del comienzo. Si la muestra se gasta en dedicatorias, agradecimientos largos y un índice de tres pantallas, el posible comprador decide sin haber leído una línea de tu novela.
 
-### Cuántas personas a la vez y en qué orden
+Conserva lo necesario al inicio: título, autoría y créditos breves. Lleva agradecimientos, notas extensas y publicidad de otros libros al final. Elimina las páginas en blanco y las referencias a «la página siguiente» o «véase la página 40», que no significan nada: cámbialas por enlaces o por el nombre del apartado.
 
-Que el servicio permita que varias personas escriban a la vez no significa que convenga. La coedición simultánea rinde en una reunión de trabajo, donde todos hablan mientras miran el mismo párrafo. Para una corrección cuidadosa suele ser preferible el turno: primero la revisión de fondo, después la de estilo y al final la ortotipográfica. Si la corrección fina ocurre antes que los cambios de estructura, se corrigen párrafos que luego desaparecen.
+En las páginas finales puedes invitar a suscribirte o a conocer otro libro. Hazlo una vez y con medida, y comprueba las restricciones de la tienda sobre enlaces y promociones.
 
-Cuando haya varias lectoras de prueba, piensa si quieres que se vean entre sí. Los comentarios visibles generan conversación, pero también contagio: la segunda lee ya sabiendo lo que molestó a la primera. Si buscas opiniones independientes, da a cada una su propia copia de solo comentario y reúne después. Esa es una razón legítima para tener varias copias, siempre que sepas cuál es la principal y que ninguna de las otras se edita como tal.
+La **cubierta** del ebook es una imagen que se verá sobre todo pequeña. Debe leerse el título en miniatura y sobrevivir a una pantalla en grises. Prueba reducirla hasta el ancho de un pulgar. Sigue las medidas y proporciones que pida cada tienda, que conviene consultar en la fuente y anotar con fecha.
 
-### Documentos largos
+### Imágenes
 
-Con documentos extensos o con muchas imágenes, un editor en el navegador puede volverse lento, según el equipo y la conexión, y existen límites de tamaño que la empresa publica y modifica. No confíes en una cifra de memoria: consulta la ayuda. La señal práctica es tu experiencia: si desplazarte o escribir se vuelve incómodo, divide por partes, comprime imágenes para el borrador y conserva los originales aparte.
+Una imagen no refluye: se escala. En una pantalla pequeña, un mapa con rótulos diminutos queda ilegible. Prepara imágenes con resolución suficiente, recorte limpio y rótulos grandes, y considera dividir una figura compleja en varias. Vigila el peso: imágenes enormes vuelven lento el libro y, en algunas condiciones de venta, afectan el ingreso.
 
-Dividir pide un documento índice con el orden de las partes y el estado de cada una: borrador, en revisión o cerrada. Ese índice evita que alguien corrija una parte que ya pasó a maquetación. Antes de unirlas al final, decide quién lo hará y cómo comprobará que no falte ninguna, por ejemplo con el recuento de palabras por parte.
+Cada imagen informativa necesita **texto alternativo**: una descripción que transmite su función a quien no la ve. No es el pie de foto ni el nombre del archivo. Para un plano: «Plano de la casa: la cocina comunica con el patio por una única puerta, al fondo». Las imágenes puramente decorativas se marcan para que se ignoren.
 
-### Llevar un archivo de un procesador a otro
+No pongas texto dentro de una imagen si puede ser texto. Una carta escaneada de tu novela no se puede ampliar bien ni escuchar; escríbela con un estilo propio.
 
-Es frecuente empezar en un procesador de escritorio y pasar a línea, o al revés. Cada paso es una conversión, y las conversiones pueden cambiar cosas: estilos renombrados, fuentes sustituidas, numeraciones de lista reiniciadas, cuadros de texto movidos o funciones sin equivalente. Algunas versiones permiten editar directamente un DOCX sin convertirlo; las diferencias de comportamiento entre ambos modos deben consultarse y probarse.
+### Tablas, poesía y otros casos difíciles
 
-El método es el de siempre: conserva el original intacto, convierte una copia, compara recuentos y recorre el documento buscando los elementos delicados. Evita ir y venir muchas veces. Cada viaje añade residuos, y después de varios es difícil saber de dónde vino un problema. Define un sentido y un momento para el traspaso.
+Las tablas anchas sufren en pantallas estrechas. Opciones: reducir columnas, convertir la tabla en una serie de fichas o dividirla. Evita convertirla en imagen.
 
-### Historial de versiones
+En poesía, el verso es una unidad. Si la línea no cabe, la aplicación la partirá; conviene un estilo con sangría francesa, de modo que la continuación se distinga de un verso nuevo. Las disposiciones visuales complejas quizá pidan diseño fijo o el papel.
 
-El servicio guarda versiones anteriores del documento y permite verlas y restaurarlas. Puede agrupar cambios automáticos que no corresponden a tus hitos. Por eso conviene **nombrar versiones** en los momentos importantes: «enviado a corrección», «cambios de ronda 1 incorporados», «texto cerrado».
+El código, las fórmulas, los guiones de teatro y los cómics plantean sus propios problemas. Pregunta siempre qué se rompe si la letra se duplica.
 
-Antes de restaurar una versión antigua, piensa qué perderás de lo posterior. A veces es mejor copiar solo el fragmento que quieres recuperar. Y no confundas el historial con una copia de seguridad: depende de la cuenta y del servicio, y si pierdes acceso, pierdes también el historial. La clase Copias de seguridad y gestión de archivos trata esto con detalle.
+### Accesibilidad
 
-### Ronda de revisión
+La **accesibilidad** consiste en que personas con distintas capacidades y tecnologías puedan leer. No es un añadido: casi todo lo que hace accesible un ebook mejora la lectura de todos. Existe una especificación del W3C sobre accesibilidad en EPUB que se apoya en las pautas WCAG de la web, y en algunos territorios hay obligaciones legales para los libros electrónicos, como las derivadas del Acta Europea de Accesibilidad. Averigua si te alcanzan según dónde vendas; depende de la ley aplicable.
 
-![Secuencia de cinco pasos de una ronda de revisión: nombrar la versión, compartir con instrucciones, sugerir, resolver y cerrar](../../../assets/diagramas/clases/24-03-2.svg)
+Lo básico: estructura de encabezados sin saltos arbitrarios, texto alternativo, orden de lectura lógico, idioma declarado, índice, contraste que no dependa de un color impuesto y ninguna información transmitida solo por color. Y no bloquees los ajustes de letra del lector.
 
-El flujo muestra que una ronda tiene principio y fin: versión nombrada, permiso y reglas, propuestas, resolución y cierre con copia. La conclusión es que sin cierre las rondas se encadenan sin fin y nadie sabe qué está decidido. Deja de valer para proyectos muy pequeños de una sola persona, donde basta con nombrar una versión, y no sustituye un acuerdo sobre plazos y alcance.
+### Las ventajas y los límites
 
-Al compartir, escribe un mensaje de instrucciones: qué se pide revisar y qué no, en qué modo trabajar, plazo y cómo señalar dudas. «Corrige ortografía y puntuación en modo sugerencias; no reescribas; los problemas de fondo, en comentario; para el viernes» evita la mitad de las confusiones.
+A favor: coste de reproducción muy bajo, entrega inmediata, sin almacén ni envíos, actualización posible, ajuste de lectura, búsqueda y diccionario.
 
-Durante la ronda, evita editar en paralelo las mismas páginas: aunque sea técnicamente posible, produce sugerencias sobre un texto que cambió debajo. Puedes acordar que la autora no toque el capítulo mientras está en revisión.
+En contra: no controlas la maqueta; las aplicaciones interpretan los estilos de manera distinta; los libros muy ilustrados o de formato complejo pierden; el lector a veces no recibe las correcciones automáticamente; las copias no autorizadas son fáciles; y la protección contra copia, donde se ofrece, puede dificultar la lectura legítima y el uso de ayudas técnicas. Activarla o no es una decisión con costes en ambos sentidos.
 
-### Instrucciones de ronda que evitan malentendidos
+### Actualizar sin romper
 
-Las instrucciones son parte del trabajo editorial y conviene tener una plantilla. Deben responder cinco preguntas: qué se revisa, hasta qué profundidad, en qué modo, para cuándo y qué pasa con lo que quede fuera. La profundidad es la que más conflictos produce, porque «revisar» puede significar corregir tildes o reescribir párrafos.
+Un ebook puede corregirse después de publicado, lo que es una ventaja y una tentación. Guarda cada versión exportada con número y fecha, y anota qué cambió. Antes de subir una versión nueva, repite al menos las pruebas de las partes afectadas y una pasada rápida por el índice.
 
-Compara dos versiones inventadas. La primera: «Te paso el libro, mira lo que veas». La segunda: «Capítulos uno a cuatro. Corrección ortográfica y de puntuación, sin reescribir frases. Todo en modo sugerencias. Si ves un problema de orden o de contenido, déjalo como comentario con la palabra CONSULTA. Entrega el día 20. Los demás capítulos no están listos; no los toques». Con la segunda, el corrector sabe qué se le paga y la autora sabe qué esperar.
+Recuerda que quien ya compró puede no recibir la actualización, y que algunas aplicaciones conservan la posición de lectura y los subrayados según la estructura del archivo: cambios grandes pueden desordenarlos. Para una errata de salud, seguridad o un dato que pueda perjudicar, no basta con actualizar en silencio: avisa por tus canales y en la descripción.
 
-Si la ronda es pagada, las instrucciones no sustituyen el acuerdo sobre precio, plazo y alcance, que se escribe aparte. Sirven para ejecutarlo. Y cuando durante la ronda cambie el alcance, por ejemplo porque aparece un problema de estructura, se conversa y se actualiza, en lugar de asumir que el corrector lo resolverá.
+### Cómo leer un informe del validador
 
-### Leer lo que dejó la ronda
+Los mensajes de un validador suenan técnicos, pero siguen un patrón: indican la gravedad, el archivo, la línea y una descripción. Los **errores** impiden considerar el archivo conforme y conviene resolverlos todos. Las **advertencias** señalan algo dudoso que hay que mirar. Si el problema nace de la herramienta que exporta, cambiar la opción de exportación o el estilo en el maestro suele ser más estable que editar el paquete a mano.
 
-Al recibir las sugerencias, no las aceptes de arriba abajo sin mirar. Haz primero una lectura de reconocimiento: cuántas hay, de qué tipo y dónde se concentran. Si una crónica acumula el triple que las demás, quizá tiene un problema de fondo que conviene conversar antes de ocuparse de las comas.
+No edites el interior del EPUB sin saber qué haces y sin copia. Y no des por resuelto un error porque la tienda aceptó el archivo: otra tienda, u otra aplicación, puede ser más estricta.
 
-Después procesa por tandas: lo mecánico, lo que afecta voz o sentido y lo que plantea dudas de datos. Los datos se verifican en la fuente y no en la memoria. Cuando termines, lee el texto limpio una vez más, porque al aceptar cambios contiguos pueden quedar espacios dobles, palabras repetidas o concordancias rotas que ninguna sugerencia mostraba por separado.
+### Herramientas y flujo
 
-### Accesibilidad del trabajo compartido
+Puedes generar un ebook desde un procesador de textos, desde un programa de maquetación, con herramientas gratuitas como las de la tienda o programas como Calibre o Sigil, o desde un texto marcado con un convertidor. La herramienta importa menos que mantener un **archivo maestro**: un solo original del que salen todas las versiones. Si corriges en el archivo exportado y no en el maestro, la siguiente exportación revive el error.
 
-Un documento compartido lo usan personas distintas, con pantallas, vistas y maneras de navegar distintas. Los encabezados reales permiten saltar de una parte a otra con teclado o con lector de pantalla. El texto alternativo describe las imágenes a quien no las ve. Los enlaces con texto que dice adónde llevan son más útiles que «aquí». Y los avisos que dependen solo del color, como «lo amarillo está pendiente», excluyen a quien no distingue ese color: añade una palabra.
+Para comprobar la validez técnica de un EPUB existe **EPUBCheck**, el validador oficial asociado al estándar. Para revisar accesibilidad hay herramientas como Ace, del consorcio DAISY. Un archivo válido puede seguir siendo ilegible: el validador no sabe si tu índice tiene sentido.
 
-Pregunta a tus colaboradores qué necesitan. Puede que alguien prefiera recibir los comentarios reunidos en una lista o trabajar en un archivo descargado. Adaptar el modo de trabajo es parte del acuerdo, y suele mejorar la claridad para todos. No supongas que la herramienta resuelve la accesibilidad por sí sola: compruébala en el documento y en lo que exportes.
+### Probar en tres entornos
 
-### Trabajar sin conexión
+Probar tres veces lo mismo no sirve. Elige entornos que difieran: un teléfono pequeño, una tableta o lector de tinta electrónica y una aplicación de computador; o, si no tienes los aparatos, tres aplicaciones distintas y el simulador de la tienda, sabiendo que un simulador no es el aparato real.
 
-El servicio ofrece un modo sin conexión que requiere configurarse de antemano, en navegadores y equipos compatibles. Si vas a viajar, pruébalo antes: abre el documento sin red, haz un cambio y comprueba que se sincroniza después. Si dos personas editan sin conexión el mismo párrafo, la sincronización puede dejar un resultado que conviene revisar. Trata los cambios sin conexión como una zona a verificar.
+En cada uno cambia la letra al máximo y al mínimo, activa el modo oscuro, gira la pantalla y, si puedes, la lectura en voz alta. Recorre apertura, índice, todos los comienzos de capítulo, todos los separadores, notas, imágenes y final.
 
-### Privacidad y condiciones
+![Ciclo de control de calidad del ebook: generar, validar, leer en tres entornos, registrar fallos y corregir en el archivo maestro](../../../assets/diagramas/clases/24-03-3.svg)
 
-El documento se aloja en servidores de la empresa. Lee las condiciones que apliquen a tu cuenta, personal o de organización, en particular sobre acceso, conservación y uso de datos, incluido cualquier uso relacionado con funciones de inteligencia artificial. No lo supongas: verifícalo y anota la fecha. Si el texto contiene entrevistas, datos personales de terceros o material bajo confidencialidad, puede que necesites permiso o una alternativa.
+El ciclo muestra que corregir es volver al maestro, no parchear la salida. Sostiene la costumbre de registrar cada fallo con entorno y pasos, porque «se ve raro» no se puede arreglar. Deja de bastar cuando un defecto es propio de una aplicación concreta: entonces decides si adaptas el archivo sin dañar los demás o si lo documentas y lo aceptas.
 
-![Cuatro capas de protección de un documento compartido: cuenta segura, permisos, historial y copia propia fuera del servicio](../../../assets/diagramas/clases/24-03-3.svg)
+### El libro escuchado en voz alta
 
-Las capas muestran que proteger un texto en línea no depende de una sola medida. La cuenta segura evita el acceso ajeno; los permisos limitan lo que cada uno puede hacer; el historial permite volver; la copia propia sobrevive aunque el servicio falle o pierdas la cuenta. La figura deja de valer si se lee como garantía: un editor con permiso legítimo puede borrar, y la copia propia solo protege hasta la fecha en que la hiciste.
+Muchas personas leen un ebook escuchándolo con un lector de pantalla o con la función de voz de la aplicación. Esa lectura recorre el archivo en su orden interno, pronuncia según el idioma declarado y se apoya en la estructura para saltar. Probarla unos minutos revela fallos que la vista no detecta.
 
-### Exportar
+Escucha un separador hecho con muchos signos: la voz puede recitarlos uno a uno. Un símbolo decorativo de una fuente especial puede sonar como un carácter extraño o no sonar. Una palabra en mayúsculas escritas a mano puede deletrearse en algunos sistemas; es preferible escribirla con su grafía normal y aplicar el aspecto de mayúsculas con estilo. Las siglas, los números romanos y las abreviaturas pueden leerse de forma inesperada.
 
-Docs permite descargar el documento en varios formatos, entre ellos, según la versión, DOCX, ODT, PDF y EPUB; comprueba la lista actual. La exportación es la salida: lo que no llegue al archivo, no lo tienes fuera.
+No puedes controlar cada voz, y no conviene deformar el texto para una en particular. Sí puedes asegurar lo estructural: orden correcto, encabezados reales, idioma declarado, alternativas en las imágenes y ningún contenido que exista solo como dibujo de letras. La voz sintética de una aplicación tampoco es un audiolibro, que es otra edición con narración, derechos y producción propios.
 
-Verifica siempre. Abre el DOCX en otro programa y revisa encabezados, notas, tablas, imágenes, comillas, rayas y saltos. Mira qué pasa con comentarios y sugerencias: pueden conservarse en algunos formatos y desaparecer o fusionarse en otros. Antes de exportar para publicar, resuelve todo. Un EPUB exportado desde un editor en línea es un punto de partida que hay que validar y revisar, no necesariamente un libro terminado.
+Ejemplo. En la novela de Bárbara, los capítulos alternan dos narradoras y ella lo señalaba solo con un color distinto. En voz alta, y en un lector de tinta en grises, el cambio desaparece. Añade el nombre de la narradora al título de cada capítulo. La solución sirve a quien escucha, a quien lee sin color y también a quien simplemente se distrajo.
 
-### Versión principal y traspaso
+### Qué corregir y qué aceptar
 
-Decide en qué etapa el documento en línea es la versión principal y cuándo deja de serlo. Cuando exportas para maquetar, a partir de ahí el archivo de maquetación manda, y el documento en línea queda como registro. Si alguien sigue corrigiendo en línea después del traspaso, esos cambios se perderán a menos que los traslades a mano. Ciérralo de forma visible: cambia los permisos a solo lectura y escribe arriba «cerrado, ver maquetación».
+No todo lo que se ve distinto es un fallo. Que una aplicación use otra letra, márgenes más anchos o un interlineado propio forma parte del acuerdo del texto fluido. Es un fallo cuando se pierde contenido, orden, significado o la posibilidad de navegar y ajustar. Clasifica tus hallazgos en tres grupos: bloquean la lectura, la dificultan o solo difieren de tu preferencia. Corrige todos los del primero, casi todos los del segundo y deja escritos los del tercero con la razón por la que los aceptas. Así evitas dos extremos: publicar un libro roto o perseguir durante semanas una apariencia idéntica que el formato no promete.
 
-### Cuánta actividad registra el documento
+### Entregar el ebook a otra persona
 
-Un documento compartido guarda quién escribió qué y cuándo, con más detalle del que muchas personas imaginan. Según los permisos y el tipo de cuenta, colaboradores o administradores pueden ver historial, nombres y direcciones de correo de quienes participan. Antes de invitar a alguien a un documento que ya tiene conversaciones, piensa qué va a encontrar: comentarios antiguos sobre su trabajo, notas privadas o datos de terceros.
+Antes de darlo por terminado, deja que lo lea alguien que no haya visto el proceso, en su propio aparato y con sus ajustes. No le pidas opinión sobre la historia. Pídele tres tareas: llegar al capítulo cinco, abrir una nota y volver, y encontrar quién es la autora. Observa sin ayudar. Donde dude, hay un problema de navegación que tú ya no puedes ver porque conoces el archivo.
 
-Si necesitas entregar un texto sin esa historia, no basta con borrar lo visible. Exporta o crea una copia nueva, y comprueba qué conserva. Evita además usar el documento del libro para hablar de dinero, contratos o asuntos personales: esas conversaciones tienen otro lugar. Una regla simple ayuda a todos los participantes: en los comentarios se habla del texto y de nada que no quisieras que leyera quien se sume mañana.
+Pregunta después si cambió algún ajuste para leer cómoda. Si tuvo que desactivar el modo oscuro, o no consiguió ampliar la letra, registra el caso como un fallo y busca el estilo que lo provoca. Si lo leyó sin pensar en el formato, es la mejor señal que puedes obtener de una prueba pequeña, aunque no garantice lo que ocurrirá en otros aparatos.
+
+Cierra el informe con una lista breve de lo que no probaste, por ejemplo un sistema operativo, un lector de pantalla concreto o una tienda. Decirlo permite que quien publique después sepa dónde mirar y evita que una revisión parcial se presente como completa. Un informe honesto de tres entornos vale más que una afirmación general de compatibilidad que nadie comprobó.
+
+### Del ebook de prueba al ebook publicado
+
+El archivo que apruebas aquí todavía no es el que verá el comprador. La tienda puede convertirlo, añadir su cubierta y generar una muestra. Cuando publiques, descarga o abre el libro tal como se entrega y revisa de nuevo el comienzo, el índice, una nota y una imagen. Si difiere de tu prueba, anota en qué y decide si se corrige en el maestro o si depende de la tienda.
+
+Comprueba también que la descripción no prometa rasgos que el archivo no tiene, como lectura en voz alta, índice alfabético o imágenes ampliables. Sobre accesibilidad, declara solo lo que verificaste: una afirmación falsa perjudica precisamente a quien confía en ella para comprar.
 
 ## Ejemplo guiado
 
-Volvemos a Valentina y Tomás, ficticios.
+### Caso 1: la novela de Bárbara
 
-### Paso 1: una sola fuente
+Todo es ficticio.
 
-Valentina reúne los archivos sueltos. Compara los dos últimos y decide que `v2-TOMAS` contiene la corrección más reciente. La sube a su cuenta, la convierte en documento en línea y la compara con el original por recuento de palabras y de notas. Renombra: «Crónicas, texto en revisión».
+**Paso 1, mirar el archivo.** Activa los caracteres ocultos: hay filas de saltos de línea, sangrías de espacios y títulos sin estilo.
 
-### Paso 2: estructura
+**Paso 2, limpiar.** Trabaja sobre una copia. Elimina saltos repetidos y espacios iniciales con buscar y reemplazar, revisando antes de reemplazar todo, para no unir párrafos.
 
-Aplica encabezados a las crónicas. El esquema lateral muestra quince entradas. Había una crónica cuyo título estaba en negrita manual.
+**Paso 3, aplicar estilos.** Antes, el comienzo de capítulo era así:
 
-### Paso 3: permisos
+> CAPÍTULO 3, centrado y en negrita grande, seguido de seis líneas vacías y un párrafo que empieza con cinco espacios.
 
-Invita a Tomás como comentarista, para que sus cambios queden como sugerencias. A dos lectoras les da lectura. No crea enlace abierto.
+Después:
 
-### Paso 4: nombrar y enviar
+> «3. La llave del galpón», con estilo de título de nivel 1 y salto de página previo; primer párrafo sin sangría; los siguientes con sangría definida en el estilo.
 
-Nombra la versión «antes de ronda 1» y envía las instrucciones: ortografía y puntuación como sugerencias, coherencia de nombres como comentarios, plazo de dos semanas.
+El título ahora dice algo en el índice.
 
-### Paso 5: la ronda
+**Paso 4, exportar y validar.** Genera el EPUB, lo pasa por el validador y aparecen dos avisos: falta el idioma y una imagen sin descripción. Corrige en el maestro.
 
-Tomás sugiere cambios. Uno, antes y después:
+**Paso 5, probar.** Registra:
 
-> La vendedora, me dijo que no habria feria.
+| Fallo | Entorno | Causa | Arreglo |
+| --- | --- | --- | --- |
+| Separador solo al pie | Teléfono, letra grande | Línea vacía como separador | Signo visible con estilo propio |
+| Carta ilegible | Lector de tinta | Era una imagen | Convertida en texto con sangría |
+| Índice muestra «3» sin nombre | Aplicación de computador | Título partido en dos párrafos | Unido en un solo encabezado |
 
-> La vendedora me dijo que no habría feria.
+**Paso 6, repetir.** Vuelve a generar y revisa los tres puntos y una muestra del resto, porque un arreglo puede romper otra cosa.
 
-La coma entre sujeto y verbo se elimina y se añade la tilde. Comenta además: «CONSULTA: el mercado se llama La Vega en la página 3 y La Vaga en la 12, ¿cuál es?».
+### Caso 2: cuando no conviene
 
-Valentina acepta las mecánicas, rechaza una que cambiaba una expresión local y escribe en el comentario: «Es habla del barrio; la mantengo». Anota ambas decisiones en la hoja de estilo.
+Ignacio Ferrada, inventado, ha hecho un libro de observación de aves con fichas a doble página, ilustración a la izquierda, texto a la derecha y flechas que señalan detalles. Al convertirlo a texto fluido, las flechas apuntan a nada. Compara dos salidas: diseño fijo, que en un teléfono obliga a ampliar y arrastrar; o rediseño, con cada ave como una sección, imagen seguida de texto y los detalles descritos por escrito en vez de flechas. Elige rediseñar para el ebook y conservar la doble página en papel. El rediseño cuesta trabajo y produce un libro distinto, que describe así en la ficha para que nadie espere el otro.
 
-### Paso 6: cerrar
+### Caso 3: un ensayo con notas
 
-No quedan comentarios abiertos. Nombra «ronda 1 cerrada», exporta a DOCX y PDF, los abre en otro programa y revisa. En el DOCX, una tabla se ve más ancha; la corrige en la etapa siguiente y lo registra.
+Mónica Benítez, inventada, convierte un ensayo de sesenta mil palabras con 140 notas y una bibliografía. En el impreso las notas van al pie. En el primer ebook, cada llamada abre el final del libro y no hay forma de volver salvo retroceder a mano.
 
-### Segundo caso: una antología escolar
+Mira el maestro y descubre que escribió los números como superíndices sueltos y la lista de notas como texto al final. Para la máquina no había relación alguna entre ambos. Rehace las llamadas con la función de notas del procesador y vuelve a exportar. Ahora cada número lleva a su nota y hay regreso.
 
-Luciana Benítez, inventada, coordina una antología de relatos escritos por un taller de adultos. Son nueve participantes. Su primera idea es un solo documento con edición para todos.
+Después lee una muestra con la letra al máximo. Los números de llamada son difíciles de tocar cuando hay dos seguidos. Funde esas dos notas en una. Revisa las direcciones web de la bibliografía, que en pantalla estrecha se parten de forma extraña, y confirma que cada enlace funciona y que el texto visible sigue siendo comprensible. Por último, decide no rehacer el índice alfabético con enlaces en esta versión, lo declara en una nota al lector y lo deja como mejora prevista, porque prefiere decir lo que falta a fingir que la búsqueda lo reemplaza.
 
-Antes de crearlo piensa en lo que puede pasar: alguien borra el relato de otra persona sin querer, alguien corrige un texto ajeno con buena intención y alguien reenvía el enlace. Decide otra cosa. Cada autor tiene su propio documento, donde puede editar, y ella tiene acceso a todos. Cuando un relato está cerrado, lo copia al documento de la antología, al que los demás entran solo como lectores.
-
-También separa dos conversaciones. Las sugerencias sobre el texto se hacen en el documento de cada autor, donde nadie más las ve. Los acuerdos comunes, como el orden y el título, se discuten en el índice. Antes de la impresión pide a cada participante que apruebe por escrito la versión final de su relato y el uso de su nombre.
-
-El caso muestra que los permisos son también una forma de cuidar a las personas. Quien escribe por primera vez puede sentirse expuesto si todos ven cómo le corrigen. La herramienta permite diseñar quién ve qué, y esa decisión es editorial antes que técnica.
-
-### Comprobar el traspaso
-
-Retomemos a Valentina un paso más allá. Antes de entregar a quien maquetará, hace una lista corta: número de crónicas, recuento de palabras, número de notas, imágenes con su nombre de archivo y texto alternativo, y ningún comentario abierto. Entrega además los originales de las imágenes por separado, porque las insertadas en el documento pueden haber perdido calidad.
-
-La maquetadora responde que dos notas aparecen como texto suelto. Valentina abre el DOCX, confirma el fallo, lo corrige en el archivo que manda desde ahora y deja constancia en el documento en línea, que ya es solo de lectura. No reabre el documento para editarlo: sabe cuál es la fuente principal en esta etapa y la respeta.
+Su informe registra las tres decisiones con su razón. Cuando una lectora pregunte por el índice, la respuesta ya está pensada.
 
 ## Práctica
 
-**Taller: ronda completa.** Tiempo orientativo: dos horas. Materiales: tu texto de prueba, una cuenta propia y otra persona o una segunda cuenta que controles.
+### Taller: un ebook de prueba
 
-1. (15 minutos) Crea el documento con encabezados, tabla, nota e imagen.
-2. (10 minutos) Configura permisos para la otra persona y redacta instrucciones.
-3. (10 minutos) Nombra la versión inicial.
-4. (30 minutos) La otra persona sugiere al menos ocho cambios y deja tres comentarios.
-5. (20 minutos) Resuelve: acepta, rechaza y responde, anotando decisiones en `hoja-estilo.md`.
-6. (10 minutos) Nombra la versión de cierre.
-7. (25 minutos) Exporta a DOCX y PDF, abre en otro programa y registra diferencias en `verificacion.md`. Retira accesos.
+**Materiales.** Un texto propio de al menos tres capítulos, con una imagen, una nota y un separador de escena; un procesador de textos con estilos; una herramienta de conversión; un validador; tres entornos de lectura.
 
-No subas manuscritos ajenos ni datos sensibles para practicar.
+**Tiempo.** Tres a cuatro horas.
+
+1. **Copia e inspección (20 min).** Guarda el original aparte y lista los trucos manuales.
+2. **Estilos (40 min).** Define y aplica los necesarios; no más.
+3. **Navegación y notas (20 min).** Índice y enlaces de ida y vuelta.
+4. **Imagen (15 min).** Prepárala y escribe su alternativa.
+5. **Metadatos (10 min).** Título, autoría, idioma.
+6. **Exportar y validar (20 min).** Anota avisos y correcciones.
+7. **Pruebas (60 min).** Tres entornos con letra máxima, mínima y modo oscuro.
+8. **Registro y corrección (30 min).** Arregla en el maestro y vuelve a generar.
+
+**Entregables.** `maestro` con estilos, `libro-prueba.epub` e `informe-ebook.md` con entornos, versiones de las aplicaciones, fallos, causas y arreglos.
 
 ## Ejercicios
 
-### 1. Permisos
+### 1. Trucos y estructura
 
-Asigna permisos a autora, correctora, lectora de prueba y diseñadora.
+Lista cinco trucos manuales de formato y la solución con estilos de cada uno.
 
-**Criterio de aceptación:** cada permiso se justifica por la tarea. **Pista:** la diseñadora quizá solo necesita leer o una exportación.
+**Criterio de aceptación:** cada solución sobrevive a duplicar la letra. **Pista:** piensa en espacios, saltos, negritas, mayúsculas y columnas.
 
-### 2. Editar o sugerir
+### 2. Texto alternativo
 
-Clasifica cinco situaciones: errata evidente, cambio de estilo, duda de dato, reordenar párrafos, tilde acordada.
+Escribe alternativas para un retrato decorativo, un mapa con una ruta y un gráfico de ventas inventado.
 
-**Criterio de aceptación:** cada una tiene modo y razón. **Solución comentada:** la duda de dato se comenta, no se corrige por suposición.
+**Criterio:** cada una transmite la función, no solo la apariencia. **Solución comentada:** el retrato decorativo se marca como decorativo si el texto ya dice quién es; el mapa describe recorrido y puntos; el gráfico dice la tendencia y ofrece los datos.
 
-### 3. Comentario útil
+### 3. Tabla rebelde
 
-Reescribe «no me gusta» y «revisar» en comentarios que se entiendan solos.
+Convierte una tabla de seis columnas en un formato legible en teléfono.
 
-**Criterio de aceptación:** incluyen problema, evidencia y propuesta o pregunta.
+**Criterio:** no se pierde ningún dato ni la relación entre ellos. **Pista:** una ficha por fila con etiquetas repetidas.
 
-### 4. Recuperar
+### 4. Informe de fallo
 
-Borra un párrafo, nombra una versión y recupéralo sin restaurar todo.
+Redacta un reporte para quien maqueta: el índice salta mal en una aplicación.
 
-**Criterio de aceptación:** conservas los cambios posteriores. **Pista:** copia desde la versión anterior.
+**Criterio:** entorno, versión, pasos, resultado esperado y obtenido. **Pista:** evita «no funciona».
 
-### 5. Verificar exportación
+### 5. Candidato o no
 
-Exporta a dos formatos y compara.
+Decide el tipo de ebook para una novela, un poemario visual, un manual con código y un álbum infantil.
 
-**Criterio de aceptación:** registras conservación de notas, encabezados, tabla, imagen y comentarios.
+**Criterio:** una razón ligada al reflujo para cada uno. **Pista:** pregunta qué significado depende de la posición.
 
-### 6. Plan de contingencia
+### 6. Accesibilidad
 
-Escribe qué harías si pierdes el acceso a la cuenta.
+Revisa un ebook propio con la lectura en voz alta de una aplicación durante diez minutos.
 
-**Criterio de aceptación:** hay copias propias con fecha, forma de recuperar y aviso a colaboradores.
-
-### 7. Hoja de estilo
-
-A partir de diez sugerencias repetidas, escribe las decisiones en una hoja.
-
-**Criterio de aceptación:** cada fila tiene caso, decisión y ejemplo, y al menos una protege un rasgo de voz. **Pista:** agrupa las sugerencias que responden a una misma pregunta.
-
-### 8. Diseña los permisos de un grupo
-
-Cinco autoras, una coordinadora y una diseñadora preparan una revista.
-
-**Criterio de aceptación:** nadie puede modificar el texto ajeno sin que quede claro, el enlace no está abierto y se indica cuándo se retiran accesos. **Solución comentada:** documentos separados y un compilado de solo lectura es una respuesta válida, no la única.
-
-### 9. Instrucciones de ronda
-
-Redacta las instrucciones para una lectora de prueba de una novela corta.
-
-**Criterio de aceptación:** responden qué, hasta qué profundidad, en qué modo, plazo y qué queda fuera. **Pista:** una lectora de prueba informa de su experiencia; no corrige ortografía salvo que se lo pidas.
+**Criterio:** tres observaciones con propuesta. **Pista:** escucha cómo suenan separadores, siglas y notas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cambios sin rastro | Se editó creyendo sugerir | Comprobar el modo antes de escribir |
-| Texto expuesto | Enlace abierto con edición | Invitar personas concretas y revisar accesos |
-| Comentarios que nadie entiende | Sin contexto ni propuesta | Plantilla de comentario con prefijo |
-| Versión equivocada | Varias copias activas | Una fuente principal declarada |
-| Pérdida al salir | No se verificó la exportación | Abrir en otro programa y comparar |
-| Rondas sin fin | Sin cierre ni plazo | Versión nombrada y cero pendientes |
-| Historial como respaldo | Depende de la cuenta | Copias exportadas fuera del servicio |
+| Capítulos que empiezan a media pantalla | Saltos de línea como salto de página | Salto de página en el estilo |
+| Índice vacío o incompleto | Títulos sin estilo de encabezado | Aplicar niveles de título |
+| Sangrías irregulares | Espacios y tabulaciones | Sangría definida en el estilo |
+| Imagen ilegible | Rótulos pequeños pensados para papel | Rediseñar o describir en texto |
+| Letra que no se puede ampliar | Tamaño o fuente impuestos | Usar medidas relativas y no forzar |
+| Error que vuelve | Se corrigió la salida y no el maestro | Corregir el maestro y regenerar |
+| «En mi pantalla se ve bien» | Un solo entorno de prueba | Tres entornos y ajustes extremos |
 
-El error más costoso es el enlace abierto en un manuscrito inédito: el daño no se deshace una vez que alguien copió el texto. El más frecuente es editar creyendo sugerir, que quita a la autora la posibilidad de decidir cambio por cambio. Ambos se evitan mirando dos cosas antes de empezar: quién puede entrar y en qué modo estoy.
+El más grave es dar por bueno el archivo tras una sola pantalla, porque los lectores descubren lo demás. El segundo, convertir contenido en imágenes para conservar el diseño: deja fuera a quien no puede verlas y empeora la lectura de todos.
 
 ## Autoevaluación
 
-1. ¿Cuándo conviene un documento en línea?
+**1. ¿Por qué un ebook reflowable no tiene páginas estables?**
 
 <details><summary>Respuesta</summary>
 
-Cuando varias personas trabajan sobre el mismo texto y la conversación importa, y el aspecto final no es el centro.
+Porque la aplicación recompone el texto según la pantalla y los ajustes del lector. La cantidad por pantalla cambia en cada combinación.
 
 </details>
 
-2. ¿Qué diferencia sugerir de editar?
+**2. ¿Qué diferencia un título con estilo de uno con negrita grande?**
 
 <details><summary>Respuesta</summary>
 
-La sugerencia queda pendiente de aceptación y visible; la edición cambia el texto de inmediato.
+El primero declara su función: aparece en el índice y permite navegar. El segundo solo cambia la apariencia.
 
 </details>
 
-3. ¿Por qué nombrar versiones?
+**3. ¿Basta que el validador no marque errores?**
 
 <details><summary>Respuesta</summary>
 
-Para volver a hitos reconocibles sin buscar entre cambios automáticos.
+No. Comprueba la conformidad técnica, no la legibilidad, el sentido del índice ni la calidad de las alternativas.
 
 </details>
 
-4. ¿El historial es una copia de seguridad?
+**4. ¿Qué es un buen texto alternativo?**
 
 <details><summary>Respuesta</summary>
 
-No: depende del mismo servicio y cuenta. Hacen falta exportaciones guardadas aparte.
+El que transmite la función de la imagen en ese contexto, con la información que un lector vidente obtendría y que no está ya en el texto.
 
 </details>
 
-5. ¿Qué permiso darías a quien solo debe opinar?
+**5. ¿Cómo elegir tres entornos útiles?**
 
 <details><summary>Respuesta</summary>
 
-Comentarista o lector, según si debe dejar notas. No necesita editar.
+Que difieran en tamaño y tecnología de pantalla y en aplicación, y probar en cada uno ajustes extremos.
 
 </details>
 
-6. ¿Qué verificas tras exportar?
+**6. ¿Cuándo un ebook fluido no es buena idea?**
 
 <details><summary>Respuesta</summary>
 
-Encabezados, notas, tablas, imágenes, signos y el destino de comentarios y sugerencias.
+Cuando el significado depende de la posición, como en cómics, álbumes o poesía visual. Entonces se considera diseño fijo, rediseño o solo papel.
 
 </details>
 
-7. ¿Qué haces al terminar la etapa en línea?
+**7. ¿Qué costes tiene la protección contra copia?**
 
 <details><summary>Respuesta</summary>
 
-Declarar el traspaso, pasar a solo lectura, exportar, verificar y retirar accesos innecesarios.
-
-</details>
-
-8. ¿Cuándo no usarías este servicio?
-
-<details><summary>Respuesta</summary>
-
-Cuando el material exige condiciones de confidencialidad que no puedes garantizar, cuando necesitas maquetación fina o cuando no puedes depender de la conexión y no puedes probar el modo sin conexión.
+Puede limitar la lectura en ciertos dispositivos y el uso legítimo o accesible, a cambio de dificultar copias. No impide toda copia.
 
 </details>
 
@@ -414,91 +391,73 @@ Cuando el material exige condiciones de confidencialidad que no puedes garantiza
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Coedición | Co-authoring | Trabajo simultáneo de varias personas en un documento |
-| Permiso de acceso | Access permission | Lo que una persona puede hacer con un documento |
-| Modo de sugerencias | Suggesting mode | Modo en que los cambios quedan como propuestas |
-| Comentario anclado | Anchored comment | Nota ligada a un fragmento del texto |
-| Historial de versiones | Version history | Registro de estados anteriores del documento |
-| Hoja de estilo | Style sheet | Registro de decisiones de grafía y criterio de un proyecto |
-| Sincronización | Sync | Puesta al día entre la copia local y la del servidor |
-| Exportación | Export | Generación de una copia en otro formato |
+| Ebook | e-book | Libro en archivo que se lee con aplicación o dispositivo. |
+| EPUB | EPUB | Formato abierto de publicación digital mantenido por el W3C. |
+| Reflowable | reflowable | Contenido que se recompone según pantalla y ajustes. |
+| Diseño fijo | fixed layout | Publicación digital que conserva la composición de cada página. |
+| Marcado semántico | semantic markup | Indicar la función de cada elemento, no solo su aspecto. |
+| Texto alternativo | alt text | Descripción que sustituye a una imagen para quien no la ve. |
+| Archivo maestro | master file | Original único del que se generan las versiones. |
+| Validación | validation | Comprobación automática de conformidad con un estándar. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un documento compartido con comentarios, sugerencias y una versión exportada verificada.
+El artefacto es un ebook de prueba revisado en tres aplicaciones o dispositivos de lectura distintos, con su `informe-ebook.md`.
 
 Lista de verificación:
 
-- Cuenta propia y permisos mínimos, sin enlace abierto de edición.
-- Encabezados y notas correctos.
-- Versiones nombradas al inicio y al cierre.
-- Sugerencias resueltas y comentarios cerrados con decisión escrita.
-- Hoja de estilo con decisiones.
-- Exportación abierta en otro programa con registro de diferencias.
+- El maestro usa estilos y no trucos manuales.
+- El índice navega a todos los capítulos.
+- Las notas van y vuelven.
+- Cada imagen informativa tiene alternativa.
+- El idioma y los datos básicos están declarados.
+- Se validó el archivo y se anotó el resultado.
+- Tres entornos identificados, con ajustes probados.
+- Los fallos tienen causa, arreglo y nueva comprobación.
 
-Rúbrica:
-
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Ediciones sin rastro, permisos amplios o sin verificar |
-| Suficiente | Ronda completa con sugerencias, comentarios y exportación |
-| Sólido | Además, reglas escritas, versiones nombradas, hoja de estilo y accesos retirados |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Estructura | Apariencia manual | Estilos coherentes | Semántica completa y maestro reutilizable |
+| Pruebas | Una pantalla | Tres entornos | Ajustes extremos y voz alta |
+| Registro | «Se ve raro» | Fallo y arreglo | Reproducible, con causa y comprobación |
+| Accesibilidad | No considerada | Alternativas e índice | Revisión con herramienta y escucha |
 
 ## Límites
 
-La clase no enseña todas las funciones de Google Docs ni reproduce sus menús, límites o condiciones, que cambian y no se reproducen en esta clase. No cubre administración de cuentas de organización ni automatización. Otros editores en línea funcionan de modo parecido pero no igual.
+La clase no enseña a programar un EPUB desde cero ni cubre audio sincronizado, interactividad o formatos especializados. Las capacidades de las aplicaciones y los requisitos de cada tienda cambian: verificar vigencia. Una revisión con tres entornos reduce riesgos y no los elimina; no sustituye una auditoría de accesibilidad hecha por especialistas ni la prueba con personas usuarias de tecnologías de apoyo.
 
-Las convenciones de revisión varían entre editoriales: algunas exigen un procesador concreto. La inteligencia artificial integrada puede proponer reescrituras; trátala como una sugerencia sin autoridad, verifica datos y declara su uso. Sobre accesibilidad, usa encabezados reales y texto alternativo, y comprueba el archivo exportado. Sobre ética y derechos, no compartas textos de otras personas sin su permiso.
+Las convenciones tipográficas, como sangrías, comillas o rayas, varían entre lenguas y editoriales. Las obligaciones de accesibilidad dependen del país; no es asesoría legal. Si usas inteligencia artificial para escribir textos alternativos, revísalos uno por uno, porque puede describir mal o inventar. Usa solo imágenes y tipografías cuya licencia permita incrustarlas y distribuirlas en un ebook.
 
-### ¿Puedo escribir todo el libro aquí?
+### ¿Puedo convertir mi PDF de imprenta?
 
-Muchos autores lo hacen. Depende de la extensión, las imágenes y las notas. Prueba con un tramo representativo antes de decidir.
+Puedes intentarlo, pero el PDF no conserva la estructura de forma fiable y suelen aparecer líneas cortadas, encabezados repetidos y guiones. Es mejor partir del maestro.
 
-### ¿Quién es dueño de las sugerencias?
+### ¿Cuántas páginas tiene un ebook?
 
-El documento pertenece a quien lo posee en el servicio, pero los derechos sobre aportes creativos dependen de la ley aplicable y de los acuerdos. Conversa sobre créditos antes; no es asesoría legal.
-
-### ¿Qué hago si alguien borró algo importante?
-
-No sigas escribiendo encima sin mirar. Abre el historial, localiza la versión anterior al borrado y copia el fragmento, o restaura si no hay cambios posteriores que perder. Después revisa quién tiene permiso de edición y si de verdad lo necesita. Trátalo como un accidente del proceso, no como una culpa, y ajusta la regla que lo permitió.
-
-### ¿Puedo confiar en el corrector ortográfico integrado?
-
-Como primera pasada, sí; como corrección, no. Detecta muchas erratas y deja pasar otras, como una palabra válida puesta donde iba otra, y puede sugerir cambios que alteran un habla local o un nombre propio. Configura el idioma del documento, revisa sus propuestas una a una y deja las decisiones en la hoja de estilo.
-
-### ¿Sirve compartir una copia en lugar del original?
-
-Sí, cuando quieres que alguien explore o experimente sin riesgo, o cuando necesitas opiniones independientes. Nombra la copia de forma que se note, por ejemplo con la palabra «copia» y el nombre de la persona, y recuerda que sus cambios no vuelven solos al original: tendrás que trasladar a mano lo que decidas aprovechar.
-
-### ¿Qué hago si mi corrector prefiere otro programa?
-
-Probad una ida y vuelta con pocas páginas antes de decidir. Si las sugerencias y los comentarios se conservan de forma aceptable, puede trabajar en el suyo y devolver el archivo. Si no, elegid un solo lugar para esa etapa. Lo que hay que evitar es que cada uno siga en su programa y alguien tenga que juntar los cambios a ojo.
-
-### ¿Cuándo dejo de usar el documento en línea?
-
-Cuando la etapa que justificaba la colaboración termina: texto cerrado y exportado, verificado y entregado a quien sigue. A partir de ahí lo conservas como registro de decisiones, en solo lectura, junto a las copias exportadas y con una nota que diga dónde continúa el trabajo.
+No tiene un número estable. Algunas tiendas muestran una estimación o la equivalencia con una edición impresa; no la uses como referencia dentro del texto.
 
 ## Fuentes
 
-- Google, Centro de ayuda de Documentos y Drive. Qué respalda: permisos, sugerencias, historial, modo sin conexión y formatos de descarga; cambian y requieren fecha de consulta. (verificada: https://support.google.com/docs/answer/6033474?hl=en , https://support.google.com/docs/answer/190843?hl=en; consultada el 2026-12-25; verificados sugerencias e historial).
-- Google, condiciones de servicio y política de privacidad aplicables. Qué respalda: tratamiento de datos y contenido; cambian. (verificada: https://policies.google.com/terms , https://policies.google.com/privacy; consultada el 2026-12-25).
-- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: formato DOCX de exportación. (verificada: https://ecma-international.org/publications-and-standards/standards/ecma-376/; consultada el 2026-12-25).
-- W3C, especificación EPUB. Qué respalda: requisitos de un EPUB válido. (verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: estructura y alternativas textuales. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- W3C, *EPUB 3.3*, recomendación. Qué respalda: la estructura de un EPUB, su navegación y sus metadatos (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, *EPUB Accessibility 1.1*, recomendación. Qué respalda: los requisitos de accesibilidad para publicaciones EPUB (oficial; verificada: https://www.w3.org/TR/epub-a11y-11/; consultada el 2026-12-25).
+- W3C, *Web Content Accessibility Guidelines 2.2*. Qué respalda: texto alternativo, contraste y uso del color (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- W3C, EPUBCheck, validador de conformidad. Qué respalda: la comprobación técnica de archivos (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
+- DAISY Consortium, Ace y base de conocimiento sobre publicación accesible. Qué respalda: la revisión de accesibilidad y buenas prácticas (verificada: https://daisy.github.io/ace/ , https://kb.daisy.org/publishing/; consultada el 2026-12-25).
+- Amazon, pautas de publicación de Kindle. Qué respalda: la preparación de archivos para esa plataforma (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G200645680 , https://kdp.amazon.com/en_US/help/topic/G200634390; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Word y estilos y en Elegir herramientas: criterios y flujo de trabajo, y se amplía en Colaboración y control de cambios y en Copias de seguridad y gestión de archivos.
+Esta clase se apoya en Amazon KDP: flujo, políticas, ventajas y desventajas. Prepara Metadatos y descubribilidad, se retoma en EPUB, PDF y archivos y se profundiza en el bloque de publicación digital, EPUB y accesibilidad.
 
-La siguiente clase, LibreOffice, presenta una suite libre de escritorio y compara lo que ocurre al pasar documentos entre programas.
+El siguiente paso es Paperback y POD. Pasarás del texto que fluye a la página que no se mueve, donde cada milímetro cuenta y un error se imprime. Conserva tu maestro: de él saldrá también el interior impreso.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.02](../../24/02/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.04 →](../../24/04/README.md)**
+**[← Clase 24.02](../../24/02/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.04 →](../../24/04/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

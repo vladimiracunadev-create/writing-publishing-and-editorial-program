@@ -83,17 +83,17 @@ Se evalúa cada herramienta por curva de aprendizaje, control tipográfico, cola
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md).
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md).
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md).
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md).
 - Clases recomendadas:
-  - [24.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/24/01/README.md)
-  - [24.02 · Word y estilos](../classes/24/02/README.md)
-  - [24.07 · Markdown](../classes/24/07/README.md)
-  - [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)
-  - [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md)
-  - [24.14 · Adobe InDesign](../classes/24/14/README.md)
-  - [24.27 · QA digital](../classes/24/27/README.md)
-  - [24.29 · Proyecto EPUB + PDF](../classes/24/29/README.md)
+  - [25.01 · Elegir herramientas: criterios y flujo de trabajo](../classes/25/01/README.md)
+  - [25.02 · Word y estilos](../classes/25/02/README.md)
+  - [25.07 · Markdown](../classes/25/07/README.md)
+  - [25.08 · Pandoc y conversión de formatos](../classes/25/08/README.md)
+  - [25.10 · Control de versiones con Git para textos](../classes/25/10/README.md)
+  - [25.14 · Adobe InDesign](../classes/25/14/README.md)
+  - [25.27 · QA digital](../classes/25/27/README.md)
+  - [25.29 · Proyecto EPUB + PDF](../classes/25/29/README.md)
 
 ## 👥 Roles relacionados
 

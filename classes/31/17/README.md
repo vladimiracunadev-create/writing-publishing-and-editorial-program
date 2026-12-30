@@ -1,346 +1,368 @@
 <div align="center">
 
-# 📗 Clase 31.17 — Ética de la traducción: fidelidad y visibilidad del traductor
+# 📗 Clase 31.17 — Preservación digital: formatos, migración y OAIS
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 17 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 17 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.16](../../31/16/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.18 →](../../31/18/README.md)**
+**[← Clase 31.16](../../31/16/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.18 →](../../31/18/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-A lo largo de este bloque has tomado decisiones que parecían técnicas y eran morales: qué hacer con un chiste, si convertir unidades, cómo transliterar un nombre, qué declarar cuando una máquina ayudó. Traes de Traducción y derechos: licencias y contratos la distinción entre obra original y traducción, de Traducción con IA: límites y revisión humana la idea de que la responsabilidad no se delega y de Localización de libros: más allá de traducir el criterio de anotar lo que cambia. Ahora las miras juntas y preguntas qué se le debe a quién.
+En Preservación física: conservación y restauración aprendiste que un objeto de papel se degrada despacio y que su daño suele verse. Un archivo digital es distinto: no amarillea, no huele a moho, y sin embargo puede dejar de abrirse de un día para otro, o abrirse con contenido alterado sin que nadie lo note. Las razones son otras y el método también.
 
-El caso conductor es el de Camila Duarte, personaje inventado. Camila traduce una novela juvenil escrita hace varias décadas en otro idioma. En un diálogo, un adulto respetable usa una expresión despectiva hacia un grupo de personas, y la narración no la cuestiona. La editorial, preocupada, propone «suavizarla» sin decir nada. La autora ya falleció y su heredera administra los derechos. Camila tiene que decidir, y lo que decida afectará a lectores de catorce años, a la heredera, a las personas aludidas y a su propio nombre en la portada.
+De Digital publishing, EPUB y accesibilidad traes la idea de que un libro digital es un conjunto de archivos con estructura, hojas de estilo, imágenes y metadatos. De Archivística básica para editoriales, que cada documento necesita contexto y responsable. No hace falta saber programar.
 
-Vas a producir un archivo `posicion-etica.md`: un texto de una página con tu posición razonada sobre una decisión ética de traducción y sus alternativas.
+El caso es ficticio. Ediciones Marjal tiene los libros de doce años repartidos entre un disco externo, la nube personal de una antigua colaboradora y los correos de la imprenta. Cuando quiere reeditar un título de 2015, descubre que el archivo de maquetación pide una versión antigua del programa y tipografías que ya no están instaladas. El libro existe impreso; el archivo, a medias.
+
+Vas a producir `plan-preservacion-digital.md`: formatos, copias, verificación y calendario de migración para una colección pequeña.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar por qué la fidelidad admite varios sentidos y declarar cuál aplicas.
-2. Distinguir la adaptación legítima de la alteración que engaña.
-3. Argumentar una decisión sensible considerando a las distintas personas afectadas.
-4. Reconocer las condiciones materiales de quien traduce como cuestión ética.
-5. Saber qué derechos morales pueden estar en juego y cuándo pedir asesoría.
-6. Redactar una nota o prólogo que informe sin sermonear.
+1. Explicar por qué guardar un archivo no equivale a preservarlo.
+2. Elegir formatos de conservación con criterios explícitos y saber qué se pierde al convertir.
+3. Diseñar un sistema de copias en lugares y medios distintos y verificarlas con sumas de control.
+4. Describir las funciones principales del modelo OAIS y aplicarlas a una escala pequeña.
+5. Comparar migración, emulación y conservación de bits.
+6. Definir metadatos de preservación, responsables y calendario de revisión.
 
 ## Por qué importa
 
-Un libro traducido dice algo en nombre de otra persona. Si cambias lo que dijo sin avisar, pones palabras en su boca y engañas a quien lee. Si lo conservas sin pensar, puedes reproducir un daño que hoy sabes reconocer. Ninguna de las dos salidas es neutral. Y detrás hay una persona que hace el trabajo, muchas veces mal pagada o invisible.
+Buena parte de lo que una editorial produce hoy nace digital. El interior de un libro, la cubierta, la versión EPUB, los metadatos que alimentan tiendas y bibliotecas, las licencias de imágenes. Si esos archivos se pierden, se pierde la posibilidad de reimprimir, corregir, adaptar a accesibilidad, licenciar una traducción o depositar una copia. Recuperar desde un ejemplar impreso es posible, pero es caro, pierde calidad y no recupera la estructura.
+
+El peligro principal no suele ser una catástrofe espectacular, sino la suma de descuidos: un solo disco, una contraseña de alguien que se fue, un formato propietario, una copia automática que copió también el error. La preservación digital es el trabajo continuado de que un archivo siga siendo legible, auténtico y localizable.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Fidelidad | Varios sentidos posibles | Define qué se promete al lector |
-| Transparencia | Avisar de lo que cambia | Evita el engaño |
-| Visibilidad | Crédito y lugar del traductor | Reconoce autoría y responsabilidad |
-| Condiciones | Pago, plazo, derechos | Sin ellas no hay buen trabajo |
-| Textos sensibles | Daño posible de una palabra | Exige razón, no reflejo |
+| Copias | Varias, en lugares distintos | Un fallo único no destruye todo |
+| Integridad | Sumas de control periódicas | Detecta corrupción silenciosa |
+| Formatos | Documentados y ampliamente usados | Sobreviven al programa que los creó |
+| Metadatos | Describen qué es y cómo abrirlo | Sin ellos el archivo es un enigma |
+| Planificación | Se vigila la obsolescencia | Se migra antes de que sea tarde |
+| Responsabilidad | Alguien lo hace y lo registra | El esfuerzo no depende de la memoria |
 
 ## La idea, paso a paso
 
-### Qué significa ser fiel
+### Guardar no es preservar
 
-«Fidelidad» parece una palabra clara y no lo es. Puede referirse a las palabras, al sentido, al tono, al efecto en el lector o a la intención de quien escribió. A menudo chocan. Un juego de palabras conservado literalmente pierde la gracia; conservado en su efecto, pierde las palabras. Ser fiel exige decidir a qué, y decirlo.
+Guardar es colocar un archivo en algún sitio. **Preservar** es garantizar que dentro de diez o veinte años alguien pueda encontrarlo, abrirlo, entenderlo y confiar en que no ha cambiado. Son cuatro condiciones, y cada una puede fallar por separado.
 
-La fidelidad a la intención es la más resbaladiza. No siempre la conoces y, cuando la supones, corres el riesgo de atribuir a la autora lo que tú preferirías que pensara. Apóyate en el texto: qué hace ese pasaje dentro de la obra, cómo lo trata la narración, qué efecto produjo en su contexto. Si hay documentos o una persona que conozca la obra, consulta.
+Puedes tener el archivo y no encontrarlo porque se llama «doc_final3». Puedes encontrarlo y no abrirlo porque el formato exige un programa que ya no funciona. Puedes abrirlo y no entenderlo porque nadie anotó qué versión es. Puedes entenderlo y no saber si es el que se publicó. Por eso la preservación combina tecnología, descripción y organización.
 
-Contraejemplo: justificar cualquier cambio con «la autora habría querido». Es una frase que cierra la discusión sin razones.
+**Contraejemplo.** «Está en la nube» suena a resuelto. Un servicio en la nube puede sincronizar un borrado accidental, cerrar, cambiar sus condiciones o bloquear una cuenta. Puede ser una de las copias, nunca la única garantía.
 
-### El pacto con quien lee
+### Las amenazas
 
-Cuando alguien compra una novela traducida, asume un pacto implícito: que lo que lee corresponde en lo esencial a lo que escribió la autora, que los cambios inevitables están al servicio de esa correspondencia y que, si hubo una alteración de peso, se le dirá. Nadie firma ese pacto, pero su ruptura se nota cuando alguien compara las dos versiones y descubre que falta un capítulo o que un final es distinto.
+Conviene nombrarlas. El **fallo de soporte**: discos que se estropean, memorias que pierden datos. La **corrupción silenciosa**: un bit cambia y el archivo parece entero. La **obsolescencia** de formatos, programas y dispositivos. El **error humano**: borrar, sobrescribir, mover. Los **ataques**, como el cifrado malicioso. La **pérdida institucional**: cambia el personal, se cierra la empresa, caduca un contrato. Y la **pérdida de contexto**: se conserva el archivo sin saber qué es.
 
-Este pacto ayuda a resolver dudas cotidianas. Convertir grados Fahrenheit a Celsius en una receta no lo rompe: el lector espera poder cocinar. Cambiar el nombre de un plato regional por otro parecido puede no romperlo si la escena no depende de ese plato. Eliminar una relación entre dos personajes porque se considera incómoda para el mercado lo rompe: el lector cree leer una historia y le están dando otra. En cada caso, la prueba es la misma: ¿qué pensaría esa persona si lo supiera?
+Ninguna medida protege contra todas. Por eso se combinan copias, verificación, formatos, descripción y gobierno.
 
-El pacto cambia según el género. En una adaptación infantil que se anuncia como tal, se espera una versión abreviada; en una traducción de un ensayo, se espera que los argumentos lleguen completos, incluso los que el editor encuentre débiles. Presentar una versión adaptada como traducción íntegra es engañar aunque cada frase conservada sea exacta.
+### Inventariar antes de proteger
 
-### Domesticar y extrañar
+No puedes preservar lo que no sabes que tienes. El primer trabajo es un inventario: qué colecciones hay, dónde están físicamente, cuántos archivos, de qué formatos, de qué fechas, cuánto ocupan y quién los controla. Es frecuente descubrir que lo más importante está en el lugar menos previsto, como la carpeta de descargas de alguien o el adjunto de un correo de imprenta.
 
-Una vieja discusión opone dos orientaciones. **Domesticar** acerca el texto al lector de llegada: cambia referencias, suaviza la sintaxis, hace que parezca escrito aquí. **Extrañar** conserva rasgos que recuerdan que el texto viene de otra parte: nombres, costumbres, giros. El teórico Lawrence Venuti popularizó en inglés esta oposición en relación con la invisibilidad de quien traduce, defendiendo que la fluidez oculta el trabajo y la diferencia.
+Para cada grupo anota además si existe otra copia en otro sitio. Esa columna, «copia única», es la que decide la urgencia: algo valioso con copia única va primero, aunque esté en un disco nuevo. Algo repetido en varios lugares puede esperar.
 
-Ninguna es moralmente superior por definición. Domesticar puede borrar una cultura; puede también permitir que un niño disfrute un cuento. Extrañar puede respetar la diferencia; puede convertirla en decorado exótico. La pregunta útil es qué se sacrifica, quién lo sacrifica y si se avisa.
+El inventario también descubre duplicados con nombres distintos. Dos archivos con la misma huella son idénticos aunque se llamen de otra forma, y dos con nombres iguales y huellas diferentes son versiones que hay que entender antes de borrar nada. La huella es, también aquí, una herramienta para pensar.
 
-### Un caso intermedio: la marca de la época
+### Copias: la regla y su razón
 
-Imagina una novela antigua en la que un personaje femenino se presenta con expresiones que hoy suenan condescendientes, pero que no son insultos. La narración las da por naturales. Aquí la tentación de modernizar es fuerte y sutil: basta con elegir un sinónimo más neutro en veinte lugares para que la época parezca más amable de lo que fue. Ninguno de esos cambios merecería una nota por separado, y todos juntos alteran el retrato de una sociedad.
+Una guía práctica muy difundida propone tener al menos tres copias, en dos tipos de soporte o sistema, con una fuera del lugar principal, a menudo resumida como «3-2-1». No es una norma ni una garantía; es una manera de recordar la idea de fondo: las copias deben fallar de forma independiente. Dos carpetas en el mismo disco no son dos copias. Un disco en la misma mesa que el original comparte el robo, el incendio y la inundación.
 
-Este caso muestra por qué la ética no se decide frase a frase. Conviene definir el criterio para toda la obra antes de empezar, por ejemplo: «se conserva el trato propio de la época en la voz de los personajes y en el narrador, sin añadir énfasis ni atenuar». Una vez escrito, cada decisión se contrasta con él, y la desviación visible se justifica. Sin criterio previo, el texto acaba reflejando el estado de ánimo de cada jornada de trabajo.
+Algunas amenazas, como un borrado accidental o un cifrado malicioso, se propagan por las copias sincronizadas. Por eso conviene que al menos una sea difícil de modificar: desconectada o con versiones que no se pueden sobrescribir durante un tiempo.
 
-### Visibilidad: quién hizo este texto
+Además, una copia no comprobada es una suposición. Restaura de vez en cuando un archivo desde cada copia y ábrelo.
 
-La persona que traduce escribe el texto que lees. Que su nombre aparezca es, ante todo, una cuestión de hecho: responde de esas frases. Su ausencia en la portada o en los créditos oculta trabajo y responsabilidad.
+### Soportes: ninguno es eterno
 
-La visibilidad tiene varias capas: nombre en portada o en portadilla, ficha en el catálogo, mención en reseñas, biografía, posibilidad de firmar un prólogo, participación en presentaciones, inclusión en metadatos. Las prácticas varían mucho entre países y editoriales. La Recomendación de Nairobi de la UNESCO sobre la protección de quienes traducen, adoptada en 1976, sugiere entre otras cosas acuerdos escritos, remuneración equitativa, derechos limitados con precisión y mención destacada del nombre. Es una recomendación, no una ley: su aplicación depende de cada país y de cada contrato.
+Un disco duro mecánico puede fallar por el desgaste de sus piezas; una memoria de estado sólido o una tarjeta puede perder datos si se guarda sin alimentar durante mucho tiempo o se desgasta con el uso; un disco óptico puede degradarse según su fabricación y cómo se almacenó; una cinta requiere equipos específicos para leerla. No hace falta memorizar duraciones, que varían enormemente. Basta con dos hábitos: no confiar en un soporte como único depósito y renovar periódicamente, pasando los datos a un soporte nuevo y comprobando las huellas.
 
-Las **condiciones materiales** son parte de la ética. Un plazo imposible produce errores que luego se atribuyen a quien tradujo. Un pago que no permite revisar obliga a entregar sin releer. Si eres editora, tu decisión sobre tarifas y plazos es una decisión ética sobre el texto que publicas.
+La renovación no es migración. Mover los mismos bits de un disco viejo a uno nuevo no cambia el formato. Cambiar un archivo de un formato a otro sí, y por eso se documentan como eventos distintos.
 
-### Plazo, corrección y el derecho a un buen texto
+Guarda también los soportes en las condiciones que aprendiste en la clase anterior: lejos del calor, la humedad y los campos que puedan dañarlos, rotulados con lo que contienen y la fecha.
 
-Hay una dimensión poco discutida: qué puede exigir quien traduce sobre su propio trabajo una vez entregado. Cuando una editorial corrige el manuscrito sin enseñar los cambios, el texto publicado puede contener decisiones que la persona firmante no tomó y que quizá rechazaría. Es razonable pedir ver las correcciones, discutirlas y tener un plazo para revisarlas. A cambio, se responde a tiempo y se argumenta con ejemplos, no con «lo dejé así porque sí».
+### Integridad: sumas de control
 
-Esta exigencia protege también al lector. Una corrección de estilo que no ha cotejado el original puede «mejorar» una frase y cambiar su sentido, como viste en la clase de cotejo. Que quien traduce revise las pruebas no es un privilegio: es la última barrera contra un error que aparece con su nombre. Escríbelo en el contrato o, al menos, en el calendario.
+Una **suma de control** o huella es un valor calculado a partir de todo el contenido de un archivo mediante un algoritmo. Si cambia un solo carácter, la huella cambia. Guardas la huella cuando el archivo entra y la recalculas en las revisiones. Si coincide, el contenido no ha cambiado; si no, algo pasó.
 
-Si no llegas a acuerdo sobre un cambio importante, pide que conste tu posición. Retirar el nombre es un recurso extremo que depende del contrato y de la ley, y que conviene consultar antes de amenazar con él.
+![Ciclo de cuatro pasos para mantener la integridad: calcular suma de control, comparar, reparar desde una copia sana y registrar](../../../assets/diagramas/clases/31-17-2.svg)
 
-### Derechos morales
+El ciclo de la figura muestra que la verificación solo sirve si hay una copia sana desde la que reparar y si se registra lo ocurrido. Sostiene que detectar sin poder reparar es la mitad del trabajo. Deja de valer si las copias se dañaron todas antes de la primera huella: la suma compara, no adivina cómo era el original. Por eso se calcula al ingresar.
 
-El Convenio de Berna reconoce a los autores derechos que no se transfieren con los económicos: a reivindicar la paternidad de la obra y a oponerse a deformaciones o modificaciones que perjudiquen su honor o reputación. La misma norma atribuye al autor el derecho exclusivo de traducir y autorizar traducciones, y protege las traducciones como obras originales sin perjuicio de los derechos sobre el original. Cómo se aplican y cuánto duran depende de la legislación de cada país, y este es un terreno para asesoría legal.
+La huella no demuestra que el archivo sea el correcto, ni quién lo creó. Un archivo equivocado, guardado desde el principio, conservará una huella perfecta. Por eso se verifica el contenido en el ingreso: abrirlo, comparar con la versión publicada, anotar.
 
-Para esta clase, la consecuencia práctica es clara: alterar de forma sustancial un texto sin autorización puede ser un problema jurídico además de ético. La autorización de quien tiene los derechos, incluida una heredera, no es un trámite.
+### Elegir un algoritmo y guardar las huellas
 
-![Comparación en tres columnas entre los deberes hacia el original y su autoría, hacia el público lector y hacia la persona que traduce](../../../assets/diagramas/clases/31-17-1.svg)
+Las huellas se calculan con algoritmos como los de la familia SHA-2, disponibles en casi cualquier sistema. Para detectar corrupción accidental cualquier algoritmo moderno sirve; para resistir manipulaciones intencionadas conviene uno criptográfico vigente, no uno antiguo cuya debilidad se conoce. Anota siempre qué algoritmo usaste, porque una huella sin algoritmo no se puede comprobar.
 
-Las tres columnas muestran deberes que no coinciden. Un cambio que alivia a los lectores puede traicionar a la autora; uno que respeta a la autora puede exponer a un lector vulnerable; una solución rápida que ahorra costes puede recaer sobre quien traduce. No hay una columna que gane siempre. La comparación omite a las personas nombradas en el texto, que también tienen intereses.
+Guarda las huellas en un archivo de texto junto a los paquetes y también en otro lugar. Si solo viven en el mismo disco que los datos, un daño puede alterar las dos cosas. El formato puede ser tan sencillo como una línea por archivo con la huella y la ruta relativa. Así, mover el paquete entero no rompe las referencias.
 
-### Textos sensibles
+Hay que cuidar un detalle práctico: algunos programas modifican un archivo al abrirlo y guardarlo, por ejemplo actualizando metadatos, y la huella cambia sin que el contenido visible haya cambiado. Por eso los archivos archivados se abren en copias de trabajo y no se guardan encima del original.
 
-Un pasaje puede contener insultos, estereotipos, violencia o datos que hoy se consideran inaceptables. Las respuestas posibles van desde conservar tal cual hasta sustituir, omitir o contextualizar. Cada una tiene costos.
+### Formatos
 
-**Conservar** respeta el documento y muestra la época; puede dañar al lector que se ve aludido, sobre todo si es joven y no tiene contexto. **Conservar con contexto**, mediante nota, prólogo o advertencia, mantiene el texto e informa; la nota puede sobreexplicar o interrumpir. **Sustituir por un equivalente más suave** reduce el daño inmediato y altera la obra: el adulto de la novela de Camila dejaría de ser quien era. **Omitir** borra. **Modificar sin avisar** es la opción más problemática porque engaña a lectores y autoría.
+Un buen formato de conservación suele tener especificación pública, amplio uso, pocas dependencias externas, capacidad de guardar metadatos y posibilidad de validarse. Son preferencias, no certezas.
 
-Las preguntas que ordenan la decisión son: ¿qué hace ese pasaje en la obra? ¿La narración lo critica, lo celebra o lo deja pasar? ¿Quién lee y en qué contexto, por ejemplo en un aula con mediación o a solas? ¿Qué autorización tengo? ¿Qué dirían personas pertenecientes al grupo aludido?
+Para texto y documentos fijos, **PDF/A**, una variante de PDF definida en la norma ISO 19005, exige que se incrusten las tipografías y limita elementos que dependen de fuera del archivo. Para libros reflowables, **EPUB** se basa en tecnologías web abiertas y conserva estructura. Para imágenes, los formatos sin pérdida como TIFF suelen usarse como originales y los comprimidos como derivados. Para datos tabulares, texto delimitado con la codificación declarada.
 
-Sobre esto último, algunas editoriales contratan lecturas de sensibilidad: personas que señalan problemas de representación. Puede ser útil como información; no sustituye la decisión ni representa a todo un grupo. Se debe remunerar.
+Conserva además el archivo de trabajo original del programa de maquetación junto con la salida estable. El primero permite corregir mientras el programa exista; la segunda muestra cómo se publicó. Guardar solo uno deja un hueco.
 
-### Autocensura y presión del mercado
+**Límite.** PDF/A no conserva todo: un documento con elementos interactivos o multimedia puede perderlos, y el hecho de llamarse PDF/A no garantiza que cumpla. Hay programas validadores para comprobarlo.
 
-No todos los cambios se piden en voz alta. Una traductora puede suavizar algo porque imagina que la editorial no lo aceptará, porque teme una reacción en redes o porque sabe que el libro se venderá a escuelas. Esto es autocensura, y es difícil de ver porque nadie dio una orden. El antídoto es escribir la duda y plantearla a la editora en lugar de resolverla a solas.
+### Validar no es mirar
 
-La presión también puede venir de un mercado concreto: que se eliminen referencias políticas, religiosas o sexuales para que el libro se publique. Las leyes y las normas de cada país imponen restricciones reales, y quien vende derechos puede encontrarse ante la alternativa de publicar alterado o no publicar. No hay una respuesta única. Lo que sí puede exigirse es que la autora o quien tiene sus derechos sepa lo que se cambiará y lo acepte, y que el lector no reciba como íntegro lo que no lo es cuando las condiciones lo permitan. Saber dónde está tu límite, y decirlo antes de firmar, es parte del oficio.
+Abrir un archivo y ver que se muestra bien no comprueba que cumpla su especificación. Los visores toleran muchos fallos que un sistema futuro quizá no tolere. Un **validador** revisa la estructura contra las reglas del formato y produce un informe. Para PDF/A y para EPUB existen herramientas de validación; el nombre y la versión de la que uses deben quedar anotados en el registro, porque distintas versiones pueden informar cosas distintas.
 
-### La relación con la autora
+Un informe sin errores tampoco es una garantía de calidad. Un EPUB puede ser válido y tener un orden de lectura absurdo, imágenes sin texto alternativo o capítulos en el orden equivocado. La validación comprueba la forma; la revisión humana, el contenido.
 
-Cuando la autora está viva, muchas dudas se resuelven preguntando. Pregunta con precisión y ofrece alternativas: «este chiste depende de un sonido; puedo conservar el sentido literal y perder el chiste, o hacer otro chiste sobre el mismo tema; ¿qué es más importante para ti?». Explica lo que ella quizá no conozca de tu público, sin pedirle que traduzca.
+### Qué se pierde al convertir
 
-Recuerda que su opinión pesa, pero no convierte en correcto un cambio que engaña a quien lee ni puede exigir que escribas en tu idioma frases que no funcionan. La colaboración no elimina el criterio. Si discrepan en algo importante, registren el desacuerdo y decidan quién tiene la última palabra según el contrato.
+Cada conversión puede perder algo: tipografías sustituidas, saltos de línea distintos, pérdida de capas, pérdida de la estructura de encabezados, de textos alternativos de imágenes o de metadatos. Antes de migrar, define las **propiedades significativas**, es decir, lo que debe sobrevivir: el texto, el orden de lectura, las imágenes a cierta resolución, las notas enlazadas, la accesibilidad. Después compara. Una migración sin comprobación es una apuesta.
 
-### Visibilidad de la intervención
+Conserva el original aunque migres. Un conversor mejor, dentro de unos años, quizá haga un trabajo que hoy no puede.
 
-![Cuatro cuadrantes que cruzan intervención grande o pequeña con si se declara o no, para distinguir prácticas honestas de ocultas](../../../assets/diagramas/clases/31-17-3.svg)
+### Migrar, emular, conservar
 
-El eje de la derecha, declarar, cambia el juicio. Un ajuste pequeño no requiere nota: traducir es ajustar. Una adaptación grande puede ser legítima si se presenta como tal. Lo problemático es el cuarto cuadrante: un cambio grande que el lector ignora. La frontera entre «pequeño» y «grande» no es exacta; si dudas, considera si el lector se sentiría engañado al enterarse.
+![Comparación de tres estrategias de preservación: migrar a formatos nuevos, emular el entorno antiguo y conservar los bits originales](../../../assets/diagramas/clases/31-17-3.svg)
 
-### La nota de traducción
+La comparación separa tres estrategias que se complementan. La conclusión que sostiene es que conservar los bits es la base de todas: sin ellos no hay nada que migrar ni emular. Deja de valer si se piensa que hay que elegir una sola. Una editorial puede guardar los originales, migrar periódicamente la salida de lectura y, en casos raros, como un libro interactivo, documentar el entorno para emularlo.
 
-Una nota puede resolver sin traicionar. Conviene que sea breve, informativa y sin tono de reproche: qué dice el original, qué se decidió y por qué. «El original usa un término que hoy se considera despectivo; se conserva porque caracteriza al personaje» informa. «Lamentamos la ignorancia de la época» juzga sin aportar. Un prólogo puede desarrollar el contexto. En literatura infantil y juvenil, una guía para docentes puede ser más útil que una nota al pie.
+### Metadatos incrustados y metadatos externos
 
-### Ética de los datos y de las personas reales
+Algunos datos viajan dentro del archivo, como el título, el autor o el idioma en las propiedades de un PDF o en el paquete de un EPUB. Otros viven fuera, en una ficha o una base de datos. Cada lugar tiene una ventaja. Lo incrustado acompaña al archivo aunque alguien lo copie suelto; lo externo se corrige sin tocar el objeto ni cambiar su huella.
 
-En no ficción, un texto puede nombrar a personas vivas con datos personales o afirmaciones discutibles. Traducirlo y publicarlo en otro país es volver a difundirlo, donde quizá la ley de privacidad o difamación sea distinta. Consulta antes de publicar. La responsabilidad no desaparece porque las palabras fueran de otra persona.
+Una práctica sensata es incrustar lo básico, identificación y derechos, y guardar el resto fuera, relacionado por un identificador estable. Cuida que no se contradigan. Si la ficha dice que es la segunda edición y el archivo declara la primera, alguien tendrá que averiguar cuál es cierta dentro de diez años, probablemente sin la persona que lo sabía.
 
-### El reconocimiento y la remuneración como asunto de equipo
+### El modelo OAIS
 
-Una editorial pequeña puede pensar que no tiene margen para pagar bien. Tiene sin embargo decisiones a su alcance: plazos realistas, pagos en fechas acordadas, derechos cedidos con alcance y duración definidos en lugar de «todo, para siempre», reversión si el libro deja de estar disponible, ejemplares, y crédito completo. Ninguna de ellas es una cifra de tarifa, y todas cambian el equilibrio.
+**OAIS**, el modelo de referencia para un sistema abierto de información archivística, está publicado como ISO 14721; comprueba la edición vigente antes de citarlo. No es un programa ni una certificación de tu carpeta: es un vocabulario y un esquema de responsabilidades para organizaciones que se comprometen a conservar información para una comunidad.
 
-Del otro lado, quien traduce tiene obligaciones: entregar en plazo o avisar a tiempo, declarar lo que no domina, no aceptar un texto que no puede hacer con rigor, no ceder a la prisa lo que requiere verificación y señalar errores del original. La ética es recíproca. Si cada parte exige y ninguna promete, nada mejora.
+Distingue tres paquetes. El **paquete de información de entrega** es lo que envía quien produce. El **paquete de información archivística** es lo que el archivo guarda, ya enriquecido con metadatos y preparado para durar. El **paquete de difusión** es lo que recibe quien consulta. No son necesariamente los mismos archivos: el depositante puede enviar un PDF con hojas sueltas y el archivo convertirlo, describirlo y entregar otra cosa.
 
-Las asociaciones profesionales de traductores suelen publicar orientaciones de contratos y buenas prácticas, y la recomendación de la UNESCO menciona el papel de esas asociaciones para fijar estándares y ayudar a resolver disputas. Consulta la que corresponda a tu país y recuerda que no obliga por sí sola.
+También describe funciones: ingreso, almacenamiento archivístico, gestión de datos, administración, planificación de la preservación y acceso.
 
-### Traducción indirecta y pseudotraducción
+![Secuencia de cinco etapas inspiradas en OAIS: paquete de entrega, ingreso, almacenamiento, planificación de preservación y acceso](../../../assets/diagramas/clases/31-17-1.svg)
 
-Traducir desde una traducción intermedia es a veces necesario; la honestidad pide decirlo en los créditos, porque los errores y decisiones de la intermedia se heredan. La pseudotraducción, un texto original presentado como traducido, puede ser un juego literario legítimo cuando el pacto con el lector lo permite, o un fraude cuando se usa para vender prestigio ajeno.
+La figura reduce el modelo a un recorrido de un libro. Sostiene que la preservación empieza antes de guardar, en el ingreso, y que la planificación es una tarea permanente. Deja de valer como descripción de la norma, que es mucho más detallada y no es un simple flujo lineal.
 
-### Neutralidad y conflictos de interés
+### Comunidad designada
 
-Quien traduce puede tener opiniones sobre el tema del libro. Traducir un texto que te parece equivocado no es endosarlo; alterar su argumento para que te convenza sí es un abuso. Si el desacuerdo es tan grande que no puedes hacerlo con rigor, puedes declinar. Si tienes un interés personal en el contenido, como ser mencionado o competir con el autor, decláralo.
+OAIS pide pensar en la **comunidad designada**: para quién se conserva y qué sabe ya. Una comunidad de especialistas en un formato necesita menos explicación que un público general. Para Marjal, la comunidad puede ser el equipo editorial futuro y quienes investiguen la historia local. De ahí se deduce qué hay que documentar: glosar abreviaturas internas, explicar qué es cada versión, incluir las tipografías permitidas.
 
-### Cuando el error es del original
+### Metadatos de preservación
 
-Encuentras una fecha equivocada o una afirmación falsa. No la corrijas en silencio. Consulta a la autora o a la editorial, propón la corrección o una nota y deja constancia. Si no responden, decide con la editora y declara. Corregir en silencio puede alterar lo que se atribuye a la autora; reproducir sin avisar un error dañino, como una dosis, puede ser peor.
+Para cada archivo o paquete anota: identificador, título y versión, formato y versión del formato, tamaño, huella y algoritmo, fecha de ingreso, programa que lo creó, derechos, dependencias (tipografías, enlaces) y eventos, como migraciones y verificaciones. El diccionario PREMIS, mantenido por la Biblioteca del Congreso de Estados Unidos, ofrece un modelo para este tipo de metadatos. Una hoja de cálculo disciplinada es mejor que una base de datos abandonada.
 
-### Cómo razonar sin dogma
+### Organizar el paquete
 
-![Secuencia de cinco pasos para razonar una decisión ética de traducción, desde describir el pasaje hasta registrar la decisión y su razón](../../../assets/diagramas/clases/31-17-2.svg)
+Un paquete razonable de un libro puede contener: archivos de salida (PDF/A del interior y la cubierta, EPUB validado), archivos de trabajo, imágenes originales, lista de tipografías y licencias, metadatos, permisos, un archivo de texto que explique qué contiene y la lista de huellas. Los nombres sin caracteres problemáticos y una estructura estable ahorran errores.
 
-El flujo obliga a formular alternativas antes de decidir, lo que evita adoptar la primera solución cómoda. Incluye siempre la de no cambiar, porque a veces es la correcta. El paso final es registrar: una decisión escrita se puede revisar. El flujo no da la respuesta; ordena la discusión, y dos personas honestas pueden llegar a conclusiones distintas.
+### La preservación de lo que no es un libro
 
-### Cuando las respuestas se contradicen
+Un editor conserva también bases de datos de suscriptores, sitios web de promoción, pistas de audio de un audiolibro y correos de decisiones. Cada uno tiene su problema. Una base de datos vale por sus relaciones; exportarla a una tabla plana puede perder los vínculos. Un sitio web cambia todos los días y lo que se quiere conservar quizá sea una instantánea fechada. El audio necesita guardar los originales sin compresión con pérdida y las derivadas por separado.
 
-A veces dos deberes que parecen claros chocan sin salida limpia: una autora pide conservar una expresión que daña a un grupo, y la editorial de destino la quiere fuera. No hay algoritmo. Lo que ayuda es ordenar las preguntas: qué puedo demostrar y qué supongo; qué daño concreto es previsible y para quién; qué se puede reparar después y qué no; qué dice el contrato; quién tiene autoridad para decidir; qué puedo declarar al lector. Si la decisión final no es tuya, aun así te corresponde informar con claridad a quien decide, proponer alternativas y saber en qué punto dejarías el encargo. Un desacuerdo bien documentado es mejor que una concesión callada, y puede revisarse cuando cambie el contexto.
+No tienes que resolver todo a la vez. Basta con que cada tipo de contenido tenga una línea en el plan: qué se guarda, en qué forma, quién responde y qué se pierde con esa forma. Lo que no esté en el plan se acaba perdiendo por omisión.
 
-### Lo que te deben a ti y lo que debes pedir
+Para la web, además, se pueden usar servicios de archivo que capturan páginas en una fecha. Son útiles y no los controlas, así que no sustituyen una copia propia de lo esencial.
 
-La ética también protege a quien aprende. Si estás empezando, es probable que te ofrezcan traducir un libro «a cambio de visibilidad», hacer una muestra larga sin pago o entregar sin contrato porque «somos de confianza». Ninguna de estas propuestas es automáticamente un abuso, pero todas merecen una pregunta: quién usará el resultado, qué gana quien lo usa y qué queda por escrito. Una muestra breve para decidir una elección es una práctica que puede ser razonable; un capítulo completo que luego se publica sin pago es otra cosa.
+### Autenticidad
 
-Pide lo básico sin vergüenza: alcance del encargo, plazo, forma de pago, derechos cedidos, crédito y qué ocurre si el proyecto se cancela. Si la respuesta es que no hay contrato, escribe un correo que resuma lo hablado y solicita confirmación. No sustituye un contrato ni es asesoría legal, pero deja constancia. Y si no puedes aceptar las condiciones, decir que no también es cuidar el oficio y a quienes vienen después.
+La **autenticidad** es la posibilidad de confiar en que el objeto es lo que dice ser. Se apoya en la cadena de custodia: quién lo entregó, cuándo, qué se le hizo. Cada intervención se registra. Si migras un archivo, el nuevo se relaciona con el anterior y ambos quedan documentados.
 
-### Lo que puede cambiar con el tiempo
+### Calendario y responsables
 
-Una decisión ética tiene fecha. Lo que hoy parece una nota suficiente puede resultar insuficiente dentro de diez años, o excesiva; un término que se aceptaba puede volverse hiriente, y otro recuperarse con un sentido distinto. Por eso conviene escribir, junto a la decisión, el contexto en que se tomó: para qué público, en qué país, con qué autorización y con qué información. Una nueva edición puede revisar el criterio sin fingir que la anterior fue un error moral, y sin borrar el registro de lo que se publicó. Las traducciones envejecen, como viste al comienzo del bloque, y revisar el criterio ético forma parte de esa renovación. Fija en tu archivo una fecha de revisión y, cuando llegue, lee de nuevo la nota como si no la hubieras escrito tú.
+Define ritmos. Verificación de huellas: cada cierto tiempo, con mayor frecuencia para lo más valioso. Restauración de prueba: al menos una vez al año. Revisión de formatos y dependencias: anual, o cuando un programa anuncie fin de soporte. Cambio de soportes antes de que envejezcan. Revisión de accesos cuando alguien entra o sale. Cada tarea con nombre y registro.
+
+### Depender de terceros
+
+Si usas un servicio de almacenamiento o un repositorio externo, comprueba cómo salir: formato de exportación, metadatos incluidos, plazos, coste. Las condiciones cambian, así que verifica su vigencia. Un repositorio de confianza puede ser un socio; la norma ISO 16363 describe criterios para auditar la fiabilidad de repositorios digitales, útil como lista de preguntas aunque no busques certificación.
+
+### Niveles para no querer hacerlo todo de golpe
+
+Cuando el plan completo parece inalcanzable, conviene pensar en escalones. Un primer escalón puede ser saber qué tienes y tener dos copias en lugares distintos. El segundo añade huellas al ingreso y una tercera copia difícil de modificar. El tercero suma metadatos ordenados, validación de formatos y verificaciones programadas. El cuarto, vigilancia de obsolescencia, planes de migración probados y control de accesos con registro.
+
+La escala de niveles de preservación digital de la National Digital Stewardship Alliance sigue esta lógica de progreso gradual y sirve como lista para identificar qué falta. No hay obligación de llegar arriba en todo: una pequeña editorial puede decidir que el nivel adecuado para sus archivos finales es más alto que para sus materiales de promoción. Lo que importa es decidirlo, escribirlo y saber qué riesgo se acepta.
+
+### Derechos, licencias y lo que no se puede copiar
+
+Preservar implica copiar, y copiar está regulado. Una tipografía licenciada puede prohibir que la redistribuyas o que la conserves fuera de cierto equipo; una fotografía puede tener permiso solo para una edición; un programa puede no permitir instalarlo en una máquina virtual. Las excepciones legales para la conservación varían mucho entre países y suelen estar pensadas para instituciones determinadas. Depende de la ley aplicable y de las licencias, así que no des por hecho que porque el fin es conservar, está permitido.
+
+En la práctica, conserva lo que tienes derecho a conservar, documenta las dependencias que no puedes guardar y, cuando negocies contratos, pide expresamente permiso para conservar copias de preservación. Es mucho más fácil al firmar que diez años después.
+
+### Cuánto cuesta y qué se puede delegar
+
+Preservar tiene costes que no se ven en la compra del disco: tiempo de inventario, de verificación, de actualizar formatos, de atender un fallo. Estímalos antes de prometer nada. Una pequeña editorial puede hacerlo ella misma, pagar un servicio o combinar ambas cosas. Si delega, la responsabilidad no desaparece: hay que saber qué hace el proveedor, cómo lo prueba y qué ocurre si se termina el contrato.
+
+Pregunta por tres cosas concretas al contratar. Qué comprobaciones de integridad hace y si te muestra los resultados. En cuántos lugares guarda las copias y si son independientes entre sí. Y cómo recuperas todo, con metadatos, en un formato que puedas usar. Si las respuestas son vagas, anótalo como riesgo aceptado o busca otra opción.
+
+También puede haber vías institucionales. Algunos depósitos legales admiten archivos digitales y ciertas bibliotecas aceptan publicaciones de editoriales en sus repositorios. Las condiciones dependen de cada país e institución, así que conviene preguntar directamente y no suponer que el depósito sustituye tu propio plan: la institución conserva lo que recibe según sus fines, y quizá no los archivos de trabajo que tú necesitarías para reimprimir.
+
+### Un incidente que enseña
+
+Supón que alguien sobrescribe por error el archivo de cubierta de un libro con una versión a medio corregir, y que la sincronización lo replica a la nube en pocos minutos. El disco no falló, no hubo ataque y aun así dos copias quedaron mal. Lo único que salva es una versión anterior conservada o una copia que la sincronización no alcanzó, y la huella permite saber que el archivo actual no es el que se aprobó.
+
+De este caso salen tres ajustes. Los archivos aprobados se guardan en una carpeta de solo lectura, separada de la de trabajo. El servicio de almacenamiento debe conservar versiones anteriores durante un plazo conocido, cuyo alcance hay que comprobar. Y al aprobar un libro se registra la huella de sus salidas, para poder detectar más tarde cualquier sustitución. Ninguna de las tres medidas es cara, y juntas convierten un desastre en un incidente de una tarde.
+
+### Explicar el valor a quien decide
+
+La preservación es un trabajo invisible hasta que falta, y eso la hace difícil de financiar. Ayuda traducirla a preguntas que interesan a quien decide: ¿podríamos reimprimir este título mañana?, ¿cuánto tardaríamos en localizar el archivo y los permisos?, ¿qué pasaría si se rompe este disco hoy? Responder con una prueba real, como restaurar un libro concreto y cronometrarlo, persuade más que cualquier exposición sobre obsolescencia.
+
+Presenta también lo que ya está resuelto, para que la petición no parezca que todo está mal. Y pide cosas pequeñas con fecha y responsable: comprar dos soportes, reservar media jornada al trimestre, añadir una cláusula sobre copias de preservación en los contratos nuevos.
+
+Una última recomendación práctica: revisa el plan cuando cambie algo importante, como un nuevo formato de publicación, un proveedor distinto o una función que la editorial empiece a ofrecer, como el audiolibro. El plan que describía solo libros impresos quedará corto el día que aparezcan pistas de audio, y conviene ampliarlo antes de tener que improvisar.
 
 ## Ejemplo guiado
 
-### Caso 1: la expresión en la novela juvenil
+### Caso: rescatar el título de 2015
 
-El pasaje ficticio: un tío dice, sobre un vecino recién llegado, una expresión despectiva hacia su origen. La narración sigue sin comentario; capítulos después, el protagonista y el vecino se hacen amigos y el tío queda en ridículo por otra razón.
+El caso es ficticio.
 
-Paso 1, describir: la expresión caracteriza a un personaje cuyo prejuicio la trama no comenta directamente, aunque sí desmiente. Paso 2, afectados: lectores jóvenes, algunos del grupo aludido; la heredera; la editorial; Camila. Paso 3, alternativas: (a) conservar; (b) conservar con nota; (c) sustituir por un insulto genérico; (d) omitir la línea. Paso 4, costos: (a) posible daño sin contexto; (b) interrupción mínima y lectura informada; (c) se pierde que el prejuicio es contra un origen concreto, y la amistad posterior pierde sentido; (d) se rompe la trama. Paso 5: Camila propone (b), con una nota al final del libro y una guía breve para docentes, y pide autorización escrita a la heredera. Registra que la decisión se revisará en la próxima edición.
+**Paso 1. Reunir.** Nieves localiza el archivo de maquetación, un PDF de imprenta que envió el taller y una copia del libro impreso. Faltan dos tipografías.
 
-No es la única respuesta defendible. Otra persona podría sostener (c) para un público muy joven sin mediación, siempre que la heredera autorice y se declare. Lo que no puede sostener es la sustitución oculta.
+**Paso 2. Comprobar.** Abre el PDF y lo compara página por página con un ejemplar. Coinciden. Calcula la huella y la anota.
 
-### Caso 2: el crédito
+**Paso 3. Decidir.** El PDF se convierte a PDF/A y se valida; el validador avisa de una fuente no incrustada. Se corrige en la conversión usando la fuente con licencia disponible y se compara de nuevo.
 
-La editorial ofrece a Camila un contrato donde su nombre solo aparece en la página de créditos, en letra pequeña. Ella pide el nombre en portadilla y en los metadatos, y una mención en las notas de prensa. Argumenta con la responsabilidad del texto y el interés del lector en saber quién traduce. La editora responde que en la portada no hay espacio por diseño de colección. Acuerdan portadilla, metadatos y prensa. Camila lo pide por escrito. La negociación es parte de la ética: no basta con tener razón.
+**Paso 4. Archivar.** Crea un paquete con PDF original, PDF/A, maquetación, imágenes, lista de dependencias y un texto explicativo: «La maquetación requiere una versión anterior del programa; las fuentes que faltan no se redistribuyen». Copia a dos lugares.
 
-### Caso 3: la dosis equivocada
+**Paso 5. Registrar.** Ficha con huella, fechas, evento de conversión y responsable.
 
-En un libro de divulgación ficticio, el original indica una cantidad de un preparado que Camila reconoce como peligrosa. Consulta a la autora, que confirma la errata. Camila la corrige en la traducción, añade una nota en los créditos («cantidad corregida con autorización de la autora») y avisa al editor original para la siguiente impresión. Sin autorización habría detenido la publicación de ese pasaje.
+**Antes y después.** Antes: un archivo que no abre y la esperanza de que el taller lo conserve. Después: paquete verificado, con sus límites escritos.
 
-### Caso 4: traducir desde una traducción
+### Caso 1 bis: decidir qué se conserva de una edición
 
-La editorial de Camila recibe una novela escrita en una lengua para la que no encuentra traductor, y propone hacerla desde la versión inglesa. Camila expone los riesgos: la versión inglesa ya eligió, recortó y adaptó. Propone alternativas: buscar a alguien con la lengua original, aunque tarde más; o traducir desde el inglés declarando la fuente en los créditos y contratar a una persona que lea el original para revisar pasajes clave. La editora acepta la segunda por plazo. Se firma con la constancia «traducido de la versión inglesa de X» y con revisión de cuarenta páginas seleccionadas contra el original. El riesgo no desaparece: queda declarado y acotado.
+Antes de cerrar el paquete, Nieves discute con el equipo qué entra. La versión impresa definitiva entra sin duda. Las tres rondas de pruebas no necesitan preservación digital activa; las dos con correcciones significativas se archivan según la tabla de la clase de archivística. Las imágenes originales entran porque permitirían una reedición con mejor calidad. Las exportaciones intermedias de baja resolución se descartan, porque se pueden generar de nuevo a partir de los originales. La decisión queda escrita, y evita que dentro de unos años alguien tema borrar por no saber qué es cada cosa.
 
-### Caso 5: pedir a una lectora de sensibilidad
+### Caso 2: una verificación que falla
 
-Antes de cerrar la nota sobre la expresión despectiva, Camila consulta a Elsa, una lectora ficticia que pertenece a la comunidad aludida y a quien paga por su tiempo. Elsa dice que conservaría la palabra, pero que la nota propuesta explica demasiado y coloca al lector en posición de víctima. Camila reduce la nota a dos líneas y traslada el contexto a la guía para docentes. Registra que la opinión de Elsa es una voz informada, no la de toda la comunidad, y que la decisión final sigue siendo del equipo con autorización de la heredera.
+Seis meses después, una huella no coincide en una de las copias. No entra en pánico: comprueba las otras dos, que coinciden con el registro; reemplaza la dañada, vuelve a calcular y anota el incidente. Revisa la salud del disco y lo sustituye. El sistema funcionó porque había varias copias independientes y una huella anterior.
 
-### Cómo explicar una decisión a quien no traduce
+### Caso 3: un proveedor anuncia el cierre
 
-Muchas veces quien aprueba una decisión ética no lee la lengua original ni conoce el oficio. Explica en términos que pueda juzgar. Di qué dice el pasaje en palabras claras, qué función cumple, qué opciones hay, qué pierde cada una y cuál recomiendas. Evita refugiarte en la jerga o en la autoridad: «en traducción se hace así» no es una razón. Acompaña la recomendación con una versión de muestra de cada opción, para que la persona lea el efecto en lugar de imaginarlo. Y deja un tiempo para que responda. Una decisión que la editora entiende y firma es más robusta que una que aceptó por cansancio, y le permite defenderla si llega una queja.
+El siguiente escenario es ficticio. El servicio donde Marjal guardaba la copia remota avisa de que cerrará en noventa días. Como el plan preveía una salida, Nieves sabe qué hacer: descarga el contenido con la estructura de carpetas, compara las huellas con las registradas, anota diferencias y busca otro lugar. Descubre que la exportación no incluye los comentarios añadidos en la plataforma, que no estaban en los archivos. Aprende que todo lo importante debe vivir en los archivos o en la ficha, y no solo en la interfaz de un tercero.
+
+Si no hubiera existido el plan, noventa días habrían parecido muchos y se habrían convertido en una semana de urgencia al final. La prueba de salida anual, con un subconjunto pequeño, habría revelado antes la pérdida de comentarios.
 
 ## Práctica
 
-**Taller: posición razonada.** Materiales: un caso ficticio o real anonimizado, la plantilla del flujo y una persona que haga de abogada del diablo. Tiempo estimado: dos horas.
+**Materiales.** Un conjunto de entre cinco y diez archivos propios, dos ubicaciones de almacenamiento y una herramienta que calcule huellas (la mayoría de sistemas operativos la tienen).
 
-1. (15 min) Elige el caso: una expresión ofensiva, una referencia política, una errata peligrosa o un crédito negado.
-2. (20 min) Describe el pasaje y su función en la obra sin juzgar todavía.
-3. (15 min) Lista afectados y lo que cada uno se juega.
-4. (25 min) Redacta tres alternativas, incluida la de no cambiar.
-5. (20 min) Elige y argumenta, con costos aceptados.
-6. (15 min) Pide a la otra persona que ataque tu posición y responde.
-7. (10 min) Redacta la nota o la cláusula que acompañaría la decisión.
+**Tiempo.** Dos a tres horas.
 
-Entregables: `posicion-etica.md`, de una página, y `nota-al-lector.md` si tu solución la requiere.
+**Pasos.**
 
-### Antes de firmar tu posición
+1. Inventaría los archivos con formato, tamaño y programa (20 minutos).
+2. Define propiedades significativas de dos de ellos (20 minutos).
+3. Convierte uno a un formato de conservación y compara (30 minutos).
+4. Calcula huellas y guárdalas en una tabla (20 minutos).
+5. Copia a otra ubicación, verifica huellas y abre un archivo restaurado (20 minutos).
+6. Escribe calendario, responsables y plan de salida (30 minutos).
 
-Relee el texto de una página con tres preguntas. Primera: ¿alguien que sostiene lo contrario reconocería su propio argumento en tu exposición, o lo has caricaturizado? Segunda: ¿has separado lo que sabes (lo que dice el pasaje, lo que autoriza el contrato) de lo que supones (la intención de la autora, la reacción del lector)? Tercera: ¿tu solución sigue siendo defendible si se hace pública junto al original? Si alguna respuesta es no, vuelve al paso correspondiente. Una posición ética sólida no es la más segura de sí misma, sino la que muestra sus razones, admite su costo y deja abierta la puerta a corregirse si aparece información nueva, como una carta de la autora, una objeción de una persona afectada o un cambio en la ley que afecte lo que se puede publicar.
-
-### Una ficha para casos repetidos
-
-Si la editorial traduce mucho, conviene una ficha común para estos casos: fecha, obra, pasaje, alternativas, decisión, quién autorizó y qué se declaró. Al acumularse, muestran si el criterio es constante o si cambia según la prisa, el mercado o quien esté de turno. Revisarlas una vez al año ayuda a corregir sesgos y a explicar a nuevas personas cómo se decide en la casa. La ficha no contiene datos personales innecesarios ni opiniones sobre personas reales que no puedan sostenerse.
+**Entregables.** `plan-preservacion-digital.md`, `inventario-huellas.csv` y el registro de la prueba de restauración.
 
 ## Ejercicios
 
-### 1. Fieles a qué
+**1. Cuatro condiciones.** Para un archivo tuyo, di si cumple: localizable, legible, entendible, auténtico. *Criterio:* con prueba para cada una.
 
-Traduce una frase con juego de palabras de dos maneras e indica a qué es fiel cada una. **Criterio:** nombras la pérdida de cada una. *Pista:* compara efecto y palabra.
+**2. Copias.** Te dan «disco del ordenador, carpeta duplicada en el mismo disco, nube sincronizada». Di cuántas copias independientes hay. *Solución comentada:* como mucho dos sistemas, y la nube puede propagar borrados; falta una copia difícil de modificar.
 
-### 2. Ubica en la matriz
+**3. Huella.** Calcula la de un archivo, cambia una letra y vuelve a calcular. *Criterio:* explicas qué prueba y qué no.
 
-Sitúa cuatro intervenciones en los cuadrantes. **Criterio:** justificas «grande» o «pequeña» por cómo se sentiría el lector.
+**4. Pérdidas de conversión.** Convierte un documento con notas y tablas. *Criterio:* lista de lo que cambió y si era significativo. *Pista:* revisa orden de lectura y enlaces.
 
-### 3. Nota sin sermón
+**5. Calendario.** Redacta un año de tareas. *Criterio:* cada una tiene responsable y registro.
 
-Reescribe una nota que juzga para que informe. **Criterio:** dice el original, la decisión y la razón. *Solución posible:* sustituir adjetivos de condena por hechos.
+**6. Salida.** Describe cómo recuperarías tus archivos si tu proveedor cerrara. *Criterio:* pasos, formatos, plazo y lo que hoy no sabes.
 
-### 4. Crédito
-
-Redacta una petición de crédito para una editorial. **Criterio:** concreta lugares y razones y ofrece alternativa.
-
-### 5. Errata peligrosa
-
-Describe el procedimiento ante una dosis errónea. **Criterio:** consultar, autorizar, corregir, declarar y no publicar lo dudoso.
-
-### 6. Defiende lo contrario
-
-Toma tu posición y escribe la mejor defensa de la opuesta. **Criterio:** la otra persona reconocería su argumento.
-
-### 7. Criterio previo
-
-Para una novela ficticia con expresiones condescendientes de época, escribe el criterio general en tres líneas y aplícalo a dos frases inventadas. **Criterio:** la aplicación es consistente y señala qué excepción admitiría.
-
-### 8. El pacto
-
-Elige tres cambios de un mismo libro y di cuáles romperían el pacto con el lector. **Criterio:** la respuesta usa la prueba de qué pensaría el lector al saberlo y propone cómo declararlo cuando corresponda.
+**7. Contradicción de metadatos.** El archivo declara «segunda edición» y la ficha «primera». Describe cómo averiguarías cuál es correcta y cómo lo registrarías. *Criterio:* usas al menos dos evidencias y conservas la constancia de la corrección. *Pista:* compara con el ejemplar impreso y con la fecha del archivo de imprenta.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cambios que nadie declara | Se cree que la fidelidad la decide la editorial | Registrar y declarar, pedir autorización |
-| Nota que sermonea | Se confunde contexto con juicio | Informar hechos y decisión |
-| Decisión sin razón escrita | Se resolvió por incomodidad | Aplicar el flujo y registrar |
-| Traductor invisible | Costumbre de colección | Negociar crédito en contrato y metadatos |
-| Errata dañina reproducida | Fidelidad mal entendida | Consultar y corregir con autorización |
-| Consultar a una persona como portavoz de un grupo | Se busca una respuesta única | Tomarla como una voz informada, remunerada |
+| Un solo disco | Se cree que guardar basta | Copias en lugares distintos |
+| Copias que no abren | Nunca se restauraron | Prueba periódica |
+| Nadie sabe qué versión es | Sin metadatos | Ficha por paquete |
+| Archivo que no abre | Formato dependiente | Salida estable y originales |
+| Conversión que destruye notas | No se comparó | Definir propiedades y revisar |
+| Huellas solo tras el daño | No se calcularon al ingresar | Calcular en la entrada |
 
-El más grave es el primero: el engaño erosiona la confianza en toda la edición. El más habitual es la decisión sin razón escrita, que se vuelve indefendible cuando alguien pregunta.
+El más grave es tener una sola copia. El segundo, confiar en una copia que nunca se ha probado.
 
 ## Autoevaluación
 
-1. ¿Por qué «ser fiel» no basta como criterio?
+**1. ¿Por qué no basta guardar?**
 
 <details><summary>Respuesta</summary>
 
-Porque puede referirse a palabras, sentido, tono, efecto o intención, que chocan; hay que decir a cuál se prioriza y por qué.
+Porque preservar exige localizar, abrir, entender y confiar en el archivo a lo largo del tiempo.
 
 </details>
 
-2. ¿Qué diferencia una adaptación legítima de una alteración engañosa?
+**2. ¿Qué demuestra una huella igual?**
 
 <details><summary>Respuesta</summary>
 
-La autorización, la proporción y la transparencia: un cambio grande oculto engaña.
+Que el contenido no cambió respecto del momento en que se calculó. No demuestra que ese contenido fuera el correcto.
 
 </details>
 
-3. ¿Qué derechos morales reconoce Berna?
+**3. ¿Qué es la migración y su riesgo?**
 
 <details><summary>Respuesta</summary>
 
-A reivindicar la paternidad y a oponerse a deformaciones o modificaciones que perjudiquen honor o reputación; su aplicación depende de la ley de cada país.
+Convertir a un formato vigente; puede perder rasgos, por eso se comparan propiedades significativas y se conserva el original.
 
 </details>
 
-4. ¿Por qué las condiciones de pago y plazo son cuestión ética?
+**4. ¿Qué es OAIS?**
 
 <details><summary>Respuesta</summary>
 
-Porque determinan si es posible revisar y entregar un texto fiel, y si el trabajo se remunera con justicia.
+Un modelo de referencia, publicado como ISO 14721, para organizar sistemas que se comprometen a conservar información para una comunidad.
 
 </details>
 
-5. ¿Qué se pierde al sustituir un insulto específico por uno genérico?
+**5. ¿Cuáles son sus tres paquetes?**
 
 <details><summary>Respuesta</summary>
 
-La caracterización del personaje, el contexto de la época y a veces la coherencia de la trama.
+De entrega, archivístico y de difusión.
 
 </details>
 
-6. ¿Cuándo conviene una nota?
+**6. ¿Por qué una copia sincronizada no basta?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el lector necesita saber una decisión o contexto para leer con justicia; debe ser breve e informativa.
+Porque puede copiar un borrado o un cifrado malicioso. Se necesita una copia con versiones o desconectada.
 
 </details>
 
-7. ¿Qué harías con una errata que puede causar daño?
+**7. ¿Qué es la comunidad designada?**
 
 <details><summary>Respuesta</summary>
 
-Consultar, corregir con autorización y declarar; si no hay respuesta, no publicar el pasaje hasta resolver.
+El público para el que se conserva; determina cuánto contexto hay que documentar.
 
 </details>
 
-8. ¿Qué es la traducción indirecta y qué pide?
+**8. ¿Qué anotas en una migración?**
 
 <details><summary>Respuesta</summary>
 
-Traducir desde una traducción intermedia; pide declararlo porque se heredan decisiones y errores.
+Archivo de origen y destino, herramienta, fecha, responsable, comprobaciones y pérdidas detectadas.
 
 </details>
 
@@ -348,85 +370,100 @@ Traducir desde una traducción intermedia; pide declararlo porque se heredan dec
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Fidelidad | Faithfulness | Correspondencia con el original en el aspecto que se priorice |
-| Domesticación | Domestication | Acercar el texto al lector de llegada |
-| Extrañamiento | Foreignization | Conservar rasgos de la cultura de origen |
-| Visibilidad | Visibility | Presencia y reconocimiento de quien traduce |
-| Derechos morales | Moral rights | Derechos de paternidad e integridad de la obra |
-| Nota del traductor | Translator's note | Explicación de una decisión |
-| Traducción indirecta | Relay translation | Traducción desde otra traducción |
-| Pseudotraducción | Pseudotranslation | Original presentado como traducción |
-| Lectura de sensibilidad | Sensitivity reading | Revisión sobre representación de grupos |
-| Transparencia | Transparency | Informar de lo que cambió y por qué |
+| preservación digital | digital preservation | Mantener archivos legibles, auténticos y localizables |
+| suma de control | checksum | Valor que identifica el contenido de un archivo |
+| migración | migration | Conversión a un formato vigente |
+| emulación | emulation | Recreación de un entorno antiguo |
+| propiedades significativas | significant properties | Rasgos que deben sobrevivir |
+| OAIS | Open Archival Information System | Modelo de referencia de archivo |
+| paquete archivístico | archival information package | Objeto preparado para conservar |
+| obsolescencia | obsolescence | Pérdida de soporte o compatibilidad |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `posicion-etica.md`, de una página.
+El artefacto es `plan-preservacion-digital.md`.
 
-Lista de verificación:
+- [ ] Inventario con formatos y dependencias.
+- [ ] Copias en al menos dos ubicaciones independientes.
+- [ ] Huellas calculadas y guardadas.
+- [ ] Prueba de restauración registrada.
+- [ ] Calendario de verificación y migración con responsables.
+- [ ] Plan de salida de servicios externos.
 
-- Describe el pasaje y su función sin juicio prematuro.
-- Nombra a los afectados.
-- Presenta al menos tres alternativas, incluida no cambiar.
-- Dice a qué fidelidad prioriza y qué pierde.
-- Indica autorización y transparencia.
-- Reconoce una objeción fuerte y responde.
-
-Rúbrica breve:
-
-- **Insuficiente:** opinión sin alternativas ni razones, o cambio oculto como solución.
-- **Suficiente:** posición clara, alternativas y costos.
-- **Sólido:** además, distingue hecho de valoración, considera contextos de lectura y deja claro qué requiere asesoría.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Copias | Una | Varias | Independientes, probadas y con una protegida |
+| Formatos | Sin criterio | Justificados | Propiedades significativas y validación |
+| Continuidad | Acción única | Calendario | Calendario, responsables y registro |
 
 ## Límites
 
-Esta clase no da reglas universales. La ética de la traducción tiene debates vivos y las normas sociales cambian. Lo jurídico, incluidos derechos morales, privacidad y difamación, depende de la ley aplicable y no es asesoría legal. Las recomendaciones de organismos internacionales no son obligatorias salvo que un país las incorpore.
+No cubre el diseño de repositorios institucionales, la auditoría formal de confianza, la preservación de software complejo, de web o de datos de investigación. Las herramientas, formatos y servicios cambian: verifica la vigencia. Los derechos sobre tipografías, imágenes y software condicionan qué puede copiarse; depende de la ley y de las licencias. Uso de IA: no subas originales a servicios sin permiso, y no confíes en una conversión automática sin comparar.
 
-Respecto a la IA, no delegues en una herramienta una decisión sensible: puede sugerir alternativas, pero no asume responsabilidad ni conoce a tus lectores; declara su uso. En accesibilidad, las notas deben ser localizables y legibles por lectores de pantalla. Las personas de los ejemplos son inventadas.
+Accesibilidad: al migrar, comprueba que se mantengan la estructura y los textos alternativos. Ética: decide con honradez qué no podrás conservar y comunícalo.
 
-### ¿Puedo poner mi opinión sobre el libro en la nota?
+### ¿Con qué frecuencia debo verificar?
 
-La nota de traducción explica decisiones de traducción. Para opinar sobre las tesis de la obra hay otros lugares, como un prólogo firmado o un artículo, acordados con la editorial y claramente separados del texto de la autora.
+No hay una cifra válida para todos. Depende del valor, del volumen y del soporte. Lo importante es fijarla y cumplirla.
 
-### ¿Debo avisar de cada cambio?
+### ¿El papel sigue siendo útil?
 
-No. Traducir es cambiar en cada frase. Avisa de lo que altera el contenido, lo que el lector no podría suponer o lo que afecta a la obra como conjunto.
+Una copia impresa puede ayudar a recuperar contenido, pero no reemplaza los archivos ni su estructura.
 
-### ¿Qué pasa con las obras de dominio público?
+### ¿Me basta con guardar todo en PDF?
 
-Que la obra original sea libre no hace libre una traducción ajena, que puede estar protegida, ni te exime de deberes de honestidad con el lector. Las reglas de dominio público varían por país; verifica antes de publicar.
+Depende de lo que quieras recuperar. Un PDF fija la apariencia, pero no reemplaza la estructura reflowable ni los archivos de trabajo. Guarda lo que necesitarás para las tareas que puedas prever.
 
-### ¿La editorial puede imponerme un cambio?
+### ¿Y si no puedo abrir un archivo antiguo hoy?
 
-Depende del contrato y de la ley. Puedes negociar, pedir que conste tu desacuerdo o pedir que tu nombre no figure, si el acuerdo lo permite. Consulta antes de firmar.
+No lo borres. Conserva los bits, anota qué es y de dónde salió, y busca el programa o la conversión más adelante, o ayuda especializada. Perder los bits cierra cualquier posibilidad futura.
 
-### ¿Traducir un texto ofensivo me hace cómplice?
+### ¿La IA puede ayudarme a preservar?
 
-Traducir documenta; endosar es otra cosa. Importan el contexto, la finalidad y la transparencia. Si no puedes hacerlo con honestidad, declinar es legítimo.
+Puede ayudar a clasificar o a proponer descripciones de archivos, pero no sustituye las huellas, las copias ni la comprobación humana. No le entregues originales sin permiso y verifica cada descripción contra el archivo.
 
-### ¿Qué hago si me equivoqué y el libro ya salió?
+### ¿Cuántas versiones debo conservar?
 
-Reconócelo sin dramatizar. Informa a la editorial con el pasaje, el error y la corrección propuesta, valora el daño posible y pide que se corrija en la siguiente impresión y en la edición digital, que suele poder actualizarse antes. Si el error puede perjudicar a alguien, por ejemplo una dosis o una acusación falsa, no esperes a la reimpresión: pide una fe de erratas o una nota visible y asesórate. Guarda la fecha de cada aviso y anota en la ficha de casos qué pasó, qué falló en el proceso y qué comprobación añadirás. Un error corregido a la vista conserva más confianza que uno negado.
+Las que expliquen decisiones o permitan rehacer una salida publicada. Las exportaciones intermedias que se regeneran a partir de los originales pueden descartarse, con la decisión anotada.
+
+### ¿Qué relación tiene esto con la accesibilidad?
+
+Una relación directa. Los archivos estructurados, con encabezados, orden de lectura y textos alternativos, son los que más se prestan a convertirse en el futuro a formatos accesibles. Si conservas solo una imagen de cada página, quien necesite ampliar o escuchar el texto tendrá que reconstruirlo desde cero, con errores y coste. Incluir la estructura entre las propiedades significativas es, por eso, una decisión de preservación y también de acceso.
+
+### ¿Qué hago cuando alguien del equipo se va?
+
+Antes de su salida, transfiere archivos, contraseñas y conocimiento. Pide que te explique qué contiene cada carpeta que solo esa persona entiende, anótalo en el texto explicativo de los paquetes y comprueba que puedes abrirlos sin su cuenta. Revoca accesos cuando ya no sean necesarios y conserva el registro de quién hizo qué.
+
+### ¿Cómo sé que mi plan sirve?
+
+Ponlo a prueba una vez al año con un simulacro. Elige un título al azar, finge que se perdió el equipo principal y recupera desde una copia todo lo necesario para reimprimirlo: archivos, fuentes autorizadas, permisos y notas. Cronometra, anota cada obstáculo y corrige el plan. Las dificultades que aparecen suelen ser humildes, como una contraseña que solo conocía una persona o un nombre de carpeta que nadie entiende, y son precisamente las que ningún documento prevé hasta que se ensaya.
+
+### ¿Qué hago primero si hoy no tengo nada de esto?
+
+Haz una segunda copia de lo irreemplazable en otro lugar físico y ábrela para comprobar que funciona. Después anota qué contiene. Ese gesto cabe en una tarde y reduce el riesgo más grande, que es depender de un solo disco. Las huellas, los formatos y el calendario pueden llegar en las semanas siguientes, por orden de importancia de cada colección.
 
 ## Fuentes
 
-- OMPI, *Convenio de Berna para la Protección de las Obras Literarias y Artísticas*. https://www.wipo.int/wipolex/en/text/283698 Qué respalda: derecho de traducción (artículo 8), derechos morales (6 bis) y protección de traducciones (2.3). (oficial, consultada el 2026-12-26)
-- UNESCO, *Recomendación sobre la protección jurídica de los traductores y de las traducciones*, Nairobi, 1976. https://www.unesco.org/en/legal-affairs/recommendation-legal-protection-translators-and-translations-and-practical-means-improve-status Qué respalda: contratos, remuneración y mención del nombre. (oficial, consultada el 2026-12-26)
-- Federación Internacional de Traductores (FIT), Carta del Traductor. Qué respalda: deberes y derechos profesionales. (sugerida, no consultada en esta versión)
-- Venuti, Lawrence. *The Translator's Invisibility*, Routledge. Qué respalda: debate sobre domesticación, extrañamiento y visibilidad. (sugerida, no consultada en esta versión)
-- Berman, Antoine. *La traduction et la lettre ou l'auberge du lointain*, Seuil. Qué respalda: crítica de las tendencias que deforman el original. (sugerida, no consultada en esta versión)
+- ISO 14721:2025, *Space data system practices — Reference model for an open archival information system (OAIS)*. Qué respalda: paquetes, funciones y comunidad designada (sugerida, no consultada en esta versión).
+- ISO 19005, *Document management — Electronic document file format for long-term preservation (PDF/A)*. Qué respalda: la variante de PDF orientada a la conservación (sugerida, no consultada en esta versión).
+- ISO 16363, *Audit and certification of trustworthy digital repositories*. Qué respalda: preguntas para juzgar la fiabilidad de un repositorio (sugerida, no consultada en esta versión).
+- Biblioteca del Congreso de Estados Unidos, *PREMIS Data Dictionary for Preservation Metadata*. Qué respalda: metadatos y eventos de preservación (sugerida, no consultada en esta versión).
+- National Digital Stewardship Alliance, *Levels of Digital Preservation*. Qué respalda: una escala para planificar mejoras graduales (sugerida, no consultada en esta versión).
+- W3C, especificación EPUB vigente. Qué respalda: estructura de publicaciones digitales (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase retoma Traducción y derechos: licencias y contratos y se prolonga en el bloque de Ética, sostenibilidad y responsabilidad editorial. La siguiente, Mercados y territorios editoriales, baja la mirada al mapa: dónde conviene publicar un título y con qué datos, sin dejar que las cifras de un país sustituyan el conocimiento de sus lectores.
+Enlaza con Digital publishing, EPUB y accesibilidad y con Bibliotecas digitales y repositorios, donde estas ideas se aplican a colecciones de acceso público. La descripción de dependencias y eventos prolonga Archivística básica para editoriales.
+
+La siguiente clase, Persistencia de enlaces y URN, se ocupa de un problema hermano: cuando el archivo está a salvo pero la dirección por la que se llegaba a él ya no existe.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.16](../../31/16/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.18 →](../../31/18/README.md)**
+**[← Clase 31.16](../../31/16/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.18 →](../../31/18/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

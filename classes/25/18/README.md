@@ -1,345 +1,368 @@
 <div align="center">
 
-# 📗 Clase 25.18 — Pruebas de color y pruebas de máquina
+# 📗 Clase 25.18 — Illustrator, Inkscape y vectores
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 18 de 24**
+**Bloque 25 · Software y producción editorial · clase 18 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.17](../../25/17/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.19 →](../../25/19/README.md)**
+**[← Clase 25.17](../../25/17/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.19 →](../../25/19/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Acabas de preparar archivos con sangrado, resguardos, negros correctos y un lomo calculado. Sabes que el color de la pantalla no es el del papel y que una norma de intercambio evita sorpresas técnicas. Falta el paso en que alguien mira algo parecido al resultado y dice «así sí».
+En la clase sobre tratamiento de imagen trabajaste con rejillas de píxeles y viste su límite: el detalle está fijado y ampliar no lo crea. También preparaste un plano escaneado y quedó planteado que redibujarlo limpio pediría otra técnica. Esta clase es esa técnica: el **dibujo vectorial**.
 
-El caso conductor sigue siendo ficticio. Amparo Villagrán tiene en marcha dos libros en su pequeño sello: la novela *La hora de los tordos*, con una cubierta azul oscuro, y una guía ilustrada de aves de humedal en la que el color de un plumaje sirve para distinguir especies. La imprenta, inventada, le manda un correo: «Adjuntamos prueba. Dé su visto bueno hoy para entrar a máquina». El adjunto es un PDF. Amparo lo abre en su portátil, de noche, con la luz cálida de la cocina, y le parece que todo está precioso.
+El caso conductor es ficticio. Andrés Villar escribe un manual breve sobre cómo organizar un huerto comunitario. Necesita cuatro elementos gráficos: un diagrama del ciclo de rotación de cultivos, un mapa esquemático de las parcelas, un logotipo sencillo para la asociación y un dibujo lineal de un bancal elevado con sus medidas. Ha hecho el diagrama con formas en un procesador, lo ha pegado como imagen y en la prueba impresa las letras salen borrosas.
 
-Vas a producir una **hoja de aprobación de prueba** con la lista de puntos revisados, las observaciones, la decisión, la firma y la fecha. No es burocracia: es el documento que dice qué se aceptó y en qué condiciones.
+Vas a producir un diagrama vectorial exportado a PDF para la versión impresa y a SVG para el libro digital, con las fuentes convertidas en trazados o incrustadas y una decisión explicada sobre cuál de las dos cosas hiciste. Las herramientas de referencia son Illustrator, comercial, e Inkscape, de código abierto. Sus funciones y condiciones cambian y no se consultaron para esta versión; revísalas en la documentación oficial y anota la fecha.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir prueba en pantalla, prueba de color contractual, muestra digital, maquetón y prueba de máquina.
-2. Decir qué se puede y qué no se puede aprobar con cada una.
-3. Preparar unas condiciones de visión razonables y conocer sus límites.
-4. Revisar una prueba en pasadas ordenadas y anotar correcciones que no admitan dos lecturas.
-5. Decidir cuánta prueba necesita un trabajo según su riesgo.
-6. Redactar una hoja de aprobación que identifique versión, soporte, decisión y responsable.
+1. Explicar qué guarda un archivo vectorial y por qué se amplía sin perder definición.
+2. Dibujar con formas básicas y trazados de curvas controlando nodos y manejadores.
+3. Construir un diagrama legible al tamaño final y sin depender del color.
+4. Decidir entre texto vivo, texto convertido a trazados y fuente incrustada.
+5. Exportar a PDF y a SVG y comprobar cada salida fuera del programa.
+6. Escribir la descripción accesible de un gráfico.
+7. Reconocer cuándo un gráfico no debe ser vectorial.
 
 ## Por qué importa
 
-Una prueba tiene dos funciones que conviene no confundir. La primera es **detectar** lo que está mal mientras cuesta poco arreglarlo. La segunda es **fijar una referencia**: cuando la tirada llega y algo no coincide, la prueba firmada permite decir «esto es lo que acordamos». Sin ella, la discusión se reduce a recuerdos sobre cómo se veía en una pantalla que ya nadie tiene delante.
+Los libros que explican algo suelen necesitar mostrarlo: procesos, relaciones, lugares, proporciones. Un diagrama claro ahorra páginas de texto. Un diagrama borroso, con letras de tres tamaños y flechas que se cruzan, hace dudar de todo el libro.
 
-El problema auténtico es aprobar algo que no se ha visto. Quien da el visto bueno a un PDF en su portátil cree haber aprobado el libro. En realidad ha aprobado textos, posiciones y poco más: ni el papel, ni la tinta, ni el acabado, ni la encuadernación.
+Los vectores resuelven además un problema de producción: el mismo archivo sirve para media página impresa, para un cartel de la asociación y para la pantalla de un lector, sin rehacerlo. Eso solo funciona si está bien construido y si se exporta pensando en cada destino.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Prueba en pantalla | Luz emitida por un monitor | Sirve para contenido, no para color final |
-| Prueba de color | Simula una condición de impresión | Referencia acordada para el color |
-| Prueba de máquina | Usa el proceso y el papel reales | Muestra lo que las simulaciones no |
-| Maquetón | Objeto en el papel previsto | Verifica lomo, peso y apertura |
-| Condiciones de visión | La luz cambia lo que se percibe | Dos personas deben mirar igual |
-| Firma y fecha | Identifica qué y quién | Permite reclamar y aprender |
+| Descripción por trazos | Se guardan puntos, curvas y atributos | Escala sin pérdida de definición |
+| Nodos y curvas | Puntos de ancla con manejadores | Permiten formas suaves y editables |
+| Texto en gráficos | Vivo, trazado o incrustado | Decide apariencia, edición y accesibilidad |
+| Formatos PDF y SVG | Cada uno para un entorno | Afecta imprenta y libro digital |
+| Legibilidad | Tamaño, contraste y orden | Es lo que hace útil el gráfico |
 
 ## La idea, paso a paso
 
-### Qué es una prueba
+### Qué es un vector
 
-Una **prueba** es una representación anticipada del impreso que se revisa antes de producirlo. Ninguna lo anticipa todo, salvo un ejemplar fabricado exactamente como la tirada, y aun ese representa solo un momento de la producción. La pregunta útil ante cualquier prueba es doble: ¿qué muestra de verdad? y ¿qué no puede mostrar?
+Un dibujo vectorial no guarda puntos de color en una rejilla. Guarda **instrucciones**: aquí empieza una línea, pasa por aquí, curva hacia allá, termina en este punto; su grosor es este y su color es aquel. Para mostrarlo, el programa o la impresora calculan los píxeles que corresponden al tamaño elegido.
 
-Fíjate en que el programa ya usa la palabra «pruebas» para las galeradas y las pruebas de corrección del texto. Allí se corrigen erratas, cortes de línea y composición. Aquí hablamos de las pruebas de producción, que llegan cuando el texto debería estar cerrado. Si en esta fase aparecen erratas, se pueden corregir, pero algo falló antes y la corrección suele tener precio.
+Por eso al ampliar no aparecen cuadros: el cálculo se rehace para el nuevo tamaño. Un círculo sigue siendo un círculo.
 
-### La prueba en pantalla
+![Comparación entre una imagen de píxeles y un dibujo vectorial al ampliarlos, con lo que cada uno conserva y lo que pierde](../../../assets/diagramas/clases/25-18-1.svg)
 
-El taller o tú mismo generáis un PDF tal como irá a la plancha, a veces tal como queda impuesto. En inglés se habla de *soft proof* cuando la pantalla intenta simular el resultado, y de *PDF proof* cuando simplemente se envía el archivo.
+La comparación explica la diferencia de raíz. No implica que el vector sea mejor para todo: una fotografía tiene millones de variaciones que no se describen bien con trazos, y convertirla en vector produce un resultado distinto, parecido a un cartel. Tampoco significa que un archivo llamado vectorial lo sea entero; puede contener una imagen de píxeles dentro, y esa parte se comporta como tal.
 
-Sirve para comprobar que es la versión correcta, que no faltan páginas, que las fuentes no se sustituyeron, que las imágenes están en su sitio, que el orden y la paridad son los previstos y que no ha desaparecido nada por sobreimpresión. Es rápida, barata y se comparte con facilidad.
+Para comprobarlo, amplía mucho en un visor. Si los bordes siguen nítidos, hay vectores; si se convierten en escalones, hay píxeles.
 
-No sirve para aprobar el color, salvo que se den condiciones que casi nunca se tienen en casa: un monitor de calidad, calibrado y perfilado, un programa que simule la condición de impresión y una luz ambiente controlada. Incluso entonces, la pantalla emite luz y el papel la refleja. Un monitor brillante hace que las sombras parezcan más abiertas y los colores más vivos de lo que serán sobre un papel no estucado.
+### Formas, trazados, nodos
 
-### La prueba de color
+Los programas ofrecen **formas básicas**: rectángulos, elipses, polígonos, líneas. Con ellas se construye buena parte de un diagrama.
 
-Una **prueba de color contractual**, en inglés *contract proof*, es una impresión hecha en un equipo calibrado para simular el comportamiento de una condición de impresión concreta, con un perfil declarado. Se llama contractual porque las partes acuerdan usarla como referencia del color que se debe alcanzar. La familia de normas ISO 12647 incluye requisitos para este tipo de pruebas, y muchas llevan una tira de control con parches medibles y una etiqueta con la condición simulada, la fecha y el resultado de la medición.
+Para lo demás está el **trazado**, una línea definida por **nodos**, o puntos de ancla. Entre dos nodos el segmento puede ser recto o curvo. Las curvas se controlan con **manejadores**, unas palancas que salen del nodo y marcan en qué dirección y con cuánta fuerza sale la curva. Se llaman **curvas de Bézier**.
 
-Que un papel brillante salga de una impresora con buena pinta no lo convierte en prueba contractual. Pregunta: ¿qué perfil simula?, ¿está verificada?, ¿con qué tolerancias? Si la respuesta es que es una impresión orientativa, trátala como tal.
+Dos reglas prácticas evitan el aspecto tembloroso de los primeros dibujos. Usa **los menos nodos posibles**: una curva suave con dos nodos bien puestos es mejor que una con diez. Y coloca los nodos en los extremos de las curvas, donde cambian de dirección, no en medio de una panza.
 
-Qué muestra: la apariencia aproximada del color en esa condición, las relaciones entre imágenes, las dominantes, el detalle en sombras y luces. Qué no muestra: el papel exacto, porque usa un soporte propio que simula el tono; la trama real; el comportamiento del acabado; las variaciones a lo largo de la tirada; el repintado. Y si el archivo se prepara para una condición y se imprime en otra, la prueba simula la condición equivocada con toda fidelidad.
+Cada trazado tiene un **relleno**, el color de su interior, y un **contorno**, la línea. El contorno tiene grosor, forma de los extremos y de las esquinas, y puede ser discontinuo. El grosor es una fuente de problemas cuando se escala: hay que decidir si al reducir el dibujo los contornos se reducen con él o conservan su grosor. Comprueba esa opción en tu programa.
 
-### La muestra digital del taller
+Las imprentas suelen indicar un **grosor mínimo de línea** que pueden reproducir con seguridad. Una línea muy fina puede verse en pantalla, porque el monitor siempre dibuja al menos un píxel, y desaparecer en papel. Pregunta el valor y no uses contornos de grosor cero o «el más fino posible».
 
-Muchas imprentas ofrecen una impresión en una máquina digital de oficina técnica, barata, para ver el libro montado. Es útil para leer en papel, comprobar paginación y notar errores que en pantalla pasan. El color no es comparable con el de la tirada en offset. El error habitual es pedir correcciones de color sobre ella: se retoca el archivo para compensar una máquina que no va a imprimirlo, y la tirada sale desviada en sentido contrario.
+Las operaciones **booleanas** combinan formas: unir, restar, intersecar. Con un círculo y un rectángulo restado se hace una puerta de arco. Son más precisas que dibujar a mano la forma final.
 
-### El plóter y la imposición
+### Alinear, distribuir y agrupar
 
-En el flujo offset es frecuente una prueba de imposición, a veces llamada plóter o por nombres locales como ozálida, heredados de técnicas antiguas. Muestra los pliegos como se plegarán, en baja calidad de color. Sirve para verificar orden, posición, cortes y compensaciones. Es la última ocasión de ver que la página 97 está donde debe.
+Un diagrama se ve profesional cuando las cosas que deben estar alineadas lo están. Usa las órdenes de **alinear** y **distribuir**, las guías y el ajuste a la rejilla. El ojo detecta diferencias pequeñas aunque no sepa nombrarlas.
 
-### La prueba de máquina
+**Agrupa** lo que va junto, como una caja y su texto, y usa **capas** para separar, por ejemplo, el fondo, las formas, las flechas y los rótulos. Nombrar capas parece burocracia hasta que hay que traducir los rótulos a otro idioma y basta con sustituir una capa.
 
-La **prueba de máquina**, en inglés *press proof* o *wet proof*, se imprime con tintas, papel y un proceso iguales o muy próximos a los de la tirada. Muestra lo que ninguna simulación muestra del todo: cómo absorbe ese papel, cuánto engorda el punto, cómo se comporta un color directo, si el negro enriquecido tiene la profundidad esperada.
+### Un diagrama empieza por una frase
 
-Cuesta mucho, porque exige preparar la máquina para unas pocas hojas, y por eso se reserva para libros de arte, fotografía, catálogos con fidelidad de color exigida o tiradas grandes. A veces se sustituye por el **control a pie de máquina**: quien encarga asiste al arranque y firma una hoja de la propia tirada. Allí solo se pueden hacer ajustes de máquina, como carga de tinta en zonas. No se rediseña nada, cada minuto de máquina parada se paga y mover la tinta para mejorar una imagen afecta a otras que comparten la misma banda del pliego.
+Antes de dibujar, escribe en una frase qué debe entender el lector. Para Andrés: «Cada parcela recibe una familia de cultivos distinta cada temporada y el ciclo vuelve a empezar al cuarto periodo». Esa frase decide la forma: hay un ciclo, hay cuatro momentos, hay un orden.
 
-![Comparación entre la prueba en pantalla, la prueba de color contractual y la prueba de máquina según lo que permiten aprobar](../../../assets/diagramas/clases/25-18-1.svg)
+Si no puedes escribir la frase, el problema no se arregla con diseño.
 
-La comparación ordena las tres pruebas principales por la pregunta que contestan. La conclusión es que no se sustituyen: aprobar el contenido no aprueba el color, y aprobar el color no aprueba el comportamiento del objeto. La frontera se difumina en impresión digital e impresión bajo demanda, donde el primer ejemplar fabricado es a la vez prueba de máquina y de encuadernación.
+![Seis pasos en secuencia para hacer un diagrama vectorial: decidir qué muestra, bocetar, construir, rotular, probar al tamaño final y exportar en dos formatos](../../../assets/diagramas/clases/25-18-2.svg)
 
-### El maquetón y la muestra de encuadernación
+El recorrido pone el boceto antes de las herramientas y la prueba antes de la exportación final. La prueba reducida y en gris es la que más correcciones provoca. El esquema supone un diagrama de autor; si el gráfico representa datos, hay además que verificar los datos y la escala, algo que la figura no muestra.
 
-El **maquetón en blanco** es el libro con el papel, el número de páginas y la encuadernación previstos, sin imprimir. Permite medir el lomo real, pesar, abrir y ver si el formato y el grosor se llevan bien. Las muestras de acabado permiten tocar un laminado o ver un estampado sobre la cartulina y el color elegidos, o al menos sobre uno parecido.
+### Legibilidad: tamaño, contraste y color
 
-Ninguna prueba de color dice nada sobre si el libro abre bien o si el laminado cambia el azul. Los laminados modifican la apariencia: el brillante suele intensificar y el mate suavizar o velar los tonos oscuros. Si el color de cubierta es crítico, pide ver una muestra laminada.
+Un rótulo legible a tamaño de pantalla completa puede ser microscópico a media página. **Diseña al tamaño final**: crea el lienzo con las medidas que tendrá en el libro y escribe el texto con el cuerpo que se imprimirá. Si luego reduces el gráfico al 60 %, un texto de diez puntos queda en seis.
 
-### Qué se aprueba con cada una
+El **contraste** entre texto y fondo debe ser claro. Y el color nunca puede ser la única señal: en un libro en una tinta, en un lector de tinta electrónica o para una persona que no distingue ciertos colores, «las parcelas verdes» y «las rojas» pueden ser iguales. Añade una diferencia de forma, de trama, de grosor o, mejor, un rótulo.
 
-| Aspecto | Pantalla | Prueba de color | Maquetón | Máquina o primer ejemplar |
-| --- | --- | --- | --- | --- |
-| Texto y versión | Sí | Parcial | No | Sí, ya tarde |
-| Color | No, salvo control estricto | Sí, simulado | No | Sí |
-| Lomo y apertura | No | No | Sí | Sí |
-| Acabado | No | No | Con muestra | Si lo incluye |
-| Orden de pliegos | Con vista impuesta | No | No | Sí |
+Prueba el gráfico en gris: imprímelo o conviértelo y mira si aún se entiende.
 
-Usa la tabla como recordatorio de que cada columna deja huecos. La hoja de aprobación debe decir qué columna estás firmando.
+El **orden de lectura** visual también cuenta. En una lengua que se lee de izquierda a derecha, se espera que un proceso avance así o de arriba abajo. Un ciclo se dibuja en el sentido de las agujas del reloj por costumbre; si lo haces al revés, ten un motivo. Y numera los pasos cuando el orden importe.
 
-### La luz y el ojo
+Las **flechas** deben significar siempre lo mismo. Si unas indican secuencia y otras causa, dibújalas distintas y explícalo, o separa en dos diagramas.
 
-El color percibido depende de la luz que llega al papel, del entorno y de quien mira. Dos impresos pueden coincidir bajo una lámpara y diferir bajo otra; se llama **metamerismo**. Por eso el sector usa condiciones normalizadas de observación: la norma ISO 3664 especifica, para artes gráficas y fotografía, una iluminación de referencia basada en el iluminante D50, con un nivel y un entorno controlados.
+### Mapas esquemáticos
 
-Probablemente no tengas una cabina de luz. Puedes, al menos, mirar la prueba y los originales juntos, con la misma luz, preferiblemente luz de día indirecta, sin paredes de colores vivos cerca, sin sol directo y no de noche bajo una bombilla cálida. Declara en la hoja dónde miraste. No es lo mismo que una condición normalizada y no conviene presentarlo así.
+Un mapa de parcelas no necesita la precisión de un plano técnico, pero sí coherencia. Decide primero qué pregunta responde. «¿Dónde está mi parcela y por dónde llego al agua?» pide parcelas numeradas, el grifo, las entradas y los caminos. No pide cada árbol.
 
-El ojo además se adapta. Tras mirar un rato una imagen con dominante, deja de verla. Descansa, pon al lado un blanco y un gris neutro, y compara en vez de juzgar de memoria. Algunas personas perciben los colores de forma distinta; en trabajos críticos, que mire más de una.
+**Esquematizar es elegir qué omitir.** Di al lector lo que has hecho: una línea como «croquis no a escala» evita que alguien mida sobre él. Si el mapa sí está a escala, incluye una barra de escala gráfica, que sigue siendo cierta cuando el dibujo se amplía o reduce, mientras que un texto como «1:100» deja de serlo en cuanto cambia el tamaño de la página o de la pantalla.
 
-Hay otro fenómeno que confunde: muchas tintas cambian al secar, sobre todo en papeles no estucados, donde los colores pierden intensidad y brillo pasadas unas horas. Una hoja recién impresa no es exactamente lo que recibirás.
+Incluye la orientación si ayuda a ubicarse, con una señal del norte o, a veces mejor para el lector local, el nombre de la calle que queda a cada lado. Los símbolos se explican en una **leyenda** próxima, y cada símbolo se usa para una sola cosa. Si puedes rotular directamente sobre el objeto, hazlo: ir y venir a la leyenda cansa.
 
-### El color como medida
+Si partes de un mapa publicado o de una imagen de un servicio de mapas, revisa sus condiciones de uso antes de calcar. Que se vea en una pantalla no autoriza a reproducirlo. Y piensa en la privacidad: un mapa que indica quién cultiva cada parcela junto a la dirección exacta del huerto quizá diga más de lo que las personas quieren.
 
-Los talleres miden el color con densitómetros y espectrofotómetros y expresan diferencias con valores llamados **delta E**. Un valor pequeño indica colores próximos. Cuánto es aceptable depende de la norma que se aplique, del tipo de color y del acuerdo entre las partes. No necesitas calcularlo, pero sí saber que se puede acordar una tolerancia medible para un color de marca, y que sin acuerdo la palabra «igual» significa cosas distintas para cada uno.
+### Un logotipo sencillo
 
-Ningún proceso reproduce exactamente el mismo color en todas las hojas. Si un tono es decisivo, dilo antes de cotizar, pide un color directo si procede y pregunta qué tolerancia pueden garantizar.
+El logotipo es el caso donde el vector es casi obligatorio, porque se usará en una lomera, en un cartel y en una camiseta. La prueba decisiva es doble: que se reconozca muy pequeño y que funcione en una sola tinta.
 
-### Cómo mirar: una pasada para cada cosa
+Construye con pocas formas. Evita líneas finas y detalles que se cierren al reducir. Prepara al menos una versión en negro y otra en blanco sobre fondo oscuro. Define un área libre alrededor para que no se pegue a otros elementos, y anota la fuente si incluye texto. Para el logotipo sí suele convenir entregar una copia con el texto trazado, porque lo usarán personas sin tu fuente.
 
-Quien lo mira todo a la vez no ve casi nada. Haz pasadas separadas.
+No tomes un icono de una biblioteca gráfica sin leer su licencia; muchas permiten usarlo en un documento y no como marca. Y antes de darlo por propio, comprueba que no se parece demasiado a una marca conocida. Para registrarlo o protegerlo hace falta asesoramiento según la ley aplicable.
 
-La primera es de **identidad**: versión del archivo, título, número de páginas, papel y condición de la prueba. La segunda, de **integridad**: que estén todas las páginas, imágenes, notas y folios. La tercera, de **posición y corte**: resguardos, lomo, dobleces, elementos cerca del borde. La cuarta, de **color e imagen**: dominantes, sombras empastadas, luces quemadas, coherencia entre fotos, los pocos colores críticos comparados con su referencia. La quinta, de **datos**: ISBN, código de barras escaneado, precio si va impreso, nombres propios de la cubierta, créditos. La sexta, de **conjunto**: aléjate y mira la cubierta como la vería alguien en una mesa de librería.
+### Un dibujo técnico sencillo con medidas
 
-Los errores grandes son los que más se escapan. Un título con una letra cambiada en cubierta puede pasar cinco revisiones porque todos leen lo que esperan leer. Pide a alguien que no conozca el libro que deletree la cubierta.
+El bancal elevado es un dibujo de línea que además informa de medidas. Aquí la consistencia es la regla. Elige una vista, por ejemplo alzado frontal o una perspectiva simple, y no mezcles. Dibuja con las proporciones reales, usando las coordenadas del programa: si el bancal mide 120 por 80 centímetros, dibuja en proporción 120 a 80.
 
-### Cómo marcar
+Las **cotas** son las líneas que indican una medida, con marcas en sus extremos y el número. Se colocan fuera del objeto, sin cruzar otras, todas con la misma unidad y con el mismo estilo. Pon la unidad una vez o en cada cota, pero sin ambigüedad. Un lector que va a comprar madera confiará en esos números, así que verifícalos contra el objeto o el plano original y pide a otra persona que los lea. Un error de cota no se ve como un error de diseño: parece un dato.
 
-Una corrección útil dice dónde, qué pasa y qué se espera. «Mejorar la foto» no es una corrección. «Página 34, imagen superior: el pecho del ave se ve anaranjado; en el original aprobado es ocre apagado» sí lo es. Evita dar instrucciones técnicas que no domines, como porcentajes de tinta: describe el resultado y deja que quien sabe elija el medio.
+Usa dos grosores, uno para los bordes visibles y otro más fino para cotas y líneas auxiliares, ambos por encima del mínimo que imprima tu máquina.
 
-Clasifica además cada cambio: error del archivo que entregaste, fallo del taller al procesar o cambio de opinión. La distinción decide quién paga y enseña dónde mejorar tu proceso.
+### El texto dentro de un vector
 
-![Ciclo de cinco pasos desde recibir la prueba hasta pedir la siguiente o dar la aprobación](../../../assets/diagramas/clases/25-18-2.svg)
+Aquí hay una decisión con consecuencias.
 
-El ciclo muestra que una ronda termina en una decisión explícita, y la conclusión es que «lo he visto» no es una de las opciones. El ciclo debe tener salida: fija de antemano cuántas rondas caben en el plazo y el presupuesto, porque cada vuelta cuesta días.
+![Comparación de tres formas de tratar el texto de un gráfico vectorial: como texto vivo, convertido a trazados o con la fuente incrustada](../../../assets/diagramas/clases/25-18-3.svg)
 
-### Las tres decisiones
+Con **texto vivo**, puedes corregir una errata o traducir en un minuto. Si el archivo se abre donde falta la fuente, se sustituye y las medidas cambian: un rótulo se sale de su caja. **Convertir a trazados**, también llamado convertir a contornos o a curvas, transforma cada letra en una forma. Se ve igual en todas partes, pero deja de ser texto: no se busca, no lo lee un lector de pantalla, no se corrige sin rehacer y a cuerpos pequeños puede verse algo más grueso en pantalla. **Incrustar la fuente** conserva el texto y su aspecto, siempre que el formato lo permita y la licencia lo autorice.
 
-**Aprobado** significa que se puede producir tal cual. **Aprobado con cambios** significa que se hagan esas correcciones y se produzca sin volver a enseñarlas; úsalo solo para cambios inequívocos y sin efectos en otras partes. **Nueva prueba** significa que quieres verlo otra vez. Si un cambio puede recomponer líneas, mover páginas, alterar el lomo o afectar al color, pide nueva prueba.
+La figura no dicta una respuesta. La práctica que protege es esta: **conserva siempre el archivo maestro con texto vivo** y convierte, si hace falta, solo una copia de salida. Si conviertes en el maestro y guardas, has perdido la posibilidad de corregir.
 
-La urgencia es el enemigo. La frase «hay que aprobar hoy» suele ser cierta respecto al turno de máquina y falsa respecto a las consecuencias: el turno se puede mover con un coste, la tirada mal impresa no. Si no puedes revisar, dilo y pregunta qué fecha nueva queda.
+Para PDF de imprenta lo habitual es incrustar. Algunas imprentas o casos, como un logotipo que circulará por muchas manos, aconsejan trazados. Para SVG dentro de un EPUB, el soporte de fuentes varía según el lector; prueba las dos opciones. Si conviertes a trazados en SVG, compensa la pérdida de texto con descripción accesible.
 
-### Cuánta prueba necesita un trabajo
+### Jerarquía dentro del gráfico
 
-![Cuatro cuadrantes que cruzan la exigencia de color con el riesgo económico para sugerir qué prueba pedir](../../../assets/diagramas/clases/25-18-3.svg)
+No todo en un diagrama pesa igual. El lector mira primero lo más grande, lo más oscuro o lo más aislado. Si eso no coincide con lo importante, el gráfico guía mal. Decide tres niveles como máximo: lo principal, lo secundario y lo auxiliar.
 
-La matriz propone gradar el gasto según dos preguntas: cuánto importa el color y cuánto se perdería si sale mal. La conclusión es que no todos los libros merecen la misma prueba y que renunciar a una es una decisión, no un olvido. Los cuadrantes son orientaciones; una tirada corta de un catálogo de artista es barata y, sin embargo, irreparable para quien lo encargó.
+En el ciclo de cultivos lo principal son las cuatro familias y el sentido del giro. Lo secundario, el número de temporada. Lo auxiliar, una nota sobre el descanso del suelo. A cada nivel le corresponde un tratamiento constante: contorno más grueso y letra algo mayor para lo principal; contorno fino y letra normal para lo secundario; letra menor, sin caja, para lo auxiliar, siempre que siga siendo legible.
 
-Ten en cuenta que en los servicios de impresión bajo demanda la prueba suele ser un ejemplar que pides y pagas, y que cada reposición futura se fabrica por separado, con variaciones posibles. Las condiciones sobre pruebas, plazos y reclamaciones de cada servicio son políticas comerciales: cambian, no se consultaron para esta versión, y debes leerlas y anotar la fecha.
+El espacio en blanco también ordena. Las cosas cercanas se leen como relacionadas y las separadas como independientes. Si el número de una temporada queda a la misma distancia de dos cajas, nadie sabe a cuál pertenece. Acércalo claramente a la suya. Muchos problemas que se intentan resolver con líneas, recuadros o colores se resuelven moviendo las cosas.
 
-### La firma como referencia
+Una prueba rápida: entorna los ojos o reduce la vista hasta que no puedas leer. Las manchas que sigan destacando son lo que el lector verá primero. Si destaca una flecha decorativa o el borde de un fondo, quítale peso.
 
-La firma y la fecha no son un adorno. Identifican quién tenía autoridad para aprobar, sobre qué objeto y cuándo. Escribe la identificación también en la propia prueba física y guárdala protegida de la luz. Haz que el taller conserve o reciba copia. Una aprobación por correo puede ser suficiente para trabajar, siempre que mencione el archivo exacto; el valor legal de cada forma de aprobación depende del contrato y de la ley aplicable, y esto no es asesoría legal.
+### Color en vectores
 
-Ten claro también lo que la firma te quita. Si apruebas una prueba con una errata y la tirada la reproduce, el taller ha cumplido. Aprobar es asumir lo visible. Si algo no se podía ver en esa prueba, no lo has aprobado, y conviene que la hoja lo diga.
+Define los colores como muestras con nombre y aplícalas, para cambiarlos en un solo lugar. Para imprenta a color, acuerda si trabajas en valores de cuatricromía o si entregas en color de pantalla y convierten ellos. Las **tintas planas** son tintas premezcladas, con referencias de catálogo, útiles para logotipos con color exacto; encarecen y complican, así que úsalas solo con acuerdo.
 
-### Los interiores en negro también se prueban
+En interior a una tinta, los porcentajes de gris muy bajos pueden desaparecer y los muy altos empastarse junto a texto negro. Usa pocos grises y bien separados.
 
-Se habla de pruebas de color como si un libro de una sola tinta no tuviera nada que verificar. Tiene bastante. Una fotografía convertida a escala de grises puede verse rica en pantalla y quedar plana y oscura en un papel no estucado, porque la trama crece al absorberse la tinta. Un mapa que distinguía ríos y caminos por su color puede volverse, en negro, una maraña de líneas idénticas. Una tabla con filas sombreadas al 5 por ciento puede perder el sombreado, y una al 40, tragarse el texto que lleva encima.
+Las **transparencias** y efectos como sombras pueden comportarse de forma distinta según la norma de PDF elegida. Un diagrama de libro casi nunca los necesita.
 
-Para comprobarlo, pide una muestra de dos o tres páginas difíciles en el papel previsto, o al menos en uno parecido, y decláralo. Elige las peores: la foto más oscura, la más clara, la tabla más densa, el cuerpo más pequeño, el filete más fino. Si esas funcionan, es razonable esperar que el resto también. Probar la página bonita no informa de nada.
+Cuidado con la **sobreimpresión**, un atributo que hace que una tinta se imprima encima de otra sin reservar el fondo. Aplicada a un elemento blanco, lo hace desaparecer al imprimir. Revisa la vista de sobreimpresión si tu programa o tu visor la ofrece.
 
-Con la letra ocurre algo parecido. Una familia de trazos muy delgados puede romperse en una impresión ligera, y una de ojo pequeño, empastarse en una cargada. Lee un par de páginas seguidas, a la distancia habitual, con la luz de un salón. Si te cansas, anótalo mientras todavía puedes cambiar el cuerpo, sabiendo que ese cambio mueve páginas y lomo.
+### Formatos: el maestro, PDF y SVG
 
-### Acabados y colores especiales
+El **maestro** se guarda en el formato del programa: AI en Illustrator; SVG con datos propios en Inkscape, que puede exportar además un SVG más limpio. Los intercambios entre programas vectoriales conservan las formas en general y pueden perder efectos, capas o texto; comprueba.
 
-Un estampado metálico, un barniz selectivo, una tinta fluorescente o un color directo sobre cartulina teñida no se pueden simular con fidelidad en una prueba corriente. El PDF muestra una mancha magenta donde irá el dorado. Lo que apruebas ahí es la posición y la forma, y conviene escribirlo así.
+**PDF** conserva vectores y fuentes incrustadas y es el formato habitual para colocar en la maqueta impresa. Ajusta el tamaño de página al dibujo, para que no arrastre márgenes invisibles.
 
-Para el aspecto hay otras vías: una muestra del proveedor con la misma película o foil, un catálogo de tintas sobre un papel parecido, un ensayo sobre la cartulina real si el presupuesto lo incluye. Los muestrarios de color envejecen y se decoloran, y el mismo código impreso sobre un papel estucado y uno sin estucar se ve distinto, así que indica siempre cuál es tu referencia física y en qué soporte está.
+**SVG** es un formato de texto basado en XML, definido por el W3C, que los navegadores y muchos lectores de EPUB interpretan. EPUB 3 lo admite como tipo de contenido básico. Al ser texto, puede abrirse con un editor. Un SVG sencillo se parece a esto:
 
-### El calendario de las pruebas
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100">
+  <title>Dos parcelas</title>
+  <rect x="10" y="20" width="80" height="60" fill="none" stroke="black"/>
+  <rect x="110" y="20" width="80" height="60" fill="none" stroke="black"/>
+</svg>
+```
 
-Las pruebas ocupan tiempo, y ese tiempo se planifica antes de prometer una fecha de salida. Cada ronda incluye producir la prueba, enviarla, revisarla, discutir, corregir y volver a enviar. Una ronda que parece de un día se convierte en una semana cuando quien aprueba está de viaje o el paquete tarda.
+El atributo `viewBox` define el sistema de coordenadas y permite que el dibujo se adapte al ancho disponible. Si en lugar de eso el archivo fija solo un ancho y un alto en píxeles, puede salirse de la pantalla de un teléfono. Revisa que exista.
 
-Arma el calendario hacia atrás desde la fecha en que los libros deben estar en tu mano: transporte, encuadernación y secado, impresión, planchas, aprobación y, antes, el número de rondas que prevés. Deja al menos una ronda de reserva para los trabajos con color crítico. Decide además quién puede aprobar en tu ausencia y con qué límites. Un autor que recibe la cubierta a última hora y pide otro azul no está en el calendario; muéstrale el diseño antes, en la fase de diseño, y explica que en la prueba de producción se revisa la fidelidad a lo decidido y no se reabre lo decidido.
+Los SVG exportados pueden traer datos internos del editor, rutas de archivos vinculados o imágenes incrustadas. Usa la opción de exportación simple u optimizada si la hay, y abre el resultado. Si el dibujo enlaza una imagen externa, en el libro faltará.
 
-El presupuesto del taller debería decir cuántas pruebas incluye y cuánto cuesta cada ronda adicional. Si no lo dice, pregúntalo. Una prueba no prevista que se paga a regañadientes suele terminar siendo una prueba que no se pide.
+### Accesibilidad del gráfico
 
-### La referencia para reimprimir
+Quien no ve el diagrama necesita la información que transmite, no una lista de sus formas. Escribe el texto alternativo desde la frase inicial y añade los elementos necesarios. Para el de Andrés: «Ciclo de cuatro temporadas: leguminosas, después hortalizas de hoja, después de fruto, después de raíz, y vuelta a leguminosas».
 
-Cuando el libro está fabricado y bien, guarda un ejemplar de referencia, marcado como tal, junto a la hoja de aprobación y a los archivos exactos. En una reimpresión servirá para comparar mejor que cualquier prueba vieja, porque es el resultado real en su papel. Anota también el papel, la imprenta y el método: si cualquiera cambia, el color probablemente cambie, y habrá que decidir si hace falta probar de nuevo. «Es una reimpresión, no hace falta mirar» es la frase que precede a muchas sorpresas.
+Si el gráfico es complejo, como el mapa de parcelas, el texto alternativo breve se completa con una descripción en el propio libro: una tabla con parcela, cultivo y responsable sirve a todos.
+
+Dentro del SVG puedes incluir `title` y `desc`, pero el soporte varía según cómo se inserte la imagen y según el lector. No dependas solo de eso: el atributo de texto alternativo en la etiqueta de imagen del EPUB sigue siendo importante.
+
+### El gráfico en un lector con modo oscuro
+
+Un dibujo de línea negra con fondo transparente, muy habitual al exportar SVG, puede volverse invisible si el lector pone el fondo negro y no altera la imagen. Las soluciones tienen costes. Añadir un rectángulo de fondo claro al dibujo garantiza la lectura y produce un bloque luminoso en una pantalla oscura. Usar estilos dentro del SVG que respondan a la preferencia de color depende de que el lector los respete, cosa que no puedes suponer. Para un libro, el fondo claro explícito es la opción más predecible. Sea cual sea la tuya, pruébala.
+
+El ancho también cambia. En un teléfono, un diagrama pensado para media página puede quedar en pocos centímetros. Si tiene mucho texto, divídelo en dos diagramas o reorganízalo en vertical para la edición digital. Que el vector escale sin pixelarse no significa que sus letras sigan siendo legibles: la nitidez y el tamaño son cosas distintas.
+
+### Mantener y traducir
+
+Un gráfico de un manual se corrige: cambia una temporada, se añade una parcela, se traduce a otra lengua de la comunidad. Para que eso sea barato, nombra el maestro con claridad, guarda junto a él las salidas y apunta la versión. Deja holgura en las cajas, porque el texto traducido suele ocupar un espacio distinto, a menudo mayor. Ten los rótulos en una capa propia.
+
+Cuando corrijas, vuelve a exportar **ambas** salidas. El error típico es actualizar el PDF del libro impreso y dejar el SVG del digital con el dato antiguo. Una lista con el nombre de cada gráfico, la fecha de la última corrección y las dos exportaciones hechas lo evita.
+
+### Cuándo no usar vectores
+
+Para fotografías, pinturas, acuarelas, texturas y escaneados de documentos cuyo valor está en el aspecto original. El **vectorizado automático** de un dibujo escaneado genera a menudo cientos de nodos irregulares; a veces es útil como punto de partida para un logotipo simple, y casi siempre pide limpieza manual. Calcar encima, con pocos nodos, suele dar mejor resultado. Y vectorizar un dibujo ajeno no te hace autor de él.
 
 ## Ejemplo guiado
 
-El caso es inventado. Volvemos a la noche en la cocina. Amparo está a punto de contestar:
+El caso es inventado.
 
-> «Todo perfecto, adelante».
+**Paso 1. La frase.** Andrés escribe la frase del ciclo.
 
-**Paso 1. Frenar y preguntar.** Escribe en su lugar: «¿Qué prueba es esta? ¿Cuándo recibiré muestra de color de la guía? ¿Cuál es el último momento para contestar sin perder el turno?». El taller responde que es un PDF impuesto, que la prueba de color de cubierta se envía en papel y que tienen hasta dos días después.
+**Paso 2. Boceto.** En papel dibuja cuatro cajas en cuadrado y flechas en el sentido del reloj. Prueba también una línea recta con una flecha de retorno y la descarta porque el retorno parece un paso especial.
 
-**Paso 2. Separar aprobaciones.** Amparo decide que el PDF le permite aprobar texto, paginación y posiciones del interior de la novela. El color de la cubierta esperará la prueba en papel. La guía, que depende del color, tendrá prueba contractual de ocho páginas críticas.
+**Paso 3. Lienzo.** Crea en Inkscape un documento de 110 por 90 milímetros, el hueco previsto.
 
-**Paso 3. Revisar el PDF en pasadas.** En la segunda falta la página de dedicatoria: se exportó con la capa apagada. En la tercera, el folio de las páginas pares está a 3 milímetros del corte cuando pidieron 5. En la quinta, el código de barras no coincide: es el de la edición anterior de otro título, copiado con la plantilla.
+**Paso 4. Construcción.** Cuatro rectángulos iguales, alineados y distribuidos. Cuatro flechas con el mismo estilo. Capas: cajas, flechas, rótulos.
 
-**Paso 4. Ver la prueba de color.** A la luz de una ventana, junto al original y con una tira de control, el azul de la cubierta es más apagado que en la pantalla. Amparo compara con lo que esperaba la prueba y no con su monitor: en esa condición, el azul original no se alcanza. Pide ver la muestra con laminado mate, que lo vela algo más, y elige el brillante.
+**Antes y después.** El diagrama original tenía cuatro colores, textos en tres tamaños, sombras y una flecha que atravesaba una caja. El nuevo tiene un solo tamaño de letra, cajas blancas con contorno, números del 1 al 4 y una trama distinta en la caja de leguminosas, que es la que inicia el ciclo.
 
-En la guía, el plumaje de una zancuda aparece rojizo. Amparo anota:
+**Paso 5. Prueba.** Imprime a tamaño real. El rótulo «hortalizas de hoja» queda apretado. Lo parte en dos líneas en lugar de reducir la letra. En gris se entiende.
 
-> «Página 23, ilustración principal. El dorso se ve pardo rojizo. En el original de la ilustradora es pardo grisáceo, y ese rasgo separa las dos especies de la ficha. Pido ajuste y nueva prueba de esta página».
+**Paso 6. Salidas.** Guarda el maestro con texto vivo. Exporta PDF con la fuente incrustada para la maqueta. Para el EPUB, hace una copia, convierte el texto a trazados tras ver que en un lector la fuente se sustituía y el rótulo se salía, y exporta SVG simple.
 
-**Paso 5. Clasificar.** Dedicatoria y código: errores propios. Folio: error propio de maquetación. Color del ave: conversión del archivo, a revisar con el taller. Laminado: cambio de decisión.
+**Paso 7. Comprobación.** Amplía el PDF: bordes nítidos; las propiedades muestran la fuente. Abre el SVG en un navegador, reduce la ventana y el dibujo se adapta. En el lector de prueba, escribe el texto alternativo y lo escucha con la lectura en voz alta.
 
-**Paso 6. Rellenar la hoja.**
+**Decisión registrada.** «PDF: fuente incrustada. SVG: trazados, por sustitución observada en el lector A. La descripción textual cubre la pérdida de texto. Si se traduce, se parte del maestro».
 
-| Campo | Contenido |
-| --- | --- |
-| Trabajo y versión | Guía de humedal, interior v5 |
-| Tipo de prueba | Color contractual, 8 páginas |
-| Condición | La indicada en la etiqueta de la prueba |
-| Dónde se miró | Luz de día indirecta, sin cabina normalizada |
-| Observaciones | Página 23, dorso rojizo |
-| Decisión | Nueva prueba de la página 23; resto aprobado |
-| No aprobado aquí | Papel definitivo, encuadernación, acabado |
-| Responsable y fecha | Firma de Amparo y fecha |
+### Segundo caso: el mapa de parcelas
 
-**Paso 7. Resultado.** La segunda prueba de la página 23 coincide con el original. Antes, Amparo habría enviado «todo perfecto» sobre un libro sin dedicatoria, con código ajeno y un ave mal identificada. Después, entra a máquina un libro cuyas renuncias están escritas.
+El mismo manual ficticio necesita el mapa. Andrés tiene una foto de una hoja donde alguien dibujó las parcelas a mano, con nombres de pila escritos encima. Coloca la foto en una capa bloqueada, baja su opacidad y traza encima rectángulos para cada parcela, sin seguir los temblores del original: redondea a una disposición regular porque el mapa es esquemático, y lo declara.
 
-### Segundo caso: la diferencia al recibir la tirada
+Sustituye los nombres por números del 1 al 12 y pone la correspondencia en una tabla del libro, solo con las personas que aceptaron aparecer. Marca el grifo con un círculo y la palabra «agua» al lado, sin depender del color azul. Añade las dos entradas con el nombre de la calle.
 
-También ficticio. Meses después, la reimpresión de la novela llega con la cubierta visiblemente más violácea. Amparo saca la prueba firmada y un ejemplar de la primera tirada, los pone juntos bajo la misma luz y fotografía el conjunto, sabiendo que la foto ilustra pero no mide. Escribe al taller identificando trabajo, fecha de aprobación, cantidad de ejemplares afectados en la muestra revisada y el acuerdo de referencia. No acusa: pide una medición. El taller mide, reconoce una desviación respecto de la tolerancia acordada en ese pedido y propone rehacer las cubiertas. Sin prueba guardada ni tolerancia escrita, la conversación habría sido «a mí me parece igual».
+Antes, el mapa decía «Marta, zona verde». Después, dice «parcela 7», y la tabla dice qué se cultiva en ella esta temporada. La versión nueva se puede actualizar cada temporada cambiando solo la tabla, y no expone a nadie que no quiso figurar. Al probarlo, una vecina pregunta dónde está el compostador: faltaba, y lo añade a la capa de elementos comunes.
 
 ## Práctica
 
-**Materiales.** El PDF de la práctica de preprensa, o cualquier cubierta propia; una impresora de casa; otra de una copistería, si puedes; dos tipos de papel; dos lámparas distintas y luz de día.
+**Materiales.** Inkscape o Illustrator con licencia legítima, papel para bocetar, un visor de PDF, un navegador y un lector de EPUB. Una fuente cuya licencia permita incrustar.
 
-**Tiempo estimado.** Unas dos horas y media, más el traslado si imprimes fuera.
+**Tiempo estimado.** Unas tres horas.
 
-**Paso 1 (20 minutos).** Define qué quieres aprobar y qué no. Escribe tres colores o detalles críticos.
+1. **Frase y boceto (20 minutos).** En `diagrama-idea.md`.
+2. **Lienzo al tamaño final (10 minutos).**
+3. **Formas y alineación (50 minutos).**
+4. **Rótulos (20 minutos).**
+5. **Prueba reducida y en gris (20 minutos).** Anota cambios.
+6. **Exportaciones (30 minutos).** `diagrama.pdf` y `diagrama.svg`, más el maestro.
+7. **Comprobación y descripción (30 minutos).** Redacta `diagrama-notas.md` con la decisión sobre fuentes, el texto alternativo y las pruebas.
 
-**Paso 2 (20 minutos).** Revisa el PDF en pantalla con las pasadas de identidad e integridad. Anota hallazgos.
-
-**Paso 3 (30 minutos).** Imprime en casa y, si es posible, en otro equipo y otro papel. Pon las versiones juntas.
-
-**Paso 4 (30 minutos).** Míralas bajo luz cálida, luz fría y luz de día. Describe los cambios con palabras concretas.
-
-**Paso 5 (20 minutos).** Haz las pasadas de posición, datos y conjunto. Pide a otra persona que deletree la cubierta.
-
-**Paso 6 (30 minutos).** Redacta la hoja de aprobación, con decisión, firma y fecha, y la lista de lo que esa prueba no permite aprobar.
-
-**Entregables.** `hoja-aprobacion`, `marcas` con las correcciones situadas en el PDF y fotografías de la comparación bajo dos luces, con una nota que advierta que la cámara también altera el color.
+**Entregables.** Maestro, PDF, SVG y los dos documentos.
 
 ## Ejercicios
 
-**Ejercicio 1. Clasificar pruebas.** Te envían un PDF, una impresión láser encuadernada con grapas y un libro en blanco cosido. *Criterio de aceptación:* dices para qué sirve y para qué no cada uno. *Solución comentada:* contenido; lectura y orden, no color; lomo, peso y apertura, no impresión.
+**1. Vector o no.** Clasifica: logotipo, retrato, mapa de senderos, acuarela, partitura, gráfico de barras.
 
-**Ejercicio 2. Reescribir correcciones.** Mejora «la portada está oscura», «arreglar el mapa» y «el rojo no me gusta». *Criterio:* cada una tiene lugar, observación y resultado esperado. *Pista:* oscura respecto de qué.
+*Criterio de aceptación:* cada respuesta explica qué se conserva o se pierde.
 
-**Ejercicio 3. Elegir prueba.** Un poemario en negro de 150 ejemplares y un catálogo de acuarelas de 1.000. *Criterio:* propones una estrategia distinta y la justificas con los dos ejes de la matriz. *Pista:* en el poemario el riesgo está más en el papel y la letra que en el color.
+*Solución comentada:* logotipo, mapa, partitura y gráfico van bien en vectores; retrato y acuarela, en píxeles. Una partitura antigua escaneada puede tener valor como documento y quedarse en píxeles.
 
-**Ejercicio 4. Urgencia.** El taller pide respuesta en una hora y no has visto la prueba de color. *Criterio:* redactas una respuesta de cinco líneas que aprueba lo que sí puedes y pregunta por lo demás. *Solución orientativa:* separas contenido de color, pides el nuevo plazo y su coste.
+**2. Pocos nodos.** Calca una hoja con menos de ocho nodos.
 
-**Ejercicio 5. Decidir el estado.** Hay una errata en la página 12 cuya corrección alarga el párrafo una línea. *Criterio:* eliges entre aprobar con cambios y nueva prueba, y explicas el efecto en cadena.
+*Criterio de aceptación:* la forma se reconoce y las curvas no tienen quiebros.
 
-**Ejercicio 6. Reclamación.** Con datos inventados, escribe un correo por una diferencia de color. *Criterio:* identifica trabajo, referencia firmada, tolerancia acordada o su ausencia y lo que pides, sin atribuir causa antes de medir.
+*Pista:* pon nodos en la punta, la base y los puntos más anchos.
+
+**3. Sin color.** Convierte a gris un gráfico que use color para distinguir categorías y repáralo.
+
+*Criterio de aceptación:* una persona que no vio el original identifica las categorías.
+
+**4. La fuente que falta.** Abre tu SVG con texto vivo en un equipo o entorno sin la fuente y describe el efecto.
+
+*Criterio de aceptación:* registro de lo ocurrido y decisión justificada.
+
+*Pista:* puedes simularlo cambiando en una copia el nombre de la familia por uno inexistente.
+
+**5. Descripción.** Escribe el texto alternativo y una tabla equivalente para un mapa de seis parcelas.
+
+*Criterio de aceptación:* se puede responder «quién cuida la parcela del norte» sin ver el mapa.
+
+**6. Línea mínima.** Dibuja líneas de cinco grosores e imprímelas.
+
+*Criterio de aceptación:* indicas desde cuál se ven con seguridad en tu impresora y por qué eso no sustituye el dato de la imprenta.
+
+*Solución comentada:* cada máquina reproduce de forma distinta; tu prueba orienta y la especificación manda.
+
+**7. Cotas verificables.** Dibuja un objeto de tu casa a escala con tres medidas y pide a alguien que lo mida y lo compare.
+
+*Criterio de aceptación:* las proporciones coinciden con las medidas rotuladas y las unidades son inequívocas.
+
+*Pista:* dibuja en las coordenadas del programa con una equivalencia sencilla, por ejemplo una unidad por cada centímetro real.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «En mi pantalla era otro color» | Se aprobó color en un monitor sin control | Pedir prueba impresa de referencia |
-| Correcciones de color sobre una láser | Se confundió muestra con prueba de color | Declarar el tipo antes de opinar |
-| Errata en cubierta impresa | Todos leyeron lo que esperaban | Deletreo por alguien ajeno |
-| Aprobación que nadie puede localizar | Se dio por teléfono | Dejarla por escrito con versión |
-| Cambio de última hora rompe páginas | Se aprobó con cambios sin medir efectos | Pedir nueva prueba |
-| Lomo descentrado | Solo se revisó el PDF | Pedir maquetón y medir |
-| Reclamo sin base | No se guardó la prueba | Archivar prueba, hoja y muestra de tirada |
+| Letras borrosas en el diagrama | Se exportó o pegó como mapa de bits | Exportar a PDF o SVG y verificar ampliando |
+| Rótulos ilegibles | Se redujo tras diseñar | Diseñar al tamaño final |
+| Texto desbordado en otro equipo | Fuente sustituida | Incrustar o trazar una copia |
+| No se puede corregir una errata | Se trazó el maestro | Conservar maestro con texto vivo |
+| Líneas que desaparecen al imprimir | Contorno demasiado fino | Usar el grosor mínimo indicado |
+| SVG que no se adapta | Sin `viewBox` o tamaño fijo | Revisar la exportación |
+| Categorías indistinguibles | Solo se usó color | Añadir forma, trama o rótulo |
 
-El error más grave es aprobar por cortesía o por prisa, porque traslada a quien firma la responsabilidad de algo que no miró. El segundo es exigir a una prueba lo que no puede dar, que lleva a retocar archivos para corregir defectos del equipo de pruebas. Los dos se previenen con una línea en la hoja: tipo de prueba y alcance.
+El más costoso es trazar el texto en el único archivo. Aparece semanas después, cuando hay que cambiar «primavera» por «otoño» para otra región y toca rehacer cada letra. El segundo es dar por vectorial algo que no lo es: un PDF puede contener una captura de pantalla y conservar la extensión que tranquiliza.
 
 ## Autoevaluación
 
-**1. ¿Qué dos funciones cumple una prueba?**
+**1. ¿Por qué un vector no se pixela al ampliar?**
 
 <details><summary>Respuesta</summary>
 
-Detectar problemas cuando aún es barato corregirlos y fijar una referencia de lo acordado.
+Porque guarda la descripción de las formas y los píxeles se calculan de nuevo para cada tamaño.
 
 </details>
 
-**2. ¿Por qué un PDF no suele bastar para aprobar color?**
+**2. ¿Qué controlan los manejadores de un nodo?**
 
 <details><summary>Respuesta</summary>
 
-Porque la pantalla emite luz, puede no estar calibrada y no reproduce papel ni tinta; dos monitores muestran cosas distintas.
+La dirección y la amplitud con que la curva entra y sale del nodo.
 
 </details>
 
-**3. ¿Qué hace contractual a una prueba de color?**
+**3. ¿Qué pierdes al convertir texto a trazados?**
 
 <details><summary>Respuesta</summary>
 
-Que simula una condición declarada en un equipo verificado y que las partes acuerdan usarla como referencia.
+La posibilidad de editarlo, buscarlo y que se lea como texto. Se gana estabilidad visual.
 
 </details>
 
-**4. ¿Qué no te dice una prueba de color?**
+**4. ¿Por qué diseñar al tamaño final?**
 
 <details><summary>Respuesta</summary>
 
-Cómo se abrirá el libro, el lomo real, el efecto del acabado, el papel exacto y la variación durante la tirada.
+Porque al escalar después cambian el cuerpo de letra y los grosores, y lo legible puede dejar de serlo.
 
 </details>
 
-**5. ¿Qué es el metamerismo?**
+**5. ¿Para qué sirve `viewBox`?**
 
 <details><summary>Respuesta</summary>
 
-Que dos muestras coincidan bajo una luz y difieran bajo otra.
+Define las coordenadas del dibujo y permite ajustarlo al espacio disponible conservando proporciones.
 
 </details>
 
-**6. ¿Cuándo no usas «aprobado con cambios»?**
+**6. ¿Qué debe decir el texto alternativo de un diagrama?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el cambio puede alterar composición, paginación, lomo o color, o admite más de una interpretación.
+La información que el diagrama transmite en ese punto, con su orden y relaciones, no la descripción de sus formas.
 
 </details>
 
-**7. ¿Qué identificas en la hoja además de la firma?**
+**7. ¿Cómo compruebas que un archivo es realmente vectorial?**
 
 <details><summary>Respuesta</summary>
 
-Trabajo, versión, tipo y condición de la prueba, dónde se miró, observaciones, decisión, lo que no queda aprobado y la fecha.
-
-</details>
-
-**8. ¿Qué se puede cambiar en un control a pie de máquina?**
-
-<details><summary>Respuesta</summary>
-
-Ajustes de máquina, dentro de sus límites. No el diseño, y cada ajuste puede afectar otras páginas del mismo pliego.
+Ampliándolo mucho y, si es necesario, abriéndolo en el programa para ver sus objetos.
 
 </details>
 
@@ -347,75 +370,81 @@ Ajustes de máquina, dentro de sus límites. No el diseño, y cada ajuste puede 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Prueba de pantalla | Soft proof | Simulación del impreso en un monitor |
-| Prueba contractual | Contract proof | Impresión verificada acordada como referencia de color |
-| Prueba de máquina | Press proof | Impresión con el proceso y materiales previstos |
-| Control a pie de máquina | Press check | Revisión durante el arranque de la tirada |
-| Maquetón | Dummy | Libro de muestra sin imprimir o provisional |
-| Metamerismo | Metamerism | Coincidencia de color que depende de la luz |
-| Dominante | Color cast | Tono que tiñe de forma general una imagen |
-| Delta E | Delta E | Medida de la diferencia entre dos colores |
-| Ganancia de punto | Dot gain | Aumento aparente de la trama al imprimir |
-| Visto bueno | Sign-off | Aprobación identificada para producir |
+| gráfico vectorial | vector graphic | Dibujo descrito mediante formas y trazados matemáticos |
+| nodo | node, anchor point | Punto que define un trazado |
+| curva de Bézier | Bézier curve | Curva controlada por puntos y manejadores |
+| contorno | stroke | Línea que recorre una forma |
+| relleno | fill | Color o trama del interior |
+| convertir a trazados | convert to outlines | Transformar letras en formas |
+| tinta plana | spot color | Tinta premezclada de color definido |
+| SVG | Scalable Vector Graphics | Formato vectorial basado en XML |
+| sobreimpresión | overprint | Impresión de una tinta sobre otra sin reserva |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una **hoja de aprobación de prueba con la lista de puntos revisados, firma y fecha**.
+El artefacto es un diagrama vectorial exportado a PDF y SVG con las fuentes convertidas o incrustadas.
 
 Lista de verificación:
 
-- Identifica trabajo, versión y tipo de prueba.
-- Declara condiciones de observación sin exagerarlas.
-- Recoge las pasadas realizadas y los hallazgos.
-- Cada corrección indica lugar, problema y resultado esperado.
-- Hay una decisión entre las tres posibles.
-- Dice qué no queda aprobado.
-- Lleva responsable y fecha.
+- La frase que resume el diagrama está escrita y el diagrama la cumple.
+- El maestro conserva texto vivo y capas.
+- El PDF mantiene bordes nítidos y fuentes incrustadas o trazadas, según lo declarado.
+- El SVG tiene `viewBox`, no depende de archivos externos y se adapta.
+- Se entiende en gris y al tamaño final.
+- Hay texto alternativo y, si es complejo, descripción ampliada.
+- La licencia de la fuente está comprobada.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Un «conforme» sin versión ni puntos revisados |
-| Suficiente | Lista completa, observaciones claras, decisión, firma y fecha |
-| Sólido | Además, clasifica cambios, declara límites de la prueba y guarda la referencia |
+Rúbrica:
+
+- **Insuficiente:** imagen pixelada, ilegible o sin explicar el tratamiento de fuentes.
+- **Suficiente:** dos exportaciones correctas, legibles y descritas.
+- **Sólido:** además, decisiones probadas en dos entornos y maestro preparado para corregir o traducir.
 
 ## Límites
 
-La clase no enseña a calibrar equipos ni a medir color, y no sustituye el criterio de un especialista en preimpresión en trabajos de arte o facsímiles. Las prácticas y los nombres de las pruebas varían entre países y talleres: pregunta qué entienden por cada uno. Las normas citadas tienen ediciones que se revisan; verifica la vigente.
+No se enseña ilustración artística, diseño de identidad ni cartografía. Un mapa esquemático no sirve para orientarse con precisión ni sustituye datos oficiales de propiedad o límites. El soporte de SVG y de fuentes en lectores varía y cambia; prueba en los que te importen.
 
-Las herramientas automáticas, incluidas las de inteligencia artificial, pueden comparar dos PDF y señalar diferencias, lo que ayuda a confirmar que solo cambió lo pedido. No sustituyen el juicio sobre si lo que no cambió estaba bien. No subas a un servicio externo un libro inédito sin saber qué hará con él. Sobre accesibilidad, quien revisa con una visión del color diferente puede necesitar otra persona o mediciones; organizar la revisión entre dos es buena práctica en cualquier caso. Sobre ética, no ocultes al taller un error propio para que asuma el coste.
+Los generadores de imágenes con IA producen a menudo mapas de bits y rótulos erróneos; si usas alguno para ideas, redibuja y verifica cada dato, y declara su uso. No vectorices un logotipo o un dibujo ajeno para usarlo sin permiso.
+
+En accesibilidad, contraste, texto alternativo y señales que no dependan del color son requisitos de diseño y no un añadido final. En derechos, un logotipo puede implicar marcas registradas; su protección depende de la ley aplicable y esto no es asesoría legal.
 
 ### Preguntas frecuentes
 
-**¿Puedo aprobar el color desde el teléfono?** No como referencia. Sirve para ver que la prueba llegó.
+**¿Puedo hacer diagramas en un procesador de textos?** Para uno muy simple sí, pero comprueba cómo se exporta. Muchas veces acaba convertido en píxeles o se descoloca al convertir a EPUB.
 
-**¿Si no pido prueba de color, puedo reclamar un color?** Tendrás poca base, salvo que exista una referencia acordada, como un código de color directo y una tolerancia. Depende del contrato.
+**¿Debo entregar el SVG como archivo o insertarlo en la página?** Depende de tu herramienta de EPUB y de los lectores. Como archivo referenciado suele ser más sencillo de mantener.
 
-**¿Cuánto tiempo guardo la prueba?** Al menos hasta que la tirada esté aceptada y el plazo de reclamación vencido; si habrá reimpresiones, consérvala con un ejemplar bueno, aunque las pruebas envejecen y pierden fidelidad.
+**¿Qué hago si alguien me envía un logotipo como imagen pequeña?** Pide el archivo vectorial a quien lo diseñó o a la organización. Si no existe, se puede redibujar con su autorización, comparando con cuidado las proporciones y dejando constancia de que es una reconstrucción y no el original.
 
-**¿Quién debe firmar?** La persona con autoridad sobre presupuesto y contenido. Si el autor opina sobre la cubierta, recoge su conformidad aparte y deja claro quién decide.
+**¿Sirve el mismo archivo para la cubierta?** Los elementos vectoriales sí; las exigencias de color y sangre de la cubierta son propias y hay que revisarlas aparte.
+
+**¿Cómo sé si mi diagrama se entiende?** Enséñaselo a alguien que no conozca el tema y pídele que explique en voz alta lo que ve, sin ayudarle. Compara su explicación con la frase que escribiste al principio. Donde se desvíe hay un problema de orden, de rótulo o de jerarquía. No le preguntes si le gusta: esa respuesta no dice si lo entendió. Dos o tres personas bastan para descubrir los tropiezos más evidentes de un gráfico pequeño, y cada cambio merece probarse de nuevo con alguien que no haya visto la versión anterior.
+
+**¿Puedo pedir ayuda a un diseñador solo para una parte?** Sí. Entrega tu frase, el boceto, las medidas finales y los datos verificados, y acordad por escrito qué archivos recibirás y para qué usos. Un encargo claro ahorra rondas y evita que, al reimprimir, solo tengas una imagen que nadie puede corregir.
 
 ## Fuentes
 
-- ISO 12647, control de procesos para separaciones, pruebas e impresos; en particular su parte sobre pruebas contractuales. Qué respalda: existencia de requisitos para pruebas de color (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; la parte sobre pruebas contractuales es ISO 12647-7:2016 según el catálogo).
-- ISO 3664, condiciones de observación para tecnología gráfica y fotografía. Qué respalda: iluminación de referencia D50 y entorno controlado (oficial; ficha confirmada: https://committee.iso.org/standard/43234.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 2009 está retirada, sustituida por ISO 3664:2025; la referencia a la luz D50 consta en https://www.eci.org/doku.php?id=en:colorstandards_offset).
-- ISO 13655, medición espectral y cálculo colorimétrico para imágenes gráficas. Qué respalda: que el color se mide con condiciones definidas (oficial; ficha confirmada: https://committee.iso.org/standard/65430.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- Fogra, documentación sobre pruebas y certificación de color. Qué respalda: verificación de pruebas contractuales (ficha confirmada: https://fogra.org/; consultada el 2026-12-25; contenido no consultado).
-- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: tipos de prueba y control de impresión (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
-- R. W. G. Hunt, *The Reproduction of Colour*, Wiley. Qué respalda: percepción y reproducción del color (ficha confirmada: https://lccn.loc.gov/2004011559; consultada el 2026-12-25; contenido no consultado).
+- W3C, Scalable Vector Graphics (SVG) 1.1 y siguientes. Respalda la estructura del formato y `viewBox`. (oficial; verificada: https://www.w3.org/TR/SVG11/; consultada el 2026-12-25).
+- W3C, EPUB 3.3. Respalda el uso de SVG en el libro digital. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda texto alternativo, contraste y uso del color. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Documentación oficial de Inkscape. Respalda nodos, trazados y exportación. (ficha confirmada: https://inkscape.org/learn/; consultada el 2026-12-25; contenido no consultado; la página confirma que existen manuales).
+- Documentación oficial de Adobe Illustrator. Respalda trazados, muestras y exportación. (verificada: https://helpx.adobe.com/illustrator/desktop.html; consultada el 2026-12-25).
+- Tavmjong Bah, Inkscape: Guide to a Vector Drawing Program. Respalda técnicas de dibujo vectorial. (ficha confirmada: https://lccn.loc.gov/2011010197; consultada el 2026-12-25; contenido no consultado).
+- Edward R. Tufte, The Visual Display of Quantitative Information. Respalda criterios de claridad en gráficos. (ficha confirmada: https://lccn.loc.gov/2001271866; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Color: RGB, CMYK y Pantone, en Resolución, formatos de imagen y PDF/X y en Preprensa: sangrado, trazado y troquel. Las pruebas firmadas reaparecerán en Autopsia de un libro físico defectuoso, donde sirven para distinguir qué falló.
+Complementa Photoshop, GIMP y tratamiento de imagen y se relaciona con Ilustrador/a y portadista, sobre el encargo a profesionales, y con Imágenes, fuentes y multimedia en EPUB. Los diagramas que hagas aquí se colocarán en la maqueta como aprendiste en Adobe InDesign.
 
-Ya sabes comprobar antes de fabricar. Falta saber cuánto costará fabricar, incluidas estas pruebas. En Cálculo de costos de producción desglosarás cada partida y verás por qué el costo de un ejemplar depende tanto de cuántos encargues.
+La siguiente, Kindle Create, vuelve al texto completo y a la preparación de un libro para una plataforma concreta, donde las imágenes y gráficos que preparas tendrán que comportarse bien en un entorno que no controlas del todo.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.17](../../25/17/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.19 →](../../25/19/README.md)**
+**[← Clase 25.17](../../25/17/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.19 →](../../25/19/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -8,7 +8,7 @@
 - Traducir no basta: un libro traducido puede fallar por tipografía, dirección de lectura, formatos de fecha, referencias culturales o portada inadecuada.
 - Internacionalizar desde el origen (archivos y diseño preparados) reduce el costo de cada nueva lengua.
 - Las decisiones de localización afectan derechos, precios y metadatos por territorio (ver [METADATOS](METADATOS.md)).
-- La traducción asistida e IA acelera el proceso, pero exige revisión humana y trazabilidad (ver [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md)).
+- La traducción asistida e IA acelera el proceso, pero exige revisión humana y trazabilidad (ver [32.16 · Traducción con IA: límites y revisión humana](../classes/32/16/README.md)).
 
 ## 🧩 Conceptos clave
 
@@ -27,15 +27,15 @@
 
 ## 🔧 Cómo se hace
 
-1. **Evalúa el título**: texto, imágenes con texto, notas, índice, juegos de palabras, referencias culturales (ver [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md)).
-2. **Asegura los derechos**: cesión o licencia de traducción y territorio (ver [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)).
-3. **Elige traductor y flujo**: traducción literaria, técnica o con apoyo de TAO; define revisión y cotejo (ver [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)).
+1. **Evalúa el título**: texto, imágenes con texto, notas, índice, juegos de palabras, referencias culturales (ver [32.08 · Localización de libros: más allá de traducir](../classes/32/08/README.md)).
+2. **Asegura los derechos**: cesión o licencia de traducción y territorio (ver [32.05 · Traducción y derechos: licencias y contratos](../classes/32/05/README.md)).
+3. **Elige traductor y flujo**: traducción literaria, técnica o con apoyo de TAO; define revisión y cotejo (ver [32.04 · Revisión de traducción y cotejo](../classes/32/04/README.md)).
 4. **Prepara los archivos** (i18n): texto separado de imágenes, fuentes con licencia multilingüe, estilos por idioma.
-5. **Define la tipografía**: fuentes con soporte completo, interlineado y pesos adecuados a cada escritura (ver [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md)).
-6. **Resuelve la dirección**: RTL, CJK y vertical con maquetación y EPUB que declaren idioma y dirección (ver [31.10 · Escrituras de derecha a izquierda (RTL)](../classes/31/10/README.md) y [31.11 · Escrituras CJK](../classes/31/11/README.md)).
+5. **Define la tipografía**: fuentes con soporte completo, interlineado y pesos adecuados a cada escritura (ver [32.09 · Tipografía multilingüe y codificación Unicode](../classes/32/09/README.md)).
+6. **Resuelve la dirección**: RTL, CJK y vertical con maquetación y EPUB que declaren idioma y dirección (ver [32.10 · Escrituras de derecha a izquierda (RTL)](../classes/32/10/README.md) y [32.11 · Escrituras CJK](../classes/32/11/README.md)).
 7. **Adapta formatos locales**: fechas, números, monedas, unidades, ortografía regional.
 8. **Rediseña cubierta y materiales** según mercado, sin infringir derechos de imagen.
-9. **Actualiza metadatos y precios** por territorio (ver [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)).
+9. **Actualiza metadatos y precios** por territorio (ver [32.13 · Metadatos y precios internacionales](../classes/32/13/README.md)).
 10. **Prueba con lectores nativos** y valida la maquetación en dispositivos.
 11. **Cierra créditos** del traductor y registros de proceso.
 
@@ -75,16 +75,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Parte de referencia: [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md).
+Parte de referencia: [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md).
 
-- [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
-- [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md)
-- [31.12 · Idiomas con alfabetos no latinos](../classes/31/12/README.md)
-- [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
-- [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
-- [31.18 · Mercados y territorios editoriales](../classes/31/18/README.md)
-- [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
-- [31.20 · Simulador: lanzar un título en tres idiomas](../classes/31/20/README.md)
+- [32.01 · Traducción literaria: panorama y oficio](../classes/32/01/README.md)
+- [32.08 · Localización de libros: más allá de traducir](../classes/32/08/README.md)
+- [32.12 · Idiomas con alfabetos no latinos](../classes/32/12/README.md)
+- [32.15 · Traducción asistida (TAO) y memorias de traducción](../classes/32/15/README.md)
+- [32.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/32/17/README.md)
+- [32.18 · Mercados y territorios editoriales](../classes/32/18/README.md)
+- [32.19 · Proyecto: dossier de localización](../classes/32/19/README.md)
+- [32.20 · Simulador: lanzar un título en tres idiomas](../classes/32/20/README.md)
 
 ## 👥 Roles relacionados
 

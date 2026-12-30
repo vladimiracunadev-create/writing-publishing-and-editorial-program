@@ -1,400 +1,329 @@
 <div align="center">
 
-# 📗 Clase 33.16 — Trazabilidad: de la nota al texto final
+# 📗 Clase 33.16 — Copyright, procedencia y privacidad
 
-**Bloque 33 · Investigación y documentación · clase 16 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 16 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.15](../../33/15/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.17 →](../../33/17/README.md)**
+**[← Clase 33.15](../../33/15/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.17 →](../../33/17/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Traes de este bloque notas con código y localizador, una biblioteca de referencias, una hoja de verificación y un dossier con hallazgos. Ahora falta el último eslabón: poder ir desde una frase del libro publicado hasta la fuente de la que salió, y volver.
+De Pipeline multiagente + humano traes un plano de cómo circula el material por etapas. Ahora vas a preguntarte por ese material: a quién pertenece, quién puede verlo, qué puede hacerse con él y qué ocurre con lo que la herramienta devuelve. De las clases anteriores traes también el registro de instrucciones y resultados, que aquí se vuelve una pieza de defensa.
 
-El caso conductor es el de Mario Benítez, personaje inventado, que escribe un libro sobre la historia de los mercados de su comarca. Ha reescrito el capítulo tres cuatro veces. La primera versión tenía las referencias junto a cada párrafo. La cuarta tiene párrafos fundidos, divididos y movidos. Cuando la correctora le pregunta de dónde salió que el mercado se trasladó «por las quejas del vecindario», Mario no sabe si la frase se apoya en un acta, en una entrevista o en su propia inferencia.
+Una advertencia que vale para toda la clase: esto no es asesoría legal. El derecho de autor, la protección de datos y los contratos dependen de la ley aplicable, del país, del texto firmado y del caso concreto. La clase te enseña a reconocer las preguntas, a no hacer cosas claramente arriesgadas y a saber cuándo llevar el asunto a una persona competente, con la información ordenada.
 
-Vas a producir `trazabilidad.md`: una tabla que enlaza veinte afirmaciones del texto con nota, fuente y página.
+El caso conductor es inventado. Valeria Rojas recibe en la editorial de Lucía Ferrer el original de una autora, Inés Campos: un libro de memorias familiares con nombres reales, referencias a una enfermedad de su padre y tres poemas de otra persona citados completos. Para preparar el texto de contracubierta, Valeria está a punto de pegar el manuscrito entero en un servicio gratuito de IA. Le llevaría cinco minutos. La clase consiste en mirar despacio esos cinco minutos.
+
+Vas a producir un archivo llamado `lista-legal-privacidad.md`: una lista de verificación para un uso concreto de IA, con las preguntas sobre derechos, datos y contratos, la respuesta que conoces, la que no conoces y los puntos que necesitan asesoría.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Definir trazabilidad y explicar qué errores permite corregir.
-2. Elegir un sistema de marcas adecuado a tu manuscrito y herramientas.
-3. Construir una tabla que enlace afirmaciones, notas, fuentes y localizadores.
-4. Mantener la correspondencia tras reescrituras.
-5. Detectar notas huérfanas, frases sin apoyo y referencias desplazadas.
-6. Responder con rapidez a una duda de corrector o lector.
-7. Limpiar las marcas antes de publicar sin perder el rastro.
+1. Separar en un caso concreto las cuestiones de derecho de autor, de datos personales y de confidencialidad.
+2. Analizar qué derechos intervienen sobre el material que entra en una herramienta.
+3. Explicar por qué una salida generada puede no estar protegida y por qué puede, a la vez, infringir derechos ajenos.
+4. Leer las condiciones de un servicio buscando conservación, entrenamiento, terceros y titularidad.
+5. Reducir los datos personales que entran en una herramienta sin estropear la tarea.
+6. Identificar qué preguntas deben ir a asesoría y qué documentos acompañarlas.
 
 ## Por qué importa
 
-Una duda que llega en maqueta tiene un plazo de horas. Si buscar la fuente de una frase exige recordar y abrir archivos, se corrige a ciegas o se borra lo que era cierto. Además, las reescrituras rompen los vínculos de forma silenciosa: la referencia queda junto a otra frase y nadie lo nota.
+El problema de Valeria no es que la tecnología sea peligrosa en abstracto. Es que un gesto muy pequeño, copiar y pegar, hace varias cosas a la vez: entrega a una empresa una obra inédita que la editorial quizá no tiene permiso de compartir; envía datos sobre la salud de una persona identificable que no sabe nada; transmite poemas de un tercero; y todo ello bajo unas condiciones que nadie de la editorial ha leído.
 
-La trazabilidad también es una defensa. Permite demostrar que no inventaste y aislar un error sin dudar del resto del libro.
+Si algo sale mal, no habrá un único perjudicado ni una única norma. La autora puede considerar roto su contrato o su confianza. La persona enferma o su familia puede alegar que se trataron sus datos. Y la contracubierta que salga puede parecerse demasiado a otra, o contener una frase que la editorial no pueda reclamar como suya.
+
+A la vez, la respuesta no es prohibirlo todo. Muchas tareas pueden hacerse sin riesgo apreciable si se prepara el material: la contracubierta puede redactarse a partir de una sinopsis de diez líneas escrita por Valeria, sin nombres ni diagnósticos. Saber qué separar permite usar la herramienta y dormir tranquila.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Identificador | Marca que viaja con la afirmación | No se pierde al mover |
-| Tabla | Fila por afirmación | Permite ver huecos |
-| Localizador | Punto exacto | Comprobar en segundos |
-| Actualización | Revisar tras reescribir | Evita desajustes |
-| Limpieza | Quitar marcas y conservar tabla | Publica sin ruido |
+| Derechos sobre lo que entra | Copiar y transmitir son actos que pueden requerir permiso | Un uso interno no es automáticamente libre |
+| Condiciones del servicio | Contrato que fija conservación, uso y titularidad | Decide qué pasa con tu material después |
+| Datos personales | Información sobre personas identificables | La protege la ley aunque el texto sea ficción aparente |
+| Protección de lo generado | Muchas leyes exigen autoría humana | Puede que no puedas impedir que otros lo copien |
+| Parecido con obras ajenas | Una salida puede reproducir expresión existente | Publicarla puede infringir, sin intención |
+| Procedencia | Registro de qué entró y qué salió | Permite responder a una reclamación |
 
 ## La idea, paso a paso
 
-### Qué es la trazabilidad
+### Tres protecciones distintas
 
-**Trazabilidad** es la propiedad de poder recorrer el camino de un dato en las dos direcciones. Hacia atrás: desde la frase hasta la nota, de la nota a la fuente y de la fuente al punto exacto. Hacia delante: desde una fuente hasta todas las frases que dependen de ella. La segunda dirección casi siempre se olvida y es la que importa cuando descubres que una fuente era errónea.
+Cuando alguien pregunta «¿puedo subir esto?», suele estar haciendo tres preguntas mezcladas. Conviene separarlas porque se responden de forma distinta.
 
-No es lo mismo que una bibliografía. La bibliografía dice qué obras se usaron, pero no qué frase viene de cuál. La nota al pie lo dice en parte, pero no registra cuándo la frase se verificó, si es cita o inferencia ni de qué hallazgo depende.
+El **derecho de autor** protege las obras originales: la forma concreta en que alguien expresó algo, no las ideas ni los hechos sueltos. Lo autoriza quien tiene los derechos, que puede ser la autora, sus herederos o una editorial por contrato. La **protección de datos personales** protege a las personas sobre las que se habla, sean o no autoras. La **confidencialidad** nace de un acuerdo o de una obligación de secreto y puede cubrir cosas que no son obra ni dato personal, como las condiciones de un contrato o el calendario de un lanzamiento.
 
-### Qué necesita trazarse
+![Comparación entre derecho de autor, datos personales y confidencialidad: qué protege cada uno, quién puede autorizar y qué ocurre si la obra es pública](../../../assets/diagramas/clases/33-16-2.svg)
 
-No todo. Traza lo que un lector podría tomar como hecho: cifras, fechas, nombres, causas, citas, juicios sobre personas y afirmaciones centrales de la tesis. Las opiniones claramente propias y las transiciones no lo necesitan, aunque las inferencias sí: marca que son tuyas y en qué se basan.
+La comparación muestra que las tres tienen protagonistas diferentes, y de ahí la conclusión: resolver una no resuelve las otras. Que la autora permita usar herramientas no autoriza a enviar datos de su padre; que un texto no tenga datos de nadie no lo hace compartible si es inédito y ajeno. El cuadro deja de valer si se lee como una lista cerrada: pueden intervenir además marcas, derecho a la propia imagen, honor, leyes sectoriales o las normas de una institución.
 
-Una regla útil: si alguien pudiera preguntar «¿de dónde sacas eso?», debe haber una fila.
+### Lo que entra: derechos sobre el material de partida
 
-### Los cuatro elementos de una fila
+Meter un texto en una herramienta externa implica, como mínimo, hacer una copia y transmitirla. Si el texto es tuyo por completo, la decisión es tuya. Si no lo es, necesitas saber con qué título lo tienes.
 
-Cada fila tiene: identificador de la afirmación; texto de la afirmación, o su resumen con la página o el párrafo; nota o hallazgo del que depende; fuente y localizador. Añade tipo (hecho, cita, inferencia), grado de apoyo, fecha de verificación y estado (verificada, pendiente, atribuida, retirada).
+Una editorial que recibe un original para valorarlo no adquiere con ello derechos sobre la obra. Una que ha firmado un contrato de edición tiene los derechos que el contrato le cede, para los fines que dice. Que ese contrato permita publicar no responde necesariamente a si permite entregar el texto a un tercero para procesarlo. Algunos contratos recientes ya lo regulan; muchos anteriores no lo mencionan. El silencio no es un permiso claro, y la salida más limpia es preguntar por escrito.
 
-![Secuencia de cinco eslabones desde la frase publicada hasta el punto exacto de la fuente consultada](../../../assets/diagramas/clases/33-16-1.svg)
+Dentro de una obra hay a menudo obras de otras personas: citas largas, poemas, letras de canciones, fotografías, ilustraciones. La editorial puede tener licencia para reproducirlas en el libro y en nada más. Los tres poemas del manuscrito de Inés están en ese caso, y además habrá que comprobar si la propia publicación está autorizada, al margen de cualquier herramienta.
 
-La figura muestra la cadena de cinco eslabones. Sostiene que romper cualquiera deja la frase sin respaldo demostrable, aunque sea cierta. Deja de valer si se entiende que todo eslabón exige un documento aparte: en proyectos pequeños, nota y ficha pueden estar en la misma fila.
+Los textos en dominio público pueden usarse sin permiso de autoría, pero el dominio público depende del país y de fechas, y una edición o traducción reciente de un texto antiguo puede tener derechos propios.
 
-### Identificadores estables
+**Ejemplo y contraejemplo.** Pegar tu propio artículo para que te señalen erratas es una decisión tuya, revisable según las condiciones del servicio. Pegar la traducción que te entregó una colaboradora, cuyo contrato no dice nada de herramientas externas, para que la «mejore» afecta a sus derechos y a su trabajo, y requiere hablar con ella.
 
-Un identificador no depende de la posición. No uses «página 45, línea 3», que cambia con la maqueta. Usa algo como [A017] y deja que A017 viaje con la idea. Los números no necesitan orden: una afirmación nueva puede ser A140 aunque vaya en el capítulo uno. No reutilices un número retirado.
+### Entradas que no parecen entradas
 
-Para los pasajes largos que dependen de varias fuentes, divide en afirmaciones. «El mercado se trasladó en 1954 por las quejas» contiene dos: la fecha y la causa. Cada una puede tener un apoyo distinto, y la causa suele ser la débil.
+No todo lo que sale de la editorial sale por el cuadro de texto. Un archivo adjunto lleva a menudo comentarios, control de cambios, el nombre de quien lo editó y versiones anteriores de frases borradas. Una fotografía puede llevar la fecha y el lugar donde se tomó. Una captura de pantalla para pedir ayuda con una fórmula puede mostrar, al margen, la lista de anticipos pagados a tus autoras. Una herramienta integrada en el correo o en el procesador de textos puede leer el documento abierto sin que tú copies nada.
 
-### Cómo marcar
+Por eso el inventario de entradas se hace mirando el archivo real y los permisos de la herramienta, no la intención. Antes de adjuntar, acepta o elimina los cambios en una copia, borra comentarios y propiedades del documento y recorta las capturas. Antes de activar un asistente integrado, averigua a qué carpetas y mensajes tiene acceso.
 
-Hay tres maneras habituales, con ventajas y problemas. Los **comentarios** del procesador de textos son visibles al revisar, pero pueden perderse al exportar o al cambiar de programa. Los **identificadores** escritos en el propio texto, entre corchetes, viajan con la frase aunque la muevas y hay que eliminarlos antes de publicar. La **tabla externa** sola no ensucia el texto, pero se desincroniza en cuanto reescribes. Los anclajes internos de un procesador o un sistema de control de versiones pueden ayudar, según las herramientas.
+### A dónde va: leer las condiciones
 
-![Comparación entre marcar con comentarios, con identificadores en el texto y con una tabla externa](../../../assets/diagramas/clases/33-16-2.svg)
+Las **condiciones del servicio** son el contrato entre quien usa la herramienta y quien la ofrece. No hace falta entenderlo todo. Hay cinco cosas que conviene buscar y anotar con la fecha de consulta.
 
-La comparación recoge los tres métodos. Sostiene que combinar identificadores en el texto con una tabla suele ser lo más robusto para un libro. Deja de valer si tu editorial trabaja en un flujo que no admite corchetes; acuerden antes la alternativa.
+Primera, **conservación**: cuánto tiempo guarda el servicio lo que envías y si puedes borrarlo. Segunda, **entrenamiento**: si usa tus contenidos para mejorar sus modelos, si se puede desactivar y si la desactivación cubre también lo ya enviado. Tercera, **acceso de terceros**: si personas de la empresa pueden leer conversaciones, por ejemplo al revisar abusos, y qué subcontratistas intervienen. Cuarta, **titularidad y licencia**: qué dice sobre los derechos de lo que envías y de lo que recibes, y qué licencia concedes. Quinta, **responsabilidad**: qué garantiza el proveedor y qué carga sobre ti si la salida infringe derechos.
 
-### Del manuscrito a la maqueta
+Las condiciones de una cuenta gratuita personal y las de un contrato de empresa del mismo proveedor pueden ser muy distintas. «Lo usamos en la oficina» no aclara nada: importa qué cuenta, qué plan y qué ajustes. Y cambian, así que una revisión de hace un año no basta.
 
-Cuando el texto pasa a maquetación, las marcas pueden mostrarse, convertirse en notas o desaparecer. Antes de enviar, guarda una versión con marcas, genera las notas y referencias definitivas y entrega una versión limpia. Conserva la versión marcada y la tabla, con la fecha, para las correcciones posteriores. Al corregir pruebas, usa el texto con marcas como referencia y aplica los cambios también allí.
+Que un proveedor diga que «el usuario es propietario de las salidas» significa que, entre él y tú, no las reclama. No puede darte un derecho de autor que la ley no reconozca, ni protegerte de un tercero cuyo texto se haya reproducido.
 
-### Mantener la correspondencia al reescribir
+### Lo que sale: ¿es protegible?
 
-Toda reescritura puede romper vínculos. Tres casos: la frase se mueve (el identificador debe ir con ella), se divide (cada parte necesita su apoyo) o se funde (la nueva necesita ambos identificadores). Cuando condenses dos afirmaciones en una, comprueba que la nueva frase no diga más que las originales. Es un fallo común: al fundir, aparece una causa que ninguna fuente tenía.
+En muchos ordenamientos el derecho de autor exige autoría humana. La Oficina de Derechos de Autor de Estados Unidos publicó en enero de 2025 la segunda parte de su informe sobre inteligencia artificial, dedicada a esta cuestión. Concluye que el material generado puramente por IA, o con control humano insuficiente sobre los elementos expresivos, no queda protegido; que dar instrucciones, con la tecnología disponible cuando se escribió el informe, no basta por sí solo para convertir a quien las da en autor; y que sí puede protegerse la expresión humana que se perciba en el resultado, así como la selección, coordinación, arreglo o modificación creativa que haga una persona. El análisis es caso por caso. También señala que usar IA como herramienta de ayuda, o incluir material generado en una obra mayor, no quita la protección al conjunto.
 
-![Ciclo de cuatro pasos para que la trazabilidad siga siendo válida después de cambiar el texto](../../../assets/diagramas/clases/33-16-3.svg)
+Eso describe el criterio de una oficina de un país. Otros pueden tratarlo de modo distinto y los tribunales pueden matizarlo. La consecuencia práctica, sin embargo, es razonable en cualquier sitio: si el valor de algo que publicas depende de que nadie más pueda copiarlo, por ejemplo una ilustración central o un texto de marca, apoyarlo en una generación sin trabajo humano sustancial es arriesgado.
 
-El ciclo muestra el mantenimiento. Sostiene que la trazabilidad no se termina: se repite en cada ronda. Deja de valer si el muestreo se toma como verificación completa; solo detecta problemas del sistema.
+Fíjate en el matiz sobre el registro. Para sostener que hubo aportación humana necesitas poder mostrarla: versiones anteriores, lo que la herramienta propuso y lo que tú escribiste, cambiaste u ordenaste. El registro de procedencia no crea derechos, pero ayuda a probar hechos.
 
-### Huérfanas y sin apoyo
+### Lo que sale: ¿infringe algo?
 
-Dos problemas opuestos. Una **nota huérfana** ya no sostiene ninguna frase. No la borres: márcala sin uso, por si el pasaje vuelve. Una **frase sin apoyo** no tiene nota: o la documentas, o la conviertes en opinión explícita, o la retiras. Busca ambas ordenando la tabla y comparando con las marcas del texto.
+Que una salida no esté protegida no la hace libre de riesgo. Un modelo puede producir fragmentos muy parecidos a textos o imágenes existentes, sobre todo si se le pide «al estilo de» una persona concreta, que continúe una obra conocida o que reproduzca un personaje protegido. El estilo como tal no suele estar protegido, pero la expresión concreta, los personajes y ciertas imágenes reconocibles pueden estarlo, y las marcas tienen su propio régimen.
 
-### La dirección hacia delante
+Quien publica responde de lo que publica. Decir «lo generó la máquina» no es, en principio, una defensa con la que convenga contar. Las medidas útiles son modestas: no pedir imitaciones de autorías vivas, buscar frases llamativas entre comillas antes de publicarlas, comparar imágenes generadas con búsquedas visuales y descartar lo que recuerde demasiado a algo concreto. Ninguna garantiza nada.
 
-Cuando una fuente resulte errónea o se retire, filtra la tabla por su código y revisarás todas las frases dependientes. Sin esta dirección tendrías que releer el libro entero buscando. Vale también cuando aparece una fuente mejor: sabrás dónde sustituir.
+### Datos personales
 
-### Responder a una duda
+Un **dato personal** es información sobre una persona identificada o identificable. En la Unión Europea lo regula el Reglamento General de Protección de Datos, y otros países tienen leyes propias con conceptos parecidos y diferencias importantes. Algunas categorías, como las relativas a la salud, las creencias o la vida sexual, reciben en el reglamento europeo una protección reforzada.
 
-Cuando un corrector o lector pregunte, responde con la frase exacta, la fuente y el punto, y con el tipo: «el documento dice esto; la causa es mi inferencia a partir de aquello». Si la fuente no sostiene la frase, dilo y corrige. La trazabilidad no sirve para defender lo indefendible.
+Un manuscrito de memorias está lleno de datos personales: la autora, su familia, vecinos, médicos. Que la autora decida contar su historia no autoriza a cualquiera a tratar esa información de cualquier manera. Enviar el texto a un proveedor es un tratamiento, puede implicar una transferencia a otro país y requiere una base legal que no se presume.
 
-### Versiones
+La herramienta más práctica es la **minimización**: usar solo los datos que la tarea necesita. Para una contracubierta no hacen falta nombres, fechas ni diagnósticos. Valeria puede escribir: «memorias de una hija sobre los últimos años de su padre, en un pueblo, con humor y sin sentimentalismo». El resultado será igual de útil y no habrá salido ningún dato.
 
-Guarda versiones fechadas del texto y de la tabla, y anota qué cambió. Si usas un sistema de control de versiones, el historial te dice cuándo cambió una frase y con qué justificación. Si no, un nombre con fecha y una línea de cambios bastan.
+La **seudonimización** consiste en sustituir los datos que identifican por etiquetas, guardando aparte la correspondencia. Reduce el riesgo, pero el texto sigue pudiendo contener pistas que permiten reconocer a alguien: «el único farmacéutico del pueblo» identifica tanto como un nombre. Por eso seudonimizar no es lo mismo que anonimizar.
 
-### Cuándo empezar
+### El semáforo de entradas
 
-La trazabilidad que se monta al final es arqueología: hay que reconstruir de dónde salió cada frase cuando ya no lo recuerdas. La que se monta mientras escribes cuesta segundos por afirmación. El mejor momento es el primer borrador: al escribir una frase que afirma algo, pon entre corchetes el código de la nota de la que sale. Si no hay nota, escribe [sin apoyo]. Esas dos marcas convierten los huecos en una lista visible y evitan que una frase sin base se integre en el texto como si la tuviera.
+Para decidir deprisa en el día a día, dos preguntas cubren la mayoría de los casos: ¿tengo permiso para hacer esto con este material? ¿contiene información sensible sobre alguien o secretos?
 
-Si empiezas tarde, no intentes trazarlo todo de golpe. Prioriza las afirmaciones que dañarían a alguien si fueran falsas, después las centrales y por último las de ambiente, igual que en la verificación.
+![Matriz de cuatro cuadrantes que cruza si tienes permiso para usar un material y si contiene datos sensibles, para decidir si puede entrar en una herramienta externa](../../../assets/diagramas/clases/33-16-3.svg)
 
-### Afirmaciones compuestas y cómo cortarlas
+La matriz da cuatro respuestas, desde «puede entrar» hasta «no entra y avisa». Lo que sostiene es que la ausencia de permiso bloquea por sí sola, aunque el contenido parezca inocuo. No vale cuando la duda está en una de las dos preguntas: «creo que tenemos permiso» se trata como que no lo tienes hasta comprobarlo.
 
-Muchas frases mezclan hecho, fecha, causa y juicio. «Aquel año, el mercado, que ya era insuficiente, se trasladó por fin gracias a la presión vecinal». Contiene al menos cuatro cosas: que era insuficiente (un juicio), la fecha, el traslado y la causa. La trazabilidad exige preguntar por cada una. El juicio puede ser tuyo y decirse así; la fecha, de un acta; la causa, de una inferencia. Cuando cortas la frase en piezas, muchas veces descubres que una palabra como «por fin» o «gracias a» introducía una valoración que nadie documentó.
+### El camino completo
 
-Los conectores causales merecen una revisión propia. Subraya en tu capítulo «porque», «por», «gracias a», «debido a», «lo que provocó» y comprueba que cada uno tiene apoyo. Es la revisión más rentable de todas.
+![Secuencia de cuatro preguntas que se hacen ante cualquier uso de IA: qué entra, a dónde va, qué sale y quién responde de publicarlo](../../../assets/diagramas/clases/33-16-1.svg)
 
-### La tabla: columnas mínimas y columnas útiles
+El flujo resume las cuatro preguntas en el orden del recorrido del material. Lo que muestra es que los riesgos no viven en un solo punto: entrada, destino, salida y publicación tienen cada uno el suyo. El dibujo se queda corto en proyectos con muchas etapas, donde las cuatro preguntas se repiten en cada traspaso.
 
-Empieza con seis columnas: identificador, resumen de la afirmación, nota, fuente, localizador y estado. Añade tipo y grado cuando el libro tenga afirmaciones discutidas. Una columna de capítulo ayuda a revisar por partes, y una de «sensible» señala las que requieren asesoramiento. No metas en la tabla las citas completas ni tus reflexiones; para eso están las notas. Si la tabla es demasiado ancha, nadie la mantiene.
+### Obligaciones de transparencia y norma europea
 
-Puedes llevarla en una hoja de cálculo, que permite filtrar por fuente y por estado, o en un documento de texto si es corta. Lo importante es poder filtrar y ordenar, y que la tabla y el texto se actualicen en el mismo acto.
+El Reglamento de Inteligencia Artificial de la Unión Europea, Reglamento (UE) 2024/1689, establece obligaciones graduadas, entre ellas de transparencia sobre ciertos contenidos generados y, para quienes proveen modelos de propósito general, de contar con una política de respeto al derecho de autor europeo y publicar un resumen del contenido usado para entrenar. Las fechas de aplicación son escalonadas y han estado en discusión, así que conviene comprobarlas en la fuente vigente antes de sacar conclusiones. Para una editorial que usa herramientas, lo importante es no suponer que cumplir las reglas de una plataforma equivale a cumplir la ley, ni al revés.
 
-### Qué pasa con las ideas que no vienen de una fuente
+### Contratos con quienes crean contigo
 
-Algunas frases son tuyas: interpretaciones, comparaciones, conclusiones. También se trazan cuando el lector podría confundirlas con hechos. En la columna de tipo, escribe «inferencia» y en la de fuente, los elementos en los que se apoya. Así, si una de esas piezas cae, sabrás que la inferencia tambalea. Una conclusión que depende de tres notas es vulnerable a la caída de cualquiera de ellas, y conviene que se vea.
+Gran parte de los riesgos de una editorial no se resuelven mirando la ley general, sino los acuerdos que firma. Con la inteligencia artificial han aparecido preguntas que muchos contratos anteriores no contestan, y conviene revisarlas en las dos direcciones.
 
-### Las imágenes, tablas y cuadros
+La primera dirección es qué puede hacer la editorial con lo que recibe. ¿Puede procesar el texto, la traducción o las ilustraciones con herramientas externas? ¿Para qué tareas: revisión de erratas, textos promocionales, adaptaciones, voz sintética? ¿Puede usarse para entrenar o ajustar un modelo, propio o ajeno? Son permisos distintos, y es razonable que alguien acepte el primero y rechace el último.
 
-Los pies de foto, las leyendas, las cifras de una tabla y los rótulos de un mapa son afirmaciones y necesitan filas. Se olvidan porque no están en el cuerpo del texto y porque se corrigen en otra fase, a veces por otra persona. Añade a la tabla una columna para el tipo de elemento y revisa estos con el mismo rigor. Una fecha errónea en un pie se lee antes que el capítulo.
+La segunda dirección es qué declara quien entrega. Una editorial querrá saber si el texto o las imágenes contienen material generado, con qué grado de intervención humana y si la persona puede garantizar que tiene los derechos que cede. Pedirlo sin definir los términos produce respuestas inútiles: «no usé IA» puede convivir con haber usado un corrector automático. Por eso conviene nombrar usos concretos en lugar de la etiqueta general.
 
-### Lo que la trazabilidad no registra
+Una cláusula clara dice qué se permite, qué se prohíbe, qué hay que comunicar, qué pasa con los datos y qué ocurre si cambia la herramienta. Redactarla es trabajo jurídico. Lo que sí puedes hacer tú es llevar a esa redacción la lista de tareas reales, porque una cláusula escrita sin conocer el trabajo suele prohibir lo que ya se hace o permitir lo que nadie quería.
 
-La trazabilidad dice de dónde sale una frase, no si la fuente tenía razón. Una afirmación puede estar perfectamente trazada y ser falsa porque la fuente lo era. Por eso la tabla lleva un campo de grado de apoyo y otro de verificación separados del de origen. También hay conocimientos que están en tu oficio y que no puedes atribuir a un documento concreto; si son relevantes, anótalos como experiencia propia y decide si basta.
+No olvides a quienes no firman contrato contigo y aparecen en la obra: la persona entrevistada, quien cede una foto familiar, el participante de un taller cuyo relato se reproduce. Lo que consintieron al hablar contigo probablemente no incluía que su testimonio pasara por un servicio externo.
 
-### Una ronda de actualización, paso a paso
+### Voz e imagen de las personas
 
-Después de una reescritura grande, dedica una sesión a ponerlo al día. Primero busca en el texto todos los identificadores y compáralos con la tabla: los que faltan en el texto pueden ser huérfanos o haber desaparecido con un párrafo cortado; los que faltan en la tabla son afirmaciones nuevas sin registrar. Segundo, lee los párrafos que cambiaron y comprueba que cada identificador sigue junto a la idea que sostiene. Tercero, busca frases nuevas que afirmen algo y no tengan marca. Cuarto, actualiza estados. Para un capítulo, suele ser cuestión de minutos si se hace pronto.
+La voz, el rostro y el nombre de una persona pueden estar protegidos con independencia de cualquier obra. Clonar la voz de una narradora, generar un retrato realista de una persona viva para una portada o atribuir a alguien una frase inventada plantea problemas de consentimiento, honor, propia imagen y engaño al público que no se resuelven con el derecho de autor.
 
-Pon la fecha de la ronda en la tabla. Si más tarde aparece un desajuste, sabrás entre qué versiones se produjo.
+La Oficina de Derechos de Autor de Estados Unidos dedicó la primera parte de su informe, publicada en julio de 2024, a las réplicas digitales, y recomendó legislar a nivel federal. Que una oficina recomiende una ley indica que la protección existente le pareció insuficiente, al menos allí. En cada país la respuesta es distinta.
 
-### Muestreo con criterio
+La regla prudente es sencilla: no generes la voz ni la imagen reconocible de nadie sin su permiso escrito, específico para ese uso, con duración y ámbito, y con la posibilidad de saber cómo se usará. La clase Voz sintética trata el caso del audiolibro.
 
-Comprobar todas las filas en cada ronda es imposible. Elige una muestra que incluya las afirmaciones nuevas, las que cambiaron y unas cuantas de las antiguas al azar. Para cada una, sigue la cadena completa hasta el punto de la fuente y compara las palabras, no solo la idea. Si encuentras un error, pregúntate si es un caso aislado o un patrón: por ejemplo, que al fundir párrafos se pierdan causas, o que las páginas de una fuente estén mal. Un patrón se corrige en todo el libro.
+### Qué hacer cuando algo ya salió mal
 
-### La trazabilidad en equipo
+Tarde o temprano alguien envía lo que no debía o publica algo que provoca una queja. Improvisar empeora las cosas, así que conviene tener escritos los primeros pasos.
 
-Cuando intervienen autor, editora, corrector y maquetador, cada uno puede romper vínculos sin saberlo. Acordad reglas sencillas: no se borran marcas sin avisar, toda frase nueva con un hecho lleva marca o un aviso, y las correcciones de datos se anotan en la tabla. El corrector no tiene por qué conocer las fuentes, pero sí saber que un identificador no es un error tipográfico. Explícalo en el encargo.
+Primero, **detén** el uso: no envíes más material y no borres todavía tus propios registros, que necesitarás. Segundo, **anota** qué salió, cuándo, a qué servicio, con qué cuenta y quién lo hizo. Tercero, usa las opciones de **borrado o retirada** que ofrezca el proveedor y guarda la respuesta, sin prometer a nadie que eso elimina todas las copias. Cuarto, **avisa** dentro de la editorial a quien tenga la responsabilidad; si hay datos personales, puede haber plazos legales de notificación que corren desde que se conoce el hecho, y eso se consulta de inmediato. Quinto, **habla** con las personas afectadas según el consejo recibido, con hechos y sin minimizar.
 
-Cuando las correcciones llegan como cambios en un documento, revísalas con el filtro de las marcas antes de aceptarlas en bloque. Es común que una corrección de estilo cambie «se estima» por «se sabe» sin que nadie lo note.
+Una cultura donde quien se equivoca teme contarlo garantiza que te enterarás tarde. Vale más agradecer el aviso y arreglar el procedimiento que hizo fácil el error.
 
-### Del libro a la reedición
+### Qué llevar a asesoría
 
-Una segunda edición es el momento en que la tabla paga su coste. Filtra las afirmaciones sensibles al tiempo y compruébalas; revisa las fuentes que hayan sido corregidas o sustituidas; incorpora las correcciones de lectores y apunta en la tabla la edición en que cambiaron. Sin tabla, la revisión de una reedición suele limitarse a corregir erratas, porque nadie sabe qué comprobar.
+Una consulta útil no es «¿podemos usar IA?». Es algo como: «queremos usar tal servicio, con tal plan, para tal tarea, con este material, del que tenemos estos contratos; estas son sus condiciones consultadas en tal fecha; nuestras dudas son estas tres». Con eso, quien asesora puede responder, y tú ahorras tiempo y dinero.
 
-### Qué hacer con los errores descubiertos tarde
-
-Si encuentras una afirmación mal apoyada después de publicar, no la escondas. Usa la tabla para saber si hay otras que dependen de la misma fuente, anota la corrección, comunícala a la editorial y decide la vía: fe de erratas, cambio en la siguiente impresión o nota en la edición digital. Contesta a quien te avisó con la verdad y agradece. Un libro que corrige bien gana credibilidad.
-
-### Ejemplo de conversación con la correctora
-
-Imagina que la correctora escribe: «La frase del capítulo tres sobre las quejas me parece muy categórica; ¿de dónde sale?». Buscas la marca A032 en el texto, abres la tabla, ves que dice inferencia, con la carta y la entrevista como apoyo, y respondes con las dos fuentes y con la propuesta de redacción. La conversación dura dos minutos y termina con un texto mejor. Sin marca, habría terminado con una frase borrada por precaución o mantenida por inercia.
-
-### Elegir los identificadores para no confundirse
-
-Un identificador útil es corto, visible y fácil de buscar. Usar una letra y tres cifras, por ejemplo A001, permite localizarlo con la función de búsqueda sin confundirlo con años o páginas. No uses los códigos de fuente como identificadores de afirmación: son cosas distintas, y una afirmación puede tener varias fuentes. Si tu libro tiene varios capítulos escritos en paralelo, asigna a cada capítulo un bloque de números, o incluye el capítulo en el código, de modo que dos personas no generen el mismo.
-
-Evita marcas que un programa pueda interpretar como formato, como asteriscos o llaves que algunas herramientas tratan de manera especial. Los corchetes suelen ser seguros, pero prueba con tu programa: inserta, exporta a otro formato y comprueba que siguen ahí.
-
-### La tabla como herramienta de escritura
-
-La tabla no sirve solo para defenderse. Leerla por capítulos muestra dónde se concentran las pruebas y dónde hay un párrafo entero sostenido por una sola fuente o por ninguna. Puede revelar que todo el argumento de un apartado depende de una entrevista, lo cual no es un defecto si el apartado trata de esa experiencia y sí lo es si pretende generalizar. Con esa vista, puedes decidir dónde buscar más, dónde rebajar el tono y dónde acortar.
-
-### Cuando la fuente no permite citar el punto
-
-Algunas fuentes no tienen páginas ni minutos: una web continua, un documento sin foliar, una conversación no grabada. Anota el localizador que puedas: título de sección, orden del párrafo, fecha y hora de la conversación, y guarda la copia o la nota que permita reconstruir el contexto. Di en la tabla que el localizador es aproximado. Es preferible una indicación honesta y aproximada que una precisión inventada.
-
-### Por qué se rompe la trazabilidad y cómo verlo venir
-
-Las roturas tienen causas repetidas. La primera es mover un párrafo sin mover la marca, sobre todo al reorganizar capítulos. La segunda es cortar texto y pegar en otro lugar una versión que habías guardado antes, con marcas antiguas. La tercera es que una fuente se sustituya por otra mejor y las filas sigan apuntando a la anterior. La cuarta es que dos personas editen copias distintas y una se imponga sobre la otra. La quinta es la conversión de formatos, que pierde comentarios o anclas.
-
-Cada causa tiene un momento en que se puede vigilar: al reorganizar, al pegar desde un archivo viejo, al cambiar una fuente, al fusionar copias y al exportar. Si programas una comprobación breve en esos momentos, casi ningún fallo llega a la imprenta.
-
-### Indicadores sencillos
-
-Puedes seguir tres números en la hoja: afirmaciones registradas, afirmaciones verificadas y afirmaciones sin apoyo o pendientes. No son una medida de calidad, pero muestran si el trabajo avanza y dónde se acumula la deuda. Una tasa de pendientes que sube cuando se acerca la entrega es una señal para hablar con la editora antes, no después. Anota además cuánto tardas en responder a una duda de muestra: si supera unos pocos minutos, algo en la estructura está fallando.
-
-### La relación con el dossier y la hoja de verificación
-
-El dossier sintetiza lo investigado y la hoja de verificación comprueba afirmaciones. La trazabilidad las enlaza con el texto: una fila puede apuntar a un hallazgo del dossier o a una línea de la hoja, además de a la fuente. Así, cuando un hallazgo cambie de grado, sabrás qué frases ajustar, y cuando una afirmación se verifique, su estado se actualiza en un solo sitio. Si los tres documentos usan los mismos códigos, moverse entre ellos es inmediato.
-
-No hace falta duplicar datos. Deja que la tabla de trazabilidad contenga solo los enlaces y que cada documento conserve su contenido.
-
-### Trazar sin ahogar la escritura
-
-El riesgo contrario es que el método paralice. Si cada frase se interrumpe para registrar, pierdes el ritmo. Alterna: escribe de corrido y, al terminar un apartado, marca las afirmaciones mientras las tienes frescas. Usa marcas provisionales rápidas, como [?] o [N], que completarás después. Lo único que no se puede dejar para mucho más tarde es el origen: recordar al día siguiente de dónde sacaste algo es fácil; recordarlo tres meses después, no.
-
-### Entregar la versión limpia
-
-Para quitar las marcas sin dejar restos, haz la limpieza en una copia, con una búsqueda que localice el patrón exacto de tus identificadores, y revisa después que no queden dobles espacios ni signos de puntuación huérfanos. Haz una lectura de la versión limpia antes de enviarla. Guarda juntas, con la misma fecha, la versión limpia, la marcada y la tabla. Si la limpieza se hace a mano, pide que otra persona revise un capítulo al azar en busca de corchetes olvidados.
-
-### Cuando la afirmación depende de varias fuentes en desacuerdo
-
-Si una frase se apoya en fuentes que no coinciden, la fila debe mostrarlo. Escribe en la columna de fuente todas las pertinentes, marca cuál apoya y cuál contradice, y refleja la discrepancia en el estado, por ejemplo «en disputa». La redacción del texto ha de seguir ese estado: atribuir o mostrar las dos versiones. Así, si más adelante aparece un documento decisivo, sabrás exactamente qué frase revisar y en qué sentido, sin tener que reconstruir el debate desde cero.
-
-La misma fila sirve para recordar las promesas hechas a las personas entrevistadas: si una cita solo puede usarse de cierta manera o bajo seudónimo, añade esa condición en una columna de restricciones. Una correctora que acorta una frase debe verla antes de cambiarla.
-
-### Trazar citas textuales
-
-Las citas entre comillas merecen un trato propio, porque cualquier cambio las falsea. Para cada una, la fila debe decir de qué documento o grabación sale, en qué punto y si es literal, traducida o editada con consentimiento. Si recortaste palabras, anota dónde y por qué; si tradujiste, quién tradujo y dónde está el original. Antes de imprimir, compara cada cita con su origen letra por letra, no de memoria ni contra una nota copiada de otra nota. Es habitual que una cita se suavice un poco en cada versión hasta que ya no la reconocería quien la dijo.
-
-Marca además las citas en la tabla para que la correctora no «mejore» su gramática. Una corrección de estilo dentro de unas comillas convierte lo que alguien dijo en lo que tú habrías querido que dijera.
-
-### Cifras derivadas y cálculos propios
-
-Algunas cifras del texto no están en ninguna fuente: las calculaste tú, por ejemplo un porcentaje, una diferencia entre dos años o una conversión de unidades. La fila debe conservar las cifras de partida, con su fuente, y la operación realizada. Así otra persona puede repetirla y, si cambia un dato de partida, sabrás que la derivada cambia también. Sin ese registro, un porcentaje correcto se vuelve indefendible y un error de cuenta pasa inadvertido.
-
-Ten cuidado con las comparaciones entre fuentes que no miden lo mismo. Si restas dos cifras que proceden de métodos distintos, el resultado puede parecer exacto y no significar nada. Anota esa advertencia en la columna de límites.
-
-### Qué hacer cuando no hay herramienta
-
-No necesitas un programa especial. Un documento con corchetes y una hoja de cálculo bastan. Lo que hace que funcione es la disciplina de tres gestos: marcar al escribir, mover la marca con la frase y revisar tras cada ronda. Una herramienta sofisticada sin esos gestos produce la misma confusión, solo que con más menús. Elige la más sencilla que tu editorial pueda abrir y que sepas mantener cansado, a las once de la noche y con la maqueta esperando.
-
-### Cómo se presenta al lector
-
-El lector no ve tus identificadores, pero sí se beneficia de ellos: las notas, la lista de fuentes y las atribuciones en el texto salen de la tabla. Decide qué parte de la cadena se muestra, según el género. En un ensayo académico, casi toda afirmación relevante lleva nota; en divulgación, suele bastar una nota de fuentes por capítulo y atribuciones en la frase. En cualquier caso, la versión interna conserva el detalle, de modo que puedes publicar ligero sin haber perdido nada.
-
-### El momento de la maqueta
-
-La maqueta introduce su propio riesgo. El texto se vuelca en otro programa, las notas se renumeran, los pies de foto se escriben de nuevo y a veces alguien corrige directamente sobre las páginas compuestas sin tocar tu archivo. Si la corrección solo vive en la maqueta, tu versión marcada queda atrasada y la siguiente edición partirá de un texto viejo. Acordad que cada cambio de contenido hecho en pruebas se comunica y se replica en la versión marcada y, si afecta a un dato, en la tabla.
-
-Al revisar pruebas, lleva la tabla abierta y comprueba tres cosas: que cada nota numerada apunta a la referencia correcta, que ningún pie de foto cambió una fecha o un nombre y que las salvedades no desaparecieron para que un párrafo cupiera en la página. Esta última es frecuente: se corta «según el acta» para ganar una línea y la afirmación pasa a sonar propia y segura. Si hay que recortar, busca otra frase.
-
-### Qué aprendes sobre tu propia escritura
-
-Tras unas rondas, la tabla devuelve información que no buscabas. Verás qué tipo de frase se te escapa sin apoyo, en qué capítulos tiendes a afirmar causas y qué fuentes usas demasiado. Apunta dos o tres de esos patrones y tenlos presentes en el siguiente borrador. Quizá descubras que las transiciones bonitas son donde nacen tus afirmaciones sin base, o que confías más en lo que te contaron de viva voz que en lo que leíste. Corregir el hábito ahorra más trabajo que corregir cada frase por separado.
-
-### Una prueba antes de extender el sistema
-
-Antes de aplicar las marcas a todo el libro, pruébalas en un solo capítulo durante una ronda completa: escribir, reescribir, pasar por corrección y limpiar. Verás qué columnas no rellenas nunca, qué marcas estorban y en qué paso se pierden. Ajusta el método con esa experiencia y solo entonces extiéndelo. Cambiar de sistema con medio libro marcado es mucho más costoso que dedicar una semana a probarlo al principio. Anota las reglas que decidas en media página, para aplicarlas igual en el capítulo doce que en el primero.
-
-Si trabajas con una editora, enséñale el capítulo de prueba. Ella puede decirte qué formato soporta su flujo y qué necesita ver para revisar, antes de que el método esté demasiado asentado para cambiarlo.
-
-Y cuando cierres una ronda, dedica un minuto a anotar qué filas quedan pendientes y quién las resolverá. Una tabla con pendientes visibles y con dueño es fiable; una que aparenta estar completa porque nadie actualizó los estados es peor que no tener ninguna, porque invita a confiar sin comprobar. Si trabajas solo, ponte a ti mismo una fecha para cada una y revísala antes de entregar.
-
-
-Escribe la fecha de la última ronda en un lugar visible, de modo que quien abra la tabla sepa hasta dónde llega su vigencia.
+Van a asesoría, como mínimo: cláusulas de contratos de autoría, traducción o ilustración; tratamientos de datos sensibles o de menores; publicaciones donde lo generado es parte esencial; reclamaciones recibidas; y cualquier uso que, de salir mal, no puedas deshacer.
 
 ## Ejemplo guiado
 
-Mario rehace el capítulo tres. Todo es inventado.
+Caso ficticio, con respuestas que ilustran el método y no resuelven ningún caso real.
 
-**Pasaje.** «El mercado se trasladó a la plaza nueva en 1954, por las quejas del vecindario, y allí permaneció hasta que se construyó el pabellón».
+**Antes.** La intención de Valeria: «Pego el manuscrito completo y pido una contracubierta vendedora».
 
-**Descomposición.** A031: traslado en 1954. A032: causa, quejas. A033: permanencia hasta el pabellón.
+Recorre las cuatro preguntas. **Qué entra:** el original de Inés Campos, inédito; datos de salud de su padre, nombrado; tres poemas de otra persona. **A dónde va:** un servicio gratuito cuyas condiciones no ha leído. **Qué sale:** un texto breve, quizá con tópicos, quizá con un detalle íntimo que la autora no querría en la contracubierta. **Quién publica:** la editorial.
 
-| Id | Afirmación | Nota | Fuente y punto | Tipo | Estado |
-| --- | --- | --- | --- | --- | --- |
-| A031 | Traslado en 1954 | N12 | Acta F03, folio 8 | Hecho | Verificada |
-| A032 | Por quejas | N18, N19 | Carta F07; entrevista E02 min 9 | Inferencia | Matizar |
-| A033 | Permanece hasta el pabellón | — | — | Sin apoyo | Pendiente |
+Semáforo: permiso, no comprobado; sensibles, sí. No entra.
 
-**Qué aparece.** La carta menciona quejas por suciedad y el acta cita «razones de tráfico». La causa única era una fusión de Mario. A033 no tiene apoyo.
+**Después.** Valeria escribe su propia ficha de doce líneas: tema, tono, época aproximada, dos escenas descritas sin nombres y el lector al que se dirige. Consulta las condiciones de la herramienta aprobada por la editorial y anota la fecha. Pide cinco arranques de contracubierta, descarta tres por genéricos, reescribe uno y completa a mano el resto. Registra la ficha, la instrucción, las cinco propuestas y el texto final.
 
-**Nueva versión.** «El mercado se trasladó a la plaza nueva en 1954 [A031]. El acta habla de razones de tráfico, y una carta de vecinos se quejaba de la suciedad [A032]. Más tarde se construyó un pabellón [A034]».
+Y abre un fragmento de `lista-legal-privacidad.md`:
 
-A034 sustituye a A033 cuando encuentra un documento de la obra, aunque sin la fecha del traslado al pabellón, que no afirma.
+| Pregunta | Respuesta | Estado |
+| --- | --- | --- |
+| ¿Permite el contrato procesar el original con terceros? | No lo menciona | Consultar a asesoría y preguntar a la autora |
+| ¿Hay autorización para los tres poemas? | No consta | Bloquea la publicación, no solo el uso de IA |
+| ¿Se informó a las personas nombradas? | No consta | Asesoría |
+| ¿Entra algún dato personal en la herramienta? | No, solo la ficha redactada | Verificado releyendo la ficha |
+| ¿Conserva o entrena con lo enviado? | Según condiciones consultadas en la fecha anotada | Revisar en seis meses o ante cambios |
 
-**Respuesta a la correctora.** «La fecha está en el acta, folio 8. La causa: dos motivos documentados; el texto ya no afirma que fuera uno». La respuesta tarda un minuto.
+El resultado más valioso no fue la contracubierta. Fue descubrir el problema de los poemas, que habría existido con o sin inteligencia artificial y que nadie había mirado.
 
-**La ronda de actualización.** Tras la cuarta reescritura, Mario busca las marcas en el capítulo y compara. Encuentra dos identificadores que ya no están en el texto, porque borró un párrafo sobre horarios; marca sus filas sin uso. Encuentra tres frases nuevas con fechas y sin marca, las documenta o las convierte en preguntas. Anota la fecha de la ronda. En el muestreo de cinco filas descubre que una página del acta estaba mal copiada: el folio era el 18 y no el 8 que había puesto. Corrige la tabla y revisa las otras referencias al mismo libro de actas.
+### Lo que cambió entre el antes y el después
 
-Segundo caso: una fuente, F07, resulta ser una copia tardía con errores. Mario filtra la columna de fuente y encuentra seis afirmaciones que dependen de ella. Las revisa una a una.
+Compara las dos versiones. En la primera, la herramienta recibía una obra completa que la editorial solo tenía para valorar, y todo el riesgo se asumía para ahorrar media hora de resumen. En la segunda, el resumen lo hace una persona que ha leído el libro, y la herramienta trabaja sobre palabras que la editorial escribió. La calidad del resultado depende ahora de lo bien que Valeria entienda la obra, que es exactamente de lo que debería depender una contracubierta.
+
+Queda un cabo suelto que conviene reconocer. La propia ficha describe la historia de una familia real. Sin nombres ni diagnósticos identifica mucho menos, pero la editorial la publicará asociada a la autora. Lo que diga la contracubierta sobre su padre necesita el visto bueno de Inés, lo haya redactado quien lo haya redactado.
+
+### Segundo caso: la portada con un parecido
+
+Jorge genera para otro libro, también inventado, una ilustración de cubierta. Pidió «un faro al atardecer, estilo de grabado antiguo». No nombró a ningún artista. El resultado le gusta, y en una esquina aparece algo que recuerda a una firma ilegible.
+
+Esa marca es una señal para detenerse. No demuestra que la imagen copie una obra concreta: los modelos de imagen pueden añadir trazos con forma de firma porque aparecen en muchas imágenes. Tampoco demuestra lo contrario. Jorge hace una búsqueda visual inversa, no encuentra nada parecido y anota que la búsqueda no es exhaustiva. Borra la falsa firma, redibuja el faro a partir de fotografías que tiene permiso para usar, cambia la composición y conserva las capas de su archivo.
+
+En el registro escribe qué herramienta usó, la instrucción, la imagen de partida y lo que hizo después. En la lista de publicación marca que la plataforma de destino puede pedir declarar imágenes generadas aunque se hayan modificado, así que hay que consultar su política antes de subir. Si el resultado final conserva partes sustanciales de la generación, no presume exclusividad sobre ellas y se lo dice a Lucía antes de usar la imagen también en mercancía.
+
+El caso muestra que «no encontré nada» es un dato con alcance limitado y que la decisión de publicar sigue siendo de una persona que acepta un riesgo conocido.
 
 ## Práctica
 
-**Materiales:** un capítulo o texto de dos a tres páginas y tus notas; dos horas.
+**Materiales.** Un uso de IA real o planeado. Las condiciones de una herramienta que uses o que podrías usar. Si no usas ninguna, elige las de un servicio de tu interés y léelas sin crear cuenta.
 
-**Paso 1 (20 minutos).** Marca veinte afirmaciones comprobables con identificadores.
+**Paso 1 (15 minutos).** Describe el uso en `caso.md`: tarea, material, herramienta, quién publica.
 
-**Paso 2 (40 minutos).** Construye la tabla con nota, fuente, página, tipo y estado.
+**Paso 2 (20 minutos).** Haz el inventario de lo que entra: obras y sus titulares, personas identificables, secretos. Marca lo que no sabes.
 
-**Paso 3 (20 minutos).** Reescribe un apartado moviendo y fundiendo frases, y actualiza.
+**Paso 3 (30 minutos).** Lee las condiciones y anota en `condiciones.md` las cinco respuestas, con fecha de consulta y el apartado donde lo dice. Si no lo encuentras, escribe «no encontrado».
 
-**Paso 4 (15 minutos).** Busca huérfanas y frases sin apoyo.
+**Paso 4 (15 minutos).** Reescribe la entrada aplicando minimización. Compara qué pierde la tarea.
 
-**Paso 5 (15 minutos).** Muestrea cinco filas hasta la fuente.
+**Paso 5 (25 minutos).** Completa `lista-legal-privacidad.md` con las preguntas, respuestas, estado y destinatario de cada duda.
 
-**Paso 6 (10 minutos).** Genera una versión limpia y guarda la marcada.
+**Paso 6 (10 minutos).** Redacta la consulta a asesoría en menos de una página.
 
-**Prueba de la pregunta.** Pide a otra persona que señale tres frases al azar del texto limpio. Cronometra cuánto tardas en mostrar la fuente y el punto de cada una. Anota dónde tropezaste y ajusta la tabla.
-
-**Entregables:** `trazabilidad.md` con veinte filas, texto marcado y texto limpio.
+**Entregables:** `caso.md`, `condiciones.md`, `lista-legal-privacidad.md` y la consulta redactada.
 
 ## Ejercicios
 
-**Ejercicio 1.** Divide tres frases complejas en afirmaciones. Criterio: cada una con un solo hecho o relación.
+**1. Separa las tres protecciones.** «Quiero subir las actas de nuestro jurado para resumirlas.»
+*Criterio de aceptación:* identifica confidencialidad y datos personales y razona si hay obra protegida. *Pista:* los comentarios del jurado hablan de personas y de originales ajenos.
 
-**Ejercicio 2.** Elige un método de marca para tu herramienta y justifica. Criterio: dices qué riesgo tiene y cómo lo reduces.
+**2. La cláusula ausente.** Redacta el mensaje a una ilustradora cuyo contrato no menciona herramientas de IA.
+*Criterio de aceptación:* dice qué se quiere hacer, con qué, qué pasa con sus imágenes, pide respuesta por escrito y no presume el sí.
 
-**Ejercicio 3.** Funde dos frases y comprueba que no nace una causa. Criterio: la nueva no dice más que las originales.
+**3. Minimiza.** Toma un párrafo inventado con un nombre, un barrio, una profesión y una enfermedad y prepáralo para pedir una revisión de claridad.
+*Criterio de aceptación:* no permite identificar a la persona y conserva la dificultad de redacción. *Solución comentada:* no basta con cambiar el nombre; hay que cambiar o borrar la combinación de barrio y profesión.
 
-**Ejercicio 4.** Simula que una fuente es errónea y lista las frases afectadas. Criterio: filtro por código y acción para cada una.
+**4. ¿Protegible?** Compara tres portadas hipotéticas: generada con una sola instrucción; generada y luego redibujada en gran parte; diseñada a mano con un fondo generado.
+*Criterio de aceptación:* razona sobre aportación humana perceptible, sin afirmar un resultado seguro, y dice qué pruebas guardarías.
 
-**Ejercicio 5.** Responde por escrito a una duda de corrector en cinco líneas. Criterio: fuente, punto, tipo y acción.
+**5. Lee una condición.** Elige una frase de unas condiciones sobre uso de contenidos y explícala en lenguaje sencillo.
+*Criterio de aceptación:* distingue licencia concedida, finalidad y duración, y marca lo que no está claro.
 
-**Ejercicio 6.** Audita cinco filas de un compañero. Criterio: informe de fallos y una mejora.
+**6. Consulta completa.** Convierte «¿es legal?» en tres preguntas concretas para tu caso.
+*Criterio de aceptación:* cada una puede responderse y va acompañada del documento pertinente.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Referencia junto a otra frase | Reescritura sin mover marca | Identificador que viaja |
-| Causa sin fuente | Fusión de frases | Descomponer y verificar |
-| No se sabe qué depende de una fuente | Solo dirección hacia atrás | Columna de código y filtro |
-| Tabla desfasada | Se actualiza al final | Actualizar por ronda |
-| Corchetes en el libro impreso | Sin limpieza | Versión limpia comprobada |
-| Páginas de maqueta como identificador | Posición cambiante | Códigos estables |
+| Se sube un original recibido para valorar | Se cree que tenerlo da derecho a usarlo | Pedir permiso o trabajar sin el texto |
+| «El proveedor dice que la salida es mía» | Se confunde contrato con protección legal | Distinguir lo que cede el proveedor de lo que reconoce la ley |
+| Datos de terceros en la instrucción | Se pega el documento entero por comodidad | Minimizar antes de enviar |
+| Se desactiva el entrenamiento y se sube todo | Se cree que era el único riesgo | Revisar conservación, acceso y permisos |
+| Imitación de una autora viva | Se piensa que el estilo no tiene dueño y todo vale | No pedir imitaciones y comprobar parecidos |
+| No se puede probar la aportación humana | No se guardaron versiones | Registrar entradas, salidas y cambios |
 
-El más grave es la fusión inadvertida: el texto suena más fluido y afirma más. Revisa los conectores «por», «porque» y «gracias a» después de cada reescritura.
-
-El segundo es abandonar la tabla cuando aprieta el plazo, que es cuando más se necesita.
+El más frecuente es el tercero, porque pegar entero es más rápido que escribir una ficha. El más difícil de reparar es el primero: lo enviado no vuelve, aunque borres la conversación de tu pantalla.
 
 ## Autoevaluación
 
-1. ¿En qué dos direcciones sirve la trazabilidad?
+**1. ¿Qué diferencia hay entre derecho de autor y protección de datos en un libro de memorias?**
 
 <details><summary>Respuesta</summary>
 
-De la frase a la fuente y de la fuente a las frases que dependen de ella.
+El primero protege la expresión de quien escribe; la segunda, a las personas de las que se habla. Puede tenerse autorización de una y faltar la de otra.
 
 </details>
 
-2. ¿Qué afirmaciones se trazan?
+**2. ¿Valorar un manuscrito autoriza a procesarlo con una herramienta externa?**
 
 <details><summary>Respuesta</summary>
 
-Las que un lector pueda tomar como hecho y las inferencias relevantes.
+No se puede presumir. Depende del acuerdo y de la ley aplicable; lo prudente es pedir permiso expreso.
 
 </details>
 
-3. ¿Por qué el identificador no puede depender de la posición?
+**3. Nombra cinco cosas que buscar en las condiciones de un servicio.**
 
 <details><summary>Respuesta</summary>
 
-Porque la posición cambia con reescrituras y maqueta.
+Conservación, entrenamiento, acceso de terceros, titularidad y licencia, y reparto de responsabilidad.
 
 </details>
 
-4. ¿Qué pasa al fundir frases?
+**4. Según el informe de la Oficina de Derechos de Autor de Estados Unidos de 2025, ¿bastan las instrucciones para ser autor de la salida?**
 
 <details><summary>Respuesta</summary>
 
-Puede aparecer una relación que ninguna fuente sostiene.
+No por sí solas, con la tecnología disponible al escribirse. Puede protegerse la expresión humana perceptible y la selección, arreglo o modificación creativa, caso por caso. Es el criterio de un país.
 
 </details>
 
-5. ¿Qué es una nota huérfana?
+**5. Si una salida no está protegida, ¿puede infringir?**
 
 <details><summary>Respuesta</summary>
 
-Una que ya no sostiene ninguna frase; se marca y se conserva.
+Sí. Puede reproducir expresión ajena, un personaje o una marca. Son cuestiones independientes.
 
 </details>
 
-6. ¿Qué haces si la fuente no sostiene la frase?
+**6. ¿Por qué seudonimizar no equivale a anonimizar?**
 
 <details><summary>Respuesta</summary>
 
-Corregir, atribuir o retirar, y decirlo.
+Porque la correspondencia existe y el contexto puede identificar a la persona aunque no aparezca su nombre.
 
 </details>
 
-7. ¿Qué se guarda al publicar?
+**7. ¿Qué es minimizar?**
 
 <details><summary>Respuesta</summary>
 
-La versión marcada y la tabla, con fecha, además del texto limpio.
+Usar solo la información que la tarea necesita, por ejemplo una ficha redactada en vez del manuscrito.
 
 </details>
 
-8. ¿Basta un muestreo para verificar?
+**8. ¿Qué acompaña a una buena consulta legal?**
 
 <details><summary>Respuesta</summary>
 
-No, sirve para detectar fallos del sistema.
+La tarea, la herramienta y el plan, el material, los contratos, las condiciones con fecha y las dudas concretas.
 
 </details>
 
@@ -402,67 +331,79 @@ No, sirve para detectar fallos del sistema.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Trazabilidad | traceability | Seguir un dato de texto a fuente y viceversa |
-| Identificador | identifier | Código estable de una afirmación |
-| Localizador | locator | Punto exacto en la fuente |
-| Huérfana | orphan note | Nota sin uso |
-| Versión limpia | clean copy | Texto sin marcas de trabajo |
-| Inferencia | inference | Conclusión propia a partir de datos |
-| Muestreo | sampling check | Comprobación de una parte |
-| Control de versiones | version control | Registro de cambios fechados |
+| Derecho de autor | copyright | Protección legal de la expresión original de una obra |
+| Titular de derechos | rights holder | Quien puede autorizar o prohibir un uso |
+| Dato personal | personal data | Información sobre una persona identificada o identificable |
+| Confidencialidad | confidentiality | Deber de no revelar, por acuerdo o por secreto |
+| Condiciones del servicio | terms of service | Contrato entre usuario y proveedor de una herramienta |
+| Minimización | data minimisation | Tratar solo los datos necesarios |
+| Seudonimización | pseudonymisation | Sustituir identificadores guardando aparte la correspondencia |
+| Autoría humana | human authorship | Aportación creativa de una persona exigida para proteger |
+| Dominio público | public domain | Obras cuyo uso no requiere permiso de explotación |
+| Licencia | licence | Permiso para usar una obra en condiciones definidas |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `trazabilidad.md` con veinte afirmaciones enlazadas con nota, fuente y página.
+El artefacto es `lista-legal-privacidad.md`. Comprueba que:
 
-Lista de verificación:
-
-- Cada fila tiene identificador, nota, fuente, localizador y tipo.
-- Las inferencias están marcadas.
-- No quedan frases sin apoyo sin señalar.
-- La tabla refleja la última reescritura.
-- Cinco filas muestreadas llevan a la fuente.
+- describe el uso, la herramienta y el plan con fecha;
+- inventaría obras, titulares, personas y secretos que entran;
+- recoge las cinco respuestas de las condiciones o declara que no se encontraron;
+- aplica minimización y muestra la entrada final;
+- distingue lo verificado, lo desconocido y lo que requiere asesoría;
+- no afirma conclusiones legales que no tienen respaldo.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Referencias sueltas sin identificadores. |
-| Suficiente | Veinte filas completas. |
-| Sólido | Además, actualización tras reescritura, huérfanas y dirección hacia delante probada. |
+| Insuficiente | «Sin problemas» sin inventario ni condiciones |
+| Suficiente | Tres protecciones separadas, condiciones anotadas y dudas señaladas |
+| Sólido | Además minimiza, cita apartados, redacta la consulta y fija cuándo revisar |
 
 ## Límites
 
-No sustituye la verificación ni garantiza que las fuentes sean correctas. Las funciones de procesadores y gestores cambian; verifica su vigencia. El mercado, los documentos y las personas son inventados.
+Una lista de verificación también puede volverse un trámite. Si se rellena después de haber usado la herramienta, o si todas las casillas dicen «sí» sin un documento detrás, da una tranquilidad falsa y además deja constancia escrita de una comprobación que no ocurrió. Úsala antes, con los papeles delante, y permite que la respuesta sea «no lo sé». Esa respuesta es la que protege, porque detiene el uso hasta que alguien averigüe.
 
-No subas a servicios compartidos tablas con datos personales de testigos; los derechos y la privacidad dependen de la ley aplicable y no es asesoría legal. Las herramientas de inteligencia artificial pueden reescribir y romper vínculos o inventar causas; revisa tras usarlas. Las tablas deben ser legibles con lector de pantalla, con encabezados claros.
+Piensa además en la proporción. Exigir consulta jurídica para cada petición de sinónimos hará que nadie consulte nada cuando de verdad importe. Conviene acordar de antemano qué usos son corrientes y quedan cubiertos por una regla general, cuáles piden una anotación y cuáles no pueden empezar sin visto bueno. Ese reparto es una decisión de la editorial, se revisa cuando cambian las herramientas o las normas, y debe estar escrito donde lo encuentre quien acaba de incorporarse.
+
+La clase no resuelve qué es legal en tu país ni interpreta contratos. La relación entre entrenamiento de modelos y derechos de autor se discute en tribunales y parlamentos; se trata en Datos de entrenamiento y licencias. Los contratos editoriales y las licencias se estudian a fondo en el bloque de propiedad intelectual y derechos.
+
+Las referencias a Estados Unidos y a la Unión Europea son ejemplos de marcos concretos, no el mapa del mundo. Si publicas en varios países, pueden aplicarse varias normas a la vez.
+
+Hay además cuestiones éticas que la ley no cierra. Que algo sea lícito no significa que la autora, la traductora o la ilustradora lo acepten. Contarles de antemano cómo se usan las herramientas con su trabajo evita conflictos que ningún contrato arregla después.
+
+Sobre accesibilidad: redacta la lista con lenguaje claro y estados escritos con palabras, para que pueda usarla cualquier persona del equipo, también con lector de pantalla.
 
 ### Preguntas frecuentes
 
-**¿Veinte filas bastan para un libro?** No; es el ejercicio. Un libro completo puede tener cientos, y conviene empezar por las centrales.
+**Si borro la conversación, ¿desaparece lo que envié?** No necesariamente. Depende de las condiciones de conservación del servicio; compruébalas.
 
-**¿Puedo trazar después de terminar el libro?** Puedes, priorizando lo sensible y lo central, pero cuesta mucho más y habrá afirmaciones cuyo origen ya no recuerdes; para ellas, documenta de nuevo o retíralas.
+**¿Una herramienta instalada en mi ordenador elimina el problema?** Reduce la transmisión a terceros si de verdad no envía nada fuera, cosa que hay que verificar. No resuelve el permiso sobre el material ni los derechos sobre la salida.
 
-**¿Qué hago si el programa elimina las marcas al exportar?** Prueba la exportación con dos marcas antes de usar el sistema en todo el libro. Si se pierden, usa identificadores escritos como texto en lugar de comentarios o campos ocultos.
+**¿Puedo citar los poemas si son pocos versos?** Los límites de la cita dependen de cada ley y del uso. No hay un número universal; consulta.
 
-**¿Se publica la tabla?** Normalmente no; sirve de respaldo interno.
+**¿Basta con que la autora diga que sí por teléfono?** Te orienta, pero no te protege bien ni a ti ni a ella. Confírmalo por escrito, describiendo la tarea, la herramienta y el material, para que las dos partes recuerden lo mismo dentro de un año y para que quien herede el proyecto sepa qué se autorizó.
 
 ## Fuentes
 
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la relación entre afirmación y evidencia. (sugerida, no consultada en esta versión)
-- International Fact-Checking Network, Código de principios. Qué respalda: identificar las fuentes de modo que se pueda replicar la comprobación. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
-- Chicago Manual of Style, edición vigente. Qué respalda: la correspondencia entre notas y bibliografía. (sugerida, no consultada en esta versión)
-- Zotero, documentación de inicio. Qué respalda: la inserción de citas vinculadas en procesadores. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/quick_start_guide
+- Oficina de Derechos de Autor de Estados Unidos, *Copyright and Artificial Intelligence, Part 2: Copyrightability*, enero de 2025. Qué respalda: la exigencia de autoría humana, el papel de las instrucciones y de la modificación creativa (oficial, consultada el 2026-12-26).
+- Reglamento (UE) 2024/1689, de Inteligencia Artificial. Qué respalda: las obligaciones de transparencia y las de los proveedores de modelos de propósito general sobre derechos de autor; las fechas deben verificarse (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2016/679, General de Protección de Datos. Qué respalda: el concepto de dato personal, las categorías especiales, la minimización y la seudonimización (sugerida, no consultada en esta versión).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el marco internacional de protección de las obras (sugerida, no consultada en esta versión).
+- Directiva (UE) 2019/790 sobre los derechos de autor en el mercado único digital. Qué respalda: las excepciones de minería de textos y datos y la reserva de derechos (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Ya puedes seguir cada dato hasta su origen. Antes del proyecto final, la clase Revisión sistemática y estado del arte enseña a hacer lo mismo con la literatura existente sobre un tema, y el Proyecto: dossier de investigación para un libro reunirá la tabla con el dossier.
+Esta clase se apoya en IA asistida vs generada para distinguir cuánta aportación humana hubo, y en Pipeline multiagente + humano para localizar por dónde circula el material. Continúa en Datos de entrenamiento y licencias, en Seguridad y confidencialidad de manuscritos y en Registro de procedencia de intervenciones.
+
+Además de la ley, quien publica acepta las reglas de cada tienda y distribuidora, que no son iguales entre sí y cambian. Ese es el tema de Políticas de plataformas sobre IA, donde aprenderás a consultarlas, fecharlas y convertirlas en acciones antes de subir un libro.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.15](../../33/15/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.17 →](../../33/17/README.md)**
+**[← Clase 33.15](../../33/15/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.17 →](../../33/17/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

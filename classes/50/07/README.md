@@ -1,407 +1,401 @@
 <div align="center">
 
-# 📗 Clase 50.07 — Tendencias: lectura, tecnología y mercados
+# 📗 Clase 50.07 — Simulador: dirigir una editorial por un año
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 7 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 7 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 50.06](../../50/06/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.08 →](../../50/08/README.md)**
+**[← Clase 50.06](../../50/06/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.08 →](../../50/08/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-Ya tienes un plan de formación. Ese plan se apoya, lo digas o no, en una idea sobre el futuro: que ciertas habilidades seguirán haciendo falta, que algún formato crecerá, que cierta herramienta cambiará tu trabajo. Esta clase te enseña a examinar esas ideas antes de invertir en ellas.
+Has visto cómo una editorial planifica catálogo, calcula costos y punto de equilibrio, gestiona flujo de caja y organiza comités y calendarios, en La editorial como empresa y Dirección y gerencia editorial. Aquí no vas a aprender nada de eso desde cero: vas a ponerlo en marcha al mismo tiempo, con consecuencias que se acumulan. Traes además tu registro de errores, que ahora se completa con un registro de decisiones.
 
-Traes del bloque sobre psicología del lector que leer es una actividad con motivos, contextos y hábitos, y que lo que la gente dice sobre su lectura no coincide siempre con lo que hace. Traes del bloque sobre datos y economía editorial la diferencia entre una cifra y una medida comparable. Aquí las reúnes para mirar el sector con método.
+El caso conductor es una editorial inventada, **Ediciones Marea Baja**. Publica narrativa breve y ensayo local. Tiene tres personas en plantilla (dirección editorial, producción y comunicación), colaboradores externos para corrección y diseño, doce títulos en fondo y una caja modesta. Tú la diriges durante doce meses. Todos los datos, precios, plazos y sucesos son ficticios y sirven para entrenar decisiones: no son una proyección de ningún negocio real.
 
-El caso es el de Renata Cifuentes, personaje inventado, que trabaja en una pequeña editorial. En una reunión alguien dice: «Ya nadie lee en papel, hay que pasar todo a audio». La frase se apoya en un titular visto esa mañana. Otra persona responde que ella ve su librería llena. Se discute media hora, cada cual con su impresión, y se sale sin decisión y con la sensación de haber hablado de algo importante.
-
-Producirás `informe-tendencias.md`: unas tres páginas sobre una pregunta acotada, con fuentes, series comparables cuando existan, hipótesis y los límites de tu análisis.
+Vas a producir `plan-anual.md`, `registro-decisiones.md` y `balance-final.md`.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir señal, moda, fluctuación, tendencia y cambio estructural.
-2. Convertir una afirmación vaga sobre el sector en una pregunta que se pueda investigar.
-3. Evaluar una fuente según quién la produce, qué mide, cómo y sobre quiénes.
-4. Comparar datos a lo largo del tiempo sin mezclar definiciones ni unidades.
-5. Separar descripción, explicación y proyección en un texto propio.
-6. Formular hipótesis con ámbito, plazo y condición de refutación.
-7. Traducir un hallazgo en una decisión prudente, o en la decisión de no hacer nada todavía.
+1. Traducir un estado inicial (catálogo, presupuesto, equipo) en un plan anual coherente.
+2. Calcular el punto de equilibrio y la contribución de un título con supuestos explícitos.
+3. Distinguir resultado y flujo de caja y detectar meses de tensión.
+4. Tomar decisiones bajo información incompleta, registrando opciones, supuestos y disparadores de revisión.
+5. Ajustar el plan ante imprevistos sin perder coherencia.
+6. Cerrar el año con un balance que separe suerte de decisión y extraiga lecciones.
 
 ## Por qué importa
 
-Las decisiones editoriales se toman hoy y sus resultados llegan meses o años después. Elegir un formato, contratar una colección o invertir en una herramienta implica apostar sobre lo que vendrá. No puedes dejar de apostar, pero puedes hacerlo sabiendo qué sabes.
+Cada concepto de gestión por separado parece sencillo. Juntos, se vuelven difíciles: publicar más mejora el catálogo y agota la caja; reducir la tirada protege el dinero y sube el coste por ejemplar; contratar ayuda alivia al equipo y aumenta los fijos. La simulación obliga a sostener todo a la vez y a descubrir esas tensiones sin que nadie pierda su empleo ni su casa.
 
-El sector del libro es especialmente propenso a las profecías: se ha anunciado varias veces la muerte del libro impreso, de la librería o de la novela. Algunas transformaciones han sido profundas y otras han quedado muy por debajo de lo anunciado. Quien aprende a mirar con método evita dos errores costosos: correr detrás de cada novedad y negar un cambio real porque le incomoda.
-
-Además, una tendencia mal contada se propaga. Si escribes en un informe que «el audio está desplazando a la lectura» sin base, alguien lo repetirá en otra reunión como hecho.
+El valor no está en «ganar». Está en el registro: qué sabías, qué supusiste, qué elegiste y qué ocurrió. Con eso puedes decir después si decidiste bien o solo tuviste suerte.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Pregunta acotada | Define qué, quién, dónde y cuándo | Sin ella no hay dato pertinente |
-| Fuente | Alguien midió algo de cierta manera | Sus límites limitan tu conclusión |
-| Serie | Mismo indicador en varios periodos | Separa cambio de ruido |
-| Hipótesis | Afirmación refutable | Permite corregirse |
-| Decisión | Acción proporcionada a la certeza | Evita apostar todo a una conjetura |
+| Estado inicial | Define recursos y restricciones | Sin él cualquier plan es posible |
+| Plan anual | Reparte títulos, dinero y tiempo | Vincula decisiones entre sí |
+| Contribución | Lo que un título aporta tras sus costos | Decide qué sostiene la estructura |
+| Caja | Entradas y salidas en el tiempo | Una editorial cierra por falta de liquidez, no solo por pérdidas |
+| Registro | Opciones, supuestos y disparadores | Permite revisar y aprender |
 
 ## La idea, paso a paso
 
-### Cinco cosas que se llaman «tendencia»
+### Las reglas del simulador
 
-Una **señal** es un hecho aislado que llama la atención: una editorial lanza una colección en audio, una librería de tu barrio cierra, un formato se comenta mucho. Las señales son útiles para hacerse preguntas y muy malas para responderlas.
+La simulación dura un año dividido en cuatro trimestres. En cada uno ocurre lo mismo: lees el estado, sacas un suceso, decides, calculas y ajustas.
 
-Una **moda** es un interés intenso que sube y baja en poco tiempo: un tipo de cubierta, un género que domina las mesas durante una temporada. Puede ser muy rentable mientras dura, y peligrosa si planificas como si fuera permanente.
+![Ciclo trimestral del simulador: leer el estado, recibir un imprevisto, decidir y justificar, calcular el efecto y revisar el plan](../../../assets/diagramas/clases/50-07-1.svg)
 
-Una **fluctuación** es la variación normal de una medida. Las ventas de un año suben o bajan por un título excepcional, el calendario, una crisis o la forma de contar. No toda subida es un comienzo.
+El ciclo muestra que cada trimestre termina cambiando el plan y empieza leyendo lo que ese cambio produjo. Lo que se ve es que la decisión no es un acto aislado sino un eslabón: lo que eliges en marzo estrecha lo que puedes elegir en junio. Sostiene que revisar el plan es parte del trabajo y no señal de haberse equivocado. Deja de valer si se juega como ritual y se cambia todo cada trimestre: un plan que no resiste nada tampoco sirve para coordinar.
 
-Una **tendencia** es un cambio en una dirección, sostenido durante varios periodos y visible en más de una fuente. Aun así puede frenarse o invertirse.
+Reglas básicas. Una decisión no se puede deshacer una vez que genera compromiso: firmar un contrato, enviar a imprenta. Cada decisión se escribe **antes** de conocer su efecto. No puedes usar información de sucesos futuros. Los cálculos se muestran. Si inventas un supuesto, lo anotas como tal. Y si juegas con otra persona, una hace de árbitro: saca sucesos y aplica consecuencias.
 
-Un **cambio estructural** modifica las reglas: cómo se produce, se distribuye o se paga. La aparición de la impresión bajo demanda o de los lectores electrónicos alteró costes y canales, más allá de cuánto se vendiera un año concreto.
+Las unidades monetarias (u) son ficticias, para que no las confundas con precios reales.
 
-Las fronteras no son nítidas, y solo con el tiempo se sabe en qué categoría estaba algo. Por eso hablamos de hipótesis.
+### El estado inicial
 
-![Cuatro cuadrantes que cruzan si un cambio se sostiene en el tiempo con si afecta a tu trabajo, para decidir qué hacer con él](../../../assets/diagramas/clases/50-07-2.svg)
+- **Caja:** 40.000 u.
+- **Costos fijos:** 4.000 u al mes (sueldos, oficina, servicios): 48.000 al año.
+- **Fondo (doce títulos):** aporta, ya descontadas regalías y reimpresiones, unas 2.000 u al mes: 24.000 al año.
+- **Título nuevo tipo:** preproducción (edición, corrección, diseño) 3.000 u; impresión 2 u por ejemplar; precio de venta al público 16 u; la editorial cobra 8 u por ejemplar vendido tras descuentos de librería y distribución; regalía de autor de 1,6 u por ejemplar (10 % del precio de venta).
+- **Capacidad:** el equipo puede producir como máximo seis títulos nuevos al año sin contratar más ayuda.
+- **Cobros:** la librería paga con noventa días de retraso, aproximadamente. Las regalías se liquidan al año siguiente.
 
-El cuadro cruza dos juicios, si el cambio parece sostenido y si toca tu trabajo, y asocia a cada combinación una acción de tamaño distinto. Sostiene que la respuesta a la incertidumbre no es esperar ni lanzarse, sino ajustar la inversión. No sirve para saber en qué cuadrante estás con seguridad: esa clasificación es tu hipótesis y debe revisarse.
+Antes de decidir nada, comprueba qué significa esto. Sin ningún título nuevo, el año termina con 24.000 u de ingresos del fondo y 48.000 de gastos fijos: un hueco de 24.000. La editorial no puede sobrevivir haciendo «lo mismo».
 
-### Convertir la frase en pregunta
+### Cuánto aporta un título
 
-«Ya nadie lee en papel» no se puede investigar tal como está. ¿Quién es nadie? ¿Qué es leer? ¿Desde cuándo? ¿En comparación con qué?
+Tomemos una tirada de 1.500 ejemplares. Costo de producción: 3.000 de preproducción más 1.500 por 2 u de impresión, 3.000. Total: 6.000 u, pagado antes de vender.
 
-Una pregunta acotada dice **qué** se mide, sobre **quién**, **dónde** y en qué **periodo**. Por ejemplo: «En los últimos cinco años, ¿ha cambiado en mi país la proporción de personas adultas que declaran haber leído algún libro en papel, digital o audio?». O, más útil para Renata: «¿Qué ha pasado en las tres últimas ediciones disponibles de la encuesta de hábitos de lectura de mi país con los lectores de nuestro grupo de edad, por formato?».
+Cada ejemplar vendido deja 8 u de cobro menos 1,6 de regalía, 6,4 u. El **punto de equilibrio** es 6.000 entre 6,4: unos 938 ejemplares vendidos. Si vendes 900, pierdes 240 u. Si vendes 1.200, ganas 1.680 u: 9.600 de cobros menos 1.920 de regalías menos 6.000 de producción.
 
-Puede que no exista el dato. Descubrirlo es un resultado: significa que la discusión se apoyaba en algo que nadie ha medido, y que tendrás que decidir con indicios o medir algo tú a pequeña escala.
+Fíjate en lo que esto excluye: no hay devoluciones, no hay costo de almacenaje ni de envíos propios ni de promoción. Cada supuesto simplifica, y la simulación te permite añadirlos después. Si además asignas al título una parte de los costos fijos, el equilibrio sube mucho.
 
-### Qué mide cada tipo de dato
+Con seis títulos que vendan 1.200 cada uno, la contribución es 10.080 u. Sumada al fondo, 34.080. Contra 48.000 de fijos, faltan 13.920. Este es el primer hallazgo del simulador, y conviene que lo sientas antes de leer soluciones: **un catálogo bien hecho y vendido correctamente puede no sostener la estructura**.
 
-![Cuatro capas que separan lo que la gente declara, lo que compra, lo que accede y lo que efectivamente lee](../../../assets/diagramas/clases/50-07-3.svg)
+### Resultado y caja no son lo mismo
 
-Las capas separan cuatro cosas que se confunden al decir «lectura». Lo declarado, lo comprado y lo accedido son aproximaciones a lo leído, cada una con su sesgo. La conclusión es que dos fuentes pueden discrepar sin que ninguna mienta. La figura no ordena las capas por calidad: una encuesta bien hecha puede informar más sobre hábitos que un registro de descargas enorme y sin contexto.
+![Comparación entre el resultado de un título, que suma ingresos y costos de todo el año, y la caja, que mira cuándo entra y sale cada pago](../../../assets/diagramas/clases/50-07-2.svg)
 
-Las **encuestas de hábitos** preguntan a una muestra de personas. Importan el tamaño y el método de la muestra, la redacción de las preguntas, la definición de «lector» y la fecha. Si una edición pregunta por libros leídos «en el último año» y otra «en los últimos tres meses», no son comparables.
+La comparación muestra dos preguntas sobre el mismo dinero. Lo que se ve es que el resultado dice si vale la pena hacer un título y la caja dice si podrás pagar en la fecha en que toca. Sostiene que un proyecto rentable puede ahogar a la editorial si el pago va por delante del cobro. Deja de valer si se olvida que el resultado también tiene supuestos: una venta prevista que no llega estropea las dos cifras.
 
-Las **estadísticas de la industria** recogen facturación, ejemplares o títulos, a menudo declarados por editoriales asociadas. Pueden dejar fuera la autoedición, a empresas no asociadas o ciertos canales. Además, facturación y ejemplares cuentan historias distintas: si sube el precio, puede crecer el dinero y bajar la cantidad.
+Veámoslo con el calendario. Supón que publicas dos títulos en cada uno de los tres primeros trimestres y que la producción de cada par cuesta 12.000 u. Los cobros de cada título llegan con retraso: digamos 4.000 u en el segundo trimestre, 9.000 en el tercero y 14.000 en el cuarto.
 
-Los **registros de registro de obras**, como los de identificadores, cuentan productos registrados, no libros leídos ni obras distintas: un mismo título puede tener varios identificadores según el formato.
+| Trimestre | Caja inicial | Fondo | Fijos | Producción | Cobros nuevos | Caja final |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 40.000 | 6.000 | 12.000 | 12.000 | 0 | 22.000 |
+| 2 | 22.000 | 6.000 | 12.000 | 12.000 | 4.000 | 8.000 |
+| 3 | 8.000 | 6.000 | 12.000 | 12.000 | 9.000 | -1.000 |
+| 4 | -1.000 | 6.000 | 12.000 | 0 | 14.000 | 7.000 |
 
-Los **datos de bibliotecas** muestran préstamos y usos, condicionados por el presupuesto y la oferta. Si se compran más libros digitales, subirán los préstamos digitales aunque la demanda no haya cambiado tanto.
+En el tercer trimestre la caja queda en negativo. La editorial no puede pagar, aunque los títulos vendan según lo previsto y lo cobrado en el cuarto trimestre la recupere. Además, a fin de año deberá regalías que no se han pagado todavía. Quien mire solo la contribución anual no verá la crisis.
 
-Los **datos de plataformas** son a menudo parciales, se publican cuando interesa al publicador y no siempre permiten comprobar el método.
+### Las palancas
 
-### Evaluar la fuente
+Frente al hueco y a la tensión de caja, tienes palancas. Cada una tiene coste.
 
-Antes de usar una cifra, responde: ¿quién la produce y qué interés tiene?, ¿qué definió?, ¿a quiénes observó?, ¿cómo?, ¿cuándo?, ¿puedo ver el informe original y no solo la nota de prensa o la noticia?, ¿qué advierte el propio informe sobre sus límites?
+- **Menos títulos o más espaciados.** Reduce inversión; reduce catálogo y la contribución.
+- **Tiradas menores.** Menos dinero comprometido; más coste por ejemplar y riesgo de quedarte sin stock.
+- **Reducir fijos.** Espacio compartido, jornadas distintas; afecta a personas, tiene obligaciones laborales y quita capacidad.
+- **Preventa o financiación colectiva.** Trae caja antes; exige esfuerzo de comunicación y cumplir lo prometido.
+- **Coediciones.** Reparte costo y riesgo; reparte también ingresos y control.
+- **Fondos concursables o subvenciones.** Pueden aportar mucho; son inciertos y tienen bases y plazos.
+- **Ingresos por servicios** (edición para terceros). Aportan caja; compiten por las horas del equipo.
+- **Venta directa.** Cobra antes y sin descuento de librería; requiere logística y no debe romper la relación con librerías.
 
-Ir al original es la regla que más errores evita. Una noticia puede decir «el audiolibro crece un tercio» y el informe aclarar que se refiere a la facturación de las empresas participantes, sobre una base pequeña. Las dos cosas importan: un porcentaje grande sobre una cantidad pequeña puede ser un cambio modesto en números absolutos.
+Ninguna es la solución. Tu plan es una combinación y la justificación de cada una. Para evaluarlas, escribe de cada palanca qué dinero mueve, cuándo lo mueve, qué trabajo exige y qué pasaría si falla. Una subvención que no llega, por ejemplo, no solo resta un ingreso: deja también gastos ya comprometidos en su nombre.
 
-Un interés no invalida un dato. Una asociación del sector o una empresa pueden publicar cifras correctas. El interés te dice qué preguntas hacer: qué dejaron fuera, qué año eligieron como comparación.
+### Construir el plan anual
 
-### Comparar en el tiempo sin engañarte
+Un plan coherente responde en una página: qué publicarás (cuántos títulos, de qué colección, en qué meses), cuánto cuesta cada uno y cuándo se paga, cómo se cubren los fijos, qué capacidad usa cada mes, qué harás si las ventas son un 25 % menores y qué no vas a hacer.
 
-Para ver una tendencia necesitas **el mismo indicador, medido igual, en varios momentos**. Comprueba que no cambiaran la definición, la muestra, el método o la unidad. Si un informe advierte una ruptura de serie, no unas los tramos como si nada.
+La última pregunta vale tanto como las demás. Un plan que promete crecer, abrir colección, ir a tres ferias y mejorar la web sin aumentar recursos no es un plan sino una lista de deseos.
 
-Elige el punto de partida con cuidado. Empezar la comparación en un año excepcional, de cierre de librerías o de auge puntual, puede fabricar una subida o una caída. Si puedes, mira tres o más periodos.
+Incluye el **calendario de producción** con dependencias: un título para marzo exige manuscrito entregado meses antes, corrección, maquetación, pruebas e imprenta. Calcula hacia atrás desde la fecha de venta, con márgenes. La capacidad es un recurso: dos títulos en la misma quincena de cierre para la persona de producción es un cuello de botella.
 
-Distingue **cambio absoluto** y **relativo**. Pasar de 2 a 3 lectores de cada cien es un aumento de un punto y también de la mitad. Ambas frases son ciertas y producen impresiones muy distintas. Da las dos.
+### Registrar las decisiones
 
-Si hay dinero, considera la inflación: una facturación que crece menos que los precios ha caído en términos reales. Y si comparas países, desconfía: monedas, definiciones y coberturas cambian.
+Cada decisión relevante lleva:
 
-### Descripción, explicación y proyección
+1. Número y trimestre.
+2. Situación y pregunta.
+3. Opciones consideradas, incluida «no hacer nada».
+4. Elegida y razones.
+5. Supuestos.
+6. Qué dato te haría cambiar (disparador).
+7. Efecto esperado en caja, plazos y personas.
+8. Efecto observado (se completa después).
 
-Son tres operaciones y conviene que tu informe las separe visiblemente.
+Escribir la opción «no hacer nada» obliga a comparar. A menudo es razonable y se omite por el impulso de actuar.
 
-**Describir:** «En la serie consultada, la proporción subió en las tres últimas ediciones». **Explicar:** «Posiblemente influyeron la mayor oferta y el uso del teléfono». **Proyectar:** «Si continúa, en dos años podría ser relevante para nuestra colección».
+![Cuatro cuadrantes que cruzan el impacto de una decisión con la facilidad de revertirla para repartir el tiempo de análisis](../../../assets/diagramas/clases/50-07-3.svg)
 
-La descripción puede comprobarse contra la fuente. La explicación es una conjetura que exige más evidencia: que dos cosas ocurran a la vez no demuestra que una cause la otra. La proyección es la más débil: depende de que las condiciones se mantengan.
+La matriz muestra que no todas las decisiones piden el mismo esfuerzo. Lo que se ve es que el tiempo de análisis depende de impacto y reversibilidad, no de lo que más angustia. Sostiene que puedes ser rápido en lo reversible y lento en lo que compromete. Deja de valer cuando crees que algo es reversible y no lo es: una promesa pública, la relación con un autor o un despido rara vez se deshacen sin costo.
 
-Usa un vocabulario que refleje la fuerza de cada afirmación: «los datos muestran», «es compatible con», «conjeturo que». No es timidez; es exactitud.
+### Sensibilidad: qué supuesto manda
 
-### Formular una hipótesis que se pueda refutar
+Antes de discutir qué libro publicar, averigua qué cifra cambia más el resultado. Se llama análisis de sensibilidad y aquí cabe en tres cálculos. Parte del título tipo con 1.200 ventas, que gana 1.680 u.
 
-![Secuencia de cinco pasos: observar una señal, buscar series comparables, comprobar en varias fuentes, formular una hipótesis con límites y fijar qué la refutaría](../../../assets/diagramas/clases/50-07-1.svg)
+Si las ventas bajan un 10 %, a 1.080, los cobros son 8.640, las regalías 1.728 y el resultado, 912 u: se pierde casi la mitad de la ganancia por una caída pequeña. Si la impresión sube de 2 a 2,4 u por ejemplar, el coste de la tirada de 1.500 pasa de 3.000 a 3.600 y el resultado baja a 1.080. Si la preproducción se reduce en 500 u, el resultado sube a 2.180.
 
-La secuencia muestra el camino completo y termina en la refutación. Sostiene que una hipótesis sin condición de abandono es una creencia. Deja de valer como orden estricto cuando partes de una teoría y buscas señales, algo legítimo si mantienes la última etapa.
+La conclusión es que la venta es el supuesto más frágil y el que más pesa. Eso dirige tu atención: conviene más investigar la demanda que regatear la impresión. Y explica por qué una rebaja de coste que se obtiene reduciendo la calidad de la corrección puede costar ventas y no valer la pena.
 
-Una buena hipótesis dice: para qué público, dónde, en qué plazo, qué esperas ver y qué te haría cambiar. «Entre lectores de nuestra colección que se desplazan a diario, ofrecer versión en audio aumentará las consultas en los próximos doce meses. La abandonaré si tras un año las consultas no superan el umbral fijado antes de lanzar».
+Haz la sensibilidad con una sola variable cada vez para ver su efecto. Después, combina dos o tres en el escenario pesimista, porque en la vida suelen ir juntas: si un libro se retrasa, además puede venderse menos.
 
-Puedes manejar **escenarios**: uno en que el cambio se acelera, otro en que se estabiliza y otro en que retrocede. No asignes probabilidades con decimales que no puedes justificar. Para cada escenario, pregunta qué decisión de hoy resistiría mejor.
+### La preventa sin autoengaño
 
-### Sesgos que distorsionan la mirada
+La preventa adelanta caja y da una señal temprana de interés, pero tiene reglas. El dinero que entra antes de que el libro exista conlleva una obligación: entregar, en la fecha prometida, lo anunciado. Si el libro no sale, hay que devolver. Por eso no es un ingreso libre hasta que el libro está entregado.
 
-El **sesgo de disponibilidad** hace que pese lo que recuerdas fácilmente, como la librería que viste cerrar. El **sesgo de confirmación** te lleva a guardar las noticias que coinciden con lo que ya piensas. El **sesgo de supervivencia** muestra los éxitos de un formato y oculta los muchos intentos que no funcionaron. Y la **novedad** se confunde con importancia.
+En los números del simulador, una preventa que trae 2.000 u mejora la caja del trimestre, pero no aumenta las ventas totales por sí sola: buena parte de quienes compran antes habrían comprado después. Anota qué parte consideras venta adicional y qué parte solo anticipada. Una proyección que suma la preventa como si fuera todo dinero nuevo cuenta dos veces.
 
-Una defensa práctica: escribe antes de buscar qué esperas encontrar, y busca deliberadamente una fuente que pueda contradecirte.
+Define también su límite de honestidad: no anuncies una fecha que sabes improbable para cerrar la caja. Es el tipo de decisión que parece resolver un problema y crea uno de confianza que después cuesta más.
 
-### Mirar también hacia la oferta y la regulación
+### La capacidad del equipo en semanas
 
-Las tendencias no son solo de lectores. Cambian los costes del papel y la impresión, las condiciones de las plataformas, las normas de accesibilidad y de derechos, las herramientas de producción. A veces un cambio de regla pesa más que un cambio de gusto. Para lo normativo, ve al texto o a la fuente oficial, con su fecha de aplicación y su ámbito; lo demás son resúmenes.
+Convierte el plan en semanas de trabajo. Supón, de forma ficticia, que cada título exige a la persona de producción seis semanas repartidas y que dispone de unas cuarenta y cuatro semanas efectivas al año, descontando vacaciones, ferias, imprevistos y administración. Seis títulos son treinta y seis semanas: queda margen de ocho. Una subvención que exige un informe, una reimpresión urgente o un autor que entrega tarde consumen ese margen.
 
-Sobre la inteligencia artificial hay debate abierto acerca de autoría, derechos, empleo y confianza del lector. Trátalo como cualquier otra cuestión: separa lo que ya ha ocurrido de lo que se pronostica.
+Ahora mira la distribución. Si cuatro de los seis títulos se cierran entre septiembre y noviembre para llegar a la campaña de fin de año, las semanas no se reparten, se amontonan. El cuello de botella no aparece en el total anual. Dibuja las semanas de cierre en un calendario y marca las superposiciones antes de decidir fechas.
 
-### La base del porcentaje
+El mismo razonamiento sirve para la comunicación. Un lanzamiento necesita trabajo antes y después de la fecha, y dos libros en la misma semana compiten entre sí por la atención de librerías y medios.
 
-Casi toda cifra llamativa sobre el sector esconde una pregunta: ¿sobre qué total? «La mitad lee en digital» puede referirse a la mitad de la población, de quienes leen libros, de quienes tienen un dispositivo o de quienes contestaron una encuesta en línea. Cada base da un sentido distinto y la última deja fuera, por construcción, a quienes no usan internet.
+### Información incompleta
 
-Acostúmbrate a reescribir la cifra con su base completa antes de usarla: «de cada cien personas adultas encuestadas que declaran leer libros, tantas usan digital». Si al hacerlo no puedes completar la frase, todavía no tienes el dato; tienes un número. Y cuando dos informes den porcentajes muy distintos sobre lo mismo, compara primero las bases, que suelen explicar buena parte de la diferencia.
+Nunca sabrás las ventas de un título antes de publicarlo. Trabaja con **escenarios**: pesimista, central y optimista, cada uno con sus cifras, y pregunta si el plan sobrevive al pesimista. Si no sobrevive, decide qué harías y cuándo, antes de que ocurra. Un disparador como «si a los tres meses las ventas no llegan a 500, no se reimprime y se reduce la tirada del siguiente» es más útil que una intuición.
 
-Lo mismo ocurre con las muestras pequeñas. Un subgrupo, como lectores de poesía de cierta edad, puede contar con muy pocas respuestas dentro de una encuesta grande. Las diferencias de una edición a otra en ese subgrupo pueden ser puro azar. Los informes serios advierten del margen de error o del tamaño del subgrupo; búscalo y, si no está, trata la comparación con mucha cautela.
+Ten cuidado con los **títulos comparables**. Si tu único dato es «el libro parecido vendió mucho», pregunta en qué se parecen de verdad: autor, precio, momento, canales.
 
-### Promedios que engañan
+### Personas
 
-Un promedio de libros leídos al año puede subir porque unas pocas personas leen muchísimo más, mientras la mayoría sigue igual. Si tu decisión depende de cuántas personas leen algo, necesitas la distribución: cuántas leen ninguno, pocos o muchos. La mediana, que es el valor que deja a la mitad por encima y a la mitad por debajo, suele informar mejor que la media cuando hay casos extremos.
+En una editorial de tres, la ausencia de una persona detiene un proceso. El simulador debe contar la capacidad en horas o semanas y no solo en dinero. Si decides un séptimo título, di quién lo hará, qué deja de hacer y qué pasa si alguien enferma. Las decisiones sobre empleo o condiciones laborales dependen de la ley y de cada contrato; en la simulación no las trates como ajustes de una celda.
 
-Algo parecido ocurre con las ventas. El mercado editorial acostumbra a concentrar mucho volumen en pocos títulos, de modo que una venta media por título puede no describir a casi ningún libro real. Cuando planifiques un catálogo pequeño, pregunta qué le pasa al título típico, no al promedio.
+### Elegir qué publicar
 
-### Observar de primera mano sin engañarte
+El plan de Marea Baja no puede llenarse de casillas vacías llamadas «título 1» y «título 2». Aunque los libros sean ficticios, cada uno necesita una ficha mínima: tema, lector esperado, canal principal, estado del manuscrito, razón para estar en el catálogo y supuesto de ventas. Sin esa ficha, la contribución es un número sin origen.
 
-Además de informes, puedes recoger indicios propios: preguntar a libreros qué les piden, mirar las consultas de tu web, anotar qué formatos pregunta la gente en una feria, contar préstamos en una biblioteca que te lo permita. Son datos valiosos porque hablan de tu público, y limitados porque no representan a la población.
+Para elegir entre propuestas, puntúa cada una con cuatro preguntas: ¿encaja en la colección?, ¿tenemos cómo llegar a su lector?, ¿es compatible el costo con lo que podemos vender?, ¿cuánto depende de una condición que no controlamos? Un libro excelente sin canal puede ser una peor decisión que uno correcto con un canal claro, y esa frase merece discutirse, porque una editorial también publica por valor cultural. Si decides publicar algo por razones culturales aunque no se cubra, dilo en el plan y di de dónde sale el dinero que lo sostiene.
 
-Para que sirvan, define antes qué vas a contar, con qué criterio y durante cuánto tiempo. Anota también lo que no ocurre: diez personas preguntaron por audio, ¿de cuántas? Un registro de una línea por consulta, con fecha y tema, permite comparar meses sin depender del recuerdo. No apuntes datos personales que no necesites y avisa cuando corresponda.
+### Autores y lectores
 
-La conversación con profesionales aporta explicaciones que las cifras no dan. Un librero puede contarte que una categoría cayó porque el distribuidor cambió condiciones, no porque nadie la quiera. Trátalo como una explicación candidata y busca cómo comprobarla.
+Cada decisión afecta a alguien fuera de la oficina. Retrasar un título rompe expectativas de un autor; pagar regalías tarde erosiona la confianza y puede incumplir contrato; subir precios sin explicación afecta a lectores y librerías. Incluye en cada decisión una línea: a quién afecta y cómo se le comunica.
 
-### Cohortes, edad y época
+### Sucesos
 
-Cuando un informe dice que las personas jóvenes hacen algo distinto, hay tres explicaciones posibles que se confunden. Puede ser un efecto de **edad**: a esa edad se hace así y se dejará de hacer más tarde. Puede ser un efecto de **generación**: quienes nacieron en ciertos años conservarán la costumbre al envejecer. O puede ser un efecto de **época**: algo que en ese periodo afectó a todas las edades a la vez.
+El árbitro saca un suceso por trimestre. Algunos ejemplos ficticios que puedes usar o mezclar:
 
-Con una sola fotografía no puedes distinguirlos. Necesitas observar a la misma franja de edad en años distintos, o seguir a una misma generación a lo largo del tiempo. Si tu plan editorial supone que quienes hoy leen en cierto formato seguirán haciéndolo dentro de quince años, estás suponiendo un efecto de generación. Escríbelo como supuesto, porque es de los que más se dan por sentados.
+- La imprenta avisa de tres semanas de retraso.
+- Un título del fondo se menciona en un programa y agota existencias.
+- Una subvención que contabas se resuelve negativamente.
+- Un autor entrega un manuscrito con seis semanas de retraso.
+- Una editorial extranjera pregunta por los derechos de traducción de un título.
+- El distribuidor cambia sus plazos de pago.
+- La persona de producción pide reducir jornada.
+- Una librería importante devuelve un 30 % de un envío.
 
-Lo mismo vale para la lectura escolar. Un descenso de lectura voluntaria al entrar en la adolescencia, si tu fuente lo muestra, no predice por sí solo cómo leerán esas personas de adultas.
+Para cada suceso, define qué cambia en números o plazos antes de decidir, y no después, para no inventar consecuencias a la medida de tu preferencia.
 
-### Comparar tu entorno con el dato general
+### El árbitro y las reglas de equidad
 
-Una cifra nacional puede no describir tu ciudad, tu lengua o tu nicho. Una editorial de poesía, un sello de libro técnico y una librería infantil viven mercados distintos dentro del mismo país. Usa el dato general como contexto y busca lo que hay de tu segmento. Si no existe, dilo, y no prolongues la media sobre quienes quizá se comportan de forma opuesta.
+Si juegas con otra persona, el árbitro necesita normas para no convertirse en guionista a su favor. Prepara las cartas de suceso antes de empezar, con su efecto numérico escrito. Las sacas al azar. No modificas un efecto porque alguien haya decidido bien o mal. Puedes añadir matices narrativos (quién avisa, por qué medio), pero no cambiar los datos.
 
-Cuando tus observaciones propias contradigan la estadística, no elijas la que prefieras. Pregunta por qué podrían diferir: tu público es particular, la encuesta es antigua, tu muestra es pequeña o miden cosas distintas. Las tres primeras sugieren qué comprobar a continuación.
+Tampoco inventes información que la dirección no pueda conocer y después castigues por no haberla previsto. Si un dato es relevante para decidir, debe estar disponible, aunque sea como probabilidad: «la subvención se resuelve en mayo y en el ejercicio la mitad de las veces se niega». La dirección puede pedir datos, pero cada consulta cuesta tiempo, y el árbitro lo descuenta de la capacidad.
 
-### Archivar lo consultado
+Al final, el árbitro no juzga quién ganó. Señala decisiones sin registro, supuestos que no se anotaron y sucesos cuyo efecto se interpretó generosamente.
 
-Guarda cada informe que cites con su fecha de consulta y, si la licencia lo permite, una copia para tu uso. Las páginas cambian, las cifras se revisan y las ediciones antiguas a veces desaparecen. Anota la edición exacta, la tabla y la página. Dentro de un año, cuando revises tu hipótesis, podrás comparar contra lo mismo que leíste y no contra tu recuerdo.
+### El cierre como reunión
 
-Si una fuente corrige un dato que usaste, actualiza tu informe y avisa a quien decidió con él. Mantener una línea de cambios al final del documento, con fecha y motivo, cuesta un minuto y evita que circulen dos versiones contradictorias.
+Aunque juegues solo, cierra con una reunión ficticia: imagina que presentas el año a una junta. En cinco minutos cuentas qué se propuso, qué pasó, qué decidiste cuando cambió y qué pides para el año siguiente. Las preguntas incómodas son las mejores: ¿qué harías si repitieran el suceso del distribuidor?, ¿qué título no volverías a aprobar?, ¿qué parte del resultado no controlaste?
 
-Este hábito es el mismo que aplicarás en el proyecto final con las fuentes del manuscrito: cada afirmación debe poder volver a su origen. Si no puede, se presenta como recuerdo o conjetura, o se retira. Un informe corto con pocas cifras trazables sirve mejor a quien decide que uno largo lleno de números cuyo origen nadie sabría reconstruir cuando surja la primera duda.
+Prepara también la lista de obligaciones que pasan al año siguiente: regalías por liquidar, facturas de imprenta, contratos firmados, preventas sin entregar. Un balance que las omite da una imagen mejor de lo que es y la primera semana del año siguiente la corrige con dureza.
 
-### Calendario de vigilancia
+Termina con tres propuestas concretas para el segundo año, cada una con su condición. Por ejemplo, mantener cinco títulos solo si la caja de cierre supera un umbral, o abrir una línea de servicios editoriales solo si hay horas libres comprobadas y no supuestas.
 
-Para que la observación no dependa del entusiasmo, asigna a cada pregunta un calendario. Anota qué fuentes publican de forma periódica, en qué meses suelen salir sus ediciones y quién en tu equipo las revisará. Una hoja con cinco filas basta: indicador, fuente, frecuencia, último valor, próxima revisión.
+### Cerrar el año
 
-Junto a cada indicador escribe el umbral que dispararía una conversación: por ejemplo, que la proporción declarada de un formato cambie en más de lo que la propia fuente considera margen, o que dos ediciones seguidas apunten en la misma dirección. Sin umbral, cualquier movimiento parecerá noticia.
+El balance final compara plan y realidad en cuatro frentes: catálogo (qué se publicó y qué no), dinero (resultado y caja, con las obligaciones pendientes), personas (carga y capacidad) y relaciones (autores, librerías, lectores). Termina con lecciones: qué decisión cambiarías y por qué, qué fue suerte, qué proceso cambiarías y qué dato te habría ayudado.
 
-Revisa también la utilidad de la vigilancia. Si un indicador lleva tres años sin cambiar ninguna decisión, quizá sobra.
+Separar **suerte** de **decisión** es lo más difícil. Una decisión puede ser buena y salir mal, y mala y salir bien. Juzga la decisión con la información de entonces y el resultado con la realidad.
 
-### Tecnología: separar capacidad, adopción y efecto
+### Límites del simulador
 
-Cuando aparece una tecnología, conviene preguntar tres cosas distintas. La **capacidad**: qué puede hacer, demostrado en condiciones como las tuyas. La **adopción**: quién la usa de verdad y para qué. El **efecto**: qué cambia en costes, calidad, empleo, derechos o confianza.
-
-Las noticias suelen saltar de la capacidad al efecto como si la adopción fuera automática. Que una herramienta pueda generar una voz no dice cuántos oyentes la aceptarán, qué permiten las plataformas ni qué derechos de la obra y de la voz están en juego. Cada eslabón se investiga por separado, y las condiciones comerciales, que cambian a menudo, se verifican en su fuente con fecha.
-
-Haz una prueba pequeña de capacidad con tu propio material antes de creer una demostración ajena, que se elige para que salga bien.
-
-### Mercados: canales, precios y concentración
-
-Una tendencia de mercado puede no verse en lo que se lee sino en cómo llega. Cambios en el peso de la venta en línea, en la política de devoluciones, en el coste del transporte o en la entrada y salida de intermediarios alteran qué libros son viables. Para observarlos, busca fuentes de la cadena: gremios, distribuidores, cámaras del libro, informes de compras públicas.
-
-Recuerda que las compras institucionales, como las de programas escolares o bibliotecas, pueden mover un mercado por decisión de una administración. Una subida en un año así no es un cambio en el gusto de los lectores. Anota esos hechos al lado de la serie.
-
-El precio merece su propia línea. En algunos países existe precio fijo del libro por ley y en otros no, con consecuencias para descuentos y canales. Compruébalo donde operes; no extrapoles de un mercado con reglas distintas.
-
-### Informar con honestidad a quien decide
-
-Quien recibe tu informe querrá una respuesta corta. Dásela, y pon al lado su fuerza. Una fórmula útil es: «Lo que sabemos», «lo que creemos», «lo que no sabemos» y «lo que propongo». En una página cabe.
-
-Evita los adjetivos de urgencia y los gráficos que exageran, como un eje que no empieza donde el lector supone o una escala cambiada entre figuras. Si alguien te pide «el número para convencer», recuerda que un número elegido por conveniencia se volverá contra ti cuando otra persona abra el informe original.
-
-Y acepta corregirte en público. Un equipo que puede decir «nos equivocamos con esa hipótesis» sin coste social aprende antes que uno donde cada pronóstico se defiende hasta el final.
-
-### Pasar del informe a la decisión
-
-Un informe de tendencias que no toca ninguna decisión es un ejercicio de cultura. Termina con una sección breve: qué haremos, qué no haremos todavía, qué vigilaremos, con qué indicador, quién y cuándo lo revisará. La acción debe ser proporcionada: ante una hipótesis débil, un experimento pequeño; ante un cambio bien documentado que te afecta, un plan.
-
-«No hacer nada por ahora» es una decisión válida si la escribes con la señal que la revisaría.
-
-### Cuando la tendencia te toca de cerca
-
-Es fácil ser rigurosa con una moda lejana y muy poco con la que amenaza o promete mejorar tu propio trabajo. Si temes que una herramienta reduzca tus encargos, tenderás a buscar pruebas de que no sirve; si ya invertiste en un formato, de que crece. Escribe antes de mirar qué resultado te incomodaría y busca primero datos que puedan darlo.
-
-Separa la pregunta general de la tuya. «Crece el audio» no dice si tus lectores escuchan, si tus libros funcionan leídos en voz alta ni si puedes costear la producción. La segunda pregunta se responde con tus canales, tus conversaciones y una prueba pequeña.
-
-Decide además qué harías en cada escenario y con qué señal. Si en seis meses dos clientes piden algo nuevo, aprendes lo básico; si ninguno lo menciona, sigues vigilando. Así no necesitas acertar la predicción para actuar con sentido.
-
-Revisa tus propias notas pasadas. Ver qué dabas por seguro hace un año, y qué ocurrió, enseña más sobre tu forma de equivocarte que cualquier informe. Hazlo sin castigarte: el objetivo es calibrar cuánta confianza pones la próxima vez, no demostrar que alguien tenía razón. Anota junto a cada acierto si lo esperabas por una buena razón o si salió por casualidad, porque las dos cosas se parecen mucho vistas desde después.
+Este modelo no tiene impuestos, financiación bancaria, inflación, devoluciones realistas ni competencia. Los números son redondos para poder calcular a mano. Sus resultados entrenan el razonamiento; no dicen cuánto venderá nada.
 
 ## Ejemplo guiado
 
-### Caso: Renata responde a la reunión
+Todo es ficticio.
 
-Las personas, cifras e instituciones de este caso son inventadas y sirven solo para practicar el razonamiento.
+### Caso 1: el plan de Javiera
 
-**Paso 1, pregunta.** De «ya nadie lee en papel» pasa a: «Entre adultos de 30 a 50 años de nuestro país ficticio, ¿cómo cambió en las tres últimas encuestas la proporción que declara leer en papel, en digital y en audio?».
+Javiera Molina, personaje inventado, dirige Marea Baja. Su primer borrador: seis títulos de 1.500 ejemplares, dos por trimestre en los primeros tres. Calcula contribución: 10.080. No alcanza y la caja se hunde en el tercero.
 
-**Paso 2, fuentes.** Encuentra la encuesta ficticia del Observatorio de Lectura, tres ediciones, y las cifras de facturación de un gremio también ficticio.
+**Decisión 1, espaciar y reducir.** Opciones: (a) seis títulos como estaban; (b) cinco títulos con dos tiradas de 1.000; (c) seis con preventa; (d) no publicar nada nuevo. Calcula (b): cada título de 1.000 cuesta 3.000 + 2.000 = 5.000, y el equilibrio es 782 ejemplares vendidos. Elige (b) combinada con preventa en dos títulos. Supuesto: la preventa aporta 2.000 u por título antes de imprimir. Disparador: si la preventa del primer título no llega a 1.000 u, no se cuenta con la del segundo.
 
-**Paso 3, tabla.**
+**Decisión 2, coedición.** Una universidad ficticia ofrece cubrir la mitad de la producción de un ensayo a cambio de 40 % de los cobros. Con un costo de 6.000 y ventas esperadas de 1.200, Marea Baja pondría 3.000, cobraría 60 % de 9.600, 5.760, y pagaría regalías, 1.920, si asume todas. Resultado: 5.760 - 1.920 - 3.000 = 840 frente a 1.680 sin coedición. Gana menos, pero compromete la mitad de dinero. Javiera lo acepta solo para el título de mayor incertidumbre.
 
-| Declara haber leído en el último año | Edición A | Edición B | Edición C |
-| --- | --- | --- | --- |
-| Papel | 58 de cada 100 | 56 | 57 |
-| Digital | 18 | 22 | 23 |
-| Audio | 4 | 6 | 9 |
+Observa que la coedición baja la ganancia esperada y reduce el riesgo. Si las ventas fueran de 800: sin coedición, 6.400 - 1.280 - 6.000 = -880; con coedición, 3.840 - 1.280 - 3.000 = -440. La pérdida se reduce a la mitad.
 
-**Paso 4, leer con cuidado.** El papel no muestra una caída clara: oscila. El audio pasa de 4 a 9 de cada cien: más del doble en términos relativos y cinco puntos en absolutos. Las categorías no suman cien porque una persona puede usar varios formatos, así que el audio no «quita» lectores al papel por el hecho de crecer.
+**Antes:** «Publicaremos más para crecer». **Después:** «Cinco títulos, una coedición en el ensayo incierto, preventa en dos, sin tercera feria. Si al cierre del primer semestre la caja baja de 10.000, el quinto título pasa al año siguiente».
 
-**Paso 5, comprobar.** La metodología dice que en la edición C la pregunta de audio incluyó ejemplos de formatos que antes no aparecían. Parte de la subida puede deberse a la redacción. Lo anota.
+### Caso 2: el suceso del segundo trimestre
 
-**Antes y después.**
+El árbitro saca: «un título del fondo aparece en un programa y se agota». Javiera tiene 400 ejemplares y la imprenta tarda cuatro semanas en reimprimir. Opciones: reimprimir 500, 1.500 o nada. Con una venta esperada de 800 en tres meses (muy incierta), reimprimir 1.500 compromete 3.000 u (2 u por ejemplar, sin preproducción) con la caja en 8.000; reimprimir 500, 1.000 u. Elige 500, con disparador: si se agotan en dos semanas, segunda tanda. El efecto observado se completa al trimestre siguiente, y el registro dirá si la prudencia costó ventas.
 
-> Antes: «El audio está sustituyendo al papel».
->
-> Después: «En las tres ediciones consultadas, la lectura declarada en papel se mantiene cerca de 57 de cada 100 adultos de 30 a 50 años. El audio sube de 4 a 9, aunque la última edición cambió la redacción de la pregunta. No hay datos sobre sustitución. Hipótesis: parte de nuestros lectores usaría audio además del papel; la probaremos con un título».
+### Caso 3: la lección de cierre
 
-**Paso 6, decisión.** Un solo título en audio, con presupuesto tope, indicador definido y revisión a los doce meses. No se convierte el catálogo.
+Javiera termina con caja positiva y una pérdida contable pequeña. Su balance dice: «La decisión de coeditar fue buena con la información disponible; las ventas del fondo por la mención fueron suerte y no las repito en el plan. Cambiaré el proceso: la proyección de caja se actualiza cada mes, no cada trimestre». La última línea es la más valiosa.
 
-### Caso 2: una moda en la mesa de novedades
+### Caso 4: el tercer trimestre, paso a paso
 
-También es ficticio. En la editorial de Renata, tres librerías cercanas han pedido libros con cantos pintados, y alguien propone que toda la colección de narrativa los lleve.
+Javiera tiene 8.000 u de caja al inicio del tercer trimestre y el árbitro saca: «el distribuidor amplía su plazo de pago en un mes». El efecto se define antes de decidir: un tercio de los cobros nuevos previstos para este trimestre, 3.000 de los 9.000, se desplaza al siguiente.
 
-Renata aplica el mismo método en pequeño. La señal es real: tres pedidos. No hay serie ni fuente que mida cuánto durará. El coste por ejemplar sube y el acabado exige más plazo en imprenta. Clasifica: dudoso y le afectaría, así que corresponde un experimento, no un plan.
+Recalcula la caja con la versión original de seis títulos: 8.000 + 6.000 de fondo - 12.000 de fijos - 12.000 de producción + 6.000 de cobros = -4.000. El hueco es mayor que el previsto.
 
-Propone hacer una parte de la tirada de un solo título con cantos pintados, anotar pedidos y devoluciones de ambas versiones en las mismas librerías durante tres meses, y decidir con un criterio escrito antes: repetir solo si la diferencia en pedidos cubre el coste añadido. Aclara que tres librerías no representan al mercado y que el resultado servirá para ellas y poco más.
+Opciones: (a) pedir a la imprenta pago en dos plazos; (b) posponer un título al año siguiente; (c) negociar un anticipo con el distribuidor; (d) pedir un préstamo, que no está modelado; (e) atrasar pagos a colaboradores, que Javiera descarta por principio y porque dañaría relaciones. Elige (b) para uno de los dos títulos del trimestre: ahorra 6.000 de producción y deja la caja en 2.000. Comunica a la autora afectada la nueva fecha y la razón, y anota el disparador: si en noviembre los cobros no alcanzan lo previsto, el colchón no permite ningún gasto nuevo.
 
-Antes de encargar, pregunta además a la imprenta por el plazo de una reposición: si el acabado tarda varias semanas, un pedido urgente en plena demanda llegaría cuando quizá ya haya pasado. Ese dato forma parte del riesgo y no aparece en ninguna estadística de lectura.
-
-La conclusión no es que la moda sea mala. Es que puede aprovecharse con una inversión que no comprometa el catálogo si se apaga.
+Observa qué se pierde: un título menos reduce la contribución anual y puede dañar la confianza de la autora. La elección no es gratis y el registro debe decirlo. Si Javiera se hubiera limitado a anotar «se pospone un libro», no podría evaluar después si la decisión fue buena.
 
 ## Práctica
 
-### Taller: informe de tres páginas
+### Taller: dirige Marea Baja
 
-**Materiales.** Una pregunta que afecte a tu ruta, al menos tres fuentes de dos tipos distintos, una hoja de cálculo.
+**Materiales.** Los datos iniciales de esta clase, una hoja de cálculo, cartas de suceso (escríbelas en papeles), tu registro de errores y, si es posible, una persona árbitro.
 
-**Tiempo.** Unas cuatro horas.
+**Tiempo.** De cuatro a seis horas, repartidas en cuatro sesiones, una por trimestre.
 
-1. **Creencia previa (10 min).** Escribe lo que esperas encontrar.
-2. **Pregunta (20 min).** Qué, quién, dónde, cuándo.
-3. **Búsqueda (90 min).** Fuentes originales. Para cada una, ficha: autor, método, muestra, periodo, límites declarados, fecha de consulta.
-4. **Tabla comparable (40 min).** Solo lo que se pueda comparar; lo demás, aparte.
-5. **Redacción (60 min).** Descripción, posibles explicaciones, hipótesis, escenarios y límites.
-6. **Decisión (15 min).** Qué hacer, qué no, qué vigilar y cuándo.
-7. **Prueba de contradicción (15 min).** Busca el mejor argumento en contra y respóndelo o incorpóralo.
+1. **Estado (20 min).** Copia los datos y calcula el hueco sin títulos nuevos.
+2. **Plan inicial (60 min).** Una página, calendario y presupuesto mensual de caja.
+3. **Escenarios (30 min).** Ventas central y 25 % menor.
+4. **Cuatro trimestres (40 min cada uno).** Suceso, decisiones, cálculo y ajuste.
+5. **Balance (45 min).** Cuatro frentes y lecciones.
+6. **Revisión ajena (20 min).** Alguien lee el registro y pregunta por dos decisiones.
 
-**Entregables.** `informe-tendencias.md`, `fuentes.csv` y la tabla de datos.
-
-Si no encuentras series comparables, entrega un informe que lo diga, explique qué existe y proponga cómo medir algo pequeño.
+**Entregables.** `plan-anual.md` (con sus versiones), `registro-decisiones.md` y `balance-final.md`. Si usas IA para generar sucesos, revisa que sean coherentes y declara su uso.
 
 ## Ejercicios
 
-### 1. Clasifica
+### 1. Punto de equilibrio
 
-Señal, moda, fluctuación, tendencia o cambio estructural: cinco afirmaciones que hayas oído este año.
+Calcula el equilibrio de un título con preproducción de 4.000, impresión de 2,5 u, tirada de 1.000, cobro de 8 y regalía de 1,6.
 
-**Criterio de aceptación:** cada clasificación dice qué dato la cambiaría. **Pista:** si solo hay un periodo, no puede ser tendencia.
+**Criterio de aceptación:** muestra el cálculo y lo que excluye. **Pista:** costo total 6.500; contribución 6,4; unos 1.016 ejemplares, más que la tirada. **Solución comentada:** con esa tirada el título no puede cubrirse; hay que cambiar precio, costo, tirada o fuentes de financiación.
 
-### 2. Acota la pregunta
+### 2. Encuentra el mes de tensión
 
-Convierte «los jóvenes ya no leen» en una pregunta investigable.
+Con la tabla de caja, adelanta la producción de los dos últimos títulos al primer trimestre y recalcula.
 
-**Criterio:** define edad, lugar, periodo, actividad y comparación. **Solución comentada:** decide qué cuenta como leer; si excluyes pantallas o cómics, estarás contestando otra cosa, y hay que decirlo.
+**Criterio:** muestra en qué trimestre la caja es negativa y cuánto. **Pista:** mueve los 12.000 de producción y deja los cobros donde estaban.
 
-### 3. Dos porcentajes
+### 3. Una coedición
 
-Las ventas de un formato pasan de 1 a 3 unidades de cada cien. Escribe dos titulares verdaderos que den impresiones opuestas y uno honesto.
+Define términos en que la coedición mejore el resultado si se venden 800 y empeore si se venden 1.200.
 
-**Criterio:** el honesto incluye cifra inicial, final y base. **Pista:** absoluto y relativo.
+**Criterio:** dos cálculos comparados. **Pista:** ajusta la parte de cobros y la de costos.
 
-### 4. Interroga la fuente
+### 4. Disparadores
 
-Toma una noticia sobre el sector y localiza el informe original.
+Escribe tres disparadores para tu plan con dato, umbral, fecha y acción.
 
-**Criterio:** tres diferencias o confirmaciones entre ambos. **Pista:** busca la metodología y las notas al pie.
+**Criterio:** cada uno se puede comprobar en una fecha. **Pista:** «si las ventas son bajas» no es un umbral.
 
-### 5. Hipótesis refutable
+### 5. La decisión no tomada
 
-Escribe una sobre tu ruta.
+Toma una decisión del registro y argumenta por qué «no hacer nada» habría sido mejor o peor.
 
-**Criterio:** tiene público, plazo, indicador y condición de abandono. **Pista:** si no puedes imaginar un resultado que la contradiga, reescríbela.
+**Criterio:** compara con los mismos supuestos. **Pista:** incluye el coste de oportunidad.
+
+### 6. Comunicar un retraso
+
+Redacta el mensaje al autor cuando decides posponer un libro.
+
+**Criterio:** explica la razón, la nueva fecha o el proceso para fijarla y lo que se mantiene. **Pista:** no prometas lo que tu caja no sostiene.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Un titular se convierte en plan | Señal tratada como tendencia | Busca la serie y el original |
-| Gráfico con datos de distintas definiciones | Se unieron fuentes sin revisar método | Sepáralas y explica por qué no se comparan |
-| «Crece el 100 %» sin base | Solo cambio relativo | Añade cifras absolutas |
-| «A causa de» sin evidencia | Coincidencia leída como causa | Rebaja a conjetura y di qué faltaría |
-| Informe que solo confirma | Sesgo de confirmación | Escribe la expectativa y busca en contra |
-| Predicción con fecha y certeza | Gusto por el pronóstico | Usa escenarios y condición de refutación |
+| Plan rentable y caja en rojo | Se ignora el calendario de cobros | Proyecta la caja mes a mes |
+| Todos los títulos venden lo previsto | Sin escenarios | Calcula pesimista y disparadores |
+| Se calcula sin fijos | Contribución confundida con ganancia | Suma la estructura al balance |
+| Decisiones sin alternativa | Se escribió después del hecho | Registra opciones antes |
+| Plan con todo y sin recursos | Falta de prioridad | Escribe qué no se hará |
+| Cargar al equipo sin contar horas | Solo se mira dinero | Planifica capacidad por semana |
+| Presentar cifras como reales | Se olvida que es ficticio | Rotula datos como simulados |
 
-El error más frecuente y el más dañino coinciden: proyectar a partir de un solo dato. La costumbre que lo cura es preguntar siempre «¿comparado con qué?».
+El error más grave es escribir el registro de decisiones al final. Entonces todo parece haber tenido sentido y no se aprende nada: la memoria reorganiza las razones para que encajen con el resultado.
+
+El segundo es tratar a las personas y los autores como filas. La simulación debe entrenar también cómo se comunica una mala noticia.
 
 ## Autoevaluación
 
-**1. ¿Qué necesita un cambio para que lo llames tendencia?**
+**1. ¿Qué te dice que el fondo aporta 24.000 frente a 48.000 de fijos?**
 
 <details><summary>Respuesta</summary>
 
-Dirección sostenida en varios periodos comparables y apoyo en más de una fuente. Aun así es provisional.
+Que sin títulos nuevos u otras fuentes hay un hueco de 24.000 al año; la estructura no se sostiene solo con lo publicado.
 
 </details>
 
-**2. ¿Por qué pueden discrepar una encuesta y una cifra de ventas sin que ninguna mienta?**
+**2. ¿Por qué seis títulos con 1.200 ventas no bastan?**
 
 <details><summary>Respuesta</summary>
 
-Miden cosas distintas: lectura declarada frente a compras. La segunda ignora préstamos, regalos y copias compartidas; la primera depende de memoria y redacción.
+Porque aportan 10.080 u y el hueco es de 24.000. Faltan 13.920, que hay que cubrir con otras palancas o reduciendo fijos.
 
 </details>
 
-**3. Las categorías de formato suman más de cien. ¿Qué significa?**
+**3. ¿Puede una editorial quedar sin caja con títulos rentables?**
 
 <details><summary>Respuesta</summary>
 
-Que las personas pueden usar varios; no puede concluirse que el crecimiento de uno reste al otro.
+Sí, cuando paga la producción antes de cobrar y los cobros llegan con retraso; la rentabilidad no asegura liquidez.
 
 </details>
 
-**4. ¿Qué es una ruptura de serie?**
+**4. ¿Qué ventaja y costo tiene una coedición?**
 
 <details><summary>Respuesta</summary>
 
-Un cambio en definición, método o muestra que impide comparar directamente antes y después.
+Reparte inversión y riesgo, lo que limita pérdidas, pero reparte también ingresos y control, lo que reduce la ganancia esperada.
 
 </details>
 
-**5. ¿Qué diferencia hay entre describir y explicar?**
+**5. ¿Qué es un disparador?**
 
 <details><summary>Respuesta</summary>
 
-Describir dice qué muestran los datos; explicar propone por qué, y necesita evidencia adicional.
+Un dato con umbral y fecha que, al cumplirse, activa una acción decidida de antemano.
 
 </details>
 
-**6. ¿Cuándo es razonable no actuar?**
+**6. ¿Cómo separas suerte de decisión?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el cambio es dudoso o no afecta todavía, siempre que se escriba qué señal haría revisar la decisión y cuándo.
+Juzgando la decisión con la información disponible entonces y, aparte, anotando qué resultados dependieron de hechos que no podías prever.
 
 </details>
 
-**7. ¿Qué haces si no existe dato para tu pregunta?**
+**7. ¿Qué se anota antes de conocer el efecto?**
 
 <details><summary>Respuesta</summary>
 
-Declararlo, describir los indicios disponibles con sus límites y, si la decisión lo merece, medir algo acotado por tu cuenta respetando la privacidad.
+Opciones, elección, razones, supuestos, disparador y efecto esperado; el observado se añade después.
+
+</details>
+
+**8. ¿Sirve el resultado del simulador para prever ventas?**
+
+<details><summary>Respuesta</summary>
+
+No. Los datos son inventados y el modelo omite factores; sirve para practicar razonamiento y decisión.
 
 </details>
 
@@ -409,76 +403,86 @@ Declararlo, describir los indicios disponibles con sus límites y, si la decisi�
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Señal | signal | Hecho aislado que sugiere una pregunta. |
-| Tendencia | trend | Cambio sostenido visible en varios periodos y fuentes. |
-| Serie temporal | time series | Mismo indicador medido en momentos sucesivos. |
-| Ruptura de serie | break in series | Cambio de método que impide comparar. |
-| Cambio relativo | relative change | Variación expresada respecto del valor inicial. |
-| Hipótesis | hypothesis | Afirmación provisional que puede refutarse. |
-| Escenario | scenario | Descripción coherente de un futuro posible. |
-| Sesgo de confirmación | confirmation bias | Preferencia por la información que coincide con lo que se cree. |
+| Fondo editorial | backlist | Títulos ya publicados que siguen vendiéndose. |
+| Contribución | contribution | Cobros de un título menos sus costos directos y regalías. |
+| Punto de equilibrio | break-even point | Ventas en las que los cobros cubren los costos considerados. |
+| Flujo de caja | cash flow | Entradas y salidas de dinero a lo largo del tiempo. |
+| Tirada | print run | Número de ejemplares impresos de una vez. |
+| Coedición | co-edition | Acuerdo entre dos entidades para compartir un título. |
+| Escenario | scenario | Conjunto de supuestos sobre cómo puede salir algo. |
+| Disparador | trigger | Condición comprobable que activa una revisión o acción. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un informe de unas tres páginas con fuentes, hipótesis y límites.
+El artefacto son el plan anual, el registro de decisiones y el balance final de la editorial simulada. El criterio de aceptación: plan coherente, registro de decisiones y cierre con lecciones.
 
-**Lista de verificación**
+Lista de verificación:
 
-- La pregunta está acotada.
-- Hay al menos tres fuentes, con ficha de método y fecha.
-- Solo se comparan datos comparables.
-- Descripción, explicación y proyección están separadas.
-- Cada hipótesis tiene condición de refutación.
-- Se declaran los límites y el mejor argumento en contra.
-- Termina en una decisión proporcionada.
+- Estado inicial copiado y hueco calculado.
+- Plan con calendario, caja y capacidad.
+- Escenarios central y pesimista.
+- Cada trimestre con suceso, decisión registrada antes del efecto y ajuste.
+- Versiones del plan conservadas.
+- Balance en cuatro frentes, con suerte y decisión separadas.
+- Datos rotulados como ficticios.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Opiniones apoyadas en noticias |
-| Suficiente | Fuentes identificadas, hipótesis y límites |
-| Sólido | Además, series comparables, escenarios, contraargumento y revisión programada |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Coherencia | Metas sin recursos | Recursos y metas compatibles | Incluye lo que no se hará |
+| Cálculo | Cifras sin mostrar | Equilibrio y caja correctos | Escenarios y disparadores |
+| Registro | Escrito al final | Antes del efecto | Opciones comparadas y observados |
+| Aprendizaje | Lista de hechos | Lecciones | Cambios de proceso comprobables |
 
 ## Límites
 
-La clase no te dice qué tendencias existen hoy ni ofrece cifras: cambian y dependen de cada mercado. No convierte en previsión lo que es incertidumbre. En muchos países o nichos faltan datos o son parciales, y las estadísticas disponibles dejan fuera parte de la actividad, como la autoedición o el préstamo informal.
+Es un juego de entrenamiento. Los números, plazos y sucesos son inventados; los descuentos, plazos de pago, regalías y costos reales varían mucho entre países, canales y contratos, y debes verificarlos en tu contexto. No es asesoría financiera, fiscal, laboral ni legal.
 
-Si recoges datos propios de lectores o clientes, respeta la normativa de protección de datos y pide consentimiento. Si usas inteligencia artificial para resumir informes, comprueba cada cifra en el original: puede inventarlas o atribuirlas mal. Cita siempre la fuente real que consultaste, no la que la herramienta dice que existe.
+El modelo simplifica devoluciones, impuestos, financiación y competencia. Si amplías la simulación, añade una complicación por vez para entender su efecto.
 
-Haz tu informe accesible: tablas con encabezados, gráficos con descripción textual y sin depender solo del color.
+Las convenciones de gestión cambian entre microeditoriales, sellos de un grupo y editoriales universitarias; lo que aquí se decide en una tarde en otros lugares pasa por comités.
 
-### Preguntas frecuentes
+Sobre ética: simular no autoriza a normalizar pagos tardíos o condiciones abusivas. Sobre IA: si una herramienta calcula o propone, revisa cada número. Sobre accesibilidad: presenta tablas con encabezados y resume en texto lo que muestran.
 
-**¿Cada cuánto debo revisar el informe?** Cuando salga una nueva edición de tus fuentes o una vez al año, y antes de una decisión grande.
+### ¿Puedo cambiar los datos iniciales?
 
-**¿Sirven las listas de tendencias que publican empresas y consultoras?** Como inventario de preguntas, sí. Revisa en qué datos se apoyan, a quién venden sus servicios y si alguna vez vuelven sobre lo que pronosticaron. Una lista que nunca menciona sus aciertos y errores anteriores no permite calibrar cuánto confiar en ella. Cita de dónde viene cada idea y no la presentes como hallazgo tuyo.
+Sí, si lo haces antes de empezar y los rotulas como ficticios. Cambiarlos a mitad del juego para que el plan funcione anula el ejercicio.
 
-**¿Y si mi jefe quiere una sola predicción?** Ofrece la que te parece más probable, con sus condiciones y la señal que la desmentiría. Negarte a opinar no ayuda; afirmar sin condiciones tampoco.
+### ¿Se puede jugar en equipo?
 
-**¿Puedo citar una noticia?** Como señal, sí, indicando que no has podido verificar el origen. Como prueba de una tendencia, no.
+Sí, y cambia la experiencia. Asigna papeles: dirección, producción y comunicación, cada uno con intereses legítimos y a veces opuestos. Producción defenderá márgenes de tiempo, comunicación pedirá fechas que coincidan con ferias y dirección mirará la caja. La tarea no es que alguien gane la discusión, sino que las decisiones queden escritas con las objeciones que se desoyeron y por qué. Esa constancia permite revisar después si la objeción tenía razón, sin que nadie tenga que reconstruirla de memoria ni discutir quién la planteó.
 
-**¿Cómo sé que mi informe es suficiente?** Cuando alguien que no participó puede decir qué afirmas, con qué fuerza, en qué se apoya y qué harías si estuvieras equivocado, sin necesitar que se lo expliques en persona.
+### ¿Cuánto detalle debe tener el presupuesto?
+
+El suficiente para que una decisión cambie si el dato cambia. Si una partida es minúscula y no afecta ninguna elección, agrúpala. Si no sabes cuánto cuesta algo importante, escribe un rango, di que es supuesto y busca cómo lo estimarías en la realidad. La precisión falsa, como decimales en una venta adivinada, confunde más de lo que ayuda.
+
+### ¿Qué hago con dos decisiones que se contradicen?
+
+Regístralas y explica la contradicción. A veces revela que cambió un supuesto, y eso es normal. Otras veces revela que una se tomó sin mirar la otra, y entonces el cambio de proceso es simple: antes de cada decisión, releer las anteriores que afectan a la misma caja o al mismo calendario.
+
+### ¿Y si mi editorial quiebra en la simulación?
+
+No es un fracaso del ejercicio. Registra en qué trimestre, por qué y qué decisión anterior lo habría evitado o no.
 
 ## Fuentes
 
-- Centro Regional para el Fomento del Libro en América Latina y el Caribe (CERLALC), estudios y metodologías sobre comportamiento lector. Qué respalda: la existencia de encuestas de lectura en la región y la importancia de definiciones comparables. (sugerida, no consultada en esta versión)
-- Unión Internacional de Editores (IPA), informes sobre el sector editorial. Qué respalda: que las estadísticas de industria dependen de la cobertura de quienes reportan. (sugerida, no consultada en esta versión)
-- UNESCO, Instituto de Estadística, materiales sobre estadísticas culturales. Qué respalda: la necesidad de definiciones comunes para comparar entre países. (sugerida, no consultada en esta versión)
-- Darrell Huff, How to Lie with Statistics. Qué respalda: los errores habituales de base, porcentaje y gráfico. (sugerida, no consultada en esta versión)
-- Philip E. Tetlock y Dan Gardner, Superforecasting. Qué respalda: la utilidad de formular pronósticos verificables y revisarlos. (sugerida, no consultada en esta versión)
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: la organización de la actividad editorial, costos y calendario (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity. Qué respalda: la dinámica económica y las presiones del sector editorial (sugerida, no consultada en esta versión).
+- Thomas Woll, *Publishing for Profit*, Chicago Review Press. Qué respalda: la gestión financiera de editoriales pequeñas (sugerida, no consultada en esta versión).
+- Annie Duke, *Thinking in Bets*, Portfolio, 2018. Qué respalda: distinguir calidad de la decisión y resultado (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en el bloque de psicología del lector y en el de datos, analítica y economía editorial, y alimenta Formación continua y certificaciones con criterios para decidir qué aprender.
+Integra La editorial como empresa y Dirección y gerencia editorial, usa las plantillas de Registro de errores y mejora continua y deja material para la Certificación interna de competencias. El registro de decisiones es también evidencia para el Portafolio profesional del editor.
 
-La siguiente, Nuevos formatos: suscripción, serialización, audio, interactivo, examina de cerca varios de esos cambios como opciones concretas para un título, con sus costes, derechos y riesgos.
+El siguiente paso es Simulador: crisis editorial. Allí el plan se interrumpe por un incidente y tendrás horas en lugar de meses. Guarda tus disparadores: en una crisis, lo que decidiste con calma ayuda.
 
 ---
 
 <div align="center">
 
-**[← Clase 50.06](../../50/06/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.08 →](../../50/08/README.md)**
+**[← Clase 50.06](../../50/06/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.08 →](../../50/08/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

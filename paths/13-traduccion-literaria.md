@@ -12,10 +12,10 @@ traducir, revisar, cotejar, derechos, memorias, ética del traductor
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · clases 31.01–31.20
+- [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · clases 32.01–32.20
 - [Parte 03 · Lengua: gramática, ortografía y puntuación](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md) · clases 03.01–03.30
 - [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
 <!-- partes:fin -->
 
@@ -69,15 +69,15 @@ Cinco etapas: lengua propia, significado, oficio de traducción, revisión y der
 **Evidencia al cerrar la etapa:** Análisis comparado de un fragmento: connotación, ironía y registro del original y su traducción.
 
 ### Etapa 3 — Oficio de traducción
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) — 8 clases del itinerario (≈ 16 h).
-- [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
-- [31.02 · Traducir ficción](../classes/31/02/README.md)
-- [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md)
-- [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)
-- [31.14 · Subtitulado y adaptación cultural](../classes/31/14/README.md)
-- [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
-- [31.16 · Traducción con IA: límites y revisión humana](../classes/31/16/README.md)
-- [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) — 8 clases del itinerario (≈ 16 h).
+- [32.01 · Traducción literaria: panorama y oficio](../classes/32/01/README.md)
+- [32.02 · Traducir ficción](../classes/32/02/README.md)
+- [32.03 · Traducir no ficción y textos técnicos](../classes/32/03/README.md)
+- [32.04 · Revisión de traducción y cotejo](../classes/32/04/README.md)
+- [32.14 · Subtitulado y adaptación cultural](../classes/32/14/README.md)
+- [32.15 · Traducción asistida (TAO) y memorias de traducción](../classes/32/15/README.md)
+- [32.16 · Traducción con IA: límites y revisión humana](../classes/32/16/README.md)
+- [32.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/32/17/README.md)
 
 **Evidencia al cerrar la etapa:** Traducción de 1.500 palabras con notas del traductor y un informe de decisiones.
 
@@ -95,17 +95,17 @@ Cinco etapas: lengua propia, significado, oficio de traducción, revisión y der
 **Evidencia al cerrar la etapa:** Cotejo y revisión de una traducción ajena con informe a editor y traductor.
 
 ### Etapa 5 — Derechos y localización
-**Partes:** [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
-- [31.05 · Traducción y derechos: licencias y contratos](../classes/31/05/README.md)
-- [31.06 · Cómo vender derechos de traducción](../classes/31/06/README.md)
-- [31.08 · Localización de libros: más allá de traducir](../classes/31/08/README.md)
-- [31.09 · Tipografía multilingüe y codificación Unicode](../classes/31/09/README.md)
-- [31.13 · Metadatos y precios internacionales](../classes/31/13/README.md)
-- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-- [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-- [31.19 · Proyecto: dossier de localización](../classes/31/19/README.md)
+**Partes:** [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
+- [32.05 · Traducción y derechos: licencias y contratos](../classes/32/05/README.md)
+- [32.06 · Cómo vender derechos de traducción](../classes/32/06/README.md)
+- [32.08 · Localización de libros: más allá de traducir](../classes/32/08/README.md)
+- [32.09 · Tipografía multilingüe y codificación Unicode](../classes/32/09/README.md)
+- [32.13 · Metadatos y precios internacionales](../classes/32/13/README.md)
+- [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+- [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+- [32.19 · Proyecto: dossier de localización](../classes/32/19/README.md)
 
-**Evidencia al cerrar la etapa:** Dossier de localización (31.19) con decisiones de título, precio, tipografía y metadatos.
+**Evidencia al cerrar la etapa:** Dossier de localización (32.19) con decisiones de título, precio, tipografía y metadatos.
 
 ## 🧪 Proyectos y evidencia
 

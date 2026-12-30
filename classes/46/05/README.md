@@ -1,421 +1,506 @@
 <div align="center">
 
-# 📗 Clase 46.05 — Actuación para cámara
+# 📗 Clase 46.05 — Diálogo cinematográfico y subtexto
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 5 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 5 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.04](../../46/04/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.06 →](../../46/06/README.md)**
+**[← Clase 46.04](../../46/04/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.06 →](../../46/06/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Actuación para teatro: voz, cuerpo y texto trabajaste para que lo que haces alcance la última fila. Ahora el espectador es una lente situada a un par de metros, o a unos centímetros. Conservas todo lo que aprendiste sobre objetivo, acción y escucha; lo que cambia es la escala, el orden en que se hace el trabajo y la cantidad de gente que necesita que repitas exactamente lo mismo.
+Traes de Escena, secuencia y transiciones visuales la tabla de diez escenas y la idea de que en cada una alguien quiere algo, encuentra resistencia y cambia de táctica. Ahora vas a trabajar la forma que toma esa táctica cuando se habla. Y la paradoja central es que en la pantalla, muchas veces, lo que más importa no se dice.
 
-El caso conductor es ficticio. Un cortometraje titulado *La devolución*: Teresa devuelve a su exmarido, Raúl, una caja con cosas suyas en la cocina donde convivieron. La escena dura un minuto y medio. Teresa será interpretada por Ana y Raúl por Félix.
+El caso conductor es una pareja inventada, Inés y Martín, que comparten piso desde hace siete años. Ella ha aceptado un trabajo en otra ciudad y no se lo ha contado. Él ha visto el contrato en la impresora y tampoco ha dicho nada. Es de noche, hay platos en el fregadero y la conversación va sobre quién los lavará. Si la escribes bien, el espectador sabrá que se están separando sin que aparezca la palabra.
 
-> RAÚL. Podías haberlo dejado en la portería.
->
-> TERESA. La portera ya no está.
->
-> RAÚL. *(Abre la caja.)* Esto no es mío.
->
-> TERESA. Ahora sí.
+Necesitas una escena con diálogo de tu proyecto, un programa de guion, un grabador o el teléfono para escucharte y, si puedes, una persona que lea en voz alta contigo.
 
-Vas a producir dos tomas de la misma escena en planos distintos y un análisis llamado `analisis-escala.md` que explique qué cambió y por qué. No necesitas cámara profesional: un teléfono apoyado en un soporte estable sirve para aprender.
+Vas a producir una escena de dos páginas con subtexto, acompañada de una anotación al margen de lo que cada personaje no dice.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar cómo el tamaño del plano cambia la amplitud útil de gesto, voz y movimiento.
-2. Adaptar una misma escena a un plano general y a un primer plano sin perder el objetivo.
-3. Trabajar con marcas, líneas de mirada y referencias fuera de campo.
-4. Mantener la continuidad de acciones, objetos y ritmo entre tomas.
-5. Reconstruir el estado de un personaje cuando se filma fuera de orden.
-6. Sostener la escucha y la intención en repeticiones sucesivas.
-7. Comunicarte con dirección, cámara, sonido y continuidad sin interrumpir el trabajo de nadie.
+1. Explicar qué es el subtexto y distinguirlo de la ambigüedad y del acertijo.
+2. Escribir réplicas que esquivan, interrumpen o mienten con un motivo reconocible.
+3. Sustituir diálogo explicativo por información contenida en acciones, objetos o contradicciones.
+4. Diferenciar las voces de dos personajes sin recurrir a muletillas caricaturescas.
+5. Usar el silencio, la pausa y la interrupción como herramientas de escritura.
+6. Decidir cuándo una declaración directa es el clímax correcto y cuándo mata la escena.
+7. Anotar el subtexto de una escena de modo que dirección y reparto puedan usarlo.
 
 ## Por qué importa
 
-Muchas historias que antes vivían en una sala hoy se ruedan: cortos, series, video para presentar un libro, adaptaciones para plataformas, incluso entrevistas preparadas. Una interpretación que funciona en el teatro puede parecer exagerada en pantalla. La razón no es que el actor finja más: es que la distancia desde la que se mira ha cambiado.
+El diálogo es la parte del guion que más se lee y más se juzga. También es donde los guiones primerizos suelen fallar: personajes que se explican con frases completas, ordenadas y sinceras, como si escribieran un informe de sus sentimientos.
 
-Para quien escribe y produce, entender esto evita malentendidos. Un guion puede confiar en un pensamiento que se ve en los ojos; en teatro habría necesitado una acción. Y un plan de rodaje que filma el final antes que el principio exige de los intérpretes un trabajo que hay que prever y pagar.
+La gente real habla poco de lo que más le importa. Pide, evita, bromea, cambia de tema, se enfada por una cosa pequeña para no hablar de la grande. Cuando el guion reproduce ese movimiento de forma legible, el público participa: deduce, y lo que deduce le pertenece.
+
+Además el diálogo se interpreta. Un actor necesita algo que hacer por debajo de la frase. Una línea que ya dice todo deja al intérprete sin trabajo; una línea con intención escondida le da dirección.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Escala | El plano decide qué se ve | Ajusta gesto y volumen a la lente |
-| Pensamiento visible | Cambios mínimos en ojos y respiración | La cámara registra lo que no se declara |
-| Marcas | Posiciones exactas acordadas | Foco, luz y encuadre dependen de ellas |
-| Continuidad | Mismas acciones en el mismo momento | El montaje puede unir tomas |
-| Orden de rodaje | Por locación y disponibilidad | Obliga a reconstruir el estado |
-| Repetición | Varias tomas y ángulos | Hay que renovar la atención cada vez |
+| Brevedad | Se dice lo mínimo para actuar sobre el otro | Deja espacio a la imagen |
+| Intención | Cada réplica busca un efecto | Evita la conversación sin rumbo |
+| Subtexto | Lo central se deduce, no se declara | Implica al público |
+| Evasión e interrupción | El personaje controla el tema | Revela miedos y poder |
+| Voz | Sintaxis, léxico y ritmo propios | Los distingue sin etiquetas |
+| Silencio | La ausencia de respuesta comunica | Puede ser el momento decisivo |
 
 ## La idea, paso a paso
 
-### La lente no es una butaca
+### El diálogo de pantalla no es conversación real
 
-En el teatro, cada espectador ve el conjunto y elige dónde mirar. La cámara elige por él. Encuadra, enfoca y corta. Lo que queda fuera no existe para el público en ese momento; lo que queda dentro se amplifica.
+Si transcribes una conversación auténtica, encontrarás repeticiones, frases rotas, muletillas, cortesías y rodeos sin fin. El diálogo de ficción toma la apariencia de esa lengua y la selecciona. Conserva la sensación de espontaneidad y elimina lo que no sirve.
 
-De aquí salen dos consecuencias. La primera: no tienes que alcanzar a nadie lejano, así que el volumen de voz y de gesto puede acercarse al de una conversación real, o ser menor. La segunda: todo se ve. Un parpadeo, una mandíbula que aprieta, una mirada que busca la marca en el suelo.
+Por eso un diálogo puede sonar natural y ser muy distinto del habla real. La prueba no es si alguien lo diría tal cual, sino si parece que esa persona, en esa situación, podría decirlo y si la escena avanza.
 
-Se dice a menudo «en cámara no actúes». Es una simplificación peligrosa. No se trata de no hacer nada, sino de hacer lo mismo que antes, perseguir un objetivo, con una expresión proporcionada a la distancia. Un rostro inmóvil y vacío también se ve, y se ve vacío.
+**Consecuencia.** No intentes fidelidad de grabación. Elige dos o tres rasgos de habla que definan a cada persona y úsalos con medida.
 
-### Tamaño de plano y amplitud
+### Cada réplica es una acción
 
-Los nombres de los planos varían algo entre países y equipos, pero la idea es estable: cuanto más cerca, más peso tiene cada movimiento.
+Una **réplica** es una intervención de un personaje. Piensa en ella como un movimiento: quiere que el otro haga, sienta, crea o deje de hacer algo. Se puede nombrar con un verbo: retener, acusar, halagar, probar, desviar, pedir, rechazar.
 
-![Cuatro niveles anidados de encuadre, desde el plano general hasta el primerísimo primer plano, con lo que se percibe en cada uno](../../../assets/diagramas/clases/46-05-1.svg)
+Ejemplo de la pareja. Martín dice: «Te dejé el plato del arroz en remojo». Superficie: información doméstica. Acción posible: recordarle que él cuida de la casa y que ella no. O tantear si ella piensa quedarse el tiempo suficiente para lavar. La frase sirve porque admite una intención y una respuesta.
 
-La figura ordena cuatro encuadres de más amplio a más cerrado y lo que se percibe en cada uno. Sostiene que la amplitud útil disminuye al acercarse: lo que en general apenas se nota en primer plano es un acontecimiento. Deja de valer como regla mecánica, porque también cuentan la lente, el movimiento de cámara, el estilo de la obra y el tamaño de la pantalla. Una comedia estilizada puede pedir gestos amplios en primer plano.
+Si una réplica no hace nada —solo confirma, repite o resume—, considera quitarla. «Sí, claro, tienes razón, es verdad» puede ser un gesto de rendición cargado; también puede ser relleno. Depende de lo que venga antes.
 
-Antes de cada toma, pregunta a la dirección o a cámara: «¿hasta dónde me ves?». No es vanidad. Te dice si tus manos existen, si puedes inclinarte sin salir de cuadro y si la taza que vas a tocar aparecerá.
+### Subtexto: definición en contexto
 
-**Contraejemplo.** Ana interpreta el primer plano como el general: al oír «Esto no es mío», echa la cabeza hacia atrás y abre mucho los ojos. Sale de foco y la reacción parece de sorpresa cómica. En general, el mismo gesto apenas se habría notado.
+Llamaremos **subtexto** a lo que se comunica sin estar en las palabras, apoyado en el contexto, la conducta y la historia previa. No es un código secreto que solo el autor conoce. Es una inferencia que el público puede hacer porque tiene datos.
 
-### El pensamiento visible
+La diferencia con la mera **ambigüedad** es que el subtexto orienta: hay una lectura que se vuelve probable. La diferencia con el **acertijo** es que el acertijo se resuelve con ingenio, mientras que el subtexto se comprende con empatía.
 
-La cámara registra el momento en que alguien decide. No la decisión declarada, sino el instante anterior: los ojos que se detienen, la inspiración que se corta, la mano que iba a algo y no va.
+De aquí se sigue una condición que se olvida a menudo: **no hay subtexto sin contexto**. Si el público no sabe que ella aceptó el trabajo, la discusión de platos es solo una discusión de platos. Primero hay que sembrar el hecho que dará doble sentido a lo doméstico: en nuestra escena, la impresora con la última hoja, vista por Martín y por nosotros.
 
-Para que eso exista hay que pensar de verdad en algo concreto. Cuando Raúl abre la caja, Félix no «pone cara de sorpresa»: busca un objeto que esperaba encontrar y ve otro, una bufanda que le regaló a ella. Reconocerla lleva un momento. Ese momento es la toma.
+![Cuatro capas anidadas bajo una línea de diálogo: las palabras dichas, lo que se quiere conseguir, lo que se teme y lo que no se puede admitir](../../../assets/diagramas/clases/46-05-1.svg)
 
-Si indicas lo que sientes (cejas, suspiro, gesto de cabeza) además de sentirlo, lo subrayas dos veces y el público deja de descubrirlo por sí mismo. Deja que la información llegue una sola vez.
+La figura ordena una réplica desde la superficie hasta lo que no se admite. Lo que ves es que cada capa explica la anterior: se habla de platos para lograr algo, por miedo a otra cosa, debido a una verdad que no se soporta. Sostiene que escribir subtexto exige saber las cuatro capas aunque en pantalla solo aparezca la primera. No vale como análisis para toda línea: en una escena de acción, muchas órdenes significan exactamente lo que dicen y está bien.
 
-### Marcas y referencias
+### Cómo se produce: el tema de superficie
 
-Una **marca** es el punto donde debes estar: una cinta en el suelo, un borde de mesa. Si te pasas diez centímetros, puedes quedar fuera de foco o tapar al compañero. Aprende a llegar sin mirar al suelo: cuenta pasos, usa una referencia en tu campo de visión o el contacto con un mueble.
+El recurso más habitual es dar a la escena un **tema de superficie** que tiene su propia lógica y permite hablar de lo importante sin nombrarlo. Los platos, el coche, la receta, quién paga el gas. Elige un tema que se relacione materialmente con lo oculto: los platos tienen que ver con quién cuida la casa que uno va a dejar.
 
-La **línea de mirada** indica hacia dónde miran los ojos. En un primer plano, tu compañero puede no estar donde lo verías en la vida: quizá miras a una señal junto a la lente mientras él dice su texto al lado. Sigue siendo una persona a quien quieres algo. Imagina su cara en la señal, no la señal.
+El tema de superficie debe tener sentido por sí mismo. Si los personajes hablan de un grifo que gotea y el grifo no gotea en ningún momento, suena a metáfora impuesta. Que el grifo gotee, que se note, que alguien intente arreglarlo mal.
 
-Mirar a la lente está prohibido salvo que la obra lo pida. Si te ocurre por accidente, no te detengas por tu cuenta; la decisión de cortar es de la dirección.
+### Lo que sabe cada uno antes de abrir la boca
 
-### El texto con marcas
+Antes de escribir una sola réplica, haz un inventario de conocimiento. En la escena de los platos, el público ha visto a Martín sacar la hoja de la impresora y leerla de pie. Inés no sabe que él la leyó. Martín no sabe si ella ya decidió o si todavía duda. El público sabe más que ambos en un punto y menos en otro: no ha visto a Inés firmar nada.
 
-En cámara el texto convive con coreografía precisa. Marca tu guion con las acciones pegadas a la palabra: «abro la caja en "podías"», «dejo la bufanda al terminar "sí"». Así cada toma repite lo mismo sin que la memoria lo invente.
+Ese mapa decide qué puede sonar en cada línea. Cuando Martín dice «Si los dejo, el lunes siguen ahí», la frase funciona porque quien mira sabe que el lunes importa. Cuando Inés pregunta «¿Y qué pasa el lunes?», está tanteando cuánto sabe él, y el público lee el tanteo. Sin el inventario, las preguntas se vuelven arbitrarias.
 
-No confundas precisión con rigidez. La intención puede variar entre tomas; las posiciones y las acciones que afectan al montaje, no, salvo que se acuerde.
+Haz la tabla en tres columnas: lo que sabe quien mira, lo que sabe cada personaje y lo que cada uno cree que sabe el otro. La tercera columna es la más fértil, porque el malentendido sobre lo que el otro conoce produce la mayoría de las escenas tensas: alguien protege un secreto que ya no es secreto, o confiesa algo que el otro creía saber.
 
-### Continuidad: para que el montaje pueda cortar
+### Cómo se mueve el poder en una conversación
 
-La escena se ve continua, pero se filma en trozos. El montaje unirá un plano general de la toma tres con un primer plano de la toma siete. Si en una la caja está abierta con la mano izquierda y en otra con la derecha, el corte salta.
+Una escena de diálogo suele tener un **equilibrio de poder** que cambia: quién pregunta, quién responde, quién decide de qué se habla. En el primer tramo de los platos, manda Martín: él tiene las manos ocupadas, ella pide permiso para relevarlo y él decide cuándo seguir. Cuando Inés toma la hoja, gana terreno: ahora ella pregunta. En «¿Te llevas la olla grande?», él recupera el control pasando a un asunto material que ella no puede rechazar sin admitir que se va.
 
-La persona encargada de continuidad anota; el intérprete también debe recordar. Puntos habituales: qué mano usa, en qué palabra se sienta, cómo quedó el pelo, el nivel de un vaso, si la chaqueta está abotonada, la posición de los objetos.
+Marca en el margen quién lleva el control en cada réplica. Si nunca cambia de manos, la escena es un monólogo con interrupciones. Si cambia en cada línea sin causa, el lector pierde el hilo. Los cambios más claros tienen un disparador visible: un objeto que aparece, un nombre que se dice, un silencio que dura demasiado.
 
-Si te equivocas y lo notas, dilo al terminar la toma, sin interrumpirla. Si no estás seguro de qué hiciste, pide ver la referencia.
+El control tampoco se gana solo hablando. Quien se levanta, apaga la luz o sale de la habitación ha cerrado la conversación, y muchas veces eso pesa más que cualquier frase.
 
-### Fuera de orden
+### Evasivas
 
-Se rueda según locación, luz, disponibilidad y coste. Es normal filmar la reconciliación antes de la pelea. No puedes confiar en la corriente emocional de la historia: tienes que reconstruirla.
+Responder a otra pregunta, cambiar de tema, contestar con una broma, preguntar a la vez: son maneras de **esquivar**. Una evasiva revela por dónde duele. Cuando Martín pregunta: «¿El lunes estás?», e Inés contesta: «El lunes pasa el del gas», ella no ha respondido y el público lo nota.
 
-Haz una tabla de estados por escena.
+Para que la evasiva funcione, el otro debe notarla. Si nadie reacciona, se diluye. Puede notarla en silencio, puede insistir o puede aceptar el cambio de tema porque tampoco quiere saber. Cualquiera de las tres es información.
 
-| Escena | Antes acaba de | Sabe | Quiere | Estado físico |
-| --- | --- | --- | --- | --- |
-| 3. Cocina | Subir las escaleras con la caja | Que la portera no está | Irse sin quedarse a hablar | Algo sin aliento |
-| 1. Teléfono | Encontrar las cosas | Que él no ha pasado a buscarlas | Que no parezca que le importa | Cansada |
+### Interrupciones
 
-Si la escena 3 se rueda primero, Ana sube un tramo de escaleras antes de la toma o reproduce la falta de aliento con moderación. La tabla le permite entrar con lo que corresponde.
+Las interrupciones muestran urgencia o dominio. Alguien que corta al otro antes de que termine quiere controlar lo que se va a oír. En el guion se marcan con raya al final de la frase cortada, seguida de la réplica que la pisa. No conviene abusar: si todo se interrumpe, el recurso pierde peso y el lector se cansa.
 
-![Secuencia de cinco momentos de una toma, desde la preparación de marcas hasta la anotación de continuidad](../../../assets/diagramas/clases/46-05-2.svg)
+Hay una interrupción especialmente poderosa: la que corta la frase decisiva. «Martín, me han ofrecido—» «Se acabó el jabón». Él ha impedido que se diga. Esa acción puede ser la clave de toda la escena.
 
-La secuencia muestra qué rodea a una toma: marcas, llamadas, acción, corte y anotación. Sostiene que el trabajo del intérprete empieza antes de «acción» y termina después de «corte». Deja de valer como protocolo universal: las llamadas y su orden cambian según el equipo, y en rodajes pequeños muchas funciones las cubre la misma persona.
+### La mentira
 
-### Antes de llegar al set
+Mentir es afirmar lo que se sabe falso. En pantalla, una mentira solo produce tensión si el público sabe o sospecha que lo es. «No he mirado la impresora» vale mucho si vimos a Martín leer la hoja. Si no lo vimos, es una línea cualquiera y habrá que descubrirlo después, lo cual produce sorpresa en lugar de tensión.
 
-Prepárate como si fueras a tener muy poco tiempo, porque normalmente es así. Ten el texto aprendido por pensamientos, la tabla de estados a mano y dos o tres posibilidades de acción por escena, sin fijar la entonación: si llegas con una melodía ensayada en casa, cualquier cambio de marca o de compañero la desmonta. Pregunta de antemano el plan del día, el vestuario y si habrá ensayo en la locación.
+Las mentiras tienen grados: la omisión, la verdad parcial, la exageración, la mentira directa. Elegir el grado caracteriza al personaje. Alguien que jamás miente de frente pero deja que el otro crea lo que quiera es distinto de quien inventa con detalle.
 
-### El momento previo
+### La declaración directa
 
-Cuando se dice «acción», el personaje ya estaba haciendo algo. Activa ese momento unos segundos antes: recuerda la escalera, mira la caja, decide que no vas a sentarte. Sin eso, la primera frase sale desde cero y el montaje tendrá que cortar el arranque.
+No es un error que un personaje diga lo que siente. Es un recurso valioso que se gasta. Funciona cuando la escena ha resistido hasta que ya no se puede más, cuando decirlo tiene un coste o cuando la frase llega tarde. «Me voy el lunes» al final de dos páginas sobre los platos pesa mucho. La misma frase en la primera línea convierte la escena en un trámite.
 
-Al final, sostén un instante después de la última frase. El montaje necesita esa cola para respirar. No mires a la dirección en cuanto terminas.
+![Comparación de tres formas de respuesta: la declaración directa, la evasiva que cambia de tema y la mentira, con lo que cada una revela](../../../assets/diagramas/clases/46-05-2.svg)
 
-### Escuchar fuera de campo
+La comparación muestra tres respuestas ante una pregunta incómoda. Lo que se ve es que ninguna es superior: cada una pide una preparación distinta y revela algo distinto. Sostiene que escoger entre ellas es una decisión de personaje y de información del público. Deja de valer si se entiende como que la declaración es siempre pobre: en una escena de ruptura, confesar puede ser lo más difícil que hace alguien en toda la película.
 
-Cuando filman tu primer plano, quizá tu compañero está detrás de la cámara. Pide, si es posible, que diga su texto con intención, y ofrece lo mismo cuando te toque a ti aunque no se te vea. Si no puede estar, alguien leerá las réplicas: decide quién es esa persona para tu personaje y escucha la frase, no la voz.
+### El diálogo expositivo y sus remedios
 
-La cámara distingue la escucha de la espera con mucha claridad. Un intérprete que espera su turno tiene los ojos quietos y la boca preparada antes de que termine el otro.
+El **diálogo expositivo** es el que informa al público a través de personajes que no necesitan decirlo. El caso clásico: «Como sabes, hermana, desde que murió papá hace tres años...». Nadie habla así a quien estuvo en el entierro.
 
-### Repetir sin vaciar
+Remedios. **Quien no sabe**: hacer que escuche alguien nuevo, con una razón para preguntar, sin convertirlo en un entrevistador. **El desacuerdo**: el hecho sale porque lo interpretan de forma distinta. «Papá no te dejó la casa, te dejó la deuda» informa y ataca a la vez. **El objeto**: una fotografía, una carta, un recibo. **La dosificación**: no hace falta saberlo todo ya; el público tolera la incertidumbre si sabe que llegará.
 
-La décima toma llega cansada. Algunas estrategias: volver al momento previo cada vez, fijar la acción y dejar libre la táctica, cambiar en silencio lo que quieres notar en el otro, y aceptar indicaciones pequeñas como invitaciones a probar y no como correcciones.
+La regla es: cada dato que entra por boca de alguien debe servirle a quien lo dice para algo.
 
-Conserva lo que debe ser igual (posiciones, gestos que se montan) y renueva lo que puede serlo (la intención concreta, la respiración). Si la dirección pide otra toma «igual pero mejor», pregunta qué quiere que se vea.
+### La repetición como señal
 
-### Cuando interpretas ante una pantalla verde o algo que no está
+Una palabra o frase que vuelve puede convertirse en un hilo. «Mañana» en los platos aparece dos veces: la primera como promesa de Inés, la segunda como devolución irónica de Martín. Repetir lo que dijo el otro es una táctica muy humana: cuestiona sin discutir. Si en una escena posterior alguien vuelve a decir «mañana», el público recordará la cocina.
 
-En algunas producciones lo que tu personaje mira no existe en el set: se añadirá después. Una señal de cinta representa un edificio que se derrumba o una criatura. El principio es el mismo que con la mirada fuera de campo: construye en concreto qué ves, a qué distancia, cómo de grande y qué quieres hacer con ello. Pide a la dirección una referencia visual si la hay y acuerda el momento exacto en que aparece, para que varios intérpretes reaccionen a la vez y hacia el mismo punto.
+La repetición tiene un límite claro: debe cambiar de sentido cada vez. Si la palabra vuelve con el mismo significado, es insistencia; si vuelve cargada de lo ocurrido entre tanto, es economía. Anota las frases que quieres recuperar más adelante y decide en qué escena cobran su segundo sentido.
 
-Evita reaccionar más grande de lo que reaccionarías ante algo real solo porque tienes que imaginarlo. La tendencia a compensar la ausencia con gesto es fuerte y en primer plano se nota.
+No confundas este recurso con la muletilla. La muletilla es un hábito del personaje sin peso dramático; el eco es una decisión del guionista que el público puede reconocer.
 
-### Sonido y voz
+### Hablar con la voz de cada uno
 
-El micrófono suele estar cerca, sobre una pértiga o en la ropa. No proyectes como en sala. Evita golpear objetos sobre las réplicas: dejar la taza mientras hablas puede tapar una palabra. Avisa si el micrófono roza la ropa o si algo se mueve. En el primer plano de una frase susurrada, el equipo de sonido decide si llega; confía y comunica.
+Dos personajes se distinguen por cómo construyen frases, qué palabras evitan, cuánto hablan, si preguntan o afirman, si usan humor y de qué tipo. Inés habla en frases completas y propone soluciones; Martín responde con fragmentos y vuelve a los hechos concretos.
 
-### Cuando los dos problemas se juntan
+Una prueba: tapa los nombres en una página. ¿Puedes adivinar quién dice qué? Si no, las voces son la tuya.
 
-Una escena puede pedir a la vez contención de primer plano y voz audible para un micrófono lejano, por ejemplo en un plano general con sonido difícil. No lo resuelvas solo. Di a la dirección que el volumen que se te pide cambia la escena y deja que decida entre regrabar después, acercar el micrófono o aceptar otra interpretación.
+**Cuidado con la caricatura.** Una muletilla repetida, un acento transcrito letra a letra o un habla regional exagerada cansan y pueden ofender. Basta sugerir la procedencia con giros y vocabulario, consultando a personas que hablen así si no es tu variedad.
 
-### El equipo alrededor
+### Silencios y pausas
 
-En un rodaje hay personas que dependen de ti y tú de ellas: dirección, cámara, foco, luz, sonido, arte, vestuario, maquillaje, continuidad. Regla práctica: las preguntas sobre interpretación van a la dirección; los problemas de vestuario, a vestuario; los de marcas, a cámara o a la ayudantía. No pidas a un técnico que dirija tu actuación ni des notas a tu compañero.
+Un silencio puede ser una respuesta: la negativa que no se atreve, el asentimiento, el juego de ver quién habla primero. En el guion se indica con acción: «Martín sigue fregando el mismo plato». Es mejor que escribir «(pausa larga)», porque da algo que hacer y que ver. Puedes usar la palabra pausa cuando la escena lo pida de verdad.
 
-Los descansos, las horas y las condiciones de desnudo, violencia o intimidad se acuerdan por escrito y antes. Depende de la ley aplicable y de los convenios; no es asesoría legal.
+Una pausa sin acción en un guion es una invitación a que el lector no sienta nada. Ponle cuerpo: el grifo, el paño, la silla que se arrastra.
 
-### Movimiento dentro del cuadro
+### Humor y diálogo ingenioso
 
-La cámara no tolera todos los desplazamientos. Levantarse de golpe en un primer plano saca la cara del encuadre antes de que el operador pueda seguirte. Cuando la acción lo pide, se ensaya la velocidad: se sube un poco más despacio de lo natural y la cámara acompaña. En pantalla, esa lentitud suele percibirse como normal.
+El ingenio es agradable, pero un guion lleno de réplicas brillantes puede sonar a autor exhibiéndose. Las mejores bromas de una escena suelen revelar quién es alguien o cómo se defiende. Si una broma no depende del personaje y podría decirla cualquiera, cámbiala.
 
-Lo mismo ocurre con los giros y las inclinaciones. Una inclinación hacia la caja puede tapar la luz principal o meterte en la sombra del compañero. Si quien ilumina te pide que no pases de cierto punto, no es una manía: el rostro dejaría de verse. Conviértelo en algo del personaje, como la distancia que Teresa no está dispuesta a cruzar.
+### Puntuación y disposición para el intérprete
 
-En un plano sobre el hombro, el cuerpo de quien está de espaldas forma parte de la imagen. Si se balancea, tapa la cara del otro. Aunque no se vea tu expresión, sigues actuando y sigues siendo responsable del encuadre.
+La puntuación del diálogo orienta la respiración. Frases muy largas sin comas obligan a inventar pausas. Los puntos suspensivos sugieren que alguien se apaga; la raya, que lo cortan. Evita indicar énfasis con mayúsculas en cada palabra. Una palabra en cursiva o subrayada puede marcarse cuando cambia el sentido, pero el software puede no conservar el formato: comprueba el PDF.
 
-### Los objetos y las manos
+### El subtexto a través de la conducta
 
-Las manos ocupadas ayudan a actuar y complican el montaje. Cada objeto añade un punto de continuidad: cuándo se coge, con qué mano, dónde se deja. Elige pocas acciones y que signifiquen algo. En *La devolución*, abrir la caja, sacar la bufanda y abotonarse bastan.
+El diálogo no trabaja solo. Martín puede decir que no ha mirado la impresora mientras seca la hoja con la manga porque la mojó. La frase miente y la acción confiesa. Esa contradicción es la forma más potente y barata de subtexto, porque el público la ve sin ayuda.
 
-Manipula los objetos con un ritmo que puedas repetir. Una caja con cinta que se rompe de forma distinta cada vez es un problema; utilería puede preparar varias cajas iguales o usar una tapa sin cinta. Pregunta antes de modificar cualquier objeto: puede haber un solo ejemplar o un motivo técnico para que esté así.
+Antes de escribir una línea emocional, pregunta qué harían las manos. A menudo la acción la sustituye por completo.
 
-Cuando el detalle de la mano vaya a filmarse por separado, a veces lo hará otra persona. Aun así, coordina cómo lo haces tú en el plano general para que ambos coincidan.
+### Lo que dirección y reparto hacen con él
 
-### Trabajar con las indicaciones de la dirección
+El subtexto no es propiedad del guionista una vez que la escena entra en ensayo. Un actor puede encontrar otra lectura posible y mejor. Tu trabajo es dar material suficiente para que las lecturas sean coherentes y no arbitrarias. La anotación del margen es para tu uso y para quien revisa; no se suele incluir en el guion que se envía.
 
-En rodaje el tiempo entre tomas es escaso. Las indicaciones suelen ser breves: «más rápido el arranque», «no la mires al final», «otra igual». Escucha, repite con tus palabras si dudas y ejecuta un solo cambio. Si la indicación contradice una decisión de continuidad, dilo en una frase: «en la anterior ya la miraba; si ahora no, ¿vale para el montaje?».
+### Diálogo en grupo
 
-Si recibes una instrucción de resultado, como «más dolido», tradúcela tú mismo a una acción, tal como viste en Dirección de actores: quizá «intento que no note que reconozco la bufanda». No necesitas anunciar la traducción; basta con probarla.
+Con tres o más personas, el subtexto se multiplica y también el riesgo de confusión. Conviene que la conversación tenga un tema común y que cada quien lo tire hacia su interés. En la mesa de una cena, uno quiere que se hable del viaje, otra quiere que nadie mencione el viaje y el niño quiere postre. Cada réplica choca con dos deseos.
 
-Y cuando la dirección dice que la toma vale, suéltala. Pedir repetir porque tú no quedaste conforme consume tiempo de todos; puedes mencionarlo una vez, con motivo concreto, y aceptar la respuesta.
+Evita la ronda ordenada en la que cada uno opina en turno. La gente se pisa, responde a una frase anterior, contesta con una mirada y deja una pregunta sin destinatario. Para que el lector no se pierda, nombra a quién se dirige cuando no sea evidente y usa la acción para sostener la orientación: quién mira a quién, quién sirve agua, quién no come.
 
-### El rodaje de una conversación: quién mira a quién
+Decide también quién calla. El silencio de un tercero que sabe la verdad puede ser el centro de la escena: basta mostrar que baja la vista cuando otro miente.
 
-Una conversación filmada suele cubrirse con un plano que muestra a ambos y planos de cada uno. Para que al montarlos parezca que se miran, las miradas deben cruzarse en direcciones coherentes: si Ana mira hacia la derecha del cuadro en su plano, Félix tenderá a mirar hacia la izquierda en el suyo. Esto depende de la posición de la cámara respecto al eje que une a las dos personas, algo que verás en la clase de dirección cinematográfica.
+### Traducir sin perder la intención
 
-Como intérprete, tu parte es sencilla: mirar exactamente donde te indiquen y mantenerlo en todas las tomas. Si la señal está en un punto incómodo o la luz te deslumbra, avisa antes de rodar. Cambiar la mirada a mitad de la escena para descansar los ojos puede dejar inservible el plano.
+Si tu guion se va a traducir, subtitular o doblar, algunos juegos de palabras, tratamientos de cortesía y regionalismos se perderán. No es motivo para escribir plano, pero sí para que el sentido de la escena no dependa solo de un chiste intraducible. El paso de tú a usted o de vos a tú puede marcar una distancia poderosa; en otra lengua habrá que buscar otro medio. Anota en tus notas de trabajo qué líneas sostienen un giro lingüístico para avisar a quien adapte.
 
-### Probar antes de la audición o del rodaje
-
-Las pruebas grabadas en casa se han vuelto habituales. Conviene un encuadre estable a la altura de los ojos, una luz frontal o lateral suave, un fondo sin distracciones y sonido limpio. Se lee a la persona de las réplicas desde un lado de la cámara, no desde detrás de ti. Se sigue la instrucción de la convocatoria sobre tamaño de plano y duración; si no la hay, un plano medio a primer plano permite ver cara y hombros.
-
-No conviertas la prueba en una producción. Música añadida, cortes o efectos distraen y pueden incumplir las instrucciones. La clase Casting y audiciones trata la prueba desde el lado de quien convoca.
-
-### Intimidad, violencia y llanto
-
-Algunas escenas exponen más. Los besos, desnudos, golpes o caídas se acuerdan antes, por escrito cuando corresponda, con descripción de lo que se verá, quién estará presente en el rodaje y qué ocurrirá con el material. Una coordinación de intimidad o de lucha diseña la acción para que sea repetible y segura. Puedes negarte a algo no acordado; el rodaje no es un lugar donde improvisar contacto.
-
-El llanto merece una nota. Se puede pedir, y a veces basta con la respiración y la mirada. Existen recursos técnicos de maquillaje que la producción puede usar. No te obligues a recordar algo doloroso de tu vida en cada toma: es una carga que se acumula. Y después de una escena intensa, pide unos minutos.
-
-### El rodaje corto de bajo presupuesto
-
-En producciones pequeñas puede no haber continuidad ni foco, y el intérprete acaba recordando su propio vestuario. Lleva un registro personal: una foto, con permiso, de cómo estabas al terminar cada escena y una nota de en qué mano estaba el objeto. No sustituye a quien cuida la continuidad, pero evita saltos evidentes.
-
-Pregunta también por los horarios y las comidas, el transporte y qué ocurre si la jornada se alarga. Que sea un corto entre amistades no elimina el derecho al descanso ni la necesidad de acordar el uso de tu imagen.
-
-### Cuando el formato cambia
-
-Un video vertical pensado para teléfono deja poco espacio a los lados: dos personas separadas quizá no quepan, y los desplazamientos se hacen hacia la cámara o desde ella. Una escena para una pantalla grande admite silencios y detalles que en un teléfono se pierden. Pregunta dónde se verá el material. La respuesta puede cambiar la distancia a la que te colocas y cuánto tiene que durar una pausa para que se perciba.
-
-### Ver tu propia toma
-
-Mirar el material puede ayudarte a calibrar, pero también volverte autoconsciente. Si la dirección lo permite, mira con una pregunta concreta, como «¿se ve cuándo reconozco la bufanda?», y no para juzgar tu cara. En algunos rodajes no se enseña el material a los intérpretes; es una decisión legítima.
-
-### Lo que el montaje hará con tu trabajo
-
-Tú das una interpretación por toma; el montaje construye otra con pedazos de varias. Puede elegir tu primer plano de la toma cuatro para una frase y el de la siete para la siguiente, o quedarse en la cara de quien escucha mientras tú hablas. Saberlo tiene consecuencias prácticas.
-
-La primera es que los silencios y las reacciones valen tanto como las réplicas. Si solo actúas cuando hablas, el montaje no tiene dónde apoyarse cuando quiera mostrarte escuchando. La segunda es que conviene dejar un instante limpio antes y después de las frases, sin solaparte con el compañero salvo que la escena lo pida, porque una voz encima de otra impide cortar. La tercera es que la variación entre tomas es útil si es coherente: ofrecer una versión más abierta y otra más contenida da opciones; cambiar de objetivo por completo sin avisar produce piezas que no encajan.
-
-En *La devolución*, Ana ofrece en la toma B dos finales: en uno mira a Raúl al decir «Ahora sí»; en otro baja la vista al botón. Los anuncia antes. Bruno podrá elegir en montaje si ella quiere que él lo sienta o si ya no le importa que lo haga. Esa es una decisión de dirección, y tu trabajo es dar material claro para tomarla.
-
-### Calibrar con pruebas propias
-
-Puedes afinar tu sentido de la escala con un ejercicio barato. Graba la misma frase a tres distancias de la cámara sin cambiar nada de tu interpretación. Míralo después en una pantalla pequeña y en una grande. Notarás que lo que parecía apenas perceptible en el teléfono resulta mucho más evidente al ampliarlo.
-
-Luego graba tres intensidades a la misma distancia y elige, sin mirar cuál es cuál, la que te parezca más creíble. Con frecuencia quien actúa sobreestima cuánto necesita hacer. Anota tu tendencia: si sueles quedarte corto o pasarte. Es un dato sobre ti que te servirá en el próximo rodaje, aunque dependa de la obra y del estilo que se busque.
-
-### La pantalla y la voz añadida
-
-A veces el sonido del rodaje no sirve y habrá que regrabar frases en un estudio. Es un trabajo distinto, sincronizando la boca con la imagen propia, que verás en la clase siguiente. Aquí solo conviene recordar dos hábitos que lo facilitan: decir las réplicas completas y sin mascar las consonantes, y no cambiar el texto entre tomas sin acordarlo, porque luego nadie sabrá qué dijiste en la que se montó.
-
-### Cuidado personal en jornadas largas
-
-Un rodaje puede empezar muy temprano y tener horas de espera entre planos. Mantener el personaje en máxima tensión todo ese tiempo agota. Alterna: descansa de verdad en las esperas, come e hidrátate, y unos minutos antes de la toma recupera el momento previo. Ten a mano la tabla de estados para no depender de la memoria cansada.
-
-Si trabajas con animales, niñas o niños, vehículos o armas de utilería, habrá protocolos y personas responsables específicas. Atiende sus instrucciones aunque retrasen la toma. Tu seguridad y la de los demás están por delante de cualquier plano.
-
-### Qué llevarte al acabar
-
-Al cerrar la jornada, anota en pocas líneas qué indicaciones recibiste, qué probaste y qué funcionó, junto con los estados de las escenas que quedan. Si habrá otra sesión, ese papel es la continuidad de tu interpretación entre días, igual que las notas de continuidad lo son para la imagen.
-
-### Preguntas frecuentes sobre la actuación ante cámara
-
-**¿Debo saber de lentes?** Ayuda saber que acercarse cambia la escala. No hace falta más para empezar.
-
-**¿Puedo improvisar?** Solo si se ha acordado. Un cambio puede romper la continuidad y afectar el texto pactado.
-
-**¿Qué hago si no consigo llorar?** Trabaja la acción y el pensamiento. Forzar lágrimas suele notarse; la dirección y el montaje tienen otros recursos.
+El doblaje impone además límites de duración de boca y la subtitulación, de caracteres por segundo. No necesitas escribir pensando en ellos, pero la brevedad que entrenas en esta clase facilita ambos trabajos.
 
 ## Ejemplo guiado
 
-### *La devolución* en dos planos
+### Caso 1: los platos
 
-Dirige Bruno, ficticio. Cámara: un teléfono en trípode. Ensayan primero sin cámara para fijar acciones: Teresa deja la caja en la mesa en «portería»; Raúl la abre antes de «Esto no es mío»; ella se abotona el abrigo al decir «Ahora sí».
+Los textos siguientes son ficticios y originales.
 
-**Toma A, plano general.** Se ve la cocina entera, la puerta y ambos cuerpos. La primera prueba es plana: los dos están quietos junto a la mesa y los rostros son pequeños. Bruno pide que la relación se lea en la distancia: Ana deja la caja y retrocede hacia la puerta; Félix se interpone sin querer al rodear la mesa. El rechazo se ve en los pies.
+**Antes.**
 
-**Toma B, primer plano de Ana.** Se pide lo mismo, con los pies donde están. La primera prueba conserva los gestos amplios del general y sale de cuadro dos veces. Ajuste: al oír «Esto no es mío», Ana mira la caja fuera de campo, vuelve a la señal de Félix, sostiene un instante y empieza a abotonarse. Su «Ahora sí» sale bajo, sin énfasis.
-
-![Dos columnas que comparan cómo se resuelve una respuesta en plano general y en primer plano](../../../assets/diagramas/clases/46-05-3.svg)
-
-La comparación resume las dos soluciones de la misma réplica. El objetivo de Teresa no cambió: irse sin quedarse a hablar. Lo que cambió es el medio para hacerlo visible. Sostiene que la escala es una decisión sobre qué parte del cuerpo cuenta la acción. Deja de valer si el general tuviera a los dos muy cerca de la cámara o si el primer plano fuera en movimiento.
-
-**Continuidad.** En la toma A, Ana abotonó de abajo arriba con la mano derecha; en la B empezó por arriba. Continuidad lo señala; se repite la B.
-
-**Análisis de escala en el archivo de Ana:**
-
-> Antes: «En primer plano actúo más bajito».
+> INÉS
+> Martín, tengo que decirte que acepté el trabajo en otra ciudad y me voy el lunes. Sé que esto te va a doler.
 >
-> Después: «En general la acción es retroceder hacia la puerta. En primer plano la misma acción es dejar de mirarlo para abotonarme. La voz baja porque él está cerca en la ficción y el micrófono también».
+> MARTÍN
+> Me duele mucho porque siento que ya no te importa lo nuestro. Después de siete años esperaba que lo habláramos.
+>
+> INÉS
+> Me siento atrapada y necesito pensar en mi carrera.
 
-### Fuera de orden
+**Diagnóstico.** Todo está declarado, en orden y sin resistencia. No queda nada que deducir ni que actuar.
 
-El plan pone la escena 3 por la mañana y la escena 1, el hallazgo de las cosas, por la tarde. Ana sube un tramo de escalera antes de la primera toma de la mañana. Por la tarde debe no saber todavía que él dirá que la bufanda no es suya. Relee la tabla de estados y decide que en la escena 1 aún duda si ir en persona. Ese matiz, que no está en el guion, se consulta con Bruno, porque afecta a cómo se entenderá su llegada.
+**Después.**
 
-### Una conversación que corrige la toma
+> INT. COCINA – NOCHE
+>
+> El fregadero lleno. En la mesa, junto al salero, una hoja impresa boca abajo, con una mancha de agua.
+>
+> MARTÍN friega. INÉS entra con el abrigo puesto, se lo quita a medias.
+>
+> INÉS
+> Déjalos. Los lavo yo.
+>
+> MARTÍN
+> ¿Cuándo?
+>
+> INÉS
+> Mañana.
+>
+> MARTÍN
+> Mañana.
+>
+> Sigue fregando.
+>
+> INÉS
+> Te lo digo en serio. Déjalos.
+>
+> MARTÍN
+> Si los dejo, el lunes siguen ahí.
+>
+> INÉS
+> ¿Y qué pasa el lunes?
+>
+> MARTÍN
+> Pasa el del gas.
+>
+> Ella mira la hoja. La toma, está húmeda.
+>
+> INÉS
+> ¿La has leído?
+>
+> MARTÍN
+> Se mojó.
+>
+> INÉS
+> Martín.
+>
+> MARTÍN
+> ¿Te llevas la olla grande?
+>
+> Inés se queda con la hoja en la mano. Abre la boca.
+>
+> MARTÍN (CONT'D)
+> Porque esa la compré yo.
+>
+> Ella cuelga el abrigo en la silla, se arremanga, toma el estropajo que él suelta.
 
-Al comparar las grabaciones sin sonido, Ana ve que en la toma general ya se entiende quién quiere irse y quién no. En el primer plano, en cambio, la mirada a la caja parece curiosidad. Bruno propone que la segunda mirada no vuelva a la caja, sino que se quede en la señal de Félix un instante más antes de bajar al botón. Se prueba. Con la mirada sostenida, la frase final deja de sonar a respuesta ingeniosa y suena a despedida.
+**Anotación del subtexto.** Inés: quiere ganar tiempo antes de decirlo; teme que él le pida quedarse; no admite que ya no sabe si quiere que se lo pida. Martín: quiere que ella hable primero; teme que confirme lo que leyó; no admite que necesita saber si cuenta para ella. «¿Te llevas la olla grande?» es la pregunta sobre el futuro que no puede formular. Que ella se ponga a fregar es una respuesta ambivalente: cuidado o despedida.
 
-El archivo registra la observación, el cambio y la toma elegida, junto con lo que no se pudo comprobar: nadie ajeno al grupo ha visto el material y la escena se ha mirado solo en la pantalla del teléfono.
+**Lo que se gana y se pierde.** Ganamos tensión y participación. Si el público no vio antes a Martín leyendo la hoja, el diálogo se entiende peor: hay que sembrar ese momento en la escena anterior.
+
+### Caso 2: información sin manual
+
+Segundo ejemplo. Hay que comunicar que dos hermanos no se hablan desde la venta de la casa de su madre.
+
+**Antes.** «Desde que vendiste la casa de mamá sin consultarme hace cuatro años no nos hablamos».
+
+**Después.**
+
+> EXT. PUERTA DE UN BAR – TARDE
+>
+> RAÚL espera. CLARA llega, no le tiende la mano.
+>
+> RAÚL
+> Te guardé el azulejo de la cocina.
+>
+> Le ofrece un azulejo envuelto en periódico.
+>
+> CLARA
+> Uno.
+>
+> RAÚL
+> Era lo que se podía arrancar.
+>
+> CLARA
+> Los nuevos dueños te dejaron, claro. Tú firmabas.
+
+La información de la venta, la traición y el intento de reparación llegan en cuatro líneas y un objeto, y cada dato sirve a quien lo dice.
+
+### Caso 3: interrupción y mentira
+
+Tercer texto ficticio. Un hijo, Nico, ha chocado el coche de su padre y todavía no lo ha dicho.
+
+> INT. COMEDOR – NOCHE
+>
+> El padre corta pan. Sobre la mesa, las llaves del coche, con el llavero torcido.
+>
+> NICO
+> Papá, cuando fui al centro—
+>
+> PADRE
+> ¿Echaste gasolina?
+>
+> NICO
+> Sí.
+>
+> PADRE
+> Lleno.
+>
+> NICO
+> Casi.
+>
+> PADRE
+> ¿Algún ruido raro?
+>
+> NICO
+> No.
+>
+> El padre deja el cuchillo. Mira las llaves. Endereza el llavero.
+>
+> PADRE
+> Porque a mí me pareció oír uno cuando entraste.
+>
+> Nico sirve agua hasta que rebosa.
+
+La interrupción del padre protege a Nico y lo encierra a la vez. Las preguntas parecen de mantenimiento y son un interrogatorio. El vaso que rebosa dice que la mentira ya no cabe. No sabemos todavía si el padre sabe: la tensión está en que tampoco Nico lo sabe.
+
+Fíjate en que ninguna línea menciona el choque. Si en la escena anterior vimos el golpe contra una farola, cada respuesta pesa. Si no lo vimos, el lector sospecha por el vaso, y la escena siguiente debe confirmar la sospecha o burlarla.
+
+### Cuando la emoción desborda
+
+Hay momentos en que el control se rompe y un personaje habla sin filtro. Es legítimo y puede ser el punto más intenso de la película. Aun así, conviene que la descarga tenga forma: una persona desbordada no dicta un ensayo sobre sus motivos, sino que repite, se contradice, ataca por lo concreto. «Ni siquiera me has preguntado por la olla» puede herir más que una lista de agravios.
+
+Reserva estos momentos para cuando la historia los ha ganado. Si cada escena termina en estallido, el público se acostumbra y el último ya no conmueve. Y piensa en el intérprete: un estallido bien escrito deja espacio para la respiración y para que el otro reaccione, porque la reacción suele ser lo que la cámara busca.
+
+Después del estallido, escribe la consecuencia en conducta. Qué se rompe, quién recoge, quién se va. Una descarga sin consecuencia visible se evapora.
 
 ## Práctica
 
-### Taller: dos tomas, dos escalas
+### Taller: escena de dos páginas con subtexto
 
-**Materiales:** un teléfono con trípode o apoyo firme, una mesa, un objeto, cinta para marcas, una persona compañera y una tercera que anote continuidad si es posible.
+**Materiales.** Programa de guion, un grabador, tu tabla de escenas y, si es posible, otra persona.
 
-**Tiempo orientativo:** 2 horas.
+**Tiempo.** Unas dos horas.
 
-1. **Acuerdos (10 minutos).** Quién puede ver y guardar las grabaciones.
-2. **Ensayo sin cámara (20 minutos).** Fija objetivo, acciones y palabra en que ocurre cada una.
-3. **Toma en plano general (25 minutos).** Dos o tres repeticiones; anota continuidad.
-4. **Toma en primer plano (25 minutos).** La misma escena, señal de mirada junto a la lente.
-5. **Comparación (25 minutos).** Ve ambas sin sonido y después con sonido.
-6. **Análisis (15 minutos).** Redacta `analisis-escala.md`.
+1. **Secreto (10 min).** Define un hecho que uno de los personajes oculta y el otro intuye o ignora. Escribe cómo lo sabrá el público antes de la escena.
+2. **Capas (15 min).** Para cada personaje, las cuatro capas: dice, busca, teme, no admite.
+3. **Tema de superficie (5 min).** Elige una tarea doméstica o práctica relacionada con el secreto.
+4. **Primer borrador (30 min).** Dos páginas sin decir la palabra central.
+5. **Intenciones (15 min).** Anota un verbo junto a cada réplica.
+6. **Poda (15 min).** Tacha lo explicativo, lo que se repite y las acotaciones emocionales.
+7. **Lectura en voz alta (15 min).** Lee con otra persona, grabando. Corrige tropiezos.
+8. **Prueba ciega (15 min).** Alguien que no conoce el secreto lee y dice qué cree que pasa.
 
-Entregables: `toma-general.mp4`, `toma-primer-plano.mp4` y `analisis-escala.md`. Si no tienes compañía, pide a alguien que lea las réplicas fuera de campo y deja constancia.
+**Entregables.** `escena-subtexto.pdf` (dos páginas), `subtexto-anotado.md` con las capas y los verbos, y `lectura-ciega.md` con las respuestas.
+
+![Secuencia de cinco pasos para revisar diálogo: tachar lo explicativo, marcar intenciones, comprobar voces, sustituir por acción y leer en voz alta](../../../assets/diagramas/clases/46-05-3.svg)
+
+La secuencia resume la revisión. Lo que se ve es que primero se limpia lo que sobra y solo al final se escucha. Sostiene que leer en voz alta antes de podar lleva a pulir frases que desaparecerán. No vale como orden rígido: a veces una lectura inicial descubre el problema y conviene oír antes de tachar.
 
 ## Ejercicios
 
-### 1. Traduce el gesto
+### 1. Verbos de acción
 
-Un personaje golpea la mesa en un plano general. Propón su equivalente en primer plano.
+Toma una página de tu guion y pon un verbo de intención a cada réplica.
 
-**Criterio de aceptación:** conserva la intención y usa solo lo que se ve en el encuadre.
+**Criterio de aceptación:** no hay tres réplicas seguidas con el mismo verbo del mismo personaje sin razón. **Pista:** si no encuentras verbo, la línea es candidata a salir.
 
-**Pista:** mandíbula, respiración o una mirada que se clava.
+### 2. Sin la palabra prohibida
 
-### 2. Tabla de estados
+Escribe una escena de una página en la que alguien pide perdón sin usar «perdón», «lo siento» ni «culpa».
 
-Haz la tabla para tres escenas de una historia propia rodadas en orden inverso.
+**Criterio:** un lector identifica que es una disculpa. **Solución comentada:** reparar un objeto que el otro valora, o aceptar una tarea que siempre rechazaba, suele decir más que la fórmula.
 
-**Criterio de aceptación:** cada fila indica antecedente, conocimiento, objetivo y estado físico compatibles.
+### 3. Mentira que el público conoce
 
-### 3. Caza de saltos
+Escribe dos líneas: una escena donde vemos la verdad y otra donde el personaje la niega.
 
-Revisa tus dos tomas y localiza tres diferencias de continuidad.
+**Criterio:** la negación produce tensión porque el público sabe. **Pista:** acompaña la negación con una acción que la delate.
 
-**Criterio de aceptación:** cada una con momento, qué cambió y si impide el corte.
+### 4. Dos voces
 
-**Solución comentada:** no toda diferencia importa; una mano que cambia en un momento fuera de cuadro puede no verse.
+Reescribe el mismo mensaje («llego tarde y no quiero explicar por qué») en la voz de tres personajes distintos.
 
-### 4. La décima toma
+**Criterio:** se distinguen sin nombres. **Pista:** cambia longitud, tiempos verbales y cortesía.
 
-Diseña una estrategia para mantener la escucha en la décima repetición.
+### 5. Desmontar la exposición
 
-**Criterio de aceptación:** separa lo fijo de lo libre y propone un cambio que no rompa el montaje.
+Transforma este párrafo en una escena con conflicto: «Elena es médica, perdió a su marido el año pasado, vive con su hijo y debe decidir si acepta una plaza en otra provincia».
 
-### 5. Línea de mirada
+**Criterio:** al menos tres datos llegan por acción u objeto. **Solución comentada:** la plaza puede aparecer en una carta que el hijo usa como posavasos.
 
-Graba una réplica mirando a la lente, otra a una señal a la derecha y otra a la izquierda. Describe qué cambia.
+### 6. El momento de decirlo
 
-**Criterio de aceptación:** descripción de la relación que se percibe y de dónde parece estar el interlocutor.
+Escribe el final de la escena de los platos donde Inés por fin lo dice. Que la frase no tenga más de ocho palabras.
+
+**Criterio:** la frase cuesta y produce una acción en el otro. **Pista:** decide antes qué hace Martín con las manos.
+
+### 7. Mapa de conocimiento
+
+Toma una escena tuya con un secreto y llena las tres columnas: qué sabe el público, qué sabe cada personaje y qué cree cada uno que sabe el otro. Después reescribe dos réplicas para que dependan de ese mapa.
+
+**Criterio de aceptación:** las dos réplicas cambiarían de sentido si se alterara una casilla. **Pista:** busca un malentendido sobre lo que el otro conoce, que suele ser la fuente más rica de tensión.
+
+### 8. Cambios de poder
+
+Marca en la escena de los platos, o en la tuya, quién controla el tema en cada intervención y qué dispara cada relevo.
+
+**Criterio:** hay al menos dos relevos y ambos tienen un disparador visible. **Solución comentada:** si todos los relevos ocurren por preguntas, prueba a que uno ocurra por un objeto o por un cambio de postura.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Gestos exagerados en primer plano | Se mantiene la escala de sala | Preguntar el encuadre y reducir la amplitud |
-| Rostro vacío | Se confunde contención con no pensar | Dar un pensamiento y objetivo concretos |
-| Salirse de foco | No se respetan las marcas | Ensayar la llegada sin mirar al suelo |
-| Saltos en el montaje | Acciones distintas entre tomas | Ligar cada acción a una palabra y anotar |
-| Arranque desde cero | Falta momento previo | Activarlo antes de la acción |
-| Cortar la toma por cuenta propia | Vergüenza ante un error | Seguir hasta que la dirección corte |
-| Espera en lugar de escucha | Texto preparado de antemano | Recibir algo del otro antes de responder |
+| Personajes que explican sus sentimientos | Se teme que no se entienda | Da una tarea y deja que la acción muestre |
+| «Como ya sabes...» | Exposición sin destinatario | Haz que el dato sirva a quien lo dice |
+| Todos hablan igual | La voz es la del autor | Prueba de nombres tapados |
+| Subtexto incomprensible | Falta sembrar el hecho | Muestra antes la pieza que da sentido |
+| Todo son puntos suspensivos | Se confunde duda con profundidad | Usa acciones y frases completas |
+| Ingenio constante | Lucimiento del autor | Deja solo las bromas que revelan |
+| Acotaciones que repiten la emoción | Desconfianza en la línea | Elimina y comprueba |
 
-El error más caro en rodaje es el de continuidad que solo se descubre en montaje, cuando ya no hay forma de repetir. El más frecuente en principiantes es indicar la emoción encima de sentirla.
+El error más difícil de ver es el subtexto incomprensible, porque desde dentro todo está claro. El autor conoce el secreto y lee cada línea a su luz. La prueba ciega lo descubre. El remedio rara vez es añadir una frase que lo explique: es sembrar una imagen anterior.
+
+El segundo más caro es la explicación emocional ordenada: personajes que entienden sus sentimientos mejor que cualquiera de nosotros. Si tu escena suena a terapia bien hecha, pregúntate qué no están dispuestos a reconocer todavía.
 
 ## Autoevaluación
 
-**1. ¿Qué cambia cuando el público es una lente?**
+**1. ¿Qué es el subtexto y de qué depende?**
 
 <details><summary>Respuesta</summary>
 
-La cámara decide qué se ve y amplifica lo que entra en el cuadro; no hay que alcanzar a nadie lejano y los detalles pequeños pesan.
+Es lo comunicado sin estar en las palabras. Depende del contexto, la conducta y la historia previa; sin datos que lo sostengan, no hay subtexto sino solo la superficie.
 
 </details>
 
-**2. ¿«No actuar» es un buen consejo?**
+**2. ¿Por qué conviene un tema de superficie relacionado con lo oculto?**
 
 <details><summary>Respuesta</summary>
 
-Es incompleto. Se sigue persiguiendo un objetivo y pensando; se ajusta la expresión a la distancia.
+Porque permite hablar de lo importante sin nombrarlo y la relación material (cuidar la casa que se va a dejar) da doble sentido sin metáforas forzadas.
 
 </details>
 
-**3. ¿Por qué preguntar el tamaño del plano?**
+**3. ¿Cuándo una mentira genera tensión?**
 
 <details><summary>Respuesta</summary>
 
-Porque determina qué gestos se ven, cuánto puedes moverte y qué objetos aparecen.
+Cuando el público sabe o sospecha que es falsa. Si no, produce como mucho sorpresa al descubrirse.
 
 </details>
 
-**4. ¿Qué es la continuidad y quién la cuida?**
+**4. ¿Cuándo es eficaz la declaración directa?**
 
 <details><summary>Respuesta</summary>
 
-La coherencia de acciones y objetos entre tomas. La anota quien se ocupa de ella y el intérprete también la recuerda.
+Cuando llega tras resistirse, tiene un coste o llega demasiado tarde. Dicha al principio y sin fricción, convierte la escena en trámite.
 
 </details>
 
-**5. ¿Cómo entras en una escena rodada fuera de orden?**
+**5. ¿Cómo evitas la exposición del tipo «como sabes»?**
 
 <details><summary>Respuesta</summary>
 
-Con una tabla de estados: qué acaba de pasar, qué sabe, qué quiere y cómo está físicamente.
+Haciendo que el dato salga por necesidad de quien habla: para atacar, pedir o defenderse; por un objeto; mediante alguien que no sabe, o posponiéndolo.
 
 </details>
 
-**6. ¿Qué haces si cometes un error durante la toma?**
+**6. ¿Cómo compruebas que las voces se distinguen?**
 
 <details><summary>Respuesta</summary>
 
-Seguir hasta el corte y comunicarlo después; la dirección decide si repetir.
+Tapando los nombres y adivinando quién dice cada línea por sintaxis, vocabulario, extensión y manera de preguntar o afirmar.
 
 </details>
 
-**7. ¿Qué diferencia hay entre escuchar y esperar turno ante la cámara?**
+**7. ¿Por qué un silencio se escribe mejor con una acción?**
 
 <details><summary>Respuesta</summary>
 
-Quien escucha reacciona a lo que recibe; quien espera tiene la respuesta preparada y se nota en ojos y boca.
+Porque da al intérprete y a la cámara algo observable y al lector una idea de qué pesa la pausa, mientras «(pausa)» no informa.
+
+</details>
+
+**8. ¿Qué haces si un lector no entiende la escena?**
+
+<details><summary>Respuesta</summary>
+
+Preguntar qué entendió, localizar el dato que faltaba y sembrarlo antes o por acción, en vez de añadir una línea que lo explique todo.
 
 </details>
 
@@ -423,62 +508,83 @@ Quien escucha reacciona a lo que recibe; quien espera tiene la respuesta prepara
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Plano | Shot | Fragmento filmado con un encuadre determinado |
-| Encuadre | Framing | Porción del espacio que recoge la cámara |
-| Marca | Mark | Posición exacta acordada para el intérprete |
-| Línea de mirada | Eyeline | Dirección de los ojos hacia un interlocutor real o supuesto |
-| Continuidad | Continuity | Coherencia entre tomas que permite montarlas |
-| Toma | Take | Cada intento registrado de un plano |
-| Cobertura | Coverage | Conjunto de planos que permiten montar la escena |
-| Fuera de campo | Off-screen | Lo que sucede fuera del encuadre |
-| Momento previo | Moment before | Lo que el personaje hacía justo antes de la acción |
+| Réplica | line / beat of dialogue | Intervención de un personaje. |
+| Subtexto | subtext | Lo que se comunica sin estar en las palabras. |
+| Diálogo expositivo | on-the-nose / exposition | Líneas que informan al público sin necesidad dentro de la historia. |
+| Tema de superficie | surface topic | Asunto aparente del que se habla. |
+| Evasiva | deflection | Respuesta que esquiva la pregunta o el asunto. |
+| Voz del personaje | character voice | Rasgos de habla que lo distinguen. |
+| Intención | intention | Efecto que una réplica busca en quien escucha. |
+| Acotación | parenthetical | Indicación breve sobre cómo o a quién se dice. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son dos tomas de la misma escena en planos distintos con un análisis de escala.
+El artefacto es `escena-subtexto.pdf`, una escena de dos páginas con subtexto, con la anotación de lo que no se dice.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Dos tomas claramente distintas en tamaño de plano.
-- El mismo texto y objetivo en ambas.
-- Análisis de qué cambió en gesto, voz y movimiento, con momentos concretos.
-- Registro de continuidad con al menos tres puntos.
-- Permisos de grabación anotados.
+- El secreto está sembrado antes de la escena.
+- Ninguna réplica declara lo central, salvo que sea el clímax previsto.
+- Cada réplica tiene un verbo de intención.
+- Las voces se distinguen sin nombres.
+- Hay al menos una acción que contradiga o complete lo dicho.
+- La anotación de capas está completa para cada personaje.
+- Hay resultado de una lectura ajena.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Escala | Iguales en ambas | Diferencias visibles | Ajustes justificados por el encuadre |
-| Intención | Se pierde al reducir | Se mantiene | Pensamiento legible sin indicarlo |
-| Continuidad | No se revisa | Se anota | Se corrige y afecta a la elección de tomas |
-| Análisis | Impresiones | Momentos señalados | Relación entre decisión, efecto y límite |
+| Subtexto | Declarado o ininteligible | Se infiere lo principal | Varias capas legibles y coherentes |
+| Economía | Explicaciones largas | Réplicas breves | Cada línea actúa sobre el otro |
+| Voz | Indistinta | Se diferencia | Además revela historia y clase sin caricatura |
+| Conducta | Ausente | Acompaña | Sustituye réplicas y añade sentido |
 
 ## Límites
 
-No enseña a filmar ni a iluminar; eso se verá en las clases de dirección cinematográfica y fotografía. No sustituye la formación actoral ni la experiencia en set. Las prácticas de rodaje varían según país, tamaño de producción y estilo. La captura de movimiento, la actuación frente a fondos para efectos y la interpretación en formatos verticales cortos tienen exigencias propias que aquí solo se mencionan.
+El subtexto es un valor apreciado en buena parte del guion realista, pero hay estilos donde los personajes declaran con franqueza, como ciertas comedias, melodramas, musicales o teatro de ideas, y funcionan con otras reglas. La clase no pretende imponer un único gusto.
 
-El uso de la imagen de las personas requiere consentimiento y, según la ley aplicable, autorizaciones por escrito. Los sistemas que sintetizan o modifican rostros y voces plantean consentimiento específico; no des por incluido ese uso en una autorización genérica, y declara cualquier uso de inteligencia artificial.
+No cubre la dirección de actores, que se trata en la parte de escena y producción, ni el diálogo de videojuegos con opciones, que se ve en las clases de narrativa interactiva.
+
+Sobre variedad lingüística: el habla cambia entre regiones y comunidades. Escribir personajes de grupos que no conoces pide escuchar y contrastar para no caer en estereotipos.
+
+Sobre inteligencia artificial: los generadores de diálogo tienden a declarar emociones con frases ordenadas, justo el defecto que intentas evitar. Si los usas para explorar, declara el uso y somete el resultado a la prueba de intenciones.
+
+Sobre derechos: no copies escenas de obras ajenas como plantilla textual. Se pueden estudiar mecanismos y citar fragmentos breves con su procedencia, según la ley aplicable; esto no es asesoría legal.
+
+Sobre accesibilidad: los subtítulos comprimen el diálogo; las líneas muy largas y rápidas son difíciles de seguir para quien depende de ellos. La brevedad que buscas ayuda también a esas personas.
+
+### ¿El subtexto sirve también para la comedia?
+
+Sirve, aunque a menudo al revés: el público ve con claridad lo que el personaje niega y ríe del esfuerzo por negarlo. La condición es la misma que en el drama, que la verdad oculta esté sembrada. Si la comedia depende solo del chiste verbal y no de lo que alguien intenta esconder, suele agotarse pronto.
+
+### ¿Qué hago si un director pide que todo se diga?
+
+Escucha por qué. A veces teme que el público no entienda, y el problema es de siembra. Puedes ofrecer dos versiones y probarlas en lectura antes de decidir.
+
+### ¿Se anota el subtexto en el guion que envío?
+
+En general no. La anotación es herramienta de trabajo. Si una acción ambigua puede malinterpretarse gravemente, una línea breve en la acción puede orientar.
 
 ## Fuentes
 
-- Michael Caine, *Acting in Film* — consejos de un intérprete sobre actuación ante cámara (sugerida, no consultada en esta versión).
-- Patrick Tucker, *Secrets of Screen Acting* — escala de plano y trabajo del actor (sugerida, no consultada en esta versión).
-- Sidney Lumet, *Making Movies* — relación entre dirección, cámara e intérpretes (sugerida, no consultada en esta versión).
-- Walter Murch, *En el momento del parpadeo* — corte, mirada y ritmo desde el montaje (sugerida, no consultada en esta versión).
-- OMPI, Tratado de Beijing sobre Interpretaciones y Ejecuciones Audiovisuales — protección internacional de los intérpretes en obras audiovisuales; revisar su vigencia en cada país (sugerida, no consultada en esta versión).
+- Linda Seger, *Writing Subtext: What Lies Beneath*. Qué respalda: la noción de subtexto y sus recursos en guion (sugerida, no consultada en esta versión).
+- Robert McKee, *Dialogue: The Art of Verbal Action for Page, Stage, and Screen*. Qué respalda: el diálogo como acción con intención (sugerida, no consultada en esta versión).
+- Konstantin Stanislavski, *Un actor se prepara*. Qué respalda: la idea de objetivos y vida interior que sostienen la línea (sugerida, no consultada en esta versión).
+- H. Paul Grice, «Logic and Conversation», 1975. Qué respalda: la idea de que se comunica por implicatura más allá de lo dicho (sugerida, no consultada en esta versión).
+- Claudia Hunter Johnson, *Crafting Short Screenplays That Connect*. Qué respalda: el vínculo entre diálogo, conducta y conexión emocional en formatos breves (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Contrasta con Actuación para teatro: voz, cuerpo y texto y prepara Dirección cinematográfica: decupaje y puesta en cámara, donde verás por qué se elige cada plano, y Montaje y postproducción, donde descubrirás para qué sirve la continuidad.
+Esta clase continúa Escena, secuencia y transiciones visuales y aplica al habla la traducción a conducta de Lenguaje audiovisual para escritores. El diálogo sin imagen se tratará en Guion radiofónico y audiodrama, y el texto con opciones en Narrativa interactiva: ramificación, estados y agencia. En la parte de escena y producción, Dirección de actores convertirá tu subtexto en interpretación.
 
-La siguiente clase, Actuación de voz y doblaje, quita la imagen de tu cuerpo: todo lo que aquí contaban los ojos tendrá que contarlo la voz, y a veces dentro de la boca de otra persona.
+El siguiente paso es Personaje y casting en el guion. Las intenciones y miedos que hoy anotaste son parte de una persona entera: allí aprenderás a presentarla en pantalla. Guarda tu escena y las capas de cada personaje.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.04](../../46/04/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.06 →](../../46/06/README.md)**
+**[← Clase 46.04](../../46/04/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.06 →](../../46/06/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

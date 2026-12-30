@@ -3,13 +3,13 @@
 
 # 📘 Bloque 05 — Lectura crítica y comprensión
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-05%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-05%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-22-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-44-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 04 Semántica, pragmática y registro](04-semantica-pragmatica-y-registro.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [06 Oficio de escribir →](06-oficio-de-escribir.md)**
+**[← 04 Semántica, pragmática y registro](04-semantica-pragmatica-y-registro.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [06 Oficio de escribir →](06-oficio-de-escribir.md)**
 
 </div>
 
@@ -40,7 +40,7 @@ Este bloque llega después de Fundamentos de lectura y escucha (parte 1), que en
 
 Da por sabido que lees con fluidez y que reconoces cómo funciona la lengua, aunque no domines toda la teoría. No necesitas experiencia editorial: los textos profesionales de la segunda mitad se explican desde cero.
 
-Habilita Corrección y edición profesional (parte 19), donde evaluar un manuscrito es tarea diaria; Crítica y teoría literaria (parte 43); Investigación y documentación (parte 33); y Periodismo (parte 11), donde la verificación es central. También prepara la lectura de contratos que se retoma en Propiedad intelectual y derechos (parte 36).
+Habilita Corrección y edición profesional (parte 19), donde evaluar un manuscrito es tarea diaria; Crítica y teoría literaria (parte 44); Investigación y documentación (parte 34); y Periodismo (parte 11), donde la verificación es central. También prepara la lectura de contratos que se retoma en Propiedad intelectual y derechos (parte 37).
 
 ## 🎒 Antes de empezar
 
@@ -144,7 +144,7 @@ Trata de errores de razonamiento que parecen válidos: ataque a la persona, fals
 
 ### 09. Evaluar fuentes y su fiabilidad
 
-Enseña a decidir cuánto confiar en una fuente. Se miran la autoría, el organismo que respalda, la fecha, el método, la existencia de revisión y la transparencia sobre fines o financiamiento. Ejemplo: comparar un artículo revisado por pares, una nota periodística y un blog sobre el mismo dato. Cuesta evitar la regla simplista de que una fuente siempre es buena o mala. Alimenta Desinformación, noticias falsas y verificación y Investigación y documentación de la parte 33.
+Enseña a decidir cuánto confiar en una fuente. Se miran la autoría, el organismo que respalda, la fecha, el método, la existencia de revisión y la transparencia sobre fines o financiamiento. Ejemplo: comparar un artículo revisado por pares, una nota periodística y un blog sobre el mismo dato. Cuesta evitar la regla simplista de que una fuente siempre es buena o mala. Alimenta Desinformación, noticias falsas y verificación y Investigación y documentación de la parte 34.
 
 **Evidencia:** Ficha de evaluación de tres fuentes con criterios y decisión final · [Abrir la clase →](../classes/05/09/README.md)
 
@@ -156,19 +156,19 @@ Aborda cómo circulan los contenidos falsos o engañosos y cómo verificarlos. S
 
 ### 11. Lectura de datos, tablas y gráficos
 
-Enseña a leer la información numérica que acompaña a muchos textos. Se revisan ejes, escalas, unidades, fuente del dato y lo que el gráfico no muestra. Ejemplo: un gráfico de ventas de libros con eje truncado que exagera una caída. Lo que cuesta es desconfiar de la imagen sin descartarla. Es la base de lectura de cifras que se amplía en Datos, analítica y economía editorial (parte 42) y que apoya Evaluar fuentes y su fiabilidad.
+Enseña a leer la información numérica que acompaña a muchos textos. Se revisan ejes, escalas, unidades, fuente del dato y lo que el gráfico no muestra. Ejemplo: un gráfico de ventas de libros con eje truncado que exagera una caída. Lo que cuesta es desconfiar de la imagen sin descartarla. Es la base de lectura de cifras que se amplía en Datos, analítica y economía editorial (parte 43) y que apoya Evaluar fuentes y su fiabilidad.
 
 **Evidencia:** Lectura anotada de una tabla y un gráfico con sus límites señalados · [Abrir la clase →](../classes/05/11/README.md)
 
 ### 12. Lectura de imágenes, portadas e ilustraciones
 
-Trata la imagen como texto. Una portada comunica género, tono y público antes de que leas una línea; una ilustración añade o contradice lo escrito. Se analizan composición, color, tipografía y relación con el contenido. Ejemplo: comparar dos portadas de la misma novela y decir a qué lector apunta cada una. Cuesta describir antes de interpretar. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de imágenes y primeros lectores de la parte 8.
+Trata la imagen como texto. Una portada comunica género, tono y público antes de que leas una línea; una ilustración añade o contradice lo escrito. Se analizan composición, color, tipografía y relación con el contenido. Ejemplo: comparar dos portadas de la misma novela y decir a qué lector apunta cada una. Cuesta describir antes de interpretar. Se conecta con Tipografía, diseño y producción física (parte 26) y con Libros de imágenes y primeros lectores de la parte 8.
 
 **Evidencia:** Análisis escrito de dos portadas con descripción, lectura y valoración · [Abrir la clase →](../classes/05/12/README.md)
 
 ### 13. Lectura de paratextos: prólogos, notas y epígrafes
 
-Explica que un libro es más que su texto principal. Prólogo, índice, notas, epígrafe, dedicatoria, solapa, contraportada y créditos orientan la lectura y dicen cómo se hizo la obra. Ejemplo: la página de créditos revela editorial, edición, ISBN y traductor. Cuesta saltarse estas partes por costumbre. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con la anatomía del libro de Construcción integral de un libro (parte 20).
+Explica que un libro es más que su texto principal. Prólogo, índice, notas, epígrafe, dedicatoria, solapa, contraportada y créditos orientan la lectura y dicen cómo se hizo la obra. Ejemplo: la página de créditos revela editorial, edición, ISBN y traductor. Cuesta saltarse estas partes por costumbre. Se relaciona con Metadatos, identificadores y descubribilidad (parte 28) y con la anatomía del libro de Construcción integral de un libro (parte 20).
 
 **Evidencia:** Inventario de los paratextos de un libro con la función de cada uno · [Abrir la clase →](../classes/05/13/README.md)
 
@@ -186,13 +186,13 @@ Distingue tres productos escritos. El resumen reduce un texto fiel a su orden; l
 
 ### 16. Ficha de lectura profesional
 
-Muestra cómo registrar una lectura de modo reutilizable: datos bibliográficos completos, tema, resumen, citas con página, valoración y utilidad para un proyecto. Ejemplo: una ficha que permite, meses después, recordar por qué un ensayo importa para tu investigación. Cuesta ser breve sin perder lo esencial. Retoma la Bitácora de lectura y ficha de obra de la parte 1 con más rigor, y es insumo de Investigación y documentación (parte 33).
+Muestra cómo registrar una lectura de modo reutilizable: datos bibliográficos completos, tema, resumen, citas con página, valoración y utilidad para un proyecto. Ejemplo: una ficha que permite, meses después, recordar por qué un ensayo importa para tu investigación. Cuesta ser breve sin perder lo esencial. Retoma la Bitácora de lectura y ficha de obra de la parte 1 con más rigor, y es insumo de Investigación y documentación (parte 34).
 
 **Evidencia:** Cinco fichas de lectura completas con cita y valoración fundamentada · [Abrir la clase →](../classes/05/16/README.md)
 
 ### 17. Club de lectura y discusión guiada
 
-Trata de leer en conjunto. Se diseñan preguntas abiertas, se modera para que hablen todos y se cuida que la discusión parta del texto y no de impresiones sueltas. Ejemplo: preparar cinco preguntas sobre una novela corta y dirigir una sesión de cuarenta minutos. Cuesta escuchar posturas distintas sin zanjarlas. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2 y con la comunidad lectora de Marketing del libro y comunidad (parte 40).
+Trata de leer en conjunto. Se diseñan preguntas abiertas, se modera para que hablen todos y se cuida que la discusión parta del texto y no de impresiones sueltas. Ejemplo: preparar cinco preguntas sobre una novela corta y dirigir una sesión de cuarenta minutos. Cuesta escuchar posturas distintas sin zanjarlas. Se conecta con Feedback: pedirlo, recibirlo y usarlo de la parte 2 y con la comunidad lectora de Marketing del libro y comunidad (parte 41).
 
 **Evidencia:** Guía de discusión con preguntas y registro de la sesión realizada · [Abrir la clase →](../classes/05/17/README.md)
 
@@ -204,7 +204,7 @@ Enseña a leer un manuscrito que no es tuyo, con respeto al autor y método. Se 
 
 ### 19. Lectura de contratos y condiciones editoriales
 
-Introduce cómo leer un contrato editorial: partes, objeto, derechos cedidos, territorio, duración, remuneración, plazos y cláusulas de salida. Ejemplo: leer un contrato de ejemplo y subrayar qué derechos se ceden y por cuánto tiempo. Cuesta el lenguaje jurídico y la tentación de firmar sin entender. Esta clase enseña a leer y a hacer preguntas; no es asesoría legal y depende de la ley aplicable. Se amplía en Propiedad intelectual y derechos (parte 36) y Autor profesional y negocio (parte 22).
+Introduce cómo leer un contrato editorial: partes, objeto, derechos cedidos, territorio, duración, remuneración, plazos y cláusulas de salida. Ejemplo: leer un contrato de ejemplo y subrayar qué derechos se ceden y por cuánto tiempo. Cuesta el lenguaje jurídico y la tentación de firmar sin entender. Esta clase enseña a leer y a hacer preguntas; no es asesoría legal y depende de la ley aplicable. Se amplía en Propiedad intelectual y derechos (parte 37) y Autor profesional y negocio (parte 22).
 
 **Evidencia:** Resumen anotado de un contrato de ejemplo con preguntas para un profesional · [Abrir la clase →](../classes/05/19/README.md)
 
@@ -216,7 +216,7 @@ Enseña a leer y entender los informes que una editorial elabora sobre un origin
 
 ### 21. Proyecto: dossier de lectura crítica
 
-Entregable que reúne el bloque. Eliges una obra y su contexto, y preparas un dossier con ficha de lectura, análisis de tesis o estructura, evaluación de fuentes citadas, lectura de paratextos, una reseña y un cuadro de limitaciones. Criterio de aceptación: cada afirmación se apoya en evidencia del texto, las fuentes están valoradas y se declara cualquier ayuda externa. Integra todas las clases anteriores y es insumo del portafolio de la parte 49.
+Entregable que reúne el bloque. Eliges una obra y su contexto, y preparas un dossier con ficha de lectura, análisis de tesis o estructura, evaluación de fuentes citadas, lectura de paratextos, una reseña y un cuadro de limitaciones. Criterio de aceptación: cada afirmación se apoya en evidencia del texto, las fuentes están valoradas y se declara cualquier ayuda externa. Integra todas las clases anteriores y es insumo del portafolio de la parte 50.
 
 **Evidencia:** Dossier de 8 a 12 páginas con ficha, análisis, reseña y fuentes evaluadas · [Abrir la clase →](../classes/05/21/README.md)
 
@@ -386,7 +386,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 04 Semántica, pragmática y registro](04-semantica-pragmatica-y-registro.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [06 Oficio de escribir →](06-oficio-de-escribir.md)**
+**[← 04 Semántica, pragmática y registro](04-semantica-pragmatica-y-registro.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [06 Oficio de escribir →](06-oficio-de-escribir.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

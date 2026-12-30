@@ -1,358 +1,368 @@
 <div align="center">
 
-# 📗 Clase 37.01 — Modelo de negocio editorial
+# 📗 Clase 37.01 — Derecho de autor: principios
 
-**Bloque 37 · La editorial como empresa · clase 1 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 1 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 36.22 (otro bloque)](../../36/22/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.02 →](../../37/02/README.md)**
+**[← Clase 36.18 (otro bloque)](../../36/18/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.02 →](../../37/02/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Esta es la primera clase del bloque sobre la editorial como empresa. Llegas después de haber visto las funciones y los cargos de una casa tradicional, la economía del autor profesional y las plataformas de autopublicación. De esos recorridos traes tres cosas: sabes que un libro pasa por edición, corrección, diseño, producción y venta; sabes que hay más de una forma de publicar; y sabes que el dinero que paga un lector no llega entero a quien escribió ni a quien editó.
+Este es el comienzo del bloque sobre derechos. No necesitas saber derecho. Sí conviene que tengas presente lo que ya has trabajado en bloques anteriores: cómo se construye un libro, quién interviene en él y qué materiales lo componen. Aquí vas a mirar esos mismos materiales con una pregunta nueva: ¿quién puede hacer qué con cada uno?
 
-Aquí damos un paso atrás. En vez de mirar un libro, mirarás la organización que publica muchos libros a la vez y que tiene que seguir existiendo el año que viene. La pregunta es directa: ¿cómo gana dinero una editorial y con quién?
+El caso conductor es ficticio. Teresa Valdivia está terminando un libro de crónicas sobre un pueblo costero. Cuenta un naufragio antiguo que todo el pueblo conoce, incluye una receta de su abuela, reproduce la letra de una canción que se canta en las fiestas y quiere poner en portada una fotografía que encontró en una página de internet. Además, un vecino le ha dicho que hace años le contó esa historia del naufragio y que por tanto «es suya». Teresa no sabe qué puede usar, qué debe pedir y qué teme sin motivo.
 
-El caso que te acompañará durante todo el bloque es Editorial Arrayán, una empresa ficticia. La dirige Inés Valdés, editora, y comparte el trabajo con Tomás Rey, que lleva producción y administración a media jornada. Lo demás lo hacen colaboradores externos. Su catálogo tiene diez títulos: algunos de narrativa breve, algunos de ensayo sobre la región y dos libros conmemorativos hechos por encargo. Todas las cifras de este caso están inventadas y se expresan en «unidades monetarias», que abreviaremos como um, para que nadie las tome como referencia de mercado.
+Vas a producir un documento llamado `principios-derecho-autor.md`. Contendrá un resumen propio de los principios, escrito con tus palabras, y cinco ejemplos de lo que está protegido frente a lo que no lo está, con la razón de cada uno. Ese documento es la base de todo el bloque.
 
-Al terminar producirás un archivo llamado `modelo-negocio.md`: una descripción de una página del modelo de negocio de una editorial, real o imaginada, con sus clientes, sus ingresos, sus riesgos y sus recursos clave. Esa página será el cimiento del plan de negocio que construirás al final del bloque.
+Una advertencia que vale para todas las clases de este bloque. Lo que leerás es un marco general para hacer buenas preguntas. Las respuestas concretas dependen de la ley aplicable, de los hechos y de cómo los tribunales la han interpretado. Nada de esto es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es un modelo de negocio editorial sin confundirlo con un catálogo, un género o una declaración de principios.
-2. Distinguir al menos seis formas de obtener ingresos: edición a riesgo propio, servicios a autores, encargos, venta directa, suscripción y derechos subsidiarios.
-3. Identificar, para cada ingreso, quién paga, cuándo paga y quién pierde si las cosas van mal.
-4. Describir los recursos, las actividades y los proveedores de los que depende el modelo.
-5. Detectar la concentración de ingresos o de clientes y explicar por qué es un riesgo.
-6. Redactar en una página un modelo verificable, con supuestos separados de los hechos.
+1. Explicar con un ejemplo propio la diferencia entre idea y expresión.
+2. Decir qué exige en general la ley para que algo sea una obra protegida.
+3. Explicar por qué en la mayoría de los sistemas la protección nace sin registro, y qué utilidad conserva registrar.
+4. Situar el Convenio de Berna y las leyes nacionales en su papel respectivo.
+5. Clasificar materiales de un libro real o simulado en protegidos, no protegidos o dudosos, justificando cada decisión.
+6. Distinguir el derecho de autor de otras protecciones que a veces se confunden con él, como la marca.
+7. Formular la pregunta concreta que llevarías a un profesional cuando un caso no se resuelve con el marco general.
 
 ## Por qué importa
 
-Imagina que Inés quiere contratar un libro de fotografía sobre los humedales de su región. Es un proyecto bello y caro. Si le preguntas si conviene, su respuesta sincera debería empezar por otra pregunta: ¿cómo vive Arrayán? Si vive de vender novedades en librerías, el libro tiene que venderse. Si vive en buena parte de encargos a instituciones, quizá pueda plantearlo como encargo de un organismo de conservación. Si vende directamente a una comunidad de lectores fieles, tal vez funcione una preventa. El mismo libro es un buen o un mal proyecto según el modelo que lo sostiene.
+Cada libro es un conjunto de materiales con historias jurídicas distintas. El texto puede ser tuyo, la portada de quien la diseñó, una cita de un autor vivo, un dato de un archivo público y una canción de alguien cuyo nombre nadie recuerda. Si tratas todo como si fuera igual, cometerás dos errores opuestos. El primero es usar lo que no puedes usar. El segundo es pedir permiso, o renunciar a algo, cuando no hacía falta.
 
-Sin un modelo escrito, cada decisión se toma por separado y con optimismo. Se acepta un encargo que desplaza las novedades, se imprime de más porque «este sí se va a vender», se firma una coedición sin saber qué aporta cada parte. Con un modelo escrito puedes preguntar de cada oportunidad si refuerza o debilita la forma en que la casa gana dinero.
+Los dos errores cuestan. Un libro impreso con una fotografía sin autorización puede tener que retirarse o rehacerse, con gastos y con la confianza del equipo dañada. Un autor que cree que no puede escribir sobre un naufragio porque otro libro ya lo trató abandona un proyecto que era perfectamente legítimo. La cultura avanza porque los temas, los hechos y las ideas circulan libremente.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Cliente | Alguien decide pagar por algo | El lector, la librería, la institución y el autor exigen cosas distintas |
-| Ingreso | El dinero entra por venta, encargo, servicio o licencia | Cada fuente llega con un calendario y una incertidumbre propios |
-| Riesgo | Quien adelanta dinero puede no recuperarlo | Determina cuánto puede fallar la casa sin quebrar |
-| Recursos | Personas, derechos, relaciones y caja | Sin ellos, el ingreso prometido no se produce |
-| Concentración | Gran parte depende de una sola fuente | Una decisión ajena puede cerrar la empresa |
+| Idea frente a expresión | La ley protege la forma concreta, no el asunto | Permite escribir sobre lo que ya otros escribieron |
+| Originalidad | Exige una creación propia, no mérito artístico | Explica por qué un catálogo mecánico y un poema se tratan distinto |
+| Protección automática | Nace con la creación en la mayoría de los sistemas | Cambia cómo entiendes el registro y los borradores |
+| Territorialidad | Cada país aplica su ley, con mínimos comunes | Un mismo libro puede tener reglas distintas donde se venda |
+| Límites | Plazos y excepciones reducen el monopolio | Evita pedir permisos innecesarios y abusar del material ajeno |
 
 ## La idea, paso a paso
 
-### Qué es un modelo de negocio
+### Para qué existe este derecho
 
-Un **modelo de negocio** es la explicación de cómo una organización crea algo que otros valoran, lo entrega y obtiene a cambio lo suficiente para continuar. Es una explicación causal: si hacemos esto para estas personas, entrarán estos ingresos, con estos costos, asumiendo estos riesgos.
+Antes de aprender reglas, conviene entender el problema que intentan resolver. Escribir una novela cuesta meses o años. Copiarla, en cambio, cuesta muy poco, y con un archivo digital casi nada. Si cualquiera pudiera reproducir y vender lo que otro creó, el autor y quien invirtió en publicarlo tendrían poco incentivo económico para hacerlo, y además el autor no podría impedir que su nombre desapareciera o que su texto se alterara.
 
-No es un catálogo. El catálogo dice qué libros publicas; el modelo dice por qué esos libros, vendidos de esa forma, pagan las cuentas. Dos editoriales pueden tener catálogos de poesía muy parecidos y modelos opuestos: una vive de cobrar a los poetas por publicarlos y otra de vender pocos ejemplares con ayuda de fondos públicos. El lector ve libros similares; la economía es distinta.
+El derecho de autor responde con un conjunto de facultades exclusivas sobre la obra. Exclusivas significa que, dentro de ciertos límites, quien no sea el titular necesita autorización. Esas facultades no son eternas ni absolutas. Tienen plazo, tienen excepciones y dejan fuera todo lo que la sociedad necesita que circule: ideas, hechos, métodos, el lenguaje mismo.
 
-Tampoco es una declaración de principios. «Publicamos voces necesarias» puede ser una intención valiosa, pero no dice quién paga. Puedes y debes tener principios; el modelo es la parte que explica cómo se financian.
+Hay dos grandes tradiciones que explican este derecho de forma distinta. Una, de raíz continental europea, pone en el centro a la persona del autor y el vínculo con su obra; de ahí la importancia de los derechos morales. Otra, asociada a los países anglosajones, lo presenta sobre todo como un incentivo para producir obras útiles a la sociedad, y suele hablar de copyright. Las dos han convergido bastante gracias a los tratados internacionales, pero sus acentos todavía se notan, sobre todo en los derechos morales y en la titularidad de la obra creada por encargo. Las clases Derechos morales y patrimoniales y Obra, titularidad y obra por encargo vuelven sobre esas diferencias.
 
-Y no es un plan. El modelo describe el mecanismo; el plan dice qué harás este año para que funcione, con fechas y cifras. Primero se aclara el mecanismo y después se planifica.
+Entender la finalidad ayuda a decidir casos nuevos. Si te preguntas «¿esto es algo que la sociedad necesita que circule libremente, o es la contribución concreta de una persona?», muchas veces intuirás por dónde va la regla. La intuición no sustituye a la norma, pero te dice dónde buscar.
 
-Hay una herramienta muy difundida para dibujar modelos, el lienzo de Alexander Osterwalder e Yves Pigneur, que reparte en nueve casillas los clientes, la propuesta de valor, los canales, la relación con el cliente, las fuentes de ingresos, los recursos, las actividades, los socios y los costos. Puedes usarlo si te ayuda a no olvidar nada. Aquí trabajaremos con cinco preguntas que caben en una página.
+### Qué es una obra
 
-![Secuencia de cinco preguntas para describir un modelo de negocio editorial: cliente, problema, ingreso, riesgo y recursos clave](../../../assets/diagramas/clases/37-01-2.svg)
+En este campo, una **obra** es una creación intelectual original expresada de algún modo. Cada parte de la definición hace trabajo.
 
-La secuencia muestra un orden de trabajo: primero el cliente y su problema, después el dinero, después el riesgo y al final los recursos. Se ve que los recursos se deducen de lo anterior; no empiezas enumerando lo que tienes, sino lo que el ingreso prometido exige. El orden deja de valer cuando partes de un recurso escaso, por ejemplo un archivo de obras o una red de escuelas: entonces es legítimo preguntar primero qué puedes hacer con él y recorrer las preguntas en sentido inverso.
+**Creación intelectual** significa que hay una intervención humana: alguien decide, elige, ordena. Una roca con formas curiosas no es una obra, por muy bella que sea. Una fotografía tomada por una persona que elige encuadre, momento y luz sí puede serlo. Qué ocurre cuando interviene un programa que genera texto o imágenes es un debate abierto, que se trata en la clase Derechos e inteligencia artificial.
 
-### El cliente no siempre es el lector
+**Original** no quiere decir inédito en el mundo ni genial. En términos generales se refiere a que la creación procede del autor y no es copia de otra, y muchos sistemas añaden un mínimo de creatividad. El umbral varía. Un poema de tres versos sobre la lluvia puede alcanzarlo; una lista de teléfonos ordenada alfabéticamente, donde nadie ha elegido nada que no venga dado por el orden, difícilmente lo alcanza. No confundas originalidad con calidad: una novela mediocre está tan protegida como una excelente.
 
-En la conversación sobre libros solemos pensar que el cliente es quien lee. A veces lo es. Pero en el sentido económico, **cliente** es quien decide pagarte a ti.
+**Expresada** significa que ha salido de la cabeza y ha tomado una forma que otros pueden percibir: palabras escritas o dichas, trazos, sonidos, imágenes. El Convenio de Berna habla de las producciones en el campo literario, científico y artístico «cualquiera que sea el modo o forma de expresión», y deja a los países la posibilidad de exigir que la obra esté fijada en un soporte material. Algunos lo exigen y otros no. Si tu caso depende de eso, por ejemplo una improvisación que nadie grabó, hay que mirar la ley concreta.
 
-Cuando Arrayán vende a través de una distribuidora, su pagador directo es la distribuidora, que a su vez cobra a las librerías, que cobran al lector. El lector es decisivo, porque sin él nadie paga, pero la editorial no lo conoce ni fija sola las condiciones en que compra. Cuando una municipalidad encarga un libro sobre sus cien años, el cliente es la municipalidad; los vecinos serán lectores, quizá sin pagar nada. Cuando un autor contrata servicios de edición, el cliente es el autor.
+La ley española, como muchas, da ejemplos: libros, discursos, conferencias, composiciones musicales, obras teatrales, obras cinematográficas, fotografías, dibujos, planos, programas de ordenador. La lista es ilustrativa, no cerrada: lo que importa es que haya creación original expresada, con los soportes conocidos o con los que se inventen.
 
-La distinción tiene consecuencias. A cada cliente hay que ofrecerle algo diferente. La librería quiere libros que roten, con buena presentación, condiciones claras y posibilidad de devolver. La institución quiere que el libro salga para una fecha, que respete su información y que pueda justificar el gasto. El autor que paga servicios quiere calidad, transparencia sobre lo que incluye el precio y que no le prometan ventas que nadie controla.
+### La frontera entre idea y expresión
 
-**Ejemplo.** Inés descubre que sus dos libros conmemorativos se vendieron poco en librerías. Antes de concluir que fueron un fracaso, mira quién era el cliente: la institución pagó la producción completa y recibió los ejemplares que quería. La venta en librería era un añadido. El proyecto cumplió.
+Este es el principio que más dudas resuelve y el que más cuesta aplicar en los bordes. El derecho de autor protege la forma concreta en que alguien expresa algo. No protege el algo.
 
-**Contraejemplo.** Una editorial acepta un encargo de una empresa que quiere un libro sobre su historia, pero lo trata como una novedad propia: invierte en promoción dirigida al público general y descuida la reunión de validación con la empresa. El cliente queda descontento aunque el libro tenga buenas reseñas.
+Las ideas, los conceptos, los hechos, los descubrimientos, los métodos y los procedimientos quedan fuera. La ley de derecho de autor de Estados Unidos lo dice de forma expresa al excluir ideas, procedimientos, procesos, sistemas, métodos de operación, conceptos, principios y descubrimientos, sin importar cómo se describan. Otros ordenamientos y los acuerdos internacionales parten del mismo principio, aunque lo formulen de otra manera.
 
-### De dónde viene el dinero
+Piensa en dos novelas sobre un naufragio. Ambas tienen una tormenta, un barco que se hunde, supervivientes que racionan el agua y una isla. Ninguno de esos elementos pertenece a nadie. Lo que pertenece a cada autor es su prosa, su manera de ordenar los hechos, sus personajes concretos, los diálogos, las imágenes que eligió. Si la segunda novela copia párrafos enteros de la primera, hay un problema. Si cuenta otra historia de naufragio con sus propias palabras, no lo hay.
 
-Una **fuente de ingreso** es una manera concreta en que entra dinero. Las principales en una editorial pequeña son seis, y conviene mirar cada una por separado.
+La dificultad aparece en la zona intermedia. Entre «un barco se hunde» y el texto palabra por palabra hay una escalera de abstracción: el tema, la premisa, la trama esquemática, la trama detallada con sus giros, los personajes con su biografía, las escenas, las frases. A medida que bajas, la protección se vuelve más probable. No hay una línea fija. Los tribunales de distintos países han propuesto criterios, y el resultado depende del caso.
 
-La primera es la **edición a riesgo propio**, la forma que muchos llaman tradicional. La editorial elige una obra, paga su preparación y su impresión, a veces adelanta dinero al autor, y recupera la inversión vendiendo ejemplares. El autor no paga; cobra regalías según su contrato. El ingreso es incierto y diferido: primero se gasta, meses después se cobra, y puede que no se cobre lo suficiente.
+![Cinco capas anidadas que van de la idea general, sin protección, hasta el texto concreto con sus frases, donde la protección es más clara](../../../assets/diagramas/clases/37-01-1.svg)
 
-La segunda son los **servicios a autores**. La editorial o una división suya cobra por editar, corregir, diseñar, maquetar o gestionar la producción de un libro que el autor financia. El ingreso es más seguro y llega antes, pero el valor entregado es trabajo, no la apuesta por una obra. Aquí la ética exige claridad: el autor debe saber que está comprando servicios, qué incluye el precio, qué derechos conserva y que la editorial no puede garantizarle lectores.
+La figura muestra esa escalera como capas que se estrechan hacia el texto concreto. Lo que se ve es una gradación, y la conclusión que sostiene es que la pregunta útil no es «¿se parece?», sino «¿a qué nivel se parece?». Si el parecido está en el tema o en la premisa, casi siempre es libre. Si está en las frases o en una secuencia muy detallada de elecciones propias, el riesgo sube mucho. La figura deja de valer si la lees como una tabla de cortes exactos: no existe un punto donde una capa pasa a estar protegida por definición.
 
-La tercera es la **edición por encargo**. Una organización paga por un libro que necesita: una memoria institucional, un informe ilustrado, un manual, un catálogo de exposición. El ingreso se pacta de antemano, muchas veces en pagos parciales. El riesgo de ventas es pequeño o nulo, pero aparecen otros: cambios de alcance, validaciones lentas, cambios de autoridades que paralizan la aprobación.
+**Ejemplo.** «Una bibliotecaria descubre que cada libro devuelto trae una carta escondida». La premisa es atractiva y puede usarla cualquiera. Lo protegido será la novela que escribas a partir de ella.
 
-La cuarta es la **venta directa**: la editorial vende al lector en su sitio, en ferias o en presentaciones. No hay intermediario que se quede con una parte del precio, aunque sí costos de cobro, envío, embalaje y atención. Además, la editorial conoce a sus compradores, lo cual es un recurso en sí mismo.
+**Contraejemplo.** Alguien reescribe tu cuento cambiando los nombres y la ciudad, pero conservando la secuencia de escenas, los giros, los diálogos casi literales y las imágenes. Haber cambiado nombres no convierte la copia en una obra nueva.
 
-La quinta es la **suscripción**: lectores que pagan por adelantado una serie de libros o una cuota periódica. Convierte ventas inciertas en ingresos conocidos y financia la producción. A cambio, obliga a entregar con regularidad y a sostener el interés; cada retraso se nota y las bajas reducen el ingreso futuro.
+**Decisión práctica.** Cuando dudes entre dos textos, haz una tabla de dos columnas y anota los parecidos según su nivel: tema, trama, personajes, frases. Si casi todo cae arriba, probablemente hay coincidencia de ideas. Si hay muchas entradas abajo, detente y consulta.
 
-La sexta son los **derechos subsidiarios** y licencias: ceder a otra empresa la traducción, el audiolibro, la adaptación audiovisual, la edición de bolsillo o la reproducción de fragmentos. Solo puedes licenciar lo que tu contrato con el autor te permite. El ingreso puede ser muy rentable, porque no requiere imprimir, pero es irregular y depende de la obra y de quién la busque.
+### Los hechos, los datos y la historia
 
-A estas seis se suman los **fondos y apoyos**, que financian parte de un proyecto. No son ventas y suelen venir con condiciones, plazos y rendición de cuentas. Trátalos como fuente, pero no como ingreso asegurado hasta que la resolución esté firmada.
+Un hecho no se crea: ocurrió o no ocurrió. La fecha de un naufragio, el número de habitantes de un pueblo según un censo, la secuencia de una batalla, son hechos. Nadie los posee, aunque alguien haya sido el primero en averiguarlos.
 
-### Quién carga el riesgo
+Eso no significa que puedas copiar el libro de quien los investigó. Su texto, su forma de ordenar y explicar, sus tablas comentadas pueden estar protegidos. Lo que puedes hacer es usar los hechos y contarlos a tu manera. Y aunque la ley no te obligue a citar a quien descubrió un dato, la honradez intelectual y las normas académicas sí suelen pedirlo. Hay aquí una diferencia que aparecerá muchas veces: **infringir un derecho** y **faltar a la ética de la citación** no son lo mismo. Puedes no infringir nada y aun así plagiar en sentido académico. La clase Plagio, apropiación e inspiración lo desarrolla.
 
-El **riesgo** es la posibilidad de perder lo que se puso. En cada operación conviene preguntar quién paga antes de saber el resultado y quién se queda con la pérdida.
+Las compilaciones son un caso especial. Una base de datos o una antología pueden protegerse por la selección y la disposición de sus materiales, cuando esa selección es original, sin que eso dé derecho sobre cada dato. Algunos ordenamientos, además, reconocen un derecho específico sobre bases de datos en las que se ha invertido mucho. Si tu libro toma una parte amplia de una compilación ajena, no basta con decir que son hechos.
 
-![Matriz de cuatro modelos que cruza quién paga la producción con quién carga el riesgo de que el libro no se venda](../../../assets/diagramas/clases/37-01-1.svg)
+### Los métodos, las recetas y las instrucciones
 
-La matriz cruza dos cosas: quién financia la producción y quién pierde si la venta falla. En la edición a riesgo propio ambas recaen en la editorial; en los servicios a autores recaen sobre todo en el autor; en el encargo paga el cliente; en la coedición se reparten. Sirve para ver de un golpe dónde está expuesta la casa. No vale como clasificación cerrada: un encargo puede incluir un tramo de pago condicionado a ventas, y un servicio a autores puede dejar a la editorial expuesta a reclamos, daño de reputación o cobros que no llegan.
+La receta de la abuela de Teresa es un buen caso. Una lista de ingredientes y los pasos básicos describen un procedimiento. El procedimiento en sí, «mezcla harina con huevo y deja reposar», no se protege por derecho de autor. En cambio, la manera de contar la receta, con los recuerdos, las imágenes, las explicaciones personales y la fotografía del plato, puede ser una obra.
 
-Fíjate en que el riesgo y la ganancia posible suelen ir juntos. En la edición a riesgo propio puedes perder todo lo invertido en un título, y también ganar mucho si el libro se vende durante años. En el encargo cobras un precio pactado y no participas si el libro resulta un éxito, a menos que lo negocies. Ninguna forma es moralmente superior. Lo que importa es que la casa sepa cuánto puede perder en un año sin dejar de pagar sueldos.
+Lo mismo ocurre con un método de enseñanza, una técnica de encuadernación, una dieta o las reglas de un juego. Puedes explicarlos con tus palabras; no puedes copiar el manual de otro. Para proteger un invento técnico existe otro régimen, el de las patentes, que no es materia de este bloque.
 
-**Ejemplo con números.** Supón que Arrayán invierte 5.000 um en una novedad entre preparación e impresión. Si el libro genera 3.000 um de ingresos netos, la pérdida es de 2.000 um. Ese mismo trabajo editorial, hecho como encargo por 6.000 um con 5.000 de costo, deja 1.000 um y no expone la inversión a las librerías. Pero el encargo no suma un título propio al catálogo ni derechos que licenciar después.
+Fíjate en una consecuencia editorial: un libro de instrucciones o de cocina puede usar legítimamente información que circula, pero su valor y su protección están en la expresión, la fotografía, el diseño y la selección. Si todo lo que ofreces es la información desnuda, la ley te dará poco contra quien la reescriba.
 
-### Los recursos que hacen posible el ingreso
+### Los nombres, los títulos y las frases cortas
 
-Un **recurso clave** es aquello sin lo cual el modelo no funciona. En una editorial hay varios, y no todos aparecen en un inventario de oficina.
+Un título de dos palabras, un nombre de personaje o un eslogan rara vez alcanzan protección por sí solos como obra, porque hay poco espacio para una expresión original. Algunas leyes contemplan el título original como parte de la obra, y la española es un ejemplo. Además, un nombre o título puede protegerse como marca o por las reglas de competencia desleal si distingue productos o una serie. Son vías distintas, con condiciones distintas, que se tratan en la clase Marcas, títulos y nombres.
 
-Están las **personas** y sus capacidades: criterio para elegir, oficio para editar, gestión para producir a tiempo, relaciones con librerías. En una casa de dos personas, una enfermedad larga puede detener todo; ese es un dato del modelo, no una anécdota.
+No concluyas, por tanto, que cualquier título está libre. «No protegido por derecho de autor» no significa «sin riesgo».
 
-Están los **derechos**. El catálogo es valioso porque la editorial tiene contratos que le permiten explotar esas obras. Un libro cuyos derechos expiran o nunca se precisaron no es un activo seguro.
+### Cuándo nace la protección
 
-Están las **relaciones**: con autores, traductores, imprentas, distribuidoras, librerías, instituciones y lectores. Se construyen despacio y se pierden rápido.
+En la mayoría de los sistemas, el derecho nace con la creación. No tienes que registrar, publicar ni poner el símbolo © para que exista. El Convenio de Berna establece que el goce y el ejercicio de los derechos que garantiza no están subordinados a ninguna formalidad. La ley chilena, por su parte, parte de que los derechos se adquieren por el solo hecho de crear la obra.
 
-Está la **caja**, el dinero disponible para pagar antes de cobrar. Un modelo puede ser rentable en el papel y necesitar más caja de la que la empresa tiene; la clase Flujo de caja editorial se ocupa de ello.
+Entonces, ¿para qué se registra? Para probar. Si dos personas discuten quién escribió primero, un registro con fecha es una evidencia útil, y en algunos países genera una presunción de titularidad. También puede ser condición para ciertos actos, como inscribir una transferencia de derechos, según la ley de cada lugar. La clase Registros de obra y depósito lo desarrolla y separa registro, depósito legal e ISBN, que se confunden a menudo.
 
-Y están los **proveedores** y herramientas: la imprenta, el maquetador externo, el software, la plataforma de venta. Si uno de ellos es único e insustituible, anótalo como dependencia.
+**Consecuencia para tu trabajo.** Tus borradores están protegidos desde que los escribes, pero la prueba de que son tuyos y de cuándo los escribiste depende de lo que guardes: versiones con fecha, correos, historial de cambios. Guardar esas huellas cuesta poco.
 
-Junto a los recursos están las **actividades clave**: lo que la organización tiene que hacer bien de forma repetida. Para la edición a riesgo propio son elegir, contratar, producir y vender. Para el encargo, escuchar, cotizar, cumplir plazos y validar con el cliente. Son actividades distintas, y una persona muy buena para una puede no serlo para la otra.
+**Contraejemplo frecuente.** Enviarse a uno mismo el manuscrito por correo certificado y no abrir el sobre no crea derechos ni sustituye un registro. Como mucho, sería un indicio de fecha cuya fuerza dependería de quien lo valore.
 
-### Los modelos se combinan
+### Quién puede ser autor y qué es un titular
 
-Casi ninguna editorial pequeña vive de una sola forma. Lo habitual es una **mezcla**: novedades propias, algo de fondo, algunos encargos, ferias y, a veces, una venta de derechos. La mezcla puede ser una fortaleza, porque las fuentes compensan sus altibajos, o una debilidad, si cada una exige capacidades que no tienes y ninguna alcanza un tamaño suficiente.
+El **autor** es la persona que crea la obra. El **titular** es quien puede ejercer los derechos sobre ella en un momento dado, y no siempre coincide con el autor. Una editorial puede ser titular de derechos de explotación porque el autor se los cedió. Un heredero puede serlo porque el autor murió.
 
-Para Arrayán, Inés anota este reparto anual esperado, inventado: ventas a través de distribuidora, 30.000 um; venta directa en web y ferias, 10.000 um; encargos institucionales, 26.000 um; derechos subsidiarios, 3.000 um; fondos concursables, 9.000 um. Total, 78.000 um. Más adelante, en la clase Presupuesto anual, verás esas cifras frente a los costos.
+La distinción parece de abogados y es muy práctica. Cuando buscas permiso, no basta con saber quién escribió: necesitas saber quién puede autorizarte hoy. Se estudia en detalle en la clase Obra, titularidad y obra por encargo.
 
-Con ese reparto puedes hacer preguntas útiles. ¿Qué parte depende de decisiones ajenas? Los encargos dependen de presupuestos institucionales y los fondos de concursos. Entre ambos suman 35.000 um, casi la mitad. ¿Qué parte es más estable? El fondo del catálogo, es decir, los libros ya publicados que siguen vendiéndose, si se conocen sus ventas.
+### Las dos familias de facultades
 
-No basta con sumar ingresos. Cada fuente consume tiempo y caja. Los encargos pueden aportar 26.000 um y ocupar la mitad de las horas de Inés, dejando menos para las novedades que dan identidad a la casa. Esa tensión es parte del modelo y conviene escribirla.
+El derecho de autor suele dividirse en dos grupos. Los **derechos morales** protegen el vínculo personal del autor con la obra: que se reconozca su autoría y que no se deforme de manera que dañe su reputación, entre otros. Los **derechos patrimoniales** permiten explotarla económicamente: reproducirla, distribuirla, comunicarla al público, traducirla o adaptarla.
 
-### Concentración y dependencia
+Por ahora basta con la idea: ceder lo económico no borra necesariamente lo personal. La clase Derechos morales y patrimoniales explica cada facultad.
 
-Hay **concentración** cuando una parte grande del ingreso, del cobro o del trabajo depende de una sola fuente: un cliente, una distribuidora, un título, una plataforma, una persona. No hay un porcentaje mágico a partir del cual sea peligrosa; depende de la facilidad para sustituirla y de la caja disponible mientras tanto.
+### Los límites: plazo, excepciones y licencias
 
-Una prueba sencilla es la **simulación de pérdida**. Quita la fuente principal y mira qué queda. Si Arrayán pierde la mitad de sus encargos, 13.000 um, ¿puede cubrir sus gastos fijos? ¿Cuántos meses aguanta? Si la respuesta es «ninguno», el modelo descansa sobre un supuesto que conviene declarar y vigilar.
+El monopolio tiene tres salidas principales. La primera es el **plazo**: pasado cierto tiempo, la obra entra en el dominio público y cualquiera puede usarla, con los matices sobre derechos morales que cada país prevea. La segunda son las **excepciones y límites**: usos que la ley permite sin autorización en ciertas condiciones, como la cita. La tercera no es un límite de la ley sino una decisión del titular: las **licencias**, que autorizan usos, incluidas las licencias abiertas.
 
-La concentración también afecta al criterio. Si una sola institución paga la mayor parte de tus ingresos, puede ser más difícil publicar algo que la incomode. Por eso se pacta la independencia editorial de cada encargo y se cuida que ningún cliente tenga, de hecho, poder de veto sobre el resto del catálogo.
+Cada salida tiene su clase: Plazos de protección y dominio público; Excepciones y límites: cita, parodia, educación; Cesión, licencia y reversión de derechos; y Copyright, copyleft y Creative Commons.
 
-### Cuándo paga cada cliente
+### El marco internacional y las leyes nacionales
 
-Saber cuánto entra no basta; importa cuándo. Las fuentes de ingreso tienen calendarios muy diferentes, y esos calendarios son parte del modelo.
+No existe un derecho de autor mundial. Cada país tiene su ley y esa ley se aplica en su territorio. Lo que sí existe es un acuerdo sobre mínimos y sobre cómo tratar a los autores extranjeros.
 
-La venta directa en una feria se cobra el mismo día o en pocos días, según el medio de pago. La venta por distribuidora suele liquidarse semanas o meses después, con descuentos y, a veces, con retenciones por posibles devoluciones. El encargo puede pagar una parte al firmar y otra contra entrega, pero también con un pago único que tarda por trámites administrativos. La suscripción cobra antes de producir. La licencia de derechos puede pagar un adelanto a la firma y regalías una vez al año. El fondo público entrega según su convenio, en una o varias cuotas, y a menudo exige haber firmado antes.
+El **Convenio de Berna para la Protección de las Obras Literarias y Artísticas**, administrado por la Organización Mundial de la Propiedad Intelectual, fija principios como el trato nacional (un autor de un país de la Unión recibe en otro la protección que ese país da a los suyos), la ausencia de formalidades y unos derechos y plazos mínimos. Cada país puede dar más, y muchos lo hacen.
 
-**Ejemplo.** Dos encargos de 10.000 um no son iguales si uno paga el 40 % al firmar y el otro todo a sesenta días de la entrega. El primero financia parte de su propia producción; el segundo obliga a la editorial a adelantar la imprenta, el maquetador y la corrección durante meses. Anota el calendario de cada cliente en tu modelo aunque sea con palabras: «antes», «al entregar», «tres meses después de vender».
+Sobre esa base hay otros instrumentos, como el Tratado de la OMPI sobre Derecho de Autor, adaptado al entorno digital, y el acuerdo sobre aspectos comerciales de la propiedad intelectual de la Organización Mundial del Comercio. Y luego están las leyes nacionales: en Chile, la Ley 17.336; en España, el texto refundido de la Ley de Propiedad Intelectual; en Estados Unidos, el título 17 del Código. Cuando necesites una respuesta concreta, la norma nacional es la que manda, leída junto a los tratados que ese país haya suscrito.
 
-Este dato explica por qué la venta directa puede valer más de lo que sugiere su monto. No solo deja un porcentaje mayor del precio a la editorial: además, lo hace pronto.
+**Consecuencia.** Un libro vendido en línea llega a muchos países. Un uso permitido en el tuyo puede no serlo en otro. No tienes que conocer todas las leyes, pero sí saber que la respuesta «aquí se puede» no es universal.
 
-### Los socios y lo que se delega
+### Tres protecciones que no son la misma
 
-Un **socio** o proveedor clave es alguien externo de cuyo trabajo depende tu promesa. La distribuidora coloca los libros donde tú no llegas. La imprenta convierte los archivos en ejemplares. El corrector asegura la calidad del texto. La coeditora comparte costos en un proyecto. La plataforma de venta en línea procesa pagos.
+Conviene no mezclar el derecho de autor con otras figuras. La **marca** protege signos que distinguen productos o servicios en el mercado y suele apoyarse en un registro. La información reservada se cuida con secreto y contratos. Y la imagen, la intimidad y el honor de las personas tienen sus propias reglas, que no derivan de la autoría.
 
-Delegar no elimina el riesgo; lo cambia. Si la distribuidora concentra tus ventas y cambia sus condiciones, tu modelo cambia sin que hayas decidido nada. Si el único maquetador que entiende tu colección se ausenta, se detiene la producción. Por eso, junto a cada socio clave anota qué harías si fallara y cuánto tardarías en sustituirlo.
+![Comparación entre derecho de autor, marca y secreto, según qué protege cada uno y cómo nace](../../../assets/diagramas/clases/37-01-3.svg)
 
-Algunas casas prefieren hacer internamente lo que define su identidad, como la edición, y contratar fuera lo que requiere equipos caros, como la impresión. No hay una regla: hay que comparar costo, calidad, control y flexibilidad. La clase Contratación de freelancers y proveedores desarrolla cómo encargar con claridad.
+El cuadro compara tres vías según qué protegen y cómo nacen. Sostiene una advertencia: que algo no esté cubierto por el derecho de autor no significa que esté libre de otras reglas. Por ejemplo, el rostro de una persona en una foto puede plantear problemas de privacidad aunque tú seas quien tomó la imagen. La comparación deja de valer como mapa completo, porque hay más figuras (patentes, diseños, denominaciones) y porque las fronteras cambian entre países.
 
-### Las preguntas que ayudan a no engañarse
+### Cómo decidir ante un material concreto
 
-Una descripción del modelo puede sonar coherente y ser falsa. Algunas preguntas sirven para ponerla a prueba. ¿Puedo nombrar tres clientes concretos que pagarían, o al menos que ya han pagado algo parecido? ¿Qué tendría que ocurrir para que el ingreso principal sea la mitad del previsto? ¿Cuánto tiempo de la dirección consume cada fuente, y es compatible con las demás? ¿Qué parte del modelo depende de una persona que puede irse? ¿Qué hago hoy que no cabe en ninguna casilla, y por qué sigo haciéndolo?
+Juntemos lo anterior en una secuencia. No resuelve todos los casos, pero ordena la duda y señala qué averiguar.
 
-La última pregunta suele revelar actividades por costumbre: un catálogo impreso que nadie usa, una línea que se mantiene porque una vez funcionó, una feria a la que se va sin saber cuánto deja. Escribir el modelo permite decidir sobre ellas en lugar de heredarlas.
+![Secuencia de cinco preguntas para decidir si un material está protegido por derecho de autor y qué falta comprobar antes de usarlo](../../../assets/diagramas/clases/37-01-2.svg)
 
-### Precisión frente a eslóganes
+La secuencia va de lo más básico a lo más específico. Primero preguntas si lo que quieres usar es idea o expresión; si es idea, casi has terminado. Luego, si hay creación propia; después, si está expresada de modo suficiente para la ley de tu país; luego, si el plazo sigue corriendo; y al final, si tienes un permiso, una licencia o una excepción que te ampare. La conclusión que sostiene es que la mayoría de las dudas se disipan antes del último paso, y que las que llegan ahí requieren documentos. Deja de valer cuando hay otras capas, como datos personales o marcas, o cuando la ley aplicable no es la de tu país.
 
-El mayor obstáculo de esta clase no es el cálculo, sino el lenguaje. Las editoriales suelen describirse con frases sobre su vocación, y esas frases ocupan el lugar donde debería estar el mecanismo.
+### Qué pierdes si simplificas demasiado
 
-![Comparación entre una frase publicitaria sobre una editorial y una descripción que permite calcular ingresos y riesgos](../../../assets/diagramas/clases/37-01-3.svg)
+Circulan frases cómodas y falsas. «Si no tiene ©, es libre»: el símbolo no es condición de protección en los países de Berna. «Si cambio el treinta por ciento, ya no es copia»: no existe una regla de porcentaje general. «Si lo cito, puedo usarlo entero»: atribuir no equivale a tener permiso. «Si no lo vendo, no infrinjo»: el uso sin fin comercial puede seguir necesitando autorización.
 
-La comparación muestra dos descripciones de la misma casa. La primera puede servir en un catálogo, pero no permite calcular nada ni detectar un riesgo. La segunda nombra productos, clientes y canales: se puede preguntar cuánto entra por cada uno y qué pasa si falta. La regla deja de valer si se usa para despreciar la vocación: la primera frase puede convivir con la segunda, solo que no la reemplaza.
+Cada una de esas frases contiene una verdad a medias: el © ayuda a informar; el alcance de la copia importa; atribuir es obligatorio muchas veces; la finalidad no comercial pesa en algunas excepciones. El error está en convertir un factor en regla única.
 
-Una técnica para pasar de una a otra consiste en exigir a cada afirmación un número, un nombre o una fecha. «Tenemos una comunidad fiel» se convierte en «cuántas personas compraron dos o más libros el último año». «Los encargos nos sostienen» se convierte en «qué clientes, por cuánto, con qué contrato y hasta cuándo». Si no tienes el dato, escribe que es un supuesto y cómo lo comprobarás.
+### El derecho de autor en el recorrido de un libro
 
-### Separar hechos, estimaciones y supuestos
+Para que el principio no quede abstracto, sigue un libro por sus etapas y mira dónde aparece cada pregunta.
 
-En la página que vas a escribir cada cifra debe llevar una etiqueta. Un **hecho** es algo que puedes comprobar en tus registros: lo que entró el año pasado, lo que dice un contrato firmado. Una **estimación** es un cálculo con datos: las ventas esperadas de un título parecido a otros. Un **supuesto** es algo que das por cierto para poder razonar: que la municipalidad repetirá el encargo.
+En la **idea y la investigación** reúnes temas, hechos, testimonios y lecturas. Los temas y los hechos son libres; los textos de los que tomas notas no lo son. La costumbre útil aquí es anotar, junto a cada apunte, si es un dato, una frase ajena copiada o una reflexión tuya. Muchas copias involuntarias nacen de un cuaderno donde todo está escrito con la misma letra y sin origen.
 
-Mezclarlos produce planes que parecen sólidos y se caen al primer contratiempo. Si no tienes historia propia, porque la editorial es nueva o imaginaria, casi todo será supuesto. No pasa nada: basta con que esté escrito y con que sepas cuál de ellos, si fallara, te obligaría a cambiar de modelo.
+En la **escritura** creas. Cada párrafo que redactas queda protegido desde que existe. Si usas testimonios grabados, las palabras de la persona entrevistada pueden plantear preguntas de autoría y de consentimiento, sobre todo si las transcribes por extenso. Conviene pedir autorización por escrito al entrevistar, con el uso previsto.
 
-### Cómo cambia un modelo
+En la **edición** intervienen otras manos. Las correcciones ordinarias de un corrector no suelen convertirlo en coautor, pero una reescritura extensa, un prólogo, un índice comentado o unas notas pueden tener autor propio. Por eso el encargo a cada colaborador debe decir quién tendrá qué derechos.
 
-Un modelo no es para siempre. Cambia cuando cambian los clientes, los canales o las capacidades. Una editorial puede empezar por encargos para financiar su catálogo y, cuando este vende, reducirlos. Otra puede abrir venta directa porque sus lectores están dispersos y las librerías no la reciben. Cada cambio tiene costos: nuevas habilidades, inversión, pérdida temporal de ingresos.
+En el **diseño** aparecen portadas, tipografías, ilustraciones y fotografías. Cada una tiene un autor y unas condiciones. Las tipografías, por ejemplo, se usan normalmente bajo una licencia que dice qué está permitido; que esté instalada en tu ordenador no prueba que puedas usarla en cualquier producto.
 
-La decisión prudente es probar en pequeño antes de reorganizar la casa. Inés puede ofrecer una suscripción de tres libros a sus lectores actuales y contar cuántos se apuntan, en lugar de anunciar que Arrayán pasa a ser una editorial por suscripción.
+En la **venta y la difusión** el libro viaja: extractos en redes, lecturas en voz alta grabadas, traducciones de la sinopsis. Cada uso nuevo pregunta si está cubierto por lo que se acordó.
+
+Verás que no hay una etapa «jurídica» al final. Las decisiones se toman mientras se trabaja, y arreglarlas después cuesta más.
+
+### Cuando el parecido es casual
+
+Dos personas pueden llegar a expresiones muy parecidas sin haberse leído, sobre todo en textos breves sobre asuntos comunes. En términos generales, el derecho de autor reprime la copia, no la coincidencia independiente. El problema es probarla. Si alguien reclama que copiaste su frase sobre el mar, pesarán cosas como si tuviste acceso a su obra, cuán específico es el parecido y qué huellas de tu proceso conservas.
+
+De ahí otra razón para guardar borradores fechados: no solo prueban que eres autor, también ayudan a mostrar cómo llegaste a lo que escribiste. Esta idea se desarrolla en la clase Plagio, apropiación e inspiración.
+
+**Ejemplo.** Dos cuentos empiezan con una mujer que riega plantas al amanecer. El arranque es común; nadie puede apropiárselo.
+
+**Contraejemplo.** Dos cuentos comparten un párrafo de ocho líneas con las mismas metáforas y el mismo orden. La coincidencia casual es muy poco verosímil, y corresponde investigar.
 
 ## Ejemplo guiado
 
-### Caso 1: la página de Arrayán
+### Caso 1: las cinco piezas de Teresa
 
-Este caso es ficticio y las cifras son hipotéticas.
+Volvamos a Teresa y apliquemos el método a sus cinco materiales. Todos los textos entre comillas son inventados.
 
-**Primer borrador de Inés.** «Arrayán es una editorial independiente que publica literatura y ensayo de la región para lectores curiosos. Buscamos crecer manteniendo la calidad».
+**El naufragio.** El hecho ocurrió y todo el pueblo lo conoce. Es un hecho histórico, no una obra. Teresa puede contarlo. Si hubiera un libro anterior sobre el naufragio, no podría copiar su texto, pero sí consultar los mismos documentos y escribir el suyo. Clasificación: no protegido como hecho.
 
-**Diagnóstico.** No hay cliente pagador, ni fuente de ingreso, ni riesgo. «Crecer» no dice en qué. «Lectores curiosos» no describe a nadie que se pueda localizar.
+**El relato del vecino.** El vecino dice que la historia es suya porque se la contó. Aquí hay que separar. Los hechos que narró no son suyos. Pero si le dictó un relato elaborado, con sus frases y su manera de ordenarlo, y Teresa lo transcribe casi literalmente, ese relato podría ser una obra del vecino, o al menos habrá un problema ético de atribución. La salida prudente es clara: acordar por escrito si aparece como coautor, como testimonio citado o si Teresa reescribe con sus palabras los hechos que él aportó. Clasificación: dudoso, depende de qué se tome.
 
-**Paso 1, clientes.** Inés lista quién le pagó el año anterior: la distribuidora, por ventas a librerías; compradores en ferias y en la web; dos instituciones que encargaron libros; una editorial extranjera que licenció un relato para una antología; un fondo que apoyó una traducción.
+**La receta.** El procedimiento no se protege. El texto de la abuela, si tiene expresión propia, podría estarlo, y los derechos habrían pasado a sus herederos, entre ellos quizá otros nietos además de Teresa. Antes de reproducir el cuaderno tal cual, conviene preguntar a la familia. Clasificación: método libre, texto a confirmar.
 
-**Paso 2, propuesta para cada uno.** A las librerías, títulos sobre la región que no publican las casas grandes y que se venden en temporada turística. A los lectores directos, libros firmados y ediciones con material adicional. A las instituciones, un equipo que investiga, redacta, diseña y entrega a plazo. A otras editoriales, textos con derechos claros. A los fondos, proyectos con rendición ordenada.
+**La letra de la canción.** Si es una composición con autor vivo o fallecido hace poco, la letra está protegida y reproducirla necesita permiso, salvo que encaje en una excepción. Si es tradicional y de autor desconocido, puede formar parte del patrimonio común; la ley chilena incluye en ese patrimonio las obras de autor desconocido, entre ellas las expresiones del folclore, con obligación de respetar la integridad y la autoría cuando se conozca. Teresa debe averiguar el origen antes de decidir. Clasificación: dudoso hasta investigar.
 
-**Paso 3, ingresos.** Anota las cinco fuentes y sus montos esperados, que suman 78.000 um. Marca como hecho los montos del año anterior que puede comprobar y como supuesto la repetición de los encargos.
+**La fotografía de internet.** Que esté accesible no significa que esté libre. Alguien la tomó, y lo más probable es que tenga derechos vigentes. Sin autorización o licencia que permita ese uso, no debe usarse en portada. Clasificación: protegida mientras no se pruebe otra cosa.
 
-**Paso 4, riesgos.** En las novedades propias, la casa adelanta la producción y puede no recuperarla. En los encargos, el riesgo es el alcance y el pago. En los fondos, no ganar el concurso. Riesgo general: Inés concentra la selección, la edición y la relación con clientes.
+Antes de este análisis, Teresa habría dicho que todo era suyo menos quizá la foto. Después sabe que tiene dos tareas de permiso, una de investigación, una conversación familiar y una libertad plena sobre el naufragio.
 
-**Paso 5, recursos.** Contratos de cesión vigentes para diez títulos, relación con una imprenta y una distribuidora, red de colaboradores externos y una lista de compradores que consintieron recibir correos.
+### Caso 2: dos arranques parecidos
 
-**Versión revisada.** «Arrayán vende narrativa breve y ensayo regional en librerías a través de una distribuidora y directamente en ferias y en su web; además produce libros conmemorativos por encargo para instituciones. Espera 78.000 um anuales, de las cuales casi la mitad depende de encargos y fondos. Arriesga la producción de sus novedades; en los encargos arriesga plazos y cobro. Sus recursos críticos son los derechos de su catálogo, dos personas y la relación con dos instituciones que hoy son sus principales clientes».
+Lee estos dos fragmentos ficticios.
 
-La segunda versión es menos bonita y mucho más útil. De ella sale de inmediato una tarea: buscar una tercera institución antes de que termine uno de los contratos actuales.
+> Texto A: «La marea se llevó el nombre del barco antes que la madera. Cuando amaneció, en la playa solo quedaban las letras, separadas, como si alguien tuviera que volver a aprender a leerlas».
 
-### Caso 2: dos propuestas para el mismo libro
+> Texto B: «El barco se hundió de noche y por la mañana los vecinos recorrieron la playa buscando restos».
 
-Un autor, también inventado, llega con un libro de memorias sobre la pesca artesanal. Arrayán estudia dos caminos.
-
-En el primero, a riesgo propio, la editorial paga 3.000 um de preparación y 2.000 um de impresión, y espera recuperar con ventas. En el segundo, como servicio, el autor paga un presupuesto de 6.500 um por edición, diseño, impresión de 300 ejemplares y entrega, conserva los ejemplares y los derechos, y la editorial no promete venderlos.
-
-Inés compara. El primer camino suma un título al catálogo y puede generar ingresos durante años, pero expone 5.000 um. El segundo deja un margen conocido y no expone inversión, pero el libro no tendrá la distribución de la casa salvo que se pacte aparte. Explica al autor ambas cosas por escrito, sin insinuar que el servicio equivale a ser publicado por la línea editorial. La decisión es del autor y de la casa; el modelo obliga a que sea informada.
+Comparten tema y situación: un barco, una noche, una playa. El texto B usa una formulación muy común. El texto A construye una imagen particular, las letras sueltas del nombre, que es expresión propia. Si un tercer texto escribiera «el mar se comió el nombre antes que la madera y al alba quedaban letras sueltas como para aprender de nuevo», estaría tomando algo muy específico de A, aunque cambiara palabras. La coincidencia con B, en cambio, sería insignificante. El análisis no mira cuántas palabras coinciden, sino qué elecciones creativas reaparecen.
 
 ## Práctica
 
-### Taller: tu modelo en una página
+### Taller: el inventario de protección
 
-**Materiales.** Un archivo de texto o una hoja de papel, una lista de ingresos reales o inventados de una editorial y, si es posible, la página web o el catálogo de una editorial pequeña que te interese.
+**Materiales.** Un libro tuyo, real o simulado, o el que uses en el programa; una hoja de cálculo o una tabla en Markdown; acceso a la ley de propiedad intelectual de tu país desde una fuente oficial; un temporizador.
 
-**Tiempo.** Unos 75 minutos.
+**Tiempo.** Entre 75 y 90 minutos.
 
-1. **Elige el caso (5 min).** Trabaja con una editorial real de la que puedas observar información pública o con una imaginada. No inventes datos privados de una empresa real: márcalos como supuestos.
-2. **Clientes (10 min).** Escribe quién paga, no quién lee. Al menos tres clientes distintos.
-3. **Propuesta (10 min).** Para cada cliente, una frase con lo que obtiene.
-4. **Ingresos (15 min).** Una tabla con fuente, monto esperado, momento del cobro y etiqueta: hecho, estimación o supuesto.
-5. **Riesgos (15 min).** Para cada fuente, quién adelanta dinero, qué puede fallar y quién pierde.
-6. **Recursos y dependencias (10 min).** Personas, derechos, relaciones, caja y proveedores. Marca los insustituibles.
-7. **Prueba de pérdida (10 min).** Quita la fuente principal y escribe qué harías en los tres meses siguientes.
+1. **Inventario (15 min).** Anota todo lo que compone el libro: texto principal, prólogo, citas, epígrafes, ilustraciones, fotos, mapas, tablas, portada, tipografías, música, testimonios, datos.
+2. **Primera clasificación (15 min).** Para cada elemento marca «protegido», «no protegido» o «dudoso» sin consultar nada. Escribe una línea de razón.
+3. **Lectura de la norma (20 min).** Busca en la ley de tu país qué enumera como obra, qué excluye y si exige fijación. Copia el número de artículo, no el texto entero, y la fecha de consulta.
+4. **Revisión (15 min).** Corrige la clasificación a la luz de la norma. Marca qué cambió.
+5. **Escalera (10 min).** Elige el elemento más dudoso y sitúalo en la escalera de abstracción. ¿Qué nivel toma tu uso?
+6. **Preguntas (10 min).** Escribe tres preguntas precisas que llevarías a un profesional.
 
-**Entregables.** `modelo-negocio.md` (máximo una página) y `ingresos.csv` con las columnas fuente, cliente, monto, cuándo y etiqueta.
+**Entregables.** `principios-derecho-autor.md` con el resumen propio de principios en no más de una página y los cinco ejemplos; `inventario-proteccion.md` con la tabla completa.
 
-### Segunda ronda con un lector externo
+### Variante de contraste
 
-Pide a alguien que no conozca la editorial que lea tu página y responda sin tu ayuda: quién paga, qué pasa si desaparece el cliente mayor y qué se necesita para cumplir. Cada respuesta equivocada señala una frase que hay que reescribir.
+Pide a otra persona que clasifique los mismos cinco ejemplos sin ver tu respuesta. Cada desacuerdo indica una de tres cosas: faltan hechos, se confundió ética con derecho o la norma es realmente ambigua. Anota cuál.
 
 ## Ejercicios
 
-### 1. Clasifica los ingresos
+### 1. Idea o expresión
 
-Clasifica en una de las fuentes vistas: (a) un museo paga por el catálogo de una muestra; (b) una escritora paga la corrección y maquetación de su novela; (c) una editorial de otro país compra el derecho de traducción; (d) cien lectores pagan en enero cuatro libros del año; (e) se vende un ejemplar en una feria.
+Clasifica: (a) la premisa «un escritor roba el manuscrito de un muerto»; (b) un soneto de un amigo; (c) la fecha de fundación de una ciudad; (d) una técnica para doblar pliegos; (e) el párrafo con que un manual explica esa técnica.
 
-**Criterio de aceptación:** cada caso indica fuente, cliente y quién carga el riesgo. **Pista:** en (d) piensa también en el riesgo de no cumplir las entregas.
+**Criterio de aceptación:** cada respuesta lleva una razón en una frase. **Solución comentada:** (a), (c) y (d) quedan fuera como idea, hecho y método; (b) y (e) son expresión y, en principio, están protegidos.
 
-### 2. Reescribe el eslogan
+### 2. La escalera
 
-Convierte «Somos la casa de las nuevas voces» en una descripción verificable de no más de sesenta palabras.
+Toma una película o novela conocida y describe su historia en cinco niveles de abstracción, de una palabra a una escena concreta.
 
-**Criterio:** nombra productos, canales y al menos una fuente de ingreso, y señala un supuesto. **Pista:** pregunta qué significa «nueva» y cómo llega el libro a quien lo compra.
+**Criterio:** cada nivel añade elecciones propias respecto del anterior. **Pista:** si dos niveles se pueden intercambiar, todavía no son distintos.
 
-### 3. Prueba de concentración
+### 3. Mitos en tu entorno
 
-Una editorial ingresa 100.000 um: 62.000 de un ministerio por encargos, 28.000 de librerías y 10.000 de venta directa. Sus gastos fijos anuales son 55.000 um. Explica qué pasa si el ministerio no renueva.
+Recoge tres frases que hayas oído sobre derechos («si no lo vendo no pasa nada», por ejemplo). Explica qué parte es cierta y cuál falsa.
 
-**Criterio:** calcula el ingreso restante, compáralo con los fijos y propone dos acciones con plazo. **Solución comentada:** quedan 38.000 um, menos que los fijos, antes incluso de contar costos variables; no basta con «buscar otros clientes», hay que decir cuáles, en qué plazo y qué gasto se reduce mientras tanto.
+**Criterio:** cada frase se corrige sin crear una regla igual de absoluta. **Pista:** usa «depende de» seguido del factor concreto.
 
-### 4. Dos modelos para una obra
+### 4. Territorio
 
-Elige una obra imaginaria y describe cómo cambiaría si la publicas a riesgo propio, como servicio al autor o como coedición con una fundación.
+Imagina que vendes tu libro en tres países. Averigua para cada uno si tiene ley de derecho de autor accesible en una fuente oficial y si es parte del Convenio de Berna.
 
-**Criterio:** para cada opción, quién paga, quién conserva qué derechos según el acuerdo propuesto y qué puede salir mal. **Pista:** lo que no esté pactado no se puede suponer; señálalo como punto a negociar.
+**Criterio:** tres fuentes con fecha de consulta. **Pista:** la base de datos de la OMPI reúne leyes y tratados.
 
-### 5. Recursos que no se ven
+### 5. El caso frontera
 
-Observa una editorial y enumera tres recursos que no sean oficina ni equipos.
+Escribe un caso inventado en el que dos personas razonables podrían discrepar sobre si hay copia. Argumenta las dos posiciones.
 
-**Criterio:** cada recurso va unido a una fuente de ingreso que se perdería sin él. **Pista:** piensa en derechos, reputación ante librerías y base de compradores.
+**Criterio:** ambas se apoyan en hechos del caso, no en opiniones sobre quién es mejor escritor. **Pista:** juega con la trama detallada, el terreno más discutido.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El modelo se describe solo con adjetivos | Se confunde identidad con mecanismo | Exigir a cada frase un cliente, un monto o una fecha |
-| Se cuenta al lector como único cliente | No se mira quién paga a la editorial | Listar pagadores directos y sus condiciones |
-| Un encargo se trata como novedad | No se distingue quién asume el riesgo | Definir el éxito según el cliente que paga |
-| Los fondos aparecen como ingreso seguro | Se confunde postular con ganar | Separar lo adjudicado de lo que se espera |
-| Todo depende de una persona o cliente | No se hizo la prueba de pérdida | Anotar la dependencia y preparar una alternativa |
-| Se ofrece un servicio como si fuera publicación a riesgo propio | Lenguaje ambiguo con el autor | Escribir qué se compra, qué no se promete y quién conserva derechos |
+| Creer que una idea queda protegida al registrarla | Confusión entre idea y expresión | Registrar la obra escrita y asumir que la premisa es libre |
+| Usar una imagen porque estaba en internet | Acceso confundido con permiso | Identificar titular y licencia antes de usar |
+| Pensar que sin © no hay derechos | Se cree que el aviso es requisito | Recordar que Berna no exige formalidades |
+| No escribir sobre un tema ya tratado | Se cree que el tema tiene dueño | Distinguir tema, hechos y expresión |
+| Copiar una compilación porque son datos | Se olvida la selección y disposición | Revisar si hay protección de la compilación o de base de datos |
+| Atribuir y creer que eso basta | Se confunde cita ética con autorización | Verificar excepción o pedir permiso |
 
-El error de tratar todo como edición a riesgo propio es especialmente frecuente. Lleva a gastar en promoción donde nadie la pide y a descuidar la validación donde el cliente la exige. El último de la tabla es grave por otra razón: puede engañar a una persona que confía en que la casa apostará por su libro. La transparencia es una obligación ética y, según el país, también puede tener consecuencias legales.
+El más costoso suele ser el segundo, porque la imagen es lo primero que se ve y la portada lo primero que se difunde. El remedio es un hábito: ninguna imagen entra en la carpeta del libro sin una nota que diga de dónde viene y con qué permiso.
+
+El cuarto merece también atención, porque no produce una reclamación y por eso pasa inadvertido: un proyecto que nunca se escribe. Saber lo que está libre es tan útil como saber lo que no.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia un modelo de negocio de un catálogo?**
+**1. ¿Qué protege el derecho de autor y qué no?**
 
 <details><summary>Respuesta</summary>
 
-El catálogo enumera qué se publica; el modelo explica cómo eso, vendido o financiado de cierto modo, paga los costos y sostiene la organización. Dos catálogos similares pueden descansar en modelos opuestos.
+Protege la expresión original de una obra. No protege ideas, hechos, métodos, procedimientos ni conceptos, aunque sí puede proteger el texto que los explica.
 
 </details>
 
-**2. Una institución paga un libro que casi no se vende en librerías. ¿Fue un mal proyecto?**
+**2. ¿Hace falta registrar un manuscrito para que exista derecho sobre él?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. El cliente era la institución; si recibió lo pactado, en plazo y con la calidad acordada, y el precio cubrió los costos, cumplió. La venta en librerías era un añadido que habría que valorar aparte.
+En los países del Convenio de Berna, no: la protección no depende de formalidades. El registro sirve para probar autoría, fecha o titularidad y puede tener efectos adicionales según la ley nacional.
 
 </details>
 
-**3. ¿Por qué no basta con decir cuánto ingresa cada fuente?**
+**3. ¿Qué significa que una obra sea original?**
 
 <details><summary>Respuesta</summary>
 
-Porque cada fuente tiene su calendario de cobro, su riesgo y su consumo de tiempo. Dos fuentes de igual monto pueden exigir caja y capacidades muy distintas.
+En general, que procede de su autor y no es copia, con un mínimo de creatividad que varía según el país. No exige calidad ni novedad absoluta en el mundo.
 
 </details>
 
-**4. ¿Qué es la simulación de pérdida?**
+**4. Dos novelas cuentan un naufragio. ¿Hay infracción?**
 
 <details><summary>Respuesta</summary>
 
-Es quitar la fuente principal, o una persona o proveedor clave, y calcular si lo que queda cubre los gastos fijos y cuánto tiempo aguanta la empresa. Muestra dependencias que el total de ingresos oculta.
+No por compartir el tema o los hechos generales. Habría que mirar si la segunda toma elementos concretos de la expresión de la primera: frases, escenas detalladas, combinación propia de elecciones.
 
 </details>
 
-**5. ¿Qué diferencia hay entre una estimación y un supuesto?**
+**5. ¿Para qué sirve el Convenio de Berna si cada país tiene su ley?**
 
 <details><summary>Respuesta</summary>
 
-La estimación se calcula a partir de datos, como las ventas de títulos parecidos; el supuesto se da por cierto para razonar y debe comprobarse, como la renovación de un contrato.
+Fija mínimos comunes y el trato nacional, de modo que las obras de un país parte reciban protección en los demás según las leyes de estos, sin trámites.
 
 </details>
 
-**6. ¿Qué riesgo tiene la suscripción si cobra por adelantado?**
+**6. ¿Se puede usar una receta que leíste en un libro ajeno?**
 
 <details><summary>Respuesta</summary>
 
-El de no cumplir: la editorial debe entregar los libros prometidos en plazo y con la calidad esperada. Los retrasos dañan la confianza y pueden provocar bajas o reclamos.
+El procedimiento puede usarse; el texto, las fotos y la selección del libro no se copian sin permiso o sin una excepción aplicable. Citar la fuente es además buena práctica.
 
 </details>
 
-**7. ¿Por qué puede ser peligroso un cliente muy grande aunque pague puntualmente?**
+**7. ¿Que algo no esté protegido por derecho de autor significa que puedes usarlo sin riesgo?**
 
 <details><summary>Respuesta</summary>
 
-Porque concentra ingresos y puede influir en el criterio editorial. Si deja de contratar, la casa quizá no cubra sus gastos; y si condiciona contenidos, afecta la independencia.
+No. Puede haber marcas, derechos de imagen o privacidad, datos personales o contratos que limiten el uso.
 
 </details>
 
-**8. ¿Cuándo conviene probar en pequeño antes de cambiar de modelo?**
+**8. ¿Qué diferencia hay entre autor y titular?**
 
 <details><summary>Respuesta</summary>
 
-Casi siempre que el cambio exija inversión o capacidades nuevas. Una prueba acotada, como ofrecer una suscripción corta a lectores actuales, entrega datos sin comprometer la operación completa.
+El autor crea; el titular puede ejercer los derechos en un momento dado, por cesión, herencia o por lo que la ley disponga.
 
 </details>
 
@@ -360,73 +370,73 @@ Casi siempre que el cambio exija inversión o capacidades nuevas. Una prueba aco
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Modelo de negocio | business model | Explicación de cómo una organización crea valor, lo entrega y obtiene lo necesario para continuar. |
-| Cliente pagador | paying customer | Persona u organización que entrega dinero a la editorial. |
-| Fuente de ingreso | revenue stream | Vía concreta por la que entra dinero. |
-| Servicios a autores | author services | Trabajo editorial o de producción que el autor contrata y financia. |
-| Edición por encargo | custom publishing | Libro producido a petición y con financiación de un cliente. |
-| Derechos subsidiarios | subsidiary rights | Usos de la obra que se licencian a terceros, como traducción o audio. |
-| Recurso clave | key resource | Aquello sin lo cual el modelo no funciona. |
-| Concentración | concentration | Dependencia de una parte grande de una sola fuente, cliente o persona. |
+| Derecho de autor | copyright, author's right | Conjunto de facultades que la ley reconoce sobre una obra original. |
+| Obra | work | Creación intelectual original expresada de algún modo. |
+| Originalidad | originality | Que la creación procede del autor y alcanza el mínimo que exige la ley. |
+| Expresión | expression | Forma concreta que toma una idea en palabras, imágenes o sonidos. |
+| Titular | rights holder | Persona que puede ejercer los derechos en un momento dado. |
+| Fijación | fixation | Incorporación de la obra a un soporte, exigida en algunos países. |
+| Trato nacional | national treatment | Dar a autores extranjeros la misma protección que a los propios. |
+| Dominio público | public domain | Estado de lo que ya no está sujeto a derechos patrimoniales vigentes. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `modelo-negocio.md`: una página que describe clientes, ingresos, riesgos y recursos clave de una editorial, acompañada de `ingresos.csv`.
+El artefacto es `principios-derecho-autor.md`, un resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido.
 
 Lista de verificación:
 
-- Cada fuente de ingreso tiene un cliente pagador nombrado o descrito.
-- Cada monto está marcado como hecho, estimación o supuesto.
-- Para cada fuente se indica quién adelanta dinero y quién pierde si falla.
-- Aparecen al menos tres recursos clave y las dependencias insustituibles.
-- Hay una prueba de pérdida de la fuente principal con acciones concretas.
-- No quedan frases que solo expresen intenciones sin mecanismo.
+- El resumen está escrito con tus palabras y explica idea y expresión, originalidad, ausencia de formalidades y límites.
+- Hay cinco ejemplos, al menos dos protegidos, dos no protegidos y uno dudoso.
+- Cada ejemplo dice por qué y qué dato cambiaría la respuesta.
+- Figura la ley consultada, con artículo y fecha de consulta.
+- Las afirmaciones que dependen de la ley del país se marcan como tales.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Clientes e ingresos | Genéricos o solo «lectores» | Pagadores y montos identificados | Además, momento de cobro y condiciones |
-| Riesgo | No aparece | Riesgo por fuente | Prueba de pérdida con plan y plazos |
-| Honestidad de datos | Cifras sin origen | Etiquetas en las cifras | Cómo y cuándo se comprobará cada supuesto |
+| Principios | Frases copiadas o absolutas | Explicados con palabras propias | Además muestra sus límites con casos |
+| Ejemplos | Solo obvios | Incluyen un dudoso razonado | Sitúan el nivel de abstracción y la norma |
+| Prudencia | Respuestas tajantes | Señala la ley aplicable | Formula preguntas útiles para un profesional |
 
 ## Límites
 
-Esta clase describe el mecanismo, no calcula la rentabilidad de cada libro ni la caja mensual: eso se hace en clases posteriores. Tampoco cubre la forma jurídica de la empresa, los impuestos ni los contratos laborales, que dependen de la ley aplicable; nada de lo aquí dicho es asesoría legal ni contable.
+Esta clase no enseña la ley de ningún país en detalle ni analiza jurisprudencia. No cubre patentes, diseños industriales ni secretos empresariales salvo para distinguirlos. Tampoco trata a fondo los derechos conexos, como los de intérpretes, productores de grabaciones o emisoras, que importan en audiolibro y audiovisual.
 
-Los modelos varían mucho entre países. El peso de las librerías, la existencia de precio fijo del libro, los fondos públicos y el papel de las plataformas cambian lo que resulta viable. Antes de copiar un modelo observado en otro mercado, comprueba las condiciones del tuyo y verifica la vigencia de cualquier política comercial.
+Las convenciones varían: el umbral de originalidad, la exigencia de fijación, el tratamiento de los títulos y el reconocimiento de compilaciones no son iguales en todas partes. Un caso real puede decidirse de modo distinto del que el marco general sugiere.
 
-Sobre ética: las editoriales que cobran a autores deben explicar con claridad qué venden. Sobre datos personales: una lista de compradores es un recurso, pero su uso está sujeto a consentimiento y a la normativa de protección de datos. Sobre la inteligencia artificial: puede ayudarte a ordenar una descripción, pero suele inventar cifras de mercado verosímiles; no las incorpores sin fuente, y declara su uso.
+Sobre inteligencia artificial: un asistente puede inventar artículos, mezclar países o dar por universal una regla local. Si lo usas para orientarte, comprueba cada afirmación en la norma oficial y declara el uso. Sobre accesibilidad: procura que tus tablas tengan encabezados claros y que las figuras vayan explicadas en texto. Sobre derechos: para los ejemplos, escribe tus propios fragmentos o cita solo lo mínimo con su fuente.
 
-Sobre accesibilidad: un modelo que incluye libros accesibles, en formatos digitales bien estructurados o en audio, puede abrir lectores e instituciones, pero exige competencias y costos que hay que incluir.
+Nada de lo dicho es asesoría legal. Ante un conflicto o una firma, consulta a un abogado especializado en propiedad intelectual o a una asociación de autores o editores.
 
-### ¿Puede una editorial vivir sin vender libros?
+### ¿Tengo que poner el aviso © en mi libro?
 
-Puede obtener la mayor parte de sus ingresos de servicios o encargos. La pregunta entonces es si sigue siendo una editorial con criterio propio o un estudio de producción. Ambas cosas son legítimas; conviene decir cuál es.
+No es condición de protección en los países de Berna, pero informa quién se declara titular y desde cuándo, y algunas leyes le atribuyen efectos, como la presunción de titularidad que la ley chilena vincula a ciertos signos. Ponerlo es barato y útil; no crea derechos que no existan.
 
-### ¿Cuántas fuentes debo tener?
+### ¿Un traductor o un ilustrador también son autores?
 
-No hay número correcto. Dos fuentes sólidas que puedas atender bien suelen valer más que seis pequeñas que dispersan el tiempo.
+Su aportación original puede ser una obra, con sus propios derechos, aunque se apoye en otra. Por eso un libro traducido e ilustrado puede tener varios autores con derechos distintos.
 
 ## Fuentes
 
-- Alexander Osterwalder e Yves Pigneur, *Business Model Generation*, Wiley, 2010 (edición en español: *Generación de modelos de negocio*, Deusto). Qué respalda: el lienzo para describir clientes, ingresos, recursos y costos (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la organización y la economía de la edición comercial contemporánea (sugerida, no consultada en esta versión).
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: el análisis económico de la edición (sugerida, no consultada en esta versión).
-- Jorge Herralde, *Opiniones mohicanas*. Qué respalda: la experiencia de una editorial independiente (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, página del Convenio de Berna, https://www.wipo.int/treaties/en/ip/berne/. Qué respalda: la existencia de un marco internacional de protección de obras, del que parte la licencia de derechos (oficial, consultada el 2026-12-26).
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna para la Protección de las Obras Literarias y Artísticas, artículos 2 y 5. Qué respalda: alcance de las obras protegidas, posibilidad de exigir fijación y ausencia de formalidades (oficial, consultada el 2026-12-26).
+- Estados Unidos, Copyright Law, título 17, artículo 102. Qué respalda: la exclusión de ideas, procedimientos, métodos y conceptos (oficial, consultada el 2026-12-26).
+- España, Real Decreto Legislativo 1/1996, texto refundido de la Ley de Propiedad Intelectual, artículo 10. Qué respalda: lista de obras y título original (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336 sobre Propiedad Intelectual, texto en WIPO Lex. Qué respalda: adquisición de derechos por la creación, patrimonio cultural común y signos de reserva (oficial, consultada el 2026-12-26).
+- OMPI, Tratado sobre Derecho de Autor, 1996. Qué respalda: adaptación del marco al entorno digital (sugerida, no consultada en esta versión).
+- Delia Lipszyc, *Derecho de autor y derechos conexos*, UNESCO, CERLALC y Zavalía. Qué respalda: exposición doctrinal de los principios en lengua española (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase abre el bloque. Se apoya en Autor profesional y negocio, que mira la economía desde quien escribe, y en Autopublicación y plataformas online, que compara caminos en los que el autor asume el riesgo. Los recursos y actividades que has listado reaparecen en Gestión de proyectos y equipos y en Contratación de freelancers y proveedores, y la concentración volverá en Riesgo editorial y reputación.
+Esta clase abre el bloque y deja tres hilos. La clase Plazos de protección y dominio público dice cuándo se agota el monopolio; Excepciones y límites: cita, parodia, educación, cuándo puedes usar sin permiso; y Registros de obra y depósito, cómo probar. En Fundamentos de escritura, la clase Ética básica: autoría, citas y plagio trata el lado ético que aquí solo asoma.
 
-El siguiente paso es Plan editorial y de catálogo. Allí decidirás qué libros alimentan el modelo que has descrito, cuándo salen y cuáles sostienen la casa mientras otros asumen apuestas. Guarda `modelo-negocio.md`: cada línea de tu plan deberá ser compatible con él.
+El siguiente paso es Derechos morales y patrimoniales. Ahora que sabes qué es una obra protegida, verás qué puede hacer con ella quien la creó, qué puede ceder y qué conserva aun después de firmar. Guarda tu inventario de protección: en esa clase añadirás a cada elemento quién conserva qué facultad.
 
 ---
 
 <div align="center">
 
-**[← Clase 36.22 (otro bloque)](../../36/22/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.02 →](../../37/02/README.md)**
+**[← Clase 36.18 (otro bloque)](../../36/18/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.02 →](../../37/02/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

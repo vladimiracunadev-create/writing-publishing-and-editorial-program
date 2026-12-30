@@ -1,380 +1,393 @@
 <div align="center">
 
-# 📗 Clase 34.08 — Neurodiversidad y lectura
+# 📗 Clase 34.08 — Zotero y gestores de referencias
 
-**Bloque 34 · Psicología del lector · clase 8 de 18**
+**Bloque 34 · Investigación y documentación · clase 8 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.07](../../34/07/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.09 →](../../34/09/README.md)**
+**[← Clase 34.07](../../34/07/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.09 →](../../34/09/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Cognición de la lectura viste que leer combina muchos procesos y que sus dificultades pueden estar en distintos puntos. En Atención, memoria y comprensión, que la capacidad de sostener información es limitada y varía. Esta clase mira las diferencias estables en la forma de funcionar de las personas y qué puede hacer la edición para no cerrarles la puerta.
+Vienes de Gestión de notas y bibliografía, donde aprendiste a hacer fichas con código, a separar cita, paráfrasis y comentario y a anotar localizadores. Todo aquello puede hacerse con una tabla. Un gestor de referencias automatiza parte del trabajo, pero no el juicio. Si no entendiste para qué sirve cada dato, el programa solo hará más rápido el desorden.
 
-Un aviso sobre el lenguaje. **Neurodiversidad** es un término que propuso la socióloga Judy Singer a finales de los noventa para hablar de la variedad de formas de funcionar del cerebro humano, sin reducir las diferencias a fallos. **Neurodivergente** se usa para quien se aparta del patrón más frecuente. Hay personas que prefieren decir «persona autista» y otras «persona con autismo»; lo mismo ocurre con otras condiciones. Pregunta y respeta la preferencia.
+El caso conductor es el de Diego Montes, personaje inventado, que escribe un ensayo sobre las bibliotecas rurales. Ha importado sesenta referencias con un clic desde páginas y catálogos. Al pedir la bibliografía, aparece una autora con el nombre al revés, dos veces el mismo libro, un título en mayúsculas y un artículo que dice ser de una revista que no existe. Diego pensó que el programa lo comprobaba.
 
-El caso conductor es inventado. Ofelia Fuentes edita una guía de senderismo. Una lectora, Segunda, le escribe: «Tengo dislexia y déficit de atención; la guía me gusta, pero no logro encontrar la información cuando la necesito en la montaña». Ofelia imagina que se arregla con una tipografía especial. Descubrirá que el problema es otro: las rutas están redactadas en párrafos largos, los datos clave aparecen mezclados con anécdotas y no hay señales para volver al punto.
-
-Vas a producir `lista-neurodivergentes.md`: una lista de verificación editorial para lectores neurodivergentes, aplicada a un libro concreto, con lo que se cumple, lo que no y lo que habría que probar.
+Vas a producir una biblioteca de referencias con veinte entradas revisadas, etiquetadas y exportadas en un estilo de cita elegido, más un breve `registro-gestor.md` con los errores que corregiste.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Explicar qué significa neurodiversidad y usar un lenguaje respetuoso.
-2. Describir, sin estereotipos ni diagnósticos, barreras de lectura que pueden aparecer con dislexia, TDAH y autismo, entre otras.
-3. Distinguir las decisiones con respaldo razonable de las que se venden sin evidencia suficiente.
-4. Aplicar una lista de verificación a un libro y priorizar cambios.
-5. Diseñar una prueba con lectores del grupo, con consentimiento y pago o reconocimiento justo de su tiempo.
-6. Declarar los límites de las adaptaciones.
+1. Explicar qué hace un gestor de referencias y qué no hace.
+2. Capturar referencias por varias vías y saber cuál es más fiable.
+3. Revisar y corregir metadatos contra el documento.
+4. Organizar con colecciones, etiquetas, notas y adjuntos.
+5. Insertar citas en un procesador y cambiar de estilo sin reescribir.
+6. Detectar y fusionar duplicados sin perder datos.
+7. Exportar y respaldar tu biblioteca en un formato que puedas reutilizar.
 
 ## Por qué importa
 
-Una parte relevante de la población lee de maneras que el diseño estándar no previó. No se trata de un nicho: en cualquier aula, oficina o club hay personas con dificultades de lectura, de atención o de procesamiento, muchas sin diagnóstico y otras que no lo cuentan. Un libro que les obliga a gastar toda la energía en encontrar el renglón las expulsa sin que nadie se entere.
+La bibliografía es la parte del libro que más sufre con las prisas. Puntuación desigual, fechas que no cuadran, apellidos al revés: cualquier lector informado lo nota y deduce que el resto quizá se hizo igual. Un gestor permite que los datos se escriban una vez y se presenten como exija cada editorial. Y si el estilo cambia al final, no hay que rehacer cien notas a mano.
 
-El problema auténtico es que abundan las soluciones rápidas: tipografías «para disléxicos», colores mágicos, métodos que prometen curar. Editar con honestidad significa priorizar lo que ayuda a muchos, permitir ajustes, ofrecer alternativas, preguntar y no prometer.
+El riesgo contrario es la confianza ciega. Los metadatos automáticos vienen de páginas, catálogos y archivos de calidad muy distinta. Un error importado se multiplica en cada cita que generes.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Dislexia | Dificultad en reconocer y descodificar palabras | Pide texto legible y apoyo auditivo |
-| TDAH | Regulación de la atención | Pide estructura, señales y puntos de reentrada |
-| Autismo | Perfiles diversos de comunicación y procesamiento | Pide claridad y previsibilidad en algunos casos |
-| Sensibilidad visual | Molestia con brillo o patrones | Pide controlar fondo y contraste |
-| Personalización | Ajustes en manos del lector | Cubre necesidades distintas |
-| Participación | Consultar a quienes viven la barrera | Evita inventar soluciones |
+| Captura | El programa extrae datos de una página o identificador | Ahorra tecleo, no verifica |
+| Revisión | Comparar con el documento | Evita propagar errores |
+| Estilo | Un archivo de reglas presenta los datos | Cambiar de norma sin reescribir |
+| Organización | Colecciones y etiquetas | Recuperar por proyecto o tema |
+| Exportación | Formatos estándar | No quedar atrapado en un programa |
 
 ## La idea, paso a paso
 
-### Una variedad, no dos categorías
+### Qué es un gestor de referencias
 
-Imaginar una población «normal» y otra «con problema» es engañoso. Las capacidades de lectura, atención y procesamiento se distribuyen en grados, y muchas condiciones se solapan: una persona puede tener dislexia y TDAH; otra, autismo y una memoria excelente para datos. Las categorías diagnósticas ayudan a pedir apoyos y a investigar, pero no describen a una persona entera.
+Un **gestor de referencias** es un programa que guarda los datos de tus fuentes como registros estructurados (autor, título, fecha, etc.), permite adjuntar archivos y notas, y genera citas y bibliografías en distintos estilos, a menudo conectándose con tu procesador de textos. Zotero es uno de ellos, de código abierto; existen otros con funciones parecidas y condiciones distintas.
 
-**Consecuencia editorial.** No diseñes «para los disléxicos» como si fueran iguales. Diseña para que el libro sea legible, navegable y ajustable, y luego pregunta.
+Lo esencial es la separación entre **datos** y **presentación**. Tú guardas que el libro es de 2019 y de tal editorial. Que aparezca como (Apellido, 2019) o como nota al pie con la editorial entre paréntesis lo decide el estilo. Por eso, si el dato está bien y el estilo cambia, no hay que tocar el dato.
 
-**Límite de esta clase.** No sirve para identificar ni diagnosticar a nadie. Las observaciones de lectura no sustituyen una evaluación profesional.
+### Qué no hace
 
-### Dislexia
+No decide si una fuente es fiable. No sabe si el libro que importaste es la edición que leíste. No comprueba que la cita diga lo que dice la fuente. No protege del plagio: puedes insertar una referencia correcta bajo una frase copiada sin comillas. Y no escribe tus notas ni piensa por ti. Es un archivo muy bien ordenado.
 
-La **dislexia** es una dificultad específica y persistente en el aprendizaje de la lectura, que se manifiesta en problemas para reconocer palabras con precisión o fluidez y en la escritura, a pesar de enseñanza adecuada. La definición de la Asociación Internacional de Dislexia señala además que suele relacionarse con dificultades en el componente fonológico del lenguaje. No indica falta de inteligencia ni de esfuerzo.
+### Instalar y configurar
 
-En adultos puede verse como lectura lenta, esfuerzo alto, cansancio, evitación de leer en voz alta, errores al saltar renglones o confusión entre palabras parecidas. La idea popular de que la persona «ve las letras al revés» no explica la mayoría de los casos.
+Las instrucciones de instalación y las funciones cambian; consulta la documentación oficial vigente. En líneas generales necesitarás el programa, un complemento para el navegador que capture referencias y, si vas a citar mientras escribes, el complemento para tu procesador. La guía de inicio de Zotero describe el conector del navegador, los elementos con notas, archivos y enlaces, las colecciones y etiquetas, los complementos para Word, LibreOffice y Google Docs, y la sincronización.
 
-**Qué suele ayudar.** Texto alineado a la izquierda, sin justificar, para evitar espacios irregulares; líneas de longitud moderada; interlineado y espacio entre palabras generosos; párrafos cortos con separación visible; fondo que no deslumbre; evitar largos pasajes en mayúsculas o cursiva; audio sincronizado o disponible. Varias organizaciones, como la British Dyslexia Association, publican guías de estilo con recomendaciones de este tipo. Son orientaciones prácticas, con distinto grado de investigación detrás.
+Antes de cargar datos importantes, haz una prueba con tres referencias: captura, corrige, cita en un documento vacío y exporta. Así descubres problemas cuando aún son pequeños.
 
-**Sobre las tipografías especiales.** Se han diseñado fuentes con la base de las letras más pesada u otras formas para «ayudar» a la dislexia. Varios estudios controlados, por ejemplo con la fuente OpenDyslexic, no han hallado mejoras claras de velocidad o precisión frente a fuentes comunes bien espaciadas. Algunas personas las prefieren, y eso es razón para permitir elegirlas, no para afirmar que curan.
+### Cuatro vías de captura
 
-**Sobre el espaciado.** Un estudio de Marco Zorzi y colaboradores, publicado en 2012, halló que aumentar el espacio entre letras mejoraba la lectura en niños con dislexia en italiano y francés. Trabajos posteriores muestran resultados mixtos según edad, lengua y medida. Permitir ajustar el espaciado es barato y prudente; prometer un efecto, no.
+**Desde una página de catálogo o artículo**, con el botón del conector. Suele ser la más cómoda; la calidad depende de cómo la página declare sus datos.
 
-**Sobre los colores.** Las láminas y lentes de color tienen defensores y poca evidencia sólida de beneficio específico para la dislexia. Algunas personas con molestia visual prefieren fondos crema o grises; ofrécelo como comodidad.
+**Por identificador**: escribir un ISBN, un DOI, un identificador de PubMed o de arXiv. Según la documentación oficial, Zotero obtiene los datos de catálogos y registros como la Biblioteca del Congreso, WorldCat, CrossRef y PubMed. Es precisa para identificar el objeto, aunque los datos del registro pueden tener errores.
 
-### Trastorno por déficit de atención e hiperactividad
+**Desde un archivo PDF**: se añade el documento y el programa intenta recuperar los metadatos. Funciona bien con muchos artículos académicos y peor con informes, documentos escaneados y libros antiguos.
 
-El **TDAH** es una condición del neurodesarrollo que afecta, en distinta medida, a la regulación de la atención, la actividad y el control de impulsos. En la lectura puede aparecer como perder el hilo, releer mucho, saltar partes, dificultad para empezar o para parar, y a la vez una concentración intensa en lo que interesa.
+**A mano**: crear el elemento y escribir los campos. La documentación recomienda recurrir a ello solo cuando la fuente no está disponible en línea, pero a veces es lo correcto, por ejemplo para un documento de archivo o una entrevista.
 
-**Qué puede ayudar.** Capítulos y secciones cortos con títulos informativos; resúmenes breves al inicio que orienten; una idea principal por párrafo; datos clave destacados con moderación; márgenes para anotar; índices útiles; permitir leer en audio mientras se mueve. Cuidado con las páginas llenas de recuadros, colores e iconos que compiten: lo que a un diseñador le parece dinámico puede ser ruido.
+### Revisar: el paso que no se salta
 
-**Contraejemplo.** Cortar un razonamiento en veinte cajas para «mantener la atención» puede obligar a reconstruir la secuencia y cansar más.
+Tras cada captura, compara con el documento: tipo de elemento (libro, capítulo, artículo, web, documento), autores en el orden y la forma correctos, título exacto, mayúsculas, fecha, editorial y lugar, volumen, número y páginas, identificadores y dirección con fecha de consulta.
 
-### Autismo
+La documentación de Zotero advierte de errores habituales: nombres de revista incorrectos, autores ausentes o mal ordenados, nombres en mayúsculas. Y recomienda guardar los títulos con mayúscula solo inicial (sentence case) para que el estilo los transforme si hace falta.
 
-El **autismo** es un conjunto muy diverso de formas de comunicar, percibir y procesar. Muchas personas autistas leen con gran precisión, algunas desde muy temprano; otras tienen dificultades de comprensión con la ironía, los dobles sentidos o las intenciones implícitas; otras ninguna. No existe un lector autista tipo.
+![Secuencia de cinco pasos: capturar, revisar, organizar, citar en el texto y exportar la bibliografía](../../../assets/diagramas/clases/34-08-1.svg)
 
-**Qué puede ayudar a algunos.** Estructura previsible, instrucciones literales y completas, evitar ambigüedades innecesarias en textos informativos, anunciar cambios de tema, definir términos, evitar páginas con patrones visuales intensos. En ficción, la ambigüedad y la ironía son parte del arte; no las elimines. Un apoyo externo, como una guía de lectura, puede acompañar sin alterar la obra.
+El flujo muestra la vida de una referencia. Sostiene que la revisión va entre la captura y el uso, no al final, cuando ya se ha citado cuarenta veces. Deja de valer si se entiende como un recorrido de una sola vez: cada vez que consultas el documento puedes corregir un dato, y el cambio se refleja en las citas.
 
-**Lo que no hay que hacer.** Presentar a las personas autistas como incapaces de sentir o de empatizar. Es una idea extendida y dañina, discutida y rechazada por buena parte de las propias personas autistas y por investigaciones que distinguen formas de empatía y propone el llamado problema de la doble empatía, formulado por Damian Milton: la incomprensión es mutua entre personas con experiencias distintas.
+### Tipos de elemento
 
-### Otras diferencias
+El tipo determina qué campos existen y cómo se cita. Un capítulo de libro colectivo no es un libro: necesita autor del capítulo, título del capítulo, título del libro, editores y páginas. Un artículo de periódico no es un artículo de revista. Una tesis, un informe, una norma, una entrevista, una fotografía tienen sus propios campos. Si el programa puso el tipo equivocado, cámbialo y vuelve a revisar, porque algunos campos pueden quedar vacíos.
 
-La **discalculia** afecta a la comprensión de números y puede pesar en libros con muchas cifras: ayudan gráficos claros, unidades repetidas y comparaciones con referencias conocidas. La **dispraxia** o trastorno del desarrollo de la coordinación puede complicar manipular libros o dispositivos. Las diferencias en el procesamiento visual, la epilepsia fotosensible y las migrañas piden evitar parpadeos y patrones muy contrastados en contenidos digitales. Los trastornos del lenguaje del desarrollo afectan comprensión y expresión y merecen apoyos con profesionales.
+### Autores e instituciones
 
-### Las barreras antes que las etiquetas
+Separa nombre y apellidos en sus campos. En los nombres hispanos con dos apellidos, ambos van en el campo de apellidos; no dejes uno en el nombre. Para instituciones como autoras, usa el campo de un solo nombre, para que no se inviertan las palabras. Conserva las grafías que use el documento y anota variantes en una nota si afectan a la búsqueda.
 
-Una forma útil de pensar es partir de lo que cuesta, no de la categoría. Cuesta empezar, cuesta encontrar, cuesta mantener el renglón, cuesta recordar quién es, cuesta interpretar lo implícito, molesta la luz. Cada barrera tiene decisiones posibles y muchas coinciden entre condiciones distintas y con lectores sin ninguna: un título claro ayuda a quien tiene prisa y a quien se distrae.
+### Fechas y ediciones
 
-![Secuencia de cinco pasos que parte de una barrera descrita por lectores, elige una decisión, la aplica, la prueba con ellos y la ajusta](../../../assets/diagramas/clases/34-08-1.svg)
+Anota la fecha del ejemplar que consultaste. Si citas una reedición, puedes necesitar además el año original, según el estilo. Para páginas web, anota fecha de publicación o revisión si la hay y siempre la de consulta. No inventes: si no hay fecha, el estilo tiene una manera de decirlo.
 
-La figura parte de la barrera descrita por lectores y termina en declarar el alcance. Sostiene que la decisión se comprueba, no se supone. Deja de valer si se toma como protocolo de investigación clínica; es un método editorial para mejorar un objeto concreto.
+### Colecciones, etiquetas y notas
 
-### Diseño para todos y ajustes
+Las **colecciones** son como carpetas por proyecto o capítulo; en Zotero un mismo elemento puede estar en varias sin duplicarse. Las **etiquetas** describen temas o estados: «verificada», «pendiente», «sin ver». Las **notas** de cada elemento sirven para la evaluación, el código de la fuente y las citas con página. No conviertas las etiquetas en un segundo índice de cientos de términos: con pocas y bien definidas basta.
 
-El llamado diseño universal, o para todas las personas, propone construir desde el principio de modo que sirva al mayor número, y añadir ajustes para necesidades particulares. En educación, el grupo CAST ha desarrollado un marco, el diseño universal para el aprendizaje, que recomienda ofrecer varias formas de acceder, de expresarse y de implicarse.
+Haz que el código de fuente de tus notas coincida con algo del gestor (una etiqueta o el campo extra), para que la referencia y la nota se encuentren mutuamente.
 
-![Comparación entre una página impresa fija, un texto digital ajustable por el lector y un formato alternativo como audio o braille](../../../assets/diagramas/clases/34-08-2.svg)
+### Adjuntos
 
-La comparación separa lo que decide la editorial de lo que decide el lector. Sostiene que en papel hay que elegir bien, porque no se puede cambiar después, y que en digital lo más valioso es no bloquear los ajustes. Deja de valer si crees que un EPUB es accesible por serlo: si tiene imágenes con texto sin alternativa, tablas convertidas en fotos o un orden de lectura equivocado, no lo es.
+Puedes guardar el PDF o una captura de la página junto a la referencia. Cuida los derechos: guardar para tu estudio es distinto de compartir. Las bibliotecas de grupo y la sincronización pueden poner archivos en servidores; revisa las condiciones, el espacio disponible y quién ve los datos. No subas grabaciones ni documentos confidenciales a una biblioteca compartida sin permiso.
 
-### Digital accesible
+### Duplicados
 
-En un EPUB, las decisiones importantes son: encabezados marcados como tales y no solo en negrita; listas y tablas semánticas; texto alternativo que describa la función de cada imagen; idioma declarado para que los lectores de pantalla pronuncien; no fijar tamaños que impidan ampliar; no forzar colores que anulen el modo oscuro; índice navegable; metadatos que indiquen qué características de accesibilidad hay. La norma EPUB Accessibility 1.1 del W3C requiere metadatos como los modos de acceso, las características y los peligros, además de conformidad con las pautas WCAG 2 al menos en nivel A, recomendando el AA.
+Capturar la misma obra dos veces es común. Zotero marca posibles duplicados comparando título, DOI e ISBN y, si no basta, año y autor, y permite fusionarlos conservando colecciones y etiquetas. La fusión no es automática a ciegas: elige qué versión de cada campo es la correcta. Dos ediciones distintas de un libro no son duplicados aunque se parezcan.
 
-### Redacción que ayuda
+### Citar mientras escribes
 
-El diseño no compensa una prosa enmarañada. En textos informativos: sujeto y verbo cercanos, frases afirmativas en lugar de dobles negaciones, pasos numerados cuando son pasos, un término por concepto, ejemplos antes de las excepciones, y avisos antes de la acción, no después. «No pise la roca mojada antes de comprobar el apoyo» llega mejor que una frase que advierte del riesgo tras describir el paso.
+El complemento del procesador inserta una cita vinculada al registro. Añade el localizador (la página) en la ventana de inserción, no a mano en el texto, para que el estilo lo formatee. Si editas a mano el texto de una cita vinculada, el programa puede sobrescribirlo al actualizar. Para cambiar la redacción, usa las opciones de prefijo y sufijo.
 
-En ficción, la claridad no obliga a la simplicidad. Lo que se puede cuidar son los referentes, las voces reconocibles en el diálogo y las señales de tiempo, sin tocar la intención.
+La bibliografía se genera al final del documento y se actualiza. Antes de entregar, haz una copia del documento y desvincula las citas si la editorial lo pide, conservando siempre la versión con vínculos.
 
-### Priorizar con poco presupuesto
+### Elegir un estilo
 
-![Cuatro cuadrantes que cruzan cuánto respaldo tiene una medida con cuánto cuesta aplicarla para priorizar decisiones](../../../assets/diagramas/clases/34-08-3.svg)
+Un **estilo de cita** es un conjunto de reglas. Los hay de autor y año, de notas y bibliografía y numéricos. La elección depende de la disciplina, del público y de la editorial. Zotero usa un lenguaje de estilos abierto (CSL) y su guía de inicio habla de miles de estilos para revistas y editoriales, además de los grandes manuales. Verifica que el archivo de estilo que uses corresponda a la edición vigente del manual que te piden.
 
-La matriz cruza respaldo y coste. Sostiene que lo primero son las medidas baratas y bien fundadas, como la estructura y permitir ajustes, y que las caras y dudosas deben probarse antes. Deja de valer si se usa para justificar no hacer nada de lo caro y bien fundado: las versiones accesibles producidas con cuidado cuestan y son necesarias.
+![Comparación entre los datos guardados en el gestor y el estilo que los presenta en la cita o bibliografía](../../../assets/diagramas/clases/34-08-2.svg)
 
-### Participación: nada sobre nosotros sin nosotros
+La comparación separa los datos del estilo. Sostiene que una corrección de dato beneficia a todos los estilos y que cambiar de estilo no corrige un dato. Deja de valer en casos límite en los que un estilo exige información que no guardaste, como el año original o el número de la edición; entonces vuelve al documento.
 
-El lema de los movimientos de personas con discapacidad, «nada sobre nosotros sin nosotros», resume un principio de método. Quienes viven la barrera saben cosas que el equipo editorial no imagina. Invitarlas como asesoras o lectoras de prueba, pagarles o reconocerles el tiempo, preguntar cómo quieren ser nombradas y devolverles lo que se hizo con sus observaciones son parte del trabajo.
+### Exportar y no quedar atrapado
 
-Ten presente que la información sobre una condición es un dato sensible. Recógela solo si es necesaria, con consentimiento explícito, guárdala aparte y no la asocies a nombres en informes. Las leyes de protección de datos varían; esto no es asesoría jurídica.
+Exporta tu biblioteca periódicamente en formatos de intercambio como BibTeX, RIS o CSL JSON; Zotero documenta que puede importar estos y otros. Guarda una copia con los adjuntos si la función lo permite. Comprueba de vez en cuando que la copia se abre en un programa vacío. Las condiciones y funciones de cualquier gestor cambian; tus datos deben sobrevivir a la herramienta.
 
-### Representación en los contenidos
+### Cuando no quieres un programa
 
-La neurodiversidad también aparece dentro de los libros. Personajes que son solo su condición, que existen para enseñar algo a otros o que se «curan» al final reproducen ideas dañinas. Consultar lectores con la experiencia antes de publicar permite corregir.
+Para un libro con quince referencias, una tabla basta. Un gestor compensa cuando hay muchas, se reutilizan en varios proyectos o cambiará el estilo. Elegir no usarlo es legítimo si mantienes el mismo control: ficha, código, localizador y revisión.
 
-### Lo que no resuelve el diseño
+![Cuatro cuadrantes que cruzan la calidad de la fuente de metadatos con el peso de la referencia para decidir cuánto revisarla](../../../assets/diagramas/clases/34-08-3.svg)
 
-Una buena página no sustituye la enseñanza, los apoyos escolares, los ajustes en el trabajo ni la atención profesional. Tampoco garantiza que un libro interese. La adaptación quita obstáculos; no empuja a leer.
+La matriz calibra la revisión. Sostiene que la exigencia sube cuando el origen de los metadatos es dudoso y la referencia importa. Deja de valer si se usa para dejar sin revisar las referencias «de poco peso»: el lector no distingue, y un error en cualquiera resta confianza.
 
-### Cómo se nota una barrera cuando nadie la cuenta
+### Citas de fuentes que el programa no conoce
 
-Muchas personas no dirán que algo les cuesta. Por vergüenza, porque creen que les pasa a todos o porque han aprendido a rodearlo. Aun así, deja huellas que puedes observar sin intentar adivinar su causa.
+Entrevistas, documentos de archivo, correos y materiales propios exigen crear el elemento a mano y decidir qué campos usar. Escribe la descripción, la persona, la fecha, el archivo y la signatura en los campos que más se acerquen y completa en la nota lo que no quepa. Prueba cómo queda en el estilo elegido antes de usarlo veinte veces.
 
-Pierde el renglón y vuelve al principio del párrafo. Sigue con el dedo o con una tarjeta. Acerca o aleja la página. Lee la primera frase de cada sección y salta el resto. Pide que alguien le lea las instrucciones. Cierra el libro en las páginas densas y lo abre en las que tienen diálogo. Escribe mensajes sobre el contenido preguntando datos que están en el texto.
+### Anatomía de un registro
 
-Ninguna de estas conductas indica una condición concreta. Todas indican un punto donde el objeto puede mejorar. Anótalas como lo que son, comportamientos, y pregunta por ellas sin atribuirlas. «¿Qué buscabas cuando volviste atrás?» abre una conversación; «¿tienes dislexia?» la cierra y puede herir.
+Conviene mirar un registro por dentro una vez. Tiene un **tipo** que decide los campos; unos **creadores** con funciones (autor, editor, traductor, ilustrador); un **título** y a veces un título de contenedor (el libro que contiene el capítulo, la revista que contiene el artículo); datos de **publicación** (lugar, editorial, año, volumen, número, páginas); **identificadores**; **acceso** (dirección, fecha de consulta, biblioteca y signatura); y campos libres para notas y condiciones.
 
-### Lectura fácil: una herramienta específica
+La función del creador importa mucho. Si pones a un traductor como autor, la cita atribuirá la obra a quien la tradujo. Si omites al editor de un volumen colectivo, el lector no podrá hallarlo. Antes de aceptar un registro, pregunta de cada nombre qué hizo en esa obra y comprueba que la función coincide con la portada.
 
-La **lectura fácil** es un método de adaptación y redacción para que personas con dificultades de comprensión, por ejemplo por discapacidad intelectual, puedan entender un texto. Usa frases cortas con una sola idea, palabras habituales, apoyo de imágenes cuando ayudan, una disposición clara y, en sus pautas más conocidas, la revisión por personas del público al que se dirige antes de publicar. Hay guías europeas asociadas a la organización Inclusion Europe y normas nacionales en algunos países.
+### El capítulo dentro del libro
 
-No es lo mismo que lenguaje claro. El lenguaje claro busca que el destinatario habitual entienda y actúe; la lectura fácil responde a necesidades más específicas y sigue un proceso con validación. Tampoco es un resumen infantil: los adultos tienen derecho a textos con contenido adulto en una forma accesible.
+El caso que más errores produce es el capítulo de un libro colectivo. La parte que leíste la firma una persona y el volumen lo dirige otra. El registro correcto es de tipo capítulo: autor del capítulo, título del capítulo, título del libro, editores, páginas, editorial y año. Si capturas el libro entero y citas el capítulo, la referencia dirá que lo escribieron los editores.
 
-Para una editorial, una versión en lectura fácil es una obra distinta que se planifica: quién la adapta, quién la valida, qué se omite y cómo se avisa de que es una adaptación. Si la obra tiene derechos vigentes, hace falta autorización del titular salvo excepciones que la ley aplicable prevea.
+Cuando cites varios capítulos del mismo volumen, cada uno tiene su registro, con los datos del libro repetidos. Revisa que sean idénticos entre sí, porque una coma distinta en el título del volumen hará que la bibliografía muestre dos libros donde hay uno.
 
-### Audio y texto a la vez
+### Documentos institucionales y normas
 
-Escuchar mientras se ve el texto resaltado ayuda a algunas personas a mantener el lugar y a relacionar sonido y forma. En EPUB, la sincronización se puede implementar con superposiciones de audio; no todos los sistemas de lectura las soportan, así que hay que probar en los dispositivos que usará el público.
+Los informes, normas y documentos de organismos tienen autores colectivos, números de identificación y versiones. Anota el número o código del documento, la versión o fecha y la institución responsable. Si el organismo publica una versión nueva, la anterior sigue siendo la que citaste: no sustituyas el registro, crea otro y marca cuál usaste. Una afirmación apoyada en una versión antigua puede haber dejado de ser válida, y solo si sabes qué versión era podrás comprobarlo.
 
-La voz sintética ha mejorado y permite a muchos usar cualquier libro digital bien construido. Su calidad depende de la marca de idioma, de las abreviaturas y de cómo se escriben cifras y siglas. Un texto preparado para ser oído se revisa escuchándolo: los errores que la vista perdona, como una sigla que se lee como palabra, saltan al oído.
+### Obras antiguas y ediciones modernas
 
-### Atención y estímulo en productos digitales
+Para una obra clásica leída en una edición reciente, lo que consultaste es la edición moderna. Algunos estilos permiten indicar además el año original. Anota los dos datos aunque hoy no los necesites. Así el lector sabe qué texto viste y cuándo fue escrito. Si el texto difiere entre ediciones, dilo en una nota; no presentes las palabras de una edición modernizada como si fueran las del autor.
 
-Los libros interactivos, las aplicaciones y los cursos digitales añaden animaciones, sonidos, notificaciones y juegos. Para alguien con dificultades de atención o sensibilidad, pueden convertir la lectura en una competencia por su atención. La regla práctica es que todo movimiento se pueda detener, todo sonido se pueda silenciar y nada parpadee. Las pautas de accesibilidad web incluyen criterios sobre contenidos que se mueven y sobre destellos.
+### Contrastar con la portada y la página de créditos
 
-La gamificación, con puntos y rachas, motiva a algunos y agobia a otros, sobre todo cuando una racha perdida se vive como fracaso. Ofrecerla como opción apagable es más respetuoso que imponerla.
+El mejor árbitro de un registro es el documento mismo: la portada dice título, subtítulo y autor como los quiso presentar la editorial; la página de créditos dice año, edición, lugar, editorial e ISBN. Fotografía ambas cuando tengas el libro en la mano, con el permiso que corresponda, y guárdalas como adjunto. Semanas después, cuando surja una duda sobre una fecha, no tendrás que volver a la biblioteca.
 
-### Aulas, oficinas y clubes
+Desconfía de las diferencias entre portada y cubierta, porque las cubiertas simplifican títulos y omiten subtítulos. Manda la portada interior.
 
-El libro no basta si el entorno exige una sola manera. Un docente puede dar más tiempo, permitir audio, no obligar a leer en voz alta. Un club puede aceptar que alguien escuche y no hable, o enviar las preguntas antes. Una oficina puede distribuir los documentos en formatos editables. Muchas de estas medidas cuestan poco y favorecen a más personas que las previstas.
+### Trabajo compartido
 
-Los apoyos formales en educación y empleo, con sus derechos y procedimientos, dependen de la ley de cada país.
+Las bibliotecas de grupo permiten que varias personas añadan y editen. Antes de usarla, acordad quién revisa las entradas nuevas y con qué etiqueta se marcan las verificadas. Sin una norma, cada uno añadirá lo suyo y la biblioteca acumulará duplicados y campos inconsistentes. La documentación de detección de duplicados indica que la búsqueda automática se hace dentro de una sola biblioteca, de modo que entre la tuya y la de grupo puede haber repeticiones que no verás solo.
 
-### Preguntas frecuentes
+### Cuando importas una lista entera
 
-**¿Debe una editorial publicar una edición aparte para neurodivergentes?** A menudo es mejor mejorar la edición común y permitir ajustes. Las ediciones aparte pueden ser útiles en ciertos formatos, como lectura fácil o braille.
+Importar un archivo de referencias de otra persona es tentador y arriesgado. Sus errores pasan a ser tuyos y, además, tú no has leído esas obras. Importa a una colección separada, etiquétala como «ajena, sin ver» y traslada una a una las que consultes. Nunca generes la bibliografía de tu libro desde esa colección sin revisión.
 
-**¿Se puede certificar un libro como accesible?** En digital existen metadatos, evaluadores y programas de certificación. Di exactamente qué se comprobó, contra qué norma y en qué fecha, y evita la palabra «accesible» sin más.
+Lo mismo vale para las bibliografías que ofrecen algunas webs y asistentes. Antes de dar por bueno un título, verifica que existe en un catálogo y que sus datos coinciden. Las referencias inventadas tienen un aspecto impecable y suelen mezclar autores reales con títulos que no escribieron.
 
-**¿Qué hago si dos lectores piden cosas opuestas?** Es normal: uno prefiere fondo crema y otro blanco, uno más imágenes y otro menos. Por eso los ajustes en manos del lector importan tanto. En papel, elige lo que perjudique menos y explica la decisión.
+### Publicaciones retiradas y corregidas
 
-### Cómo se redacta un ítem de la lista
+Algunas publicaciones se retiran o se corrigen tras su aparición. Varios gestores y bases lo señalan, pero no todos ni siempre. Para las fuentes que sostienen afirmaciones centrales, busca antes de entregar si hay corrección o retirada en la página de la revista o del editor y anota la fecha de la comprobación en el registro. Citar un trabajo retirado sin advertirlo es un error que un lector especializado detecta enseguida.
 
-Una lista de verificación solo sirve si dos personas distintas pueden aplicarla y llegar a lo mismo. Eso obliga a escribir cada ítem como algo que se mira.
+### Flujo de trabajo semanal
 
-«El libro tiene buena tipografía» no es un ítem: es un juicio. «El texto corrido no está justificado» se puede comprobar. «Hay un título cada vez que cambia el tema» pide un criterio de qué es cambiar de tema, así que conviene precisarlo: «ningún apartado supera tres páginas sin un subtítulo». La cifra no es una ley científica; es el umbral que tu equipo decide y puede revisar.
+Reserva un rato fijo para el mantenimiento. Completa los registros marcados como pendientes, fusiona duplicados, revisa la colección de «sin ver» y decide qué hacer con cada elemento, y exporta la copia. Son veinte o treinta minutos que evitan una semana de limpieza al final, cuando la prisa hace que se acepten datos sin comprobar.
 
-Cada ítem lleva cuatro datos: qué se mira, dónde, qué se considera cumplido y por qué importa. El último evita que la lista se convierta en ritual. Si nadie sabe qué barrera resuelve un ítem, probablemente sobra.
+Un truco útil: antes de cerrar cada sesión de lectura, abre el registro de lo leído y añade dos líneas de evaluación en sus notas. Es el momento en que mejor recuerdas qué valía y qué no.
 
-Distingue además lo que se verifica leyendo de lo que se verifica con una herramienta o un dispositivo. El orden de lectura de un EPUB no se ve en la pantalla: se comprueba con un lector de pantalla o con un validador. Los validadores automáticos detectan una parte de los problemas; no pueden saber si un texto alternativo describe bien la imagen ni si las instrucciones se entienden. Necesitas revisión humana.
+### El gestor y el estilo de la editorial
 
-Por último, admite la respuesta «no aplica» y obliga a justificarla. Una novela sin imágenes no necesita texto alternativo en el interior, pero la cubierta sí puede necesitarlo en la ficha digital.
+Las editoriales suelen tener normas propias de cita: orden de elementos, uso de cursivas, abreviaturas, tratamiento de direcciones web. Pídelas antes de elegir estilo. Compara tres referencias de tipos distintos generadas por el programa con los ejemplos de la norma. Si difieren, decide si adaptas el estilo, si haces un ajuste final a mano en una copia sin vínculos o si acuerdas con la editorial una excepción. Deja escrito lo decidido para que la próxima edición no empiece de cero.
 
-### Qué hacer cuando las recomendaciones se contradicen
+### Qué datos pedir a una persona
 
-Encontrarás guías que recomiendan un tipo de letra y otras que recomiendan otro, fondos claros frente a oscuros, más o menos espacio. No las promedies sin pensar. Mira de dónde salen: una organización de usuarios suele reunir preferencias; un estudio controlado mide una tarea concreta; una empresa vende un producto. Ninguna fuente es inútil, pero cada una sostiene cosas distintas.
+Cuando la fuente es una entrevista, un correo o una fotografía cedida, los datos no vienen de un catálogo: los tienes que pedir. Nombre tal como quiere figurar, fecha, lugar o medio, soporte, condiciones de uso y persona que conserva el material. Anota en el registro qué consintió y qué no. Sin ese dato, meses después no sabrás si puedes citarla con nombre.
 
-Cuando la evidencia no decide, decide la posibilidad de elegir. Si el soporte lo permite, deja el ajuste en manos del lector. Si no lo permite, escoge una solución sobria, explica por qué y recoge quejas y comentarios para la siguiente edición.
+Para una fotografía cedida, además del titular, pide el título o la descripción, la fecha aproximada y, si la sabe, quién la hizo. La persona que la conserva no siempre es quien tiene derecho a autorizar su publicación. Esa distinción se desarrolla en la clase sobre derechos de uso.
 
-### El costo de no hacerlo y el costo de hacerlo mal
+### Las direcciones web y el enlace que desaparece
 
-A veces la accesibilidad se discute solo como gasto. Conviene contar las dos columnas. Hacerlo cuesta horas de diseño, pruebas, descripciones de imágenes y, en ciertos formatos, producción aparte. No hacerlo cuesta lectores que no pueden usar el libro, instituciones que no lo adquieren porque exigen requisitos, reclamaciones y, en algunos mercados, incumplimientos legales cuya existencia y alcance hay que verificar.
+Una referencia en línea necesita dirección y fecha de consulta, pero las direcciones cambian. Prefiere identificadores persistentes como el DOI cuando existan, porque apuntan al objeto y no a una ubicación concreta. Para lo demás, guarda una captura o copia en el propio registro cuando sea lícito y comprueba antes de entregar que los enlaces siguen abriendo lo que abriste. Un enlace roto no invalida tu consulta, pero deja al lector sin modo de comprobarla.
 
-Hacerlo mal también cuesta. Un texto alternativo que dice «imagen» en cada figura es peor que una descripción breve y útil, porque el lector de pantalla se detiene para no decir nada. Una etiqueta de encabezado puesta solo para agrandar una frase rompe la navegación. Una versión «accesible» separada que se actualiza con meses de retraso deja a sus usuarios con la edición anterior.
+Si el enlace lleva parámetros de seguimiento o una sesión personal, límpialo: deja la dirección que otra persona pueda abrir. Verifica que al quitar parámetros siga llevando al mismo documento.
 
-La manera más barata de hacerlo bien es empezar pronto. Si el manuscrito llega con estilos de encabezado consistentes, las imágenes con su descripción redactada por quien sabe qué muestran y las tablas como tablas, la producción accesible cuesta mucho menos que si se reconstruye al final. Por eso la lista de esta clase debería viajar hacia atrás en la cadena: a las instrucciones para autores y a las plantillas.
+### Sincronizar, compartir y privacidad
 
-### Describir una imagen para quien no la ve
+La sincronización es cómoda para trabajar en dos aparatos, pero implica que datos y quizá archivos se guardan en servidores de terceros. Antes de activarla, pregunta qué hay en tu biblioteca: notas con nombres de testigos, copias de documentos restringidos, fotografías privadas. Puedes dejar esos adjuntos fuera de la sincronización o guardarlos aparte y enlazarlos. Las opciones disponibles varían, así que consulta la documentación vigente.
 
-El texto alternativo no es un pie de foto ni un inventario. Contesta qué función cumple la imagen en ese lugar. La misma fotografía de un puente puede necesitar «puente viejo de piedra, inicio de la ruta» en una guía, y «arcos irregulares de piedra reparados con ladrillo» en un libro sobre técnicas de construcción.
+Si entregas tu biblioteca a la editorial o a un colaborador, revisa antes las notas. Las anotaciones personales, con dudas o juicios sobre personas, no deberían viajar sin que lo decidas.
 
-Si la imagen es compleja, como un mapa o un gráfico, el texto alternativo resume la conclusión y una descripción más larga ofrece los datos, en el cuerpo o enlazada. Si es puramente decorativa, se marca como tal para que el lector de pantalla la omita. Quien mejor sabe qué quiso mostrar la imagen suele ser la autora, así que pide las descripciones junto con las ilustraciones y revísalas con la misma atención que el texto.
+### Comprobar la bibliografía impresa
+
+Antes de entregar el manuscrito, imprime o visualiza la bibliografía entera y léela de principio a fin como si no fuera tuya. Busca repeticiones, mayúsculas sueltas, fechas imposibles, apellidos duplicados, lugares de edición faltantes y direcciones que se cortan mal. Comprueba que cada obra citada en el texto está en la lista y que la lista no incluye obras que no se citan, salvo que hayas decidido ofrecer una bibliografía de consulta.
+
+Pide a otra persona que escoja cinco referencias al azar y las localice con los datos impresos. Si no lo logra en pocos minutos, falta información, y es preferible saberlo antes de que lo descubra un lector.
+
+### Qué guardar sobre cómo llegaste a la fuente
+
+Los datos bibliográficos dicen qué es la obra; también conviene saber cómo la encontraste y dónde la viste. Un campo de nota con la consulta, la biblioteca o la web de origen y la fecha te permite repetir el camino y explica por qué un registro es como es. Si el dato vino de una reproducción digital con defectos, anótalo, para no atribuir al autor lo que puede ser un error de la copia.
+
+Esta información no suele aparecer en la bibliografía publicada, pero alimenta el dossier de documentación y la trazabilidad, que se tratan en las últimas clases del bloque.
+
+### Límites de la automatización
+
+Cada mejora de los programas reduce el tecleo y puede aumentar la sensación de que todo está hecho. Los sistemas que extraen datos de un PDF o proponen referencias a partir de un texto son útiles como borrador. El dato que importa es el que tú has visto en el documento. Si una herramienta propone una referencia que no puedes abrir, no entra. Y si el programa cambió automáticamente una fecha o un nombre al actualizar un registro, revisa el cambio antes de aceptarlo.
+
+### Una prueba de salud de la biblioteca
+
+Cada cierto tiempo, hazte cinco preguntas sobre tu biblioteca. ¿Cuántas entradas no tienen fecha? ¿Cuántas carecen de autor o institución? ¿Cuántas están sin verificar? ¿Cuántas tienen el tipo «documento» o «página web» siendo otra cosa? ¿Cuándo hiciste la última exportación y la abriste? Las respuestas se obtienen ordenando columnas, y en pocos minutos revelan dónde está el trabajo pendiente.
+
+No persigas la perfección absoluta en entradas que nunca usarás. Sí en las que sostienen el libro. Un criterio escrito, por ejemplo «toda referencia citada tiene autor, fecha, tipo correcto y localizador», convierte la revisión en algo que se puede comprobar, no en un sentimiento de que todo está más o menos bien.
+
+### Cuándo conviene crear la ficha desde el documento
+
+A veces corregir un registro importado cuesta más que hacerlo desde cero. Si más de dos campos están mal, el tipo es erróneo o el registro mezcla datos de dos obras, borra y crea uno nuevo con el documento delante. Arrastrar un registro dañado deja restos que reaparecen en la bibliografía, como un lugar de publicación que pertenece a otra edición o un autor de más.
+
+Antes de borrar, comprueba que no está vinculado a citas en tu documento; si lo está, edita el registro en lugar de eliminarlo para no romper los vínculos.
+
+### Cambiar de herramienta sin perder el trabajo
+
+Puede que dentro de unos años uses otro programa o que tu editorial pida otro formato. Haz de vez en cuando una exportación de tu biblioteca a un formato de intercambio común y comprueba que se abre en otra herramienta o, al menos, en un editor de texto. Revisa qué se conserva: los datos básicos suelen viajar mejor que las notas, las etiquetas o los adjuntos. Guarda los adjuntos con nombres reconocibles para que no dependan del programa. Si descubres que algo se pierde, decide ahora cómo conservarlo, cuando todavía tienes tiempo y memoria para reconstruirlo.
+
+También conviene anotar, en un documento aparte y breve, las convenciones que has usado: qué significan tus colecciones y etiquetas, qué estilo de cita elegiste y por qué, y qué campos rellenas de forma especial. Quien herede la biblioteca, o tú mismo más adelante, sabrá interpretarla sin adivinar. Esa media página vale más que cualquier función avanzada.
 
 ## Ejemplo guiado
 
-### Caso 1: la guía de senderismo
+Diego arregla su biblioteca. Todo es inventado.
 
-Ficha original ficticia:
+**Paso 1.** Ordena por título y encuentra dos entradas de «Bibliotecas en el campo». Una es la edición de 2004 y otra la de 2012 revisada: no son duplicados. Las deja ambas, con la edición en su campo.
 
-> «La ruta de la Quebrada del Cóndor, que muchos prefieren en otoño por sus colores, parte del puente viejo, al que se llega tomando el camino de tierra, y aunque no es difícil, se recomienda llevar agua porque en el segundo tramo, pasado el molino, donde según cuentan vivió un ermitaño, no hay fuentes y la pendiente aumenta durante casi una hora».
+**Paso 2.** Busca autores con nombre y apellidos cambiados: «Gil, María del Carmen» aparece como «Carmen, María del Gil». Corrige.
 
-**Paso 1, barrera.** Segunda explica que necesita encontrar en la montaña, con cansancio y poca luz, cuánto falta, dónde hay agua y qué es peligroso.
+**Paso 3.** Un artículo atribuido a la «Revista de Estudios Rurales Avanzados» no aparece en ningún catálogo. La referencia venía de una web de terceros. Va a la etiqueta «sin verificar» y no la cita hasta verla.
 
-**Paso 2, decisiones.** Ficha de datos arriba, narración después, instrucciones en pasos, avisos antes de la acción, mapa con texto alternativo en la versión digital.
+**Paso 4.** Un informe importado como «página web» es un informe de una institución. Cambia el tipo y añade número de informe y año.
 
-**Paso 3, versión nueva.**
+**Paso 5.** Elige un estilo de notas porque su editorial lo pide. Inserta tres citas con página. Cambia después a autor y año en una copia para comprobar que no se rompe nada.
 
-> **Quebrada del Cóndor**
-> Inicio: puente viejo (camino de tierra).
-> Dificultad: baja; segundo tramo, pendiente fuerte.
-> Agua: llévala desde el inicio. No hay fuentes después del molino.
->
-> 1. Cruza el puente viejo.
-> 2. Sigue hasta el molino.
-> 3. Antes de seguir, comprueba tu agua.
-> 4. Sube durante cerca de una hora.
->
-> Historia: se cuenta que en el molino vivió un ermitaño.
+| Entrada | Error detectado | Corrección | Cómo se comprobó |
+| --- | --- | --- | --- |
+| R04 | Autora invertida | Nombre y apellidos en sus campos | Portada del libro |
+| R11 | Título en mayúsculas | Mayúscula solo inicial | Portada y catálogo |
+| R17 | Tipo equivocado | Informe en lugar de web | Cabecera del documento |
+| R23 | Revista inexistente | Etiqueta «sin verificar» | Catálogos consultados |
+| R31 y R32 | Misma edición duplicada | Fusión con datos de la portada | Comparación de páginas |
 
-**Paso 4, probar.** Segunda y otra lectora encuentran los datos de agua y pendiente sin releer. La segunda pide que el número de página de la ruta aparezca en el índice por dificultad.
+Antes, la bibliografía tenía 60 entradas; después, 54, con seis retiradas o marcadas. Es más corta y mucho más fiable.
 
-**Paso 5, declarar.** La nueva ficha facilita localizar información. No está probada en terreno con más personas ni con poca luz.
+**Qué aprende Diego de sus errores.** Los agrupa por origen: casi todos los de nombres vinieron de una misma web de terceros; los de fecha, de registros de librerías; los de tipo, de documentos PDF. Decide que desde esa web no capturará más y que todo PDF institucional se revisará campo por campo. Anota la regla al principio de `registro-gestor.md`. La siguiente tanda de veinte referencias tiene tres errores en lugar de once.
 
-### Caso 2: una promesa que se retira
+**La comprobación final.** Antes de exportar, pide a una compañera que localice cinco entradas con los datos de la bibliografía. Encuentra cuatro enseguida; la quinta carece de lugar de edición y la biblioteca. Diego completa el registro y vuelve a generar la lista. No la corrige a mano en el documento, para que la próxima actualización no deshaga el arreglo.
 
-Una contracubierta ficticia dice: «Tipografía especial que elimina la dislexia». Nicanor Retamal pide la fuente y no la hay. La cambia por: «Texto alineado a la izquierda, párrafos cortos y versión en audio», que describe lo que el libro ofrece.
-
-### Caso 3: un manual de oficina con muchas cajas
-
-Marcial Fuentes, editor ficticio, recibe un manual de incorporación lleno de recuadros de colores, iconos y consejos al margen. Un empleado que participa en la prueba dice: «No sé qué es obligatorio».
-
-**Análisis.** La barrera es de jerarquía: todo parece igual de importante. No hace falta conocer la razón por la que a él le cuesta.
-
-**Decisiones.** Dos niveles visuales y no cinco: lo que hay que hacer, en el cuerpo, con pasos numerados; lo opcional, en una sección final titulada como tal. Los iconos se reducen a uno, el de aviso, acompañado siempre de la palabra «Aviso» para no depender del dibujo ni del color.
-
-**Prueba.** Tres personas buscan qué deben entregar el primer día. En la versión original, dos dudan entre dos cajas. En la nueva, las tres lo encuentran. La muestra es mínima y no permite afirmar cuánto tiempo se ahorra.
-
-**Lo que se declara.** El manual mejora la localización de obligaciones en esta prueba. No se ha probado con lector de pantalla; se programa esa comprobación antes de distribuir la versión digital.
+Un segundo caso: una autora importa un libro antiguo por identificador y el programa le devuelve la fecha de una reimpresión moderna. La cita diría que escribió en un año en que ya había muerto. Comparando con la portada de su ejemplar, anota la edición consultada y el año original en el campo correspondiente.
 
 ## Práctica
 
-**Materiales:** un libro impreso o digital, la lista base que construirás, un lector electrónico o aplicación de lectura y, si es posible, dos personas que quieran probar.
+**Materiales:** un gestor de referencias (o una tabla), veinte fuentes, el documento donde vayas a citar y los originales o copias; dos a tres horas.
 
-**Tiempo total aproximado:** tres horas.
+**Paso 1 (20 minutos).** Instala y prueba con tres referencias de tipos distintos.
 
-**Paso 1 (30 minutos).** Redacta doce ítems verificables en cuatro grupos: legibilidad, estructura y navegación, redacción, formatos y ajustes. Cada ítem se responde con sí, no o no aplica.
+**Paso 2 (40 minutos).** Captura diecisiete más por al menos tres vías distintas.
 
-**Paso 2 (45 minutos).** Aplica la lista a un libro. Anota la página de cada incumplimiento.
+**Paso 3 (40 minutos).** Revisa cada una contra su documento y anota los errores en `registro-gestor.md`.
 
-**Paso 3 (20 minutos).** Clasifica cada hallazgo en la matriz de respaldo y coste.
+**Paso 4 (20 minutos).** Crea dos colecciones y cuatro etiquetas y aplica.
 
-**Paso 4 (30 minutos).** Rehaz una página con tres cambios prioritarios.
+**Paso 5 (20 minutos).** Fusiona duplicados y marca las no verificadas.
 
-**Paso 5 (45 minutos).** Si hay lectores voluntarios, con consentimiento, pide que busquen tres datos en la versión original y en la nueva, en distinto orden. No preguntes su diagnóstico: basta que quieran participar y digan qué les cuesta.
+**Paso 6 (30 minutos).** Cita cinco en un documento, genera bibliografía en el estilo elegido, exporta en un formato abierto y ábrelo en otro lugar.
 
-**Paso 6 (10 minutos).** Declara lo que la lista no cubre.
+**Qué mirar al terminar.** Compara la bibliografía generada con dos o tres ejemplos de la norma que pide tu editorial. Si algo difiere, decide si el problema está en el dato, en el tipo de elemento o en el estilo, y corrige donde corresponda. Anota cuál fue el origen; la próxima vez lo encontrarás antes.
 
-**Entregables:** `lista-neurodivergentes.md` con ítems, resultados, página antes y después y límites.
+**Entregables:** archivo exportado de la biblioteca, documento con citas y bibliografía, y `registro-gestor.md`.
 
 ## Ejercicios
 
-**1. Verificable.** Convierte «que sea claro» en un ítem comprobable. *Criterio de aceptación:* dos personas responderían igual. *Pista:* define qué se mira y dónde.
+**Ejercicio 1.** Clasifica cinco fuentes en su tipo de elemento. Criterio: justificas el capítulo frente al libro y el informe frente a la web. Pista: mira quién firma la parte que usas.
 
-**2. Respetar la preferencia.** Redacta cómo preguntarías por el nombre que la persona prefiere usar para su condición. *Criterio de aceptación:* no presupone ni obliga a declarar. *Solución comentada:* «Si quieres contarnos algo sobre tu forma de leer, usaremos las palabras que elijas».
+**Ejercicio 2.** Captura el mismo libro por identificador y desde un catálogo y compara. Criterio: anotas diferencias y decides cuál es correcta con la portada.
 
-**3. Avisos antes.** Reescribe tres instrucciones donde la advertencia llega tarde. *Criterio de aceptación:* el aviso precede a la acción. *Pista:* busca «porque», «ya que».
+**Ejercicio 3.** Corrige un nombre institucional mal invertido. Criterio: la cita generada ya no lo parte.
 
-**4. Barrera sin etiqueta.** Describe cinco barreras de un libro sin mencionar ninguna condición. *Criterio de aceptación:* cada una tiene una decisión posible. *Pista:* «cuesta encontrar».
+**Ejercicio 4.** Cambia el estilo en una copia del documento. Criterio: dices qué cambió y qué dato faltaba. Solución: suele faltar edición o año original.
 
-**5. Evidencia.** Evalúa «el color azul mejora la comprensión». *Criterio de aceptación:* dices qué pedirías y cómo lo presentarías. *Solución comentada:* ofrecerlo como opción de fondo sin afirmar el efecto.
+**Ejercicio 5.** Exporta y vuelve a importar en una biblioteca vacía. Criterio: enumeras qué se conservó y qué no.
 
-**6. EPUB.** Enumera cinco comprobaciones técnicas. *Criterio de aceptación:* todas se pueden verificar abriendo el archivo. *Pista:* idioma, alternativas, orden, índice, ajuste de texto.
-
-**Revisión con la persona que preguntó.** En el caso de la guía, Ofelia devuelve a Segunda la ficha nueva y le explica qué se cambió, qué no y por qué. No le pide que la apruebe como representante de nadie: le pregunta si ahora encuentra lo que buscaba y qué le sigue estorbando. Cierra así el círculo y evita que la consulta sea solo una extracción de opiniones. Si algún cambio no puede hacerse en esta edición, lo dice con franqueza y deja anotado cuándo se volverá a mirar.
-
-Haz lo mismo con tu propia lista: marca qué ítems quedaron sin aplicar, quién es responsable de cada uno y qué se necesita para resolverlo. Un incumplimiento sin responsable ni fecha suele repetirse en la siguiente edición, aunque todo el equipo recuerde haberlo detectado. Archiva la lista junto a los archivos del libro para que quien haga la reimpresión o la versión digital la encuentre sin tener que preguntar.
+**Ejercicio 6.** Redacta las reglas de etiquetas de tu proyecto en cinco líneas. Criterio: cada etiqueta tiene una definición única.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Creer que una fuente resuelve la dislexia | Solución fácil muy difundida | Cuidar espaciado y ofrecer ajustes y audio |
-| Diseñar sin preguntar a lectores del grupo | Se supone la necesidad | Consultar y reconocer su tiempo |
-| Llenar de recuadros «para la atención» | Se confunde estímulo con ayuda | Jerarquía sobria y constante |
-| Quitar ironía y ambigüedad en ficción | Se estereotipa al lector autista | Conservar la obra y ofrecer apoyo externo |
-| Bloquear tamaños en digital | Control de la apariencia | Permitir ajustes |
-| Pedir diagnóstico para probar | Se busca certeza | Preguntar por barreras, con consentimiento |
-| Presentar la adaptación como cura | Publicidad | Describir lo que ofrece |
+| Bibliografía con mayúsculas raras | Títulos importados sin revisar | Mayúscula inicial y revisión |
+| Autora invertida | Campo único o mal separado | Separar nombre y apellidos |
+| Mismo libro dos veces | Captura repetida | Fusionar, sin unir ediciones distintas |
+| Página pegada a mano | Cita no vinculada | Usar el campo de localizador |
+| Cambios que se sobrescriben | Edición manual del campo | Usar prefijo y sufijo |
+| Biblioteca perdida | Sin copia | Exportación periódica |
 
-El más grave es recoger datos de salud sin necesidad ni protección. El segundo, prometer mejoras que no se han probado a familias que buscan ayuda.
+El más serio es citar lo que se importó y no se vio. El gestor vuelve verosímil cualquier referencia: con formato perfecto, una obra inexistente parece real. La etiqueta «sin verificar» y la regla de no citar lo no visto lo evitan.
 
-Si al repasar esta tabla reconoces alguno de los errores en un libro ya publicado, no lo escondas: anótalo en la ficha de la obra, corrige lo que se pueda en los archivos digitales, que admiten actualización, y deja el resto para la reimpresión. Cuando el fallo afecte a la comprensión de una instrucción o de un aviso de seguridad, no esperes a la siguiente edición y coméntalo con quien tenga responsabilidad sobre el producto. Explica también a los lectores que preguntaron qué se ha hecho y qué queda pendiente, con palabras llanas y sin prometer plazos que no controlas. Una respuesta honesta y parcial genera más confianza que una disculpa genérica seguida de silencio, y deja abierta la posibilidad de que vuelvan a avisar cuando encuentren otra barrera.
-
-La próxima obra del catálogo es la oportunidad de aplicar todo esto desde el primer borrador.
-
-Fecha lo que decidiste sobre la accesibilidad y la lectura, y revísalo con personas que usen otros apoyos antes de darlo por resuelto.
+El segundo es confiar en que el estilo seleccionado es exactamente el que pide la editorial. Lee sus normas y compara dos o tres referencias generadas antes de dar por buena la bibliografía entera.
 
 ## Autoevaluación
 
-1. ¿Qué quiere decir el término neurodiversidad?
+1. ¿Qué diferencia hay entre datos y estilo?
 
 <details><summary>Respuesta</summary>
 
-La variedad de formas de funcionar del cerebro humano. Invita a no reducir toda diferencia a un fallo, sin negar que haya barreras que piden apoyos.
+Los datos describen la fuente y se corrigen una vez; el estilo define cómo se muestran en citas y bibliografía y se puede cambiar.
 
 </details>
 
-2. ¿Qué se sabe de las tipografías para disléxicos?
+2. ¿Por qué revisar tras importar?
 
 <details><summary>Respuesta</summary>
 
-Varios estudios no hallaron mejoras claras frente a fuentes comunes bien espaciadas. Pueden ofrecerse como preferencia, sin prometer resultados.
+Los metadatos pueden venir incompletos o erróneos y el programa no los comprueba.
 
 </details>
 
-3. ¿Por qué un párrafo alineado a la izquierda puede ayudar?
+3. ¿Qué vías de captura existen?
 
 <details><summary>Respuesta</summary>
 
-Evita los espacios irregulares entre palabras de la justificación y deja un borde que facilita encontrar el renglón siguiente.
+Desde la página con el conector, por identificador, desde un PDF y a mano.
 
 </details>
 
-4. ¿Cuál es el problema de la doble empatía?
+4. ¿Cuándo dos entradas parecidas no son duplicados?
 
 <details><summary>Respuesta</summary>
 
-La propuesta de que la dificultad de comprensión entre personas autistas y no autistas es mutua, y no un déficit de un solo lado.
+Cuando son ediciones, traducciones o formatos distintos.
 
 </details>
 
-5. ¿Qué exige EPUB Accessibility 1.1 sobre metadatos?
+5. ¿Dónde pones la página de una cita?
 
 <details><summary>Respuesta</summary>
 
-Que la publicación incluya modos de acceso, características de accesibilidad y peligros, además de cumplir WCAG 2 al menos en nivel A.
+En el campo de localizador al insertarla, para que el estilo la formatee.
 
 </details>
 
-6. ¿Cómo priorizarías con poco presupuesto?
+6. ¿Para qué exportar en formatos abiertos?
 
 <details><summary>Respuesta</summary>
 
-Primero lo barato y bien fundado: estructura, contraste, alineación y permitir ajustes. Lo caro y dudoso, solo tras probarlo.
+Para conservar los datos aunque cambie o desaparezca la herramienta.
 
 </details>
 
-7. ¿Qué no puede hacer un buen diseño?
+7. ¿Cómo tratas un documento de archivo?
 
 <details><summary>Respuesta</summary>
 
-Sustituir enseñanza, apoyos, atención profesional ni garantizar el interés.
+Creando el elemento a mano con descripción, fecha, archivo y signatura, y probando cómo sale en el estilo.
+
+</details>
+
+8. ¿Qué no puede hacer un gestor?
+
+<details><summary>Respuesta</summary>
+
+Evaluar la fiabilidad, comprobar que la cita es fiel ni evitar el plagio.
 
 </details>
 
@@ -382,65 +395,70 @@ Sustituir enseñanza, apoyos, atención profesional ni garantizar el interés.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Neurodiversidad | neurodiversity | Variedad de formas de funcionar del cerebro |
-| Neurodivergente | neurodivergent | Persona cuyo funcionamiento difiere del patrón más frecuente |
-| Dislexia | dyslexia | Dificultad específica y persistente para leer con precisión y fluidez |
-| TDAH | ADHD | Condición que afecta la regulación de atención y actividad |
-| Autismo | autism | Forma diversa de comunicar, percibir y procesar |
-| Discalculia | dyscalculia | Dificultad específica con los números |
-| Diseño universal | universal design | Diseñar desde el inicio para el mayor número de personas |
-| Alineación a la izquierda | left alignment | Margen derecho irregular y espacios uniformes |
-| Texto alternativo | alternative text | Descripción que sustituye una imagen para quien no la ve |
-| Audio sincronizado | media overlay | Narración ligada al texto que se va resaltando |
+| Gestor de referencias | reference manager | Programa que guarda fuentes y genera citas |
+| Metadatos | metadata | Datos que describen un documento |
+| Estilo de cita | citation style | Reglas para presentar citas y bibliografía |
+| Identificador | identifier | Código como ISBN o DOI que señala un objeto |
+| Colección | collection | Agrupación de referencias en el gestor |
+| Etiqueta | tag | Palabra que marca tema o estado |
+| Duplicado | duplicate | Dos entradas del mismo documento |
+| Exportación | export | Guardar los datos en un formato reutilizable |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `lista-neurodivergentes.md`: lista de verificación aplicada a un libro.
+Entrega la biblioteca exportada con veinte entradas revisadas y etiquetadas, el documento con citas en un estilo elegido y el `registro-gestor.md`.
 
-Lista de verificación de la propia lista:
+Lista de verificación:
 
-- Ítems verificables y agrupados.
-- Aplicada con páginas concretas.
-- Hallazgos priorizados por respaldo y coste.
-- Página antes y después.
-- Consulta a lectores con consentimiento, o declaración de que no la hubo.
-- Sin lenguaje estigmatizante ni promesas.
+- Cada entrada se cotejó con el documento o se marca como no verificada.
+- Los tipos de elemento son correctos.
+- Las etiquetas tienen definición.
+- La bibliografía se genera sin editarla a mano.
+- Existe una exportación en formato abierto.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Consejos genéricos sin aplicar a un libro |
-| Suficiente | Lista verificable aplicada y priorizada |
-| Sólido | Además, prueba con lectores, ajusta y declara límites |
+| Insuficiente | Importaciones sin revisar ni estilo. |
+| Suficiente | Veinte entradas revisadas, etiquetadas y exportadas. |
+| Sólido | Además, registro de errores, duplicados resueltos y prueba de cambio de estilo. |
 
 ## Límites
 
-No es una guía clínica ni de diagnóstico. Las evidencias sobre ayudas de diseño son desiguales y dependen de la lengua, la edad y la persona. Las obligaciones legales de accesibilidad, por ejemplo para publicaciones digitales, varían según la jurisdicción y el calendario; en la Unión Europea existe una norma sobre requisitos de accesibilidad de productos y servicios que alcanza a los libros electrónicos, pero su aplicación concreta debe verificarse vigente con asesoría.
+Las funciones, los precios, el espacio de sincronización y las condiciones de Zotero y de otros programas cambian; verifica su vigencia en la documentación oficial. Los manuales de estilo tienen ediciones distintas. Los libros, revistas y personas del caso son inventados.
 
-Las preferencias de lenguaje sobre identidad cambian y varían. Si usas inteligencia artificial para adaptar textos, revisa que no altere el sentido ni invente datos, y no introduzcas información de salud de nadie. En derechos, las versiones accesibles se producen bajo las condiciones de la ley aplicable.
+No compartas bibliotecas que contengan datos personales o copias sin permiso; los derechos y la privacidad dependen de la ley aplicable y esto no es asesoría legal. Las funciones de inteligencia artificial que proponen referencias pueden inventarlas; declara su uso y verifica cada una. Si publicas bibliografías en formato digital, comprueba que sean legibles con lector de pantalla y que los enlaces tengan texto comprensible.
+
+### Preguntas frecuentes
+
+**¿Se puede empezar con un gestor a mitad del libro?** Sí. Migra primero las referencias que ya has citado, revisándolas, y después el resto cuando las uses.
+
+**¿Qué hago si el estilo de mi editorial no existe en el programa?** Usa el más cercano y ajusta al final, o pide a alguien que adapte el archivo de estilo. Anota la diferencia.
+
+**¿Sirve para libros impresos antiguos?** Sí, con entrada manual cuidadosa y añadiendo en una nota la biblioteca y la signatura del ejemplar.
+
+**¿Cuánto debo revisar si tengo cientos de referencias?** Prioriza por uso: primero las citadas en el manuscrito, luego las que sostienen afirmaciones centrales y por último el resto. Lo que no hayas revisado y no cites puede quedarse fuera del libro sin culpa.
+
+**¿Y si dos personas usan programas distintos?** Acordad un formato de intercambio, por ejemplo RIS o BibTeX, y una sola biblioteca de referencia que sea la que manda. Las copias deben ser de consulta, no de edición.
 
 ## Fuentes
 
-- W3C, EPUB Accessibility 1.1, https://www.w3.org/TR/epub-a11y-11/. Qué respalda: requisitos de conformidad y metadatos de accesibilidad. (oficial, consultada el 2026-12-26)
-- W3C, Web Content Accessibility Guidelines 2.2, https://www.w3.org/TR/WCAG22/. Qué respalda: contraste y espaciado ajustable. (oficial, consultada el 2026-12-26)
-- International Dyslexia Association, definición de dislexia. Qué respalda: la caracterización de la dificultad. (sugerida, no consultada en esta versión)
-- British Dyslexia Association, *Dyslexia Style Guide*. Qué respalda: recomendaciones de presentación del texto. (sugerida, no consultada en esta versión)
-- Marco Zorzi y otros, estudio sobre espaciado entre letras y dislexia en *PNAS*, 2012. Qué respalda: un efecto observado en niños en italiano y francés. (sugerida, no consultada en esta versión)
-- Damian Milton, artículo sobre el problema de la doble empatía en *Disability and Society*, 2012. Qué respalda: la formulación de la idea. (sugerida, no consultada en esta versión)
-- CAST, pautas de Diseño Universal para el Aprendizaje. Qué respalda: ofrecer múltiples formas de acceso. (sugerida, no consultada en esta versión)
+- Zotero, documentación: guía de inicio. Qué respalda: capturas con el conector, adjuntos, colecciones, etiquetas, estilos CSL y complementos para procesadores. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/quick_start_guide
+- Zotero, documentación: añadir elementos. Qué respalda: captura por identificador y PDF, entrada manual y revisión de metadatos. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/adding_items_to_zotero
+- Zotero, documentación: detección de duplicados. Qué respalda: criterios de duplicado y fusión. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/duplicate_detection
+- Zotero, documentación: importación de formatos estándar. Qué respalda: los formatos que se pueden importar. (oficial, consultada el 2026-12-26) https://www.zotero.org/support/kb/importing_standardized_formats
+- Chicago Manual of Style y Publication Manual de la American Psychological Association, ediciones vigentes. Qué respalda: convenciones de estilo. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Atención, memoria y comprensión y Lectura adulta y de por vida. La accesibilidad técnica continúa en Digital publishing, EPUB y accesibilidad, y el trato respetuoso en Ética, sostenibilidad y responsabilidad editorial.
-
-Has visto cómo quitar barreras dentro del libro. Antes de leerlo, sin embargo, alguien tiene que elegirlo. La clase siguiente, Decisión de compra: portada, título y sinopsis, estudia las señales que ayudan a decidir y cómo evitar que prometan lo que el libro no cumple.
+Tu biblioteca ya es fiable. La clase Citas, paráfrasis y plagio entra en lo que el programa no puede hacer: decidir qué es tuyo y qué es de otro en cada frase. Más adelante, Trazabilidad: de la nota al texto final unirá las referencias con las afirmaciones del manuscrito.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.07](../../34/07/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.09 →](../../34/09/README.md)**
+**[← Clase 34.07](../../34/07/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.09 →](../../34/09/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

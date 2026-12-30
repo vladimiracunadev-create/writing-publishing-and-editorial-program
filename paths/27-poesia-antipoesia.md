@@ -83,7 +83,7 @@ Más perfiles en el [índice de roles](../roles/README.md).
 - [17.03 · Influencias y diálogo con la tradición](../classes/17/03/README.md)
 - [17.11 · Intertextualidad, cita y apropiación](../classes/17/11/README.md)
 - [09.16 · Traducir poesía](../classes/09/16/README.md)
-- [43.13 · Intertextualidad y teoría del canon](../classes/43/13/README.md)
+- [44.13 · Intertextualidad y teoría del canon](../classes/44/13/README.md)
 
 **Evidencia al cerrar la etapa:** tres fichas de autor con [ficha de atlas](../templates/ficha-atlas.md) y un poema de diálogo intertextual.
 

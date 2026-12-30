@@ -27,17 +27,17 @@
 
 ## 🔧 Cómo se hace
 
-1. **Define misión y alcance** de cada título y del portafolio; evita solapes (ver [29.01 · Qué es una publicación seriada](../classes/29/01/README.md) y [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)).
+1. **Define misión y alcance** de cada título y del portafolio; evita solapes (ver [30.01 · Qué es una publicación seriada](../classes/30/01/README.md) y [30.02 · Línea editorial y consejo editorial](../classes/30/02/README.md)).
 2. **Establece gobierno**: consejo, dirección, reglamento, procedimiento ante conflictos de interés y quejas.
-3. **Configura la plataforma** con flujos, roles, plantillas de correo y declaraciones (ver [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)).
+3. **Configura la plataforma** con flujos, roles, plantillas de correo y declaraciones (ver [29.10 · Plataformas editoriales: OJS y otras](../classes/29/10/README.md)).
 4. **Fija políticas públicas**: modelo de revisión, ética, autoría, uso de IA, correcciones y retractaciones, derechos y licencias.
 5. **Registra identificadores**: ISSN de la revista, DOI para artículos, ORCID y ROR en metadatos (ver [IDENTIFICADORES](IDENTIFICADORES.md)).
 6. **Produce con XML** y salidas múltiples (ver [JATS](JATS.md)).
-7. **Planifica el calendario** de números, convocatorias y cierres (ver [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md) y [29.04 · Convocatorias y calendarios](../classes/29/04/README.md)).
+7. **Planifica el calendario** de números, convocatorias y cierres (ver [30.03 · Periodicidad, números y volúmenes](../classes/30/03/README.md) y [30.04 · Convocatorias y calendarios](../classes/30/04/README.md)).
 8. **Mide uso y desempeño**: tiempos de decisión, tasa de aceptación, estadísticas de uso en formato estándar, diversidad de autoría y revisores.
-9. **Gestiona indexación** con un expediente por base (ver [28.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/28/17/README.md) y [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)).
+9. **Gestiona indexación** con un expediente por base (ver [29.17 · Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc](../classes/29/17/README.md) y [30.12 · Indexación y visibilidad de revistas](../classes/30/12/README.md)).
 10. **Preserva** el contenido en repositorios y servicios (ver [PRESERVACION](PRESERVACION.md)).
-11. **Planifica el financiamiento** y la continuidad (ver [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md)).
+11. **Planifica el financiamiento** y la continuidad (ver [30.11 · Financiamiento, suscripciones y publicidad](../classes/30/11/README.md)).
 
 ## ⚖️ Decisiones y criterios
 
@@ -76,15 +76,15 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Partes: [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) y [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md).
+Partes: [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) y [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md).
 
-- [28.05 · Editorial universitaria y de investigación](../classes/28/05/README.md)
-- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
-- [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
-- [29.06 · Producción de un número](../classes/29/06/README.md)
-- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
-- [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
-- [28.22 · Repositorios institucionales](../classes/28/22/README.md)
+- [29.05 · Editorial universitaria y de investigación](../classes/29/05/README.md)
+- [29.09 · Gestión de revisiones y decisiones editoriales](../classes/29/09/README.md)
+- [30.05 · Gestión de colaboraciones y evaluación](../classes/30/05/README.md)
+- [30.06 · Producción de un número](../classes/30/06/README.md)
+- [30.13 · Archivo y preservación de números anteriores](../classes/30/13/README.md)
+- [30.14 · Proyecto: plan editorial de una revista](../classes/30/14/README.md)
+- [29.22 · Repositorios institucionales](../classes/29/22/README.md)
 
 ## 👥 Roles relacionados
 

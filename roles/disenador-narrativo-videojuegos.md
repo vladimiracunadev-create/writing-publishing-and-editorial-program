@@ -47,13 +47,13 @@ La visión general suele fijarla la dirección creativa o la dirección narrativ
 
 - Documento de visión narrativa: premisa, tono, temas, experiencia buscada.
 - Biblia de mundo y personajes (clase [07.16](../classes/07/16/README.md) como base).
-- Mapa de decisiones y diagramas de estados (clase [45.20](../classes/45/20/README.md)).
+- Mapa de decisiones y diagramas de estados (clase [46.20](../classes/46/20/README.md)).
 - Árboles de diálogo y guion de misiones en formato de herramienta.
 - Prototipo narrativo jugable (por ejemplo, ficción interactiva con herramienta de ramificación).
 - Guía de estilo de voz y de diálogo para el equipo de escritura.
 - Hojas de textos preparados para localización y doblaje.
-- Pitch narrativo y dossier para publishers o fondos (clase [45.23](../classes/45/23/README.md)).
-- Biblia transmedia del universo (proyecto [44.20](../classes/44/20/README.md)).
+- Pitch narrativo y dossier para publishers o fondos (clase [46.23](../classes/46/23/README.md)).
+- Biblia transmedia del universo (proyecto [45.20](../classes/45/20/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -89,19 +89,19 @@ La visión general suele fijarla la dirección creativa o la dirección narrativ
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
-  - [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
-  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
-  - [45.09 · Sala de guionistas y trabajo colaborativo](../classes/45/09/README.md)
-  - [45.19 · Diseño narrativo de videojuegos](../classes/45/19/README.md)
-  - [45.20 · Narrativa interactiva: ramificación, estados y agencia](../classes/45/20/README.md)
-  - [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md)
-- **[Parte 44 · Adaptación, transmedia y narrativa multiformato](../classes/44/01/README.md)**
-  - [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
-  - [44.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/44/08/README.md)
-  - [44.11 · Transmedia: un universo, múltiples medios](../classes/44/11/README.md)
-  - [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
-  - [44.20 · Proyecto: biblia transmedia de un universo](../classes/44/20/README.md)
+- **[Parte 46 · Guion, dramaturgia y escritura audiovisual](../classes/46/01/README.md)**
+  - [46.01 · Lenguaje audiovisual para escritores](../classes/46/01/README.md)
+  - [46.05 · Diálogo cinematográfico y subtexto](../classes/46/05/README.md)
+  - [46.09 · Sala de guionistas y trabajo colaborativo](../classes/46/09/README.md)
+  - [46.19 · Diseño narrativo de videojuegos](../classes/46/19/README.md)
+  - [46.20 · Narrativa interactiva: ramificación, estados y agencia](../classes/46/20/README.md)
+  - [46.23 · Pitch, logline y dossier de guion](../classes/46/23/README.md)
+- **[Parte 45 · Adaptación, transmedia y narrativa multiformato](../classes/45/01/README.md)**
+  - [45.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/45/01/README.md)
+  - [45.08 · Libro a videojuego: narrativa interactiva y agencia](../classes/45/08/README.md)
+  - [45.11 · Transmedia: un universo, múltiples medios](../classes/45/11/README.md)
+  - [45.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/45/12/README.md)
+  - [45.20 · Proyecto: biblia transmedia de un universo](../classes/45/20/README.md)
 - **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
   - [07.09 · Personaje: deseo, necesidad y miedo](../classes/07/09/README.md)
   - [07.16 · Construcción de mundo](../classes/07/16/README.md)
@@ -122,7 +122,7 @@ La visión general suele fijarla la dirección creativa o la dirección narrativ
 
 - **Modalidades:** presencial, híbrida o remota en estudios; ciclos de producción con picos de trabajo en hitos y lanzamientos.
 - **Remuneración:** sueldo en estudios; tarifa por proyecto, por palabra o por hora en freelance; regalías o participación en proyectos independientes cuando se pacta; fondos y concursos de videojuegos (sin cifras).
-- **Contratación:** contrato laboral o de prestación de servicios; cesión de derechos sobre obra por encargo, créditos y confidencialidad (ver [36.03](../classes/36/03/README.md), [36.09](../classes/36/09/README.md) y [44.12](../classes/44/12/README.md)).
+- **Contratación:** contrato laboral o de prestación de servicios; cesión de derechos sobre obra por encargo, créditos y confidencialidad (ver [37.03](../classes/37/03/README.md), [37.09](../classes/37/09/README.md) y [45.12](../classes/45/12/README.md)).
 - **Créditos:** negociar mención en los créditos del juego por escrito.
 - **Sin estabilidad garantizada:** la industria tiene ciclos de contratación y de cierre de proyectos.
 
@@ -131,11 +131,11 @@ La visión general suele fijarla la dirección creativa o la dirección narrativ
 - Diseñar ramas que explotan en número y no se pueden producir ni probar.
 - Escribir una historia lineal con "elecciones" sin consecuencias reales; narrativa disonante con la mecánica.
 - Diálogos excesivos que interrumpen el juego.
-- Adaptar un libro o universo sin licencia ni opción ([44.12](../classes/44/12/README.md) y [36.09](../classes/36/09/README.md)).
-- Usar música, voces o imágenes sin derechos ([46.18](../classes/46/18/README.md)).
-- Estereotipos y representaciones dañinas ([48.03](../classes/48/03/README.md) y [48.04](../classes/48/04/README.md)).
-- Descuidar la accesibilidad de textos y subtítulos ([46.26](../classes/46/26/README.md)).
-- Uso de voces sintéticas o de IA sin transparencia ni acuerdos con actores ([35.13](../classes/35/13/README.md) y [48.08](../classes/48/08/README.md)).
+- Adaptar un libro o universo sin licencia ni opción ([45.12](../classes/45/12/README.md) y [37.09](../classes/37/09/README.md)).
+- Usar música, voces o imágenes sin derechos ([47.18](../classes/47/18/README.md)).
+- Estereotipos y representaciones dañinas ([49.03](../classes/49/03/README.md) y [49.04](../classes/49/04/README.md)).
+- Descuidar la accesibilidad de textos y subtítulos ([47.26](../classes/47/26/README.md)).
+- Uso de voces sintéticas o de IA sin transparencia ni acuerdos con actores ([36.13](../classes/36/13/README.md) y [49.08](../classes/49/08/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

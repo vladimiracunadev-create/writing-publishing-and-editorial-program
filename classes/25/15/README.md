@@ -1,320 +1,336 @@
 <div align="center">
 
-# 📗 Clase 25.15 — Offset, digital y tirada corta
+# 📗 Clase 25.15 — Affinity Publisher
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 15 de 24**
+**Bloque 25 · Software y producción editorial · clase 15 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.14](../../25/14/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.16 →](../../25/16/README.md)**
+**[← Clase 25.14](../../25/14/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.16 →](../../25/16/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-En Papel: tipos, gramaje y volumen aprendiste que el papel se compra por peso y que su grosor decide el lomo. En Formatos y tamaños de libro viste que varias páginas se imprimen juntas en una hoja grande, el pliego, y que un formato puede aprovecharla bien o mal. En Encuadernación y en Acabados sumaste las operaciones que ocurren después de imprimir. Esta clase se ocupa del momento intermedio: cómo llega la tinta al papel.
+En la clase sobre Adobe InDesign aprendiste los cuatro niveles de una maqueta: documento, página maestra, marco y estilo. También aprendiste a comprobar antes de exportar y a abrir el resultado fuera del programa. Esta clase aplica los mismos conceptos a otra aplicación y añade una habilidad nueva: **evaluar una alternativa** sin confundir lo diferente con lo peor ni lo barato con lo suficiente.
 
-El caso conductor es el de Rosalba Quintrel, personaje inventado, que edita un poemario ficticio, *Cuaderno de la bajamar*. Tiene 112 páginas de interior en una sola tinta y una cubierta a color. Espera vender unos trescientos ejemplares entre presentaciones, librerías cercanas y pedidos directos. Un conocido le ha dicho que imprima mil, «porque así cada uno sale baratísimo».
+El caso conductor es inventado. Nora Salgado dirige una asociación vecinal que publica cada año dos materiales: un folleto de dieciséis páginas sobre las fiestas del barrio y un libro pequeño de memorias, del que ahora tiene listo el primer capítulo. No puede asumir pagos recurrentes altos y ha oído que Affinity Publisher es una alternativa de maquetación profesional. Su diseñador voluntario, Iván, usa InDesign en su trabajo y quiere saber si podrán intercambiar archivos.
 
-Vas a producir una **comparación de costos entre offset y digital para tres tiradas, con los supuestos declarados**. Todas las cifras de la clase son ilustrativas y se expresan en unidades monetarias imaginarias, abreviadas u. m. No sirven como precio de referencia: su función es enseñar el razonamiento que aplicarás a cotizaciones reales.
+Vas a producir un capítulo maquetado con estilos, su exportación a PDF y una tabla de diferencias con InDesign. Si no tienes InDesign, compara con los conceptos y el comportamiento descritos en la clase anterior o con la otra herramienta que hayas usado, y declara qué no pudiste verificar.
+
+Una precisión importante sobre las condiciones comerciales. Affinity Publisher pertenece a una familia de programas que ha cambiado de propietario y de forma de comercialización a lo largo del tiempo, y es posible que su nombre, su licencia o su presentación no sean los que leas en materiales antiguos. **No des por hecho que se vende mediante pago único ni que funciona de una manera concreta.** La página oficial de Affinity, consultada el 2026-12-25, la presenta como una aplicación gratuita que exige una cuenta de Canva e incluye las herramientas de maquetación; antes de decidir, revísala de nuevo y anota la fecha de consulta.
+
+Dato con fecha, consultado el 25 de diciembre de 2026: la prensa especializada informó de que en octubre de 2025 Canva reunió Affinity Photo, Designer y Publisher en una sola aplicación gratuita, con algunas funciones reservadas a una suscripción, y dejó de vender las aplicaciones por separado (MacRumors, «Canva relaunches Affinity as free app», 31 de octubre de 2025). Las condiciones pueden haber cambiado de nuevo: revísalas antes de decidir.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar con tus palabras cómo imprime una máquina offset y cómo imprime un equipo digital.
-2. Separar en una cotización lo que es coste de preparación de lo que crece con cada ejemplar.
-3. Calcular la tirada en la que dos métodos cuestan lo mismo y comprobar el resultado.
-4. Distinguir coste por ejemplar impreso de coste por ejemplar vendido.
-5. Nombrar los factores no económicos que pueden inclinar la decisión: color, papel, plazo, datos variables y acabados.
-6. Redactar una recomendación que declare sus supuestos y diga cuándo dejaría de ser válida.
+1. Trasladar los conceptos de maestras, estilos, marcos enlazados y preflight a una aplicación distinta.
+2. Maquetar un capítulo y un folleto con la misma disciplina de estilos.
+3. Aprovechar la integración entre maquetación, imagen y vector sabiendo sus riesgos.
+4. Exportar un PDF para un destino concreto y verificarlo.
+5. Probar el intercambio de archivos con otra herramienta y clasificar las diferencias.
+6. Redactar una recomendación con condiciones que indiquen cuándo cambiaría.
 
 ## Por qué importa
 
-La elección del método de impresión mueve a la vez el dinero que hay que adelantar, el precio por ejemplar, el plazo, las opciones de papel y la cantidad de libros que acabarán en una caja bajo la cama. Se toma pronto y es difícil de deshacer: una tirada impresa no se devuelve.
+Muchas publicaciones se hacen fuera de las grandes editoriales: asociaciones, bibliotecas, autores, centros educativos. Tienen necesidades reales de maquetación y presupuestos pequeños. Elegir una alternativa puede ser una buena decisión o una trampa que se descubre cuando la imprenta rechaza un archivo o cuando un colaborador no puede abrirlo.
 
-También es una decisión en la que la intuición engaña. El precio unitario baja al subir la tirada, y eso es cierto. La conclusión que mucha gente extrae, que por tanto conviene imprimir más, no se sigue. Un ejemplar barato que nunca se vende no ha salido barato: ha salido perdido.
-
-Por último, quien sabe cómo funciona cada método lee mejor una cotización. Entiende por qué el presupuesto para cincuenta ejemplares y el de quinientos no guardan proporción, por qué una imprenta propone subir a cierto número y por qué otra no quiere hacer menos de cierta cantidad.
+La diferencia está en el método. Quien cambia de herramienta porque «es igual pero más barata» no ha comprobado ninguna de las dos afirmaciones. Quien dice «para mis publicaciones cumple estos cinco requisitos, falla en este y lo resuelvo así» sabe lo que hace y puede explicarlo a su junta, a su editor o a su imprenta.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Offset | Plancha que entinta una mantilla y esta el papel | Rinde en tiradas largas |
-| Digital | Imagen generada desde datos, sin plancha | Permite tiradas muy cortas y cambios |
-| Coste fijo | Preparación que se paga una vez por trabajo | Explica el unitario alto en tiradas pequeñas |
-| Coste variable | Papel, tinta o clics y tiempo por ejemplar | Marca el suelo del precio unitario |
-| Punto de cruce | Tirada en la que ambos totales se igualan | Orienta la elección |
-| Sobrante | Ejemplares impresos sin comprador | Encarece cada libro vendido |
+| Estilos y maestras | Los mismos principios con otros nombres y opciones | El conocimiento se transfiere |
+| Integración con imagen y vector | Herramientas de una familia comparten formato | Ahorra pasos y puede ocultar el archivo original |
+| Importación de intercambio | Se lee un formato de otro programa | Condiciona la colaboración |
+| Exportación a PDF | Ajustes de sangre, color y norma | Es el producto que llega a la imprenta |
+| Licencia y continuidad | Condiciones del proveedor en el tiempo | Afecta si podrás abrir el trabajo mañana |
 
 ## La idea, paso a paso
 
-### El problema común de toda impresión
+### Conceptos que viajan
 
-Imprimir es depositar una capa muy fina de color, en los lugares exactos, sobre miles de superficies, y que todas salgan parecidas. Hay dos grandes estrategias. La primera consiste en fabricar una forma física que contiene la imagen y usarla muchas veces. La segunda consiste en construir la imagen de nuevo para cada hoja a partir de datos. El offset pertenece a la primera; la impresión digital, a la segunda. Casi todas las diferencias de coste, plazo y flexibilidad nacen de ahí.
+Lo primero que descubrirás es que casi todo lo importante tiene equivalente. Hay páginas maestras, estilos de párrafo y de carácter con herencia, marcos de texto que se enlazan, imágenes colocadas, tablas, índices, tabla de contenido, comprobación previa y exportación a PDF. Los nombres y la ubicación de las opciones cambian; el razonamiento no.
 
-### Cómo funciona el offset
+Conviene hacer una **tabla de correspondencias** el primer día. En una columna anota el concepto tal como lo aprendiste; en otra, cómo se llama y dónde está en el programa nuevo; en una tercera, una observación: «igual», «funciona de otra manera» o «no lo encontré». La tercera etiqueta es valiosa y honesta. «No lo encontré» no significa «no existe»: significa que debes buscar en la documentación antes de afirmar nada.
 
-El offset se apoya en un hecho cotidiano: el agua y la grasa no se mezclan con facilidad. La plancha, una lámina delgada que suele ser de aluminio, se trata para que unas zonas atraigan la tinta, que es grasa, y el resto atraiga el agua. La máquina moja la plancha y después la entinta. La tinta se queda solo donde hay imagen.
+El riesgo de transferir conceptos es la **falsa familiaridad**. Dos botones con el mismo nombre pueden comportarse de manera distinta. Un ejemplo frecuente entre programas de maquetación es la forma de aplicar una maestra ya usada en una página con contenido, o cómo se desprende un elemento heredado para modificarlo. Pruébalo en un documento pequeño antes de confiar en la costumbre.
 
-La plancha no toca el papel. Transfiere la tinta a un cilindro forrado de caucho, la mantilla, y la mantilla la deposita en la hoja. De ahí el nombre, que en inglés alude a esa transferencia indirecta. El caucho se adapta a la superficie del papel y permite imprimir con nitidez sobre materiales de textura muy distinta.
+### Documento y maestras
 
-Hace falta una plancha por cada color y por cada cara del pliego. Un interior a una tinta necesita pocas; una cubierta en cuatricromía, cuatro por la cara exterior. Hoy las planchas se graban habitualmente desde el archivo, sin películas intermedias, pero siguen siendo un objeto que hay que fabricar, montar y ajustar.
+El punto de partida sigue siendo el mismo: especificaciones antes que diseño. Para el libro de memorias, Nora necesita tamaño de corte, margen interior, sangre y condiciones de color de la imprenta del barrio. Para el folleto, además, necesita saber el tipo de encuadernación. Un folleto grapado por el centro obliga a que el número total de páginas sea **múltiplo de cuatro**, porque cada hoja plegada aporta cuatro páginas. Dieciséis funciona; diecisiete no.
 
-Existen máquinas de hojas sueltas y máquinas de bobina, que trabajan con una banda continua de papel y alcanzan velocidades mayores. La bobina aparece en periódicos, revistas y tiradas editoriales grandes. Para el poemario de Rosalba, si fuera offset, sería de hojas.
+El grapado produce además un efecto llamado **desplazamiento** o arrastre: las hojas interiores sobresalen un poco respecto de las exteriores y, al cortar, pierden algo de margen exterior. En dieciséis páginas es pequeño; en muchas más, visible. No lo corrijas a ciegas: pregunta a la imprenta si lo compensa ella en la imposición.
 
-### La puesta a punto
+La **imposición** es la colocación de las páginas en los pliegos para que, al doblar, queden en orden. Normalmente la hace la imprenta. Entrega páginas sueltas en orden salvo que te pidan otra cosa, y no confundas la vista de páginas enfrentadas con un PDF impuesto.
 
-Antes del primer ejemplar bueno hay que hacer muchas cosas: grabar las planchas, montarlas, cargar el papel, equilibrar agua y tinta, hacer coincidir los colores entre sí y ajustar la densidad hasta que la hoja se parezca a la prueba aprobada. Ese proceso consume horas de máquina y también papel, porque las primeras hojas se descartan.
+Las maestras del capítulo de memorias son dos: texto corriente y apertura. El folleto necesita quizá tres: texto con columnas, página de fotografías y programa de actos.
 
-Todo eso cuesta casi lo mismo para cien ejemplares que para diez mil. Es el **coste fijo** del trabajo. No significa que sea inmutable: una imprenta puede tenerlo más bajo que otra porque su máquina se ajusta de forma más automática. Significa que, dentro de un presupuesto concreto, no crece con la tirada.
+### Estilos y flujo de texto
 
-Una vez en régimen, cada ejemplar adicional añade sobre todo papel, algo de tinta y un tiempo de máquina muy corto. Ese es el **coste variable**. En offset suele ser bajo, y por eso las tiradas largas salen bien.
+Define los estilos antes de colocar el texto largo y conserva las mismas funciones que en tu trabajo anterior: texto base, primer párrafo, título, pie de foto, cita, nota. Si importas un documento de procesador, comprueba qué ocurre con los estilos de origen. Puede que lleguen como estilos nuevos, que haya que fusionar con los tuyos, o que llegue formato local sobre el texto. Revísalo en el primer capítulo, no en el último.
 
-### Los pliegos y las páginas sobrantes
+Los marcos enlazados funcionan según la lógica conocida: el texto pasa al siguiente marco, y lo que no cabe queda oculto con un aviso. Busca cómo señala el programa ese desbordamiento y cómo lo detecta la comprobación previa.
 
-El offset no imprime páginas, imprime pliegos. Si en una hoja caben ocho páginas por cara, al plegarla obtienes un cuadernillo de dieciséis. Un libro de 112 páginas se compone exactamente de siete cuadernillos de dieciséis. Un libro de 116 obligaría a añadir un pliego parcial de cuatro páginas, con su propio trabajo de preparación, o a redondear hasta un múltiplo cómodo dejando hojas en blanco.
+Para un libro de memorias con testimonios, un recurso útil es un estilo distinto para la voz citada. Fragmento de muestra, escrito para este ejemplo:
 
-Por eso la imprenta suele preguntar cuántas páginas exactas tiene el interior y a veces sugiere ajustar. Tres páginas de más pueden costar proporcionalmente mucho. La corrección se hace en la maqueta, antes de enviar: un poco de interlineado, una portadilla menos o una página de cortesía más. El número concreto depende del formato y de la máquina, así que conviene preguntar en lugar de dar por supuesto el dieciséis.
+> El año que se inundó la calle Baja, mi madre subió las sillas a la mesa y nos sentó encima de ellas. Desde allí arriba cenamos.
+>
+> Nadie del barrio recuerda la fecha exacta, pero todos recuerdan las sillas.
 
-### Merma y cantidad entregada
+El primer párrafo es testimonio; el segundo, comentario de quien edita. Si ambos usan el texto base, el lector no sabe quién habla. Si el testimonio usa un estilo de cita con sangrado, se distingue sin depender de un color.
 
-Ningún método convierte exactamente una hoja comprada en una hoja vendible. En el arranque del offset se gastan pliegos hasta que el color se estabiliza, y en el plegado, el cosido y el corte se estropea alguno más. En digital la merma de arranque suele ser menor, pero la encuadernación sigue fallando de vez en cuando. Ese papel de más es la **merma**, y la imprenta lo incluye en el precio aunque no lo veas como línea aparte.
+### Columnas, rejilla y texto alrededor de imágenes
 
-De ahí sale una consecuencia que sorprende a quien encarga por primera vez: puedes pedir 300 ejemplares y recibir unos pocos más o unos pocos menos. Muchas cotizaciones declaran una tolerancia de entrega y cómo se factura la diferencia. Si necesitas una cantidad mínima exacta, porque cada asistente a un acto recibirá el suyo, dilo por escrito como «cantidad mínima útil» y pregunta cómo cambia el precio. El porcentaje admitido varía entre talleres y contratos, así que se lee, no se supone.
+El folleto plantea un problema que el libro de memorias casi no tiene: meter información variada en poco espacio sin que parezca un montón. La herramienta para eso es la **retícula**, una división de la página en columnas y espacios que se repite. No es una jaula; es un acuerdo sobre dónde pueden empezar y terminar las cosas.
 
-### Cómo funciona la impresión digital
+Para dieciséis páginas de fiestas bastan dos o tres columnas. Una columna única en una página ancha produce líneas larguísimas. Tres columnas en una página pequeña producen líneas de cuatro palabras, con la justificación abriendo huecos. Prueba con tu texto real y lee un párrafo entero en papel antes de decidir. Si las columnas son estrechas, el texto alineado a la izquierda sin justificar suele dar mejor resultado que el justificado.
 
-Bajo la palabra «digital» conviven varias tecnologías. Dos son las habituales en libros. La primera, **electrofotográfica**, es pariente de la impresora láser de oficina: un tambor cargado eléctricamente se descarga con luz donde habrá imagen, atrae un polvo o un líquido pigmentado llamado tóner y lo transfiere al papel, donde se fija con calor. La segunda, **inyección de tinta**, lanza gotas diminutas desde cabezales; las máquinas de producción en bobina se usan mucho para interiores de libros.
+El **medianil** es el espacio entre columnas. Si es demasiado fino, el ojo salta de una a la otra; si es demasiado ancho, las columnas parecen piezas sueltas. Fíjalo en el documento y no lo improvises en cada página.
 
-No hay plancha. El equipo recibe las páginas como datos y las construye una a una. Eso tiene tres consecuencias. La preparación es pequeña, aunque no nula: alguien revisa el archivo, carga el papel y configura el acabado. Cada ejemplar puede ser diferente del anterior, lo que permite personalizar o numerar. Y el coste por ejemplar se mantiene relativamente alto, porque muchas empresas pagan sus equipos y consumibles por cada impresión, lo que en el oficio se llama a veces «el clic».
+Los programas de maquetación permiten **ceñir texto** a una imagen: el texto la rodea. Es útil con moderación. Comprueba tres cosas: que quede una separación constante, que las líneas junto a la imagen no tengan solo una o dos palabras y que el orden de lectura siga siendo evidente. Una foto colocada en el centro de una columna, con texto a ambos lados, obliga al lector a decidir por dónde seguir. Colócala al borde de la columna o entre dos párrafos.
 
-![Comparación entre la impresión offset, con planchas y preparación previa, y la impresión digital, sin planchas y con coste por página](../../../assets/diagramas/clases/25-15-1.svg)
+Las fotos de grupo de una fiesta tienen mucha información pequeña. Si las reduces a un sello, nadie se reconoce y pierden sentido. Es preferible publicar tres a buen tamaño que doce ilegibles, y decir en el pie quién aparece solo si tienes permiso para nombrar.
 
-La figura muestra la diferencia de origen. En el offset hay un objeto intermedio que cuesta fabricar y que luego se amortiza repitiéndolo. En el digital ese objeto no existe, de modo que no hay casi nada que amortizar y tampoco un gran abaratamiento al repetir. La comparación deja de ser válida si la entiendes como un juicio de calidad: no dice que uno imprima mejor que otro.
+El pie de foto va **junto a su foto** y no al otro lado de la página. Cuando una página tiene varias, acuerda una lectura, por ejemplo de izquierda a derecha y de arriba abajo, y escribe los pies siguiéndola. Parece un detalle; es el que evita que se atribuya a una persona el nombre de otra, un error que en una publicación vecinal se recuerda años.
 
-### Sobre la calidad
+### Integración entre maquetación, imagen y vector
 
-Es frecuente oír que el offset es «de verdad» y el digital «una fotocopia». Era una simplificación incluso cuando las diferencias eran mayores. Hoy un equipo digital de producción bien ajustado puede dar resultados muy buenos en texto e imágenes. Lo que sí cambia son los rasgos que conviene mirar.
+Una característica que se suele destacar de esta familia es que la maquetación, el retoque de imagen y el dibujo vectorial comparten base y formato, de modo que en algunas configuraciones se puede editar una imagen o un dibujo sin salir del documento de maquetación. Comprueba cómo se ofrece en la versión actual antes de contar con ello, porque la presentación de estas funciones ha variado.
 
-En digital con tóner la imagen queda a menudo sobre la superficie, con un leve brillo que se nota en masas oscuras, y puede sufrir en los pliegues. En inyección de tinta, el papel influye mucho: en uno no preparado, el texto puede perder filo y las fotografías quedar apagadas. En offset, los defectos típicos son otros: variaciones de densidad a lo largo de la tirada, falta de registro entre colores o repintado de un pliego sobre otro cuando no secó.
+La ventaja es evidente: corriges el encuadre o el tono de una foto y ves el resultado en la página. El riesgo está en el control del original.
 
-La forma honrada de decidir es pedir una muestra impresa **con tu archivo o con uno parecido, en el equipo y el papel que se usarán**. Una muestra genérica de catálogo enseña lo que la máquina puede hacer en su mejor día, no lo que hará con tus grises.
+![Comparación de tres formas de modificar una imagen colocada en la maqueta: en otro programa, desde la maqueta y con el archivo incrustado](../../../assets/diagramas/clases/25-15-2.svg)
 
-### Color, papel y formato
+La figura contrasta tres caminos. En el primero hay un archivo con nombre que puedes revisar, fechar y devolver a su estado anterior. En el segundo puedes perder de vista qué modificaste y dónde quedó el cambio. En el tercero la imagen viaja con el documento, lo que evita vínculos rotos y también engorda el archivo y complica la actualización. La figura no dice cuál es mejor; dice que para cada uno debes saber dónde vive el original.
 
-El offset admite tintas directas, es decir, un color preparado aparte, además de la cuatricromía. En digital, las posibilidades de tintas especiales dependen del equipo y a menudo son limitadas. Si tu cubierta depende de un color exacto, pregúntalo antes.
+La regla práctica: **conserva siempre una copia intacta de la imagen recibida** en una carpeta que no edites. Trabaja sobre copias. Anota en la ficha de cada imagen los ajustes hechos. Esa ficha importa cuando alguien pregunta por qué la foto de 1974 se ve más clara que el original prestado por una vecina.
 
-El papel también separa los métodos. Una imprenta offset puede encargar una gran variedad de soportes. Un equipo digital acepta los que su fabricante y la imprenta han probado, con un rango de gramajes y tamaños de hoja concreto. Lo mismo ocurre con el formato: en digital el tamaño de la hoja de entrada suele ser menor, lo que cambia el aprovechamiento.
+Hay además una cuestión de honestidad documental. En un libro de memorias, limpiar rayas y polvo de una fotografía es restaurar; borrar a una persona o unir dos fotos es alterar un documento. Si haces lo segundo por razones de privacidad, dilo en el pie.
 
-### Separar coste fijo y coste variable
+### Privacidad y permisos en materiales comunitarios
 
-Las cotizaciones rara vez dicen «fijo: tanto; variable: tanto». Dan totales por tirada. Pero con dos tiradas del mismo método puedes estimar ambos. Supón que una imprenta ficticia cotiza en offset 1 140 u. m. por 300 ejemplares y 2 400 u. m. por 1 000. La diferencia de 1 260 u. m. corresponde a 700 ejemplares más: 1,80 u. m. cada uno. Ese es el variable aproximado. Si de los 1 140 restas 300 por 1,80, que son 540, quedan 600 u. m.: el fijo.
+Las publicaciones vecinales tienen un problema que las editoriales conocen bien y las asociaciones a veces descubren tarde: las personas de las fotos y los testimonios son reales y cercanas. Antes de maquetar, pregunta por cada imagen quién la tomó, quién la presta, si se puede publicar y si las personas reconocibles han sido consultadas. Con menores, extrema la cautela. Lo que la ley exija depende del lugar; esto no es asesoría legal. La maqueta no resuelve un permiso que falta.
 
-Es una aproximación lineal, y conviene saberlo. Las imprentas pueden cambiar de máquina a partir de cierta cantidad, ofrecer precios escalonados o redondear. La recta sirve entre las tiradas cotizadas; fuera de ellas es una extrapolación que hay que confirmar.
+### Comprobar antes de exportar
 
-En digital, la misma imprenta cotiza, también de forma ficticia, 480 u. m. por 100 ejemplares y 1 320 u. m. por 300. La diferencia es de 840 u. m. por 200 ejemplares, es decir, 4,20 cada uno, y el fijo queda en 60 u. m.
+Ya conoces la idea de la comprobación previa. Lo que cambia de un programa a otro es qué revisa por defecto y cómo se configura. Abre el panel correspondiente y lee la lista de reglas activas antes de fiarte de un resultado limpio. Un panel sin avisos puede significar que todo está bien o que casi nada se está mirando.
 
-### El punto de cruce
+Para las publicaciones de Nora, las reglas mínimas son texto desbordado, imágenes ausentes o cambiadas, resolución por debajo del umbral que pida la imprenta, fuentes que faltan, objetos que se salen o no llegan a la sangre y colores fuera de lo acordado. Si el programa no permite alguna, escríbela en una lista manual. La lista manual no es un atraso: es la memoria de la asociación para la publicación del año siguiente.
 
-Ya tienes las dos rectas. El offset cuesta 600 más 1,80 por ejemplar. El digital cuesta 60 más 4,20 por ejemplar. El offset empieza 540 u. m. por detrás, pero recupera 2,40 u. m. en cada libro. Dividir 540 entre 2,40 da 225. Con 225 ejemplares ambos cuestan lo mismo: 1 005 u. m. Por debajo gana el digital; por encima, el offset.
+Cada aviso se resuelve o se acepta, y aceptar exige una frase. «Resolución baja en la foto de 1974: es la única copia que existe; se publica a un cuarto de página y se indica en el pie que es una reproducción de un original deteriorado». Esa frase convierte un defecto silencioso en una decisión visible que alguien puede discutir.
 
-![Secuencia de cinco pasos para hallar la tirada en la que offset y digital cuestan lo mismo a partir de coste fijo y variable](../../../assets/diagramas/clases/25-15-2.svg)
+Añade dos comprobaciones que ninguna máquina hará: que las fechas, horarios y lugares del programa de actos coincidan con la fuente oficial de la organización, y que los nombres propios estén bien escritos. En un folleto, un horario equivocado es un fallo mucho peor que una línea huérfana. Pide a una segunda persona que coteje los datos contra el listado original sin mirar la maqueta anterior.
 
-El recorrido de la figura va de los datos a la comprobación, y el último paso no es opcional. Calcula una tirada a cada lado: con 100, offset 780 y digital 480; con 300, offset 1 140 y digital 1 320. El orden se invierte, como debe. Si no se invirtiera, habrías restado al revés. La figura deja de aplicarse cuando no hay cruce: si el método de menor fijo tuviera además menor variable, sería más barato siempre.
+### Exportar el PDF
 
-| Tirada | Offset total | Offset por unidad | Digital total | Digital por unidad |
-| --- | --- | --- | --- | --- |
-| 100 | 780 | 7,80 | 480 | 4,80 |
-| 300 | 1 140 | 3,80 | 1 320 | 4,40 |
-| 1 000 | 2 400 | 2,40 | 4 260 | 4,26 |
+El diálogo de exportación ofrece variantes de PDF, entre ellas perfiles pensados para imprenta y para pantalla, además de opciones de sangre, marcas, compresión e incrustación de fuentes. Elige según lo que te pidieron, no según el nombre más profesional del menú.
 
-Observa la última columna. El unitario digital apenas baja entre 300 y 1 000. El del offset cae de forma marcada. Esa asimetría es el corazón de la clase.
+Comprueba en el archivo exportado, abierto en un visor independiente:
 
-### Cuánto se mueve el cruce
+- Tamaño de página y sangre.
+- Número de páginas y orden.
+- Fuentes incrustadas.
+- Imágenes nítidas y sin zonas pixeladas.
+- Partición de palabras correcta en español.
+- Negro del texto: que no salga compuesto de los cuatro colores si la imprenta lo pide solo en negro.
+- Cabeceras, folios y páginas en blanco.
 
-Un punto de cruce es tan sólido como sus supuestos. Si el variable digital fuera 3,60 en vez de 4,20, el ahorro del offset sería 1,80 por ejemplar y el cruce subiría a 300. Si la preparación offset costara 900, la diferencia de fijos sería 840 y el cruce, con el variable original, se iría a 350.
+El punto del negro merece explicación. En impresión a color, un texto pequeño formado por la suma de cian, magenta, amarillo y negro puede verse borroso si las planchas no casan al milímetro. Por eso el texto se imprime normalmente solo con la tinta negra. Comprueba con la herramienta de separaciones del visor, o pídelo a la imprenta.
 
-Probar estos cambios se llama **análisis de sensibilidad**, y no requiere nada más que repetir la división. Su utilidad es saber cuándo la respuesta es firme. Si tu tirada prevista es 60 y el cruce oscila entre 225 y 350, decides con tranquilidad. Si prevés 280, la diferencia económica es pequeña y deben mandar otros criterios.
+Sobre el libro digital: no des por hecho que esta aplicación exporte EPUB. Si la necesidad de EPUB es real, compruébalo antes de elegirla. Si no lo ofrece, la ruta habitual es mantener el texto con estilos limpios fuera y generar el EPUB con un procesador, con Pandoc o con un editor de EPUB. Eso significa que tendrás **dos ramas de producción** y que las correcciones deben llegar a las dos.
 
-### Coste por ejemplar impreso y por ejemplar vendido
+### Intercambio con InDesign
 
-Aquí está el error del conocido de Rosalba. Con 1 000 ejemplares en offset, cada libro impreso cuesta 2,40. Pero si solo se venden 350, los 2 400 u. m. gastados se reparten entre esos 350: cerca de 6,86 por libro vendido. Imprimir 400 en offset cuesta 1 320 y deja el coste por vendido en unas 3,77. Imprimir justo 350 en digital cuesta 1 530, unas 4,37 por vendido.
+Aquí está la pregunta de Iván. Los programas de maquetación no comparten su formato nativo. Lo habitual es pasar por **IDML**, el formato de intercambio de Adobe, que algunas alternativas pueden abrir. Comprueba si la versión que usas lo importa y si puede exportarlo; no des por hecho que el viaje funciona en los dos sentidos. Un PDF sirve para ver y revisar, pero no para seguir maquetando con comodidad.
 
-Con estas cifras inventadas, la tirada «más barata» resulta la más cara para lo que de verdad ocurre. Y todavía no has sumado el espacio para guardar 650 libros, el riesgo de humedad, el transporte en una mudanza ni el dinero inmovilizado que podrías haber usado en difusión.
+La prueba se hace con un documento representativo y no con una página vacía. Debe incluir maestras, estilos heredados, una tabla, notas, una imagen vinculada, un texto que rodea una figura, una variable de cabecera y partición activa.
 
-La demanda no se conoce de antemano. Por eso conviene calcular con tres escenarios, uno prudente, uno probable y uno optimista, y mirar qué pasa con cada tirada en cada uno. No buscas adivinar, buscas ver qué error te duele menos.
+![Cuatro cuadrantes sobre lo que puede ocurrir al pasar un documento de un programa a otro, desde lo que llega intacto hasta lo que se pierde sin aviso](../../../assets/diagramas/clases/25-15-3.svg)
 
-### Reimprimir en lugar de acumular
+La matriz ordena lo que encontrarás. El cuadrante peligroso es el tercero: cambios que no saltan a la vista, como una palabra que ahora se corta en otro punto, un color convertido o una cabecera que quedó como texto fijo. Para hallarlos hay que buscarlos a propósito, comparando página por página los dos PDF. La figura no predice qué función caerá en cada cuadrante; eso depende de las versiones y solo la prueba lo dice.
 
-El digital permite una estrategia distinta: imprimir poco, vender, y volver a pedir. Pagas un unitario mayor a cambio de no apostar. En nuestro ejemplo, dos pedidos digitales de 150 cuestan 690 cada uno, 1 380 en total, frente a 1 320 de un solo pedido de 300: la segunda preparación cuesta 60. En offset, dos tiradas de 150 costarían 870 cada una, 1 740 frente a 1 140, porque los 600 del arranque se pagan dos veces.
+La conclusión operativa suele ser esta: el intercambio sirve para **migrar** un trabajo, con revisión, y no para **alternar** entre programas cada semana. Si dos personas van a tocar el mismo documento, acordad un programa. Si eso es imposible, repartid por etapas: una persona maqueta y la otra marca cambios sobre PDF.
 
-La reimpresión tiene sus límites. Hace falta tiempo entre el pedido y la entrega, así que no puedes esperar a quedarte sin libros. Y entre una tanda y otra puede haber diferencias de tono o de papel, que conviene controlar guardando un ejemplar de referencia.
+### Comparar el resultado
 
-![Cuatro cuadrantes que cruzan tirada corta o larga con demanda conocida o incierta para orientar la elección de método](../../../assets/diagramas/clases/25-15-3.svg)
+Nora quiere saber si la salida es equivalente. Para responder, maqueta el mismo capítulo en ambos programas con las mismas medidas, letras y estilos, exporta con ajustes equivalentes y compara. Mira la partición y la justificación, porque cada motor de composición reparte el texto a su modo y el número de páginas puede variar. Mira el interletraje, las notas, las líneas sueltas y el tamaño del archivo.
 
-La matriz reúne las dos preguntas que no conviene separar: cuántos, y con cuánta seguridad. Los dos cuadrantes de demanda conocida se resuelven casi con la calculadora. El de demanda incierta y tirada larga es el que merece detenerse: ahí el unitario atractivo esconde el riesgo. La matriz es una orientación; no fija a partir de qué número una tirada es «larga», porque eso depende de las cotizaciones.
+Una diferencia en los saltos de línea no es un fallo. Es la consecuencia de que dos algoritmos toman decisiones distintas. Lo que importa es si cada resultado cumple las especificaciones y se lee bien. Distingue en tu tabla entre **diferencia**, **limitación** y **defecto**: una diferencia es algo que sale distinto y es aceptable; una limitación es algo que no se puede hacer; un defecto es algo que sale mal.
 
-### Tirada corta
+### Licencia, continuidad y coste
 
-«Tirada corta» no tiene una frontera oficial. Cada imprenta la entiende según su equipo. Para una puede ser todo lo que no llegue a unos cientos; para otra, menos de un par de miles. Lo útil es pensarla como la zona en la que el coste fijo del offset pesa tanto que otros métodos compiten. Además, hay imprentas offset que han reducido mucho sus tiempos de ajuste y siguen siendo competitivas en cantidades modestas. Por eso se cotiza en ambos métodos cuando la cifra está cerca de la frontera.
+Cuando la condición de un producto cambia, lo que te protege no es la promesa antigua sino tu propia organización. Guarda el instalador si la licencia lo permite, anota la versión, conserva los textos en formatos abiertos o muy extendidos, archiva los PDF finales y ten las imágenes fuera del documento. Lee qué permite la licencia sobre uso comercial y sobre cuántos equipos.
 
-### Plazo y correcciones
+Comprueba también los requisitos de cuenta: si el programa exige identificarse o conectarse periódicamente, anótalo como un riesgo de continuidad. Y revisa los elementos incluidos, como fuentes o imágenes de muestra, cuyas condiciones de uso pueden no ser las del programa.
 
-El digital suele entregar antes, porque no hay planchas ni, en muchos casos, espera de secado. Pero el plazo total incluye la encuadernación y los acabados, que no se vuelven instantáneos por imprimir en digital. Una rústica cosida con laminado tiene sus propios tiempos.
+### La continuidad en una organización pequeña
 
-En cuanto a errores, en ambos métodos corregir después de imprimir significa volver a imprimir lo afectado. La diferencia está en el tamaño del daño: una errata grave descubierta en una tanda de 60 ejemplares duele menos que en 1 000. En digital, además, la corrección entra en la siguiente tanda sin fabricar planchas nuevas.
+En una asociación, quien maqueta suele cambiar de un año a otro. La publicación siguiente no debe empezar de cero. Prepara una carpeta de relevo con una estructura sencilla: una subcarpeta con las imágenes originales intactas, otra con los textos en formato editable, otra con los archivos de maqueta, otra con los PDF enviados a imprenta y un documento breve que explique el conjunto.
 
-### Métodos combinados
+Ese documento contesta preguntas concretas. ¿Con qué programa y versión se hizo? ¿Dónde está la licencia y a nombre de quién? ¿Qué letras se usaron y con qué permiso? ¿Qué pidió la imprenta y quién es el contacto? ¿Qué problemas aparecieron y cómo se resolvieron? ¿Qué permisos de imagen caducan o eran solo para esa edición? El último punto es importante: una vecina que autorizó una foto para las memorias no autorizó necesariamente su uso en el folleto del año siguiente.
 
-No tienes que elegir un solo método para todo el libro. Es posible imprimir el interior en una máquina digital de inyección y la cubierta en un equipo de tóner, o hacer cubiertas en offset en cantidad, guardarlas y encuadernar interiores digitales a medida que se necesitan. Esto último solo funciona si el lomo no cambia: otro papel o más páginas dejarían la cubierta inservible. Pregunta a la imprenta si lo admite y cómo almacena lo sobrante.
+Guarda además una **plantilla** limpia del folleto, con maestras y estilos y sin contenido del año. Así la próxima persona parte de decisiones ya probadas. Prueba la carpeta de la forma más honesta: pide a alguien que no participó que abra la plantilla y produzca una página siguiendo solo el documento. Lo que tenga que preguntarte es lo que falta escribir.
+
+Por último, acuerda dónde vive la carpeta. Si está en una cuenta personal, se irá con esa persona. Debe estar en un espacio que la organización controle, con al menos dos personas con acceso y una copia separada.
+
+![Cinco pasos en secuencia para evaluar un programa alternativo: fijar requisitos, repetir la misma tarea, comparar salidas, probar el intercambio y decidir](../../../assets/diagramas/clases/25-15-1.svg)
+
+El recorrido resume el método de evaluación y vale para cualquier herramienta, no solo para esta. Su último paso es el que más se olvida: una decisión sin condiciones de revisión se convierte en costumbre. La figura deja de ser suficiente cuando hay muchas personas implicadas; entonces hacen falta además formación, soporte y un plan de migración de archivos antiguos.
 
 ## Ejemplo guiado
 
-El caso y las cifras son ficticios. Rosalba pide a una imprenta presupuesto para *Cuaderno de la bajamar* con estas especificaciones: 112 páginas interiores a una tinta, cubierta a color por una cara con laminado mate, rústica fresada, formato fijo y el mismo papel en ambos métodos. Exigir el mismo papel importa: sin eso compararía libros distintos.
+El caso es ficticio.
 
-**Paso 1. Los datos.** La respuesta trae cuatro totales: digital, 100 ejemplares por 480 y 300 por 1 320; offset, 300 por 1 140 y 1 000 por 2 400.
+**Paso 1. Requisitos.** Nora escribe cinco: tamaño del libro según la imprenta; folleto grapado de dieciséis páginas; texto negro en una sola tinta; que Iván pueda revisar; sin pagos que la asociación no pueda sostener. Añade uno deseable: tener el libro también en digital.
 
-**Paso 2. Fijo y variable.** Con la resta explicada antes, obtiene digital 60 más 4,20 por ejemplar, y offset 600 más 1,80.
+**Paso 2. Comprobación de condiciones.** Visita la documentación oficial, anota la fecha y copia en su acta lo que dice sobre licencia y formatos. Lo que no encuentra lo marca como «pendiente».
 
-**Paso 3. Cruce.** 540 entre 2,40 da 225 ejemplares.
+**Paso 3. Capítulo.** Maqueta «El año de las sillas» con maestras de texto y apertura, seis estilos y una fotografía prestada. La comprobación previa señala que la foto tiene resolución insuficiente al tamaño elegido. Pide a la vecina permiso para escanear de nuevo el original en papel y la sustituye.
 
-**Paso 4. Demanda.** Rosalba no anota «trescientos» sin más. Lo desglosa: cuarenta para la presentación, según la asistencia a actividades anteriores del grupo; sesenta comprometidos por dos librerías en depósito, que pueden devolver; y un número incierto de pedidos directos. Define tres escenarios: 120 ejemplares, 250 y 400.
+**Paso 4. Un defecto de texto.** En la primera exportación, un apellido del barrio aparece cortado de forma que se lee mal. Añade la palabra a las excepciones de partición o evita el corte en ese punto, y reexporta. El cambio queda registrado.
 
-**Paso 5. Coste por vendido.** Compara dos planes. El plan A es una tirada offset de 400 por 1 320. El plan B es digital de 150 ahora y, si se venden, otra de 150, y así sucesivamente.
+**Paso 5. Folleto.** Compone las dieciséis páginas. Al principio tenía dieciocho. En lugar de reducir el cuerpo de letra hasta que duela, recorta un texto de bienvenida repetido y une dos páginas de horarios. Antes y después: tres columnas apretadas de horarios pasan a una tabla con día, hora y lugar, con fila de encabezado.
 
-| Escenario vendido | Plan A: gasto | Plan A por vendido | Plan B: gasto | Plan B por vendido |
-| --- | --- | --- | --- | --- |
-| 120 | 1 320 | 11,00 | 690 | 5,75 |
-| 250 | 1 320 | 5,28 | 1 380 | 5,52 |
-| 400 | 1 320 | 3,30 | 2 070 | 5,18 |
+**Paso 6. Intercambio.** Iván le envía un IDML de una página de prueba. Se abre; el texto y los estilos llegan, la variable de cabecera aparece como texto fijo y una tabla cambia el ancho de columnas. En su matriz, la primera va a «llega distinto y no se ve» y la segunda a «llega distinto y se ve».
 
-En el escenario de 400 el plan B necesita tres tandas, con 450 ejemplares impresos, así que sobran 50.
+**Paso 7. Decisión.** «Maquetaremos el folleto y las memorias en la alternativa. Iván revisará PDF y marcará cambios. No intercambiaremos archivos de maqueta. El libro digital se producirá aparte desde el texto corregido. Revisaremos la decisión si cambian las condiciones de licencia o si se incorpora una persona que necesite editar la maqueta».
 
-**Paso 6. Lectura.** En el escenario bajo, el plan B gasta casi la mitad. En el medio están prácticamente empatados. En el alto, el offset es claramente mejor. Rosalba cree más en el medio y en el bajo que en el alto. Su situación de caja, además, no le permite perder.
-
-**Paso 7. Recomendación.** Así queda redactada, antes y después.
-
-Antes: «Mejor digital porque es más barato».
-
-Después: «Recomiendo una primera tanda digital de 150 ejemplares. Con las cotizaciones recibidas, offset y digital se igualan cerca de 225 ejemplares, pero la venta prevista es incierta y podría quedarse en 120. Si a los tres meses se han vendido más de 120 y hay pedidos en firme, cotizaré de nuevo ambos métodos antes de reimprimir. La recomendación deja de valer si cambian el papel, el número de páginas o los precios».
-
-La segunda versión dice qué hacer, por qué, qué la haría cambiar y cuándo se revisa. Fíjate en que no promete que el digital sea mejor en general.
-
-**Una objeción razonable.** Alguien podría decir que, ya puestos a reimprimir, el total acumulado del plan B acabará superando al A. Es cierto si las ventas llegan a 400. La respuesta no es negar el coste, sino nombrarlo: Rosalba paga hasta 750 u. m. de más en el mejor caso para no arriesgarse a tener 280 libros sin salida en el peor. Es una prima por la incertidumbre, y le corresponde a ella decidir si la paga.
-
-### Segundo caso: cuando la calculadora dice otra cosa
-
-Este caso también es inventado y usa las mismas cotizaciones. Una asociación vecinal prepara *Recetas del muelle*, con la misma extensión y el mismo acabado, y tiene 800 ejemplares reservados y pagados por adelantado por sus socios y por dos comercios del barrio. No hay devoluciones posibles.
-
-Con las rectas anteriores, el offset para 800 cuesta 600 más 1 440, es decir, 2 040, unas 2,55 por ejemplar. El digital cuesta 60 más 3 360, es decir, 3 420, unas 4,28. La diferencia es de 1 380 u. m. La demanda es conocida, el dinero está recaudado y el libro no cambiará: casi todo empuja hacia el offset. Conviene confirmar tres cosas antes de decidir: que la cotización siga vigente, que el plazo llegue a la fecha de entrega prometida y que la imprenta garantice al menos 800 ejemplares útiles.
-
-El contraste con Rosalba no está en el libro, que es casi igual como objeto, sino en la información sobre quién lo va a recibir. Si la asociación descubriera en la prueba que tres recetas tienen cantidades erróneas, todavía podría corregirlas antes de grabar planchas. Después, el error estaría multiplicado por 800, y ese riesgo justifica dedicar una tarde más a la revisión.
+La decisión incluye una renuncia explícita, la del digital integrado, y dice cómo se cubre. Ese es el tipo de recomendación que una junta puede aprobar con los ojos abiertos.
 
 ## Práctica
 
-**Materiales:** una hoja de cálculo o papel y calculadora, un libro que conozcas y, si puedes, dos cotizaciones reales. Si no las tienes, usa las cifras ficticias de la clase o inventa otras y señálalas como tales.
+**Materiales.** El texto de prueba del bloque, dos imágenes con ficha, la aplicación de maquetación evaluada con licencia legítima, un visor de PDF y, si es posible, InDesign o la herramienta que usaste en la clase anterior.
 
-**Tiempo orientativo:** dos horas.
+**Tiempo estimado.** Unas tres horas y media.
 
-1. **Ficha del libro (15 minutos).** Anota formato, páginas, tintas, papel, encuadernación y acabado. Guarda como `ficha-libro.md`.
-2. **Cotizaciones o supuestos (20 minutos).** Reúne al menos dos tiradas por método. Indica si son reales, con fecha y vigencia, o inventadas.
-3. **Fijo y variable (20 minutos).** Calcula ambos para cada método y anota la operación, no solo el resultado.
-4. **Tres tiradas (20 minutos).** Construye la tabla de total y unitario para una tirada pequeña, una media y una grande.
-5. **Cruce y sensibilidad (20 minutos).** Halla el punto de cruce y repítelo cambiando un supuesto cada vez.
-6. **Demanda (15 minutos).** Define tres escenarios de venta y explica de dónde sale cada uno.
-7. **Recomendación (10 minutos).** Escribe un párrafo con decisión, motivo, condición de revisión y límite.
+1. **Condiciones (20 minutos).** Consulta la fuente oficial y escribe `condiciones.md` con fecha, licencia, formatos de entrada y salida y lo pendiente.
+2. **Correspondencias (20 minutos).** Crea la tabla de conceptos en `correspondencias.md`.
+3. **Capítulo (60 minutos).** Maquétalo con dos maestras y al menos seis estilos.
+4. **Folleto (40 minutos).** Compón ocho páginas con columnas y una tabla. Comprueba el múltiplo de cuatro.
+5. **Verificación (20 minutos).** Ejecuta la comprobación previa y anota los avisos.
+6. **Exportación (20 minutos).** Genera `capitulo.pdf` y `folleto.pdf`.
+7. **Comparación (30 minutos).** Redacta `diferencias.md` con la tabla de diferencias, limitaciones y defectos y tu recomendación.
 
-**Entregables:** `comparacion-offset-digital.xlsx` o su equivalente en texto y `recomendacion-tirada.md`. Comprueba que otra persona pueda rehacer cada cifra solo con lo que has escrito.
+**Entregables.** Los cuatro documentos de texto, los dos PDF y los archivos de maqueta.
 
 ## Ejercicios
 
-**1. Explicar sin tecnicismos.** Describe en menos de cien palabras por qué el offset sale caro en tiradas muy pequeñas. *Aceptación:* menciona una preparación que se paga una vez y se reparte entre pocos. *Pista:* imagina que solo quisieras un ejemplar.
+**1. Múltiplo de cuatro.** Un folleto grapado tiene veintidós páginas de contenido. Propón tres soluciones.
 
-**2. Despejar costes.** Una cotización ficticia da 900 u. m. por 200 ejemplares y 1 500 u. m. por 500. Halla fijo y variable. *Aceptación:* operación visible. *Solución:* la diferencia es 600 por 300 ejemplares, 2 cada uno; el fijo es 900 menos 400, es decir, 500.
+*Criterio de aceptación:* cada solución da un múltiplo de cuatro e indica qué cuesta.
 
-**3. Hallar el cruce.** Método X: fijo 80, variable 5. Método Y: fijo 530, variable 2. *Aceptación:* cruce y comprobación a cada lado. *Solución:* 450 entre 3 da 150; con 100, X cuesta 580 e Y 730; con 200, X cuesta 1 080 e Y 930.
+*Solución comentada:* recortar a veinte, ampliar a veinticuatro con contenido útil o dejar dos páginas con un uso real, como notas o un plano. La cuarta opción, achicar la letra, debe justificarse con una prueba de lectura.
 
-**4. Vendido frente a impreso.** Gastas 2 000 u. m. en 800 ejemplares y vendes 250. Calcula ambos unitarios y comenta. *Aceptación:* distingue 2,50 de 8 y explica qué significa. *Pista:* el dinero ya salió entero.
+**2. Falsa familiaridad.** Busca una función que ya conocías y comprueba en un documento pequeño si se comporta igual.
 
-**5. Páginas y pliegos.** Un interior tiene 164 páginas y la imprenta trabaja con cuadernillos de 16. Propón dos soluciones. *Aceptación:* cada una indica qué cambia en la maqueta o el coste. *Pista:* los múltiplos cercanos son 160 y 176; también cabe preguntar por medios pliegos.
+*Criterio de aceptación:* describes la expectativa, la prueba y el resultado.
 
-**6. Caso con condiciones.** Una editorial necesita 120 ejemplares numerados para una presentación en poco tiempo. Recomienda un método. *Aceptación:* justifica con datos variables, plazo y coste, y dice qué habría que confirmar. *Solución comentada:* el digital es el candidato natural porque numera desde los datos y no necesita planchas; hay que confirmar papel disponible, tiempo de encuadernación y calidad en una muestra.
+*Pista:* prueba a modificar en una página un elemento que viene de la maestra y luego cambia la maestra.
+
+**3. Ficha de imagen.** Completa la ficha de dos imágenes, incluidos permisos y ajustes.
+
+*Criterio de aceptación:* otra persona podría saber qué se cambió y si puede publicarla.
+
+**4. Separaciones.** Verifica en el PDF si el texto negro usa solo la tinta negra.
+
+*Criterio de aceptación:* indicas el método usado y el resultado, o por qué no pudiste comprobarlo.
+
+*Pista:* algunos visores muestran las separaciones; si no, pregunta a la imprenta.
+
+**5. Intercambio.** Si dispones de un archivo IDML propio o de prueba, ábrelo y clasifica cinco observaciones en la matriz.
+
+*Criterio de aceptación:* al menos una observación se buscó comparando página por página.
+
+**6. Recomendación con condiciones.** Escribe en ciento cincuenta palabras la decisión para una biblioteca que publica un boletín mensual.
+
+*Criterio de aceptación:* incluye requisitos, una renuncia y la condición de revisión.
+
+*Solución comentada:* un boletín mensual castiga las herramientas lentas; la plantilla, los estilos y quién la mantiene pesan más que las funciones de libro.
+
+**7. Página de programa.** Convierte una lista de actos escrita como párrafo en una tabla o una estructura equivalente con día, hora, lugar y actividad.
+
+*Criterio de aceptación:* una persona encuentra en pocos segundos qué ocurre un día concreto a una hora concreta, y los datos coinciden con la lista original.
+
+*Pista:* ordena primero por día y hora; la hora va al comienzo de cada fila y siempre con el mismo formato.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se imprime mucho «para abaratar» | Se mira el unitario impreso | Calcular el coste por ejemplar vendido en tres escenarios |
-| Las cotizaciones no se pueden comparar | Papel o acabado distintos | Enviar la misma especificación a todos |
-| El cruce calculado no cuadra | Se restaron los términos al revés | Comprobar con una tirada a cada lado |
-| Sale un pliego parcial caro | No se preguntó por los múltiplos | Ajustar la paginación antes de cerrar la maqueta |
-| La segunda tanda se ve distinta | Cambió el equipo o el papel | Guardar ejemplar de referencia y pedir las mismas condiciones |
-| El color de cubierta decepciona | Se aprobó solo en pantalla | Pedir muestra en el equipo y papel finales |
-| Se llega tarde a la presentación | Se contó solo el tiempo de imprimir | Sumar encuadernación, acabado y transporte |
+| La imprenta rechaza el folleto | Número de páginas no múltiplo de cuatro | Ajustar el contenido antes de cerrar |
+| Se afirma un precio que ya no existe | Se copió de un material antiguo | Consultar la fuente oficial y fechar |
+| Imagen original sobrescrita | Se editó sin copia | Carpeta de originales que no se toca |
+| Cabecera igual en todos los capítulos | La variable llegó como texto fijo | Buscar y reconstruir tras importar |
+| Falta el libro digital al final | No se verificó la salida antes de elegir | Comprobar formatos en los requisitos |
+| Dos versiones del mismo documento | Se alterna entre programas | Acordar un solo archivo maestro |
 
-Los dos errores más graves son los dos primeros, porque no se ven hasta que el dinero está gastado. El primero produce cajas de libros sin destino. El segundo lleva a elegir una imprenta por un precio que correspondía a un libro peor. En ambos casos el remedio es previo y barato: escribir la especificación y los escenarios antes de mirar la cifra más baja.
+El más dañino para una organización pequeña es decidir a partir de una descripción desactualizada. Se presupuesta mal, se promete una función que ya no está o se descarta una opción por una condición que cambió. La cura cuesta diez minutos: consultar y fechar.
+
+El segundo es el archivo único en el ordenador de una sola persona. Si Nora es la única que sabe dónde está el folleto y con qué se hizo, la continuidad de la publicación depende de su disponibilidad. Una carpeta compartida, una nota con la versión del programa y un responsable suplente resuelven casi todo.
 
 ## Autoevaluación
 
-1. ¿Qué elemento del offset no existe en la impresión digital y qué consecuencia tiene?
+**1. ¿Qué parte de lo aprendido en otro programa se transfiere y qué parte no?**
 
 <details><summary>Respuesta</summary>
 
-La plancha, junto con la puesta a punto asociada. Genera un coste fijo relevante que perjudica las tiradas cortas y se diluye en las largas.
+Se transfieren los conceptos y el razonamiento sobre herencia y comprobación. No se transfieren los nombres, la ubicación de las opciones ni necesariamente el comportamiento exacto.
 
 </details>
 
-2. ¿Por qué el unitario digital baja poco al aumentar la tirada?
+**2. ¿Por qué un folleto grapado exige múltiplos de cuatro?**
 
 <details><summary>Respuesta</summary>
 
-Porque casi todo su coste es variable: cada ejemplar consume impresiones, papel y acabado. Hay poco fijo que repartir.
+Porque cada hoja plegada produce cuatro páginas; no se puede grapar media hoja sin un procedimiento distinto.
 
 </details>
 
-3. Dos métodos se igualan en 225 ejemplares. ¿Qué significa para una tirada de 230?
+**3. ¿Qué riesgo introduce editar imágenes sin salir de la maqueta?**
 
 <details><summary>Respuesta</summary>
 
-Que la diferencia de coste es mínima. Conviene decidir por plazo, calidad, papel y riesgo, y confirmar los supuestos.
+Perder el control del original y de los cambios realizados. Se mitiga con copias intactas y fichas.
 
 </details>
 
-4. ¿Cuándo un ejemplar de 2,40 u. m. puede haber costado 6,86?
+**4. ¿Cómo se comprueba el intercambio entre programas?**
 
 <details><summary>Respuesta</summary>
 
-Cuando se imprimieron muchos más de los vendidos y el gasto total se divide solo entre los vendidos.
+Con un documento representativo que incluya las funciones que usas, comparando las salidas página por página y buscando cambios poco visibles.
 
 </details>
 
-5. ¿Es correcto afirmar que el offset siempre tiene más calidad?
+**5. ¿Qué diferencia hay entre diferencia, limitación y defecto?**
 
 <details><summary>Respuesta</summary>
 
-No. Depende del equipo, el papel, el archivo y el control del taller. Se decide con muestras comparables.
+La diferencia sale distinta y es aceptable; la limitación es algo que no se puede hacer; el defecto es un resultado incorrecto. Cada uno pide una respuesta distinta.
 
 </details>
 
-6. ¿Qué precaución tiene guardar cubiertas offset para encuadernar interiores a demanda?
+**6. ¿Qué haces si necesitas EPUB y la herramienta no lo genera?**
 
 <details><summary>Respuesta</summary>
 
-El lomo debe mantenerse. Si cambian las páginas o el papel, las cubiertas guardadas dejan de ajustar.
+Planificar una segunda rama desde el texto corregido y decidir cómo llegarán las correcciones a ambas, o elegir otra herramienta.
 
 </details>
 
-7. ¿Qué límite tiene calcular fijo y variable a partir de dos cotizaciones?
+**7. ¿Qué debe incluir una recomendación?**
 
 <details><summary>Respuesta</summary>
 
-Supone una relación lineal. Puede haber escalones, cambios de máquina o redondeos fuera del intervalo cotizado.
+Requisitos, pruebas realizadas, renuncias, fecha de las condiciones consultadas y los cambios que obligarían a revisarla.
 
 </details>
 
@@ -322,73 +338,73 @@ Supone una relación lineal. Puede haber escalones, cambios de máquina o redond
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Offset | Offset lithography | Impresión en la que la tinta pasa de la plancha a una mantilla y de esta al papel |
-| Plancha | Printing plate | Lámina que contiene la imagen que se entinta |
-| Mantilla | Blanket | Revestimiento de caucho que transfiere la tinta |
-| Impresión digital | Digital printing | Impresión desde datos sin forma impresora permanente |
-| Tóner | Toner | Pigmento en polvo o líquido usado en equipos electrofotográficos |
-| Coste fijo | Fixed cost | Gasto de un trabajo que no crece con la tirada |
-| Coste variable | Variable cost | Gasto que se suma con cada ejemplar |
-| Punto de cruce | Break-even point | Cantidad en la que dos alternativas cuestan lo mismo |
-| Tirada | Print run | Número de ejemplares de una impresión |
-| Cuadernillo | Signature | Pliego plegado que aporta un grupo de páginas |
+| encuadernación a caballete | saddle stitching | Grapado por el centro de hojas plegadas |
+| imposición | imposition | Colocación de páginas en el pliego para que queden en orden |
+| arrastre | creep | Desplazamiento de las hojas interiores en un cuadernillo |
+| formato de intercambio | interchange format | Archivo pensado para pasar trabajo entre programas |
+| falsa familiaridad | false familiarity | Suponer que algo parecido se comporta igual |
+| separación de color | color separation | Descomposición de la imagen en las tintas de impresión |
+| archivo maestro | master file | Versión desde la que se corrige y se exporta |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** una comparación de costos entre offset y digital para tres tiradas con supuestos declarados.
+El artefacto es el capítulo maquetado con estilos, su PDF y la tabla de diferencias con InDesign.
 
-**Lista de verificación:**
+Lista de verificación:
 
-- Las especificaciones del libro son idénticas para ambos métodos.
-- Cada cifra se identifica como cotización fechada o como supuesto inventado.
-- Se muestran fijo, variable, total y unitario.
-- El punto de cruce se comprueba a ambos lados.
-- Hay al menos un análisis de sensibilidad y tres escenarios de venta.
-- La recomendación dice cuándo dejaría de valer.
+- Las condiciones comerciales tienen fuente y fecha, y lo no verificado está marcado.
+- El capítulo usa maestras y estilos sin formato manual injustificado.
+- El folleto de prueba tiene un número de páginas compatible con su encuadernación.
+- Los PDF se abrieron fuera del programa y se revisaron con la lista común.
+- La tabla separa diferencias, limitaciones y defectos.
+- Las imágenes tienen ficha y permiso.
+- La recomendación dice cuándo se revisará.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Solo compara precios unitarios o mezcla especificaciones distintas |
-| Suficiente | Calcula tres tiradas con supuestos claros y halla el cruce |
-| Sólido | Además analiza demanda, sensibilidad y riesgos no económicos y propone cuándo revisar |
+Rúbrica:
+
+- **Insuficiente:** tabla de impresiones generales o sin prueba con el mismo material.
+- **Suficiente:** maqueta correcta, comparación basada en pruebas y recomendación clara.
+- **Sólido:** además, prueba el intercambio, detecta cambios poco visibles y organiza la continuidad.
 
 ## Límites
 
-Esta clase no enseña a manejar una máquina ni cubre en detalle otras técnicas, como el huecograbado, la flexografía, la serigrafía, la risografía o la impresión tipográfica artesanal, que pueden ser adecuadas en proyectos concretos. El modelo de fijo y variable es una simplificación útil, no la contabilidad de una imprenta.
+No se afirma qué funciones tiene hoy la aplicación, ni su precio, ni su nombre comercial, ni su licencia: todo ello cambia; solo se recogen los datos fechados que figuran arriba. La comparación con InDesign que hagas vale para las versiones que probaste y para tu tipo de documento; no es un juicio general.
 
-La frontera entre tiradas cortas y largas, los múltiplos de páginas, los papeles admitidos y los plazos varían según el país, el taller y el momento. Las condiciones comerciales de imprentas y plataformas cambian; para esta clase no se consultó ninguna, así que debes revisar las que te afecten y anotar la fecha.
+No se cubren imposición avanzada, tintas especiales ni automatización. Las convenciones de folletos y memorias locales son libres en gran medida; prioriza lectura y respeto a las personas retratadas.
 
-Si usas una herramienta de inteligencia artificial para montar la hoja de cálculo, comprueba las fórmulas a mano con al menos una fila y declara el uso. No le pidas precios: no puede conocer la cotización de tu imprenta.
+Si usas un asistente de IA para redactar pies o resumir testimonios, contrasta cada dato con la persona o el documento, no permitas que invente fechas ni nombres y declara el uso. No subas testimonios personales a un servicio sin consentimiento.
 
-En lo ético, no presentes como real un presupuesto inventado ni ocultes a una autora el riesgo de una tirada grande que tú no vas a pagar. En accesibilidad, ten presente que las tiradas cortas facilitan producir variantes, como una edición en letra grande. En derechos, pedir muestras o cotizaciones no autoriza a la imprenta a reproducir tu obra para otros fines; conviene que el encargo lo deje claro, y lo exigible depende de la ley aplicable. Nada de esto es asesoría legal.
+En accesibilidad, un folleto en PDF para pantalla debe poder leerse ampliado y con orden lógico; ofrece también el programa de actos como texto en una página web o un mensaje si es posible. En derechos, las fotografías familiares prestadas tienen autor y titulares, aunque nadie recuerde quién las tomó; documenta lo que sepas.
 
 ### Preguntas frecuentes
 
-**¿Puedo calcular el cruce con una sola cotización por método?** No. Con un solo total no puedes separar fijo de variable. Pide dos tiradas; la imprenta suele poder darlas sin dificultad.
+**¿Puedo abrir archivos antiguos de InDesign?** El formato nativo no suele abrirse en otros programas. Pide un IDML o un PDF y prevé revisión.
 
-**¿El digital no necesita ninguna prueba?** Sí la necesita. Que no haya planchas no garantiza que el archivo, el papel o los colores salgan como esperas.
+**¿Conviene esperar a que todo esté escrito antes de maquetar?** Puedes preparar maestras y estilos con un texto provisional mientras los vecinos entregan testimonios. La composición definitiva, en cambio, conviene hacerla cuando los textos estén revisados y los permisos confirmados, para no rehacer páginas porque alguien retira una foto a última hora.
+
+**¿Una alternativa sirve para un trabajo profesional?** Sirve si el resultado cumple las especificaciones y el flujo se sostiene. Eso se demuestra con pruebas, no con la categoría del producto.
 
 ## Fuentes
 
-- Helmut Kipphan (ed.), *Handbook of Print Media*, Springer. Qué respalda: principios técnicos del offset y de las tecnologías de impresión digital (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
-- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: flujo de producción y comparación de procesos (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
-- Adrian Bullock, *Book Production*, Routledge. Qué respalda: decisiones de producción editorial, tiradas y costes (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
-- ISO 12647-2, control de proceso para la impresión litográfica offset. Qué respalda: existencia de criterios normalizados de reproducción en offset (ficha confirmada: https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: relación entre diseño, paginación y fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
+- Documentación oficial de Affinity Publisher y de su propietario actual. Respalda funciones, formatos y condiciones de licencia vigentes. (verificada: https://www.affinity.studio/page-layout-software; consultada el 2026-12-25; Affinity es hoy una aplicación gratuita de Canva que reúne la maquetación y exige cuenta).
+- Documentación oficial de Adobe InDesign sobre IDML y exportación. Respalda el formato de intercambio. (verificada: https://helpx.adobe.com/indesign/desktop.html; consultada el 2026-12-25; verificada la exportación; el detalle de IDML consta en https://www.affinity.studio/page-layout-software).
+- ISO 15930, PDF/X. Respalda los requisitos del PDF para intercambio gráfico. (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 32000, Portable Document Format. Respalda la base del formato PDF. (oficial; ficha confirmada: https://committee.iso.org/standard/75839.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
+- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición para comparar resultados. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Formatos y tamaños de libro, para entender los pliegos, y en Papel: tipos, gramaje y volumen, para exigir el mismo soporte en ambas cotizaciones. Volverá a aparecer en Cálculo de costos de producción, donde el fijo y el variable se desglosan partida por partida, y en Cotización y trato con imprentas.
+Se apoya en Adobe InDesign, con el mismo juego de conceptos, y en Elegir herramientas: criterios y flujo de trabajo, para decidir con requisitos. Se relaciona con Illustrator, Inkscape y vectores y con Photoshop, GIMP y tratamiento de imagen, que profundizan en lo que aquí se toca dentro de la maqueta.
 
-La siguiente clase, Impresión bajo demanda, lleva la lógica del digital a su extremo: un ejemplar se fabrica cuando alguien lo compra. Conserva tu tabla de escenarios, porque te servirá para preguntar cuándo ese modelo compensa su unitario más alto.
+La siguiente, Scribus y alternativas libres, lleva la pregunta un paso más allá: qué ocurre cuando además de evitar una suscripción quieres un programa de código abierto, y qué significa eso en la práctica para tus archivos y tu aprendizaje.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.14](../../25/14/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.16 →](../../25/16/README.md)**
+**[← Clase 25.14](../../25/14/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.16 →](../../25/16/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

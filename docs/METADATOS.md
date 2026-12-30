@@ -74,16 +74,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Parte de referencia: [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md). Complemento en [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md).
+Parte de referencia: [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md). Complemento en [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md).
 
-- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
-- [27.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/27/05/README.md)
-- [27.06 · ONIX para libros](../classes/27/06/README.md)
-- [27.07 · Registros MARC](../classes/27/07/README.md)
-- [27.08 · BIBFRAME y datos enlazados](../classes/27/08/README.md)
-- [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
-- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
-- [27.21 · Proyecto: ficha de metadatos completa multicanal](../classes/27/21/README.md)
+- [28.01 · Qué son los metadatos y por qué importan](../classes/28/01/README.md)
+- [28.05 · Clasificaciones temáticas: BISAC, Thema, CDU, Dewey](../classes/28/05/README.md)
+- [28.06 · ONIX para libros](../classes/28/06/README.md)
+- [28.07 · Registros MARC](../classes/28/07/README.md)
+- [28.08 · BIBFRAME y datos enlazados](../classes/28/08/README.md)
+- [28.09 · Dublin Core y esquemas simples](../classes/28/09/README.md)
+- [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
+- [28.21 · Proyecto: ficha de metadatos completa multicanal](../classes/28/21/README.md)
 
 ## 👥 Roles relacionados
 

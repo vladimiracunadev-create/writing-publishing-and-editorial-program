@@ -1,348 +1,344 @@
 <div align="center">
 
-# 📗 Clase 34.02 — Atención, memoria y comprensión
+# 📗 Clase 34.02 — Tipos de fuente: primaria, secundaria, terciaria
 
-**Bloque 34 · Psicología del lector · clase 2 de 18**
+**Bloque 34 · Investigación y documentación · clase 2 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.01](../../34/01/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.03 →](../../34/03/README.md)**
+**[← Clase 34.01](../../34/01/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.03 →](../../34/03/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Cognición de la lectura dibujaste el recorrido que va desde las letras hasta una representación de la situación, y viste que todos sus pasos comparten un recurso limitado. Esta clase mira ese recurso de cerca: qué es atender, cuánto puedes mantener en la mente a la vez, qué queda al día siguiente y por qué dos personas olvidan cosas distintas del mismo capítulo.
+En la clase Preguntas de investigación convertiste un interés en una pregunta central y cinco subpreguntas, y anotaste junto a cada una qué tipo de fuente la respondería. Hiciste esa anotación con intuición. Aquí le das fundamento.
 
-El caso conductor es ficticio. Amalia Retamal edita una novela histórica ambientada en un puerto. En el capítulo cuatro aparecen, en cinco páginas, un capitán, su contramaestre, dos hermanas comerciantes, un notario, un prestamista, el nombre de un barco, el nombre antiguo de una calle y una deuda con tres fechas. Varios lectores de prueba dicen lo mismo: «Me perdí». El autor responde que todo está explicado, y es cierto. El problema no es que falte información, sino que llega toda junta.
+El caso conductor es el de Nora Vidal, personaje inventado, que escribe un libro sobre una huelga de lavanderas en una ciudad ficticia, Puerto Almendro, hacia 1920. Nora ha reunido diez materiales: una entrada de enciclopedia, una tesis sobre trabajo femenino, un recorte de prensa de la época, una hoja de reivindicaciones firmada, una carta de una lavandera a su hermana, una novela ambientada en la huelga, un blog, una fotografía, una estadística municipal y una entrevista grabada en los años ochenta a la nieta de una de las huelguistas. Todo le parece igual de valioso, porque todo habla del mismo asunto.
 
-Vas a producir `carga-de-memoria.md`: el análisis de un capítulo, propio o de un texto del que puedas usar un fragmento, con los puntos donde la carga es alta, la causa probable de cada uno y una propuesta de ayuda. Necesitas un capítulo o un apartado de unas cinco a diez páginas, lápiz y un lector voluntario.
+No todo vale lo mismo, y la razón no es que unos textos sean mejores que otros. Es que están a distinta distancia del hecho y sirven para probar cosas distintas. Vas a producir `tipos-de-fuente.md`: una tabla de diez fuentes de tu tema clasificadas por tipo, con una línea que justifique cada clasificación en relación con tu pregunta.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Diferenciar atención sostenida, atención selectiva, memoria de trabajo y memoria a largo plazo con ejemplos de lectura.
-2. Explicar cómo el conocimiento previo cambia lo que un lector puede comprender y recordar.
-3. Separar la dificultad que viene del texto de la que viene de lo que el lector no sabe.
-4. Localizar en un capítulo los puntos donde hay demasiadas piezas nuevas o dependencias lejanas.
-5. Proponer ayudas concretas y justificar cuál conviene en cada punto, sin recargar.
-6. Comprobar con un lector si la ayuda funciona.
+1. Definir fuente primaria, secundaria y terciaria en relación con una pregunta.
+2. Clasificar una fuente justificando la clasificación con quién la produjo, cuándo y con qué relación con el hecho.
+3. Explicar por qué una misma fuente puede ser primaria para una pregunta y secundaria para otra.
+4. Reconocer fuentes híbridas y separar en ellas qué parte es testimonio y qué parte interpretación.
+5. Remontar una afirmación desde una síntesis hasta la fuente de la que depende.
+6. Asignar a cada fuente lo que puede probar y lo que no.
+7. Distinguir la cercanía al hecho de la fiabilidad.
 
 ## Por qué importa
 
-Un libro largo es un ejercicio de memoria. El lector llega al capítulo doce cargando lo que entendió en el dos, y si esa carga se le cayó, lo que sigue pierde sentido. A menudo abandona sin saber explicar por qué. Para quien edita, esas caídas son localizables y reparables, siempre que sepa dónde mirar.
+Un dato viaja. Un testigo lo cuenta, un periodista lo resume, un estudioso lo cita, una enciclopedia lo condensa y un libro divulgativo lo repite con más seguridad que todos los anteriores. En cada salto se pierden condiciones: el «dicen que fueron unas doscientas» se convierte en «doscientas lavanderas». Si tu libro toma el último eslabón como si fuera el primero, hereda todos los recortes sin saberlo.
 
-El problema auténtico es que el autor y el editor no sienten la carga. Conocen a los personajes como a sus parientes y los términos como a sus herramientas. La misma página que para ellos es ligera, para alguien que la ve por primera vez puede pedir retener diez cosas nuevas.
+Clasificar las fuentes te obliga a preguntarte cuántos saltos hay entre lo que lees y lo que ocurrió. No te dice si el dato es cierto. Te dice qué tendrías que comprobar y a quién tendrías que ir para comprobarlo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Atención sostenida | Mantener el foco durante un tiempo | Decide cuánto rinde una sesión de lectura |
-| Atención selectiva | Elegir qué procesar y qué ignorar | Recuadros y notas compiten con el texto |
-| Memoria de trabajo | Pocas piezas activas a la vez | Explica la saturación ante muchas novedades |
-| Memoria a largo plazo | Almacén organizado y amplio | Es la base que permite entender lo nuevo |
-| Conocimiento previo | Esquemas que ordenan la información | Cambia qué es difícil para cada lector |
-| Recuperación | Buscar con pistas | Las recapitulaciones funcionan como pistas |
+| Cercanía | Cuántas manos median entre hecho y texto | Cada mediación puede recortar o añadir |
+| Pregunta | La categoría depende de qué quieres saber | Evita etiquetas fijas que engañan |
+| Híbridos | Una fuente mezcla registro y análisis | Obliga a leer por partes |
+| Remontar | Seguir las notas hasta el origen | Detecta errores repetidos |
+| Alcance | Cada fuente prueba unas cosas y no otras | Protege de conclusiones excesivas |
 
 ## La idea, paso a paso
 
-### Atender es elegir
+### Qué es una fuente
 
-Ahora mismo llegan a tus sentidos muchas cosas: ruidos, la presión de la silla, los márgenes de la pantalla, tus propios pensamientos. Atender es dar prioridad a una parte y dejar el resto en segundo plano. Leer pide dos formas de atención que conviene distinguir.
+Llamamos **fuente** a cualquier cosa de la que puedes obtener información para responder una pregunta. No tiene por qué ser un texto. Puede ser una fotografía, una herramienta, un edificio, una grabación, una partitura, un plano o la memoria de una persona. Lo que la convierte en fuente no es su forma sino el uso que haces de ella.
 
-La **atención selectiva** separa lo relevante de lo que compite con ello. En una página, compiten el cuerpo del texto, las notas al pie, los recuadros, las ilustraciones, las cabeceras. Si todo grita con la misma fuerza, el lector gasta esfuerzo en decidir qué leer antes de leer.
+Esto tiene una consecuencia poco obvia: no hay objetos que sean fuentes en sí mismos. Una lista de la compra de 1920 es un papel sin interés hasta que alguien quiere saber qué se comía en una casa obrera. Entonces es una fuente, y bastante buena. Nora no encontró «fuentes sobre la huelga» ya hechas; convirtió materiales en fuentes al preguntarles algo.
 
-La **atención sostenida** es mantener el foco durante un periodo. Fluctúa. Depende del cansancio, del interés, del entorno, de la hora, de la dificultad. Es habitual que, en mitad de una página, los ojos sigan avanzando mientras la mente está en otra parte, y que uno lo descubra diez líneas después. Se suele llamar a esto divagación mental, y no es un fallo moral: es parte de cómo funciona la mente.
+### La fuente primaria
 
-**Consecuencia editorial.** No puedes garantizar que el lector esté atento. Puedes ofrecer puntos de reentrada: subtítulos que permitan saber dónde se está, párrafos con una primera frase que anuncie su asunto, capítulos cuyo comienzo recuerde brevemente el hilo. Así, quien se distrajo puede volver sin releer tres páginas.
+Una **fuente primaria** es la que está en contacto directo con aquello que quieres estudiar: un testimonio de quien participó o presenció, un documento producido durante el hecho como parte de él, o un objeto que es huella de él. Para Nora y su huelga, son primarias la hoja de reivindicaciones, la carta de la lavandera y la fotografía tomada durante los días de paro.
 
-**Contraejemplo.** La idea de que la capacidad de atención de las personas se ha reducido a unos pocos segundos circula mucho y a menudo sin fuente comprobable. No la repitas. Una persona que no aguanta un folleto puede pasar dos horas con una novela que le interesa. La atención no es una cifra fija, sino algo que se entrega según la tarea y el interés.
+La palabra clave es «directo», y directo no significa verdadero. La carta puede exagerar el número de compañeras para animar a la hermana. La hoja de reivindicaciones expresa lo que las firmantes querían pedir, no necesariamente todo lo que pensaban. La fotografía muestra a un grupo delante de un lavadero; no dice qué día fue ni si las mujeres estaban en huelga o descansando. Una fuente primaria tiene la ventaja de la cercanía y los límites de su punto de vista.
 
-### La memoria de trabajo: una mesa pequeña
+Dentro de las primarias conviene distinguir dos familias, porque se leen de forma diferente. Unas son **registros**: documentos que se producen como parte de una actividad y sin pensar en la posteridad, como una nómina, un libro de cuentas, una denuncia policial o un acta. Otras son **testimonios**: alguien cuenta lo que vio o vivió, en el momento o después, con la intención de informar, justificarse o recordar, como una carta, un diario, unas memorias o una entrevista. Los registros suelen ser secos y fiables para lo que registran; los testimonios aportan sentido y experiencia, y también reconstrucción.
 
-La **memoria de trabajo** es lo que mantienes activo mientras lo usas. Cuando lees «aunque el notario había firmado antes de que el barco zarpara», tienes que sostener el «aunque» hasta que llegue lo que contradice, y ordenar dos hechos en el tiempo. Imagínala como una mesa pequeña: cabe lo que estás usando y, si pones más, algo se cae al suelo.
+### La memoria tardía
 
-El psicólogo George Miller popularizó en 1956 la imagen de unas siete unidades. Investigaciones posteriores, como las que revisa Nelson Cowan, sugieren que, cuando se impide repasar y agrupar, el número de elementos independientes que se mantienen suele ser menor, en torno a cuatro. Las cifras dependen mucho de la tarea y de la persona, así que no sirven para contar personajes y decretar que cinco son demasiados. Lo que sí sostienen es la idea cualitativa: el espacio es limitado.
+La entrevista a la nieta, grabada sesenta años después, plantea un caso delicado. La nieta no presenció la huelga. Cuenta lo que le contaron. Respecto a la huelga, no es testigo: es transmisora. Respecto a otra pregunta, como «¿qué memoria de la huelga conservó la familia?», sí es testimonio directo, porque lo que quieres estudiar es precisamente esa memoria.
 
-Lo decisivo es qué cuenta como una unidad. Para quien conoce un barco, «contramaestre» es una pieza que arrastra funciones, jerarquía y lugar a bordo. Para quien no, es un sonido que hay que sostener mientras se averigua qué hace. Agrupar información en bloques con sentido amplía lo que se puede manejar, y esa agrupación depende del conocimiento que ya se tiene.
+Un testimonio dado mucho después de los hechos por una persona que sí estuvo tiene un estatus intermedio. Es primario porque viene de la experiencia, y a la vez está moldeado por los años, por lo que se ha contado muchas veces y por lo que se supo después. No se descarta: se lee sabiendo eso. La clase Entrevistas como fuente enseña a preguntar para separar lo vivido de lo oído.
 
-**Ejemplo.** La serie de letras «ISBN» es una unidad para alguien del mundo del libro y cuatro para quien no la conoce. «El ISBN de la edición en rústica» pide muy poco esfuerzo al primero y bastante al segundo, que además no sabe qué es «rústica» en este sentido.
+### La fuente secundaria
 
-**Límite.** La metáfora de la mesa simplifica. Los modelos de la memoria de trabajo, como el de Alan Baddeley, distinguen componentes para la información verbal y la visual, y un sistema que coordina. Para editar no necesitas elegir modelo. Necesitas recordar que sostener muchas cosas nuevas a la vez, con relaciones entre ellas, sobrecarga.
+Una **fuente secundaria** analiza, interpreta o sintetiza fuentes primarias con la distancia de quien no formó parte del hecho. La tesis sobre trabajo femenino que Nora encontró es secundaria: su autora reunió nóminas, padrones y artículos, y propuso explicaciones.
 
-### La memoria a largo plazo: la biblioteca que ya traes
+Su valor no es la cercanía, que no tiene, sino otra cosa: puede ver conjuntos que ningún testigo vio. La lavandera sabe cuánto cobraba ella; la investigadora puede comparar salarios de doscientas personas en varios años. La secundaria también aporta método, discusión con otros autores y una bibliografía que te lleva de vuelta a las primarias.
 
-La **memoria a largo plazo** guarda lo que sabes: palabras, hechos, experiencias, procedimientos, formas de los relatos. No se parece a un archivo de fotografías. Recordar es reconstruir, y en esa reconstrucción entran expectativas y conocimientos generales. Frederic Bartlett, en los años treinta, observó que al volver a contar un relato de una cultura ajena, sus participantes lo acomodaban a lo que les resultaba familiar. El estudio es antiguo y sus métodos no son los actuales, pero la tendencia general se ha observado de muchas maneras: recordamos lo que encaja mejor de lo que no encaja, y a veces encajamos lo que no estaba.
+Su riesgo es doble. Puede interpretar mal, y puede quedarse anticuada porque después aparecieron documentos o enfoques nuevos. Lee siempre en una secundaria qué material usó, dónde lo encontró y qué dice que no pudo saber. Una buena fuente secundaria declara sus huecos.
 
-A esas estructuras de conocimiento que organizan lo nuevo se les suele llamar **esquemas**. Tienes un esquema de «ir a una librería» que incluye estantes, caja y bolsa. Cuando un texto menciona una librería, todo eso queda disponible sin que se escriba. Cuando el texto describe una librería en la que no se puede tocar nada y los libros se piden por número, tu esquema estorba y hay que corregirlo.
+### La fuente terciaria
 
-Para el lector, el conocimiento previo hace tres cosas. Permite inferir lo no dicho. Ofrece lugares donde colgar lo nuevo, de modo que se recuerda mejor. Y libera espacio en la mesa, porque varias piezas se vuelven una.
+Una **fuente terciaria** reúne y condensa información de otras fuentes para orientar al lector: enciclopedias, manuales, diccionarios biográficos, cronologías, resúmenes generales. La entrada sobre la historia de Puerto Almendro que menciona en dos líneas «la huelga de las lavanderas de 1920» es terciaria.
 
-Un estudio muy citado de Donna Recht y Lauren Leslie, publicado a fines de los ochenta, pidió a escolares que leyeran un relato sobre un partido de béisbol: quienes sabían de béisbol comprendieron y recordaron mejor, incluso si tenían menor habilidad lectora general, que otros con más habilidad pero menos conocimiento del juego. Es un estudio con una muestra concreta y una tarea concreta; no autoriza a decir que el conocimiento lo es todo, pero ilustra bien su peso.
+No la desprecies. Es el mejor punto de partida para situarte, aprender el vocabulario y descubrir nombres, fechas y términos de búsqueda. Su límite es que normalmente no muestra cómo llegó a lo que afirma, comprime los matices y puede repetir sin comprobar. Úsala para orientarte y después remóntate. Una terciaria rara vez debería sostener sola una afirmación importante de tu libro.
 
-### Cómo se construye el sentido con lo que ya se sabe
+![Tres capas: en el centro la fuente primaria, alrededor la secundaria que la analiza y por fuera la terciaria que resume ambas](../../../assets/diagramas/clases/34-02-1.svg)
 
-Leer consiste en ir actualizando una representación. Cada frase añade, confirma o corrige. Para que la nueva información se integre, tiene que haber algo activo con lo que unirla. Si la conexión está lejos, el lector debe recuperarla de la memoria a largo plazo, y eso cuesta, sobre todo si la guardó sin pistas.
+La figura dibuja las tres categorías como capas de distancia, con la primaria en el centro. Sostiene una conclusión práctica: cuanto más afuera estás, más cómodo es leer y más lejos estás de la prueba. Deja de valer como escala de calidad. Una secundaria rigurosa puede ser mucho más digna de confianza que un testimonio primario interesado, y para ciertas preguntas la distancia es una ventaja.
 
-![Secuencia que va de atender un fragmento a mantenerlo activo, integrarlo con lo sabido, guardarlo y recuperarlo más tarde](../../../assets/diagramas/clases/34-02-1.svg)
+### La categoría depende de la pregunta
 
-La figura muestra el recorrido desde atender hasta recuperar. Lo que sostiene es que un olvido puede tener orígenes distintos: no se atendió, no cupo, no se integró o no se encuentra la pista para traerlo. Cada origen pide una respuesta diferente. Deja de valer si se toma como un tubo en el que la información viaja sin cambios; en cada paso se transforma.
+Este es el punto que más confunde. Las etiquetas no van pegadas al objeto. Van pegadas a la relación entre el objeto y tu pregunta.
 
-Observa las consecuencias. Si el fallo fue de atención, ayuda un punto de reentrada. Si fue de capacidad, ayuda dosificar. Si fue de integración, ayuda explicitar la relación: «esto importa porque». Si fue de recuperación, ayuda una pista en el momento preciso: «el prestamista, el mismo que había comprado la casa de las hermanas».
+Toma el recorte de prensa de 1920. Si preguntas «¿cómo presentó la prensa local a las huelguistas?», el artículo es primario: el modo en que el periódico habla es exactamente lo que estudias. Si preguntas «¿cuántas mujeres dejaron el trabajo?», el artículo es secundario respecto de ese dato, porque el periodista probablemente no las contó: preguntó a la patronal, a un guardia o a alguien que pasaba.
 
-### Dificultad del texto y dificultad del lector
+![Comparación de cómo un artículo de prensa de 1920 es primario para una pregunta y secundario para otra](../../../assets/diagramas/clases/34-02-3.svg)
 
-Aquí está la distinción que más cuesta y que más rinde. Cuando alguien dice que un capítulo es difícil, la dificultad puede venir de dos lugares.
+La comparación muestra el mismo papel cambiando de función. Sostiene que antes de etiquetar hay que escribir la pregunta, y que una tabla de fuentes sin columna de pregunta está incompleta. Deja de valer si se usa para justificar cualquier cosa: que la categoría dependa de la pregunta no convierte en testigo a quien no estuvo, ni en análisis a un simple registro.
 
-Del **texto**: muchas relaciones que hay que sostener a la vez, frases encajadas, saltos en el tiempo sin señales, términos usados antes de definirse, información importante enterrada en incisos, referentes ambiguos. Son rasgos que se pueden señalar con el dedo en la página.
+La novela ambientada en la huelga es otro caso instructivo. Sobre los hechos de 1920, no es fuente: la autora imaginó personajes y escenas. Sobre «¿cómo se ha representado la huelga en la ficción posterior?», es primaria. Muchos errores de divulgación nacen de tomar una escena novelesca por un episodio real. Si una novela te da una pista (una calle, un apodo, una canción), trátala como pista que hay que buscar en otra parte.
 
-Del **lector respecto de ese texto**: no sabe qué es un contramaestre, no conoce la época, no está acostumbrado a narradores que alternan, no tiene el concepto matemático que el párrafo presupone. No están en la página. Aparecen solo cuando esa persona la lee.
+### Fuentes híbridas
 
-La teoría de la carga cognitiva, asociada a John Sweller y desarrollada sobre todo en el campo de la enseñanza, propone una distinción parecida: la carga que viene de la complejidad propia del contenido, que depende también de lo que el aprendiz ya domina, y la carga añadida por la forma de presentarlo, que se puede reducir. Es un marco útil y discutido en sus detalles, en particular en cómo medir cada tipo. Úsalo como orientación, no como instrumento de medida.
+Muchas fuentes mezclan niveles. Unas memorias escritas treinta años después contienen recuerdos propios, anécdotas que otros contaron y juicios que el autor formó más tarde. Una biografía académica es secundaria, pero puede incluir en apéndice cartas inéditas transcritas, que son primarias. Un blog puede reproducir la foto de un documento (primario) y rodearlo de interpretación (secundaria, de calidad incierta).
 
-![Cuatro cuadrantes que cruzan la complejidad del texto con el conocimiento previo del lector para decidir qué ayuda ofrecer](../../../assets/diagramas/clases/34-02-2.svg)
+La solución es clasificar por partes. En tu ficha, en vez de «blog», escribe «imagen del acta: primaria, pendiente de localizar el original; comentario del autor: secundario sin método explícito». Así no heredas la calidad de la interpretación junto con el valor del documento, ni al contrario.
 
-La matriz cruza los dos orígenes. Lo que se ve es que no existe una ayuda buena en general: lo que salva a un lector nuevo puede aburrir a uno informado. Sostiene la necesidad de decidir primero para quién se edita. Deja de valer si tratas los cuadrantes como tipos fijos de persona: la misma lectora es experta en un capítulo y novata en el siguiente.
+También las reproducciones cambian cosas. Una edición moderna de cartas antiguas moderniza la ortografía, omite pasajes o añade puntuación. Es la vía habitual de acceso y está bien usarla, pero di que citas por esa edición y, si un detalle depende de la grafía o de un corte, intenta ver el original o su imagen.
 
-**Ejemplo.** En un manual de encuadernación, la frase «cose los cuadernillos a la española» puede ser transparente para una aprendiz avanzada y opaca para quien llega por primera vez. Explicar qué es un cuadernillo cada vez irrita a la primera; no explicarlo nunca pierde al segundo. Una solución: definir una vez al inicio, marcar el término y remitir al glosario.
+### La cadena de transmisión
 
-### Señales de sobrecarga en una página
+Imagina que Nora lee en el blog: «Más de trescientas lavanderas paralizaron la ciudad durante nueve días». El blog cita un libro divulgativo. El libro cita la tesis. La tesis cita el recorte de prensa. El recorte dice: «según se asegura, cerca de trescientas, aunque fuentes de la patronal reducen la cifra». En cuatro saltos, «cerca de trescientas, según se asegura, discutido» se ha convertido en «más de trescientas» sin reservas, y los nueve días no aparecen en el recorte.
 
-Al revisar, busca estos indicios. Ninguno prueba nada por sí solo, pero juntos señalan un punto a comprobar.
+**Remontar** es seguir esas referencias hacia atrás hasta el origen. Se hace leyendo las notas, anotando qué cita cada uno y comparando el texto de cada eslabón. Te sirve para tres cosas: recuperar las reservas perdidas, detectar datos que aparecen de la nada en algún punto y descubrir que cinco fuentes aparentemente distintas son una sola.
 
-**Demasiadas entidades nuevas en poco espacio.** Nombres propios, lugares, términos, cifras. Cuenta cuántas aparecen por primera vez en cada página y marca las páginas que sobresalen respecto del resto del libro.
+Cuando la cadena se corta, porque un autor no cita o la referencia no existe, anótalo. Tienes un dato sin origen conocido. Puedes mencionarlo atribuido («una versión difundida sostiene que...») o dejarlo fuera. Lo que no puedes es afirmarlo con la seguridad de quien lo ha visto.
 
-**Varios nombres para lo mismo.** El personaje es «Segundo», «el capitán», «el viejo» y «Arriagada». Cada alternancia obliga a comprobar que se habla de la misma persona.
+### Qué puede probar cada fuente
 
-**Nombres que se parecen.** Dos personajes cuyos nombres empiezan igual y tienen la misma longitud se confunden con facilidad.
+Junto a la etiqueta, escribe en una línea qué permite afirmar la fuente. La hoja de reivindicaciones permite afirmar qué pidieron las firmantes y en qué términos; no prueba que consiguieran nada ni que todas las lavanderas apoyaran. La carta permite afirmar lo que una mujer contó a su hermana sobre su miedo y sus esperanzas; no prueba lo que sentían las demás. La estadística municipal permite afirmar cuántas personas figuraban registradas como lavanderas; no prueba cuántas trabajaban sin registrarse.
 
-**Dependencias lejanas.** El desenlace de una escena requiere recordar una fecha mencionada de pasada cuarenta páginas antes.
+Este ejercicio evita el salto de «una» a «las» y de «se pidió» a «se logró». Muchas exageraciones de un libro no vienen de fuentes falsas, sino de buenas fuentes usadas para más de lo que dan.
 
-**Saltos sin marca.** El texto pasa al año anterior sin decirlo y el lector descubre tarde que reordenó mal los hechos.
+### Cercanía y fiabilidad son cosas distintas
 
-**Información en el lugar equivocado.** La definición de un término llega dos páginas después de que se necesitara.
+La clasificación por cercanía no sustituye a la evaluación. Un testigo presencial puede mentir, confundirse, callar o no haber visto lo principal. Un informe oficial contemporáneo puede maquillar cifras. Una obra terciaria elaborada por especialistas con bibliografía puede ser muy fiable para datos consolidados. La pregunta «¿a qué distancia está?» y la pregunta «¿cuánto puedo confiar?» se contestan por separado. La clase Evaluación de fuentes trata la segunda.
 
-**Competencia visual.** Un recuadro interrumpe justo en mitad de una explicación que exige continuidad.
+![Cinco preguntas en secuencia para decidir si una fuente es primaria, secundaria o terciaria respecto de una pregunta concreta](../../../assets/diagramas/clases/34-02-2.svg)
 
-### Ayudas y sus costos
+El flujo ordena las preguntas para clasificar. Sostiene que la etiqueta es el resultado de un razonamiento, no un reflejo ante el formato del documento. Deja de valer cuando la fuente es híbrida: entonces recorre el flujo una vez por cada parte que vayas a usar.
 
-Cada ayuda tiene un precio: ocupa espacio, puede interrumpir, puede tratar al lector como olvidadizo. Elige según el problema.
+### Clasificaciones en otras disciplinas
 
-La **recapitulación interna** recuerda, dentro del propio texto, lo que se va a necesitar. Funciona cuando es breve y aporta algo, como una nueva perspectiva sobre el dato. «Aquella deuda, la que las hermanas habían heredado sin saberlo, vencía el viernes». No suena a apunte escolar y devuelve la pieza a la mesa.
+El esquema de tres niveles viene sobre todo de la historia y la biblioteconomía, y otras áreas lo adaptan. En las ciencias experimentales, un artículo que presenta datos propios es primario, y una revisión que resume muchos artículos es secundaria. En estudios literarios, el poema o la novela estudiada es la fuente primaria, y la crítica es secundaria. En periodismo, un documento interno o una persona presente es fuente primaria, y lo publicado por otro medio es secundario.
 
-El **glosario** y el **reparto de personajes** permiten consultar sin imponer. Sirven al que se pierde y no molestan al que no. Exigen que el lector sepa que existen: anúncialos al principio. En formato electrónico conviene revisar que el ida y vuelta sea cómodo.
+No son contradicciones, sino la misma idea aplicada a objetos distintos: primaria es lo que se estudia o quien lo presenció; secundaria, lo que habla sobre ello. Si tu editor o tu disciplina usan otra terminología, adóptala y explica en tu método qué entiendes por cada categoría.
 
-El **resumen de cierre** fija la estructura al final de un capítulo de no ficción. Ayuda a quien estudia. En una novela suele romper el efecto.
+### Primarias que no son textos
 
-Los **mapas, líneas de tiempo y esquemas** descargan la memoria cuando la relación es espacial o temporal. Si son difíciles de leer, añaden carga en lugar de quitarla.
+Una herramienta de lavandería conservada en un museo, un plano de la ciudad con los lavaderos señalados o una canción recogida en una grabación son fuentes primarias para ciertas preguntas. Exigen una lectura específica. El plano muestra dónde quisieron o registraron que había lavaderos, no necesariamente dónde se lavaba de hecho. La canción puede ser anterior a la huelga y adaptada después. La herramienta prueba una técnica, no quién la usó.
 
-El **orden** es la ayuda más barata y la más olvidada: presentar de una en una las piezas nuevas, dejar que cada personaje actúe antes de introducir al siguiente, definir antes de usar.
+Cuando cites un objeto o una imagen, describe lo que ves antes de interpretarlo: «grupo de unas doce mujeres con delantal ante un edificio con un rótulo parcialmente legible». La interpretación («huelguistas ante el lavadero») va aparte y con su apoyo.
 
-![Comparación entre recapitulación, glosario o índice de personajes y resumen final según el problema que resuelve cada uno](../../../assets/diagramas/clases/34-02-3.svg)
+### Cuándo basta una secundaria
 
-La comparación separa tres ayudas por el trabajo que hacen. Lo que se ve es que la recapitulación actúa en el momento de uso, el glosario a demanda y el resumen después. Sostiene una regla práctica: decide cuándo se necesita la información antes de decidir dónde ponerla. Deja de valer en libros donde la confusión es parte buscada del efecto, como algunas novelas experimentales, que conviene evaluar con otros criterios.
+No siempre hay que ir a la primaria. Para un dato de contexto bien establecido y de poco peso, una buena obra secundaria es suficiente y honesta, siempre que la cites como tal. Para una afirmación central de tu libro, sorprendente, discutida o que afecta a la reputación de alguien, intenta llegar a la primaria o di claramente que no pudiste hacerlo.
 
-### Cuando olvidar está bien
+La fórmula «citado en» sirve para eso: indica que no viste el documento original y que dependes de quien lo cita. Usarla es mucho mejor que aparentar haber consultado un archivo que no pisaste. Poner la referencia del original como si la hubieras leído es una forma de falsear tu método.
 
-No todo debe recordarse. Una descripción de ambiente puede cumplir su función en el instante y desvanecerse. El lector resume, y es sano que resuma: conserva la tensión de una escena y olvida el color de las cortinas. El problema aparece cuando el texto exige más tarde el color de las cortinas sin haber avisado de que importaba.
+### Primaria perdida y secundaria única
 
-La señal de importancia es parte del diseño. Puede darse con la posición, con la repetición justificada, con la reacción de un personaje, con un subtítulo. Si algo volverá, dale peso cuando aparece.
+A veces el documento original desapareció y solo sobrevive lo que alguien copió o resumió. En ese caso, la secundaria es tu única vía, y eso cambia cómo escribes. Di que el original no se conserva o no está localizado, nombra a quien lo vio y, si puedes, añade qué razones hay para creer que lo transcribió bien: el método que declara, otras transcripciones coincidentes, la coherencia con documentos que sí existen.
 
-### Dosificar sin vaciar
+Ocurre a menudo con prensa que no se conservó, con archivos destruidos por incendios o guerras y con grabaciones cuyos soportes se deterioraron. La pérdida no convierte en primaria a la copia tardía. La hace más valiosa y, a la vez, imposible de comprobar del todo.
 
-Reducir carga no es simplificar el contenido. Se puede contar una historia con quince personajes y que se siga sin esfuerzo, si entran escalonados, cada uno con un rasgo que lo distinga y una acción que lo fije. Se puede explicar un concepto complejo sin recortarlo, si se presentan sus partes antes de sus relaciones.
+### Las traducciones y las transcripciones
 
-Las obras exigentes tienen derecho a serlo. Parte del placer de ciertos libros está en reconstruir un orden deliberadamente roto. La pregunta editorial no es cómo hacerlo todo fácil, sino si el esfuerzo que se pide es el que la obra quiere pedir. El esfuerzo de entender una estructura ambiciosa puede valer la pena; el de averiguar quién es quién porque dos nombres se parecen, casi nunca.
+Si lees una carta a través de una traducción, lees las decisiones de quien tradujo. Para saber qué pidieron las huelguistas, una buena traducción basta; para sostener que usaron una palabra concreta con una carga política, necesitas el original. Lo mismo ocurre con las transcripciones de grabaciones o de letra manuscrita: la persona que transcribe decide cómo resolver lo dudoso. Una transcripción cuidadosa marca las lagunas y las lecturas inseguras. Si no las marca, pregunta o coteja con la imagen.
 
-### El tiempo entre sesiones
+### Leer una fuente primaria en cinco capas
 
-La mayoría de los libros no se leen de una vez. Entre una sesión y otra pasan horas, días o semanas. El olvido avanza deprisa al principio y luego más despacio, según la tradición que arranca con los experimentos de Hermann Ebbinghaus, hechos con un solo participante, él mismo, y con sílabas sin sentido. Con textos significativos las cosas son distintas, pero la dirección se mantiene: lo que no se recupera ni se relaciona se vuelve menos accesible.
+Con una primaria delante, la tentación es ir directamente al contenido. Conviene un recorrido más lento, que se puede repetir con cualquier documento.
 
-Para libros que se leen a trozos, considera capítulos que cierren unidades reconocibles, comienzos que sitúen sin repetir de más y títulos de capítulo que sirvan de recordatorio. En obras por entregas, donde pasan días entre una y otra, el recordatorio es casi obligatorio, y su tono es un reto de oficio.
+La primera capa es la **materialidad**: qué es como objeto. Papel suelto, libro encuadernado, cartel, archivo de sonido. Tiene sellos, firmas, tachones, manchas, numeración. Una hoja impresa en serie implica cierta organización y recursos; una escrita a lápiz en el reverso de un recibo sugiere urgencia. Son indicios, no pruebas, y se anotan como indicios.
 
-### Recuperar es distinto de releer
+La segunda es el **productor y el destinatario**. Quién lo hizo y para quién. Una carta privada puede decir cosas que una petición al alcalde calla, y la petición, a su vez, usa un tono respetuoso que no refleja el enfado real. Saber a quién se hablaba ayuda a entender por qué se dijo así.
 
-Para quien escribe libros de estudio hay un hallazgo con bastante respaldo: intentar recordar algo, por ejemplo respondiendo una pregunta sin mirar, tiende a fijarlo mejor que releerlo. Henry Roediger y Jeffrey Karpicke lo estudiaron en la década de 2000 con estudiantes. Se suele llamar efecto de la práctica de recuperación. Su tamaño varía según el material, el tipo de prueba y el plazo.
+La tercera es el **propósito**. Informar, pedir, justificarse, convencer, registrar para cobrar. El propósito orienta lo que se incluye y lo que se omite. Una nómina no registra lo que se pagaba fuera de ella.
 
-En un manual, esto justifica preguntas de repaso al final de una sección, mejor si piden aplicar y no solo repetir, con respuestas disponibles. En un ensayo de divulgación puede bastar con un cierre que invite a pensar. En una novela no tiene sentido.
+La cuarta es el **contenido literal**, con las palabras del documento. Transcribe las frases clave sin modernizarlas en tu nota, porque el vocabulario mismo es un dato. Si las huelguistas escriben «jornal» y el periódico «propina», esa diferencia dice algo.
 
-### Cómo se comprueba
+La quinta son los **silencios**: qué esperarías encontrar y no está. La hoja de Nora no menciona a las niñas que acompañaban a sus madres al lavadero, aunque la tesis sugiere que era habitual. Puede deberse a que no formaban parte de la reclamación, o a que nadie pensó en ellas. No lo sabes, pero la pregunta abre una línea de búsqueda.
 
-No preguntes «¿se entiende?». Casi todo el mundo dice que sí. Pregunta cosas que obliguen a usar la memoria: «¿Quién debe dinero a quién?», «¿Qué pasó antes, la firma o la partida?», «¿Quién es este que acaba de entrar?». Pregunta al final del capítulo y, si puedes, otra vez al día siguiente. La diferencia entre ambas respuestas te muestra lo que se sostiene y lo que se disuelve.
+### Primarias producidas después: memorias, causas y entrevistas
 
-### Leer hondo y hojear son dos repartos distintos
+Entre el testimonio inmediato y el recuerdo lejano hay una escala, y conviene situar cada pieza en ella. Un parte redactado la misma tarde conserva detalles que luego se pierden, pero quien lo escribe todavía no sabe cómo acabará el asunto. Unas memorias posteriores conocen el final y lo usan para ordenar el principio: lo que entonces fue una duda aparece como un presentimiento, y lo que fue un desorden aparece como un plan.
 
-No siempre quieres retenerlo todo. Cuando buscas un dato en un índice, tu atención salta de palabra en palabra y descarta casi todo lo que ve. Cuando lees para estudiar, te detienes, vuelves, relacionas. Ambas son formas legítimas, y cada una deja en la memoria cosas distintas.
+Las declaraciones ante un juez o una autoridad son otro caso particular. Se produjeron cerca del hecho y por quien lo vivió, pero bajo presión, respondiendo a preguntas ajenas y a veces redactadas por un escribano con sus propias fórmulas. Son primarias muy ricas si recuerdas que la voz que lees está filtrada. Antes de atribuir a una persona una frase de una declaración, comprueba si el documento la presenta en primera persona, resumida o en la forma impersonal del que toma nota.
 
-El problema aparece cuando el lector usa una y el texto pide otra. Quien hojea un contrato se queda con la impresión general y pierde la excepción. Quien lee con lupa una lista de materiales gasta esfuerzo donde bastaba localizar. El texto puede ayudar a elegir: los encabezados, las negritas usadas con mesura, las tablas y las listas invitan a buscar; la prosa continua invita a seguir un razonamiento.
+### Fuentes digitales nacidas en la red
 
-Para quien edita, la decisión es qué modo quiere favorecer en cada parte. Un manual de consulta puede necesitar entradas que se entiendan solas, aunque eso obligue a repetir una definición breve. Un ensayo que construye un argumento paso a paso se resiente si se trocea en cajas, porque el lector pierde las transiciones que unían una idea con la siguiente. No existe un formato neutro: cada uno entrena una manera de atender.
+Para temas recientes, muchas primarias son páginas web, publicaciones en redes, correos o vídeos. La lógica es la misma: quién las produjo, cuándo, con qué acceso y con qué propósito. La diferencia es que pueden cambiar o desaparecer sin aviso. Guarda la fecha de consulta, el autor visible y, cuando sea lícito, una copia o una captura. Una página editada después de tu consulta ya no es exactamente lo que viste, y tu nota debe poder demostrar qué había.
 
-**Ejemplo.** En un libro de jardinería, la ficha de cada planta puede leerse sola: nombre, luz, riego, época. El capítulo que explica por qué se pudren las raíces necesita continuidad, porque la causa solo se entiende al unir agua, aire y suelo. Si se convierte en cuatro fichas sueltas, el lector recordará consejos y no sabrá aplicarlos a un caso nuevo.
+También hay que desconfiar de la apariencia de primaria. Una captura de pantalla sin origen es una imagen de la que no sabes quién la hizo, si está recortada ni si fue alterada. Antes de tratarla como testimonio, localiza la publicación original o una copia conservada por un tercero.
 
-### La interrupción y la vuelta al hilo
+### Cómo anunciar el tipo de fuente en tu texto
 
-La lectura real se corta: suena un mensaje, llaman a la puerta, llega la parada. Al volver hay que reconstruir lo que estaba sobre la mesa. Si el punto de corte coincide con el final de una unidad, la reconstrucción es fácil; si ocurre en medio de una cadena de dependencias, puede que el lector retroceda varias páginas o siga adelante con un hueco.
+La clasificación no se queda en tu tabla: aparece en tu prosa a través de los verbos y las atribuciones. «Las actas registran», «la hoja pide», «la carta cuenta», «la investigadora sostiene», «según la enciclopedia». Cada fórmula informa al lector de qué clase de apoyo tiene la frase sin interrumpir la lectura con una explicación.
 
-No puedes controlar cuándo se interrumpe, pero sí cuántos lugares de descanso ofreces. Capítulos de extensión variada según el contenido, saltos de sección bien marcados y primeras líneas que sitúan quién habla y dónde estamos reducen el precio de volver. Una prueba sencilla: abre el libro por una sección cualquiera y comprueba cuántas líneas necesitas para saber de qué se trata. Si no lo sabes al cabo de media página, un lector que regresa tras dos días tampoco lo sabrá.
+Compara estas dos versiones de una misma idea. «Las lavanderas estaban hartas de las condiciones». «En la carta a su hermana, una lavandera escribe que ya no soportaba volver del lavadero con las manos abiertas por el frío; la tesis encuentra quejas parecidas en otras ciudades». La segunda separa la voz individual de la generalización y dice quién generaliza. Es más larga y mucho más honesta. No necesitas hacerlo en cada frase, solo en las que sostienen algo discutible.
 
-Cuidado con convertir esto en una regla de brevedad. Un capítulo largo y bien articulado, con pausas internas, puede ofrecer más puntos de reentrada que cinco capítulos diminutos que terminan todos a mitad de una escena.
+### El inventario de ausencias
 
-### La emoción y el interés también reparten la atención
+Cuando ordenas tus fuentes por tipo aparece un patrón que merece una mirada aparte: casi siempre hay voces con muchas fuentes y voces con ninguna. En el caso de Nora, la patronal y las autoridades solo hablan a través del periodista, y las lavanderas que no firmaron la hoja no hablan en absoluto. Esto no es casualidad. Quien sabía escribir, tenía tiempo o tenía una institución detrás dejó más rastro.
 
-Lo que interesa se atiende con menos esfuerzo de voluntad y suele recordarse mejor. Eso no autoriza a sembrar anécdotas llamativas en cualquier sitio. En estudios sobre aprendizaje se ha descrito que los detalles atractivos pero irrelevantes pueden desviar la atención y hacer que se recuerde la anécdota en lugar de la idea. La magnitud del efecto varía según el material y el lector.
-
-La pregunta útil ante una historia amena en un libro de no ficción es doble: ¿ilustra justo el mecanismo que quiero que se recuerde?, ¿o compite con él? Un caso sobre una imprenta que perdió una tirada por no revisar el pliego de prueba sirve para explicar el control de calidad. Una curiosidad sobre la vida privada del impresor, por divertida que sea, probablemente no.
+Anota esas ausencias en tu tabla, en una fila propia: «no hay fuente directa de las trabajadoras que no apoyaron la huelga». Te protege de dos errores. El primero es presentar la voz que sobrevivió como la de todos. El segundo es rellenar el hueco con imaginación sin avisar. En un libro de no ficción, decir que una parte no dejó testimonio es información valiosa; en una novela, es precisamente el lugar donde puedes inventar con más libertad, siempre que no lo presentes como documentado.
 
 ## Ejemplo guiado
 
-### Caso 1: el capítulo del puerto
+Nora ordena sus diez materiales respecto de la pregunta central: «¿Qué reclamaron las lavanderas y qué respuesta obtuvieron?». Todo es ficticio.
 
-El fragmento es ficticio, escrito para esta clase.
+1. **Enciclopedia local.** Terciaria: resume sin citar documentos. Sirve para situar el año.
+2. **Tesis sobre trabajo femenino (ficticia, de Irene Lobo).** Secundaria: analiza nóminas y prensa. Sirve para el contexto salarial y para remontar referencias.
+3. **Recorte de prensa de 1920.** Híbrida respecto de la pregunta: primaria para «qué dijo la prensa», secundaria para las cifras y la respuesta patronal.
+4. **Hoja de reivindicaciones firmada.** Primaria: documento producido por las participantes. Prueba lo que pidieron.
+5. **Carta de una lavandera.** Primaria testimonial: experiencia de una persona.
+6. **Novela ambientada en la huelga.** No es fuente para los hechos; primaria para la representación posterior.
+7. **Blog.** Híbrida: foto de la hoja (primaria, falta original), texto secundario sin método.
+8. **Fotografía.** Primaria visual, fecha sin confirmar.
+9. **Estadística municipal.** Primaria de registro para lo que contó; no para trabajadoras no registradas.
+10. **Entrevista a la nieta.** Transmisión de memoria familiar: primaria solo si se pregunta por esa memoria.
 
-> «Arriagada, que desde que el Santa Clara recaló no había hablado con Mansilla, su contramaestre, supo por el notario Vargas, a quien las hermanas Fuentes habían confiado el pagaré que el prestamista Pincheira reclamaba desde marzo, que la casa de la calle del Cordel, hipotecada en abril, se remataría en junio si nadie pagaba».
+Ahora Nora se da cuenta de algo. Para «qué reclamaron», tiene una buena primaria (la hoja). Para «qué respuesta obtuvieron», no tiene ningún documento de la patronal ni del ayuntamiento; depende del periodista. Ese vacío le indica la próxima búsqueda: actas municipales y libros de la empresa, si existen.
 
-**Paso 1, contar piezas.** Personas: Arriagada, Mansilla, Vargas, las hermanas Fuentes, Pincheira. Otras entidades: el barco, la calle, el pagaré, la casa. Fechas: marzo, abril, junio. Doce elementos en una sola frase, varios nuevos para quien llega al capítulo.
+Antes de clasificar, su párrafo decía:
 
-**Paso 2, contar relaciones.** Quién habló con quién, quién confió qué a quién, quién reclama, desde cuándo, qué pasa si no se paga. Cinco relaciones encajadas unas en otras.
+> «Las más de trescientas lavanderas de Puerto Almendro lograron, tras nueve días de huelga, una subida de sueldo».
 
-**Paso 3, separar orígenes.** Del texto: encajes sucesivos, fechas apretadas. Del lector: puede no saber qué es un pagaré ni un remate.
+Después de clasificar:
 
-**Paso 4, decidir qué necesita la escena.** En este momento solo importan tres cosas: la casa se puede perder, hay plazo y Arriagada no lo sabía. El resto puede llegar después.
+> «La prensa local habló de cerca de trescientas huelguistas, cifra que la patronal rebajaba. La hoja firmada pide una subida por pieza lavada. No hemos localizado un documento que acredite si se concedió».
 
-**Versión revisada.**
+El segundo párrafo es menos redondo y mucho más fuerte: no hay nada en él que un lector informado pueda derribar.
 
-> «El notario Vargas no se anduvo con rodeos.
->
-> —La casa del Cordel sale a remate en junio.
->
-> Arriagada tardó en entender. Era la casa de las hermanas Fuentes.
->
-> —Firmaron un pagaré —dijo Vargas—, y Pincheira quiere cobrar».
-
-**Qué cambió.** El diálogo entrega una pieza cada vez y la reacción de Arriagada marca cuál importa. El contramaestre desaparece del párrafo porque no actúa. Las fechas de marzo y abril se posponen.
-
-**Qué se pierde.** La versión original comunica una sensación de agobio burocrático. Si el autor la busca, puede conservarse una frase densa después de que el lector ya conozca las piezas. Densidad sobre lo conocido es un recurso; densidad sobre lo desconocido es una barrera.
-
-**Ayuda adicional.** Amalia propone un reparto breve al comienzo del libro con cinco líneas, una por personaje, sin revelar nada de la trama.
-
-### Caso 2: un apartado de no ficción
-
-Marcial Vargas revisa, para un libro sobre edición, un apartado ficticio que explica el depósito legal, las tiradas, las devoluciones y el fondo editorial en dos páginas. Sus lectores de prueba, estudiantes de primer año, recuerdan poco.
-
-Analiza: cuatro conceptos nuevos, presentados en un bloque, con relaciones mencionadas pero no explicadas. La dificultad del texto es moderada; la del lector, alta. La propuesta: dividir en cuatro subapartados, abrir cada uno con un caso de una línea, cerrar con un esquema que muestre cómo una devolución afecta al fondo, y añadir dos preguntas de aplicación. En la segunda prueba, pide a los lectores que expliquen la relación sin mirar. Si siguen sin poder, la ayuda no bastó y hay que volver al orden.
+Segundo caso breve. Un editor revisa un manuscrito que afirma que «la enciclopedia demuestra que el papel se inventó en tal año». El editor anota: «Una obra de referencia no demuestra; informa. ¿En qué fuentes se basa esa fecha? Si es una datación discutida, decirlo». Pide una secundaria especializada y reformula la frase.
 
 ## Práctica
 
-**Materiales:** un capítulo o apartado de cinco a diez páginas, propio o usado con permiso o dentro de los límites de tu ley para estudio privado; lápices de dos colores; un reloj; una persona lectora que no conozca el texto.
+**Materiales:** tu pregunta de la clase anterior, acceso a buscador o biblioteca, una hoja de cálculo o tabla en Markdown; entre una y dos horas.
 
-**Tiempo total aproximado:** dos horas.
+**Paso 1 (20 minutos).** Reúne diez materiales sobre tu tema, procurando variedad de formatos.
 
-**Paso 1 (30 minutos).** Lee el capítulo marcando con un color cada entidad en su primera aparición y con otro cada referencia a algo anterior. Anota en el margen la distancia en páginas cuando sea grande.
+**Paso 2 (5 minutos).** Escribe arriba de la tabla la pregunta o subpregunta respecto de la que clasificas.
 
-**Paso 2 (20 minutos).** Haz una tabla por página: entidades nuevas, relaciones que hay que sostener, saltos de tiempo o de lugar. Señala las dos o tres páginas más cargadas.
+**Paso 3 (30 minutos).** Para cada material anota: quién lo produjo, cuándo, qué relación tuvo con el hecho, categoría y una línea de justificación.
 
-**Paso 3 (15 minutos).** Para cada punto, escribe la causa: texto, lector supuesto o ambas. Define en una línea para qué lector estás analizando.
+**Paso 4 (15 minutos).** Añade una columna «qué prueba / qué no prueba».
 
-**Paso 4 (25 minutos).** Pide a la persona que lea el capítulo. Al terminar, hazle cinco preguntas de uso, preparadas de antemano. No corrijas mientras responde.
+**Paso 5 (20 minutos).** Elige un dato llamativo de una fuente terciaria o secundaria y remóntalo tantos eslabones como puedas. Anota cada paso y qué cambió.
 
-**Paso 5 (20 minutos).** Propón una ayuda por punto y explica por qué esa y no otra, incluido su costo.
+**Paso 6 (10 minutos).** Marca las subpreguntas sin fuente primaria y propón dónde podría haberla.
 
-**Paso 6 (10 minutos).** Aplica la propuesta a un solo punto y redacta el antes y el después.
+**Entregables:** `tipos-de-fuente.md` (tabla de diez fuentes con categoría, justificación y alcance) y `cadena-dato.md` (el remonte de un dato).
 
-**Entregables:** `carga-de-memoria.md` con la tabla, las causas, las preguntas, las respuestas anonimizadas y las propuestas.
-
-Explica a tu lector que evalúas el texto y no a él. Si algo no lo recuerda, ese dato es justo lo que necesitas.
+Criterio de control: cambia la pregunta por otra de tus subpreguntas y reclasifica tres fuentes. Si ninguna cambia de categoría o de función, probablemente estás etiquetando el formato.
 
 ## Ejercicios
 
-**1. Atención y memoria.** Describe una vez en que leíste sin enterarte y otra en que te enteraste pero olvidaste pronto. ¿En qué paso del recorrido falló cada una? *Criterio de aceptación:* los dos casos se asignan a procesos distintos con una razón. *Pista:* mira la primera figura.
+**Ejercicio 1.** Clasifica respecto de «¿cómo se vivía en una casa minera en 1910?»: un manual de economía doméstica de 1910, una tesis actual, un inventario notarial de un minero. Criterio: cada clasificación lleva justificación. Pista: un manual de la época muestra lo que se recomendaba, que no es lo mismo que lo que se hacía.
 
-**2. Unidades.** Elige cinco términos de un oficio y decide cuáles son una sola pieza para ti y cuáles para alguien ajeno. *Criterio de aceptación:* justificas cada caso por lo que la persona sabe. *Solución comentada:* «solapa» es una pieza para quien maneja libros; para otros puede evocar una chaqueta y obliga a resolver el sentido.
+**Ejercicio 2.** Escribe dos preguntas para las que una misma guía turística de 1960 sea primaria en una y secundaria o terciaria en otra. Criterio: la diferencia se explica por lo que estudia cada pregunta. Solución: primaria para «cómo se promocionaba la ciudad»; terciaria para «cuándo se construyó su puente».
 
-**3. Entradas escalonadas.** Escribe una escena de diez líneas donde entren cuatro personajes sin que se confundan. *Criterio de aceptación:* un lector nombra quién hizo qué sin mirar. *Pista:* da a cada uno una acción antes de que llegue el siguiente.
+**Ejercicio 3.** Toma la frase «según todos los historiadores, la ciudad fue fundada por comerciantes». Describe qué harías para remontarla. Criterio: incluye al menos tres pasos y lo que harás si la cadena se corta.
 
-**4. Elegir la ayuda.** Para un libro sobre aves con muchos nombres científicos, decide entre aposición, glosario y lámina. *Criterio de aceptación:* indicas lector, momento de necesidad y costo. *Solución comentada:* para aficionados, el nombre común en el texto y el científico entre paréntesis la primera vez, con índice al final, suele bastar.
+**Ejercicio 4.** Describe una fotografía familiar antigua separando observación de interpretación. Criterio: la descripción no usa nombres ni fechas que no estén acreditados. Pista: empieza por objetos, ropa, soporte y texto visible.
 
-**5. Recapitulación sin resumen escolar.** Reescribe «Como vimos antes, Pincheira es prestamista» de modo que recuerde sin sonar a apunte. *Criterio de aceptación:* el dato vuelve dentro de una acción o juicio nuevo. *Pista:* muestra a alguien contando monedas.
+**Ejercicio 5.** Un autor cita unas memorias publicadas cuarenta años después para fijar la hora exacta de un suceso. Redacta la nota de editor. Criterio: reconoce el valor del testimonio y pide contraste para el detalle preciso.
 
-**6. Preguntas de uso.** Convierte «¿Te quedó claro el capítulo?» en cuatro preguntas. *Criterio de aceptación:* ninguna se responde con sí o no. *Pista:* pide ordenar dos hechos.
+**Ejercicio 6.** Revisa tres notas al pie de un libro de no ficción que tengas y decide si citan primaria, secundaria o terciaria. Criterio: identificas al menos un caso de dependencia «citado en», declarada u oculta.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Presentar el elenco entero en la primera página | Deseo de dejar todo establecido | Introducir a cada uno cuando actúa |
-| Variar el nombre de un personaje por elegancia | Miedo a repetir | Fijar un nombre principal y variar poco |
-| Recapitular todo en cada capítulo | Desconfianza del lector | Recordar solo lo que se va a usar |
-| Contar personajes contra un número mágico | Lectura literal de cifras de laboratorio | Mirar qué es unidad para ese lector |
-| Atribuir la dificultad solo al texto | No se considera el conocimiento previo | Definir el lector y probar con uno así |
-| Preguntar «¿se entiende?» | Se busca confirmación | Preguntar cosas que obliguen a usar lo leído |
-| Creer que la atención es una cifra fija | Titulares sin fuente | Observar la tarea, el interés y el contexto |
+| Una enciclopedia sostiene la tesis central | Se confunde punto de partida con prueba | Remontar hasta una secundaria especializada o una primaria |
+| «Es primaria, así que es verdad» | Se confunde cercanía con fiabilidad | Evaluar interés, posición y coherencia |
+| Una novela como prueba de un hecho | No se separa representación de registro | Usarla solo como pista o para estudiar la recepción |
+| Cinco fuentes que dicen lo mismo | Todas dependen de una | Seguir las referencias hasta la raíz |
+| Citar un documento que no se vio | Se copia la referencia del intermediario | Usar «citado en» |
+| Etiquetas por formato | Se ignora la pregunta | Añadir la columna de pregunta y justificar |
 
-Los más graves son dos. El primero, recapitular sin medida, porque el autor cree que ayuda y solo añade texto que el lector salta, y con él salta también lo que importaba. El segundo, decidir que un lector que olvidó no prestó atención, porque cierra la puerta a revisar el diseño del capítulo.
+El error más dañino es el de copiar la referencia original sin haberla consultado. El lector creerá que la comprobaste. Si el intermediario la transcribió mal, tu libro repetirá el error con tu nombre encima.
+
+El segundo es descartar una fuente híbrida entera porque su interpretación es floja. El blog de Nora tiene opiniones sin fundamento y también la única imagen que ella ha visto de la hoja firmada. Separar las partes le permite aprovechar la pista y buscar el original.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia hay entre atención selectiva y sostenida?
+1. ¿Qué convierte a un objeto en fuente?
 
 <details><summary>Respuesta</summary>
 
-La selectiva elige qué procesar entre cosas que compiten. La sostenida mantiene el foco durante un tiempo. Un recuadro mal colocado afecta a la primera; una sesión larga y cansada, a la segunda.
+El uso que haces de él para responder una pregunta. Cualquier objeto puede ser fuente si aporta información pertinente.
 
 </details>
 
-2. ¿Por qué un experto maneja más información en la misma frase?
+2. ¿Por qué la prensa de la época puede ser primaria y secundaria?
 
 <details><summary>Respuesta</summary>
 
-Porque su conocimiento le permite agrupar varios elementos en una sola unidad con sentido, lo que ocupa menos espacio en la memoria de trabajo y le deja capacidad para relacionar.
+Depende de la pregunta. Para estudiar cómo se contaba un hecho es primaria; para conocer el hecho, repite a menudo información de otros y es secundaria respecto de ese dato.
 
 </details>
 
-3. Un lector olvidó una fecha que luego resulta clave. ¿Qué revisarías primero?
+3. ¿Fuente primaria equivale a fuente fiable?
 
 <details><summary>Respuesta</summary>
 
-Si el texto dio señales de que la fecha importaba y si ofreció una pista de recuperación cuando se volvió a necesitar. El olvido de detalles sin señal es esperable.
+No. Indica cercanía, no exactitud. Un testigo puede equivocarse o tener interés en deformar.
 
 </details>
 
-4. ¿La carga cognitiva se reduce siempre quitando contenido?
+4. ¿Para qué sirve una terciaria en una investigación?
 
 <details><summary>Respuesta</summary>
 
-No. Se puede reducir ordenando, dosificando, definiendo a tiempo y eliminando competencia visual, sin recortar ideas.
+Para orientarse, aprender vocabulario y localizar nombres y fechas que buscar. Rara vez debe sostener sola una afirmación importante.
 
 </details>
 
-5. ¿Cuándo conviene un glosario y cuándo una aposición?
+5. ¿Qué significa remontar un dato y qué puede descubrir?
 
 <details><summary>Respuesta</summary>
 
-La aposición sirve cuando casi todos necesitan la explicación en ese momento. El glosario, cuando solo algunos la necesitan o cuando se consultará de nuevo más tarde.
+Seguir las referencias hasta el origen. Puede revelar reservas perdidas, datos añadidos sin apoyo y circularidad entre fuentes que parecían independientes.
 
 </details>
 
-6. ¿Qué límite tiene el estudio del béisbol citado en la clase?
+6. ¿Cómo clasificas las memorias escritas mucho después?
 
 <details><summary>Respuesta</summary>
 
-Se hizo con escolares y una tarea concreta. Ilustra el peso del conocimiento del tema, pero no mide cuánto pesa en cualquier lector ni con cualquier texto.
+Por partes: los recuerdos propios son testimonio primario moldeado por el tiempo; las anécdotas oídas son transmisión; los juicios posteriores son interpretación.
 
 </details>
 
-7. ¿Qué pregunta harías para saber si una relación causal se integró?
+7. ¿Cuándo es aceptable citar solo una secundaria?
 
 <details><summary>Respuesta</summary>
 
-Una que obligue a usarla: «¿Qué habría pasado si las hermanas no hubieran firmado?» o «¿Por qué se remata la casa?», sin mirar el texto.
+Para contexto consolidado y de poco peso, citándola como tal. Para afirmaciones centrales, sorprendentes o delicadas, conviene llegar a la primaria o declarar que no fue posible.
+
+</details>
+
+8. ¿Qué añade la columna «qué no prueba»?
+
+<details><summary>Respuesta</summary>
+
+Evita extender una fuente más allá de lo que da: de una persona a un grupo, de una petición a un resultado, de un registro a la realidad completa.
 
 </details>
 
@@ -350,66 +346,68 @@ Una que obligue a usarla: «¿Qué habría pasado si las hermanas no hubieran fi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Atención selectiva | selective attention | Priorizar una fuente de información frente a otras |
-| Atención sostenida | sustained attention | Mantener el foco en una tarea durante un tiempo |
-| Divagación mental | mind wandering | Desplazamiento del pensamiento fuera de la tarea sin proponérselo |
-| Memoria de trabajo | working memory | Lo que se mantiene activo mientras se usa |
-| Memoria a largo plazo | long-term memory | Conocimiento y experiencias conservados de forma duradera |
-| Esquema | schema | Estructura de conocimiento que organiza y completa información nueva |
-| Agrupación | chunking | Unir varios elementos en una unidad con sentido |
-| Carga cognitiva | cognitive load | Esfuerzo mental que una tarea impone a la memoria de trabajo |
-| Práctica de recuperación | retrieval practice | Recordar sin mirar como forma de fijar lo aprendido |
-| Recapitulación | recap | Recordatorio breve de algo que se va a necesitar |
+| Fuente primaria | primary source | Testimonio, registro u objeto en contacto directo con lo estudiado |
+| Fuente secundaria | secondary source | Obra que analiza o interpreta fuentes primarias |
+| Fuente terciaria | tertiary source | Obra que condensa y orienta a partir de otras |
+| Registro | record | Documento producido como parte de una actividad |
+| Testimonio | testimony | Relato de quien vio o vivió algo |
+| Remontar | trace back | Seguir las referencias hasta el origen de un dato |
+| Fuente híbrida | mixed source | Material que combina testimonio, registro y análisis |
+| Citado en | cited in | Fórmula que declara que se depende de un intermediario |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `carga-de-memoria.md`: el análisis de un capítulo con sus puntos de carga alta y las ayudas propuestas.
+Entrega `tipos-de-fuente.md` con diez fuentes de tu tema, cada una con categoría y justificación en una línea, y `cadena-dato.md`.
 
 Lista de verificación:
 
-- Declara el lector supuesto.
-- Identifica al menos tres puntos de carga con página o posición.
-- Distingue en cada uno causa del texto y causa del lector.
-- Propone una ayuda por punto con su costo.
-- Incluye las preguntas hechas a un lector y sus respuestas sin identificarlo.
-- Muestra un antes y después de al menos un punto.
+- La tabla declara la pregunta respecto de la que clasifica.
+- Cada fila indica quién produjo la fuente y cuándo.
+- Las híbridas están separadas por partes.
+- Hay columna de alcance: qué prueba y qué no.
+- Al menos un dato remontado dos eslabones o, si se corta, con el corte anotado.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Señala que el capítulo es difícil sin ubicar ni explicar |
-| Suficiente | Ubica los puntos, explica causas y propone ayudas pertinentes |
-| Sólido | Además, prueba una ayuda, compara respuestas y reconoce lo que no mejoró |
+| Insuficiente | Etiquetas por formato, sin pregunta ni justificación. |
+| Suficiente | Diez fuentes clasificadas respecto de una pregunta con justificación. |
+| Sólido | Además, alcance de cada una, híbridas desglosadas y un remonte con hallazgos. |
 
 ## Límites
 
-Esta clase no mide la memoria de nadie ni sirve para diagnosticar problemas de atención o de memoria. Si una persona refiere dificultades persistentes, la orientación corresponde a profesionales. Las cifras sobre capacidad vienen de tareas de laboratorio y no se trasladan sin más a la lectura de libros.
+La tríada primaria, secundaria y terciaria es un instrumento, no una ley natural; hay casos fronterizos que se resuelven explicando tu criterio. No sustituye a la evaluación de fiabilidad ni al conocimiento de la disciplina concreta.
 
-Las convenciones de ayuda varían: un reparto de personajes es habitual en ciertos géneros y tradiciones y raro en otros. Una nota al pie puede ser bienvenida en un ensayo y molesta en una novela. No apliques una ayuda porque se usa en otro tipo de libro.
+Los ejemplos de Puerto Almendro, las personas y los documentos son inventados. Si usas inteligencia artificial para clasificar o resumir fuentes, comprueba cada dato: puede atribuir a un documento cosas que no contiene, y no es fuente primaria de nada salvo de su propia salida. Declara su uso.
 
-Si pides a una herramienta de inteligencia artificial que liste personajes o detecte sobrecarga, comprueba el resultado contra el texto, porque puede omitir u otorgar acciones a quien no las hizo. No introduzcas manuscritos ajenos en servicios externos sin permiso. En accesibilidad, los reapartos, mapas y líneas de tiempo necesitan una versión en texto. En cuanto a derechos, usa fragmentos breves y atribuidos, o textos tuyos.
+Al usar cartas, fotografías y entrevistas de personas identificables, considera la privacidad y los derechos; la regla depende de la ley aplicable y de las condiciones del archivo, y esto no es asesoría legal. Describe las imágenes para quienes no puedan verlas.
+
+### Preguntas frecuentes
+
+**¿Una traducción de un testimonio es primaria?** El testimonio sigue siendo la fuente primaria; la traducción es tu vía de acceso y conviene indicarla, porque toma decisiones.
+
+**¿Puede una estadística ser primaria?** Sí, para lo que su productor contó y con las categorías que usó. Si la estadística reelabora datos de otras mediciones, para esos datos es secundaria y conviene ir a la medición de origen, leyendo antes cómo definió cada categoría y a quién dejó fuera.
+
+**¿Y un documento digitalizado?** La imagen fiel de un documento suele usarse como el documento, indicando dónde la viste. Si la calidad impide leer un detalle, dilo.
 
 ## Fuentes
 
-- Alan Baddeley, *Working Memory, Thought, and Action*, 2007. Qué respalda: el modelo de memoria de trabajo con varios componentes. (sugerida, no consultada en esta versión)
-- Nelson Cowan, «The magical number 4 in short-term memory», *Behavioral and Brain Sciences*, 2001. Qué respalda: que la capacidad en tareas controladas es menor que la cifra popular. (sugerida, no consultada en esta versión)
-- John Sweller, Paul Ayres y Slava Kalyuga, *Cognitive Load Theory*, 2011. Qué respalda: la distinción entre complejidad del contenido y carga añadida por la presentación. (sugerida, no consultada en esta versión)
-- Donna Recht y Lauren Leslie, estudio sobre conocimiento previo y memoria del texto en *Journal of Educational Psychology*, 1988. Qué respalda: el peso del conocimiento del tema en la comprensión. (sugerida, no consultada en esta versión)
-- Henry Roediger y Jeffrey Karpicke, estudio sobre aprendizaje con pruebas en *Psychological Science*, 2006. Qué respalda: la práctica de recuperación. (sugerida, no consultada en esta versión)
-- Frederic Bartlett, *Remembering*, 1932. Qué respalda: el carácter reconstructivo del recuerdo. (sugerida, no consultada en esta versión)
+- Marc Bloch, Introducción a la historia, edición en español. Qué respalda: el uso crítico de testimonios voluntarios e involuntarios. (sugerida, no consultada en esta versión)
+- Umberto Eco, Cómo se hace una tesis, edición en español. Qué respalda: la distinción entre fuentes de primera mano y obras sobre ellas. (sugerida, no consultada en esta versión)
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la clasificación según la relación con la pregunta. (sugerida, no consultada en esta versión)
+- Library of Congress, materiales didácticos sobre fuentes primarias. Qué respalda: la lectura de documentos y objetos como fuentes. (sugerida, no consultada en esta versión)
+- Chicago Manual of Style, University of Chicago Press, edición vigente. Qué respalda: la convención de citar una fuente a través de otra. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Te apoyas en Cognición de la lectura, donde viste que cada proceso consume recursos. Esta clase los nombra y los convierte en una revisión práctica de capítulos. Volverás a ella en Fatiga y abandono de lectura, porque muchos abandonos empiezan en una página sobrecargada, y en Neurodiversidad y lectura, donde las diferencias de atención y memoria pesan de otra manera.
-
-Falta una pieza: no solo entendemos y recordamos, también sentimos. Un lector puede olvidar una fecha y no olvidar jamás una despedida. La clase siguiente, Emoción y empatía en la lectura, estudia cómo un texto produce emociones, qué se sabe de la relación entre ficción y empatía y dónde hay que frenar las afirmaciones entusiastas.
+Ya sabes a qué distancia está cada fuente de lo que investigas y qué puede probar. Lo siguiente es encontrar más y mejores. La clase Búsqueda en catálogos y bases de datos te muestra dónde se registran los libros, los artículos y los documentos, y qué queda fuera de cada registro. Después, Evaluación de fuentes añadirá la pregunta que aquí dejamos aparte: cuánto confiar. Y Verificación de datos y cifras retomará el remonte para los números.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.01](../../34/01/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.03 →](../../34/03/README.md)**
+**[← Clase 34.01](../../34/01/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.03 →](../../34/03/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -85,19 +85,19 @@ El editor responsable define el alcance y el tipo de índice y aprueba el result
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 30 · Bibliotecología, catalogación y preservación](../classes/30/01/README.md)**
-  - [30.03 · Sistemas de clasificación: Dewey y CDU](../classes/30/03/README.md)
-  - [30.04 · Encabezamientos de materia y tesauros](../classes/30/04/README.md)
-  - [30.07 · Control de autoridades](../classes/30/07/README.md)
-  - [30.13 · Indexación de libros: índices analíticos](../classes/30/13/README.md)
-  - [30.14 · Indexación automática y asistida](../classes/30/14/README.md)
-  - [30.15 · Archivística básica para editoriales](../classes/30/15/README.md)
-- **[Parte 27 · Metadatos, identificadores y descubribilidad](../classes/27/01/README.md)**
-  - [27.07 · Registros MARC](../classes/27/07/README.md)
-  - [27.09 · Dublin Core y esquemas simples](../classes/27/09/README.md)
-  - [27.14 · Metadatos para bibliotecas](../classes/27/14/README.md)
-  - [27.18 · Datos de autoridad y control de nombres](../classes/27/18/README.md)
-  - [27.19 · Descubribilidad en buscadores y catálogos](../classes/27/19/README.md)
+- **[Parte 31 · Bibliotecología, catalogación y preservación](../classes/31/01/README.md)**
+  - [31.03 · Sistemas de clasificación: Dewey y CDU](../classes/31/03/README.md)
+  - [31.04 · Encabezamientos de materia y tesauros](../classes/31/04/README.md)
+  - [31.07 · Control de autoridades](../classes/31/07/README.md)
+  - [31.13 · Indexación de libros: índices analíticos](../classes/31/13/README.md)
+  - [31.14 · Indexación automática y asistida](../classes/31/14/README.md)
+  - [31.15 · Archivística básica para editoriales](../classes/31/15/README.md)
+- **[Parte 28 · Metadatos, identificadores y descubribilidad](../classes/28/01/README.md)**
+  - [28.07 · Registros MARC](../classes/28/07/README.md)
+  - [28.09 · Dublin Core y esquemas simples](../classes/28/09/README.md)
+  - [28.14 · Metadatos para bibliotecas](../classes/28/14/README.md)
+  - [28.18 · Datos de autoridad y control de nombres](../classes/28/18/README.md)
+  - [28.19 · Descubribilidad en buscadores y catálogos](../classes/28/19/README.md)
 - **[Parte 19 · Corrección y edición profesional](../classes/19/01/README.md)**
   - [19.21 · Corrección de notas, bibliografía e índices](../classes/19/21/README.md)
   - [19.16 · Verificación de datos y citas](../classes/19/16/README.md)

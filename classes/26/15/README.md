@@ -1,390 +1,320 @@
 <div align="center">
 
-# 📗 Clase 26.15 — Metadatos de accesibilidad
+# 📗 Clase 26.15 — Offset, digital y tirada corta
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 15 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 15 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.14](../../26/14/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.16 →](../../26/16/README.md)**
+**[← Clase 26.14](../../26/14/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.16 →](../../26/16/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-En las clases anteriores hiciste un libro más accesible: estructura, navegación, descripciones, contraste, ajustes. Ahora falta contarlo. Quien busca un libro no puede abrir cien archivos para saber si las imágenes tienen descripción o si hay una lista de páginas. Necesita que el libro lo diga, con un lenguaje que las tiendas, las bibliotecas y las aplicaciones puedan procesar y que una persona pueda leer. Eso son los metadatos de accesibilidad.
+En Papel: tipos, gramaje y volumen aprendiste que el papel se compra por peso y que su grosor decide el lomo. En Formatos y tamaños de libro viste que varias páginas se imprimen juntas en una hoja grande, el pliego, y que un formato puede aprovecharla bien o mal. En Encuadernación y en Acabados sumaste las operaciones que ocurren después de imprimir. Esta clase se ocupa del momento intermedio: cómo llega la tinta al papel.
 
-El caso es inventado. Gabriel Ortiz publica un manual de cocina casera en EPUB. Encargó a un colaborador que «le pusiera los metadatos accesibles». El resultado declara que tiene texto alternativo, navegación estructurada, descripciones largas, audio sincronizado y conformidad con el nivel más alto. Teresa, una lectora ciega, lo compra confiando en eso. Las fotografías de los platos se anuncian como «imagen», no hay audio y los pasos de las recetas están en una sola columna de texto sin lista. Teresa pide su dinero de vuelta. Gabriel aprende que una etiqueta de accesibilidad es una promesa, y que se cumple o se rompe.
+El caso conductor es el de Rosalba Quintrel, personaje inventado, que edita un poemario ficticio, *Cuaderno de la bajamar*. Tiene 112 páginas de interior en una sola tinta y una cubierta a color. Espera vender unos trescientos ejemplares entre presentaciones, librerías cercanas y pedidos directos. Un conocido le ha dicho que imprima mil, «porque así cada uno sale baratísimo».
 
-Vas a producir `metadatos-accesibilidad.xml`, un bloque completo para tu EPUB, y `respaldo-metadatos.md`, donde cada valor declarado remite a una comprobación. Necesitas el libro y los registros de las clases anteriores.
+Vas a producir una **comparación de costos entre offset y digital para tres tiradas, con los supuestos declarados**. Todas las cifras de la clase son ilustrativas y se expresan en unidades monetarias imaginarias, abreviadas u. m. No sirven como precio de referencia: su función es enseñar el razonamiento que aplicarás a cotizaciones reales.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar para qué sirven los metadatos de accesibilidad y quién los lee.
-2. Distinguir modos de acceso, modos suficientes, características, peligros, resumen y conformidad.
-3. Elegir valores del vocabulario a partir del contenido real y de pruebas.
-4. Escribir un resumen claro que incluya lo que falta.
-5. Evitar la sobredeclaración y la omisión.
-6. Incorporar el bloque al paquete, validarlo y mantenerlo al día.
+1. Explicar con tus palabras cómo imprime una máquina offset y cómo imprime un equipo digital.
+2. Separar en una cotización lo que es coste de preparación de lo que crece con cada ejemplar.
+3. Calcular la tirada en la que dos métodos cuestan lo mismo y comprobar el resultado.
+4. Distinguir coste por ejemplar impreso de coste por ejemplar vendido.
+5. Nombrar los factores no económicos que pueden inclinar la decisión: color, papel, plazo, datos variables y acabados.
+6. Redactar una recomendación que declare sus supuestos y diga cuándo dejaría de ser válida.
 
 ## Por qué importa
 
-Los metadatos permiten que una persona decida antes de comprar o pedir en préstamo, que un servicio bibliotecario filtre y que una tienda muestre información comparable. Sin ellos, la accesibilidad que tu libro tenga se vuelve invisible. Con metadatos falsos, se vuelve dañina: quien confió pierde tiempo y dinero, y aprende a desconfiar de todas las etiquetas.
+La elección del método de impresión mueve a la vez el dinero que hay que adelantar, el precio por ejemplar, el plazo, las opciones de papel y la cantidad de libros que acabarán en una caja bajo la cama. Se toma pronto y es difícil de deshacer: una tirada impresa no se devuelve.
 
-La especificación de accesibilidad de EPUB exige, además, ciertos metadatos para que una publicación cumpla. Y el contexto normativo en varios países atiende a la información sobre accesibilidad de productos y servicios; el alcance depende de la ley aplicable y de la clase sobre normativa.
+También es una decisión en la que la intuición engaña. El precio unitario baja al subir la tirada, y eso es cierto. La conclusión que mucha gente extrae, que por tanto conviene imprimir más, no se sigue. Un ejemplar barato que nunca se vende no ha salido barato: ha salido perdido.
+
+Por último, quien sabe cómo funciona cada método lee mejor una cotización. Entiende por qué el presupuesto para cincuenta ejemplares y el de quinientos no guardan proporción, por qué una imprenta propone subir a cierto número y por qué otra no quiere hacer menos de cierta cantidad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Modo de acceso | Qué sentidos pide el contenido | Anticipa si es legible para alguien |
-| Modo suficiente | Con qué combinación basta | Es la pregunta práctica del lector |
-| Características | Rasgos presentes: alternativas, navegación | Permiten filtrar |
-| Peligros | Destellos, movimiento, sonido | Protegen salud y comodidad |
-| Resumen | Explicación en lenguaje claro | Dice matices que las etiquetas no |
-| Conformidad | Estándar y evaluador | Solo vale con evaluación |
+| Offset | Plancha que entinta una mantilla y esta el papel | Rinde en tiradas largas |
+| Digital | Imagen generada desde datos, sin plancha | Permite tiradas muy cortas y cambios |
+| Coste fijo | Preparación que se paga una vez por trabajo | Explica el unitario alto en tiradas pequeñas |
+| Coste variable | Papel, tinta o clics y tiempo por ejemplar | Marca el suelo del precio unitario |
+| Punto de cruce | Tirada en la que ambos totales se igualan | Orienta la elección |
+| Sobrante | Ejemplares impresos sin comprador | Encarece cada libro vendido |
 
 ## La idea, paso a paso
 
-### Qué es un metadato de accesibilidad y dónde vive
+### El problema común de toda impresión
 
-Ya conoces los metadatos generales del libro: título, autoría, identificador, idioma. Los de **accesibilidad** informan de cómo se puede acceder al contenido. En un EPUB van en el documento del paquete, como propiedades dentro de la sección de metadatos, usando un vocabulario compartido que proviene en buena parte de un conjunto de términos ampliamente utilizado en la web, con prefijos reconocidos en la especificación.
+Imprimir es depositar una capa muy fina de color, en los lugares exactos, sobre miles de superficies, y que todas salgan parecidas. Hay dos grandes estrategias. La primera consiste en fabricar una forma física que contiene la imagen y usarla muchas veces. La segunda consiste en construir la imagen de nuevo para cada hoja a partir de datos. El offset pertenece a la primera; la impresión digital, a la segunda. Casi todas las diferencias de coste, plazo y flexibilidad nacen de ahí.
 
-No bastan en una ficha externa. La especificación indica que un registro vinculado, fuera del archivo, no cumple por sí solo el requisito de que la publicación sea localizable. Van dentro, y además puedes trasladarlos a los sistemas de distribución con los códigos que estos usen; el intercambio comercial de datos tiene sus propios formatos y listas, que debes verificar.
+### Cómo funciona el offset
 
-### Quién los lee
+El offset se apoya en un hecho cotidiano: el agua y la grasa no se mezclan con facilidad. La plancha, una lámina delgada que suele ser de aluminio, se trata para que unas zonas atraigan la tinta, que es grasa, y el resto atraiga el agua. La máquina moja la plancha y después la entinta. La tinta se queda solo donde hay imagen.
 
-Cuatro tipos de lectores de metadatos conviene tener en la cabeza. La **persona** que busca un libro y lee un resumen o una ficha. La **tienda o biblioteca** que procesa los valores para filtrar. La **aplicación de lectura** que puede mostrar un aviso. Y tu **propio equipo**, que los usa para saber qué se hizo y qué falta. Cada uno necesita una cosa distinta: la máquina, valores exactos; la persona, frases claras.
+La plancha no toca el papel. Transfiere la tinta a un cilindro forrado de caucho, la mantilla, y la mantilla la deposita en la hoja. De ahí el nombre, que en inglés alude a esa transferencia indirecta. El caucho se adapta a la superficie del papel y permite imprimir con nitidez sobre materiales de textura muy distinta.
 
-### Modos de acceso
+Hace falta una plancha por cada color y por cada cara del pliego. Un interior a una tinta necesita pocas; una cubierta en cuatricromía, cuatro por la cara exterior. Hoy las planchas se graban habitualmente desde el archivo, sin películas intermedias, pero siguen siendo un objeto que hay que fabricar, montar y ajustar.
 
-El **modo de acceso** describe por qué sentidos o sistemas se percibe el contenido original. Los valores más usados son textual, visual, auditivo y táctil. El vocabulario incluye además indicaciones para información que solo aparece en imágenes: texto en lo visual, gráficos, diagramas, fórmulas, notación musical, dependencia del color.
+Existen máquinas de hojas sueltas y máquinas de bobina, que trabajan con una banda continua de papel y alcanzan velocidades mayores. La bobina aparece en periódicos, revistas y tiradas editoriales grandes. Para el poemario de Rosalba, si fuera offset, sería de hojas.
 
-Se declaran los modos que el contenido exige tal como está. Una novela sin imágenes informativas es textual. Un manual con fotografías que muestran pasos tiene modo textual y visual. Un álbum ilustrado depende mucho de lo visual. Que exista una descripción no borra que el original sea visual: el modo de acceso describe el material, no tu intención.
+### La puesta a punto
 
-### Modos suficientes
+Antes del primer ejemplar bueno hay que hacer muchas cosas: grabar las planchas, montarlas, cargar el papel, equilibrar agua y tinta, hacer coincidir los colores entre sí y ajustar la densidad hasta que la hoja se parezca a la prueba aprobada. Ese proceso consume horas de máquina y también papel, porque las primeras hojas se descartan.
 
-El **modo de acceso suficiente** responde a la pregunta que más interesa: ¿con qué basta para leer todo lo esencial? Se expresa como un conjunto de modos, y puede haber varios conjuntos. Si las imágenes tienen descripciones completas, entonces «textual» basta, además de «textual y visual». Si no las tienen, solo la combinación con lo visual es suficiente.
+Todo eso cuesta casi lo mismo para cien ejemplares que para diez mil. Es el **coste fijo** del trabajo. No significa que sea inmutable: una imprenta puede tenerlo más bajo que otra porque su máquina se ajusta de forma más automática. Significa que, dentro de un presupuesto concreto, no crece con la tirada.
 
-Fíjate en el detalle: declarar que lo textual basta es una afirmación muy fuerte. Significa que una persona que no ve ni oye nada salvo el texto, por ejemplo con línea braille, puede obtener todo lo esencial. Si falta una sola descripción de un diagrama esencial, no es verdad.
+Una vez en régimen, cada ejemplar adicional añade sobre todo papel, algo de tinta y un tiempo de máquina muy corto. Ese es el **coste variable**. En offset suele ser bajo, y por eso las tiradas largas salen bien.
 
-![Comparación entre modo de acceso, que dice qué sentidos pide el contenido original, y modo suficiente, que dice con cuáles basta para leerlo](../../../assets/diagramas/clases/26-15-1.svg)
+### Los pliegos y las páginas sobrantes
 
-La comparación separa dos preguntas que se confunden. Sostiene que el modo de acceso describe el objeto y el modo suficiente describe las rutas posibles. No vale para juzgar la calidad de las rutas: declarar suficiente lo textual no garantiza que las descripciones sean buenas, y eso se comprueba con la clase sobre texto alternativo y con personas.
+El offset no imprime páginas, imprime pliegos. Si en una hoja caben ocho páginas por cara, al plegarla obtienes un cuadernillo de dieciséis. Un libro de 112 páginas se compone exactamente de siete cuadernillos de dieciséis. Un libro de 116 obligaría a añadir un pliego parcial de cuatro páginas, con su propio trabajo de preparación, o a redondear hasta un múltiplo cómodo dejando hojas en blanco.
 
-### Características
+Por eso la imprenta suele preguntar cuántas páginas exactas tiene el interior y a veces sugiere ajustar. Tres páginas de más pueden costar proporcionalmente mucho. La corrección se hace en la maqueta, antes de enviar: un poco de interlineado, una portadilla menos o una página de cortesía más. El número concreto depende del formato y de la máquina, así que conviene preguntar en lugar de dar por supuesto el dieciséis.
 
-Las **características de accesibilidad** son los rasgos que ayudan. El vocabulario es amplio y conviene agruparlo por función. De estructura y navegación: tabla de contenido, lista de páginas, marcas de salto de página, navegación estructurada, orden de lectura, índice, anotaciones, PDF etiquetado cuando aplica. De adaptación: texto alternativo, descripción larga, transcripción, audiodescripción, subtítulos, lengua de señas, descripción de fórmulas. De control de la presentación: transformabilidad de la presentación, que indica que el lector puede cambiar el aspecto del texto; texto sincronizado con audio; control de tiempos. De marcado especializado: MathML y otros. De claridad: alto contraste, letra grande. También existen valores especiales como «ninguno» y «desconocido».
+### Merma y cantidad entregada
 
-Dos términos confunden. La **lista de páginas** permite navegar a una página impresa y tiene su valor de navegación por página. Las **marcas de salto de página** son los puntos del texto; antes se usaba un nombre relacionado con números de página impresos, que hoy es sinónimo y no el preferido. No los intercambies: tener marcas no es lo mismo que ofrecer la lista.
+Ningún método convierte exactamente una hoja comprada en una hoja vendible. En el arranque del offset se gastan pliegos hasta que el color se estabiliza, y en el plegado, el cosido y el corte se estropea alguno más. En digital la merma de arranque suele ser menor, pero la encuadernación sigue fallando de vez en cuando. Ese papel de más es la **merma**, y la imprenta lo incluye en el precio aunque no lo veas como línea aparte.
 
-Cada característica que declaras es una afirmación verificable. «Texto alternativo» significa que las imágenes informativas lo tienen, no que alguna lo tiene. «Navegación estructurada» significa encabezados y estructuras usables, no una tabla de contenido sola. «Transformabilidad» significa que la persona puede cambiar tipografía, colores y espaciado, y eso lo prueba la clase sobre dislexia y baja visión.
+De ahí sale una consecuencia que sorprende a quien encarga por primera vez: puedes pedir 300 ejemplares y recibir unos pocos más o unos pocos menos. Muchas cotizaciones declaran una tolerancia de entrega y cómo se factura la diferencia. Si necesitas una cantidad mínima exacta, porque cada asistente a un acto recibirá el suyo, dilo por escrito como «cantidad mínima útil» y pregunta cómo cambia el precio. El porcentaje admitido varía entre talleres y contratos, así que se lee, no se supone.
 
-### Peligros
+### Cómo funciona la impresión digital
 
-La propiedad de **peligros** informa de contenido que puede causar problemas: destellos, simulación de movimiento, sonido. Puedes declarar que hay un peligro, que no lo hay, o que no lo sabes, para cada tipo, o usar «ninguno» o «desconocido» como valor global, que no se combina con otros. Que un libro sea de texto no te autoriza a escribir «ninguno» sin mirar: si tiene un GIF que parpadea o un vídeo incrustado, hay que evaluarlo. Si de verdad no has podido comprobarlo, «desconocido» es la respuesta honesta.
+Bajo la palabra «digital» conviven varias tecnologías. Dos son las habituales en libros. La primera, **electrofotográfica**, es pariente de la impresora láser de oficina: un tambor cargado eléctricamente se descarga con luz donde habrá imagen, atrae un polvo o un líquido pigmentado llamado tóner y lo transfiere al papel, donde se fija con calor. La segunda, **inyección de tinta**, lanza gotas diminutas desde cabezales; las máquinas de producción en bobina se usan mucho para interiores de libros.
 
-### El resumen de accesibilidad
+No hay plancha. El equipo recibe las páginas como datos y las construye una a una. Eso tiene tres consecuencias. La preparación es pequeña, aunque no nula: alguien revisa el archivo, carga el papel y configura el acabado. Cada ejemplar puede ser diferente del anterior, lo que permite personalizar o numerar. Y el coste por ejemplar se mantiene relativamente alto, porque muchas empresas pagan sus equipos y consumibles por cada impresión, lo que en el oficio se llama a veces «el clic».
 
-El **resumen** es un texto para personas. Explica lo que los valores no dicen: qué tipo de descripciones hay, qué falta, qué se probó y cómo informar de problemas. Un buen resumen es breve, concreto, en lenguaje claro y en el idioma del libro. Evita siglas y elogios.
+![Comparación entre la impresión offset, con planchas y preparación previa, y la impresión digital, sin planchas y con coste por página](../../../assets/diagramas/clases/26-15-1.svg)
 
-Malo: «Este libro cumple los más altos estándares de accesibilidad». Mejor: «Las recetas tienen encabezados y listas navegables. Las fotografías de los pasos tienen descripción; las tres láminas decorativas están marcadas como tales. No hay audio. Pendiente: la tabla de equivalencias no se ha probado con línea braille. Escribe a la editorial si encuentras una barrera».
+La figura muestra la diferencia de origen. En el offset hay un objeto intermedio que cuesta fabricar y que luego se amortiza repitiéndolo. En el digital ese objeto no existe, de modo que no hay casi nada que amortizar y tampoco un gran abaratamiento al repetir. La comparación deja de ser válida si la entiendes como un juicio de calidad: no dice que uno imprima mejor que otro.
 
-No repitas en el resumen la cadena de valores: aprovecha para aportar matiz. Y actualízalo cuando cambie el libro.
+### Sobre la calidad
 
-### Conformidad y evaluación
+Es frecuente oír que el offset es «de verdad» y el digital «una fotocopia». Era una simplificación incluso cuando las diferencias eran mayores. Hoy un equipo digital de producción bien ajustado puede dar resultados muy buenos en texto e imágenes. Lo que sí cambia son los rasgos que conviene mirar.
 
-Si la publicación cumple un estándar y alguien la evaluó, se declara con un metadato de conformidad, que tiene una forma fija, del tipo «EPUB Accessibility 1.1 - WCAG 2.2 Level AA», y se indica quién la evaluó. Se pueden añadir credenciales, fecha y enlace al informe. Si no la evaluaste o no cumple, no declares conformidad; los demás metadatos siguen siendo útiles y obligatorios para quien quiera cumplir los requisitos de descubrimiento.
+En digital con tóner la imagen queda a menudo sobre la superficie, con un leve brillo que se nota en masas oscuras, y puede sufrir en los pliegues. En inyección de tinta, el papel influye mucho: en uno no preparado, el texto puede perder filo y las fotografías quedar apagadas. En offset, los defectos típicos son otros: variaciones de densidad a lo largo de la tirada, falta de registro entre colores o repintado de un pliego sobre otro cuando no secó.
 
-Atención a la evolución: la versión 1.1 de la especificación es la recomendación consultada, y hay un borrador posterior que cambia, entre otras cosas, qué metadatos de modo son obligatorios o recomendados. Antes de fijar la plantilla de tu editorial, comprueba cuál versión está vigente.
+La forma honrada de decidir es pedir una muestra impresa **con tu archivo o con uno parecido, en el equipo y el papel que se usarán**. Una muestra genérica de catálogo enseña lo que la máquina puede hacer en su mejor día, no lo que hará con tus grises.
 
-### Qué exige la versión consultada
+### Color, papel y formato
 
-En la versión 1.1, los metadatos obligatorios para todas las publicaciones son el modo de acceso, las características y los peligros. Se recomiendan el resumen y los modos suficientes. Recomendado no significa opcional en tu casa: si puedes declararlos con respaldo, hazlo, porque son los que más ayudan a decidir.
+El offset admite tintas directas, es decir, un color preparado aparte, además de la cuatricromía. En digital, las posibilidades de tintas especiales dependen del equipo y a menudo son limitadas. Si tu cubierta depende de un color exacto, pregúntalo antes.
 
-### Cómo se escribe en el paquete
+El papel también separa los métodos. Una imprenta offset puede encargar una gran variedad de soportes. Un equipo digital acepta los que su fabricante y la imprenta han probado, con un rango de gramajes y tamaños de hoja concreto. Lo mismo ocurre con el formato: en digital el tamaño de la hoja de entrada suele ser menor, lo que cambia el aprovechamiento.
 
-Un ejemplo ficticio para un manual con fotografías descritas:
+### Separar coste fijo y coste variable
 
-```xml
-<meta property="schema:accessMode">textual</meta>
-<meta property="schema:accessMode">visual</meta>
-<meta property="schema:accessModeSufficient">textual,visual</meta>
-<meta property="schema:accessModeSufficient">textual</meta>
-<meta property="schema:accessibilityFeature">alternativeText</meta>
-<meta property="schema:accessibilityFeature">structuralNavigation</meta>
-<meta property="schema:accessibilityFeature">tableOfContents</meta>
-<meta property="schema:accessibilityFeature">displayTransformability</meta>
-<meta property="schema:accessibilityHazard">none</meta>
-<meta property="schema:accessibilitySummary">Recetas con
-encabezados y listas; fotografías de pasos descritas.</meta>
-```
+Las cotizaciones rara vez dicen «fijo: tanto; variable: tanto». Dan totales por tirada. Pero con dos tiradas del mismo método puedes estimar ambos. Supón que una imprenta ficticia cotiza en offset 1 140 u. m. por 300 ejemplares y 2 400 u. m. por 1 000. La diferencia de 1 260 u. m. corresponde a 700 ejemplares más: 1,80 u. m. cada uno. Ese es el variable aproximado. Si de los 1 140 restas 300 por 1,80, que son 540, quedan 600 u. m.: el fijo.
 
-Cada línea tiene respaldo: hay modo visual porque las fotos existen; basta lo textual porque todas las informativas están descritas y se comprobó; el peligro es ninguno porque se revisó que no hay movimiento ni sonido; la transformabilidad porque se probó en dos aplicaciones. Si alguna de esas comprobaciones falla, se quita la línea correspondiente.
+Es una aproximación lineal, y conviene saberlo. Las imprentas pueden cambiar de máquina a partir de cierta cantidad, ofrecer precios escalonados o redondear. La recta sirve entre las tiradas cotizadas; fuera de ellas es una extrapolación que hay que confirmar.
 
-### De la prueba al metadato
+En digital, la misma imprenta cotiza, también de forma ficticia, 480 u. m. por 100 ejemplares y 1 320 u. m. por 300. La diferencia es de 840 u. m. por 200 ejemplares, es decir, 4,20 cada uno, y el fijo queda en 60 u. m.
 
-El orden correcto es inventariar, comprobar, declarar. Nunca al revés. Si escribes los valores antes, tu cabeza buscará confirmarlos. Haz el inventario del contenido; para cada rasgo, apunta la prueba: «imágenes informativas, 14, con alternativa revisada, sesión del 3 de marzo»; elige valores; redacta el resumen; insértalo; valida.
+### El punto de cruce
 
-![Secuencia de seis pasos: inventariar el contenido, comprobar cada rasgo, escoger valores, redactar el resumen, escribir en el paquete y validar](../../../assets/diagramas/clases/26-15-2.svg)
+Ya tienes las dos rectas. El offset cuesta 600 más 1,80 por ejemplar. El digital cuesta 60 más 4,20 por ejemplar. El offset empieza 540 u. m. por detrás, pero recupera 2,40 u. m. en cada libro. Dividir 540 entre 2,40 da 225. Con 225 ejemplares ambos cuestan lo mismo: 1 005 u. m. Por debajo gana el digital; por encima, el offset.
 
-El flujo pone la comprobación antes de la elección de valores. La conclusión es que un metadato sin prueba es una suposición, y el proceso deja registro de dónde vino cada afirmación. No vale como trámite único: cada nueva versión del libro pide repetir los pasos afectados.
+![Secuencia de cinco pasos para hallar la tirada en la que offset y digital cuestan lo mismo a partir de coste fijo y variable](../../../assets/diagramas/clases/26-15-2.svg)
 
-### Sobredeclarar, omitir y decir lo que falta
+El recorrido de la figura va de los datos a la comprobación, y el último paso no es opcional. Calcula una tirada a cada lado: con 100, offset 780 y digital 480; con 300, offset 1 140 y digital 1 320. El orden se invierte, como debe. Si no se invirtiera, habrías restado al revés. La figura deja de aplicarse cuando no hay cruce: si el método de menor fijo tuviera además menor variable, sería más barato siempre.
 
-![Cuatro cuadrantes que cruzan lo que se declara con lo que el libro tiene, mostrando cuándo se informa bien, se omite o se miente](../../../assets/diagramas/clases/26-15-3.svg)
+| Tirada | Offset total | Offset por unidad | Digital total | Digital por unidad |
+| --- | --- | --- | --- | --- |
+| 100 | 780 | 7,80 | 480 | 4,80 |
+| 300 | 1 140 | 3,80 | 1 320 | 4,40 |
+| 1 000 | 2 400 | 2,40 | 4 260 | 4,26 |
 
-La matriz muestra cuatro situaciones. La peor, con diferencia, es declarar lo que no está: la persona confía y es engañada. La segunda mala es tener algo y no decirlo: se pierde visibilidad y quien lo necesitaba no lo encuentra. La que muchas editoriales olvidan es la cuarta: decir con claridad que algo falta. Sostiene que la honestidad incluye las carencias. No vale como excusa para publicar con barreras: informar de una falta no la arregla.
+Observa la última columna. El unitario digital apenas baja entre 300 y 1 000. El del offset cae de forma marcada. Esa asimetría es el corazón de la clase.
 
-Errores de sobredeclaración típicos: declarar descripciones largas porque hay pies de figura; declarar texto alternativo cuando hay una alternativa en cada imagen pero vacía de contenido; declarar navegación estructurada cuando los títulos son párrafos agrandados; declarar contraste alto porque el diseño se ve bien; declarar conformidad porque el validador no dio errores.
+### Cuánto se mueve el cruce
 
-### Metadatos para otros formatos y canales
+Un punto de cruce es tan sólido como sus supuestos. Si el variable digital fuera 3,60 en vez de 4,20, el ahorro del offset sería 1,80 por ejemplar y el cruce subiría a 300. Si la preparación offset costara 900, la diferencia de fijos sería 840 y el cruce, con el variable original, se iría a 350.
 
-Los PDF tienen sus propios campos y propiedades, como el etiquetado y el idioma, y algunos sistemas comerciales usan formatos de intercambio con listas de códigos para describir la accesibilidad. Los audiolibros tienen metadatos propios. La regla común es la misma: declarar solo lo que se probó en el formato que se entrega. No copies los metadatos del EPUB al audiolibro, porque no describen el mismo objeto. Cuando tu distribuidor pida una ficha, mira cómo traduce cada valor, porque algunos campos se muestran a la persona lectora y otros se pierden.
+Probar estos cambios se llama **análisis de sensibilidad**, y no requiere nada más que repetir la división. Su utilidad es saber cuándo la respuesta es firme. Si tu tirada prevista es 60 y el cruce oscila entre 225 y 350, decides con tranquilidad. Si prevés 280, la diferencia económica es pequeña y deben mandar otros criterios.
 
-### Mantener los metadatos vivos
+### Coste por ejemplar impreso y por ejemplar vendido
 
-Un libro cambia: se corrigen erratas, se añaden láminas, se sustituye una fuente. Cualquier cambio puede invalidar una afirmación. Incluye en tu flujo una comprobación por versión y conserva el informe asociado. Guarda la fecha de evaluación. Si recibes un aviso de una persona lectora, investiga, corrige o actualiza el resumen, y responde.
+Aquí está el error del conocido de Rosalba. Con 1 000 ejemplares en offset, cada libro impreso cuesta 2,40. Pero si solo se venden 350, los 2 400 u. m. gastados se reparten entre esos 350: cerca de 6,86 por libro vendido. Imprimir 400 en offset cuesta 1 320 y deja el coste por vendido en unas 3,77. Imprimir justo 350 en digital cuesta 1 530, unas 4,37 por vendido.
 
-### Elegir valores según el tipo de libro
+Con estas cifras inventadas, la tirada «más barata» resulta la más cara para lo que de verdad ocurre. Y todavía no has sumado el espacio para guardar 650 libros, el riesgo de humedad, el transporte en una mudanza ni el dinero inmovilizado que podrías haber usado en difusión.
 
-Para una novela de texto sin imágenes informativas, el perfil habitual es modo textual, suficiente textual, características de navegación y transformabilidad, y peligros revisados. No declares texto alternativo «porque sí» si no hay imágenes que lo necesiten; la ausencia de imágenes no es una característica.
+La demanda no se conoce de antemano. Por eso conviene calcular con tres escenarios, uno prudente, uno probable y uno optimista, y mirar qué pasa con cada tirada en cada uno. No buscas adivinar, buscas ver qué error te duele menos.
 
-Para un manual con fotografías descritas, textual y visual como modos; suficiente textual solo si las descripciones cubren lo esencial; alternativa textual, y descripción larga si la hay.
+### Reimprimir en lugar de acumular
 
-Para un libro de diseño fijo con ilustraciones, modos textual y visual; suficiente probablemente solo la combinación, salvo que las descripciones y el orden lo permitan de verdad; transformabilidad casi nunca.
+El digital permite una estrategia distinta: imprimir poco, vender, y volver a pedir. Pagas un unitario mayor a cambio de no apostar. En nuestro ejemplo, dos pedidos digitales de 150 cuestan 690 cada uno, 1 380 en total, frente a 1 320 de un solo pedido de 300: la segunda preparación cuesta 60. En offset, dos tiradas de 150 costarían 870 cada una, 1 740 frente a 1 140, porque los 600 del arranque se pagan dos veces.
 
-Para un libro con fórmulas, modos textual y quizá «fórmula en lo visual» si son imágenes; si usas marcado matemático y lo probaste, la característica correspondiente.
+La reimpresión tiene sus límites. Hace falta tiempo entre el pedido y la entrega, así que no puedes esperar a quedarte sin libros. Y entre una tanda y otra puede haber diferencias de tono o de papel, que conviene controlar guardando un ejemplar de referencia.
 
-Para un libro con vídeo, modos textual, visual y auditivo; transcripción y subtítulos si existen; y una revisión de peligros más cuidadosa.
+![Cuatro cuadrantes que cruzan tirada corta o larga con demanda conocida o incierta para orientar la elección de método](../../../assets/diagramas/clases/26-15-3.svg)
 
-### Cómo leer un metadato ajeno con sentido crítico
+La matriz reúne las dos preguntas que no conviene separar: cuántos, y con cuánta seguridad. Los dos cuadrantes de demanda conocida se resuelven casi con la calculadora. El de demanda incierta y tirada larga es el que merece detenerse: ahí el unitario atractivo esconde el riesgo. La matriz es una orientación; no fija a partir de qué número una tirada es «larga», porque eso depende de las cotizaciones.
 
-Como editor o bibliotecario vas a encontrar declaraciones de otros. Lee con preguntas: ¿hay evaluador y fecha?, ¿el resumen dice algo concreto?, ¿declara muchas características y ningún pendiente?, ¿coincide con lo que ves al abrir el libro? Una lista larga de rasgos sin resumen ni evaluador no es prueba. Comprueba una muestra: tres imágenes, una tabla, los encabezados. Si la muestra contradice la etiqueta, desconfía del resto e infórmalo al proveedor con ejemplos.
+### Tirada corta
 
-### El caso de las características que dependen del lector
+«Tirada corta» no tiene una frontera oficial. Cada imprenta la entiende según su equipo. Para una puede ser todo lo que no llegue a unos cientos; para otra, menos de un par de miles. Lo útil es pensarla como la zona en la que el coste fijo del offset pesa tanto que otros métodos compiten. Además, hay imprentas offset que han reducido mucho sus tiempos de ajuste y siguen siendo competitivas en cantidades modestas. Por eso se cotiza en ambos métodos cuando la cifra está cerca de la frontera.
 
-Algunas declaraciones dependen de cómo se comporte la aplicación. La transformabilidad es la más clara: tú puedes dejar el estilo libre, pero una aplicación puede no ofrecer ajuste alguno. Lo honesto es declarar lo que tu archivo permite y explicar en el resumen en qué aplicaciones lo comprobaste, sin prometer que todas se comporten igual. Algo parecido sucede con el marcado matemático o la narración sincronizada, cuyo soporte es desigual.
+### Plazo y correcciones
 
-### Traducir el vocabulario a lenguaje de persona
+El digital suele entregar antes, porque no hay planchas ni, en muchos casos, espera de secado. Pero el plazo total incluye la encuadernación y los acabados, que no se vuelven instantáneos por imprimir en digital. Una rústica cosida con laminado tiene sus propios tiempos.
 
-Un valor como «displayTransformability» no significa nada para la mayoría de la gente. Si tienes una ficha web o una página del libro, traduce cada valor a una frase: «puedes cambiar el tamaño, la fuente y los colores», «tiene un índice navegable», «las imágenes tienen descripción», «no contiene sonidos ni destellos». Hay guías de la comunidad sobre cómo presentar estos metadatos a los lectores; consulta la vigente si tu tienda te deja mostrar información propia. La traducción debe conservar la precisión: no conviertas «algunas imágenes descritas» en «imágenes descritas».
+En cuanto a errores, en ambos métodos corregir después de imprimir significa volver a imprimir lo afectado. La diferencia está en el tamaño del daño: una errata grave descubierta en una tanda de 60 ejemplares duele menos que en 1 000. En digital, además, la corrección entra en la siguiente tanda sin fabricar planchas nuevas.
 
-### Conformidad autodeclarada y evaluación externa
+### Métodos combinados
 
-Puedes evaluar tú y decirlo. Lo que no debes hacer es presentar esa evaluación como si la hubiera hecho un organismo independiente. El metadato de evaluador sirve precisamente para que quien lee sepa de quién proviene la afirmación y decida cuánto confiar. Si contratas una revisión externa, anota su nombre, fecha e informe, y conserva la versión del libro que evaluaron: un informe sobre la primera edición no certifica la tercera.
-
-Además, evaluar no es aprobar en bloque. El informe puede concluir que se cumple en todo salvo en un punto. En ese caso no declares conformidad hasta resolverlo, y di en el resumen cuál es. Es tentador redondear; quien encuentra el fallo dejará de creer en el resto.
-
-### Cuando hay varias ediciones del mismo título
-
-Una editorial puede vender el mismo libro como EPUB fluido, PDF y edición de diseño fijo. Cada archivo necesita su propia descripción, porque lo que se puede hacer con uno no se puede hacer con otro. El fluido quizá permite cambiar la letra; el PDF la mantiene y puede estar etiquetado; el de diseño fijo conserva la maqueta y tal vez no deje ajustar nada. Si la ficha del catálogo mezcla los rasgos de los tres, una persona puede comprar la edición que no le sirve creyendo que tiene lo de la otra. Separa los perfiles, y si la tienda solo permite uno, describe el archivo que realmente se entrega.
-
-Lo mismo con las traducciones y reediciones: las descripciones de imágenes se traducen y se revisan, no se presumen. Una alternativa que quedó en el idioma original convierte una característica declarada en una promesa incumplida para el lector de la traducción.
-
-### Errores de sintaxis que invalidan la buena intención
-
-Los valores se escriben exactamente como están en el vocabulario, con sus mayúsculas internas. Una palabra traducida al español, un espacio de más o un prefijo mal puesto hacen que la máquina no lo reconozca aunque una persona lo entienda. El resumen, en cambio, va en tu lengua. Comprueba también que no haya dos propiedades que se contradigan, como «ninguno» junto a un peligro concreto en la misma lista. El validador detecta errores de estructura y la herramienta de accesibilidad señala metadatos ausentes, pero ninguna sabe si el valor es verdad.
-
-### Quién firma y quién responde
-
-En una editorial pequeña, alguien tiene que ser responsable de lo declarado. No el colaborador que copia una plantilla, sino quien conoce las pruebas. Conviene un proceso simple: producción propone, quien evalúa confirma y la edición aprueba, con una línea en el registro de versiones. Cuando un aviso de un lector llegue, esa cadena permite responder con rapidez y saber qué revisar. También ayuda a no heredar metadatos de un libro anterior, que es una fuente frecuente de falsedades involuntarias cuando se usa un archivo como plantilla.
-
-### Tres perfiles de libro, de principio a fin
-
-Para ver cómo cambian las decisiones, sigue tres casos ficticios. El primero es una **novela** sin imágenes, con capítulos y una tabla de contenido. Se revisa que los títulos sean encabezados y que los ajustes de fuente funcionen. El bloque declara modo textual, suficiente textual, navegación estructurada, tabla de contenido y transformabilidad, sin peligros. El resumen puede ser muy breve: capítulos navegables, sin imágenes que describir, ajustes probados en dos aplicaciones.
-
-El segundo es un **recetario** con fotografías. La pregunta decisiva es si las fotos aportan algo que el texto no diga. Si en una receta la única pista del punto de cocción es la foto, la descripción tiene que entregarla; si no, lo textual no basta y el suficiente textual no puede declararse. Aquí el inventario vale más que cualquier plantilla: una sola foto esencial sin describir cambia la respuesta.
-
-El tercero es un **libro de texto** con diagramas, una fórmula en imagen y un vídeo corto. Los modos de acceso son textual, visual y auditivo, y puede declararse además que hay fórmulas y diagramas presentes en forma visual. El suficiente textual solo se sostiene si cada diagrama tiene una descripción completa, la fórmula está verbalizada o marcada como matemática probada y el vídeo tiene transcripción que incluya lo que se ve. Basta una pieza sin equivalente para retirar esa afirmación y explicarlo en el resumen.
-
-### Escribir el resumen con un método
-
-Si el resumen te cuesta, sigue cuatro frases en este orden. Primera, qué se puede hacer: navegar por capítulos, consultar notas, ajustar el texto. Segunda, qué tiene de no textual y cómo se ofrece: descripciones, transcripciones, fórmulas. Tercera, qué falta o no se ha comprobado. Cuarta, cómo avisar de un problema y, si existe, dónde está el informe.
-
-Después haz la prueba de la persona: pídele a alguien que lea el resumen y diga si compraría o pediría prestado el libro y qué dudas le quedan. Si la duda es «¿puedo consultar las tablas?», y el resumen no lo dice, falta una frase. Si no entiende una palabra, sustitúyela. Un resumen de ochenta palabras concreto vale más que uno de trescientas lleno de adjetivos.
-
-### El inventario como base de la declaración
-
-El inventario es la parte que más se salta y la que más errores evita. Hazlo como una tabla con una fila por tipo de contenido y cuatro columnas: cuántos hay, qué alternativa o rasgo tienen, cómo se comprobó y qué queda pendiente. En el caso del manual de cocina ficticio: fotografías informativas, veinticuatro, todas descritas, revisadas una por una escuchándolas, ninguna pendiente; fotografías de ambiente, seis, marcadas como decorativas, comprobadas en el marcado; tablas, una, con cabeceras, recorrida con lector de pantalla, pendiente la prueba en braille; audio y vídeo, ninguno, comprobado en el manifiesto del paquete.
-
-El manifiesto es una buena fuente para no olvidar nada: lista todos los recursos del libro, incluidas las imágenes, las fuentes y los archivos de sonido. Comparar esa lista con tu inventario descubre el vídeo que alguien añadió en una revisión o la imagen huérfana que nadie describió. También conviene abrir las hojas de estilo y mirar si hay animaciones declaradas, porque no aparecen como archivo aparte.
-
-Cuando el inventario esté completo, cada valor del bloque se deduce casi solo, y la discusión sobre qué declarar se vuelve breve: o hay evidencia en una fila o no la hay.
-
-### Qué hacer cuando el plazo no permite comprobar
-
-A veces el libro sale antes de que puedas revisar todo. No rellenes para cumplir. Declara lo que sí se comprobó, usa el valor de desconocido donde el vocabulario lo admite, escribe en el resumen qué está sin revisar y fija una fecha para completarlo. Si la publicación necesita cumplir un requisito legal o contractual, lleva ese hecho a quien decide antes de publicar, con la lista de pendientes en la mano, en lugar de ocultarlo dentro de una etiqueta. La decisión de publicar con carencias es editorial y debe quedar registrada; la de mentir en los metadatos no es una opción.
-
-### Versiones de la ficha y coherencia entre canales
-
-El mismo libro suele describirse en varios sitios: el archivo, el catálogo de la editorial, la tienda, el catálogo de la biblioteca y a veces un formulario del distribuidor. Si cada uno dice una cosa distinta, ninguno merece confianza. Mantén una sola fuente, tu `respaldo-metadatos.md`, y genera desde ahí el resto. Cuando cambie el libro, actualiza primero la fuente y después las copias, y apunta la fecha de cada actualización.
-
-Ten en cuenta que algunos canales reescriben o recortan la información que envías. Revisa cómo aparece finalmente en la ficha visible, porque una propiedad que se perdió por el camino no informa a nadie. Si ves una diferencia, escríbelo al canal con el valor exacto y un ejemplo del libro, que es más útil que una queja general sobre la accesibilidad.
+No tienes que elegir un solo método para todo el libro. Es posible imprimir el interior en una máquina digital de inyección y la cubierta en un equipo de tóner, o hacer cubiertas en offset en cantidad, guardarlas y encuadernar interiores digitales a medida que se necesitan. Esto último solo funciona si el lomo no cambia: otro papel o más páginas dejarían la cubierta inservible. Pregunta a la imprenta si lo admite y cómo almacena lo sobrante.
 
 ## Ejemplo guiado
 
-### Caso 1: rehacer los metadatos de Gabriel
+El caso y las cifras son ficticios. Rosalba pide a una imprenta presupuesto para *Cuaderno de la bajamar* con estas especificaciones: 112 páginas interiores a una tinta, cubierta a color por una cara con laminado mate, rústica fresada, formato fijo y el mismo papel en ambos métodos. Exigir el mismo papel importa: sin eso compararía libros distintos.
 
-Ficticio.
+**Paso 1. Los datos.** La respuesta trae cuatro totales: digital, 100 ejemplares por 480 y 300 por 1 320; offset, 300 por 1 140 y 1 000 por 2 400.
 
-**Paso 1, retirar.** Gabriel borra los valores heredados. Parte de cero.
+**Paso 2. Fijo y variable.** Con la resta explicada antes, obtiene digital 60 más 4,20 por ejemplar, y offset 600 más 1,80.
 
-**Paso 2, inventariar.** Veinte recetas, treinta fotografías, una tabla de equivalencias, sin audio, sin vídeo, una animación de vapor en la portadilla.
+**Paso 3. Cruce.** 540 entre 2,40 da 225 ejemplares.
 
-**Paso 3, comprobar.** Abre las treinta fotografías. Veinticuatro muestran pasos o resultados; seis ambientan. Solo diez tienen alternativa útil. La animación de vapor es un bucle: la evalúa; no parpadea de forma frecuente, pero no se puede detener. Los pasos están como párrafos.
+**Paso 4. Demanda.** Rosalba no anota «trescientos» sin más. Lo desglosa: cuarenta para la presentación, según la asistencia a actividades anteriores del grupo; sesenta comprometidos por dos librerías en depósito, que pueden devolver; y un número incierto de pedidos directos. Define tres escenarios: 120 ejemplares, 250 y 400.
 
-**Paso 4, corregir antes de declarar.** Describe las fotos informativas, marca las decorativas, convierte los pasos en listas y quita la animación. Prueba los ajustes de fuente y tema.
+**Paso 5. Coste por vendido.** Compara dos planes. El plan A es una tirada offset de 400 por 1 320. El plan B es digital de 150 ahora y, si se venden, otra de 150, y así sucesivamente.
 
-**Paso 5, declarar.** Escoge: modos textual y visual; suficientes textual y visual, y textual; características de texto alternativo, navegación estructurada, tabla de contenido, orden de lectura y transformabilidad; peligros ninguno. No declara descripción larga, audio sincronizado ni conformidad, porque no ha evaluado todos los criterios.
+| Escenario vendido | Plan A: gasto | Plan A por vendido | Plan B: gasto | Plan B por vendido |
+| --- | --- | --- | --- | --- |
+| 120 | 1 320 | 11,00 | 690 | 5,75 |
+| 250 | 1 320 | 5,28 | 1 380 | 5,52 |
+| 400 | 1 320 | 3,30 | 2 070 | 5,18 |
 
-**Paso 6, resumen.** «Veinte recetas con encabezados y listas de ingredientes y pasos. Las fotografías informativas tienen descripción; las de ambiente están marcadas como decorativas. No hay audio ni vídeo. La tabla de equivalencias no se ha probado con línea braille. No se ha declarado conformidad con un estándar. Si encuentras una barrera, escríbenos».
+En el escenario de 400 el plan B necesita tres tandas, con 450 ejemplares impresos, así que sobran 50.
 
-**Paso 7, respaldo.** Para cada valor anota la prueba y la fecha en `respaldo-metadatos.md`.
+**Paso 6. Lectura.** En el escenario bajo, el plan B gasta casi la mitad. En el medio están prácticamente empatados. En el alto, el offset es claramente mejor. Rosalba cree más en el medio y en el bajo que en el alto. Su situación de caja, además, no le permite perder.
 
-**Antes y después.** Antes: cinco afirmaciones falsas. Después: menos etiquetas y todas comprobables. Teresa puede decidir sabiendo qué encontrará.
+**Paso 7. Recomendación.** Así queda redactada, antes y después.
 
-### Caso 2: una discrepancia de versión
+Antes: «Mejor digital porque es más barato».
 
-Ficticio. Un colega copia de una plantilla la frase de conformidad con una versión antigua de las pautas y añade características que el libro no tiene. Al validar, la herramienta señala que falta la propiedad de peligros. Gabriel añade «desconocido» porque aún no revisó el único vídeo, y lo revisa después: no tiene destellos ni movimiento intenso, pero sí sonido que se reproduce solo. Corrige el vídeo para que no arranque solo y cambia a los valores que describen la ausencia de cada peligro, comprobada uno a uno. La lección: «desconocido» es un estado temporal honesto, no un destino.
+Después: «Recomiendo una primera tanda digital de 150 ejemplares. Con las cotizaciones recibidas, offset y digital se igualan cerca de 225 ejemplares, pero la venta prevista es incierta y podría quedarse en 120. Si a los tres meses se han vendido más de 120 y hay pedidos en firme, cotizaré de nuevo ambos métodos antes de reimprimir. La recomendación deja de valer si cambian el papel, el número de páginas o los precios».
 
-### Caso 3: responder a una queja
+La segunda versión dice qué hacer, por qué, qué la haría cambiar y cuándo se revisa. Fíjate en que no promete que el digital sea mejor en general.
 
-Ficticio. Teresa escribe otra vez: en la nueva edición el recetario anuncia descripciones, pero la receta del pan tiene una foto de la miga que el texto no describe. Gabriel no discute. Abre el archivo y confirma que la imagen quedó marcada como decorativa por un error al reemplazar la foto. Corrige la descripción, revisa las otras treinta imágenes para buscar el mismo patrón, vuelve a validar y actualiza la fecha del respaldo. Responde a Teresa con lo que cambió, cuándo estará disponible la nueva versión y cómo descargarla si la tienda lo permite. Añade un paso al flujo: cada vez que se sustituya una imagen, se revisa su alternativa antes de publicar.
+**Una objeción razonable.** Alguien podría decir que, ya puestos a reimprimir, el total acumulado del plan B acabará superando al A. Es cierto si las ventas llegan a 400. La respuesta no es negar el coste, sino nombrarlo: Rosalba paga hasta 750 u. m. de más en el mejor caso para no arriesgarse a tener 280 libros sin salida en el peor. Es una prima por la incertidumbre, y le corresponde a ella decidir si la paga.
 
-El metadato anterior no era falso cuando se escribió; dejó de serlo al cambiar el libro. Por eso la fecha y la versión son parte de la información.
+### Segundo caso: cuando la calculadora dice otra cosa
+
+Este caso también es inventado y usa las mismas cotizaciones. Una asociación vecinal prepara *Recetas del muelle*, con la misma extensión y el mismo acabado, y tiene 800 ejemplares reservados y pagados por adelantado por sus socios y por dos comercios del barrio. No hay devoluciones posibles.
+
+Con las rectas anteriores, el offset para 800 cuesta 600 más 1 440, es decir, 2 040, unas 2,55 por ejemplar. El digital cuesta 60 más 3 360, es decir, 3 420, unas 4,28. La diferencia es de 1 380 u. m. La demanda es conocida, el dinero está recaudado y el libro no cambiará: casi todo empuja hacia el offset. Conviene confirmar tres cosas antes de decidir: que la cotización siga vigente, que el plazo llegue a la fecha de entrega prometida y que la imprenta garantice al menos 800 ejemplares útiles.
+
+El contraste con Rosalba no está en el libro, que es casi igual como objeto, sino en la información sobre quién lo va a recibir. Si la asociación descubriera en la prueba que tres recetas tienen cantidades erróneas, todavía podría corregirlas antes de grabar planchas. Después, el error estaría multiplicado por 800, y ese riesgo justifica dedicar una tarde más a la revisión.
 
 ## Práctica
 
-### Taller: bloque completo con respaldo
+**Materiales:** una hoja de cálculo o papel y calculadora, un libro que conozcas y, si puedes, dos cotizaciones reales. Si no las tienes, usa las cifras ficticias de la clase o inventa otras y señálalas como tales.
 
-**Materiales.** Tu EPUB, el inventario de la clase sobre pautas, los resultados de tus pruebas, un editor EPUB, el validador y, si puedes, una herramienta de comprobación de accesibilidad.
+**Tiempo orientativo:** dos horas.
 
-**Tiempo.** Unas dos horas.
+1. **Ficha del libro (15 minutos).** Anota formato, páginas, tintas, papel, encuadernación y acabado. Guarda como `ficha-libro.md`.
+2. **Cotizaciones o supuestos (20 minutos).** Reúne al menos dos tiradas por método. Indica si son reales, con fecha y vigencia, o inventadas.
+3. **Fijo y variable (20 minutos).** Calcula ambos para cada método y anota la operación, no solo el resultado.
+4. **Tres tiradas (20 minutos).** Construye la tabla de total y unitario para una tirada pequeña, una media y una grande.
+5. **Cruce y sensibilidad (20 minutos).** Halla el punto de cruce y repítelo cambiando un supuesto cada vez.
+6. **Demanda (15 minutos).** Define tres escenarios de venta y explica de dónde sale cada uno.
+7. **Recomendación (10 minutos).** Escribe un párrafo con decisión, motivo, condición de revisión y límite.
 
-1. **Inventario (20 min).** Lista el contenido no textual y lo que se mueve o suena.
-2. **Comprobación (30 min).** Verifica cada rasgo que piensas declarar.
-3. **Selección de valores (20 min).** Con el vocabulario vigente.
-4. **Resumen (20 min).** En lenguaje claro, con pendientes.
-5. **Escritura (15 min).** Inserta en el paquete.
-6. **Validación y cotejo (15 min).** Valida y compara con el libro abierto.
-7. **Respaldo (15 min).** Completa la tabla valor-prueba.
-
-**Entregables.** `metadatos-accesibilidad.xml`, `respaldo-metadatos.md` y el EPUB actualizado.
+**Entregables:** `comparacion-offset-digital.xlsx` o su equivalente en texto y `recomendacion-tirada.md`. Comprueba que otra persona pueda rehacer cada cifra solo con lo que has escrito.
 
 ## Ejercicios
 
-### 1. ¿Modo de acceso o suficiente?
+**1. Explicar sin tecnicismos.** Describe en menos de cien palabras por qué el offset sale caro en tiradas muy pequeñas. *Aceptación:* menciona una preparación que se paga una vez y se reparte entre pocos. *Pista:* imagina que solo quisieras un ejemplar.
 
-Para cinco libros imaginarios, escribe los modos.
+**2. Despejar costes.** Una cotización ficticia da 900 u. m. por 200 ejemplares y 1 500 u. m. por 500. Halla fijo y variable. *Aceptación:* operación visible. *Solución:* la diferencia es 600 por 300 ejemplares, 2 cada uno; el fijo es 900 menos 400, es decir, 500.
 
-**Criterio:** los suficientes justificados por la presencia o ausencia de alternativas. **Pista:** si falta una descripción esencial, lo textual no basta.
+**3. Hallar el cruce.** Método X: fijo 80, variable 5. Método Y: fijo 530, variable 2. *Aceptación:* cruce y comprobación a cada lado. *Solución:* 450 entre 3 da 150; con 100, X cuesta 580 e Y 730; con 200, X cuesta 1 080 e Y 930.
 
-### 2. Detectar falsedades
+**4. Vendido frente a impreso.** Gastas 2 000 u. m. en 800 ejemplares y vendes 250. Calcula ambos unitarios y comenta. *Aceptación:* distingue 2,50 de 8 y explica qué significa. *Pista:* el dinero ya salió entero.
 
-Se te da un bloque que declara audio sincronizado y descripción larga en una novela sin imágenes ni audio.
+**5. Páginas y pliegos.** Un interior tiene 164 páginas y la imprenta trabaja con cuadernillos de 16. Propón dos soluciones. *Aceptación:* cada una indica qué cambia en la maqueta o el coste. *Pista:* los múltiplos cercanos son 160 y 176; también cabe preguntar por medios pliegos.
 
-**Criterio:** señalas cada error y propones corrección. **Solución:** elimina ambos; en su lugar, navegación y transformabilidad si se probaron.
-
-### 3. Resumen claro
-
-Reescribe: «Accesibilidad WCAG AA total».
-
-**Criterio:** dice qué hay, qué falta, qué se probó y cómo avisar, sin siglas sin explicar. **Pista:** máximo cien palabras.
-
-### 4. Peligros
-
-Decide qué declarar para un libro con un GIF y un audio de ambiente.
-
-**Criterio:** cada peligro evaluado y la razón. **Pista:** no uses «ninguno» sin mirar.
-
-### 5. Ficha para una biblioteca
-
-Traduce tus valores a cuatro frases para un catálogo.
-
-**Criterio:** coinciden exactamente con el bloque. **Solución:** una frase por dimensión: modos, navegación, imágenes, peligros.
-
-### 6. Cambio de versión
-
-Añades un mapa sin descripción. ¿Qué metadatos cambian?
-
-**Criterio:** identificas modo suficiente, resumen y, si aplica, conformidad. **Pista:** revisa también la característica de texto alternativo.
+**6. Caso con condiciones.** Una editorial necesita 120 ejemplares numerados para una presentación en poco tiempo. Recomienda un método. *Aceptación:* justifica con datos variables, plazo y coste, y dice qué habría que confirmar. *Solución comentada:* el digital es el candidato natural porque numera desde los datos y no necesita planchas; hay que confirmar papel disponible, tiempo de encuadernación y calidad en una muestra.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Valores copiados de una plantilla | Se confunde la forma con la evidencia | Partir del inventario |
-| Se declara texto suficiente con fotos sin describir | No se cotejó | Revisar cada imagen |
-| Peligros en «ninguno» sin mirar | Se completa por cumplir | Evaluar o usar desconocido temporalmente |
-| Resumen publicitario | Presión comercial | Decir hechos y pendientes |
-| Conformidad declarada tras validar | Validez no es accesibilidad | Evaluar criterios e indicar evaluador |
-| Metadatos desactualizados | No hay revisión por versión | Añadir paso al flujo |
-| Solo en la ficha de la tienda | Falta en el archivo | Incluir en el paquete |
+| Se imprime mucho «para abaratar» | Se mira el unitario impreso | Calcular el coste por ejemplar vendido en tres escenarios |
+| Las cotizaciones no se pueden comparar | Papel o acabado distintos | Enviar la misma especificación a todos |
+| El cruce calculado no cuadra | Se restaron los términos al revés | Comprobar con una tirada a cada lado |
+| Sale un pliego parcial caro | No se preguntó por los múltiplos | Ajustar la paginación antes de cerrar la maqueta |
+| La segunda tanda se ve distinta | Cambió el equipo o el papel | Guardar ejemplar de referencia y pedir las mismas condiciones |
+| El color de cubierta decepciona | Se aprobó solo en pantalla | Pedir muestra en el equipo y papel finales |
+| Se llega tarde a la presentación | Se contó solo el tiempo de imprimir | Sumar encuadernación, acabado y transporte |
 
-El más grave es el primero combinado con el segundo: una plantilla que promete lo que nadie comprobó. Además de daño a la persona lectora, puede tener consecuencias según la ley y los contratos aplicables. El segundo problema serio es la omisión: trabajo bien hecho que nadie puede encontrar.
+Los dos errores más graves son los dos primeros, porque no se ven hasta que el dinero está gastado. El primero produce cajas de libros sin destino. El segundo lleva a elegir una imprenta por un precio que correspondía a un libro peor. En ambos casos el remedio es previo y barato: escribir la especificación y los escenarios antes de mirar la cifra más baja.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre modo de acceso y modo suficiente?**
+1. ¿Qué elemento del offset no existe en la impresión digital y qué consecuencia tiene?
 
 <details><summary>Respuesta</summary>
 
-El primero describe los sentidos que el contenido exige tal como está; el segundo, las combinaciones con las que se puede acceder a todo lo esencial.
+La plancha, junto con la puesta a punto asociada. Genera un coste fijo relevante que perjudica las tiradas cortas y se diluye en las largas.
 
 </details>
 
-**2. ¿Cuáles son los metadatos obligatorios en la versión 1.1 consultada?**
+2. ¿Por qué el unitario digital baja poco al aumentar la tirada?
 
 <details><summary>Respuesta</summary>
 
-Modo de acceso, características de accesibilidad y peligros; resumen y modos suficientes son recomendados. Conviene comprobar la versión vigente.
+Porque casi todo su coste es variable: cada ejemplar consume impresiones, papel y acabado. Hay poco fijo que repartir.
 
 </details>
 
-**3. ¿Qué significa declarar texto alternativo como característica?**
+3. Dos métodos se igualan en 225 ejemplares. ¿Qué significa para una tirada de 230?
 
 <details><summary>Respuesta</summary>
 
-Que las imágenes informativas tienen alternativas útiles, no que alguna la tenga ni que existan atributos vacíos.
+Que la diferencia de coste es mínima. Conviene decidir por plazo, calidad, papel y riesgo, y confirmar los supuestos.
 
 </details>
 
-**4. ¿Cuándo usar «desconocido» en peligros?**
+4. ¿Cuándo un ejemplar de 2,40 u. m. puede haber costado 6,86?
 
 <details><summary>Respuesta</summary>
 
-Cuando no se ha podido comprobar; no se combina con otros valores y conviene resolverlo pronto.
+Cuando se imprimieron muchos más de los vendidos y el gasto total se divide solo entre los vendidos.
 
 </details>
 
-**5. Un validador no da errores. ¿Puedes declarar conformidad?**
+5. ¿Es correcto afirmar que el offset siempre tiene más calidad?
 
 <details><summary>Respuesta</summary>
 
-No. Hay que evaluar los criterios de accesibilidad e indicar quién evaluó.
+No. Depende del equipo, el papel, el archivo y el control del taller. Se decide con muestras comparables.
 
 </details>
 
-**6. ¿Por qué un buen resumen menciona lo que falta?**
+6. ¿Qué precaución tiene guardar cubiertas offset para encuadernar interiores a demanda?
 
 <details><summary>Respuesta</summary>
 
-Porque permite decidir: la persona sabe qué barreras puede encontrar y busca otra vía si lo necesita.
+El lomo debe mantenerse. Si cambian las páginas o el papel, las cubiertas guardadas dejan de ajustar.
 
 </details>
 
-**7. ¿Sirven los metadatos de un EPUB para su audiolibro?**
+7. ¿Qué límite tiene calcular fijo y variable a partir de dos cotizaciones?
 
 <details><summary>Respuesta</summary>
 
-No sin revisar: son objetos distintos con modos y características distintas.
+Supone una relación lineal. Puede haber escalones, cambios de máquina o redondeos fuera del intervalo cotizado.
 
 </details>
 
@@ -392,71 +322,73 @@ No sin revisar: son objetos distintos con modos y características distintas.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Modo de acceso | access mode | Sentido o sistema por el que se percibe el contenido. |
-| Modo suficiente | sufficient access mode | Combinación de modos que basta para acceder a lo esencial. |
-| Característica de accesibilidad | accessibility feature | Rasgo presente que facilita el acceso. |
-| Peligro | accessibility hazard | Contenido que puede causar daño o malestar: destellos, movimiento o sonido. |
-| Resumen de accesibilidad | accessibility summary | Explicación en lenguaje claro para personas. |
-| Conformidad | conformance | Cumplimiento declarado de un estándar. |
-| Evaluador | certifier | Persona o entidad que comprobó la conformidad. |
-| Descubribilidad | discoverability | Capacidad de que un libro pueda encontrarse por sus rasgos. |
-| Transformabilidad | display transformability | Posibilidad de cambiar el aspecto del texto. |
+| Offset | Offset lithography | Impresión en la que la tinta pasa de la plancha a una mantilla y de esta al papel |
+| Plancha | Printing plate | Lámina que contiene la imagen que se entinta |
+| Mantilla | Blanket | Revestimiento de caucho que transfiere la tinta |
+| Impresión digital | Digital printing | Impresión desde datos sin forma impresora permanente |
+| Tóner | Toner | Pigmento en polvo o líquido usado en equipos electrofotográficos |
+| Coste fijo | Fixed cost | Gasto de un trabajo que no crece con la tirada |
+| Coste variable | Variable cost | Gasto que se suma con cada ejemplar |
+| Punto de cruce | Break-even point | Cantidad en la que dos alternativas cuestan lo mismo |
+| Tirada | Print run | Número de ejemplares de una impresión |
+| Cuadernillo | Signature | Pliego plegado que aporta un grupo de páginas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son `metadatos-accesibilidad.xml` y `respaldo-metadatos.md`.
+**Artefacto:** una comparación de costos entre offset y digital para tres tiradas con supuestos declarados.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- Están modo de acceso, características y peligros.
-- El resumen es claro e incluye pendientes.
-- Los modos suficientes se justifican.
-- Cada valor tiene una prueba anotada.
-- No se declara conformidad sin evaluación e identificación del evaluador.
-- El EPUB valida con el bloque insertado.
+- Las especificaciones del libro son idénticas para ambos métodos.
+- Cada cifra se identifica como cotización fechada o como supuesto inventado.
+- Se muestran fijo, variable, total y unitario.
+- El punto de cruce se comprueba a ambos lados.
+- Hay al menos un análisis de sensibilidad y tres escenarios de venta.
+- La recomendación dice cuándo dejaría de valer.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Veracidad | Hay afirmaciones sin prueba | Todas probadas | Con fecha, método y versión |
-| Resumen | Vago o publicitario | Claro y concreto | Útil para decidir y con vía de contacto |
-| Mantenimiento | Sin plan | Revisión por versión | Integrada en el flujo y en los canales |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Solo compara precios unitarios o mezcla especificaciones distintas |
+| Suficiente | Calcula tres tiradas con supuestos claros y halla el cruce |
+| Sólido | Además analiza demanda, sensibilidad y riesgos no económicos y propone cuándo revisar |
 
 ## Límites
 
-No cubre en detalle los formatos de intercambio comercial ni los sistemas de cada tienda o biblioteca, que cambian; verificar vigencia. El vocabulario y la especificación evolucionan, así que consulta la versión vigente antes de cada proyecto. Las obligaciones legales dependen de la ley aplicable y esto no es asesoría legal.
+Esta clase no enseña a manejar una máquina ni cubre en detalle otras técnicas, como el huecograbado, la flexografía, la serigrafía, la risografía o la impresión tipográfica artesanal, que pueden ser adecuadas en proyectos concretos. El modelo de fijo y variable es una simplificación útil, no la contabilidad de una imprenta.
 
-La inteligencia artificial puede rellenar metadatos con aplomo y sin haber comprobado nada; si la usas para redactar el resumen, verifica cada frase y declara el uso. Sobre ética: no uses los metadatos como publicidad. Sobre privacidad: el registro de pruebas con personas no debe exponer sus datos.
+La frontera entre tiradas cortas y largas, los múltiplos de páginas, los papeles admitidos y los plazos varían según el país, el taller y el momento. Las condiciones comerciales de imprentas y plataformas cambian; para esta clase no se consultó ninguna, así que debes revisar las que te afecten y anotar la fecha.
 
-### ¿Puedo declarar características parciales?
+Si usas una herramienta de inteligencia artificial para montar la hoja de cálculo, comprueba las fórmulas a mano con al menos una fila y declara el uso. No le pidas precios: no puede conocer la cotización de tu imprenta.
 
-El vocabulario describe lo presente; una característica que solo cubre parte del material conviene explicarla en el resumen o, si es engañosa, no declararla.
+En lo ético, no presentes como real un presupuesto inventado ni ocultes a una autora el riesgo de una tirada grande que tú no vas a pagar. En accesibilidad, ten presente que las tiradas cortas facilitan producir variantes, como una edición en letra grande. En derechos, pedir muestras o cotizaciones no autoriza a la imprenta a reproducir tu obra para otros fines; conviene que el encargo lo deje claro, y lo exigible depende de la ley aplicable. Nada de esto es asesoría legal.
 
-### ¿Los metadatos hacen accesible el libro?
+### Preguntas frecuentes
 
-No. Solo lo describen. Primero el libro, después la descripción.
+**¿Puedo calcular el cruce con una sola cotización por método?** No. Con un solo total no puedes separar fijo de variable. Pide dos tiradas; la imprenta suele poder darlas sin dificultad.
+
+**¿El digital no necesita ninguna prueba?** Sí la necesita. Que no haya planchas no garantiza que el archivo, el papel o los colores salgan como esperas.
 
 ## Fuentes
 
-- W3C, *EPUB Accessibility 1.1*, https://www.w3.org/TR/epub-a11y-11/ . Qué respalda: metadatos obligatorios y recomendados, declaración de conformidad y evaluador (oficial, consultada el 2026-12-26).
-- W3C, *EPUB Accessibility 1.2*, historial de publicación, https://www.w3.org/standards/history/epub-a11y-12/ . Qué respalda: que existe una versión posterior en fase de recomendación candidata; comprueba cuál está vigente antes de declarar conformidad (oficial, consultada el 2026-12-26 mediante búsqueda web).
-- W3C, Accessibility Discoverability Vocabulary Community Group, *Accessibility Discoverability Vocabulary for Schema.org*, informe de julio de 2023, https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20230718/ . Qué respalda: los valores de modos, características y peligros (oficial, consultada el 2026-12-26).
-- W3C, *EPUB 3.3*, https://www.w3.org/TR/epub-33/ . Qué respalda: la ubicación de los metadatos en el documento del paquete (oficial, consultada el 2026-12-26).
-- EDItEUR, *ONIX for Books*, listas de códigos sobre accesibilidad. Qué respalda: que el intercambio comercial tiene códigos propios (sugerida, no consultada en esta versión).
-- DAISY Consortium, *Accessible Publishing Knowledge Base*. Qué respalda: prácticas para escribir metadatos y resúmenes (sugerida, no consultada en esta versión).
+- Helmut Kipphan (ed.), *Handbook of Print Media*, Springer. Qué respalda: principios técnicos del offset y de las tecnologías de impresión digital (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
+- Kaj Johansson, Peter Lundberg y Robert Ryberg, *A Guide to Graphic Print Production*, Wiley. Qué respalda: flujo de producción y comparación de procesos (ficha confirmada: https://lccn.loc.gov/2013474412; consultada el 2026-12-25; contenido no consultado).
+- Adrian Bullock, *Book Production*, Routledge. Qué respalda: decisiones de producción editorial, tiradas y costes (ficha confirmada: https://lccn.loc.gov/2011050219; consultada el 2026-12-25; contenido no consultado).
+- ISO 12647-2, control de proceso para la impresión litográfica offset. Qué respalda: existencia de criterios normalizados de reproducción en offset (ficha confirmada: https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Marshall Lee, *Bookmaking: Editing, Design, Production*, W. W. Norton. Qué respalda: relación entre diseño, paginación y fabricación (ficha confirmada: https://lccn.loc.gov/2003059672; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Accesibilidad: principios WCAG y EPUB Accessibility, Texto alternativo y descripciones de imágenes y Lectores de pantalla y pruebas con usuarios, y se conecta con Ficha del libro y metadatos, del bloque de producción, y con el bloque de metadatos, identificadores y descubribilidad.
+Esta clase se apoya en Formatos y tamaños de libro, para entender los pliegos, y en Papel: tipos, gramaje y volumen, para exigir el mismo soporte en ambas cotizaciones. Volverá a aparecer en Cálculo de costos de producción, donde el fijo y el variable se desglosan partida por partida, y en Cotización y trato con imprentas.
 
-La siguiente es Normativa de accesibilidad: European Accessibility Act y otras. Verás qué obligaciones pueden afectar a tus libros y por qué la información veraz sobre su accesibilidad también es parte de ese cumplimiento, siempre según la ley aplicable.
+La siguiente clase, Impresión bajo demanda, lleva la lógica del digital a su extremo: un ejemplar se fabrica cuando alguien lo compra. Conserva tu tabla de escenarios, porque te servirá para preguntar cuándo ese modelo compensa su unitario más alto.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.14](../../26/14/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.16 →](../../26/16/README.md)**
+**[← Clase 26.14](../../26/14/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.16 →](../../26/16/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

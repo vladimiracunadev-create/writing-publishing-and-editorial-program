@@ -1,432 +1,371 @@
 <div align="center">
 
-# 📗 Clase 27.08 — BIBFRAME y datos enlazados
+# 📗 Clase 27.08 — Ebooks en Kindle y conversión
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 8 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 8 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.07](../../27/07/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.09 →](../../27/09/README.md)**
+**[← Clase 27.07](../../27/07/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.09 →](../../27/09/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-En la clase anterior leíste un registro MARC: una ficha con campos numerados que describe un recurso. Viste que un mismo libro en papel y en EPUB tiene registros distintos y que los nombres se controlan con registros de autoridad. Esta clase pregunta qué pasaría si, en lugar de fichas que repiten los mismos textos, cada cosa tuviera su propia dirección y las fichas se enlazaran entre sí. No necesitas programar ni conocer la web semántica.
+Ya sabes validar un EPUB con Validación con EPUBCheck y escribir un estilo robusto con CSS para ebooks y compatibilidad en lectores. En Kindle y ebook, de la parte sobre plataformas, conociste el panorama comercial, y en Kindle Create y Calibre viste las herramientas. Esta clase mira el momento técnico que ocurre entre tu archivo y la pantalla de la persona: la **conversión**.
 
-El caso conductor es inventado. La biblioteca de Emilia Paredes tiene tres registros relacionados con *La sal de los tejados*: la novela en rústica, el EPUB y una traducción al portugués, *O sal dos telhados*. En los tres, el nombre de la autora está escrito como texto, las materias se repiten y nada dice que la traducción procede de la novela, salvo una nota en lenguaje libre. Una lectora busca «la novela en portugués» y no la encuentra.
+Antes de empezar, un aviso que vale para toda la clase: las condiciones y formatos que admite Amazon para Kindle cambian. Lo que sigue se basa en la ayuda oficial de Kindle Direct Publishing consultada el 26 de diciembre de 2026. Verifica la vigencia antes de actuar.
 
-Al terminar habrás dibujado un libro como obra, instancia y ejemplar, con sus enlaces, y habrás escrito algunas de esas relaciones en una sintaxis sencilla.
+El caso es inventado. Elena Soto publica de forma independiente su novela *Los patios de agosto*. Ha validado su EPUB sin errores. Al subirlo y revisar la vista previa, las sangrías de los versos que abren cada capítulo desaparecen, una imagen del plano de la casa se ve minúscula y el salto de escena no se distingue. Lucía Ferrer, la editora que la asesora, quiere que aprenda a diagnosticar y no solo a «probar suerte».
+
+Vas a producir `registro-kindle.md`, con la conversión, la vista previa, las diferencias frente al original y las correcciones.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué aporta describir con entidades enlazadas frente a fichas aisladas.
-2. Definir obra, instancia y ejemplar en BIBFRAME y asignar datos al nivel correcto.
-3. Leer una afirmación como sujeto, predicado y objeto.
-4. Representar la relación entre una obra, su traducción y sus formatos.
-5. Explicar qué es un identificador en forma de URI y para qué sirve.
-6. Comparar MARC y BIBFRAME sin exagerar la sustitución.
-7. Señalar los riesgos de una conversión automática y cómo revisarla.
+1. Explicar qué ocurre con un archivo entre la carga y el dispositivo de lectura.
+2. Elegir una vía de entrega según el tipo de libro y sus límites.
+3. Usar la vista previa oficial para revisar tamaños, orientaciones y ajustes.
+4. Identificar y clasificar diferencias entre el original y la versión convertida.
+5. Corregir en la fuente las causas más comunes de estilos e imágenes mal resueltos.
+6. Registrar la conversión de forma que se pueda repetir y auditar.
 
 ## Por qué importa
 
-Las personas no buscan registros: buscan obras, personas, temas y versiones. «Quiero leer cualquier edición de esta novela en mi idioma» es una pregunta sobre relaciones, y un conjunto de fichas aisladas responde mal. Si las relaciones están declaradas, un sistema puede reunir todas las versiones, mostrar la traducción junto al original y evitar que la autora aparezca con tres nombres.
+La plataforma no publica tu archivo tal cual. Lo transforma. Puede conservar casi todo o descartar estilos, cambiar tipografías, recortar imágenes o alterar el índice. Si no miras el resultado, quien compra verá algo que tú nunca viste.
 
-También importa para quien publica: cuanto más claras sean las relaciones entre tus productos y sus identificadores, más fácil será que cualquier sistema, sea de biblioteca o no, los conecte bien.
+Además, la vía elegida decide quién podrá leer el libro. La ayuda de Kindle indica que los libros que fluyen permiten cambiar la letra y son compatibles con lectores de pantalla y pantallas braille, mientras que las réplicas de la página impresa no permiten cambiar el tamaño de la letra ni son accesibles a esos lectores. Elegir por comodidad puede dejar fuera a parte del público.
+
+Un tercer motivo es el tiempo. Corregir un libro ya publicado exige subir otra versión y esperar el proceso de la tienda. Cada error que detectas antes es una corrección que no tienes que repetir a la vista de quien lee.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Entidades | Cada cosa se describe una vez | Evita repetir y contradecir |
-| Relaciones | Enlaces con significado | Permiten preguntar «¿qué versiones hay?» |
-| URI | Identificador para nombrar en la web | Une datos de fuentes distintas |
-| Niveles | Obra, instancia, ejemplar | Ordena qué dato va dónde |
-| Transición | Convivencia con MARC | Evita prometer cambios que no existen |
+| Conversión | La tienda transforma el archivo que entregas | El resultado puede diferir del original |
+| Formato de entrada | Cada uno conserva distinta información | Decide cuánto control tienes |
+| Vista previa | Simula dispositivos y ajustes | Descubre fallos antes de publicar |
+| Vía de publicación | Fluir, réplica o cómic y libro infantil | Determina adaptación y acceso |
+| Vigencia | Las condiciones cambian | Lo recordado puede haber dejado de ser cierto |
 
 ## La idea, paso a paso
 
-### El problema de la ficha que lo repite todo
+### Qué significa convertir
 
-En una ficha tradicional, el nombre de la autora, el título y la materia están escritos como texto dentro del registro. Si hay cien libros de la misma persona, su nombre se repite cien veces. Si alguien corrige una fecha o una forma, hay que corregirla en cada ficha o confiar en que un sistema lo haga. Y las relaciones entre fichas se escriben a menudo como notas que un programa no interpreta.
+**Convertir** es leer un archivo en un formato y escribir otro que represente, lo mejor posible, el mismo libro. Nada garantiza una correspondencia uno a uno. Cada formato tiene capacidades distintas: un elemento que existe en el original puede no tener equivalente en el destino, o la herramienta puede interpretarlo de forma particular.
 
-Los **datos enlazados** proponen otra forma: cada entidad relevante (una obra, una persona, un lugar, un tema) tiene un identificador propio, y las descripciones son afirmaciones que conectan unos identificadores con otros o con valores. Corregir el nombre en la entidad de la persona se refleja en todo lo que apunta a ella.
+Por eso dos archivos idénticos en la pantalla de tu computadora pueden producir libros diferentes. Lo que cuenta es la información del archivo, no su aspecto. Un título marcado como título se reconoce; un párrafo en negrita grande puede convertirse en un párrafo en negrita grande y nada más. El índice no lo verá.
 
-![Dos columnas que comparan un registro que repite texto con un conjunto de afirmaciones que enlazan entidades con identificadores](../../../assets/diagramas/clases/27-08-2.svg)
+![Recorrido de cinco pasos: fuente del libro, archivo de entrega, conversión de la plataforma, revisión en vista previa y libro en el dispositivo](../../../assets/diagramas/clases/27-08-1.svg)
 
-Las dos columnas muestran el cambio de unidad: de la ficha al nodo. La conclusión es que la relación pasa a ser un dato de primera clase. Deja de valer si se cree que enlazar arregla datos malos: un enlace equivocado propaga el error a todo lo conectado.
+El recorrido muestra que la conversión es un paso con vida propia entre tu archivo y el dispositivo. La conclusión es que la revisión debe hacerse después de convertir y no antes. Deja de valer si imaginas que la vista previa es el último eslabón: los ajustes de la persona y la actualización de su aparato todavía pueden cambiar cómo se ve.
 
-### Afirmaciones de tres partes
+### Qué formatos admite la plataforma
 
-La base técnica habitual es **RDF**, un modelo que expresa cada afirmación como una **tripleta**: sujeto, predicado y objeto. «La sal de los tejados (sujeto) tiene como autora (predicado) a Berta Ocaña (objeto)». El sujeto es una entidad identificada; el predicado, una propiedad definida en un vocabulario; el objeto, otra entidad o un valor literal como una fecha o un título.
+Según la ayuda oficial consultada, para libros electrónicos Kindle Direct Publishing admite, entre otros, **EPUB**, documentos de **Word** (DOC y DOCX) y el **paquete KPF** que genera Kindle Create. También figuran HTML comprimido, RTF, texto plano y, para algunos idiomas, entre ellos el español, PDF. La página indica además que desde marzo de 2025 no se aceptan archivos MOBI para libros de diseño fijo.
 
-```text
-ejemplo:obra-sal        a                  bf:Work .
-ejemplo:obra-sal        bf:title           "La sal de los tejados" .
-ejemplo:inst-rustica    a                  bf:Instance .
-ejemplo:inst-rustica    bf:instanceOf      ejemplo:obra-sal .
-ejemplo:item-042        bf:itemOf          ejemplo:inst-rustica .
-ejemplo:obra-sal-pt     bf:translationOf   ejemplo:obra-sal .
+No todos conservan lo mismo. El texto plano pierde casi toda la estructura. Un documento de Word con estilos bien aplicados puede convertirse de forma limpia; uno con espacios, tabulaciones y saltos repetidos produce resultados impredecibles. El EPUB es el formato con el que controlas más si sabes construirlo, y la ayuda indica que debe cumplir las directrices de publicación de Kindle y recomienda comprobarlo con la herramienta de vista previa antes de subirlo.
+
+La elección práctica depende de tu flujo. Si tu fuente es un EPUB validado y cuidado, úsalo. Si trabajas en Word, asegura estilos de título y párrafo coherentes. Si el libro tiene una maqueta compleja y eres cómodo con la herramienta oficial, KPF es la vía que Kindle describe como diseñada para evitar problemas de formato.
+
+### Tres rutas para tres clases de libro
+
+La ayuda de la plataforma describe rutas distintas. La del **texto que fluye**, para libros con mucho texto, donde la letra se ajusta y la compatibilidad es amplia. La de **réplica de impreso**, para obras de maqueta compleja que no pueden fluir: conserva la disposición, funciona solo en algunos aparatos, no permite cambiar la letra y no es accesible a los lectores de pantalla. Y la de **cómics, novelas gráficas y libros infantiles**, con lectura guiada de una viñeta a otra, que tampoco admite lectores de pantalla. La propia ayuda aconseja convertir a texto que fluye cuando sea posible.
+
+![Comparación entre libro que fluye, réplica de página impresa y ediciones ilustradas o de cómic según lo que puede ajustar quien lee](../../../assets/diagramas/clases/27-08-2.svg)
+
+La comparación pone lado a lado lo que cada ruta permite ajustar. La conclusión es que la comodidad de conservar la maqueta se paga en acceso. Deja de valer como descripción permanente: las herramientas y sus capacidades cambian, así que consulta la ayuda vigente antes de decidir.
+
+El vínculo con lo que estudiaste es directo. En EPUB reflowable y fixed layout preguntaste qué significa la posición. Aquí esa respuesta elige una ruta concreta de una tienda concreta, con sus condiciones.
+
+### La vista previa oficial
+
+**Kindle Previewer** es una aplicación gratuita de escritorio que permite ver cómo se mostrará el libro antes de publicarlo. Según su ayuda, permite previsualizar por tipo de dispositivo, orientación, tipografía y tamaño; ofrece las categorías de tableta, teléfono y lector de tinta; permite ver las páginas con imágenes, listas o tablas en un solo recorrido y avanzar automáticamente por todo el libro. Está disponible para Windows y para Mac con procesador de Apple según la ayuda consultada.
+
+También informa si el libro admite la **composición tipográfica mejorada**, una función que aplica mejoras de tipografía y disposición a los libros que fluyen. Si no la admite, algunas funciones de navegación por tablas o listas no aparecen. Conviene mirar el dato y, si el libro no la admite, buscar la causa antes de dar la conversión por buena.
+
+La vista previa es una simulación. Es la mejor aproximación disponible antes de publicar, no una copia exacta de cada aparato. Si tienes un Kindle o la aplicación de lectura, prueba también ahí cuando puedas.
+
+Recorre el libro con método. Elige el tamaño de letra mayor y el más pequeño; cambia la orientación; visita el índice, las notas, las tablas, las imágenes y los saltos de escena. Anota cada diferencia con la ubicación aproximada y una captura.
+
+### Preparar un documento de Word para convertir
+
+Muchas personas parten de Word, y ahí se decide buena parte de la calidad. La regla es la misma que aprendiste en Word y estilos: que cada elemento tenga su estilo y que el formato no se logre a golpes de teclado.
+
+Los títulos de capítulo llevan un estilo de título, no un texto más grande puesto a mano. Las sangrías de primera línea se definen en el estilo de párrafo y no con tabulaciones ni espacios. La separación entre párrafos se ajusta en el estilo y no con líneas vacías. Los saltos entre capítulos se hacen con salto de página y no con una cadena de saltos de línea. Las notas se insertan con la función de notas. Las imágenes van en línea con el texto, sin flotar, porque una imagen flotante en una disposición que se recompone puede aparecer donde menos se espera.
+
+Haz una pasada de limpieza antes de subir: activa la vista de marcas de formato y busca tabulaciones, dobles espacios, saltos repetidos y texto oculto. Lo que ves como un detalle en la pantalla de Word puede convertirse en un hueco enorme o en una sangría doble en el aparato.
+
+Una tabla de contenido creada a partir de los estilos de título suele convertirse mejor que una escrita a mano. Aun así, compruébalo en la vista previa, porque el resultado depende de la conversión y no de lo que muestra tu procesador.
+
+### Cuando la entrada es un PDF
+
+La plataforma admite PDF para algunos idiomas, entre ellos el español, según la ayuda consultada. Eso no lo convierte en una buena fuente por defecto. Un PDF describe posiciones y no estructura: la conversión tiene que adivinar qué es un título, dónde termina un párrafo y qué líneas pertenecen a una misma columna. Los guiones de final de línea pueden quedar dentro de las palabras, los encabezados de página pueden colarse en medio del texto y las notas pueden aparecer en cualquier parte.
+
+Si el original es un documento de maquetación y tienes acceso a él, exporta desde allí a un formato con estructura. Parte de un PDF solo cuando no haya otra cosa, y cuenta con una revisión a fondo.
+
+### Qué pasa con las notas y las tablas
+
+Las notas convertidas suelen mostrarse como ventana emergente o como salto, según la marca y el aparato. Comprueba las dos cosas: que la llamada lleva a la nota correcta y que se puede volver. Las notas de una fuente mal marcada a veces quedan como texto suelto al final.
+
+Las tablas son frágiles. La plataforma puede encoger una tabla grande o dividirla mal. Prueba la tabla más ancha con la letra máxima en un teléfono. Si no se puede leer, reestructúrala en la fuente: menos columnas, varias tablas o una lista.
+
+### Los estilos que se ignoran o cambian
+
+El síntoma más habitual es una regla que «no hace caso». Las causas suelen ser las que viste en CSS: la plataforma impone sus propias decisiones sobre ciertos aspectos, respeta las preferencias de la persona, o no admite la propiedad.
+
+La estrategia es la misma que para cualquier lector. Reduce la dependencia de reglas sofisticadas. Usa unidades relativas. Haz que la estructura lleve el significado: un salto de escena se expresa mejor con un separador visible que con un espacio en blanco, y un verso con una clase propia y sangría sencilla suele sobrevivir mejor que un posicionamiento complejo.
+
+Cuando una regla importante desaparece, pregúntate si hay otra manera de transmitir la misma función. A veces la hay en el texto mismo. A veces la función no sobrevive y hay que decirlo.
+
+### Las imágenes mal ajustadas
+
+Una imagen puede verse minúscula porque su tamaño se declaró en píxeles o porque sus dimensiones eran pequeñas. O puede desbordar porque se le impuso un ancho fijo. La regla que no falla en exceso es limitar el ancho máximo y dejar la altura automática:
+
+```css
+img { max-width: 100%; height: auto; }
+figure.plano img { width: 100%; }
 ```
 
-El fragmento es inventado y simplificado. En BIBFRAME real, los títulos y las contribuciones son nodos con más estructura, y los prefijos apuntan a direcciones declaradas. Lo que importa ahora es el patrón: cada línea dice una sola cosa.
+Para un plano o un mapa con detalles, las dimensiones del archivo deben bastar para ampliar sin borrosidad. La plataforma puede recomendar medidas y limitar el peso; verifica su guía. Y las imágenes con texto siguen planteando el mismo problema de siempre: en la pantalla pequeña no se leen. Ofrece el contenido también como texto.
 
-Los **vocabularios** definen qué significa cada propiedad y cada clase. El prefijo `bf:` indica que la propiedad pertenece al vocabulario de BIBFRAME.
+### El índice y la navegación convertidos
 
-### Identificadores en forma de URI
+La tabla de contenido se construye desde la información estructural del archivo. Comprueba que el menú de la aplicación muestre los capítulos y que cada enlace lleve al inicio correcto. Si usas Word, el índice depende de los estilos de título; si usas EPUB, del documento de navegación. Una conversión puede tolerar un índice hecho a mano dentro del texto que no alimenta el menú, y quien lee lo notará al buscarlo.
 
-Para que los datos se puedan enlazar, las entidades se nombran con **URI**, identificadores con formato de dirección. Una persona puede tener un URI en un servicio de autoridades, y tus datos apuntan a él en lugar de repetir su nombre. Los principios clásicos de datos enlazados piden usar URI como nombres, preferiblemente con protocolo web para poder consultarlos, ofrecer información útil al hacerlo y enlazar con otros.
+Comprueba dónde abre el libro. Si abre en los créditos, revisa los puntos de referencia como viste en Navegación, tabla de contenido y landmarks, sabiendo que la plataforma decide qué hace con ellos.
 
-Un URI no es la cosa, es su nombre. Si la dirección deja de responder, los datos siguen nombrando, pero no se puede consultar; por eso la persistencia importa, como viste con el DOI.
+### Aislar la causa de una diferencia
 
-### BIBFRAME
+Cuando algo se ve mal, no cambies tres cosas a la vez. Haz una copia, modifica una sola y vuelve a convertir. Si el fallo desaparece, encontraste la causa; si no, deshaz y prueba otra. El método es lento y enseña mucho.
 
-**BIBFRAME** (Bibliographic Framework) es un modelo y vocabulario de datos enlazados impulsado por la Biblioteca del Congreso de Estados Unidos con la intención de sustituir progresivamente a MARC. La versión vigente del modelo es la serie 2.x. Su núcleo se organiza en tres niveles principales:
+Un libro de prueba mínimo ayuda todavía más: un archivo corto con solo el elemento que falla. Con él puedes probar variantes en minutos y sin arriesgar el libro completo. Cuando tengas la solución, la pasas al original y compruebas allí, porque el resto de la hoja puede interactuar con la nueva regla.
 
-- **Obra** (*Work*): la creación intelectual o artística, con su autoría, lengua y materias, independientemente del soporte.
-- **Instancia** (*Instance*): una publicación concreta de la obra, con formato, editorial, fecha e identificadores de producto.
-- **Ejemplar** (*Item*): una copia concreta, con ubicación, signatura o condiciones.
+También conviene mirar el mismo archivo en otro lector de EPUB. Si el fallo aparece allí, está en tu archivo. Si solo aparece en la vista previa de la tienda, está en la conversión o en sus preferencias. Esta comparación acota el problema antes de buscar.
 
-Junto a ellos hay entidades como personas y organizaciones, temas y eventos.
+### Metadatos y portada: parte del mismo proceso
 
-![Capas anidadas del modelo BIBFRAME: la obra contiene instancias y cada instancia tiene ejemplares](../../../assets/diagramas/clases/27-08-1.svg)
+El título, el autor, el idioma y la portada se indican en el formulario de la plataforma además de estar dentro del archivo. Si no coinciden, la ficha de venta puede decir una cosa y la portada del archivo otra. Revísalos a la vez y trata la ficha de la tienda como parte de la entrega.
 
-Las capas ordenan qué dato pertenece a cada nivel: la materia, a la obra; el ISBN, a la instancia; la signatura, al ejemplar. La conclusión es que muchos errores de catálogo son datos puestos en el nivel equivocado. Deja de valer en los casos límite: qué cuenta como obra nueva (una adaptación, una traducción, una edición ampliada) depende de reglas y juicios, y no todos los sistemas los resuelven igual.
+El idioma declarado importa porque influye en la partición de palabras y en la lectura en voz alta. Un libro en español declarado como inglés puede sonar extraño aunque se vea bien.
 
-Para comparar: el modelo de referencia bibliotecario de la IFLA, el LRM, distingue además la **expresión** entre la obra y la manifestación (por ejemplo, una traducción concreta). BIBFRAME agrupa parte de eso en la obra y usa relaciones entre obras. Son modelos relacionados, no idénticos.
+### Actualizar un libro publicado
 
-### Dónde va cada dato
+Cuando corrijas, subirás un archivo nuevo. Qué reciben quienes ya compraron depende de las reglas vigentes de la tienda y no conviene suponerlo. Guarda la versión anterior, anota qué cambió y por qué, y revisa otra vez la vista previa del archivo nuevo entero, no solo de la parte corregida: una regla de estilo cambiada puede afectar a otra zona.
 
-Practica con la novela. El título y la autora forman parte de la descripción de la obra, aunque la instancia tenga su propio título si el libro lo presenta de forma distinta. La lengua es de la obra. La fecha de publicación, el editor, el ISBN, las páginas y el formato son de la instancia. El sello de la biblioteca, la estantería y el estado de conservación son del ejemplar.
+### Conversión con otras herramientas
 
-La **traducción** es una obra relacionada con la original, con su propia lengua y su traductora, y con su propia instancia o instancias. El **EPUB** es otra instancia de la misma obra, no una obra distinta, porque el texto no cambia. Una adaptación teatral, en cambio, sería una obra nueva relacionada.
+Calibre y herramientas similares convierten formatos en tu computadora. Son útiles para inspeccionar y probar. Pero el resultado que produces tú no es el que produce la tienda con el mismo archivo, así que no sustituyen la vista previa oficial. Si conviertes para entregar, entrega el formato que la plataforma admite y revisa su versión, no la tuya.
 
-### Las relaciones hacen el trabajo
+Y recuerda lo que no se debe hacer: convertir obras ajenas protegidas para redistribuirlas o eludir protecciones no es una práctica de taller, y lo que se permite depende de la ley aplicable.
 
-Con los enlaces declarados, la pregunta «¿hay versiones de esta novela en portugués?» se resuelve recorriendo relaciones: de la obra original a sus traducciones, y de ellas a sus instancias. La pregunta «¿tienen el EPUB?» recorre las instancias de la obra. Sin relaciones, habría que confiar en la coincidencia de textos.
+### La accesibilidad del libro convertido
 
-Una relación debe tener dirección y tipo. «Traducción de» no es lo mismo que «relacionado con». Cuanto más vaga es la relación, menos puede hacer un sistema con ella.
+Elegir la ruta de texto que fluye abre la puerta a la ampliación y a los lectores de pantalla, pero no garantiza que el libro sea accesible. Si las imágenes no tienen texto alternativo, la voz no sabrá decir qué muestran. Si los títulos no están marcados, no se podrá saltar entre capítulos. Si la información depende solo del color, se pierde en una pantalla de tinta.
 
-### Qué cambia para quien cataloga
+Haz una prueba breve con la voz en la aplicación o el aparato que tengas. Escucha el comienzo de un capítulo, una imagen, una nota y una lista. Anota qué se oye. Si no dispones de ninguno, dilo en el registro y no afirmes que se comprobó.
 
-El trabajo deja de ser rellenar una ficha completa y pasa en parte a **buscar entidades ya existentes** y enlazarlas. La persona que cataloga debe decidir a qué entidad apunta: ¿es esta la misma Berta Ocaña o una homónima? Enlazar mal es un error más grave que escribir mal, porque afirma identidad.
+La declaración de accesibilidad que ofrezca la plataforma, si la hay, y los metadatos del archivo deben reflejar solo lo que hayas verificado. La clase Metadatos de accesibilidad enseña a escribirlos con veracidad.
 
-Las herramientas pueden sugerir coincidencias por nombre. La coincidencia de texto no prueba identidad; hay que mirar fechas, obras y fuentes.
+### Qué pasa cuando las condiciones cambian
 
-### Lo que cuesta creer: la transición es gradual
+Las herramientas y los requisitos de una tienda cambian con el tiempo. Un procedimiento aprendido hace un año puede estar obsoleto. Tres hábitos protegen de las sorpresas. Primero, consulta la ayuda oficial al comenzar cada proyecto y anota la fecha. Segundo, conserva el archivo fuente en formatos abiertos y bien estructurados, de modo que puedas generar otra entrega si cambia lo que se admite. Tercero, registra qué herramienta y qué versión usaste.
 
-![Secuencia de cuatro etapas de convivencia entre registros MARC y datos enlazados en una biblioteca](../../../assets/diagramas/clases/27-08-3.svg)
+El fin del formato MOBI para libros de diseño fijo es un ejemplo de que lo que una vez fue habitual puede dejar de aceptarse. Quien guardaba solo ese archivo tuvo que reconstruir desde otro origen.
 
-El flujo dibuja un proceso de años y no un interruptor. La conclusión es que una biblioteca puede adoptar datos enlazados sin abandonar su catálogo MARC. Deja de valer como descripción de todas las instituciones: cada una avanza a su ritmo y algunas no lo necesitan.
+Cuando leas un tutorial o un foro, mira la fecha y contrástalo con la ayuda. La experiencia ajena sirve para saber dónde mirar, no para dar por cierto un requisito.
 
-Existen herramientas de conversión de MARC a BIBFRAME, entre ellas las publicadas por la propia Biblioteca del Congreso. Convertir no es traducir a la perfección: muchos datos en MARC están en texto libre, y la conversión debe adivinar qué es persona, qué es tema y qué es nota. Los resultados requieren revisión.
+### Lo que controlas y lo que no
 
-Hay además una dificultad económica y organizativa: cambiar sistemas, formar personal y mantener enlaces cuesta. Por eso MARC sigue en uso, y no conviene presentar BIBFRAME como si ya lo hubiera reemplazado.
+Ayuda escribir dos columnas antes de publicar. En la de lo que controlas: el texto, la estructura, los estilos que propones, las imágenes y sus dimensiones, la navegación, los metadatos que rellenas. En la de lo que no controlas: cómo interpreta la tienda cada regla, qué ajustes hará la persona, qué aparato tendrá y cómo será la siguiente actualización.
 
-### Riesgos de los datos enlazados
+Trabaja sobre la primera y comunica la segunda. Así evitarás promesas imposibles, y cuando alguien te escriba con un problema podrás situarlo: si es de la primera, lo corriges; si es de la segunda, lo explicas, lo anotas y ves si hay una alternativa en el propio contenido.
 
-Un enlace erróneo puede fusionar dos personas y mezclar sus obras. Un servicio externo del que se depende puede cambiar o dejar de estar disponible. La apertura de datos puede exponer información que no debe publicarse sobre personas vivas. Cada institución decide qué publica y con qué licencia; los datos bibliográficos suelen ser reutilizables, pero las condiciones se deben comprobar. Los aspectos de protección de datos dependen de la ley aplicable.
+### Muestras antes del libro entero
 
-### Qué puede aprovechar una editorial
+Si tu libro tiene algo poco común, como poesía visual, fórmulas, texto en varias lenguas o escritura de derecha a izquierda, prepara una muestra corta con ese elemento antes de producir todo. Conviértela y mírala. Un cuarto de hora ahorra semanas cuando descubres que la plataforma no admite algo que dabas por hecho.
 
-No necesitas publicar BIBFRAME. Sí puedes: usar identificadores consistentes para tus productos y personas; declarar en tus datos las relaciones entre ediciones y formatos, que en ONIX tienen su bloque de material relacionado; y mantener estables las direcciones de tus páginas de libro. Todo eso facilita que otros enlacen correctamente.
+Con las fórmulas, por ejemplo, el soporte difiere entre programas y la alternativa habitual es una imagen con descripción. Con los idiomas, conviene consultar en la ayuda cuáles admite la tienda y en qué formatos, porque la lista cambia. Anota el resultado de la muestra y la decisión, y no extrapoles de una prueba con un elemento a todos los demás.
 
-### Leer una tripleta como una frase
+La muestra sirve además para hablar con quien escribió la obra. Una pantalla con su propio poema convence más que una explicación sobre formatos, y le permite decidir con información si acepta la versión convertida, si la adapta o si prefiere otra ruta.
 
-Para no perderte, di en voz alta cada afirmación con el patrón «esto tiene esta propiedad con este valor». «El ejemplar 42 es copia de la instancia rústica». «La instancia rústica es publicación de la obra». «La traducción es traducción de la obra». Si al decirlo la frase suena falsa, el enlace está mal, y es más fácil verlo así que mirando direcciones largas.
+### Cómo escribir el registro
 
-Este ejercicio también detecta datos en el nivel equivocado: «la obra tiene ISBN» suena raro porque el ISBN pertenece a una publicación; «el ejemplar tiene traductora» tampoco tiene sentido.
+Un registro útil se entiende sin preguntar a quien lo hizo. Empieza con el archivo de entrada, su nombre, formato, tamaño y el resultado de la validación. Sigue con la herramienta de vista previa y su versión, la fecha y la página de ayuda consultada. Después, una tabla con ubicación, diferencia, gravedad, causa probable, cambio hecho y resultado tras volver a convertir. Termina con lo que quedó pendiente y lo que no pudiste comprobar.
 
-### Modelos, serializaciones y vocabularios
+Distingue con claridad lo observado de lo que supones. «La sangría desaparece en la vista de teléfono» es una observación. «La plataforma no admite sangrías negativas» es una hipótesis que habría que probar con una muestra mínima antes de afirmarla. Esa distinción evita que una sospecha se convierta en regla de la casa y se repita durante años sin que nadie la verifique.
 
-Conviene separar tres cosas que se mezclan al hablar de estos temas. El **modelo** es la idea de obra, instancia y ejemplar. El **vocabulario** es el conjunto de clases y propiedades con nombre. La **serialización** es la forma de escribirlo en un archivo: hay varias, como Turtle, JSON-LD o RDF/XML, que expresan las mismas afirmaciones con distinta sintaxis. Cambiar de serialización no cambia el significado; cambiar de vocabulario puede cambiarlo.
+Si el libro tiene varias entregas, encadena los registros y señala qué cambió entre una y otra. Cuando aparezca un problema nuevo, podrás ver si nació de tu cambio, de la herramienta o de una condición distinta de la tienda.
 
-### El recorrido de una pregunta
+### El ciclo de revisión
 
-La manera más clara de ver para qué sirven los enlaces es seguir una pregunta. La lectora inventada quiere «la novela de Berta Ocaña en portugués, en formato digital». Con fichas aisladas, alguien teclea el apellido, mira resultados y lee notas una por una. Con relaciones declaradas, el sistema parte de la persona, encuentra las obras a las que contribuyó, sigue las relaciones de traducción hasta las obras en portugués y de ellas va a sus instancias digitales. Si en alguno de esos saltos falta un enlace, el camino se rompe y la respuesta es «no hay», aunque el libro exista.
+![Ciclo de cuatro pasos para convertir, comparar con el original, corregir en la fuente y volver a convertir](../../../assets/diagramas/clases/27-08-3.svg)
 
-Esta es la razón de diseñar pensando en preguntas. Antes de decidir qué relaciones declarar, escribe cuáles quieres poder contestar: ¿qué ediciones hay?, ¿qué otras obras de la misma persona?, ¿qué libros tratan de este lugar?, ¿quién lo tradujo? Cada pregunta exige uno o dos enlaces concretos. Lo que no responda a ninguna pregunta útil puede esperar.
+El ciclo insiste en que la corrección vuelve a la fuente. La conclusión es que cada retoque hecho solo en la versión convertida se pierde en la siguiente entrega. Deja de valer cuando la plataforma permite ajustes que no existen en tu fuente, por ejemplo en los campos del formulario: regístralos aparte para no olvidarlos.
 
-### Entidades y literales
-
-En una tripleta, el objeto puede ser una **entidad**, con su propio identificador y sus propios datos, o un **literal**, un simple valor como un texto o una fecha. «Fecha de publicación 2026» es un literal. «Autora: la entidad persona» es un enlace. La diferencia importa porque solo de una entidad puedes preguntar más cosas. Si la autora es un texto «Berta Ocaña», no puedes saber qué otras obras tiene sin comparar cadenas; si es una entidad, las obras apuntan a ella.
-
-No todo merece ser entidad. El número de páginas o el precio son valores. Las personas, lugares, temas y obras sí suelen serlo, porque se comparten entre descripciones. Un error común de diseño es convertir en texto lo que debía ser entidad y después intentar arreglarlo limpiando cadenas.
-
-### Quién identifica a quién
-
-Los servicios de autoridad publican identificadores para personas, organizaciones y temas. La Biblioteca del Congreso ofrece servicios de este tipo, y existe además el Virtual International Authority File, que agrupa registros de varias bibliotecas nacionales. Enlazar a uno de ellos conecta tu entidad con datos ajenos. Hazlo cuando compruebes que se trata de la misma persona o tema, y guarda la fecha y la fuente del enlace.
-
-Si no hay un identificador adecuado, crea uno propio y estable, no una cadena cualquiera. Una autora local puede no figurar en ningún fichero internacional; tu entidad, con sus datos y fuentes, es mejor que un enlace forzado a alguien parecido.
-
-### Cómo se expresan las contribuciones
-
-En una ficha, la autoría es un campo. En un modelo enlazado, la contribución suele ser en sí misma un nodo que reúne la persona y su función, lo que permite que la misma persona sea autora de una obra, traductora de otra e ilustradora de una tercera. En BIBFRAME se habla de contribución con un agente y un rol. No necesitas escribir esos nodos en este curso, pero sí entender que «quién» y «en calidad de qué» son dos datos distintos, como ya viste en ONIX y en MARC.
-
-### Cómo se compara con ONIX
-
-ONIX describe productos para el comercio y sus relaciones se declaran con identificadores de otros productos. Dos productos ONIX que declaran ser formatos de la misma obra son el germen de lo que un modelo enlazado representaría como dos instancias de una obra. La diferencia está en que ONIX se centra en lo que se vende y no necesita modelar la obra como entidad principal. Si mantienes bien las relaciones en tus envíos, facilitas la reconstrucción de la obra por parte de otros; si no, cada receptor intentará adivinarla por coincidencia de título y autoría, con errores en los casos de títulos repetidos.
-
-### Identidad, igualdad y parecido
-
-Afirmar que dos entidades son la misma es una decisión fuerte, con consecuencias lógicas: todo lo que se dice de una se atribuye a la otra. Por eso conviene distinguir entre «son la misma» y «se parecen» o «están relacionadas». En los datos enlazados hay propiedades para expresar equivalencia estricta y otras más débiles para coincidencias aproximadas. Elegir la estricta por comodidad es un error que se descubre tarde, cuando un catálogo mezcla dos fuentes.
-
-Regla práctica: la equivalencia estricta solo con evidencia clara (mismos identificadores oficiales o fuentes que lo afirman); si tienes dudas, una relación más débil o ninguna.
-
-### Una descripción que envejece
-
-Los datos enlazados no se escriben una vez. Aparecen nuevas ediciones, se corrige una fecha, cambia la forma preferida de un nombre. La ventaja es que corregir la entidad actualiza las descripciones que la usan; el riesgo es que un cambio equivocado también se extiende. Conviene registrar quién cambió qué y cuándo, y poder volver atrás. Esta idea de control de versiones se retoma en Gestión de metadatos a escala.
-
-### Cuándo no hace falta
-
-No todo proyecto necesita datos enlazados. Un folleto de una asociación, con veinte libros y una sola persona que los cuida, puede resolver sus necesidades con una hoja bien ordenada en la que los identificadores y las relaciones estén en columnas. Si esas columnas existen, pasar a un modelo enlazado más adelante es posible; si se han escrito como texto libre, costará mucho. La pregunta útil no es «¿usamos BIBFRAME?», sino «¿nuestros datos tienen identificadores y relaciones que alguien pueda leer sin adivinar?».
-
-### Errores de modelado frecuentes
-
-Además de mezclar niveles, se cometen tres. El primero, crear una obra por cada registro, porque era cómodo al convertir; el resultado es una biblioteca de obras duplicadas. El segundo, reutilizar el identificador de una instancia como si fuera de la obra, lo que impide añadir otros formatos. El tercero, tratar un ejemplar dañado como una edición distinta: el daño es de la copia, no de la publicación. En todos, la prueba es la misma: di en voz alta qué nivel se está describiendo.
-
-### Cómo se escribe en la práctica: dos sintaxis del mismo hecho
-
-Para ver que la serialización no cambia el significado, toma una sola afirmación: «la instancia rústica es publicación de la obra». En la sintaxis Turtle se escribe como una línea de tres partes terminada en punto, como en el fragmento anterior. En JSON-LD se escribe como un objeto con su identificador y una propiedad cuyo valor es otro identificador. Las dos dicen lo mismo y una herramienta puede convertir una en la otra sin pérdidas, siempre que las direcciones de las propiedades estén bien declaradas. Elegir una u otra depende de quién la consume: las páginas web suelen incrustar JSON-LD; quienes modelan a mano encuentran Turtle más legible.
-
-El error frecuente no está en la sintaxis, sino en declarar mal los **prefijos**, las abreviaturas que apuntan a las direcciones completas del vocabulario. Un prefijo mal definido hace que la propiedad signifique otra cosa o nada, sin que nadie lo note al leer las líneas. Las herramientas de validación ayudan, y conviene pasarlas antes de publicar.
-
-### Del catálogo a la web
-
-Los datos enlazados no son solo para bibliotecas. Los buscadores entienden vocabularios comunes para describir cosas en las páginas, como libros, personas y ofertas. Una página de tu libro que declara título, autoría, ISBN y formato de manera estructurada ayuda a que un buscador comprenda qué es cada dato, aunque no promete ninguna posición en los resultados. Ese uso se trata en Descubribilidad en buscadores y catálogos. Aquí basta ver la continuidad: la misma idea de decir las cosas con relaciones claras sirve en distintos contextos.
-
-Conviene no mezclar vocabularios sin saber lo que hacen. El vocabulario de una biblioteca y el de un buscador nombran cosas parecidas con sentidos distintos. Mapearlos exige mirar la definición de cada propiedad, no solo el nombre.
-
-### Mantener la red: tareas y responsables
-
-Un conjunto de datos enlazados necesita cuidado como cualquier otro. Alguien debe revisar enlaces rotos, atender avisos de entidades duplicadas, decidir qué fusionar y qué separar, y documentar el cambio. Si no hay quien lo haga, la red degrada en silencio y las preguntas vuelven a fallar. Antes de proponer un proyecto, calcula cuántas horas al mes dedicarás y quién las cubrirá cuando esa persona no esté. Un modelo pequeño bien mantenido rinde más que uno ambicioso abandonado.
-
-### Una prueba de sensatez para proyectos
-
-Si alguien te propone «pasar todo a datos enlazados», pide tres cosas: las preguntas que no puede contestar hoy, los datos de partida con su calidad real y la persona que mantendrá el resultado. Si las preguntas se contestan con una columna más en la hoja, empieza por ahí. Si los datos de partida están llenos de texto sin identificadores, el primer proyecto es limpiarlos. Si nadie lo mantendrá, no lo publiques todavía.
-
-### Lo que un enlace promete y lo que no
-
-Cuando ves dos cosas conectadas en un sistema, es fácil creer que alguien lo comprobó. No siempre es así. Algunos enlaces los crea una persona con fuentes a la vista; otros, un programa que compara cadenas y asigna una probabilidad; otros, una conversión masiva que nadie revisó. Si tu sistema no guarda cómo se creó cada enlace, los tres tipos se ven iguales y no puedes saber cuáles merecen confianza. Una buena práctica es anotar en cada relación su origen y el grado de revisión: comprobado a mano, sugerido y aceptado, importado sin revisar.
-
-Esta nota cambia la forma de trabajar. Los enlaces comprobados se usan en la interfaz sin reservas; los sugeridos se muestran como tales o se revisan antes; los importados se muestrean periódicamente. Es el mismo principio de procedencia que viste en la primera clase del bloque, aplicado a las relaciones en lugar de a los valores.
-
-### Preguntas que un equipo debería hacerse antes de publicar
-
-Antes de poner datos enlazados a disposición de otros, contesta por escrito: ¿qué licencia permite reutilizarlos?, ¿qué datos personales incluyen y con qué base?, ¿quién atiende un aviso de error y en cuánto tiempo?, ¿qué identificadores se mantendrán si cambia de proveedor?, ¿cómo se retira algo publicado por equivocación? Las dos últimas suelen olvidarse, porque se piensa en publicar y no en deshacer. Un identificador público que desaparece deja rotos los enlaces ajenos, de modo que es preferible marcarlo como sustituido y señalar el nuevo, en vez de borrarlo sin más.
-
-Para una editorial, el ejercicio equivale a preguntar qué pasa con la página de un libro descatalogado. Mantenerla con un aviso claro y la ficha correcta es más útil que devolver un error, porque otros la siguen enlazando y algunos lectores todavía buscan el título.
-
-### Una traducción vista desde distintos lados
-
-Quien traduce suele pedir que su trabajo quede visible. El modelo ayuda, porque la traducción es una obra relacionada con la original y la contribución de la traductora se declara en ella con su función. Así, al buscar a la traductora, aparecen sus obras traducidas, y al buscar la obra original, aparecen sus traducciones con quién las hizo. Pero hay un detalle que no resuelve ningún modelo: los derechos y los acuerdos sobre la traducción no se deducen de la relación bibliográfica. Que dos obras estén enlazadas no significa que haya licencia para una ni para la otra. Esos datos pertenecen a otro tipo de metadatos, que verás en Metadatos de accesibilidad y de derechos.
-
-Cuando la traducción se hizo desde otra traducción y no desde el original, la relación correcta apunta a la versión intermedia, con la información que la sustente. Omitirla crea una genealogía falsa. Si no lo sabes, no lo inventes: enlaza solo lo que la fuente confirme.
-
-### Cómo explicar esto a quien no lo ha visto
-
-Si tienes que presentar la idea a una autora o a una directora, evita las siglas. Puedes decir: hoy cada ficha escribe de nuevo el nombre de la autora y el título; la propuesta es describir cada cosa una vez y decir cómo se relaciona con las demás, para que quien busque una versión o una traducción la encuentre. Añade el coste y la condición: exige identificadores, revisión y alguien que lo mantenga. Con esa explicación honesta, quien decide puede valorar si el problema que tiene justifica el esfuerzo. Prepara además un ejemplo con un solo libro de tu catálogo, dibujado en una hoja, porque una red pequeña y propia convence más que una explicación general sobre la web de los datos. Muestra también una pregunta que hoy no se puede contestar y cómo quedaría respondida.
+Fija un criterio de parada antes de empezar, porque siempre quedará alguna diferencia. **Grave**: texto perdido, orden alterado, imagen ilegible, índice roto. **Molesta**: espacio irregular, sangría distinta que confunde. **Aceptable**: tipografía o márgenes distintos que no afectan el sentido. Las graves se arreglan; las demás se valoran.
 
 ## Ejemplo guiado
 
-### Caso 1: la novela y su traducción
+Lucía y Elena diagnostican *Los patios de agosto*. Todo es ficticio.
 
-Todo es ficticio.
+**Paso 1: inventario de elementos delicados.** Versos de apertura, plano de la casa, saltos de escena, índice y dos notas.
 
-**Paso 1: nombrar entidades.** Obra original, obra traducida, autora, traductora, instancia en rústica, instancia EPUB, instancia en portugués, ejemplar de la biblioteca.
+**Paso 2: vista previa.** Con la letra mayor en tinta y en teléfono, apuntan tres diferencias: versos sin sangría, plano diminuto, saltos de escena invisibles.
 
-**Paso 2: asignar datos.** La materia y la lengua castellana, a la obra original; el portugués y la traductora, a la traducida; los ISBN, a cada instancia; la signatura, al ejemplar.
+**Paso 3: versos.** La regla usaba sangría negativa en un contenedor con posicionamiento. Antes:
 
-**Paso 3: declarar relaciones.** Traducción de, instancia de y ejemplar de.
-
-**Paso 4: escribirlo.**
-
-```text
-ejemplo:obra-original     bf:language       "spa" .
-ejemplo:obra-traducida    bf:language       "por" .
-ejemplo:obra-traducida    bf:translationOf  ejemplo:obra-original .
-ejemplo:inst-epub         bf:instanceOf     ejemplo:obra-original .
-ejemplo:inst-pt           bf:instanceOf     ejemplo:obra-traducida .
+```css
+.verso { position: relative; left: 40px; }
 ```
 
-El ejemplo simplifica la lengua como texto; en la práctica se enlazaría a una entidad de lengua.
+Después:
 
-**Antes y después.** Antes, tres registros sin relación y una nota en texto libre. Después, una pregunta por versiones en portugués puede recorrer la relación y encontrar la traducción.
+```css
+.verso { margin-left: 2em; text-indent: -2em; }
+```
 
-**Paso 5: comprobar.** ¿Hay alguna afirmación sin fuente? La relación de traducción se apoya en la página de créditos de la edición portuguesa, que declara el título original. Sin esa fuente, no se crea el enlace.
+En la nueva vista previa las continuaciones se ven metidas. Si algún ajuste las aplana, cada verso sigue en su párrafo y se distingue.
 
-### Caso 2: una coincidencia peligrosa
+**Paso 4: plano.** La imagen tenía un ancho fijo pequeño y sus dimensiones eran reducidas. Se sustituye por una versión más grande, se quita el ancho fijo y se añade una lista con los nombres de las habitaciones bajo el plano. En el teléfono la lista se lee aunque los nombres del dibujo no.
 
-Ficticio. La herramienta sugiere enlazar a «Berta Ocaña» de un servicio de autoridades. Emilia mira las obras asociadas: tratan de química y las fechas no coinciden. No es la misma persona. Si hubiera aceptado, la novela habría aparecido entre artículos de química. Crea una entidad nueva o usa la de la red, si existe, y anota la razón.
+**Paso 5: saltos.** Eran tres párrafos vacíos. Se sustituyen por un separador con asterismo marcado como `hr` con estilo, y se comprueba que la voz lo trata como separación.
 
-### Caso 3: una edición ilustrada
+**Paso 6: registro.** En `registro-kindle.md` anotan versión del archivo, versión de la vista previa, ajustes, fecha de consulta de las condiciones, diferencias con su gravedad y corrección.
 
-Ficticio. Aparece una edición ilustrada de *La sal de los tejados*, con el mismo texto y veinte láminas de Tadeo Ferrer. Emilia duda: ¿otra obra o la misma?
+**Antes y después.** Antes: EPUB validado y aspecto no revisado. Después: tres diferencias graves resueltas en la fuente y dos aceptables documentadas, como la tipografía sustituida por la del aparato. Elena no puede prometer que se verá idéntico en todos los Kindle, y lo sabe.
 
-**Análisis.** El texto no cambia; las láminas son una contribución nueva que se publica junto a él. La decisión razonable en este modelo es tratarla como otra instancia de la misma obra textual, declarando la contribución del ilustrador en la instancia o en la obra de las láminas, según las reglas que siga la biblioteca. Lo que no conviene es duplicar la obra sin explicación.
+### Segundo caso: el manual hecho en Word
 
-**Antes y después.** Antes: dos obras separadas, sin enlace. Después: dos instancias bajo una obra, con la contribución de Ferrer anotada y la pregunta «¿hay una edición ilustrada?» respondida.
+Lucía atiende también a Javier Torres, que quiere publicar un manual de jardinería escrito en Word. La vista previa muestra un índice de dos líneas, huecos de media pantalla antes de cada sección y una foto en medio de una lista de pasos.
 
-**Lección.** El modelo ayuda a plantear la pregunta; las reglas de la institución la contestan. Documenta la decisión.
+Al activar las marcas de formato, la causa se ve: los títulos son texto en negrita de mayor tamaño, los huecos son seis saltos de línea seguidos y las fotos flotan. Antes: se ven bien en la página de Word y mal en el aparato. Después: aplica estilos de título a las secciones, sustituye los saltos por espacio definido en el estilo, pone las fotos en línea con el texto, inserta el índice automático y vuelve a convertir. El índice aparece completo y las fotos quedan entre los pasos que ilustran.
+
+Ninguno de los cambios exigió conocer la conversión por dentro. Bastó con dar al archivo la información que la herramienta necesita. Es el argumento más fuerte para invertir en estructura antes de pensar en apariencia.
 
 ## Práctica
 
-### Taller: un libro como red
+**Materiales.** Tu libro en EPUB validado o en Word con estilos, Kindle Previewer descargado de la ayuda oficial (o, si tu sistema no lo admite, la vista previa en línea de la plataforma), una cuenta de autoedición solo si ya tienes una y quieres usarla, y tu registro. No publiques nada para hacer el taller. Tiempo estimado: tres horas.
 
-**Materiales.** Un libro con dos formatos o una traducción, papel o un programa de diagramas, editor de texto.
+1. (20 minutos) Lee la página oficial sobre formatos admitidos y anota la fecha.
+2. (20 minutos) Haz el inventario de elementos delicados de tu libro.
+3. (40 minutos) Abre el archivo en la vista previa y recorre los tres tipos de dispositivo con la letra mayor y la menor.
+4. (30 minutos) Compara con el original y clasifica cada diferencia.
+5. (40 minutos) Corrige las graves en la fuente y vuelve a convertir.
+6. (20 minutos) Verifica el índice, el punto de apertura y la compatibilidad con la composición mejorada.
+7. (10 minutos) Redacta el registro.
 
-**Tiempo.** Unos 80 minutos.
-
-1. **Entidades (15 min).** Haz la lista de obras, instancias, ejemplares y personas.
-2. **Datos (15 min).** Asigna cada dato a un nivel; marca dudas.
-3. **Relaciones (20 min).** Dibuja flechas con nombre.
-4. **Tripletas (20 min).** Escribe al menos ocho.
-5. **Pruebas (10 min).** Formula tres preguntas y recorre las relaciones para contestarlas.
-
-**Entregables.** `esquema-obra-instancia-ejemplar.md` (con el diagrama o una descripción) y `tripletas.txt`.
+**Entregables.** `registro-kindle.md`, capturas antes y después y la versión corregida del archivo fuente. Si no puedes usar la herramienta oficial, escríbelo y explica qué usaste en su lugar y qué límites tiene.
 
 ## Ejercicios
 
-### 1. ¿Qué nivel?
+**1. Elegir ruta.** Para una novela, un libro de ejercicios con huecos, un cómic y un atlas, elige la ruta. *Criterio de aceptación:* cada elección nombra un coste de acceso. *Pista:* revisa qué admite lectores de pantalla.
 
-Clasifica: ISBN, lengua original, signatura, fecha de publicación, materia, encuadernación.
+**2. Leer la ayuda.** Busca en la documentación oficial qué formatos se admiten hoy y compara con lo que dice esta clase. *Criterio de aceptación:* citas fecha y diferencia, si la hay. *Solución comentada:* si cambió, lo correcto es usar la información nueva y registrarlo.
 
-**Criterio de aceptación:** cada una con nivel y razón. **Solución comentada:** ISBN, fecha y encuadernación en la instancia; lengua y materia en la obra; signatura en el ejemplar.
+**3. Diagnosticar.** «El índice solo muestra la primera parte». Da dos causas posibles según el formato de entrada. *Criterio de aceptación:* una para Word y otra para EPUB. *Pista:* estilos de título y documento de navegación.
 
-### 2. Nueva obra o instancia
+**4. Sobrevivir sin estilo.** Toma un elemento que dependa de CSS y propón cómo mantener su sentido si la regla desaparece. *Criterio de aceptación:* la información sigue en el texto o la estructura. *Solución comentada:* para una carta, fórmula de saludo, firma y separación.
 
-Decide para: edición ilustrada con el mismo texto; adaptación a cómic; reimpresión con erratas corregidas.
-
-**Criterio:** justifica con contenido y forma. **Pista:** la adaptación transforma la creación; la ilustrada puede discutirse.
-
-### 3. Tripletas
-
-Escribe cuatro afirmaciones sobre un libro tuyo con sujeto, predicado y objeto.
-
-**Criterio:** cada una una sola idea y legible como frase.
-
-### 4. Enlace dudoso
-
-Una herramienta propone una coincidencia por nombre. Lista lo que comprobarías.
-
-**Criterio:** fechas, obras, lengua, fuente y decisión documentada.
-
-### 5. Pérdidas al convertir
-
-Toma una nota libre de un registro MARC y di qué dato podría convertirse en relación.
-
-**Criterio:** explica qué se gana y qué requiere revisión.
-
-### 6. Prueba de preguntas
-
-Escribe tres preguntas que tu red debe contestar y comprueba si puede.
-
-**Criterio:** muestra el recorrido de enlaces; si una no se puede, di qué dato falta.
-
-### 7. Preguntas antes de modelar
-
-Escribe cinco preguntas de una lectora y los enlaces que cada una exige.
-
-**Criterio de aceptación:** cada pregunta tiene sus relaciones y no hay enlaces sin uso. **Pista:** si no puedes nombrar la relación, todavía no sabes qué quieres responder.
+**5. Informar a una autora.** En ciento cincuenta palabras, explica por qué su libro no se verá idéntico en la tienda. *Criterio de aceptación:* sin jerga, con lo que sí se controla. *Pista:* orden, estructura y distinciones.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cada formato como obra distinta | Confundir obra e instancia | Unir las instancias a una sola obra |
-| ISBN puesto en la obra | No separar niveles | Moverlo a la instancia |
-| Personas fusionadas | Se enlaza por nombre | Verificar identidad antes de enlazar |
-| Relación vaga | Se usa «relacionado» para todo | Elegir la relación precisa |
-| Creer que MARC ya no se usa | Se confunde proyecto con realidad | Tratar la transición como gradual |
-| Conversión sin revisar | Se confía en la herramienta | Muestrear y corregir resultados |
+| Índice vacío o incompleto | Títulos sin estilo o navegación mal construida | Corregir estilos o documento de navegación |
+| Imagen minúscula | Ancho fijo o dimensiones pequeñas | Usar máximo del ancho y un original suficiente |
+| Saltos de escena invisibles | Se usaron líneas en blanco | Poner un separador visible |
+| Versos deshechos | Dependencia de posición absoluta | Sangría con margen y un elemento por verso |
+| La voz no lee el libro | Se eligió réplica de impreso sin necesidad | Valorar la ruta de texto que fluye |
+| Fallo que vuelve tras cada carga | Se corrigió solo la versión convertida | Corregir la fuente |
 
-El más dañino es fusionar personas, porque afirma una identidad falsa y contamina todo lo conectado. El más común es poner cada formato como obra aparte, que impide reunirlos.
+El más costoso es publicar sin revisar la vista previa. El más silencioso es elegir una ruta que excluye a lectores sin haberlo decidido.
 
 ## Autoevaluación
 
-**1. ¿Qué es una tripleta?**
+**1. ¿Qué hace la conversión?**
 
 <details><summary>Respuesta</summary>
 
-Una afirmación de tres partes: sujeto, predicado y objeto.
+Lee un formato y escribe otro que representa el mismo libro. Como los formatos difieren, parte de la información puede perderse o interpretarse de otra manera.
 
 </details>
 
-**2. ¿A qué nivel pertenece un ISBN?**
+**2. ¿Qué formatos admite la plataforma para ebooks según la ayuda consultada?**
 
 <details><summary>Respuesta</summary>
 
-A la instancia, que es la publicación concreta.
+Entre otros, EPUB, Word, el paquete KPF de Kindle Create, HTML comprimido, RTF, texto plano y PDF para algunos idiomas, con el español incluido. Hay que verificar la vigencia.
 
 </details>
 
-**3. ¿Qué diferencia obra e instancia?**
+**3. ¿Qué limita la réplica de impreso?**
 
 <details><summary>Respuesta</summary>
 
-La obra es la creación sin soporte; la instancia es una publicación concreta de ella, con formato, editor e identificadores.
+No permite cambiar el tamaño de la letra, funciona solo en algunos aparatos y no es accesible a lectores de pantalla.
 
 </details>
 
-**4. ¿Para qué un URI?**
+**4. ¿Qué simula la vista previa?**
 
 <details><summary>Respuesta</summary>
 
-Para nombrar una entidad de forma enlazable, de modo que distintos datos apunten a la misma.
+Tipos de dispositivo, orientación, tipografías y tamaños. Es una aproximación y no sustituye la prueba en aparatos reales.
 
 </details>
 
-**5. ¿BIBFRAME ha sustituido a MARC?**
+**5. Una regla de estilo no se respeta. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-No en general. Es una transición en curso y ambos conviven; cada institución avanza a su ritmo.
+Buscar si la plataforma la admite o si las preferencias la pisan, simplificar y asegurar que la función no dependa solo de esa regla.
 
 </details>
 
-**6. ¿Qué riesgo tiene enlazar por nombre?**
+**6. ¿Por qué corregir en la fuente?**
 
 <details><summary>Respuesta</summary>
 
-Unir personas distintas y atribuirles obras que no son suyas.
+Porque los retoques hechos solo en la versión convertida se pierden al volver a convertir y la siguiente edición repetiría el fallo.
 
 </details>
 
-**7. ¿Qué es un EPUB respecto de la rústica?**
+**7. ¿Sustituye Calibre a la vista previa oficial?**
 
 <details><summary>Respuesta</summary>
 
-Otra instancia de la misma obra, con su propio identificador, si el texto no cambia.
+No. Su conversión no es la de la tienda. Sirve para inspeccionar, no para certificar el resultado.
 
 </details>
 
-**8. ¿Qué pierde una conversión automática?**
+**8. ¿Qué anotas sobre la documentación?**
 
 <details><summary>Respuesta</summary>
 
-Puede no distinguir bien personas, temas y notas escritos como texto libre, por lo que hay que revisar.
+La página, la fecha de consulta y lo que afirmaba, porque puede cambiar.
 
 </details>
 
-**9. ¿Por qué importa distinguir entidad y literal?**
+**9. ¿Por qué un PDF es una fuente arriesgada para convertir?**
 
 <details><summary>Respuesta</summary>
 
-Porque solo de una entidad se puede preguntar más y enlazar otras descripciones; un literal es un valor sin descripción propia.
+Porque describe posiciones y no estructura. La conversión debe adivinar títulos, párrafos y columnas, y pueden aparecer guiones, encabezados y notas en lugares equivocados.
 
 </details>
 
-**10. ¿Cuándo declarar equivalencia estricta entre dos entidades?**
+**10. ¿Cómo sabes si un fallo es de tu archivo o de la conversión?**
 
 <details><summary>Respuesta</summary>
 
-Solo con evidencia clara de que son la misma, porque todo lo dicho de una se atribuye a la otra.
+Abre el archivo de partida en otro lector de EPUB. Si falla también allí, el problema está en el archivo. Si solo falla en la vista previa de la tienda, está en la conversión o en sus preferencias.
 
 </details>
 
@@ -434,79 +373,71 @@ Solo con evidencia clara de que son la misma, porque todo lo dicho de una se atr
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Datos enlazados | linked data | Datos publicados con identificadores y relaciones entre entidades. |
-| RDF | Resource Description Framework | Modelo para afirmaciones de tres partes. |
-| Tripleta | triple | Sujeto, predicado y objeto. |
-| URI | Uniform Resource Identifier | Cadena que nombra un recurso. |
-| Obra | Work | Creación sin soporte. |
-| Instancia | Instance | Publicación concreta de una obra. |
-| Ejemplar | Item | Copia concreta. |
-| Serialización | serialization | Forma de escribir los datos en un archivo. |
+| Conversión | conversion | Transformación de un formato a otro. |
+| Vista previa | previewer | Simulación de cómo se verá el libro antes de publicarlo. |
+| Paquete de Kindle Create | Kindle Package Format | Archivo KPF que genera la herramienta oficial de creación. |
+| Réplica de impreso | print replica | Edición que conserva la maqueta de la página impresa. |
+| Composición tipográfica mejorada | enhanced typesetting | Función de Kindle que aplica mejoras de tipografía y disposición a libros que fluyen. |
+| Vista guiada | guided view | Lectura que amplía una zona tras otra en cómics y libros ilustrados. |
+| Directrices de publicación | publishing guidelines | Requisitos que la plataforma fija para los archivos. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un esquema que representa un libro como obra, instancia y ejemplar con sus enlaces.
+El artefacto es el registro de una conversión a Kindle con vista previa, diferencias y correcciones.
 
 Lista de verificación:
 
-- Al menos una obra, dos instancias y un ejemplar.
-- Cada dato en el nivel correcto.
-- Enlaces con nombre y dirección.
-- Ocho tripletas legibles.
-- Cada enlace con su fuente.
-- Los ejemplos inventados están marcados.
+- Constan el archivo de entrada, su validación y la fecha de consulta de las condiciones.
+- Se revisaron los tres tipos de dispositivo y la letra mínima y máxima.
+- Cada diferencia tiene gravedad, causa probable y corrección o razón para aceptarla.
+- Las correcciones graves se hicieron en la fuente.
+- El registro dice qué no se pudo comprobar.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Niveles | Mezclados | Correctos | Explica casos límite |
-| Enlaces | Vagos | Precisos | Con fuente y preguntas que responden |
-| Juicio | Ignora MARC | Compara | Señala riesgos de conversión |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Una captura sin comparación ni correcciones. |
+| Suficiente | Diferencias registradas y graves corregidas. |
+| Sólido | Además justifica la ruta elegida por su acceso, verifica condiciones vigentes y separa hecho de suposición. |
 
 ## Límites
 
-No enseña RDF ni BIBFRAME a fondo, ni modela todo el vocabulario; los ejemplos están simplificados a propósito. El estado de adopción cambia y varía entre instituciones; verifica en fuentes vigentes antes de afirmar qué usa una biblioteca concreta. La relación con los modelos de la IFLA es aquí una comparación general, no una equivalencia.
+La clase no cubre precios, regalías, derechos territoriales ni la gestión de la ficha comercial, que se estudian en el bloque de plataformas. Tampoco describe en detalle los formatos internos con que la tienda entrega los libros ni las especificaciones de imagen, peso y estilo, que hay que leer en su guía.
 
-Un asistente de IA puede proponer propiedades o URI que no existen; comprueba en el vocabulario oficial y declara el uso. Publicar datos sobre personas está sujeto a la ley aplicable; esto no es asesoría legal.
+Las condiciones son de una empresa y cambian: verifica la vigencia. Las ventajas que aquí se atribuyen a una ruta son las que describe la propia ayuda de la plataforma, que documenta su producto. No constituyen una comparación independiente con otras tiendas.
 
-### ¿Tengo que cambiar mi ficha maestra?
+Sobre derechos: publica solo lo que tienes derecho a publicar, incluidas imágenes y fuentes; las condiciones de la plataforma son un contrato y esto no es asesoría legal. Sobre inteligencia artificial: la tienda puede pedir declarar contenido generado con ella, y eso se comprueba en su política vigente. Sobre accesibilidad: la compatibilidad con lectores de pantalla no garantiza que un libro concreto sea accesible.
 
-Basta con guardar identificadores y relaciones entre tus productos; eso ya la acerca a un modelo enlazado.
+### ¿Puedo probar sin publicar?
 
-### ¿JSON-LD es lo mismo que BIBFRAME?
+Sí. La vista previa de escritorio no publica nada. Guarda el archivo y tus notas fuera de la plataforma hasta decidir.
 
-No. JSON-LD es una forma de escribir datos enlazados; BIBFRAME es un vocabulario y modelo bibliográfico.
+### ¿Con qué frecuencia debo volver a revisar un libro publicado?
 
-### ¿Y si mi biblioteca sigue solo con MARC?
+No hay un calendario obligatorio. Es sensato hacerlo cuando subas una corrección, cuando la tienda anuncie un cambio en formatos o requisitos y cuando alguien informe de un problema. Anota cada revisión con su fecha.
 
-No pierdes nada por conocer el modelo. Puedes pedir que tus registros incluyan identificadores de autoría cuando existan, que las ediciones se relacionen mediante los campos previstos para ello y que la página de créditos diga con claridad el título original de una traducción. Son datos que hoy ya mejoran la búsqueda y que, si algún día se convierten, llegarán mejor. Lo que no conviene es prometer a una autora que su libro «estará en la red semántica» cuando lo que existe es un registro en un catálogo local. Di lo que hay y lo que podría haber, y distingue ambas cosas por escrito.
+### ¿Si el EPUB valida, la tienda lo aceptará?
 
-Cuando alguien te pregunte si es «mejor» BIBFRAME, contesta con otra pregunta: mejor para responder qué. La respuesta depende de las preguntas de tus lectores y de los recursos de quien mantiene los datos, no del nombre del formato.
-
-### ¿Cómo saber si mis datos están listos para enlazarse?
-
-Haz una prueba de una hora. Toma diez títulos y comprueba si cada persona aparece con una sola forma de nombre, si cada formato tiene su identificador, si las traducciones apuntan a su original y si las fechas y ediciones están en campos separados y no dentro de textos. Cuenta cuántos fallan en cada punto. Ese recuento dice mucho más que cualquier folleto: si la mayoría falla, la primera tarea es limpiar; si casi todo cumple, el salto a un modelo enlazado es una cuestión de herramientas. Guarda el resultado con su fecha y repítelo después de corregir, para ver si el esfuerzo rindió.
+No necesariamente. La tienda puede tener requisitos propios además del formato. La validación ayuda y no sustituye la revisión.
 
 ## Fuentes
 
-- Library of Congress, *Bibliographic Framework Initiative* y vocabulario BIBFRAME 2. Qué respalda: modelo de obra, instancia y ejemplar (sugerida, no consultada en esta versión).
-- W3C, *RDF 1.1 Concepts and Abstract Syntax*. Qué respalda: el modelo de tripletas (sugerida, no consultada en esta versión).
-- Tim Berners-Lee, *Linked Data: Design Issues*, W3C, 2006. Qué respalda: principios de datos enlazados (sugerida, no consultada en esta versión).
-- IFLA, *IFLA Library Reference Model*, 2017. Qué respalda: niveles de obra, expresión, manifestación y ejemplar (sugerida, no consultada en esta versión).
-- Library of Congress, herramientas de conversión de MARC a BIBFRAME. Qué respalda: que la conversión es un proceso específico que requiere revisión (sugerida, no consultada en esta versión).
+- Amazon KDP, «What file formats are supported for eBook manuscripts?», ayuda oficial. Qué respalda: formatos de entrada admitidos, recomendación de validar con la vista previa y el fin de los archivos MOBI para diseño fijo desde marzo de 2025 (oficial, consultada el 2026-12-26).
+- Amazon KDP, «Kindle Previewer», ayuda oficial. Qué respalda: tipos de dispositivo, orientaciones, tipografías, comprobación de elementos y composición tipográfica mejorada (oficial, consultada el 2026-12-26).
+- Amazon KDP, «Paths to Getting Your Content on Kindle», ayuda oficial. Qué respalda: las rutas de texto que fluye, réplica de impreso y cómic o libro infantil y sus límites de accesibilidad (oficial, consultada el 2026-12-26).
+- Amazon, Kindle Publishing Guidelines. Qué respalda: los requisitos técnicos de la plataforma (sugerida, no consultada en esta versión).
+- W3C, EPUB 3.3, Recomendación. Qué respalda: el formato de partida y su documento de navegación (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Registros MARC y en los identificadores vistos antes, y retoma ideas de Control de autoridades, en el bloque de biblioteconomía.
-
-El siguiente paso es Dublin Core y esquemas simples. Después de un modelo rico, verás cuándo basta un puñado de campos y qué se pierde al simplificar.
+Esta clase usa lo que practicaste en Kindle Create y Calibre y en el bloque de autopublicación, y lo lleva a una revisión ordenada. La relación con las tiendas de préstamo reaparece en Apps de lectura y plataformas de préstamo digital. En la siguiente, PDF accesible, volverás a la página fija para hacer que también ella pueda leerse con tecnología de apoyo.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.07](../../27/07/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.09 →](../../27/09/README.md)**
+**[← Clase 27.07](../../27/07/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.09 →](../../27/09/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

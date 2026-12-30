@@ -1,8 +1,8 @@
 {
   "program": "Programa Integral del Libro y la Edición",
   "version": "0.1.0",
-  "classes": 1097,
-  "parts": 50,
+  "classes": 1123,
+  "parts": 51,
   "routes": 29,
   "atlas": 3,
   "roles": 57,
@@ -32,6 +32,7 @@
     23,
     28,
     20,
+    26,
     25,
     29,
     24,

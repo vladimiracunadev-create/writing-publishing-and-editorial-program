@@ -3,13 +3,13 @@
 
 # 📘 Bloque 21 — Editorial tradicional y cargos
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-21%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-21%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-28-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-56-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 20 Construcción integral de un libro](20-construccion-integral-de-un-libro.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [22 Autor profesional y negocio →](22-autor-profesional-y-negocio.md)**
+**[← 20 Construcción integral de un libro](20-construccion-integral-de-un-libro.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [22 Autor profesional y negocio →](22-autor-profesional-y-negocio.md)**
 
 </div>
 
@@ -36,7 +36,7 @@ El bloque cierra con un proyecto en que diseñas un plan de colección editorial
 
 Este bloque viene después de la parte 19, Corrección y edición profesional, y de la parte 20, Construcción integral de un libro. Da por sabido que entiendes cómo se revisa un texto y cuáles son las piezas de un libro terminado. Aquí se explica quién ejecuta cada tarea y cómo se decide qué libros se publican.
 
-Habilita la parte 22, Autor profesional y negocio, porque conocer la editorial permite negociar y presentar mejor una propuesta. Es también la base de la parte 37, La editorial como empresa, que trata las cuentas y la estrategia, y de la parte 38, Dirección y gerencia editorial. Por su lado, la parte 36, Propiedad intelectual y derechos profundiza lo jurídico que aquí solo se introduce.
+Habilita la parte 22, Autor profesional y negocio, porque conocer la editorial permite negociar y presentar mejor una propuesta. Es también la base de la parte 38, La editorial como empresa, que trata las cuentas y la estrategia, y de la parte 39, Dirección y gerencia editorial. Por su lado, la parte 37, Propiedad intelectual y derechos profundiza lo jurídico que aquí solo se introduce.
 
 ## 🎒 Antes de empezar
 
@@ -97,13 +97,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 01. Panorama de la industria editorial
 
-¿Cómo está organizada la industria que lleva un libro del autor al lector? La clase describe la cadena: autor, agente, editorial, imprenta, distribución, librería y biblioteca, y los modelos tradicional, independiente y de autopublicación. Un ejemplo: seguir un libro desde el manuscrito hasta una librería y ver quién cobra en cada paso. Cuesta no asumir que todos los países funcionan igual. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Tipos de editorial: grande, independiente, universitaria, institucional, que detalla a los actores.
+¿Cómo está organizada la industria que lleva un libro del autor al lector? La clase describe la cadena: autor, agente, editorial, imprenta, distribución, librería y biblioteca, y los modelos tradicional, independiente y de autopublicación. Un ejemplo: seguir un libro desde el manuscrito hasta una librería y ver quién cobra en cada paso. Cuesta no asumir que todos los países funcionan igual. Se conecta con la parte 40, Cadena de suministro, distribución y ventas, y con Tipos de editorial: grande, independiente, universitaria, institucional, que detalla a los actores.
 
 **Evidencia:** Mapa de la cadena del libro con actores, funciones y flujo del dinero. · [Abrir la clase →](../classes/21/01/README.md)
 
 ### 02. Tipos de editorial: grande, independiente, universitaria, institucional
 
-¿En qué se diferencian las editoriales según su tamaño y finalidad? La clase compara grupos editoriales, sellos independientes, editoriales universitarias e institucionales por catálogo, financiación, velocidad, riesgo y relación con el autor. Un ejemplo: una novela literaria que encaja mejor en un sello independiente que en un gran grupo, y por qué. Cuesta no confundir tamaño con calidad. Se conecta con Panorama de la industria editorial, con Organigrama editorial y con la parte 28, Publicación científica y editorial académica.
+¿En qué se diferencian las editoriales según su tamaño y finalidad? La clase compara grupos editoriales, sellos independientes, editoriales universitarias e institucionales por catálogo, financiación, velocidad, riesgo y relación con el autor. Un ejemplo: una novela literaria que encaja mejor en un sello independiente que en un gran grupo, y por qué. Cuesta no confundir tamaño con calidad. Se conecta con Panorama de la industria editorial, con Organigrama editorial y con la parte 29, Publicación científica y editorial académica.
 
 **Evidencia:** Cuadro comparativo de cuatro editoriales reales por tipo, catálogo y criterio. · [Abrir la clase →](../classes/21/02/README.md)
 
@@ -115,7 +115,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 04. Editor/a y director/a editorial
 
-¿Quién define la identidad del catálogo y responde por él? La clase explica el papel del editor, que acompaña al autor y al texto, y del director editorial, que fija la línea, el presupuesto y las prioridades. Un ejemplo: un director que decide cerrar una colección porque no cumple objetivos mientras el editor defiende un título. Cuesta equilibrar criterio literario y viabilidad económica. Se conecta con Líneas y colecciones editoriales, con Catálogo: planificación y rotación y con la parte 38, Dirección y gerencia editorial.
+¿Quién define la identidad del catálogo y responde por él? La clase explica el papel del editor, que acompaña al autor y al texto, y del director editorial, que fija la línea, el presupuesto y las prioridades. Un ejemplo: un director que decide cerrar una colección porque no cumple objetivos mientras el editor defiende un título. Cuesta equilibrar criterio literario y viabilidad económica. Se conecta con Líneas y colecciones editoriales, con Catálogo: planificación y rotación y con la parte 39, Dirección y gerencia editorial.
 
 **Evidencia:** Descripción del puesto con responsabilidades, decisiones y entregas habituales. · [Abrir la clase →](../classes/21/04/README.md)
 
@@ -127,7 +127,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 06. Editor de producción y gestor de proyectos
 
-¿Quién hace que el libro llegue a tiempo y con la calidad pactada? La clase presenta al responsable de producción: pide presupuestos, coordina corrección, diseño e imprenta, vigila plazos y costes y controla las pruebas. Un ejemplo: la imprenta avisa de un retraso de papel y el responsable reordena el calendario. Cuesta mantener la coordinación cuando hay muchos libros en paralelo. Se conecta con Calendario de producción, con Dossier de producción de la parte 20 y con la parte 25, Tipografía, diseño y producción física.
+¿Quién hace que el libro llegue a tiempo y con la calidad pactada? La clase presenta al responsable de producción: pide presupuestos, coordina corrección, diseño e imprenta, vigila plazos y costes y controla las pruebas. Un ejemplo: la imprenta avisa de un retraso de papel y el responsable reordena el calendario. Cuesta mantener la coordinación cuando hay muchos libros en paralelo. Se conecta con Calendario de producción, con Dossier de producción de la parte 20 y con la parte 26, Tipografía, diseño y producción física.
 
 **Evidencia:** Hoja de seguimiento de producción de un título con hitos, costes y responsables. · [Abrir la clase →](../classes/21/06/README.md)
 
@@ -139,13 +139,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 08. Diseñador/a editorial y maquetador/a
 
-¿Quién da forma visual al libro y a la colección? La clase explica el trabajo de diseño de cubiertas, de interiores y de identidad de colección, y el de maquetación, que aplica el diseño a cada título con estilos y plantillas. Un ejemplo: una colección con una misma retícula y un esquema de color que la hace reconocible en la mesa de novedades. Cuesta distinguir creatividad de consistencia. Se conecta con Diseño de cubierta y Maquetación: mancha, márgenes y retícula de la parte 20, y con la parte 25.
+¿Quién da forma visual al libro y a la colección? La clase explica el trabajo de diseño de cubiertas, de interiores y de identidad de colección, y el de maquetación, que aplica el diseño a cada título con estilos y plantillas. Un ejemplo: una colección con una misma retícula y un esquema de color que la hace reconocible en la mesa de novedades. Cuesta distinguir creatividad de consistencia. Se conecta con Diseño de cubierta y Maquetación: mancha, márgenes y retícula de la parte 20, y con la parte 26.
 
 **Evidencia:** Resumen del encargo de diseño de una colección con elementos fijos y variables. · [Abrir la clase →](../classes/21/08/README.md)
 
 ### 09. Ilustrador/a y portadista
 
-¿Cómo se trabaja con quien crea las imágenes del libro? La clase trata el encargo de ilustración y de portada: briefing, referencias, boceto, rondas de cambio, formato de entrega y cesión de derechos, que depende de la ley aplicable. Un ejemplo: una ilustradora entrega tres bocetos, el editor elige uno y se pacta qué usos autoriza el contrato. Cuesta pactar por escrito el alcance de la cesión. Se conecta con Ilustraciones, figuras y permisos y Cubierta: briefing con el diseñador, de la parte 20, y con la parte 36.
+¿Cómo se trabaja con quien crea las imágenes del libro? La clase trata el encargo de ilustración y de portada: briefing, referencias, boceto, rondas de cambio, formato de entrega y cesión de derechos, que depende de la ley aplicable. Un ejemplo: una ilustradora entrega tres bocetos, el editor elige uno y se pacta qué usos autoriza el contrato. Cuesta pactar por escrito el alcance de la cesión. Se conecta con Ilustraciones, figuras y permisos y Cubierta: briefing con el diseñador, de la parte 20, y con la parte 37.
 
 **Evidencia:** Encargo de ilustración por escrito con alcance, plazos, rondas y cesión. · [Abrir la clase →](../classes/21/09/README.md)
 
@@ -157,25 +157,25 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 11. Traductor/a literario
 
-¿Qué papel cumple la persona que lleva una obra a otro idioma dentro de la editorial? La clase trata el encargo, la tarifa o el pago por palabra o por página según el pacto, los derechos del traductor, la consulta de dudas y la revisión conjunta. Un ejemplo: un traductor y un editor discuten cómo verter un juego de palabras sin perder el sentido. Cuesta reconocer la traducción como autoría y no como trámite. Se conecta con la parte 31, Localización, traducción e internacionalización, y con Responsable de derechos.
+¿Qué papel cumple la persona que lleva una obra a otro idioma dentro de la editorial? La clase trata el encargo, la tarifa o el pago por palabra o por página según el pacto, los derechos del traductor, la consulta de dudas y la revisión conjunta. Un ejemplo: un traductor y un editor discuten cómo verter un juego de palabras sin perder el sentido. Cuesta reconocer la traducción como autoría y no como trámite. Se conecta con la parte 32, Localización, traducción e internacionalización, y con Responsable de derechos.
 
 **Evidencia:** Hoja de encargo de traducción con alcance, plazos, derechos y gestión de dudas. · [Abrir la clase →](../classes/21/11/README.md)
 
 ### 12. Responsable de derechos
 
-¿Quién compra, vende y controla los derechos de las obras? La clase explica la gestión de derechos de traducción, de adaptaciones y de formatos, el seguimiento de contratos, plazos y reversiones, y la relación con agentes y ferias. Un ejemplo: la editorial vende los derechos de traducción de un título a otro país con una duración limitada. Cuesta llevar el control de qué derechos están disponibles y cuáles no. Se conecta con Contrato de edición, con la parte 36, Propiedad intelectual y derechos, y con Derechos y licencias subsidiarias, de la parte 22.
+¿Quién compra, vende y controla los derechos de las obras? La clase explica la gestión de derechos de traducción, de adaptaciones y de formatos, el seguimiento de contratos, plazos y reversiones, y la relación con agentes y ferias. Un ejemplo: la editorial vende los derechos de traducción de un título a otro país con una duración limitada. Cuesta llevar el control de qué derechos están disponibles y cuáles no. Se conecta con Contrato de edición, con la parte 37, Propiedad intelectual y derechos, y con Derechos y licencias subsidiarias, de la parte 22.
 
 **Evidencia:** Registro de derechos de tres títulos con territorio, idioma, plazo y estado. · [Abrir la clase →](../classes/21/12/README.md)
 
 ### 13. Responsable de marketing y comunicación
 
-¿Quién diseña cómo se da a conocer un libro? La clase presenta la planificación de lanzamiento: público objetivo, mensaje, materiales, calendario y medición, y la coordinación con ventas, prensa y redes. Un ejemplo: un plan de lanzamiento de un ensayo que comienza meses antes con materiales para libreros. Cuesta medir resultados sin prometer cifras. Se conecta con Responsable de ventas y distribución, con Prensa y relaciones públicas y con la parte 40, Marketing del libro y comunidad.
+¿Quién diseña cómo se da a conocer un libro? La clase presenta la planificación de lanzamiento: público objetivo, mensaje, materiales, calendario y medición, y la coordinación con ventas, prensa y redes. Un ejemplo: un plan de lanzamiento de un ensayo que comienza meses antes con materiales para libreros. Cuesta medir resultados sin prometer cifras. Se conecta con Responsable de ventas y distribución, con Prensa y relaciones públicas y con la parte 41, Marketing del libro y comunidad.
 
 **Evidencia:** Plan de lanzamiento de un título con público, mensajes, acciones y calendario. · [Abrir la clase →](../classes/21/13/README.md)
 
 ### 14. Responsable de ventas y distribución
 
-¿Cómo llega el libro a las librerías y qué se negocia? La clase explica la labor del equipo comercial: presentación de novedades a libreros, descuentos, condiciones de devolución, reposición y relación con el distribuidor. Un ejemplo: un vendedor decide qué títulos destacar en una reunión con una cadena de librerías. Cuesta entender que las condiciones comerciales cambian según el canal y el país. Se conecta con la parte 39, Cadena de suministro, distribución y ventas, y con Responsable de metadatos.
+¿Cómo llega el libro a las librerías y qué se negocia? La clase explica la labor del equipo comercial: presentación de novedades a libreros, descuentos, condiciones de devolución, reposición y relación con el distribuidor. Un ejemplo: un vendedor decide qué títulos destacar en una reunión con una cadena de librerías. Cuesta entender que las condiciones comerciales cambian según el canal y el país. Se conecta con la parte 40, Cadena de suministro, distribución y ventas, y con Responsable de metadatos.
 
 **Evidencia:** Ficha comercial de un título con canales, condiciones y argumentos de venta. · [Abrir la clase →](../classes/21/14/README.md)
 
@@ -187,19 +187,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 16. Community manager editorial
 
-¿Quién conversa con los lectores en nombre del sello? La clase describe el trabajo en redes y boletines: calendario de contenidos, tono, moderación, atención a lectores y coordinación con autores. Un ejemplo: una serie de publicaciones sobre el proceso de un libro que atrae a lectores antes del lanzamiento. Cuesta mantener una voz coherente sin dejar de ser útil. Se conecta con Responsable de marketing y comunicación, con la parte 40, Marketing del libro y comunidad, y con Relación con lectores y comunidad, de la parte 22.
+¿Quién conversa con los lectores en nombre del sello? La clase describe el trabajo en redes y boletines: calendario de contenidos, tono, moderación, atención a lectores y coordinación con autores. Un ejemplo: una serie de publicaciones sobre el proceso de un libro que atrae a lectores antes del lanzamiento. Cuesta mantener una voz coherente sin dejar de ser útil. Se conecta con Responsable de marketing y comunicación, con la parte 41, Marketing del libro y comunidad, y con Relación con lectores y comunidad, de la parte 22.
 
 **Evidencia:** Calendario de contenidos de un mes con tono, formatos y reglas de moderación. · [Abrir la clase →](../classes/21/16/README.md)
 
 ### 17. Responsable de metadatos
 
-¿Quién se asegura de que el libro esté bien descrito en todos los catálogos? La clase presenta las tareas: mantener la ficha, las categorías, las palabras clave, los identificadores y los envíos a distribuidores y tiendas, con control de calidad. Un ejemplo: corregir un subtítulo que difiere entre dos tiendas y que impide que se agrupen las ediciones. Cuesta mantener la coherencia cuando hay muchos canales. Se conecta con Ficha del libro y metadatos, de la parte 20, y con la parte 27, Metadatos, identificadores y descubribilidad.
+¿Quién se asegura de que el libro esté bien descrito en todos los catálogos? La clase presenta las tareas: mantener la ficha, las categorías, las palabras clave, los identificadores y los envíos a distribuidores y tiendas, con control de calidad. Un ejemplo: corregir un subtítulo que difiere entre dos tiendas y que impide que se agrupen las ediciones. Cuesta mantener la coherencia cuando hay muchos canales. Se conecta con Ficha del libro y metadatos, de la parte 20, y con la parte 28, Metadatos, identificadores y descubribilidad.
 
 **Evidencia:** Hoja de metadatos de un título validada contra la ficha oficial. · [Abrir la clase →](../classes/21/17/README.md)
 
 ### 18. Bibliotecario/a editorial y documentalista
 
-¿Quién conserva y organiza la memoria de la editorial? La clase trata el archivo de originales, contratos, pruebas y materiales gráficos, la catalogación del fondo propio, la consulta de fuentes para los editores y la preservación digital. Un ejemplo: localizar la versión definitiva de un título descatalogado para reeditarlo. Cuesta documentar mientras se trabaja y no cuando se necesita. Se conecta con la parte 30, Bibliotecología, catalogación y preservación, y con la parte 33, Investigación y documentación.
+¿Quién conserva y organiza la memoria de la editorial? La clase trata el archivo de originales, contratos, pruebas y materiales gráficos, la catalogación del fondo propio, la consulta de fuentes para los editores y la preservación digital. Un ejemplo: localizar la versión definitiva de un título descatalogado para reeditarlo. Cuesta documentar mientras se trabaja y no cuando se necesita. Se conecta con la parte 31, Bibliotecología, catalogación y preservación, y con la parte 34, Investigación y documentación.
 
 **Evidencia:** Plan de archivo editorial con estructura de carpetas, nombres y copias de seguridad. · [Abrir la clase →](../classes/21/18/README.md)
 
@@ -211,7 +211,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 20. Catálogo: planificación y rotación
 
-¿Cómo se decide cuántos libros publicar, cuándo y cuáles mantener vivos? La clase trata la planificación por temporadas, el equilibrio entre novedades y fondo, la rotación, las reimpresiones y el descatalogado. Un ejemplo: una editorial que concentra todas sus novedades en septiembre y satura a su equipo y a las librerías. Cuesta decidir con datos y no con entusiasmo. Se conecta con Líneas y colecciones editoriales, con Calendario de producción y con la parte 42, Datos, analítica y economía editorial.
+¿Cómo se decide cuántos libros publicar, cuándo y cuáles mantener vivos? La clase trata la planificación por temporadas, el equilibrio entre novedades y fondo, la rotación, las reimpresiones y el descatalogado. Un ejemplo: una editorial que concentra todas sus novedades en septiembre y satura a su equipo y a las librerías. Cuesta decidir con datos y no con entusiasmo. Se conecta con Líneas y colecciones editoriales, con Calendario de producción y con la parte 43, Datos, analítica y economía editorial.
 
 **Evidencia:** Plan de catálogo de dos temporadas con novedades, fondo y criterios de rotación. · [Abrir la clase →](../classes/21/20/README.md)
 
@@ -223,7 +223,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 22. Contrato de edición
 
-¿Qué se pacta entre autor y editorial cuando se acepta un libro? La clase lee un contrato tipo: objeto, derechos cedidos, territorio, duración, formatos, anticipo, porcentajes, obligaciones de publicar, reversión y rescisión. Un ejemplo: subrayar tres cláusulas que cambian mucho el valor del acuerdo y formular preguntas. Cuesta leer con atención lo que parece estándar. Lo jurídico depende de la ley aplicable y esto no es asesoría legal. Se conecta con Contratos: cláusulas clave, de la parte 22, y con la parte 36.
+¿Qué se pacta entre autor y editorial cuando se acepta un libro? La clase lee un contrato tipo: objeto, derechos cedidos, territorio, duración, formatos, anticipo, porcentajes, obligaciones de publicar, reversión y rescisión. Un ejemplo: subrayar tres cláusulas que cambian mucho el valor del acuerdo y formular preguntas. Cuesta leer con atención lo que parece estándar. Lo jurídico depende de la ley aplicable y esto no es asesoría legal. Se conecta con Contratos: cláusulas clave, de la parte 22, y con la parte 37.
 
 **Evidencia:** Contrato modelo anotado con cláusulas clave y preguntas para un profesional. · [Abrir la clase →](../classes/21/22/README.md)
 
@@ -241,19 +241,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 25. Edición de colecciones y series
 
-¿Qué cambia al editar un conjunto de libros y no un título aislado? La clase trata la coherencia entre volúmenes, la numeración, la reedición de obras completas, la gestión de autores múltiples y la continuidad de diseño. Un ejemplo: una serie de ensayos breves con la misma estructura de capítulos y un prólogo común. Cuesta mantener criterio y calendario cuando un volumen se retrasa. Se conecta con Líneas y colecciones editoriales, con Edición de coediciones y con la parte 29, Revistas y publicaciones seriadas.
+¿Qué cambia al editar un conjunto de libros y no un título aislado? La clase trata la coherencia entre volúmenes, la numeración, la reedición de obras completas, la gestión de autores múltiples y la continuidad de diseño. Un ejemplo: una serie de ensayos breves con la misma estructura de capítulos y un prólogo común. Cuesta mantener criterio y calendario cuando un volumen se retrasa. Se conecta con Líneas y colecciones editoriales, con Edición de coediciones y con la parte 30, Revistas y publicaciones seriadas.
 
 **Evidencia:** Manual de serie con reglas de diseño, estructura, numeración y calendario. · [Abrir la clase →](../classes/21/25/README.md)
 
 ### 26. Edición de coediciones
 
-¿Cómo se publica un libro entre dos o más editoriales? La clase explica los motivos, como compartir costes o llegar a otros mercados, y lo que debe quedar escrito: reparto de costes, ingresos, derechos, identificadores, créditos y responsable de cada tarea. Un ejemplo: dos sellos de países distintos que imprimen una edición común con portadas propias. Cuesta definir quién decide en caso de desacuerdo. Se conecta con Contrato de edición, con Responsable de derechos y con la parte 31, Localización, traducción e internacionalización.
+¿Cómo se publica un libro entre dos o más editoriales? La clase explica los motivos, como compartir costes o llegar a otros mercados, y lo que debe quedar escrito: reparto de costes, ingresos, derechos, identificadores, créditos y responsable de cada tarea. Un ejemplo: dos sellos de países distintos que imprimen una edición común con portadas propias. Cuesta definir quién decide en caso de desacuerdo. Se conecta con Contrato de edición, con Responsable de derechos y con la parte 32, Localización, traducción e internacionalización.
 
 **Evidencia:** Acuerdo de coedición modelo con reparto de tareas, costes, derechos y créditos. · [Abrir la clase →](../classes/21/26/README.md)
 
 ### 27. Cultura de equipo y comunicación editorial
 
-¿Cómo trabajan juntas personas con funciones y tiempos distintos? La clase trata reuniones útiles, canales de comunicación, documentación de decisiones, gestión de conflictos entre criterio editorial y comercial, y retroalimentación respetuosa. Un ejemplo: una reunión semanal de veinte minutos que reemplaza una cadena de correos confusos. Cuesta que las decisiones queden escritas. Se conecta con Organigrama editorial, con la parte 38, Dirección y gerencia editorial, y con Gestión de proyectos editoriales: Notion, Trello, Airtable, de la parte 24.
+¿Cómo trabajan juntas personas con funciones y tiempos distintos? La clase trata reuniones útiles, canales de comunicación, documentación de decisiones, gestión de conflictos entre criterio editorial y comercial, y retroalimentación respetuosa. Un ejemplo: una reunión semanal de veinte minutos que reemplaza una cadena de correos confusos. Cuesta que las decisiones queden escritas. Se conecta con Organigrama editorial, con la parte 39, Dirección y gerencia editorial, y con Gestión de proyectos editoriales: Notion, Trello, Airtable, de la parte 25.
 
 **Evidencia:** Guía de comunicación del equipo con canales, reuniones, actas y escalado. · [Abrir la clase →](../classes/21/27/README.md)
 
@@ -425,7 +425,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 20 Construcción integral de un libro](20-construccion-integral-de-un-libro.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [22 Autor profesional y negocio →](22-autor-profesional-y-negocio.md)**
+**[← 20 Construcción integral de un libro](20-construccion-integral-de-un-libro.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [22 Autor profesional y negocio →](22-autor-profesional-y-negocio.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

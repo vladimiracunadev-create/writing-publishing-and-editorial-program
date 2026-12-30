@@ -1,401 +1,415 @@
 <div align="center">
 
-# 📗 Clase 38.10 — Gestión de proveedores: imprentas, diseño, traducción
+# 📗 Clase 38.10 — Gestión de inventario y devoluciones
 
-**Bloque 38 · Dirección y gerencia editorial · clase 10 de 22**
+**Bloque 38 · La editorial como empresa · clase 10 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.09](../../38/09/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.11 →](../../38/11/README.md)**
+**[← Clase 38.09](../../38/09/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.11 →](../../38/11/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En el bloque de la editorial como empresa viste cómo contratar freelancers y proveedores. En este bloque aprendiste a negociar. Ahora mirarás a los proveedores como parte estable de la capacidad de la casa: imprentas, estudios de diseño, traductoras, correctoras externas, ilustradores, servicios digitales. Sin ellos no hay libro, y por eso su calidad, plazos y condiciones son asunto de dirección.
+En la proyección de caja viste que las devoluciones reducen y retrasan los cobros, y en el presupuesto que una novedad puede vender menos de lo previsto. Ahora mirarás lo que queda: los libros guardados en bodega, los que están en librerías y los que vuelven. Necesitas tus hojas de costos, de reparto y el presupuesto.
 
-El caso es Puerto Aldaba, editorial inventada. Imprime casi todo en un taller que este año ha entregado tarde tres veces, con lotes de color irregular. La traducción de sus ensayos depende de una sola persona, excelente y muy ocupada. El diseño de colección lo lleva un estudio que nunca firmó nada sobre los archivos. Inés Barahona, gerente, no quiere romper relaciones ni seguir a ciegas. Todo el caso y las cifras son ficticios.
+El caso es Editorial Arrayán, ficticia, al cierre de un año. Todas las cifras son inventadas, en unidades monetarias (um). Tomás Rey lleva el registro de existencias y la editora Inés Valdés decide qué hacer con cada título.
 
-El artefacto es `registro-proveedores.md`: registro con evaluación, condiciones pactadas y una alternativa para cada servicio crítico.
-
-Prepara una lista de proveedores, reales o inventados, con lo que sepas de plazos, costos y problemas. No incluyas datos personales que no necesites.
+Vas a producir `inventario.md`: un informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y una decisión por título. No necesitas un sistema especializado; con una hoja de cálculo y disciplina basta para una casa pequeña.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Calificar proveedores con criterios adecuados a cada servicio.
-2. Escribir una especificación que permita comparar ofertas.
-3. Acordar niveles de servicio medibles y qué pasa si no se cumplen.
-4. Evaluar desempeño con datos y conversación.
-5. Identificar dependencias críticas y preparar alternativas.
-6. Pactar derechos, archivos, confidencialidad y datos.
-7. Sustituir un proveedor sin perder continuidad.
+1. Contar las existencias reales por ubicación y explicar las diferencias.
+2. Calcular rotación y meses de stock de cada título.
+3. Distinguir venta firme de consignación y registrar cada una correctamente.
+4. Estimar una provisión de devoluciones y revisarla con datos.
+5. Decidir qué hacer con ejemplares de baja venta comparando costo y alternativas.
+6. Redactar un informe de inventario que permita actuar.
 
 ## Por qué importa
 
-Un libro con una imprenta que se atrasa pierde su fecha y, con ella, la campaña y el espacio en librerías. Una traducción apresurada daña la obra y la reputación. Un archivo de diseño que no te pertenece convierte una reimpresión en una negociación. Los proveedores no son un detalle de compras: fijan lo que la casa puede prometer.
+Los libros en bodega no son un tesoro inmóvil: ocupan espacio, requieren cuidado, pueden dañarse y representan dinero que no se puede usar. Los libros en librerías tampoco son dinero hasta que se venden y se liquidan. Y los que vuelven pueden cambiar las cuentas de un año que parecía bueno.
 
-A la vez, tratarlos solo como costo trae problemas. Quien se siente exprimido entrega a otros primero, baja la calidad o se va. Exigir y cuidar no son contrarios.
+Una editorial que no mira su inventario descubre tarde que reimprimió lo que ya tenía, que dejó sin existencias un título que se pedía o que contó como ingreso libros que regresaron. Mirarlo cada cierto tiempo permite decidir con datos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Calificación | Criterios previos al encargo | Evita elegir solo por precio |
-| Oferta comparable | Misma especificación | Permite comparar de verdad |
-| Nivel de servicio | Metas medibles y consecuencias | Vuelve exigible lo acordado |
-| Evaluación | Registro de hechos | Sustenta decisiones |
-| Dependencia | Alternativa probada | Protege la continuidad |
-| Derechos y datos | Cláusulas sobre archivos e información | Evita pérdidas y filtraciones |
+| Existencias | Ejemplares por ubicación | Sin conteo no hay decisión |
+| Rotación | Ventas respecto del stock | Muestra qué se mueve |
+| Consignación | Entrega que se paga al vender | No es ingreso hasta liquidar |
+| Provisión | Estimación de lo que volverá | Evita sobreestimar el resultado |
+| Liquidación de stock | Decisión sobre sobrantes | Libera espacio y capital |
 
 ## La idea, paso a paso
 
-### Qué es un proveedor crítico
+### Qué es el inventario
 
-Un **proveedor crítico** es aquel cuyo fallo detendría o dañaría seriamente la publicación y que no puede sustituirse a tiempo. La criticidad no depende del monto. Una traductora que cobra poco comparada con la imprenta puede ser más crítica si solo ella domina la combinación de lengua y tema.
+El **inventario** son los ejemplares que la editorial posee y no ha vendido definitivamente, además de, en su caso, materiales y obras en curso. Para nuestro propósito, lo importante son los libros terminados: en la bodega propia, en la distribuidora, en consignación en librerías, en préstamo a ferias o en poder de vendedores.
 
-Para cada servicio pregunta: ¿qué pasa si falla mañana?, ¿cuánto tardaría en tener otro?, ¿cuánto costaría la diferencia?, ¿qué conocimiento solo está en esa relación?
+El primer trabajo es saber dónde están. Un número total sin ubicación no sirve: 400 ejemplares repartidos en veinte librerías no son lo mismo que 400 en tu estantería.
 
-![Cuatro cuadrantes que cruzan la criticidad de un servicio con la disponibilidad de alternativas para decidir cuánto protegerlo](../../../assets/diagramas/clases/38-10-2.svg)
+### El conteo y la conciliación
 
-La matriz ayuda a repartir el esfuerzo: no se protege igual la impresión que la compra de papelería. Lo que sostiene es que la alternativa importa tanto como la criticidad. Deja de valer si las alternativas se anotan sin haberlas probado; un nombre en una lista no es capacidad.
+Cada periodo conviene hacer un **conteo físico** de lo que está en tu poder y compararlo con los registros. Lo que no coincide se investiga: un envío sin anotar, un daño, una pérdida o un error de conteo.
 
-### Comprar, contratar o hacer en casa
+La **conciliación** de un título se puede escribir así: tirada impresa, más reimpresiones, menos vendidos, menos entregados sin cargo, menos destruidos o donados, debe igualar las existencias más lo que está en manos de terceros. Si queda una diferencia, se documenta.
 
-Antes de buscar proveedor conviene preguntar si el trabajo debe salir. Hacerlo dentro da control y conserva conocimiento, pero exige capacidad permanente. Comprarlo fuera da flexibilidad y acceso a especialidades, pero añade coordinación y dependencia. La respuesta depende del volumen, de su regularidad, de lo central que sea para la identidad de la casa y de lo que cuesta supervisarlo.
+**Ejemplo.** De 1.000 ejemplares del ensayo: 430 vendidos confirmados, 40 de cortesía, 6 dañados, 200 en librerías en consignación y 320 en bodega. Suman 996. Faltan 4. Puede ser un envío sin registrar; se revisa antes de cerrar.
 
-Un ejemplo inventado: Puerto Aldaba publica cuatro libros ilustrados al año. Contratar una ilustradora en plantilla dejaría meses sin encargos; trabajar con colaboradoras externas elegidas por proyecto es razonable. En cambio, la corrección de pruebas de ensayo llega todo el año y define la calidad que la casa promete; ahí tiene sentido tener capacidad propia y usar externos en los picos.
+### El recorrido del ejemplar
 
-Lo que no se puede externalizar es la responsabilidad. Aunque una traductora entregue el texto y una imprenta los ejemplares, la casa responde ante el lector y ante el autor por lo que publica. Por eso todo encargo externo necesita alguien dentro que sepa revisarlo.
+![Secuencia del recorrido de un ejemplar: imprenta, bodega, envío a librería, venta o devolución, revisión y destino final](../../../assets/diagramas/clases/38-10-1.svg)
 
-### Criterios para calificar
+La secuencia muestra que el ejemplar cambia de estado varias veces antes de generar un ingreso definitivo. La conclusión es que entregar no es vender y que el inventario se extiende hasta las librerías. La secuencia deja de valer en la venta directa, donde la venta ocurre al entregar, salvo devoluciones del comprador según la ley aplicable.
 
-Antes del primer encargo, define qué se mirará. Para imprenta: especificaciones posibles, muestras, plazos habituales, control de color, capacidad de reimpresión rápida, gestión de reclamaciones, condiciones de transporte, certificaciones si importan para tu casa, como las de origen responsable del papel, y estabilidad. Para traducción: combinación de lenguas, conocimiento del tema, muestras, disponibilidad y método de revisión. Para diseño: portafolio pertinente, comprensión del libro, entrega de archivos editables, accesibilidad.
+### Cuánto cuesta guardar
 
-Pon criterios **mínimos** que excluyen y criterios que **puntúan**. Un proveedor barato que no cumple un mínimo no compite. Comprueba referencias con consentimiento y preguntas concretas sobre hechos.
+Guardar libros tiene costos visibles e invisibles. Visibles: arriendo del espacio o tarifa de almacenamiento, seguro, transporte entre lugares. Invisibles: el capital que está en esos ejemplares y no se puede usar en otro proyecto, el deterioro por humedad o luz, las horas de contar y ordenar.
 
-### Criterios según el oficio
+Para estimarlo, suma el costo del espacio y lo que valoras el capital inmovilizado. Si 600 ejemplares con costo de 2,40 um cada uno representan 1.440 um, y el dinero te cuesta un 1 % mensual, son unas 14 um al mes solo en capital, además del espacio. Con esos números, un libro que no se mueve deja de ser gratis.
 
-No sirve la misma lista para todos. Para una correctora externa importa la norma que domina, su trato con la voz del autor, cómo formula consultas y si puede absorber cambios de calendario. Para una ilustradora, si su lenguaje visual encaja con el libro, cómo maneja bocetos y correcciones, qué usos cede y en qué condiciones. Para un servicio digital de distribución o metadatos, qué formatos admite, cómo exporta tus datos si te vas, con qué frecuencia actualiza y quién atiende un fallo un viernes.
+### Rotación y meses de stock
 
-Escribe los criterios como preguntas que se puedan contestar con evidencia. «¿Es bueno?» no sirve. «¿Entregó los dos últimos encargos en la fecha acordada?», «¿marca las dudas en lugar de resolverlas sin avisar?», «¿puede entregar un archivo con estilos aplicados?» sí.
+La **rotación** mide cuántas veces se vende y repone el stock en un periodo. Se calcula, en unidades, dividiendo lo vendido en un año por el stock promedio. Si vendiste 600 y el stock promedio fue 400, la rotación es 1,5.
 
-Ten cuidado con los criterios que excluyen sin motivo. Exigir diez años de experiencia o una sede en tu ciudad puede dejar fuera a personas capaces y reducir las alternativas que necesitas tener.
+Los **meses de stock** responden algo más directo: con las ventas actuales, ¿cuántos meses duran las existencias? Stock dividido por venta mensual promedio. Si quedan 320 y se venden 20 al mes, hay 16 meses.
 
-### La visita y la conversación previa
+Ambas cifras son promedios y pueden engañar. Un libro que se vende casi todo en diciembre tiene un promedio anual que no sirve para julio. Mira el ritmo de los últimos meses y el mismo periodo del año anterior.
 
-Una oferta escrita no muestra cómo se trabaja. Cuando el encargo es relevante, visita el taller o mantén una conversación larga con quien hará el trabajo. Pregunta cómo se recibe un archivo, quién lo revisa, qué ocurre si falta una fuente, cómo se planifica la máquina y quién avisa de un retraso. Pide ver ejemplares de trabajos parecidos y pregunta qué salió mal en alguno y cómo lo resolvieron.
+### Ejemplares inmovilizados
 
-Las respuestas sinceras sobre errores son buena señal. Un proveedor que asegura que nunca se atrasa quizá no mide o no lo dirá cuando pase. Observa también si hace preguntas sobre tu libro: quien pregunta por el uso, el público o la encuadernación está pensando en el resultado y no solo en la cotización.
+Llamaremos **inmovilizados** a los ejemplares que, al ritmo actual, no se venderán en un plazo que la casa considera razonable. El plazo es una decisión: 18 meses, 24 meses u otro. Fíjalo y aplícalo a todos, con excepciones escritas.
 
-Si trabajas a distancia, sustituye la visita por muestras físicas y una videollamada. No apruebes color ni papel a partir de fotografías.
+Para Arrayán, con plazo de 24 meses: si un título tiene 500 ejemplares y vende 10 al mes, en 24 meses saldrán 240; 260 quedan inmovilizados. A 2,40 de costo, son 624 um.
 
-### La especificación
+### Consignación y venta firme
 
-Para comparar precios necesitas pedir lo mismo. Una **especificación** de impresión incluye formato, número de páginas, tintas, papel interior y de cubierta con gramaje, encuadernación, acabados, tirada y tiradas alternativas, fecha de entrega de archivos y de ejemplares, lugar de entrega, embalaje y pruebas previstas. Para traducción: extensión contada de forma definida, plazo, entregas parciales, estilo, glosario, revisión incluida y formato del archivo.
+En la **consignación**, la librería recibe los libros y paga solo los que venda, devolviendo los demás en las condiciones acordadas. En la **venta firme**, paga lo que compra, con o sin derecho a devolución según lo pactado.
 
-Cuando cambian las condiciones, se reemite la especificación. Muchas «diferencias de precio» son diferencias de lo que cada uno entendió.
+![Comparación entre venta firme, donde el comprador paga, y consignación, donde se paga solo lo vendido y el resto vuelve](../../../assets/diagramas/clases/38-10-3.svg)
 
-### La especificación para servicios intelectuales
+La comparación muestra cuándo nace el ingreso en cada caso. En consignación, contar la entrega como venta infla el resultado. La figura deja de valer en acuerdos híbridos, como venta firme con derecho de devolución, que en la práctica se comportan como una venta con riesgo de retorno. Los términos dependen de cada acuerdo y la ley aplicable.
 
-En corrección, traducción o diseño, la especificación define un resultado menos medible que en imprenta, y por eso necesita ejemplos. Di qué nivel de intervención esperas: corregir erratas, mejorar estilo o revisar estructura son trabajos distintos con precios y plazos distintos. Muestra una página corregida como te gustaría recibirla.
+**Contraejemplo.** En diciembre, Arrayán entrega 300 ejemplares en consignación y anota 300 × 5,40 = 1.620 um como ingreso del año. En marzo vuelven 180. El año anterior queda con un resultado que no existió y la caja nunca recibió ese dinero.
 
-Define cómo se cuenta la extensión, por palabras, caracteres o páginas normalizadas, porque la diferencia cambia el importe. Indica qué pasa si el texto crece o si llega con cambios después de empezado. Establece un formato de entrega con control de cambios cuando corresponda y una ronda de consultas con fecha.
+Para registrar bien, lleva una cuenta de consignación por librería: entregados, vendidos informados, devueltos, saldo en tienda y fecha del último informe. Pide informes periódicos y reclama los atrasados.
 
-Para diseño, separa la propuesta creativa de la adaptación a cada título. Un sistema de colección se paga y se cede de una manera; cada portada, de otra. Di cuántas propuestas y rondas entran en el precio.
+### Provisión de devoluciones
 
-### Pedir y comparar ofertas
+Una **provisión** es una estimación de algo probable que todavía no ha ocurrido, y que se resta del resultado para no sobreestimarlo. En devoluciones, se estima qué parte de lo vendido con derecho a retorno volverá.
 
-Pide al menos dos o tres cuando el monto o el riesgo lo justifiquen. Da el mismo plazo y la misma información. No compartas el precio de uno con otro para presionar; y no pidas ofertas cuando ya decidiste, porque consumes el tiempo de quienes responden.
+Se calcula con la experiencia propia: devueltos entre colocados en periodos anteriores, por tipo de título y canal. Sin experiencia, se usa un supuesto prudente declarado. Si las ventas con posibilidad de devolución son 3.000 um y esperas un 20 %, provisionas 600. Cuando llega la devolución real, se ajusta.
 
-Compara en una tabla con **costo total**, no solo precio de fabricación: transporte, pruebas, embalaje, costo de corregir un defecto, tiempo de supervisión y condiciones de pago. Lee la vigencia de cada oferta. Los precios del papel y la energía cambian; no supongas que la cotización de hace seis meses vale hoy.
+**Ejemplo.** Arrayán colocó novedades por 5.000 um en noviembre y diciembre. Históricamente volvió un 18 % de lo de esa temporada. Provisiona 900. En marzo vuelven 700; la diferencia de 200 mejora el periodo en que se conoce.
 
-### Encargar bien
+El tratamiento contable de las ventas con derecho de devolución y del inventario está regulado en las normas que aplique cada empresa. La NIIF 15 trata el ingreso de contratos con clientes, incluyendo importes variables, y la NIC 2 mide los inventarios al menor entre costo y valor neto realizable. Tu informe de gestión usa la misma prudencia, pero el registro legal lo define quien lleva la contabilidad.
 
-Muchos fallos atribuidos al proveedor empiezan en el encargo. Un pedido completo dice qué se entrega, con qué especificación, para cuándo, por qué canal, quién aprueba, cuántas rondas de cambios incluye el precio y qué se hace con los cambios que excedan. Envíalo por escrito y pide confirmación.
+### El valor de lo que queda
 
-Define un solo interlocutor por encargo. Si la diseñadora recibe instrucciones de la editora, de comercial y del autor, elegirá la última y alguien quedará descontento. Los comentarios se reúnen, se resuelven las contradicciones dentro de la casa y salen en un documento.
+El inventario no vale lo que dice su precio de tapa. Como máximo vale lo que costó producirlo, y menos si no se podrá vender a un precio que cubra ese costo y los gastos de venta. Si el libro está dañado o desactualizado, el valor baja. Reconocerlo a tiempo evita una contabilidad que muestra riqueza donde hay cajas.
 
-Para traducciones, entrega el glosario de la colección, las obras citadas que tengan traducción establecida, las dudas previsibles sobre nombres propios y el criterio sobre notas. Para impresión, los archivos con la lista de comprobación cumplida: fuentes incluidas, resolución suficiente, márgenes de corte y perfil de color acordado.
+### Decidir qué hacer con lo que no se mueve
 
-### La prueba
+Cada título inmovilizado tiene varias salidas. **Mantener**, si hay un motivo de demanda futura. **Promover**, con ferias, presentaciones o propuestas a escuelas. **Rebajar**, cuando la ley y los acuerdos lo permiten. **Vender en lote** a un librero de saldos. **Donar** a bibliotecas u organizaciones, que puede tener beneficios o requisitos según la ley. **Reciclar o destruir**, cuando no hay otra opción. **Ofrecer al autor**, si el contrato lo prevé.
 
-Antes de entregar lo importante, encarga algo acotado: una pequeña tirada de un título de fondo, un capítulo de traducción pagado, una doble página de maqueta. La prueba muestra la comunicación, los plazos y el trato de errores, que no aparecen en la oferta. Paga la prueba.
+![Cuadrantes que cruzan rotación alta o baja con existencias altas o bajas para decidir reimprimir, mantener, promover o liquidar](../../../assets/diagramas/clases/38-10-2.svg)
 
-### Acordar niveles de servicio
+La matriz cruza rotación y cantidad de existencias. Indica la primera dirección para cada caso. Deja de valer cuando hay razones no comerciales, como mantener disponible una obra de misión; entonces la decisión incluye el costo de esa permanencia.
 
-Un **nivel de servicio** es una meta medible sobre lo que se entrega: por ejemplo, entrega en los días hábiles acordados desde la aprobación de pruebas, o devolución de consultas en dos días. Incluye cómo se mide, qué tolerancia hay, cómo se avisa de un atraso y qué ocurre si se incumple: repetir sin costo, ajuste de precio, derecho a cancelar.
+La comparación justa entre opciones considera cuánto ingresa cada una, cuánto cuesta y qué efecto tiene en la reputación y en las relaciones. Liquidar en lote a 1 um puede ser mejor que guardar dos años un libro que no se venderá.
 
-No fijes metas que no puedas medir ni consecuencias que no vayas a aplicar. Recuerda que también tienes obligaciones: entregar archivos en fecha, aprobar pruebas, pagar en plazo. Un atraso propio cambia los compromisos del proveedor.
+### Reimprimir o dejar agotar
 
-### Qué hacer cuando algo sale mal
+Antes de reimprimir, compara ritmo de venta, costo de la nueva tirada y si el libro cumple una función. La impresión digital en tiradas cortas reduce el riesgo. Anota el **punto de reposición**: el nivel de existencias en que hay que decidir, teniendo en cuenta cuánto tarda la imprenta. Si vende 20 al mes y la imprenta tarda dos meses, con 60 ya conviene decidir.
 
-Ante un defecto, documenta antes de discutir: número de ejemplares afectados, fotos, cajas, fecha de recepción. Aparta los ejemplares y avisa dentro del plazo pactado, por escrito. Pregunta primero qué solución es posible: reimpresión, corrección parcial, descuento, y en qué fecha. Si la campaña ya está fijada, prioriza que el lector reciba libros correctos sobre la discusión de culpas.
+### Controles sencillos
 
-Si el fallo viene de un archivo que aprobaste, asume tu parte. La aprobación de pruebas suele trasladar a la editorial los errores visibles que no marcó, según lo pactado. Revisa las pruebas con calma y con una persona que no haya visto la maqueta, y no las apruebes bajo presión de fecha sin leerlas.
+Un registro fiable necesita reglas simples: cada salida se anota el mismo día, cada devolución se revisa al llegar y se clasifica como vendible o dañada, cada envío a feria se registra con quién y cuándo vuelve. Un responsable y una revisión mensual bastan para una casa pequeña. Sin reglas, el mejor sistema se llena de errores.
 
-En una traducción con problemas, no encargues una reescritura en silencio. Comparte ejemplos, acuerda criterios y ofrece la posibilidad de corregir. Cambiar un texto traducido sin que su autora lo sepa puede afectar derechos morales en muchos países.
+### Registrar movimientos sin perder el hilo
 
-### Planificar con el proveedor
+El inventario de una casa pequeña se mantiene con un libro de movimientos: cada línea dice la fecha, el título, la cantidad, el origen, el destino y el motivo. Con eso se reconstruye cualquier saldo. Las cantidades en poder de cada librería o distribuidor son solo sumas de movimientos.
 
-Los proveedores buenos se llenan. Si la imprenta sabe en enero cuántos títulos esperas cada mes, puede reservar turnos y comprar papel; si se entera dos semanas antes, te pondrá detrás de otros. Comparte un calendario estimado, marca los meses con más carga y distingue lo confirmado de lo previsto. Actualízalo cuando cambie, también para anunciar que no llegarás.
+Conviene usar un conjunto cerrado de motivos, como producción, venta firme, envío en consignación, venta informada en consignación, devolución vendible, devolución dañada, cortesía, muestra, donación y baja. Si cada persona escribe el motivo a su manera, la hoja no se puede resumir. Un desplegable basta.
 
-Pide a cambio su calendario de cierres, vacaciones, mantenimientos y fechas límite para pedidos antes de temporadas de alta demanda. Incorpóralos al calendario de la casa. Muchos atrasos se anuncian con meses de antelación a quien pregunta.
+Anota también quién hace el movimiento cuando la mercadería cambia de manos. Una caja que sale a una feria con una colaboradora y vuelve a medias, sin registro, es el origen habitual de las diferencias que aparecen en el conteo. El registro no es desconfianza: es que dos personas no recuerdan igual.
 
-Acuerden una forma de avisar de problemas. El proveedor debe poder decir «no llego» sin temor a perder la relación por una sola vez, porque la alternativa es que lo calle hasta el último día.
+### Estimar la devolución sin historia propia
 
-### Calidad en la imprenta
+Cuando no hay datos, se parte de un supuesto, se dice que lo es y se corrige pronto. Puedes preguntar a la distribuidora cómo se comporta el tipo de libro, mirar lo que ocurre con libros similares que conozcas de primera mano y distinguir entre temporada y género. Un libro de regalo de temporada suele volver más que un título de fondo que las librerías piden según su venta.
 
-La calidad se define antes. Acuerda pruebas de color, muestra de papel, tolerancias de corte y encuadernación y cómo se revisan los ejemplares al recibir. Haz un control por muestreo: abre ejemplares de varias cajas, revisa lomo, páginas, color y acabado. Documenta con fotos y avisa dentro del plazo de reclamación que fije el acuerdo.
+Usa un porcentaje para cada combinación relevante y no uno solo para todo. Las primeras cifras serán gruesas; en dos o tres temporadas tendrás las tuyas. Registra junto al porcentaje la fecha y la fuente, y cambia la provisión cuando la realidad difiera. Una provisión que nunca se revisa termina siendo un número de adorno.
 
-El color nunca será idéntico entre pantalla y papel. Lo que puedes exigir es correspondencia con la prueba aprobada dentro de la tolerancia pactada.
+### La liquidación de la distribuidora
 
-### Entrega y recepción
+La distribuidora suele enviar un informe con envíos, ventas, devoluciones, descuentos, comisiones y el monto a pagar. Ese informe es la fuente principal del inventario de terceros y conviene compararlo con tus registros cada vez.
 
-La recepción es el último punto donde un defecto todavía se puede corregir antes de llegar al lector. Define quién recibe, qué comprueba y en cuántos días. Cuenta cajas y ejemplares contra el albarán, abre una muestra repartida en distintos lotes y compara con la prueba aprobada. Anota lo que ves, aunque parezca menor: tres defectos menores repetidos son un patrón.
+Comprueba cuatro cosas: que las cantidades enviadas coincidan con tus guías, que las devoluciones correspondan a las cajas que recibiste, que el descuento aplicado sea el pactado y que no aparezcan cargos sin explicación. Si algo no cuadra, pregunta por escrito y dentro del plazo que fije el acuerdo, porque los plazos para reclamar pueden ser cortos. Anota la diferencia como pendiente y no la borres para que la hoja cuadre.
 
-En servicios intelectuales, la recepción es una revisión de muestra. Lee algunas páginas de la traducción o de la corrección apenas lleguen, no la semana de imprenta. Devuelve comentarios pronto y concretos, con ejemplos. Si la calidad no alcanza, habrá tiempo de corregirlo.
+### Los ejemplares dañados
 
-### Servicios digitales y dependencia de plataforma
+Los libros que vuelven no siempre vuelven como salieron. Puede haber cubiertas dobladas, etiquetas pegadas, humedad o marcas. Decide de antemano qué es vendible a precio completo, qué puede ofrecerse rebajado o como segunda calidad, según las reglas aplicables, y qué no se recupera. Revisa cada devolución al llegar; si las cajas esperan meses sin abrirse, los daños se descubren cuando ya no se puede reclamar.
 
-Parte de los proveedores de una editorial son hoy servicios en línea: gestión de metadatos, distribución digital, almacenamiento de archivos, herramientas de colaboración. Su criticidad se ve el día que no funcionan o que cambian de condiciones. Antes de depender de uno, pregunta cómo se exportan tus datos y en qué formato, qué pasa con los archivos si cancelas, con cuánto aviso pueden cambiar precios o términos y quién tiene las credenciales de la cuenta.
+La tasa de daño es un dato útil. Si un título vuelve dañado con frecuencia, puede que el acabado, el embalaje o la manipulación necesiten cambiar. Ese aprendizaje se traduce en la especificación de la siguiente tirada.
 
-La cuenta debe pertenecer a la casa y no a una persona. Si la creó alguien con su correo personal, traspásala cuanto antes y guarda los accesos en un sistema que permita a otra persona autorizada entrar en una emergencia. Las condiciones de cada servicio cambian, así que verifica las vigentes antes de afirmar qué permiten.
+### Inventario y calendario
 
-### Derechos, archivos y confidencialidad
+El stock no se mira solo al final del año. Antes de planificar una novedad, pregunta cuánto queda de la colección y de los libros anteriores del mismo autor: una novedad puede reactivar el fondo, pero si no hay existencias, esa venta se pierde. Antes de una feria, separa los ejemplares que irán y compruébalos al volver. Antes de una campaña escolar, mira si el tiraje de reposición llega a tiempo.
 
-Aclara quién es titular de cada creación y qué se te cede o licencia: portada, ilustraciones, tipografías, fotografías, maquetas, traducción. Pide los archivos finales y editables y sus recursos cuando se haya pactado; una tipografía puede tener licencia que no permite transferirla. Sin acuerdo escrito, puede que no tengas los derechos que supones. Depende de la ley y del contrato; no es asesoría legal.
+También conviene mirar el inventario antes de fijar la tirada siguiente. Si tres títulos de la misma línea tienen dos años de existencias, la tirada de la siguiente debería ser menor, y la diferencia en el costo unitario no justifica repetir el exceso.
 
-Un manuscrito inédito es confidencial. Incluye cómo se transmite, quién accede, si se puede subcontratar y si se prohíbe usar el contenido para entrenar herramientas de IA. Si el proveedor trata datos personales, revisa obligaciones de protección de datos.
+### El costo de oportunidad
 
-### Precio y condiciones: qué negociar
+El **costo de oportunidad** es lo que dejas de hacer con un recurso por tenerlo en otra cosa. El dinero invertido en 480 ejemplares que venden 10 al mes no está disponible para la corrección del próximo libro ni para cubrir el valle de septiembre. El espacio tampoco. No aparece en ninguna factura, pero influye en las decisiones.
 
-Con un proveedor habitual hay más variables que la tarifa. Volumen anual estimado, calendario reservado, prioridad en reimpresiones, precio mantenido durante un periodo, almacenaje, pagos escalonados. Ofrecer previsibilidad, como compartir el calendario con meses de antelación, suele valer para ambas partes y cuesta poco.
+Una forma honesta de compararlo es preguntar: si hoy tuviera ese dinero en la cuenta, ¿volvería a gastarlo en estos ejemplares? Si la respuesta es no, sostenerlos es una decisión que conviene defender con otra razón, como el valor de la obra o un convenio.
 
-No prometas volumen que no tienes. Si el precio se calculó sobre doce títulos y encargas seis, la confianza se resiente y puede haber ajustes previstos en el acuerdo. Revisa también qué pasa cuando sube un insumo: un mecanismo de aviso y revisión pactado es mejor que una sorpresa en la factura.
+### Informar con honestidad al autor
 
-### Condiciones de pago y trato justo
+El inventario también es información para el autor. Si quedan muchos ejemplares, la casa puede conversar sobre actividades de promoción o sobre la compra a precio reducido si el contrato la prevé. Si el título se descataloga, el autor debe saberlo y conocer sus opciones, según lo pactado y la ley. No presentes la compra de sobrantes como una oportunidad que el autor no puede rechazar, ni condiciones otros pagos a que compre.
 
-Paga en plazo. El pago tardío traslada el riesgo de la casa a quien menos puede soportarlo, y puede incumplir normas sobre plazos de pago en tu país. Si prevés un atraso, avisa antes y acuerda.
+### Lo que el informe debe decir
 
-Con traductores e ilustradores, trata el reconocimiento de autoría y créditos como parte de las condiciones. Sus derechos pueden tener reglas específicas.
+Un informe de inventario útil cabe en una o dos páginas. Empieza con un resumen: total de ejemplares, valor al costo, cuántos están inmovilizados, riesgo estimado de devolución y las tres decisiones más urgentes. Sigue con la tabla por título y termina con supuestos y diferencias pendientes. Quien lo lee debe poder saber qué hacer el lunes.
 
-### Evaluar el desempeño
+Evita el informe que solo describe. «El título tiene muchos ejemplares» no es una decisión. «Quedan 480, a este ritmo duran 48 meses; propongo presentación en abril y revisar en octubre; si no superamos 20 al mes, ofrecemos 240 en lote» sí lo es.
 
-Lleva un registro por encargo: fecha prometida y real, defectos, consultas, cambios de precio, comunicación. Una o dos veces al año, evalúa y conversa. Comparte los datos, escucha causas, que a veces son tuyas, y acuerda mejoras con plazo.
+### El libro digital no tiene bodega, pero sí control
 
-Evita juzgar por el último incidente. Cuatro entregas con dos atrasos es un patrón; uno solo quizá no. Distingue fallos por causa externa de los de gestión.
+Un libro electrónico no ocupa estantes, pero tiene versiones, archivos y condiciones de venta que conviene inventariar. Anota qué formatos existen de cada título, en qué tiendas están, qué versión es la vigente, con qué identificador y qué permisos cubren. Si se corrige una errata en el archivo, hay que saber dónde se ha actualizado y dónde no.
 
-### Cómo leer el registro
+El riesgo no es el exceso de stock sino la confusión: vender una versión antigua, publicar un formato sin derechos o perder el archivo maestro. Guarda el archivo maestro en dos lugares y registra quién puede modificarlo.
 
-Los datos sueltos engañan. Calcula por proveedor la proporción de entregas en fecha, los días medios de atraso cuando lo hubo, el número de defectos relevantes y cuántos atrasos tuvieron origen en la casa. Con ocho entregas, una tarde es un doce y medio por ciento: con tan pocos casos, el porcentaje es una señal y no una medida precisa. Lee también los comentarios.
+### Ferias y préstamos
 
-Cruza el registro con lo que pediste. Un proveedor que falla solo en encargos urgentes puede estar diciendo que la casa planifica tarde. Uno que falla en los ilustrados y cumple en texto corrido quizá no deba recibir ilustrados. La decisión útil no siempre es cambiar de proveedor; a veces es cambiar qué se le encarga y con cuánto aviso.
+Las ferias mueven ejemplares de forma intensa y con poco papel. Prepara una guía de salida por cada feria, con cantidad por título, quién la lleva y quién la recibe. Al volver, cuenta juntos, separa dañados y registra ventas. Si se vende en efectivo, el registro del momento y la conciliación del dinero son parte del inventario.
 
-Comparte con cada proveedor su propia evaluación, sin comparar con nombres de otros. Pídele que corrija datos que crea erróneos.
+Los préstamos a presentaciones o a librerías sin consignación formal son otra fuente de pérdidas. Trátalos como movimientos, con fecha de retorno.
 
-### La conversación de evaluación
+### Decidir con un criterio por adelantado
 
-Reúnete con los datos delante y empieza por lo que funciona. Después expón los hechos: fechas, defectos, cambios de precio. Pregunta qué ocurrió desde su lado y qué necesitan de ti. Acuerden pocas mejoras con fecha de revisión. Envía un resumen.
+Las decisiones sobre sobrantes se vuelven más difíciles cuando se toman con la caja delante y el apego presente. Define una regla al principio del año: por ejemplo, revisar en junio y diciembre los títulos con más de 24 meses de stock; probar una acción de promoción con plazo y meta; y, si no se cumple, elegir entre lote, donación o baja. La regla no sustituye el juicio, pero evita que la decisión se posponga indefinidamente.
 
-Evita dos errores: la evaluación como reprimenda, que acaba con la franqueza, y la evaluación amable sin hechos, que no cambia nada. Si la relación está deteriorada, di con claridad qué debe mejorar para seguir y en qué plazo. Cumple lo anunciado, en un sentido o en otro.
+Documenta las excepciones. Un título de misión puede tener stock para cinco años y estar justificado. Lo que no debe ocurrir es que todos se vuelvan excepciones.
 
-### Dependencia y alternativa
+### Cuándo pedir ayuda
 
-La **dependencia** de un solo proveedor no es siempre mala; puede dar mejores precios y conocimiento mutuo. Lo que importa es conocerla y tener salida. Para servicios críticos: identifica un segundo proveedor, hazle una prueba y mantenlo con algún encargo. Documenta especificaciones, estilos y glosarios en la casa, no en la cabeza del proveedor.
+Si el inventario es grande o la distribución compleja, puede convenir pedir asesoría a quien conozca la logística editorial, o revisar el acuerdo con la distribuidora. Si aparecen diferencias repetidas que no se explican, también conviene revisar los procesos y, en caso de posible pérdida o fraude, hacerlo con las garantías que correspondan.
 
-### Conocimiento que se queda en la casa
+### Valorar el inventario en el informe
 
-Parte del valor de un proveedor es lo que ha aprendido de ti: las preferencias de la colección, las rarezas de una serie, los errores que ya se corrigieron. Si ese saber vive solo en su memoria, cambiar es empezar de cero. Pide que las decisiones se anoten en un documento compartido: hoja de estilo, glosario, especificaciones finales aprobadas, plantillas. Guárdalas en la casa y actualízalas tras cada libro.
+Muestra dos cifras: unidades y valor al costo. Las unidades dicen cuánto espacio y trabajo hay; el valor dice cuánto capital está en juego. Si el valor neto realizable de un título es menor que su costo, por ejemplo porque solo se podrá vender en lote a 1 um y costó 2,55, anota esa rebaja. En el ejemplo de la traducción, 240 ejemplares a 2,55 cuestan 612 um; si solo se venderán a 1,20 y venderlos cuesta 0,10 cada uno, su valor neto realizable es 264 um, y la diferencia de 348 es una pérdida que conviene reconocer cuando se sabe, no cuando se vende.
 
-Haz lo mismo con los archivos finales. Define dónde se archivan, con qué nombres y quién tiene acceso. Una reimpresión urgente se vuelve imposible si nadie encuentra la versión que de verdad se imprimió.
+### Cuánto imprimir la próxima vez
 
-### Cuando el proveedor eres tú quien falla
+El inventario es la mejor fuente para la siguiente tirada. Si el título anterior de la colección vendió 500 ejemplares en el primer año y quedaron 480, imprimir de nuevo 1.000 repetiría el exceso. Mira el ritmo real, no la tirada anterior, y calcula la nueva cantidad con la demanda de un plazo definido, por ejemplo doce meses, más una reserva de seguridad pequeña para no agotar antes de que llegue la reposición.
 
-La casa también incumple: manda archivos tarde, cambia la extensión a mitad de encargo, aprueba pruebas con prisa o paga fuera de plazo. Esos hechos deben quedar en el mismo registro, porque explican parte del desempeño ajeno. Una evaluación que solo anota los fallos del otro conduce a cambiar de proveedor y conservar el problema.
+Toma el caso del ensayo: vende unos 36 al mes en el primer año, pero el ritmo suele bajar después de la novedad. Si esperas 20 al mes durante el segundo año, son 240 ejemplares; con dos meses de plazo de imprenta y un colchón de un mes, 60 más. Una tirada de 300 es razonable si las 200 unidades en consignación no vuelven en masa. Si volvieran 100, habría 100 extras y bastaría imprimir 200. Esa cuenta se hace con la tabla delante, no con la memoria de que «se vendió bien».
 
-Cuando el fallo sea propio, dilo, asume el costo que corresponda y renegocia la fecha antes de exigir la anterior. Pedir que la imprenta recupere tres días perdidos por un archivo tardío puede lograrse una vez como favor; no debe convertirse en el plan. Revisa dentro de la casa qué hizo posible el atraso: una aprobación que dependía de una sola persona, un autor sin fecha límite, un cambio de portada a última hora.
+### El cierre del periodo
 
-### Revisar el mapa completo
+Antes de cerrar un año, haz tres cosas en orden. Primero, registra todos los movimientos pendientes y solicita los informes atrasados de librerías y distribuidora. Segundo, cuenta lo que está en tu poder y concilia. Tercero, calcula provisión y rebajas de valor y anótalas con su justificación. Si el orden se invierte, se calculan provisiones sobre cifras que luego cambian.
 
-Una vez al año, mira todos los proveedores juntos y no uno por uno. Puede que dos servicios críticos dependan de la misma empresa, que varios trabajen en la misma ciudad expuesta a la misma interrupción o que todo el diseño pase por personas que se recomendaron entre sí. Esas concentraciones no aparecen en las fichas individuales.
+Guarda una copia del conteo con fecha y quién lo hizo. El año siguiente, la comparación de ambos cierres dirá si el inventario crece más que las ventas, una señal de que se imprime demasiado o se promueve poco. Si las existencias crecen dos años seguidos, lleva la conversación al plan editorial: menos títulos, tiradas menores o más trabajo en los libros que ya existen.
 
-Pregunta también cuánto pesa la casa para cada proveedor, si lo sabes por conversación franca. Ser un cliente diminuto puede significar poca prioridad en temporadas llenas; ser casi su único cliente crea una responsabilidad distinta, porque una decisión tuya puede dejarle sin ingresos. En ambos casos conviene hablar con antelación de los planes. Con esa vista de conjunto, decide dos o tres acciones para el año y ponles fecha.
+### Un mismo libro en varios estados
 
-### Sustituir sin caerse
+Una fuente frecuente de confusión es que la palabra «stock» se usa para cosas distintas. Para producción son los ejemplares físicos en algún sitio; para ventas, lo que aún puede venderse; para contabilidad, lo que la empresa posee y tiene un valor. Un ejemplar en consignación está en el inventario de la editorial aunque no esté en su estante. Uno dañado puede estar en el estante y no valer nada. Cuando hables con otras personas, di a cuál te refieres.
 
-Cuando hay que cambiar, planifica: qué trabajos en curso quedan, qué archivos deben entregarse, cómo se pagará lo pendiente, cuándo se comunica. Revisa las cláusulas de salida. Cambia primero un título de bajo riesgo. No castigues con impagos.
+### Cómo saber si el control está funcionando
 
-![Secuencia de cinco etapas de la relación con un proveedor: calificar, pedir ofertas comparables, probar, acordar condiciones y evaluar](../../../assets/diagramas/clases/38-10-1.svg)
+Un sistema de inventario se prueba con sus resultados. Cuenta cuántas diferencias aparecen en cada conteo y cuánto tardas en explicarlas. Mira cuántas veces faltó un título que alguien quería comprar y cuántas reimpresiones se pidieron con existencias en otro lugar. Si las diferencias bajan, si las decisiones se toman en las fechas previstas y si ya no aparecen devoluciones que nadie esperaba, el control está sirviendo.
 
-La secuencia resume el ciclo y pone la prueba antes de la dependencia. La figura vale para la mayoría de servicios; para uno urgente y menor puede abreviarse. No asegura resultados: un proveedor bien calificado puede fallar y por eso la alternativa sigue siendo necesaria.
+Si no mejora, no añadas más columnas. Pregunta dónde se rompe el registro: en la salida de la bodega, en el informe de la librería, en la feria o en la devolución. Arreglar ese punto con quien lo hace suele rendir más que cambiar de herramienta. Y acuerda una fecha para volver a mirar, porque un control que solo se revisa cuando hay un problema no permite distinguir un descuido aislado de una falla repetida.
 
-### Conflictos de interés en las compras
+### Un criterio para el conjunto del catálogo
 
-Quien elige proveedores puede tener vínculos: un familiar con un taller, una amiga que traduce, un regalo que llega en diciembre. Ninguno es una falta por existir; lo es decidir sin declararlo. La regla es la misma que en el comité: se declara, se aparta quien corresponda y otra persona compara con los mismos criterios. Fija qué se puede aceptar de un proveedor y qué se devuelve, y aplícalo también a la gerencia.
+Además de mirar cada título, mira el conjunto. Ordena los libros por valor inmovilizado y observa cuántos concentran la mayor parte del dinero atrapado. Con frecuencia unos pocos explican casi todo, y allí es donde conviene actuar primero. Ordenar por valor y no por unidades evita dedicar horas a libros baratos que ocupan poco mientras un título caro y lento sigue esperando una decisión.
 
-Revisa cada cierto tiempo a quién se le encarga. Si el mismo nombre recibe todo sin ofertas comparables durante años, puede haber una buena razón, como calidad probada, pero debe poder decirse y estar escrita.
+### Cuando dos personas cuentan distinto
 
-### Criterios éticos y sostenibles
+Si dos conteos del mismo estante no coinciden, no promedies. Cuenten de nuevo juntas, separando por título y estado, y revisen cajas abiertas, muestras y ejemplares apartados para pedidos. Las diferencias suelen venir de reglas distintas sobre qué contar, por ejemplo si los ejemplares reservados o dañados entran. Escribe la regla y vuelve a contar con ella; el número correcto es el que sigue la regla acordada y se puede repetir.
 
-Elegir proveedores implica también cómo trabajan: condiciones laborales, origen del papel, gestión de residuos, transporte. Pide información verificable y no presentes como certificado lo que no lo está. Si usas una certificación, comprueba su vigencia en el registro del organismo que la emite.
+Haz el conteo en un momento sin salidas ni entradas, o anota las que ocurran mientras cuentas. Un envío que sale a mitad del conteo puede parecer una pérdida.
 
 ## Ejemplo guiado
 
-### Caso 1: la imprenta que se atrasa
+### Caso 1: el informe de fin de año de Arrayán
 
-Ficticio. Tres entregas fuera de plazo y color irregular en un lote. Inés revisa el registro: en dos casos, Puerto Aldaba envió archivos tres días tarde. En el tercero, la culpa es del taller.
+El caso es ficticio. Tomás arma la tabla de tres títulos con venta anual, existencias, consignación y costo.
 
-Conversa. La imprenta explica que cambió una máquina y que no avisó. Acuerdan una fecha límite de archivos por título, confirmación de recepción, plazo de entrega de doce días hábiles y prueba de color por lote con tolerancia descrita. Se pide una oferta comparable a otro taller y se le encarga una reimpresión de fondo.
+| Título | Ventas 12 meses | Bodega | En consignación | Meses de stock | Costo unitario |
+| --- | --- | --- | --- | --- | --- |
+| Ensayo del estero | 430 | 320 | 200 | 8,9 | 2,40 |
+| Cuentos de Soto | 500 | 80 | 60 | 1,9 | 2,40 |
+| Novela traducida | 120 | 480 | 90 | 48 | 2,55 |
 
-Tras dos títulos, el taller original cumple uno y el nuevo cumple el suyo. Inés decide mantener ambos, con reparto según complejidad. No rompe la relación ni se queda sin salida.
+Los meses de stock se calculan con bodega sobre venta mensual: 320 entre 35,8 son 8,9; 80 entre 41,7, 1,9; 480 entre 10, 48. La consignación se muestra aparte porque puede volver a la bodega.
 
-### Caso 2: la oferta comparable
+**Paso 1, ensayo.** Rota bien. Mantener y revisar en tres meses; hay 200 en librerías que pueden volver.
 
-Ficticio. Primera petición de Inés: «¿Cuánto cuesta imprimir un libro de unas doscientas páginas, mil ejemplares?». Llegan tres precios imposibles de comparar: distinto papel, sin transporte, sin pruebas.
+**Paso 2, cuentos.** Quedan menos de dos meses en bodega. El punto de reposición ya se alcanzó. Cotizar reimpresión de 400 a 2,30, previo informe de consignación.
 
-Segunda petición: «Formato 14 por 21 centímetros, 208 páginas a una tinta, papel interior de 90 gramos sin estucar, cubierta de 300 gramos a cuatro tintas con laminado mate, encuadernación rústica cosida, 1.000 y 1.500 ejemplares, archivos el día 3, ejemplares el día 20 en nuestro almacén, prueba de color incluida». Las ofertas ahora se comparan. La más barata no incluye transporte ni cosido y deja de serlo.
+**Paso 3, traducción.** A 10 al mes, los 480 duran 48 meses. Con plazo de 24, quedan 240 inmovilizados, que valen 612 um al costo. Opciones: preparar una presentación con la traductora, proponer a una universidad, vender en lote a 1,20 los 240, que da 288 um, o dejarlos hasta el segundo año. Inés elige probar la promoción durante seis meses y, si la venta no llega a 20 al mes, ofrecer el lote.
 
-### Caso 3: los archivos del estudio
+**Paso 4, provisión.** En consignación hay 350 ejemplares en total. Con un retorno histórico del 25 % en este tipo de acuerdo, se prevén 88 devueltos que bajarán las ventas confirmadas futuras. Como la venta solo se registra al informarse, la provisión aquí es de espacio y de expectativa, no de ingreso ya contado.
 
-Al pedir los archivos editables de la colección, el estudio responde que no estaban incluidos. No hay contrato. Inés no exige por la fuerza: revisa con asesoría, negocia una cesión y un pago acotado y redacta para el futuro qué archivos y licencias se entregan.
+**Paso 5, informe.** Una página: rotación, inmovilizados, riesgo de devolución, decisión por título, fecha de revisión y responsable.
 
-### Caso 4: la traductora única
+### Caso 2: la venta que se devuelve
 
-Ficticio. La traductora habitual avisa de que no podrá tomar encargos durante ocho meses. Hay un ensayo comprado, con entrega prevista en cinco. Inés no buscaba alternativa porque todo iba bien.
+En noviembre se vendieron a una cadena 400 ejemplares con derecho de devolución, por 5,40 netos cada uno: 2.160 um. La casa provisionó el 20 %, 432. En febrero vuelven 110 ejemplares, 594 um. La diferencia de 162 se reconoce en el periodo actual y el porcentaje para la siguiente temporada se revisa a 25 %. Tomás guarda el dato: títulos de regalo en cadena vuelven más que en librerías independientes.
 
-Primero revisa opciones: esperar y mover la publicación, con efecto en el anticipo pagado y en el plan; buscar una segunda persona. Pide muestras pagadas a dos traductoras, con el mismo fragmento y el glosario de la colección, y las revisa alguien que domine la lengua de partida. Elige una, acuerda entregas parciales y un periodo de revisión mayor. La habitual, consultada con su consentimiento y remunerada por ello, comparte criterios terminológicos.
+### Caso 3: la diferencia que apareció en el conteo
 
-El título sale con dos meses de atraso en lugar de ocho. El registro anota la lección: cada servicio crítico debe tener una segunda persona probada antes de necesitarla, y los glosarios viven en la casa.
+Al contar la bodega, Tomás encuentra 298 ejemplares del ensayo cuando la hoja dice 320. Faltan 22. No ajusta la cifra de inmediato. Primero revisa las guías de envío del trimestre y encuentra una remesa de 15 a una feria que volvió con 12, sin registrar las 3 vendidas en efectivo. Después, un envío de 10 a una librería de la zona que no estaba en la cuenta de consignación. Quedan 9 sin explicar.
+
+Registra las tres ventas de feria con su fecha aproximada, suma las 10 a consignación y anota las 9 restantes como diferencia sin explicar, con un ajuste de inventario y una nota. Después cambia la regla: nadie saca libros de la bodega sin línea en el libro de movimientos, y quien los trae de vuelta los cuenta con otra persona. El conteo siguiente encuentra una diferencia de 1.
 
 ## Práctica
 
-### Taller: tu registro
+### Taller: informe de inventario
 
-**Materiales.** Lista de proveedores, facturas o fechas reales o inventadas.
+**Materiales.** Registro de existencias de tres títulos (real o inventado), ventas de doce meses, condiciones de consignación y costos unitarios.
 
-**Paso 1, 30 minutos.** Clasifica por criticidad y alternativa.
+**Tiempo.** Unos 90 minutos.
 
-**Paso 2, 30 minutos.** Define criterios mínimos y de puntuación para dos servicios.
+1. **Ubicaciones (10 min).** Lista dónde está cada título.
+2. **Conciliación (15 min).** Verifica tirada contra salidas y existencias.
+3. **Rotación y meses (20 min).** Calcula y anota el ritmo reciente.
+4. **Inmovilizados (10 min).** Define plazo y calcula.
+5. **Provisión (15 min).** Estima devoluciones con origen del porcentaje.
+6. **Decisiones (20 min).** Para cada título, opción, razón, fecha y responsable.
 
-**Paso 3, 40 minutos.** Escribe una especificación de impresión y una de traducción.
+**Entregables.** `inventario.md` e `inventario.csv`.
 
-**Paso 4, 30 minutos.** Redacta niveles de servicio y consecuencias.
+### Ensayo con error
 
-**Paso 5, 30 minutos.** Evalúa con datos un proveedor.
+Introduce una diferencia de 10 ejemplares y comprueba que la conciliación la detecta. Si no la detecta, falta una columna de salidas.
 
-**Paso 6, 30 minutos.** Plan de alternativa para los críticos. Integra en `registro-proveedores.md`.
+Antes de entregar el informe, pregunta si cada decisión tiene dinero, espacio y persona. Una promoción sin presupuesto es una intención; una liquidación en lote sin comprador es un deseo; una donación sin destinatario ni transporte es un problema que se aplaza. Si alguna de las tres cosas falta, escribe la fecha en que se resolverá.
 
-Para cerrar el taller, simula un fallo: tu proveedor más crítico deja de responder hoy. Escribe las primeras cinco acciones, a quién llamas y qué archivos necesitas. Si alguna acción depende de un documento que no encuentras o de una persona que solo tú conoces, tienes tu primera tarea de la semana.
+Comunica las decisiones a quienes deben ejecutarlas, con fecha. Una resolución de liquidar o promover que solo vive en el informe no cambia nada en la bodega, y en la siguiente revisión encontrarás los mismos ejemplares en el mismo lugar, con seis meses más de espera.
 
-Puedes repetir el ejercicio con la imprenta: supón que el precio del papel sube y que tu proveedor propone otro tipo. Define qué muestra pedirás, quién aprobará el cambio y qué efecto tendrá en el lomo y en el peso de los ejemplares.
-
-### Revisión cruzada del registro
-
-Pide a alguien de producción y a alguien de finanzas que lean el registro. La primera dirá si los plazos y especificaciones coinciden con lo que ocurre; la segunda, si los precios y condiciones de pago coinciden con las facturas. Las discrepancias son la parte más útil: muestran acuerdos que cambiaron sin escribirse.
-
-Guarda la versión inicial del registro y vuelve a ella a los seis meses. Comprueba qué alternativas se probaron, cuáles siguen siendo solo un nombre y qué condiciones pactadas cambiaron.
+Cuando repitas el informe en el siguiente periodo, usa las mismas columnas y el mismo plazo de inmovilización. Cambiar el criterio entre un cierre y otro hace imposible saber si el inventario mejoró o si solo se midió de otra manera.
 
 ## Ejercicios
 
-### 1. Criticidad
+### 1. Rotación
 
-Clasifica cinco servicios. **Criterio de aceptación:** justificación por efecto y sustitución.
+Vendidos 360, stock promedio 240. ¿Rotación?
 
-### 2. Especificación completa
+**Criterio:** unidades. **Solución comentada:** 1,5.
 
-Completa la de un libro ilustrado. **Criterio:** otra persona podría cotizar sin preguntar lo esencial. **Pista:** papel, tintas, encuadernación, entrega.
+### 2. Meses de stock
 
-### 3. Costo total
+Stock 150, ventas mensuales 25. ¿Cuántos meses?
 
-Compara tres ofertas inventadas. **Criterio:** incluye transporte, pruebas y pago. **Solución comentada:** la menor cifra puede no ser la menor total.
+**Criterio:** explica. **Solución comentada:** 6.
 
-### 4. Meta medible
+### 3. Consignación
 
-Convierte «entrega rápida» en un nivel de servicio. **Criterio:** plazo, medición, aviso y consecuencia.
+Entregados 100, vendidos informados 40, devueltos 10. ¿Cuántos siguen en la librería y cuánto ingresas con 5 um netos?
 
-### 5. Plan de relevo
+**Criterio:** ingreso solo por vendidos. **Solución comentada:** 50 en librería; 200 um.
 
-Prepara la sustitución de una traductora única. **Criterio:** segunda persona probada, glosario y calendario.
+### 4. Provisión
 
-### 6. Archivos
+Ventas con derecho de devolución 4.000 um, retorno esperado 15 %. Provisión.
 
-Redacta una cláusula de entrega para revisión legal. **Criterio:** enumera qué, en qué formato y cuándo.
+**Criterio:** con origen del porcentaje. **Solución comentada:** 600.
+
+### 5. Decisión
+
+Un título tiene 700 ejemplares y vende 5 al mes. Propón dos opciones y compáralas.
+
+**Criterio:** cuantifica ingreso y costo. **Pista:** calcula meses de stock: 140.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Elegir por el precio más bajo | Sin costo total | Compara todo y mínimos |
-| Ofertas no comparables | Especificación vaga | Documento único para todos |
-| Atrasos sin consecuencia | Sin metas | Niveles de servicio |
-| Se culpa sin ver archivos tardíos | Falta registro | Anota fechas propias y ajenas |
-| Archivos perdidos | Sin cláusula | Pacta entrega y licencias |
-| Único proveedor crítico | Comodidad | Alternativa probada |
-| Pagos tardíos | Caja mal prevista | Planifica y acuerda |
+| Entrega contada como venta | Se confunde consignación | Registrar venta al informarse |
+| Devoluciones que sorprenden | Sin provisión | Estimar y revisar |
+| Inventario al precio de tapa | Se valora por lo que se quisiera cobrar | Usar costo o menos |
+| Reimpresión sobre stock existente | No se cuenta lo de terceros | Conciliar antes |
+| Nunca se liquida | Apego | Plazo y decisión escritos |
+| Sin conteo físico | Se confía en la hoja | Conciliar periódicamente |
 
-El más peligroso es descubrir la dependencia el día del fallo. El segundo, exigir calidad que nunca se definió.
+El más dañino es el primero, porque falsea el resultado y la caja a la vez. La corrección es simple: una columna de entregados y otra de vendidos, y solo la segunda genera ingreso.
 
 ## Autoevaluación
 
-1. ¿Qué hace crítico a un proveedor?
+**1. ¿Qué diferencia hay entre consignación y venta firme?**
 
 <details><summary>Respuesta</summary>
 
-El daño si falla y la dificultad de sustituirlo a tiempo, no el monto.
+En consignación se paga lo vendido y el resto vuelve; en venta firme se paga lo comprado, salvo derechos de devolución pactados.
 
 </details>
 
-2. ¿Para qué sirve la especificación?
+**2. ¿Por qué provisionar?**
 
 <details><summary>Respuesta</summary>
 
-Para que todos coticen lo mismo y la comparación sea válida.
+Para no sobreestimar el resultado cuando es probable que parte de las ventas vuelva.
 
 </details>
 
-3. ¿Qué incluye un nivel de servicio?
+**3. ¿Qué indican los meses de stock?**
 
 <details><summary>Respuesta</summary>
 
-Meta medible, forma de medir, tolerancia, aviso y consecuencia.
+Cuánto durarán las existencias al ritmo actual; no dicen nada de la estacionalidad.
 
 </details>
 
-4. ¿Por qué probar antes?
+**4. ¿A qué valor máximo se mide un ejemplar en inventario según la NIC 2?**
 
 <details><summary>Respuesta</summary>
 
-Muestra plazos, comunicación y manejo de errores con riesgo acotado.
+Al menor entre su costo y su valor neto realizable, para quienes aplican esa norma.
 
 </details>
 
-5. Un atraso coincide con archivos enviados tarde. ¿Qué haces?
+**5. ¿Cuándo conviene dejar agotar un título?**
 
 <details><summary>Respuesta</summary>
 
-Registrar ambos hechos y corregir primero tu parte.
+Cuando la demanda no justifica una nueva tirada y no cumple una función que valga su costo; informando según el contrato.
 
 </details>
 
-6. ¿Puedes usar un archivo de diseño solo porque lo pagaste?
+**6. ¿Qué es el punto de reposición?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente; depende de derechos y licencias pactados.
+El nivel de existencias en el que hay que decidir reimprimir, según ritmo y plazo de imprenta.
 
 </details>
 
-7. ¿Cómo mantienes viva una alternativa?
+**7. ¿Qué registras cuando vuelve un libro?**
 
 <details><summary>Respuesta</summary>
 
-Con encargos pequeños periódicos y especificaciones actualizadas.
+Cantidad, librería, fecha y estado, clasificándolo como vendible o dañado.
+
+</details>
+
+**8. ¿Por qué el stock cuesta aunque no haya arriendo?**
+
+<details><summary>Respuesta</summary>
+
+Porque inmoviliza capital, ocupa espacio y se deteriora.
 
 </details>
 
@@ -403,89 +417,77 @@ Con encargos pequeños periódicos y especificaciones actualizadas.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Proveedor crítico | critical supplier | Aquel cuyo fallo detiene o daña la publicación |
-| Especificación | specification | Descripción exacta de lo que se pide |
-| Oferta | quotation | Propuesta de precio y condiciones |
-| Costo total | total cost | Precio más costos asociados |
-| Nivel de servicio | service level | Meta medible acordada |
-| Prueba de color | colour proof | Muestra aprobada de referencia |
-| Dependencia | dependency | Situación en que solo hay un proveedor viable |
-| Cesión de derechos | assignment | Transferencia de derechos según contrato |
+| Inventario | inventory | Ejemplares de la editorial no vendidos definitivamente. |
+| Rotación de inventario | inventory turnover | Ventas respecto del stock en un periodo. |
+| Meses de stock | months of supply | Duración de las existencias al ritmo actual. |
+| Consignación | consignment | Entrega que se paga solo al venderse. |
+| Provisión | provision | Estimación de una pérdida o ajuste probable. |
+| Devolución | return | Ejemplar que regresa de la cadena. |
+| Saldo | remainder | Venta a precio reducido de sobrantes. |
+| Punto de reposición | reorder point | Nivel de existencias que activa la decisión. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `registro-proveedores.md`, con evaluación, condiciones pactadas y alternativa por servicio crítico.
+El artefacto es `inventario.md`: informe de inventario con rotación, ejemplares inmovilizados, provisión de devoluciones y decisión por título.
 
 Lista de verificación:
 
-- Proveedores clasificados por criticidad.
-- Criterios y especificaciones escritas.
-- Niveles de servicio medibles.
-- Registro de desempeño con hechos.
-- Alternativa para cada crítico, con estado real.
-- Derechos, archivos y confidencialidad previstos.
+- Existencias por ubicación y conciliadas.
+- Rotación y meses de stock.
+- Inmovilizados según un plazo escrito.
+- Provisión con origen del porcentaje.
+- Decisión por título con fecha y responsable.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de contactos |
-| Suficiente | Evaluación, condiciones y alternativas |
-| Sólido | Además, pruebas hechas, costo total y plan de relevo |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Datos | Totales sin ubicación | Conciliados | Revisados con conteo |
+| Análisis | Sin ritmo | Rotación y meses | Estacionalidad y provisión |
+| Decisión | «Ver» | Acción y fecha | Comparación de opciones |
 
 ## Límites
 
-Las normas sobre contratación, plazos de pago, derechos y datos varían. Las cifras son inventadas. No reemplaza a asesoría legal ni a un técnico de imprenta en especificaciones complejas.
+No trata la valoración contable ni fiscal del inventario, que dependen de las normas aplicables, ni los requisitos legales de donación, destrucción o rebaja, que pueden variar. La logística, los almacenes de la distribuidora y la venta se ven en Cadena de suministro, distribución y ventas.
 
-No envíes manuscritos a servicios de IA sin autorización. Si usas IA para comparar ofertas, verifica cifras y declara.
+Las cifras son inventadas; los retornos y ritmos cambian por país, género y canal. Verifica las condiciones de cada acuerdo.
 
-Pide a proveedores de archivos digitales que consideren la accesibilidad desde el inicio, con marcado correcto y textos alternativos cuando corresponda.
+Sobre ambiente: destruir libros tiene un impacto; antes de hacerlo, considera reducir la tirada y explorar otras salidas. Sobre ética con autores: informa la descatalogación según el contrato. Sobre inteligencia artificial: puede ayudar a detectar patrones, pero las existencias se comprueban con conteos.
 
-### Preguntas frecuentes
+### ¿Cada cuánto debo contar?
 
-**¿Siempre hay que pedir tres ofertas?** No. Depende del monto y del riesgo; para compras pequeñas basta revisar periódicamente.
+Al menos una vez al año y, para títulos de alta rotación, con más frecuencia.
 
-**¿Y si el único proveedor es el mejor?** Mantén la relación, documenta el trabajo y busca al menos un plan para su ausencia.
+### ¿Vale la pena un sistema especializado?
 
-**¿Cada cuánto reviso a un proveedor estable?** Al menos una vez al año, con datos de sus entregas, y cuando cambie algo relevante: propietario, maquinaria, equipo, precios o ubicación. Que no haya problemas no significa que las condiciones pactadas sigan escritas y vigentes.
+Cuando el número de títulos y canales hace que la hoja falle. Antes, ordena las reglas.
 
-**¿Conviene poner todo por contrato?** Lo que dure, sea caro o implique derechos o datos, sí. Para encargos menores basta un pedido escrito con especificación, precio, fecha y aceptación.
+### ¿Qué hago con ejemplares dañados?
 
-**¿Puedo encargar a un proveedor en otro país?** Sí, pero suma transporte, aduanas, impuestos, plazos y moneda al costo total, y revisa qué ley rige el acuerdo y cómo se reclama. La cifra por ejemplar más baja puede dejar de serlo con esos elementos.
+Primero clasifícalos al llegar y anota la causa probable. Después decide según las reglas y acuerdos aplicables: algunos pueden reclamarse a quien los transportó, otros rebajarse o donarse y el resto darse de baja. No vuelvas a ponerlos en la venta a precio completo sin revisarlos, porque un comprador que recibe un libro dañado vuelve a ser un costo, y la librería también lo recuerda.
 
-**¿Qué hago si un proveedor subcontrata sin avisar?** Revisa lo pactado. Si el acuerdo exige autorización, recuérdalo por escrito y pide información sobre quién accede a tus materiales. Para contenidos inéditos o datos personales, pide que se detenga hasta aclararlo.
+### ¿Debo retener reserva de stock para reemplazos?
 
-**¿La evaluación debe ser numérica?** Los números ayudan a comparar en el tiempo; un comentario breve explica lo que el número no muestra. Usa ambos y evita puntuaciones que nadie sabe cómo se calculan.
-
-**¿Cómo cuido la relación mientras exijo?** Cumple tus fechas, paga en plazo, agradece el buen trabajo, avisa de cambios y habla de problemas con datos y sin público. Exigir es pedir lo acordado; maltratar es otra cosa y termina por costar calidad y disponibilidad.
-
-**¿Qué pasa con la confidencialidad al terminar la relación?** Lo pactado suele continuar. Pide la devolución o eliminación de materiales según el acuerdo, revoca accesos a carpetas y cuentas y confirma por escrito que se hizo.
-
-**¿Sirve el registro para una editorial muy pequeña?** Sí, con pocas columnas: servicio, proveedor, contacto, precio y condiciones vigentes, último problema, alternativa y fecha de revisión. Bastan cinco filas bien mantenidas para no descubrir en plena urgencia que no sabes a quién llamar ni qué habías acordado. Lo que no se revisa envejece: pon una fecha en tu agenda para actualizarlo y asigna el nombre de quien lo hará, aunque en una casa de dos personas sea evidente.
-
-**¿Cuándo es mejor no cambiar de proveedor?** Cuando los fallos tienen causa conocida y corregible, la conversación ha producido mejoras comprobables y el costo del cambio, en tiempo de aprendizaje, pruebas y riesgo, supera lo que se espera ganar. La decisión de quedarse también se escribe, con la condición que la haría revisar, por ejemplo dos entregas fuera de plazo por causas del proveedor en el semestre siguiente. Así no depende de la paciencia de cada día ni de quién tenga la última queja en la memoria.
-
-**¿Puede el equipo recomendar proveedores?** Sí, y conviene recibir esas sugerencias, porque amplían las alternativas. Cada una pasa por los mismos criterios, con la prueba correspondiente, y quien tenga un vínculo personal lo dice al proponerla y deja la decisión a otra persona.
+Suele ser prudente guardar unas pocas unidades para reemplazar ejemplares defectuosos, para prensa tardía o para un pedido pequeño inesperado. Anótalas como reserva para que no parezcan inmovilizadas ni disponibles para otra cosa. La cantidad debe ser pequeña y justificada por la experiencia.
 
 ## Fuentes
 
-- ISO 20400, *Sustainable procurement. Guidance*. Respalda criterios de compra responsable. (sugerida, no consultada en esta versión)
-- ISO 17100, *Translation services. Requirements for translation services*. Respalda requisitos de servicios de traducción y revisión. (sugerida, no consultada en esta versión)
-- ISO 12647, control de proceso en producción gráfica. Respalda la existencia de referencias para el color. (sugerida, no consultada en esta versión)
-- Forest Stewardship Council (FSC). Respalda la certificación de origen del papel. (sugerida, no consultada en esta versión)
-- Giles Clark y Angus Phillips, *Inside Book Publishing*. Respalda el papel de proveedores en la producción editorial. (sugerida, no consultada en esta versión)
+- IFRS Foundation, NIC 2 Inventarios, https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/. Qué respalda: la medición al menor entre costo y valor neto realizable y los métodos de asignación de costo (oficial, consultada el 2026-12-26).
+- IFRS Foundation, NIIF 15, https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/. Qué respalda: el modelo de reconocimiento de ingresos, con estimación de importes variables (oficial, consultada el 2026-12-26).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: el problema de las devoluciones en la edición comercial (sugerida, no consultada en esta versión).
+- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: costos de inventario y rotación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Contratación de freelancers y proveedores y en Negociación con autores, agentes y distribuidores. Se relaciona con Gestión de riesgos editoriales y legales y con la calidad editorial.
+Se apoya en Punto de equilibrio y tirada, porque la tirada crea el stock; en Flujo de caja editorial, porque las devoluciones retrasan los cobros; y en Anticipos y regalías: impacto financiero, porque las devoluciones afectan las liquidaciones. Continuará en Cadena de suministro, distribución y ventas.
 
-Los plazos de los proveedores entran en el calendario. En Calendario maestro y gestión de capacidad verás cómo ordenar todos los títulos y detectar cuellos de botella.
+El siguiente paso es Impuestos y obligaciones legales: verás qué registros, plazos y responsables necesita la casa y por qué el inventario y los pagos a autores también generan obligaciones.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.09](../../38/09/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.11 →](../../38/11/README.md)**
+**[← Clase 38.09](../../38/09/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.11 →](../../38/11/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

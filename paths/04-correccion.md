@@ -16,7 +16,7 @@ norma, estilo, ortotipografía, pruebas, hoja de estilo, control de cambios, tar
 - [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
 - [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
-- [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) · clases 24.01–24.29
+- [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) · clases 25.01–25.29
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -108,15 +108,15 @@ Seis etapas: lengua, léxico y sentido, tipos de edición, oficio, casos especí
 **Evidencia al cerrar la etapa:** Simulador de manuscrito con errores sembrados (clase 19.35) e informe de edición completo (proyecto 19.36).
 
 ### Etapa 6 — El libro y las herramientas
-**Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md) — 8 clases del itinerario (≈ 16 h).
+**Partes:** [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md) — 8 clases del itinerario (≈ 16 h).
 - [20.01 · Anatomía del libro: partes y paratextos](../classes/20/01/README.md)
 - [20.06 · Páginas preliminares: portada, legales, dedicatoria](../classes/20/06/README.md)
 - [20.09 · Bibliografía, glosario y apéndices](../classes/20/09/README.md)
 - [19.29 · Corrección de ebooks y archivos digitales](../classes/19/29/README.md)
 - [19.30 · Corrección asistida por herramientas](../classes/19/30/README.md)
 - [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md)
-- [24.02 · Word y estilos](../classes/24/02/README.md)
-- [24.10 · Control de versiones con Git para textos](../classes/24/10/README.md)
+- [25.02 · Word y estilos](../classes/25/02/README.md)
+- [25.10 · Control de versiones con Git para textos](../classes/25/10/README.md)
 
 **Evidencia al cerrar la etapa:** Revisión de un EPUB o PDF de práctica con lista de hallazgos y herramientas usadas.
 

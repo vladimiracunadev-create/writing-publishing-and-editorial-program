@@ -26,12 +26,12 @@
 
 ## 🔧 Cómo se hace
 
-1. **Parte de una fuente limpia**: manuscrito con estilos semánticos (ver [24.07 · Markdown](../classes/24/07/README.md) y [24.08 · Pandoc y conversión de formatos](../classes/24/08/README.md)).
+1. **Parte de una fuente limpia**: manuscrito con estilos semánticos (ver [25.07 · Markdown](../classes/25/07/README.md) y [25.08 · Pandoc y conversión de formatos](../classes/25/08/README.md)).
 2. **Decide el tipo**: reflowable por defecto; fixed layout solo si el diseño es contenido.
 3. **Construye el paquete**: documentos XHTML, hoja de estilos, imágenes optimizadas, fuentes con licencia de incrustación.
 4. **Declara metadatos** en el package document: título, idioma, identificador, responsables, fecha y accesibilidad.
 5. **Genera navegación**: tabla de contenido jerárquica, landmarks y, si procede, lista de páginas.
-6. **Estiliza con prudencia**: CSS simple, unidades relativas, sin bloquear preferencias del lector; prueba compatibilidad (ver [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)).
+6. **Estiliza con prudencia**: CSS simple, unidades relativas, sin bloquear preferencias del lector; prueba compatibilidad (ver [27.04 · CSS para ebooks y compatibilidad en lectores](../classes/27/04/README.md)).
 7. **Cuida multimedia**: imágenes con alt, fuentes subconjuntadas, audio y video solo si el lector lo soporta.
 8. **Valida** con EPUBCheck y corrige errores y advertencias.
 9. **Prueba en dispositivos y apps reales** (e-ink, móvil, escritorio, Kindle tras conversión).
@@ -74,16 +74,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Parte de referencia: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md). Producción de apoyo en [Parte 24 · Software y producción editorial](../partes/24-software-y-produccion-editorial.md).
+Parte de referencia: [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md). Producción de apoyo en [Parte 25 · Software y producción editorial](../partes/25-software-y-produccion-editorial.md).
 
-- [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-- [26.03 · EPUB reflowable y fixed layout](../classes/26/03/README.md)
-- [26.04 · CSS para ebooks y compatibilidad en lectores](../classes/26/04/README.md)
-- [26.05 · Navegación, tabla de contenido y landmarks](../classes/26/05/README.md)
-- [26.06 · Imágenes, fuentes y multimedia en EPUB](../classes/26/06/README.md)
-- [26.07 · Validación con EPUBCheck](../classes/26/07/README.md)
-- [26.08 · Ebooks en Kindle y conversión](../classes/26/08/README.md)
-- [26.21 · Proyecto: EPUB3 accesible validado](../classes/26/21/README.md)
+- [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+- [27.03 · EPUB reflowable y fixed layout](../classes/27/03/README.md)
+- [27.04 · CSS para ebooks y compatibilidad en lectores](../classes/27/04/README.md)
+- [27.05 · Navegación, tabla de contenido y landmarks](../classes/27/05/README.md)
+- [27.06 · Imágenes, fuentes y multimedia en EPUB](../classes/27/06/README.md)
+- [27.07 · Validación con EPUBCheck](../classes/27/07/README.md)
+- [27.08 · Ebooks en Kindle y conversión](../classes/27/08/README.md)
+- [27.21 · Proyecto: EPUB3 accesible validado](../classes/27/21/README.md)
 
 ## 👥 Roles relacionados
 

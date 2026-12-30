@@ -1,522 +1,511 @@
 <div align="center">
 
-# 📗 Clase 46.21 — Producción de podcast y audiodrama
+# 📗 Clase 46.21 — Reescrituras, notas de producción y desarrollo
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 21 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 21 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.20](../../46/20/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.22 →](../../46/22/README.md)**
+**[← Clase 46.20](../../46/20/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.22 →](../../46/22/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Guion radiofónico y audiodrama aprendiste a escribir para el oído, y en Guion de podcast narrativo a ordenar entrevistas, narración y escenas en episodios. En Música, sonido y diseño sonoro decidiste qué cuenta cada capa de sonido. Esta clase se ocupa de hacerlo existir, semana tras semana, sin que la calidad ni las personas se rompan.
+Ya escribiste escenas, escaletas, biblias, páginas de teatro, guiones de audio, cómic y diseños interactivos. Casi ninguno de esos textos llega bien a la primera. Esta clase trata de lo que ocurre después del borrador: cómo mirar tu trabajo, cómo recibir lo que otras personas ven en él, cómo decidir y cómo dejar rastro de las decisiones.
 
-El caso conductor es ficticio. Lucía Ferrán quiere convertir el universo de *La última ronda* en una serie de audio de seis episodios de unos veinte minutos, *Turno de noche*: parte ficción dramatizada, parte testimonios inventados para el ejercicio de vigilantes de museo. Piensa grabar en su cocina y publicar «cada viernes».
+El caso conductor es un guion inventado de un cortometraje, *La llave del taller*. Una hija vuelve a vaciar el taller de su padre, carpintero, y encuentra una mesa sin terminar. La versión 1 tiene doce páginas. Lo leyeron tres personas: Sandra, que podría dirigirlo, pide «más ritmo»; Claudio, que podría producirlo, quiere quitar la escena del cementerio porque es cara; y Luisa, lectora amiga, dice que no entiende por qué la hija se enoja.
 
-Vas a producir un `plan-de-temporada.md` con equipo, flujo de un episodio, estimación de horas y costos, calendario, lista de control técnico, registro de permisos y plan de publicación. Las cifras de tiempo y dinero son supuestos que deberás comprobar con tu propia práctica. Las condiciones de las plataformas cambian: verifícalas.
+Vas a producir un archivo llamado `notas-y-reescritura.md`: un registro de diez notas con diagnóstico, decisión y versión resultante. Trabajarás con un texto tuyo, de cualquiera de las clases anteriores, y con al menos dos lectores. Si no tienes lectores a mano, puedes usar las notas del caso, pero perderás lo más valioso: escuchar a alguien que no eres tú.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Organizar las funciones de un equipo de audio, aunque una persona cubra varias.
-2. Preparar un espacio y una toma que no exijan reparaciones imposibles.
-3. Describir el flujo completo de un episodio con entradas, salidas y responsables.
-4. Estimar horas y costos por episodio y corregirlos con datos reales.
-5. Planificar una temporada con reserva, fechas de cierre y margen.
-6. Explicar la distribución mediante un canal RSS y qué información necesita.
-7. Comprobar sonoridad, accesibilidad, permisos y respaldo antes de publicar.
+1. Pedir lecturas con preguntas que produzcan observaciones útiles.
+2. Separar en una nota el efecto observado, el diagnóstico y la solución propuesta.
+3. Agrupar y priorizar notas según la capa del texto a la que pertenecen.
+4. Resolver notas contradictorias remitiéndote al propósito de la obra y a quién decide.
+5. Organizar versiones con nombres, fechas y un registro de cambios.
+6. Responder notas con claridad, incluso cuando no las aplicas.
+7. Comprobar que un cambio resolvió el problema sin crear otros.
 
 ## Por qué importa
 
-Grabar un audio es fácil; publicar seis episodios coherentes y en fecha es otra cosa. La mayoría de las series que se abandonan no fracasan por falta de ideas, sino porque cada episodio cuesta varias veces lo que se imaginó y no hay margen para una semana mala.
+Un guion pasa por muchas manos, y cada una pide cambios desde su lugar: la dirección piensa en lo que puede filmar, producción en el dinero, la interpretación en lo que puede jugar, la lectura en lo que entiende. Un autor que recibe todo como orden termina con un texto sin centro. Uno que rechaza todo termina solo. El oficio está en el medio y se aprende.
 
-El audio, además, no perdona ciertas cosas. Quien escucha tolera una imagen sonora sencilla, pero abandona si no entiende las palabras, si el volumen salta de un fragmento a otro o si un eco convierte la voz en ruido. Muchos de esos defectos se evitan antes de grabar y casi ninguno se arregla del todo después.
-
-Y es un medio íntimo: voces en los oídos de alguien. Grabar testimonios, imitar voces o dramatizar hechos pide consentimiento y honestidad.
+También importa porque las notas tienen consecuencias fuera del papel. En un encargo, lo que se acepta y lo que no puede afectar plazos, pagos y crédito. Tener un registro claro evita discusiones sobre quién pidió qué.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Sala y toma | El micrófono registra voz y entorno | Lo que entra mal cuesta horas o no tiene arreglo |
-| Flujo | Cada etapa entrega algo a la siguiente | Evita pérdidas y versiones confusas |
-| Horas | Múltiplos de la duración final | Hacen visible el trabajo real |
-| Reserva | Episodios terminados de antemano | Protege la regularidad |
-| RSS | Un archivo describe la serie y sus episodios | Permite que las aplicaciones la distribuyan |
-| Permisos | Voces, músicas y sonidos ajenos | Evita retiradas y daños |
+| Lectura dirigida | Preguntas concretas al lector | Obtienes observaciones y no solo gustos |
+| Diagnóstico | Separar síntoma, causa y remedio | Evita arreglar lo que no está roto |
+| Priorización | Capas de dentro hacia fuera | No pules frases que vas a borrar |
+| Contradicciones | Volver al propósito y a la autoridad | Decidir sin paralizarse |
+| Versiones | Copias fechadas y registro | Permite volver y explicar |
+| Comprobación | Nueva lectura dirigida | Verifica el efecto |
 
 ## La idea, paso a paso
 
-### Qué estás produciendo
+### Reescribir es parte de escribir
 
-Un **pódcast** es una serie de audio que se distribuye por episodios y que la persona oyente puede escuchar cuando quiera. Un **audiodrama** es ficción sonora interpretada, con voces, ambientes y efectos. Puede publicarse como pódcast, emitirse por radio o presentarse en una sala.
+**Definición en contexto.** Llamaremos **reescritura** a la modificación de un texto con un propósito definido a partir de una lectura, propia o ajena. No es corregir erratas, aunque eso venga al final. Puede significar mover, cortar, fundir personajes, cambiar quién sabe qué o reemplazar un final.
 
-Para producir, la diferencia práctica está en el costo de cada minuto. Una conversación entre dos personas se graba casi en tiempo real. Una escena dramatizada con tres voces, pasos, una puerta y lluvia exige grabar, seleccionar y colocar cada elemento. Antes de prometer una frecuencia, decide qué mezcla de formatos tendrás.
+Un primer borrador suele servir para descubrir la historia. El segundo, para construirla. Esperar que el primero esté bien es la causa de mucho bloqueo. Saber que habrá reescritura permite escribir sin miedo y revisar sin orgullo.
 
-Define en una página el **formato**: duración aproximada, estructura fija (entrada, cuerpo, cierre), número de voces, proporción de narración, escenas y testimonios, música recurrente y tono. Un formato estable ahorra decisiones en cada episodio y le dice al oyente qué esperar.
+### Borrador de descubrimiento y borrador de construcción
 
-### La biblia de la serie: lo que no quieres decidir dos veces
+Conviene saber qué clase de texto tienes delante, porque se le piden cosas distintas. El borrador de descubrimiento se escribió para averiguar quiénes son los personajes y qué pasa. Suele tener escenas largas, repeticiones y un comienzo que en realidad es calentamiento. Pedir notas de detalle sobre él es perder el tiempo de ambos.
 
-Con más de un episodio aparece un problema de continuidad. ¿Cómo se pronuncia el apellido del director del museo? ¿Qué sonido tiene la puerta principal? ¿Cuántos años lleva el guardia en el puesto? ¿Con qué frase se despide la narradora?
+El borrador de construcción ya sabe a dónde va y organiza la información. Aquí las preguntas útiles son de estructura y personaje. Después vienen las versiones de ajuste, donde se trabaja escena y línea. Y al final, la versión de entrega, donde importan formato, erratas y numeración.
 
-Reúne las respuestas en un documento breve, la **biblia de la serie**. Incluye el formato, las voces y sus rasgos, una guía de pronunciación, los sonidos identificados con nombre de archivo, la cronología de lo que se ha contado, las decisiones de estilo de la transcripción y los créditos fijos.
+Di en qué etapa estás cuando entregues. Un lector que sabe que mira un borrador de construcción no gastará su atención en una coma, y tú no te defenderás diciendo que aquello era provisional. En el caso, la versión 1 de *La llave del taller* es de descubrimiento: su escena del cementerio apareció escribiendo y todavía no sabía para qué.
 
-Guarda también una plantilla de sesión de edición con las pistas ya nombradas y ordenadas, la música de entrada colocada y los niveles de partida. Cada episodio nuevo comienza desde la plantilla y se ahorra una hora de preparación que, en seis episodios, ya es casi un día.
+### Antes de las notas ajenas: tu propia lectura
 
-La biblia se actualiza al cerrar cada episodio, no al final de la temporada. Lo que hoy parece imposible de olvidar, en tres semanas es una duda.
+Deja reposar el texto, unos días si puedes, y léelo de corrido como si fuera de otra persona, sin corregir. Marca donde te distraes, donde dudas y donde te avergüenzas. Después haz un **escaleta inversa**: una línea por escena con lo que de verdad ocurre, no con lo que querías que ocurriera. Es el instrumento más barato para ver escenas repetidas, huecos y finales que llegan tarde.
 
-### Un equipo pequeño, muchas funciones
+Escribe en una frase lo que la obra intenta. Para el caso: «Una hija que se fue sin despedirse aprende a terminar algo de su padre sin perdonarlo del todo». Esa frase es tu brújula para juzgar notas. Puede cambiar, pero debe cambiar a sabiendas.
 
-Aunque seáis dos, las funciones existen: producción (calendario, permisos, pagos), guion e investigación, dirección de voces, interpretación y narración, grabación, edición, diseño sonoro y mezcla, verificación y publicación.
+### Pedir lecturas que sirvan
 
-Escribe quién hace cada una y quién revisa. La regla útil es que quien edita no sea la única persona que aprueba. Después de diez horas oyendo el mismo material, el oído completa palabras que no se entienden.
+«¿Qué te pareció?» produce cortesía o gustos. Pide cosas observables. ¿En qué momento dejaste de prestar atención? ¿Qué crees que quiere ella? ¿Qué no entendiste? ¿Qué recuerdas al día siguiente? ¿Qué esperabas que pasara al final de la página cinco?
 
-Con intérpretes, acuerda por escrito sesiones, pago, usos de la voz y crédito, como viste en Contratos de actores, directores y equipo técnico.
+Elige lectores por la función: alguien del oficio que vea estructura, alguien que represente a tu público y alguien que conozca el mundo de la historia, como un carpintero para el caso. Di en qué estado está el texto y qué no quieres que miren todavía, por ejemplo la ortografía.
 
-### Elegir el equipo por la necesidad
+Cuando te hablen, escucha sin defender. Anota las palabras exactas. Puedes hacer preguntas para entender, como «¿dónde empezó eso?», pero no expliques lo que quisiste decir: si hay que explicarlo, la página no lo dice.
 
-La pregunta «¿qué micrófono compro?» llega antes de tiempo. Primero decide cuántas voces habrá a la vez, dónde se grabará, si te moverás y quién operará.
+### Problema y solución
 
-En términos generales, hay micrófonos dinámicos, menos sensibles a lo lejano y por ello tolerantes en salas imperfectas, y micrófonos de condensador, más sensibles, que captan mucho detalle y también mucho cuarto. Ninguna familia es mejor para todo. Una grabadora portátil sirve para exteriores y testimonios; una interfaz conectada al ordenador, para sesiones con varias pistas.
+Casi toda nota mezcla tres cosas. El **efecto**: lo que la persona experimentó («me aburrí»). El **diagnóstico**: su idea de por qué («la escena es larga»). La **solución**: lo que propone («córtala»). El efecto es un dato; suele ser verdadero para quien lo dice. El diagnóstico y la solución son hipótesis.
 
-Antes de comprar, prueba. Pide prestado, graba la misma frase con dos equipos en tu sala y escucha sin mirar cuál es cuál. Anota también lo aburrido: cables, soportes, filtro antiviento, baterías, tarjetas y un repuesto de lo que puede fallar en mitad de una sesión. Un soporte estable evita golpes que ningún programa quita con limpieza.
+«Más ritmo» no dice dónde ni por qué. Si preguntas, Sandra señala las páginas tres a cinco. Al revisarlas, ves que la hija ordena herramientas durante dos páginas sin que nada se le oponga. El problema no es la longitud: es la falta de obstáculo. Cortar puede servir, y también puede servir que llegue el comprador del taller antes de tiempo.
 
-El equipo entra al presupuesto con su vida útil en mente: si sirve para otros proyectos, no cargues todo su precio a esta temporada sin decirlo.
+**Ejemplo.** Luisa: «No entiendo por qué se enoja». Efecto: confusión ante la reacción. Diagnóstico posible: falta información anterior. Solución que ella propone: que la hija explique que su padre nunca fue a su graduación. Tu solución: en la primera página, la hija encuentra la invitación sin abrir, clavada tras la puerta del taller. **Contraejemplo.** Pegar la explicación en el diálogo porque fue la sugerencia literal. Se resuelve la duda y aparece un discurso.
 
-### La sala manda
+![Seis pasos para tratar una nota de lectura desde que se recibe hasta que se comprueba el efecto del cambio en el borrador](../../../assets/diagramas/clases/46-21-1.svg)
 
-![Cuatro niveles que afectan la calidad del sonido, desde el espacio de grabación hasta la escucha en distintos dispositivos](../../../assets/diagramas/clases/46-21-3.svg)
+La figura muestra el recorrido de una nota. Se ve que diagnosticar y decidir son pasos distintos, y que el último comprueba. La conclusión que sostiene es que una nota no está atendida cuando cambiaste algo, sino cuando cambió el efecto. Deja de valer para erratas y errores de hecho, que se corrigen sin ceremonia.
 
-Las capas muestran que la sala está en la base: lo que ocurre allí condiciona todo lo que viene después. La conclusión es que invertir atención en el espacio rinde más que invertirla en programas de reparación. Deja de valer cuando el sonido del lugar es parte del relato, como un testimonio grabado en un museo, donde cierto ambiente es deseable si no tapa las palabras.
+### Preguntar para llegar al diagnóstico
 
-Dos problemas distintos se confunden a menudo. El **ruido** es lo que suena además de la voz: refrigerador, tráfico, ventilador, notificaciones. El **eco** o reverberación es la propia voz rebotando en paredes duras. El primero se reduce apagando y alejando; el segundo, con superficies blandas: ropa colgada, cortinas, colchones, una habitación amueblada.
+Una nota vaga se vuelve útil con tres o cuatro preguntas hechas sin ponerse a la defensiva. «¿Dónde empezaste a sentirlo?» ubica el efecto. «¿Qué creías que iba a pasar?» revela qué expectativa creó la página anterior. «¿Qué es lo que ella quiere en esa escena, según tú?» muestra si el deseo se lee. «Si tuvieras que quitar algo de ese tramo, ¿qué sobraría?» ofrece una pista sin obligarte a obedecerla.
 
-La cocina de Lucía es el peor cuarto de la casa: azulejos y electrodomésticos. Un dormitorio con armario abierto y lleno suele ser mejor. Compruébalo: graba treinta segundos en cada espacio y escúchalos con audífonos.
+Escucha también lo que la persona cuenta mal. Si Luisa resume la historia diciendo que la hija vende el taller porque necesita dinero, y tú nunca escribiste una necesidad de dinero, la página está permitiendo una lectura que no buscabas. Los resúmenes equivocados son de las notas más valiosas y casi nunca llegan como crítica.
 
-### Micrófono, distancia y nivel
+Toma distancia de las notas sobre gustos. «A mí no me gustan las historias de padres» es una información sobre quien lee. Puede importar si esa persona representa a tu público, y en ese caso el problema es de propuesta. Si no, se agradece y se deja.
 
-Cualquier micrófono mejora cuando está a una distancia constante y razonable de la boca, ligeramente de lado para que los golpes de aire de las pes y las bes no lo golpeen. Lejos, capta más sala; muy cerca, exagera graves y ruidos de boca.
+### Un formato de registro que se sostiene
 
-Ajusta el **nivel de entrada** con la frase más fuerte que la persona dirá, no con un «hola» tímido. Si la señal supera el máximo se produce **saturación**, una distorsión que no se repara con bajar el volumen después. Deja margen.
+El registro funciona si es rápido de llenar. Basta una fila por nota con número, autor, versión leída, texto literal, efecto, diagnóstico, capa, decisión, razón y versión en que se atendió. El texto literal importa: al cabo de unas semanas, tu paráfrasis se parecerá más a lo que tú pensabas que a lo que te dijeron.
 
-Graba cada voz en una pista separada cuando puedas; podrás corregir una sin tocar las demás. Usa audífonos cerrados para detectar problemas en el momento. Registra unos segundos de silencio de la sala, el **tono de sala**, útil para cubrir cortes.
+Numera las notas y no reutilices números. Así puedes escribir en el registro de cambios «atiende 2, 5 y 8» y rastrear después por qué una escena es como es. Marca las notas abiertas, para no entregar creyendo que todo está resuelto, y conserva las pospuestas en la misma tabla, con el momento en que volverás a mirarlas.
 
-A distancia, pide a cada participante que grabe su propio audio localmente además de la llamada. La llamada comprime y se corta.
+### Cómo agrupar
 
-### Grabar testimonios sin romper la confianza
+Antes de actuar, junta las notas y busca el mismo problema bajo nombres distintos. «Lenta», «no sé qué quiere» y «la mesa aparece muy tarde» pueden ser una sola cosa: el deseo se presenta en la página seis. Un cambio resuelve tres notas. Por el contrario, tres personas que dicen «el final» pueden estar hablando de cosas distintas.
 
-Una entrevista exige una preparación distinta de la ficción. La persona no interpreta: cuenta algo propio y puede decir más de lo que quería.
+No cuentes votos como si fuera una elección. Que varias personas tropiecen en el mismo sitio es una señal fuerte. Que una sola señale un error de oficio, como una imposibilidad física, basta.
 
-Antes de encender el micrófono, explica de qué trata la serie, qué fragmentos suelen usarse, que la edición acorta y reordena, dónde se publicará y qué puede hacer si después quiere quitar algo, con una fecha límite realista. Pide el consentimiento por escrito o grabado, según lo que sea válido donde vives.
+### Leer en voz alta como instrumento
 
-Haz preguntas abiertas y deja silencios. No completes las frases de la otra persona. Si menciona a terceros identificables, piensa si puedes publicar eso: quien es nombrado no ha consentido.
+Una lectura de mesa, con personas que leen los papeles y otra que lee las acciones, descubre lo que la lectura silenciosa oculta: réplicas que no salen de la boca, escenas que no terminan, dos voces que suenan iguales y chistes que mueren. No hace falta que sean actores, aunque con actores se aprende más.
 
-Al terminar, pregunta si hay algo que preferiría que no apareciera y anótalo con la marca de tiempo. Esa nota debe llegar a quien edita, que quizá no estuvo presente.
+Prepara la sesión. Reparte copias numeradas, pide que no interpreten en exceso y cronometra por escenas. Mientras leen, no sigas el texto: míralos. Anota dónde tropiezan, dónde alguien levanta la vista y dónde se ríen sin que lo esperaras. Al terminar, pregunta primero a quienes leyeron qué les faltó para saber cómo decir una línea. Esas respuestas apuntan directo a la falta de objetivo.
 
-En el caso de Lucía los testimonios son ficticios y los dicen actores. Aun así, el episodio debe dejarlo claro: un oyente no puede distinguir por el sonido una entrevista real de una bien interpretada.
+La duración leída es solo una aproximación a la duración filmada, que depende de acciones, silencios y montaje. Aun así, si una escena pensada como breve ocupa el triple que las demás, hay algo que mirar.
 
-### La sesión de grabación
+### Ordenar por capas
 
-Antes: guion numerado e impreso o en pantalla silenciosa, guía de pronunciación, agua, teléfonos apagados, prueba de dos minutos escuchada de verdad.
+![Capas de revisión desde la historia y la estructura hasta la línea y el formato, que se trabajan de dentro hacia fuera](../../../assets/diagramas/clases/46-21-2.svg)
 
-Durante: di en voz alta el número de escena y de toma. Anota las buenas con su marca de tiempo. Si alguien tropieza, repite desde el comienzo de la frase tras una pausa breve; una palmada deja un pico visible que ayuda a encontrar el punto.
+La figura ordena las capas desde la premisa en el centro hasta el formato en el borde. La conclusión es que se revisa de dentro hacia fuera, porque un cambio en una capa interior puede eliminar todo lo pulido en las exteriores. Deja de valer cuando hay que entregar una muestra pronto y el problema de formato impide que la lean.
 
-Dirige como en Dirección de actores: acciones, no adjetivos. En audio no se ve la mirada, así que la intención tiene que estar en la voz, la distancia y el movimiento. Acercarse al micrófono puede ser una confidencia; alejarse, una despedida.
+En el caso, la nota de Claudio sobre el cementerio es de estructura y de presupuesto. La de ritmo es de escenas. La falta de motivo es de personaje. Primero el personaje, luego la estructura, luego las escenas.
 
-Después: copia en dos soportes antes de que nadie se vaya y verifica que los archivos se abren.
+### Cuando las notas vienen de un encargo
 
-### El flujo de un episodio
+En un encargo conviene acordar desde el principio cuántas rondas de notas se incluyen, quién las reúne, en qué plazo y en qué formato. Lo ideal es recibir un solo documento consolidado. Cuando llegan tres mensajes sueltos con tres opiniones, pide que alguien decida o enuncia tú las contradicciones por escrito antes de empezar a cambiar.
 
-![Secuencia de siete etapas de un episodio de audio: preparar, grabar, respaldar, editar, mezclar y medir, revisar y publicar](../../../assets/diagramas/clases/46-21-1.svg)
+Devuelve cada entrega con una nota corta: qué cambió, qué no y qué necesitas que te confirmen. Si una nueva ronda pide deshacer lo aprobado en la anterior, muéstralo con las versiones. No como reproche, sino para que la decisión se tome sabiendo lo que cuesta.
 
-La secuencia muestra que grabar es una etapa entre siete. La conclusión es que el calendario se arma sumando todas, con revisiones incluidas. Deja de ser lineal cuando la revisión descubre un dato falso o una frase ininteligible y hay que volver a grabar, algo que conviene prever.
+Una nota puede convertirse en un encargo distinto. Pasar de cortometraje dramático a comedia de tres minutos no es reescribir, es escribir otra cosa, y corresponde conversarlo como tal. Lo que corresponde pagar o entregar en ese caso depende del contrato.
 
-Para cada etapa define qué recibe y qué entrega. La edición recibe audios nombrados y notas; entrega un montaje de voz aprobado. La mezcla recibe ese montaje, ambientes y música con licencia; entrega un archivo final medido.
+### Notas de producción
 
-Usa nombres que ordenen: serie, episodio, contenido, versión. `tn_e03_voz_v02.wav` dice más que `final bueno.wav`. Conserva los originales sin tocar y trabaja sobre copias o en sesiones no destructivas.
+No toda nota trata de si el texto es bueno. Muchas tratan de si se puede hacer: una locación, un niño actor, una lluvia, un animal, un permiso. Son reales y no conviene tomarlas como ataque.
 
-### Diseñar el sonido de una escena
+La pregunta útil es qué función cumple lo caro. El cementerio sirve para que la hija diga algo frente a una tumba y para marcar que el padre murió. Lo segundo ya se sabe por el taller. Lo primero puede ocurrir frente a la mesa sin terminar, que además es una imagen propia de él. Se elimina la escena, baja el costo y la historia gana. No siempre ocurre así: a veces lo caro es la razón de la historia, y entonces se dice.
 
-En ficción, el montaje de voces es solo el esqueleto. El diseño añade el lugar, las acciones y la distancia. La tentación es ponerlo todo: cada paso, cada tela, cada silla. El resultado es una escena donde nada destaca.
+### Contradicciones
 
-Elige en cada escena pocos sonidos que el oyente necesite para saber dónde está, qué ocurre y qué cambia. En el museo pueden ser el eco de una sala grande, el manojo de llaves del guardia y el zumbido de una vitrina. El manojo sirve además de identificación: cuando suena, sabemos que él se mueve.
+![Matriz de cuatro casos según si dos notas señalan el mismo problema y si proponen soluciones compatibles](../../../assets/diagramas/clases/46-21-3.svg)
 
-Separa tres planos: lo que está cerca y debe entenderse, lo que sitúa y lo que se percibe apenas. La voz casi siempre ocupa el primero. Un ambiente continuo demasiado presente fatiga, sobre todo con audífonos.
+La figura cruza dos preguntas sobre un par de notas: si señalan lo mismo y si sus soluciones son compatibles. La conclusión es que soluciones opuestas a un mismo problema no anulan el problema. Deja de valer en encargos donde una persona tiene la última palabra y su solución es vinculante; aun así puedes explicar el riesgo.
 
-El silencio es un sonido disponible. Cortar el ambiente justo antes de que la visitante hable dice más que una música de suspenso.
+Sandra quiere una escena más larga del encuentro con el comprador; Claudio quiere menos escenas. Vuelve a la frase del propósito y pregunta cuál sirve. Si las dos sirven, pregunta quién decide y acuerda el orden de prioridad. En un equipo sin ese acuerdo, ganará quien hable al final.
 
-Prueba la escena con alguien que no haya leído el guion y pregúntale dónde cree que está y quién hay. Si se equivoca, el problema no es suyo.
+### Decidir y decir
 
-### Editar en el orden correcto
+Para cada nota elige una de cuatro salidas: **aplicar**, **adaptar** (atender el problema con otra solución), **posponer** o **rechazar**. Escribe la razón en una línea. La razón protege la coherencia y te evita reabrir la discusión cada semana.
 
-Primero la historia: selecciona y ordena. Luego el ritmo: pausas, respiraciones, duración. Después la limpieza: golpes, ruidos, saturaciones puntuales. Por último la mezcla. Limpiar una frase que después cortarás es tiempo perdido.
+Responde con brevedad y sin defensa. «Vimos que no se entendía el enojo; lo sembramos en la página uno con la invitación; dime si ahora se lee.» Cuando rechaces: «Entiendo que el cementerio daba un cierre; preferimos la mesa porque concentra la relación. Si en la lectura sigue faltando cierre, lo revisamos». Si hay contrato, respeta lo que diga sobre quién aprueba.
 
-No quites todas las respiraciones ni todas las dudas; una voz sin aire suena artificial. En testimonios, no muevas palabras de modo que alguien diga lo que no dijo. Cortar para acortar es legítimo; cambiar el sentido, no.
+Distingue entre ceder en lo que se discute y ceder en lo que no quieres firmar. Si una nota te pide afirmar algo falso sobre una persona real, o copiar a otra obra, di que no y explica.
 
-La reducción de ruido aplicada con exceso produce voces metálicas. Compara siempre con el original.
+### Versiones
 
-### La mezcla: que se entienda primero
+Guarda cada versión como archivo distinto, con número y fecha: `llave_v02_2026-03-18`. No sobrescribas. Acompaña cada una de un registro de cambios: qué se movió, por qué y qué notas atiende. Si tu herramienta tiene control de revisiones con marcas, úsalo y conserva una copia limpia.
 
-Mezclar es decidir qué se oye delante en cada momento. La prioridad es casi siempre la palabra. Si una música o un ambiente obliga a esforzarse para entender, baja la música antes de subir la voz.
+En producción audiovisual se usan a veces revisiones marcadas con colores para que todo el equipo sepa qué páginas cambiaron, y las escenas conservan su número aunque se eliminen o inserten. Las convenciones concretas varían entre países y producciones; pregunta antes de renumerar nada.
 
-Iguala las voces entre sí antes de ajustar el total. Dos intérpretes grabados en días distintos pueden sonar en habitaciones distintas; un ambiente común bajo la escena ayuda a reunirlos.
+El registro tiene además valor como prueba de proceso, aunque no reemplaza lo que verás en la clase de registro y protección.
 
-Las entradas y salidas de música deben ser suaves, salvo que el golpe sea intencional. Y avisa a tu oyente con el diseño, no con el susto del volumen: un grito puede sentirse fuerte por la interpretación y la cercanía sin ser mucho más alto que el resto.
+### Comprobar
 
-Comprueba la mezcla en mono, sumando los dos canales. Muchos altavoces pequeños reproducen así, y un efecto que dependía de la separación puede desaparecer. Haz una última escucha al día siguiente, con oído descansado, antes de aprobar.
+Tras reescribir, haz otra escaleta inversa y compárala con la anterior. Pide a un lector nuevo, o al mismo con una pregunta distinta, que te diga qué entiende. Si le preguntas «¿ahora entiendes que está enojada por la graduación?», dirá que sí. Pregunta «¿qué le pasa en la página dos?».
 
-### Sonoridad: que el volumen no salte
+Vigila los efectos laterales: una escena cortada puede llevarse una siembra que se paga al final; un personaje fundido puede saber ahora cosas que no debería.
 
-La **sonoridad** es el volumen percibido a lo largo del tiempo y se mide en unidades como LUFS o LKFS. El **pico verdadero** estima el máximo de la señal, incluido el que puede aparecer al convertirla.
+### Reescribir en otros medios
 
-Apple Podcasts recomienda una sonoridad general cercana a −16 LKFS, con un margen de un decibelio, y un pico verdadero que no supere −1 dB respecto del máximo digital, medidos según la recomendación ITU-R BS.1770 (consultado el 2026-12-26). Otras plataformas o emisoras pueden pedir otra cosa.
+Lo que aquí se dice vale para todos los textos de esta parte, pero cada medio pide una prueba propia. En una obra de teatro, la comprobación es una lectura de pie. En un audiodrama, una maqueta escuchada a ciegas. En un cómic, las miniaturas vistas sin leer el guion. En un juego, una partida en papel. En una historia ramificada, el recorrido de las combinaciones. En un podcast de no ficción, además, volver a las fuentes, porque un recorte nuevo puede alterar el sentido de una voz.
 
-La medida no sustituye al oído. Un episodio puede cumplir el promedio y tener un susurro que no se oye en el autobús. Escucha en audífonos corrientes, en un altavoz de teléfono y en un ambiente con ruido.
+La nota se diagnostica igual, pero el efecto se mide donde se produce. Un comentario sobre ritmo en un guion de audio no se resuelve mirando la página: hay que oírlo. Y un cambio que mejora la lectura puede empeorar la actuación, como una frase más elegante que nadie puede decir de una vez.
 
-### Cuánto cuesta una temporada
+Los medios colaborativos añaden otra capa: tu reescritura puede invalidar trabajo ya hecho, como viñetas dibujadas o líneas grabadas. Antes de cambiar, pregunta qué está producido y calcula el coste. A veces la solución correcta es la que cambia el sentido sin tocar lo ya fabricado, por ejemplo moviendo una línea, reordenando dos escenas o sumando un sonido.
 
-Las horas no son el único costo. Haz una hoja con las mismas columnas que un presupuesto audiovisual: concepto, cantidad, unidad, precio, origen.
+### Cuándo parar
 
-Para *Turno de noche*, con cifras ficticias en unidades monetarias: dos micrófonos prestados (anotados como aporte en especie), audífonos 80, alojamiento del canal 60 por el periodo, música de biblioteca 90, efectos propios, dos intérpretes por cuatro sesiones a 40 cada una (320), diseño de carátula 100, difusión 50. Son 700 u. m. de desembolso. Con una contingencia del diez por ciento, 770.
+Se puede reescribir para siempre. Para detenerte, define antes un criterio: las notas de capa interior resueltas, ninguna confusión grave en una lectura nueva y los cambios recientes de efecto pequeño. Cuando las reescrituras empiezan a devolver el texto a versiones anteriores, es hora de dejarlo descansar o de entregarlo.
 
-Las 174 horas propias no están ahí. Si se valoraran a 8 u. m. la hora, serían 1392 u. m. más. Presenta las dos cifras separadas: lo que sale de la cuenta y lo que cuesta realmente hacer la serie. Quien mire solo la primera creerá que la segunda temporada es barata, y lo será mientras alguien siga trabajando sin cobrar.
+### Técnicas para desbloquear una escena
 
-### Música, efectos y voces
+Cuando ya tienes el diagnóstico y no aparece la solución, cambia una sola variable y escribe la escena otra vez desde cero, sin mirar la anterior. Puedes cambiar quién llega primero, el lugar, la hora, quién sabe el secreto o qué objeto está en las manos. No buscas que la nueva versión sea la definitiva; buscas descubrir qué parte de la escena sobrevive a todo cambio, porque esa es la que importa.
 
-La música de entrada se repite en todos los episodios: asegúrate de que la licencia cubra todos, incluidos los futuros, y la publicación en las plataformas previstas. Una biblioteca de efectos también tiene condiciones. Lo que viste en Derechos musicales y de imagen en producción vale aquí.
+Otra técnica es escribir la escena desde el deseo del otro personaje, como si fuera el protagonista. En el caso, reescribir la entrada de Raúl desde él, que necesita el taller vacío antes de las seis porque mañana llega su mudanza, hace que deje de ser una función y empiece a presionar de verdad.
 
-Para testimonios, pide consentimiento informado: dónde se publicará, si se editará, cómo se identificará a la persona y si puede revisar algo. Para menores, con sus representantes. Si se dramatizan hechos reales, avisa qué es recreación.
+La tercera es poner un límite artificial: media página, sin diálogo, o con una sola réplica. La restricción obliga a encontrar la acción. Luego puedes devolver lo que de verdad falte.
 
-No uses una voz sintética que imite a una persona real sin su permiso y avisa al oyente cuando haya voces generadas.
+Ninguna de estas técnicas sustituye el diagnóstico. Sirven para explorar soluciones a un problema que ya sabes nombrar.
 
-### Cómo registrar el tiempo sin que pese
+### Dejar descansar y volver
 
-Para saber cuánto tarda un episodio basta una hoja con fecha, tarea, persona, hora de inicio y de término. Anota también lo que no estaba en la lista: buscar un archivo, repetir una toma por un ruido, resolver un permiso, responder correos.
+El tiempo es una herramienta. Al escribir conoces la intención de cada frase y la lees con esa intención puesta. Unos días después, parte de ella se ha borrado y ves lo que la página de verdad dice. Si no tienes días, cambia la forma de lectura: imprime, usa otra tipografía, lee en voz alta o pide que alguien te lo lea.
 
-Después del piloto, compara cada fila con el supuesto. Si la mezcla tardó el doble, pregunta por qué antes de corregir el número: quizá fue la primera vez y bajará, o quizá el formato tiene más efectos de los que puedes sostener. En el segundo caso, lo que se ajusta es el formato.
+Planifica ese descanso dentro del calendario, no como lo que sobra. Una entrega que no deja ninguna noche entre la reescritura y el envío viaja con fallos que habrías visto a la mañana siguiente.
 
-Actualiza la estimación tras dos o tres episodios. Con esos datos podrás decir a otra persona cuánto cuesta colaborar contigo, y decidir con fundamento si habrá segunda temporada.
+### Ordenar el archivo del proyecto
 
-### Cuánto tarda un episodio
+Un proyecto con muchas rondas se desordena solo. Usa una carpeta con las versiones numeradas, otra con las notas recibidas tal como llegaron, el registro de decisiones y el archivo de descartes. No renombres archivos antiguos ni los edites, porque son la memoria de cómo se llegó aquí.
 
-La mejor forma de estimar es cronometrar un piloto. Mientras no lo tengas, trabaja con supuestos declarados. Para un episodio ficticio de veinte minutos, Lucía supone:
+Si trabajan dos personas, acordad quién tiene la versión maestra en cada momento. Dos copias editadas en paralelo producen la peor pérdida: cambios que alguien creyó hechos y no están. Si usas un sistema de control de versiones o un documento compartido con historial, sigue siendo necesario marcar hitos con nombre, porque nadie encontrará la versión que se envió entre cientos de guardados automáticos.
 
-| Tarea | Horas supuestas |
-| --- | --- |
-| Investigación y guion | 8 |
-| Preparación y citas | 2 |
-| Grabación de voces | 3 |
-| Edición de voz | 5 |
-| Ambientes, efectos y mezcla | 6 |
-| Revisión y correcciones | 2 |
-| Publicación, transcripción y difusión | 3 |
-| Total | 29 |
+Piensa también en la privacidad de ese archivo. Contiene comentarios francos de personas que no esperaban verlos circular. Compartir el registro completo con terceros puede herir o incumplir un acuerdo.
 
-Seis episodios son 174 horas, sin contar el diseño inicial ni imprevistos. Si cada persona dedica seis horas semanales y son dos, disponen de 12 horas por semana: un episodio necesita más de dos semanas. Publicar «cada viernes» desde cero es imposible con esos supuestos.
+### El orgullo
 
-El costo se calcula igual: horas pagadas, intérpretes, música, alojamiento, equipo y contingencia. El trabajo no pagado se anota como aporte, como aprendiste al presupuestar.
+Duele cortar lo que costó. Un archivo de **descartes** ayuda: lo cortado no se pierde. Y recuerda que la nota es sobre la página, no sobre ti. Cuando alguien te hable de tu trabajo con desprecio, puedes poner un límite y aun así anotar lo que pudiera haber de cierto.
 
-### Control de versiones y cadena de entrega
+### Tu reacción inmediata no es la decisión
 
-Con varios episodios en distintas fases, el mayor peligro es publicar el archivo equivocado. Una tabla simple lo evita: una fila por episodio y columnas para guion, grabación, edición, mezcla, revisión, transcripción y publicación, con estado, responsable y fecha.
+Después de recibir notas, deja pasar al menos unas horas antes de contestar. La primera reacción suele ser defender o rendirse, y ninguna de las dos es un diagnóstico. Anota las observaciones, agradece, di cuándo responderás y vuelve a ellas con el texto delante. Muchas notas que parecían injustas resultan señalar algo cierto en un lugar distinto del que nombraron.
 
-Solo una carpeta contiene archivos aprobados, y a ella se copia únicamente cuando la revisión termina. Lo que está en esa carpeta se publica; lo demás, no.
-
-Cuando pidas correcciones, escríbelas con el minuto, el segundo y la acción: «12:40, se oye la silla sobre la palabra "cerrado"; bajar o desplazar». «Suena raro por la mitad» obliga a quien mezcla a adivinar. Agrupa las observaciones en una sola ronda y fija de antemano cuántas rondas habrá.
-
-### Regularidad y reserva
-
-![Tres columnas que comparan publicar al día, acumular una reserva de episodios y producir la temporada completa antes de estrenar](../../../assets/diagramas/clases/46-21-2.svg)
-
-La comparación muestra tres estrategias con riesgos distintos. La conclusión es que, para un equipo con poco tiempo, una reserva o una temporada cerrada protegen mejor que la publicación al día. Deja de valer en programas que comentan actualidad, donde un episodio guardado envejece.
-
-Elige la frecuencia que puedas sostener, no la que te gustaría. Quincenal y puntual es mejor que semanal e interrumpido. Publicar por temporadas permite descansar y revisar.
-
-El calendario se construye hacia atrás desde cada fecha: publicación programada, aprobación final, correcciones, mezcla, edición, grabación, guion cerrado. Cada fecha con responsable.
-
-### Carátula, título y descripción
-
-Antes de oír nada, la persona ve una imagen pequeña y unas pocas palabras. La carátula debe leerse al tamaño de una miniatura: pocos elementos, contraste y el título legible. La fotografía o ilustración necesita permiso, como cualquier imagen.
-
-El título de cada episodio debe distinguirlo de los demás y entenderse fuera de contexto. «Episodio 3» no dice nada; «El cuadro que cambia de sitio» sí, sin revelar el final.
-
-La descripción cuenta de qué trata, para quién, quién participa y si hay contenido sensible. En un audiodrama conviene decir que es ficción. Coloca lo esencial al principio, porque muchas aplicaciones cortan el resto.
-
-### Alojamiento y canal RSS
-
-Un pódcast suele distribuirse mediante un **canal RSS**: un archivo que describe la serie y lista los episodios con la dirección de cada audio. Las aplicaciones lo leen y muestran lo nuevo. El **alojamiento** guarda los archivos y genera o sirve ese canal. Las plataformas de escucha suelen pedir que les indiques la dirección del canal; no siempre guardan el audio.
-
-Necesitas título y descripción, carátula, categoría, idioma, datos de contacto y, por episodio, título, descripción, fecha, duración y archivo. Apple Podcasts admite en RSS audio MP3 o AAC (consultado el 2026-12-26). Los requisitos de carátula y contenido se verifican en cada plataforma.
-
-Guarda el acceso a las cuentas en un lugar que no dependa de una sola persona y comprueba las condiciones del alojamiento: costo, límites, propiedad del canal y cómo te llevas la serie si cambias.
-
-### Antes de pulsar publicar
-
-Revisa: escucha completa del archivo final, datos y nombres verificados, créditos, permisos archivados, sonoridad medida, descripción fiel, avisos de contenido sensible y transcripción. Después de publicar, abre el episodio en una aplicación como lo haría un oyente.
-
-La **transcripción** permite acceder a quien no oye o prefiere leer y facilita buscar. Una transcripción automática tiene errores, sobre todo en nombres y diálogos: corrígela. En un audiodrama, incluye quién habla y los sonidos que importan para la historia.
-
-### Publicar no es llegar
-
-Un episodio subido puede no encontrar a nadie. Prevé, como en cualquier producción, a quién quieres hablar y dónde está. Un fragmento breve con transcripción para compartir, un aviso a una asociación afín, un intercambio de menciones con otra serie pequeña o una escucha colectiva en una biblioteca son acciones posibles, cada una con sus horas.
-
-No compres reproducciones ni uses listas de correo sin consentimiento. Y decide cuándo evaluarás la temporada y con qué criterio: que se terminó, que el equipo quiere seguir, que quienes eran su público la escucharon. Las cifras de descargas, sin comparación ni contexto, rara vez contestan esas preguntas.
-
-### Medir sin engañarse
-
-Las descargas no equivalen a escuchas completas ni a personas. Las aplicaciones reportan datos distintos. Úsalos para preguntas concretas: ¿se abandona pronto el episodio?, ¿qué título se comparte? Con audiencias pequeñas, las cartas y comentarios enseñan más que los porcentajes. No prometas a nadie ingresos por publicidad sin una base real.
-
-### Preguntas frecuentes sobre producción de audio
-
-**¿Hace falta un estudio?** No siempre. Hace falta una sala controlada y una buena colocación. Para escenas con muchas voces, un estudio puede ahorrar más horas de las que cuesta.
-
-**¿Puedo grabar en el mismo archivo a todos?** Sí, pero un problema de una voz afecta a todas. Las pistas separadas dan margen.
-
-**¿Qué formato de archivo uso?** Graba y edita en un formato sin pérdida y exporta al formato que pida el alojamiento.
-
-**¿Puedo cambiar un episodio ya publicado?** Técnicamente suele poder reemplazarse, pero quien ya lo descargó conserva el anterior. Anota las correcciones de datos de forma visible.
+Si una nota te bloquea, pregúntate qué perderías al aplicarla. A veces la respuesta es una escena que te gusta, y eso no es razón suficiente. A veces es el sentido de la obra, y entonces tienes el argumento que necesitabas para rechazarla con claridad.
 
 ## Ejemplo guiado
 
-### Del plan «cada viernes» a un calendario (ficticio)
+Todo lo siguiente es ficticio.
 
-Primer plan: «Grabo el lunes, edito el miércoles y subo el viernes».
+### Versión 1, fragmento
 
-Con los 29 supuestos y 12 horas semanales, Lucía cambia. Temporada de seis episodios, publicación quincenal, y no estrena hasta tener tres terminados. Las 174 horas requieren unas quince semanas de trabajo conjunto; reserva dieciocho con margen. Publicará durante once semanas (seis episodios cada dos semanas van de la semana uno a la once). Si tiene tres listos al estrenar, los otros tres deben producirse antes de sus fechas: el cuarto se publica en la semana siete, seis semanas después del estreno, con unas 87 horas pendientes frente a 72 disponibles en esas seis semanas. No alcanza.
+> INT. TALLER – DÍA
+> ELENA ordena formones en la pared. Uno por uno. Mira la mesa.
+> ELENA: Siempre igual. Todo a medias.
+> Suspira y sigue ordenando.
 
-Corrige otra vez: estrenará con cuatro terminados. Quedan 58 horas; el quinto sale en la semana nueve y el sexto en la once, así que dispone de tiempo suficiente. El piloto dirá si las 29 horas eran ciertas.
+### Registro de notas
 
-### Una toma mala y su diagnóstico
+| N.º | Quién | Nota | Diagnóstico | Decisión | Versión |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Sandra | Más ritmo en 3 a 5 | No hay obstáculo | Adaptar: llega el comprador | v2 |
+| 2 | Luisa | No entiendo el enojo | Sin siembra | Aplicar otra solución: invitación | v2 |
+| 3 | Claudio | Cortar cementerio | Escena cara y repetida | Aplicar | v2 |
+| 4 | Sandra | Alargar encuentro | Comprador sin deseo | Adaptar: deseo sin páginas extra | v2 |
+| 5 | Luisa | El final es frío | Falta acción de ella | Aplicar: lija la mesa | v3 |
+| 6 | Claudio | Menos herramientas en cuadro | Costo de arte | Rechazar: la pared es la biografía del padre | — |
+| 7 | Carpintero | Ese formón no sirve para eso | Error de hecho | Aplicar | v2 |
+| 8 | Sandra | Demasiado diálogo al teléfono | Informa lo ya visto | Aplicar: recorte | v2 |
+| 9 | Yo | La llave no vuelve | Siembra sin pago | Aplicar: cierra con la llave | v3 |
+| 10 | Luisa | ¿Quién es Raúl? | Nombre sin presentar | Aplicar: presentación al entrar | v3 |
 
-El primer piloto suena «lejos y con lata». Escucha: hay eco (azulejos), un zumbido (refrigerador) y saturación en el grito de la visitante. Cambia de cuarto, apaga el refrigerador y acuerda que la actriz se aparte un paso antes de gritar, con nivel ajustado sobre el grito. La segunda prueba no necesita reducción de ruido.
+### Versión 2, fragmento
 
-### Guion de un momento
+> INT. TALLER – DÍA
+> Detrás de la puerta, clavada con una puntilla, una invitación de graduación sin abrir. ELENA la ve. Cierra la puerta para no verla.
+> Golpes. RAÚL, el comprador, entra con una huincha de medir.
+> RAÚL: Me dijeron que hoy quedaba vacío.
+> ELENA: Hoy queda.
+> RAÚL mide la mesa sin terminar. Ella le quita la huincha.
 
-Texto original del episodio uno:
+### Qué cambió
 
-> (Pasos en un pasillo vacío. Un interruptor.)
->
-> GUARDIA. *(Bajo, cerca.)* Las nueve. Cerrado.
->
-> (Silencio. Una silla que se arrastra, lejos.)
->
-> GUARDIA. He dicho que está cerrado.
+El enojo tiene un origen visible sin explicarlo. El obstáculo obliga a actuar. El gesto de quitar la huincha revela apego antes de que ella lo admita. La frase «Siempre igual» desaparece porque ya no hace falta.
 
-La silla suena lejos y a un lado: el oyente sabe que hay alguien más sin que nadie lo diga. En la transcripción se escribe «[una silla se arrastra al fondo]».
+### Comprobación
 
-### La semana en que todo falla
+Un lector nuevo dice: «Está enojada con él porque no fue a algo de ella, pero no quiere que otro toque sus cosas». Coincide con el propósito. La nota 6 se comunica a Claudio con la razón y una propuesta: la pared se arma con herramientas prestadas en un solo plano.
 
-A mitad de temporada, el intérprete del guardia no puede grabar durante quince días. Lucía abre el calendario: el episodio cinco está sin voces y sale en tres semanas.
+### Caso 2: una nota correcta con una solución que no sirve
 
-Tiene tres opciones y escribe el costo de cada una. Sustituirlo rompe la continuidad de la voz. Reescribir el episodio para que el guardia no aparezca cuesta unas horas de guion y puede funcionar, porque la visitante y la hija tienen material propio. Aplazar dos semanas mantiene el plan artístico y exige avisar.
+En la versión 3, un cuarto lector comenta que Raúl, el comprador, desaparece sin consecuencia y propone que al final regrese y confiese que era amigo secreto del padre. La observación sobre la desaparición es justa. La solución introduce una revelación sin siembra y desplaza el centro desde la hija hacia un desconocido.
 
-Elige aplazar y publica en el canal un aviso de un minuto con la nueva fecha. Anota en la biblia que, para la próxima temporada, se grabarán todas las voces antes de estrenar.
+Se vuelve a la función. Raúl sirve para poner plazo y para que ella defienda la mesa. El plazo necesita cerrarse. La salida más simple es que Raúl vuelva a la hora convenida y que ella le entregue el resto del taller, sin la mesa. No hay confesión. La mirada de él a la superficie recién lijada basta, y él pregunta: «¿Esa no?». Ella contesta: «Todavía no está».
+
+La frase final dice más sobre la relación con el padre que cualquier explicación, y nace de un elemento que ya estaba. La nota se registra como adaptada: se atendió el problema y se descartó el remedio propuesto. Conviene contarle al lector cuál fue su aporte, porque vio algo que los tres anteriores no habían visto.
+
+### Comparar dos versiones
+
+Antes de dar por buena la nueva, pon las dos escaletas inversas lado a lado. Marca qué escenas desaparecieron, cuáles cambiaron de lugar y en qué página se presenta ahora el deseo. Verifica que cada objeto sembrado tenga pago: la invitación, la huincha, la llave. Si la versión nueva es más corta pero el giro llega proporcionalmente más tarde, no has ganado ritmo.
 
 ## Práctica
 
-### Taller: un piloto de cinco minutos y su plan
+Reserva unas cinco horas en dos días distintos.
 
-Materiales: teléfono o grabadora, audífonos, programa de edición de audio gratuito o disponible, un guion de dos páginas. Tiempo estimado: cuatro horas.
+**Paso 1, propósito (15 minutos).** Una frase sobre lo que intenta tu texto.
 
-1. Graba treinta segundos en tres espacios y elige uno, anotando por qué (veinte minutos).
-2. Graba el guion con marcas de toma y tono de sala (cuarenta minutos).
-3. Haz dos copias (cinco minutos).
-4. Edita en orden historia, ritmo, limpieza y mezcla, cronometrando cada fase (una hora y media).
-5. Mide la sonoridad con la herramienta de tu programa y ajusta (veinte minutos).
-6. Escribe la transcripción y el registro de permisos (treinta minutos).
-7. Con los tiempos reales, redacta `plan-de-temporada.md` (treinta y cinco minutos).
+**Paso 2, escaleta inversa (45 minutos).** Una línea por escena o momento con lo que ocurre.
 
-Entregables: el audio del piloto, la transcripción y el plan.
+**Paso 3, lecturas (60 minutos).** Dos personas, con cuatro preguntas observables. Anota textualmente.
 
-### Qué entrega Lucía a su compañera
+**Paso 4, registro (60 minutos).** Diez notas, incluida al menos una tuya, con efecto, diagnóstico, decisión y capa.
 
-Al cerrar el plan, Lucía comparte una carpeta con la biblia, la plantilla de sesión, la tabla de estados, los permisos y el acceso a las cuentas. Le pide que simule publicar el episodio uno sin preguntarle nada.
+**Paso 5, plan (20 minutos).** Ordena por capa y agrupa.
 
-La compañera llega hasta la descripción y se detiene: no sabe qué créditos poner para la música. El dato estaba en un correo. Lo trasladan a la biblia. La prueba muestra la diferencia entre un plan que vive en la cabeza de alguien y uno que otra persona puede ejecutar.
+**Paso 6, reescritura (90 minutos).** Nueva versión con nombre y fecha. Anota los cambios.
+
+**Paso 7, comprobación (30 minutos).** Nueva escaleta inversa y una pregunta a un lector. Registra el efecto.
+
+Entrega `notas-y-reescritura.md` con propósito, registro, lista de versiones y respuesta a una nota rechazada.
+
+### Un diario breve de reescritura
+
+Mientras trabajas, anota en dos líneas al final de cada sesión qué intentaste y qué duda queda. Al volver, leer esas líneas te evita repetir un experimento que ya fracasó. Con el tiempo verás patrones propios: quizá siempre empiezas demasiado pronto, explicas al final o te cuesta dar un deseo concreto al segundo personaje. Esos patrones son lo que puedes revisar antes de pedir ninguna nota, y son el aprendizaje que se traslada de una obra a la siguiente.
 
 ## Ejercicios
 
-### 1. Ruido o eco
+### 1. Descomponer
 
-Describe cómo distinguirías ambos y una medida para cada uno.
+Separa efecto, diagnóstico y solución en «El protagonista es antipático, hazlo salvar un perro».
 
-Criterio de aceptación: la prueba es audible y la medida no depende de software.
+**Criterio de aceptación:** propones dos diagnósticos distintos y una solución para cada uno. **Pista:** pregunta si hace falta simpatía o interés.
 
-### 2. Calcula la temporada
+### 2. La misma causa
 
-Ocho episodios de 18 horas y tres personas con cuatro horas semanales.
+Inventa cuatro notas diferentes que nazcan de un único problema de estructura.
 
-Criterio: semanas de trabajo y propuesta de frecuencia. Solución: 144 horas entre 12 semanales son 12 semanas, más margen.
+**Criterio de aceptación:** un solo cambio las atiende. **Solución comentada:** un deseo que aparece tarde suele producirlas.
 
-### 3. Editar sin mentir
+### 3. Contradicción
 
-Testimonio inventado: «No me daba miedo, salvo la noche del apagón». Alguien propone dejar «No me daba miedo».
+Dos personas piden finales opuestos. Redacta tu decisión.
 
-Criterio: explicas por qué altera el sentido y propones otro recorte.
+**Criterio de aceptación:** se apoya en el propósito y dice quién decide.
 
-### 4. Permisos
+### 4. Lo caro
 
-Lista los permisos de un episodio con dos actores, un testimonio, música de biblioteca y un sonido grabado en un museo.
+Sustituye una escena con multitud conservando su función.
 
-Criterio: cada uno con titular, alcance y documento.
+**Criterio de aceptación:** nombras la función antes de reemplazar.
 
-### 5. Plan de contingencia
+### 5. Responder que no
 
-La narradora pierde la voz tres días antes.
+Escribe la respuesta a una nota que no aplicarás.
 
-Criterio: decisión sobre reserva, fecha y aviso al público.
+**Criterio de aceptación:** reconoce el efecto, da razón breve y deja abierta la comprobación.
 
-### 6. Ficha de publicación
+### 6. Efectos laterales
 
-Escribe título, descripción y créditos de un episodio.
+Corta una escena de tu texto y lista todo lo que dependía de ella.
 
-Criterio: la descripción informa sin prometer lo que no hay e incluye avisos.
+**Criterio de aceptación:** al menos una siembra o dato localizado y resuelto.
+
+Antes de cerrar la sesión de práctica, revisa el registro y busca patrones. Si siete de las diez notas caen en la misma capa, ya sabes dónde concentrar la próxima obra. Si ninguna es tuya, todavía estás esperando que otros lean por ti lo que puedes ver solo con una escaleta inversa. Añade al final una línea con lo que harías antes la próxima vez.
+
+Revisa también el tono de tus respuestas antes de enviarlas. Una frase correcta escrita con prisa puede sonar a reproche. Léela como si la recibieras tú de alguien que puso tiempo en leerte, y quita lo que solo sirve para tener razón.
+
+Si dudas entre enviar o esperar, anota qué duda concreta queda y quién podría resolverla. Una duda con nombre se atiende; una inquietud vaga solo retrasa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Voz con eco | Sala de superficies duras | Cambiar o tratar el espacio antes de grabar |
-| Distorsión en los gritos | Nivel ajustado con voz baja | Probar con la línea más fuerte |
-| Archivos perdidos | Una sola copia | Respaldar dos veces antes de salir |
-| Volumen desigual | No se midió la mezcla | Igualar y comprobar sonoridad y picos |
-| Serie interrumpida en el tercero | Frecuencia basada en optimismo | Cronometrar y crear reserva |
-| Música reclamada | Licencia sin alcance para la serie | Verificar usos y futuros episodios |
-| Transcripción ilegible | Se publicó la automática | Revisar nombres, hablantes y sonidos |
+| El texto empeora con cada ronda | Se aplican soluciones sin diagnosticar | Vuelve al efecto y decide tú |
+| Se pulen frases que luego se borran | Orden invertido de capas | Revisa de dentro hacia fuera |
+| Nadie sabe cuál es la versión vigente | Archivos sobrescritos o sin fecha | Numera, fecha y registra |
+| La discusión se repite | Decisiones sin razón anotada | Escribe la razón |
+| El autor se defiende y el lector calla | Se toma la nota como juicio personal | Escucha y pregunta dónde |
+| Aparecen incoherencias nuevas | No se revisaron efectos laterales | Haz escaleta inversa tras reescribir |
 
-El error que más series cierra es el calendario sin horas reales. El que más daño hace a las personas es publicar un testimonio editado o fuera del contexto consentido. El primero se evita con un piloto; el segundo, con honestidad y revisión.
+El más dañino es el primero, porque el autor cree estar mejorando. Se detecta comparando la versión nueva con el propósito escrito. El segundo gasta tiempo, que en un encargo es dinero.
 
 ## Autoevaluación
 
-1. ¿Qué no suele poder arreglarse en edición?
+**1. ¿Qué parte de una nota es un dato?**
 
 <details><summary>Respuesta</summary>
 
-Una saturación fuerte, una reverberación marcada o un ruido que tapa las palabras; se reducen en parte, a menudo con artefactos.
+El efecto que experimentó la persona. El diagnóstico y la solución son hipótesis.
 
 </details>
 
-2. ¿Por qué editar la historia antes de limpiar?
+**2. ¿Qué es una escaleta inversa?**
 
 <details><summary>Respuesta</summary>
 
-Para no invertir tiempo en material que se descartará.
+Un resumen escena por escena de lo que ocurre en el borrador, hecho después de escribir, para ver su forma real.
 
 </details>
 
-3. ¿Qué hace un canal RSS?
+**3. ¿Por qué revisar de dentro hacia fuera?**
 
 <details><summary>Respuesta</summary>
 
-Describe la serie y sus episodios, con la dirección de cada audio, para que las aplicaciones los muestren.
+Porque un cambio de premisa o estructura puede eliminar escenas cuyo diálogo ya habías pulido.
 
 </details>
 
-4. ¿Qué recomienda Apple Podcasts sobre sonoridad?
+**4. ¿Qué haces con soluciones opuestas al mismo problema?**
 
 <details><summary>Respuesta</summary>
 
-Cerca de −16 LKFS con un margen de 1 dB y pico verdadero no superior a −1 dB, según la consulta indicada. Hay que verificar vigencia.
+Aceptar que el problema existe, buscar tu propia solución desde el propósito y confirmar quién decide.
 
 </details>
 
-5. ¿Cuándo no conviene una temporada cerrada?
+**5. ¿Cómo tratas una nota de presupuesto?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el contenido depende de la actualidad o se quiere responder a lo que diga la audiencia.
+Identificando la función de lo caro y buscando otra forma de cumplirla, o explicando por qué es esencial.
 
 </details>
 
-6. ¿Qué debe incluir la transcripción de un audiodrama?
+**6. ¿Qué cuatro decisiones puede recibir una nota?**
 
 <details><summary>Respuesta</summary>
 
-El diálogo, quién habla y los sonidos que aportan información a la historia.
+Aplicar, adaptar, posponer o rechazar, siempre con razón.
 
 </details>
 
-7. ¿Por qué no basta que el promedio de sonoridad sea correcto?
+**7. ¿Cómo compruebas sin inducir la respuesta?**
 
 <details><summary>Respuesta</summary>
 
-Porque puede haber pasajes inaudibles o demasiado fuertes en situaciones reales de escucha.
+Con una pregunta abierta sobre lo que entiende, sin mencionar tu intención.
 
 </details>
+
+**8. ¿Cuándo detener la reescritura?**
+
+<details><summary>Respuesta</summary>
+
+Cuando se cumple un criterio fijado antes y los cambios ya solo oscilan entre versiones.
+
+</details>
+
+**9. ¿Qué es un resumen equivocado y por qué importa?**
+
+<details><summary>Respuesta</summary>
+
+Es la versión de tu historia que cuenta un lector con algo que no escribiste o sin algo esencial. Muestra qué permite entender la página, aunque nadie lo presente como crítica, y suele señalar un dato que falta o una señal ambigua.
+
+</details>
+
+**10. ¿Para qué sirve numerar las notas?**
+
+<details><summary>Respuesta</summary>
+
+Para rastrear qué cambio atiende cada una, ver cuáles siguen abiertas y explicar más tarde por qué una escena es como es, sin depender de la memoria.
+
+</details>
+
+Antes de pasar a la clase siguiente, comprueba que tu versión final está fechada y que el registro indica qué notas quedaron abiertas. Esa doble anotación es lo que te permitirá retomar el trabajo dentro de meses sin volver a discutir lo ya resuelto.
 
 ## Glosario
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Pódcast | Podcast | Serie de audio por episodios escuchable a demanda |
-| Audiodrama | Audio drama | Ficción sonora interpretada |
-| Canal RSS | RSS feed | Archivo que describe la serie y sus episodios |
-| Alojamiento | Hosting | Servicio que guarda los audios y sirve el canal |
-| Tono de sala | Room tone | Silencio grabado del espacio |
-| Saturación | Clipping | Distorsión por superar el nivel máximo |
-| Sonoridad | Loudness | Volumen percibido a lo largo del tiempo |
-| Pico verdadero | True peak | Estimación del máximo real de la señal |
-| Transcripción | Transcript | Texto de lo que se oye, con hablantes y sonidos |
-| Episodio piloto | Pilot | Prueba para validar formato y tiempos |
+| Reescritura | Rewrite | Cambio de un texto con propósito a partir de una lectura |
+| Nota | Note | Observación sobre una versión |
+| Escaleta inversa | Reverse outline | Resumen de lo que de hecho ocurre en un borrador |
+| Diagnóstico | Diagnosis | Hipótesis sobre la causa de un efecto |
+| Nota de producción | Production note | Observación sobre viabilidad, coste o logística |
+| Registro de cambios | Change log | Lista de lo modificado y su razón |
+| Versión | Draft | Estado fechado e identificable del texto |
+| Páginas revisadas | Revision pages | Páginas marcadas como cambiadas en una producción |
+| Lectura de mesa | Table read | Lectura en voz alta con varias personas |
+| Descartes | Cuts file | Archivo donde se guarda lo eliminado |
 
 ## Evidencia y criterio de aceptación
 
-Entrega el plan, el piloto y la transcripción.
+La evidencia es `notas-y-reescritura.md`.
 
-Lista de verificación:
+- Propósito en una frase.
+- Diez notas con efecto, diagnóstico, decisión y versión.
+- Al menos una nota adaptada y una rechazada con razón.
+- Versiones con nombre y fecha.
+- Comprobación posterior registrada.
 
-- [ ] El formato está descrito y las funciones tienen nombre.
-- [ ] El flujo indica entradas, salidas y revisión.
-- [ ] Las horas salen de un piloto o están marcadas como supuesto.
-- [ ] El calendario tiene reserva y fechas de cierre.
-- [ ] Hay registro de permisos y respaldo.
-- [ ] La sonoridad se midió y se escuchó en dos equipos.
-- [ ] La transcripción fue revisada.
-
-| Nivel | Criterio |
+| Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de ideas sin flujo, horas ni permisos |
-| Suficiente | Plan ejecutable con calendario y controles |
-| Sólido | Además, tiempos medidos, reserva calculada y contingencias probadas |
+| Insuficiente | Lista de cambios sin diagnóstico ni versiones |
+| Suficiente | Diez notas diagnosticadas, decididas y aplicadas por capas |
+| Sólido | Además, contradicciones resueltas desde el propósito y efecto verificado por un lector |
 
 ## Límites
 
-No es un curso de ingeniería de sonido ni recomienda equipos o plataformas. Los requisitos técnicos, las categorías y las políticas de cada servicio cambian; verifícalos. La radio tiene normas propias que no se tratan aquí.
+No cubre la edición de desarrollo de libros en profundidad ni la gestión de grandes salas de guion. Las prácticas de notas, aprobaciones y revisiones cambian según país, sindicato, productora y contrato. Lo que un contrato diga sobre número de reescrituras, pagos o crédito depende de la ley aplicable y de lo firmado; no es asesoría legal.
 
-La ley sobre grabar conversaciones, proteger datos y usar voces depende del país; no es asesoría legal. La IA puede ayudar a transcribir o a ordenar notas, pero revisa todo y no subas testimonios confidenciales a servicios que no controlas; declara su uso. En ética, quien confió su historia merece que se cuide. En accesibilidad, publica transcripción y cuida la inteligibilidad.
+En cuanto a ética, respeta la confidencialidad del texto ajeno cuando hagas de lector y no uses ideas de otro. En accesibilidad, ofrece el texto en formato que funcione con lectores de pantalla. Si usas inteligencia artificial para resumir o sugerir cambios, ten presente que pegar un guion en un servicio externo es entregarlo a un tercero: revisa las condiciones y los acuerdos de confidencialidad, verifica lo que afirme y declara su uso.
 
-Tampoco trata la monetización, los patrocinios ni los contratos con plataformas que encargan series, que añaden obligaciones sobre exclusividad, entregas y propiedad. Si recibes una propuesta así, léela con las herramientas de la clase de contratos y consulta antes de ceder el canal o el nombre de la serie, porque recuperarlos después puede no ser posible.
+### ¿Cuántos lectores necesito?
 
-Por último, una serie publicada sigue existiendo cuando el equipo se ha dispersado. Decidid por escrito quién mantiene el pago del alojamiento, quién responde a los mensajes, cuánto tiempo seguirán disponibles los episodios y qué pasa si una persona entrevistada pide retirar su participación dentro de un año. Son preguntas pequeñas al comienzo y difíciles cuando nadie recuerda las contraseñas.
+Pocos y distintos suelen bastar al principio. Más lecturas no sirven si no tienes tiempo de diagnosticarlas.
+
+### ¿Y si no estoy de acuerdo con quien paga?
+
+Explica tu diagnóstico, ofrece una alternativa y deja registro. La decisión puede no ser tuya según el contrato.
 
 ## Fuentes
 
-1. Apple Podcasts for Creators, requisitos de audio (oficial, consultada el 2026-12-26). Qué respalda: formatos admitidos, sonoridad y pico recomendados.
-2. Recomendación ITU-R BS.1770, medición de sonoridad y pico verdadero (sugerida, no consultada en esta versión). Qué respalda: el método de medida que cita Apple.
-3. Jessica Abel, *Out on the Wire* (sugerida, no consultada en esta versión). Qué respalda: el proceso de producción de radio y audio narrativo.
-4. Especificación RSS 2.0 (sugerida, no consultada en esta versión). Qué respalda: la estructura general de un canal de distribución.
+- Peter Dunne, *Emotional Structure*. Qué respalda: la reescritura centrada en la línea emocional del guion (sugerida, no consultada en esta versión).
+- Linda Seger, *Making a Good Script Great*. Qué respalda: un enfoque sistemático de revisión por estructura, personaje y escena (sugerida, no consultada en esta versión).
+- John Truby, *The Anatomy of Story*. Qué respalda: la coherencia entre premisa, personaje y estructura como base de diagnóstico (sugerida, no consultada en esta versión).
+- Liz Lerman y John Borstel, *Critical Response Process*. Qué respalda: un modo de dar devoluciones que separa observación y opinión (sugerida, no consultada en esta versión).
+- Scott Norton, *Developmental Editing*. Qué respalda: el trabajo de diagnóstico y reorganización de un manuscrito (sugerida, no consultada en esta versión).
+- Ed Catmull, *Creativity, Inc.* Qué respalda: el uso de reuniones de devolución franca en un estudio de animación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Aplica Guion radiofónico y audiodrama, Guion de podcast narrativo y Música, sonido y diseño sonoro. Comparte permisos con Derechos musicales y de imagen en producción y planificación con Producción de teatro: sala, gira y público.
+Retoma Edición de desarrollo de la parte de corrección, la Sala de guionistas y trabajo colaborativo y todas las clases donde evaluaste objetivo, obstáculo y cambio. Prepara Pitch, logline y dossier de guion, que solo tiene sentido con una versión estable.
 
-La siguiente clase, Producción de audiolibro dirigida, mantiene el micrófono y cambia la obligación: ya no escribes para el oído, sino que llevas a la voz un texto que existe y que debe respetarse de principio a fin durante muchas horas.
+El siguiente paso es Registro y protección del guion. Tus versiones fechadas serán una de las pruebas de tu proceso, y aprenderás qué demuestran y qué no.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.20](../../46/20/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.22 →](../../46/22/README.md)**
+**[← Clase 46.20](../../46/20/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.22 →](../../46/22/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

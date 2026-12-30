@@ -1,350 +1,422 @@
 <div align="center">
 
-# 📗 Clase 27.04 — ISNI, GTIN y códigos de barras
+# 📗 Clase 27.04 — CSS para ebooks y compatibilidad en lectores
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 4 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 4 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.03](../../27/03/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.05 →](../../27/05/README.md)**
+**[← Clase 27.03](../../27/03/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.05 →](../../27/05/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-Traes dos cosas de clases anteriores. La primera es que un ISBN identifica un producto concreto y se puede comprobar con un dígito de control. La segunda es que una persona puede firmar de varias formas y que identificadores como ORCID ayudan a reconocerla. Esta clase une ambas líneas por los extremos: cómo se identifica a quien crea en el ecosistema cultural más allá de la investigación y cómo un número impreso como barras permite que una caja registradora reconozca tu libro sin que nadie lo teclee.
+Traes de HTML/CSS para EPUB la sintaxis básica: un selector elige elementos y unas propiedades dicen cómo se ven. De EPUB: estructura y paquete sabes que la hoja de estilo es un archivo aparte, declarado en el manifiesto y enlazado desde cada capítulo. Y de EPUB reflowable y fixed layout sabes que, en un libro que fluye, el programa de lectura recompone el texto. Esta clase trata de cómo escribir un estilo que sobreviva a esa recomposición.
 
-El caso conductor es inventado. Tomás Iribarne ha autopublicado un libro de relatos, *Lejos del muelle*, firmado con el seudónimo «T. Arenal». Quiere venderlo en la librería de su barrio y en una feria. La librera le pide que el ejemplar traiga código de barras legible, y un amigo le recomienda que registre su identidad como autor para que sus obras no se mezclen con las de un homónimo. Tomás copia un código de barras de internet, lo pega en la contracubierta, lo reduce hasta que cabe en una esquina y lo imprime sobre una foto. En la librería no se lee.
+El caso es inventado. Javier Torres, maquetador de una editorial ficticia, ha copiado al EPUB la hoja de estilo de la versión impresa de un libro de cuentos, *Las luces del puerto*, de la autora Elena Soto. En su computadora se ve igual que el papel. La correctora Lucía Ferrer lo abre en su lector de tinta electrónica, sube la letra y descubre que los párrafos siguen diminutos, los títulos se montan sobre el texto y la sangría ocupa media pantalla.
 
-Al terminar tendrás un código de barras generado y comprobado para un ISBN de práctica, con una nota escrita sobre su zona de silencio, su tamaño, su contraste y el resultado de la lectura, además de una línea que distingue qué identificador corresponde al producto y cuál a la persona.
+Vas a producir un archivo `ebook.css` probado en tres lectores y una tabla `diferencias.md` con lo que cambió entre ellos. Trabaja sobre una copia de tu libro de prueba, que debe incluir al menos un título de dos niveles, una cita, unos versos, una tabla pequeña, una nota y una imagen.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué identifica un ISNI y en qué se diferencia de ORCID y de un nombre.
-2. Explicar qué es un GTIN y por qué el ISBN de trece cifras funciona como tal.
-3. Distinguir identificación de producto, de obra y de persona sin confundirlas.
-4. Describir las partes de un símbolo EAN-13 y la función de la zona de silencio.
-5. Generar y comprobar un código de barras antes de enviarlo a imprenta.
-6. Diagnosticar por qué un código no se lee y proponer la corrección adecuada.
-7. Decidir cuándo conviene añadir un código complementario de precio y qué hay que verificar.
+1. Explicar cómo se combinan los estilos del programa, del libro y de la persona que lee.
+2. Sustituir medidas fijas por unidades relativas en letra, márgenes y sangrías.
+3. Escribir un CSS mínimo para párrafos, títulos, citas, versos, imágenes y tablas.
+4. Pedir saltos y evitar cortes feos sin depender de que se cumplan.
+5. Comprobar la hoja de estilo en varios lectores y registrar las diferencias.
+6. Retirar reglas que estorban la adaptación o el contraste.
 
 ## Por qué importa
 
-El código de barras es el metadato que tiene consecuencias físicas. Si no se lee, alguien tiene que teclear trece cifras en una cola, o el sistema de la tienda rechaza el artículo, o un distribuidor devuelve cajas para que se reetiqueten. No es un problema que se descubra en la pantalla de quien diseña: aparece en el mostrador, cuando ya hay ejemplares impresos.
+La hoja de estilo es el punto donde muchas editoriales pierden la batalla con el soporte. Una regla escrita con buenas intenciones, por ejemplo fijar el tamaño de letra para que «se vea bonito», puede impedir que una persona con baja visión la agrande. Otra, un color gris suave para las notas, puede desaparecer en modo oscuro. Otra, un margen grande para imitar el papel, puede dejar tres palabras por renglón en un teléfono.
 
-Y la confusión entre identificar un producto y identificar a una persona causa otro daño, más lento: las obras de dos autores con el mismo nombre se mezclan en catálogos, o una editorial intenta usar el ISBN para «registrar» a la autora y descubre tarde que ese número no dice nada de ella.
+Además, el CSS de un libro no se comporta como el de una web moderna. Cada programa implementa una parte, algunos imponen sus reglas y otros ignoran propiedades enteras. Quien escribe CSS complejo para un ebook suele estar escribiendo para un solo programa, sin saberlo.
+
+La respuesta no es rendirse ni dejar el libro sin estilo. Es escribir pocas reglas, con unidades que crezcan, que expresen la jerarquía del libro y que no se rompan si alguna no se aplica.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| ISNI | Número estable para identidades públicas creativas | Separa homónimos y une variantes de nombre |
-| GTIN | Número comercial global de un producto | Permite que cualquier punto de venta lo reconozca |
-| EAN-13 | El GTIN de trece cifras dibujado como barras | Se lee a máquina sin teclear |
-| Zona de silencio | Blanco obligatorio a los lados | Sin él, el lector no sabe dónde empieza |
-| Verificación | Probar la impresión real | Detecta fallos que la pantalla oculta |
+| Cascada | Varias fuentes de reglas compiten y ganan según su origen | Explica por qué tu regla a veces no se ve |
+| Unidades relativas | Las medidas se calculan sobre la letra vigente | Permiten ampliar sin descuadrar |
+| Cortes de pantalla | Se piden propiedades de salto y de líneas sueltas | Evitan títulos abandonados y páginas vacías |
+| Preferencias | La persona cambia letra, fondo y márgenes | Deciden quién puede leer |
+| Pruebas | Cada lector interpreta de forma distinta | Sin ver no se sabe |
 
 ## La idea, paso a paso
 
-### Qué hace un identificador de personas
+### De dónde salen las reglas que ves
 
-El **ISNI** (International Standard Name Identifier) es un identificador de dieciséis caracteres definido por la norma ISO 27729 para las **identidades públicas** de personas y organizaciones que intervienen en la creación, producción o distribución de contenidos: autores, músicos, intérpretes, traductores, editoriales, entre otros. Lo asigna la agencia internacional ISNI y sus agencias de registro, que reciben datos de fuentes como catálogos bibliotecarios y sociedades de gestión.
+Cuando un programa muestra un párrafo, las propiedades que aplica vienen de varias fuentes. El programa tiene sus **estilos por defecto**: un título se ve más grande, un párrafo tiene cierta separación. Tu libro aporta **su hoja de estilo**. Y la persona que lee puede elegir **ajustes**: tamaño, tipografía, márgenes, interlineado, fondo y a veces la alineación.
 
-Lo importante es la expresión «identidad pública». El ISNI no es un documento de identidad civil ni pretende saber quién es la persona en privado. Si alguien publica con un seudónimo y la editorial decide que ese seudónimo es una identidad pública independiente, puede tener su propio ISNI, separado del nombre civil, respetando el deseo de no vincularlos. Las políticas concretas sobre seudónimos y vinculación deben consultarse en la agencia.
+La combinación se llama **cascada**. En principio, una regla tuya pisa la por defecto y los ajustes de la persona pisan las tuyas en lo que el programa permite. Dentro de tu hoja, una regla más específica pesa más que una general, y entre dos iguales gana la última.
 
-Para Tomás, «T. Arenal» es la firma con la que quiere ser reconocido. Lo que identifica no es un libro, sino la identidad bajo la que aparecen varios libros. Si mañana publica otro, el mismo identificador de persona se reutiliza; el ISBN, en cambio, será nuevo.
+La consecuencia práctica es doble. Primero, no puedes dar por hecho que algo se aplicará. Segundo, no conviene forzar las cosas con `!important`, una marca que sube la prioridad de una declaración. Forzar el tamaño de letra o el color quita a la persona el control que necesita.
 
-**ISNI y ORCID.** ORCID se orienta a quienes investigan y lo crea la persona; ISNI se orienta al ecosistema creativo amplio y suele asignarse mediante agencias a partir de datos comprobados. Ambos usan un formato de dieciséis caracteres con dígito de control y ORCID ocupa un espacio reservado dentro de esa numeración, pero son servicios distintos, con reglas distintas. Una persona puede tener los dos.
+![Capas que muestran cómo los estilos por defecto del programa, los del libro y los ajustes del lector se superponen en una pantalla](../../../assets/diagramas/clases/27-04-1.svg)
 
-**Límite.** Tener un ISNI no acredita derechos, no verifica autoría de cada obra por sí solo y no impide que alguien escriba mal tu nombre. Como cualquier identificador, depende de que los registros asociados estén bien.
+La figura muestra las tres capas superpuestas. La conclusión es que tu hoja propone y la persona que lee dispone, así que debes escribir reglas que sigan teniendo sentido cuando las de arriba cambien. Deja de valer como descripción exacta de cada programa: algunos ponen sus reglas por encima de las tuyas en aspectos que no esperas, y solo la prueba lo revela.
 
-### Homónimos, variantes y seudónimos
+### Unidades relativas: la regla más rentable
 
-Imagina tres personas inventadas llamadas «Marta Vilar»: una escribe poesía, otra hace ilustraciones y la tercera investiga biología. Sin un identificador, un catálogo puede juntar sus obras. Con uno por identidad, cada una conserva su lista, aunque sus nombres sean iguales. El problema inverso también existe: una sola persona que firma «M. Vilar», «Marta Vilar Soler» y «Marta Vilar» en tres obras. Aquí el identificador **reúne**, no separa.
+Una unidad **absoluta**, como el píxel o el punto en este contexto, fija una medida. Una unidad **relativa** se calcula respecto de otra cosa. La más útil en un libro es el `em`, que equivale al tamaño de letra del elemento, y el `rem`, que toma como referencia el tamaño de la raíz del documento. El porcentaje es otra forma de decir lo mismo en propiedades de tamaño.
 
-El seudónimo complica el asunto porque hay dos decisiones legítimas distintas. Una es vincular el seudónimo con el nombre civil, porque la autora lo declara públicamente. Otra es mantenerlos separados, porque la autora quiere que no se asocien. Ninguna puede decidirse por quien carga la ficha. Y hay un aspecto de datos personales que depende de la ley aplicable: publicar un vínculo que la persona no quiere puede causarle daño.
+Compara. Javier escribió esto:
 
-**Contraejemplo.** Usar la biografía de la solapa como identificador no sirve: es texto, cambia, se abrevia y se traduce. Lo que identifica es el número, y la descripción acompaña.
+```css
+body { font-size: 11pt; }
+h1 { font-size: 24px; margin-top: 80px; }
+p { line-height: 15pt; text-indent: 24px; }
+```
 
-### Producto, obra, persona
+Con la letra por defecto quizá se ve bien. Al subirla, algunos programas no pueden cambiar los tamaños fijados, y el interlineado de quince puntos se queda pequeño para letras grandes, que se enciman. La versión corregida:
 
-Tres preguntas, tres objetos distintos. La **obra** es la creación: la novela como texto, que puede tener ediciones en tapa dura, blanda, EPUB, audio y traducciones. El **producto** es cada una de esas cosas que se venden. La **persona** (u organización) es quien la crea o publica. Un identificador de un tipo no sirve para otro.
+```css
+h1 { font-size: 1.6em; margin: 2em 0 1em 0; }
+p { margin: 0; text-indent: 1.5em; line-height: 1.4; }
+```
 
-![Tres columnas que distinguen identificar un producto, una obra y una persona, con el identificador habitual de cada una](../../../assets/diagramas/clases/27-04-1.svg)
+El `body` no fija tamaño: se respeta el de la persona. Los títulos son proporcionales. La sangría crece con la letra. Y el interlineado sin unidad, `1.4`, se multiplica por el tamaño de cada elemento, por lo que no se queda corto.
 
-Las tres columnas muestran que cada objeto pide una llave propia y que un solo número no puede cargar con las tres. La conclusión es práctica: antes de pedir o anotar un número, di en voz alta qué está identificando. Deja de valer si se cree que las categorías no se relacionan: se relacionan precisamente mediante los registros, que dicen que este producto contiene tal obra y que esta persona la creó. Para las obras existen esquemas específicos en algunos sectores; en el libro, buena parte de la relación se expresa como metadatos de obras relacionadas más que como un identificador único universalmente usado.
+Hay un matiz con `em` anidados: se multiplican entre sí. Si una lista tiene `font-size: 0.9em` y dentro hay otra igual, la interior es más pequeña todavía. Por eso conviene asignar tamaños a pocos elementos o usar `rem` donde quieras evitar la acumulación, sabiendo que no todos los programas lo tratan igual.
 
-Aplicado al caso: el ISBN de la tapa blanda de *Lejos del muelle* identifica ese producto; el ISNI o ORCID, si Tomás tuviera uno, identificaría su identidad de autor; el relato suelto que se publicó antes en una revista es parte de la obra y no comparte el ISBN del libro.
+Las unidades relativas respetan también el criterio de accesibilidad sobre ampliación. Las pautas WCAG piden que el texto pueda agrandarse hasta el doble sin perder contenido ni función. Un libro que se descuadra al ampliar no lo cumple, aunque la regla se haya escrito con la mejor intención.
 
-### El GTIN: el número del comercio
+![Comparación entre fijar tamaños en píxeles y expresarlos en unidades relativas cuando la persona agranda la letra](../../../assets/diagramas/clases/27-04-2.svg)
 
-El **GTIN** (Global Trade Item Number) es el número con el que el sistema de estándares GS1 identifica artículos comerciales en todo el mundo. Tiene varias longitudes; la de trece cifras es la que corresponde a los códigos EAN-13 habituales en libros. El ISBN de trece dígitos, que empieza por 978 o 979, **es** un GTIN-13 reservado para publicaciones: por eso un libro no necesita un segundo número comercial distinto para su código de barras.
+La comparación muestra qué le pasa a cada estrategia cuando la persona cambia el tamaño. La conclusión es que las medidas relativas conservan la jerarquía porque la describen como proporción. Deja de valer para algunos elementos, como un filete fino de un píxel o el borde de una tabla, donde una medida fija no molesta porque no afecta a la lectura del texto.
 
-La equivalencia tiene consecuencias. El número que se escribe en la contracubierta y el que se codifica en barras deben ser el mismo y el mismo que figura en la ficha. Si el libro tiene un segundo producto, como un estuche, este tendrá su propio número y código. Si vendes un artículo que no es libro, como una bolsa o un cuaderno sin ISBN, necesitará su propio GTIN obtenido por las vías de GS1, y no sirve inventar uno con prefijo 978.
+### Párrafos: sangría o espacio, no los dos
 
-El **dígito de control** del GTIN-13 se calcula con los mismos pesos alternos 1 y 3 que viste en ISBN. No es coincidencia: es el mismo número. Si ya lo comprobaste como ISBN, está comprobado como GTIN.
+En español, como en muchas tradiciones tipográficas, los párrafos de narrativa se distinguen por sangría de primera línea, sin espacio entre ellos. En textos informativos es habitual el espacio entre párrafos sin sangría. Usar las dos señales a la vez desperdicia pantalla y da aspecto de documento mal compuesto.
 
-### De los dígitos a las barras
+El primer párrafo tras un título no necesita sangría. Puedes indicarlo así:
 
-Un código de barras **no contiene información distinta** del número. Es el número escrito en un alfabeto de barras oscuras y espacios claros que un lector óptico puede interpretar. El EAN-13 divide su ancho en unidades llamadas **módulos**; cada dígito codificado ocupa siete módulos; hay barras de guarda al principio, en el centro y al final; y, en total, el símbolo tiene 95 módulos sin contar los márgenes. El primer dígito del número no se dibuja como barras propias: se deduce del patrón con que se codifican los seis siguientes.
+```css
+p { margin: 0; text-indent: 1.5em; }
+h1 + p, h2 + p, .primero { text-indent: 0; }
+```
 
-![Capas anidadas del símbolo de barras: zona en blanco exterior, guardas, datos codificados y número legible](../../../assets/diagramas/clases/27-04-3.svg)
+El selector `h1 + p` elige el párrafo inmediatamente posterior a un título. No todos los programas lo interpretan igual, así que añadir una clase de respaldo como `primero` es prudente si tu herramienta lo permite.
 
-Las capas, de fuera adentro, muestran que el símbolo no empieza en la primera barra: empieza en el blanco que la precede. Se ve que las guardas orientan y que las cifras legibles son un respaldo para la persona, no para la máquina. Deja de valer como descripción exacta de la codificación, que la norma define barra por barra; para imprimir basta con que una herramienta correcta genere el dibujo y que tú respetes tamaño, márgenes y contraste.
+La **justificación** merece una decisión. Justificar da un borde derecho recto, pero con líneas cortas y letra grande abre huecos entre palabras. Los ríos de espacio dificultan la lectura, en particular a personas con dislexia. La opción más segura es alinear a la izquierda o dejar que la persona elija, sin forzar la justificación. La partición de palabras con `hyphens: auto` ayuda, siempre que el idioma del documento esté declarado y el programa la admita.
 
-### La zona de silencio
+### Títulos y jerarquía
 
-La **zona de silencio** es el espacio en blanco, sin tinta, sin texto y sin elementos gráficos, que debe rodear las barras por la izquierda y por la derecha. El lector lo usa para reconocer que lo siguiente es el inicio de un código y no parte del fondo. En el EAN-13 se expresa en múltiplos del ancho de módulo: once módulos a la izquierda y siete a la derecha. Al tamaño nominal, con un módulo de 0,33 milímetros, son unos 3,6 milímetros a la izquierda y 2,3 a la derecha.
+El título debe verse como título por contraste de tamaño, espacio y peso, y además estar marcado como encabezado en el XHTML. Las dos cosas, porque el estilo lo ven y la marca lo entiende el programa.
 
-Las cifras legibles, y en ocasiones un pequeño signo «mayor que» a la derecha como guía, sirven en la práctica para recordar dónde termina el margen. Si alguien recorta la caja blanca para «aprovechar el espacio», o pone un filete decorativo o una foto pegada a las barras, rompe la zona. El síntoma es un código que se lee a veces, según el ángulo, o que solo se lee con el teléfono y no con el lector de la caja.
+Evita mayúsculas escritas directamente en el texto para lograr efecto. Si quieres versalitas o mayúsculas, hazlo con CSS sobre un texto escrito con normalidad: así la voz sintética no deletrea y la búsqueda funciona. `text-transform: uppercase` y `font-variant: small-caps` son opciones, sabiendo que no todos los programas las respetan.
 
-**Ejemplo.** Tomás ajustó el código al borde del lomo, dejando medio milímetro a la izquierda. El lector no encontraba el inicio. Ampliar el margen en blanco lo resolvió sin cambiar ni un dígito.
+Evita también los títulos hechos con varias líneas en blanco delante. En digital el aire se pide con márgenes. Un margen superior amplio puede quedar en la parte alta de una pantalla y verse como un hueco, por eso conviene que sea moderado.
 
-### Tamaño y magnificación
+### Citas, versos y epígrafes
 
-El símbolo tiene un tamaño nominal y un margen de escalado. La práctica de GS1 permite en general una magnificación entre el ochenta y el doscientos por ciento del nominal. Al nominal, el símbolo completo con sus márgenes mide en torno a 37 milímetros de ancho y 26 de alto. Reducirlo más allá del mínimo vuelve las barras tan finas que la tinta las ensancha o las desdibuja; aumentarlo demasiado puede dificultar la lectura con algunos equipos. Comprueba la especificación vigente y las exigencias de tu distribuidor, que pueden ser más estrictas.
+Una cita larga se marca como `blockquote` y se distingue con margen lateral moderado. Un margen de varios `em` a ambos lados puede dejar muy poco ancho en un teléfono con letra grande. Prueba el caso extremo.
 
-Un error frecuente es **truncar**: acortar la altura de las barras para que quepan. Hay lectores que aún lo leen, pero la lectura omnidireccional, desde distintos ángulos, se pierde. Si el diseño exige ahorrar espacio, resuélvelo moviendo el bloque o cambiando la composición, no mutilando el código.
+El verso es el caso que más pone a prueba el estilo. Cada verso es una línea lógica. Cuando no cabe, el programa la parte, y conviene que la continuación se reconozca. La técnica habitual es la sangría francesa:
 
-Otro error es **escalar una imagen de baja resolución**. Un código hecho de píxeles y ampliado tiene bordes difusos y anchos de barra irregulares. El archivo debe generarse como vectores o con resolución suficiente para que cada módulo tenga un ancho entero de puntos de la máquina de impresión.
+```css
+.verso {
+  margin: 0 0 0 2em;
+  text-indent: -2em;
+}
+.estrofa { margin: 0 0 1em 0; }
+```
 
-### Color, fondo y acabado
+El margen izquierdo empuja todo el bloque y la sangría negativa devuelve la primera línea a su sitio: las continuaciones quedan metidas. Cada verso es un elemento, por ejemplo un párrafo o un fragmento con clase. No uses saltos de línea sueltos si quieres controlar la sangría de cada verso.
 
-El lector necesita **contraste** entre barras y fondo. La combinación segura es negro sobre blanco. Barras de colores claros, fondos oscuros o barras rojas pueden fallar, porque muchos lectores emplean luz roja y perciben el rojo como si fuera blanco. Un fondo transparente sobre una fotografía es una trampa: en pantalla se ve nítido y en el papel el lector no distingue barras de imagen.
+### Imágenes y tablas
 
-El **acabado** también cuenta. Un barniz o un laminado brillante puede reflejar la luz hacia el lector; un papel muy absorbente puede hacer que la tinta se extienda. Por eso la prueba decisiva se hace sobre el soporte que se va a usar y no sobre una impresión casera en papel distinto.
+La regla mínima para imágenes es impedir que desborden:
 
-### Cómo se genera y se comprueba
+```css
+img { max-width: 100%; height: auto; }
+figure { margin: 1em 0; }
+figcaption { font-size: 0.9em; }
+```
 
-![Secuencia de seis pasos para generar y comprobar un código de barras EAN-13 a partir de un ISBN antes de imprimir](../../../assets/diagramas/clases/27-04-2.svg)
+No fijes anchos en píxeles. Las tablas son más delicadas: una tabla de muchas columnas no cabe en una pantalla estrecha y el programa la corta o la encoge. Mejor diseñar tablas estrechas, dividir las anchas o convertirlas en listas. Si añades bordes, que sean finos; si fijas colores de fondo para filas alternas, comprueba que el texto se lea en modo oscuro.
 
-El flujo ordena el trabajo de modo que el fallo más barato se descubra primero. Comprobar el número antes de generar evita imprimir barras perfectas de un número equivocado. La conclusión es que la lectura con el soporte final es un paso, no un detalle. Deja de valer si se cree que leerlo con una aplicación de teléfono equivale a una verificación industrial: las aplicaciones son tolerantes y un verificador, según la norma ISO/IEC 15416, califica aspectos como el contraste y la regularidad de las barras. Para una tirada grande o un cliente exigente, pide al impresor o a un servicio de verificación un informe de calidad.
+### Saltos de pantalla y líneas sueltas
 
-Para generar, usa una herramienta que aplique la norma, preferiblemente la que te ofrezca la agencia, el distribuidor o el programa de maquetación, y que exporte en vectores. Desconfía de las imágenes encontradas en la web: no sabes qué número codifican ni si respetan las medidas.
+No hay páginas fijas, pero sí puedes pedir dónde no cortar. Las propiedades de salto se usan para que un capítulo empiece en pantalla nueva o para que un título no quede solo al final:
 
-### El código complementario de precio
+```css
+h1 { page-break-before: always; break-before: page; }
+h2, h3 { page-break-after: avoid; break-after: avoid; }
+p { orphans: 2; widows: 2; }
+```
 
-Junto al EAN-13 puede imprimirse un pequeño **complemento de cinco dígitos**, llamado a veces EAN-5 o add-on, que en algunos mercados transmite un precio sugerido y su moneda, y en otros no se usa. La práctica varía por país y por canal; en unos es habitual que incluya precio, y en otros los distribuidores prefieren un complemento vacío o ninguno. No lo añadas por imitar la contracubierta de otro libro: pregunta al distribuidor o a la librería qué esperan y verifica su vigencia.
+Las propiedades `orphans` y `widows` piden un mínimo de líneas de un párrafo al final o al comienzo de una pantalla. Se escriben las dos formas de salto, la antigua y la moderna, porque los programas difieren. Ninguna de estas peticiones está garantizada. Si un capítulo nuevo es esencial, dividirlo en un documento propio es la forma más robusta, ya que cada documento suele comenzar en pantalla nueva.
 
-El riesgo de imprimir un precio en barras es evidente: si el precio cambia, el ejemplar queda con un dato obsoleto. Algunas editoriales lo aceptan porque su mercado lo pide; otras ponen el precio solo en la ficha y en una etiqueta.
+Los separadores de escena plantean una trampa. Tres líneas en blanco pueden desaparecer o quedar en el borde de la pantalla sin verse. Un separador con contenido visible, como un asterisco o un signo, y marcado como tal, sobrevive en cualquier parte. Puedes usar `hr` y estilarlo.
 
-### Cuando el código ya está impreso y falla
+### Color, fondo y modo oscuro
 
-Si los ejemplares están impresos, hay varias salidas ordenadas de menor a mayor coste. Si el número es correcto y el fallo es de imagen (tamaño, margen, contraste), una **etiqueta** adhesiva con el código bien generado y con su blanco alrededor suele resolver, siempre que el distribuidor la admita. Si el número es erróneo, hay que etiquetar y además revisar todas las fichas y avisar. Reimprimir es la opción más cara y solo se justifica cuando el canal no acepta etiquetas. En todos los casos, registra qué se hizo y en qué ejemplares.
+Muchos programas ofrecen fondo negro o sepia. Si tu CSS pone texto en un gris oscuro concreto, en fondo negro puede no leerse. La prudencia consiste en no fijar el color del texto principal ni el del fondo, y en usar color solo como refuerzo, nunca como única señal. Las pautas WCAG piden un contraste mínimo de cuatro y medio a uno para texto normal y de tres a uno para texto grande, y ayuda conocerlo aunque el programa modifique tus colores.
 
-### Qué pide cada rol
+Si usas color para distinguir dos voces, añade otra señal. Quien no distingue colores, o lee en una pantalla en blanco y negro, necesita otra pista.
 
-La **autora** quiere que su nombre no se confunda; la **diseñadora** necesita saber dónde va el código y qué espacio blanco exige; la **imprenta** vigila la nitidez y avisa de problemas de tinta; la **librera** escanea y detecta fallos; la **distribuidora** puede exigir medidas concretas; la **editora** responde de que número, créditos y ficha coincidan. Una revisión que involucre a la diseñadora y a quien vende evita la mayoría de los rechazos.
+### Tipografías: proponer sin imponer
 
-### Leer un símbolo a mano
+Puedes incrustar una fuente con la regla `@font-face`, siempre que la licencia lo permita, y declararla en el manifiesto. Aun así, la persona puede elegir otra. Deja una familia genérica como respaldo:
 
-No necesitas descifrar las barras para trabajar con códigos, pero conviene saber leer las pistas visibles. Bajo un EAN-13 se ve un dígito suelto a la izquierda, seguido de dos grupos de seis dígitos separados por las barras de guarda, que sobresalen un poco más que las demás. El dígito suelto es el primero del número y no tiene barras propias. Si el número impreso bajo las barras tiene menos de trece cifras o no coincide con el de la ficha, ya sabes que algo falla antes de encender ningún lector.
+```css
+.titulo { font-family: "Mi Fuente", serif; }
+```
 
-Las guardas también ayudan a detectar recortes: deben verse enteras al principio, en el centro y al final. Si la guarda derecha quedó mutilada por el corte de la cubierta, ningún lector leerá el código, por bueno que sea el contraste. Este caso ocurre cuando el código se coloca demasiado cerca del borde y la guillotina se desvía un poco del punto previsto, algo que entra dentro de las tolerancias normales de una encuadernación. Deja un margen de seguridad respecto del corte, además de la zona de silencio propia del símbolo.
+No conviertas en imposible la lectura para quien prefiera una fuente de mayor legibilidad. Las licencias y los formatos se tratan en la clase Imágenes, fuentes y multimedia en EPUB.
 
-### Dónde colocar el código
+### Una hoja mínima robusta
 
-La costumbre en muchos mercados sitúa el código en la parte inferior de la contracubierta, cerca del lomo, pero no es una ley universal y conviene respetar lo que pida el distribuidor. Más importante que la posición es que quede en una superficie plana, lejos de pliegues y del lomo, donde la curva distorsiona las barras, y fuera de zonas que una faja o una etiqueta de tienda puedan cubrir. Si el libro lleva sobrecubierta, el código de la sobrecubierta y el de la tapa, cuando ambos existen, deben codificar el mismo número.
+Reuniendo lo anterior, un punto de partida razonable:
 
-En ediciones pequeñas, como libros de bolsillo muy estrechos o folletos, el espacio puede ser escaso. La solución no es reducir el símbolo por debajo del mínimo, sino reorganizar la contracubierta, quitar adornos o acortar el texto.
+```css
+h1, h2, h3 { line-height: 1.2; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.6em; margin: 2em 0 1em 0; page-break-before: always; }
+h2 { font-size: 1.25em; margin: 1.5em 0 0.5em 0; }
+p { margin: 0; text-indent: 1.5em; line-height: 1.4; orphans: 2; widows: 2; }
+h1 + p, h2 + p, p.primero { text-indent: 0; }
+blockquote { margin: 1em 1.5em; }
+img { max-width: 100%; height: auto; }
+hr { border: 0; text-align: center; margin: 1em 0; }
+```
 
-### Identificar a las organizaciones y a quien publica
+Es un comienzo, no una ley. Cada libro pide decisiones propias. Lo que importa es que cada línea tenga una razón y que puedas borrarla si falla sin que se hunda el resto.
 
-Las organizaciones también necesitan distinguirse: un sello editorial puede cambiar de nombre, fusionarse o convivir con otro de denominación parecida. El ISNI puede asignarse a una editorial como identidad, y los catálogos usan además sus propias formas autorizadas. En el registro de un libro conviene separar el nombre del **sello** (la marca bajo la que se publica) del nombre de la **entidad jurídica** que responde por él, porque no siempre coinciden y los sistemas pueden pedir uno u otro. En una autopublicación, la plataforma a veces aparece como editora; comprueba qué nombre quedará visible antes de aceptar.
+### Por qué tu regla a veces pierde
 
-En el caso de Tomás, el sello que eligió para su libro es «Edición del autor». No es una organización con identidad propia, y ponerla como si lo fuera solo confundiría. Anota en cambio su identidad de autor, el nombre de publicación y el contacto de quien vende, y no inventes una entidad para rellenar el campo.
+Cuando una regla no se ve, la causa suele estar en la competencia entre reglas. Los selectores tienen distinta fuerza. Un selector de etiqueta como `p` es débil. Un selector de clase como `.cita` pesa más. Uno de identificador, `#portada`, pesa todavía más. Entre reglas de la misma fuerza gana la escrita después.
 
-### Qué cambia cuando el libro es digital
+Mira este caso ficticio. Javier declaró `p { text-indent: 1.5em; }` y más abajo, para la cita, `.cita { text-indent: 0; }`. La cita está marcada así: un `blockquote` con clase `cita` que contiene un párrafo. La sangría sigue apareciendo dentro de la cita. La regla de la clase se aplica al `blockquote`, pero el párrafo tiene su propia regla, directa, que pisa lo heredado. La solución es apuntar al párrafo: `.cita p { text-indent: 0; }`.
 
-Un EPUB o un PDF no necesitan un código de barras impreso, porque no pasan por una caja. Sí necesitan su identificador de producto en los metadatos internos y en las fichas. Cuando una librería física vende un código de descarga en una tarjeta, esa tarjeta es un objeto que sí puede llevar un código, pero el número que codifica corresponde a lo que la tienda cobra y entrega, y habrá que acordarlo con quien la distribuya. No des por hecho que el ISBN del EPUB es el adecuado para una tarjeta impresa sin preguntar.
+Este es el mecanismo de la **herencia**: algunas propiedades, como la sangría o el color, pasan del elemento a sus hijos si nada las define directamente; otras, como el margen, no se heredan. Cuando algo no se comporte, pregunta quién tiene la regla más directa sobre ese elemento.
 
-### Errores de cadena: del archivo al estante
+Las herramientas de inspección del navegador ayudan: abre el XHTML suelto y examina qué reglas se aplican. Recuerda que un lector de ebooks no es ese navegador, así que sirven para entender tu hoja y no para predecir todos los programas.
 
-La cadena puede romperse en cualquier eslabón. La diseñadora recibe un número equivocado por correo; la imprenta reduce el fichero para ajustar el lomo; el distribuidor pega una etiqueta propia encima; la librería tiene una base de datos con un número distinto. Cada uno cree que el problema está en otro sitio. Un protocolo corto ayuda a saber dónde: comparar el número bajo las barras con el de créditos, escanear y comparar con el de la ficha, preguntar al sistema de la tienda qué registro asocia a ese número. Con esas tres respuestas se sabe si falló la impresión, el número o el registro.
+### Listas, notas, enlaces y texto largo sin espacios
 
-Este razonamiento también se aplica a las devoluciones. Si un lote vuelve porque «no pasa», pide una foto del código y el resultado de una lectura con su equipo antes de reimprimir. A veces el problema está en el lector mal configurado y basta probar otro aparato.
+Las **listas** se marcan con sus etiquetas, no con guiones escritos. Una lista de ingredientes hecha con guiones y saltos de línea se ve parecida y suena como un párrafo largo. Ajusta los márgenes con moderación; las sangrías anidadas se comen el ancho.
+
+Las **llamadas de nota** suelen ir en superíndice. Un superíndice puede alterar el interlineado y dejar una línea más separada que las demás. Puedes reducir su tamaño y fijar el interlineado de ese elemento en cero para que no empuje:
+
+```css
+sup { font-size: 0.75em; line-height: 0; }
+```
+
+Los números muy pequeños son difíciles de tocar con el dedo. Deja el enlace con un espacio alrededor suficiente para acertarle y comprueba en un teléfono.
+
+Las **direcciones web** largas y las cadenas sin espacios pueden desbordar la pantalla. Permite que se partan con `overflow-wrap: anywhere` en el contexto que las contenga, o sustituye la dirección visible por un texto descriptivo que enlace. Esta segunda opción además se escucha mejor: una voz que lee letra por letra una dirección de cien caracteres cansa a cualquiera.
+
+El **código** de un manual técnico presenta el mismo problema. Un bloque preformateado que no se parte obliga a desplazar. Puedes permitir el ajuste con `white-space: pre-wrap`, aceptando que la continuación se distinga, y revisar que las sangrías que significan algo se conserven.
+
+### El idioma, la partición y las comillas
+
+La partición de palabras, `hyphens: auto`, necesita saber en qué idioma está el texto. Si el documento declara español, el programa que la admite usa sus reglas; si no declara nada, puede no partir o partir mal. Cuando un capítulo incluye una cita en otro idioma, márcala con su propio atributo de idioma: ayuda a la partición y a la pronunciación.
+
+Las comillas, las rayas de diálogo y los espacios finos pertenecen al texto, no al estilo. No intentes crearlos con reglas. Revisa que la raya de diálogo quede pegada a la palabra que abre la intervención, porque un espacio de más puede dejar la raya sola al final de un renglón. Un espacio de no separación resuelve los casos en que dos elementos no deben separarse, como una cifra y su unidad.
+
+### Lo que conviene no usar
+
+Evita posicionamiento absoluto y flotantes complejos en un libro que fluye; se comportan de manera impredecible. Evita alturas fijas, que cortan texto al ampliar. Evita rejillas o columnas múltiples salvo que hayas comprobado cada destino. Evita definir el ancho de la página. No escondas contenido con estilos sin pensar en la voz: algo oculto visualmente puede seguir leyéndose, o desaparecer también para quien lo necesita.
+
+### Respetar las preferencias de quien lee
+
+Respetar las preferencias no es una cortesía abstracta: se traduce en cosas que se pueden comprobar. La persona debe poder cambiar el tamaño de letra y ver que todo el texto cambia, incluidas notas, pies de foto y tablas. Debe poder cambiar la tipografía y seguir distinguiendo lo que distinguías. Debe poder cambiar el fondo sin perder contraste. Debe poder aumentar el interlineado, la separación entre letras y entre palabras sin que se corten líneas ni desaparezca texto.
+
+Ese último punto tiene un criterio concreto en las pautas WCAG sobre espaciado del texto, que describe cuánto se puede aumentar el interlineado, el espacio entre párrafos, entre letras y entre palabras sin que se pierda contenido. Las alturas fijas y los desbordamientos ocultos son las causas habituales de fallo. Un libro no suele tener herramientas propias para eso, pero tú puedes simularlo cambiando los ajustes del lector o aplicando temporalmente una hoja de prueba en un navegador.
+
+Piensa también en quien no usa los ajustes porque no sabe que existen. La hoja por defecto debe ser cómoda: un interlineado suficiente, márgenes moderados, una jerarquía clara. Tu responsabilidad no termina en permitir que cambien; empieza en que no sea necesario cambiar para leer con comodidad.
+
+Hay un equilibrio con la identidad visual de la colección. Una editorial puede querer que sus libros se reconozcan. Eso se logra con decisiones que resisten: una forma constante de abrir capítulo, un separador propio con su significado, el tratamiento de las citas. Lo que no resiste es exigir una tipografía y un cuerpo concretos en la pantalla de cada persona.
+
+Cuando alguien te pida «que se vea como el libro impreso», separa qué del impreso es identidad y qué es consecuencia del papel. El espacio generoso antes de un capítulo puede ser identidad. El número de líneas por página es consecuencia del papel y no tiene sentido perseguirlo. Decirlo así evita discusiones estériles y dirige el esfuerzo hacia lo que sí se puede conservar.
+
+### Mantener la hoja a lo largo del tiempo
+
+Una hoja de estilo que crece sin orden se vuelve un problema. Cada corrección de última hora añade una regla que nadie se atreve a borrar. Para evitarlo, agrupa las reglas por tipo de elemento, escribe un comentario breve encima de las que respondan a un fallo concreto, indicando en qué programa apareció, y revisa la hoja cuando pases de un libro al siguiente.
+
+```css
+/* Cita: el selector apunta al párrafo para vencer la regla general */
+.cita p { text-indent: 0; }
+```
+
+Conviene tener una hoja base de la editorial y pocas reglas propias de cada título. Así un arreglo descubierto en un libro llega a los demás. Guarda también las capturas de la última prueba de cada versión: cuando una actualización de un programa cambie el comportamiento, sabrás qué era normal antes.
+
+No reutilices a ciegas. Una regla que corregía un defecto de un programa antiguo puede causar otro en el actual. Si no recuerdas por qué existe, pruébala quitándola.
+
+### Cómo probar de forma que sirva
+
+Una prueba útil es repetible. Define el **caso de prueba**: un capítulo corto con todo lo difícil. Define los **lectores**: al menos tres, distintos en familia, por ejemplo una aplicación de escritorio, una de teléfono y un aparato de tinta electrónica o la vista previa de una plataforma. Define los **ajustes**: letra por defecto, letra máxima, fondo oscuro y orientación. Anota versión y fecha.
+
+![Ciclo de cuatro pasos para probar la hoja de estilo en varios lectores, registrar diferencias, simplificar y volver a probar](../../../assets/diagramas/clases/27-04-3.svg)
+
+El ciclo muestra que la prueba no es un trámite final. La conclusión es que cada corrección exige volver a probar en los tres, porque arreglar un lector puede romper otro. Deja de valer si las diferencias son tantas que perseguirlas no compensa: en ese punto conviene aceptar una apariencia distinta, siempre que el contenido y la jerarquía se conserven.
+
+### Leer los resultados con criterio
+
+No toda diferencia es un fallo. Clasifica cada una en tres tipos. **Aceptable**: la sangría es distinta, el título usa otra fuente. **Molesta**: hay un hueco grande antes de cada capítulo. **Grave**: el texto se monta, desaparece o no se puede ampliar. Las graves se arreglan; las molestas, si el arreglo no compromete otros lectores; las aceptables se anotan y se dejan.
+
+Este criterio también sirve para hablar con quien espera una copia exacta del papel. Puedes mostrar la tabla y decir qué se ve diferente, por qué y qué se ha corregido.
 
 ## Ejemplo guiado
 
-### Caso 1: el código de Tomás
+Lucía y Javier rehacen la hoja de *Las luces del puerto*. Todo es ficticio.
 
-Todos los números son ficticios.
+**Antes.** La regla de Javier:
 
-**Paso 1: confirmar el número.** Tomás abre su hoja: tapa blanda, ISBN 978-84-009902-7-5 (inventado). Comprueba el dígito de control: impares 9, 8, 4, 0, 9, 2 suman 32; pares 7, 8, 0, 9, 0, 7 suman 31, por 3 son 93; total 125; resto 5; control 5. Coincide.
+```css
+body { font-size: 11pt; color: #444444; background: #ffffff; }
+p { text-align: justify; line-height: 15pt; text-indent: 24px; }
+h1 { font-size: 24px; margin-top: 120px; }
+.cita { margin: 0 80px; }
+```
 
-**Paso 2: descartar el código pegado.** El que había pegado venía de internet; al escanearlo devuelve otro número. Es un error grave: se habría vendido como otro libro. Lo elimina.
+**Síntomas observados** en el lector de tinta, con letra grande: las líneas se tocan; la cita queda en una columna estrechísima; el título aparece a media pantalla, con un hueco arriba. En modo oscuro de la aplicación del teléfono, el fondo blanco forzado deja un rectángulo brillante.
 
-**Paso 3: generar.** Con una herramienta de la agencia, exporta el EAN-13 en formato vectorial, al cien por ciento del tamaño nominal.
+**Diagnóstico.** Lucía une cada síntoma a una regla: interlineado fijo, margen en píxeles, margen superior excesivo y colores forzados.
 
-**Paso 4: maquetar.** Coloca el código en la contracubierta, abajo a la derecha, dentro de una caja blanca que respeta los márgenes. No lo pone sobre la foto del muelle.
+**Después.**
 
-**Paso 5: prueba impresa.** Imprime la contracubierta en el papel y acabado previstos; escanea con un lector de caja si la librera se lo presta y con el teléfono. Ambos devuelven 9788400990275.
+```css
+p { margin: 0; line-height: 1.4; text-indent: 1.5em; }
+h1 { font-size: 1.6em; margin: 2em 0 1em 0; }
+.cita { margin: 1em 1.5em; }
+```
 
-**Antes y después.**
+Se eliminan el color y el fondo del cuerpo y la justificación forzada.
 
-> Antes: código de 18 mm de ancho sobre fotografía oscura, sin margen blanco, número distinto del de créditos.
->
-> Después: código de tamaño nominal, negro sobre caja blanca, con el número del formato correcto y zonas de silencio a ambos lados, comprobado en papel.
+**Comprobación.** En los tres lectores, con la letra al máximo, los renglones no se tocan y la cita conserva ancho suficiente. El título deja un aire moderado. En la aplicación de teléfono, el modo oscuro funciona.
 
-### Caso 2: la ficha del autor
+**Registro.** En `diferencias.md` anota: en el lector de tinta, la sangría se ve más ancha; en la aplicación de escritorio, la partición de palabras no se activa; en la de teléfono, la clase `primero` se respeta. Las dos primeras son aceptables. Javier acepta que el libro no será igual que el papel y añade, para futuras hojas, la lista de reglas que ya no escribirá.
 
-Tomás publicó dos libros como «T. Arenal» y una reseña académica con su nombre civil. Quiere saber si debe unirlos.
+### Segundo caso: un recetario con listas y una tabla
 
-**Análisis.** Primero decide él si el seudónimo y el nombre civil deben vincularse públicamente. Decide no vincularlos. La ficha registrará «T. Arenal» como nombre en los libros y no mencionará el nombre civil. Si solicita un identificador para la identidad de autor, será para «T. Arenal» como identidad pública. La hoja interna puede anotar la relación con acceso restringido, si la ley y el acuerdo lo permiten, y nunca se exporta a los canales.
+Lucía prueba la misma hoja en un recetario ficticio y aparecen problemas nuevos. Las cantidades están en una tabla de cuatro columnas: ingrediente, gramos, tazas y notas. En el teléfono con letra grande, la tabla se sale por la derecha y la columna de notas no se ve.
 
-**Resultado.** Una línea en el inventario: «Identidad de autor: T. Arenal. Identificador de persona: pendiente de solicitar. Vínculo con nombre civil: no publicar». La restricción es un metadato administrativo que protege a una persona.
+Javier propone reducir el tamaño de letra de la tabla. Lucía lo rechaza: obligaría a ampliar toda la página para leerla. Plantea dos cambios. Primero, las notas salen de la tabla y pasan a un párrafo debajo. Segundo, la columna de tazas se elimina de la tabla y se ofrece como equivalencia en la línea de cada ingrediente.
 
-### Caso 3: la feria
+Antes, una tabla de cuatro columnas. Después, una tabla de dos columnas, ingrediente y cantidad, con encabezados marcados como celdas de cabecera y una nota a continuación. Con la letra al máximo cabe. La voz anuncia cada cantidad con el nombre de su columna, lo que en la versión anterior no hacía porque faltaban las cabeceras.
 
-Ficticio. Tomás lleva sus libros a una feria donde los puestos cobran con un lector portátil. El primer día, la mitad de los ejemplares no lee. Revisa el montón: las copias que fallan tienen una pegatina de precio colocada a medias sobre el margen izquierdo del código. Al cubrir parte de la zona de silencio, el lector no encontraba el inicio.
-
-La corrección es simple y barata: colocar las etiquetas de precio en otra zona, comprobar un ejemplar de cada caja con el lector y anotar en la hoja de operación la posición permitida. Tomás aprende que el espacio en blanco no es un sobrante de diseño; es parte del código y debe respetarse incluso después de la imprenta.
+También las instrucciones estaban numeradas a mano, «1.», «2.», escritas como texto. Las convierten en una lista ordenada. El número deja de ser parte de la frase y el programa sabe cuántos pasos hay. La lección del caso: cuando el estilo no alcanza, el problema suele estar en la estructura del contenido.
 
 ## Práctica
 
-### Taller: un código comprobado
+**Materiales.** El libro de prueba con los elementos pedidos, un editor de texto o de EPUB, tres lectores distintos y EPUBCheck para confirmar que el archivo sigue siendo válido. Tiempo estimado: tres horas.
 
-**Materiales.** Un ISBN de práctica (ficticio y marcado como tal), una herramienta generadora de EAN-13 que respete la norma, un programa que permita colocar vectores, una impresora, una regla y un lector o aplicación de escaneo.
+1. (20 minutos) Escribe la hoja mínima y enlázala desde cada documento. Declárala en el manifiesto.
+2. (30 minutos) Aplica estilos a citas, versos, tabla, imagen y separador de escena.
+3. (20 minutos) Valida y corrige lo que aparezca.
+4. (60 minutos) Prueba en los tres lectores con cuatro ajustes: por defecto, letra máxima, fondo oscuro y orientación apaisada.
+5. (20 minutos) Clasifica cada diferencia como aceptable, molesta o grave.
+6. (30 minutos) Corrige las graves, repite la prueba en los tres y anota el antes y el después.
 
-**Tiempo.** Unos 80 minutos.
-
-1. **Verificar el número (10 min).** Calcula el control a mano.
-2. **Generar (10 min).** Exporta el EAN-13 vectorial.
-3. **Medir (10 min).** Mide con regla el ancho, el alto y los márgenes; compara con los valores de referencia y anota la magnificación aproximada.
-4. **Colocar (20 min).** Diseña una contracubierta simple con el código y un fondo de color; crea una segunda versión defectuosa a propósito (sin margen y sobre foto).
-5. **Imprimir y escanear (20 min).** Prueba ambas versiones, anota resultado, distancia y ángulo.
-6. **Informe (10 min).** Redacta la nota sobre la zona de silencio y el resultado.
-
-**Entregables.** `codigo-barras.svg` (o PDF vectorial), `pruebas-escaneo.md` con las dos versiones y `nota-identificadores.md`, donde distingas producto, obra y persona.
+**Entregables.** `ebook.css`, `diferencias.md` con la tabla y una carpeta de capturas. Incluye versiones de los programas y fecha.
 
 ## Ejercicios
 
-### 1. ¿Qué identifica?
+**1. Traducir medidas.** Convierte estas reglas a relativas: `margin-top: 48px`, `text-indent: 12pt`, `font-size: 9pt` para notas. *Criterio de aceptación:* usas `em` o porcentaje y explicas respecto de qué se calculan. *Pista:* el texto de nota suele ser algo menor que el cuerpo, sin bajar tanto que cueste leerlo.
 
-Clasifica: ISBN de un EPUB, ISNI de una ilustradora, código EAN de una bolsa de tela promocional, seudónimo.
+**2. Diagnosticar.** Una persona dice que al agrandar la letra «se come» la última línea de un recuadro. Propón la causa. *Criterio de aceptación:* señalas una altura fija o un desbordamiento oculto. *Solución comentada:* quita la altura y deja que el recuadro crezca con su contenido.
 
-**Criterio de aceptación:** cada uno con el objeto identificado. **Solución comentada:** el primero, producto; el segundo, identidad pública; el tercero, producto comercial no libro (con su propio GTIN); el seudónimo no es un identificador, sino un nombre.
+**3. Componer un poema.** Escribe cuatro versos, uno muy largo, y aplícales sangría de continuación. *Criterio de aceptación:* con la letra máxima se distingue dónde empieza cada verso. *Pista:* cada verso es un elemento.
 
-### 2. Diagnóstico de lectura fallida
+**4. Probar el modo oscuro.** Crea una clase con texto gris claro y compruébala en tres fondos. *Criterio de aceptación:* muestras en cuál falla y propones alternativa. *Solución comentada:* lo mejor suele ser no fijar color y marcar con otra señal.
 
-Un código se lee con el teléfono y no con el lector de la librería. Enumera tres causas y la prueba de cada una.
-
-**Criterio:** incluye margen, contraste y tamaño. **Pista:** los teléfonos toleran más defectos que los lectores de caja.
-
-### 3. Rediseña
-
-Una contracubierta tiene el código rojo sobre fondo crema. Propón una versión corregida y explica por qué.
-
-**Criterio:** explica el efecto de la luz del lector. **Pista:** piensa qué color «ve» un lector que ilumina en rojo.
-
-### 4. Cálculo de márgenes
-
-Con un módulo de 0,33 mm, calcula la zona izquierda (11 módulos) y la derecha (7).
-
-**Criterio:** muestra la multiplicación. **Solución:** 11 × 0,33 = 3,63 mm; 7 × 0,33 = 2,31 mm.
-
-### 5. Homónimos
-
-Tres autoras ficticias comparten nombre. Diseña las columnas mínimas para no mezclar sus obras.
-
-**Criterio:** incluye forma de nombre, identificador, fechas o contexto y lista de obras; no publica datos privados innecesarios. **Pista:** la fecha de nacimiento no es siempre necesaria ni apropiada.
-
-### 6. Decisión con el precio
-
-Tu distribuidor pide o no pide complemento de precio según el país. Escribe la pregunta exacta que le harías.
-
-**Criterio:** la pregunta nombra mercado, moneda, formato y qué hacer ante un cambio de precio.
+**5. Informar.** Redacta para un autor, en ciento cincuenta palabras, por qué su libro no tendrá las mismas líneas por página. *Criterio de aceptación:* explicas la cascada sin jerga y muestras qué sí se conserva. *Pista:* jerarquía, distinción y orden.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El código no se lee en caja | Falta zona de silencio o es demasiado pequeño | Restaurar márgenes y tamaño; probar impreso |
-| Lee otro número | Se copió un código ajeno | Generar el propio a partir del ISBN verificado |
-| Lectura intermitente | Fondo con imagen o barniz reflectante | Caja blanca mate y contraste alto |
-| Barras borrosas | Imagen de píxeles ampliada | Exportar en vectores |
-| El precio del código quedó viejo | Se imprimió complemento sin pensarlo | Decidir con el canal; usar etiqueta o quitarlo |
-| Obras de dos personas mezcladas | Solo hay nombres, sin identificador | Separar identidades y anotar fuentes |
+| La letra no se agranda | Tamaños fijos o `!important` | Usar unidades relativas y quitar la marca |
+| Líneas encimadas | Interlineado en medida absoluta | Usar un número sin unidad |
+| Huecos entre palabras | Justificación forzada con líneas cortas | Alinear a la izquierda o no forzar |
+| Texto ilegible en modo oscuro | Color de texto o fondo fijado | Quitar colores del cuerpo |
+| Título solo al pie | Sin petición de evitar el salto | Declarar las propiedades de salto y probar |
+| Tabla cortada | Demasiadas columnas | Dividir o convertir en lista |
 
-El más grave es el segundo: un código equivocado hace que el sistema venda un libro por otro, y eso contamina inventarios y cuentas. Se evita con la regla de que nadie pega un código sin escanearlo y comparar el número con la ficha.
+El error más grave es impedir la ampliación, porque excluye. El más frecuente es copiar la hoja de la versión impresa: se trae medidas pensadas para un papel que no existe. Empieza la hoja digital desde cero y trae solo las decisiones de jerarquía.
 
 ## Autoevaluación
 
-**1. ¿Por qué el ISBN sirve como GTIN?**
+**1. ¿Qué es la cascada?**
 
 <details><summary>Respuesta</summary>
 
-Porque las trece cifras del ISBN pertenecen al espacio de números de producto de GS1 para publicaciones; el código de barras codifica ese mismo número.
+El modo en que se combinan reglas de distintos orígenes: las del programa, las del libro y los ajustes de la persona, según origen, especificidad y orden.
 
 </details>
 
-**2. ¿Qué contiene un código EAN-13 además del número?**
+**2. ¿Por qué se prefiere un interlineado sin unidad?**
 
 <details><summary>Respuesta</summary>
 
-Nada más: codifica los trece dígitos con barras y guardas. Los demás datos, como precio o título, están en los sistemas, salvo el complemento de precio, que es un símbolo aparte.
+Porque se multiplica por el tamaño de letra de cada elemento, de modo que crece cuando crece la letra y no provoca líneas encimadas.
 
 </details>
 
-**3. ¿Para qué sirve la zona de silencio?**
+**3. ¿Qué diferencia hay entre `em` y `rem`?**
 
 <details><summary>Respuesta</summary>
 
-Para que el lector reconozca dónde empieza y termina el código. Sin blanco suficiente confunde el fondo con barras y no lee o lee de forma intermitente.
+El `em` toma como referencia la letra del elemento y puede acumularse al anidar; el `rem` toma la de la raíz y no se acumula. El soporte puede variar.
 
 </details>
 
-**4. ¿Por qué un código rojo puede fallar?**
+**4. ¿Pedir un salto garantiza que ocurra?**
 
 <details><summary>Respuesta</summary>
 
-Porque muchos lectores iluminan con luz roja y el rojo se comporta como fondo claro, de modo que las barras desaparecen para la máquina.
+No. Es una petición que cada programa atiende a su manera. Separar capítulos en documentos distintos es una forma más robusta de iniciar pantalla nueva.
 
 </details>
 
-**5. ¿ISNI y ORCID son lo mismo?**
+**5. ¿Por qué no fijar el color del texto?**
 
 <details><summary>Respuesta</summary>
 
-No. Comparten formato y ORCID usa un rango dentro de esa numeración, pero tienen propósitos, gestión y formas de asignación distintos.
+Porque la persona puede cambiar el fondo y el color fijado puede quedar sin contraste. Sin fijarlo, el programa ajusta texto y fondo.
 
 </details>
 
-**6. ¿Cómo debe tratarse un seudónimo cuyo vínculo con el nombre civil no quiere publicarse?**
+**6. ¿Cómo se distingue un verso partido?**
 
 <details><summary>Respuesta</summary>
 
-Como identidad pública con su propio registro, sin exportar la relación. La relación, si se guarda, debe ser de acceso restringido y conforme a la ley aplicable.
+Con sangría francesa: margen en el bloque y sangría negativa en la primera línea, de modo que la continuación quede metida.
 
 </details>
 
-**7. ¿Qué prueba harías antes de imprimir mil ejemplares?**
+**7. Un título aparece en mayúsculas escritas en el texto. ¿Qué cambiarías?**
 
 <details><summary>Respuesta</summary>
 
-Imprimir una muestra en el soporte y acabado finales, escanearla con lectores reales y comparar el número con créditos y ficha; para clientes exigentes, pedir una verificación de calidad.
+Escribirlo con mayúsculas normales y aplicar la transformación por estilo, para que la voz y la búsqueda funcionen bien.
 
 </details>
 
-**8. ¿Qué identifica un ISNI de una editorial?**
+**8. Una diferencia entre dos lectores, ¿siempre se corrige?**
 
 <details><summary>Respuesta</summary>
 
-La identidad pública de la organización, no sus libros. Los libros siguen llevando su propio ISBN y la relación con el sello se declara en los metadatos.
+No. Se clasifica por gravedad. Las que no afectan la comprensión ni el acceso se anotan y se aceptan.
 
 </details>
 
-**9. ¿Qué tres comprobaciones separan un fallo de impresión de uno de registro?**
+**9. Una sangría sigue apareciendo dentro de una cita aunque la desactivaste en la clase. ¿Por qué?**
 
 <details><summary>Respuesta</summary>
 
-Comparar el número bajo las barras con créditos, escanear y comparar con la ficha, y preguntar qué registro asocia el sistema a ese número. Según cuál falle, el problema está en la impresión, en el número o en el registro.
+Porque el párrafo dentro de la cita tiene su propia regla, más directa que lo heredado del contenedor. Hay que seleccionar el párrafo dentro de la clase.
 
 </details>
 
@@ -352,77 +424,76 @@ Comparar el número bajo las barras con créditos, escanear y comparar con la fi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| ISNI | International Standard Name Identifier | Identificador de identidades públicas de personas y organizaciones. |
-| GTIN | Global Trade Item Number | Número de identificación comercial de un artículo. |
-| EAN-13 | European Article Number | Símbolo de barras que codifica un número de trece dígitos. |
-| Módulo | module | Unidad mínima de ancho del símbolo. |
-| Zona de silencio | quiet zone | Blanco obligatorio a los lados del código. |
-| Magnificación | magnification | Escalado del símbolo respecto del tamaño nominal. |
-| Complemento de precio | price add-on | Símbolo de cinco dígitos junto al principal, de uso variable. |
-| Seudónimo | pseudonym | Nombre distinto del civil con el que alguien publica. |
-| Identidad pública | public identity | Forma bajo la que una persona o entidad es conocida en lo creativo. |
+| Hoja de estilo | style sheet | Archivo CSS con las reglas de apariencia del libro. |
+| Cascada | cascade | Mecanismo que decide qué regla gana cuando varias compiten. |
+| Selector | selector | Parte de una regla que elige a qué elementos se aplica. |
+| Unidad relativa | relative unit | Medida calculada respecto de otra, como el tamaño de letra. |
+| Viuda | widow | Línea final de un párrafo que queda sola al comienzo de una pantalla. |
+| Huérfana | orphan | Primera línea de un párrafo que queda sola al final de una pantalla. |
+| Sangría francesa | hanging indent | Disposición en que las líneas siguientes quedan más adentro que la primera. |
+| Fuente de respaldo | fallback font | Tipografía que se usa cuando la preferida no está disponible. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un código de barras generado y comprobado para un ISBN, con una nota sobre su zona de silencio.
+El artefacto es la hoja de estilo probada en tres lectores, con la tabla de diferencias.
 
 Lista de verificación:
 
-- El ISBN se verificó a mano.
-- El código está en formato vectorial o de resolución suficiente.
-- Se midieron márgenes y tamaño.
-- Se probó impreso y el número leído coincide.
-- La nota explica qué es la zona de silencio y cómo se comprobó.
-- Los números usados están marcados como ficticios y no se publican como reales.
+- Ningún tamaño de texto principal está en medida absoluta.
+- El libro se puede ampliar sin encimarse ni cortarse.
+- Versos, citas y separadores se distinguen con la letra máxima.
+- No hay colores de texto ni fondo forzados en el cuerpo.
+- La tabla de diferencias indica lector, versión, ajuste y gravedad.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Número | Sin comprobar | Control verificado | Compara además créditos y ficha |
-| Símbolo | No se lee | Se lee impreso | Documenta margen, tamaño y contraste |
-| Distinción | Mezcla producto y persona | Los separa | Añade obra y relaciones entre ellos |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Hoja copiada del impreso, sin pruebas. |
+| Suficiente | Unidades relativas, pruebas en tres lectores y errores graves corregidos. |
+| Sólido | Además justifica cada regla, clasifica las diferencias y simplifica lo que no aporta. |
 
 ## Límites
 
-No cubre la codificación barra por barra ni la certificación de calidad industrial, que requiere equipos y normas específicas. Las exigencias de tamaño, acabado o complemento de precio de distribuidores y países varían y deben verificarse vigentes. Los procedimientos para obtener ISNI o GTIN de otros artículos dependen de las agencias correspondientes.
+No es un curso de CSS completo ni cubre animaciones, rejillas o diseño fijo. El soporte cambia con cada versión de cada programa: registra tus resultados con fecha y no los presentes como universales. Las plataformas de tienda pueden transformar el CSS al convertir, como verás al estudiar Kindle.
 
-Sobre datos personales: identificar personas implica decisiones que dependen de la ley aplicable; esto no es asesoría legal. Sobre IA: no pidas a un asistente que «genere» un número o un código para producción; puede inventar. Úsalo, si acaso, para revisar una lista de comprobación y declara el uso. Sobre accesibilidad: el número legible bajo las barras permite teclearlo si el lector falla o si alguien no puede usar la cámara; consérvalo.
+La accesibilidad no se agota en el estilo. Contraste y ampliación son necesarios, pero la estructura, las descripciones y la navegación se trabajan en otras clases. Las preferencias de lectura varían entre personas, así que ninguna recomendación tipográfica sirve a todas.
 
-### ¿Puedo reducir el código para que quepa en un lomo?
+Sobre derechos: las tipografías tienen licencia, y no toda permite incrustarlas en un libro. Sobre inteligencia artificial: un asistente puede proponer reglas que no existen o que no funcionan en tu programa; pruébalas antes de aceptarlas y declara el uso.
 
-En general no conviene. Busca otro lugar en la contracubierta. El lomo es estrecho y curvo, y un código reducido o torcido suele fallar.
+### ¿Uso una hoja de reinicio que borre los estilos por defecto?
 
-### ¿Necesito ISNI para publicar?
+En la web es común. En un ebook, borrar todo puede quitar señales que el programa da por buenas y que la persona espera. Es preferible ajustar lo que necesitas.
 
-No es un requisito general para publicar. Ayuda a reconocer identidades y algunos sistemas lo usan; decide según tu contexto.
+### ¿Y si el libro se ve bien sin ninguna hoja?
 
-### ¿Y si mi librería no lee el código pero mi teléfono sí?
+Es buena señal: indica que la estructura hace el trabajo. Aun así, unas pocas reglas suelen mejorar la lectura, como la sangría de los versos o el margen de las citas. Parte de esa base y añade solo lo que resuelva un problema que hayas visto.
 
-No concluyas que el problema es de su equipo. El teléfono tolera defectos que un lector de caja rechaza. Mide los márgenes, comprueba el tamaño y el contraste del ejemplar real y pide, si puedes, que lo prueben con otro lector. Con esas tres cosas en la mano podrás decir a tu imprenta o a tu diseñadora qué hay que corregir, en lugar de repetir que «en mi teléfono funciona». Anota además el modelo de lector si la librería lo conoce, porque un equipo antiguo puede requerir condiciones más estrictas.
+### ¿Puedo escribir reglas solo para un aparato?
 
-Si el ejemplar cumple todo y solo ese lector falla, guarda el resultado de tu prueba y pide al establecimiento que revise su configuración. Un informe escrito, con fecha y fotografía, evita que la misma discusión se repita en la próxima entrega y da a la librera algo concreto que revisar y corregir.
+Algunos programas permiten condiciones, pero el soporte es irregular. Cuantas menos reglas específicas haya, más fácil será mantener el libro.
+
+### ¿Cuándo doy por terminada una hoja de estilo?
+
+Cuando tu caso de prueba se lee bien en los tres lectores con los cuatro ajustes, las diferencias restantes están clasificadas y anotadas, y puedes explicar para qué sirve cada regla. Ese estado no es definitivo: una actualización de un programa o un libro con elementos nuevos, como una tabla grande o una fórmula, justifica volver a probar. Cierra la versión con su fecha y guárdala junto al libro que la usa, para que quien venga después sepa qué se comprobó y qué no.
 
 ## Fuentes
 
-- GS1, *GS1 General Specifications*. Qué respalda: GTIN, símbolos EAN, zonas de silencio y magnificación (sugerida, no consultada en esta versión; los valores de márgenes se contrastaron con documentos de cambios de GS1 el 2026-12-26).
-- International Organization for Standardization, ISO 27729, International Standard Name Identifier (ISNI). Qué respalda: el alcance del ISNI (sugerida, no consultada en esta versión).
-- ISNI International Agency, documentación sobre identidades públicas. Qué respalda: asignación y uso (sugerida, no consultada en esta versión).
-- ISO/IEC 15420, especificación de la simbología EAN/UPC. Qué respalda: estructura del símbolo (sugerida, no consultada en esta versión).
-- ISO/IEC 15416, verificación de la calidad de impresión de códigos lineales. Qué respalda: la evaluación de calidad del código (sugerida, no consultada en esta versión).
-- International ISBN Agency, *ISBN Users' Manual*. Qué respalda: la relación entre ISBN y código de barras (sugerida, no consultada en esta versión).
+- W3C, EPUB 3.3, Recomendación. Qué respalda: que las publicaciones pueden usar hojas de estilo CSS y las restricciones que la especificación establece (oficial, consultada el 2026-12-26).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: el cambio de tamaño del texto hasta el doble, el espaciado de texto y los contrastes mínimos (oficial, consultada el 2026-12-26).
+- W3C, CSS Fragmentation Module. Qué respalda: las propiedades de salto y el control de líneas sueltas (sugerida, no consultada en esta versión).
+- W3C, CSS Values and Units Module. Qué respalda: las unidades relativas y absolutas (sugerida, no consultada en esta versión).
+- Robert Bringhurst, *The Elements of Typographic Style*. Qué respalda: criterios tipográficos sobre sangrías, justificación y jerarquía (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se relaciona con ISBN: estructura, asignación y errores, que da el número, y con Datos de autoridad y control de nombres, donde la identidad de persona se gestiona en detalle. El código reaparece en Metadatos para librerías y distribuidores.
-
-El siguiente paso es Clasificaciones temáticas: BISAC, Thema, CDU, Dewey. Ya sabes nombrar sin ambigüedad el producto y a la persona; ahora toca decir de qué trata el libro en un idioma que los sistemas compartan.
+Esta clase convierte en reglas lo que en EPUB reflowable y fixed layout entendiste como libertad del lector, y retoma HTML/CSS para EPUB. Las preferencias de tipo y contraste vuelven en Dislexia, baja visión y otras necesidades. En la siguiente, Navegación, tabla de contenido y landmarks, te ocuparás de que quien lee no solo vea bien el texto, sino que pueda moverse por él.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.03](../../27/03/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.05 →](../../27/05/README.md)**
+**[← Clase 27.03](../../27/03/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.05 →](../../27/05/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -9,11 +9,11 @@
 
 <!-- partes:inicio -->
 ## Partes del programa que recorre
-- [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) · clases 29.01–29.14
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
+- [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) · clases 30.01–30.14
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) · clases 29.01–29.30
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
 - [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 21.01–21.28
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
+- [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) · clases 38.01–38.24
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -39,13 +39,13 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 ### Etapa 1 · Qué es una publicación seriada
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
 
-- [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
-- [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
-- [29.03 · Periodicidad, números y volúmenes](../classes/29/03/README.md)
-- [29.04 · Convocatorias y calendarios](../classes/29/04/README.md)
-- [29.08 · Revistas culturales y literarias](../classes/29/08/README.md)
+- [30.01 · Qué es una publicación seriada](../classes/30/01/README.md)
+- [30.02 · Línea editorial y consejo editorial](../classes/30/02/README.md)
+- [30.03 · Periodicidad, números y volúmenes](../classes/30/03/README.md)
+- [30.04 · Convocatorias y calendarios](../classes/30/04/README.md)
+- [30.08 · Revistas culturales y literarias](../classes/30/08/README.md)
 - [21.19 · Líneas y colecciones editoriales](../classes/21/19/README.md)
 
 **Evidencia al cerrar la etapa:** documento de línea editorial: público, secciones, periodicidad y diferenciadores.
@@ -66,47 +66,47 @@ Seis etapas; cada una agrega una capa a la publicación.
 
 ### Etapa 3 · Producción y diseño
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md)
 
-- [29.06 · Producción de un número](../classes/29/06/README.md)
-- [29.07 · Diseño de revista](../classes/29/07/README.md)
+- [30.06 · Producción de un número](../classes/30/06/README.md)
+- [30.07 · Diseño de revista](../classes/30/07/README.md)
 - [21.24 · Calendario de producción](../classes/21/24/README.md)
 - [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
-- [29.09 · Newsletters y boletines](../classes/29/09/README.md)
-- [29.10 · Fanzines y publicación independiente](../classes/29/10/README.md)
+- [30.09 · Newsletters y boletines](../classes/30/09/README.md)
+- [30.10 · Fanzines y publicación independiente](../classes/30/10/README.md)
 
 **Evidencia al cerrar la etapa:** calendario de producción de un número y maqueta de dos secciones tipo.
 
 ### Etapa 4 · Colaboraciones y evaluación
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
-- [29.05 · Gestión de colaboraciones y evaluación](../classes/29/05/README.md)
-- [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
-- [28.09 · Gestión de revisiones y decisiones editoriales](../classes/28/09/README.md)
-- [28.10 · Plataformas editoriales: OJS y otras](../classes/28/10/README.md)
+- [30.05 · Gestión de colaboraciones y evaluación](../classes/30/05/README.md)
+- [29.03 · Revisión por pares: modelos y ética](../classes/29/03/README.md)
+- [29.09 · Gestión de revisiones y decisiones editoriales](../classes/29/09/README.md)
+- [29.10 · Plataformas editoriales: OJS y otras](../classes/29/10/README.md)
 
 **Evidencia al cerrar la etapa:** protocolo de recepción, evaluación y respuesta a colaboradores.
 
 ### Etapa 5 · Sostenibilidad y visibilidad
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md)
 
-- [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md)
-- [29.12 · Indexación y visibilidad de revistas](../classes/29/12/README.md)
-- [29.13 · Archivo y preservación de números anteriores](../classes/29/13/README.md)
-- [37.01 · Modelo de negocio editorial](../classes/37/01/README.md)
-- [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md)
-- [39.06 · Ventas directas y suscripciones](../classes/39/06/README.md)
+- [30.11 · Financiamiento, suscripciones y publicidad](../classes/30/11/README.md)
+- [30.12 · Indexación y visibilidad de revistas](../classes/30/12/README.md)
+- [30.13 · Archivo y preservación de números anteriores](../classes/30/13/README.md)
+- [38.01 · Modelo de negocio editorial](../classes/38/01/README.md)
+- [38.16 · Indicadores clave de una editorial (KPI)](../classes/38/16/README.md)
+- [40.06 · Ventas directas y suscripciones](../classes/40/06/README.md)
 
 **Evidencia al cerrar la etapa:** modelo de ingresos y costos de un año y plan de archivo de números anteriores.
 
 ### Etapa 6 · Cierre y gestión de riesgos
 
-**Partes:** [Parte 29 · Revistas y publicaciones seriadas](../partes/29-revistas-y-publicaciones-seriadas.md) y [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md)
+**Partes:** [Parte 30 · Revistas y publicaciones seriadas](../partes/30-revistas-y-publicaciones-seriadas.md) y [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md)
 
-- [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
-- [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md)
+- [30.14 · Proyecto: plan editorial de una revista](../classes/30/14/README.md)
+- [38.19 · Crisis: errores, retiradas y fe de erratas](../classes/38/19/README.md)
 - [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
 
 **Evidencia al cerrar la etapa:** plan editorial completo con política de errores y fe de erratas.

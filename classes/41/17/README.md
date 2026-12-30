@@ -1,360 +1,396 @@
 <div align="center">
 
-# 📗 Clase 41.17 — Edición digital y Kindle
+# 📗 Clase 41.17 — Alianzas con librerías y bibliotecas
 
-**Bloque 41 · Historia del libro y de la edición · clase 17 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 17 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.16](../../41/16/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.18 →](../../41/18/README.md)**
+**[← Clase 41.16](../../41/16/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.18 →](../../41/18/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En Edición independiente y contracultura viste proyectos que publicaban con poco: mimeógrafo, fotocopia, cartón. En Libro de bolsillo y revolución del paperback viste que abaratar el objeto y cambiar de canal amplió el público. El libro electrónico lleva ambas ideas a un extremo: el ejemplar adicional casi no cuesta fabricar y el escaparate es una pantalla. Aquí estudias qué cambió de verdad y qué no.
+De Comunidad de lectores y clubes traes el hábito de participar antes de pedir y una guía de lectura. De Presentaciones y eventos, el guion de un acto. De Relaciones con medios y reseñistas, el primer contacto breve y personal. De La editorial como empresa, la distinción entre precio de venta, descuento y margen. Esta clase junta todo eso delante de un mostrador.
 
-El caso conductor es ficticio. Joaquín Meza dirige una pequeña editorial y tiene una novela lista para imprimir. Un socio insiste en publicar solo en digital, porque «el papel se acabó». Otro dice que el libro electrónico «no vende nada y además se piratea». Joaquín tiene que decidir qué ediciones hacer y a qué precio, y no quiere decidir con frases. Vas a ayudarle a reunir lo que se puede saber, con fecha, y a escribir lo que sigue siendo incierto.
+El caso es inventado. Carlos Quiroga ha editado con su pequeño sello *Oficios del río*, un libro de relatos y fotografías sobre barqueros, lavanderas y areneros de su comarca. Entra un sábado por la tarde, con la tienda llena, en la librería de Lucía, que lleva quince años en el barrio. Deja una caja sobre el mostrador y dice que «seguro que se venden solos». Lucía, con una fila de clientes, le pide que escriba. Él se ofende. Te pide que le ayudes a volver.
 
-El producto se llamará `impreso-vs-digital.md`: un resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con la fecha en que consultaste cada condición comercial.
+Vas a producir `propuesta-librerias-bibliotecas.md`, un documento tipo con dos versiones, una para librerías y otra para bibliotecas, con condiciones, materiales y calendario de actividades, y `registro-acuerdos.csv`, donde anotarás cada entrega, venta y devolución.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Ubicar antecedentes del libro electrónico y el papel de los lectores de tinta electrónica.
-2. Explicar qué es un formato de libro electrónico y en qué se diferencia el texto adaptable de la página fija.
-3. Describir cómo cambian los costos, la distribución y la relación de propiedad en el libro digital.
-4. Interpretar las condiciones de una tienda, con fecha, y calcular un ingreso por venta.
-5. Evaluar pronósticos sobre el papel y lo digital con criterios.
-6. Comparar ambas ediciones para una decisión concreta, sin extremos.
+1. Explicar qué necesita una librería y qué necesita una biblioteca, y en qué difieren.
+2. Distinguir compra en firme, compra con devolución y depósito según quién asume el riesgo.
+3. Calcular lo que cobra cada parte de una venta con un descuento dado.
+4. Redactar una propuesta de una página con condiciones, materiales y calendario.
+5. Preparar una actividad conjunta con reparto explícito de tareas y gastos.
+6. Sostener la relación con liquidaciones puntuales, seguimiento y aceptación del no.
 
 ## Por qué importa
 
-Cualquier persona que publique hoy decide sobre lo digital, aunque sea para descartarlo. La elección afecta el precio, el público, la accesibilidad, los derechos, el archivo y la dependencia de unas pocas empresas. Además, el discurso sobre el libro digital está lleno de anuncios rotundos en ambos sentidos. Aprender a leerlos te protege de invertir por entusiasmo o de renunciar por temor.
+Buena parte de los lectores descubre libros mirando mesas y estantes, o preguntando a alguien en quien confía. Quien atiende una librería o una biblioteca conoce a su gente por nombre y por gusto. Esa mediación no se puede comprar con un anuncio. Pero tampoco es gratuita para quien la ejerce: cada libro ocupa sitio, exige trabajo administrativo y compromete su criterio.
 
-Hay una razón histórica: cada cambio de soporte que estudiaste trajo convivencia más que sustitución inmediata. El códice tardó en desplazar al rollo; la imprenta convivió con el manuscrito. No es una ley, pero sí una advertencia contra la prisa.
+Entender esa carga cambia la propuesta. No pides un favor para tu libro; ofreces algo que le sirve a su público y que no le complica la semana. El error de Carlos no fue querer estar en la librería, sino pensar solo en lo que él ganaba.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Formato | Texto estructurado que se reajusta | Permite cambiar letra y leer en muchos aparatos |
-| Lector dedicado | Pantalla que imita el papel | Hizo cómoda la lectura larga en pantalla |
-| Tienda | Catálogo, pago y entrega en un lugar | Concentra poder de precio y visibilidad |
-| Licencia | Se adquiere uso, no siempre propiedad | Cambia préstamo, reventa y permanencia |
-| Costo marginal bajo | Otra copia cuesta casi nada | Permite precios y ofertas distintos |
+| Librería | Vende y prescribe con espacio limitado | Decide qué se ve y qué se recomienda |
+| Biblioteca | Selecciona, presta y programa | Da acceso a quien no compra y dura años |
+| Condiciones | Descuento, plazo, devolución y gastos | Fijan si el acuerdo es viable |
+| Actividad | Encuentro, taller o exposición | Da un motivo para acudir |
+| Liquidación | Cuentas periódicas y pagos | Sostiene la confianza |
+| Relación | Trato continuado | Vale más que una colocación aislada |
 
 ## La idea, paso a paso
 
-### Antecedentes: leer en una máquina
+### Qué hace una librería
 
-La idea de leer en una máquina es anterior a los teléfonos. En 1971, Michael Hart empezó el **Proyecto Gutenberg** tecleando en un computador textos de dominio público para que cualquiera pudiera copiarlos; el proyecto sigue y reúne una gran biblioteca de obras libres. En los años ochenta y noventa circularon enciclopedias y diccionarios en discos, y algunos aparatos de lectura que no encontraron un público amplio.
+Una librería selecciona entre una oferta enorme un conjunto que cabe en sus metros, lo ordena, lo recomienda y lo vende. Su ingreso es la diferencia entre lo que paga y lo que cobra, y de ahí salen alquiler, sueldos e impuestos. Cada ejemplar quieto en una estantería es dinero o sitio detenido.
 
-Los obstáculos de entonces explican lo que vino. Las pantallas cansaban, las baterías duraban poco, había pocos títulos, cada aparato usaba su propio formato y comprar un libro requería pasos complicados. Un libro electrónico exitoso necesitaba resolver todo eso a la vez, no solo tener una pantalla.
+Por eso, antes de aceptar un libro, quien atiende se pregunta, aunque no lo diga: ¿tengo lectores para esto?, ¿puedo pedirlo y devolverlo sin líos?, ¿me factura alguien?, ¿el precio es razonable?, ¿el objeto aguanta que lo hojeen?, ¿el lomo se lee?
 
-### La tinta electrónica y el Kindle
+Muchas librerías compran a través de distribuidoras, que concentran pedidos, facturas y devoluciones. Un libro fuera de esos circuitos obliga a abrir un proveedor nuevo para pocos ejemplares. No es imposible, sobre todo con autores de la zona, pero es un coste real que conviene reconocer en voz alta. Verás la cadena completa en Cadena de suministro, distribución y ventas.
 
-La **tinta electrónica** muestra texto mediante partículas que cambian de posición y permanecen sin gastar energía hasta el siguiente cambio. La pantalla refleja la luz como el papel, sin retroiluminación en los primeros modelos. Sony lanzó en Japón en 2004 un lector con esta tecnología, el Librié.
+### Cadena, independiente, especializada y punto de venta ocasional
 
-El 19 de noviembre de 2007, Amazon presentó el primer **Kindle** en Estados Unidos, a 399 dólares, según su comunicado. Ofrecía descarga inalámbrica sin computador y sin cuota mensual de datos, una tienda con más de noventa mil libros, además de periódicos y revistas, capacidad para más de doscientos títulos, diccionario, anotaciones y varios tamaños de letra. La novedad decisiva fue la combinación: aparato, tienda, catálogo y entrega en un mismo sistema.
+No todas las tiendas deciden igual. En una **cadena**, la selección puede hacerse en una oficina central, con proveedores dados de alta y fechas de cierre; la persona de la tienda quizá solo pueda sugerir. Allí tu propuesta necesita datos completos y la vía correcta, y el trato personal en el mostrador no basta.
 
-Fíjate en el mecanismo. El lector compraba y empezaba a leer en poco tiempo, sin cables ni archivos que mover. Cada paso eliminado reducía el motivo para no comprar. El precio de esa comodidad fue entrar en el sistema de un solo vendedor.
+En una **independiente**, quien te escucha suele decidir. Eso acorta el camino y lo hace más personal: su criterio es su negocio. En una **especializada**, por ejemplo en viajes, infantil o poesía, el filtro temático es estricto y, a cambio, un libro que encaja encuentra lectores muy precisos.
 
-### Otras pantallas
+Existen además los puntos de venta que no son librerías: la tienda de un museo, un centro de interpretación, una papelería de pueblo, una feria de productores. Para un libro como *Oficios del río* pueden vender más que una librería de capital. Tienen otras condiciones y otros ritmos, a veces con comisiones distintas, y conviene tratarlos con la misma formalidad: cantidad, precio, plazo y papel firmado.
 
-Pronto hubo más lectores dedicados de distintas marcas, como los de Kobo, y tabletas y teléfonos que leen libros entre muchas otras cosas. En 2010 Apple presentó el iPad con su tienda de libros. Cada tipo de pantalla invita a una lectura distinta: el lector de tinta favorece sesiones largas sin distracciones; el teléfono está siempre a mano y compite con mensajes y juegos.
+La pregunta que ordena todo es quién tiene enfrente a tu lector en el momento en que puede querer el libro. No siempre es quien más libros vende.
 
-No supongas que todos leen en un lector dedicado. En muchos mercados el teléfono es la pantalla principal. Si vas a publicar, prueba tu libro en una pantalla pequeña.
+### Qué hace una biblioteca
 
-### Formatos: texto adaptable y página fija
+Una biblioteca reúne, conserva, presta y da acceso, y además programa actividades. No vende. Su criterio no es la rotación comercial, sino la utilidad para su comunidad, el equilibrio de la colección y el presupuesto. Quien decide una compra puede no ser quien te atiende: en muchas redes la adquisición es centralizada y sigue procedimientos públicos.
 
-Un libro electrónico es un conjunto de archivos con texto, imágenes, estilos y datos descriptivos. El formato abierto más extendido es **EPUB**. La especificación vigente que consulté es **EPUB 3.3**, publicada como Recomendación del W3C, con página fechada el 13 de enero de 2026. EPUB se basa en tecnologías web: el contenido se escribe en lenguaje de marcado y se empaqueta en un solo archivo.
+De ahí se siguen dos cosas. La primera: la vía para entrar en la colección suele ser una sugerencia de compra, el proveedor habitual de la red o una convocatoria, y los plazos son largos. La segunda: una donación no garantiza que el libro se incorpore. Cada ejemplar donado hay que catalogarlo y colocarlo, y las bibliotecas suelen tener normas sobre qué aceptan. Pregunta antes de aparecer con cinco copias.
 
-En un EPUB **adaptable** (*reflowable*), el texto fluye según el tamaño de pantalla y las preferencias: el lector aumenta la letra y cambian las líneas y las «páginas». En el de **disposición fija**, cada página conserva su diseño, útil para álbumes o libros muy gráficos, a costa de comodidad en pantallas chicas. El **PDF** conserva la página tal como se maquetó y suele resultar incómodo en un teléfono.
+A cambio, un libro en una biblioteca se lee muchas veces y durante años, por personas que quizá no lo habrían comprado. Y la biblioteca es a menudo la sede de clubes de lectura, talleres y encuentros.
 
-La consecuencia editorial es fuerte. Las referencias a «la página 47» dejan de funcionar en texto adaptable; hay que usar encabezados, índices enlazados y numeración de secciones. Y el diseñador pierde parte del control que tenía sobre el papel, a cambio de que el lector adapte el texto a sus necesidades.
+Existe además el préstamo digital, que funciona con licencias y plataformas cuyas condiciones varían. Si te interesa, verifica con la red o con tu distribuidor qué formatos admiten y en qué términos.
 
-![Secuencia de cinco pasos por los que un texto digital pasa del archivo editorial a la tienda y de allí al dispositivo y a la cuenta del lector](../../../assets/diagramas/clases/41-17-1.svg)
+### Antes de proponer: observar
 
-La secuencia muestra los pasos entre tu archivo y la lectura. Sostiene que la calidad depende de todo el recorrido: un buen texto mal estructurado se ve mal en cualquier aparato. No sirve como manual técnico, porque cada tienda tiene requisitos propios que cambian y deben consultarse.
+Visita el lugar en una hora tranquila, sin la caja. Mira qué hay en la mesa principal, si existe una sección local, qué actividades anuncian los carteles, quién viene. Compra algo si puedes. Pregunta cuándo conviene hablar y cómo prefieren recibir propuestas.
 
-### Accesibilidad como requisito
+Carlos habría visto que Lucía tiene un estante de autores de la comarca, que hace presentaciones los jueves y que nunca programa en la campaña de textos escolares ni en diciembre. Con esos tres datos su propuesta habría sido otra.
 
-El texto digital bien estructurado puede leerse en voz alta por un programa, ampliarse o cambiar de contraste. Para eso necesita encabezados reales, orden de lectura correcto, descripciones de imágenes y navegación. Un PDF hecho de imágenes escaneadas no ofrece nada de esto.
+Elige también por afinidad. Un libro de oficios del río encaja en una librería de barrio ribereño, en la tienda de un museo local o en la biblioteca de un pueblo del valle. En una librería especializada en cómic es ruido.
 
-En la Unión Europea, la **Ley Europea de Accesibilidad**, aplicable desde junio de 2025, incluye los libros electrónicos entre los productos y servicios que abarca, con condiciones y excepciones. Si vendes en ese mercado, consulta la norma y su aplicación nacional; aquí no se ofrece asesoría legal. La clase Digital publishing, EPUB y accesibilidad enseña a preparar los archivos.
+### Los datos que identifican un libro
 
-### Los costos: qué desaparece y qué permanece
+Gran parte de los problemas entre autores y establecimientos nacen de datos incompletos. Para pedir, facturar, catalogar o devolver se necesita identificar la edición exacta. Reúne en una ficha el título y subtítulo, el nombre del autor tal como figura en la cubierta, la editorial, el año, el ISBN de ese formato, la encuadernación, las páginas, las medidas, el precio y la forma de pedirlo.
 
-El libro electrónico no tiene papel, imprenta, almacén de ejemplares ni transporte físico, y no se agota. La copia adicional cuesta muy poco. Pero siguen allí casi todos los costos anteriores a la impresión: autoría, edición, corrección, diseño, traducción, metadatos, promoción. Se agregan la producción y prueba del archivo, la comisión de la tienda y, a veces, costos de entrega.
+Cada formato tiene su identificador. Si la rústica y la tapa dura comparten número, los sistemas las confunden y llegan devoluciones equivocadas. Si tu libro no tiene ISBN o código de barras, muchas cajas registradoras no podrán venderlo sin trabajo manual. Lo viste en Metadatos, identificadores y descubribilidad.
 
-Decir que un libro electrónico «no cuesta nada» confunde el costo marginal con el costo total. **Costo marginal** es lo que cuesta producir una unidad más. **Costo total** incluye todo lo que hubo que pagar antes de la primera venta. Joaquín, que ya pagó la edición para el papel, podrá repartirla entre dos formatos; no desaparece.
+Comprueba también que lo que figura en los catálogos coincide con el objeto. Un precio antiguo en la base de datos y otro impreso en la contracubierta generan una discusión en caja delante del cliente. Antes de visitar a nadie, busca tu libro como lo haría un librero y corrige lo que encuentres mal por la vía que tengas.
 
-### El dinero en una tienda: un ejemplo con fecha
+Carlos descubrió que en un catálogo figuraba con el título provisional. No habría pasado nada grave, salvo que Lucía habría buscado *Oficios del río* y no habría encontrado nada.
 
-Según la ayuda de Kindle Direct Publishing consultada el 26 de diciembre de 2026, los autores y editores que publican allí eligen una regalía del **35 %** o del **70 %** del precio sin impuestos. La opción del 70 % descuenta un costo de entrega según el tamaño del archivo, solo aplica a ventas en los territorios incluidos en esa opción (las demás ventas pagan el 35 %) y está reservada a obras protegidas por derechos; las obras de dominio público quedan en el 35 % salvo contenido original sustancial. La opción exige además precios dentro de rangos que la propia tienda indica: verifícalos antes de fijar el tuyo.
+### Las condiciones: quién asume el riesgo
 
-**Ejemplo ficticio con esas reglas.** Precio de 4,99 dólares sin impuestos y costo de entrega de 0,10. Con 70 %: 0,70 por (4,99 menos 0,10), es decir, unos 3,42. Con 35 %: unos 1,75. La cifra cambia si hay impuestos, si el comprador está fuera de los territorios o si la tienda ajusta el precio para igualar a otro vendedor. No la traslades a otras tiendas, que tienen sus propias condiciones.
+Hay tres formas habituales de que el libro llegue a la tienda, y la primera figura las compara.
 
-### La política de precios
+En la **compra en firme**, la librería compra, paga y se queda con lo que no venda. Pedirá más descuento o menos ejemplares. En la **compra con derecho de devolución**, paga o se le factura, pero puede devolver en un plazo y en unas condiciones pactadas. En el **depósito**, tú entregas los ejemplares, siguen siendo tuyos y la librería te paga solo los vendidos en cada liquidación.
 
-Con lo digital aparecieron precios muy distintos para el mismo texto: ofertas de un día, primeros tomos gratuitos para enganchar a una serie, suscripciones en que se paga una cuota por leer lo que haya en un catálogo. También hubo un conflicto sobre quién fija el precio. En el modelo **mayorista**, la tienda compra con descuento y decide el precio final; en el modelo de **agencia**, el editor fija el precio y la tienda cobra comisión.
+![Comparación entre compra en firme, compra con derecho de devolución y depósito según quién asume el riesgo de lo no vendido](../../../assets/diagramas/clases/41-17-1.svg)
 
-En 2012, las autoridades de Estados Unidos demandaron a Apple y a varias grandes editoriales por acordar precios de libros electrónicos; las editoriales llegaron a acuerdos y los tribunales fallaron contra Apple. No concluyas de ello que el modelo de agencia sea ilegal en sí: lo sancionado fue la coordinación. Las reglas de precio fijo de algunos países añaden otra capa; verifícalas en cada mercado.
+La comparación sostiene una idea: el descuento y el riesgo van juntos, y cuanto menos arriesga la tienda, más fácil es que diga que sí. Deja de valer si la tomas como definición legal, porque los nombres y sus efectos jurídicos y fiscales cambian según el país. Depende de la ley aplicable; no es asesoría legal.
 
-### El dominio público en pantalla
+El depósito parece ideal para empezar, pero tiene costes. Hay que controlar existencias, recoger ejemplares, cobrar pequeñas cantidades y aceptar que algunos vuelvan estropeados o no aparezcan. Acuerda por escrito quién responde de pérdidas y daños.
 
-Las obras cuyo plazo de protección venció pueden copiarse libremente donde así sea, y la red facilitó que circulen en muchas versiones. El Proyecto Gutenberg es el ejemplo más antiguo de los que viste. La consecuencia es que un clásico puede encontrarse gratis en digital y venderse a la vez en ediciones de pago.
+### El descuento, con números
 
-Lo que se paga en esas ediciones es el trabajo añadido: traducción nueva, texto revisado, notas, diseño, un archivo bien hecho. Cuando una edición de pago copia un texto libre sin mejorar nada, el lector sale perdiendo, y la tienda de tu ejemplo de regalías distingue ese caso: sin contenido original sustancial, la obra de dominio público queda en la opción del 35 %.
+El **descuento** es la parte del precio de venta que se queda quien vende. Las cifras de este ejemplo son ficticias y no indican lo que es normal en ningún mercado. Carlos fija un precio de 20 antes de impuestos y ofrece un 30 por ciento. La librería retiene 6 y le corresponden 14. Si producir cada ejemplar le costó 8, gana 6 antes de sus demás gastos, como el transporte.
 
-Dos cuidados. «Libre en un país» no significa libre en todos, porque los plazos varían, y una traducción o un prólogo recientes tienen su propia protección aunque la obra sea antigua. Antes de reutilizar un texto digital, identifica de dónde viene, qué edición reproduce y bajo qué permiso. La clase Historia de los derechos de autor explica por qué existen esos plazos.
+Ahora el transporte. Si llevar y recoger ejemplares le cuesta 24 en total y vende cuatro, son 6 por libro: se come toda la ganancia. Si vende doce, son 2 por libro y quedan 4. Con esta cuenta se entiende por qué conviene empezar cerca y agrupar visitas.
 
-### Precios, percepción y lectores
+Si interviene una distribuidora, hay otro reparto, y las proporciones se negocian. Lo que nunca cambia es la obligación de hacer la cuenta completa antes de firmar, incluidos impuestos, que dependen del país y de tu situación fiscal.
 
-El precio de un archivo se percibe de otro modo que el de un ejemplar. Sin papel ni peso, muchos esperan pagar menos, y algunos editores temen que un precio bajo desvalorice la obra. Ambas reacciones merecen atención y ninguna es una ley. Las ofertas temporales, la entrega gratuita del primer tomo de una serie o la inclusión en una suscripción son herramientas cuyo efecto depende del libro y del público.
+No cambies el precio de un lugar a otro sin pensar. En algunos países el precio del libro está regulado y la librería no puede venderlo como quiera, ni tú directamente en un acto. Comprueba la norma aplicable.
 
-Para probar en lugar de adivinar, cambia una sola cosa por vez, define de antemano qué medirás y durante cuánto tiempo, y no atribuyas al precio lo que pudo causar una reseña o una fecha festiva. Con pocas ventas, las diferencias pueden ser puro azar; dilo en tu informe en vez de sacar una regla de tres compradores.
+### El papel que evita disgustos
 
-En un modelo de suscripción, el ingreso del editor suele depender de cuánto se lee o de reglas internas de reparto, no de un precio fijo por título. Antes de incluir un libro, averigua cómo se calcula, qué exige a cambio y cuánto puede variar, con la fecha de la consulta.
+Un acuerdo sencillo cabe en una página: partes y contacto; título, ISBN si lo hay, formato y precio; número de ejemplares entregados y fecha; modalidad y descuento; periodicidad de las liquidaciones; plazo de pago; duración; devoluciones y quién paga el transporte; qué ocurre con ejemplares dañados o perdidos; y cómo se termina.
 
-### La licencia: tienes acceso, no siempre un objeto
+Acompaña cada entrega con un albarán firmado, es decir, una nota con lo que se deja. Dentro de seis meses nadie recordará si fueron ocho o diez. Tu `registro-acuerdos.csv` recoge lo mismo por tu lado. Para facturar correctamente, consulta las obligaciones que te correspondan.
 
-Al comprar un libro en papel, el ejemplar es tuyo: lo prestas, lo regalas, lo revendes. Al «comprar» un libro electrónico en una tienda, con frecuencia adquieres una **licencia** para usarlo bajo condiciones. Puede estar ligado a una cuenta, protegido con **gestión digital de derechos** (DRM) que impide copiarlo o abrirlo en otras aplicaciones, y sujeto a cambios del servicio.
+### El ejemplar de muestra y la opinión del librero
 
-![Comparación entre comprar un libro impreso y adquirir un libro electrónico respecto de propiedad, préstamo, reventa y permanencia](../../../assets/diagramas/clases/41-17-2.svg)
+Quien va a recomendar un libro suele querer verlo. Lleva o envía un ejemplar de lectura, sin condiciones: no le pidas reseña, ni escaparate, ni respuesta en una semana. Acepta que quizá no lo lea. Si lo lee y lo recomienda, esa recomendación vale porque es suya.
 
-La comparación resume la diferencia. Permite concluir que «mismo texto» no significa «mismo producto». Deja de ser tan nítida cuando el editor vende el archivo sin protección y con permisos amplios; por eso hay que leer las condiciones concretas y no suponerlas.
+No redactes por esa persona una nota de «recomendado por la librería» ni uses su nombre o el de la tienda en tu publicidad sin permiso expreso. Si te dice en privado que le gustó, sigue siendo una conversación privada hasta que autorice otra cosa. Y si pagas por un espacio destacado, como ocurre en algunos establecimientos, debe quedar claro para ti qué compras y, para el público, cuando la norma lo exija, que es un espacio pagado.
 
-Las bibliotecas viven este cambio de modo directo: no pueden simplemente comprar un ejemplar y prestarlo para siempre; dependen de licencias con límites de préstamos o de tiempo. Lo verás en Historia de las bibliotecas.
+Escucha además sus objeciones. Un librero puede decirte que la portada se confunde con una guía turística o que el precio está por encima de lo que su clientela paga por un libro de ese tamaño. Es una opinión de alguien que ve cientos de reacciones ante cubiertas. No estás obligado a obedecerla, pero rara vez conviene ignorarla.
 
-### La piratería
+### Los materiales que facilitan la venta
 
-Copiar un archivo es fácil, y la distribución no autorizada existe. Cuánto afecta a las ventas es discutido y depende del género, el mercado y el precio. Poner candados puede reducir algunas copias y molestar a quien compró legítimamente. No des porcentajes de pérdidas sin una fuente y sin decir cómo se calcularon: muchas estimaciones suponen que cada copia no autorizada habría sido una venta, algo que no se puede dar por hecho.
+Lo que la librería agradece es lo que le ahorra trabajo: una ficha de una página con portada, sinopsis breve, datos técnicos y contacto; una frase para recomendarlo, que sea descriptiva y verdadera; un cartel pequeño si tiene dónde ponerlo; y los archivos de imagen en tamaño adecuado.
 
-### Lo que cambió en la producción
+No envíes un expositor gigante a una tienda de cuarenta metros. No escribas «el libro más esperado del año». La frase útil es la que un librero puede repetir a un cliente sin sonrojarse: «Relatos cortos y fotos de los oficios que hubo en este río; se lee a ratos y gusta para regalar».
 
-El libro digital obligó a preparar los textos con **estructura**: títulos marcados como tales, notas enlazadas, imágenes descritas. Muchas editoriales adoptaron flujos en que un mismo archivo maestro genera la edición impresa y la electrónica. Esto ahorra errores si se hace bien y los multiplica si la corrección se aplica a una versión y no a la otra.
+Pregunta qué formato de materiales prefieren. Algunas casas no ponen carteles; otras sí, durante una semana.
 
-Los **metadatos** —título, autoría, materias, descripción, identificador, público— pasaron a ser decisivos, porque en una tienda no hay estante que hojear: el libro se encuentra por búsqueda y recomendación. Un libro sin buena ficha es casi invisible. Cada edición y formato suele llevar su propio identificador.
+### La actividad conjunta
 
-### Qué es exactamente un libro electrónico
+Una presentación es la opción obvia y no siempre la mejor. Depende del libro. *Oficios del río* admite una pequeña exposición de fotografías, una tarde en que personas mayores cuenten cómo trabajaban, un paseo comentado que termine en la tienda o un taller de relato a partir de objetos.
 
-Conviene separar tres cosas que se llaman igual. La **obra** es el texto, con su autoría. El **archivo** es la forma concreta que toma, con sus marcas, imágenes y datos. El **servicio** es lo que te permite obtenerlo y leerlo: tienda, cuenta, aplicación, sincronización. Cuando alguien dice «compré un libro electrónico», suele haber comprado acceso a un archivo a través de un servicio.
+Antes de anunciar nada, repartid tareas: quién convoca, quién diseña, quién pone sillas y sonido, quién lleva y cobra los ejemplares, quién atiende si no viene nadie, qué gastos hay y quién los paga. Si interviene una tercera persona, como los antiguos barqueros, acordad su participación, su permiso de imagen y, si corresponde, su compensación.
 
-La distinción aclara muchos malentendidos. Si la tienda cierra una cuenta, la obra sigue existiendo, pero tu acceso puede perderse. Si el editor corrige una errata, el archivo cambia y algunos servicios actualizan el que ya tienes, lo que es útil y también inquietante: el texto que citaste puede no ser el mismo mañana. Si cambias de aparato, lo que puedas llevarte depende del formato y de la protección.
+Cuida la accesibilidad: entrada sin escalones, baño utilizable, sonido audible, asientos y un horario compatible con quien quieres que acuda. En una biblioteca pregunta además por las normas de uso de la sala y por si se permite vender; a menudo no, o exige autorización.
 
-Para tu trabajo editorial, esta separación obliga a llevar **control de versiones**: saber qué archivo está en cada tienda, con qué fecha y qué cambios incluye. Una corrección aplicada al papel y olvidada en el digital produce dos libros distintos con el mismo título, y el lector que compare no sabrá cuál es el bueno.
+### Lo propio de la biblioteca
 
-### La tienda como escaparate
+Tu propuesta a una biblioteca habla de su comunidad, no de tus ventas. Explica a quién de sus usuarios le sirve el libro, qué huecos de la colección cubre, cómo se puede adquirir y qué actividad puedes ofrecer. Añade los datos que necesita para identificarlo sin error: título, autor, editorial, año, ISBN, número de páginas, encuadernación y precio.
 
-En una librería, los libros compiten por un espacio limitado y por la atención de quien pasa. En una tienda en línea el espacio es casi infinito y la competencia es por aparecer en los primeros resultados, en recomendaciones y en listas. Los criterios de esos sistemas no suelen ser públicos en detalle y cambian.
+Los clubes de lectura suelen necesitar varios ejemplares. Si no hay presupuesto para un lote, puedes plantear alternativas transparentes, como una charla sin club o una cesión temporal, siempre que las normas lo permitan. No conviertas tu donación en moneda: «les regalo diez ejemplares si me programan» es incómodo para una institución pública.
 
-El editor puede influir en lo que sí controla: título y subtítulo claros, descripción honesta, materias bien elegidas, palabras que un lector usaría para buscar, portada legible en miniatura. Hay publicidad pagada dentro de las tiendas, con un costo que debe entrar en las cuentas. Y están las reseñas de lectores, que pesan en la decisión y que no deben comprarse ni fingirse: además de engañar, incumple normas de las plataformas y puede incumplir leyes de consumo.
+Las bibliotecas escolares tienen además su propio criterio pedagógico y protocolos para la presencia de adultos en el centro. Se planifican con el profesorado.
 
-Una tienda dominante reúne catálogo, pago, aparato y datos de lectura. Eso le da poder para fijar condiciones que el editor pequeño no puede discutir. La historia del bolsillo te mostró que el canal cambia quién compra; aquí cambia además quién conoce al comprador. El editor muchas veces no sabe quién leyó su libro ni puede escribirle.
+![Cuatro cuadrantes que cruzan lo que ofrece el autor o editor y lo que ofrece la librería o biblioteca, con lo que gana cada uno](../../../assets/diagramas/clases/41-17-3.svg)
 
-### Autoría, derechos y contratos en lo digital
+La matriz obliga a escribir las cuatro casillas antes de proponer. Si la columna de lo que obtiene el lugar queda vacía o suena a trámite, la propuesta no está lista. Su límite es que reduce a dos partes una relación en la que también pesan el público, la distribuidora o la administración de la que depende la biblioteca.
 
-Muchos contratos firmados antes de que existiera el libro electrónico no lo mencionaban, y eso generó disputas sobre quién podía publicarlo. Los contratos actuales suelen incluir cláusulas específicas sobre formatos digitales, con regalías distintas de las del papel, calculadas a veces sobre el ingreso neto de la editorial y no sobre el precio de venta.
+### Proponer un programa en lugar de una fecha
 
-Esa diferencia importa mucho. Un 25 % del neto no es un 25 % del precio: si la editorial recibe 3,42 por una venta, el 25 % son unos 0,86. Antes de comparar porcentajes, pregunta sobre qué base se calculan, qué descuentos se restan y con qué frecuencia se liquida. Las cifras que uses en un ejemplo son supuestos, no tarifas del sector.
+Las alianzas más sólidas se plantean como una pequeña serie. En lugar de una presentación aislada, Carlos puede proponer tres encuentros a lo largo de un año: uno sobre oficios, otro de relato a partir de objetos y un paseo comentado. El libro está presente en los tres, pero cada uno ofrece algo que se sostiene por sí mismo.
 
-También reaparece la reversión de derechos: un libro digital nunca se «agota», de modo que una cláusula basada en la disponibilidad puede no activarse jamás. Conviene acordar un umbral de ventas o de ingresos. Lo jurídico depende de la ley aplicable y del texto; no es asesoría legal.
+Para una biblioteca, el programa puede integrarse en una semana temática local, en actividades intergeneracionales o en su calendario de clubes. Para una librería, en sus fechas fuertes, sin competir con ellas. En ambos casos conviene ofrecer una primera actividad pequeña y decidir después del balance si hay una segunda.
 
-### Datos de lectura y privacidad
+Un programa exige más compromiso por tu parte. Escribe qué ocurre si no puedes acudir, quién te sustituye y con cuánta antelación se avisa. Cancelar la víspera un acto que la biblioteca ya ha publicado en su agenda daña la relación más que no haberlo propuesto.
 
-Un lector electrónico conectado puede registrar qué páginas se leen, cuánto se tarda y qué se subraya. Esos datos sirven para sincronizar aparatos y, en manos del vendedor, para recomendar y medir. También revelan intereses, convicciones o problemas personales.
+Cuando no puedas ofrecer presencia, por distancia o por salud, propón alternativas concretas: una conversación a distancia con buen sonido, un texto para el boletín del lugar, una selección de lecturas afines o la guía del club. La alianza no depende de que estés físicamente, sino de que lo que ofreces tenga utilidad.
 
-Una biblioteca tradicionalmente cuida la reserva de lo que cada persona lee. El préstamo digital a través de proveedores comerciales añade terceros a esa relación. Al elegir un proveedor o diseñar un servicio, pregunta qué datos se recogen, para qué, cuánto se guardan y si el lector puede negarse. La respuesta está en las políticas de privacidad y en la ley de protección de datos del país.
+### El contacto
 
-Para un editor, los datos pueden ser valiosos: saber dónde abandonan los lectores una guía práctica ayuda a mejorarla. Pero conviene usarlos agregados, sin identificar personas, y no prometer a los autores mediciones que la tienda no entrega.
+Escribe un mensaje breve a la persona adecuada, en un momento tranquilo. Debe decir quién eres y por qué escribes a ese lugar, qué es el libro en dos líneas, qué propones, en qué condiciones y qué pedirías: una respuesta, una reunión de un cuarto de hora o una indicación de a quién dirigirte.
 
-### Lo que el papel conserva
+Adjunta poco. Una ficha y, si lo piden, un ejemplar de muestra. Haz un solo seguimiento pasado un plazo razonable. Un no puede deberse a falta de sitio, de presupuesto o de encaje, y no tienen obligación de explicarlo. Agradece y conserva el trato: quizá el siguiente libro sí.
 
-El ejemplar impreso no necesita batería, cuenta ni compatibilidad. Se presta, se anota, se regala y puede durar mucho si el papel es bueno. Permite hojear y recordar dónde estaba algo por su posición física. En aulas, cárceles, zonas sin buena conexión o para niños pequeños, esas cualidades pesan.
+Evita comentar que el libro también se vende más barato en otro sitio, o dirigir en el acto a los asistentes a una tienda en línea. Si la librería organiza, las ventas van por su caja.
 
-Sus límites son los que viste en otras clases: hay que imprimir antes de vender, almacenar, transportar y asumir devoluciones; se agota; cambiar el tamaño de letra exige otra edición. No hay un ganador: hay usos. Un manual de consulta que se actualiza cada año, una novela de viaje, un libro de arte y un texto escolar piden decisiones distintas.
+### Cuando quien propone es el lugar
 
-La impresión bajo demanda difumina la frontera: un archivo digital se convierte en un ejemplar cuando alguien lo pide. Reduce existencias y riesgo, a cambio de un costo por ejemplar mayor. La verás en la clase sobre autopublicación.
+A veces la iniciativa llega al revés: una librería o una biblioteca te invita. Conviene responder con el mismo cuidado. Pregunta qué esperan, cuánto dura, quién acude habitualmente, si habrá venta y quién la gestiona, si hay honorarios o gastos cubiertos, y si el acto se grabará o fotografiará.
 
-### Audiolibro y otras formas
+No aceptes por cortesía algo que no puedas preparar. Y no des por hecho que la invitación incluye pago ni que lo excluye: dilo antes. Si trabajas gratis, que sea una decisión tuya y no un malentendido. Si cobras, envía las condiciones por escrito y la factura que corresponda según tu situación.
 
-El audiolibro existe desde las grabaciones en discos y cintas, y creció con la descarga y la escucha en el teléfono. No es un libro electrónico: es una interpretación grabada, con narrador, estudio y derechos propios. Puede abrir el libro a quienes no pueden leer texto, a quienes prefieren escuchar o leen mientras hacen otra cosa.
+Recuerda que una invitación también compromete su reputación. Llega con tiempo, lleva lo que prometiste, respeta la duración y deja la sala como la encontraste. Ese comportamiento, que no tiene nada de marketing, es lo que hace que te vuelvan a llamar.
 
-Hay además lecturas por entregas en aplicaciones y plataformas donde los autores publican capítulos y los lectores comentan. Retoman el folletín que estudiaste en la clase sobre prensa y alfabetización, con ritmos, medición y modos de pago nuevos. Ninguna de estas formas reemplaza por sí sola a las demás.
+### Sostener la alianza
 
-### La convivencia con el papel
+La relación empieza de verdad después de la primera actividad. Envía la liquidación en la fecha acordada, aunque sea de un ejemplar. Retira lo que no rote sin dramatismo. Avisa de reimpresiones, premios reales o apariciones en prensa que puedan traer clientes. Recomienda la librería a tus lectores y menciona dónde encontrar el libro. Sigue comprando allí.
 
-A comienzos de los años 2010 abundaron los anuncios de que el papel desaparecería pronto. No ocurrió: en muchos mercados el impreso siguió siendo la mayor parte de las ventas, mientras el digital ocupaba una porción importante en ciertos géneros, como la ficción de consumo rápido, y el audiolibro crecía. La proporción varía según país, género y año, y las estadísticas no siempre incluyen la autopublicación. Por eso no doy aquí cifras: búscalas con fecha y fuente para tu mercado.
+Una alianza se rompe por detalles: un cobro reclamado fuera de plazo, un acto anunciado sin avisar, ejemplares retirados el día antes de una campaña. Pon las fechas en un calendario y respétalas.
 
-![Cuatro cuadrantes que cruzan afirmaciones sobre el libro digital según si tienen datos fechados y si hablan del futuro o del pasado](../../../assets/diagramas/clases/41-17-3.svg)
+![Secuencia de seis pasos de una alianza: conocer el lugar, proponer, acordar por escrito, entregar, hacer la actividad y liquidar cuentas](../../../assets/diagramas/clases/41-17-2.svg)
 
-La matriz sirve para clasificar lo que leas. Sostiene que un pronóstico solo es útil si dice de qué depende y qué lo refutaría. No elimina la incertidumbre: un escenario bien escrito también puede fallar.
-
-### Cambios en la lectura
-
-Se discute si leer en pantalla reduce la comprensión o la atención. Hay investigaciones con resultados que dependen de la tarea, la extensión del texto, el aparato y la persona. Evita afirmar que el papel «siempre» es superior o que no hay diferencia. Lo que sí puedes observar es que las pantallas permiten buscar, subrayar con registro automático y cambiar la letra, y que la relectura y la orientación dentro del libro se sienten distintas.
-
-### Archivo y permanencia
-
-Un libro en papel bien guardado puede leerse dentro de un siglo sin más herramienta que los ojos. Un archivo depende de que existan programas que lo abran, soportes donde copiarlo y alguien que se ocupe de migrarlo. La historia del libro te mostró que lo que sobrevive es lo que alguien volvió a copiar; lo digital no rompe esa regla, la acelera.
-
-Para una editorial pequeña, las medidas son concretas: guardar el archivo maestro y las versiones publicadas en más de un lugar, con nombres claros y fecha; conservar fuentes, imágenes y permisos junto al texto; usar formatos abiertos siempre que se pueda; y revisar cada cierto tiempo que los respaldos se abren. El depósito legal, donde exista para publicaciones digitales, añade una copia institucional. Averigua qué exige tu país, porque las obligaciones difieren.
-
-Sin estas precauciones, una editorial que cierra puede llevarse consigo sus libros digitales, mientras que los de papel quedarían repartidos en casas y bibliotecas.
+La secuencia muestra que el acuerdo escrito y la liquidación rodean la actividad, que es solo una parte. La conclusión es que la confianza se construye tanto en las cuentas como en el acto público. No vale igual para bibliotecas, donde la adquisición sigue procedimientos propios y puede no haber liquidación alguna.
 
 ## Ejemplo guiado
 
-### La decisión de Joaquín
+Todo el caso es ficticio.
 
-Todo el caso es ficticio, salvo las condiciones de tienda citadas con su fecha.
+### Lo que Carlos escribió primero
 
-**Situación.** Novela de 240 páginas. Costos previos ya pagados: 1.800 de edición, corrección y diseño. Impresión de 500 ejemplares: 1.500. Precio de papel: 16. Venta en librerías con 45 % de descuento. Precio digital propuesto: 4,99.
+> «Querida librera: mi libro es una joya de la comarca y toda librería que se precie debe tenerlo. Te dejo treinta ejemplares, al 20 por ciento, y ya me irás pagando. La presentación la hacemos el sábado que viene.»
 
-**Paso 1: ingreso por canal.** Papel: 16 por 0,55, es decir, 8,80 por ejemplar, antes de regalías. Digital con la opción del 70 % en un territorio elegible y entrega de 0,10: unos 3,42, antes de repartir con la autora según su contrato.
+Cada frase carga un problema. El elogio no informa. «Debe tenerlo» presiona. Treinta ejemplares ocupan una balda entera. «Ya me irás pagando» no dice cuándo ni cómo. Y decide fecha en casa ajena.
 
-**Paso 2: punto de equilibrio.** Si solo hay papel, debe recuperar 3.300 con 8,80 menos, digamos, 1,60 de regalías: 7,20 por ejemplar, unos 459 ejemplares. Si hay ambas ediciones, los 1.800 previos se comparten; los 1.500 de impresión siguen siendo del papel. El digital no cubre nada hasta vender, pero cada venta suma sin imprimir.
+### La propuesta rehecha
 
-**Paso 3: la canibalización.** Algunos compradores digitales habrían comprado el papel. Joaquín no sabe cuántos. Calcula dos escenarios: ninguno y uno de cada cinco, y observa que aun en el segundo el digital aporta.
+> **Para:** Lucía, librería del puente.
+>
+> **Quién soy:** Carlos Quiroga, editor de un sello pequeño de la comarca. Compro aquí los libros de fotografía.
+>
+> **El libro:** *Oficios del río*. Veintidós relatos breves y fotografías sobre trabajos que desaparecieron del valle. 160 páginas, rústica, precio 20.
+>
+> **Por qué aquí:** tienes un estante de autores locales y varios de los retratados vivían en este barrio.
+>
+> **Condiciones:** depósito de seis ejemplares, 30 por ciento de descuento, liquidación cada tres meses, yo llevo y retiro. Los daños de exposición los asumo yo.
+>
+> **Actividad posible:** un jueves de tu calendario, conversación con dos antiguos areneros y veinte fotografías ampliadas, que aporto y monto. Difusión compartida.
+>
+> **Qué te pido:** un cuarto de hora, cuando te venga bien, o un no sin compromiso.
 
-**Paso 4: la frase de cada socio.** «El papel se acabó» no tiene dato; «el digital no vende nada» tampoco. Joaquín pide cifras de libros parecidos de su propio catálogo.
+Nota el cambio. Las cantidades son pequeñas y revisables, el riesgo lo asume quien propone, la fecha la elige la librería y hay salida fácil.
 
-**Paso 5: decisión provisional.** Edita ambos; tirada de papel prudente; revisará a los seis meses con sus ventas. Anota como incierto el porcentaje que comprará en digital y como comprobado, con fecha, las condiciones de la tienda.
+### La conversación
 
-### Segundo caso: probar un archivo
+Lucía aceptó ocho ejemplares y pidió liquidar cada dos meses, coincidiendo con sus cuentas. Propuso cambiar la conversación a un sábado por la mañana, porque los areneros no salen de noche. Preguntó quién pagaría las ampliaciones. Carlos no lo había escrito; asumió el coste y lo añadió.
 
-Joaquín abre su EPUB en un teléfono con la letra grande. El índice no tiene enlaces, una tabla se corta por la mitad y los versos citados pierden sus sangrías. Corrige los encabezados, convierte la tabla en una lista estructurada y marca los versos con estilo propio. La segunda prueba muestra además que una imagen decorativa se anuncia como «imagen» en la lectura en voz alta: la marca como decorativa. Ninguna de estas fallas se veía en la versión impresa ni en la pantalla grande.
+A los dos meses se habían vendido cinco ejemplares, tres de ellos el día del encuentro. Carlos facturó la liquidación en la fecha, repuso tres y anotó que el sábado por la mañana trajo un público que no esperaba. No puede saber cuántos habrían comprado sin el acto.
 
-### Tercer caso: la errata que ya se vendió
+### La biblioteca
 
-Después del lanzamiento, una lectora escribe a Joaquín: en el capítulo cuatro hay un nombre cambiado. En papel quedan 320 ejemplares en bodega; en digital, el archivo está en dos tiendas. Joaquín no puede corregir los ejemplares ya impresos sin un costo alto. Sí puede subir un archivo corregido.
+Para la biblioteca municipal escribió otra versión: sin descuento en el primer párrafo, con los datos bibliográficos completos, la relación del libro con el archivo fotográfico local y una propuesta de charla. La respuesta fue que las compras se sugieren mediante un formulario de la red. Lo rellenó y puso la fecha en su registro para preguntar tres meses después.
 
-Decide tres cosas. Registra la errata con su ubicación y la fecha en que la conoció. Sube la versión corregida a ambas tiendas y comprueba cuándo queda activa; no supone que quienes ya compraron la recibirán, sino que lo consulta en la ayuda de cada una. Y para el papel prepara una nota de una línea en la web y corrige el archivo maestro para que la reimpresión salga bien. La próxima vez, el mismo archivo maestro alimentará las dos versiones y la corrección se hará una vez.
+### El balance seis meses después
 
-El episodio muestra algo del nuevo soporte: la edición ya no termina con la imprenta. Eso mejora los libros y exige decir qué versión se lee. Una línea de créditos con fecha de actualización es un gesto pequeño que evita confusiones a quien cita.
+Al medio año, Carlos revisó su registro. Había dejado ejemplares en cuatro sitios. En la librería de Lucía se habían vendido nueve de once. En la tienda del museo, catorce de quince. En una papelería de un pueblo alejado, uno de ocho, después de dos viajes. En la biblioteca, la compra estaba aprobada para el ejercicio siguiente.
+
+Su primera reacción fue abandonar la papelería. Antes de decidir, hizo la cuenta: los dos viajes habían costado más que la ganancia de todo lo vendido allí. Propuso entonces recoger seis ejemplares, dejar dos y liquidar coincidiendo con otras visitas a la zona. La dueña aceptó aliviada: la caja le estorbaba.
+
+El museo pidió reposición antes de la fecha de liquidación. Carlos la llevó con albarán, como la primera vez, aunque ya había confianza. Y anotó una observación sin convertirla en ley: en los lugares donde la gente llega pensando en el río, el libro se vende más que donde llega a comprar cuadernos.
 
 ## Práctica
 
-**Objetivo:** escribir `impreso-vs-digital.md`.
+Taller de tres horas y media, más dos visitas.
 
-**Materiales:** un libro impreso y su edición electrónica, o una muestra gratuita; un teléfono o lector; las páginas de ayuda de una tienda; hoja de cálculo.
+**Materiales:** ficha del libro, precio y coste, mapa de tu zona, webs de bibliotecas.
 
-1. **Elegir (10 min).** Un título con ambas ediciones.
-2. **Precio y condiciones (30 min).** Anota precios con fecha y país; copia las condiciones de la tienda con la fecha de consulta.
-3. **Objeto y archivo (30 min).** Prueba letra grande, búsqueda, índice, notas e imágenes.
-4. **Derechos de uso (20 min).** Lee qué puedes prestar, copiar o conservar.
-5. **Costos (40 min).** Lista costos previos, marginales y por canal, con supuestos.
-6. **Tabla comparativa (30 min).** Costos, distribución, ventajas y límites.
-7. **Conclusión (20 min).** Qué harías y qué dato te haría cambiar.
+**Paso 1 (dos visitas). Observa.** Visita una librería y una biblioteca. Anota público, secciones, actividades y cómo reciben propuestas.
 
-**Entregables:** `impreso-vs-digital.md` y `calculo-ingresos.csv`.
+**Paso 2 (30 minutos). La cuenta.** Para tres descuentos distintos calcula lo que recibe cada parte, tu ganancia por ejemplar y cuántas ventas cubren un viaje.
 
-**Verificación:** toda condición comercial con fecha de consulta; toda cifra estimada marcada como estimación.
+**Paso 3 (40 minutos). La versión para librería.** Redáctala en una página con modalidad, descuento, cantidad, liquidación, devoluciones, daños, materiales y una actividad.
 
-Un último punto para tus comparaciones: compara ediciones equivalentes. Si el impreso trae índice analítico e ilustraciones y el archivo no, la diferencia de precio y de experiencia no se debe solo al soporte. Anota qué contiene cada edición antes de sacar conclusiones.
+**Paso 4 (30 minutos). La versión para biblioteca.** Céntrala en la utilidad para sus usuarios, con datos bibliográficos completos y la vía de adquisición.
+
+**Paso 5 (30 minutos). El calendario.** Fija fechas de contacto, seguimiento, actividad y liquidación, evitando las semanas en que el lugar está desbordado.
+
+**Paso 6 (20 minutos). El registro.** Crea `registro-acuerdos.csv` con lugar, contacto, fecha, ejemplares entregados, vendidos, devueltos, importe, cobrado y notas.
+
+**Paso 7 (20 minutos). Revisión.** Pide a alguien que lea la propuesta como si fuera el librero con prisa. Debe saber en un minuto qué pides y qué arriesga.
+
+**Entregables:** `propuesta-librerias-bibliotecas.md` y `registro-acuerdos.csv`.
+
+### Variaciones del taller
+
+Si terminas antes o quieres repetir el taller con otro material, prueba estas variaciones.
+
+**La cadena.** Una tienda de una cadena te dice que le gusta el libro pero que no puede pedirlo. Escribe las tres preguntas que harías y el siguiente paso.
+
+**Criterio de aceptación:** las preguntas buscan la vía de decisión, los datos requeridos y el calendario, sin presionar a quien te atiende. **Solución comentada:** quién decide las altas, a través de qué proveedor se sirve y en qué fechas revisan propuestas. Con las respuestas, envías la ficha completa por el canal indicado y anotas cuándo preguntar de nuevo.
 
 ## Ejercicios
 
-**1. Marginal y total.** Un libro cuesta 2.000 de preparación y 0,05 de entrega por copia digital. Calcula costo por copia con 100 y 10.000 ventas.
-*Criterio:* distingues marginal y promedio.
-*Solución comentada:* marginal 0,05; promedio 20,05 y 0,25.
+### Ejercicio 1: tres modalidades
 
-**2. Elegir regalía.** Con las reglas citadas, compara 70 % y 35 % para un precio de 2,99 y un archivo de 5 MB con entrega de 0,15 por MB, supuesto.
-*Criterio:* cuentas claras y mención de rangos de precio y territorios a verificar.
-*Pista:* 70 % de (2,99 menos 0,75) frente a 35 % de 2,99.
+Para una tienda que nunca ha trabajado contigo y tiene poco espacio, elige modalidad y justifica.
 
-**3. Licencia en palabras simples.** Reescribe en cinco frases las condiciones de uso de una tienda.
-*Criterio:* no inventas derechos ni omites restricciones.
+**Criterio de aceptación:** explicas quién asume el riesgo y qué trabajo añade. **Solución comentada:** el depósito con pocos ejemplares suele facilitar el sí; te obliga a controlar existencias.
 
-**4. Pronóstico.** Toma «el papel desaparecerá en diez años» y conviértelo en escenario con supuestos y señales.
-*Criterio:* incluye qué observación lo refutaría.
+### Ejercicio 2: la cuenta
 
-**5. Accesibilidad.** Revisa un capítulo y lista cinco problemas posibles para lectura con voz.
-*Criterio:* cada uno con su corrección.
+Precio 18, descuento del 35 por ciento, coste por ejemplar 7, transporte total 15, vendes cinco. ¿Cuánto ganas?
 
-**6. Biblioteca.** Explica por qué una biblioteca puede no tener un título electrónico que sí tiene en papel.
-*Criterio:* mencionas licencias, costo o disponibilidad, sin afirmar un caso no verificado.
+**Criterio:** muestra cada paso. **Pista:** la librería retiene 6,30; recibes 11,70; menos 7 quedan 4,70 por libro, 23,50 en total; menos transporte, 8,50 antes de otros gastos e impuestos.
+
+**Variación:** repite la cuenta vendiendo doce ejemplares con el mismo transporte y explica qué cambia. El gasto del viaje se reparte entre más libros, de modo que la ganancia total pasa de 8,50 a 41,40. La conclusión no es vender a toda costa, sino dejar una cantidad y visitar con una frecuencia que tengan sentido juntas.
+
+### Ejercicio 3: reescribir
+
+Convierte en propuesta honesta: «Si no lo tenéis, vuestros clientes se irán a otra parte».
+
+**Criterio:** desaparece la amenaza y aparece una razón comprobable. **Solución comentada:** describe quién en ese barrio puede buscar el libro y por qué.
+
+### Ejercicio 4: la donación
+
+Quieres regalar cinco ejemplares a una biblioteca. Redacta la consulta previa.
+
+**Criterio:** preguntas si aceptan, con qué normas y para qué uso, sin pedir nada a cambio. **Pista:** acepta de antemano que pueden no incorporarlos.
+
+### Ejercicio 5: el reparto
+
+Escribe la lista de tareas de una actividad con responsable y gasto.
+
+**Criterio:** no queda ninguna tarea sin nombre, incluida recoger y cobrar. **Pista:** añade qué se hace si llueve o si acuden tres personas.
+
+### Ejercicio 6: el conflicto
+
+La librería dice haber vendido cuatro y en la balda faltan seis de los que dejaste. ¿Qué haces?
+
+**Criterio:** revisas albarán y registro y propones una solución sin acusar. **Solución comentada:** contar juntos, comprobar lo pactado sobre pérdidas y ajustar el control para la próxima entrega.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Digital es gratis de producir» | Se confunde costo marginal y total | Separar ambos en la cuenta |
-| Condiciones de tienda sin fecha | Se asumen permanentes | Anotar fecha y volver a comprobar |
-| Archivo revisado solo en computador | No se prueba en pantallas pequeñas | Probar en teléfono con letra grande |
-| Decir que se «compró» y prometer préstamo | Se ignora la licencia | Leer condiciones antes de prometer |
-| Porcentajes de piratería sin método | Cifra repetida | Exigir fuente y forma de cálculo |
-| Profecías sobre el papel | Extrapolar un periodo corto | Escribir escenarios con señales |
+| Te piden que escribas y no contestan | Visita sin aviso en hora punta y sin propuesta | Observa antes y envía una página |
+| Aceptan y luego retiran el libro | Demasiados ejemplares para su público | Empieza con pocos y repón |
+| No cobras | Sin albarán ni fecha de liquidación | Acuerdo escrito y registro por ambas partes |
+| El acto sale caro | Gastos no repartidos | Lista de gastos con responsable |
+| La biblioteca no incorpora la donación | No preguntaste sus normas | Consulta antes y usa la vía de sugerencias |
+| La librería se molesta en el acto | Remites a otra tienda o vendes por tu cuenta | Las ventas van por su caja |
+| Relación que se enfría | Solo apareces cuando publicas | Mantén trato y cumple fechas |
 
-El más caro para una editorial es el segundo: un cambio de condiciones puede convertir una oferta rentable en pérdida. El más dañino para el lector es el tercero, porque entrega un libro que no puede leer.
+El más grave es entregar sin papel, porque convierte cualquier diferencia en una disputa de memorias. El que más puertas cierra es presionar a quien atiende, en el mostrador o por mensajes repetidos.
 
 ## Autoevaluación
 
-1. ¿Qué combinó el primer Kindle según su comunicado?
+**1. ¿Por qué una librería puede decir no a un libro bueno?**
 
 <details><summary>Respuesta</summary>
 
-Pantalla de tinta electrónica, descarga inalámbrica sin computador ni cuota de datos, una tienda amplia y almacenamiento en el aparato.
+Porque el espacio y el dinero son limitados, el público puede no encajar o abrir un proveedor para pocos ejemplares cuesta demasiado. No es un juicio sobre la calidad.
 
 </details>
 
-2. ¿Qué diferencia hay entre EPUB adaptable y de disposición fija?
+**2. ¿Quién asume el riesgo en un depósito?**
 
 <details><summary>Respuesta</summary>
 
-En el adaptable el texto se reorganiza según pantalla y preferencias; en el fijo cada página conserva su diseño.
+Principalmente quien entrega, porque los libros no vendidos siguen siendo suyos. Las pérdidas y daños deben pactarse.
 
 </details>
 
-3. ¿Por qué «la página 47» es un problema en digital?
+**3. ¿Qué cambia al proponer a una biblioteca?**
 
 <details><summary>Respuesta</summary>
 
-Porque en texto adaptable las páginas cambian con el tamaño de letra; conviene referirse a secciones o usar enlaces.
+El argumento es la utilidad para sus usuarios y su colección, no la rotación; la adquisición suele seguir procedimientos propios y plazos largos.
 
 </details>
 
-4. ¿Qué distingue agencia de mayorista?
+**4. ¿Por qué empezar con pocos ejemplares?**
 
 <details><summary>Respuesta</summary>
 
-En agencia el editor fija el precio y la tienda cobra comisión; en mayorista la tienda compra con descuento y fija el precio.
+Reducen el espacio ocupado y el riesgo, permiten medir la salida real y es fácil reponer. Devolver una caja llena desgasta la relación.
 
 </details>
 
-5. ¿Qué diferencia una licencia de la propiedad de un ejemplar?
+**5. ¿Qué debe figurar en un acuerdo mínimo?**
 
 <details><summary>Respuesta</summary>
 
-La licencia permite usar el contenido bajo condiciones y puede limitar préstamo, reventa y permanencia.
+Ejemplares y fecha, modalidad, descuento, liquidación y pago, devoluciones y transporte, daños y pérdidas, duración y forma de terminar.
 
 </details>
 
-6. ¿Cuándo un pronóstico sirve para decidir?
+**6. ¿Se puede vender en un acto de biblioteca?**
 
 <details><summary>Respuesta</summary>
 
-Cuando declara supuestos, señales a observar y qué lo haría falso.
+Depende de la institución y de sus normas. Hay que preguntar antes y respetar la respuesta.
 
 </details>
 
-7. ¿Qué costos no desaparecen al pasar a digital?
+**7. ¿Cómo sabes si la actividad funcionó?**
 
 <details><summary>Respuesta</summary>
 
-Autoría, edición, corrección, diseño, traducción, metadatos y promoción, entre otros.
+Mira asistencia, conversación, ventas o sugerencias de compra, contactos con permiso y si el lugar querría repetir, sin atribuir al acto más de lo que puedes comprobar.
 
 </details>
 
-8. ¿Puedes citar la regalía de una tienda dentro de tres años sin revisar?
+**8. Una tienda pide un descuento mayor que el que ofreciste. ¿Cómo respondes?**
 
 <details><summary>Respuesta</summary>
 
-No. Las condiciones cambian; debes volver a la fuente oficial y anotar la nueva fecha.
+Rehaces la cuenta con el nuevo porcentaje y el transporte. Si queda margen o el lugar aporta lectores que valoras, puedes aceptar a cambio de algo definido, como una cantidad mayor en firme. Si la cuenta sale negativa, lo dices con cortesía.
 
 </details>
 
@@ -362,68 +398,80 @@ No. Las condiciones cambian; debes volver a la fuente oficial y anotar la nueva 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Libro electrónico | E-book | Obra preparada para leerse en un aparato con pantalla |
-| Tinta electrónica | E-ink | Tecnología de pantalla reflectiva que mantiene la imagen sin consumo continuo |
-| EPUB | EPUB | Formato abierto de libros electrónicos mantenido en el W3C |
-| Texto adaptable | Reflowable | Contenido que se reacomoda a la pantalla y preferencias |
-| Gestión de derechos digitales | DRM | Protección técnica que limita copia y uso |
-| Costo marginal | Marginal cost | Costo de producir una unidad adicional |
-| Modelo de agencia | Agency model | El editor fija el precio y la tienda cobra comisión |
-| Metadatos | Metadata | Datos que describen la obra para catalogar y descubrir |
+| Librería independiente | independent bookshop | Comercio de libros que no pertenece a una gran cadena |
+| Distribuidora | distributor | Empresa que sirve libros a los puntos de venta y gestiona cuentas |
+| Descuento | trade discount | Parte del precio que retiene quien vende |
+| Compra en firme | firm sale | Compra sin derecho de devolución |
+| Devolución | return | Retorno de ejemplares no vendidos según lo pactado |
+| Depósito | consignment | Entrega de libros que se pagan al venderse |
+| Liquidación | settlement | Cuenta periódica de ventas y pagos |
+| Albarán | delivery note | Documento que acredita una entrega |
+| Sugerencia de compra | purchase suggestion | Petición para que la biblioteca adquiera un título |
+| Sección local | local interest section | Espacio dedicado a temas o autores del lugar |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `impreso-vs-digital.md` con costos, distribución, ventajas y límites, con fecha de consulta.
+El artefacto es `propuesta-librerias-bibliotecas.md` con sus dos versiones, más `registro-acuerdos.csv`.
 
 Lista de verificación:
 
-- [ ] Mismo título comparado en ambos formatos.
-- [ ] Costos separados en previos, marginales y de canal.
-- [ ] Condiciones de tienda con fecha y enlace o nombre de la página.
-- [ ] Prueba del archivo en pantalla pequeña.
-- [ ] Derechos de uso descritos.
-- [ ] Conclusión con lo que la haría cambiar.
+- Se describe el público de cada lugar a partir de una observación.
+- Las condiciones indican modalidad, descuento, cantidad, liquidación, devoluciones y daños.
+- La cuenta por ejemplar está calculada con sus gastos.
+- Hay materiales concretos y proporcionados al espacio.
+- El calendario asigna responsables y respeta el ritmo del lugar.
+- La versión para biblioteca explica la utilidad y la vía de adquisición.
+- El registro permite reconciliar entregas, ventas, devoluciones y cobros.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Opinión general sobre papel o pantalla |
-| Suficiente | Comparación con datos fechados y cálculo |
-| Sólido | Escenarios, accesibilidad probada y supuestos explícitos |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Conocimiento del lugar | Genérico | Datos observados | La propuesta nace de ellos |
+| Condiciones | Vagas | Completas | Con cuenta, riesgo y salida claros |
+| Actividad | Solo «presentación» | Reparto de tareas | Encaja con el libro y es accesible |
+| Biblioteca | Copia de la de librería | Adaptada | Con usuarios, colección y adquisición |
+| Seguimiento | Ausente | Fechas | Registro que cuadra y criterio para revisar |
 
 ## Límites
 
-No se enseña a producir un EPUB, a configurar una tienda ni a negociar contratos. Las condiciones citadas son de una sola plataforma en la fecha indicada y no describen el mercado completo; verifica su vigencia. El audiolibro, la suscripción y la lectura en plataformas sociales se mencionan poco. Las cuestiones legales sobre licencias, precios y accesibilidad dependen de la ley aplicable y no son asesoría legal.
+No se explica la distribución comercial en detalle, ni la contratación pública, ni la fiscalidad de las ventas; todo ello depende de la ley aplicable y puede requerir asesoramiento. Esto no es asesoría legal.
 
-Con inteligencia artificial, no aceptes cifras de mercado, comisiones ni especificaciones técnicas sin abrir la fuente: cambian y los modelos suelen mezclar años. Declara el uso. Al probar archivos comprados, respeta las condiciones y no elimines protecciones sin saber si la ley lo permite.
+Las costumbres sobre descuentos, devoluciones y pagos varían entre países, cadenas, independientes e instituciones. Las cifras de los ejemplos son inventadas. Las políticas de las plataformas de préstamo digital y de los distribuidores cambian: verifica la vigencia.
+
+Las fotografías de personas y los relatos de vidas reales requieren permisos adecuados, también cuando se exponen en una tienda. Respeta los derechos de las imágenes antiguas, cuyo titular puede no ser quien guarda la copia.
+
+La IA puede ayudar a ordenar una propuesta, pero no conoce el lugar ni sus normas y puede inventarlas. Comprueba cada dato y declara su uso.
 
 ### Preguntas frecuentes
 
-**¿Necesito un ISBN para el digital?** Depende del canal y del país; muchas tiendas asignan su propio identificador. Un ISBN propio ayuda a distinguir ediciones.
+**¿Me conviene ofrecer exclusividad a una librería?** Puede ser un gesto en un acto o durante unas semanas, si ambos lo quieren y no contradice tu distribución. Escribe el alcance y el plazo.
 
-**¿Debo poner DRM?** Es una decisión de negocio y de trato al lector. Pesa cuánto protege en tu caso frente a lo que estorba.
+**¿Qué hago si no tengo ISBN ni factura?** Muchas librerías no podrán trabajar contigo. Averigua tus obligaciones antes de ofrecer el libro.
+
+**¿Puedo pedir que lo pongan en el escaparate?** Puedes preguntar si hay esa posibilidad y en qué condiciones. La decisión es de quien conoce su escaparate.
+
+**¿Cuántos lugares debo visitar al principio?** Los que puedas atender bien. Dos o tres con liquidaciones al día te enseñan más que veinte cajas repartidas cuyo destino ya no recuerdas. Amplía cuando tu registro esté cuadrado y sepas cuánto tiempo te pide cada punto.
 
 ## Fuentes
 
-- Amazon, comunicado «Introducing Amazon Kindle», 19 de noviembre de 2007: fecha, precio y funciones del primer modelo. (oficial, consultada el 2026-12-26) https://press.aboutamazon.com/2007/11/introducing-amazon-kindle
-- Kindle Direct Publishing, ayuda sobre regalías de libros electrónicos: opciones del 35 % y 70 %, entrega y condiciones. (oficial, consultada el 2026-12-26) https://kdp.amazon.com/en_US/help/topic/G200644210
-- W3C, *EPUB 3.3*: estado de Recomendación y base del formato. (oficial, consultada el 2026-12-26) https://www.w3.org/TR/epub-33/
-- Directiva (UE) 2019/882, sobre requisitos de accesibilidad de productos y servicios: inclusión de libros electrónicos y fecha de aplicación. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Book Wars: The Digital Revolution in Publishing*: estudio del cambio digital en la edición. (sugerida, no consultada en esta versión)
-- Robert Darnton, *The Case for Books*: reflexión de un historiador sobre lo impreso y lo digital. (sugerida, no consultada en esta versión)
+- IFLA y UNESCO, Manifiesto sobre la biblioteca pública. Qué respalda: la misión de acceso, lectura y vida comunitaria de la biblioteca pública (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: contexto sobre la venta minorista de libros, los descuentos y las devoluciones (sugerida, no consultada en esta versión).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, Routledge. Qué respalda: funcionamiento de ventas, distribución y relación con librerías (sugerida, no consultada en esta versión).
+- Agencia del ISBN del país correspondiente. Qué respalda: identificación de cada edición y formato (sugerida, no consultada en esta versión).
+- Normativa local sobre precio del libro, facturación y contratación pública. Qué respalda: los límites legales de las condiciones (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase continúa la línea de Industrialización del libro y Libro de bolsillo y revolución del paperback: cada una bajó un costo y cambió un canal. Se conecta con Digital publishing, EPUB y accesibilidad, con Metadatos, identificadores y descubribilidad y con Autopublicación y plataformas online.
+Esta clase aplica Presentaciones y eventos, Comunidad de lectores y clubes y La editorial como empresa, y prepara Cadena de suministro, distribución y ventas. La relación con una librería reaparece en Marketing de fondo y largo plazo, porque son esos estantes los que mantienen vivo un título cuando ya no es novedad.
 
-La siguiente clase, Autopublicación y plataformas, mira quién usa esta infraestructura para publicar sin editorial y en qué condiciones. Guarda tu tabla y tus fechas: la próxima tarea será comparar varias plataformas.
+El siguiente paso es Premios y reconocimientos, donde aprenderás a leer las bases de una convocatoria antes de ilusionarte con ella.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.16](../../41/16/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.18 →](../../41/18/README.md)**
+**[← Clase 41.16](../../41/16/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.18 →](../../41/18/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

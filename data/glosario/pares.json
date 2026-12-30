@@ -5,7 +5,7 @@
   "diferencia": "Decodificar es convertir signos en palabras; comprender es construir con ellas un significado coherente. Se puede leer en voz alta con soltura sin haber entendido el texto.",
   "bloques": [
    1,
-   34
+   35
   ]
  },
  {
@@ -221,7 +221,7 @@
   "diferencia": "El resumen reduce un texto respetando su orden; la síntesis reorganiza las ideas, a menudo de varias fuentes, para mostrar sus relaciones.",
   "bloques": [
    5,
-   33
+   34
   ]
  },
  {
@@ -264,7 +264,7 @@
   "diferencia": "El punto de vista determina desde qué conciencia se percibe la historia; la voz es quién la enuncia y con qué estilo. No siempre coinciden.",
   "bloques": [
    6,
-   43
+   44
   ]
  },
  {
@@ -282,8 +282,8 @@
   "diferencia": "La premisa condensa en pocas líneas la situación que genera la historia; el tratamiento desarrolla en prosa cómo transcurrirá, con personajes, giros y final.",
   "bloques": [
    6,
-   44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -292,7 +292,7 @@
   "diferencia": "La escena es una unidad de acción en un tiempo y espacio continuos; la secuencia agrupa varias escenas enlazadas por un mismo objetivo dramático.",
   "bloques": [
    6,
-   45
+   46
   ]
  },
  {
@@ -301,7 +301,7 @@
   "diferencia": "El subtexto es lo que se comunica sin decirse y puede inferirse de la situación; la ambigüedad admite varias lecturas sin que una quede claramente favorecida.",
   "bloques": [
    6,
-   45
+   46
   ]
  },
  {
@@ -342,7 +342,7 @@
   "diferencia": "El autor es la persona real que escribe; el narrador es la figura textual que cuenta, y puede saber, pensar o mentir de forma muy distinta.",
   "bloques": [
    7,
-   43
+   44
   ]
  },
  {
@@ -489,8 +489,8 @@
   "diferencia": "La fe de erratas corrige fallos de texto detectados en una publicación; la rectificación enmienda una información inexacta que afecta a hechos o personas.",
   "bloques": [
    11,
-   37,
-   48
+   38,
+   49
   ]
  },
  {
@@ -507,7 +507,7 @@
   "diferencia": "La cita reproduce las palabras exactas entre comillas; la paráfrasis expone la idea con redacción propia. Ambas requieren indicar de quién procede.",
   "bloques": [
    12,
-   33
+   34
   ]
  },
  {
@@ -517,8 +517,8 @@
   "bloques": [
    2,
    12,
-   33,
-   48
+   34,
+   49
   ]
  },
  {
@@ -527,7 +527,7 @@
   "diferencia": "El ensayo explora una tesis con libertad de forma y voz personal; el artículo académico sigue convenciones de método, aparato y revisión de su disciplina.",
   "bloques": [
    12,
-   28
+   29
   ]
  },
  {
@@ -536,7 +536,7 @@
   "diferencia": "La lista de referencias recoge solo las fuentes citadas en el texto; la bibliografía puede incluir además obras consultadas o recomendadas, según la norma adoptada.",
   "bloques": [
    12,
-   28
+   29
   ]
  },
  {
@@ -546,7 +546,7 @@
   "bloques": [
    13,
    15,
-   43
+   44
   ]
  },
  {
@@ -588,7 +588,7 @@
   "diferencia": "La circulación describe cómo se mueven los libros entre lugares y públicos; la recepción estudia cómo fueron leídos, entendidos y valorados.",
   "bloques": [
    13,
-   43
+   44
   ]
  },
  {
@@ -614,7 +614,7 @@
   "bloques": [
    14,
    15,
-   47
+   48
   ]
  },
  {
@@ -624,7 +624,7 @@
   "bloques": [
    15,
    16,
-   41
+   42
   ]
  },
  {
@@ -641,7 +641,7 @@
   "diferencia": "Traducir traslada un texto a otra lengua; editar lo prepara para publicarse, decidiendo base, criterios y presentación. Una misma traducción puede tener varias ediciones.",
   "bloques": [
    15,
-   31
+   32
   ]
  },
  {
@@ -706,7 +706,7 @@
   "diferencia": "El papiro se fabrica con láminas de una planta acuática; el pergamino se obtiene de piel animal preparada, más resistente al plegado y al raspado.",
   "bloques": [
    16,
-   41
+   42
   ]
  },
  {
@@ -715,7 +715,7 @@
   "diferencia": "Unicode asigna un código a cada carácter; la fuente contiene los dibujos para mostrarlo. Un carácter puede estar bien codificado y verse vacío si falta el glifo.",
   "bloques": [
    16,
-   31
+   32
   ]
  },
  {
@@ -723,7 +723,7 @@
   "b": "glifo",
   "diferencia": "El carácter es la unidad abstracta de texto; el glifo es su forma gráfica concreta. Un carácter puede tener varios glifos y una ligadura reunir varios caracteres.",
   "bloques": [
-   31
+   32
   ]
  },
  {
@@ -757,7 +757,7 @@
   "diferencia": "La convocatoria fija bases, plazos y requisitos para recibir originales; el envío espontáneo llega sin que se haya pedido y depende de la política de recepción.",
   "bloques": [
    17,
-   29
+   30
   ]
  },
  {
@@ -766,7 +766,7 @@
   "diferencia": "La sinopsis informa a quien evalúa y puede revelar el desenlace; el texto de contracubierta busca interesar al lector sin arruinarle el recorrido.",
   "bloques": [
    17,
-   40
+   41
   ]
  },
  {
@@ -799,7 +799,7 @@
   "diferencia": "Refutar es mostrar con razones o datos que un argumento no se sostiene; descalificar ataca a quien lo dice y deja el argumento intacto.",
   "bloques": [
    18,
-   43
+   44
   ]
  },
  {
@@ -832,7 +832,7 @@
   "diferencia": "El lector beta cuenta su experiencia como destinatario probable; el corrector es un profesional que interviene el texto con criterios lingüísticos y editoriales.",
   "bloques": [
    19,
-   34
+   35
   ]
  },
  {
@@ -868,7 +868,7 @@
   "diferencia": "La mancha es el área ocupada por el texto y las imágenes; el margen es el espacio en blanco que la separa de los bordes de la página.",
   "bloques": [
    20,
-   25
+   26
   ]
  },
  {
@@ -885,8 +885,8 @@
   "diferencia": "El sangrado es el excedente impreso más allá del corte; la sangría es el espacio que desplaza hacia dentro el comienzo o las líneas de un párrafo.",
   "bloques": [
    20,
-   23,
-   25
+   24,
+   26
   ]
  },
  {
@@ -895,7 +895,7 @@
   "diferencia": "La página de créditos reúne datos legales y de edición, normalmente al principio; el colofón, al final, da noticia de la impresión o fabricación.",
   "bloques": [
    20,
-   41
+   42
   ]
  },
  {
@@ -904,7 +904,7 @@
   "diferencia": "El ISBN identifica comercialmente una edición y formato; el depósito legal es la entrega obligatoria de ejemplares para conservar el patrimonio. Uno no sustituye al otro.",
   "bloques": [
    20,
-   30
+   31
   ]
  },
  {
@@ -921,7 +921,7 @@
   "diferencia": "El anticipo es un pago a cuenta previo; la regalía es la participación por explotación de la obra, contra la que normalmente se descuenta lo adelantado.",
   "bloques": [
    21,
-   37
+   38
   ]
  },
  {
@@ -930,7 +930,7 @@
   "diferencia": "La novedad es un título recién lanzado; el fondo reúne los publicados con anterioridad que siguen disponibles y se venden de manera sostenida.",
   "bloques": [
    21,
-   38
+   39
   ]
  },
  {
@@ -939,8 +939,8 @@
   "diferencia": "En la coedición dos o más entidades comparten inversión, riesgos o derechos; en los servicios de autoedición el autor paga por tareas y asume la publicación.",
   "bloques": [
    21,
-   23,
-   37
+   24,
+   38
   ]
  },
  {
@@ -949,7 +949,7 @@
   "diferencia": "Un libro agotado no tiene existencias pero puede reimprimirse; descatalogar es retirarlo de la oferta de la editorial como decisión.",
   "bloques": [
    21,
-   39
+   40
   ]
  },
  {
@@ -967,7 +967,7 @@
   "diferencia": "La cesión transfiere facultades determinadas de explotación en las condiciones pactadas; entregar o vender el soporte del manuscrito no transfiere por sí solo esos derechos.",
   "bloques": [
    22,
-   46
+   47
   ]
  },
  {
@@ -992,7 +992,7 @@
   "diferencia": "El micromecenazgo recauda apoyos para hacer viable un proyecto, con recompensas diversas; la preventa vende anticipadamente un producto concreto ya programado.",
   "bloques": [
    22,
-   40
+   41
   ]
  },
  {
@@ -1001,7 +1001,7 @@
   "diferencia": "El híbrido combina publicación con editoriales y autopublicación; el independiente publica por su cuenta y asume él mismo las decisiones y gastos.",
   "bloques": [
    22,
-   23
+   24
   ]
  },
  {
@@ -1009,8 +1009,8 @@
   "b": "impresión bajo demanda",
   "diferencia": "La autopublicación es un modelo en que el autor actúa como editor; la impresión bajo demanda es una técnica de fabricación que también usan editoriales.",
   "bloques": [
-   23,
-   25
+   24,
+   26
   ]
  },
  {
@@ -1018,8 +1018,8 @@
   "b": "ASIN",
   "diferencia": "El ISBN es un identificador normalizado del sector del libro; el ASIN es un código interno que Amazon asigna a sus productos.",
   "bloques": [
-   23,
-   27
+   24,
+   28
   ]
  },
  {
@@ -1028,7 +1028,7 @@
   "diferencia": "Una regalía calculada sobre precio de tapa toma ese precio como base; la calculada sobre neto parte de lo cobrado tras descuentos u otros conceptos pactados.",
   "bloques": [
    21,
-   23
+   24
   ]
  },
  {
@@ -1036,7 +1036,7 @@
   "b": "distribución multicanal",
   "diferencia": "La exclusividad limita dónde puede ofrecerse un formato a cambio de ciertas condiciones; la distribución multicanal lo pone a la venta en varias plataformas.",
   "bloques": [
-   23
+   24
   ]
  },
  {
@@ -1045,8 +1045,8 @@
   "diferencia": "El EPUB suele adaptar el texto a la pantalla y preferencias del lector; el PDF conserva la composición de cada página como fue diseñada.",
   "bloques": [
    20,
-   24,
-   26
+   25,
+   27
   ]
  },
  {
@@ -1054,7 +1054,7 @@
   "b": "formato manual",
   "diferencia": "El estilo define y nombra una función aplicable y modificable en todo el documento; el formato manual cambia la apariencia de un fragmento sin declarar qué es.",
   "bloques": [
-   24
+   25
   ]
  },
  {
@@ -1062,7 +1062,7 @@
   "b": "imagen rasterizada",
   "diferencia": "La vectorial describe formas matemáticas y escala sin perder nitidez; la rasterizada se compone de píxeles y se degrada al ampliarse demasiado.",
   "bloques": [
-   24
+   25
   ]
  },
  {
@@ -1070,7 +1070,7 @@
   "b": "copia de seguridad",
   "diferencia": "El control de versiones registra quién cambió qué y permite comparar estados; la copia de seguridad resguarda datos para recuperarlos ante una pérdida.",
   "bloques": [
-   24
+   25
   ]
  },
  {
@@ -1078,7 +1078,7 @@
   "b": "CMYK",
   "diferencia": "RGB forma color sumando luz en pantallas; CMYK lo forma superponiendo tintas en impresión, con una gama distinta que puede alterar tonos.",
   "bloques": [
-   25
+   26
   ]
  },
  {
@@ -1086,7 +1086,7 @@
   "b": "color directo",
   "diferencia": "La cuatricromía reproduce tonos combinando cuatro tintas de proceso; el color directo usa una tinta preparada específicamente para lograr ese tono.",
   "bloques": [
-   25
+   26
   ]
  },
  {
@@ -1094,8 +1094,8 @@
   "b": "grosor del papel",
   "diferencia": "El gramaje indica masa por superficie; el grosor depende además del volumen del papel. Dos papeles de igual gramaje pueden dar lomos distintos.",
   "bloques": [
-   23,
-   25
+   24,
+   26
   ]
  },
  {
@@ -1104,7 +1104,7 @@
   "diferencia": "El cuerpo es el tamaño nominal de la letra; el interlineado es la distancia entre líneas de base consecutivas y condiciona la comodidad de lectura.",
   "bloques": [
    20,
-   25
+   26
   ]
  },
  {
@@ -1112,8 +1112,8 @@
   "b": "impresión digital",
   "diferencia": "El offset requiere planchas y preparación que se amortizan con tiradas mayores; la digital imprime desde el archivo y facilita cantidades pequeñas.",
   "bloques": [
-   25,
-   37
+   26,
+   38
   ]
  },
  {
@@ -1121,7 +1121,7 @@
   "b": "diseño fijo",
   "diferencia": "El fluido recompone el texto según pantalla y ajustes del usuario; el fijo mantiene posiciones exactas, útil en obras muy visuales pero menos adaptable.",
   "bloques": [
-   26
+   27
   ]
  },
  {
@@ -1129,7 +1129,7 @@
   "b": "pie de foto",
   "diferencia": "El texto alternativo sustituye la imagen para quien no la ve; el pie la acompaña visiblemente para todos, con contexto, identificación o crédito.",
   "bloques": [
-   26
+   27
   ]
  },
  {
@@ -1137,7 +1137,7 @@
   "b": "usabilidad",
   "diferencia": "La usabilidad mide lo fácil y eficaz que resulta usar algo; la accesibilidad asegura que personas con distintas capacidades puedan percibirlo y operarlo.",
   "bloques": [
-   26
+   27
   ]
  },
  {
@@ -1145,8 +1145,8 @@
   "b": "probar con usuarios",
   "diferencia": "La validación automática comprueba reglas formales del archivo; la prueba con lectores y tecnologías de apoyo revela si la experiencia funciona realmente.",
   "bloques": [
-   26,
-   34
+   27,
+   35
   ]
  },
  {
@@ -1154,8 +1154,8 @@
   "b": "licencia de uso",
   "diferencia": "El DRM es una restricción técnica sobre copia o acceso; la licencia es el permiso jurídico que establece qué puede hacerse con la obra.",
   "bloques": [
-   26,
-   36
+   27,
+   37
   ]
  },
  {
@@ -1163,8 +1163,8 @@
   "b": "audiolibro",
   "diferencia": "El lector de pantalla es un programa que vocaliza o pasa a braille la interfaz y el texto; el audiolibro es una grabación producida de la obra.",
   "bloques": [
-   26,
-   35
+   27,
+   36
   ]
  },
  {
@@ -1172,7 +1172,7 @@
   "b": "palabra clave",
   "diferencia": "Metadato es cualquier dato estructurado que describe un recurso; la palabra clave es solo uno de ellos, orientado a búsqueda por términos.",
   "bloques": [
-   27
+   28
   ]
  },
  {
@@ -1180,8 +1180,8 @@
   "b": "ISSN",
   "diferencia": "El ISBN identifica una edición monográfica en un formato; el ISSN identifica una publicación seriada o continua como título, no cada número.",
   "bloques": [
-   27,
-   29
+   28,
+   30
   ]
  },
  {
@@ -1189,8 +1189,8 @@
   "b": "URL",
   "diferencia": "La URL indica dónde está un recurso en un momento dado; el DOI es un identificador persistente que puede redirigir aunque cambie la ubicación.",
   "bloques": [
-   27,
-   28
+   28,
+   29
   ]
  },
  {
@@ -1198,8 +1198,8 @@
   "b": "DOI",
   "diferencia": "El ORCID identifica a una persona investigadora; el DOI identifica un objeto, como un artículo o un conjunto de datos.",
   "bloques": [
-   27,
-   28
+   28,
+   29
   ]
  },
  {
@@ -1207,8 +1207,8 @@
   "b": "MARC",
   "diferencia": "ONIX transmite información de productos entre agentes del comercio del libro; MARC codifica registros para catalogación e intercambio entre bibliotecas.",
   "bloques": [
-   27,
-   30
+   28,
+   31
   ]
  },
  {
@@ -1216,7 +1216,7 @@
   "b": "Thema",
   "diferencia": "Ambos clasifican libros por materia; BISAC nace del mercado norteamericano y Thema fue concebido como esquema internacional multilingüe.",
   "bloques": [
-   27
+   28
   ]
  },
  {
@@ -1224,7 +1224,7 @@
   "b": "artículo revisado",
   "diferencia": "El preprint se difunde antes de completar la revisión por pares; el artículo revisado pasó esa evaluación, lo que no garantiza que esté libre de errores.",
   "bloques": [
-   28
+   29
   ]
  },
  {
@@ -1232,8 +1232,8 @@
   "b": "dominio público",
   "diferencia": "El acceso abierto permite leer sin pagar, y según la licencia reutilizar, conservando derechos; en el dominio público ya no hay exclusiva patrimonial.",
   "bloques": [
-   28,
-   36
+   29,
+   37
   ]
  },
  {
@@ -1241,8 +1241,8 @@
   "b": "corrección editorial",
   "diferencia": "La retractación declara que los resultados o la publicación no deben considerarse fiables; la corrección enmienda un fallo que no invalida el trabajo en conjunto.",
   "bloques": [
-   28,
-   48
+   29,
+   49
   ]
  },
  {
@@ -1250,8 +1250,8 @@
   "b": "factor de impacto",
   "diferencia": "La indexación es la inclusión en una base de datos; el factor de impacto es un indicador de citas de revistas, que no mide cada artículo.",
   "bloques": [
-   28,
-   29
+   29,
+   30
   ]
  },
  {
@@ -1259,7 +1259,7 @@
   "b": "revista de acceso abierto",
   "diferencia": "La depredadora cobra simulando una revisión y unos servicios que no cumple; el acceso abierto es una vía legítima que puede o no cobrar al autor.",
   "bloques": [
-   28
+   29
   ]
  },
  {
@@ -1267,7 +1267,7 @@
   "b": "replicabilidad",
   "diferencia": "En su uso habitual, reproducir es obtener los resultados con los mismos datos y código; replicar es confirmarlos con datos nuevos, aunque algunas disciplinas invierten los términos.",
   "bloques": [
-   28
+   29
   ]
  },
  {
@@ -1275,7 +1275,7 @@
   "b": "fanzine",
   "diferencia": "El fanzine suele ser autoeditado, de tirada modesta y motivado por una afición o causa; la revista tiende a una organización editorial y periodicidad más estables.",
   "bloques": [
-   29
+   30
   ]
  },
  {
@@ -1283,8 +1283,8 @@
   "b": "consejo asesor",
   "diferencia": "El comité editorial participa en decidir qué se publica; un consejo asesor orienta y aporta prestigio o experiencia sin necesariamente decidir sobre cada texto.",
   "bloques": [
-   29,
-   38
+   30,
+   39
   ]
  },
  {
@@ -1292,7 +1292,7 @@
   "b": "clasificación",
   "diferencia": "La catalogación describe un recurso y fija puntos de acceso; la clasificación lo sitúa en una clase temática, que suele determinar su ubicación.",
   "bloques": [
-   30
+   31
   ]
  },
  {
@@ -1300,8 +1300,8 @@
   "b": "lista de encabezamientos",
   "diferencia": "El tesauro organiza términos con relaciones jerárquicas y asociativas explícitas; la lista de encabezamientos ofrece formas autorizadas de materia, a menudo compuestas.",
   "bloques": [
-   27,
-   30
+   28,
+   31
   ]
  },
  {
@@ -1309,7 +1309,7 @@
   "b": "manifestación",
   "diferencia": "La obra es la creación intelectual abstracta; la manifestación es una publicación concreta que la materializa, con formato, editorial y fecha determinados.",
   "bloques": [
-   30
+   31
   ]
  },
  {
@@ -1317,8 +1317,8 @@
   "b": "ejemplar",
   "diferencia": "La manifestación reúne las copias de una misma publicación; el ejemplar es un objeto individual, con sus marcas, estado y ubicación propios.",
   "bloques": [
-   30,
-   41
+   31,
+   42
   ]
  },
  {
@@ -1326,7 +1326,7 @@
   "b": "digitalización",
   "diferencia": "Digitalizar crea una copia digital; preservar exige mantenerla íntegra, legible y accesible en el tiempo, con respaldos, migraciones y documentación.",
   "bloques": [
-   30
+   31
   ]
  },
  {
@@ -1334,7 +1334,7 @@
   "b": "localización",
   "diferencia": "La traducción traslada un texto entre lenguas; la localización adapta además unidades, referencias, formatos y convenciones a un mercado o comunidad concretos.",
   "bloques": [
-   31
+   32
   ]
  },
  {
@@ -1342,8 +1342,8 @@
   "b": "traducción",
   "diferencia": "La traducción procura conservar la obra en otra lengua; la adaptación la modifica de forma deliberada para otro público, medio o contexto.",
   "bloques": [
-   31,
-   44
+   32,
+   45
   ]
  },
  {
@@ -1351,7 +1351,7 @@
   "b": "transcripción fonética",
   "diferencia": "La transliteración convierte signos de una escritura en los de otra; la transcripción fonética representa cómo suenan, con independencia de la ortografía.",
   "bloques": [
-   31
+   32
   ]
  },
  {
@@ -1359,8 +1359,8 @@
   "b": "traducción automática",
   "diferencia": "La memoria reutiliza segmentos ya traducidos y aprobados; la traducción automática genera una propuesta nueva mediante un sistema, que requiere revisión.",
   "bloques": [
-   31,
-   32
+   32,
+   33
   ]
  },
  {
@@ -1368,7 +1368,7 @@
   "b": "verdadero",
   "diferencia": "Verosímil es lo que parece creíble; verdadero es lo que corresponde a los hechos. Un modelo puede producir referencias muy convincentes que no existen.",
   "bloques": [
-   32
+   33
   ]
  },
  {
@@ -1376,7 +1376,7 @@
   "b": "generar",
   "diferencia": "En la asistencia la persona crea y la herramienta apoya una tarea; en la generación la herramienta produce el contenido que luego se selecciona o edita.",
   "bloques": [
-   32
+   33
   ]
  },
  {
@@ -1384,7 +1384,7 @@
   "b": "sesgo",
   "diferencia": "La alucinación es contenido falso o sin respaldo presentado con apariencia de certeza; el sesgo es una inclinación sistemática en lo que se representa o decide.",
   "bloques": [
-   32
+   33
   ]
  },
  {
@@ -1392,8 +1392,8 @@
   "b": "buscador",
   "diferencia": "El modelo genera texto a partir de patrones aprendidos; el buscador localiza documentos existentes. Algunos productos combinan ambos, pero las citas siguen necesitando comprobación.",
   "bloques": [
-   32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -1401,7 +1401,7 @@
   "b": "asistente conversacional",
   "diferencia": "El asistente responde dentro de un intercambio; el agente puede encadenar pasos y usar herramientas para cumplir un objetivo, lo que exige más supervisión.",
   "bloques": [
-   32
+   33
   ]
  },
  {
@@ -1412,8 +1412,8 @@
    5,
    11,
    12,
-   33,
-   41
+   34,
+   42
   ]
  },
  {
@@ -1422,7 +1422,7 @@
   "diferencia": "La secundaria analiza e interpreta materiales; la terciaria compila y organiza conocimiento ya elaborado, como una enciclopedia o un directorio.",
   "bloques": [
    5,
-   33
+   34
   ]
  },
  {
@@ -1430,8 +1430,8 @@
   "b": "documentación",
   "diferencia": "Documentar es reunir información para escribir con fundamento; verificar es comprobar cada afirmación contra fuentes adecuadas antes de darla por cierta.",
   "bloques": [
-   33,
-   47
+   34,
+   48
   ]
  },
  {
@@ -1439,7 +1439,7 @@
   "b": "licencia histórica",
   "diferencia": "El anacronismo sitúa algo en una época a la que no pertenece, a menudo por descuido; la licencia histórica es una desviación consciente con función narrativa.",
   "bloques": [
-   33
+   34
   ]
  },
  {
@@ -1447,9 +1447,9 @@
   "b": "disponibilidad en internet",
   "diferencia": "Que algo pueda hallarse o descargarse en internet no lo hace libre; el dominio público depende de que hayan dejado de regir los derechos patrimoniales.",
   "bloques": [
-   33,
-   36,
-   44
+   34,
+   37,
+   45
   ]
  },
  {
@@ -1457,7 +1457,7 @@
   "b": "identificación",
   "diferencia": "La empatía es comprender o compartir lo que siente otro sin dejar de distinguirse de él; la identificación proyecta el propio yo en el personaje.",
   "bloques": [
-   34
+   35
   ]
  },
  {
@@ -1465,7 +1465,7 @@
   "b": "memoria a largo plazo",
   "diferencia": "La de trabajo mantiene y manipula poca información mientras se lee; la de largo plazo conserva conocimientos previos que ayudan a darle sentido.",
   "bloques": [
-   34
+   35
   ]
  },
  {
@@ -1473,8 +1473,8 @@
   "b": "lector real",
   "diferencia": "La persona objetivo es un perfil hipotético que orienta decisiones; el lector real puede desmentirlo, por lo que conviene contrastarlo con evidencia.",
   "bloques": [
-   34,
-   40
+   35,
+   41
   ]
  },
  {
@@ -1482,7 +1482,7 @@
   "b": "ficción sonora",
   "diferencia": "El audiolibro lee en voz alta una obra escrita; la ficción sonora se concibe o adapta para la escucha, con interpretación, sonidos y montaje dramático.",
   "bloques": [
-   35
+   36
   ]
  },
  {
@@ -1490,7 +1490,7 @@
   "b": "masterización",
   "diferencia": "La edición corta, limpia y ordena las tomas; la masterización ajusta el conjunto para lograr niveles y calidad coherentes según las especificaciones de entrega.",
   "bloques": [
-   35
+   36
   ]
  },
  {
@@ -1498,7 +1498,7 @@
   "b": "volumen percibido",
   "diferencia": "El pico es el valor máximo instantáneo de la señal; el volumen percibido depende de la energía sostenida y de la sensibilidad del oído.",
   "bloques": [
-   35
+   36
   ]
  },
  {
@@ -1506,8 +1506,8 @@
   "b": "clonación de voz",
   "diferencia": "Voz sintética es toda voz generada por un sistema; la clonación imita la de una persona identificable y requiere su consentimiento informado.",
   "bloques": [
-   32,
-   35
+   33,
+   36
   ]
  },
  {
@@ -1515,7 +1515,7 @@
   "b": "expresión",
   "diferencia": "El derecho de autor no monopoliza ideas, temas o métodos generales; protege la forma concreta y original en que se expresan en una obra.",
   "bloques": [
-   36
+   37
   ]
  },
  {
@@ -1523,7 +1523,7 @@
   "b": "derechos patrimoniales",
   "diferencia": "Los morales protegen el vínculo personal con la obra, como autoría e integridad; los patrimoniales permiten autorizar y obtener provecho de su explotación.",
   "bloques": [
-   36
+   37
   ]
  },
  {
@@ -1531,7 +1531,7 @@
   "b": "licencia",
   "diferencia": "En general la cesión transfiere facultades de explotación y la licencia autoriza usos conservando la titularidad; el alcance exacto depende de la legislación y el contrato.",
   "bloques": [
-   36
+   37
   ]
  },
  {
@@ -1539,7 +1539,7 @@
   "b": "dominio público",
   "diferencia": "Una licencia Creative Commons mantiene la titularidad y permite usos bajo condiciones; en dominio público no se necesita licencia patrimonial para usar la obra.",
   "bloques": [
-   36
+   37
   ]
  },
  {
@@ -1547,7 +1547,7 @@
   "b": "copyright",
   "diferencia": "El copyright reserva derechos de explotación; el copyleft se apoya en ellos para permitir reutilizar exigiendo que las obras derivadas mantengan libertades equivalentes.",
   "bloques": [
-   36
+   37
   ]
  },
  {
@@ -1555,8 +1555,8 @@
   "b": "crítica",
   "diferencia": "La crítica valora una obra o actuación con argumentos; la difamación lesiona la reputación mediante imputaciones que el derecho considera ilícitas según cada jurisdicción.",
   "bloques": [
-   36,
-   43
+   37,
+   44
   ]
  },
  {
@@ -1564,8 +1564,8 @@
   "b": "infracción de derechos de autor",
   "diferencia": "El plagio es apropiarse de la autoría; la infracción es explotar sin permiso una obra protegida. Pueden coincidir, pero también darse por separado.",
   "bloques": [
-   36,
-   48
+   37,
+   49
   ]
  },
  {
@@ -1573,7 +1573,7 @@
   "b": "costo variable",
   "diferencia": "El fijo se mantiene dentro de cierto rango aunque cambie la cantidad producida, como la edición; el variable crece con cada ejemplar, como el papel.",
   "bloques": [
-   37
+   38
   ]
  },
  {
@@ -1581,8 +1581,8 @@
   "b": "beneficio",
   "diferencia": "El margen de un ejemplar es precio neto menos costos asociados; el beneficio resulta tras cubrir todos los costos, incluidos los fijos.",
   "bloques": [
-   37,
-   39
+   38,
+   40
   ]
  },
  {
@@ -1590,8 +1590,8 @@
   "b": "precio neto",
   "diferencia": "El precio de tapa es el que paga el público según lo fijado; el neto es lo que percibe el editor tras descuentos, impuestos o comisiones.",
   "bloques": [
-   37,
-   39
+   38,
+   40
   ]
  },
  {
@@ -1599,8 +1599,8 @@
   "b": "rentabilidad",
   "diferencia": "El punto de equilibrio es el volumen en que ingresos y costos se igualan; la rentabilidad mide cuánto se gana en relación con lo invertido.",
   "bloques": [
-   37,
-   42
+   38,
+   43
   ]
  },
  {
@@ -1608,8 +1608,8 @@
   "b": "pronóstico",
   "diferencia": "El escenario explora qué pasaría bajo ciertos supuestos; el pronóstico estima lo que se considera más probable que ocurra.",
   "bloques": [
-   37,
-   42
+   38,
+   43
   ]
  },
  {
@@ -1617,8 +1617,8 @@
   "b": "impacto",
   "diferencia": "La probabilidad expresa cuán posible es que un riesgo ocurra; el impacto, la gravedad de sus consecuencias. Priorizar exige considerar ambos.",
   "bloques": [
-   37,
-   46
+   38,
+   47
   ]
  },
  {
@@ -1626,7 +1626,7 @@
   "b": "plan operativo",
   "diferencia": "La estrategia decide a qué apostar y a qué renunciar; el plan operativo detalla tareas, plazos, recursos y responsables para llevarlo a cabo.",
   "bloques": [
-   38
+   39
   ]
  },
  {
@@ -1634,7 +1634,7 @@
   "b": "catálogo",
   "diferencia": "El catálogo presenta las obras disponibles; el portafolio se gestiona como conjunto de apuestas, equilibrando riesgo, recursos, plazos y resultados esperados.",
   "bloques": [
-   38
+   39
   ]
  },
  {
@@ -1642,7 +1642,7 @@
   "b": "demanda",
   "diferencia": "La capacidad es el trabajo que un equipo puede absorber en un plazo; la demanda es el que se le pide. Aceptar más no la aumenta.",
   "bloques": [
-   38
+   39
   ]
  },
  {
@@ -1650,8 +1650,8 @@
   "b": "auditoría",
   "diferencia": "El control de gestión sigue de forma continua resultados frente a objetivos; la auditoría examina evidencias en un momento para comprobar el cumplimiento de criterios.",
   "bloques": [
-   38,
-   49
+   39,
+   50
   ]
  },
  {
@@ -1659,7 +1659,7 @@
   "b": "mayorista",
   "diferencia": "El distribuidor representa y mueve el catálogo de editoriales hacia los puntos de venta; el mayorista compra en volumen para surtir a minoristas. Algunas empresas hacen ambas cosas.",
   "bloques": [
-   39
+   40
   ]
  },
  {
@@ -1667,9 +1667,9 @@
   "b": "venta firme",
   "diferencia": "En consignación la mercancía se liquida cuando se vende y puede devolverse; en venta firme el comprador la adquiere y asume el riesgo pactado.",
   "bloques": [
-   37,
-   39,
-   42
+   38,
+   40,
+   43
   ]
  },
  {
@@ -1677,8 +1677,8 @@
   "b": "cobertura de stock",
   "diferencia": "La rotación indica cuántas veces se renueva el inventario en un periodo; la cobertura estima cuánto tiempo alcanzan las existencias al ritmo de venta.",
   "bloques": [
-   39,
-   42
+   40,
+   43
   ]
  },
  {
@@ -1686,8 +1686,8 @@
   "b": "reimpresión",
   "diferencia": "La tirada es la cantidad de ejemplares fabricados en una impresión; la reimpresión es una nueva fabricación de una edición sin cambios sustanciales.",
   "bloques": [
-   25,
-   39
+   26,
+   40
   ]
  },
  {
@@ -1696,7 +1696,7 @@
   "diferencia": "La reimpresión repite esencialmente el mismo contenido; la reedición presenta una edición nueva con revisiones, ampliaciones o cambios relevantes.",
   "bloques": [
    21,
-   39
+   40
   ]
  },
  {
@@ -1704,7 +1704,7 @@
   "b": "tienda en línea propia",
   "diferencia": "En un marketplace terceros venden dentro de una plataforma que fija reglas y comisiones; en la tienda propia el vendedor controla condiciones y relación con el cliente.",
   "bloques": [
-   39
+   40
   ]
  },
  {
@@ -1712,7 +1712,7 @@
   "b": "publicidad",
   "diferencia": "El marketing abarca decidir a quién se ofrece qué, cómo y por qué canales; la publicidad es la comunicación pagada dentro de ese conjunto.",
   "bloques": [
-   40
+   41
   ]
  },
  {
@@ -1720,7 +1720,7 @@
   "b": "segmentación",
   "diferencia": "Segmentar divide el público en grupos con rasgos o necesidades comunes; posicionar define qué lugar ocupará el libro en la mente del grupo elegido.",
   "bloques": [
-   40
+   41
   ]
  },
  {
@@ -1729,7 +1729,7 @@
   "diferencia": "La persuasión ofrece razones y emociones pertinentes que dejan decidir; la manipulación engaña, oculta o explota vulnerabilidades para torcer la decisión.",
   "bloques": [
    18,
-   40
+   41
   ]
  },
  {
@@ -1737,7 +1737,7 @@
   "b": "canal alquilado",
   "diferencia": "El canal propio, como una lista de correo, permite gestionar el contacto; en el alquilado una plataforma controla alcance, reglas y continuidad.",
   "bloques": [
-   40
+   41
   ]
  },
  {
@@ -1746,7 +1746,7 @@
   "diferencia": "El ejemplar anticipado se envía para lectura y reseñas previas al lanzamiento; la prueba de imprenta sirve para detectar errores de producción.",
   "bloques": [
    19,
-   40
+   41
   ]
  },
  {
@@ -1754,7 +1754,7 @@
   "b": "xilografía",
   "diferencia": "En la xilografía se graba cada página en un bloque; los tipos móviles son piezas individuales que pueden recombinarse para componer otras páginas.",
   "bloques": [
-   41
+   42
   ]
  },
  {
@@ -1763,7 +1763,7 @@
   "diferencia": "Incunable se reserva a los impresos europeos con tipos móviles anteriores al año 1501; no todo libro antiguo, ni ningún manuscrito, lo es.",
   "bloques": [
    15,
-   41
+   42
   ]
  },
  {
@@ -1771,8 +1771,8 @@
   "b": "autocensura",
   "diferencia": "La censura es la restricción impuesta por un poder o institución; la autocensura es la que ejerce el propio autor o editor anticipando consecuencias.",
   "bloques": [
-   41,
-   48
+   42,
+   49
   ]
  },
  {
@@ -1780,8 +1780,8 @@
   "b": "derecho de autor",
   "diferencia": "El privilegio era una concesión de la autoridad, limitada, a menudo a impresores; el derecho de autor moderno reconoce al creador derechos por ley.",
   "bloques": [
-   36,
-   41
+   37,
+   42
   ]
  },
  {
@@ -1789,8 +1789,8 @@
   "b": "ventas netas",
   "diferencia": "Las brutas suman todo lo facturado o colocado; las netas descuentan devoluciones y otros ajustes definidos, y reflejan mejor lo que efectivamente queda.",
   "bloques": [
-   39,
-   42
+   40,
+   43
   ]
  },
  {
@@ -1798,7 +1798,7 @@
   "b": "causalidad",
   "diferencia": "La correlación indica que dos variables varían juntas; la causalidad, que una produce cambios en otra, y exige descartar azar y terceros factores.",
   "bloques": [
-   42
+   43
   ]
  },
  {
@@ -1806,7 +1806,7 @@
   "b": "indicador",
   "diferencia": "El dato es un registro elemental; el indicador lo resume o relaciona según una definición para seguir algo y apoyar una decisión.",
   "bloques": [
-   42
+   43
   ]
  },
  {
@@ -1814,7 +1814,7 @@
   "b": "comparación antes-después",
   "diferencia": "La prueba A/B asigna variantes al azar en un mismo periodo; comparar antes y después mezcla el cambio con estacionalidad y otros factores.",
   "bloques": [
-   42
+   43
   ]
  },
  {
@@ -1822,8 +1822,8 @@
   "b": "seudonimización",
   "diferencia": "La seudonimización sustituye identidades pero permite recuperarlas con información adicional; la anonimización busca que la persona ya no pueda identificarse razonablemente.",
   "bloques": [
-   36,
-   42
+   37,
+   43
   ]
  },
  {
@@ -1831,7 +1831,7 @@
   "b": "teoría literaria",
   "diferencia": "La crítica interpreta y valora obras concretas; la teoría reflexiona sobre qué es la literatura y con qué conceptos y métodos estudiarla.",
   "bloques": [
-   43
+   44
   ]
  },
  {
@@ -1839,7 +1839,7 @@
   "b": "estructuralismo",
   "diferencia": "El formalismo atendió a los procedimientos que hacen literario un texto; el estructuralismo busca sistemas de relaciones subyacentes compartidos por muchos textos y prácticas.",
   "bloques": [
-   43
+   44
   ]
  },
  {
@@ -1848,7 +1848,7 @@
   "diferencia": "El narrador es quien cuenta; el focalizador es la conciencia cuya percepción limita lo contado. Puede narrar uno y percibir otro.",
   "bloques": [
    6,
-   43
+   44
   ]
  },
  {
@@ -1857,7 +1857,7 @@
   "diferencia": "La descripción registra rasgos observables del texto; la interpretación propone qué significan o qué efecto producen y necesita apoyarse en ellos.",
   "bloques": [
    5,
-   43
+   44
   ]
  },
  {
@@ -1865,7 +1865,7 @@
   "b": "novelización",
   "diferencia": "Adaptación es todo traslado de una obra a otro medio o forma; la novelización es el caso específico que convierte en novela una obra audiovisual o de otro tipo.",
   "bloques": [
-   44
+   45
   ]
  },
  {
@@ -1873,8 +1873,8 @@
   "b": "adaptación",
   "diferencia": "La adaptación vuelve a contar una obra en otro medio; la narración transmedia reparte piezas complementarias de un mismo universo entre varios.",
   "bloques": [
-   44,
-   46
+   45,
+   47
   ]
  },
  {
@@ -1883,7 +1883,7 @@
   "diferencia": "La opción reserva durante un plazo la posibilidad de adquirir derechos; la adquisición efectiva ocurre si se ejerce en las condiciones acordadas.",
   "bloques": [
    22,
-   44
+   45
   ]
  },
  {
@@ -1891,8 +1891,8 @@
   "b": "sinopsis",
   "diferencia": "La logline presenta protagonista, conflicto y apuesta en una o dos frases; la sinopsis desarrolla el recorrido y normalmente incluye el desenlace.",
   "bloques": [
-   44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -1901,7 +1901,7 @@
   "diferencia": "La escaleta lista las escenas en orden con su función; el guion las desarrolla con acciones y diálogos listos para producir.",
   "bloques": [
    7,
-   45
+   46
   ]
  },
  {
@@ -1909,8 +1909,8 @@
   "b": "guion piloto",
   "diferencia": "La biblia documenta mundo, personajes, tono y arcos previstos; el piloto es el primer episodio escrito para demostrar cómo funciona.",
   "bloques": [
-   44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -1918,8 +1918,8 @@
   "b": "guion",
   "diferencia": "El guion expresa en palabras acciones y diálogos; el storyboard visualiza en viñetas encuadres y continuidad de lo que se planea filmar.",
   "bloques": [
-   44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -1927,7 +1927,7 @@
   "b": "interactividad",
   "diferencia": "La interactividad permite al usuario intervenir; la agencia existe cuando percibe que sus decisiones tienen consecuencias significativas en lo que ocurre.",
   "bloques": [
-   45
+   46
   ]
  },
  {
@@ -1935,7 +1935,7 @@
   "b": "decupaje",
   "diferencia": "La puesta en escena organiza actores, espacio, luz y demás elementos; el decupaje divide la escena en planos y define cómo se filmará.",
   "bloques": [
-   46
+   47
   ]
  },
  {
@@ -1943,7 +1943,7 @@
   "b": "plan de rodaje",
   "diferencia": "El desglose identifica qué necesita cada escena; el plan de rodaje ordena cuándo y dónde se filmarán según esos recursos y disponibilidades.",
   "bloques": [
-   46
+   47
   ]
  },
  {
@@ -1951,8 +1951,8 @@
   "b": "sobrecosto",
   "diferencia": "La partida de contingencia se presupuesta de antemano para lo incierto; el sobrecosto es el gasto que excede lo previsto.",
   "bloques": [
-   37,
-   46
+   38,
+   47
   ]
  },
  {
@@ -1960,8 +1960,8 @@
   "b": "subtitulado accesible",
   "diferencia": "La audiodescripción narra información visual para quien no la ve; el subtitulado accesible transcribe diálogos y sonidos relevantes para quien no los oye.",
   "bloques": [
-   26,
-   46
+   27,
+   47
   ]
  },
  {
@@ -1969,8 +1969,8 @@
   "b": "lenguaje claro",
   "diferencia": "El lenguaje claro busca que el público general comprenda a la primera; la lectura fácil sigue pautas específicas y validación con personas con dificultades de comprensión.",
   "bloques": [
-   26,
-   47
+   27,
+   48
   ]
  },
  {
@@ -1978,7 +1978,7 @@
   "b": "microestructura",
   "diferencia": "En una obra de referencia, la macroestructura es la selección y organización de entradas; la microestructura, el orden de la información dentro de cada una.",
   "bloques": [
-   47
+   48
   ]
  },
  {
@@ -1986,8 +1986,8 @@
   "b": "adaptación individual",
   "diferencia": "El diseño universal prevé desde el inicio la diversidad de usuarios; la adaptación individual modifica algo para una necesidad concreta. Suelen complementarse.",
   "bloques": [
-   26,
-   47
+   27,
+   48
   ]
  },
  {
@@ -1995,8 +1995,8 @@
   "b": "fecha de publicación",
   "diferencia": "La de publicación indica cuándo se difundió la fuente; la de consulta, cuándo se revisó, importante para contenidos en línea que cambian.",
   "bloques": [
-   33,
-   47
+   34,
+   48
   ]
  },
  {
@@ -2004,8 +2004,8 @@
   "b": "contribución",
   "diferencia": "La autoría implica responder por la obra y sus decisiones sustanciales; una contribución puede ser valiosa y merecer reconocimiento sin convertir en autor.",
   "bloques": [
-   28,
-   48
+   29,
+   49
   ]
  },
  {
@@ -2013,8 +2013,8 @@
   "b": "autoría honoraria",
   "diferencia": "En la autoría fantasma quien contribuyó de forma sustancial no aparece; en la honoraria figura alguien que no hizo una aportación que lo justifique.",
   "bloques": [
-   28,
-   48
+   29,
+   49
   ]
  },
  {
@@ -2022,7 +2022,7 @@
   "b": "mala conducta",
   "diferencia": "El conflicto es una situación que puede influir en el juicio y debe declararse o gestionarse; no prueba por sí solo que se haya actuado mal.",
   "bloques": [
-   48
+   49
   ]
  },
  {
@@ -2030,7 +2030,7 @@
   "b": "censor",
   "diferencia": "El lector de sensibilidad asesora sobre representaciones y daños posibles sin decidir; el censor tiene poder para impedir o alterar la publicación.",
   "bloques": [
-   48
+   49
   ]
  },
  {
@@ -2038,9 +2038,9 @@
   "b": "atribución de autoría",
   "diferencia": "La declaración informa qué herramientas se usaron y para qué; no convierte a la herramienta en autora ni traslada la responsabilidad de las personas.",
   "bloques": [
-   32,
-   48,
-   50
+   33,
+   49,
+   51
   ]
  },
  {
@@ -2048,7 +2048,7 @@
   "b": "conocimiento",
   "diferencia": "El conocimiento es saber algo; la competencia es aplicarlo junto con habilidades y criterio para resolver una tarea de forma demostrable.",
   "bloques": [
-   49
+   50
   ]
  },
  {
@@ -2056,7 +2056,7 @@
   "b": "lista de cotejo",
   "diferencia": "La lista de cotejo marca si algo está presente; la rúbrica describe niveles de calidad para cada criterio.",
   "bloques": [
-   49
+   50
   ]
  },
  {
@@ -2064,7 +2064,7 @@
   "b": "coevaluación",
   "diferencia": "En la autoevaluación cada persona juzga su propio desempeño; en la coevaluación lo hacen sus pares, con criterios compartidos.",
   "bloques": [
-   49
+   50
   ]
  },
  {
@@ -2072,7 +2072,7 @@
   "b": "evaluación sumativa",
   "diferencia": "La formativa da información durante el proceso para mejorar; la sumativa certifica o califica lo logrado al final de un tramo.",
   "bloques": [
-   49
+   50
   ]
  },
  {
@@ -2080,7 +2080,7 @@
   "b": "actividad realizada",
   "diferencia": "Haber hecho una actividad muestra participación; la evidencia es un producto o desempeño observable que permite juzgar si se alcanzó el criterio.",
   "bloques": [
-   49
+   50
   ]
  },
  {
@@ -2088,8 +2088,8 @@
   "b": "currículum vitae",
   "diferencia": "El currículum enumera trayectoria y formación; el portafolio muestra trabajos y evidencias que permiten valorar lo que la persona sabe hacer.",
   "bloques": [
-   49,
-   50
+   50,
+   51
   ]
  },
  {
@@ -2097,7 +2097,7 @@
   "b": "moda",
   "diferencia": "La tendencia es un cambio sostenido con varios indicios; la moda es un auge de atención breve cuya permanencia no conviene dar por hecha.",
   "bloques": [
-   50
+   51
   ]
  },
  {
@@ -2105,7 +2105,7 @@
   "b": "criterio de aceptación",
   "diferencia": "El hito marca un punto relevante del avance; el criterio de aceptación define las condiciones verificables para dar por bueno un entregable.",
   "bloques": [
-   50
+   51
   ]
  },
  {
@@ -2113,8 +2113,8 @@
   "b": "serie de libros",
   "diferencia": "Serializar es publicar una obra por entregas; una serie reúne libros vinculados que suelen poder leerse como unidades propias.",
   "bloques": [
-   29,
-   50
+   30,
+   51
   ]
  }
 ]

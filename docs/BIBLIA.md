@@ -74,8 +74,8 @@
 ## 🎓 Dónde se aprende en el programa
 
 - [Parte 15 · La Biblia y los textos sagrados como objeto histórico-literario](../partes/15-la-biblia-y-los-textos-sagrados-como-objeto-historico-litera.md)
-- [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md)
-- [Parte 31 · Localización, traducción e internacionalización](../partes/31-localizacion-traduccion-e-internacionalizacion.md)
+- [Parte 42 · Historia del libro y de la edición](../partes/42-historia-del-libro-y-de-la-edicion.md)
+- [Parte 32 · Localización, traducción e internacionalización](../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 Clases recomendadas:
 

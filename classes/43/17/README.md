@@ -1,397 +1,439 @@
 <div align="center">
 
-# 📗 Clase 43.17 — Escribir un ensayo crítico
+# 📗 Clase 43.17 — Ética y privacidad de datos
 
-**Bloque 43 · Crítica y teoría literaria · clase 17 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 17 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.16](../../43/16/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.18 →](../../43/18/README.md)**
+**[← Clase 43.16](../../43/16/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.18 →](../../43/18/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Escribir una reseña orientaste a quien no había leído: resumiste lo justo, elegiste dos rasgos y callaste el final. Ahora tu lector conoce la obra o está dispuesto a conocerla entera, y espera que sostengas una sola idea con paciencia. Traes la pregunta de lectura de las primeras clases, los instrumentos de narratología y de los demás enfoques, y el análisis de argumentos de Retórica, argumentación y falacias, que ahora aplicarás a tu propio texto.
+Las clases de este bloque usaron datos de ventas, visitas, campañas y lectura. Muchos hablan de personas. De ética, sostenibilidad y responsabilidad editorial traes la idea de que el oficio tiene deberes; de analítica web y de campañas, las métricas que se recogen al medir; de la psicología del lector, que leer es una actividad íntima.
 
-El caso conductor es este. Héctor Silva, personaje inventado, quiere escribir sobre *El libro de horas de Rosaura*, una novela ficticia en la que una mujer reconstruye, ya mayor, el año en que su hermano dejó la casa. Héctor tiene un título, «La memoria en la novela», diecisiete citas subrayadas y la sensación de que todas son importantes. Lleva una semana sin pasar del primer párrafo.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Tiene un boletín de correo, una tienda propia y formularios para talleres. Su editora ficticia, Lucía Paredes, encuentra una hoja con nombres, correos, teléfonos, fechas de nacimiento y comentarios sobre los gustos de 900 personas. Nadie recuerda para qué se pidió cada dato.
 
-Estos tres pasajes de la novela, escritos para la clase, serán tu evidencia:
-
-> (p. 12) «El tres de abril, miércoles, se rompió la sopera. Pagamos por otra lo que mi madre ganaba en cuatro días».
->
-> (p. 47) «Fue por entonces, no sabría decir el mes, cuando Andrés dejó de sentarse a la mesa».
->
-> (p. 130) «He puesto fecha a todo lo que pude comprobar. Lo demás lo cuento igual, porque si esperara a comprobarlo no lo contaría nunca».
-
-Vas a producir `ensayo-critico.md`: un ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos.
+Vas a producir `politica-datos.md`: una **política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege**. Esta clase no es asesoría legal. La ley aplicable depende del país de la editorial, del de las personas y de otras circunstancias; verifica la norma vigente y consulta a un profesional cuando corresponda.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Convertir un tema en una tesis discutible y demostrable.
-2. Planificar un argumento en el que cada sección haga un trabajo necesario.
-3. Integrar citas breves con introducción, referencia y explicación.
-4. Usar bibliografía como interlocutora, distinguiendo tus ideas de las ajenas.
-5. Incorporar una lectura alternativa y responderla.
-6. Revisar en rondas, de la estructura a la errata, y verificar cada cita.
+1. Reconocer qué es un dato personal y cuáles requieren especial cuidado.
+2. Explicar finalidad, base legítima, consentimiento, minimización, plazo y seguridad.
+3. Distinguir seudonimizar de anonimizar y detectar riesgos de reidentificación.
+4. Diseñar formularios y boletines con información clara y baja sencilla.
+5. Responder a solicitudes de las personas y a un incidente.
+6. Redactar una política de una página coherente con lo que de verdad se hace.
 
 ## Por qué importa
 
-El ensayo crítico es el género donde se ve si sabes pensar con un texto delante. No basta con notar cosas: hay que ordenarlas al servicio de una idea y aceptar que algunas, muy queridas, sobran. Es la forma habitual del trabajo académico en letras y también de prólogos, epílogos, artículos de revista y conferencias.
+Quien se suscribe a un boletín o compra un libro confía en que su información no acabará donde no imaginó. Un descuido, una lista compartida sin permiso o una filtración rompe esa confianza y puede tener consecuencias legales. Además, guardar datos tiene un costo: hay que protegerlos, actualizarlos y responder por ellos.
 
-La destreza se transfiere. Quien sabe sostener una tesis sobre una novela sabe escribir un informe que un comité pueda seguir, una propuesta editorial o la justificación de una antología.
+Lo comercialmente útil no es siempre lo correcto. Cruzar compras con gustos íntimos puede vender más y también incomodar o perjudicar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tesis | Respuesta discutible a una pregunta | Da dirección y criterio de corte |
-| Plan | Pasos que se necesitan unos a otros | Evita el inventario |
-| Cita | Evidencia introducida y explicada | El texto prueba algo concreto |
-| Bibliografía | Diálogo con otros | Sitúa tu aportación |
-| Objeción | Lectura rival respondida | Aumenta la solidez |
-| Revisión | Rondas con objetivo distinto | Encuentra lo que una sola no ve |
+| Finalidad | Para qué se usa cada dato | Limita usos nuevos |
+| Base legítima | Razón que permite tratarlo | Sin ella no hay tratamiento |
+| Minimización | Solo lo necesario | Menos riesgo |
+| Plazo | Cuánto se conserva | Evita acumular |
+| Seguridad | Medidas contra pérdida y acceso | Protege a las personas |
+| Derechos | Acceder, corregir, borrar y más | Devuelven control |
 
 ## La idea, paso a paso
 
-### Qué es un ensayo crítico
+### Qué es un dato personal
 
-Un **ensayo crítico** es un texto argumentativo que sostiene una **tesis** sobre una o varias obras mediante evidencia textual y razonamiento, en diálogo, cuando procede, con lo que otros han dicho. La palabra «ensayo» nombra también una prosa más libre, de exploración personal, en la tradición que se remonta a Montaigne. Aquí hablamos del ensayo académico o cultural que argumenta, aunque no tiene por qué ser rígido ni impersonal.
+Un **dato personal** es cualquier información sobre una persona identificada o identificable. No solo el nombre: también el correo, el teléfono, la dirección de envío, un identificador de cliente o la combinación de datos que permita saber de quién se trata. Las definiciones legales varían; consulta la que te aplique.
 
-No es un resumen ni una reseña ampliada. Tu lector no necesita que le cuentes la obra ni saber si debería leerla. Necesita que le muestres algo que no había visto, o que no había visto así.
+Una hoja sin nombres pero con ciudad pequeña, edad y título comprado puede permitir reconocer a alguien. No basta con borrar la columna de nombre.
 
-### Cómo encontrar una observación
+### Datos que piden más cuidado
 
-«Lee con atención» es un consejo cierto e inútil si no sabes qué buscar. Hay sitios donde las observaciones fértiles aparecen con frecuencia. Las **asimetrías**: algo recibe mucho detalle y algo comparable, poco, como la sopera y Andrés. Las **repeticiones con cambio**: una frase vuelve con una palabra distinta. Las **rupturas de norma**: el texto crea una costumbre y la incumple una vez. Las **tensiones** entre lo que una voz dice y lo que hace. Los **comienzos y finales**, comparados. Y las **resistencias**: un pasaje que estorba la lectura que ya te habías formado.
+Muchas leyes distinguen categorías sensibles, como salud, ideas políticas o religiosas, origen étnico u orientación sexual. En una editorial pueden aparecer de forma indirecta: quien compra libros sobre una enfermedad, sobre fe o sobre identidad puede estar revelando algo íntimo. Las compras y la lectura pueden decir mucho de una persona. No infieras ni etiquetes esas características para vender.
 
-Recorre tus notas buscando cada una. Luego somete las candidatas a una pregunta incómoda: ¿y qué? Que la novela mencione muchas veces el color verde es una observación; solo interesa si el verde hace algo, si cambia, se opone o carga con un sentido que puedas mostrar.
+### Menores
 
-Escribe durante diez minutos, sin corregir, sobre la observación elegida. Ese borrador privado no irá en el ensayo. Sirve para descubrir qué piensas antes de tener que defenderlo, y a menudo la tesis aparece en la penúltima línea, cuando ya te habías cansado de decir lo obvio.
+Si publicas libros infantiles o juveniles, tus formularios pueden llegar a niñas y niños. La ley suele exigir cuidado especial y, a menudo, intervención de quien los representa. No recojas datos de menores que no necesites, y pregunta por las reglas de tu país antes de abrir un club o un concurso.
 
-### Del tema a la pregunta
+### La finalidad
 
-«La memoria en la novela» es un **tema**: señala un terreno. No se puede estar de acuerdo ni en desacuerdo con él. Para avanzar hace falta una **observación**, algo concreto que llame la atención. Héctor relee sus citas y nota una: la narradora fecha con día de la semana la rotura de una sopera y no sabe en qué mes su hermano dejó la mesa.
+Antes de recoger un dato, escribe para qué. «Enviar el boletín mensual» es una finalidad. «Para lo que surja» no lo es. Los usos posteriores que la persona no podía esperar requieren revisar la base y, muchas veces, pedir permiso otra vez.
 
-La observación produce una **pregunta**: ¿por qué un relato tan preocupado por las fechas no fecha lo que más le importa?, ¿qué consigue con ese reparto? Es una buena pregunta porque se responde con el texto, admite más de una respuesta y la respuesta cambia cómo se lee el conjunto.
+### La base legítima
 
-![Capas que van del tema amplio a la observación concreta, la pregunta y, en el centro, una tesis discutible y demostrable con el texto](../../../assets/diagramas/clases/43-17-1.svg)
+Para tratar datos se necesita una razón admitida por la ley. El **consentimiento** es una de ellas, pero no la única: también puede haber contratos, obligaciones legales u otros supuestos, según la norma aplicable. Para el envío de una compra, el contrato suele ser la razón; para publicidad, muchas veces se exige consentimiento. No des por hecho cuál aplica.
 
-Las capas muestran el estrechamiento. Sostienen que la tesis no sale directamente del tema, sino de algo que has visto. La figura deja de valer como secuencia limpia: a menudo se empieza con una tesis intuida, se buscan las observaciones y la tesis cambia. Lo que sí es cierto es que sin observaciones concretas la tesis queda en el aire.
+### El consentimiento que vale
 
-### Graduar la tesis
+Cuando dependes del consentimiento, debe ser libre, informado, específico y demostrable según lo que la norma pida. Una casilla marcada de antemano no expresa decisión. Mezclar «acepto las condiciones» con «quiero publicidad» en una sola casilla no es claro. Guarda cuándo, cómo y qué texto aceptó la persona. Retirarlo debe ser tan fácil como darlo.
 
-Una tesis puede errar por poco o por mucho. Por poco cuando afirma algo que nadie negaría: «las fechas tienen un papel en la novela». Por mucho cuando promete lo que mil quinientas palabras no pueden dar: «la novela demuestra que toda memoria es ficción». La primera no necesita ensayo; la segunda no cabe en ninguno.
+### La minimización
 
-La medida correcta depende de la evidencia y del espacio. Con tres pasajes sobre fechas puedes sostener algo sobre cómo se construye una voz en una obra. Para hablar de la autora necesitarías sus otros libros; para hablar de la narrativa de su época, muchos libros más, como viste en Lingüística de corpus.
+**Minimización** significa recoger solo lo que la finalidad requiere. Para un boletín basta el correo, y quizá un nombre para saludar. La fecha de nacimiento, el teléfono y la dirección no hacen falta. Lo que no tienes no se puede filtrar.
 
-Ensaya la frase «aunque... , sostengo que... , porque...». «Aunque la falta de fecha sobre Andrés podría leerse como evasión, sostengo que funciona como garantía de honestidad, porque el relato ha enseñado antes a fechar solo lo comprobable». La primera parte reconoce la lectura rival, la segunda afirma y la tercera anuncia la prueba. No tiene que aparecer así en el texto final, pero si no puedes completarla, la tesis no está lista.
+![Cuatro cuadrantes que cruzan utilidad alta o baja con sensibilidad alta o baja de un dato para decidir si recogerlo](../../../assets/diagramas/clases/43-17-3.svg)
 
-### La tesis
+El cuadro cruza utilidad y sensibilidad. La conclusión que sostiene es que la mayoría de los datos poco útiles deben dejarse sin recoger. Deja de valer si «útil» se define como «quizá algún día»: la utilidad se mide contra una finalidad escrita.
 
-Una tesis de ensayo cumple tres condiciones. Es **discutible**: una persona que haya leído la obra podría sostener otra cosa. Es **demostrable** con la evidencia disponible: no depende de lo que sintió el autor si no tienes documentos. Y es **precisa**: se sabe qué habría que mostrar.
+### Informar con claridad
 
-Prueba tres versiones. «La novela habla de la memoria y sus trampas» no es discutible. «La autora escribió la novela para superar la pérdida de su hermano» no es demostrable con el texto. «Las fechas exactas de hechos menores construyen una narradora fiable en lo comprobable, y esa fiabilidad hace creíble que lo grave no tenga fecha porque no puede comprobarse» es discutible, demostrable y precisa. Es larga; la podrás afinar.
+En el momento de recoger, di quién eres, qué datos pides, para qué, con quién los compartes, cuánto los conservas y cómo ejercer derechos. Usa palabras corrientes. Un aviso largo que nadie lee no informa; puedes dar lo esencial en pocas líneas y un enlace a la política completa.
 
-La tesis suele enunciarse al final de la introducción. No es obligatorio, pero tu lector agradece saber hacia dónde va. Y puede cambiar mientras escribes: eso significa que escribir te está haciendo pensar. Lo que no puede quedar es una introducción que anuncia una cosa y una conclusión que afirma otra.
+### El boletín de Faro de Tinta
 
-### Varias maneras de ordenar
+El ejemplo del temario: una editorial conserva solo los datos necesarios y permite darse de baja fácilmente. En la práctica: pide solo correo; explica que enviará novedades una vez al mes; confirma la suscripción con un mensaje; incluye en cada envío un enlace de baja que funcione sin iniciar sesión; y borra o bloquea la dirección según lo que la ley y la finalidad exijan tras la baja. No pidas razones para irse ni escondas el enlace.
 
-No hay un único orden bueno. El orden **por pasos lógicos** establece primero lo que las demás afirmaciones necesitan; es el más seguro. El orden **de lo evidente a lo discutible** empieza con lo que el lector aceptará y avanza hacia la parte más arriesgada. El orden **por problema** plantea la lectura más obvia, muestra dónde falla y propone otra; es muy eficaz cuando existe una interpretación asentada. El orden **comparativo** recorre un criterio en dos obras o dos partes, como viste en Literatura comparada.
+### El plazo de conservación
 
-El orden **de la trama** es legítimo solo si tu tesis trata precisamente de una evolución: cómo cambia una voz del principio al final. Aun entonces, cada sección debe abrirse con lo que ese momento demuestra y no con lo que ocurre en él.
+Define cuánto tiempo guardas cada tipo de dato y qué pasa al terminar. Las facturas suelen tener plazos fijados por la ley; la lista del boletín dura mientras la persona siga suscrita, y los formularios de un taller, poco después de terminado. «Indefinidamente» casi nunca es una respuesta. Programa la revisión en el calendario.
 
-Reparte las palabras antes de escribir. En mil quinientas, una introducción de ciento ochenta, tres o cuatro secciones de unas trescientas y una conclusión de ciento cincuenta dan una idea de cuánto cabe en cada paso. Si una afirmación necesita setecientas, quizá es tu tesis de verdad y el resto sobra.
+![Ciclo de vida de un dato personal: decidir la finalidad, recoger lo mínimo, usar y proteger, y borrar o anonimizar antes de revisar de nuevo](../../../assets/diagramas/clases/43-17-1.svg)
 
-### El plan
+El ciclo recorre la vida de un dato. Sostiene que borrar forma parte del diseño y no es un accidente. Deja de valer si hay obligaciones legales que impiden borrar antes de un plazo; en ese caso se restringe el acceso y se anota la razón.
 
-El error de Héctor es tener citas y no pasos. Un plan no es una lista de temas, «memoria», «familia», «tiempo», sino la serie de afirmaciones que hay que establecer para que la tesis se sostenga.
+### Seguridad proporcionada
 
-Para su tesis hacen falta, al menos: mostrar que hay fechas precisas y sobre qué recaen; mostrar que lo relativo a Andrés carece de fecha y que la narradora lo advierte; argumentar que ese contraste produce credibilidad y no descuido; considerar la lectura de que la vaguedad es evasión; y sacar la consecuencia para la novela entera. Son cinco trabajos distintos, en un orden en que cada uno necesita el anterior.
+No hace falta un departamento de seguridad para hacer lo básico: contraseñas largas y distintas guardadas en un gestor, verificación en dos pasos cuando exista, acceso solo para quien lo necesita, copias de respaldo protegidas, actualización de programas, evitar enviar listas por correo y borrar archivos de trabajo cuando ya no sirven. Si usas un proveedor, revisa qué hace con los datos y firma lo que la ley exija.
 
-Una prueba: escribe la primera frase de cada sección y léelas seguidas. Deben formar un razonamiento. Si puedes cambiar el orden sin que se note, es un inventario.
+### Compartir y proveedores
 
-### La introducción y la conclusión
+Un servicio de correo o una tienda en línea tratan datos por tu cuenta. Debes saber quiénes son, qué hacen y dónde guardan la información, sobre todo si sale del país. Vender o regalar una lista a terceros, incluso a editoriales amigas, requiere una base clara; lo habitual y prudente es no hacerlo.
 
-La introducción presenta obra y edición, plantea el problema con algo concreto y enuncia la tesis. No empieces por la historia universal del asunto. «Desde la Antigüedad el ser humano ha recordado» aplaza todo y no dice nada falso ni útil. Empieza por la sopera.
+### Seudonimizar y anonimizar
 
-La conclusión no repite la introducción. Recoge lo establecido y responde a «¿y qué?»: qué cambia si la tesis es cierta, qué alcance tiene y qué deja abierto. No introduzcas en la última línea una idea nueva sin apoyo.
+**Seudonimizar** es reemplazar el nombre por un código y guardar la clave aparte. El dato sigue siendo personal para quien puede unirlo. **Anonimizar** es transformarlo para que la persona no pueda identificarse con medios razonables, y eso es más difícil de lo que parece.
 
-### El párrafo
+![Comparación entre un dato seudonimizado, que aún puede unirse a una persona con otra información, y uno anonimizado, que no permite identificarla](../../../assets/diagramas/clases/43-17-2.svg)
 
-![Ciclo de cuatro movimientos de un párrafo de ensayo: afirmación, evidencia, explicación del vínculo y paso al siguiente punto](../../../assets/diagramas/clases/43-17-2.svg)
+La comparación separa dos operaciones que se confunden. La conclusión que sostiene es que cambiar nombres por códigos no quita obligaciones. Deja de valer si se cree que anonimizado significa eternamente seguro: con nuevos datos disponibles, lo que era anónimo puede dejar de serlo.
 
-El ciclo describe un párrafo que trabaja: afirma, muestra, explica y enlaza. La conclusión que sostiene es que la explicación es parte imprescindible y la más omitida. Deja de valer como molde fijo. Hay párrafos de transición, de concesión o de contexto, y una prosa en que todos tienen la misma horma cansa.
+### Agregar para proteger
 
-La primera frase de un párrafo argumentativo suele ser una afirmación tuya, no un hecho de la trama ni una cita. «En la página 47 Andrés deja de sentarse a la mesa» resume. «Cuando llega a Andrés, la narradora renuncia a la precisión que acaba de exhibir» afirma algo que el pasaje demostrará.
+En informes usa totales y grupos, no filas de personas. Cuidado con los grupos pequeños: si «lectores mayores de 70 en una localidad que compraron poesía» es una sola persona, la cifra la delata. Define un mínimo, por ejemplo no mostrar grupos de menos de 10, y declara que es una convención propia.
 
-### Integrar las citas
+### Datos de lectura y compras
 
-Cada cita necesita tres cosas: una **introducción** que diga quién habla y en qué momento, la cita exacta con su **referencia** y una **explicación** que señale en qué palabras está la prueba.
+Algunas plataformas y aplicaciones registran qué se abre, cuánto se avanza y qué se subraya. Aunque esa información exista, no significa que debas usarla. Pregunta si el lector lo sabe, si le sorprendería y si el beneficio es para él o solo para ti. Usar el historial para sugerir un libro puede ser aceptable; deducir una crisis personal para venderle algo, no.
 
-Antes, ficticio:
+### Derechos de las personas
 
-> «La memoria es frágil. "Fue por entonces, no sabría decir el mes". Además la narradora recuerda la sopera».
+Según la ley aplicable, una persona puede pedir acceso a sus datos, corrección, eliminación, oposición a ciertos usos o portabilidad. Prepara un canal de contacto, una forma de verificar la identidad sin pedir más de lo necesario y un plazo interno de respuesta compatible con el legal. Registra cada solicitud y cómo se resolvió.
 
-Después:
+### Cuando algo sale mal
 
-> «Al llegar a su hermano, la narradora abandona el calendario: "Fue por entonces, no sabría decir el mes, cuando Andrés dejó de sentarse a la mesa" (p. 47). El inciso no calla la imprecisión, la declara, y lo hace con un condicional que la presenta como límite de lo que puede saberse».
+Un **incidente** es una pérdida, un acceso indebido o una divulgación de datos. Escribe de antemano quién actúa: contener, averiguar qué y a cuántos afectó, documentar, avisar a la autoridad y a las personas si la norma lo exige y en los plazos que fije, y corregir la causa. No ocultes el problema ni prometas lo que no sabes.
 
-Las citas cortas van integradas en tu sintaxis, entre comillas; las largas, en bloque aparte, según la norma de estilo que sigas. No alteres palabras. Una cita ocupa el espacio que puedas comentar: si citas ocho líneas y comentas una frase, sobran siete.
+### El inventario de datos
 
-### Notas al pie, epígrafes y títulos
+No puedes proteger lo que no sabes que tienes. Un **inventario** es una tabla con una fila por conjunto de datos: qué contiene, de quién, de dónde llegó, para qué se usa, quién puede verlo, dónde está, cuánto se conserva y qué proveedor interviene. Incluye lo que está en correos personales, hojas sueltas, teléfonos y carpetas compartidas. En el caso de Faro de Tinta, además de la hoja de 900 había una lista antigua de una feria en un cuaderno y una copia del boletín en el ordenador de una persona que ya no trabaja allí.
 
-El **título** de un ensayo trabaja. «La memoria en la novela» dice el tema; «Fechar la sopera: lo comprobable en *El libro de horas de Rosaura*» dice de qué obra se habla y por dónde entra el argumento. Un título ingenioso sin subtítulo informativo se pierde en cualquier catálogo.
+El inventario no necesita un programa especial. Una hoja mantenida al día vale más que un sistema que nadie actualiza.
 
-Las **notas** sirven para referencias y para precisiones que interrumpirían el razonamiento. Una buena regla es que el ensayo se entienda sin leer ninguna. Si una objeción importante vive en una nota, súbela al cuerpo; si una digresión no cabe en el cuerpo, pregúntate si merece existir.
+### Las bases de los distintos usos
 
-Un **epígrafe** crea una expectativa, como viste al estudiar los paratextos. Úsalo solo si luego dialogas con él y si has comprobado la cita en su fuente.
+Separa los usos, porque cada uno puede apoyarse en una razón distinta. Para enviar un libro comprado necesitas la dirección: está ligada a cumplir lo que la persona pidió. Para guardar la factura puede haber una obligación tributaria. Para enviarle novedades cada mes puede hacer falta su consentimiento. Mezclarlos lleva a errores, como borrar lo que la ley obliga a conservar o usar una dirección de envío para publicidad que nunca aceptó.
 
-### Parafrasear y resumir
+Escribe junto a cada uso la base que crees aplicable y marca como pendiente lo que necesite confirmación profesional.
 
-No todo se cita. La **paráfrasis** dice con tus palabras un pasaje concreto; el **resumen** condensa un tramo amplio. Ambos necesitan referencia y ambos deben ser fieles. Parafrasear cambiando dos palabras de la frase original es una mala práctica, aunque pongas la página: o citas o reformulas de verdad.
+### Medir sin vigilar
 
-Cuenta de la trama solo lo que el argumento necesite, en el momento en que lo necesite. Un párrafo entero de argumento al comienzo es casi siempre señal de que no has empezado.
+En analítica se puede aprender mucho con poco. Para saber si una campaña trae visitas basta contar visitas por origen; no necesitas seguir a cada persona por distintos sitios. Los parámetros de campaña identifican el envío, no a quien lo abrió. Algunos sistemas de correo registran aperturas con imágenes invisibles, y ciertas protecciones de privacidad, como la de Mail en iPhone, ocultan la dirección IP e impiden saber con certeza si se abrió. Es otra razón para no depender de medir conductas individuales.
 
-### Buscar y evaluar fuentes
+Antes de activar un rastreador o un píxel publicitario, pregunta qué datos envía a terceros y si tu país exige permiso previo. Si no lo necesitas, no lo instales.
 
-Empieza por una introducción o una historia literaria solvente para situarte y mira qué cita. Sigue por catálogos y bases académicas, probando el título de la obra, el nombre de su autora y los conceptos que manejas, en más de una lengua si puedes. Las bibliografías de los trabajos recientes te llevarán a los anteriores.
+### Los datos de autores y colaboradores
 
-Antes de apoyarte en una fuente, pregunta quién la firma, dónde se publicó, si pasó por algún tipo de revisión, cuándo y con qué evidencia argumenta. Que sea antigua no la invalida ni que sea reciente la acredita. Una entrada de blog puede ofrecer una buena idea, que citarás como lo que es; no debe sostener sola un dato.
+Una editorial también guarda datos de autores, traductores, correctoras y proveedores: documentos de identidad, cuentas bancarias, direcciones, contratos, a veces datos de salud por una ausencia. Se aplican los mismos principios y el acceso debe ser todavía más restringido. No los mezcles con las listas comerciales ni los compartas en hojas que ve todo el equipo. Borra o archiva lo que ya no sea necesario, respetando los plazos legales.
 
-Haz una ficha por fuente con la referencia completa, dos o tres ideas en tus palabras, las citas literales entre comillas y con página, y aparte lo que tú piensas. Esa separación, mantenida desde el primer día, es la que evita que meses después no sepas si una frase brillante era tuya.
+### Las opiniones y comentarios en formularios
 
-Si no encuentras nada sobre tu obra, algo habitual con autores poco estudiados, apóyate en trabajos sobre el procedimiento, el género o el problema, y di qué búsqueda hiciste.
+Los campos de texto libre son una puerta a datos que no pediste: alguien cuenta una enfermedad o una situación familiar para explicar por qué quiere un libro. No los uses para clasificar. Limita quién puede leerlos, no los copies a otras listas y bórralos cuando cumplan su función. Si no necesitas texto libre, no lo pongas.
 
-### La bibliografía como conversación
+### Cesiones entre editoriales y eventos
 
-La **bibliografía crítica** no es un adorno ni un tribunal. Sirve para saber qué se ha dicho, apoyarte, discrepar o usar un concepto. En tu texto debe verse qué hace cada fuente: «Genette distingue la frecuencia iterativa de la singulativa; la distinción permite ver que...», o «podría objetarse, siguiendo a tal autor, que...».
+En ferias y alianzas es común pedir datos para varias organizaciones a la vez. Di quién los recibirá, permite elegir por separado y no des por hecho que aceptar un sorteo significa aceptar publicidad de todos. Si compartes una lista para un evento común, acuerda por escrito para qué se usará y cuándo se borrará.
 
-Busca en catálogos de bibliotecas, bases de datos académicas y repertorios de tu institución. Lee lo que vas a citar: el resumen de un artículo o una cita copiada de otro trabajo no bastan. Si solo has podido ver una idea citada por un tercero, dilo en la referencia.
+### El diseño de un formulario
 
-Toda idea ajena que uses, aunque sea con tus palabras, lleva referencia. Lo contrario es plagio, también cuando es por descuido; anota desde el primer día de quién es cada apunte.
+Pon cada campo con su motivo a la vista, marca cuáles son obligatorios y por qué, usa casillas separadas y sin marcar para cada finalidad, escribe el aviso breve junto al botón y prueba el formulario con teclado y lector de pantalla. Confirma la suscripción con un correo que pida activarla: así evitas que alguien inscriba la dirección de otra persona. La experiencia de baja debe ser igual de sencilla.
 
-Elige una norma de citación, como las de la MLA, la APA o el manual de Chicago, o la que pida quien recibe el texto, y aplícala igual de principio a fin. Las ediciones de esos manuales cambian: comprueba la vigente.
+### Seguridad en el trabajo diario
 
-### El marco teórico dentro del ensayo
+La mayor parte de los incidentes pequeños vienen de hábitos: enviar un correo con todas las direcciones visibles, adjuntar la hoja equivocada, dejar un archivo en una carpeta pública, compartir una contraseña por mensaje. Reglas sencillas ayudan: usar el envío del proveedor y no el correo personal para campañas, revisar destinatarios antes de enviar, no descargar listas completas sin necesidad y cerrar el acceso de quien deja el equipo el mismo día.
 
-Si usas un concepto, defínelo en una o dos frases cuando lo necesites y aplícalo de inmediato. No escribas tres páginas de teoría y después tres de obra que no se hablan. La prueba de Teoría literaria: panorama sigue vigente: si al quitar el concepto el argumento no cambia, quítalo.
+### Evaluar antes de empezar algo nuevo
 
-Héctor puede usar la noción de narrador fiable de Narratología. La necesita, porque su tesis afirma que las fechas construyen fiabilidad.
+Antes de un proyecto que use datos de forma distinta, por ejemplo un sistema de recomendación propio, un club de lectura con perfiles o la combinación de compras y visitas, hazte preguntas por escrito. ¿Qué datos usa? ¿Quién podría resultar perjudicado y cómo? ¿Es esperable para la persona? ¿Hay una forma menos invasiva de lograr lo mismo? ¿Qué pasa si se filtra? ¿Puede alguien decir que no sin perder el servicio? Algunas normas exigen una evaluación formal cuando el riesgo es alto; verifica si la tuya lo hace.
 
-### La lectura alternativa
+Si la respuesta a la segunda pregunta incluye a menores o a personas vulnerables, detente y pide asesoría antes de seguir.
 
-Un ensayo se fortalece cuando muestra la mejor razón en contra. Para Héctor: la vaguedad sobre Andrés no es un límite de la memoria, sino una evasión; quien recuerda lo que costó una sopera recordaría el mes en que su hermano rompió con la casa. Es fuerte y no se despacha con un «sin embargo».
+### La asimetría entre lo que sabes y lo que la persona cree
 
-Puede responderse que el pasaje de la página 130 declara el criterio, fechar lo comprobable, y que la sopera tiene una cuenta que consultar. Puede concederse que una narradora que escoge qué comprobar también escoge, y que la evasión podría estar en no haber preguntado. La tesis sale más fina: la fiabilidad que las fechas construyen es la de los papeles, no la de la memoria.
+Una buena prueba es imaginar que lees en voz alta, ante la persona afectada, lo que haces con sus datos. Si explicas «guardamos tu correo para enviarte novedades», no hay sorpresa. Si tuvieras que decir «cruzamos lo que compraste con tus visitas para adivinar si estás pasando un mal momento», probablemente no querrías decirlo. Lo que no te atreves a explicar es una señal de que no deberías hacerlo, aunque una interpretación de la norma lo permitiera.
 
-### El estilo y la persona
+### Elegir proveedores
 
-Escribe claro. Los términos técnicos que ahorran explicación son bienvenidos; los que la sustituyen, no. Evita «es evidente», «sin duda», «como todos sabemos». La primera persona se acepta en muchas disciplinas y revistas para marcar una decisión propia; sigue las normas de tu destinatario.
+Antes de contratar un servicio de correo, de tienda o de encuestas, revisa qué datos guarda, dónde, cuánto tiempo, quién puede acceder, cómo se exportan y cómo se borran al terminar el contrato. Busca las condiciones de tratamiento y los acuerdos que la ley requiera entre quien decide y quien trata por encargo. Prefiere herramientas que permitan exportar y eliminar sin depender de soporte. Anota la fecha en que revisaste sus condiciones, porque cambian.
 
-El presente es el tiempo habitual para hablar de lo que ocurre en la obra. Distingue siempre autora, narradora y personaje: en el ensayo un desliz de ese tipo puede invalidar un párrafo entero.
+### Responder una solicitud
 
-### Verificar antes de entregar
+Cuando alguien pide sus datos o su borrado, sigue siempre el mismo camino. Registra la fecha, comprueba con un medio proporcionado que es quien dice ser, busca en todos los lugares del inventario, responde en el plazo que marque la ley y explica qué se hizo y qué se conserva por obligación. No pidas más datos de los necesarios para verificar: un documento de identidad completo para dar de baja un boletín es excesivo. Si no puedes atender algo, di por qué y cómo reclamar.
 
-La verificación es una tarea distinta de la corrección y conviene hacerla con los materiales delante. Para cada cita, abre el ejemplar en la página indicada y compara carácter por carácter, incluidas tildes, puntuación y cursivas. Comprueba que la edición de la bibliografía sea la que usaste: la paginación cambia entre ediciones y una referencia correcta para otra es una referencia falsa para quien la busque.
+### Borrar de verdad
 
-Para cada fuente, confirma nombres, título, año y lugar de publicación en el propio documento o en un catálogo. Revisa después la correspondencia en los dos sentidos: toda obra citada en el texto está en la bibliografía, y todo lo que figura en la bibliografía aparece usado, salvo que la norma pida distinguir obras consultadas.
+Eliminar una fila de una hoja no borra las copias: la exportación descargada, el respaldo, el correo reenviado o el cuaderno de la feria. El inventario permite localizarlas. Los respaldos suelen tener un ciclo propio; explica cuándo se sobrescriben. Y deja anotado que se atendió la solicitud sin conservar los datos borrados, salvo lo imprescindible para demostrarlo, como una fecha y un identificador.
 
-Por último, relee las frases que afirman algo sobre el mundo y no sobre la obra: fechas, recepción, biografía. Son las que se cuelan sin fuente porque suenan sabidas. Si no puedes respaldar una, quítala. Casi nunca el argumento la necesitaba.
+### Las cifras que se publican
 
-### La lectura por otra persona
+Cuando compartas resultados de lectores, encuestas o ventas, piensa en quién puede ser reconocido. Agrupa, redondea y no muestres casos individuales aunque sean anecdóticos y parezcan simpáticos. Si citas un comentario de un lector, pide permiso y quita detalles que lo identifiquen. La cita que parece anónima puede no serlo en un pueblo pequeño o en un grupo de amigos.
 
-Pide a alguien que lea el borrador y que, sin consultarte, escriba en dos líneas qué sostienes y cómo lo pruebas. Si su respuesta no se parece a la tuya, el problema está en el texto, no en su atención. Pídele además que marque el primer lugar donde se perdió. Esas dos informaciones valen más que una lista de opiniones sobre si le gustó, y puedes devolver el favor con las mismas dos preguntas.
+### Cultura interna
 
-### La revisión
+Una política funciona si las personas que manejan datos la conocen. Dedica una breve reunión a explicarla, muestra un caso, deja claro a quién preguntar y haz que avisar de un error no tenga castigo automático. La mayoría de los problemas se contienen cuando alguien se atreve a decir pronto que se equivocó.
 
-![Secuencia de revisión en tres rondas que van del argumento a los párrafos y por último a citas, referencias y lengua](../../../assets/diagramas/clases/43-17-3.svg)
+### Un ejemplo de reidentificación
 
-El recorrido va de lo grande a lo pequeño. Sostiene que corregir comas antes de arreglar el argumento es perder trabajo. La figura no vale como reparto estricto: verificarás alguna cita mientras escribes. Lo que conviene respetar es que cada ronda tenga un solo objetivo.
+Con datos inventados: un informe de un club de lectura muestra «mujeres, 60 a 70 años, barrio Norte, que compraron el libro sobre duelo: 1». Quien conoce el barrio puede saber quién es. Ninguna columna decía su nombre. La solución no es solo quitar la columna del barrio: se puede agrupar edades en tramos más amplios, juntar barrios, publicar solo totales o no publicar el cruce. Antes de compartir una tabla, mira las celdas pequeñas y pregunta quién podría reconocerse o ser reconocido en ellas.
 
-En la primera, escribe al margen qué hace cada párrafo en cinco palabras. Lo que no haga nada se va, por mucho que cueste. En la segunda, comprueba que cada cita esté introducida y explicada. En la tercera, coteja cada cita con el ejemplar, cada referencia con la fuente y lee en voz alta.
+Recuerda que combinar dos informes aparentemente inocentes puede revelar lo que ninguno muestra solo. Si publicas el total de compradores de un libro y el total sin un grupo, la resta delata al resto.
+
+### Cuando la persona cambia de opinión
+
+El consentimiento se puede retirar, y la retirada debe surtir efecto donde se usa el dato, no solo en la hoja principal. Si alguien se da de baja del boletín, comprueba que no siga en una campaña publicitaria, en una audiencia personalizada de una red social o en la lista de un proveedor. Guardar una lista de bajas con lo mínimo evita volver a escribirle por error cuando se importe una copia antigua. Explica en la política que conservas ese registro y por qué.
+
+### Regalos, sorteos y ofertas
+
+Los sorteos son una tentación para recoger muchos datos. Separa la participación de la publicidad, di quién organiza, cuánto duran los datos, cómo se elige y avisa al ganador, y qué pasa con el resto. Pide a los ganadores los datos de entrega solo cuando lo sean. Algunos países regulan los sorteos y concursos; revisa las reglas antes de anunciarlo.
+
+### Lo que no se soluciona con una política
+
+Un texto bien escrito no corrige una lista comprada, un formulario que pide lo que no necesita ni una contraseña compartida por todo el equipo. La política es la promesa; la práctica es el cumplimiento. Haz una revisión corta cada semestre: elige tres datos del inventario y comprueba que existen donde dice, que se borran cuando dice y que acceden quienes dice. Los desajustes que encuentres valen más que otra versión del texto.
+
+### El dato que se hereda
+
+Las editoriales cambian de personas, de programas y a veces de dueño. Los datos viajan con esos cambios y con ellos sus condiciones. Antes de migrar una lista a otro programa, limpia lo que ya no corresponde, documenta de dónde salió y qué permiso tenía cada dirección y no la mezcles con otra cuya procedencia desconoces. En una fusión o compra, las personas pueden tener derecho a saber que sus datos cambian de responsable; verifícalo. Lo que nadie puede explicar de dónde vino conviene no usarlo.
+
+### Escuchar sin recoger de más
+
+Para conocer a tus lectores no hace falta acumular perfiles. Puedes preguntar en una presentación, hacer una encuesta anónima y breve, conversar en una librería o mirar qué libros se piden juntos en totales agregados. Explica para qué preguntas y qué harás con las respuestas. La información que la gente ofrece con gusto suele ser más útil que la que se deduce sin que lo sepa.
+
+### Cuando hay un conflicto entre interés y respeto
+
+Habrá momentos en que una campaña más personalizada prometa más ventas y el respeto aconseje menos. Resuelve con criterios escritos de antemano: qué datos nunca se cruzan, qué grupos no se segmentan y quién puede aprobar una excepción. Si una decisión te exigiera ocultarla a la persona afectada, esa es la respuesta. La confianza tarda años en construirse y un solo episodio puede perderla, algo que ninguna métrica de la campaña mostrará a tiempo.
+
+### Las cookies y los rastreadores en tu sitio
+
+Un sitio puede guardar pequeños archivos o identificadores en el dispositivo de quien lo visita, para recordar un carrito, mantener una sesión o medir y anunciar. No todos tienen la misma razón de ser: los que permiten que la tienda funcione suelen tratarse distinto de los publicitarios o analíticos. En varios países se exige informar y, para algunos, pedir permiso antes de activarlos, con la posibilidad real de rechazar. Haz un listado de los que tu sitio usa, incluidos los que añaden vídeos o botones de terceros, y elimina los que no sabes para qué están.
+
+Un aviso que solo ofrece aceptar, o que esconde el rechazo, no da una elección. Aunque tu ley local sea menos exigente, ofrecer rechazar con la misma facilidad es una práctica respetuosa.
+
+### Las transferencias a otros países
+
+Muchos proveedores almacenan datos fuera del país. La norma aplicable puede exigir condiciones para ello, como garantías contractuales o que el destino cumpla ciertos requisitos. No basta con que el servicio sea popular. Anota dónde se guardan, qué garantías declara el proveedor y si tu ley pide algo más. Si no puedes averiguarlo, trátalo como un punto pendiente en el inventario.
+
+### Qué escribir cuando no sabes
+
+Una política honesta puede decir que un aspecto está en revisión y qué se hace mientras tanto. Lo que no puede es afirmar un cumplimiento que no has comprobado. Frases como «cumplimos con toda la normativa» no informan de nada y comprometen. Es preferible describir acciones concretas que la persona pueda entender y que tú puedas sostener si alguien pregunta.
+
+### Revisar la política cuando algo cambia
+
+Cambia la política cuando añadas un formulario, contrates un proveedor, empieces a medir algo nuevo o cambie la ley. Anota la fecha y resume qué se modificó. Si el cambio afecta a usos ya consentidos, informa a las personas y, cuando corresponda, pide permiso de nuevo. No lo cambies en silencio confiando en que nadie lo leerá. Conserva las versiones anteriores para poder saber qué se prometió a cada quien en el momento en que dio sus datos.
+
+### Una pregunta para cada dato
+
+Si tienes que resumir la clase en una sola práctica, que sea esta: ante cada dato, pregunta qué pasaría con la persona si mañana lo viera alguien que no debe. Si la respuesta es vergüenza, pérdida de empleo, violencia o un daño difícil de reparar, o no lo recojas o protégelo como algo muy delicado. Si la respuesta es «casi nada», igual necesita una finalidad y un plazo.
+
+### Designar a una persona responsable
+
+Aunque el equipo sea pequeño, alguien debe tener el encargo de mantener el inventario, atender solicitudes, revisar proveedores y convocar la revisión semestral. No significa que cargue sola con las consecuencias: la dirección responde por lo que la editorial hace. Significa que ninguna tarea queda sin dueño. Escribe su nombre en el procedimiento interno y quién la reemplaza cuando está ausente, con un canal que las personas puedan usar para escribir, distinto de una dirección personal. Algunas normas exigen nombrar un responsable formal en ciertos casos; verifica si es el tuyo.
+
+### Lo que se puede aprender sin datos personales
+
+Muchas decisiones editoriales se toman con totales: ejemplares por título, visitas por origen, asistentes a un taller. Antes de pedir un dato individual, comprueba si el total responde la pregunta. En la mayoría de los casos, sí. Es la forma más sencilla de cumplir, proteger y simplificar a la vez, y deja el trabajo analítico de las clases anteriores intacto.
+
+### Formar el hábito de dudar
+
+Cada vez que una herramienta nueva ofrezca «conocer mejor a tu audiencia», pregunta qué recoge, de quién y con qué permiso antes de activarla. La facilidad de instalarla no dice nada sobre si conviene. Un no a tiempo cuesta menos que retirar después una función de la que ya dependes, con datos acumulados que no sabes cómo justificar ni borrar. Anota la decisión y su motivo, para no repetir la discusión cuando el mismo ofrecimiento vuelva con otro nombre.
+
+También conviene revisar lo que ya está instalado. Las herramientas se quedan funcionando mucho después de que terminó la campaña que las justificó, y siguen recogiendo sin que nadie mire los resultados.
+
+### Las leyes cambian
+
+En Chile existe una ley de protección de datos vigente y una reforma aprobada, la Ley 21.719, cuya entrada en vigencia se aplazó; según una nota jurídica consultada el 2026-12-26, la Ley 21.855 la fijó en el 15 de octubre de 2027. No se revisó el texto oficial; verifica la fecha y las obligaciones antes de usar este dato. En otros países rigen otras normas; la europea suele aplicarse también a quienes están fuera de la Unión cuando tratan datos de personas en ella, en ciertas condiciones. Confirma siempre tu caso.
+
+### Inteligencia artificial y datos
+
+Antes de pegar una lista o un manuscrito con datos de personas en una herramienta de inteligencia artificial, comprueba qué hace con lo que recibe y si tienes permiso. Normalmente basta trabajar con datos inventados o agregados. Declara el uso.
 
 ## Ejemplo guiado
 
-### Caso 1: la introducción de Héctor
+### Caso: la hoja de 900
 
-Primer intento, ficticio:
+Ficticio.
 
-> «La memoria es un tema muy importante en la literatura de todos los tiempos. En esta novela la autora explora magistralmente los recuerdos de una mujer. En este trabajo analizaré la memoria, la familia y el paso del tiempo».
+**Antes.** Una columna de nombres, correos, teléfonos, fechas de nacimiento y notas como «le interesa la depresión».
 
-Nada se puede discutir y los tres temas anunciados no tienen relación. Segundo intento:
+**Paso 1: inventario.** Cada columna, su origen y su uso actual.
 
-> «La narradora de *El libro de horas de Rosaura* sabe que la sopera se rompió un miércoles tres de abril y no sabe en qué mes su hermano dejó de sentarse a la mesa. El desequilibrio podría tomarse por descuido o por evasión. Sostengo que organiza la credibilidad del relato: las fechas de lo menor muestran una voz que solo afirma lo que puede cotejar, y esa exigencia vuelve honesta, y más dolorosa, la falta de fecha en lo mayor. Después examinaré por qué esa honestidad tiene un límite: la narradora elige qué comprobar».
+**Paso 2: finalidad.** Boletín, talleres y pedidos.
 
-En cinco frases hay obra, problema concreto, tesis, plan y una reserva que anuncia complejidad.
+**Paso 3: decidir.** Correo para el boletín; dirección solo en pedidos; teléfono solo si un taller lo necesita; fecha de nacimiento, se elimina; notas sobre salud, se eliminan.
 
-### Caso 2: un párrafo del cuerpo
+**Paso 4: base y permiso.** Para quienes no hay prueba de haber aceptado publicidad, se consulta a un profesional sobre cómo proceder; no se asume el permiso.
 
-> «La precisión aparece pronto y sobre un objeto. "El tres de abril, miércoles, se rompió la sopera. Pagamos por otra lo que mi madre ganaba en cuatro días" (p. 12). La fecha trae el día de la semana, que ningún recuerdo exige, y la segunda frase traduce el precio a trabajo. Son datos de cuaderno de gastos. El lector aprende que esta voz tiene de dónde sacar lo que afirma, y que mide las cosas. Por eso, cuando más adelante la medida falte, no parecerá que la voz no sabe medir».
+**Paso 5: plazo y acceso.** Dos personas con acceso; revisión semestral.
 
-Afirmación, cita con referencia, explicación sobre palabras concretas y enlace con lo siguiente. Observa «datos de cuaderno de gastos»: es una inferencia sobre el efecto, no la afirmación de que exista tal cuaderno. Si el texto lo mencionara, habría que citarlo.
+**Paso 6: política.**
 
-### Caso 3: cortar la cita querida
+> «Pedimos tu correo para enviarte novedades una vez al mes. Puedes darte de baja desde cualquier envío. No vendemos ni cedemos la lista. La guardamos mientras estés suscrita. Para consultar, corregir o borrar tus datos, escríbenos a la dirección de contacto. Usamos un proveedor de correo que la almacena».
 
-Héctor tiene un pasaje hermosísimo sobre la luz de la cocina. No habla de fechas ni de comprobar. Intenta meterlo en la conclusión y la conclusión se desvía. Lo saca y lo guarda en un archivo aparte. El ensayo pierde un momento bonito y gana dirección. Que un pasaje sea bueno no lo hace pertinente.
+**Después.** La lista tiene menos columnas, menos riesgo y una persona responsable.
 
-### Caso 4: la nota de un evaluador
+### La versión completa de la página
 
-Sandra Arrieta, profesora en la ficción, devuelve el borrador con una sola observación: «En la segunda sección dices que la narradora es fiable y en la cuarta que elige qué recordar. ¿Las dos cosas?».
+La política final de Faro de Tinta tiene apartados cortos: quién es responsable y cómo contactarlo; qué datos se piden en el boletín, en los pedidos y en los talleres; para qué y con qué razón; quién los trata por encargo; si salen del país; cuánto tiempo se conservan; qué medidas se toman; qué puede pedir cada persona y cómo; qué pasa si hay un incidente; y fecha de la última revisión. Cabe en una página porque no promete lo que no hace.
 
-Héctor siente que le han encontrado una contradicción. No lo es, pero el texto no la ha resuelto. Distingue entonces dos afirmaciones que llamaba con la misma palabra: que lo que la narradora afirma como comprobado resiste en el interior del relato, y que la selección de lo que comprueba es suya y no es neutra. La primera habla de exactitud; la segunda, de atención. Reescribe la cuarta sección abriendo así: «Que no mienta sobre lo que fecha no significa que lo fechado sea lo que importaba».
+Antes de publicarla, Lucía la prueba con una persona ajena al equipo. Le pide que encuentre cómo darse de baja y para qué se usa su correo. Tarda en hallar el contacto, así que lo sube al principio. La prueba cuesta diez minutos y corrige un defecto que ninguna revisión interna había visto.
 
-El ensayo mejora en el punto donde parecía romperse. La observación de una lectora vale por lo que obliga a precisar, y la respuesta no fue defenderse en un mensaje, sino cambiar el texto para que la siguiente persona no necesite preguntar.
+Queda una tarea abierta que la página no oculta: confirmar con asesoría cómo tratar a quienes están en la lista antigua sin constancia de permiso. Hasta entonces, no se les envían novedades.
+
+### Caso breve: el concurso de relatos
+
+Ignacio Reyes, ficticio, organiza un concurso. Pide nombre, correo y texto. No pide documento de identidad hasta saber quién gana, y solo si las bases y la ley lo exigen. Informa que borrará los datos de quienes no ganen a los tres meses y que no publicará ningún texto sin permiso escrito.
 
 ## Práctica
 
-### Taller: del tema al ensayo
+### Taller: tu política de una página
 
-**Materiales.** Una obra leída completa, tus notas y al menos dos fuentes críticas o teóricas que hayas leído. Contador de palabras.
+**Materiales.** Inventario de formularios y listas, propios o inventados, sin datos reales de terceros en el entregable.
 
-**Tiempo.** Repartido en varias sesiones; calcula al menos diez horas.
+**Tiempo.** 120 minutos.
 
-1. **Observaciones (1 h).** Diez, con página.
-2. **Pregunta y tesis (1 h).** Tres tesis posibles; somete cada una a las tres condiciones.
-3. **Plan (1 h).** Primera frase de cada sección.
-4. **Fuentes (2 h).** Lee y ficha, con referencia completa.
-5. **Borrador (3 h).** Empieza por el cuerpo; la introducción, al final.
-6. **Objeción (30 min).** Pide a alguien que la formule.
-7. **Revisión (2 h).** Las tres rondas, en días distintos si puedes.
+1. **Inventario (25 min).** Dato, origen, uso, quién accede.
+2. **Finalidad y base (20 min).** Por cada uno.
+3. **Recorte (15 min).** Elimina lo innecesario.
+4. **Plazos (15 min).** Y qué pasa al vencer.
+5. **Seguridad (15 min).** Medidas concretas.
+6. **Redacción (20 min).** Una página.
+7. **Prueba (10 min).** Que alguien intente darse de baja y entender.
 
-**Entregables.** `ensayo-critico.md`, de unas 1.500 palabras, con bibliografía, y `verificacion-argumentos.md`.
+**Entregables.** `politica-datos.md` y el inventario.
 
-### La lista de verificación de argumentos
-
-Para cada sección: qué afirma, qué evidencia tiene, qué supuesto necesita, qué objeción admite y cómo contribuye a la tesis. Si una casilla queda vacía, hay trabajo pendiente.
+**Regla del taller.** No uses nombres, correos ni teléfonos reales en el entregable: inventa ejemplos. Si revisas una lista real, anota solo categorías y cantidades, nunca filas.
 
 ## Ejercicios
 
-### 1. Tema, pregunta, tesis
+En cada ejercicio responde desde la persona afectada antes que desde la editorial: qué esperaría que ocurriera con su información.
 
-Convierte «el amor», «la ciudad» y «la violencia» en preguntas y tesis sobre obras que conozcas.
+### 1. Recorte
 
-**Criterio de aceptación:** cada tesis es discutible, demostrable y precisa. **Pista:** parte de un detalle, no del concepto.
+Un formulario de boletín pide cinco campos. Deja los necesarios y justifica.
 
-### 2. Primeras frases
+**Criterio de aceptación:** cada campo con razón. **Solución comentada:** correo; nombre opcional.
 
-Escribe las primeras frases de cinco secciones de un ensayo posible.
+### 2. Casilla
 
-**Criterio:** leídas seguidas forman un argumento. **Solución comentada:** si empiezan todas con «también», hay acumulación.
+Corrige una casilla premarcada que mezcla condiciones y publicidad.
 
-### 3. Explicar la cita
+**Criterio:** dos decisiones separadas y sin marcar. **Pista:** el texto de cada una dice qué se acepta.
 
-Comenta en ochenta palabras el pasaje de la página 130.
+### 3. Reidentificación
 
-**Criterio:** señalas palabras concretas y su función. **Pista:** «pude comprobar», «lo cuento igual».
+Una tabla sin nombres con edad, comuna y libro. ¿Qué riesgo hay?
 
-### 4. Objeción fuerte
+**Criterio:** ejemplo concreto. **Solución comentada:** grupos de una persona.
 
-Formula la mejor objeción a la tesis de Héctor y respóndela.
+### 4. Plazo
 
-**Criterio:** la objeción usa un pasaje y la respuesta concede o precisa algo. **Pista:** ¿qué habría podido comprobar y no quiso?
+Fija plazo y destino para datos de un taller terminado.
 
-### 5. Paráfrasis honrada
+**Criterio:** plazo y excepción legal. **Pista:** pagos pueden conservarse más.
 
-Parafrasea una idea de una fuente y compárala con el original.
+### 5. Incidente
 
-**Criterio:** no comparte estructura de frase y lleva referencia. **Solución comentada:** escribe con el libro cerrado y coteja después.
+Se envió la lista en copia visible. Escribe las primeras acciones.
 
-### 6. Poda
-
-Reduce un texto tuyo en un cuarto sin perder argumento.
-
-**Criterio:** entregas ambas versiones y justificas tres cortes. **Pista:** empieza por resúmenes de trama y repeticiones.
-
-### 7. El mapa del ensayo
-
-Toma un ensayo propio o publicado y escribe al margen, en cinco palabras, qué hace cada párrafo.
-
-**Criterio de aceptación:** el listado permite reconstruir el argumento y señalas al menos un párrafo que no hace nada o repite a otro. **Pista:** si una etiqueta dice «habla de», no has identificado su función. **Solución comentada:** verbos como «establece», «objeta», «precisa» o «concluye» revelan la arquitectura; una serie de «describe» revela su falta.
+**Criterio:** contener, evaluar, documentar, avisar según la norma. **Pista:** no minimices sin saber.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Ensayo que recorre temas | No hay tesis | Formula la pregunta y responde |
-| Resumen del argumento con comentarios | La trama da el orden | Ordena por afirmaciones |
-| Citas sueltas | Se cree que hablan solas | Introduce, referencia y explica |
-| La teoría va por un lado y la obra por otro | Concepto sin función | Aplícalo en el mismo párrafo |
-| Objeción de paja o ausente | Miedo a perder | Pide la objeción a otro |
-| Conclusión que afirma más que el cuerpo | Entusiasmo final | Vuelve a lo demostrado |
-| Referencias reconstruidas de memoria | Falta de registro | Anota al leer y coteja |
-| Introducción y conclusión discrepan | La tesis cambió | Reescribe la introducción al final |
+| Pedir de todo «por si acaso» | Comodidad | Minimizar con finalidad |
+| Casilla premarcada | Buscar más suscritos | Acción voluntaria |
+| Baja escondida | Temor a perderlos | Enlace directo |
+| Sin nombre, sin problema | Confundir seudónimo | Revisar combinaciones |
+| Conservar para siempre | No decidir | Plazo y revisión |
+| Política copiada | Prisa | Describir lo que haces |
 
-El error decisivo es el segundo. Un ensayo que avanza siguiendo la trama parece ordenado porque la novela lo está. Pero el orden de la obra no es el orden de tu razonamiento. Si tu primera sección es «el comienzo» y la última «el final», comprueba que no estés contando.
+El error más dañino es publicar una política que no coincide con la práctica. El más común, no saber dónde están los datos.
 
 ## Autoevaluación
 
-**1. ¿Qué tres condiciones cumple una buena tesis?**
+**1. ¿Un correo es dato personal?**
 
 <details><summary>Respuesta</summary>
 
-Ser discutible, demostrable con la evidencia disponible y precisa.
+Sí, cuando permite identificar a una persona; muchas veces lo permite.
 
 </details>
 
-**2. ¿Por qué «la memoria en la novela» no es una tesis?**
+**2. ¿Qué significa minimizar?**
 
 <details><summary>Respuesta</summary>
 
-Es un tema: no afirma nada que se pueda discutir o probar.
+Recoger solo lo necesario para una finalidad declarada.
 
 </details>
 
-**3. ¿Qué tres cosas necesita una cita?**
+**3. ¿Seudonimizar es anonimizar?**
 
 <details><summary>Respuesta</summary>
 
-Introducción, referencia exacta y explicación de cómo apoya la afirmación.
+No. Si existe forma de volver a la persona, sigue siendo dato personal.
 
 </details>
 
-**4. ¿Cómo comprobarías que tu plan es un argumento?**
+**4. ¿Cómo debe ser la baja?**
 
 <details><summary>Respuesta</summary>
 
-Leyendo seguidas las primeras frases de cada sección: deben depender unas de otras y no poder intercambiarse sin perder sentido.
+Fácil, visible y sin obstáculos; al menos tanto como suscribirse.
 
 </details>
 
-**5. ¿Puedes citar un artículo del que solo leíste el resumen?**
+**5. ¿Qué haces ante un incidente?**
 
 <details><summary>Respuesta</summary>
 
-No como si lo hubieras leído. O lo lees, o declaras que accedes a la idea a través de otra fuente.
+Contener, averiguar alcance, documentar, avisar según la norma y corregir.
 
 </details>
 
-**6. ¿Qué aporta responder una objeción?**
+**6. ¿Puedes inferir salud a partir de compras para vender?**
 
 <details><summary>Respuesta</summary>
 
-Pone a prueba la tesis, obliga a precisarla y muestra al lector sus límites.
+No conviene hacerlo: es sensible, puede perjudicar y suele estar restringido.
 
 </details>
 
-**7. ¿Por qué no empezar la revisión por las erratas?**
+**7. ¿Qué incluye el aviso al recoger datos?**
 
 <details><summary>Respuesta</summary>
 
-Porque puedes pulir frases que después eliminarás al arreglar el argumento.
-
-</details>
-
-**8. En el ejemplo, ¿cómo cambia la tesis tras la objeción?**
-
-<details><summary>Respuesta</summary>
-
-Se precisa: las fechas construyen la fiabilidad de lo documentable, no de toda la memoria, y queda abierta la cuestión de qué eligió comprobar la narradora.
+Quién, qué, para qué, con quién, cuánto tiempo y cómo ejercer derechos.
 
 </details>
 
@@ -399,99 +441,89 @@ Se precisa: las fechas construyen la fiabilidad de lo documentable, no de toda l
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Ensayo crítico | critical essay | Texto que sostiene una tesis sobre obras con evidencia y razonamiento. |
-| Tema | topic | Terreno del que se habla, sin afirmar nada. |
-| Tesis | thesis statement | Respuesta discutible y demostrable a una pregunta. |
-| Evidencia textual | textual evidence | Pasajes o rasgos que respaldan una afirmación. |
-| Paráfrasis | paraphrase | Reformulación fiel de un pasaje con palabras propias. |
-| Referencia | citation, reference | Datos que permiten localizar una fuente y el lugar citado. |
-| Bibliografía | bibliography | Lista de las fuentes usadas o consultadas. |
-| Contraargumento | counterargument | Razón en contra de la tesis. |
-| Estilo de citación | citation style | Norma que fija la forma de las referencias. |
+| Dato personal | personal data | Información sobre persona identificada o identificable. |
+| Finalidad | purpose | Para qué se trata un dato. |
+| Consentimiento | consent | Aceptación libre e informada. |
+| Minimización de datos | data minimisation | Recoger solo lo necesario. |
+| Seudonimización | pseudonymisation | Reemplazar identidad por un código con clave. |
+| Anonimización | anonymisation | Impedir la identificación. |
+| Reidentificación | re-identification | Volver a saber de quién es un dato. |
+| Incidente de seguridad | data breach | Pérdida o acceso indebido. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `ensayo-critico.md`: un ensayo de unas mil quinientas palabras con tesis, citas, bibliografía y lista de verificación de argumentos.
+**Artefacto:** política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege.
 
 Lista de verificación:
 
-- Obra y edición identificadas.
-- Tesis en una frase, discutible y demostrable.
-- Cada sección con una función en el argumento.
-- Citas introducidas, referenciadas, explicadas y cotejadas.
-- Una lectura alternativa respondida.
-- Bibliografía leída y con formato coherente.
-- Ideas ajenas atribuidas.
-- Declaración de uso de IA si corresponde.
+- Datos, finalidad y base.
+- Plazo por tipo.
+- Medidas de protección.
+- Proveedores y destinos.
+- Derechos y contacto.
+- Baja sencilla.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Tesis | Tema o evidencia imposible | Clara y apoyada | Se precisa a la luz de la objeción |
-| Argumento | Inventario o resumen | Secuencia razonada | Cada paso necesario y graduado |
-| Uso de fuentes | Adorno o sin referencia | Correctas y atribuidas | En diálogo, con aportación propia visible |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Texto genérico sin relación con la práctica |
+| Suficiente | Cubre los cuatro elementos con claridad |
+| Sólido | Además, inventario, plazos aplicables, incidente y prueba con una persona |
 
 ## Límites
 
-La clase enseña una forma extendida de ensayo argumentativo en contextos académicos y culturales. No es la única: hay ensayo creativo, crítica fragmentaria y tradiciones que organizan el razonamiento de otro modo. Las exigencias de una revista, una universidad o una editorial priman sobre estas orientaciones.
+Una política no reemplaza el cumplimiento ni la asesoría. Las obligaciones varían por país, tipo de dato y actividad. Las reglas de cookies y publicidad son un tema aparte que también hay que revisar. La accesibilidad importa: que el aviso y la baja se puedan usar con lector de pantalla y teclado.
 
-No cubre la investigación de archivo ni el proceso de evaluación y publicación académica.
+El respeto a las personas va más allá de la ley: aunque algo sea legal, puede ser inoportuno. No publiques datos de autores ni lectores sin permiso.
 
-Un asistente de inteligencia artificial puede producir ensayos fluidos con referencias falsas. Si las normas permiten usarlo, limítalo a tareas que puedas verificar, no le pidas la bibliografía sin comprobar cada entrada en un catálogo, coteja las citas en la obra y declara qué hizo. Entregar como propio un texto generado puede infringir las normas de tu institución.
+### ¿Una editorial pequeña está obligada?
 
-Sobre derechos, cita lo que el análisis necesite; el alcance de la cita lícita depende de la ley aplicable y esto no es asesoría legal. Para la accesibilidad, usa encabezados reales en el documento y describe cualquier figura.
+Muchas leyes no excluyen a las pequeñas, aunque algunas modulan obligaciones. Verifícalo.
 
-### ¿Tengo que haber leído toda la bibliografía sobre la obra?
+### ¿Puedo guardar los datos por si vuelven a comprar?
 
-No es posible en muchos casos. Sí conviene buscar con método, leer lo más pertinente y decir el alcance de la búsqueda. No afirmes que «nadie ha señalado» algo sin haber mirado mucho.
+No como razón genérica. Define una finalidad y un plazo concretos, conforme a la norma aplicable.
 
-### ¿Y si al escribir descubro que mi tesis es falsa?
+### ¿Basta con un enlace a la política en el pie?
 
-Cámbiala. Las observaciones siguen sirviendo, y a menudo la razón por la que falló es la mejor tesis nueva.
+Ayuda, pero lo esencial debe estar junto al formulario, en el momento en que la persona decide.
 
-### ¿Cuántas citas debe llevar un ensayo?
+### ¿Sirve una plantilla de política?
 
-Las que el argumento necesite. No hay proporción correcta. Un ensayo sobre un poema citará casi cada verso; uno sobre una estructura narrativa puede apoyarse en resúmenes precisos y en pocas frases. La señal de exceso es que, al quitar tus palabras, quede una antología; la de defecto, que un lector no pueda comprobar nada de lo que dices.
+Sirve como lista de temas, no como respuesta. Sustituye cada frase por lo que tu editorial hace de verdad y elimina lo que no ocurre.
 
-### ¿Se puede escribir un ensayo sobre una obra que no me gusta?
+### ¿Cada cuánto debo revisar los plazos?
 
-Sí, y puede ser muy bueno. La distancia ayuda a mirar la construcción. Cuida dos cosas: que la tesis sea sobre lo que la obra hace y no sobre tu fastidio, y que cuentes en su favor lo que tiene a favor. Si al final valoras, declara el criterio.
+Al menos en cada revisión semestral del inventario, y siempre que termine un taller, un concurso o una campaña. Así el borrado ocurre cuando toca y no cuando alguien se acuerda.
 
-### ¿Cuándo está terminado un ensayo?
+### ¿Qué hago si un proveedor no permite borrar?
 
-Cuando cada afirmación tiene apoyo, la objeción principal tiene respuesta y los cambios que te quedan son de gusto. Siempre se podría leer una fuente más o afinar una frase. Fija una fecha, haz las tres rondas y entrégalo declarando lo que dejas fuera. Un texto que reconoce su alcance está más acabado que uno que intenta decirlo todo.
+Regístralo como riesgo, pide la eliminación por escrito y valora cambiar de servicio. No prometas en tu política lo que no puedes cumplir.
 
-### ¿Puedo publicar un ensayo que escribí para un curso?
+### ¿Puedo usar datos de compras antiguos para publicidad nueva?
 
-Sí en principio, pero revisa las normas de la institución y de la publicación, las citas de obras protegidas y si el texto se entiende fuera de la asignatura. Lo que un profesor daba por sabido habrá que explicarlo. Si alguien te ayudó de forma sustancial, reconócelo.
-
-### ¿Y si la norma de citación me confunde?
-
-Haz un modelo para cada tipo de fuente que uses, libro, capítulo, artículo y página en línea, comprobado en el manual o en la guía de tu destinatario, y cópialo. Lo que no puede faltar, sea cual sea la norma, es que otra persona encuentre exactamente lo que consultaste y el lugar del que tomaste cada cosa. Los gestores de referencias ahorran tiempo y arrastran errores de los catálogos, de modo que revisa cada entrada que generen antes de darla por buena.
-
-Haz esa revisión antes de la última lectura en voz alta, porque corregir una referencia puede obligarte a rehacer la frase que la presenta.
+Depende de cómo se recogieron y de la norma aplicable. Ante la duda, pide permiso.
 
 ## Fuentes
 
-- Umberto Eco, *Cómo se hace una tesis*, 1977. Qué respalda: la delimitación del tema, el fichado de fuentes y la cita honrada (sugerida, no consultada en esta versión).
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *The Craft of Research*. Qué respalda: la relación entre pregunta, tesis, razones y evidencia (sugerida, no consultada en esta versión).
-- Gerald Graff y Cathy Birkenstein, *They Say / I Say*. Qué respalda: el ensayo como respuesta a lo que otros sostienen (sugerida, no consultada en esta versión).
-- Modern Language Association, *MLA Handbook*. Qué respalda: una norma de citación usada en estudios literarios (sugerida, no consultada en esta versión).
-- *The Chicago Manual of Style*. Qué respalda: otra norma de referencias y edición (sugerida, no consultada en esta versión).
-- Daniel Cassany, *La cocina de la escritura*. Qué respalda: la planificación y revisión por etapas en español (sugerida, no consultada en esta versión).
+- Legislación de protección de datos personales de tu país y su autoridad competente (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2016/679, artículo 5, principios relativos al tratamiento (sugerida, no consultada en su texto oficial).
+- Ley 21.719 y Ley 21.855 de Chile, en la Biblioteca del Congreso Nacional (sugerida, no consultada en esta versión).
+- Cuatrecasas, nota jurídica sobre la Ley 21.855 y el aplazamiento de la entrada en vigencia de la Ley 21.719: fecha del 15 de octubre de 2027 (fuente secundaria, no oficial, consultada el 2026-12-26).
+- Apple, guía de usuario de iPhone sobre Protección de la privacidad en Mail: oculta la dirección IP y si se abrió un mensaje (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Esta clase reúne Retórica, argumentación y falacias, Narratología y los marcos del bloque, y se relaciona con Artículos, ensayo y no ficción, donde la forma ensayística se amplía.
+Se une a Ética, sostenibilidad y responsabilidad editorial, a Analítica web y de campañas y a la Psicología del lector.
 
-El siguiente paso es el Proyecto: lectura crítica de una obra con marco teórico. Tendrás más extensión y una exigencia nueva: justificar por qué ese marco y no otro, discutir una lectura alternativa y declarar los límites. Guarda tu plan, tus fichas y tu lista de verificación; son el punto de partida.
+La siguiente clase, Proyecto: informe de analítica de un catálogo, reúne todo lo anterior y exige tratar los datos como aquí: con fuente, finalidad y límites.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.16](../../43/16/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.18 →](../../43/18/README.md)**
+**[← Clase 43.16](../../43/16/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.18 →](../../43/18/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,362 +1,135 @@
 {
  "parte": 35,
- "resumen": "Aprendes a pasar un texto al oído: adaptarlo, narrarlo, grabarlo, entregarlo con estándares técnicos y publicarlo respetando derechos, accesibilidad y costos.",
+ "resumen": "Comprender cómo leen, sienten, deciden y abandonan los lectores, y usar esa comprensión para editar, publicar y estudiar a un público con método y ética.",
  "trata": [
-  "Este bloque trata del libro que se escucha. Un audiolibro no es un texto leído en voz alta sin más: es una obra distinta, con ritmo, silencios y recursos propios, que se produce con voz, estudio, edición y entrega técnica. El bloque recorre todo ese proceso para que puedas producir, dirigir o contratar un audiolibro con criterio.",
-  "La primera mitad se ocupa del medio y de la preparación. Revisa la historia y el mercado del audiolibro, enseña a adaptar un texto para el oído, a narrar con voz, interpretación y ritmo, a dirigir una narración y a preparar el guion de grabación. Cada clase muestra qué decisiones se toman antes de encender el micrófono y por qué importan.",
-  "La segunda mitad cubre la producción y la vida comercial. Trata el estudio y la acústica, la grabación, la edición y la masterización, los estándares de entrega, los metadatos, el podcast narrativo y la ficción sonora, el radioteatro, las voces sintéticas, los contratos con narradores, los costos, la accesibilidad y el marketing.",
-  "El bloque no te vuelve ingeniero de sonido ni actor. Te da el mapa completo para entender qué hace cada persona del equipo, qué se puede verificar en un archivo de audio y qué decisiones son artísticas, técnicas, legales o económicas. Termina con un capítulo de audiolibro producido y entregable."
+  "Este bloque estudia al lector como persona y como destinatario de un libro. Parte de lo que ocurre cuando alguien lee, es decir, cómo se decodifican las palabras, cómo se sostiene la atención, cómo se recuerda y cómo se comprende. Sobre esa base explica la emoción, la empatía y la motivación, y por qué algunas personas leen toda la vida y otras dejan de hacerlo.",
+  "La primera mitad recorre las etapas de la vida lectora: infancia, adolescencia y adultez, y las diferencias de cada una. Incluye la neurodiversidad, porque leer no es una experiencia idéntica para todos, y las decisiones de edición pueden facilitar o dificultar la lectura. También se mira el momento más práctico de la relación libro y lector: la decisión de compra, apoyada en portada, título y sinopsis.",
+  "La segunda mitad trata de la lectura como hecho social y cultural: gustos, identidad, comunidades, reseñas, recomendaciones, bibliotecas, escuelas y mediación. Se estudia el cansancio y el abandono de lectura, y la manera en que las pantallas modifican la atención y la costumbre de leer.",
+  "El bloque cierra con herramientas de investigación: encuestas, perfiles de lector, personas objetivo, pruebas con lectores y grupos de enfoque. El proyecto final consiste en estudiar al lector de un título concreto con método, con límites claros y con respeto por las personas que participan.",
+  "Es un bloque de comprensión y de método, no de manipulación. Su fin es editar mejor y servir al lector, no inducirlo a comprar. Las conclusiones de la psicología de la lectura se presentan con su grado de certeza real, porque muchos hallazgos son matizados o discutidos."
  ],
  "lugar": [
-  "Este bloque viene después de Corrección y edición profesional (parte 19), porque un texto destinado a la narración debe estar limpio antes de grabarse; un error de texto grabado es caro de corregir. Se apoya también en Digital publishing, EPUB y accesibilidad (parte 26), donde se trata la accesibilidad del libro digital, y en IA aplicada al ecosistema editorial (parte 32), que introduce la voz sintética y su uso responsable.",
-  "Da por sabido que entiendes el recorrido editorial de un libro y que conoces nociones de metadatos y de derechos. No pide formación en sonido; las ideas técnicas se explican con ejemplos y comprobaciones que se hacen con programas de edición de uso común.",
-  "Habilita Metadatos, identificadores y descubribilidad (parte 27) aplicados al audio, Propiedad intelectual y derechos (parte 36) con los derechos de grabación y de interpretación, Marketing del libro y comunidad (parte 40) para la promoción del audiolibro, y Adaptación, transmedia y narrativa multiformato (parte 44), donde el audio es un formato más de una obra."
+  "Este bloque retoma Fundamentos de lectura y escucha y Lectura crítica y comprensión, donde se estudió cómo leer. Aquí el foco cambia: ya no se trata de cómo lees tú, sino de cómo leen otras personas y qué implica para quien produce libros. Se da por sabido un manejo básico de lectura y de escritura de informes.",
+  "Prepara directamente Marketing del libro y comunidad, donde el conocimiento del lector guía la comunicación, y Datos, analítica y economía editorial, que cuantifica comportamientos. También ayuda a Audiolibro y oralidad, a Edición educativa, técnica y especializada y a Ética, sostenibilidad y responsabilidad editorial, porque el trato respetuoso al lector es un tema ético.",
+  "Va después de Investigación y documentación, de la cual toma las técnicas de búsqueda y de registro de fuentes. Es el lugar natural para consolidar una mirada centrada en el lector antes de entrar a las partes comerciales."
  ],
- "prerrequisitos": [
-  19,
-  26,
-  32
- ],
+ "prerrequisitos": [1, 5, 34],
  "antes": [
-  "Necesitas un texto propio o libre de derechos de unas dos o tres páginas para usar como material de práctica, unos auriculares cerrados y una forma de grabar y editar audio. Basta un teléfono o un micrófono sencillo y un editor gratuito; el bloque explica cómo mejorar el entorno sin gastar. Reserva un espacio silencioso, como un armario con ropa colgada, para las pruebas.",
-  "Adquiere tres hábitos: escuchar siempre con auriculares antes de dar por buena una grabación, guardar el archivo original sin procesar antes de editar y fechar cada versión. Usa las plantillas del repositorio para el guion de grabación y para el contrato con el narrador. Si usas voz sintética o IA en cualquier fase, regístralo con la plantilla de declaración de uso de IA y confirma el permiso sobre la voz empleada."
+  "Necesitas curiosidad por observar a otras personas leer, un cuaderno de campo y disposición a hacer preguntas sin juzgar las respuestas. Prepara una carpeta con tu ficha de lector de la primera parte del programa, porque servirá como ejemplo de perfil. Para el proyecto final conviene contar con un título real o simulado y con acceso a unas pocas personas que quieran conversar sobre sus lecturas.",
+  "Usa las plantillas del programa para la guía de entrevista, el consentimiento informado y la ficha de perfil. Si empleas inteligencia artificial para resumir artículos, generar preguntas o simular lectores, decláralo en tu bitácora y recuerda que un lector simulado no reemplaza a uno real: sirve para ensayar preguntas, no para obtener datos. No registres datos personales de participantes sin su permiso."
  ],
  "fases": [
-  {
-   "nombre": "El medio, el texto y la voz",
-   "desde": 1,
-   "hasta": 6,
-   "color": "amber"
-  },
-  {
-   "nombre": "Producción técnica y entrega",
-   "desde": 7,
-   "hasta": 10,
-   "color": "blue"
-  },
-  {
-   "nombre": "Formatos, voces y derechos",
-   "desde": 11,
-   "hasta": 14,
-   "color": "green"
-  },
-  {
-   "nombre": "Negocio, accesibilidad y proyecto",
-   "desde": 15,
-   "hasta": 18,
-   "color": "violet"
-  }
+  {"nombre": "Mente lectora: atención, emoción y motivación", "desde": 1, "hasta": 4, "color": "amber"},
+  {"nombre": "Etapas de la vida y diversidad de lectores", "desde": 5, "hasta": 8, "color": "blue"},
+  {"nombre": "Decisión, gusto y vida social de la lectura", "desde": 9, "hasta": 14, "color": "green"},
+  {"nombre": "Investigación de lectores y proyecto", "desde": 15, "hasta": 18, "color": "violet"}
  ],
  "clases": [
-  {
-   "t": "Historia del audiolibro",
-   "d": "¿De dónde viene el libro que se escucha? La clase recorre la tradición oral, la lectura en voz alta, las grabaciones para personas ciegas, los discos y casetes, el paso al formato digital y el crecimiento en plataformas. El hilo central es que cada soporte cambió quién escuchaba, dónde y cuánto duraba una obra. Un ejemplo: las lecturas para personas con discapacidad visual mostraron que escuchar es una forma plena de leer. Lo que cuesta es no tomar el audiolibro como invento reciente. Se conecta con Mercado y plataformas de audiolibros e Historia del libro y de la edición (parte 41).",
-   "e": "Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno."
-  },
-  {
-   "t": "Mercado y plataformas de audiolibros",
-   "d": "¿Cómo llega un audiolibro al oyente? La clase describe los canales: tiendas, suscripciones, bibliotecas, plataformas propias y venta directa, y cómo se reparte el ingreso en cada modelo. Verás qué géneros y duraciones suelen funcionar y por qué un catálogo en español tiene condiciones distintas de uno en inglés. Las políticas y porcentajes de cada plataforma cambian, hay que verificar su vigencia. Un ejemplo es comparar si un título conviene en exclusiva o en varios canales. Prepara Costos y modelos de negocio y Metadatos y archivos de audio.",
-   "e": "Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta."
-  },
-  {
-   "t": "Adaptar un texto para el oído",
-   "d": "Lo que se lee bien no siempre se escucha bien. La clase muestra cómo preparar el texto: frases largas con incisos que el oído pierde, notas al pie, tablas, listas e imágenes que no se pueden oír, y cifras o siglas difíciles de pronunciar. Un ejemplo: una nota al pie se convierte en una frase integrada o se omite con acuerdo del autor. Lo difícil es respetar la obra al cambiarla. Conviene tener el permiso del titular. Enlaza con Guion de grabación y preparación del texto y con Accesibilidad en audio.",
-   "e": "Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor."
-  },
-  {
-   "t": "Narración: voz, interpretación y ritmo",
-   "d": "¿Qué hace buena a una narración? La clase trata respiración, dicción, volumen, pausas, tono y los límites entre narrar e interpretar. Un narrador de novela distingue personajes sin caricaturizarlos; uno de no ficción busca claridad y calidez. Ejemplo: leer un diálogo con dos cambios sutiles de timbre en lugar de voces exageradas. Lo que cuesta es sostener la energía durante horas sin vicios de entonación. Practicarás con un pasaje y compararás grabaciones. Se enlaza con Dirigir una narración y con Oratoria y entrevista (parte 18).",
-   "e": "Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo."
-  },
-  {
-   "t": "Dirigir una narración",
-   "d": "El director de audiolibro cuida que el resultado sirva a la obra. La clase explica su papel: preparar al narrador, escuchar tomas, señalar errores de lectura, de pronunciación y de continuidad, y decidir cuándo repetir. Ejemplo: detectar que un personaje cambió de tono sin motivo entre dos sesiones y repetir el pasaje. Cuesta dar indicaciones claras sin imponer una interpretación. Se trabaja con una hoja de seguimiento. Depende de Narración: voz, interpretación y ritmo y de Guion de grabación y preparación del texto.",
-   "e": "Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales."
-  },
-  {
-   "t": "Guion de grabación y preparación del texto",
-   "d": "Antes de grabar se prepara un guion que anticipa problemas. La clase enseña a marcar el texto con pausas, énfasis y pronunciaciones, a elaborar una lista de nombres propios y términos extranjeros, a definir voces de personajes y a dividir el trabajo en sesiones. Ejemplo: consultar cómo se pronuncia un topónimo antes de grabar cuatro horas. Lo habitual es descubrir las dudas en plena sesión. Se une con Adaptar un texto para el oído y con Estudio, equipo y acústica.",
-   "e": "Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones."
-  },
-  {
-   "t": "Estudio, equipo y acústica",
-   "d": "El sonido de una grabación depende más del espacio que del micrófono. La clase explica cómo el eco, el ruido de fondo y las reflexiones deterioran la voz, y cómo reducirlos con materiales blandos y buena ubicación. Verás qué hace un micrófono, una interfaz de audio y un filtro antipop, y cuándo vale la pena invertir. Un ejemplo: grabar en un armario cubierto con mantas puede superar a una sala vacía con mejor micrófono. Lo que cuesta es oír el defecto sin prueba. Prepara Grabación, edición y masterización.",
-   "e": "Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después."
-  },
-  {
-   "t": "Grabación, edición y masterización",
-   "d": "Tres etapas con objetivos distintos. En la grabación se capta una voz limpia y a nivel adecuado; en la edición se eliminan errores, respiraciones excesivas y ruidos y se unen tomas; en la masterización se ajusta el volumen y la uniformidad para cumplir la entrega. Ejemplo: un capítulo con sesiones en días distintos exige igualar timbre y nivel. Lo difícil es no sobreprocesar la voz. Se verifica con medidores y con escucha. Se apoya en Estudio, equipo y acústica y alimenta Estándares técnicos de entrega (ACX y otros).",
-   "e": "Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados."
-  },
-  {
-   "t": "Estándares técnicos de entrega (ACX y otros)",
-   "d": "Las plataformas exigen parámetros técnicos para aceptar un archivo: formato, nivel de volumen, ruido de fondo, silencios al inicio y fin, y estructura de capítulos. La clase explica qué mide cada requisito y cómo comprobarlo con un analizador. ACX es un caso conocido, pero las especificaciones cambian y hay que verificarlas en la fuente oficial. Ejemplo: un archivo rechazado por ruido de fondo se corrige con mejor registro, no con más filtros. Se conecta con Grabación, edición y masterización y con Metadatos y archivos de audio.",
-   "e": "Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha."
-  },
-  {
-   "t": "Metadatos y archivos de audio",
-   "d": "Un audiolibro necesita datos que lo identifiquen y lo hagan encontrable: título, autoría, narración, duración, idioma, sinopsis, materia y portada con medidas propias. La clase explica cómo se incrustan en el archivo y cómo se declaran a las plataformas, y cómo se nombran y organizan los capítulos. Un error de narrador mal escrito dificulta la búsqueda del oyente. Se relaciona con Metadatos, identificadores y descubribilidad (parte 27) y con Estándares técnicos de entrega (ACX y otros).",
-   "e": "Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo."
-  },
-  {
-   "t": "Podcast narrativo y ficción sonora",
-   "d": "El podcast narrativo cuenta con voz, música y efectos una historia o una investigación, y la ficción sonora crea mundos solo con sonido. La clase analiza guion, estructura en episodios, uso del silencio, música y mezcla, y las diferencias con un audiolibro. Ejemplo: en una escena de ficción sonora, el sonido de una puerta puede sustituir una descripción entera. Lo difícil es no saturar. Se usa material sonoro con licencia y se cita su origen. Se conecta con Radioteatro y dramatización y con Adaptación, transmedia y narrativa multiformato (parte 44).",
-   "e": "Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias."
-  },
-  {
-   "t": "Radioteatro y dramatización",
-   "d": "El radioteatro dramatiza una obra con reparto, narración mínima y recursos sonoros. La clase explica cómo adaptar un relato a diálogos, cómo se diferencian personajes solo por la voz, cómo se dirige un reparto y cómo se mezclan efectos y música sin tapar las palabras. Ejemplo: convertir un cuento corto en una escena con tres voces y un ambiente. Cuesta mantener claro quién habla. Se basa en Dirigir una narración y se vincula con Guion, dramaturgia y escritura audiovisual (parte 45).",
-   "e": "Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba."
-  },
-  {
-   "t": "Voces sintéticas: ventajas, riesgos y ética",
-   "d": "Una voz sintética genera locución a partir de texto y puede abaratar y acelerar una producción. La clase examina qué logra y qué no: errores de entonación, falta de interpretación, pronunciaciones erróneas. Trata también el consentimiento y la compensación cuando se clona la voz de una persona, el aviso al oyente de que la voz es sintética y las reglas de cada plataforma, que cambian. Ejemplo: decidir si usar voz sintética para una guía técnica pero no para una novela. Se apoya en IA aplicada al ecosistema editorial (parte 32).",
-   "e": "Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido."
-  },
-  {
-   "t": "Derechos de audio y contratos con narradores",
-   "d": "Un audiolibro involucra derechos del texto, de la grabación y de la interpretación. La clase explica qué se debe pedir al titular del libro, qué cede o conserva el narrador, y qué modelos de pago existen: tarifa fija, reparto de regalías o mixto. Ejemplo: un contrato que no aclare si la grabación sirve para otras plataformas genera conflictos. Los contratos y leyes dependen de la jurisdicción y esto no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 36) y con Costos y modelos de negocio.",
-   "e": "Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional."
-  },
-  {
-   "t": "Costos y modelos de negocio",
-   "d": "Producir un audiolibro cuesta tiempo de narración, dirección, edición y masterización, y su retorno depende del canal. La clase enseña a elaborar un presupuesto por hora terminada, a calcular cuánto debe venderse para recuperar la inversión y a comparar tarifa fija con reparto de regalías. Ejemplo: un libro de cincuenta mil palabras supone muchas horas de trabajo detrás de pocas horas de audio. Lo difícil es estimar demanda. Las condiciones de las plataformas cambian y se verifican. Se apoya en Mercado y plataformas de audiolibros.",
-   "e": "Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos."
-  },
-  {
-   "t": "Accesibilidad en audio",
-   "d": "El audio amplía la lectura para personas ciegas, con baja visión, dislexia o dificultades de lectura, pero también tiene barreras: personas sordas o con problemas de audición requieren transcripción. La clase trata navegación por capítulos, velocidad de reproducción, descripción de elementos no verbales y la oferta de transcripciones o texto alternativo. Ejemplo: anunciar verbalmente el contenido de una tabla que no puede leerse. Lo habitual es pensar la accesibilidad al final. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 26).",
-   "e": "Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas."
-  },
-  {
-   "t": "Marketing de audiolibros",
-   "d": "¿Cómo se da a conocer un audiolibro? La clase trata el uso de muestras de audio, la ficha en plataformas, el trabajo con el narrador como parte de la promoción, las reseñas, las listas y la combinación con el libro impreso o digital. Ejemplo: una muestra de dos minutos del pasaje más intenso suele decir más que una descripción. Se evita la manipulación de reseñas. Cuesta medir qué acciones funcionan. Se vincula con Marketing del libro y comunidad (parte 40) y con Metadatos y archivos de audio.",
-   "e": "Plan de promoción de un audiolibro con muestra de audio, calendario y medición."
-  },
-  {
-   "t": "Proyecto: capítulo de audiolibro producido",
-   "d": "Es la integración del bloque. Entregas un capítulo de audiolibro terminado, de entre cinco y diez minutos, a partir de un texto con permiso. Incluye texto adaptado, guion de grabación con pronunciaciones, grabación original, archivo editado y masterizado, informe de verificación técnica, hoja de metadatos y declaración del uso de IA. Criterio de aceptación: el archivo cumple los requisitos técnicos elegidos y una persona ajena entiende el capítulo sin ver el texto. Reúne Adaptar un texto para el oído, Grabación, edición y masterización y Estándares técnicos de entrega (ACX y otros).",
-   "e": "Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA."
-  }
+  {"t": "Cognición de la lectura", "d": "¿Qué ocurre en la mente cuando se lee? La clase explica de forma sencilla los procesos de reconocer letras y palabras, acceder al significado y construir una representación del texto. Ejemplo: reconocemos «casa» al instante, sin deletrearla. Cuesta recordar que leer no es natural como hablar: se aprende. La neurociencia ofrece modelos, pero no todos son concluyentes. Prepara Atención, memoria y comprensión y retoma lo visto en Fundamentos de lectura y escucha.", "e": "Esquema propio del proceso de lectura con un ejemplo en cada paso"},
+  {"t": "Atención, memoria y comprensión", "d": "¿Por qué algunas cosas se entienden y otras se olvidan? Se estudian la atención sostenida, la memoria de trabajo y la de largo plazo, y cómo se construye el sentido a partir de lo que el lector ya sabe. Ejemplo: un capítulo con muchos personajes nuevos desborda la memoria de trabajo. Cuesta separar lo difícil del texto de lo que el lector no sabe. De aquí salen decisiones editoriales: glosarios, recapitulaciones, resúmenes. Se conecta con Cognición de la lectura y con Fatiga y abandono de lectura.", "e": "Análisis de un capítulo con puntos donde la carga de memoria es alta y propuestas de ayuda"},
+  {"t": "Emoción y empatía en la lectura", "d": "¿Por qué un libro puede conmovernos? La clase trata cómo los textos generan emociones, identificación con personajes y perspectiva de otros. Se presentan investigaciones sobre ficción y empatía, y se advierte que los resultados se discuten y no son definitivos. Ejemplo: llorar con un personaje no existente. Cuesta no afirmar que leer ficción siempre vuelve mejores a las personas. Se conecta con Lectura de ficción versus lectura de no ficción en Fundamentos de lectura y escucha y con Gustos, identidad y comunidad lectora.", "e": "Registro de tres lecturas con emociones sentidas, causa en el texto y reflexión"},
+  {"t": "Motivación y hábito lector", "d": "¿Por qué se lee y qué mantiene la costumbre? Se distinguen motivación intrínseca y extrínseca, el papel de la elección libre, del tiempo y de los referentes. Ejemplo: un joven lee más cuando elige sus libros que cuando le imponen una lista. Cuesta que los hábitos se rompen con facilidad ante cambios de vida. Retoma Hábito lector: tiempo, lugar y metas y se conecta con Lectura adolescente y con Bibliotecas, escuela y mediación lectora.", "e": "Plan de fomento de hábito lector para un perfil concreto con tres acciones medibles"},
+  {"t": "Lectura infantil y desarrollo", "d": "¿Cómo se acerca un niño a los libros? La clase recorre la lectura compartida, la conciencia fonológica, el vocabulario y el papel del álbum ilustrado, y cómo cambian las necesidades con la edad. Ejemplo: un libro con rimas y repeticiones para primeras edades. Cuesta confundir enseñar a decodificar con formar lectores. Se relaciona con Bibliotecas, escuela y mediación lectora y con Edición educativa, técnica y especializada, donde se aplican estas ideas al libro.", "e": "Ficha de análisis de un libro infantil con edad objetivo, recursos y justificación"},
+  {"t": "Lectura adolescente", "d": "¿Por qué muchos adolescentes dejan de leer o cambian lo que leen? Se estudian la búsqueda de identidad, la influencia de pares, la lectura en pantalla y el peso de las lecturas obligatorias. Ejemplo: un lector que abandona los clásicos pero lee mucho en plataformas. Cuesta reconocer como lectura lo que los jóvenes eligen. Se conecta con Motivación y hábito lector y con Wattpad, Substack y publicación por entregas en Autopublicación y plataformas online.", "e": "Informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o fuentes"},
+  {"t": "Lectura adulta y de por vida", "d": "¿Cómo cambia la lectura a lo largo de la adultez? Se estudian el tiempo disponible, la lectura por trabajo, por placer y por consuelo, y los cambios de la vejez, como la visión y la memoria. Ejemplo: letra grande y audiolibros para adultos mayores. Cuesta pensar al lector adulto como alguien constante. Se conecta con Lectura digital: atención y pantallas y con Audiolibro y oralidad, y orienta decisiones de formato y de accesibilidad.", "e": "Mapa de momentos de lectura adulta con necesidades editoriales de cada uno"},
+  {"t": "Neurodiversidad y lectura", "d": "¿Cómo leen las personas con dislexia, TDAH, autismo u otras condiciones? La clase muestra que no hay una forma única de leer y qué decisiones editoriales ayudan: tipografía, espaciado, estructura clara, formatos alternativos. Ejemplo: un texto con párrafos cortos y títulos claros beneficia a muchos lectores. Cuesta no generalizar ni estereotipar. Se trabaja con lenguaje respetuoso y se consulta a personas del grupo. Se conecta con Accesibilidad y con Digital publishing, EPUB y accesibilidad.", "e": "Lista de verificación editorial para lectores neurodivergentes aplicada a un libro"},
+  {"t": "Decisión de compra: portada, título y sinopsis", "d": "¿Qué mira alguien antes de elegir un libro? Se analizan la portada, el título, la sinopsis, la contraportada, las reseñas y el precio como señales que ayudan a decidir. Ejemplo: dos portadas para el mismo libro que sugieren géneros distintos. Cuesta que los datos de compra son contextuales y que la portada promete lo que el libro debe cumplir. Se evita la manipulación y se busca la honestidad. Se conecta con Metadatos y descubribilidad en Autopublicación y plataformas online.", "e": "Análisis comparativo de tres portadas y sinopsis con la promesa de cada una"},
+  {"t": "Gustos, identidad y comunidad lectora", "d": "¿Por qué lees lo que lees? Los gustos se forman por familia, escuela, pares y cultura, y los libros ayudan a construir identidad y pertenencia. Ejemplo: clubes de lectura de un género. Cuesta separar gusto y estatus, ya que algunas lecturas se valoran más socialmente. Se examinan comunidades de lectores, fandoms y clubes. Se conecta con Lectura social: reseñas y recomendaciones y con Marketing del libro y comunidad.", "e": "Mapa de comunidades lectoras de un género con espacios, rituales y lenguaje propio"},
+  {"t": "Lectura social: reseñas y recomendaciones", "d": "¿Cómo influyen otros lectores en lo que leemos? La clase estudia reseñas, recomendaciones de amistades, redes de lectores y clubes, y sus sesgos. Ejemplo: un libro que se vuelve popular por recomendaciones en redes. Cuesta confiar en reseñas sin saber su origen. Se trata el riesgo de reseñas falsas o pagadas. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online y con Crítica y reseña en el programa.", "e": "Análisis de veinte reseñas de un libro con tipos de argumento y sesgos"},
+  {"t": "Fatiga y abandono de lectura", "d": "¿Por qué la gente deja libros a medias? Se estudian causas: dificultad, ritmo, falta de interés, interrupciones, fatiga digital y expectativas incumplidas. Ejemplo: abandono en el capítulo tres por comienzo lento. Cuesta aceptar que abandonar un libro es normal y no un fracaso. Para quien edita, el abandono entrega pistas sobre estructura y ritmo. Se conecta con Atención, memoria y comprensión y con Lectura digital: atención y pantallas.", "e": "Diagnóstico de un posible punto de abandono en un libro con propuesta de ajuste"},
+  {"t": "Lectura digital: atención y pantallas", "d": "¿Se lee distinto en pantalla? La clase revisa lo que se sabe sobre lectura en pantalla frente a papel, la distracción por notificaciones, la lectura en diagonal y el rol de la tipografía y la maquetación. Ejemplo: un ebook con capítulos breves para lectura en movimiento. Cuesta que los estudios no siempre coinciden. Se evita afirmar que un soporte es mejor en general. Retoma Lectura en pantalla, papel y audio y se conecta con Kindle y ebook.", "e": "Comparación de una misma lectura en dos soportes con notas de atención y comprensión"},
+  {"t": "Bibliotecas, escuela y mediación lectora", "d": "¿Quién acerca los libros a las personas? Se estudia el papel de bibliotecas, docentes, mediadores y programas de lectura, y cómo una buena mediación crea lectores sin imponer. Ejemplo: un bibliotecario que recomienda según los intereses de cada visitante. Cuesta medir resultados de la mediación. Se conecta con Bibliotecología, catalogación y preservación y con Motivación y hábito lector, y con las ventas institucionales de Cadena de suministro, distribución y ventas.", "e": "Propuesta de actividad de mediación lectora con objetivo, público y forma de evaluar"},
+  {"t": "Investigación de lectores y encuestas", "d": "¿Cómo se pregunta a los lectores sin sesgos? Se diseñan encuestas con preguntas claras, muestras razonables y formas de análisis básico. Ejemplo: preguntar cuánto tiempo leyó la semana pasada, y no cuánto lee en general. Cuesta evitar preguntas que inducen la respuesta y muestras demasiado pequeñas. Se tratan consentimiento y protección de datos. Se apoya en Investigación y documentación y alimenta Perfil de lector: personas objetivo.", "e": "Encuesta diseñada y probada con diez participantes y análisis simple de resultados"},
+  {"t": "Perfil de lector: personas objetivo", "d": "¿Quién es el lector de este libro? Se construye una persona objetivo, una descripción basada en datos y entrevistas que incluye hábitos, necesidades y contextos. Ejemplo: una lectora de divulgación científica que escucha audiolibros en el transporte. Cuesta que el perfil sea un estereotipo inventado. Debe apoyarse en evidencia. Se conecta con Investigación de lectores y encuestas y con Marketing del libro y comunidad.", "e": "Dos perfiles de lector con evidencia de apoyo y supuestos marcados"},
+  {"t": "Pruebas con lectores y grupos de enfoque", "d": "¿Cómo se prueba un libro antes de publicarlo? Se estudian lectores beta, pruebas de portada, de título y de sinopsis, y grupos de enfoque. Ejemplo: mostrar tres títulos a quince lectores y registrar cuál entienden mejor. Cuesta que la opinión del grupo no sea una verdad, y que una persona dominante sesga la sesión. Se trata consentimiento, anonimato y devolución. Se conecta con Decisión de compra: portada, título y sinopsis.", "e": "Protocolo de prueba con guía de moderación, consentimiento y registro de hallazgos"},
+  {"t": "Proyecto: estudio de lector para un título", "d": "Entrega un estudio de lector para un título real o simulado. Debe incluir objetivo, método, instrumentos, muestra, consentimiento, resultados, dos perfiles de lector, hallazgos sobre portada, título o sinopsis y recomendaciones editoriales con sus límites. Criterio de aceptación: conclusiones sostenidas por datos, supuestos declarados y protección de datos personales. Cuesta no sobreinterpretar una muestra pequeña. Reúne todo lo visto desde Cognición de la lectura.", "e": "Informe de estudio de lector con datos, perfiles, recomendaciones y limitaciones"}
  ],
  "conceptos": [
-  {
-   "t": "Escuchar no es leer",
-   "d": "El ojo puede volver atrás, saltar y ver la estructura de la página. El oído recibe un flujo que avanza sin pausa. Por eso un texto para el oído necesita frases que se sostengan solas, repeticiones útiles y señales claras de cambio de tema. Entender esta diferencia explica por qué se adapta el texto, cómo se narra y qué errores conviene evitar. No es empobrecer la obra, sino servirla en otro medio."
-  },
-  {
-   "t": "Relación señal-ruido",
-   "d": "Una grabación contiene la voz que quieres y los sonidos que no: ventilador, tráfico, eco, respiración. La relación señal-ruido compara el volumen de la voz con el del ruido de fondo. Cuanto mayor, más limpio el audio. Se mejora en la fuente, con un espacio tranquilo y buena colocación del micrófono, porque quitar ruido después daña la voz. Los estándares de entrega fijan límites medibles."
-  },
-  {
-   "t": "Nivel y volumen percibido",
-   "d": "El nivel de un audio se mide con indicadores que muestran su pico máximo y su volumen medio. Dos archivos con el mismo pico pueden sonar muy distinto. Las plataformas piden valores de pico y de volumen medio para que los capítulos suenen parejos. La masterización ajusta esos valores sin aplastar la voz. Se comprueba con un medidor y se confirma escuchando."
-  },
-  {
-   "t": "Tres capas de derechos",
-   "d": "Un audiolibro reúne el derecho sobre la obra escrita, el de la grabación como producto y el de la interpretación del narrador. Cada capa puede tener un titular distinto. Por eso se pide autorización al titular del texto, se pacta con el narrador qué cede y se aclara quién posee la grabación y en qué plataformas puede usarse. Depende de la ley aplicable."
-  },
-  {
-   "t": "Voz sintética con consentimiento",
-   "d": "Una voz sintética puede ser genérica o clonada a partir de una persona real. En el segundo caso la voz es un rasgo personal y se necesita consentimiento claro, límites de uso y compensación pactada. Además, al oyente se le informa si la voz es sintética. Las reglas de plataformas y las normas legales varían y cambian, así que se verifican antes de publicar."
-  }
+  {"t": "Leer es construir sentido", "d": "Leer no es solo pasar los ojos por las palabras. El lector combina lo que dice el texto con lo que ya sabe, y de esa mezcla surge el sentido. Por eso dos personas pueden entender de manera distinta el mismo párrafo. Para quien edita, esto significa que el texto debe ofrecer suficientes pistas, pero no puede controlar todo lo que el lector hará con ellas."},
+  {"t": "Carga cognitiva", "d": "La mente tiene una capacidad limitada para mantener ideas a la vez. Si un texto exige recordar demasiados personajes, términos o datos al mismo tiempo, la comprensión cae. Se reduce la carga con estructura clara, definiciones oportunas, párrafos moderados y ayudas visuales. No se trata de simplificar el contenido, sino de organizarlo para que quepa en la atención del lector."},
+  {"t": "Mediación", "d": "El mediador es la persona que acerca un libro a un lector: familiar, docente, bibliotecario, librero. Una buena mediación escucha, ofrece sin imponer y respeta los ritmos. Se parece más a una conversación que a una prescripción. Para una editorial, comprender la mediación ayuda a diseñar materiales de apoyo y a hablar con quienes recomiendan."},
+  {"t": "Persona objetivo", "d": "Es una descripción de un lector tipo a partir de datos reales: edad, hábitos, motivaciones, dónde busca libros, qué le frena. No es un retrato inventado. Debe ser lo bastante concreta para tomar decisiones y lo bastante honesta para señalar lo que no se sabe. Puede haber varias personas para un mismo título."},
+  {"t": "Sesgo y límites de la evidencia", "d": "Los estudios sobre lectura tienen límites: muestras pequeñas, contextos distintos y resultados que no siempre se repiten. Quien edita debe leer con cuidado afirmaciones fuertes, como «leer ficción mejora la empatía» o «la pantalla perjudica la comprensión», y revisar el método. Una conclusión se toma como hipótesis hasta que varias fuentes la respalden."},
+  {"t": "Ética de la investigación con lectores", "d": "Preguntar a personas implica responsabilidad. Se debe informar el objetivo, pedir consentimiento, proteger identidad y datos, y permitir que la persona se retire. Con menores de edad se requiere autorización de sus responsables. No se usan datos para fines distintos de los anunciados."}
  ],
  "ejemplos": [
-  {
-   "t": "Ejemplo: adaptar un pasaje con nota al pie",
-   "d": "Un ensayo contiene una frase con una nota al pie que cita una carta. 1) Se lee en voz alta el pasaje y se marca dónde el oído se pierde. 2) La nota al pie interrumpe la frase, así que se decide integrarla: «como escribió el autor en una carta de 1923...». 3) Se comprueba que el dato es exacto contra la fuente. 4) Se anota el cambio en la lista de adaptaciones. 5) Se pide al autor su aprobación. 6) Se graba una prueba y se escucha sin el texto. Conclusión: la adaptación conserva la información, cambia la forma y queda registrada para que el autor la revise."
-  },
-  {
-   "t": "Ejemplo: diagnosticar una grabación rechazada",
-   "d": "Una plataforma rechaza el primer capítulo por ruido de fondo. 1) Se abre el archivo original en un editor y se observa el fragmento de silencio entre frases. 2) Se mide el nivel de ese silencio y resulta superior al máximo permitido. 3) Se escucha con auriculares y se detecta un zumbido constante. 4) Se descubre que viene de un ventilador del ordenador. 5) Se vuelve a grabar con el ventilador apartado y la puerta cerrada. 6) Se mide de nuevo y se documenta la mejora. Conclusión: el problema estaba en la captación y se resolvió en la fuente, no con filtros."
-  },
-  {
-   "t": "Ejemplo: decidir sobre voz sintética",
-   "d": "Una editorial pequeña quiere publicar en audio una guía técnica y una novela. 1) Lista los requisitos de cada título. 2) La guía es informativa, de bajo presupuesto y con terminología repetitiva. 3) La novela depende de interpretación y emoción. 4) Prueba una voz sintética con un fragmento de cada una. 5) Evalúa entonación y pronunciación con tres oyentes. 6) Decide usar voz sintética en la guía, avisándolo al oyente, y narrador humano en la novela. 7) Registra la decisión y revisa las condiciones de la plataforma. Conclusión: la herramienta se elige por título, no por principio."
-  }
+  {"t": "Ejemplo: probar tres títulos con lectores", "d": "Una editorial duda entre tres títulos para un ensayo de divulgación. Pasos: 1) Define el público: adultos interesados en ciencia. 2) Prepara una breve descripción neutra del libro. 3) Muestra los títulos a quince personas por separado, en orden aleatorio. 4) Pregunta de qué cree que trata el libro y a quién le serviría, antes de pedir preferencia. 5) Registra respuestas y compara con lo que el libro realmente contiene. 6) Elige el título que mejor comunica el contenido, no solo el más votado. Conclusión: la prueba revela malentendidos y no sustituye el criterio editorial."},
+  {"t": "Ejemplo: diseñar una persona objetivo", "d": "Un autor de novela policial quiere definir su lector. Pasos: 1) Reúne fuentes: seis entrevistas, reseñas del género y datos de una librería. 2) Anota hábitos: dónde descubren libros, cuándo leen, qué los frena. 3) Agrupa patrones y descarta lo anecdótico. 4) Redacta una persona con nombre ficticio y datos de apoyo. 5) Marca con una señal lo que es supuesto. 6) Valida con dos lectores reales. Conclusión: la persona sirve para decidir portada, formato y comunicación, y se actualiza cuando cambian los datos."},
+  {"t": "Ejemplo: diagnosticar un abandono", "d": "Varios lectores de prueba dejan una novela en el capítulo tres. Pasos: 1) Pide a cinco lectores que marquen dónde se detuvieron. 2) Pregunta qué sentían en ese punto. 3) Relee el capítulo buscando ritmo lento, exceso de descripción o falta de conflicto. 4) Propón un ajuste: acortar la apertura o adelantar una escena. 5) Haz que otros lectores prueben la versión nueva. Conclusión: el abandono se trata como información editorial, y se comprueba el ajuste con lectores distintos."}
  ],
  "errores": [
-  {
-   "error": "Grabar el texto tal cual salió del libro",
-   "causa": "Se supone que lo que funciona en papel funciona al oído.",
-   "correccion": "Lee en voz alta, marca los pasajes confusos y adapta con aprobación del autor."
-  },
-  {
-   "error": "Dejar las dudas de pronunciación para la sesión",
-   "causa": "No se prepara una lista de nombres y términos.",
-   "correccion": "Elabora un glosario de pronunciación antes de grabar y consúltalo con fuentes fiables."
-  },
-  {
-   "error": "Invertir en micrófono antes de tratar el espacio",
-   "causa": "Se cree que el equipo caro compensa una sala ruidosa.",
-   "correccion": "Mide y mejora primero el ruido y el eco; después valora el equipo."
-  },
-  {
-   "error": "Quitar el ruido con filtros fuertes",
-   "causa": "Se intenta arreglar al final lo que debió resolverse al grabar.",
-   "correccion": "Regraba con mejor entorno y usa procesado mínimo, comprobando que la voz no suene artificial."
-  },
-  {
-   "error": "Entregar sin medir contra los requisitos",
-   "causa": "Se juzga el archivo solo por escucha.",
-   "correccion": "Usa un analizador y compara con la especificación oficial vigente de la plataforma."
-  },
-  {
-   "error": "Cerrar un contrato sin aclarar derechos de grabación",
-   "causa": "Se asume que el pago implica cesión total.",
-   "correccion": "Pacta por escrito qué se cede, dónde, por cuánto tiempo y con qué crédito, con revisión profesional."
-  },
-  {
-   "error": "Usar una voz clonada sin consentimiento claro",
-   "causa": "Se considera la voz como un recurso técnico y no como un rasgo personal.",
-   "correccion": "Obtén permiso expreso, define usos y compensación, e informa al oyente."
-  },
-  {
-   "error": "Dejar la accesibilidad para el final",
-   "causa": "Se piensa que el audio ya es accesible por definición.",
-   "correccion": "Prevé transcripción, navegación por capítulos y descripción de elementos no verbales desde el guion."
-  }
+  {"error": "Suponer que todos los lectores leen como yo", "causa": "La experiencia propia se toma como medida universal.", "correccion": "Entrevistar a lectores distintos y registrar sus diferencias antes de decidir."},
+  {"error": "Afirmar resultados de estudios sin revisar el método", "causa": "Se repiten titulares en lugar de leer la fuente.", "correccion": "Consultar el estudio, anotar muestra y límites y presentar la conclusión como hipótesis."},
+  {"error": "Preguntar de forma que induce la respuesta", "causa": "Se redactan las preguntas desde lo que se quiere oír.", "correccion": "Usar preguntas neutras, ordenar con cuidado y probar el cuestionario con pocas personas."},
+  {"error": "Generalizar con una muestra pequeña", "causa": "Es cómodo y rápido.", "correccion": "Declarar el tamaño de la muestra, tratar los resultados como indicios y repetir con otra gente."},
+  {"error": "Construir personas objetivo con estereotipos", "causa": "Se inventan rasgos sin datos.", "correccion": "Basar cada rasgo en una fuente y marcar los supuestos."},
+  {"error": "Tratar el abandono de lectura como culpa del lector", "causa": "No se revisa el texto ni el contexto.", "correccion": "Analizar ritmo, estructura y expectativas, y probar ajustes con nuevos lectores."},
+  {"error": "Recoger datos de participantes sin consentimiento", "causa": "Se subestiman las obligaciones éticas.", "correccion": "Informar, pedir consentimiento por escrito y proteger identidades; con menores, pedir autorización de sus responsables."},
+  {"error": "Usar una portada que promete algo que el libro no cumple", "causa": "Se prioriza llamar la atención.", "correccion": "Comprobar con lectores que la promesa visual coincide con el contenido."}
  ],
  "glosario": [
-  {
-   "es": "Audiolibro",
-   "en": "audiobook",
-   "def": "Grabación de la lectura narrada de una obra, producida para ser escuchada."
-  },
-  {
-   "es": "Narrador",
-   "en": "narrator",
-   "def": "Persona que da voz al texto en la grabación."
-  },
-  {
-   "es": "Masterización",
-   "en": "mastering",
-   "def": "Ajuste final del volumen y la uniformidad de un audio para su entrega."
-  },
-  {
-   "es": "Relación señal-ruido",
-   "en": "signal-to-noise ratio",
-   "def": "Comparación entre el volumen de la voz y el del ruido de fondo."
-  },
-  {
-   "es": "Acústica",
-   "en": "acoustics",
-   "def": "Comportamiento del sonido en un espacio, incluidos eco y reflexiones."
-  },
-  {
-   "es": "Pico",
-   "en": "peak",
-   "def": "Valor máximo de volumen que alcanza un audio."
-  },
-  {
-   "es": "Interfaz de audio",
-   "en": "audio interface",
-   "def": "Dispositivo que convierte la señal del micrófono en datos para el ordenador."
-  },
-  {
-   "es": "Ficción sonora",
-   "en": "audio fiction",
-   "def": "Obra narrativa que se cuenta con voz, música y efectos de sonido."
-  },
-  {
-   "es": "Radioteatro",
-   "en": "radio drama",
-   "def": "Obra dramatizada para ser escuchada, con reparto y recursos sonoros."
-  },
-  {
-   "es": "Voz sintética",
-   "en": "synthetic voice",
-   "def": "Locución generada por un programa a partir de texto."
-  },
-  {
-   "es": "Clonación de voz",
-   "en": "voice cloning",
-   "def": "Creación de una voz artificial que imita la de una persona concreta."
-  },
-  {
-   "es": "Metadatos",
-   "en": "metadata",
-   "def": "Datos que describen un archivo o una obra, como título, autoría y duración."
-  }
+  {"es": "comprensión lectora", "en": "reading comprehension", "def": "Capacidad de construir el sentido de un texto a partir de sus palabras y del conocimiento previo."},
+  {"es": "memoria de trabajo", "en": "working memory", "def": "Memoria que mantiene unos pocos datos mientras se usan, como los personajes de una escena."},
+  {"es": "carga cognitiva", "en": "cognitive load", "def": "Cantidad de esfuerzo mental que exige una tarea."},
+  {"es": "empatía", "en": "empathy", "def": "Capacidad de comprender lo que siente otra persona."},
+  {"es": "motivación intrínseca", "en": "intrinsic motivation", "def": "Deseo de hacer algo porque resulta interesante o placentero en sí mismo."},
+  {"es": "dislexia", "en": "dyslexia", "def": "Diferencia en el aprendizaje que dificulta el reconocimiento y la lectura de palabras."},
+  {"es": "neurodiversidad", "en": "neurodiversity", "def": "Idea de que existen formas distintas de funcionar del cerebro, que no son necesariamente fallas."},
+  {"es": "mediación lectora", "en": "reading mediation", "def": "Acción de acercar libros a personas de manera respetuosa y atenta a sus intereses."},
+  {"es": "persona objetivo", "en": "reader persona", "def": "Retrato de un lector tipo construido con datos reales."},
+  {"es": "grupo de enfoque", "en": "focus group", "def": "Conversación guiada con un grupo pequeño para conocer opiniones sobre un tema."},
+  {"es": "lector beta", "en": "beta reader", "def": "Lector que prueba un texto antes de su publicación y da su opinión."},
+  {"es": "muestra", "en": "sample", "def": "Grupo de personas que participa en un estudio y representa, con límites, a un conjunto mayor."},
+  {"es": "consentimiento informado", "en": "informed consent", "def": "Aceptación voluntaria de participar en un estudio tras conocer su propósito y sus riesgos."}
  ],
  "al_terminar": [
-  "Podrás adaptar un texto escrito para que se entienda al oído y registrar los cambios.",
-  "Podrás preparar un guion de grabación con pronunciaciones y plan de sesiones.",
-  "Podrás evaluar y dirigir una sesión de narración con criterios claros.",
-  "Podrás diagnosticar el ruido y la acústica de un espacio de grabación y mejorarlos.",
-  "Podrás editar y masterizar un capítulo y verificarlo contra una especificación técnica.",
-  "Podrás elaborar los metadatos de un audiolibro.",
-  "Podrás redactar un presupuesto de producción y comparar modelos de pago.",
-  "Podrás explicar qué derechos intervienen y qué pactar con un narrador.",
-  "Podrás decidir con criterio el uso de una voz sintética y declararlo."
+  "Podrás explicar con palabras simples cómo se decodifica, se atiende y se comprende un texto.",
+  "Podrás describir necesidades lectoras en infancia, adolescencia y adultez y proponer decisiones editoriales para cada una.",
+  "Podrás aplicar criterios editoriales que favorezcan la lectura de personas neurodivergentes.",
+  "Podrás analizar portada, título y sinopsis como señales de elección y evaluar si cumplen su promesa.",
+  "Podrás identificar causas de abandono de lectura y proponer ajustes comprobables.",
+  "Podrás diseñar una encuesta y un protocolo de prueba con lectores respetando el consentimiento.",
+  "Podrás construir personas objetivo apoyadas en datos y marcar con claridad los supuestos.",
+  "Podrás distinguir evidencia sólida de afirmaciones discutidas sobre lectura.",
+  "Podrás entregar un estudio de lector con conclusiones sostenidas y limitaciones declaradas."
  ],
  "hilo": [
-  "El bloque se cuenta como el viaje de un texto que deja la página y llega a un oído. Primero se entiende el medio: de dónde viene y quién lo compra. Después se prepara el texto, porque lo que funciona escrito no siempre funciona hablado, y se trabaja la voz y la dirección para que la interpretación sirva a la obra.",
-  "Con el texto y la voz listos, comienza la parte técnica. El espacio decide la calidad del sonido, la grabación capta, la edición limpia y la masterización iguala. Los estándares y los metadatos traducen todo eso a requisitos que una plataforma puede comprobar. Quien llega a este punto sabe por qué un archivo es aceptado o rechazado.",
-  "Los formatos vecinos, como el podcast narrativo y el radioteatro, muestran cómo se amplía el medio, y las voces sintéticas plantean preguntas nuevas sobre ética y derechos. El final trata la vida del producto: contratos, costos, accesibilidad y promoción, y el proyecto reúne todo en un capítulo que se puede entregar."
+  "El bloque comienza dentro de la mente del lector: cómo se atiende, se recuerda y se comprende. Luego pasa a la emoción y a la motivación, que explican por qué se sigue leyendo. Estas bases permiten entender las etapas de la vida lectora y la diversidad de formas de leer, desde la infancia hasta la adultez, incluyendo la neurodiversidad.",
+  "Con ese retrato, se mira el momento de elegir un libro y la vida social que rodea a la lectura: gustos, comunidades, reseñas, bibliotecas y escuelas. Allí se entiende que un libro no llega solo, sino acompañado de recomendaciones, contextos y mediadores. También se estudian el cansancio, el abandono y las pantallas.",
+  "El final convierte la comprensión en método. Encuestas, perfiles y pruebas con lectores permiten obtener datos propios, con ética y límites. El proyecto integra todo en un estudio de lector para un título, que servirá en las partes de marketing, datos y dirección editorial."
  ],
  "debates": [
-  "La voz sintética divide al sector. Algunos la ven como una forma de publicar títulos que no podrían pagar un narrador; otros, como una amenaza para el oficio de la narración y para la confianza del oyente. Las plataformas han cambiado sus reglas varias veces y seguirán haciéndolo, así que cualquier decisión se toma con la política vigente a la vista y con aviso claro al oyente.",
-  "Hay también un debate sobre cuánto se debe adaptar una obra. Para algunos autores, cualquier cambio es una intromisión; para otros, la adaptación es parte del oficio. Un criterio práctico es que los cambios sean mínimos, estén registrados y los apruebe el titular. Otra discusión es si el narrador debe actuar o solo leer: hay escuelas y mercados con preferencias distintas, y varían por país y género.",
-  "Los límites del bloque son claros. Las condiciones de cada plataforma, sus especificaciones técnicas y sus porcentajes cambian y deben verificarse en la fuente oficial. Los contratos, la cesión de derechos de interpretación y la clonación de voz dependen de la ley aplicable; nada de esto es asesoría legal, y conviene que un profesional revise los acuerdos. Tampoco se ofrece garantía de ingresos."
+  "Muchos hallazgos de este campo son discutidos. Se debate si leer ficción aumenta la empatía, si la pantalla perjudica la comprensión frente al papel y cuánto influyen las pantallas en el declive de la lectura. Los estudios difieren en muestras, métodos y contextos, y algunos no se han replicado. Este bloque presenta esas ideas como hipótesis y enseña a leer la evidencia con cautela.",
+  "También hay debates éticos. Usar el conocimiento del lector para vender puede ser legítimo si se mantiene la honestidad, y problemático si se explota la vulnerabilidad o se recopilan datos sin permiso. Las convenciones sobre lecturas escolares, censura y edades recomendadas cambian según país, época y escuela. Este bloque no reemplaza a un profesional en psicología, pedagogía o diagnóstico: las menciones a condiciones como la dislexia son orientaciones editoriales, no clínicas. Las leyes de protección de datos varían según el país y deben consultarse."
  ],
  "estudiar": [
-  "Estudia con un texto breve que conserves durante todo el bloque. Cada clase añade una capa al mismo capítulo: adaptación, guion, grabación, edición, verificación y metadatos. Así terminas con un producto y no con apuntes sueltos. Trabaja en sesiones cortas, porque la escucha crítica se cansa; media hora atenta rinde más que tres horas de fatiga.",
-  "Escucha mucho y con intención. Antes de cada práctica, oye un fragmento de un audiolibro que admires y anota qué hace con las pausas, el ritmo y los personajes. Si algo no te sale, graba la misma frase de cinco maneras y compara. Si el audio suena mal y no sabes por qué, mide primero el ruido y el nivel, y luego decide.",
-  "Usa la evidencia de cada clase como espejo: guarda las grabaciones sucesivas y compáralas al final del bloque. Pide a una persona que escuche tu capítulo sin ver el texto y diga qué entendió y qué le costó. Esa prueba vale más que cualquier opinión propia."
+  "Estudia observando. Cada semana, anota en un cuaderno de campo una situación de lectura que veas o vivas: alguien que abandona, alguien que elige por la portada, alguien que recomienda. Después busca en las clases qué concepto explica lo que viste.",
+  "Si una idea teórica se te resiste, contrástala con la experiencia de dos personas distintas. Cuando leas un estudio, escribe tres líneas: qué midió, con quién y qué no permite concluir. Esa costumbre vale más que memorizar resultados.",
+  "Usa las evidencias de cada clase como portafolio del proyecto final. Haz una autoevaluación antes de diseñar tu estudio: ¿mi pregunta es clara? ¿mi muestra es adecuada? ¿protejo a los participantes? Si dudas en alguna respuesta, repasa las clases de investigación."
  ],
  "cierre": [
-  "Tienes un capítulo adaptado con registro de cambios y aprobación del titular.",
-  "Tienes un guion de grabación con glosario de pronunciación.",
-  "Has grabado, editado y masterizado un capítulo conservando el original.",
-  "Un informe técnico muestra que el archivo cumple una especificación elegida, con fecha de consulta.",
-  "Tienes la hoja de metadatos completa del título.",
-  "Has redactado un presupuesto y un borrador de contrato para revisión profesional.",
-  "Has escrito tu política de uso de voz sintética y de aviso al oyente.",
-  "Una persona ajena escuchó el capítulo y comprendió su contenido."
+  "Tienes un esquema propio del proceso de lectura y un análisis de carga de memoria en un texto.",
+  "Elaboraste una lista de verificación editorial para lectores neurodivergentes y la aplicaste a un libro.",
+  "Analizaste portadas, títulos y sinopsis de al menos tres libros con la promesa que hace cada uno.",
+  "Diseñaste y probaste una encuesta con al menos diez participantes y analizaste los resultados.",
+  "Construiste dos perfiles de lector con evidencia y supuestos marcados.",
+  "Aplicaste un protocolo de prueba con lectores que incluye consentimiento y registro de hallazgos.",
+  "Entregaste el estudio de lector de un título con recomendaciones y limitaciones."
  ],
  "referencias": [
-  {
-   "ref": "ACX (Audible), requisitos de producción de audio, versión vigente",
-   "uso": "Ejemplo de especificación técnica de entrega; verificar vigencia.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Audio Publishers Association, informes y recursos del sector",
-   "uso": "Contexto de mercado del audiolibro.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
-   "uso": "Marco internacional de derechos de autor sobre la obra.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Tratado de la OMPI sobre Interpretación o Ejecución y Fonogramas (WPPT)",
-   "uso": "Derechos de artistas intérpretes y de productores de fonogramas.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Web Content Accessibility Guidelines (WCAG), W3C, versión vigente",
-   "uso": "Principios de accesibilidad aplicables a transcripciones y navegación.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Bob Katz, Mastering Audio: The Art and the Science, ediciones sucesivas",
-   "uso": "Fundamentos de masterización y nivel.",
-   "estado": "sugerida"
-  },
-  {
-   "ref": "Walter Murch, In the Blink of an Eye, edición revisada",
-   "uso": "Reflexión sobre montaje y ritmo, útil para la edición de audio narrativo.",
-   "estado": "sugerida"
-  }
+  {"ref": "Stanislas Dehaene, Reading in the Brain (Les neurones de la lecture), 2007 y traducción al español", "uso": "Base neurocientífica del proceso de lectura", "estado": "sugerida"},
+  {"ref": "Maryanne Wolf, Proust and the Squid, 2007, y Reader, Come Home, 2018", "uso": "Cerebro lector y lectura en entornos digitales", "estado": "sugerida"},
+  {"ref": "Michèle Petit, Lecturas: del espacio íntimo al espacio público, 2001", "uso": "Mediación y experiencia lectora", "estado": "sugerida"},
+  {"ref": "Teresa Colomer, Andar entre libros, 2005", "uso": "Formación de lectores y literatura infantil y juvenil", "estado": "sugerida"},
+  {"ref": "Isabel Solé, Estrategias de lectura, 1992", "uso": "Comprensión y enseñanza de la lectura", "estado": "sugerida"},
+  {"ref": "Daniel Pennac, Como una novela, 1992", "uso": "Reflexión sobre el placer de leer y la escuela", "estado": "sugerida"},
+  {"ref": "OCDE, informes del programa PISA sobre competencia lectora", "uso": "Datos comparados de competencia lectora", "estado": "oficial"},
+  {"ref": "CERLALC, estudios sobre lectura y hábitos lectores en Iberoamérica", "uso": "Datos regionales sobre prácticas lectoras", "estado": "oficial"}
  ],
  "propuestas": [
-  {
-   "titulo": "Audiolibro de no ficción con material visual",
-   "motivo": "Tablas, gráficos y fórmulas plantean problemas propios de adaptación que el bloque solo toca de paso.",
-   "despues_de": "Adaptar un texto para el oído"
-  }
+  {"titulo": "Alfabetización mediática y desinformación en la lectura", "motivo": "El lector actual se enfrenta a textos de fiabilidad variable y el bloque no trabaja cómo evaluarlos.", "despues_de": "Lectura digital: atención y pantallas"},
+  {"titulo": "Lectura en comunidades indígenas y plurilingües", "motivo": "Falta una mirada al lector que lee en varias lenguas y a las prácticas orales y comunitarias.", "despues_de": "Lectura adulta y de por vida"},
+  {"titulo": "Lectura de cómic, novela gráfica y libro ilustrado", "motivo": "La lectura que combina imagen y texto tiene procesos propios que no se tratan de forma específica.", "despues_de": "Lectura infantil y desarrollo"},
+  {"titulo": "Ética del uso de datos del lector", "motivo": "La personalización y el rastreo plantean dilemas de privacidad que merecen una clase propia.", "despues_de": "Investigación de lectores y encuestas"}
  ]
 }

@@ -69,16 +69,16 @@ Ningún libro ni artículo está libre de errores. Lo que distingue a una editor
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md).
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md).
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md).
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md).
+- [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md).
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md).
 - Clases recomendadas:
-  - [28.20 · Retractaciones y correcciones](../classes/28/20/README.md)
-  - [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
-  - [37.19 · Crisis: errores, retiradas y fe de erratas](../classes/37/19/README.md)
-  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
-  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
-  - [49.08 · Simulador: crisis editorial](../classes/49/08/README.md)
+  - [29.20 · Retractaciones y correcciones](../classes/29/20/README.md)
+  - [29.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/29/19/README.md)
+  - [38.19 · Crisis: errores, retiradas y fe de erratas](../classes/38/19/README.md)
+  - [49.13 · Gestión de errores y rectificación pública](../classes/49/13/README.md)
+  - [40.13 · Gestión de stock y reimpresiones](../classes/40/13/README.md)
+  - [50.08 · Simulador: crisis editorial](../classes/50/08/README.md)
 
 ## 👥 Roles relacionados
 

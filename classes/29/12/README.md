@@ -1,396 +1,309 @@
 <div align="center">
 
-# 📗 Clase 29.12 — Indexación y visibilidad de revistas
+# 📗 Clase 29.12 — Flujo de producción con XML
 
-**Bloque 29 · Revistas y publicaciones seriadas · clase 12 de 14**
+**Bloque 29 · Publicación científica y editorial académica · clase 12 de 30**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 29.11](../../29/11/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.13 →](../../29/13/README.md)**
+**[← Clase 29.11](../../29/11/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.13 →](../../29/13/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
+**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
 
 ## Antes de empezar
 
-Ya tienes línea, periodicidad, flujo, producción, diseño y presupuesto. Una revista puede hacerlo todo bien y seguir siendo invisible si nadie la encuentra. La indexación y la visibilidad son el trabajo de describir y registrar la publicación para que aparezca donde se busca y se cite correctamente.
+En JATS XML: fundamentos marcaste un artículo breve: viste la cabecera, el cuerpo y la parte final, enlazaste citas con referencias y validaste el archivo. Quedó un objeto aislado, guardado en una carpeta. Una revista no funciona con objetos aislados. Funciona con un recorrido que se repite cada número, con varias personas, plazos y errores que aparecen en el momento menos cómodo.
 
-Conoces ya el ISSN, el DOI y el ORCID, y los criterios de las revistas académicas. Aquí aplicas eso a una revista concreta, sabiendo que no toda publicación necesita o puede entrar en todos los índices.
+El caso conductor es ficticio. La revista *Cuadernos de Cuencas* publica dos números al año. Ximena Antilef, su editora técnica, ha heredado un proceso que consiste en maquetar cada artículo en un programa de diseño, exportar el PDF, copiar y pegar el texto en la página web y escribir a mano los datos en los formularios de los directorios. El artículo de Tomasa Quilodrán sobre vegetación de orilla está por publicarse. Una semana antes, Ximena descubre que en el último número el resumen de la web no coincidía con el del PDF. Nadie supo cuál era el bueno.
 
-El caso es inventado. Estudios del Puerto es una revista anual de historia local que dirige Jimena Contreras. Publica hace tres años, en papel y en un sitio con los PDF. Quiere que sus artículos aparezcan en los buscadores académicos y en algún directorio. Envió una solicitud sin leer los requisitos y la rechazaron porque no encontraban la política de evaluación ni la licencia. Vas a construir una autoevaluación frente a dos índices.
-
-Vas a producir `indexacion.md`: requisitos de dos índices y autoevaluación de una revista frente a ellos.
+Vas a diseñar un flujo en el que un único archivo XML sea la fuente de todas las salidas. Aprenderás a situar cada paso, a definir qué se comprueba antes de pasar al siguiente y a decidir qué hacer cuando algo falla. La evidencia será un diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Distinguir catálogo, directorio y base de datos y lo que cada uno garantiza y no.
-2. Explicar por qué regularidad, proceso visible y metadatos condicionan la visibilidad.
-3. Preparar metadatos coherentes por número y por artículo.
-4. Leer los criterios de un índice y convertirlos en una lista comprobable.
-5. Autoevaluar una revista con pruebas y un plan de mejora.
-6. Reconocer señales de ofertas engañosas de indexación.
+1. Explicar el principio de fuente única y las condiciones bajo las que se cumple de verdad.
+2. Dibujar un flujo de producción con sus entradas, transformaciones, controles y salidas.
+3. Comparar las estrategias de generar el XML al principio, a mitad o al final, con sus costos.
+4. Definir puertas de control que distingan lo que puede comprobar un programa y lo que exige una persona.
+5. Probar el flujo con una corrección real y demostrar que todas las salidas cambian.
+6. Registrar versiones de manera que se pueda reconstruir qué se publicó y cuándo.
+7. Estimar la inversión inicial y decidir qué parte automatizar primero.
 
 ## Por qué importa
 
-Un texto que no se encuentra no se lee ni se cita. Una autora puede preferir una revista porque sus artículos serán localizables. Una biblioteca decide qué incluir con datos. Pero la indexación no es un sello mágico: no hace bueno un texto ni asegura que alguien lo lea.
+El recorrido de Ximena tiene tres copias del mismo contenido: la maqueta, la página web y los formularios. Cada copia es una oportunidad de divergencia. Cuando algo se corrige en una y no en las otras, el artículo deja de ser una cosa y pasa a ser tres versiones parecidas. Quien lee el PDF y quien lee la web pueden citar frases distintas. Y la base de datos, que recibe los metadatos una vez, seguirá mostrando lo que se envió aunque el sitio diga otra cosa.
 
-Además, prometer una indexación que no existe o que no se ha obtenido daña la confianza de quienes envían. Es un asunto de veracidad.
+Un flujo con XML como origen no elimina el trabajo ni los errores. Cambia dónde viven. Un error en la fuente se propaga a todo, lo que parece malo, pero significa que corregirlo una vez lo corrige en todas partes. Esa es la promesa. Para cumplirla hace falta disciplina, herramientas y una decisión explícita sobre quién puede cambiar qué.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Regularidad | Cumplir las entregas | Los índices comprueban que la revista está viva |
-| Transparencia | Publicar políticas y responsables | Permite juzgar el proceso |
-| Metadatos | Datos estructurados de textos | Hacen que las máquinas lo encuentren |
-| Identificadores | ISSN, DOI, ORCID | Reducen ambigüedad |
-| Criterios | Requisitos propios de cada índice | Deciden si entra o no |
+| Fuente única | Todas las salidas derivan de un archivo | Evita versiones que se contradicen |
+| Transformación | Un programa convierte XML en otro formato | Permite PDF, HTML y EPUB sin reescribir |
+| Puertas de control | Condiciones para avanzar al paso siguiente | Detectan errores cuando son baratos |
+| Versionado | Se conserva cada estado publicado | Permite responder qué decía el artículo |
+| Depósito | Envío de metadatos y texto a servicios | Hace que el artículo se encuentre y se conserve |
 
 ## La idea, paso a paso
 
-### Qué significa indexar
+### Qué significa que salgan varios productos de un archivo
 
-**Indexar** es incluir una publicación en un sistema que la describe y permite buscarla. El verbo cubre cosas diferentes, y conviene separarlas antes de prometer.
+Un **flujo de producción** es la secuencia de pasos, con sus responsables y condiciones, que convierte un manuscrito aceptado en publicación. En un flujo con XML como **fuente única** (en inglés se habla de *single source publishing*), existe un archivo que contiene la versión de referencia del texto y sus metadatos, y las demás formas se producen a partir de él.
 
-![Tres columnas que comparan catálogo de biblioteca, directorio de revistas y base de datos con citas según qué ofrecen y qué exigen](../../../assets/diagramas/clases/29-12-3.svg)
+Las salidas habituales son tres. El **PDF** imita una página: conserva la composición, se imprime bien y es cómodo para citar por número de página. El **HTML** se adapta a la pantalla, admite enlaces y suele ser lo más accesible si está bien hecho. El **EPUB** sirve para lectores electrónicos y reacomoda el texto según el tamaño de letra que elija quien lee. A ellas se suma el envío de metadatos o del XML completo a servicios externos.
 
-La comparación distingue tres tipos. Un **catálogo** de biblioteca o nacional registra que la publicación existe y dónde consultarla. Un **directorio** reúne revistas que cumplen unos criterios, como DOAJ para acceso abierto académico, o el catálogo Latindex, que evalúa características editoriales. Una **base de datos** con referencias describe los artículos y, en algunos casos, registra citas entre ellos. Cada una exige cosas distintas y ofrece cosas distintas. La figura simplifica: hay servicios que combinan funciones.
+La diferencia con copiar y pegar es la dirección. En el método de Ximena, las salidas se alimentan unas a otras: la web copia del PDF, el formulario copia de la web. En el flujo con fuente única, todas descienden del mismo origen y ninguna es madre de otra. Si detectas una errata en la web, no la corriges en la web.
 
-Ninguna inclusión garantiza calidad por sí misma, y la ausencia no prueba falta de calidad. Muchas revistas literarias excelentes no están en bases académicas porque no lo necesitan.
+**Contraejemplo.** Una revista produce un XML cada número para cumplir con un directorio, pero la maqueta del PDF se hace aparte, a partir del documento del procesador de texto. Tiene XML y no tiene fuente única. Los dos archivos pueden discrepar tanto como antes, y además hay que mantener ambos.
 
-### Para quién y para qué
+### Las transformaciones
 
-Antes de buscar índices, pregunta quién buscará tus textos y dónde. Si tus lectoras son investigadoras, las bases y directorios académicos importan. Si son lectores de la ciudad, importan el buscador general, las bibliotecas locales y el propio sitio. Si tus autoras necesitan acreditar publicaciones en un sistema de evaluación, pregunta qué exige, porque varía por país e institución.
+Para pasar del XML a una salida se usa una **transformación**: un conjunto de reglas que dice, para cada elemento, qué producir. El lenguaje clásico para escribirlas es XSLT (también del W3C). Una regla podría decir: el elemento `article-title` se convierte en el encabezado principal de la página web; cada `sec` produce una sección con su encabezado del nivel que corresponda según su profundidad; cada `fig` produce una figura con su pie y su texto alternativo.
 
-Elige pocos objetivos y realistas. Perseguir diez índices a la vez dispersa; cumplir bien dos da un orden y mejora la revista para los demás.
+Para el PDF hay varios caminos. Uno transforma el XML en un formato de composición de páginas; otro genera HTML y usa las propiedades de CSS para medios impresos; otro importa el XML en un programa de maquetación con estilos asignados a cada elemento. Ninguno es superior en abstracto. El primero es muy automatizable y exige conocimiento especializado. El segundo aprovecha habilidades web. El tercero permite retoques finos y arriesga la fuente única, porque el retoque vive en la maqueta.
 
-### La base: regularidad
+No necesitas escribir transformaciones para diseñar un flujo, pero sí saber qué pueden y qué no. Una transformación no adivina. Si el XML no dice que un párrafo es una cita extensa, la salida no lo sangrará. Si las figuras no tienen texto alternativo, la web tampoco. La calidad de las salidas tiene como techo la calidad del marcado.
 
-![Capas anidadas: regularidad como base, luego calidad de proceso, metadatos correctos y por último la inclusión en índices y directorios](../../../assets/diagramas/clases/29-12-1.svg)
+También hay contenidos que se resisten. Una tabla muy ancha puede verse bien en el PDF apaisado y desbordar la pantalla de un teléfono. Una fórmula compleja puede romperse en EPUB. Cada salida necesita reglas propias y revisión propia; fuente única no significa revisión única.
 
-Las capas muestran que la inclusión se apoya en cosas previas. Si la revista no sale cuando dice, ningún metadato lo compensa. Muchos índices revisan entregas recientes, fechas y número mínimo de textos. Por ejemplo, la guía de DOAJ señala, para revistas académicas de acceso abierto, que deben publicar activamente con al menos cinco artículos de investigación al año y que una revista nueva necesita más de un año de historia o al menos diez artículos publicados antes de postular. Los requisitos cambian, así que consulta la versión vigente.
+### El mapa del flujo
 
-La figura no implica que baste con las cuatro capas: cada índice añade exigencias propias.
+![Siete pasos en secuencia desde el manuscrito aceptado hasta el depósito en índices, pasando por marcado, validación, salidas y revisión de pruebas](../../../assets/diagramas/clases/29-12-1.svg)
 
-### El proceso visible
+La secuencia muestra un diseño habitual en que la corrección precede al marcado y las pruebas de autor vienen después de generar las salidas. Sostiene una idea: cada etapa recibe algo cerrado por la anterior y entrega algo verificable. Deja de valer como receta si tu revista marca desde el envío o si no hay pruebas de autor, casos en los que cambian los puntos de control, no el principio.
 
-Un índice solo puede juzgar lo que ve. Publica en el sitio, de forma fácil de hallar: objetivo y alcance, consejo editorial con sus afiliaciones, instrucciones para autores, proceso de evaluación, política de acceso, licencia, derechos, cargos o su ausencia, periodicidad, ISSN, contacto, y normas sobre correcciones, ética y conflictos de interés. La guía de DOAJ pide, entre otras cosas, política de acceso abierto, alcance, consejo con afiliaciones, instrucciones, proceso editorial, licencias, derechos, cargos y datos del editor.
+Para dibujar tu propio flujo, escribe en cada paso cuatro cosas: **qué entra**, **qué se hace**, **quién lo hace** y **qué condición permite avanzar**. Sin la cuarta, el diagrama es un dibujo bonito. Con ella, es un procedimiento. «Marcado: entra el texto corregido; la proveedora externa lo marca; avanza si valida contra el esquema y el inventario coincide» dice mucho más que una caja con la palabra «XML».
 
-No publiques políticas que no cumples. Si dices revisión por pares, debe ocurrir; si dices que no hay cargos, no puede haber. La coherencia entre lo declarado y lo practicado es lo que se evalúa.
+### Cuándo nace el XML
 
-En revistas académicas de acceso abierto, la guía de DOAJ exige como regla que cada artículo lo revisen al menos dos revisores independientes, con una excepción para ciertas disciplinas de artes y humanidades en que puede aplicarse revisión editorial por al menos dos editores, y fija además que, en las dos últimas entregas, no más del 25 % de los artículos de investigación tengan como autor a un editor, miembro del consejo o revisor. Son datos de un índice específico; no los generalices.
+La decisión de diseño con más consecuencias es el momento del marcado.
 
-### Metadatos
+![Tres estrategias comparadas según el momento en que se produce el XML: al principio, a mitad del proceso o al final](../../../assets/diagramas/clases/29-12-2.svg)
 
-Los **metadatos** son datos sobre los textos y la publicación: título, autoría, afiliación, resumen, palabras clave, fecha, volumen, número, páginas o localizador, idioma, licencia, identificadores. Deben ser idénticos en el artículo, en la página web y en cualquier depósito. Un nombre escrito de tres formas fragmenta la producción de una autora.
+La comparación ordena tres estrategias. Sostiene que ninguna es gratis: marcar pronto adelanta esfuerzo y protege la coherencia; marcar tarde aplaza la inversión y multiplica copias. No dice cuál elegir, porque depende del volumen de artículos, de las habilidades disponibles y de cuántos cambios tardíos tolera la revista.
 
-Para que las máquinas los lean, conviene un sitio que los exponga de manera estructurada; muchas plataformas de gestión editorial lo hacen, y la configuración es parte del trabajo. Un PDF escaneado sin texto seleccionable no se puede indexar bien.
+**XML al principio.** El manuscrito se convierte a XML apenas se acepta, o incluso antes, y la corrección se hace sobre él. La ventaja es que no hay traspasos posteriores. La dificultad es que correctoras y autoras deben trabajar sobre un formato que no conocen o con un editor que se lo oculte.
 
-Comprueba con una lista para cada artículo: título exacto, orden de autoría, nombres completos, resumen que no copie el primer párrafo, palabras clave específicas y fecha real.
+**XML a mitad.** Se corrige en el procesador de texto, que todos saben usar, y se marca cuando el texto está estable. Desde ahí, todo cambio se hace en el XML. El punto delicado es la frontera: debe quedar escrito que, a partir del marcado, el documento del procesador ya no se toca.
 
-### Identificadores
+**XML al final.** Se maqueta el PDF y luego alguien extrae el contenido y lo marca. Suele nacer de una exigencia tardía de un directorio. El proceso funciona, pero es frágil: la extracción desde PDF puede perder guiones, mezclar columnas, convertir ligaduras en símbolos extraños y deshacer tablas. Y la fuente real sigue siendo la maqueta.
 
-El **ISSN** identifica la publicación seriada en un soporte, y cada soporte puede tener el suyo. El nombre de la revista debe coincidir con el registro, algo que DOAJ exige de forma explícita. El **DOI** identifica de forma persistente un artículo u objeto, y lo registra una agencia; tiene costos y obligaciones de mantenimiento que verificar. El **ORCID** identifica a la persona investigadora. Ninguno sustituye a los metadatos ni a la calidad.
+### Puertas de control
 
-Un DOI registrado y apuntando a una página rota es peor que no tenerlo. Quien lo registra se compromete a mantenerlo.
+Una **puerta de control** es una condición que debe cumplirse para pasar de etapa. Conviene distinguir tres clases.
 
-### Acceso y licencias
+Las **automáticas** las ejecuta un programa: el XML está bien formado, valida contra el esquema, todos los `rid` apuntan a un `id`, los archivos gráficos referidos existen, las imágenes tienen la resolución mínima pedida. Son baratas, repetibles y ciegas al sentido.
 
-El **acceso abierto** permite leer sin pagar y, en sentido estricto, reutilizar según una licencia abierta. No es solo que el PDF esté en internet. La guía de DOAJ exige que el contenido sea libre de consulta sin demora ni registro obligatorio y con una licencia abierta, como las de Creative Commons, y que no se declare «todos los derechos reservados» en contenido abierto. Decide tu licencia con las autoras antes de publicar.
+Las **mixtas** usan un programa para señalar y una persona para decidir: un comprobador de enlaces indica que una dirección no responde; alguien determina si cambió o si el servidor estaba caído. Un informe de nombres con un solo apellido sugiere revisar, no corregir.
 
-Si tu revista no es de acceso abierto, hay índices que igual la aceptan; lee cada criterio.
+Las **humanas** requieren juicio: el pie de la figura describe lo que la figura muestra, el texto alternativo sirve, la afiliación es la que la autora declaró, el resumen de la web es el mismo del PDF y ambos dicen lo que dice el artículo.
 
-### Leer criterios y convertirlos en lista
+El criterio de diseño es comprobar cada cosa lo antes posible. Un permiso de figura que falta se resuelve con un correo antes del marcado; después de publicar, es un problema público. Y ninguna puerta debe poder saltarse sin dejar rastro. Si la prisa obliga a avanzar con un punto pendiente, se anota quién lo decidió, por qué y cuándo se revisará.
 
-![Secuencia de seis pasos: elegir índice, leer criterios vigentes, comprobar en el sitio, corregir, reunir pruebas y solicitar](../../../assets/diagramas/clases/29-12-2.svg)
+### Las pruebas de autor
 
-La secuencia va de elegir a solicitar. El paso decisivo es comprobar cada requisito en el sitio publicado, no en la memoria del equipo. Para cada criterio anota: qué dice, dónde está en tu sitio, estado (cumple, parcial, no), prueba y acción. Anota la fecha de consulta del criterio.
+Las **pruebas** son la versión compuesta que se envía a la autora antes de publicar. Sirven para detectar errores introducidos en producción, no para reescribir el artículo. Esa distinción debe estar escrita, porque si la autora añade un párrafo en pruebas, lo que se publica ya no es lo que se revisó.
 
-No lo confundas con un trámite: a menudo la autoevaluación revela que falta algo de fondo, como que la evaluación nunca se documentó.
+Los cambios de la autora vuelven al XML. Si ella anota en el PDF, alguien traslada cada anotación a la fuente y regenera. Lo cómodo es corregir en la maqueta; ahí se rompe la fuente única y el problema aparecerá en la próxima salida.
 
-### Latindex y otros
+Hay un caso límite frecuente: la corrección que afecta el sentido. Si Tomasa descubre en pruebas que una cifra de la tabla principal estaba mal, no basta con cambiarla. El editor debe saberlo, comprobar si cambia las conclusiones y decidir si se necesita nueva revisión.
 
-Latindex es un sistema regional de información sobre revistas de América Latina, el Caribe, España y Portugal que mantiene un directorio y un catálogo basado en características de calidad editorial. Para postular, lee la metodología vigente en su sitio y comprueba qué tipo de revistas acepta y qué antigüedad y formato exige; sus criterios se actualizan. Otros sistemas tienen reglas propias. No copies requisitos de memoria.
+### Corregir en la fuente
 
-### Visibilidad más allá de los índices
+![Ciclo de cuatro pasos ante un error detectado: corregir en el XML, volver a validar, regenerar las salidas y comprobar el resultado](../../../assets/diagramas/clases/29-12-3.svg)
 
-Un sitio rápido, con direcciones estables y texto real; resúmenes claros; títulos informativos; depósitos en repositorios permitidos; envío a bibliotecas; presencia en la comunidad; una lista de correo. Muchos lectores llegan por estos caminos. La visibilidad de una revista cultural suele apoyarse más en ellos que en bases académicas.
+El ciclo muestra el recorrido de toda corrección. La conclusión que sostiene es que un cambio no termina cuando se escribe: termina cuando se comprueba en las salidas y se registra. Deja de valer para retoques puramente visuales, como una línea huérfana en el PDF, que se resuelven en las reglas de composición y no en el contenido; aun así, conviene anotarlos para que no se pierdan al regenerar.
 
-### Ofertas engañosas
+### Versiones y registro
 
-Desconfía de quien ofrece indexación pagada rápida, factores de impacto inventados o «bases» sin criterios públicos ni responsables. Antes de pagar, averigua quién está detrás, qué criterios publica y si las revistas que dice incluir lo confirman. No exhibas en tu sitio un índice que no te ha aceptado.
+Un flujo serio responde en cualquier momento a la pregunta: ¿qué decía el artículo el día que se publicó? Para eso se guardan los estados. No hace falta una herramienta sofisticada; hace falta una convención. Un sistema de control de versiones guarda cada cambio con su autor, fecha y mensaje. Una carpeta por versión publicada, con un nombre ordenable y un archivo de registro, también sirve si se respeta.
 
-### Mantener la inclusión
+Cada entrada del registro dice qué cambió, por qué, quién lo pidió y quién lo hizo. «Arreglos varios» no es un registro. «Se corrige el volumen en la tercera referencia, detectado por la autora en pruebas» sí.
 
-Entrar no es para siempre. Los índices pueden revisar y retirar revistas que dejan de publicar o incumplen. Actualiza cambios de consejo, de dirección web o de política, y respeta los procedimientos de cada uno para informarlos.
+Después de publicar, las reglas cambian. Un error sustantivo no se sustituye en silencio: se comunica con un aviso, como verás en Retractaciones y correcciones. El XML corregido y el aviso quedan relacionados, y la versión anterior se conserva.
 
-### Visibilidad y ética
+### Depósito y distribución
 
-No manipules citas pidiendo a autoras que citen la revista, ni publiques textos de baja calidad para alcanzar un mínimo. Eso se detecta y destruye lo que se buscaba. Publica menos y mejor si hace falta, y ajusta la periodicidad.
+La última etapa envía el resultado fuera. Los metadatos van a la agencia de registro del identificador, si la revista usa DOI; el texto o los datos descriptivos van a directorios e índices; una copia puede ir a un archivo de preservación. Cada destino pide su formato y sus campos, y sus requisitos cambian: verifica la documentación vigente antes de automatizar.
 
-### La página de cada artículo
+El depósito es un traspaso, y todo traspaso puede fallar en silencio. Comprueba la recepción: que el identificador resuelve a la página correcta, que el directorio muestra el título y los nombres bien escritos, que las tildes no llegaron convertidas en signos extraños. La codificación de caracteres es un punto clásico de fallo entre sistemas.
 
-Los índices y los buscadores no leen la revista como una persona que hojea. Entran por una página concreta, y esa página tiene que bastarse. Debe mostrar el título completo, los nombres y afiliaciones de quienes firman, el resumen, las palabras clave, la fecha de publicación, el volumen y número, las páginas o el localizador, la licencia, el identificador si existe y un enlace al texto completo. Si alguna de esas cosas solo está dentro del PDF, una máquina puede no encontrarla.
+### Qué entra al flujo
 
-Comprueba que la dirección de la página sea estable y legible, que no dependa de una sesión ni de una ventana emergente, y que funcione sin pedir registro para leer lo que declaras abierto. Haz la prueba en un navegador sin haber iniciado sesión y en un teléfono. Lo que ve alguien externo es lo que se evalúa.
+Casi todos los tropiezos de la producción nacen en la entrada. Un flujo necesita definir qué es un paquete completo antes de aceptarlo. Para un artículo suele incluir el texto en su versión aceptada, las figuras como archivos separados y no pegadas en el documento, las tablas como tablas, la lista de autores con sus afiliaciones confirmadas, las declaraciones de financiación y conflictos, los permisos de material ajeno y el resumen en las lenguas que pida la revista.
 
-No olvides la página de cada número, con su índice y la fecha, ni la página general de la revista, con sus políticas. Si tienes que elegir, arregla primero las páginas de los artículos y las políticas: son las dos que más se consultan.
+La figura pegada dentro del documento es el caso típico. El procesador de texto puede haberla reducido y comprimido sin avisar. Si producción la extrae de ahí, obtendrá una versión degradada, y el problema aparecerá cuando ya no quede tiempo para pedir el original. Pide los archivos por separado desde el envío y revísalos al recibirlos.
 
-### Resumen y palabras clave que ayudan
+El paquete de entrada tiene además una función de acuerdo. Cuando la autora entrega y la editora confirma que está completo, ambas saben desde dónde se empieza. Todo lo que llegue después es un cambio, con su costo y su registro, y no una pieza que simplemente faltaba.
 
-Un resumen informativo dice qué pregunta se trató, cómo se trató y qué se encontró o propuso, sin adornos. No empieces con «en este artículo se habla de» ni copies la introducción. Las palabras clave deben ser las que usaría quien busca: términos del área, nombres de lugares o periodos, sin repetir solo palabras del título. Entre tres y seis suelen bastar, pero sigue la norma que te pida el índice o la plataforma.
+### Quién puede tocar qué
 
-Para una revista con lectores en más de una lengua, un resumen y palabras clave en inglés amplían el alcance, siempre que sean fieles y revisados. No uses una traducción automática sin revisión, porque un término técnico mal traducido aleja a quien buscaba.
+Un flujo con fuente única necesita decidir permisos. Si cualquiera puede abrir el XML y arreglar algo, la fuente única se convierte en una fuente única llena de cambios que nadie recuerda. Conviene que haya una persona responsable del archivo en cada momento, que entregue la posta de forma explícita: de la proveedora a la editora técnica, de la editora técnica a quien publica.
 
-### Depósitos y políticas de autoarchivo
+El problema de dos personas editando a la vez es real y silencioso. Una guarda su versión, la otra guarda la suya encima y el primer cambio desaparece sin dejar huella. Un sistema de control de versiones avisa del choque; una convención sencilla, como anunciar en un canal común quién tiene el archivo, lo previene en equipos muy pequeños.
 
-Muchas autoras quieren depositar su artículo en un repositorio institucional o temático. Declara qué versión pueden depositar, la enviada, la aceptada o la publicada, y cuándo. Una política clara evita conflictos y aumenta la visibilidad de la revista, porque cada copia depositada con referencia a la original apunta a ella. Las condiciones de cada repositorio y las licencias aplicables son propias, así que verifícalas.
+También hay que decidir qué ocurre con las herramientas que ocultan el XML. Algunos editores muestran el texto como en un procesador y guardan las etiquetas por detrás. Facilitan el trabajo de correctoras y autoras, pero no eliminan la necesidad de que alguien mire la estructura de vez en cuando, porque un texto puede verse bien y haber perdido una marca.
 
-### Medir sin obsesionarse
+### El calendario del número
 
-Puedes observar cuántas visitas reciben los artículos, qué consultas traen lectores y dónde aparecen citados. Esas cifras tienen límites: un robot infla visitas, una cita puede tardar años y en muchas disciplinas la lectura no deja rastro medible. Úsalas para detectar problemas, como un artículo cuya página nadie alcanza porque el enlace falla, y no para juzgar el valor de un texto. Declara cómo recoges estadísticas y respeta la privacidad de quienes visitan.
+Un flujo también es un reloj. Las etapas tienen duración y dependencias: no se generan pruebas sin marcado, no se deposita sin publicar. Si el número tiene fecha, se calcula hacia atrás: publicación, depósito, aprobación de pruebas, envío de pruebas, marcado, corrección, cierre de originales.
 
-### Revisar tu sitio como lo haría un evaluador
+Las esperas externas son las que más descuadran. Una autora que tarda en aprobar, un permiso que no llega, una proveedora con cola. Por eso conviene fijar plazos explícitos y prever qué pasa si se incumplen: el artículo pasa al número siguiente o se publica en línea por adelantado, según lo que permita la política de la revista. Decidirlo antes evita negociar bajo presión, que es cuando se saltan las puertas de control.
 
-Pide a alguien que no conozca la revista que responda en diez minutos: ¿quién la edita?, ¿cómo se evalúa?, ¿cuánto cuesta publicar?, ¿bajo qué licencia?, ¿cuándo salió el último número? Cada pregunta sin respuesta es un requisito sin evidencia. Este ejercicio revela más que una lista rellenada de memoria, porque muestra lo que se ve de verdad.
+Publicar artículos a medida que están listos, sin esperar el número completo, reduce los atascos, pero cambia cosas: la paginación, la forma de citar y la fecha que figura en los metadatos. Si la revista lo adopta, el XML debe poder actualizarse cuando el artículo se asigne a un número, y ese cambio debe seguir el mismo ciclo que cualquier corrección.
 
-### Nombrar la revista siempre igual
+### Cuando el flujo falla
 
-La identidad de una revista en los sistemas depende de cosas tan simples como escribir su nombre de la misma forma. Si la portada dice «Estudios del Puerto», el sitio «Revista Estudios del Puerto» y los PDF «E. del Puerto», una base puede tratarlas como tres cosas. Decide el título oficial, que debe coincidir con el del registro del ISSN, y úsalo en la portada, la página, las cabeceras, los metadatos y las citas sugeridas. La abreviatura, si la usas, también se fija y se declara.
+Todo flujo tiene un mal día: la proveedora entrega un archivo que no valida, la herramienta que genera el PDF deja de funcionar tras una actualización o el directorio rechaza un envío sin explicar por qué. Conviene haber decidido de antemano qué se hace.
 
-El mismo cuidado vale para las afiliaciones y los lugares. «Universidad del Litoral», «Univ. Litoral» y «UL» son tres formas; acuerda una y revísala en cada número. Los nombres de las personas merecen más atención todavía: pregunta a cada autora cómo quiere figurar, con sus tildes y su orden de apellidos, y conserva esa forma.
+Primero, aislar. Si una salida falla, comprueba si falla también con un artículo anterior que funcionaba. Si ese también falla, el problema está en la herramienta; si no, está en el archivo nuevo. Segundo, no parchear en la salida para cumplir el plazo sin anotarlo. Si no queda más remedio que retocar un PDF a mano, se registra, se abre una tarea para llevar el cambio a la fuente y se marca ese PDF como excepción. Tercero, conservar la última configuración que funcionaba: plantillas, reglas de transformación y versiones de programas. Poder volver atrás convierte una crisis en una molestia.
 
-Cada error pequeño se multiplica cuando los datos se copian entre sistemas, y corregirlo después puede requerir pedir a cada lugar que lo actualice, cosa que no siempre ocurre.
+Después del mal día, dedica media hora a preguntar qué puerta habría detectado el problema antes. A veces la respuesta es añadir un control; otras, quitar uno que todos se saltan porque no sirve.
 
-### El calendario de la visibilidad
+### La inversión inicial
 
-La indexación no es un evento, sino una tarea recurrente que conviene poner en el calendario. Al publicar cada número: cargar metadatos, verificar enlaces, depositar si corresponde, informar a directorios que lo pidan y guardar pruebas. Cada seis meses: revisar que las políticas del sitio sigan diciendo la verdad. Cada año: releer los criterios de los índices en que estás y de los que quieres, anotar cambios y decidir.
+El obstáculo real es el costo de empezar: escribir o adaptar transformaciones, diseñar plantillas, aprender, probar. Para una revista pequeña puede parecer desproporcionado. La respuesta sensata no es todo o nada. Puedes empezar por lo que más duele: generar los metadatos y la página web desde el XML y dejar el PDF para después. O usar una plataforma que incluya parte de la conversión. O encargar el marcado y mantener en casa los controles.
 
-Asigna responsable a cada una de esas acciones. Si todas recaen en la directora, se harán tarde; si no recaen en nadie, no se harán. Calcula las horas, porque son parte del presupuesto, y déjalo escrito junto al resto del cronograma del número.
-
-### Visibilidad sin sacrificar la línea
-
-Puede haber la tentación de cambiar la línea para encajar en un índice: abandonar el ensayo narrativo porque el índice privilegia artículos de investigación, o imponer un formato que ahuyenta a las autoras de la comunidad. A veces el cambio vale la pena y a veces no. Antes de hacerlo, pregunta qué público ganas, cuál pierdes y si los criterios coinciden con el propósito que escribiste. Una revista puede elegir conscientemente no entrar en un índice, y decirlo, sin que ello sea una falla.
-
-Si decides adaptarte, hazlo con fecha y aviso, y documenta qué cambia para quienes envían.
-
-### Preparar la solicitud
-
-Cuando llegue el momento, reúne en una carpeta las pruebas: enlaces a cada política, capturas fechadas, ejemplos de fichas de evaluación sin datos personales, lista de números con fechas reales y sus índices. Responde a las preguntas del formulario con la información publicada, no con intenciones. Si algo está en preparación, no lo presentes como hecho.
-
-Guarda copia de lo enviado y de las respuestas. Si te piden cambios, contesta dentro del plazo, di qué hiciste y dónde verlo. Muchas solicitudes se pierden por no responder a tiempo y no por el contenido.
-
-### Una autoevaluación que no se autoengaña
-
-El mayor riesgo al autoevaluarse es puntuarse con generosidad. «Tenemos evaluación» puede querer decir que alguien leyó el texto, «tenemos consejo» que hay nombres en una página. Para evitarlo, usa tres estados con reglas claras. **Cumple** solo si hay una prueba que una persona ajena puede ver en el sitio o en un documento fechado. **Parcial** si existe la práctica pero no está publicada, o está publicada pero no se aplica a todos los textos. **No** si no hay ni práctica ni página.
-
-Escribe junto a cada estado la prueba concreta, como la dirección de una página o el nombre de un archivo. Cuando no puedas escribirla, el estado no es «cumple», por muy seguro que estés. Pide a otra persona que verifique la mitad de las casillas sin que le expliques nada y compara. Las diferencias muestran dónde el equipo sabe cosas que nadie más puede ver.
-
-Ordena después las carencias por dos ejes: cuánto pesa para el índice que te interesa y cuánto cuesta arreglarla. Empieza por lo que pesa mucho y cuesta poco, como publicar el alcance o el contacto, y planifica con fechas lo que pesa mucho y cuesta mucho, como implantar la evaluación.
-
-### Lo que la evaluación previa no puede prometer
-
-Cumplir una lista no asegura la aceptación. Los índices pueden aplicar juicio sobre la calidad y la pertinencia, pedir aclaraciones o tener colas. Tampoco asegura citas, lectores ni prestigio. Cuando expliques a las autoras o a la entidad que financia qué se busca, di con exactitud: «postularemos a tal índice tras completar tales cambios», y no «quedaremos indexados en tal fecha», que depende de terceros. La sobriedad protege la confianza y evita tener que retractarse.
-
-### Informar a las autoras
-
-Las autoras tienen derecho a saber dónde estará su texto. Comunícales en la aceptación qué índices y directorios incluyen hoy la revista, cuáles se están solicitando y qué metadatos se usarán, y pídeles que confirmen su forma de nombre, afiliación y ORCID. Si alguna necesita que su texto figure en un sistema que no tienes, lo sabrá antes de aceptar. Actualiza esa nota cuando cambie la situación y no dejes en tus plantillas menciones antiguas de inclusiones que se perdieron.
-
-### Regularidad que se puede demostrar
-
-La regularidad no se declara: se muestra. Un sitio que anuncia dos números al año y solo tiene el último, sin fechas, no permite comprobar nada. Mantén visibles todos los números publicados, cada uno con su fecha real de salida, su índice y sus textos. Si hubo un retraso o un número doble, explícalo en una nota en lugar de ocultarlo, porque un evaluador que encuentra un hueco sin explicación supondrá lo peor.
-
-Para una revista anual como Estudios del Puerto, cada fallo pesa más, porque un año sin número es una parte grande de su historia reciente. Si la producción depende de una ayuda que llega tarde, conviene mover la fecha anunciada a un mes que se pueda cumplir antes que seguir incumpliendo la de siempre. La periodicidad declarada y la observada deben coincidir; si no, cambia una de las dos.
-
-Conserva además las pruebas de publicación, como el registro interno de entregas que propusimos al hablar de periodicidad. Cuando un índice o una autora pregunte cuándo apareció un texto, podrás responder con un documento y no con memoria.
-
-### Contenido que no conviene forzar
-
-Algunos equipos, para alcanzar un mínimo de artículos, parten un estudio en dos, publican textos de poca entidad o piden trabajos al propio consejo. Las tres prácticas dañan a la revista y algunas chocan con criterios explícitos, como los límites sobre autores vinculados. Es preferible esperar y publicar un número honesto, o reconocer que hoy la revista no cumple el umbral y que ese no es un objetivo posible sin cambiar la forma de trabajar.
-
-### Un caso de metadatos que falla en silencio
-
-Imagina un artículo publicado correctamente en papel cuyo PDF lleva como título interno «documento final 3», sin autoría en las propiedades, con el resumen solo dentro de la maqueta y con una página web que muestra el nombre de la autora abreviado. Todo se ve bien para quien lo abre. Para un buscador, el título que aparece es «documento final 3», la autora es otra y el resumen no existe. Nadie reclama, porque el texto está ahí; simplemente no llega a quien lo busca.
-
-La corrección es poco vistosa: rellenar las propiedades del archivo, escribir en la página los mismos datos que en la cubierta y comprobar el resultado buscando el título entre comillas unas semanas después. Ese último paso no garantiza nada, porque los buscadores deciden cuándo y qué recorren, pero sirve para detectar errores que de otro modo nunca saldrían a la luz. Añádelo a la lista de cierre de cada número y asigna quién lo hace.
-
-### Bibliotecas y catálogos, el camino olvidado
-
-Además de los índices académicos, las bibliotecas son una puerta directa a lectores. Ofrece ejemplares a la biblioteca de tu ciudad, a la de la universidad cercana si hay, y a la biblioteca nacional según lo que exija la ley de depósito aplicable. Antes de enviar, pregunta qué aceptan y qué datos necesitan para catalogar. Una nota que acompañe al ejemplar con el título, el ISSN, la periodicidad, el contacto y los números que envías facilita mucho su trabajo.
-
-Cuando la catalogan, comprueba cómo aparece en su catálogo y avisa de errores con cortesía. El registro de una biblioteca puede alimentar otros sistemas, así que un error allí se propaga. Guarda la referencia del registro en tu archivo y vuelve a enviar los números nuevos cuando salgan, porque una colección con huecos pierde utilidad para quien investiga.
-
-### Visibilidad como servicio al lector
-
-Todo lo anterior puede resumirse en una pregunta: si alguien necesita este texto dentro de diez años, ¿lo encontrará y sabrá de dónde viene? Los índices son un medio para responder que sí, no el fin. Cuando dudes sobre una tarea, pregúntate si ayuda a esa persona. Un título informativo, una página estable y un nombre bien escrito casi siempre ayudan; un logotipo colgado sin respaldo, nunca.
-
-### Qué decir cuando todavía no estás indexada
-
-Mientras preparas la solicitud, explica con exactitud la situación a quienes envían textos: qué identificadores tienes, en qué catálogos figuras hoy y qué estás preparando, sin fechas que dependan de otros. Una frase como «la revista tiene ISSN y está en la biblioteca local; prepara su postulación a un directorio» es verificable y no crea falsas expectativas. Si alguien necesita una indexación concreta para una evaluación, conviene que lo sepa antes de enviar y que pueda elegir otro lugar. Perder un texto por decir la verdad es preferible a recibirlo con una promesa que no podrás cumplir y que después habrá que explicar.
+Para decidir, mide antes. Cuenta cuántas veces se copia cada dato, cuántas horas consume cada número y qué errores se publicaron en el último año. Con esos datos propios, por modestos que sean, la conversación deja de ser sobre gustos. Recuerda que también hay un costo de mantenimiento: las normas cambian, las herramientas se actualizan y alguien debe saber arreglar la transformación cuando la persona que la escribió se haya ido.
 
 ## Ejemplo guiado
 
-Estudios del Puerto; datos inventados.
+El caso es ficticio. Ximena decide probar el flujo con el artículo de Tomasa antes de aplicarlo al número completo.
 
-**Antes.** Sitio con PDF escaneados, sin consejo visible, sin licencia, sin política de evaluación. Solicitud rechazada.
+**Paso 1: escribir el flujo actual.** Dibuja lo que ocurre hoy, sin mejorarlo: documento aceptado, maqueta, PDF, copia a la web, formularios. Marca con un punto rojo cada copia manual. Son cuatro: título y resumen a la web, datos a dos formularios, referencias a la página. El dibujo le muestra por qué el resumen divergió: se corrigió en la maqueta después de copiarlo a la web.
 
-**Paso 1: elegir.** Para sus lectoras, DOAJ y el catálogo Latindex.
+**Paso 2: elegir el momento del marcado.** La correctora trabaja en procesador de texto y no habrá recursos para cambiarlo este año. Elige XML a mitad. Escribe la regla de frontera: «Una vez que el texto entra a marcado, el documento corregido se archiva como referencia y no se modifica. Todo cambio posterior se hace en el XML».
 
-**Paso 2: leer.** Jimena anota la fecha de consulta de cada guía.
+**Paso 3: definir puertas.** Antes de marcar: figuras en su formato final, permisos en la carpeta, nombres y afiliaciones confirmados por las autoras. Después de marcar: validación, inventario coincidente. Antes de publicar: pruebas aprobadas, resumen idéntico en todas las salidas, texto alternativo revisado.
 
-**Paso 3: lista.**
+**Paso 4: probar con un error.** Aquí está el caso probado. Tomasa, al leer las pruebas, avisa de que un tramo del río aparece como «tramo 6» en el texto y como «tramo 8» en la tabla. La primera reacción de Ximena es abrir la maqueta. Se detiene. Sigue el ciclo: busca el dato en la libreta de campo que le envía Tomasa, confirma que es el ocho, corrige en el XML, valida, regenera PDF y HTML, y compara ambos. Descubre algo más: el texto alternativo de la figura también menciona el tramo seis. Nadie lo habría visto en el PDF, porque el texto alternativo no se imprime.
 
-| Requisito | Estado | Acción |
-| --- | --- | --- |
-| Alcance publicado | Parcial | Redactar página |
-| Consejo con afiliaciones | No | Publicar y pedir consentimiento |
-| Proceso de evaluación | No | Definirlo y aplicarlo antes de declarar |
-| Licencia | No | Acordar con autoras; no aplicar retroactivamente sin permiso |
-| Texto seleccionable | No | Rehacer PDF desde originales |
-| ISSN visible | Sí | Verificar que el título coincida |
+**Paso 5: registrar.** Anota: «Corrección de número de tramo en párrafo de resultados y texto alternativo de la figura 1. Solicitada por la autora en pruebas. Verificada contra libreta de campo. Sin efecto en conclusiones, según la autora y el editor».
 
-**Paso 4: límite.** DOAJ pide al menos cinco artículos de investigación al año y la revista publica seis. Cumple ese punto, pero no la licencia ni la revisión, así que no postula todavía.
+**Paso 6: repetir con un caso incómodo.** Ximena no se queda con la prueba fácil. Toma un segundo artículo del número, inventado como el primero, que tiene una ecuación y un nombre de autora con dos apellidos y una partícula. Lo pasa por el mismo recorrido. La ecuación se ve bien en el PDF y aparece como imagen sin descripción en la web. El nombre queda ordenado por la partícula en el envío al directorio. Ninguno de los dos problemas lo habría mostrado el primer artículo. Anota ambos, corrige el nombre en la fuente tras preguntar a la autora y deja la ecuación como requisito pendiente para la proveedora.
 
-**Paso 5: plan.** Seis meses para publicar políticas, aplicar la evaluación en el número siguiente, licenciar los nuevos artículos y pedir permiso para los antiguos.
+La lección es que un caso probado no es una garantía general. Elige los casos de prueba por lo que puede fallar: el artículo con más tablas, el de nombres más complejos, el que tiene material en otra lengua.
 
-**Paso 6: decisión.** Latindex se revisará con su metodología vigente; si exige más años o formato, lo anotan.
+**Antes y después.** Antes, la corrección habría ocurrido en la maqueta, el PDF quedaría bien y la web seguiría con el error. Después, las salidas coinciden y queda constancia de por qué cambió. La prueba no demuestra que el flujo sea infalible: demuestra que un cambio se propaga y que alguien supo dónde buscar.
 
-**Después.** La solicitud se hace cuando las pruebas existen, y la revista mejora aunque nadie la indexe.
-
-### Segundo caso: una revista literaria que no quiere DOI
-
-Una revista literaria inventada se pregunta si debe registrar DOI porque «todas las serias lo hacen». Analizan: su público no usa bases académicas, las autoras no acreditan puntajes, el presupuesto es ajustado.
-
-**Paso 1: objetivo.** Ser encontrada por lectores y docentes, y que los textos sean citables.
-
-**Paso 2: decisión.** Sin DOI por ahora. En su lugar, direcciones estables, página por texto con autoría, fecha y número, ISSN, depósito según la ley y envío de ejemplares a bibliotecas.
-
-**Paso 3: revisión.** En un año verán si alguien pidió DOI o si docentes necesitan otra cosa.
-
-La lección es que no hay una escalera única de prestigio: los medios sirven a fines.
-
-Para cerrar el caso, Jimena escribe junto a cada acción del plan cuál de las capas de la primera figura afecta. Publicar el consejo y la política de evaluación pertenece al proceso visible; rehacer los PDF y unificar nombres, a los metadatos; cumplir el número anual, a la regularidad. Descubre que casi todas sus acciones estaban en los niveles de abajo y que ninguna era «postular». Ese orden explica el rechazo anterior mejor que cualquier queja sobre el formulario: había pedido la última capa sin haber construido las primeras, y el índice solo confirmó lo que un lector atento habría visto en el sitio.
+**Lo que Ximena anota como pendiente.** La tabla principal se ve mal en el teléfono. La regla de transformación no prevé tablas anchas. No la arregla retocando el HTML a mano; abre una tarea para ajustar la transformación y, mientras tanto, documenta la limitación.
 
 ## Práctica
 
-**Materiales.** Una revista real con sitio público, las guías vigentes de dos índices.
+**Taller: diseña y prueba un flujo.** Duración orientativa: tres horas.
 
-**Tiempo.** Unos 150 minutos.
+**Materiales.** El archivo `articulo-breve.xml` de la clase anterior; una herramienta que convierta XML en HTML (puede ser una hoja XSLT sencilla, un conversor disponible o, si no puedes ejecutar nada, una simulación a mano muy rigurosa); un programa de diagramas o papel; un editor de texto.
 
-1. **Elegir (15 min).** Dos índices y por qué.
-2. **Leer (30 min).** Extrae requisitos con fecha de consulta.
-3. **Comprobar (45 min).** Cada requisito, con prueba.
-4. **Metadatos (30 min).** Revisa tres artículos.
-5. **Plan (20 min).** Acciones, responsables y fechas.
-6. **Balance (10 min).** ¿Vale la pena postular ahora?
+**Pasos.**
 
-**Entregables.** `indexacion.md` y `evidencias/`.
+1. (30 minutos) Dibuja `flujo-actual.md`: cómo se produciría hoy tu artículo sin fuente única. Señala cada copia manual.
+2. (40 minutos) Diseña `flujo-xml.md` con un diagrama y, por cada paso, entrada, acción, responsable y condición de avance.
+3. (20 minutos) Escribe la lista de controles en `controles.md`, separados en automáticos, mixtos y humanos.
+4. (40 minutos) Genera al menos dos salidas desde tu XML. Si simulas, escribe la regla aplicada a cada elemento.
+5. (30 minutos) Caso probado: pide a otra persona que señale un error en una salida. Corrige en la fuente, regenera y compara. Documenta en `caso-probado.md` qué cambió en cada salida.
+6. (20 minutos) Escribe en media página qué automatizarías primero y por qué, con los datos de tu propio conteo de copias.
+
+**Entregables.** `flujo-actual.md`, `flujo-xml.md`, `controles.md`, `caso-probado.md`.
+
+Si no logras ejecutar ninguna transformación, dilo en el informe. Una simulación honesta vale; un resultado inventado no.
 
 ## Ejercicios
 
-### 1. Clasificar
+**1. Contar copias (básico).** Describe un proceso real que conozcas, aunque no sea editorial, en el que el mismo dato se escriba en varios lugares. *Criterio:* identificas el origen legítimo del dato y cada copia. *Pista:* pregunta qué ocurre si el dato cambia mañana.
 
-Di si es catálogo, directorio o base: una biblioteca nacional, DOAJ, una base con citas.
+**2. Puertas con condición (básico).** Convierte estas etapas en puertas verificables: «revisar figuras», «mirar referencias», «aprobar el PDF». *Criterio:* cada condición se puede responder con sí o no y tiene responsable. *Solución comentada:* «revisar figuras» podría ser «cada figura tiene archivo en el formato pedido, texto alternativo y permiso archivado».
 
-**Criterio de aceptación:** razón para cada una. **Pista:** mira qué ofrece.
+**3. Elegir el momento (intermedio).** Para una revista con cuatro artículos al año y otra con doscientos, recomienda cuándo generar el XML. *Criterio:* la recomendación usa volumen, habilidades y cambios tardíos, y dice qué dato te haría cambiar de opinión. *Pista:* la frecuencia cambia cuánto se amortiza la inversión.
 
-### 2. Metadatos incoherentes
+**4. Corrección tardía (intermedio).** Una autora pide añadir dos referencias en pruebas. Escribe la respuesta y el procedimiento. *Criterio:* distingue error de producción y cambio de contenido, e indica quién decide. *Solución comentada:* no lo decide quien maqueta; el editor valora si el cambio altera lo revisado.
 
-Una autora figura como «M. Pérez», «María Pérez R.» y «Pérez, María». Propón arreglo.
+**5. Fallo silencioso (avanzado).** Diseña una comprobación que detecte que un depósito llegó incompleto o con caracteres dañados. *Criterio:* dice qué se consulta, cuándo, contra qué y qué se hace si falla. *Pista:* compara el dato de origen con lo que muestra el destino, no con lo que creíste enviar.
 
-**Criterio de aceptación:** una forma acordada con ella y correcciones. **Pista:** pide su ORCID si lo tiene.
-
-### 3. Declaración falsa
-
-Un sitio dice «arbitrada» y no lo es. Redacta la corrección.
-
-**Criterio de aceptación:** describe lo que realmente ocurre. **Solución comentada:** decir lectura editorial es honesto y suficiente.
-
-### 4. Lista comprobable
-
-Convierte «la revista debe tener transparencia» en cinco comprobaciones.
-
-**Criterio de aceptación:** cada una es verificable en el sitio. **Pista:** piensa en páginas concretas.
-
-### 5. Oferta sospechosa
-
-Lee un correo inventado que ofrece «índice internacional» por un pago y escribe cómo verificarlo.
-
-**Criterio de aceptación:** al menos tres comprobaciones. **Pista:** responsables, criterios y lista pública.
+**6. Plan de salida (avanzado).** La persona que escribió las transformaciones deja la revista. Redacta el documento que debería haber dejado. *Criterio:* otra persona con conocimientos básicos podría generar el próximo número. *Solución comentada:* versiones de herramientas, pasos en orden, ejemplo de entrada y salida esperada, problemas conocidos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Rechazo por requisitos visibles | No se leyeron | Autoevaluar antes |
-| Políticas que no se cumplen | Se copiaron de otra revista | Declarar lo que se hace |
-| Metadatos distintos según el sitio | Varias fuentes de datos | Un origen y revisión |
-| DOI roto | Sin mantenimiento | Comprobar enlaces |
-| Pagar por índice falso | Urgencia | Verificar antes |
-| Exhibir logotipos sin inclusión | Confusión o engaño | Retirar |
+| PDF y web discrepan | Se corrigió en una salida | Prohíbe editar salidas y regenera desde la fuente |
+| El proveedor entrega y nadie revisa | No hay criterios de aceptación | Define puertas y un inventario de comparación |
+| Cambios que reaparecen | Se retocó la maqueta y luego se regeneró | Lleva el cambio a la fuente o a las reglas |
+| Nadie sabe qué versión se publicó | No hay registro | Conserva cada estado publicado con fecha y motivo |
+| Todo se atasca al final | Permisos y nombres se piden tarde | Adelanta esas comprobaciones al inicio |
+| La web es ilegible en teléfonos | La salida no se probó aparte | Revisa cada formato en su contexto de uso |
+| El índice muestra signos extraños | Problema de codificación al depositar | Verifica en el destino y declara UTF-8 |
 
-El error más grave es anunciar una indexación que no existe. El más común, solicitar sin revisar el sitio con ojos ajenos.
+El error más grave es confundir tener un XML con tener un flujo. El archivo es una pieza; el flujo incluye la regla de dónde se corrige. Sin esa regla, la revista paga el costo del marcado y conserva el problema que quería resolver. El segundo es automatizar un proceso confuso: un programa ejecutará la confusión con gran rapidez. Primero se entiende y se escribe el recorrido; después se automatiza.
 
 ## Autoevaluación
 
-**1. ¿Estar en un catálogo significa estar arbitrada?**
+**1. ¿Qué es la fuente única?**
 
 <details><summary>Respuesta</summary>
 
-No; el catálogo registra la existencia y no evalúa el proceso de cada texto.
+Un archivo de referencia del que derivan todas las salidas, de modo que las correcciones se hacen en él y se propagan al regenerar.
 
 </details>
 
-**2. ¿Qué base sostiene la visibilidad?**
+**2. ¿Basta con entregar un XML a un directorio para tenerla?**
 
 <details><summary>Respuesta</summary>
 
-La regularidad; sin entregas verificables, el resto no sirve.
+No. Si el PDF y la web se producen por otro camino, existen dos orígenes que pueden discrepar.
 
 </details>
 
-**3. ¿Qué pide DOAJ a una revista nueva?**
+**3. ¿Qué puede comprobar un validador y qué no?**
 
 <details><summary>Respuesta</summary>
 
-Según su guía consultada, más de un año de historia o al menos diez artículos antes de postular; conviene verificar la versión vigente.
+Puede comprobar la forma y las reglas del esquema, y con reglas adicionales, algunos enlaces o archivos. No puede saber si los datos son verdaderos ni si el texto alternativo sirve.
 
 </details>
 
-**4. ¿Qué es un metadato?**
+**4. ¿Qué riesgo tiene generar el XML desde el PDF final?**
 
 <details><summary>Respuesta</summary>
 
-Un dato estructurado que describe un texto o publicación.
+La extracción puede dañar guiones, columnas, caracteres y tablas, y la maqueta sigue siendo la fuente real, así que las divergencias persisten.
 
 </details>
 
-**5. ¿Qué hacer antes de aplicar una licencia abierta a artículos antiguos?**
+**5. Una autora corrige una cifra importante en pruebas. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Contar con el permiso de quien tenga los derechos.
+Avisar al editor, verificar el dato, decidir si afecta las conclusiones o exige nueva revisión, corregir en la fuente, regenerar y registrar.
 
 </details>
 
-**6. ¿Qué señales delatan una oferta engañosa?**
+**6. ¿Qué cuatro datos debe tener cada paso del diagrama?**
 
 <details><summary>Respuesta</summary>
 
-Pago rápido, ausencia de criterios y responsables públicos y métricas sin origen.
+Qué entra, qué se hace, quién lo hace y qué condición permite avanzar.
 
 </details>
 
-**7. ¿Toda revista debe buscar índices académicos?**
+**7. ¿Cómo comprobarías un depósito?**
 
 <details><summary>Respuesta</summary>
 
-No; depende de su público y propósito.
+Consultando el destino después del envío: que el identificador resuelve, que título, nombres y caracteres se ven bien y que los campos coinciden con la fuente.
+
+</details>
+
+**8. Una revista pequeña no puede automatizar todo. ¿Por dónde empieza?**
+
+<details><summary>Respuesta</summary>
+
+Por lo que genera más copias y errores según su propio registro, a menudo metadatos y web, dejando el resto para una etapa posterior con la frontera claramente escrita.
 
 </details>
 
@@ -398,124 +311,76 @@ No; depende de su público y propósito.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Indexación | indexing | Inclusión en un sistema que describe y permite buscar. |
-| Directorio | directory | Lista de publicaciones que cumplen criterios. |
-| Metadatos | metadata | Datos que describen un recurso. |
-| DOI | Digital Object Identifier | Identificador persistente de un objeto digital. |
-| ORCID | ORCID iD | Identificador persistente de una persona investigadora. |
-| Acceso abierto | open access | Lectura libre y reutilización según licencia. |
-| Licencia | license | Permiso con condiciones para usar una obra. |
-| Resumen | abstract | Síntesis de un artículo. |
+| Flujo de producción | production workflow | Secuencia de pasos, responsables y condiciones hasta publicar |
+| Fuente única | single source publishing | Todas las salidas derivan de un mismo archivo |
+| Transformación | transformation | Reglas que convierten un formato en otro |
+| XSLT | XSL Transformations | Lenguaje del W3C para transformar documentos XML |
+| Puerta de control | quality gate | Condición que debe cumplirse para avanzar |
+| Pruebas | proofs | Versión compuesta que se revisa antes de publicar |
+| Depósito | deposit | Envío de texto o metadatos a un servicio externo |
+| Control de versiones | version control | Registro de cambios con autor, fecha y motivo |
+| Codificación | character encoding | Forma en que las letras se guardan como números |
+| Preservación | preservation | Conservación del contenido a largo plazo |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `indexacion.md`: requisitos de dos índices y autoevaluación de una revista.
+La evidencia es un **diagrama de un flujo XML con entradas, validaciones y salidas y un caso probado**.
 
 Lista de verificación:
 
-- Cada requisito indica su fuente y fecha de consulta.
-- Cada uno tiene estado y prueba.
-- Se revisan metadatos de al menos tres artículos.
-- Hay plan con responsables.
-- No se declara nada que no se cumpla.
-- Se decide si postular ahora o no.
+- El diagrama muestra un único origen para las salidas.
+- Cada paso tiene entrada, acción, responsable y condición de avance.
+- Los controles están separados según los ejecute un programa o una persona.
+- El caso probado muestra un error, la corrección en la fuente y el efecto en cada salida.
+- Hay un registro de versión comprensible para un tercero.
+- Se declaran las limitaciones conocidas y lo que aún es manual.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Requisitos | De memoria | De guías vigentes | Con fecha y enlaces |
-| Autoevaluación | Sí o no sin prueba | Con prueba | Con acciones priorizadas |
-| Metadatos | Sin revisar | Muestra revisada | Proceso de control |
-
-Antes de cerrar la evidencia, comprueba que cada «cumple» de tu tabla se pueda verificar sin pedirte ayuda. Si alguno depende de un correo, de tu memoria o de una intención, cámbialo a parcial y anota qué falta.
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | El diagrama es una lista de cajas sin condiciones, o no hay prueba |
+| Suficiente | Hay fuente única, controles y un caso probado con al menos dos salidas |
+| Sólido | Además registra versiones, prevé fallos de depósito y justifica qué automatizar primero |
 
 ## Límites
 
-No se cubre cómo calcular métricas de citación ni las exigencias de cada base. Los requisitos de índices, costos de identificadores y políticas cambian: verifica su vigencia. Las licencias y derechos dependen de la ley aplicable; no es asesoría legal.
+La clase describe el diseño general, no una herramienta concreta. Cada plataforma y cada proveedor resuelven las transformaciones a su manera, y algunas ofertas anuncian conversión automática que funciona bien solo con documentos muy disciplinados. Pide una prueba con tus propios artículos antes de comprometerte, y verifica vigencia y condiciones de cualquier servicio comercial.
 
-Las convenciones varían por disciplina y país. Si usas inteligencia artificial para interpretar criterios, contrasta cada punto con el texto oficial; puede inventar requisitos. Declara su uso. Para accesibilidad, ofrece HTML además de PDF y PDF con texto real.
+No todas las publicaciones necesitan este flujo. Una obra única, con diseño muy elaborado y sin necesidad de varios formatos, puede no justificarlo. Los libros ilustrados o la poesía con disposición visual significativa plantean problemas que una transformación general no resuelve.
 
-### ¿Un factor de impacto es necesario?
+Las herramientas de inteligencia artificial pueden ayudar a convertir o a sugerir marcado, pero introducen un riesgo particular en un flujo automatizado: un dato inventado o un párrafo alterado se propagará a todas las salidas. Cualquier paso que use IA necesita comparación con el original y declaración según la política de la revista. Tampoco debe enviarse material inédito a servicios externos sin autorización.
 
-No para muchas revistas, y no se debe inventar. Cada métrica tiene origen y limitaciones que conviene conocer antes de citarla.
+La accesibilidad debe ser una puerta de control y no un retoque final: estructura correcta, texto alternativo útil, tablas navegables. Los derechos de figuras y textos se verifican antes de producir; lo jurídico depende de la ley aplicable y esto no es asesoría legal.
 
-### ¿Qué hago si me rechazan?
+### ¿Qué hago con los números antiguos?
 
-Lee las razones, corrige, espera el plazo que el índice indique y vuelve a postular solo cuando haya pruebas.
+No hace falta convertirlos todos para empezar. Aplica el flujo desde un número determinado y deja constancia de cuál. Convertir el archivo histórico es un proyecto distinto, con su propio presupuesto y su propio control, porque sus originales suelen ser solo PDF o papel escaneado y el riesgo de introducir errores es alto. Si decides hacerlo, prioriza lo que más se consulta y compara cada artículo convertido con su versión publicada, que sigue siendo la referencia de lo que se dijo.
 
-### ¿Puedo indexar números antiguos?
+### ¿Y si mi revista usa una plataforma que ya genera todo?
 
-Depende del índice y de tus permisos. Si puedes reconstruirlos con texto real y metadatos fieles, y tienes autorización para publicarlos en línea, conviene. No inventes fechas ni datos que no consten.
-
-### ¿Qué hago si cambio de sitio web?
-
-Conserva las direcciones o redirígelas, actualiza el registro del ISSN y los índices que lo pidan y revisa los identificadores persistentes para que apunten a las páginas nuevas. Hazlo antes de apagar el sitio antiguo y comprueba una muestra de enlaces después.
-
-### ¿Puede una revista sin equipo académico estar en una base?
-
-Depende de los criterios de cada una. Algunas valoran la revisión y la composición del consejo, otras admiten tipos de publicación distintos. Lee antes de decidir y no presumas ni que sí ni que no.
-
-### ¿Sirve subir el PDF a redes académicas?
-
-Puede ampliar el alcance si los derechos y la política de la revista lo permiten. No sustituye a la página oficial ni a los metadatos correctos, y conviene enlazar siempre a la versión de referencia para que no circulen copias distintas.
-
-### ¿Qué hago con un artículo que se corrigió después de indexado?
-
-Publica la corrección de forma visible y enlazada, conserva la versión anterior según tu política y actualiza los metadatos donde puedas. No sustituyas el texto en silencio: quien lo citó necesita saber que cambió y cuándo.
-
-### ¿Y si un índice tiene requisitos que no comparto?
-
-Puedes no postular. Explica tu decisión a quienes colaboran si les afecta, y busca otras formas de que la revista sea encontrada y citada. Entrar a cualquier precio suele costar más que lo que aporta.
-
-### ¿Puedo reutilizar la política de otra revista?
-
-Puedes aprender de su estructura, pero escribe la tuya según lo que de verdad haces. Copiar una política que no cumples es peor que tener una corta, porque promete procedimientos que nadie aplicará cuando surja el primer conflicto.
-
-### ¿Cada cuánto revisar los enlaces?
-
-Al menos al publicar cada número y en una revisión periódica fijada en el calendario. Los enlaces rotos aparecen sin aviso, especialmente después de cambios de sitio o de plataforma, y son baratos de arreglar si se detectan pronto.
-
-### ¿Debo incluir en la autoevaluación lo que ya cumplo?
-
-Sí. Anotar lo que está bien, con su prueba, evita que se pierda al cambiar de equipo o de plataforma, y permite comprobar en la siguiente revisión que sigue siendo cierto. La lista sirve tanto para mejorar como para conservar lo logrado.
-
-### ¿Quién debe encargarse de la indexación?
-
-Una persona con nombre y tiempo asignado, que conozca el sitio y los metadatos. Puede pedir ayuda a otras, pero si la responsabilidad es de todo el equipo, las actualizaciones se irán aplazando hasta que un índice o un lector descubra el problema.
-
-### ¿Los artículos sin resumen perjudican a la revista?
-
-Dificultan la búsqueda y algunos índices los exigen. Si publicas textos que no lo llevan por su género, como poemas, decide qué descripción breve ofrecerás en la página y aplícala siempre.
-
-### ¿Se puede pedir ayuda para la solicitud?
-
-Sí: el personal de una biblioteca universitaria suele conocer estos procesos. Pregunta con respeto por su tiempo y lleva ya tu autoevaluación hecha.
-
-### ¿Importa el idioma del sitio?
-
-Las políticas deben estar en un idioma que entiendan quienes envían y quienes evalúan; si añades otro, mantenlos equivalentes.
+Aprovecha lo que hace, pero averigua de dónde salen sus salidas. Si el HTML y el PDF se suben por separado, la plataforma no garantiza que coincidan: el control sigue siendo tuyo.
 
 ## Fuentes
 
-- Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: criterios de inclusión, información obligatoria, revisión, historia previa, licencias y endogamia (oficial, consultada el 2026-12-26).
-- Centro Internacional del ISSN, página «What is an ISSN?», https://issn.org/?p=698. Qué respalda: la identificación y ubicación del ISSN (oficial, consultada el 2026-12-26).
-- Latindex, metodología del Catálogo 2.0, publicada en el sitio de Latindex. Qué respalda: la existencia de criterios de calidad editorial que conviene leer antes de postular (sugerida, no consultada en esta versión).
-- DOI Foundation, *DOI Handbook*. Qué respalda: el funcionamiento de los identificadores persistentes (sugerida, no consultada en esta versión).
-- ORCID, sitio oficial de la organización. Qué respalda: la identificación de personas investigadoras (sugerida, no consultada en esta versión).
-- Creative Commons, sitio oficial de la organización sobre sus licencias. Qué respalda: las licencias abiertas (sugerida, no consultada en esta versión).
+- NISO, ANSI/NISO Z39.96-2024, *JATS: Journal Article Tag Suite*, versión 1.4. Respalda el formato fuente del flujo. (sugerida, no consultada en esta versión)
+- World Wide Web Consortium, *XSL Transformations (XSLT)*, recomendación. Respalda la existencia de un lenguaje normalizado de transformación. (sugerida, no consultada en esta versión)
+- World Wide Web Consortium, *EPUB* y *Web Content Accessibility Guidelines*. Respaldan los requisitos de las salidas adaptables y accesibles. (sugerida, no consultada en esta versión)
+- Public Knowledge Project, documentación de Open Journal Systems. Respalda cómo una plataforma gestiona envíos, producción y publicación; la función concreta depende de la versión. (sugerida, no consultada en esta versión)
+- Crossref, documentación sobre registro de metadatos y DOI. Respalda el depósito de metadatos asociados a identificadores. (sugerida, no consultada en esta versión)
+- JATS4R, recomendaciones de uso. Respalda la conveniencia de marcar de forma que otros puedan reutilizar. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica ISSN, DOI, ORCID y otros identificadores y los criterios de Publicación científica y editorial académica. Se apoya en Periodicidad, números y volúmenes y en Gestión de colaboraciones y evaluación.
+Esta clase continúa JATS XML: fundamentos y se apoya en Plataformas editoriales: OJS y otras, que alojan buena parte del recorrido. Prepara Indexación: Scopus, Web of Science, DOAJ, SciELO, Redalyc, porque los metadatos que salen de tu flujo son los que esos servicios leen, y Retractaciones y correcciones, donde el registro de versiones deja de ser una comodidad y pasa a ser una obligación ante los lectores. Se relaciona con Digital publishing, EPUB y accesibilidad en la producción de salidas adaptables.
 
-El siguiente paso es Archivo y preservación de números anteriores, porque lo que se indexa debe seguir existiendo cuando alguien lo busque.
+La siguiente clase, Citas, referencias y gestores bibliográficos, mira de cerca una pieza del XML que has visto pasar: la lista de referencias. Allí aprenderás a construirla bien desde que investigas, para no arreglarla en la última noche antes de publicar.
 
 ---
 
 <div align="center">
 
-**[← Clase 29.11](../../29/11/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.13 →](../../29/13/README.md)**
+**[← Clase 29.11](../../29/11/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.13 →](../../29/13/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

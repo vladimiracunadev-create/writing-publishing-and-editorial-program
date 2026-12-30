@@ -1,418 +1,386 @@
 <div align="center">
 
-# 📗 Clase 46.03 — Dirección de actores
+# 📗 Clase 46.03 — Estructura del largometraje
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 3 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 3 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.02](../../46/02/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.04 →](../../46/04/README.md)**
+**[← Clase 46.02](../../46/02/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.04 →](../../46/04/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Del texto a la puesta en escena aprendiste a distinguir lo escrito de lo que se decide. En Dirección teatral: concepto, ensayo y montaje organizaste un proceso con bloques, ensayos y registro. Ahora entras en el centro de la sesión: la conversación entre quien dirige y quien actúa. También traes de Diálogo cinematográfico y subtexto la idea de que lo que un personaje dice y lo que quiere pueden no coincidir.
+Ya sabes escribir lo que se ve y se oye y ponerlo en formato de guion. Traes además de la parte de narrativa la idea de premisa, conflicto y estructura en tres actos aplicada a la prosa. Aquí la pregunta cambia: ¿cómo se sostiene la atención de alguien sentado ante una pantalla durante unas dos horas, sin que pueda cerrar el libro y volver mañana?
 
-El caso conductor es ficticio. Una escena breve titulada *La maleta*: Daniel se va de casa esta noche a trabajar a otro país y todavía no se lo ha dicho claramente a su hermana menor, Noa. La maleta está detrás de la puerta. Noa llega con comida para celebrar que aprobó un examen. Daniel no quiere estropearle la noche y tampoco quiere que descubra la maleta antes de que él encuentre cómo decirlo.
+El caso conductor es una película inventada que llamaremos *La última lavada*. Marta Ibarra, a quien ya conoces, recibe un aviso de embargo y tiene noventa días para reunir una cantidad que no tiene. En su trabajo, la lavandería donde lleva quince años, anuncian cierre. Marta decide reabrir el local como cooperativa con sus compañeras para pagar la deuda. Vas a seguir esta historia a lo largo de la clase para probar distintos modelos y ver qué ilumina cada uno.
 
-> NOA. Traje de lo que te gusta. Del de la esquina.
->
-> DANIEL. No tenías que.
->
-> NOA. Ya sé. Aprobé.
->
-> DANIEL. *(Se pone delante de la puerta.)* Qué bien. Qué bien, Noa.
+Necesitarás tu guion de diez páginas, un cuaderno o una hoja de cálculo y una película que conozcas bien y puedas ver de nuevo con un cronómetro a mano. No hace falta que sea famosa. Hace falta que la recuerdes para notar qué cambia cuando la miras como estructura.
 
-El objetivo de Daniel en la escena se formula así: evitar que ella vea la maleta. No «estar triste por irse». Vas a producir una `hoja-de-notas.md` de una escena, con objetivos, acciones y ajustes probados. Es la evidencia de la clase.
+Vas a producir una escaleta de largometraje de una sola página, con los giros marcados y los minutos aproximados en que ocurrirían.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular para cada personaje un objetivo dirigido a otra persona y un obstáculo concreto.
-2. Sustituir peticiones de resultado emocional por acciones jugables.
-3. Observar un tramo y describirlo antes de corregirlo.
-4. Dar notas breves, ejecutables y en el momento adecuado.
-5. Ajustar tu forma de dirigir a personas con métodos y experiencia distintos.
-6. Acordar límites, contacto físico y señales de parada para sostener un clima seguro.
-7. Comprobar si una nota produjo un cambio perceptible y registrar el resultado.
+1. Formular la pregunta dramática central de un largometraje en una frase.
+2. Identificar incidente, giros, punto medio y clímax como cambios de dirección, no como minutos fijos.
+3. Comparar el modelo de tres actos, el de secuencias y el de puntos de giro y elegir cuál usar para diagnosticar un problema concreto.
+4. Diagnosticar un segundo acto que se diluye y proponer una escalada del conflicto.
+5. Medir en una película conocida dónde caen los cambios principales y discutir por qué se desvían de las referencias.
+6. Escribir una escaleta de una página que otra persona pueda entender y criticar.
 
 ## Por qué importa
 
-Quien dirige ve la escena desde fuera y tiene una idea de cómo debería sentirse. Quien actúa está dentro y necesita algo que hacer. Si la primera persona solo comunica su idea del resultado, la segunda fabrica una imitación: se frunce el ceño para parecer preocupada, se baja la voz para parecer triste. El público reconoce la imitación con facilidad, aunque no sepa nombrarla.
+El espectador no sabe en qué minuto está el guionista, pero percibe cuando una historia no avanza, cuando todo se decide demasiado pronto o cuando el final llega sin que nada lo haya preparado. La estructura es el nombre que damos a la distribución de esos cambios en el tiempo.
 
-También importa fuera del teatro. Quien graba un audiolibro, quien dirige un doblaje, quien guía la lectura de un autor en un festival o quien pide a un entrevistado que repita una respuesta se encuentra con la misma dificultad: cómo pedir sin imponer y sin herir.
-
-Y hay una dimensión ética. Dirigir actores es trabajar con el cuerpo, la voz y a veces la memoria de otra persona. El poder de quien dirige es real: decide quién repite, quién se queda, quién vuelve a ser contratado. Por eso la técnica de la nota va unida a las condiciones de trabajo.
+Hay además un motivo de trabajo. Un largometraje es caro. Antes de escribir ciento diez páginas, productoras, lectores y colaboradores suelen querer ver un resumen y una escaleta. Si la escaleta muestra que no pasa nada entre la página treinta y la noventa, es mucho más barato arreglarlo en una hoja que en un guion completo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Objetivo | Querer algo de alguien ahora | Da dirección a la atención y al cuerpo |
-| Obstáculo | Algo que resiste | Sin él no hay tensión ni razón para cambiar de táctica |
-| Acción jugable | Verbo aplicado a otra persona | Se puede hacer y se puede repetir |
-| Observación | Describir antes de juzgar | Evita corregir lo que se imaginó |
-| Nota breve | Una o dos ideas por vuelta | La atención humana es limitada |
-| Clima seguro | Límites acordados y señales de parada | Permite probar sin miedo |
+| Pregunta central | Una duda abierta que el final responde | Da unidad a escenas distintas |
+| Incidente | Rompe el equilibrio inicial | Sin él no hay historia, solo ambiente |
+| Puntos de giro | Cambian la dirección de la acción | Impiden que el relato sea una lista |
+| Punto medio | Altera información o apuesta | Evita la meseta central |
+| Escalada | El coste de cada intento sube | Sostiene el interés del segundo acto |
+| Clímax | Se decide lo que estaba en juego | Cierra la promesa del planteamiento |
 
 ## La idea, paso a paso
 
-### No se puede pedir una emoción como quien pide un vaso
+### Primero, la pregunta que la película abre
 
-Prueba esto contigo: ponte ahora mismo nostálgico. Probablemente hiciste algo como buscar un recuerdo o adoptar un gesto. La emoción no responde a la orden directa con fiabilidad. Aparece, cuando aparece, como consecuencia de algo: de lo que intentas, de lo que te responden, de lo que recuerdas, de cómo respiras.
+Antes de hablar de actos, necesitas saber qué duda quiere resolver el espectador. Llamaremos **pregunta dramática central** a la que se abre al principio y se responde al final: ¿salvará Marta su casa? ¿Volverán a hablarse los hermanos? ¿Entregará el manuscrito antes de que sea tarde?
 
-De ahí el principio de trabajo de esta clase: en lugar de pedir el efecto, se ofrece una causa. «Impide que vea la maleta» es una causa. Daniel tendrá que mirar la puerta sin que se note, ocupar el hueco, hablar de la comida para atraerla a la cocina, reír un poco de más. Quien mira ve ansiedad, cariño y culpa sin que nadie haya pedido ninguna.
+Una buena pregunta central tiene una respuesta que puede ser sí, no o un sí a un precio. Si la respuesta es obvia desde el primer minuto, la historia tendrá que sostenerse en cómo se llega. Si no se puede responder (¿qué es la felicidad?), la película no sabe cuándo terminar.
 
-Hay tradiciones de actuación que trabajan sobre todo desde la memoria emocional, otras desde la acción física, otras desde la imaginación o desde la relación con el compañero. No necesitas elegir una para dirigir. Lo que sí conviene es saber que cada intérprete puede llegar por un camino distinto y que tu tarea es ofrecer algo que funcione para esa persona, no imponer tu teoría.
+Junto a la pregunta externa suele haber una interna. Marta quiere salvar la casa; quizá, sin saberlo, necesita dejar de cargar sola con todo. Cuando las dos preguntas se cruzan en el clímax, el final tiene peso: la respuesta externa y la interna pueden ir en sentidos distintos. Puede perder la casa y aprender a pedir ayuda, o salvarla a costa de traicionar a sus compañeras.
 
-### La circunstancia: lo que ya pasó
+**Ejemplo y contraejemplo.** Ejemplo: «¿Conseguirá Marta mantener la casa sin abandonar a quienes trabajan con ella?». Contraejemplo: «La vida de una mujer de cuarenta y dos años». El segundo describe un tema, no abre una duda que organice escenas.
 
-Antes de la primera réplica ha ocurrido mucho. Daniel firmó un contrato hace un mes y lo ha ido ocultando. Noa lleva semanas estudiando. La comida es de un sitio que a él le gusta: ella quiso darle algo.
+### Qué es un acto y qué no es
 
-Estas **circunstancias dadas** son el suelo de la escena. Unas vienen del texto; otras se inventan de acuerdo con él para que el intérprete tenga algo concreto. La diferencia debe quedar clara: que el contrato se firmó hace un mes es una decisión de trabajo, no un dato de la obra. Si otra escena dijera que lo firmó ayer, se cambia.
+Un **acto** es un gran tramo de la historia con una dirección propia, separado de los demás por un cambio importante. El modelo más repetido divide el largometraje en tres: planteamiento, donde conocemos la situación y se produce la ruptura; confrontación, donde el personaje intenta lograr algo y encuentra resistencia; resolución, donde se decide.
 
-Las preguntas útiles son pequeñas: ¿de dónde vienes?, ¿qué hora es?, ¿qué hiciste justo antes?, ¿quién tiene hambre?, ¿qué sabe el otro? Las preguntas enormes, como cómo fue tu infancia, rara vez cambian lo que se hace en escena.
+En la teoría dramática antigua ya aparece la idea de que una acción completa tiene principio, medio y fin, como señaló Aristóteles en la *Poética*. En el siglo XIX, Gustav Freytag describió para el drama un esquema en cinco partes. El guion de cine contemporáneo popularizó una versión en tres actos con puntos de giro, muy difundida por manuales como los de Syd Field. Ninguno de estos esquemas es una ley de la naturaleza: son descripciones y herramientas.
 
-### El objetivo: querer algo del otro
+Las proporciones que suelen citarse (un cuarto para el primer acto, la mitad para el segundo, un cuarto para el tercero) sirven de referencia. Muchas películas las cumplen aproximadamente; otras muy buenas no. Úsalas para detectar extremos: si el problema aparece en el minuto sesenta, el público lleva una hora esperando.
 
-Un objetivo útil cumple cuatro condiciones: está dirigido a otra persona, se refiere a este momento, puede lograrse o fracasar y tiene un resultado que se podría ver. «Quiero ser feliz» no cumple ninguna. «Quiero que Noa se siente a comer de espaldas a la puerta» cumple las cuatro.
+**Límite.** El acto en cine no tiene un telón que lo marque. Dos lectores pueden situar el final del primer acto en escenas distintas y ambos tener razones. Si la discusión no cambia ninguna decisión de escritura, no la prolongues.
 
-Compara:
+### Situación inicial: qué hay antes de la ruptura
 
-- Vago: «Daniel quiere proteger a su hermana».
-- Más útil: «Daniel quiere que Noa pase la noche sin sospechar».
-- Jugable en este tramo: «Daniel quiere llevarla a la cocina».
+Los primeros minutos deben enseñar la vida normal del personaje lo bastante para que se note la alteración. No se trata de presentar su biografía. Se trata de mostrar qué hace, qué quiere, qué le falta y de quién depende.
 
-Los tres pueden convivir. El primero orienta el conjunto, el segundo la escena y el tercero los próximos treinta segundos. La dirección baja al nivel que el momento necesita.
+En *La última lavada*: Marta llega de noche a la lavandería, dobla sábanas de un hotel, discute el turno con Rosa, camina a casa, encuentra la puerta, mira las marcas de estatura. En pocos minutos sabemos que trabaja mucho, que cuida a una niña y que la casa tiene historia. Esto da contenido al aviso cuando llegue.
 
-El objetivo de Noa no es complementario sino propio: quiere que él se alegre de verdad. Si solo quisiera «entregar la comida», la escena se acabaría al dejar las bolsas. Como quiere una alegría real, cada «qué bien» desganado la empuja a insistir.
+El error habitual es alargar la situación inicial porque el autor ama a sus personajes. La señal es que puedes quitar escenas sin que nada de lo posterior se resienta. Otro error, opuesto, es empezar con la ruptura sin que sepamos qué se rompe.
 
-### El obstáculo: por qué no basta con pedirlo
+### El incidente
 
-Si nada resiste, el personaje consigue lo que quiere en una frase. El obstáculo puede estar en el otro (Noa no quiere sentarse todavía, quiere que él mire su nota), en uno mismo (a Daniel le cuesta mentirle) o en las cosas (la mesa está justo frente a la puerta).
+El **incidente** es el acontecimiento que altera el equilibrio y plantea el problema. Suele llegar pronto. No es todavía la decisión del personaje; es lo que le obliga a decidir.
 
-Nombrar el obstáculo ayuda al intérprete cuando una escena se aplana. En vez de «más intensidad», puedes decir: «ella no está mordiendo el anzuelo de la cocina; busca otro». Cambiar de táctica ante el obstáculo es lo que produce movimiento dentro de la escena.
+En nuestra historia, el aviso de embargo es el incidente. La noticia del cierre de la lavandería, poco después, lo agrava: se pierde a la vez la deuda pagable y el ingreso.
 
-![Cuatro niveles anidados: la circunstancia contiene el objetivo, que contiene el obstáculo y la acción concreta](../../../assets/diagramas/clases/46-03-1.svg)
+Un incidente fuerte tiene tres rasgos. Se ve o se oye. Afecta algo que el público ya valora. Plantea un problema que no se resuelve con una llamada. Si el problema puede solucionarse en la escena siguiente sin coste, no es incidente.
 
-La figura anida las cuatro piezas: la circunstancia contiene el objetivo, el objetivo se enfrenta a un obstáculo y de ambos sale la acción. Sostiene que una acción pedida sin circunstancia ni objetivo queda suelta, y que cuando una acción no funciona suele convenir revisar la capa que la contiene. Deja de valer si se trata como formulario obligatorio antes de cualquier prueba: muchas veces un intérprete encuentra la acción jugando y la explicación llega después, o no llega y no importa.
+### El primer giro: la decisión que cierra la puerta
 
-### Acciones jugables: verbos que se hacen a alguien
+El **primer punto de giro** es el momento en que el personaje toma una decisión que le impide volver a la situación inicial y orienta el resto de la historia. En *La última lavada*, Marta firma con Rosa y dos compañeras un acta para constituir una cooperativa y alquilar las máquinas. A partir de ahí ya no es solo una deuda: ha comprometido a otras.
 
-Una **acción jugable** es algo que un intérprete puede hacer al otro mientras habla: convencer, distraer, tantear, retener, provocar, tranquilizar, pedir perdón, apartar. No sirven bien los verbos de estado (sentir, estar, sufrir) ni los demasiado generales (hablar, decir).
+La clave es la irreversibilidad práctica. No hace falta que nada sea literalmente imposible de deshacer; basta con que deshacerlo tenga un coste visible. Cambiar de opinión ahora significaría dejar a Rosa sin indemnización.
 
-La misma réplica, «No tenías que», con tres acciones distintas:
+Un primer giro débil es el que ocurre por casualidad sin que el personaje elija. Las casualidades pueden iniciar problemas; si los resuelven, el público se siente estafado. Si tu protagonista no decide nada hasta muy tarde, pregúntate si el peso de la historia está en otra persona.
 
-| Acción | Qué suele cambiar | Riesgo |
-| --- | --- | --- |
-| Regañar con cariño | Tono juguetón, acercamiento, sonrisa | Puede parecer una noche normal y ocultar demasiado |
-| Rechazar el regalo | Frialdad, distancia | Noa lo percibe como desprecio y la escena gira |
-| Ganar tiempo | Frase lenta, mirada a la puerta | Puede delatarlo demasiado pronto |
+### El segundo acto: donde se diluye
 
-Ninguna es la correcta por definición. Se prueban y se elige la que sirve al concepto y deja recorrido a la escena.
+El segundo acto ocupa la parte mayor del metraje y es donde más historias se pierden. La causa típica: el personaje intenta algo, encuentra un obstáculo, intenta otra cosa parecida, encuentra otro obstáculo parecido. Se acumulan episodios del mismo tamaño.
 
-Una advertencia: las listas de verbos ayudan a encontrar opciones, pero no convierten la dirección en un catálogo. Asignar un verbo distinto a cada media frase y exigirlo produce una interpretación mecánica. Con marcar los cambios principales suele bastar.
+La solución no es añadir más obstáculos, sino **escalar**: que cada intento cueste más, exponga más o cambie la naturaleza del problema. La escalada puede seguir esta progresión: primero el obstáculo es externo; después alguien querido paga el precio; después el personaje descubre que su manera de actuar es parte del problema; al final tiene que elegir entre dos cosas que valora.
 
-![Dos columnas que comparan pedir un resultado emocional con ofrecer una acción dirigida a otra persona](../../../assets/diagramas/clases/46-03-3.svg)
+En nuestra historia: las máquinas fallan (externo); Noa deja de ir a una excursión porque el dinero está en el fondo común (relacional); Marta descubre que ha ocultado a sus socias que la deuda es mayor que la declarada (personal); un comprador ofrece salvar su casa si ella entrega el local y deja fuera a las otras (valores).
 
-La comparación coloca la petición de resultado junto a la nota jugable. Muestra adónde va la atención en cada caso: hacia uno mismo o hacia el otro. Sostiene que la segunda da algo que hacer y permite comprobarlo. Deja de valer como prohibición absoluta: hay intérpretes que, con experiencia y confianza, traducen solos un «más contenido» en acciones, y en una toma urgente a veces basta. El problema es depender de ello.
+![Capas anidadas que muestran cómo en el segundo acto el obstáculo crece de externo a relacional, a personal y a una elección de valores](../../../assets/diagramas/clases/46-03-3.svg)
 
-### Observar antes de corregir
+La figura muestra la escalada como capas que van hacia dentro. Lo que se ve es que el conflicto no solo se hace más grande, sino más íntimo y menos solucionable con medios externos. Sostiene que un segundo acto vivo suele cambiar de tipo de problema, no solo de cantidad. No vale como receta: hay comedias, películas de atraco o de catástrofe donde la escalada es casi toda externa y funciona, porque el ritmo y la invención la sostienen.
 
-Quien dirige suele llegar con la frase preparada. Observa primero. Mira el tramo completo. Fíjate en los pies, en las manos, en hacia dónde va la mirada cuando el otro habla, en si el intérprete escucha o espera su turno.
+Una prueba útil consiste en poner los intentos del segundo acto en una columna y junto a cada uno escribir qué se pierde si falla. Si la columna de pérdidas dice siempre lo mismo, la historia está quieta aunque pasen cosas.
 
-Luego describe: «Mientras Noa sacaba las cajas, te quedaste junto a la puerta y no la miraste». Una descripción así es difícil de discutir y deja espacio para que el intérprete explique lo que intentaba. Quizá había una buena idea que no llegó, y entonces el problema es de ejecución y no de intención.
+### El punto medio
 
-Pregunta antes de proponer: «¿Qué intentabas ahí?». La respuesta puede mostrarte que ambos quieren lo mismo. Puede mostrar también una lectura distinta, que conviene resolver antes de pulir nada.
+El **punto medio** es un cambio importante hacia la mitad de la película. Puede ser una revelación, una victoria que resulta falsa, una derrota que abre otra vía o un aumento de la apuesta. Su función es impedir que la mitad sea una meseta y cambiar la pregunta que el público se hace.
 
-### La nota: breve, concreta y a tiempo
+En *La última lavada*: la cooperativa consigue el contrato de un hotel y celebran. Esa misma noche, Marta recibe la liquidación actualizada de la deuda, mayor de lo que creía, y decide callar. La pregunta pasa de «¿lo lograrán?» a «¿qué pasará cuando las otras se enteren?». El público sabe algo que las socias ignoran: el suspense sube.
 
-Una nota eficaz tiene pocas palabras, apunta a algo que se puede hacer y llega cuando se puede probar.
+Un punto medio que no cambia nada es solo una escena vistosa. Comprueba: ¿la segunda mitad podría ocurrir igual si quitara esta escena?
 
-![Ciclo de cinco pasos para dar una nota: observar, describir, preguntar, proponer una acción y volver a probar](../../../assets/diagramas/clases/46-03-2.svg)
+### El segundo giro y la caída
 
-El ciclo de la figura muestra los pasos: observar, describir, preguntar, proponer y probar. Sostiene que la nota no termina cuando se dice, sino cuando se comprueba su efecto. Deja de valer como ritual completo en cada detalle: para «gira un poco, que te tapa la silla» no hace falta preguntar nada.
+El **segundo punto de giro**, cerca del final del segundo acto, suele ser el momento en que el plan fracasa y el personaje queda sin la estrategia que venía usando. Rosa descubre la liquidación; las compañeras votan disolver la cooperativa; el comprador mantiene su oferta.
 
-Criterios para elegir qué decir:
+Muchos manuales lo acompañan de un momento de máxima desesperanza. Es útil como idea, pero no hace falta un derrumbe con lluvia. Lo necesario es que la vía anterior se cierre y que la protagonista tenga que actuar de otra forma, con lo que ha aprendido.
 
-- Primero lo que afecta a la seguridad.
-- Después lo que afecta a la comprensión de la historia.
-- Luego la relación entre los personajes.
-- Al final los matices.
+### Clímax y resolución
 
-Y sobre el momento: una nota compleja no se da segundos antes de entrar. Una nota personal no se da delante de todos. Las buenas noticias también son notas: decir qué funcionó ayuda a repetirlo, siempre que sea concreto. «Bien» no enseña nada; «cuando te reíste antes de tiempo se entendió que estabas fingiendo» sí.
+El **clímax** es la escena en la que la pregunta central se decide, idealmente mediante una acción de la protagonista que solo ella podía tomar y que costaba tomar. En nuestra historia, Marta se presenta a la reunión de las socias, pone los papeles sobre la mesa y renuncia a la oferta del comprador delante de él. No sabemos todavía si salvará la casa: lo que se decide es quién es.
 
-### Escuchar: la acción que sostiene a las demás
+La **resolución** muestra las consecuencias. Debe ser breve. Si tras el clímax quedan veinte minutos, probablemente hay otra historia escondida o el clímax no era el clímax.
 
-Casi todas las dificultades de una escena plana tienen una raíz común: los intérpretes esperan su turno en lugar de escucharse. Quien espera su turno ya sabe cómo dirá su réplica antes de oír la anterior, así que nada de lo que haga el otro puede modificarla. La acción jugable corrige parte del problema, porque obliga a mirar si está funcionando, pero hay que cuidarlo expresamente.
+Todo lo que se cobre en el clímax debería haberse sembrado antes. Si la solución aparece de la nada (una herencia inesperada), el público la recibe como trampa.
 
-Una forma de entrenarlo es pedir que cada réplica empiece solo cuando quien habla haya recibido algo concreto: una mirada, el final de la frase, un movimiento. Otra es cambiar en secreto, dentro de lo acordado, la velocidad o el volumen de una de las personas y observar si la otra responde. Si responde igual que antes, no estaba escuchando. Una tercera es la repetición parcial: antes de decir su frase, el intérprete repite en voz alta las últimas palabras que oyó; después se quita la repetición y se conserva la atención.
+![Secuencia de seis momentos estructurales de un largometraje, desde la situación inicial hasta la nueva situación, pasando por incidente, giros, punto medio y clímax](../../../assets/diagramas/clases/46-03-1.svg)
 
-En *La maleta*, Daniel necesita escuchar de un modo particular: cada palabra de Noa puede acercarla a la puerta. Si Noa dice que tiene frío, él tiene que oír «puede que vaya a cerrar». Esa escucha interesada es mucho más visible que cualquier gesto de preocupación.
+La secuencia de la figura ordena los apoyos de la historia. Lo que ves es que cada uno cambia la dirección o la apuesta respecto al anterior. Sostiene que la estructura se diagnostica preguntando qué cambia en cada punto, no en qué minuto cae. Deja de valer en relatos corales, episódicos o no lineales, donde puede haber varias preguntas simultáneas y los apoyos se reparten entre hilos.
 
-### El tamaño de la escena dentro de la obra
+### El modelo de secuencias
 
-Una escena no se dirige como si fuera la única. Lo que un personaje hace aquí depende de lo que necesitará hacer después. Si Daniel se derrumba a mitad de la primera escena, no queda recorrido para la despedida. La dirección guarda la línea de conjunto, que el intérprete, metido en cada momento, puede perder de vista.
+Otra manera de ver el largometraje es como una serie de **secuencias**: tramos de varios minutos, cada uno con un objetivo parcial, un obstáculo y un resultado que plantea el siguiente. En la enseñanza del guion se ha difundido un esquema de ocho secuencias, asociado a la docencia de Frank Daniel y desarrollado en libros como el de Paul Gulino.
 
-Conviene tener una tabla sencilla por personaje con lo que sabe y lo que quiere en cada escena en que aparece. Sirve sobre todo cuando se ensaya fuera de orden. Antes de empezar el tramo, di en una frase de dónde viene: «acabas de colgar con la agencia; ella todavía no ha llegado; llevas la tarde empaquetando». Tres datos bastan para que no arranque desde cero.
+Su ventaja es práctica: en lugar de encarar sesenta páginas de segundo acto, escribes cuatro historias pequeñas encadenadas. Cada una termina con una pregunta que empuja a la siguiente. En nuestra historia: conseguir las máquinas; conseguir el primer cliente; sostener el ritmo sin que se note la deuda; contener el escándalo cuando se descubre.
 
-Sirve también para calibrar el volumen emocional. Si dos escenas seguidas terminan en el máximo, la segunda no se percibe como tal. Decide cuál de las dos lleva el pico y ofrece a la otra una acción más contenida, como disimular o aplazar.
+El límite es el mismo que el de cualquier rejilla: si la sigues ciegamente, las secuencias terminan siendo iguales en duración y forma, y el público lo siente como mecánica.
 
-### El humor, la timidez y el bloqueo
+![Comparación entre el modelo de tres actos, el de secuencias y el de puntos de giro como herramientas de diagnóstico con distinta escala](../../../assets/diagramas/clases/46-03-2.svg)
 
-Hay momentos en que un intérprete se queda sin recursos: se ríe en el punto dramático, olvida el texto que sabía o se declara incapaz. Suele ser señal de exposición, no de falta de talento. Ayuda reducir la presión: probar la escena en voz muy baja, de espaldas al resto, haciendo una tarea manual, o con un objetivo más pequeño.
+La comparación coloca las tres lentes juntas. Lo que ves es que difieren sobre todo en la escala: los actos miran el conjunto, las secuencias miran tramos manejables y los giros miran momentos. Sostiene que no hay que elegir un bando: usa la lente que ayude a ver el problema que tienes. No vale como equivalencia exacta; un mismo momento puede ser final de secuencia sin ser giro importante.
 
-La risa en particular merece calma. A veces indica que la situación escrita no se sostiene y el cuerpo lo percibe antes que la cabeza. Vale la pena preguntar qué le resulta imposible de creer. La respuesta puede señalar un hueco en las circunstancias que se resuelve con una decisión concreta, como saber desde cuándo está la maleta allí.
+### Listas de golpes y otras plantillas
 
-Con personas tímidas o sin experiencia, empieza por lo físico y lo verificable: dónde pararse, qué tocar, a quién mirar. La intención puede venir después. Y celebra con precisión lo que funcione, porque quien no tiene experiencia no sabe todavía distinguir cuál de sus intentos fue el bueno.
+Existen plantillas que enumeran golpes con minuto aproximado, como la popularizada por Blake Snyder en *Save the Cat*. Pueden servir para revisar un primer borrador de género comercial: ¿dónde cae mi crisis?, ¿hay un momento en que la premisa se disfruta? Úsalas como lista de preguntas, no como molde.
 
-### Notas por escrito y notas a distancia
+El riesgo de tratarlas como fórmula es triple. Las historias se vuelven previsibles. Las escenas se escriben para marcar una casilla en lugar de nacer del personaje. Y un lector experimentado reconoce la plantilla. Además, distintas tradiciones cinematográficas trabajan estructuras menos lineales, episódicas o de observación, donde la tensión se construye de otro modo.
 
-Después de una pasada completa no conviene interrumpir a cada persona en el pasillo. Muchas direcciones reúnen al grupo y leen notas generales, y entregan las particulares por separado. Si las envías por escrito, redáctalas con el mismo cuidado que las habladas: momento, observación, propuesta. Un mensaje nocturno que diga «lo del final no está» produce ansiedad y ninguna mejora.
+### Cómo elegir qué modelo usar
 
-En el trabajo de voz por conexión remota, como una lectura grabada, la nota ha de ser todavía más concreta, porque no puedes apoyarte en el gesto. Indica la línea, di qué oíste y propone a quién se dirige la frase y qué quiere lograr. Pide dos tomas distintas en lugar de una «mejorada».
+Elige según el síntoma. Si no sabes de qué trata la película, vuelve a la pregunta central. Si el planteamiento es largo, mira dónde está el incidente y el primer giro. Si la mitad se arrastra, divide en secuencias y revisa si cada una cambia algo. Si el final se siente arbitrario, sigue hacia atrás cada elemento del clímax y busca su siembra.
 
-### No mostrar cómo se hace
+### Minutos aproximados sin engañarte
 
-La tentación de interpretar la réplica para que te imiten es fuerte, sobre todo si tú también actúas. El resultado suele ser una copia de tu ritmo en un cuerpo que no es el tuyo. Además, comunica que solo hay una solución.
+La evidencia de esta clase pide minutos. Anótalos como **rangos estimados**: «primer giro, hacia el 25–30». Recuerda lo visto en Formato de guion cinematográfico: una página no garantiza un minuto. Los minutos sirven para ver proporciones; no comprometen la duración final.
 
-Hay excepciones: un gesto técnico, una posición, el manejo seguro de un objeto o el apoyo en un salto se pueden mostrar. Para la intención, prefiere palabras sobre la circunstancia o la acción, o una imagen concreta: «habla como si la puerta estuviera abierta y entrara frío».
+### Subtramas, sin perder la línea
 
-Si un intérprete te pide la línea dicha, puedes ofrecer dos versiones claramente distintas y decir que ninguna es la que buscas, sino que sirven para mostrar el rango.
+Un largometraje suele tener una o dos **subtramas**: líneas secundarias con su propia pregunta que iluminan la principal. En nuestra historia, la relación entre Marta y Noa. La subtrama debe cruzarse con la trama principal en los giros; si nunca se cruzan, parece otra película intercalada. El dinero de la excursión es un cruce; el día en que Noa ayuda a doblar sábanas puede ser otro.
 
-### Juegos y ajustes indirectos
+### El plazo como motor
 
-A veces la palabra no alcanza. Se puede cambiar la situación en lugar de explicar:
+Muchas historias ganan fuerza cuando hay un **plazo**: noventa días para pagar, una boda el sábado, un barco que zarpa al amanecer. El plazo convierte cada escena en una pérdida de tiempo disponible y obliga a priorizar. En nuestra historia, los noventa días del aviso permiten que el público calcule, aunque sea a ojo, cuánto queda.
 
-- **Cambiar un objeto.** La comida está caliente y hay que comerla ya.
-- **Cambiar una distancia.** Daniel no puede alejarse más de un paso de la puerta.
-- **Secreto unilateral.** A Noa se le pide en privado que intente abrir esa puerta una vez, sin que Daniel sepa cuándo.
-- **Improvisación previa.** Cinco minutos sin texto de cómo se saludan en un día normal.
+Para que un plazo trabaje, hay que recordarlo sin repetirlo en voz alta a cada momento. Un calendario con días tachados, una nevera con la carta del juzgado sujeta por un imán o un mensaje automático del banco sirven. También puede acortarse a mitad de camino: el comprador anuncia que su oferta vence antes, y lo que parecía holgado deja de serlo.
 
-El secreto unilateral requiere cuidado: es útil para recuperar atención real, pero nunca debe implicar sorpresas físicas, contacto no acordado, gritos inesperados ni humillación. La confianza que se pierde así cuesta mucho recuperarla. La regla segura es que las categorías de lo que puede pasar estén acordadas aunque el momento sea sorpresa.
+El abuso del plazo consiste en ponerlo y olvidarlo. Si nadie paga las consecuencias de que se acerque, es decoración. Y un plazo que se amplía sin coste destruye la confianza del público en todos los demás.
 
-### Personas distintas, direcciones distintas
+### Gestionar la información
 
-Algunas personas necesitan hablar; otras prefieren probar y callar. Unas quieren la razón de cada cambio; otras, la instrucción. Alguien sin formación puede necesitar tareas muy físicas y pocas palabras técnicas. Alguien con mucha experiencia puede traer propuestas que hay que escuchar.
+Buena parte de la estructura consiste en decidir quién sabe qué y cuándo. Puedes alinear al público con Marta, adelantarlo (le enseñas la liquidación antes que a ella) o retrasarlo (Marta sabe algo que no nos cuenta y lo descubrimos en el segundo giro). Cada opción produce una emoción distinta y pide siembras distintas.
 
-Puedes preguntar al principio: «¿Cómo te sirven las notas?». No significa que cada quien imponga el método, sino que la información llegue. Con niñas y niños, además, se requieren condiciones legales y de protección específicas, adultos responsables presentes y límites de horario que dependen de la ley local.
+Antes de revisar tu escaleta, añade una columna titulada «sabe el público» y otra «sabe la protagonista». Los bloques en los que ambas columnas coinciden siempre forman una historia que avanza por sorpresa; los tramos en que se separan generan tensión. No hay una proporción correcta, pero una película entera sin ninguna diferencia suele sentirse plana, y una con demasiadas diferencias puede agotar.
 
-### Límites, contacto y señales de parada
+**Límite.** Retener información al público es un recurso delicado: si el personaje conoce desde el principio algo decisivo que el relato oculta sin motivo, muchos espectadores se sienten manipulados. Conviene que la retención esté justificada por el punto de vista o por la propia conducta del personaje, que evita pensar en ello o hablar.
 
-Antes de ensayar contacto físico, violencia escénica o intimidad, se acuerda qué se hará exactamente: dónde toca quién, con qué intensidad, qué no se hará. Se ensaya a velocidad lenta. Cualquiera puede usar una palabra o señal para detener sin tener que justificarse. En escenas de intimidad o de lucha, muchas producciones incorporan especialistas en coordinación; cuando no se puede, al menos se escriben los acuerdos y hay una tercera persona presente.
+### Finales abiertos y finales cerrados
 
-El consentimiento puede retirarse o cambiar. Un acuerdo del lunes no obliga el viernes si algo ha pasado. La clase Ética en el set y la sala de ensayo desarrolla el protocolo.
+Un final **cerrado** responde la pregunta central sin dejar dudas sobre el resultado. Uno **abierto** deja sin decidir una parte de la respuesta. No confundas abierto con inacabado. Un final abierto bien construido resuelve algo, por lo general la pregunta interna, y deja en suspenso las consecuencias externas. En *La última lavada*, no sabemos si el banco aceptará el acuerdo, pero sí que Marta ya no está dispuesta a salvarse sola.
 
-Separa también el personaje de la persona. Pedir a alguien que recuerde un duelo propio para llorar mejor puede abrir algo que la sala no sabe sostener. No lo pidas. Ofrece circunstancias imaginadas y deja que cada quien decida qué usa en privado.
+El final inacabado, en cambio, se detiene antes de que la protagonista haga o decida nada. El público siente que la película se cortó. La prueba es preguntar: ¿qué se ha decidido? Si la respuesta es «nada», todavía falta el clímax.
 
-### Cómo saber que una nota funcionó
+### Preguntas para revisar una escaleta
 
-Define antes de la repetición qué esperas ver. Si la nota es «que se siente de espaldas a la puerta», el indicio es evidente. Si es «tantea cuánto sabe», el indicio podría ser que Daniel haga una pregunta con la mirada antes de la frase o que deje un silencio en el que Noa pueda contestar. Sin una señal prevista, la segunda pasada siempre parece distinta y casi cualquier diferencia se toma por mejora.
+Cuando tengas la escaleta, léela en voz alta y aplica estas preguntas. ¿Puedo decir la pregunta central sin mirar el título? ¿Hay un primer giro que la protagonista elige? ¿Cada bloque del segundo acto termina distinto a como empezó? ¿El punto medio cambia lo que sabemos o lo que se arriesga? ¿La solución del clímax estaba en la historia antes de necesitarla?
 
-Comprueba además que la nota no haya roto otra cosa. Una acción nueva puede tapar una réplica, mover a alguien fuera de la luz o quitar al compañero el espacio que necesitaba. Pregunta a la otra persona qué cambió para ella: a menudo es quien mejor nota si ahora la escuchan.
+Anota las respuestas negativas al margen y no corrijas todavía. Primero mira si varias señalan el mismo lugar. A menudo un problema en el final es en realidad un problema de presentación: la solución parece arbitraria porque nunca se sembró, y la reparación está veinte bloques antes. Corregir el síntoma en el lugar donde aparece lleva a parches, y los parches se acumulan.
 
-Y deja que la nota repose. Algunas necesitan varias repeticiones para integrarse, y la primera sale rígida porque la atención está en cumplirla. Si a la tercera sigue forzada, la propuesta no era la adecuada para esa persona y conviene ofrecer otra entrada a la misma función.
+Distingue además entre problema de estructura y problema de escena. Si un bloque está bien situado y es aburrido, el arreglo está en cómo se escribe; si es brillante pero no cambia nada, ninguna mejora de diálogo lo salvará.
 
-### Notas después de una pasada larga
+### Tema, género y expectativa
 
-Tras una pasada completa conviene separar lo que se corrige hoy de lo que puede esperar. Elige tres asuntos como máximo para todo el grupo, empezando por lo que afecta a la seguridad y a la comprensión, y guarda el resto en tu cuaderno. Si un intérprete pide todas sus notas, puedes entregarlas ordenadas por prioridad e indicar cuáles quieres ver probadas en el siguiente ensayo. Así nadie sale con veinte frentes abiertos y sin saber por dónde empezar.
-
-### Cuando la nota no funciona
-
-Si tras varias pruebas no cambia nada, revisa en orden: ¿la nota era ejecutable?, ¿la persona la entendió?, ¿hay algo en el espacio que lo impide?, ¿el texto sostiene lo que pides?, ¿hay cansancio o incomodidad que no se ha dicho? Repetir la misma frase más fuerte es la peor respuesta.
-
-A veces la solución es abandonar la idea. Si el intérprete ofrece otra cosa que cumple la función de la escena, tomarla es buena dirección.
-
-### Dirigir en cámara, en audio y en sala
-
-La misma nota cambia según el medio. En sala, la acción tiene que sostener un cuerpo entero visible desde lejos, así que conviene que incluya desplazamientos o manos ocupadas. En cámara, una acción como tantear puede vivir en un movimiento mínimo de los ojos, y pedir más volumen la estropea; además, se rueda fuera de orden, por lo que la nota debe empezar recordando de dónde viene el personaje. En audio no existe la mirada a la puerta: el intérprete necesita una razón para que la voz cambie de dirección o de distancia respecto al micrófono.
-
-También cambia el momento de la nota. En un rodaje hay pocos minutos entre tomas y mucha gente escuchando: una frase dicha en voz baja, con una sola cosa, es lo habitual. En una sala de ensayo se puede conversar. Ajusta la extensión de la nota al tiempo real que la persona tiene para asimilarla.
-
-### Autonomía del intérprete
-
-La meta de una buena dirección no es que el intérprete ejecute instrucciones, sino que disponga de un recorrido propio que pueda repetir sin ti. Por eso conviene que al final del proceso las decisiones estén en sus palabras. Pide que te cuente la escena en tres frases: qué quiere, qué se lo impide y dónde cambia de táctica. Si la respuesta difiere de lo que creías acordado, tienes un desajuste que resolver antes del estreno.
-
-Un intérprete que comprende la estructura puede recuperarse de imprevistos. Si un objeto no está donde debía o el compañero se salta una línea, sabe qué persigue y encuentra otra vía. Quien solo memorizó posiciones se queda detenido.
-
-### Preguntas frecuentes sobre la dirección de actores
-
-**¿Debo conocer una técnica de actuación?** Ayuda a comprender el trabajo del intérprete, pero la atención, la claridad y el respeto son la base. Si no la conoces, pregunta.
-
-**¿Se puede dirigir a distancia?** Sí, en grabaciones de voz o ensayos por videollamada, con la limitación de que se pierde información del cuerpo y de la sala.
-
-**¿Qué hago con un intérprete que dirige a sus compañeros?** Acuerda desde el inicio que las notas pasan por la dirección. Recuérdalo en privado y ofrece un momento para sus propuestas.
+El **género** fija expectativas: un drama doméstico permite un clímax íntimo; un thriller pide riesgo físico y urgencia. No cambia la mecánica de la estructura, pero sí el tamaño y el tipo de los giros. El **tema** es lo que la película parece discutir a través de sus decisiones; si cada giro obliga a elegir entre cuidarse sola y cuidarse con otras, el tema se hace visible sin discursos.
 
 ## Ejemplo guiado
 
-### La escena de la maleta, tres pasadas
+### Caso 1: escaleta de una página de La última lavada
 
-Participan Rocío (dirección), Iván como Daniel y Alma como Noa. Las personas son ficticias.
+La siguiente escaleta es ficticia y original.
 
-**Antes.** Rocío había escrito en su libreta: «Daniel muy triste, Noa muy alegre». Al probar, Iván habla bajo y mira al suelo; Alma sonríe todo el tiempo. En diez segundos se sabe que algo va mal, Noa debería notarlo y no lo nota. La escena pierde credibilidad.
+- **Pregunta central:** ¿salvará Marta su casa sin traicionar a quienes trabajan con ella?
+- **0–10, situación:** turno de noche; Rosa y el cambio de horario; marcas de estatura en la puerta.
+- **10–15, incidente:** aviso de embargo; a los dos días, anuncio de cierre.
+- **15–27:** negativa del banco; Marta vende la radio del padre; las compañeras hablan de indemnizaciones.
+- **27–30, primer giro:** firman el acta de la cooperativa y alquilan las máquinas.
+- **30–45, secuencia 1:** averías; falta un motor; Marta usa su adelanto.
+- **45–55, secuencia 2:** consiguen el contrato del hotel.
+- **55–60, punto medio:** celebración; liquidación actualizada; Marta calla.
+- **60–75, secuencia 3:** ritmo imposible; Noa pierde la excursión; aparece el comprador.
+- **75–85, segundo giro:** Rosa encuentra la liquidación; voto para disolver.
+- **85–95:** Marta pide dinero a su hermano, con quien no habla; él pone una condición.
+- **95–105, clímax:** reunión; Marta expone la cifra y rechaza la oferta delante del comprador.
+- **105–110, resolución:** la casa queda pendiente de un acuerdo de pagos; las socias vuelven a abrir las máquinas; Marta deja una marca nueva en la puerta.
 
-**Observación.** «Iván, miraste al suelo desde que ella entró. Alma, no lo miraste mientras sacabas las cajas».
+**Comentario.** Cada bloque cambia algo. El final es ambiguo en lo externo y claro en lo interno. El hermano aparece tarde; conviene sembrarlo en el primer acto con una foto o una llamada no contestada, porque si no parecerá un recurso de última hora.
 
-**Pregunta.** Iván: «Quería que se viera que está mal». Rocío explica que el público ya ha visto la maleta: lo interesante es cómo intenta que ella no la vea.
+### Caso 2: un segundo acto que no avanza
 
-**Pasada 1. Nota a Iván:** «Que se siente a comer de espaldas a la puerta. Haz lo que haga falta, con amabilidad». Iván ofrece platos, mueve una silla, bromea. Alma, que no ha recibido nota, se siente dirigida hacia la cocina y sigue el juego. Aparece ligereza.
+Versión ficticia defectuosa: Marta busca trabajo en tres lugares, los tres la rechazan; pide dinero a tres personas, las tres dicen que no. Seis escenas del mismo tamaño y la misma pérdida: nada nuevo.
 
-**Pasada 2. Nota a Alma, en privado:** «No te sientes hasta que él se alegre de verdad por tu examen». Alma se queda de pie con el papel en la mano. Iván tiene que mirarlo, y mientras mira pierde de vista la puerta. La tensión sube sola.
+**Diagnóstico.** La apuesta es siempre la casa; ningún intento cambia relaciones ni información.
 
-**Pasada 3.** A Iván se le pide que, si ella se acerca a la puerta, pruebe algo que no haya intentado. Alma se acerca. Iván la abraza para felicitarla y la gira. El abrazo se había acordado antes como contacto posible.
+**Reescritura.** Primer rechazo, un trabajo que exige turnos que le impedirían recoger a Noa (coste relacional). Segundo, acepta turnos dobles y falla a la hija (se concreta el coste). Tercero, pide dinero a su hermano y debe confesar que ocultó la herencia mal repartida (coste personal). Las tres escenas ya no se pueden intercambiar de orden: cada una depende de la anterior. Esa es la señal de que el acto avanza.
 
-**Después, en la hoja de notas:**
+### Caso 3: lo que revela medir
 
-| Momento | Objetivo | Acción | Ajuste probado | Resultado observado |
-| --- | --- | --- | --- | --- |
-| Entrada | D: llevarla a la cocina | Atraer | Ofrecer platos | Ligereza creíble |
-| «Aprobé» | N: que se alegre de verdad | Exigir | No sentarse | D pierde de vista la puerta |
-| Ella se acerca | D: apartarla sin delatarse | Retener | Táctica nueva | Abrazo que la gira |
-| Cierre | N: saber qué le pasa | Tantear | Silencio antes de preguntar | Pendiente de probar |
+Imagina, como ejercicio ficticio, que Teo mide su propia historia ya escrita y anota: incidente en la página veintidós, primer giro en la cuarenta y uno, punto medio en la setenta y clímax en la ciento dos, sobre un total de ciento ocho. La primera reacción sería cortar para que todo caiga en las proporciones de referencia. Conviene preguntar antes qué pasa entre la página uno y la veintidós. Si son presentaciones de cuatro personajes que solo importan mucho después, el arreglo es redistribuir: presentar a dos de ellos cuando la trama los necesite. Si en esas páginas ya hay tensión y preguntas abiertas, quizá el incidente tardío no sea un defecto. La medida señala dónde mirar; la decisión sale de leer qué ocurre ahí.
 
-**Lectura del resultado.** La tristeza que Rocío quería apareció en el abrazo, que dura un poco más de lo que dura una felicitación. Nadie la pidió. La hipótesis de la cuarta fila queda abierta para el próximo ensayo, y así consta.
-
-### La comprobación con alguien de fuera
-
-Rocío invita a una persona que no conoce la obra a ver la tercera pasada y le pregunta dos cosas: qué quería él y qué quería ella. La persona responde que él parecía ocultar algo en la puerta y que ella quería que la felicitara de verdad. Ambas coinciden con los objetivos trabajados sin que nadie los haya enunciado. Añade, sin que se lo pidan, que el abrazo le pareció una despedida: es la información que la escena buscaba y también un aviso, porque quizá llegue demasiado claro y demasiado pronto. Rocío decide acortar el abrazo en un segundo y lo anota como algo por probar.
-
-Este tipo de comprobación no sustituye el criterio de la dirección ni mide al público. Permite detectar que un objetivo no se ve o que se ve otro distinto, que es precisamente lo que quien ensaya deja de poder juzgar después de repetir la escena veinte veces.
-
-### Una nota mal dada y su reparación
-
-En la pasada 2, Rocío dice delante de todos: «Alma, no se te cree nada». Alma se cierra. La reparación no consiste en justificar la frase. Rocío reconoce que fue una mala nota, la sustituye por una descripción («tu voz fue igual antes y después de ver su cara») y propone algo que probar. Reconocer un error de dirección no resta autoridad; suele aumentar la disposición a arriesgar.
+En el caso de Teo, además, la distancia entre el punto medio y el clímax es de apenas treinta y dos páginas, con un segundo giro muy cercano al final. La consecuencia probable es un desenlace atropellado, donde la protagonista pasa de la derrota a la decisión sin tiempo para que el público la acompañe. La solución no es añadir persecuciones, sino una escena en la que aprenda algo que haga posible su acción.
 
 ## Práctica
 
-### Taller: una escena, tres rondas de notas
+### Taller: medir una película y escaletar la tuya
 
-**Materiales:** la escena de la maleta o una tuya de dos personajes (una a dos páginas), dos personas voluntarias, una mesa, una silla, un objeto que alguien quiera ocultar, teléfono para grabar con permiso y tu hoja de notas.
+**Materiales.** Una película conocida (vista legalmente), cronómetro, hoja de cálculo o papel, tu premisa de largometraje.
 
-**Tiempo orientativo:** 2 horas.
+**Tiempo.** Unas tres horas, sin contar el visionado.
 
-1. **Acuerdos (10 minutos).** Uso de la grabación, contacto permitido, señal de parada.
-2. **Preparación (20 minutos).** Circunstancias, objetivo y obstáculo de cada personaje.
-3. **Lectura y primera pasada (15 minutos).** Sin notas.
-4. **Ronda 1 (20 minutos).** Una descripción, una pregunta y una acción para una sola persona.
-5. **Ronda 2 (20 minutos).** Nota a la otra persona, sin que la primera la oiga, dentro de lo acordado.
-6. **Ronda 3 (20 minutos).** Ajuste de una distancia o un objeto en lugar de una nota verbal.
-7. **Cierre (15 minutos).** Pregunta a los intérpretes qué nota les sirvió y cuál no. Completa `hoja-de-notas.md`.
+1. **Visionado con marcas (duración de la película).** Anota el minuto y una frase cada vez que cambie la dirección de la historia. No intentes hacerlo encajar.
+2. **Lectura estructural (30 min).** Elige incidente, primer giro, punto medio, segundo giro y clímax. Para cada uno, escribe qué cambia.
+3. **Comparación (15 min).** Calcula la posición de cada uno como porcentaje de la duración. Anota las desviaciones respecto a las referencias y propón una razón.
+4. **Pregunta central (10 min).** Escribe la de la película y la tuya.
+5. **Escaleta propia (60 min).** Una página, con pregunta central, bloques con minutos estimados y giros.
+6. **Prueba de necesidad (20 min).** Tacha cada bloque mentalmente. Si nada cambia al quitarlo, fusiona o elimina.
+7. **Lectura ajena (15 min).** Alguien resume tu historia a partir de la escaleta. Compara con tu intención.
 
-Si no tienes intérpretes, escribe las tres rondas como hipótesis y marca cada resultado como no probado. No es equivalente, y lo debes decir.
+**Entregables.** `analisis-pelicula.md`, `escaleta-largometraje.md` (máximo una página) y `notas-lector.md`.
 
 ## Ejercicios
 
-### 1. Traduce resultados a acciones
+### 1. Pregunta o tema
 
-Convierte «más enfadada», «con ternura» y «parece que te da igual» en acciones jugables.
+Clasifica como pregunta dramática o tema: «el perdón», «¿perdonará Lola a Teo antes de que se vaya?», «la vida en el barrio», «¿llegará el manuscrito a la imprenta?», «la ambición». Convierte los temas en preguntas.
 
-**Criterio de aceptación:** cada una es un verbo dirigido a alguien, con un objetivo posible.
+**Criterio de aceptación:** cada pregunta nueva admite respuesta al final. **Pista:** añade un personaje, un objetivo y un plazo.
 
-**Solución comentada:** «más enfadada» puede ser «oblígalo a mirarte»; «con ternura», «evita que se asuste»; la tercera puede ser «haz que él crea que no te importa», que conserva el deseo debajo.
+### 2. Incidente débil
 
-### 2. Encuentra el obstáculo
+Propón tres incidentes para una historia sobre un profesor que pierde su plaza y elige el mejor.
 
-En «pedir a un vecino que baje la música», propón tres obstáculos, uno en el otro, uno propio y uno de las cosas.
+**Criterio:** el elegido se ve u oye, afecta algo establecido y no se resuelve con una llamada. **Solución comentada:** una carta de traslado es más débil que encontrar su aula ya ocupada por otro, aunque ambas digan lo mismo.
 
-**Criterio de aceptación:** cada obstáculo obliga a cambiar de táctica.
+### 3. Escalada
 
-**Pista:** piensa en deudas de favor previas y en una puerta con cadena.
+Toma una lista de cuatro intentos equivalentes y reescríbela para que cada uno cambie de tipo de coste.
 
-### 3. Describe sin juzgar
+**Criterio:** no se pueden reordenar sin romper la lógica. **Pista:** haz que cada intento use información o relaciones que el anterior produjo.
 
-Graba treinta segundos de una escena y escribe cinco observaciones sin adjetivos valorativos.
+### 4. Punto medio
 
-**Criterio de aceptación:** otra persona puede verificar cada observación en el video.
+Escribe dos puntos medios distintos para *La última lavada*: uno de revelación y otro de falsa victoria. Explica cómo cambia la segunda mitad.
 
-### 4. Prioriza notas
+**Criterio:** la segunda mitad resultante es distinta en al menos dos bloques.
 
-Tienes: un tropiezo con un cable, una réplica que no se oye, una relación poco clara y un gesto repetido. Ordénalas y explica.
+### 5. Siembra hacia atrás
 
-**Criterio de aceptación:** seguridad primero, audibilidad y comprensión después, matices al final, con el momento en que darás cada una.
+Elige el clímax de tu escaleta y enumera todo lo que necesita estar sembrado.
 
-### 5. El desacuerdo
+**Criterio:** cada elemento tiene un bloque anterior donde aparece. **Pista:** si no lo tiene, decide si lo siembras o cambias el clímax.
 
-El intérprete cree que Daniel quiere ser descubierto. Tú no.
+### 6. Estructura alternativa
 
-**Criterio de aceptación:** un plan para probar ambas lecturas, con una señal observable que permita comparar y la decisión registrada.
+Resume en una página cómo contarías tu historia empezando por el clímax y volviendo atrás. ¿Qué gana y qué pierde?
 
-**Solución comentada:** pide que en una versión Daniel deje la puerta entornada sin decirlo. Pregunta a quien mire si cree que él quería que la viera.
+**Criterio:** identificas una emoción que se fortalece y una que se debilita. **Solución comentada:** suele ganarse suspense sobre el cómo y perderse sorpresa sobre el qué.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Más triste», «más alegre» | Se pide el resultado | Ofrecer objetivo, obstáculo o acción |
-| Intérpretes que copian tu entonación | Les mostraste la línea | Hablar de circunstancia; dar rango si muestras |
-| Demasiadas notas | Se quiere corregir todo | Elegir una o dos por vuelta |
-| Notas sobre la persona | Se confunde conducta y carácter | Describir lo que se hizo en ese momento |
-| Escena plana y repetida | Falta obstáculo o cambio de táctica | Nombrar qué resiste y probar otra vía |
-| Incomodidad callada | No hay señal de parada ni canal | Acordar límites y una persona a quien acudir |
-| Memorias personales forzadas | Se busca intensidad a cualquier precio | Usar circunstancias imaginadas |
+| Primer acto de cuarenta minutos | Exceso de presentación | Adelanta el incidente y reparte la información |
+| Segundo acto de episodios iguales | No hay escalada | Cambia el tipo de coste en cada intento |
+| La protagonista no decide | Los hechos le ocurren | Haz que el primer giro sea una elección |
+| Punto medio decorativo | Escena vistosa sin consecuencia | Cambia información o apuesta |
+| Final por casualidad | Falta siembra | Rastrea cada solución hasta su presentación |
+| Escaleta como lista de acciones | No se anota qué cambia | Añade a cada bloque su consecuencia |
+| Todo encaja en la plantilla pero aburre | Se escribe para la casilla | Vuelve al deseo y al coste de cada escena |
 
-Los más graves son los dos últimos, porque dañan a personas y no solo a la escena. El primero de la tabla es el más frecuente: casi siempre aparece cuando quien dirige tiene prisa.
+El error más frecuente en primeros largometrajes es el segundo acto episódico. Se nota en la escaleta porque los verbos se repiten: busca, pide, intenta. El remedio es preguntar después de cada bloque qué no puede hacer ya la protagonista que antes sí podía. Si la respuesta es «nada», el bloque no escaló.
+
+El segundo, más difícil de ver, es confundir intensidad con estructura. Una discusión a gritos en el minuto sesenta puede no cambiar nada, y una llamada breve en voz baja puede cambiarlo todo. Mide por consecuencias, no por volumen.
 
 ## Autoevaluación
 
-**1. ¿Por qué no basta pedir «más triste»?**
+**1. ¿Qué hace que una pregunta central sea útil?**
 
 <details><summary>Respuesta</summary>
 
-Porque pide el efecto y no da nada que hacer. El intérprete tiende a imitar un estado y pone la atención en sí mismo.
+Que se abre pronto, se responde al final y organiza las escenas: admite un sí, un no o un sí con precio, y está ligada a un personaje que quiere algo.
 
 </details>
 
-**2. ¿Qué condiciones tiene un objetivo útil?**
+**2. ¿Qué diferencia el incidente del primer giro?**
 
 <details><summary>Respuesta</summary>
 
-Se dirige a otra persona, pertenece a este momento, puede lograrse o fracasar y tendría un resultado visible.
+El incidente altera el equilibrio y plantea el problema; el primer giro es la decisión del personaje que hace costoso volver atrás y orienta lo que sigue.
 
 </details>
 
-**3. Daniel quiere estar tranquilo. ¿Cómo lo mejoras?**
+**3. ¿Por qué no conviene fijar los giros en minutos exactos?**
 
 <details><summary>Respuesta</summary>
 
-Por ejemplo, «quiere que Noa coma sin mirar hacia la puerta». Se dirige a alguien y se puede comprobar.
+Porque las proporciones son referencias y no leyes, la relación página-minuto es aproximada y muchas buenas películas se desvían. Importa lo que cambia.
 
 </details>
 
-**4. ¿Para qué describir antes de proponer?**
+**4. ¿Cómo sabes si un segundo acto escala?**
 
 <details><summary>Respuesta</summary>
 
-Para corregir lo que realmente ocurrió, dar espacio a que el intérprete explique su intención y evitar discusiones sobre impresiones.
+Si los costes de cada intento son distintos y mayores, si los intentos dependen unos de otros y no pueden reordenarse, y si la protagonista pierde opciones.
 
 </details>
 
-**5. ¿Cuándo es legítimo mostrar una acción?**
+**5. ¿Qué prueba aplicas a un punto medio?**
 
 <details><summary>Respuesta</summary>
 
-En asuntos técnicos o de seguridad: una posición, un manejo de objeto, un apoyo. La intención se trabaja mejor con circunstancias y acciones.
+Quitarlo mentalmente. Si la segunda mitad puede ocurrir igual, no cumple su función de cambiar información o apuesta.
 
 </details>
 
-**6. ¿Qué límite tiene dar indicaciones secretas?**
+**6. ¿Qué aporta el modelo de secuencias?**
 
 <details><summary>Respuesta</summary>
 
-Solo pueden usarse dentro de lo acordado: sin contacto, gritos o sorpresas físicas no pactadas, y sin humillar.
+Divide el largometraje en tramos con objetivo y resultado propios, lo que hace manejable el segundo acto y obliga a encadenar preguntas.
 
 </details>
 
-**7. ¿Qué haces si una nota no produce cambio?**
+**7. ¿Cuál es el riesgo de usar una lista de golpes como fórmula?**
 
 <details><summary>Respuesta</summary>
 
-Comprobar si era ejecutable y entendida, si el espacio o el texto lo impiden y si hay cansancio o incomodidad. Cambiar la pregunta en lugar de repetir.
+Historias previsibles, escenas escritas para cumplir una casilla y pérdida de la lógica del personaje. Sirven mejor como preguntas de revisión.
+
+</details>
+
+**8. ¿Qué indica que la resolución es demasiado larga?**
+
+<details><summary>Respuesta</summary>
+
+Que tras decidirse la pregunta central siguen ocurriendo conflictos nuevos o explicaciones. Probablemente el clímax está mal situado o hay otra historia.
+
+</details>
+
+**9. ¿Qué une una subtrama a la trama principal?**
+
+<details><summary>Respuesta</summary>
+
+Los cruces: momentos en que una decisión en una línea cambia la otra, sobre todo en los giros, e ilumina el tema.
 
 </details>
 
@@ -420,65 +388,79 @@ Comprobar si era ejecutable y entendida, si el espacio o el texto lo impiden y s
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Circunstancias dadas | Given circumstances | Hechos y condiciones que rodean la escena |
-| Objetivo | Objective | Lo que un personaje quiere lograr del otro |
-| Obstáculo | Obstacle | Aquello que resiste al objetivo |
-| Acción jugable | Playable action | Verbo que el intérprete puede ejercer sobre alguien |
-| Táctica | Tactic | Manera concreta de perseguir el objetivo |
-| Nota | Director's note | Indicación para ajustar el trabajo |
-| Nota de resultado | Result direction | Petición directa de un efecto o emoción |
-| Señal de parada | Safe word / stop signal | Señal acordada para detener sin justificar |
-| Coordinación de intimidad | Intimacy coordination | Especialidad que acuerda y protege escenas íntimas |
+| Pregunta dramática central | central dramatic question | Duda principal que se abre al inicio y se responde al final. |
+| Acto | act | Gran tramo de la historia con dirección propia. |
+| Incidente | inciting incident | Hecho que rompe el equilibrio y plantea el problema. |
+| Punto de giro | turning point / plot point | Momento que cambia la dirección de la acción. |
+| Punto medio | midpoint | Cambio central que altera información o apuesta. |
+| Secuencia | sequence | Grupo de escenas con un objetivo común. |
+| Clímax | climax | Escena en que se decide la pregunta central. |
+| Escaleta | outline / step outline | Lista ordenada de bloques o escenas con lo que cambia en cada uno. |
+| Subtrama | subplot | Línea secundaria con pregunta propia. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `hoja-de-notas.md` de una escena, con objetivos, acciones y ajustes.
+El artefacto es una escaleta de largometraje de una página con pregunta central, bloques, giros y minutos aproximados.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Circunstancias separadas en las del texto y las decididas.
-- Objetivo y obstáculo de cada personaje.
-- Al menos tres acciones jugables.
-- Tres ajustes con su resultado observado o marcados como no probados.
-- Acuerdos de contacto, grabación y parada.
-- Una decisión abierta y cómo se probará.
+- Cabe en una página.
+- La pregunta central está escrita arriba.
+- Incidente, primer giro, punto medio, segundo giro y clímax están marcados.
+- Cada bloque dice qué cambia.
+- Los minutos se presentan como rangos estimados.
+- El clímax tiene siembra identificable.
+- Hay notas de al menos un lector.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Objetivos | Estados o deseos vagos | Dirigidos al otro | Ajustados por tramo y con obstáculo |
-| Notas | Resultados emocionales | Acciones ejecutables | Observación, propuesta y comprobación |
-| Cuidado | Sin acuerdos | Acuerdos básicos | Acuerdos revisables y canal de queja |
-| Registro | Impresiones | Ajustes anotados | Qué cambió y qué sigue abierto |
+| Dirección | Lista de sucesos | Hay pregunta y giros | Cada bloque cambia apuesta o información |
+| Escalada | Costes iguales | Aumentan | Cambian de tipo y son dependientes |
+| Cierre | Solución externa | Acción de la protagonista | Une pregunta externa e interna con precio |
+| Claridad | El lector no puede resumir | Resume la trama | Resume trama y tema sin ayuda |
 
 ## Límites
 
-No sustituye la formación en dirección ni en interpretación. Las técnicas tienen historias y vocabularios propios que aquí se simplifican. No trata la coreografía de lucha ni la de intimidad, que requieren especialistas. Lo laboral y la protección de menores dependen de la ley aplicable; no es asesoría legal.
+Los modelos de esta clase provienen sobre todo de tradiciones comerciales de guion. No describen toda forma de largometraje: hay cine episódico, coral, no lineal o contemplativo que organiza la atención de otra manera. Tampoco cubre en detalle la escaleta de series, que se trata en su clase.
 
-Dirigir no es hacer terapia. Si una escena remueve algo serio en alguien, se detiene y se ofrece apoyo fuera de la sala.
+Las proporciones y plantillas son heurísticas. No demuestran calidad ni garantizan que un proyecto interese a alguien.
 
-La accesibilidad también es asunto de dirección: un intérprete con discapacidad puede necesitar formas distintas de recibir notas, marcas táctiles o visuales y tiempos adaptados. Pregunta en lugar de suponer. Una herramienta de inteligencia artificial puede proponer listas de verbos; úsalas como estímulo y declara su uso.
+Sobre inteligencia artificial: puede resumir estructuras que ya conoces, pero inventa minutos y escenas de películas reales con facilidad. Verifica siempre viendo la obra. Si la usas, decláralo.
+
+Sobre derechos: analiza películas que hayas visto legalmente y resume con tus palabras; no transcribas diálogos extensos. Usar una estructura no es copiar una obra; copiar escenas o personajes concretos sí puede serlo, y depende de la ley aplicable. No es asesoría legal.
+
+Sobre accesibilidad: entrega la escaleta también como texto plano con encabezados, no como imagen, para que pueda leerse con lector de pantalla.
+
+### ¿Y si mi película no tiene protagonista única?
+
+En relatos corales conviene formular una pregunta común (¿sobrevivirá el barrio?) o una por hilo, y organizar giros que afecten a varios. La escaleta necesita indicar de quién es cada bloque.
+
+### ¿Debo escribir la escaleta antes del guion?
+
+Mucha gente lo hace; otra explora escribiendo y escaleta después para revisar. Ambas formas son válidas. Lo que la clase exige es que en algún momento puedas ver la historia entera en una página.
 
 ## Fuentes
 
-- Konstantin Stanislavski, *Un actor se prepara* — acción, objetivo y circunstancias (sugerida, no consultada en esta versión).
-- Uta Hagen, *Respect for Acting* — trabajo del actor con circunstancias y objetivos (sugerida, no consultada en esta versión).
-- Judith Weston, *Directing Actors* — notas jugables frente a notas de resultado (sugerida, no consultada en esta versión).
-- Declan Donnellan, *El actor y la diana* — la atención puesta fuera de uno mismo (sugerida, no consultada en esta versión).
-- Organización Internacional del Trabajo, normas internacionales del trabajo — marco general sobre condiciones de trabajo y protección, a contrastar con la ley local (sugerida, no consultada en esta versión).
+- Aristóteles, *Poética*. Qué respalda: la idea de acción completa con principio, medio y fin (sugerida, no consultada en esta versión).
+- Gustav Freytag, *Die Technik des Dramas*, 1863. Qué respalda: el esquema de cinco partes del drama (sugerida, no consultada en esta versión).
+- Syd Field, *Screenplay: The Foundations of Screenwriting*. Qué respalda: la difusión de la estructura de tres actos y puntos de giro (sugerida, no consultada en esta versión).
+- Paul Joseph Gulino, *Screenwriting: The Sequence Approach*. Qué respalda: el modelo de secuencias (sugerida, no consultada en esta versión).
+- Robert McKee, *Story* (en español, *El guion*). Qué respalda: la escalada del conflicto y el cambio de valor en escenas y actos (sugerida, no consultada en esta versión).
+- Blake Snyder, *Save the Cat!*. Qué respalda: las listas de golpes con posiciones aproximadas (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Diálogo cinematográfico y subtexto y en Del texto a la puesta en escena. Se completa con Ética en el set y la sala de ensayo, que desarrolla protocolos y canales, y con Actuación para cámara, donde las mismas acciones cambian de escala.
+Esta clase retoma Estructura en tres actos de la parte de narrativa y la lleva al tiempo de pantalla. Usa lo aprendido en Formato de guion cinematográfico para estimar extensión y prepara Escena, secuencia y transiciones visuales, donde cada bloque de tu escaleta se abrirá en escenas. Volverá en Reescrituras, notas de producción y desarrollo, porque las notas más serias suelen ser estructurales.
 
-La siguiente clase, Actuación para teatro: voz, cuerpo y texto, se coloca del otro lado de la nota: qué trabaja quien actúa para que todo esto llegue hasta el fondo de la sala. Usa la escena de la maleta, porque tendrás que decirla para quien está lejos sin perder la intimidad que encontraste aquí.
+El siguiente paso es Escena, secuencia y transiciones visuales. Allí tomarás un bloque de tu escaleta y decidirás en qué momento entrar, cuándo salir y cómo pasar de una escena a otra. Guarda `escaleta-largometraje.md`: la usarás como mapa.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.02](../../46/02/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.04 →](../../46/04/README.md)**
+**[← Clase 46.02](../../46/02/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.04 →](../../46/04/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

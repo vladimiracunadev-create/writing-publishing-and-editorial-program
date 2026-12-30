@@ -83,20 +83,20 @@ El rol importa porque la visibilidad de libros nuevos, de fondo y de autores ind
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)** (clases 40.01–40.26)
-  - [40.02 · Público objetivo y posicionamiento](../classes/40/02/README.md)
-  - [40.10 · Booktubers, bookstagram y booktok](../classes/40/10/README.md)
-  - [40.11 · Redes sociales para libros](../classes/40/11/README.md)
-  - [40.12 · Newsletter y marketing de correo](../classes/40/12/README.md)
-  - [40.15 · Reseñas y prelectores (ARC)](../classes/40/15/README.md)
-  - [40.16 · Comunidad de lectores y clubes](../classes/40/16/README.md)
-  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
-  - [40.25 · Medición de campañas](../classes/40/25/README.md)
-- **[Parte 34 · Psicología del lector](../classes/34/01/README.md)** (clases 34.01–34.18)
-  - [34.10 · Gustos, identidad y comunidad lectora](../classes/34/10/README.md)
-  - [34.11 · Lectura social: reseñas y recomendaciones](../classes/34/11/README.md)
-  - [34.13 · Lectura digital: atención y pantallas](../classes/34/13/README.md)
-  - [34.16 · Perfil de lector: personas objetivo](../classes/34/16/README.md)
+- **[Parte 41 · Marketing del libro y comunidad](../classes/41/01/README.md)** (clases 41.01–41.26)
+  - [41.02 · Público objetivo y posicionamiento](../classes/41/02/README.md)
+  - [41.10 · Booktubers, bookstagram y booktok](../classes/41/10/README.md)
+  - [41.11 · Redes sociales para libros](../classes/41/11/README.md)
+  - [41.12 · Newsletter y marketing de correo](../classes/41/12/README.md)
+  - [41.15 · Reseñas y prelectores (ARC)](../classes/41/15/README.md)
+  - [41.16 · Comunidad de lectores y clubes](../classes/41/16/README.md)
+  - [41.24 · Ética del marketing: reseñas falsas y manipulación](../classes/41/24/README.md)
+  - [41.25 · Medición de campañas](../classes/41/25/README.md)
+- **[Parte 35 · Psicología del lector](../classes/35/01/README.md)** (clases 35.01–35.18)
+  - [35.10 · Gustos, identidad y comunidad lectora](../classes/35/10/README.md)
+  - [35.11 · Lectura social: reseñas y recomendaciones](../classes/35/11/README.md)
+  - [35.13 · Lectura digital: atención y pantallas](../classes/35/13/README.md)
+  - [35.16 · Perfil de lector: personas objetivo](../classes/35/16/README.md)
 
 ## 📈 Progresión de carrera
 

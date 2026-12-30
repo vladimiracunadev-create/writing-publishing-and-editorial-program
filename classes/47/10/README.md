@@ -1,384 +1,445 @@
 <div align="center">
 
-# 📗 Clase 47.10 — Edición de arte, catálogos y exposiciones
+# 📗 Clase 47.10 — Dirección de fotografía y arte para adaptaciones
 
-**Bloque 47 · Edición educativa, técnica y especializada · clase 10 de 17**
+**Bloque 47 · Escena, pantalla y producción de obras · clase 10 de 28**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 47.09](../../47/09/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.11 →](../../47/11/README.md)**
+**[← Clase 47.09](../../47/09/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.11 →](../../47/11/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md) · [Docente y tallerista de escritura](../../../roles/docente-tallerista-escritura.md)
+**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Edición de libros de cocina y estilo de vida viste que una fotografía promete y puede engañar. En un libro de arte la promesa es más fuerte: muchas personas nunca verán la obra original, y lo que ven en la página es, para ellas, la obra. De Ilustraciones, figuras y permisos traes la lógica de pedir autorización; de Pruebas de color y ploteado, la comprobación antes de la tirada; de Bibliografía, glosario y apéndices, el aparato.
+En Adaptación, transmedia y narrativa multiformato aprendiste que pasar una obra a otro medio obliga a decidir qué se conserva. En Dirección cinematográfica: decupaje y puesta en cámara decidiste desde dónde se mira. Ahora decides qué aspecto tiene lo que se ve: la luz, el color, los espacios, el vestuario y los objetos.
 
-El caso conductor es inventado. Un centro cultural prepara la exposición «Orillas», con dieciocho obras de cuatro artistas, y encarga el catálogo a la editora Tamara Ortiz. El comisario Ramiro Ríos envía una carpeta con fotografías tomadas con teléfonos, algunas con el marco recortado, otras con un reflejo sobre el vidrio, y una lista donde las medidas aparecen a veces como alto por ancho y a veces al revés. Una artista, Pilar Solís, escribe: «El azul de mi cuadro no es ese. Y no autoricé que corten el borde».
+El caso conductor es ficticio. Una adaptación corta de una novela inventada, *La casa de enfrente*, en la que una mujer, Amelia, vuelve a la casa donde vivió de niña, ahora casi vacía, y recuerda el verano en que su abuelo la enseñó a injertar rosales. La película alterna presente y pasado. La producción es pequeña: tres días de rodaje en una sola casa, un equipo de ocho personas y un presupuesto de arte limitado.
 
-Vas a producir un archivo llamado `ficha-obra.md`: la ficha técnica de una obra con créditos, derechos de imagen y especificaciones de impresión, acompañada del plan de gestión de permisos y de control de color.
+Un párrafo de la novela, escrito para esta clase, dice:
+
+> En la cocina del verano todo olía a tierra mojada. Mi abuelo cortaba con la navaja como si escribiera, sin apretar. Ahora la mesa sigue allí, pero la luz entra de otra manera.
+
+Vas a producir un documento de referencias visuales, `referencias-visuales.md`, con paleta, texturas y decisiones justificadas. Es la evidencia de la clase.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir las partes de un catálogo y la función de cada una.
-2. Redactar fichas técnicas coherentes y verificables para obras de distinta naturaleza.
-3. Distinguir los derechos sobre la obra, sobre su fotografía y sobre el ejemplar físico.
-4. Gestionar solicitudes de permiso y registrar condiciones, créditos y plazos.
-5. Especificar requisitos de imagen y color y organizar pruebas con la artista o el titular.
-6. Decidir la relación entre texto e imagen y la paginación de un catálogo.
-7. Preparar un cierre de producción compatible con la fecha de la exposición.
+1. Derivar principios visuales a partir del sentido de una obra escrita, sin ilustrarla literalmente.
+2. Explicar qué controlan la dirección de fotografía y la dirección de arte y cómo se relacionan.
+3. Definir un sistema de luz y color que distinga tiempos o lugares.
+4. Elegir vestuario, objetos y texturas con una función narrativa.
+5. Construir un documento de referencias que un equipo pueda usar y discutir.
+6. Priorizar elecciones según su peso narrativo y su coste.
+7. Probar las decisiones con la cámara y el espacio reales antes del rodaje.
 
 ## Por qué importa
 
-Un catálogo tiene dos vidas. Durante la exposición es una guía; después, es el registro de que ocurrió y de cómo se vio. Investigadores, coleccionistas y artistas lo citan durante años. Un título equivocado o una medida invertida se copian de un libro a otro y se vuelven «dato».
+Una novela puede decir «la luz entraba de otra manera». Una película tiene que mostrarlo, o renunciar a decirlo. Ese es el problema central de la adaptación visual: las palabras nombran cosas que en pantalla hay que fabricar, y cada una tiene un precio.
 
-Además, el catálogo toca cosas sensibles: la integridad de la obra, el crédito de quien la hizo y de quien la fotografió, y permisos cuyo alcance puede no cubrir lo que la institución quiere hacer. Arreglarlo después de imprimir cuesta mucho o no se puede.
+La coherencia visual no es lujo. Si el pasado y el presente se ven iguales, el público se pierde en los saltos. Si cada escena adopta un estilo, la obra parece una colección de anuncios. Y si todo se intenta reproducir del libro, el presupuesto se agota antes de lo que importa.
+
+Para quien escribe, este trabajo muestra qué imágenes del texto pueden sostener la obra en otro medio. Para quien edita adaptaciones, ayuda a hablar con el equipo sin pedir imposibles.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Ficha técnica | Datos normalizados de cada obra | Permite identificar y citar |
-| Reproducción | Imagen ajustada contra referencia | Representa la obra a quien no la ve |
-| Permisos | Autorización para usos definidos | Sin ella no se publica con seguridad |
-| Créditos | Reconocimiento exacto | Respeta autoría y condiciones |
-| Calendario | Cierre ligado a la inauguración | El libro llega o no llega |
+| Principios visuales | Reglas derivadas del sentido | Dan coherencia a muchas decisiones |
+| Luz | Dirección, calidad y color | Sitúa tiempo y ánimo |
+| Color | Paleta y su evolución | Distingue planos temporales |
+| Arte | Espacio, vestuario, objetos | Cuenta sin diálogo |
+| Referencias | Imágenes propias y con licencia | Permiten discutir sin ambigüedad |
+| Presupuesto | Peso frente a coste | Concentra los recursos |
 
 ## La idea, paso a paso
 
-### Qué es un catálogo y para quién
+### Dos oficios que se necesitan
 
-Un **catálogo de exposición** documenta las obras de una muestra y propone una lectura de ellas. Reúne imágenes, fichas, textos curatoriales y un aparato de consulta. Sus lectores son varios: quien visitó y quiere recordar, quien no fue, quien investiga, quien colecciona y quienes aparecen dentro. Cada uno busca algo distinto, y el plan de páginas debe saber a quién priorizar.
+La **dirección de fotografía** se ocupa de cómo se ve a través de la cámara: la luz, el encuadre junto con la dirección, las lentes, la exposición y el color captado. La **dirección de arte** se ocupa de lo que hay delante: espacio, muebles, objetos, vestuario y a veces maquillaje en coordinación con sus responsables. En producciones grandes hay además diseño de producción, que supervisa el conjunto visual; en pequeñas, una persona puede asumir varias tareas.
 
-El **libro de arte** más amplio puede no estar ligado a una muestra: una monografía, un estudio de un periodo, un libro de artista. El libro de artista es a veces la obra misma y no un soporte para documentarla; en ese caso, las decisiones de papel, encuadernación y secuencia pertenecen a la creación y la edición las respeta.
+La relación entre ambas es continua. Una pared muy blanca devuelve mucha luz; un vestido brillante provoca reflejos; una paleta cálida de objetos puede anularse con una luz fría. Ninguna de las dos decide sola.
 
-### Las capas del catálogo
+### Leer el libro buscando funciones
 
-![Cuatro capas de un catálogo: el registro de cada obra, las reproducciones, los ensayos y el aparato de consulta y créditos](../../../assets/diagramas/clases/47-10-1.svg)
+No empieces por las descripciones. Empieza por preguntar qué hacen. En el párrafo del caso, el olor a tierra mojada dice que el verano está vivo; la navaja que «escribe» dice que el abuelo tiene un gesto preciso y que la niña lo observaba; la luz que entra de otra manera dice que el espacio permanece y el tiempo no.
 
-La figura muestra que la base es el registro de cada pieza y que sobre ella se construyen imágenes, ensayos y aparato. Lo que se ve es una dependencia: un ensayo que cita una fecha errónea o un índice con títulos distintos heredan el fallo de la ficha. La conclusión es cerrar primero las fichas. La figura deja de valer como orden de lectura: muchos lectores entran por las imágenes y nunca consultan el aparato.
+El olor no se filma. Puede traducirse con otra cosa: tierra húmeda en una maceta, gotas en una hoja, el sonido de una regadera. El gesto de la navaja se filma de forma literal, en detalle. La luz distinta es el recurso que cambia entre presente y pasado.
 
-### La ficha técnica
+![Dos columnas que comparan copiar descripciones del libro frente a buscar un recurso visual que cumpla la misma función](../../../assets/diagramas/clases/47-10-2.svg)
 
-La **ficha técnica** registra los datos de una obra: autoría, título, fecha, técnica y materiales, medidas, edición o serie si existe, propietario o colección, número de inventario y crédito de la fotografía. Se escribe siempre en el mismo orden y con las mismas convenciones.
+La comparación opone ilustrar y traducir. Sostiene que la fidelidad se mide por lo que la imagen consigue, no por la cantidad de descripciones reproducidas. Deja de valer cuando el objeto literal es la historia, como un documento que debe leerse o un cuadro que cambia: ahí hay que mostrarlo tal cual.
 
-Fija reglas antes de recibir datos. Las medidas se indican con un orden único, habitualmente alto por ancho y, en volúmenes, alto por ancho por profundidad, y la unidad. Declara la regla en las preliminares. Las fechas inciertas se escriben de forma que muestren la incertidumbre, como «hacia 1990» o «1988 a 1990», y no se redondean para parecer más precisas. Los títulos puestos por terceros se marcan como tales, porque «Sin título (marina)» no es lo mismo que «Marina».
+### Principios visuales: pocas reglas claras
 
-Toda la información se confirma con quien posee la obra o con la artista, y se guarda quién confirmó cada ficha y cuándo. Los estándares de catalogación de museos, como las categorías para la descripción de obras de arte desarrolladas por el Getty, muestran qué campos conviene considerar; úsalos como referencia sin copiar campos que no necesitas.
+Un principio es una regla que permite decidir. Para *La casa de enfrente*:
 
-### Catálogo razonado y catálogo de exposición
+1. En el pasado, la luz entra lateral y cálida, con sombras suaves; en el presente, es frontal, plana y fría.
+2. En el pasado hay plantas y materia húmeda; en el presente, superficies secas y polvo.
+3. La mesa de la cocina es el único elemento idéntico en ambos tiempos.
 
-![Comparación entre un catálogo razonado, que busca registrar toda la obra de un artista, y un catálogo de exposición, ligado a una muestra concreta](../../../assets/diagramas/clases/47-10-3.svg)
+Cada principio se puede comprobar. Si alguien propone un jarrón con flores en el presente, el segundo lo cuestiona, salvo que sea un gesto intencionado: Amelia compra flores al final y el presente se humedece.
 
-La comparación distingue dos obras que comparten el nombre. El **catálogo razonado** busca registrar el conjunto de la producción de un artista, con procedencia, historia de exposiciones y bibliografía de cada pieza, y suele tardar años. El **catálogo de exposición** documenta una muestra concreta. Sostiene que las exigencias de investigación son muy distintas; no conviene prometer exhaustividad con el calendario de una exposición. La frontera no es rígida: algunos catálogos de muestra aportan investigación muy profunda sobre sus piezas.
+![Cuatro niveles anidados que van del sentido de la obra a las reglas visuales y de estas a las elecciones concretas de luz, color y objetos](../../../assets/diagramas/clases/47-10-1.svg)
 
-### Tres derechos que se confunden
+La figura ordena cuatro niveles. Sostiene que las elecciones concretas dependen de los principios y estos del sentido de la obra, de modo que una duda sobre un objeto se resuelve subiendo de nivel. Deja de valer como orden de trabajo lineal: en la práctica un objeto encontrado en un mercado puede sugerir un principio. Entonces se comprueba hacia arriba.
 
-Poseer el cuadro no da derecho a reproducirlo. El comprador de la obra suele tener el objeto; los derechos de autor sobre ella pueden seguir en la artista o sus herederos según la ley aplicable y los acuerdos. La fotografía de la obra puede tener sus propios derechos, del fotógrafo o de la institución que la encargó. Y el propietario puede imponer condiciones de acceso y de crédito.
+### Luz: dirección, calidad y color
 
-Por eso la solicitud identifica quién autoriza qué: la obra, la fotografía y, si procede, la imagen de personas retratadas. El bloque de Derecho de autor: principios profundiza. La duración de los derechos y las excepciones varían según el país. Que una imagen esté en internet no dice nada sobre su libertad de uso. Esto no es asesoría legal.
+Sin entrar en equipos, conviene entender tres propiedades. La **dirección** es de dónde viene: frontal aplana, lateral modela, desde atrás separa del fondo, desde abajo inquieta. La **calidad** es dura o suave: una fuente pequeña y lejana hace sombras definidas; una grande y cercana, o reflejada, las suaviza. El **color** se suele describir como temperatura: luces más anaranjadas se perciben cálidas y más azuladas frías, aunque la percepción depende del balance de la cámara y del contraste.
 
-### La solicitud de permiso
+La luz natural es gratis y cambia. Una ventana orientada de un modo da luz distinta por la mañana y por la tarde. Si el rodaje dura horas, anota a qué hora se ve cada cosa y planifica el orden, o usa cortinas, reflectores y lámparas para controlarla.
 
-Pide por escrito y con precisión. Qué obra, para qué publicación, con qué tirada aproximada, en qué formatos, impreso y digital, en qué territorios e idiomas, por cuánto tiempo, y si se usará además en cubierta, carteles, web o redes. Cada uso adicional puede requerir autorización distinta. Indica el crédito que se pondrá y pide que lo confirmen o corrijan. Fija un plazo de respuesta.
+**Contraejemplo.** Alguien decide que el pasado sea «sepia» y lo aplica con un filtro en posproducción a todo, incluidas pieles y plantas. El pasado parece viejo como una fotografía, no vivo. El problema no era el color sino la falta de diferencia en la luz y la materia.
 
-Registra en una tabla cada permiso: estado, condiciones, coste, fecha de caducidad y archivo de la autorización. Una respuesta verbal o un «sí, sí» en un mensaje ambiguo no es suficiente para lo que se imprime en miles de ejemplares; pide confirmación clara de las condiciones. Si no hay respuesta, no la supongas: deja el hueco o sustituye la imagen.
+### Color: paleta con intención
 
-### El recorrido de una imagen
+Una **paleta** es un conjunto limitado de colores que predomina. No obliga a que todo sea de esos colores; obliga a que las excepciones signifiquen algo.
 
-![Secuencia de seis pasos para una imagen de obra: pedir permiso, recibir archivo, comprobar calidad, ajustar color, probar impresión y acreditar](../../../assets/diagramas/clases/47-10-2.svg)
+Para el caso: pasado, verdes de hoja, terracota, crema. Presente, grises, blanco roto, azul apagado. El rojo de una rosa aparece solo al final del presente, cuando Amelia rescata un esqueje.
 
-La secuencia une derechos y técnica: antes de ajustar color hay que saber quién autoriza y en qué condiciones. Lo que sostiene es que cada imagen tiene historia y que saltarse un paso aparece al final, con la tirada impresa. La figura no vale como garantía de fidelidad: ninguna reproducción iguala al original, sobre todo en obras con relieve, brillo o pigmentos fuera del alcance de la impresión.
+Comprueba cómo se ven los colores con la cámara. Un verde en la tienda puede volverse amarillento bajo una lámpara. Fotografía las muestras en el lugar, a la hora del rodaje. Y recuerda que parte del público distingue mal ciertos colores: si la diferencia entre tiempos depende solo de rojo frente a verde, puede perderse. Añade diferencias de luz, textura y claridad.
 
-### Calidad del archivo
+### El arte: objetos con trabajo
 
-Pide el archivo original sin reducir, con su **perfil de color**, que describe cómo interpretar sus valores de color. El tamaño en píxeles debe ser suficiente para el tamaño impreso previsto; el valor de resolución que pida la imprenta depende del proceso y se confirma con ella, no de memoria. Ampliar una imagen pequeña no crea detalle.
+Cada objeto visible plantea una pregunta: ¿quién lo puso ahí y qué dice? La navaja del abuelo, los guantes, el cordel para atar el injerto, una radio. En el presente, las marcas en la pared donde hubo cuadros dicen ausencia sin nadie que lo diga.
 
-Evita fotografías con perspectiva torcida, reflejos o iluminación desigual. Para obras importantes, encarga una fotografía profesional con carta de color y escala, y registra quién la hizo y bajo qué condiciones puede usarse.
+Los objetos repetidos crean memoria. Si la navaja aparece en el pasado y al final Amelia la encuentra en el cajón, no hace falta explicar nada. Pero debe ser exactamente la misma, o envejecida con criterio: quien cuida la utilería necesita dos versiones, una nueva y una desgastada.
 
-### Color: comparar contra algo
+Las **texturas** importan porque la cámara las recoge: madera rayada, tela de algodón, cemento, papel. Un plano cercano revela si algo es plástico que imita madera.
 
-El color en pantalla depende de cada monitor y de su calibración. La impresión con tintas de cuatricromía no alcanza todos los colores que una obra o una pantalla muestran. El control consiste en comparar contra una referencia: la obra bajo luz adecuada, o una prueba contractual aprobada. La serie ISO 12647 define parámetros de proceso para impresión; lo que use la imprenta se acuerda por escrito.
+### Vestuario
 
-La artista que dice «ese azul no es» está dando información valiosa. Se hace una prueba, se revisa con ella bajo una luz conocida y se anota el ajuste. Acuerden también de antemano qué diferencia será inevitable: algunos azules y verdes saturados quedan fuera de la gama de cuatricromía, y la alternativa puede ser una tinta especial, que tiene costo y plazos.
+El vestuario sitúa la época, la clase, el trabajo y el estado de ánimo, y debe permitir actuar. En el pasado, el abuelo lleva camisa de faena remangada; en el presente, Amelia viste ropa de viaje que no está pensada para la casa y que se va ensuciando. El cambio de su ropa acompaña su cambio.
 
-### Integridad de la obra
+Pregunta por continuidad y repuestos: si una camisa se mancha con tierra, hacen falta copias o un orden de rodaje que lo permita. Y coordina con sonido: ciertas telas hacen ruido bajo un micrófono de solapa.
 
-Recortar un borde, invertir una imagen, colocar texto encima o ajustar el contraste para que «se vea mejor» altera la obra ante el lector. La regla de partida: reproducir completa, sin superponer texto, y señalar de forma clara los detalles como «detalle». Cualquier excepción se consulta con la artista o titular y se documenta. Además, en algunos ordenamientos la integridad de la obra forma parte de derechos morales de la autoría; depende de la ley aplicable.
+### Leer el espacio antes de decorarlo
 
-Evita también que la costura del libro se coma parte de una imagen a doble página. Una composición atravesada por el lomo puede destruir su centro. Si no hay alternativa, usa una sola página o una encuadernación que abra plana, y consulta a la artista.
+La primera visita a la locación vale más que muchas imágenes. Anota la orientación de las ventanas, a qué hora entra el sol, qué paredes son de color intenso y devolverán ese color a las caras, dónde hay enchufes y qué circuito admiten, dónde se puede guardar material y por dónde entran muebles. Fotografía las cuatro paredes desde el centro y desde cada puerta.
 
-### Texto e imagen
+Pregunta también qué no se puede tocar. Una propietaria puede permitir mover la mesa pero no clavar nada, ni quitar un cuadro, ni cubrir el suelo con cierto material. Esas restricciones son parte del diseño. Fotografía el estado inicial para devolver todo como estaba; evita discusiones y protege a ambas partes.
 
-El diseño decide qué acompaña a cada imagen: la ficha al lado, para mirar y leer juntas, o al final, en un listado. Ambas soluciones funcionan. Lo que no funciona es que el lector no sepa a qué imagen corresponde cada ficha. Numera las obras de forma única y usa ese número en texto, pies, índice y listado.
+En *La casa de enfrente*, la visita revela que la cocina mira al norte según el hemisferio de la producción y recibe poca luz directa. La idea de una luz lateral cálida en el pasado tendrá que apoyarse en una lámpara exterior, con su cable, su soporte y alguien que la vigile. Descubrirlo en la visita y no el día del rodaje cambia la lista de equipo y el presupuesto.
 
-Los ensayos citan obras; las referencias deben apuntar al número y a la página reales. La relación entre ensayo e imagen no tiene por qué ser ilustrativa: un texto puede discutir lo que la obra no muestra. Pero no dejes que un párrafo interprete como dato algo que es lectura del autor.
+### Contraste, exposición y rostros
 
-### Voz curatorial y atribución
+La cámara no ve como el ojo. Donde tú distingues detalles en la sombra y en la ventana a la vez, la imagen puede quemar la ventana o hundir la sombra. La diferencia de luz entre lo más claro y lo más oscuro que se puede registrar depende del equipo. Por eso la dirección de fotografía negocia con arte los blancos grandes, los negros profundos y los reflejos.
 
-El texto curatorial propone una lectura y la firma quien la escribe. Las biografías se confirman con las personas retratadas o sus representantes, incluidos pronombres, origen y fechas si decidieron publicarlos. Las atribuciones de obras dudosas se expresan como tales, con las fuentes. La edición no convierte una atribución discutida en certeza por comodidad de la frase.
+El rostro es la referencia. Las pieles son diversas y una iluminación pensada para un tono puede dejar otro sin volumen o teñido. Prueba con las personas que actuarán y ajusta la luz para cada una, también cuando comparten plano. Es una cuestión de oficio y de trato equitativo: nadie debería quedar mal iluminado porque la referencia de la que se partió era otra.
 
-### Diseño y materiales
+Si no tienes medidor, mira la imagen en una pantalla calibrada como puedas y revisa las zonas claras. Muchas cámaras ofrecen indicadores de sobreexposición; aprende a leer los de la tuya antes del rodaje.
 
-El formato se decide pensando en las obras: apaisado para obra horizontal, grande para quien necesita detalle. El papel afecta el color y el brillo: un estucado mate y uno no estucado devuelven imágenes distintas. Las pruebas deben hacerse sobre el papel previsto o uno equivalente. La encuadernación debe aguantar ser abierta muchas veces y, si hay dobles páginas, permitir ver el centro.
+### El tiempo interior de la imagen: humedad, polvo y desgaste
 
-### Calendario: la fecha no se mueve
+Envejecer y rejuvenecer objetos es un oficio. El polvo se simula con materiales que no irriten ni dañen la superficie prestada; la humedad, con agua pulverizada que se seca bajo la luz y debe renovarse entre tomas. Una planta real sufre bajo focos calientes, necesita riego y puede no recuperarse.
 
-La inauguración es fija. Cuenta hacia atrás: entrega, encuadernación, impresión, aprobación de color, maqueta final, correcciones, textos, fichas cerradas, permisos. Los permisos y las fotografías suelen ser el cuello de botella. Fija una fecha de cierre de imágenes y un plan para la que no llegue. Un catálogo que aparece el último día de la muestra cumple su función solo a medias.
+Anota para cada estado cómo se produce, quién lo repone y cuánto tarda. Si el pasado exige hojas brillantes y el presente hojas secas, probablemente hagan falta plantas distintas. Para el vivero que presta los rosales, define quién responde si uno se daña.
 
-### Accesibilidad
+### La paleta a lo largo de la historia
 
-Una obra visual admite descripción para quien no la ve. Una buena descripción dice lo que se percibe, sin imponer una interpretación única: formas, colores, disposición, escala aproximada, y luego, si es útil, lo que la curaduría destaca, claramente marcado. En digital, el texto alternativo y las descripciones extendidas permiten que más personas participen. La guía de imágenes del W3C distingue entre imágenes informativas, decorativas y complejas; una obra reproducida en un catálogo es informativa y necesita una alternativa acorde.
+Una paleta puede evolucionar. Si el presente empieza gris y Amelia va recuperando el gesto del abuelo, el color puede volver poco a poco: primero el verde de un tallo, luego la tierra oscura, al final el rojo. Planea esa curva en una tabla por escena, con lo que cambia y por qué.
 
-### Cómo se ordena un catálogo
+| Escena | Tiempo | Dominante | Lo que cambia |
+| --- | --- | --- | --- |
+| 1. Llegada | Presente | Gris | Nada vivo |
+| 3. Verano | Pasado | Verde y terracota | El gesto del abuelo |
+| 5. El cajón | Presente | Gris con una nota de madera | Aparece la navaja |
+| 7. El esqueje | Presente | Gris con verde y rojo | El color vuelve |
 
-El orden de las obras cuenta una historia. Puede seguir el recorrido de las salas, la cronología, a cada artista o un tema. El recorrido ayuda a quien visitó; la cronología, a quien estudia; la agrupación por artista, a quien busca a una persona. Ninguno sirve para todo, por eso se elige el principal y se compensa con índices. Declara el criterio en la introducción y no lo cambies a mitad del libro sin avisar.
+Como el rodaje no sigue el orden de la historia, esta tabla evita que la escena 7, filmada primero, decida un color que luego no tiene de dónde venir.
 
-La secuencia de imágenes también tiene ritmo. Dos obras enfrentadas dialogan aunque nadie lo haya pensado: un rojo intenso frente a una obra delicada la puede apagar. Revisa las dobles páginas como parejas, no como huecos a rellenar, y consulta con la curaduría las asociaciones que puedan leerse como afirmaciones. Una página en blanco al lado de una pieza importante puede ser una decisión y no un desperdicio.
+### Vestuario en detalle
 
-### Las preliminares y el aparato
+El vestuario se diseña con la actriz o el actor. Pregunta qué movimientos harán, si hay que arrodillarse en tierra, levantar peso o sentarse mucho rato, y si hay alergias o necesidades. Una prenda que impide agacharse hará que la interpretación se ajuste a la ropa y no al personaje.
 
-Un catálogo necesita más páginas «de servicio» de las que parece. Portada, legales con créditos generales e ISBN si corresponde, índice, presentación de la institución, texto curatorial, fichas o listado, biografías, bibliografía, créditos de fotografías y agradecimientos. Cada una tiene su función y su responsable. Los créditos de las imágenes van junto a cada una o reunidos en una lista con número; lo que importa es que la relación entre imagen y crédito sea inequívoca y que se respete la forma que cada titular pidió.
+Cuida los patrones finos, como rayas muy juntas o cuadros pequeños, que en algunas cámaras producen un efecto de vibración; la prueba lo revela. Las marcas y logotipos visibles se cubren o se evitan salvo que la producción tenga motivo y permiso. Y guarda fotografías de cada combinación con la escena correspondiente, con consentimiento de quien aparece.
 
-Los agradecimientos a patrocinadores y prestadores suelen venir con condiciones de tamaño, orden y logotipos. Pídelas por escrito al inicio. Un logotipo agregado en la última prueba descompone la maqueta y abre discusiones de jerarquía.
+### Imagen y narración en voz
 
-### Las medidas que se leen mal
+Muchas adaptaciones conservan fragmentos de la prosa como voz sobre la imagen. Cuando ocurre, el arte y la fotografía no deben repetir lo que la voz dice. Si se oye que la cocina olía a tierra mojada, mostrar una maceta recién regada en primer plano dice dos veces lo mismo. Mejor mostrar otra cosa que la voz no nombre, las manos de la niña negras de tierra o la puerta abierta al patio, para que ambas capas sumen.
 
-Además del orden, piensa en qué se mide. En una pintura con marco, se puede dar la medida de la tela o la del conjunto; en una instalación, las medidas pueden ser variables; en una obra en papel, la de la hoja o la de la imagen. Declara qué se mide en cada caso y usa la palabra «variables» cuando lo sean, en lugar de inventar un número. Si la institución prestadora usa otra convención, tradúcela a la tuya y conserva la original en el expediente.
+Si la voz no está decidida, diseña las imágenes para que se sostengan sin ella. Es más fácil añadir palabras sobre una imagen que entiende el público por sí sola que rescatar una escena que depende de una frase. Haz la prueba de ver el montaje en silencio y anota qué se pierde.
 
-Las obras que no son objetos, como video, sonido o performance, necesitan campos propios: duración, formato, número de canales, fecha de la acción, documentación y derechos de las personas que participaron. La imagen que las representa es un registro de un momento, no la obra, y el pie debe decirlo.
+### Detalle, escala y repetición del motivo
 
-### Ensayos que se editan como ensayos
+Un motivo visual es un elemento que vuelve con variaciones: las manos, la navaja, el rectángulo claro en la pared. Cada aparición debe añadir algo. La primera presenta, la segunda relaciona, la tercera cambia de sentido. En *La casa de enfrente*, las manos del abuelo injertan, luego las de la niña intentan imitarlas y al final las de Amelia, con gesto torpe, lo consiguen.
 
-Los textos de catálogo se editan con el rigor de cualquier no ficción: argumento, fuentes, citas verificadas, coherencia terminológica. La tentación del género es la frase brillante que no dice nada verificable. Pregunta qué afirma cada párrafo y en qué se apoya. «La artista subvierte la noción misma de paisaje» puede convertirse en algo discutible: «Al eliminar el horizonte, la composición impide situar la escena». La segunda frase se puede mirar y discutir.
+Para que un motivo funcione tiene que ser visible en tamaño suficiente y repetirse con encuadres que lo hagan comparable. Acuerda con la dirección qué plano se usará en cada aparición. Y no multipliques motivos: con uno o dos el público los reconoce; con seis, ninguno.
 
-Acuerda con los autores la extensión, el calendario y si habrá traducción. La traducción de un catálogo bilingüe cambia el largo del texto; el diseño debe prever que una lengua ocupe más espacio que la otra, y las dos versiones se cotejan.
+Cuida también lo que se repite sin querer. Un objeto de fondo que aparece en ambos tiempos sin haber sido pensado puede leerse como señal. Revisa las fotografías de continuidad buscando precisamente eso.
 
-### Edición bilingüe y varias lenguas
+### Maquillaje y peinado dentro del mismo sistema
 
-Cuando el catálogo se publica en dos idiomas, decide si van en columnas, en secciones separadas o en volúmenes distintos. Las columnas facilitan comparar y estrechan la medida de línea; las secciones separadas dan aire y obligan a repetir imágenes o a remitir. En cualquier caso, la ficha técnica debe mantener el mismo número de obra en ambas lenguas, y los títulos de obra pueden conservarse en la lengua original con traducción entre corchetes, según lo decida quien creó la obra.
+El rostro también forma parte del lenguaje visual. Un maquillaje que envejece, el sudor del patio o el pelo recogido distinguen tiempos tanto como la luz. Coordina con quien se encargue, prueba bajo las lámparas reales porque lo que se ve natural a la luz del día puede brillar en cámara, pregunta por alergias antes de aplicar cualquier producto y anota cómo quedó cada estado para repetirlo en otra jornada.
 
-### Personas retratadas en las obras
+### Adaptaciones con época o lugar específico
 
-Una fotografía documental o un retrato puede mostrar a personas identificables. El permiso de la artista sobre su obra no resuelve el derecho de esas personas sobre su imagen, que se rige por normas propias y distintas en cada país. Pregunta cómo se obtuvo la imagen, si hubo consentimiento y si cubre la publicación en un libro y en la web. Extrema el cuidado con menores y con personas fotografiadas en situaciones de vulnerabilidad. A veces la decisión correcta, además de la legal, es no reproducir.
+Cuando la obra ocurre en una época o un país concreto, la investigación importa: cómo eran las cocinas, qué se vestía según el oficio, qué objetos existían. Consulta fuentes primarias cuando puedas, como fotografías de archivo, catálogos de época o testimonios, y anota de dónde sale cada dato. No presentes como hecho una suposición.
 
-### La colaboración con artistas vivos
+Si la obra representa una comunidad que no es la tuya, busca a alguien que pueda revisar las elecciones y paga ese trabajo. Los estereotipos visuales, un color asociado sin motivo a un grupo o un objeto puesto como exotismo, se filtran con facilidad cuando nadie consultado puede señalarlos.
 
-Trabajar con artistas vivos es una oportunidad y una negociación. Acuerden por escrito qué revisan: sus fichas, sus biografías, las pruebas de color de sus obras. Fijen plazos y una forma de devolver observaciones. Una artista puede tener razones que el diseñador no ve para pedir un fondo neutro o no separar dos piezas de una serie. Escúchalas, explica las restricciones reales y deja constancia de la decisión.
+### Trabajar con la autoría del libro
 
-Cuidado con prometer lo que no se puede: fidelidad absoluta de color, libertad total de maqueta. Di qué se puede ajustar y qué no, antes de que la expectativa se convierta en conflicto.
+Algunas autorías tienen una imagen muy precisa de sus personajes y espacios. Conviene escucharla y explicar las razones de las decisiones visuales, apoyándose en las funciones del texto. Si el contrato de adaptación reserva aprobación sobre ciertos elementos, respétalo y deja constancia de las respuestas. Si no la reserva, la consulta sigue siendo útil, pero la decisión corresponde a la producción.
 
-### Obras de personas que ya no están
+El documento de referencias es un buen objeto para conversar: pone delante imágenes y principios en lugar de adjetivos.
 
-Para obras de autoría fallecida, hay que localizar a quienes hoy tienen los derechos, que pueden ser herederos, una fundación o una entidad de gestión. Registra la búsqueda: a quién preguntaste, cuándo y qué respondieron. Si no se localiza a nadie, eso no autoriza por sí solo a publicar; algunos ordenamientos prevén mecanismos para obras huérfanas, con requisitos específicos que requieren asesoría.
+### La fotografía y el sonido comparten la habitación
 
-También cuida la precisión de datos heredados. Un título o fecha que circula en muchos sitios puede provenir de un solo error antiguo. Cuando las fuentes discrepen, dilo en la ficha o en una nota.
+La lámpara que la dirección de fotografía coloca en el patio puede tener un ventilador que se oiga; un micrófono con pértiga puede proyectar sombra en la pared clara. Conviene que quien se ocupe del sonido asista a la prueba de cámara o al menos conozca dónde irán las luces. Los problemas resueltos en la prueba son los que no hay que resolver con el equipo entero esperando.
 
-### Fotografiar para reproducir
+En la misma visita se decide dónde dejar cables y cajas, por dónde se evacúa y quién puede entrar en cada habitación mientras se rueda, especialmente si hay personas que viven en la casa.
 
-Cuando se encarga la fotografía, el encargo debe ser tan concreto como una solicitud de permiso. Se indica qué obras, desde qué ángulo, con qué fondo, si se incluye o no el marco, qué escala y carta de color se capturan, qué formato de entrega se espera y quién podrá usar las imágenes, para qué y hasta cuándo. Una obra con brillo exige iluminación cuidada para que no aparezcan reflejos; una con relieve necesita luz que lo revele sin exagerarlo. Las esculturas se fotografían desde más de un punto, y la vista principal la decide quien creó la obra o la curaduría, no el azar del encuadre.
+### El documento de referencias
 
-Pide una entrega con nombres de archivo que incluyan el número de obra y conserva el original sin tocar. Los ajustes se hacen sobre copias, anotando cada uno. Cuando meses después alguien pregunte por qué una imagen se ve más clara que otra, la respuesta estará en ese registro.
+Sirve para que todos vean lo mismo. Contiene: los principios, la paleta con muestras, ejemplos de luz por tiempo y lugar, texturas, vestuario por personaje, objetos clave, plano de la casa con zonas y una columna de coste y estado.
 
-### Pies de imagen y listados
+Las imágenes deben ser propias o tener licencia que permita el uso que les darás. Para un documento interno de trabajo, muchas personas usan capturas o fotografías ajenas; que algo sea interno no lo vuelve automáticamente libre, y si el documento sale a financiadores o se publica, necesitas permisos. Depende de la ley aplicable; no es asesoría legal. Las fotografías hechas por tu equipo en la casa son la mejor base.
 
-El **pie de imagen** dice lo justo para identificar la obra al mirarla: número, autoría, título y fecha, y a veces técnica y colección. La ficha completa puede ir en el listado final. Si los dos lugares dan datos, tienen que coincidir carácter por carácter. Define en la hoja de estilo la tipografía y la posición del pie, evita que quede tan lejos que no se sepa a qué imagen pertenece y no lo coloques sobre la obra.
+Cada imagen lleva una frase: «de esta, la dirección de la luz, no el color». Sin esa frase, cada persona toma algo distinto.
 
-Cuando en una doble plana hay varias imágenes, usa indicadores como «izquierda» y «abajo» con cuidado: en la versión digital esas posiciones cambian. Los números de obra sobreviven a cualquier reflujo.
+### Cómo se conversa entre dirección, fotografía y arte
 
-### Trabajar con la imprenta
+Las reuniones de imagen se atascan cuando cada persona habla en su propio vocabulario y con adjetivos. Ayuda una rutina: la dirección cuenta qué cambia en la escena y qué debe entenderse; arte propone qué habrá delante; fotografía dice qué luz y qué encuadre lo harán visible; y entre todas se señala qué choca. Al final se anota una decisión, una duda y quién la resuelve.
 
-La imprenta necesita saber antes de recibir archivos qué se va a imprimir y sobre qué papel. Comparte formato, número de páginas, tipo de papel, encuadernación, imágenes a sangre y cualquier tinta especial. Pregunta qué perfil de color esperan, cómo entregar los originales y qué pruebas ofrecen. Un archivo convertido con el perfil equivocado puede apagar toda la tirada sin que la pantalla lo delate.
+Cuando no hay acuerdo, se prueba. Dos manteles, dos posiciones de la lámpara, una fotografía de cada uno en la misma pantalla. La discusión sobre gustos se convierte en una observación: en esta se ve la navaja, en la otra no. Quien tiene la última palabra es la dirección, salvo que el acuerdo de producción diga otra cosa, pero conviene que esa palabra llegue después de ver.
 
-Acuerda quién estará en el arranque de máquina, si lo habrá, y con qué referencia se comparará. Define también qué defectos son motivo de rechazo, como manchas, registro desplazado o variación visible entre pliegos, y cómo se informan. Revisar los primeros pliegos a tiempo cuesta menos que discutir ejemplares ya encuadernados.
+### Sostenibilidad y devolución
 
-### El archivo del proyecto
+Cada compra genera después un objeto que alguien guarda, devuelve o tira. Antes de comprar pregunta si puede pedirse prestado, alquilarse o fabricarse con materiales ya disponibles. Lleva un inventario de lo prestado con estado al recibir, responsable y fecha de devolución, y devuelve con cuidado: la confianza de quien presta vale para la próxima producción.
 
-Al cerrar, guarda el expediente: fichas confirmadas, autorizaciones con sus condiciones, originales de imagen, pruebas firmadas, versiones de texto y el PDF final. Dos años después alguien pedirá una reimpresión o una imagen para otro uso, y habrá que saber si estaba autorizado. Anota en la tabla de permisos las fechas de caducidad, para no reimprimir con una autorización vencida.
+Los residuos de pintura, baterías y materiales tienen formas de eliminación que dependen de la normativa local. Pregunta antes de usar productos que no sepas desechar. Y prevé qué hará la producción con los objetos comprados al terminar.
 
-### Un contraejemplo de catálogo apresurado
+### Imagen para promoción
 
-Imagina un catálogo ficticio entregado tres días antes de la inauguración. Las imágenes vienen de fuentes mezcladas, unas nítidas y otras ampliadas hasta verse borrosas; los pies usan dos formatos; una obra cambió de título en el último momento y el índice conserva el anterior; nadie pidió permiso para la imagen de cubierta porque «la artista seguro que está de acuerdo». El libro existe y parece un catálogo. Pero no registra con fiabilidad lo que se expuso, puede vulnerar condiciones de uso y obligará a explicar errores durante años. El problema no fue la prisa de la última semana, sino no haber fijado convenciones, permisos y fecha de cierre al principio.
+Las fotografías fijas del rodaje suelen usarse para cartel, redes o solicitudes de fondos. Planea un momento para hacerlas, porque los fotogramas extraídos del video no siempre tienen calidad suficiente. Quienes aparecen deben haber autorizado ese uso, que puede ser distinto del de la película. El cartel tiene su propia composición y no conviene forzar las decisiones de la escena para producirlo.
 
-Frente a ese caso, un catálogo más pequeño, con menos ensayo y dieciocho fichas verificadas y autorizadas, cumple mejor su función.
+### Lo que no se ve también se diseña
 
-Conviene además reservar unas páginas de margen en el plan, porque casi siempre aparece un crédito, un agradecimiento o una condición de un prestador que nadie había previsto.
+El fuera de campo es un recurso de arte tanto como de dirección. La sombra de una rama sobre la pared, el ruido de agua en el patio, el borde de un sombrero en el perchero: con poco se sugiere un jardín que la producción no puede construir. Diseñar la sugerencia exige decidir qué se muestra lo justo para que el público complete el resto, y probar que de verdad lo completa preguntando a alguien que no conozca la historia qué imagina que hay fuera.
 
-### Índices que ayudan a volver
+### Presupuesto: dónde poner el dinero
 
-Un índice de artistas, uno de títulos y, si la muestra es amplia, uno de técnicas o colecciones permiten encontrar una obra recordada a medias. Construye los índices desde la tabla de fichas y no desde la maqueta, y actualízalos al final. Si un título empieza por artículo, decide cómo se ordena y aplícalo siempre.
+![Cuatro cuadrantes que cruzan el peso de un elemento visual en la historia con su coste para decidir en qué invertir](../../../assets/diagramas/clases/47-10-3.svg)
 
-### El presupuesto de las imágenes
+La matriz cruza el peso narrativo y el coste. Sostiene que se invierte en lo que pesa y que lo caro y accesorio se sustituye por sugerencia: un sonido fuera de campo, una sombra, un objeto. Deja de valer si el equipo no comparte qué pesa; eso lo resuelven los principios.
 
-Derechos, fotografía profesional, escaneos, pruebas de color y papel de calidad cuestan. Presupuesta por imagen y no por libro entero, porque una sola obra puede tener una tarifa alta. Si el presupuesto no alcanza, discute con la curaduría qué se reproduce grande, qué pequeño y qué se omite, antes de diseñar. Una decisión tomada tarde se traduce en imágenes reducidas sin criterio.
+Haz una lista de arte con cantidad, origen (compra, préstamo, alquiler, fabricación), coste cotizado o estimado marcado como supuesto, responsable y fecha. Los préstamos requieren acuerdo sobre cuidado y devolución.
 
-### Cotejo final: números, nombres, imágenes
+### La lista de continuidad de arte
 
-Antes de ir a imprenta, una revisión específica verifica que cada número de obra coincida en imagen, ficha, texto e índice; que cada imagen tenga su crédito; que ninguna esté girada o espejada; que los nombres estén escritos igual en todas partes; y que las condiciones de cada permiso se cumplan en la maqueta. Haz este cotejo sobre la prueba final y no sobre el archivo de trabajo, porque al exportar pueden cambiar fuentes, imágenes o enlaces.
+Antes de rodar, Lola prepara una hoja por escena con el estado de cada objeto visible: navaja nueva o gastada, qué macetas, cómo está la mesa, qué ropa y con cuántas manchas. La fotografía y la fecha. Como la escena 7 se rueda el primer día, esa hoja permite saber que la tierra en las uñas de Amelia debe estar ya, aunque su escena del cajón se filme al final. Sin ella, la coherencia de la paleta descansaría en la memoria de una persona cansada.
 
-Una comprobación sencilla evita el peor error del género: recorre las pruebas con la lista de obras y marca cada imagen como la correcta comparando con una miniatura aprobada. Dos obras de la misma serie se confunden con facilidad.
+### Cuando la referencia engaña
+
+Una fotografía de referencia suele estar hecha con medios que no tienes: varias luces, horas de retoque o una sala enorme. Antes de ponerla en el documento pregunta qué parte se puede lograr aquí. Si la respuesta es «solo la dirección de la luz», dilo junto a la imagen. Así nadie llega al rodaje esperando un resultado que la producción nunca pudo ofrecer y la prueba de cámara se centra en lo alcanzable.
+
+### Probar antes del rodaje
+
+Haz una prueba de cámara: una intérprete, el vestuario, dos objetos y la luz propuesta, en la casa, a la hora prevista. Mira en una pantalla parecida a la de destino. Comprueba que las pieles de distintos tonos se ven bien con la luz elegida; la exposición debe ajustarse para quien está delante, no para una referencia genérica.
+
+Anota lo que cambia: el rojo se ve naranja, el blanco del mantel quema, la mesa brilla. Corregir en prueba cuesta poco.
+
+### Si el equipo es de una sola persona
+
+En una producción diminuta, la misma persona dirige, ilumina y prepara los objetos. Entonces el documento de referencias es sobre todo un recordatorio contra la improvisación. Reduce los principios a dos, elige una sola fuente de luz controlable además de la ventana y limita los objetos a los que se repiten. Haz la prueba de cámara sin intérpretes usando una silla y una chaqueta, y pide a alguien que mire dos fotografías y diga cuál es el pasado. Si no acierta, la diferencia todavía no existe en la imagen.
+
+### Un calendario para arte y fotografía
+
+Las decisiones visuales tienen fechas propias. Los préstamos se confirman con semanas de antelación, las plantas necesitan llegar y aclimatarse, el vestuario requiere pruebas y arreglos, y la prueba de cámara debe dejar tiempo para cambiar lo que falle. Escribe hacia atrás desde el primer día de rodaje: cuándo se cierran los principios, cuándo se visita la locación, cuándo se prueba, cuándo llegan los objetos y cuándo se hacen las fotos de estado inicial.
+
+Marca qué decisiones no tienen vuelta, como pintar o cortar una tela, y ponlas después de la prueba. Las que se pueden deshacer pueden decidirse antes. Comparte este calendario con la dirección de producción para que no choque con el plan de rodaje, que verás dos clases más adelante.
+
+### Registrar lo gastado y lo aprendido
+
+Al terminar, compara lo previsto con lo gastado por partida y anota por qué difieren. Guarda las fotografías de luz que funcionaron con la hora y la posición de la lámpara. El próximo proyecto partirá de datos de tu equipo y no de estimaciones ajenas. Este cierre lleva poco tiempo y casi nunca se hace, por eso conviene ponerlo en el calendario como una tarea más, con responsable.
+
+### Pedir opinión sin perder el criterio
+
+Antes de cerrar el documento, muéstralo a alguien que no haya participado y pídele que describa qué distingue un tiempo del otro y qué cree que importa en la mesa. No preguntes si le parece bonito. Si no percibe la diferencia que buscas, revisa la imagen antes que la explicación. Y si propone una lectura que no habías previsto, decide si la quieres. La opinión externa sirve para detectar lo que el equipo ya no ve de tanto mirarlo; no traslada a otra persona la responsabilidad de decidir.
+
+### Preguntas frecuentes sobre fotografía y arte
+
+**¿Puedo resolver el color en posproducción?** Se puede ajustar mucho, pero no crear texturas, objetos ni dirección de luz que no existieron. Planifica en rodaje y afina después.
+
+**¿Hay que imitar el estilo de la portada del libro?** No necesariamente. La portada responde a otra función.
+
+**¿Qué pasa si no hay dirección de arte?** Alguien debe asumir la responsabilidad y el registro, aunque sea la dirección.
+
+**¿Cuántas referencias necesita el documento?** Las que permitan decidir: con pocas imágenes comentadas suele bastar. Una carpeta de cientos de fotografías sin criterio no orienta a nadie.
 
 ## Ejemplo guiado
 
-### Caso 1: la ficha de «Azul de invierno»
+### *La casa de enfrente*: de la novela a la paleta
 
-La obra, la artista y los datos son ficticios.
+Dirige Ernesto; Paloma hace la fotografía y Lola el arte. Son ficticios.
 
-**Antes** (del archivo del comisario): «P. Solís - Azul - 80x60 - óleo - foto Ramiro».
+**Paso 1. Funciones.** Marcan en el texto: vida del verano, precisión del abuelo, permanencia del espacio, cambio del tiempo.
 
-**Después:**
+**Paso 2. Principios.** Los tres enunciados antes.
 
-| Campo | Contenido |
-| --- | --- |
-| Número | 7 |
-| Artista | Pilar Solís |
-| Título | Azul de invierno |
-| Fecha | 2021 |
-| Técnica | Óleo sobre lino |
-| Medidas | 80 x 60 cm (alto por ancho) |
-| Colección | De la artista |
-| Fotografía | Ramiro Ríos, con autorización escrita |
-| Derechos de la obra | Pilar Solís, autorización para catálogo impreso y digital |
-| Condiciones | Reproducción completa, sin texto superpuesto |
-| Reproducción | Archivo original, perfil confirmado; prueba sobre papel final |
-| Confirmó | La artista, 27 de diciembre de 2026 |
+**Paso 3. Primera paleta, antes.**
 
-Pilar confirma que el alto es 60 y el ancho 80: las medidas estaban invertidas. Sin esa consulta se habría impreso mal.
+> «Pasado: sepia. Presente: blanco y negro.»
 
-**Color.** Tamara organiza una prueba sobre el papel final. La artista la ve bajo luz normalizada junto al cuadro. El azul tiende a violeta. La imprenta ajusta, hace una segunda prueba y la artista la firma. La nota del registro dice que la diferencia residual es inevitable con cuatricromía.
+**Problema:** el blanco y negro apaga la diferencia de textura y la rosa final ya no puede ser roja sin parecer un truco.
 
-### Caso 2: la cubierta
+**Después.**
 
-El centro quiere un detalle del cuadro en la cubierta con el título encima. La autorización original no cubre cubierta ni recortes. Tamara escribe una nueva solicitud que explica el uso, muestra el boceto y pide permiso para el detalle y el texto superpuesto. La artista acepta el detalle pero no el texto sobre la pintura. El diseño se cambia: título en una banda fuera de la imagen. La negociación toma cuatro días, que estaban previstos en el calendario.
+> «Pasado: verdes, terracota y crema, luz lateral suave desde la ventana del patio. Presente: grises y azul apagado, luz frontal y plana. Rojo solo en el esqueje final.»
 
-### Caso 3: la imagen espejada
+**Paso 4. Objetos.** Navaja (dos versiones), macetas, cordel, radio; en el presente, rectángulos claros en la pared donde hubo cuadros.
 
-En la segunda prueba, Pilar nota que en una fotografía de su obra número 9 el texto pintado aparece al revés. Alguien volteó la imagen en la maqueta para que la figura «mirara hacia dentro» de la página, una costumbre de diseño editorial que en una revista puede parecer inocente y en un catálogo falsifica la obra. Tamara revisa las dieciocho imágenes contra las miniaturas aprobadas y encuentra una segunda volteada, sin texto visible que la delatara. Se corrigen ambas, se añade al acuerdo con diseño la regla de no invertir ninguna reproducción y el cotejo final incorpora esa comparación como punto propio. El coste fue una tarde; con la tirada impresa habría sido retirar ejemplares.
+**Paso 5. Coste.**
+
+| Elemento | Peso | Origen | Estado |
+| --- | --- | --- | --- |
+| Mesa de cocina | Alto | Está en la casa | Confirmada con la propietaria |
+| Macetas y rosales | Alto | Préstamo de un vivero | Pendiente |
+| Radio antigua | Medio | Préstamo | Si no, se elimina |
+| Repintar pared | Bajo | Compra | Eliminado |
+
+**Paso 6. Prueba.** La luz lateral proyecta la sombra de la cámara sobre la mesa. Paloma la mueve y refleja la ventana con una tela blanca. La terracota se ve demasiado intensa junto al rostro de la actriz; cambian el mantel.
+
+**Paso 7. Decisión final.** El documento registra cada cambio y su razón, de modo que si en el rodaje falta un préstamo se sabe qué función había que conservar.
+
+### Un imprevisto que pone a prueba las reglas
+
+El vivero avisa la víspera de que solo puede prestar dos rosales en lugar de cinco. Lola consulta los principios: en el pasado debe haber materia húmeda y viva. No hacen falta cinco rosales, hace falta que el encuadre se sienta habitado. Agrupa los dos cerca de la ventana, añade macetas con hierbas que ya tenían en casa de la productora y pide a Paloma encuadrar de modo que el follaje entre por el borde. La función se conserva y queda anotado el cambio, con la razón, para que nadie pida después los rosales que no llegaron.
+
+### Lo que se enseña
+
+El equipo no reprodujo la novela. Conservó tres funciones y las convirtió en reglas que caben en tres días de rodaje.
 
 ## Práctica
 
-### Taller: ficha y plan de imagen
+### Taller: tu documento de referencias
 
-**Materiales.** Tres obras propias o con licencia libre verificada, o descripciones ficticias; editor de texto; hoja de cálculo; una impresora, aunque sea doméstica.
+**Materiales:** un texto breve con al menos dos tiempos o lugares, teléfono con cámara, muestras de telas o papeles, una lámpara, una ventana y un editor de documentos.
 
-**Tiempo.** Unas tres horas.
+**Tiempo orientativo:** 3 horas.
 
-1. **Convenciones (25 min).** Escribe orden de campos, medidas, fechas y créditos.
-2. **Fichas (45 min).** Tres obras, con datos confirmados o marcados pendientes.
-3. **Permisos (30 min).** Redacta una solicitud y la tabla de registro.
-4. **Imagen (30 min).** Revisa resolución, encuadre y color de tus archivos.
-5. **Prueba (25 min).** Imprime y compara con la pantalla; anota diferencias.
-6. **Descripción (20 min).** Texto alternativo de cada obra.
-7. **Calendario (15 min).** Cuenta hacia atrás desde una fecha ficticia.
+1. **Funciones (30 minutos).** Subraya en el texto qué hace cada imagen.
+2. **Principios (20 minutos).** Dos o tres reglas comprobables.
+3. **Paleta y luz (40 minutos).** Muestras fotografiadas en el lugar a una hora concreta.
+4. **Arte y vestuario (30 minutos).** Lista con función y versión nueva o desgastada.
+5. **Coste (20 minutos).** Peso, origen, estado y supuestos.
+6. **Prueba de cámara (30 minutos).** Fotografía una situación y ajusta.
+7. **Cierre (10 minutos).** Reúne en `referencias-visuales.md` con fotos propias.
 
-**Entregables.** `ficha-obra.md`, `permisos.md` y `especificaciones-imagen.md`.
+Si no tienes acceso a una locación, usa un rincón de tu casa y dilo en el documento.
 
 ## Ejercicios
 
-### 1. Normaliza cinco fichas
+### 1. Función antes que descripción
 
-Unifica fichas con formatos distintos.
+Toma un párrafo descriptivo y escribe qué hace cada imagen.
 
-**Criterio de aceptación:** orden y convenciones idénticos, dudas marcadas. **Pista:** no inventes la fecha que falta.
+**Criterio de aceptación:** cada imagen con función y una alternativa visual.
 
-### 2. Quién autoriza
+### 2. Tiempos distinguibles
 
-Para una fotografía de una escultura en una colección privada, lista los posibles titulares y condiciones.
+Diseña dos apariencias para dos épocas sin usar filtros.
 
-**Criterio:** se separan obra, fotografía y propietario. **Solución comentada:** puede haber además derechos de personas visibles en la imagen.
+**Criterio de aceptación:** diferencias en luz, materia y claridad además del color.
 
-### 3. Solicitud completa
+**Pista:** piensa en superficies húmedas y secas.
 
-Redacta una petición de permiso con usos, plazo y crédito.
+### 3. La paleta y la excepción
 
-**Criterio:** quien la recibe puede responder sí o no a cada uso. **Pista:** enumera usos por separado.
+Define una paleta y una excepción con significado.
 
-### 4. Lomo asesino
+**Criterio de aceptación:** la excepción aparece en un momento de la historia y se justifica.
 
-Diseña dos soluciones para una imagen horizontal que caería en el centro.
+### 4. Recorta el arte
 
-**Criterio:** ambas preservan la obra completa o declaran la consulta. **Pista:** considera una página con margen.
+Tienes la mitad del presupuesto.
 
-### 5. Describe sin interpretar
+**Criterio de aceptación:** decisiones según la matriz y función conservada.
 
-Escribe la descripción de una imagen abstracta.
+**Solución comentada:** se prioriza el objeto repetido y la luz; se sustituyen muebles por sugerencia.
 
-**Criterio:** quien no la ve puede imaginar disposición y color sin recibir una opinión como hecho. **Pista:** primero percibe, después contextualiza.
+### 5. Licencias
+
+Revisa tus referencias y marca cuáles puedes mostrar fuera del equipo.
+
+**Criterio de aceptación:** origen y permiso o su ausencia para cada una.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Medidas invertidas | Sin convención ni confirmación | Regla única y revisión con el titular |
-| Permiso que no cubre el uso | Solicitud vaga | Detallar usos, formatos y plazos |
-| Color distinto del original | Sin referencia ni prueba | Prueba sobre papel final y aprobación |
-| Imagen recortada | Diseño antes que obra | Reproducción completa y consulta |
-| Crédito incompleto | Datos sueltos | Registro central de créditos |
-| Libro tarde | Cierre de imágenes sin fecha | Calendario inverso y plan alternativo |
+| Se copia cada descripción | Se confunde fidelidad con literalidad | Preguntar qué función cumple |
+| Los tiempos se confunden | Solo cambia un filtro | Diferenciar luz, materia y color |
+| Paleta incoherente | No hay principios compartidos | Reglas escritas y revisadas |
+| Sorpresas de color en pantalla | No se probó con cámara | Prueba en lugar y hora reales |
+| Dinero agotado en lo accesorio | Sin prioridad | Matriz de peso y coste |
+| Referencias sin permiso | Se creyó que internas eran libres | Usar propias o con licencia |
+| Continuidad rota | Un solo ejemplar de un objeto | Prever repuestos y versiones |
 
-Los errores más costosos son los de derechos y los de identidad de la obra. Una imagen sin permiso puede obligar a retirar la edición; una ficha errónea se propaga en citas durante años.
+El más caro es empezar a comprar antes de tener principios. El más frecuente es el filtro que sustituye decisiones.
 
 ## Autoevaluación
 
-**1. ¿Comprar un cuadro permite reproducirlo en un catálogo?**
+**1. ¿Qué diferencia hay entre ilustrar y traducir?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. El objeto y los derechos de reproducción son cosas distintas y dependen de la ley aplicable y de los acuerdos.
+Ilustrar reproduce la descripción; traducir busca un recurso visual que cumpla la misma función.
 
 </details>
 
-**2. ¿Qué datos mínimos lleva una ficha técnica?**
+**2. ¿Quién decide la luz y quién los objetos?**
 
 <details><summary>Respuesta</summary>
 
-Autoría, título, fecha, técnica, medidas con orden declarado, colección y crédito de fotografía, con la confirmación de quien los dio.
+La dirección de fotografía y la de arte, respectivamente, coordinadas con la dirección porque se afectan mutuamente.
 
 </details>
 
-**3. ¿Por qué no basta la pantalla para aprobar el color?**
+**3. ¿Para qué sirven los principios visuales?**
 
 <details><summary>Respuesta</summary>
 
-Cada pantalla muestra distinto y la impresión tiene otra gama. Hay que comparar pruebas sobre el papel previsto contra una referencia.
+Para decidir de forma coherente y descartar opciones que contradigan el sentido.
 
 </details>
 
-**4. ¿Cómo debe tratarse un detalle ampliado?**
+**4. ¿Por qué no basar la diferencia temporal solo en el color?**
 
 <details><summary>Respuesta</summary>
 
-Señalado como detalle, con autorización que lo cubra y sin confundirlo con la obra completa.
+Porque la cámara y la percepción varían y parte del público distingue mal ciertos colores; conviene combinar señales.
 
 </details>
 
-**5. ¿Qué diferencia un catálogo razonado de uno de exposición?**
+**5. ¿Qué frase debe acompañar cada referencia?**
 
 <details><summary>Respuesta</summary>
 
-El razonado aspira a registrar la obra completa con su historia; el de exposición documenta una muestra concreta.
+Qué se toma de ella: la luz, la textura o el color, para evitar que cada persona entienda otra cosa.
 
 </details>
 
-**6. ¿Qué haces si un permiso no llega antes del cierre?**
+**6. ¿Cómo priorizas el gasto?**
 
 <details><summary>Respuesta</summary>
 
-No suponerlo: omitir o sustituir la imagen según el plan previsto, o mover la fecha si es posible, y registrar la decisión.
+Por peso narrativo frente a coste; lo caro y accesorio se sustituye.
 
 </details>
 
-**7. ¿Qué debe evitar una descripción accesible de una obra?**
+**7. ¿Qué descubre una prueba de cámara?**
 
 <details><summary>Respuesta</summary>
 
-Presentar interpretaciones como hechos y omitir la información perceptible que permite formarse una idea.
+Cómo se ven en realidad colores, pieles, reflejos y texturas con la luz prevista.
 
 </details>
 
@@ -386,73 +447,64 @@ Presentar interpretaciones como hechos y omitir la información perceptible que 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Catálogo | catalogue | Libro que registra y contextualiza obras. |
-| Ficha técnica | object record | Datos normalizados de una obra. |
-| Catálogo razonado | catalogue raisonné | Registro completo y documentado de la obra de un artista. |
-| Perfil de color | color profile | Datos que describen cómo interpretar colores de un archivo o equipo. |
-| Cuatricromía | CMYK printing | Impresión a partir de cian, magenta, amarillo y negro. |
-| Prueba de color | color proof | Muestra para aprobar la reproducción antes de la tirada. |
-| Crédito | credit line | Reconocimiento textual de autoría, propiedad o fotografía. |
+| Dirección de fotografía | Cinematography | Responsabilidad sobre luz y cámara |
+| Dirección de arte | Art direction | Responsabilidad sobre lo que hay delante de la cámara |
+| Diseño de producción | Production design | Supervisión del conjunto visual |
+| Paleta | Color palette | Colores predominantes y su lógica |
+| Temperatura de color | Color temperature | Descripción de la tonalidad cálida o fría de una luz |
+| Textura | Texture | Cualidad visible de una superficie |
+| Utilería | Props | Objetos manipulados o presentes en escena |
+| Prueba de cámara | Camera test | Rodaje preliminar para comprobar decisiones |
+| Referencia visual | Visual reference | Imagen que ilustra una decisión |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `ficha-obra.md`: ficha técnica de obra con créditos, derechos de imagen y especificaciones de impresión.
+El artefacto es un documento de referencias visuales con paleta, texturas y decisiones justificadas.
 
-Lista de verificación:
+**Lista de verificación**
 
-- Campos completos en el orden acordado o marcados pendientes.
-- Medidas con regla declarada y confirmada.
-- Titulares de obra y fotografía identificados.
-- Condiciones de uso registradas con fecha.
-- Especificaciones de archivo, color y papel.
-- Descripción alternativa de la imagen.
-- Calendario con fecha de cierre de imágenes.
+- Funciones extraídas del texto.
+- Dos o tres principios comprobables.
+- Paleta fotografiada en el lugar.
+- Texturas, vestuario y objetos con función.
+- Coste, origen y estado por elemento.
+- Origen y permisos de las imágenes.
+- Resultado de la prueba de cámara.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Datos | Incompletos | Completos y coherentes | Confirmados por titular y fechados |
-| Derechos | Supuestos | Registrados | Con usos, plazos y créditos aprobados |
-| Reproducción | Archivo sin revisar | Especificaciones | Prueba aprobada sobre papel final |
+| Adaptación | Copia literal | Traduce algunas funciones | Principios derivados del sentido |
+| Coherencia | Referencias dispersas | Paleta común | Reglas aplicadas a luz y materia |
+| Viabilidad | Sin costes | Costes estimados | Prioridades y alternativas |
+| Comprobación | Ninguna | Fotos de ensayo | Prueba de cámara con ajustes |
 
 ## Límites
 
-No aprendes historia del arte ni derecho de autor en profundidad. Las leyes sobre obras, fotografías, derechos morales y excepciones cambian por país; busca asesoría cuando el uso sea dudoso. Los estándares y parámetros de impresión se confirman con la imprenta.
+No enseña exposición, lentes ni iluminación técnica; se aprende con la práctica y la formación especializada. El color en posproducción y la gestión de color entre equipos tienen procedimientos propios. Los estudios de escenografía para teatro comparten principios pero trabajan con el punto de vista de una sala.
 
-La inteligencia artificial no debe usarse para rellenar datos de obras ni para alterar reproducciones sin declararlo y sin permiso. Generar un detalle que no existe falsifica la obra. No subas imágenes de terceros a servicios externos sin autorización.
-
-### ¿Quién decide el orden de las obras?
-
-Normalmente la curaduría propone y la edición comprueba que funcione en la página: que las obras relacionadas no queden partidas y que ninguna pierda tamaño por un hueco. Acuérdalo antes de maquetar y deja escrito el criterio para resolver cambios de última hora.
-
-### ¿El catálogo digital puede reemplazar al impreso?
-
-Puede ampliarlo con vistas detalladas, audio y descripciones, pero exige permisos propios y alguien que lo mantenga. No supongas que la autorización para papel cubre la web, ni que un sitio durará lo que dura un libro.
-
-### ¿Se puede publicar la obra de una persona fallecida sin permiso?
-
-No se puede suponer. Los derechos pueden durar mucho tiempo y pertenecer a herederos o entidades; depende de la ley aplicable. Investiga, documenta la búsqueda y consulta.
+Las locaciones requieren autorización, y obras de arte, marcas o imágenes visibles pueden requerir permisos según la ley aplicable; no es asesoría legal. La seguridad de los materiales, la electricidad y las escaleras se trata en Seguros, seguridad y gestión de riesgos en rodaje y escena. Si usas imágenes generadas por inteligencia artificial como referencia, identifícalas como tales, no las presentes como fotografías de la locación y declara su uso.
 
 ## Fuentes
 
-- J. Paul Getty Trust, *Categories for the Description of Works of Art*. Qué respalda: campos de referencia para describir obras (sugerida, no consultada en esta versión).
-- ISO 12647, control de procesos para la producción de separaciones, pruebas e impresión. Qué respalda: parámetros de referencia en impresión (sugerida, no consultada en esta versión).
-- Consejo Internacional de Museos, norma Object ID. Qué respalda: datos mínimos de identificación de objetos (sugerida, no consultada en esta versión).
-- W3C Web Accessibility Initiative, tutorial de imágenes, https://www.w3.org/WAI/tutorials/images/. Qué respalda: tipos de imagen y cómo escribir su alternativa de texto (oficial, consultada el 2026-12-27).
-- Organización Mundial de la Propiedad Intelectual, materiales sobre derecho de autor. Qué respalda: principios generales de derechos (sugerida, no consultada en esta versión).
+- Bruce Block, *The Visual Story* — componentes visuales y su estructura (sugerida, no consultada en esta versión).
+- John Alton, *Painting with Light* — principios históricos de iluminación (sugerida, no consultada en esta versión).
+- Vincent LoBrutto, *The Filmmaker's Guide to Production Design* — dirección de arte y diseño de producción (sugerida, no consultada en esta versión).
+- Josef Albers, *La interacción del color* — comportamiento relativo del color (sugerida, no consultada en esta versión).
+- Linda Seger, *The Art of Adaptation* — adaptación de obras a la pantalla (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se une a Tipografía, diseño y producción física, a Derecho de autor: principios, a Ilustraciones, figuras y permisos y a Pruebas de color y ploteado.
+Se une a Adaptación, transmedia y narrativa multiformato, a Dirección cinematográfica: decupaje y puesta en cámara y a Presupuestos audiovisuales y escénicos, porque cada elección tiene coste.
 
-El siguiente paso es Edición de libros de música y partituras, donde de nuevo hay un original que respetar, solo que esta vez se lee y se toca.
+La siguiente clase, Montaje y postproducción, toma el material ya filmado. Allí descubrirás que tu lenguaje visual se termina de escribir al ordenar y recortar.
 
 ---
 
 <div align="center">
 
-**[← Clase 47.09](../../47/09/README.md) · [📘 Bloque 47](../../../partes/47-edicion-educativa-tecnica-y-especializada.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.11 →](../../47/11/README.md)**
+**[← Clase 47.09](../../47/09/README.md) · [📘 Bloque 47](../../../partes/47-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 47.11 →](../../47/11/README.md)**
 
-[⏮ Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [Bloque 48 ⏭](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+[⏮ Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 48 ⏭](../../../partes/48-edicion-educativa-tecnica-y-especializada.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

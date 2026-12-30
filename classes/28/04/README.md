@@ -1,338 +1,350 @@
 <div align="center">
 
-# 📗 Clase 28.04 — Acceso abierto: vías, licencias y políticas
+# 📗 Clase 28.04 — ISNI, GTIN y códigos de barras
 
-**Bloque 28 · Publicación científica y editorial académica · clase 4 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 4 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.03](../../28/03/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.05 →](../../28/05/README.md)**
+**[← Clase 28.03](../../28/03/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.05 →](../../28/05/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-Vienes de estudiar quién interviene, qué tipos de publicación existen y cómo se evalúa un manuscrito. Queda una pregunta que atraviesa todo: cuando el trabajo ya está publicado, quién puede leerlo, quién paga para que exista y qué puede hacer con él quien lo lee.
+Traes dos cosas de clases anteriores. La primera es que un ISBN identifica un producto concreto y se puede comprobar con un dígito de control. La segunda es que una persona puede firmar de varias formas y que identificadores como ORCID ayudan a reconocerla. Esta clase une ambas líneas por los extremos: cómo se identifica a quien crea en el ecosistema cultural más allá de la investigación y cómo un número impreso como barras permite que una caja registradora reconozca tu libro sin que nadie lo teclee.
 
-El caso conductor es ficticio. Efraín Catrileo, inventado, investiga la historia de las bibliotecas rurales. Su proyecto tiene una ayuda de un fondo inventado cuya convocatoria dice: «los artículos resultantes deberán estar en acceso abierto en el momento de su publicación o, como máximo, doce meses después». Ha encontrado la revista que mejor encaja con su tema. En su página se lee: «Acceso abierto disponible mediante pago de un cargo» y, más abajo, «los autores pueden depositar la versión aceptada tras un periodo de embargo». El cargo supera lo que queda de su presupuesto. ¿Puede publicar allí y cumplir?
+El caso conductor es inventado. Tomás Iribarne ha autopublicado un libro de relatos, *Lejos del muelle*, firmado con el seudónimo «T. Arenal». Quiere venderlo en la librería de su barrio y en una feria. La librera le pide que el ejemplar traiga código de barras legible, y un amigo le recomienda que registre su identidad como autor para que sus obras no se mezclen con las de un homónimo. Tomás copia un código de barras de internet, lo pega en la contracubierta, lo reduce hasta que cabe en una esquina y lo imprime sobre una foto. En la librería no se lee.
 
-Vas a producir `analisis-oa.md`: un análisis de la política de acceso abierto de una revista real, con vías, licencia y costos, marcando lo que debes verificar y con la fecha de consulta.
+Al terminar tendrás un código de barras generado y comprobado para un ISBN de práctica, con una nota escrita sobre su zona de silencio, su tamaño, su contraste y el resultado de la lectura, además de una línea que distingue qué identificador corresponde al producto y cuál a la persona.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Definir acceso abierto y distinguirlo de lectura gratuita temporal o sin permisos.
-2. Explicar las vías dorada, verde, diamante e híbrida y sus consecuencias.
-3. Leer una licencia Creative Commons en términos de lo que permite y exige.
-4. Analizar los cargos por publicar, las exenciones y los acuerdos institucionales.
-5. Relacionar la política de una revista con las exigencias de un financiador.
-6. Separar el juicio sobre el acceso del juicio sobre la calidad editorial.
-7. Documentar una política con fuentes y fecha de consulta.
+1. Explicar qué identifica un ISNI y en qué se diferencia de ORCID y de un nombre.
+2. Explicar qué es un GTIN y por qué el ISBN de trece cifras funciona como tal.
+3. Distinguir identificación de producto, de obra y de persona sin confundirlas.
+4. Describir las partes de un símbolo EAN-13 y la función de la zona de silencio.
+5. Generar y comprobar un código de barras antes de enviarlo a imprenta.
+6. Diagnosticar por qué un código no se lee y proponer la corrección adecuada.
+7. Decidir cuándo conviene añadir un código complementario de precio y qué hay que verificar.
 
 ## Por qué importa
 
-Una investigación que nadie puede leer tiene menos posibilidades de usarse. Un profesional en un hospital sin suscripción, una maestra en una zona sin biblioteca especializada o un equipo municipal que necesita un dato quedan fuera de muchas páginas. El acceso abierto nació para reducir esa barrera. Sin embargo, abrir el texto no borra los costos: los traslada. Y la forma en que se trasladan crea nuevas desigualdades, por ejemplo entre autores que pueden pagar un cargo y autores que no.
+El código de barras es el metadato que tiene consecuencias físicas. Si no se lee, alguien tiene que teclear trece cifras en una cola, o el sistema de la tienda rechaza el artículo, o un distribuidor devuelve cajas para que se reetiqueten. No es un problema que se descubra en la pantalla de quien diseña: aparece en el mostrador, cuando ya hay ejemplares impresos.
 
-Para quien publica o edita, entender esto evita errores caros: elegir una revista incompatible con las condiciones de una ayuda, depositar una versión no permitida, anunciar como «abierto» algo que solo se puede leer durante un mes o confundir una tarifa legítima con un cobro por publicar cualquier cosa.
+Y la confusión entre identificar un producto y identificar a una persona causa otro daño, más lento: las obras de dos autores con el mismo nombre se mezclan en catálogos, o una editorial intenta usar el ISBN para «registrar» a la autora y descubre tarde que ese número no dice nada de ella.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Definición | Acceso libre y permisos de reutilización | Distingue abierto de simplemente visible |
-| Vías | Dónde está la copia abierta y quién paga | Determina costos y plazos |
-| Licencias | Condiciones de reutilización | Fijan qué pueden hacer otros |
-| Cargos | Precio por publicar, con exenciones | Puede excluir autores |
-| Financiadores | Condiciones sobre las publicaciones | Incumplirlas tiene consecuencias |
-| Calidad | Independiente del modelo de acceso | Evita prejuicios y engaños |
+| ISNI | Número estable para identidades públicas creativas | Separa homónimos y une variantes de nombre |
+| GTIN | Número comercial global de un producto | Permite que cualquier punto de venta lo reconozca |
+| EAN-13 | El GTIN de trece cifras dibujado como barras | Se lee a máquina sin teclear |
+| Zona de silencio | Blanco obligatorio a los lados | Sin él, el lector no sabe dónde empieza |
+| Verificación | Probar la impresión real | Detecta fallos que la pantalla oculta |
 
 ## La idea, paso a paso
 
-### Qué significa abierto
+### Qué hace un identificador de personas
 
-La declaración de Budapest de 2002 describió el acceso abierto a la literatura de investigación como su disponibilidad gratuita en internet, permitiendo leer, descargar, copiar, distribuir, imprimir, buscar o enlazar los textos, sin barreras económicas, legales o técnicas más allá de las propias de conectarse. El papel del derecho de autor, en ese planteamiento, es dar a quien escribe el control sobre la integridad de su trabajo y el reconocimiento adecuado. Y propuso dos estrategias complementarias: el autoarchivo en repositorios y nuevas revistas de acceso abierto.
+El **ISNI** (International Standard Name Identifier) es un identificador de dieciséis caracteres definido por la norma ISO 27729 para las **identidades públicas** de personas y organizaciones que intervienen en la creación, producción o distribución de contenidos: autores, músicos, intérpretes, traductores, editoriales, entre otros. Lo asigna la agencia internacional ISNI y sus agencias de registro, que reciben datos de fuentes como catálogos bibliotecarios y sociedades de gestión.
 
-Observa que la definición tiene dos partes. La primera es **no pagar para leer**. La segunda es **poder hacer cosas** con el texto. Un artículo que se puede leer gratis en la web de la editorial pero no se puede copiar, distribuir ni adaptar cumple la primera parte y no la segunda. En muchos textos se distingue por eso entre acceso gratuito, a veces llamado «bronce» cuando no hay licencia declarada, y acceso abierto con licencia.
+Lo importante es la expresión «identidad pública». El ISNI no es un documento de identidad civil ni pretende saber quién es la persona en privado. Si alguien publica con un seudónimo y la editorial decide que ese seudónimo es una identidad pública independiente, puede tener su propio ISNI, separado del nombre civil, respetando el deseo de no vincularlos. Las políticas concretas sobre seudónimos y vinculación deben consultarse en la agencia.
 
-**Ejemplo.** Durante una emergencia sanitaria, una editorial abre temporalmente sus artículos sobre un tema. Cualquiera puede leerlos, pero la editorial puede volver a cerrarlos y no ha concedido permiso de reutilización. No es acceso abierto en sentido pleno.
+Para Tomás, «T. Arenal» es la firma con la que quiere ser reconocido. Lo que identifica no es un libro, sino la identidad bajo la que aparecen varios libros. Si mañana publica otro, el mismo identificador de persona se reutiliza; el ISBN, en cambio, será nuevo.
 
-![Cuatro cuadrantes que cruzan acceso gratuito o de pago con permiso amplio o restringido de reutilización](../../../assets/diagramas/clases/28-04-2.svg)
+**ISNI y ORCID.** ORCID se orienta a quienes investigan y lo crea la persona; ISNI se orienta al ecosistema creativo amplio y suele asignarse mediante agencias a partir de datos comprobados. Ambos usan un formato de dieciséis caracteres con dígito de control y ORCID ocupa un espacio reservado dentro de esa numeración, pero son servicios distintos, con reglas distintas. Una persona puede tener los dos.
 
-La matriz separa las dos preguntas, pagar y reutilizar. Muestra que hay textos gratuitos sin permisos claros, el cuadrante que más confusiones produce. No indica nada sobre calidad ni sobre permanencia: un texto puede tener licencia abierta y estar en un sitio frágil. Por eso las licencias se combinan con preservación.
+**Límite.** Tener un ISNI no acredita derechos, no verifica autoría de cada obra por sí solo y no impide que alguien escriba mal tu nombre. Como cualquier identificador, depende de que los registros asociados estén bien.
 
-### La vía dorada
+### Homónimos, variantes y seudónimos
 
-En la **vía dorada**, la versión publicada está abierta en la propia revista desde el momento de publicación, normalmente con una licencia. La revista puede financiarse con un **cargo por procesamiento de artículos**, conocido por las siglas inglesas APC, que paga el autor, su financiador o su institución; o puede financiarse sin cargos, caso que muchos llaman diamante y que verás aparte. El nombre «dorada» describe el lugar donde está abierto, no el precio. Es un error frecuente creer que dorada significa de pago.
+Imagina tres personas inventadas llamadas «Marta Vilar»: una escribe poesía, otra hace ilustraciones y la tercera investiga biología. Sin un identificador, un catálogo puede juntar sus obras. Con uno por identidad, cada una conserva su lista, aunque sus nombres sean iguales. El problema inverso también existe: una sola persona que firma «M. Vilar», «Marta Vilar Soler» y «Marta Vilar» en tres obras. Aquí el identificador **reúne**, no separa.
 
-Los cargos varían enormemente entre revistas y áreas. No memorices cifras: consulta la página de cada revista, con fecha. Algunas ofrecen **exenciones** o descuentos para autores de determinados países o sin financiación; hay que solicitarlas en el momento que la revista indique, a veces al enviar el manuscrito. También existen **acuerdos institucionales**: una biblioteca o un consorcio paga a la editorial una cantidad que incluye publicar en abierto los artículos de su personal. Antes de pensar que no puedes pagar, pregunta en tu biblioteca.
+El seudónimo complica el asunto porque hay dos decisiones legítimas distintas. Una es vincular el seudónimo con el nombre civil, porque la autora lo declara públicamente. Otra es mantenerlos separados, porque la autora quiere que no se asocien. Ninguna puede decidirse por quien carga la ficha. Y hay un aspecto de datos personales que depende de la ley aplicable: publicar un vínculo que la persona no quiere puede causarle daño.
 
-**Consecuencia.** El modelo de cargos elimina la barrera al lector y crea una para quien escribe. Además, cambia el incentivo de la revista: cuanto más publica, más ingresa. Las revistas serias separan la decisión editorial del pago; las depredadoras los confunden.
+**Contraejemplo.** Usar la biografía de la solapa como identificador no sirve: es texto, cambia, se abrevia y se traduce. Lo que identifica es el número, y la descripción acompaña.
 
-### La vía híbrida
+### Producto, obra, persona
 
-Muchas revistas de suscripción permiten que un artículo concreto se publique en abierto si se paga un cargo. Se llaman **híbridas**. El lector de ese artículo no paga; el resto de la revista sigue cerrado. La crítica habitual es que una institución puede acabar pagando dos veces, una por la suscripción y otra por el cargo, y algunos financiadores restringen o no cubren esta opción. La política depende de cada financiador y debe verificarse. Los acuerdos llamados transformativos buscan convertir pagos por leer en pagos por publicar; su alcance y duración también cambian.
+Tres preguntas, tres objetos distintos. La **obra** es la creación: la novela como texto, que puede tener ediciones en tapa dura, blanda, EPUB, audio y traducciones. El **producto** es cada una de esas cosas que se venden. La **persona** (u organización) es quien la crea o publica. Un identificador de un tipo no sirve para otro.
 
-La revista de Efraín parece híbrida: «disponible mediante pago de un cargo». Es una de las primeras cosas que debe confirmar.
+![Tres columnas que distinguen identificar un producto, una obra y una persona, con el identificador habitual de cada una](../../../assets/diagramas/clases/28-04-1.svg)
 
-### La vía verde
+Las tres columnas muestran que cada objeto pide una llave propia y que un solo número no puede cargar con las tres. La conclusión es práctica: antes de pedir o anotar un número, di en voz alta qué está identificando. Deja de valer si se cree que las categorías no se relacionan: se relacionan precisamente mediante los registros, que dicen que este producto contiene tal obra y que esta persona la creó. Para las obras existen esquemas específicos en algunos sectores; en el libro, buena parte de la relación se expresa como metadatos de obras relacionadas más que como un identificador único universalmente usado.
 
-En la **vía verde**, el autor deposita una copia en un **repositorio**, institucional o temático, además de publicar en la revista. La copia queda accesible sin pago, según la política de la revista y del financiador. Lo que puede depositarse suele ser el manuscrito aceptado, con la revisión incorporada pero sin la maquetación editorial; a veces el enviado; rara vez la versión publicada sin permiso explícito. Puede existir un **embargo**: un plazo tras la publicación antes de que la copia sea pública.
+Aplicado al caso: el ISBN de la tapa blanda de *Lejos del muelle* identifica ese producto; el ISNI o ORCID, si Tomás tuviera uno, identificaría su identidad de autor; el relato suelto que se publicó antes en una revista es parte de la obra y no comparte el ISBN del libro.
 
-La vía verde no cuesta al autor, pero exige trabajo: guardar el archivo correcto, subirlo, describirlo con metadatos, aplicar el embargo y enlazar la versión de la revista. Es frecuente que se quede sin hacer.
+### El GTIN: el número del comercio
 
-**Ejemplo.** Si la revista permite depositar la versión aceptada con doce meses de embargo, Efraín deposita en cuanto se acepta, indica la fecha de apertura y añade el DOI de la versión publicada. El repositorio la abrirá en la fecha señalada. Eso cumpliría una condición de «máximo doce meses», si el plazo de la revista no es mayor y el financiador admite la vía verde.
+El **GTIN** (Global Trade Item Number) es el número con el que el sistema de estándares GS1 identifica artículos comerciales en todo el mundo. Tiene varias longitudes; la de trece cifras es la que corresponde a los códigos EAN-13 habituales en libros. El ISBN de trece dígitos, que empieza por 978 o 979, **es** un GTIN-13 reservado para publicaciones: por eso un libro no necesita un segundo número comercial distinto para su código de barras.
 
-### La retención de derechos
+La equivalencia tiene consecuencias. El número que se escribe en la contracubierta y el que se codifica en barras deben ser el mismo y el mismo que figura en la ficha. Si el libro tiene un segundo producto, como un estuche, este tendrá su propio número y código. Si vendes un artículo que no es libro, como una bolsa o un cuaderno sin ISBN, necesitará su propio GTIN obtenido por las vías de GS1, y no sirve inventar uno con prefijo 978.
 
-Algunos financiadores, agrupados en iniciativas como cOAlition S, promotora del llamado Plan S, han planteado que los autores financiados apliquen una licencia abierta, preferentemente CC BY, a su manuscrito aceptado o a la versión publicada, sin embargo alguno, y que lo informen a la editorial al enviar. A eso se le llama **estrategia de retención de derechos**. No todos los financiadores la aplican y algunas editoriales han expresado reservas. Lo que importa para tu trabajo es que puede existir una obligación previa del autor que condiciona el contrato posterior. Cómo se resuelve un conflicto entre ambos depende de los contratos y de la ley aplicable; no es asesoría legal.
+El **dígito de control** del GTIN-13 se calcula con los mismos pesos alternos 1 y 3 que viste en ISBN. No es coincidencia: es el mismo número. Si ya lo comprobaste como ISBN, está comprobado como GTIN.
 
-Si tu financiador no forma parte de ninguna iniciativa de este tipo, su política puede ser distinta. Léela literalmente. La frase de la convocatoria de Efraín dice «en acceso abierto en el momento de su publicación o, como máximo, doce meses después», y no menciona licencia. Debe preguntar si exige una licencia determinada y qué versiones acepta.
+### De los dígitos a las barras
 
-### La vía diamante
+Un código de barras **no contiene información distinta** del número. Es el número escrito en un alfabeto de barras oscuras y espacios claros que un lector óptico puede interpretar. El EAN-13 divide su ancho en unidades llamadas **módulos**; cada dígito codificado ocupa siete módulos; hay barras de guarda al principio, en el centro y al final; y, en total, el símbolo tiene 95 módulos sin contar los márgenes. El primer dígito del número no se dibuja como barras propias: se deduce del patrón con que se codifican los seis siguientes.
 
-En la **vía diamante**, la revista está abierta y no cobra ni a lectores ni a autores. La sostienen universidades, sociedades, fundaciones, consorcios, gobiernos, trabajo voluntario o combinaciones. En América Latina hay muchas revistas de este tipo, apoyadas por sus universidades. No es un modelo «sin costo»: el costo lo asume una organización o personas que trabajan sin paga directa.
+![Capas anidadas del símbolo de barras: zona en blanco exterior, guardas, datos codificados y número legible](../../../assets/diagramas/clases/28-04-3.svg)
 
-Su fortaleza es la equidad. Su debilidad, la fragilidad si el apoyo desaparece. Antes de confiar un proyecto a una revista diamante, mira si tiene un soporte institucional visible, un equipo estable y alguna solución de preservación.
+Las capas, de fuera adentro, muestran que el símbolo no empieza en la primera barra: empieza en el blanco que la precede. Se ve que las guardas orientan y que las cifras legibles son un respaldo para la persona, no para la máquina. Deja de valer como descripción exacta de la codificación, que la norma define barra por barra; para imprimir basta con que una herramienta correcta genere el dibujo y que tú respetes tamaño, márgenes y contraste.
 
-![Tres columnas que comparan la vía dorada, la verde y la diamante según dónde está el texto abierto y quién paga](../../../assets/diagramas/clases/28-04-1.svg)
+### La zona de silencio
 
-La comparación coloca las tres vías según dos preguntas: dónde queda la copia abierta y quién paga. Deja fuera la híbrida, que es una variante de la dorada dentro de una revista cerrada, y no refleja que un mismo artículo puede estar en dorada y verde a la vez, publicado en abierto y además depositado en un repositorio para mayor seguridad.
+La **zona de silencio** es el espacio en blanco, sin tinta, sin texto y sin elementos gráficos, que debe rodear las barras por la izquierda y por la derecha. El lector lo usa para reconocer que lo siguiente es el inicio de un código y no parte del fondo. En el EAN-13 se expresa en múltiplos del ancho de módulo: once módulos a la izquierda y siete a la derecha. Al tamaño nominal, con un módulo de 0,33 milímetros, son unos 3,6 milímetros a la izquierda y 2,3 a la derecha.
 
-### Licencias: lo que otros pueden hacer
+Las cifras legibles, y en ocasiones un pequeño signo «mayor que» a la derecha como guía, sirven en la práctica para recordar dónde termina el margen. Si alguien recorta la caja blanca para «aprovechar el espacio», o pone un filete decorativo o una foto pegada a las barras, rompe la zona. El síntoma es un código que se lee a veces, según el ángulo, o que solo se lee con el teléfono y no con el lector de la caja.
 
-Una **licencia** es un permiso que el titular de los derechos concede de antemano bajo ciertas condiciones. Las licencias **Creative Commons** son las más usadas en el acceso abierto. Todas exigen atribución. Se combinan con otras condiciones.
+**Ejemplo.** Tomás ajustó el código al borde del lomo, dejando medio milímetro a la izquierda. El lector no encontraba el inicio. Ampliar el margen en blanco lo resolvió sin cambiar ni un dígito.
 
-**CC BY** permite reutilizar, incluso comercialmente y adaptando, siempre que se cite la autoría. **CC BY-SA** pide además que las adaptaciones se compartan con la misma licencia o una compatible. **CC BY-ND** permite redistribuir solo sin modificar. **CC BY-NC** excluye los usos comerciales. **CC BY-NC-SA** y **CC BY-NC-ND** combinan restricciones. Existe además **CC0**, una herramienta para renunciar, en la medida de lo posible, a los derechos y dedicar una obra al dominio público, habitual en datos.
+### Tamaño y magnificación
 
-Las restricciones parecen protectoras y tienen efectos inesperados. Una cláusula «no comercial» puede impedir que un artículo se incluya en un curso de pago o que una empresa social lo traduzca. «Sin derivadas» puede impedir traducciones o la reutilización de una figura adaptada. Por eso muchos financiadores prefieren CC BY. La decisión no es técnica: depende de qué usos quiere permitir el autor y de lo que exige quien financia.
+El símbolo tiene un tamaño nominal y un margen de escalado. La práctica de GS1 permite en general una magnificación entre el ochenta y el doscientos por ciento del nominal. Al nominal, el símbolo completo con sus márgenes mide en torno a 37 milímetros de ancho, y las barras necesitan una altura mínima cercana a los 23 milímetros. Reducirlo más allá del mínimo vuelve las barras tan finas que la tinta las ensancha o las desdibuja; aumentarlo demasiado puede dificultar la lectura con algunos equipos. Comprueba la especificación vigente y las exigencias de tu distribuidor, que pueden ser más estrictas.
 
-**Límite.** La licencia se aplica a lo que el titular puede licenciar. Una fotografía ajena incluida en el artículo con permiso solo para esa publicación no queda abierta porque el artículo lo esté. Hay que indicar la excepción junto a la figura.
+Un error frecuente es **truncar**: acortar la altura de las barras para que quepan. Hay lectores que aún lo leen, pero la lectura omnidireccional, desde distintos ángulos, se pierde. Si el diseño exige ahorrar espacio, resuélvelo moviendo el bloque o cambiando la composición, no mutilando el código.
 
-### Cargos: cómo pensarlos
+Otro error es **escalar una imagen de baja resolución**. Un código hecho de píxeles y ampliado tiene bordes difusos y anchos de barra irregulares. El archivo debe generarse como vectores o con resolución suficiente para que cada módulo tenga un ancho entero de puntos de la máquina de impresión.
 
-Un cargo no es en sí una señal de mala práctica. Producir cuesta. La pregunta es qué se ofrece y cómo se cobra. Señales razonables: el cargo está publicado antes de enviar; se explica qué cubre; se indica quién puede pedir exención; la decisión editorial se toma sin conocer la capacidad de pago; y la licencia y la preservación están descritas. Señales preocupantes: el cargo aparece después de la aceptación, no hay información de exenciones, se promete aceptación rápida a cambio del pago.
+### Color, fondo y acabado
 
-Cuando no puedes pagar, considera: pedir la exención, preguntar por acuerdos institucionales, incluir el costo en el presupuesto de la próxima ayuda, publicar en una revista diamante o publicar en una revista cerrada que permita la vía verde dentro del plazo del financiador.
+El lector necesita **contraste** entre barras y fondo. La combinación segura es negro sobre blanco. Barras de colores claros, fondos oscuros o barras rojas pueden fallar, porque muchos lectores emplean luz roja y perciben el rojo como si fuera blanco. Un fondo transparente sobre una fotografía es una trampa: en pantalla se ve nítido y en el papel el lector no distingue barras de imagen.
 
-### Acceso abierto y calidad son preguntas distintas
+El **acabado** también cuenta. Un barniz o un laminado brillante puede reflejar la luz hacia el lector; un papel muy absorbente puede hacer que la tinta se extienda. Por eso la prueba decisiva se hace sobre el soporte que se va a usar y no sobre una impresión casera en papel distinto.
 
-Hay revistas abiertas excelentes y revistas cerradas mediocres, y al revés. El modelo de acceso dice cómo se paga y quién lee. La calidad depende de la evaluación, del equipo, de las políticas y de cómo corrigen errores. Confundirlas lleva a dos prejuicios opuestos: creer que lo gratuito es de segunda o creer que lo abierto es automáticamente bueno.
+### Cómo se genera y se comprueba
 
-El Directorio de revistas de acceso abierto, DOAJ, incluye revistas que declaran cumplir sus criterios de apertura y de buenas prácticas. Aparecer en él es una señal útil; no aparecer no demuestra nada malo, porque una revista nueva puede no cumplir aún los requisitos de antigüedad. Sus criterios cambian: consúltalos en la fuente antes de usarlos.
+![Secuencia de seis pasos para generar y comprobar un código de barras EAN-13 a partir de un ISBN antes de imprimir](../../../assets/diagramas/clases/28-04-2.svg)
 
-### Cómo leer una política de principio a fin
+El flujo ordena el trabajo de modo que el fallo más barato se descubra primero. Comprobar el número antes de generar evita imprimir barras perfectas de un número equivocado. La conclusión es que la lectura con el soporte final es un paso, no un detalle. Deja de valer si se cree que leerlo con una aplicación de teléfono equivale a una verificación industrial: las aplicaciones son tolerantes y un verificador, según la norma ISO/IEC 15416, califica aspectos como el contraste y la regularidad de las barras. Para una tirada grande o un cliente exigente, pide al impresor o a un servicio de verificación un informe de calidad.
 
-![Seis pasos para analizar la política de acceso abierto de una revista desde la vía hasta la fecha de verificación](../../../assets/diagramas/clases/28-04-3.svg)
+Para generar, usa una herramienta que aplique la norma, preferiblemente la que te ofrezca la agencia, el distribuidor o el programa de maquetación, y que exporte en vectores. Desconfía de las imágenes encontradas en la web: no sabes qué número codifican ni si respetan las medidas.
 
-El recorrido sirve para no olvidar ninguna parte. La vía te dice dónde quedará la copia abierta; la versión, qué archivo usar; el plazo, cuándo; la licencia, qué podrán hacer otros; el costo, si es viable; el financiador, si cumples. Deja de ser suficiente cuando la política es contradictoria entre la página de la revista y el contrato de publicación. En ese caso manda lo que firmes, y conviene preguntar antes de firmar y guardar la respuesta por escrito.
+### El código complementario de precio
 
-Las políticas cambian. Anota siempre la fecha en que las consultaste y guarda una copia de la página. Existen herramientas y bases que resumen las políticas de autoarchivo de muchas revistas; son útiles como orientación, pero la fuente final es la revista y tu contrato.
+Junto al EAN-13 puede imprimirse un pequeño **complemento de cinco dígitos**, llamado a veces EAN-5 o add-on, que en algunos mercados transmite un precio sugerido y su moneda, y en otros no se usa. La práctica varía por país y por canal; en unos es habitual que incluya precio, y en otros los distribuidores prefieren un complemento vacío o ninguno. No lo añadas por imitar la contracubierta de otro libro: pregunta al distribuidor o a la librería qué esperan y verifica su vigencia.
 
-### Acceso abierto para libros y datos
+El riesgo de imprimir un precio en barras es evidente: si el precio cambia, el ejemplar queda con un dato obsoleto. Algunas editoriales lo aceptan porque su mercado lo pide; otras ponen el precio solo en la ficha y en una etiqueta.
 
-Los libros académicos también pueden publicarse en abierto, con modelos distintos: cargo por libro, subvención institucional, fondos colectivos de bibliotecas o venta de la versión impresa junto a una digital libre. Los datos se abren en repositorios de datos con sus licencias y restricciones, y lo verás en la clase de datos abiertos y reproducibilidad. No apliques a un libro las reglas de un artículo sin comprobarlo: los plazos, las licencias y los costos suelen diferir.
+### Cuando el código ya está impreso y falla
 
-### El tiempo como parte de la política
+Si los ejemplares están impresos, hay varias salidas ordenadas de menor a mayor coste. Si el número es correcto y el fallo es de imagen (tamaño, margen, contraste), una **etiqueta** adhesiva con el código bien generado y con su blanco alrededor suele resolver, siempre que el distribuidor la admita. Si el número es erróneo, hay que etiquetar y además revisar todas las fichas y avisar. Reimprimir es la opción más cara y solo se justifica cuando el canal no acepta etiquetas. En todos los casos, registra qué se hizo y en qué ejemplares.
 
-Muchos problemas de acceso abierto son problemas de calendario. La aceptación, la publicación en línea, la asignación a un número y la apertura del embargo son fechas distintas, y la política puede contar desde cualquiera de ellas. Una revista que publica en línea en marzo y en número en septiembre puede contar el embargo desde marzo o desde septiembre, y esos seis meses deciden si cumples con tu financiador.
+### Qué pide cada rol
 
-Anota las fechas en una tabla desde el principio: envío, aceptación, primera publicación en línea, número, fecha de apertura prevista y fecha límite del financiador. Si la fecha límite cae antes que la apertura prevista, tienes un problema que conviene resolver antes de firmar, no un año después. Y añade un recordatorio para comprobar, el día que se abre, que el archivo del repositorio de verdad es visible.
+La **autora** quiere que su nombre no se confunda; la **diseñadora** necesita saber dónde va el código y qué espacio blanco exige; la **imprenta** vigila la nitidez y avisa de problemas de tinta; la **librera** escanea y detecta fallos; la **distribuidora** puede exigir medidas concretas; la **editora** responde de que número, créditos y ficha coincidan. Una revisión que involucre a la diseñadora y a quien vende evita la mayoría de los rechazos.
 
-**Ejemplo.** Efraín descubre que el número de la revista saldrá ocho meses después de la publicación en línea. Pregunta desde cuándo cuenta el embargo. La respuesta cambia su plan: si cuenta desde el número, la apertura llegaría a los veinte meses de la primera publicación y no cumpliría la convocatoria.
+### Leer un símbolo a mano
 
-### Qué pierde cada opción
+No necesitas descifrar las barras para trabajar con códigos, pero conviene saber leer las pistas visibles. Bajo un EAN-13 se ve un dígito suelto a la izquierda, seguido de dos grupos de seis dígitos separados por las barras de guarda, que sobresalen un poco más que las demás. El dígito suelto es el primero del número y no tiene barras propias. Si el número impreso bajo las barras tiene menos de trece cifras o no coincide con el de la ficha, ya sabes que algo falla antes de encender ningún lector.
 
-Toda vía tiene un costo que no es solo dinero. La dorada con cargo pierde equidad entre autores. La híbrida puede hacer que el mismo dinero pague dos veces. La verde con embargo retrasa el acceso justo cuando el resultado es más nuevo, y deja abierta una versión sin la maquetación ni las correcciones finales. La diamante depende de apoyos que pueden desaparecer y de personas que a menudo trabajan sin paga.
+Las guardas también ayudan a detectar recortes: deben verse enteras al principio, en el centro y al final. Si la guarda derecha quedó mutilada por el corte de la cubierta, ningún lector leerá el código, por bueno que sea el contraste. Este caso ocurre cuando el código se coloca demasiado cerca del borde y la guillotina se desvía un poco del punto previsto, algo que entra dentro de las tolerancias normales de una encuadernación. Deja un margen de seguridad respecto del corte, además de la zona de silencio propia del símbolo.
 
-Nombrar lo que se pierde no sirve para quedarse sin decidir, sino para compensar. Si eliges la verde, puedes añadir una nota en el depósito que remita a la versión publicada. Si eliges una revista diamante, puedes depositar además en un repositorio por si desaparece. Si eliges pagar un cargo, puedes documentar qué recibió a cambio.
+### Dónde colocar el código
 
-### Cómo cambia la tarea según tu papel
+La costumbre en muchos mercados sitúa el código en la parte inferior de la contracubierta, cerca del lomo, pero no es una ley universal y conviene respetar lo que pida el distribuidor. Más importante que la posición es que quede en una superficie plana, lejos de pliegues y del lomo, donde la curva distorsiona las barras, y fuera de zonas que una faja o una etiqueta de tienda puedan cubrir. Si el libro lleva sobrecubierta, el código de la sobrecubierta y el de la tapa, cuando ambos existen, deben codificar el mismo número.
 
-Como **autor**, la pregunta central es si puedes cumplir tus obligaciones y permitir los usos que quieres. Como **editor de una revista**, debes publicar una política completa y coherente: vía, licencia, versiones depositables, cargos, exenciones y preservación, con fecha de actualización. Como **bibliotecario**, orientas sobre acuerdos, repositorios y versiones. Como **corrector o productor**, verificas que la licencia declarada en el artículo coincida con la de la página y los metadatos, porque una contradicción deja al lector sin saber qué puede hacer.
+En ediciones pequeñas, como libros de bolsillo muy estrechos o folletos, el espacio puede ser escaso. La solución no es reducir el símbolo por debajo del mínimo, sino reorganizar la contracubierta, quitar adornos o acortar el texto.
 
-**Ejemplo.** En una prueba de composición, el pie de página dice «CC BY», el resumen en línea dice «Todos los derechos reservados» y los metadatos no indican licencia. La persona de producción no elige una por su cuenta: consulta al editor, que revisa el acuerdo firmado, y corrige los tres lugares.
+### Identificar a las organizaciones y a quien publica
 
-### Autoarchivo en la práctica: el archivo correcto
+Las organizaciones también necesitan distinguirse: un sello editorial puede cambiar de nombre, fusionarse o convivir con otro de denominación parecida. El ISNI puede asignarse a una editorial como identidad, y los catálogos usan además sus propias formas autorizadas. En el registro de un libro conviene separar el nombre del **sello** (la marca bajo la que se publica) del nombre de la **entidad jurídica** que responde por él, porque no siempre coinciden y los sistemas pueden pedir uno u otro. En una autopublicación, la plataforma a veces aparece como editora; comprueba qué nombre quedará visible antes de aceptar.
 
-El punto más frágil de la vía verde es el archivo. Cuando una revista acepta un trabajo, suelen existir varias copias parecidas en tu computadora: la del envío, la de la primera revisión, la de la segunda, la que corrigió un coautor y las pruebas de la editorial. Depositar la equivocada es fácil. Para evitarlo, el día de la aceptación guarda una sola copia con un nombre que lo diga todo, sin control de cambios visible, con las figuras incluidas, y compárala con el correo de aceptación.
+En el caso de Tomás, el sello que eligió para su libro es «Edición del autor». No es una organización con identidad propia, y ponerla como si lo fuera solo confundiría. Anota en cambio su identidad de autor, el nombre de publicación y el contacto de quien vende, y no inventes una entidad para rellenar el campo.
 
-Añade en la primera página una nota breve: que es la versión aceptada, en qué revista se publicará y, cuando exista, el DOI de la versión de registro. Muchas políticas piden una frase concreta; cópiala literalmente desde la página de la revista y no la traduzcas por tu cuenta. Si el repositorio pide un archivo accesible, con texto seleccionable y figuras descritas, prepáralo antes: convertir una imagen escaneada en texto después es trabajo doble.
+### Qué cambia cuando el libro es digital
 
-**Ejemplo.** Un coautor de Efraín le envía «la versión final». Al compararla, faltan los cambios que pidió el segundo revisor: era la de la primera ronda. Si la hubiera depositado, los lectores del repositorio verían una conclusión que el equipo ya había corregido.
+Un EPUB o un PDF no necesitan un código de barras impreso, porque no pasan por una caja. Sí necesitan su identificador de producto en los metadatos internos y en las fichas. Cuando una librería física vende un código de descarga en una tarjeta, esa tarjeta es un objeto que sí puede llevar un código, pero el número que codifica corresponde a lo que la tienda cobra y entrega, y habrá que acordarlo con quien la distribuya. No des por hecho que el ISBN del EPUB es el adecuado para una tarjeta impresa sin preguntar.
 
-### Equidad: a quién favorece cada modelo
+### Errores de cadena: del archivo al estante
 
-Conviene mirar el acceso abierto desde los dos lados de la barrera. Para quien lee, cualquier vía que abra el texto mejora las cosas. Para quien escribe, el efecto depende de quién paga. Un sistema basado en cargos favorece a equipos con grandes ayudas e instituciones con acuerdos, y deja en desventaja a investigadores independientes, a estudiantes y a instituciones con pocos recursos, aunque las exenciones alivien una parte.
+La cadena puede romperse en cualquier eslabón. La diseñadora recibe un número equivocado por correo; la imprenta reduce el fichero para ajustar el lomo; el distribuidor pega una etiqueta propia encima; la librería tiene una base de datos con un número distinto. Cada uno cree que el problema está en otro sitio. Un protocolo corto ayuda a saber dónde: comparar el número bajo las barras con el de créditos, escanear y comparar con el de la ficha, preguntar al sistema de la tienda qué registro asocia a ese número. Con esas tres respuestas se sabe si falló la impresión, el número o el registro.
 
-Los modelos sin cargos evitan esa barrera, pero exigen que alguien sostenga la revista con regularidad. Un apoyo que depende de una sola persona entusiasta se acaba cuando ella se jubila. Cuando valores una propuesta de cambio, pregunta las dos cosas: quién queda fuera si hay que pagar y quién deja de trabajar si nadie paga.
-
-**Límite.** No hay un modelo que resuelva a la vez equidad, sostenibilidad y rapidez para todas las comunidades. Por eso conviven varios, y por eso una política sensata en una revista regional puede ser distinta de la de una revista internacional con grandes volúmenes.
+Este razonamiento también se aplica a las devoluciones. Si un lote vuelve porque «no pasa», pide una foto del código y el resultado de una lectura con su equipo antes de reimprimir. A veces el problema está en el lector mal configurado y basta probar otro aparato.
 
 ## Ejemplo guiado
 
-El financiador, la revista y el texto de sus políticas son inventados.
+### Caso 1: el código de Tomás
 
-### Paso 1: recoger el texto
+Todos los números son ficticios.
 
-La revista «Estudios de Archivo y Territorio» declara: «Todos los artículos se publican para suscriptores. Los autores que lo deseen pueden pagar un cargo para publicar en abierto bajo licencia CC BY-NC. Los autores pueden depositar la versión aceptada en el repositorio de su institución doce meses después de la publicación». Efraín guarda una copia con fecha.
+**Paso 1: confirmar el número.** Tomás abre su hoja: tapa blanda, ISBN 978-84-009902-7-5 (inventado). Comprueba el dígito de control: impares 9, 8, 4, 0, 9, 2 suman 32; pares 7, 8, 0, 9, 0, 7 suman 31, por 3 son 93; total 125; resto 5; control 5. Coincide.
 
-### Paso 2: identificar la vía
+**Paso 2: descartar el código pegado.** El que había pegado venía de internet; al escanearlo devuelve otro número. Es un error grave: se habría vendido como otro libro. Lo elimina.
 
-Es híbrida, con opción dorada de pago, y además permite la vía verde con embargo de doce meses.
+**Paso 3: generar.** Con una herramienta de la agencia, exporta el EAN-13 en formato vectorial, al cien por ciento del tamaño nominal.
 
-### Paso 3: cruzar con la convocatoria
+**Paso 4: maquetar.** Coloca el código en la contracubierta, abajo a la derecha, dentro de una caja blanca que respeta los márgenes. No lo pone sobre la foto del muelle.
 
-El fondo exige apertura en el momento de publicar o, como máximo, doce meses después. La vía verde de la revista cumple el plazo máximo, por poco. No menciona licencia. Efraín escribe al fondo: ¿admite la vía verde?, ¿exige una licencia concreta?, ¿cuenta el plazo desde la publicación en línea o desde el número?
+**Paso 5: prueba impresa.** Imprime la contracubierta en el papel y acabado previstos; escanea con un lector de caja si la librera se lo presta y con el teléfono. Ambos devuelven 9788400990275.
 
-### Paso 4: recibir las respuestas
+**Antes y después.**
 
-El fondo, en la versión ficticia del caso, responde que admite repositorio, cuenta desde la publicación en línea y no exige licencia. Con esto, publicar en la revista sin pagar y depositar la versión aceptada cumple. Si el fondo hubiera exigido CC BY, el cargo con CC BY-NC no habría cumplido y el depósito sin licencia tampoco; habría tenido que buscar otra revista o negociar.
+> Antes: código de 18 mm de ancho sobre fotografía oscura, sin margen blanco, número distinto del de créditos.
+>
+> Después: código de tamaño nominal, negro sobre caja blanca, con el número del formato correcto y zonas de silencio a ambos lados, comprobado en papel.
 
-### Paso 5: plan escrito
+### Caso 2: la ficha del autor
 
-Efraín anota: enviar; al aceptar, guardar el manuscrito aceptado con nombre `catrileo_aceptado_AAAA-MM-DD`; depositar ese mismo día en el repositorio con embargo y fecha de apertura; añadir el DOI cuando se publique; fijar un recordatorio a los doce meses para comprobar que se abrió; y avisar al fondo en el informe final.
+Tomás publicó dos libros como «T. Arenal» y una reseña académica con su nombre civil. Quiere saber si debe unirlos.
 
-### Antes y después
+**Análisis.** Primero decide él si el seudónimo y el nombre civil deben vincularse públicamente. Decide no vincularlos. La ficha registrará «T. Arenal» como nombre en los libros y no mencionará el nombre civil. Si solicita un identificador para la identidad de autor, será para «T. Arenal» como identidad pública. La hoja interna puede anotar la relación con acceso restringido, si la ley y el acuerdo lo permiten, y nunca se exporta a los canales.
 
-**Antes:** «La revista tiene acceso abierto, así que sirve».
+**Resultado.** Una línea en el inventario: «Identidad de autor: T. Arenal. Identificador de persona: pendiente de solicitar. Vínculo con nombre civil: no publicar». La restricción es un metadato administrativo que protege a una persona.
 
-**Después:** «La revista es de suscripción; puedo cumplir mediante depósito de la versión aceptada con doce meses de embargo, sin licencia CC, según la respuesta escrita del fondo. Consulté la política el día que anoto y guardé copia».
+### Caso 3: la feria
 
-### Caso breve: la revista que abre
+Ficticio. Tomás lleva sus libros a una feria donde los puestos cobran con un lector portátil. El primer día, la mitad de los ejemplares no lee. Revisa el montón: las copias que fallan tienen una pegatina de precio colocada a medias sobre el margen izquierdo del código. Al cubrir parte de la zona de silencio, el lector no encontraba el inicio.
 
-Una sociedad inventada decide que su revista pase de suscripción a acceso abierto sin cargos. Su editora prepara una lista: fecha del cambio; qué licencia se aplica desde entonces; qué ocurre con los artículos anteriores, que no pueden relicenciarse sin permiso de sus titulares; cómo se sostendrá el presupuesto; cómo se informará a indexadores y bibliotecas. El segundo punto es el que más se olvida.
-
-### Caso breve: reescribir una política confusa
-
-El siguiente texto es inventado. «Somos una revista abierta. Todos los derechos reservados. Los autores pueden difundir su trabajo libremente. Pueden aplicarse cargos». Parece amable y no permite decidir nada. «Abierta» y «todos los derechos reservados» se contradicen; «difundir libremente» no dice qué versión ni dónde; «pueden aplicarse cargos» no dice cuánto ni a quién.
-
-La editora de esta revista ficticia la reescribe así: «Los artículos se publican en acceso abierto desde su publicación en línea, bajo licencia CC BY 4.0. Los autores conservan la titularidad. Pueden depositar cualquier versión en repositorios sin embargo, indicando la referencia de la versión publicada. La revista no cobra cargos por enviar ni por publicar; la sostiene la sociedad que la edita. Los materiales de terceros pueden tener otras condiciones, indicadas junto a cada uno. Política revisada en la fecha que consta al pie».
-
-Compara las dos. La segunda contesta las seis preguntas del recorrido y puede comprobarse: si aparece un cargo en una factura, el autor tiene un texto que lo niega. También compromete a la revista. Antes de publicar una frase como «sin cargos», la editora debe confirmar con la sociedad que ese apoyo existe y por cuánto tiempo, porque una promesa que se rompe al año siguiente daña a quienes ya planificaron su envío.
-
-**Decisión pendiente en el ejemplo.** Los artículos publicados antes del cambio no quedan bajo la nueva licencia automáticamente. La editora anota que la política debe indicar desde qué número se aplica y qué ocurre con los anteriores.
+La corrección es simple y barata: colocar las etiquetas de precio en otra zona, comprobar un ejemplar de cada caja con el lector y anotar en la hoja de operación la posición permitida. Tomás aprende que el espacio en blanco no es un sobrante de diseño; es parte del código y debe respetarse incluso después de la imprenta.
 
 ## Práctica
 
-### Taller: desmontar una política
+### Taller: un código comprobado
 
-**Materiales.** La página de políticas de una revista real de tu área, la convocatoria de un financiador o una política institucional (si no tienes, usa la frase del caso, declarando que es ficticia) y unos ochenta minutos.
+**Materiales.** Un ISBN de práctica (ficticio y marcado como tal), una herramienta generadora de EAN-13 que respete la norma, un programa que permita colocar vectores, una impresora, una regla y un lector o aplicación de escaneo.
 
-1. **Copiar el texto (10 min).** Guarda lo relevante con la fecha de consulta en `politica-original.md`. Cita breve; no reproduzcas la página entera.
-2. **Clasificar (15 min).** Vía, versiones depositables, plazo, repositorios permitidos.
-3. **Licencia (10 min).** Cuál se ofrece, si es obligatoria o elegible, excepciones para materiales de terceros.
-4. **Costos (10 min).** Cargo, exenciones, acuerdos institucionales que puedas verificar.
-5. **Compatibilidad (15 min).** Compara con el financiador y señala los puntos sin respuesta.
-6. **Preguntas (10 min).** Redacta un correo breve para aclararlos. No lo envíes si es solo un ejercicio.
-7. **Fecha y revisión (10 min).** Anota cuándo volver a consultarla.
+**Tiempo.** Unos 80 minutos.
 
-**Entregables.** `analisis-oa.md` con el análisis, la tabla de vía, licencia y costos, y la lista de lo que queda por verificar.
+1. **Verificar el número (10 min).** Calcula el control a mano.
+2. **Generar (10 min).** Exporta el EAN-13 vectorial.
+3. **Medir (10 min).** Mide con regla el ancho, el alto y los márgenes; compara con los valores de referencia y anota la magnificación aproximada.
+4. **Colocar (20 min).** Diseña una contracubierta simple con el código y un fondo de color; crea una segunda versión defectuosa a propósito (sin margen y sobre foto).
+5. **Imprimir y escanear (20 min).** Prueba ambas versiones, anota resultado, distancia y ángulo.
+6. **Informe (10 min).** Redacta la nota sobre la zona de silencio y el resultado.
+
+**Entregables.** `codigo-barras.svg` (o PDF vectorial), `pruebas-escaneo.md` con las dos versiones y `nota-identificadores.md`, donde distingas producto, obra y persona.
 
 ## Ejercicios
 
-### 1. Abierto o no
+### 1. ¿Qué identifica?
 
-Clasifica: (a) artículo legible en la web sin licencia; (b) artículo con CC BY en la revista; (c) manuscrito aceptado en un repositorio con embargo vigente; (d) artículo abierto temporalmente por una campaña.
+Clasifica: ISBN de un EPUB, ISNI de una ilustradora, código EAN de una bolsa de tela promocional, seudónimo.
 
-**Criterio de aceptación:** cada respuesta separa lectura y reutilización. **Solución comentada:** (c) aún no es accesible, aunque esté depositado; lo será al terminar el embargo.
+**Criterio de aceptación:** cada uno con el objeto identificado. **Solución comentada:** el primero, producto; el segundo, identidad pública; el tercero, producto comercial no libro (con su propio GTIN); el seudónimo no es un identificador, sino un nombre.
 
-### 2. Elegir licencia
+### 2. Diagnóstico de lectura fallida
 
-Una autora quiere que su artículo pueda traducirse y usarse en cursos, con atribución, pero teme que alguien venda una traducción mala. ¿Qué licencia le explicas y qué pierde?
+Un código se lee con el teléfono y no con el lector de la librería. Enumera tres causas y la prueba de cada una.
 
-**Criterio:** presenta al menos dos opciones con sus efectos. **Pista:** NC no controla la calidad; limita usos comerciales, incluidos algunos educativos pagados.
+**Criterio:** incluye margen, contraste y tamaño. **Pista:** los teléfonos toleran más defectos que los lectores de caja.
 
-### 3. Sin presupuesto
+### 3. Rediseña
 
-Un equipo no puede pagar ningún cargo y su financiador exige apertura inmediata. Propón dos caminos y sus condiciones.
+Una contracubierta tiene el código rojo sobre fondo crema. Propón una versión corregida y explica por qué.
 
-**Criterio:** cada camino se verifica contra una política concreta, sin copias no autorizadas. **Pista:** revistas diamante, exenciones y acuerdos institucionales.
+**Criterio:** explica el efecto de la luz del lector. **Pista:** piensa qué color «ve» un lector que ilumina en rojo.
 
-### 4. Coherencia de una política
+### 4. Cálculo de márgenes
 
-Escribe la política de acceso abierto de una revista ficticia en doce líneas, con vía, licencia, versiones, plazo, cargos y preservación.
+Con un módulo de 0,33 mm, calcula la zona izquierda (11 módulos) y la derecha (7).
 
-**Criterio:** ningún punto se contradice y se indica fecha de actualización. **Solución comentada:** revisa que la licencia no restrinja un uso que la vía de depósito promete.
+**Criterio:** muestra la multiplicación. **Solución:** 11 × 0,33 = 3,63 mm; 7 × 0,33 = 2,31 mm.
 
-### 5. Material de terceros
+### 5. Homónimos
 
-Un artículo con CC BY incluye un mapa cuyo permiso es solo para esa revista. Redacta la nota que acompañará el mapa.
+Tres autoras ficticias comparten nombre. Diseña las columnas mínimas para no mezclar sus obras.
 
-**Criterio:** dice claramente que el mapa no está cubierto por la licencia. **Pista:** indica la fuente y remite al titular.
+**Criterio:** incluye forma de nombre, identificador, fechas o contexto y lista de obras; no publica datos privados innecesarios. **Pista:** la fecha de nacimiento no es siempre necesaria ni apropiada.
+
+### 6. Decisión con el precio
+
+Tu distribuidor pide o no pide complemento de precio según el país. Escribe la pregunta exacta que le harías.
+
+**Criterio:** la pregunta nombra mercado, moneda, formato y qué hacer ante un cambio de precio.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Creer que vía dorada significa pagar | El nombre se confunde con el precio | Separar dónde se abre de quién paga |
-| Depositar el PDF final sin permiso | No se distinguen versiones | Leer la política y rotular archivos |
-| Elegir revista sin mirar al financiador | Se lee la convocatoria tarde | Cruzar requisitos antes de enviar |
-| Confundir abierto con bueno o malo | Se mezclan acceso y calidad | Evaluarlos por separado |
-| Aplicar licencia a material ajeno | Se cree que cubre todo | Señalar excepciones junto a cada elemento |
-| Citar una política sin fecha | Se asume que no cambia | Anotar fecha y guardar copia |
+| El código no se lee en caja | Falta zona de silencio o es demasiado pequeño | Restaurar márgenes y tamaño; probar impreso |
+| Lee otro número | Se copió un código ajeno | Generar el propio a partir del ISBN verificado |
+| Lectura intermitente | Fondo con imagen o barniz reflectante | Caja blanca mate y contraste alto |
+| Barras borrosas | Imagen de píxeles ampliada | Exportar en vectores |
+| El precio del código quedó viejo | Se imprimió complemento sin pensarlo | Decidir con el canal; usar etiqueta o quitarlo |
+| Obras de dos personas mezcladas | Solo hay nombres, sin identificador | Separar identidades y anotar fuentes |
 
-El más costoso es incumplir una condición de financiación, porque se descubre al rendir cuentas, cuando el contrato ya está firmado. Cinco minutos de lectura antes de elegir revista ahorran meses de negociación. El segundo es la contradicción entre licencia declarada, contrato y metadatos: el lector no sabe qué puede hacer y la revista tampoco sabe qué prometió.
+El más grave es el segundo: un código equivocado hace que el sistema venda un libro por otro, y eso contamina inventarios y cuentas. Se evita con la regla de que nadie pega un código sin escanearlo y comparar el número con la ficha.
 
 ## Autoevaluación
 
-**1. ¿Qué dos cosas incluye el acceso abierto según la declaración de Budapest?**
+**1. ¿Por qué el ISBN sirve como GTIN?**
 
 <details><summary>Respuesta</summary>
 
-Disponibilidad gratuita en internet y permiso para leer, descargar, copiar, distribuir, imprimir, buscar o enlazar el texto, con el derecho de autor orientado a la integridad y el reconocimiento.
+Porque las trece cifras del ISBN pertenecen al espacio de números de producto de GS1 para publicaciones; el código de barras codifica ese mismo número.
 
 </details>
 
-**2. ¿Qué diferencia la vía dorada de la diamante?**
+**2. ¿Qué contiene un código EAN-13 además del número?**
 
 <details><summary>Respuesta</summary>
 
-En ambas la revista está abierta. La dorada describe dónde se abre y a menudo lleva un cargo al autor; la diamante no cobra ni a lectores ni a autores, porque otra entidad sostiene los costos.
+Nada más: codifica los trece dígitos con barras y guardas. Los demás datos, como precio o título, están en los sistemas, salvo el complemento de precio, que es un símbolo aparte.
 
 </details>
 
-**3. ¿Qué es un embargo?**
+**3. ¿Para qué sirve la zona de silencio?**
 
 <details><summary>Respuesta</summary>
 
-Un plazo tras la publicación durante el cual la copia depositada en un repositorio no puede ser pública. Su duración depende de la política de la revista y del financiador.
+Para que el lector reconozca dónde empieza y termina el código. Sin blanco suficiente confunde el fondo con barras y no lee o lee de forma intermitente.
 
 </details>
 
-**4. ¿Puede una revista híbrida incumplir lo que pide un financiador?**
+**4. ¿Por qué un código rojo puede fallar?**
 
 <details><summary>Respuesta</summary>
 
-Sí. Algunos financiadores no cubren o no aceptan el cargo en revistas híbridas, o exigen una licencia que la revista no ofrece. Hay que cruzar ambas políticas.
+Porque muchos lectores iluminan con luz roja y el rojo se comporta como fondo claro, de modo que las barras desaparecen para la máquina.
 
 </details>
 
-**5. ¿Qué permite CC BY y qué exige?**
+**5. ¿ISNI y ORCID son lo mismo?**
 
 <details><summary>Respuesta</summary>
 
-Permite copiar, distribuir y adaptar, incluso con fines comerciales, siempre que se atribuya la autoría y se indique la licencia según sus términos.
+No. Comparten formato y ORCID usa un rango dentro de esa numeración, pero tienen propósitos, gestión y formas de asignación distintos.
 
 </details>
 
-**6. ¿Por qué estar en DOAJ no es el único criterio de calidad?**
+**6. ¿Cómo debe tratarse un seudónimo cuyo vínculo con el nombre civil no quiere publicarse?**
 
 <details><summary>Respuesta</summary>
 
-Porque es una señal de que la revista declara cumplir ciertos criterios de apertura y prácticas, pero no evalúa cada artículo. Y no figurar puede deberse a antigüedad insuficiente.
+Como identidad pública con su propio registro, sin exportar la relación. La relación, si se guarda, debe ser de acceso restringido y conforme a la ley aplicable.
 
 </details>
 
-**7. En el caso de Efraín, ¿qué pregunta era imprescindible hacer al fondo?**
+**7. ¿Qué prueba harías antes de imprimir mil ejemplares?**
 
 <details><summary>Respuesta</summary>
 
-Si admite la vía verde, desde cuándo cuenta el plazo y si exige una licencia. Sin esas respuestas no se puede saber si depositar la versión aceptada cumple.
+Imprimir una muestra en el soporte y acabado finales, escanearla con lectores reales y comparar el número con créditos y ficha; para clientes exigentes, pedir una verificación de calidad.
+
+</details>
+
+**8. ¿Qué identifica un ISNI de una editorial?**
+
+<details><summary>Respuesta</summary>
+
+La identidad pública de la organización, no sus libros. Los libros siguen llevando su propio ISBN y la relación con el sello se declara en los metadatos.
+
+</details>
+
+**9. ¿Qué tres comprobaciones separan un fallo de impresión de uno de registro?**
+
+<details><summary>Respuesta</summary>
+
+Comparar el número bajo las barras con créditos, escanear y comparar con la ficha, y preguntar qué registro asocia el sistema a ese número. Según cuál falle, el problema está en la impresión, en el número o en el registro.
 
 </details>
 
@@ -340,87 +352,77 @@ Si admite la vía verde, desde cuándo cuenta el plazo y si exige una licencia. 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Acceso abierto | open access | Disponibilidad libre de la literatura con permisos de uso. |
-| Vía dorada | gold open access | Versión publicada abierta en la propia revista. |
-| Vía verde | green open access | Copia depositada en un repositorio según la política. |
-| Vía diamante | diamond open access | Revista abierta sin cargos para lectores ni autores. |
-| Revista híbrida | hybrid journal | Revista de suscripción que abre artículos pagados. |
-| Cargo por publicar | article processing charge | Pago asociado a la publicación abierta de un artículo. |
-| Embargo | embargo | Plazo antes de que una copia depositada sea pública. |
-| Retención de derechos | rights retention | Licencia que el autor aplica antes de firmar con la editorial. |
-| Exención | waiver | Dispensa total o parcial de un cargo. |
+| ISNI | International Standard Name Identifier | Identificador de identidades públicas de personas y organizaciones. |
+| GTIN | Global Trade Item Number | Número de identificación comercial de un artículo. |
+| EAN-13 | European Article Number | Símbolo de barras que codifica un número de trece dígitos. |
+| Módulo | module | Unidad mínima de ancho del símbolo. |
+| Zona de silencio | quiet zone | Blanco obligatorio a los lados del código. |
+| Magnificación | magnification | Escalado del símbolo respecto del tamaño nominal. |
+| Complemento de precio | price add-on | Símbolo de cinco dígitos junto al principal, de uso variable. |
+| Seudónimo | pseudonym | Nombre distinto del civil con el que alguien publica. |
+| Identidad pública | public identity | Forma bajo la que una persona o entidad es conocida en lo creativo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `analisis-oa.md`: un análisis de la política de acceso abierto de una revista con vías, licencia y costos, y con lo que queda por verificar.
+El artefacto es un código de barras generado y comprobado para un ISBN, con una nota sobre su zona de silencio.
 
 Lista de verificación:
 
-- El texto relevante de la política está citado brevemente y fechado.
-- La vía está identificada y justificada.
-- Se indica qué versión puede depositarse, dónde y cuándo.
-- La licencia se explica en términos de lo que permite y exige.
-- Los costos y exenciones se describen sin cifras inventadas.
-- Se cruza con un financiador o se declara que no existe.
-- Las preguntas pendientes están escritas.
+- El ISBN se verificó a mano.
+- El código está en formato vectorial o de resolución suficiente.
+- Se midieron márgenes y tamaño.
+- Se probó impreso y el número leído coincide.
+- La nota explica qué es la zona de silencio y cómo se comprobó.
+- Los números usados están marcados como ficticios y no se publican como reales.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Vía y versión | Confundidas | Correctas y justificadas | Incluye plazos y repositorios |
-| Licencia | Solo el nombre | Permisos y condiciones | Señala excepciones y efectos |
-| Verificación | Sin fecha | Fecha y fuente | Copia guardada y plan de revisión |
-| Compatibilidad | Ausente | Cruzada con la ayuda | Plan de cumplimiento |
+| Número | Sin comprobar | Control verificado | Compara además créditos y ficha |
+| Símbolo | No se lee | Se lee impreso | Documenta margen, tamaño y contraste |
+| Distinción | Mezcla producto y persona | Los separa | Añade obra y relaciones entre ellos |
 
 ## Límites
 
-Esta clase no asesora sobre contratos ni sobre la ley aplicable a una licencia o cesión; para casos concretos, consulta a un profesional. Las políticas de revistas, editoriales, financiadores y directorios cambian con frecuencia: verifica vigencia antes de decidir.
+No cubre la codificación barra por barra ni la certificación de calidad industrial, que requiere equipos y normas específicas. Las exigencias de tamaño, acabado o complemento de precio de distribuidores y países varían y deben verificarse vigentes. Los procedimientos para obtener ISNI o GTIN de otros artículos dependen de las agencias correspondientes.
 
-No se dan cifras de cargos ni porcentajes de difusión, que varían y necesitan fuentes actualizadas. Tampoco se analizan los acuerdos con consorcios de ningún país.
+Sobre datos personales: identificar personas implica decisiones que dependen de la ley aplicable; esto no es asesoría legal. Sobre IA: no pidas a un asistente que «genere» un número o un código para producción; puede inventar. Úsalo, si acaso, para revisar una lista de comprobación y declara el uso. Sobre accesibilidad: el número legible bajo las barras permite teclearlo si el lector falla o si alguien no puede usar la cámara; consérvalo.
 
-Accesibilidad: un texto abierto que no se puede leer con un lector de pantalla no está abierto para todas las personas; publicar en formatos estructurados ayuda. Inteligencia artificial: algunas personas usan herramientas para resumir políticas; pueden equivocarse en condiciones decisivas, así que comprueba cada afirmación en la fuente. Ética: el acceso abierto no autoriza a publicar datos personales sin protección.
+### ¿Puedo reducir el código para que quepa en un lomo?
 
-### ¿La licencia cambia la forma de citar?
+En general no conviene. Busca otro lugar en la contracubierta. El lomo es estrecho y curvo, y un código reducido o torcido suele fallar.
 
-No sustituye a la cita académica. Cuando usas una idea, citas el trabajo como en cualquier caso. Cuando además reutilizas material bajo licencia, por ejemplo una figura, indicas también la autoría, la fuente, la licencia y si la modificaste. Son dos obligaciones distintas, una de integridad y otra del permiso, y conviene cumplir ambas en la misma nota. Si adaptas la figura, dilo con palabras claras, como «adaptada de», para que nadie atribuya tus cambios al autor original.
+### ¿Necesito ISNI para publicar?
 
-### ¿Qué hago si la política de la revista no menciona repositorios?
+No es un requisito general para publicar. Ayuda a reconocer identidades y algunos sistemas lo usan; decide según tu contexto.
 
-No lo interpretes como permiso ni como prohibición. Escribe a la revista y pide una respuesta por escrito que indique versión, plazo y condiciones. Guarda el correo junto a tu contrato. Si no contestan, revisa lo que dice el acuerdo de publicación sobre los derechos que cedes y los que conservas, y consulta en tu biblioteca.
+### ¿Y si mi librería no lee el código pero mi teléfono sí?
 
-### ¿Un artículo en abierto deja de tener autor?
+No concluyas que el problema es de su equipo. El teléfono tolera defectos que un lector de caja rechaza. Mide los márgenes, comprueba el tamaño y el contraste del ejemplar real y pide, si puedes, que lo prueben con otro lector. Con esas tres cosas en la mano podrás decir a tu imprenta o a tu diseñadora qué hay que corregir, en lugar de repetir que «en mi teléfono funciona». Anota además el modelo de lector si la librería lo conoce, porque un equipo antiguo puede requerir condiciones más estrictas.
 
-No. La apertura regula quién puede leer y reutilizar, no quién lo escribió. La atribución sigue siendo obligatoria con una licencia CC, y la autoría y la responsabilidad permanecen. Si más tarde se descubre un error, quienes firman siguen debiendo responder por él y colaborar en la corrección, esté abierto el texto o no.
-
-### ¿Puedo compartir mi propio artículo en una red académica?
-
-Depende del acuerdo que firmaste y de la versión. Las redes académicas no son repositorios institucionales, y algunas políticas las excluyen. Lee antes de subir.
-
-### ¿Pierdo el control de mi obra con CC BY?
-
-Concedes permisos amplios por adelantado y no puedes retirarlos a quien ya actuó conforme a la licencia. Sigues pudiendo exigir la atribución y el respeto a las condiciones. El efecto exacto depende de la ley aplicable.
+Si el ejemplar cumple todo y solo ese lector falla, guarda el resultado de tu prueba y pide al establecimiento que revise su configuración. Un informe escrito, con fecha y fotografía, evita que la misma discusión se repita en la próxima entrega y da a la librera algo concreto que revisar y corregir.
 
 ## Fuentes
 
-- Budapest Open Access Initiative, declaración del 14 de febrero de 2002. Qué respalda: la definición de acceso abierto y las dos estrategias (oficial, consultada el 2026-12-26).
-- Creative Commons, página sobre las licencias CC. Qué respalda: las condiciones de las seis licencias (oficial, consultada el 2026-12-26).
-- cOAlition S, *Rights Retention Strategy*. Qué respalda: la exigencia de licencia abierta sin embargo para sus financiados (oficial, consultada el 2026-12-26).
-- Directory of Open Access Journals, *Guide to applying*. Qué respalda: los criterios de inclusión de revistas abiertas, sujetos a cambio (sugerida, no consultada en esta versión).
-- Peter Suber, *Open Access*, 2012. Qué respalda: la explicación general de vías y licencias (sugerida, no consultada en esta versión).
-- UNESCO, *Recomendación sobre la Ciencia Abierta*, 2021. Qué respalda: la relación entre acceso abierto y ciencia abierta (sugerida, no consultada en esta versión).
+- GS1, *GS1 General Specifications*. Qué respalda: GTIN, símbolos EAN, zonas de silencio y magnificación (sugerida, no consultada en esta versión; los valores de márgenes se contrastaron con documentos de cambios de GS1 el 2026-12-26).
+- International Organization for Standardization, ISO 27729, International Standard Name Identifier (ISNI). Qué respalda: el alcance del ISNI (sugerida, no consultada en esta versión).
+- ISNI International Agency, documentación sobre identidades públicas. Qué respalda: asignación y uso (sugerida, no consultada en esta versión).
+- ISO/IEC 15420, especificación de la simbología EAN/UPC. Qué respalda: estructura del símbolo (sugerida, no consultada en esta versión).
+- ISO/IEC 15416, verificación de la calidad de impresión de códigos lineales. Qué respalda: la evaluación de calidad del código (sugerida, no consultada en esta versión).
+- International ISBN Agency, *ISBN Users' Manual*. Qué respalda: la relación entre ISBN y código de barras (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El análisis de esta clase se completa con Derechos de autor y licencias Creative Commons en ciencia, que profundiza cesiones y licencias; Repositorios institucionales, donde practicarás el depósito; y Preprints y ciencia abierta, sobre las versiones previas. La integridad de las revistas que cobran se trata en Integridad: plagio, fabricación y revistas depredadoras.
+Se relaciona con ISBN: estructura, asignación y errores, que da el número, y con Datos de autoridad y control de nombres, donde la identidad de persona se gestiona en detalle. El código reaparece en Metadatos para librerías y distribuidores.
 
-El siguiente paso es Editorial universitaria y de investigación. Verás una institución que publica con criterios académicos y debe decidir cuánto abrir de su catálogo sin quebrar su presupuesto, una tensión que ya conoces. Guarda `analisis-oa.md`: volverás a él cuando armes el dossier del proyecto final.
+El siguiente paso es Clasificaciones temáticas: BISAC, Thema, CDU, Dewey. Ya sabes nombrar sin ambigüedad el producto y a la persona; ahora toca decir de qué trata el libro en un idioma que los sistemas compartan.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.03](../../28/03/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.05 →](../../28/05/README.md)**
+**[← Clase 28.03](../../28/03/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.05 →](../../28/05/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

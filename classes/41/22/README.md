@@ -1,416 +1,426 @@
 <div align="center">
 
-# 📗 Clase 41.22 — Futuro del libro: escenarios
+# 📗 Clase 41.22 — Marketing de poesía y nichos
 
-**Bloque 41 · Historia del libro y de la edición · clase 22 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 22 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.21](../../41/21/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.01 (otro bloque) →](../../42/01/README.md)**
+**[← Clase 41.21](../../41/21/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.23 →](../../41/23/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-Has recorrido el bloque entero: tablillas, rollos y códices; papel e imprenta; Manuzio, la Reforma y América; industrialización, colecciones, grandes casas y bolsillo; edición independiente, digital y autopublicación; censura, bibliotecas y derechos. Ahora usas ese recorrido para pensar lo que viene. No para adivinarlo.
+De Poesía y antipoesía traes la conciencia de que un poema vive en la voz y en la página, y de que sus lectores se forman en tradiciones distintas. De Comunidad de lectores y clubes, la diferencia entre audiencia y comunidad. De Presentaciones y eventos, el guion de un acto. De Alianzas con librerías y bibliotecas, las condiciones de un depósito.
 
-El caso conductor es ficticio. Paula Sotomayor, correctora independiente, debe decidir en los próximos dos años si se especializa en textos de ficción, en materiales educativos accesibles o en la revisión de contenidos generados con ayuda de inteligencia artificial. Un colega le dice que «en cinco años no habrá correctores». Otro, que «el papel y el oficio nunca cambian». Paula necesita algo más útil que dos certezas.
+El caso es inventado. Víctor Ortiz publica su segundo poemario, *Inventario de azoteas*, en una editorial diminuta, con una tirada de doscientos ejemplares. Ha visto la campaña de una novela de gran éxito y quiere lo mismo: cuenta atrás, vídeo con música épica, anuncios en tres redes y «el libro que todos estarán leyendo». Sus lectores reales son, por ahora, la gente de dos talleres, el público de un recital mensual y unas ochenta personas que le escriben. Te pide ayuda con el plan.
 
-Producirás `escenarios-libro.md`: tres escenarios con supuestos, señales observables, riesgos y oportunidades para un oficio editorial.
+Vas a producir `mapa-circuito.md`, con diez espacios de difusión de tu nicho, y `plan-anual-presencia.md`, con un calendario de un año, sus costes en dinero y horas, y la forma de medir.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir profecía, pronóstico y escenario.
-2. Identificar fuerzas de cambio y clasificarlas según cuánto se sabe de ellas.
-3. Construir escenarios coherentes a partir de incertidumbres elegidas.
-4. Definir señales observables y fechas de revisión.
-5. Derivar riesgos, oportunidades y decisiones robustas para un oficio.
-6. Aprovechar la historia del libro sin convertirla en una ley del futuro.
+1. Describir un nicho por sus lugares, sus personas y sus costumbres, no solo por el género.
+2. Levantar un mapa de espacios de difusión con datos comprobados.
+3. Preparar una lectura en voz alta pensada para quien escucha.
+4. Comparar venta en recital, suscripción y librería especializada con sus obligaciones.
+5. Definir medidas adecuadas a cifras pequeñas: continuidad, invitaciones y relación.
+6. Explicar por qué las estrategias de grandes lanzamientos suelen fallar aquí.
 
 ## Por qué importa
 
-Elegir qué aprender, qué invertir o qué publicar siempre implica suponer algo sobre el futuro. Si el supuesto queda escondido, no puedes revisarlo. Si lo escribes, puedes cambiar de rumbo cuando los hechos lo desmientan.
+Hay muchos libros cuyos lectores no son multitud: poesía, teatro, ensayo muy especializado, historia local, narrativa experimental, géneros en lenguas minorizadas, obras sobre oficios o aficiones precisas. No son libros fracasados; tienen otra escala. Si se miden con la vara de un superventas, siempre parecerán un desastre, y si se promueven como uno, se gasta lo que no hay en personas que no van a leerlos.
 
-La historia del bloque enseña humildad. Muchos anuncios sobre el fin de algo fallaron, y también muchos cambios que parecían pequeños transformaron oficios enteros. No te dice qué pasará. Te dice qué mirar.
+La escala pequeña tiene además una ventaja: es posible conocer a la gente. Quien organiza un ciclo, quien edita una revista, quien tiene la librería donde se presentan los poemarios. Esa red sostiene libros durante años, y se cuida o se rompe con gestos concretos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Fuerzas | Cambios que empujan en una dirección | Orientan qué observar |
-| Incertidumbre | Lo que no se puede resolver hoy | Define la diferencia entre escenarios |
-| Supuestos | Lo que damos por cierto | Si caen, cae la conclusión |
-| Señales | Hechos observables con fecha | Permiten corregir a tiempo |
-| Decisión robusta | Sirve en varios mundos | Reduce el riesgo de apostar todo |
+| Nicho | Público reducido con intereses compartidos | Pide precisión, no volumen |
+| Circuito | Lugares y personas por donde circula la obra | Es el verdadero canal |
+| Recital | Lectura en voz alta ante público | Acerca la obra y permite vender |
+| Revista | Publicación que da a conocer textos | Construye lectores antes del libro |
+| Suscripción | Pago anticipado por entregas | Financia y obliga a cumplir |
+| Reciprocidad | Dar además de pedir | Mantiene viva la red |
 
 ## La idea, paso a paso
 
-### Tres maneras de hablar del futuro
+### Qué es un nicho
 
-Una **profecía** afirma: «el libro en papel desaparecerá». No dice de qué depende ni qué la refutaría. Un **pronóstico** estima un resultado con datos y un margen: «con esta tendencia y estos supuestos, las ventas de tal formato estarían en cierto rango el año siguiente». Un **escenario** describe un mundo posible y coherente: «si las tiendas concentran aún más la venta y la lectura se fragmenta, entonces…».
+Un **nicho** es un conjunto reducido de lectores que comparten un interés lo bastante preciso como para buscar cosas concretas y reconocerse entre sí. «Gente que lee poesía» sigue siendo amplio. «Lectoras de poesía urbana que acuden a recitales del sur de la ciudad y siguen revistas en línea» ya es un lugar al que se puede llegar.
 
-![Comparación entre profecía sin condiciones, pronóstico con margen y escenario condicional con señales](../../../assets/diagramas/clases/41-22-3.svg)
+Lo que define un nicho son sus costumbres: dónde se entera, cómo compra, qué considera buena educación, qué le molesta. En muchos círculos poéticos se regala y se intercambia; en otros, el respeto consiste en comprar. En unos se valora la lectura escénica; en otros, la sobriedad. No hay una sola poesía ni un solo público.
 
-La comparación ordena por cuánto dice cada forma sobre sus condiciones. Sostiene que un escenario no es un pronóstico: no le asignas necesariamente probabilidad, sino que lo usas para preparar decisiones. Deja de valer si el escenario se presenta como anuncio; entonces se ha convertido en profecía disfrazada.
+El contraejemplo es tratar el nicho como un pequeño mercado de masas: mismo mensaje, mismas urgencias, menos dinero. No funciona, porque la confianza en estos círculos se gana participando.
 
-### Qué enseñan los anuncios que fallaron
+### Por qué el gran lanzamiento falla aquí
 
-El bloque trae ejemplos de cambios sobre los que se exageró y de convivencia prolongada. Con la llegada del libro electrónico hubo anuncios de desaparición rápida del papel que no se cumplieron. Con la imprenta, los manuscritos siguieron circulando mucho tiempo. Antes de eso, el códice tardó en desplazar al rollo.
+El lanzamiento de masas se basa en tres supuestos. El primero: hay muchísimas personas que podrían comprar y basta con que se enteren. El segundo: la novedad dura poco y hay que concentrarlo todo en unas semanas. El tercero: repetir el mensaje en muchos sitios aumenta las ventas en una proporción que compensa el gasto.
 
-No concluyas «nada cambia». El códice acabó imponiéndose y la imprenta transformó la economía del texto. La lección es doble: los cambios grandes existen, suelen tardar más de lo anunciado en algunos lugares y antes de lo previsto en otros, y rara vez borran de una vez lo anterior.
+En un nicho los tres suelen ser falsos. Las personas interesadas son pocas, y gran parte se entera por otras personas. Un poemario no caduca en un mes: se lee cuando alguien lo recomienda, a veces años después. Y el mensaje repetido llega una y otra vez a la misma gente, que se cansa, o a gente que nunca lo compraría.
 
-Tampoco hagas de esa lección una ley. Las tecnologías digitales pueden difundirse con rapidez que no tiene equivalente exacto en otras épocas. La historia sirve de repertorio de mecanismos, no de calendario.
+Hay además un coste de tono. La cuenta atrás y el superlativo, habituales en ciertos lanzamientos, pueden leerse en un círculo poético como impostura. El daño no se ve en la contabilidad, sino en las invitaciones que dejan de llegar.
 
-### Las fuerzas de cambio
+No significa que nada del marketing general sirva. Sirven el público concreto, los textos claros, el calendario, la cuenta del margen y la medición. Cambian las proporciones: menos dinero y más presencia, menos urgencia y más constancia, menos alcance y más relación.
 
-Para pensar el futuro del libro, agrupa las fuerzas. **Soportes**: pantallas, audio, impresión bajo demanda. **Hábitos**: cuánto, cómo y cuándo se lee; competencia por el tiempo. **Inteligencia artificial**: generación y edición de texto, traducción, voz, búsqueda. **Distribución**: concentración de tiendas, venta directa, bibliotecas, suscripciones. **Regulación**: derechos, accesibilidad, competencia, contenidos. **Economía y ambiente**: precio del papel, energía, ingresos de las personas, costos del transporte.
+### Conocer al lector preguntando
 
-Para cada fuerza anota qué se sabe y qué no. «Se venden audiolibros» puede documentarse en un mercado; «el audio reemplazará la lectura» es una extrapolación. Esa separación evita que un gráfico con tres puntos se vuelva destino.
+Con ochenta personas que escriben, no necesitas suponer. Pregunta a diez cómo te encontraron, qué otra cosa leyeron este año, dónde compran, si acuden a lecturas y qué les impide hacerlo. Diez respuestas no son una estadística, y aun así suelen corregir ideas equivocadas.
 
-### Constantes, tendencias e incertidumbres
+Víctor creía que su público seguía una red concreta. De diez personas, siete habían llegado por una lectura o porque alguien les pasó un poema, y varias no usaban esa red. Dos dijeron que no iban a recitales porque terminaban tarde y no había transporte. De ahí salió una decisión que ningún anuncio habría sugerido: programar una lectura a mediodía de domingo.
 
-Clasifica las fuerzas en tres tipos. Las **relativamente constantes** durante tu horizonte: la necesidad de entender textos o de que alguien responda por lo publicado. Las **tendencias** con dirección visible, como el peso de la venta en línea en muchos mercados. Las **incertidumbres críticas**: cosas de gran efecto cuyo resultado no puedes saber hoy, como qué trato legal tendrá el entrenamiento de modelos con obras protegidas o cuánto aceptarán los lectores textos sin autoría humana clara.
+Pregunta con permiso, sin insistir y sin convertir la charla en venta. Anota las respuestas sin nombres si no los necesitas.
 
-Los escenarios se distinguen por las incertidumbres, no por las tendencias. Si en los tres mundos hay venta en línea, eso es contexto.
+### El mapa del circuito
 
-### Construir los escenarios
+Un **circuito** es la red de espacios por donde circula la obra. Para levantarlo, enumera recitales y ciclos, talleres, revistas impresas y en línea, programas de radio o pódcast, librerías especializadas o con sección cuidada, bibliotecas con clubes, ferias de editoriales independientes, festivales, centros culturales, asociaciones y colectivos.
 
-![Secuencia de seis pasos para construir escenarios: pregunta, fuerzas, incertidumbres, relatos, señales y revisión](../../../assets/diagramas/clases/41-22-1.svg)
+Para cada espacio anota: quién lo lleva, con qué frecuencia, qué publica o programa, cómo se propone, plazos, si paga o cobra y qué cuidados pide. Comprueba que sigue activo; en los nichos las iniciativas nacen y se apagan con las personas.
 
-La secuencia muestra un método sencillo, inspirado en la práctica de planificación por escenarios que se difundió en el siglo XX, asociada en parte a la empresa Shell. Sostiene que el trabajo está antes de escribir los relatos: fijar la pregunta y elegir las incertidumbres. No garantiza acierto; sirve para que las decisiones sean conscientes.
+![Cuatro capas anidadas de un circuito de poesía: el núcleo de quienes ya siguen al autor, la red de talleres y revistas, los espacios del género y el público general](../../../assets/diagramas/clases/41-22-1.svg)
 
-Empieza por la **pregunta**: «¿Qué necesitará de mí el sector editorial en Chile hacia tal año?» es distinta de «¿Cómo será el libro?». Elige un horizonte que puedas revisar, por ejemplo tres a cinco años. Luego elige dos incertidumbres independientes y de peso y combínalas.
+Las capas ordenan el circuito desde quienes ya escuchan hasta quienes llegan por azar. La conclusión es que el esfuerzo empieza por dentro: sin un núcleo atendido, las capas de fuera no se sostienen. El límite es que no hay paredes; una persona que entra por una fiesta del barrio puede convertirse en la más fiel.
 
-### Un ejemplo de dos ejes
+### Cómo proponer a quien programa
 
-Toma dos incertidumbres. La primera: si la lectura tiende a **concentrarse** en obras largas valoradas, o a **fragmentarse** en piezas breves. La segunda: si la distribución queda en **pocas plataformas** o se reparte en **muchos canales**.
+Quien organiza un ciclo o dirige una revista recibe propuestas de muchas personas y suele trabajar gratis o casi. Tu mensaje debe ahorrarle tiempo: quién eres en una línea, qué propones, dos o tres poemas o un enlace, cuánto dura, qué necesitas y en qué fechas puedes. Menciona por qué ese espacio y no otro, con un detalle verdadero.
 
-![Cuatro cuadrantes que cruzan lectura concentrada o fragmentada con distribución en pocas plataformas o en muchos canales](../../../assets/diagramas/clases/41-22-2.svg)
+> «Hola. He escuchado las dos últimas sesiones del ciclo y me gustó que dejéis conversación al final. Escribo poemas sobre un barrio en derribo; te copio dos. Podría hacer quince minutos en una lectura compartida, con una vecina que escribe sobre lo mismo. Me vienen bien los jueves de otoño. Si no encaja, seguiré yendo.»
 
-Los cuatro cuadrantes son mundos posibles, no predicciones. Permiten ver que el mismo oficio tendría tareas distintas en cada uno: en el primero, revisar catálogos premium y cuidar la voz; en el último, editar formas breves para comunidades. Dejan de ser útiles si los ejes no son independientes o si todos se escriben para concluir lo mismo.
+La última frase importa: separa tu presencia como oyente de la respuesta. Si no contestan, un recordatorio pasado un tiempo razonable es suficiente. Si dicen que sí, confirma por escrito fecha, duración, condiciones y si habrá venta. Y si no puedes asistir, avisa con antelación y propón, si te lo piden, a otra persona.
 
-### Elegir bien las incertidumbres
+### El posicionamiento en poquísimas palabras
 
-La elección de los dos ejes decide la calidad de todo lo demás. Un buen eje cumple tres condiciones. Su resultado **importa** mucho para la pregunta. No puedes **saberlo** hoy. Y es **independiente** del otro: saber cómo se resuelve uno no te dice casi nada sobre el otro.
+Un poemario también necesita decir qué es. No una lista de temas universales como «el amor, la muerte y el tiempo», que sirve para casi cualquiera, sino lo que este libro hace: «poemas breves escritos desde las azoteas de un barrio que están derribando; hablan de ropa tendida, antenas y vecinos que se van».
 
-Haz una lista larga y puntúa cada fuerza en dos escalas, efecto y desconocimiento, con una nota breve que justifique cada puntaje. Las que quedan altas en ambas son candidatas. Las de efecto alto y resultado casi seguro van al contexto común. Las de resultado incierto y efecto pequeño pueden ignorarse por ahora.
+Esa descripción ayuda a quien programa a saber dónde encajas y a quien lee a decidir. Acompáñala de dos o tres poemas completos, elegidos porque se entienden solos. En poesía, la muestra es el mejor texto de venta que existe.
 
-Comprueba la independencia imaginando las cuatro combinaciones. Si una es imposible o absurda, los ejes están enredados. Por ejemplo, «más autopublicación» y «más oferta de libros» caminan juntas, de modo que no sirven como ejes separados. «Cuánto se paga la revisión humana» y «cuánto crece la demanda de accesibilidad» pueden moverse cada una por su lado, aunque conviene vigilar que no se influyan demasiado.
+Si usas comparaciones con otros autores, que sean modestas y ciertas. Presentarse como «la nueva voz de la generación» invita a la burla y no informa.
 
-No te preocupes si la elección parece discutible. Lo es. Escribe por qué escogiste esos ejes y qué descartaste, para que otra persona pueda proponer otros y comparar. La discusión sobre los ejes suele enseñar más que los relatos terminados, porque obliga a decir en voz alta qué creemos que está en juego.
+### Antes del libro: revistas y antologías
 
-### Cuándo dejar de planificar
+Muchos lectores conocen a un poeta por un poema suelto. Publicar en revistas, antologías o espacios en línea construye ese conocimiento antes y después del libro. Cada publicación tiene bases: inédito o no, extensión, plazos, derechos que conserva y si permite reproducir luego el texto en un libro.
 
-Los escenarios pueden convertirse en una forma elegante de no decidir. Si llevas semanas ajustando relatos sin probar nada, para. El propósito es actuar con los ojos abiertos, y la información nueva llega sobre todo de hacer: ofrecer un servicio, publicar un capítulo, preguntar a un cliente.
+Guarda un registro de dónde apareció cada poema y bajo qué condiciones. Al preparar el poemario, incluye una nota de agradecimiento a esas publicaciones cuando corresponda. Y no envíes el mismo texto a varias a la vez si lo prohíben.
 
-Pon un límite al trabajo de análisis, por ejemplo una semana para una primera versión, y reserva lo demás para experimentos. Un escenario imperfecto con señales y fecha de revisión sirve más que uno exhaustivo que nunca se vuelve a mirar. Cuando la realidad lo contradiga, habrás aprendido algo que ninguna hora adicional de escritura te habría dado.
+### El libro que se termina de leer despacio
 
-Tampoco los uses para cargar con la incertidumbre a solas. Conversa con colegas, asociaciones y lectores: muchos cambios se enfrentan mejor colectivamente, con acuerdos sobre condiciones, formación compartida o defensa de criterios mínimos.
+El ritmo de venta de un poemario suele ser distinto del de una novela de temporada. Puede moverse poco cada mes durante años. Eso cambia decisiones: la tirada inicial conviene que sea prudente, con posibilidad de reimprimir; la ficha debe seguir siendo cierta dentro de cinco años; y la comunicación no necesita agotar todo en la primera semana.
 
-### Escribir un relato coherente
+También cambia el calendario. Un libro de nicho admite varias «salidas»: la presentación en tu ciudad, otra en una ciudad donde viven lectores, la feria de primavera, una lectura ligada a una fecha del tema, una edición sonora. Cada una es una ocasión real para quien no estuvo en la anterior.
 
-Un escenario bien escrito tiene un nombre, una lista de supuestos, una historia breve de causas y efectos, quién gana y quién pierde, y qué cambia en el oficio elegido. No debe ser utopía ni catástrofe de una sola nota. En los mundos buenos hay costos; en los difíciles, oportunidades.
+Lo que no conviene es llamar novedad a lo que no lo es. Se puede decir con naturalidad: «hace un año publiqué este libro y el jueves leo de él en la biblioteca».
 
-**Ejemplo breve, inventado.** «Nicho fiel»: las grandes tiendas concentran los superventas, pero crecen librerías con clubes y editoriales que venden directo a comunidades. Los lectores pagan por ediciones cuidadas de temas concretos. Gana quien conoce su público; pierde quien depende de ventas masivas de novedades genéricas. Una correctora con especialización temática tiene ventaja.
+Calcula la tirada con lo que sabes, no con lo que deseas. Si en el primer año esperas colocar alrededor de cien ejemplares según tus actos previstos, imprimir mil por un precio unitario menor inmoviliza dinero y espacio. La cifra barata por unidad puede salir cara en total.
 
-### La inteligencia artificial como fuerza
+### La lectura en voz alta
 
-La generación automática de texto e imágenes afecta a escritura, traducción, corrección, diseño, narración de audio y búsqueda. Su efecto no está decidido. Puede abaratar borradores y aumentar el volumen de publicaciones, lo que volvería más valioso elegir y verificar; puede reducir encargos de ciertas tareas; puede crear nuevas, como revisar datos inventados o coherencia de obras asistidas.
+El recital es el centro de muchos circuitos. Leer bien no es actuar de forma grandilocuente; es permitir que se oiga. Algunas reglas útiles: elige menos poemas de los que caben, ordénalos con un arco, alterna densos y ligeros, di una frase antes solo cuando abra la puerta y no cuando explique el poema, respeta el tiempo asignado, mira a la sala y prueba el micrófono.
 
-Separa capacidad de adopción. Que una herramienta pueda hacer algo no dice cuántas empresas lo usarán, con qué calidad, con qué permiso ni con qué aceptación del lector. Las reglas de declaración de contenido generado cambian entre plataformas; no las des por fijas. La IA no es fuente primaria: verifica lo que produce.
+El tiempo importa más de lo que parece. Si te dan diez minutos en una lectura compartida y usas dieciocho, se lo quitas a otra persona, y eso se recuerda. Ensaya con reloj.
 
-### Lectura y hábitos
+Piensa en quien escucha sin el texto delante. Un poema con referencias visuales, tipografía significativa o notas puede necesitar otra selección o una hoja impresa. Ofrece copias en letra grande y, si hay recursos, interpretación en lengua de signos o texto proyectado.
 
-Las preguntas sobre si se lee más o menos requieren precisar qué se cuenta: libros, horas, textos en pantalla, audio. Las encuestas usan métodos distintos y no siempre se comparan. Si quieres apoyarte en una, anota quién la hizo, año, muestra y preguntas.
+Termina diciendo con sencillez que el libro está disponible, dónde y a qué precio. Una vez. La mesa hará el resto.
 
-Un escenario puede suponer lectura fragmentada sin afirmar que la gente «ya no lee». Declara el supuesto y la señal que lo confirmaría: por ejemplo, cambios en el tiempo de lectura de libros en una encuesta repetida con el mismo método.
+### Recitales compartidos
 
-### Distribución, economía y regulación
+Organizar o participar en una lectura con dos o tres autores reparte el trabajo y mezcla públicos. Acordad de antemano orden, duración, quién convoca, qué pasa con la sala, quién vende los libros de quién y cómo se rinden cuentas. Si hay entrada o gorra, se dice antes cómo se reparte.
 
-La concentración de la venta y los algoritmos de recomendación pueden limitar la visibilidad de lo pequeño; la impresión bajo demanda y la venta directa abren salidas. El precio del papel, la energía y el transporte pueden cambiar tirajes. Las leyes de accesibilidad exigen archivos mejor hechos; los debates sobre derechos e inteligencia artificial pueden redefinir permisos y pagos.
+La mejor forma de pertenecer a un circuito es programar a otros. Quien solo aparece para leer lo suyo agota el interés; quien pone las sillas, invita a una autora nueva y escribe dos líneas sobre el libro de un compañero construye la red que después le leerá.
 
-No asignes a una ley que no conoces un efecto que solo supones. Escribe: «si se exige tal cosa, entonces…». Y consulta la norma vigente antes de decidir.
+### El audio y la palabra grabada
 
-### Señales observables
+Muchos poemas ganan escuchados. Una grabación breve permite que alguien lejano conozca la voz y que quien no puede leer con facilidad acceda a la obra. No hace falta un estudio: un cuarto sin eco, un micrófono decente y varias tomas suelen bastar.
 
-Una **señal** es un hecho que puedes comprobar y que acerca o aleja un escenario: una norma aprobada, un cambio de condiciones de una tienda, la proporción de encargos que recibes de cierto tipo, el número de librerías en tu ciudad, el precio de imprimir. Define fuente, frecuencia y umbral.
+Acompaña cada audio con su texto. Si grabas en una lectura, pide permiso a quienes aparezcan y avisa al público. La música de fondo necesita derechos; que sea corta o que la tocara un amigo no los elimina. Y comprueba tu contrato: el derecho a hacer un audiolibro o a difundir grabaciones puede estar cedido a la editorial.
 
-«La IA avanza» no es señal. «En seis meses, dos de mis cinco clientes piden revisar borradores generados y pagan menos por página» sí lo es, aunque sea local. Una sola observación no prueba una tendencia; úsala para mirar más.
+Decide dónde vivirán los audios. Una plataforma ajena puede cerrar o cambiar sus condiciones, así que conserva los originales y una lista en tu propia web.
 
-### Decisiones robustas y opciones
+### Formatos pequeños
 
-Una **decisión robusta** sirve en varios escenarios: mejorar la verificación de datos, aprender accesibilidad, cuidar la relación con clientes, documentar procesos. Una **apuesta** sirve sobre todo en uno: invertir fuerte en una sola herramienta o formato. Las apuestas no son malas; convienen con conciencia del riesgo y con un límite de pérdida.
+Además del libro hay plaquettes, pliegos, tarjetas con un poema, carteles, grabaciones de audio. Son baratos y circulan de mano en mano. Cada uno necesita su cuenta: coste, tirada, precio o gratuidad, tiempo de confección. Una plaquette cosida a mano puede ser hermosa y costar tres horas por cada veinte ejemplares.
 
-Busca **opciones**: pequeños experimentos que puedas ampliar o abandonar. Un curso corto, un proyecto piloto, un cliente nuevo. Dan información y no comprometen todo.
+Cuida los derechos. Si el libro está en una editorial, pregunta qué poemas puedes difundir por tu cuenta. Si ilustras el pliego con la obra de otra persona, necesitas su permiso.
 
-### Aprender del pasado con un método
+### Vender: recital, suscripción y librería
 
-Para sacar algo útil de la historia sin convertirla en oráculo, haz cuatro preguntas ante cualquier cambio anterior. **¿Qué se abarató?** La copia, la impresión, el transporte, la entrada al mercado. **¿Quién ganó control?** El impresor, el editor, el Estado, la tienda. **¿Qué oficio se transformó?** El copista, el cajista, el librero. **¿Qué se conservó?** El manuscrito, la lectura en voz alta, el papel.
+![Comparación entre venta en recitales, suscripción por correo y venta en librería especializada](../../../assets/diagramas/clases/41-22-3.svg)
 
-Aplica las preguntas a la imprenta y a la venta en línea y verás parecidos y diferencias. En ambas se abarató llegar a más lectores y aparecieron intermediarios nuevos. Pero la imprenta requería un taller y capital visible, mientras que hoy un archivo se publica desde una casa y las reglas las fija un servicio que puede cambiarlas en una tarde. La analogía ilumina una parte y oculta otra.
+La comparación muestra tres vías con repartos y obligaciones distintos. Sostiene que ninguna basta sola: el recital depende de que haya actos, la suscripción de que cumplas y la librería de que alguien reponga. No indica cuál rinde más, porque depende de tu circuito.
 
-Cuando uses un ejemplo histórico en tu escenario, escribe la frase completa: «Ocurrió tal cosa en tal contexto; se parece en esto; se diferencia en aquello». Si no puedes escribir la tercera parte, la comparación está adornando tu argumento en vez de sostenerlo.
+En la **venta en lecturas** llevas los ejemplares, cambio y un cartel con el precio. Acuerda con la sala si se puede vender y averigua tus obligaciones fiscales, que dependen de la ley aplicable.
 
-### El oficio desarmado en tareas
+En una **suscripción**, las personas pagan por adelantado una serie de entregas: cuatro plaquettes al año, por ejemplo. Te da fondos para producir y una relación regular. Te obliga a enviar en plazo, gestionar direcciones con cuidado y devolver lo que corresponda si no cumples. Empieza con pocas entregas y un precio que cubra impresión, envío y tu trabajo.
 
-Preguntar si un oficio desaparecerá es demasiado grueso. Descompónlo en **tareas**. En una corrección se detectan errores ortográficos, se revisa la coherencia, se comprueban nombres y cifras, se cuida la voz, se conversa con el autor, se sugiere cortar, se decide qué no tocar. No todas cambian igual.
+Un ejemplo ficticio. Treinta suscriptores pagan 20 al año por cuatro envíos. Son 600. Cada envío cuesta 1,50 de impresión y 1,80 de correo: 3,30 por persona, 396 en total al año. Quedan 204 para materiales, comisiones y horas de trabajo. Si el correo sube, la cuenta cambia. Hazla antes de anunciar.
 
-Para cada tarea, anota quién la hace hoy, qué herramienta la ayuda, qué pasa si sale mal y quién responde. Las tareas donde un error es caro, donde hace falta juicio sobre una persona concreta o donde alguien debe firmar la responsabilidad se comportan distinto de las que son repetitivas y fáciles de revisar. No es una garantía de que sigan pagándose; es una forma de ver dónde mirar.
+En la **librería afín** el libro permanece cuando tú no estás. Aplica lo aprendido sobre depósito y liquidación.
 
-Una ventaja de este método es que sugiere qué aprender. Si tres tareas tienen más exposición, puedes acercarte a las que la tienen menos y que sabes hacer bien. Si todas están expuestas, conviene saberlo antes y preparar alternativas.
+### Ferias de editoriales pequeñas
 
-### Los intereses detrás de cada relato del futuro
+Las ferias de editoriales independientes y de fanzines son a menudo el momento del año en que el nicho se ve a sí mismo. Se venden libros, pero sobre todo se conocen personas. Antes de apuntarte, pregunta el coste de la mesa, si se puede compartir, qué público acudió la última vez según quien organiza, horarios y qué exigen para vender.
 
-Los anuncios sobre el futuro del libro no salen de la nada. Los emiten empresas que venden tecnología, asociaciones que defienden a sus miembros, periodistas que buscan un titular, investigadores y lectores preocupados. Cada uno tiene información y también interés.
+Haz la cuenta. Si la mesa cuesta 60, el desplazamiento 20 y tu margen es 5, necesitas vender 16 ejemplares para cubrir el gasto, sin contar el día entero. Compartiendo mesa con otra autora, la mitad. Si no llegas a esa cifra pero sales con dos invitaciones y varias altas en el boletín, puede haber merecido la pena; decide antes qué contarás como éxito para no inventarlo después.
 
-Antes de aceptar uno como base de un escenario, pregunta quién lo dice, qué gana si se cree, qué datos muestra, qué periodo cubren y a qué mercado se refiere. Un informe de una plataforma sobre sus propios usuarios describe a sus usuarios. Una encuesta a un grupo de editores describe sus expectativas, no lo que ocurrirá. Todo puede usarse si lo declaras como lo que es.
+En la mesa, ten un poema a la vista que se lea en medio minuto. Deja hojear sin abordar. Contesta cuánto cuesta y de qué trata en una frase.
 
-Haz lo mismo con tu propio relato. Si vendes cursos sobre una herramienta, tus escenarios la tratarán con benevolencia. Dilo, y pide a otra persona que los revise.
+### Internet en un nicho
 
-### Escenarios para una comunidad, no solo para un negocio
+Las redes y el correo permiten reunir a lectores dispersos. Un boletín pequeño que manda un poema al mes y avisa de las lecturas puede ser más valioso que muchos seguidores pasivos. Publica poemas completos con criterio: regalar algunos ayuda; regalar todo el libro puede no convenir, y depende además de tu contrato.
 
-Los escenarios sirven también a bibliotecas, escuelas, librerías y colectivos. Una biblioteca puede preguntarse cómo ofrecerá lectura si las licencias digitales cambian; un colectivo, cómo publicar si una plataforma cierra; una escuela, qué enseñar si los alumnos leen sobre todo en pantalla.
+Al publicar un poema como imagen, añade el texto en la descripción para que lo lea un lector de pantalla y para que se pueda encontrar.
 
-En estos casos conviene construirlos con las personas afectadas. Un taller con vecinos produce incertidumbres que un experto no habría visto, como la falta de conexión en ciertos sectores o que muchos usuarios mayores prefieren letra grande. El resultado no es más «científico» por tener más voces, pero cubre mejor a quienes vivirán las consecuencias.
+### Financiar entre varios
 
-Registra los desacuerdos en lugar de promediarlos. Si dos grupos imaginan mundos opuestos, probablemente has encontrado una incertidumbre importante.
+Algunos libros de nicho se hacen posibles con preventas, pequeños mecenazgos, ayudas culturales o coediciones con una entidad. Cada vía trae compromisos. Una preventa obliga a entregar en plazo y a devolver si no se publica. Un mecenazgo por plataforma cobra comisiones y promete recompensas que cuestan producir y enviar. Una ayuda pública exige justificar el gasto. Una entidad que coedita puede querer logotipos, ejemplares o influencia sobre el calendario.
 
-### Revisar sin reescribir la memoria
+Antes de pedir dinero, escribe el presupuesto completo y qué ocurre si no se alcanza. Cuenta las recompensas con su envío: es común que una taza o una lámina se coman el margen que iba a pagar la imprenta.
 
-Cuando llegue la fecha de revisión, no cambies los textos viejos. Guarda la versión con su fecha y agrega una nota: qué señales ocurrieron, cuáles no, qué supuesto cayó y qué harás ahora. Si reescribes el pasado, creerás que acertaste siempre y no aprenderás.
+Di con claridad qué es compra y qué es apoyo. Quien aporta para que un libro exista debe saber cuándo lo recibirá, qué pasa si se retrasa y a quién reclamar. Las reglas sobre preventas, donaciones y ayudas dependen del lugar; verifica las que te afecten.
 
-Una revisión honrada puede concluir que ninguno de los tres mundos describe lo que pasó. No es un fracaso si sabes por qué: tal vez faltaba una fuerza o los ejes no eran independientes. Anota la lección y úsala en la siguiente ronda. Ese registro, acumulado, es tu propia historia de las ideas sobre el libro.
+### Medir de otra manera
 
-### Soportes: la pregunta que ya conoces
+Con doscientos ejemplares, un indicador como la proporción de clics apenas dice nada. Observa otras cosas: personas que vuelven a las lecturas, invitaciones recibidas, poemas reproducidos con permiso, respuestas al boletín, ejemplares vendidos a gente que no conocías, colaboraciones propuestas, renovaciones de la suscripción.
 
-El bloque empezó con materias, y conviene volver a ellas. Un soporte nuevo se impone donde resuelve un problema mejor que los anteriores a un costo aceptable, y se queda corto donde no lo hace. Puedes preguntar por cada candidato: qué permite consultar, anotar, prestar y conservar; qué necesita para funcionar; quién lo controla.
+Anótalo con fecha y nombre del espacio. Al cabo de un año verás qué lugares te acercaron lectores y cuáles solo te cansaron. Y compara con lo que querías: si tu meta era tener conversación y sostener el coste de imprimir, puede estar cumplida con cifras que a otros les parecerían mínimas.
 
-Para los próximos años hay varios que conviven: el papel impreso en tirada o bajo demanda, el archivo en lector o teléfono, el audio y combinaciones con contenido interactivo. No necesitas apostar por uno. Sí necesitas saber cuál usa tu público para lo que le ofreces. Un manual que se consulta en un taller sin conexión pide otra cosa que una novela que se escucha en el transporte.
+![Ciclo de cuatro momentos de un año poético: publicar o compartir, leer en público, conversar y devolver algo a la comunidad](../../../assets/diagramas/clases/41-22-2.svg)
 
-El ambiente entra aquí también. Papel, energía de servidores y aparatos que se reemplazan tienen impactos distintos y difíciles de comparar sin estudios con método declarado. No asumas que lo digital es siempre más limpio ni que el papel lo es; si tu escenario depende de ello, busca un análisis de ciclo de vida reciente y di sus límites.
+El ciclo muestra que la continuidad se alimenta de devolver. Lo que sostiene es que en un nicho la relación precede y sigue a la venta. Deja de valer si se convierte en intercambio calculado de favores: elogiar por obligación un libro que no te gustó daña a los lectores que confían en ti.
 
-### Lectura entre muchas ofertas
+### Cuidar tus propias fuerzas
 
-El libro compite con otras formas de ocupar el tiempo. Esto no es nuevo: la prensa, la radio, el cine y la televisión también lo hicieron, y en cada ocasión hubo quienes anunciaron el fin de la lectura. Lo que se observa en cada caso es que cambian los modos y los lugares de leer, sin que desaparezca de golpe.
+En un circuito pequeño es fácil acabar en todo: leer, organizar, reseñar, llevar la mesa y contestar mensajes, casi siempre sin cobrar. Ese agotamiento es un riesgo real para la continuidad que buscas. Fija cuántos actos al mes puedes sostener y cuáles aceptas sin pago, y por qué. Revisa la cifra cada trimestre.
 
-Las pantallas móviles añaden una competencia continua y personalizada. Un escenario puede suponer que aumentará la preferencia por textos breves, otro que habrá una reacción a favor de la lectura larga y sin interrupciones. Ambos son plausibles en grupos distintos al mismo tiempo. Evita hablar de «los jóvenes» o «los lectores» como bloque: segmenta por edad, propósito y contexto y di qué dato te permitiría distinguirlos.
+Decir que no con cortesía forma parte de pertenecer. «Este mes no puedo; avísame para el otoño» mantiene la puerta abierta mucho mejor que un sí que termina en cancelación la víspera. Y si eres quien organiza, pregunta por las condiciones de los demás antes de dar por hecho que participan gratis: el tiempo de quien lee vale también cuando la sala es pequeña.
 
-Las escuelas y las bibliotecas influyen mucho en los hábitos futuros. Un cambio en cómo se enseña a leer o en qué se presta puede pesar más que cualquier aparato, y es una señal que conviene observar.
+### La ética del favor
 
-### El papel de la confianza
+En los círculos pequeños todos se conocen, y el riesgo es el elogio mutuo sin criterio. Reseñar a amistades puede ser legítimo si dices la relación y lees de verdad. Los jurados, programadores y editores deben apartarse cuando haya conflicto. No prometas reseñas a cambio de reseñas.
 
-Cuando producir texto es barato, lo escaso puede ser saber en qué confiar. Editores, correctores, bibliotecas y librerías han cumplido siempre, con fallas, una función de filtro y de responsabilidad: alguien decide, corrige y responde. Un escenario donde abunda el contenido generado podría hacer esa función más visible y valiosa, o podría ocurrir que la mayoría no la note ni pague por ella.
+### Cuando el nicho habla otra lengua o vive lejos
 
-Las marcas de confianza pueden ser nombres de sellos, firmas de autores, declaraciones de uso de herramientas, fechas de revisión o recomendaciones de personas conocidas. Cada una puede falsificarse o vaciarse. Si tu escenario descansa en que los lectores valorarán la verificación, define una señal: por ejemplo, clientes que la piden por escrito y aceptan pagarla, o reclamos por errores que afectan ventas.
+Si escribes en una lengua minorizada o sobre un asunto local, parte de tus lectores puede estar lejos: emigrantes, investigadores, estudiantes. Para ellos importan el envío, el formato electrónico y la posibilidad de escuchar. Calcula gastos de envío reales antes de ofrecer «a todo el mundo», porque fuera de tu país pueden superar el precio del libro y haber trámites de aduana.
 
-Esta es una de las incertidumbres que más conviene escribir sin entusiasmo ni fatalismo, porque la respuesta decidirá si ciertos oficios crecen o se encogen.
-
-### Regulación como fuente de sorpresas
-
-Las normas cambian a veces de modo abrupto: una ley nueva, una sentencia, una decisión de un organismo de competencia o de protección de datos. En el bloque viste que las licencias, los privilegios y las leyes de copyright modificaron el negocio. Lo mismo puede ocurrir con decisiones sobre inteligencia artificial, accesibilidad, precios o plataformas.
-
-No intentes adivinar el contenido de una norma que no existe. Define el abanico: se permite entrenar modelos con obras protegidas sin permiso, se exige permiso, se crea un sistema de pago colectivo, queda sin resolver por años. Cada caso lleva a distintas consecuencias para quien escribe y edita. Señala dónde mirarás: proyectos legales, sentencias, acuerdos entre empresas y gremios, y siempre con la fecha de tu consulta.
-
-Lo jurídico depende de cada país; para decisiones concretas acude a la norma y a un profesional.
-
-### El sesgo de quien imagina
-
-Cada quien tiende a imaginar el futuro que le conviene o el que teme. Un editor de papel puede minimizar el cambio; un vendedor de tecnología, anunciarlo todo. Pide a alguien con otro punto de vista que critique tus supuestos. Escribe el escenario que menos te gusta con el mismo cuidado que los demás.
-
-Y mira a quién dejan fuera: personas sin conexión, lectores con discapacidad, lenguas minoritarias, regiones alejadas. Un futuro «digital» que no incluye a esas personas no es mejor para todos.
-
-### Lo que un escenario no resuelve
-
-Ningún ejercicio de este tipo te dice qué deberías valorar. Puede mostrar que una decisión mejora tus ingresos en tres mundos y empeora el acceso de ciertos lectores en dos; elegir entre ambas cosas es un juicio tuyo, y conviene que sea explícito. Escribe junto a cada escenario qué querrías proteger en él: la calidad de la revisión, el trato justo a autores y traductores, la disponibilidad de libros accesibles, la supervivencia de librerías cercanas.
-
-Con esa lista, las señales dejan de ser solo alarmas y se convierten en ocasiones de actuar. Si un futuro que no te gusta se acerca, puedes apoyar una asociación, cambiar una práctica o enseñar algo a quien lo necesita. El futuro del libro lo deciden muchas personas con muchas acciones pequeñas, y quienes entienden cómo se decidió en el pasado están en mejor posición para participar.
-
-Anota también la fecha en que escribiste cada valor. Con los años pueden cambiar tus prioridades tanto como el mercado.
-
-### Riesgos y oportunidades con nombre y dueño
-
-En cada escenario, un riesgo escrito como «bajan los ingresos» no orienta. Reescríbelo con causa, afectado y primera señal: «si las editoriales pagan por volumen la revisión de borradores, mis horas rinden menos; lo notaré en la tarifa por página de los dos próximos encargos». Junto a él, apunta una respuesta posible y quién la ejecuta.
-
-Con las oportunidades, igual. «Habrá demanda de accesibilidad» se vuelve útil si dice qué servicio ofrecerías, a quién, qué tendrías que aprender y cómo sabrías en tres meses que alguien lo quiere. Una oportunidad sin un primer paso es solo un deseo.
-
-Revisa además que algún riesgo aparezca en el mundo que te parece favorable y alguna oportunidad en el que temes. Si no, probablemente escribiste un final feliz y uno trágico en vez de dos futuros con matices. Esa simetría es la mejor comprobación de que estás pensando y no solo confirmando lo que ya creías. Guarda la tabla de riesgos junto a las señales: cuando una se active, sabrás qué habías decidido hacer y no tendrás que improvisar bajo presión.
-
-### Un ejercicio de memoria para terminar
-
-Antes de cerrar, vuelve a la primera clase del bloque e imagina a alguien que, en medio de un cambio de soporte, intentara prever lo que vendría. Un copista que oye hablar de la imprenta podría temer el fin de su trabajo, y en parte tendría razón; también podría no prever que aparecerían cajistas, correctores, libreros de fondo y autores que vivirían de sus ventas. Vería con claridad lo que perdía y borroso lo que nacía.
-
-Es probable que a ti te ocurra lo mismo. Las tareas que desaparecen se pueden nombrar, porque existen; las nuevas todavía no tienen nombre. Por eso conviene que tus escenarios dejen un espacio en blanco, una línea que diga «algo que hoy no sé describir», y que la revises cada año. Cuando una tarea inesperada aparezca en tus encargos, anótala ahí. Es la forma más modesta de prepararse para lo que no se puede imaginar.
-
-El mismo copista habría ganado algo si, en vez de decidir de una vez, hubiera mirado qué encargos seguían llegando, qué pagaban y quién los pedía. No habría conocido el futuro, y habría tenido tiempo de moverse.
+Busca las instituciones y asociaciones que reúnen a esa comunidad y acércate como con cualquier otro espacio del mapa: primero escuchando. Una traducción de dos poemas para que alguien pueda juzgar la obra es un gesto útil, siempre que indiques quién tradujo.
 
 ## Ejemplo guiado
 
-### Los tres escenarios de Paula
+Todo es ficticio.
 
-Todo el caso es ficticio.
+### El plan de superproducción
 
-**Paso 1: pregunta.** «¿En qué conviene especializarme de aquí a cuatro años para seguir teniendo encargos en mi mercado?»
+Víctor proponía gastar 300 en anuncios, 150 en un vídeo y abrir dos redes nuevas. Con 200 ejemplares y un margen que suponemos de 5 por unidad, vender toda la tirada dejaría 1.000. Los 450 del plan se llevarían casi la mitad, sin ninguna razón para pensar que sus lectores estén en esos anuncios.
 
-**Paso 2: fuerzas.** Más borradores generados; demanda de materiales accesibles; presión de precios; comunidades de ficción autopublicada.
+### El mapa
 
-**Paso 3: incertidumbres.** Cuánto valorarán las editoriales la revisión humana; si la exigencia de accesibilidad se traducirá en encargos pagados.
+Víctor enumeró diez espacios: el recital mensual donde ya lee; dos talleres; una revista en línea; una radio de barrio; la librería del mercado; la biblioteca y su club; una feria de editoriales pequeñas en primavera; un centro vecinal; y un colectivo que graba lecturas. En tres anotó que no conocía a nadie y que antes iría como público.
 
-**Paso 4: tres mundos.**
+### El plan anual
 
-*Verificadores.* Muchos textos asistidos, errores visibles y editoriales que pagan por revisar datos y coherencia. Supuesto: el daño reputacional de publicar errores pesa. Riesgo: tarifas por volumen. Oportunidad: verificación especializada.
+> **Meta:** agotar al menos la mitad de la tirada, mantener el recital y sumar tres espacios nuevos.
+>
+> **Enero a marzo:** presentación en la librería del mercado; lectura compartida en el centro vecinal con dos autoras; boletín mensual.
+>
+> **Abril a junio:** feria de editoriales, compartiendo mesa; radio; club de la biblioteca.
+>
+> **Septiembre a diciembre:** organizar un ciclo de tres lecturas invitando a otros; plaquette con cuatro poemas inéditos.
+>
+> **Coste previsto:** 180 y unas 60 horas.
+>
+> **Medida:** ejemplares por espacio, invitaciones, altas en el boletín, personas que repiten.
 
-*Acceso primero.* Las normas y compras exigen archivos accesibles. Supuesto: fiscalización efectiva. Riesgo: se hace barato y automático sin control. Oportunidad: revisión de estructura y descripciones.
+### Un texto de convocatoria
 
-*Mercado apretado.* Muchos encargos desaparecen en textos genéricos; sobreviven los autores que quieren una voz cuidada. Supuesto: herramientas suficientes para lo básico. Riesgo: ingresos. Oportunidad: relación con autores y géneros concretos.
+> «Jueves a las ocho, en la librería del mercado. Leemos desde las azoteas: Víctor Ortiz presenta *Inventario de azoteas* y le acompañan dos vecinas que escriben sobre el mismo barrio. Cuarenta minutos, sillas suficientes, entrada libre. Habrá libros a 10.»
 
-**Paso 5: señales.** Número de encargos por tipo cada trimestre; dos convocatorias o bases que pidan accesibilidad; tarifas ofrecidas por cliente.
+Dice qué ocurrirá, dónde, cuánto dura y cuánto cuesta el libro. No promete que nadie vaya a salir transformado.
 
-**Paso 6: decisión.** Aprender accesibilidad y verificación, que sirven en varios mundos; ofrecer un piloto; revisar en doce meses.
+### Lo que se decide para el segundo año
 
-**Antes y después.**
+Con ese registro, Víctor no sacó una fórmula, sino tres decisiones. Mantener el recital y la librería, que sostienen ventas y conversación. Proponer el ciclo de lecturas otra vez, pero con dos fechas en lugar de tres, porque la tercera le dejó exhausto y con poco público. Y preparar una edición sonora de ocho poemas si consigue permiso de la editorial.
 
-Antes: «En cinco años no habrá correctores».
+También anotó lo que no sabía: si quienes compraron en la feria han vuelto a algún acto, y por qué el boletín casi no crece. Son preguntas para el año siguiente, no fallos que haya que explicar ya con una teoría.
 
-Después: «Es posible que caigan los encargos de corrección simple. No lo sé. Miraré mis encargos y tarifas cada trimestre y prepararé dos líneas que sirven en más de un mundo».
+### El resultado
 
-### Segundo caso: un escenario mal escrito
+Al año, ficticiamente, vendió 128 ejemplares: 61 en lecturas, 34 en la librería, 18 en la feria y 15 por correo. Los anuncios que no hizo no pueden compararse. La radio le gustó y no dio ventas que pudiera identificar; anotó que repetiría por la conversación, sabiendo que es una decisión de gusto y no de rendimiento.
 
-«Todo será digital y gratis; los autores vivirán de eventos». Faltan supuestos, plazo, ganadores, perdedores, señales y refutación. Reescrito: «Si la mayor parte de la lectura de narrativa de mi país pasa a suscripciones y los pagos por libro caen, algunos autores dependerán de eventos y apoyos; señales: reparto de ingresos declarado por editoriales y número de ofertas de suscripción. Se refutaría si la venta por unidad se mantiene».
+### Un segundo caso: teatro breve
 
-### Tercer caso: la señal que contradice
+Carlos Ordóñez, personaje ficticio, publica seis piezas teatrales cortas. Sus lectores no son solo lectores: son grupos que buscan qué montar. Su circuito son asociaciones de teatro aficionado, escuelas, talleres municipales y muestras locales.
 
-Doce meses después, Paula revisa su planilla inventada. Los encargos de revisión de textos asistidos subieron de uno a cuatro, pero pagan menos por página que la corrección tradicional. Las bases de una compra pública que esperaba no llegaron. Un autor de ficción le pidió acompañar dos novelas y pagó más que ningún otro.
+Lo que necesitan saber es distinto: número de personajes, duración, necesidades de escenario, edades y si hace falta permiso para representar. Carlos pone esos datos en una ficha por pieza y ofrece leer una escena en un taller. Explica con claridad que comprar el libro no concede por sí mismo el derecho a representar y dice a quién pedirlo.
 
-Su primer impulso es decir que ganó el mundo de los verificadores. Revisa sus reglas: la señal principal era volumen y tarifa, y solo el volumen se cumplió. Además, cuatro encargos son pocos para hablar de tendencia. Escribe: «Primer indicio de demanda, sin precio suficiente; sin cambios en accesibilidad; aparece una fuente de ingreso que no estaba en mis escenarios».
-
-Añade el trabajo de largo aliento con autores como una cuarta posibilidad que investigará, fija nuevos umbrales y mantiene la decisión robusta de aprender a verificar. No borra la versión anterior. El año que viene podrá ver cómo pensaba y por qué cambió.
-
-### Un plan de doce meses a partir de los mundos
-
-El escenario sirve cuando se convierte en calendario. Escribe qué harás en el primer trimestre, en el segundo y al año. En el primero, por ejemplo, registra tus encargos y tarifas sin cambiar nada. En el segundo, prueba una habilidad con un cliente dispuesto a dar su opinión. En el tercero, decide si la prueba se amplía. Al año, revisa señales y supuestos.
-
-Cada acción lleva un costo en horas y dinero, y una condición para abandonarla. Sin esa condición, los experimentos se vuelven compromisos que nadie se atreve a cerrar. Comparte el plan con alguien que te pregunte en la fecha fijada; la revisión en soledad tiende a posponerse.
-
-Si no tienes un oficio todavía, haz el ejercicio con el que quieres aprender. Las señales serán más lentas, como ofertas de práctica o requisitos en avisos de trabajo, y el plan será sobre todo de aprendizaje.
+Ese dato, que en poesía apenas se plantea, aquí es el centro. El ejemplo muestra por qué no basta decir «es un nicho»: cada uno tiene su uso del libro, y el marketing empieza por entenderlo.
 
 ## Práctica
 
-**Objetivo:** escribir `escenarios-libro.md` para un oficio.
+Taller de tres horas, más la asistencia a un espacio del circuito.
 
-**Materiales:** tus notas del bloque, dos fuentes recientes fechadas, una persona que discuta.
+**Materiales:** tu libro de nicho o uno que conozcas, agenda cultural local, hoja de cálculo.
 
-1. **Oficio y pregunta (15 min).**
-2. **Fuerzas (30 min).** Ocho o más, con lo que se sabe de cada una.
-3. **Incertidumbres (15 min).** Dos, justificadas.
-4. **Tres escenarios (60 min).** Nombre, supuestos, relato, ganadores, perdedores.
-5. **Señales (30 min).** Tres por escenario, con fuente y umbral.
-6. **Decisiones (20 min).** Robustas, apuestas y experimentos.
-7. **Crítica (20 min).** Otra persona busca supuestos escondidos.
+**Paso 1 (30 minutos). El lector.** Describe tu nicho con lugares y costumbres.
 
-**Entregables:** `escenarios-libro.md` y `senales-revision.csv` con fecha de revisión.
+**Paso 2 (50 minutos). El mapa.** Diez espacios con responsable, frecuencia, forma de proponer, plazos, costes y estado comprobado.
 
-**Verificación:** cada escenario incluye una condición que lo refutaría.
+**Paso 3 (30 minutos). La lectura.** Selección de diez minutos, orden y una frase de introducción donde haga falta. Ensáyala con reloj.
+
+**Paso 4 (30 minutos). Las vías de venta.** Cuenta para recital, suscripción y librería.
+
+**Paso 5 (30 minutos). El año.** Calendario trimestral con coste en dinero y horas, incluyendo al menos dos acciones en las que apoyas a otros.
+
+**Paso 6 (10 minutos). La medida.** Cuatro señales y cuándo las revisarás.
+
+**Entregables:** `mapa-circuito.md` y `plan-anual-presencia.md`.
+
+### Variaciones del taller
+
+Si terminas antes o quieres repetir el taller con otro material, prueba estas variaciones.
+
+**La propuesta a un ciclo.** Escribe el mensaje a quien organiza un espacio de tu mapa.
+
+**Criterio de aceptación:** menos de diez líneas, un detalle cierto sobre el espacio, muestra de la obra, duración, fechas y salida sin presión. **Pista:** si el mensaje serviría igual para cualquier ciclo, todavía no está terminado.
+
+**La mesa de la feria.** La mesa cuesta 45, el viaje 15 y tu margen es 6. ¿Cuántos ejemplares cubren el gasto? ¿Y si compartes mesa y viaje a medias?
+
+**Criterio de aceptación:** dos operaciones y una decisión razonada. **Solución comentada:** 60 entre 6 son diez ejemplares; compartiendo, cinco. La decisión incluye además las horas del día y lo que esperas obtener aparte de la venta.
+
+**Preguntar a tus lectores.** Escribe cinco preguntas para diez personas que ya leen lo que haces.
+
+**Criterio de aceptación:** son abiertas, se refieren a hechos, como la última vez que asistieron a algo, y ninguna empuja a elogiarte. **Solución comentada:** «¿Cómo te enteraste de la última lectura a la que fuiste?», «¿Qué te impidió ir a la anterior?», «¿Dónde compraste el último libro de este tipo?». Evita «¿Te gustaría que hiciera más cosas?», porque casi todo el mundo dirá que sí sin comprometerse.
 
 ## Ejercicios
 
-**1. Clasifica** tres frases sobre el futuro como profecía, pronóstico o escenario.
-*Criterio:* di qué les falta para mejorar.
+### Ejercicio 1: afinar el nicho
 
-**2. Convierte una profecía.** «El audio matará al libro impreso».
-*Solución comentada:* «Si el audio crece en tal segmento y el precio del impreso sube, parte de los lectores podría cambiar; se refutaría si ambos crecen juntos».
+Convierte «gente a la que le gusta el teatro» en un nicho alcanzable.
 
-**3. Señales.** Escribe tres para el escenario de concentración de la venta.
-*Criterio:* medibles y con fuente.
+**Criterio de aceptación:** lugares, costumbres y forma de enterarse. **Solución comentada:** por ejemplo, grupos aficionados de la comarca que buscan piezas breves con pocos personajes.
 
-**4. Robustez.** Elige una decisión y evalúala en cuatro mundos.
-*Criterio:* indicas dónde falla.
+### Ejercicio 2: diez minutos
 
-**5. Historia sin ley.** Toma un cambio del bloque y di qué mecanismo se repite y cuál no.
-*Criterio:* un argumento de cada lado.
+Elige poemas o fragmentos para diez minutos y justifica el orden.
 
-**6. Exclusiones.** Di quién queda fuera en uno de tus escenarios.
-*Criterio:* propones una medida concreta.
+**Criterio:** cabe con margen, comprobado con reloj. **Pista:** deja un minuto para saludar y cerrar.
+
+### Ejercicio 3: la suscripción
+
+Cuarenta personas pagan 24 por tres envíos que cuestan 4 cada uno. ¿Cuánto queda?
+
+**Criterio:** operación completa. **Solución comentada:** ingresan 960, los envíos cuestan 480 y quedan 480 para materiales, comisiones y trabajo.
+
+### Ejercicio 4: devolver
+
+Escribe tres acciones de apoyo a otros en tu circuito para este año.
+
+**Criterio:** tienen fecha y no exigen contrapartida. **Pista:** invitar, asistir, difundir un libro que hayas leído.
+
+### Ejercicio 5: reseñar a un amigo
+
+Te piden reseñar el libro de tu compañera de taller. Escribe las dos primeras frases.
+
+**Criterio:** declaras la relación y hablas del libro con un rasgo concreto. **Solución comentada:** «Comparto taller con la autora desde hace dos años. Lo que distingue estos poemas es…».
+
+### Ejercicio 6: descartar
+
+Te ofrecen un puesto caro en una gran feria. Decide con una cuenta.
+
+**Criterio:** calculas ventas necesarias y valoras el encaje. **Pista:** divide el coste total entre tu margen por ejemplar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Un solo futuro | Preferencia o temor | Obligarse a tres mundos distintos |
-| Escenarios iguales con otro nombre | Se cambian adjetivos y no ejes | Elegir incertidumbres reales |
-| Sin señales ni fecha | Relato decorativo | Definir qué mirar y cuándo |
-| «La historia demuestra que…» | Analogía tomada como ley | Nombrar el mecanismo y sus diferencias |
-| Fuente vieja como presente | No se fecha | Anotar año y revisar |
-| Cifra sin método | Gráfico llamativo | Exigir muestra y definición |
+| Gasto alto y pocas ventas | Imitar un gran lanzamiento | Parte del circuito y de tu margen |
+| Público que no vuelve | Lecturas largas o sin ensayo | Menos poemas, reloj y atención a la sala |
+| Te dejan de invitar | Solo apareces para lo tuyo | Programa y apoya a otros |
+| Suscriptores quejosos | Entregas tarde o cuenta mal hecha | Pocas entregas y precio calculado |
+| Desánimo por cifras pequeñas | Medida inadecuada | Fija metas propias y señales de continuidad |
+| Elogios que nadie cree | Intercambio de favores | Declara relaciones y lee con criterio |
+| Espacios que ya no existen | Mapa sin revisar | Comprueba cada espacio antes de proponer |
 
-El más grave es el primero, porque toda la inversión queda atada a una apuesta. El más frecuente es el tercero.
+El más dañino para la red es el tercero, y el más frecuente para la cuenta, el primero.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia un escenario de un pronóstico?
+**1. ¿Qué define un nicho además del género?**
 
 <details><summary>Respuesta</summary>
 
-El escenario describe un mundo condicionado a supuestos; el pronóstico estima un resultado con datos y margen.
+Sus lugares, personas, costumbres y formas de enterarse y de comprar.
 
 </details>
 
-2. ¿Qué es una incertidumbre crítica?
+**2. ¿Por qué la muestra es tan importante en poesía?**
 
 <details><summary>Respuesta</summary>
 
-Una fuerza de gran efecto cuyo resultado no puede saberse hoy.
+Porque permite juzgar la voz directamente, algo que una descripción no logra.
 
 </details>
 
-3. ¿Por qué no sirve «la IA avanza» como señal?
+**3. ¿Qué obligaciones crea una suscripción?**
 
 <details><summary>Respuesta</summary>
 
-No se puede medir ni comparar; hay que concretar un hecho, una fuente y un umbral.
+Entregar en plazo lo prometido, cuidar los datos, cubrir costes y devolver lo que corresponda si no se cumple.
 
 </details>
 
-4. ¿Qué enseña el recorrido del bloque sobre el fin de un soporte?
+**4. ¿Qué señales usarías con una tirada pequeña?**
 
 <details><summary>Respuesta</summary>
 
-Que la sustitución suele ser gradual y parcial, aunque puede ocurrir; no fija plazos.
+Repetición de público, invitaciones, respuestas, renovaciones, ventas fuera del círculo cercano y colaboraciones.
 
 </details>
 
-5. ¿Qué es una decisión robusta?
+**5. ¿Por qué respetar el tiempo en una lectura compartida?**
 
 <details><summary>Respuesta</summary>
 
-La que resulta útil en varios escenarios.
+Porque el tiempo de más se le quita a otra persona y cansa al público.
 
 </details>
 
-6. ¿Por qué incluir un escenario que no te gusta?
+**6. ¿Cuándo es legítimo reseñar a una amistad?**
 
 <details><summary>Respuesta</summary>
 
-Para contrarrestar el sesgo de imaginar solo lo que te conviene.
+Cuando declaras la relación, has leído de verdad y el juicio es tuyo, y el medio lo admite.
 
 </details>
 
-7. ¿Cuándo revisas los escenarios?
+**7. ¿Qué compruebas antes de difundir por tu cuenta poemas del libro?**
 
 <details><summary>Respuesta</summary>
 
-En la fecha fijada y antes si una señal cruza su umbral.
+Lo que dice tu contrato y las condiciones de las publicaciones donde aparecieron antes.
 
 </details>
 
-8. ¿Qué separa capacidad de adopción en tecnología?
+**8. ¿Qué datos necesita quien busca una pieza de teatro para montarla?**
 
 <details><summary>Respuesta</summary>
 
-Que algo sea posible no dice cuántos lo usarán, con qué calidad, permiso y aceptación.
+Número de personajes, duración, necesidades de escena, edad orientativa y cómo obtener el permiso de representación, que no suele venir incluido en la compra del libro.
+
+</details>
+
+**9. ¿Por qué conviene una tirada prudente en un libro de nicho?**
+
+<details><summary>Respuesta</summary>
+
+Porque se vende despacio y la cifra barata por unidad inmoviliza dinero y espacio si no hay lectores para tantos ejemplares. Reimprimir más tarde suele ser menos arriesgado.
 
 </details>
 
@@ -418,67 +428,82 @@ Que algo sea posible no dice cuántos lo usarán, con qué calidad, permiso y ac
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Escenario | Scenario | Descripción coherente de un futuro posible condicionado a supuestos |
-| Pronóstico | Forecast | Estimación de un resultado con datos y margen |
-| Supuesto | Assumption | Algo que se da por cierto para razonar |
-| Incertidumbre crítica | Critical uncertainty | Factor de gran efecto y resultado desconocido |
-| Señal | Signpost | Hecho observable que acerca o aleja un escenario |
-| Decisión robusta | Robust decision | Decisión útil en varios futuros |
-| Horizonte | Time horizon | Plazo que cubre el análisis |
-| Sesgo de confirmación | Confirmation bias | Tendencia a buscar lo que apoya lo que ya se cree |
+| Nicho | niche | Público reducido con un interés preciso |
+| Circuito | circuit | Red de espacios por donde circula una obra |
+| Recital | poetry reading | Lectura pública en voz alta |
+| Plaquette | chapbook | Cuadernillo breve de poemas o textos |
+| Suscripción | subscription | Pago anticipado por entregas periódicas |
+| Tirada | print run | Número de ejemplares impresos |
+| Conflicto de interés | conflict of interest | Relación que puede sesgar un juicio |
+| Micrófono abierto | open mic | Lectura en la que puede participar quien se apunte |
+
+Varias de estas palabras cambian de sentido según el país y la tradición: lo que en un sitio es una plaquette en otro es un pliego o un cuadernillo, y un recital puede llamarse lectura, velada o ronda. Usa el término que entienda la gente a la que te diriges.
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `escenarios-libro.md` con tres escenarios, supuestos, señales, riesgos y oportunidades.
+El artefacto son `mapa-circuito.md` y `plan-anual-presencia.md`.
 
 Lista de verificación:
 
-- [ ] Pregunta, oficio y horizonte claros.
-- [ ] Tres escenarios realmente distintos.
-- [ ] Supuestos explícitos y condición de refutación.
-- [ ] Señales con fuente y umbral.
-- [ ] Riesgos, oportunidades y quién queda fuera.
-- [ ] Decisiones y fecha de revisión.
+- El nicho se describe con lugares y costumbres.
+- Hay diez espacios con datos comprobados o marcados como pendientes.
+- El calendario reparte el año e incluye acciones de apoyo a otros.
+- Los costes en dinero y horas están calculados.
+- Las vías de venta tienen su cuenta y sus obligaciones.
+- Las señales de seguimiento son adecuadas a la escala.
+- Las relaciones que puedan sesgar se declaran.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Opiniones sobre el futuro sin supuestos |
-| Suficiente | Tres escenarios con señales y riesgos |
-| Sólido | Además decisiones robustas, crítica externa y revisión programada |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Mapa | Lista de redes | Diez espacios con datos | Visitados y priorizados |
+| Plan | Actos sueltos | Calendario con costes | Ritmo sostenible y reciprocidad |
+| Economía | Sin cuenta | Cuenta por vía | Escenarios y punto de equilibrio |
+| Medida | Solo ventas | Varias señales | Ligadas a metas propias |
+| Honradez | Grandilocuente | Descripción sobria | Conflictos declarados |
+
+Antes de entregar tu plan, léelo como si fueras quien organiza uno de los espacios del mapa. Pregúntate qué le pides, qué le ofreces y cuánto trabajo le das. Si la columna de lo que ofreces está vacía, añade algo que puedas cumplir: difundir su programación, llevar sillas, invitar a alguien o escribir sobre lo que escuchaste allí.
+
+Si al terminar solo pudieras hacer una cosa de todo el plan, asiste como público a dos espacios de tu mapa que todavía no conoces. Lo que observes allí corregirá el resto con más precisión que cualquier hoja de cálculo: verás quién acude, a qué hora, cómo se habla de los libros y si de verdad hay sitio para el tuyo.
 
 ## Límites
 
-Los escenarios no predicen ni asignan probabilidades fiables. Esta clase no ofrece datos de mercado ni estadísticas actuales, y no evalúa herramientas concretas de inteligencia artificial. No es asesoría laboral, financiera ni legal. Los supuestos regulatorios dependen de la ley aplicable y de su evolución.
+La clase no enseña a escribir ni a recitar en profundidad, y las costumbres que describe son orientativas: cada ciudad, lengua y tradición tiene las suyas, incluidas tradiciones orales y escénicas con normas propias sobre autoría y reproducción. Pregunta antes de aplicar.
 
-Con inteligencia artificial, puedes usarla para generar objeciones o variantes, nunca como fuente de hechos; declara el uso y verifica. No introduzcas datos confidenciales de clientes en herramientas sin permiso. Incluye en tu análisis la accesibilidad y el efecto en quienes trabajan.
+Vender, cobrar entradas, gestionar suscripciones y tratar direcciones tiene obligaciones que dependen de la ley aplicable; no es asesoría legal ni fiscal. Las plataformas de suscripción cambian sus condiciones y comisiones: verifica la vigencia.
+
+Cuida la accesibilidad de salas y materiales. Respeta los derechos de poemas ajenos: leer en público un texto de otra persona puede requerir permiso según el contexto y el lugar. La IA puede ayudar a ordenar un calendario; no la uses para inventar reseñas o seguidores, y declara su uso.
 
 ### Preguntas frecuentes
 
-**¿Cuántos escenarios debo hacer?** Tres o cuatro suelen bastar para pensar diferencias; más dispersan.
+**¿Debo cobrar por leer?** Depende del acto, del presupuesto de quien invita y de tu decisión. Pregunta y déjalo claro antes.
 
-**¿Puedo poner probabilidades?** Solo si dices cómo las estimaste; en general, mejor señales y umbrales.
+**¿Sirven los anuncios para poesía?** Pueden probarse con un tope pequeño si tu margen lo soporta. Muchas veces el dinero rinde más en imprimir una plaquette.
+
+**¿Qué hago si no hay circuito en mi ciudad?** Empieza uno pequeño con una librería o biblioteca, o participa en circuitos en línea, sabiendo que construirlo lleva tiempo.
+
+**¿Es un fracaso vender cien ejemplares?** Depende de lo que te propusiste, de lo que costó y de lo que ocurrió alrededor. Cien ejemplares leídos, con lecturas, conversaciones y nuevas invitaciones, pueden cumplir de sobra un objetivo realista. Compara tus cifras con tus propias metas y con tu libro anterior antes que con las de otros géneros.
 
 ## Fuentes
 
-- Peter Schwartz, *The Art of the Long View*: método de escenarios. (sugerida, no consultada en esta versión)
-- Kees van der Heijden, *Scenarios: The Art of Strategic Conversation*: planificación por escenarios. (sugerida, no consultada en esta versión)
-- Robert Darnton, *The Case for Books*: pasado y futuro del libro según un historiador. (sugerida, no consultada en esta versión)
-- John B. Thompson, *Book Wars*: transformaciones digitales y sus sorpresas. (sugerida, no consultada en esta versión)
-- Elizabeth L. Eisenstein, *The Printing Press as an Agent of Change*: efectos de un cambio técnico anterior. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: contexto del mercado editorial y las diferencias de escala (sugerida, no consultada en esta versión).
+- Pierre Bourdieu, *Las reglas del arte*, Anagrama. Qué respalda: cómo funcionan los campos literarios y el reconocimiento entre pares (sugerida, no consultada en esta versión).
+- Organismos de cultura y agendas de bibliotecas de la zona. Qué respalda: la existencia y condiciones de cada espacio del mapa (sugerida, no consultada en esta versión).
+- Entidades de gestión de derechos de autor del país. Qué respalda: condiciones para recitar o reproducir obras ajenas (sugerida, no consultada en esta versión).
+- Bases de las revistas y antologías elegidas. Qué respalda: derechos y requisitos de cada publicación (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase recoge todo el bloque, en especial Edición digital y Kindle, Autopublicación y plataformas e Historia de los derechos de autor. Se conecta con IA aplicada al ecosistema editorial, con Datos, analítica y economía editorial y con Carrera, innovación y proyecto final, donde tus escenarios pueden guiar un plan.
+Esta clase se apoya en Poesía y antipoesía, Comunidad de lectores y clubes, Presentaciones y eventos y Alianzas con librerías y bibliotecas.
 
-Aquí termina el recorrido por la historia del libro. Guarda tus escenarios con su fecha de revisión y vuelve a ellos: compararlos con lo que pase es la mejor manera de seguir aprendiendo de la historia, ahora de la que se escribe mientras trabajas.
+El siguiente paso es Merchandising y extensiones de marca. Verás cuándo un objeto derivado refuerza un libro y cuándo solo llena un armario de cajas.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.21](../../41/21/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.01 (otro bloque) →](../../42/01/README.md)**
+**[← Clase 41.21](../../41/21/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.23 →](../../41/23/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,531 +1,450 @@
 <div align="center">
 
-# 📗 Clase 24.08 — Pandoc y conversión de formatos
+# 📗 Clase 24.08 — Metadatos y descubribilidad
 
-**Bloque 24 · Software y producción editorial · clase 8 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 8 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.07](../../24/07/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.09 →](../../24/09/README.md)**
+**[← Clase 24.07](../../24/07/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.09 →](../../24/09/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-En la clase de Markdown marcaste un capítulo y viste que el aspecto se decide en otro sitio. En «LibreOffice» y «Word y estilos» comprobaste que abrir un documento en otro programa es traducirlo, y que las traducciones pierden cosas. Pandoc reúne las dos lecciones: es un traductor de documentos que manejas con instrucciones escritas, de modo que puedes repetir la misma conversión mil veces y saber exactamente qué hiciste.
+Ya tienes los archivos validados de tu libro y una tabla de identificadores. Ahora llega el momento de describirlo. Los **metadatos** son los datos que dicen qué es el libro, para quién, de qué trata y cómo encontrarlo. En una tienda en línea no hay un librero que lo tome de la mesa y lo recomiende; la ficha hace parte de ese trabajo.
 
-Pandoc es un programa libre creado por John MacFarlane, filósofo y también autor de buena parte de la especificación CommonMark. Funciona desde la línea de órdenes, es decir, escribiendo comandos en una ventana de texto en lugar de pulsar botones. Lee muchos formatos y escribe muchos más. No es un editor ni un maquetador.
+El caso de la clase es ficticio. Sofía Salas escribió una guía práctica titulada *Plantas que sobreviven*, pensada para personas que viven en departamentos con poca luz y que ya han matado varias macetas. Su primera descripción empieza así: «Este libro es fruto de años de pasión por la naturaleza y recoge una visión única sobre el mundo verde». Nadie que busque ayuda para su planta mustia reconocerá ahí que el libro es para él.
 
-El caso conductor es ficticio. Eulalia Sandoval compila una antología de relatos de su taller. Recibe los textos en documentos de procesador, cada autor con su manera de dar formato, y quiere producir un EPUB para los participantes y un documento en formato de procesador para la correctora. Cada vez que alguien cambia una coma, no quiere rehacer todo a mano.
-
-Vas a producir un guion de conversión documentado que transforma un texto en EPUB y en DOCX. Si nunca usaste una línea de órdenes, esta clase empieza desde ahí.
+Vas a producir una **ficha de metadatos completa** en `metadatos.md`, con título, subtítulo, descripción, categorías y palabras clave justificadas una por una. Los ejemplos de texto son inventados; los límites y reglas de cada plataforma se consultan en su fuente oficial.
 
 ## Resultados de aprendizaje
 
-Al finalizar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar cómo Pandoc convierte mediante un lector, una representación interna y un escritor.
-2. Ejecutar conversiones básicas desde la línea de órdenes, indicando entrada, salida y formatos.
-3. Convertir un documento de procesador a Markdown conservando imágenes y notas, y limpiar el resultado.
-4. Generar un EPUB con metadatos, portada, tabla de contenido y hoja de estilo propia.
-5. Generar un DOCX usando un documento de referencia que define sus estilos.
-6. Guardar la conversión en un guion o archivo de ajustes que otra persona pueda ejecutar.
-7. Comparar salida y original, clasificar las pérdidas y decidir qué arreglar en la fuente.
+1. Explicar qué hacen los metadatos y distinguir los descriptivos, los comerciales y los técnicos.
+2. Redactar un título y un subtítulo que informen sin prometer de más.
+3. Escribir una descripción que diga a quién sirve el libro desde la primera línea.
+4. Elegir categorías y palabras clave fieles al contenido y justificar cada una.
+5. Detectar palabras clave y afirmaciones engañosas y sus riesgos.
+6. Probar la ficha con personas y revisar los metadatos con datos propios y fecha.
 
 ## Por qué importa
 
-El problema auténtico es la repetición frágil. La primera vez conviertes a mano: copias, pegas, ajustas los títulos, insertas la portada, exportas. La segunda vez olvidas un paso. A la quinta corrección, el EPUB tiene un título con fuente distinta, el documento para la correctora ya no coincide con él y nadie sabe cuál es el bueno.
+Una tienda con millones de títulos no puede mostrar todo. Debe seleccionar, y para eso usa lo que sabe de cada libro: sus metadatos y el comportamiento de los compradores. Si tu ficha es vaga, tu libro compite en ninguna parte. Si es exagerada o engañosa, puede aparecer ante la persona equivocada, que lo devolverá, lo criticará o lo ignorará, y las tiendas sancionan las prácticas que engañan.
 
-Una conversión escrita elimina la memoria del proceso. La fuente cambia, se ejecuta la instrucción y salen los dos archivos. Eso no garantiza que salgan bien, pero sí que salgan igual, y un error que se repite igual se puede encontrar y corregir de una vez.
+Los metadatos también viajan. Los distribuidores los copian a otras tiendas, bibliotecas y catálogos. Un error en el nombre de la autora o un subtítulo cambiado de una tienda a otra produce fichas duplicadas y confusas.
 
 | Tema | Mecanismo | Por qué importa |
-|---|---|---|
-| Línea de órdenes | Se escribe qué hacer, con qué y dónde | La instrucción se puede guardar y repetir |
-| Lector y escritor | Traducen a una estructura común y desde ella | Explica qué se conserva y qué no |
-| Plantillas y referencias | Definen la forma de la salida | El aspecto no depende de la fuente |
-| Metadatos | Título, autor, idioma | El libro digital se identifica correctamente |
-| Hoja de estilo | CSS aplicado al EPUB o HTML | Controlas la presentación |
-| Comprobación | Abrir y validar | Ninguna conversión se da por buena sin mirar |
+| --- | --- | --- |
+| Título y subtítulo | Nombran y precisan el contenido | Son lo primero que se lee en una lista |
+| Descripción | Argumenta a quién sirve y qué entrega | Decide si el clic se vuelve compra |
+| Categorías | Ubican en estanterías | Determinan quién te ve al explorar |
+| Palabras clave | Conectan con búsquedas reales | Atraen lectores que no conocen tu nombre |
+| Datos de serie y edición | Ordenan la relación entre libros | Evitan compras equivocadas |
 
 ## La idea, paso a paso
 
-### La línea de órdenes en diez minutos
+### Qué son los metadatos
 
-Una línea de órdenes es un lugar donde escribes una instrucción y el sistema la ejecuta. En Windows se llama PowerShell o símbolo del sistema; en macOS y Linux, terminal. No es magia ni requiere programar. Requiere precisión: un nombre mal escrito produce un error, no una suposición.
+La palabra suena técnica, pero la idea es cotidiana: datos sobre una cosa. La etiqueta de un frasco son metadatos del contenido. En el libro conviene separar tres grupos, aunque se mezclen en la práctica.
 
-La idea clave es la carpeta actual. La terminal siempre está «dentro» de alguna carpeta, y los nombres de archivo que escribes se buscan allí. La orden para cambiar de carpeta es `cd` seguida del nombre. Para ver qué hay, `ls` en muchos sistemas, o `dir` en Windows. Si una orden dice que un archivo no existe, lo primero es comprobar dónde estás.
+Los **descriptivos** dicen de qué trata y quién lo hizo: título, autor, colaboradores, descripción, materias, idioma, público. Los **comerciales** dicen cómo se vende: precio, formato, territorios, fecha de salida, disponibilidad. Los **técnicos** dicen cómo es el producto: identificador, páginas, dimensiones, peso, tipo de archivo, características de accesibilidad.
 
-Los nombres con espacios se escriben entre comillas. Para evitarte líos, nombra los archivos del proyecto sin espacios ni tildes: «relato-01.md» en lugar de «Relato número uno.md».
+Las grandes cadenas del libro intercambian estos datos con formatos normalizados. El más extendido es **ONIX for Books**, mantenido por EDItEUR. No necesitas escribirlo para autopublicar, porque las plataformas te dan formularios, pero saber que existe explica algo: detrás de cada campo hay una convención que otros sistemas leerán.
 
-Antes de usar Pandoc, instálalo desde su sitio oficial y comprueba que responde:
+El efecto práctico es que debes tener una **ficha maestra** propia, de la que copias a cada canal. Si escribes directamente en cada formulario, a los tres meses tendrás tres descripciones distintas y no sabrás cuál es la buena.
 
-```text
-pandoc --version
-```
+### El recorrido del lector
 
-La respuesta muestra la versión. Anótala. El comportamiento y los nombres de algunas opciones cambian entre versiones, así que una instrucción que funciona en una puede quejarse en otra. La referencia autorizada para tu instalación es el manual de esa versión y la ayuda que ofrece la orden `pandoc --help`.
+Antes de rellenar campos, mira el camino que hará alguien que todavía no te conoce. Casi nadie llega a una tienda buscando tu título. Llega con una necesidad («no sé por qué se me secan las plantas») o con un gusto («quiero una novela de misterio tranquila, sin violencia gráfica»).
 
-### La forma de una conversión
+![Secuencia de cinco pasos desde la necesidad del lector hasta la compra: búsqueda o exploración, aparición en resultados, clic, lectura de la ficha y decisión](../../../assets/diagramas/clases/24-08-1.svg)
 
-Una conversión necesita decir tres cosas: qué entra, qué sale y con qué opciones.
+La figura divide ese camino en cinco momentos y permite preguntar dónde se pierde la gente. Si tu libro nunca aparece, el problema probablemente esté en categorías, palabras o señales de la tienda. Si aparece y nadie entra, mira portada, título y precio. Si entran y no compran, revisa descripción, muestra y opiniones. La conclusión es que no existe «la ficha mala» en general: cada tramo tiene sus piezas. Deja de valer como embudo exacto, porque mucha gente llega por una recomendación, un enlace o una conversación y se salta los primeros pasos. En esos casos la ficha sigue confirmando o desmintiendo lo que le dijeron.
 
-```text
-pandoc capitulo.md -o capitulo.html
-```
+Este recorrido también explica un malentendido frecuente. Los metadatos ayudan a que te encuentren y a que te entiendan, pero no crean por sí solos el deseo de leer un libro. Un tema que nadie busca, un precio fuera de lo habitual o una portada que no comunica no se arreglan añadiendo palabras clave.
 
-Esto lee «capitulo.md» y escribe «capitulo.html». Pandoc deduce los formatos de las extensiones. Si quieres indicarlos, usas `-f` para el de origen y `-t` para el de destino.
+### Título y subtítulo
 
-```text
-pandoc -f markdown -t docx capitulo.md -o capitulo.docx
-```
+El **título** nombra. El **subtítulo** precisa. En ficción, el título puede ser evocador porque la portada, el género y la colección completan la información. En no ficción práctica, conviene que entre título y subtítulo se sepa qué problema aborda y para quién.
 
-Para HTML hay una diferencia que sorprende: por defecto produce un fragmento, sin la cabecera de una página completa. La opción `-s`, de documento autónomo, añade lo que falta. Si tu navegador muestra tildes rotas, probablemente olvidaste esa opción y falta la declaración de codificación.
+*Plantas que sobreviven* sugiere resistencia, pero no dice dónde ni para quién. Con un subtítulo como «Guía para departamentos con poca luz y poco tiempo» el lector que tiene ese problema se reconoce. Fíjate en que el subtítulo no promete que ninguna planta morirá; describe condiciones.
 
-Una precaución fundamental: la opción `-o` sobrescribe el archivo de salida sin preguntar. Si escribes como salida el nombre de tu original, lo perderás. Por eso conviene que las salidas vayan a una carpeta propia, «salida», y que los originales nunca estén en ella.
+Hay límites que respetar. Las tiendas suelen prohibir meter en el título frases publicitarias, listas de palabras clave, nombres de otros autores o marcas, afirmaciones de posición como «número uno». El título debe coincidir con el de la portada. Antes de fijarlo, búscalo: un título idéntico a otro muy conocido confundirá a quien busque, y en algunos casos puede haber marcas implicadas. Los títulos en sí suelen tener una protección distinta a la del contenido; eso depende de la ley aplicable y no es asesoría legal.
 
-### Lector, representación y escritor
+**Contraejemplo.** «Plantas que sobreviven: jardinería, huerto, suculentas, decoración, regalo para mamá, método definitivo». Cada añadido intenta aparecer en más búsquedas y degrada la ficha: se ve como spam, promete temas que el libro no trata y puede violar las reglas de la tienda.
 
-Pandoc no convierte directamente de un formato a otro. Lee la entrada y construye una representación interna: un árbol que dice «aquí hay un encabezado de nivel dos, con este texto; aquí un párrafo, que contiene una palabra enfatizada y una nota». Después, un escritor toma ese árbol y lo expresa en el formato de destino.
+### La descripción
 
-![Cinco pasos: leer el formato de entrada, construir una representación intermedia, aplicar filtros opcionales, escribir la salida y revisar](../../../assets/diagramas/clases/24-08-1.svg)
+La **descripción** es el texto de venta. Su trabajo no es resumir todo el libro, sino ayudar a una persona a decidir si es para ella. Una estructura útil para no ficción tiene cinco piezas.
 
-Esta forma de trabajar explica casi todo su comportamiento. Lo que la representación puede expresar, viaja. Lo que no puede expresar se pierde en la lectura, por muy bien que se viera en el original: un color puesto a mano, un cuadro de texto flotante, un espaciado particular. La figura simplifica los filtros, que pueden ser varios y aplicarse en orden.
+La **primera línea** nombra el problema o la persona: en la mayoría de las pantallas solo se ve el inicio antes de un «leer más», así que lo decisivo va arriba. Después, **qué encontrará**: dos o tres cosas concretas. Luego, **qué podrá hacer** al terminar, con honestidad. A continuación, **qué no es**, cuando hay una expectativa que conviene desarmar. Y al final, **quién lo escribe**, solo lo que respalde la confianza.
 
-Puedes ver ese árbol pidiendo como salida el formato `native`. Es una herramienta de diagnóstico excelente: si tu título aparece como párrafo en el árbol, el problema está en la lectura o en la fuente, no en el escritor.
+Antes, la descripción de Sofía:
 
-```text
-pandoc capitulo.md -t native
-```
+> «Este libro es fruto de años de pasión por la naturaleza y recoge una visión única sobre el mundo verde».
 
-Sin `-o`, el resultado se muestra en la propia ventana.
+Después:
 
-### De procesador a Markdown
+> «¿Se te mueren las plantas en un departamento con poca luz? Esta guía te ayuda a elegir especies que toleran la sombra, a regar sin ahogarlas y a reconocer a tiempo las señales de problema. Incluye fichas de cada planta y una tabla para saber qué hacer cuando las hojas amarillean. No es un tratado de botánica ni un manual de huerto».
 
-Los autores de Eulalia envían documentos de procesador. Convertirlos a Markdown le permite ver la estructura real de cada uno.
+La segunda versión pierde adornos y gana información. Un lector que la lee sabe si es para él. También sabe qué no esperar, y eso reduce compras equivocadas.
 
-```text
-pandoc relato.docx -t markdown --extract-media=medios -o relato.md
-```
+En ficción la lógica cambia: la descripción debe transmitir tono, protagonista, deseo y obstáculo, sin contar el desenlace. «Cuando Amanda hereda la librería de su padre, descubre que las cuentas no cuadran desde hace años. Para salvarla tendrá que preguntar a quienes prefieren callar» es un arranque que promete conflicto. «Una novela sobre la vida, la memoria y la familia» promete cualquier cosa.
 
-La opción `--extract-media` guarda las imágenes incrustadas en una carpeta y ajusta las referencias. Sin ella, las rutas apuntan a algo que no existe fuera del documento original.
+### Cuidado con las afirmaciones
 
-El resultado revela los hábitos de cada autor. Quien usó estilos de título verá almohadillas. Quien puso negrita y tamaño grande verá un párrafo en negrita, porque para el documento eso nunca fue un título. Las comillas rectas, los espacios dobles y las sangrías con tabulador aparecen tal cual o de forma rara. La conversión no arregla el original; lo desnuda.
+Toda frase de una descripción es una promesa. «Con este método tus plantas jamás morirán» es falsa y te expone a críticas. «Probado por cientos de lectores» sin datos es inventar. Las comparaciones con autores famosos («la nueva voz de tal escritora») suelen estar restringidas por las tiendas y, además, atraen expectativas que no controlas. En temas de salud, dinero o seguridad, las afirmaciones excesivas pueden causar daño real y en muchos lugares están reguladas; depende de la ley aplicable.
 
-Si el documento trae cambios registrados, decide qué hacer con ellos. Pandoc ofrece la opción `--track-changes`, con los valores para aceptarlos, rechazarlos o mostrarlos todos. Si no dices nada, se comporta como aceptándolos. Para una antología con correcciones pendientes, eso podría ser exactamente lo que no quieres. Revisa antes el documento y decide con el autor.
+### Categorías: la estantería
 
-### Varios archivos y su orden
+Las **categorías** son las ubicaciones temáticas de una tienda o un estándar. En librerías físicas y en la cadena del libro se usan esquemas como **BISAC**, mantenido por el Book Industry Study Group en el mercado estadounidense, y **Thema**, de EDItEUR, de alcance internacional. Cada tienda puede tener además su propio árbol.
 
-Cuando das varios archivos de entrada, Pandoc los une antes de interpretarlos, en el orden en que los escribes.
+Elegir categoría es responder: «¿en qué estantería buscaría este libro alguien que lo quiere?». No en cuál se vería mejor o habría menos competencia. Poner una guía de plantas en «novela juvenil» porque allí hay pocos libros la sacaría de la vista de quienes la necesitan y la mostraría a quienes no.
 
-```text
-pandoc 00-portadilla.md 01-faro.md 02-noria.md -o salida/antologia.epub
-```
+Se suele permitir un número limitado de categorías, y esa cifra cambia: verifica vigencia. Una buena elección combina una principal que describa el núcleo y una o dos más estrechas que añadan un ángulo, como «plantas de interior» o «hogar en espacios pequeños», si existen en el árbol de la tienda.
 
-El orden de la instrucción es el orden del libro. Esto es cómodo y peligroso: si un archivo no termina con una línea en blanco, su último párrafo puede pegarse al título del siguiente, y dos notas con el mismo nombre en archivos distintos pueden confundirse. Existe una opción que procesa cada archivo por separado; consulta el manual, porque cambia cómo se resuelven las referencias entre archivos.
+### Palabras clave: cómo busca la gente
 
-### Metadatos
+Las **palabras clave** son términos y frases que un lector podría escribir. No son las que tú usarías para hablar de tu obra, sino las que usa quien tiene el problema. Sofía dice «plantas de umbría»; sus lectores probablemente escriben «plantas para departamento oscuro» o «plantas que no necesitan sol».
 
-Un libro digital necesita saber cómo se llama, quién lo hizo y en qué idioma está. Los puedes escribir en un bloque al principio del primer archivo o en un archivo aparte.
+![Comparación entre las categorías, que ubican el libro en una estantería temática, y las palabras clave, que recogen cómo busca la gente](../../../assets/diagramas/clases/24-08-2.svg)
 
-```yaml
----
-title: "Cosas que se quedan"
-author: "Taller de la calle Sur (ficticio)"
-lang: es
----
-```
+La figura distingue dos herramientas que a veces se confunden. Las categorías son pocas y ordenan estanterías; las palabras clave capturan la forma de buscar. Conviene no repetir en las palabras lo que ya está en el título, la categoría o el nombre, porque las tiendas suelen leer esos campos por su cuenta, y gastar un espacio en repetición lo desperdicia. Deja de valer como regla universal: cada tienda decide qué indexa y puede cambiarlo.
 
-El idioma no es un adorno. Los lectores de pantalla y los sistemas de partición de palabras lo usan para pronunciar y cortar. Un libro en español declarado como inglés suena mal y se parte mal. Para un archivo de metadatos separado existe la opción `--metadata-file`, y cada dato suelto puede pasarse con `-M`.
+¿Cómo encontrarlas sin herramientas caras? Escribe en el buscador de la tienda y observa las sugerencias; pide a tres personas del público que describan cómo buscarían el libro; lee reseñas de libros similares y fíjate en las palabras que usan quienes compraron; revisa los índices de libros del mismo tema. Anota de dónde salió cada término. Las sugerencias del buscador indican que alguien escribe algo, no cuántos ni si comprará.
 
-### Generar un EPUB
+Las reglas suelen prohibir nombres de otros autores, marcas ajenas, afirmaciones temporales como «nuevo» u «oferta», y términos que no correspondan al contenido. El número de campos y el largo permitido cambian; verifica vigencia.
 
-Con los metadatos en su sitio, la orden básica es corta. Se le pueden añadir portada, índice y estilo.
+![Cuatro cuadrantes que cruzan una palabra clave fiel o ajena al contenido con una amplia o específica para orientar la elección](../../../assets/diagramas/clases/24-08-3.svg)
 
-```text
-pandoc meta.yaml 01-faro.md 02-noria.md \
-  --epub-cover-image=portada.jpg \
-  --toc --toc-depth=2 \
-  --css=estilo.css \
-  -o salida/antologia.epub
-```
+El cuadro cruza fidelidad y especificidad. El cuadrante más prometedor es el de la frase fiel y específica, porque quien la escribe tiene una necesidad que el libro cubre. El más peligroso combina amplitud y falsedad: atrae mucho público equivocado y expone la cuenta. El cuadro no mide demanda: una frase fiel y específica puede no ser buscada por nadie, y solo observar resultados lo dirá.
 
-La barra invertida al final de línea continúa la instrucción en la siguiente en terminales de Linux y macOS; en PowerShell el carácter de continuación es el acento grave. Si prefieres, escribe todo en una sola línea.
+### Autor, colaboradores, serie y edición
 
-`--toc` genera una tabla de contenido visible a partir de los encabezados, y `--toc-depth` limita hasta qué nivel. El EPUB incluye además su propia navegación, que el lector usa desde el menú. Pandoc divide el libro en varios documentos internos según el nivel de encabezado; el nombre de la opción que controla ese nivel ha cambiado entre versiones, así que búscala en el manual de la tuya.
+Los campos que parecen menores causan los errores más persistentes. El **nombre del autor** debe escribirse igual en todos los canales, con o sin segundo apellido, con o sin tildes, porque las variantes crean fichas separadas y dificultan que un lector encuentre el resto de tu obra. Declara los colaboradores (traductor, ilustrador, prologuista) con su papel, y solo con su consentimiento.
 
-La hoja de estilo se escribe en CSS. No hace falta saber mucho para empezar:
+La **serie** necesita nombre y número de volumen consistentes. Poner «Libro 1» en un título y «Vol. I» en otro fragmenta la colección. No declares serie si no la hay: algunas tiendas la usan para recomendar la siguiente entrega.
 
-```css
-body { line-height: 1.4; }
-h1 { text-align: center; margin-top: 3em; }
-p { text-indent: 1.2em; margin: 0; }
-h1 + p { text-indent: 0; }
-```
+La **edición** ayuda a no vender la antigua como nueva. Si lanzas una segunda edición ampliada, dilo en el campo correspondiente y en la descripción.
 
-La última regla quita la sangría al párrafo que sigue a un título. Recuerda que el lector de cada persona puede imponer su fuente, tamaño y márgenes. Tu hoja propone; la aplicación dispone. Evita fijar tamaños en unidades absolutas o colores de texto que dejen de verse en modo oscuro.
+### Público, edad y contenido sensible
 
-### Portada, índice y orden de las partes
+Muchas plataformas piden declarar si el libro tiene contenido para adultos y, en infantil y juvenil, un rango de edad. Son datos que protegen a lectores y cumplen reglas de la tienda. Declararlos mal puede ocultar el libro a quien lo quiere o mostrarlo a quien no debe. Si el libro trata temas difíciles, puedes advertirlo en la descripción con sobriedad. No es censura, es información.
 
-Tres decisiones del EPUB merecen pensarse antes de escribir la orden. La primera es la portada. La opción de portada incorpora una imagen que la aplicación de lectura mostrará en la biblioteca y al abrir. Usa una imagen que tengas derecho a usar y comprueba su proporción y su peso; las tiendas fijan medidas propias que cambian y que hay que consultar en el momento.
+### Coherencia entre canales
 
-La segunda es el índice. El EPUB tiene una navegación que la aplicación usa en su menú, y además puedes incluir una tabla visible dentro del libro. No son lo mismo. En un libro de relatos la tabla visible ayuda a elegir; en una novela con capítulos numerados quizá estorbe al comienzo de la lectura. Decídelo como lector, no porque la opción existe.
+La misma obra en varias tiendas debe mostrar la misma identidad: título, autor, serie, descripción esencial, materias. Puedes adaptar el largo o el formato a cada una, pero no las afirmaciones. Cuando cambies un dato, hazlo en la ficha maestra y luego en cada canal, con un registro de fecha. Los distribuidores pueden tardar en actualizar y algunos catálogos externos conservan versiones antiguas, así que revisa de vez en cuando.
 
-La tercera es el orden de las piezas preliminares y finales: portadilla, derechos, dedicatoria, relatos, notas sobre los autores. Cada una puede ser un archivo y la orden de conversión las pone en fila. Revisa dónde coloca el programa la tabla de contenido respecto de tus preliminares. Si no queda donde quieres, no la muevas a mano en la salida: busca la opción correspondiente en el manual o replantea qué necesitas.
+### Probar antes de publicar
 
-### Generar un DOCX con estilos propios
+Una ficha se puede ensayar. Muestra a cinco personas del público solo la portada, el título y las dos primeras líneas durante unos segundos, y pregunta: «¿De qué va? ¿Para quién es? ¿Qué esperarías encontrar?». Si las respuestas no coinciden con el libro, el problema está en la ficha, no en ellas.
 
-Para el DOCX, el aspecto se controla con un documento de referencia: un archivo cuyos estilos Pandoc copia. Puedes obtener el que usa por defecto, modificar sus estilos en tu procesador y usarlo.
+Otra prueba: entrega la descripción sin el título y pide que adivinen el tema. Y una prueba de coherencia: lee cada afirmación y localiza en el libro la página que la sostiene. Lo que no encuentres, bórralo.
 
-```text
-pandoc -o referencia.docx --print-default-data-file reference.docx
-pandoc antologia.md --reference-doc=referencia.docx -o salida/antologia.docx
-```
+### Revisar con datos, con prudencia
 
-Modifica los estilos, no el texto de muestra del documento de referencia: lo que cuenta es la definición de «Título 1», «Cuerpo de texto» y compañía. Si la correctora quiere interlineado doble y letra grande, se cambia una vez en la referencia y vale para todas las conversiones futuras.
+Después de publicar puedes observar ventas, búsquedas si el canal las muestra, devoluciones y reseñas. Cambiar metadatos puede ayudar, pero atribuir un cambio de ventas a una palabra concreta es difícil: influyen precio, temporada, promoción y azar. Si haces un cambio, cambia una cosa, anota fecha y espera un periodo suficiente antes de juzgar. Con pocas ventas, casi cualquier variación es ruido. La clase Reseñas, ranking y algoritmos vuelve sobre por qué no conviene creer que conoces la regla exacta de una tienda.
 
-No esperes reproducir un diseño complejo. El documento de referencia aporta estilos y configuración de página; no convierte una maqueta.
+### Qué cambia con la ficción, la no ficción, lo infantil y la poesía
 
-### Bloques y clases propias
+El mismo formulario sirve para libros muy distintos, pero el peso de cada campo cambia. En **no ficción** práctica la persona suele tener un problema, así que las palabras del problema importan más que el ingenio del título. En **ficción** pesan el género, el tono y las expectativas: quien lee novela romántica espera ciertas promesas sobre el desenlace, y quien lee misterio espera una pregunta que se resuelve. Fallar esas convenciones en la ficha confunde aunque la novela sea buena.
 
-Pandoc admite marcas para dar nombre a un trozo del texto, rodeándolo con líneas de dos puntos y una clase.
+En el libro **infantil**, quien compra casi nunca es quien lee. La descripción habla a adultos: para qué edad, qué tema trata, cuánto texto hay por página, si sirve para leer en voz alta. Un rango de edad irreal produce regalos que quedan sin abrir. En **poesía**, las búsquedas por palabras suelen ser débiles; pesan más la autoría, el tema reconocible y una muestra que deje oír la voz. No inventes para un poemario una utilidad que no tiene solo para rellenar campos.
 
-```markdown
-::: carta
-Querida Nieves: el faro sigue apagado.
-:::
-```
+### Un control final de coherencia
 
-En EPUB o HTML ese bloque sale con la clase indicada, y tu hoja de estilo puede sangrarlo o ponerlo en otra letra. En DOCX se puede asociar a un estilo con nombre mediante un atributo específico que describe el manual. Es una extensión propia: otras herramientas no la entenderán. Úsala para funciones que se repiten, como cartas, mensajes o citas largas, y no para cada capricho visual.
+Antes de publicar, pon una al lado de otra la portada, la página de créditos, la ficha de la agencia del identificador y el formulario de la tienda. Lee en voz alta título, subtítulo y autor en los cuatro. Las diferencias pequeñas (un artículo de más, una tilde que falta, un «y» convertido en signo) son las que más tarde dividen fichas. Comprueba además que el formato declarado coincida con el archivo, que la fecha no sea anterior a la publicación real y que la descripción no mencione un material extra que quitaste en la última revisión.
 
-### Plantillas y filtros
+### Diagnosticar por tramos
 
-Para HTML y otros formatos, Pandoc usa plantillas que deciden qué rodea al contenido. Puedes ver la predeterminada con `pandoc -D html`, copiarla y modificarla. Los filtros son programas que recorren el árbol y cambian elementos, por ejemplo convertir cierta clase en otra cosa. Se pueden escribir en el lenguaje Lua, que el programa trae integrado.
+Usa el recorrido como herramienta de diagnóstico con tres situaciones inventadas. Un libro que no aparece en ninguna búsqueda pide revisar primero categorías y palabras clave: quizá usan tu vocabulario y no el del lector. Un libro que se muestra y nadie abre pide mirar la miniatura, el título y el precio junto a los comparables, como los verá quien recorre la lista. Un libro que se abre y no se compra apunta a las primeras líneas de la descripción, a la muestra o a las opiniones.
 
-Aquí conviene una advertencia de seguridad. Un filtro es código que se ejecuta en tu equipo. No uses uno que hayas descargado o que te haya generado un asistente sin leerlo y entender qué hace. Lo mismo vale para las instrucciones que te pasen como «solo copia y pega».
+Este diagnóstico tiene un límite importante. Con muy pocas visitas no podrás distinguir una causa de otra, y cualquier porcentaje calculado sobre un puñado de personas engaña. En ese caso corrige lo que ya sabes que está mal, pide a lectores del público que te cuenten qué entienden y deja las mediciones para cuando haya volumen. Tampoco todos los canales muestran los mismos datos, así que anota cuáles puedes observar antes de prometerte un seguimiento que no existe.
 
-### PDF: otra pieza
+### La portada también es metadato visual
 
-Pandoc no compone PDF por sí mismo. Delega en un programa externo, a menudo un sistema LaTeX, y también puede usar motores basados en HTML. Si pides un PDF y no hay ninguno instalado, dará un error. La opción `--pdf-engine` elige cuál. La clase siguiente explica LaTeX, y con él entenderás por qué una conversión a PDF puede fallar con un mensaje largo y poco claro.
+La portada no es un campo de texto, pero actúa como uno: dice género, tono y público en una fracción de segundo. Una guía práctica con una cubierta de novela romántica confunde aunque todo lo escrito sea correcto. Comprueba que el título se lea en miniatura, que el contraste baste y que lo que sugiere la imagen coincida con la descripción. Mira cómo lucen diez libros de la categoría que elegiste: no para copiarlos, sino para saber qué señales reconoce ese lector y dónde quieres diferenciarte sin que dejen de reconocerte.
 
-### La ida y la vuelta con la correctora
+### La muestra gratuita como argumento
 
-La antología de Eulalia tiene un punto delicado. Ella genera un DOCX para que la correctora trabaje con cambios registrados. El documento vuelve corregido. ¿Qué pasa con la fuente en Markdown?
+Muchas tiendas ofrecen leer un fragmento inicial. Ese fragmento forma parte de la decisión y conviene revisarlo: si las primeras páginas son portadillas, agradecimientos y un prólogo largo, el lector no llega a lo que vino a comprar. Coloca al principio lo que demuestre el valor y deja lo accesorio para el final cuando la tradición del género lo permita. El índice en la muestra ayuda especialmente en no ficción.
 
-Hay dos estrategias. En la primera, la fuente sigue mandando: Eulalia revisa los cambios en el procesador, decide cuáles acepta y los escribe en los archivos de texto. Es lento, pero cada corrección pasa por sus ojos y la cadena queda intacta. En la segunda, convierte el documento corregido de nuevo a Markdown y compara con la fuente anterior. Es rápido y ruidoso: la ida y vuelta cambia saltos de línea, comillas o la forma de escribir ciertas marcas, y esas diferencias sin importancia tapan las que sí importan.
+### Fecha de salida y preventa
 
-Para reducir el ruido, algunas personas pasan la fuente una primera vez por la misma conversión de ida y vuelta, de modo que ambas versiones queden escritas con las mismas costumbres antes de compararlas. También ayuda la opción que controla el ajuste de líneas, para que el programa conserve tus saltos en lugar de repartir el texto a su manera. Consulta en el manual cómo se llama en tu versión.
-
-Elijas la que elijas, dilo antes de enviar. La correctora necesita saber que no conviene rehacer el diseño del documento, porque se perderá, y que las observaciones sobre aspecto irán en una nota aparte. Y tú necesitas un nombre de archivo que identifique la ronda, para no comparar contra la versión equivocada.
-
-### Fijar versiones y conservar la receta
-
-Un guion que funciona hoy puede fallar tras una actualización. Anota junto al proyecto la versión de Pandoc, la del motor de PDF si usas uno y la de cualquier filtro. Cuando actualices, hazlo entre entregas y no la víspera, ejecuta la conversión y compara las salidas con las anteriores antes de dar la novedad por buena. Guarda además una copia de cada entrega publicada: la receta permite regenerar, pero solo la copia demuestra qué se envió exactamente.
-
-### Guardar la conversión
-
-![Tres columnas que comparan escribir la orden a mano, guardarla en un guion y describirla en un archivo de ajustes](../../../assets/diagramas/clases/24-08-3.svg)
-
-La comparación ayuda a elegir. Empieza con órdenes sueltas mientras experimentas. En cuanto algo funciona, guárdalo. Un guion es un archivo de texto con las órdenes en secuencia; puede crear la carpeta de salida, convertir a los dos formatos y avisar si algo falla. Un archivo de ajustes, que Pandoc lee con la opción `-d`, describe la conversión en forma ordenada. La figura no resuelve cuál es mejor para ti: depende de quién tenga que ejecutarlo y en qué sistema.
-
-Un archivo de ajustes para el EPUB podría ser:
-
-```yaml
-input-files:
-  - meta.yaml
-  - 01-faro.md
-  - 02-noria.md
-output-file: salida/antologia.epub
-css:
-  - estilo.css
-toc: true
-toc-depth: 2
-```
-
-Y se ejecuta con `pandoc -d epub.yaml`. Los nombres de las claves deben coincidir con los que espera tu versión.
-
-Escribe junto al guion un archivo de instrucciones: qué necesita instalado, con qué versiones probaste, desde qué carpeta se ejecuta, qué produce y cómo saber si salió bien. Sin eso, dentro de un año el guion será un misterio incluso para ti.
-
-### Comprobar y clasificar pérdidas
-
-![Cuatro cuadrantes que cruzan si algo es estructura o aspecto con si el formato de destino puede expresarlo o no](../../../assets/diagramas/clases/24-08-2.svg)
-
-La matriz sirve para decidir qué hacer ante cada diferencia. Si la estructura cabe en el destino y no llegó, hay un error en la fuente o en las opciones, y se arregla. Si no cabe, como una tabla muy compleja en ciertos formatos, hay que rediseñar el contenido. El aspecto casi nunca se hereda: se define en la plantilla, la referencia o la hoja de estilo. Los límites entre cuadrantes no siempre son nítidos, y un mismo elemento puede comportarse distinto según la versión.
-
-Comprueba en orden: número de capítulos, índice, primer y último párrafo de cada uno, notas, imágenes, cursivas, caracteres especiales. Valida el EPUB con EPUBCheck y ábrelo en dos aplicaciones de lectura. Para el DOCX, ábrelo en el programa que usará la correctora y revisa que los estilos tengan los nombres esperados.
-
-Cuando encuentres un fallo, arréglalo en la fuente o en la configuración, nunca en la salida. Si retocas el EPUB a mano y luego vuelves a convertir, el retoque desaparece.
-
-### Leer los mensajes de error
-
-El primer día, casi todos los problemas son de tres tipos. El sistema responde que no conoce la orden: el programa no está instalado o la ventana se abrió antes de instalarlo; ciérrala, ábrela y prueba otra vez. Pandoc responde que no encuentra un archivo: estás en otra carpeta o el nombre no coincide, con mayúsculas incluidas en muchos sistemas. O avisa de que una opción no existe: tu versión es distinta de la que usaba el ejemplo que copiaste.
-
-Lee el mensaje entero antes de buscar ayuda. Suele nombrar el archivo o la opción culpable. Si hay muchas líneas, empieza por la primera que hable de error. Cuando pidas ayuda, incluye la orden exacta, el mensaje, la versión y un ejemplo mínimo que reproduzca el fallo, sin material privado. A veces, mientras preparas ese ejemplo, encuentras la causa.
-
-Los avisos no son errores, pero tampoco son ruido. Un aviso de que falta el título o de que no se encontró un recurso, como una imagen, significa que el archivo se generó incompleto. Trátalos como fallos hasta demostrar lo contrario.
-
-### Cuándo conviene y cuándo no
-
-Conviene cuando hay una fuente y varias salidas, cuando la conversión se repetirá, cuando quieres saber qué se hizo y cuando el diseño es moderado. No conviene para maquetas complejas, para un documento que se convertirá una sola vez y ya se ve bien con la exportación del procesador, o cuando nadie en el equipo puede mantener el guion. Un proceso que solo entiende una persona es un riesgo, aunque sea brillante.
-
-### Recursos, rutas y tamaños
-
-Las imágenes y hojas de estilo son recursos que la conversión necesita encontrar. Las rutas que escribes en la fuente se interpretan normalmente desde la carpeta donde ejecutas la orden, no desde donde está cada archivo. Por eso el mismo guion funciona en una carpeta y falla en otra. Existe una opción para indicar en qué carpetas buscar recursos, que en el manual figura como ruta de recursos. La alternativa sencilla es acordar que todo se ejecuta desde la raíz del proyecto y escribirlo en las instrucciones.
-
-El peso de las imágenes se hereda. Si incrustas fotografías directamente de una cámara, el EPUB pesará mucho, tardará en abrirse y algunas plataformas podrían rechazarlo o cobrarlo de otra manera según condiciones que debes revisar en el momento. Prepara copias reducidas en una carpeta de imágenes para publicación y conserva los originales aparte. La clase sobre tratamiento de imagen explica cómo hacerlo sin estropearlas.
-
-Incrustar una fuente tipográfica en el EPUB es posible mediante una opción, pero solo si su licencia lo permite, y la aplicación lectora puede no usarla. Antes de hacerlo pregúntate qué aporta al lector.
+La fecha es un metadato comercial con efectos. Declararla mal puede mostrar el libro como antiguo o prometer disponibilidad que no existe. Si usas preventa, revisa las condiciones vigentes: algunos canales exigen entregar el archivo antes de cierta fecha y penalizan los retrasos. Solo anuncia una fecha que puedas cumplir con margen para corregir problemas de revisión.
 
 ## Ejemplo guiado
 
-Los relatos, autores y textos de este apartado son ficticios.
+### Caso: la ficha de Sofía
 
-### Dos relatos y dos salidas
+Los datos son ficticios.
 
-Eulalia tiene «faro.docx» y «noria.docx». Crea la carpeta «antologia» con «originales», «fuente», «salida» y «estilos». Copia allí los documentos sin tocarlos.
+**Paso 1, lector.** Sofía define: persona adulta que vive en departamento, con poca luz natural, que ya ha perdido plantas y tiene poco tiempo.
 
-Convierte el primero:
+**Paso 2, promesa verificable.** Escribe: «ayuda a elegir plantas tolerantes a la sombra y a cuidarlas». Comprueba que el libro tiene fichas, tabla de problemas y criterios de selección. No escribe «garantiza que sobrevivan».
 
-```text
-pandoc originales/faro.docx -t markdown --extract-media=medios -o fuente/01-faro.md
-```
+**Paso 3, título y subtítulo.** Antes: *Plantas que sobreviven*. Después: *Plantas que sobreviven: guía para departamentos con poca luz*.
 
-Al abrirlo encuentra esto:
+**Paso 4, descripción.** Usa la versión mostrada arriba y añade una línea sobre su experiencia: «Sofía Salas ha cuidado plantas en un departamento orientado al sur durante varios inviernos». Es modesta y verdadera dentro del ejemplo. No se presenta como botánica.
 
-```markdown
-**El farero que no dormía**
+**Paso 5, categorías.** Elige la que describe plantas de interior y una segunda sobre hogar y espacios pequeños, y anota que verificará los nombres exactos en cada tienda.
 
-Nicasio contaba las olas. Decía que la séptima siempre era más larga\
-y que las demás lo sabían.
-```
+**Paso 6, palabras clave.** Justifica cada una:
 
-Hay dos problemas. El título es un párrafo en negrita, porque el autor no usó estilos. Y hay una barra al final de la primera línea, porque insertó un salto manual dentro del párrafo para «que quedara bonito». Lo corrige así:
+| Palabra clave | De dónde sale | Por qué es fiel |
+| --- | --- | --- |
+| plantas para departamento oscuro | Frase de dos lectoras | Es el problema central |
+| plantas de sombra para interior | Sugerencia del buscador | Cubre las fichas |
+| cómo regar sin ahogar | Reseñas de libros similares | Hay un capítulo entero |
+| hojas amarillas en plantas | Preguntas de lectores | La tabla de diagnóstico responde |
+| jardinería para principiantes | Uso común | El libro parte de cero |
 
-```markdown
-# El farero que no dormía
+Descarta «huerto en casa» porque no trata de alimentos, y «suculentas» porque muchas necesitan más luz de la que su lector tiene.
 
-Nicasio contaba las olas. Decía que la séptima siempre era más larga
-y que las demás lo sabían.
-```
+**Paso 7, prueba.** Cinco personas miran portada y dos líneas. Cuatro dicen que es para quien mata plantas en casa oscura; una cree que es sobre plantas medicinales. Sofía revisa la portada, que tenía un dibujo de hojas de aspecto herbolario, y la cambia.
 
-Consulta al autor antes de quitar el salto, porque en un relato podría ser intencionado. No lo era.
+**Paso 8, ficha maestra.** Guarda una tabla con cada campo, su valor, la fecha y los canales donde se copió.
 
-El segundo relato trae dos notas con el número uno cada una, porque venía de unir dos archivos. Las renombra con el nombre del relato. Después crea «meta.yaml» y «estilo.css», y escribe un guion «construir.sh»:
+El avance está en que cada campo responde a una pregunta del lector y puede defenderse con una prueba.
 
-```bash
-set -e
-mkdir -p salida
-pandoc meta.yaml fuente/01-faro.md fuente/02-noria.md \
-  --toc --css=estilos/estilo.css -o salida/antologia.epub
-pandoc meta.yaml fuente/01-faro.md fuente/02-noria.md \
-  --reference-doc=estilos/referencia.docx -o salida/antologia.docx
-echo "Listo: revisa los dos archivos en la carpeta salida"
-```
+### Caso 2: una novela mal ubicada
 
-La primera línea detiene el guion si una orden falla, para que no siga como si nada. En Windows, con PowerShell, la sintaxis del guion es distinta, aunque las órdenes de Pandoc son las mismas.
+Este segundo caso también es inventado. Amanda Reyes publica *La casa de las dos llaves*, una novela de misterio pausada, con una librera protagonista y sin escenas violentas explícitas. La clasifica como «thriller» porque cree que se vende mejor y pone entre las palabras clave «asesino en serie», que en la novela no aparece.
 
-### La revisión que cambió el guion
+Los primeros lectores que llegan por esas señales esperan tensión rápida y violencia. Las reseñas dicen que «no pasa nada». No están equivocadas desde su punto de vista: compraron otra cosa. El libro no es peor; la ficha prometió un género distinto.
 
-En el EPUB, el título del libro aparece, los dos relatos están en el índice y las notas enlazan. La imagen de la noria no se ve: la referencia apunta a «medios» y Eulalia ejecutó el guion desde la carpeta superior. Aclara en las instrucciones que se ejecuta desde «antologia». En el DOCX, los títulos salen con el azul del estilo por defecto; los cambia en el documento de referencia, no en la salida. Vuelve a ejecutar y ambos archivos se generan igual que antes, con los cambios pedidos y nada más.
+La revisión sigue el recorrido. Necesidad real: lectores que quieren un enigma tranquilo, con ambiente y personajes. Categoría: misterio de tono amable o el nombre equivalente que ofrezca la tienda. Palabras: «misterio en una librería», «novela de intriga sin violencia», «enigma familiar», todas verificables en el texto. Descripción:
 
-Cuando el autor del farero envía una corrección de una línea, Eulalia la aplica en la fuente Markdown, ejecuta el guion y manda los dos archivos en menos de lo que tardaba antes en abrir el primero. Y avisa al autor de que la fuente del libro es ahora ese archivo: si él sigue corrigiendo su documento de procesador, sus cambios no llegarán solos.
+> Antes: «Un thriller trepidante que no podrás soltar».
+> Después: «Amanda hereda una librería con dos cerraduras y una sola llave. Entre clientes de toda la vida y cuentas que no cuadran, descubre que su padre guardaba un secreto. Un misterio pausado, para quienes disfrutan los pueblos, los libros y las preguntas sin prisa».
 
-### Antes y después del proceso
+La nueva versión perderá a quien busque acción, y eso es bueno: evita compras que terminan en decepción. El criterio de éxito no es atraer a la mayor cantidad posible, sino a quienes disfrutarán. Amanda anota la fecha del cambio y observará durante unos meses reseñas y devoluciones, sin atribuir de inmediato cualquier movimiento a la ficha.
 
-Conviene mirar el caso de Eulalia como proceso y no como archivos. Antes, cada ronda implicaba abrir los documentos de los autores, copiar en uno maestro, rehacer el índice, exportar y revisar entero porque no sabía qué se había movido. Los errores eran distintos cada vez y por eso difíciles de encontrar.
+### Límites de las señales y lo que no controlas
 
-Después, la ronda consiste en editar la fuente, ejecutar y revisar lo que cambió más una lista fija de puntos. Los errores que quedan son estables: si una clase de bloque se ve mal, se ve mal en todos, y un solo arreglo los corrige. El coste se ha trasladado al principio, a limpiar los originales y escribir la receta. Para dos relatos y una sola entrega ese coste quizá no se recupere; para doce autores y cuatro rondas, probablemente sí. Haz la cuenta con tus números antes de decidir.
+Las tiendas combinan metadatos con ventas, devoluciones, reseñas, precio y otros datos que no publican por completo. Por eso desconfía de quien venda una fórmula infalible de palabras clave o prometa posicionar un libro en los primeros puestos. Puede que algunas recomendaciones sirvan, pero nadie ajeno a la tienda puede garantizarlas, y algunas tácticas, como inflar categorías, manipular ventas o comprar opiniones, vulneran las reglas.
+
+Lo que sí controlas es la claridad, la fidelidad, la coherencia y la calidad del objeto. Son menos espectaculares que un truco, pero protegen tu reputación y no dependen de un algoritmo que mañana puede cambiar.
+
+### Una hoja de ficha maestra, campo por campo
+
+Para que la ficha maestra sea usable, da a cada campo su propia fila con cuatro columnas: valor, fuente, fecha y canales. La «fuente» dice de dónde salió el dato: la portada, la página de créditos, la agencia del ISBN, tu decisión. Si el número de páginas cambia tras una corrección, sabrás que debes actualizar el dato físico. Si cambia el precio, sabrás en qué canales.
+
+Los campos mínimos son: título, subtítulo, autoría y colaboradores, serie y volumen, edición, idioma, identificador por formato, descripción larga, descripción corta, categorías, palabras clave, público o edad, avisos de contenido, precio por mercado, territorios, fecha de salida, número de páginas, dimensiones o tamaño de archivo, características de accesibilidad y biografía del autor. La descripción corta se escribe aparte: no es la larga cortada, sino una versión pensada para espacios pequeños que conserve la promesa principal.
+
+Conserva también las versiones anteriores. Si un cambio empeora las cosas, podrás volver atrás; si alguien pregunta qué decía tu ficha cuando compró, podrás responder.
 
 ## Práctica
 
-**Materiales:** Pandoc instalado desde su sitio oficial (anota la versión), un editor de texto, dos textos propios de al menos quinientas palabras cada uno, uno en formato de procesador, una imagen y una aplicación lectora de EPUB.
+### Taller: tu ficha maestra
 
-**Tiempo orientativo:** tres horas.
+**Materiales.** El manuscrito o resumen de tu libro, una hoja de cálculo, las reglas oficiales de metadatos de una tienda y cinco fichas de libros comparables.
 
-1. **Primera orden (20 minutos).** Abre la terminal, entra en la carpeta del proyecto y ejecuta la orden de versión y una conversión a HTML autónomo.
-2. **Importar (30 minutos).** Convierte el documento de procesador a Markdown extrayendo medios. Anota en una lista lo que hubo que limpiar.
-3. **Fuente (30 minutos).** Ordena los dos textos con encabezados coherentes, metadatos e idioma.
-4. **EPUB (40 minutos).** Genera el EPUB con portada, índice y hoja de estilo de al menos tres reglas.
-5. **DOCX (30 minutos).** Crea el documento de referencia, cambia dos estilos y genera el DOCX.
-6. **Guion (20 minutos).** Reúne las órdenes en un guion o archivos de ajustes y escribe las instrucciones.
-7. **Comprobación (10 minutos).** Borra la carpeta «salida», ejecuta de nuevo y confirma que todo se regenera.
+**Tiempo.** Unos 90 minutos.
 
-**Entregables:** carpeta «fuente», «estilo.css», «referencia.docx», guion, «LEEME.md», EPUB, DOCX y «comprobacion.md» con pérdidas clasificadas.
+1. **Lector (10 min).** Describe en tres frases a quién sirve el libro y qué problema o deseo atiende.
+2. **Comparables (20 min).** Anota de cinco fichas cómo arrancan, qué categorías usan y qué prometen. No copies frases.
+3. **Título y subtítulo (10 min).** Escribe tres opciones y elige con razón.
+4. **Descripción (20 min).** Redacta con las cinco piezas. Subraya cada afirmación y marca la página que la sostiene.
+5. **Categorías y palabras (15 min).** Justifica cada una, con su origen.
+6. **Reglas (10 min).** Anota límites y prohibiciones vigentes con fecha.
+7. **Prueba (15 min).** Pregunta a tres personas y registra las respuestas.
 
-Si no puedes instalar programas, existe una página de prueba en línea ofrecida por el proyecto; no subas textos ajenos ni privados. Declara en tus notas que la práctica quedó incompleta en la parte del guion.
+**Entregables.** `metadatos.md` con la ficha completa y justificaciones, `comparables.csv` y las respuestas de la prueba.
+
+Variante: escribe la misma ficha para ficción con protagonista, deseo y obstáculo, y compara qué cambió.
 
 ## Ejercicios
 
-**1. Leer la orden.** Explica en una frase cada parte de la orden que convierte «a.md» en «b.html» con documento autónomo e índice. *Criterio de aceptación:* nombras entrada, salida y efecto de cada opción. *Pista:* consulta la ayuda de tu versión.
+### 1. Primera línea
 
-**2. Ver el árbol.** Convierte un párrafo con un enlace y una nota a `native`. *Criterio:* señalas qué elementos aparecen. *Solución comentada:* verás el párrafo como lista de fragmentos, con el enlace como elemento propio y la nota como otro dentro del texto.
+Reescribe tres descripciones que empiecen con frases sobre el autor o la inspiración para que empiecen por el lector.
 
-**3. Diagnosticar un título perdido.** El índice del EPUB omite un relato. *Criterio:* das el paso que distingue fuente de escritor. *Solución:* mirar el árbol; si el título figura como párrafo, corregir la fuente.
+**Criterio de aceptación:** cada primera línea permite reconocer público o conflicto. **Pista:** usa la pregunta o la situación, no un adjetivo.
 
-**4. Cambiar el aspecto sin tocar la fuente.** Centra los títulos y quita la sangría del primer párrafo en el EPUB, y aumenta el interlineado en el DOCX. *Criterio:* no modificas ningún archivo de texto. *Pista:* uno se resuelve en la hoja de estilo y el otro en la referencia.
+### 2. Caza promesas
 
-**5. Hacerlo repetible.** Entrega tu guion a otra persona con las instrucciones. *Criterio:* genera los mismos archivos sin preguntarte. Si pregunta, anota qué faltaba y añádelo.
+En una descripción inventada, identifica afirmaciones que no se pueden probar y reescríbelas.
 
-**6. Decidir.** Un libro de cocina con fotos a media página y columnas: ¿lo producirías con Pandoc? *Criterio:* distingues la versión digital reajustable de la impresa. *Solución comentada:* puede servir para el borrador de texto y quizá un EPUB sencillo; la maqueta impresa requiere otra herramienta, y conviene que el texto tenga una sola fuente.
+**Criterio:** cada reescritura es verificable en el libro. **Solución comentada:** «el método definitivo» pasa a «un método en cuatro pasos para elegir especies».
+
+### 3. Categoría correcta
+
+Elige dos categorías para un libro de relatos sobre oficios y justifica.
+
+**Criterio:** ambas describen el contenido y al menos una es estrecha. **Pista:** ¿dónde buscaría quien quiere cuentos sobre trabajo?
+
+### 4. Palabras del lector
+
+Obtén diez términos preguntando a dos personas y explorando el buscador. Descarta cuatro y explica por qué.
+
+**Criterio:** cada descarte tiene una razón de fidelidad o utilidad. **Pista:** marca cuáles suenan a tu jerga.
+
+### 5. Ficha para dos tiendas
+
+Adapta una descripción a un límite más corto sin cambiar las afirmaciones.
+
+**Criterio:** las dos versiones sostienen lo mismo. **Pista:** recorta ejemplos, no condiciones.
+
+### 6. Revisión con datos
+
+Diseña un cambio de un solo elemento, su periodo de observación y qué dato mirarías.
+
+**Criterio:** define de antemano qué resultado te haría volver atrás. **Pista:** reconoce la incertidumbre con pocas ventas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-|---|---|---|
-| El archivo no se encuentra | La terminal está en otra carpeta | Cambiar de carpeta o usar la ruta completa |
-| El original desapareció | Se usó su nombre como salida | Salidas en carpeta aparte y copia previa |
-| Tildes rotas en HTML | Fragmento sin declaración de codificación | Usar documento autónomo y UTF-8 |
-| Imágenes ausentes | Rutas relativas a otra carpeta | Ejecutar desde la carpeta del proyecto o indicar rutas de recursos |
-| Los títulos no forman índice | Títulos falsos en el original | Corregir la fuente con encabezados |
-| Opción no reconocida | Versión distinta | Consultar el manual de la versión instalada |
-| Arreglos que se pierden | Se editó la salida | Corregir en la fuente o en la configuración |
+| --- | --- | --- |
+| Descripción sobre el autor, no el lector | Se escribe lo que el autor quiere decir | Abrir con el problema o conflicto |
+| Palabras clave ajenas | Buscar visibilidad rápida | Fidelidad como filtro primero |
+| Promesas absolutas | Imitar publicidad | Afirmaciones verificables |
+| Nombre de autor distinto entre tiendas | Sin ficha maestra | Fijar una forma y copiarla |
+| Título relleno de términos | Creer que más palabras ayudan | Título limpio y coincidente con portada |
+| Categoría elegida por poca competencia | Cálculo sin lector | Ubicar donde lo buscaría quien lo quiere |
+| Metadatos desactualizados | No registrar cambios | Fecha y revisión periódica |
 
-El error más caro es sobrescribir un original. Antes de automatizar, comprueba tres veces los nombres de salida. El segundo es convertir documentos con cambios pendientes sin decidir qué se hace con ellos: puedes publicar correcciones que el autor no había aceptado. El tercero es copiar un guion de internet y ejecutarlo sin leerlo, en una carpeta con material valioso.
+El más grave es la palabra clave o afirmación engañosa, porque combina daño al lector y riesgo para la cuenta. Las tiendas pueden retirar fichas o sancionar, según sus reglas vigentes. El más costoso a largo plazo es el nombre inconsistente, porque fragmenta tu catálogo y es difícil de unificar después.
 
 ## Autoevaluación
 
-**1. ¿Por qué una conversión puede perder un color aplicado a mano?**
+**1. ¿Qué diferencia un metadato descriptivo de uno comercial?**
 
 <details><summary>Respuesta</summary>
 
-Porque la representación interna describe sobre todo estructura y no conserva cada decisión de formato directo. Lo que no se representa no puede escribirse en la salida.
+El descriptivo dice qué es y de qué trata; el comercial, cómo se vende: precio, territorios, fecha, disponibilidad.
 
 </details>
 
-**2. ¿Qué hace `-o` y qué riesgo tiene?**
+**2. ¿Por qué la primera línea de la descripción pesa tanto?**
 
 <details><summary>Respuesta</summary>
 
-Indica el archivo de salida. Sobrescribe sin preguntar, así que un nombre equivocado puede destruir un archivo existente.
+Porque en muchas pantallas es lo único visible antes de desplegar, y ahí el lector decide si sigue.
 
 </details>
 
-**3. ¿Para qué sirve el documento de referencia?**
+**3. ¿Por qué no usar el nombre de un autor famoso como palabra clave?**
 
 <details><summary>Respuesta</summary>
 
-Para definir los estilos que tendrá el DOCX generado. Se cambian allí una vez y valen para todas las conversiones.
+Porque engaña al lector sobre el contenido, puede vulnerar reglas de la tienda y derechos ajenos, y atrae a personas que no quieren tu libro.
 
 </details>
 
-**4. ¿Por qué declarar el idioma?**
+**4. ¿Qué hace una categoría que no hace una palabra clave?**
 
 <details><summary>Respuesta</summary>
 
-Porque lectores de pantalla, partición de palabras y correctores lo usan. Un idioma mal declarado afecta a la accesibilidad y a la presentación.
+Ubica el libro en una estantería definida que se explora, mientras la palabra clave recoge frases que alguien escribe al buscar.
 
 </details>
 
-**5. El título aparece como párrafo en el árbol interno. ¿Dónde está el problema?**
+**5. ¿Cómo sabes si una afirmación de la ficha es aceptable?**
 
 <details><summary>Respuesta</summary>
 
-En la fuente o en su lectura, no en el escritor. Hay que marcarlo como encabezado.
+Si puedes señalar en el libro la parte que la sostiene, si no promete resultados que no controlas y si respeta las reglas del canal y la ley aplicable.
 
 </details>
 
-**6. ¿Qué pasa al pedir un PDF sin motor instalado?**
+**6. Cambiaste dos palabras clave y las ventas subieron. ¿Probaste que funcionaron?**
 
 <details><summary>Respuesta</summary>
 
-Falla, porque Pandoc delega la composición en un programa externo.
+No necesariamente. Pueden haber influido temporada, promoción o azar. Con un cambio aislado, fecha y un periodo comparable hay más indicios, sin certeza.
 
 </details>
 
-**7. ¿Qué debe contener el archivo de instrucciones de un guion?**
+**7. ¿Para qué sirve la ficha maestra?**
 
 <details><summary>Respuesta</summary>
 
-Requisitos y versiones, carpeta desde la que se ejecuta, archivos que produce y forma de comprobar el resultado.
-
-</details>
-
-**8. ¿Por qué no retocar a mano el EPUB generado?**
-
-<details><summary>Respuesta</summary>
-
-Porque la siguiente conversión borra el retoque y deja de haber una fuente única. El arreglo va en la fuente, la hoja de estilo o las opciones.
+Para que todos los canales partan de la misma fuente, los cambios se propaguen y se sepa qué se publicó y cuándo.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-|---|---|---|
-| Línea de órdenes | command line | Interfaz en la que se escriben instrucciones para el sistema |
-| Lector | reader | Parte de Pandoc que interpreta el formato de entrada |
-| Escritor | writer | Parte que produce el formato de salida |
-| Representación interna | abstract syntax tree | Árbol de elementos del documento usado entre lectura y escritura |
-| Documento autónomo | standalone document | Salida con todo lo necesario para abrirse por sí sola |
-| Documento de referencia | reference doc | Archivo cuyos estilos se copian a un DOCX generado |
-| Plantilla | template | Estructura que rodea el contenido en ciertos formatos |
-| Filtro | filter | Programa que modifica el árbol antes de escribir la salida |
-| Guion | script | Archivo con órdenes que se ejecutan en secuencia |
-| Archivo de ajustes | defaults file | Descripción en un archivo de las opciones de una conversión |
+| --- | --- | --- |
+| Metadatos | metadata | Datos que describen, venden y ubican un libro. |
+| ONIX | ONIX for Books | Formato normalizado para intercambiar datos de libros. |
+| BISAC | BISAC Subject Headings | Esquema de materias usado sobre todo en Estados Unidos. |
+| Thema | Thema subject scheme | Esquema internacional de materias para el comercio del libro. |
+| Palabra clave | keyword | Término o frase que un lector escribiría al buscar. |
+| Categoría | category | Ubicación temática dentro de una tienda o estándar. |
+| Descubribilidad | discoverability | Capacidad de que un libro sea encontrado. |
+| Ficha maestra | master record | Fuente propia de los metadatos de una obra. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un guion de conversión documentado que transforma un texto en EPUB y en DOCX.
+El artefacto es la ficha de metadatos completa con descripción, categorías y palabras clave justificadas.
 
-**Lista de verificación:**
+Lista de verificación:
 
-- Las salidas se regeneran desde cero con una sola acción.
-- Los originales quedan intactos.
-- El EPUB tiene metadatos, idioma, índice y estilo propio.
-- El DOCX usa estilos definidos en la referencia.
-- Las instrucciones indican versiones y carpeta de ejecución.
-- Hay un informe de comprobación con pérdidas clasificadas.
-- Se validó el EPUB o se declaró que no fue posible.
+- Título y subtítulo coinciden con la portada.
+- La primera línea de la descripción nombra lector o conflicto.
+- Cada afirmación se puede sostener con el libro.
+- Cada categoría y palabra clave tiene justificación y origen.
+- Autor, serie y edición están escritos de forma uniforme.
+- Las reglas del canal tienen fecha de consulta.
+- Hay resultados de una prueba con lectores.
 
-| Nivel | Descripción |
-|---|---|
-| Insuficiente | Órdenes sueltas sin revisar el resultado |
-| Suficiente | Guion que genera ambos formatos y revisión básica |
-| Sólido | Además, otra persona lo ejecuta sin ayuda y las pérdidas están justificadas y resueltas en la fuente |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Descripción | Genérica | Dice a quién sirve | Probada y ajustada |
+| Palabras clave | Lista sin razones | Justificadas y fieles | Con origen y descartes |
+| Coherencia | Variaciones | Ficha maestra | Registro de cambios por canal |
 
 ## Límites
 
-La clase no cubre filtros avanzados, bibliografías con citas automáticas ni plantillas complejas. Las opciones citadas corresponden al uso habitual y algunas cambian de nombre o de efecto entre versiones: el manual de la tuya manda.
+Esta clase trata los metadatos para vender en tiendas; los esquemas completos, la catalogación bibliotecaria y el intercambio ONIX se estudian en Metadatos, identificadores y descubribilidad. No enseña a adivinar el algoritmo de ninguna tienda: nadie externo conoce con certeza sus reglas y estas cambian.
 
-Ninguna conversión es perfecta. Pandoc declara que la traducción desde formatos más expresivos puede perder información. La responsabilidad de revisar sigue siendo tuya.
+Las convenciones varían: la extensión esperada de una descripción, el tono y el uso de citas de terceros difieren entre mercados y géneros. Las citas de elogio deben ser reales, autorizadas y fieles. Sobre derechos: no uses marcas ni nombres ajenos para atraer tráfico. Sobre accesibilidad: escribe descripciones con párrafos cortos y sin depender de emojis o mayúsculas continuas, que dificultan la lectura con ayudas. Sobre inteligencia artificial: un borrador generado puede inventar premios, lectores o beneficios; verifica cada frase y declara el uso según las reglas vigentes de la plataforma.
 
-Las tiendas y distribuidores imponen requisitos propios a los archivos que aceptan. Cambian, no se consultaron para esta versión y debes revisarlos en su fuente oficial antes de subir nada, anotando la fecha.
+### ¿Puedo cambiar la descripción después de publicar?
 
-Sobre derechos, unir relatos de varias personas exige su autorización para publicarlos; convertir un archivo no otorga derechos. Depende de la ley aplicable y no es asesoría legal. Sobre IA, si un asistente te redacta órdenes o filtros, léelos, pruébalos en una copia y declara su uso. Sobre accesibilidad, encabezados reales, idioma declarado, texto alternativo y orden de lectura son responsabilidad de la fuente.
+En general sí, aunque algunos canales tardan en propagar el cambio. Registra la fecha y la versión anterior.
 
-### Preguntas frecuentes
+### ¿Sirve copiar las categorías de un libro que vende mucho?
 
-**¿Necesito saber programar?** No para las conversiones básicas. Necesitas cuidado al escribir y disposición a leer mensajes de error.
+Sirve como pista para entender dónde se agrupan libros parecidos, no como receta. Ese título puede estar ubicado por razones que no aplican al tuyo, y una categoría ajena a tu contenido vuelve a mostrarte ante el lector equivocado. Úsala solo si tu libro cabe allí con la misma honestidad.
 
-**¿Puede Pandoc convertir un PDF a Markdown?** El PDF no está entre sus formatos de entrada. Busca el original.
+### ¿Cuántas palabras clave debo usar?
+
+Las que el canal permita y puedas justificar. Rellenar un campo con términos débiles no es mejor que dejar uno en blanco; verifica las reglas vigentes.
 
 ## Fuentes
 
-- John MacFarlane, Pandoc User's Guide. Qué respalda: opciones de conversión, metadatos, EPUB, documento de referencia, archivos de ajustes y filtros. (oficial; verificada: https://pandoc.org/MANUAL.html; consultada el 2026-12-25).
-- Documentación oficial de Pandoc sobre filtros Lua. Qué respalda: el funcionamiento de las transformaciones sobre el árbol. (oficial; verificada: https://pandoc.org/lua-filters.html; consultada el 2026-12-25).
-- W3C, EPUB 3. Qué respalda: la estructura, los metadatos y la navegación del formato. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
-- W3C, EPUBCheck, herramienta de validación de publicaciones EPUB. Qué respalda: la comprobación técnica del archivo. (oficial; verificada: https://www.w3.org/publishing/epubcheck/; consultada el 2026-12-25).
-- W3C, especificaciones de CSS. Qué respalda: las reglas de la hoja de estilo. (oficial; verificada: https://www.w3.org/Style/CSS/; consultada el 2026-12-25).
-- CommonMark, especificación. Qué respalda: la base de la sintaxis de entrada. (oficial; verificada: https://spec.commonmark.org/0.31.2/; consultada el 2026-12-25).
+- EDItEUR, ONIX for Books. Qué respalda: el intercambio normalizado de metadatos (oficial; verificada: https://www.editeur.org/8/ONIX/; consultada el 2026-12-25).
+- EDItEUR, esquema de materias Thema. Qué respalda: la clasificación temática internacional (oficial; verificada: https://www.editeur.org/151/Thema/; consultada el 2026-12-25).
+- Book Industry Study Group, códigos BISAC. Qué respalda: las materias usadas en el mercado estadounidense (ficha confirmada: https://www.editeur.org/151/Thema/; consultada el 2026-12-25; contenido no consultado; la página de EDItEUR confirma la existencia de las materias BISAC; el sitio de BISG bloqueó la consulta).
+- Amazon Kindle Direct Publishing, guías oficiales de metadatos y contenido. Qué respalda: límites y prohibiciones de un canal concreto (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G201097560 , https://kdp.amazon.com/en_US/help/topic/G200672390; consultada el 2026-12-25).
+- IBPA (Independent Book Publishers Association), materiales sobre metadatos para editoriales independientes. Qué respalda: buenas prácticas de ficha (sin confirmar: el sitio de IBPA bloqueó la consulta).
+- Alison Baverstock, *How to Market Books*. Qué respalda: la redacción orientada al lector (ficha confirmada: https://lccn.loc.gov/2019002620; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase continúa «Markdown» y se relaciona con «Archivos digitales: EPUB y PDF», que describe los formatos de salida, y con «HTML/CSS para EPUB», donde profundizarás en la presentación. Enlaza además con «Automatización editorial: macros, scripts y plantillas», porque tu guion es una primera automatización, y con «QA digital».
+Esta clase se conecta con Metadatos, identificadores y descubribilidad, donde el tema se amplía, y con Reseñas, ranking y algoritmos, que muestra qué otras señales pesan en la visibilidad. También se apoya en el trabajo de público y marca de Autor profesional y negocio.
 
-La siguiente clase es «LaTeX». Allí el texto marcado se convierte en páginas compuestas con gran precisión. Vas a ver qué gana un libro con ecuaciones, referencias y bibliografía, y qué cuesta aprenderlo. Guarda tu guion: si más adelante instalas un motor de composición, podrás añadir un PDF a la misma cadena.
+El siguiente paso es Precio, impresión y regalías: ya sabes cómo presentar tu libro; ahora hay que decidir cuánto cuesta y qué recibes.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.07](../../24/07/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.09 →](../../24/09/README.md)**
+**[← Clase 24.07](../../24/07/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.09 →](../../24/09/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

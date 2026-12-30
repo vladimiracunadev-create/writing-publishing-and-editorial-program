@@ -1,389 +1,393 @@
 <div align="center">
 
-# 📗 Clase 41.07 — Edición renacentista y Aldo Manuzio
+# 📗 Clase 41.07 — Lanzamiento: calendario y plan
 
-**Bloque 41 · Historia del libro y de la edición · clase 7 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 7 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.06](../../41/06/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.08 →](../../41/08/README.md)**
+**[← Clase 41.06](../../41/06/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.08 →](../../41/08/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En Incunables y primeros impresores viste que hacia finales del siglo quince había en Europa muchos talleres, competencia intensa y existencias sin vender. Aprendiste a distinguir texto, edición y ejemplar, y a razonar el riesgo de una tirada. Ahora estudias a un impresor y editor que, en ese mercado, construyó algo reconocible: **Aldo Manuzio**, activo en Venecia desde la última década del siglo quince hasta su muerte en 1515.
+Aquí convergen casi todas las clases anteriores: la ficha de público, los textos, la cubierta, el dossier y la lista de contactos. Traes además de La editorial como empresa la disciplina del presupuesto y, de las clases sobre producción y distribución, la noción de que un libro tarda en fabricarse, en llegar a un almacén y en aparecer en un catálogo.
 
-No es una vida de santo. Aldo no inventó la imprenta, ni el formato pequeño, ni la filología. Hizo un conjunto de elecciones coherentes sobre qué publicar, con qué calidad de texto, con qué letra, en qué tamaño y bajo qué señal. Esa coherencia es lo que interesa a quien edita hoy.
+El caso es inventado. La editorial Ribera Alta publicará *Manual del huerto en sombra*, de Carmen Ríos, el 4 de octubre. Hoy es finales de junio. El equipo son dos personas y la autora, hay un presupuesto de promoción de 600 unidades de la moneda local, cifra hipotética, y unas 120 horas repartidas. Alguien propone «hacer todo la semana de salida para que explote».
 
-El caso que nos acompañará es inventado. Benjamín Orellana dirige un pequeño sello que va a lanzar una serie de clásicos breves. Quiere anunciar que «como Aldo Manuzio, inventamos el libro de bolsillo». Su diseñadora le pregunta qué decisiones concretas piensa tomar y cuáles de ellas se parecen de verdad a las del veneciano.
-
-Vas a producir `ficha-manuzio.md`: una ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto, separando lo documentado de lo interpretado.
+Vas a producir `calendario-lanzamiento.csv`, semana a semana desde tres meses antes hasta tres meses después, con responsable, costo, horas, dependencia y meta medible de cada acción, y una nota de una página con la definición de éxito y el plan si algo se retrasa.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Situar a Aldo Manuzio en la Venecia de su época y explicar qué condiciones hicieron posible su proyecto.
-2. Describir su programa de clásicos griegos y latinos y el trabajo filológico que exigía.
-3. Analizar la letra cursiva y el formato en octavo como decisiones con ventajas y costos.
-4. Reconocer el papel de socios, grabadores, estudiosos y correctores en una obra atribuida a una persona.
-5. Explicar cómo una marca, un prefacio y un privilegio construyen y protegen una identidad editorial.
-6. Distinguir mérito personal, condiciones de contexto y leyenda posterior.
+1. Organizar un lanzamiento en fases con objetivos distintos.
+2. Construir un calendario hacia atrás desde la fecha de publicación identificando dependencias.
+3. Asignar responsable, costo, horas y meta a cada acción.
+4. Decidir cuánto concentrar en la semana de salida y qué reservar para después.
+5. Definir de antemano qué se considerará éxito con indicadores que puedas observar.
+6. Prever retrasos y fallos con alternativas y puntos de decisión.
 
 ## Por qué importa
 
-Las preguntas de Aldo son las de cualquier catálogo: qué obras elegir, qué versión ofrecer, para qué lector diseñar y cómo lograr que ese lector reconozca tus libros. La diferencia entre un sello y un montón de títulos está en la repetición inteligente de criterios.
+Una fecha de publicación organiza esfuerzos que, dispersos, se pierden. Si en la misma semana el libro aparece en la librería, en un medio local y en el boletín, cada aparición refuerza las otras. Si ocurren con dos meses de distancia, cada una empieza de cero.
 
-Además, muchas cosas que un editor actual maneja tienen aquí un antecedente claro: la colección de textos sin aparato para leer con gusto, la tipografía propia como seña, el aviso contra copias ilegítimas. Entender sus límites evita usar la historia como publicidad.
+El problema es que la concentración se entiende mal. Muchos planes ponen todo en siete días y nada antes ni después. Antes, porque nadie pensó en los plazos de las revistas o en que la imprenta necesita semanas. Después, porque el equipo llega exhausto y sin dinero. El libro, sin embargo, sigue ahí el mes siguiente.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Programa editorial | Selección sostenida de un tipo de obras | Da identidad y atrae a un lector reconocible |
-| Cuidado del texto | Comparación de manuscritos y corrección | El valor del libro depende de lo que dice |
-| Tipografía | Letras diseñadas para lenguas y usos | Afecta legibilidad, espacio y reconocimiento |
-| Formato | Pliego doblado en octavo y tiradas amplias | Cambia dónde y cómo se lee |
-| Marca y privilegio | Señal visible y exclusiva temporal | Protege reputación e inversión |
-| Contexto | Ciudad, capital y saber disponibles | Explica por qué allí y entonces |
+| Fases | Cada periodo tiene un objetivo | Evita pedir compra a quien aún no sabe nada |
+| Calendario inverso | Se parte de la fecha y se retrocede | Descubre plazos que ya vencen |
+| Dependencias | Una acción necesita otra | Señala dónde un retraso se contagia |
+| Responsable | Cada fila tiene un nombre | Lo de todos no lo hace nadie |
+| Meta | Resultado esperado y observable | Permite decidir después |
+| Reserva | Dinero y tiempo sin asignar | Paga lo que funcione y lo imprevisto |
 
 ## La idea, paso a paso
 
-### El humanismo y la necesidad de buenos textos
+### Qué es un lanzamiento
 
-Se llama **humanismo** renacentista al movimiento que puso en el centro el estudio de las lenguas y las obras de la antigüedad griega y latina: gramática, retórica, poesía, historia y filosofía moral. Sus practicantes querían leer a los autores antiguos en textos fiables, no solo a través de resúmenes, traducciones indirectas y comentarios acumulados.
+Un **lanzamiento** es el conjunto de acciones coordinadas en torno a la fecha en que un libro se pone a disposición del público, para que las personas interesadas se enteren, puedan conseguirlo y tengan razones para hacerlo pronto. No es un evento. La presentación es una de sus piezas.
 
-Esa exigencia tiene una consecuencia editorial. Si imprimes un texto lleno de errores, los multiplicas. La **filología**, el estudio riguroso de los textos y su transmisión, se vuelve parte de la producción. Comparar manuscritos, reconocer corrupciones y proponer enmiendas, lo que viste con los copistas, pasa ahora por el taller.
+Tiene tres metas posibles que conviene separar: **dar a conocer**, **vender en un periodo** y **crear base** para el futuro, como suscriptores, relaciones con librerías o una primera tanda de lectores que opinen. Un primer libro puede tener sobre todo la tercera; una guía estacional, la segunda. El orden de prioridad cambia el calendario.
 
-### Quién era Aldo
+### Elegir la fecha
 
-Aldo Manuzio nació hacia mediados del siglo quince en el Lacio, estudió latín y griego y fue maestro de jóvenes de familias nobles antes de dedicarse a imprimir. Llegó a Venecia ya adulto, con una formación de erudito y con un proyecto educativo: poner al alcance los textos griegos en su lengua original y en buenas condiciones.
+La fecha no se toma del aire. Depende de cuándo estarán los ejemplares, de los plazos de la distribuidora y de las tiendas, de la temporada del tema y de lo que ocurrirá alrededor. Una guía de huerto en sombra tiene sentido antes de una época de siembra. Publicar en plena temporada de grandes novedades significa competir por la atención de medios y mesas.
 
-Instaló su actividad en torno a 1494 y 1495. No trabajó solo: se asoció con Andrea Torresani, impresor y comerciante con experiencia, que con el tiempo fue además su suegro, y el patricio Pierfrancesco Barbarigo participó también en la sociedad. El dato es importante: la empresa que asociamos a un nombre tenía socios que aportaban capital y que conservaban intereses en las decisiones.
+Fija la fecha cuando tengas confirmación de producción, no cuando te ilusione. Deja un margen entre la llegada de los ejemplares y la salida. Y si vas a registrar el libro en catálogos o tiendas con antelación, recuerda que la fecha se difunde y cambiarla tiene costos.
 
-### El programa griego
+### Las fases
 
-El griego era entonces un terreno difícil para un impresor. Había pocos tipos, la escritura manuscrita griega era muy ligada y llena de acentos, espíritus y abreviaturas, y el público que podía leerlo era reducido. Aldo convirtió esa dificultad en su campo. Publicó gramáticas, y entre 1495 y 1498 una gran edición de Aristóteles en varios volúmenes, seguida de autores como Aristófanes, Tucídides, Sófocles, Heródoto o Platón en los años siguientes.
+![Secuencia de fases de un lanzamiento desde tres meses antes de la publicación hasta el balance tres meses después](../../../assets/diagramas/clases/41-07-1.svg)
 
-Para hacerlo necesitaba tres cosas: manuscritos, personas que supieran griego y tipos. Venecia tenía vínculos antiguos con el mundo bizantino, una colección de manuscritos griegos legada por el cardenal Besarión y una comunidad de griegos instalados en la ciudad, algunos de los cuales colaboraron en los talleres. Alrededor de Aldo se reunió un círculo de estudiosos conocido como la **Neacademia** o Academia Aldina, donde al parecer se discutían textos y se usaba el griego.
+La secuencia muestra que cada tramo prepara el siguiente y que el balance forma parte del lanzamiento. Las duraciones son una referencia para un libro de este tamaño. No valen como norma: una novela que busca reseñas en publicaciones de cierre largo puede necesitar seis meses previos, y un libro que responde a una actualidad puede salir en semanas.
 
-Las letras griegas de sus libros imitaban la escritura cursiva de los eruditos, con muchas ligaduras. Fueron influyentes y también criticadas después por su complejidad. Tienes aquí un contraejemplo útil: no toda decisión tipográfica de un gran editor fue la más legible.
+**Preparar.** Se cierran datos: ISBN, precio, formato, fecha. Se terminan textos e imágenes, se crea la página del libro, se abre el formulario del boletín, se hace la lista de contactos y se escriben las metas. Casi nada se ve desde fuera y todo lo posterior depende de ello.
 
-### Conseguir los manuscritos
+**Sembrar.** Salen los ejemplares de lectura previa, se escribe a los medios con plazos largos, se informa a las librerías y bibliotecas con los datos para pedir, se agenda la presentación. Es el momento de corregir: si los prelectores no entienden algo de la ficha, todavía se puede.
 
-Publicar un autor griego empezaba mucho antes de componer. Había que saber dónde existían copias, pedirlas, pagarlas o convencer a su dueño de que las prestara. Algunos poseedores desconfiaban, porque un manuscrito raro perdía parte de su valor cuando su contenido circulaba impreso, y porque el objeto podía volver dañado: era habitual que el ejemplar usado en el taller saliera marcado con las señales del cajista y manchado de tinta.
+**Anunciar.** El público propio y el afín conocen el libro: cubierta, adelantos, preventa si la hay, convocatoria de actos.
 
-Aldo tejió por ello una red de corresponsales y amigos en distintos lugares que le enviaban textos, noticias y lecturas. Ese trabajo de relaciones es editorial en sentido pleno. Hoy lo reconoces cuando un editor busca los derechos, localiza a los herederos o consigue una fotografía de archivo: la calidad de lo que publicas depende de a qué materiales logras acceder.
+**Salir.** Todo lo que puede coincidir coincide. Se comprueba cada hora, el primer día, que el libro se puede comprar donde se dice.
 
-La consecuencia para el texto es que el azar de la disponibilidad influye en lo que se imprime. Si la única copia al alcance era mediocre, la primera edición heredaba sus defectos, por mucho saber que hubiera en el taller.
+**Sostener.** Clubes, ferias, charlas, respuestas a lectores, segundas acciones con quien no pudo antes.
 
-### Enseñar la lengua para crear lectores
+**Balancear.** Se compara con las metas y se decide qué continúa.
 
-Un programa de obras en griego tiene un problema evidente: hay pocas personas capaces de leerlas. Aldo atendió también a la formación, con gramáticas y materiales para aprender, incluidos trabajos gramaticales propios sobre el latín y el griego. Publicar el manual junto a los autores es una forma de construir el público que comprará los autores.
+### Calendario hacia atrás
 
-La estrategia tiene un límite, porque aprender una lengua lleva años y el manual no garantiza que el estudiante llegue a la obra difícil. Aun así, muestra una idea que sigue viva: un catálogo puede acompañar a su lector desde la iniciación hasta el nivel avanzado. Una editorial de divulgación que publica primero introducciones y después obras especializadas hace algo parecido.
+Se escribe la fecha de salida y se restan plazos. Si el boletín de la red de bibliotecas cierra un mes antes, y el texto necesita una semana de revisión, hay que empezar cinco semanas antes. Si la imprenta pide tres semanas y el transporte una, el archivo final debe estar aprobado al menos cuatro semanas antes de que necesites ejemplares, que no es el día de salida sino el día de enviar los de prensa.
 
-### El cuidado filológico y sus límites
+Este método descubre a menudo que algo ya va tarde. Es mejor saberlo el primer día. Las opciones son mover la fecha, reducir la acción o renunciar a ella.
 
-Las ediciones aldinas incluyen con frecuencia **prefacios** en forma de carta, donde Aldo explica de dónde sacó el texto, se queja de los manuscritos defectuosos, del ritmo de trabajo y de las interrupciones, y promete nuevos libros. Son documentos magníficos para entender su intención.
+Los plazos de cada canal cambian y se confirman. Un ejemplo que puede consultarse: según la ayuda de Kindle Direct Publishing consultada para esta clase, la preventa de un libro electrónico exige subir el manuscrito definitivo al menos 72 horas antes de la publicación, y no cumplirlo puede cancelar la preventa y, si se repite, suspender esa función. Es una política comercial: verifica su vigencia antes de planificar sobre ella.
 
-La **editio princeps** es la primera edición impresa de una obra antigua, y varias salieron de su taller. Conviene entender qué significa: es la primera vez que el texto se imprime, no la mejor versión posible. Se basaba en los manuscritos disponibles, a veces pocos y tardíos, y la corrección se hacía con los medios y los plazos de una empresa. La filología posterior ha corregido muchas de sus lecturas, y el texto impreso, al ser tomado como base por ediciones siguientes, transmitió también sus errores.
+### Preventa
 
-![Secuencia de seis tareas de una edición humanista, desde reunir manuscritos hasta distribuir los ejemplares con la marca del taller](../../../assets/diagramas/clases/41-07-1.svg)
+La **preventa** permite pedir o reservar antes de la salida. Sirve para recoger el interés cuando se produce, sin pedir a la persona que se acuerde, y en algunos canales ayuda a que el libro tenga actividad desde el inicio. Tiene obligaciones: entregar en fecha, informar con claridad de cuándo se cobrará y se enviará, y devolver el dinero si no se cumple, según las reglas del canal y la ley de consumo aplicable. Esto no es asesoría legal.
 
-La secuencia muestra que antes de la prensa hay un trabajo intelectual y después un trabajo comercial. Se ve que el diseño y la corrección están dentro de la producción y no al final. Sostiene la conclusión de que la edición se organiza como cadena de decisiones con especialistas distintos. Deja de valer si se entiende como flujo ordenado sin retornos: en la práctica, el texto se corregía mientras se componía, los manuscritos llegaban tarde y las urgencias comerciales acortaban pasos.
+No es obligatoria. Sin ejemplares asegurados, sin capacidad de envío o sin un público que ya espere, puede crear más problemas que ventajas. Las librerías pueden tomar reservas de forma sencilla; pregunta.
 
-### La cursiva
+Si ofreces un beneficio por reservar, como un marcador o un capítulo extra, calcula su costo y su envío, y no anuncies una escasez que no existe.
 
-En 1501, Aldo publicó un Virgilio impreso enteramente en una letra inclinada que imitaba la escritura rápida y cuidada de los humanistas. La había grabado **Francesco Griffo**, de Bolonia. Es el origen de lo que hoy llamas **cursiva** o **itálica**, nombre este último que recuerda su procedencia italiana.
+### Las dependencias
 
-Hoy usas la cursiva para destacar una palabra o marcar un título. Entonces fue la letra de un libro entero, con las mayúsculas todavía rectas. Se le atribuyen dos ventajas: resultaba familiar y elegante para lectores cultos acostumbrados a esa escritura, y al ser más estrecha permitía meter más texto en la línea. Sobre cuánto pesó el ahorro de espacio en la decisión, hay opiniones distintas: es prudente presentarlo como una ventaja probable entre varias.
+Una **dependencia** es algo que debe ocurrir antes de que otra cosa pueda hacerse. La nota necesita el dato de fecha; la preventa, el ISBN y el precio; los ejemplares de prensa, el archivo definitivo; la presentación, un lugar y ejemplares en el local.
 
-Griffo había grabado antes para Aldo una letra redonda usada en 1496 en *De Aetna*, un diálogo de Pietro Bembo, que siglos después inspiró la tipografía que hoy se conoce como Bembo. La colaboración acabó mal: hubo desacuerdo sobre quién podía usar los diseños, algo que un privilegio a nombre del editor no resolvía a favor del grabador. El ejemplo plantea una cuestión actual: de quién es el diseño de una letra cuando lo encarga una empresa. La respuesta depende hoy de contratos y de la ley aplicable.
+Escribe en cada fila de qué depende. Luego busca las que son origen de muchas otras. En el caso, el archivo interior aprobado bloquea la impresión, los ejemplares de lectura, las citas y el inventario de la librería. Ese archivo merece vigilancia especial y un margen propio.
 
-### El octavo: libros para llevar
+### Concentrar sin quemar
 
-El Virgilio de 1501 salió en **octavo**, un formato pequeño obtenido doblando tres veces el pliego. Los siguieron otros autores latinos e italianos, con el texto sin el gran comentario que solía rodearlo. Aldo y sus contemporáneos se refirieron a ellos como libros manuales o portátiles.
+![Comparación entre concentrar casi todo en la semana de salida y repartir el esfuerzo antes, durante y después](../../../assets/diagramas/clases/41-07-2.svg)
 
-El formato pequeño existía: se usaba sobre todo para libros de devoción. La novedad relativa fue aplicar de modo sistemático ese tamaño, con texto limpio y una letra propia, a los clásicos y a la poesía, dirigidos a lectores que querían leerlos fuera del aula: diplomáticos, cortesanos, funcionarios, personas cultas que viajaban.
+La comparación no dice que el pico sea malo. La semana de salida debe ser la más intensa; lo que no debe es ser la única. El reparto tiene un límite: si tu libro solo interesa en un momento, como una guía de un acontecimiento concreto, la cola será corta y conviene concentrar más.
 
-![Comparación entre una edición grande con comentario alrededor y una edición en octavo con texto limpio en cursiva](../../../assets/diagramas/clases/41-07-2.svg)
+Hay dos riesgos de concentración. Para el público, recibir cinco mensajes del mismo libro en un día cansa. Para el equipo, una semana imposible produce errores. Escalona dentro de la semana: presentación un día, nota otro, boletín otro, publicaciones repartidas, y deja preparado de antemano todo lo que se pueda programar. Lo programado se revisa: un mensaje alegre puede publicarse el día de una mala noticia.
 
-La comparación pone dos proyectos de lectura uno junto a otro. Se ve que no se trata solo de tamaño: al quitar el comentario cambia la relación entre lector y obra, que ahora se enfrenta al texto sin la voz de un intérprete en la misma página. Sostiene la idea de que formato y contenido se deciden juntos. Deja de valer si se concluye que una es mejor: quien estudiaba un pasaje difícil necesitaba las notas, y ambos tipos convivieron en las mismas bibliotecas.
+Como orientación para discutir, no como regla, puedes empezar repartiendo el dinero en un cuarto para preparación y siembra, algo menos de la mitad para anuncio y salida, y el resto para sostener, con una reserva sin asignar. Ajusta según tu caso y anota por qué.
 
-**¿Eran libros baratos?** Más accesibles que un gran folio, sí; populares en el sentido actual, no. Seguían siendo obras en latín, griego o italiano literario para un público instruido. Se habla de tiradas amplias para la época, pero la relación con el libro de bolsillo del siglo veinte es de antecedente, no de identidad. El bolsillo moderno combina precio muy bajo, grandes tiradas y distribución masiva, como verás en Libro de bolsillo y revolución del paperback.
+### Cada fila, completa
 
-### El ancla y el delfín
+Una acción en el calendario tiene: semana, qué, para quién, responsable, costo, horas, dependencia, entregable, meta y estado. «Promocionar en redes» no es una fila. «Semana 9: publicar tres fotografías del índice en la cuenta de la autora; responsable Carmen; cero dinero, dos horas; depende de la cubierta aprobada; meta: diez respuestas o preguntas» sí lo es.
 
-Aldo adoptó como marca un delfín enroscado en un ancla. La imagen se asocia a la máxima latina *festina lente*, «apresúrate despacio»: la rapidez del delfín y la firmeza del ancla. La tomó de una moneda romana, y Erasmo la comentó en sus *Adagios*.
+El responsable es una persona. Puede pedir ayuda, pero responde. Si una fila no tiene quien quiera asumirla, probablemente sobra.
 
-Una **marca de editor** cumple varias funciones a la vez: identifica el origen, promete una calidad y permite distinguirse. También puede imitarse. Cuando los libros aldinos tuvieron éxito, en Lyon se produjeron copias que imitaban la cursiva y el formato. En 1503 Aldo publicó un aviso en el que enumeraba cómo reconocerlas, señalando errores que contenían. Las falsificaciones, atentas, corrigieron algunos de esos errores.
+Suma horas por semana y por persona. Es la comprobación que más planes derriban: la autora, que además trabaja, aparece con veinte horas en la semana de salida.
 
-El episodio enseña dos cosas: una identidad reconocible genera valor, y ese valor atrae imitadores aunque existan concesiones de exclusiva. Aldo obtuvo privilegios del Senado veneciano sobre sus tipos y libros, pero su fuerza terminaba donde terminaba la autoridad que los concedía.
+### Definir el éxito antes
 
-### Erasmo en el taller
+El éxito se define en tres planos. **Resultados**: ejemplares vendidos en un periodo, pedidos de librerías, altas al boletín. **Actividad que controlas**: envíos hechos, actos celebrados. **Aprendizaje**: saber qué canal trae interés.
 
-En 1508, Erasmo de Róterdam trabajó en Venecia mientras el taller de Aldo imprimía una versión muy ampliada de sus *Adagios*, una colección de proverbios antiguos comentados. Erasmo escribía y entregaba hojas mientras se componían las anteriores, con correcciones sobre la marcha.
+Para ventas, parte de lo que sabes: tirada, costos, ventas de libros parecidos del mismo sello si existen. Define tres niveles, por ejemplo mínimo, esperado y alto, y qué harás en cada uno. Si no tienes ninguna referencia, dilo, y usa el primer lanzamiento para construirla. No tomes como meta cifras leídas en internet sin contexto.
 
-La escena desmiente la imagen del autor que entrega un manuscrito terminado y se marcha. Autor, correctores y cajistas coincidían en el mismo espacio y el libro se terminaba de hacer en la prensa. También muestra la función de un buen editor como anfitrión de talento: ofrecer manuscritos, conversación y un medio de publicación.
+Acuerda también qué datos tendrás y cuándo. Las ventas en librería pueden llegar con semanas o meses de retraso y las devoluciones cambian el resultado. Un balance a tres meses es provisional.
 
-### Quién compraba las aldinas
+### Publicación simultánea en varios formatos
 
-Los libros pequeños encontraron lectores entre personas cultas de Italia y de fuera: estudiosos, miembros de cortes, diplomáticos y aficionados a los libros. Los ejemplares se vendían a menudo sin encuadernar o con cubiertas sencillas, y algunos propietarios los hacían vestir de manera lujosa. El bibliófilo francés Jean Grolier, tesorero al servicio de la monarquía en Italia, reunió muchos y es conocido por sus encuadernaciones con una inscripción que aludía a sus amigos.
+Papel, electrónico y audio no siempre pueden salir el mismo día. Cada uno tiene su producción y sus plazos de carga. Decide si el lanzamiento es uno solo o si habrá una segunda fecha, y dilo con claridad en las fichas para que nadie compre el formato equivocado creyendo que no habrá otro. Cada formato lleva su identificador y sus datos, y los canales pueden tardar en vincularlos en una misma página: comprueba que aparezcan juntos o enlázalos desde tu sitio. Si el audiolibro llega dos meses después, puede ser la ocasión de una segunda activación honrada, con su propia fila en el calendario y su propia meta, en lugar de un anuncio improvisado cuando el equipo ya está en otra cosa.
 
-Esto complica cualquier imagen sencilla del libro «portátil». El mismo octavo pudo ser compañero de viaje, lleno de anotaciones, o pieza de colección que casi no se tocaba. El formato sugiere un uso; el dueño decide. Cuando analices a tu propio público, distingue entre lo que diseñaste para que ocurriera y lo que la gente hace con el objeto.
+### Coordinar con la distribución
 
-También hubo ejemplares impresos en vitela para destinatarios especiales, iluminados a mano. Es la misma práctica de repartir calidades dentro de una edición que viste en los incunables, y que hoy sobrevive en las tiradas numeradas y firmadas.
+Promocionar un libro que no está disponible desperdicia la atención. Antes de anunciar, confirma que la distribuidora tiene el título, que las librerías pueden pedirlo, que la tienda en línea muestra cubierta y precio correctos y que hay ejemplares para los actos. En la presentación, acuerda quién lleva los libros, quién cobra y qué pasa con los sobrantes.
 
-### Mérito, ciudad y leyenda
+Para impresión bajo demanda, comprueba los plazos de envío reales pidiendo un ejemplar como cliente. La clase Cadena de suministro, distribución y ventas profundiza en esto.
 
-![Capas que sostienen el trabajo de Aldo Manuzio, desde las condiciones de Venecia hasta las decisiones personales sobre cada libro](../../../assets/diagramas/clases/41-07-3.svg)
+### La revisión semanal
 
-Las capas ordenan los factores desde los más generales hasta los personales. Se ve que el criterio propio descansa sobre condiciones que Aldo no creó. Sostiene la conclusión de que su logro fue combinar recursos disponibles con decisiones coherentes. Deja de valer si se lee como determinismo: otros impresores venecianos tenían la misma ciudad y el mismo mercado y no hicieron lo mismo.
+![Ciclo de cuatro pasos que se repite cada semana: mirar fechas, comprobar dependencias, decidir ajustes y comunicar al equipo](../../../assets/diagramas/clases/41-07-3.svg)
 
-La posteridad convirtió a Aldo en modelo de editor culto, los coleccionistas buscaron las «aldinas» y su marca fue imitada como símbolo de calidad. Parte de esa fama se apoya en sus libros y en sus propias palabras, que naturalmente presentan su trabajo de la mejor manera. Usa sus prefacios como testimonio de lo que quería, y contrasta lo que logró con los ejemplares y los estudios.
+El ciclo convierte el calendario en algo vivo. Media hora a la semana basta en un equipo pequeño. Su límite: no sustituye la atención inmediata a un fallo grave, como una tienda que muestra un precio erróneo, que se atiende el mismo día.
 
-### Los correctores y los cajistas
+### Lo que el calendario no debe ocultar
 
-La calidad de una página griega dependía de personas cuyos nombres no siempre figuran en la portada. El corrector debía conocer la lengua, las abreviaturas del manuscrito y las posibilidades de los tipos. El cajista, que a veces no entendía lo que componía, tenía que distinguir acentos y signos muy parecidos en una caja mucho más poblada que la latina. Un error de cualquiera de los dos acababa en todos los ejemplares.
+Un calendario muy detallado puede dar una sensación de control que no corresponde. Las filas describen lo que harás, no lo que harán los demás. Puedes cumplirlo entero y vender poco, porque el precio no convence, porque salieron a la vez varios libros parecidos o porque el tema interesa menos de lo que pensabas. Por eso conviene escribir junto a las metas las suposiciones que las sostienen: que la librería pondrá el libro a la vista, que asistirá una cierta cantidad de gente al acto, que los prelectores terminarán a tiempo. Cuando algo no ocurra, sabrás qué suposición falló y podrás corregir la siguiente vez, en lugar de concluir solo que la promoción no sirvió. Revisa esas suposiciones en la misma reunión semanal en la que miras las fechas, y tacha las que ya se hayan confirmado o desmentido.
 
-Esa dependencia explica por qué la corrección se organizaba en varias pasadas cuando había tiempo y por qué aparecen listas de erratas cuando no lo hubo. Es la misma cadena que manejas hoy entre traductor, corrector de estilo, maquetador y corrector de pruebas: cada eslabón ve un tipo de fallo distinto y ninguno los ve todos.
+Esa lista de suposiciones es además una buena herramienta de conversación con la autora: separa lo que el equipo se compromete a hacer de lo que todos esperan que ocurra, y evita que al final alguien reclame como incumplimiento un resultado que nadie podía asegurar.
 
-### Las dificultades del negocio
+### Cuando algo se retrasa
 
-El proyecto no fue un triunfo sin tropiezos. La producción griega era costosa y de venta lenta. Las guerras de la época afectaron a Venecia y el taller interrumpió o redujo su actividad en algunos periodos. Hubo que equilibrar las obras exigentes con títulos latinos e italianos de salida más segura.
+Fija puntos de decisión. «Si el 1 de septiembre no tenemos confirmación de imprenta, la salida pasa al 18 de octubre y se avisa a la biblioteca y a la librería». Decidir en caliente lleva a sostener una fecha imposible.
 
-Tras la muerte de Aldo en 1515, la empresa siguió con los Torresani y después con su hijo Paolo y su nieto. La continuidad de una marca familiar durante decenios es otra señal de que el valor había quedado adherido al nombre.
+Si la fecha cambia, actualiza en orden: metadatos y tiendas, distribuidora, librerías, personas con preventa, medios, público. Explica sin dramatismo. Si un medio falla o no contesta, el plan no depende de él: ninguna fila crítica debe confiar en la decisión de un tercero.
 
-La tensión es conocida por cualquier editorial: el libro que te define no siempre es el que te paga las cuentas. Sostener un programa requiere combinar títulos, plazos y capital, lo que viste como flujo de caja y lo que volverás a estudiar en La editorial como empresa.
+### El silencio posterior
 
-### Cuánto pesa una decisión repetida
+Las semanas dos a ocho son las más descuidadas. Ahí llegan las primeras opiniones, los clubes que quieren leerlo, las preguntas. Reserva horas para contestar. Una segunda ola puede apoyarse en algo real: una reseña publicada, una charla, la temporada del tema. No fabriques novedades.
 
-Una decisión aislada apenas se nota; repetida en muchos títulos se convierte en expectativa. Quien había comprado un volumen pequeño del taller sabía qué encontraría en el siguiente: el mismo tamaño, una letra conocida, un texto sin comentario y el emblema que lo avalaba. Esa previsibilidad ahorra al lector el trabajo de evaluar cada libro desde cero y ahorra al taller el de rediseñar cada vez.
+### Canales propios antes que ruido
 
-El costo es la rigidez. Una obra que pide notas abundantes o una disposición especial encaja mal en el molde, y el editor debe decidir si rompe la serie o fuerza el libro. Cuando definas la tuya, escribe también en qué casos aceptarás una excepción y quién la autoriza.
+Un lanzamiento descansa mejor sobre lo que ya tienes: tu página, tu boletín, las personas que te escriben, la librería con la que trabajas. Esos puntos no dependen de que un algoritmo decida mostrarte ese día. Si no existen todavía, la fase de preparación debe crearlos, aunque sean pequeños, porque tardan en dar fruto. Una lista de treinta personas que pidieron saber del libro vale más en la semana de salida que mil seguidores que nunca contestan.
 
-### Qué heredamos y qué no
+Los canales alquilados amplían el alcance cuando funcionan. Anótalos en el calendario como oportunidades, no como cimientos, y prepara para cada aviso importante una segunda vía.
 
-Heredas la idea de colección coherente, la cursiva, el cuidado de la página y la marca como promesa. No heredas, tal cual, el público reducido y culto, los privilegios concedidos caso por caso ni la composición manual. Si un sello actual se presenta como heredero de Aldo, pídele decisiones: qué obras, qué texto de partida, qué formato y para quién.
+### Qué se comunica en cada momento
 
-### Un catálogo como argumento
+No se dice lo mismo tres meses antes que el día de salida. Al principio la gente no sabe que el libro existe y le interesa el asunto: puedes mostrar el problema que atiende, un dibujo del interior o una pregunta abierta. Más cerca, muestra el objeto, cuenta a quién sirve y abre la posibilidad de reservar. El día de salida di dónde y cómo conseguirlo, con un solo paso claro. Después, muestra lo que ha pasado de verdad: una lectora que probó una técnica y autorizó contarlo, una charla próxima, una reseña publicada.
 
-Mirado en conjunto, lo que un editor publica dice qué considera digno de leerse y en qué compañía. Al reunir bajo una misma marca y un mismo formato a poetas antiguos y a autores italianos como Petrarca y Dante, el taller de Aldo sugería que las obras en lengua vulgar podían tratarse con el mismo cuidado que los clásicos. Es una interpretación razonable de su catálogo, apoyada en la forma común de los volúmenes; presentarla como su programa declarado exigiría buscarlo en sus prefacios.
+Cada mensaje pide una sola cosa. «Reserva, comparte, apúntate, ven y opina» reparte la atención y no consigue ninguna. Y un mensaje sin petición, que simplemente ofrece algo útil, también tiene su lugar: recuerda que detrás hay un libro sin pedir nada a cambio.
 
-Puedes hacer el mismo análisis con cualquier sello: anota qué autores comparten diseño, cuáles quedan fuera y qué jerarquía se desprende. Después pregunta a sus responsables, si puedes, si eso era lo que querían decir.
+Escribe estos textos en la fase de preparación, a partir de los que ya verificaste. Improvisarlos en la semana de salida es la causa habitual de fechas equivocadas y enlaces rotos.
 
-### Qué cambia según tu papel
+### Comprobar que todo funciona el primer día
 
-Como **lector**, fíjate en qué ediciones de un clásico te ofrecen notas y cuáles texto limpio, y elige según tu propósito. Como **autor**, piensa que el formato y la compañía en un catálogo afectan cómo te leerán. Como **editor**, escribe los criterios de tu serie antes del primer título. Como **diseñador**, recuerda que una letra resuelve un problema concreto y puede crear otros. Como **traductor o editor de textos antiguos**, declara siempre de qué versión partes.
+La mañana de la salida haz el recorrido de un comprador: busca el título en la tienda, abre la ficha desde un teléfono, mira cubierta y precio, intenta pedirlo, pregunta en una librería. Prueba los enlaces de tus propios mensajes. Si algo falla, no sigas enviando gente a una puerta cerrada: pausa los anuncios y los avisos programados, corrige y retoma. Designa a una persona para esa comprobación y dale los contactos de la distribuidora y de quien administra la página. Anota la hora y lo que se vio; si hay que reclamar, ese registro sirve.
 
-### Cómo leer un prefacio de editor
+Prepara también una respuesta para quien escribe «no lo encuentro». Debe decir dónde está disponible ese día, sin prometer una fecha que no conoces.
 
-Los prefacios son tu mejor puerta de entrada a las intenciones de Aldo, siempre que los leas como lo que son: textos escritos para publicarse, dirigidos a protectores, colegas y compradores. Aplica cuatro preguntas. ¿A quién se dirige y qué espera de esa persona? ¿Qué afirma sobre el texto que ofrece: de dónde salió, quién lo revisó, qué le falta? ¿De qué se queja y para qué sirve la queja? ¿Qué promete para el futuro?
+### Cuando el lanzamiento va mejor de lo previsto
 
-Una queja sobre el exceso de trabajo y las visitas que interrumpen puede ser perfectamente sincera y, a la vez, presentar al editor como alguien muy solicitado. Una disculpa por las erratas protege de la crítica y señala que se ha intentado evitarlas. Ninguna de estas lecturas convierte el testimonio en mentira: te enseña a separar el dato de su presentación, exactamente lo que practicaste al distinguir lo que un texto dice de lo que hace.
+No solo hay que prever fallos. Si se agotan los ejemplares en la presentación o una mención trae más pedidos de los esperados, hace falta saber cuánto tarda una reimpresión, cuánto cuesta y quién la autoriza. Ofrece recoger pedidos con datos mínimos y una fecha honrada. No encargues una tirada grande por el entusiasmo de una semana: las devoluciones llegan después y el dinero queda inmovilizado. Decide el umbral antes: por ejemplo, reimprimir cuando quede una cantidad que cubra las ventas previstas durante el plazo de imprenta, revisada con los datos reales.
 
-Tus contracubiertas, notas de editor y descripciones de tienda son herederas de ese género. Pregúntate qué pensará de ellas alguien que las estudie dentro de mucho tiempo: cuáles de tus afirmaciones podrá comprobar y cuáles son solo entusiasmo. Un buen ejercicio es subrayar en la contracubierta de un libro que tengas a mano las frases verificables y ver cuántas quedan.
+### El plan y el contrato
 
-### La puntuación y la página
+El calendario reparte tareas que a veces están ya repartidas por contrato. Revisa qué obligó cada parte: cuántos ejemplares de promoción entrega la editorial, a qué actos asiste la autora y quién paga los viajes, quién aprueba textos e imágenes. Lo que no esté escrito conviene acordarlo por escrito antes de la fase de siembra. Una autora que descubre en septiembre que se esperaba de ella una gira que no puede costear es un fallo de planificación, no de carácter. Las condiciones dependen del contrato y de la ley aplicable; esto no es asesoría legal.
 
-El taller de Aldo participó además en la fijación de usos de puntuación en los textos impresos, en particular en las ediciones italianas preparadas con Pietro Bembo, donde aparecen de manera cuidada signos como el apóstrofo, los acentos y el punto y coma. No conviene decir que Aldo «inventó» esos signos, porque varios tenían antecedentes; sí que sus libros, muy imitados, ayudaron a extender ciertas costumbres. Es un recordatorio de que la ortotipografía se decide en talleres y sellos, además de en gramáticas, y de que cada libro que publicas enseña a escribir a quien lo lee.
+### Señales de que el plan no es realista
+
+Hay indicios que conviene mirar antes de empezar. Más de la mitad de las filas depende de la respuesta de terceros. Nadie ha puesto horas en las columnas. La semana de salida reúne la mayor parte del dinero y no queda reserva. La meta de ventas supera la tirada o exige vender más que cualquier libro anterior del sello sin una razón identificable. Cualquiera de estas señales pide revisar, no animarse más.
+
+Un buen ejercicio es la **revisión previa al fracaso**: el equipo imagina que han pasado tres meses y el lanzamiento salió mal, y cada persona escribe por qué. Las respuestas suelen señalar riesgos que nadie se atrevía a decir en voz alta, como que el archivo no estará listo o que la autora no quiere hablar en público. Con ellas se completan los puntos de decisión.
+
+### Qué pasa con la preventa en cada canal
+
+Las reglas de preventa no son iguales en una tienda grande, en la web propia y en una librería de barrio. Cambia el momento del cobro, quién guarda el dinero, quién envía y cómo se cancela. Antes de ofrecerla, responde por escrito: cuándo se cobra, cuándo se entrega, qué ocurre si la fecha cambia, cómo se pide la devolución y quién atiende las preguntas. Publica esas respuestas junto al botón. Si vendes directamente, necesitarás además guardar datos de compradores con el mismo cuidado que los de tu boletín y cumplir las obligaciones fiscales que correspondan. Consulta a un profesional donde haya duda.
+
+No uses las reservas para aparentar un interés que no existe ni compres tus propios ejemplares para mover una clasificación: distorsiona los datos que tú mismo necesitarás y puede ir contra las reglas del canal.
+
+### Trabajar con plazos ajenos
+
+Buena parte del calendario depende de decisiones de otros: la imprenta, la distribuidora, el local, una revista. Para cada plazo externo anota tres cosas: quién lo confirmó, en qué fecha y si es un compromiso o una estimación. «Unas tres semanas» dicho por teléfono no es lo mismo que una fecha en una orden de trabajo. Cuando sea una estimación, añade margen y fija el día en que volverás a preguntar.
+
+Los periodos de vacaciones, las fiestas locales y las campañas comerciales alteran esos plazos. Una imprenta saturada antes de un fin de año o unas elecciones puede tardar mucho más de lo habitual. Pregunta expresamente por el periodo en que vas a encargar, no por el plazo medio.
+
+Los plazos internos también necesitan respeto. Si la autora debe revisar pruebas en una semana en la que tiene exámenes que corregir, la fecha es ficticia. Pide su disponibilidad antes de dibujar el calendario y trátala como una restricción más.
+
+### Tres calendarios para tres libros
+
+La estructura se mantiene y el peso cambia. En una **novela de autor nuevo**, la fase de siembra es larga y decisiva: sin lectores previos ni recomendaciones, la salida encuentra silencio. La cola se apoya en clubes y librerías que la descubren poco a poco, así que la reserva para sostener debe ser mayor.
+
+En un **libro práctico de temporada**, como el del caso, la fecha manda. Llegar tarde no se compensa con más publicidad. Conviene adelantar toda la producción y planificar una segunda activación cuando vuelva la temporada.
+
+En un **libro de actualidad**, los plazos se comprimen. Hay menos prelectores, menos prensa de cierre largo y más necesidad de tener listos los datos y la disponibilidad. El riesgo es saltarse la verificación por prisa, que es precisamente lo que no puede recortarse.
+
+En un **segundo libro** de una autora que ya tiene lectores, parte del trabajo es avisarles, y ofrecerles el anterior a quienes lleguen ahora. El calendario debe prever que las dos obras estén disponibles.
+
+### Lanzamientos con muy pocos recursos
+
+Si no hay dinero y solo quedan veinte horas, el calendario sigue siendo útil, porque obliga a elegir. Un plan mínimo razonable tiene una página correcta donde informarse y comprar, un aviso personal a quienes ya te leen, cinco contactos muy afines, una presentación en un lugar que no cobre y una fecha de balance. Es poco, y es ejecutable. Lo que no conviene es copiar un plan de una editorial grande y cumplir una cuarta parte de cada acción.
+
+Renunciar por escrito ayuda. Una sección del documento titulada «lo que no haremos» evita que cada semana alguien reabra la discusión, por ejemplo sobre abrir una red nueva o producir un video de presentación del libro que nadie tiene tiempo de hacer bien.
+
+### El tablero que ve todo el equipo
+
+Una hoja compartida con una fila por acción funciona mejor que mensajes dispersos. Marca estados sencillos: pendiente, en curso, hecha, bloqueada, cancelada. La palabra «bloqueada» es la más útil, porque pide ayuda sin culpar. Conserva las filas canceladas con su razón: en el balance explicarán por qué faltó algo y evitarán que se vuelva a planificar igual.
+
+Limita quién edita fechas. Si cualquiera las mueve, dejan de ser un acuerdo. Y el día anterior a cada hito, quien responde de él confirma en la hoja que lo tiene todo: archivo, lugar, ejemplares, permisos.
+
+### El balance a tres meses
+
+El balance es una reunión corta con un documento. Responde cinco preguntas: ¿qué metas se alcanzaron y cuáles no?, ¿qué acciones se hicieron y cuáles se cayeron?, ¿qué costó realmente en dinero y horas?, ¿qué pistas hay de qué canal trajo interés?, ¿qué haremos en los próximos tres meses y en el próximo libro? Distingue lo que sabes de lo que supones. Si las ventas subieron la semana de un programa de radio y también la del taller, no atribuyas todo a uno.
+
+Escribe las decisiones con responsable y fecha. Un balance que solo describe no cambia nada. Y guarda el calendario real junto al planeado: la diferencia entre ambos es la mejor estimación de tiempos que tendrás para la próxima vez.
+
+Cuando cierres el calendario, fecha la versión y guárdala sin tocar; las modificaciones van en una copia. Así podrás comparar al final lo que pensabas en junio con lo que hiciste, sin que los cambios acumulados borren el punto de partida.
 
 ## Ejemplo guiado
 
-### Caso 1: las tres decisiones de Benjamín
+Todo es ficticio, incluidas las cantidades.
 
-El sello y sus textos son ficticios.
+### Paso 1: metas
 
-**Borrador del anuncio.**
+Ribera Alta escribe: «A tres meses: 250 ejemplares vendidos como nivel esperado, 150 mínimo, 400 alto; que dos librerías repongan; 80 altas al boletín». La tirada es de 500.
 
-> «Como Aldo Manuzio, inventamos el libro de bolsillo: clásicos pequeños, bonitos y baratos, como los quería el maestro».
+### Paso 2: retroceso desde el 4 de octubre
 
-**Paso 1, contrastar.** Aldo no inventó el formato pequeño, no buscaba un precio masivo y sus libros eran para lectores instruidos.
+Ejemplares en almacén: 19 de septiembre. Archivo a imprenta: 22 de agosto. Ejemplares previos (digitales): 1 de agosto. Lista de contactos y textos: 15 de julio. Con la fecha actual a fines de junio, todo cabe, con dos semanas de holgura.
 
-**Paso 2, extraer decisiones comparables.** Benjamín define tres. Texto: partir de una edición identificada de dominio público y revisarla contra otra, indicando cuál. Formato: un tamaño que quepa en un bolsillo de abrigo, sin notas al pie, con un apéndice breve. Identidad: la misma familia tipográfica y la misma disposición de cubierta.
+### Paso 3: extracto del calendario
 
-**Paso 3, anotar costos.** Sin notas, algunos lectores tendrán dificultades; el tamaño pequeño obliga a cuidar el cuerpo de letra; revisar contra una segunda edición cuesta horas.
+| Semana | Acción | Responsable | Costo | Horas | Meta |
+| --- | --- | --- | --- | --- | --- |
+| 13 antes | Ficha, textos y página | Equipo | 0 | 10 | Página publicada |
+| 9 antes | Envío digital a 12 prelectores | Lucía | 0 | 4 | 8 confirman lectura |
+| 6 antes | Aviso a librerías y bibliotecas | Marcos | 20 | 5 | 2 pedidos anticipados |
+| 4 antes | Preventa en librería local | Marcos | 30 | 3 | 25 reservas |
+| 0 | Presentación en huerto comunitario | Carmen | 120 | 12 | 40 asistentes, 20 ventas |
+| 0 | Nota y boletín, en días distintos | Lucía | 0 | 4 | 3 respuestas de medios |
+| 3 después | Taller en biblioteca | Carmen | 40 | 6 | 10 altas al boletín |
+| 8 después | Prueba de anuncio pequeño | Marcos | 80 | 3 | Conocer costo por visita |
+| 12 después | Balance | Equipo | 0 | 5 | Decisiones escritas |
 
-**Paso 4, reescribir.**
+El resto del presupuesto: ejemplares de cortesía y envíos, 160; materiales, 60; reserva, 90. Las filas y las partidas suman 600.
 
-> «Clásicos breves para leer en cualquier parte. Cada volumen indica de qué edición parte y qué revisamos. Letra cómoda, sin notas en la página y un glosario al final».
+### Paso 4: antes y después de la propuesta inicial
 
-**Antes y después.** El primer anuncio tomaba prestado el prestigio de un nombre. El segundo dice algo que el lector puede comprobar.
+Antes: todo en la semana del 4, con nota, anuncios por la mayor parte del dinero, presentación y videos diarios. Las revistas habrían recibido el aviso fuera de plazo, los prelectores no habrían existido y la autora necesitaba 35 horas en cinco días.
 
-### Caso 2: elegir el texto de partida
+Después: la semana de salida sigue siendo la más intensa, con unas 18 horas del equipo, pero llega con reservas, librerías avisadas y lectores que ya conocen el libro.
 
-Situación inventada. Benjamín tiene dos ediciones antiguas de un cuento. En la primera, un personaje «calla»; en la segunda, «cae».
+### Paso 5: prueba de estrés
 
-**Paso 1.** Identifica cada edición y su año, y averigua si la segunda se hizo a partir de la primera.
+¿Y si la imprenta se retrasa diez días? La presentación no puede hacerse sin libros. Punto de decisión: el 10 de septiembre se confirma; si no hay ejemplares previstos para el 25, se traslada la presentación al 18 y se mantiene la comunicación digital sin decir «ya en librerías».
 
-**Paso 2.** Lee el contexto: tras el verbo alguien le ofrece una silla. Ambas lecturas caben.
+### Segundo caso breve: una novela autopublicada
 
-**Paso 3.** Busca una publicación anterior revisada en vida del autor, ficticia en este caso, que dice «calla».
+El caso es ficticio. Ernesto Vila tiene una novela corta lista y quiere publicarla el viernes siguiente porque «ya está». Dispone de cinco horas semanales y no tiene dinero para anuncios. Se sienta a escribir el calendario hacia atrás y descubre que no tiene lectores previos, que la cubierta aún no se ha probado, que su página no existe y que los tres clubes de su ciudad programan las lecturas con dos meses de antelación.
 
-**Paso 4.** Adopta «calla» y lo anota en una nota sobre el texto al final del volumen.
+No hay regla que le obligue a esperar. Pero al ver la lista decide mover la salida diez semanas. Usa las dos primeras para la página y el formulario; las cuatro siguientes para que ocho personas lean y le señalen problemas, de los cuales corrige dos; las últimas para escribir a una librería y a los clubes. El coste principal es la paciencia. El día de salida no hay un estallido: hay una presentación pequeña, once ejemplares y dos clubes que lo programan para más adelante.
 
-**Comentario.** Es la filología en escala modesta: decidir con razones y dejar rastro. El formato limpio no obliga a ocultar las decisiones.
-
-### Caso 3: medir la ventaja de la cursiva
-
-Situación y resultados inventados, para que aprendas a no sacar más de lo que una prueba permite. La diseñadora de Benjamín compone una misma página en cursiva y en redonda del mismo cuerpo. En cursiva caben 34 líneas con 2 100 caracteres; en redonda, 34 líneas con 1 950.
-
-**Paso 1.** La diferencia es de 150 caracteres por página, cerca de un ocho por ciento más en cursiva.
-
-**Paso 2.** En un libro de unas 160 páginas en redonda, la cursiva ahorraría unas 11 páginas.
-
-**Paso 3.** Tres personas leen ambas. Dos dicen que la cursiva les cansa antes.
-
-**Paso 4.** Benjamín concluye algo limitado: con estas dos fuentes, en esta caja, la cursiva ahorra algo de espacio, y en su pequeña prueba resultó menos cómoda. No concluye que la cursiva de Aldo ahorrara lo mismo, porque sus letras, sus páginas y sus lectores eran otros.
-
-**Paso 5.** Decide usar redonda para el texto y cursiva para los títulos de poemas, y lo registra.
-
-**Comentario.** Reproducir una decisión histórica con medios actuales sirve para entender el tipo de problema, no para recuperar sus cifras.
+Su balance a tres meses es modesto y útil: sabe que la librería vendió más que la tienda en línea, que los clubes preguntan por una segunda historia y que le faltó una ficha clara para bibliotecas. El siguiente calendario empezará con esa información, que la publicación precipitada no le habría dado.
 
 ## Práctica
 
-### Taller: ficha y maqueta
+**Materiales:** ficha de público, textos, lista de contactos, presupuesto, calendario del año y hoja de cálculo. **Tiempo orientativo:** tres horas.
 
-**Materiales.** Dos hojas grandes, regla, tijeras, un procesador de texto, un texto de dominio público de unas seiscientas palabras, acceso a la imagen de una edición aldina en una biblioteca digital.
+1. **Metas (30 minutos).** Tres niveles y decisiones asociadas.
+2. **Retroceso (30 minutos).** Lista los plazos fijos y márcalos como confirmados o supuestos.
+3. **Filas (60 minutos).** Al menos veinte acciones completas en seis meses.
+4. **Cargas (20 minutos).** Suma horas y dinero por semana y persona; corrige excesos.
+5. **Riesgos (20 minutos).** Tres cosas que pueden fallar, con punto de decisión.
+6. **Lectura cruzada (20 minutos).** Otra persona toma una semana al azar y dice si sabría ejecutarla.
 
-**Tiempo.** Unos 110 minutos.
-
-1. **Observación (20 min).** Mira una edición aldina digitalizada. Anota referencia, formato, letra, presencia de comentario, marca y fecha de consulta.
-2. **Pliego (15 min).** Dobla una hoja tres veces, numera las dieciséis páginas antes de cortar y comprueba el orden.
-3. **Maqueta A (25 min).** Compón el texto en página grande con notas laterales inventadas por ti.
-4. **Maqueta B (25 min).** Compón el mismo texto en formato pequeño, sin notas, en cursiva completa. Después haz una versión en letra redonda.
-5. **Prueba de lectura (10 min).** Pide a una persona que lea ambas y diga cuál prefiere y para qué.
-6. **Ficha (15 min).** Redacta las tres decisiones de Aldo con su efecto, su costo y la evidencia.
-
-**Entregables.** `ficha-manuzio.md` y `maquetas.pdf`.
-
-### Modelo de entrada para la ficha
-
-Decisión; qué problema atendía; qué se ve en un ejemplar; efecto probable; costo o límite; fuente; grado de certeza.
+**Entregables:** `calendario-lanzamiento.csv`, `metas-y-riesgos.md`.
 
 ## Ejercicios
 
-### 1. Antecedente o identidad
+**1. Ordenar.** Ordena: nota de prensa, archivo final, preventa, ISBN, presentación.
+*Criterio:* explicas cada dependencia. *Pista:* qué dato necesita cada una.
 
-Di en qué se parecen y en qué difieren un octavo aldino y un libro de bolsillo actual.
+**2. Fila incompleta.** Completa «contactar librerías».
+*Criterio:* responsable, fecha, costo, horas, dependencia, entregable y meta.
 
-**Criterio de aceptación:** dos parecidos y tres diferencias verificables. **Solución comentada:** tamaño y texto sin aparato los acercan; público, precio relativo, tirada y canales los separan.
+**3. Sobrecarga.** Una autora tiene seis horas semanales y el plan le asigna diecisiete en la semana cero. Rediseña.
+*Criterio:* reasignas, programas o eliminas sin mover todo a la semana anterior.
 
-### 2. Criterios de colección
+**4. Meta.** Mejora «que se hable mucho del libro».
+*Criterio:* indicadores observables con plazo y fuente del dato.
 
-Escribe cinco criterios para una serie imaginaria y un título que quedaría fuera por cada uno.
+**5. Retraso.** El libro impreso llegará dos semanas tarde y hay treinta reservas. Escribe el plan y el mensaje.
+*Criterio:* informa pronto, da nueva fecha realista y opción de cancelar conforme a lo aplicable.
 
-**Criterio:** cada criterio excluye algo. **Pista:** «buenos libros» no excluye nada.
-
-### 3. Prefacio honesto
-
-Redacta un prefacio de ocho líneas que explique de dónde sale tu texto y qué no pudiste comprobar.
-
-**Criterio:** fuente, decisión y límite. **Pista:** imita la función, no el estilo, de una carta al lector.
-
-### 4. Copia e identidad
-
-Un competidor imita tu cubierta. Enumera tres respuestas posibles y el riesgo de cada una.
-
-**Criterio:** al menos una no jurídica. **Solución comentada:** aviso público, rediseño y consulta legal; la protección depende de la ley aplicable y esto no es asesoría legal.
-
-### 5. Ventaja con costo
-
-Para la cursiva, el comentario ausente y el formato pequeño, escribe una ventaja y un costo de cada uno.
-
-**Criterio:** el costo afecta a un lector concreto. **Pista:** piensa en alguien con baja visión.
-
-### 6. ¿Mérito o contexto?
-
-Clasifica: comunidad griega en Venecia, marca del delfín, papel disponible, decisión de publicar Aristóteles en griego.
-
-**Criterio:** clasificación razonada. **Solución comentada:** la primera y la tercera son condiciones; las otras, decisiones que aprovechan condiciones.
+**6. Libro estacional.** Adapta las fases a una agenda anual que pierde interés en febrero.
+*Criterio:* mueves la fecha, acortas la cola y decides qué pasa con los sobrantes.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Decir que Aldo inventó el libro de bolsillo | Se busca un origen heroico | Habla de antecedente y señala las diferencias |
-| Atribuirle las letras sin más | Se omite a quien las grabó | Menciona a Francesco Griffo |
-| Suponer textos perfectos | El prestigio de la marca | Recuerda que la filología posterior corrigió lecturas |
-| Creer que eran libros para todos | Se proyecta el público masivo actual | Describe el lector instruido al que iban |
-| Ver la empresa como obra de uno | El nombre absorbe al equipo | Incluye socios, estudiosos y operarios |
-| Tomar los prefacios como prueba de resultados | Son textos con intención | Contrasta con ejemplares y estudios |
-| Usar la historia como eslogan | Se quiere prestigio prestado | Enuncia decisiones propias comprobables |
+| Medios avisados fuera de plazo | No se calculó hacia atrás | Pregunta plazos al empezar |
+| Presentación sin libros | Dependencia no anotada | Confirmación con fecha límite |
+| Presupuesto agotado en la salida | Sin reparto ni reserva | Asigna por fases antes de gastar |
+| Tareas sin hacer | Responsable «equipo» | Un nombre por fila |
+| Autora exhausta | No se sumaron horas | Carga semanal por persona |
+| Público saturado | Todo el mismo día | Escalona y varía |
+| Balance imposible | Sin metas previas | Escríbelas antes de empezar |
 
-El error más tentador para un editor es el último. Invocar a un antecesor ilustre no hace mejor un catálogo y expone a que cualquiera note la inexactitud. Es preferible decir qué haces y por qué.
-
-El segundo es borrar a los colaboradores. En la edición el trabajo invisible sigue siendo la norma, y los créditos completos son una forma sencilla de no repetirlo.
+El más grave es anunciar lo que no puede comprarse o entregarse, porque afecta a personas que ya confiaron. El segundo es el plan que termina el día de salida, que abandona el libro cuando empieza a tener lectores.
 
 ## Autoevaluación
 
-Responde antes de desplegar cada solución y apóyate en ejemplos concretos: una edición, un formato, una decisión. Si tu respuesta solo contiene elogios o fechas, vuelve a la explicación y busca el problema que la decisión resolvía y lo que costaba.
-
-**1. ¿Qué buscaba el humanismo en los textos antiguos y qué exigía eso al editor?**
+**1. ¿Por qué se planifica hacia atrás?**
 
 <details><summary>Respuesta</summary>
 
-Leerlos en versiones fiables en su lengua. Exigía reunir manuscritos, comparar lecturas y corregir antes de multiplicar.
+Porque la fecha de salida es el punto fijo y los plazos previos determinan cuándo empezar; así se descubre lo que ya va tarde.
 
 </details>
 
-**2. Nombra tres condiciones venecianas que favorecieron el programa griego.**
+**2. ¿Qué es una dependencia crítica?**
 
 <details><summary>Respuesta</summary>
 
-Manuscritos griegos accesibles, estudiosos y hablantes de griego en la ciudad, y capital, papel y redes comerciales.
+La que bloquea varias acciones, como el archivo final. Su retraso se contagia y merece margen y vigilancia.
 
 </details>
 
-**3. ¿Qué es una editio princeps y qué no garantiza?**
+**3. ¿Qué obliga una preventa?**
 
 <details><summary>Respuesta</summary>
 
-La primera edición impresa de una obra. No garantiza que su texto sea el mejor, porque depende de los manuscritos y medios disponibles.
+A entregar en la fecha anunciada o informar y ofrecer soluciones, según las reglas del canal y la ley aplicable.
 
 </details>
 
-**4. ¿Quién grabó la cursiva aldina y qué uso tenía?**
+**4. ¿Cuándo se define el éxito?**
 
 <details><summary>Respuesta</summary>
 
-Francesco Griffo. Se usó como letra de texto de libros enteros, no solo para destacar palabras.
+Antes de empezar, con niveles, plazo, fuente del dato y decisión asociada.
 
 </details>
 
-**5. ¿En qué sentido el octavo cambiaba la lectura?**
+**5. ¿Qué pasa en las semanas dos a ocho?**
 
 <details><summary>Respuesta</summary>
 
-Permitía llevar el libro y leer fuera del estudio; al carecer de comentario en la página, ponía al lector directamente ante la obra.
+Llegan opiniones, preguntas, clubes y oportunidades; si no hay horas reservadas, se pierden.
 
 </details>
 
-**6. ¿Qué muestra el aviso contra las copias de Lyon?**
+**6. ¿Vale la misma duración para todos los libros?**
 
 <details><summary>Respuesta</summary>
 
-Que la identidad aldina tenía valor, que se imitaba y que los privilegios no alcanzaban fuera de su jurisdicción.
+No. Depende de plazos de medios, producción, temporada y recursos.
 
 </details>
 
-**7. ¿Qué significa festina lente y cómo se vincula con la marca?**
+**7. ¿Qué actualizas primero si cambia la fecha?**
 
 <details><summary>Respuesta</summary>
 
-«Apresúrate despacio». El delfín sugiere rapidez y el ancla, firmeza: actuar con prontitud y cuidado.
-
-</details>
-
-**8. ¿Cómo evitas convertir a Aldo en un héroe solitario?**
-
-<details><summary>Respuesta</summary>
-
-Presentando socios, grabador, estudiosos y operarios, las condiciones de la ciudad y los fracasos o dificultades, además de sus decisiones.
+Los datos en catálogos y tiendas y la distribuidora, porque desde ahí se informa a otros; después librerías, compradores, medios y público.
 
 </details>
 
@@ -391,72 +395,61 @@ Presentando socios, grabador, estudiosos y operarios, las condiciones de la ciud
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Humanismo | humanism | Movimiento centrado en el estudio de lenguas y obras clásicas. |
-| Filología | philology | Estudio de los textos, su lengua y su transmisión. |
-| Editio princeps | first printed edition | Primera edición impresa de una obra antigua. |
-| Cursiva o itálica | italic | Letra inclinada inspirada en la escritura manual humanística. |
-| Octavo | octavo | Formato obtenido doblando tres veces el pliego. |
-| Aparato | apparatus | Notas, variantes y comentarios que acompañan un texto. |
-| Aldina | Aldine edition | Edición del taller de Aldo y sus sucesores. |
-| Privilegio | privilege | Exclusiva temporal concedida por una autoridad. |
-| Marca de editor | publisher's mark | Signo que identifica al responsable de la edición. |
+| Lanzamiento | launch | Acciones coordinadas en torno a la salida de un libro |
+| Preventa | pre-order | Venta o reserva antes de la publicación |
+| Dependencia | dependency | Condición previa para realizar una tarea |
+| Hito | milestone | Punto del calendario que marca un avance verificable |
+| Punto de decisión | go/no-go point | Fecha en que se decide seguir o cambiar el plan |
+| Reserva de contingencia | contingency | Dinero y tiempo sin asignar para imprevistos |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `ficha-manuzio.md`: la ficha del trabajo editorial de Manuzio con tres decisiones de formato y de texto, y su efecto.
+El artefacto es el calendario semana a semana con responsables, presupuesto y metas.
 
 Lista de verificación:
 
-- Tres decisiones, con al menos una sobre el texto y una sobre el formato.
-- Cada una con problema atendido, efecto y costo.
-- Al menos un ejemplar consultado con referencia y fecha.
-- Colaboradores mencionados.
-- Condiciones de contexto separadas de las decisiones.
-- Lo interpretado se marca como tal.
-- Uso de inteligencia artificial declarado.
+- Cubre de tres meses antes a tres después.
+- Cada fila tiene responsable, costo, horas, dependencia y meta.
+- Las sumas coinciden con el presupuesto y las horas disponibles.
+- Plazos marcados como confirmados o supuestos.
+- Metas en tres niveles con decisiones.
+- Al menos tres riesgos con punto de decisión.
+- Disponibilidad comprobada antes de anunciar.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Decisiones | Virtudes genéricas | Tres concretas con efecto | Incluye costos y alternativas descartadas |
-| Evidencia | Sin fuentes | Ejemplar y obra de referencia | Contrasta el testimonio de Aldo con otro |
-| Contexto | Genio aislado | Menciona la ciudad | Explica qué condiciones permitieron cada decisión |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Lista de ideas sin fechas, responsables ni costos |
+| Suficiente | Calendario completo, coherente con recursos y con metas |
+| Sólido | Además identifica dependencias críticas, reparte carga y prevé retrasos |
 
 ## Límites
 
-Esta clase no estudia la tipografía renacentista en detalle ni compara a Aldo con todos los impresores humanistas, como Froben en Basilea o los Estienne en Francia, que merecen atención propia. No evalúa la calidad filológica de cada edición, tarea de especialistas en cada autor.
+El calendario no garantiza resultados ni sustituye el contrato con distribuidora, imprenta o plataforma. Los plazos y políticas varían y deben confirmarse. Los lanzamientos de libros de texto, de grandes campañas o en varios países tienen exigencias que aquí no se tratan.
 
-Sobre la inteligencia artificial: tiende a repetir que Aldo «inventó» la cursiva, el bolsillo y el punto y coma sin matices. Verifica y declara el uso. Sobre derechos: los diseños tipográficos, las cubiertas y las marcas pueden tener protecciones distintas según el país; depende de la ley aplicable y no es asesoría legal. Sobre accesibilidad: la cursiva seguida y el cuerpo pequeño dificultan la lectura a algunas personas, así que una colección actual debería ofrecer alternativas, por ejemplo un libro electrónico con ajuste de letra.
+Cuida a las personas del plan: un calendario que solo cabe trabajando noches está mal hecho. Cuida también el acceso: actos en lugares accesibles, convocatorias legibles y materiales con alternativa textual.
 
-### ¿Las aldinas eran perfectas en su corrección?
-
-No. Contienen erratas y decisiones discutidas, como cualquier producción con plazos. Su reputación se debe al conjunto del programa y a la ambición de partir de buenos textos.
-
-### ¿Puedo usar hoy la marca del delfín y el ancla?
-
-Que un emblema sea antiguo no basta para saber si está libre: puede haber signos registrados que lo usen. Se comprueba en los registros correspondientes y, si hay dudas, con un profesional.
+Si usas inteligencia artificial para proponer un calendario, verifica cada plazo en su fuente, porque puede inventarlos o mezclar reglas de plataformas, y declara el uso. Lo jurídico depende de la ley aplicable; no es asesoría legal.
 
 ## Fuentes
 
-- Martin Lowry, *The World of Aldus Manutius*, 1979. Qué respalda: la empresa, sus socios y sus dificultades (sugerida, no consultada en esta versión).
-- Enric Satué, *El diseño de libros del pasado, del presente, y tal vez del futuro. La huella de Aldo Manuzio*. Qué respalda: la lectura de sus decisiones de diseño (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *Los elementos del estilo tipográfico*. Qué respalda: la historia y el uso de la redonda y la cursiva (sugerida, no consultada en esta versión).
-- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: el contexto del comercio del libro (sugerida, no consultada en esta versión).
-- Anthony Grafton, estudios sobre el humanismo y la corrección de textos, entre ellos *The Culture of Correction in Renaissance Europe*. Qué respalda: la figura del corrector (sugerida, no consultada en esta versión).
-- Erasmo de Róterdam, *Adagios*, comentario sobre *festina lente*. Qué respalda: el sentido de la máxima y el elogio de Aldo (sugerida, no consultada en esta versión).
+- Amazon Kindle Direct Publishing, ayuda sobre preventa de libros electrónicos, https://kdp.amazon.com/en_US/help/topic/G201499380. Qué respalda: el plazo de entrega del manuscrito definitivo y las consecuencias de incumplirlo en ese canal. Estado: (oficial, consultada el 2026-12-26).
+- Project Management Institute, *Guía del PMBOK*. Qué respalda: los conceptos de dependencia, hito y reserva de contingencia. Estado: (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la presión de las primeras semanas en el mercado editorial anglosajón. Estado: (sugerida, no consultada en esta versión).
+- Alison Baverstock, *How to Market Books*, Routledge. Qué respalda: la planificación de actividades de promoción editorial. Estado: (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El diseño de página y de letra continúa en Tipografía, diseño y producción física. La revisión de textos conecta con Corrección y edición profesional. El formato pequeño reaparecerá en Edición moderna: colecciones y bolsillo y en Libro de bolsillo y revolución del paperback, donde podrás medir las diferencias con datos.
+Se une con Cadena de suministro, distribución y ventas y con Medición de campañas, y ordena el trabajo de Relaciones con medios y reseñistas y Reseñas y prelectores (ARC).
 
-El siguiente paso es Libro, Reforma y censura. La misma prensa que sirvió a los humanistas multiplicó panfletos religiosos, traducciones y polémicas, y las autoridades respondieron. Verás que quien controla la impresión intenta controlar lo que circula, y que los impresores aprendieron a moverse entre ambas fuerzas.
+La fila más visible de muchos calendarios es el acto de presentación. En Presentaciones y eventos aprenderás a diseñarlo como una conversación que da razones para leer, con convocatoria, guion y accesibilidad.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.06](../../41/06/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.08 →](../../41/08/README.md)**
+**[← Clase 41.06](../../41/06/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.08 →](../../41/08/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

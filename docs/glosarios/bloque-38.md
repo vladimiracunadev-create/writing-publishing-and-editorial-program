@@ -1,186 +1,202 @@
-# 🧱 Glosario del bloque 38: Dirección y gerencia editorial
+# 🧱 Glosario del bloque 38: La editorial como empresa
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**176 términos**. [Ir a la guía del bloque](../../partes/38-direccion-y-gerencia-editorial.md).
+**192 términos**. [Ir a la guía del bloque](../../partes/38-la-editorial-como-empresa.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Abstención** | recusal | Apartarse de opinar o votar | [38.04](../../classes/38/04/README.md) · [38.21](../../classes/38/21/README.md) |
-| **Accesibilidad** | accessibility | Condiciones para que personas diversas puedan usar un contenido | [38.14](../../classes/38/14/README.md) |
-| **Acceso de emergencia** | emergency access | Vía controlada para entrar si falta la titular | [38.20](../../classes/38/20/README.md) |
-| **Acceso mínimo** | least privilege | Conceder solo lo necesario | [38.18](../../classes/38/18/README.md) |
-| **Acta** | minutes | Registro breve de una reunión | [38.04](../../classes/38/04/README.md) |
-| **Adelantado** | leading | Señal que anticipa un resultado | [38.13](../../classes/38/13/README.md) |
-| **adquisición** | acquisition | Proceso de incorporar recursos | [38.19](../../classes/38/19/README.md) |
-| **Alternativa sin acuerdo** | BATNA | Mejor curso si no hay trato | [38.09](../../classes/38/09/README.md) |
-| **Anclaje** | anchoring | Punto del documento al que se une una imagen u objeto | [38.09](../../classes/38/09/README.md) |
+| **Alcance** | scope | Parte de la oración a la que afecta un modificador | [38.14](../../classes/38/14/README.md) |
 | **Anticipo** | advance | Pago adelantado a cuenta de regalías | [38.08](../../classes/38/08/README.md) |
-| **Aprobación condicionada** | conditional approval | Aprobación sujeta a requisitos comprobables | [38.04](../../classes/38/04/README.md) |
-| **Atrasado** | lagging | Señal que confirma un resultado | [38.13](../../classes/38/13/README.md) |
-| **Automatización** | automation | Ejecución de una tarea por una máquina según reglas explícitas | [38.14](../../classes/38/14/README.md) |
-| **Autonomía** | autonomy | Margen para actuar sin autorización de una persona | [38.06](../../classes/38/06/README.md) |
-| **Autor clave** | key author | Autor de peso especial para el catálogo | [38.08](../../classes/38/08/README.md) |
-| **autoridad** | authority record | Forma preferida y variantes | [38.01](../../classes/38/01/README.md) |
-| **Bloqueo** | writer's block | Dificultad para producir texto cuando hay intención y ocasión | [38.06](../../classes/38/06/README.md) |
-| **Cadena de titularidad** | chain of title | Serie de cesiones que explica quién puede autorizar hoy | [38.19](../../classes/38/19/README.md) |
-| **Caja mínima** | minimum cash | Saldo que no se debe perforar | [38.22](../../classes/38/22/README.md) |
-| **Calendario de contacto** | contact plan | Momentos previstos de comunicación | [38.08](../../classes/38/08/README.md) |
-| **Calendario maestro** | master schedule | Vista conjunta de títulos, etapas y recursos | [38.11](../../classes/38/11/README.md) |
-| **Cambio de control** | change of control | Cláusula que se activa si cambia quién manda | [38.19](../../classes/38/19/README.md) |
-| **canal** | channel | Medio por el que circula el texto, como el papel, el correo o la pantalla. | [38.15](../../classes/38/15/README.md) |
-| **Canal de denuncia** | whistleblowing channel | Vía para avisar de posibles faltas | [38.21](../../classes/38/21/README.md) |
-| **Capacidad** | capacity | Trabajo que el equipo y el presupuesto pueden sostener | [38.11](../../classes/38/11/README.md) · [38.22](../../classes/38/22/README.md) |
-| **Carga** | workload | Esfuerzo que se pide | [38.11](../../classes/38/11/README.md) |
-| **Cartera** | portfolio | Conjunto de compromisos gestionados como un todo | [38.03](../../classes/38/03/README.md) |
-| **Causa raíz** | root cause | Condición del proceso que produce un fallo repetido. | [38.17](../../classes/38/17/README.md) |
-| **Centro de costo** | cost centre | Unidad a la que se atribuyen gastos | [38.05](../../classes/38/05/README.md) |
-| **Cesión de derechos** | assignment of rights | Transmisión de facultades de explotación en los términos pactados y permitidos por la ley | [38.10](../../classes/38/10/README.md) |
-| **Cobertura de existencias** | stock cover | Tiempo que duraría el inventario al ritmo actual | [38.03](../../classes/38/03/README.md) |
-| **Coedición** | co-edition | Publicación compartida por dos o más editoriales | [38.19](../../classes/38/19/README.md) |
-| **Comité editorial** | editorial board | Grupo que discute y decide publicaciones, donde existe | [38.04](../../classes/38/04/README.md) |
-| **Compromiso** | commitment | Gasto pactado y no pagado | [38.05](../../classes/38/05/README.md) |
-| **Concesión** | concession | Reconocimiento de un punto contrario | [38.09](../../classes/38/09/README.md) |
-| **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [38.04](../../classes/38/04/README.md) · [38.21](../../classes/38/21/README.md) |
-| **Conocimiento tácito** | tacit knowledge | Saber por experiencia difícil de escribir | [38.20](../../classes/38/20/README.md) |
-| **Consenso** | consensus | Acuerdo amplio de especialistas basado en evidencia convergente | [38.04](../../classes/38/04/README.md) |
-| **Contingencia** | contingency | reserva para imprevistos identificables pero no seguros | [38.19](../../classes/38/19/README.md) |
-| **Continuidad** | continuity | Coherencia de datos, tiempo, reglas y conocimiento | [38.20](../../classes/38/20/README.md) |
-| **Contrapeso** | counter-metric | Indicador que detecta el efecto indeseado de otro | [38.22](../../classes/38/22/README.md) |
-| **Control de gestión** | management control | Seguimiento de lo previsto y lo real para decidir | [38.05](../../classes/38/05/README.md) |
-| **Control de versiones** | version control | Práctica que conserva la historia de cambios y permite recuperarlos | [38.14](../../classes/38/14/README.md) |
-| **Corrección de pruebas** | proofreading | Revisión de las páginas ya compuestas. | [38.17](../../classes/38/17/README.md) |
-| **Costo total** | total cost | Precio más costos asociados | [38.10](../../classes/38/10/README.md) · [38.14](../../classes/38/14/README.md) |
-| **Crisis** | crisis | Situación en que desaparecen las salidas cómodas | [38.16](../../classes/38/16/README.md) |
-| **Criterio de aceptación** | acceptance criterion | Condición verificable para dar por cumplida la entrega. | [38.17](../../classes/38/17/README.md) |
-| **Criterio eliminatorio** | Knock-out criterion | Requisito cuyo incumplimiento descarta una opción | [38.04](../../classes/38/04/README.md) |
-| **Cuello de botella** | bottleneck | Punto que limita el avance porque todo pasa por él. | [38.11](../../classes/38/11/README.md) |
-| **Cumplimiento** | fulfillment | Preparación y entrega de las recompensas. | [38.21](../../classes/38/21/README.md) |
-| **Declaración** | disclosure | Información sobre el uso de IA dada al publicar | [38.21](../../classes/38/21/README.md) |
-| **Delegación** | Delegation | Autoridad concedida dentro de límites | [38.01](../../classes/38/01/README.md) |
-| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [38.10](../../classes/38/10/README.md) · [38.11](../../classes/38/11/README.md) |
-| **Dependencia del proveedor** | Vendor lock-in | Dificultad de abandonar una herramienta o servicio | [38.14](../../classes/38/14/README.md) |
-| **Derechos de terceros** | third-party rights | Derechos de personas distintas del autor sobre materiales incluidos | [38.12](../../classes/38/12/README.md) |
-| **Descatalogar** | to put out of print | Retirar un título de la oferta | [38.03](../../classes/38/03/README.md) |
-| **Desviación** | departure | Cambio deliberado que separa la parodia del modelo | [38.05](../../classes/38/05/README.md) |
-| **Devengo** | Accrual | Momento en que nace el derecho a cobrar o la obligación de pagar | [38.05](../../classes/38/05/README.md) |
-| **Devoluciones** | returns | Ejemplares devueltos por librerías o distribuidores | [38.13](../../classes/38/13/README.md) |
-| **Diagnóstico** | diagnosis | Identificación de la causa de un problema antes de cambiar el texto. | [38.02](../../classes/38/02/README.md) |
-| **Dictamen** | legal opinion | Opinión de un profesional sobre una cuestión concreta | [38.12](../../classes/38/12/README.md) |
-| **Difamación** | defamation | Daño a la reputación de alguien según lo defina la ley aplicable | [38.12](../../classes/38/12/README.md) |
-| **Directorio** | directory | Lista de revistas que cumplen requisitos | [38.01](../../classes/38/01/README.md) |
-| **Dueño del dato** | data owner | Persona que responde por un dato | [38.18](../../classes/38/18/README.md) |
-| **Efecto halo** | Halo effect | Juicio de rasgos teñido por una impresión o resultado general | [38.07](../../classes/38/07/README.md) |
-| **Entrevista estructurada** | structured interview | Entrevista con preguntas y escala comunes | [38.07](../../classes/38/07/README.md) |
-| **Errata** | erratum | Corrección publicada de un error | [38.17](../../classes/38/17/README.md) |
-| **Escalada de compromiso** | escalation of commitment | Persistir porque ya se invirtió | [38.04](../../classes/38/04/README.md) |
-| **Escalamiento** | escalation | Traslado de una decisión a quien tiene autoridad, con propuesta | [38.01](../../classes/38/01/README.md) |
-| **Escenario** | scenario | Hipótesis coherente de resultados | [38.02](../../classes/38/02/README.md) |
-| **Especificación** | specification | Descripción comprobable de una característica del producto. | [38.10](../../classes/38/10/README.md) |
-| **Estacionalidad** | seasonality | Variación que se repite según la época del año | [38.13](../../classes/38/13/README.md) |
-| **Estrategia** | strategy | Elecciones coherentes para lograr un resultado con recursos limitados | [38.02](../../classes/38/02/README.md) |
-| **Ética directiva** | managerial ethics | Juicio sobre el uso del poder de dirigir | [38.21](../../classes/38/21/README.md) |
-| **Expectativa** | expectation | lo que el texto hace anticipar | [38.08](../../classes/38/08/README.md) |
-| **Fe de erratas** | Errata | Nota que corrige errores publicados | [38.16](../../classes/38/16/README.md) · [38.17](../../classes/38/17/README.md) |
-| **Ficha de propuesta** | proposal form | Documento común con la información de un proyecto | [38.04](../../classes/38/04/README.md) |
-| **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [38.05](../../classes/38/05/README.md) |
-| **Flujo de trabajo** | workflow | secuencia de etapas y herramientas desde la idea hasta la versión final | [38.14](../../classes/38/14/README.md) |
-| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [38.03](../../classes/38/03/README.md) |
-| **Fondo editorial** | backlist | Títulos anteriores que siguen disponibles | [38.19](../../classes/38/19/README.md) |
-| **Fuente única de verdad** | single source of truth | Lugar autoritativo de un dato | [38.14](../../classes/38/14/README.md) |
-| **Fusión** | merge | Unión de los cambios de una rama en otra | [38.19](../../classes/38/19/README.md) |
-| **Garantía** | warrant | Supuesto que conecta una razón con su conclusión | [38.12](../../classes/38/12/README.md) |
-| **Gestión del cambio** | change management | Acompañar el paso a una forma nueva de trabajo | [38.15](../../classes/38/15/README.md) |
-| **Gobernanza de datos** | data governance | Reglas sobre responsabilidad, calidad, acceso y vida de los datos | [38.18](../../classes/38/18/README.md) |
-| **Hoja de estilo** | style sheet | Registro de decisiones para un texto concreto | [38.17](../../classes/38/17/README.md) |
-| **Holgura** | float, slack | Margen de una tarea antes de afectar la fecha final | [38.11](../../classes/38/11/README.md) |
-| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [38.03](../../classes/38/03/README.md) |
-| **Incidente** | security incident | Suceso que compromete la información | [38.18](../../classes/38/18/README.md) |
-| **Indicador** | indicator | Señal observable que ayuda a comparar, sin decidir sola | [38.13](../../classes/38/13/README.md) |
-| **Iniciativa** | initiative | Trabajo con responsable, recursos y entregable | [38.02](../../classes/38/02/README.md) |
-| **Integración** | integration | Grado en que el elemento participa en la acción y las relaciones | [38.19](../../classes/38/19/README.md) |
-| **Interés** | interest | Razón o necesidad que sostiene la posición | [38.09](../../classes/38/09/README.md) |
-| **ISBN** | ISBN | identificador internacional de una publicación monográfica en una forma concreta | [38.18](../../classes/38/18/README.md) |
-| **KPI** | key performance indicator | Indicador que sigue un objetivo importante | [38.13](../../classes/38/13/README.md) |
-| **Lector de sensibilidad** | sensitivity reader | Persona que revisa un texto desde una experiencia específica | [38.12](../../classes/38/12/README.md) |
-| **Liderazgo** | leadership | Orientación de un grupo y creación de condiciones para su trabajo | [38.06](../../classes/38/06/README.md) |
-| **Límite de reserva** | reservation point | Peor acuerdo aceptable | [38.09](../../classes/38/09/README.md) |
-| **Línea base** | Baseline | Datos anteriores a un cambio con los que comparar | [38.02](../../classes/38/02/README.md) · [38.13](../../classes/38/13/README.md) · [38.15](../../classes/38/15/README.md) |
-| **Liquidación** | royalty statement | Informe periódico de ventas, cálculos y pagos | [38.21](../../classes/38/21/README.md) |
-| **Liquidación de regalías** | royalty statement | Informe de ventas y cálculo de pago | [38.08](../../classes/38/08/README.md) |
-| **Lista de verificación** | checklist | preguntas ordenadas para revisar | [38.17](../../classes/38/17/README.md) |
-| **Mandato** | term | Duración definida del cargo en un órgano editorial. | [38.01](../../classes/38/01/README.md) |
-| **Margen** | buffer | Parte del plazo reservada para imprevistos | [38.11](../../classes/38/11/README.md) |
-| **Margen de contribución** | Contribution margin | Ingreso neto menos costos variables | [38.03](../../classes/38/03/README.md) · [38.13](../../classes/38/13/README.md) |
-| **Matriz de riesgos** | Risk register | Lista priorizada con respuestas y responsables | [38.12](../../classes/38/12/README.md) · [38.22](../../classes/38/22/README.md) |
-| **Mediación** | Mediation | Intervención entre quien dice o escribe y quien lee | [38.06](../../classes/38/06/README.md) |
-| **Medida cautelar** | precautionary measure | Acción temporal para reducir daño | [38.16](../../classes/38/16/README.md) |
-| **Metadatos** | metadata | Datos que describen el libro en catálogos y sistemas de venta. | [38.18](../../classes/38/18/README.md) |
-| **Mínimo no negociable** | quality floor | Condición de calidad que no se omite | [38.06](../../classes/38/06/README.md) |
-| **Nivel de servicio** | service level | Meta medible acordada | [38.10](../../classes/38/10/README.md) |
-| **Novedad** | new release | Título recién publicado o a punto de salir | [38.03](../../classes/38/03/README.md) |
-| **Objetivo** | research goal | Lo que se quiere averiguar para decidir | [38.02](../../classes/38/02/README.md) · [38.22](../../classes/38/22/README.md) |
-| **Oferta** | Offer | Producto en venta con precio, territorio y fecha | [38.10](../../classes/38/10/README.md) |
-| **Onboarding** | onboarding | Acogida y aprendizaje inicial | [38.07](../../classes/38/07/README.md) |
-| **ONIX** | ONIX for Books | Formato de intercambio estructurado de información sobre libros. | [38.18](../../classes/38/18/README.md) |
-| **Opción** | option | Preferencia sobre una obra o derecho futuro | [38.08](../../classes/38/08/README.md) |
-| **Parte interesada** | stakeholder | Persona o grupo afectado o con influencia | [38.15](../../classes/38/15/README.md) |
-| **Perfil de puesto** | job profile | Descripción de resultados, tareas y capacidades | [38.07](../../classes/38/07/README.md) |
-| **Permiso** | clearance | Autorización específica del titular | [38.12](../../classes/38/12/README.md) |
-| **Piloto** | pilot issue | Número de ensayo para probar el plan. | [38.14](../../classes/38/14/README.md) · [38.15](../../classes/38/15/README.md) |
-| **Plan de desarrollo** | development plan | Acuerdo sobre aprendizaje y apoyos | [38.07](../../classes/38/07/README.md) |
-| **Plan de dirección** | management plan | Compromiso anual que une objetivos, recursos y control | [38.22](../../classes/38/22/README.md) |
-| **Ponencia** | sponsor | Persona que presenta y defiende una propuesta | [38.04](../../classes/38/04/README.md) |
-| **Portavoz** | mouthpiece | Personaje que existe solo para expresar la opinión del autor | [38.16](../../classes/38/16/README.md) |
-| **Posición** | positionality | Relación de pertenencia y poder entre la voz y el blanco. | [38.09](../../classes/38/09/README.md) |
-| **posicionamiento** | stance, positionality | Lugar desde el que alguien habla: intereses, papel, experiencia y convicciones. | [38.02](../../classes/38/02/README.md) |
-| **Postura provisional** | holding statement | Mensaje inicial sostenible mientras se verifica | [38.16](../../classes/38/16/README.md) |
-| **Presupuesto** | quote, estimate | Oferta escrita de servicio, precio, plazo y condiciones | [38.05](../../classes/38/05/README.md) |
-| **Previsión** | forecast | Estimación actualizada del cierre | [38.05](../../classes/38/05/README.md) |
-| **Privacidad** | privacy | Protección de aspectos de la vida de una persona frente a su difusión | [38.12](../../classes/38/12/README.md) |
-| **Proveedor crítico** | critical supplier | Aquel cuyo fallo detiene o daña la publicación | [38.10](../../classes/38/10/README.md) |
-| **Prueba de color** | colour proof | Impresión que anticipa el resultado para aprobarlo | [38.10](../../classes/38/10/README.md) |
-| **Prueba de trabajo** | work sample test | Tarea representativa para evaluar | [38.07](../../classes/38/07/README.md) |
-| **Puerta de calidad** | quality gate | Punto de control entre etapas | [38.17](../../classes/38/17/README.md) |
-| **Puesto crítico** | critical role | Puesto cuya ausencia detiene algo importante | [38.20](../../classes/38/20/README.md) |
-| **Reasignación** | reallocation | Traslado aprobado de recursos entre partidas | [38.05](../../classes/38/05/README.md) |
-| **Referente** | referent | Persona, cosa o idea a la que apunta una palabra como «ella» o «esto». | [38.07](../../classes/38/07/README.md) |
-| **Regalía escalonada** | escalating royalty | Porcentaje que cambia por tramos | [38.09](../../classes/38/09/README.md) |
-| **Registro de crisis** | incident log | Secuencia fechada de hechos y decisiones | [38.16](../../classes/38/16/README.md) |
-| **Registro maestro** | master record | Ficha autoritativa de cada entidad | [38.18](../../classes/38/18/README.md) |
-| **Rendición de cuentas** | financial reporting | Demostración del uso de los recursos. | [38.01](../../classes/38/01/README.md) |
-| **Renuncia** | trade-off | Opción que se abandona para concentrar recursos | [38.02](../../classes/38/02/README.md) |
-| **Represalia** | retaliation | Castigo por avisar | [38.21](../../classes/38/21/README.md) |
-| **Reserva** | idea file | Archivo de ideas no desarrolladas con la razón de su aplazamiento | [38.05](../../classes/38/05/README.md) |
+| **Apetito de riesgo** | Risk appetite | Nivel que la casa acepta | [38.18](../../classes/38/18/README.md) |
+| **Aprobador** | Approver | Quien da el visto bueno a un resultado | [38.15](../../classes/38/15/README.md) |
+| **Ayuda a la traducción** | Translation grant | Apoyo económico a traducir una obra | [38.20](../../classes/38/20/README.md) |
+| **Base de cálculo** | royalty base | Importe sobre el que se aplica la tasa. | [38.08](../../classes/38/08/README.md) |
+| **Bases** | rules or guidelines | condiciones escritas de una convocatoria | [38.12](../../classes/38/12/README.md) |
+| **Calendario de obligaciones** | Compliance calendar | Fechas y responsables de deberes | [38.24](../../classes/38/24/README.md) |
+| **Cancelación** | Cancellation | Posibilidad de negar una inferencia sin contradecir lo afirmado. | [38.14](../../classes/38/14/README.md) |
+| **Capacidad** | capacity | Trabajo que el equipo y el presupuesto pueden sostener | [38.02](../../classes/38/02/README.md) |
+| **Capital inicial** | Start-up capital | Dinero para empezar | [38.23](../../classes/38/23/README.md) |
+| **Carga de trabajo** | Workload | Horas comprometidas frente a capacidad | [38.15](../../classes/38/15/README.md) |
+| **Carta de intención** | letter of intent | Documento previo, vinculante o no. | [38.23](../../classes/38/23/README.md) |
+| **Catálogo** | list, backlist | Conjunto de obras que publica una editorial | [38.02](../../classes/38/02/README.md) |
+| **Causa raíz** | root cause | Condición del proceso que produce un fallo repetido. | [38.19](../../classes/38/19/README.md) |
+| **Cesión** | assignment | transferencia de derechos en ciertos términos | [38.14](../../classes/38/14/README.md) |
+| **Cliente pagador** | paying customer | Persona u organización que entrega dinero a la editorial. | [38.01](../../classes/38/01/README.md) |
+| **Coedición** | co-edition | Publicación compartida por dos o más editoriales | [38.13](../../classes/38/13/README.md) |
+| **Cofinanciamiento** | co-funding | Parte del costo aportada por otros. | [38.12](../../classes/38/12/README.md) |
+| **Colección** | series | Conjunto de libros bajo un nombre editorial común. | [38.02](../../classes/38/02/README.md) |
+| **Comité editorial** | editorial board | Grupo que discute y decide publicaciones, donde existe | [38.17](../../classes/38/17/README.md) |
+| **Comparable** | comparable title | Libro parecido usado como referencia | [38.03](../../classes/38/03/README.md) |
+| **Compra firme** | firm sale | Venta en la que el comprador no puede devolver salvo pacto. | [38.05](../../classes/38/05/README.md) |
+| **Comprobación** | check | Prueba de que el texto produce el efecto buscado | [38.24](../../classes/38/24/README.md) |
+| **Comprobante** | receipt | Documento que acredita un pago o entrega. | [38.11](../../classes/38/11/README.md) |
+| **Comunicado** | press release | Texto que una organización envía para difundir su versión o noticia. | [38.19](../../classes/38/19/README.md) |
+| **Concentración** | concentration | Dependencia de una parte grande de una sola fuente, cliente o persona. | [38.01](../../classes/38/01/README.md) |
+| **conflicto de interés** | conflict of interest | Situación en que un interés propio puede influir en lo que se afirma. | [38.17](../../classes/38/17/README.md) |
+| **Consejo consultivo** | Advisory board | Órgano que opina sin decidir | [38.17](../../classes/38/17/README.md) |
+| **Consignación** | consignment | Entrega de ejemplares que se pagan solo si se venden. | [38.05](../../classes/38/05/README.md) · [38.10](../../classes/38/10/README.md) · [38.13](../../classes/38/13/README.md) · [38.21](../../classes/38/21/README.md) |
+| **Consolidar** | Consolidate | Reunir comentarios en una sola versión coherente | [38.22](../../classes/38/22/README.md) |
+| **Contención** | Containment | Medidas provisionales para frenar el daño | [38.19](../../classes/38/19/README.md) |
+| **Contingencia** | contingency | reserva para imprevistos identificables pero no seguros | [38.18](../../classes/38/18/README.md) |
+| **Contribución** | contributor role | Función que cumple una persona en la obra: autoría, traducción, ilustración. | [38.03](../../classes/38/03/README.md) · [38.06](../../classes/38/06/README.md) · [38.09](../../classes/38/09/README.md) |
+| **Control** | Control | Acción que previene o detecta | [38.18](../../classes/38/18/README.md) |
+| **Control de cambios** | track changes | función que marca y permite aceptar o rechazar cambios | [38.15](../../classes/38/15/README.md) |
+| **Cooperativa** | Cooperative | Organización propiedad de sus miembros con reglas propias | [38.20](../../classes/38/20/README.md) |
+| **Coproducción** | Co-production | Impresión o producción conjunta para compartir costos | [38.13](../../classes/38/13/README.md) |
+| **Costo de oportunidad** | Opportunity cost | Lo que se deja de ganar al elegir otra cosa | [38.20](../../classes/38/20/README.md) |
+| **Costo de una vez** | Fixed cost | Gasto que no depende del número de ejemplares | [38.21](../../classes/38/21/README.md) |
+| **Costo directo** | direct cost | Gasto que existe por un proyecto concreto. | [38.09](../../classes/38/09/README.md) |
+| **Costo estructural** | overhead | Gasto que sostiene la empresa y no pertenece a un título. | [38.04](../../classes/38/04/README.md) |
+| **Costo fijo del título** | fixed title cost | Gasto de un libro que no cambia con la tirada. | [38.04](../../classes/38/04/README.md) |
+| **Costo hundido** | Sunk cost | Gasto ya hecho y no recuperable | [38.17](../../classes/38/17/README.md) |
+| **Costo marginal** | marginal cost | Costo adicional de producir un ejemplar más. | [38.04](../../classes/38/04/README.md) |
+| **Costo variable** | Variable cost | Gasto que aumenta con cada unidad | [38.04](../../classes/38/04/README.md) |
+| **Cotización** | Quotation | Oferta de precio y condiciones para un trabajo descrito | [38.04](../../classes/38/04/README.md) |
+| **Crisis** | crisis | Situación en que desaparecen las salidas cómodas | [38.19](../../classes/38/19/README.md) |
+| **Criterio de pausa** | Stop rule | Condición escrita para detener y revisar | [38.21](../../classes/38/21/README.md) |
+| **Criterio de reimpresión** | reorder rule | Regla escrita para reponer existencias. | [38.06](../../classes/38/06/README.md) |
+| **Cultura editorial** | Editorial culture | Criterios compartidos sobre qué y cómo publicar | [38.22](../../classes/38/22/README.md) |
+| **Cumplimiento** | fulfillment | Preparación y entrega de las recompensas. | [38.16](../../classes/38/16/README.md) |
+| **Cupo de apuesta** | Risk allocation | Parte del presupuesto reservada a proyectos inciertos | [38.17](../../classes/38/17/README.md) |
+| **Declaración de uso de IA** | AI use statement | Registro de herramientas, tareas y comprobaciones | [38.24](../../classes/38/24/README.md) |
+| **Delegación** | Delegation | Autoridad concedida dentro de límites | [38.17](../../classes/38/17/README.md) |
+| **Dependencia** | dependency | Necesidad que una parte tiene de la otra | [38.15](../../classes/38/15/README.md) |
+| **Depósito legal** | legal deposit | entrega obligatoria de ejemplares según la ley | [38.11](../../classes/38/11/README.md) |
+| **Derechos subsidiarios** | subsidiary rights | Explotaciones distintas de la edición principal que se pueden gestionar según contrato | [38.01](../../classes/38/01/README.md) |
+| **Descuento de canal** | trade discount | Parte del precio que retienen librería o distribuidor. | [38.05](../../classes/38/05/README.md) |
+| **Desviación** | departure | Cambio deliberado que separa la parodia del modelo | [38.09](../../classes/38/09/README.md) |
+| **Devengar** | accrue | Reconocer un ingreso o gasto cuando corresponde, se cobre o no. | [38.07](../../classes/38/07/README.md) |
+| **Devolución** | return | Ejemplar no vendido que regresa según las condiciones pactadas. | [38.10](../../classes/38/10/README.md) |
+| **Distribuidor** | distributor | Quien lleva el catálogo de editores a los puntos de venta. | [38.13](../../classes/38/13/README.md) |
+| **Edición por encargo** | custom publishing | Libro producido a petición y con financiación de un cliente. | [38.01](../../classes/38/01/README.md) |
+| **Editorial independiente** | independent press | sello que opera fuera de grandes grupos, con criterio propio | [38.20](../../classes/38/20/README.md) |
+| **Elegibilidad** | Eligibility | Condiciones que una obra o persona debe cumplir para competir | [38.12](../../classes/38/12/README.md) |
+| **Entregable** | deliverable | Resultado concreto y comprobable | [38.14](../../classes/38/14/README.md) · [38.15](../../classes/38/15/README.md) |
+| **Errata** | erratum | Corrección publicada de un error | [38.19](../../classes/38/19/README.md) |
+| **Escala** | scale | Relación entre distancia en el dibujo y tiempo transcurrido | [38.08](../../classes/38/08/README.md) |
+| **Escenario** | scenario | Hipótesis coherente de resultados | [38.03](../../classes/38/03/README.md) · [38.23](../../classes/38/23/README.md) · [38.24](../../classes/38/24/README.md) |
+| **Estructura** | structure | Organización y orden de las unidades y sus relaciones. | [38.09](../../classes/38/09/README.md) |
+| **Excepción** | exception | Caso que se aparta de una regla. | [38.22](../../classes/38/22/README.md) |
+| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [38.13](../../classes/38/13/README.md) |
+| **Fe de erratas** | Errata | Nota que corrige errores publicados | [38.19](../../classes/38/19/README.md) |
+| **Fecha de corte** | cut-off date | Límite tras el cual una contribución queda fuera. | [38.16](../../classes/38/16/README.md) |
+| **Ficha de viabilidad** | title assessment sheet | Documento con información, supuestos y decisión sobre un título. | [38.03](../../classes/38/03/README.md) · [38.24](../../classes/38/24/README.md) |
+| **Flujo de caja** | cash flow | Entradas y salidas de dinero en el tiempo | [38.07](../../classes/38/07/README.md) · [38.23](../../classes/38/23/README.md) |
+| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [38.02](../../classes/38/02/README.md) |
+| **Fondo concursable** | competitive grant | Apoyo asignado por convocatoria y evaluación. | [38.12](../../classes/38/12/README.md) |
+| **Forma jurídica** | legal form | Figura bajo la cual opera la empresa. | [38.11](../../classes/38/11/README.md) |
+| **Freelancer** | Freelancer | Persona que presta servicios por encargo a varios clientes con autonomía | [38.14](../../classes/38/14/README.md) |
+| **Fuente de ingreso** | income stream | Origen de cobros con su propia lógica | [38.01](../../classes/38/01/README.md) |
+| **Gobernanza** | Governance | Reglas de autoridad, decisión y rendición de cuentas | [38.17](../../classes/38/17/README.md) |
+| **Guía de estilo** | style guide | decisiones documentadas sobre cómo escribir | [38.22](../../classes/38/22/README.md) |
+| **Hito** | milestone | Punto del proyecto en que una parte puede mirarse entera | [38.02](../../classes/38/02/README.md) · [38.14](../../classes/38/14/README.md) · [38.15](../../classes/38/15/README.md) |
+| **Hoja vinculada** | Linked spreadsheet | Celdas que dependen de supuestos | [38.24](../../classes/38/24/README.md) |
+| **Holgura** | float, slack | Margen de una tarea antes de afectar la fecha final | [38.15](../../classes/38/15/README.md) |
+| **Impacto** | Impact | Magnitud del daño si ocurre | [38.18](../../classes/38/18/README.md) |
+| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [38.04](../../classes/38/04/README.md) · [38.21](../../classes/38/21/README.md) |
+| **Impuesto al consumo** | Value added tax / sales tax | Gravamen sobre ventas o servicios que se cobra al cliente | [38.11](../../classes/38/11/README.md) |
+| **Incidencia** | issue log entry | Registro de un desvío, su tratamiento y lo aprendido. | [38.19](../../classes/38/19/README.md) |
+| **Incorporación** | Onboarding | Primeras semanas de una persona nueva | [38.22](../../classes/38/22/README.md) |
+| **Indicador** | indicator | Señal observable que ayuda a comparar, sin decidir sola | [38.12](../../classes/38/12/README.md) |
+| **Indicador clave** | Key performance indicator | Medida definida y seguida para decidir | [38.16](../../classes/38/16/README.md) |
+| **Ingreso probable** | likely income | Ingreso con historial o propuesta, sin firma. | [38.09](../../classes/38/09/README.md) |
+| **Inventario** | inventory | relación sistemática de variantes y casos | [38.10](../../classes/38/10/README.md) |
+| **ISBN** | ISBN | identificador internacional de una publicación monográfica en una forma concreta | [38.11](../../classes/38/11/README.md) |
+| **Licencia** | licence | Autorización de uso bajo condiciones | [38.08](../../classes/38/08/README.md) · [38.13](../../classes/38/13/README.md) |
+| **Licencia de uso** | licence | Permiso de uso con condiciones | [38.14](../../classes/38/14/README.md) |
+| **Línea de crédito** | credit line | Préstamo disponible hasta un límite, con costo. | [38.07](../../classes/38/07/README.md) |
+| **Línea editorial** | editorial line | Orientación estable sobre temas, valores y posiciones de un medio. | [38.02](../../classes/38/02/README.md) |
+| **Liquidación** | royalty statement | Informe periódico de ventas, cálculos y pagos | [38.07](../../classes/38/07/README.md) · [38.08](../../classes/38/08/README.md) · [38.13](../../classes/38/13/README.md) |
+| **Margen** | buffer | Parte del plazo reservada para imprevistos | [38.05](../../classes/38/05/README.md) |
+| **Margen de contribución** | Contribution margin | Ingreso neto menos costos variables | [38.16](../../classes/38/16/README.md) |
+| **Margen de seguridad** | safe area | Zona interior libre de riesgo de corte o pliegue | [38.06](../../classes/38/06/README.md) · [38.23](../../classes/38/23/README.md) |
+| **Matriz de riesgos** | Risk register | Lista priorizada con respuestas y responsables | [38.18](../../classes/38/18/README.md) |
+| **Mecenazgo** | Patronage | Apoyo de una persona o entidad sin venta directa | [38.20](../../classes/38/20/README.md) |
+| **Mes crítico** | cash shortfall month | Mes que cierra bajo cero o bajo el mínimo. | [38.07](../../classes/38/07/README.md) |
+| **Meses de existencias** | Months of stock | Existencias sobre venta media mensual | [38.16](../../classes/38/16/README.md) |
+| **Meses de stock** | months of supply | Duración de las existencias al ritmo actual. | [38.10](../../classes/38/10/README.md) |
+| **Meta** | goal | Resultado con cantidad y momento que permite responder si se logró | [38.16](../../classes/38/16/README.md) |
+| **Mezcla de canales** | channel mix | Proporción de ventas en cada canal. | [38.06](../../classes/38/06/README.md) |
+| **Microeditorial** | Micro-press | Casa muy pequeña, de pocos títulos y mucho trabajo directo | [38.21](../../classes/38/21/README.md) |
+| **Modelo de negocio** | business model | Explicación de cómo una organización crea valor, lo entrega y obtiene lo necesario para continuar. | [38.01](../../classes/38/01/README.md) |
+| **Necesidad máxima de caja** | Peak funding requirement | Mayor hueco acumulado a financiar | [38.23](../../classes/38/23/README.md) |
+| **Nicho** | Niche | Comunidad de lectores delimitada | [38.20](../../classes/38/20/README.md) |
+| **Nivel de intervención** | Level of editing | Cuánto puede cambiar un editor el texto | [38.22](../../classes/38/22/README.md) |
+| **Normalizar** | Normalize | Llevar ofertas distintas a una base común de comparación | [38.14](../../classes/38/14/README.md) |
+| **Novedad** | new release | Título recién publicado o a punto de salir | [38.02](../../classes/38/02/README.md) |
+| **Obligación legal** | legal obligation | Deber de hacer, no hacer o entregar fijado por norma. | [38.11](../../classes/38/11/README.md) |
+| **Patrocinio** | sponsorship | Apoyo con contrapartida de visibilidad o actividades. | [38.12](../../classes/38/12/README.md) |
+| **Permiso** | clearance | Autorización específica del titular | [38.03](../../classes/38/03/README.md) |
+| **Persona de referencia** | Mentor | Quien acompaña a alguien nuevo | [38.22](../../classes/38/22/README.md) |
+| **Plan de negocio** | Business plan | Documento que explica propuesta, operación y finanzas | [38.23](../../classes/38/23/README.md) |
+| **Plazo de conservación** | retention period | Tiempo en que deben guardarse registros. | [38.11](../../classes/38/11/README.md) |
+| **Portavoz** | mouthpiece | Personaje que existe solo para expresar la opinión del autor | [38.19](../../classes/38/19/README.md) |
+| **Precio de tapa** | cover price | Precio de venta al público indicado para el libro. | [38.05](../../classes/38/05/README.md) |
+| **Precio neto** | net price | Importe que paga quien compra para revender, tras el descuento. | [38.05](../../classes/38/05/README.md) |
+| **Precio piso** | price floor | Precio mínimo que cubre lo que cuesta vender un ejemplar más. | [38.05](../../classes/38/05/README.md) |
+| **Presupuesto** | quote, estimate | Oferta escrita de servicio, precio, plazo y condiciones | [38.09](../../classes/38/09/README.md) |
+| **Preventa** | presale | Venta antes de publicar, con pago del comprador. | [38.03](../../classes/38/03/README.md) · [38.12](../../classes/38/12/README.md) · [38.21](../../classes/38/21/README.md) |
+| **Probabilidad** | Likelihood | Qué tan posible es en un periodo | [38.18](../../classes/38/18/README.md) |
+| **Prorrateo** | allocation | Reparto de un costo común con un criterio convencional. | [38.04](../../classes/38/04/README.md) |
+| **Proveedor** | provider | Quien ofrece el sistema que genera la voz. | [38.14](../../classes/38/14/README.md) |
+| **Provisión** | provision | Estimación de una pérdida o ajuste probable. | [38.10](../../classes/38/10/README.md) |
+| **Proyección actualizada** | reforecast | Estimación revisada del resto del periodo. | [38.09](../../classes/38/09/README.md) |
+| **Proyecto** | project | Carpeta que reúne textos, material y ajustes de un libro en Scrivener | [38.15](../../classes/38/15/README.md) |
+| **Proyecto integrador** | capstone project | Trabajo que combina las habilidades de un bloque en un producto completo. | [38.24](../../classes/38/24/README.md) |
+| **Prueba de propagación** | Propagation test | Cambio de un supuesto para ver su efecto | [38.24](../../classes/38/24/README.md) |
+| **Punto de control** | checkpoint | Momento de cambio que sirve para verificar el avance | [38.17](../../classes/38/17/README.md) |
+| **Punto de equilibrio** | break-even point | Ventas necesarias para cubrir los costes | [38.06](../../classes/38/06/README.md) · [38.21](../../classes/38/21/README.md) |
+| **Punto de reposición** | reorder point | Nivel de existencias que activa la decisión. | [38.10](../../classes/38/10/README.md) |
+| **Recuperación** | retrieval | Traer a la mente lo aprendido sin mirar la fuente | [38.08](../../classes/38/08/README.md) |
+| **Recurso clave** | key resource | Aquello sin lo cual el modelo no funciona. | [38.01](../../classes/38/01/README.md) |
+| **Regalía** | royalty | Remuneración proporcional a ventas o ingresos | [38.05](../../classes/38/05/README.md) · [38.08](../../classes/38/08/README.md) |
+| **Registro de decisiones** | decision log | Lista fechada de acuerdos y motivos | [38.17](../../classes/38/17/README.md) |
+| **Reimpresión** | reprint | Nueva producción del mismo producto sin cambios que lo distingan. | [38.06](../../classes/38/06/README.md) |
+| **Rendición de cuentas** | financial reporting | Demostración del uso de los recursos. | [38.12](../../classes/38/12/README.md) |
+| **Reputación** | Reputation | Expectativas de otros basadas en conducta | [38.18](../../classes/38/18/README.md) |
+| **Reserva de contingencia** | contingency reserve | Cantidad apartada para imprevistos. | [38.09](../../classes/38/09/README.md) |
+| **Reserva de devoluciones** | Reserve against returns | Parte del pago retenida para cubrir devoluciones futuras | [38.13](../../classes/38/13/README.md) |
+| **Reserva de imprevistos** | contingency | Cantidad prevista para gastos no identificados. | [38.04](../../classes/38/04/README.md) |
+| **Reserva de proyecto** | Project buffer | Margen visible para imprevistos | [38.15](../../classes/38/15/README.md) |
+| **Reserva personal** | Emergency fund | Dinero que no se expone | [38.21](../../classes/38/21/README.md) |
 | **Reserva por devoluciones** | Reserve against returns | Regalías retenidas ante posibles devoluciones | [38.08](../../classes/38/08/README.md) |
-| **Resistencia** | resistance | Objeción o conducta que se opone o esquiva el cambio | [38.15](../../classes/38/15/README.md) |
-| **Respaldo** | Backup | Segunda copia o segundo registro que cubre un fallo del primero | [38.18](../../classes/38/18/README.md) |
-| **Restricción** | constraint | Condición verificable que se impone al texto para limitar o exigir opciones | [38.02](../../classes/38/02/README.md) |
-| **Retirada** | Takedown | Eliminación de un contenido publicado | [38.16](../../classes/38/16/README.md) |
-| **Retroalimentación** | feedback | Información de un lector sobre cómo recibió un texto, para mejorarlo | [38.06](../../classes/38/06/README.md) · [38.15](../../classes/38/15/README.md) |
-| **reversibilidad** | reversibility | Posibilidad de deshacer una intervención | [38.01](../../classes/38/01/README.md) |
-| **Reversión de derechos** | rights reversion | Retorno de derechos cedidos o licenciados a su titular | [38.03](../../classes/38/03/README.md) |
-| **Revisión posterior** | post-publication review | Comparación entre lo previsto y lo ocurrido. | [38.16](../../classes/38/16/README.md) |
-| **Revisión previa** | due diligence | Comprobación ordenada antes de comprometerse | [38.19](../../classes/38/19/README.md) |
-| **Riesgo editorial** | editorial risk | Posibilidad de daño a la confianza, calidad o personas por lo que se publica | [38.12](../../classes/38/12/README.md) |
-| **Ritual de equipo** | team ritual | Encuentro o gesto repetido con propósito | [38.06](../../classes/38/06/README.md) |
-| **Rotación** | turnover rate | Préstamos por ejemplar en un periodo. | [38.07](../../classes/38/07/README.md) |
-| **Ruta crítica** | critical path | Cadena de tareas que determina la duración total | [38.11](../../classes/38/11/README.md) |
-| **Seguridad psicológica** | Psychological safety | Expectativa de poder hablar sin represalia en un equipo | [38.06](../../classes/38/06/README.md) |
-| **Señal de revisión** | trigger | Hecho que obliga a revisar el plan | [38.22](../../classes/38/22/README.md) |
-| **Separación de funciones** | segregation of duties | Repartir preparación y aprobación | [38.20](../../classes/38/20/README.md) |
-| **Sucesión** | succession | Preparación y traspaso de una responsabilidad | [38.20](../../classes/38/20/README.md) |
-| **Supervisión** | oversight | Observación de señales acordadas con intervención justificada | [38.01](../../classes/38/01/README.md) |
-| **Suplencia** | deputising | Designación de quien decide en ausencia del titular | [38.01](../../classes/38/01/README.md) · [38.20](../../classes/38/20/README.md) |
-| **Suplente** | deputy contact | Segunda persona de referencia | [38.08](../../classes/38/08/README.md) |
-| **supuesto** | assumption | Dato que se da por cierto sin haberlo comprobado. | [38.02](../../classes/38/02/README.md) |
-| **Tope de apuesta** | risk limit | Pérdida máxima aceptada en proyectos inciertos | [38.03](../../classes/38/03/README.md) |
-| **Transformación digital** | digital transformation | Rediseño de procesos apoyado en tecnología | [38.14](../../classes/38/14/README.md) |
-| **Transición** | transition | Indicación de la relación entre dos partes del texto | [38.15](../../classes/38/15/README.md) |
-| **Traspaso** | handover | Entrega que permite a otra persona continuar sin explicación oral | [38.20](../../classes/38/20/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [38.22](../../classes/38/22/README.md) |
-| **Umbral** | threshold | valor mínimo acordado | [38.01](../../classes/38/01/README.md) · [38.13](../../classes/38/13/README.md) |
-| **Ventas netas** | net sales | Enviados menos devueltos | [38.03](../../classes/38/03/README.md) |
-| **Zona de acuerdo** | zone of possible agreement | Solapamiento de límites | [38.09](../../classes/38/09/README.md) |
+| **Resultado** | outcome | Respuesta del mundo al intento del personaje | [38.07](../../classes/38/07/README.md) |
+| **Resumen ejecutivo** | Executive summary | Primera página que permite decidir | [38.23](../../classes/38/23/README.md) |
+| **Retención** | Withholding | Parte que el pagador entrega a la administración a cuenta de tu impuesto | [38.11](../../classes/38/11/README.md) |
+| **Retirada** | Takedown | Eliminación de un contenido publicado | [38.19](../../classes/38/19/README.md) |
+| **Retroalimentación** | feedback | Información de un lector sobre cómo recibió un texto, para mejorarlo | [38.22](../../classes/38/22/README.md) |
+| **Revisión posterior** | post-publication review | Comparación entre lo previsto y lo ocurrido. | [38.03](../../classes/38/03/README.md) |
+| **Riesgo** | stakes | Lo que puede perderse según el resultado | [38.18](../../classes/38/18/README.md) |
+| **Riesgo residual** | Residual risk | El que queda tras las medidas | [38.18](../../classes/38/18/README.md) |
+| **Rol** | role | Conjunto de responsabilidades que una persona acepta en el proyecto | [38.22](../../classes/38/22/README.md) |
+| **Ronda de revisión** | revision round | Ciclo de comentarios y cambios sobre una versión | [38.14](../../classes/38/14/README.md) |
+| **Rotación de inventario** | inventory turnover | Ventas respecto del stock en un periodo. | [38.10](../../classes/38/10/README.md) · [38.16](../../classes/38/16/README.md) |
+| **Ruta crítica** | critical path | Cadena de tareas que determina la duración total | [38.15](../../classes/38/15/README.md) |
+| **Saldo** | remaindering | Venta de ejemplares sobrantes a precio reducido. | [38.07](../../classes/38/07/README.md) · [38.10](../../classes/38/10/README.md) |
+| **Saldo mínimo** | minimum balance | Colchón que la casa decide mantener. | [38.07](../../classes/38/07/README.md) · [38.24](../../classes/38/24/README.md) |
+| **Señal de aviso** | Early warning | Indicio de que un riesgo se acerca | [38.18](../../classes/38/18/README.md) |
+| **Servicios a autores** | author services | Trabajo editorial o de producción que el autor contrata y financia. | [38.01](../../classes/38/01/README.md) |
+| **Sesgo de supervivencia** | survivorship bias | Mirar solo a quienes tuvieron éxito | [38.20](../../classes/38/20/README.md) |
+| **Simulacro** | Drill | Ensayo de un protocolo con un caso inventado | [38.19](../../classes/38/19/README.md) |
+| **Sobrante** | overstock | Ejemplares que exceden la demanda. | [38.06](../../classes/38/06/README.md) |
+| **supuesto** | assumption | Dato que se da por cierto sin haberlo comprobado. | [38.23](../../classes/38/23/README.md) |
+| **Suscripción** | subscription | Pago periódico por acceso a un catálogo | [38.20](../../classes/38/20/README.md) |
+| **Tasa de devolución** | Return rate | Devueltos sobre entregados de un lote o acumulado | [38.16](../../classes/38/16/README.md) |
+| **Territorio** | territory | Ámbito geográfico de un permiso | [38.13](../../classes/38/13/README.md) |
+| **Testimonio** | testimonial | Relato de una persona sobre su propia experiencia, usado en una comunicación | [38.20](../../classes/38/20/README.md) |
+| **Tirada** | print run | Número de ejemplares impresos en una vez | [38.06](../../classes/38/06/README.md) |
+| **Tirada corta** | Short run | Cantidad pequeña de impresión | [38.21](../../classes/38/21/README.md) |
+| **Título de misión** | mission title | Obra publicada por su valor para el proyecto, con costo asumido a sabiendas. | [38.02](../../classes/38/02/README.md) |
+| **Tope de inversión** | Investment cap | Máximo que puedes perder sin dañarte | [38.21](../../classes/38/21/README.md) |
+| **Trabajo invisible** | Invisible work | Tareas necesarias que no se ven en el resultado | [38.22](../../classes/38/22/README.md) |
+| **Transferibilidad** | Transferability | Posibilidad de aplicar algo en otro contexto | [38.20](../../classes/38/20/README.md) |
+| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [38.24](../../classes/38/24/README.md) |
+| **Umbral** | threshold | valor mínimo acordado | [38.16](../../classes/38/16/README.md) |
+| **Umbral de aprobación** | Approval threshold | Condición que cambia quién decide | [38.17](../../classes/38/17/README.md) |
+| **Venta en firme** | Firm sale | Venta sin derecho a devolución | [38.13](../../classes/38/13/README.md) |
+| **Ventas netas** | net sales | Enviados menos devueltos | [38.16](../../classes/38/16/README.md) |
+| **Versión** | version | Etapa cerrada y fechada que puede entregarse y compararse. | [38.23](../../classes/38/23/README.md) |
+| **Viabilidad** | feasibility | Posibilidad de publicar la obra con los recursos y el catálogo disponibles | [38.03](../../classes/38/03/README.md) |

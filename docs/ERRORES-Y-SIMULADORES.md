@@ -86,21 +86,21 @@ Cada error se documenta con la cadena **síntoma → causa → impacto → corre
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 49 · Evaluación, portafolio y simuladores](../partes/49-evaluacion-portafolio-y-simuladores.md)
+- [Parte 50 · Evaluación, portafolio y simuladores](../partes/50-evaluacion-portafolio-y-simuladores.md)
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md)
-- [Parte 32 · IA aplicada al ecosistema editorial](../partes/32-ia-aplicada-al-ecosistema-editorial.md)
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+- [Parte 33 · IA aplicada al ecosistema editorial](../partes/33-ia-aplicada-al-ecosistema-editorial.md)
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
 Clases recomendadas:
 
 - [19.34 · Errores graves: riesgos legales y de integridad](../classes/19/34/README.md)
 - [19.35 · Simulador: corregir un manuscrito con errores sembrados](../classes/19/35/README.md)
-- [32.09 · Alucinaciones y fact-checking](../classes/32/09/README.md)
-- [36.14 · Plagio, apropiación e inspiración](../classes/36/14/README.md)
-- [49.06 · Registro de errores y mejora continua](../classes/49/06/README.md)
-- [49.08 · Simulador: crisis editorial](../classes/49/08/README.md)
-- [49.09 · Simulador: manuscrito problemático](../classes/49/09/README.md)
-- [49.11 · Auditoría de proyecto editorial](../classes/49/11/README.md)
+- [33.09 · Alucinaciones y fact-checking](../classes/33/09/README.md)
+- [37.14 · Plagio, apropiación e inspiración](../classes/37/14/README.md)
+- [50.06 · Registro de errores y mejora continua](../classes/50/06/README.md)
+- [50.08 · Simulador: crisis editorial](../classes/50/08/README.md)
+- [50.09 · Simulador: manuscrito problemático](../classes/50/09/README.md)
+- [50.11 · Auditoría de proyecto editorial](../classes/50/11/README.md)
 
 ## 👥 Roles relacionados
 

@@ -90,17 +90,17 @@ La estrategia general y el presupuesto global los define la dirección (véase [
   - [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
   - [21.26 · Edición de coediciones](../classes/21/26/README.md)
   - [21.28 · Proyecto: plan de colección editorial](../classes/21/28/README.md)
-- **[Parte 37 · La editorial como empresa](../classes/37/01/README.md)**
-  - [37.02 · Plan editorial y de catálogo](../classes/37/02/README.md)
-  - [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
-  - [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-  - [37.13 · Alianzas, coediciones y distribución](../classes/37/13/README.md)
-  - [37.16 · Indicadores clave de una editorial (KPI)](../classes/37/16/README.md)
-- **[Parte 38 · Dirección y gerencia editorial](../classes/38/01/README.md)**
-  - [38.03 · Gestión de portafolio de títulos y colecciones](../classes/38/03/README.md)
-  - [38.04 · Comité editorial: diseño, reglas y decisiones](../classes/38/04/README.md)
-  - [38.08 · Gestión de autores clave y relaciones de largo plazo](../classes/38/08/README.md)
-  - [38.11 · Calendario maestro y gestión de capacidad](../classes/38/11/README.md)
+- **[Parte 38 · La editorial como empresa](../classes/38/01/README.md)**
+  - [38.02 · Plan editorial y de catálogo](../classes/38/02/README.md)
+  - [38.03 · Selección de títulos y análisis de viabilidad](../classes/38/03/README.md)
+  - [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+  - [38.13 · Alianzas, coediciones y distribución](../classes/38/13/README.md)
+  - [38.16 · Indicadores clave de una editorial (KPI)](../classes/38/16/README.md)
+- **[Parte 39 · Dirección y gerencia editorial](../classes/39/01/README.md)**
+  - [39.03 · Gestión de portafolio de títulos y colecciones](../classes/39/03/README.md)
+  - [39.04 · Comité editorial: diseño, reglas y decisiones](../classes/39/04/README.md)
+  - [39.08 · Gestión de autores clave y relaciones de largo plazo](../classes/39/08/README.md)
+  - [39.11 · Calendario maestro y gestión de capacidad](../classes/39/11/README.md)
 
 ## 📈 Progresión de carrera
 

@@ -8,7 +8,7 @@
 
 **[← Clase 22.10](../../22/10/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.12 →](../../22/12/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 </div>
 
@@ -411,7 +411,7 @@ Sobre IA: puede proponer un calendario, pero no conoce tu energía; tu registro 
 
 - Peter Drucker, *The Effective Executive*. Qué respalda: la práctica de registrar el tiempo antes de planificarlo. (ficha confirmada: https://d-nb.info/1380725518; consultada el 2026-12-25; contenido no consultado)
 - Cal Newport, *Deep Work*. Qué respalda: la reserva de bloques para trabajo que exige concentración, como propuesta de un autor. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45369435v; consultada el 2026-12-25; contenido no consultado)
-- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares de escritura en el ámbito académico. (sin confirmar)
+- Robert Boice, *Professors as Writers*. Qué respalda: sesiones breves y regulares de escritura en el ámbito académico. (ficha confirmada: https://lccn.loc.gov/89063465/mods; consultada el 2026-12-27; contenido no consultado).
 - Paul Silvia, *How to Write a Lot*. Qué respalda: horario de escritura y metas de proceso en escritura académica. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47328641j; consultada el 2026-12-25; contenido no consultado)
 - Edwin Locke y Gary Latham, trabajos sobre la teoría del establecimiento de metas. Qué respalda: la relación entre metas específicas y desempeño, con sus condiciones. (ficha confirmada: https://doi.org/10.1037/0003-066x.57.9.705; consultada el 2026-12-25; contenido no consultado)
 
@@ -427,7 +427,7 @@ La siguiente clase, Ferias, festivales y presentaciones, pide salir del escritor
 
 **[← Clase 22.10](../../22/10/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.12 →](../../22/12/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -8,7 +8,7 @@
 
 **[← Clase 22.18](../../22/18/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.20 →](../../22/20/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 </div>
 
@@ -425,7 +425,7 @@ No. Ayudan a algunas personas. Si añaden presión o distracción, prescinde de 
 - Organización Mundial de la Salud, Clasificación Internacional de Enfermedades, undécima revisión, entrada sobre desgaste profesional. Qué respalda: su descripción como fenómeno ocupacional. (oficial; verificada: https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases; consultada el 2026-12-25)
 - Instituto Nacional de Seguridad y Salud en el Trabajo de España, guía sobre equipos con pantallas de visualización. Qué respalda: criterios de ajuste del puesto y pausas. (oficial; ficha confirmada: https://www.insst.es/documentacion/catalogo-de-publicaciones/guia-tecnica-para-la-evaluacion-y-prevencion-de-los-riesgos-relativos-a-la-utilizacion-de-equipos-con-pantallas-de-visualizacion; consultada el 2026-12-25; contenido no consultado)
 - Paul J. Silvia, *How to Write a Lot*, 2007. Qué respalda: la propuesta de sesiones programadas y regulares. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb47328641j; consultada el 2026-12-25; contenido no consultado)
-- Robert Boice, *Professors as Writers*, 1990. Qué respalda: la defensa de sesiones breves frente a la escritura en atracones. (sin confirmar)
+- Robert Boice, *Professors as Writers*, 1990. Qué respalda: la defensa de sesiones breves frente a la escritura en atracones. (ficha confirmada: https://lccn.loc.gov/89063465/mods; consultada el 2026-12-27; contenido no consultado).
 - Anne Lamott, *Bird by Bird*, 1994. Qué respalda: la legitimidad de un primer borrador imperfecto. (ficha confirmada: https://d-nb.info/972085661; consultada el 2026-12-25; contenido no consultado)
 
 ## Conexiones y siguiente paso
@@ -440,7 +440,7 @@ El siguiente paso es Plan de carrera a cinco años, que integra el bloque. Lleva
 
 **[← Clase 22.18](../../22/18/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.20 →](../../22/20/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

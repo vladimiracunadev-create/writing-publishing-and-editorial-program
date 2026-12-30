@@ -1,463 +1,359 @@
 <div align="center">
 
-# 📗 Clase 45.07 — Guion de cortometraje
+# 📗 Clase 45.07 — Libro a cómic y novela gráfica
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 7 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 7 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.06](../../45/06/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.08 →](../../45/08/README.md)**
+**[← Clase 45.06](../../45/06/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.08 →](../../45/08/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Traes de las clases anteriores el formato de guion, la escritura en conducta, la escena con objetivo, obstáculo y cambio, el subtexto y los personajes con deseo y contradicción. Ahora todo eso tiene que caber en muy poco tiempo. El corto no es un largometraje pequeño ni un ejercicio de estudiante por definición: es un formato con su propia lógica.
+Has trabajado formas en las que el tiempo lo gobierna otro: la proyección del cine y el paso de la escena. En el cómic ocurre algo distinto, porque quien lee avanza a su ritmo, puede volver atrás y ve a la vez la viñeta y la página. Traes además la idea de que el cómic es una forma narrativa con sus propios géneros y que las imágenes se leen, no solo se miran. No necesitas saber dibujar. Vas a escribir para alguien que dibuja, y el boceto de tu reparto puede ser con monigotes.
 
-El caso conductor es una historia inventada llamada *La llamada de las ocho*. Elvira, setenta años, vive sola en un piso interior. Cada noche a las ocho su hijo, emigrado, la llama por videollamada. Esta noche Elvira se ha caído, tiene un golpe en la frente y un tobillo hinchado. No quiere que él lo sepa porque teme que vuelva y pierda su trabajo. Un solo lugar, un teléfono, un conflicto. La pregunta: ¿contestará y qué le dejará ver?
+El caso conductor es *El cuaderno de las mareas*, la novela inventada en la que Nora, de vuelta en Puerto Cal para vender la casa de su madre, halla en un cuaderno indicios de que su tío Teo ocultó la verdad sobre el naufragio donde murió Dani, hermano de Bruno. El capítulo que adaptaremos es la tarde en que Nora encuentra el cuaderno.
 
-Necesitas un programa de guion, la escaleta y las fichas que hiciste, y un lugar real que puedas visitar y medir con los ojos, idealmente uno donde podrías filmar de verdad.
-
-Vas a producir un guion de cortometraje de hasta diez páginas con la lista de locaciones y personajes.
+Vas a producir `guion-comic.md`: guion de cómic de cuatro páginas adaptadas de un capítulo, con su layout, es decir, el boceto de cómo se reparten las viñetas en cada página.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Formular en una frase la idea única de un corto y detectar tramas que sobran.
-2. Elegir un momento de entrada en el que el conflicto ya esté activo.
-3. Comprimir un arco a una decisión con consecuencias visibles.
-4. Diseñar la historia pensando en locaciones, reparto, horas y permisos.
-5. Construir un final que resuene sin recurrir a la sorpresa gratuita.
-6. Escribir un guion de hasta diez páginas y revisarlo con una lectura cronometrada.
+1. Explicar cómo el cómic crea tiempo y sentido mediante viñetas, calles y páginas.
+2. Segmentar un capítulo en momentos dibujables.
+3. Decidir qué información va a la imagen y cuál al texto.
+4. Componer una página con un ritmo deliberado y un cierre que empuje a pasar.
+5. Escribir un guion que un dibujante pueda seguir sin perder su autoría.
+6. Revisar la lectura de un layout con una persona ajena.
 
 ## Por qué importa
 
-Muchas personas que empiezan escriben cortos porque son asequibles. Es cierto que cuestan menos que un largometraje, pero exigen precisión: no hay espacio para que la historia encuentre su camino a mitad de camino. Un minuto de tiempo mal usado es una décima parte de una película de diez.
+El cómic parece a primera vista un resumen ilustrado de la novela: se elige una escena, se dibuja lo que cuenta y se ponen las frases en globos. El resultado suele ser una historieta densa, en que el texto repite lo que el dibujo muestra y las páginas parecen iguales. Las buenas adaptaciones hacen algo distinto: reparten el trabajo entre palabra e imagen, usan el tamaño y el hueco entre viñetas para controlar el ritmo, y dejan que el lector complete.
 
-El corto es además la forma en que se suele poner a prueba una voz y un equipo. Una carpeta de desarrollo con un guion corto bien escrito permite pedir colaboración, presentar a una convocatoria o simplemente rodar. Las convocatorias y festivales fijan sus propias definiciones de duración, que cambian; conviene leer las bases vigentes de cada una.
+Además, el cómic es casi siempre una obra en colaboración. Guionista, dibujante, a veces colorista y rotulista tienen aportes propios. Quien adapta debe saber dónde termina su encargo y dónde empieza la autoría de otros.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Una idea | Todo sirve a una sola pregunta | Evita la dispersión |
-| Entrada en tensión | La historia empieza cuando ya hay problema | Ahorra minutos de presentación |
-| Arco mínimo | Una decisión con coste | Basta para sentir cambio |
-| Recursos | Lugar, reparto y horas condicionan | Un guion filmable llega a rodarse |
-| Final | Imagen o acción que reordena lo visto | Deja memoria |
-| Economía de personajes | Pocos, cada uno necesario | Menos coste y más profundidad |
+| Viñeta | Un momento delimitado | Es la unidad de atención |
+| Calle | Espacio entre viñetas | El lector completa lo que pasó |
+| Página | Conjunto visto a la vez | Controla ritmo y sorpresa |
+| Texto e imagen | Se reparten información | Evita redundancia y densidad |
+| Colaboración | Cada oficio tiene autoría | Evita conflictos y mejora la obra |
 
 ## La idea, paso a paso
 
-### Qué cambia cuando el tiempo es corto
+### La secuencia: lo que ocurre entre dos viñetas
 
-En un largometraje puedes presentar un mundo, dejar respirar, abrir subtramas y volver a ellas. En un corto, cada elemento tiene que justificarse por la idea central. La diferencia no es de grado sino de diseño. No se trata de escribir lo mismo con menos palabras, sino de elegir una situación en la que la historia completa esté concentrada.
+El cómic muestra momentos separados y el lector reconstruye lo que los une. En una viñeta Nora abre la bolsa; en la siguiente tiene el cuaderno en las manos. Nadie dibuja cómo cayó, y no hace falta: el lector lo sabe. Scott McCloud llamó «clausura» a ese trabajo de completar entre viñetas. Lo importante es que el hueco, la calle, es un lugar donde pasa tiempo, a veces mucho.
 
-Se habla de cortometraje en un rango amplio de duraciones. Para esta clase trabajaremos entre cinco y veinte minutos, y el guion de tu evidencia no superará diez páginas. Las páginas son una estimación de duración, como ya sabes, y una historia de diálogos rápidos puede caber holgadamente en menos minutos que páginas.
+El grado de salto se puede graduar. Entre dos viñetas puede pasar un parpadeo (la mano se acerca, la mano toca), una acción completa (abre la puerta, está fuera), un cambio de sujeto (Nora lee, el motor de la furgoneta), un cambio de escena o un simple cambio de punto de vista sobre el mismo instante. Cada tipo de salto pide más o menos trabajo al lector. Demasiados saltos grandes confunden; demasiados pequeños alargan.
 
-### Una sola idea
+### Segmentar en momentos
 
-La **idea** de un corto puede decirse en una frase que incluya a alguien, lo que quiere, lo que se lo impide y lo que está en juego. «Una mujer mayor, caída y herida, intenta que su hijo no note por videollamada que necesita ayuda». Con esa frase ya sabes qué escenas sirven.
+El primer paso de adaptación es reducir el capítulo a una lista de momentos que puedan verse. Un momento tiene una acción o una percepción principal. «Nora piensa en los años que pasó sin volver» no es un momento; «Nora mira la marca en el marco de la puerta donde su madre anotaba su estatura» sí lo es.
 
-Si tu frase necesita dos «además», tienes dos cortos. Si no contiene resistencia, tienes un estado de ánimo. Si no contiene nada en juego, tienes una anécdota.
+Lista para el caso: Nora vacía una bolsa; caen herramientas y un cuaderno; lo recoge; la tapa está hinchada; lo abre; columnas de horas; un margen con lápiz; lee «Teo sale. Aviso»; se oye un motor; esconde el cuaderno; Teo entra; ella sonríe. Son doce momentos. Para cuatro páginas, algunos se agrupan y otros se amplían.
 
-**Ejemplo y contraejemplo.** Ejemplo: la de Elvira. Contraejemplo: «Un retrato de la soledad en la ciudad». Puede ser un bello cortometraje de observación, pero si quieres una historia, falta quién quiere qué.
+### Repartir en páginas
 
-### Recortar no es comprimir
+La página es una unidad de lectura que se ve entera. El lector percibe su composición antes de leer viñeta por viñeta y adivina cosas: si ve una gran imagen al final, la mirará de reojo. Por eso las revelaciones importantes suelen colocarse de modo que solo se vean al pasar la página, especialmente en el formato de libro. En el formato de desplazamiento vertical en pantalla, el equivalente es el espacio antes del siguiente bloque.
 
-Un error frecuente es tener en mente una historia larga e intentar **recortarla**: quitar escenas hasta que quepa. El resultado es un resumen apresurado, con personajes que aparecen y desaparecen y cambios que no se sienten.
+Para las cuatro páginas: página 1, la casa y la bolsa; página 2, el cuaderno se abre y se lee el margen, cerrando en la tapa del motor; página 3, el ocultamiento y la entrada de Teo; página 4, la conversación breve y el detalle que la delata. La frase «Teo sale. Aviso» conviene que quede en el centro de la página 2, y el efecto de la entrada de Teo, al volver a la página 3.
 
-**Comprimir** es otra operación: busca el instante en que el conflicto entero se puede vivir. De la historia «Elvira y su hijo llevan años ocultándose cosas» se elige una noche, una llamada y un tobillo hinchado. El pasado entra por un objeto o una línea, no por escenas.
+### Composición: tamaño, forma y orden
 
-![Comparación entre recortar una historia larga quitando partes y comprimirla concentrando conflicto, lugar y tiempo en una sola situación](../../../assets/diagramas/clases/45-07-2.svg)
+El tamaño de la viñeta sugiere importancia y duración. Una viñeta ancha que ocupa media página detiene la mirada; una tira de viñetas estrechas acelera. La disposición regular en rejilla da una cadencia estable, y romperla marca un momento especial. La clave es que la forma responda al contenido: si todas las páginas rompen la rejilla, ninguna ruptura significa nada.
 
-La comparación coloca lado a lado dos procedimientos con resultados distintos. Lo que ves es que recortar mantiene la forma de la historia larga y sufre, mientras que concentrar cambia la forma. Sostiene que la primera decisión de un corto es el instante que eliges, antes que las escenas. No vale como regla para todo corto: hay piezas fragmentarias o ensayísticas que no buscan una situación única.
+El orden de lectura debe ser claro. En la lectura occidental se va de izquierda a derecha y de arriba abajo; en el manga japonés, de derecha a izquierda. Cuida que un globo no invite a leer antes la viñeta equivocada.
 
-### Cómo generar la situación
+![Cuatro cuadrantes que cruzan tamaño de viñeta grande o pequeña con presencia o ausencia de texto](../../../assets/diagramas/clases/45-07-3.svg)
 
-Si te cuesta encontrar una, prueba con tres métodos. El primero parte de un **objeto con conflicto**: unas llaves que no abren, un regalo devuelto, un teléfono con poca batería. El objeto obliga a actuar y hace visible el problema. El segundo parte de una **obligación incompatible**: hay que estar en dos sitios, decir dos cosas opuestas o cumplir una promesa que dañaría a otro. El tercero parte de un **límite**: un tiempo corto, un espacio pequeño, algo que no se puede decir en voz alta.
+La matriz cruza tamaño y texto. Lo que se ve es que el efecto de una viñeta no depende solo de lo dibujado. La conclusión es que puedes variar el ritmo cambiando dos variables simples. Deja de valer como receta: el color, la composición interna y el contraste también crean ritmo, y una viñeta pequeña puede pesar más que una grande si contiene el único rostro en primer plano.
 
-Escribe diez combinaciones sin juzgarlas y elige la que te genere preguntas. Una buena situación produce escenas sola: si al imaginar a Elvira en el suelo ya ves el teléfono, el reloj, el paño y la puerta, la idea está viva. Si solo ves un tema y ninguna acción, sigue buscando.
+### Texto e imagen: reparto de trabajo
 
-Descarta las situaciones que dependen de explicar antes un sistema complicado. Un corto sobre una disputa de herencia con cuatro parientes y un testamento pide diez minutos de contexto antes de que empiece nada.
+La regla más útil es no decir dos veces lo mismo. Si la imagen muestra lluvia, la cartela no escribe «Llovía». El texto puede añadir lo que no se ve (una fecha, una voz, una intención), contradecir lo que se ve (Nora sonríe; la cartela dice «No iba a decirle nada») o marcar tiempo («Tres días antes»).
 
-### Entrar en el conflicto
+Hay varias formas de texto: los globos de diálogo, los de pensamiento, las cartelas de narrador, las onomatopeyas y el texto dibujado como parte de la escena, como la caligrafía del cuaderno. Las cartelas en primera persona son una vía natural para una novela como esta. Úsalas con medida, porque el riesgo es convertir la página en prosa ilustrada.
 
-No hay tiempo para presentar durante tres minutos a alguien antes de que le pase algo. La primera imagen debe mostrar una tensión, aunque sea pequeña. En *La llamada de las ocho*, empezamos con un reloj de cocina marcando las siete y cincuenta y dos, y a Elvira, en el suelo del pasillo, intentando levantarse agarrada a la puerta.
+![Comparación entre información que conviene dar con palabras y la que conviene dar con dibujo en una viñeta](../../../assets/diagramas/clases/45-07-2.svg)
 
-Sin explicar nada, ya sabemos que hay un problema físico, una hora y una urgencia. El quién es su hijo llegará por la llamada. La información se entrega cuando se necesita.
+La comparación ordena qué conviene a cada canal. La conclusión es que un buen reparto aligera la página. Deja de valer cuando el efecto buscado es precisamente la redundancia, por ejemplo, para mostrar la repetición obsesiva de un pensamiento.
 
-La señal de entrada tardía es que el público entiende qué se juega en los primeros treinta a sesenta segundos. Si necesita cinco minutos, revisa la puerta de entrada.
+### Densidad de texto
 
-### El personaje en pocos segundos
+Cuánto texto cabe depende del formato, del tamaño de letra y del idioma; no hay una cifra universal. Pero es fácil probar: si al leer una viñeta los ojos tardan mucho más en el texto que en el dibujo, la imagen se vuelve decorado. Cuando un globo no quepa, no encojas la letra: divide la frase, mueve parte a otra viñeta o córtala.
 
-En un corto no hay sitio para construir a alguien poco a poco. La presentación se hace dentro del conflicto y con dos o tres señales bien elegidas. Elvira se presenta por cómo disimula: antes de contestar se arregla el pelo, mira su reflejo, apoya el teléfono donde menos se vea. Cada gesto cuenta que le preocupa lo que su hijo pensará y que tiene práctica en ocultar.
+### El guion de cómic
 
-Elige una señal de oficio o de hábito, una de relación y una de contradicción. El paño de limones dice algo de su casa; que proteste porque él llama antes de la hora dice algo de la relación; la broma sobre la lámpara dice que se defiende con humor. No hace falta más.
+No hay un formato único. Lo habitual es numerar página y viñeta, describir brevemente lo que se ve (encuadre, personajes, acción) y listar el texto con su tipo. Describe lo necesario para contar la historia y deja al dibujante las decisiones de estilo. «Primer plano de la mano temblorosa de Nora» da una indicación precisa; «dibuja una mano preciosa» no dice nada. Si hay un detalle narrativo crucial, márcalo: el nombre del barco debe leerse.
 
-La tentación es añadir una foto, un diploma, una carta antigua y un recuerdo. Cada uno exige atención y tiempo de lectura. Conserva el que tenga trabajo que hacer más tarde: la agenda con el nombre de la vecina es el que cambiará el final.
+### El layout como herramienta de comunicación
 
-### El arco mínimo
+El layout es un boceto de la disposición de viñetas por página. Con monigotes y rectángulos basta. Permite descubrir problemas de orden, globos que no caben y páginas sin ritmo antes de que alguien dedique horas al dibujo definitivo. Es el equivalente de la escaleta: barato de cambiar.
 
-En diez minutos no hay transformación completa de una vida, pero sí puede haber un **cambio claro**. Puede ser una decisión (mostrar el golpe), una renuncia (no llamar), una revelación (el hijo tampoco está donde dice) o una percepción nueva que el público obtiene aunque el personaje no.
+![Cinco pasos para adaptar un capítulo a cómic: segmentar en momentos, repartir en páginas, componer viñetas, asignar texto y revisar](../../../assets/diagramas/clases/45-07-1.svg)
 
-El cambio debe verse. «Elvira comprende que debe pedir ayuda» no se filma. Que aparte la cámara del techo y la ponga frente a su cara sí.
+La secuencia muestra los cinco pasos en orden. La conclusión es que se compone después de segmentar, y que la revisión por un lector ajeno cierra el ciclo. Deja de valer como orden rígido: muchos dibujantes piensan en imágenes desde el principio, y el guion puede escribirse junto al layout.
 
-### La presión creciente sin ramificar
+### Trabajar con un dibujante
 
-La tensión de un corto suele crecer apretando el mismo tornillo. La llamada suena antes de que ella llegue a la silla. Logra contestar apuntando la cámara al techo. El hijo pide verla. Ella se levanta y el tobillo falla; el teléfono cae mostrando los pies descalzos y la bolsa de hielo. Cada paso agrava el mismo problema sin añadir otro.
+El cómic es una colaboración de autorías. El dibujante no «ejecuta» tu guion: interpreta, propone composiciones, encuentra gestos que tú no viste. Pacta desde el principio cuánto margen tiene, cómo se revisa, quién aprueba, cómo se reparte el crédito y los ingresos, y qué pasa si alguien se va. Los acuerdos dependen de la ley aplicable y del contrato; no es asesoría legal. Muestra respeto pidiendo cambios sobre el problema narrativo y no sobre el trazo.
 
-Resiste la tentación de sumar un ladrón, un incendio o un vecino con su propia historia. Cada añadido pide presentación y resolución.
+### Colores, rotulación y accesibilidad
 
-![Secuencia de cinco momentos de un corto: situación ya tensa, presión que aumenta, decisión, consecuencia e imagen final](../../../assets/diagramas/clases/45-07-1.svg)
+El color puede separar épocas: tonos apagados para el presente y azul para las anotaciones de la madre. La rotulación es voz: letra temblorosa, mayúsculas, tamaño. No uses solo color para distinguir tiempos, porque hay lectores con dificultades de visión del color; añade una señal de forma, como bordes distintos. Para versiones digitales, piensa en texto alternativo por viñeta o en una descripción por página.
 
-La secuencia resume la forma de muchos cortos narrativos: entrar tenso, apretar, decidir, mostrar el efecto y cerrar con una imagen. Sostiene que el clímax ocupa poco y que la consecuencia es breve. No vale como molde obligatorio: un corto puede terminar en el punto de decisión, sin mostrar consecuencia, si esa ausencia es el sentido de la pieza.
+### Lo que no conviene trasladar
 
-### Pocos personajes, cada uno necesario
+Las largas reflexiones abstractas y las explicaciones de contexto rara vez funcionan en cartelas. Selecciona dos o tres frases de la voz de Nora que carguen el tono y deja que el resto lo haga la imagen. Los monólogos pueden convertirse en una secuencia de viñetas donde cambia la mirada mientras una sola frase se repite.
 
-Dos o tres personajes suelen bastar. El personaje ausente puede ser muy poderoso: el hijo, visto solo en la pantalla del teléfono, o ni siquiera visto. Una voz cuesta menos que un actor en el set, y el público completa la cara.
+### El pasado dentro de la página
 
-Para cada personaje, pregunta: ¿qué pierde el corto si lo quito? Si la respuesta es «una explicación», busca otra forma de darla.
+El cuaderno de Ilse introduce otro tiempo. Se puede tratar como inserto: una viñeta que ocupa la página con la letra reproducida; como recuerdo dibujado con borde distinto; o como presencia sin borde que invade las viñetas del presente, mostrando que la memoria se mete en la vida. La tercera es la más propia del cómic y la más exigente, porque el lector debe entender dónde está. Pruébalo con alguien.
 
-### El tiempo interno de cada página
+### Lectura en pantalla vertical
 
-En un corto de diez páginas conviene pensar en tramos. Las dos primeras establecen el problema; las tres o cuatro siguientes aprietan; dos o tres contienen la decisión y su efecto; la última deja la imagen. No es una plantilla: es una manera de detectar que has gastado la mitad del corto en presentar.
+Muchos cómics se leen hoy desplazando hacia abajo en una pantalla. Ahí no hay página vista de golpe: el hueco entre viñetas y el ancho del teléfono son las herramientas. Los espacios largos en blanco crean pausa; los primeros planos verticales llenan la pantalla. Si la obra se publicará en ese formato, no la diseñes como página impresa para luego recortarla; la composición se rompe.
 
-Comprueba con la lectura cronometrada dónde se concentra el tiempo. Una acción como «intenta levantarse» puede durar cinco segundos o cuarenta según cómo se monte; el cronómetro mientras actúas te da una idea realista. Si un tramo de la escaleta toma la mitad del tiempo total y no contiene un cambio, ahí está el recorte.
+### La voz de la novela en cartelas
 
-El silencio también cuenta. La espera antes de que Elvira conteste puede ser el momento más intenso de la pieza, pero solo si el público sabe qué se juega. Escribe la espera con una acción, como el pulgar sobre el botón verde, y con un sonido que siga sonando.
+La primera persona de Nora puede pasar a cartelas, pero con un criterio de selección severo. Una buena práctica es copiar del capítulo todas las frases que quisieras conservar y después tachar la mitad, preguntando en cada una si la imagen ya la dice. Las que sobreviven suelen ser las que niegan o contradicen lo que vemos, o las que nombran algo que no se puede dibujar, como una fecha o una promesa. Si una cartela repite una acción visible, conviértela en silencio; la viñeta muda hará más.
 
-### Escribir pensando en la producción
+Cuida además la colocación. La cartela suele leerse antes que los globos de la misma viñeta, así que si contradice una sonrisa debe estar donde el ojo llegue después de la sonrisa, para que la contradicción produzca sorpresa. Es un detalle de rotulación que se conversa con quien dibuja y compone la página.
 
-El presupuesto de un corto condiciona cada página. Estas son las cosas que más pesan:
+### Onomatopeyas y ruidos
 
-- **Locaciones:** cada lugar nuevo es traslado, montaje de luz y permiso.
-- **Noche y exteriores:** requieren más equipo y control, y dependen del clima.
-- **Niños y animales:** suelen tener reglas específicas de horarios y cuidado que dependen del país.
-- **Vehículos, armas, agua, fuego, sangre y multitudes:** requieren especialistas y medidas de seguridad.
-- **Música y marcas reconocibles:** pueden necesitar permisos.
+Los ruidos del puerto son parte del mundo de la novela. Escritos como onomatopeyas, pueden volverse comedia si son grandes y coloridos. Si buscas inquietud, que el ruido sea pequeño, gris y se repita en las esquinas de las viñetas, como algo que no cesa. El motor que reaparece cada vez que Teo se acerca se convierte así en una firma sin que nadie la explique. Define la regla en el guion y no la uses para otra cosa.
 
-No son prohibiciones. Son decisiones que hay que tomar sabiendo su coste. Si la lluvia es el corazón del corto, planifica cómo lograrla; si es decorado, quítala.
+### El ritmo de las miradas
 
-![Cuatro cuadrantes que cruzan coste de producción alto o bajo con aporte narrativo alto o bajo para decidir qué elementos conservar](../../../assets/diagramas/clases/45-07-3.svg)
+En el cómic la expresión de un rostro cambia todo un diálogo. Indica en el guion adónde mira cada personaje cuando importa: Teo mira la caja; Nora mira la nevera; en la última viñeta, los ojos de Nora van a la taza antes de decir «cajas». Esa indicación breve orienta al dibujante sin decidir cómo dibuja los ojos. La atención del lector sigue la mirada del personaje hacia la viñeta siguiente, de modo que la dirección de las miradas es también orden de lectura.
 
-El cuadro cruza lo que cuesta un elemento con lo que aporta. Lo que ves es que el peor cuadrante es caro y poco útil, y que el más valioso suele ser humilde. Sostiene que las restricciones pueden guiar la creatividad. No sirve como presupuesto real: el coste depende de localidad, equipo, permisos y contactos que este esquema desconoce.
+### Tipos de transición: un catálogo para decidir
 
-### Sonido e imagen baratos
+Conviene nombrar las transiciones para elegirlas. De instante a instante: casi nada cambia, y sirve para dilatar un gesto, como la mano que se acerca a la tapa del cuaderno en tres viñetas. De acción a acción: el mismo sujeto avanza por etapas, que es la transición más frecuente en historias con movimiento. De sujeto a sujeto dentro de una escena: se salta entre Nora, Teo, el motor, y el lector debe unirlos. De escena a escena: se salta en el tiempo o el espacio, y suele necesitar un apoyo, como una cartela con la hora o un cambio claro de ambiente. De aspecto a aspecto: se recorren detalles de un mismo lugar sin avanzar, para crear atmósfera, la que más habla de un estado de ánimo. McCloud describe una tipología así; aquí la usamos como lista de comprobación y no como sistema cerrado.
 
-Muchos efectos caros se pueden sustituir por sonido fuera de campo. La calle que se inunda puede ser un ruido de lluvia y el goteo en un cubo; la ambulancia, una luz que cruza el techo y una sirena que se acerca; el vecino furioso, golpes en la pared. El público completa lo que no ve y muchas veces imagina algo más intenso de lo que habrías rodado.
+La consecuencia práctica es que puedes revisar una página contando tus transiciones. Si todas son de acción a acción, la historia corre pero no respira. Si todas son de aspecto a aspecto, contempla pero no avanza. La novela del caso pide mezcla: acción para vaciar la bolsa, aspecto para la casa vacía, sujeto a sujeto para la tensión con Teo.
 
-No conviertas esto en una regla de ahorro que empobrezca la pieza. Si el corto trata de una persona que no puede salir de casa, oír la vida de fuera es parte del sentido; si trata de un incendio, ocultarlo siempre puede parecer esquivar el asunto. Pregunta qué necesita ver quien mira para creer y qué basta con oír.
+### El tiempo dentro de una sola viñeta
 
-### Una locación, muchos espacios
+Una viñeta no es siempre un instante. Puede contener una acción con su respuesta, o varias frases que suceden en orden, de modo que dentro de ella transcurren segundos o minutos. Cuando dos globos están en la misma viñeta, el lector lee uno después de otro y siente que hay un diálogo y no una foto. Usa esto para comprimir sin perder viñetas, con cuidado de que la posición de los globos respete el orden de quien habla. Si un personaje responde desde la izquierda a quien está a la derecha, la lectura se enreda.
 
-Un solo piso puede dar pasillo, cocina, ventana y baño. Si eliges un lugar, úsalo con variedad: una puerta que se cierra, un reflejo en un cristal, un sonido desde la calle. La restricción de espacio obliga a inventar, y el público agradece que no parezca una elección por falta de dinero.
+### La página como unidad emocional
 
-Antes de escribir, visita un lugar que puedas usar. Mide con la mirada la distancia entre la silla y el teléfono, escucha el ruido, mira de dónde entra la luz. Escribir sobre un lugar real hace que las acciones sean creíbles y que la producción sea viable.
+Cada página puede tener un tono propio. La primera del caso es amplia y quieta, con pocas viñetas; la segunda es densa y regular, como los números del cuaderno; la tercera se rompe en formas irregulares, porque Nora pierde el control; la cuarta vuelve a la rejilla, como si intentara ordenar lo que acaba de pasar. La forma cuenta la misma historia que las figuras. Este tipo de diseño no exige virtuosismo, exige que hayas decidido qué siente el lector en cada vuelta de página y lo hayas puesto por escrito antes de boceto.
 
-### El tiempo real como recurso
+### Escribir para un formato con límites
 
-Un corto puede ocurrir en **tiempo casi real**: lo que dura en pantalla es lo que dura en la historia. Esto ahorra transiciones, concentra la tensión y facilita el rodaje. Exige en cambio que no haya huecos, porque cualquier salto rompería el pacto.
+El número de páginas es una restricción real. Cuatro páginas fuerzan a elegir doce momentos; cuarenta permiten recrear el pueblo. Cuando el editor o la plataforma fija la extensión, dividir por capítulos ayuda: calcula cuántas páginas da cada uno según su importancia y no según su longitud en la novela. Un capítulo corto y decisivo puede merecer más páginas que uno largo y explicativo. Anota ese reparto en una tabla antes de dibujar nada.
 
-Si usas elipsis, hazlas contadas y visibles: el reloj que salta, la bolsa de hielo derretida.
+### La fidelidad en el cómic
 
-### Qué ocurre con la información
+Las cuatro fidelidades de la primera clase se aplican aquí con una particularidad: el dibujo decide muchas cosas que la prosa dejaba abiertas, como la cara de Nora, la edad que aparenta Teo o el color de la casa. Una vez dibujadas, el lector del libro puede sentirlas como equivocadas. Acordar con la autora un documento de apariencias, con descripciones y referencias, reduce conflictos. No se trata de pedir que el dibujo copie su imaginación, sino de evitar contradicciones con el texto, como una Nora alta cuando la novela dice que no alcanza la estantería.
 
-En un corto, gestionar lo que sabe el público es más delicado porque hay menos margen para corregir. Si queremos que la mentira de Elvira produzca tensión, debemos haber visto antes el golpe y el tobillo. Si la viéramos contestar con normalidad y descubriéramos el daño al final, tendríamos sorpresa y ninguna tensión en el camino.
+### El proceso de producción y sus puntos de revisión
 
-Decide una sola cosa que el público sabe y el otro personaje no. Ese desnivel es el motor de casi todos los cortos de conflicto íntimo. Después decide cuándo se iguala: en la caída del teléfono, Lucas sabe tanto como nosotros, y a partir de ahí la escena cambia de naturaleza. Ya no se trata de ocultar, sino de qué hará cada uno con lo sabido.
+El cómic suele avanzar por etapas: guion, layout, lápiz, entintado, color y rotulación, con variaciones según el equipo. Revisar en el guion cuesta minutos; en el layout, horas; en el color, días. Pacta que los cambios narrativos se piden antes del entintado. Cuando pidas una corrección, describe el problema de lectura («no se entiende quién habla») y deja que quien dibuja proponga la solución. Un guionista que corrige trazos suele perder la colaboración y ganar un resultado peor.
 
-### Finales que resuenan
+### El lector que no conoce la novela
 
-Un final resuena cuando reordena lo visto. Puede ser una acción que responde a la pregunta, un detalle que cambia de sentido o una imagen que se repite con variación. En nuestro corto: tras la llamada, Elvira, con el hielo en el tobillo, abre la agenda por una hoja que dice «Rosa, vecina» y marca. No sabemos qué dirá el hijo. Sabemos que pide ayuda.
+Muchas personas leerán el cómic sin haber leído el libro. Pregunta en cada página qué información nueva necesita ese lector para seguir: quién es Teo, por qué importa el cuaderno. No la des en un bloque de texto; dásela con acciones y con el contexto visual: una foto enmarcada de Teo con un barco, el nombre escrito en la proa, el cuaderno con el mismo tipo de letra que una nota en la nevera.
 
-El **giro sorpresa** es tentador en el corto porque parece garantizar recuerdo. Funciona cuando la sorpresa estaba sembrada y aporta sentido. Cuando cambia las reglas en el último segundo («todo era un sueño», «estaba muerta»), suele sentirse como trampa. Si tu final depende de ocultar información, pregúntate qué queda del corto para quien ya conoce el desenlace.
+### El encuadre dentro de la viñeta
 
-### La imagen final en una frase
+Cada viñeta es también un plano: desde dónde se mira y qué se deja fuera. Un plano general sitúa; un primer plano exige atención a un rostro o a una mano; un picado, desde arriba, puede hacer pequeño a un personaje, y un contrapicado, agrandarlo. No son reglas fijas, pero sí tendencias que conviene usar con intención. Si Teo aparece siempre desde abajo, es una figura que domina; cuando en el clímax aparece a la altura de los ojos de Nora, algo ha cambiado sin que nadie lo diga.
 
-Antes de escribir el borrador, intenta describir la última imagen en una frase y pregúntate qué hace sentir sin explicación. «La agenda abierta junto al hielo derretido, con el nombre de la vecina rodeado» ya cuenta que algo cambió. Si no logras imaginar una imagen y solo una frase dicha, probablemente el final todavía depende de que alguien explique.
+La profundidad también narra. En primer término, las manos de Nora cerrando una caja; al fondo, por la ventana, Teo amarrando su barco. El lector ve dos acciones a la vez y las relaciona. Es algo que la prosa solo puede contar en orden, una cosa y después la otra, mientras que el cómic las pone juntas y deja que el ojo decida. Úsalo cuando quieras que el lector sepa algo que el personaje todavía no mira.
 
-Tener la imagen antes que el camino ayuda a sembrar: sabrás que la agenda debe estar a la vista desde el principio y que el nombre debe poder leerse. Pero no te aferres a ella si la historia la contradice. A veces el mejor final aparece durante la tercera reescritura, cuando ya sabes qué es lo que el personaje no podía hacer al comienzo y ahora hace.
+### Lo que se dibuja de la memoria
 
-### El tono y el género
+Los recuerdos son el momento donde la novela gráfica puede ir más lejos. Puede mezclar, en una misma página, dibujos del presente y fragmentos del pasado sin separación clara, con lo que la memoria se vuelve invasiva, o enmarcarlos con bordes redondeados para marcar distancia. La decisión es de sentido, no de gusto: si Nora no controla el recuerdo, el marco debe romperse; si ella reconstruye conscientemente, el marco puede ser limpio. Indícalo en el guion con una nota de intención, no con un dibujo dictado.
 
-El corto admite tonos muy distintos, y el género fija expectativas con rapidez, lo que ahorra tiempo. Una comedia puede entrar con un malentendido; un terror, con un ruido. Aprovecha esas convenciones para saltar explicaciones y luego decide qué les añades.
+### La escena sin globos
 
-### Subtramas disfrazadas
+Casi todas las adaptaciones tienen una secuencia que conviene dejar muda. En el caso, la noche en que Nora relee el cuaderno: una página de doce viñetas pequeñas donde el reloj avanza, la taza se enfría, la letra se acerca, el bolígrafo cambia de mano. El silencio es legible porque cada viñeta cambia una sola cosa. Para escribirlo, di en cada una qué cambia respecto de la anterior; si en dos seguidas no cambia nada, o sobra una o hay que dar el cambio.
 
-Las subtramas en un corto rara vez se anuncian. Suelen colarse como un detalle que pide explicación. Una foto de boda en primer plano hace que el público pregunte por el marido; una mención de una pelea antigua con la vecina abre la curiosidad por esa pelea; un paquete sin abrir promete un contenido. Cada promesa que no se cumple deja un hueco que compite con la historia principal.
+### Cómo pactar el trabajo
 
-La regla práctica es que todo lo que llama la atención se cobra, aunque sea con una línea o una imagen breve. Si no quieres cobrarlo, quítalo o hazlo menos visible. En *La llamada de las ocho*, la agenda se ve pronto junto al azucarero sin que nadie la mire; al final se abre. El público no sabía que importaba y eso está bien, porque no la había señalado nada.
+Antes de empezar, escribe en un párrafo quién hace qué, en cuántas rondas se revisa cada etapa, qué pasa con los bocetos descartados y cómo se acredita cada persona. Deja por escrito también si el dibujante puede proponer cambios de estructura y quién decide si no hay acuerdo. Los contratos concretos dependen de la ley aplicable y de la práctica del mercado, así que un profesional debe revisarlos cuando hay dinero de por medio. El párrafo no sustituye al contrato, pero evita los malentendidos más frecuentes, que casi nunca son legales sino de expectativas.
 
-También se cuelan subtramas como personajes que quieren explicarse. Un Lucas que de pronto cuenta que lo han despedido abre otra película. Si quieres que su situación agrave el conflicto, basta una señal dentro de la llamada: está en una sala de descanso, con un uniforme que Elvira no conocía, y ella lo nota. Eso alimenta su miedo sin cambiar el centro.
+### Cuando la novela da más de lo que cabe
 
-### Diálogo en el corto
+Al comprimir, puede aparecer la tentación de concentrar varias escenas en una sola página llena. Antes de hacerlo, pregúntate qué perdería cada una. A menudo es mejor eliminar una escena completa que reducir tres a miniaturas ilegibles. La página respira cuando hay un centro claro: un momento que el lector recuerda y los demás que lo preparan. Si no puedes señalar cuál es ese centro en cada página, el reparto no está decidido.
 
-Con poco tiempo, cada línea pesa más. Escribe el diálogo después de la acción. A menudo descubrirás que la mitad sobra. La llamada de Elvira admite mucha mentira, preguntas pequeñas y silencios; lo que no admite es que ella explique su vida.
+### Revisar con la autora y con un lector sin contexto
 
-### Reescribir un corto
-
-La reescritura de un corto es intensa porque casi todo se ve a la vez. Haz pasadas separadas. En la primera, mira solo la pregunta central y tacha lo que no la toque. En la segunda, mira las entradas y salidas de escena. En la tercera, el diálogo: intenta quitar una línea de cada tres y comprueba qué se pierde. En la cuarta, la producción: recorre cada elemento costoso.
-
-Deja reposar el guion al menos un día entre la escritura y la segunda pasada. Al releer con distancia, notarás lo que explicabas por inseguridad. Guarda la versión anterior con fecha antes de recortar, porque algunas escenas eliminadas contienen un detalle que merece volver en otra forma.
-
-Cuando pidas una opinión, haz preguntas concretas: qué creyó que quería el personaje, cuándo entendió el problema y qué le hizo sentir el final. «¿Te gustó?» produce cortesías que no te ayudan a reescribir.
-
-### La lista de locaciones y personajes
-
-La evidencia pide una lista. No es un trámite: es una prueba de que la historia es producible. Incluye por cada locación nombre, interior o exterior, momento del día, escenas que ocurren en ella y necesidades especiales. Para cada personaje: nombre, edad aproximada, número de escenas, si habla, y si necesita algo concreto (maquillaje de golpe, por ejemplo).
-
-Si la lista te asusta, acaba de informarte de que el guion es más caro de lo que creías.
+Las dos revisiones responden a preguntas distintas. La autora puede decirte si algo contradice el mundo de su libro, como un objeto que no existía o un gesto impropio del personaje. El lector sin contexto te dirá si la historia se entiende sin el libro. No las confundas: una adaptación que agrada a la autora puede ser opaca para quien llega de nuevas, y una que se entiende perfectamente puede haber cambiado algo que ella considera esencial. Recoge ambas respuestas por separado, marca cuáles se aceptan y explica por escrito las que no. Esa nota será útil cuando, meses después, alguien pregunte por qué la taza cambió de color o por qué falta un personaje. Si el contrato prevé aprobación de la autora, respeta los plazos pactados y pide las respuestas por escrito, con la fecha de la versión revisada, para que no haya dudas sobre qué se aprobó exactamente.
 
 ## Ejemplo guiado
 
-### Caso 1: las primeras tres páginas
+Capítulo original, inventado y resumido: Nora vacía la última bolsa del trastero, encuentra el cuaderno, lee el margen, oye el motor, lo esconde y sonríe a Teo.
 
-El siguiente texto es ficticio y original.
+Texto narrativo de muestra: «Cayó con las herramientas, como una más. La tapa olía a sótano. No pensaba leerlo. Las columnas eran las de siempre, mamá y sus alturas. Entonces vi el margen».
 
-> INT. PASILLO DE ELVIRA – NOCHE
->
-> Un reloj de cocina al fondo: 19:52.
->
-> ELVIRA (70) está sentada en el suelo, con la espalda contra la puerta del baño. Un tobillo, ya hinchado. En la frente, un golpe rojo.
->
-> Intenta levantarse agarrada al picaporte. La puerta cede y ella vuelve a caer. Se queda quieta. Escucha.
->
-> Nada.
->
-> INT. COCINA – NOCHE
->
-> Elvira, a cuatro patas, alcanza una silla. Saca del congelador una bolsa de guisantes. La envuelve en un paño de cocina con dibujos de limones.
->
-> El móvil, sobre la mesa, enciende la pantalla: LUCAS, videollamada.
->
-> 19:55. Todavía no.
->
-> ELVIRA
-> Eres tú que llegas antes, no yo que llego tarde.
->
-> Deja sonar. Se arregla el pelo sobre el golpe. Comprueba en el reflejo del horno. No basta.
->
-> Toma el móvil, lo apoya contra el azucarero apuntando al techo, y acepta.
->
-> LUCAS (V.O.)
-> ¿Mamá? Veo una lámpara.
->
-> ELVIRA
-> Está preciosa, ¿verdad? La limpié.
+**Layout de la página 1.** Tres tiras. Arriba, viñeta ancha: el trastero visto desde la puerta, cajas, luz de una ventana. Media, dos viñetas: Nora de espaldas vaciando la bolsa; el primer plano de las herramientas cayendo. Abajo, una viñeta: el cuaderno en el suelo, entre un martillo y un carrete, tapa hinchada.
 
-**Comentario.** En menos de una página sabemos el problema, la urgencia y el método: esconder. El hijo es voz y cara parcial. El humor de la lámpara da aire sin resolver la tensión.
+**Guion, página 1.**
 
-### Caso 2: el golpe de la decisión
-
-> El teléfono resbala. Cae de lado. La pantalla muestra, en primer término, los dos pies descalzos y el paquete de guisantes sobre el tobillo.
+> PÁG. 1, VIÑETA 1. Trastero, tarde. Cajas sin rotular. CARTELA: «Quedaba una bolsa.»
 >
-> LUCAS (V.O.)
-> ¿Qué es eso?
+> VIÑETA 2. Nora, de espaldas, vuelca la lona. Sin texto.
 >
-> ELVIRA
-> La cena.
+> VIÑETA 3. Primer plano de un martillo y un carrete cayendo. ONOMATOPEYA: «clonc».
 >
-> Silencio en la línea. Muy largo.
+> VIÑETA 4. El cuaderno en el suelo. CARTELA: «No pensaba leer nada.»
+
+**Página 2.** Rejilla de seis viñetas pequeñas que se cierran con una viñeta a todo el ancho: la mano abre la tapa; columnas de números; un dedo que baja por las fechas; los ojos de Nora; el margen apenas visible; y, en la grande, la letra a lápiz: «12 oct. Teo sale. Aviso». Sin cartela.
+
+**Página 3.** Se vuelve la página: la primera viñeta, alargada, muestra la cara de Nora con un «¿...?». Luego, el motor, dibujado como sonido que entra por la ventana; el cuaderno bajo los trapos; la puerta que se abre.
+
+**Página 4.** Teo grande en el marco, con una bolsa de pan. Globo: «¿Sigues viva ahí dentro?». Nora sonríe. Globo: «Depende de para qué.» Última viñeta, pequeña: la esquina azul del cuaderno asomando entre los trapos, sin texto.
+
+**Revisión.** La última viñeta deja al lector en ventaja respecto de Teo: sabe dónde está el cuaderno. Es suspense que en la novela no estaba y que se justifica porque el cómic puede controlarlo con la composición. Se pierde la reflexión sobre la madre; la recuperan el color azul de la letra y la viñeta del marco con marcas de estatura que puedes insertar en la página 1.
+
+**Antes y después.** La primera versión ponía en cartela todas las frases: cada viñeta repetía lo que se veía y la página 2 tenía dos párrafos de texto. La versión final usa tres cartelas en cuatro páginas y el lector descubre el margen con la mirada.
+
+### Un segundo caso: una escena de diálogo
+
+El diálogo entre Teo y Nora durante la comida es un reto, porque son solo dos personas sentadas. Muestra descartada: seis viñetas iguales, plano medio, globo contra globo. El lector se aburre porque la forma no cambia mientras cambia la tensión. Muestra revisada:
+
+> VIÑETA 1. Mesa vista desde arriba: dos platos, el pan entre ambos. GLOBO DE TEO: «Come.»
 >
-> LUCAS (V.O.) (CONT'D)
-> Mamá. Levántame.
+> VIÑETA 2. Primer plano de las manos de Teo cortando pan. Sin texto.
 >
-> Elvira mira el móvil. Lo mira un rato.
+> VIÑETA 3. Plano de Nora, desde la altura de Teo. GLOBO: «El doce salió un barco.»
 >
-> Lo levanta, lo pone frente a su cara. No se aparta el pelo.
+> VIÑETA 4. El cuchillo detenido sobre el pan. Sin texto.
 >
-> ELVIRA
-> Me he caído.
-
-La decisión es un gesto simple: no apartar el pelo. El corto puede terminar tres líneas después.
-
-### Caso 3: ajustar un corto demasiado largo
-
-Imagina que Teo escribe dieciséis páginas sobre Elvira con una escena en la farmacia, un flashback de la infancia de Lucas, una conversación con la vecina y la llamada. La lectura cronometrada da dieciocho minutos.
-
-Corrección: la farmacia desaparece (la bolsa de guisantes ya cuenta que se cuida sola); el flashback se reduce a una foto junto al azucarero; la vecina solo se nombra al final, en la agenda. Quedan ocho páginas y un reparto de una actriz presente y una voz.
-
-### Caso 4: el antes y después de un principio
-
-**Antes.**
-
-> INT. CASA – NOCHE
+> VIÑETA 5. Gran viñeta: Teo mirando a la ventana, Nora en el borde, casi fuera. GLOBO DE TEO: «Come.»
 >
-> Elvira es una mujer mayor que vive sola desde que enviudó y su hijo se fue a trabajar fuera. Se pasa el día esperando la llamada de las ocho. Hoy ha tenido un accidente doméstico.
+> VIÑETA 6. El pan sin tocar. Sin texto.
 
-Todo es resumen: nada se puede filmar salvo que hay una mujer en una casa.
-
-**Después.**
-
-> INT. PASILLO – NOCHE
->
-> Un reloj de cocina: 19:52. ELVIRA (70) en el suelo, con la espalda contra la puerta del baño. Un zapato suelto a un metro.
-
-Con tres datos tenemos hora, persona, postura y señal de una caída. La viudez no hace falta para esta historia; si más adelante importa, entrará por una alianza o por una foto en la mesa.
-
-### Escribir una historia que se pueda rodar en un día
-
-Si tu intención es filmar, prueba a diseñar un corto para una sola jornada de rodaje. Suele implicar un interior, dos o tres intérpretes como máximo, pocas escenas nocturnas y cero efectos especiales. La cifra exacta de páginas que caben en un día depende del equipo, la experiencia y la planificación, así que no la des por sabida: pregunta a quien vaya a dirigir o producir.
-
-Un ejercicio útil es escribir, junto a cada escena, cuánto tiempo crees que tardará en montarse el plano principal. No necesitas acertar; el número te obliga a notar que mover la mesa, cambiar la luz o limpiar el suelo mojado cuestan minutos. La página que ignora estas cosas suele reescribirse el mismo día del rodaje, que es el peor momento para hacerlo.
-
-### Qué observar en cortos ajenos
-
-Ver cortos con lápiz enseña rápido. Anota cuántos segundos tarda en entenderse el problema, cuántos personajes hablan, cuántos lugares aparecen y en qué minuto se toma la decisión. Observa sobre todo lo que la pieza omite: la biografía, la causa del conflicto, el desenlace completo. Compara con tus expectativas: ¿echaste de menos lo omitido o lo completaste tú? Mira solo obras que puedas ver legalmente, por ejemplo en plataformas, filmotecas o sitios oficiales de sus autores, y resume con tus palabras sin transcribir diálogos.
+El cambio de punto de vista, la altura, el espacio vacío y el silencio hacen el trabajo que en la novela hacía la reflexión de Nora. La viñeta 5 dice que Teo ocupa la habitación y que ella queda arrinconada, sin una palabra de explicación. La repetición de «Come» se entiende distinta porque la imagen cambió.
 
 ## Práctica
 
-### Taller: un corto de hasta diez páginas
+**Materiales.** Un capítulo breve propio o de dominio público, hojas con cuadrículas o una herramienta de dibujo simple, `guion-comic.md`.
 
-**Materiales.** Un lugar real visitable, programa de guion, cronómetro, una persona lectora.
+**Tiempo.** Tres a cuatro horas.
 
-**Tiempo.** Entre cuatro y seis horas, en varias sesiones.
+1. (20 min) Lista los momentos visibles del capítulo.
+2. (30 min) Decide qué va en cada una de las cuatro páginas y qué cierra cada una.
+3. (40 min) Boceta los layouts con monigotes.
+4. (60 min) Escribe el guion viñeta por viñeta con texto y tipo.
+5. (30 min) Da el layout a alguien que no conozca la historia y pídele que la cuente.
+6. (20 min) Corrige y añade la nota de decisiones.
 
-1. **Diez ideas (20 min).** Frases de una línea con quién, qué quiere, qué lo impide y qué está en juego.
-2. **Elegir (10 min).** Descarta las que necesiten más de tres personajes o dos locaciones complicadas.
-3. **Visitar el lugar (30 min).** Anota posibilidades y límites; toma medidas y fotos para ti, con permiso si hay otras personas.
-4. **Escaleta (30 min).** Máximo ocho líneas, con la decisión marcada.
-5. **Borrador (90 min).** Hasta diez páginas en formato.
-6. **Lectura con cronómetro (20 min).** Actuando pausas.
-7. **Recorte (30 min).** Elimina al menos una página.
-8. **Lista de locaciones y personajes (20 min).**
-9. **Lectura ajena (20 min).** La persona resume la historia y dice qué entendió del final.
+**Entregable.** `guion-comic.md` con guion, layouts (dibujo fotografiado o descrito) y nota.
 
-**Entregables.** `corto.pdf`, `locaciones-y-personajes.md` y `lectura-y-recorte.md`.
+### Mapa de tensión por página
+
+Numera tus cuatro páginas y escribe junto a cada una una tensión de uno a cinco y la razón. Si las cuatro tienen el mismo número, la historia es plana aunque las viñetas cambien. Revisa dónde colocar la página más tranquila: suele funcionar antes de la revelación, para que el contraste la haga sentir más fuerte. Guarda el mapa junto al guion como explicación de tus decisiones.
+
+### Autoría compartida en una frase
+
+Antes de terminar, escribe una frase que describa qué aporta el guion y otra qué aportará el dibujo. Si la segunda dice solo «ilustrar», vuelve a la escaleta de viñetas y deja al menos un espacio en cada página donde quien dibuja pueda decidir: una composición, un gesto, un detalle de ambiente. Marca esos espacios. Un buen guion de cómic no teme que la otra persona encuentre algo que tú no viste; lo busca.
 
 ## Ejercicios
 
-### 1. De tema a situación
+**1. Momentos.** Convierte un párrafo narrativo en ocho momentos dibujables. *Criterio:* ninguno es un estado mental. *Pista:* busca acciones y miradas.
 
-Convierte «la culpa», «la amistad» y «el envejecimiento» en tres situaciones de una sola escena.
+**2. Sin texto.** Cuenta en seis viñetas mudas una discusión. *Criterio:* un lector entiende quién gana. *Solución comentada:* distancia y dirección de los cuerpos comunican poder.
 
-**Criterio de aceptación:** cada una tiene alguien que quiere algo ahora. **Pista:** pon un objeto que obligue a actuar.
+**3. Cierre de página.** Propón dos cierres para la página 2 y compara. *Criterio:* explicas qué pregunta queda.
 
-### 2. Entrada en tensión
+**4. Texto que contradice.** Escribe tres cartelas que contradigan la imagen. *Criterio:* la contradicción se entiende.
 
-Escribe la primera página de un corto de modo que en ella se entienda el problema sin diálogo.
+**5. Vertical.** Rediseña la página 2 para desplazamiento vertical. *Criterio:* la revelación sigue ocultándose hasta el final.
 
-**Criterio:** un lector describe la urgencia. **Solución comentada:** combina una acción fallida y un reloj o un sonido que apremie.
+### Prueba del dedo
 
-### 3. Presión sin ramificar
+Antes de enviar el guion, recorre cada layout con el dedo tal como lo leería un lector: de viñeta en viñeta, de globo en globo. Donde el dedo dude, hay un problema de orden. Después tapa el texto y lee solo las imágenes; donde no se entienda lo esencial, falta dibujo. Por último tapa las imágenes y lee solo el texto; si se entiende todo, sobra dibujo y el texto está haciendo el trabajo de ambos. Son tres pruebas de cinco minutos que detectan casi todos los errores de esta tabla.
 
-Toma tu corto y enumera los agravamientos. Elimina los que abran un problema nuevo.
-
-**Criterio:** todos agravan el mismo conflicto. **Pista:** pregunta si el nuevo elemento necesitaría su propio final.
-
-### 4. Dos finales
-
-Escribe dos finales: uno con decisión mostrada y otro abierto en el momento de decidir.
-
-**Criterio:** ambos usan una siembra previa. **Solución comentada:** el abierto debe dejar claro qué se arriesga; si no, parecerá cortado.
-
-### 5. Recortar lo caro
-
-Marca en tu guion cada elemento costoso y justifica su aporte.
-
-**Criterio:** eliminas o rediseñas al menos uno. **Pista:** pregunta si un sonido fuera de campo logra lo mismo.
-
-### 6. Versión de cinco minutos
-
-Reduce tu guion a la mitad sin perder la decisión.
-
-**Criterio:** el lector sigue entendiendo qué se juega. **Pista:** empieza más tarde.
-
-### 7. Una sola información desigual
-
-Define qué sabe el público que el otro personaje ignora y en qué línea se iguala.
-
-**Criterio de aceptación:** la escena cambia de naturaleza cuando se iguala. **Pista:** si nada cambia, la información no era la que sostenía el conflicto.
-
-### 8. La imagen de cierre
-
-Escribe tres posibles imágenes finales para tu corto y señala qué siembra exige cada una.
-
-**Criterio de aceptación:** las tres son filmables y al menos una no requiere ninguna línea de diálogo. **Solución comentada:** la mejor suele ser la que se apoya en un objeto ya presentado; la que introduce uno nuevo en el último momento no tiene con qué resonar.
+Cuando la prueba falla, anota el número de página y viñeta y qué pensó el lector. No discutas; corrige y vuelve a probar con otra persona, porque quien ya leyó el guion no puede leerlo por primera vez.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Dos o tres tramas en diez páginas | Se piensa como largometraje | Elige una pregunta y corta el resto |
-| Tres minutos de presentación | Miedo a confundir | Entra en el problema y dosifica datos |
-| Personajes de paso | Exposición disfrazada | Sustituye por objeto, voz o acción |
-| Final de giro arbitrario | Se busca impacto | Siembra o elige una decisión |
-| Muchas locaciones | No se pensó en producción | Concentra en un lugar |
-| Diálogo que explica el pasado | Tiempo insuficiente | Sugiérelo con un detalle |
-| Páginas y minutos que no cuadran | Estimación mecánica | Lee con cronómetro |
+| Prosa ilustrada | Cartelas repiten la imagen | Quita lo que se ve |
+| Páginas iguales | No hay decisiones de ritmo | Varía tamaño según el momento |
+| Orden de lectura confuso | Globos mal colocados | Prueba con un lector |
+| Revelación que se ve antes | Colocada al pie de la página previa | Muévela tras pasar página |
+| Guion que dibuja por el dibujante | Exceso de detalle | Describe función, deja estilo |
+| Color como única señal | Falta de accesibilidad | Añade forma o borde |
 
-El error más costoso es la dispersión, porque multiplica rodaje y diluye emoción al mismo tiempo. El segundo, el final de trampa: se escribe para que el jurado recuerde la sorpresa, y lo que queda es la sensación de haber sido engañado. Un corto memorable suele serlo por algo que el público ve con más claridad al final, no por algo que se le ocultó.
+El más frecuente es el exceso de texto, que nace del miedo a perder la voz de la novela. El remedio es elegir pocas frases muy cargadas. El segundo, escribir el guion sin probar el layout.
+
+### Un caso de fallo y su arreglo
+
+En un primer intento, la página tres mostraba a Nora escondiendo el cuaderno y la puerta abriéndose en la misma viñeta grande. El lector de prueba entendió que Teo la había visto hacerlo. El problema era el orden: las dos acciones estaban al mismo tiempo. El arreglo fue separarlas en dos viñetas, primero la mano bajo los trapos y después, con un pequeño salto, la sombra de Teo en el suelo antes de que él aparezca. El lector ahora sabe que ella lo ocultó a tiempo, y la sombra añade una amenaza que el guion original no tenía. Se pierde una viñeta de ambiente en la página, que se recupera ampliando la primera de la página cuatro. Anota siempre este tipo de arreglo: muestra que las decisiones nacen de la lectura y no de la preferencia.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia comprimir de recortar?**
+**1. ¿Qué es la calle y qué trabajo hace?**
 
 <details><summary>Respuesta</summary>
 
-Recortar quita escenas de una historia larga y deja un resumen con huecos; comprimir elige un instante en el que el conflicto entero puede vivirse.
+El espacio entre viñetas; el lector completa allí lo que ocurre, y ese hueco puede contener tiempo.
 
 </details>
 
-**2. ¿Cuándo entrar en la historia?**
+**2. ¿Qué no debe decir una cartela?**
 
 <details><summary>Respuesta</summary>
 
-Cuando la tensión ya está activa, de modo que el público entienda pronto qué se juega y los datos lleguen cuando se necesitan.
+Lo que la imagen ya muestra, salvo que se busque repetición deliberada.
 
 </details>
 
-**3. ¿Qué forma puede tener el cambio en un corto?**
+**3. ¿Cómo se protege una revelación en formato libro?**
 
 <details><summary>Respuesta</summary>
 
-Una decisión, una renuncia, una revelación o una percepción nueva del público, siempre visible.
+Colocándola donde solo se ve al pasar la página.
 
 </details>
 
-**4. ¿Qué elementos encarecen la producción?**
+**4. ¿Qué es el layout y para qué sirve?**
 
 <details><summary>Respuesta</summary>
 
-Más locaciones, noche y exteriores, niños, animales, vehículos, armas, agua, fuego, multitudes, música y marcas con derechos.
+Boceto de la disposición de viñetas; detecta problemas de orden, texto y ritmo antes del dibujo final.
 
 </details>
 
-**5. ¿Cuándo funciona un giro final?**
+**5. ¿Qué debe evitar un guionista con el dibujante?**
 
 <details><summary>Respuesta</summary>
 
-Cuando estaba sembrado y aporta sentido; la historia sigue siendo interesante para quien ya conoce el desenlace.
+Dictar el estilo; debe describir lo narrativamente necesario y pactar márgenes, revisión y crédito.
 
 </details>
 
-**6. ¿Para qué sirve la lista de locaciones y personajes?**
+**6. ¿Qué cambia en la lectura vertical?**
 
 <details><summary>Respuesta</summary>
 
-Para comprobar que el guion es producible, detectar costes y necesidades especiales y preparar el desglose.
+No hay página vista de golpe; el ritmo lo dan los huecos y el ancho de pantalla.
 
 </details>
 
-**7. ¿Por qué visitar el lugar antes de escribir?**
+**7. ¿Por qué el color no puede ser la única señal de un cambio de época?**
 
 <details><summary>Respuesta</summary>
 
-Porque las distancias, el ruido y la luz reales hacen las acciones creíbles y evitan escribir lo imposible o lo caro.
-
-</details>
-
-**8. ¿Qué indica que necesitas dos cortos?**
-
-<details><summary>Respuesta</summary>
-
-Que la frase de la idea necesita dos conflictos o dos protagonistas con preguntas independientes.
+Porque parte del público no distingue ciertos colores; hace falta una señal adicional.
 
 </details>
 
@@ -465,86 +361,67 @@ Que la frase de la idea necesita dos conflictos o dos protagonistas con pregunta
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Cortometraje | short film | Obra audiovisual de duración breve según las bases que la definan. |
-| Idea central | core idea / premise | Situación que resume quién quiere qué, contra qué y con qué riesgo. |
-| Compresión | compression | Concentrar el conflicto en un instante. |
-| Locación | location | Lugar donde se rueda una escena. |
-| Tiempo real | real time | Duración en pantalla igual a la de la historia. |
-| Giro final | twist | Revelación que cambia el sentido al final. |
-| Desglose | breakdown | Lista de elementos necesarios para producir. |
+| Viñeta | panel | Unidad delimitada de una secuencia dibujada |
+| Calle | gutter | Espacio entre viñetas |
+| Clausura | closure | Trabajo del lector al completar lo no dibujado |
+| Globo | speech balloon | Recipiente del diálogo |
+| Cartela | caption | Recuadro de texto narrativo |
+| Onomatopeya | sound effect | Palabra que representa un sonido |
+| Layout | layout | Boceto de la disposición de las viñetas |
+| Rotulación | lettering | Trazado de los textos en la página |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un guion de cortometraje de hasta diez páginas con su lista de locaciones y personajes.
+El artefacto es `guion-comic.md`: guion de cómic de cuatro páginas adaptadas de un capítulo, con layout.
 
 Lista de verificación:
 
-- Diez páginas como máximo.
-- Una sola pregunta central.
-- El conflicto se entiende en la primera página.
-- Hay una decisión visible o una ausencia de decisión claramente intencional.
-- Lista de locaciones con momento del día y necesidades especiales.
-- Lista de personajes con intervenciones.
-- Cronometraje y recorte documentados.
+- Cuatro páginas numeradas con sus viñetas.
+- Cada página tiene un cierre con función.
+- Texto e imagen no repiten lo mismo.
+- El layout permite ver orden y ritmo.
+- Lectura probada por una persona ajena.
+- Nota de decisiones: qué se perdió y qué se inventó.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Unidad | Varias tramas | Una sola pregunta | Cada elemento la sirve |
-| Entrada | Presentación larga | Problema pronto | Problema sin explicaciones |
-| Viabilidad | Inviable o sin listar | Lista completa | Restricciones convertidas en recursos |
-| Final | Arbitrario | Coherente | Reordena lo visto y persiste |
-
-### Guardar el corto como banco de decisiones
-
-Junto al guion, conserva una nota corta con las decisiones que tomaste y por qué: la idea en una frase, el lugar elegido, el dato desigual, la imagen final, los elementos que eliminaste y el coste que evitaste. Esta nota no forma parte del guion, pero cuando regreses a él semanas después, o cuando alguien del equipo pregunte por qué no hay escena en la farmacia, tendrás la respuesta sin reconstruirla de memoria.
-
-También te servirá para el dossier del proyecto integrador. Las convocatorias suelen pedir una nota de intención, y la mayor parte de lo que diga puede salir de estas decisiones, contadas con sencillez y sin adornos: qué historia, por qué ahora, cómo piensas hacerla posible y qué sabes todavía que no sabes.
+| Segmentación | Resumen ilustrado | Momentos visibles | Momentos con ritmo variado |
+| Reparto | Texto redundante | Texto medido | Contrapunto entre texto e imagen |
+| Lectura | Orden dudoso | Se entiende | Revelaciones controladas |
 
 ## Límites
 
-La clase se centra en el corto narrativo de ficción. Los cortos documentales, experimentales, de animación o de videoarte tienen lógicas distintas; algunos se tratan en otras clases. No cubre producción ni seguridad en rodaje, que requieren personas y normas específicas.
+La clase no enseña dibujo, color ni rotulación técnica; enseña a pensar la adaptación y a colaborar. Las convenciones varían entre tradiciones de cómic, manga y novela gráfica y entre editoriales. Los formatos de entrega y los tamaños dependen de cada editor; verifica vigencia.
 
-Las reglas sobre trabajo de menores, animales, permisos de rodaje, derechos de música e imagen dependen del país y de cada lugar. Esto no es asesoría legal; verifica antes de rodar.
+Adaptar una obra protegida requiere autorización; el dibujo de una adaptación tiene además derechos propios, y el reparto depende de contrato y ley aplicable. No es asesoría legal. No copies el estilo identificable de un autor como si fuera propio; estudia su mecanismo.
 
-Sobre inteligencia artificial: puede ayudar a listar variantes de premisa, pero las propuestas suelen ser previsibles. Declara su uso y decide con tu propio criterio y con lecturas reales.
+Si usas inteligencia artificial para bocetos, decláralo, comprueba que no reproduzca obras protegidas y no la presentes como trabajo de un dibujante. Piensa en la accesibilidad desde el guion, con descripciones que sirvan para texto alternativo.
 
-Sobre ética: si ruedas en lugares con personas ajenas, pide consentimiento. Si la historia se basa en alguien real, considera su intimidad.
+### ¿Puedo entregar un guion sin layout?
 
-Sobre accesibilidad: prevé subtítulos para la voz del personaje ausente y para sonidos con función, como el teléfono o el reloj.
-
-### ¿Puede un corto no tener diálogo?
-
-Sí. Puede ser una ventaja para circular entre lenguas, pero exige que la acción lo diga todo. Comprueba con lectores ajenos.
-
-### ¿Qué hago si mi idea no cabe en diez páginas?
-
-Primero comprueba si es una sola idea o varias. Si es una sola y necesita más, decide qué pierde al concentrarse. A veces la respuesta es que merece otra duración, y no pasa nada: escribe el corto sobre una parte que funcione sola y guarda el resto para un largometraje o una serie. Lo que conviene evitar es encoger la letra o los márgenes, porque la duración real seguirá siendo la misma.
-
-### ¿Conviene escribir para un festival concreto?
-
-Escribe primero la historia que puedas hacer. Luego ajusta a bases vigentes si decides presentarla: duración, idioma, subtítulos y condiciones de estreno varían.
+Puedes, pero perderás la forma más barata de descubrir problemas de página.
 
 ## Fuentes
 
-- Claudia Hunter Johnson, *Crafting Short Screenplays That Connect*. Qué respalda: la construcción de conflicto y conexión en formatos breves (sugerida, no consultada en esta versión).
-- Pat Cooper y Ken Dancyger, *Writing the Short Film*. Qué respalda: premisa, economía y estructura del corto (sugerida, no consultada en esta versión).
-- Linda J. Cowgill, *Writing Short Films*. Qué respalda: estructura y recursos del guion corto (sugerida, no consultada en esta versión).
-- Robert McKee, *Story* (en español, *El guion*). Qué respalda: el cambio de valor como criterio de una escena o pieza breve (sugerida, no consultada en esta versión).
-- Academy of Motion Picture Arts and Sciences, página de recursos de las becas Nicholl. Qué respalda: convenciones de formato aplicables al guion de presentación (oficial, consultada el 2026-12-26). https://www.oscars.org/nicholl/screenwriting-resources
+- Scott McCloud, *Understanding Comics*. Respalda: la secuencia, la clausura entre viñetas y los tipos de transición. (sugerida, no consultada en esta versión)
+- Will Eisner, *Comics and Sequential Art*. Respalda: la composición de página y el uso del tiempo. (sugerida, no consultada en esta versión)
+- Thierry Groensteen, *The System of Comics*. Respalda: la relación entre viñetas y página como sistema. (sugerida, no consultada en esta versión)
+- Alan Moore y Dave Gibbons, obra conocida de colaboración en novela gráfica, como caso de reparto entre guion y dibujo. (sugerida, no consultada en esta versión)
+- W3C, *Web Content Accessibility Guidelines 2.2* (https://www.w3.org/TR/WCAG22/). Respalda: la exigencia de alternativas para el contenido no textual en versiones digitales. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-El corto es el ensayo general del Proyecto: guion de un cortometraje con carpeta de desarrollo, donde convertirás este guion en un dossier completo. Usa Formato de guion cinematográfico, Escena, secuencia y transiciones visuales, Diálogo cinematográfico y subtexto y Personaje y casting en el guion. En la parte de producción verás qué pasa con la lista de locaciones cuando hay que rodar de verdad.
+Te apoyas en «Cómic, manga y novela gráfica», en «Lectura de imágenes, portadas e ilustraciones» y en «Storyboard y lenguaje visual». El bloque de guion desarrolla «Guion de cómic y novela gráfica».
 
-El siguiente paso es Guion de series: biblia y arco de temporada. Allí el problema se invierte: en vez de concentrar, tendrás que hacer que una premisa se renueve durante muchos episodios. Guarda `corto.pdf`: es candidato a tu proyecto integrador.
+El siguiente paso es «Libro a videojuego: narrativa interactiva y agencia», donde quien recibe la historia deja de solo leer y empieza a actuar.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.06](../../45/06/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.08 →](../../45/08/README.md)**
+**[← Clase 45.06](../../45/06/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.08 →](../../45/08/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

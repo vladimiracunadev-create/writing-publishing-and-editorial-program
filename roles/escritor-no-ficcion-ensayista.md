@@ -46,7 +46,7 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 ## 📦 Entregables y evidencias
 
 - Propuesta de libro de no ficción: tesis, público, estructura, capítulos, comparables y muestra (ver clase [12.14](../classes/12/14/README.md)).
-- Dossier de documentación e investigación con fuentes clasificadas (ver clase [33.15](../classes/33/15/README.md)).
+- Dossier de documentación e investigación con fuentes clasificadas (ver clase [34.15](../classes/34/15/README.md)).
 - Manuscrito con aparato crítico: notas, bibliografía, glosario y apéndices.
 - Registro de verificación de datos, cifras y citas textuales.
 - Ensayos y artículos publicados en revistas, suplementos o plataformas.
@@ -96,13 +96,13 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
   - [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
   - [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
   - [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
-  - [33.01 · Preguntas de investigación](../classes/33/01/README.md)
-  - [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
-  - [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
-  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
-  - [33.12 · Investigación para no ficción](../classes/33/12/README.md)
-  - [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md)
+- **[Parte 34 · Investigación y documentación](../classes/34/01/README.md)**
+  - [34.01 · Preguntas de investigación](../classes/34/01/README.md)
+  - [34.06 · Evaluación de fuentes](../classes/34/06/README.md)
+  - [34.08 · Zotero y gestores de referencias](../classes/34/08/README.md)
+  - [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
+  - [34.12 · Investigación para no ficción](../classes/34/12/README.md)
+  - [34.18 · Proyecto: dossier de investigación para un libro](../classes/34/18/README.md)
 - **[Parte 06 · Oficio de escribir](../classes/06/01/README.md)**
   - [06.01 · Idea, premisa y propuesta](../classes/06/01/README.md)
   - [06.02 · Investigación previa a escribir](../classes/06/02/README.md)
@@ -127,18 +127,18 @@ Hay variantes de contexto: en editorial grande el/la autor/a suele tener una "pl
 
 - **Modalidades:** trabajo autónomo con períodos intensos de investigación y escritura; viajes de archivo o entrevistas cuando el tema lo exige.
 - **Remuneración:** anticipo contra regalías, regalías por ventas, honorarios por artículos y columnas, becas y fondos de investigación o creación, derechos subsidiarios, charlas y talleres.
-- **Contratación:** contrato de edición firmado sobre la base de una propuesta o de un manuscrito; cláusulas de plazo de entrega, verificación de contenidos y responsabilidad legal por lo afirmado (ver clases [36.06](../classes/36/06/README.md) y [36.20](../classes/36/20/README.md)).
+- **Contratación:** contrato de edición firmado sobre la base de una propuesta o de un manuscrito; cláusulas de plazo de entrega, verificación de contenidos y responsabilidad legal por lo afirmado (ver clases [37.06](../classes/37/06/README.md) y [37.20](../classes/37/20/README.md)).
 - **Costos:** investigación, permisos de imágenes y textos, viajes, a veces a cargo del autor según el contrato; conviene aclararlo antes de firmar.
 - **Sin ingresos garantizados:** el flujo de caja depende de anticipos y de la regularidad de otros trabajos.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Citar de memoria o de segunda mano sin consultar la fuente original; atribuciones erróneas.
-- Plagio y paráfrasis insuficiente ([33.09](../classes/33/09/README.md)); uso de material ajeno sin permiso ([36.13](../classes/36/13/README.md)).
-- Difamación, invasión de la privacidad o exposición de terceros en relatos personales ([36.20](../classes/36/20/README.md)).
+- Plagio y paráfrasis insuficiente ([34.09](../classes/34/09/README.md)); uso de material ajeno sin permiso ([37.13](../classes/37/13/README.md)).
+- Difamación, invasión de la privacidad o exposición de terceros en relatos personales ([37.20](../classes/37/20/README.md)).
 - Entrevistas sin consentimiento claro o citas descontextualizadas ([18.17](../classes/18/17/README.md)).
 - Presentar conjeturas como hechos; omitir contraevidencia relevante.
-- Uso de IA sin verificación: alucinaciones y fuentes inventadas ([32.09](../classes/32/09/README.md)).
+- Uso de IA sin verificación: alucinaciones y fuentes inventadas ([33.09](../classes/33/09/README.md)).
 - Prometer un libro sin tiempo ni recursos de investigación realistas.
 - Ignorar derechos de reproducción de imágenes, gráficos y fragmentos extensos.
 

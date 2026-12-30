@@ -8,7 +8,7 @@
 
 **[← Clase 22.03](../../22/03/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.05 →](../../22/05/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 </div>
 
@@ -480,7 +480,7 @@ El siguiente paso es Agentes: cómo buscarlos y qué ofrecen. Algunas editoriale
 
 **[← Clase 22.03](../../22/03/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.05 →](../../22/05/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

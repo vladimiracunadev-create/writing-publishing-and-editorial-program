@@ -3,7 +3,7 @@
 | Etapa | Objetivo | Estado |
 |---|---|---|
 | **0.1.0 — Estructura y documentación** | Currículo variable, 57 roles, rutas, atlas, plantillas, gobierno, CI | ✅ |
-| **Redacción de las clases** | 1097 de 1097 clases con contenido propio y figuras (bloques 01 a 50) | ✅ |
+| **Redacción de las clases** | 1097 de 1097 clases con contenido propio y figuras (bloques 01 a 51) | ✅ |
 | **0.2 — Verificación de fuentes** | Verificar las fuentes «sugerida» de clases y bloques y actualizar datos con fecha de consulta | ⏳ |
 | **0.3 — Revisión de estilo** | Quitar repeticiones, afinar ampliaciones y ampliar descripciones cortas de los bloques | ⏳ |
 | **0.4 — Temario** | Decidir qué propuestas de clases nuevas entran al currículo | ⏳ |

@@ -1,343 +1,379 @@
 <div align="center">
 
-# 📗 Clase 37.03 — Selección de títulos y análisis de viabilidad
+# 📗 Clase 37.03 — Obra, titularidad y obra por encargo
 
-**Bloque 37 · La editorial como empresa · clase 3 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 3 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.02](../../37/02/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.04 →](../../37/04/README.md)**
+**[← Clase 37.02](../../37/02/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.04 →](../../37/04/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Plan editorial y de catálogo armaste un calendario con obras candidatas, colecciones y funciones. Ese plan no dice todavía si cada obra puede sostenerse. Para eso sirve la clase de hoy: decidir qué libro publicar combinando criterio literario, mercado y cuentas. Ten a mano tu `plan-editorial.md` y el `modelo-negocio.md` de la primera clase.
+Ya sabes qué es una obra protegida y qué facultades tiene quien la crea. Falta una pregunta que en la práctica causa más problemas que casi ninguna: ¿quién es el titular? En un libro participan muchas personas, y no siempre la que paga es la que tiene los derechos.
 
-El caso continúa en Editorial Arrayán, ficticia. Inés Valdés, su editora, tiene tres candidatas sobre la mesa: «Cuadernos del estero», un ensayo local; un libro de cuentos de Rafael Soto, autor con algunos lectores; y la traducción de una novela corta de una autora extranjera. Todos los nombres y cifras son inventados, y las cifras van en unidades monetarias (um) sin referencia a ningún mercado real.
+El caso conductor es ficticio. La editorial Faro Sur, inventada, prepara un libro sobre huertos urbanos. La autora, Camila Orrego, escribió el texto. Un diseñador externo, Ignacio Paz, hizo la portada porque le pagaron una factura. Una empleada de la editorial dibujó los esquemas en horario de trabajo. Dos amigos de Camila aportaron fotografías por cariño. Y un capítulo lo escribieron a cuatro manos Camila y un agrónomo. Cuando una editorial extranjera pregunta por los derechos de traducción «de todo el libro», nadie en Faro Sur sabe contestar.
 
-Vas a producir `viabilidad.md`: una ficha completa de tres títulos, con decisión y supuestos de ventas justificados. No necesitas dominar todavía el cálculo de costos ni el punto de equilibrio, que tienen clases propias; hoy usarás versiones simples y dejarás anotado qué quedará por afinar.
+Vas a producir `matriz-titularidad.md`: una tabla con cada elemento de un libro, quién lo creó, en qué relación, qué documento lo respalda, quién puede autorizar hoy y qué falta.
+
+Recuerda que las reglas de titularidad son de las que más varían entre países. Aquí verás cómo pensar el problema, con ejemplos de normas concretas. No es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Evaluar el valor de un texto con preguntas concretas y distinguirlo del gusto personal.
-2. Describir un público comprador específico y el camino por el que llegaría al libro.
-3. Usar libros comparables sin copiar sus resultados ni inventar sus cifras.
-4. Construir tres escenarios de venta sumando canales, con el origen de cada número.
-5. Identificar los riesgos de un título y qué condición los reduciría.
-6. Redactar una decisión con condiciones, plazo y criterio para revisarla.
+1. Distinguir autor, titular originario y titular derivado.
+2. Reconocer obras en colaboración, colectivas y compuestas, y explicar quién decide en cada una.
+3. Explicar por qué pagar un encargo no transfiere necesariamente los derechos.
+4. Identificar las diferencias principales entre encargo y relación laboral, incluida la figura de obra hecha por encargo de Estados Unidos.
+5. Reconstruir la cadena de titularidad de un elemento concreto.
+6. Redactar una cláusula de titularidad clara para un encargo.
+7. Construir una matriz de titularidad de los elementos de un libro y marcar los huecos.
 
 ## Por qué importa
 
-Elegir qué publicar es la decisión con más consecuencias de una editorial. Una mala elección no se corrige con buena maquetación. Cada contrato compromete meses de trabajo, dinero en imprenta y la reputación de la casa ante quien confió su obra. Además, cada sí es un no a otra cosa, porque la capacidad es limitada.
+El día en que alguien quiere traducir, reimprimir, adaptar o vender el libro fuera del país, aparece la pregunta: ¿quién firma? Si la respuesta es «creemos que la editorial», el negocio se frena o sigue con un riesgo que nadie ha medido. Peor aún, el problema suele aparecer cuando el colaborador ya no está localizable.
 
-El problema es que el entusiasmo sesga. Cuando un manuscrito te gusta, es fácil imaginar lectores, reseñas y reimpresiones. La ficha de viabilidad no sirve para apagar ese entusiasmo, sino para someterlo a preguntas: ¿quién comprará?, ¿cuánto hay que vender?, ¿qué pasa si vendemos la mitad?
+También importa para quien crea. Un diseñador que no sabe si vendió o licenció su portada no puede decidir si puede ponerla en su portafolio o reutilizar un motivo. Una empleada no sabe si puede publicar fuera sus dibujos. La claridad protege a las dos partes.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Valor editorial | Se juzga qué aporta y qué falta | Sin él no hay razón para publicar, aunque cuadren las cuentas |
-| Público | Se identifica quién paga y cómo llega | Un libro sin camino al lector no se vende |
-| Comparables | Se observan libros parecidos | Dan un orden de magnitud y alertan de competencia |
-| Escenarios | Se calcula con tres ventas posibles | Muestran cuánto se puede perder |
-| Decisión | Se fija condición, plazo y revisión | Impide que el entusiasmo cambie las reglas después |
+| Titular originario | La ley asigna el derecho al nacer la obra | Es el punto de partida de toda cadena |
+| Colaboración | Varios autores comparten la obra | Un solo coautor no suele poder decidir solo |
+| Obra colectiva | Quien coordina y publica puede tener los derechos | Explica diccionarios, enciclopedias y antologías |
+| Encargo | La titularidad depende de la ley y del contrato | Pagar no basta para adquirir |
+| Relación laboral | Presunciones que varían por país | Lo hecho en horario no es automáticamente de todos |
+| Cadena de título | Cada transferencia debe poder probarse | Sin ella no se puede autorizar a otros |
 
 ## La idea, paso a paso
 
-### Qué es la viabilidad de un título
+### Autor y titular no son lo mismo
 
-La **viabilidad** es la posibilidad razonada de publicar un libro de modo que cumpla su función dentro de la editorial, con un riesgo que la casa puede asumir. No es lo mismo que rentabilidad. Un título de misión puede ser viable si está financiado, aunque no gane nada. Un título muy vendible puede ser inviable si exige pagar un anticipo que la caja no soporta.
+El **autor** es la persona natural que crea. La **titularidad** es la posición de quien puede ejercer los derechos. El **titular originario** es quien los adquiere cuando la obra nace; el **titular derivado**, quien los recibe después, por contrato, herencia u otra vía.
 
-La viabilidad tiene, por tanto, al menos cuatro caras: **editorial** (vale la pena y encaja en la línea), **comercial** (hay compradores y un modo de llegar a ellos), **económica** (los ingresos previstos, más los apoyos, cubren los costos en un escenario aceptable) y **operativa** (hay tiempo, gente y proveedores para hacerlo bien).
+La ley chilena lo formula con claridad: es titular original el autor de la obra, y son titulares secundarios quienes adquieren derechos del autor a cualquier título. En la mayoría de los sistemas de tradición continental, solo una persona natural puede ser autor, mientras que una empresa puede ser titular derivado, o en ciertos casos titular originario de derechos de explotación, por disposición de la ley.
 
-Un fallo en cualquiera de las cuatro basta para detenerse. No compenses una con otra sin decirlo. «No se venderá, pero es muy bueno» es una decisión legítima si añades cuánto cuesta y quién lo paga; no lo es si queda como consuelo.
+**Consecuencia.** Cuando pidas permiso, pregunta quién es titular hoy del derecho que necesitas. La respuesta puede ser distinta para cada derecho: el autor conserva la adaptación, la editorial tiene la edición impresa y una agencia gestiona la traducción.
 
-### La ficha de viabilidad
+### La presunción de autoría
 
-Una **ficha de viabilidad** es un documento corto que reúne, para un título, la información y los supuestos con los que se decide. Su utilidad no está en el formato sino en que obliga a escribir. Lo escrito puede discutirse, corregirse y comparar después con lo que pasó.
+Para evitar que cada vez haya que probar desde cero, muchas leyes presumen autor a quien aparece como tal al divulgarse la obra. La chilena incluye el nombre, el seudónimo, la firma o el signo habitual, salvo prueba en contrario. Es una presunción: se puede desvirtuar.
 
-Una ficha razonable contiene: título provisional y autor; resumen y función en el plan; valor editorial y trabajo que requiere; público y canal; libros comparables; formato, extensión, tirada y precio propuesto; costos estimados; escenarios de venta; riesgos; condiciones; decisión, responsable y fecha.
+**Ejemplo.** Un libro aparece firmado por una persona. Si otra demuestra con borradores fechados y correspondencia que escribió el texto, la presunción puede caer. Las huellas del proceso, que comentamos en Derecho de autor: principios, sirven aquí.
 
-![Secuencia de seis pasos para evaluar un título: lectura, público, competencia, costos y precio, escenarios de venta y decisión con condiciones](../../../assets/diagramas/clases/37-03-1.svg)
+**Contraejemplo.** Haber sugerido la idea, haber pagado un viaje o haber corregido erratas no convierte a alguien en autor. La autoría exige una contribución creativa a la expresión.
 
-La secuencia muestra el orden habitual de la evaluación. Cada paso usa lo anterior: no puedes estimar ventas sin saber quién compra, ni fijar precio sin comparar. Deja de valer como camino en línea recta cuando un costo obliga a cambiar el formato, y entonces hay que volver al público y al precio. Evaluar es casi siempre dar una segunda vuelta.
+### Obras en colaboración
 
-### El valor del texto
+Cuando dos o más personas crean juntas una obra con la intención de que sea una, hablamos de obra **en colaboración**. La ley española dice que los derechos sobre ella corresponden a todos los autores, que para publicarla o modificarla se requiere el consentimiento de todos y que, si no hay acuerdo, decide el juez. Una vez divulgada, ningún coautor puede negar injustificadamente su consentimiento para la explotación en la forma en que se divulgó. Cada uno puede explotar su aportación por separado si no perjudica la obra común.
 
-Empieza por el texto, no por el mercado. Lee una parte sustancial, idealmente todo, antes de prometer nada. Pregunta qué aporta: ¿una mirada que no está disponible, información de primera mano, una voz propia, una forma cuidada? Pregunta qué falta: estructura, extensión, fuentes, coherencia, permisos.
+Otras leyes regulan cuotas, mayorías y usos de modo distinto. En algunos sistemas un coautor puede autorizar usos no exclusivos sin los demás, rindiendo cuentas. No asumas que la regla de tu país es la única.
 
-Distingue **gusto** de **juicio**. El gusto dice «me encanta» o «no me atrapa». El juicio añade razones que otra persona puede revisar: «los tres primeros capítulos repiten la misma idea», «la autora entrevistó a personas que no aparecen en otros libros», «el final resuelve de golpe un conflicto apenas planteado». El gusto es legítimo, pero no basta para comprometer una inversión.
+**Ejemplo.** El capítulo escrito por Camila y el agrónomo es probablemente en colaboración. Si la editorial extranjera quiere traducirlo, lo prudente es obtener la autorización de ambos, o documentar que uno actúa por los dos.
 
-Anota el **trabajo editorial** que exige. Un manuscrito brillante que necesita reescritura puede costar tres veces más horas que uno sólido y menos deslumbrante. Las horas son dinero y, sobre todo, son capacidad que no tendrás para otra obra.
+**Decisión.** Antes de coescribir, acordad por escrito: porcentaje de ingresos, quién decide, qué pasa si uno abandona, cómo se acreditan y qué ocurre si uno quiere reutilizar su parte. Parece exagerado entre amigos y es cuando más útil resulta.
 
-Ten en cuenta también los **permisos**. Un libro con fotografías de archivo, citas extensas, letras de canciones o mapas ajenos puede requerir autorizaciones que cuestan y tardan. Si no se pueden obtener, habrá que sustituir materiales. La necesidad de permiso depende de la ley aplicable y del material; consulta a un profesional cuando haya duda.
+**Contraejemplo.** Dos amigos escriben un libro juntos sin hablar de nada. Cinco años después uno quiere llevarlo al cine y el otro no. No hay documento. El desacuerdo se resolverá, si se resuelve, con la ley en la mano y con mucho desgaste.
 
-### El público
+### Obras colectivas
 
-«Público general» no es una respuesta. Un **público** útil para decidir se describe de modo que puedas imaginar dónde encontrarlo: personas que viven en los pueblos del estero y compran en la librería local y en ferias; visitantes que buscan un libro sobre el lugar; lectores de cuento que siguen a la editorial; escuelas que tienen actividades sobre el paisaje.
+La obra **colectiva** es distinta. Alguien, persona o entidad, la concibe, la coordina y la publica bajo su nombre, y las aportaciones de muchos se funden en un conjunto en el que no se puede atribuir a cada uno un derecho sobre la totalidad. El ejemplo clásico es una enciclopedia o un diccionario. La ley española atribuye los derechos sobre la obra colectiva, salvo pacto en contrario, a quien la edita y divulga bajo su nombre.
 
-Para cada grupo pregunta tres cosas. ¿Por qué querría este libro? ¿Cómo se enteraría de que existe? ¿Dónde lo compraría? Si no puedes responder la segunda, el público existe en teoría pero no para ti. Un libro puede interesar a miles de personas y venderse a cien si la casa no llega a ellas.
+No toda obra con muchas firmas es colectiva. Una antología donde cada cuento conserva su identidad y su autor es un conjunto de obras independientes reunidas; quien reúne tiene, a lo sumo, un derecho sobre la selección y disposición. La ley chilena dice que quienes organizan antologías son titulares respecto de su compilación, pero deben obtener autorización y pagar a los autores de los textos incluidos, salvo que la concesión sea expresamente gratuita.
 
-Cuidado con confundir **interés** con **compra**. Muchas personas dicen que les encantaría un libro sobre su región. Menos lo compran, y menos aún a un precio determinado. Las respuestas amables en una conversación no son un estudio de mercado. Una preventa, en cambio, pide dinero y entrega un dato mucho más fuerte.
+**Ejemplo.** Un manual escolar elaborado por un equipo bajo la dirección de una editorial, donde nadie distingue quién escribió cada párrafo, apunta a obra colectiva. Un libro de ensayos firmados uno a uno, no.
 
-### Los libros comparables
+**Límite.** La frontera se decide con hechos: cómo se organizó el trabajo, quién tomaba decisiones, si las partes pueden separarse. No basta con llamar «colectiva» a la obra en el contrato si la realidad es otra.
 
-Un **comparable** es un libro parecido en tema, forma, público o precio que ayuda a situar el tuyo. Sirve para varias cosas: ver qué precios acepta el mercado, qué formatos conviven, qué ya se ha dicho y por dónde puede diferenciarse tu obra.
+### Obras compuestas y derivadas
 
-Elige comparables recientes, del mismo mercado y de editoriales de tamaño similar. El éxito de una gran casa con fuerte promoción no predice lo que venderá la tuya. Y no inventes sus ventas: casi nunca son públicas. Puedes anotar lo observable, como precio, extensión, formato, año, presencia en librerías, y lo que te cuenten libreros, indicando que es una opinión.
+La obra **compuesta** es una obra nueva que incorpora una preexistente sin colaboración de su autor. Un libro que reproduce un poema ajeno como parte de un collage, o una traducción, que transforma una obra previa, se apoyan en otra. La obra nueva tiene su propio titular respecto de lo nuevo, pero no puede explotarse sin autorización del titular de lo preexistente, salvo que esté en el dominio público o exista una excepción.
 
-**Ejemplo.** Inés anota tres ensayos regionales: dos cuestan entre 11 y 13 um y uno, con muchas fotografías, 20. Concluye que 12 um es un precio aceptable para un ensayo con pocas imágenes, y que 20 exigiría ofrecer algo más.
+![Comparación entre coautoría, obra colectiva y obra compuesta según cómo se integran las aportaciones y quién puede decidir](../../../assets/diagramas/clases/37-03-1.svg)
 
-**Contraejemplo.** «Un libro sobre pájaros vendió miles de ejemplares, así que el nuestro también». El otro tenía una autora con presencia en medios, fotografías espectaculares y salió en temporada de regalos. Sin esas condiciones, el dato no se traslada.
+El cuadro compara las tres figuras según cómo se integran las aportaciones y quién decide. Sostiene que la pregunta previa a cualquier permiso es qué tipo de obra tienes delante, porque cambia a cuántas personas debes preguntar. La comparación deja de valer si las categorías se aplican como etiquetas exclusivas: un mismo libro puede contener a la vez colaboración, obra colectiva y materiales independientes, cada uno en su capítulo.
 
-### Los escenarios de venta
+### La obra por encargo
 
-Aquí está el punto donde más se falla. La estimación por deseo parte de una cifra redonda que justifica el proyecto. La estimación útil se construye **canal por canal** y con el origen de cada número.
+Es el caso que más sorprende. Alguien encarga una portada, una ilustración, una traducción o un texto y paga por ello. ¿De quién son los derechos? En muchos sistemas, de quien la crea, salvo que se ceda por escrito. Pagar compra el servicio o el ejemplar entregado, no necesariamente el derecho de reproducir en todos los formatos.
 
-![Comparación entre una estimación de ventas por deseo y otra construida sumando canales con su fundamento](../../../assets/diagramas/clases/37-03-3.svg)
+Lo que sí puede implicar el encargo es una licencia limitada para el uso que motivó el pedido. Si encargaste una portada para una edición impresa, parece claro que puedes imprimirla en esa edición. Si la quieres para camisetas, un audiolibro o una edición extranjera, la respuesta ya no es obvia.
 
-La comparación opone una cifra sin fundamento a una suma de canales. La segunda permite discutir cada sumando y cambiarlo cuando aparecen datos. Deja de valer si los sumandos son igual de imaginarios que la cifra única: desglosar no crea evidencia, solo la hace visible. Si no tienes historia propia, di que es un supuesto y pon un escenario prudente.
+Algunas leyes fijan reglas propias. La chilena, para ciertos casos de trabajos independientes por encargo en publicaciones, atribuye al editor derechos sobre la primera edición. La situación cambia según el tipo de obra. Esto es justo por lo que no conviene confiar en la intuición.
 
-Los tres escenarios habituales son **prudente**, **probable** y **optimista**. El prudente no es un desastre absoluto, sino una situación razonablemente mala: menos colocación en librerías, pocas presentaciones. El probable usa los comparables y la historia propia. El optimista supone que pasan cosas favorables, pero no milagrosas. La decisión se toma mirando sobre todo el prudente: ¿cuánto pierdes si ocurre y puedes soportarlo?
+### La obra hecha por encargo en Estados Unidos
 
-Anota además las **devoluciones**. Los ejemplares enviados a librerías no son ventas hasta que no se devuelven. Un escenario serio estima un porcentaje, como supuesto, y lo resta. La clase Gestión de inventario y devoluciones desarrolla cómo provisionarlas.
+En Estados Unidos existe una figura, **work made for hire**, que cambia el punto de partida. La ley la define en dos supuestos. El primero es la obra preparada por un empleado dentro del ámbito de su empleo. El segundo es la obra encargada o solicitada especialmente que pertenezca a ciertas categorías enumeradas, como una contribución a una obra colectiva, parte de una obra audiovisual, una traducción, una compilación o un examen, y solo si las partes acuerdan por escrito que será obra hecha por encargo. Cuando se cumplen las condiciones, quien encarga o emplea se considera autor a efectos legales.
 
-### Las cuentas mínimas
+De aquí salen dos advertencias. Primera: una portada independiente puede no encajar en las categorías del segundo supuesto, así que escribir «work made for hire» en el contrato no la convierte en tal; hará falta una cesión expresa. Segunda: esta figura no existe igual en otros países, donde la autoría sigue en la persona natural. Si un contrato extranjero la usa, pregunta qué efecto tendrá donde se ejecute.
 
-Para decidir necesitas una primera cuenta, que se afinará en las clases siguientes. Son cinco datos: costo fijo del título, costo de impresión, precio de venta, lo que recibe la editorial por ejemplar y la regalía.
+### La creación en una relación laboral
 
-El **costo fijo** es lo que pagas imprimas lo que imprimas: edición, corrección, diseño, maquetación, permisos, traducción. El **costo de impresión** depende de la tirada. Lo que **recibe la editorial** es el precio menos lo que se quedan librería y distribuidor, sin contar impuestos, que se tratan aparte.
+Cuando quien crea es un empleado, las leyes divergen mucho. La española dice que la transmisión al empresario se rige por lo pactado por escrito y que, a falta de pacto, se presume cedida en exclusiva con el alcance necesario para la actividad habitual del empresario en el momento de la entrega, sin que pueda usarse para fines diferentes. Además, los programas de ordenador tienen reglas propias. La chilena contiene presunciones particulares para algunos tipos de obras y medios. Estados Unidos aplica la figura que acabamos de ver.
 
-Con esos datos puedes estimar cuánto deja cada venta: lo que recibe la editorial, menos la regalía, menos el costo logístico de enviar y guardar. Llamaremos a eso **contribución por ejemplar**. Luego pregunta cuántas ventas se necesitan para recuperar lo gastado: el fijo más la impresión de toda la tirada, dividido entre la contribución. Si esa cifra supera la tirada, el libro no puede recuperar su costo por ese canal, ni vendiéndolo todo.
+Observa la condición «dentro del ámbito» o «para la actividad habitual». Un dibujo hecho por una empleada en su tiempo libre, sobre un asunto ajeno a su puesto, no es automáticamente de la empresa. Uno hecho como parte de sus tareas probablemente tenga otra respuesta. Los límites se disputan cuando el trabajo se mezcla con lo personal.
 
-Este último resultado sorprende a muchas personas. Imprimir mil ejemplares y venderlos todos puede no bastar. La clase Punto de equilibrio y tirada lo explica a fondo.
+**Ejemplo.** La empleada de Faro Sur dibujó los esquemas en horario y para un libro de la casa. Lo razonable es que la editorial pueda usarlos en ese libro. Que pueda venderlos como láminas es una pregunta distinta, que conviene resolver por escrito.
 
-Hay además una pregunta que conviene hacerse sobre la propia editorial: ¿tenemos la competencia para este libro? Un recetario, un atlas o un poemario bilingüe exigen oficios distintos. Si nadie en la casa sabe cuidar la composición de dos lenguas enfrentadas, habrá que contratar a quien sepa, incluirlo en el costo y prever tiempo para coordinarlo. Decir que sí sin esa competencia suele terminar en retrasos y correcciones caras, y la obra del autor paga las consecuencias.
+### La autoría en regalos, fotos y colaboraciones informales
 
-### Riesgos del título
+Las fotos de los amigos ilustran un caso frecuente. Regalar un archivo no transfiere derechos. Lo más que puede deducirse es una autorización informal para un uso concreto, difícil de probar y de interpretar. Si la foto aparece en un libro y luego en la edición traducida, la autorización verbal puede quedar corta.
 
-Cada ficha debe listar los riesgos que podrían cambiar el resultado. Algunos frecuentes: el autor entrega tarde, las ventas quedan en el escenario prudente, un permiso no llega, el costo del papel sube, la distribuidora no coloca el libro, aparece un libro competidor. Para cada uno, anota qué harías.
+El remedio es un correo o una hoja sencilla: quién hizo la foto, qué imagen es, qué usos autoriza, en qué formatos y territorios, si hay pago y cómo quiere ser acreditado. Cinco líneas evitan meses de incertidumbre.
 
-El riesgo de **reputación** también cuenta. Un libro con afirmaciones sobre personas vivas puede exponer a la editorial a reclamos; uno con datos no verificados, a descrédito. Si el texto toca asuntos delicados, pide revisión especializada antes de contratar o condiciona la contratación a ella.
+Además, si en las fotos aparecen personas, hay cuestiones de imagen y de datos que no dependen del fotógrafo. Las verás en Derecho a la información, difamación y privacidad y en Protección de datos de autores y lectores.
 
-### Valor y viabilidad cruzados
+### Autores fallecidos, herencias y empresas que cambian
 
-![Cuatro cuadrantes que cruzan el valor editorial alto o bajo con la viabilidad económica alta o baja para orientar la respuesta a cada manuscrito](../../../assets/diagramas/clases/37-03-2.svg)
+La titularidad se mueve. Al morir el autor, los derechos patrimoniales pasan a sus herederos o a quien haya dispuesto, y los morales se ejercen según la ley. Varios herederos pueden tener que actuar juntos. Las empresas se fusionan, se venden o cierran; la cesión puede pasar a la sucesora, con condiciones. La ley española, por ejemplo, permite que el derecho del cesionario exclusivo se transmita sin consentimiento del cedente cuando ocurre por disolución o cambio de titularidad de la empresa.
 
-La matriz cruza el valor editorial con la viabilidad económica. Lo que muestra es que la casilla difícil es «alto valor, inviable»: ahí no sirve ni decir sí ni decir no sin más, sino cambiar condiciones. Deja de valer como foto fija, porque un libro puede pasar de inviable a viable con un fondo, un precio distinto o una coedición, y porque valor y viabilidad son juicios que otra persona puede discutir.
+**Consecuencia.** La fecha importa: un contrato de hace quince años pudo cambiar de manos dos veces. La pregunta es quién puede autorizar hoy, no quién firmó entonces.
 
-Cuando un libro de alto valor no cuadra, explora en este orden: reducir costos sin perder calidad (extensión, imágenes, formato); ajustar precio si el público lo acepta; asegurar ventas previas (preventa, compra institucional); buscar apoyos (fondos, coedición); publicar en digital. Y, si nada alcanza, decir no o publicarlo a sabiendas como título de misión.
+### La cadena de título
 
-### La decisión y sus condiciones
+La **cadena de título** es la serie de documentos que conectan al creador con quien ahora pretende autorizar. Si hay un eslabón perdido, quien pide permiso al último de la cadena no puede estar seguro de obtenerlo.
 
-Una ficha que no termina en decisión es un informe. Las respuestas posibles son cuatro: **sí**, **no**, **sí con condiciones** o **falta información**. La tercera y la cuarta deben llevar plazo y responsable. «Sí, si el fondo resuelve antes de abril» es una decisión; «veremos» no lo es.
+![Secuencia de seis pasos para determinar quién puede autorizar hoy el uso de un elemento concreto de un libro](../../../assets/diagramas/clases/37-03-2.svg)
 
-Escribe también qué te haría **cambiar de opinión**. Fijar ese criterio antes evita que el entusiasmo mueva la meta después. Si decides que el libro solo va adelante si la preventa alcanza cien pedidos, no lo aceptes con sesenta porque ya estás encariñado.
+La secuencia recorre seis pasos para cada elemento. Lo que se ve es un método de reconstrucción, y sostiene que la titularidad se prueba con documentos y reglas, no con recuerdos. Deja de valer en casos con varios países o herencias complejas, donde el paso cuatro requiere a un profesional y a veces no tiene una respuesta única.
 
-Registra quién decidió. En una casa de dos personas, la decisión suele ser de la editora, pero la opinión de producción sobre plazos y costos debe constar. Si la casa tiene un comité de lectura, anota sus informes sin atribuir a la editorial opiniones que son de una persona.
+### El titular que no aparece
 
-### Sesgos que conviene vigilar
+A veces se sabe que hay un titular y no se sabe quién es o dónde está. Son las obras huérfanas. Algunos ordenamientos prevén un régimen para usarlas tras una búsqueda diligente; otros no. No conocer al titular no convierte la obra en libre. Documenta lo buscado, por si la decisión se revisa, y considera sustituir el material.
 
-El **optimismo** infla las ventas y reduce costos. El **apego** aparece tras muchas horas invertidas y empuja a seguir aunque los datos cambien. El de **confirmación** lleva a buscar solo comparables exitosos. La **cercanía** con el autor hace difícil decir que no. Ninguno desaparece con voluntad; ayuda que otra persona revise la ficha y que se compare después con lo ocurrido.
+### Qué hacer en el encargo: redactar antes
 
-Una práctica útil es la **revisión posterior**: seis o doce meses después de publicar, compara la ficha con las ventas y los costos reales. No para culpar a nadie, sino para aprender en qué te equivocas sistemáticamente. Si siempre estimas la mitad de las horas, el problema está identificado.
+La solución más barata es escribir el acuerdo antes de empezar. Debe decir qué se crea, quién lo crea, si hay cesión o licencia, para qué usos, formatos, territorios y plazo, si es exclusiva, cuánto se paga y cuándo, qué pasa si se cancela, cómo se acredita, qué garantiza el creador sobre originalidad y materiales de terceros y qué puede mostrar en su portafolio.
 
-### Preguntar antes de contratar
+![Cuatro cuadrantes que cruzan si el creador es empleado o externo con si hay o no acuerdo escrito sobre derechos](../../../assets/diagramas/clases/37-03-3.svg)
 
-Muchas sorpresas se evitan con preguntas al autor antes de firmar. ¿El texto está completo o faltan capítulos? ¿Se publicó algo antes, aunque sea en un blog o en una revista? ¿Hay imágenes y de quién son? ¿Aparecen personas reales y saben que se las menciona? ¿Puede el autor participar en presentaciones, y dónde? ¿Tiene otros compromisos sobre la obra, por ejemplo con otra editorial o con una institución que la financió?
+El cuadro cruza el tipo de relación con la existencia de un acuerdo escrito. Sostiene que el cuadrante peligroso es el externo sin acuerdo, porque allí la intuición de «lo pagué, es mío» suele fallar. Deja de valer como regla si la ley local atribuye derechos de otro modo, como en las obras hechas por encargo estadounidenses.
 
-Las respuestas no sirven para juzgar a nadie. Cambian costos y plazos: un capítulo pendiente mueve el calendario; unas fotografías de un archivo privado añaden un permiso; una publicación previa puede condicionar la exclusividad. Anótalas en la ficha con la fecha en que se respondieron, porque si algo cambia, sabrás qué se dijo.
+### Cómo pensar la coautoría con herramientas y ayudantes
 
-### Cómo leer un manuscrito para evaluarlo
+Cuando intervienen programas, editores que reescriben o investigadores que recopilan, la pregunta es la misma: ¿quién hizo una aportación creativa a la expresión? Un investigador que entrega datos no es coautor por ese hecho. Un reescritor que rehace capítulos puede tener derechos sobre su texto. La autoría de resultados producidos por sistemas automáticos es un terreno abierto que se aborda en Derechos e inteligencia artificial.
 
-Leer para evaluar no es lo mismo que leer por gusto. Conviene hacer dos pasadas con objetivos distintos. En la primera, lee seguido y anota solo dónde te detienes, dónde te aburres y dónde quieres saber más. Esas marcas son datos sobre la experiencia de un lector, que no podrás recuperar cuando conozcas el final. En la segunda, ya con el conjunto en la cabeza, mira la estructura: si cada parte hace algo, si el orden ayuda, si la voz se mantiene, si hay promesas que no se cumplen.
+### Traducciones, ilustraciones y ediciones sobre la misma obra
 
-Para un ensayo, añade una tercera revisión sobre las afirmaciones. Marca las que dependen de datos, fechas, nombres o declaraciones de personas y pregunta al autor de dónde salen. No tienes que verificarlo todo en la evaluación, pero sí estimar cuánto costará verificarlo. Un ensayo con cien afirmaciones sin fuente no es un libro casi listo.
+Un libro traducido e ilustrado no tiene un único titular. El texto original tiene el suyo, la traducción puede pertenecer al traductor o a quien la recibió por cesión, y cada ilustración puede tener un autor distinto. Una nueva edición de un clásico en dominio público puede incluir un prólogo, notas y una portada protegidos.
 
-Escribe el informe de lectura como si tuviera que leerlo quien no leyó la obra: un resumen de pocas líneas, fortalezas concretas, problemas con ejemplo, trabajo que se propone y una recomendación. Evita calificativos sin apoyo. «Irregular» no le sirve a nadie; «la segunda mitad cambia de narrador sin aviso y se pierde el hilo» sí.
+**Ejemplo.** Quieres publicar en español una novela extranjera con las ilustraciones de su edición original. Necesitas, al menos, la autorización para el texto, que puede estar en manos de la editorial de origen o de una agencia, y aparte la de las ilustraciones, que quizá no forman parte de esa autorización. La traducción será una obra nueva sobre la que habrá que pactar con quien traduzca.
 
-### Informar también lo que no se sabe
+**Contraejemplo.** Que la editorial de origen te venda los derechos de traducción no te da las ilustraciones si el ilustrador las conservó. Pregunta expresamente y pide que el contrato garantice que quien cede tiene lo que dice.
 
-Una ficha honesta tiene huecos visibles. Quizá no sabes cuántos ejemplares colocaría la distribuidora, o si la titular de una obra extranjera concederá el audio, o cuánto costará reproducir un mapa. Deja el campo y escribe «desconocido», con la persona a quien preguntarás y la fecha.
+### La garantía del autor y lo que no puede garantizar
 
-Rellenar un hueco con una cifra inventada es peor que dejarlo vacío, porque la cifra se copia a otras hojas y acaba pareciendo un hecho. Si necesitas un número para calcular, úsalo como supuesto, márcalo con un color o una etiqueta y revisa cuánto cambia la decisión si es un 30 % mayor o menor. Si no cambia nada, puedes seguir; si invierte la respuesta, consigue el dato antes de firmar.
+Los contratos suelen pedir al autor que garantice ser titular, que la obra es original y que no infringe derechos de terceros. La ley española impone al autor, en el contrato de edición, responder de la autoría y la originalidad y del ejercicio pacífico de los derechos cedidos.
 
-Esta prueba se llama **análisis de sensibilidad** y es muy sencilla: cambias un supuesto a la vez y observas el resultado. En el ensayo del estero, por ejemplo, bajar las ventas probables de 850 a 700 convierte una ganancia pequeña en una pérdida; cambiar en 10 % el costo de imprenta mueve mucho menos el resultado. Ahora sabes dónde debes gastar esfuerzo de comprobación: en la demanda más que en la imprenta.
+Una garantía no sustituye la comprobación. Si el autor no tiene un permiso, el editor que publica sigue expuesto frente al tercero, aunque después pueda reclamar al autor. Y el autor que firma una garantía amplia sin inventario asume un riesgo que quizá no ve. La matriz de titularidad sirve a ambos: permite decir con precisión sobre qué se garantiza y qué queda pendiente.
 
-### La preventa como prueba, con sus reglas
+### El editor que reescribe, el corrector que propone y el escritor fantasma
 
-La preventa puede financiar parte de la impresión y, sobre todo, mide disposición a pagar. Pero es una promesa con quien compra. Antes de abrirla hay que fijar fecha estimada de entrega, qué ocurre si el libro no sale, cómo se devuelve el dinero y qué datos se piden al comprador. Las obligaciones de venta a distancia y de protección de datos dependen de la ley aplicable y conviene revisarlas.
+La frontera entre editar y coescribir se cruza sin ruido. Un corrector que arregla concordancias, puntuación y repeticiones hace un trabajo valioso que, por lo común, no crea una obra distinta. Un editor que sugiere cambiar el orden de los capítulos propone una decisión que el autor acepta o rechaza. En cambio, alguien que redacta capítulos enteros a partir de notas del autor está produciendo expresión propia, y esa aportación puede generar derechos si no se ha pactado otra cosa.
 
-No presentes una preventa como prueba si la ofreces solo a amigos de la casa. Su valor está en que se dirige al público que luego comprará. Y no cuentes como ventas confirmadas los pedidos sin pago.
+El escritor fantasma es el caso más claro. Escribe un texto que otra persona firmará. Las dos partes saben que el crédito será del segundo, pero el derecho sobre la expresión no desaparece por el acuerdo verbal. El contrato debe prever la cesión de los derechos de explotación con el alcance necesario, la confidencialidad, el pago, qué pasa si el encargo se cancela a medias y cómo se tratará la atribución, teniendo en cuenta que en muchos países el derecho a ser reconocido no se puede entregar sin más.
+
+**Ejemplo.** Una empresaria encarga un libro de memorias a una redactora. Sin contrato, la redactora entrega seis capítulos, hay un desacuerdo y la empresaria publica cinco. La redactora puede alegar que el texto es suyo. Un documento de dos páginas habría definido propiedad, pagos por etapas y destino del material no usado.
+
+**Contraejemplo.** Un lector que envía un correo señalando una errata no adquiere nada sobre el libro, aunque la corrección sea acertada. Sugerir una idea tampoco.
+
+### Obras creadas en instituciones y con fondos
+
+Los libros que nacen en universidades, centros de investigación u organismos públicos tienen reglas propias, que dependen de la ley, de los reglamentos internos y de las condiciones de la financiación. Un investigador puede conservar los derechos de un libro y, a la vez, estar obligado por la entidad que financió su trabajo a publicar en acceso abierto. Una institución puede reclamar titularidad sobre materiales elaborados para sus cursos.
+
+No presupongas. Antes de publicar un texto nacido de un proyecto, revisa el contrato laboral, el convenio de financiación y la política de propiedad intelectual de la entidad. Si exigen una licencia abierta, verifica qué partes quedan fuera: las imágenes de terceros, por ejemplo, no suelen poder licenciarse así. La clase Copyright, copyleft y Creative Commons explica las licencias.
+
+**Ejemplo.** Un equipo universitario escribe un manual con fondos públicos que piden acceso abierto. Tres figuras provienen de una revista comercial. El manual puede publicarse con licencia abierta solo si esas figuras tienen permiso compatible o se marcan claramente como excluidas y se indica quién las tiene.
+
+### Encargos dentro de la cadena de producción
+
+Un libro moderno pasa por muchos proveedores: traducción, corrección, diseño, maquetación, índice, ilustración, audiolibro, marketing. Varios de ellos producen algo que puede estar protegido. Un índice temático elaborado con criterio, una traducción, un diseño de interiores con elementos propios, una locución, un texto de contracubierta.
+
+La práctica sana es que cada contrato de proveedor diga, con pocas palabras, qué se entrega, qué derechos se transfieren o licencian y para qué. No hace falta un documento de veinte páginas para un índice. Sí hace falta que, cuando llegue la reedición, nadie dude de si se puede reutilizar.
+
+Ten presente que la voz de quien narra un audiolibro puede tener derechos propios como intérprete, distintos de los del autor del texto y del productor de la grabación. No bastará con la autorización del autor para explotar el audio: necesitarás también la del intérprete y la del productor, según lo pactado.
+
+### La fuente de la confusión: la copia física
+
+Mucha gente cree que poseer algo es tener derechos sobre ello. Quien compra un cuadro, un manuscrito original o una fotografía impresa tiene el objeto. No adquiere por ello, en general, el derecho de reproducirlo ni de publicarlo. Una biblioteca que custodia las cartas de un escritor no las puede publicar por el mero hecho de tenerlas, y tampoco su heredero si cedió la explotación a otra persona.
+
+Distingue siempre **soporte** y **obra**. La misma pregunta vale para los archivos digitales: que un diseñador te haya entregado el archivo editable no prueba que puedas modificarlo y usarlo en otro proyecto.
+
+**Ejemplo.** Una familia encuentra en el desván las fotos de un abuelo fotógrafo. Las copias son de la familia. Los derechos sobre las imágenes podrían haberse cedido a un periódico donde trabajaba, o corresponder a varios herederos. Antes de publicar un libro con ellas, hay que averiguar esa historia.
+
+### Cómo resolver un hueco cuando ya es tarde
+
+Si descubres que falta una cesión y el libro está avanzado, no hay atajos, pero sí orden. Primero, identifica qué uso necesitas hoy y cuál puede esperar. Segundo, escribe al creador explicando con transparencia lo que ocurrió. Tercero, propone una remuneración razonable por la cesión o la licencia del alcance necesario. Cuarto, si no hay respuesta o el precio es desproporcionado, evalúa sustituir el elemento: otra portada, otra foto, otra redacción.
+
+La tentación de publicar y ver qué pasa traslada el riesgo al libro ya impreso, que es el momento más caro para corregir. La transparencia suele abrir la puerta a acuerdos que la presunción cierra.
+
+### Cómo cambia la respuesta según quién pregunta
+
+Vale la pena recorrer el mismo caso desde distintos lugares. El **autor** pregunta qué puede hacer con su texto fuera de este libro: depende de lo que cedió y con qué exclusividad. El **editor** pregunta qué puede autorizar a un tercero: solo lo que recibió con facultad para transmitirlo. El **diseñador** pregunta si puede usar la portada en su portafolio: depende del contrato y, sin contrato, de la regla local. El **traductor** pregunta si su versión puede reaparecer en otra editorial: depende de si cedió la traducción y por cuánto tiempo. El **comprador de derechos extranjero** pregunta qué le garantizan: que quien firma tiene la cadena completa.
+
+La respuesta útil nunca es «el libro es de fulano», porque el libro es un conjunto de derechos distribuidos. Acostumbra a tu equipo a preguntar por derecho y por uso.
+
+### Cuando el colaborador es menor de edad
+
+Los libros infantiles, los proyectos escolares y las antologías de concursos pueden incluir textos o dibujos de niños y adolescentes. Un menor puede ser autor, porque crear no exige edad. Lo que cambia es quién puede consentir y firmar. Las leyes fijan reglas de capacidad y representación; la española, por ejemplo, reconoce capacidad para ceder derechos de explotación a ciertos menores de más de dieciséis años que viven de forma independiente, y en lo demás intervienen quienes los representan.
+
+Para una antología escolar, pide autorización escrita a los representantes, explica el uso y la difusión, decide cómo se acreditará al menor y cuida sus datos personales. Publicar el nombre completo, el colegio y la foto junto a un cuento puede ser una exposición que la familia no quería.
+
+**Ejemplo.** Un concurso de relatos anuncia que los ganadores saldrán en un libro. Las bases deben decir qué derechos se licencian, por cuánto tiempo y quién firma por un menor. Participar en un concurso no equivale a ceder nada si las bases no lo dicen con claridad.
 
 ## Ejemplo guiado
 
-### Caso 1: tres fichas de Arrayán
+### Caso: el libro de huertos de Faro Sur
 
-Todo lo que sigue es ficticio. Supuestos comunes: la librería retiene un 35 % del precio, la distribuidora un 20 %, la regalía es el 10 % del precio de venta y la logística cuesta 0,40 um por ejemplar. Los impuestos se ignoran en el ejemplo; en la práctica habría que incluirlos según la norma local.
+Todos los hechos y textos son ficticios.
 
-**Ficha A, «Cuadernos del estero», ensayo local.** Valor: investigación propia sobre oficios del estero; necesita dos meses de edición y un mapa. Público: habitantes y visitantes; canales: librerías de la zona, ferias y web. Comparables: ensayos regionales entre 11 y 13 um. Formato: 192 páginas, tirada de 1.000, precio 12 um. Costo fijo: 3.000 um. Impresión: 2,00 um por ejemplar. La editorial recibe 12 − 4,20 − 2,40 = 5,40 um; la contribución es 5,40 − 1,20 − 0,40 = 3,80 um. Para recuperar lo gastado: (3.000 + 2.000) / 3,80 ≈ 1.316 ejemplares, más que la tirada. Sin apoyo, el libro no se sostiene.
+| Elemento | Creador | Relación | Documento | Hoy puede autorizar | Hueco |
+| --- | --- | --- | --- | --- | --- |
+| Texto principal | Camila | Autora externa | Contrato de edición | Según contrato | Traducción: revisar |
+| Capítulo conjunto | Camila y agrónomo | Colaboración | Ninguno con el agrónomo | Ambos | Acuerdo pendiente |
+| Portada | Ignacio | Encargo | Factura | Probablemente Ignacio | Cesión o licencia |
+| Esquemas | Empleada | Laboral | Contrato laboral genérico | Editorial para este libro, con dudas en otros usos | Anexo de derechos |
+| Fotos | Dos amigos | Informal | Mensajes | Los fotógrafos | Autorización escrita |
 
-Inés prueba dos cambios. Subir el precio a 15 um dejaría 6,75 recibidos y una contribución de 4,85; harían falta unos 1.031 ejemplares, todavía más de mil. Con un apoyo de 2.000 um de una fundación local, hacen falta (5.000 − 2.000) / 3,80 ≈ 790 ejemplares a 12 um. El escenario probable es 850 ventas; el prudente, 550. En el prudente, con apoyo, los ingresos son 550 × 3,80 = 2.090 um frente a 3.000 que hay que recuperar: se pierden 910 um.
+La editorial extranjera pide traducir todo. La respuesta antes de la matriz habría sido «sí, es nuestro libro». Después:
 
-**Decisión A:** sí con condiciones. Contratar solo si el apoyo se confirma por escrito antes de abril, con precio de 12 um. La pérdida del escenario prudente, unas 900 um, se acepta.
+> «Podemos licenciar la traducción del texto de la autora en los términos de nuestro contrato, una vez confirmado que la incluye. Estamos gestionando la autorización del coautor del capítulo cuatro. La portada, los esquemas y las fotos requieren permisos propios; les confirmaremos antes de fin de mes».
 
-**Ficha B, cuentos de Rafael Soto.** Valor: diez cuentos ya trabajados, con un tono reconocible; poca edición. Público: lectores de cuento y quienes compraron su libro anterior. Tirada 1.000, precio 14 um, 144 páginas. Costo fijo: 2.200 um. Impresión: 2,00 um. La editorial recibe 14 − 4,90 − 2,80 = 6,30; contribución 6,30 − 1,40 − 0,40 = 4,50. Para recuperar lo gastado: (2.200 + 2.000) / 4,50 ≈ 934 ejemplares por distribuidora.
+Es menos cómodo y mucho más fiable. Además convierte la incertidumbre en una lista de tareas con responsable.
 
-Aquí ayuda la venta directa. En presentaciones y web, la editorial cobra los 14 um, paga la regalía, la logística y alrededor de 1 um de costo de venta: contribución 11,20 um. Escenario probable: 750 por librerías y 100 directos. Ingresos: 750 × 4,50 = 3.375 y 100 × 11,20 = 1.120, total 4.495, sobre 4.200 de costo: gana 295 um. Prudente: 500 y 60: 2.250 + 672 = 2.922; pierde 1.278 um.
+### Caso 2: la cláusula de encargo
 
-**Decisión B:** sí, con tirada de 1.000 y compromiso del autor de participar en tres presentaciones, pactado por escrito y sin obligarlo a vender. Revisar a los seis meses para decidir la reimpresión.
+Antes, el correo de encargo decía: «Ignacio, haznos la portada, te pagamos a la entrega». Después, la editorial propone, como texto ficticio y no como modelo:
 
-**Ficha C, traducción de novela corta.** Valor: obra notable sin edición en la lengua; exige traducción y corrección cuidadas. Derechos: hay que pedirlos a la titular. Tirada 800, precio 15 um. Costos fijos: traducción 2.500 um y el resto 2.200, total 4.700. Impresión: 2,15 um por ejemplar, total 1.720. La editorial recibe 6,75; regalía 1,50; contribución 4,85. Para recuperar lo gastado: (4.700 + 1.720) / 4,85 ≈ 1.324 ejemplares, muy por encima de 800. Incluso con un apoyo de 2.500 um haría falta vender unos 808, más que la tirada.
+> «El diseñador cede a la editorial, en exclusiva, para el mundo y por diez años, los derechos de reproducción, distribución y comunicación pública de la ilustración de portada en cualquier edición y formato de la obra y en su promoción. Conserva la autoría, figurará en créditos y puede mostrarla en su portafolio tras la publicación. El uso en objetos distintos del libro requerirá acuerdo separado».
 
-**Decisión C:** falta información. Postular a un fondo de traducción y preguntar a la titular por las condiciones. Con un apoyo de 3.500 um, el umbral sería de unos 602 ejemplares. Se contrata solo si se consigue; fecha límite para decidir, 30 de junio.
-
-### Caso 2: cambiar de opinión con datos
-
-Dos meses después, la fundación ofrece 1.200 um en lugar de 2.000 para el ensayo. La ficha A ya decía que el apoyo era condición. Inés calcula: (5.000 − 1.200) / 3,80 = 1.000 ejemplares, es decir, toda la tirada. Con el escenario probable de 850 se perdería. Propone una preventa de cien ejemplares directos a 12 um: cada uno aporta 12 − 1,20 − 0,40 − 1,00 = 9,40 um, unas 940 um en total. Sumando 1.200 y 940, la distancia se acorta: quedan 2.860 um por recuperar, que son unos 753 ejemplares por librerías, además de los cien. El total de ventas necesarias es 853, cerca del probable. Inés decide seguir solo si la preventa llega a cien antes de enviar a imprenta. Ahora la condición está escrita antes de conocer el resultado.
-
-### Caso 3: una ficha que dice no
-
-Llega una novela histórica de 480 páginas con ilustraciones. La lectura es favorable: trama sólida, ambientación cuidada. Pero la línea de narrativa breve de la casa no la admite, las ilustraciones son de un tercero cuyo permiso está por confirmar y el costo fijo estimado sube a 6.000 um entre edición, corrección y diseño. Con una tirada de 800 a 4,50 um, el gasto total es 9.600 um. A un precio de 20 um, la editorial recibiría 9 um, pagaría 2 de regalía y 0,50 de logística, y la contribución sería de 6,50: harían falta unos 1.477 ejemplares, casi el doble de la tirada.
-
-Inés no necesita un análisis más fino para decidir. Falla la cara editorial, porque no encaja en las colecciones, y la económica, porque ni el escenario optimista alcanza. Escribe en la ficha «no», con las dos razones, la fecha y la respuesta que enviará a la autora, donde dice con claridad que la casa no publica ese formato y menciona, sin comprometer nada, que otras editoriales sí publican novela larga ilustrada. Guarda la ficha: si algún día abre una colección nueva, sabrá por qué la descartó y podrá reabrir la conversación con honestidad.
+El texto define alcance, plazo, territorio, exclusividad, crédito y portafolio, y deja fuera lo que no se necesita. Su validez concreta depende de la ley aplicable.
 
 ## Práctica
 
-### Taller: tres fichas
+### Taller: la matriz de titularidad
 
-**Materiales.** Tu `plan-editorial.md`, tres obras candidatas (reales como referencia o imaginadas), precios observables de libros parecidos en librerías o catálogos, y una hoja de cálculo.
+**Materiales.** Los materiales de tu libro real o simulado, correos, facturas y contratos, una hoja de cálculo y la norma de tu país.
 
-**Tiempo.** Unos 120 minutos.
+**Tiempo.** Unos 90 minutos.
 
-1. **Plantilla (10 min).** Crea los campos: título, función, valor, público y canal, comparables, formato y precio, costos, escenarios, riesgos, decisión.
-2. **Valor (20 min).** Para cada obra, dos frases de fortaleza y dos de trabajo pendiente.
-3. **Público y comparables (30 min).** Describe compradores y anota tres comparables con lo observable y fecha de observación.
-4. **Cuentas (30 min).** Calcula contribución por ejemplar y cuánto hay que vender para recuperar el costo.
-5. **Escenarios (20 min).** Prudente, probable y optimista por canal, con el origen de cada cifra.
-6. **Decisión (10 min).** Respuesta, condiciones, plazo y qué te haría cambiar.
+1. **Lista de elementos (15 min).** Texto, portada, interior, ilustraciones, fotos, mapas, tipografías, prólogo, traducción y citas extensas.
+2. **Creador y relación (15 min).** Para cada uno, quién lo hizo y con qué vínculo.
+3. **Documentos (20 min).** Adjunta el respaldo o escribe «sin documento».
+4. **Regla por defecto (15 min).** Busca en la norma qué pasa sin pacto y cita el artículo.
+5. **Autoridad actual (10 min).** Escribe quién puede autorizar hoy cada uso.
+6. **Huecos y plan (15 min).** Responsable, fecha y alternativa si no se consigue.
 
-**Entregables.** `viabilidad.md` con las tres fichas y `supuestos.csv` con título, supuesto, valor, origen y fecha.
-
-### Revisión de abogado del diablo
-
-Entrega una ficha a otra persona y pídele que busque el supuesto que, si fallara, convertiría el sí en no. Si no lo encuentra en cinco minutos, tu ficha oculta algo; si lo encuentra, decide cómo comprobarlo.
+**Entregables.** `matriz-titularidad.md` y `plan-huecos.md`.
 
 ## Ejercicios
 
-### 1. Gusto o juicio
+### 1. Clasifica la obra
 
-Reescribe tres frases de gusto como juicios revisables: «me atrapó», «es flojo», «tiene una voz».
+Indica si es colaboración, colectiva, compuesta o independiente: (a) un diccionario coordinado por una institución; (b) una novela escrita a cuatro manos; (c) una traducción; (d) una antología de cuentos firmados.
 
-**Criterio:** cada juicio cita un rasgo observable del texto. **Pista:** pregunta en qué página se ve.
+**Criterio:** justifica con un hecho. **Solución:** (a) colectiva; (b) colaboración; (c) obra derivada que se apoya en otra; (d) obras independientes con una compilación.
 
-### 2. Público imposible
+### 2. Pago y derechos
 
-Alguien propone un libro «para todos los amantes de la naturaleza». Conviértelo en un público operable.
+Explica en cinco líneas a un colega por qué pagar un encargo no es comprar los derechos.
 
-**Criterio:** grupo, motivo, forma de enterarse y lugar de compra. **Pista:** si no puedes nombrar el lugar de compra, estás describiendo interés, no mercado.
+**Criterio:** incluye un ejemplo y el papel del escrito. **Pista:** separa servicio, ejemplar y derecho.
 
-### 3. La venta total no basta
+### 3. Contrato de encargo
 
-Un libro tiene costo fijo de 4.000 um, tirada de 600 a 3 um por ejemplar y contribución de 6 um. ¿Recupera su costo si vende todo?
+Redacta una cláusula para una ilustración interior.
 
-**Criterio:** muestra la cuenta. **Solución comentada:** gasto total 4.000 + 1.800 = 5.800; 600 × 6 = 3.600. No. Harían falta unos 967 ejemplares, más que la tirada.
+**Criterio:** uso, formato, territorio, plazo, exclusividad, pago y crédito. **Pista:** pregunta qué usos no quieres todavía.
 
-### 4. Condiciones con fecha
+### 4. Cadena de título
 
-Convierte «lo publicamos si hay apoyo» en una decisión completa.
+Inventa una obra que cambió de manos tres veces y dibuja los documentos necesarios.
 
-**Criterio:** monto mínimo, fecha, quién confirma y qué pasa si no llega. **Pista:** define qué significa «confirmado».
+**Criterio:** cada eslabón identifica parte, acto y fecha. **Pista:** añade una herencia.
 
-### 5. Comparables honestos
+### 5. Coautoría
 
-Elige tres comparables y anota solo lo observable.
+Redacta un acuerdo breve entre coautores sobre decisiones y abandono.
 
-**Criterio:** ninguna cifra de ventas sin fuente; diferencias con tu obra explícitas. **Pista:** presentación, extensión, año y precio son observables; el éxito no siempre.
+**Criterio:** dice quién decide, cómo se reparte y qué pasa si uno se retira. **Pista:** prevé desacuerdo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Ventas estimadas siempre cómodas | Se parte de la cifra que hace cuadrar | Sumar canales y mirar el escenario prudente |
-| «Se venderá porque es bueno» | Se confunde valor con mercado | Separar juicio editorial y camino al comprador |
-| Comparables de grandes éxitos | Sesgo de confirmación | Elegir casas y públicos parecidos |
-| Ficha sin decisión | Se teme cerrar la puerta | Respuesta, plazo y responsable obligatorios |
-| Se olvidan las devoluciones | Se cuenta lo enviado como vendido | Restar un porcentaje supuesto y provisionarlo |
-| Condición que se relaja | Apego por el proyecto | Escribir antes el umbral y respetarlo |
+| «Lo pagué, es mío» | Confundir pago con cesión | Pactar cesión o licencia por escrito |
+| Portada reutilizada en otro formato sin permiso | Alcance no definido | Enumerar usos y formatos |
+| Un coautor autoriza solo | Desconocer reglas de colaboración | Consentimiento de todos o poder escrito |
+| Llamar colectiva a una antología | Confundir compilación con fusión | Revisar identidad de cada aportación |
+| Fotos de amigos sin papel | Confianza informal | Hoja de autorización breve |
+| Usar «work made for hire» donde no aplica | Copiar contratos de otro país | Añadir cesión expresa y revisar ley |
 
-El error más caro es el primero. La cifra que hace cuadrar es cómoda porque nadie quiere descartar un libro que le gusta. Una señal de alarma es que el escenario «probable» coincida exactamente con lo que hace falta para no perder.
+El primero causa la mayoría de los problemas y se evita con la simple costumbre de no empezar sin escrito. El quinto parece menor y es el que más a menudo bloquea una traducción años después.
 
 ## Autoevaluación
 
-**1. ¿Qué cuatro caras tiene la viabilidad?**
+**1. ¿Puede una empresa ser autora?**
 
 <details><summary>Respuesta</summary>
 
-Editorial, comercial, económica y operativa. Un fallo en una no se compensa sin decirlo.
+En los sistemas continentales, en general no: el autor es persona natural, aunque la empresa puede ser titular. En Estados Unidos, en la obra hecha por encargo, se considera autor a quien emplea o encarga, según las condiciones legales.
 
 </details>
 
-**2. ¿Por qué un libro puede venderse por completo y no recuperar su costo?**
+**2. ¿Qué decide que una obra sea colectiva?**
 
 <details><summary>Respuesta</summary>
 
-Porque la contribución de toda la tirada puede ser menor que el costo fijo más la impresión. Entonces hay que cambiar precio, costos, tirada, canal o conseguir apoyo.
+Que alguien la coordine y publique bajo su nombre y que las aportaciones se fundan de modo que no se pueda atribuir a cada uno un derecho sobre el conjunto.
 
 </details>
 
-**3. ¿Qué diferencia hay entre interés y compra?**
+**3. ¿Qué transfiere pagar una portada sin contrato?**
 
 <details><summary>Respuesta</summary>
 
-El interés es disposición declarada; la compra es dinero entregado a un precio concreto. Una preventa mide lo segundo.
+En muchos países, no los derechos de explotación; como mucho una autorización limitada para el uso previsto, difícil de delimitar.
 
 </details>
 
-**4. ¿Cómo usas un comparable sin inventar sus ventas?**
+**4. ¿Qué es la cadena de título?**
 
 <details><summary>Respuesta</summary>
 
-Anotas precio, formato, extensión, fecha y presencia observable, y marcas como opinión lo que te cuenten sobre su éxito.
+La secuencia documentada de transferencias desde el creador hasta quien hoy autoriza. Un eslabón perdido deja la autorización en duda.
 
 </details>
 
-**5. ¿Qué escenario pesa más en la decisión y por qué?**
+**5. ¿Puede el coautor explotar su parte solo?**
 
 <details><summary>Respuesta</summary>
 
-El prudente, porque muestra cuánto se puede perder y si la casa puede soportarlo.
+Depende de la ley; en España puede explotar su aportación separadamente si no perjudica la obra común, salvo pacto en contrario.
 
 </details>
 
-**6. ¿Qué debe tener un «sí con condiciones»?**
+**6. ¿Los dibujos de una empleada son siempre de la empresa?**
 
 <details><summary>Respuesta</summary>
 
-La condición medible, el plazo, el responsable de verificarla y qué ocurre si no se cumple.
+No. Depende del ámbito de sus funciones, del pacto y de la ley. Lo hecho fuera del trabajo y de su actividad no se presume de la empresa.
 
 </details>
 
-**7. ¿Para qué sirve la revisión posterior?**
+**7. ¿Qué haces si el titular no aparece?**
 
 <details><summary>Respuesta</summary>
 
-Para descubrir errores sistemáticos de estimación y corregir los supuestos de las fichas siguientes, no para buscar culpables.
-
-</details>
-
-**8. ¿Cuándo conviene pedir información en vez de decidir?**
-
-<details><summary>Respuesta</summary>
-
-Cuando falta un dato que puede obtenerse en un plazo razonable y que cambiaría la respuesta, como la condición de unos derechos o la resolución de un fondo.
+No asumir que es libre. Documentar la búsqueda, ver si la ley prevé un régimen y valorar sustituir el material.
 
 </details>
 
@@ -345,76 +381,70 @@ Cuando falta un dato que puede obtenerse en un plazo razonable y que cambiaría 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Viabilidad | viability | Posibilidad razonada de publicar cumpliendo su función con un riesgo asumible. |
-| Ficha de viabilidad | title assessment sheet | Documento con información, supuestos y decisión sobre un título. |
-| Comparable | comp title | Libro parecido que sirve para situar el propio. |
-| Escenario | scenario | Versión coherente de supuestos para calcular un resultado. |
-| Contribución | contribution | Lo que deja cada venta para cubrir costos fijos e impresión. |
-| Preventa | presale | Venta antes de publicar, con pago del comprador. |
-| Permiso | permission | Autorización para reproducir un material ajeno. |
-| Revisión posterior | post-publication review | Comparación entre lo previsto y lo ocurrido. |
+| Titular originario | original owner | Quien adquiere el derecho al nacer la obra. |
+| Titular derivado | subsequent owner | Quien lo recibe después por cesión, herencia u otra vía. |
+| Obra en colaboración | joint work | Creada por varios autores como una unidad. |
+| Obra colectiva | collective work | Coordinada y publicada por alguien, con aportaciones fundidas. |
+| Obra por encargo | commissioned work | Creada a pedido; su titularidad depende de ley y contrato. |
+| Obra hecha por encargo | work made for hire | Figura de Estados Unidos que atribuye la autoría legal al empleador o comitente. |
+| Cadena de título | chain of title | Documentos que enlazan al creador con el titular actual. |
+| Obra huérfana | orphan work | Protegida, pero con titular no identificado o no localizable. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `viabilidad.md`: fichas completas de tres títulos, con decisión y supuestos de ventas justificados.
+El artefacto es `matriz-titularidad.md`, la matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos.
 
 Lista de verificación:
 
-- Cada ficha tiene juicio de valor y trabajo pendiente.
-- El público incluye canal de acceso.
-- Los comparables registran solo lo observable y la fecha.
-- Hay tres escenarios por canal con origen de cada cifra.
-- Se calcula contribución y ventas necesarias.
-- La decisión incluye condición, plazo o criterio de revisión.
+- Cada elemento tiene creador, relación, documento, autoridad actual y hueco.
+- Las obras con varios autores dicen qué tipo de obra son y por qué.
+- Los encargos indican si hay cesión, licencia o nada.
+- Se cita la regla por defecto con artículo y fecha.
+- Los huecos tienen responsable y plazo.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Supuestos | Cifras sin razón | Origen de cada cifra | Plan para comprobar los críticos |
-| Escenarios | Uno solo | Tres por canal | Muestra qué cambia la decisión |
-| Decisión | Ambigua | Clara con plazo | Umbral fijado antes de tener el dato |
+| Completitud | Faltan elementos | Todos los visibles | Incluye tipografías y datos de terceros |
+| Respaldo | «Creemos que» | Documento o «sin documento» | Cadena reconstruida |
+| Plan | Sin acciones | Acciones con fecha | Con alternativa si falla |
 
 ## Límites
 
-La ficha usa cuentas simplificadas. Los costos detallados, el precio, los márgenes y el punto de equilibrio se estudian en Costos de producción de un libro, Precio de venta y márgenes y Punto de equilibrio y tirada. No incluye impuestos ni el valor del tiempo del dinero, y los contratos y permisos dependen de la ley aplicable: no es asesoría legal.
+No cubre derechos conexos, software en profundidad, ni reglas de gestión colectiva de cuotas. La titularidad en colaboración, encargo y empleo es un terreno donde las leyes difieren mucho y donde los tribunales interpretan con matices. Un contrato mal redactado puede tener efectos distintos de los que sus firmantes esperaban.
 
-Las cifras, porcentajes de librería y distribución y precios del ejemplo son inventados. Los acuerdos reales varían y deben verificarse con cada socio. La investigación de mercado formal, con encuestas o paneles, tiene métodos propios que no se tratan aquí.
+Si usas inteligencia artificial para redactar cláusulas, revisa cada una contra la ley aplicable y declara el uso; puede mezclar figuras de países distintos, como la estadounidense de obra hecha por encargo, con las continentales. Sobre ética: acordar con claridad es también respetar el trabajo ajeno. Sobre derechos: en tus ejemplos usa nombres ficticios y no reproduzcas contratos ajenos confidenciales.
 
-Sobre ética: no prometas a un autor lo que la ficha condiciona, y explica las condiciones con honestidad. No uses manuscritos ajenos para otros fines ni compartas su contenido sin permiso; esto incluye subirlos a herramientas de inteligencia artificial de terceros, que pueden conservarlos. Si usas IA para resumir o estimar, declara su uso y no tomes sus cifras como datos.
+Nada de esto es asesoría legal.
 
-Sobre accesibilidad: si prevés una edición digital accesible o en audio, inclúyela en costos y escenarios desde la ficha, porque añadirla después suele costar más.
+### ¿Un correo basta para ceder derechos?
 
-### ¿Debo evaluar igual un libro de encargo?
+Depende de la ley. Muchas exigen forma escrita y algunas requisitos más estrictos; la chilena, por ejemplo, pide instrumento público o privado autorizado ante notario para las transferencias y su inscripción. Un correo ayuda a probar lo acordado, pero no des por hecho que cumple la formalidad.
 
-No del todo. Ahí pesan el precio pactado frente al trabajo, el alcance, los plazos de validación y el riesgo de cobro. El valor y la reputación siguen contando.
+### ¿Qué hago con un colaborador que ya no responde?
 
-### ¿Qué hago si el autor insiste en una tirada mayor?
-
-Muéstrale la cuenta, no solo la negativa. Con la ficha delante puede ver cuánto costaría cada tirada, cuántos ejemplares habría que vender para recuperarla y qué pasa con los que sobren. Si el autor quiere asumir parte del costo, eso cambia el modelo del proyecto y debe pactarse por escrito, diciendo de quién serán los ejemplares y los derechos. Una tirada grande no es un gesto de confianza en la obra: es una apuesta con dinero, y quien la paga debe saberlo.
-
-### ¿Cada cuánto se actualiza una ficha?
-
-Cuando cambia un supuesto importante: un precio de imprenta, un apoyo que se concede o se niega, una fecha, una respuesta de la titular de derechos. No hace falta reescribirla entera. Basta con anotar la fecha del cambio, el valor anterior, el nuevo y si la decisión se mantiene. Así queda una historia del proyecto que ayuda a entender después por qué se hizo lo que se hizo, incluso si las personas que decidieron ya no están en la casa.
+Documenta los intentos, revisa qué uso quedó autorizado por los hechos y, si la duda es grave, sustituye el material o consulta a un profesional.
 
 ## Fuentes
 
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: cómo se valoran títulos combinando criterio editorial y expectativas de venta (sugerida, no consultada en esta versión).
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la economía de la decisión de publicar (sugerida, no consultada en esta versión).
-- Daniel Kahneman, *Pensar rápido, pensar despacio*, Debate. Qué respalda: la descripción de sesgos de optimismo y confirmación (sugerida, no consultada en esta versión).
-- Organización Mundial de la Propiedad Intelectual, página del Convenio de Berna, https://www.wipo.int/treaties/en/ip/berne/. Qué respalda: que las obras, incluidas las que se traducen, cuentan con protección internacional y requieren autorización según la ley aplicable (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336, artículos 7, 8, 24 y 73, texto en WIPO Lex. Qué respalda: titularidad originaria y secundaria, presunción de autoría, reglas para antologías y encargos, registro de transferencias (oficial, consultada el 2026-12-26).
+- España, Real Decreto Legislativo 1/1996, artículos 7, 8, 9, 49, 51 y 65. Qué respalda: obras en colaboración, colectivas y compuestas, transmisión, relación laboral y obligaciones del autor (oficial, consultada el 2026-12-26).
+- Estados Unidos, Copyright Law, título 17, sección 101. Qué respalda: la definición de obra hecha por encargo (oficial, consultada el 2026-12-26).
+- U.S. Copyright Office, Circular 30, sobre obras hechas por encargo. Qué respalda: explicación administrativa de la figura (sugerida, no consultada en esta versión).
+- OMPI, materiales sobre titularidad y gestión de derechos en la edición. Qué respalda: buenas prácticas de cadena de título (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase toma las candidatas de Plan editorial y de catálogo y las somete a prueba. Se apoya en Modelo de negocio editorial para saber cuánto riesgo cabe. Las condiciones de autor y derechos se relacionan con Autor profesional y negocio, y los comparables y canales con la distribución y las ventas de un bloque posterior.
+Esta matriz es la base de Permisos de imágenes, textos y música y de Proyecto: matriz de derechos de un título. Las cláusulas de alcance se estudian en Contrato de edición: cláusulas.
 
-El siguiente paso es Costos de producción de un libro. Hasta ahora usaste costos redondos; ahora los desarmarás en fijos y variables, buscarás de dónde salen y verás cómo cambia el costo por ejemplar con la tirada. Lleva tus tres fichas: actualizarás sus cifras.
+El siguiente paso es Plazos de protección y dominio público. Sabes quién tiene los derechos; ahora necesitas saber cuánto duran. Añade a tu matriz una columna llamada «fecha relevante», con la muerte del autor o la primera publicación cuando la conozcas.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.02](../../37/02/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.04 →](../../37/04/README.md)**
+**[← Clase 37.02](../../37/02/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.04 →](../../37/04/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

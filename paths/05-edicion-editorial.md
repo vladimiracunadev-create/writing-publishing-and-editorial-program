@@ -15,9 +15,9 @@ adquisiciones, desarrollo, línea, colección, contrato, producción, catálogo
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
 - [Parte 20 · Construcción integral de un libro](../partes/20-construccion-integral-de-un-libro.md) · clases 20.01–20.23
 - [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · clases 21.01–21.28
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · clases 37.01–37.24
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) · clases 36.01–36.22
-- [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) · clases 27.01–27.22
+- [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) · clases 38.01–38.24
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) · clases 37.01–37.22
+- [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) · clases 28.01–28.22
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -96,28 +96,28 @@ Seis etapas que replican el ciclo del editor: leer, editar, construir el objeto,
 **Evidencia al cerrar la etapa:** Plan de colección editorial (proyecto 21.28) con líneas, criterios de selección y calendario.
 
 ### Etapa 5 — Contratos, derechos y regalías
-**Partes:** [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
+**Partes:** [Parte 21 · Editorial tradicional y cargos](../partes/21-editorial-tradicional-y-cargos.md) · [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md) — 8 clases del itinerario (≈ 16 h).
 - [21.22 · Contrato de edición](../classes/21/22/README.md)
 - [21.23 · Anticipos, regalías y liquidaciones](../classes/21/23/README.md)
 - [21.25 · Edición de colecciones y series](../classes/21/25/README.md)
 - [21.26 · Edición de coediciones](../classes/21/26/README.md)
-- [36.01 · Derecho de autor: principios](../classes/36/01/README.md)
-- [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-- [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
-- [36.07 · Cesión, licencia y reversión de derechos](../classes/36/07/README.md)
+- [37.01 · Derecho de autor: principios](../classes/37/01/README.md)
+- [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+- [37.06 · Contrato de edición: cláusulas](../classes/37/06/README.md)
+- [37.07 · Cesión, licencia y reversión de derechos](../classes/37/07/README.md)
 
 **Evidencia al cerrar la etapa:** Matriz de derechos de un título y resumen comentado de un contrato de edición modelo.
 
 ### Etapa 6 — Economía y metadatos del título
-**Partes:** [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) · [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md) — 8 clases del itinerario (≈ 16 h).
-- [37.03 · Selección de títulos y análisis de viabilidad](../classes/37/03/README.md)
-- [37.04 · Costos de producción de un libro](../classes/37/04/README.md)
-- [37.05 · Precio de venta y márgenes](../classes/37/05/README.md)
-- [37.06 · Punto de equilibrio y tirada](../classes/37/06/README.md)
-- [27.01 · Qué son los metadatos y por qué importan](../classes/27/01/README.md)
-- [27.02 · ISBN: estructura, asignación y errores](../classes/27/02/README.md)
-- [27.06 · ONIX para libros](../classes/27/06/README.md)
-- [27.15 · Calidad de metadatos y auditoría](../classes/27/15/README.md)
+**Partes:** [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) · [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md) — 8 clases del itinerario (≈ 16 h).
+- [38.03 · Selección de títulos y análisis de viabilidad](../classes/38/03/README.md)
+- [38.04 · Costos de producción de un libro](../classes/38/04/README.md)
+- [38.05 · Precio de venta y márgenes](../classes/38/05/README.md)
+- [38.06 · Punto de equilibrio y tirada](../classes/38/06/README.md)
+- [28.01 · Qué son los metadatos y por qué importan](../classes/28/01/README.md)
+- [28.02 · ISBN: estructura, asignación y errores](../classes/28/02/README.md)
+- [28.06 · ONIX para libros](../classes/28/06/README.md)
+- [28.15 · Calidad de metadatos y auditoría](../classes/28/15/README.md)
 
 **Evidencia al cerrar la etapa:** Análisis de viabilidad de un título (costos, precio, punto de equilibrio) y ficha de metadatos auditada.
 

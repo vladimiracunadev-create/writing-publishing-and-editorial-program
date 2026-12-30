@@ -11,4 +11,4 @@
 | **Queer** | Queer | Término antes insultante, reapropiado, que designa identidades y enfoques que cuestionan las categorías fijas | [14.25](../../classes/14/25/README.md) |
 | **Queísmo** | — | Supresión indebida de una preposición ante «que» | [03.19](../../classes/03/19/README.md) · [19.05](../../classes/19/05/README.md) |
 | **Quiasmo** | chiasmus | Disposición en espejo de elementos | [15.06](../../classes/15/06/README.md) |
-| **Quipu** | khipu | Conjunto de cordones anudados para registrar información en los Andes. | [41.09](../../classes/41/09/README.md) |
+| **Quipu** | khipu | Conjunto de cordones anudados para registrar información en los Andes. | [42.09](../../classes/42/09/README.md) |

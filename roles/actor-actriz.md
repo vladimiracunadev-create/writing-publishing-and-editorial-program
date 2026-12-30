@@ -82,24 +82,24 @@ El rol importa también por su dimensión ética y laboral: contratos, seguridad
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 46 · Escena, pantalla y producción de obras](../classes/46/01/README.md)** (clases 46.01–46.28)
-  - [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md)
-  - [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md)
-  - [46.05 · Actuación para cámara](../classes/46/05/README.md)
-  - [46.06 · Actuación de voz y doblaje](../classes/46/06/README.md)
-  - [46.08 · Casting y audiciones](../classes/46/08/README.md)
-  - [46.17 · Contratos de actores, directores y equipo técnico](../classes/46/17/README.md)
-  - [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md)
+- **[Parte 47 · Escena, pantalla y producción de obras](../classes/47/01/README.md)** (clases 47.01–47.28)
+  - [47.01 · Del texto a la puesta en escena](../classes/47/01/README.md)
+  - [47.04 · Actuación para teatro: voz, cuerpo y texto](../classes/47/04/README.md)
+  - [47.05 · Actuación para cámara](../classes/47/05/README.md)
+  - [47.06 · Actuación de voz y doblaje](../classes/47/06/README.md)
+  - [47.08 · Casting y audiciones](../classes/47/08/README.md)
+  - [47.17 · Contratos de actores, directores y equipo técnico](../classes/47/17/README.md)
+  - [47.27 · Ética en el set y la sala de ensayo](../classes/47/27/README.md)
 - **[Parte 18 · Oratoria y entrevista](../classes/18/01/README.md)** (clases 18.01–18.18)
   - [18.02 · Voz, respiración y dicción](../classes/18/02/README.md)
   - [18.07 · Hablar ante cámara y micrófono](../classes/18/07/README.md)
   - [18.08 · Gestión del nervio escénico](../classes/18/08/README.md)
   - [18.10 · Storytelling oral](../classes/18/10/README.md)
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)** (clases 45.01–45.24)
-  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
-  - [45.06 · Personaje y casting en el guion](../classes/45/06/README.md)
-  - [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md)
-  - [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md)
+- **[Parte 46 · Guion, dramaturgia y escritura audiovisual](../classes/46/01/README.md)** (clases 46.01–46.24)
+  - [46.05 · Diálogo cinematográfico y subtexto](../classes/46/05/README.md)
+  - [46.06 · Personaje y casting en el guion](../classes/46/06/README.md)
+  - [46.14 · Dramaturgia teatral: estructura y espacio](../classes/46/14/README.md)
+  - [46.16 · Guion radiofónico y audiodrama](../classes/46/16/README.md)
 
 ## 📈 Progresión de carrera
 

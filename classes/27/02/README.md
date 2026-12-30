@@ -1,362 +1,465 @@
 <div align="center">
 
-# 📗 Clase 27.02 — ISBN: estructura, asignación y errores
+# 📗 Clase 27.02 — EPUB: estructura y paquete
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 2 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 2 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.01](../../27/01/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.03 →](../../27/03/README.md)**
+**[← Clase 27.01](../../27/01/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.03 →](../../27/03/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-En la clase anterior armaste un inventario de metadatos y viste que casi todo se cuelga de un identificador. También sabes, por el bloque de producción, que un mismo libro puede salir en tapa dura, en tapa blanda, como archivo electrónico o como audiolibro, y que cada uno es un producto que se fabrica, se precia y se vende por separado.
+En Del libro físico al libro digital viste desde fuera que un EPUB describe qué es cada cosa y deja que el programa componga. Ahora vas a abrirlo. Traes de la parte 25 un primer contacto con Sigil y con HTML y CSS para EPUB; no necesitas saber programar, pero sí leer con paciencia unas líneas con etiquetas entre corchetes angulares. Si un nombre te asusta, recuerda que casi todos describen algo que ya conoces: una lista de archivos, un orden, una ficha del libro.
 
-El caso que seguiremos es inventado. Ediciones Tres Orillas, la pequeña editorial de Julia Sandoval, va a publicar un ensayo de Rodrigo Ferrán titulado *Los mapas que mienten*. Saldrá en tapa blanda, en EPUB y en PDF. Seis meses después habrá una reimpresión con correcciones de erratas; un año después, una edición revisada con dos capítulos nuevos; y alguien propone además una versión en tapa dura para una campaña escolar. Julia tiene un bloque de números comprado a la agencia de su país y una duda: ¿cuántos necesita y cuándo?
+El caso es inventado. Lucía Ferrer, editora, recibe el EPUB de un libro de viajes titulado *Cuadernos del río*, de la autora ficticia Elena Soto. El índice anuncia siete capítulos, pero al pasar las pantallas se salta del tercero al quinto. El archivo del cuarto capítulo existe: alguien lo vio en la carpeta. La pregunta es dónde se perdió.
 
-Al terminar habrás producido una hoja `isbn-por-formato.md` o `.csv` con el ISBN de cada formato de un título, con la verificación del dígito de control hecha a mano y con la decisión razonada sobre si cada cambio posterior exige un número nuevo.
+Vas a producir un archivo llamado `anatomia-epub.md` con un diagrama anotado de un EPUB real: contenedor, manifiesto, spine y navegación, con una frase por pieza que explique qué hace y qué pasaría si faltara. Trabaja siempre sobre una copia del libro.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué identifica un ISBN y qué no identifica.
-2. Reconocer las cinco partes de un ISBN de trece dígitos y entender para qué sirve cada una.
-3. Calcular el dígito de control y detectar un número mal transcrito.
-4. Convertir un ISBN de diez dígitos a la forma de trece y explicar el límite de esa conversión.
-5. Decidir, con criterios, si un cambio en un libro requiere un ISBN nuevo.
-6. Identificar errores de asignación habituales y proponer la corrección menos dañina.
-7. Registrar la relación entre los distintos productos de una misma obra.
+1. Abrir un EPUB como archivo comprimido y reconocer sus carpetas y archivos principales.
+2. Explicar qué hacen `mimetype`, `container.xml` y el documento del paquete.
+3. Leer los metadatos, el manifiesto y el spine y relacionarlos entre sí mediante sus identificadores.
+4. Distinguir un documento de contenido, una hoja de estilo y el documento de navegación.
+5. Diagnosticar por qué un capítulo no aparece o no se puede alcanzar.
+6. Volver a empaquetar un EPUB sin romper las reglas básicas del contenedor.
 
 ## Por qué importa
 
-El ISBN es la llave con la que el comercio pide, factura, repone y devuelve libros, y la que muchas bibliotecas y catálogos usan para encontrar un registro existente. Si dos productos comparten número, el sistema no puede distinguirlos: alguien pedirá la tapa dura y recibirá la blanda, o un informe de ventas sumará dos cosas que se venden a precios distintos. Si un mismo producto tiene dos números, se divide su historial y la librería puede no ver existencias.
+Las herramientas de producción ocultan la estructura, y eso es cómodo hasta que algo falla. Cuando una tienda rechaza un archivo, cuando un capítulo desaparece o cuando la portada no se muestra, quien solo sabe pulsar «exportar» queda sin recursos. Quien sabe qué hay dentro puede localizar la pieza que falta en pocos minutos, o al menos describir el fallo con precisión a quien lo arregla.
 
-El error no se arregla borrando una casilla. Un ISBN que ya circuló queda asociado al producto en bases de datos ajenas, y reutilizarlo para otra cosa mezcla registros durante mucho tiempo. Por eso la decisión conviene tomarla antes de publicar.
+También importa para revisar el trabajo ajeno. Una editorial puede encargar la conversión a un proveedor. Abrir el archivo entregado y comprobar que el idioma está declarado, que el orden de lectura es el correcto y que no sobran restos de la maqueta es una forma de recibir el trabajo con criterio.
+
+Y hay una razón de conservación. Un EPUB bien armado es un conjunto de formatos abiertos: texto, estilos e imágenes legibles sin un programa único. Eso facilita reutilizar el contenido años después.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Estructura | Prefijo, grupo, titular, publicación y control | Permite entender de dónde sale un número y qué no dice |
-| Dígito de control | Suma ponderada de los doce primeros | Detecta buena parte de las transcripciones erróneas |
-| Asignación | Cada producto distinto recibe su propio número | Evita confusiones de pedido, precio y formato |
-| Cambios | Se evalúa si el producto es intercambiable | Decide cuándo una revisión es otra edición |
-| Registro | Se anota la relación entre los números | Permite agrupar las ventas y los catálogos por obra |
+| Contenedor | Un comprimido con archivos en lugares acordados | Permite que cualquier programa sepa por dónde empezar |
+| Documento del paquete | Ficha, lista de recursos y orden | Es el plano del libro |
+| Manifiesto | Declara cada recurso con su tipo | Lo no declarado no forma parte del libro |
+| Spine | Ordena los documentos de lectura | Decide qué se lee y en qué secuencia |
+| Navegación | Enlaces a las partes del libro | Permite saltar y orientarse |
 
 ## La idea, paso a paso
 
-### Qué identifica un ISBN
+### Un EPUB es un archivo comprimido con reglas
 
-ISBN son las siglas de *International Standard Book Number*. Es un identificador de **producto editorial**: una edición y un formato concretos publicados por un titular determinado. Desde 2007 tiene trece dígitos. La norma internacional que lo define es la ISO 2108, y la gestión se apoya en una agencia internacional y en agencias nacionales o regionales que asignan bloques de números.
+Un **EPUB** es, físicamente, un archivo ZIP cuyo nombre termina en `.epub`. Si haces una copia, cambias la extensión a `.zip` y la descomprimes, verás carpetas y archivos corrientes. No todo ZIP es un EPUB: la especificación pide ciertos archivos en ciertos lugares.
 
-Lo que no identifica es igual de importante. No identifica la **obra** en abstracto: la misma novela en tapa blanda y en EPUB lleva números distintos. No identifica un **ejemplar** concreto: dos copias de la misma tirada comparten número. No prueba **autoría ni derechos**, ni registra legalmente el libro, ni garantiza que esté en venta, ni certifica calidad. Es una etiqueta para reconocer un producto, no un sello de propiedad.
+Una estructura típica, que puede variar en los nombres de carpetas, es esta:
 
-**Contraejemplo.** Alguien dice «ya tengo ISBN, así que nadie puede copiar mi libro». Es falso: el número no crea ni protege derechos de autor. Esos derechos dependen de la ley aplicable y de otros mecanismos, y se tratan en el bloque de propiedad intelectual. Lo que sí ofrece el ISBN es una forma inequívoca de pedir ese producto.
+```text
+mimetype
+META-INF/
+    container.xml
+OEBPS/
+    content.opf
+    nav.xhtml
+    cap01.xhtml
+    cap02.xhtml
+    estilos/libro.css
+    imagenes/portada.jpg
+```
 
-### Las cinco partes
+Dos cosas son de posición obligada: el archivo `mimetype` en la raíz y la carpeta `META-INF` con `container.xml`. La carpeta que aquí se llama `OEBPS` es una costumbre heredada; puede llamarse de otra manera o no existir, porque el contenedor indica dónde está lo importante.
 
-Un ISBN de trece dígitos se puede leer como cinco elementos separados por guiones. Los guiones no son decorativos: marcan dónde acaba cada elemento, y su posición no es fija porque los elementos tienen longitud variable.
+El archivo `mimetype` contiene solo una línea, `application/epub+zip`, y sirve para identificar el tipo de archivo. En el ZIP debe ir el primero y sin compresión, de modo que un programa pueda reconocerlo leyendo el comienzo del archivo. Esta es la razón de que comprimir la carpeta a mano, con el menú del sistema, a menudo produzca un EPUB que la validación rechaza: el orden y la compresión no quedan como se piden.
 
-![Secuencia de los cinco elementos de un ISBN de trece dígitos: prefijo, grupo de registro, titular, publicación y dígito de control](../../../assets/diagramas/clases/27-02-1.svg)
+### El contenedor señala la puerta de entrada
 
-La figura recorre los elementos en el orden en que aparecen. La conclusión es que un ISBN se construye de lo general a lo particular: primero el espacio de numeración, luego el grupo, luego quien recibió el bloque, luego el producto y al final una comprobación. Deja de valer si se intenta leer un número sin guiones adivinando los cortes: para saber dónde termina el grupo o el titular hace falta consultar los rangos vigentes publicados por la agencia internacional, que se actualizan.
+`container.xml` es muy corto. Su trabajo es decir dónde está el documento del paquete:
 
-El **prefijo** es 978 o 979. Con la forma de diez dígitos agotándose, se adoptó el formato de trece y se abrió el prefijo 979 para ampliar la capacidad. El **grupo de registro** señala un país, una región o un área lingüística; por ejemplo, el grupo 84 corresponde a España, y las agencias latinoamericanas tienen sus propios grupos. El **elemento del titular** identifica a la editorial o persona que recibió el bloque; cuanto más corto es, más publicaciones puede numerar, y por eso las grandes editoriales suelen tener titulares cortos. El **elemento de publicación** distingue cada producto. El **dígito de control** cierra.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<container version="1.0"
+    xmlns="urn:oasis:names:tc:opendocument:xmlns:container">
+  <rootfiles>
+    <rootfile full-path="OEBPS/content.opf"
+        media-type="application/oebps-package+xml"/>
+  </rootfiles>
+</container>
+```
 
-Una consecuencia práctica: comparte con otra persona un ISBN y no estará compartiendo un código secreto; solo una etiqueta. Pero el titular tampoco es intercambiable: un número del bloque de una editorial no debe usarlo otra, porque los sistemas asocian ese rango al primero.
+El atributo `full-path` es la ruta desde la raíz del comprimido. Si alguien renombra la carpeta y no actualiza esta línea, el programa de lectura no encuentra nada, aunque todos los capítulos estén intactos. Es un buen ejemplo de fallo total con causa diminuta.
 
-### De diez a trece
+En la carpeta `META-INF` pueden aparecer otros archivos, por ejemplo uno relacionado con el cifrado o la ofuscación de fuentes. No los borres sin saber qué hacen.
 
-Muchos libros antiguos llevan un ISBN de diez dígitos. Para pasarlo a trece se antepone 978, se quita el dígito de control antiguo y se calcula uno nuevo con la regla de trece. El dígito de control de diez y el de trece son distintos porque se calculan de modo distinto; en el de diez podía aparecer una X que representaba el valor diez.
+### El documento del paquete es el plano
 
-La conversión vale para identificar el mismo producto en la forma moderna; no crea un producto nuevo ni permite usar el 978 convertido para otra cosa. Y no es reversible con todos los números: un ISBN que empieza con 979 no tiene forma de diez dígitos.
+El **documento del paquete** suele tener la extensión `.opf`. Es un archivo XML con tres partes principales: metadatos, manifiesto y spine.
 
-**Ejemplo inventado.** El número ficticio de diez dígitos 84-0099-001-? se convierte escribiendo 978 delante de los nueve primeros, 840099001, lo que da doce dígitos: 978840099001. Falta calcular el control.
+XML es un lenguaje de marcas estricto: cada etiqueta que se abre se cierra, los atributos van entre comillas y el documento tiene un solo elemento raíz. Un carácter suelto, como un signo «&» sin codificar en un título, rompe la lectura del archivo entero. Por eso un error tipográfico en los metadatos puede dejar un libro sin abrir.
 
-### El dígito de control, paso a paso
+### Metadatos: la ficha dentro del libro
 
-El dígito de control detecta transcripciones erróneas, no asignaciones incorrectas. El procedimiento del ISBN de trece dígitos es el siguiente:
+Los **metadatos** son datos sobre el libro. Este es un ejemplo ficticio y reducido:
 
-1. Toma los doce primeros dígitos.
-2. Multiplica los de posición impar (primero, tercero, quinto…) por 1 y los de posición par (segundo, cuarto…) por 3.
-3. Suma los doce productos.
-4. Calcula el resto de dividir esa suma entre 10.
-5. Si el resto es 0, el control es 0; si no, es 10 menos el resto.
+```xml
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <dc:identifier id="pub-id">urn:uuid:00000000-0000-4000-8000-000000000000</dc:identifier>
+  <dc:title>Cuadernos del río</dc:title>
+  <dc:language>es</dc:language>
+  <dc:creator>Elena Soto</dc:creator>
+  <meta property="dcterms:modified">2026-12-26T00:00:00Z</meta>
+</metadata>
+```
 
-Probemos con 978840099001. Las posiciones impares son 9, 8, 4, 0, 9 y 0 (posiciones 1, 3, 5, 7, 9, 11): suman 30. Las pares son 7, 8, 0, 9, 0 y 1 (posiciones 2, 4, 6, 8, 10, 12): suman 25, y multiplicadas por 3 dan 75. El total es 105. El resto de 105 entre 10 es 5, así que el control es 10 menos 5, es decir, 5. El número completo es 9788400990015, que con guiones puede escribirse 978-84-009900-1-5. Los guiones de este ejemplo son ilustrativos: el corte real depende de los rangos asignados.
+La especificación exige un identificador, un título, un idioma y la fecha de última modificación. El elemento raíz del paquete señala, mediante el atributo `unique-identifier`, cuál de los identificadores es el principal. Si ese atributo apunta a un `id` que no existe, el paquete está mal construido.
 
-Para verificar un número ya completo, haz la misma suma ponderada con los trece dígitos, incluido el control con peso 1, y el total debe ser múltiplo de 10. Para 9788400990015 la suma es 105 más 5, o sea 110: correcto.
+El **idioma** merece atención. No es un adorno de catálogo: ayuda a la voz sintética a pronunciar y al programa a partir palabras. Un libro en español declarado como inglés puede sonar ininteligible en voz alta.
 
-**Qué detecta y qué no.** Cualquier error en un solo dígito cambia la suma de modo que el control deja de cuadrar. Muchos intercambios de dos dígitos vecinos también se detectan, pero no todos: si dos dígitos contiguos difieren en 5, al intercambiarlos la suma ponderada cambia en un múltiplo de 10 y el control sigue pareciendo correcto. Además, un número bien formado puede no haberse asignado nunca, o pertenecer a otro libro. Por eso el control es una primera barrera y la comparación con la ficha y la agencia es la segunda.
+El identificador del ejemplo es de relleno: en un libro real debe ser propio de la publicación. Un ISBN puede usarse como identificador cuando corresponde; la elección y los demás datos de catálogo se amplían en el bloque de metadatos.
 
-### Un ISBN por producto
+### El manifiesto: todo lo que viaja en el paquete
 
-La regla que resuelve la mayoría de dudas es esta: si dos cosas no se pueden vender o entregar indistintamente, no deben compartir número. Tapa dura y tapa blanda son productos distintos porque cambian el objeto, el precio y la disponibilidad. Los archivos EPUB y PDF son distintos porque un lector que quiere uno no acepta el otro. Un audiolibro es otro producto. Una edición en otra lengua es otra publicación.
+El **manifiesto** es la lista de recursos. Cada uno se declara con un `item` que lleva tres datos: un `id` único, una ruta `href` relativa al documento del paquete y un `media-type` que dice qué clase de archivo es.
 
-En libros electrónicos la práctica de asignar un ISBN por cada formato técnico y protección es la recomendación general de la agencia internacional, aunque las plataformas cerradas a veces usan sus propios códigos y no exigen ISBN. Si vendes el EPUB solo en una tienda que no lo exige, puedes quedarte sin número, pero entonces otras tiendas y bibliotecas no podrán identificarlo con la misma llave. Verificar vigencia de cada plataforma.
+```xml
+<manifest>
+  <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+  <item id="c03" href="cap03.xhtml" media-type="application/xhtml+xml"/>
+  <item id="c04" href="cap04.xhtml" media-type="application/xhtml+xml"/>
+  <item id="c05" href="cap05.xhtml" media-type="application/xhtml+xml"/>
+  <item id="css" href="estilos/libro.css" media-type="text/css"/>
+  <item id="portada" href="imagenes/portada.jpg" media-type="image/jpeg" properties="cover-image"/>
+</manifest>
+```
 
-Para Julia, *Los mapas que mienten* necesita desde el principio tres números: tapa blanda, EPUB y PDF. Si además comercializa dos EPUB distintos, por ejemplo uno con protección y otro sin ella, tendrá que decidir con su distribuidor si son productos que se venden y se entregan por separado.
+El atributo `properties` marca funciones especiales. `nav` identifica el documento de navegación y debe haber exactamente uno. `cover-image` señala la imagen de portada. Existen otras, como las que avisan de que un documento contiene SVG, fórmulas MathML o código ejecutable.
 
-### Cuándo un cambio pide otro número
+Todo recurso que el libro usa debe aparecer aquí. Una imagen presente en la carpeta pero ausente del manifiesto es un error, y algunos programas simplemente no la mostrarán. El caso contrario también falla: un `item` que apunta a un archivo inexistente.
 
-Aquí está la zona delicada. La pregunta correcta no es «¿he cambiado algo?» sino «¿un comprador o un sistema necesita distinguir esta versión de la anterior?».
+Las rutas distinguen mayúsculas. `Imagenes/Portada.JPG` y `imagenes/portada.jpg` pueden funcionar en tu computadora, cuyo sistema quizá no las distinga, y fallar en otra. La costumbre de usar nombres en minúsculas, sin espacios ni tildes, evita muchos dolores.
 
-![Cuatro cuadrantes que cruzan si cambia el contenido y si cambia el formato o producto, para orientar la decisión de asignar un ISBN nuevo](../../../assets/diagramas/clases/27-02-2.svg)
+### El spine: el orden de lectura
 
-El cuadro cruza dos cambios independientes: el contenido y el formato. Sostiene que casi cualquier cambio de formato pide número nuevo y que el contenido lo pide cuando es sustancial. No vale como sustituto del juicio: «sustancial» no tiene umbral numérico, y la agencia nacional puede orientar en casos límite.
+El manifiesto dice qué hay; el **spine** dice en qué orden se lee. Es una lista de referencias a los `id` del manifiesto:
 
-Cambios que habitualmente **piden un ISBN nuevo**: una edición revisada con texto añadido o reescrito de forma significativa; un cambio de formato o de encuadernación; una nueva lengua; una nueva editorial que asume la publicación; una edición ampliada con material que cambia el valor del producto.
+```xml
+<spine>
+  <itemref idref="c03"/>
+  <itemref idref="c05"/>
+</spine>
+```
 
-Cambios que habitualmente **no lo piden**: una reimpresión idéntica; la corrección de erratas menores; un cambio de precio; un diseño nuevo de cubierta si el contenido es el mismo y los ejemplares siguen siendo intercambiables; un cambio de imprenta o de papel que no altera el producto de manera perceptible para quien lo compra.
+Observa el fallo de Lucía. El capítulo cuatro está en la carpeta y en el manifiesto, pero no en el spine. Para el programa de lectura no forma parte de la secuencia, así que al pasar del tres se llega al cinco. Basta añadir `<itemref idref="c04"/>` en su sitio.
 
-En la práctica hay casos grises. Una cubierta nueva en una edición conmemorativa que se vende a la vez que la original puede necesitar número propio para que las librerías distingan cuál piden. Un prólogo breve añadido puede justificar número si se anuncia como algo distinto; si es parte de una corrección discreta, puede no justificarlo. En los casos grises conviene escribir la razón y preguntar a la agencia.
+Cada `itemref` puede llevar el atributo `linear`. Con `linear="no"` se indica contenido auxiliar, por ejemplo unas soluciones a las que se llega por enlace y que no interrumpen la lectura seguida. Si se omite, el valor es «sí». Debe haber al menos un elemento lineal y todo contenido no lineal tiene que poder alcanzarse de algún modo, con un enlace.
 
-Para el ensayo de Rodrigo: la reimpresión con erratas conserva los números; la edición revisada con dos capítulos pide nuevos números para cada formato que se publique; la tapa dura escolar pide un número propio, aunque el texto sea idéntico al de la tapa blanda.
+**Contraejemplo.** Cambiar el nombre de los archivos para «ordenarlos» no altera el orden de lectura. Un archivo llamado `cap02.xhtml` puede leerse el último si así lo dice el spine. El nombre ayuda a las personas; el spine manda para el programa.
 
-### Quién asigna y cómo se compra
+![Cuatro niveles anidados que van del paquete comprimido al documento del capítulo pasando por el contenedor y el documento del paquete](../../../assets/diagramas/clases/27-02-1.svg)
 
-El ISBN lo asigna la agencia nacional o regional correspondiente al país o a la zona donde está domiciliada la editorial o quien autopublica. Las condiciones varían: en algunos países son gratuitos, en otros se compran de uno en uno o por bloques. Las plataformas de autopublicación pueden ofrecer un número propio gratuito; en ese caso el titular que figura en el registro suele ser la plataforma y no tú, y el número puede no ser usable fuera de ella. Verifica las condiciones antes de aceptarlo, porque el dato afecta a cómo se te identifica como editor.
+La figura muestra el camino que sigue un programa: parte del archivo comprimido, lee el contenedor, llega al documento del paquete y, desde él, a los capítulos. La conclusión es que un fallo en un nivel exterior oculta todo lo de dentro. Deja de valer si imaginas una jerarquía de carpetas: los niveles son de dependencia, y los capítulos pueden estar en cualquier carpeta mientras el paquete los señale bien.
 
-Un bloque de diez números parece mucho para un libro, pero se gasta rápido: tres formatos en la primera edición y tres en la revisada ya son seis. La planificación conviene hacerla contando ediciones previsibles.
+### Documentos de contenido en XHTML
 
-### Errores de asignación y cómo corregirlos
+Los capítulos son documentos **XHTML**, una forma de HTML que cumple las reglas estrictas de XML. Un capítulo mínimo se parece a esto:
 
-El primer error es **compartir un número** entre formatos. La corrección es asignar uno nuevo al formato que aún no ha circulado mucho, conservar el original en el que ya se distribuyó más y avisar a los receptores. No se debe «cambiar» el producto que tiene historial.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+  <head>
+    <title>Capítulo 4. La barca</title>
+    <link rel="stylesheet" type="text/css" href="estilos/libro.css"/>
+  </head>
+  <body>
+    <h1>La barca</h1>
+    <p>Salimos antes de que el agua tuviera color.</p>
+  </body>
+</html>
+```
 
-El segundo es **reutilizar** un número de un libro descatalogado para uno nuevo. No se hace: el número anterior sigue asociado al antiguo en catálogos, bibliotecas y bases de datos. Los números no se reciclan.
+Cada etiqueta dice qué es el contenido: `h1` es un encabezado, `p` un párrafo, `ul` una lista, `blockquote` una cita larga. Un título compuesto como párrafo en negrita grande se ve igual, pero no es un título: no alimenta la navegación ni se anuncia como tal. Es la misma lección de los estilos de párrafo en un procesador de texto.
 
-El tercero es **transcribir mal** el número en la cubierta, los créditos o la ficha. Se detecta con el control y la comparación. Si el libro ya está impreso, la corrección puede requerir una etiqueta con el código correcto y avisar a la distribución.
+Dividir el libro en un documento por capítulo facilita el mantenimiento y suele ayudar a los programas a cargar con agilidad. No es obligatorio; es una decisión práctica. Un solo archivo enorme puede volverse lento, y cientos de archivos diminutos complican la revisión.
 
-El cuarto es **usar el número de otra persona**, por ejemplo de un libro de ejemplo que se quedó en la plantilla. La solución es inmediata: detener el envío y asignar uno propio.
+### Rutas relativas: la fuente silenciosa de enlaces rotos
 
-El quinto es **asignar sin registrar**: un número usado que nadie anotó se vuelve a usar por descuido. La hoja de control lo evita.
+Casi todas las referencias dentro de un EPUB son **rutas relativas**: se calculan desde el archivo que las contiene y no desde la raíz del paquete. Esta diferencia causa más fallos que cualquier otra.
 
-### Series, volúmenes y obras compuestas
+Imagina que `content.opf` está en `OEBPS` y un capítulo está en `OEBPS/texto/cap04.xhtml`. Desde el paquete, el capítulo se declara como `texto/cap04.xhtml`. Desde el capítulo, la hoja de estilo que está en `OEBPS/estilos/libro.css` se enlaza como `../estilos/libro.css`, donde los dos puntos significan «sube un nivel». La misma imagen se escribe de una manera en el paquete y de otra en el capítulo, y las dos son correctas.
 
-Cuando un libro forma parte de una serie o se publica en varios tomos, aparece una pregunta que la regla de un número por producto contesta sin dificultad, aunque conviene mirarla. Cada tomo que se vende por separado es un producto y lleva su número. Si además los tomos se venden juntos en un estuche, el estuche es otro producto y puede llevar un número propio, distinto de los de cada tomo. El motivo es práctico: una librería puede pedir el estuche completo o un solo volumen, y el sistema necesita saber cuál de las dos cosas se ha pedido y a qué precio.
+Cuando mueves un archivo de carpeta a mano, cambian todas las rutas que parten de él y todas las que llegan a él. Por eso conviene decidir la organización al principio y no reordenar después, o hacerlo con un editor que actualice las referencias solo. Si un capítulo se ve sin estilo mientras los demás lo tienen, lo primero que se mira es la ruta del `link`.
 
-Imagina, como caso inventado, una trilogía de cuentos titulada *Orillas*. Los tres volúmenes en tapa blanda usan tres números; sus EPUB, otros tres; y el estuche de los impresos, uno más. Son siete números para lo que el público percibe como «la trilogía». El nombre de la serie y el lugar de cada tomo no van en el ISBN: se declaran como metadatos del registro, en campos de serie. Aquí se ve bien la división del trabajo: el identificador distingue, la descripción agrupa.
+El nombre de un recurso también forma parte de la ruta. Un espacio, una tilde o una eñe pueden obligar a codificar el carácter dentro de la referencia, y algunas herramientas lo hacen de una manera y otras de otra. Nombrar `cap04.xhtml` y `mapa-rio.png` en lugar de «Capítulo cuatro (final).xhtml» no cuesta nada y ahorra una clase entera de errores.
 
-**Límite.** No todo grupo de libros es una serie. Varios títulos con la misma línea gráfica o el mismo tema pueden ser una colección editorial sin orden de lectura. Declarar un número de tomo donde no lo hay provoca que una tienda muestre «libro 1» a quien busca empezar una historia que no existe.
+### Los tres sistemas de identificadores
 
-### Impresión bajo demanda, reimpresiones y ejemplares especiales
+Dentro del paquete conviven varias cosas que parecen la misma. Vale la pena separarlas.
 
-La impresión bajo demanda fabrica cada ejemplar cuando se pide. Esto no altera la lógica del identificador: si el objeto que se vende es indistinguible para quien compra del de una tirada convencional, suele conservar el número; si cambian las medidas, el tipo de encuadernación o algo que la persona percibiría, es un producto distinto. El punto a vigilar es que una plataforma de impresión bajo demanda puede tener medidas disponibles distintas de las de tu imprenta habitual. Antes de reutilizar un número, comprueba que el objeto que saldrá de allí coincide con el descrito en el registro.
+El atributo `id` de un `item` es un nombre interno del manifiesto. Solo sirve para que otras partes del paquete lo mencionen, como hace el spine con `idref`. No aparece en pantalla y puede ser cualquier nombre válido y único dentro del documento.
 
-Las reimpresiones merecen registrarse aunque no pidan número. Anotar «segunda impresión, con tres erratas corregidas en las páginas tales» sirve cuando alguien compara dos ejemplares y cree que uno es falso, o cuando una biblioteca pregunta si hay cambios sustantivos.
+El atributo `href` es la ruta al archivo real. Es lo que el programa abre.
 
-Los ejemplares firmados, las cubiertas exclusivas para una librería o las ediciones con un obsequio adherido son otra zona de juicio. Si la librería que la vende la trata como un artículo diferente, con su precio y su existencia propios, un número distinto evita que el sistema le entregue la edición corriente. Si es un adorno que no cambia cómo se pide ni se cobra, no hace falta. Pregunta a quien distribuye antes de decidir.
+El identificador de la publicación, `dc:identifier`, es otra cosa por completo: nombra al libro ante el mundo, para distinguirlo de otras publicaciones en una biblioteca o en un sistema.
 
-### Errores de lectura de los guiones y los espacios
+También hay `id` dentro de los capítulos, por ejemplo en un encabezado o en una nota, que permiten enlazar un punto concreto con `cap04.xhtml#nota-2`. Lo que va detrás del signo `#` es el fragmento. Si borras o renombras ese `id`, el enlace seguirá abriendo el archivo pero caerá al principio, y ese fallo discreto se escapa con facilidad en una revisión rápida. La especificación exige además que los `id` no se repitan dentro de un mismo documento; una plantilla copiada de un capítulo a otro no es un problema, pero dos notas con el mismo `id` en el mismo archivo sí.
 
-En un texto, el ISBN puede aparecer con guiones, con espacios o sin separación, y sigue siendo el mismo número. Los sistemas suelen guardar solo los trece dígitos, sin guiones, y muestran los guiones como ayuda de lectura. Por eso al comparar dos fuentes conviene quitar separadores antes de cotejar. Una hoja de cálculo puede además convertir una columna de números en notación científica o perder ceros; guarda el ISBN como texto para que no se altere. Este fallo, tan doméstico, es responsable de envíos con identificadores mutilados.
+### Qué hace el programa de lectura, en orden
 
-Otra trampa es confundir el ISBN con un código interno de la editorial o con el número de referencia de una tienda, que también pueden ser largos. Si el número no empieza por 978 o 979 y no tiene trece dígitos, no lo trates como ISBN. Y si empieza por 979-0, se trata de un identificador de música notada, el ISMN, que comparte forma pero es otro sistema; este caso es un buen recordatorio de que la forma no basta para saber qué identifica un número.
+Para diagnosticar, ayuda imaginar lo que ocurre cuando alguien toca la portada en su biblioteca. El programa abre el comprimido, lee el contenedor y localiza el paquete. De los metadatos toma el título, el autor y el idioma. Recorre el manifiesto para saber qué recursos existen. Toma el spine y prepara la secuencia. Lee el documento de navegación para construir su menú. Por último, al mostrar un capítulo, abre el XHTML, aplica las hojas de estilo y carga las imágenes que ese documento pide, combinando todo con los ajustes del lector.
 
-### La hoja de control
+Cada paso depende del anterior, pero no de todos en la misma medida. Un error en el contenedor impide abrir el libro. Un error en el menú deja el libro legible y sin índice útil. Una imagen mal referenciada deja un hueco en una página. Saber en qué paso ocurre tu síntoma reduce el campo de búsqueda.
 
-Un bloque de números sin registro es una trampa. La hoja mínima tiene: número, producto (título, formato, edición), estado (libre, reservado, usado, publicado), fecha, responsable y nota de relación. La relación se anota para que se pueda agrupar: estos tres números son la primera edición de la misma obra; estos tres, la edición revisada; este es la tapa dura escolar.
+Los programas difieren en su tolerancia. Algunos muestran un libro con errores de construcción y otros lo rechazan. Que tu aplicación lo abra no prueba que esté bien hecho, solo que esa aplicación lo perdona.
 
-Agrupar es útil para informes y catálogos, porque el lector pregunta por la obra y el sistema vende productos. Algunos estándares de la industria usan un identificador de obra o relaciones explícitas entre productos; ONIX, por ejemplo, permite declarar obras relacionadas. No asumas que el receptor agrupa solo porque los títulos se parecen.
+### Archivos de otros formatos y alternativas
 
-![Ciclo de cuatro pasos para asignar, verificar, registrar y comprobar un ISBN, que vuelve a empezar con cada nueva edición](../../../assets/diagramas/clases/27-02-3.svg)
+La especificación define un grupo de formatos que los programas de lectura deben manejar, llamados **tipos de medios básicos**: entre las imágenes, los habituales son JPEG, PNG, GIF, SVG y, en las versiones recientes, algunos más; también hay reglas para audio, fuentes y hojas de estilo. Cuando se usa un recurso fuera de ese grupo, hay que ofrecer una alternativa, porque no se puede contar con que todos los programas lo abran.
 
-El ciclo resume el procedimiento completo y por qué no termina con la asignación. La conclusión es que el último paso, comprobar, es donde se descubren los errores de copia. Deja de valer si se aplica solo al primer lanzamiento: cada edición nueva abre otro ciclo y revisa las relaciones antiguas.
+El caso práctico es sencillo: una autora entrega un diagrama en un formato de su programa de dibujo. No se pega tal cual en el libro. Se exporta a PNG o a SVG, se declara en el manifiesto y se comprueba en un lector. La clase Imágenes, fuentes y multimedia en EPUB trata los formatos con detalle.
 
-### Dónde aparece el ISBN
+### Restos que viajan sin que nadie los pida
 
-El número figura normalmente en la página de créditos y en la contracubierta, donde acompaña al código de barras. En un archivo electrónico también se declara como identificador interno, como verás en Metadatos en EPUB y PDF. La coherencia entre estos lugares es una prueba rápida: si la contracubierta dice un número y los créditos otro, uno de los dos está mal o los créditos listan varios formatos y falta indicar cuál es cuál. Es buena práctica etiquetar en créditos: «ISBN tapa blanda», «ISBN EPUB», y así sucesivamente. Si el número aparece sin etiqueta, una librería o una biblioteca puede copiar el equivocado.
+Los programas de conversión suelen dejar cosas. Puedes encontrar estilos con nombres generados automáticamente, documentos vacíos, imágenes duplicadas, marcadores de posición en los metadatos como «Sin título» o el nombre de usuario de una computadora en el campo de autor. Nada de esto rompe necesariamente el libro, pero sí afecta a lo que ve el público y a lo que pesa el archivo.
 
-El **GTIN** de trece cifras del libro coincide con su ISBN, y por eso el código de barras lo codifica directamente; las diferencias entre ambos conceptos las tratarás en ISNI, GTIN y códigos de barras.
+Revisar los metadatos antes de publicar es una comprobación de dos minutos con consecuencias grandes. Un autor equivocado se copia a las bibliotecas y a las aplicaciones, y corregirlo después obliga a distribuir un archivo nuevo. También conviene mirar el texto de los documentos por si arrastran comentarios del corrector o notas internas, que pueden estar ocultos en pantalla pero presentes en el código.
 
-### Lo que dice y no dice el número en una tienda
+### Qué cambia y qué no al actualizar un libro
 
-Un ISBN permite a la tienda enlazar la ficha, pero no contiene precio, título ni fecha. Toda esa información la aporta el registro que envías. Dos tiendas pueden mostrar datos distintos para el mismo número porque recibieron versiones distintas del registro. Cuando algo falle, separa las preguntas: ¿está mal el número, o el registro asociado al número? La primera se resuelve con asignación; la segunda, con metadatos.
+Si publicas una corrección, el identificador de la obra suele mantenerse y la fecha de modificación cambia. Así un sistema puede reconocer que es el mismo libro en una versión posterior. Cómo trata cada plataforma esa actualización depende de sus reglas, que conviene consultar en su documentación vigente; no asumas que quien ya compró el libro recibirá el cambio.
+
+Lleva tu propio registro aparte: qué se corrigió, en qué fecha y con qué versión del archivo. El paquete guarda una fecha, no la historia.
+
+### Marcar el papel de cada parte
+
+Las etiquetas de HTML dicen qué es cada bloque en general, pero no distinguen un prólogo de un capítulo ni una nota de un párrafo cualquiera. Para eso existe el atributo `epub:type`, que añade un significado propio del libro, y en la web se usan además los roles de la iniciativa de accesibilidad para publicaciones digitales. Un capítulo puede marcarse como `chapter`, una nota como `footnote` y su llamada como `noteref`.
+
+La utilidad es doble. El programa de lectura puede tratar de forma especial lo que reconoce, por ejemplo abriendo la nota en una ventana pequeña, y las tecnologías de apoyo pueden anunciarlo si el marcado adecuado está presente. El límite es que el reconocimiento varía entre programas: marca el significado porque es verdadero, no porque esperes un efecto visual concreto. La clase Estructura semántica y orden de lectura vuelve sobre ello.
+
+Un contraejemplo ayuda a fijar la idea. Marcar como nota todo párrafo pequeño, para que «salga emergente», falsea la estructura: un lector con voz sintética recibe como notas cosas que no lo son y deja de poder confiar en la marca.
+
+### Las hojas de estilo
+
+La **hoja de estilo** (CSS) contiene las reglas de apariencia: márgenes, sangrías, tamaños relativos. Va separada del contenido y se enlaza desde cada documento. Si la borras, el libro sigue teniendo su texto y su estructura; se ve con el aspecto por defecto del programa. Esta es una buena prueba de calidad: un libro cuyo sentido se derrumba al quitar el estilo tiene la estructura en el sitio equivocado. La clase CSS para ebooks y compatibilidad en lectores la desarrolla.
+
+### El documento de navegación
+
+El **documento de navegación** es un XHTML especial que contiene la tabla de contenido mediante un elemento `nav` marcado como `toc`, y opcionalmente una lista de páginas y unos puntos de referencia llamados *landmarks*. Es obligatorio en EPUB 3.
+
+```xml
+<nav epub:type="toc">
+  <h1>Contenido</h1>
+  <ol>
+    <li><a href="cap03.xhtml">El embarcadero</a></li>
+    <li><a href="cap04.xhtml">La barca</a></li>
+  </ol>
+</nav>
+```
+
+Fíjate en que la navegación y el spine son cosas distintas. La primera ofrece saltos; el segundo ordena la lectura. Un capítulo puede estar en el índice y faltar en el spine, lo cual es un error porque los documentos enlazados desde la navegación deben figurar en él. Puede estar en el spine y faltar en el índice: se leerá, pero nadie podrá saltar directamente. La clase Navegación, tabla de contenido y landmarks se dedica a esto.
+
+En muchos archivos verás además un fichero `toc.ncx`. Es la navegación de la versión anterior del formato, EPUB 2, que algunas cadenas de producción conservan por compatibilidad. No sustituye al documento de navegación de EPUB 3.
+
+### Las versiones del formato
+
+La especificación evoluciona. A la fecha de esta clase, EPUB 3.3 es Recomendación del W3C y la versión 3.4 figura como Recomendación Candidata, es decir, en una fase previa. Ambas pertenecen a la familia EPUB 3, y el atributo `version` del paquete se escribe `3.0`. No confundas ese número con la edición de la especificación. Consulta el estado vigente antes de afirmar qué versión cumple un libro.
+
+### Diagnóstico: seguir la cadena
+
+Ante un fallo, no abras archivos al azar. Sigue la cadena en el orden en que la sigue el programa.
+
+![Secuencia de diagnóstico en cinco pasos: comprobar que el archivo existe, está en el manifiesto, en el spine, enlazado en la navegación y sin errores](../../../assets/diagramas/clases/27-02-2.svg)
+
+El flujo ordena las preguntas de lo más básico a lo más fino. La conclusión es que un capítulo ausente casi siempre se explica por uno de estos eslabones. Deja de valer cuando el problema está en el propio programa de lectura o en el estilo: un bloque oculto por una regla CSS está en todas partes y aun así no se ve. Si la cadena está completa, prueba en otro lector y desactiva estilos.
+
+### Volver a empaquetar
+
+Después de editar a mano hay que reconstruir el comprimido respetando que `mimetype` vaya primero y sin compresión. Desde una terminal con la herramienta `zip`, dentro de la carpeta del libro, se hace en dos pasos:
+
+```bash
+zip -X0 ../libro-corregido.epub mimetype
+zip -rX9 ../libro-corregido.epub . -x mimetype
+```
+
+La primera orden crea el archivo con `mimetype` sin comprimir; la segunda añade el resto. Si prefieres no usar la terminal, un editor de EPUB como Sigil empaqueta por ti y mantiene las listas sincronizadas. Sea cual sea el camino, valida el resultado.
+
+**Límite.** Si el libro está protegido con gestión de derechos, no podrás ni deberás abrirlo para modificarlo. Trabaja con tus propios archivos o con obras cuya licencia permita la manipulación.
 
 ## Ejemplo guiado
 
-### Caso 1: planificar los números del ensayo
+Lucía diagnostica *Cuadernos del río*. Todos los datos son ficticios.
 
-Datos ficticios. Julia tiene este bloque, inventado para practicar, de diez números que empiezan en 978-84-009900. Para ilustrar, usaremos cuatro de ellos; los guiones son aproximados y los números no deben usarse en producción.
+**Paso 1.** Copia el archivo, cambia la extensión de la copia y la descomprime. Encuentra `OEBPS/cap04.xhtml`. El archivo existe y tiene contenido.
 
-**Paso 1: listar productos.** Primera edición: tapa blanda, EPUB, PDF. Después, edición revisada en los mismos tres formatos, más tapa dura escolar de la primera edición.
+**Paso 2.** Abre `container.xml`, que apunta a `OEBPS/content.opf`. Correcto.
 
-**Paso 2: asignar.** Tapa blanda primera edición: 978-84-009900-1-5. EPUB: 978-84-009900-2-2. PDF: 978-84-009900-3-9. Tapa dura escolar: 978-84-009901-0-7.
+**Paso 3.** En el manifiesto busca la ruta `cap04.xhtml` y la encuentra con `id="c04"`.
 
-**Paso 3: verificar cada dígito de control.** Para 978840099002: impares 9, 8, 4, 0, 9, 0 suman 30; pares 7, 8, 0, 9, 0, 2 suman 26, por 3 son 78; total 108; resto 8; control 2. Para 978840099003: pares 7, 8, 0, 9, 0, 3 suman 27, por 3 son 81; total 111; resto 1; control 9. Los dos coinciden con los escritos arriba.
+**Paso 4.** En el spine lee:
 
-**Paso 4: registrar la relación.** La hoja agrupa: «obra: Los mapas que mienten; edición 1: tapa blanda, EPUB, PDF, tapa dura escolar».
+```xml
+<itemref idref="c03"/>
+<itemref idref="c05"/>
+<itemref idref="c06"/>
+```
 
-**Paso 5: decidir los cambios posteriores.** Reimpresión con erratas: sin números nuevos, se anota «reimpresión corregida» con fecha. Edición revisada: nuevos números, se anota que sustituye a la anterior en cada formato. Aviso a distribuidores de que la primera edición queda en estado agotado o retirado cuando corresponda.
+Falta `c04`. Aquí está la causa.
 
-### Caso 2: un número compartido ya en la calle
+**Paso 5.** Antes de corregir se pregunta cómo ocurrió. El proveedor había marcado el capítulo como borrador y lo sacó de la secuencia. Lucía confirma con la autora que la versión del archivo es la definitiva. Corregir sin preguntar habría podido publicar un texto no aprobado.
 
-Ficticio. Se descubre que el EPUB salió con el mismo ISBN que la tapa blanda. Han vendido 300 ejemplares impresos y 40 copias digitales.
+Antes:
 
-**Análisis.** El impreso tiene historial mayor. El EPUB todavía circula poco. La corrección es asignar un número nuevo al EPUB, actualizar el archivo (identificador interno), la ficha y la página de créditos en la próxima versión, y avisar a las plataformas donde se vendió, preguntando cómo sustituyen el identificador sin duplicar el producto.
+```xml
+<itemref idref="c03"/>
+<itemref idref="c05"/>
+```
 
-**Antes y después** de la hoja:
+Después:
 
-> Antes: «9788400990015 — tapa blanda y EPUB».
->
-> Después: «9788400990015 — tapa blanda (conserva); 9788400990022 — EPUB (asignado el 3 de marzo por corrección; se informó a las plataformas)».
+```xml
+<itemref idref="c03"/>
+<itemref idref="c04"/>
+<itemref idref="c05"/>
+```
 
-Julia anota además la lección: la columna «formato» de la hoja no admitirá dos valores en una fila.
+**Paso 6.** Actualiza `dcterms:modified`, reempaqueta, valida y recorre el libro desde el capítulo tres hasta el cinco. Comprueba además que el índice llevaba al cuarto y que la nota que había en él devuelve al lugar de origen. En su registro anota: síntoma, causa, cambio, quién confirmó el texto y resultado de la validación.
 
+La lección del caso es doble. El arreglo técnico era una línea; la parte delicada fue saber si debía hacerse.
 
-### Caso 3: revisar la hoja antes de enviar a imprenta
+### Segundo caso: el libro que abre sin portada
 
-Este ejemplo es inventado. La diseñadora, Inés Roldán, entrega a Julia la contracubierta con el código de barras y un número impreso debajo: 978-84-009900-1-5. La página de créditos muestra en cambio 978-84-009900-2-2 para «tapa blanda». El archivo de la hoja de control dice que el dígito de la tapa blanda es el primero y el del EPUB el segundo.
+El mismo libro llega a la biblioteca de una aplicación con un rectángulo gris. La imagen existe en `OEBPS/imagenes/portada.jpg` y se ve en la primera página. Lucía razona así: la portada de la primera página es un documento de contenido que muestra una imagen; la miniatura de la biblioteca la toma, en general, del recurso que el paquete señala como portada. Son dos cosas distintas.
 
-**Análisis.** No hace falta adivinar. La hoja es la fuente de verdad y coincide con la contracubierta; lo erróneo está en los créditos, donde alguien pegó el número del EPUB junto a la etiqueta de la tapa blanda. Ambos números son válidos para el control, de modo que la verificación aritmética no habría detectado nada: el fallo es de asignación cruzada y solo aparece al comparar.
+Abre el manifiesto y encuentra:
 
-**Corrección.** Julia pide a Inés que cambie la línea de créditos, comprueba que los tres formatos aparezcan con su etiqueta, y anota en la hoja «créditos corregidos antes de imprimir, comparado con la contracubierta». Después escanea el código de la prueba de imprenta para comprobar que devuelve el mismo número que está escrito debajo.
+```xml
+<item id="portada" href="imagenes/portada.jpg" media-type="image/jpeg"/>
+```
 
-**Lo que enseña.** El control del dígito y la comparación cruzada detectan fallos distintos. El primero atrapa la cifra mal copiada; el segundo, el número correcto puesto en el lugar equivocado. Hacen falta los dos.
+Falta `properties="cover-image"`. Lo añade, actualiza la fecha de modificación, reempaqueta y valida. Antes de dar el arreglo por bueno borra el libro de la aplicación y lo vuelve a añadir, porque algunas guardan la miniatura anterior y el cambio parece no haber surtido efecto.
+
+Conclusión del caso: el síntoma «no hay portada» tenía su causa en una propiedad que no se ve en ninguna página. Si hubiera cambiado la imagen o el estilo, habría trabajado mucho sin resolver nada. También queda un límite: algunas plataformas piden la portada de la tienda como archivo aparte y no usan la del paquete. Esa es una política de cada una que hay que comprobar.
 
 ## Práctica
 
-### Taller: ISBN de un título
+**Materiales.** Un EPUB propio o de libre uso y sin protección, un descompresor, un editor de texto que muestre el código, un lector de EPUB y, si la tienes instalada, EPUBCheck. Tiempo estimado: dos horas.
 
-**Materiales.** Un libro real con varios formatos si es posible (o ficticio), calculadora, hoja de cálculo, acceso a la información de la agencia de tu país.
+1. (10 minutos) Haz una copia y guárdala como `original.epub`. Trabaja solo sobre otra.
+2. (20 minutos) Descomprime y dibuja el árbol de carpetas tal como está.
+3. (20 minutos) Localiza `container.xml` y copia la ruta del documento del paquete.
+4. (30 minutos) En el paquete, anota los metadatos obligatorios, cuenta los elementos del manifiesto y del spine y explica cualquier diferencia entre ambos números.
+5. (20 minutos) Abre el documento de navegación y comprueba que cada enlace apunta a un archivo declarado.
+6. (20 minutos) Provoca un fallo controlado: quita un `itemref`, reempaqueta, abre el libro y describe el síntoma. Restaura y vuelve a comprobar.
 
-**Tiempo.** Unos 70 minutos.
-
-1. **Recolección (10 min).** Anota todos los ISBN que encuentres en el libro, en la tienda y en un catálogo, con la fecha de consulta.
-2. **Verificación (20 min).** Para cada uno, calcula a mano el dígito de control mostrando la suma. Marca correcto o erróneo.
-3. **Asignación (15 min).** Crea la hoja con un número por producto. Si el título es ficticio, usa números claramente marcados como inventados.
-4. **Cambios hipotéticos (15 min).** Decide, para cinco cambios (cubierta, erratas, capítulo nuevo, precio, tapa dura), si piden ISBN nuevo, con una frase de razón.
-5. **Comprobación cruzada (10 min).** Compara los números entre cubierta, créditos y catálogos.
-
-**Entregables.** `isbn-por-formato.md` con la hoja, las sumas y las decisiones.
+**Entregables.** `anatomia-epub.md` con el diagrama anotado, el árbol, la tabla de correspondencias entre `id` y archivo y el relato del fallo provocado. Incluye nombre y versión de las herramientas y la fecha.
 
 ## Ejercicios
 
-### 1. Calcula el control
+**1. Nombrar piezas.** Ante una lista de archivos (`mimetype`, `container.xml`, `paquete.opf`, `nav.xhtml`, `cap1.xhtml`, `libro.css`), escribe en una frase qué hace cada uno. *Criterio de aceptación:* cada frase dice qué pasaría si faltara. *Pista:* piensa a quién deja de poder encontrar el programa.
 
-Calcula el dígito de control de 978840099010 (ficticio).
+**2. Cruzar listas.** Tienes un manifiesto con cinco documentos y un spine con cuatro. Indica qué preguntas harías antes de decidir si es un error. *Criterio de aceptación:* consideras el caso del documento de navegación y el del contenido auxiliar. *Solución comentada:* no todo documento declarado tiene que estar en la secuencia; sí debe poder alcanzarse si el lector lo necesita, y lo enlazado desde la navegación debe figurar en el spine.
 
-**Criterio:** muestra las sumas impar y par. **Solución comentada:** impares 9, 8, 4, 0, 9, 1 suman 31; pares 7, 8, 0, 9, 0, 0 suman 24, por 3 son 72; total 103; resto 3; control 7. El número completo es 9788400990107.
+**3. Encontrar el error de sintaxis.** Escribe `<dc:title>Pan & sal</dc:title>` y explica por qué el paquete no se lee. *Criterio de aceptación:* propones la codificación correcta del signo. *Pista:* en XML ese carácter inicia una referencia.
 
-### 2. Detecta la errata
+**4. Diagnosticar la portada.** La portada no aparece en la biblioteca de una aplicación. Lista tres causas posibles. *Criterio de aceptación:* al menos dos son comprobables en el paquete. *Pista:* declaración en el manifiesto, propiedad especial, ruta y formato de la imagen.
 
-El número 9788400990105 aparece en una etiqueta. Di si es válido.
-
-**Criterio:** aplicas la suma de trece dígitos. **Pista:** compáralo con el ejercicio anterior; el control debe ser 7, así que la suma no es múltiplo de 10.
-
-### 3. Errores que el control no ve
-
-Construye un número válido cambiando dos dígitos vecinos que difieran en 5 en algún ISBN ficticio, y explica por qué pasa la comprobación.
-
-**Criterio:** la suma ponderada cambia en un múltiplo de 10. **Pista:** al intercambiar pesos 1 y 3 en dos dígitos a y b, la suma cambia en 2 por la diferencia entre ellos.
-
-### 4. Decide
-
-Una editorial cambia la imprenta y el papel, con el mismo texto y la misma encuadernación. ¿ISBN nuevo?
-
-**Criterio:** responde según si el producto es intercambiable para quien compra. **Pista:** normalmente no, salvo que el cambio altere lo que se vende o el receptor necesite distinguirlo.
-
-### 5. Plan de bloque
-
-Tienes diez números y un libro con previsión de tres formatos y dos ediciones en tres años. ¿Te alcanzan para un segundo libro con dos formatos?
-
-**Criterio:** cuenta productos. **Solución comentada:** seis del primero y dos del segundo suman ocho; quedan dos para formatos no previstos, y conviene saber ya cómo pedir más.
-
-### Solución comentada de una decisión difícil
-
-Supón que la edición revisada de *Los mapas que mienten* no añade capítulos, sino que reordena tres y corrige un apartado que contenía una afirmación equivocada. ¿Es otra edición? El texto ya no coincide, y alguien que citó la página 140 de la versión anterior no la encontrará en la nueva. Pero no hay capítulos añadidos. La decisión razonable empieza por preguntar qué distingue el comprador y qué distingue la biblioteca. Si la corrección cambia lo que el libro sostiene y la editorial la anunciará como revisada, conviene un número nuevo. Si es una enmienda menor de una frase, puede tratarse como reimpresión corregida con nota. Lo que no es razonable es decidir en silencio: la razón debe quedar escrita para que, cuando alguien pregunte en dos años, se pueda reconstruir.
+**5. Recibir un encargo.** Redacta una lista de seis comprobaciones para aceptar un EPUB entregado por un proveedor. *Criterio de aceptación:* cada una tiene un resultado observable. *Solución comentada:* idioma declarado, identificador, orden de lectura, enlaces, recursos declarados sin sobrantes y validación con informe.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Un número para tapa dura y blanda | Se cree que identifica la obra | Un número por producto; anotar la relación |
-| Se recicla un número antiguo | Se quiere ahorrar | No reutilizar; el anterior sigue en catálogos |
-| Dígito de control erróneo en cubierta | Copia a mano sin verificar | Calcular antes de enviar a imprenta y revisar el código de barras |
-| Créditos con varios números sin etiqueta | Falta decir qué formato es cada uno | Etiquetar cada ISBN en la página de créditos |
-| Número de plataforma usado en otra tienda | Se cree que es propio | Revisar condiciones; asignar número propio si se quiere usar en varios canales |
-| Cambio de precio con ISBN nuevo | Se confunde el producto con su oferta | El precio va en metadatos, no en el identificador |
+| La tienda rechaza un archivo que abre bien | ZIP hecho a mano, `mimetype` comprimido o desordenado | Reempaquetar con el orden correcto y validar |
+| Falta un capítulo al pasar páginas | No está en el spine | Añadir el `itemref` en su posición |
+| Imagen rota en unos equipos | Mayúsculas distintas en ruta y nombre | Unificar nombres en minúsculas |
+| El libro no abre tras editar | XML mal formado | Revisar cierres, comillas y el signo «&» |
+| Voz sintética con pronunciación extraña | Idioma mal declarado | Corregir en el paquete y en los documentos |
+| Aparecen restos de borradores | Archivos no usados dentro del paquete | Eliminarlos con sus declaraciones |
 
-El error de compartir número es el que más daño reparte, porque afecta a pedidos, ventas e informes a la vez, y su corrección obliga a avisar a terceros. El de reutilizar es el que más tarda en desaparecer. Ambos se evitan con la hoja de control.
+El error más traicionero es el ZIP hecho con el menú del sistema, porque el libro se abre en muchos lectores tolerantes y la falta no se nota hasta que otro lo rechaza. El segundo es «arreglar» sin preguntar: una pieza fuera del spine puede estar fuera a propósito.
 
 ## Autoevaluación
 
-**1. ¿Qué identifica un ISBN?**
+**1. ¿Qué hace `container.xml`?**
 
 <details><summary>Respuesta</summary>
 
-Un producto editorial concreto: una edición y formato de una publicación. No la obra abstracta ni un ejemplar individual, y no acredita derechos.
+Indica dónde está el documento del paquete. Es la puerta de entrada: sin él, o con una ruta equivocada, el programa no sabe por dónde empezar.
 
 </details>
 
-**2. ¿Por qué el ISBN de diez y el de trece del mismo libro terminan en dígitos distintos?**
+**2. ¿En qué se diferencian manifiesto y spine?**
 
 <details><summary>Respuesta</summary>
 
-Porque al anteponer 978 cambian las posiciones y el método de cálculo, y el control se vuelve a calcular con la regla de trece.
+El manifiesto declara todos los recursos del libro. El spine toma algunos, los documentos de lectura, y fija su orden mediante sus identificadores.
 
 </details>
 
-**3. ¿Qué hace el dígito de control y qué no hace?**
+**3. Un capítulo está en la carpeta pero no en el manifiesto. ¿Qué ocurre?**
 
 <details><summary>Respuesta</summary>
 
-Detecta los errores de un solo dígito y muchos intercambios, pero no todos, y no comprueba que el número esté asignado al libro correcto.
+No forma parte declarada de la publicación. No puede ir en el spine y el libro tiene un error de construcción, aunque algún programa lo tolere.
 
 </details>
 
-**4. ¿Una reimpresión sin cambios pide ISBN nuevo?**
+**4. ¿Qué metadatos exige la especificación como mínimo?**
 
 <details><summary>Respuesta</summary>
 
-No. Es el mismo producto. Se puede anotar la reimpresión en la página de créditos o en la hoja de control.
+Identificador, título, idioma y la fecha de última modificación. Uno de los identificadores se señala como principal desde el elemento raíz del paquete.
 
 </details>
 
-**5. ¿Qué haces si descubres que dos formatos comparten número?**
+**5. ¿Renombrar los archivos cambia el orden de lectura?**
 
 <details><summary>Respuesta</summary>
 
-Asignar uno nuevo al que tenga menos historial, actualizar archivo, créditos y ficha, y avisar a los receptores para evitar duplicados.
+No. El orden lo fija el spine. Renombrar sin actualizar las referencias solo rompe enlaces.
 
 </details>
 
-**6. ¿Cómo se sabe dónde cortar los guiones?**
+**6. ¿Para qué sirve `linear="no"`?**
 
 <details><summary>Respuesta</summary>
 
-Por los rangos de grupos y titulares que publica la agencia internacional y actualizan las agencias; no se deduce del número solo.
+Para marcar contenido auxiliar que no se lee en la secuencia principal, como soluciones o notas aparte. Debe seguir siendo alcanzable.
 
 </details>
 
-**7. ¿Qué arriesgas al aceptar el ISBN gratuito de una plataforma?**
+**7. ¿Qué diferencia hay entre `toc.ncx` y el documento de navegación?**
 
 <details><summary>Respuesta</summary>
 
-Que figure la plataforma como titular y que el número no pueda usarse en otros canales. Hay que leer sus condiciones vigentes.
+El primero es la navegación propia de EPUB 2, conservada a veces por compatibilidad. EPUB 3 exige el documento de navegación en XHTML.
 
 </details>
 
-**8. ¿Por qué conviene guardar el ISBN como texto en una hoja de cálculo?**
+**8. Antes de añadir al spine un capítulo que falta, ¿qué compruebas?**
 
 <details><summary>Respuesta</summary>
 
-Porque una columna numérica puede transformarlo en notación científica o alterar ceros, y entonces se envía un identificador mutilado. Como texto se conserva íntegro.
+Que su ausencia no sea intencionada, que la versión del archivo sea la aprobada y que su posición sea la correcta. Después se valida y se recorre el libro.
 
 </details>
 
-**9. ¿Un estuche con tres tomos necesita su propio número?**
+**9. El libro abre sin índice en la aplicación, pero los capítulos se leen. ¿Dónde miras?**
 
 <details><summary>Respuesta</summary>
 
-Si se vende como producto aparte, sí, además de los números de cada tomo. Así los pedidos distinguen el conjunto de los volúmenes sueltos.
+En el documento de navegación: que esté declarado en el manifiesto con la propiedad que lo identifica, que tenga el elemento de navegación de tipo tabla de contenido y que sea XML bien formado. El spine parece estar funcionando, porque los capítulos se leen en orden.
+
+</details>
+
+**10. ¿Por qué un enlace puede abrir el archivo correcto y aun así fallar?**
+
+<details><summary>Respuesta</summary>
+
+Porque el fragmento que sigue al signo de almohadilla apunta a un identificador que ya no existe o cambió. El programa abre el documento y cae al principio en lugar del punto buscado.
 
 </details>
 
@@ -364,73 +467,72 @@ Si se vende como producto aparte, sí, además de los números de cada tomo. As�
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| ISBN | International Standard Book Number | Identificador de trece dígitos de un producto editorial. |
-| Prefijo | GS1 prefix | Primeros tres dígitos, 978 o 979. |
-| Grupo de registro | registration group | Elemento que señala país, región o área lingüística. |
-| Elemento del titular | registrant element | Parte asignada a quien recibió el bloque. |
-| Dígito de control | check digit | Cifra calculada para detectar errores de transcripción. |
-| Agencia ISBN | ISBN agency | Organismo que asigna números en un país o región. |
-| Producto | product | Unidad que se vende y entrega: edición y formato concretos. |
-| Edición | edition | Versión de una publicación distinguible de otras por su contenido o forma. |
+| Contenedor | container | Comprimido y archivos fijos que envuelven una publicación EPUB. |
+| Documento del paquete | package document | Archivo XML con metadatos, manifiesto y orden de lectura. |
+| Manifiesto | manifest | Lista de todos los recursos de la publicación y su tipo. |
+| Spine | spine | Secuencia de documentos que define el orden de lectura. |
+| Documento de contenido | content document | XHTML o SVG con el contenido que se lee. |
+| Documento de navegación | navigation document | XHTML que ofrece la tabla de contenido y otras listas de enlaces. |
+| Tipo de medio | media type | Etiqueta que identifica la clase de un archivo, como texto CSS o imagen JPEG. |
+| XML bien formado | well-formed XML | Documento que respeta las reglas de cierre, anidación y comillas. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es la hoja de ISBN por formato de un título, con los cálculos de control y las decisiones sobre cambios.
+El artefacto es `anatomia-epub.md`, con el diagrama anotado de un EPUB real.
 
 Lista de verificación:
 
-- Un número distinto para cada producto.
-- Cada dígito de control calculado a mano y correcto.
-- La relación entre formatos y ediciones anotada.
-- Cinco decisiones sobre cambios, cada una con razón.
-- Comparación entre cubierta, créditos y un catálogo, con fecha.
-- Los números inventados están marcados como ficticios.
+- Aparecen contenedor, documento del paquete, manifiesto, spine y navegación.
+- Cada pieza tiene función y consecuencia si falta.
+- La tabla cruza identificadores y archivos sin contradicciones.
+- El fallo provocado está descrito con síntoma, causa y reparación.
+- Constan herramientas, versiones y fecha.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Cálculo | Errores o sin mostrar | Correcto y mostrado | Además explica qué error no detectaría |
-| Asignación | Formatos compartidos | Uno por producto | Planifica ediciones futuras y el bloque |
-| Decisiones | Sin razones | Razonadas | Distingue casos grises y a quién consultar |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Enumera archivos sin explicar cómo se relacionan. |
+| Suficiente | Sigue la cadena del contenedor al capítulo y diagnostica un fallo. |
+| Sólido | Además distingue errores de decisiones intencionadas y deja un registro que otra persona puede repetir. |
 
 ## Límites
 
-No cubre los procedimientos, tarifas o requisitos de cada agencia nacional, que varían y cambian; consulta la de tu país. No trata el ISMN para música notada ni identificadores de obra. Las plataformas pueden no exigir ISBN para ciertos formatos y aplicar sus propios códigos; verificar vigencia. Lo relativo a depósito legal y derechos depende de la ley aplicable y no es asesoría legal.
+La clase recorre la estructura común y no la especificación completa. No trata a fondo los recursos alternativos, la sincronización de audio, el código ejecutable ni el cifrado. Los nombres de carpetas y las plantillas varían entre herramientas; lo que se mantiene es el papel de cada pieza.
 
-Si usas un asistente de IA para calcular o redactar la hoja, comprueba cada dígito a mano o con una hoja de cálculo, porque puede fallar en sumas y proponer números verosímiles; declara su uso. No inventes un ISBN para una prueba que alguien pueda confundir con un producto real.
+No es necesario escribir un EPUB a mano para producir libros. Sí conviene saber leerlo para revisar. Si empleas un asistente de inteligencia artificial para interpretar un fragmento, contrasta su explicación con la especificación y con la validación, y no le envíes textos inéditos sin permiso de quien tiene los derechos.
 
-### ¿Puedo poner el ISBN de una edición en la segunda si cambié «poco»?
+Sobre derechos y ética: abrir un archivo para aprender de tu propia publicación es distinto de desproteger o copiar la de otra persona. La legalidad de eludir protecciones depende de la ley aplicable; esto no es asesoría legal. Sobre accesibilidad: una estructura correcta es condición necesaria, no suficiente.
 
-Depende de si «poco» es algo que un comprador necesita distinguir. Si hay dudas, escribe lo que cambió y consulta a la agencia antes de imprimir.
+### ¿Conviene guardar la carpeta descomprimida?
 
-### ¿El ISBN es obligatorio para publicar?
+Puede servir como área de trabajo, pero decide cuál es la versión que manda: la carpeta o el archivo que distribuyes. Si corriges en una y publicas la otra, los cambios se pierden. Lo habitual es conservar la fuente del texto en un solo sitio, generar desde ella y anotar cualquier retoque hecho a mano sobre el paquete, para repetirlo en la siguiente exportación.
 
-En muchos contextos no es una obligación legal universal, pero sí un requisito práctico de librerías, distribuidores y bibliotecas. La obligación concreta depende del país y del canal.
+### ¿Necesito la carpeta `OEBPS`?
 
-### ¿Qué pasa si no tengo presupuesto para más números?
+No. Es una convención. Lo que cuenta es que `container.xml` señale el paquete y que las rutas del paquete sean coherentes con la disposición real.
 
-No reutilices uno: es preferible publicar un formato sin ISBN en el canal que no lo exija, o posponerlo, antes que compartir el número de otro producto. Averigua si tu agencia ofrece compra unitaria o bloques mayores.
+### ¿Puedo usar un programa para no tocar el código?
+
+Sí, y suele ser lo más seguro. Entender la estructura te permite revisar lo que el programa hizo y detectar cuando deja restos o marca mal un encabezado.
 
 ## Fuentes
 
-- International ISBN Agency, *ISBN Users' Manual*, séptima edición. Qué respalda: estructura, asignación y criterios sobre cambios que piden un nuevo número (oficial, consultada el 2026-12-26 la página del manual; el texto completo no se revisó en esta versión).
-- International Organization for Standardization, ISO 2108, Information and documentation, International Standard Book Number (ISBN). Qué respalda: la definición normativa del identificador (sugerida, no consultada en esta versión).
-- International ISBN Agency, rangos de grupos y titulares publicados. Qué respalda: la posición de los guiones (sugerida, no consultada en esta versión).
-- Agencia del ISBN de tu país. Qué respalda: requisitos, tarifas y orientación en casos límite (sugerida, no consultada en esta versión).
-- GS1, especificaciones generales. Qué respalda: la relación entre el número de producto y el código de barras (sugerida, no consultada en esta versión).
+- W3C, EPUB 3.3, Recomendación. Qué respalda: la estructura del contenedor, `mimetype`, `container.xml`, los metadatos obligatorios, el manifiesto, el spine y el documento de navegación (oficial, consultada el 2026-12-26).
+- W3C, EPUB 3.4, borrador de Recomendación Candidata. Qué respalda: que existe una versión posterior en fase previa a Recomendación (oficial, consultada el 2026-12-26).
+- W3C, documentación y repositorio de EPUBCheck. Qué respalda: la herramienta de validación (oficial, consultada el 2026-12-26).
+- W3C, Extensible Markup Language (XML) 1.0. Qué respalda: la noción de documento bien formado (sugerida, no consultada en esta versión).
+- Documentación del editor Sigil. Qué respalda: la edición de la estructura de un EPUB desde un programa (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El ISBN reaparece en Metadatos para librerías y distribuidores, en Metadatos en EPUB y PDF y en el Simulador: corregir un feed ONIX defectuoso, donde un dígito erróneo es una de las fallas sembradas. Su relación con la identificación de personas y de productos se completa en ISNI, GTIN y códigos de barras.
-
-El siguiente paso es ISSN, DOI, ORCID y otros identificadores. Allí verás que no todo lo que se publica es un libro: una revista, un artículo y una persona autora necesitan llaves distintas. Guarda tu hoja; te servirá para contrastar qué se identifica en cada caso.
+Esta clase abre por dentro lo que en Del libro físico al libro digital viste desde fuera y da sentido técnico a lo que hiciste en Sigil. El documento de navegación reaparece en Navegación, tabla de contenido y landmarks y la comprobación sistemática en Validación con EPUBCheck. Antes, en EPUB reflowable y fixed layout, decidirás si el contenido de esos documentos debe fluir o quedar fijado en la página.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.01](../../27/01/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.03 →](../../27/03/README.md)**
+**[← Clase 27.01](../../27/01/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.03 →](../../27/03/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -83,13 +83,13 @@ El rol importa porque el ruido del mercado es alto y la atención limitada. Una 
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 40 · Marketing del libro y comunidad](../classes/40/01/README.md)** (clases 40.01–40.26)
-  - [40.05 · Dossier de prensa y nota de prensa](../classes/40/05/README.md)
-  - [40.06 · Relaciones con medios y reseñistas](../classes/40/06/README.md)
-  - [40.07 · Lanzamiento: calendario y plan](../classes/40/07/README.md)
-  - [40.08 · Presentaciones y eventos](../classes/40/08/README.md)
-  - [40.18 · Premios y reconocimientos](../classes/40/18/README.md)
-  - [40.24 · Ética del marketing: reseñas falsas y manipulación](../classes/40/24/README.md)
+- **[Parte 41 · Marketing del libro y comunidad](../classes/41/01/README.md)** (clases 41.01–41.26)
+  - [41.05 · Dossier de prensa y nota de prensa](../classes/41/05/README.md)
+  - [41.06 · Relaciones con medios y reseñistas](../classes/41/06/README.md)
+  - [41.07 · Lanzamiento: calendario y plan](../classes/41/07/README.md)
+  - [41.08 · Presentaciones y eventos](../classes/41/08/README.md)
+  - [41.18 · Premios y reconocimientos](../classes/41/18/README.md)
+  - [41.24 · Ética del marketing: reseñas falsas y manipulación](../classes/41/24/README.md)
 - **[Parte 18 · Oratoria y entrevista](../classes/18/01/README.md)** (clases 18.01–18.18)
   - [18.06 · Presentación de libros y lecturas públicas](../classes/18/06/README.md)
   - [18.11 · Preparar una entrevista](../classes/18/11/README.md)

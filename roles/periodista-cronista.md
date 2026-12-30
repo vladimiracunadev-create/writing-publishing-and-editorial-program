@@ -104,16 +104,16 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
   - [18.16 · Transcribir y editar una entrevista](../classes/18/16/README.md)
   - [18.17 · Ética de la entrevista: consentimiento y citas](../classes/18/17/README.md)
   - [18.18 · Proyecto: entrevista publicada con dossier](../classes/18/18/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
-  - [33.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/33/02/README.md)
-  - [33.05 · Archivos, hemerotecas y fuentes orales](../classes/33/05/README.md)
-  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
-  - [33.13 · Entrevistas como fuente](../classes/33/13/README.md)
-- **[Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../classes/48/01/README.md)**
-  - [48.01 · Ética editorial: principios](../classes/48/01/README.md)
-  - [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md)
-  - [48.06 · Conflictos de interés](../classes/48/06/README.md)
-  - [48.13 · Gestión de errores y rectificación pública](../classes/48/13/README.md)
+- **[Parte 34 · Investigación y documentación](../classes/34/01/README.md)**
+  - [34.02 · Tipos de fuente: primaria, secundaria, terciaria](../classes/34/02/README.md)
+  - [34.05 · Archivos, hemerotecas y fuentes orales](../classes/34/05/README.md)
+  - [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
+  - [34.13 · Entrevistas como fuente](../classes/34/13/README.md)
+- **[Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../classes/49/01/README.md)**
+  - [49.01 · Ética editorial: principios](../classes/49/01/README.md)
+  - [49.05 · Censura, autocensura y libertad de expresión](../classes/49/05/README.md)
+  - [49.06 · Conflictos de interés](../classes/49/06/README.md)
+  - [49.13 · Gestión de errores y rectificación pública](../classes/49/13/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -128,7 +128,7 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 
 - **Modalidades:** redacción presencial, trabajo remoto, terreno y viajes según la fuente; horarios variables, con picos por coyuntura.
 - **Remuneración:** sueldo en redacciones; honorarios por nota o reportaje, por palabra o por proyecto en freelance; becas y fondos de periodismo; regalías de libros; talleres y charlas (sin cifras).
-- **Contratación:** contratos laborales o de prestación de servicios; cesión de derechos y reutilización de textos; cláusulas de protección de fuentes y defensa legal (ver [11.19](../classes/11/19/README.md) y [36.20](../classes/36/20/README.md)).
+- **Contratación:** contratos laborales o de prestación de servicios; cesión de derechos y reutilización de textos; cláusulas de protección de fuentes y defensa legal (ver [11.19](../classes/11/19/README.md) y [37.20](../classes/37/20/README.md)).
 - **Seguridad:** protocolos de seguridad física y digital en coberturas de riesgo; protección de fuentes.
 - **Estabilidad:** el sector atraviesa cambios de modelo de negocio; conviene diversificar competencias.
 
@@ -136,11 +136,11 @@ La línea editorial, el titular final, la publicación y las decisiones legales 
 
 - Publicar sin contrastar; confiar en una sola fuente; copiar de otros medios sin verificar.
 - Revelar fuentes protegidas o no respetar el off the record pactado ([11.03](../classes/11/03/README.md)).
-- Difamación, injuria o vulneración de privacidad ([36.20](../classes/36/20/README.md)).
-- Conflictos de interés no declarados ([48.06](../classes/48/06/README.md)).
+- Difamación, injuria o vulneración de privacidad ([37.20](../classes/37/20/README.md)).
+- Conflictos de interés no declarados ([49.06](../classes/49/06/README.md)).
 - Citas descontextualizadas o editadas de modo engañoso ([18.17](../classes/18/17/README.md)).
-- Plagio y reutilización no declarada de textos propios y ajenos ([33.09](../classes/33/09/README.md)).
-- Uso de IA sin verificación ni transparencia ([32.09](../classes/32/09/README.md) y [48.08](../classes/48/08/README.md)).
+- Plagio y reutilización no declarada de textos propios y ajenos ([34.09](../classes/34/09/README.md)).
+- Uso de IA sin verificación ni transparencia ([33.09](../classes/33/09/README.md) y [49.08](../classes/49/08/README.md)).
 - No rectificar errores o hacerlo sin visibilidad.
 
 ## ✅ Señales de que estás listo/a

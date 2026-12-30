@@ -8,7 +8,7 @@
 
 **[← Clase 22.16](../../22/16/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.18 →](../../22/18/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 </div>
 
@@ -417,7 +417,7 @@ El siguiente paso es Autor híbrido: tradicional y autopublicado. Una campaña e
 
 **[← Clase 22.16](../../22/16/README.md) · [📘 Bloque 22](../../../partes/22-autor-profesional-y-negocio.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 22.18 →](../../22/18/README.md)**
 
-[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-autopublicacion-y-plataformas-online.md)
+[⏮ Bloque 21](../../../partes/21-editorial-tradicional-y-cargos.md) · [Bloque 23 ⏭](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

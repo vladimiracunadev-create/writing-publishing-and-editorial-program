@@ -1,403 +1,377 @@
 <div align="center">
 
-# 📗 Clase 37.17 — Gobernanza y toma de decisiones
+# 📗 Clase 37.17 — Derechos y plataformas digitales
 
-**Bloque 37 · La editorial como empresa · clase 17 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 17 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.16](../../37/16/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.18 →](../../37/18/README.md)**
+**[← Clase 37.16](../../37/16/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.18 →](../../37/18/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En las clases anteriores construiste casi todos los datos que una editorial necesita para decidir: un modelo, un catálogo, costos, precios, puntos de equilibrio, caja, presupuesto, indicadores. Falta una pieza que ninguna hoja de cálculo entrega: quién decide, con qué regla y cómo se deja constancia.
+Traes de Cesión, licencia y reversión de derechos la diferencia entre transferir y autorizar, de Derechos subsidiarios: traducción, audio, adaptación la idea de que cada uso es un derecho separado y de Piratería y gestión de infracciones cómo funcionan los avisos y las retiradas. Ahora aplicas todo a los contratos que aceptas con un clic: tiendas, comunidades de lectura, redes y servicios de contenido.
 
-Traes de Editorial tradicional y cargos el mapa de funciones de una casa, y de Selección de títulos y análisis de viabilidad la ficha que evalúa una propuesta. También el tablero de indicadores, con umbrales que piden una acción. Ahora aprenderás a dar a esas acciones un responsable y una autoridad.
+El caso conductor es ficticio. Valeria Salcedo escribe una novela por entregas. La publica primero en una comunidad de lectura, piensa venderla después en una tienda de ebooks y usa una red social para fragmentos. Una editorial le pregunta si todavía puede licenciar la obra en exclusiva. Valeria no recuerda qué aceptó.
 
-El caso es ficticio: Editorial Arrayán, dirigida por Inés Valdés, con Tomás Rey en administración y producción. Se suma Paula Ríos, una socia que aportó capital y participa en las decisiones grandes, y un pequeño comité consultivo. Las cifras están inventadas y se expresan en unidades monetarias (um).
+Vas a producir `terminos-plataformas.md`: un resumen de las condiciones de dos plataformas, con las licencias que concedes, las obligaciones que asumes, las formas de salida y la fecha de consulta.
 
-Al terminar producirás un documento llamado `reglas-decision.md`, con roles, montos de aprobación, manejo de conflictos de interés y un registro de decisiones con al menos tres entradas.
+Las condiciones cambian, a veces sin grandes anuncios. Los ejemplos se consultaron el 2026-12-26 y deben volver a verificarse. No es asesoría legal.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es la gobernanza de una editorial y diferenciarla de la gestión diaria y de la propiedad.
-2. Asignar para cada tipo de decisión quién propone, quién opina, quién decide y quién debe ser informado.
-3. Fijar umbrales de aprobación según costo, riesgo y reversibilidad.
-4. Identificar conflictos de interés y aplicar un procedimiento para declararlos y gestionarlos.
-5. Separar el gusto personal de la decisión de negocio sin eliminar el criterio editorial.
-6. Registrar decisiones con sus razones, supuestos y fecha de revisión.
-7. Revisar decisiones pasadas sin confundir un mal resultado con una mala decisión.
+1. Explicar qué licencia concede quien sube contenido y por qué una plataforma la necesita.
+2. Localizar en unas condiciones el alcance, el territorio, el plazo, la exclusividad y la revocabilidad.
+3. Identificar garantías, indemnidad y otras obligaciones que asumes.
+4. Describir cómo funcionan los filtros, avisos, retiradas y apelaciones.
+5. Valorar qué queda del contenido cuando sales de la plataforma.
+6. Detectar choques entre condiciones de plataforma y contratos editoriales.
+7. Comparar dos plataformas y decidir con fecha y fuentes.
 
 ## Por qué importa
 
-Inés lleva años soñando con un libro de fotografía de gran formato sobre los humedales. Cuesta, según sus estimaciones, 14.000 um, casi la mitad de lo que la casa gasta en un año en producción. Lo quiere porque es hermoso y porque conoce al fotógrafo desde hace veinte años. Paula, que puso dinero, se entera por una cena. Tomás descubre el encargo cuando llega la primera factura.
+Casi nadie lee las condiciones antes de aceptar, y casi todos descubren después lo que decían. Una licencia amplia puede no quitarte la titularidad y aun así dificultar una exclusiva, una adaptación o una retirada. Una garantía aceptada sin mirar puede obligarte a responder por una imagen ajena. Una regla de contenido puede desactivar tu cuenta.
 
-Ninguno de los tres ha hecho nada ilegal. Lo que falta es una regla que diga que un gasto así no se compromete sin que dos personas lo aprueben y sin declarar la relación personal. Sin esa regla, la decisión depende del entusiasmo de quien está presente y el desacuerdo llega cuando ya no se puede deshacer.
+No se trata de desconfiar de todo servicio. Las plataformas necesitan permisos para funcionar. La cuestión es cuáles, con qué límites y si te sirven para lo que quieres hacer.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Roles | Cada decisión tiene un decisor conocido | Evita vetos informales y decisiones huérfanas |
-| Umbrales | El tamaño del riesgo fija la formalidad | La casa no se detiene por lo pequeño ni se precipita en lo grande |
-| Comité | Varias miradas antes de comprometer | Corrige sesgos del que propone |
-| Conflictos | Se declaran y se apartan | Protege la confianza y la calidad de la decisión |
-| Registro | Razones y supuestos escritos | Permite revisar y aprender |
-| Revisión | Fecha para comprobar supuestos | Permite corregir a tiempo |
+| Licencia de usuario | Permiso que das para operar el servicio | Define qué pueden hacer con tu obra |
+| Garantías | Afirmaciones de que tienes derechos | Si fallan, respondes |
+| Moderación | Reglas, filtros y revisión | Puede ocultar o retirar contenido |
+| Notificación y apelación | Canales para avisar y discutir | Es tu defensa |
+| Salida | Cómo termina y qué permanece | Afecta tu libertad futura |
+| Cambios | La plataforma modifica condiciones | Exige revisar de nuevo |
 
 ## La idea, paso a paso
 
-### Qué es la gobernanza
+### Qué es un contrato de adhesión
 
-La **gobernanza** es el conjunto de reglas y prácticas que determinan quién tiene autoridad para decidir qué, cómo se decide, cómo se rinden cuentas y cómo se controla. No es lo mismo que la **gestión**, que es ejecutar el trabajo diario, ni que la **propiedad**, que es de quién es la empresa.
+Las **condiciones de servicio** son un contrato que no negocias: aceptas o no usas el servicio. Se llaman contratos de adhesión. Eso no los hace inválidos, pero sí significa que la protección contra cláusulas abusivas dependerá de la ley aplicable, en especial si actúas como consumidor y no como profesional. Muchas veces las condiciones incluyen la ley y el tribunal que se aplicarán; puede ser un país distinto del tuyo.
 
-En una microeditorial las tres cosas suelen recaer en una persona. Aun así hay gobernanza, aunque invisible: la persona decide con sus propias reglas, a menudo cambiantes. Hacerlas explícitas no la encarcela; le permite ver cuándo se está saltando lo que ella misma consideró prudente en un día tranquilo.
+Antes de evaluar cláusulas, pregúntate quién es la otra parte (una empresa concreta, quizá con filiales), qué documento rige (las condiciones generales, más políticas específicas, más avisos) y en qué fecha. Lo que se enlaza suele formar parte del acuerdo.
 
-**Ejemplo.** «Ningún título que cueste más de 4.000 um se contrata sin dos aprobaciones» es una regla de gobernanza. «La correctora entrega el viernes» es gestión.
+### Por qué una plataforma pide una licencia
 
-**Contraejemplo.** «Somos un equipo horizontal y decidimos todo juntos» suena bien y puede significar que nadie decide, o que decide quien habla más fuerte.
+Cuando subes un texto, el servicio lo copia en servidores, lo transforma a otros formatos, lo envía a dispositivos de lectores y lo muestra en listas de recomendación. Cada uno de esos actos podría estar reservado a ti. Sin una autorización, la plataforma infringiría al hacer lo que le pides.
 
-### Propiedad, dirección y consejo
+De ahí que casi toda condición incluya una **licencia de contenido**: tú conservas la titularidad y autorizas ciertos actos. La discusión no es si hay licencia, sino su alcance. Los elementos que debes buscar son los mismos que en un contrato editorial: actos autorizados, fines, territorio, plazo, exclusividad, posibilidad de sublicenciar, gratuidad o pago, revocabilidad y qué pasa al terminar.
 
-Cuando hay socios, conviene distinguir lo que corresponde a cada uno. Quien tiene una parte de la sociedad tiene derechos que la ley y los documentos societarios definen: qué se decide por mayoría, qué exige acuerdo de todos, cómo se reparten resultados. Quien dirige decide el día a día dentro de lo que los dueños autorizan. Un **consejo consultivo** aporta opinión sin autoridad de decidir, a menos que se le dé.
+### Una frase desarmada paso a paso
 
-Las formas societarias, sus órganos y sus obligaciones cambian según el país. Esto depende de la ley aplicable y no es asesoría legal. Lo que sí puedes hacer sin abogado es preguntarte, antes de redactar, qué quieren decidir los socios personalmente y qué delegan, y llevar esas respuestas al profesional que redacte los estatutos o el acuerdo entre socios.
+Practica con una cláusula inventada: «Al subir Contenido, concedes a la Plataforma y a sus afiliadas una licencia mundial, no exclusiva, sublicenciable y libre de regalías para alojar, reproducir, adaptar, mostrar y distribuir el Contenido en relación con los Servicios y su promoción, durante el tiempo que el Contenido permanezca en el Servicio».
 
-![Tres niveles anidados de decisión en una editorial: reglas generales de la casa, decisiones de cartera y decisiones de cada título](../../../assets/diagramas/clases/37-17-2.svg)
+Léela por partes. Quién recibe el permiso: la plataforma y sus afiliadas, es decir, un grupo de empresas que quizá no conoces. Dónde: en todo el mundo. Qué tipo: no exclusiva, así que puedes licenciar a otros; sublicenciable, así que ellos pueden pasar el permiso a terceros. Precio: ninguno por esos actos. Qué actos: incluye «adaptar», que es más que copiar; conviene preguntar qué significa, si solo ajustar formatos o algo mayor. Para qué: en relación con los servicios y su promoción; esa frase limita, pero la palabra «promoción» puede abarcar anuncios. Cuánto dura: mientras el contenido permanezca. Eso sugiere que borrarlo termina la licencia, pero revisa la cláusula de supervivencia, que puede decir lo contrario para copias ya compartidas.
 
-Las capas ordenan las decisiones por alcance: la regla general encierra la cartera y la cartera encierra cada título. La conclusión es que un título no debería contradecir la cartera ni la cartera las reglas de la casa; cuando lo hace, o se cambia la regla de forma consciente o se descarta el título. Deja de valer en casas de un solo título, donde los niveles se funden en la misma conversación.
+El ejercicio muestra que una cláusula no se evalúa con una sola palabra. «No exclusiva» suena tranquilizador; «sublicenciable» y «adaptar» pueden pesar más. Anota junto a cada parte qué te preocupa, qué aceptas y qué preguntarías.
 
-### El recorrido de una decisión
+### Los adjetivos que importan
 
-Antes de repartir papeles conviene ver los pasos por los que pasa cualquier decisión importante, desde la idea hasta que se comprueba.
+**No exclusiva** significa que puedes conceder el mismo permiso a otros. **Exclusiva** lo impide. Algunos programas de tiendas exigen exclusividad a cambio de ventajas, como condición separada: léela.
 
-![Secuencia de seis pasos de una decisión editorial: propuesta, datos y criterio, conflicto de interés, deliberación, resolución y revisión](../../../assets/diagramas/clases/37-17-1.svg)
+**Irrevocable** significa que no puedes retirarla por tu sola voluntad mientras dure lo pactado. **Perpetua** indica que no tiene fecha de fin. **Mundial** cubre todos los territorios, salvo que se limiten. **Sublicenciable** permite que la plataforma autorice a terceros. **Libre de regalías** significa que no te pagarán por esos actos específicos, aunque cobres por las ventas según otra cláusula.
 
-La secuencia pone el conflicto de interés antes de la deliberación y la revisión al final. Se ve que una decisión no termina cuando se aprueba: termina cuando se mira si los supuestos se cumplieron. La conclusión es que saltarse el registro impide revisar y que declarar el conflicto tarde contamina la discusión. La figura deja de valer en decisiones pequeñas y repetidas, que se resuelven con una regla ya escrita, y en emergencias, donde se actúa primero y se registra enseguida.
+Una frase con las cinco palabras juntas no implica que te «roben» la obra, pero sí que el permiso es muy amplio y conviene ver a qué actos se refiere y para qué.
 
-El primer paso es el que más se descuida. Una propuesta oral, contada con entusiasmo, no permite comparar. Pide siempre la misma forma: qué se decide, cuánto cuesta en total, cuándo hay que pagar, qué alternativa existe y qué pasa si no se decide ahora. Una propuesta que no puede llenar esas cinco líneas todavía no está lista para el comité.
+### Un ejemplo consultado: una tienda de publicación
 
-### Los roles de una decisión
+Las condiciones de Kindle Direct Publishing, en la versión fechada el 21 de octubre de 2026 que se consultó para esta clase, conceden a las empresas de Amazon una licencia no exclusiva e irrevocable, durante la vigencia del acuerdo, para imprimir y distribuir tus libros en los formatos que ofreces por el programa. La concesión comprende la venta y exhibición en sus sitios, el almacenamiento para que los clientes vuelvan a descargar, el uso de tus marcas y porciones de los libros para promoción, y la posibilidad de que filiales y contratistas ejerzan esos derechos. Sobre metadatos, descripciones e imágenes que entregas, la plataforma puede usarlos como estime. La licencia es mundial salvo que indiques limitaciones por el procedimiento previsto.
 
-Para cada tipo de decisión, separa cuatro papeles. **Propone**, quien trae la idea con la información. **Opina**, quienes deben ser consultados. **Decide**, una persona o un órgano con una regla. **Informado**, quienes deben saberlo para hacer su trabajo.
+Tres cosas saltan a la vista. No es exclusiva, así que por sí sola no impide vender en otro lado, pero debes revisar los programas opcionales que puedan exigir exclusividad. Es irrevocable mientras dure el acuerdo, no eterna: salir es la vía. Y afecta a materiales de promoción y metadatos, no solo al interior del libro.
 
-| Decisión | Propone | Opina | Decide | Se informa |
-| --- | --- | --- | --- | --- |
-| Contratar título hasta 4.000 um | Inés | Tomás (números) | Inés | Paula |
-| Contratar título sobre 4.000 um | Inés | Comité | Inés y Paula | Tomás |
-| Cambiar precio de un libro | Tomás | Inés | Inés | Distribuidora |
-| Reimprimir | Tomás | Inés | Tomás dentro del presupuesto | Inés |
-| Retirar un libro | Inés | Asesor legal | Inés y Paula | Distribuidora y autor |
-| Contratar persona | Inés | Tomás | Inés y Paula | Equipo |
+### Los materiales que también licencias
 
-Cada casilla de «decide» tiene una respuesta, no dos ni ninguna. Cuando ponen dos nombres, aclara si se requieren ambos o si cualquiera puede. «Inés y Paula» significa las dos: si una no está de acuerdo, no se hace.
+El libro no es lo único que entregas. La portada, la biografía, la foto del autor, la descripción, las categorías y las palabras clave son contenido con derechos propios o de terceros. Una descripción copiada de la contraportada de otra edición puede no ser tuya; una foto de autor puede pertenecer al fotógrafo que la hizo; una portada de un diseñador puede tener una cesión limitada a la edición impresa. Como las condiciones pueden permitir el uso amplio de esos elementos para promoción, el permiso que obtuviste para el interior quizá no alcance.
 
-**Límite.** La tabla no sustituye el juicio. Surgirán decisiones que no caben en ninguna fila. Para ellas define un decisor por defecto y el compromiso de añadir la fila después.
+Antes de publicar, repasa cada uno en tu registro de permisos. Para la portada, confirma que el encargo permite la distribución digital, la miniatura en tiendas y la promoción en redes. Para la foto, pide autorización escrita. Para reseñas o frases de otros autores que uses como reclamo, guarda el permiso de cada uno.
 
-### Qué decide cada quien en la práctica: tres situaciones
+Un caso frecuente es la imagen generada o editada con herramientas cuyas condiciones limitan el uso comercial. Comprueba las condiciones de la herramienta además de las de la plataforma, y decide qué declaras. La clase siguiente desarrolla el asunto.
 
-**Una reimpresión urgente.** La distribuidora pide 400 ejemplares de un título agotado. La regla dice que Tomás reimprime dentro del presupuesto. Comprueba existencias, velocidad de venta reciente y caja. Si el costo cabe y la venta de los últimos tres meses justifica la cantidad, decide y avisa a Inés. Si la tirada pedida supera lo que la venta explica, sube la decisión.
+### Las garantías y la indemnidad
 
-**Un descuento a una cadena.** La cadena pide cinco puntos más de descuento a cambio de exhibición. La regla asigna cambios de condiciones a Inés con opinión de Tomás, quien calcula el margen. Con el neto actual de 6 um y variable de 3 um, cinco puntos sobre un precio de 14 um son 0,7 um menos, es decir casi un cuarto del margen. La cifra se presenta antes de decidir y no después.
+Las mismas condiciones piden que declares que tienes autoridad y todos los derechos necesarios antes de entregar, que tu contenido no infringe derechos ajenos ni viola leyes, que cumple las especificaciones técnicas, que pagarás su parte a los cotitulares y que no manipularás el programa. Además, incluyen **indemnidad**: en la medida que la ley lo permita, debes indemnizar, defender y mantener a salvo a la empresa frente a pérdidas derivadas de incumplir o de que se alegue incumplimiento, incluidos honorarios razonables de abogados.
 
-**Un autor que pide retirar su libro.** No basta con que Inés quiera o no quiera. La regla exige dos decisores y consulta legal, porque el contrato define si puede hacerse, qué pasa con el stock y quién paga. Se registra la petición, la respuesta y el plazo.
+La consecuencia es concreta: si incluyes una foto sin permiso y alguien reclama, el riesgo no queda en la plataforma. Vuelve al registro de permisos antes de subir nada. La **Auditoría prepublicación** de Autopublicación y plataformas online es exactamente para eso.
 
-En las tres situaciones el patrón es el mismo: quién propone, qué datos, quién decide y qué se anota. La regla no elimina la conversación; la ordena.
+### La duración y la salida
 
-### Los umbrales
+Las condiciones consultadas permiten que cualquiera de las partes termine el acuerdo; dicen que la empresa detendrá la venta de libros digitales y la impresión a pedido de libros impresos dentro de cinco días hábiles desde tu aviso; y que ciertas secciones, entre ellas la concesión de derechos y las garantías, sobreviven a la terminación. También permiten retener regalías durante tres meses tras la terminación para cubrir posibles reembolsos o compensaciones.
 
-Un **umbral de aprobación** es una cifra o condición que cambia quién debe decidir. No puede ser solo dinero. Considera cuatro criterios: el **monto** comprometido, el **riesgo** legal o de reputación, la **reversibilidad** y el **compromiso en el tiempo**, porque un contrato de diez años pesa más que un gasto puntual del mismo valor.
+Que sobreviva una cláusula no significa que sigan vendiendo tu libro: significa que ciertos efectos (como la defensa de reclamos o las copias ya vendidas) continúan. Lee qué sobrevive y por qué. Los ejemplares y descargas ya entregados a lectores no desaparecen con tu salida.
 
-![Cuatro cuadrantes que cruzan la reversibilidad de una decisión con su costo para elegir el grado de formalidad que merece](../../../assets/diagramas/clases/37-17-3.svg)
+### Los cambios de condiciones
 
-La matriz cruza si puedes deshacer lo decidido y cuánto cuesta. Lo que se ve es que la formalidad debe crecer con ambos factores; el caso caro e irreversible merece dos firmas y escenarios, el barato y reversible solo un aviso. Deja de valer cuando algo barato e irreversible afecta a la reputación, como publicar una afirmación grave sobre una persona: el costo en dinero es pequeño y el daño, grande, así que se trata como el cuadrante más exigente.
+Las plataformas reservan el derecho de modificar. En el ejemplo consultado, se puede avisar por publicación, correo, foro, banner u otro medio razonable; los cambios a las regalías o a la concesión de derechos requieren al menos dos de esos métodos y se vuelven obligatorios a los 30 días o cuando los aceptas, lo que ocurra primero; si no estás de acuerdo, la salida es retirar los libros y dejar el programa.
 
-**Cómo fijar la cifra.** Relaciona el umbral con lo que la casa puede perder sin ahogarse. Si la caja mínima prudente es 3.000 um y un título fallido puede dejarte sin ella, el umbral debe estar bien por debajo. Para Arrayán, 4.000 um es un supuesto elegido por los dueños, no un número de mercado. Revísalo cuando cambie el tamaño de la casa.
+Deduce una rutina: guarda la versión que aceptaste, anota la fecha, revisa correos y avisos, y repasa las condiciones cada cierto tiempo y siempre antes de firmar un contrato de exclusividad.
 
-**Evita el fraccionamiento.** Si la regla dice 4.000 um, alguien podría partir un proyecto de 14.000 en cuatro pedidos de 3.500. Aclara que el umbral se aplica al proyecto completo, con todos sus costos comprometidos o previsibles.
+### Otro modelo: una comunidad de lectura
 
-### El comité en la casa pequeña
+Las condiciones de Wattpad, con fecha de revisión 13 de mayo de 2019 según la página consultada, dicen que conservas los derechos sobre lo que creas y publicas. Otorgas una licencia no exclusiva para publicarlo en sus servicios, con usos relacionados como almacenar, mostrar, reformatear y distribuir; también puede usar tu contenido para promocionar los servicios y mostrarlo junto a publicidad. La página indica que no venderán tu contenido a terceros sin tu permiso explícito. Lo que no se encontró en ese texto: un plazo expreso de la licencia, qué pasa con tus historias al cerrar la cuenta de forma detallada y alguna mención al entrenamiento de IA.
 
-Cuando el equipo es de dos personas, un comité formal parece exagerado. Puede reducirse a tres cosas: una ficha escrita, un plazo de reflexión de al menos un día para las decisiones grandes y una segunda mirada externa, por ejemplo un librero de confianza, otra editora o un asesor que no gane con la decisión. Dar espacio entre la propuesta y la firma protege más que un reglamento largo.
+El silencio no significa permiso ni prohibición: es una pregunta que debes anotar y, si importa, hacer al soporte. La fecha antigua tampoco significa que sea la última regla que te afecte; pueden existir políticas separadas.
 
-Si la casa crece, conviene rotar a quien actúa como abogado del diablo, con el encargo explícito de buscar fallos. Así la objeción no parece personal y nadie queda como el aguafiestas habitual. También puede pedirse que cada miembro puntúe por separado antes de la reunión, con los mismos criterios, y que las diferencias grandes sean el punto de partida de la conversación.
+![Comparación de la concesión de derechos en una tienda de publicación y en una comunidad de lectura según las páginas consultadas](../../../assets/diagramas/clases/37-17-2.svg)
 
-**Límite.** Las puntuaciones no son votos ni sustituyen el juicio. Sirven para mostrar dónde hay desacuerdo, no para promediarlo y dar por resuelta una duda que nadie ha mirado.
+La comparación resume dos lógicas: una tienda que vende necesita imprimir y distribuir; una comunidad que exhibe necesita mostrar y promocionar. Sostiene que no conviene comparar solo palabras como «no exclusiva», sino los actos autorizados. Deja de valer como descripción completa de cualquiera de las dos, porque cada una tiene políticas adicionales que no aparecen en la figura.
 
-### El comité editorial
+### Los formatos y los territorios
 
-Un **comité editorial** reúne varias miradas para evaluar propuestas: editorial, comercial, producción, a veces un especialista externo. Su valor está en corregir lo que quien propone no ve. Su riesgo está en diluir la responsabilidad o convertirse en un trámite que solo aprueba.
+Una licencia en una plataforma puede coexistir con un contrato editorial solo si los formatos y territorios no chocan. Imagina que una editorial tiene el ebook en español para España y tú publicas el ebook en una tienda mundial. Aunque la licencia de la tienda sea no exclusiva, tú vendiste un derecho que ya no tenías en ese territorio. La plataforma ofrece limitar la distribución por territorio en ciertos casos: úsalo y guarda la configuración.
 
-Para que funcione: orden del día con propuestas escritas enviadas con antelación; ficha de viabilidad completa; cada miembro dice su objeción más fuerte antes de que se conozca la opinión de la dirección, para que no se alinee; una resolución clara entre aprobar, rechazar o pedir datos con fecha; y un acta breve.
+El mismo cuidado vale para el audiolibro, el formato impreso y las traducciones. Antes de activar una casilla, pregunta a qué derecho corresponde y quién lo tiene. Si dudas, no la actives. Es más fácil ampliar después que retirar ejemplares vendidos.
 
-El orden importa. Si la persona con más jerarquía habla primero, muchas objeciones desaparecen. Una práctica útil es el ejercicio de **«se fracasó»**: antes de aprobar, imagina que dentro de un año el libro fue un desastre y cada uno escribe por qué. Hace salir riesgos que nadie quería mencionar en tono de entusiasmo.
+### Qué decirle a una editorial
 
-**Contraejemplo.** Un comité recibe la propuesta en la misma reunión, sin números, y escucha primero a la directora decir que le encanta. Todos asienten. Se aprueba. Eso no es deliberación; es una ceremonia.
+Cuando una editorial pregunta por publicaciones previas, responde con datos: dónde, desde cuándo, qué partes, en qué formatos, con qué condiciones y si pueden retirarse. Adjunta las condiciones con su fecha y una captura de la publicación. No minimices ni adivines cuántas personas la descargaron; di que no lo sabes si no lo sabes. Muchas editoriales aceptan obras que circularon antes, sobre todo si construyeron lectores, pero quieren decidirlo informadas.
 
-### El gusto y el negocio
+Pide, a cambio, que el contrato describa lo declarado como excepción a la garantía de obra inédita. Así, lo que avisaste no podrá convertirse más tarde en un incumplimiento. Redacta esa excepción junto con la editorial, porque la fórmula exacta depende de la ley y del resto del contrato.
 
-Una editorial vive de criterio, y el criterio tiene mucho de gusto. No se trata de eliminarlo, sino de separar dos preguntas. La primera: ¿es un buen libro y coherente con lo que somos? Es editorial. La segunda: ¿podemos sostenerlo, y con qué riesgo? Es de negocio. Un libro puede aprobar la primera y suspender la segunda, o al revés.
+### Exclusividad oculta
 
-Una manera de proteger el gusto es reservarle un espacio explícito: un **cupo de apuesta**, es decir, una parte del presupuesto para títulos cuyo retorno es incierto. La regla podría ser que hasta el 20 % del gasto de producción se destine a apuestas, que se decida de antemano y que no se financie quitando dinero a compromisos ya adquiridos. El porcentaje es una decisión de la casa, no una norma.
+El mayor conflicto aparece cuando una obra ya publicada en un sitio se quiere licenciar con exclusividad a una editorial. Una licencia no exclusiva otorgada antes puede seguir existiendo para copias ya entregadas, y algunos programas de tiendas exigen que no distribuyas el ebook en otro lugar mientras estés inscrito. Además, la publicación previa puede reducir el interés de la editorial o incumplir una cláusula de su contrato que pida obra inédita.
 
-Con un cupo, el fotolibro de Inés no se prohíbe: compite con las demás apuestas y quien lo quiere debe mostrar cuánto cupo consume y qué se sacrifica.
+Antes de firmar, lista todo lo publicado, dónde, desde cuándo y con qué condiciones; retira lo necesario con tiempo; y dilo a la editorial. Omitirlo puede ser un incumplimiento de garantías.
 
-### Decidir con incertidumbre: escribir el supuesto, no la certeza
+### Las normas de contenido como parte del acuerdo
 
-Las decisiones editoriales se toman casi siempre sin saber cuántos lectores habrá. La tentación es esperar a tener certeza, que no llegará, o fingir que ya se tiene. Hay una tercera vía: escribir el supuesto con un rango y señalar cuál cambiaría la decisión. «Esperamos entre 400 y 700 ejemplares en doce meses; con menos de 450 no conviene imprimir más de 600».
+Además de los derechos, las condiciones fijan qué puede publicarse. Las políticas de contenido suelen prohibir material ilegal, ciertas representaciones violentas o sexuales, el plagio, los libros engañosos que se presentan como lo que no son y las prácticas de manipulación de reseñas o de ventas. Cada plataforma define esos términos a su manera y los aplica con su propio criterio.
 
-Así la discusión cambia. Ya no se discute si el libro «va a gustar», sino si el rango es razonable y qué prueba barata podría estrecharlo: una preventa, una lectura pública, una conversación con tres librerías, un fragmento en una revista. Cada prueba tiene un costo y un plazo, y la decisión puede dividirse en dos pasos: gastar poco para aprender y comprometer el resto solo si se cumple la condición.
+Para un autor esto tiene dos efectos. Uno es de preparación: una escena dura que en una editorial pasaría puede ser rechazada en una plataforma dirigida a público joven, y conviene saberlo antes de maquetar. El otro es de documentación: si un libro se basa en hechos reales, en textos antiguos en dominio público o en material ajeno autorizado, ten las pruebas listas. Algunas plataformas piden acreditar el derecho a publicar obras de dominio público o con contenido similar a otras, y la ausencia de documentos demora o frustra la publicación.
 
-**Ejemplo.** Antes de imprimir un libro sobre oficios, Arrayán abre reservas durante seis semanas. Si alcanzan 120, imprime 800; si no, hace una tirada corta de 250. El umbral se fijó antes de abrir las reservas, y esa es la parte que protege de la autoindulgencia: nadie puede redefinir el éxito cuando la cifra ya se conoce.
+No intentes esquivar un filtro cambiando palabras. Si el contenido está permitido, pide revisión humana con explicación; si no lo está, la plataforma no es el lugar para él.
 
-**Contraejemplo.** Las reservas llegan a 60 y la directora declara que «el interés es enorme, la gente compra al final». Quizá tenga razón, pero ha cambiado la regla después de verla fallar. El registro debe mostrar cuándo y quién la cambió, con nuevas razones; si no las hay, se mantiene la regla original.
+### Moderación, filtros y algoritmos
 
-### Conflictos de interés
+La **moderación** es el conjunto de reglas y mecanismos que decide qué se publica, qué se oculta y qué se sanciona. Puede usar filtros automáticos, revisión humana o ambos. Los filtros pueden confundir una cita con una copia o una escena de ficción con un contenido prohibido.
 
-Un **conflicto de interés** existe cuando una persona que decide tiene un interés propio que puede influir en su juicio: un familiar autor, una relación con un proveedor, una participación en otra empresa, una deuda, un regalo importante. No es una acusación; es una situación. Lo dañino es ocultarla.
+La recomendación y el posicionamiento son decisiones algorítmicas: una plataforma no está obligada a mostrar tu libro a nadie salvo que lo diga. No confundas «publicado» con «visible».
 
-El procedimiento tiene tres pasos: **declarar** antes de tratar el asunto; **evaluar** con los demás si afecta; **gestionar**, por ejemplo dejando de votar, pidiendo una segunda cotización o que otra persona negocie. Todo queda en el registro.
+En la Unión Europea, el Reglamento de Servicios Digitales exige que las condiciones generales informen de las restricciones sobre contenido de los usuarios, con las políticas y herramientas de moderación, incluidas decisiones algorítmicas y revisión humana, en lenguaje claro (artículo 14), y que los prestadores de alojamiento expliquen con una declaración de motivos las restricciones que impongan (artículo 17). No asumas que aplica a tu caso sin comprobarlo.
 
-Las editoriales pequeñas viven de redes de afecto y conocimiento. Publicar a un amigo no está mal; decidirlo sola y sin mencionarlo, sí pone en riesgo la confianza de socios, autores y colaboradores.
+### Preparar la respuesta antes del problema
 
-También cuenta el conflicto de la propia casa: cuando publica libros pagados por sus autores y los presenta como seleccionados por mérito, hay un interés en aceptar cualquier manuscrito. La transparencia sobre quién paga protege al autor y la reputación.
+Una apelación se escribe mejor con calma y antes de necesitarla. Ten una carpeta por libro con el contrato, los permisos, las fechas de primera publicación, el identificador y una muestra del manuscrito fechada. Cuando llegue un aviso, adjuntas lo pertinente en minutos, dentro del plazo que dé la plataforma.
 
-### Cómo deliberar: desacuerdo sin parálisis
+Escribe además un modelo de respuesta con huecos: qué obra, qué motivo citan, qué documentos aportas, qué pides (restaurar, detallar el reclamo, hablar con una persona) y en qué fecha esperas respuesta. No uses el modelo como texto automático: cada caso tiene hechos propios y una respuesta genérica suele recibir otra igual.
 
-Una buena decisión escucha objeciones y luego avanza. Acuerda que, una vez decidido, quien discrepó puede dejar su objeción anotada y después apoya la ejecución, salvo que haya un problema ético o legal. Si hay empate entre dos decisores, define antes una salida: se pospone con fecha y datos que faltan, decide una tercera persona o no se hace. Para decisiones de gasto grande, «no se hace» es un desempate prudente.
+Si la decisión no cambia, considera las vías que la ley te dé: un órgano de resolución extrajudicial, una autoridad o un tribunal. No todas existen en todos los países ni para todas las plataformas. Pregunta a quien te asesore cuál corresponde y en qué plazo, porque dejar pasar un plazo suele ser irreversible. Anota esa fecha en el calendario el mismo día en que recibas la decisión, con el nombre de la persona responsable y el documento que la respalda, de modo que nadie dependa de la memoria.
 
-No todo debe decidirse por consenso. El consenso es valioso para reglas generales y lento para cosas cotidianas.
+### Notificación, retirada y apelación
 
-### El registro de decisiones
+Ya viste los avisos de infracción. Desde el otro lado, si retiran tu obra, necesitas saber: por qué (pide el motivo concreto), qué puedes aportar (contrato, permiso, registro), dónde apelar y en qué plazo. Responde con documentos y sin descalificaciones. Si el aviso viene de un tercero, considera la contranotificación solo si puedes sostener tu derecho.
 
-El **registro de decisiones** es una lista breve: fecha, asunto, opciones consideradas, decisión, quién decidió, razones, supuestos, riesgos aceptados, conflictos declarados y fecha de revisión. Cinco líneas bastan.
+En la Unión Europea, la Directiva (UE) 2019/790 establece en su artículo 17 que los servicios para compartir contenidos en línea realizan un acto de comunicación al público cuando dan acceso a obras subidas por usuarios y deben obtener autorización de los titulares, con reglas que cada Estado incorpora en su derecho. Eso afecta sobre todo a plataformas de contenido compartido; no a cualquier tienda.
 
-Su valor aparece después. Cuando un título fracasa, puedes mirar qué se sabía entonces. Sin registro, la memoria reescribe: quien aprobó dirá que siempre tuvo dudas y quien se opuso recordará haberlo dicho más fuerte. Con registro, aprendes del proceso y no discutes recuerdos.
+### Cuando el canal cierra o se reinventa
 
-**Ejemplo de entrada.** «12 de marzo. Contratar ensayo de humedales. Opciones: aprobar con tirada 1.200; aprobar con 700; rechazar. Decisión: aprobar 700 con posibilidad de reimpresión. Decide: Inés y Paula. Razones: coincide con la línea y hay preventa posible. Supuestos: 450 ventas netas en doce meses; una institución comprará 100. Riesgo: que la institución no compre. Revisión: 30 de septiembre».
+Las plataformas cambian de dueño, cierran funciones o desaparecen. Tu contenido y tus lectores pueden quedar atados a un sistema que ya no controlas. Por eso conviene mantener fuera de ella tres cosas: el manuscrito maestro y sus versiones, una lista propia de lectores obtenida con consentimiento claro y un registro de las condiciones aceptadas.
 
-### Decisión y resultado
+También conviene escalonar el riesgo. Publicar en un solo lugar puede ser eficaz, pero si un cambio de reglas o una suspensión corta todo el ingreso, el daño es total. No necesitas estar en todas partes; necesitas saber qué harías si mañana tu cuenta se cerrara. Escribe ese plan en media página y revísalo cada año.
 
-Una buena decisión puede salir mal y una mala puede salir bien por suerte. Juzga la decisión por la información disponible, el proceso y la coherencia con las reglas; juzga el resultado por lo que ocurrió. Confundirlos enseña mal: si se premia el acierto con suerte, se repetirá la imprudencia; si se castiga un fracaso bien razonado, nadie volverá a apostar.
+### Pagos, devoluciones y retenciones
 
-En la revisión, pregunta: ¿qué supuestos fallaron? ¿Había señales que ignoramos? ¿Las reglas funcionaron? ¿Qué cambiaría de la regla, no de la persona?
+El dinero también tiene reglas. Las plataformas suelen fijar cuándo pagan, en qué moneda, con qué umbral mínimo, cómo tratan las devoluciones y en qué casos retienen o compensan importes. Lee esas secciones aunque te parezcan contables, porque afectan tu flujo de caja. En el ejemplo consultado de la tienda, se prevé la retención de regalías por tres meses tras la terminación.
 
-### Rendir cuentas
+Guarda los informes mensuales y compáralos con tus propias ventas. Un desfase puede deberse a devoluciones, tipos de cambio, impuestos retenidos o errores; para discutirlo necesitas los datos. Ten en cuenta los impuestos de tu país y consulta a un contador, que no es tema de esta clase.
 
-Decidir lleva consigo informar. Paula puso capital y no participa del día a día; necesita saber lo suficiente para confiar y para intervenir cuando corresponda. Un informe trimestral de una o dos páginas con el tablero de indicadores, las decisiones grandes del periodo, los conflictos declarados y lo que viene basta para una casa como Arrayán. Informar no es pedir permiso para todo, sino evitar sorpresas.
+### Datos, cuentas y dinero
 
-Hay rendición hacia fuera también. A los autores se les rinden cuentas de ventas y regalías en las fechas pactadas. A quien otorgó un fondo, se le informa según las condiciones de la convocatoria. A los proveedores y colaboradores se les avisa cuando una decisión afecta su trabajo. La regla útil es preguntar, para cada decisión grande, quién se enteraría tarde y le molestaría con razón, y ponerlo en la lista de informados.
+Además de tu obra, entregas datos personales y bancarios. La plataforma puede suspender tu cuenta, retener pagos y pedir documentos. Lee las reglas de pagos, devoluciones y retenciones; guarda tus informes de ventas; no dependas de un solo canal si tu ingreso depende de él; y conserva copias propias de todo lo que subes, porque una cuenta cerrada puede llevarse tus versiones.
 
-**Ejemplo.** Arrayán aplaza una novedad de la primavera al otoño. Se informa a Paula, a la autora, a la diseñadora que tenía reservada la semana, a la distribuidora y a la librería que esperaba la presentación. Sin esa lista, cinco personas lo habrían sabido por rumores.
+### Dos consumidores y un profesional
 
-### Cuando hay que parar
+La misma cláusula puede tratarse de modo distinto según quién la acepta. Una persona que usa una red para compartir fotos familiares suele ser tratada como consumidora y gozar de ciertas protecciones. Quien sube libros para venderlos actúa de forma profesional o comercial en muchos ordenamientos, y esa protección puede ser menor. No asumas que la ley de consumo te salvará de una condición que aceptaste como vendedor.
 
-Las reglas también dicen cuándo detener un proyecto. Sin un criterio previo, el dinero ya gastado empuja a seguir: se piensa en lo que se ha puesto y no en lo que falta por poner. Lo gastado y no recuperable se llama **costo hundido** y no debe pesar en la decisión de continuar; importa lo que costará seguir frente a lo que puede obtenerse.
+También cambia la jurisdicción. Las condiciones suelen indicar la ley aplicable y el tribunal o arbitraje competente. Un arbitraje en otro continente puede hacer impracticable una reclamación pequeña. No tienes que aprender derecho internacional para verlo: basta con anotar dónde se resolvería una disputa y preguntarte si podrías permitírtelo. Si la respuesta es no, pesa ese dato al decidir cuánto de tu ingreso dejas en esa plataforma.
 
-Define puntos de control: antes de encargar diseño, antes de imprimir, antes de reimprimir. En cada uno, una condición: por ejemplo, seguir solo si el texto final llegó, los permisos están completos y el presupuesto actualizado no supera en más de un 10 % el aprobado.
+### Cómo leer condiciones sin perderte
 
-### Delegar sin perder control
+Busca por palabras: «license», «grant», «rights», «warrant», «indemnif», «terminat», «survive», «change», «amend», o sus equivalentes en español. Para cada hallazgo anota la cita breve, la sección y la fecha. Lee luego las definiciones, porque «Contenido» o «Servicios» pueden ser más amplios de lo que piensas. Termina con tres preguntas: ¿qué pueden hacer con mi obra?, ¿de qué respondo?, ¿cómo salgo y qué queda?
 
-Delegar es dar autoridad para decidir dentro de límites claros. «Tomás puede reimprimir hasta 1.000 um sin consultar si las existencias están bajo dos meses» es delegación. «Tomás, ocúpate de las reimpresiones» es una esperanza. Las delegaciones escritas se revisan con la experiencia: si nunca hay problema, se amplían; si aparecen, se acotan.
+![Cuatro cuadrantes que cruzan el alcance de una licencia con la facilidad de salida para valorar el riesgo](../../../assets/diagramas/clases/37-17-3.svg)
 
-### Leer una delegación con sus límites
+La matriz cruza alcance y salida. Sostiene que un permiso amplio es más tolerable si se puede terminar pronto, y al revés. Deja de valer si la valoras sin mirar las garantías: una licencia estrecha con indemnidad severa puede ser el mayor riesgo.
 
-Antes de firmar una delegación, pruébala con un caso extremo: ¿qué pasa si la persona delegada la usa al máximo cada mes? Si el resultado compromete la caja de la casa, el límite debe expresarse también por periodo, no solo por operación. Una delegación de 1.000 um por reimpresión, sin tope trimestral, puede sumar cuatro o cinco veces esa cifra sin que nadie haya decidido gastarla.
+![Secuencia de cinco momentos desde que aceptas las condiciones hasta que el contenido se distribuye y eventualmente se retira](../../../assets/diagramas/clases/37-17-1.svg)
 
-### Emergencias
-
-Habrá decisiones que no pueden esperar al comité: un error grave detectado el día de imprenta, una amenaza legal. Define quién actúa solo, qué puede hacer, cuánto puede gastar y a quién informa después, y en cuánto plazo. La regla de emergencia no debe convertirse en la puerta para saltarse la regla normal.
-
-### Las reglas sobre autores y lectores
-
-La gobernanza no se limita al dinero. Conviene dejar escrito quién puede autorizar correcciones de contenido después de la publicación, quién responde una queja de un lector o de una persona aludida, cómo se protege la confidencialidad de los manuscritos y qué límites no se cruzan aunque haya dinero: publicar algo que sabemos falso, omitir un crédito, ocultar quién pagó una edición. Estos límites se escriben como prohibiciones claras y no se someten a umbrales, porque no son cuestión de cuánto cuesta.
-
-También vale la pena decidir qué ocurre si quien dirige falta por enfermedad o deja la casa: quién tiene las claves, los contratos y la autoridad de firma, y por cuánto tiempo. Una casa que depende por completo de una persona no tiene gobernanza frágil solo cuando esa persona se ausenta; la tiene siempre, aunque no se note.
-
-### Proporción y revisión de las reglas
-
-Una microeditorial con un documento de veinte páginas y un comité semanal gastará en gobierno lo que necesita para publicar. Empieza con una página y añade solo lo que un problema haya mostrado que falta. Fija una revisión anual de las reglas: qué se saltó, por qué, qué estorbó.
+El recorrido muestra que aceptar, licenciar, garantizar, moderar y salir son momentos distintos, con cláusulas distintas. Sostiene que la salida se planifica antes de entrar. No vale como línea de tiempo exacta: las condiciones pueden cambiar en cualquier momento de la secuencia.
 
 ## Ejemplo guiado
 
-Caso ficticio con cifras hipotéticas.
+### Caso: la novela por entregas
 
-### Paso 1: el borrador de reglas
+El caso es ficticio; los datos sobre condiciones son los consultados en la fecha indicada y deben verificarse.
 
-Antes: «Las decisiones importantes las conversamos». No dice qué es importante, con quién ni cuándo.
+**Paso 1: inventario.** Valeria anota: diez entregas en la comunidad desde marzo, ebook pendiente en la tienda, fragmentos en una red social.
 
-Después, Inés, Paula y Tomás escriben: proyectos hasta 4.000 um, decide Inés con informe de Tomás; sobre 4.000 um o con riesgo legal, deciden Inés y Paula tras comité; cualquier relación personal o económica con un proponente se declara antes; lo aprobado se revisa en la fecha indicada.
+**Paso 2: leer la comunidad.** Licencia no exclusiva para alojar, mostrar, reformatear y distribuir en sus servicios y para promocionar; publicidad posible; sin plazo expreso encontrado.
 
-### Paso 2: el fotolibro
+**Paso 3: leer la tienda.** Licencia no exclusiva e irrevocable mientras dure el acuerdo; garantías e indemnidad; salida con cinco días hábiles para detener la venta.
 
-Inés presenta la propuesta con ficha: costo estimado 14.000 um, tirada 600, precio de tapa 60 um, neto 36 um por ejemplar, costo variable 12 um. Declara que conoce al fotógrafo desde hace veinte años.
+**Paso 4: la red.** Valeria no la ha leído. La marca como pendiente.
 
-Cálculo: margen por ejemplar 36 menos 12 menos regalía de 3 um, es decir 21 um. Los costos fijos son lo que resta del total una vez separadas las copias: si el total de 14.000 um incluye 600 por 12, es decir 7.200 um de variable, la preparación es 6.800 um. Punto de equilibrio: 6.800 entre 21, unos 324 ejemplares. Pero la inversión total expuesta es 14.000 um más regalías según ventas.
+**Antes.** Ella contesta a la editorial: «Puedo darte la exclusiva sin problema».
 
-### Paso 3: el comité
+**Después.** «La obra circuló en una comunidad desde marzo, bajo una licencia no exclusiva. Puedo dejar de publicar las entregas y retirar la historia antes de la fecha que acordemos, sin garantizar que no queden copias de lectores. No he subido el ebook a la tienda. Tengo pendiente revisar las condiciones de la red social, donde publiqué fragmentos. Envío las condiciones con su fecha para que las revisen».
 
-Objeciones: Tomás señala que 14.000 um dejan la caja mínima en negativo en agosto. Paula pregunta quién comprará 324 ejemplares a 60 um. La especialista invitada dice que hay una fundación que podría apoyar, pero su convocatoria cierra en junio. El ejercicio de «se fracasó» produce tres causas: precio alto para el público, caja insuficiente, atraso del fotógrafo.
+La segunda respuesta es exacta y no promete lo que no controla. La editorial puede decidir si acepta una obra con publicación previa y pedir las retiradas que quiera.
 
-### Paso 4: la resolución
+**Paso 5: el plan de retirada.** Valeria fija fecha, avisa a sus lectores, retira, guarda capturas y comprueba que las páginas no sean visibles. Escribe al soporte para preguntar por la conservación de copias y guarda la respuesta.
 
-**Antes** del procedimiento, se habría firmado. **Después**: «No se aprueba en este formato. Se aprueba preparar una maqueta de 16 páginas con tope de 900 um y postular al fondo. Condición para reconsiderar: fondo concedido por al menos 6.000 um o preventa de 200 ejemplares. Decide: Inés y Paula. Conflicto: Inés declara amistad; Paula negocia con el fotógrafo. Revisión: 15 de julio».
+**Paso 6: la tienda.** Antes de inscribirse en cualquier programa opcional, comprueba si exige exclusividad y si eso choca con la editorial.
 
-El libro no muere; se protege la caja y se convierte un deseo en una prueba barata.
+### Segundo caso: la suspensión y la cita
 
-### Paso 5: la revisión de julio
+Este caso es ficticio. La plataforma de Gabriela Sandoval retira un ensayo por «posible infracción» y suspende la venta. El aviso menciona un capítulo que cita tres párrafos de una novela para analizarlos.
 
-El fondo no se concedió; la preventa alcanzó 140. Se cumple la regla: no se sigue en gran formato. Se ofrece al fotógrafo una edición pequeña de 300 ejemplares que cuesta 5.500 um, dentro de lo que la casa puede sostener, con una nueva decisión y nuevos supuestos. El registro muestra que la decisión de marzo fue razonable aunque el desenlace no fuera el soñado.
+**Antes:** Gabriela escribe al soporte: «Es una cita, devuélvanlo ahora, es censura». **Después:** recopila el capítulo, muestra la extensión de cada cita, la atribución y el comentario que la acompaña, explica que el objeto de la cita es analizar la obra, indica que la ley aplicable admite citas bajo condiciones y pide el detalle de la reclamación y el canal de apelación. No afirma que la excepción la ampara con certeza: pide revisión.
 
-### Paso 6: una decisión pequeña que se vuelve grande
+El soporte responde que un tercero envió el aviso. Gabriela valora contranotificar, pero primero consulta porque la contranotificación puede implicar aceptar la jurisdicción de un tribunal. Decide, mientras tanto, preparar una versión con citas más breves, sin eliminar la disputa, para no perder ventas. La versión alternativa no es una admisión, y así lo anota.
 
-En agosto Tomás reimprime 300 ejemplares de un ensayo por 900 um, dentro de su delegación. En septiembre una institución propone comprar 1.500 ejemplares con sello propio si se entrega en noviembre, y pide un descuento fuerte. El monto y el plazo superan la delegación y el pedido compromete caja y calendario. Tomás no contesta que sí por ganar la venta: lleva la propuesta a Inés con el costo, el margen, la fecha de pago de la institución y la capacidad de la imprenta.
+El caso muestra que la apelación se sostiene con documentos, que cada paso tiene consecuencias y que conviene separar la urgencia comercial de la defensa del derecho.
 
-El análisis muestra que el margen es bajo pero positivo y que el cobro llegaría en enero, un mes después de pagar a la imprenta. Deciden aceptar solo con un anticipo del 40 %, registrado como condición. La regla funcionó porque el umbral miraba el compromiso total y no solo la impresión inicial.
+### Tercer caso breve: la antología en una tienda
 
-### Paso 7: revisar la regla, no solo el caso
+Ficticio. Benjamín Peña quiere vender en una tienda una antología de cuentos propios y de tres amigos. Los amigos le dieron el visto bueno en un grupo de mensajes. Al leer las condiciones, comprueba que él declara tener todos los derechos, que se compromete a pagar su parte a los cotitulares y que responderá ante reclamos.
 
-Al cabo de un año, los tres revisan el documento. Encuentran que la regla de los 4.000 um se invocó cuatro veces y funcionó, pero que dos compromisos de traducción, firmados con anticipos pequeños y pagos repartidos en dos años, pasaron por debajo. Añaden entonces que el umbral se calcula sobre el total comprometido durante toda la vida del contrato. La mejora nació de un hueco observado, no de una teoría, y queda anotada con su fecha para que la próxima revisión sepa por qué existe.
+Decide no publicar hasta firmar con cada amigo una autorización por escrito que diga formatos, territorios, plazo, reparto de ingresos y cómo salir. Cuando uno de ellos cambia de opinión antes de la publicación, la antología se ajusta sin conflicto. Sin ese documento, la tienda no habría resuelto nada: la responsabilidad habría recaído en quien aceptó las garantías.
+
+### Cuarto caso breve: la red social y el fragmento
+
+Ficticio. Valeria publica en una red social un fragmento de tres párrafos con una ilustración de un amigo. Al revisar las condiciones, encuentra que la red recibe una licencia amplia para mostrar y compartir lo publicado. El fragmento es suyo; la ilustración no. No tenía permiso escrito para difundirla y la red, además, permite que otros la compartan.
+
+Valeria no puede retirar las copias que otros hicieron. Lo que sí puede hacer es borrar su publicación, pedir al amigo una autorización clara para futuras difusiones y adoptar una regla: antes de publicar material de otra persona, permiso escrito que incluya redes. El error no fue la red en sí, sino subir lo que no podía autorizar.
 
 ## Práctica
 
-### Taller: reglas de decisión y registro
+### Taller: el cuadro de condiciones
 
-**Materiales.** Tu plan de catálogo, tu flujo de caja, tu tablero y la ficha de viabilidad de un título.
+**Materiales:** las condiciones oficiales de dos plataformas (una de venta y una de comunidad o red), una hoja de cálculo y, si tienes, el borrador de un contrato editorial. **Tiempo:** tres horas.
 
-**Tiempo.** Unos 100 minutos.
+1. (15 minutos) Guarda cada página con su fecha de consulta y su fecha de última actualización.
+2. (45 minutos) Extrae actos licenciados, fines, territorio, plazo, exclusividad, revocabilidad y sublicencia.
+3. (30 minutos) Extrae garantías, indemnidad y sanciones.
+4. (30 minutos) Extrae salida, supervivencia, copias y datos.
+5. (20 minutos) Anota el mecanismo de notificación, apelación y cambios.
+6. (20 minutos) Cruza con el contrato y marca choques.
+7. (20 minutos) Escribe conclusiones condicionales y preguntas pendientes.
 
-1. **Inventario de decisiones (15 min).** Lista diez decisiones recurrentes.
-2. **Roles (20 min).** Propone, opina, decide, se informa.
-3. **Umbrales (20 min).** Con dinero, riesgo, reversibilidad y plazo; justifica cada cifra con tu caja.
-4. **Conflictos (10 min).** Define qué se declara, cuándo y qué se hace.
-5. **Puntos de control (10 min).** Tres momentos para continuar o parar.
-6. **Registro (15 min).** Tres entradas, una con conflicto declarado.
-7. **Prueba (10 min).** Intenta saltarte una regla con un truco, como fraccionar gastos, y ciérralo.
+**Entregables:** `terminos-plataformas.md` y `preguntas-soporte.md`.
 
-**Entregables.** `reglas-decision.md` y `registro-decisiones.csv` con fecha, asunto, opciones, decisión, decisor, razones, supuestos, conflicto y revisión.
+### Ampliación del taller: un registro de versiones
+
+Crea una tabla con una fila por cada documento aceptado: plataforma, nombre, fecha de actualización, fecha en que lo aceptaste, copia guardada y próximos repasos. Compara una versión nueva con la anterior marcando lo que cambió en derechos, garantías y salida. Si no puedes comparar porque no guardaste la anterior, anótalo: esa carencia es en sí un resultado y te dice qué guardar desde ahora. El registro cuesta pocos minutos al año y es la diferencia entre recordar lo que aceptaste y suponerlo.
+
+### Ampliación del taller: preguntas al soporte
+
+Escribe tres preguntas a una plataforma sobre puntos que sus condiciones no resuelven, por ejemplo qué ocurre con las copias descargadas al retirar un libro, cuánto tiempo conservan el archivo en sus servidores y si usan los textos para entrenar sistemas automáticos. Envía solo preguntas concretas, con la sección que te generó la duda, y guarda las respuestas con fecha. Una respuesta del soporte no sustituye el texto del contrato, pero documenta lo que te informaron.
 
 ## Ejercicios
 
-### 1. Gestión o gobernanza
+### 1. Traduce la cláusula
 
-Clasifica seis frases de la vida de una editorial.
+Te doy una ficticia: «El usuario otorga una licencia mundial, perpetua, sublicenciable y libre de regalías para usar el contenido con cualquier fin». Reescríbela en lenguaje llano. **Criterio de aceptación:** explicas cada adjetivo y señalas lo que falta. **Pista:** falta el fin limitado y la salida.
 
-*Criterio:* cada una con su razón. *Pista:* pregunta si define autoridad o ejecuta trabajo.
+### 2. Encuentra la garantía
 
-### 2. El umbral fraccionado
+En unas condiciones reales, localiza qué declaras. **Criterio:** tres garantías con su sección y la consecuencia de incumplirlas.
 
-Un proveedor propone facturar en tres partes para no superar el límite. Escribe la regla que lo impide.
+### 3. Plan de salida
 
-*Criterio:* aplica al proyecto completo, incluidos costos previsibles. *Solución orientativa:* «El umbral se calcula sobre todos los compromisos de un mismo proyecto, firmados o previsibles en doce meses».
+Diseña la retirada de una obra de dos servicios. **Criterio:** fecha, pasos, evidencia y qué no puedes eliminar.
 
-### 3. Conflicto en el comité
+### 4. Apelación
 
-El evaluador de un manuscrito es pareja del autor. Describe el procedimiento.
+Redacta una respuesta a una retirada por supuesta infracción de una cita. **Criterio:** documentos, excepción invocada con cautela y pedido concreto.
 
-*Criterio:* declarar, apartar de voto, otro evaluador y registro. *Pista:* el evaluador puede aportar datos, pero no decidir.
+### 5. Cambios
 
-### 4. Buena decisión, mal resultado
+Te avisan de que cambian la concesión de derechos. **Criterio:** tres acciones antes del plazo. **Solución comentada:** guardar la versión nueva, compararla con la anterior y decidir si permaneces o retiras.
 
-Inventa un caso y sepáralos.
+### 6. Elegir canal
 
-*Criterio:* supuestos razonables y explicación de lo que falló. *Solución:* preventa prudente y una crisis externa que cerró librerías; la decisión sigue siendo defendible.
-
-### 5. Costo hundido
-
-Ya gastaste 3.000 um y faltan 5.000 um; ahora esperas ingresos de 4.000 um. ¿Sigues? Discute.
-
-*Solución comentada:* seguir gasta 5.000 para ganar 4.000: pérdida adicional de 1.000. Detener pierde los 3.000 ya gastados, pero no más, salvo que haya compromisos o motivos no monetarios, como cumplir con el autor, que debes declarar.
-
-### 6. Regla de emergencia
-
-Redacta quién puede detener una imprenta a última hora y con qué límite.
-
-*Criterio:* persona, alcance, gasto máximo, plazo de informe. *Pista:* detener suele costar menos que imprimir mal.
+Una autora quiere una editorial después. **Criterio:** comparas dos canales con criterios de salida y exclusividad y eliges con condiciones.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Nadie sabe quién aprobó | No hay decisor por tipo | Tabla de roles con un decisor |
-| Gran gasto comprometido sin aviso | No hay umbral | Umbrales por monto y riesgo |
-| Comité que siempre aprueba | La jerarquía habla primero | Objeciones por escrito antes |
-| Favoritismos ocultos | No hay declaración | Procedimiento de conflictos |
-| Se repite el mismo error | No se registra ni se revisa | Registro con fecha de revisión |
-| Proyecto moribundo que sigue | Pesa el costo hundido | Puntos de control previos |
+| «Sigo siendo dueña, no pasa nada» | Confundir titularidad con licencia | Revisar qué actos autorizas y cómo salir |
+| Se publica con fotos sin permiso | No leer garantías | Registro de permisos antes de subir |
+| Se cree que borrar borra todo | Olvidar copias y supervivencia | Preguntar y documentar |
+| No se sabe qué versión se aceptó | Sin archivo | Guardar la versión con fecha |
+| Se firma exclusiva con obra publicada | No inventariar | Declarar y retirar con tiempo |
+| Se apela con insultos | Enojo | Responder con documentos y plazos |
+| Se compara solo regalías | Ignorar derechos y salida | Cuadro completo de condiciones |
 
-El error más caro es no tener regla para lo grande; el más frecuente es tenerla y saltarla cuando el proyecto entusiasma. Una regla que solo se aplica a los proyectos aburridos no es una regla.
+El error más caro es el de las garantías. Cuando aceptas que tienes todos los derechos, lo haces tú, no la plataforma.
 
 ## Autoevaluación
 
-1. ¿Qué distingue gobernanza de gestión?
+1. ¿Por qué una plataforma necesita una licencia?
 
 <details><summary>Respuesta</summary>
 
-La gobernanza define quién decide, cómo y con qué rendición de cuentas; la gestión ejecuta el trabajo dentro de esas reglas.
+Para copiar, transformar, mostrar y distribuir el contenido sin infringir tus derechos.
 
 </details>
 
-2. ¿Por qué un umbral no debe basarse solo en dinero?
+2. ¿Qué significa irrevocable?
 
 <details><summary>Respuesta</summary>
 
-Porque una decisión barata puede ser irreversible o dañar la reputación o comprometer a la casa por años.
+Que no puedes retirarla unilateralmente mientras dure lo pactado; se termina por la vía prevista.
 
 </details>
 
-3. ¿Qué es un conflicto de interés y cuándo es problema?
+3. ¿Qué es la indemnidad?
 
 <details><summary>Respuesta</summary>
 
-Un interés propio que puede influir en el juicio. El problema mayor es ocultarlo; declarado puede gestionarse.
+El compromiso de cubrir pérdidas y gastos derivados de incumplir o de que se alegue incumplimiento.
 
 </details>
 
-4. ¿Para qué sirve un cupo de apuesta?
+4. ¿Qué no puede borrar tu salida?
 
 <details><summary>Respuesta</summary>
 
-Para sostener títulos inciertos de forma consciente, con un límite acordado y sin poner en riesgo compromisos.
+Copias ya entregadas y los efectos de las cláusulas que sobreviven.
 
 </details>
 
-5. ¿Qué debe contener una entrada de registro?
+5. ¿Qué dice el ejemplo sobre cambios a la concesión de derechos?
 
 <details><summary>Respuesta</summary>
 
-Fecha, opciones, decisión, quién, razones, supuestos, riesgos, conflictos y fecha de revisión.
+Requiere avisar por al menos dos medios y rigen a los 30 días o al aceptarlos; si no los aceptas, debes retirar los libros.
 
 </details>
 
-6. ¿Cómo se trata el costo hundido?
+6. ¿Qué haces con una pregunta que las condiciones no contestan?
 
 <details><summary>Respuesta</summary>
 
-No se usa para justificar seguir: se comparan el costo que falta y lo que puede obtenerse.
+Anotarla como abierta, preguntar al soporte y no inferir permiso ni prohibición.
 
 </details>
 
-7. ¿Por qué la objeción debe expresarse antes de saber la opinión de la dirección?
+7. ¿Por qué revisar las definiciones?
 
 <details><summary>Respuesta</summary>
 
-Para reducir que las personas se alineen con la jerarquía y oculten dudas.
-
-</details>
-
-8. ¿Se puede juzgar una decisión solo por su resultado?
-
-<details><summary>Respuesta</summary>
-
-No: hay que mirar la información, el proceso y la coherencia con las reglas, además de lo ocurrido.
+Porque términos como contenido o servicios pueden incluir más de lo que parece.
 
 </details>
 
@@ -405,73 +379,75 @@ No: hay que mirar la información, el proceso y la coherencia con las reglas, ad
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Gobernanza | Governance | Reglas de autoridad, decisión y rendición de cuentas |
-| Comité editorial | Editorial board | Grupo que evalúa propuestas antes de decidir |
-| Umbral de aprobación | Approval threshold | Condición que cambia quién decide |
-| Conflicto de interés | Conflict of interest | Interés propio que puede influir en el juicio |
-| Registro de decisiones | Decision log | Constancia de decisiones, razones y supuestos |
-| Cupo de apuesta | Risk allocation | Parte del presupuesto reservada a proyectos inciertos |
-| Costo hundido | Sunk cost | Gasto ya hecho y no recuperable |
-| Punto de control | Stage gate | Momento para continuar, corregir o detener |
-| Delegación | Delegation | Autoridad concedida dentro de límites |
-| Consejo consultivo | Advisory board | Órgano que opina sin decidir |
+| Condiciones de servicio | terms of service | Contrato de adhesión de una plataforma |
+| Licencia de contenido | content licence | Permiso del usuario para operar con su obra |
+| Sublicencia | sublicence | Permiso que el licenciatario da a otro |
+| Indemnidad | indemnity | Compromiso de cubrir daños y gastos de la otra parte |
+| Garantía | warranty | Declaración cuyo incumplimiento genera responsabilidad |
+| Supervivencia | survival | Cláusulas que siguen tras terminar |
+| Moderación | content moderation | Reglas y decisiones sobre qué se publica o retira |
+| Apelación | appeal | Vía para pedir revisión de una decisión |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** documento de reglas de decisión con roles, montos de aprobación y registro de decisiones.
+**Artefacto:** `terminos-plataformas.md` de dos plataformas con licencias concedidas y fecha de consulta.
 
 Lista de verificación:
 
-- Cada decisión recurrente tiene un decisor único o una regla de dos.
-- Los umbrales consideran dinero, riesgo, reversibilidad y plazo.
-- Hay procedimiento de conflictos de interés.
-- Hay puntos de control para detener proyectos.
-- El registro tiene al menos tres entradas con supuestos y fecha de revisión.
-- Se indica que la forma societaria depende de la ley aplicable.
+- Nombre de cada documento, fecha de actualización y de consulta.
+- Alcance, territorio, plazo, exclusividad y revocabilidad.
+- Garantías e indemnidad.
+- Salida, supervivencia y copias.
+- Moderación y apelación.
+- Preguntas abiertas y choques con contratos.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Roles | Vagos | Decisor definido | Delegaciones con límites |
-| Control | Solo dinero | Umbrales múltiples | Puntos de control y antifraccionamiento |
-| Aprendizaje | Sin registro | Registro básico | Revisión de supuestos y ajuste de reglas |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Resumen de memoria sin fecha ni secciones |
+| Suficiente | Cuadro completo de dos plataformas con fecha |
+| Sólido | Además, choques analizados, plan de salida y preguntas enviadas |
 
 ## Límites
 
-No define formas jurídicas, responsabilidades de administradores, obligaciones de socios ni contenidos de estatutos, que dependen de la ley aplicable y no es asesoría legal. Las reglas propuestas son un ejemplo pedagógico; el tamaño, el país y la cultura de cada casa piden ajustes.
+No se analiza la validez de cláusulas en cada país ni las normas fiscales. Los ejemplos son de dos servicios y no representan al resto. Las condiciones pueden haber cambiado.
 
-El registro puede contener datos personales y opiniones sensibles: restringe el acceso y guarda lo necesario. Si usas IA para redactar reglas o resumir actas, declara su uso y no le entregues información confidencial sin autorización; ninguna herramienta debe figurar como decisor.
+No pegues contratos con datos de terceros en una herramienta de IA sin saber sus condiciones; si la usas para localizar cláusulas, verifica cada cita en el texto original y decláralo. En accesibilidad, conserva tus resúmenes como texto estructurado. En ética, no hagas promesas de exclusividad que no puedes cumplir.
 
-En lo ético, la gobernanza protege a las personas sin voz en la mesa: autores, colaboradores, lectores. En accesibilidad, escribe las reglas en lenguaje claro y en un formato que se pueda leer con lector de pantalla.
+### ¿Puedo negociar las condiciones?
 
-### ¿Vale la pena si soy una sola persona?
+En las plataformas masivas, casi nunca. Lo que sí puedes hacer es elegir qué programas activar, qué formatos y territorios publicar y cuándo salir. Algunos servicios pequeños o acuerdos comerciales especiales sí admiten anexos; si te ofrecen uno, revísalo como cualquier contrato.
 
-Sí, en versión mínima: un umbral propio, un registro y una segunda opinión externa para lo grande. Te protege de tu entusiasmo.
+### ¿Aceptar condiciones es firmar?
 
-### ¿Qué hago si el comité no se pone de acuerdo?
+En muchos sistemas la aceptación electrónica puede obligar. Trátala con la misma atención que una firma.
 
-Aplica el desempate acordado y deja anotadas las posiciones. Posponer sin fecha no es una decisión.
+### ¿Qué pasa si mi libro llega a tiendas que no conocía?
+
+Los distribuidores pueden enviar tu obra a múltiples socios, cada uno con sus condiciones. Pregunta al distribuidor la lista, cómo retiran de todos a la vez y cuánto tarda, y guarda la respuesta junto a tu registro de plataformas.
+
+### ¿Si borro mi cuenta se termina la licencia?
+
+Depende del texto. Algunas condiciones prevén efectos posteriores. Lee la sección de terminación.
 
 ## Fuentes
 
-- Organización para la Cooperación y el Desarrollo Económicos (OCDE), Principios de Gobierno Corporativo. Qué respalda: la distinción entre propiedad, dirección y rendición de cuentas y la gestión de conflictos de interés (sugerida, no consultada en esta versión).
-- Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux. Qué respalda: los sesgos de juicio en la toma de decisiones (sugerida, no consultada en esta versión).
-- Gary Klein, «Performing a Project Premortem», *Harvard Business Review*. Qué respalda: el ejercicio de imaginar el fracaso antes de decidir (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la tensión entre criterio cultural y economía en la edición (sugerida, no consultada en esta versión).
-- Committee on Publication Ethics (COPE), orientaciones sobre conflictos de interés en publicación. Qué respalda: la declaración de intereses en el ámbito editorial académico (sugerida, no consultada en esta versión).
+- Amazon, Kindle Direct Publishing, Terms and Conditions, versión del 21 de octubre de 2026, https://kdp.amazon.com/terms-and-conditions (oficial, consultada el 2026-12-26). Respalda: licencia, garantías, indemnidad, terminación y cambios.
+- Wattpad, Terms of Service, revisión del 13 de mayo de 2019, https://policies.wattpad.com/terms/ (oficial, consultada el 2026-12-26). Respalda: titularidad, licencia y publicidad.
+- Unión Europea, Reglamento (UE) 2022/2065, artículos 14 y 17 (oficial, consultada el 2026-12-26). Respalda: transparencia de condiciones y declaración de motivos.
+- Unión Europea, Directiva (UE) 2019/790, artículo 17 (oficial, consultada el 2026-12-26). Respalda: responsabilidad de servicios para compartir contenidos.
+- Condiciones de redes sociales concretas (sugerida, no consultada en esta versión). Respalda: comparación que el estudiante debe hacer con las vigentes.
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Selección de títulos y análisis de viabilidad, en Presupuesto anual y en Indicadores clave de una editorial (KPI), que alimentan cada decisión. Prepara la dirección y gerencia editorial, donde verás comités, estrategia y liderazgo con más profundidad.
-
-El siguiente paso es Riesgo editorial y reputación. Tus reglas dicen quién decide; la próxima clase te ayuda a ver qué puede salir mal y qué respuesta se ha elegido de antemano. Guarda el registro: muchas entradas ya nombran riesgos que ordenarás allí.
+Retoma Cesión, licencia y reversión de derechos, Piratería y gestión de infracciones y la Auditoría prepublicación de Autopublicación y plataformas online. La siguiente clase, Derechos e inteligencia artificial, aplica estas preguntas a modelos y herramientas que usan textos, voces e imágenes.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.16](../../37/16/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.18 →](../../37/18/README.md)**
+**[← Clase 37.16](../../37/16/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.18 →](../../37/18/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

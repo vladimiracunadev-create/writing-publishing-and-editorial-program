@@ -66,26 +66,26 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 
 ### Etapa 3 · Aparato crítico y citas
 
-**Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md)
+**Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md)
 
 - [12.11 · Citas, referencias y bibliografía](../classes/12/11/README.md)
 - [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
 - [12.13 · Notas al pie y aparato crítico](../classes/12/13/README.md)
-- [33.07 · Gestión de notas y bibliografía](../classes/33/07/README.md)
-- [33.08 · Zotero y gestores de referencias](../classes/33/08/README.md)
-- [33.09 · Citas, paráfrasis y plagio](../classes/33/09/README.md)
-- [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
+- [34.07 · Gestión de notas y bibliografía](../classes/34/07/README.md)
+- [34.08 · Zotero y gestores de referencias](../classes/34/08/README.md)
+- [34.09 · Citas, paráfrasis y plagio](../classes/34/09/README.md)
+- [34.06 · Evaluación de fuentes](../classes/34/06/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo con bibliografía completa en un estilo elegido y verificación de que cada cita existe.
 
 ### Etapa 4 · Reseña, crítica y long-form
 
-**Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md)
+**Partes:** [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) y [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md)
 
 - [12.08 · Reseña de libro](../classes/12/08/README.md)
 - [12.10 · Ensayo visual y fotoensayo](../classes/12/10/README.md)
-- [43.16 · Escribir una reseña](../classes/43/16/README.md)
-- [43.17 · Escribir un ensayo crítico](../classes/43/17/README.md)
+- [44.16 · Escribir una reseña](../classes/44/16/README.md)
+- [44.17 · Escribir un ensayo crítico](../classes/44/17/README.md)
 - [12.07 · Artículo científico: estructura IMRyD](../classes/12/07/README.md)
 - [11.08 · Opinión y columna](../classes/11/08/README.md)
 
@@ -99,7 +99,7 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 - [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
 - [12.16 · Proyecto: ensayo de 3.000 palabras con aparato crítico](../classes/12/16/README.md)
 - [11.16 · Periodismo digital y SEO](../classes/11/16/README.md)
-- [48.08 · Transparencia en el uso de IA](../classes/48/08/README.md)
+- [49.08 · Transparencia en el uso de IA](../classes/49/08/README.md)
 
 **Evidencia al cerrar la etapa:** ensayo de 3.000 palabras con aparato crítico, versión adaptada a newsletter y propuesta de libro.
 
@@ -150,11 +150,11 @@ Detalle de perfiles en el [índice de roles](../roles/README.md).
 <!-- partes:inicio -->
 ## Partes del programa que recorre
 - [Parte 12 · Artículos, ensayo y no ficción](../partes/12-articulos-ensayo-y-no-ficcion.md) · clases 12.01–12.16
-- [Parte 33 · Investigación y documentación](../partes/33-investigacion-y-documentacion.md) · clases 33.01–33.18
+- [Parte 34 · Investigación y documentación](../partes/34-investigacion-y-documentacion.md) · clases 34.01–34.18
 - [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
 - [Parte 19 · Corrección y edición profesional](../partes/19-correccion-y-edicion-profesional.md) · clases 19.01–19.36
-- [Parte 28 · Publicación científica y editorial académica](../partes/28-publicacion-cientifica-y-editorial-academica.md) · clases 28.01–28.30
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 43.01–43.18
+- [Parte 29 · Publicación científica y editorial académica](../partes/29-publicacion-cientifica-y-editorial-academica.md) · clases 29.01–29.30
+- [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md) · clases 44.01–44.18
 <!-- partes:fin -->
 
 ---

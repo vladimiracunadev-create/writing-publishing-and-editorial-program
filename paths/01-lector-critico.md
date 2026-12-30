@@ -16,7 +16,7 @@ lectura, escucha, comprensión, inferencia, crítica, canon, reseña, club de le
 - [Parte 05 · Lectura crítica y comprensión](../partes/05-lectura-critica-y-comprension.md) · clases 05.01–05.22
 - [Parte 13 · Autores, obras y escuelas](../partes/13-autores-obras-y-escuelas.md) · clases 13.01–13.33
 - [Parte 14 · Literatura mundial y tradiciones](../partes/14-literatura-mundial-y-tradiciones.md) · clases 14.01–14.32
-- [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) · clases 43.01–43.18
+- [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md) · clases 44.01–44.18
 <!-- partes:fin -->
 
 ## 🎯 Objetivo
@@ -95,17 +95,17 @@ Cinco etapas secuenciales: cada una cierra con una evidencia que alimenta el pro
 **Evidencia al cerrar la etapa:** Ficha de autor y ficha de obra según el [atlas](../atlas/AUTORES.md), más un mapa breve de dos tradiciones.
 
 ### Etapa 5 — Crítica y teoría literaria
-**Partes:** [Parte 43 · Crítica y teoría literaria](../partes/43-critica-y-teoria-literaria.md) — 8 clases del itinerario (≈ 16 h).
-- [43.01 · Qué es la crítica literaria](../classes/43/01/README.md)
-- [43.02 · Teoría literaria: panorama](../classes/43/02/README.md)
-- [43.04 · Narratología](../classes/43/04/README.md)
-- [43.06 · Hermenéutica y recepción](../classes/43/06/README.md)
-- [43.09 · Feminismo y estudios de género](../classes/43/09/README.md)
-- [43.12 · Literatura comparada](../classes/43/12/README.md)
-- [43.16 · Escribir una reseña](../classes/43/16/README.md)
-- [43.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/43/18/README.md)
+**Partes:** [Parte 44 · Crítica y teoría literaria](../partes/44-critica-y-teoria-literaria.md) — 8 clases del itinerario (≈ 16 h).
+- [44.01 · Qué es la crítica literaria](../classes/44/01/README.md)
+- [44.02 · Teoría literaria: panorama](../classes/44/02/README.md)
+- [44.04 · Narratología](../classes/44/04/README.md)
+- [44.06 · Hermenéutica y recepción](../classes/44/06/README.md)
+- [44.09 · Feminismo y estudios de género](../classes/44/09/README.md)
+- [44.12 · Literatura comparada](../classes/44/12/README.md)
+- [44.16 · Escribir una reseña](../classes/44/16/README.md)
+- [44.18 · Proyecto: lectura crítica de una obra con marco teórico](../classes/44/18/README.md)
 
-**Evidencia al cerrar la etapa:** Reseña publicable y lectura crítica de una obra con marco teórico explícito (proyecto 43.18).
+**Evidencia al cerrar la etapa:** Reseña publicable y lectura crítica de una obra con marco teórico explícito (proyecto 44.18).
 
 ## 🧪 Proyectos y evidencia
 
@@ -145,7 +145,7 @@ Registra cada entrega con la [plantilla de evidencia de clase](../templates/evid
 
 - [05-edicion-editorial](./05-edicion-editorial.md) — si quieres dictaminar y editar como oficio
 - [03-escritor-no-ficcion](./03-escritor-no-ficcion.md) — para pasar de leer ensayo a escribirlo
-- [24-articulos](./24-articulos.md) — para publicar reseñas y artículos con rigor
+- [25-articulos](./24-articulos.md) — para publicar reseñas y artículos con rigor
 - [13-traduccion-literaria](./13-traduccion-literaria.md) — la lectura atenta es la base del traductor
 
 ---

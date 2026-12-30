@@ -1,401 +1,409 @@
 <div align="center">
 
-# 📗 Clase 42.10 — Estadística básica para decisiones editoriales
+# 📗 Clase 42.10 — Del siglo XVIII al XIX: prensa y alfabetización
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 10 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 10 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.09](../../42/09/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.11 →](../../42/11/README.md)**
+**[← Clase 42.09](../../42/09/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.11 →](../../42/11/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-En las clases anteriores mediste, organizaste y graficaste. Muchas veces aparecieron diferencias: más clics en un correo, más páginas leídas en una semana, un título que vende algo más que otro. Ahora aprendes a preguntar si esas diferencias significan algo. No hace falta ser matemático. Basta con sumar, dividir, ordenar y razonar.
+En Imprenta en América viste que las prensas coloniales trabajaron bajo licencia y al servicio de instituciones, y aprendiste a distinguir la producción local de la circulación de libros. En Libro, Reforma y censura conociste el panfleto como formato breve y rápido. Ahora aparece un formato que vuelve muchas veces: el **periódico**.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Su editora ficticia, Lucía Paredes, ve que un título vendió este mes un 20 % más que su promedio. La gerencia propone duplicar la promoción. Lucía revisa los últimos seis meses y descubre que el título suele subir y bajar en ese margen sin que nadie haga nada. El dato es cierto; la señal, no está clara.
+Entre los siglos dieciocho y diecinueve cambiaron, a ritmos muy distintos según el país y la clase social, la cantidad de impresos, el número de personas que sabían leer y las maneras de acceder a un texto. Esta clase estudia esa ampliación sin convertirla en una línea que sube sola.
 
-Vas a producir `cuaderno-estadistica.md`: un **cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir**. Todos los números de los ejemplos son inventados.
+El caso que nos acompañará es inventado. Martina Soto participa en un club de lectura que quiere leer una novela del siglo diecinueve «como se leyó entonces», es decir, por entregas semanales. Alguien propone repartir capítulos al azar por extensión. Ella sospecha que los cortes importan y que además no sabe quiénes eran esos lectores a los que quieren imitar.
+
+Vas a producir `informe-folletin.md`: un informe breve sobre un folletín o un periódico del periodo, con público, formato, precio y modo de lectura.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Calcular e interpretar media, mediana, rango, desviación típica y porcentajes con su base.
-2. Describir la variabilidad normal de una serie antes de juzgar un cambio.
-3. Diferenciar muestra y población y explicar por qué una muestra pequeña es inestable.
-4. Separar correlación de causalidad y proponer explicaciones alternativas.
-5. Reconocer la regresión a la media y los sesgos de selección en decisiones editoriales.
-6. Redactar una conclusión con su grado de incertidumbre, o decidir no concluir.
+1. Describir los principales tipos de publicación periódica y sus funciones.
+2. Explicar el funcionamiento económico de un periódico: venta, suscripción y avisos.
+3. Analizar cómo la publicación por entregas condiciona la escritura y la lectura.
+4. Distinguir formas de acceso al texto distintas de la compra.
+5. Interpretar con cautela los datos de alfabetización de épocas sin registros homogéneos.
+6. Investigar un periódico digitalizado y declarar lo que no permite saber.
 
 ## Por qué importa
 
-Las cifras de una editorial pequeña son pequeñas. Con veinte, cincuenta o doscientos ejemplares al mes, el azar mueve mucho: un pedido de un colegio, un feriado, un comentario en la radio. Quien trata cada movimiento como señal cambia de estrategia cada semana y no aprende nada. Quien ignora todos los movimientos se entera tarde de los reales.
+La suscripción, el pago por capítulo, la serie que termina en suspenso, la publicidad que abarata el precio y la comunidad que comenta son prácticas actuales con antecedentes muy claros en este periodo. Quien publica hoy en boletines, en plataformas por entregas o en redes se mueve dentro de problemas parecidos: sostener el interés, cumplir un calendario, decidir quién paga.
 
-La estadística básica no elimina la incertidumbre. La hace visible y permite decidir de manera proporcionada.
+Además, la pregunta «cuánta gente leía» es un magnífico entrenamiento contra las cifras sin contexto. Aprender a preguntar qué se midió, a quién y cómo te servirá con cualquier estadística sobre hábitos de lectura.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Media y mediana | Dos formas de centro | Un extremo puede engañar |
-| Dispersión | Cuánto se alejan los valores | Define lo que es normal |
-| Muestra | Parte que representa | Poca muestra, mucha inestabilidad |
-| Correlación | Dos cosas varían juntas | No prueba causa |
-| Regresión a la media | Lo extremo suele ser seguido de algo menos extremo | Evita atribuir méritos falsos |
-| Incertidumbre | Lo que no sabemos | Orienta decisiones reversibles |
+| Periodicidad | Salida regular con fecha | Crea hábito, espera y actualidad |
+| Financiación | Suscripción, venta y avisos | Decide el precio y a quién debe agradar |
+| Entregas | La obra se publica en partes | Cambia estructura, ritmo y negocio |
+| Préstamo | Acceso sin compra | Amplía lectores sin aumentar ventas igual |
+| Alfabetización | Escuela, familia y trabajo | Condiciona el público posible |
+| Lectura compartida | Uno lee y varios escuchan | El alcance supera a la compra |
 
 ## La idea, paso a paso
 
-### Describir antes de concluir
+### Del aviso ocasional a la publicación regular
 
-El primer trabajo es **describir**: cuántos datos hay, de qué periodo, cuál es el centro, cuánto se dispersan y qué valores raros aparecen. Solo después se **infiere**, es decir, se intenta decir algo más allá de los datos observados. Muchos errores vienen de saltarse el primer paso.
+Antes del periódico existían hojas sueltas que relataban un suceso: una batalla, un prodigio, una fiesta real. Las **gacetas** añadieron regularidad: reunían noticias de distintos lugares y salían cada cierto tiempo, con numeración. En Europa hay semanarios desde comienzos del siglo diecisiete, y el primer diario en inglés que se suele citar, el *Daily Courant*, comenzó en Londres en 1702. En Nueva España, la *Gazeta de México* aparece en 1722 como publicación periódica de noticias.
 
-Ordena los valores y míralos. Dibuja una serie en el tiempo. A menudo una lista de seis números y una línea muestran lo que un promedio esconde.
+La **periodicidad** es más que un calendario. Promete que habrá otro número, y esa promesa permite cobrar por adelantado, acostumbrar al lector y acumular una conversación.
 
-### La media
+Muchas gacetas tempranas estaban autorizadas y vigiladas por los gobiernos. Publicar noticias era publicar una versión permitida de los hechos. Donde el control se relajó, aumentaron la opinión y la polémica.
 
-La **media** aritmética es la suma dividida entre el número de casos. Las ventas mensuales inventadas de un título, 80, 110, 95, 130, 90 y 105, suman 610; su media es 610 / 6, unos 101,7.
+### Revistas de opinión y de saber
 
-La media resume bien cuando los valores están repartidos de forma parecida alrededor del centro. Es sensible a los extremos. Tampoco representa un caso real: ningún mes vendió 101,7 ejemplares.
+En el siglo dieciocho florecieron publicaciones que no se limitaban a dar noticias. En Londres, *The Spectator*, de Joseph Addison y Richard Steele, desde 1711, ofrecía ensayos breves sobre costumbres, gusto y conducta, pensados para conversarse. Las revistas eruditas difundían reseñas de libros y novedades científicas, y ayudaban a saber qué se publicaba sin tener que verlo.
 
-### La mediana
+La reseña periódica creó un intermediario nuevo entre libro y lector. Ese intermediario selecciona, juzga y también puede favorecer a sus amigos. La clase Periodismo estudia sus normas actuales; aquí basta notar que la recomendación pública de libros tiene historia.
 
-La **mediana** es el valor del centro cuando los datos están ordenados. En la serie anterior, ordenada, 80, 90, 95, 105, 110, 130, hay un número par de datos, así que la mediana es el promedio de los dos centrales, (95 + 105) / 2 = 100.
+### Los periódicos de las nuevas repúblicas
 
-Su virtud se ve cuando hay un extremo. Supón meses con 20, 22, 23, 25 y 400, porque en el último una institución hizo un pedido grande. La media es 490 / 5 = 98, que no describe ningún mes corriente. La mediana es 23.
+En Hispanoamérica, las guerras de independencia multiplicaron los periódicos como instrumentos de debate y de propaganda. *La Aurora de Chile*, desde 1812, dirigida por Camilo Henríquez, explicaba ideas políticas a un público que había que formar al mismo tiempo que informar. Después vinieron periódicos de vida corta y otros duraderos, como *El Mercurio* de Valparaíso, fundado en 1827.
 
-![Comparación de cómo un solo mes excepcional arrastra la media mientras la mediana casi no cambia en la misma serie de ventas](../../../assets/diagramas/clases/42-10-1.svg)
+Muchos periódicos eran de pocas páginas, con tiradas pequeñas y lectores concentrados en las ciudades. Un periódico leído en un café, en una oficina o en voz alta podía tener muchos más receptores que suscriptores, y no sabemos cuántos sin fuentes específicas.
 
-La comparación muestra dos centros que responden preguntas distintas. La media sirve para totales: media por meses da el volumen. La mediana describe un mes típico. Sostiene la recomendación de mirar ambas y, si difieren mucho, explicar por qué. Deja de valer con muy pocos datos: con tres valores ni media ni mediana dicen mucho.
+### Libertad de imprenta, licencias e impuestos
 
-### La dispersión: rango y desviación
+El crecimiento de la prensa dependió también de lo que la autoridad permitía. En Inglaterra, la ley que imponía la licencia previa dejó de renovarse en 1695, lo que facilitó la multiplicación de periódicos, aunque siguieron existiendo procesos por difamación o sedición. En Francia, la declaración de derechos de 1789 proclamó la libre comunicación de pensamientos y opiniones, con responsabilidad ante la ley por los abusos; los años y regímenes siguientes alternaron aperturas y restricciones severas.
 
-La **dispersión** dice cuánto se separan los datos entre sí. El **rango** es el máximo menos el mínimo: en la primera serie, 130 − 80 = 50. Es fácil, pero depende solo de dos valores.
+El control pudo ser también económico. En Gran Bretaña, los impuestos sobre periódicos, anuncios y papel encarecían la prensa, y quienes se oponían los llamaban «impuestos sobre el conocimiento»; se fueron eliminando a mediados del siglo diecinueve, con la supresión del impuesto del timbre a los periódicos en 1855 y del impuesto al papel en 1861. Hubo además prensa sin timbre, vendida al margen de la ley a lectores pobres.
 
-La **desviación típica** resume la distancia habitual a la media. Se calcula promediando los cuadrados de las diferencias con la media y tomando la raíz; en una muestra se divide por el número de casos menos uno. Para la serie anterior es de unos 17,5. La hoja de cálculo la obtiene con la función de desviación estándar de muestra. No necesitas calcularla a mano, sí saber leerla: si la media es unos 102 y la desviación unos 18, un mes de 120 está dentro de lo habitual.
+La lección se conecta con Libro, Reforma y censura: se puede limitar la circulación sin prohibir ningún contenido, haciendo caro publicar o exigiendo depósitos y permisos. Cuando analices la libertad de prensa de un periodo, mira las leyes sobre contenido y también las que afectan al costo de existir.
 
-Un complemento útil es el **rango intercuartílico**, la amplitud del tramo central donde cae la mitad de los datos. Resiste los extremos mejor que el rango.
+### Correos, caminos y horarios
 
-### El caso del 20 %
+Un periódico solo es actual si llega a tiempo. La mejora de los correos, de los caminos y, desde el segundo tercio del siglo diecinueve, del ferrocarril y del telégrafo amplió el área y aceleró las noticias. Las tarifas postales reducidas para impresos fueron en varios países una forma de favorecer su circulación.
 
-El ejemplo del temario. La media es 101,7. Un mes de 122 ejemplares es un 20 % superior. La desviación típica es 17,5, así que 122 queda a algo más de una desviación por encima. En la propia historia ya hubo 130. No hay señal clara: la subida es compatible con la variación normal.
+El horario condiciona la redacción. Si el correo sale a una hora, el número debe estar impreso antes, y lo que llegue después esperará. Es una restricción de producción que decide qué aparece como novedad. Los cierres de edición que conoces tienen esa lógica.
 
-No significa que no haya pasado nada. Significa que este dato solo no permite saberlo. Para tener una señal harían falta, por ejemplo, varios meses seguidos por encima, o un salto muy superior al rango habitual, o una causa identificada y comprobable.
+### Cómo se sostenía un periódico
 
-![Secuencia de preguntas para decidir si un cambio merece atención: tamaño, variación habitual, repetición, causa plausible y costo de equivocarse](../../../assets/diagramas/clases/42-10-2.svg)
+El dinero venía principalmente de tres lugares: la **suscripción**, pagada por periodos; la **venta** de ejemplares sueltos, y los **avisos** o anuncios. A veces se sumaban apoyos de gobiernos, partidos o particulares.
 
-La secuencia recorre las preguntas previas. La conclusión que sostiene es que el porcentaje solo no dice nada sin historia. Deja de valer cuando hay un cambio conocido y enorme, como un título adoptado por un programa de lectura: ahí la causa se conoce y la serie anterior deja de ser referencia.
+La proporción cambia el producto. Si depende de la suscripción, debe agradar a un grupo estable. Si de los avisos, necesita alcance, porque el anunciante paga por llegar a muchos. Si de un protector, difícilmente lo criticará.
 
-### Variabilidad aleatoria en cuentas pequeñas
+En 1836, en París, Émile de Girardin lanzó *La Presse* con una suscripción aproximadamente a la mitad de lo habitual, contando con los anuncios para compensar. La estrategia requería muchos lectores, y para atraerlos y retenerlos las novelas por entregas resultaron muy útiles. Es un mecanismo que reconocerás: precio bajo para el lector, ingresos por publicidad y contenido que invite a volver.
 
-Cuando cuentas sucesos, como ventas sueltas, el azar tiene un tamaño aproximado. En muchos fenómenos de conteo independientes, la variación típica es del orden de la raíz cuadrada del número esperado. Si vendes alrededor de 100 ejemplares, fluctuaciones de unos 10 son corrientes; con 16, fluctuaciones de unos 4, que en porcentaje es un 25 %. Por eso los porcentajes de una venta pequeña saltan tanto. Es una aproximación y supone sucesos independientes: un pedido de cuarenta ejemplares de una sola escuela la rompe, porque no son cuarenta decisiones independientes.
+### El folletín y la novela por entregas
 
-Esa es una de las lecciones más importantes: cuenta **decisiones**, no solo unidades. Cien ejemplares de un pedido son un solo acto.
+El **folletín**, en su origen francés *feuilleton*, era la parte inferior de la página del periódico, separada por una línea, dedicada a crítica y entretenimiento. Allí se instaló la novela publicada por fragmentos, y la palabra pasó a designarla. A veces el lector podía recortar esas franjas, reunirlas y coserlas como un libro.
 
-### Muestra y población
+Eugène Sue publicó *Los misterios de París* en el *Journal des Débats* entre 1842 y 1843, con un éxito enorme y una notable correspondencia de lectores. En Inglaterra, Charles Dickens dio a conocer varias novelas en cuadernos mensuales o en revistas; la primera serie, la de los papeles del club Pickwick, comenzó en 1836. En Chile, *Martín Rivas*, de Alberto Blest Gana, apareció por entregas en el periódico *La Voz de Chile* en 1862.
 
-La **población** es el conjunto del que quieres hablar y la **muestra** lo observado. Al preguntar a 20 lectores, el resultado cambiaría mucho si preguntaras a otros 20. Con 2.000 elegidos al azar, cambiaría poco. El tamaño reduce el azar, pero no corrige sesgos: 2.000 voluntarios entusiastas siguen siendo voluntarios entusiastas, como viste en los estudios de lectura.
+Fíjate en que hay dos formatos diferentes: la franja dentro de un periódico y la **entrega** suelta vendida por cuadernos. Se parecen en fragmentar la obra y difieren en precio, canal y ritmo.
 
-Con muestras pequeñas, informa el número de casos junto al porcentaje: «6 de 10» dice más que «60 %».
+![Ciclo de publicación de un folletín: se escribe una entrega, se publica, se lee y comenta, y las respuestas influyen en la siguiente](../../../assets/diagramas/clases/42-10-1.svg)
 
-### Porcentajes, puntos y tasas
+El ciclo muestra un circuito de ida y vuelta. Se ve que la publicación ocurre mientras la obra se hace o mientras se recibe, y que la respuesta llega a tiempo de influir. Sostiene la conclusión de que la entrega convierte la lectura en un acontecimiento repetido y compartido. Deja de valer para las novelas que se terminaron enteras antes de publicarse por partes, en las que los lectores no podían cambiar el argumento, y no permite suponer que todo autor atendiera a las quejas.
 
-Un porcentaje necesita base. Si las devoluciones suben del 10 % al 15 %, son cinco **puntos** porcentuales y un 50 % más en términos relativos. Los promedios de porcentajes suelen engañar: para la tasa global de dos títulos, suma devoluciones y entregas y divide, no promedies las dos tasas. Con entregas de 1.000 y 100 y devoluciones de 100 y 40, la tasa global es 140 / 1.100, cerca de 12,7 %, no el promedio de 10 % y 40 %, que sería 25 %.
+### Cómo cambia la escritura
 
-### Correlación
+Escribir por entregas pone condiciones: una **extensión** fija por número, un **plazo**, un final de fragmento que invite a volver y recordatorios para quien se perdió un capítulo. Favorece reparto amplio de personajes, líneas argumentales que se alternan y revelaciones dosificadas.
 
-Dos variables están **correlacionadas** cuando tienden a moverse juntas: suben a la vez o una sube cuando la otra baja. El **coeficiente de correlación** resume la fuerza de una relación lineal en una escala de menos uno a uno; la hoja lo calcula. Un valor alto no dice que una cause la otra y uno cercano a cero no dice que no haya relación, porque puede ser curva. Mira siempre la nube de puntos.
+Se ha usado el término con desprecio, como sinónimo de literatura alargada y truculenta. Hubo mucho de ambas cosas y hubo también obras que hoy se consideran mayores. La forma de publicación condiciona, no determina la calidad.
 
-### Causa: las explicaciones alternativas
+**Ejemplo.** Una escritora ficticia entrega cada sábado dos mil palabras. En la tercera semana nota que los lectores se interesan por un personaje secundario, el cartero, y le da más escenas. Puede hacerlo porque aún no ha escrito el final.
 
-Supón que los libros con más reseñas venden más. Puede que las reseñas causen ventas, que las ventas causen reseñas, que un tercer factor como la fama del autor cause ambas, o que sea casualidad. Cuatro historias, el mismo número.
+**Contraejemplo.** Un periódico reparte en franjas una novela terminada veinte años antes. Los cortes los decide el espacio disponible. Allí la entrega cambia la experiencia de leer, no la composición.
 
-![Cuatro cuadrantes que separan una relación con causa, con variable oculta, con dirección invertida o fruto de la casualidad](../../../assets/diagramas/clases/42-10-3.svg)
+### Acceder sin comprar
 
-El cuadro obliga a considerar las cuatro antes de elegir. Sostiene la conclusión de que la correlación abre la pregunta y no la responde. Deja de valer en experimentos bien diseñados, donde el azar controla las demás variables, como en la prueba A/B de la clase anterior.
+![Comparación entre comprar un libro, pedirlo en una biblioteca de préstamo y leerlo por entregas en un periódico](../../../assets/diagramas/clases/42-10-3.svg)
 
-### Regresión a la media
+La comparación ordena tres vías según cómo se paga. Se ve que la obra puede ser la misma y el esfuerzo económico muy distinto. Sostiene la idea de que ampliar el público no exige que cada persona posea un libro. Deja de valer si se entiende como tres públicos separados: una misma persona compraba, pedía prestado y leía el periódico, y existían además el préstamo entre conocidos y las ediciones baratas.
 
-Cuando seleccionas algo porque fue excepcional, lo siguiente tiende a ser menos excepcional, sin que nadie haya hecho nada. El título que más vendió este mes probablemente venderá algo menos el próximo; el que peor vendió, algo más. Si castigas al peor con un cambio de portada y luego mejora, puedes creer que la portada funcionó cuando habría mejorado igual. Para saberlo, necesitas comparar con títulos similares que no cambiaste.
+Las **bibliotecas circulantes** o de préstamo cobraban una cuota por retirar libros, y fueron muy importantes en Inglaterra para la difusión de la novela. La célebre Mudie, fundada en el siglo diecinueve, llegó a tener tanto peso que sus compras y sus preferencias morales influían en qué publicaban los editores y en qué formato, incluida la novela en tres volúmenes. Hubo también gabinetes de lectura en Francia y en ciudades hispanoamericanas, donde se consultaban periódicos, y sociedades de lectores que compraban en común.
 
-Este efecto aparece en ventas, clics, devoluciones y evaluaciones. Es de los más fáciles de olvidar y de los más caros.
+Observa el efecto en el editor: un gran comprador institucional puede sostener tiradas y, a la vez, convertirse en filtro. Hoy ocurre algo comparable con compras públicas o con grandes distribuidores.
 
-### Sesgo de selección y de supervivencia
+### El gabinete, el café y la sala de lectura
 
-Si comparas la venta media de los libros que reimprimiste con la de los que no, ya elegiste por sus ventas: los reimpresos vendieron bien por definición. Si estimas cuánto vende un libro de autor local mirando los que siguen en catálogo, omites los descatalogados. Antes de comparar, pregunta cómo entró cada caso a tu lista.
+El acceso tenía lugares. En cafés, clubes y gabinetes de lectura se podían consultar varios periódicos sin suscribirse a ninguno, pagando una consumición o una cuota pequeña. Sociedades de artesanos y mutuales formaron en muchas ciudades sus propias salas con libros y prensa, y organizaron lecturas y conferencias. Para sus miembros, el impreso era un bien compartido y una ocasión de reunirse.
 
-### Muchas comparaciones
+Esos espacios no estaban abiertos a todos por igual. El horario de trabajo, las cuotas, la vestimenta y las costumbres sobre dónde podía estar una mujer filtraban quién entraba. Un lugar de lectura amplía el acceso de unos y puede dejar fuera a otros.
 
-Si miras veinte cruces, alguno parecerá llamativo por azar. Decide antes qué comparación importa. Las que aparecen al explorar son hipótesis para probar, no resultados.
+Para tu informe, pregunta dónde habría estado físicamente el lector: en su casa, en una mesa de café, de pie ante un vendedor. La postura y el ruido forman parte del modo de lectura, igual que las tienen hoy quienes leen en el transporte o en una pantalla compartida.
 
-### Intervalos e incertidumbre
+### Del periódico al volumen
 
-En lugar de un solo número, puedes dar un intervalo: «la venta mensual habitual va de unos 85 a 120». Para proporciones en muestras aleatorias, la clase de estudios de lectura mostró el margen de error. No hace falta una fórmula para todo: un rango basado en la historia, con su explicación, comunica incertidumbre.
+Muchas obras tuvieron dos vidas. Terminada la serie, se reunía en libro, a veces con correcciones, supresiones de recordatorios y cambios en la división de capítulos. El lector del volumen recibe un ritmo distinto: puede leer seguido lo que antes esperó durante meses. Por eso, al estudiar una novela nacida en la prensa, conviene preguntar qué texto tienes en la mano. Una edición crítica suele informar las diferencias; una reimpresión corriente no siempre lo hace. Para quien edita, reunir textos periódicos sigue exigiendo decidir qué se ajusta y qué se conserva, y declararlo al lector.
 
-### Cómo calcular la desviación, paso a paso
+### La escuela y la alfabetización
 
-Vale la pena hacerlo una vez a mano para saber qué significa. Con la serie 80, 110, 95, 130, 90 y 105, la media es 101,7. Las diferencias con la media son aproximadamente −21,7, 8,3, −6,7, 28,3, −11,7 y 3,3. Las positivas y las negativas se anulan si se suman, por eso se elevan al cuadrado: 469, 69, 44, 803, 136 y 11, que suman cerca de 1.533. Se divide por 5, el número de casos menos uno, y resulta aproximadamente 307. La raíz cuadrada es 17,5. Ese es el tamaño habitual de la distancia a la media.
+La ampliación del público dependió también de la escuela. Varios Estados impulsaron a lo largo del siglo diecinueve la instrucción primaria, con recursos y resultados desiguales. En Chile, la ley de instrucción primaria de 1860 estableció la gratuidad y encargó al Estado el sostenimiento de escuelas, sin hacerlas todavía obligatorias; la obligatoriedad llegó en el siglo siguiente.
 
-Fíjate en que un solo mes, el de 130, aporta más de la mitad de la suma de cuadrados. Los extremos pesan mucho en la desviación, igual que en la media. Si la serie tiene un pedido excepcional, conviene calcularla con y sin él y mostrar ambos resultados, explicando cuál se usará para planificar.
+Una ley no equivale a niños en el aula. Influían la distancia, el trabajo infantil, la ropa, el sexo y la voluntad de las familias. Y además de la escuela enseñaban las parroquias, las familias, los talleres y las sociedades obreras.
 
-### Series en el tiempo: tendencia, temporada y ruido
+### Medir quién sabía leer
 
-Una serie mensual mezcla al menos tres cosas: una **tendencia**, si hay un movimiento sostenido; una **temporada**, patrones que se repiten cada año; y el **ruido**, las oscilaciones sin explicación. Seis meses casi nunca permiten separar las dos primeras. Si el título vende más en diciembre, su promedio del segundo semestre no debe usarse para juzgar marzo.
+Este es el punto difícil que señala la clase. Antes de censos regulares, los historiadores usan indicios. Uno conocido es la **firma** en actas matrimoniales u otros documentos: quien firma probablemente aprendió algo de escritura. Pero leer se enseñaba a menudo antes que escribir, así que habría lectores que no firmaban; y alguien podía dibujar su nombre sin leer de corrido.
 
-Una herramienta sencilla es la **media móvil**: promediar los últimos tres meses y avanzar de uno en uno. Suaviza el ruido y deja ver el rumbo, a costa de reaccionar con retraso. Con 80, 110 y 95 el primer promedio es 95; con 110, 95 y 130, 111,7; con 95, 130 y 90, 105; con 130, 90 y 105, 108,3. La serie suavizada sube y baja mucho menos que la original, y no muestra una tendencia clara.
+![Cuatro niveles de competencia lectora y escrita que los registros históricos capturan de manera muy desigual](../../../assets/diagramas/clases/42-10-2.svg)
 
-### El mismo título contra sí mismo y contra otros
+Las capas separan competencias que una sola palabra mezcla. Se ve que cada indicio capta un nivel y deja fuera otros. Sostiene la conclusión de que un porcentaje de alfabetización solo tiene sentido si sabes qué se preguntó o qué se observó. Deja de valer si se toma como etapas obligatorias de toda persona: el orden de aprendizaje varió y había habilidades parciales difíciles de ubicar.
 
-Hay dos comparaciones posibles para saber si algo es raro. La **comparación propia** mira la historia del título: es la mejor cuando ha estado estable. La **comparación con pares** mira libros parecidos en el mismo periodo: sirve cuando todo el mercado se mueve, como en una temporada de regalos, y para una novedad sin historia. Ambas tienen huecos. Los pares deben ser realmente comparables: mismo género, antigüedad, canal y precio aproximado. Si no puedes juntarlos, dilo.
+Cuando llegan los censos, suelen preguntar si la persona sabe leer y escribir, con respuesta declarada. Hay que mirar además qué edades incluye el cálculo, porque sumar a los niños pequeños cambia el porcentaje. Comparar países o años exige comprobar que se midió lo mismo.
 
-Cuando las dos comparaciones coinciden, tu juicio se sostiene mejor. Cuando discrepan, por ejemplo tu título sube pero todos suben, la subida probablemente no es mérito de tu acción.
+### Cómo se enseñaba a leer
 
-### El grupo de comparación
+Detrás de cualquier cifra hay un método de enseñanza. Durante mucho tiempo fue común aprender primero las letras, luego las sílabas y después textos conocidos de memoria, a menudo oraciones y catecismos, con la escritura como etapa posterior y a veces reservada a quienes podían permanecer más tiempo en la escuela. A lo largo del siglo diecinueve se discutieron y ensayaron otros métodos y se produjeron silabarios y libros escolares en grandes cantidades.
 
-Para saber si una acción tuvo efecto, necesitas saber qué habría pasado sin ella. Como no puedes vivir los dos mundos, buscas un sustituto: un grupo de comparación. En una prueba al azar, el sustituto es bueno. En la vida diaria se usa un conjunto de títulos parecidos sin la acción, o el mismo título en periodos comparables. Cuanto más difiera el sustituto, más débil la conclusión. Escribe siempre contra qué comparaste.
+Esto explica por qué una persona podía seguir con soltura un texto religioso sabido y atascarse ante una noticia nueva. Y muestra un mercado editorial decisivo: el libro escolar, comprado por familias, escuelas y Estados, sostuvo a muchas imprentas y editoriales y fue para incontables personas el primer libro que tuvieron en las manos. Quien decidía su contenido influía en qué ideas sobre la nación, la moral y el trabajo acompañaban a las primeras letras.
 
-Sin grupo, una frase como «después de la acción subieron las ventas» describe orden temporal y nada más.
+### ¿Hubo una revolución de la lectura?
 
-### Diferencias prácticas y diferencias estadísticas
+Se ha propuesto que a fines del siglo dieciocho se pasó, en parte de Europa, de una lectura **intensiva**, de pocos textos releídos muchas veces, a una lectura **extensiva**, de muchos textos leídos una vez. La tesis, asociada al historiador Rolf Engelsing, ha sido útil y muy discutida: hubo lectores voraces antes y relectores devotos después.
 
-Que una diferencia sea detectable no significa que importe. Con una lista enorme, un cambio de medio punto en clics puede no deberse al azar y, aun así, no cambiar ninguna decisión. Al revés, una diferencia grande en una muestra pequeña puede ser práctica y no demostrable. Pregunta dos cosas por separado: ¿creo que la diferencia es real?, y si lo es, ¿cambiaría lo que hago?
+Úsala como par de conceptos para observar prácticas y no como fecha de cambio. En tu propia vida conviven ambas: un libro que relees y decenas de mensajes que no volverás a mirar.
 
-### El costo de los dos errores
+### Lecturas en voz alta y papeles populares
 
-Puedes equivocarte de dos maneras: actuar creyendo que hay efecto cuando no lo hay, o no actuar cuando sí lo hay. Cuál es más grave depende del caso. Si duplicar una promoción cuesta poco y se puede deshacer, probar con datos débiles es razonable. Si reimprimir diez mil ejemplares compromete la caja, necesitas evidencia más fuerte. Exigir la misma certeza para todo es tan poco práctico como exigir ninguna.
+La lectura en grupo siguió siendo habitual en hogares, talleres y lugares de reunión. En algunas manufacturas de tabaco del Caribe se hizo conocida la figura del **lector de tabaquería**, pagado por los propios trabajadores, que leía mientras ellos torcían.
 
-### Cómo decir incertidumbre en palabras
+En Chile circuló desde la segunda mitad del siglo diecinueve la **lira popular**, pliegos sueltos con poesía en décimas e ilustraciones grabadas, vendidos en calles y mercados, que comentaban crímenes, política y creencias. Muestran un público popular que compraba impresos baratos y escuchaba versos, algo que las historias centradas en el libro suelen omitir.
 
-Las palabras importan. «Probablemente», «no descartamos», «los datos son compatibles con», «no tenemos suficiente información» son expresiones precisas cuando se usan con una razón. Evita «casi seguro» sin base. Una buena frase lleva el dato, la referencia y la reserva: «122 ejemplares frente a un promedio de 101,7; dentro de la oscilación de los últimos seis meses». Quien la lea puede formar su propio juicio.
+### Almanaques y libros de pocas monedas
 
-### Lo que una hoja no te dirá
+Antes y durante la expansión de los periódicos existió un comercio de impresos baratos que llegaba a pueblos sin librería. Vendedores ambulantes llevaban almanaques, vidas de santos, romances, recetas, pronósticos del tiempo y relatos abreviados. En Francia se conoce como **biblioteca azul** la colección de libritos producidos sobre todo en Troyes, con cubiertas de papel modesto; en Inglaterra circulaban los *chapbooks*; en España y América, los **pliegos de cordel**, llamados así porque se exhibían colgados de una cuerda.
 
-La hoja calcula lo que le pides. No sabe si las filas son decisiones independientes, si cambió la definición, si faltan libros descatalogados ni si la temporada distorsiona. Esas preguntas se contestan con conocimiento del negocio. Por eso la estadística básica es, sobre todo, una forma de interrogar datos con lo que sabes de tu oficio: un pedido escolar, una liquidación tardía o un cambio de distribuidora explican más que cualquier fórmula.
+El **almanaque** merece atención: se compraba cada año, mezclaba calendario, consejos agrícolas y entretenimiento, y en muchas casas pudo ser uno de los pocos impresos. Su periodicidad anual también crea fidelidad.
 
-### Gráficos que ayudan a pensar
+Para el historiador, estos materiales son difíciles porque se gastaban hasta desaparecer y las bibliotecas tardaron en considerarlos dignos de conservar. Para quien edita hoy, recuerdan que existe lectura fuera de la librería, y que su público no es menos lector por comprar en una feria.
 
-Antes de calcular, dibuja. Un **diagrama de puntos** de la serie muestra los extremos; una línea con la media marcada muestra cuántos meses quedan por encima o por debajo. Si ves que casi todos los meses altos ocurren en temporada escolar, el promedio anual engaña. Si ves un solo punto disparado, pregunta por él. La mirada detecta patrones que una cifra oculta, y también inventa patrones donde hay ruido, por lo que conviene confirmar con los números y con lo que se conoce del periodo.
+### Mujeres que leen y que escriben
 
-### El tiempo que necesitas para aprender algo
+En el periodo creció la presencia de las mujeres como lectoras, suscriptoras, autoras y editoras de publicaciones, algunas dirigidas expresamente a ellas, con moda, educación, literatura y, en ocasiones, reclamos de instrucción y derechos. Muchas escribieron con seudónimo o sin firma, lo que dificulta reconstruir su participación y explica por qué aparecen menos en índices y catálogos.
 
-Muchas preguntas exigen más meses de los que hay. Si un título vende alrededor de 20 al mes, una diferencia de 3 es indistinguible del azar durante mucho tiempo. No esperes que un mes resuelva lo que requiere un año. Puedes juntar varios títulos parecidos para acumular casos, pero entonces respondes sobre el conjunto, no sobre uno. Decide qué pregunta puedes contestar con tu volumen y cuál dejarás abierta.
+No conviertas «público femenino» en un bloque: una señora de ciudad suscrita a una revista, una obrera que escuchaba leer y una maestra rural tenían accesos muy distintos. Cuando tu informe proponga un público, nombra el indicio, sea el título de la publicación, sus avisos o las cartas que imprimía, y admite que el destinatario declarado no es lo mismo que el lector real.
 
-### Cómo agrupar sin borrar lo importante
+### Quién temía a los nuevos lectores
 
-Para tener suficientes casos se agrupa: todos los títulos de divulgación, todo el año, todas las librerías. Agrupar reduce el ruido y puede esconder lo que buscas. Puede ocurrir incluso que una relación que se ve dentro de cada grupo se invierta al juntarlos, porque los grupos tienen tamaños distintos. Imagina que dos canales tienen devoluciones que bajan, cada uno por su lado, pero el canal que más devuelve pasa a pesar más en el total: la tasa global sube aunque ambos mejoraron. Cuando veas un resultado global, mira también las partes, y cuando veas las partes, mira cómo cambió su peso.
+La ampliación generó inquietud. Se escribió mucho sobre los peligros de la novela para mujeres, jóvenes y trabajadores, y sobre la prensa que agitaba. Esas quejas informan sobre los temores de quienes las escribían más que sobre los efectos reales de la lectura. Cuando hoy escuches que un nuevo formato arruina la atención, recuerda pedir la misma evidencia que pedirías entonces, sin suponer que la preocupación es infundada solo porque es repetida.
 
-El ejemplo con cifras inventadas: en el primer semestre, el canal A entrega 900 y devuelve 90 (10 %) y el canal B entrega 100 y devuelve 30 (30 %), global 12 %. En el segundo, A entrega 200 y devuelve 18 (9 %) y B entrega 800 y devuelve 232 (29 %), global 25 %. Ambos canales mejoraron un punto y el total empeoró trece. El cambio está en la mezcla.
+### Escribir para vivir
 
-### Registrar lo que esperabas
+El periódico ofreció además a muchos escritores un ingreso regular: artículos, crónicas, traducciones y capítulos pagados por pieza o por extensión. Eso hizo posible que algunas personas vivieran de la pluma, y las sometió a plazos, a las preferencias del director y a la competencia. El pago según la extensión invitaba a alargar; el pago por colaboración, a repetir lo que gustaba.
 
-Antes de mirar el resultado de una acción, escribe qué esperas y en qué rango: «creo que venderemos entre 90 y 120 este mes». Luego compara. Este hábito combate la tentación de reinterpretar cualquier cifra como confirmación de lo que creías. Con el tiempo descubrirás si tiendes a ser optimista o pesimista, y podrás corregirlo. Es una forma barata de calibración que ningún programa hace por ti.
+También era frecuente que un periódico tomara textos de otro, a veces citándolo y a veces no, y que tradujera novelas extranjeras sin acuerdo con sus autores, porque la protección internacional era escasa o inexistente hasta los convenios de fines del siglo diecinueve. Quien estudie un folletín traducido debe preguntar de dónde salió, quién lo tradujo y si se recortó para ajustarlo al espacio. La versión que leyó el público de una ciudad pudo ser bastante distinta del original.
 
-### Lo atípico: borrar, separar o explicar
+Las condiciones cambiaron, la pregunta continúa: quién cobra cuando un texto circula más allá de donde se publicó primero.
 
-Un valor muy distinto del resto se llama **atípico**. La tentación es borrarlo para que el promedio «quede bien». No lo hagas sin motivo. Primero averigua si es un error de registro, por ejemplo un cero de más al digitar, o un hecho real, como un pedido institucional. Si es un error, corrígelo y anótalo. Si es real, decide si pertenece a la pregunta: para planificar la venta corriente, el pedido escolar puede tratarse aparte; para saber cuánto ingresó el título en el año, debe contarse.
+### Qué cambia según tu papel
 
-En ambos casos, escribe qué hiciste con él y muestra el resultado con y sin el valor. Quien lea tu informe podrá ver cuánto depende la conclusión de un solo dato. Si depende mucho, tu conclusión es frágil y hay que decirlo.
+Como **lector**, fíjate en cómo el ritmo de entrega modifica tu espera. Como **autor**, si publicas por partes, decide cuánto está escrito antes de empezar. Como **editor**, distingue lectores, compradores y suscriptores, y pregunta quién financia. Como **bibliotecario**, el préstamo sigue siendo una forma de acceso que las cifras de venta no muestran. Como **responsable de comunidad**, recuerda que la conversación entre entregas es parte de la obra recibida.
 
-### Relaciones que no son líneas
+### Leer un periódico antiguo como documento
 
-La correlación habitual mide relación en línea recta. Algunas relaciones son curvas: por ejemplo, promocionar poco puede no hacer nada, promocionar algo puede ayudar y promocionar en exceso puede cansar a la lista. Un coeficiente cercano a cero podría esconder esa forma. La nube de puntos la revela. Desconfía de cualquier número que resuma una relación que no hayas visto dibujada.
+Un número digitalizado parece transparente y tiene trampas. La primera: estás viendo una página aislada de una serie, y una noticia puede haber sido corregida tres días después. La segunda: la disposición importa, porque lo que ocupa la primera columna, lo que va en letra grande y lo que comparte página con los avisos indica jerarquías que se pierden si solo copias el texto. La tercera: muchos artículos no llevan firma o la llevan con iniciales y seudónimos, así que la atribución requiere otras pruebas. La cuarta: el reconocimiento automático de caracteres que permite buscar palabras comete errores en papeles manchados y letras gastadas, de modo que no encontrar un término no prueba que no estuviera.
 
-También hay relaciones que dependen de un grupo: el precio bajo puede acompañar más unidades en digital y no en papel. Si separas por formato, la imagen cambia. Separar es útil siempre que los grupos sigan teniendo casos suficientes.
+Mira también los avisos. Dicen qué se vendía, a qué precios, qué servicios existían y a veces qué libros habían llegado y en qué tienda. Para el historiador del libro son un catálogo involuntario de lo disponible en una ciudad.
 
-### Una comprobación barata: mirar el pasado
-
-Antes de dar por nueva una diferencia, busca en tu propio historial si ya ocurrió algo parecido sin ninguna acción. Si el título subió un 20 % en tres ocasiones anteriores sin motivo, una cuarta no tiene por qué significar nada especial. Esta revisión del pasado es la forma más rápida de calibrar tu intuición y no requiere fórmulas.
-
-### La historia detrás de cada número
-
-Cada cifra tiene una historia: quién la registró, con qué regla, en qué circunstancias. Antes de aplicar una fórmula, pregunta por ella. Un mes con pocas ventas puede deberse a que la distribuidora cerró por inventario; un mes alto, a que se reingresaron pedidos atrasados. La estadística trata los números como si fueran comparables; tu conocimiento decide si de verdad lo son. Cuando anotes un caso raro, escribe la causa conocida o «causa desconocida», y no inventes una para que la serie tenga sentido.
-
-También conviene conocer lo que no está en los datos. Si no registras las ventas en mano de una autora durante sus charlas, el patrón de tus cifras omitirá una parte. Un promedio puede ser exacto sobre lo que registras y engañoso sobre lo que ocurre.
-
-### Cuando el resultado te conviene
-
-El sesgo más difícil de ver es el propio. Si la cifra confirma lo que propusiste, la aceptarás con menos preguntas. Invierte el ejercicio: ¿qué dirías si el mismo número favoreciera la propuesta de otra persona? Si las objeciones que le harías valen también aquí, aplícalas. Escribir la decisión y el criterio antes de ver los datos, como hiciste con la prueba de la clase anterior, reduce mucho este problema.
-
-### Simular para entender el azar
-
-Si quieres sentir cuánto varía el azar, haz un experimento barato: lanza una moneda veinte veces, anota las caras y repítelo diez veces. Verás resultados desde pocas hasta muchas caras sin que la moneda haya cambiado. Una hoja puede hacer lo mismo con números aleatorios. Luego mira tu serie de ventas con esa experiencia: cuántas de sus subidas y bajadas podrían aparecer en un juego de azar. No es un modelo de tu negocio, pero enseña a no ver causas en cada oscilación.
-
-### Elegir el periodo de referencia
-
-Un promedio depende de qué meses incluyes. Si tomas los tres mejores, todo parece bajo; si tomas los tres peores, todo parece alto. Define la referencia antes de mirar el mes que quieres juzgar, por ejemplo «los seis meses anteriores sin promoción», y mantén la regla. Si cambias la referencia después de ver el resultado, la comparación deja de ser una prueba y se convierte en una justificación.
-
-### Lo que se aprende de un error propio
-
-Guarda las conclusiones que resultaron equivocadas. Una nota breve con lo que creíste, con qué datos y qué pasó después vale más que muchos ejemplos de manual. Con el tiempo verás tus patrones: si confundes temporada con efecto, si subestimas los pedidos grandes, si confías en muestras de veinte. Conviene revisarlas en equipo sin buscar culpables, porque el objetivo es que el siguiente juicio sea un poco mejor calibrado que el anterior.
-
-### Cuándo no concluir
-
-No concluyas cuando: hay muy pocos casos, los datos cambiaron de definición, el cambio está dentro de la variación habitual, hay varias acciones simultáneas sin forma de separarlas, la selección de casos sesga, o el periodo es demasiado corto para un fenómeno estacional. Decir «no lo sé todavía» es una conclusión legítima si dices qué dato falta.
-
-### Decidir sin certeza
-
-No concluir no es no decidir. Puedes elegir acciones **reversibles** y baratas mientras juntas evidencia: una tirada corta, una promoción de prueba, un plazo de revisión. Escribe qué resultado te haría cambiar. Y compara el costo de los dos errores posibles: actuar sobre ruido frente a no actuar sobre una señal real.
+Anota siempre título, número, fecha, página y colección donde lo consultaste. Con esos cinco datos, otra persona puede volver a la misma columna y discutir tu lectura.
 
 ## Ejemplo guiado
 
-### Cinco casos resueltos
+### Caso 1: el plan del club de Martina
 
-Todos ficticios.
+La novela y el plan descritos son ficticios.
 
-**Caso 1: el 20 %.** Serie: 80, 110, 95, 130, 90, 105; este mes, 122. Media 101,7, desviación 17,5, mediana 100. Conclusión: dentro de lo habitual. Acción: ninguna especial; seguir.
+**Plan inicial.** «Leeremos diez páginas por semana, como en el siglo diecinueve».
 
-**Caso 2: la media engañosa.** Cinco meses: 20, 22, 23, 25, 400. Media 98, mediana 23. Conclusión: un pedido excepcional. Acción: planificar con 23 más pedidos institucionales aparte, estimados por separado.
+**Paso 1, preguntar cómo se publicó.** La ficha imaginaria dice que la obra apareció en un periódico en cuarenta franjas, de lunes a sábado.
 
-**Caso 3: el peor título.** De diez títulos, uno vendió 4 este mes contra una media propia de 12. Se le cambia la portada y el mes siguiente vende 11. No se puede concluir que fue la portada: la regresión a la media y el azar en cuentas tan pequeñas pueden explicarlo. Se necesitaría comparar con otros títulos flojos sin cambio y más meses.
+**Paso 2, comparar.** Cortar cada diez páginas rompe los finales originales, que terminaban en preguntas abiertas.
 
-**Caso 4: reseñas y ventas.** Ocho títulos: los que tienen más reseñas venden más. Los de autor con más trayectoria tienen ambas cosas. Conclusión: asociación con una posible tercera variable. Acción: no invertir en reseñas compradas; observar el efecto de una acción concreta.
+**Paso 3, rediseñar.** Siguen los cortes originales, agrupados por semana, y marcan dónde quedaba la espera.
 
-**Caso 5: la tasa global.** Título A: 1.000 entregados, 100 devueltos. Título B: 100 entregados, 40 devueltos. Tasa global 12,7 %, no 25 %. Conclusión: el promedio simple exagera el peso del título pequeño.
+**Paso 4, declarar diferencias.** Ellos conocen el desenlace por la portada del volumen, leen en silencio y no tienen las noticias al lado. El ejercicio aproxima el ritmo, no reproduce la experiencia.
 
-**El caso en que no se debe concluir.** El caso 3 es el ejemplo: un solo mes, cifras mínimas, selección por extremo y una acción sin grupo de comparación. La redacción correcta es: «el título pasó de 4 a 11 unidades; no podemos atribuirlo al cambio de portada».
+**Paso 5, comprobar.** Cada semana anotan qué creen que pasará, y al final revisan qué cortes produjeron más hipótesis.
 
-### Qué habría cambiado la conclusión
+**Antes y después.** El primer plan usaba la historia como decorado. El segundo toma una variable real, los cortes, y admite lo que no puede recuperar.
 
-Para que el juicio sea honrado, conviene escribir qué evidencia lo habría hecho distinto. En el caso 1, dos o tres meses seguidos sobre 120, o un salto claro sobre todo lo anterior, habrían dado motivos para investigar una causa. En el caso 3, comparar el título flojo con cuatro títulos igual de flojos a los que no se les cambió la portada habría permitido ver si mejoraron parecido. En el caso 4, observar el mismo autor antes y después de una acción de reseñas, con un periodo comparable, habría acercado la respuesta. Anotar la evidencia faltante convierte un «no sé» en un plan.
+### Caso 2: un porcentaje que engaña
 
-### Cómo presentar los cinco casos en el cuaderno
+Datos inventados para practicar. Un folleto afirma: «En el pueblo de Las Vertientes solo leía el veinte por ciento». La fuente es un registro de matrimonios de una década en el que firmó una de cada cinco personas.
 
-Cada caso ocupa una página con la misma estructura: pregunta, datos, cálculo, lectura, alternativas, decisión y qué dato faltaría. La estructura repetida no es relleno: obliga a no saltarse las alternativas cuando el resultado te gusta, y permite a otra persona revisar rápido. En el caso 2, por ejemplo, la sección de alternativas pregunta si el pedido de 400 podría repetirse; si la respuesta es sí, porque la institución compra cada año, el mes excepcional pasa a ser parte de la temporada y la planificación cambia.
+**Paso 1.** El dato mide firmas, no lectura.
 
-### Cómo escribe Lucía su conclusión
+**Paso 2.** Mide contrayentes, no toda la población.
 
-Antes: «La promoción funciona, las ventas subieron 20 %; dupliquemos el gasto». Después: «Las ventas de este mes (122) superan en un 20 % el promedio de seis meses (101,7), pero caen dentro de la variación habitual (desviación típica cercana a 18; ya hubo un mes de 130). No hay evidencia suficiente de efecto. Propongo mantener el gasto un mes más y comparar con las semanas sin promoción».
+**Paso 3.** Puede haber diferencias entre hombres y mujeres que el total oculta.
+
+**Paso 4.** Reescribe: «En los matrimonios registrados en esa década firmó cerca de una quinta parte de los contrayentes. Es un indicio de cuántos sabían escribir su nombre, no de cuántos podían leer».
+
+**Comentario.** La frase nueva es más larga y puede usarse sin hacer el ridículo.
+
+### Caso 3: las cuentas de un periódico imaginario
+
+Cifras inventadas. *El Faro de la Ribera* imprime 500 ejemplares semanales. Cada número cuesta 40 unidades de preparación y 0,2 por ejemplar. Tiene 200 suscriptores que pagan 0,4 por número y vende sueltos unos 100 a 0,5.
+
+**Paso 1, costos.** 40 más 100 da 140 por número.
+
+**Paso 2, ingresos.** 80 de suscripciones y 50 de ventas, 130 en total. Sobran además 200 ejemplares que no se venden.
+
+**Paso 3, opciones.** Imprimir 300 baja el costo a 100 y deja ganancia de 30, si la demanda no cambia. Buscar avisos por 40 unidades permitiría mantener la tirada para crecer. Subir el precio puede perder lectores.
+
+**Paso 4, consecuencias editoriales.** Si el aviso principal lo paga una sola tienda, el periódico tendrá un motivo para no publicar quejas sobre ella.
+
+**Comentario.** El ejemplo muestra que la supervivencia depende de ajustar tirada a demanda y que cada fuente de dinero trae una presión. Es el cálculo que hacen hoy un boletín o una revista independiente, con otras partidas.
 
 ## Práctica
 
-### Taller: cuaderno de cinco casos
+### Taller: un periódico por dentro
 
-**Materiales.** Hoja de cálculo y una serie de al menos seis periodos, propia o inventada.
+**Materiales.** Una hemeroteca digital de una biblioteca nacional o universitaria, hoja de cálculo, texto de cuatro páginas propio o de dominio público, reloj.
 
-**Tiempo.** 110 minutos.
+**Tiempo.** Unos 120 minutos.
 
-1. **Describir (20 min).** Media, mediana, rango, desviación y gráfico de la serie.
-2. **Juzgar un cambio (15 min).** Compara el último valor con la historia.
-3. **Extremo (15 min).** Inserta un valor raro y observa media y mediana.
-4. **Correlación (20 min).** Elige dos variables, dibuja la nube y escribe cuatro explicaciones.
-5. **Regresión a la media (15 min).** Construye o busca un ejemplo.
-6. **Tasa global (10 min).** Calcula bien y mal y compara.
-7. **No concluir (15 min).** Explica un caso y qué dato faltaría.
+1. **Elección (15 min).** Escoge un periódico con folletín o una serie por entregas. Anota título, fecha, número, página y colección.
+2. **Mapa de la página (25 min).** Mide qué proporción ocupan noticias, avisos y folletín en un número.
+3. **Público y precio (25 min).** Busca el precio de suscripción o de venta en el propio periódico. Si das una comparación con salarios, necesita fuente.
+4. **Cortes (20 min).** Lee tres entregas y describe cómo termina cada una.
+5. **Lectura en voz alta (15 min).** Lee una entrega a otra persona y anota qué se perdió o ganó.
+6. **Informe (20 min).** Redacta público probable, formato, precio, modo de lectura y tres cosas que no sabes.
 
-**Entregables.** `cuaderno-estadistica.md` con los cinco casos y la explicación del no concluir; la hoja con los cálculos.
+**Entregables.** `informe-folletin.md` y `mapa-pagina.png`.
 
-**Si no tienes datos.** Construye una serie de doce meses con una regla que tú decidas, por ejemplo una base de veinte unidades más oscilaciones al azar, y añade un mes con una acción. Entrega la serie a otra persona sin contarle la regla y pídele que diga si la acción tuvo efecto.
+### Ampliación
 
-**Revisión en pareja.** Intercambia el cuaderno con otra persona y pídele que intente refutar una de tus conclusiones: buscando una tercera variable, señalando una selección o mostrando que la diferencia cabe en la variación. Si lo consigue, reescribe la conclusión con la reserva que faltaba. Si no lo consigue, anota qué intentó; eso también es información sobre la solidez de tu juicio.
+Escribe una novela mínima en cuatro entregas de doscientas palabras y envíalas a una persona en cuatro días distintos. Registra sus predicciones.
 
 ## Ejercicios
 
-Resuelve cada ejercicio mostrando el cálculo y una frase de lectura. La cifra sola no cuenta como respuesta.
+### 1. Gaceta, revista o folletín
 
-### 1. Centro
+Clasifica tres descripciones: (a) noticias de varias ciudades cada semana; (b) ensayos sobre costumbres tres veces por semana; (c) capítulo de novela al pie de la página.
 
-Calcula media y mediana de 12, 15, 14, 13, 60.
+**Criterio de aceptación:** clasificación y función. **Solución comentada:** gaceta, revista o periódico de ensayo, folletín.
 
-**Criterio de aceptación:** ambas y una frase sobre cuál describe mejor. **Solución comentada:** media 22,8, mediana 14; el 60 arrastra la media.
+### 2. Quién paga manda cuánto
 
-### 2. Base
+Compara dos periódicos ficticios, uno pagado por suscriptores y otro por avisos, y predice una decisión editorial de cada uno.
 
-Las devoluciones pasan de 2 a 6 ejemplares sobre 100 entregas. Redacta en puntos y en porcentaje relativo.
+**Criterio:** la predicción se deriva de la financiación y se presenta como probable. **Pista:** pregunta a quién no querrían perder.
 
-**Criterio:** ambas formas. **Solución comentada:** sube cuatro puntos, del 2 % al 6 %, o el triple, un 200 % más.
+### 3. Corte de entrega
 
-### 3. Alternativas
+Toma un relato de dominio público y divídelo en tres partes. Justifica cada corte.
 
-Para «quienes asisten a la feria compran más en la web», escribe tres explicaciones distintas de causa directa.
+**Criterio:** cada final abre una pregunta y el comienzo siguiente la recupera. **Pista:** no cortes solo por número de palabras.
 
-**Criterio:** cada una verificable. **Pista:** interés previo, cercanía geográfica, fecha.
+### 4. Interroga una cifra
 
-### 4. Ruido
+Ante «en 1850 leía el treinta por ciento», escribe cuatro preguntas.
 
-Un título suele vender alrededor de 9 al mes. Este mes vendió 13. ¿Señal?
+**Criterio:** fuente, población, edades y definición de leer. **Solución comentada:** sin esas cuatro, la cifra no se puede comparar.
 
-**Criterio:** razonas con la variación. **Solución comentada:** la raíz de 9 es 3, así que 13 está a poco más de una variación típica; no hay señal.
+### 5. Acceso sin compra
 
-### 5. Selección
+Propón cómo estimarías el alcance de una obra que se prestaba.
 
-Explica por qué el promedio de ventas de los libros reimpresos no sirve para pronosticar una novedad.
+**Criterio:** un indicio y su límite. **Pista:** registros de préstamo dicen quién retiró, no quién leyó.
 
-**Criterio:** identifica la selección. **Pista:** ¿qué les pasó a los que no se reimprimieron?
+### 6. Pánico lector
+
+Busca o imagina una queja contra un formato nuevo y separa la preocupación, la evidencia ofrecida y la que faltaría.
+
+**Criterio:** tres partes, sin burla. **Pista:** una preocupación puede ser legítima y estar mal probada.
+
+### 7. Volumen o serie
+
+Toma dos versiones de un texto, una publicada por partes y otra reunida, reales o inventadas por ti, y anota tres cambios y su efecto en quien lee.
+
+**Criterio:** cada cambio con una consecuencia para el ritmo o la comprensión. **Pista:** busca recordatorios suprimidos y capítulos unidos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Celebrar cada subida | No se conoce la variación | Compara con la historia |
-| Promedio que no describe nada | Valores extremos | Añade mediana y explica |
-| «A causa B» porque van juntas | Variables ocultas | Lista alternativas |
-| Creer que el cambio arregló lo malo | Regresión a la media | Compara con casos sin cambio |
-| Promediar tasas | Pesos distintos | Suma numeradores y denominadores |
-| Porcentajes de muy pocos casos | Muestra mínima | Muestra el conteo |
+| Decir que en el siglo diecinueve «todos empezaron a leer» | Se generaliza desde las ciudades | Especifica país, grupo y fecha |
+| Tratar firmas como lectores | Se confunde indicio con habilidad | Explica qué mide cada dato |
+| Creer que todo folletín se escribía semana a semana | Se generaliza el caso más vivo | Averigua si la obra estaba terminada |
+| Igualar lectores y suscriptores | Se olvida la lectura compartida y el préstamo | Distingue quién paga y quién recibe |
+| Despreciar el folletín como mala literatura | Prejuicio sobre la forma | Juzga cada obra |
+| Fechar una revolución de la lectura | Se toma un modelo como hecho | Úsalo como par de conceptos |
+| Buscar una palabra y concluir que no está | Errores del reconocimiento de texto | Revisa la imagen y otros números |
 
-El error más costoso es atribuir causa a una coincidencia y repetir la «receta». El más frecuente es reaccionar ante el ruido. Ambos se frenan con la misma pregunta: ¿cuánto se movería esto si no hubiera pasado nada?
+El error más frecuente en divulgación es la cifra desnuda. Un porcentaje sin población ni definición parece conocimiento y no lo es. Si no puedes completar la frase con quién, cuándo y cómo se midió, no lo publiques.
+
+El segundo es olvidar a quienes leían de oídas o compraban pliegos en la calle, porque desplaza de la historia a buena parte del público.
 
 ## Autoevaluación
 
-**1. ¿Cuándo usar mediana?**
+Responde primero sin mirar y añade a cada respuesta un límite: un lugar, un grupo o un periodo para el que no la sostendrías. Esa segunda parte distingue una comprensión histórica de una frase memorizada.
+
+**1. ¿Qué añade la periodicidad a una hoja de noticias?**
 
 <details><summary>Respuesta</summary>
 
-Cuando hay valores extremos o la distribución es muy asimétrica y quieres describir un caso típico.
+La promesa de continuidad, que permite suscripción, hábito, seguimiento de asuntos y diálogo entre números.
 
 </details>
 
-**2. ¿Qué mide la desviación típica?**
+**2. ¿Cómo podía bajar su precio un periódico como La Presse?**
 
 <details><summary>Respuesta</summary>
 
-La distancia habitual de los valores respecto de la media; ayuda a saber si un cambio es común.
+Apoyándose en ingresos por anuncios, que exigían muchos lectores; el contenido atractivo, incluido el folletín, ayudaba a conseguirlos.
 
 </details>
 
-**3. ¿Por qué un 20 % más puede no ser señal?**
+**3. ¿De qué dos maneras se publicaban novelas en partes?**
 
 <details><summary>Respuesta</summary>
 
-Porque si la serie oscila habitualmente en márgenes similares, el dato es compatible con la variación normal.
+En el folletín de un periódico y en cuadernos o entregas vendidas aparte.
 
 </details>
 
-**4. ¿Qué es la regresión a la media?**
+**4. ¿Qué condiciona escribir por entregas?**
 
 <details><summary>Respuesta</summary>
 
-La tendencia de un valor extremo a ser seguido por otro más cercano al promedio, sin intervención.
+Extensión, plazos, cortes que sostengan el interés y recordatorios; si la obra no está terminada, la respuesta del público puede influir.
 
 </details>
 
-**5. Da dos razones para que correlación no sea causa.**
+**5. ¿Por qué una biblioteca circulante podía influir en los editores?**
 
 <details><summary>Respuesta</summary>
 
-Una tercera variable puede mover ambas y la dirección puede ser la inversa; además existe la coincidencia.
+Porque compraba muchos ejemplares y sus criterios sobre formato y contenido pesaban en lo que convenía publicar.
 
 </details>
 
-**6. ¿Cómo calculas la tasa global de devolución?**
+**6. ¿Qué no prueba una firma en un acta?**
 
 <details><summary>Respuesta</summary>
 
-Sumando devoluciones y entregas de todos y dividiendo, no promediando tasas.
+Que la persona leyera con comprensión. Indica cierto aprendizaje de escritura, quizá solo del nombre.
 
 </details>
 
-**7. ¿Cuándo no concluirías?**
+**7. ¿Qué es la lira popular y qué muestra?**
 
 <details><summary>Respuesta</summary>
 
-Con pocos casos, definiciones cambiadas, varias causas simultáneas, selección sesgada o variación compatible con el azar.
+Pliegos chilenos de poesía ilustrada vendidos en la calle. Muestran un circuito popular de impresos y escucha.
+
+</details>
+
+**8. ¿Qué diferencia hay entre lectura intensiva y extensiva y qué cautela tiene la tesis?**
+
+<details><summary>Respuesta</summary>
+
+Releer pocos textos frente a leer muchos una vez. No marca un cambio único y fechable: ambas prácticas coexistieron.
 
 </details>
 
@@ -403,78 +411,76 @@ Con pocos casos, definiciones cambiadas, varias causas simultáneas, selección 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Media | mean | Suma dividida entre el número de casos. |
-| Mediana | median | Valor central de los datos ordenados. |
-| Desviación típica | standard deviation | Distancia habitual respecto de la media. |
-| Rango | range | Máximo menos mínimo. |
-| Muestra | sample | Parte observada de una población. |
-| Correlación | correlation | Variación conjunta de dos variables. |
-| Causalidad | causation | Un hecho produce otro. |
-| Regresión a la media | regression to the mean | Vuelta hacia el promedio tras un extremo. |
-| Variable de confusión | confounder | Factor que afecta a ambas variables. |
+| Gaceta | gazette | Publicación periódica de noticias, a menudo autorizada por el gobierno. |
+| Periodicidad | periodicity | Regularidad con que aparece una publicación. |
+| Folletín | feuilleton, serial | Sección al pie del periódico y novela publicada en ella. |
+| Novela por entregas | serialized novel | Obra publicada en partes sucesivas. |
+| Suscripción | subscription | Pago adelantado por recibir una serie de números. |
+| Biblioteca circulante | circulating library | Servicio de préstamo de libros por cuota. |
+| Alfabetización | literacy | Capacidad de leer y escribir, con distintos grados. |
+| Hemeroteca | newspaper archive | Colección organizada de periódicos y revistas. |
+| Pliego suelto | broadside, chapbook | Impreso breve y barato de circulación popular. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** cuaderno de ejercicios con cinco casos resueltos y una explicación de en qué caso no se debe concluir.
+El artefacto es `informe-folletin.md`: un informe breve sobre un folletín o periódico del periodo con público, formato, precio y modo de lectura.
 
 Lista de verificación:
 
-- Cinco casos con datos, cálculo y conclusión.
-- Media y mediana cuando hay extremos.
-- Variación habitual considerada.
-- Al menos un caso de correlación con alternativas.
-- Explicación clara del caso sin conclusión.
-- Datos inventados marcados.
+- Publicación identificada con título, número, fecha, página y colección.
+- Formato descrito y proporción de sus secciones.
+- Precio tomado de una fuente, o declarado como no hallado.
+- Público propuesto con su indicio.
+- Modo de lectura distinguido entre documentado y supuesto.
+- Tres incógnitas.
+- Uso de inteligencia artificial declarado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Cálculos sin interpretación |
-| Suficiente | Cinco casos correctos con conclusión prudente |
-| Sólido | Además, alternativas causales, variación y decisiones reversibles |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Identificación | Sin datos del número | Datos completos | Sigue varias entregas y sus cambios |
+| Análisis | Resume el argumento | Cubre los cuatro aspectos | Relaciona financiación, formato y escritura |
+| Cautela | Cifras sin contexto | Declara límites | Explica qué mide cada indicio |
 
 ## Límites
 
-Es una introducción. No cubre pruebas de hipótesis, intervalos formales, regresión ni análisis de series; para decisiones grandes consulta a quien tenga formación. Las aproximaciones, como la de la raíz cuadrada, suponen condiciones que a menudo no se cumplen. La estadística no resuelve juicios de valor sobre qué publicar.
+La clase ofrece ejemplos de pocos países y no es una historia del periodismo ni de la educación. Las cifras de tiradas y de alfabetización se omiten porque requieren estudios específicos y definiciones precisas. No analiza el valor literario de las obras mencionadas.
 
-Ten cuidado con los datos de personas: agrupar no siempre protege, porque los grupos pequeños pueden identificar a alguien. Si usas inteligencia artificial para calcular, comprueba los resultados en la hoja y declara el uso; puede dar números falsos con seguridad. Comunica la incertidumbre con palabras claras para que nadie con poca formación quede fuera de la discusión.
+Sobre la inteligencia artificial: puede inventar fechas de entregas, precios o porcentajes; verifica en la hemeroteca y en obras de referencia y declara el uso. Sobre ética: los periódicos del periodo pueden contener expresiones discriminatorias; cítalas solo si son necesarias y con contexto. Sobre derechos: el texto antiguo puede estar en dominio público y las imágenes de una hemeroteca tener condiciones propias; depende de la ley aplicable y no es asesoría legal. Sobre accesibilidad: las páginas digitalizadas suelen ser ilegibles para lectores de pantalla; transcribe los fragmentos que cites.
 
-### ¿Debo calcular la desviación siempre?
+### ¿Los lectores podían de verdad cambiar una novela?
 
-No. A veces basta mirar la serie y decir su rango habitual. La calculas cuando la decisión sea importante o haya desacuerdo.
+A veces los autores que escribían sobre la marcha ajustaban la trama a la recepción. No lo supongas: necesitas cartas, declaraciones o cambios documentados.
 
-### ¿Sirve la estadística si tengo muy pocos libros?
+### ¿Puedo leer hoy un folletín como entonces?
 
-Sirve sobre todo para no engañarte: te recuerda cuánto puede moverse un número por azar y qué preguntas hacer. Con pocos libros, la conversación con libreros y lectores pesa más que cualquier cálculo.
+Puedes recuperar el ritmo, los cortes y la conversación entre entregas. No puedes recuperar la incertidumbre de quien ignoraba el final, ni las noticias y preocupaciones que rodeaban la lectura, ni los hábitos aprendidos. Declarar lo que tu recreación recupera y lo que no es parte del aprendizaje.
 
-### ¿Qué hago si la gerencia quiere un sí o un no?
+### ¿El periódico desplazó al libro?
 
-Ofrece una respuesta con condiciones: «todavía no sé; si me das tres meses y un título de comparación, podré decir algo; mientras tanto, mantengo el gasto». Una respuesta con plazo y dato suele ser aceptable y es más honrada que un sí inventado.
-
-### ¿Cuántos datos son suficientes?
-
-Depende de la variación y del efecto. Con series muy variables, más. Seis periodos son un mínimo pobre; un año permite ver estacionalidad.
+No. Muchas obras pasaron del periódico al volumen, y los dos formatos se alimentaron entre sí.
 
 ## Fuentes
 
-- Darrell Huff, Cómo mentir con estadísticas: introducción clásica a promedios, muestras y correlaciones engañosas (sugerida, no consultada en esta versión).
-- Manuales introductorios de estadística descriptiva: definiciones de media, mediana y dispersión (sugerida, no consultada en esta versión).
-- Daniel Kahneman, Pensar rápido, pensar despacio: discusión de la regresión a la media y de los juicios con pocos casos (sugerida, no consultada en esta versión).
-- Judea Pearl y Dana Mackenzie, El libro del porqué: discusión sobre causalidad (sugerida, no consultada en esta versión).
-- Documentación de las funciones estadísticas de tu hoja de cálculo (sugerida, no consultada en esta versión).
+- Guglielmo Cavallo y Roger Chartier (eds.), *Historia de la lectura en el mundo occidental*. Qué respalda: los nuevos lectores del siglo diecinueve y el debate sobre lectura intensiva y extensiva (sugerida, no consultada en esta versión).
+- Martyn Lyons, *Readers and Society in Nineteenth-Century France*. Qué respalda: la ampliación del público lector y los temores que suscitó (sugerida, no consultada en esta versión).
+- Richard D. Altick, *The English Common Reader*. Qué respalda: alfabetización, precios y préstamo en Inglaterra (sugerida, no consultada en esta versión).
+- Bernardo Subercaseaux, *Historia del libro en Chile*. Qué respalda: la prensa y el libro en el siglo diecinueve chileno (sugerida, no consultada en esta versión).
+- Biblioteca Nacional de Chile, portal Memoria Chilena. Qué respalda: *La Aurora de Chile*, *Martín Rivas* y la lira popular (sugerida, no consultada en esta versión).
+- François Furet y Jacques Ozouf (dirs.), *Lire et écrire*. Qué respalda: el uso de firmas para estudiar la alfabetización (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se une a Estudios de lectura y hábitos, a Analítica web y de campañas y a Visualización de datos editoriales. Da herramientas para las clases siguientes.
+El periódico y sus normas continúan en Periodismo. El pago por partes y la suscripción reaparecen en Autopublicación y plataformas, y la comunidad de lectores en Marketing del libro y comunidad. Las leyes sobre quién podía reimprimir lo publicado en la prensa remiten a Historia de los derechos de autor.
 
-La siguiente, Pronóstico de ventas y de tirada, usa todo esto para estimar cuánto se venderá y cuánto imprimir, con escenarios y márgenes de incertidumbre.
+El siguiente paso es Industrialización del libro. Has visto crecer el público y multiplicarse los formatos baratos. Falta explicar la maquinaria que permitió producir tanto: prensas movidas por vapor, papel continuo de madera, composición mecánica, encuadernación en serie y transporte por tren.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.09](../../42/09/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.11 →](../../42/11/README.md)**
+**[← Clase 42.09](../../42/09/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.11 →](../../42/11/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

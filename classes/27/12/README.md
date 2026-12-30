@@ -1,333 +1,376 @@
 <div align="center">
 
-# 📗 Clase 27.12 — Metadatos para plataformas de autopublicación
+# 📗 Clase 27.12 — Estructura semántica y orden de lectura
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 12 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 12 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.11](../../27/11/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.13 →](../../27/13/README.md)**
+**[← Clase 27.11](../../27/11/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.13 →](../../27/13/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-En la clase sobre sinopsis, texto de ventas y SEO redactaste los textos que presentan un libro. Antes habías aprendido qué es un identificador, cómo se clasifica por materia y cómo se eligen palabras clave y categorías. También viste, en el bloque de autopublicación y plataformas online, cómo funciona el proceso de publicar por tu cuenta. Aquí juntas todo eso en el momento concreto en que un formulario te pide datos y no admite divagaciones.
+A lo largo del bloque apareció una idea una y otra vez: un programa no ve tu página. El navegador de un lector electrónico, un lector de pantalla o una línea braille trabajan sobre la estructura que declaras, y esa estructura puede estar ausente aunque el libro se vea perfecto. Ya la tocaste al preparar el paquete EPUB, al construir la navegación y al etiquetar un PDF. Ahora la estudiarás como un tema propio, porque de ella dependen casi todas las demás cosas.
 
-El caso que nos acompañará es ficticio. Ignacio Paredes ha escrito una guía práctica titulada *Huerto en balcón*, con un subtítulo que aún no ha decidido. Quiere venderla en formato electrónico y en tapa blanda a través de dos plataformas de autopublicación, a las que llamaremos la primera y la segunda para no suponer condiciones que no hayamos comprobado. Cuando abre los formularios descubre que no preguntan lo mismo, que uno permite varios colaboradores y el otro pide separar nombre y apellidos, y que la descripción que había escrito contiene una frase que probablemente no debería estar ahí.
+El caso es inventado. Gabriel Fuentes edita un manual de jardinería de ciento veinte páginas que su autor escribió en un procesador de texto. Cada título está hecho a mano: negrita, mayor tamaño, a veces centrado, a veces con un color. Las listas son guiones tecleados. Las notas al pie fueron escritas como números pequeños y un párrafo al final de la página. En pantalla el documento es agradable. Cuando Gabriel lo convierte a EPUB y alguien prueba con un lector de pantalla, la lista de encabezados está vacía y las notas aparecen en medio de una frase.
 
-Vas a producir dos archivos: `ficha-maestra.md`, con un valor aprobado para cada dato del libro, y `equivalencias.md`, una tabla que indica campo por campo qué se envía a cada plataforma, qué se adapta y qué se queda fuera. No necesitas cuentas en ninguna plataforma para hacer el trabajo; si las tienes, no publiques nada como parte del ejercicio.
+Al terminar tendrás un capítulo con semántica verificada y un archivo `mapa-estructura.md` con su árbol de encabezados, su orden de lectura y las pruebas que lo respaldan. Necesitas un capítulo propio, un editor que te permita ver el marcado, como Sigil o un editor de texto, y un lector de pantalla o la vista de estructura de tu programa.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Enumerar los grupos de datos que una plataforma de autopublicación suele pedir y explicar qué función cumple cada uno en la venta.
-2. Construir una ficha maestra con un valor, un origen y una fecha por campo, separada de los límites de cualquier formulario.
-3. Elaborar una tabla de equivalencias entre dos plataformas que declare las pérdidas y las adaptaciones.
-4. Distinguir los campos difíciles de cambiar de los fáciles y decidir en qué orden aprobarlos.
-5. Revisar un título, un subtítulo, una descripción y una lista de palabras clave contra reglas consultadas y fechadas.
-6. Verificar la página publicada contra la ficha maestra y registrar las discrepancias.
-
-El resultado central no es saber rellenar un formulario concreto, porque los formularios cambian. Es saber preparar los datos de modo que cualquier formulario se rellene sin improvisar y se pueda auditar después.
+1. Explicar la diferencia entre aspecto y significado y por qué un programa necesita el segundo.
+2. Construir una jerarquía de encabezados coherente y corregir una defectuosa.
+3. Marcar listas, tablas, citas, figuras, notas y énfasis con los elementos apropiados.
+4. Usar roles y tipos semánticos para las partes de un libro sin sustituir a los elementos nativos.
+5. Determinar y comprobar el orden de lectura de un capítulo con elementos secundarios.
+6. Producir un mapa verificable de encabezados y orden.
 
 ## Por qué importa
 
-Una plataforma de autopublicación convierte lo que escribes en sus casillas en la página que verá quien compra. No hay, por lo general, una persona editora que revise tu subtítulo antes de que salga al mundo. Eso es una libertad y también una responsabilidad: los errores que en una editorial habría detenido alguien llegan directos a la tienda.
+Leer con la vista permite saltar, hojear y reconocer de un vistazo que algo es un título o una nota. Quien escucha o lee en braille hace esas mismas cosas a través de comandos: saltar al siguiente encabezado, recorrer una lista, ir a la tabla, abrir una nota y volver. Si la estructura no está declarada, esos comandos no encuentran nada y la única opción es escuchar el libro desde el principio.
 
-Además, los datos que cargas no solo se muestran. Sirven para clasificar el libro, para relacionarlo con búsquedas, para calcular el precio en distintos países, para decidir si el archivo se acepta y, en la edición impresa, para fabricar el objeto correcto. Un dato mal cargado puede producir un rechazo, una página confusa, una categoría absurda o un ejemplar con el lomo mal calculado.
-
-Ignacio, por ejemplo, podría escribir como subtítulo una ristra de términos para aparecer en más búsquedas. Si la plataforma lo rechaza, pierde días. Si lo acepta y después descubre que no puede cambiarlo sin crear una edición nueva, el problema dura mucho más. El momento de pensar es antes de pulsar el botón.
+La estructura también mejora el libro para todos. Un índice se genera solo, los estilos se cambian de una vez, la conversión a otros formatos falla menos y la accesibilidad deja de depender de parches.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Ficha maestra | Un valor aprobado por dato, con origen | Evita que cada canal invente su versión |
-| Equivalencias | Cada casilla recibe un dato o queda vacía a sabiendas | Hace visibles las pérdidas |
-| Reglas de plataforma | La casilla tiene condiciones propias | Un incumplimiento puede frenar la publicación |
-| Campos fijos | Algunos datos no se editan después | El coste del error sube mucho |
-| Verificación pública | Se mira la página como comprador | Lo escrito no siempre es lo mostrado |
+| Elemento semántico | Declara qué es un contenido | El programa puede tratarlo según su función |
+| Encabezados | Jerarquía que forma un mapa | Permiten orientarse y saltar |
+| Listas y tablas | Grupos y relaciones explícitas | Informan de cuántos hay y a qué pertenece cada dato |
+| Notas y referencias | Enlaces con ida y vuelta | No interrumpen ni hacen perder el sitio |
+| Roles | Indican la función de una sección | Distinguen índice, glosario o bibliografía |
+| Orden de lectura | Secuencia del contenido en el archivo | Si es erróneo, el texto se vuelve incomprensible |
 
 ## La idea, paso a paso
 
-### Qué es un formulario de publicación
+### Aspecto y significado son dos decisiones
 
-Un formulario de publicación es una interfaz que traduce tus respuestas a la base de datos de una plataforma. Cada casilla corresponde a un campo, y cada campo tiene un tipo (texto, lista cerrada, número, fecha), unas condiciones y un uso. Tú ves casillas; la plataforma ve registros que después alimentan la tienda, el buscador interno, los informes y la fabricación.
+Cuando haces un título grande y negro, tomas una decisión de aspecto. Cuando dices «esto es un encabezado de nivel dos», tomas una decisión de significado. En el diseño de un libro impreso se confunden porque el ojo deduce una de la otra. En el archivo digital están separadas: la estructura vive en el marcado y el aspecto en la hoja de estilo.
 
-Pensarlo así cambia la manera de rellenarlo. La pregunta deja de ser «¿qué pongo aquí?» y pasa a ser «¿qué hará el sistema con esto?». Si la respuesta es mostrarlo en la cabecera de la página, conviene que sea exacto y legible. Si es usarlo para relacionar el libro con búsquedas y no mostrarlo, conviene que describa lo que el lector podría buscar. Si es calcular un precio, conviene que sea un número sin adornos y en la moneda correcta.
+El principio de diseño es sencillo: **primero di qué es cada cosa y después decide cómo se ve**. Si decides que todos los apartados se ven en azul, cambias una línea de la hoja de estilo y el libro entero cambia. Si cada título lo formateaste a mano, cambiarás cientos de ellos y dejarás alguno olvidado.
 
-**Ejemplo.** En el formulario de *Huerto en balcón*, el campo «título» alimenta la cabecera, la miniatura y el nombre del archivo que ve el comprador en su biblioteca digital. Un título como «HUERTO EN BALCÓN - GUÍA DEFINITIVA 2027 PARA PRINCIPIANTES» mezcla título, promesa y fecha en un solo lugar, y los tres se estorban.
+La consecuencia para la accesibilidad es directa. El criterio de las pautas sobre información y relaciones pide que la estructura transmitida visualmente pueda determinarse por programa o esté disponible en texto. Un título hecho solo con negrita transmite algo visual que no está determinado.
 
-**Límite.** Desde fuera no siempre sabes qué hace la plataforma con un campo. La ayuda oficial explica algunas cosas y calla otras. Cuando no lo sepas, trata el campo como si pudiera mostrarse al público: es la suposición que menos daño causa.
+![Comparación de un título hecho con negrita y tamaño frente a un título marcado como encabezado, iguales en pantalla pero distintos para la tecnología de apoyo](../../../assets/diagramas/clases/27-12-1.svg)
 
-### Los grupos de datos que casi siempre te piden
+La comparación enseña lo que no se percibe mirando: los dos títulos pueden ser idénticos en pantalla. La conclusión es que no puedes comprobar la semántica con los ojos y necesitas otra prueba, sea mirar el marcado, sacar la lista de encabezados o escuchar. No vale decir que cualquier texto grande deba ser un encabezado: una frase destacada puede ser grande y no abrir ninguna sección.
 
-Los nombres cambian de una plataforma a otra, pero los datos suelen organizarse en unos pocos grupos. Conviene conocerlos porque la ficha maestra se organiza igual.
+### El elemento nativo como primera opción
 
-El primero es la **identificación de la obra**: título, subtítulo, nombre de la serie y número dentro de ella, número de edición e idioma. El idioma merece atención: decide en qué catálogo y para qué lectores aparece el libro, y una guía en español marcada como inglés quedará donde nadie la busca.
+El lenguaje en que está escrito un EPUB ofrece elementos que ya significan algo: párrafo, encabezados de seis niveles, lista ordenada y desordenada, lista de definiciones, tabla, cita en bloque, figura con su pie, navegación, sección, nota al margen. Usarlos da comportamiento gratis: los programas saben anunciarlos y recorrerlos.
 
-El segundo es la **responsabilidad**: autoría principal y otros colaboradores, como quien traduce, ilustra, prologa o edita. Cada persona lleva un papel. Poner al ilustrador como coautor puede parecer un gesto generoso, pero declara algo que no es cierto y puede contradecir el contrato que firmaste con él.
+La alternativa, usar contenedores genéricos y darles apariencia con clases, obliga a reconstruir a mano lo que se perdió, y suele reconstruirse mal. La regla: si existe un elemento para lo que quieres decir, úsalo. Los atributos de rol sirven para cuando no basta, no para reemplazar lo que ya existe.
 
-El tercero es el **contenido**: descripción, categorías, palabras clave, público al que se dirige y, cuando corresponde, avisos sobre contenido para adultos.
+### Encabezados: el mapa del libro
 
-El cuarto son los **derechos**: si eres titular, si la obra está en dominio público y en qué territorios puedes venderla. La plataforma no verifica por ti que tengas derecho a lo que declaras. Qué puedes declarar depende de la ley aplicable y de tus contratos; esto no es asesoría legal.
+Los **encabezados** forman una jerarquía. En una publicación, lo habitual es que cada documento de contenido tenga un encabezado principal que nombra el capítulo o la parte, y que los apartados desciendan de uno en uno. Saltar de nivel uno a nivel cuatro porque te gusta su aspecto deja al lector preguntándose qué se perdió.
 
-El quinto es la **oferta comercial**: precio por territorio o moneda, fecha de publicación, posibilidad de preventa y programas opcionales.
+Tres reglas prácticas. El encabezado debe **nombrar**: «Introducción» repetido en cada capítulo orienta menos que «Introducción: el suelo». Debe **abrir** contenido: un encabezado sin nada debajo es un título suelto o una decoración. Y la jerarquía debe reflejar la relación real: si «Podas de invierno» y «Podas de verano» son hermanos, tienen el mismo nivel.
 
-El sexto es el **objeto**: archivo del interior, archivo de cubierta, tamaño de página, tipo de papel, acabado, identificador de la edición y, en formato electrónico, las propiedades del propio archivo.
+El caso del subtítulo merece cuidado. Un título con una línea secundaria no son dos encabezados: el subtítulo forma parte del mismo encabezado o es un párrafo asociado. Marcarlo como nivel dos inventa una sección que no existe.
 
-Cuando ordenas los datos por grupos ves enseguida cuáles dependen de otros. El precio depende del formato; el lomo depende del número de páginas y del papel; las categorías dependen de lo que el libro es. Rellenar en orden de dependencia evita volver atrás.
+**Contraejemplo.** En el manual de Gabriel hay una caja titulada «Consejo» que se repite treinta veces. Si cada una es un encabezado de nivel dos, la lista de encabezados se llena de ruido y los capítulos se pierden. Si el consejo es un aparte, puede marcarse como contenido complementario y con un título de nivel inferior que lo identifique, o sin encabezado y con la palabra «Consejo» al inicio. La decisión depende de si alguien querría saltar a él.
 
-### La ficha maestra
+### Listas
 
-La **ficha maestra** es el documento propio donde decides el valor correcto de cada dato, antes y con independencia de cualquier formulario. No es una copia de lo que hay en una tienda: es la fuente de la que salen las copias.
+Una **lista** declara que ciertos elementos pertenecen juntos y cuántos son. El lector anuncia «lista de seis elementos» y avisa al salir. Ordenada cuando el orden importa, como los pasos para injertar; desordenada cuando no. Lista de definiciones para términos y explicaciones, como un pequeño glosario.
 
-Una ficha útil tiene, para cada campo, al menos cuatro cosas: el valor, el origen (de dónde sale ese valor: portada definitiva, contrato, cálculo, decisión tuya), la fecha en que se aprobó y quién lo aprobó. Si trabajas solo, ese último dato parece trivial, pero te obliga a distinguir lo decidido de lo provisional.
+Los errores más comunes son los guiones tecleados, los números escritos a mano y las listas partidas en dos por un párrafo intercalado, que reinician la numeración. Para anidar, la lista interior va dentro del elemento al que pertenece, no después como lista independiente.
 
-Mira dos entradas de la ficha de Ignacio. «Título: Huerto en balcón. Origen: portada final, versión 3. Aprobado». «Subtítulo: pendiente; opciones A y B. No cargar». La segunda entrada es tan útil como la primera, porque impide que una mañana de prisa convierta una opción descartada en el subtítulo oficial.
+### Tablas
 
-¿Por qué no usar el formulario como ficha? Porque el formulario impone sus límites a los datos. Si una casilla admite pocos caracteres y tú solo conservas la versión recortada, la versión completa se pierde. La ficha guarda la versión completa y, aparte, las versiones adaptadas, cada una vinculada a su destino.
+Una **tabla** es para datos con dos dimensiones, no para colocar cosas. Lleva un título o descripción que diga de qué trata, celdas de cabecera identificadas y, cuando hay cabeceras en ambos sentidos, su alcance. El lector de pantalla puede entonces anunciar, al moverse por celdas, a qué columna y fila corresponde cada dato.
 
-**Contraejemplo.** Un archivo llamado `datos-finales-bueno-v2.docx` con la descripción pegada desde la tienda, sin fecha ni origen, no es una ficha maestra. No permite saber si esa descripción es la aprobada o la que alguien modificó en la web.
+Las tablas complejas con varios niveles de cabeceras y celdas fusionadas son difíciles de recorrer y conviene simplificarlas. Si la tabla es demasiado ancha para una pantalla pequeña, considera dividirla por tema o convertirla en una lista por fila. Una tabla de maquetación, usada solo para alinear fotografías, confunde porque se anuncia como datos.
 
-**Consecuencia.** Con ficha maestra, añadir una tercera plataforma cuesta una columna más en la tabla de equivalencias. Sin ella, cuesta reconstruir los datos a partir de páginas publicadas, con todos sus errores incluidos.
+### Citas, figuras, apartes y preformato
 
-![Secuencia de cinco pasos: reunir datos, fijar la ficha maestra, mapear a cada plataforma, cargar y verificar la página publicada](../../../assets/diagramas/clases/27-12-1.svg)
+La **cita en bloque** marca texto tomado de otra voz. No la uses para sangrar un párrafo. La atribución va junto a ella. La **figura** agrupa la imagen con su pie y hace que se entiendan como una unidad. El **aparte** señala contenido relacionado pero separable, como un recuadro. En poesía o código, donde los saltos de línea significan, usa estructuras que los preserven sin recurrir a espacios repetidos para alinear; un verso se marca como línea dentro de la estrofa, y la estrofa como grupo.
 
-La figura recorre el camino desde los datos sueltos hasta la página publicada. Sostiene que la decisión sobre cada valor ocurre en el segundo paso y que los tres siguientes son traducción, carga y comprobación. Deja de valer cuando la carga revela algo que no sabías, por ejemplo que un campo no admite cierto signo: entonces vuelves a la ficha, decides allí la versión adaptada y sigues. Lo que no conviene es decidir dentro del formulario y dejar la ficha atrás.
+### Notas al pie y finales
 
-### La tabla de equivalencias
+Las **notas** son el clásico problema. En papel están al pie y el ojo decide cuándo bajar. En digital no hay pie de página estable, así que el patrón que funciona es una referencia en el texto que enlaza con la nota, y la nota que enlaza de vuelta. La nota se identifica como tal, y algunas aplicaciones la muestran como ventana emergente. Los tipos semánticos propios de EPUB y los roles de publicación permiten declarar qué es referencia y qué es nota; comprueba su soporte en tus aplicaciones de destino.
 
-Una **tabla de equivalencias**, o mapeo, dice para cada dato de tu ficha en qué casilla de cada plataforma va, con qué forma y con qué pérdida. Ya conoces la idea por las clases de formatos de intercambio: casi nunca hay correspondencia perfecta.
+El número de referencia debe tener un texto que se entienda. Un enlace cuyo único contenido es un asterisco se oye como «asterisco» o no se oye. Numerar es mejor, y un rol adecuado ayuda a que se anuncie como referencia de nota.
 
-Las diferencias suelen ser de cuatro tipos. **De forma**: una plataforma pide «nombre» y «apellidos» por separado y otra un solo campo. **De capacidad**: una admite más categorías o una descripción más larga. **De vocabulario**: cada una tiene su propia lista de categorías, que puede derivar de un esquema temático conocido o ser propia. **De existencia**: una tiene un campo para la serie y otra no, de modo que el dato se pierde o se refugia en otro lugar.
+### Roles y tipos semánticos
 
-Ese último caso tienta a hacer trampas. Si la segunda plataforma no tiene campo de serie, ¿metes el nombre de la serie en el título? Puede ser legítimo si la portada lo muestra como parte del título y las reglas lo admiten; no lo es si inventas un título distinto del que figura en el libro. La tabla debe decir qué hiciste y por qué.
+Además de los elementos, hay dos vocabularios para señalar partes de un libro. El atributo de **tipo** propio de EPUB, que declara por ejemplo que una sección es un capítulo, un glosario o un índice; y los roles de publicación digital, un módulo de atributos de accesibilidad con nombres como capítulo, glosario, bibliografía, referencia de nota. El primero lo aprovechan sobre todo las aplicaciones de lectura; los segundos son los que la tecnología de apoyo del navegador reconoce. A menudo se usan juntos.
 
-Un formato práctico tiene seis columnas: campo de la ficha, valor maestro, casilla en la primera, casilla en la segunda, adaptación aplicada y pérdida. La columna de pérdida es la que distingue un mapeo honesto de una copia. Escribir «la segunda no muestra el número de serie; el lector no sabrá que es el volumen dos salvo por la portada» te permite decidir si compensa mencionarlo en la descripción.
+Dos cautelas. Un rol mal puesto es peor que ninguno, porque promete un comportamiento falso: declarar como botón algo que no responde engaña. Y los roles no crean la estructura: un párrafo con rol de capítulo no se convierte en sección con encabezado.
 
-### Reglas de plataforma: leerlas con fecha
+### Puntos de referencia y navegación
 
-Cada plataforma publica condiciones sobre lo que admite en sus campos. Esas condiciones cambian, así que cada regla que anotes necesita la fuente y la fecha en que la leíste.
+Ya viste el documento de navegación, la tabla de contenido y los puntos de referencia llamados landmarks, que señalan la portada, el inicio del texto o el índice. Aquí conviene ver la relación: la tabla de contenido es la versión externa de tu jerarquía de encabezados. Si no coinciden, alguno miente. La lista de páginas, cuando existe una edición impresa, permite ir a un número concreto.
 
-Como ejemplo documentado, la ayuda de Kindle Direct Publishing (KDP), consultada el 2026-12-26, indica que título y subtítulo juntos deben tener menos de 200 caracteres; que el título debe recoger el título real tal como aparece en la cubierta, sin términos genéricos añadidos, referencias a otros autores o promociones; que se pueden elegir hasta tres categorías; y que se admiten hasta siete palabras o frases clave. Para la descripción, la misma ayuda pide no incluir datos de contacto, direcciones web, reseñas, peticiones de reseña, publicidad, información de precio o disponibilidad ni datos sujetos al momento. Verifica la vigencia antes de aplicar cualquiera de estas reglas, y no supongas que otra plataforma tiene las mismas.
+### Énfasis, idioma y abreviaturas
 
-Fíjate en cómo se anota: la regla, a quién pertenece, dónde se leyó y cuándo. «Las tiendas no admiten reseñas en la descripción» es una generalización que nadie puede comprobar. «La ayuda de KDP, consultada tal día, pide no incluirlas» es una afirmación que otra persona puede verificar.
+Dentro de la frase también hay significado. La cursiva puede indicar énfasis, título de obra, voz extranjera o pensamiento; solo la primera se corresponde con el elemento de énfasis. El énfasis fuerte indica importancia. Para palabras extranjeras, declara el idioma en el fragmento para que la voz lo pronuncie bien; para títulos, usa un elemento o clase propios que no prometa énfasis que no hay. Las abreviaturas menos conocidas se desarrollan la primera vez en el texto.
 
-Las reglas también expresan una intención que conviene entender. Prohibir en el título nombres de otros autores evita que un libro se cuele en sus búsquedas. Prohibir precios en la descripción evita que un texto fijo contradiga un precio variable. Si entiendes el porqué, anticipas casos que la lista no menciona.
+![Jerarquía anidada de un capítulo: libro, sección de capítulo, apartado, elementos de bloque y elementos dentro de la frase](../../../assets/diagramas/clases/27-12-2.svg)
 
-### Título y subtítulo
+Las capas muestran la estructura de afuera adentro. Sostienen que el trabajo se hace ordenadamente: primero las grandes partes, luego los apartados, luego los bloques y al final los detalles de frase. No significa que cada libro tenga todos los niveles; una novela breve puede no tener apartados, y no hay que inventarlos para llenar el esquema.
 
-El **título** es el dato más visible y el más difícil de deshacer. Según la ayuda de KDP consultada, algunos campos, entre ellos título y subtítulo, no se editan libremente después de publicar, lo que obliga a tratarlos como parte de la edición. Aunque otra plataforma permita cambiarlos, las copias ya vendidas, las reseñas y los enlaces seguirán asociados al anterior.
+### Orden de lectura
 
-La regla práctica es la coincidencia: el título del formulario debe ser el de la cubierta y el de la portada interior. La ortografía, las mayúsculas y la puntuación siguen las normas de la lengua, no el grito publicitario.
+El **orden de lectura** es la secuencia en que se entrega el contenido. En EPUB tiene dos niveles. El primero, entre documentos, lo fija el orden de lectura del paquete, que viste al estudiar su estructura: capítulo uno, capítulo dos. Los elementos declarados fuera de la lectura lineal, como una ampliación opcional, se alcanzan por enlace. El segundo, dentro de cada documento, lo fija el orden en que aparece el contenido en el marcado.
 
-El **subtítulo** aclara de qué trata el libro cuando el título no basta. «Huerto en balcón» sugiere el tema; «Cultivar hortalizas en macetas con poca luz» añade el alcance y la condición. Compáralo con «Huerto en balcón: plantas, macetas, jardinería, fácil, principiantes, regalo». Lo segundo no es un subtítulo, es una lista de búsquedas disfrazada. Se lee mal, puede incumplir las reglas y no promete nada concreto.
+La hoja de estilo puede mover visualmente una caja arriba, al lado o abajo, y el orden en el archivo no cambia. Esa es la causa de muchas discrepancias. La regla: escribe el contenido en el orden en que quieres que se lea y usa el estilo para colocarlo. No uses posiciones absolutas para recomponer páginas.
 
-**Decisión.** Si dudas entre dos subtítulos, pregunta cuál seguirá siendo verdad dentro de tres años. «Guía 2027» envejece; «con poca luz» no.
+El contenido secundario necesita una decisión. Un recuadro que amplía el párrafo puede ir después de él. Una biografía que no se relaciona con ningún punto concreto puede ir al final del apartado. Una figura, cerca de donde se menciona. Nunca en medio de una frase.
 
-### Autoría, colaboradores y nombres
+### Diseño fijo y maquetas complejas
 
-Los nombres se cargan una vez y aparecen en muchos sitios. Antes de escribirlos, decide la **forma preferida**: cómo se firma exactamente, con o sin segundo apellido, con o sin inicial. Una autora que aparece como «M. Soto» en un libro y «Marta Soto Vera» en otro puede quedar dividida en dos identidades dentro de la tienda. La clase Datos de autoridad y control de nombres desarrolla esto.
+En el diseño fijo y en las páginas muy compuestas, como las de un libro de actividades, el orden visual es el que manda para el ojo y el archivo puede estar ensamblado de cualquier manera. Ahí el orden hay que declararlo conscientemente y comprobarlo con el lector: elemento por elemento, a veces página por página. Es una de las razones por las que el diseño fijo cuesta más.
 
-Cuando un formulario separa nombre y apellidos, los apellidos compuestos sufren. «Ana Pérez de la Fuente» debe conservar «Pérez de la Fuente» como apellido; si el sistema toma «Fuente», ordenará mal y confundirá al lector. Anota en la ficha la partición correcta y cópiala igual en todos los canales.
+### Verificar, no suponer
 
-Cada colaborador debe figurar con su función real y con su consentimiento sobre la forma del nombre. Un seudónimo es legítimo y frecuente; usarlo de modo coherente es parte del trabajo. Los datos personales que entregas a la plataforma para cobrar (identidad, datos fiscales y bancarios) son otra cosa: no pertenecen a la ficha del libro y no deben guardarse en ella.
+La estructura se comprueba de cinco maneras. Sacar la **lista de encabezados** con el lector de pantalla o una herramienta, y ver si parece el índice. **Desactivar los estilos** y leer el archivo: si sigue siendo comprensible y ordenado, la estructura es buena. **Recorrer en orden** escuchando o tabulando. **Probar tablas y notas** navegando por celdas y volviendo desde la nota. Y **validar** el paquete, que detecta identificadores repetidos o marcado roto, sin juzgar si la jerarquía tiene sentido.
 
-### Descripción, categorías y palabras clave en el formulario
+![Secuencia de cinco pruebas para verificar la estructura: listar encabezados, leer sin estilos, recorrer en orden, saltar a tablas y notas y corregir en el origen](../../../assets/diagramas/clases/27-12-3.svg)
 
-Estos tres campos ya los trabajaste en clases anteriores. Aquí interesa cómo se comportan dentro de una plataforma.
+El flujo ordena las pruebas de la más reveladora y barata a la más exigente, y termina donde conviene corregir: en el origen. La conclusión es que una sola pasada no basta. No vale para detectar todo: una jerarquía coherente puede estar mal en el sentido, por ejemplo con un título que no describe su apartado, y eso solo lo ve un lector.
 
-La **descripción** admite a veces un formato limitado, como negritas o párrafos. No des por hecho que lo que ves en el editor se verá igual en la tienda, en el teléfono o en el lector electrónico. Escribe de modo que, si el formato desaparece, el texto siga teniendo sentido. Pon lo importante al principio, porque muchas páginas muestran solo las primeras líneas y ocultan el resto tras un botón.
+### Ejemplos de marcado que conviene reconocer
 
-Las **categorías** se eligen de la lista de cada plataforma. Parte de tu clasificación temática de la ficha maestra y busca la categoría más específica que describa el libro completo. Una guía de huerto en balcón puede encajar en jardinería urbana o en cultivo de hortalizas; no encaja en «bienestar» solo porque cultivar relaje, si el libro no trata de eso.
+No hace falta que escribas código de memoria, pero sí que lo leas. Un apartado correcto se parece a esto:
 
-Las **palabras clave** completan lo que título y categorías no dicen: situación («piso sin terraza»), público («primera vez que cultivas»), condición («orientación norte»). Repetir el título gasta casillas. Usar el nombre de un divulgador famoso es engañar, y las reglas consultadas lo excluyen expresamente.
+```html
+<section role="doc-chapter" epub:type="chapter">
+  <h1>Cuidar el suelo</h1>
+  <p>Antes de sembrar, observa el color y la textura.</p>
+  <h2>Pruebas en casa</h2>
+  <ol>
+    <li>Toma un puñado húmedo.</li>
+    <li>Aprieta y abre la mano.</li>
+  </ol>
+</section>
+```
 
-### Precios, territorios, fechas e identificadores
+Fíjate en que no hay una sola instrucción de aspecto. El tamaño del título, el color y la sangría irán en la hoja de estilo. Ahora compara con la versión defectuosa que Gabriel encontró al exportar: un párrafo con clase «titulo grande», seguido de otros párrafos que empiezan con un guion. Para el ojo el resultado puede ser idéntico. Para el programa hay cinco párrafos sin relación.
 
-El **precio** se declara por formato y, según la plataforma, por mercado. Anota en la ficha el precio de referencia en tu moneda y cómo decidiste los demás: conversión automática de la plataforma o precio fijado a mano. Algunos países regulan el precio de los libros; si vendes allí, infórmate sobre la ley aplicable antes de fijarlo.
+Para reconocer una tabla bien marcada, busca las celdas de cabecera declaradas con su alcance, y un título de tabla; para una nota, la pareja de enlaces con identificadores que no se repiten. Si dos notas comparten identificador, el enlace de vuelta lleva al sitio equivocado y el validador lo señalará.
 
-Los **territorios** repiten tus derechos. Declarar «todo el mundo» porque es la opción por defecto puede contradecir un contrato que cedió a alguien la venta en un país. Revisa los contratos antes de aceptar el valor preseleccionado.
+### Del estilo del procesador al elemento del libro
 
-La **fecha de publicación** y la fecha en que subes el archivo no son lo mismo. Si reeditas en una plataforma un libro que ya existía, algunas piden la fecha original. Guarda ambas en la ficha y no inventes una para que el libro parezca reciente.
+La mayoría de los libros nacen en un procesador de texto, y la estructura se gana o se pierde ahí. La idea es que cada estilo tenga un destino conocido: Título 1 se convierte en encabezado principal; Título 2, en apartado; el estilo de cita, en cita en bloque; las listas automáticas, en listas. Los estilos personalizados de decoración, como «Párrafo con sangría especial», no necesitan equivalente semántico y no deben parecer uno.
 
-El **identificador** depende del formato y del canal. Algunas plataformas asignan un código propio y ofrecen un ISBN gratuito que sirve dentro de sus condiciones; otras aceptan el tuyo. Un ISBN ofrecido por una plataforma suele figurar con ella como sello o estar limitado a su uso; lee las condiciones antes de elegirlo. Recuerda que cada formato necesita el suyo y que la asignación depende de la agencia de tu país.
+Acuerda con el autor una plantilla con pocos estilos bien nombrados y pide que no use formato directo. No siempre lo cumplirá, así que incluye una pasada de normalización antes de convertir: busca párrafos en negrita y tamaño distinto, guiones al inicio de línea, números tecleados y dobles espacios usados para alinear. Es un trabajo aburrido y es el más rentable del proceso.
 
-### Qué se puede cambiar y qué no
+Al convertir, revisa el resultado en el editor EPUB. Algunas conversiones envuelven el texto en contenedores genéricos con clases ininteligibles o trasladan el formato directo como estilos pegados a cada párrafo. No hace falta limpiar todo a mano si el marcado esencial está bien, pero sí asegurar que la jerarquía, las listas y las notas quedaron como elementos.
 
-No todos los errores cuestan igual. Antes de cargar, clasifica los campos por dos criterios: cuán difícil es cambiarlos y cuánto afectan a la venta.
+### Libros que no encajan en el modelo
 
-![Cuatro cuadrantes que cruzan campos fáciles o difíciles de cambiar con alto o bajo efecto en la venta](../../../assets/diagramas/clases/27-12-2.svg)
+La poesía, el teatro y los libros con disposición expresiva plantean excepciones. Un poema visual, donde las palabras forman una figura, no se puede reducir a párrafos sin perder su efecto; puede ofrecerse como imagen con descripción, o como texto real ordenado con una nota sobre la disposición, o ambas. En teatro conviene distinguir de forma coherente el nombre del personaje, la acotación y el diálogo, para que quien escucha sepa quién habla: si el nombre se indica solo con mayúsculas o color, el lector puede oírlo como parte del parlamento. Marcarlo de manera consistente y empezar cada intervención con el nombre escrito resuelve la mayor parte del problema.
 
-El cuadro cruza esos dos criterios. Muestra que la revisión más severa va al primer cuadrante, donde un error es a la vez visible y costoso, mientras que en el cuarto puedes permitirte probar. Sostiene una forma de repartir el tiempo: no releer diez veces las palabras clave si nadie ha comprobado el ISBN. No vale como lista universal de qué campo es editable en qué plataforma; eso hay que leerlo en la ayuda vigente de cada una, y un campo que hoy se cambia mañana puede requerir intervención del soporte.
+En estos casos la semántica disponible no dice todo. Haz las decisiones explícitas y documéntalas en el mapa de estructura, para que la siguiente edición no las rompa.
 
-Para los campos fáciles de cambiar rige otra disciplina: registro. Cada cambio se anota con fecha, valor anterior y motivo. Si dentro de dos meses las ventas se mueven, sabrás qué tocaste. Sin registro solo tendrás recuerdos.
+### Glosarios, índices y bibliografías
 
-### Coherencia entre plataformas
+Las partes de consulta tienen estructuras propias que merecen cuidado, porque se usan de forma distinta que un capítulo. En un **glosario**, la persona busca un término, lee su definición y vuelve. La estructura natural es una lista de definiciones, en la que cada término y su explicación forman pareja. Si el glosario está hecho con párrafos donde el término va en negrita, el programa no puede saltar entre términos ni saber dónde termina cada definición. Cuando además el término del texto enlaza con su entrada, ofrece también el camino de regreso.
 
-El mismo libro en dos tiendas debería contar la misma historia. Coherencia no significa que los textos sean idénticos: una descripción puede ser más corta en un sitio y las categorías tener nombres distintos. Significa que ningún dato contradiga a otro: mismo título, misma autoría, misma edición, mismo número aproximado de páginas para el mismo objeto, precios que respondan a una política explicable.
+Un **índice analítico** es una lista de entradas, algunas con subentradas, que remiten a lugares del libro. En un libro de texto fluido no hay páginas fijas, así que las remisiones deben ser enlaces con un texto que signifique algo. Una entrada como «poda, 12, 45, 87» funciona en papel y en digital solo si esos números llevan a alguna parte y se distinguen entre sí. Una solución es enlazar a los apartados con su nombre; otra, conservar los números de la edición impresa apoyándose en la lista de páginas.
 
-Las contradicciones aparecen sobre todo después del lanzamiento. Corriges una errata en la descripción de la primera plataforma y olvidas la segunda. El remedio es la secuencia fija: se cambia la ficha maestra, se revisa la tabla y se actualizan todos los destinos, marcando cada uno como hecho.
+Una **bibliografía** agradece una lista, porque permite saber cuántas referencias hay y saltar entre ellas. El orden alfabético debe ser el mismo en el archivo que en la vista, y los enlaces de las citas dentro del texto hacia la referencia, con regreso, ayudan a quien estudia.
 
-![Comparación entre rellenar cada formulario de memoria y cargarlo desde una ficha maestra con tabla de equivalencias](../../../assets/diagramas/clases/27-12-3.svg)
+### Encabezados implícitos, portadillas y páginas sin texto
 
-La comparación opone las dos maneras de trabajar que has visto a lo largo de la clase. En la primera, cada formulario se rellena con lo que se recuerda en ese momento y las diferencias aparecen solas. En la segunda, las diferencias existen igualmente, pero cada una tiene una razón escrita que otra persona puede leer. La conclusión es que la ficha no elimina las versiones distintas: las vuelve deliberadas. Deja de valer si la ficha se abandona tras la primera carga, porque entonces la segunda columna se convierte poco a poco en la primera.
+Hay elementos del libro impreso que no son contenido estructurado: una portadilla que solo repite el título, una página en blanco, una cita de apertura aislada, un número de parte enorme que precede al título de capítulo. Al trasladarlos sin pensar al EPUB aparecen encabezados vacíos o repetidos, y la lista de encabezados se llena de entradas como «2» o «Parte».
 
-Ten en cuenta además que algunos programas opcionales de las plataformas exigen exclusividad. Si marcas uno sin leer, puedes comprometerte a no ofrecer el libro electrónico en otro sitio durante un periodo. Ese no es un dato de la ficha: es una decisión contractual que conviene tomar aparte y con las condiciones delante.
+La regla práctica es preguntar qué querría saltar a encontrar un lector. La parte se nombra junto con su número en un solo encabezado: «Parte dos: el suelo». La portadilla puede integrarse en la sección de inicio sin encabezado propio. La cita de apertura se marca como cita y se lee antes del título o después, según lo que el autor quiera, pero no como sección. Las páginas en blanco no tienen razón de existir en un texto que se reajusta.
+
+### El título del documento y los metadatos de cada archivo
+
+Cada documento de contenido tiene, además de su contenido visible, un título propio en la cabecera. Muchos programas lo anuncian al abrir el archivo o lo muestran en alguna lista, así que no conviene dejarlo como el nombre técnico generado por la conversión. Ponlo coherente con el encabezado principal. Declara también el idioma en cada documento y en el paquete; si la conversión lo dejó en otra lengua, la voz pronunciará todo mal hasta que se corrija.
+
+### Comprobar la estructura con una herramienta propia
+
+Si trabajas con muchos capítulos, una pequeña comprobación repetible ahorra tiempo: un listado de los encabezados de todos los documentos en orden, con su nivel. Cualquier editor con buscador permite localizarlos, y algunas herramientas generan la lista. Lo que buscas son tres patrones: saltos de nivel, encabezados repetidos sin distinción y capítulos sin ninguno. Si tienes treinta capítulos, mirar la lista de una sentada es más eficaz que abrirlos uno a uno, y delata las inconsistencias entre autores.
+
+Guarda ese listado junto al mapa de estructura. Cuando haya una nueva edición, compáralo con el anterior: un cambio inesperado suele ser una conversión defectuosa o un estilo mal aplicado.
+
+### Cómo pedir estructura a un autor
+
+La mayoría de los autores no piensan en estructura, y no tienen por qué hacerlo si tú se la explicas con palabras suyas. Entrégales una hoja de una página con cuatro peticiones concretas: usar los estilos de título de la plantilla y ninguno más; escribir las listas con la función de lista; crear las notas con la función de notas; y no alinear nada con espacios o tabuladores. Acompaña cada petición con la razón en una frase: «así el índice sale solo y quien usa lector de pantalla puede saltar entre apartados».
+
+Cuando recibas el original, revisa antes de editar. Una muestra de tres páginas basta para saber si siguieron la plantilla. Si no, decide si conviene devolverlo o normalizarlo tú, y deja constancia del tiempo que costó: es el argumento más persuasivo para el siguiente libro. Evita culpar al autor por una plantilla que nunca le explicaron.
+
+### Lo que la estructura no arregla
+
+Un libro puede tener una jerarquía impecable y ser difícil. Un encabezado que dice «Más cosas» no orienta aunque esté bien marcado. Un apartado de treinta páginas sin subdivisiones obliga a escuchar mucho antes de encontrar algo. Una lista de cuarenta elementos cansa. La estructura hace visible la organización del texto, pero no la mejora por sí sola: a veces la consecuencia de verificar es volver al autor y proponer que divida, titule mejor o reordene.
+
+Esta es una de las conexiones más útiles del trabajo editorial con la accesibilidad. La pregunta «¿cómo encontraría alguien esta información sin verla?» es casi la misma que «¿está bien organizado este libro?».
 
 ## Ejemplo guiado
 
-### Caso: cargar Huerto en balcón en dos plataformas
+### Caso 1: el manual de Gabriel
 
-Todo lo que sigue es ficticio. Las plataformas primera y segunda son inventadas y sus límites sirven solo para practicar.
+Los textos y el caso son ficticios.
 
-**Paso 1, reunir.** Ignacio pone juntos la portada final, la página de créditos, el contrato con la ilustradora, el recuento de páginas y sus dos archivos.
+**Paso 1, diagnosticar.** Gabriel abre el EPUB en el lector de pantalla. La lista de encabezados está vacía. La revisión del marcado confirma que los títulos son párrafos con una clase que los agranda.
 
-**Paso 2, ficha maestra.** Este es un extracto:
+**Paso 2, inventariar.** En el capítulo sobre podas encuentra un título principal, tres apartados, dos subapartados, cuatro listas de guiones, una tabla de fechas hecha con tabulaciones, dos recuadros y tres notas.
 
-> Título: Huerto en balcón. Subtítulo: Cultivar hortalizas en macetas con poca luz. Autor: Paredes, Ignacio. Ilustradora: Salas, Jimena (ilustraciones interiores, no cubierta). Idioma: español. Edición: primera. Serie: ninguna. Formatos: electrónico reajustable y tapa blanda, 148 páginas. Materia: jardinería en espacios pequeños. Territorios: los que autorizan sus contratos, sin exclusiones.
+**Paso 3, restaurar en el origen.** En el procesador aplica estilos de título según la jerarquía. Convierte los guiones en listas. Reemplaza las tabulaciones por una tabla con fila de cabecera. Usa la función de notas, no números tecleados. Recuadros: les asigna un estilo que la conversión traduce a contenido complementario.
 
-**Paso 3, descripción antes y después.** Su primer borrador decía:
+**Paso 4, exportar y revisar el marcado.** En el editor EPUB comprueba que los encabezados tienen niveles correctos, que las notas enlazan de ida y vuelta, y corrige a mano la cabecera de la tabla, que la conversión dejó como celdas comunes. Anota ese ajuste, porque se repetirá en la próxima exportación y conviene automatizarlo o listarlo.
 
-> «¡El mejor libro de huerto que leerás! Miles de lectores ya cosechan tomates. Solo esta semana a precio especial. Escríbeme a mi correo para recibir regalos».
+**Antes y después.** El fragmento antes:
 
-Cada frase tiene un problema: una valoración que el libro no puede probar, una cifra inventada, un precio y un plazo que caducan y un dato de contacto. La versión corregida dice:
+> PODAS DE INVIERNO (párrafo en negrita, 18 puntos)  
+> - desinfectar la herramienta (párrafo con guion)  
+> - cortar en bisel (párrafo con guion)
 
-> «¿Tienes un balcón con pocas horas de sol y quieres cosechar algo? Esta guía explica qué hortalizas toleran la sombra parcial, cómo elegir macetas y sustrato, y cómo regar sin encharcar. Incluye un calendario de siembra para adaptar a tu clima y dibujos de cada montaje».
+Después: un encabezado de nivel dos «Podas de invierno» y una lista ordenada con dos pasos. Con el lector, Gabriel salta a «Podas de invierno», oye «lista de dos elementos» y al terminar «fin de lista».
 
-La segunda describe contenido comprobable. Ignacio revisa que el calendario y los dibujos existan de verdad en el libro.
+**Paso 5, mapa.** Escribe el árbol: Cómo podar (1), Herramientas (2), Podas de invierno (2), Rosales (3), Frutales (3), Podas de verano (2). Comprueba que la tabla de contenido del EPUB refleja los niveles uno y dos, y decide no incluir el tres porque alargaría demasiado la lista; la decisión queda anotada.
 
-**Paso 4, equivalencias.** Anota, entre otras, estas filas: autor va en un único campo en la primera y en dos en la segunda (Paredes como apellido); ilustradora tiene función propia en la primera, y en la segunda no existe el papel, de modo que Ignacio la menciona en la descripción y en los créditos interiores; la primera admite tres categorías y la segunda dos, así que descarta la menos específica; la segunda recorta la descripción, por lo que prepara una versión corta que conserva la pregunta inicial y la promesa principal.
+**Paso 6, orden.** Escucha el capítulo entero. El recuadro «Consejo» aparecía antes del apartado que ilustra por una posición visual fijada en el estilo. Reubica el contenido en el archivo.
 
-**Paso 5, verificar.** Tras la publicación simulada, abre la página como comprador, en el teléfono. La primera línea de la descripción se corta antes de decir de qué trata en la segunda plataforma. Reordena la versión corta en la ficha, la vuelve a cargar y anota la fecha.
+### Caso 2: un poema mal estructurado
 
-El caso enseña que la pérdida de la ilustradora en el segundo canal no se resolvió falseando su papel, sino declarando dónde quedaría reconocida.
+Poema inventado:
+
+> La regadera duerme  
+> junto al muro,  
+> y el agua que no usó  
+> se vuelve cielo.
+
+Primera versión: cuatro párrafos con saltos forzados y sangrías hechas con espacios. El lector anuncia pausas arbitrarias y al ampliar la letra las líneas se rompen mal. Segunda versión: la estrofa es un grupo y cada verso una línea dentro de él, con sangría por estilo. Si el verso se parte por el ancho, la continuación se sangra para que no parezca otro verso. Los dos archivos se ven iguales a letra normal; con letra grande, solo el segundo conserva la forma del poema.
 
 ## Práctica
 
-### Taller: una ficha, dos destinos
+### Taller: un capítulo con semántica verificada
 
-**Materiales.** Un libro propio en preparación o uno ficticio con datos completos; la ayuda pública de dos plataformas, abierta en su versión vigente; una hoja de cálculo. No hace falta crear cuentas: basta con la documentación.
+**Materiales.** Un capítulo de cinco a quince páginas con al menos tres niveles de título, una lista, una tabla, una nota y un recuadro. Un editor EPUB o de texto, el validador y un lector de pantalla.
 
-**Tiempo.** Unos 90 minutos.
+**Tiempo.** Entre dos y tres horas.
 
-1. **Inventario (15 min).** Lista todos los datos que ya tienes del libro y marca los que faltan.
-2. **Ficha maestra (20 min).** Crea `ficha-maestra.md` con valor, origen, fecha y estado (aprobado o pendiente) para cada campo de los seis grupos.
-3. **Lectura de reglas (20 min).** En cada plataforma, anota las condiciones de título, descripción, categorías, palabras clave y nombres, con la dirección de la página y la fecha de consulta. Si no encuentras un límite, escribe «no localizado»; no lo supongas.
-4. **Equivalencias (20 min).** Construye `equivalencias.md` con las seis columnas descritas.
-5. **Versiones adaptadas (10 min).** Redacta la descripción corta y las listas de categorías de cada destino.
-6. **Prueba de coherencia (5 min).** Pide a otra persona que compare las dos columnas y busque contradicciones.
+1. **Diagnóstico (20 min).** Exporta tal como está y saca la lista de encabezados. Guarda el resultado.
+2. **Plan (20 min).** Dibuja el árbol deseado y marca los elementos secundarios.
+3. **Marcado (60 min).** Corrige en el origen o en los documentos de contenido; no dupliques los arreglos.
+4. **Roles (15 min).** Añade los tipos y roles que aporten: capítulo, referencias de nota. Comprueba que no sustituyen elementos.
+5. **Pruebas (40 min).** Lista de encabezados, sin estilos, escucha, tablas y notas, validación.
+6. **Mapa (15 min).** Escribe `mapa-estructura.md` con el árbol, el orden y las pruebas.
 
-**Entregables.** `ficha-maestra.md`, `equivalencias.md` y una nota de cinco líneas con los tres datos que más te costó fijar.
+**Entregables.** `capitulo-semantico.xhtml` o el EPUB, y `mapa-estructura.md`.
 
 ## Ejercicios
 
-### 1. Clasifica por coste de error
+### 1. Aspecto o significado
 
-Ordena en la matriz de la segunda figura estos campos: ISBN, palabras clave, precio, título, número de serie, descripción.
+Para diez decisiones, di cuál es de cada tipo: color azul, encabezado, sangría, cita, cursiva por título de obra, lista ordenada.
 
-**Criterio de aceptación:** cada colocación tiene una razón basada en tu plataforma elegida o declarada como supuesto. **Pista:** si no sabes si un campo se puede editar, búscalo en la ayuda antes de colocarlo.
+**Criterio:** explica qué cambiaría si se cambiara solo el estilo. **Solución:** color y sangría son de aspecto; encabezado, cita y lista son de significado; la cursiva es aspecto de un significado, el título de obra.
 
-### 2. Repara un subtítulo
+### 2. Reparar una jerarquía
 
-Reescribe «Cocina fácil: recetas, ahorro, saludable, rápido, para estudiantes, regalo ideal».
+Recibes: 1, 3, 3, 2, 4, 1. Propón una correcta.
 
-**Criterio:** una sola idea de alcance y público, sin lista de términos y sin juicios de calidad. **Solución comentada:** algo como «Recetas económicas con una sola sartén para quien cocina por primera vez» funciona si el libro cumple cada parte; «saludable» solo entra si puedes explicar en qué sentido.
+**Criterio:** no se salta niveles y los hermanos tienen el mismo. **Pista:** decide primero qué contiene a qué según el sentido, no según el número original.
 
-### 3. El apellido partido
+### 3. Tabla por tabulaciones
 
-Indica cómo cargarías «María José de la Torre Ibáñez» en un formulario con dos casillas.
+Convierte una pequeña tabla hecha con tabuladores en una real.
 
-**Criterio:** la partición respeta la forma que ella usa y queda escrita en la ficha. **Pista:** no la decidas tú; es un dato que se pregunta a la persona.
+**Criterio:** el lector anuncia la columna y la fila de cada dato. **Pista:** si la primera columna contiene nombres, probablemente es cabecera de fila.
 
-### 4. Campo inexistente
+### 4. Recuadros
 
-La plataforma no tiene casilla de traductor. Propón qué hacer.
+Decide dónde colocar tres recuadros respecto del texto.
 
-**Criterio:** la solución no atribuye una función falsa, indica dónde queda reconocida la persona y lo anota como pérdida. **Pista:** revisa también lo que dice el contrato de traducción sobre el crédito.
+**Criterio:** ninguno corta una frase y cada ubicación se justifica. **Pista:** pregunta a qué párrafo sirve.
 
-### 5. Audita una página ajena
+### 5. Notas
 
-Elige la página de un libro en una tienda y localiza tres datos que parezcan contradictorios o impropios de su campo.
+Crea una nota con ida y vuelta.
 
-**Criterio:** cada hallazgo cita el campo, explica el efecto en quien compra y no atribuye mala intención. **Pista:** compara subtítulo, descripción y categorías entre sí.
+**Criterio:** activando la referencia llegas a la nota y vuelves al mismo lugar. **Pista:** dale un identificador único a cada referencia.
+
+### 6. Sin estilos
+
+Desactiva la hoja de estilo de un capítulo y anota qué deja de entenderse.
+
+**Criterio:** cada problema se atribuye a una estructura ausente. **Pista:** si al quitar el estilo una palabra se vuelve ambigua, el estilo cargaba significado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Subtítulo convertido en lista de búsquedas | Se confunde visibilidad con acumulación | Una sola idea en el subtítulo; los términos van a palabras clave |
-| Cada tienda muestra una autoría distinta | Se escribió de memoria en cada formulario | Fijar la forma preferida en la ficha maestra |
-| Territorios marcados sin revisar | Se acepta el valor por defecto | Contrastar con los contratos antes de cargar |
-| Regla aplicada que ya no existe | Se copió de un artículo antiguo | Leer la ayuda oficial y anotar la fecha |
-| Precio o fecha dentro de la descripción | Se escribe como anuncio | Dejar esos datos en sus campos |
-| Corrección en una sola plataforma | No hay secuencia de cambio | Modificar la ficha y propagar a todos los destinos |
+| Lista de encabezados vacía | Títulos hechos con formato a mano | Aplicar estilos y elementos de encabezado |
+| Saltos de nivel | Se eligen por tamaño | Ajustar el tamaño en la hoja de estilo |
+| Guiones que se oyen uno a uno | Listas simuladas | Usar lista real |
+| Cifras sin contexto en una tabla | Cabeceras no identificadas | Declarar cabeceras y alcance |
+| La nota interrumpe la frase | Texto de nota en el flujo | Enlazar referencia y nota con vuelta |
+| Recuadro leído antes de su tema | Posición solo visual | Ordenar el marcado |
+| Roles añadidos para reparar | Se intenta parchear estructura | Usar el elemento correcto |
 
-El error más caro suele ser cargar un valor provisional en un campo que luego no se puede cambiar. Ocurre por prisa: el formulario no deja avanzar sin subtítulo y se escribe cualquiera «para completar». La defensa es sencilla: ningún formulario se abre para publicar hasta que la ficha no tenga todos los campos fijos en estado aprobado.
-
-El segundo es el silencio sobre las pérdidas. Si un dato no cabe en un destino y nadie lo anota, meses después alguien «arreglará» la supuesta omisión escribiendo el dato donde no corresponde. Una línea en la tabla de equivalencias lo evita.
+El error más extendido es maquetar con los ojos. No se nota hasta que alguien lo prueba, y entonces el arreglo es masivo. El segundo es añadir roles como si fueran etiquetas mágicas: un rol no construye una sección, solo declara lo que ya debería estar construido.
 
 ## Autoevaluación
 
-**1. ¿Por qué la ficha maestra no debe ser una copia del formulario de una plataforma?**
+**1. ¿Por qué un título en negrita no basta?**
 
 <details><summary>Respuesta</summary>
 
-Porque el formulario impone límites propios. Si solo guardas la versión adaptada, pierdes la completa y heredas esos límites en los demás canales.
+Porque la negrita es aspecto. El programa no sabe que abre una sección, no lo incluye en la lista de encabezados ni permite saltar a él.
 
 </details>
 
-**2. ¿Qué cuatro datos acompañan cada campo de la ficha?**
+**2. ¿Qué problema crea saltar de nivel uno a nivel cuatro?**
 
 <details><summary>Respuesta</summary>
 
-Valor, origen, fecha de aprobación y persona que aprobó. Conviene añadir el estado cuando algo está pendiente.
+Sugiere niveles intermedios que no existen y confunde la orientación. La jerarquía debe reflejar la relación del contenido.
 
 </details>
 
-**3. ¿Qué debe recoger la columna de pérdida?**
+**3. ¿Qué determina el orden de lectura dentro de un documento EPUB?**
 
 <details><summary>Respuesta</summary>
 
-Qué dato o matiz no llega a ese destino, o llega deformado, y qué efecto puede tener. Permite decidir si compensarlo en otro campo legítimo.
+El orden en que aparece el contenido en el marcado. La hoja de estilo puede moverlo visualmente sin cambiar la secuencia leída.
 
 </details>
 
-**4. Una plataforma admite tres categorías. ¿Deben usarse siempre las tres?**
+**4. ¿Para qué sirven los roles de publicación?**
 
 <details><summary>Respuesta</summary>
 
-No. Son un máximo, no una obligación. Una categoría que no describe el libro atrae a quien busca otra cosa y puede incumplir las condiciones.
+Para declarar la función de partes como capítulo, glosario o nota a la tecnología de apoyo, sin reemplazar los elementos nativos.
 
 </details>
 
-**5. ¿Por qué conviene revisar los territorios marcados por defecto?**
+**5. ¿Cómo se comprueba una tabla?**
 
 <details><summary>Respuesta</summary>
 
-Porque declaran dónde tienes derecho a vender. Si un contrato cedió un territorio, aceptar el valor por defecto lo contradice. El alcance depende del contrato y de la ley aplicable.
+Recorriéndola celda a celda con el lector y verificando que se anuncian las cabeceras correspondientes.
 
 </details>
 
-**6. ¿Qué diferencia una regla anotada de un rumor?**
+**6. ¿Qué dice que las pruebas sin estilos son útiles?**
 
 <details><summary>Respuesta</summary>
 
-La regla anotada indica plataforma, fuente oficial y fecha de consulta, y otra persona puede comprobarla. El rumor es una generalización sin origen.
+Que revelan cuánto significado descansaba en el aspecto: lo que deja de entenderse no estaba declarado.
 
 </details>
 
-**7. ¿Qué haces si descubres tras publicar que la primera línea de la descripción se corta mal en el teléfono?**
+**7. ¿Qué no detecta el validador?**
 
 <details><summary>Respuesta</summary>
 
-Corriges la versión adaptada en la ficha maestra, vuelves a cargarla, compruebas la página y registras fecha y motivo del cambio.
+Si la jerarquía y el orden tienen sentido. Detecta errores de formato y marcado, no el propósito de tus encabezados.
 
 </details>
 
@@ -335,76 +378,75 @@ Corriges la versión adaptada en la ficha maestra, vuelves a cargarla, comprueba
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Plataforma de autopublicación | self-publishing platform | Servicio que permite publicar y distribuir un libro cargando directamente sus archivos y datos. |
-| Ficha maestra | master record | Documento propio con el valor aprobado de cada dato del libro. |
-| Mapeo | mapping | Correspondencia entre los campos de una fuente y los de un destino. |
-| Subtítulo | subtitle | Título secundario que precisa el contenido o el alcance. |
-| Palabra clave | keyword | Término que ayuda a relacionar el libro con una búsqueda. |
-| Territorio de venta | sales territory | País o región donde se declara que el libro puede venderse. |
-| Campo fijo | locked field | Dato que no se edita libremente después de publicar. |
+| Semántica | semantics | Declaración del significado o función de cada contenido. |
+| Encabezado | heading | Título de una sección con un nivel jerárquico. |
+| Orden de lectura | reading order | Secuencia en que el contenido se entrega. |
+| Rol | role | Atributo que declara la función de un elemento a la tecnología de apoyo. |
+| Tipo semántico EPUB | epub:type | Atributo que describe la función de una parte del libro. |
+| Cabecera de tabla | table header | Celda que identifica una fila o columna de datos. |
+| Referencia de nota | noteref | Enlace en el texto que conduce a una nota. |
+| Contenido complementario | complementary content | Material relacionado pero separable del flujo principal. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto está formado por `ficha-maestra.md` y `equivalencias.md`: una ficha maestra y una tabla de equivalencias campo a campo para dos plataformas.
+El artefacto es el capítulo marcado y `mapa-estructura.md`.
 
 Lista de verificación:
 
-- Cada campo tiene valor, origen, fecha y estado.
-- La tabla cubre los seis grupos de datos y declara las pérdidas.
-- Cada regla de plataforma lleva fuente y fecha de consulta, o dice «no localizado».
-- No hay contradicciones entre los dos destinos.
-- La descripción no contiene precios, contactos, reseñas ni afirmaciones sin respaldo.
-- Los nombres conservan la forma preferida en ambos destinos.
+- La lista de encabezados refleja el índice del capítulo.
+- No hay saltos de nivel sin justificación.
+- Listas y tablas son elementos reales con cabeceras.
+- Las notas enlazan de ida y vuelta.
+- El orden de lectura se comprobó escuchando.
+- El paquete valida sin errores.
+- El mapa registra las pruebas y las decisiones.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Ficha maestra | Copia de un formulario | Valores con origen y fecha | Además distingue lo pendiente y su responsable |
-| Equivalencias | Solo coincidencias obvias | Todos los campos y sus adaptaciones | Pérdidas explicadas y decisión sobre cada una |
-| Verificación | No se comprueban reglas | Reglas fechadas | Prueba de la página como comprador y registro de cambios |
+| Encabezados | Formato a mano | Jerarquía coherente | Además refleja el índice y nombra bien |
+| Elementos | Simulados | Nativos correctos | Roles añadidos con prueba de soporte |
+| Verificación | Solo visual | Dos pruebas documentadas | Recorrido completo con hallazgos corregidos |
 
 ## Límites
 
-Esta clase no enseña a manejar el panel de ninguna plataforma concreta, ni compara regalías, condiciones de pago o programas de promoción. No cubre impuestos ni la relación contractual con la plataforma, que dependen de la ley aplicable y de los términos que aceptes; nada de lo dicho es asesoría legal o fiscal.
+No se cubre la marcación avanzada de matemática, música o lenguas de escritura vertical, ni la creación de componentes interactivos. El soporte de roles y notas emergentes varía entre aplicaciones; prueba en las que uses y anota la versión. Las especificaciones se actualizan, verifica vigencia.
 
-Las reglas citadas de KDP son un ejemplo fechado. Pueden haber cambiado cuando leas esto, y otras plataformas tienen las suyas. Las listas de categorías y la forma de mostrar descripciones varían por mercado y dispositivo.
+Las convenciones de estructura dependen del género: un ensayo, un recetario y una obra de teatro organizan su contenido de maneras distintas. Sobre inteligencia artificial: puede sugerir marcado, pero tiende a inventar roles o niveles; revisa y declara su uso. No introduzcas cambios en obras ajenas sin permiso. La estructura es una condición de acceso, no la garantiza por sí sola.
 
-Si usas una herramienta de inteligencia artificial para generar descripciones o palabras clave, comprueba cada afirmación contra el libro y declara el uso. Algunas plataformas piden además declarar el contenido generado con IA; lee las condiciones vigentes y responde con verdad.
+### ¿Puedo tener varios encabezados de nivel uno?
 
-En accesibilidad, procura que la descripción se entienda sin formato ni imágenes y evita los símbolos decorativos, que un lector de pantalla pronuncia uno a uno. En derechos, no incluyas textos de reseñas ajenas sin permiso ni nombres de otros autores para atraer búsquedas. En privacidad, mantén fuera de la ficha los datos fiscales, bancarios y de contacto personal.
+Lo habitual es uno por documento de contenido, que nombra la unidad. Si tu libro tiene un solo documento, la jerarquía puede organizarse de otro modo, pero decide una regla y aplícala igual en todo el libro.
 
-### ¿Puedo cambiar de plataforma más adelante?
+### ¿Una frase destacada debe ser un encabezado?
 
-Depende de las condiciones que hayas aceptado, por ejemplo una exclusividad temporal o el uso de un identificador entregado por la plataforma. Con ficha maestra, volver a cargar los datos es rápido; lo que no se traslada solo son las reseñas y los enlaces.
+No, si no abre una sección. Es una repetición o un énfasis visual del texto, y marcarla como encabezado ensucia la lista que la persona usa para orientarse. Decide si aporta algo al lector que escucha: si repite una oración del párrafo, puede quedar fuera del recorrido o colocarse después de él como cita destacada; si aporta una idea nueva, se integra como contenido del apartado, en el lugar donde tiene sentido leerla.
 
-### ¿Qué hago si una plataforma rechaza un dato que es correcto?
+### ¿Y si mi aplicación de lectura muestra bien un libro mal marcado?
 
-Ocurre, por ejemplo, con un título que de verdad contiene una palabra que la revisión automática considera promocional. No lo disfraces con signos ni lo cambies solo en ese canal. Reúne la prueba (cubierta y portada interior), consulta la regla vigente y escribe al soporte explicando que el término forma parte del título real. Guarda la respuesta con su fecha junto a la ficha. Si la plataforma mantiene el rechazo, tendrás que decidir entre modificar el título de toda la edición o renunciar a ese destino, y esa es una decisión editorial, no un arreglo de formulario.
-
-### ¿Cuándo debo revisar de nuevo la ficha?
-
-Cuando cambie algo del libro (una edición, un formato, un precio), cuando cambien los derechos y cuando la plataforma anuncie nuevas condiciones. Fuera de eso, una revisión periódica que tú fijes, comparando las páginas publicadas con la ficha, detecta alteraciones que no habías pedido, como una categoría reasignada por la tienda. Si ocurre, anótala y decide si reclamar.
+Muchas aplicaciones perdonan defectos visuales y ocultan el problema. La prueba no es cómo se ve en tu pantalla, sino qué información recibe un programa. Saca la lista de encabezados, escucha el texto y abre el marcado antes de dar el archivo por bueno.
 
 ## Fuentes
 
-- Kindle Direct Publishing, ayuda «Metadata Guidelines for Books» (https://kdp.amazon.com/en_US/help/topic/G201097560). Qué respalda: reglas de título, subtítulo, descripción, categorías y colaboradores en ese servicio (oficial, consultada el 2026-12-26).
-- Kindle Direct Publishing, ayuda sobre palabras clave (https://kdp.amazon.com/en_US/help/topic/G201298500). Qué respalda: el máximo de siete entradas y los usos que se excluyen en ese servicio (oficial, consultada el 2026-12-26).
-- Agencia Internacional del ISBN, manual del usuario del ISBN. Qué respalda: que cada edición y formato lleva su propio identificador (sugerida, no consultada en esta versión).
-- EDItEUR, especificación ONIX para libros. Qué respalda: el modelo de datos de producto que sirve para ordenar la ficha maestra (sugerida, no consultada en esta versión).
-- Ayuda oficial de la segunda plataforma que elijas para el taller. Qué respalda: sus propios límites de campo, que debes anotar con fecha (sugerida, no consultada en esta versión).
+- W3C, *EPUB 3.3*, https://www.w3.org/TR/epub-33/ . Qué respalda: el paquete, el documento de navegación y el orden de lectura de la publicación (oficial, consultada el 2026-12-26).
+- W3C, *WCAG 2.2*, https://www.w3.org/TR/WCAG22/ . Qué respalda: información y relaciones determinables y secuencia con significado (oficial, consultada el 2026-12-26).
+- W3C, *Digital Publishing WAI-ARIA Module*. Qué respalda: los roles de publicación como capítulo, glosario y referencia de nota (sugerida, no consultada en esta versión).
+- W3C, *EPUB 3 Structural Semantics Vocabulary*. Qué respalda: los valores del tipo semántico de EPUB (sugerida, no consultada en esta versión).
+- WHATWG, *HTML Living Standard*. Qué respalda: el significado de los elementos nativos usados en los documentos de contenido (sugerida, no consultada en esta versión).
+- DAISY Consortium, *Accessible Publishing Knowledge Base*. Qué respalda: prácticas de estructura en EPUB accesible (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase recoge Palabras clave y categorías en tiendas y Sinopsis, texto de ventas y SEO y los somete a las casillas de un formulario real. Se apoya también en ISBN: estructura, asignación y errores para decidir qué identificador va en cada formato, y adelanta Datos de autoridad y control de nombres, donde la forma preferida de un nombre se trata a fondo.
+Se apoya en EPUB: estructura y paquete, Navegación, tabla de contenido y landmarks, CSS para ebooks y compatibilidad en lectores y PDF accesible, y en las clases sobre Word y estilos y HTML y CSS para EPUB del bloque de herramientas editoriales.
 
-El siguiente paso es Metadatos para librerías y distribuidores. Allí el destinatario ya no es un formulario que tú rellenas, sino una empresa que recibe tus datos para comprar, almacenar y enviar ejemplares físicos: aparecen las medidas, el peso, el descuento y la disponibilidad. Conserva tu ficha maestra, porque la ampliarás.
+La siguiente es Lectores de pantalla y pruebas con usuarios. Todo lo que has construido aquí se comprueba de verdad cuando lo usa alguien que depende de ello. Lleva tu capítulo y tu mapa: serán el material de la primera sesión.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.11](../../27/11/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.13 →](../../27/13/README.md)**
+**[← Clase 27.11](../../27/11/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.13 →](../../27/13/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

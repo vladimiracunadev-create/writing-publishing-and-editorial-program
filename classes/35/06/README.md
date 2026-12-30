@@ -1,396 +1,360 @@
 <div align="center">
 
-# 📗 Clase 35.06 — Guion de grabación y preparación del texto
+# 📗 Clase 35.06 — Lectura adolescente
 
-**Bloque 35 · Audiolibro y oralidad · clase 6 de 18**
+**Bloque 35 · Psicología del lector · clase 6 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 35.05](../../35/05/README.md) · [📘 Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.07 →](../../35/07/README.md)**
+**[← Clase 35.05](../../35/05/README.md) · [📘 Bloque 35](../../../partes/35-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.07 →](../../35/07/README.md)**
 
-[⏮ Bloque 34](../../../partes/34-psicologia-del-lector.md) · [Bloque 36 ⏭](../../../partes/36-propiedad-intelectual-y-derechos.md)
+[⏮ Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [Bloque 36 ⏭](../../../partes/36-audiolibro-y-oralidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-De Adaptar un texto para el oído traes una versión aprobada y su lista de cambios. De Narración: voz, interpretación y ritmo traes un sistema de marcas. De Dirigir una narración traes la lección de que casi todas las interrupciones nacen de algo que no se decidió antes. Ahora juntas todo en el documento con el que se entra en la sala.
+En Lectura infantil y desarrollo viste cómo se forman el lenguaje, la decodificación y el primer gusto. En Motivación y hábito lector aprendiste que la elección, la competencia y el vínculo sostienen la costumbre, y que los cambios de vida la rompen. La adolescencia junta todo eso: cambios de rutina, de centro escolar, de amistades, de dispositivos y de preguntas sobre quién se es.
 
-El caso es inventado. Para el capítulo cuatro de *Oficios del muelle*, sobre los calafates, se reservan cuatro horas de grabación. A los veinte minutos aparece un apellido, Uriarte-Loizaga, que nadie sabe acentuar; a los cuarenta, una herramienta llamada «maujo»; a la hora, una cita en gallego; más tarde, Nadia descubre que un personaje al que había dado voz de joven tiene setenta años, porque se dice tres páginas después. El resto de la tarde se va en llamadas.
+El caso conductor es inventado. Rosario Fuentes, bibliotecaria de un barrio, escucha en una reunión que «los chicos de ahora no leen». La frase le molesta porque cada tarde ve a una chica, Tránsito, escribir y leer en una plataforma de historias por entregas, y a un chico, Eleazar, discutir con otros el trasfondo de un videojuego con textos de varias páginas. Los dos abandonaron la novela clásica que les tocó en el instituto. Rosario quiere saber qué leen, por qué, y qué puede hacer la biblioteca sin ponerse a perseguirlos.
 
-Tu producto es `guion-capitulo.md`: el texto de un capítulo marcado, un glosario de pronunciación y un plan de sesiones. Trabaja con un capítulo propio o libre de derechos de al menos cuatro o cinco páginas, con nombres propios, algún término especializado y algo de diálogo.
+Vas a producir `informe-adolescentes.md`: un informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o tres fuentes, con conclusiones acotadas y propuestas respetuosas. Si no puedes entrevistar, usa fuentes publicadas y declara el cambio.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Fijar y versionar el texto que se va a grabar.
-2. Inventariar los elementos que pueden detener una sesión.
-3. Verificar pronunciaciones con fuentes adecuadas y registrar su origen.
-4. Marcar un texto con un código legible de pausas, focos y avisos.
-5. Preparar fichas de voces coherentes con la información de toda la obra.
-6. Planificar sesiones según duración, dificultad y continuidad.
-7. Entregar un guion que otra persona pueda usar sin explicaciones.
+1. Describir cambios que suelen influir en la lectura durante la adolescencia sin tratarlos como iguales para todos.
+2. Explicar el papel de la identidad, los pares y las comunidades en la elección de textos.
+3. Analizar la tensión entre lecturas obligatorias y lectura elegida.
+4. Reconocer como lectura las prácticas en plataformas y pantallas, y señalar qué habilidades ejercitan y cuáles no.
+5. Diseñar entrevistas breves y éticas con adolescentes, o una revisión de fuentes alternativa.
+6. Redactar conclusiones que no generalicen más allá de la evidencia.
 
 ## Por qué importa
 
-El tiempo de grabación concentra el gasto: una persona narrando, quizá un director y un estudio. Cada duda resuelta en ese momento se paga varias veces. Y hay un daño menos visible: la interrupción rompe el ritmo y la energía, y la toma posterior suele sonar distinta.
+La adolescencia es el tramo en que muchos estudios registran un descenso de la lectura por gusto. Editoriales de literatura juvenil, bibliotecas y escuelas toman decisiones sobre ese público, a menudo hablando de él sin escucharlo. Las consecuencias son libros que los adultos quieren que los jóvenes quieran, campañas que suenan a reproche y prácticas reales que quedan invisibles.
 
-El guion es además la memoria del proyecto. Cuando meses después haya que repasar una frase o grabar un segundo libro de la misma serie, en él estará cómo se dijo aquel nombre y qué voz tenía aquel personaje. Sin ese documento, las decisiones viven en la cabeza de quienes estuvieron, y las cabezas olvidan.
+El problema auténtico es doble. Hay cambios verdaderos, en tiempo disponible y en ocio, que conviene entender sin negarlos. Y hay una mirada adulta que solo llama lectura a lo que se parece a la suya. Una buena investigación tiene que ver ambas cosas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Versión fija | Un solo texto de referencia con fecha | Evita grabar versiones distintas |
-| Inventario de dudas | Búsqueda sistemática antes de grabar | Las saca de la sala |
-| Verificación | Consultar a quien sabe y anotar la fuente | Evita inventar sonidos |
-| Marcado | Señales breves en el texto | Reduce errores sin estorbar |
-| Voces | Datos de toda la obra reunidos por personaje | Previene contradicciones |
-| Sesiones | Bloques realistas con material asociado | Cuida voz, coherencia y calendario |
+| Identidad | Buscar modelos y lenguaje propios | Orienta qué se elige |
+| Pares | Recomendar y pertenecer | Mueve lecturas más que muchos anuncios |
+| Autonomía | Querer decidir | La imposición puede producir rechazo |
+| Escuela | Lectura obligatoria y evaluada | Puede formar o alejar |
+| Pantalla | Textos breves, plataformas, fragmentos | Cambia el modo de leer y de compartir |
+| Método | Escuchar con consentimiento | Evita prejuicios y daños |
 
 ## La idea, paso a paso
 
-### Qué es un guion de grabación
+### Un período de cambios, no un tipo de persona
 
-No es otro texto: es el texto aprobado más la información que la narradora y la dirección necesitan para decirlo sin detenerse. Incluye marcas en línea, notas al margen, un glosario de pronunciación, fichas de voces, decisiones de lectura y un plan. No incluye opiniones sobre la obra ni explicaciones que nadie vaya a usar durante la toma.
+La adolescencia es una etapa de transformaciones corporales, sociales y de pensamiento, cuyos límites de edad varían según las culturas y las definiciones. La Organización Mundial de la Salud suele situarla entre los diez y los diecinueve años. Dentro de ese rango hay personas muy distintas: alguien de once años y alguien de dieciocho comparten poco más que la etiqueta.
 
-Se parece a una partitura anotada: la música es la misma, las anotaciones ayudan a ejecutarla. Y se diferencia de un guion de radioteatro o de pódcast, que sí reescriben para varias voces y sonidos, asunto de clases posteriores.
+En términos de lectura, suelen aparecer capacidades crecientes para el pensamiento abstracto, para sostener perspectivas múltiples y para leer textos más largos y complejos. A la vez, aumentan las responsabilidades escolares, cambian las rutinas, se gana más control sobre el ocio y llegan dispositivos propios. No hay una única causa que explique por qué alguien lee menos.
 
-![Cuatro capas anidadas: texto aprobado, marcas de interpretación, notas de apoyo y plan de sesiones](../../../assets/diagramas/clases/35-06-2.svg)
+**Límite.** Cuando oigas «el cerebro adolescente es así», pide precisión. La investigación sobre desarrollo cerebral describe cambios reales, pero no justifica frases como «no pueden concentrarse» ni autoriza a predecir lo que leerá una persona.
 
-Las capas muestran qué depende de qué. Lo que sostiene la figura es que el texto aprobado es intocable desde las otras capas: una marca puede cambiar cómo se dice, nunca qué se dice. Deja de valer en proyectos donde el texto se escribe durante la producción, como un pódcast de entrevistas, en los que la base se mueve y hay que versionar con más frecuencia.
+### Identidad: leer para saber quién se es
 
-### Congelar la versión
+Muchos adolescentes buscan textos que hablen de lo que están viviendo: amistad, amor, injusticia, cuerpo, pertenencia, familia, futuro. La lectura puede servir de espejo, que devuelve algo de uno, o de ventana, que muestra una vida distinta. La metáfora de espejos, ventanas y puertas corredizas se atribuye a la investigadora Rudine Sims Bishop, que la propuso hablando de libros infantiles y diversidad.
 
-Antes de marcar, decide qué archivo manda. Ponle versión y fecha, por ejemplo `oficios_cap04_v3_2026-12-10`. Comprueba que incorpora las correcciones de erratas y los cambios de adaptación aprobados. A partir de ahí, cualquier modificación crea una versión nueva y una línea en el registro.
+![Ciclo en que una pregunta sobre uno mismo lleva a elegir textos, los textos dan modelos y lenguaje, se comentan con otros y surgen preguntas nuevas](../../../assets/diagramas/clases/35-06-1.svg)
 
-El mecanismo del problema es conocido por cualquiera que haya trabajado en edición: dos personas con archivos casi iguales. La narradora graba la versión sin la corrección, la revisora compara con la corregida y marca un «error» que no lo es. O al revés, y nadie lo ve.
+El ciclo muestra que la lectura nace de una pregunta, permite probar identidades y se completa al compartirla, lo que abre preguntas nuevas. Sostiene que la lectura de esta etapa suele estar unida a la vida social. Deja de valer si imaginas que todo lector sigue el ciclo: hay quien lee para aislarse y no quiere comentar nada, y eso también es una forma legítima de leer.
 
-Fija también la paginación del guion, porque las notas de dirección y los repasos se refieren a páginas y líneas. Si cambias el tamaño de letra después, las referencias se desplazan. Numerar los párrafos evita ese problema.
+**Ejemplo.** Una chica que se pregunta si es rara por preferir estar sola puede encontrar una novela con un personaje así y, después, un foro donde otras comentan lo mismo. El libro abrió la puerta; la conversación le dio nombre.
 
-### Inventariar lo que puede detenerte
+**Contraejemplo.** Escoger por un adolescente «libros sobre sus problemas» puede resultar invasivo. A nadie le gusta que le regalen un espejo que no pidió, sobre todo si señala algo que quería mantener en privado.
 
-Recorre el texto completo buscando, no leyendo por placer. Las categorías habituales son:
+### Los pares
 
-- Nombres de persona, incluidos los de agradecimientos y dedicatoria.
-- Topónimos y nombres de barcos, calles, empresas u obras.
-- Palabras en otras lenguas y citas.
-- Términos de oficio, científicos o regionales.
-- Siglas, abreviaturas, símbolos, cifras, fechas, medidas.
-- Palabras que admiten dos acentuaciones o sentidos.
-- Personajes que hablan, con cualquier dato sobre edad, origen y carácter.
-- Elementos especiales: canciones, versos, cartas, onomatopeyas, risas descritas.
+Los iguales ganan peso como fuente de recomendación. Un libro puede propagarse porque alguien lo lee en el recreo, porque un vídeo breve lo muestra, porque se vuelve un motivo de conversación. No leerlo puede dejar fuera; leerlo puede ser una forma de pertenecer.
 
-Busca también lo que parece fácil. «Río» como apellido no presenta dudas; un apellido corriente que la familia pronuncia de forma particular, sí, y solo se sabe preguntando.
+La influencia de los pares no es solo positiva. Puede haber presión para que ciertos libros «se lleven» y otros den vergüenza. Algunos jóvenes esconden lecturas por miedo a la burla, o leen lo que se comenta y abandonan lo que de verdad les interesaba.
 
-La búsqueda automática de palabras con mayúscula o desconocidas para el corrector ayuda a no olvidar, pero no sustituye la lectura: un término de oficio puede ser una palabra común con otro sentido.
+Para quien media, la consecuencia es ofrecer espacios donde recomendar y discrepar sin ridículo, y donde también se pueda no participar.
 
-### Verificar pronunciaciones
+### Lecturas obligatorias
 
-Verificar no es adivinar con seguridad. La mejor fuente depende del término. Para el nombre de una persona viva, ella misma o su entorno. Para un topónimo, gente del lugar o una institución local. Para palabras extranjeras, un diccionario de esa lengua con audio o una persona hablante. Para tecnicismos, alguien del oficio. Para el español general, los diccionarios académicos indican acentuación y variantes.
+La escuela asigna textos por razones legítimas: compartir referentes culturales, enseñar a leer obras exigentes, garantizar que nadie quede fuera de ciertas experiencias. También se ha observado que la obligación y la evaluación pueden transformar la experiencia: se lee para responder el examen, se busca el resumen y el libro queda asociado a la tarea.
 
-Anota para cada entrada: grafía, transcripción comprensible, audio si lo hay, fuente y estado. La transcripción puede usar una escritura sencilla con la sílaba tónica en mayúsculas, como «maujo: MAU-jo», u otra convención que la narradora entienda. El Alfabeto Fonético Internacional es preciso, pero solo sirve si quien lo usa sabe leerlo.
+![Comparación entre lectura escolar obligatoria, lectura elegida larga y lectura breve en pantalla según quién decide y qué se hace con ella](../../../assets/diagramas/clases/35-06-2.svg)
 
-**Ejemplo ficticio.**
+La comparación separa tres lecturas que conviven en una semana. Se ve que la diferencia principal no está en el soporte sino en quién decide y qué se hace después. Sostiene que un mismo adolescente puede rechazar una y disfrutar de otra sin contradicción. Deja de valer si se trata la lectura breve en pantalla como menor por definición: también puede exigir atención, ironía y contraste de fuentes.
 
-| Término | Cómo decirlo | Fuente | Estado |
-| --- | --- | --- | --- |
-| Uriarte-Loizaga | u-RIAR-te loi-SA-ga o loi-ZA-ga según variedad | llamada a la nieta, audio | confirmado |
-| maujo | MAU-jo | calafate entrevistado por el autor | confirmado |
-| «A rede é vella» | audio de hablante de gallego | colaboradora | confirmado |
-| Punta Cardeña | pendiente | preguntar en la cofradía | pendiente |
+No es un argumento contra los clásicos. Un clásico bien mediado, con contexto, con lectura en voz alta, con espacio para preguntar y discrepar, puede apasionar. El problema suele estar en el modo: un libro difícil entregado sin apoyo y medido con preguntas de detalle.
 
-Los términos de este cuadro son inventados o usados como ejemplo; la estructura es lo que importa. La primera fila muestra además una decisión real que hay que tomar: si la familia pronuncia la zeta de un modo y la narradora habla una variedad con seseo, se acuerda qué hacer y se anota.
+**Decisión para una editorial escolar.** Una edición anotada puede ayudar si las notas explican lo que el lector no puede deducir y no comentan cada línea. Una introducción que cuente el final quita motivos para leer; es mejor colocarla al final o advertirlo.
 
-Cuando no puedas confirmar, escribe «pendiente», asigna responsable y fecha, y no programes esa página hasta resolverlo. Si nadie puede saberlo, como el nombre de un lugar desaparecido, elige una lectura, déjala registrada como decisión y úsala siempre.
+### Pantallas y plataformas
 
-![Cuatro cuadrantes que cruzan la frecuencia de aparición de un término con la dificultad de verificarlo](../../../assets/diagramas/clases/35-06-3.svg)
+Muchos adolescentes leen en el teléfono: mensajes, redes, noticias breves, subtítulos, guías, letras de canciones, historias por entregas, relatos escritos por admiradores de una obra, conocidos como **fanfiction**. Parte de esa lectura es extensa y sostenida, y a menudo va acompañada de escritura: comentar, continuar, traducir.
 
-El cuadro ordena las consultas cuando el tiempo no alcanza para todo a la vez. Lo que sostiene es que la frecuencia multiplica el daño de un error. Deja de valer para nombres sensibles: el de una persona homenajeada, aunque aparezca una vez, merece la primera llamada.
+Las plataformas de publicación por entregas, como Wattpad entre otras, permiten leer capítulos, votar y comentar mientras la obra se escribe. La relación autor y lector es inmediata. Esta lectura tiene rasgos propios: entregas cortas, finales que invitan a volver, comentarios que acompañan cada párrafo. La parte sobre autopublicación y plataformas online trata su funcionamiento editorial.
 
-### Marcar el texto
+Las habilidades que se ejercitan no son las mismas en todos los casos. Un hilo de mensajes entrena la lectura de intención y de contexto social. Una saga de cientos de páginas entrena sostener una trama. Una lectura que salta de enlace en enlace entrena a seleccionar, pero puede no entrenar a seguir un argumento largo. Decir «todo es lectura» es cierto en un sentido y engañoso en otro: conviene preguntar qué pide cada práctica.
 
-Usa pocas marcas y explícalas en la primera página. Un juego suficiente: `/` respiración o pausa breve; `//` pausa media; `///` cambio de escena; subrayado para foco; una etiqueta corta entre corchetes para la voz, como `[ABU]`; una señal visible para palabras del glosario, por ejemplo un asterisco; y una nota al margen para avisos de contexto, como «ironía» o «aquí todavía no sabe que ha muerto».
+**Sobre la seguridad.** Las plataformas con contacto entre usuarios pueden exponer a menores a contenidos inapropiados, acoso o personas que no conviene. La responsabilidad de las empresas y las normas sobre menores dependen de la ley aplicable y de las políticas de cada servicio, que cambian; hay que verificarlas vigentes antes de recomendarlas.
 
-El aviso de contexto es el más valioso y el menos frecuente. La narradora lee en orden y puede no recordar, o no saber, que una frase amable es en realidad una despedida. Una línea al margen cambia la toma.
+### El descenso de la lectura por gusto: qué se sabe
 
-No marques lo obvio. Demasiadas señales fuerzan a leer las señales. Y separa visualmente las marcas del texto para que nadie las pronuncie por error: corchetes, color o columna aparte.
+Distintas encuestas, entre ellas las que acompañan a las pruebas PISA de la OCDE sobre alumnado de quince años, han recogido que una parte notable de adolescentes declara leer poco o nada por placer, y que en varios países esa proporción aumentó entre ediciones. Estas son respuestas autoinformadas sobre qué cada uno entiende por leer, y las preguntas pueden no captar la lectura en plataformas. Antes de citar una cifra, abre el informe concreto, comprueba el año, la edad, el país y la formulación de la pregunta.
 
-Cuida el formato de página: letra grande, interlineado amplio, párrafos que no se partan entre páginas, margen suficiente y numeración. Si se usa tableta, desactiva notificaciones.
+Asociaciones frecuentes: el disfrute de la lectura se relaciona con mejores resultados en comprensión lectora. No se sigue que obligar a leer más produzca disfrute ni resultados. La causalidad puede ir en ambas direcciones: a quien lee con facilidad le gusta más, y quien lee más gana facilidad.
 
-### Fichas de voces
+### Las diferencias entre adolescentes
 
-Para cada personaje que habla, reúne lo que el libro dice en cualquier capítulo: edad, procedencia, oficio, relación con otros, estado de salud, forma de hablar. Luego decide uno o dos rasgos de voz y graba una muestra. Añade las páginas donde interviene.
+Los promedios ocultan la variedad. Hay lectores voraces, lectores de un solo tema, lectores que escuchan audiolibros, lectores en dos lenguas, quienes tienen dificultades de decodificación que arrastran desde la primaria y han aprendido a disimularlas, y quienes no tienen acceso a libros ni a una conexión estable. Las diferencias de género que muestran algunos promedios existen en ciertos datos y no permiten predecir a una persona concreta.
 
-El error de la voz joven para un anciano nace de leer en orden. La ficha se construye con la obra entera. Si el texto oculta deliberadamente la edad o la identidad hasta más tarde, la ficha lo advierte y propone una voz que no la delate. Es una decisión con el autor.
+Si alguien evita leer en voz alta, se cansa con páginas densas o dice que «se le mueven las letras», no asumas pereza: puede convenir una revisión de visión o una evaluación especializada.
 
-En no ficción con testimonios reales, la ficha debe ser especialmente sobria. No se trata de imitar a la persona entrevistada, sino de que el oyente sepa que habla ella.
+### Escuchar a adolescentes: método y ética
 
-### Decisiones de lectura
+Investigar con menores exige más cuidado. Hace falta el permiso de los responsables y el **asentimiento** del adolescente, es decir, su acuerdo explícito para participar, en un lenguaje que entienda. Hay que explicar el propósito, qué se guarda, quién lo verá, y que puede no contestar o retirarse. Los detalles legales dependen del país.
 
-Escribe las reglas que se aplican en todo el libro: cómo se leen años, cantidades, medidas antiguas, abreviaturas, títulos de obra, citas, epígrafes, notas integradas y comillas irónicas. Cada regla con un ejemplo. Así, la narradora no decide lo mismo veinte veces y la revisora sabe contra qué comparar.
+![Secuencia de cinco pasos para investigar prácticas lectoras adolescentes: pregunta, consentimiento, escuchar, contrastar y limitar las conclusiones](../../../assets/diagramas/clases/35-06-3.svg)
 
-### Planificar las sesiones
+La secuencia coloca los permisos antes de escuchar y el límite al final. Sostiene que la validez y el respeto empiezan antes de la primera pregunta. Deja de valer como lista suficiente para una investigación académica o con datos sensibles, que puede requerir revisión por un comité de ética según la institución.
 
-Empieza estimando duración terminada: palabras entre ritmo medido en la muestra. Después estima tiempo de sala aplicando la proporción que hayas observado en tus propias sesiones. Si no tienes dato, haz una sesión de prueba antes de cerrar el calendario.
+Preguntas que suelen dar buen material: «¿Qué fue lo último que leíste y querías seguir?», «¿Dónde estabas?», «¿Cómo llegaste a eso?», «¿Con quién lo comentaste?», «¿Hay algo que leíste en el colegio y te sorprendió?», «¿Qué te haría dejar un libro?». Evita: «¿Te gusta leer?», que invita a la respuesta esperada, y «¿Por qué no lees clásicos?», que ya juzga.
 
-Reparte según criterios concretos. No partas una escena entre dos días si puedes evitarlo. Agrupa capítulos con las mismas voces. Coloca los pasajes exigentes, como gritos o llanto, al final de un bloque o del día, porque cansan la voz. No pongas al principio absoluto el comienzo del libro, para que la narradora llegue a él asentada. Incluye descansos y una sesión final de repasos.
+No pidas revisar el teléfono ni los perfiles. Pregunta y deja que la persona muestre lo que quiera, sin capturas con nombres de terceros.
 
-Cada sesión lleva su material: páginas, términos del glosario que aparecen, voces necesarias y pendientes que deben estar cerrados. La noche anterior, alguien comprueba la lista.
+### Fuentes en lugar de entrevistas
 
-**Límite.** El plan es una previsión. Una voz resfriada o un ruido de obra lo cambian. Lo que se busca es que el cambio no obligue a improvisar el contenido.
+Si no puedes entrevistar, usa tres fuentes distintas: una encuesta estadística reciente con su método, un estudio cualitativo que describa prácticas y una observación pública, como comentarios visibles en una plataforma, citando de forma que no se identifique a menores. Los comentarios públicos siguen siendo de personas: no los copies literalmente si pueden rastrearse.
 
-![Seis pasos para preparar un guion de grabación: congelar el texto, inventariar dudas, verificar pronunciaciones, marcar, definir voces y planificar sesiones](../../../assets/diagramas/clases/35-06-1.svg)
+### De las prácticas a las propuestas
 
-El flujo ordena la preparación de modo que las consultas se hagan antes del marcado y el plan al final. Sostiene la idea de que planificar sin inventariar da un calendario optimista. Deja de valer como secuencia rígida: a menudo una marca revela una duda nueva y hay que volver.
+Una propuesta útil parte de lo que la persona ya hace. Si le gustan las historias por entregas, un club que lea por capítulos y comente puede encajar. Si le interesa el trasfondo de un juego, pueden sumarse novelas, ensayos o talleres de escritura de mundos. Si le pesa la obligación, ofrecer un espacio sin evaluación cambia el contrato.
 
-### Quién hace qué
+Lo que no conviene: convertir las prácticas propias en anzuelo disfrazado para «llevarlos a lo serio». Los jóvenes detectan la trampa y sienten que sus lecturas se toman como escalón.
 
-En un equipo, la editora fija la versión, una persona de documentación reúne pronunciaciones, el autor resuelve intenciones, la dirección define voces y la narradora prepara su lectura y añade sus dudas. En un proyecto individual, haces todo, pero conviene separar los días para que la revisión de tu propio guion tenga distancia.
+### El tiempo y el cuerpo también cuentan
 
-Comparte el guion con la narradora con tiempo suficiente para leerlo entero. Sus preguntas son la mejor prueba de lo que falta.
+Hay factores muy prosaicos que pesan más de lo que parece. El horario escolar, los deberes, las actividades, los desplazamientos, el cuidado de hermanos y, en muchos casos, el trabajo, dejan huecos pequeños y a horas de cansancio. El sueño suele retrasarse durante la adolescencia, y leer en la cama puede competir con el teléfono o quedar vencido por el sueño.
 
-### Preguntar a la fuente sin dirigir la respuesta
+Eso no explica todo, pero cambia la pregunta. Antes de atribuir la falta de lectura a una actitud, pregunta cuándo podría ocurrir. Una propuesta que exige una hora seguida cada día fracasa en una semana llena. Una que aprovecha veinte minutos en el trayecto o que ofrece audio puede encontrar sitio.
 
-Consultar una pronunciación parece trivial y tiene su técnica. Si llamas y preguntas «¿se dice Cardéña, verdad?», es probable que te contesten que sí por cortesía. Pide en cambio que te lo digan: «¿cómo llaman ustedes a la punta que está al sur del muelle?». Escucha, repite lo que oíste y pregunta si lo has dicho bien. Si la persona lo permite, graba solo esa palabra y una frase con ella, porque el nombre aislado y el nombre dentro de una oración pueden sonar distintos.
+### La dificultad que se esconde
 
-Explica para qué es la grabación, quién la oirá y cuándo se borrará. No conviertas una consulta en una entrevista. Y anota quién contestó: «un vecino» no es lo mismo que «la nieta del maestro». Si dos personas del lugar lo dicen de formas distintas, no lo resuelvas por votación silenciosa; regístralo, pregunta si hay una forma más usada o más ligada a la historia que cuenta el libro y decide con el autor.
+A los quince años, muy pocos adolescentes confiesan que leer les cuesta. Quien arrastra problemas de fluidez ha aprendido estrategias: pide que le cuenten el argumento, mira la película, copia el resumen, se sienta atrás. Desde fuera se ve como desinterés o rebeldía.
 
-**Ejemplo ficticio.** En Punta Cardeña, un pescador joven dice el nombre con la sílaba fuerte en un sitio y una mujer mayor en otro. El libro narra los años sesenta a través de la voz de gente mayor. Julián elige la forma antigua y la ficha conserva las dos, con su procedencia, por si un oyente pregunta.
+La señal no es una sola. Puede ser una lectura en voz alta vacilante, evitar los libros largos pero entender muy bien lo que escucha, o una ortografía con errores persistentes. Ninguna permite diagnosticar. Lo que sí permite es ofrecer apoyos sin etiquetas: audio junto al texto, libros con temas de su edad y lengua accesible, tiempo sin presión para leer y la opción de consultar a un profesional con discreción y con las familias.
 
-### Lenguas, citas y variedades
+**Contraejemplo.** Obligar a leer en voz alta delante de la clase a quien tropieza, para «que practique», suele producir vergüenza y más evitación.
 
-Las frases en otra lengua plantean tres preguntas. ¿Debe sonar como la diría un hablante nativo o como la diría el personaje, que quizá la pronuncia mal? ¿La narradora puede producirla con seguridad? ¿El oyente la entenderá o hace falta que el texto, como a menudo ya ocurre, la explique después?
+### Escribir y leer a la vez
 
-La primera pregunta es de intención y la contesta el autor. La segunda, de honestidad: una frase mal dicha puede resultar hiriente para quienes hablan esa lengua. Se puede ensayar con un audio, pedir a la persona que coincida en la sesión o, en casos justificados, que otra voz grabe la frase. La tercera devuelve a la adaptación: si la traducción estaba en una nota, hay que decidir dónde va.
+Muchos adolescentes que leen en plataformas también escriben. La escritura cambia la lectura: quien ha intentado sostener una escena nota cómo lo hace otra persona. Los comentarios entre pares funcionan como un taller informal, con sus virtudes y sus defectos. Hay ánimo y compañía; también elogios automáticos y críticas crueles.
 
-Con las variedades del español ocurre algo parecido. Un diálogo escrito con marcas regionales, como apócopes o voseo, se lee como está; no se «corrige» y tampoco se le añade un acento imitado que el texto no pide. La ficha de voz dice qué se hará.
+La fanfiction tiene además una historia propia. Toma personajes o mundos de otros y los continúa, cambia sus relaciones o explora lo que la obra original no contó. Para leerla hay que conocer la fuente y comparar, lo que es una forma de lectura crítica. Su situación jurídica es compleja y varía según el país y el uso: algunos titulares la toleran y otros no. No des por hecho que se puede publicar o vender; depende de la ley aplicable y de los permisos.
 
-### Palabras homógrafas y acentos que cambian el sentido
+Para una editorial, estas prácticas muestran intereses vivos. No autorizan a captar obras ni datos de menores sin las garantías que exijan la ley y el sentido común: un contrato con un menor requiere intervención de sus responsables, y las condiciones deben entenderse.
 
-Algunas dudas no son de nombres. «Continuo», «continúo» y «continuó» se distinguen por la tilde, que en la lectura apresurada se pasa por alto. Palabras como «periodo» y «período», o «video» y «vídeo», admiten dos formas según la zona: elige una y aplícala, salvo que el texto escriba expresamente la otra. Hay nombres de empresas y barcos que parecen palabras comunes y no lo son.
+### Los libros que hablan de temas duros
 
-Incluye además las frases donde la puntuación decide quién hace qué: «No esperes» y «No, esperes», en un diálogo mal puntuado, pueden significar cosas opuestas. Si dudas del texto, no lo resuelvas en la sala: consulta a quien lo editó. El guion es el último momento barato para descubrir una errata.
+La literatura juvenil trata suicidio, abusos, violencia, trastornos alimentarios, sexualidad, discriminación. Muchos lectores la buscan precisamente porque les nombra lo que viven. El debate sobre qué es apropiado es real y cambia según comunidades y países. Algunas retiradas de libros en escuelas y bibliotecas han sido objeto de fuertes controversias.
 
-### Medidas, cifras y referencias de época
+La edición responsable no se resuelve con prohibir ni con publicar sin cuidado. Se puede pedir asesoramiento a especialistas sobre cómo tratar ciertas conductas sin mostrarlas como receta, ofrecer al final recursos de ayuda verificados y vigentes, y usar avisos de contenido breves. La decisión sobre qué lee un menor concreto corresponde a las familias y las instituciones según las normas aplicables, y la biblioteca suele tener criterios escritos para atender reclamos.
 
-Los libros con historia usan unidades antiguas, monedas desaparecidas y abreviaturas de su tiempo. Decide si se leen tal cual y si se explican. Convertir una moneda antigua a un valor actual es afirmar algo que exige una fuente y un criterio económico; no lo hagas por tu cuenta. Lo seguro es leer la cifra y la unidad como están.
+Si en una conversación un adolescente revela que está en peligro, la prioridad deja de ser la investigación: hay que seguir los protocolos de protección del lugar y avisar a quien corresponda. Conviene saberlo antes de empezar a preguntar.
 
-Las abreviaturas de documentos citados, como tratamientos o fechas contraídas, se desarrollan al leer según una regla escrita. Si la cita reproduce un documento con su forma original porque interesa, consulta si conviene anunciarlo.
+### La brecha de acceso
 
-### El guion para quien no estuvo
+No todos tienen libros en casa, biblioteca cercana, teléfono propio, datos o un lugar tranquilo. Un programa que supone conexión y dispositivo deja fuera a parte del público. Una campaña basada en comprar novedades supone dinero para comprarlas.
 
-Haz la prueba del relevo: imagina que la narradora o la directora cambian a mitad del proyecto. ¿Podría la persona nueva saber qué versión manda, cómo se dice cada nombre, qué voz tiene cada personaje, qué está grabado y qué falta? Si la respuesta es no, añade una primera página con el estado del proyecto: versión, capítulos grabados, pendientes, decisiones tomadas y dónde están los audios.
+La biblioteca escolar y la pública son, para muchos, la única puerta. Que tengan colecciones actualizadas, horarios compatibles y alguien que escuche es más decisivo que cualquier eslogan. Para una editorial, ediciones a precio accesible, préstamos digitales bien negociados y colaboración con instituciones son formas de atender a quien no compra.
 
-Cuida la organización de archivos. Una carpeta con el texto, el glosario, las referencias de voz y el plan, con nombres que incluyan capítulo y versión, evita la mayor parte de las confusiones. No uses nombres como «final» o «definitivo»: siempre aparece uno posterior. La fecha y el número de versión no mienten.
+### Qué hace una buena recomendación a un adolescente
 
-**Límite.** Un guion completo no garantiza una buena lectura. Puede estar impecable y la narradora necesitar más ensayo, otra dirección o descanso. Sirve para quitar obstáculos, no para producir interpretación.
+La recomendación empieza preguntando y ofrece varias puertas. Incluye algo cercano a lo que ya disfruta, algo un poco distinto y algo que la persona pueda rechazar sin explicar. Evita «a tu edad yo leía» y «esto te va a encantar», porque lo primero compara y lo segundo presiona.
 
-### Cuándo dejar de preparar
+Se describe lo que el libro hace: «dos amigos se pelean por un mensaje mal entendido y el relato cambia de narrador». No se vende lo que se supone que enseña. Si la persona lo abandona, se pregunta qué pasó con curiosidad y sin reproche; la respuesta afina la siguiente propuesta.
 
-La preparación puede alargarse sin fin: siempre hay un matiz que discutir. El criterio para parar es práctico. Están cerradas las dudas que afectan a la exactitud, hay voz definida para cada personaje que interviene en la primera sesión, las reglas de lectura cubren los casos frecuentes y alguien ha leído en frío una muestra. Lo demás puede resolverse por capítulos, con el plan a la vista.
+### Preguntas frecuentes
 
-### Poemas, canciones, cartas y onomatopeyas
+**¿Es la literatura juvenil un escalón hacia la «literatura de verdad»?** Algunos lectores pasan de una a otra y otros siguen leyendo juvenil de adultos. Hay obras juveniles de gran calidad y obras para adultos mediocres. Tratarla solo como paso previo desprecia el interés actual del lector.
 
-Algunos elementos necesitan preparación aparte porque cambian el modo de decir. Un poema dentro de una crónica pide respetar el corte de los versos, al menos como una respiración leve, y decidir si la voz cambia. Una canción plantea además si se recita o se canta. Cantar implica tres cosas: que la narradora pueda hacerlo, que exista una melodía conocida y que los derechos de esa música permitan usarla. Una letra puede estar en el libro con autorización para imprimirse y no para interpretarse grabada; hay que comprobarlo con quien gestione los derechos y según la ley aplicable.
+**¿Los vídeos sobre libros en redes sirven para que lean?** Mueven ventas y conversaciones de ciertos títulos. Que se traduzcan en lectura sostenida de cada comprador es otra cosa, y no hay que darlo por hecho.
 
-Las cartas y los documentos se distinguen con un leve cambio de ritmo y una pausa antes y después, más que con otra voz. Si la carta es larga, conviene que el oyente sepa cuándo termina; una pausa clara o el regreso nítido del tono narrativo suelen bastar.
+**¿Conviene prohibir el teléfono para que lean?** Depende de la familia o la escuela y de cómo se haga. Una pausa acordada y compartida por los adultos tiene más posibilidades de funcionar que una sanción.
 
-Las onomatopeyas y las risas escritas son una trampa. «Ja, ja» leído letra a letra suena burlón. A veces es mejor reír levemente, otras decir la palabra, y a menudo basta con la frase que sigue, del tipo «se rio». Márcalo en el guion para que no se improvise distinto cada vez.
+### Cómo analizar las respuestas sin forzarlas
 
-### Créditos, muestra y materiales que se olvidan
+Con tres conversaciones tienes pocas frases y mucha tentación de convertirlas en tesis. Un procedimiento sencillo ayuda a resistirla. Copia cada respuesta relevante en una fila y asígnale una o dos etiquetas: práctica, motivo, obstáculo, relación. Después mira qué etiquetas se repiten y en quién.
 
-El guion de un audiolibro incluye textos que no están en el libro: la presentación de apertura con título, autoría y narración, el cierre y, a veces, el anuncio de la muestra. Cada canal pide su forma, así que se redactan leyendo sus requisitos vigentes y se aprueban como cualquier texto. Si se escriben de memoria el día de la grabación, aparecen nombres mal escritos o créditos incompletos.
+Busca también lo que contradice tu expectativa. Si esperabas que la pantalla estorbara y alguien cuenta que descubrió un libro por un vídeo, anótalo con el mismo cuidado que lo que confirma tu idea. Los casos que no encajan suelen ser los más informativos, porque muestran dónde tu explicación es demasiado simple.
 
-Prepara también la lista de lo que se grabará aparte: repasos previstos, tono de sala, frases de referencia y el fragmento promocional. El **tono de sala** es la grabación del silencio del lugar sin voz, unos segundos o un minuto, que más tarde sirve para rellenar huecos sin que se note el corte. Apúntalo en el plan de cada sesión; es lo que todo el mundo olvida cuando ya está recogiendo.
+Por último, separa tres niveles en el informe. Lo que dijeron, en paráfrasis fiel. Lo que tú interpretas, marcado como interpretación. Y lo que propones, unido a una interpretación concreta. Si una propuesta no se apoya en ninguna de las respuestas, decláralo: puede ser buena, pero viene de tu experiencia y no de la investigación.
 
-### Formato del documento
+Un ejemplo de fila: «Participante dos: lee guías antes de dormir; motivo, resolver un reto del juego; obstáculo, los libros del colegio le parecen largos; relación, comenta con dos compañeros». Con filas así, un tercero puede revisar tu lectura de los datos y discrepar con razones.
 
-El guion puede vivir en un procesador de texto, en una hoja de cálculo por frases o en una aplicación especializada. Elige según quién lo usará. Una tabla por párrafos con columnas para número, texto, voz y nota es fácil de consultar y de filtrar, aunque peor para leer en voz alta si las celdas cortan las frases. Un documento de lectura con notas al margen es cómodo en la sala. Muchos equipos generan ambos desde la misma versión; en ese caso hay que evitar que uno se corrija y el otro no.
+### La voz de los adultos también se investiga
 
-Sea cual sea, debe funcionar sin conexión y poder imprimirse. Una sesión detenida porque el archivo no carga es un problema de preparación.
+Las familias y docentes tienen ideas fuertes sobre lo que los jóvenes leen y deberían leer. Esas ideas influyen: en lo que se compra, en lo que se permite y en el tono de las conversaciones. Puede ser útil preguntarles también, por separado y sin enfrentar sus respuestas con las del adolescente.
 
-### La lectura previa de la narradora
+No trasladas a unos lo que el otro contó. Si una chica te confía que lee algo que en casa no aprobarían, la confidencialidad pactada se respeta, salvo que haya un riesgo para su seguridad que obligue a actuar según los protocolos. Explicar ese límite antes de empezar, en palabras sencillas, forma parte del asentimiento.
 
-Antes de la primera sesión, la narradora debería haber leído el material completo que va a grabar y, si es posible, el libro entero. No es un requisito de cortesía. Quien conoce el final sabe qué tono sostener al principio, reconoce cuándo una frase prepara algo y evita dar a un personaje una voz que luego no podrá mantener. Reserva ese tiempo en el calendario y acuerda si forma parte del encargo y cómo se paga, porque en una obra larga son muchas horas.
+Al comparar las dos voces suele aparecer una diferencia de definiciones. El adulto dice «no lee» pensando en novelas impresas; el joven responde que lee todo el tiempo pensando en mensajes y relatos en línea. Antes de discutir quién tiene razón, conviene acordar de qué se está hablando y qué es lo que preocupa de verdad: la concentración, el vocabulario, los resultados escolares, el aislamiento o el tiempo de pantalla. Cada preocupación se investiga de un modo distinto y ninguna se resuelve con la frase inicial.
 
-Pídele que devuelva una lista de preguntas. Las que repitan puntos ya resueltos indican que el guion no los muestra con claridad; las nuevas completan el inventario. Cierra las respuestas por escrito, en el propio documento, y no solo de palabra en el pasillo o por un mensaje que mañana nadie encontrará.
+### El papel de quienes median en esta etapa
 
-### Entregar el guion con su historia
+Un mediador de adolescentes necesita leer algo de lo que ellos leen, sin fingir entusiasmo ni apropiarse de sus códigos. Preguntar con interés real, admitir que no conoce una saga y pedir que se la expliquen invierte la relación: el joven pasa a ser quien sabe, y esa posición favorece que hable.
 
-Al terminar el proyecto, añade al guion una nota final breve: qué decisiones se cambiaron en la sala, qué pronunciaciones se corrigieron tras la primera escucha y qué quedó pendiente. Es la parte que casi nadie escribe y la que más ahorra cuando llega un repaso, una segunda edición o un libro nuevo de la misma autoría.
+También necesita tolerar el silencio. No toda lectura se comparte, y no toda propuesta recibe respuesta. Dejar un libro a la vista, sin seguimiento insistente, a veces funciona mejor que una recomendación solemne.
 
 ## Ejemplo guiado
 
-### Caso 1: marcar un fragmento
+### Caso 1: la entrevista con Tránsito
 
-Texto ficticio aprobado:
+Todo es ficticio. Rosario tiene el permiso de la madre y el acuerdo de Tránsito, a quien ha explicado que no anotará su nombre.
 
-> El maestro Uriarte-Loizaga probaba cada tabla con el nudillo. «Esta canta», decía, y la apartaba. No volvió a trabajar después del invierno del 71.
+Pregunta: «¿Qué fue lo último que leíste y querías seguir?». Respuesta resumida: una historia por entregas sobre dos hermanas; lee un capítulo cada noche y escribe comentarios. Pregunta: «¿Cómo llegaste?». Una amiga le mandó el enlace. Pregunta: «¿Qué te haría dejarla?». Que las actualizaciones se corten o que un personaje cambie sin explicación.
 
-**Paso 1, inventario.** Apellido compuesto, voz del maestro, «canta» con sentido de oficio, año abreviado.
+**Análisis.** La práctica tiene regularidad, extensión y conversación. La motivación incluye vínculo con la amiga y expectativa. El obstáculo para la novela asignada no es la capacidad de leer textos largos.
 
-**Paso 2, verificar.** El apellido se confirma con la nieta. «Cantar», referido a una tabla que suena a hueco o defectuosa en este relato, se confirma con el autor. El año se decide leer «setenta y uno», como en el texto, porque así hablan los testimonios del libro.
+**Hipótesis.** El rechazo a la lectura escolar tiene que ver con elección y evaluación. Es una hipótesis para una persona, no para todas.
 
-**Paso 3, marcar.**
+**Propuesta.** Un grupo de lectura y escritura por entregas en la biblioteca, sin notas, donde cada participante pueda compartir o solo escuchar.
 
-> El maestro Uriarte-Loizaga* / probaba cada tabla con el nudillo // [MAESTRO, grave y lento] «Esta canta», / decía, / y la apartaba /// No volvió a trabajar después del invierno del 71.
->
-> Margen: «cantar = suena mal, hay que descartarla; no alegre». Última frase: sin énfasis, es la primera noticia de su enfermedad.
+### Caso 2: un informe mal escrito y su corrección
 
-**Paso 4, comprobar.** Nadia lee en frío con las marcas y pregunta: «¿el silencio largo antes de la última frase está en el texto?». No como blanco, pero hay un cambio de tiempo. Se acepta una pausa media en lugar de larga y se corrige la marca.
+Versión inicial: «Los adolescentes solo leen en el móvil y ya no saben concentrarse. Hay que volver a los clásicos».
 
-### Caso 2: plan para el capítulo cuatro
+Problemas: generaliza con tres conversaciones; afirma una incapacidad no medida; la propuesta no sigue de los datos.
 
-El capítulo, inventado, tiene 6 200 palabras. Con el ritmo medido en la muestra de Nadia, 155 por minuto, serían unos 40 minutos terminados. En sus sesiones anteriores, Nadia necesitó cerca de tres horas de sala por cada hora terminada, dato propio de este proyecto y no una norma. Se calculan unas dos horas, con dos descansos.
+Versión corregida: «En tres entrevistas en una biblioteca de barrio, dos participantes describieron lecturas extensas en pantalla y uno dijo leer poco fuera de clase. No medimos concentración. Los dos primeros asocian la lectura escolar con la evaluación. Proponemos probar durante dos meses un espacio de lectura sin notas y observar asistencia y continuidad».
 
-| Bloque | Páginas | Voces | Dudas que deben estar cerradas |
-| --- | --- | --- | --- |
-| 1 | 1 a 5 | narradora, maestro | apellido, maujo |
-| 2 | 6 a 9 | maestro, aprendiz | edad del aprendiz |
-| 3 | 10 a 12 | narradora | topónimo, cita en gallego |
+### Caso 3: un club que no arrancó
 
-El topónimo sigue pendiente dos días antes, así que el bloque 3 se mueve al día siguiente en lugar de grabarlo con una suposición.
+Eleazar, el chico del videojuego, asiste una vez a un club de lectura y no vuelve. Ofelia Mansilla, que lo organiza, supone que no le gusta leer. Antes de concluir, revisa lo que el club pedía: leer una novela entera elegida por los adultos en dos semanas y comentar por turnos en voz alta.
 
-### Caso 3: el dato que aparece en el capítulo nueve
+Le pregunta, sin presionarle, qué pasó. Él responde que no tenía tiempo para acabarlo y no quería decirlo delante de todos.
 
-Al preparar el capítulo cuatro, ficticio, la editora busca en todo el libro las apariciones de «el aprendiz». En el capítulo nueve descubre que el aprendiz es una muchacha que trabajaba vestida de hombre, algo que el relato no revela hasta entonces. Nadia había pensado una voz de chico.
+**Qué cambia.** Ofrece lecturas cortas elegidas entre varias, incluidas algunas sobre diseño de mundos; permite participar solo escuchando; y sustituye el turno obligatorio por preguntas en tarjetas. No promete que volverá. Define el criterio: si en tres sesiones vuelven al menos dos de quienes se fueron o llegan otros por recomendación, mantendrá el formato.
 
-No hay respuesta automática. Una voz marcadamente masculina haría sentir engañado al oyente de un modo que la página no produce; una claramente femenina destriparía la revelación. Julián propone una voz joven sin rasgos marcados, apoyada en el ritmo y la timidez. La ficha recoge la decisión y su razón, y el guion del capítulo cuatro añade al margen: «no señalar género con la voz; ver cap. 9». Sin la búsqueda en toda la obra, el problema habría aparecido con cinco capítulos grabados.
+**Qué aprende.** El abandono del club no decía nada sobre la lectura del chico y mucho sobre el diseño de la actividad. Lo anota como observación de un caso, no como regla sobre los clubes juveniles.
 
 ## Práctica
 
-### Taller: guion de un capítulo
+**Materiales:** guion de cinco o seis preguntas, hojas de consentimiento y asentimiento, cuaderno, o tres fuentes publicadas.
 
-**Materiales.** Capítulo de cuatro a seis páginas, editor de texto, teléfono para audios, acceso a diccionarios y, si es posible, a alguna persona fuente.
+**Tiempo total aproximado:** tres horas repartidas.
 
-**Tiempo.** Unas tres horas.
+**Paso 1 (20 minutos).** Escribe la pregunta de tu informe en una frase. Ejemplo: «¿Qué leen por voluntad propia tres adolescentes de este barrio y qué les hace seguir?».
 
-1. **Versión (10 minutos).** Nombra y fecha el archivo. Numera párrafos.
-2. **Inventario (40 minutos).** Recorre las ocho categorías.
-3. **Verificación (60 minutos).** Consulta fuentes; anota origen y estado.
-4. **Voces y reglas (20 minutos).** Fichas y decisiones de lectura.
-5. **Marcado (30 minutos).** Código explicado en la primera página.
-6. **Plan (10 minutos).** Bloques, duración estimada y pendientes.
-7. **Prueba (10 minutos).** Otra persona lee una página en voz alta usando solo tu guion.
+**Paso 2 (30 minutos).** Prepara el permiso de responsables y el texto de asentimiento. Incluye propósito, uso, anonimato y derecho a retirarse.
 
-**Entregables.** `guion-capitulo.md`, `glosario-pronunciacion.md`, `plan-sesiones.md` y los audios de referencia.
+**Paso 3 (15 minutos cada una).** Tres entrevistas breves en un lugar visible y seguro. Toma notas, no grabes sin permiso expreso.
+
+**Paso 4 (30 minutos).** Ordena las respuestas por práctica, motivo, obstáculo y relación con otros.
+
+**Paso 5 (20 minutos).** Contrasta con una fuente publicada y anota en qué coincide y en qué no.
+
+**Paso 6 (30 minutos).** Redacta el informe de dos páginas como máximo con una propuesta comprobable.
+
+**Entregables:** `informe-adolescentes.md`, el guion y el modelo de consentimiento sin firmas ni datos personales.
+
+Si trabajas solo con fuentes, declara al principio que no hubo entrevistas y por qué.
 
 ## Ejercicios
 
-### 1. Inventario a ciegas
+**1. Reformular preguntas.** Convierte «¿por qué no lees libros de verdad?» en una pregunta abierta y sin juicio. *Criterio de aceptación:* no presupone que no lee ni qué es un libro de verdad. *Pista:* pregunta por lo último que leyó.
 
-Toma dos páginas y haz el inventario en quince minutos. Después, lee en voz alta grabando y anota dónde dudaste.
+**2. Habilidades.** Para mensajes, saga y enlaces en serie, escribe una habilidad que cada uno ejercita y una que no garantiza. *Criterio de aceptación:* no hay valoración moral. *Solución comentada:* los mensajes entrenan inferir intención; no garantizan seguir un argumento de veinte páginas.
 
-**Criterio:** explicas cada duda no prevista y a qué categoría pertenece. **Pista:** revisa cifras y palabras con dos acentuaciones.
+**3. Prólogo sin destripar.** Escribe cinco líneas de presentación de un clásico para lectores de quince años sin revelar el final. *Criterio de aceptación:* da una razón para leer y no un resumen. *Pista:* una pregunta que el libro no contesta de entrada.
 
-### 2. Fuentes de pronunciación
+**4. Permisos.** Redacta el asentimiento en cuatro frases para un lector de doce años. *Criterio de aceptación:* lo entendería sin ayuda e incluye que puede parar. *Pista:* frases cortas y sin siglas.
 
-Para cinco términos, indica la mejor fuente y una alternativa.
+**5. Conclusión acotada.** Corrige «la generación actual no lee». *Criterio de aceptación:* señala quiénes, cuándo y con qué medida, o declara que no se sabe. *Solución comentada:* «en tal encuesta, con tal edad y pregunta, tal proporción declaró no leer por placer».
 
-**Criterio:** la fuente es adecuada al tipo de término. **Solución comentada:** para un apellido, la persona o su familia; para un topónimo, habitantes o institución local; un sintetizador de voz no es fuente, porque puede pronunciar con total seguridad algo falso.
+**6. Propuesta probable.** Diseña una actividad de un mes con criterio de éxito. *Criterio de aceptación:* se puede observar y prevé abandonarla si no funciona. *Pista:* mide regreso voluntario.
 
-### 3. Menos marcas
+**Revisión final del informe.** Léelo imaginando que lo abre uno de los adolescentes que entrevistaste. ¿Se reconocería sin sentirse expuesto ni caricaturizado? ¿Entendería por qué propones lo que propones? Si una frase habla de «los jóvenes» y solo la sostienen tres conversaciones, cámbiala por «las personas entrevistadas». Si una propuesta empieza por «hay que conseguir que», pregúntate quién lo pidió. Comprueba además que ningún detalle permita adivinar quién habló: a veces no hace falta el nombre, basta con el barrio, la edad y una afición poco común. Cuando dudes, quita el detalle o combínalo con otros de modo que no apunte a nadie, sin inventar rasgos nuevos. Indica por último cuándo se hicieron las entrevistas, porque una descripción de prácticas digitales envejece deprisa y quien la lea dentro de dos años debe saber de qué momento habla.
 
-Toma una página sobremarcada y elimina la mitad de las señales.
-
-**Criterio:** la segunda lectura en voz alta es igual o mejor. **Pista:** conserva las que corrigen un error probable.
-
-### 4. La ficha que evita el tropiezo
-
-Construye la ficha de un personaje usando datos de al menos tres partes del texto.
-
-**Criterio:** incluye un dato que aparece tarde y cómo afecta a la voz. **Pista:** busca edad, origen y secretos revelados al final.
-
-### 5. Plan bajo cambio
-
-La narradora pierde una tarde. Rehaz el plan.
-
-**Criterio:** no se parten escenas sin razón y los repasos conservan su sitio. **Pista:** separa los bloques que dependen entre sí de los independientes.
-
-### 6. Página de control
-
-Escribe una sola página con versión vigente, capítulos, pendientes, responsables y ubicación de los audios.
-
-**Criterio:** una persona ajena sabe qué puede grabarse mañana y qué no. **Pista:** separa lo pendiente que bloquea una sesión de lo que puede esperar.
-
-### 7. Tres elementos difíciles
-
-Toma un verso, una carta y una risa escrita y decide cómo se dirá cada uno. Redacta la marca y la nota al margen.
-
-**Criterio:** dos personas que lean tu guion los dirían de forma parecida. **Pista:** describe lo que debe oírse, no el sentimiento que quieres provocar. Si el verso pertenece a una canción, añade qué permiso habría que confirmar antes de cantarlo.
+Añade una línea sobre tu propia posición: si las personas te conocían, si eres su docente o su bibliotecaria, y cómo pudo eso cambiar lo que contaron. Alguien a quien mañana puedes evaluar tiene buenos motivos para responder lo que cree que esperas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Llamadas en plena sesión | No hubo inventario | Recorre por categorías antes de reservar |
-| Dos pronunciaciones del mismo nombre | Se decidió de memoria | Glosario con fuente y audio |
-| Se grabó una versión antigua | Varios archivos vivos | Versión fechada y única |
-| Voz contradictoria | Ficha hecha leyendo en orden | Reúne datos de toda la obra |
-| Marcas leídas en voz alta | Se confunden con el texto | Formato distinto y código explicado |
-| Plan incumplible | Proporción de sala inventada | Mide una sesión de prueba |
+| «Los jóvenes no leen» | Definición estrecha de lectura | Preguntar qué leen, dónde y por qué |
+| Presentar toda lectura en pantalla como pobre | Prejuicio de soporte | Describir qué pide cada texto |
+| Presentar toda lectura en pantalla como equivalente | Deseo de no juzgar | Distinguir habilidades ejercitadas |
+| Regalar espejos no pedidos | Se decide por el otro | Ofrecer varias opciones y discreción |
+| Entrevistar sin permisos | Se ve como conversación informal | Pedir consentimiento y asentimiento |
+| Usar la práctica propia como cebo | Se la considera inferior | Valorarla y ofrecer sin trampa |
+| Generalizar con tres voces | Deseo de una conclusión | Decir quiénes y cuántos |
 
-El error más costoso es grabar una versión equivocada, porque puede afectar a capítulos enteros. El más frecuente es dejar «para la sesión» lo que no se sabe. Ambos se previenen con una página de control que diga versión vigente, pendientes abiertos y responsable de cada uno.
+Los más graves son entrevistar menores sin permisos y publicar citas que permitan identificarlos. Las consecuencias pueden ser legales y, sobre todo, pueden dañar a alguien que confió. El tercero es convertir prejuicios en informes, porque las decisiones de compra de una biblioteca o de un sello se toman sobre ellos.
+
+Guarda junto al informe el guion que usaste y una nota con lo que cambiarías. Si una pregunta produjo silencios o respuestas de compromiso, reescríbela. Si una respuesta te sorprendió y no la seguiste, apunta la repregunta que faltó. Ese registro convierte tres conversaciones en un método que puedes mejorar la próxima vez, en lugar de una anécdota que solo tú recuerdas. Decide también cuándo borrarás tus notas personales y cúmplelo, tal como prometiste al pedir permiso.
+
+Si al releer el informe encuentras una frase que no sabrías defender ante la persona entrevistada, bórrala o reformúlala antes de entregarlo.
 
 ## Autoevaluación
 
-**1. ¿En qué se diferencia el guion del manuscrito?**
+1. ¿Por qué no basta con decir que la adolescencia reduce la lectura?
 
 <details><summary>Respuesta</summary>
 
-Contiene el mismo texto aprobado más la información para decirlo: marcas, pronunciaciones, voces, reglas y plan.
+Porque agrupa edades y personas muy distintas, y el cambio puede deberse a tiempo, escuela, dispositivos, identidad, dificultades o acceso. Además, depende de qué se cuenta como lectura.
 
 </details>
 
-**2. ¿Por qué versionar el texto?**
+2. ¿Qué significa que un libro sea espejo o ventana?
 
 <details><summary>Respuesta</summary>
 
-Para que narradora, dirección y revisión comparen contra lo mismo y ningún cambio se pierda o se invente.
+Espejo cuando el lector reconoce algo propio; ventana cuando muestra una experiencia distinta. Ambas funciones son valiosas y la misma obra puede ser una cosa para un lector y otra para otro.
 
 </details>
 
-**3. ¿Qué debe llevar cada entrada del glosario?**
+3. ¿Cuándo puede alejar una lectura obligatoria?
 
 <details><summary>Respuesta</summary>
 
-Grafía, forma de decirlo comprensible, audio si lo hay, fuente y estado.
+Cuando se entrega sin apoyo, se reduce a preguntas de detalle y queda asociada a la evaluación. No es consecuencia inevitable: una buena mediación cambia la experiencia.
 
 </details>
 
-**4. ¿Qué haces con un término que nadie puede confirmar?**
+4. ¿Qué límite tienen las encuestas sobre lectura por placer?
 
 <details><summary>Respuesta</summary>
 
-Elegir una lectura, registrarla como decisión y no como dato, y aplicarla siempre.
+Son autoinformadas, dependen de cómo se formula la pregunta y de lo que cada uno entiende por leer, y pueden no captar la lectura en plataformas.
 
 </details>
 
-**5. ¿Cuál es la marca más valiosa y menos usada?**
+5. ¿Qué diferencia hay entre consentimiento y asentimiento?
 
 <details><summary>Respuesta</summary>
 
-El aviso de contexto: qué sabe el personaje, si hay ironía o qué significa la frase dentro de la obra.
+El consentimiento lo dan quienes tienen capacidad legal, como los responsables de un menor; el asentimiento es el acuerdo del propio menor, que también debe respetarse.
 
 </details>
 
-**6. ¿Por qué no grabar primero el comienzo del libro?**
+6. ¿Qué haces si una persona dice que se le mezclan las líneas al leer?
 
 <details><summary>Respuesta</summary>
 
-Porque la narradora aún está asentándose y el inicio es lo primero que juzga el público. Es una práctica recomendable, no una regla.
+No lo atribuyo a falta de interés. Sugiero, con tacto y a través de sus responsables, revisar la visión y, si persiste, una evaluación especializada.
 
 </details>
 
-**7. ¿Cómo estimas el tiempo de sala?**
+7. ¿Qué convierte una propuesta en comprobable?
 
 <details><summary>Respuesta</summary>
 
-Con la duración terminada estimada y la proporción medida en tus propias sesiones; si no la tienes, con una sesión de prueba.
+Que declare qué se hará, durante cuánto tiempo, qué se observará y qué resultado llevaría a cambiarla.
 
 </details>
 
@@ -398,82 +362,66 @@ Con la duración terminada estimada y la proporción medida en tus propias sesio
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Guion de grabación | recording script | Texto aprobado y anotado para la sesión. |
-| Glosario de pronunciación | pronunciation list | Lista de términos con su forma de decirse y fuente. |
-| Versión congelada | locked text | Archivo fechado que sirve de única referencia. |
-| Ficha de voz | character sheet | Datos y rasgos sonoros de un personaje. |
-| Regla de lectura | reading convention | Decisión sobre cómo decir cifras, siglas u otros elementos. |
-| Plan de sesiones | session plan | Reparto del material en bloques de grabación. |
-| Hora terminada | finished hour | Hora de audio editado, distinta del tiempo de trabajo. |
+| Adolescencia | adolescence | Etapa de transición entre infancia y adultez, con límites que varían |
+| Literatura juvenil | young adult literature | Obras dirigidas a lectores adolescentes y jóvenes |
+| Fanfiction | fan fiction | Relatos escritos por admiradores a partir de obras ajenas |
+| Publicación por entregas | serial publication | Obra difundida en partes sucesivas |
+| Lectura obligatoria | required reading | Texto asignado por una institución |
+| Lectura voluntaria | voluntary reading | Texto elegido por el propio lector |
+| Pares | peers | Personas de edad y condición semejantes |
+| Asentimiento | assent | Acuerdo del menor para participar |
+| Consentimiento informado | informed consent | Aceptación tras conocer propósito y riesgos |
+| Autoinforme | self-report | Dato que la persona declara sobre sí misma |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un guion marcado con glosario de pronunciación y plan de sesiones.
+El artefacto es `informe-adolescentes.md`: informe breve sobre prácticas lectoras con tres entrevistas o fuentes.
 
 Lista de verificación:
 
-- El archivo tiene versión y fecha.
-- El glosario indica fuente y estado de cada término.
-- El código de marcas está explicado.
-- Hay fichas de voces y reglas de lectura.
-- El plan declara ritmo y proporción usados y los pendientes.
-- Otra persona leyó una página sin pedir aclaraciones.
+- Declara pregunta, método y número de voces.
+- Si hubo menores, permisos y asentimiento descritos.
+- Distingue prácticas, motivos y obstáculos.
+- No identifica a ninguna persona.
+- Contrasta con una fuente y señala diferencias.
+- Termina con una propuesta comprobable y sus límites.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Pronunciación | Sin fuentes | Fuente y estado | Audios y decisiones razonadas |
-| Marcado | Excesivo o ausente | Claro y coherente | Incluye contexto que cambia la lectura |
-| Plan | Horas al azar | Bloques con material | Ajustado con datos propios y alternativas |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Opiniones sobre los jóvenes sin evidencia |
+| Suficiente | Tres voces o fuentes, análisis por categorías y límites |
+| Sólido | Además, contraste, propuesta comprobable y lenguaje sin juicios |
 
 ## Límites
 
-Antes de la lista de lo que esta clase no cubre, conviene una precisión sobre su alcance. El guion reduce la incertidumbre de la sesión, pero nace de la información disponible en un momento. Un testimonio puede corregir un nombre semanas después, el autor puede revisar un capítulo o un canal puede cambiar lo que pide en los créditos. Por eso el documento lleva versión y fecha, y por eso alguien tiene la responsabilidad explícita de mantenerlo. Cuando un cambio llega después de grabado, la pregunta deja de ser cómo marcarlo y pasa a ser cuánto cuesta repasarlo y quién lo decide. Escribe esa regla antes de la primera sesión, junto a los pendientes, y compártela con todas las personas implicadas para que nadie la descubra cuando ya haya horas grabadas.
+Esta clase no ofrece perfiles psicológicos ni diagnósticos. Las prácticas descritas cambian rápido: plataformas, formatos y modas se renuevan, y lo observado hoy puede no valer el año próximo. Las normas sobre menores, datos y contenidos dependen de la jurisdicción y de cada servicio, y deben verificarse vigentes; esto no es asesoría legal.
 
-No se enseña fonética ni el Alfabeto Fonético Internacional. Las convenciones de guion varían entre estudios, y los ejemplos de marcas son una propuesta. Las proporciones entre tiempo de sala y audio terminado dependen del equipo y no deben copiarse.
+La mirada de la clase está anclada en contextos de escolarización obligatoria y acceso a tecnología. Muchos adolescentes en el mundo no los tienen o trabajan desde jóvenes, y sus prácticas lectoras merecen preguntas distintas.
 
-Sobre inteligencia artificial: puede ayudar a extraer una lista de nombres, pero omite términos y puede inventar pronunciaciones; verifica cada entrada y no subas un manuscrito inédito a un servicio sin permiso. Sobre ética y privacidad: los audios y teléfonos de las personas consultadas se usan solo para el proyecto y no se publican. Sobre derechos: el guion reproduce la obra y circula con las mismas restricciones que el manuscrito. Sobre accesibilidad: letra grande, contraste y estructura ayudan también a narradores con baja visión.
-
-### ¿Vale la pena para un capítulo corto?
-
-Sí, a escala. Media página de glosario y tres reglas bastan para diez minutos de audio y evitan la mayor parte de las paradas. El documento crece con la obra, no con la ambición de quien lo prepara.
-
-### ¿Quién resuelve una discrepancia entre fuentes?
-
-Depende del término. En nombres propios pesa la persona o su familia; en términos de oficio, quienes lo ejercen en ese lugar. Si siguen dos formas, el autor o la editora eligen y se registra.
-
-### ¿Se puede corregir una errata descubierta al preparar el guion?
-
-Sí, pero no en silencio. Anótala, confírmala con quien edita el libro y crea una nueva versión del guion. Si el impreso ya circula con la errata, decidan juntos qué dirá el audio y registren la diferencia, para que nadie la marque después como error de lectura y para que la corrección llegue también a la próxima reimpresión y a la edición electrónica.
-
-### ¿Cuántas páginas de guion necesita un libro?
-
-Tantas como el texto, más la portada de control, el glosario y las fichas. No midas la calidad por el tamaño del material de apoyo. Un glosario de cuarenta términos comprobados vale más que veinte páginas de observaciones sobre el estilo que nadie abrirá con el micrófono encendido. La pregunta para cada nota es sencilla: ¿cambiará algo de lo que se diga o evitará una parada? Si no, fuera.
-
-### ¿Qué hago si la narradora prepara sus propias marcas?
-
-Es una buena señal. Pídele que las haga sobre la versión vigente y que sus preguntas vuelvan al documento común. Puede conservar su sistema personal de señales, siempre que las decisiones que afectan a otros, como una pronunciación o una voz, queden en el glosario y en las fichas. Lo que no conviene es que existan dos guiones con decisiones distintas y que cada quien crea que el suyo manda.
+Si usas inteligencia artificial, no introduzcas respuestas de menores en servicios externos, no le pidas que simule entrevistas y contrasta cualquier cifra. En accesibilidad, ofrece participar por escrito, oralmente o con apoyos. En ética y derechos, respeta que un adolescente no quiera contar lo que lee.
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Diccionario de la lengua española*. Qué respalda: significado y acentuación de palabras del español general (sugerida, no consultada en esta versión).
-- Real Academia Española, *Diccionario panhispánico de dudas*. Qué respalda: variantes de pronunciación y acentuación admitidas (sugerida, no consultada en esta versión).
-- International Phonetic Association, *Handbook of the International Phonetic Association*, 1999. Qué respalda: la transcripción fonética como recurso preciso (sugerida, no consultada en esta versión).
-- ACX (Audible), guías de preparación y producción. Qué respalda: la conveniencia de investigar pronunciaciones antes de grabar (sugerida, no consultada en esta versión).
-- W3C, *Audiobooks*, recomendación de 2020. Qué respalda: la organización del audiolibro en recursos ordenados con duración (oficial, consultada el 2026-12-26).
+- OCDE, informes del programa PISA sobre competencia lectora y hábitos declarados. Qué respalda: datos comparados sobre alumnado de quince años y disfrute de la lectura. (sugerida, no consultada en esta versión)
+- Rudine Sims Bishop, «Mirrors, Windows, and Sliding Glass Doors», 1990. Qué respalda: la metáfora de espejos y ventanas. (sugerida, no consultada en esta versión)
+- Teresa Colomer, *Andar entre libros*, 2005. Qué respalda: lectura escolar, elección y formación literaria. (sugerida, no consultada en esta versión)
+- Daniel Pennac, *Como una novela*, 1992. Qué respalda: la reflexión sobre obligación y placer. (sugerida, no consultada en esta versión)
+- Michèle Petit, *Lecturas: del espacio íntimo al espacio público*, 2001. Qué respalda: identidad, intimidad y lectura en jóvenes. (sugerida, no consultada en esta versión)
+- Organización Mundial de la Salud, materiales sobre salud del adolescente. Qué respalda: el rango de edades usado como referencia. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-El guion se usa en Dirigir una narración y alimenta los repasos de Grabación, edición y masterización. Las reglas de lectura vienen de Adaptar un texto para el oído. El plan de sesiones es la base de Costos y modelos de negocio, y la versión con reparto y sonidos se desarrolla en Radioteatro y dramatización.
+Retomas Motivación y hábito lector y Lectura infantil y desarrollo. Lo que viste sobre plataformas volverá en Wattpad, Substack y publicación por entregas, dentro de la parte de autopublicación, y lo que viste sobre comunidad, en Gustos, identidad y comunidad lectora.
 
-El siguiente paso es Estudio, equipo y acústica. Ya sabes qué se va a decir, quién lo dirá y en qué orden. Falta dónde. Vas a descubrir que la habitación se oye en la grabación tanto como la voz, y que la forma de averiguarlo es grabar el silencio.
+La adolescencia termina, pero la lectura sigue cambiando. La clase siguiente, Lectura adulta y de por vida, recorre cómo el trabajo, los cuidados, la salud, la vista y la memoria modifican cuándo, cómo y qué se lee, y qué decisiones de formato ayudan en cada momento.
 
 ---
 
 <div align="center">
 
-**[← Clase 35.05](../../35/05/README.md) · [📘 Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.07 →](../../35/07/README.md)**
+**[← Clase 35.05](../../35/05/README.md) · [📘 Bloque 35](../../../partes/35-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 35.07 →](../../35/07/README.md)**
 
-[⏮ Bloque 34](../../../partes/34-psicologia-del-lector.md) · [Bloque 36 ⏭](../../../partes/36-propiedad-intelectual-y-derechos.md)
+[⏮ Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [Bloque 36 ⏭](../../../partes/36-audiolibro-y-oralidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

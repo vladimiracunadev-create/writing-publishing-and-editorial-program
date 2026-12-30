@@ -389,11 +389,11 @@ Sobre ética: juzgar a las personas por su ortografía ignora desigualdades de a
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: normas actuales, abecedario y explicaciones de criterios (oficial).
-- Real Academia Española, *Diccionario de autoridades* (1726-1739). Qué respalda: la primera obra lexicográfica académica y las grafías de su época (sugerida, no consultada en esta versión).
-- Antonio de Nebrija, *Gramática sobre la lengua castellana* (1492). Qué respalda: la aspiración temprana a reglas para el castellano (sugerida, no consultada en esta versión).
-- Andrés Bello y Juan García del Río, indicaciones sobre la simplificación de la ortografía en América, publicadas en la *Biblioteca Americana* (Londres, 1823). Qué respalda: la propuesta americana (sugerida, no consultada en esta versión).
-- Rafael Lapesa, *Historia de la lengua española*. Qué respalda: la evolución de la lengua y de sus grafías (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española* (2010). Qué respalda: normas actuales, abecedario y explicaciones de criterios. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española, *Diccionario de autoridades* (1726-1739). Qué respalda: la primera obra lexicográfica académica y las grafías de su época. (oficial; verificada: https://www.rae.es/obras-academicas/diccionarios/diccionario-de-autoridades-0; consultada el 2026-12-27).
+- Antonio de Nebrija, *Gramática sobre la lengua castellana* (1492). Qué respalda: la aspiración temprana a reglas para el castellano. (ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb45034814n; consultada el 2026-12-27; contenido no consultado).
+- Andrés Bello y Juan García del Río, «Indicaciones sobre la conveniencia de simplificar i uniformar la ortografía en América», *La Biblioteca Americana* (Londres, 1823). Qué respalda: la propuesta americana. (verificada: https://archive.org/download/labibliotecaame00amergoog/labibliotecaame00amergoog_djvu.txt; consultada el 2026-12-27; el artículo va firmado G. R. y A. B.).
+- Rafael Lapesa, *Historia de la lengua española*. Qué respalda: la evolución de la lengua y de sus grafías. (ficha confirmada: https://openlibrary.org/works/OL1309617W; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

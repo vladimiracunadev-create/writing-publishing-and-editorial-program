@@ -1,437 +1,389 @@
 <div align="center">
 
-# 📗 Clase 45.20 — Narrativa interactiva: ramificación, estados y agencia
+# 📗 Clase 45.20 — Proyecto: biblia transmedia de un universo
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 20 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 20 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.19](../../45/19/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.21 →](../../45/21/README.md)**
+**[← Clase 45.19](../../45/19/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.01 (otro bloque) →](../../46/01/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-En la clase anterior diseñaste una misión con estados y líneas condicionadas. Viste que el juego puede recordar y responder. Ahora te concentras en el corazón de la historia interactiva: las elecciones. Cuáles ofrecer, cómo recordarlas, qué devolver y cuánto cuesta cada camino. No necesitas saber programar. Necesitas orden y algo de aritmética.
+Este es el proyecto final del bloque. Has analizado la fuente, has adaptado a pantalla, escena, página dibujada, juego y sonido, has revisado derechos y has presentado una propuesta. Ahora diseñas un universo para varios medios a la vez y escribes el documento que permite que otras personas trabajen en él sin contradecirlo.
 
-El caso conductor es una aventura breve inventada, *El guía del paso*. La persona cruza un paso de montaña antes de la nevada acompañada por Nico, un guía que conoce el camino y que arrastra una deuda con un pueblo del otro lado. A lo largo del viaje decidirás si confías en él. Al final, la confianza cambia lo que él hace cuando el puente está roto.
+El ejemplo parte de *El cuaderno de las mareas*, novela inventada: en el pueblo de Puerto Cal, Nora Vidal regresa a vender la casa de su madre Ilse y un cuaderno de mareas muestra que su tío Teo falseó lo ocurrido la noche del naufragio en el que murió Dani, hermano de Bruno. Amparo era entonces la farera. Tú puedes usar ese modelo como referencia, pero el proyecto debe ser tuyo o partir de material que tengas derecho a usar.
 
-Vas a producir un archivo llamado `ramificacion.md` con un diagrama de tres decisiones, los estados que usan, las escenas que cambian, los finales posibles y un recorrido de prueba de cada camino. Puedes escribir a mano, con tarjetas, o usar una herramienta de ficción interactiva de texto si ya conoces alguna.
+Vas a producir `biblia-transmedia.md`, de 12 a 20 páginas, con mapa de medios y plan de derechos.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir estructuras lineal, de botella, ramificada y modular, y elegir según la historia y los recursos.
-2. Definir estados con nombres y valores claros y saber dónde se leen.
-3. Escribir opciones distintas en intención y comprensibles antes de elegir.
-4. Dar respuesta inmediata y consecuencia diferida a una decisión.
-5. Calcular cuántas escenas únicas exige un diagrama.
-6. Detectar falsas elecciones, callejones sin salida y estados imposibles.
-7. Probar todos los caminos y registrar los fallos.
+1. Formular la premisa y las reglas de un universo.
+2. Documentar personajes, cronología y tono de forma utilizable.
+3. Diseñar un mapa de medios donde cada pieza aporte algo propio.
+4. Definir qué es canon, quién decide y cómo se cambia.
+5. Redactar un plan de derechos con lo acordado y lo pendiente.
+6. Probar la biblia con una persona que no conoce el universo.
 
 ## Por qué importa
 
-Las historias interactivas aparecen en videojuegos, libros en que se salta de página, ficción de texto, material educativo, simulaciones de formación y recorridos de museo. En todas, la promesa es la misma: lo que haces importa. Cumplirla cuesta trabajo, y romperla se nota. Quien descubre que dos opciones opuestas llevan a la misma frase deja de tomarse en serio las siguientes.
-
-El oficio consiste en crear consecuencia percibida con un volumen de texto que alguien pueda escribir, probar y mantener. Eso es diseño, y también escritura.
+Cuando una historia crece a varios medios, crecen también las manos que la tocan. Sin un documento común, la farera se llama de dos maneras, el naufragio cambia de año y nadie sabe si la escena del cómic ocurrió o fue un sueño. Además, cada pieza puede implicar contratos distintos. La biblia es a la vez memoria, guía creativa y registro de acuerdos, y es la prueba de que tu universo puede sostener trabajo ajeno.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Estructura | Forma en que se abren y cierran caminos | Decide el coste |
-| Estado | Dato que recuerda lo elegido | Permite consecuencias lejanas |
-| Opción | Texto de lo que se puede hacer | Debe anunciar una intención |
-| Reacción | Respuesta inmediata | Confirma que se registró |
-| Consecuencia diferida | Cambio posterior | Produce sensación de peso |
-| Prueba de caminos | Recorrido exhaustivo | Evita contradicciones |
+| Reglas del mundo | Límites claros | Evitan soluciones arbitrarias |
+| Cronología | Hechos fechados | Impide contradicciones |
+| Mapa de medios | Aporte de cada pieza | Justifica que exista |
+| Canon | Jerarquía y decisión | Resuelve conflictos |
+| Derechos | Titularidad y usos | Permite producir y licenciar |
 
 ## La idea, paso a paso
 
-### Qué hace interactiva a una historia
+### Transmedia no es repetir
 
-**Definición en contexto.** Una **historia interactiva** es aquella cuyo recorrido o significado depende en parte de acciones de quien la experimenta. La **ramificación** es la división del relato en caminos. La **agencia** es la capacidad percibida de actuar con sentido y ver el resultado de esa actuación. Janet Murray describió la agencia en los medios digitales como el placer de realizar acciones significativas y ver sus consecuencias.
+El investigador Henry Jenkins describe la narración transmedia como aquella en que los elementos de una ficción se dispersan de forma sistemática por varios canales para crear una experiencia coordinada, donde idealmente cada medio hace su propia contribución. De esa idea se sigue una prueba práctica: si quitas una pieza y no se pierde nada, era una copia o un adorno. Adaptar la novela a película es adaptación; contar en un podcast lo que declararon los vecinos la semana del naufragio amplía el universo.
 
-Observa que la agencia es percibida. Puede haber muchas ramas y poca agencia, si la persona elige a ciegas y no entiende por qué pasó lo que pasó. Y puede haber un solo final y mucha agencia, si el modo de llegar es distinto y el final significa otra cosa.
+![Comparación entre una pieza que repite la historia en otro medio y una que aporta algo que solo ella cuenta](../../../assets/diagramas/clases/45-20-3.svg)
 
-**Ejemplo.** En el paso, puedes compartir tu comida con Nico o guardarla. Ambos caminos cruzan el mismo desfiladero, pero en uno él te cuenta por qué debe dinero y en el otro no. Cuando el puente está roto, tú sabes o no sabes a qué le tiene miedo. **Contraejemplo.** Eliges «ir por la izquierda» o «ir por la derecha» sin ninguna pista, y uno te mata. Elegiste, pero no decidiste nada.
+La comparación ayuda a clasificar. La conclusión es que un universo puede contener las dos cosas, pero conviene saber cuál es cuál. Deja de valer como frontera rígida: una adaptación que añade un punto de vista hace también algo de expansión.
 
-### Qué es una buena elección
+### La premisa y las reglas
 
-Una elección funciona cuando la persona puede anticipar algo, aunque no todo, y le cuesta. Tres condiciones ayudan. Las opciones se distinguen por **intención**: ayudar, desconfiar, callar. Hay **información** suficiente para preferir. Y hay **precio** en cada lado: elegir una cosa implica renunciar a algo.
+La premisa dice de qué trata el universo, no solo una historia. «En un puerto que vive de la marea, lo que una comunidad decide contar sobre una noche pesa sobre tres generaciones». Las reglas fijan lo posible: no hay elementos sobrenaturales; las mareas son regulares y previsibles, el temporal no; nadie escucha una grabación de Ilse que no se haya presentado antes; el cuaderno no contiene confesiones largas, solo anotaciones. Tres a siete reglas claras bastan. Una regla útil es la que alguien podría romper por comodidad.
 
-Compara. «Sí / Claro / Por supuesto» son la misma opción. «Le das la mitad de tu pan / Lo guardas para el paso alto / Le preguntas cuándo comió» son tres maneras de ser. La tercera además no resuelve el dilema: lo aplaza, y eso también se puede registrar.
+### Personajes
 
-El texto de la opción es una promesa. Si dice «Bromeas sobre la deuda» y al elegirlo tu personaje insulta a Nico, la persona sentirá que la engañaste. Escribe la opción de modo que anuncie el tono de lo que vendrá.
+Para cada personaje central: nombre, año de nacimiento, qué quiere, qué oculta, cómo habla, qué relaciones tiene, qué le ocurre y qué no puede saber en cada momento. Esta última columna es la que más errores evita. Si Bruno no conoce el cuaderno hasta cierto día, ninguna pieza situada antes puede hacerle aludir a él. Añade dos líneas de voz como muestra, escritas por ti.
 
-Cuidado con la trampa de la opción obviamente correcta. Si una es bondadosa y gratis y la otra cruel y sin beneficio, casi nadie dudará. Haz que la desconfianza tenga razones: Nico miente en una cosa pequeña al comienzo.
+### La cronología
 
-### Antes de ramificar: qué pregunta sostiene la historia
+Ordena los hechos con fecha, aunque las historias los cuenten en otro orden. Distingue lo que ocurrió, lo que cada personaje cree que ocurrió y lo que el público sabrá y cuándo. En el caso: la noche del 12 de octubre, veinte años antes, Ilse anota la salida de Teo y un aviso; la versión familiar dice que no hubo aviso; el regreso de Nora dura una semana. Marca los hechos inamovibles y los que aún pueden decidirse.
 
-Una historia interactiva necesita una pregunta central igual que una lineal. Si no la tienes, las ramas se convierten en anécdotas paralelas: una con lobos, otra con un puente, otra con un mercader, y ninguna habla con las demás. En el paso, la pregunta es si se puede caminar con alguien sin saber qué debe. Cada elección, por distinta que parezca, trata de eso.
+### Lugares, objetos y tono
 
-La pregunta sirve de filtro. Cuando se te ocurra una rama atractiva, comprueba si responde o complica esa pregunta. Si no, guárdala para otra obra. Ahorra mucho trabajo y hace que los finales se entiendan como respuestas distintas a lo mismo, y no como lotería.
+Un plano sencillo del puerto, con distancias aproximadas, impide que alguien haga llegar caminando en dos minutos a quien vive en el faro. Los objetos recurrentes, como el cuaderno y la taza azul, tienen ficha: quién los tiene en cada fecha. El tono se define con ejemplos y límites: contención, humor seco, sin violencia explícita; qué se muestra y qué queda fuera de cuadro.
 
-Decide también qué no cambiará nunca. Que llegará la nevada, que el puente está roto, que Nico conoce el camino. Esos hechos fijos son las columnas sobre las que puedes variar todo lo demás sin reconstruir el mundo en cada rama. Dan además a la persona una experiencia compartida: dos personas que jugaron distinto pueden hablar del mismo puente.
+![Capas de una biblia transmedia: premisa y reglas, personajes y cronología, mapa de medios, canon y coherencia, y derechos](../../../assets/diagramas/clases/45-20-1.svg)
 
-### Estructuras
+Las capas ordenan el documento. La conclusión es que de arriba abajo se pasa de lo que se cuenta a cómo se administra. Deja de valer como índice obligatorio: un universo de juego pedirá además sistemas y reglas de interacción.
 
-La estructura **lineal** tiene un solo camino. No es interactiva en su recorrido, pero puede serlo en ritmo o en exploración. Es el punto de partida legítimo.
+### El mapa de medios
 
-La estructura **ramificada**, o en árbol, abre un camino por cada opción. Es la más intuitiva y la más cara. Con dos opciones en cada decisión y sin volver a juntar, tres decisiones sucesivas producen ocho finales y catorce escenas después de la primera: dos tras la primera decisión, cuatro tras la segunda, ocho tras la tercera. Con cinco decisiones son treinta y dos finales. La persona que juega una vez ve una sola línea y no sabe cuánto escribiste.
+Para cada pieza anota: medio, título provisional, momento en la cronología, punto de vista, qué aporta, qué no puede revelar, punto de entrada (si se entiende sola), extensión, estado y orden de publicación. Una novela central, un podcast de testimonios de la lonja años antes, un cómic sobre la juventud de Ilse y Amparo y un cortometraje de la última noche bastarían para un plan pequeño. Más piezas no hacen mejor un universo, y cada una tiene un coste de producción y de coherencia.
 
-La estructura de **botella**, a veces descrita como ramas que confluyen, abre caminos que vuelven a reunirse en escenas obligatorias. Se recuerda lo elegido mediante estados. El coste crece sumando y no multiplicando.
+Decide el orden de entrada. Si el cómic revela lo que la novela oculta hasta el final, publicarlo antes destruye el suspense. Escribe para cada pieza qué sabe el público que la conozca y qué no.
 
-La estructura **modular** compone la historia con piezas independientes que se activan según condiciones: encuentros que pueden ocurrir en varios órdenes, conversaciones que aparecen si se cumple algo. Da mucha flexibilidad y exige cuidar que ninguna pieza suponga otra que quizá no ocurrió.
+### Canon y coherencia
 
-![Comparación entre la estructura de botella, la ramificada y la modular según el contenido que exigen y lo que ofrecen](../../../assets/diagramas/clases/45-20-1.svg)
+El **canon** es lo que se considera cierto dentro del universo. Define niveles: por ejemplo, lo que está en la biblia y en las piezas publicadas; lo provisional, aún no publicado; y lo no canónico, como materiales promocionales lúdicos. Nombra una persona custodia del canon, con criterios para resolver choques: la pieza publicada prevalece sobre la nota, salvo corrección anunciada. Toda modificación lleva fecha y motivo.
 
-La figura compara las tres estructuras con elecciones por coste y ofrecimiento. La conclusión que sostiene es que la botella suele ser el primer diseño sensato para un proyecto pequeño. Deja de valer cuando el tema es precisamente la divergencia radical, o cuando las piezas son tan cortas que el árbol se puede escribir entero.
+![Ciclo de coherencia: proponer una pieza, contrastarla con la biblia, decidir, producir y actualizar la biblia](../../../assets/diagramas/clases/45-20-2.svg)
 
-Sam Kabo Ashwell y otras personas del mundo de la ficción interactiva han descrito varios patrones con nombres propios. No necesitas memorizarlos; observa que todos son modos de controlar cuánto se abre y cuándo se vuelve a cerrar.
+El ciclo muestra que la biblia se mantiene. La conclusión es que se consulta antes de producir y se actualiza después. Deja de valer si nadie tiene autoridad para decidir: entonces el ciclo se atasca en discusiones.
 
-### Estados y variables
+### El plan de derechos
 
-Un **estado** es un dato que la historia guarda. Puede ser una bandera de sí o no (`compartio_pan`), un número (`confianza` de 0 a 3) o un valor entre varios (`rumor: no / oido / confirmado`).
+Haz una tabla con cada obra y cada aportación: autoría, titularidad, qué usos se han autorizado, para qué territorios, por cuánto tiempo, con qué crédito y qué falta. Incluye texto, ilustraciones, música, voces, marcas y materiales de terceros. Recuerda que la ley española, por ejemplo, limita una cesión a las modalidades expresamente previstas y aplica reglas supletorias de plazo y territorio si no se dicen; otras leyes resuelven de otro modo. Separa lo que conservas, lo que licencias y lo que encargas. No es asesoría legal: los acuerdos deben revisarse con una persona profesional.
 
-Elige pocos y con nombres que describan lo que pasó o lo que alguien siente. Para cada estado escribe en una ficha: nombre, valores, dónde cambia, dónde se lee y qué se percibe. Si un estado nunca se lee, bórralo. Si se lee antes de poder cambiar, tienes un error.
+Prevé las aportaciones de colaboradores y del público. Si invitas a crear relatos de aficionados, di qué permites y qué no, y no te apropies de su obra sin un acuerdo claro.
 
-Los números invitan a la precisión falsa. Una confianza de 0 a 100 no te dará más matices si solo escribes dos versiones. Usa tantos valores como respuestas distintas vayas a escribir. Decide también si la persona ve el número: mostrarlo convierte la relación en un marcador y cambia la experiencia.
+### Escribir para quien no estuvo
 
-### Cómo y cuándo preguntar
+La biblia la leerá alguien que no oyó tus conversaciones. Usa frases afirmativas y fechadas, define los términos, evita «ya se entiende». Marca las preguntas abiertas como tales y di quién las resolverá. Pon al principio una página de orientación: qué es, qué se puede tocar, qué no y a quién preguntar.
 
-El momento de la elección importa tanto como las opciones. Si llega antes de que la persona conozca a Nico, decidirá por reflejo. Si llega después de una escena larga sin intervenir, se sentirá como un formulario. Una buena pauta es ofrecer una decisión cuando algo acaba de cambiar y hay dos cosas que la persona podría querer.
+### De dónde sale el material
 
-La frecuencia también cuenta. Opciones cada dos frases cansan y devalúan cada una. Largos tramos sin ninguna hacen olvidar que se puede actuar. Alterna decisiones pequeñas, que colorean el trato, con pocas decisiones mayores, y haz que las mayores se reconozcan: un silencio, una descripción más lenta, el guía que espera.
+No empiezas de cero. El núcleo dramático del bloque te da la premisa; el tratamiento, la cronología; la biblia de serie, las fichas; el mapa de decisiones del juego, los puntos donde el universo admite variantes; la ficha de dominio público o de derechos, la tabla legal; las tres piezas del simulador, pruebas de qué hace cada medio. Reúne todo en una carpeta y marca qué sigue siendo cierto. Verás que hay datos que cambiaste en alguna clase y no en otra, como la edad de un personaje o la duración de la venta. Resolver esas diferencias es la primera tarea de la biblia, y queda anotada en el historial.
 
-El límite de tiempo para elegir es un recurso fuerte, que crea urgencia y excluye a quien lee despacio o usa ayudas técnicas. Si lo usas, ofrece desactivarlo y haz que no elegir sea también un camino escrito, no un error.
+No pegues documentos enteros. La biblia resume y remite: lo que alguien necesita para crear está dentro, y el detalle que solo interesa a una pieza va en su anexo.
 
-### Registrar lo que no se elige
+### Extensión y estructura de las 12 a 20 páginas
 
-Callar, esperar y no volver son actos. En el paso, no preguntar por la deuda es distinto de haber dicho que no te importa, y conviene guardarlo de manera distinta si vas a escribir respuestas distintas. Cuando las juntes, asegúrate de que la frase posterior sirva a los dos: «nunca hablaron de ello» vale para ambos; «le dijiste que no te importaba» solo para uno.
+Un reparto orientativo para quince páginas: una de orientación, una de premisa y reglas, cuatro de personajes, dos de cronología, una de lugares y objetos, tres de mapa de medios y fichas de piezas, una de canon y cambios, una de derechos y una de anexos con muestras de voz. Ajusta según tu universo. La extensión no se rellena: si con once páginas está todo, falta probablemente la prueba, los ejemplos de tono o las preguntas abiertas, así que revisa antes de añadir texto.
 
-Guarda hechos antes que juicios. `compartio_pan` es un hecho que puede leerse de varios modos más adelante. `es_generoso` es un juicio que te ata. Con hechos, la misma memoria permite que un personaje agradezca y otro desconfíe.
+Pon un índice y títulos que permitan encontrar un dato en menos de un minuto. Nadie lee una biblia de principio a fin cada vez; se consulta.
 
-### Reacción y consecuencia
+### Una ficha completa de pieza
 
-![Cinco momentos de una elección con consecuencia: preparar, ofrecer, registrar, mostrar de inmediato y cobrar más tarde](../../../assets/diagramas/clases/45-20-2.svg)
+Para «Voces de la lonja» la ficha podría decir: podcast de ficción en cuatro episodios cortos; se sitúa en los meses posteriores al naufragio; la voz guía es una periodista local inventada que graba a vecinos; aporta cómo una frase repetida en el bar se convierte en la versión de todos; no puede revelar que hubo aviso ni mencionar el cuaderno; se entiende sola porque tiene su pregunta, quién dijo primero que nadie podía saberlo; se publica después de la novela. Añade riesgos: las voces pueden confundirse, así que no más de tres por episodio; y el tema toca el duelo, así que se evita reconstruir la muerte.
 
-La figura muestra una elección en cinco momentos. Se ve que hay dos devoluciones, una inmediata y otra diferida. La conclusión es que sin la primera la persona duda de que se haya registrado, y sin la segunda la decisión parece cosmética. Deja de valer cuando la incertidumbre es el efecto buscado, como en decisiones cuyas consecuencias solo se entienden al final, aunque aun entonces conviene una señal mínima.
+Una ficha así permite que otra persona escriba el primer episodio. Si le faltara saber quién es la periodista o qué no puede decir, escribiría algo que habría que deshacer.
 
-La reacción inmediata puede ser pequeña: Nico parte el pan en dos y guarda su mitad. La consecuencia diferida usa el estado: dos horas después, cuando tú tienes hambre, él saca esa mitad. Esa reaparición es la que hace memorable la elección, y es exactamente la siembra y el pago que aprendiste.
+### Orden de publicación y puntos de entrada
 
-Haz que la persona pueda atribuir la consecuencia a su elección. Una frase como «Me acordé del pan» basta. No hace falta anunciar «tu decisión tuvo consecuencias».
+Dibuja una línea con las piezas en orden de salida y, debajo, en orden de la historia. Pregunta qué experiencia tiene quien empieza por cada una. Quien oiga primero el podcast sospechará de la versión familiar antes de abrir la novela; ¿eso arruina o enriquece? Si arruina, cambia el orden o el contenido. Indica cuál es la puerta principal y señala en cada pieza, con discreción, dónde seguir, sin obligar a nadie a consumirlo todo para entender.
 
-### Falsas elecciones
+### Participación del público
 
-Una **falsa elección** parece cambiar algo y no lo hace. Es un recurso legítimo cuando lo que varía es cómo te expresas y eso tiene valor, o cuando la historia trata de que no hay salida. Es un problema cuando la persona creyó estar decidiendo y lo descubre.
+Algunos universos invitan a participar: cartas, mapas, relatos de aficionados. Define qué es juego y qué es canon. Si pides que envíen recuerdos, informa de qué harás con ellos, pide consentimiento, no recojas datos que no necesites y no uses historias reales de personas en la ficción sin permiso claro. Los menores requieren un cuidado adicional según la ley aplicable. Una invitación abierta sin reglas produce conflictos cuando una aportación se parece a algo que ya planeabas.
 
-![Matriz de cuatro casos según si la elección cambia lo que ocurre y si cambia lo que significa](../../../assets/diagramas/clases/45-20-3.svg)
+### Gobernanza cuando hay varios creadores
 
-La figura cruza si cambian los hechos y si cambia el sentido. La conclusión es que las elecciones que cambian solo el sentido son las más rentables: mismo puente, misma caída de nieve, otra relación. Deja de valer si la persona espera explícitamente rutas distintas, como en una aventura de exploración.
+Con dos o más autorías, escribe quién aprueba qué, plazos para responder, cómo se resuelven desacuerdos y qué ocurre si alguien abandona el proyecto. Define si la custodia del canon tiene veto o solo señala choques. Acordar esto antes de que haya dinero o fama es mucho más fácil que después. No sustituye un contrato, pero ordena la conversación que lo preparará.
 
-### Sembrar para que la elección se entienda
+### La prueba con una persona ajena
 
-La persona no puede elegir bien sobre lo que no sabe. Antes de la decisión del refugio, el camino ya debió mostrar tres indicios: Nico rehúsa pasar por la aldea de abajo, mira dos veces una carta y cambia de tema cuando nombras el dinero. Ninguno explica nada. Juntos hacen que preguntarle sea una opción con sentido y que callar también lo sea.
+Entrega la biblia a alguien que no conozca el universo y pídele una pieza muy corta, por ejemplo una escena de una página situada en una fecha concreta. No expliques nada. Anota sus preguntas y lee su texto buscando contradicciones, datos inventados y cosas que no habrías permitido. Clasifica cada fallo: faltaba el dato, el dato estaba pero no se encontraba, o estaba mal redactado. Cada clase se corrige de forma distinta: añadir, reorganizar o reescribir. Incluye en la biblia un anexo breve con la prueba, la fecha y los cambios.
 
-Los indicios deben aparecer en caminos obligados. Si uno vive en una rama opcional, hay personas que llegarán a la decisión sin él. En la botella esto es sencillo: se ponen en las escenas comunes, y las ramas solo añaden matices.
+### Preguntas abiertas y lo que no se decide
 
-Después de la decisión, evita que el mundo dé una lección inmediata. Si al desconfiar Nico resulta ser un estafador, la desconfianza fue la respuesta correcta y el juego premió una adivinanza. Es más rico que ambas posturas tengan algo de razón y que los finales digan qué cuesta cada una.
+Un universo vivo tiene huecos deliberados. Sepáralos de los olvidos. En una sección, lista las preguntas abiertas con su estado: por ejemplo, «qué oyó exactamente Teo por la radio: se decidirá si hay una pieza sobre él». Así un colaborador no lo inventa por su cuenta. También puedes declarar zonas cerradas, que nadie resolverá, como lo que ocurrió en la barca, para preservar la incertidumbre que sostiene el tema.
 
-### El coste
+### Mantener la biblia utilizable
 
-Antes de escribir, cuenta. Lista cada escena y cuántas versiones tiene. Una botella con tres decisiones, cada una con reacción de dos versiones y un final de dos versiones, puede exigir entre diez y quince piezas cortas. El árbol completo de tres decisiones pide catorce escenas después de la inicial, cada una escrita de principio a fin, y cuatro decisiones piden treinta.
+Fija un calendario de revisión, por ejemplo antes de encargar cada pieza. Usa un solo archivo maestro, con versiones fechadas y un registro de cambios corto. Cuando una pieza publicada contradiga la biblia, decide si se corrige la biblia, se explica dentro de la historia o se reconoce como error. Las explicaciones forzadas suelen notarse; a veces lo mejor es admitirlo y seguir.
 
-Ese número tiene además un multiplicador: pruebas. Los caminos a recorrer son las combinaciones de estados, no las escenas. Tres estados de dos valores dan ocho combinaciones; con un cuarto, dieciséis. Cada estado que añades duplica lo que hay que verificar aunque casi no escribas texto nuevo.
+### Los personajes como motor de nuevas piezas
 
-Para reducirlo, haz que las escenas finales se compongan por piezas: un párrafo sobre el puente según la confianza, otro sobre el pueblo según la deuda. Cuida las costuras, porque dos párrafos correctos por separado pueden contradecirse juntos.
+Antes de cerrar las fichas, escribe para cada personaje una pregunta que aún no tenga respuesta en la historia central. De Amparo: por qué dejó el faro. De Bruno: qué le contaron de niño. Esas preguntas son semillas de piezas futuras y muestran a quien financia o edita que hay materia sin necesidad de prometer una saga.
 
-### Puntos sin retorno y errores de lógica
+### La página de orientación
 
-Hay fallos propios de este trabajo. Un **callejón sin salida** involuntario: la persona no puede avanzar porque le falta algo que ya no puede obtener. Un **estado imposible**: una línea exige que se haya hablado y no hablado. Un **bucle** sin salida: se vuelve a una escena que no ha cambiado. Una **referencia prematura**: se menciona lo que todavía no ocurrió en ese camino.
+Es la primera que se lee y a veces la única. Di en pocas líneas qué es el universo, a quién va dirigida la biblia, qué versión es, qué piezas existen ya y cuáles están solo planeadas, quién la custodia y cómo se pide un cambio. Añade una lista de tres cosas que nunca deben ocurrir. Con eso, una guionista que llega con un día de margen sabe por dónde empezar y qué no puede romper. Si la página de orientación necesita dos, probablemente mezcla información de otras secciones.
 
-Se encuentran recorriendo. Haz una tabla con todas las combinaciones y sigue cada una leyendo en voz alta. Anota dónde algo suena raro. Si usas una herramienta, sus comprobaciones ayudan, pero no juzgan si una frase tiene sentido.
+### Lo que sabe el público
 
-### Voz y memoria de la persona
+Además de lo que sabe cada personaje, conviene seguir lo que sabe el público según las piezas que haya visto. Una tabla con las revelaciones en filas y las piezas en columnas muestra quién descubre qué y cuándo. Permite evitar que una pieza secundaria regale el clímax de la principal y detectar revelaciones que se repiten sin efecto. Para el caso, la existencia del aviso es la revelación mayor: solo la novela puede confirmarla, y el resto puede sugerir dudas sin resolverlas. Si decides que otra pieza la confirme, hazlo a propósito y anota para quién queda diseñada.
 
-Quien lee olvida. Si la consecuencia llega una hora después, recuerda el hecho en una línea. Si el diseño permite guardar y volver días más tarde, un resumen breve al regresar evita que las elecciones se vuelvan opacas.
+### Lugares con consecuencias
 
-Permite también no saber. Que Nico reaccione de un modo que no se entiende hasta después está bien si la explicación llega. La curiosidad es distinta de la arbitrariedad.
+Una ficha de lugar útil dice qué se oye, qué se ve desde allí y cuánto se tarda en llegar a los demás. El faro permite ver la bocana pero no oír lo que se dice en el muelle; la lonja reúne gente al amanecer; desde el trastero de la casa se oye llegar un coche. Esos datos físicos gobiernan lo que un testigo puede haber percibido y protegen la trama de soluciones cómodas. Un plano dibujado a mano, fotografiado e incluido como anexo, basta.
 
-### Rehacer, guardar y volver atrás
+### Muestras de voz y de estilo
 
-En muchos medios la persona puede deshacer. En un libro basta con poner el dedo en la página anterior; en un juego, cargar una partida. Eso cambia la experiencia: si se puede probar todo, el precio de elegir se diluye. No es un defecto, pero conviene diseñar sabiendo que ocurrirá.
+Incluye para cada medio una muestra breve escrita por ti: unas líneas de prosa, una réplica de guion, dos viñetas descritas, un fragmento de audio con sus efectos. La muestra comunica el tono mejor que cualquier lista de adjetivos y sirve de referencia para revisar entregas. Añade también un ejemplo de lo que no se quiere, redactado por ti, como un monólogo que confiese todo, para que el límite sea visible.
 
-Tienes tres posturas. Permitir volver libremente y hacer que la segunda lectura descubra cosas nuevas, como un indicio que solo se entiende conociendo el final. Limitar el retorno a puntos concretos, que se anuncian. O hacer irreversible una sola decisión central y decirlo antes. La irreversibilidad sin aviso suele sentirse como trampa.
+### Qué guardar fuera de la biblia
 
-La segunda lectura es una oportunidad de escritura. Una frase de Nico en el desfiladero, «los puentes aguantan menos de lo que parece», es un comentario cualquiera la primera vez y una confesión la segunda. Ese tipo de doble sentido premia al que vuelve sin exigir ramas nuevas.
+Contratos firmados, datos de contacto, cifras y asuntos personales van en carpetas aparte con acceso restringido. La biblia circula entre colaboradores y puede salir del equipo; el plan de derechos que incluye es un resumen de estado, sin información sensible. Decide quién puede recibir cada versión y marca el documento como confidencial si corresponde, sabiendo que la marca no sustituye un acuerdo.
 
-### Cuánto saber del sistema
+### Escala realista del plan
 
-Decide qué se muestra de la maquinaria. Puedes mostrar un medidor de confianza, con lo que la relación se vuelve algo que optimizar. Puedes mostrar avisos como «Nico recordará esto», que confirman el registro y también anuncian cuáles decisiones importan, de modo que las otras pierden peso. O puedes no mostrar nada y confiar en que las reacciones hablen.
+Un mapa con doce piezas impresiona y rara vez se produce. Marca una pieza central, una o dos que podrías hacer con tus recursos y las demás como posibilidades. Para cada una di qué hace falta, qué personas y qué permiso. El proyecto gana credibilidad cuando muestra que puede existir por etapas y que se sostiene si las etapas posteriores no llegan.
 
-No hay una respuesta correcta. Pregunta qué quieres que la persona haga: calcular o convivir. En una simulación de entrenamiento, donde se busca que alguien aprenda de sus decisiones, mostrar el efecto y explicarlo al final puede ser lo honrado. En una historia sobre la confianza, verla como número la destruye.
+### La cronología como tabla
 
-### Lo modular en la práctica
+Usa columnas para fecha, hecho, quién lo presencia, quién lo cree distinto y en qué pieza aparece. Las fechas inventadas deben ser coherentes entre sí: si Nora tiene 34 años en la semana de la venta y el naufragio fue veinte años antes, tenía 14, y cualquier recuerdo de esa noche debe ser propio de una adolescente. Ese cálculo sencillo revela errores que ninguna relectura de la prosa mostraba. Cuando una fecha no está decidida, escríbela como rango y explica qué la condiciona.
 
-Si eliges una estructura modular, cada pieza necesita una ficha propia con la condición para aparecer, los estados que lee, los que modifica y si puede repetirse. Escribe una pieza de respaldo para cuando ninguna cumpla sus condiciones, o la persona verá un vacío. Ordena las piezas por prioridad: si varias pueden activarse, cuál gana.
+### Adaptaciones futuras y licencias
 
-La ventaja es que puedes añadir una escena sin tocar las demás. El riesgo es que nadie ha leído nunca todas las secuencias posibles. Revisa que cada pieza se sostenga sola, que no dé por hecho un encuentro que no está en su condición y que la suma conserve una curva, es decir, que las piezas tardías solo aparezcan tarde. Un contador de etapa sencillo suele bastar.
+Si una empresa quisiera adaptar una pieza, la biblia ayuda a explicar qué se licencia y qué se reserva. Separa en la tabla de derechos el universo, cada obra concreta y los elementos como nombres o diseños, porque se pueden tratar de manera distinta según la ley y el contrato. Indica también qué aportaciones de colaboradores podrían quedar atadas a su autoría y requerir un nuevo acuerdo para otro medio. Saberlo antes de la primera conversación evita prometer lo que no puedes entregar.
 
-### Cuando las elecciones tratan de temas delicados
+### Conectar con el portafolio
 
-Ofrecer a alguien la opción de hacer daño, denunciar, mentir o abandonar es pedirle que actúe, no solo que mire. Eso intensifica. Decide qué quieres que se entienda y evita premiar la crueldad por descuido. Si la historia trata violencia, autolesión u otros temas que pueden afectar, avisa antes y ofrece salida.
+Cuando la termines, prepara una versión de muestra de dos o tres páginas, sin contratos ni datos sensibles, con la premisa, el mapa de medios y una ficha de pieza. Explica tu función y el origen de cada material. Es una pieza de portafolio que enseña planificación y criterio, y puede acompañar un pitch sin entregar la biblia completa.
 
-### Coherencia de los personajes a través de las ramas
+### Para qué sirve cada pieza
 
-Un riesgo frecuente es que un personaje sea una persona distinta en cada camino: generoso cuando confías, mezquino cuando no. Eso convierte tus elecciones en interruptores de carácter. Es más creíble que Nico siga siendo el mismo y que cambie lo que se atreve a mostrar. En el camino de desconfianza sigue preocupado por la mujer a quien debe; simplemente no la nombra.
+Antes de aceptar una pieza en el mapa, completa la frase «existe porque permite…». Una respuesta como «llegar a más gente» describe una esperanza de mercado, no una aportación narrativa; puede ser razón para una adaptación, y conviene llamarla así. Una aportación narrativa se parece a «oír cómo cambia un relato al pasar de boca en boca», algo que el podcast hace mejor que la novela. Si no consigues completar la frase sin recurrir a la difusión, la pieza puede esperar. Ese filtro suele reducir el mapa a la mitad y mejora lo que queda.
 
-Escribe una hoja con lo que es verdad de él en todos los caminos: su deuda, su miedo al hielo, su costumbre de contar los pasos en voz baja. Las ramas revelan u ocultan esas verdades, pero no las inventan. Al revisar, lee solo sus líneas en cada combinación y pregunta si suenan a la misma persona.
+### Describir las relaciones, no solo las fichas
 
-Lo mismo vale para el mundo. Si en una rama el pueblo está habitado y en otra abandonado, más vale que haya una causa que la persona haya podido provocar. De lo contrario parecerá que hay dos mundos y la elección no cambió la historia, sino el escenario.
+Las historias nacen entre personajes. Añade una tabla de relaciones con cuatro columnas: quiénes, qué se deben, qué callan y cuándo cambia. Entre Nora y Teo hay crianza, dependencia económica y una mentira; entre Nora y Bruno, una infancia interrumpida; entre Teo y Amparo, una noche que ninguno quiere nombrar. Con esa tabla, un colaborador puede escribir una escena nueva que respete los vínculos sin que le dictes la trama. Cuando una pieza transforma una relación, la tabla se actualiza con la fecha en la historia, para que las piezas anteriores a ese momento no la adelanten.
 
-### Escribir las escenas
+### El lenguaje del universo
 
-Cada pieza debe leerse bien viniendo de cualquiera de sus entradas. Empieza por lo que es común y añade lo que varía en párrafos separados. No abuses de frases que se arman con variables dentro («Nico está `[animo]`»), que producen errores de concordancia y suenan a formulario.
+Si el mundo tiene palabras propias, apodos o formas de hablar, recógelas con su uso: quién las dice, a quién y qué significan. «Mirar la bocana» como forma local de esperar a alguien es un ejemplo inventado que podría aparecer en el cómic y en el podcast. No inventes un léxico extenso: tres o cuatro expresiones bien usadas dan unidad y cuarenta convierten la lectura en tarea. Anota también cómo se traducirían o qué función cumplen, para quien adapte a otra lengua.
 
-Escribe las opciones en la misma persona y tiempo verbal. Mantén su longitud pareja para que ninguna destaque por forma. Y conserva la intención de los personajes: que Nico confíe no lo convierte en otra persona.
+### Qué hacer con las contradicciones deliberadas
 
-### De la prosa al diagrama y de vuelta
+Un universo sobre versiones puede necesitar testimonios que no coinciden. Eso no es un fallo si está previsto. Distingue en la biblia entre el hecho establecido y la versión de cada testigo, y marca quién miente, quién se equivoca y quién recuerda mal. Sin esa distinción, un colaborador intentará arreglar la diferencia o añadirá otra al azar. Con ella, puede usar la discrepancia como materia de la historia.
 
-Trabaja en dos direcciones. Primero escribe de corrido una versión lineal de la historia, la que te parece mejor; después marca en ella los tres momentos en que la persona podría querer otra cosa y abre allí las ramas. Este orden asegura que exista un relato sólido antes de dividirlo. Luego, con el diagrama hecho, vuelve a la prosa y lee cada camino completo: el diagrama muestra la lógica, pero solo la lectura muestra si la voz se sostiene.
+### Cómo se sabe que el proyecto está terminado
+
+Terminar una biblia no es agotar el universo, sino alcanzar un punto en que otra persona puede trabajar con ella. Tres señales lo indican. La primera, que quien hizo la prueba produjo su escena con pocas preguntas y ninguna sobre datos esenciales. La segunda, que puedes encontrar cualquier fecha, nombre o permiso en menos de un minuto. La tercera, que las dudas que quedan están escritas como tales, con quién las resolverá. Si falta alguna, el trabajo pendiente está claro. Si las tres se cumplen, cierra la versión, ponle número y fecha y deja de retocar: las mejoras siguientes vendrán de las piezas que se produzcan con ella.
+
+### Medir el esfuerzo de mantenimiento
+
+Cada pieza añadida obliga a revisar datos, permisos y revelaciones, y ese trabajo recae en alguien. Antes de ampliar el mapa, estima cuántas horas de custodia exigirá: leer borradores, responder preguntas, actualizar tablas. Si esa persona eres tú y además escribes, el tiempo se descuenta de la escritura. Puede convenir un universo más pequeño y bien cuidado que uno amplio donde las contradicciones se acumulan sin que nadie las vea. Anótalo en el plan junto a cada pieza, con la palabra «estimado» y sin convertirlo en promesa.
+
+### Entregar y explicar
+
+Cuando entregues la biblia, acompáñala de una nota breve que diga qué versión es, qué esperas de quien la recibe y para cuándo. Indica qué partes puede discutir y cuáles están acordadas con terceros y no se pueden mover. Pide que las observaciones lleguen referidas a una sección concreta, para poder responderlas y registrar el cambio. Una entrega sin esa nota suele producir comentarios generales sobre si gusta el universo, que rara vez mejoran el documento.
 
 ## Ejemplo guiado
 
-Todo lo que sigue es ficticio.
+Fragmento de la biblia del caso.
 
-### Primer diagrama
+**Premisa.** En Puerto Cal, una versión compartida de un naufragio sostiene a una familia y deja sola a otra, hasta que una anotación la contradice.
 
-Tres decisiones: compartir pan o no; preguntar por la deuda o no; seguir o descansar. Cada una abre dos caminos separados. Total: ocho finales, con su propio puente, clima y diálogo. Al calcular se ve que la persona verá una octava parte y que hay que escribir catorce escenas completas.
+**Reglas.** Sin hechos sobrenaturales. El cuaderno solo tiene anotaciones breves. La verdad completa no se conoce por una sola fuente: cada testigo vio una parte.
 
-### Segundo diagrama
+**Ficha parcial.**
 
-Se convierte en botella con tres estados:
+| Personaje | Quiere | Sabe al empezar la semana | No sabe |
+| --- | --- | --- | --- |
+| Nora | Vender e irse | La versión familiar | Que hubo un aviso |
+| Teo | Que se firme pronto | Que recibió un aviso | Que Ilse lo anotó |
+| Bruno | Una placa exacta | Cuentas del temporal | El cuaderno |
+| Amparo | Que se diga bien | Qué señaló desde el faro | Qué oyó Teo |
 
-- `pan: compartido / guardado`
-- `deuda: ignorada / preguntada`
-- `ritmo: rapido / con_pausa`
+**Mapa parcial.**
 
-Escenas obligatorias: salida, desfiladero, refugio, puente. Cada decisión está antes de una de ellas y la reacción ocurre en la misma escena.
+| Pieza | Momento | Aporta | No puede revelar |
+| --- | --- | --- | --- |
+| Novela | Semana de venta | La elección de Nora | No aplica: es el centro |
+| Podcast «Voces de la lonja» | Meses después del naufragio | Cómo se fijó la versión | Que Teo recibió el aviso |
+| Cómic «Las dos del faro» | Juventud de Ilse y Amparo | Por qué Ilse anotaba | El contenido del 12 de octubre |
+| Corto «Nueve y cuarenta» | La noche | Lo que vio Amparo | Lo que pasó en la barca |
 
-| Escena | Cambia según | Qué se percibe |
-| --- | --- | --- |
-| Desfiladero | pan | Nico camina delante o a tu lado |
-| Refugio | pan, deuda | Cuenta o no lo que debe; ofrece su mitad |
-| Puente | deuda, ritmo | Hay luz o no; conoces o no el nombre de quien espera |
-| Final | confianza calculada | Nico cruza primero con la cuerda o se vuelve |
+**Paso 1.** Cada pieza se entiende sola: tiene su conflicto y su final.
+**Paso 2.** Juntas añaden una mirada, sin que ninguna sea imprescindible para la novela.
+**Paso 3.** La columna de lo que no puede revelarse protege el centro.
+**Paso 4.** Prueba: se pide a una persona que escriba una escena del podcast. Escribe que un pescador nombra el cuaderno. La biblia no decía quién conocía su existencia en esa fecha; se añade: nadie salvo Ilse.
 
-La confianza no se guarda como cuarto dato: se calcula. Es alta si compartiste el pan y preguntaste por la deuda, o si preguntaste y descansaron juntos.
+**Fila de derechos.** «Cómic: guion de la autora; dibujo pendiente de encargo; antes de empezar se acordará por escrito titularidad, usos, territorios, plazo, pago y crédito».
 
-### Las opciones del refugio
+### Segundo ejemplo: resolver un choque
 
-> Le preguntas a quién le debe.
-> Le dices que las deudas ajenas no son asunto tuyo.
-> Avivas el fuego y esperas.
+El cómic sitúa a Amparo en el faro la noche del naufragio; el podcast, escrito por otra persona, la hace cenar en casa de Ilse. La custodia aplica el criterio: ninguna de las dos está publicada, así que prevalece la cronología de la biblia, que la coloca en el faro. El podcast se corrige: Ilse cuenta que Amparo llamó desde allí. El registro dice fecha, motivo y piezas afectadas, y añade a la cronología la llamada, que no estaba. Un choque bien resuelto deja la biblia más precisa. Si el podcast ya se hubiera publicado, habría que decidir entre corregir el cómic o explicar dos momentos distintos de la noche, comprobando que las horas lo permitan.
 
-La tercera no es evasiva: si antes compartiste el pan, él habla solo. Si lo guardaste, calla, y esa diferencia se nota.
+### Tercer ejemplo: una propuesta de colaborador
 
-### Dos finales
+Alguien propone un videojuego breve en el que se explora la casa de Ilse y se decide si leer el cuaderno. La custodia lo contrasta. Aporta agencia, que ninguna pieza da. Pero la opción de quemar el cuaderno produce un desenlace que contradice la novela. Hay tres salidas: limitar el juego a la tarde anterior al hallazgo, declarar sus finales como no canónicos o renunciar a esa opción. Se elige la segunda, se anota en los niveles de canon y se avisa en el propio juego con una línea discreta. El ejemplo muestra que la biblia no solo prohíbe: permite decir que sí con condiciones claras.
 
-*Confianza alta.* Nico ata la cuerda a su cintura y cruza el tablón primero. Desde el otro lado dice el nombre de la mujer a quien debe, y te pide que, si algo pasa, se lo digas tú.
+### Organizar las semanas
 
-*Confianza baja.* Nico señala un sendero largo por el fondo de la quebrada. Dice que es seguro y se despide. No sabes si es cierto. La nieve empieza.
+Si repartes el trabajo, dedica la primera semana a reunir el material de clases anteriores y resolver diferencias, la segunda a personajes y cronología, la tercera al mapa y los derechos y la cuarta a la prueba y las correcciones. Al cierre de cada semana guarda una versión y apunta en tres líneas qué quedó decidido. Ese diario evita reabrir discusiones y permite retomar el proyecto tras una interrupción sin releerlo entero. Si dispones de menos tiempo, reduce el número de piezas del mapa antes que la prueba con otra persona, porque sin ella no sabrás si la biblia funciona.
 
-El segundo final no castiga con muerte ni explica la culpa. Deja la duda, que es consecuencia de no haber querido saber.
-
-### El recorrido de prueba
-
-Ocho combinaciones. En la combinación `guardado, preguntada, rapido`, la escena del puente hace decir a Nico «como te conté en el refugio», pero en ese camino no contó nada: se cortó antes. Se sustituye la frase por una versión que depende de si habló. Ese fallo era invisible leyendo solo el camino que el autor imagina primero.
-
-### Caso 2: una rama que se come el proyecto
-
-Supón que a mitad de la escritura aparece una idea: si desconfías, puedes volver al pueblo de partida y vivir allí otra historia con la hermana de Nico. Es atractiva y ya llevas cuatro escenas.
-
-Haz las cuentas. La rama necesita sus propios estados, al menos un final y todas las comprobaciones cruzadas con los tres datos que ya existen. No comparte ninguna escena con el resto, así que no hay piezas reutilizables. Además responde a otra pregunta, la de si se puede abandonar un viaje, y no a la de caminar con alguien sin saber qué debe.
-
-La solución es convertirla en un final breve: si en el desfiladero decides volver, una escena corta muestra a la hermana preguntando si él cruzó. No contestas. Se termina allí. Conserva la posibilidad y le da peso, con una fracción del trabajo. La historia de la hermana se anota para otra obra.
-
-Esta clase de recorte es la más frecuente en proyectos interactivos y la más difícil, porque la rama que sobra suele ser la recién escrita. Decide el alcance antes, ponlo en el documento y revísalo cada vez que quieras añadir una decisión.
-
-### Una tabla de recorridos que se lee
-
-Para cada combinación escribe una línea con los valores de los estados, las variantes que se activan, el final y una columna de observaciones. Numera las combinaciones. Cuando cambies un texto, sabrás cuáles volver a recorrer. Si hay demasiadas para hacerlo a mano, es una señal de que el diseño excede tus recursos, o de que varios estados no se leen juntos y puedes separar sus pruebas.
-
-Añade una columna con lo que la persona probablemente cree que habría pasado al elegir otra cosa. Si en varias líneas la respuesta es «nada», hay elecciones que no se perciben.
+Conserva también las preguntas de la persona que probó la biblia, con la respuesta que diste, como anexo para quien llegue después.
 
 ## Práctica
 
-Reserva unas cinco horas.
+**Materiales.** El material de las clases anteriores del bloque, una hoja de cálculo o tablas en Markdown, `biblia-transmedia.md`.
 
-**Paso 1, núcleo (30 minutos).** Define la relación o el dilema central y el final que cambia según él.
+**Tiempo.** Doce a veinte horas, repartidas en varias semanas si puedes.
 
-**Paso 2, decisiones (40 minutos).** Tres decisiones con opciones de intenciones distintas y precio en cada una.
+1. (1 h) Página de orientación, premisa y reglas.
+2. (3 h) Fichas de personajes, lugares y objetos.
+3. (2 h) Cronología con hechos, creencias y revelaciones.
+4. (3 h) Mapa de medios y una ficha por pieza.
+5. (1 h) Canon, custodia y procedimiento de cambios.
+6. (2 h) Plan de derechos con pendientes.
+7. (2 h) Prueba con persona ajena y correcciones.
 
-**Paso 3, estados (30 minutos).** Ficha de cada estado: valores, dónde cambia, dónde se lee, qué se percibe.
-
-**Paso 4, diagrama (30 minutos).** Dibuja escenas como cajas y decisiones como flechas. Elige botella salvo que tengas una razón.
-
-**Paso 5, escritura (90 minutos).** Escribe las escenas con sus variantes, breves.
-
-**Paso 6, conteo y combinaciones (30 minutos).** Cuenta piezas y combinaciones y decide si el alcance es razonable.
-
-**Paso 7, prueba (50 minutos).** Recorre todas las combinaciones y pide a una persona que juegue una sin ayuda. Pregúntale qué cree que habría cambiado de haber elegido otra cosa.
-
-Entrega `ramificacion.md` con diagrama, estados, textos, tabla de recorridos y fallos corregidos.
-
-### Lectura del recorrido como lector
-
-Lee de corrido el camino que menos te gusta, sin saltar, como alguien que solo verá ese. Pregúntate si es una historia completa, con inicio, cambio y cierre. Un camino secundario que parece el resto de otro, con frases sueltas y un final apurado, revela que se escribió por obligación. Dale lo que le falta o quítalo: la persona no sabrá que era el secundario, solo que su historia fue pobre.
-
-### Ensayo en voz alta
-
-Juega una partida con alguien leyendo en voz alta las escenas y diciendo las opciones como si hablara el guía. Donde la persona tarde en contestar, mira si duda porque le importa o porque no entiende. Donde conteste antes de que termines, la elección era demasiado fácil. Anota ambas cosas junto al número de la combinación y úsalas para reescribir las opciones antes de tocar el diagrama. Esta lectura descubre además frases que se leen bien y suenan artificiales dichas.
+**Entregable.** `biblia-transmedia.md`, de 12 a 20 páginas, con índice, mapa de medios, plan de derechos e historial de versiones.
 
 ## Ejercicios
 
-### 1. Opciones con intención
+**1. Tres reglas.** Escribe tres reglas que alguien podría querer romper. *Criterio:* cada una tiene un ejemplo de lo que impide.
 
-Reescribe «aceptar / aceptar con dudas / decir que sí» como tres opciones distintas.
+**2. Quién sabe qué.** Rellena la columna de ignorancia para cuatro personajes en una fecha. *Criterio:* no hay contradicciones con la cronología. *Pista:* revisa quién estuvo en cada escena.
 
-**Criterio de aceptación:** cada una tiene un precio. **Pista:** piensa en qué se compromete con cada una.
+**3. Quitar una pieza.** Elimina una pieza del mapa y describe qué se pierde. *Criterio:* si no se pierde nada, se rediseña. *Solución comentada:* suele bastar con darle otro punto de vista o un tiempo distinto.
 
-### 2. Contar el árbol
+**4. Choque.** Inventa una contradicción entre dos piezas y resuélvela con tu procedimiento. *Criterio:* queda registrada con fecha y motivo.
 
-Calcula escenas y finales para cuatro decisiones binarias sin confluencia y propón una botella equivalente.
+**5. Derechos.** Completa una fila para una colaboración que aún no existe. *Criterio:* cada campo está acordado o marcado como pendiente.
 
-**Criterio de aceptación:** el cálculo es correcto y la botella conserva lo importante. **Solución comentada:** hay dieciséis finales y treinta escenas después de la inicial.
+### Una pieza de una página
 
-### 3. Pago diferido
+Usa tu propia biblia dos semanas después para escribir una escena situada en una fecha al azar de tu cronología, sin consultar tus notas previas. Marca cada vez que tuviste que inventar algo. Decide cuáles de esos inventos pasan a canon y actualiza la versión.
 
-Diseña una elección de la primera escena que reaparezca en la última con un objeto.
+### La tabla de revelaciones
 
-**Criterio de aceptación:** la persona puede atribuir el efecto a su elección.
+Haz la tabla de revelaciones por pieza de tu universo. Marca en rojo las que se regalan antes de tiempo y propón un cambio de orden o de contenido para cada una.
 
-### 4. Estado sin uso
+### Relaciones y secretos
 
-Revisa tus fichas y elimina o da función a cada estado que no se lea.
+Completa la tabla de relaciones para todos los personajes centrales. Elige una relación y escribe qué pieza del mapa podría hacerla cambiar y en qué fecha de la historia. Comprueba que ninguna pieza anterior a esa fecha use el cambio.
 
-**Criterio de aceptación:** ningún dato sin lectura ni lectura sin dato.
+### Un resumen de una página
 
-### 5. Falsa elección honrada
+Condensa la biblia en una sola página para alguien que solo dispone de cinco minutos. Elige premisa, tres reglas, cuatro personajes, el mapa en una línea por pieza y las dos restricciones de derechos más importantes. Compárala con la página de orientación: lo que hayas añadido por necesidad quizá deba estar también allí.
 
-Escribe una escena donde las opciones no cambien los hechos y aun así valga la pena elegir.
+### Explicar un no
 
-**Criterio de aceptación:** cada opción revela algo distinto de quien elige.
-
-### 6. Cazar fallos
-
-Intercambia tu diagrama con otra persona, o revisa uno tuyo una semana después, buscando callejones y referencias prematuras.
-
-**Criterio de aceptación:** se recorre cada combinación y se registra el resultado.
-
-Deja registrado al final de tu archivo lo que no probaste. Si una combinación quedó sin recorrer, escríbelo con su número. Quien continúe el trabajo, o tú dentro de un mes, sabrá dónde buscar el primer fallo sin suponer que todo está verificado.
-
-Cuando corrijas un fallo, vuelve a recorrer las combinaciones que comparten ese texto, no solo la que lo mostró. Una frase ajustada para un camino puede quedar rara en otro que también la usa.
-
-Anota junto a cada corrección la fecha y el número de combinación que la reveló, para saber qué volver a probar.
+Redacta la respuesta a una propuesta que contradice una regla central. *Criterio:* cita la regla, explica qué protege y ofrece una alternativa que la respete. Comprueba que el tono invite a seguir colaborando.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Las opciones dan igual | No hay efecto percibido | Añade reacción inmediata y un pago |
-| Nadie duda al elegir | Una opción es gratis y buena | Pon precio y razones en ambos lados |
-| El proyecto no se termina | Árbol sin confluencia | Pasa a botella y calcula antes |
-| Personajes que recuerdan lo no ocurrido | Referencias sin condición | Recorre cada combinación |
-| La persona se queda sin avanzar | Requisito que ya no puede cumplirse | Ofrece otro camino o impide perderlo |
-| La consecuencia parece castigo arbitrario | No había información para anticipar | Siembra indicios antes de la decisión |
+| Enciclopedia sin historia | Se describe todo | Prioriza lo que afecta a las piezas |
+| Piezas que repiten | Sin aporte definido | Cambia tiempo o mirada |
+| Fechas que no cuadran | Sin cronología única | Una tabla y una custodia |
+| Canon indefinido | Nadie decide | Nombra quién y con qué criterio |
+| Derechos al final | Se crea antes de acordar | Tabla desde el inicio |
+| Solo la entiende su autora | Sobreentendidos | Prueba con persona ajena |
 
-Los más graves son los dos últimos: atrapan y frustran. El más común es el primero, y suele venir de haber escrito las opciones antes de saber qué cambiarían.
+El error más frecuente es confundir volumen con utilidad: veinte páginas de historia antigua que ninguna pieza usará. El más caro es encargar creación sin acuerdo sobre su uso.
+
+### Revisión final antes de entregar
+
+Lee la biblia buscando tres cosas: afirmaciones sin fecha que dependan del tiempo, nombres escritos de dos maneras y permisos dados por supuestos. Una búsqueda en el archivo de cada nombre propio descubre variantes en segundos. Revisa también que el mapa de medios y la cronología usen las mismas fechas, y que el número de páginas cumpla lo pedido sin recurrir a márgenes o letras que dificulten la lectura.
+
+Si trabajas sola, finge que eres dos: escribe las preguntas que haría un colaborador recién llegado y respóndelas por escrito, sin apoyarte en lo que recuerdas.
+
+Releer pasado un tiempo, con ojos frescos, completa el control y permite ver huecos que la familiaridad ocultaba mientras escribías.
+
+Deja para el final la ortografía y el formato, cuando los datos ya no vayan a cambiar.
 
 ## Autoevaluación
 
-**1. ¿Más ramas significa más agencia?**
+**1. ¿Qué distingue ampliar de repetir?**
 
 <details><summary>Respuesta</summary>
 
-No. La agencia depende de que se entienda la elección y se perciba su efecto.
+Una ampliación aporta un tiempo, una mirada o un lugar que las demás piezas no dan.
 
 </details>
 
-**2. ¿Qué ventaja tiene la botella?**
+**2. ¿Qué es el canon?**
 
 <details><summary>Respuesta</summary>
 
-Las ramas confluyen y el coste crece sumando, mientras los estados conservan la memoria de lo elegido.
+Lo que se considera cierto dentro del universo según una jerarquía y una persona responsable.
 
 </details>
 
-**3. ¿Qué datos anotas de un estado?**
+**3. ¿Para qué sirve anotar lo que un personaje no sabe?**
 
 <details><summary>Respuesta</summary>
 
-Nombre, valores, dónde cambia, dónde se lee y qué se percibe.
+Para que ninguna pieza le haga usar información que aún no tiene.
 
 </details>
 
-**4. ¿Cuántos finales dan tres decisiones binarias sin confluencia?**
+**4. ¿Qué debe tener el mapa de medios?**
 
 <details><summary>Respuesta</summary>
 
-Ocho, con catorce escenas posteriores a la inicial.
+Momento, punto de vista, aporte, límites de revelación, entrada, extensión, estado y orden.
 
 </details>
 
-**5. ¿Cuándo es aceptable una falsa elección?**
+**5. ¿Qué incluye el plan de derechos?**
 
 <details><summary>Respuesta</summary>
 
-Cuando permite expresarse de modo significativo o cuando la ausencia de salida es el tema, sin engañar sobre sus efectos.
+Autoría, titularidad, usos, territorios, plazo, crédito y pendientes de cada aportación.
 
 </details>
 
-**6. ¿Para qué la reacción inmediata?**
+**6. ¿Cómo se comprueba que la biblia sirve?**
 
 <details><summary>Respuesta</summary>
 
-Para que se sepa que la elección se registró, antes de la consecuencia mayor.
+Pidiendo a una persona ajena que produzca una pieza breve y revisando dónde contradice o pregunta.
 
 </details>
 
-**7. ¿Qué es una referencia prematura?**
+**7. ¿Qué es un punto de entrada?**
 
 <details><summary>Respuesta</summary>
 
-Un texto que da por ocurrido algo que no pasó en ese camino. Se detecta recorriendo combinaciones.
-
-</details>
-
-**8. ¿Por qué calcular una variable en vez de guardarla?**
-
-<details><summary>Respuesta</summary>
-
-Porque evita incoherencias entre el dato derivado y los que lo originan y reduce lo que hay que verificar.
-
-</details>
-
-**9. ¿Qué pasa al añadir un estado binario más?**
-
-<details><summary>Respuesta</summary>
-
-Se duplican las combinaciones posibles que conviene probar, aunque se escriba poco texto nuevo.
-
-</details>
-
-**10. ¿Qué diferencia hay entre guardar hechos y guardar juicios?**
-
-<details><summary>Respuesta</summary>
-
-Un hecho, como haber compartido el pan, puede leerse de varias maneras más adelante y permite que distintos personajes reaccionen distinto. Un juicio, como ser generoso, fija una sola interpretación y limita lo que puedes escribir después. Cuando necesites un juicio, puedes calcularlo a partir de los hechos en el momento de usarlo, y así evitas que ambos se contradigan.
+Una pieza que se puede disfrutar sin conocer las demás.
 
 </details>
 
@@ -439,71 +391,67 @@ Un hecho, como haber compartido el pan, puede leerse de varias maneras más adel
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Ramificación | Branching | División del relato en caminos según elecciones |
-| Agencia | Agency | Capacidad percibida de actuar con sentido y ver resultados |
-| Estado | State | Dato guardado que condiciona lo que sigue |
-| Bandera | Flag | Estado de dos valores |
-| Botella | Branch and bottleneck | Estructura con ramas que confluyen en puntos obligatorios |
-| Modular | Storylet or modular | Piezas que se activan según condiciones |
-| Falsa elección | False choice | Opciones sin efecto real presentadas como distintas |
-| Callejón sin salida | Soft lock | Situación que impide avanzar sin que se quisiera |
-| Consecuencia diferida | Delayed consequence | Efecto que aparece mucho después de la elección |
-| Recorrido de prueba | Playthrough | Ejecución de un camino completo para verificarlo |
-
-Un último error es probar solo tú. Conoces la intención de cada opción y eliges como autor. Una persona ajena entiende las opciones de otra manera, y en esa diferencia están los fallos de redacción que ninguna tabla detecta: opciones que parecen iguales, indicios que nadie vio o finales que se leen como premio y castigo cuando querías otra cosa.
+| Biblia | series bible | Documento de referencia de un universo o serie |
+| Transmedia | transmedia storytelling | Relato repartido en medios que aportan cosas distintas |
+| Canon | canon | Conjunto de hechos considerados ciertos |
+| Continuidad | continuity | Coherencia de datos entre piezas |
+| Punto de entrada | entry point | Pieza comprensible sin las demás |
+| Licencia | licence | Permiso de uso sin transmitir la titularidad |
+| Cesión | assignment | Transmisión de derechos en los términos pactados |
+| Aficionados | fans | Público que puede crear a partir del universo |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es `ramificacion.md`: diagrama con tres decisiones, estados, textos, finales y tabla de recorridos.
+El artefacto es `biblia-transmedia.md`: biblia transmedia de 12 a 20 páginas con mapa de medios y plan de derechos.
 
-- Las opciones se distinguen por intención y precio.
-- Cada estado cambia y se lee.
-- Hay reacción inmediata y al menos un pago diferido.
-- Ninguna combinación contiene referencias imposibles.
-- El conteo de piezas está anotado.
+Lista de verificación:
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Ramas sin efecto, estados sin usar o caminos sin probar |
-| Suficiente | Diagrama coherente, tres decisiones con consecuencia y finales probados |
-| Sólido | Además, estructura acotada, pagos memorables y prueba externa que confirma la agencia percibida |
+- Página de orientación e índice.
+- Premisa y reglas.
+- Personajes con lo que saben y no.
+- Cronología única.
+- Mapa de medios con aporte por pieza.
+- Canon, custodia y cambios.
+- Plan de derechos con pendientes.
+- Prueba con persona ajena documentada.
+
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Utilidad | Requiere explicación oral | Permite producir una pieza | Permite producirla sin contradicciones ni dudas clave |
+| Medios | Copias | Aportes definidos | Aportes, orden y revelaciones pensados |
+| Derechos | Ausentes | Tabla con pendientes | Usos, plazos, créditos y siguiente paso |
 
 ## Límites
 
-No enseña a programar ni a usar una herramienta concreta, y no cubre sistemas generativos, simulaciones complejas ni diseño de juegos con economías. Las herramientas de ficción interactiva y sus funciones cambian; verifica su documentación vigente.
+No se diseña financiación, mercadotecnia ni sistemas de juego. Las categorías de canon y la forma de la biblia varían entre estudios, editoriales y países. El plan de derechos no sustituye contratos ni asesoría legal.
 
-Los derechos sobre obras interactivas, y sobre adaptaciones de libros o juegos, dependen de la ley aplicable y de los contratos; no es asesoría legal. En accesibilidad, las opciones deben poder elegirse con teclado y lector de pantalla, sin depender de rapidez, color o sonido, y con la posibilidad de revisar lo leído. Si usas inteligencia artificial para proponer variantes, revisa cada una contra los estados, porque tiende a inventar hechos no ocurridos, y declara su uso.
+No pongas datos personales reales ni modeles personajes sobre personas identificables sin valorar el daño y el permiso. Si usas inteligencia artificial, decláralo, verifica que no introduzca contradicciones ni material ajeno y no asumas que sus resultados tienen la misma protección que una obra humana, porque depende de la ley. Planifica accesibilidad por pieza: transcripción, subtítulos, descripción de imágenes.
 
-### ¿Cuántos finales debería tener?
+### ¿Cuánto detalle es suficiente?
 
-Los que puedas escribir bien y que digan cosas distintas. Dos finales cuidados valen más que ocho que se parecen.
-
-### ¿Sirve esto para un libro impreso?
-
-Sí. Las páginas reemplazan a los saltos y los estados son más difíciles de recordar, así que suelen resolverse con objetos anotados por el lector o con menos memoria.
+El que necesita la próxima persona para no inventar lo que ya está decidido. Lo demás puede esperar.
 
 ## Fuentes
 
-- Janet H. Murray, *Hamlet en la holocubierta*. Qué respalda: la noción de agencia en narrativa digital (sugerida, no consultada en esta versión).
-- Sam Kabo Ashwell, «Standard Patterns in Choice-Based Games». Qué respalda: la descripción de patrones de ramificación (sugerida, no consultada en esta versión).
-- Emily Short, escritos sobre ficción interactiva y narrativa basada en fragmentos. Qué respalda: las estructuras modulares y el diseño de elecciones (sugerida, no consultada en esta versión).
-- Marie-Laure Ryan, *Narrative as Virtual Reality*. Qué respalda: la reflexión sobre interactividad e inmersión (sugerida, no consultada en esta versión).
-- Espen Aarseth, *Cybertext*. Qué respalda: el estudio de textos cuyo recorrido exige trabajo del lector (sugerida, no consultada en esta versión).
-- Carolyn Handler Miller, *Digital Storytelling*. Qué respalda: la práctica de historias interactivas en distintos medios (sugerida, no consultada en esta versión).
+- Henry Jenkins, «Transmedia Storytelling 101» (https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html). Respalda: la dispersión coordinada entre medios y la contribución propia de cada uno. (oficial, consultada el 2026-12-26)
+- Henry Jenkins, *Convergence Culture*. Respalda: el papel del público y de los mundos narrativos. (sugerida, no consultada en esta versión)
+- Robert Pratten, *Getting Started in Transmedia Storytelling*. Respalda: planificación práctica de proyectos en varios medios. (sugerida, no consultada en esta versión)
+- Real Decreto Legislativo 1/1996, texto refundido de la Ley de Propiedad Intelectual de España (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930). Respalda: los límites de la cesión de derechos y sus reglas supletorias. (oficial, consultada el 2026-12-26)
+- U.S. Copyright Office, Circular 14 (https://www.copyright.gov/circs/circ14.pdf). Respalda: que preparar obras derivadas corresponde al titular o a quien este autorice, en ese país. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Continúa Diseño narrativo de videojuegos, del que toma los estados, y retoma la siembra y el pago vistos en el guion de cine. Se vincula con Producción transmedia: coordinación de medios, donde distintas piezas deben mantener coherencia.
+Este proyecto reúne «Transmedia: un universo, múltiples medios», «Libro a serie: biblia, piloto, episodios y temporadas», «Derechos audiovisuales y derivados» y «Pitch de adaptación, dossier, tratamiento y paquete».
 
-El siguiente paso es Reescrituras, notas de producción y desarrollo. Con textos para varios medios en la mano, aprenderás a recibir comentarios, separar problema y solución y ordenar versiones. La tabla de recorridos de `ramificacion.md` es ya un modo de revisar con método.
+Guarda la biblia para tu «Portafolio profesional del escritor». El paso siguiente es profundizar en la escritura para pantalla y escena, donde una de las piezas del mapa puede convertirse en guion completo.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.19](../../45/19/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.21 →](../../45/21/README.md)**
+**[← Clase 45.19](../../45/19/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.01 (otro bloque) →](../../46/01/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,365 +1,406 @@
 <div align="center">
 
-# 📗 Clase 36.15 — Marcas, títulos y nombres
+# 📗 Clase 36.15 — Costos y modelos de negocio
 
-**Bloque 36 · Propiedad intelectual y derechos · clase 15 de 22**
+**Bloque 36 · Audiolibro y oralidad · clase 15 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 36.14](../../36/14/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.16 →](../../36/16/README.md)**
+**[← Clase 36.14](../../36/14/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.16 →](../../36/16/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Traes de Derecho de autor: principios la idea de que se protege la expresión original y no los nombres cortos sueltos. De Derechos audiovisuales y derivados traes que una serie o un personaje pueden tener valor comercial más allá del libro. Ahora miras la herramienta específica para identificar productos y servicios: la marca, y sus parientes.
+De Derechos de audio y contratos con narradores traes las formas de pago. De Mercado y plataformas de audiolibros, los modelos de ingreso y la regla de anotar la fecha de cada condición. De tus sesiones de grabación y edición, algo muy valioso: el tiempo que de verdad te llevó cada minuto de audio.
 
-El caso conductor es ficticio. Javiera Salcedo quiere lanzar una colección de libros infantiles sobre el mar. La llama «Marea Curiosa», su personaje principal es una pulpa llamada Pipa y el primer título es «El mapa de la sal». Antes de encargar logo, imprimir y abrir redes, quiere saber si alguien usa ya esos nombres y qué puede hacer para que otros no usen los suyos.
+El caso es inventado. Teresa calcula que producir *Oficios del muelle* «serán unos pocos cientos» porque el audio dura cinco horas y «cinco horas de trabajo no es tanto». Cuando llegan la narración, las sesiones de repaso, la edición, la portada y las licencias, el total triplica la cifra y todavía no está contado su propio tiempo. Entonces alguien dice que «con vender doscientos se recupera», sin haber calculado cuánto llega por cada venta.
 
-Vas a producir `busqueda-titulo.md`: el registro de una búsqueda previa de un título y un nombre de colección, con las fuentes consultadas, los resultados, el riesgo estimado y la decisión.
+Tu producto es `presupuesto-y-retorno.md`: un presupuesto de producción y una proyección de retorno de un título, con los supuestos explícitos. Usa una hoja de cálculo.
 
-La protección de marcas y títulos depende de cada país y de la clase de productos o servicios. Nada de lo que sigue es asesoría legal; una solicitud o un conflicto se consultan con un especialista.
+Todas las cifras de dinero de esta clase son **hipotéticas** y en «unidades monetarias», para que nadie las tome por tarifas. Las reales las pides tú, en tu mercado y con su fecha.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir qué protege el derecho de autor y qué protege una marca respecto de títulos, nombres y personajes.
-2. Explicar por qué una marca se protege por territorio y por clase de productos o servicios.
-3. Reconocer qué signos son distintivos y cuáles son débiles por descriptivos o genéricos.
-4. Realizar y documentar una búsqueda previa razonable de un nombre.
-5. Estimar el riesgo de confusión con criterios explícitos.
-6. Diferenciar usar un nombre de registrarlo, y sus consecuencias.
-7. Decidir cuándo consultar a un profesional y qué preparar para ello.
+1. Estimar la duración terminada a partir del número de palabras.
+2. Convertir horas terminadas en horas de trabajo por tarea.
+3. Elaborar un presupuesto con costos directos, propios e imprevistos.
+4. Calcular el ingreso por unidad en distintos canales.
+5. Hallar el punto de equilibrio bajo varias formas de pago.
+6. Construir escenarios y analizar qué supuesto pesa más.
+7. Decidir producir, reducir, buscar apoyo o esperar, con razones.
 
 ## Por qué importa
 
-Cambiar de nombre antes de imprimir cuesta poco. Cambiarlo después, con libros en librerías, una web, redes y lectores que lo asocian, cuesta mucho y puede incluir retirar ejemplares. Una colección es una promesa de continuidad: si su nombre pertenece a otro, toda la promesa queda en riesgo.
+El audio es caro de una forma poco intuitiva: el producto se mide en horas de escucha, y cada una esconde varias de trabajo. Además, el dinero sale antes de entrar, a veces meses antes. Una editorial pequeña puede comprometer su caja en un título que tardará años en recuperarse o que no lo hará.
 
-El error contrario también cuesta: creer que registrar una marca impide que otros escriban sobre pulpos o mapas, o que un título queda «reservado» por publicarlo. Ese exceso de confianza lleva a acusar a otros sin base o a no revisar lo que ya existe.
+Un presupuesto no predice. Obliga a escribir lo que se supone, y así permite discutirlo. «Venderemos bastante» no se puede contradecir. «Suponemos ciento veinte ventas en dos años porque el impreso vendió seiscientas y estimamos que una de cada cinco personas querría el audio» sí: alguien puede decir que esa proporción no tiene fundamento, y tendrá razón en pedirlo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Título | Identifica una obra; su protección suele ser limitada | No bloquea por sí solo a terceros |
-| Marca | Identifica el origen de productos o servicios | Permite reaccionar ante usos confusos en sus clases |
-| Clase | Agrupación de productos y servicios | Define el alcance del derecho |
-| Territorialidad | El registro rige donde se concede | Un registro nacional no protege el extranjero |
-| Distintividad | Capacidad del signo de identificar | Un nombre descriptivo es débil |
-| Búsqueda | Revisión antes de adoptar | Evita gastar en un nombre ajeno |
+| Hora terminada | Unidad de producto | Base de tarifas y tiempos |
+| Proporción de trabajo | Horas de labor por hora de audio | Evita subestimar |
+| Ingreso por unidad | Lo que llega tras canal y reparto | Determina el retorno |
+| Punto de equilibrio | Ventas que cubren la inversión | Da una vara concreta |
+| Escenarios | Variar supuestos | Muestra la fragilidad |
+| Flujo de caja | Momento de pagos y cobros | Evita quedarse sin fondos |
 
 ## La idea, paso a paso
 
-### Qué hace una marca
+### De palabras a horas terminadas
 
-Una **marca** es un signo que permite distinguir los productos o servicios de un origen frente a los de otros. Puede ser una palabra, un logotipo, una combinación, y en algunos sistemas sonidos, colores o formas. Cuando ves un sello conocido en un lomo, supones que hay detrás una misma empresa con una calidad y un estilo.
+La **hora terminada** es una hora de audio final, editado y masterizado. Se estima dividiendo las palabras por el ritmo de narración y luego por sesenta. Con 45 000 palabras y un ritmo de 150 por minuto salen 300 minutos, cinco horas. Con 165, unas cuatro horas y media.
 
-De ahí salen sus límites. La marca no te da la propiedad de la palabra en todos los contextos. Te permite impedir que otro use un signo igual o parecido para productos o servicios relacionados de forma que el público se confunda. En Chile, el artículo 19 bis D de la Ley 19.039, en su texto refundido, atribuye a la marca el derecho exclusivo de usarla en el tráfico económico para distinguir los productos o servicios comprendidos en el registro. El artículo siguiente, el 19 bis E, establece que no permite prohibir el uso respecto de productos legítimamente comercializados con esa marca por el titular o con su consentimiento. Lee la norma vigente: esto es solo orientación.
+El ritmo debe venir de tu muestra. Recuerda que las notas integradas, las cifras leídas en palabras y los créditos añaden texto, y que un pasaje denso se lee más despacio.
 
-### Clases: una marca vale para algo
+**Ejemplo.** El manuscrito tenía 45 000 palabras. La versión adaptada, con notas integradas, 46 800. La muestra de Nadia dio 148 por minuto. Duración estimada: 316 minutos, unas cinco horas y cuarto.
 
-Los registros organizan productos y servicios en clases. La referencia internacional es la **Clasificación de Niza**, del acuerdo de 1957; la Organización Mundial de la Propiedad Intelectual indica en su página la versión NCL(13-2026) en vigor desde el 1 de enero de 2026 y anuncia versiones posteriores. Para el mundo del libro suelen ser relevantes la clase de productos de imprenta y la de servicios de edición y educación, además de otras según lo que hagas. La asignación concreta debe verificarse en el clasificador oficial vigente.
+### De horas terminadas a horas de trabajo
 
-La ley chilena dispone que cada marca se solicite para productos o servicios específicos y determinados, con indicación de las clases (artículo 23). Registrar «Marea Curiosa» para libros no la protege automáticamente para juguetes o ropa. Si prevés productos derivados, piensa en sus clases desde el principio, sin registrar lo que no vas a usar.
+Cada tarea consume un múltiplo de la duración final. Se citan proporciones como «varias horas de trabajo por cada hora de audio», pero cambian muchísimo según el texto, la persona, el equipo y la exigencia. No adoptes una ajena como dato.
 
-El **contraejemplo**: dos empresas pueden usar la misma palabra, una para libros y otra para herramientas de jardín, sin que el público se confunda. La coincidencia del texto no basta.
+Mide las tuyas. Si tu capítulo de diez minutos pidió cuarenta minutos de grabación, cincuenta de edición, veinte de masterización y verificación y quince de revisión, ya tienes proporciones de partida: 4, 5, 2 y 1,5. Un capítulo de prueba suele ser optimista o pesimista, así que añade margen y actualiza.
 
-### El territorio
+Las tareas habituales son: preparación y adaptación, investigación de pronunciaciones, narración, dirección, edición, revisión con texto, repasos, masterización, verificación, metadatos, portada, gestión y promoción. Las que hace la propia editorial también cuestan.
 
-La marca es territorial. Un registro en un país protege en ese país. Si tu libro se vende en varios, el nombre puede estar libre aquí y ocupado allá. El Sistema de Madrid, administrado por la OMPI, permite pedir protección en varios países con una sola solicitud internacional, pero cada oficina decide según sus reglas, y se requiere tener ya una solicitud o registro de base en un país miembro, además de nacionalidad, domicilio o establecimiento en un país miembro. No todo país forma parte del sistema: comprueba la lista vigente.
+![Cinco pasos encadenados: contar palabras, estimar horas terminadas, convertir en horas de trabajo, poner precio a cada tarea y sumar imprevistos](../../../assets/diagramas/clases/36-15-1.svg)
 
-Para un libro en español vendido en línea, esto importa porque los lectores de otros países pueden encontrarlo. Define desde qué mercados esperas ventas y busca en ellos, sin pretender cubrir todo el planeta.
+El flujo muestra que cada cifra sale de la anterior. Sostiene que un error en las palabras o en el ritmo se propaga a todo. Deja de valer para los costos que no dependen de la duración, como una portada, una licencia o una cuota de registro, que se suman aparte.
 
-### El tiempo
+### Costos directos, propios, fijos y variables
 
-Un registro no dura para siempre sin más. En Chile, el artículo 24 de la Ley 19.039 fija una duración de diez años desde la inscripción, renovable por periodos iguales, con un plazo de petición alrededor del vencimiento que la propia norma indica. En otros países los plazos varían; muchos adoptan diez años, pero no lo supongas. Pon en el calendario la fecha de renovación cuando registres.
+**Directos** son los que pagas por este proyecto: narración, estudio, edición a terceros, licencias, portada. **Propios** son las horas de tu equipo, que no generan una factura y sin embargo no son gratis: se valoran con un costo por hora para saber qué estás dejando de hacer.
 
-En algunos sistemas, una marca que no se usa puede perder protección. Si registras un nombre que nunca utilizas, no confíes en conservarlo indefinidamente.
+**Fijos** respecto de las ventas son los que pagas vendas o no: casi toda la producción. **Variables** cambian con cada venta: comisiones, porcentaje de quien narra, del autor, pasarelas de pago. Esta distinción es la que permite calcular el equilibrio.
 
-### Distintividad: no todos los nombres valen igual
+El equipo, como un micrófono, sirve para varios títulos. Puedes repartirlo entre los que esperas producir, declarando cuántos. Cargarlo entero al primero lo castiga; ignorarlo oculta un gasto.
 
-Un signo tiene más fuerza cuanto menos describe lo que vende. En una escala de menos a más: **genérico** (el nombre común del producto, como «libros», que nadie puede monopolizar para libros), **descriptivo** (dice una característica: «Cuentos del mar» para cuentos sobre el mar), **sugerente** (insinúa sin describir: «Marea Curiosa»), **arbitrario** (palabra real sin relación con el producto) y **de fantasía** (inventada). Los tres últimos suelen registrarse con menos dificultad y defenderse mejor, aunque cada oficina evalúa con sus criterios.
+### El margen de imprevistos
 
-La consecuencia editorial es que un título muy descriptivo comunica rápido y protege poco; un nombre inventado protege más y explica menos. No hay elección correcta: hay una decisión consciente. Para una colección que quiere identidad duradera, un nombre sugerente suele ser un buen punto medio.
+Habrá repasos, una sesión perdida, un archivo rechazado. Añade un porcentaje visible y justifica su tamaño según la incertidumbre: mayor en el primer proyecto, menor cuando ya tienes datos. No infles cada línea a escondidas, porque luego no sabrás dónde estaba el error.
 
-### Los títulos
+### El ingreso por unidad
 
-El título de un libro cumple dos trabajos: identificar la obra y atraer al lector. Muchas jurisdicciones no le dan protección como obra cuando es una frase corta y común. Algunas protegen títulos originales o notorios; otras, los títulos de publicaciones periódicas o de series pueden registrarse como marcas. En Chile y en otros países el derecho de autor contiene normas particulares sobre títulos que conviene revisar antes de afirmar nada; la clase Derecho de autor: principios te dio el punto de partida.
+No es el precio. Parte de lo que ve el oyente y resta impuestos incluidos en el precio, promociones, parte del canal y del distribuidor, hasta lo que recibe quien publica. De ahí, resta lo que debe a otros por cada venta: regalías del autor, porcentaje de quien narra.
 
-En la práctica, dos novelas pueden llamarse igual sin que haya infracción, sobre todo si el título es común. Pero que sea posible no quiere decir que sea sensato: un título idéntico al de un éxito reciente confunde a lectores, buscadores y libreros, y puede acercarse a la competencia desleal si busca aprovechar su fama. Además, afecta la descubribilidad, como viste en Metadatos, identificadores y descubribilidad: tu libro competirá con el otro en los resultados de búsqueda.
+**Ejemplo hipotético.** Precio 12. Tras impuestos, neto 10. El canal paga 40 %: 4. El autor recibe 25 % de lo que ingresa la editorial: 1. Queda 3 por venta. Si además quien narra cobra 30 % de lo ingresado, quedan 1,80.
 
-![Comparación entre derecho de autor, marca registrada y reglas de competencia desleal aplicadas a títulos y nombres](../../../assets/diagramas/clases/36-15-1.svg)
+En suscripciones el ingreso por escucha puede ser distinto y variable. Haz líneas separadas por canal y supón una mezcla: tanto por ciento de ventas directas, tanto de créditos, tanto de biblioteca.
 
-La comparación muestra que un nombre puede caer bajo tres lógicas distintas. Sostiene que «no está protegido por derecho de autor» no significa «libre de todo problema». Deja de valer como mapa completo: también existen nombres geográficos, denominaciones de origen, nombres de personas y normas de publicidad que pueden limitar un uso.
+### El punto de equilibrio
 
-### Nombres de personas, seudónimos y lugares
+El **punto de equilibrio** es el número de unidades con que lo ingresado cubre lo invertido: costo fijo dividido por el margen por unidad. Si el costo fijo es 1 500 y cada venta deja 3, se necesitan 500 ventas. Si deja 1,80, unas 834.
 
-Los nombres de personas merecen un cuidado propio. Usar el nombre de alguien real en un título o en una marca puede afectar su identidad, su imagen y su honra, además de los derechos de marca. Si la persona es conocida, el público puede creer que respalda el libro. Si es privada, puede sentirse expuesta. Volverás a esto en Derecho a la información, difamación y privacidad; por ahora, no registres ni titules con un nombre ajeno sin consentimiento o sin una razón legítima que hayas revisado.
+Luego pregunta en cuánto tiempo. Quinientas en un mes y quinientas en seis años no son el mismo proyecto. El dinero inmovilizado tiene un costo, y la plataforma, el precio y las reglas pueden cambiar antes.
 
-El **seudónimo** es distinto. Muchos autores publican con un nombre elegido, y ese nombre acumula reputación como una marca. El derecho de autor suele reconocer la obra bajo seudónimo, pero el seudónimo como signo comercial puede necesitar protección separada si tiene productos asociados. Antes de adoptarlo, búscalo igual que un título: un seudónimo que coincide con el de otra autora del mismo género confunde a lectores y libreros, y complica los perfiles de autor en las tiendas.
+### Tarifa fija frente a reparto
 
-Los **nombres de lugares** suelen ser descriptivos cuando indican procedencia: «Cuentos de Valparaíso» describe de dónde vienen los cuentos. Eso limita su protección como marca y, al mismo tiempo, permite que otros usen el lugar de forma legítima. Las denominaciones de origen y las indicaciones geográficas tienen reglas especiales que no trataremos aquí.
+Con **tarifa fija**, el costo inicial sube y cada venta deja más. Con **reparto**, baja la inversión y cada venta deja menos, durante el plazo pactado, aunque ya se haya superado lo que habría costado la tarifa.
 
-### Personajes y nombres de colección
+![Comparación del mismo proyecto pagado con tarifa fija, con reparto de regalías o con fórmula mixta, según inversión inicial y ganancia por venta](../../../assets/diagramas/clases/36-15-2.svg)
 
-Un personaje puede tener varias capas. Sus aventuras concretas y sus ilustraciones son obras. Su nombre y su figura, usados en productos, pueden registrarse como marca. Los derechos sobre su imagen dependen de quién la creó y en qué condiciones: si la ilustradora dibujó a Pipa por encargo, revisa lo visto en Obra, titularidad y obra por encargo antes de registrar nada, porque registrar un dibujo ajeno sin tener los derechos puede provocar conflictos.
+La comparación resume el intercambio. Lo que sostiene es que existe un volumen de ventas en el que ambas fórmulas cuestan lo mismo: por debajo conviene al productor repartir, por encima habría salido mejor pagar fijo. Deja de valer si olvidas que hay dos partes: lo que al productor le conviene en ventas bajas es justo cuando quien narra cobra casi nada por su trabajo.
 
-El nombre de colección es el caso más típico para una marca: identifica una serie de productos de un mismo origen. Una colección que dura años y cuyos libros comparten diseño acumula reputación, y la marca es la herramienta para protegerla.
+Para hallar ese volumen, divide el ahorro inicial del reparto entre lo que se entrega de más por venta. Si repartir ahorra 1 000 al inicio y cuesta 1,20 por venta, se igualan en unas 833 ventas. Haz el cálculo también desde el lado de quien narra: cuántas ventas necesita para cobrar lo que habría cobrado con tarifa, y enséñaselo. Ofrecer un reparto sin ese dato es pedir que apueste a ciegas.
 
-El **sello editorial** es otra cosa: la identidad del editor. Si publicas como autora independiente bajo un sello propio, ese nombre también puede revisarse como marca. No confundas el sello con el prefijo ISBN ni con el dominio web: son registros distintos.
+### Estimar la demanda
 
-### El momento de buscar
+Es lo más difícil y donde más se inventa. Apóyate en lo que tienes: ventas de otros formatos, lista de personas interesadas, resultados de títulos parecidos propios, respuestas a una preventa o a una muestra. Cada indicio con su debilidad: quien compró el impreso no necesariamente quiere el audio; quien dice que compraría, a menudo no compra.
 
-La búsqueda se hace en varias rondas, no una vez. La primera ronda ocurre cuando barajas ideas: es rápida y descarta lo obvio. La segunda, cuando hay dos o tres finalistas: es la documentada, con bases oficiales. La tercera, justo antes de imprimir o lanzar: repite las consultas, porque entre la decisión y la publicación pueden aparecer solicitudes nuevas o libros con el mismo título.
+Cuando no hay base, dilo y trabaja al revés: calcula cuántas ventas necesitarías y pregúntate si conoces alguna razón para creer que las habrá.
 
-No conviene mostrar al público un nombre antes de la segunda ronda. Anunciarlo en redes puede crear expectativas, atraer a quien lo registre antes o obligarte a explicar un cambio. Tampoco es necesario actuar con secreto exagerado; basta con decidir antes de publicar.
+### Escenarios y sensibilidad
 
-Cuando el calendario es corto, prioriza: oficinas de marcas de los países donde venderás primero, catálogos de libros en el idioma y el nombre de dominio. Deja escrito qué quedó sin revisar y por qué, para no olvidar que existe una tarea pendiente.
+Construye al menos tres escenarios, bajo, medio y alto, con supuestos escritos. Después mueve **un** supuesto cada vez: precio, comisión, ventas, horas de edición. Observa cuál cambia más el resultado. Ese es el que conviene investigar o proteger.
 
-### Cómo leer un resultado de una base de marcas
+**Ejemplo.** Si subir un 20 % las horas de edición mueve el equilibrio en 40 unidades y bajar un 20 % el margen por venta lo mueve en 125, el riesgo principal está en el canal, no en la edición.
 
-Un resultado no es una respuesta por sí mismo. Mira el **signo** (qué dice y cómo se ve), el **titular** (quién), el **estado** (solicitada, publicada, concedida, rechazada, caducada), la **fecha**, el **territorio** y la **lista de productos o servicios** con su clase. Un registro caducado puede haber dejado de importar, pero la obra o el uso pueden seguir existiendo. Una solicitud pendiente puede acabar concedida: no la trates como inexistente.
+### El flujo de caja
 
-Lee la descripción de productos y no solo el número de clase. Dos signos en la misma clase pueden referirse a cosas muy distintas, y dos en clases distintas pueden ser afines para el público. Guarda una captura o el enlace estable y la fecha, porque las bases se actualizan y lo que viste puede cambiar.
+Ordena en un calendario cuándo pagas y cuándo cobras. La narración puede pagarse al entregar; la tienda informa semanas o meses después; el distribuidor añade su plazo. El saldo más bajo del calendario es el dinero que necesitas tener. Un proyecto rentable en la hoja puede ser imposible si la caja no llega.
 
-Desconfía de las búsquedas exactas. Prueba sin tildes, con sinónimos, con la traducción del nombre, con plurales y con sonidos parecidos: la confusión ocurre en la oreja tanto como en el ojo.
+### Formas de reducir el costo sin engañarse
 
-### La búsqueda previa
+Preparar bien el guion, hacer una prueba completa antes, agrupar sesiones, tratar el espacio, reutilizar equipo, pedir apoyo institucional, elegir un texto más breve como primer proyecto. No reducir: la escucha completa, los permisos, el pago justo. Recortar la revisión ahorra al principio y se paga en rechazos y devoluciones.
 
-Una búsqueda previa razonable tiene capas. Ninguna es exhaustiva, pero juntas reducen mucho el riesgo.
+La voz sintética cambia el cuadro, con las condiciones y la revisión que ya viste. Preséntala como una opción con sus propios costos, no como línea en cero.
 
-**Primera: libros.** Busca el título exacto y variantes (singular y plural, sin artículo, con otra ortografía) en catálogos de bibliotecas nacionales, tiendas en línea y catálogos de editoriales. Anota autor, año, editorial y si la obra sigue disponible.
+### Decidir
 
-**Segunda: marcas.** Usa la base de datos de la oficina de propiedad industrial de cada país relevante. En Chile, INAPI ofrece un buscador de marcas en su sitio. Para varios países existen bases internacionales de la OMPI. Busca no solo la palabra idéntica: también parecidos fonéticos («Marea Curiosa», «Marea Curioza»), traducciones y plurales, en las clases pertinentes y en las cercanas.
+![Cuatro cuadrantes que cruzan costo de producción alto o bajo con demanda probable alta o incierta](../../../assets/diagramas/clases/36-15-3.svg)
 
-**Tercera: usos no registrados.** Redes, dominios, ferias, programas escolares. Un nombre usado hace años por un proyecto local puede tener defensa según la ley aunque no esté registrado.
+La matriz ayuda a pasar de números a decisión. Sostiene que la incertidumbre de demanda pide reducir lo que se arriesga. Deja de valer si el proyecto tiene otros fines, como acceso, patrimonio o posicionamiento de catálogo, que pueden justificar una pérdida prevista. En ese caso, escríbelo como objetivo y como gasto aceptado, no como venta esperada.
 
-**Cuarta: personas y lugares.** Si el nombre es de una persona, una comunidad o un lugar, revisa si puede molestar o inducir a error.
+### Pedir presupuestos comparables
 
-Documenta con fecha cada consulta. Una búsqueda sin registro no se puede mostrar ni repetir.
+Tres ofertas que dicen «producción de audiolibro» pueden incluir cosas muy distintas. Para compararlas, envía a todas el mismo encargo: número de palabras de la versión aprobada, tipo de texto, muestra de las dificultades, calendario, destino de publicación con su especificación y fecha, y lista de tareas que esperas. Pide que respondan partida por partida y que declaren qué no incluyen.
 
-![Secuencia de seis pasos para revisar un título o nombre de colección antes de adoptarlo: definir, buscar libros, marcas, dominios, variantes y decidir](../../../assets/diagramas/clases/36-15-2.svg)
+Fíjate en la unidad: precio por hora terminada, por hora de trabajo, por proyecto o por palabra. Conviértelos todos a un total para tu extensión estimada y anota qué pasa si la duración real es mayor. Pregunta cuántas rondas de correcciones entran, quién paga el estudio, qué archivos se entregan y con qué derechos. La oferta más barata puede ser la que deja fuera la revisión contra el texto, que luego tendrás que hacer tú.
 
-El flujo de la figura parte de definir el uso porque sin eso no sabes en qué clases ni países buscar. Sostiene que la decisión se toma con el riesgo valorado y no solo con «no encontré nada». Deja de valer como garantía: una búsqueda sin resultados no asegura que no exista un derecho; hay solicitudes recientes, usos no indexados y criterios de la oficina que pueden sorprender.
+**Ejemplo ficticio.** Una oferta cobra menos por hora terminada y entrega archivos sin masterizar; otra cobra más e incluye verificación y un envío corregido si el canal rechaza. Sumando el trabajo que Teresa tendría que añadir a la primera, la diferencia desaparece.
 
-### Qué dejar escrito al decidir
+### El costo de la mala preparación
 
-Una decisión sobre un nombre se olvida pronto, y con ella las razones. Deja una nota breve con el nombre elegido, los descartados y por qué, las fuentes consultadas, los riesgos aceptados y quién los aceptó. Si más adelante cambia el plan, por ejemplo porque aparece una línea de juguetes o una edición extranjera, la nota dice qué habrá que revisar primero. También protege a quien decidió: muestra que se actuó con la información disponible en ese momento.
+Hay gastos que no figuran en ninguna oferta. Una duda de pronunciación resuelta en la sala detiene a dos o tres personas. Un cambio de texto tras grabar obliga a repasar, editar, igualar y volver a verificar. Un archivo rechazado retrasa el lanzamiento y con él los ingresos. Ninguno se puede presupuestar con exactitud, pero sí reducir, y el trabajo de reducirlos tiene su propia línea: preparación.
 
-Añade una fecha de caducidad a la conclusión. «Sin coincidencias relevantes» envejece, porque cada mes se presentan solicitudes y aparecen libros. Una revisión antes de cada lanzamiento y antes de cada reimpresión importante basta para la mayoría de los proyectos pequeños.
+Por eso recortar horas de guion o de prueba suele ser una mala economía. Si necesitas ahorrar, ahorra en alcance, por ejemplo una obra más breve o sin complementos costosos, antes que en los controles que evitan repetir.
 
-### Estimar la confusión
+### El tiempo del dinero y la duración del plazo
 
-El riesgo de confusión se valora en conjunto. Mira el parecido **visual, sonoro y de significado**; la **afinidad** de productos (libros infantiles y talleres para niños están cerca; libros y neumáticos, no); la **notoriedad** del signo anterior; el **público** (un niño o un adulto distraído confunden más que un comprador especializado); y los elementos dominantes (lo que la gente recuerda del nombre).
+Una venta dentro de tres años vale menos, en la práctica, que una venta hoy: el dinero estuvo parado, el precio pudo cambiar y el canal pudo variar sus condiciones. No hace falta aplicar técnicas financieras avanzadas para tenerlo presente. Basta con fijar un horizonte, por ejemplo dos o tres años, y preguntar si el proyecto se recupera dentro de él. Lo que ingrese después es una posibilidad, no parte del plan.
 
-![Cuatro cuadrantes que cruzan parecido de los signos con cercanía de los productos para estimar el riesgo de confusión](../../../assets/diagramas/clases/36-15-3.svg)
+Las ventas de un título tampoco se reparten por igual: suele haber más movimiento alrededor del lanzamiento y de las acciones de promoción, y después un goteo. Si no tienes datos propios, no dibujes una curva precisa. Supón un reparto prudente y revísalo con los informes reales a los tres y a los seis meses.
 
-La matriz simplifica dos variables en cuadrantes. Sirve para decidir por dónde empezar a preocuparte. No vale como cálculo: la notoriedad puede convertir un caso «lejano» en serio, y dos signos con baja similitud pueden confundir si comparten el elemento más recordado.
+### Registrar lo gastado y compararlo
 
-Escribe el razonamiento, no solo el cuadrante. «Riesgo medio: existe "Marea Curiosa" registrada para material didáctico en otro país; no la venderemos allí en el primer año, pero el libro estará en línea».
+El presupuesto sirve dos veces: antes, para decidir, y después, para aprender. Lleva una columna de «real» junto a la de «previsto» y complétala durante la producción, no al final de memoria. Anota horas por tarea, incluso las propias. Al terminar, calcula las desviaciones y su causa.
 
-### Usar no es registrar
+Con dos o tres títulos tendrás proporciones tuyas, que valen más que cualquier cifra leída fuera. Guarda también las condiciones de canal usadas en los cálculos, con fecha, para saber si una diferencia en los ingresos vino de tus supuestos o de un cambio ajeno.
 
-Puedes usar un nombre sin registrarlo, y en algunos sistemas el uso genera ciertos derechos; en otros, la protección depende mucho del registro. Registrar da una prueba más fuerte y herramientas de reacción, a cambio de tasas, plazos y un procedimiento con publicación y posibilidad de oposición. En Chile, la solicitud se publica en el Diario Oficial antes del examen de fondo, según explica INAPI en su sitio.
+### Fuentes de apoyo
 
-Decide según el valor del nombre. Para un único libro, quizá basta una búsqueda previa. Para una colección con productos, talleres y adaptaciones, el registro puede compensar. Considera además el costo de mantenerlo y vigilarlo.
+Según el país pueden existir ayudas a la edición, a la accesibilidad o a la cultura local, convocatorias de fundaciones, acuerdos con bibliotecas o asociaciones, preventas y financiación colectiva. Cada una tiene condiciones: plazos, justificación de gastos, derechos que se exigen, obligación de distribuir gratis una parte. Léelas antes de contar con el dinero. Un apoyo solicitado no es un ingreso; en la proyección va como escenario aparte hasta que esté concedido.
 
-### Si alguien se te adelantó o te reclama
+### Un solo título o una pequeña colección
 
-Puede ocurrir que, pese a buscar, recibas una carta de alguien que dice tener derechos sobre tu nombre. No la ignores y no respondas de inmediato. Reúne la carta, tus fechas de primer uso, tus búsquedas fechadas y los ejemplares impresos. Comprueba qué exactamente se reclama: el signo, los productos, los países, el título o la imagen. Muchas reclamaciones se resuelven con un cambio de subtítulo, una coexistencia acordada o una delimitación de productos; otras requieren defensa. La primera conversación útil es con un especialista.
+El primer audiolibro carga con el aprendizaje, el equipo y la búsqueda de colaboradores. El segundo suele salir con menos tropiezos, si se documentó el primero. Por eso tiene sentido mirar dos horizontes: el resultado del título y lo que deja para los siguientes. Pero sé estricto al hacerlo. «Lo recuperaremos con el catálogo» solo es un argumento si existe un catálogo concreto, con derechos de audio disponibles, y una capacidad real de producirlo.
 
-También puede pasar al revés: alguien usa tu nombre. Antes de escribir una carta agresiva, mira si es el mismo tipo de producto, el mismo público y la misma zona, y si tú llegaste primero. Una reclamación sin base puede costar caro y dañar tu reputación. Documenta, evalúa y empieza por una comunicación proporcionada.
+Haz una lista de títulos candidatos con cuatro columnas: derechos confirmados, duración estimada, indicios de interés y dificultad de narración. Empieza por uno breve, con permisos claros y público localizable, que enseñe el proceso sin comprometer demasiado dinero. Deja las obras largas, con muchas voces o idiomas, para cuando tengas proporciones propias. Ordenar así el catálogo es parte del modelo de negocio, aunque no aparezca en ninguna fórmula.
 
-### Lo que no puedes registrar o usar
+### Elegir el canal también es presupuestar
 
-Las leyes excluyen ciertos signos: genéricos, contrarios al orden público o a las buenas costumbres, engañosos, iguales o parecidos a marcas anteriores, nombres o imágenes de personas sin consentimiento, y otros. La lista varía. Si tu nombre elegido está en una de estas zonas, consulta antes de gastar.
+Cada canal cambia el ingreso por venta, los requisitos técnicos, el plazo de liquidación y a veces la libertad de vender en otros lugares. Una exclusividad puede ofrecer condiciones mejores y cerrar puertas durante un tiempo. Calcula el equilibrio con cada opción por separado y anota qué perderías al elegirla. Las bibliotecas, la venta directa desde tu sitio y los actos presenciales pueden aportar poco por separado y bastante juntos, aunque cada uno exige trabajo de gestión que también se cuenta.
 
-### Vigilar lo registrado
+Verifica las condiciones en la página oficial el mismo día en que hagas la hoja. Un porcentaje copiado de un artículo antiguo puede invalidar todo el cálculo sin que se note.
 
-Registrar no vigila por ti. Las oficinas publican las solicitudes y abren plazos para oponerse; si nadie mira, un signo parecido puede concederse. Un autor o una pequeña editorial puede fijar una revisión periódica, por ejemplo cada semestre, con las mismas variantes usadas en la búsqueda inicial, y anotar lo que aparezca. Cuando haya una solicitud inquietante, actúa dentro del plazo, que depende de cada país y no admite supuestos.
+### Cómo leer una hoja que hizo otra persona
 
-Vigila también los usos sin registro: tiendas que venden productos con tu personaje, cuentas que se hacen pasar por tu colección, libros con un título que imita el tuyo. Cada hallazgo se anota con fecha, captura y dirección. Antes de reclamar, pregunta si causa confusión, si es un uso descriptivo legítimo o si es un homenaje de lectores que te conviene tolerar o acordar. No toda coincidencia merece una carta.
+A veces recibirás una proyección ya hecha, de un productor, un distribuidor o un colaborador entusiasta. Léela buscando cinco cosas. De dónde sale la duración. Qué tareas faltan, sobre todo dirección, revisión, repasos y gestión. Si la columna de ingresos usa precios o cantidades que llegan de verdad. De dónde salen las ventas previstas. Y qué pasa en el peor caso, que quizá no esté escrito.
 
-### La cadena entre el personaje, el dibujo y la marca
+Pide las fórmulas, no solo el resultado, y cambia tú un supuesto. Si reducir a la mitad las ventas convierte un beneficio atractivo en una pérdida que no puedes asumir, esa es la información más importante de la hoja. Preguntar por los supuestos no es desconfiar de quien los propone; es la forma normal de compartir un riesgo. Deja por escrito las respuestas junto a la versión de la hoja que usaste para decidir.
 
-Cuando el signo es un dibujo, la cadena de derechos decide todo. La ilustradora crea el dibujo y es, en principio, su autora. La autora o la editorial necesitan un documento que les permita usar ese dibujo como signo comercial: no basta con haberlo pagado para el libro. El documento debe prever el uso en portada, en productos, en promoción y el posible registro como marca, con plazo y territorio. Si el contrato de encargo solo hablaba de «ilustraciones para el libro», registrar a Pipa como marca puede exceder lo autorizado.
+### Redactar la recomendación
 
-Prepara esta cláusula antes de encargar y no después, cuando el personaje ya tenga valor. Negociar la cesión amplia con alguien que no sabía que su dibujo acabaría en camisetas es injusto y puede terminar en conflicto. Una conversación honesta al principio suele costar menos que un reclamo al final, y permite acordar una participación en los productos si tiene sentido.
+El presupuesto termina en un texto breve que alguien pueda aprobar o rechazar. Ponle: qué se propone, cuánto se arriesga como máximo, cuántas ventas harían falta, qué indicios hay, qué objetivo no económico se persigue si lo hay, qué condiciones deben cumplirse antes de empezar y en qué momento se revisará. Cinco o seis frases bastan.
 
-### Nominativo y descriptivo: cuándo puedes mencionar una marca ajena
+Incluye la opción de no hacerlo, con lo que se pierde y lo que se evita. Una recomendación sin alternativa parece una decisión ya tomada.
 
-Escribir sobre una marca en un libro no es lo mismo que usarla para vender. En general, mencionar un producto para hablar de él se trata como un uso descriptivo o nominativo y no como marca propia, pero hay límites: no presentes el libro como si tuviera el respaldo del titular, no uses su logotipo como adorno en portada sin autorización y no escribas su nombre de forma que induzca a confusión. Si tu libro es una guía sobre un programa o una plataforma, el subtítulo «no oficial» ayuda a no inducir a error, pero no resuelve por sí solo un conflicto. Verifica la ley aplicable y las pautas de uso de marca que el titular publique.
+### Los errores de cálculo que más se repiten
 
-### Qué aporta un título a la venta y qué arriesga
+Antes de fiarte de una hoja, búscalos uno por uno. **Mezclar unidades:** minutos con horas, horas terminadas con horas de trabajo, o precios con impuestos frente a ingresos sin ellos. **Contar dos veces:** una revisión incluida en la oferta de edición y otra vez en tu lista, o el equipo cargado entero y además repartido. **No contar ninguna vez:** la preparación, los repasos, la gestión de la publicación, la promoción y la liquidación a terceros. **Porcentajes en cadena mal aplicados:** el 25 % del autor y el 30 % de quien narra pueden calcularse sobre bases distintas, y sumarlos sin mirar la base da un resultado falso.
 
-Un título compite por atención en una página de resultados pequeña. Un nombre claro se recuerda y ayuda a la búsqueda; un nombre demasiado genérico se pierde entre cientos de coincidencias. Este criterio es comercial, no jurídico, y conviene mantenerlos separados: un título puede ser perfectamente libre y aun así ineficaz, o atractivo y arriesgado.
+Hay comprobaciones sencillas. Calcula la duración por dos caminos, desde las palabras y desde una muestra cronometrada, y mira si se parecen. Divide el costo total entre las horas terminadas y pregúntate si la cifra guarda relación con las ofertas recibidas. Multiplica las ventas de equilibrio por el margen y verifica que vuelve el costo fijo. Pon las ventas en cero y comprueba que la pérdida es exactamente la inversión. Si algo no cuadra, el fallo está en una fórmula, no en la realidad.
 
-Para decidir, escribe tres columnas: claridad para el lector, descubribilidad y riesgo legal. Puntúa con palabras, no con números, y agrega el motivo. Si un nombre gana en las dos primeras y pierde en la tercera, el costo de cambiarlo más tarde suele superar la ventaja. Si es seguro pero confuso, el subtítulo puede compensar sin tocar la marca de la colección.
+Separa además las celdas de supuestos de las celdas calculadas, con un color o en una pestaña aparte, y escribe junto a cada supuesto su origen y su fecha. Quien abra la hoja meses después, incluida tú, sabrá qué se puede cambiar y qué no.
 
-El subtítulo es una herramienta frecuente: distingue dos libros con el mismo título, describe el contenido y permite conservar un nombre evocador. Pero no resuelve una confusión de marca si el elemento dominante sigue siendo el mismo.
+### La promoción dentro del presupuesto
+
+Un audiolibro que nadie sabe que existe no se vende. La promoción cuesta dinero, horas o ambas cosas: preparar la muestra, redactar la ficha, avisar a la comunidad, organizar una escucha, medir. Ponla como partida propia y no como algo que «ya se hará». Si decides no gastar en ella, reduce en consecuencia las ventas supuestas.
+
+Incluye también las copias o códigos de cortesía que entregues a quienes participaron, a reseñistas o a instituciones. Cuestan poco en apariencia, y conviene que consten: afectan al trabajo de gestión y, según el acuerdo, a las liquidaciones.
+
+### Cuándo parar
+
+Define antes de empezar las condiciones para detener el proyecto o cambiar de plan: que la muestra muestre una duración muy superior, que no se obtengan los permisos, que el apoyo no se conceda antes de una fecha o que la prueba técnica revele que hace falta un estudio. Sitúa esas puertas de decisión antes de los gastos grandes. Parar después de la muestra cuesta una tarde; parar con medio libro grabado cuesta dinero, confianza y un acuerdo que resolver.
+
+Lo ya gastado no debe decidir por ti. La pregunta en cada puerta es cuánto falta por invertir y qué se puede esperar a cambio, no cuánto se ha invertido.
+
+### Presupuesto en dinero y presupuesto en tiempo
+
+En un proyecto pequeño, el límite suele ser el calendario de las personas más que la cifra. Convierte las horas de cada tarea en semanas reales: si editas cuatro horas por semana y la estimación son treinta, son casi ocho semanas, sin contar la espera de correcciones. Haz un calendario con las dependencias. No se edita lo que no se ha grabado ni se envía lo que no se ha verificado.
+
+Señala quién es imprescindible en cada paso y qué pasa si falta dos semanas. Si toda la escucha depende de una sola persona que además lleva otros títulos, ese es un riesgo que merece margen. Cuando la fecha de publicación es fija, por una feria o un aniversario, calcula hacia atrás desde ella y decide desde el principio qué se recortará si el plazo no da: el alcance, nunca la comprobación.
+
+### Cuando participan varias partes en los ingresos
+
+Si la autora, quien narra y la editorial comparten ingresos, haz la cuenta de cada una. La hoja puede mostrar un proyecto aceptable para quien publica y muy pobre para quien narra, o al revés. Escribe junto a cada parte las horas que aporta, el dinero que adelanta y lo que recibiría en los tres escenarios. Con esa tabla en común la negociación parte de lo mismo para todos, y el acuerdo que salga tendrá menos sorpresas. No obliga a repartir por partes iguales: obliga a que el reparto se vea.
 
 ## Ejemplo guiado
 
-### Caso: Marea Curiosa
+### Caso 1: el presupuesto de Oficios del muelle
 
-Todo lo que sigue es ficticio, incluidos los resultados de las búsquedas.
+Cifras hipotéticas en unidades monetarias.
 
-**Paso 1: definir el uso.** Javiera escribe: libros infantiles en papel y digital, talleres en colegios, posibles juguetes en dos años; países: Chile, México, España y venta en línea.
+**Paso 1.** 46 800 palabras, 148 por minuto: 5,3 horas terminadas.
 
-**Paso 2: descomponer los nombres.** Colección: «Marea Curiosa». Personaje: «Pipa». Primer título: «El mapa de la sal».
+**Paso 2.** Partidas.
 
-**Paso 3: libros.** Encuentra, en los catálogos ficticios, dos libros llamados «El mapa de la sal», uno de adultos de hace doce años y otro un poemario. Decide que el título es común y el riesgo de confusión moderado, sobre todo por descubribilidad.
+| Partida | Cálculo | Importe |
+| --- | --- | --- |
+| Narración | 5,3 h terminadas × 150 | 795 |
+| Edición y masterización | 5,3 h × 90 | 477 |
+| Dirección y revisión propia | 30 h × 12 | 360 |
+| Portada y licencias | estimación pedida | 150 |
+| Equipo repartido | 300 entre 3 títulos | 100 |
+| Imprevistos | 15 % de lo anterior | 282 |
+| Total | | 2 164 |
 
-**Paso 4: marcas.** Encuentra «Marea Curiosa» solicitada en un país para «material didáctico», con solicitud reciente y sin concesión. Encuentra «Pipa» registrada por una marca de juguetes para bebés.
+**Paso 3.** Margen por venta supuesto: 3.
 
-**Paso 5: evaluar.** La colección choca con un signo idéntico en productos afines: cuadrante de riesgo alto en ese país. Pipa es un nombre corto y común; el riesgo está en los juguetes.
+**Paso 4.** Equilibrio: 2 164 entre 3, unas 722 ventas.
 
-**Antes.** Javiera había escrito: «Busqué en internet y no vi nada, así que registro y listo».
+**Paso 5.** El impreso vendió 600 en dos años. Suponer 722 ventas de audio no tiene apoyo.
 
-**Después.** «Búsqueda del día indicado en tres catálogos, dos bases de marcas y redes. Colección: riesgo alto en el país A, medio en Chile; propongo cambiarla a "Marea Preguntona" y repetir la búsqueda. Personaje: mantener "Pipa" para los libros; no usarlo en juguetes sin consulta. Título: conservar "El mapa de la sal" con subtítulo distintivo y nombre de colección visible. Pendiente: consulta con agente de marcas antes de solicitar».
+**Paso 6.** Alternativas. Reparto para la narración: sale la partida de 795 y su parte de imprevistos, unos 119; el fijo queda en 1 250 y el margen baja a 1,80: equilibrio de 695. Apenas mejora y traslada el riesgo a Nadia. Con apoyo cultural que cubra 1 000: fijo 1 164, margen 3, equilibrio de 388.
 
-**Paso 6: repetir con la alternativa.** «Marea Preguntona» no aparece en las bases consultadas. Javiera no escribe «libre», sino «sin coincidencias encontradas en estas fuentes en esta fecha».
+**Paso 7.** Decisión: producir solo si se consigue apoyo, y escribir que el objetivo incluye acceso para personas mayores de la zona. Escenario bajo, 100 ventas: ingreso 300, pérdida 864 incluso con apoyo. Se acepta o no se hace.
 
-Texto de muestra para su archivo, también ficticio: «Nombre de colección propuesto: Marea Preguntona. Uso previsto: libros infantiles y talleres. Fuentes consultadas: catálogo nacional, dos tiendas, buscador de INAPI, base internacional, buscador general y dos redes. Variantes: Marea Pregunta, Marea Preguntón, Mareas Preguntonas. Resultado: sin coincidencias relevantes. Riesgo estimado: bajo-medio por la palabra Marea, común en editoriales. Acción: reservar dominio y consultar antes de registrar».
+### Caso 2: la cuenta que faltaba
 
-### Caso breve: el título parecido a un éxito
+Alguien propone: «200 ventas a 12 son 2 400, cubrimos». Pero 12 es precio, no ingreso. Con margen de 3 son 600. La diferencia, 1 800, era el error completo.
 
-Ficticio. Benjamín Roldán quiere llamar a su novela casi como un éxito reciente, cambiando una palabra, «para que lo encuentren». El cambio de una palabra no elimina el problema: la intención de beneficiarse de la fama y la confusión del lector pesan. La recomendación es elegir un título propio y usar categorías y descripción para llegar a lectores del género.
+### Caso 3: revisar a los seis meses
 
-### Segundo caso: dos sellos y una coexistencia
+Todo sigue siendo ficticio. Teresa produjo el título con un apoyo local. A los seis meses, la hoja dice: previsto, 60 ventas; real, 38 ventas y 45 préstamos de biblioteca. El costo real fue 2 310 frente a 2 164: la diferencia vino de dos sesiones de repaso por cambios del autor.
 
-El caso es ficticio. El sello «Cuadernos del Faro» publica poesía desde hace años en una ciudad. Otra editorial, «Faro Cuadernos», aparece con libros de cocina en otra. Una librera los confunde y pide ejemplares al sello equivocado.
+Antes de llamar fracaso o éxito, separa. Las ventas están por debajo; los préstamos no se habían previsto y cumplen el objetivo de acceso que se escribió. La desviación de costo tiene una causa que se puede prevenir cerrando el texto antes de grabar. Teresa actualiza sus proporciones, anota para el siguiente proyecto una línea de repasos por cambios de texto y no extrapola: seis meses de un libro local no dicen cuánto venderá una novela. La hoja ya no es una promesa incumplida; es el primer dato propio de la editorial.
 
-Analiza con la matriz. El parecido es alto: las mismas palabras en distinto orden. Los productos son libros en ambos casos, aunque de géneros distintos. El público comparte librerías. La confusión es real, como muestra el pedido equivocado. La anterioridad importa: el sello de poesía tiene libros fechados y catálogo.
+### Qué enseñan estos casos
 
-**Antes**, la reacción fue: «Nos robaron el nombre». **Después**, el informe dice: «Parecido alto; productos afines; evidencia de una confusión concreta; anterioridad de uso documentada en catálogos y colofones; no consta registro de ninguna de las dos en las bases consultadas en la fecha. Propuesta: conversación previa con la otra editorial para acordar un cambio o una diferenciación clara; si fracasa, consulta a especialista sobre registro y competencia desleal».
-
-La propuesta de texto para iniciar la conversación es ficticia: «Somos Cuadernos del Faro. Una librería confundió nuestros pedidos. Creemos que la coincidencia no fue intencionada y queremos evitar que lectores y libreros se equivoquen. Proponemos conversar sobre un cambio o una diferenciación; adjuntamos fechas de nuestras publicaciones». El tono busca solución antes que enfrentamiento y no afirma nada que no esté probado.
+Los casos enseñan a desconfiar de la primera cifra cómoda. Antes de presentar la tuya, di en voz alta de dónde sale cada número y cuál cambiarías primero si alguien lo pusiera en duda. Si no puedes contestar, todavía es una intuición con formato de tabla, lo cual no la hace inútil, pero sí exige presentarla como tal. Guarda la versión con la que se decidió, sin sobrescribirla, para que dentro de un año puedas comparar lo que creías con lo que ocurrió y aprender algo de la diferencia.
 
 ## Práctica
 
-### Taller: búsqueda previa documentada
+### Taller: presupuesto y retorno
 
-**Materiales:** un título y un nombre de colección propios o ficticios, acceso a un catálogo de biblioteca nacional, dos tiendas, un buscador oficial de marcas y una hoja de cálculo. **Tiempo:** dos horas y media.
+**Materiales.** Tus tiempos medidos, el número de palabras, condiciones de al menos un canal con fecha, hoja de cálculo.
 
-1. (15 minutos) Define uso, productos y países.
-2. (20 minutos) Escribe la lista de variantes, incluidas las fonéticas.
-3. (40 minutos) Busca en libros y anota los resultados relevantes.
-4. (45 minutos) Busca en marcas por clases pertinentes y cercanas; registra titular, estado, fecha y productos.
-5. (20 minutos) Revisa redes y dominios.
-6. (20 minutos) Aplica la matriz, escribe el razonamiento y decide: usar, cambiar o consultar.
-7. (10 minutos) Fecha el archivo y programa una revisión antes de imprimir.
+**Tiempo.** Unas dos horas y media.
 
-**Entregables:** `busqueda-titulo.md` y `resultados.csv`.
+1. **Duración (15 minutos).**
+2. **Tareas y horas (30 minutos).**
+3. **Costos (30 minutos).** Pide o marca como hipótesis cada tarifa.
+4. **Ingreso por unidad (20 minutos).**
+5. **Equilibrio y formas de pago (25 minutos).**
+6. **Escenarios y sensibilidad (20 minutos).**
+7. **Caja y decisión (10 minutos).**
 
-### Ampliación del taller: Vigilancia
-
-Para una colección ficticia con dos libros y un personaje, diseña una rutina semestral: qué buscarás, en qué fuentes, quién lo hará y qué harás ante cada tipo de hallazgo. **Criterio de aceptación:** cuatro tipos de hallazgo (solicitud parecida, producto ajeno, título imitado, homenaje de lectores) con una respuesta proporcionada para cada uno y una condición que obligue a consultar. **Pista:** no todos merecen una carta, y el homenaje de un club de lectura rara vez merece un requerimiento.
-
-### Ampliación del taller: El nombre en voz alta
-
-Pide a tres personas que escuchen tu nombre de colección una sola vez y lo escriban, y luego que digan qué esperan encontrar dentro. **Criterio de aceptación:** anotas las grafías que aparecieron, buscas cada una en las fuentes de tu taller y explicas si alguna expectativa revela un nombre engañoso o descriptivo de más. **Pista:** las grafías erróneas son exactamente las que alguien escribirá en una tienda al buscarte, y pueden coincidir con un signo ajeno que no habías visto. Si las tres respuestas describen un contenido distinto del tuyo, el problema no es legal todavía, pero el nombre está trabajando contra el libro. Cambiarlo en esa etapa es barato; hacerlo con la colección ya en las librerías no lo es, y esa diferencia justifica la media hora que cuesta la prueba.
+**Entregables.** `presupuesto-y-retorno.md` y la hoja de cálculo.
 
 ## Ejercicios
 
-### 1. Escala de distintividad
+### 1. Duración
 
-Clasifica: «Recetas de cocina», «El jardín dormido», «Zalumbo», «Manzana» para una editorial. **Criterio de aceptación:** posición en la escala con razón. **Pista:** «Manzana» puede ser arbitrario para libros, pero genérico para fruta.
+Calcula las horas de tres textos de 20 000, 70 000 y 150 000 palabras a 155 por minuto.
 
-### 2. Clases
+**Criterio:** muestra la operación. **Solución comentada:** aproximadamente 2,2, 7,5 y 16,1 horas.
 
-Para un proyecto de libros, talleres y camisetas, indica qué categorías de productos y servicios buscarías. **Criterio:** tres tipos diferenciados y verificación pendiente en el clasificador vigente.
+### 2. Margen
 
-### 3. Variantes
+Con precio 15, neto 13, canal 35 %, autor 25 % de lo ingresado.
 
-Escribe diez variantes de un nombre propio. **Criterio:** incluye fonéticas, plurales, sin artículo y traducción posible.
+**Criterio:** ingreso y margen. **Pista:** 4,55 para la editorial y algo más de 3,41 tras el autor.
 
-### 4. Matriz
+### 3. Punto de indiferencia
 
-Ubica tres resultados ficticios en los cuadrantes y explica qué cambiaría tu valoración. **Solución comentada:** la notoriedad o un público infantil suben el riesgo.
+Fijo 900 frente a reparto del 30 % de 5 por venta.
 
-### 5. Usar o registrar
+**Criterio:** unidades en que se igualan. **Solución comentada:** 900 entre 1,5 son 600.
 
-Escribe el argumento para una autora con un solo libro y otro para una colección con productos. **Criterio:** costos, territorio y mantenimiento considerados.
+### 4. Supuesto dominante
 
-### 6. Correo al especialista
+Varía cuatro supuestos un 20 %.
 
-Redacta una consulta de 150 palabras con los datos de la búsqueda. **Criterio:** signo, productos, países, resultados y pregunta concreta.
+**Criterio:** identificas el que más mueve el equilibrio. **Pista:** uno cada vez.
+
+### 5. Caja
+
+Haz un calendario de doce meses.
+
+**Criterio:** señalas el saldo mínimo. **Pista:** incluye el retraso de las liquidaciones.
+
+### 6. Dos ofertas
+
+Redacta un encargo único y compara dos ofertas inventadas o reales.
+
+**Criterio:** la tabla muestra qué incluye cada una, el total para tu duración estimada y el trabajo que te quedaría. **Pista:** añade una fila para lo que pasa si el canal rechaza un archivo.
+
+### 7. Previsto y real
+
+Con los tiempos de tu capítulo, completa las dos columnas y explica las tres mayores desviaciones.
+
+**Criterio:** cada desviación tiene causa y una acción para el siguiente proyecto. **Pista:** si nunca estimaste antes de empezar, hazlo ahora para el capítulo siguiente y vuelve después.
+
+### 8. La recomendación
+
+Escribe en seis frases tu recomendación sobre el título.
+
+**Criterio:** incluye pérdida máxima, equilibrio, indicios, condiciones previas y fecha de revisión. **Pista:** pide a alguien que la apruebe o la rechace sin ver la hoja y anota qué le faltó.
+
+### 9. Auditar una hoja
+
+Intercambia tu hoja con otra persona y busca errores de unidades, omisiones y porcentajes sobre bases distintas.
+
+**Criterio:** se entregan las comprobaciones hechas y cada hallazgo con su corrección y su efecto en el equilibrio. **Pista:** empieza poniendo las ventas en cero y comprobando la duración por dos caminos.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «No vi nada en el buscador, está libre» | Búsqueda superficial | Varias fuentes, variantes y clases |
-| «Registro la marca y bloqueo el tema» | Confundir marca con idea | La marca identifica origen en clases concretas |
-| «Tiene derechos de autor, no hace falta marca» | Confundir protecciones | Valorar el registro para colecciones y productos |
-| Se registra el dibujo sin tener derechos | Titularidad no revisada | Cerrar el encargo y la cesión antes |
-| Se supone que un registro cubre otros países | Olvidar territorialidad | Buscar y, si hace falta, solicitar en cada mercado |
-| Se olvida renovar | Sin calendario | Anotar vencimiento al registrar |
-| Título casi idéntico a un éxito | Buscar atajos de venta | Crear título propio y mejorar descripción |
+| Presupuesto muy bajo | Se cuentan horas de audio como de trabajo | Proporciones medidas por tarea |
+| Retorno inflado | Se usa el precio | Calcular ingreso por unidad |
+| Trabajo propio en cero | No hay factura | Asignar costo por hora |
+| Demanda inventada | Deseo | Indicios y cálculo inverso |
+| Sorpresa de caja | No se miró el calendario | Saldo mensual |
+| Sin margen | Optimismo | Imprevistos visibles |
 
-El error más costoso es invertir en logotipo, web y primera tirada antes de buscar. Una tarde de búsqueda es mucho más barata.
+El error que hunde proyectos es confundir ingreso bruto con dinero disponible. El que daña relaciones, ofrecer reparto sin enseñar cuánto habría que vender.
 
 ## Autoevaluación
 
-1. ¿Qué identifica una marca?
+**1. ¿Qué es una hora terminada?**
 
 <details><summary>Respuesta</summary>
 
-El origen de productos o servicios, para distinguirlos de otros.
+Una hora de audio final; consume varias horas de trabajo en distintas tareas.
 
 </details>
 
-2. ¿Por qué importan las clases?
+**2. ¿Cómo se calcula el equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-El derecho se concede para productos o servicios determinados; fuera de ellos el alcance es distinto.
+Costo fijo dividido por el margen que deja cada unidad tras costos variables.
 
 </details>
 
-3. ¿Un registro nacional protege en todo el mundo?
+**3. ¿Por qué valorar el trabajo propio?**
 
 <details><summary>Respuesta</summary>
 
-No. Es territorial; hay vías internacionales, pero cada país decide.
+Porque consume tiempo que podría dedicarse a otra cosa y afecta a la decisión real.
 
 </details>
 
-4. ¿Qué nombre es más fuerte, uno descriptivo o uno de fantasía?
+**4. ¿Qué muestra la sensibilidad?**
 
 <details><summary>Respuesta</summary>
 
-En general el de fantasía, aunque explica menos al lector.
+Qué supuesto cambia más el resultado y por tanto dónde investigar o protegerse.
 
 </details>
 
-5. ¿Un título corto y común tiene protección segura?
+**5. ¿Cuándo conviene el reparto al productor?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente; suele ser limitada y depende del país. Pueden aplicar otras figuras.
+Con ventas por debajo del punto en que ambas fórmulas se igualan, lo que implica que quien narra cobraría menos.
 
 </details>
 
-6. Si la búsqueda no da resultados, ¿qué puedes afirmar?
+**6. ¿Puede producirse un título que perderá dinero?**
 
 <details><summary>Respuesta</summary>
 
-Que no hallaste coincidencias en esas fuentes en esa fecha, no que el nombre esté libre.
-
-</details>
-
-7. ¿Qué pasa si no usas una marca registrada?
-
-<details><summary>Respuesta</summary>
-
-En ciertos sistemas puede perder protección; verifica la regla del país.
+Sí, si hay un objetivo distinto declarado y la pérdida está prevista y se puede asumir.
 
 </details>
 
@@ -367,70 +408,98 @@ En ciertos sistemas puede perder protección; verifica la regla del país.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Marca | trademark | Signo que distingue productos o servicios |
-| Clase | class | Grupo de productos o servicios en un registro |
-| Clasificación de Niza | Nice Classification | Sistema internacional de clases para marcas |
-| Distintividad | distinctiveness | Capacidad de un signo para identificar un origen |
-| Riesgo de confusión | likelihood of confusion | Probabilidad de que el público confunda orígenes |
-| Territorialidad | territoriality | Vigencia del derecho en el territorio donde se concede |
-| Competencia desleal | unfair competition | Conductas comerciales que engañan o aprovechan indebidamente |
-| Sistema de Madrid | Madrid System | Vía de solicitud internacional de marcas |
+| Presupuesto | budget | Estimación ordenada de costos. |
+| Hora terminada | finished hour | Hora de audio final. |
+| Margen por unidad | unit contribution | Lo que queda de cada venta tras costos variables. |
+| Punto de equilibrio | break-even point | Ventas que cubren la inversión. |
+| Escenario | scenario | Conjunto coherente de supuestos. |
+| Sensibilidad | sensitivity analysis | Efecto de variar un supuesto. |
+| Flujo de caja | cash flow | Entradas y salidas de dinero en el tiempo. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `busqueda-titulo.md` de un título y un nombre de colección con resultados y riesgos.
+El artefacto es un presupuesto de producción y una proyección de retorno con supuestos explícitos.
 
 Lista de verificación:
 
-- Uso, productos y países definidos.
-- Variantes buscadas en al menos dos tipos de fuente y en una base oficial de marcas.
-- Resultados con fuente, fecha, titular y productos.
-- Riesgo razonado y decisión explícita.
-- Límites de la búsqueda declarados.
+- Duración calculada con ritmo declarado.
+- Tareas, horas y tarifas con origen o marcadas como hipótesis.
+- Trabajo propio e imprevistos visibles.
+- Ingreso por unidad por canal, con fecha.
+- Equilibrio, tres escenarios y un supuesto dominante.
+- Decisión razonada.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | «No encontré nada», sin fuentes ni fecha |
-| Suficiente | Fuentes registradas y decisión |
-| Sólido | Además, variantes, clases, territorios y alternativa probada |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Costos | Cifra global | Por partidas | Con tiempos propios medidos |
+| Ingresos | Precio por ventas | Margen real | Mezcla de canales y caja |
+| Decisión | «Saldrá bien» | Con escenarios | Con condiciones para seguir o parar |
 
 ## Límites
 
-La clase no prepara una solicitud de registro ni sustituye una búsqueda profesional con análisis de antecedentes. No cubre denominaciones de origen ni diseños industriales. Las reglas y las tasas cambian.
+El método ordena una decisión pequeña y no sustituye una contabilidad. No recoge amortización fiscal, inflación, cambios de moneda, costos de una estructura de empresa ni el valor de oportunidad calculado con rigor. Tampoco captura lo que un libro aporta a una comunidad, a la memoria de un oficio o a una persona que no puede leerlo, y esas razones pueden pesar legítimamente más que el saldo. Lo que sí exige es no disfrazarlas de ventas: se nombran, se les pone un límite de gasto y se revisa después si se cumplieron, preguntando a las personas para quienes se hizo.
 
-No uses una IA para declarar libre un nombre: puede no conocer registros recientes. Si la usas para generar variantes, revísalas y decláralo. En ética, no elijas un nombre para confundir. En accesibilidad, un nombre pronunciable ayuda a quien lee en voz alta o usa lector de pantalla. En derechos, verifica quién diseñó el logotipo y con qué cesión.
+No se ofrecen tarifas ni ventas reales. No se tratan impuestos, contabilidad formal ni financiación, que dependen del país y requieren asesoría. Una proyección no es una promesa, y esto no es asesoramiento financiero.
 
-### ¿Puedo poner el símbolo de marca registrada?
+Sobre inteligencia artificial: puede armar fórmulas y también inventar tarifas o porcentajes; no aceptes ninguna cifra sin origen y declara el uso. Sobre ética: no presentes el escenario alto a quien va a cobrar por porcentaje como si fuera el esperado. Sobre accesibilidad: si el objetivo es el acceso, busca apoyos específicos y pregunta antes a quienes lo usarían.
 
-El símbolo de registro suele reservarse a marcas concedidas; usarlo sin registro puede inducir a error y en algunos países está regulado. Consulta la norma.
+### ¿Cuánto cuesta un audiolibro?
 
-### ¿Qué hago si mi nombre aparece en otro idioma?
+No hay una respuesta única. Depende de extensión, idioma, quién narra, quién produce y qué calidad se exige. Pide dos o tres presupuestos que incluyan las mismas tareas y compáralos partida por partida.
 
-Las traducciones y transliteraciones también pueden confundir. Si tu colección se traducirá, decide pronto si el nombre se mantiene o se adapta, y busca en el idioma de cada mercado. Un nombre que suena bien en español puede significar algo incómodo o ya estar ocupado en otra lengua. Acuerda en el contrato de traducción quién puede registrar el nombre adaptado, para que la editorial extranjera no lo registre como suyo sin que lo sepas.
+### ¿Merece la pena grabarlo yo para ahorrar?
 
-### ¿El dominio web me da derechos sobre el nombre?
+Cuenta tus horas de aprendizaje, narración, edición y repasos, el equipo y el riesgo de rechazo, y compáralo con una oferta. A veces sale a cuenta, sobre todo si es la primera de varias obras y quieres aprender el oficio; a veces cuesta más que contratar y el resultado es peor. La prueba de un capítulo, medida, responde mejor que la intuición.
 
-Tener un dominio no equivale a tener la marca, y puede existir conflicto entre ambos.
+### ¿Qué hago si no puedo estimar las ventas en absoluto?
+
+Calcula las necesarias para el equilibrio y el máximo que podrías perder. Si esa pérdida es asumible y el proyecto tiene otro valor para ti, decide con eso a la vista. Si no es asumible, reduce el alcance o espera a tener algún indicio.
+
+### ¿Qué precio debo poner?
+
+Depende del canal, que a veces lo fija o limita, de obras comparables que consultes en la fecha y de lo que quieras lograr. No lo calcules repartiendo tus costos entre las ventas que deseas: el oyente no paga por tu presupuesto. Prueba la hoja con dos o tres precios y mira cuánto cambian las ventas necesarias, recordando que un precio distinto puede cambiar también la demanda de un modo que no sabes.
+
+### ¿Cuento la subvención como ingreso?
+
+Cuando está concedida y conoces sus condiciones, puedes restarla del costo que debes recuperar. Mientras solo esté solicitada, muéstrala en un escenario aparte y decide qué harás si no llega.
+
+### ¿Cada cuánto actualizo la proyección?
+
+Cuando llegue el primer informe de un canal y después con una frecuencia fija, por ejemplo cada seis meses durante el horizonte que fijaste. Sustituye supuestos por datos a medida que aparezcan, conserva la versión original para comparar y anota qué cambió. También cuando un canal modifique condiciones o precios, porque entonces el equilibrio calculado ya no describe tu situación aunque las ventas sean las previstas.
+
+### ¿Qué hago con los datos de un solo título?
+
+Úsalos como referencia y con cautela. Un libro local, un lanzamiento con un acto o una temporada concreta pueden explicar buena parte del resultado. Guarda el contexto junto a las cifras.
+
+### ¿Sirve este método para un podcast o una pieza corta?
+
+Sí en lo esencial: duración, tareas, horas, costos y un objetivo declarado. Cambia la parte de ingresos, que quizá no exista por unidad, y entonces la pregunta es cuánto puedes gastar y qué esperas conseguir a cambio. Escríbelo igual, con un máximo y una fecha de revisión.
+
+### ¿Qué pasa si me piden una cifra ya?
+
+Da un rango con sus supuestos y di cuándo tendrás uno mejor, normalmente después de una muestra medida. Evita ofrecer un número único sin base, porque quien lo oye lo recordará como un compromiso y todo lo posterior parecerá un sobrecoste.
 
 ## Fuentes
 
-- Chile, DFL N.º 4 de 2022, texto refundido de la Ley N.º 19.039 de Propiedad Industrial, artículos 19 bis D, 19 bis E, 23 y 24, BCN Ley Chile (oficial, consultada el 2026-12-26). Respalda: derecho exclusivo, agotamiento, clases y duración de diez años.
-- OMPI, Clasificación de Niza, https://www.wipo.int/en/web/classification-nice (oficial, consultada el 2026-12-26). Respalda: naturaleza y versión vigente indicada.
-- OMPI, Sistema de Madrid, https://www.wipo.int/madrid/en/ (oficial, consultada el 2026-12-26). Respalda: solicitud única, territorialidad y requisito de marca base.
-- INAPI, sección de marcas, https://www.inapi.cl/marcas (oficial, consultada el 2026-12-26). Respalda: buscador y publicación de solicitudes en Chile.
-- Convenio de París para la Protección de la Propiedad Industrial (sugerida, no consultada en esta versión). Respalda: marco internacional de signos distintivos y competencia desleal.
+- ACX (Audible), materiales sobre producción y pago por hora terminada o reparto. Qué respalda: la existencia de la hora terminada como unidad y de ambos modelos (sugerida, no consultada en esta versión).
+- Amazon KDP, condiciones de audiolibros con voz virtual en beta. Qué respalda: ejemplo de rango de precio y porcentaje propios de una modalidad concreta (oficial, consultada el 2026-12-26).
+- Google Play Books Partner Center, políticas de audiolibros autonarrados. Qué respalda: que las condiciones de precio pueden limitar la estrategia entre canales (oficial, consultada el 2026-12-26).
+- Audio Publishers Association, informes del sector. Qué respalda: contexto de mercado para contrastar supuestos (sugerida, no consultada en esta versión).
+- Cualquier manual introductorio de contabilidad de costos. Qué respalda: costos fijos, variables y punto de equilibrio (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Retoma Derechos audiovisuales y derivados por los productos derivados, Metadatos, identificadores y descubribilidad por el efecto del título en la búsqueda y Obra, titularidad y obra por encargo por el logotipo y el personaje. La siguiente clase, Piratería y gestión de infracciones, se ocupa de lo que haces cuando alguien usa sin permiso lo que es tuyo.
+Las formas de pago vienen de Derechos de audio y contratos con narradores y los canales de Mercado y plataformas de audiolibros. El costo de la voz generada remite a Voces sintéticas: ventajas, riesgos y ética. La promoción, que también tiene presupuesto, se ve en Marketing de audiolibros.
+
+El siguiente paso es Accesibilidad en audio. Has contado lo que cuesta producir. Ahora conviene preguntarse a quién llega de verdad lo producido y quién queda fuera, y qué habría que prever desde el principio para que no sea un gasto añadido al final.
 
 ---
 
 <div align="center">
 
-**[← Clase 36.14](../../36/14/README.md) · [📘 Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.16 →](../../36/16/README.md)**
+**[← Clase 36.14](../../36/14/README.md) · [📘 Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 36.16 →](../../36/16/README.md)**
 
-[⏮ Bloque 35](../../../partes/35-audiolibro-y-oralidad.md) · [Bloque 37 ⏭](../../../partes/37-la-editorial-como-empresa.md)
+[⏮ Bloque 35](../../../partes/35-psicologia-del-lector.md) · [Bloque 37 ⏭](../../../partes/37-propiedad-intelectual-y-derechos.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

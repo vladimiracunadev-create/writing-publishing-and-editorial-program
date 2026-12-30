@@ -1,386 +1,442 @@
 <div align="center">
 
-# 📗 Clase 28.07 — Preparar un manuscrito para revisión
+# 📗 Clase 28.07 — Registros MARC
 
-**Bloque 28 · Publicación científica y editorial académica · clase 7 de 30**
+**Bloque 28 · Metadatos, identificadores y descubribilidad · clase 7 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 28.06](../../28/06/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.08 →](../../28/08/README.md)**
+**[← Clase 28.06](../../28/06/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.08 →](../../28/08/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
+**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
 
 ## Antes de empezar
 
-En la clase anterior aprendiste a ordenar un artículo según la función de cada sección. Ahora el texto tiene que entrar en una revista concreta, que pide cosas concretas. Lo que hay entre un buen borrador y un envío correcto es un conjunto de decisiones y comprobaciones que mucha gente hace con prisa y que un editor nota enseguida.
+Has visto cómo ONIX transporta los datos que el comercio necesita para vender. Las bibliotecas hacen otra cosa: describen recursos para que se puedan encontrar, identificar y conservar durante años, con reglas compartidas. Para eso usan un formato propio. Basta que sepas qué es un registro y que hayas consultado alguna vez un catálogo de biblioteca.
 
-El caso conductor es ficticio. Rosa Nahuelpán, inventada, es bibliotecaria de una comuna y estudió cómo cambiaron los préstamos cuando su biblioteca amplió el horario a las tardes. Tiene un texto de cinco mil palabras, con tablas en una hoja de cálculo, fotografías donde se ven lectores, y la certeza de que la revista que eligió es la correcta. Ha enviado antes a otra revista, que le devolvió el trabajo en tres días sin evaluarlo, con un mensaje breve: «no cumple las normas de presentación». Esta vez quiere que la ciencia llegue a los revisores.
+El caso conductor es inventado. Una biblioteca municipal ficticia recibe como donación un ejemplar de *La sal de los tejados*, de Berta Ocaña. Emilia Paredes, la persona que cataloga, abre el catálogo colectivo de la red, encuentra un registro creado por otra biblioteca, lo copia y lo ajusta. En la pantalla hay líneas como «245 13 $a La sal de los tejados». Para quien no lo conoce es un jeroglífico; para Emilia, una frase exacta.
 
-Vas a producir `paquete-envio/`: una carpeta con el manuscrito, la carta de presentación y la lista de verificación completa. Te servirá después para la plataforma editorial y para el proyecto final.
+Al terminar habrás producido un registro MARC básico de un libro, con sus campos, indicadores y subcampos explicados uno a uno.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Convertir una guía para autores en una lista de requisitos comprobables.
-2. Adaptar un manuscrito a la estructura, extensión y formato que pide una revista.
-3. Anonimizar un envío sin dejar datos de identidad en texto, archivos ni propiedades.
-4. Redactar las declaraciones de autoría, financiación, conflictos, ética, datos y uso de IA.
-5. Escribir una carta de presentación breve, honesta y útil para el editor.
-6. Verificar permisos de figuras, datos y materiales de terceros.
-7. Preparar un paquete de envío completo y comprobarlo antes de enviarlo.
+1. Explicar qué es MARC 21 y para qué usan los registros las bibliotecas.
+2. Distinguir etiqueta, indicador, subcampo y campo de control.
+3. Leer los campos más frecuentes de un registro de libro: ISBN, autoría, título, publicación, descripción física y materias.
+4. Explicar el papel de las autoridades y de las normas de contenido.
+5. Comparar un registro MARC con un registro ONIX del mismo libro y señalar diferencias legítimas.
+6. Crear un registro mínimo con las decisiones justificadas.
+7. Detectar errores de codificación que afectan la búsqueda.
 
 ## Por qué importa
 
-Un envío que no cumple las normas puede rechazarse antes de que nadie lea el fondo. El editor no puede gastar tiempo de revisores en un texto que habrá que rehacer, y muchas plataformas ni siquiera permiten avanzar sin los campos obligatorios. Perder semanas por un anonimato mal hecho o una declaración ausente es frustrante y evitable.
+Un registro mal hecho hace que un libro exista en la estantería y no en la búsqueda. Si la autora figura con una forma que no coincide con la de sus otros libros, el catálogo la mostrará como dos personas. Si el título empieza con un artículo mal señalado, se ordenará bajo «La» en lugar de «Sal». Si falta la materia, nadie que busque sobre el tema lo descubrirá.
 
-Pero no se trata solo de no ser rechazado. Las declaraciones protegen a las personas implicadas en la investigación, permiten al lector juzgar intereses y dejan constancia de quién responde por qué. Un permiso no comprobado puede obligar a retirar una figura cuando el artículo ya está publicado. Preparar bien es la primera parte de la integridad.
+Para quien publica, entender MARC sirve para prever qué datos necesitará una biblioteca, leer lo que aparece en un catálogo sin indignarse ante diferencias normales y dialogar con precisión cuando hay un error.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Elección de revista | Alcance, tipo y condiciones | Evita rechazos previsibles |
-| Guía de autores | Reglas propias de cada publicación | Define lo que se acepta a trámite |
-| Anonimización | Elimina señales de identidad | Protege el modelo de revisión |
-| Declaraciones | Transparencia sobre intereses y permisos | Permite juzgar y proteger |
-| Carta de presentación | Explica el aporte al editor | Orienta la preselección |
-| Verificación | Comprobación sistemática antes de enviar | Reduce errores evitables |
+| Etiquetas | Números que identifican el tipo de dato | Permiten que cualquier sistema sepa qué es cada cosa |
+| Indicadores | Posiciones que modifican el significado | Cambian cómo se muestra u ordena |
+| Subcampos | Letras que separan partes | Hacen posible buscar por título, lugar o fecha |
+| Autoridades | Formas establecidas de nombres y materias | Reúnen obras y evitan duplicados |
+| Normas | Reglas sobre qué escribir | Dan coherencia entre bibliotecas |
 
 ## La idea, paso a paso
 
-### Antes de formatear: ¿es la revista correcta?
+### Qué es MARC
 
-El tiempo que gastes adaptando un texto se pierde si la revista no encaja. Vuelve a la clase sobre tipos de publicación y comprueba cuatro cosas. **Alcance**: ¿ha publicado trabajos parecidos en temas y enfoque? **Tipo**: ¿admite lo que tienes, un estudio, un informe de experiencia, una nota? **Condiciones**: acceso, licencia, costos y plazos compatibles con lo que necesitas. **Seriedad**: comité identificable, proceso descrito, contacto real.
+**MARC** viene de *Machine-Readable Cataloging*, catalogación legible por máquina. **MARC 21** es la familia de formatos vigente para registros bibliográficos, de autoridades, fondos y otros, mantenida principalmente por la Biblioteca del Congreso de Estados Unidos con otras instituciones. No dice cómo decidir qué es el título; dice **cómo se codifica** una vez decidido.
 
-Mira dos o tres artículos recientes. Te dicen cómo argumentan quienes publican allí, qué extensión usan de verdad y cómo titulan. No los imites en contenido; úsalos como referencia de forma.
+Conviene separar tres capas. El **contenedor** es el formato de registro, que puede serializarse en un formato binario de intercambio basado en la norma ISO 2709 o en XML (MARCXML). El **formato MARC 21** define campos, indicadores y subcampos. Las **normas de contenido**, como las Resource Description and Access (RDA), indican qué datos registrar y cómo transcribirlos; muchas bibliotecas combinan además la puntuación de la descripción bibliográfica internacional. Un catalogador competente maneja las tres.
 
-Envía a **una sola revista a la vez**. El envío simultáneo del mismo manuscrito a varias está prohibido en la práctica habitual porque malgasta trabajo de editores y revisores y puede terminar en publicaciones duplicadas.
+**Límite.** Dos registros en MARC correctos pueden verse distintos porque aplican normas o políticas diferentes. El formato no iguala las decisiones.
 
-### Leer la guía como una lista
+### La estructura de un registro
 
-La **guía para autores** es un contrato práctico. Léela entera una vez, sin editar, y luego recórrela convirtiendo cada exigencia en una línea que se pueda marcar. «Resumen de máximo 250 palabras», «referencias en el estilo indicado», «figuras en archivos separados», «declaración de disponibilidad de datos». Junto a cada línea deja un espacio para la comprobación: hecho, no aplica, pendiente.
+Un registro tiene una **cabecera** (*leader*) de veinticuatro posiciones con información sobre el tipo de registro y su estado; un directorio que indica dónde está cada campo, que las herramientas gestionan solas; **campos de control** (etiquetas 00X), como el número de control (001) o un campo de datos codificados de longitud fija (008); y **campos de datos**, que son los que leerás.
 
-Si dos partes de la guía se contradicen, pregunta a la redacción y guarda la respuesta. Si la guía no dice algo, mira artículos recientes y, si afecta una decisión, pregunta.
+![Capas anidadas de un registro MARC: registro, campo con etiqueta, indicadores y subcampos](../../../assets/diagramas/clases/28-07-1.svg)
 
-**Ejemplo.** La guía de la revista de Rosa pide tablas editables dentro del documento. Su borrador tiene las tablas como imágenes pegadas desde la hoja de cálculo. Una imagen no se puede corregir ni leer con un lector de pantalla. Debe rehacerlas como tablas del procesador de texto.
+Las capas muestran la jerarquía que repetirás en cada línea: etiqueta, dos indicadores y subcampos. Se ve que la etiqueta dice de qué se habla, los indicadores matizan y los subcampos separan las piezas. La conclusión es que para leer MARC se baja siempre en ese orden. Deja de valer para los campos de control 00X, que no tienen indicadores ni subcampos.
 
-**Contraejemplo.** «Todas las revistas piden lo mismo, uso mi plantilla de siempre». Es el error que produce rechazos en tres días.
+La notación que verás varía según el sistema. A menudo se escribe el indicador vacío como `#` o como barra baja, y el subcampo como `$a` o `|a`. No son significados distintos, sino formas de mostrar lo mismo.
 
-![Seis pasos para preparar un envío: elegir revista, leer la guía, adaptar el texto, anonimizar, declarar y verificar el paquete](../../../assets/diagramas/clases/28-07-1.svg)
+### Etiquetas por bloques
 
-El recorrido muestra el orden que ahorra trabajo: elegir antes de adaptar, leer antes de formatear, anonimizar antes de declarar en los campos correspondientes. Deja de ser lineal cuando una declaración descubre un problema, por ejemplo que falta un permiso: entonces vuelves atrás y quizá el envío espere semanas.
+Las etiquetas se agrupan por centenas y eso ayuda a orientarse:
 
-### El manuscrito: estructura, formato y estilos
+- **0XX:** números y códigos, como el ISBN (020), la fuente de catalogación (040), la lengua (041) o clasificaciones (080 para CDU, 082 para Dewey).
+- **1XX:** entrada principal, como la persona autora (100) o una entidad (110).
+- **2XX:** título y mención de responsabilidad (245), edición (250) y publicación (264).
+- **3XX:** descripción física y tipo de contenido y soporte (300, 336, 337, 338).
+- **4XX:** series (490).
+- **5XX:** notas (500, 504, 520).
+- **6XX:** materias (650, 651, 655).
+- **7XX:** entradas adicionales, como otras personas (700).
+- **8XX:** entradas de serie, localización y enlaces (856).
 
-Adaptar significa ajustar estructura, extensión, encabezados, resumen, palabras clave, referencias y figuras. Usa los **estilos** del procesador de texto para los encabezados en lugar de cambiar el tamaño a mano: así la jerarquía es real y sobrevive a la conversión a otros formatos. No uses espacios ni saltos repetidos para alinear; la producción tendrá que deshacerlos.
+No necesitas memorizar la lista. Consulta la documentación cuando un número no te diga nada, y aprende primero los diez que aparecen en casi todo libro.
 
-Numera líneas y páginas si la guía lo pide; los revisores las citan. Respeta la extensión. Si pide cinco mil palabras y tienes siete mil, no envíes esperando que no lo cuenten: recorta con criterio, como aprendiste al separar lo que pertenece a otra publicación.
+### Los indicadores
 
-Las **referencias** deben estar completas, correctas y en el estilo pedido. Comprueba que cada cita del texto esté en la lista y cada entrada de la lista se cite. Las clases de citas y estilos lo desarrollan; aquí basta con no enviar con huecos.
+Cada campo de datos tiene dos indicadores. Su significado depende del campo, así que no se generalizan. Ejemplos:
 
-### Anonimizar de verdad
+En **100** (autoría principal personal), el primer indicador dice cómo está construido el nombre; el valor 1 indica que la entrada empieza por apellido. El segundo suele estar sin definir.
 
-Si la revista usa revisión doble anónima, el texto que verán los revisores no debe permitir identificar a los autores con facilidad. Quitar los nombres de la portada es solo el principio.
+En **245** (título), el primer indicador dice si el título genera una entrada adicional para la búsqueda (1) o no (0). El segundo indica cuántos caracteres iniciales ignorar al ordenar: para «La sal de los tejados», el artículo «La» y el espacio suman 3, así que el segundo indicador es 3. Con 0 el libro se ordenaría bajo la L.
 
-![Cuatro capas donde puede filtrarse la identidad del autor en un envío anónimo: texto visible, referencias, archivos y propiedades](../../../assets/diagramas/clases/28-07-3.svg)
+En **264**, el segundo indicador con valor 1 indica publicación, frente a producción, distribución o fabricación.
 
-Las capas muestran dónde se cuela la identidad. En el texto aparecen el nombre de la biblioteca, la comuna o la institución; puedes sustituirlos por «la biblioteca estudiada» y reservar el dato para la versión final. En las autorreferencias, «como mostramos antes» delata; se redacta en tercera persona citando el trabajo, o se sigue la instrucción de la revista. En los archivos, un nombre como `rosa_horario_final.docx` identifica; también un logotipo en una figura o una captura con la sesión abierta. En las propiedades del documento suele quedar el autor y la organización, además de comentarios y marcas de cambios que hay que eliminar.
+En **650**, el segundo indicador indica el vocabulario de la materia; por ejemplo, 0 para los encabezamientos de la Biblioteca del Congreso, y 7 cuando la fuente se declara en el subcampo `$2`.
 
-Haz una prueba: entrega el archivo anónimo a alguien que no conozca el proyecto y pregúntale de dónde cree que es. Si lo adivina, revisa. En comunidades pequeñas no se logra un anonimato perfecto; haz lo razonable y no deformes el trabajo para ocultar lo que es imposible ocultar.
+Los indicadores son donde más errores pasan inadvertidos, porque no se ven en la presentación pública y solo se notan en la ordenación o en la agrupación.
 
-Guarda dos versiones: la anónima y la completa con portada. Confundirlas es un error frecuente.
+### Subcampos
 
-### Autoría y contribuciones
+Los subcampos dividen un dato para poder usarlo. En **245**, `$a` es el título propiamente dicho, `$b` la parte restante, como el subtítulo, y `$c` la mención de responsabilidad tal como aparece. En **264**, `$a` es el lugar, `$b` el nombre del editor y `$c` la fecha. En **300**, `$a` es la extensión (páginas), `$b` otros detalles (ilustraciones) y `$c` las dimensiones. En **020**, `$a` es el ISBN y `$q` un calificador como «rústica».
 
-Antes de enviar, acuerda por escrito quién firma, en qué orden y qué hizo cada persona. Cambiar autores después de enviar suele exigir el consentimiento de todos y una explicación. Recuerda la distinción entre autoría y agradecimientos. Recoge los identificadores personales de investigador si la revista los pide, y comprueba afiliaciones tal como se deben mostrar.
+Se puede repetir un campo y, en algunos casos, un subcampo. Un libro con dos ISBN lleva dos campos 020, no dos números en el mismo.
 
-Una persona que no sabe que figura como autora, o que no vio la versión enviada, es un problema de integridad. Cada autor debe aprobar el texto final.
+### El registro de la novela
 
-### Las declaraciones
+El registro es inventado y simplificado. La biblioteca ficticia lo abre así.
 
-Las revistas piden declaraciones que no son trámites. Redacta cada una con datos, no con fórmulas vacías.
+```text
+020 ## $a 9788400990015 $q (rústica)
+040 ## $a ES-XX $b spa $c ES-XX $e rda
+041 0# $a spa
+082 04 $a 863 $2 23
+100 1# $a Ocaña, Berta, $e autora
+245 13 $a La sal de los tejados : $b una novela de puerto / $c Berta Ocaña
+264 #1 $a Puerto Real : $b Ediciones Tres Orillas, $c 2026
+300 ## $a 224 páginas ; $c 21 cm
+336 ## $a texto $b txt $2 rdacontent
+337 ## $a sin mediación $b n $2 rdamedia
+338 ## $a volumen $b nc $2 rdacarrier
+520 ## $a Una familia de un puerto a finales del siglo XIX se enfrenta al contrabando.
+650 #4 $a Contrabando $v Novela
+651 #4 $a España $x Historia $y Siglo XIX $v Novela
+```
 
-**Financiación**: quién pagó, con qué número o programa si corresponde, y qué papel tuvo en el diseño, el análisis o la decisión de publicar. Si no hubo financiación específica, decirlo.
+El lugar «Puerto Real» y la biblioteca «ES-XX» son inventados en este ejemplo y el número Dewey se incluye como ilustración que un catalogador debe confirmar en las tablas.
 
-**Conflictos de intereses**: vínculos económicos, personales, profesionales o intelectuales relevantes de cada autor. «Sin conflictos» solo si es verdad. Rosa trabaja en la biblioteca que estudia: es un interés que conviene declarar, porque puede querer que el horario nuevo parezca exitoso.
+Léelo línea por línea. **020** dice el ISBN y el formato. **040** identifica quién catalogó, la lengua de la catalogación y la norma usada. **041** la lengua del texto (este campo se usa sobre todo cuando hay traducción o varias lenguas, porque la lengua principal ya se codifica en el 008; aquí se incluye para mostrarlo). **082** la clasificación Dewey con la edición de las tablas en `$2`. **100** la persona autora, apellido primero, con su función en `$e`. **245** el título, el subtítulo separado y la responsabilidad. El indicador 13 dice que el título genera entrada y que hay que saltar tres caracteres al ordenar. **264** la publicación. **300** la descripción física. **336 a 338** el tipo de contenido (texto), de medio (sin mediación) y de soporte (volumen). **520** un resumen. **650** y **651** las materias: un tema y un lugar, con subdivisiones de forma y época.
 
-**Ética y consentimiento**: si hay personas, qué comité o autoridad aprobó el estudio o por qué no fue necesario según las reglas aplicables, cómo se pidió consentimiento y cómo se protegen los datos. Las fotografías con lectores requieren autorización; difuminar caras puede no bastar si hay otros rasgos. Qué se exige depende de la ley y de la institución; no es asesoría legal.
+Fíjate en la puntuación dentro de los subcampos: los dos puntos antes del subtítulo y la barra antes de la responsabilidad provienen de las convenciones de descripción, y muchos sistemas permiten o exigen aplicarlas de una manera u otra. No las improvises: sigue la política de tu biblioteca.
 
-**Disponibilidad de datos**: dónde pueden consultarse, con qué condiciones o por qué no se pueden compartir. «Disponibles a solicitud» sin responsable ni condiciones ayuda poco.
+### Autoridades
 
-**Uso de inteligencia artificial**: muchas revistas piden declarar si se usó y para qué. Las recomendaciones del comité internacional de editores de revistas médicas, por ejemplo, piden que se describa en la carta de presentación y en el trabajo, que las herramientas no figuren como autoras y que las personas asuman la responsabilidad por todo lo producido con su ayuda. Cada revista tiene su política: léela.
+El nombre «Ocaña, Berta» debe coincidir con la forma que la biblioteca usa en sus otros registros. Para eso existe un **registro de autoridad**, también en formato MARC, que fija la forma preferida y enlaza variantes. Si la autora firmó otro libro como «B. Ocaña López», el registro de autoridad lo remite a la forma preferida.
 
-### Permisos de materiales ajenos
+El control de autoridades vale también para materias: un vocabulario controlado establece que «Contrabando» es el término preferido y no un sinónimo libre. Sin autoridades, el catálogo se llena de variantes y las búsquedas fallan.
 
-Cualquier figura, fotografía, tabla, instrumento o fragmento extenso de otra persona necesita comprobarse. Anota para cada uno: origen, titular, licencia o permiso, alcance, por ejemplo impreso y en línea, y la forma de crédito exigida. Que algo esté en internet no lo convierte en libre. Una figura propia publicada antes puede requerir permiso si cediste sus derechos.
+**Límite.** No toda biblioteca pequeña mantiene autoridades propias; muchas usan las de un catálogo colectivo o de la biblioteca nacional. Eso es correcto siempre que se sigan.
 
-### La carta de presentación
+### Cómo nace y circula un registro
 
-La **carta de presentación** se dirige al editor. No repite el resumen. Dice en pocas líneas qué se envía, de qué tipo, por qué interesa a los lectores de esa revista, qué aporta, y confirma las condiciones: que es original, que no está en evaluación en otra parte, que todos los autores lo aprobaron, y menciona preprints o presentaciones previas. Si algo requiere atención, como un posible conflicto de un revisor, lo indica con sobriedad.
+![Secuencia de cinco pasos desde que una biblioteca recibe el libro hasta que otra copia y adapta su registro](../../../assets/diagramas/clases/28-07-3.svg)
 
-No uses adjetivos grandilocuentes. «Un estudio revolucionario» produce desconfianza. No pidas publicación rápida sin razón concreta. Si la revista permite sugerir revisores, propón personas competentes sin vínculos, con correo institucional, y declara que no tienes relación con ellas; nunca uses identidades falsas, porque es un fraude grave.
+El flujo muestra que catalogar casi siempre empieza por buscar, no por escribir. La conclusión es que un error en el primer registro se copia a muchas bibliotecas y por eso conviene avisar a quien lo creó. Deja de valer para recursos únicos o muy locales, que obligan a crear el registro desde cero.
 
-### Archivos y nombres
+Copiar no es descargar y olvidar. El catalogador compara el objeto en la mano con el registro: ¿coinciden el ISBN, la edición, las páginas, la fecha? Una segunda impresión con cambios o un formato distinto puede exigir ajustes o un registro aparte.
 
-Prepara lo que la plataforma pida: manuscrito principal, manuscrito anónimo si corresponde, portada con datos, figuras en su formato, tablas, material suplementario, permisos, carta. Nombra los archivos con un criterio claro y sin datos identificativos en los anónimos, por ejemplo `manuscrito_anonimo.docx`, `figura1.tif`, `tabla_suplementaria.csv`.
+### MARC y ONIX
 
-Abre cada archivo antes de subirlo. Después de subirlo, descárgalo o revisa la vista previa que genera la plataforma: a veces la conversión desordena tablas o caracteres. No des por enviado nada sin el acuse de recibo.
+![Dos columnas que comparan la finalidad y el tipo de dato de ONIX frente a MARC 21](../../../assets/diagramas/clases/28-07-2.svg)
 
-### Ordenar el trabajo final
+Las columnas muestran que no compiten: responden a necesidades distintas. La conclusión es que un mapeo entre ambos traslada lo que coincide y debe aceptar pérdidas. Deja de valer si se supone que el registro de biblioteca «corrige» el comercial o al revés: cada uno tiene su autoridad en su ámbito.
 
-![Cuatro cuadrantes que cruzan gravedad del problema con costo de arreglarlo para ordenar las correcciones antes del envío](../../../assets/diagramas/clases/28-07-2.svg)
+Hay correspondencias evidentes: el ISBN, el título, la autoría, la extensión. Otras son aproximadas: las materias comerciales (Thema, BISAC) no son los encabezamientos de materia de la biblioteca. El precio y la disponibilidad no tienen lugar natural en el registro bibliográfico principal; se gestionan en otros datos, como los de fondos o adquisiciones. El texto de ventas puede aparecer como nota de resumen si la biblioteca lo decide, o no aparecer.
 
-La matriz ayuda a decidir cuando queda poco tiempo. Lo grave y barato se arregla ya, sin discusión. Lo grave y caro, como un permiso ético que no existe, no se arregla maquillando el texto: puede significar que no se puede publicar así. La figura no es un cálculo: la gravedad depende de la revista y del riesgo para personas, y conviene conversarla con el equipo.
+Existen herramientas y tablas que convierten de ONIX a MARC, pero el resultado se revisa: convertir no es catalogar.
 
-### La preselección que te espera
+### Qué puede hacer una editorial
 
-Al llegar el envío, alguien revisa si está completo y si encaja. Suelen mirar alcance, tipo, extensión, anonimato, declaraciones, originalidad y calidad básica. Algunas revistas usan programas de detección de similitudes, que señalan coincidencias de texto; no deciden si hay plagio, porque una coincidencia puede ser una cita correcta o una frase de método estándar. Por eso conviene citar y entrecomillar bien, y no reutilizar párrafos propios sin declararlo.
+Ofrecer datos claros y coherentes, una página de créditos ordenada, los ISBN correctos y el depósito legal donde proceda. En algunos países existen programas de catalogación en publicación, que incluyen en el propio libro un registro resumido preparado por una biblioteca antes de imprimir; las condiciones varían y hay que consultarlas. No prometas a una autora que la biblioteca usará tu sinopsis o tu materia.
 
-### El control de versiones del envío
+### Límites de MARC
 
-Durante la preparación es fácil perder el hilo entre archivos. Un sistema sencillo basta: una carpeta por revista, subcarpetas para borradores y para lo enviado, fechas en los nombres y una nota que diga qué contiene cada versión. Lo enviado no se edita después; si la revista pide cambios, se crea una versión nueva a partir de una copia.
+MARC se diseñó en una época de fichas y transmisión en cinta. Es expresivo pero complicado; muchos datos quedan en texto dentro de subcampos que son difíciles de enlazar. Por eso se trabaja en modelos de datos enlazados, como BIBFRAME, sin que MARC haya desaparecido. Muchas bibliotecas usan ambos mundos a la vez durante la transición.
 
-Guarda también el acuse de recibo, el número de envío y la guía de autores tal como estaba ese día. Las guías cambian, y meses después, cuando llegue la revisión, querrás saber qué se pedía entonces.
+### Errores que no se ven en la pantalla pública
 
-**Ejemplo.** En la carpeta de Rosa hay `enviado_2026/` con el manuscrito anónimo, la portada, la carta y las tablas; `trabajo/` con los borradores; y `LEEME.txt` que dice qué se envió, a quién y el número asignado.
+Un indicador equivocado no se ve. Tampoco que la materia se haya escrito en texto libre dentro de un campo de materia, que se ignore la forma preferida de un nombre o que falte el subcampo de fecha. El catálogo los revela en ordenación, facetas y agrupaciones. Conviene revisar de vez en cuando una muestra de registros mirando su vista MARC y no solo la pública.
 
-### Cuando hay coautores en otros lugares
+### Cómo se lee un registro ajeno sin asustarse
 
-Los equipos dispersos añaden problemas previsibles: versiones paralelas, cambios sin marcar, comentarios que nadie resuelve. Acordad quién tiene la versión maestra y cómo se proponen cambios. Antes de enviar, fijen una fecha límite para observaciones y una confirmación escrita de cada autor de que aprueba la versión final. Ese mensaje vale como constancia.
+Cuando abras la vista MARC en un catálogo, no intentes comprender cada línea. Sigue un orden fijo: busca el 100 para saber quién, el 245 para saber qué, el 264 para saber dónde y cuándo se publicó, el 300 para la forma física y el 020 para el número. Si esos cinco coinciden con el libro que tienes en la mano, ya sabes que el registro habla de tu ejemplar o de uno equivalente. Después lee las materias y las notas, que dicen lo que el catalogador consideró relevante.
 
-**Contraejemplo.** Tres coautores envían al cuarto sus cambios en tres archivos distintos la noche antes del envío, y este los combina de memoria. Es una receta para que falte un dato o se envíe una versión que nadie aprobó.
+Cuando una línea te desconcierte, anota su etiqueta, sus indicadores y sus subcampos, y consulta la documentación. La tentación de interpretar por parecido es la fuente de muchos malentendidos; las etiquetas tienen definiciones precisas y el número 245 no significa nada parecido en otros formatos.
 
-### Adaptar tras un rechazo
+### Qué decidir cuando los datos faltan
 
-Si la revista rechaza y decides enviar a otra, no reenvíes tal cual. Lee los motivos, mejora lo que corresponda, adapta al nuevo formato y a la nueva audiencia, actualiza referencias y revisa que la carta no mencione la revista anterior por descuido. No presentes como nuevo un trabajo cuyos problemas señalados siguen sin atención: es probable que un revisor lo reciba otra vez.
+No toda la información está disponible. Un libro puede no indicar fecha; una autora puede usar seudónimo sin más datos; las páginas pueden no estar numeradas. Las normas de contenido tienen formas establecidas de registrar incertidumbres, como fechas aproximadas entre corchetes o datos tomados de fuera del recurso, que indican que no se transcriben del objeto. La regla de honestidad es la de siempre: distingue lo que leíste en el libro de lo que dedujiste, y deja constancia.
 
-### El resumen, las palabras clave y los metadatos del envío
+### Los campos de control: el 001 y el 008
 
-La plataforma suele pedir título, resumen, palabras clave y datos de autores en campos separados, además del archivo. Esos campos no son un trámite: con ellos la revista avisa a los revisores, y más tarde alimentan los metadatos que se envían a índices y buscadores. Si el resumen del formulario dice una cosa y el del archivo otra, tarde o temprano una de las dos versiones queda publicada sin que nadie la haya decidido.
+Además de los campos de datos, un registro tiene campos de control que casi nunca se leen en la vista pública, pero que organizan el trabajo. El **001** guarda el número de control que el sistema asigna al registro; no es el ISBN y no sirve fuera de ese catálogo, aunque ayuda a referirse a él en un mensaje: «el registro con número de control tal». El **008** es una cadena de longitud fija con datos codificados: en los registros de libros incluye, por ejemplo, el tipo de fecha, la o las fechas, el país de publicación y la lengua. Cada posición significa algo, y por eso un error de un carácter cambia la interpretación.
 
-Escribe primero en un documento de texto y copia al formulario, sin reescribir sobre la marcha. Revisa que los caracteres especiales, como tildes, eñes o símbolos de unidades, se vean bien después de pegar. Introduce los nombres tal como cada persona quiere figurar, con el mismo criterio de apellidos que usa en otros trabajos, y añade las afiliaciones exactas del momento en que se hizo la investigación, indicando la actual si cambió.
+No necesitas leer el 008 de memoria. Las herramientas de catalogación suelen ofrecer una pantalla que lo descompone en casillas con nombres. Lo que conviene saber es que de ahí salen muchas de las facetas que ves en un catálogo, como el filtro por lengua o por año. Si un libro no aparece al filtrar por su año, revisa si la fecha del 008 coincide con la del 264. Una discrepancia entre ambos es un error frecuente tras copiar un registro y modificar solo la parte visible.
 
-**Ejemplo.** Rosa escribe «Nahuelpán» sin tilde en el formulario y con tilde en el archivo. El error parece mínimo, pero puede separar sus trabajos en dos registros distintos. Lo corrige antes de enviar.
+### Traductores, ilustradores y obras con varias personas
 
-### Datos y tablas que acompañan el envío
+Cuando una obra tiene una autora principal y otras personas colaboran, la primera ocupa el 100 y las demás van en campos 700, con su función en `$e` cuando la norma lo pide. En las obras con responsabilidad compartida o en las que no hay una principal clara, las normas de contenido dicen cómo proceder, y a veces la entrada principal es el título. No decidas por el orden de la cubierta: comprueba la regla.
 
-Cuando el estudio usa cifras, conviene adjuntar la tabla de base o explicar cómo obtenerla. Antes de hacerlo, pregúntate si alguna celda permite identificar a una persona. En una comuna pequeña, una fila que muestra un único préstamo de un libro muy específico en una fecha concreta puede bastar para señalar a alguien. La solución puede ser agregar por mes o por categoría, o suprimir combinaciones con muy pocos casos, y decir en la declaración que se hizo así.
+La mención de responsabilidad del `$c` del 245 transcribe lo que el libro dice, con su orden y sus palabras; las entradas en 100 y 700 usan las formas autorizadas. Por eso puedes ver en el 245 «texto de M. Vilar» y en el 100 «Vilar Soler, Marta». No es una contradicción, sino dos funciones distintas: transcribir y controlar.
 
-Añade un archivo corto que explique cada columna: qué significa, en qué unidad está y cómo se contó. Sin ese acompañamiento, una tabla con encabezados como «var1» o «total_a» obliga al revisor a adivinar. Guarda el archivo de datos originales sin modificar, en un lugar protegido, y trabaja siempre sobre copias.
+### Series, notas y enlaces
 
-**Límite.** Compartir datos no es siempre posible ni deseable. Hay razones legales, éticas o contractuales que lo impiden. Lo que la declaración no puede hacer es callarlas.
+Si el libro pertenece a una serie, el 490 transcribe la mención tal como aparece, con su número. Si la biblioteca controla el título de la serie, añade una entrada en los campos 8XX que permite reunir todos los volúmenes. Cuando la serie tiene ISSN, se puede registrar junto a ella, lo que conecta esta clase con lo que viste sobre identificadores.
 
-### La pasada final: una lista que sirva de verdad
+Las notas 5XX dicen cosas que no caben en otra parte: que el libro incluye índice o bibliografía, que es traducción de una obra, que tiene una particularidad del ejemplar (esto último en datos de fondos, no en el registro compartido). Escribe notas útiles y sin juicios: «Incluye glosario de términos marineros» ayuda; «excelente obra» no.
 
-Una lista de verificación útil no repite la guía en abstracto. Cada línea dice qué mirar y en qué archivo. Algunas que casi nunca sobran son estas. Que el archivo principal se abra sin errores y muestre todas las figuras y tablas. Que no queden comentarios ni cambios marcados. Que cada figura y tabla esté citada en el texto en orden. Que las referencias del texto coincidan con la lista. Que el número de participantes o casos sea el mismo en resumen, texto y tablas. Que la versión anónima y la completa no estén intercambiadas. Que las declaraciones estén donde la revista las pide. Que los archivos pesen dentro de lo permitido.
+El campo 856 registra una dirección electrónica relacionada, por ejemplo la del recurso en línea. Como toda dirección, caduca si nadie la mantiene.
 
-Recorre la lista en voz alta o en otro dispositivo, o pide que la revise alguien que no escribió el texto. Quien ha leído veinte veces un documento ve lo que espera ver.
+### Registros de ediciones distintas
 
-**Ejemplo.** En la tercera pasada, la colega de Rosa nota que el resumen dice «doce meses antes y doce después» y los métodos dicen «once meses antes», porque uno de los registros estaba incompleto. Era el dato correcto: el resumen se quedó con una versión anterior. Sin esa revisión habría llegado a los revisores una contradicción que mina la confianza en todo.
+Una regla práctica de las bibliotecas es describir cada manifestación: la primera edición en rústica, la segunda, el EPUB. Los registros se relacionan, pero no se funden. Esto explica que un catálogo muestre tres entradas para «el mismo libro». Algunos sistemas las agrupan en la interfaz como si fueran una; los registros de fondo siguen separados. Al pedir una corrección, identifica exactamente cuál: número de control, ISBN y año.
 
-### Si la plataforma te detiene
+Un caso delicado es el formato digital. El registro del libro impreso no describe el EPUB: cambian el soporte, el tipo de medio y a veces la extensión. Copiar el registro impreso y cambiar solo el ISBN deja campos como el 300 y 338 describiendo un volumen que no existe en la versión digital.
 
-A veces la plataforma rechaza un archivo por formato, peso o campos vacíos, o falla a mitad del proceso. No empieces de cero sin mirar: muchas guardan un borrador del envío. Anota el mensaje de error literal y la hora, comprueba los requisitos de formato y, si no se resuelve, escribe a la redacción o al soporte con esa información. No envíes por correo por tu cuenta un archivo que la revista pide subir a su sistema, a menos que te lo indiquen; el envío puede quedar sin registro.
+### Buscar y reutilizar registros con prudencia
 
-Tampoco compartas tu contraseña para que otra persona lo suba. Si un coautor debe participar, la plataforma suele permitir añadirlo con su propio acceso.
+Un catálogo colectivo ofrece muchos registros para el mismo ISBN. Elegir bien el que se copia ahorra trabajo. Mira quién lo creó, si tiene materias y autoridades, si está completo y si coincide con tu ejemplar. Un registro breve de adquisición, creado para pedir el libro antes de recibirlo, puede estar incompleto a propósito y no debe tratarse como descripción final.
 
-### Preguntar a la redacción
+Si detectas un fallo, avisa a la red según sus normas. Corregir solo tu copia deja el error donde otros lo seguirán copiando.
 
-Una consulta previa breve puede ahorrar un rechazo: si la revista no dice si admite informes de experiencia o si no queda claro cómo anonimizar un estudio sobre una sola institución, escribe. Sé concreta, di qué vas a enviar y cuál es la duda, y no pidas que te anticipen la decisión. Guarda la respuesta, porque puede explicar después una elección tuya.
+### Qué espera un usuario del catálogo
 
-**Contraejemplo.** Enviar un correo con el manuscrito completo preguntando «¿lo publicarían?» pone al editor en una posición incómoda y no respeta el procedimiento. La pregunta previa es sobre reglas y encaje, no sobre el veredicto.
+Detrás de cada campo hay una pregunta que una persona hace: ¿tienen obras de esta autora?, ¿qué hay sobre este tema?, ¿esta es la edición que me piden en clase?, ¿puedo leerlo en pantalla? Un registro se evalúa bien cuando responde esas preguntas sin ambigüedad. Antes de dar por terminado uno, prueba las búsquedas que una persona haría y mira qué aparece. Si el libro sale bajo la forma de nombre correcta, se ordena por «sal», tiene materia de tema y lugar y distingue la edición, has catalogado para alguien.
 
-### La accesibilidad empieza en el envío
+### Lo que se pierde y lo que se gana al normalizar
 
-Lo que no está en el manuscrito difícilmente aparecerá después. Si escribes textos alternativos para las figuras, usas encabezados con estilos, haces tablas sencillas con encabezados identificados y evitas transmitir información solo con color, la producción puede conservar todo eso al generar la versión en línea y en PDF. Si no lo haces, alguien tendrá que reconstruirlo sin conocer tu estudio, o no lo hará.
+Normalizar tiene un precio. Una biblioteca puede sustituir el nombre artístico por una forma establecida, o usar un término de materia más antiguo o más amplio que el que tú elegirías. A cambio, el libro queda reunido con sus parientes: todas las obras de la autora, todos los libros sobre el mismo asunto. Cuando una forma te parezca incorrecta, argumenta con fuentes: una declaración de la autora sobre cómo firma, un uso establecido en sus obras, un término que la comunidad descrita prefiere. Las bibliotecas tienen procedimientos para revisar formas y vocabularios, lentos pero reales.
 
-Un texto alternativo útil dice qué muestra la figura y qué conclusión permite, no solo «gráfico de barras». Para la figura de préstamos por mes de Rosa, podría ser: «Préstamos mensuales antes y después de ampliar el horario; el total sube en la mayoría de los meses posteriores, con una caída en el mes de vacaciones». Es breve y permite seguir el argumento sin verla.
+También conviene saber qué no está controlado. Las notas y los resúmenes son texto libre; se pueden buscar, pero no agrupan de forma fiable. Si quieres que algo sea recuperable como tema, debe entrar en un campo de materia con un término del vocabulario, no en una frase de resumen.
 
-### Cuando la revista usa plantillas
+### Un ejemplo de lectura de líneas sueltas
 
-Algunas revistas entregan una plantilla de documento con estilos definidos. Úsala si la piden, pero no pegues el texto sobre ella conservando el formato anterior: pega sin formato y aplica los estilos de la plantilla. Los formatos mezclados provocan saltos raros, numeraciones duplicadas y encabezados que la conversión no reconoce. Al terminar, recorre el índice automático o el panel de navegación: si la jerarquía se ve ordenada allí, es probable que el marcado posterior la respete.
+Supón que ves estas líneas, inventadas, sin más contexto: `020 ## $a 9788400990022 $q (EPUB)`, `250 ## $a Primera edición digital` y `856 40 $u dirección del recurso`. De la primera sabes que se trata del EPUB; de la segunda, que la mención de edición transcribe la que el recurso declara; de la tercera, que hay un acceso en línea. No sabes todavía quién la escribió ni cuándo: para eso debes mirar el 100, el 245 y el 264. El hábito de decir en voz alta qué sabes y qué falta es el mismo que has usado al leer un texto: distinguir lo dicho de lo inferido.
 
-### La figura y la tabla como archivos
+### MARC y las bibliotecas pequeñas
 
-Muchas revistas piden las figuras separadas, con una resolución mínima y en formatos concretos. Prepara cada una desde la fuente original y no desde una captura de pantalla, que suele verse borrosa al imprimir. Los textos dentro de una figura deben leerse al tamaño final; si al reducir no se distinguen los números de un eje, rehazla con letra mayor. Las tablas, en cambio, deben ser texto editable, con encabezados de columna claros y notas para abreviaturas.
+No todas las bibliotecas crean sus registros. Muchas los toman de un catálogo colectivo, de la biblioteca nacional o de un proveedor, y solo añaden sus datos de ejemplar, como la signatura y la ubicación. Eso ahorra trabajo y explica que un error se repita en muchos sitios. Para una editorial pequeña, la consecuencia práctica es que conviene que su primer registro público sea bueno: es probable que otros lo hereden. Si tu país tiene un programa de catalogación previa a la publicación o un depósito legal que genera registros, averigua cómo se alimentan y qué datos aportas tú.
 
-El título de cada figura y tabla va donde la guía indique y debe permitir entenderla sin buscar en el cuerpo. No uses solo el color para distinguir series: añade formas, tramas o etiquetas, para quien no percibe la diferencia o imprime en blanco y negro. La clase de figuras, tablas y datos suplementarios profundiza estas decisiones.
+Una biblioteca pequeña puede además usar un programa que oculta MARC bajo un formulario sencillo. El formato sigue ahí, guardado en el fondo, y saber qué campo corresponde a cada casilla ayuda a entender por qué un dato no aparece donde esperabas.
+
+### Cómo preguntar a quien cataloga
+
+Cuando no entiendas una decisión de catalogación, pregunta con datos concretos y sin reproche: número de control, ISBN, el campo y lo que esperabas. Pregunta qué norma o política explica la elección. Muchas veces la respuesta es razonable y aprenderás algo sobre cómo busca el público de esa biblioteca. Si es un error, habrás ahorrado tiempo a la persona que lo corrige. En los dos casos conviene dejar por escrito la consulta y la respuesta junto a la ficha del título, con la fecha, para que quien venga después no tenga que repetir la misma conversación desde cero ni adivinar por qué el catálogo muestra una forma distinta de la tuya. Ese registro de decisiones es, en sí mismo, un metadato útil sobre cómo se cuida tu catálogo y sobre quién tomó cada criterio y en qué momento exacto lo hizo.
 
 ## Ejemplo guiado
 
-El caso, la revista y los textos son ficticios.
+### Caso 1: Emilia copia y ajusta
 
-### Paso 1: la guía convertida en lista
+El caso es inventado.
 
-La revista inventada «Bibliotecas y Comunidad» pide, entre otras cosas: artículo original de hasta 4.500 palabras, resumen de 200, revisión doble anónima, tablas editables, declaración de conflictos, financiación, ética y datos. Rosa hace una lista de catorce líneas.
+**Paso 1: buscar.** Emilia busca el ISBN en el catálogo colectivo y encuentra un registro.
 
-### Paso 2: recortar
+**Paso 2: comparar.** El libro tiene 224 páginas; el registro dice 208. La fecha en el libro es 2026; el registro dice 2025.
 
-Su texto tiene cinco mil. Quita la historia de la biblioteca, que pasa a un párrafo, y repeticiones entre resultados y discusión. Queda en 4.400.
+**Paso 3: investigar.** Mira la página de créditos: es una segunda impresión revisada. La biblioteca que creó el registro tenía la primera.
 
-### Paso 3: anonimizar
+**Paso 4: decidir.** Si hay cambios que la norma trata como una edición distinta, crea un registro nuevo y lo relaciona; si es una reimpresión con correcciones menores, usa el existente y añade una nota de fondo en su ejemplar. Consulta la política de la red y la página de créditos: menciona texto revisado y páginas añadidas, así que crea un registro nuevo.
 
-Sustituye el nombre de la comuna por «una comuna rural de la zona central» y la biblioteca por «la biblioteca estudiada». Cambia «como mostramos en el informe anterior» por una cita en tercera persona. Elimina comentarios y revisa las propiedades del archivo, donde aparecía su nombre y el de la municipalidad. Renombra los archivos.
+**Antes y después.**
 
-### Paso 4: fotografías
+> Antes: copia sin revisar con 208 páginas y 2025.
+>
+> Después: registro con `300 ## $a 224 páginas ; $c 21 cm`, fecha 2026, nota `500 ## $a Segunda edición revisada` (si la publicación la declara así) y enlace a la anterior.
 
-Las fotos muestran lectores. No tiene autorizaciones escritas. Decide no incluirlas: el artículo no depende de ellas, y conseguir permisos retrasaría meses. Anota la razón en su lista.
+**Paso 5: avisar.** Envía una nota a la biblioteca que creó el registro por si el dato de páginas está mal también allí.
 
-### Paso 5: declaraciones
+### Caso 2: el artículo del título
 
-«Financiación: este estudio no recibió financiación específica. Conflictos de intereses: la autora trabaja en la biblioteca estudiada y participó en la decisión de ampliar el horario. Ética: se usaron registros de préstamo agregados y anónimos, facilitados con autorización de la dirección de la biblioteca; no se recogieron datos personales identificables. Datos: la tabla agregada por mes se entrega como material suplementario. Uso de inteligencia artificial: se empleó un asistente para revisar la ortografía de un borrador; la autora revisó todos los cambios y responde por el texto».
+Un registro muestra «La sal de los tejados» ordenado junto a otros títulos que empiezan por «La». El 245 tiene indicadores `10`. Emilia corrige a `13` y la ordenación usa «sal». El título visible no cambia: cambia cómo lo trata el sistema. Sin revisar la vista MARC, este error habría seguido invisible.
 
-La última frase se redacta solo si ocurrió así y se ajusta a lo que la revista pida.
+### Caso 3: el registro del EPUB
 
-### Paso 6: carta
+Ficticio. Emilia recibe el enlace a la versión digital y quiere ofrecerla en el catálogo. Parte del registro impreso y revisa campo por campo.
 
-«Estimada editora: envío el manuscrito titulado "Horario vespertino y préstamos en una biblioteca de comuna rural" como artículo original. Compara los préstamos registrados en los doce meses anteriores y posteriores a la ampliación del horario y discute por qué un aumento observado no puede atribuirse solo a ese cambio. Creo que interesa a lectores que planifican servicios con pocos recursos. El texto no se ha publicado ni está en evaluación en otra revista. Atentamente, la autora».
+**Qué se mantiene:** 100, 245, 520, materias y las menciones de autoría, porque el contenido es el mismo.
 
-Observa que la carta declara el límite principal. No debilita el envío; muestra que la autora entiende su trabajo.
+**Qué cambia:** el 020 lleva el ISBN del EPUB con su calificador; el 300 ya no dice páginas y centímetros sino un recurso en línea con su extensión según la norma; los campos 336 a 338 cambian el tipo de medio y soporte; se añade un 856 con la dirección de acceso y una nota si hay restricciones.
 
-### Antes y después
+**Antes y después.** La copia inicial decía «volumen» en 338 para un archivo, lo que habría mostrado el EPUB como un libro en la estantería. Tras la revisión, el catálogo lo presenta como recurso electrónico y ofrece el enlace.
 
-**Antes:** un archivo con fotos sin permiso, tablas como imágenes, el nombre de la comuna y ninguna declaración. **Después:** manuscrito anónimo, tablas editables, declaraciones completas, carta honesta y lista con las catorce líneas resueltas.
+**Lección.** Copiar un registro es empezar, no terminar. La forma del recurso se describe aparte del contenido.
 
-### Segundo caso: el envío de un equipo
+### Qué comprobar antes de dar por bueno un registro
 
-Tres investigadores ficticios, Javiera, Rubén y Ayelén, preparan un estudio sobre el uso de un fondo fotográfico. Cada uno cree que otro pidió los permisos de las imágenes. La lista de verificación de Javiera tiene una línea, «permisos», marcada como hecha porque alguien lo dijo de palabra. Ayelén propone que cada línea tenga además un responsable y una prueba: el nombre del archivo donde está la autorización o el correo que la confirma.
-
-Al rellenar la tabla descubren que dos fotografías tienen autorización solo para exhibición en sala, no para publicación. Las sustituyen por otras del mismo fondo cuyo archivo autoriza la reproducción con crédito. También fijan quién firma como autor de correspondencia, que es quien recibirá los mensajes de la revista, y acuerdan cómo reenviará los informes.
-
-**Antes:** una lista marcada por confianza. **Después:** una lista donde cada marca apunta a algo que se puede abrir. El envío se atrasa una semana y evita una retirada posterior de imágenes.
+Antes de cerrar, recorre una lista corta. ¿El número del 020 es el de tu formato y su dígito de control cuadra? ¿El título del 245 coincide con la portada interior, no solo con la cubierta? ¿El segundo indicador salta exactamente los caracteres del artículo? ¿La fecha del 264 coincide con la codificada? ¿El nombre del 100 usa la forma autorizada o, si no existe, una forma consistente con las obras de la misma persona? ¿Las materias salen de un vocabulario declarado? Si una respuesta es «no lo sé», anota la duda en lugar de rellenar con una suposición. Un registro con una duda señalada es más útil que uno seguro y equivocado.
 
 ## Práctica
 
-### Taller: armar un paquete
+### Taller: un registro mínimo
 
-**Materiales.** La guía de autores de una revista real de tu área, un borrador propio o uno de práctica que escribas, y unos dos horas.
+**Materiales.** Un libro real, acceso a un catálogo que permita ver la vista MARC (por ejemplo el de una biblioteca nacional o universitaria), la documentación de MARC 21 y un editor de texto.
 
-1. **Lista (25 min).** Convierte la guía en requisitos comprobables; guarda `lista-verificacion.md` con la fecha de consulta.
-2. **Adaptar (30 min).** Ajusta estructura, resumen, palabras clave y extensión en una copia.
-3. **Anonimizar (20 min).** Si la revista lo pide, o como ejercicio. Revisa propiedades del archivo y nombres.
-4. **Declarar (15 min).** Redacta cada declaración con datos concretos o la razón de que no aplique.
-5. **Permisos (10 min).** Tabla de materiales ajenos con estado.
-6. **Carta (10 min).** Máximo doce líneas.
-7. **Revisión cruzada (10 min).** Otra persona, o tú al día siguiente, marca la lista contra los archivos.
+**Tiempo.** Unos 90 minutos.
 
-**Entregables.** Carpeta `paquete-envio/` con `manuscrito_anonimo`, `portada`, `carta.md`, `lista-verificacion.md` y `permisos.md`. No envíes nada a una revista real si es un ejercicio.
+1. **Observar (15 min).** Busca tu libro y copia su vista MARC. Anota fecha de consulta.
+2. **Redactar (30 min).** Escribe tu registro con 020, 041, 100, 245, 264, 300, 520 y al menos un 650.
+3. **Explicar (20 min).** Junto a cada campo, di qué significa la etiqueta, los indicadores y cada subcampo.
+4. **Comparar (15 min).** Diferencias con el registro consultado y por qué.
+5. **Revisar (10 min).** Comprueba indicadores y el título para ordenar.
+
+**Entregables.** `registro-marc.txt` y `explicacion.md`.
 
 ## Ejercicios
 
-### 1. Guía a lista
+### 1. Etiqueta
 
-Convierte en cinco líneas comprobables: «Los originales tendrán una extensión moderada, resumen en dos idiomas y figuras de calidad».
+Di en qué etiqueta va: la persona traductora, el ISBN, las páginas, el resumen, una serie.
 
-**Criterio de aceptación:** cada línea tiene un valor o una pregunta a la redacción. **Solución comentada:** «moderada» y «calidad» no se pueden marcar; hay que preguntar.
+**Criterio de aceptación:** cinco respuestas correctas. **Solución comentada:** traductora en 700 con su función; ISBN en 020; páginas en 300; resumen en 520; serie en 490 (y su entrada de serie en campos 8XX si la biblioteca la controla).
 
-### 2. Caza de identidad
+### 2. Indicador de no alfabetización
 
-En un párrafo ficticio con un nombre de institución, un número de proyecto, una frase autorreferencial y un agradecimiento, encuentra todas las señales.
+Calcula el segundo indicador del 245 para «El faro», «Los días», «Un año en el puerto» y «Cartas».
 
-**Criterio:** las reemplazas sin perder información necesaria. **Pista:** piensa en las cuatro capas.
+**Criterio:** cuenta artículo y espacio. **Solución:** 3, 4, 3 y 0. **Pista:** la política puede tratar el artículo indeterminado de forma específica; consúltala.
 
-### 3. Declaración honesta
+### 3. Comparar
 
-Escribe la declaración de conflictos para alguien que evalúa un programa que él mismo diseñó.
+Toma el ONIX de la clase anterior y señala tres datos que no tienen equivalente directo en MARC bibliográfico.
 
-**Criterio:** dice el vínculo y su posible efecto sin dramatizar. **Solución:** nombrar el papel en el diseño y, si hubo alguna salvaguarda, como que otra persona analizó los datos, decirla.
+**Criterio:** explica dónde iría cada uno o por qué no va. **Pista:** precio, disponibilidad y textos comerciales.
 
-### 4. Carta
+### 4. Encuentra el error
 
-Reescribe: «Envío este trabajo extraordinario que sin duda revolucionará el campo».
+Un registro pone dos autoras en un único 100. Corrígelo.
 
-**Criterio:** informa tipo, aporte, adecuación y condiciones en menos de ocho líneas. **Pista:** cambia adjetivos por hechos.
+**Criterio:** 100 para la principal y 700 para la otra. **Pista:** la entrada principal es una sola.
 
-### 5. Envío simultáneo
+### 5. Materias
 
-Un compañero propone enviar a dos revistas «para ganar tiempo». Respóndele.
+Propón dos materias para un ensayo sobre puertos y contrabando, indicando de qué vocabulario serían.
 
-**Criterio:** explicas el daño a terceros y la alternativa legítima. **Pista:** puede preparar la segunda adaptación mientras espera, sin enviarla.
+**Criterio:** término, subdivisión y fuente. **Pista:** no uses palabras libres sin declarar el vocabulario.
 
-### 6. Priorizar
+### 6. Autoridad
 
-Ordena: falta aprobación ética, referencias en estilo equivocado, resumen largo, una figura sin permiso.
+Diseña un mini registro de autoridad para una autora que firma de dos formas.
 
-**Criterio:** justifica con gravedad y costo. **Solución comentada:** ética y permiso primero; el resumen y el estilo son baratos pero deben hacerse antes de enviar.
+**Criterio:** forma preferida, variante y fuente. **Pista:** cita el libro del que tomas cada forma.
+
+### 7. EPUB desde impreso
+
+Di qué cambiarías en un registro impreso para describir su EPUB.
+
+**Criterio de aceptación:** menciona 020, 300, 336 a 338 y 856, con razón. **Pista:** separa lo que describe la obra de lo que describe el soporte.
+
+### 8. Fechas incoherentes
+
+El catálogo no muestra tu libro al filtrar por 2026, pero el 264 dice 2026. ¿Qué revisas?
+
+**Criterio:** revisa las fechas codificadas del 008 y la indexación. **Pista:** los filtros suelen alimentarse del campo codificado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Devuelto sin revisión | No se leyó la guía | Lista de requisitos antes de enviar |
-| Anonimato fallido | Solo se quitaron los nombres | Revisar texto, referencias, archivos y propiedades |
-| Declaraciones genéricas | Se ven como trámite | Redactar con datos de cada caso |
-| Figuras sin permiso | Se asume uso libre | Tabla de origen y licencia |
-| Versión equivocada enviada | Archivos con nombres ambiguos | Carpeta de envío y nombres con fecha |
-| Autor que no aprobó el texto | Prisa | Confirmación escrita de cada uno |
+| El libro se ordena por el artículo | Segundo indicador del 245 en cero | Contar artículo y espacio |
+| La autora aparece dividida | Formas distintas sin control | Usar la forma autorizada y remisiones |
+| Dos ISBN en un solo subcampo | Se abrevia | Un campo 020 por número |
+| Materia en texto libre | No se usa un vocabulario | Elegir término controlado y declarar fuente |
+| Registro copiado de otra edición | No se compara con el objeto | Verificar páginas, fecha y edición |
+| Indicadores copiados sin entender | Se trabaja por imitación | Consultar la definición del campo |
 
-El más grave es presentar como inexistente lo que es un conflicto o una autorización ausente. Un rechazo por formato se arregla; un artículo publicado con una declaración falsa puede terminar en corrección o retractación y daña a todos los firmantes.
-
-Junto a ellos conviene vigilar un fallo discreto: la cifra que cambia entre el resumen, el texto y las tablas. No es deshonestidad, sino versiones mal sincronizadas, pero el revisor no puede saber cuál es la buena y empieza a dudar del resto. Una pasada dedicada solo a números lo resuelve.
-
-El segundo es enviar a varias revistas a la vez. Parece una estrategia privada, pero consume tiempo de personas que no cobran y puede generar publicaciones duplicadas.
+El error más frecuente es copiar sin comparar. El más difícil de detectar es el indicador equivocado, porque la presentación pública parece perfecta.
 
 ## Autoevaluación
 
-**1. ¿Qué conviene comprobar antes de formatear?**
+**1. ¿Qué diferencia hay entre una etiqueta y un subcampo?**
 
 <details><summary>Respuesta</summary>
 
-Que la revista encaje en alcance, tipo admitido, condiciones de acceso y costos y que sea seria. Si no, el formato será trabajo perdido.
+La etiqueta identifica el tipo de campo; el subcampo identifica una parte concreta del dato dentro de ese campo.
 
 </details>
 
-**2. Nombra tres lugares donde puede filtrarse la identidad.**
+**2. ¿Para qué sirve el segundo indicador del 245?**
 
 <details><summary>Respuesta</summary>
 
-El texto visible, las autorreferencias, los nombres de archivo y figuras, y las propiedades del documento con comentarios o control de cambios.
+Para indicar cuántos caracteres iniciales ignorar al ordenar, como el artículo y el espacio.
 
 </details>
 
-**3. ¿Por qué Rosa declara su trabajo en la biblioteca?**
+**3. ¿MARC dice qué es el título?**
 
 <details><summary>Respuesta</summary>
 
-Porque tiene un interés en que el cambio parezca exitoso. Declararlo permite al lector valorar el análisis.
+No. Lo codifica; las normas de contenido dicen cómo determinarlo y transcribirlo.
 
 </details>
 
-**4. ¿Qué no debe hacer una carta de presentación?**
+**4. ¿Por qué una biblioteca puede tener otras materias que la tienda?**
 
 <details><summary>Respuesta</summary>
 
-Repetir el resumen, usar adjetivos grandiosos, ocultar publicaciones previas o presionar sin razón.
+Porque usa sus vocabularios y políticas, con fines de recuperación y no de venta.
 
 </details>
 
-**5. ¿Un porcentaje de similitud demuestra plagio?**
+**5. ¿Cuándo crear un registro nuevo?**
 
 <details><summary>Respuesta</summary>
 
-No. Señala coincidencias que una persona debe interpretar: pueden ser citas correctas, frases de método o copia indebida.
+Cuando el recurso es una edición o formato distinto según las normas aplicables; las correcciones menores no suelen justificarlo.
 
 </details>
 
-**6. ¿Qué haces tras subir los archivos?**
+**6. ¿Qué hace un registro de autoridad?**
 
 <details><summary>Respuesta</summary>
 
-Revisar la vista previa que genera la plataforma, comprobar el acuse de recibo y guardar una copia de lo enviado.
+Fija la forma preferida de un nombre o materia y enlaza variantes para reunir registros.
 
 </details>
 
-**7. ¿Qué pasa si falta una autorización necesaria para una fotografía?**
+**7. ¿Qué campo llevaría una ilustradora?**
 
 <details><summary>Respuesta</summary>
 
-No se incluye hasta tenerla, o se sustituye. Lo que se exige depende de la ley y de la institución; no es asesoría legal.
+Una entrada adicional, 700, con su función en el subcampo correspondiente.
+
+</details>
+
+**8. ¿Por qué el precio no suele estar en el registro bibliográfico?**
+
+<details><summary>Respuesta</summary>
+
+Porque pertenece a la adquisición y los fondos; cambia con el tiempo y no describe la obra.
+
+</details>
+
+**9. ¿Por qué el 245 `$c` puede decir otra cosa que el 100?**
+
+<details><summary>Respuesta</summary>
+
+Porque el primero transcribe lo que figura en el recurso y el segundo registra la forma autorizada del nombre. Cumplen funciones distintas.
+
+</details>
+
+**10. ¿Qué hay que revisar al copiar un registro de una biblioteca?**
+
+<details><summary>Respuesta</summary>
+
+ISBN, edición, fecha, páginas, soporte, fechas codificadas y materias, comparando con el objeto en la mano y la calidad del registro de origen.
 
 </details>
 
@@ -388,87 +444,74 @@ No se incluye hasta tenerla, o se sustituye. Lo que se exige depende de la ley y
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Guía para autores | author guidelines | Reglas de una revista para preparar y enviar trabajos. |
-| Carta de presentación | cover letter | Mensaje al editor que acompaña el envío. |
-| Anonimización | anonymization | Eliminación de datos que identifican a los autores o participantes. |
-| Declaración de financiación | funding statement | Información sobre quién pagó el trabajo y su papel. |
-| Disponibilidad de datos | data availability | Cómo y con qué condiciones se accede a los datos. |
-| Envío simultáneo | simultaneous submission | Mandar el mismo trabajo a varias revistas a la vez. |
-| Detección de similitud | similarity check | Comparación automática de texto con otras fuentes. |
-| Acuse de recibo | acknowledgment | Confirmación de que la revista recibió el envío. |
+| MARC 21 | MARC 21 | Familia de formatos para registros bibliográficos y afines. |
+| Etiqueta | tag | Número de tres cifras que identifica un campo. |
+| Indicador | indicator | Posición que modifica la interpretación de un campo. |
+| Subcampo | subfield | Parte de un campo señalada con un código. |
+| Campo de control | control field | Campo 00X sin indicadores ni subcampos. |
+| Registro de autoridad | authority record | Registro que fija la forma preferida de un nombre o tema. |
+| Catalogación por copia | copy cataloging | Adaptar un registro creado por otra institución. |
+| RDA | Resource Description and Access | Norma de contenido para describir recursos. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `paquete-envio/`: manuscrito, carta de presentación y lista de verificación completa.
+El artefacto es un registro MARC básico con campos, indicadores y subcampos explicados.
 
 Lista de verificación:
 
-- La guía tiene fecha de consulta y está convertida en requisitos.
-- El manuscrito cumple extensión, estructura y estilo.
-- La versión anónima no contiene identidad en ninguna capa.
-- Las declaraciones tienen datos concretos.
-- Cada material ajeno tiene estado de permiso.
-- La carta es honesta y breve.
-- Los autores aprobaron la versión, o se indica que es un ejercicio.
+- Al menos ocho campos, incluidos 020, 100, 245, 264, 300 y 650.
+- Cada indicador y subcampo explicado.
+- Comparación con un registro real y fecha de consulta.
+- Diferencias justificadas.
+- Los datos inventados están marcados.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Cumplimiento | Requisitos ignorados | Lista completa | Contradicciones detectadas y consultadas |
-| Anonimato | Solo portada | Todas las capas | Comprobado por otra persona |
-| Transparencia | Fórmulas vacías | Datos concretos | Explica salvaguardas |
-| Orden | Archivos confusos | Carpeta clara | Versiones y comprobantes guardados |
+| Codificación | Campos mezclados | Campos e indicadores correctos | Justifica decisiones dudosas |
+| Explicación | Solo copia | Explica cada parte | Relaciona con búsqueda y ordenación |
+| Comparación | Sin contraste | Diferencias listadas | Distingue política de error |
 
 ## Límites
 
-Las exigencias varían entre revistas y cambian: esta clase no sustituye a la guía que consultes. No cubre los permisos éticos en profundidad, que dependen de la legislación, de la institución y del tipo de datos, ni es asesoría legal sobre derechos.
+No es un curso de catalogación: las normas de contenido, la puntuación, los vocabularios y las políticas de cada biblioteca son extensos y varían. Los ejemplos están simplificados y no deben cargarse en un sistema real. Las condiciones de depósito legal y catalogación en publicación dependen de la ley y los programas de cada país; no es asesoría legal.
 
-Sobre inteligencia artificial: no subas a servicios externos datos personales ni manuscritos con información sensible, y sigue la política de la revista para declarar el uso. Sobre accesibilidad: tablas editables, encabezados reales y descripciones de figuras facilitan la lectura con tecnologías de apoyo desde el envío.
+Un asistente de IA puede producir registros que parecen correctos con etiquetas o indicadores equivocados; verifica cada campo en la documentación y declara el uso. No son fuente primaria. Los registros también pueden contener datos personales de autores; publica solo lo pertinente.
 
-### ¿Debo enviar la versión final perfecta?
+### ¿Necesito aprender MARC si publico libros?
 
-Envíala correcta y completa. Perfecta no existe y la revisión la cambiará. No uses a los revisores como correctores de un borrador a medias.
+No para catalogar, sí para entender qué datos necesita una biblioteca y leer lo que muestra.
 
-### ¿Y si ya subí un preprint?
+### ¿MARCXML es otro formato?
 
-Declara su existencia y dirección y comprueba que la revista lo acepte antes. En revisión anónima, el preprint puede revelar la autoría; sigue las instrucciones de la revista.
+Es la misma estructura de MARC 21 expresada en XML; cambia la sintaxis, no los campos.
 
-### ¿Puedo pedir que no invite a cierta persona como revisora?
+### ¿Qué hago si el catálogo muestra mi nombre de forma incorrecta?
 
-Muchas revistas permiten indicar a alguien con un conflicto serio, con una razón breve y sobria. No sirve para evitar críticos legítimos, y el editor puede no aceptar la petición. Usa esta posibilidad solo cuando exista un motivo que puedas explicar sin acusar.
+Reúne una prueba de cómo firmas: la portada, la página de créditos y, si lo tienes, tu identificador de autora. Escribe a la biblioteca con el número de control del registro y el ISBN, explica la forma que usas y pregunta cómo la registran según sus normas. Evita pedir que borren una forma establecida; pide que valoren la variante o la remisión. Guarda la respuesta. Si la biblioteca mantiene su criterio, tu ficha maestra puede recoger ambas formas para que tus búsquedas y tus comunicaciones las reconozcan.
 
-### ¿Qué hago si descubro un error justo después de enviar?
-
-Avisa pronto a la redacción, explica qué está mal y pregunta cómo proceder. Puede que permitan reemplazar el archivo antes de la evaluación o que prefieran recibir la corrección con las revisiones. No envíes una segunda vez el mismo trabajo como si fuera otro.
-
-### ¿Cuánto tarda preparar un envío?
-
-No hay un plazo universal. Depende de cuánto se parezca tu borrador a lo que pide la revista y de cuántas autorizaciones falten. Lo previsible es que las declaraciones, los permisos y la aprobación de los coautores tarden más de lo que imaginas, porque dependen de otras personas. Por eso conviene empezar por ellos y dejar el formato para el final, cuando el texto ya no cambie. Anota el tiempo real que te llevó esta vez: te servirá para planificar el siguiente.
-
-### ¿El autor de correspondencia tiene más autoría que los demás?
-
-No. Es quien se comunica con la revista y quien suele atender preguntas después de publicar. La responsabilidad sobre el contenido corresponde a todos los que firman, en los términos que la revista defina.
+No publiques en el proceso datos personales que no hagan falta, como tu fecha de nacimiento o documentos, sin saber para qué se usarán y cómo se guardan.
 
 ## Fuentes
 
-- International Committee of Medical Journal Editors, *Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals*. Qué respalda: autoría, declaraciones y el tratamiento del uso de herramientas de inteligencia artificial (oficial, consultada el 2026-12-26 en el apartado sobre autores y colaboradores).
-- Committee on Publication Ethics, *Core Practices*. Qué respalda: envíos simultáneos, autoría y conflictos (sugerida, no consultada en esta versión).
-- National Information Standards Organization, *CRediT, Contributor Roles Taxonomy*, ANSI/NISO Z39.104-2022. Qué respalda: la declaración de contribuciones (oficial, consultada el 2026-12-26).
-- ORCID, documentación sobre identificadores de investigadores. Qué respalda: la identificación inequívoca de autores (sugerida, no consultada en esta versión).
-- Robert A. Day y Barbara Gastel, *How to Write and Publish a Scientific Paper*. Qué respalda: la preparación y el envío del manuscrito (sugerida, no consultada en esta versión).
+- Library of Congress, *MARC 21 Format for Bibliographic Data*. Qué respalda: campos, indicadores y subcampos (sugerida, no consultada en esta versión).
+- Library of Congress, *MARC 21 Format for Authority Data*. Qué respalda: registros de autoridad (sugerida, no consultada en esta versión).
+- RDA Steering Committee, *Resource Description and Access*. Qué respalda: norma de contenido (sugerida, no consultada en esta versión).
+- IFLA, *International Standard Bibliographic Description (ISBD)*. Qué respalda: puntuación y áreas de descripción (sugerida, no consultada en esta versión).
+- International Organization for Standardization, ISO 2709, formato de intercambio de información. Qué respalda: la estructura de intercambio (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Parte de Estructura de un artículo científico y de Revisión por pares: modelos y ética, porque el anonimato responde al modelo de revisión. Continúa en Plataformas editoriales: OJS y otras, donde verás el envío desde la plataforma, y en Citas, referencias y gestores bibliográficos.
+Se compara con ONIX para libros y se prepara con Metadatos para bibliotecas. Registros MARC en la práctica, en el bloque de biblioteconomía, desarrolla la catalogación a fondo, y Datos de autoridad y control de nombres se apoya en lo visto aquí.
 
-El siguiente paso es Cartas de respuesta a revisores. Cuando tu envío pase la preselección, recibirás informes. Aprenderás a contestarlos punto por punto. Guarda `paquete-envio/`: la versión anónima y la lista serán la base para la siguiente ronda.
+El siguiente paso es BIBFRAME y datos enlazados. Verás cómo se intenta pasar de fichas aisladas a descripciones que se conectan entre sí.
 
 ---
 
 <div align="center">
 
-**[← Clase 28.06](../../28/06/README.md) · [📘 Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.08 →](../../28/08/README.md)**
+**[← Clase 28.06](../../28/06/README.md) · [📘 Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 28.08 →](../../28/08/README.md)**
 
-[⏮ Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [Bloque 29 ⏭](../../../partes/29-revistas-y-publicaciones-seriadas.md)
+[⏮ Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [Bloque 29 ⏭](../../../partes/29-publicacion-cientifica-y-editorial-academica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

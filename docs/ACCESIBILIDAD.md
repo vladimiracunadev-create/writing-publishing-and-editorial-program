@@ -8,7 +8,7 @@
 - **Es lectura, no decoración.** Una parte relevante de los lectores usa tecnología asistiva, y otra parte se beneficia de lo mismo (letra grande, contraste, lectura en movimiento).
 - **Es requisito de mercado.** Bibliotecas, programas educativos y licitaciones piden cada vez más metadatos de accesibilidad y conformidad declarada; en la Unión Europea, la Directiva de Accesibilidad (European Accessibility Act) alcanza a los libros electrónicos (verificar edición vigente y calendario de aplicación).
 - **Es más barata al inicio.** Un libro «nacido accesible» se resuelve en el flujo de edición; remediar un archivo ya cerrado multiplica el trabajo.
-- **Marco internacional.** El Tratado de Marrakech facilita formatos accesibles para personas ciegas o con discapacidad para leer texto impreso; conviene conocer sus límites y su relación con las excepciones de derecho de autor (ver [Parte 36](../partes/36-propiedad-intelectual-y-derechos.md)).
+- **Marco internacional.** El Tratado de Marrakech facilita formatos accesibles para personas ciegas o con discapacidad para leer texto impreso; conviene conocer sus límites y su relación con las excepciones de derecho de autor (ver [Parte 37](../partes/37-propiedad-intelectual-y-derechos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -74,16 +74,16 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-Parte de referencia: [Parte 26 · Digital publishing, EPUB y accesibilidad](../partes/26-digital-publishing-epub-y-accesibilidad.md). Ver también [Parte 27 · Metadatos, identificadores y descubribilidad](../partes/27-metadatos-identificadores-y-descubribilidad.md).
+Parte de referencia: [Parte 27 · Digital publishing, EPUB y accesibilidad](../partes/27-digital-publishing-epub-y-accesibilidad.md). Ver también [Parte 28 · Metadatos, identificadores y descubribilidad](../partes/28-metadatos-identificadores-y-descubribilidad.md).
 
-- [26.09 · PDF accesible](../classes/26/09/README.md)
-- [26.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/26/10/README.md)
-- [26.11 · Texto alternativo y descripciones de imágenes](../classes/26/11/README.md)
-- [26.12 · Estructura semántica y orden de lectura](../classes/26/12/README.md)
-- [26.13 · Lectores de pantalla y pruebas con usuarios](../classes/26/13/README.md)
-- [26.14 · Dislexia, baja visión y otras necesidades](../classes/26/14/README.md)
-- [26.15 · Metadatos de accesibilidad](../classes/26/15/README.md)
-- [26.22 · Auditoría de accesibilidad de un libro existente](../classes/26/22/README.md)
+- [27.09 · PDF accesible](../classes/27/09/README.md)
+- [27.10 · Accesibilidad: principios WCAG y EPUB Accessibility](../classes/27/10/README.md)
+- [27.11 · Texto alternativo y descripciones de imágenes](../classes/27/11/README.md)
+- [27.12 · Estructura semántica y orden de lectura](../classes/27/12/README.md)
+- [27.13 · Lectores de pantalla y pruebas con usuarios](../classes/27/13/README.md)
+- [27.14 · Dislexia, baja visión y otras necesidades](../classes/27/14/README.md)
+- [27.15 · Metadatos de accesibilidad](../classes/27/15/README.md)
+- [27.22 · Auditoría de accesibilidad de un libro existente](../classes/27/22/README.md)
 
 ## 👥 Roles relacionados
 

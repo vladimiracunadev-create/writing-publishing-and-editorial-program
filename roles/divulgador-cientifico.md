@@ -45,13 +45,13 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 
 - Propuesta de libro de divulgación con tesis, público y estructura (clase [12.14](../classes/12/14/README.md)).
 - Artículos de divulgación publicados (clase [12.05](../classes/12/05/README.md)).
-- Dossier de investigación con fuentes primarias y revisión de estado del arte (clases [33.17](../classes/33/17/README.md) y [33.18](../classes/33/18/README.md)).
-- Registro de verificación de cifras, citas y gráficos (clase [33.10](../classes/33/10/README.md)).
+- Dossier de investigación con fuentes primarias y revisión de estado del arte (clases [34.17](../classes/34/17/README.md) y [34.18](../classes/34/18/README.md)).
+- Registro de verificación de cifras, citas y gráficos (clase [34.10](../classes/34/10/README.md)).
 - Guiones de charla, podcast o video con notas de método.
 - Bibliografía anotada y glosario para lectores.
 - Informe de revisión técnica por especialistas.
 - Declaración de conflictos de interés y de uso de IA cuando corresponda.
-- Portafolio de comunicación científica (clase [28.29](../classes/28/29/README.md)).
+- Portafolio de comunicación científica (clase [29.29](../classes/29/29/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -95,19 +95,19 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
   - [12.12 · Estilos de citación: APA, Chicago, MLA, Vancouver](../classes/12/12/README.md)
   - [12.14 · Escribir una propuesta de libro de no ficción](../classes/12/14/README.md)
   - [12.15 · Edición de no ficción: verificación y estructura](../classes/12/15/README.md)
-- **[Parte 28 · Publicación científica y editorial académica](../classes/28/01/README.md)**
-  - [28.01 · Ecosistema de la publicación científica](../classes/28/01/README.md)
-  - [28.03 · Revisión por pares: modelos y ética](../classes/28/03/README.md)
-  - [28.04 · Acceso abierto: vías, licencias y políticas](../classes/28/04/README.md)
-  - [28.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/28/19/README.md)
-  - [28.23 · Preprints y ciencia abierta](../classes/28/23/README.md)
-  - [28.29 · Comunicación científica y divulgación](../classes/28/29/README.md)
-- **[Parte 33 · Investigación y documentación](../classes/33/01/README.md)**
-  - [33.01 · Preguntas de investigación](../classes/33/01/README.md)
-  - [33.06 · Evaluación de fuentes](../classes/33/06/README.md)
-  - [33.10 · Verificación de datos y cifras](../classes/33/10/README.md)
-  - [33.17 · Revisión sistemática y estado del arte](../classes/33/17/README.md)
-  - [33.18 · Proyecto: dossier de investigación para un libro](../classes/33/18/README.md)
+- **[Parte 29 · Publicación científica y editorial académica](../classes/29/01/README.md)**
+  - [29.01 · Ecosistema de la publicación científica](../classes/29/01/README.md)
+  - [29.03 · Revisión por pares: modelos y ética](../classes/29/03/README.md)
+  - [29.04 · Acceso abierto: vías, licencias y políticas](../classes/29/04/README.md)
+  - [29.19 · Integridad: plagio, fabricación y revistas depredadoras](../classes/29/19/README.md)
+  - [29.23 · Preprints y ciencia abierta](../classes/29/23/README.md)
+  - [29.29 · Comunicación científica y divulgación](../classes/29/29/README.md)
+- **[Parte 34 · Investigación y documentación](../classes/34/01/README.md)**
+  - [34.01 · Preguntas de investigación](../classes/34/01/README.md)
+  - [34.06 · Evaluación de fuentes](../classes/34/06/README.md)
+  - [34.10 · Verificación de datos y cifras](../classes/34/10/README.md)
+  - [34.17 · Revisión sistemática y estado del arte](../classes/34/17/README.md)
+  - [34.18 · Proyecto: dossier de investigación para un libro](../classes/34/18/README.md)
 
 ## 📈 Progresión de carrera
 
@@ -122,19 +122,19 @@ La práctica varía según el contexto. El/la científico/a-divulgador/a conoce 
 
 - **Modalidades:** trabajo híbrido entre escritura individual, entrevistas a especialistas y actividades públicas; viajes a congresos y centros de ciencia.
 - **Remuneración:** sueldo en instituciones; regalías y anticipos por libros; honorarios por artículos, charlas y talleres; fondos concursables de divulgación y proyectos de ciencia abierta; consultoría (sin cifras).
-- **Contratación:** contrato de edición para libros, contrato de servicios para colaboraciones; cláusulas de verificación técnica, cesión de imágenes y permisos (ver [36.06](../classes/36/06/README.md), [36.13](../classes/36/13/README.md) y [28.21](../classes/28/21/README.md)).
+- **Contratación:** contrato de edición para libros, contrato de servicios para colaboraciones; cláusulas de verificación técnica, cesión de imágenes y permisos (ver [37.06](../classes/37/06/README.md), [37.13](../classes/37/13/README.md) y [29.21](../classes/29/21/README.md)).
 - **Doble rol:** quienes combinan investigación y divulgación equilibran tiempos y expectativas de evaluación académica.
 - **Independencia:** conviene declarar financiamientos y vínculos con empresas o instituciones.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Simplificar hasta distorsionar; presentar hipótesis como hechos o resultados preliminares como concluyentes.
-- Titulares sensacionalistas que contradicen el contenido ([40.03](../classes/40/03/README.md)).
+- Titulares sensacionalistas que contradicen el contenido ([41.03](../classes/41/03/README.md)).
 - Confiar en una sola fuente o en comunicados de prensa sin leer el estudio original.
-- Reproducir figuras y datos sin permiso o sin respetar licencias ([28.21](../classes/28/21/README.md) y [36.13](../classes/36/13/README.md)).
-- Conflictos de interés no declarados con patrocinadores ([48.06](../classes/48/06/README.md)).
-- Citar revistas depredadoras o preprints sin advertencia ([28.19](../classes/28/19/README.md) y [28.23](../classes/28/23/README.md)).
-- Uso de IA sin verificación: referencias inexistentes y errores plausibles ([32.09](../classes/32/09/README.md)).
+- Reproducir figuras y datos sin permiso o sin respetar licencias ([29.21](../classes/29/21/README.md) y [37.13](../classes/37/13/README.md)).
+- Conflictos de interés no declarados con patrocinadores ([49.06](../classes/49/06/README.md)).
+- Citar revistas depredadoras o preprints sin advertencia ([29.19](../classes/29/19/README.md) y [29.23](../classes/29/23/README.md)).
+- Uso de IA sin verificación: referencias inexistentes y errores plausibles ([33.09](../classes/33/09/README.md)).
 - Consejos de salud sin respaldo ni advertencias adecuadas.
 
 ## ✅ Señales de que estás listo/a

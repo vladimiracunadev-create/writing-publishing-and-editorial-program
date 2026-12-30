@@ -1,371 +1,370 @@
 <div align="center">
 
-# 📗 Clase 29.05 — Gestión de colaboraciones y evaluación
+# 📗 Clase 29.05 — Editorial universitaria y de investigación
 
-**Bloque 29 · Revistas y publicaciones seriadas · clase 5 de 14**
+**Bloque 29 · Publicación científica y editorial académica · clase 5 de 30**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 29.04](../../29/04/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.06 →](../../29/06/README.md)**
+**[← Clase 29.04](../../29/04/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.06 →](../../29/06/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Editor/a de revista y publicaciones seriadas](../../../roles/editor-revista.md)
+**Roles que más usan esta parte:** [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md)
 
 ## Antes de empezar
 
-Tienes una convocatoria publicada y empiezan a llegar envíos. Lo que ocurra ahora decidirá si las autoras vuelven. La gestión de colaboraciones es el conjunto de pasos y reglas con que se recibe cada texto, se lee, se decide y se responde. La evaluación es el juicio dentro de ese recorrido, y depende de los criterios de tu línea editorial.
+Ya sabes distinguir tipos de publicación, cómo se evalúa un artículo y cómo se abre el acceso. Ahora cambias de escala: en vez de mirar un manuscrito, mirarás una institución que publica muchos y que responde ante una universidad o un centro de investigación.
 
-El caso es inventado. Cuaderno del Faro es una revista trimestral de narrativa breve que coordinan Sara Orellana y Julián Araneda. En el último número recibieron cuarenta textos en una bandeja de correo. Algunos quedaron sin abrir, dos autores recibieron respuestas contradictorias, uno fue aceptado por Sara y rechazado después por Julián, y varios jamás supieron qué pasó. Nadie actuó de mala fe; faltaba un sistema.
+El caso conductor es ficticio. La Editorial de la Universidad del Valle Alto, inventada, tiene tres personas contratadas, un comité de siete académicos y un presupuesto anual que apenas alcanza para doce libros. Este semestre han llegado dos originales que compiten por el último cupo. El primero es una historia de los canales de riego de la región, escrita por una investigadora, Loreto Vidal, con fuentes nunca estudiadas; se venderá poco. El segundo es un manual de redacción para estudiantes, de un profesor muy conocido; se venderá mucho, pero repite lo que ya dicen otros manuales. La directora, Amanda Contreras, debe preparar la sesión del comité.
 
-Vas a producir un archivo llamado `flujo-evaluacion.md` con el flujo de recepción y evaluación, una ficha de lectura y tres plantillas de respuesta. Usa los criterios que escribiste en la clase Línea editorial y consejo editorial.
+Vas a producir `ficha-editorial.md`: la ficha de una editorial universitaria o de investigación, real o ficticia, con su misión, comité, flujo de evaluación y financiación, y una decisión motivada sobre dos originales.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Diseñar un flujo con estados, responsables y plazos para cada colaboración.
-2. Construir una ficha de lectura que separe observaciones de decisión.
-3. Manejar lecturas múltiples, desacuerdos y conflictos de interés con reglas escritas.
-4. Redactar respuestas de aceptación, de cambios y de rechazo claras y respetuosas.
-5. Distinguir la evaluación editorial de una revista cultural de la revisión por pares académica.
-6. Medir los tiempos de respuesta y corregir los cuellos de botella.
+1. Explicar la misión de una editorial universitaria y en qué se diferencia de una comercial.
+2. Describir la función de la dirección, el comité editorial, los evaluadores externos y el equipo técnico.
+3. Trazar el flujo de evaluación de un original, con criterios explícitos.
+4. Analizar las fuentes de financiación y la fragilidad de cada una.
+5. Gestionar conflictos entre interés institucional y juicio académico.
+6. Planificar distribución, acceso abierto y preservación con medios limitados.
+7. Redactar una decisión editorial que otra persona pueda auditar.
 
 ## Por qué importa
 
-Quien envía un texto pone algo propio en manos de desconocidos. La forma en que se le trata define la reputación de la revista más que cualquier editorial. Una lectura justa y una respuesta a tiempo atraen buenas colaboraciones; un silencio prolongado las aleja. Y sin registro, el equipo no sabe qué tiene pendiente, qué prometió ni a quién.
+Muchas investigaciones valiosas no tienen público suficiente para que una editorial comercial arriesgue dinero en ellas. Una historia local, una edición de documentos, un estudio sobre una lengua con pocos hablantes: si solo decidiera la venta, buena parte no existiría. Las editoriales universitarias existen, entre otras razones, para que ese conocimiento tenga forma de libro con evaluación seria.
 
-Además, la evaluación es donde la línea se pone a prueba. Si los criterios no aparecen en la ficha, se deciden los textos con otros, a menudo invisibles: la simpatía, la prisa, el cansancio.
+Pero no viven en el aire. Necesitan dinero, personas y reglas. Cuando las reglas son débiles, la editorial se convierte en imprenta de favores: publica a quien tiene influencia, sin evaluación, y pierde la confianza que la distinguía. Cuando son demasiado rígidas o lentas, los autores buscan otra salida. El trabajo de edición académica consiste en gran parte en sostener ese equilibrio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Registro | Cada envío tiene código, fecha y estado | Nada se pierde y se sabe qué está pendiente |
-| Ficha de lectura | Preguntas fijas sobre el texto | Hace comparables las lecturas |
-| Varias lecturas | Juicios independientes antes de deliberar | Reduce puntos ciegos e influencias |
-| Respuesta | Decisión comunicada con razón | Trata con respeto y permite a la autora actuar |
-| Tiempos | Medición de cada etapa | Muestra dónde se atasca el flujo |
+| Misión | Publicar conocimiento con criterio académico | Orienta qué se acepta |
+| Gobierno | Dirección y comité con funciones distintas | Evita decisiones arbitrarias |
+| Evaluación | Filtro, informes externos, decisión | Da garantías al lector |
+| Financiación | Presupuesto, ventas, subsidios, proyectos | Determina cuánto y qué puede publicarse |
+| Conflictos | Autores de la casa, autoridades, donantes | Ponen a prueba la independencia |
+| Difusión | Catálogo, metadatos, distribución, acceso | Sin ella el libro no llega |
 
 ## La idea, paso a paso
 
-### Qué es un flujo editorial
+### Para qué existe
 
-Un **flujo editorial** es el recorrido ordenado de un texto, con estados definidos y reglas para pasar de uno a otro. Sirve para que cualquier miembro pueda responder en cualquier momento tres preguntas: dónde está este texto, quién debe actuar y antes de cuándo. Si no puedes contestarlas, el flujo no existe, aunque haya una bandeja llena de mensajes.
+Una **editorial universitaria** es una unidad de una universidad o ligada a ella que publica obras, normalmente libros y a veces revistas, con criterios académicos. Hay también editoriales de institutos de investigación, academias, museos y organismos públicos que funcionan de modo parecido.
 
-El flujo más simple tiene recepción, lectura, decisión, respuesta y archivo. Uno más completo añade comprobación de requisitos, segunda lectura, deliberación, revisión de la autora y entrega a producción. No conviene complicarlo más de lo que tu equipo puede mantener: un estado que nadie actualiza es peor que no tenerlo.
+Su misión suele combinar tres fines. El primero, **difundir conocimiento** producido dentro y fuera de la institución. El segundo, **certificar** ese conocimiento mediante una selección que otros respeten. El tercero, **servir a una comunidad**, a veces regional o lingüística, que las grandes editoriales no atienden. El peso de cada fin varía y conviene que la editorial lo diga, porque de ahí salen las decisiones. Una editorial que dice servir a la región y publica casi solo manuales universitarios genéricos tiene una misión declarada y otra real.
 
-![Secuencia de seis estados por los que pasa un envío: recibido, revisado, leído, deliberado, respondido y archivado o enviado a edición](../../../assets/diagramas/clases/29-05-1.svg)
+**Límite.** «Universitaria» no garantiza calidad. Hay editoriales universitarias con evaluación rigurosa y otras que imprimen lo que la facultad paga. La pregunta, como en la clase de tipos de publicación, es qué procedimiento declara y si puede verificarse.
 
-La secuencia muestra estados, no tareas sueltas. Cada flecha implica un criterio para avanzar: de recibido a comprobado, cumplir condiciones; de comprobado a leído, asignar a una persona; de deliberado a respondido, tener decisión y razón. La figura simplifica: en la práctica un texto puede volver atrás, por ejemplo de respondido con cambios a leído cuando la autora reenvía. Prevé esos retornos con un estado propio.
+### En qué se distingue de una editorial comercial
 
-### La recepción y el registro
+La editorial comercial que estudiaste en otro bloque vive de vender. Puede publicar obras excelentes y también debe preguntarse cada vez si habrá suficientes compradores. La editorial universitaria pregunta primero por el aporte, sabiendo que tendrá que encontrar cómo pagarlo. No significa que la venta no importe: cada libro que se vende bien puede sostener otro que se vende poco.
 
-Al llegar un envío, haz tres cosas: acusa recibo, asigna un código y anótalo. El acuse puede ser automático y decir qué pasará y cuándo. El código, por ejemplo año y número correlativo, permite hablar del texto sin nombrar a la autora, lo que ayuda si la lectura es anónima.
+![Comparación entre una editorial universitaria y una comercial según la pregunta que domina al decidir publicar](../../../assets/diagramas/clases/29-05-2.svg)
 
-El registro mínimo tiene: código, fecha de recepción, autora, correo, título, género, extensión, estado, lectores asignados, fecha límite de respuesta, decisión y fecha de respuesta. Guárdalo en un solo lugar compartido, con acceso limitado porque contiene datos personales. Dos copias que se actualizan por separado se contradicen pronto.
+La figura simplifica la pregunta que domina en cada caso. Sirve para entender la diferencia de fondo, no para describir a todas: hay editoriales comerciales especializadas en libros académicos con evaluación seria y universitarias muy atentas al mercado. Cuando dos organizaciones parezcan iguales, mira qué ocurre con un original excelente que venderá doscientos ejemplares.
 
-Antes de leer, comprueba requisitos: extensión, formato, que no sea un envío excluido. Si falta algo menor, pide que se corrija en un plazo breve. Si incumple una condición eliminatoria, responde pronto y con claridad. No rechaces por un detalle que no anunciaste.
+### Quién decide y quién hace
 
-### La ficha de lectura
+La **dirección editorial** gestiona: presupuesto, plan, equipo, relación con la universidad, contratos, calendario. A menudo es también quien recibe los originales y organiza la evaluación.
 
-Una **ficha de lectura** es un formulario corto que obliga a mirar lo que importa y a dejar constancia. Debe incluir identificación del texto, resumen en dos líneas, respuesta a cada criterio de la línea, observaciones con ejemplos, recomendación y una declaración de conflicto de interés.
+El **comité editorial** es un grupo de académicos que evalúa la pertinencia, designa o aprueba evaluadores, discute informes y decide o propone la decisión. Su valor está en la diversidad de áreas y en la independencia. Conviene que sus miembros roten, que tengan reglas sobre conflictos y que las reuniones dejen acta.
 
-El resumen de dos líneas es una prueba de lectura: quien no puede resumir no está listo para juzgar. Las observaciones deben señalar un lugar del texto: «el segundo párrafo introduce a la hermana sin que sepamos quién habla» sirve; «el ritmo falla» no basta. La recomendación debe ser una de tres o cuatro opciones claras. Evita las escalas numéricas sin definición, porque un 7 de una persona puede ser un 9 de otra.
+Los **evaluadores externos**, especialistas sin vínculo con el autor, informan sobre cada original, igual que en las revistas, aunque el objeto es distinto: un libro exige juzgar estructura, unidad del argumento, fuentes y público previsto, además de la corrección.
 
-Ejemplo de ficha, con sus cinco criterios: ¿el texto tiene un conflicto reconocible?; ¿la voz es coherente?; ¿el final responde a lo planteado?; ¿la prosa se sigue sin tropiezos no buscados?; ¿aporta algo que no sea previsible? Los criterios cambian según la línea y el género; estos son solo de narrativa breve.
+El **equipo técnico** edita, corrige, diseña, produce, describe y difunde. En editoriales pequeñas, una sola persona hace varias de estas tareas y algunas se contratan fuera.
 
-### Cuántas lecturas y cuán anónimas
+Y está la **universidad**, que asigna recursos, fija normas y a veces quiere influir. La relación sana es que la universidad defina la misión y el presupuesto, y no dicte qué obra concreta se publica.
 
-Dos lecturas independientes reducen el peso de un gusto particular y permiten ver dónde coinciden. Una lectura basta a veces para un primer filtro, con la condición de que los rechazos puedan revisarse en muestra. La lectura **anónima**, o ciega, oculta el nombre a quien lee para reducir el sesgo de reputación o amistad. No es infalible: un estilo o un tema pueden revelar a la autora, y en comunidades pequeñas es casi imposible. Di lo que haces con honestidad, sin prometer un anonimato que no puedes garantizar.
+### El recorrido de un original
 
-Si hay anonimato, quien asigna las lecturas conoce la identidad y debe cuidar los conflictos; si no lo hay, la declaración de vínculos es todavía más necesaria.
+![Seis etapas del recorrido de un original en una editorial universitaria desde la recepción hasta la difusión del libro](../../../assets/diagramas/clases/29-05-1.svg)
 
-### Deliberar y desempatar
+La figura muestra el orden habitual. Cada etapa puede devolver el original a la anterior: un informe pide cambios, el autor reescribe, vuelve a evaluarse. No todos los originales llegan a la última, y eso es parte del sistema, no un fracaso. Deja de representar la realidad cuando un libro nace de un encargo o de un convenio institucional; aun entonces, la evaluación debe existir o declararse su ausencia.
 
-Antes de hablar, cada lector escribe su ficha; si no, la primera opinión expresada arrastra a las demás. En la deliberación, se discuten primero los desacuerdos, mirando el texto y los criterios. Si persiste el desacuerdo, se aplica la regla previa: tercer lector, voto de dirección con motivo escrito o decisión de no publicar en este número con posibilidad de reenvío.
+La **recepción** comprueba que el original esté completo, tenga permisos declarados y encaje en alguna colección. Un original sin bibliografía o con imágenes ajenas sin autorización puede devolverse antes de gastar tiempo de especialistas.
 
-La decisión final considera también el conjunto: un texto bueno puede no entrar porque ya hay tres sobre el mismo asunto o porque faltan páginas. Eso es legítimo, pero hay que decirlo a la autora como lo que es, una razón de espacio o de equilibrio, y no disfrazarlo de defecto del texto.
+La **evaluación externa** pide informes, habitualmente dos, con una pauta que preguntan por aporte, rigor, organización, público y recomendación. Si los informes se contradicen, se pide otro o el comité decide argumentando.
 
-![Cuatro cuadrantes que cruzan la calidad del texto con su encaje en la línea para orientar qué respuesta corresponde](../../../assets/diagramas/clases/29-05-3.svg)
+La **decisión del comité** se apoya en los informes y en el plan de la editorial. Puede ser aprobar, aprobar con cambios, pedir reelaboración o rechazar. Todas deben quedar motivadas.
 
-La matriz cruza dos dimensiones que se confunden. La calidad se refiere a lo bien que funciona el texto; el encaje, a si pertenece a esta publicación. Un cuento excelente de fantasía puede no encajar en una revista de crónica, y decir que es malo sería falso. La matriz orienta, no decide: la calidad y el encaje son grados y hay textos en la frontera.
+El **contrato** fija derechos, plazos, obligaciones de cada parte, pagos si los hay, condiciones de acceso y qué pasa si algo no se cumple. Lo que puede pactarse y sus efectos dependen de la ley aplicable; esto no es asesoría legal.
 
-### Las tres respuestas
+La **edición y producción** trabajan el texto con el autor: corrección de estilo, uniformidad, figuras, índices, pruebas, formatos accesibles.
 
-![Tres columnas que comparan aceptar, pedir cambios y rechazar según qué se comunica y qué compromiso queda](../../../assets/diagramas/clases/29-05-2.svg)
+La **difusión y archivo** asignan ISBN, describen el libro con metadatos, lo ponen en catálogo y canales, envían los depósitos que la ley pida y guardan copias.
 
-La comparación recuerda que cada respuesta crea un compromiso distinto. Aceptar obliga a publicar en las condiciones dichas. Pedir cambios obliga a releer y a responder otra vez. Rechazar libera a la autora para enviar el texto a otro lugar. La figura no muestra la cuarta vía, que muchas revistas usan: la reserva para otro número, que es una aceptación con fecha y debe tratarse como tal.
+### Criterios de evaluación que se puedan explicar
 
-**Aceptación.** Indica número previsto, fecha, qué pasos vienen, qué plazo tendrá la autora para aprobar cambios, qué derechos se acuerdan y qué recibirá. No digas «probablemente saldrá» si ya es una aceptación.
+Un criterio útil se puede aplicar a dos originales y produce una respuesta discutible. «Calidad» no basta. Mejor: **aporte**, qué añade respecto a lo existente; **rigor**, fuentes y método; **pertinencia**, relación con la misión y las colecciones; **legibilidad**, si el texto puede leerlo su público; **viabilidad**, costos, permisos, extensión y plazos; y **necesidad de cambios**.
 
-**Pedido de cambios.** Nombra los cambios concretos, con ejemplos, y distingue lo necesario de lo sugerido. Indica que no es una aceptación y cuál es el plazo. Ofrece retirar el texto si la autora no está de acuerdo.
+Publicar los criterios ayuda a los autores a preparar su envío y protege al comité de la acusación de favoritismo. No impide el juicio: dos personas pueden valorar distinto el aporte. Obliga a que la discrepancia se formule.
 
-**Rechazo.** Agradece sin exagerar, di la razón ligada a un criterio o a una circunstancia, evita juicios sobre la persona, y no prometas lecturas futuras que no harás. Si el volumen impide comentarios individuales, dilo en la convocatoria y en la respuesta.
+**Ejemplo.** Para el manual de redacción, un informe señala: «organiza bien ejercicios, pero no ofrece nada que no esté en manuales disponibles y no justifica por qué el estudiante de esta universidad lo necesitaría». Esa frase permite al autor responder, por ejemplo, incorporando textos producidos por estudiantes de la región, con permiso.
 
-### Cambios que la autora debe aprobar
+### El dinero
 
-Toda edición que altere el sentido, la estructura o la voz requiere consentimiento de la autora. Las correcciones ortotipográficas pueden aplicarse según el acuerdo, pero conviene mostrar las pruebas. Este principio protege a la autora y a la revista. La clase Producción de un número describe las rondas de pruebas.
+Una editorial universitaria suele combinar varias fuentes. El **presupuesto institucional** cubre sueldos y parte de la producción; depende de la salud financiera y de las prioridades de la universidad. Las **ventas** de libros, directas o a través de librerías y plataformas, aportan ingresos variables. Los **fondos concursables** y subsidios financian títulos o colecciones concretas. Los **convenios** y coediciones reparten costos con otra institución. Los **cargos** a autores o proyectos, cuando existen, deben declararse y no sustituir la evaluación.
 
-### La revisión por pares y la revista cultural
+Cada fuente tiene una fragilidad. El presupuesto puede recortarse. Los fondos concursables no se renuevan solos y obligan a escribir propuestas. Las ventas dependen de distribución. Las coediciones requieren acuerdos claros sobre quién conserva qué derechos.
 
-En las revistas académicas se usa la **revisión por pares**: especialistas del área evalúan el método, los argumentos y las pruebas antes de publicar, con modalidades anónimas o abiertas. Ya la viste en Publicación científica y editorial académica. Una revista literaria o cultural no suele hacerla en ese sentido; su lectura se apoya en criterio editorial. Ninguna forma es superior en abstracto: responden a fines distintos. Lo que no conviene es llamar «arbitrado» a un proceso que no lo es. Los índices académicos revisan estas declaraciones; el directorio DOAJ, por ejemplo, exige como regla general al menos dos revisores independientes en las revistas que incluye, con una excepción para ciertas disciplinas de artes y humanidades que admiten revisión editorial.
+**Consecuencia práctica.** Un plan editorial responsable calcula cuántos títulos puede sostener en su peor año razonable, no en el mejor. Prometer a veinte autores cuando hay dinero para doce produce colas de años y pérdida de confianza.
 
-### Plazos y cuellos de botella
+### Cómo se calcula un título
 
-Mide cuántos días pasan entre recepción y respuesta, y entre cada estado. Si la lectura tarda, quizá faltan lectores; si la deliberación tarda, faltan reglas; si la respuesta se retrasa, faltan plantillas o responsable. Un número honesto de días promedio y el caso más lento dicen más que la impresión de que «vamos bien».
+No necesitas cifras reales para entender la lógica. El costo de un libro se divide entre lo que se paga una vez, sin importar los ejemplares, y lo que se paga por cada ejemplar. Lo primero incluye evaluación, corrección, diseño, composición, permisos, índices y el tiempo del equipo. Lo segundo, el papel, la impresión, la encuadernación, el almacenaje y el envío. Cuando las ventas son bajas, los costos fijos pesan muchísimo en cada ejemplar. Por eso un libro académico impreso suele ser caro y por eso la impresión bajo demanda y el formato digital cambian el cálculo, aunque no eliminan los costos fijos.
 
-Define además alertas: un texto sin lectura tras dos semanas, una autora sin respuesta a la fecha límite. Las alertas deben llegar a una persona, no a un grupo.
+**Ejemplo con cifras ficticias y solo para razonar.** Si un libro tiene costos fijos de 3.000 unidades monetarias y cada ejemplar cuesta 5 producirlo, con 200 ejemplares cada uno carga 15 de costos fijos más 5, veinte en total; con 1.000 ejemplares, carga 3 más 5, ocho. No se trata de que la segunda tirada sea mejor: si solo se venden 200, los otros 800 son dinero inmovilizado y espacio. La clase de economía editorial del bloque de datos y analítica profundiza estos cálculos.
 
-### Cuidar a quien lee
+### Conflictos e independencia
 
-La lectura cansa. Leer veinte textos seguidos baja la atención y la paciencia, y los últimos reciben un juicio distinto. Reparte en tandas, rota el orden entre lectores y limita cuántos textos lee cada uno por sesión. Protege también a los lectores de textos con contenidos difíciles: advierte cuando los haya y permite declinar. Este cuidado mejora la justicia, no solo el bienestar del equipo.
+Las editoriales universitarias están rodeadas de relaciones. Autores que son colegas del comité, autoridades con un libro propio, donantes que quieren ver publicado su tema, departamentos que exigen cupo. Ninguna de estas relaciones es ilegítima por existir. El problema es cuando deciden en lugar de los criterios.
 
-### Errores del flujo que no se ven
+Tres medidas reducen el riesgo. La primera, declaración de conflictos por parte de comité y evaluadores, con abstención cuando corresponda. La segunda, evaluadores externos a la institución para autores de la casa. La tercera, registro escrito de los motivos de cada decisión. Si un miembro del comité presenta un libro propio, sale de la reunión, no participa en la elección de evaluadores y la decisión consta en acta.
 
-Hay fallos que no producen un escándalo pero erosionan. El texto que un lector no abrió porque creía que lo tenía otro. La respuesta que se envió con el nombre de la autora anterior. La versión corregida que se guardó con el nombre antiguo y terminó sustituyendo la buena. El cambio de criterio a mitad de la tanda, que hace que los primeros textos se juzguen con una vara y los últimos con otra. Cada uno se previene con un detalle: un estado que diga quién tiene el texto, una revisión antes de enviar, un nombre de archivo con versión, la prohibición de cambiar criterios antes de cerrar la tanda.
+**Contraejemplo.** Un rector pide que un libro suyo se publique en dos meses «sin trámites». La dirección que acepta crea un precedente: cada autoridad posterior pedirá lo mismo. La alternativa no es el desaire, sino explicar el procedimiento y los plazos, y ofrecer si corresponde una edición institucional claramente rotulada como tal, fuera de las colecciones evaluadas.
 
-Si detectas un error propio, por ejemplo una respuesta equivocada, admítelo pronto y explica cómo lo arreglas. Las autoras perdonan antes un error reconocido que una explicación evasiva.
+### Qué puede publicar además de libros
 
-### Cómo escribir una observación útil
+Muchas editoriales universitarias publican revistas, colecciones de documentos de trabajo, libros de texto y obras de divulgación. Cada línea pide una evaluación adecuada a su promesa. Mezclarlas sin rótulo confunde al lector: un catálogo debe decir qué colecciones pasan por evaluación externa y cuáles no.
 
-Las observaciones de las fichas pueden acabar en la carta a la autora, y conviene escribirlas como si ella fuera a leerlas. Una observación útil nombra un lugar del texto, describe el efecto que tuvo en quien leyó y, si es posible, sugiere una pregunta. «En la tercera página la hija pasa de niña a adulta sin una señal, y tuve que releer para entenderlo. ¿Quieres que el salto se note?» enseña algo y deja la decisión a quien escribe. «Mala estructura» no enseña nada.
+### Difusión y acceso
 
-Evita también el impulso de reescribir el texto en el comentario. La ficha no es el lugar para imponer una solución, y una autora que recibe tres versiones de su frase deja de reconocerla. Ofrece el diagnóstico y, como mucho, un ejemplo breve de qué entiendes por la mejora que pides. Si el texto se acepta, la edición llegará después, con su propio diálogo.
+Publicar no es imprimir. Un libro que nadie encuentra no cumple la misión. La difusión requiere metadatos completos, ISBN, clasificación temática, resúmenes, presencia en catálogos y distribuidores, comunicación a bibliotecas y, a menudo, una edición digital accesible. El acceso abierto puede convivir con la venta de la versión impresa; la conveniencia depende de la misión, de los contratos y de la financiación, y conviene decidirlo al inicio y no al terminar.
 
-Y distingue lo que te parece un defecto de lo que es una diferencia de gusto. Escribirlo así, «a mí me habría gustado un final más abierto, pero el que hay funciona», informa sin convertir una preferencia en condición.
+Los depósitos legales y la preservación son obligaciones y cuidados a la vez. Las normas de depósito varían según el país: verifica cuál se aplica.
 
-### Datos, confidencialidad y retención
+### La relación con el autor
 
-Los envíos contienen datos personales y obra inédita. Limita quién accede, no reenvíes textos a terceros sin permiso, no los uses para otros fines y decide cuánto tiempo guardas los rechazados. Una política corta basta: «guardamos los textos no aceptados durante doce meses y luego los borramos». Las obligaciones sobre datos dependen de la ley aplicable.
+En una editorial universitaria el autor suele ser un colega, y eso vuelve delicado decir que no. La relación profesional se apoya en plazos dichos desde el principio, informes compartidos con criterio, respuestas motivadas y una persona de contacto. Explicar qué puede y qué no puede hacer la editorial, por ejemplo cuánto promocionará un libro, evita decepciones posteriores.
 
-Sobre inteligencia artificial: cargar un inédito en un servicio externo puede exponerlo. No lo hagas sin consentimiento, y nunca delegues la decisión editorial a una herramienta.
+### El plan editorial y las colecciones
 
-### Calibrar a quienes leen
+Una editorial que decide libro por libro, sin plan, termina publicando lo que llega primero. El **plan editorial** dice cuántos títulos se prevén en un periodo, qué líneas tienen prioridad, qué colecciones están abiertas y cuánto presupuesto se reserva para imprevistos, como un libro que requiere muchos permisos de imágenes. No es una camisa de fuerza, pero permite decir que no con un argumento y que sí con la seguridad de que habrá recursos.
 
-Dos personas con la misma ficha pueden entender «voz coherente» de modos distintos. La **calibración** es un ejercicio previo en el que todos evalúan los mismos textos y comparan sus fichas antes de que empiece la tanda real. No se busca que coincidan en todo, sino que entiendan igual las preguntas y sepan en qué puntos el juicio es legítimamente distinto.
+Una **colección** agrupa obras con un propósito común: un tema, un enfoque, un público o un tipo de texto, como fuentes documentales o ensayos. Suele tener su propia dirección o coordinación, sus criterios y un diseño reconocible. Las colecciones ayudan al lector a saber qué esperar y ayudan a la editorial a construir una identidad. También pueden convertirse en feudos de una persona que aprueba lo de su círculo, así que las mismas reglas de conflictos y de evaluación deben aplicarse dentro de ellas.
 
-Haz la calibración con tres textos variados: uno claramente bueno, uno claramente flojo y uno dudoso. El dudoso es el que más enseña. Si una persona marca «el final responde a lo planteado» como sí y otra como no, pídeles que señalen qué planteó el texto y dónde lo responde. A menudo descubren que discrepan sobre qué planteaba. La discusión produce ejemplos que puedes añadir a la ficha como guía: «cuenta como respuesta una escena que modifica la situación inicial, aunque no la resuelva».
+**Decisión práctica.** Antes de abrir una colección, responde por escrito: qué vacío cubre, de dónde vendrán los originales, quién la dirigirá y por cuánto tiempo, qué evaluación tendrán sus libros y qué ocurrirá si en dos años no hay envíos suficientes.
 
-Repite una versión corta cuando entre alguien nuevo. El ejercicio cuesta una hora y ahorra muchas discusiones en plena tanda, además de proteger a las autoras de la suerte de haber caído con un lector severo o indulgente.
+### Los permisos como parte de la viabilidad
 
-### Quién puede ver qué
+Los libros académicos suelen incluir fotografías, mapas, tablas o documentos de otros. Cada uno puede requerir autorización del titular de los derechos o del archivo que custodia la pieza, y esas autorizaciones pueden tardar meses, tener costo o limitar formatos, por ejemplo permitir la edición impresa y no la digital abierta. Lo que puede usarse sin permiso y bajo qué condiciones depende de la ley aplicable; no es asesoría legal.
 
-No todo el equipo necesita ver todo. Quien lee un texto sin nombre no necesita el correo de la autora. Quien maqueta necesita el texto final y los datos de autoría que se publicarán, pero no las fichas. Quien lleva las cuentas necesita datos para pagar, no las observaciones de lectura. Separar permisos reduce riesgos y evita que una opinión preliminar llegue a la autora por accidente.
+Por eso la lista de materiales ajenos, con su estado, se pide al autor en el primer envío y no en las pruebas. Una editorial pequeña que descubre en el último mes que la mitad de los mapas no tiene autorización debe elegir entre retrasar, retirar o sustituir, y cualquiera de las tres cuesta.
 
-Las fichas pueden contener frases severas escritas para el equipo. Decide si la autora podrá verlas. Si no, escríbelas igual con respeto, porque los documentos se reenvían, se filtran o se solicitan en ciertos contextos legales, y porque el tono con que se escribe en privado acaba asomando en lo público.
+### Coeditar
 
-### El texto aceptado y lo que se acuerda
+La **coedición** es un acuerdo entre dos o más entidades para publicar un libro repartiendo costos, trabajo o distribución. Es frecuente entre una universidad y un museo, un centro de investigación o una editorial comercial con mejor llegada a librerías. Su atractivo es evidente para quien tiene poco presupuesto.
 
-La aceptación abre un periodo delicado. La autora ya cuenta con la publicación y la revista ya cuenta con el texto. Conviene fijar por escrito, en el momento de aceptar, qué se publica, en qué número previsto, qué autoriza la autora, qué pasa si el número se cancela o se aplaza más de un plazo determinado, cuándo recibirá las pruebas y qué puede pedir en ellas. No hace falta un documento largo para una revista pequeña, pero sí una confirmación clara que ambas partes conserven. La forma jurídica que deba tener depende de la ley aplicable.
+El acuerdo debe responder cuestiones concretas: quién evalúa y con qué criterios, quién aparece como editor, quién administra el ISBN, quién conserva qué derechos y en qué territorios o formatos, cómo se reparten ingresos y qué ocurre si una parte no cumple. Una coedición firmada sin resolver quién puede autorizar una traducción genera problemas años después.
 
-Considera también el caso de la retirada. Una autora puede querer retirar el texto porque lo envió a otro sitio, porque cambió de opinión sobre algo que dice o porque alguien aparece retratado y la relación cambió. Decide hasta qué etapa puede hacerlo sin consecuencias y qué pasa después. Cuanto más avanzada la producción, más costosa es la retirada, pero forzar a alguien a publicar lo que ya no quiere suele acabar peor que rehacer unas páginas.
+### Saber si se está cumpliendo la misión
 
-### Cuando el texto toca a personas reales
+Una editorial universitaria puede medir lo que hace sin reducirlo a las ventas. Algunas preguntas útiles son: cuántos originales se recibieron y cuántos se aprobaron, con qué plazos; cuántos libros tuvieron evaluación externa; cuántos están en acceso abierto y se descargan o consultan; qué bibliotecas los tienen; qué reseñas o citas recibieron; y a qué comunidades llegaron. Cada número tiene límites y ninguno decide solo. Una descarga no es una lectura y una cita puede ser crítica.
 
-Algunas narraciones y crónicas retratan a personas identificables. La evaluación debe incluir la pregunta: ¿este texto puede causar un daño que no se justifica, revelar datos privados o afirmar hechos sin base sobre alguien? No es una pregunta de estilo y no la resuelve la ficha literaria sola. Si aparece la duda, consulta con quien pueda juzgar el aspecto legal, pide a la autora las fuentes o el consentimiento, o considera cambios de nombres y detalles que protejan sin falsear. Las reglas sobre difamación, privacidad e imagen dependen de cada país.
+Lo importante es que la información se revise con regularidad y que cambie algo. Si la mayoría de los originales se rechazan por no encajar, la editorial no está comunicando bien su línea. Si los plazos se duplican, el problema puede estar en la búsqueda de evaluadores y no en el equipo de producción.
 
-La misma atención merece el plagio. Si una frase o una estructura te resulta demasiado familiar, búscala antes de aceptar y conserva lo encontrado. Si confirmas la copia, rechaza con los hechos, sin insultos, y anota el caso. No publiques acusaciones sin fundamento ni compartas nombres con otras revistas sin una base y un proceso definido.
+### Buscar y cuidar a los evaluadores
 
-### Cómo informar el resultado a la comunidad
+En una editorial pequeña, el cuello de botella no suele ser la imprenta sino encontrar quién evalúe. Un libro pide muchas horas de lectura y pocas personas las ofrecen. Conviene mantener un registro de especialistas con sus áreas, los informes que ya hicieron, los plazos que cumplieron y los vínculos que declararon. Ese registro es información personal: se guarda con cuidado, se usa solo para su fin y según la normativa de protección de datos que corresponda.
 
-Después de cada tanda, puedes compartir en términos agregados cuántos textos llegaron, cuántos se aceptaron y en cuánto tiempo se respondió. Nunca publiques nombres de rechazados. La transparencia sobre tiempos y cifras ayuda a las autoras a decidir dónde enviar y obliga al equipo a sostener sus compromisos. Si el plazo medio creció, explica por qué y qué se hará.
+Para encontrar candidatos, mira la bibliografía del propio original, los catálogos de congresos del área, los repositorios y los miembros de comités de revistas. Evita quedarte siempre con quienes responden rápido, porque terminan agotados y sus gustos acaban siendo la línea editorial sin que nadie lo haya decidido. Ofrece a cambio lo que puedas de forma transparente: un plazo realista, una pauta clara, el agradecimiento, a veces un honorario o ejemplares, según las reglas de la universidad.
 
-Incluye en esa información lo que mejoraste desde la tanda anterior, porque muestra que el flujo se revisa. Y abre un canal para que quien recibió una respuesta pueda señalar un error de hecho, por ejemplo que se le atribuyó un incumplimiento de extensión que no existía. Ese canal no es una apelación de gusto: solo corrige errores verificables.
+**Ejemplo.** Para la historia de riego, la dirección no invita al único colega que ha escrito sobre los canales, porque fue director de tesis de Loreto. Busca una historiadora de la agricultura de otra región y un ingeniero que conozca las fuentes municipales. Uno mira el argumento histórico; el otro, si la descripción técnica de las obras es exacta.
 
-### Revisar el flujo después de cada número
+### El calendario como promesa
 
-El flujo también es una hipótesis. Tras cada número, dedica media hora a mirar el registro y a contestar: ¿qué texto esperó más y por qué?, ¿qué paso sobró?, ¿qué pregunta de la ficha nadie usó?, ¿qué plantilla hubo que reescribir a mano? Cambia una o dos cosas, anótalas con fecha y prueba en la tanda siguiente. Cambiarlo todo a la vez impide saber qué funcionó.
+Un libro que se aprueba en marzo no aparece solo. Hay que fijar fechas para la versión corregida del autor, la corrección de estilo, la revisión de esas correcciones, la composición, las pruebas, el índice, los permisos pendientes, la impresión o publicación digital y la difusión. Cada fecha depende de la anterior, y los retrasos se suman.
 
-### El caso del equipo de una sola persona
+Un calendario honesto incluye márgenes. Las vacaciones universitarias, los cierres contables y la disponibilidad del autor, que probablemente tiene clases, son parte de la realidad. Comunica los cambios cuando ocurran y no cuando ya sea tarde. El autor puede necesitar el libro antes de una fecha concreta, como un concurso; si no puedes garantizarla, dilo antes del contrato y no después.
 
-Muchas publicaciones pequeñas las hace una persona, con ayuda ocasional. El flujo sigue valiendo, pero hay que compensar la falta de segunda lectura. Una manera es dejar reposar el texto: leerlo, escribir la ficha, y leerlo otra vez una semana después antes de decidir. Otra es pedir a alguien de confianza que lea los casos dudosos, con la misma ficha y sin conocer tu opinión. También ayuda declarar en la convocatoria que la selección la hace una sola persona, para que quien envía sepa con qué está tratando.
+**Contraejemplo.** Prometer «el libro sale a fin de año» sin un calendario desglosado no es una promesa, es un deseo. Cuando no se cumple, nadie sabe qué falló.
 
-La persona sola tiene un riesgo adicional: la memoria. Sin registro, confía en recordar qué prometió. El registro, aunque sea una tabla de diez columnas, es precisamente la memoria que no tiene, y es lo que permite que alguien la sustituya si se enferma.
+### Cuando el comité no se pone de acuerdo
 
-### Sesgos que entran sin avisar
+Dos miembros creen que un original es excelente y tres que no encaja en la línea. La tentación es votar y pasar al siguiente punto. Antes, conviene preguntar sobre qué discrepan: sobre el aporte, sobre la línea de la editorial o sobre el costo. Son tres discusiones distintas y cada una se resuelve con información diferente. Si se trata del aporte, puede pedirse un tercer informe. Si se trata de la línea, quizá la línea necesita escribirse mejor. Si se trata del costo, se puede buscar apoyo antes de rechazar.
 
-Nadie cree tener sesgos en el momento de leer. Conviene nombrar algunos para vigilarlos. El sesgo de **prestigio** hace que un nombre conocido suba la valoración de un texto mediano. El de **afinidad** premia lo que se parece a lo que uno escribe o ha vivido. El de **orden** favorece o castiga según si el texto llegó antes o después de otro muy bueno. El de **primera impresión** hace que un inicio torpe contamine la lectura de un desarrollo excelente, o que uno brillante disimule un final flojo.
+El voto es legítimo cuando la discusión está agotada, y el acta debe recoger las razones de la mayoría y, si la hay, la posición discrepante. Esa huella protege al comité cuando meses después alguien pregunta por qué se decidió así.
 
-No se eliminan con voluntad. Se atenúan con procedimientos: fichas antes de conversar, lectura sin nombre cuando sea posible, orden rotativo, lectura completa antes de puntuar y, sobre todo, la obligación de señalar un lugar del texto para cada juicio. Una evaluadora que debe escribir «en el párrafo tres…» descubre a veces que su impresión no tenía nada detrás.
+### Qué pasa con los libros ya publicados
 
-Revisa también el conjunto. Si al cabo de tres números casi todo lo publicado viene de un mismo tipo de autor o trata un mismo asunto, puede deberse a la convocatoria, a la difusión o a la lectura. La hoja de resultados agregados permite preguntarlo con datos en la mano, sin acusar a nadie.
-
-### Los textos difíciles de juzgar
-
-Hay géneros y lenguas que tu equipo puede no dominar. Un poema en una lengua que nadie habla, un texto experimental o una crónica sobre un tema técnico exigen un lector con competencia. No disfraces la falta de competencia con un rechazo genérico. Puedes pedir una lectura externa, declarar que ese tipo de envío queda fuera del alcance o admitir que necesitas más tiempo y decirlo a la autora. Lo que no es aceptable es juzgar lo que no se entiende y presentarlo como juicio de calidad.
-
-La lectura externa trae sus propias reglas: quien la hace debe conocer los criterios, comprometerse a la confidencialidad, declarar conflictos y recibir un plazo. Si se le pide gratuitamente, hay que decirlo, reconocerlo de la forma que se haya acordado y no abusar.
-
-### Probar el flujo con un envío de ensayo
-
-Antes de abrir la convocatoria, recorre el flujo entero con un texto inventado. Envíalo, comprueba el acuse, asígnale código, llénale la ficha, delibera con una decisión fingida, redacta la respuesta y archívalo. Anota cada vez que alguien preguntó «¿y ahora qué hago?». Esa pregunta señala un estado sin responsable o una regla sin escribir. Comprueba también que las plantillas no conserven nombres o fechas de ejemplo, que el permiso de acceso a la hoja sea el previsto y que alguien distinto de quien la creó pueda usarla sin instrucciones de viva voz.
-
-La prueba cuesta una tarde y evita que las primeras autoras sean quienes descubran los fallos. Repítela cuando cambies de herramienta, cuando entre una persona nueva o cuando modifiques la ficha, porque cada cambio puede romper un paso que antes funcionaba sin que nadie lo note hasta que un envío se queda sin salida.
+Publicar no termina la responsabilidad. Hay que mantener el catálogo con datos correctos, atender pedidos, corregir errores graves con avisos visibles, renovar o retirar ediciones y preservar los archivos. Un libro académico puede seguir citándose muchos años, así que la pérdida del archivo de composición o de los permisos originales se paga tarde y cara. Guarda contrato, versión final, archivos fuente, permisos, informes y correspondencia relevante en una carpeta por título, con copias en más de un lugar.
 
 ## Ejemplo guiado
 
-Reconstruimos Cuaderno del Faro; los datos son inventados.
+Todo el caso es ficticio, incluidas personas, universidad y cifras.
 
-**Antes.** Correo sin etiquetas, respuestas según quién abría el mensaje.
+### Paso 1: ficha de la editorial
 
-**Paso 1: estados.** Recibido, comprobado, en lectura, en deliberación, respondido (aceptado, cambios, rechazado, reserva), entregado o archivado.
+Editorial de la Universidad del Valle Alto. Misión declarada: publicar investigación y obras de interés para la región. Gobierno: dirección, comité de siete miembros de cuatro facultades y uno externo, con renovación por tercios. Evaluación: dos informes externos por título. Financiación: presupuesto universitario, ventas directas y un fondo concursable regional. Plan: doce títulos al año.
 
-**Paso 2: registro.** Hoja compartida con las columnas descritas. Sara asigna códigos como 2027-014.
+### Paso 2: los dos originales
 
-**Paso 3: lectura.** Dos lecturas independientes por texto, sin nombre en el archivo. Plazo de tres semanas. Regla: si discrepan entre aceptar y rechazar, tercera lectura.
+Loreto presenta trescientas páginas sobre los canales de riego, con archivos sin estudiar y mapas propios. El profesor presenta el manual de redacción. Ambos pasan el filtro formal, aunque el manual incluye textos de estudiantes sin permisos escritos.
 
-**Paso 4: un caso.** El texto 2027-014, «Los guantes», recibe la ficha de Sara: resumen, una mujer guarda los guantes de su padre después de la mudanza; criterios, conflicto presente, voz coherente, final precipitado; observación, el último párrafo explica lo que la escena ya mostraba; recomendación, pedir cambios. Julián recomienda aceptar. Discrepancia entre aceptar y cambios, no entre aceptar y rechazar; se resuelve en deliberación: piden recortar las dos últimas frases y ofrecen publicarlo en el número de otoño si la autora acepta.
+### Paso 3: informes
 
-**Paso 5: respuesta.** «Nos gustó "Los guantes". La voz sostiene el texto y la escena de la mudanza nos pareció precisa. Creemos que las dos últimas frases explican lo que ya muestra la escena y proponemos suprimirlas. No es aún una aceptación: si estás de acuerdo, envíanos la versión antes del 10 de julio y confirmaremos su publicación en octubre. Si prefieres conservarlas, hablamos».
+Para la historia de riego, el primer informe destaca fuentes inéditas y pide reorganizar los dos primeros capítulos; el segundo coincide y pide un índice de lugares. Para el manual, un informe lo considera claro pero redundante; el otro, útil para primer año, recomienda publicar si incorpora ejemplos propios de la región.
 
-**Antes y después.** El mensaje anterior del equipo decía: «El final es flojo, cámbialo». No decía qué cambiar, no aclaraba si estaba aceptado ni ponía plazo. El nuevo da una razón, una acción, un estado y una salida.
+### Paso 4: la sesión del comité
 
-**Paso 6: registro y aprendizaje.** Se anota la fecha de respuesta. A fin de tanda, la hoja muestra que la mediana de respuesta fue de veintiséis días y que dos textos pasaron de cuarenta: ambos esperaban tercera lectura. Acuerdan nombrar un tercer lector antes de la próxima.
+Un miembro es coautor de dos artículos con el profesor y se abstiene, lo que se anota. La directora presenta la matriz de aporte y demanda.
 
-### Segundo caso: un rechazo que abre una puerta
+![Cuatro cuadrantes que cruzan el valor académico de un libro con su demanda esperada para pensar qué publicar y cómo financiarlo](../../../assets/diagramas/clases/29-05-3.svg)
 
-Un autor envía un ensayo sobre faros a Cuaderno del Faro, que publica narrativa breve. Está bien escrito. La ficha marca calidad alta y encaje nulo.
+La matriz ordena la conversación, no decide. La historia del riego cae en alto aporte y baja demanda; el manual, en demanda alta y aporte dudoso. El cuadrante no basta: hay que preguntar qué puede pagarse y qué cambia si el manual se revisa.
 
-**Paso 1: decidir.** No hay deliberación larga: la línea excluye ensayo. La razón es objetiva.
+### Paso 5: decisión y motivo
 
-**Paso 2: redactar.** «Gracias por "Luz de recalada". La prosa es precisa y la historia de los faros nos interesó, pero Cuaderno del Faro publica solo narrativa breve y este texto es un ensayo. No podemos aceptarlo aquí. Revistas de ensayo o de historia local podrían recibirlo bien».
+El comité aprueba la historia del riego, condicionada a los cambios, con edición digital abierta y una tirada corta impresa bajo demanda, y solicita al fondo regional apoyo para los mapas. Pide al autor del manual una nueva versión con permisos y ejemplos propios para evaluarla el próximo semestre, sin reservarle cupo.
 
-**Paso 3: cuidar lo que se promete.** No escriben «te invitamos a enviar más ensayos», porque no los publican, ni «pronto abriremos una sección», porque no está decidido.
+### Antes y después del acta
 
-**Paso 4: revisar la convocatoria.** Este es el tercer ensayo de la tanda; el aviso decía «textos sobre el mar». Corrigen la frase a «cuentos sobre el mar».
+**Primera redacción:** «Se aprueba el libro de Vidal por su interés. El manual queda pendiente».
 
-La enseñanza es que un rechazo puede informar también a quien convoca. Si muchas personas fallan del mismo modo, el problema está en el aviso.
+**Versión final:** «Se aprueba la obra de Vidal por su aporte documental según los dos informes, condicionada a reorganizar los capítulos iniciales y añadir índice de lugares. Se solicita reelaboración del manual: aportar permisos de los textos de estudiantes y justificar su diferencia respecto de obras disponibles. Abstención declarada del miembro coautor». La segunda permite a cualquiera entender qué se decidió y por qué.
 
-Fíjate además en lo que Cuaderno del Faro no hizo: no suavizó la razón hasta volverla irreconocible. Escribir que el texto «no terminó de convencer» habría dejado al autor preguntándose si debía reescribirlo y enviarlo otra vez, cuando el obstáculo era el género y ninguna reescritura lo habría salvado. La claridad ahorra trabajo a ambas partes. También evitó comparar el ensayo con otros envíos o explicar cuántos textos competían, información que no ayuda al autor a decidir nada y que puede sonar a excusa.
+### Caso breve: una editorial de instituto
+
+Un instituto de investigación inventado publica informes y libros. Su director quiere que todo lleve el sello de la editorial. La responsable editorial propone dos sellos: uno para obras evaluadas por especialistas externos y otro, con rótulo de informe, para documentos sin evaluación. El director pierde la comodidad de un solo nombre y el lector gana la posibilidad de saber qué tiene delante.
+
+### Un plan anual con un solo cupo
+
+Volvamos a Amanda un mes después. El comité aprobó la historia del riego y devolvió el manual. Quedan dos propuestas en espera y el fondo regional aún no responde. En su plan escribe tres escenarios. En el favorable, el fondo cubre los mapas y se pueden imprimir más ejemplares. En el medio, el fondo cubre una parte y la edición impresa se hace solo bajo demanda. En el desfavorable, no hay fondo: el libro se publica en digital abierto, con mapas en menor resolución impresa bajo demanda, y el calendario se alarga tres meses porque el equipo reparte el trabajo.
+
+Cada escenario tiene un responsable, una fecha límite para saber cuál ocurre y un mensaje preparado para la autora. La utilidad no es adivinar el futuro, sino no decidir bajo presión cuando llegue la respuesta. Y permite al comité ver que aprobar un original no es lo mismo que tener cómo publicarlo: ambas cosas deben constar.
+
+**Antes:** «Publicaremos cuando haya dinero». **Después:** «Si el quince del mes convenido no hay respuesta del fondo, aplicamos el escenario medio e informamos a la autora por escrito».
 
 ## Práctica
 
-**Materiales.** Cinco textos de prueba, propios o autorizados; tu línea editorial; una hoja de cálculo.
+### Taller: ficha y decisión
 
-**Tiempo.** Unos 120 minutos.
+**Materiales.** La página web de una editorial universitaria o académica real, su política de envíos si la publica, dos descripciones de originales inventados por ti y unos noventa minutos.
 
-1. **Flujo (20 min).** Dibuja estados, criterios de paso y responsables.
-2. **Registro (15 min).** Crea las columnas e ingresa los cinco textos.
-3. **Ficha (20 min).** Redacta la tuya con tus criterios.
-4. **Lectura (30 min).** Evalúa los cinco sin conversar con la otra persona.
-5. **Deliberación (15 min).** Resuelve desacuerdos con tu regla.
-6. **Plantillas (20 min).** Aceptación, cambios y rechazo; rellena una de cada una.
+1. **Misión (10 min).** Copia la declarada y compárala con cinco títulos recientes del catálogo. Anota coincidencias y diferencias en `ficha-editorial.md`.
+2. **Gobierno (15 min).** Dirección, comité, evaluadores: lo que conste. Lo que no, como «no consta».
+3. **Flujo (15 min).** Dibuja el recorrido declarado. Marca los pasos que supones.
+4. **Financiación (15 min).** Fuentes identificables y sus fragilidades.
+5. **Criterios (10 min).** Escribe seis criterios aplicables y una pregunta por cada uno.
+6. **Decisión (20 min).** Aplica los criterios a los dos originales y redacta el acta con abstenciones si corresponde.
+7. **Difusión (5 min).** Para el aprobado, tres acciones concretas y quién las hará.
 
-**Entregables.** `flujo-evaluacion.md`, `ficha-lectura.md`, `plantillas-respuesta.md` y `registro.csv`.
+**Entregables.** `ficha-editorial.md`, con un apartado «acta» y otro «pendiente de verificar».
 
 ## Ejercicios
 
-### 1. Reescribe un rechazo
+### 1. Misión y catálogo
 
-«Lamentamos informarle que su texto no cumple nuestros altos estándares.» Mejóralo.
+Describe una editorial cuya misión diga una cosa y su catálogo otra, y propón un cambio.
 
-**Criterio de aceptación:** razón concreta sin juicio personal. **Pista:** elige el criterio que falló y nómbralo en palabras comunes.
+**Criterio de aceptación:** evidencia concreta de la discrepancia y un cambio posible. **Pista:** puedes cambiar la misión o el catálogo; decide cuál.
 
-### 2. Conflicto de interés
+### 2. Un informe para un libro
 
-Un lector reconoce el estilo de su hermana en un texto anónimo. Escribe qué hace él, qué hace quien asigna y qué queda registrado.
+Redacta las preguntas que enviarías a un evaluador de una monografía.
 
-**Criterio de aceptación:** abstención y sustituto. **Solución comentada:** declarar pronto evita invalidar la tanda.
+**Criterio:** incluyen aporte, estructura, fuentes, público y recomendación, y declaración de conflictos. **Solución comentada:** pide que señale capítulos concretos, no un juicio global.
 
-### 3. Cuello de botella
+### 3. Costos
 
-Con estos datos inventados: recepción a lectura 20 días, lectura 8, deliberación 2, respuesta 15. Di dónde actuar.
+Con las cifras ficticias del ejemplo, calcula el costo por ejemplar con 500 ejemplares y explica qué pasa si se venden 150.
 
-**Criterio de aceptación:** justificas la prioridad. **Pista:** la espera inicial y la de respuesta son las mayores.
+**Criterio:** el cálculo separa fijos y variables. **Solución:** 3.000 entre 500 son 6, más 5, 11 por ejemplar; si solo se venden 150, el costo total de producir 500, 5.500, debe cubrirse con esas ventas, o sea cerca de 37 por ejemplar vendido.
 
-### 4. Cambios pedidos o rechazo
+### 4. El libro de la casa
 
-Decide qué harías con un texto que encaja, tiene una idea valiosa y exige reescritura completa, en un equipo sin editor disponible.
+El decano presenta un libro. Escribe el procedimiento para evaluarlo sin trato especial.
 
-**Criterio de aceptación:** consideras la capacidad. **Pista:** no prometas un acompañamiento que no existe.
+**Criterio:** evaluadores externos, abstención de vinculados, mismo plazo y registro escrito. **Pista:** piensa quién elige a los evaluadores.
 
-### 5. Simultáneos
+### 5. Carta de rechazo
 
-Una autora avisa que su texto fue aceptado en otro lugar cuando ya lo tienes en deliberación. Escribe tu respuesta y el registro.
+Redacta una respuesta de rechazo para el manual, útil y respetuosa.
 
-**Criterio de aceptación:** felicitas, cierras el expediente y liberas a los lectores. **Pista:** revisa qué dijiste en la convocatoria.
+**Criterio:** dice el motivo principal y, si corresponde, qué podría cambiarlo, sin promesas. **Pista:** evita «no encaja» sin explicación.
+
+### 6. Sostener un título
+
+Propón tres formas de financiar la historia del riego y el riesgo de cada una.
+
+**Criterio:** ninguna compromete la independencia de la decisión. **Solución comentada:** un donante puede financiar si no participa en la evaluación y su aporte se declara.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Textos sin leer meses | No hay registro ni asignación | Código, estado y responsable por envío |
-| Dos respuestas contradictorias | Cada quien contesta por su cuenta | Una sola persona responde tras deliberar |
-| Juicios que arrastran | Se habla antes de escribir | Fichas independientes primero |
-| Rechazos que ofenden | Se juzga a la persona | Razón sobre el texto y el criterio |
-| Cambios sin plazo | Plantilla incompleta | Fecha, cambios y estado explícitos |
-| Aceptados olvidados | No hay paso a producción | Estado propio y entrega con responsable |
+| Publicar por influencia | Falta de procedimiento | Criterios escritos, evaluación externa y actas |
+| Comité que nunca se reúne | Nombres sin función | Reglas de participación y rotación |
+| Cola de años | Se aprueba más de lo que se puede pagar | Plan anual realista |
+| Libro invisible | Sin metadatos ni distribución | Planificar difusión desde el contrato |
+| Permisos descubiertos en pruebas | No se revisaron al recibir | Lista de permisos en la recepción |
+| Sello igual para todo | Comodidad administrativa | Distinguir obras evaluadas y no evaluadas |
 
-El error más grave es aceptar sin haber acordado internamente, porque rompe la palabra dada. Ninguna decisión sale de la revista antes de que el equipo autorizado la tome según su regla.
+El más grave es publicar por influencia, porque destruye el único capital propio de una editorial universitaria: la confianza en que su sello significa algo. El daño no se ve en el primer caso, se ve cuando un autor bueno decide no enviar su obra allí.
 
-El segundo es el silencio. Cada envío sin respuesta es una deuda, y se acumulan.
+El segundo es prometer demasiado. Los autores académicos tienen plazos de carrera; un libro que iba a salir en un año y sale en tres puede costarles un concurso.
 
 ## Autoevaluación
 
-**1. ¿Qué tres preguntas debe responder el flujo?**
+**1. ¿Cuál es la diferencia central con una editorial comercial?**
 
 <details><summary>Respuesta</summary>
 
-Dónde está el texto, quién debe actuar y antes de cuándo.
+El criterio dominante: aporte y servicio a la comunidad académica antes que venta esperada. La venta sigue importando para sostener el plan, pero no decide sola.
 
 </details>
 
-**2. ¿Por qué escribir la ficha antes de deliberar?**
+**2. ¿Qué hace el comité editorial y qué no debería hacer la universidad?**
 
 <details><summary>Respuesta</summary>
 
-Para que los juicios sean independientes y la primera opinión no arrastre al resto.
+El comité evalúa pertinencia, gestiona la evaluación y decide o propone. La universidad define misión y recursos, pero no debe dictar la publicación de una obra concreta.
 
 </details>
 
-**3. ¿En qué se distinguen calidad y encaje?**
+**3. ¿Por qué se piden evaluadores externos a la institución para autores de la casa?**
 
 <details><summary>Respuesta</summary>
 
-La calidad es cómo funciona el texto; el encaje, si pertenece a la línea de esta publicación.
+Para reducir conflictos personales y jerárquicos que podrían torcer el juicio, y para que el lector confíe en que la obra no se publicó por pertenencia.
 
 </details>
 
-**4. ¿Pedir cambios es aceptar?**
+**4. ¿Qué diferencia un costo fijo de uno por ejemplar?**
 
 <details><summary>Respuesta</summary>
 
-No, salvo que se diga expresamente. Debe constar el estado y el plazo.
+El fijo se paga una vez aunque se venda poco, como edición y diseño; el variable crece con cada ejemplar, como impresión y envío. En tiradas cortas pesan los fijos.
 
 </details>
 
-**5. ¿Qué limita el anonimato?**
+**5. ¿Qué debe contener un acta de decisión útil?**
 
 <details><summary>Respuesta</summary>
 
-El estilo, el tema y las comunidades pequeñas pueden revelar la identidad.
+Qué se decidió, con qué informes y criterios, qué condiciones quedan, abstenciones por conflicto y plazos.
 
 </details>
 
-**6. ¿Cuándo llamar arbitrada a una revista?**
+**6. ¿Por qué distinguir sellos o colecciones evaluadas?**
 
 <details><summary>Respuesta</summary>
 
-Solo si aplica revisión por pares conforme a lo que declara; una lectura editorial no lo es.
+Para que el lector y la comunidad sepan qué garantía tiene cada obra y no atribuyan evaluación a la que no la tuvo.
 
 </details>
 
-**7. ¿Qué datos no necesita guardar el registro más allá de lo necesario?**
+**7. ¿Qué es la primera pregunta financiera de un plan editorial?**
 
 <details><summary>Respuesta</summary>
 
-Cualquier dato personal que no sirva para gestionar el envío; además se fija un plazo de borrado.
-
-</details>
-
-**8. ¿Cómo tratar un rechazo por espacio?**
-
-<details><summary>Respuesta</summary>
-
-Diciendo que la razón es de espacio o equilibrio, sin inventar defectos.
+Cuántos títulos se pueden sostener en un año malo razonable, con sus costos fijos y la difusión incluida.
 
 </details>
 
@@ -373,85 +372,83 @@ Diciendo que la razón es de espacio o equilibrio, sin inventar defectos.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Flujo editorial | editorial workflow | Recorrido ordenado de un texto con estados y responsables. |
-| Ficha de lectura | reader's report | Formulario donde se registra la evaluación. |
-| Revisión por pares | peer review | Evaluación por especialistas del área antes de publicar. |
-| Evaluación anónima | blind review | Lectura en la que se oculta la identidad de una o ambas partes. |
-| Desempate | tie-break | Regla para resolver desacuerdos. |
-| Reserva | holding | Texto aceptado para un número posterior. |
-| Cuello de botella | bottleneck | Etapa que retrasa todo el flujo. |
-| Retención | retention | Tiempo que se conservan los datos y archivos. |
+| Editorial universitaria | university press | Unidad que publica con criterios académicos en o junto a una universidad. |
+| Comité editorial | editorial board | Grupo académico que evalúa y orienta decisiones. |
+| Evaluador externo | external reader | Especialista sin vínculo con el autor que informa sobre un original. |
+| Coedición | co-publication | Acuerdo para publicar repartiendo costos y derechos. |
+| Costo fijo | fixed cost | Gasto que no depende del número de ejemplares. |
+| Costo variable | variable cost | Gasto que crece con cada ejemplar. |
+| Acta de decisión | minutes | Registro escrito de lo resuelto y sus motivos. |
+| Depósito legal | legal deposit | Obligación de entregar ejemplares a instituciones según la norma aplicable. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `flujo-evaluacion.md` con la ficha de lectura y las tres plantillas de respuesta.
+El artefacto es `ficha-editorial.md`: la ficha de una editorial universitaria con misión, comité, flujo de evaluación y financiación, y una decisión motivada.
 
 Lista de verificación:
 
-- Cada estado tiene criterio de entrada y responsable.
-- El registro incluye fecha límite de respuesta.
-- La ficha usa los criterios de la línea y declara conflictos.
-- Hay regla de desempate.
-- Las tres plantillas indican estado, razón o condiciones y plazo.
-- Está escrito cuánto se guardan los textos no aceptados.
+- La misión está citada o declarada como ficticia.
+- Constan funciones de dirección, comité y evaluadores.
+- El flujo tiene etapas y devoluciones posibles.
+- Las fuentes de financiación muestran sus riesgos.
+- Los criterios son aplicables y cada uno tiene su pregunta.
+- El acta explica la decisión y las abstenciones.
+- Lo supuesto está separado de lo verificado.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Flujo | Lista de tareas | Estados y responsables | Incluye retornos y alertas |
-| Ficha | Opinión libre | Criterios fijos | Observaciones localizadas y declaración |
-| Respuestas | Genéricas | Claras y corteses | Diferenciadas y verificables contra el registro |
+| Gobierno | Nombres sin función | Funciones claras | Incluye conflictos y rotación |
+| Evaluación | Juicio global | Criterios y flujo | Aplica criterios a casos comparables |
+| Economía | Ausente | Fuentes y costos | Escenario de año malo |
+| Decisión | Sin motivo | Motivada | Auditable por un tercero |
 
 ## Límites
 
-Esta clase no reemplaza las guías de ética de publicación de las disciplinas académicas ni cubre la gestión de acusaciones de plagio o fraude, que requieren procedimientos propios. Los contratos, las cesiones y la protección de datos dependen de la ley aplicable; no es asesoría legal.
+No describe la organización de ninguna editorial real. Las normas de depósito, contratación y compras de una universidad dependen de la ley y de sus reglamentos: esto no es asesoría legal. Las cifras de costos del ejemplo son ficticias y solo sirven para razonar.
 
-Las convenciones varían entre comunidades: en algunas se espera un comentario detallado aunque se rechace y en otras no. Declara la tuya. Sobre inteligencia artificial: no entregues textos ajenos a servicios externos sin permiso, no uses puntuaciones automáticas para decidir y declara cualquier apoyo. Para accesibilidad, ofrece formatos legibles y vías de envío alternativas, y escribe las respuestas en lenguaje claro.
+No trata a fondo la propuesta de libro ni el trabajo con el autor, que ocupan una clase propia, ni la dirección de la editorial como empresa. Sobre accesibilidad: planifica formatos digitales accesibles desde el inicio. Sobre inteligencia artificial: no envíes originales confidenciales a servicios externos sin autorización, y no delegues la decisión de publicar. Ética: declara apoyos de donantes y convenios.
 
-### ¿Debo dar comentarios a todos?
+### ¿Puede una editorial universitaria cobrar al autor?
 
-No es obligatorio, pero sí conviene decir de antemano qué se ofrecerá. Si das comentarios, que sean útiles y sobre el texto.
+Algunas piden aportes de proyectos o instituciones. Debe declararse, no puede sustituir la evaluación y conviene que no excluya a quienes no pueden pagar. Verifica la política concreta.
 
-### ¿Qué hago con una autora que responde molesta?
+### ¿Qué hago si un autor pide ver los informes completos?
 
-Lee, deja pasar un día y contesta con serenidad repitiendo la razón. No reabras la decisión por presión; sí corrige un error de hecho si existe.
+La respuesta depende de las reglas que la editorial haya declarado antes de pedirlos. Muchas comparten los comentarios destinados al autor sin revelar la identidad del evaluador, y reservan lo confidencial. Si nadie avisó al evaluador de que su texto se compartiría, no lo entregues sin consultarlo. Para el autor es valioso recibir las razones; para el evaluador, saber de antemano quién leerá lo que escribe.
 
-### ¿Cuánto debe tardar una respuesta?
+### ¿Puede publicarse un libro sin evaluación externa?
 
-No hay una cifra universal. Lo importante es que la anuncies, la cumplas y avises si no llegarás. Si tu equipo tarda cuatro meses de manera habitual, dilo en la convocatoria: quien envía sabrá decidir.
+Puede publicarse, pero debe saberse. Un catálogo institucional, una memoria o un libro conmemorativo pueden tener sentido sin informes de especialistas. Lo que no corresponde es presentarlo con la misma garantía que las obras evaluadas. Un rótulo claro en la colección y en la descripción evita que el lector asuma un control que no existió.
 
-### ¿Puede la autora pedir una segunda lectura?
+### ¿Cómo sé si una editorial universitaria es seria?
 
-Puedes ofrecerla en casos de error verificable de procedimiento, por ejemplo si se aplicó un criterio que la convocatoria no anunció. No la conviertas en una vía para insistir sobre el gusto.
+Busca lo mismo que en otros canales: un procedimiento de evaluación descrito, un comité con personas identificables y activas, criterios públicos, colecciones con líneas claras, datos de contacto y libros que se puedan localizar en bibliotecas. Pregunta a un autor que haya publicado allí cuánto tardó y qué recibió como respuesta. La experiencia de otros no sustituye a las normas, pero muestra cómo se aplican.
 
-### ¿Qué hago con un texto anterior a una nueva regla?
+### ¿Debe publicar solo a sus académicos?
 
-Se evalúa con las condiciones que estaban anunciadas cuando se envió. Las reglas nuevas rigen desde la siguiente convocatoria.
-
-### ¿Se guarda la ficha de un texto rechazado?
-
-Consérvala el mismo tiempo que el envío y bórralas juntas. Guardar juicios sobre personas sin necesidad ni plazo crea un riesgo que no aporta nada a la revista; si quieres aprender de ellos, resume los patrones sin nombres.
+Depende de su misión. Publicar solo a los de la casa reduce el riesgo de colas y refuerza la identidad, y aumenta los conflictos y limita la diversidad. Lo sano es decirlo con claridad.
 
 ## Fuentes
 
-- Committee on Publication Ethics (COPE), *Core Practices*. Qué respalda: procesos de revisión, conflictos de interés y comunicación de decisiones (sugerida, no consultada en esta versión).
-- Directory of Open Access Journals, *Guide to applying*, https://doaj.org/apply/guide. Qué respalda: los requisitos de revisión por pares y la excepción de revisión editorial en artes y humanidades (oficial, consultada el 2026-12-26).
-- Public Knowledge Project, documentación de Open Journal Systems. Qué respalda: estados de un envío en plataformas de gestión editorial (sugerida, no consultada en esta versión).
-- Council of Science Editors, recursos sobre políticas editoriales. Qué respalda: buenas prácticas de comunicación de decisiones en revistas académicas (sugerida, no consultada en esta versión).
-- Judith Butcher, Caroline Drake y Maureen Leach, *Butcher's Copy-editing*, Cambridge University Press. Qué respalda: la relación entre autora y editora sobre cambios (sugerida, no consultada en esta versión).
+- Association of University Presses, materiales sobre el papel de las editoriales universitarias y la evaluación por pares. Qué respalda: la misión y las prácticas de evaluación (sugerida, no consultada en esta versión).
+- John B. Thompson, *Books in the Digital Age*, 2005. Qué respalda: la economía y organización de la edición universitaria (sugerida, no consultada en esta versión).
+- Committee on Publication Ethics, *Core Practices*. Qué respalda: conflictos de intereses y decisiones editoriales (sugerida, no consultada en esta versión).
+- UNESCO, *Recomendación sobre la Ciencia Abierta*, 2021. Qué respalda: la relevancia del acceso y de la publicación institucional (sugerida, no consultada en esta versión).
+- Agencia Internacional del ISBN, manual del usuario del ISBN. Qué respalda: la identificación de libros y ediciones (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Este flujo aplica los criterios de Línea editorial y consejo editorial y consume la convocatoria de Convocatorias y calendarios. La revisión por pares remite a Publicación científica y editorial académica. Los textos aceptados pasan a Producción de un número.
+Se apoya en Tipos de revistas, libros y actas y en Acceso abierto: vías, licencias y políticas. Continúa en Libros académicos: propuesta, evaluación y producción y en Edición de actas y volúmenes colectivos. El bloque de editorial tradicional y cargos y el de la editorial como empresa permiten comparar la gestión.
 
-El siguiente paso es Producción de un número: qué ocurre con un texto desde que se acepta hasta que llega a las manos de alguien. Lleva contigo el registro, porque allí empieza otra lista de estados.
+El siguiente paso es Estructura de un artículo científico. Volvemos al texto para ver cómo se organiza un artículo y por qué cada sección tiene una función. Guarda `ficha-editorial.md`: el criterio de decidir con razones escritas reaparecerá en la gestión de decisiones editoriales.
 
 ---
 
 <div align="center">
 
-**[← Clase 29.04](../../29/04/README.md) · [📘 Bloque 29](../../../partes/29-revistas-y-publicaciones-seriadas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.06 →](../../29/06/README.md)**
+**[← Clase 29.04](../../29/04/README.md) · [📘 Bloque 29](../../../partes/29-publicacion-cientifica-y-editorial-academica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 29.06 →](../../29/06/README.md)**
 
-[⏮ Bloque 28](../../../partes/28-publicacion-cientifica-y-editorial-academica.md) · [Bloque 30 ⏭](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+[⏮ Bloque 28](../../../partes/28-metadatos-identificadores-y-descubribilidad.md) · [Bloque 30 ⏭](../../../partes/30-revistas-y-publicaciones-seriadas.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

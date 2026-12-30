@@ -1,425 +1,342 @@
 <div align="center">
 
-# 📗 Clase 42.14 — Economía de la industria del libro
+# 📗 Clase 42.14 — Edición en el siglo XX: grandes casas
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 14 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 14 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.13](../../42/13/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.15 →](../../42/15/README.md)**
+**[← Clase 42.13](../../42/13/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.15 →](../../42/15/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-La clase anterior miró el catálogo de una editorial. Ahora abres el precio de un solo ejemplar y sigues el dinero: quién cobra, cuánto, por qué función y con qué riesgo. De cadena de suministro, distribución y ventas traes los canales; de la editorial como empresa, la diferencia entre ingreso, costo y margen; de la historia de las grandes casas, la idea de que la concentración cambia el poder de negociación.
+En Editoriales latinoamericanas y chilenas: historia viste cómo se armó la edición en la región, entre mercado, Estado y política. En La editorial como empresa, si la estudiaste, conociste el capital, el flujo de caja y el riesgo. Esta clase cruza ambas miradas en el siglo XX, cuando aparecen o se consolidan casas cuyo nombre todavía pesa, surge el agente literario como intermediario habitual y, hacia el final del siglo, muchos sellos pasan a manos de grupos grandes.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Lucía Paredes recibe una pregunta de una autora ficticia, Camila Rojas: «El libro cuesta 22 y a mí me tocan 2. ¿Quién se queda con el resto?». Lucía quiere contestar con un diagrama honesto, no con una defensa ni con una queja.
+El caso conductor es inventado. Camila Ortúzar entra como asistente en una editorial mediana con sesenta años de historia. En su primera reunión oye dos relatos opuestos. Una editora veterana dice: «Esta casa la hizo un hombre con olfato; desde que llegaron los números se acabó la literatura». El jefe comercial responde: «El olfato era tener un par de libros escolares que pagaban todo lo demás». Le piden preparar un documento sobre la historia de la casa. Camila necesita un método para no elegir bando antes de mirar.
 
-Vas a producir `reparto.md`: un **diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje**. Los porcentajes de esta clase son supuestos de ejercicio, inventados. No describen el mercado de ningún país. En tu entregable, cada uno debe tener su fuente real o decir claramente que es un supuesto.
+Vas a producir `caso-editorial-sigloxx.md`: un estudio de caso de una casa editorial del siglo XX con fundación, catálogo, estrategia y fuentes. Usarás una casa real que puedas documentar; la de Camila es ficticia y sirve para entrenar la mirada.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Seguir el dinero de un ejemplar desde el precio de venta hasta cada participante.
-2. Distinguir descuento comercial, comisión, costo directo, costo fijo, regalía y margen.
-3. Explicar qué cambian la venta en firme, la consignación y las devoluciones.
-4. Calcular el margen de una tirada y su punto de equilibrio en ejemplares.
-5. Comparar el reparto entre canales y formatos con supuestos declarados.
-6. Explicar la concentración y el poder de negociación sin afirmar más de lo que los datos permiten.
+1. Explicar cómo un catálogo de autor y un fondo sostienen económicamente una editorial.
+2. Describir las funciones del editor como seleccionador, acompañante y gestor de riesgo.
+3. Explicar para qué aparecieron los agentes literarios y qué cambiaron en la negociación.
+4. Describir qué es la concentración en grupos y sus efectos posibles, sin darlos por automáticos.
+5. Separar en un relato de éxito la decisión editorial de las condiciones que la hicieron posible.
+6. Construir un estudio de caso con fuentes de distinta naturaleza y con sus límites declarados.
 
 ## Por qué importa
 
-Quien no sabe cómo se reparte el precio toma malas decisiones: fija precios que no cubren costos, promete condiciones que no puede cumplir, acusa a un eslabón de quedarse con todo o ignora el riesgo que otro asume. El reparto no es una tarta que alguien corta a voluntad: cada porción paga una función, y las funciones se negocian.
+Los nombres que ves en los lomos de una librería cuentan historias de adquisiciones. Un sello que parece independiente puede pertenecer a un grupo; una colección de prestigio puede haber nacido en una casa que ya no existe. Para quien quiere publicar, eso cambia dónde presentar un manuscrito, con quién negocia y qué ocurre si la editorial se vende. Para quien quiere trabajar en el sector, cambia qué criterios se aplican en las reuniones.
 
-Además, el porcentaje por sí solo engaña. Una librería que retiene 40 % no gana 40 %: con eso paga local, personal, caja y los libros que no vende. Una editorial que recibe 9 de cada 22 tampoco gana 9.
+Hay además un motivo intelectual. El siglo XX produjo un relato muy atractivo: el editor genial que descubre autores que nadie quería. Algunos episodios son reales y admirables. Pero si te quedas en el relato, no aprendes nada transferible: el olfato no se puede copiar. Las condiciones, en cambio, sí se pueden analizar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Precio de venta | Lo que paga el lector | Es el punto de partida |
-| Descuento | Parte que retiene quien vende | Define lo que recibe la editorial |
-| Distribución | Servicio de almacén, envío y cobro | Tiene costo propio |
-| Regalía | Pago a la autoría según contrato | Depende de la base |
-| Devoluciones | Ejemplares que regresan | Trasladan riesgo |
-| Concentración | Pocos actores con mucho volumen | Cambia la negociación |
+| Catálogo de autor | La casa publica varias obras de la misma persona | El valor se acumula y se defiende |
+| Fondo | Ventas lentas y sostenidas | Financia la novedad y el riesgo |
+| Editor | Selecciona, mejora y apuesta | Su juicio tiene efectos, dentro de límites |
+| Agente | Representa al autor y negocia | Reequilibra la información y el poder |
+| Concentración | Unos grupos compran sellos | Cambia capital, distribución y criterios |
 
 ## La idea, paso a paso
 
-### Precio de venta al público
+### Qué hacía «grande» a una casa
 
-El **precio de venta al público**, o PVP, es lo que paga quien compra. En algunos países lo fija la editorial por ley y en otros lo decide cada vendedor. Además puede incluir un impuesto sobre el consumo, con tasas y exenciones que cambian de un país a otro y entre formatos. Averigua la regla aplicable antes de calcular; no es asesoría tributaria.
+«Grande» puede significar tres cosas que conviene separar. **Grande por tamaño**: muchos títulos, empleados e ingresos. **Grande por prestigio**: un catálogo que críticos, premios y lectores consideran valioso. **Grande por duración**: décadas de actividad continua. Una casa puede tener una sin las otras. Hubo sellos diminutos con un prestigio enorme y empresas muy grandes cuyo nombre nadie recuerda.
 
-En el caso inventado, el PVP es de 22 unidades monetarias e incluye un impuesto supuesto del 10 %. Sin impuesto, el precio es de 20: 22 dividido por 1,10. El impuesto son 2 y no pertenece a ningún participante de la cadena.
+Cuando alguien diga «las grandes casas», pregunta cuál de los tres sentidos usa. La respuesta cambia qué datos necesitas: cifras para el tamaño, recepción para el prestigio y fechas para la duración.
 
-Un error frecuente es calcular «el 10 % del impuesto» como 2,2, restando sobre el precio con impuesto. Si el impuesto se suma sobre el neto, se divide; no se resta el porcentaje al total.
+### Un mapa de nombres conocidos
 
-### La librería y su descuento
+A comienzos del siglo XX y en sus primeras décadas se fundaron o afirmaron casas que aún se citan. En Francia, **Gallimard**, nacida en 1911 ligada a la *Nouvelle Revue Française*. En Estados Unidos, **Alfred A. Knopf**, fundada en 1915; **Simon & Schuster**, en 1924; y **Random House**, en la segunda mitad de los años veinte. En Italia, **Einaudi**, en 1933. En Alemania, **Suhrkamp**, en 1950, a partir de una historia ligada a la casa S. Fischer. En el mundo hispano, las que viste en la clase anterior.
 
-La editorial o su distribuidora suelen vender a la librería con un **descuento** sobre el precio sin impuesto. Si el descuento es 40 %, la librería paga 12 por un libro que vende a 20 más impuesto, y retiene 8 como margen bruto. Con ese margen paga arriendo, sueldos, electricidad, sistemas, mermas y el costo de tener libros que pasan meses en la estantería.
+No memorices la lista. Úsala para observar un rasgo común: muchas empezaron en torno a una persona o un grupo pequeño con una idea de qué querían publicar, y unida a una revista, un círculo intelectual o un nicho desatendido. Ese rasgo no basta para explicar la supervivencia: hubo muchísimas empresas con las mismas características que cerraron y no forman parte de ningún relato. Eso es **sesgo de supervivencia**, y es la primera trampa de esta historia.
 
-El descuento no es fijo. Depende del volumen, del tipo de establecimiento, de las condiciones de devolución, del plazo de pago y de la negociación. No copies una cifra de otro país.
+### El catálogo de autor
 
-### La distribución
+Construir un catálogo de autor es publicar, a lo largo de años, varias obras de una misma persona, con la expectativa de que cada una ayude a las demás. El primer libro puede vender poco; el tercero llama la atención; los lectores vuelven al primero. La editorial que conserva los derechos de todos recoge ese efecto, y la que solo publicó el primero lo pierde.
 
-La **distribuidora** almacena, prepara pedidos, transporta, atiende a las librerías, factura y cobra. Suele pagarse con un porcentaje o con tarifas por servicio. En el caso, supuesto, retiene 15 % del precio sin impuesto: 3. La editorial recibe entonces 20 menos 8 menos 3, es decir 9.
+De aquí se siguen decisiones concretas. Ofrecer un **anticipo** que permita escribir, pactar opciones sobre obras futuras, mantener disponibles los libros anteriores, cuidar la relación personal. Cada una tiene un costo. Un anticipo que no se recupera es pérdida; mantener existencias inmoviliza dinero; una opción mal redactada ata al autor y puede acabar en conflicto.
 
-Algunas distribuidoras incluyen el descuento de librería dentro de un único porcentaje total; otras separan. Léelo en el contrato para no restar dos veces.
+**Ejemplo ficticio.** La editorial de Camila publicó en 1968 el primer poemario de una autora que vendió doscientos ejemplares. Siguió con dos libros de cuentos. El cuarto, una novela, ganó un premio. Entonces se reimprimieron los tres anteriores. La apuesta parece profética vista desde hoy. En su momento era una decisión arriesgada que pudo terminar en tres libros en el depósito.
 
-### La regalía y su base
+### El fondo y la novedad
 
-La **regalía** es la parte que corresponde a la autoría por cada ejemplar, según el contrato de edición. Lo decisivo es la **base**: puede calcularse sobre el precio de venta sin impuesto, sobre lo que recibe la editorial o sobre otra cifra definida. El mismo porcentaje sobre bases distintas da resultados muy distintos.
+El **fondo** reúne los libros publicados hace tiempo que siguen vendiéndose. No necesita nueva inversión en texto ni, muchas veces, en diseño: se reimprime según la demanda. La **novedad** cuesta más, se vende o no en pocos meses y es incierta. Una casa con fondo sólido puede permitirse fallar en algunas novedades. Una sin fondo vive de cada apuesta.
 
-En el caso, 10 % sobre el precio sin impuesto, 20, da 2. Si el contrato dijera 10 % sobre lo que recibe la editorial, 9, serían 0,9. La frase «tengo un 10 %» no dice nada si no se sabe de qué.
+Muchos fondos descansan en libros poco glamorosos: textos escolares, diccionarios, manuales, clásicos de lectura obligada, libros prácticos. No son una vergüenza oculta de la literatura: son el mecanismo que la financia en muchos casos. La frase del jefe comercial de Camila apunta a esto. La veterana tiene razón en que alguien tuvo que elegir publicar poesía con ese dinero.
 
-El **anticipo** es un pago adelantado a cuenta de regalías futuras. Mientras las regalías no lo superen, la autora no cobra más por las ventas; según el contrato, puede no tener que devolverlo si el libro vende poco. Es un riesgo que asume la editorial. Las condiciones exactas dependen del contrato y la ley; no es asesoría legal.
+![Ciclo de cinco pasos en el que la editorial apuesta por un autor, lo acompaña, acumula obras y con las ventas del fondo financia nuevas apuestas](../../../assets/diagramas/clases/42-14-1.svg)
 
-### La producción por ejemplar
+El ciclo muestra cómo la apuesta y el fondo se necesitan. Permite concluir que la paciencia editorial tiene una base material: sin margen acumulado, no se puede esperar tres libros. No describe todas las casas, porque algunas viven de la novedad de alta rotación o de encargos, y el ciclo se rompe si el autor cambia de editorial justo cuando empieza a vender.
 
-Imprimir, encuadernar y transportar tiene un costo que crece con cada ejemplar. En el caso, 3 por unidad para una tirada de 1.500. Ese costo se paga por todos los ejemplares impresos, se vendan o no. Esa es la diferencia clave con la regalía, que en general se devenga por ejemplar vendido.
+### El editor como descubridor
 
-El costo unitario de impresión baja al aumentar la tirada, porque los gastos de preparación se reparten. Esa baja tienta a imprimir de más; la clase de pronóstico mostró que el ahorro se puede perder en ejemplares que no salen.
+En el siglo XX se hizo célebre la figura del editor que lee, elige y trabaja el texto con su autor. El estadounidense Maxwell Perkins, editor en Scribner, se cita a menudo por su trabajo con escritores como Fitzgerald, Hemingway y Thomas Wolfe. Su caso muestra que editar podía incluir discutir estructura, extensión y ritmo, no solo corregir.
 
-### Los costos editoriales fijos
+Ahora el contrapunto. La historia del rechazo es igual de famosa: Gallimard no aceptó en un primer momento *Por el camino de Swann*, de Proust, que apareció en 1913 en Grasset a costa del autor; después Gallimard lo incorporó a su catálogo. Un juicio reconocido como bueno se equivocó. Ambos casos te recuerdan que el criterio editorial es real y falible.
 
-Editar, corregir, diseñar, maquetar, traducir, gestionar derechos y hacer difusión cuesta lo mismo, o casi, se vendan 300 o 3.000 ejemplares. Son **costos fijos** del título. Para expresarlos por ejemplar hay que suponer cuántos se venderán. En el caso, 3.000 de costos fijos sobre 1.500 ejemplares son 2 por ejemplar. Si solo se venden 750, son 4.
+¿Qué hace exactamente un editor que «descubre»? Lee mucho, de modo que puede comparar. Tiene redes: críticos, traductores, otros autores que recomiendan. Sabe qué puede vender su equipo comercial. Y tiene autoridad interna para sostener una apuesta. Si le quitas la red, el capital o la autoridad, la misma persona con el mismo gusto descubre menos. Esa es la parte transferible del mito.
 
-Por eso un diagrama de reparto que muestre «costos editoriales: 2» sin decir para cuántas ventas es engañoso.
+**Consecuencia.** Un relato centrado en una persona oculta a quienes leyeron los originales, corrigieron, diseñaron, llevaron las cuentas y vendieron. En muchas casas, buena parte de ese trabajo lo hicieron mujeres cuyo nombre no figuró en el relato fundacional. Cuando reconstruyas un caso, busca los créditos y la correspondencia, no solo las memorias del fundador.
 
-### El margen
+### El agente literario
 
-Lo que queda para la editorial después de regalía, impresión y costos fijos es el **margen** del título. En el caso: 9 menos 2 menos 3 menos 2 son 2. Antes de llamarlo ganancia, recuerda que todavía falta cubrir los gastos generales de la casa y que no hubo devoluciones en este cálculo.
+El **agente literario** representa al autor ante editoriales y otros compradores de derechos. La figura se afirmó en Londres hacia finales del siglo XIX; A. P. Watt suele citarse como uno de los primeros. En el siglo XX se volvió habitual en el ámbito anglosajón y creció después en otros mercados, incluido el hispano, donde Carmen Balcells, desde Barcelona, tuvo un papel muy conocido en la difusión de narradores latinoamericanos.
 
-### El diagrama completo
+¿Por qué apareció? Porque el negocio de los derechos se complicó. Una obra podía venderse como libro, por entregas, en otra lengua, en otro país, en el teatro o en el cine. El autor rara vez sabía cuánto valía cada cosa. El agente reúne información de muchos contratos y negocia con esa ventaja, a cambio de una comisión, que suele ser un porcentaje de lo que cobra el autor.
 
-Del PVP de 22 salen: impuesto 2, librería 8, distribución 3, regalía 2, impresión 3, costos editoriales 2 y margen 2. Suman 22. En porcentaje del PVP, con un decimal: impuesto 9,1; librería 36,4; distribución 13,6; regalía 9,1; impresión 13,6; editorial 9,1; margen 9,1.
+![Secuencia de cuatro pasos en los que el agente literario selecciona, presenta, negocia y sigue el contrato de una obra](../../../assets/diagramas/clases/42-14-3.svg)
 
-Si sumas tus porciones y no dan el precio total, falta algo o hay algo contado dos veces. Es la primera verificación de tu entregable.
+La secuencia muestra que el trabajo del agente no termina con la firma. Sostiene que la intermediación aporta sobre todo información y seguimiento. Pierde validez en mercados o géneros donde los autores negocian directamente, y no asegura mejores condiciones: depende del agente, de la obra y del momento.
 
-![Secuencia del dinero de un ejemplar vendido: el lector paga, se separa el impuesto, cobra la librería, cobra la distribuidora y la editorial reparte lo que recibe](../../../assets/diagramas/clases/42-14-1.svg)
+Sus efectos fueron discutidos. A favor: anticipos mejor negociados, derechos separados por territorio y lengua, menos asimetría. En contra, según críticos del sector: subastas que elevan anticipos difíciles de recuperar, relación más distante entre editor y autor, y un filtro adicional para quien empieza. Las dos caras pueden ser ciertas en casos distintos.
 
-El flujo ordena los descuentos en el sentido en que se aplican. La conclusión que sostiene es que cada porción se calcula sobre una base concreta. Deja de valer cuando hay varios intermediarios o cuando un solo actor cumple dos funciones: la secuencia se acorta o se alarga según el canal.
+### De casa familiar a grupo
 
-### Fuente de cada porcentaje
+La **concentración** ocurre cuando muchas empresas pasan a ser propiedad de unas pocas. En la edición se aceleró en la segunda mitad del siglo XX. Sellos fundados por personas o familias fueron comprados por otros más grandes, por grupos de medios o por empresas ajenas al libro. Bertelsmann, grupo alemán, adquirió Random House a fines de los años noventa; en 2013 Random House y Penguin se unieron en Penguin Random House. En Estados Unidos, un tribunal bloqueó en 2022 la compra de Simon & Schuster por ese grupo, y la empresa fue adquirida después por un fondo de inversión.
 
-Junto a cada cifra escribe de dónde sale: contrato firmado, factura, tarifa publicada con fecha, ley, respuesta de un proveedor o supuesto. Una tabla con columnas «concepto, base, valor, fuente, fecha» basta. Un supuesto declarado es legítimo para un ejercicio; un porcentaje repetido de memoria como si fuera un dato del sector no lo es.
+Las causas son conocidas: sucesión de los fundadores, necesidad de capital para anticipos y distribución, economías de escala en almacén, ventas y compra de papel, y poder de negociación frente a grandes cadenas y tiendas. El último motivo importa: cuando quien compra libros se concentra, quien los vende tiende a concentrarse también.
 
-### La venta en firme y la consignación
+Los efectos no son automáticos. Un grupo puede dar a un sello estabilidad y recursos que no tenía y dejarle autonomía editorial. También puede imponer que cada libro, o cada sello, sea rentable por sí mismo en plazos cortos, lo que dificulta la espera del ciclo que viste. André Schiffrin criticó esa lógica en *La edición sin editores*, desde su experiencia. Es un testimonio valioso y una posición en un debate, no una medida del sector completo.
 
-En la **venta en firme**, el comprador adquiere los ejemplares y los paga; puede o no tener derecho a devolverlos según el pacto. En la **consignación**, los libros se entregan para vender y se liquida lo que sale; lo no vendido sigue siendo de la editorial y puede regresar.
+![Comparación entre una editorial dirigida por su fundador y un sello integrado en un conglomerado según decisión, plazo y riesgo](../../../assets/diagramas/clases/42-14-2.svg)
 
-![Comparación entre venta en firme, donde el comprador asume el ejemplar, y consignación, donde la editorial conserva el riesgo de devolución](../../../assets/diagramas/clases/42-14-2.svg)
+La comparación enfrenta dos formas de organizar la decisión. Ayuda a formular preguntas sobre quién aprueba un título y con qué plazo. No la uses como juicio moral: hay casas independientes que pagan mal y publican con prisa, y sellos de grupo con catálogos muy cuidados.
 
-La comparación muestra dónde queda el riesgo. La conclusión que sostiene es que el mismo libro, en la misma librería, puede significar ingresos muy distintos según la condición. Deja de valer si se toma el nombre como garantía: algunos acuerdos llamados «en firme» admiten devoluciones amplias, así que hay que leer las cláusulas.
+### Las condiciones detrás del éxito
 
-### Las devoluciones
+Ante cualquier casa admirada, revisa cuatro condiciones. **Capital**: ¿quién puso dinero y quién cubrió las pérdidas? A veces la fortuna familiar, un socio o un negocio paralelo. **Mercado**: ¿había más lectores, escuelas, bibliotecas, clases medias, exportación? **Derechos**: ¿qué obras controlaba, cuáles estaban en dominio público, qué traducciones tenía en exclusiva? **Entorno**: guerras, censuras, tipos de cambio, políticas culturales.
 
-Una **devolución** reduce la venta neta. Si la editorial ya contó esos ejemplares como vendidos, debe corregir. Además puede pagar el transporte de regreso y recibir libros dañados que no puede revender.
+Un editor con gran juicio en un mercado sin lectores ni capital habría dejado, a lo sumo, un catálogo pequeño. Eso no le quita mérito; le pone tamaño. El propósito del análisis no es rebajar a nadie, sino entender qué parte podrías replicar.
 
-Con el caso: se imprimen 1.500 y se entregan todos. Si se venden 1.500, la editorial recibe 13.500; paga 4.500 de impresión, 3.000 de regalías y 3.000 de costos fijos; quedan 3.000. Si 30 % regresa, se venden 1.050: recibe 9.450, paga la misma impresión de 4.500, 2.100 de regalías y los 3.000 fijos; el resultado es −150. Una devolución del 30 % convirtió una ganancia en pérdida. El 30 % es inventado; la proporción real varía mucho.
+### El oficio se divide en departamentos
 
-### El punto de equilibrio de un título
+A medida que las casas crecieron, el trabajo que hacía una persona se repartió. Aparecieron la dirección editorial, la producción, los derechos, el diseño, el márquetin, la prensa y las ventas. La decisión de publicar pasó con frecuencia a un comité donde se discute el texto junto con una estimación de ventas.
 
-Cada ejemplar vendido deja 9 menos 2 de regalía: 7. Los costos que no dependen de las ventas son la impresión de 1.500 ejemplares, 4.500, y los fijos, 3.000: 7.500. El **punto de equilibrio** es 7.500 entre 7, unos 1.072 ejemplares vendidos netos. Vender 1.050 quedaba justo debajo, coherente con el resultado de −150.
+Esto tiene ventajas: se detectan errores de cálculo, se planifica el lanzamiento, nadie publica solo por capricho. Y riesgos: un libro raro, sin comparable claro, puede morir en la mesa porque nadie sabe estimar sus ventas. La estimación suele basarse en libros anteriores, de modo que premia lo parecido. Si quieres defender una obra distinta, necesitas otros argumentos: un público identificable, un canal, un costo contenido.
 
-Este cálculo ignora anticipos no recuperados, gastos generales y el plazo en que se cobra. Si el dinero tarda seis meses en llegar, la editorial necesita financiar la impresión mientras tanto.
+### Premios, críticos y escuelas: el prestigio se construye
 
-### El tiempo y la caja
+El prestigio de un catálogo no lo fabrica la editorial sola. Intervienen la crítica en la prensa y en las universidades, los premios literarios, los programas escolares, las traducciones a otras lenguas y las librerías que recomiendan. Cuando varios coinciden sobre un libro, se vuelve «importante», y la casa que lo publicó comparte esa importancia.
 
-La cadena no paga al instante. La imprenta suele cobrar antes de que se venda el primer ejemplar; las librerías y distribuidoras liquidan con plazos; la autora recibe su liquidación en fechas fijadas por contrato. Una editorial puede ser rentable sobre el papel y quedarse sin dinero para la siguiente tirada. Dibuja una línea de tiempo junto al diagrama: cuándo sale cada pago y cuándo entra cada cobro.
+El mecanismo tiene un efecto circular que conviene ver. Una editorial reconocida consigue que sus novedades se reseñen más; las reseñas aumentan su reconocimiento. Algunas casas crearon o patrocinaron premios, lo que les permitió atraer originales y dar visibilidad a sus títulos. No hace falta suponer mala fe para notar que el prestigio se acumula, igual que el fondo, y que quien empieza parte con desventaja aunque su texto sea bueno.
 
-### La venta directa
+Para tu caso, distingue entre la recepción en su época y la que la obra tiene hoy. Un libro ignorado al salir puede figurar ahora en todos los manuales, y otro muy premiado puede haber desaparecido. Juzga la decisión editorial con lo que se sabía entonces, no con lo que se supo después.
 
-Si la editorial vende en su web o en una feria, desaparecen el descuento de librería y la distribución, pero aparecen otros costos: comisión del medio de pago, embalaje, envío, plataforma, stand y horas de trabajo. Supuesto: comisión del 5 % sobre los 22, es decir 1,1. La editorial retiene 20 menos 1,1, 18,9; menos regalía 2 e impresión 3 quedan 13,9 para cubrir fijos, envíos no cobrados, tienda y tiempo. No son 13,9 de ganancia.
+### La traducción como apuesta
 
-La venta directa también puede molestar a las librerías si se hace con descuentos agresivos. El canal propio es una relación, no solo un margen.
+Buena parte de los catálogos del siglo XX que se admiran se formó traduciendo. Comprar derechos de una obra extranjera parece menos arriesgado que publicar a un desconocido local, porque ya existe recepción en otra lengua. Pero la cuenta incluye anticipo de derechos y pago de la traducción antes de vender un solo ejemplar, y el éxito en un país no garantiza éxito en otro.
 
-### El libro digital
+Los editores obtenían información por redes: ferias del libro, como la de Fráncfort, que desde mediados del siglo XX se volvió un punto central de compraventa de derechos; lectores externos que informaban sobre novedades en otras lenguas; agentes y editoriales amigas. Otra vez, el «olfato» tenía una infraestructura.
 
-En digital no hay impresión ni devoluciones físicas, pero hay comisiones de plataforma, conversión, metadatos y soporte. Supuesto inventado: PVP 11 con impuesto del 10 %, 10 sin impuesto; la plataforma retiene 30 %, 3; llegan 7 a la editorial; si el contrato fija 25 % de regalía sobre lo recibido, la autora cobra 1,75 y la editorial conserva 5,25 para costos fijos y margen. Las comisiones y regalías reales dependen de cada plataforma y contrato; verifica su vigencia.
+### El contrato como herramienta de catálogo
 
-### Concentración y poder de negociación
+El catálogo que admiras está hecho también de contratos. En ellos se decide cuánto tiempo conserva la casa una obra, en qué lenguas y territorios puede explotarla, qué formatos cubre y qué pasa si deja de venderla. Una editorial que obtenía derechos amplios y largos construía un fondo difícil de mover. Un autor que los cedía sin límite podía descubrir, años después, que su libro estaba agotado y no podía llevarlo a otra parte.
 
-Cuando pocas empresas concentran gran parte de las ventas o de la distribución, pueden imponer condiciones más exigentes: mayor descuento, plazos largos, devoluciones amplias, pagos por visibilidad. Una editorial pequeña negocia con menos fuerza. Esto es un mecanismo, no una acusación: para afirmar que en tu país ocurre necesitas datos de cuotas, contratos o estudios localizables.
+Por eso apareció y se generalizó en muchos contratos la idea de **reversión**: si la obra deja de estar disponible en ciertas condiciones, los derechos vuelven al autor. La definición de «disponible» se volvió delicada cuando la impresión bajo demanda y el archivo digital permitieron mantener un título «en catálogo» casi sin ejemplares ni ventas. El problema es del final del siglo y sigue abierto. Revisa siempre qué condición concreta activa la reversión y quién debe pedirla.
 
-### El riesgo y quién lo asume
+Otro elemento es el **anticipo**. Funciona como un adelanto a cuenta de las regalías: el autor no cobra más hasta que las ventas lo cubren. Para la casa es una apuesta que se pierde en parte si el libro no vende; para el autor, seguridad para escribir. Cuando las subastas entre editoriales elevan los anticipos, el riesgo se concentra en pocos títulos y queda menos dinero para muchos otros. Este mecanismo ayuda a entender por qué un grupo grande puede pagar mucho por un libro famoso y, al mismo tiempo, publicar con poco apoyo a un debutante.
 
-![Capas del riesgo en la cadena del libro: producción y anticipo en la editorial, espacio en la librería, logística en la distribución y tiempo en la autoría](../../../assets/diagramas/clases/42-14-3.svg)
+Lo jurídico depende de la ley aplicable y del texto firmado; esta explicación no sustituye asesoría legal.
 
-Las capas recorren la cadena. Sostienen que un porcentaje mayor puede corresponder a un riesgo o un costo mayor. Deja de valer como justificación automática: no toda porción grande responde a un riesgo grande, y eso se discute con datos de cada caso.
+### Distribución y puntos de venta
 
-La editorial adelanta dinero; la librería arriesga espacio y caja; la distribución carga con logística y cobro; quien escribe ha puesto meses de trabajo que quizá la regalía nunca compense.
+Un catálogo no vale mucho si los libros no llegan. Las casas grandes del siglo construyeron o contrataron redes de representantes, almacenes y transporte. Visitar librerías, mostrar las novedades, tomar pedidos, cobrar y recibir devoluciones es un trabajo costoso que se reparte mejor cuando hay muchos títulos. Por eso varias editoriales pequeñas recurren a distribuidoras o a la red de una casa mayor.
 
-### Ayudas, coediciones y otros ingresos
+Las **devoluciones** merecen atención. En varios mercados se generalizó que las librerías puedan devolver ejemplares no vendidos. Eso las anima a probar libros nuevos, pero traslada el riesgo a la editorial, que puede creer que vendió algo que volverá meses después. La consecuencia práctica es que la cifra de envíos no es la cifra de ventas, y que una casa puede tener problemas de caja justo después de un aparente éxito.
 
-No todo sale del precio de venta. Hay compras institucionales, fondos públicos, patrocinios, venta de derechos de traducción o adaptación y coediciones que reparten costos. Aparecen como ingresos o reducciones de costo del título. Si los incluyes, sepáralos: un libro que solo se sostiene con una ayuda tiene una economía distinta de uno que se sostiene con ventas.
+La concentración de las librerías en cadenas y, más tarde, la venta en línea cambiaron el poder de negociación. Quien concentra las ventas puede pedir mayores descuentos o pagos por exhibición. Una editorial grande resiste mejor esas condiciones que una pequeña, y esta diferencia es una de las fuerzas que empujan a fusionarse o a especializarse.
 
-### Margen bruto, costo y ganancia
+### Publicidad, lanzamiento y autor público
 
-Conviene separar tres palabras que se usan como sinónimos. El **ingreso** es el dinero que entra. El **margen bruto** es el ingreso menos el costo directo de lo vendido. La **ganancia** o resultado es lo que queda tras restar todos los costos, incluidos los generales. Cuando alguien dice que una librería «gana el 40 %», está hablando en realidad de un margen bruto sobre el precio neto. La ganancia puede ser una fracción pequeña de eso, o negativa.
+A lo largo del siglo creció la importancia de la visibilidad. Anuncios en prensa, entrevistas en radio y después en televisión, giras, firmas y ferias convirtieron a algunos autores en figuras públicas. Las casas organizaron departamentos de prensa y márquetin para eso.
 
-La misma distinción vale para la editorial: que reciba 9 y gaste 7 en costos directos y del título no significa que haya ganado 2; todavía faltan los gastos de la casa.
+El efecto en el catálogo es doble. Los libros que se prestan a la conversación pública reciben más apoyo, y los que no, dependen de críticos, profesores y boca a boca. Un autor tímido o un libro difícil pueden ser excelentes y quedar fuera del foco. Cuando analices el éxito de una obra, averigua qué apoyo de lanzamiento tuvo, porque compararla sin ese dato con otra que no lo tuvo lleva a atribuir a la calidad lo que corresponde en parte a la inversión.
 
-### Gastos generales
+### La casa fuera de su país
 
-Los **gastos generales** son los que no pertenecen a un título: arriendo, sueldos administrativos, contabilidad, seguros, programas, sitio web. Se pagan con la suma de los márgenes de todos los libros. En el caso, supuesto, los gastos generales de Faro de Tinta son 24.000 al año y cada título típico deja 2.000 de margen antes de ellos; harían falta doce títulos así solo para cubrirlos. Un catálogo con varios fracasos necesita que otros compensen.
+Varias editoriales crecieron exportando o abriendo filiales. En el mundo hispano, casas españolas tuvieron presencia en América y casas americanas vendieron en España y en otros países de la región, con vaivenes según guerras, dictaduras, crisis cambiarias y censuras. En el ámbito anglosajón, los derechos se repartían a menudo por territorios, de modo que un mismo libro podía tener una editorial británica y otra estadounidense, con cubiertas, títulos o revisiones distintas.
 
-Si repartes gastos generales por ejemplar en el diagrama, dilo, porque es una convención y cambia con el volumen. Otra opción es dejar el margen antes de generales y explicar que todavía debe cubrirlos.
+Esto significa que la «historia de una casa» puede ser varias historias. Si estudias una filial, no atribuyas a la matriz todas sus decisiones, ni al revés. Anota en tu ficha desde qué país se decidía la contratación y desde cuál se distribuía. A veces no coinciden, y ahí está buena parte de la explicación de lo que se publicó y de lo que quedó fuera.
 
-### El efecto de la tirada
+### Guerras, censuras y editores que se mueven
 
-Con más tirada, el costo unitario baja. Supuesto: imprimir 500 ejemplares cuesta 4 por unidad; 1.500, 3; 3.000, 2,5. El diagrama de un ejemplar cambia en cada caso, pero el costo total también: 2.000, 4.500 y 7.500. Con las mismas 1.000 ventas, la tirada grande deja menos resultado porque se pagaron ejemplares que no salieron. El diagrama «por ejemplar vendido» debe cargar el costo de los ejemplares no vendidos, no solo el de los vendidos.
+Ninguna casa del siglo XX trabajó fuera de la historia política. Las guerras trajeron escasez de papel, controles, destrucción de almacenes y persecución de personas. Bajo regímenes autoritarios, algunas editoriales cerraron, otras fueron intervenidas y otras siguieron publicando con cautela o con compromisos que después se discutieron. Editores judíos o disidentes tuvieron que huir, y varios fundaron casas nuevas en el país de llegada, llevando contactos, autores y maneras de trabajar.
 
-Con 1.500 impresos y 1.050 vendidos, la impresión por ejemplar vendido no es 3 sino 4,29. Esa sola cifra explica buena parte de la diferencia entre el diagrama optimista y la liquidación real.
+Para el análisis, esto significa que la continuidad de un nombre no garantiza la continuidad de una empresa. Puede haber cambio de dueños forzado, pausa de actividad o dos casas que reclaman la misma herencia. Fecha cada tramo y di quién decidía en él. Y cuando encuentres una conducta discutible en una época de coacción, descríbela con lo documentado y con las opciones que existían, sin absolver ni condenar con datos que no tienes.
 
-### Ejemplares que no generan venta
+### Cómo se documenta una casa
 
-No todo ejemplar impreso está a la venta. Hay copias para la autoría según contrato, para prensa y reseñas, para depósito legal, donaciones y ejemplares dañados. Si de 1.500, unos 80 se destinan a esos fines, como máximo se pueden vender 1.420. Restarlos cambia el punto de equilibrio en la práctica: necesitas los mismos 1.072 vendidos, ahora de un máximo menor. Anota estas cantidades en una línea aparte.
+Las fuentes posibles son el **catálogo histórico**, que dice qué se publicó y cuándo; el **archivo** de la empresa, con contratos, cartas e informes de lectura, cuando existe y se puede consultar; las **memorias** de editores y autores; la **prensa** y los anuncios del sector; los **registros mercantiles** de fundación y venta; y los **estudios** académicos. Las historias que publica la propia empresa en sus aniversarios son útiles para fechas y nombres y poco fiables para evaluar.
 
-### Los descuentos especiales
-
-Además del descuento ordinario, puede haber ventas con condiciones distintas: compras de instituciones, clubes de lectura, ferias, ventas en volumen, saldos o exportación. Cada una tiene su propio reparto. Un saldo a 3 por ejemplar, cuando la impresión fue de 3, apenas recupera el costo de imprimir y no paga nada más. Si tu análisis promedia todas las ventas en un solo porcentaje, pierdes la información que dice qué canal sostiene el título y cuál lo vacía.
-
-### Exportación y tipo de cambio
-
-Vender fuera del país añade transporte, seguros, aduanas cuando las haya, impuestos distintos y moneda. Una liquidación en otra moneda cambia de valor entre la venta y el cobro. Registra el tipo de cambio de la fecha de cobro y no el del día en que hiciste el diagrama. Algunas editoriales prefieren vender la licencia a una editorial local en lugar de exportar ejemplares; entonces el ingreso llega como regalía o anticipo de derechos y el reparto se rige por otro contrato.
-
-### Derechos subsidiarios
-
-Las licencias de traducción, audio, adaptación o ediciones especiales generan ingresos sin imprimir ejemplares propios. El contrato de edición suele indicar qué parte corresponde a la autoría. Pueden cambiar mucho la economía de un título, pero son inciertas: no las metas en el presupuesto como si fueran seguras. Muéstralas en un escenario separado, con la probabilidad declarada como juicio y no como dato.
-
-### Trabajo no pagado y costos ocultos
-
-En editoriales pequeñas y en la autoedición, hay horas que nadie cobra: corrección hecha por un amigo, maquetación en noches, envíos personales. Si el diagrama las omite, la actividad parece sostenible cuando depende de trabajo gratuito. Anótalas con horas y, si quieres, con un valor de referencia declarado. No para exigir que se pague de inmediato, sino para que la decisión de continuar sea consciente.
-
-### El diagrama como herramienta de decisión
-
-Con el reparto hecho, puedes preguntar qué cambia si negocias. Supón que la librería acepta 38 % en lugar de 40 %: retiene 7,6 y la editorial recibe 0,4 más por ejemplar, 420 sobre 1.050 vendidos. Ese aumento basta para pasar de −150 a 270. Pero un descuento menor puede hacer que la librería pida menos o exhiba peor el libro, y eso se ve en las unidades, no en el diagrama.
-
-Haz el mismo ejercicio con el precio: subirlo a 24,2 con el mismo impuesto da 22 netos; cada porcentaje sobre neto sube en proporción, y la demanda puede bajar, como viste en la clase de elasticidad. El diagrama dice qué pasa con cada ejemplar, no cuántos ejemplares habrá.
-
-### Comparar formatos sin mezclar
-
-Coloca en columnas paralelas el impreso, el digital y el audio si existe, con sus costos y porcentajes propios. No promedies. Un lector que compra el digital no es necesariamente el mismo que habría comprado el impreso, y la canibalización se discute aparte. La tabla paralela muestra dónde queda más por ejemplar y dónde hay más costo previo, por ejemplo el de grabación en un audiolibro.
-
-### Pagos por visibilidad y otras condiciones
-
-Además del descuento, algunos acuerdos incluyen aportes para exhibición, catálogos o campañas, penalizaciones logísticas o descuentos por pronto pago. No siempre aparecen en el porcentaje principal y sí en la liquidación. Pide la lista completa de cargos y súmalos como porciones propias del diagrama. Si no tienes el dato, escribe «pendiente» en lugar de suponer que no existen. Lo que se cobra, cuándo y por qué concepto se averigua leyendo facturas reales, no solo tarifas.
-
-### De la liquidación al diagrama
-
-Una **liquidación** es el informe periódico que dice qué se vendió, a qué precio, con qué descuento, qué se devolvió y cuánto se paga. Es la fuente más fiable del diagrama. Léela línea por línea: identifica el periodo, el canal, las devoluciones de periodos anteriores, los cargos y la moneda. Una devolución que aparece este mes puede corresponder a una venta de hace medio año, así que un mes suelto puede parecer peor o mejor de lo que fue. Para un título, suma un periodo largo y anota qué queda abierto.
-
-Algunas editoriales retienen una parte de la regalía como reserva contra devoluciones futuras, si el contrato lo permite. Para la autora eso significa que la cifra pagada no coincide con los ejemplares informados como vendidos. Es otra cláusula que conviene conocer antes, no descubrir en la primera liquidación.
-
-### Verificar el diagrama con quien cobra
-
-Antes de publicar el reparto, pide a cada parte que sea posible que confirme su porción: la distribuidora las condiciones, la imprenta la cotización, la contabilidad los costos fijos. Quien paga o cobra conoce cargos que no aparecen en el resumen. Registra qué confirmó cada uno y en qué fecha, y marca lo no confirmado. El diagrama gana más con una porción marcada como dudosa que con siete cifras que parecen exactas.
-
-### Cuando hay dos modelos de pago para la autoría
-
-No todo contrato paga por ejemplar. Algunos acuerdan una suma única, otros reparten las ganancias después de recuperar costos, y en la coedición o la autoedición asistida la autora puede aportar dinero. Cada modelo cambia quién asume el riesgo. Con suma única, la editorial paga aunque no venda y conserva el exceso si vende mucho. Con reparto de ganancias, hace falta definir qué costos se descuentan antes, porque esa definición decide cuánto queda. Si se pide dinero a la autora, el diagrama debe mostrarlo como un ingreso de la editorial que procede de ella, no esconderlo, y conviene distinguir un servicio de publicación claro de una promesa de edición tradicional.
-
-### El diagrama a escala de la editorial
-
-Cuando tengas varios libros diagramados, súmalos en valores absolutos, no en porcentajes. El promedio de porcentajes de un libro que vende 100 y otro que vende 10.000 no representa nada. La suma de ingresos, costos y márgenes sí dice cuánto dinero pasó por la casa, cuánto quedó y qué parte cubrió los gastos generales. Compara esa suma con la contabilidad del año: si difieren mucho, algo falta en los diagramas.
-
-### Historia y cambio de las condiciones
-
-El reparto actual no es una ley natural. Ha cambiado con las formas de imprimir, con la aparición de cadenas y de tiendas en línea, con las devoluciones como práctica y con la lectura digital. Lo que hoy parece fijo puede renegociarse o desaparecer. Por eso cada diagrama lleva fecha: describe un acuerdo concreto en un momento concreto. Si lo vuelves a usar dentro de dos años, revisa cada porción antes de citarlo, y si no puedes, dilo en el pie de la figura.
-
-### Presentarlo a lectores no especialistas
-
-Un reparto explicado al público debe usar palabras corrientes y decir qué paga cada parte. Evita barras que solo se distingan por color y no empieces por los porcentajes: empieza por el precio y el recorrido. Acompaña cada porción de una frase sobre su función, como «impresión y transporte» o «local y personal de la librería». Con esa información, quien lee puede formarse una opinión sin que tú la dictes.
-
-### Tres preguntas antes de opinar sobre un porcentaje
-
-Cuando alguien diga que una porción es excesiva, pregunta tres cosas. ¿Sobre qué base se calcula? ¿Qué función y qué costos cubre? ¿Qué riesgo asume quien la recibe y qué pasa si el libro no se vende? Con las respuestas, la discusión puede seguir siendo crítica, pero sobre hechos. Y si nadie puede responder la segunda, ese es un hallazgo que merece quedar escrito: una porción sin función explicada es un punto de negociación.
-
-Aplica las mismas preguntas a la porción de tu propia editorial o a la tuya como autor. Es fácil examinar los márgenes ajenos y dar por justificado el propio. El diagrama es útil cuando somete a todos al mismo examen.
-
-### Guardar versiones del diagrama
-
-Conserva cada versión con su fecha y la razón del cambio: nueva tarifa, liquidación recibida, cambio de precio. Comparar la versión inicial, hecha con supuestos, con la última, hecha con liquidaciones, muestra cuánto te equivocaste y en qué porción. Esa diferencia es el mejor punto de partida para estimar el siguiente libro con menos optimismo y más datos propios.
-
-### Un reparto que cambia con el tiempo
-
-El primer mes de un libro y su tercer año no se parecen: al principio pesan los costos de producción y difusión; después, casi solo el costo de reponer ejemplares. Un diagrama del libro ya amortizado mostrará más margen, y conviene decir en qué momento de su vida está.
-
-### Lo que el diagrama no dice
-
-Un reparto por ejemplar es una foto media. No muestra la dispersión entre títulos, la compensación entre éxitos y fracasos del catálogo ni el trabajo no pagado. Sirve para conversar con datos, no para dictaminar quién es justo.
+Cada fuente tiene un interés. Las memorias tienden a ordenar el azar como si fuera plan. Un catálogo no registra los libros rechazados ni las pérdidas. Contrasta al menos dos tipos.
 
 ## Ejemplo guiado
 
-### Caso: la respuesta a Camila
+### La casa de Camila: del mito a las preguntas
 
-Ficticio.
+Todo este caso es ficticio, incluidos los nombres y las cifras.
 
-**Antes.** «Tú cobras 2 y nosotros 20. Así funciona la industria». La frase es falsa: la editorial no recibe 20 y «así funciona» no explica nada.
+Camila recibe un folleto conmemorativo:
 
-**Paso 1: fijar el PVP y el impuesto.** 22 con 10 % supuesto; neto de impuesto, 20.
+> «Don Aurelio Mena fundó Ediciones Mena en 1962 con una sola convicción: la buena literatura siempre encuentra lectores. Su instinto descubrió a las grandes voces de la región.»
 
-**Paso 2: canal.** Librería con distribuidora, en consignación.
+**Paso 1: separar hechos y juicios.** Hecho comprobable: fundación en 1962. Juicios: «buena literatura», «instinto», «grandes voces». Máxima sin prueba: «siempre encuentra lectores».
 
-**Paso 3: tabla.**
+**Paso 2: mirar el catálogo completo.** Camila hace la lista de los primeros diez años: cuarenta y dos títulos. Diecinueve son manuales escolares, once libros de poesía, ocho de cuentos o novela y cuatro por encargo de instituciones. El folleto solo menciona cinco autores literarios.
 
-| Concepto | Base | Valor | % del PVP | Fuente |
-| --- | --- | --- | --- | --- |
-| Impuesto | 10 % sobre neto | 2 | 9,1 | Supuesto |
-| Librería | 40 % del neto | 8 | 36,4 | Supuesto |
-| Distribución | 15 % del neto | 3 | 13,6 | Supuesto |
-| Regalía | 10 % del neto | 2 | 9,1 | Contrato simulado |
-| Impresión | 3 por ejemplar | 3 | 13,6 | Cotización simulada |
-| Editorial | 3.000 entre 1.500 | 2 | 9,1 | Presupuesto simulado |
-| Margen | Resto | 2 | 9,1 | Calculado |
+**Paso 3: seguir el dinero con lo que hay.** En una carpeta encuentra una hoja de 1968: los manuales representan la mayor parte de las ventas. Es un solo año y no permite generalizar; lo anota así.
 
-**Paso 4: sensibilidad.** Con 30 % de devolución, el resultado total pasa de 3.000 a −150.
+**Paso 4: buscar rechazos y salidas.** Halla una carta en la que Mena devuelve un original que después publicó otra casa con buena recepción. El instinto también falló.
 
-**Paso 5: respuesta.**
+**Paso 5: reescribir.**
 
-> «De los 22 que paga el lector, 2 son impuesto. La librería y la distribuidora retienen 11 y con eso pagan sus costos. A la editorial le llegan 9: 2 son tu regalía, 3 la impresión, 2 la edición si vendemos los 1.500, y 2 quedan como margen. Si vuelven 450 ejemplares, el margen desaparece. Los porcentajes son los de este ejercicio; los de tu contrato están en la cláusula de liquidación».
+> «Ediciones Mena, fundada en 1962, combinó textos escolares con un catálogo de poesía y narrativa de la región. Los documentos conservados sugieren que los primeros sostuvieron en parte al segundo. No sabemos cuánto vendió cada libro literario.»
 
-**Después.** Camila pregunta por la base de su regalía y la frecuencia de liquidación, dos preguntas que antes no podía hacer.
+La versión nueva es menos brillante y mucho más útil. Muestra un mecanismo que Camila puede discutir con el jefe comercial y con la veterana: los dos tenían parte de razón.
 
-### La sensibilidad, tabla a tabla
+### Tercer caso: medir una afirmación sobre un grupo
 
-Lucía completa el entregable con tres columnas: sin devoluciones, con 15 % y con 30 %. Con 15 % se venden 1.275 ejemplares: la editorial recibe 11.475, paga 4.500 de impresión, 2.550 de regalías y 3.000 fijos, y quedan 1.425. La columna intermedia muestra que la relación no es caprichosa: cada ejemplar que regresa quita 7 al resultado. Camila puede ver así que las dos cifras que más mueven la historia son las ventas netas y el costo de lo ya impreso, no su regalía.
+La veterana añade en otra reunión: «Desde la compra ya no publicamos autores nuevos». Camila decide no discutirlo y medirlo. En esta casa inventada, la venta a un grupo ocurrió en 1998. Toma los cinco años anteriores y los cinco posteriores y cuenta, en cada uno, los libros de narrativa y poesía y cuántos eran primeras obras.
 
-Escribe además en qué fecha espera Lucía la primera liquidación. Hasta entonces, el diagrama describe un plan y no un resultado.
+Antes: 60 títulos literarios, 15 primeras obras, una de cada cuatro. Después: 50 títulos, 9 primeras obras, menos de una de cada cinco. Hay una baja, pero la frase era falsa en su forma absoluta: se siguieron publicando autores nuevos. Además, en esos años pudo haber una crisis económica que habría reducido las apuestas con cualquier propietario. Camila lo escribe así: «La proporción de primeras obras bajó tras la compra; los datos no permiten atribuir el cambio solo a ella».
 
-### Caso breve: la feria
+Para acercarse a la causa necesitaría comparar con una casa parecida que no fue vendida, o encontrar actas del comité. Quizá no consiga ninguna de las dos cosas. Aun así, ha pasado de una frase emotiva a una cifra discutible y a una pregunta precisa.
 
-Ignacio Reyes, ficticio, autor y editor de su propio libro, vende en una feria a 15 sin impuesto aplicable en su supuesto. Cada ejemplar cuesta 4 imprimir y el pago con tarjeta retiene 3 %, 0,45. Le quedan 10,55 por ejemplar. El puesto cuesta 200. Necesita vender 19 ejemplares solo para cubrir el puesto, sin contar sus horas ni el transporte. Con 30 vendidos, el resultado es 116,5.
+### Un caso real a escala mínima: el rechazo de Proust
+
+Aquí la lección es de método. Lo establecido en la historia literaria es que la primera parte de la obra se publicó en 1913 en Grasset, con gastos a cargo del autor, tras no encontrar acogida en la casa ligada a la *Nouvelle Revue Française*, y que Gallimard la incorporó después. Lo que no debes afirmar sin documentos es qué pensó cada lector del original ni que el libro habría fracasado de otro modo.
+
+De ese episodio se puede extraer una regla de trabajo: registra los rechazos con sus razones. Cuando una decisión resulte equivocada, podrás saber si fallaron el juicio sobre el texto, la estimación del público o las restricciones de la casa en ese momento.
 
 ## Práctica
 
-### Taller: el diagrama de reparto
+**Objetivo:** escribir `caso-editorial-sigloxx.md`.
 
-**Materiales.** Un libro con su precio, contratos o condiciones reales si las tienes y están autorizadas, o supuestos; hoja de cálculo.
+**Materiales:** catálogo en línea de una biblioteca, al menos un estudio o artículo sobre la casa elegida, su sitio institucional y tu cuaderno.
 
-**Tiempo.** 120 minutos.
+1. **Elegir (15 min).** Una casa del siglo XX con al menos dos fuentes independientes.
+2. **Ficha de fundación (20 min).** Quién, cuándo, dónde, con qué actividad inicial. Fuente por dato.
+3. **Muestra de catálogo (45 min).** Quince títulos de su primera década, o todos si son menos. Clasifícalos por materia.
+4. **Estrategia (30 min).** Formula hasta tres hipótesis sobre cómo se sostenía y qué evidencia las apoyaría o refutaría.
+5. **Cambios de propiedad (20 min).** Ventas, fusiones, cierres.
+6. **Condiciones (30 min).** Llena una tabla con capital, mercado, derechos y entorno.
+7. **Redacción (45 min).** Entre 800 y 1.100 palabras, con una sección «Relato habitual y lo que puedo sostener».
 
-1. **Elegir libro y canal (10 min).** Uno solo al principio.
-2. **Buscar reglas (25 min).** Impuesto, precio y condiciones, con fuente y fecha.
-3. **Tabla (25 min).** Concepto, base, valor, porcentaje, fuente.
-4. **Comprobación (10 min).** La suma debe dar el PVP.
-5. **Diagrama (20 min).** Barras o flujo con etiquetas de texto.
-6. **Sensibilidad (20 min).** Devolución y ventas menores.
-7. **Límites (10 min).** Qué falta y qué es supuesto.
+**Entregables:** `caso-editorial-sigloxx.md` y `catalogo-muestra.csv`.
 
-**Entregables.** `reparto.md`, la hoja y el diagrama.
+**Verificación:** un lector debe poder rastrear cada fecha y cada afirmación sobre estrategia hasta una fuente o hasta la palabra «hipótesis».
 
-**Revisión por pares.** Entrega la tabla a alguien sin tu diagrama y pídele que reconstruya la suma y señale de qué base sale cada porcentaje. Si no puede, falta una columna o una explicación.
+Si tu casa no permite reunir fuentes suficientes, no rellenes los huecos con suposiciones. Cambia de casa en el primer paso, o convierte el trabajo en un inventario de lo que se puede saber y lo que haría falta para saber más: qué archivo habría que consultar, a quién preguntar y qué documento probaría cada hipótesis. Ese inventario también es un resultado válido, porque evita que otra persona repita como hecho lo que era una conjetura. Guarda además una copia o captura de las páginas consultadas, con su fecha, ya que los sitios institucionales cambian y una referencia desaparecida no se puede revisar.
 
 ## Ejercicios
 
-Escribe en cada respuesta la base sobre la que calculas. La mayor parte de los errores de reparto nacen de cambiar de base sin decirlo.
+**1. Tres sentidos de grande.** Clasifica una casa que conozcas por tamaño, prestigio y duración.
+*Criterio:* cada juicio dice con qué dato lo medirías.
+*Pista:* prestigio se apoya en recepción, no en tu gusto.
 
-### 1. Separar el impuesto
+**2. Cuentas de una apuesta.** Cuatro libros ficticios: tres pierden 1.000 cada uno y uno gana 2.000 el primer año y 500 por año durante ocho. Calcula el resultado.
+*Criterio:* muestras la cuenta y lo que cambia si la casa vende al autor tras el primer año.
+*Solución comentada:* al año uno, menos 1.000; con ocho años más de 500, más 3.000. Si se pierde el fondo, la apuesta queda en pérdida.
 
-PVP 33 con impuesto del 10 %. ¿Cuál es el neto?
+**3. El informe del comité.** Defiende en media página un libro sin comparable claro.
+*Criterio:* identifica público, canal, tirada prudente y qué señal haría parar.
 
-**Criterio de aceptación:** división, no resta. **Solución comentada:** 30; el impuesto es 3.
+**4. Cláusula de opción.** Explica qué interés protege una opción sobre la obra siguiente y qué riesgo crea para el autor.
+*Criterio:* mencionas plazo y condiciones; aclaras que depende del contrato y la ley.
 
-### 2. Base de la regalía
+**5. Desmonta un relato.** Escribe un párrafo heroico ficticio sobre un editor y luego cinco preguntas que lo pondrían a prueba.
+*Criterio:* al menos una sobre capital, una sobre rechazos y una sobre quién más trabajó.
 
-Neto 30, la editorial recibe 14. Calcula 10 % sobre cada base.
-
-**Criterio:** ambas cifras. **Solución comentada:** 3 y 1,4; la diferencia es más del doble.
-
-### 3. Devolución
-
-Se entregan 800, se devuelven 200, la editorial recibe 8 por vendido. ¿Ingreso?
-
-**Criterio:** venta neta. **Solución comentada:** 600 por 8, 4.800.
-
-### 4. Equilibrio
-
-Costos fijos 2.000, impresión de 1.000 ejemplares a 2,5, ingreso 9 y regalía 1,5 por vendido.
-
-**Criterio:** fórmula visible. **Solución comentada:** 4.500 entre 7,5, 600 ejemplares.
-
-### 5. Comparar canales
-
-Calcula el neto de un libro propio en librería y en venta directa, con todos los costos del canal.
-
-**Criterio:** ninguna comparación omite costos. **Pista:** envío y horas.
+**6. Compra de un sello.** Una casa de poesía es adquirida por un grupo. Lista dos beneficios posibles, dos riesgos y qué medirías al cabo de tres años.
+*Solución comentada:* número de títulos por año, proporción de autores nuevos, disponibilidad del fondo y personal de la casa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Porcentajes que no suman el PVP | Bases mezcladas | Una columna de base |
-| «La librería gana 40 %» | Confundir margen bruto con ganancia | Restar sus costos |
-| Impuesto restado mal | Porcentaje sobre el total | Dividir entre uno más la tasa |
-| Regalía sin base | Contrato no leído | Citar la cláusula |
-| Ignorar devoluciones | Se cuenta lo entregado | Usar venta neta |
-| Cifra «del sector» sin fuente | Memoria | Fuente y fecha o supuesto |
+| Todo se explica por el talento del fundador | Relato heroico | Revisar capital, mercado, derechos y entorno |
+| Se concluye desde los sobrevivientes | Sesgo de supervivencia | Buscar casas parecidas que cerraron |
+| «Los grupos destruyen la calidad» | Juicio general sin medida | Comparar catálogos antes y después de una compra |
+| El catálogo se toma por ventas | Falta de datos de mercado | Declarar que no hay cifras o buscarlas |
+| La historia oficial se cita como neutral | Se olvida su interés | Contrastar con archivo, prensa o estudio |
+| Agente confundido con editor | Funciones parecidas al leer originales | Preguntar a quién representa y quién le paga |
 
-El error que más daña las conversaciones es presentar un supuesto como costumbre universal. El que más daña la caja es olvidar que lo entregado no es lo vendido.
+El error más serio es el sesgo de supervivencia, porque enseña lecciones falsas: «apuesta por lo que nadie quiere y triunfarás» omite a quienes apostaron y quebraron. El segundo es el juicio en bloque sobre los grupos, que impide ver qué cambia de verdad en cada caso.
 
 ## Autoevaluación
 
-**1. ¿El impuesto de un PVP de 22 al 10 % es 2,2?**
+1. ¿Qué es el fondo y por qué permite arriesgar?
 
 <details><summary>Respuesta</summary>
 
-No. El neto es 22 entre 1,10, 20; el impuesto es 2.
+Son los libros publicados hace tiempo que siguen vendiendo. Aportan ingresos relativamente previsibles con poca inversión nueva, y ese margen cubre las pérdidas de algunas novedades.
 
 </details>
 
-**2. ¿Qué paga la librería con su descuento?**
+2. ¿Por qué apareció el agente literario?
 
 <details><summary>Respuesta</summary>
 
-Local, personal, sistemas, mermas y el costo de tener libros sin vender; no es toda ganancia.
+Porque los derechos se multiplicaron y el autor tenía menos información que las casas. El agente conoce el mercado, negocia y hace seguimiento a cambio de una comisión.
 
 </details>
 
-**3. ¿Por qué importa la base de la regalía?**
+3. ¿Qué aprendes del rechazo inicial a Proust?
 
 <details><summary>Respuesta</summary>
 
-Porque el mismo porcentaje sobre precio neto o sobre ingreso editorial da importes muy distintos.
+Que un criterio reputado puede fallar y que conviene registrar las razones de cada rechazo. No permite concluir que todo rechazo sea un error.
 
 </details>
 
-**4. ¿Qué diferencia hay entre venta en firme y consignación?**
+4. Nombra dos causas de la concentración.
 
 <details><summary>Respuesta</summary>
 
-En firme el comprador adquiere; en consignación se liquida lo vendido y lo demás puede regresar. Las cláusulas precisan los derechos.
+Por ejemplo, necesidad de capital y economías de escala en distribución, sucesión de fundadores o poder de negociación frente a grandes compradores.
 
 </details>
 
-**5. ¿Por qué una devolución del 30 % pesa tanto?**
+5. ¿Qué es el sesgo de supervivencia en historia editorial?
 
 <details><summary>Respuesta</summary>
 
-Porque los costos de impresión y fijos no disminuyen, pero el ingreso sí.
+Sacar reglas mirando solo las casas que perduraron, sin ver las que hicieron lo mismo y cerraron.
 
 </details>
 
-**6. ¿Cómo se calcula el punto de equilibrio de una tirada ya impresa?**
+6. ¿Por qué un comité puede castigar libros distintos?
 
 <details><summary>Respuesta</summary>
 
-Costos que no dependen de las ventas entre lo que deja cada ejemplar vendido.
+Porque estima ventas comparando con libros anteriores; lo que no tiene comparable parece más incierto.
 
 </details>
 
-**7. ¿Qué escribes junto a un porcentaje inventado?**
+7. ¿Qué no puede decirte un catálogo histórico?
 
 <details><summary>Respuesta</summary>
 
-Que es un supuesto, con su razón.
+Cuánto se vendió, qué se rechazó, quién perdió dinero ni por qué se tomó cada decisión.
+
+</details>
+
+8. ¿Cuándo una historia de aniversario es útil?
+
+<details><summary>Respuesta</summary>
+
+Para ubicar fechas, nombres y materiales que después contrastas. No como evaluación independiente de la casa.
 
 </details>
 
@@ -427,86 +344,68 @@ Que es un supuesto, con su razón.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Precio de venta al público | list price | Lo que paga quien compra. |
-| Descuento comercial | trade discount | Rebaja sobre el precio que recibe el vendedor. |
-| Distribuidora | distributor | Empresa que almacena, envía y cobra. |
-| Regalía | royalty | Pago a la autoría según el contrato. |
-| Anticipo | advance | Pago adelantado a cuenta de regalías. |
-| Consignación | consignment | Entrega con liquidación de lo vendido. |
-| Devolución | return | Ejemplares que regresan sin venderse. |
-| Costo fijo | fixed cost | No cambia con los ejemplares vendidos. |
-| Punto de equilibrio | break-even point | Ventas con las que no se gana ni se pierde. |
+| Fondo | Backlist | Libros anteriores que siguen disponibles y vendiéndose |
+| Anticipo | Advance | Pago adelantado a cuenta de regalías futuras |
+| Agente literario | Literary agent | Quien representa al autor y negocia sus derechos a cambio de comisión |
+| Opción | Option clause | Derecho preferente a considerar la obra siguiente en condiciones pactadas |
+| Concentración | Consolidation | Paso de muchas empresas a manos de pocas |
+| Conglomerado | Conglomerate | Grupo que reúne empresas de varios negocios |
+| Sesgo de supervivencia | Survivorship bias | Error de razonar solo a partir de lo que perduró |
+| Estudio de caso | Case study | Análisis detallado de un ejemplo con fuentes y límites |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** diagrama de reparto del precio de un libro con supuestos explícitos y fuente de cada porcentaje.
+**Artefacto:** `caso-editorial-sigloxx.md` con fundación, catálogo, estrategia y fuentes.
 
 Lista de verificación:
 
-- PVP e impuesto separados correctamente.
-- Cada porción con base, valor y fuente o la palabra «supuesto».
-- La suma coincide con el precio.
-- Canal y condiciones descritos.
-- Escenario con devoluciones.
-- Límites escritos.
+- [ ] Fundación con fecha, lugar y personas, y su fuente.
+- [ ] Muestra de catálogo con criterio de selección de la muestra.
+- [ ] Hipótesis de estrategia con la evidencia a favor y en contra.
+- [ ] Análisis de capital, mercado, derechos y entorno.
+- [ ] Separación entre relato habitual y lo sostenible.
+- [ ] Al menos dos tipos de fuente.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Porcentajes sin base ni fuente |
-| Suficiente | Diagrama completo con supuestos declarados |
-| Sólido | Además, comparación de canales, equilibrio, devoluciones y línea de tiempo |
+| Insuficiente | Biografía elogiosa o condenatoria sin fuentes |
+| Suficiente | Datos verificados, catálogo y una estrategia razonada |
+| Sólido | Contrasta fuentes, considera alternativas y declara lo que no sabe |
 
 ## Límites
 
-Las condiciones comerciales, los impuestos y las reglas de precio cambian entre países, canales y contratos. Esta clase enseña la estructura, no las cifras. No es asesoría legal, tributaria ni contable. Los contratos pueden tener cláusulas de confidencialidad: no publiques condiciones que no puedas compartir.
+El recorrido se centra en Europa y América y en unas pocas casas conocidas; no es un censo. No trata el cálculo financiero ni la redacción de contratos, que requieren sus propias clases y, en lo jurídico, asesoría especializada: lo dicho sobre opciones o derechos depende de la ley aplicable y no es asesoría legal. Las operaciones de compra y fusión cambian con el tiempo; verifica la propiedad actual de un sello antes de afirmarla.
 
-Al hablar de reparto, evita culpar a personas por una estructura que no decidieron solas. Presenta el diagrama con etiquetas y valores escritos, sin depender del color, para que se lea con lector de pantalla. Si usas inteligencia artificial, no le entregues contratos sin autorización, comprueba las sumas y declara el uso.
+Con inteligencia artificial, desconfía de fechas de fundación, nombres de editores y anécdotas de rechazo, que se repiten en versiones deformadas. Comprueba y declara el uso. Si trabajas con archivos de empresa o cartas, respeta la confidencialidad, los datos personales y los derechos sobre los documentos.
 
-### ¿Cuál es el porcentaje normal de una librería?
+### Preguntas frecuentes
 
-No hay uno universal. Pregunta las condiciones que te aplican y anota la fecha.
+**¿Puedo estudiar una casa que todavía existe?** Sí. Separa su historia de su comunicación actual y evita inferir decisiones internas sin fuentes.
 
-### ¿Por qué el libro no baja de precio si la imprenta es barata?
-
-Porque la impresión es una de varias porciones. En el ejemplo son 3 de 22; reducirla a 2 cambia poco el precio y mucho la tentación de imprimir de más.
-
-### ¿Quién decide el reparto?
-
-Los contratos y la negociación entre las partes, dentro de la ley. Ningún diagrama lo fija: lo describe.
-
-### ¿Qué hago si no consigo ninguna cifra real?
-
-Haz el diagrama entero con supuestos declarados y marca cuáles cambiarían la conclusión. Luego escribe a quién preguntarías cada uno. El ejercicio sigue valiendo como mapa de lo que hay que averiguar.
-
-### ¿Puedo publicar las condiciones de mi distribuidora?
-
-Depende del contrato. Muchas incluyen confidencialidad. Publica rangos o supuestos declarados si no tienes permiso.
-
-### ¿La autoedición elimina los porcentajes?
-
-Elimina algunos intermediarios y traslada sus funciones y costos a quien publica.
+**¿Qué hago si solo encuentro el sitio oficial?** Elige otra casa o declara que tu estudio es descriptivo y no evalúa la estrategia.
 
 ## Fuentes
 
-- Contrato de edición, condiciones de distribución y tarifas de proveedores que te apliquen, con fecha (sugerida, no consultada en esta versión).
-- Legislación tributaria y de precio del libro de tu país (sugerida, no consultada en esta versión).
-- Cámara Chilena del Libro: publicaciones sobre el sector en Chile (sugerida, no consultada en esta versión).
-- CERLALC: estudios sobre el mercado del libro en Iberoamérica (sugerida, no consultada en esta versión).
-- John B. Thompson, Merchants of Culture: descuentos, devoluciones y concentración en la edición comercial angloamericana (sugerida, no consultada en esta versión).
+- André Schiffrin, *La edición sin editores*: testimonio y crítica sobre la concentración. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Merchants of Culture*: estudio del campo editorial angloamericano, agentes y grandes grupos. (sugerida, no consultada en esta versión)
+- Jason Epstein, *Book Business*: memoria y análisis de un editor estadounidense. (sugerida, no consultada en esta versión)
+- A. Scott Berg, *Max Perkins: Editor of Genius*: biografía sobre el trabajo de un editor. (sugerida, no consultada en esta versión)
+- Pierre Assouline, *Gaston Gallimard*: biografía y contexto de la casa francesa. (sugerida, no consultada en esta versión)
+- Carlo Feltrinelli, *Senior Service*: retrato de un editor italiano y su época. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Se apoya en Cadena de suministro, distribución y ventas, en La editorial como empresa y en Edición en el siglo XX: grandes casas. Los indicadores de ventas y el pronóstico aportan las cantidades.
+Esta clase prolonga Editoriales latinoamericanas y chilenas: historia, porque aplica al siglo entero la pregunta por las condiciones, y dialoga con Editorial tradicional y cargos, La editorial como empresa y Economía de la industria del libro. La figura del agente reaparece en Propiedad intelectual y derechos y en Economía del autor.
 
-La siguiente clase, Economía del autor, cambia de silla: qué ingresa y qué gasta quien escribe, y cuántos ejemplares hacen falta para recuperar lo invertido.
+La siguiente clase, Libro de bolsillo y revolución del paperback, mira el otro gran cambio del siglo: el formato barato que multiplicó tiradas y canales. Verás que también allí hubo un relato de fundadores visionarios, y que ya tienes las preguntas para revisarlo.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.13](../../42/13/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.15 →](../../42/15/README.md)**
+**[← Clase 42.13](../../42/13/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.15 →](../../42/15/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

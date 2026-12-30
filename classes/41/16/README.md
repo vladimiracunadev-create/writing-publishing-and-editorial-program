@@ -1,377 +1,374 @@
 <div align="center">
 
-# 📗 Clase 41.16 — Edición independiente y contracultura
+# 📗 Clase 41.16 — Comunidad de lectores y clubes
 
-**Bloque 41 · Historia del libro y de la edición · clase 16 de 22**
+**Bloque 41 · Marketing del libro y comunidad · clase 16 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 41.15](../../41/15/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.17 →](../../41/17/README.md)**
+**[← Clase 41.15](../../41/15/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.17 →](../../41/17/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+
 ## Antes de empezar
 
-En Edición en el siglo XX: grandes casas viste cómo un catálogo se sostiene con fondo, capital y distribución, y cómo la concentración reunió sellos en grupos. En Libro de bolsillo y revolución del paperback viste la escala: tiradas enormes y precios bajos. Ahora miras lo contrario en tamaño: proyectos pequeños, a veces de una sola persona, que publicaron lo que no encontraba sitio en los circuitos principales.
+De Público objetivo y posicionamiento traes al lector concreto. De Reseñas y prelectores (ARC), la experiencia de invitar a leer sin pedir a cambio una opinión determinada. De Newsletter y marketing de correo, un canal para avisar a quien lo aceptó. De las clases de Psicología del lector, la idea de que se lee por razones distintas: aprender, emocionarse, acompañarse, pertenecer.
 
-El caso conductor es inventado. Florencia Ríos y tres amigos quieren publicar un cuadernillo de poesía escrita por trabajadores de una feria libre. Tienen una fotocopiadora prestada, algo de dinero y mucho entusiasmo. Florencia dice que serán «una editorial independiente, sin reglas». Un librero del barrio, que ha visto nacer y cerrar varios proyectos, le pregunta tres cosas: quién decide, quién paga y dónde se venderá. Ninguna tiene respuesta todavía. Vas a ayudarles a contestarlas después de estudiar cómo lo hicieron otros.
+El caso es inventado. Lucía Ordóñez ha escrito *La casa de las dos llaves*, una novela sobre dos hermanas que heredan un piso y no se ponen de acuerdo sobre qué hacer con él. Un librero le dice que es «muy de club de lectura». Lucía crea ese mismo día un grupo de mensajería, añade a ochenta contactos sin preguntar y publica cuatro veces el enlace de compra. A la semana quedan treinta personas y nadie escribe. Te pide ayuda.
 
-Tu producto se llamará `ficha-proyecto-independiente.md`: la ficha de un proyecto editorial independiente con contexto, formato, circuito de venta y desafíos. Elegirás uno real que puedas documentar y compararás con el caso ficticio.
+Vas a producir `guia-lectura.md`, con diez preguntas de discusión y las indicaciones para quien modere, y `plan-clubes.md`, con cinco clubes identificados, la forma de acercarte a cada uno y lo que ofreces.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir independencia de propiedad, de criterio y de circuito.
-2. Describir formas de la edición independiente: imprentas artesanales, revistas literarias, fanzines, plaquettes, cartoneras y cooperativas.
-3. Explicar cómo las técnicas de reproducción baratas abrieron posibilidades a grupos pequeños.
-4. Relacionar publicaciones clandestinas y contraculturales con su contexto sin idealizarlas.
-5. Calcular la sostenibilidad básica de un proyecto pequeño e identificar el trabajo no pagado.
-6. Analizar un proyecto concreto con fuentes y desafíos.
+1. Distinguir audiencia, lista de contactos y comunidad con un criterio observable.
+2. Acercarte a un club de lectura existente respetando su calendario y sus reglas.
+3. Escribir preguntas de discusión abiertas, ancladas en el libro y sin respuesta correcta única.
+4. Preparar la participación de un autor en un encuentro sin imponer su interpretación.
+5. Redactar normas de convivencia y un tratamiento de datos para un espacio propio.
+6. Decidir, con argumentos, si crear un espacio propio o sumarte a los que ya existen.
+
+Ninguno de estos resultados consiste en acumular miembros. Una comunidad de doce personas que se esperan cada mes puede valer más que un grupo de mil silenciosos.
 
 ## Por qué importa
 
-Muchas obras que hoy se estudian aparecieron primero en ediciones de pocos cientos de ejemplares, en revistas efímeras o en imprentas domésticas. Las casas grandes toman decisiones con estimaciones de ventas, y lo que no tiene público identificado queda fuera. Los proyectos pequeños funcionan como laboratorio: prueban autores, formas y temas, y a veces los grandes los recogen después.
+La publicidad y la prensa hablan del libro durante unos días. Los lectores que hablan entre sí pueden hacerlo durante años, sobre todo si el libro da de qué discutir. Para una editorial pequeña o un autor independiente, además, un club o un grupo afín es uno de los pocos lugares donde escuchar con detalle qué entendió la gente, qué le molestó y qué relacionó con su vida.
 
-Además, cuando hoy publiques algo por tu cuenta, estarás en una tradición larga, con sus virtudes y sus trampas. Las trampas son conocidas: trabajo sin pagar, cajas de libros que no se venden, amistades que se rompen por el dinero. Conocerlas permite evitarlas.
+Pero la comunidad es también el terreno donde el marketing mal entendido hace más daño. Un grupo que descubre que alguien se unió solo para colocar su libro reacciona con razón. Las personas que se reúnen a leer no son un canal: son anfitrionas. Esta clase trata de cómo ser un buen huésped y, si decides abrir tu casa, un buen anfitrión.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Independencia | Separar quién posee, quién elige y cómo circula | Evita usar la palabra como adorno |
-| Técnica barata | Reproducir sin una gran imprenta | Baja la barrera de entrada |
-| Red propia | Ferias, correo, librerías afines | Sustituye a la distribución comercial |
-| Economía precaria | Trabajo voluntario y tiradas cortas | Explica cierres frecuentes |
-| Contexto político | Censura o exclusión empujan a otros canales | Da sentido a lo clandestino y a lo marginal |
+| Comunidad | Las personas se hablan entre sí, no solo contigo | Es lo que la distingue de una audiencia |
+| Club de lectura | Lectura común y conversación periódica | Ofrece lectura completa y discusión |
+| Guía de lectura | Preguntas que abren conversación | Facilita que un club elija tu libro |
+| Moderación | Cuidado del turno, el tono y el tiempo | Decide quién se atreve a hablar |
+| Normas | Acuerdos visibles de convivencia | Protegen a las personas y al grupo |
+| Privacidad | Uso limitado de datos y de lo dicho | Sin confianza no hay conversación |
 
 ## La idea, paso a paso
 
-### La palabra «independiente»
+### Audiencia, lista y comunidad
 
-«Independiente» se usa como elogio, y por eso conviene precisarla. **Independencia de propiedad** significa que el proyecto no pertenece a un grupo mayor. **Independencia de criterio**, que quien decide lo que se publica no responde a un financista, un partido o una institución que le imponga el contenido. **Independencia de circuito**, que circula sin depender de las grandes cadenas o plataformas.
+Una **audiencia** es un conjunto de personas que te prestan atención: ven tus publicaciones o asisten a tu presentación. Una **lista** es un conjunto de contactos a los que puedes escribir porque te dieron permiso. Una **comunidad** es un grupo en el que las personas se reconocen y conversan entre sí en torno a algo común.
 
-![Comparación entre independencia de propiedad, de criterio y de circuito para mostrar que una editorial puede tener una sin las otras](../../../assets/diagramas/clases/41-16-1.svg)
+La prueba es sencilla y observable: si dejas de publicar durante un mes, ¿sigue ocurriendo algo? En una audiencia no. En una lista tampoco. En una comunidad alguien pregunta, otra persona recomienda, un tercero propone la siguiente lectura.
 
-La comparación muestra que las tres no van juntas necesariamente. Una editorial puede ser de propiedad propia y vivir de encargos de una institución que decide sus temas; otra, pertenecer a una fundación y elegir con gran libertad. La conclusión es que hay que decir de qué es independiente un proyecto. No sirve como clasificación cerrada, porque casi todos dependen de algo: un taller, una subvención, un librero amigo, el sueldo de otro trabajo de sus integrantes.
+De aquí se sigue algo incómodo: no puedes fabricar una comunidad por decreto. Puedes crear las condiciones, abrir un lugar, proponer un primer tema y acudir con constancia. Lo demás depende de que las personas encuentren allí algo que les importa, y ese algo rara vez eres tú. Suele ser el tema, el género, el barrio o el placer de discutir.
 
-**Contraejemplo.** «Es independiente porque es pequeña» confunde tamaño con autonomía. Un sello diminuto puede ser una marca de un grupo grande.
+![Cuatro capas anidadas de participación en torno a un libro: público que lo conoce, lectores, participantes que conversan y núcleo que organiza](../../../assets/diagramas/clases/41-16-1.svg)
 
-### Antes de la contracultura: imprentas de escritores
+Las capas muestran que la participación tiene grados y que la mayoría de las personas permanecerá en los exteriores, lo cual es normal. La conclusión es que las acciones deben pensarse según el grado: no se pide a quien apenas conoce el libro que organice un encuentro. El límite es que el dibujo parece una escalera obligatoria y no lo es; alguien puede conversar con gusto sobre un libro que no ha terminado, y muchos lectores fieles nunca querrán hablar.
 
-Mucho antes de que se hablara de contracultura hubo escritores y artistas que imprimieron. En 1917, Virginia y Leonard Woolf compraron una pequeña prensa de mano y empezaron la **Hogarth Press** en su casa; publicaron textos de la propia Virginia, de autores nuevos y traducciones, y con los años la empresa creció. En 1922, en París, la librería **Shakespeare and Company**, de Sylvia Beach, publicó el *Ulises* de James Joyce cuando otros no querían o no podían hacerlo por los riesgos legales.
+### Qué es un club de lectura y cómo funciona
 
-Los dos casos muestran dos motivos distintos. En uno, el deseo de controlar la forma y publicar lo que interesaba a un círculo. En el otro, asumir un riesgo que las casas establecidas evitaban. Ambos tuvieron respaldo: redes de lectores cultos, amigos con recursos, una ciudad con vida literaria. No fueron héroes en el vacío.
+Un club de lectura es un grupo que lee una misma obra en un plazo acordado y se reúne a conversar sobre ella. Puede organizarlo una biblioteca, una librería, un centro cultural, un centro de enseñanza, una empresa, un grupo de amigos o una comunidad en línea. Cada uno tiene costumbres distintas.
 
-### La revista literaria como taller
+Antes de acercarte conviene saber cinco cosas. Quién elige las lecturas: la persona que modera, una votación o una comisión. Con cuánta antelación: algunos cierran el programa del año. Cómo consiguen los ejemplares: préstamo de la biblioteca, lotes compartidos, compra individual. Qué leen: género, extensión, idioma. Cuántos son y cuándo se reúnen.
 
-Gran parte de la vanguardia se publicó en **revistas** de vida corta. Una revista permite reunir autores que aún no tienen libro, fijar una posición, responder a críticas y ensayar formas. Su periodicidad obliga a producir y su bajo número de páginas la hace barata. Muchas terminaron a los pocos números, lo que no es necesariamente un fracaso si cumplieron su función.
+El tercer punto suele ignorarse y es decisivo. Un club de biblioteca que necesita quince ejemplares iguales en préstamo no puede leer un libro que solo existe en formato digital de una tienda. Un club cuyos miembros compran su copia puede descartar una edición cara. Tu plan de formatos y precio condiciona qué clubes pueden elegirte.
 
-Al estudiarlas, mira tres cosas: quiénes colaboraron, quién la financió y qué anunciaba como propósito. Los manifiestos dicen lo que el grupo quería ser; la lista de colaboradores y la duración dicen lo que fue. La clase Revistas y publicaciones seriadas profundiza en el género.
+Lucía averiguó que el club de su biblioteca de barrio cierra el programa en junio y depende de los lotes disponibles en la red pública. Llegar en septiembre pidiendo que la leyeran en octubre no tenía sentido. Sí lo tenía preguntar cómo proponer un título para el curso siguiente y ofrecer mientras tanto una charla sobre novelas de herencias.
 
-### Técnicas al alcance de la mano
+### No todos los clubes buscan lo mismo
 
-Lo que un grupo pequeño puede publicar depende de con qué puede reproducir. La prensa manual exigía componer tipos a mano. El **mimeógrafo**, que imprime a través de una matriz perforada, permitió tirar cientos de copias en oficinas, sindicatos, escuelas y parroquias. La **fotocopia** abarató las tiradas muy cortas. El **offset** pequeño mejoró la calidad. La **risografía**, una duplicadora de tintas planas, se ha adoptado en proyectos gráficos por su color y su costo.
+Conviene distinguir unos cuantos tipos, porque la misma propuesta no sirve para todos. El **club de biblioteca** suele reunir edades y gustos variados; su límite está en los lotes, el catálogo y el calendario de la institución. El **club de librería** a menudo se interesa por novedades y por la conversación con la casa que lo acoge; los miembros suelen comprar el libro allí. El **club de un centro de trabajo o de una asociación** elige a veces por afinidad temática y tiene menos regularidad.
 
-Cada técnica imprime también un aspecto. La letra de máquina de escribir, los márgenes irregulares, las grapas, los collages recortados no son solo pobreza de medios: con el tiempo se volvieron una estética reconocible. Ten cuidado al interpretarla: un grupo pudo elegirla y otro, simplemente, no tener otra cosa.
+El **club escolar** o de instituto está ligado a un curso, a la edad del alumnado y a criterios del profesorado. No se propone como a un grupo de adultos: quien decide es el docente, y los materiales deben ayudar a enseñar. El **club en línea** reúne personas dispersas y conversa por escrito o por videollamada; permite lecturas por tramos, con un comentario cada semana, y pierde el calor de la mesa.
 
-### Samizdat y ediciones clandestinas
+Hay además el grupo informal de amigos que leen juntos. No tiene web ni coordinadora visible y se llega a él por sus propios miembros. Ahí tu guía es útil si está publicada en tu página, donde cualquiera pueda encontrarla y usarla sin pedirte permiso.
 
-En la Unión Soviética y otros países del bloque circularon textos copiados a máquina o a mano y pasados entre personas de confianza. Se llamó **samizdat**, «autoeditado». Sacar textos para publicarlos fuera se llamó **tamizdat**. Cada lector podía ser copista, lo que hacía difícil detener la circulación y arriesgaba a todos los que participaban.
+Cada tipo cambia tu propuesta. A la biblioteca le explicas cómo conseguir ejemplares; a la librería, cómo se organiza una venta; al docente, qué trabaja el libro y qué temas sensibles toca; al grupo en línea, cómo repartir la lectura en tramos.
 
-Aquí «independiente» significa algo más grave que elegir: publicar podía costar el empleo, la libertad o más. No uses la palabra samizdat como metáfora de cualquier fanzine. La diferencia es el riesgo y el poder contra el que se actúa. La clase Historia de la censura y del índice estudia esos mecanismos.
+### Participar antes de pedir
 
-En otros contextos de dictadura, incluida la chilena, hubo publicaciones modestas, ediciones de poetas fuera de los circuitos oficiales y revistas que sobrevivían con cuidado y apoyo externo. Antes de atribuir a un proyecto concreto un carácter de resistencia, documéntalo: fecha, lugar, qué publicó y bajo qué condiciones.
+La forma más honrada de conocer una comunidad es ser parte de ella. Asiste a un encuentro como lector, sin mencionar tu libro. Lee lo que están leyendo. Observa cómo se reparte la palabra, qué temas vuelven, qué molesta.
 
-### La contracultura de los años cincuenta a setenta
+Quien solo aparece cuando tiene algo que vender se reconoce enseguida. Quien lleva meses comentando lecturas ajenas y un día dice «he publicado una novela, por si os interesa» encuentra oídos distintos. No es una táctica: es la diferencia entre tener una relación y simularla. Y si no tienes tiempo para participar, es más limpio escribir a la persona que coordina como proveedor de una propuesta, sin fingir pertenencia.
 
-En San Francisco, el poeta Lawrence Ferlinghetti fundó en 1953, con un socio, la librería **City Lights**, que pronto también editó. Su colección de poesía de bolsillo publicó en 1956 *Howl*, de Allen Ginsberg; hubo un proceso por obscenidad y en 1957 el tribunal absolvió. El caso ilustra cómo una pequeña editorial ligada a una librería, con un catálogo definido, puede volverse centro de un movimiento.
+Muchas comunidades en línea tienen normas expresas sobre autopromoción: algunas la prohíben, otras la admiten en un hilo o un día determinado. Léelas. Ante la duda, pregunta a quien modera. Publicar varias cuentas, pedir a allegados que mencionen tu libro como si lo hubieran descubierto o mandar mensajes privados sin permiso son formas de engaño y de invasión.
 
-En las décadas siguientes, en varios países, la prensa **underground**, los carteles, los folletos de movimientos estudiantiles, feministas y ecologistas, y las editoriales de colectivos usaron técnicas baratas para temas que la prensa convencional ignoraba o deformaba. Algunas editoriales feministas nacieron en esos años para publicar a autoras y rescatar obras olvidadas; **Virago**, fundada en Londres en los años setenta, es un ejemplo conocido.
+### La guía de lectura
 
-No todo lo contracultural fue bueno ni coherente. Hubo proyectos generosos y proyectos autoritarios, textos de gran valor y panfletos confusos. Estudia cada uno por lo que hizo.
+Una guía de lectura es un documento breve que ayuda a un grupo a conversar. No es un resumen ni un examen. Incluye una presentación corta de la obra sin revelar el desenlace, una nota sobre temas y avisos de contenido, entre ocho y doce preguntas, alguna propuesta para seguir y la forma de contactar con el autor si ofrece participar.
 
-### El fanzine
+La calidad está en las preguntas. Una pregunta cerrada o de memoria mata la conversación: «¿En qué ciudad ocurre la novela?». Una pregunta que lleva la respuesta dentro la encauza: «¿No te parece admirable la generosidad de la hermana mayor?». Una pregunta abierta y anclada en el texto la pone en marcha: «La hermana mayor paga las reparaciones sin consultar. ¿Lo ves como un cuidado, una forma de mandar o ambas cosas? ¿Qué escena te hace pensarlo?».
 
-Un **fanzine** es una publicación no profesional, de tirada corta, hecha por aficionados para otros aficionados. Nació en comunidades de ciencia ficción en los años treinta y se multiplicó con el movimiento punk y la fotocopia a partir de los setenta. Sus rasgos habituales son la autoría cercana, el intercambio más que la venta, la libertad formal y la conversación con los lectores.
+Fíjate en sus tres rasgos. Parte de un hecho del libro, admite más de una lectura defendible y pide una prueba. Quien no está de acuerdo puede decirlo sin ser el raro del grupo.
 
-Su lógica económica es distinta de la de una editorial: muchas veces no busca ganar, sino participar. Eso lo hace resistente, porque puede existir con casi nada, y efímero, porque depende del tiempo libre de sus autores. Si un fanzine quiere pagar a quienes colaboran, ya está entrando en otra economía y debe hacer cuentas.
+Ordena las preguntas de lo concreto a lo amplio. Empieza por algo que cualquiera pueda contestar, como una escena que se le quedó. Sigue por personajes y decisiones, después por la forma, por ejemplo quién narra y qué no sabemos, y termina con los puentes hacia la vida o hacia otras obras. Advierte en la guía cuáles revelan el final, para que quien modera las reserve.
 
-### Plaquettes, poesía y tiradas cortas
+En no ficción la lógica es parecida: qué tesis defiende el libro, qué prueba te convenció menos, en qué caso tuyo no funcionaría, qué harías distinto mañana.
 
-La poesía ha vivido mucho en ediciones pequeñas. Una **plaquette** es un librito breve, a menudo cosido o grapado, con unos pocos poemas. Permite publicar antes de tener un libro entero y difundirlo en lecturas. La poesía vende poco en general, lo que hace que casas pequeñas y autoeditadas tengan en ella un peso mayor que en otros géneros. No conviertas esto en cifra sin datos: compruébalo en el mercado que estudies.
+### La guía también es un texto de venta, con límites
 
-En Chile y en muchos países, poetas jóvenes han empezado así, en talleres, con imprentas amigas y ferias. Algunas de esas plaquettes hoy son raras y buscadas; la mayoría se perdieron. Depositarlas en bibliotecas, cuando corresponde, ayuda a que no desaparezcan.
+La persona que decide si un club leerá tu libro muchas veces mira primero la guía. Allí comprueba si hay conversación posible. Por eso su presentación inicial importa: debe decir de qué trata, qué extensión tiene, qué tensiones abre y qué conviene saber antes. No necesita elogios. Una frase como «dos hermanas, un piso heredado y ninguna conversación pendiente resuelta» informa más que «una novela inolvidable».
 
-### Las cartoneras
+No mezcles en la guía promesas que el libro no cumple ni citas de elogio que no puedas acreditar. Si incluyes opiniones de prensa o de lectores, que sean reales, con permiso y con su origen. Y si la guía fue preparada por el autor o la editorial, dilo: el grupo sabrá que las preguntas vienen de quien tiene interés en el libro y las usará como punto de partida.
 
-En 2003, en Buenos Aires, en plena crisis, surgió **Eloísa Cartonera**: libros con cubiertas de cartón comprado a recicladores, pintadas a mano, con textos cedidos por autores. La idea se replicó en otros países, con nombres y modos propios. Junta varias cosas a la vez: material barato, trabajo colectivo, ejemplares únicos y una economía solidaria.
+Puedes añadir materiales que abran la conversación sin cerrarla: una lista de obras afines de otros autores, una pieza de música o una fotografía que tengas derecho a usar, o una pregunta para después de la reunión. Recomendar libros ajenos con criterio es una de las formas más claras de demostrar que te interesa la lectura y no solo tu venta.
 
-Sus límites también enseñan. El trabajo manual no escala y el cartón se deteriora. La cesión de textos debe quedar clara por escrito, con sus alcances. Y el proyecto social no garantiza por sí solo pagos justos: pregunta quién cobra y cuánto.
+### Las preguntas que hablan de la vida
 
-### Modelos cooperativos y asociaciones
+Los buenos libros llevan a las personas a contar cosas propias. Eso es valioso y delicado. Una novela sobre una herencia puede abrir un duelo reciente o un pleito familiar en curso. La guía no debe empujar a la confesión: «¿Cómo repartisteis la herencia en tu familia?» pone a la gente en un aprieto. «¿Qué crees que hace tan difícil hablar de una casa heredada?» permite contar o no contar.
 
-Una **cooperativa** editorial o una sociedad de trabajo reparte propiedad y decisiones entre quienes participan. Puede distribuir el riesgo y dar estabilidad, y exige reglas: cómo se vota, cómo se reparten excedentes y pérdidas, cómo entra y sale un socio. Muchos conflictos nacen de no haberlo escrito.
+Indica en la guía que nadie está obligado a hablar de su experiencia y que lo contado en el grupo no sale de él. Si el libro trata violencia, enfermedad o pérdida, adviértelo antes y piensa qué hará quien modera si alguien se altera. Un club no es una terapia y el autor no es un terapeuta.
 
-También las editoriales pequeñas se han asociado para compartir estand en ferias, negociar con distribuidores, pedir políticas públicas o comprar papel. En Chile, como en otros países, existen asociaciones que agrupan a editoriales independientes; antes de citar su composición o cifras, consulta sus propias publicaciones.
+### Moderar
 
-### El dinero de la tirada corta
+Moderar es cuidar el turno, el tiempo y el tono. Se abre recordando las reglas, se lanza una primera pregunta fácil, se invita con suavidad a quien no ha hablado sin señalarlo, se frena al que monopoliza agradeciendo y pasando la palabra, se vuelve al texto cuando la conversación se pierde y se cierra con una ronda breve.
 
-Usa las cuentas de costo fijo y unitario. Un cuadernillo ficticio tiene 60.000 de preparación (diseño y prueba) y 900 por ejemplar. Con 150 ejemplares, el total es 195.000 y cada uno cuesta 1.300. Si se venden en ferias a 4.000, bastan 49 para cubrir lo gastado. Si van a librerías en consignación, con un descuento del 40 %, el proyecto recibe 2.400 por ejemplar y necesita 82.
+Las discrepancias son buenas. Los ataques a personas no. Si alguien dice que una interpretación es absurda, puede reconducirse: «Hay dos lecturas; busquemos qué apoya cada una». Ese gesto enseña al grupo cómo discutir.
 
-La cuenta omite lo más caro: las horas. Si cuatro personas dedican cada una cuarenta horas, son ciento sesenta horas que no aparecen en el costo. Anótalas, aunque no se paguen, porque son la razón por la que muchos proyectos se agotan.
+En un espacio en línea, la moderación es continua. Define quién atiende, en qué horario y qué se borra. Un grupo abierto y sin cuidado se llena de anuncios, se enciende por un tema ajeno o queda en manos de dos voces.
 
-### El circuito de venta
+### Lectura por escrito y a distancia
 
-Un proyecto pequeño puede vender **directo** (ferias, lecturas, correo, tienda en línea), en **consignación** en librerías, que pagan solo lo vendido, o a través de una **distribuidora**, que cobra un porcentaje alto. Cada vía tiene un problema propio. La venta directa da más margen y exige presencia. La consignación requiere registrar cada entrega y cobrar a tiempo. La distribuidora amplía el alcance y reduce tanto el margen que con tiradas muy cortas puede no compensar.
+En un grupo en línea, la conversación se dispersa en el tiempo. Ayuda dividir el libro en tramos con fecha y abrir una pregunta por tramo, de modo que nadie tropiece con revelaciones de capítulos que todavía no leyó. Un título claro en cada hilo, como «Capítulos uno a cuatro», evita accidentes.
 
-![Ciclo de cinco pasos por los que un proyecto editorial pequeño produce, difunde, vende, recupera dinero y vuelve a producir, con trabajo no pagado como riesgo](../../../assets/diagramas/clases/41-16-2.svg)
+El texto escrito pierde el tono. Una ironía puede leerse como desprecio. Quien modera conviene que responda pronto a los primeros comentarios, que pida aclaraciones antes de reprender y que lleve a privado los roces que se enquistan.
 
-El ciclo muestra que la venta cierra el círculo: sin cobro no hay siguiente título. Permite ver dónde suele romperse, en el cuarto paso, por consignaciones que nadie liquida. No representa proyectos subvencionados o de distribución gratuita, que se sostienen con otra fuente y deben declararlo.
+En las videollamadas, anuncia al empezar si se graba. Si no hay motivo claro para grabar, no grabes: la gente habla distinto cuando sabe que queda registro. Activa los subtítulos si la herramienta los ofrece y permite participar por el chat a quien no quiera abrir el micrófono.
 
-### La tensión entre autonomía y supervivencia
+### El autor en la sala
 
-Para durar, muchos proyectos aceptan subvenciones, encargos, coediciones o la compra por parte de una casa mayor. Cada opción trae recursos y condiciones. Aceptarlas no es traicionar la independencia por definición; lo que importa es qué se cede: la decisión sobre el catálogo, los derechos, los plazos.
+La visita del autor es un aliciente, pero cambia la conversación. La gente suaviza sus reparos y espera la «respuesta correcta». Una solución habitual es dividir el encuentro: primero el club conversa sin el autor y después este se incorpora.
 
-Una práctica útil es escribir de antemano las líneas que el proyecto no cruzará y las condiciones bajo las que se disolverá. Parece pesimista y ahorra conflictos.
+Si participas, escucha más de lo que hablas. Cuenta decisiones y procesos, no dictes significados. Cuando alguien lea algo que no habías pensado, no lo corrijas: puedes decir que no era tu intención y que te interesa lo que vio. Cuando alguien critique, da las gracias y, si hace falta, pregunta dónde lo notó. Defenderte escena por escena convierte el club en un juicio.
 
-### Qué hace visible a una contracultura
+Acuerda de antemano las condiciones: duración, si es presencial o a distancia, si hay honorarios o gastos, si se venden ejemplares y quién los lleva. Las costumbres varían mucho. Muchas bibliotecas tienen presupuestos limitados y procedimientos propios; no supongas ni pago ni gratuidad, pregúntalo.
 
-![Cuatro capas anidadas, de los medios técnicos baratos a la comunidad, el propósito y en el centro el texto que no encontraba sitio](../../../assets/diagramas/clases/41-16-3.svg)
+### Crear un espacio propio
 
-Las capas ordenan lo que hace falta de fuera hacia dentro. La conclusión es que la técnica barata no basta: sin red y sin comunidad, un texto sin sitio se queda en una caja. No implica que siempre se empiece por fuera; muchas veces primero aparece el texto y después se busca cómo reproducirlo.
+Antes de abrir uno, contesta con honradez: ¿qué encontrará aquí alguien que no encuentre en otro sitio?, ¿puedo atenderlo durante un año?, ¿seguirá teniendo sentido cuando el libro deje de ser nuevo? Si la única respuesta es «noticias de mi libro», un boletín cumple mejor esa función y pide menos.
 
-### El oficio de elegir cuando son pocos
+Un espacio propio puede girar en torno a un tema más amplio que tu obra. Lucía podría convocar lecturas sobre casas y familias, en las que su novela fuera una entre muchas. Esa amplitud es la que permite que el grupo sobreviva.
 
-En un proyecto pequeño el criterio no tiene departamentos detrás: lo sostienen las personas que se reúnen alrededor de una mesa. Eso hace posible decidir rápido y apostar por lo que nadie más publicaría. También hace posible que se elija solo a los amigos, que nadie se atreva a decir que un texto no está listo o que las discusiones de gusto se conviertan en disputas personales.
+El canal también decide cosas. En un grupo de mensajería, los números de teléfono quedan a la vista de los demás y los mensajes llegan a cualquier hora. En un foro, la conversación se ordena y se puede buscar, pero exige entrar a propósito. En una reunión presencial no hay archivo y sí hay sillas, horarios y accesibilidad. Elige según las personas, y comprueba qué datos expone cada opción.
 
-Algunas medidas sencillas ayudan. Definir por escrito qué se busca, leer los originales sin el nombre del autor en una primera ronda, exigir al menos dos lecturas y devolver una respuesta a quien envió un texto, aunque sea breve. Ninguna garantiza acertar. Reducen el favoritismo y dejan memoria de por qué se decidió.
+### Normas, privacidad y entrada
 
-**Ejemplo ficticio.** Dos integrantes de un colectivo quieren publicar el poemario de un fundador. Un tercero cree que le falta trabajo. Sin regla, gana la amistad o se rompe el grupo. Con la regla de que todo texto de un miembro lo lea además una persona externa, la conversación pasa a los poemas. El libro sale un año más tarde, con menos páginas y mejor.
+Las normas caben en pocas líneas: trato respetuoso, críticas a las ideas y no a las personas, aviso antes de revelar tramas, nada de anuncios sin permiso, lo compartido no se reproduce fuera sin consentimiento, qué pasa si alguien incumple y a quién acudir.
 
-El acompañamiento editorial también existe en lo pequeño. Corregir, sugerir cortes, revisar pruebas y cuidar la maqueta son tareas que no desaparecen porque la tirada sea de cien. Al contrario, en una tirada corta cada error se ve en todos los ejemplares y no hay una segunda impresión que lo arregle pronto.
+Sobre los datos: nadie se añade sin pedirlo. Se dice qué se recoge y para qué. No se cede la lista. Se facilita la salida sin explicaciones. No se publican fotos ni frases de los miembros sin su permiso. Si participan menores, hacen falta cuidados y autorizaciones adicionales. Las obligaciones concretas dependen de la ley aplicable; no es asesoría legal.
 
-### Diseñar con poco
+El error de Lucía, añadir a ochenta personas sin preguntar, expuso sus teléfonos entre sí. La primera corrección fue disculparse y cerrar ese grupo. La segunda, enviar una invitación que cada uno pudiera aceptar o ignorar.
 
-La escasez de recursos obliga a decidir bien. Con un solo color de tinta, la jerarquía se construye con tamaño, peso y espacio. Con páginas limitadas, los márgenes y el cuerpo de letra deben equilibrar economía y lectura. Con grapas o costura a mano, el número de páginas debe encajar en pliegos, normalmente múltiplos de cuatro.
+![Ciclo de cuatro momentos de una comunidad lectora: propuesta de lectura, encuentro, escucha de lo que surge y ajuste de la siguiente propuesta](../../../assets/diagramas/clases/41-16-2.svg)
 
-Ese último detalle es un buen ejemplo de cómo la materia sigue mandando, como en los rollos y los códices. Un cuadernillo grapado de veintidós páginas no existe: tendrá veinte o veinticuatro, y quien planifique debe decidir qué entra en las que sobran o faltan. Los colofones, los créditos y las páginas en blanco no son adorno: resuelven esas cuentas y dejan constancia de quién hizo qué.
+El ciclo resume por qué un grupo dura: cada encuentro produce la materia del siguiente. Lo que sostiene es que escuchar no es un extra amable, sino la pieza que alimenta la continuidad. Deja de valer cuando el grupo tiene un programa fijado por otros, como un curso o un ciclo institucional, donde tu margen de ajuste es pequeño.
 
-La accesibilidad tampoco es un lujo de las casas grandes. Una letra demasiado pequeña, un texto impreso sobre un collage o una tinta clara sobre cartón excluyen lectores. Prueba una página con alguien que no conozca el texto antes de tirar la edición entera. Cuesta cinco minutos y evita repetir un error cien veces.
+### Escuchar sin convertirlo en minería
 
-### Ferias, lecturas y librerías afines
+Lo que oyes en un club puede mejorar tu trabajo: un malentendido repetido sobre una fecha, un personaje que todos confunden, una expectativa que la portada creó. Anótalo como observación general, sin nombres. No es lo mismo aprender de una conversación que recolectar lo que la gente dijo para usarlo como material publicitario o como relato ajeno en tu próximo libro.
 
-La red de un proyecto pequeño está hecha de lugares y de personas. Una **feria del libro independiente** concentra lectores dispuestos a descubrir y permite hablar con ellos. Una **lectura pública** convierte la publicación en un acontecimiento y vende en el mismo acto. Una **librería afín** recomienda y da espacio a lo que en una cadena no tendría.
+Si algo que contó una persona te inspira, pregúntale antes. Las historias familiares que afloran en una sesión sobre herencias pertenecen a quien las vivió. Aunque cambies nombres, ella puede reconocerse, y el grupo entero sabrá de dónde salió.
 
-Cada lugar tiene su costo: inscripción y transporte en las ferias, horas de preparación en las lecturas, comisiones en las librerías. Y su límite: la comunidad que sostiene el proyecto puede ser la misma que ya lo conoce, de modo que las ventas se estancan cuando todos sus miembros tienen el libro. Ampliar el círculo exige colaborar con otros grupos, escuelas, bibliotecas o medios locales, y eso pide tiempo.
+### Cómo cerrar o ceder un grupo
 
-Conviene además llevar la cuenta de qué canal vende. Tres meses de anotaciones sencillas muestran dónde poner la energía. Sin ellas, se decide por la impresión de la última feria, que suele ser la que se recuerda mejor y no necesariamente la que más aportó.
+Los grupos tienen ciclos. Si no puedes seguir, avisa con antelación, pregunta si alguien quiere tomar el relevo, explica qué ocurrirá con los datos y con lo publicado, y agradece. Un espacio abandonado en silencio se llena de anuncios y deja la peor imagen posible. Si alguien lo asume, transfiere solo lo necesario y pide a los miembros que confirmen si desean continuar bajo la nueva responsabilidad.
 
-### Lo independiente y lo grande se miran
+### Cómo saber si va bien
 
-Las casas grandes observan a las pequeñas. Contratan a autores que empezaron allí, imitan diseños, crean sellos con aire artesanal y a veces compran proyectos que habían demostrado un público. Para una editorial pequeña esto es ambivalente: puede ser un reconocimiento y una salida para sus autores, y puede vaciarle el catálogo justo cuando empezaba a rendir.
+No midas solo el número de miembros. Observa cuántas personas vuelven, si conversan entre ellas sin que intervengas, si alguien nuevo se atreve a hablar, si han propuesto lecturas y si quienes se van lo hacen en paz. Lleva un cuaderno con fecha, asistentes, temas que prendieron y lo que cambiarías.
 
-El mecanismo es el fondo que viste en la clase anterior, visto desde abajo. Quien descubre no siempre recoge. Por eso algunos contratos pequeños incluyen condiciones sobre futuras ediciones o sobre la mención de la primera publicación. Qué se puede pactar y si se hará cumplir depende del contrato y de la ley aplicable; lo que importa en términos editoriales es pensarlo antes de que ocurra.
+Las ventas derivadas de un club son reales pero pequeñas y difíciles de atribuir. Si necesitas resultados inmediatos, una comunidad no es la herramienta. Si puedes pensar en años, es de las pocas cosas que no dependen de un algoritmo.
 
-No todo cruce es absorción. Hay coediciones, en las que dos sellos comparten costos y crédito, y acuerdos de distribución en los que la casa pequeña conserva sus decisiones. Para juzgar un caso, vuelve a las tres independencias y mira qué cambió en cada una.
+![Comparación entre acercarse a un club que ya existe, abrir un espacio propio y apoyar a una persona que modera otro grupo](../../../assets/diagramas/clases/41-16-3.svg)
 
-### Cierre, pausa y archivo
-
-Muchos proyectos terminan sin anuncio: se deja de contestar y las cajas quedan en una pieza. Cerrar bien es parte del oficio. Significa avisar a autores y librerías, cobrar consignaciones pendientes, decidir el destino de las existencias, devolver o ceder derechos y depositar ejemplares y documentos donde puedan consultarse.
-
-Una pausa declarada es otra opción. Un proyecto puede publicar un número al año o suspenderse mientras sus integrantes atienden otras cosas. La continuidad no exige ritmo comercial. Pero conviene que autores y lectores sepan qué esperar, porque un silencio largo se interpreta como abandono.
-
-El archivo decide lo que se sabrá después. Una caja con un ejemplar de cada publicación, la lista de tiradas, los colofones y unas pocas cartas permite a alguien, dentro de treinta años, hacer la ficha que tú estás haciendo ahora. Sin ella, el proyecto quedará reducido a una frase en la memoria de algunos.
-
-### Apoyos públicos y fundaciones
-
-En varios países existen fondos concursables, compras para bibliotecas, apoyos a ferias y premios que alcanzan a proyectos pequeños. Pueden pagar una tirada, un traductor o un viaje. También imponen calendarios, rendiciones de cuentas y, a veces, temas preferentes. Antes de postular, calcula cuánto trabajo exige la solicitud y la rendición, y si el proyecto podría seguir el año en que no gane.
-
-Una regla prudente es que el apoyo financie algo acotado, un libro, una colección, una reimpresión, y no el funcionamiento cotidiano, salvo que sea estable. Así, si desaparece, el proyecto pierde una obra planificada y no la capacidad de existir. Los requisitos y montos cambian cada año: consulta las bases vigentes en la institución convocante y anota la fecha en que las leíste.
-
-El mecenazgo privado y la preventa, en la que los lectores pagan antes de que se imprima, son otras vías con la misma pregunta. La preventa reduce el riesgo de la tirada y obliga a cumplir plazos ante personas que ya pagaron. Si no se cumple, se pierde la confianza de la comunidad que sostenía todo. Fija una fecha con holgura, informa los retrasos y guarda el dinero separado hasta entregar.
-
-### Lo digital como otra orilla
-
-Muchos proyectos independientes de hoy viven también en la red: boletines, sitios, archivos descargables, lecturas grabadas. Bajan el costo de difundir y amplían el alcance geográfico. A cambio dependen de plataformas que cambian sus reglas, de cuentas que pueden cerrarse y de formatos que envejecen.
-
-Para no perder lo publicado, guarda copias propias de los archivos, con fecha y versión, y no confíes en que una red social sea tu archivo. Recuerda que publicar en línea también pide permiso: la autorización para imprimir un poema no incluye automáticamente colgarlo, como viste en el caso de la feria. La clase Edición digital y Kindle sigue este hilo.
-
-### Derechos, créditos y cuidado de quienes escriben
-
-Que un proyecto sea pequeño y amistoso no lo libera de las obligaciones. Publicar un texto requiere permiso de quien lo escribió, idealmente por escrito, con qué se autoriza: formato, número de ejemplares, plazo, si puede publicarse en línea. Las ilustraciones y fotografías tienen sus propios titulares. Y publicar testimonios o nombres de personas exige consentimiento, sobre todo cuando son vulnerables. La forma concreta depende de la ley aplicable; no es asesoría legal.
-
-### Memoria de lo efímero
-
-Los materiales de estos proyectos se pierden con facilidad. Algunas bibliotecas y archivos reúnen fanzines, volantes y plaquettes. Cuando estudies un proyecto, registra cada ejemplar visto, con fecha, número y créditos, y pregunta a sus integrantes, si es posible, qué conservan. Los testimonios se recogen con permiso y se contrastan: la memoria de un colectivo suele tener varias versiones.
-
-### Aprender de lo que no duró
-
-Es más fácil encontrar información sobre los proyectos que perduraron que sobre los que se cerraron al tercer número. Si solo estudias los primeros, sacarás lecciones demasiado optimistas. Cuando puedas, pregunta a quien participó en uno que terminó: qué esperaban, qué falló primero, qué harían distinto. Las causas habituales que aparecerán en tus notas pueden ser cansancio, falta de cobro, mudanzas o desacuerdos, pero no las des por sabidas antes de oírlas.
-
-Registra también lo que un proyecto breve sí logró: un autor que publicó por primera vez, un grupo que aprendió a maquetar, una librería que abrió un estante. La duración es una medida entre varias, y un cuadernillo único puede haber cumplido exactamente lo que se propuso. Lo que no corresponde es afirmar ese logro sin que alguien o algo lo atestigüe.
-
-Anota siempre quién te contó cada cosa y cuándo. Si dos integrantes recuerdan de modo distinto por qué se cerró el proyecto, conserva las dos versiones con sus nombres, siempre que ellos lo autoricen, y no elijas una por parecerte más interesante. La discrepancia forma parte de la historia que estás documentando.
+La comparación sirve para elegir. Visitar, abrir o apoyar no son escalones: exigen cantidades distintas de tiempo y dan distinto control. Para la mayoría de quienes empiezan, visitar y apoyar a quien modera son los dos caminos prudentes. La elección cambia si ya existe un grupo de personas que te pide un lugar y no lo encuentra en otra parte.
 
 ## Ejemplo guiado
 
-### El cuadernillo de la feria
+El caso es ficticio.
 
-Todo el caso es ficticio.
+### La guía de Lucía
 
-**Primera declaración del grupo:**
+El primer borrador tenía preguntas como estas:
 
-> «Somos una editorial independiente sin reglas. Publicamos la voz de la feria. Cada quien aporta lo que puede.»
+> 1. ¿Te ha gustado la novela?
+> 2. ¿Quién es la hermana buena?
+> 3. ¿Qué enseñanza deja el final?
 
-**Paso 1: quién decide.** Acuerdan que Florencia y dos personas de la feria elijan los textos, y que ningún poema entre sin el acuerdo de su autor sobre la versión final. «Sin reglas» queda fuera.
+La primera se contesta con una sílaba. La segunda impone que hay una buena. La tercera supone que la novela da una lección y revela que hay algo que discutir sobre el final antes de tiempo.
 
-**Paso 2: quién paga.** Juntan 100.000. Presupuestan 40.000 de papel y cartulina y 30.000 de fotocopia para 200 ejemplares de 24 páginas; el resto, de reserva. Las horas se anotan aunque no se paguen.
+Tras reescribir, quedaron así las primeras seis:
 
-**Paso 3: dónde se vende.** La feria misma, dos sábados, una librería del barrio en consignación y una lectura en la junta de vecinos. Precio directo, 2.000; en librería la librería se queda con el 30 %.
+> 1. ¿Qué escena recuerdas sin mirar el libro? ¿Qué pasaba con las manos o con los objetos?
+> 2. Julia quiere vender y Alma quiere quedarse. ¿Qué está defendiendo cada una además del piso?
+> 3. Alma cambia la cerradura en el capítulo siete. ¿Te parece una agresión, una protección o algo distinto?
+> 4. La madre solo aparece en notas pegadas en los armarios. ¿Qué sabemos de ella por lo que escribió y qué por lo que las hijas suponen?
+> 5. La historia la cuenta Julia. ¿En qué momento has dudado de su versión?
+> 6. ¿Qué habría que decir en la primera conversación entre hermanas para que la segunda fuera distinta?
 
-**Paso 4: qué pasa con el dinero.** Primero se recupera lo gastado; si sobra, la mitad se reparte entre autores en ejemplares o dinero, según prefieran, y la mitad queda para otro número.
+Cada una parte de un hecho, admite respuestas opuestas y devuelve a la página. La quinta invita a mirar la forma sin usar jerga. Las preguntas sobre el desenlace se colocaron al final con un aviso.
 
-**Paso 5: permisos.** Cada autor firma una hoja sencilla: autoriza 200 ejemplares impresos y nada en línea sin nueva consulta.
+La guía incluyó esta nota: «La novela trata un duelo y una disputa familiar. Nadie tiene que contar su propio caso. Lo que se diga aquí se queda aquí».
 
-**Declaración final:**
+### El acercamiento a la biblioteca
 
-> «Cuadernos de la Feria publica poemas de quienes trabajan en ella. Elegimos entre tres, con el acuerdo de cada autor. Tiramos 200 ejemplares, los vendemos aquí y en el barrio, y contamos cuánto entró y en qué se gastó.»
+Primer mensaje, que no sirvió:
 
-Con 70.000 de costo y venta directa a 2.000, bastan 35 ejemplares para recuperar. El problema no parece el dinero del papel, sino si alguien tendrá horas para el segundo número.
+> «Hola, soy escritora. Mi novela es perfecta para vuestro club. Os dejo el enlace para comprarla.»
 
-### Segundo caso: leer un proyecto real sin inflarlo
+Versión revisada:
 
-Toma Eloísa Cartonera. Puedes sostener el año aproximado y la ciudad de su aparición, el uso de cartón comprado a recicladores, el pintado manual y la réplica de la idea en otros lugares. No puedes afirmar, sin fuente, cuántos títulos o ejemplares produjo, cuánto pagó ni qué efecto tuvo en la lectura. En una ficha, esas preguntas van a la sección de desafíos y vacíos, no se rellenan con impresiones.
+> «Buenos días. Vivo en el barrio y he asistido a dos sesiones del club como lectora. He publicado una novela sobre dos hermanas que heredan un piso, de unas doscientas páginas. Sé que el programa de este curso está cerrado. ¿Cómo se proponen lecturas para el siguiente? Si os resulta útil, he preparado una guía y puedo acudir a conversar al final de la sesión, sin coste en este caso. Puede que no encaje, y lo entenderé.»
 
-Una buena frase sería: «El proyecto convirtió un material de desecho comercial en soporte de literatura en un contexto de crisis económica». Una mala: «Sacó de la pobreza a los recicladores». La primera describe un mecanismo; la segunda atribuye un resultado que pide pruebas.
+Fíjate en que dice quién es, qué es el libro, cuánto ocupa, respeta el calendario, ofrece algo concreto y deja la puerta abierta a un no. «Sin coste en este caso» es una decisión de Lucía, no una regla: en otras circunstancias cobrar es legítimo.
 
-### Tercer caso: una oferta que llega
+La coordinadora contestó que los lotes los gestiona la red y que la novela no figuraba en el catálogo. Lucía habló entonces con su editorial sobre cómo ofrecerla a la biblioteca. Lo verás en Alianzas con librerías y bibliotecas. No hubo venta inmediata; hubo una respuesta útil y una relación abierta.
 
-Pasado un año, el grupo de Florencia recibe la propuesta de una editorial mediana inventada: coeditar una antología con los mejores poemas de los tres primeros cuadernillos, con distribución nacional. A cambio, la editorial quiere elegir los textos, decidir la cubierta y quedarse con los derechos durante diez años.
+### Una guía de no ficción, para contrastar
 
-El grupo revisa las tres independencias. La propiedad no cambia, porque el proyecto sigue siendo suyo. El criterio sí: otra casa elegiría. El circuito mejora mucho. Antes de contestar, preguntan a cada poeta, porque los derechos son de quien escribió y no del colectivo, que solo tenía autorización para doscientos ejemplares impresos. La hoja que firmaron, tan modesta, resulta decisiva: nadie puede ceder lo que no recibió.
+Imagina ahora a Carlos Zamora, autor ficticio de *Dormir con turnos rotativos*, un libro de hábitos para quien trabaja de noche. Un grupo de una asociación de personal sanitario quiere comentarlo. Las preguntas de novela no sirven aquí.
 
-Proponen una contraoferta: selección conjunta, cesión por tres años y solo para la edición impresa, y mención de Cuadernos de la Feria como primera publicación. La editorial puede aceptar o no. Lo aprendido es que el grupo ahora sabe qué está negociando y con quién tiene que hablar antes.
+Carlos empezó con «¿Qué consejo te pareció mejor?», que convierte la sesión en un concurso de trucos. La versión trabajada fue esta:
+
+> 1. ¿Qué parte del libro describe tu semana y cuál parece escrita para otra persona?
+> 2. El capítulo tres propone proteger un bloque fijo de sueño. ¿Qué tendría que cambiar en tu casa o en tu turno para intentarlo?
+> 3. ¿Qué afirmación querrías ver respaldada con más detalle?
+> 4. ¿Qué problema de tu trabajo no resuelve ningún hábito individual?
+
+La cuarta es la más valiosa: reconoce los límites del libro y permite hablar de condiciones laborales sin culpar a nadie por dormir mal. La guía incluyó un aviso: el libro no sustituye la consulta médica y quien tenga problemas persistentes de sueño debe buscar atención profesional. Carlos acordó además que no daría consejos clínicos durante la sesión.
+
+El resultado ficticio fue una conversación en la que dos personas cuestionaron un horario de ejemplo por irreal. Carlos lo anotó para la siguiente edición en lugar de discutirlo.
 
 ## Práctica
 
-**Objetivo:** escribir `ficha-proyecto-independiente.md`.
+Taller de unas tres horas, más una visita.
 
-**Materiales:** un proyecto real con al menos dos fuentes, un ejemplar o fotografías con créditos, cuaderno.
+**Materiales:** tu libro o uno que conozcas bien, ficha de público, acceso a la web de bibliotecas y librerías de tu zona.
 
-1. **Elegir (15 min).** Puede ser una editorial, revista, fanzine o cartonera, actual o histórica.
-2. **Contexto (30 min).** Lugar, años, situación política y económica, con fuente.
-3. **Formato (20 min).** Técnica, materiales, tirada si consta.
-4. **Independencia (20 min).** Contesta las tres preguntas: propiedad, criterio, circuito.
-5. **Circuito (20 min).** Dónde se vendía o repartía y cómo se cobraba.
-6. **Cuentas (30 min).** Estima costos con supuestos explícitos; marca que es estimación.
-7. **Desafíos (25 min).** Tres, cada uno con causa.
-8. **Redacción (40 min).** Entre 600 y 900 palabras.
+**Paso 1 (30 minutos). El mapa.** Busca cinco clubes de lectura afines. Para cada uno anota en `plan-clubes.md` quién coordina, cómo se eligen los libros, plazos, forma de conseguir ejemplares, tamaño aproximado y normas sobre propuestas. Lo que no sepas, márcalo como pendiente de preguntar.
 
-**Entregables:** `ficha-proyecto-independiente.md` y `cuentas-supuestas.md`.
+**Paso 2 (40 minutos). Las preguntas.** Escribe quince preguntas y descarta cinco. Para cada una que quede, anota la escena o el pasaje que la sostiene y dos respuestas distintas que podrían darse.
 
-**Verificación:** cada dato histórico con fuente; cada cifra estimada con su supuesto a la vista.
+**Paso 3 (20 minutos). La guía.** Completa `guia-lectura.md` con presentación sin destripes, avisos de contenido, preguntas ordenadas, aviso sobre el final, indicaciones de moderación y contacto.
+
+**Paso 4 (20 minutos). Prueba.** Pide a una persona que haya leído el libro que conteste tres preguntas en voz alta. Si responde con una palabra, reescribe.
+
+**Paso 5 (30 minutos). Los mensajes.** Redacta un acercamiento distinto para cada uno de los cinco clubes. No vale cambiar solo el nombre.
+
+**Paso 6 (20 minutos). Normas y datos.** Escribe media página de convivencia y privacidad por si abres un espacio propio, o justifica por qué no lo abres.
+
+**Paso 7 (una sesión). Visita.** Asiste a un encuentro como lector y anota qué aprendiste sobre la moderación.
+
+**Entregables:** `guia-lectura.md` y `plan-clubes.md`.
 
 ## Ejercicios
 
-**1. Tres independencias.** Clasifica un sello universitario, un sello de un grupo con director autónomo y un colectivo que vive de un encargo municipal.
-*Criterio:* responde las tres dimensiones para cada uno.
-*Solución comentada:* el segundo puede tener independencia de criterio sin independencia de propiedad.
+### Ejercicio 1: clasificar
 
-**2. Punto de equilibrio.** Preparación 45.000, unidad 700, precio directo 3.000, librería con 35 % de descuento. Calcula ambos equilibrios para 100 ejemplares.
-*Criterio:* muestras la operación y cuál es alcanzable.
-*Pista:* costo total dividido por ingreso por ejemplar; redondea hacia arriba.
+Di si es audiencia, lista o comunidad: seguidores que ven videos; suscriptores de un boletín; doce personas que se reúnen cada mes y se escriben entre semana.
 
-**3. Consignación.** Diseña una hoja de entrega a librería.
-*Criterio:* incluye fecha, cantidad, precio, porcentaje, plazo de liquidación y devolución.
+**Criterio de aceptación:** aplicas la prueba del mes de silencio. **Solución comentada:** audiencia, lista y comunidad. Las dos primeras pueden contener el germen de la tercera.
 
-**4. Estética y necesidad.** Describe un rasgo de un fanzine y propone dos explicaciones, una de elección y otra de recurso.
-*Criterio:* di qué evidencia permitiría decidir.
+### Ejercicio 2: abrir preguntas
 
-**5. Permiso de publicación.** Redacta en lenguaje claro una autorización de un poema para 200 ejemplares.
-*Criterio:* formato, número, plazo, línea o no, crédito; con la advertencia de que no es un modelo legal.
+Convierte en abiertas: «¿Es valiente el protagonista?» y «¿En qué año empieza la historia?».
 
-**6. Condición de cierre.** Escribe qué hará el grupo con existencias, dinero y textos si se disuelve.
-*Criterio:* cubre derechos que vuelven a los autores.
+**Criterio:** cada nueva pregunta parte de un hecho y admite dos respuestas defendibles. **Pista:** pregunta por una decisión concreta y sus motivos.
+
+### Ejercicio 3: un momento difícil
+
+Una participante rompe a llorar al hablar de su padre. Escribe lo que haría quien modera.
+
+**Criterio:** cuida sin interrogar, ofrece pausa y no diagnostica. **Solución comentada:** agradecer, permitir el silencio, preguntar en voz baja si quiere salir un momento o prefiere quedarse, y seguir con otra voz cuando lo indique.
+
+### Ejercicio 4: el que monopoliza
+
+Un miembro habla diez minutos seguidos cada sesión. Propón dos medidas.
+
+**Criterio:** una durante la reunión y otra de estructura. **Pista:** turnos breves por ronda y una conversación privada y amable.
+
+### Ejercicio 5: las normas del foro
+
+Quieres mencionar tu libro en un foro que prohíbe la autopromoción. ¿Qué haces?
+
+**Criterio:** respetas la norma sin atajos. **Solución comentada:** participar sin promocionar o escribir a moderación preguntando si hay excepciones; nunca usar otra cuenta.
+
+### Ejercicio 6: abrir o no abrir
+
+Decide para tu caso si conviene un espacio propio. Justifica con tiempo disponible, motivo para volver y vida útil.
+
+**Criterio:** la decisión se apoya en datos tuyos y prevé cómo cerrarlo. **Pista:** un grupo que se cierra con aviso y gracias no es un fracaso.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Independiente» como adjetivo de calidad | Se confunde autonomía con valor | Decir de qué es independiente y juzgar el catálogo aparte |
-| Idealizar lo marginal | Relato romántico | Incluir conflictos, errores y precariedad |
-| Cuentas sin horas | El trabajo voluntario se vuelve invisible | Registrar tiempo aunque no se pague |
-| Consignaciones perdidas | No hay registro | Hoja de entrega y fecha de cobro |
-| Publicar sin permiso escrito | Confianza entre amigos | Autorización simple por cada texto |
-| Llamar clandestino a todo fanzine | Metáfora abusiva | Reservar el término para riesgo y prohibición reales |
+| Grupo lleno y silencioso | Personas añadidas sin pedirlo y solo anuncios | Invita con consentimiento y propón lecturas y preguntas |
+| El club no puede leer tu libro | Formato, precio o disponibilidad de ejemplares | Pregunta cómo consiguen las copias antes de proponer |
+| Conversación que muere en dos minutos | Preguntas de memoria o de sí y no | Pregunta por decisiones y pide la escena que las apoya |
+| Nadie se atreve a criticar | El autor está presente y se defiende | Deja un tramo sin autor y agradece los reparos |
+| Quejas por datos expuestos | Grupo que muestra teléfonos o fotos sin permiso | Elige el canal con cuidado y pide consentimiento |
+| Abandono a los dos meses | No calculaste el tiempo de moderación | Reduce la frecuencia o súmate a un grupo existente |
+| Expulsión de un foro | Autopromoción contra las normas | Lee las normas y pregunta a quien modera |
 
-El error más dañino en la práctica es el de las consignaciones, porque agota el dinero sin que nadie note cuándo. El más dañino para el estudio es la idealización, porque impide aprender de por qué los proyectos cerraron.
+El más grave es el de los datos, porque afecta a personas que confiaron y puede tener consecuencias legales. El más frecuente es el primero. Su raíz es tratar el grupo como un altavoz.
 
 ## Autoevaluación
 
-1. ¿Puede un proyecto ser independiente de propiedad y no de criterio?
+**1. ¿Qué distingue una comunidad de una audiencia?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si depende de un financista que decide los temas o vetos, aunque no sea su dueño.
+Que sus miembros se hablan entre sí y la actividad continúa aunque el autor no publique. La audiencia recibe; la comunidad conversa.
 
 </details>
 
-2. ¿Qué diferencia hay entre samizdat y fanzine?
+**2. ¿Qué debes averiguar antes de proponer tu libro a un club?**
 
 <details><summary>Respuesta</summary>
 
-El samizdat circulaba fuera de la publicación permitida, con riesgo serio para quienes participaban; el fanzine es una publicación de aficionados que no implica necesariamente prohibición ni riesgo.
+Quién y cuándo elige las lecturas, cómo consiguen los ejemplares, qué géneros y extensiones leen y cómo reciben propuestas.
 
 </details>
 
-3. ¿Por qué el mimeógrafo importó?
+**3. ¿Por qué «¿Te ha gustado?» es una mala primera pregunta?**
 
 <details><summary>Respuesta</summary>
 
-Permitía tirar cientos de copias sin imprenta, con equipos presentes en oficinas, sindicatos o escuelas.
+Porque se contesta con una palabra, puede dividir el grupo de entrada y no lleva al texto. Funciona mejor pedir una escena recordada.
 
 </details>
 
-4. ¿Qué ventaja y límite tiene la consignación?
+**4. ¿Qué cambia cuando el autor está presente?**
 
 <details><summary>Respuesta</summary>
 
-La librería acepta libros sin pagar por adelantado; el editor no cobra hasta la venta y debe seguir cada entrega.
+Muchas personas moderan sus críticas y buscan la interpretación autorizada. Por eso conviene un tramo sin autor y una actitud de escucha.
 
 </details>
 
-5. ¿Qué enseña City Lights sobre librería y editorial?
+**5. ¿Cuándo es preferible un boletín a un grupo?**
 
 <details><summary>Respuesta</summary>
 
-Que la venta y la edición pueden reforzarse: la librería ofrece comunidad y canal, y el catálogo da identidad. No prueba que el modelo funcione en cualquier sitio.
+Cuando lo que ofreces son noticias de una sola dirección y no tienes tiempo de moderar ni un motivo para que las personas conversen entre ellas.
 
 </details>
 
-6. ¿Por qué las horas importan si no se pagan?
+**6. ¿Se puede publicar una frase dicha en el club?**
 
 <details><summary>Respuesta</summary>
 
-Porque explican la sostenibilidad: el agotamiento de quienes trabajan puede cerrar un proyecto que en dinero parece equilibrado.
+Solo con el permiso de quien la dijo, explicando dónde y cómo aparecerá. La confianza del grupo depende de ello.
 
 </details>
 
-7. ¿Qué datos faltarían para decir que un proyecto «cambió la lectura»?
+**7. ¿Cómo sabes que una pregunta es abierta de verdad?**
 
 <details><summary>Respuesta</summary>
 
-Tiradas, circulación, lectores, testimonios y comparación con la situación anterior.
-
-</details>
-
-8. ¿Por qué conviene una condición de cierre escrita?
-
-<details><summary>Respuesta</summary>
-
-Para saber qué pasa con textos, existencias y dinero sin discutirlo en el peor momento.
+Si puedes anticipar al menos dos respuestas opuestas que podrían apoyarse en el texto. Si solo hay una respetable, lleva la contestación dentro.
 
 </details>
 
@@ -379,68 +376,80 @@ Para saber qué pasa con textos, existencias y dinero sin discutirlo en el peor 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Editorial independiente | Independent publisher | Casa que no depende de un grupo o poder en la dimensión que se indique |
-| Samizdat | Samizdat | Copia y circulación clandestina de textos prohibidos o no publicables |
-| Fanzine | Fanzine | Publicación no profesional de aficionados y tirada corta |
-| Plaquette | Chapbook | Librito breve, a menudo de poesía |
-| Cartonera | Cardboard publisher | Proyecto que encuaderna con cubiertas de cartón pintadas a mano |
-| Mimeógrafo | Mimeograph | Duplicador que imprime a través de una matriz perforada |
-| Consignación | Consignment | Entrega de ejemplares que se pagan solo si se venden |
-| Cooperativa | Cooperative | Organización cuya propiedad y decisiones se comparten entre socios |
+| Comunidad de lectores | reader community | Grupo que conversa entre sí en torno a lecturas |
+| Audiencia | audience | Personas que prestan atención a alguien |
+| Club de lectura | book club | Grupo que lee la misma obra y la comenta |
+| Guía de lectura | reading group guide | Material para facilitar la conversación |
+| Moderación | moderation | Cuidado del turno, el tono y las normas |
+| Autopromoción | self-promotion | Difusión de obra propia por su autor |
+| Aviso de contenido | content note | Indicación previa de temas sensibles |
+| Lote de lectura | book club set | Conjunto de ejemplares iguales para préstamo a un grupo |
+| Consentimiento | consent | Permiso libre e informado para un uso concreto |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `ficha-proyecto-independiente.md` con contexto, formato, circuito de venta y desafíos.
+El artefacto son `guia-lectura.md` y `plan-clubes.md`.
 
 Lista de verificación:
 
-- [ ] Contexto con fechas, lugar y fuentes.
-- [ ] Formato y técnica descritos.
-- [ ] Las tres independencias contestadas.
-- [ ] Circuito y forma de cobro.
-- [ ] Tres desafíos con causa.
-- [ ] Vacíos de información declarados.
+- Hay diez preguntas abiertas, cada una anclada en un pasaje o hecho del libro.
+- Las que revelan el desenlace están señaladas.
+- La guía incluye avisos de contenido e indicaciones para moderar.
+- El plan recoge cinco clubes con sus formas de selección y de acceso a ejemplares.
+- Cada acercamiento es distinto y acepta una negativa.
+- Hay normas y tratamiento de datos, o una justificación para no abrir espacio propio.
+- El uso de IA, si existió, está declarado y las preguntas fueron revisadas contra el texto.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Relato admirativo sin datos ni cuentas |
-| Suficiente | Ficha documentada con circuito y desafíos |
-| Sólido | Además analiza sostenibilidad y separa hechos de relato del colectivo |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Preguntas | De memoria o dirigidas | Abiertas y ancladas | Ordenadas, con forma y vida, y probadas |
+| Conocimiento del club | Solo el nombre | Calendario y ejemplares | Además, una visita y lo aprendido |
+| Acercamiento | Mensaje en serie | Personalizado | Ofrece valor y respeta el no |
+| Cuidado | Sin avisos ni normas | Normas básicas | Datos, menores, temas sensibles y salida |
 
 ## Límites
 
-Se presenta una selección de casos europeos y americanos; hay tradiciones independientes en todo el mundo, incluidas publicaciones en lenguas indígenas, que no se tratan. No es un manual de cooperativas ni de contabilidad: constituir una organización tiene requisitos legales y tributarios que dependen del país. Los precios del ejemplo son inventados.
+La clase no enseña a dirigir grandes comunidades en línea, con equipos de moderación y herramientas propias, ni programas educativos de fomento lector, que tienen su didáctica. Las costumbres de los clubes varían entre países, instituciones y géneros; pregunta antes de suponer.
 
-Con inteligencia artificial, verifica nombres, fechas y títulos de proyectos pequeños, porque hay poca documentación y es fácil que el modelo rellene huecos. No pongas en boca de un colectivo declaraciones que no encontraste. Declara el uso. Protege datos personales, especialmente de integrantes de publicaciones clandestinas o perseguidas. Si publicas materiales, ofrece texto legible y, si puedes, una versión accesible.
+Las funciones y normas de las plataformas de grupos cambian; verifica la vigencia. La protección de datos, la responsabilidad por contenidos publicados en un grupo y la participación de menores dependen de la ley aplicable; no es asesoría legal.
+
+Cuida la accesibilidad: lugar sin barreras, letra legible en la guía, posibilidad de participar por escrito, subtítulos o turnos claros en las reuniones a distancia. Ofrece la guía en un formato que un lector de pantalla pueda recorrer.
+
+La IA puede sugerir preguntas, pero a menudo inventa escenas o nombres. Comprueba cada una contra el libro y declara el uso. No la emplees para simular miembros, comentarios o testimonios.
 
 ### Preguntas frecuentes
 
-**¿Necesito una empresa para publicar un cuadernillo?** Depende del país y de si hay venta habitual. Pregunta en la administración tributaria; no des por hecho que la tirada pequeña exime.
+**¿Debo regalar ejemplares a los clubes?** Depende de tu presupuesto y de cómo funcionen. Si regalas, no lo ates a opiniones y declara lo que corresponda.
 
-**¿Debo pedir ISBN?** No es obligatorio en todos los casos ni significa protección de derechos; ayuda a distribuir y catalogar. La clase sobre metadatos lo desarrolla.
+**¿Qué hago si al club no le gustó?** Agradecer. Han leído y han dicho por qué. Es la información más rara y más útil que tendrás.
+
+**¿Cuántas personas hacen falta?** No hay mínimo. Con cinco que vuelvan ya existe una conversación.
+
+**¿Puedo pedir a los miembros que compren mi siguiente libro?** Puedes anunciarlo una vez, con claridad y sin convertirlo en condición de pertenencia. Quien no lo compre debe sentirse igual de bienvenido. Si notas que las personas se disculpan por no haberlo leído, has hecho demasiado presente tu interés.
+
+**¿Cuánto tiempo lleva sostener un espacio propio?** Depende del canal y del tamaño. Antes de abrirlo, reserva en tu calendario las horas de preparar, responder y moderar durante un mes de prueba, y compáralas con lo que de verdad dedicaste al terminar ese mes.
 
 ## Fuentes
 
-- André Schiffrin, *La edición sin editores*: contraste entre concentración y edición independiente. (sugerida, no consultada en esta versión)
-- Roger Chartier y Guglielmo Cavallo (dirs.), *Historia de la lectura en el mundo occidental*: contexto de prácticas lectoras. (sugerida, no consultada en esta versión)
-- Stephen Duncombe, *Notes from Underground: Zines and the Politics of Alternative Culture*: estudio sobre fanzines. (sugerida, no consultada en esta versión)
-- Hermione Lee, *Virginia Woolf*: biografía que sitúa la Hogarth Press. (sugerida, no consultada en esta versión)
-- Sylvia Beach, *Shakespeare and Company*: memorias sobre la publicación de *Ulises*. (sugerida, no consultada en esta versión)
-- Ksenija Bilbija y Paloma Celis Carbajal (eds.), *Akademia cartonera*: estudios y manifiestos sobre las cartoneras latinoamericanas. (sugerida, no consultada en esta versión)
+- Federación Internacional de Asociaciones de Bibliotecarios y Bibliotecas (IFLA) y UNESCO, Manifiesto sobre la biblioteca pública. Qué respalda: el papel de la biblioteca pública en el fomento de la lectura y la vida comunitaria (sugerida, no consultada en esta versión).
+- Daniel Pennac, *Como una novela*, Anagrama. Qué respalda: una reflexión sobre la libertad del lector, incluida la de no terminar o no opinar (sugerida, no consultada en esta versión).
+- Aidan Chambers, *Dime*, Fondo de Cultura Económica. Qué respalda: cómo conversar sobre lecturas mediante preguntas que no presuponen la respuesta (sugerida, no consultada en esta versión).
+- Robert E. Kraut y Paul Resnick, *Building Successful Online Communities*, MIT Press. Qué respalda: principios de diseño de comunidades en línea (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: ejemplo de marco para consentimiento y datos de participantes (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase dialoga con Poesía y antipoesía, con Revistas y publicaciones seriadas y con Editoriales latinoamericanas y chilenas: historia, donde viste cómo la censura empujó publicaciones a la orilla. Anticipa Autopublicación y plataformas, que comparte con ella el deseo de publicar sin pedir permiso y difiere en la infraestructura.
+Esta clase recoge Público objetivo y posicionamiento, Newsletter y marketing de correo y Reseñas y prelectores (ARC), y dialoga con Psicología del lector. La guía que has escrito puede acompañar las actividades de Presentaciones y eventos y los materiales para aula de Marketing de literatura infantil.
 
-La siguiente clase, Edición digital y Kindle, pregunta qué ocurre cuando reproducir un texto cuesta casi nada y el escaparate es una pantalla. Lleva tus tres preguntas, quién decide, quién paga y dónde circula: siguen sirviendo, aunque las respuestas cambien.
+El siguiente paso es Alianzas con librerías y bibliotecas, donde verás cómo se presenta un libro a quienes lo pondrán en una mesa o en un estante, y cómo se sostiene esa relación.
 
 ---
 
 <div align="center">
 
-**[← Clase 41.15](../../41/15/README.md) · [📘 Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.17 →](../../41/17/README.md)**
+**[← Clase 41.15](../../41/15/README.md) · [📘 Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 41.17 →](../../41/17/README.md)**
 
-[⏮ Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [Bloque 42 ⏭](../../../partes/42-datos-analitica-y-economia-editorial.md)
+[⏮ Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 42 ⏭](../../../partes/42-historia-del-libro-y-de-la-edicion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

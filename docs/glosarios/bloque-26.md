@@ -1,177 +1,247 @@
-# 🧱 Glosario del bloque 26: Digital publishing, EPUB y accesibilidad
+# 🧱 Glosario del bloque 26: Tipografía, diseño y producción física
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**167 términos**. [Ir a la guía del bloque](../../partes/26-digital-publishing-epub-y-accesibilidad.md).
+**237 términos**. [Ir a la guía del bloque](../../partes/26-tipografia-diseno-y-produccion-fisica.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; verifica en la norma o la obra de referencia antes de citar. No las ha revisado una persona experta.
 
 | Término | Inglés | Definición | Clases |
 |---|---|---|---|
-| **Ajuste del lector** | user setting | Preferencia de presentación que la aplicación aplica sobre el libro. | [26.14](../../classes/26/14/README.md) |
-| **Alcance** | scope | Parte de la oración a la que afecta un modificador | [26.21](../../classes/26/21/README.md) · [26.22](../../classes/26/22/README.md) |
-| **Alcance de cabecera** | header scope | Indicación de si una celda de cabecera se aplica a una fila o a una columna. | [26.09](../../classes/26/09/README.md) |
-| **Alineador** | forced aligner | Programa que calcula tiempos a partir de texto y audio | [26.17](../../classes/26/17/README.md) |
-| **Alternativa vacía** | empty alt | Indicación de que una imagen es decorativa y debe saltarse. | [26.11](../../classes/26/11/README.md) |
-| **Ancla** | anchor | Rutina ya instalada a la que se une la conducta nueva. | [26.05](../../classes/26/05/README.md) |
-| **Aplicación de lectura** | reading system / reading app | Programa que interpreta y muestra la publicación | [26.20](../../classes/26/20/README.md) |
-| **Árbol de estructura** | structure tree | Jerarquía de etiquetas paralela al dibujo de las páginas. | [26.09](../../classes/26/09/README.md) |
-| **Archivo expandido** | expanded EPUB | Carpeta con el contenido descomprimido de la publicación. | [26.07](../../classes/26/07/README.md) |
-| **Artefacto** | artefacto | En Parra, texto brevísimo acompañado de imagen | [26.09](../../classes/26/09/README.md) |
-| **Audiolibro** | audiobook | Obra en audio con orden de lectura y navegación | [26.17](../../classes/26/17/README.md) |
-| **Auditoría** | audit | revisión final contra criterios definidos | [26.22](../../classes/26/22/README.md) |
-| **Aviso** | warning | Indicación de un posible problema o práctica desaconsejada. | [26.07](../../classes/26/07/README.md) |
-| **Baja visión** | low vision | Visión reducida que no se corrige por completo con gafas comunes | [26.14](../../classes/26/14/README.md) |
-| **Cabecera de tabla** | table header | Celda que identifica una fila o columna de datos. | [26.12](../../classes/26/12/README.md) |
-| **Capa de texto** | text layer | Texto real colocado sobre el arte en una página fija. | [26.03](../../classes/26/03/README.md) |
-| **Característica de accesibilidad** | accessibility feature | Rasgo presente que facilita el acceso. | [26.15](../../classes/26/15/README.md) |
-| **Carga desproporcionada** | disproportionate burden | Excepción que exige evaluar y documentar que el coste supera lo razonable | [26.16](../../classes/26/16/README.md) |
-| **Cascada** | cascade | Criterios que resuelven conflictos entre reglas | [26.04](../../classes/26/04/README.md) |
-| **Caso mínimo** | minimal test case | Archivo reducido que reproduce un fallo | [26.20](../../classes/26/20/README.md) |
-| **Certeza** | confidence | Grado en que una afirmación se ha comprobado | [26.22](../../classes/26/22/README.md) |
-| **Cifrado** | encryption | Protección que exige una clave para leer | [26.19](../../classes/26/19/README.md) |
-| **Código de mensaje** | message ID | Identificador del tipo de problema reportado. | [26.07](../../classes/26/07/README.md) |
-| **Combinación de programas** | setup | Sistema, aplicación, lector y versiones con que se probó. | [26.13](../../classes/26/13/README.md) |
-| **Composición tipográfica mejorada** | enhanced typesetting | Función de Kindle que aplica mejoras de tipografía y disposición a libros que fluyen. | [26.08](../../classes/26/08/README.md) |
-| **compresión con pérdida** | lossy compression | Reducción de tamaño que descarta información | [26.06](../../classes/26/06/README.md) |
-| **Compresión sin pérdida** | lossless compression | Reducción de peso que permite recuperar exactamente el original. | [26.06](../../classes/26/06/README.md) |
-| **Conformidad** | conformance | Cumplimiento declarado de un estándar. | [26.15](../../classes/26/15/README.md) |
-| **Consentimiento informado** | informed consent | Acuerdo de quien participa tras saber para qué se usará lo que diga | [26.13](../../classes/26/13/README.md) |
-| **Contenedor** | Container | Obra mayor que aloja la fuente | [26.02](../../classes/26/02/README.md) |
-| **Contenido complementario** | complementary content | Material relacionado pero separable del flujo principal. | [26.12](../../classes/26/12/README.md) |
-| **Contraste** | foil | Línea o personaje que hace visible algo por oposición | [26.14](../../classes/26/14/README.md) |
-| **Conversión** | conversion | Transformación de un documento a otro formato. | [26.08](../../classes/26/08/README.md) |
-| **Criterio de aceptación** | acceptance criterion | Condición verificable para dar por cumplida la entrega. | [26.21](../../classes/26/21/README.md) |
-| **Criterio de conformidad** | success criterion | Afirmación evaluable con un nivel asignado. | [26.10](../../classes/26/10/README.md) |
-| **Daltonismo** | color vision deficiency | Dificultad para distinguir ciertos colores. | [26.14](../../classes/26/14/README.md) |
-| **Declaración de conformidad** | conformance claim | Afirmación formal de que la publicación cumple un estándar y nivel. | [26.10](../../classes/26/10/README.md) |
-| **Descripción larga** | long description | Explicación extensa de una imagen compleja, fuera de la alternativa breve. | [26.11](../../classes/26/11/README.md) |
-| **Descubribilidad** | discoverability | Posibilidad de que un libro sea encontrado por quien puede interesarse en él. | [26.15](../../classes/26/15/README.md) |
-| **Directiva** | directive | Acto de la Unión Europea que cada Estado miembro debe incorporar a su derecho | [26.16](../../classes/26/16/README.md) |
-| **Directrices de publicación** | publishing guidelines | Requisitos que la plataforma fija para los archivos. | [26.08](../../classes/26/08/README.md) |
-| **Diseño fijo** | fixed layout | Formato digital que conserva la posición de los elementos | [26.03](../../classes/26/03/README.md) |
-| **Dislexia** | dyslexia | Dificultad específica de aprendizaje que afecta la lectura y la escritura. | [26.14](../../classes/26/14/README.md) |
-| **Doble página** | spread | Las dos páginas visibles al abrir el libro, unidad de composición | [26.01](../../classes/26/01/README.md) |
-| **Doble página sintética** | synthetic spread | Dos páginas que el programa muestra juntas en una pantalla. | [26.03](../../classes/26/03/README.md) |
-| **Documento de contenido** | content document | XHTML o SVG con el contenido que se lee. | [26.02](../../classes/26/02/README.md) |
-| **Documento de navegación** | navigation document | Archivo del EPUB con el índice que usa la aplicación | [26.02](../../classes/26/02/README.md) · [26.05](../../classes/26/05/README.md) |
-| **Documento del paquete** | package document | Archivo XML con metadatos, manifiesto y orden de lectura. | [26.02](../../classes/26/02/README.md) |
-| **DRM** | digital rights management | Sistema que restringe el uso de un archivo | [26.19](../../classes/26/19/README.md) |
-| **Ecosistema cerrado** | walled garden | Tienda cuyos libros no se abren fuera de sus programas | [26.19](../../classes/26/19/README.md) |
-| **Edición en letra grande** | large print | Edición impresa con cuerpo y disposición ampliados. | [26.14](../../classes/26/14/README.md) |
-| **Encabezado** | heading | Título de una sección con un nivel jerárquico. | [26.12](../../classes/26/12/README.md) |
-| **Enlace de regreso** | backlink | Enlace que devuelve desde la nota a la llamada. | [26.05](../../classes/26/05/README.md) |
-| **EPUB** | EPUB | Formato abierto de publicación digital pensado para adaptarse | [26.01](../../classes/26/01/README.md) |
-| **EPUB Accessibility** | EPUB Accessibility | Especificación que aplica las pautas al libro y exige metadatos. | [26.10](../../classes/26/10/README.md) |
-| **Error fatal** | fatal error | Problema que impide analizar correctamente el archivo. | [26.07](../../classes/26/07/README.md) |
-| **Etiqueta de página** | page label | Numeración que el visor muestra y que puede coincidir con la impresa. | [26.09](../../classes/26/09/README.md) |
-| **European Accessibility Act** | European Accessibility Act | Nombre común de la Directiva (UE) 2019/882 | [26.16](../../classes/26/16/README.md) |
-| **Evaluador** | certifier | Persona o entidad que comprobó la conformidad. | [26.15](../../classes/26/15/README.md) |
-| **Excepción de derecho de autor** | copyright limitation | Uso permitido sin autorización del titular bajo condiciones legales | [26.16](../../classes/26/16/README.md) |
-| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [26.20](../../classes/26/20/README.md) |
-| **Foco** | focus | Parte del enunciado que se presenta como nueva o contrastada | [26.10](../../classes/26/10/README.md) · [26.18](../../classes/26/18/README.md) |
-| **Fuente de respaldo** | fallback font | Tipografía que se usa cuando la preferida no está disponible. | [26.04](../../classes/26/04/README.md) |
-| **fuente única** | single source | Archivo desde el que se generan todas las versiones | [26.01](../../classes/26/01/README.md) · [26.21](../../classes/26/21/README.md) |
-| **gráfico vectorial** | vector graphic | Dibujo descrito mediante formas y trazados matemáticos | [26.06](../../classes/26/06/README.md) |
-| **Granularidad** | granularity | Tamaño de cada fragmento sincronizado | [26.17](../../classes/26/17/README.md) |
-| **Gravedad** | severity | Peso del efecto de un error sobre el lector o las personas | [26.22](../../classes/26/22/README.md) |
-| **Hallazgo** | Finding | Afirmación que relaciona datos y lleva prueba, alcance y duda | [26.22](../../classes/26/22/README.md) |
-| **Hoja de estilo** | style sheet | Registro de decisiones para un texto concreto | [26.04](../../classes/26/04/README.md) |
-| **Huérfana** | orphan | Primera línea de un párrafo que queda sola al final de una pantalla. | [26.04](../../classes/26/04/README.md) |
-| **Imagen compleja** | complex image | Gráfico, mapa o diagrama cuyo contenido no cabe en una frase. | [26.11](../../classes/26/11/README.md) |
-| **Imagen de texto** | image of text | Palabras representadas como gráfico. | [26.11](../../classes/26/11/README.md) |
-| **Imagen funcional** | functional image | Imagen que actúa como control o enlace. | [26.11](../../classes/26/11/README.md) |
-| **Imagen informativa** | informative image | Imagen que transmite contenido necesario. | [26.11](../../classes/26/11/README.md) |
-| **Incrustar** | embed | Incluir un archivo, como una fuente, dentro del libro. | [26.06](../../classes/26/06/README.md) |
-| **Informe** | report | Registro de resultados de una validación. | [26.07](../../classes/26/07/README.md) |
-| **LCP** | Licensed Content Protection | Sistema de protección del consorcio EDRLab | [26.19](../../classes/26/19/README.md) |
-| **Lector de pantalla** | screen reader | Programa que convierte lo mostrado en voz o braille | [26.13](../../classes/26/13/README.md) |
-| **Lectura fácil** | easy read | Textos adaptados con pautas y validación | [26.14](../../classes/26/14/README.md) |
-| **Lectura guiada** | Guided reading | Acompañamiento de un texto con información y preguntas ordenadas | [26.03](../../classes/26/03/README.md) |
-| **Libro enriquecido** | enhanced ebook | Libro digital con medios o interacciones añadidos | [26.18](../../classes/26/18/README.md) |
-| **Licencia** | licence | Autorización de uso bajo condiciones | [26.19](../../classes/26/19/README.md) |
-| **Licencia de biblioteca** | library license | Permiso de préstamo con condiciones | [26.20](../../classes/26/20/README.md) |
-| **Lista de páginas** | page list | Conjunto de enlaces a los puntos donde empezaba cada página de una edición impresa. | [26.01](../../classes/26/01/README.md) · [26.05](../../classes/26/05/README.md) |
-| **Llamada de nota** | Note reference | Marca que remite a una nota | [26.05](../../classes/26/05/README.md) |
-| **Manifiesto** | manifesto | Texto que declara los principios de un movimiento | [26.02](../../classes/26/02/README.md) · [26.21](../../classes/26/21/README.md) |
-| **Marca de agua social** | social watermarking | Datos que identifican la compra sin restringir | [26.19](../../classes/26/19/README.md) |
-| **Marcador de página** | page break marker | Elemento que señala en el texto dónde empezaba una página impresa. | [26.05](../../classes/26/05/README.md) |
-| **Matriz de compatibilidad** | compatibility matrix | Tabla de pruebas por canal, versión y resultado | [26.20](../../classes/26/20/README.md) |
-| **Medida técnica de protección** | technological protection measure | Mecanismo que dificulta usos no autorizados | [26.19](../../classes/26/19/README.md) |
-| **Mejora progresiva** | progressive enhancement | Construir de lo básico a lo opcional | [26.18](../../classes/26/18/README.md) |
-| **Microempresa** | microenterprise | En la directiva, menos de diez personas y cifras anuales dentro del umbral fijado | [26.16](../../classes/26/16/README.md) |
-| **moderación** | facilitation | cuidado del proceso y la participación | [26.13](../../classes/26/13/README.md) |
-| **Modo de acceso** | access mode | Sentido o sistema por el que se percibe el contenido. | [26.15](../../classes/26/15/README.md) |
-| **Modo de acceso suficiente** | access mode sufficient | Combinación de modos con la que se comprende todo | [26.21](../../classes/26/21/README.md) |
-| **Modo de lectura** | browse mode | Modo en que el lector recorre el contenido con órdenes rápidas. | [26.13](../../classes/26/13/README.md) |
-| **Modo suficiente** | sufficient access mode | Combinación de modos que basta para acceder a lo esencial. | [26.15](../../classes/26/15/README.md) |
-| **Muestra** | writing sample | Texto enviado para que alguien valore una capacidad | [26.22](../../classes/26/22/README.md) |
-| **Narración ramificada** | branching narrative | Relato cuyo camino depende de decisiones | [26.18](../../classes/26/18/README.md) |
-| **Narración sincronizada** | media overlay | Audio grabado emparejado con fragmentos de texto | [26.17](../../classes/26/17/README.md) |
-| **Nivel de conformidad** | conformance level | Conjunto acumulativo de criterios: A, AA o AAA. | [26.10](../../classes/26/10/README.md) |
-| **Norma armonizada** | harmonised standard | Norma europea cuyo cumplimiento da presunción de conformidad en lo que cubre | [26.16](../../classes/26/16/README.md) |
-| **Norma técnica** | technical standard | Documento que describe cómo lograr un resultado y puede ser referido por una ley | [26.16](../../classes/26/16/README.md) |
-| **OCR** | optical character recognition | Recuperación automática de texto a partir de una imagen; requiere revisión. | [26.09](../../classes/26/09/README.md) |
-| **Ofuscación** | obfuscation | Alteración que dificulta extraer una fuente, sin protegerla con fuerza. | [26.06](../../classes/26/06/README.md) |
-| **Ofuscación de fuentes** | font obfuscation | Mezcla de archivos de tipografía previstos en EPUB | [26.19](../../classes/26/19/README.md) |
-| **Omisión** | omission | Supresión de parte de una cita, marcada con [...] | [26.17](../../classes/26/17/README.md) |
-| **Orden de lectura** | reading order | Secuencia en que se presentan los documentos del libro | [26.09](../../classes/26/09/README.md) · [26.12](../../classes/26/12/README.md) |
-| **Página fija** | fixed layout | Formato que conserva la posición de cada elemento en la página | [26.01](../../classes/26/01/README.md) |
-| **Paquete de Kindle Create** | Kindle Package Format | Archivo KPF que genera la herramienta oficial de creación. | [26.08](../../classes/26/08/README.md) |
-| **Par** | parallel (par) | Unión de un fragmento de texto y un intervalo de audio | [26.17](../../classes/26/17/README.md) |
-| **Pauta** | guideline | Objetivo general dentro de un principio. | [26.10](../../classes/26/10/README.md) |
-| **PDF** | Portable Document Format | Formato que describe páginas y conserva su composición en distintos equipos. | [26.01](../../classes/26/01/README.md) |
-| **PDF etiquetado** | tagged PDF | PDF con estructura lógica interna | [26.09](../../classes/26/09/README.md) |
-| **PDF/UA** | PDF/UA | Familia de normas ISO 14289 sobre accesibilidad universal del PDF. | [26.09](../../classes/26/09/README.md) |
-| **Peligro** | accessibility hazard | Contenido que puede causar daño o malestar: destellos, movimiento o sonido. | [26.15](../../classes/26/15/README.md) |
-| **Pie de figura** | caption | Texto que identifica una imagen | [26.11](../../classes/26/11/README.md) |
-| **Piensa en voz alta** | think aloud | Comentar lo que se hace mientras se hace. | [26.13](../../classes/26/13/README.md) |
-| **Plataforma de préstamo** | lending platform | Servicio que gestiona préstamos digitales de una biblioteca | [26.20](../../classes/26/20/README.md) |
-| **Presentación por defecto** | default rendition | Forma de mostrar el libro que declara el paquete si no se indica otra cosa. | [26.03](../../classes/26/03/README.md) |
-| **Prestador de servicios** | service provider | Quien ofrece un servicio al público en el sentido de la norma | [26.16](../../classes/26/16/README.md) |
-| **Préstamo digital** | library lending | Acceso a un ebook a través de una biblioteca. | [26.19](../../classes/26/19/README.md) |
-| **Principio** | principle | Cada una de las cuatro grandes cualidades que debe tener un contenido accesible. | [26.10](../../classes/26/10/README.md) |
-| **Programa de lectura** | reading system | Aplicación o aparato que interpreta el archivo y lo muestra o lo lee. | [26.01](../../classes/26/01/README.md) |
-| **Puerta de fase** | phase gate | Condición para pasar a la siguiente fase | [26.21](../../classes/26/21/README.md) |
-| **Punto de referencia** | landmark | Enlace etiquetado con la función de su destino. | [26.05](../../classes/26/05/README.md) |
-| **Reajuste** | reflow | Modo de algunos visores que reorganiza el texto para evitar el desplazamiento lateral. | [26.09](../../classes/26/09/README.md) |
-| **Recomendación** | recommendation | forma preferida sin que la otra sea falta grave | [26.22](../../classes/26/22/README.md) |
-| **Referencia de nota** | noteref | Enlace en el texto que conduce a una nota. | [26.12](../../classes/26/12/README.md) |
-| **Región de estado** | status region | Zona cuyos cambios se anuncian a la tecnología de apoyo | [26.18](../../classes/26/18/README.md) |
-| **Regresión** | Regression | Retroceso del ojo a una zona ya vista | [26.07](../../classes/26/07/README.md) · [26.13](../../classes/26/13/README.md) · [26.21](../../classes/26/21/README.md) |
-| **Réplica de impreso** | print replica | Edición que conserva la maqueta de la página impresa. | [26.08](../../classes/26/08/README.md) |
-| **Reproducible** | reproducible | Que otra persona puede repetir y obtener lo mismo | [26.22](../../classes/26/22/README.md) |
-| **Respaldo** | Backup | Segunda copia o segundo registro que cubre un fallo del primero | [26.18](../../classes/26/18/README.md) |
-| **Resumen de accesibilidad** | accessibility summary | Explicación en lenguaje claro para personas. | [26.15](../../classes/26/15/README.md) |
-| **Rol** | role | Conjunto de responsabilidades que una persona acepta en el proyecto | [26.12](../../classes/26/12/README.md) |
-| **Salida** | output | Archivo generado a partir de la fuente | [26.17](../../classes/26/17/README.md) |
-| **Sangría francesa** | Hanging indent | Primera línea al margen y las siguientes sangradas | [26.04](../../classes/26/04/README.md) |
-| **Script ligado al contenedor** | container-constrained script | Script que solo afecta a una zona concreta | [26.18](../../classes/26/18/README.md) |
-| **Selector** | selector | Parte de una regla CSS que indica a qué se aplica | [26.04](../../classes/26/04/README.md) |
-| **Semántica** | semantics | Significado que la etiqueta atribuye a un fragmento | [26.12](../../classes/26/12/README.md) |
-| **Sincronización** | sync | replicación automática de cambios entre dispositivos | [26.20](../../classes/26/20/README.md) |
-| **SMIL** | SMIL | Lenguaje de marcado para sincronizar medios, del que EPUB toma un subconjunto | [26.17](../../classes/26/17/README.md) |
-| **Spine** | spine | Secuencia de documentos que define el orden de lectura. | [26.02](../../classes/26/02/README.md) · [26.21](../../classes/26/21/README.md) |
-| **Subconjunto** | subset | Versión de una fuente con solo algunos de sus caracteres. | [26.06](../../classes/26/06/README.md) |
-| **Subtítulos** | captions | Texto sincronizado con el audio. | [26.06](../../classes/26/06/README.md) · [26.18](../../classes/26/18/README.md) |
-| **Suscripción** | subscription | Pago periódico por acceso a un catálogo | [26.20](../../classes/26/20/README.md) |
-| **Tabla de contenido** | table of contents | Lista de divisiones en orden de aparición, con su ubicación | [26.05](../../classes/26/05/README.md) |
-| **Tarea** | task | Objetivo concreto con final observable. | [26.13](../../classes/26/13/README.md) |
-| **Técnica** | technique | Forma orientativa de cumplir un criterio. | [26.10](../../classes/26/10/README.md) |
-| **texto alternativo** | alt text | Texto que cumple la función de una imagen para quien no la ve. | [26.11](../../classes/26/11/README.md) |
-| **Texto que fluye** | reflowable text | Texto que el programa redistribuye según pantalla y ajustes. | [26.01](../../classes/26/01/README.md) · [26.03](../../classes/26/03/README.md) |
-| **Tipo de medio** | media type | Etiqueta que identifica la clase de un archivo, como texto CSS o imagen JPEG. | [26.02](../../classes/26/02/README.md) |
-| **Tipo semántico EPUB** | epub:type | Atributo que describe la función de una parte del libro. | [26.12](../../classes/26/12/README.md) |
-| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [26.06](../../classes/26/06/README.md) · [26.18](../../classes/26/18/README.md) |
-| **Transformabilidad** | display transformability | Posibilidad de cambiar el aspecto del texto. | [26.15](../../classes/26/15/README.md) |
-| **Transposición** | transposition | Alteración del orden. | [26.16](../../classes/26/16/README.md) |
-| **Trazabilidad** | traceability | Posibilidad de seguir una afirmación hasta su apoyo | [26.21](../../classes/26/21/README.md) |
-| **Unidad relativa** | relative unit | Medida que depende de otra, como el tamaño de letra | [26.04](../../classes/26/04/README.md) · [26.14](../../classes/26/14/README.md) |
-| **Validador** | validator | Programa que comprueba que un archivo cumple las reglas de un formato | [26.07](../../classes/26/07/README.md) |
-| **Ventana gráfica** | viewport | Declaración de ancho y alto con la que se calcula la disposición de un documento. | [26.03](../../classes/26/03/README.md) |
-| **Verificación** | fact-checking | Comprobación de una afirmación contra una fuente | [26.22](../../classes/26/22/README.md) |
-| **Vista guiada** | guided view | Lectura que amplía una zona tras otra en cómics y libros ilustrados. | [26.08](../../classes/26/08/README.md) |
-| **Vista previa** | previewer | Simulación del libro antes de publicarlo. | [26.08](../../classes/26/08/README.md) |
-| **Viuda** | widow | Línea final de un párrafo que queda sola al comienzo de una pantalla. | [26.04](../../classes/26/04/README.md) |
-| **Voz sintética** | text-to-speech | Lectura automática de un texto en audio | [26.17](../../classes/26/17/README.md) |
-| **XML bien formado** | well-formed XML | Documento que respeta las reglas de cierre, anidación y comillas. | [26.02](../../classes/26/02/README.md) |
+| **Abertura** | Aperture | Entrada a una contraforma abierta | [26.01](../../classes/26/01/README.md) |
+| **Adhesivo termofusible** | Hot-melt | Cola aplicada fundida que solidifica al enfriar | [26.13](../../classes/26/13/README.md) |
+| **Ahuesado** | Cream, off-white | Tono ligeramente amarillento | [26.11](../../classes/26/11/README.md) |
+| **Alabeo** | curling, warping | Deformación de una hoja o cubierta que pierde la planitud | [26.21](../../classes/26/21/README.md) |
+| **Altura de x** | x-height | Altura de las minúsculas sin prolongaciones | [26.01](../../classes/26/01/README.md) |
+| **Alzado** | gathering | Reunión ordenada de cuadernillos antes de encuadernar | [26.21](../../classes/26/21/README.md) |
+| **Anticipo** | advance | Pago adelantado a cuenta de regalías | [26.20](../../classes/26/20/README.md) |
+| **Apaisado** | Landscape | Más ancho que alto | [26.12](../../classes/26/12/README.md) |
+| **Aprovechamiento** | Sheet yield | Parte de la hoja que termina en el libro | [26.12](../../classes/26/12/README.md) |
+| **Ascendente** | Ascender | Parte de una minúscula que sube sobre la altura de x | [26.01](../../classes/26/01/README.md) |
+| **Asta** | Stem | Trazo principal que estructura la letra | [26.01](../../classes/26/01/README.md) |
+| **Baja visión** | low vision | Visión reducida que no se corrige por completo con gafas comunes | [26.23](../../classes/26/23/README.md) |
+| **Bandera** | Ragged setting | Alineación por un solo lado | [26.05](../../classes/26/05/README.md) |
+| **Barniz** | Varnish, coating | Capa transparente aplicada en líquido | [26.14](../../classes/26/14/README.md) |
+| **Barniz localizado** | Spot varnish | Barniz aplicado en zonas concretas | [26.08](../../classes/26/08/README.md) |
+| **Barniz selectivo** | Spot UV, spot varnish | Barniz solo en zonas elegidas | [26.14](../../classes/26/14/README.md) |
+| **Braille** | braille | Sistema táctil de lectura y escritura basado en celdas de puntos | [26.23](../../classes/26/23/README.md) |
+| **Braille contraído** | contracted braille | Variante con abreviaturas reglamentadas | [26.23](../../classes/26/23/README.md) |
+| **Brief** | brief | documento que fija propósito, lectores, alcance y condiciones de un encargo | [26.08](../../classes/26/08/README.md) |
+| **Cabeza y pie** | Head and foot | Márgenes superior e inferior | [26.06](../../classes/26/06/README.md) |
+| **Cabezada** | Headband | Tira en los extremos del lomo | [26.13](../../classes/26/13/README.md) |
+| **Cadena de custodia** | chain of custody | Registro que rastrea la fibra certificada entre eslabones | [26.22](../../classes/26/22/README.md) |
+| **Caja de corte** | TrimBox | Tamaño final de la página | [26.10](../../classes/26/10/README.md) |
+| **Cajo** | Joint, groove | Canal que permite girar la tapa | [26.13](../../classes/26/13/README.md) |
+| **Calibre** | Caliper | Espesor de una hoja | [26.11](../../classes/26/11/README.md) |
+| **Capital inmovilizado** | Tied-up capital | Dinero convertido en existencias aún no vendidas | [26.19](../../classes/26/19/README.md) |
+| **Catálogo mayorista** | Wholesale catalogue | Relación de títulos que un comercio puede pedir a un distribuidor | [26.16](../../classes/26/16/README.md) |
+| **Ceja** | square | Parte de la tapa que sobresale respecto del bloque de páginas. | [26.12](../../classes/26/12/README.md) |
+| **Celda braille** | braille cell | Unidad de hasta seis puntos que forma un signo | [26.23](../../classes/26/23/README.md) |
+| **Ciclo de vida** | life cycle | Etapas de un producto desde las materias primas hasta su final | [26.22](../../classes/26/22/README.md) |
+| **Cifras tabulares** | Tabular figures | Cifras de igual anchura | [26.04](../../classes/26/04/README.md) |
+| **Cita en bloque** | Block quote | Cita separada del párrafo | [26.04](../../classes/26/04/README.md) |
+| **Cobertura total** | total area coverage | Suma de porcentajes de tinta en un punto | [26.09](../../classes/26/09/README.md) |
+| **Código de barras EAN** | EAN barcode | Representación legible por máquina del identificador | [26.08](../../classes/26/08/README.md) |
+| **Color directo** | Spot color | Tinta preparada aparte, impresa con su propia plancha | [26.09](../../classes/26/09/README.md) |
+| **Color tipográfico** | Typographic color | Densidad de gris de un bloque de texto | [26.05](../../classes/26/05/README.md) |
+| **Composición sólida** | Set solid | Interlineado igual al cuerpo | [26.03](../../classes/26/03/README.md) |
+| **compresión con pérdida** | lossy compression | Reducción de tamaño que descarta información | [26.10](../../classes/26/10/README.md) |
+| **Comprobación previa** | preflight | Análisis del archivo contra reglas antes de producir | [26.10](../../classes/26/10/README.md) |
+| **Compuestos orgánicos volátiles** | volatile organic compounds | Sustancias que se evaporan y pueden afectar salud y aire | [26.22](../../classes/26/22/README.md) |
+| **Conservar con el siguiente** | Keep with next | Impide separar un párrafo del que sigue | [26.07](../../classes/26/07/README.md) |
+| **Contraforma** | Counter | Blanco encerrado o abrazado por la letra | [26.01](../../classes/26/01/README.md) |
+| **Contraste** | foil | Línea o personaje que hace visible algo por oposición | [26.23](../../classes/26/23/README.md) |
+| **Contraste de fondo** | Luminance contrast | Diferencia de luminosidad entre letra y soporte | [26.03](../../classes/26/03/README.md) |
+| **Contratapa** | Back cover | Cara posterior | [26.08](../../classes/26/08/README.md) |
+| **Control a pie de máquina** | Press check | Revisión durante el arranque de la tirada | [26.18](../../classes/26/18/README.md) |
+| **Cornisa** | running head | Encabezado repetido en las páginas. | [26.04](../../classes/26/04/README.md) |
+| **Corondel** | Column gutter | Espacio entre columnas | [26.06](../../classes/26/06/README.md) |
+| **Corrimiento** | Creep | Desplazamiento de hojas interiores en pliegos anidados | [26.13](../../classes/26/13/README.md) |
+| **Corte (margen de)** | Outside margin | Margen junto al borde exterior | [26.06](../../classes/26/06/README.md) |
+| **Cosido con hilo** | Section sewing | Unión de cuadernillos con hilo | [26.13](../../classes/26/13/README.md) |
+| **Coste escalonado** | Step cost | Gasto que cambia por tramos | [26.19](../../classes/26/19/README.md) |
+| **Coste fijo** | fixed cost | Gasto que no varía con el número de ejemplares | [26.15](../../classes/26/15/README.md) · [26.19](../../classes/26/19/README.md) |
+| **Coste marginal** | marginal cost | Coste de atender un apoyo más. | [26.19](../../classes/26/19/README.md) |
+| **Coste unitario** | Unit cost | Gasto total dividido por una cantidad declarada | [26.19](../../classes/26/19/README.md) |
+| **Coste variable** | variable cost | Coste que crece con cada ejemplar | [26.15](../../classes/26/15/README.md) · [26.19](../../classes/26/19/README.md) |
+| **Costo unitario** | unit cost | Costo de fabricación dividido por ejemplares recibidos | [26.24](../../classes/26/24/README.md) |
+| **Cotización** | Quotation | Oferta de precio y condiciones para un trabajo descrito | [26.20](../../classes/26/20/README.md) |
+| **Crédito** | credit | Reconocimiento público de la contribución de cada persona | [26.04](../../classes/26/04/README.md) |
+| **Cuadernillo** | Signature, gathering | Pliego ya plegado que forma parte del libro | [26.12](../../classes/26/12/README.md) · [26.15](../../classes/26/15/README.md) |
+| **Cuadratín** | Em | Medida igual al cuerpo de la letra | [26.05](../../classes/26/05/README.md) |
+| **Cuatricromía** | Process color | Impresión con cian, magenta, amarillo y negro | [26.09](../../classes/26/09/README.md) |
+| **cubierta** | cover | Parte exterior que envuelve el libro, con frente, lomo y contracubierta. | [26.08](../../classes/26/08/README.md) |
+| **Cuerpo** | type size | Tamaño de la letra | [26.01](../../classes/26/01/README.md) |
+| **Defecto** | defect | Diferencia entre el objeto y lo acordado o esperable para su uso | [26.21](../../classes/26/21/README.md) |
+| **Delta E** | Delta E | Medida de la diferencia entre dos colores | [26.18](../../classes/26/18/README.md) |
+| **Descendente** | Descender | Parte que baja de la línea base | [26.01](../../classes/26/01/README.md) |
+| **Descripción de imagen** | image description | Texto que transmite lo relevante de una imagen | [26.23](../../classes/26/23/README.md) |
+| **Desperdicio** | Waste | Parte del papel que se descarta | [26.12](../../classes/26/12/README.md) |
+| **Desplazamiento** | Creep | Avance de las hojas interiores de un cuadernillo | [26.17](../../classes/26/17/README.md) · [26.21](../../classes/26/21/README.md) |
+| **Desplegado de cubierta** | cover spread | Archivo con contraportada, lomo, portada y sangrados | [26.24](../../classes/26/24/README.md) |
+| **Destintado** | de-inking | Eliminación de la tinta durante el reciclaje del papel | [26.22](../../classes/26/22/README.md) |
+| **Devolución** | return | Ejemplar no vendido que regresa según las condiciones pactadas. | [26.22](../../classes/26/22/README.md) |
+| **Didona** | Didone | Romana de contraste extremo y eje vertical | [26.02](../../classes/26/02/README.md) |
+| **Dirección de fibra** | Grain direction | Orientación preferente de las fibras | [26.11](../../classes/26/11/README.md) · [26.21](../../classes/26/21/README.md) |
+| **Dominante** | Color cast | Tono que tiñe de forma general una imagen | [26.18](../../classes/26/18/README.md) |
+| **Egipcia** | Slab serif | Letra de remates gruesos | [26.02](../../classes/26/02/README.md) |
+| **Eje** | Stress | Inclinación que une las zonas finas de las curvas | [26.02](../../classes/26/02/README.md) |
+| **Enlace** | link | Conexión entre un nudo y otro | [26.10](../../classes/26/10/README.md) |
+| **Espacio de no separación** | non-breaking space | Espacio que impide el corte de línea | [26.05](../../classes/26/05/README.md) |
+| **Especificación técnica** | technical specification | Descripción completa de lo que se fabricará | [26.24](../../classes/26/24/README.md) |
+| **Estampado en caliente** | Hot foil stamping | Transferencia de lámina con calor y presión | [26.14](../../classes/26/14/README.md) |
+| **Estilo de carácter** | character style | Atributos con nombre aplicados a una porción de texto | [26.07](../../classes/26/07/README.md) |
+| **Estilo de párrafo** | paragraph style | Atributos con nombre aplicados a un párrafo | [26.07](../../classes/26/07/README.md) |
+| **Estilo siguiente** | Next style | Estilo del párrafo que se crea a continuación | [26.07](../../classes/26/07/README.md) |
+| **Estucado** | coated paper | Papel con una capa superficial que mejora la reproducción | [26.11](../../classes/26/11/README.md) |
+| **Etiqueta de exportación** | Export tag | Marca de estructura asignada a un estilo | [26.07](../../classes/26/07/README.md) |
+| **Exclusión** | Exclusion | Elemento que el precio no cubre | [26.20](../../classes/26/20/README.md) |
+| **Exclusividad** | exclusivity | Compromiso de no conceder lo mismo a otro | [26.16](../../classes/26/16/README.md) |
+| **Familia** | Typeface family | Conjunto coherente de variantes de un diseño | [26.01](../../classes/26/01/README.md) |
+| **Fibra posconsumo** | post-consumer fibre | Fibra recuperada de productos ya usados | [26.22](../../classes/26/22/README.md) |
+| **Fijación** | Fixation | Detención breve del ojo al leer | [26.03](../../classes/26/03/README.md) |
+| **Folio** | folio, leaf | Hoja con dos caras | [26.04](../../classes/26/04/README.md) |
+| **Fondo** | backlist | Títulos ya publicados que siguen disponibles | [26.16](../../classes/26/16/README.md) |
+| **Formato** | trim size | Tamaño de la página cortada | [26.12](../../classes/26/12/README.md) |
+| **Formato accesible** | accessible format | Versión que permite el acceso a personas con discapacidad | [26.23](../../classes/26/23/README.md) |
+| **Formato final** | Trim size | Tamaño de la página ya cortada | [26.06](../../classes/26/06/README.md) |
+| **Fresado** | Milling | Corte del lomo previo al pegado | [26.13](../../classes/26/13/README.md) · [26.21](../../classes/26/21/README.md) |
+| **Fuente** | source | Persona o documento de donde procede la información. | [26.01](../../classes/26/01/README.md) |
+| **Gama** | gamut | Conjunto de colores que un sistema puede reproducir | [26.09](../../classes/26/09/README.md) |
+| **Ganancia de punto** | dot gain | Crecimiento del punto de trama al imprimir | [26.09](../../classes/26/09/README.md) · [26.18](../../classes/26/18/README.md) |
+| **Garalda** | Garalde, old style | Romana de tradición aldina y francesa del siglo XVI | [26.02](../../classes/26/02/README.md) |
+| **Geométrica** | Geometric sans | Palo seco construido con formas simples | [26.02](../../classes/26/02/README.md) |
+| **Gestión ambiental** | environmental management | Sistema organizativo para controlar aspectos ambientales | [26.22](../../classes/26/22/README.md) |
+| **Glifo** | Glyph | Dibujo concreto de un carácter o combinación | [26.01](../../classes/26/01/README.md) |
+| **Gótica** | Blackletter | Letra derivada de la escritura medieval de trazos quebrados | [26.02](../../classes/26/02/README.md) |
+| **Gráfico táctil** | tactile graphic | Imagen en relieve diseñada para explorarse con los dedos | [26.23](../../classes/26/23/README.md) |
+| **Gramaje** | basis weight, grammage | Masa del papel por metro cuadrado | [26.11](../../classes/26/11/README.md) · [26.22](../../classes/26/22/README.md) |
+| **Grapa a caballete** | Saddle stitch | Unión con grapas en el pliegue | [26.13](../../classes/26/13/README.md) |
+| **Grotesca** | Grotesque | Palo seco temprano de carácter irregular | [26.02](../../classes/26/02/README.md) |
+| **Guardas** | endpapers | Hojas que unen la cubierta con el interior | [26.13](../../classes/26/13/README.md) |
+| **Guía de estilos** | Style guide | Documento de niveles, parámetros y reglas | [26.07](../../classes/26/07/README.md) |
+| **Guion discrecional** | Discretionary hyphen | Punto de corte opcional | [26.05](../../classes/26/05/README.md) |
+| **Hendido** | Score, crease | Marca que facilita el plegado | [26.13](../../classes/26/13/README.md) · [26.14](../../classes/26/14/README.md) · [26.17](../../classes/26/17/README.md) |
+| **Herencia** | Inheritance | Transmisión de propiedades de un estilo base a otro | [26.07](../../classes/26/07/README.md) |
+| **Hoja de estilos** | Style sheet | Registro de las decisiones tipográficas | [26.04](../../classes/26/04/README.md) |
+| **Humanista** | Humanist, Venetian | Romana temprana de eje inclinado y gesto de pluma | [26.02](../../classes/26/02/README.md) |
+| **Hundido** | Debossing | Depresión de una zona del soporte | [26.14](../../classes/26/14/README.md) |
+| **Imposición** | imposition | Disposición de las páginas en el pliego | [26.12](../../classes/26/12/README.md) · [26.17](../../classes/26/17/README.md) |
+| **Impresión bajo demanda** | print on demand | Fabricación de ejemplares a medida que se piden. | [26.16](../../classes/26/16/README.md) |
+| **Impresión digital** | Digital printing | Impresión desde datos sin forma impresora permanente | [26.15](../../classes/26/15/README.md) |
+| **Incrustación** | embedding | Inclusión de la fuente dentro del archivo | [26.10](../../classes/26/10/README.md) |
+| **Intención de salida** | output intent | Condición de impresión declarada en el archivo | [26.10](../../classes/26/10/README.md) |
+| **Interletra** | Letter spacing | Espacio entre glifos | [26.05](../../classes/26/05/README.md) |
+| **Interlineado** | leading | Distancia entre líneas de base consecutivas | [26.03](../../classes/26/03/README.md) · [26.05](../../classes/26/05/README.md) |
+| **Jerarquía** | hierarchy | Diferenciación visual de los niveles de información | [26.07](../../classes/26/07/README.md) |
+| **Justificación** | Justification | Alineación por ambos lados | [26.05](../../classes/26/05/README.md) |
+| **Kerning** | Kerning | Ajuste de pares concretos | [26.05](../../classes/26/05/README.md) |
+| **Laminado** | Lamination | Película protectora adherida a la impresión | [26.14](../../classes/26/14/README.md) |
+| **Lavado verde** | greenwashing | Presentar beneficios ambientales sin prueba o de forma engañosa | [26.22](../../classes/26/22/README.md) |
+| **Lectura continua** | Continuous reading | Lectura sostenida de texto extenso | [26.03](../../classes/26/03/README.md) |
+| **Legibilidad de signos** | Legibility | Facilidad para distinguir letras y cifras | [26.03](../../classes/26/03/README.md) |
+| **Letra grande** | large print | Edición con cuerpo, aire y contraste aumentados | [26.23](../../classes/26/23/README.md) |
+| **Ligadura** | ligature | Forma unida de dos o más letras | [26.01](../../classes/26/01/README.md) |
+| **Línea base** | Baseline | Datos anteriores a un cambio con los que comparar | [26.01](../../classes/26/01/README.md) |
+| **Llamada de nota** | Note reference | Marca que remite a una nota | [26.04](../../classes/26/04/README.md) |
+| **Lomo** | spine | Canto del libro donde se unen las páginas | [26.08](../../classes/26/08/README.md) · [26.11](../../classes/26/11/README.md) · [26.24](../../classes/26/24/README.md) |
+| **Lomo (margen de)** | Inside or gutter margin | Margen junto al doblez | [26.06](../../classes/26/06/README.md) |
+| **Mancha** | type area | Rectángulo de la página donde se compone el texto principal | [26.03](../../classes/26/03/README.md) |
+| **Mancha o caja** | Type area | Zona ocupada por el texto | [26.06](../../classes/26/06/README.md) |
+| **Mantilla** | Blanket | Revestimiento de caucho que transfiere la tinta | [26.15](../../classes/26/15/README.md) |
+| **Manuscrita** | Script | Letra que imita la escritura a mano | [26.02](../../classes/26/02/README.md) |
+| **Maqueta en blanco** | Blank dummy | Libro de muestra sin imprimir | [26.06](../../classes/26/06/README.md) |
+| **Maquetón** | Dummy | Libro en blanco con el papel y formato previstos | [26.11](../../classes/26/11/README.md) · [26.12](../../classes/26/12/README.md) · [26.18](../../classes/26/18/README.md) |
+| **Marca de corte** | Crop mark | Línea exterior que señala dónde cortar | [26.17](../../classes/26/17/README.md) |
+| **Máscara** | Mask layer | Archivo que señala dónde va un efecto | [26.14](../../classes/26/14/README.md) |
+| **Matriz o cliché** | Die | Pieza con la forma a estampar o grabar | [26.14](../../classes/26/14/README.md) |
+| **Medida** | Measure | Longitud de la línea de texto | [26.03](../../classes/26/03/README.md) |
+| **Merma** | Spoilage | Ejemplares perdidos, dañados o no vendibles | [26.19](../../classes/26/19/README.md) · [26.22](../../classes/26/22/README.md) |
+| **Metamerismo** | Metamerism | Coincidencia de color que depende de la luz | [26.18](../../classes/26/18/README.md) |
+| **miniatura** | thumbnail | Versión muy reducida de una imagen. | [26.08](../../classes/26/08/README.md) |
+| **Módulo** | Module | Celda formada por columnas y filas | [26.06](../../classes/26/06/README.md) |
+| **Monoespaciada** | Monospaced | Letra cuyos caracteres ocupan el mismo ancho | [26.02](../../classes/26/02/README.md) |
+| **Muaré** | Moiré | Patrón de interferencia entre tramas | [26.10](../../classes/26/10/README.md) |
+| **Negativo** | Reversed type | Texto claro sobre fondo oscuro | [26.03](../../classes/26/03/README.md) |
+| **Negro enriquecido** | rich black | Negro reforzado con otras tintas | [26.09](../../classes/26/09/README.md) |
+| **Offset** | Offset printing | Impresión con planchas, con preparación fija y bajo coste por unidad en volumen | [26.15](../../classes/26/15/README.md) |
+| **Opacidad** | opacity | Resistencia a la transparencia | [26.03](../../classes/26/03/README.md) · [26.11](../../classes/26/11/README.md) |
+| **Orden de cambio** | Change order | Modificación aprobada de lo ya acordado | [26.20](../../classes/26/20/README.md) |
+| **Orden de compra** | Purchase order | Documento con el que se encarga el trabajo | [26.20](../../classes/26/20/README.md) |
+| **Palo seco** | Sans serif | Letra sin remates | [26.02](../../classes/26/02/README.md) |
+| **Partida** | Cost item | Línea de gasto identificada dentro de un presupuesto | [26.19](../../classes/26/19/README.md) |
+| **Pasta mecánica** | Mechanical pulp | Fibra obtenida por molienda, con lignina | [26.11](../../classes/26/11/README.md) |
+| **PDF/X** | PDF/X | Subconjunto normalizado de PDF para artes gráficas | [26.24](../../classes/26/24/README.md) |
+| **Perfil de color** | colour profile | Descripción de cómo un dispositivo o condición reproduce el color | [26.09](../../classes/26/09/README.md) |
+| **Peso** | Weight | Importancia relativa asignada a un criterio | [26.01](../../classes/26/01/README.md) |
+| **Pie de foto** | caption | Texto que identifica y sitúa una fotografía. | [26.04](../../classes/26/04/README.md) |
+| **píxel** | pixel | Unidad mínima de una imagen rasterizada | [26.10](../../classes/26/10/README.md) |
+| **Plancha** | Printing plate | Lámina que contiene la imagen que se entinta | [26.15](../../classes/26/15/README.md) |
+| **Plastificado** | Lamination | Película protectora sobre la cubierta | [26.08](../../classes/26/08/README.md) |
+| **Pliego** | signature | Hoja impresa que, doblada, forma un grupo de páginas | [26.12](../../classes/26/12/README.md) |
+| **Precio de lista** | list price | Precio de referencia fijado para el producto. | [26.16](../../classes/26/16/README.md) |
+| **Preprensa** | Prepress | Preparación y control previos a la impresión | [26.17](../../classes/26/17/README.md) |
+| **Proporción** | Aspect ratio | Relación entre alto y ancho | [26.12](../../classes/26/12/README.md) |
+| **Prueba contractual** | Contract proof | Impresión verificada acordada como referencia de color | [26.18](../../classes/26/18/README.md) |
+| **Prueba de máquina** | Press proof | Impresión con el proceso y materiales previstos | [26.18](../../classes/26/18/README.md) |
+| **Prueba de pantalla** | Soft proof | Simulación del impreso en un monitor | [26.18](../../classes/26/18/README.md) |
+| **Prueba física** | proof copy | Ejemplar impreso para revisar antes de publicar. | [26.16](../../classes/26/16/README.md) |
+| **Punto de cruce** | Break-even point | Cantidad en la que dos alternativas cuestan lo mismo | [26.15](../../classes/26/15/README.md) |
+| **PUR** | Polyurethane reactive | Adhesivo que cura al reaccionar con la humedad | [26.13](../../classes/26/13/README.md) · [26.21](../../classes/26/21/README.md) |
+| **Reclamación** | Claim | Comunicación formal de un incumplimiento o defecto | [26.20](../../classes/26/20/README.md) |
+| **Recto y verso** | recto and verso | Cara delantera y trasera del folio | [26.06](../../classes/26/06/README.md) |
+| **Referencia cruzada** | cross-reference | Remisión de un lugar del libro a otro | [26.07](../../classes/26/07/README.md) |
+| **Registro** | register | variedad de lengua ajustada a la situación, aquí en su grado de formalidad | [26.04](../../classes/26/04/README.md) · [26.14](../../classes/26/14/README.md) · [26.17](../../classes/26/17/README.md) · [26.21](../../classes/26/21/README.md) |
+| **Regresión** | Regression | Retroceso del ojo a una zona ya vista | [26.03](../../classes/26/03/README.md) |
+| **Relieve** | Embossing | Elevación de una zona del soporte | [26.14](../../classes/26/14/README.md) |
+| **remate** | serif | Trazo pequeño que termina las astas de algunas letras. | [26.01](../../classes/26/01/README.md) |
+| **Remuestreo** | resampling | Cambio del número de píxeles de una imagen | [26.10](../../classes/26/10/README.md) |
+| **Repinte** | set-off | Transferencia de tinta fresca a la hoja vecina | [26.21](../../classes/26/21/README.md) |
+| **Resguardo** | Safe margin | Distancia mínima de los contenidos al corte o pliegue | [26.17](../../classes/26/17/README.md) |
+| **Resma** | Ream | Paquete de hojas, habitualmente quinientas | [26.11](../../classes/26/11/README.md) |
+| **Resolución efectiva** | effective resolution | Píxeles por pulgada al tamaño de impresión | [26.10](../../classes/26/10/README.md) |
+| **Retención** | Withholding | Parte que el pagador entrega a la administración a cuenta de tu impuesto | [26.16](../../classes/26/16/README.md) |
+| **Retícula** | grid | Red de guías que ordena la posición de los elementos | [26.06](../../classes/26/06/README.md) |
+| **Reventado** | Trapping | Solape entre colores para ocultar desajustes | [26.17](../../classes/26/17/README.md) |
+| **Río** | River | Canal de blanco en líneas sucesivas | [26.05](../../classes/26/05/README.md) |
+| **Romana** | Roman, serif | Letra con remates derivada de la tradición latina | [26.02](../../classes/26/02/README.md) |
+| **Rústica** | paperback | Encuadernación con cubierta flexible | [26.13](../../classes/26/13/README.md) |
+| **Sacada** | Saccade | Salto rápido entre fijaciones | [26.03](../../classes/26/03/README.md) |
+| **Sangrado** | bleed | Zona de imagen que excede el corte para llegar al borde | [26.06](../../classes/26/06/README.md) · [26.08](../../classes/26/08/README.md) · [26.10](../../classes/26/10/README.md) · [26.17](../../classes/26/17/README.md) · +1 |
+| **Sensibilidad** | sensitivity analysis | Prueba de cómo cambia el resultado al variar un supuesto. | [26.19](../../classes/26/19/README.md) |
+| **Separaciones** | Separations | Imágenes de cada tinta por separado | [26.09](../../classes/26/09/README.md) |
+| **Serie A** | A series | Tamaños normalizados de proporción constante | [26.12](../../classes/26/12/README.md) |
+| **Sin estucar** | Uncoated | Papel sin esa capa | [26.11](../../classes/26/11/README.md) |
+| **Síntesis aditiva** | Additive mixing | Formación de colores sumando luces | [26.09](../../classes/26/09/README.md) |
+| **Síntesis sustractiva** | Subtractive mixing | Formación de colores restando luz con filtros o tintas | [26.09](../../classes/26/09/README.md) |
+| **Sobrecubierta** | dust jacket | Cubierta suelta que envuelve el libro | [26.08](../../classes/26/08/README.md) |
+| **Sobreimpresión** | overprint | Impresión de una tinta sobre otra sin vaciado | [26.09](../../classes/26/09/README.md) · [26.17](../../classes/26/17/README.md) |
+| **Sobrescritura** | Override | Cambio local sobre un estilo | [26.07](../../classes/26/07/README.md) |
+| **solapa** | flap | prolongación plegada de la cubierta o sobrecubierta | [26.08](../../classes/26/08/README.md) |
+| **Solicitud de cotización** | Request for quotation | Documento que describe un trabajo y pide precio y condiciones | [26.20](../../classes/26/20/README.md) · [26.24](../../classes/26/24/README.md) |
+| **Sumario** | Table of contents | Lista de títulos con su localización | [26.07](../../classes/26/07/README.md) |
+| **Superfamilia** | Superfamily | Familias emparentadas diseñadas para convivir | [26.04](../../classes/26/04/README.md) |
+| **Tacto suave** | Soft touch | Acabado de textura aterciopelada | [26.14](../../classes/26/14/README.md) |
+| **Tapa** | Front cover | Cara principal exterior | [26.08](../../classes/26/08/README.md) |
+| **Tapa dura** | hardcover, case bound | Encuadernación con tapas rígidas unidas al bloque de páginas. | [26.13](../../classes/26/13/README.md) |
+| **Texto corrido** | Body text | Texto principal de lectura continua | [26.04](../../classes/26/04/README.md) |
+| **Tirada** | print run | Número de ejemplares impresos en una vez | [26.15](../../classes/26/15/README.md) |
+| **Tolerancia** | tolerance | Variación admitida en la fabricación. | [26.16](../../classes/26/16/README.md) · [26.24](../../classes/26/24/README.md) |
+| **Tolerancia de cantidad** | Quantity tolerance | Exceso o falta de ejemplares admitido y su facturación | [26.20](../../classes/26/20/README.md) |
+| **Tóner** | Toner | Pigmento en polvo o líquido usado en equipos electrofotográficos | [26.15](../../classes/26/15/README.md) |
+| **Tracking** | Tracking | Ajuste uniforme de un tramo | [26.05](../../classes/26/05/README.md) |
+| **Trama** | plot | Organización de los hechos para producir sentido y expectativa | [26.09](../../classes/26/09/README.md) |
+| **Transcripción** | transcription | paso de un audio o manuscrito a texto digital | [26.23](../../classes/26/23/README.md) |
+| **Transicional** | Transitional | Romana intermedia, de eje casi vertical | [26.02](../../classes/26/02/README.md) |
+| **Transparentado** | show-through | Visibilidad de lo impreso en el reverso a través del papel | [26.21](../../classes/26/21/README.md) |
+| **Troquel** | die-cut | Corte con forma que requiere una herramienta específica | [26.14](../../classes/26/14/README.md) · [26.17](../../classes/26/17/README.md) |
+| **Vectorial** | vector graphic | Imagen descrita mediante formas calculables | [26.10](../../classes/26/10/README.md) |
+| **Verificación previa** | Preflight | Revisión técnica del archivo antes de producir | [26.17](../../classes/26/17/README.md) |
+| **Versalitas** | small capitals | Mayúsculas de la altura de las minúsculas. | [26.01](../../classes/26/01/README.md) · [26.04](../../classes/26/04/README.md) |
+| **Versión** | version | Etapa cerrada y fechada que puede entregarse y compararse. | [26.24](../../classes/26/24/README.md) |
+| **Vigencia** | currency | momento y versión en que la regla vale | [26.20](../../classes/26/20/README.md) |
+| **Visto bueno** | sign-off | Aprobación de una versión para producir. | [26.18](../../classes/26/18/README.md) |
+| **Viuda y huérfana** | widow and orphan | Líneas aisladas de su párrafo por un salto. | [26.05](../../classes/26/05/README.md) |
+| **Volumen del papel** | bulk | Grosor relativo al peso, en centímetros cúbicos por gramo | [26.24](../../classes/26/24/README.md) |
+| **Volumen específico** | bulk | Espacio que ocupa el papel en relación con su masa | [26.11](../../classes/26/11/README.md) |
+| **Zona segura** | safe area | Área donde el contenido no corre riesgo de corte. | [26.06](../../classes/26/06/README.md) |

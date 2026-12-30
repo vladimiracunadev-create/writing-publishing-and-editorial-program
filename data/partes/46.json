@@ -1,422 +1,406 @@
 {
  "parte": 46,
- "resumen": "Aprendes a dirigir, actuar y producir una obra escénica, audiovisual o sonora: del texto al ensayo, al rodaje, al presupuesto y a la distribución.",
+ "resumen": "Aprendes a escribir guiones y textos para cine, series, teatro, audio, cómic y videojuegos, y a presentarlos, protegerlos y desarrollarlos.",
  "trata": [
-  "Esta parte sigue el camino de un texto hasta convertirse en obra. Empieza por la puesta en escena y recorre las tareas de quien dirige, de quien actúa y de quien produce, tanto en teatro como en cine, audio y otros formatos. La idea es que quien escribe entienda qué ocurre con sus páginas, y quien produce entienda por qué cada decisión creativa tiene costo.",
-  "La primera mitad se ocupa de lo artístico. Pasa por dirección teatral y de actores, actuación para teatro, cámara y voz, lectura dramatizada, casting y audiciones, y dirección cinematográfica con sus áreas de fotografía, arte, montaje y sonido. Cada clase responde a una pregunta práctica: qué se decide, quién lo decide y cómo se comprueba.",
-  "La segunda mitad pasa a la producción. Trata plan de rodaje, producción ejecutiva, presupuestos, fondos, contratos, derechos de música e imagen, seguros y riesgos, teatro, podcast y audiolibro, festivales, plataformas, transmedia y accesibilidad. Es la parte donde el sueño se encuentra con el calendario y el dinero.",
-  "El cierre aborda la ética del trabajo en el set y la sala de ensayo, y reúne todo en una carpeta de producción de una adaptación, un entregable que obliga a coordinar creación, derechos, presupuesto y riesgos.",
-  "Es una guía de estudio: no promete financiamiento, empleo ni resultados. Los aspectos legales, laborales y de seguros se explican de forma general; dependen de la ley aplicable y no son asesoría legal. Las cifras de ejemplo son supuestos de práctica."
+  "Esta parte enseña a escribir para medios en los que la historia no se lee, sino que se ve, se oye o se juega. Un guion no es una obra terminada, es un plano de trabajo: otras personas lo convertirán en imágenes, voces, escenas o niveles. Por eso exige claridad, economía y una forma que los demás puedan usar sin adivinar.",
+  "La primera mitad se centra en el guion audiovisual. Empieza por el lenguaje de la imagen y el sonido, sigue con el formato profesional y con la estructura del largometraje, y baja al nivel de la escena, el diálogo y el personaje. Después amplía a formatos más cortos o más largos: cortometraje, series, sala de guionistas, showrunner, animación, documental y publicidad.",
+  "La segunda mitad sale de la pantalla. Cubre dramaturgia teatral clásica y contemporánea, audiodrama y podcast narrativo, cómic y novela gráfica, y diseño narrativo de videojuegos y de historias interactivas. Cada medio cambia las reglas: en el teatro cuenta el espacio compartido, en la radio el sonido lo es todo, en el juego la persona participa.",
+  "El tramo final trata del oficio que rodea al texto: reescribir con notas, registrar y proteger la obra, y presentarla con logline, pitch y dossier. Cierra con un proyecto integrador, un cortometraje con carpeta de desarrollo, que obliga a usar lo aprendido en un solo entregable.",
+  "Es una guía de estudio y no sustituye a las clases. No promete que tu guion se produzca ni que vivas de él; enseña el oficio y los criterios para juzgarlo. Lo jurídico se explica de forma general: depende de la ley aplicable y no es asesoría legal."
  ],
  "lugar": [
-  "Esta parte continúa a Guion, dramaturgia y escritura audiovisual, donde se escriben los textos que aquí se dirigen y producen. Da por sabido el manejo del guion, la escena y el personaje, y usa lo aprendido en Adaptación, transmedia y narrativa multiformato para decidir cómo trasladar una obra a otro medio.",
-  "También se apoya en Propiedad intelectual y derechos para entender contratos y licencias, y en Audiolibro y oralidad para la voz y la producción de audio. Si no dominas esos puntos, vuelve a ellos antes de las clases de contratos y derechos.",
-  "Lo que aquí aprendes alimenta a La editorial como empresa en lo referido a presupuestos y financiación, y a Evaluación, portafolio y simuladores, que pedirá evidencia de producción. Prepara además la parte de ética, sostenibilidad y responsabilidad editorial, donde se retoman el trabajo seguro y el trato justo."
+  "Esta parte llega después de haber trabajado la escritura y la narrativa. Da por sabido lo visto en Oficio de escribir y en Narrativa, storytelling y personajes: premisa, conflicto, estructura y construcción de personajes. También usa la corrección de Corrección y edición profesional, porque reescribir un guion exige las mismas habilidades de diagnóstico.",
+  "Se apoya en Adaptación, transmedia y narrativa multiformato, donde se plantea cómo una obra cambia al pasar de un medio a otro, y en Propiedad intelectual y derechos, que da el marco para entender el registro y la cesión del guion. Si vienes de ahí, aquí pasas de analizar a escribir directamente en cada formato.",
+  "Habilita la parte siguiente, Escena, pantalla y producción de obras, donde los textos de esta parte se dirigen, se actúan y se producen. También sirve a Audiolibro y oralidad en cuanto al texto para el oído, y a la parte final de evaluación y portafolio, que usará tus guiones como evidencia."
  ],
  "prerrequisitos": [
-  35,
-  36,
-  44,
+  6,
+  7,
+  37,
   45
  ],
  "antes": [
-  "No necesitas haber dirigido ni actuado, pero sí conocer cómo se escribe un guion. Reúne una hoja de cálculo para presupuestos, un cuaderno para anotar decisiones, acceso a un programa de edición básico y, si es posible, un grupo pequeño con quien practicar lecturas y escenas. Mucho de lo que se aprende aquí se comprende haciendo, aunque sea a escala mínima.",
-  "Usa las plantillas del repositorio para el plan de producción, el presupuesto y la matriz de riesgos. Declara con la plantilla de declaración de uso de IA cualquier apoyo recibido, por ejemplo para ordenar un calendario o redactar una convocatoria; la IA no es fuente primaria y las cifras y normas deben verificarse. Antes de usar música, imágenes o voces de otras personas, comprueba permisos."
+  "No necesitas experiencia previa en cine ni teatro, pero sí haber escrito escenas y personajes. Te hará falta un procesador de texto o un programa de guion con formato profesional, un cuaderno para escaletas y acceso a algunos guiones publicados para leerlos con lápiz en mano. Si puedes ver las películas o escuchar los audios que se analicen en clase, mejor: leer un guion sin conocer el resultado enseña poco.",
+  "Adopta tres hábitos. Primero, lee en voz alta tus diálogos y escenas. Segundo, guarda cada versión con fecha para poder volver atrás. Tercero, usa las plantillas del repositorio para la ficha de personaje, la escaleta y el dossier. Si usas inteligencia artificial para generar ideas o variantes, decláralo con la plantilla de declaración de uso de IA; la IA no es fuente primaria ni sustituye tu decisión creativa."
  ],
  "fases": [
   {
-   "nombre": "Dirección y actuación",
+   "nombre": "Núcleo del guion audiovisual",
    "desde": 1,
-   "hasta": 8,
+   "hasta": 7,
    "color": "amber"
   },
   {
-   "nombre": "Imagen, sonido y plan de producción",
-   "desde": 9,
+   "nombre": "Series, animación, documental y publicidad",
+   "desde": 8,
    "hasta": 13,
    "color": "blue"
   },
   {
-   "nombre": "Financiamiento, contratos y riesgos",
+   "nombre": "Medios escénicos, sonoros e interactivos",
    "desde": 14,
-   "hasta": 19,
+   "hasta": 20,
    "color": "green"
   },
   {
-   "nombre": "Medios, circulación e integración",
-   "desde": 20,
-   "hasta": 28,
+   "nombre": "Desarrollo, protección e integración",
+   "desde": 21,
+   "hasta": 24,
    "color": "violet"
   }
  ],
  "conceptos": [
   {
-   "t": "Concepto de puesta",
-   "d": "El concepto es la idea que organiza todas las decisiones de una puesta: qué quiere decir esta versión de la obra y cómo se expresa. Se formula en una o dos frases, se traduce en espacio, ritmo, luz y actuación, y sirve de criterio ante cualquier duda. Si una decisión no lo respalda, se cuestiona. Un concepto sólido es claro, realizable y fiel a la obra."
+   "t": "Guion como plano de trabajo",
+   "d": "Un guion no se disfruta solo; se usa. Quien lo lee debe poder imaginar la película y también calcular cuánto cuesta rodarla. Por eso describe lo que se ve y se oye, en presente y sin adornos. Una frase como «recuerda su infancia» no sirve porque nadie puede filmarla; «Elena acaricia el borde de un cuaderno de dibujos» sí. Escribir así obliga a pensar en acciones, objetos y gestos. Es la base del resto de la parte."
   },
   {
-   "t": "Acción jugable",
-   "d": "Una acción jugable es una instrucción que la persona que actúa puede hacer: «convence a tu hermano de firmar», no «sé más amable». Tiene un verbo, un objetivo y un obstáculo. Permite que las emociones surjan por consecuencia. La dirección de actores se basa en ofrecer acciones, observar el resultado y ajustarlas, y en cuidar que el ambiente de ensayo sea seguro."
+   "t": "Escena con objetivo y cambio",
+   "d": "Una escena es una unidad de cambio. Alguien quiere algo, algo se lo impide y al final la situación es distinta. Para comprobarlo, resume la escena en una frase con estructura «X quiere Y pero Z, y termina…». Si no puedes, probablemente sobra o está mal ubicada. Este criterio sirve igual para una escena de cine, un episodio de audio o una misión de videojuego, y es la herramienta principal de la reescritura."
   },
   {
-   "t": "Desglose y plan de rodaje",
-   "d": "El desglose lista, escena por escena, personajes, lugares, utilería, vestuario, efectos y condiciones especiales. A partir de ahí se agrupan escenas por locación y disponibilidad de actores para formar el plan. Un buen plan reduce traslados y deja margen para imprevistos. Es la herramienta que conecta lo creativo con el presupuesto y los permisos."
+   "t": "Subtexto",
+   "d": "El subtexto es lo que los personajes quieren decir o conseguir sin decirlo. Se construye con tres pasos: decide qué quiere cada personaje en la escena, impide que lo diga directamente y deja que lo exprese mediante otro tema, un gesto o un silencio. Dos hermanos que discuten por una herencia pueden hablar de quién cuidó a la madre. El lector entiende el conflicto de fondo sin que nadie lo nombre."
   },
   {
-   "t": "Presupuesto con supuestos declarados",
-   "d": "Un presupuesto es una predicción con partidas, cantidades y precios. Su valor depende de que cada cifra sea trazable: cotización, tarifa publicada o supuesto marcado. Se añade una contingencia para imprevistos. En esta parte se aprende a construirlo, no a memorizar costos, porque estos varían por país y año."
+   "t": "Una premisa que se pueda repetir",
+   "d": "Una película resuelve su conflicto; una serie debe renovarlo. Para ello necesita una premisa con tensión permanente, personajes que choquen de forma distinta cada semana y reglas de mundo claras, todo recogido en la biblia. Si la premisa se agota en tres episodios, es una película larga. La prueba práctica es escribir diez posibles episodios y ver si siguen interesando."
   },
   {
-   "t": "Cadena de derechos de una producción",
-   "d": "Una producción reúne derechos de muchas personas: autoría, guion, interpretación, música, imagen, locaciones y marcas. Cada uno se licencia o cede mediante contrato. Hacer una matriz con titular, tipo de derecho, plazo, territorio y estado permite ver los vacíos antes de rodar. No es asesoría legal; sirve como mapa de preguntas."
+   "t": "Agencia en la historia interactiva",
+   "d": "Agencia es la sensación de que lo que decides importa. No exige infinitas ramas: exige que las elecciones se recuerden y cambien algo visible. Un diseño común registra pocas variables (por ejemplo, confianza en un personaje) y las usa en escenas posteriores. Así se logra consecuencia con un volumen de escritura manejable. El peligro es la falsa elección, que parece distinta y termina igual."
   },
   {
-   "t": "Gestión de riesgos",
-   "d": "Un riesgo es algo que puede pasar con cierta probabilidad y un efecto. Se identifica, se valora, se previene y se prepara una respuesta. En producción conviven riesgos físicos (caídas, tráfico), laborales (jornadas excesivas), legales (permisos) y financieros (retrasos). Un registro simple con responsable y medida es más útil que un documento extenso que nadie consulta."
+   "t": "Protección y prueba de autoría",
+   "d": "En muchos países la obra se protege desde que existe, pero demostrar quién la escribió y cuándo exige pruebas. El registro o el depósito, y guardar borradores fechados y correos, sirven como evidencia. Las reglas y los trámites cambian por país y por vía; esta parte los explica como mecanismos generales y no sustituye la consulta con una persona profesional del derecho."
   }
  ],
  "ejemplos": [
   {
-   "t": "Ejemplo: reordenar un rodaje por locación",
-   "d": "Un cortometraje tiene seis escenas: cocina día, calle noche, cocina noche, oficina día, calle día, oficina noche. 1) Haz el desglose por locación. 2) Agrupa: cocina (dos escenas), calle (dos), oficina (dos). 3) Dentro de cada locación, ordena según luz disponible, rodando día y noche en bloques. 4) Revisa la disponibilidad de la actriz principal y mueve lo necesario. 5) Calcula días: tres jornadas en lugar de seis traslados. 6) Anota riesgos: noche en la calle requiere permiso. Conclusión: el orden del rodaje se decide por logística, no por la cronología de la historia, y el montaje restablece el orden narrativo."
+   "t": "Ejemplo: de la página de novela a la escena filmable",
+   "d": "Parte de un párrafo de novela: «Lucía sentía vergüenza por la casa de su padre y no soportaba que él lo notara». Se trata de convertirlo en escena. 1) Identifica el estado interior: vergüenza y miedo a ser descubierta. 2) Busca una situación con objeto y obstáculo: Lucía llega con su pareja nueva y su padre, orgulloso, insiste en enseñar la casa. 3) Escribe acciones: ella intenta cerrar la puerta del taller; él la abre. 4) Añade un diálogo que esquive: «Es solo un cuarto de trastos». 5) Cierra con una imagen: ella ordena un estante mientras él sonríe. Conclusión: la vergüenza ya no se nombra, se ve, y la escena tiene objetivo, obstáculo y cambio."
   },
   {
-   "t": "Ejemplo: presupuesto con supuestos declarados",
-   "d": "Se presupuesta un cortometraje de dos jornadas. 1) Crea capítulos: guion y desarrollo, equipo, actores, equipos técnicos, locaciones y permisos, postproducción, seguros, contingencia. 2) Para cada partida escribe cantidad, unidad y precio, y marca si es cotización, tarifa publicada o supuesto. 3) Pide al menos dos cotizaciones de lo más costoso. 4) Suma y añade contingencia en porcentaje. 5) Anota qué partidas podrían donarse o canjearse. 6) Revisa con otra persona. Conclusión: el documento muestra no solo cuánto cuesta, sino cuán seguro es cada dato."
+   "t": "Ejemplo: biblia mínima de una serie",
+   "d": "Idea: una librería de barrio donde cada episodio gira en torno a un libro devuelto. 1) Escribe la premisa en dos frases: la dueña intenta salvar el negocio mientras descubre secretos de sus clientes. 2) Define tres personajes con deseo y contradicción. 3) Fija reglas: cada episodio abre con un libro devuelto y cierra con una decisión de la dueña. 4) Esboza un arco de temporada: del aviso de cierre a la venta o salvación. 5) Redacta tres posibles episodios. Si los tres funcionan y no se repiten, la premisa es renovable. Conclusión: la biblia sirve para decidir antes de escribir cada guion y para que el equipo comparta criterios."
   },
   {
-   "t": "Ejemplo: matriz de derechos de una adaptación",
-   "d": "Se prepara la adaptación de una novela a obra de teatro. 1) Identifica la obra de origen y su titular. 2) Verifica si está en dominio público o requiere licencia. 3) Lista los derechos que intervienen: adaptación, música, imagen de intérpretes, diseño de afiche. 4) Para cada uno anota titular, tipo de acuerdo, plazo y territorio. 5) Marca vacíos y quién los resuelve. 6) Lleva la lista a una persona asesora legal. Conclusión: la matriz no resuelve el derecho, pero ordena las preguntas y evita descubrir un vacío el día del estreno."
+   "t": "Ejemplo: elección con consecuencia en una historia interactiva",
+   "d": "En una aventura breve, el jugador puede confiar o no en un guía. 1) Define una variable: confianza, con valores alto o bajo. 2) Escribe la escena de decisión con dos opciones claras. 3) Escribe una sola escena posterior que cambia según la variable: el guía ayuda o se niega a ayudar. 4) Haz que ambas ramas converjan en el final, con una frase distinta. 5) Dibuja el diagrama y cuenta cuántas escenas únicas necesitas. Conclusión: con una variable y una escena adaptable se obtiene agencia perceptible sin duplicar toda la historia."
   }
  ],
  "errores": [
   {
-   "error": "Dirigir con adjetivos y emociones («hazlo más triste»)",
-   "causa": "Se piensa que el resultado se puede pedir directamente.",
-   "correccion": "Ofrece una acción con objetivo y obstáculo y observa qué emoción surge."
+   "error": "Describir pensamientos y sentimientos en la acción",
+   "causa": "Se arrastra el hábito de la narración literaria, que accede a la mente del personaje.",
+   "correccion": "Traduce cada pensamiento a acción, objeto o imagen que se pueda ver y oír."
   },
   {
-   "error": "Rodar en el orden de la historia",
-   "causa": "Se confunde el orden narrativo con el orden de producción.",
-   "correccion": "Agrupa escenas por locación y disponibilidad; el montaje reconstruye el orden."
+   "error": "Diálogo que explica lo que ya sabe el público",
+   "causa": "Se quiere asegurar que el espectador entienda la información.",
+   "correccion": "Entrega la información con conflicto, en pequeñas dosis, o mediante imagen; elimina réplicas informativas."
   },
   {
-   "error": "Presupuesto sin contingencia ni supuestos marcados",
-   "causa": "Se estima con optimismo y no se distinguen datos de suposiciones.",
-   "correccion": "Declara el origen de cada cifra y añade un margen para imprevistos."
+   "error": "Escenas sin conflicto ni cambio",
+   "causa": "Se escribe para completar el mapa de la trama, no para provocar tensión.",
+   "correccion": "Resume cada escena con objetivo, obstáculo y cambio; reescribe o elimina la que no pueda resumirse."
   },
   {
-   "error": "Empezar a rodar sin permisos ni licencias",
-   "causa": "Se subestima el tiempo de gestión de derechos y locaciones.",
-   "correccion": "Haz la matriz de derechos y permisos en preproducción y bloquea el rodaje hasta cerrarla."
+   "error": "Seguir la estructura como receta rígida",
+   "causa": "Se confunde un modelo analítico con una obligación.",
+   "correccion": "Úsala como diagnóstico: marca giros y compruébalos, pero prioriza lo que la historia necesita."
   },
   {
-   "error": "Dejar la accesibilidad para el final",
-   "causa": "Se considera un añadido y no una parte del proyecto.",
-   "correccion": "Inclúyela en el plan y el presupuesto desde el desarrollo."
+   "error": "Escribir un corto con presupuesto de largometraje",
+   "causa": "No se piensa en locaciones, personajes y efectos al escribir.",
+   "correccion": "Haz el desglose antes de reescribir y reduce espacios, actores y efectos hasta ajustarte."
   },
   {
-   "error": "Ignorar el descanso y el consentimiento en el trabajo",
-   "causa": "La presión del calendario normaliza abusos.",
-   "correccion": "Fija un protocolo, descansos y un canal de queja antes de empezar."
+   "error": "Aplicar en un medio las reglas de otro",
+   "causa": "Se trata teatro, radio o videojuego como si fueran cine.",
+   "correccion": "Revisa qué aporta el medio (espacio, sonido, agencia) y reescribe usando ese recurso."
   },
   {
-   "error": "Suponer que un fondo o una plataforma tienen condiciones permanentes",
-   "causa": "Se cita información antigua o no se leen las bases.",
-   "correccion": "Consulta las bases vigentes y registra la fecha de consulta."
+   "error": "Dar por protegida una idea sin dejar prueba",
+   "causa": "Se cree que protección y demostración de autoría son lo mismo.",
+   "correccion": "Fecha y guarda versiones, valora un registro según tu país y consulta las condiciones antes de compartir; no es asesoría legal."
   },
   {
-   "error": "Confiar en un seguro sin leer la póliza",
-   "causa": "Se asume que cubre cualquier incidente.",
-   "correccion": "Revisa coberturas, exclusiones y requisitos y consulta con la aseguradora."
+   "error": "Tomar las notas como órdenes o ignorarlas",
+   "causa": "Falta separar el problema señalado de la solución propuesta.",
+   "correccion": "Anota el problema detrás de cada nota, decide con criterio y deja constancia de lo aplicado."
   }
  ],
  "glosario": [
   {
-   "es": "Puesta en escena",
-   "en": "Staging / mise-en-scène",
-   "def": "Conjunto de decisiones que organizan en el espacio y el tiempo a las personas, objetos, luz y sonido de una obra."
+   "es": "Guion",
+   "en": "Screenplay",
+   "def": "Texto escrito para ser filmado o representado, que describe acciones, lugares y diálogos de forma utilizable por un equipo."
   },
   {
-   "es": "Decupaje",
-   "en": "Shot breakdown",
-   "def": "División de una escena en planos, con su encuadre y movimiento."
+   "es": "Logline",
+   "en": "Logline",
+   "def": "Resumen de una o dos frases que indica protagonista, objetivo y obstáculo de una historia."
   },
   {
-   "es": "Desglose",
-   "en": "Script breakdown",
-   "def": "Lista de los elementos de cada escena que hay que conseguir para rodarla."
+   "es": "Escaleta",
+   "en": "Beat sheet",
+   "def": "Lista ordenada de las escenas o momentos de una historia, con una línea para cada uno."
   },
   {
-   "es": "Hoja de llamado",
-   "en": "Call sheet",
-   "def": "Documento diario que dice dónde y cuándo debe estar cada persona del equipo."
+   "es": "Tratamiento",
+   "en": "Treatment",
+   "def": "Narración en prosa y en presente de la historia completa, previa al guion."
   },
   {
-   "es": "Producción ejecutiva",
-   "en": "Executive production",
-   "def": "Función que reúne financiamiento y responde por el proyecto ante socios y financiadores."
+   "es": "Subtexto",
+   "en": "Subtext",
+   "def": "Lo que un personaje quiere o siente y no dice de manera directa."
   },
   {
-   "es": "Coproducción",
-   "en": "Co-production",
-   "def": "Acuerdo entre dos o más productoras para financiar y realizar una obra compartiendo costos y derechos."
+   "es": "Biblia de serie",
+   "en": "Series bible",
+   "def": "Documento que fija premisa, tono, personajes, reglas y arcos de una serie."
   },
   {
-   "es": "Contingencia",
-   "en": "Contingency",
-   "def": "Reserva de dinero en un presupuesto para imprevistos."
+   "es": "Showrunner",
+   "en": "Showrunner",
+   "def": "Persona que dirige creativa y operativamente una serie y coordina guion y producción."
   },
   {
-   "es": "Cesión de derechos",
-   "en": "Assignment of rights",
-   "def": "Acuerdo mediante el cual quien titula un derecho lo transfiere a otra persona, con límites de plazo y territorio."
+   "es": "Acotación",
+   "en": "Stage direction",
+   "def": "Indicación escrita sobre acciones, movimientos o sonidos que no forma parte del diálogo."
   },
   {
-   "es": "Sincronización",
-   "en": "Synchronization licence",
-   "def": "Licencia que permite unir una música con una imagen en una obra audiovisual."
+   "es": "Storyboard",
+   "en": "Storyboard",
+   "def": "Secuencia de dibujos que muestra cómo se verá cada plano de una escena."
   },
   {
-   "es": "Audiodescripción",
-   "en": "Audio description",
-   "def": "Narración que describe lo visual de una obra para personas ciegas o con baja visión."
+   "es": "Agencia",
+   "en": "Agency",
+   "def": "Grado en que las decisiones de quien juega o lee cambian la historia de forma perceptible."
   },
   {
-   "es": "Bloqueo de imagen",
-   "en": "Picture lock",
-   "def": "Momento en que el montaje de imagen queda cerrado y pasa a sonido y color."
+   "es": "Diseño narrativo",
+   "en": "Narrative design",
+   "def": "Trabajo que integra historia, mundo y mecánicas de un videojuego."
   },
   {
-   "es": "Transmedia",
-   "en": "Transmedia",
-   "def": "Forma de contar un universo repartiendo partes de la historia en varios medios coordinados."
+   "es": "Dossier",
+   "en": "Pitch deck / dossier",
+   "def": "Carpeta de presentación de un proyecto con sinopsis, personajes, intención y datos de contacto."
   }
  ],
  "al_terminar": [
-  "Podrás formular un concepto de puesta y traducirlo en decisiones concretas de espacio, ritmo y actuación.",
-  "Podrás dar notas a actores usando acciones jugables y no adjetivos.",
-  "Podrás elaborar un decupaje y una lista de planos de una secuencia.",
-  "Podrás desglosar un guion y armar un plan de rodaje por locaciones.",
-  "Podrás construir un presupuesto con supuestos declarados y contingencia.",
-  "Podrás leer bases de un fondo y preparar un expediente de postulación.",
-  "Podrás mapear los derechos y permisos de una producción y detectar vacíos.",
-  "Podrás elaborar un plan de riesgos, de accesibilidad y un protocolo de trabajo seguro.",
-  "Podrás armar la carpeta de producción de una adaptación coherente."
+  "Podrás escribir una escena en formato de guion cinematográfico con acciones filmables y diálogo con subtexto.",
+  "Podrás estructurar un largometraje en escaleta con giros, escenas y secuencias justificadas.",
+  "Podrás diseñar la biblia de una serie con premisa renovable, personajes y arco de temporada.",
+  "Podrás adaptar un mismo argumento a teatro, audio, cómic o videojuego respetando las reglas de cada medio.",
+  "Podrás escribir un cortometraje realizable con un desglose de locaciones y personajes.",
+  "Podrás responder a notas de lectura diferenciando problema y solución propuesta.",
+  "Podrás preparar logline, pitch y dossier para presentar un guion.",
+  "Podrás registrar y fechar versiones de tu guion y explicar los límites de ese registro."
  ],
  "hilo": [
-  "La parte se organiza como un viaje del texto al público. Primero hay que decidir qué quiere decir la obra al llevarla a escena; de ahí nacen la dirección teatral, el trabajo con actores y las formas de actuación en teatro, cámara y voz. La lectura dramatizada y el casting cierran el bloque donde el trabajo central es con las personas.",
-  "Luego el foco pasa a la imagen, el sonido y la organización. Decupaje, fotografía, arte, montaje y sonido definen cómo se verá y se oirá la obra; la dirección de producción traduce esas decisiones en plan, y la producción ejecutiva, los presupuestos y los fondos responden a cómo pagarlas. Los contratos, los derechos y los seguros protegen a las personas y al proyecto.",
-  "La última etapa lleva el trabajo a otros formatos y al público: teatro, podcast, audiolibro, festivales, plataformas y transmedia, con la accesibilidad y la ética como condiciones. La carpeta final une todo y demuestra si una adaptación puede pasar de idea a plan realizable."
+  "La parte cuenta un recorrido de lo visible a lo presentable. Empieza por aprender a pensar en imagen y sonido; sin eso, el formato, la estructura y la escena serían reglas vacías. Con el lenguaje audiovisual como base, el formato da una forma utilizable, la estructura del largometraje da la columna vertebral, y la escena y el diálogo son los ladrillos con los que se construye.",
+  "Cuando el núcleo está firme, el recorrido se ensancha. El cortometraje enseña a condensar, la serie a repetir sin agotarse, la sala de guionistas y el showrunner a trabajar con otros, y la animación, el documental y la publicidad a adaptar el oficio a necesidades distintas. Luego el teatro, el audio, el cómic y el videojuego muestran qué queda del oficio cuando cambia el medio.",
+  "El final pasa del escribir al llevar el texto al mundo. Reescribir con notas, proteger la autoría y presentar con logline y dossier son tareas que convierten un borrador en un proyecto. El cortometraje con carpeta de desarrollo reúne todo y sirve de puerta a la parte siguiente, donde esas páginas se dirigen y se producen."
  ],
  "debates": [
-  "Hay debates abiertos sobre el poder de la dirección: unos modelos defienden una visión única y otros el trabajo colectivo. Lo mismo ocurre con la actuación: escuelas distintas proponen métodos diferentes, sin que ninguno sea el único válido. La parte presenta opciones sin imponer una; lo importante es entender qué resuelve cada una y qué riesgos tiene.",
-  "Las condiciones de producción, los fondos, los incentivos, las normas laborales y los seguros cambian por país, época y convocatoria. Toda cifra, plazo o requisito mencionado debe verificarse en su fuente vigente. Tampoco existe una receta para decidir cuánto sacrificar de la visión creativa al financiamiento; es una negociación que depende del proyecto.",
-  "En contratos, derechos de imagen y música, y seguros, la información de estas clases es orientativa. Depende de la ley aplicable y no es asesoría legal; ante una firma o un conflicto, consulta a una persona profesional. El uso de inteligencia artificial en voz, imagen o música plantea cuestiones de consentimiento y autoría que siguen en discusión y deben declararse."
+  "Las estructuras narrativas son un debate permanente. Hay quien defiende los tres actos y los puntos de giro como una gramática útil; otros los consideran una fórmula que empobrece. Esta parte los trata como herramientas de análisis y no como leyes, y te anima a comparar con obras que se salen del molde. Lo mismo ocurre con el formato: sus convenciones varían entre industrias y software, y conviene revisar lo que pida cada concurso o productora.",
+  "El trabajo en sala, el papel del showrunner y las condiciones de los equipos de guion cambian mucho según el país, la plataforma y la época. Lo que aquí se describe es un modelo general, no un contrato. Tampoco hay consenso sobre cuánto debe condicionar el mercado al guion; a menudo hay que equilibrar visión propia y encargo.",
+  "Sobre derechos y registro, las reglas dependen de la ley aplicable y de los contratos firmados. Las clases explican mecanismos y riesgos de forma general; no son asesoría legal, y ante una cesión, una opción o un conflicto de autoría conviene consultar a una persona profesional del derecho. Cualquier uso de inteligencia artificial en el proceso debe declararse y no sustituye la autoría."
  ],
  "estudiar": [
-  "Dedica una semana por clase de dirección o actuación y dos por clase de producción, porque estas piden cálculo. Practica con ejercicios pequeños: dirige una escena de dos minutos con amigos, desglosa un cortometraje existente, presupuesta uno ficticio. Anota lo que aprendes en un cuaderno de procesos.",
-  "Si te trabas en una clase de producción, empieza por el desglose: casi todo documento posterior se apoya en él. Si te trabas en una de dirección, graba un ensayo y obsérvalo; verás lo que no ves en el momento. Pide a otra persona que lea tu presupuesto y señale qué dato no entiende.",
-  "Guarda la evidencia de cada clase y úsala para el Proyecto: carpeta de producción de una adaptación. Evalúa tu carpeta con la lista de cierre; una carpeta incoherente se nota porque el presupuesto no coincide con el plan de rodaje."
+  "El ritmo recomendado es una clase por semana con una página de práctica, y un descanso para releer antes de cada fase. El guion se aprende escribiendo: no avances si no has producido el artefacto de la clase. Lee un guion publicado cada dos semanas y analízalo con las herramientas aprendidas.",
+  "Si algo se resiste, reduce el problema. Un diálogo que no funciona suele fallar porque no sabes qué quiere cada personaje; una escena aburrida, porque falta obstáculo. Pide una lectura a otra persona y anota qué entendió, no si le gustó. Guarda cada versión con fecha.",
+  "Usa la evidencia de cada clase como parte de tu portafolio. Antes del Proyecto: guion de un cortometraje con carpeta de desarrollo, comprueba con la lista de cierre que puedes hacer cada cosa sin consultar. La autoevaluación honesta importa más que terminar rápido."
  ],
  "cierre": [
-  "Redactas un concepto de puesta y lo traduces en decisiones verificables.",
-  "Entregas un desglose y un plan de rodaje con locaciones agrupadas.",
-  "Tu presupuesto declara el origen de cada cifra e incluye contingencia.",
-  "Tu matriz de derechos identifica titular, plazo y estado de cada elemento.",
-  "Tu plan de riesgos asigna responsable y medida a cada riesgo importante.",
-  "Tu carpeta incluye accesibilidad y un protocolo de trabajo seguro.",
-  "La carpeta de producción es coherente: plan, presupuesto y calendario se corresponden."
+  "Escribes una escena en formato correcto sin acotaciones imposibles de filmar.",
+  "Resumes cada escena de tu guion con objetivo, obstáculo y cambio.",
+  "Entregas una biblia de serie con premisa, personajes y tres episodios posibles.",
+  "Adaptas una misma escena a dos medios distintos y explicas qué cambió.",
+  "Tu cortometraje cabe en el presupuesto y la locación declarados en la carpeta.",
+  "Tienes un registro fechado de tus versiones y entiendes sus límites.",
+  "Preparas logline, pitch y dossier y los presentas a una persona ajena."
  ],
  "referencias": [
   {
-   "ref": "Konstantin Stanislavski, Un actor se prepara",
-   "uso": "Base histórica sobre acción, objetivo y trabajo del actor.",
+   "ref": "Aristóteles, Poética",
+   "uso": "Fundamento clásico de la estructura dramática: acción, personaje y trama.",
    "estado": "sugerida"
   },
   {
-   "ref": "Peter Brook, El espacio vacío",
-   "uso": "Reflexión sobre el espacio y la puesta en escena teatral.",
+   "ref": "Syd Field, El libro del guión",
+   "uso": "Referencia habitual sobre estructura en tres actos aplicada al cine.",
    "estado": "sugerida"
   },
   {
-   "ref": "Sidney Lumet, Making Movies (Así se hacen las películas)",
-   "uso": "Visión práctica del proceso de dirección cinematográfica.",
+   "ref": "Robert McKee, El guión: Story",
+   "uso": "Análisis de escena, giro, conflicto y diseño de la historia.",
    "estado": "sugerida"
   },
   {
-   "ref": "Walter Murch, En el momento del parpadeo",
-   "uso": "Reflexión de un montajista sobre corte y ritmo.",
+   "ref": "Michel Chion, El sonido",
+   "uso": "Marco para pensar el sonido como componente narrativo.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Will Eisner, El cómic y el arte secuencial",
+   "uso": "Base teórica del lenguaje del cómic y la secuencia de viñetas.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Janet Murray, Hamlet en la holocubierta",
+   "uso": "Marco sobre narrativa interactiva y agencia.",
    "estado": "sugerida"
   },
   {
    "ref": "OMPI, Convenio de Berna para la protección de las obras literarias y artísticas",
-   "uso": "Marco internacional del derecho de autor.",
+   "uso": "Marco internacional del derecho de autor y la protección automática.",
    "estado": "oficial"
   },
   {
-   "ref": "W3C, Web Content Accessibility Guidelines (WCAG)",
-   "uso": "Referencia de accesibilidad para contenido audiovisual en línea; verificar versión vigente.",
-   "estado": "oficial"
-  },
-  {
-   "ref": "Organización Internacional del Trabajo, normas internacionales del trabajo",
-   "uso": "Marco general de condiciones laborales, que deben contrastarse con la ley local.",
+   "ref": "Oficinas nacionales de derecho de autor de tu país",
+   "uso": "Procedimientos de registro y depósito de obras; verificar vigencia.",
    "estado": "oficial"
   }
  ],
  "propuestas": [
   {
-   "titulo": "Producción de danza y artes vivas",
-   "motivo": "La parte cubre teatro pero no danza, circo ni performance, con sus necesidades técnicas y de producción.",
-   "despues_de": "Producción de teatro: sala, gira y público"
+   "titulo": "Guion de no ficción narrativa para plataformas",
+   "motivo": "El documental se trata, pero no la serie documental ni el formato de plataforma con su estructura episódica.",
+   "despues_de": "Guion documental"
   },
   {
-   "titulo": "Producción documental: archivo, acceso y consentimiento",
-   "motivo": "El documental aparece al escribirse, pero falta su producción con licencias de archivo y consentimientos.",
-   "despues_de": "Derechos musicales y de imagen en producción"
+   "titulo": "Lectura y análisis de guiones publicados",
+   "motivo": "Falta una clase que enseñe a leer un guion con herramientas de análisis y compararlo con la obra terminada.",
+   "despues_de": "Estructura del largometraje"
   }
  ],
  "clases": [
   {
-   "t": "Del texto a la puesta en escena",
-   "d": "¿Qué ocurre cuando un texto deja la página y se vuelve cuerpo, espacio y tiempo? La clase presenta el paso del texto a la obra: lectura analítica, decisión de concepto y reparto de responsabilidades entre dirección, actuación, diseño y producción. Ejemplo: de una obra de dos personajes salen cuatro lecturas posibles según el espacio y el tono. Cuesta aceptar que el texto no lo contiene todo. Retoma la parte Guion, dramaturgia y escritura audiovisual y abre Dirección teatral: concepto, ensayo y montaje y Dirección cinematográfica: decupaje y puesta en cámara.",
-   "e": "Análisis de un texto con tres decisiones de puesta y su justificación"
+   "t": "Lenguaje audiovisual para escritores",
+   "d": "¿Cómo se cuenta cuando solo existen imagen y sonido? La clase enseña que el guion describe lo que se ve y se oye, no lo que un personaje piensa. Plano, encuadre, movimiento, luz y sonido son decisiones narrativas, aunque el guionista no las dirija. Ejemplo: «Marta teme perder la casa» no se puede filmar; Marta mirando el aviso de embargo y guardando la llave en un cajón sí. Cuesta abandonar la interioridad de la novela. Se conecta con Escribir escenas y bloques de la parte de oficio y prepara Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.",
+   "e": "Lista de diez pensamientos de una novela traducidos a acciones filmables"
   },
   {
-   "t": "Dirección teatral: concepto, ensayo y montaje",
-   "d": "¿Cómo se convierte una lectura de la obra en una función? La dirección define un concepto, lo traduce en un plan de ensayos y coordina espacio, luz, sonido y actores hasta el estreno. La clase organiza el proceso: mesa, ensayo por bloques, pasadas técnicas y ensayo general. Ejemplo: calendario de seis semanas con hitos. Lo difícil es sostener el concepto cuando aparecen límites de tiempo y presupuesto. Se une a Dirección de actores y a Producción de teatro: sala, gira y público, y se apoya en Dramaturgia teatral: estructura y espacio.",
-   "e": "Cuaderno de dirección con concepto, calendario de ensayos y plano de espacio"
+   "t": "Formato de guion cinematográfico",
+   "d": "¿Por qué un guion tiene una forma tan rígida? Porque cada elemento (encabezado de escena, acción, personaje, diálogo, acotación) permite a producción desglosar, presupuestar y calcular duración. La clase explica cada elemento, la regla práctica de una página por minuto aproximado y la diferencia entre guion de lectura y guion de rodaje. Ejemplo: un encabezado «INT. COCINA – NOCHE» ya informa de lugar y luz. Suele costar el exceso de acotaciones y de descripciones literarias. Se apoya en Lenguaje audiovisual para escritores y se aplica en Estructura del largometraje y en el Proyecto: guion de un cortometraje con carpeta de desarrollo.",
+   "e": "Primeras diez páginas de un guion con formato correcto en software de guion"
   },
   {
-   "t": "Dirección de actores",
-   "d": "¿Cómo se pide a una persona que actúe sin decirle cómo sentir? Dirigir actores es dar objetivos claros, acciones jugables y un clima seguro de trabajo. La clase enseña a sustituir «hazlo más triste» por una acción concreta, a observar antes de corregir y a dar notas breves. Ejemplo: en una escena de despedida, el objetivo es evitar que el otro vea la maleta. Cuesta no imponer una imitación. Se relaciona con Diálogo cinematográfico y subtexto, con Actuación para teatro: voz, cuerpo y texto y con Ética en el set y la sala de ensayo.",
-   "e": "Hoja de notas de una escena con objetivos, acciones y ajustes"
+   "t": "Estructura del largometraje",
+   "d": "¿Cómo se sostiene una historia durante unas dos horas de pantalla? La clase compara modelos como los tres actos, la secuencia y los puntos de giro, y los trata como herramientas de diagnóstico, no como recetas obligatorias. Ejemplo: se analiza una película conocida y se marcan incidente, primer giro, punto medio y clímax con sus minutos. Lo difícil es el segundo acto, donde la historia se diluye si el conflicto no escala. Retoma Estructura en tres actos de la parte de narrativa y alimenta Escena, secuencia y transiciones visuales y Reescrituras, notas de producción y desarrollo.",
+   "e": "Escaleta de largometraje de una página con giros y minutos aproximados"
   },
   {
-   "t": "Actuación para teatro: voz, cuerpo y texto",
-   "d": "¿Qué trabaja una actriz o un actor para que el público escuche al fondo de una sala? La clase presenta voz, respiración, presencia corporal, análisis de texto y escucha del compañero. Ejemplo: decir un mismo parlamento con tres objetivos y observar qué cambia. Lo difícil es sostener la energía repetida de cada función sin mecanizarla. Se articula con Dirección de actores y con Lectura dramatizada y recital, y contrasta con Actuación para cámara, donde la escala cambia. No sustituye el entrenamiento con un docente.",
-   "e": "Grabación y bitácora de un monólogo trabajado durante tres sesiones"
+   "t": "Escena, secuencia y transiciones visuales",
+   "d": "¿Qué hace que una escena merezca existir? Cada escena necesita un objetivo, un obstáculo y un cambio; la secuencia agrupa escenas con una misma intención dramática. La clase estudia entrada tardía, salida temprana, elipsis y transiciones (corte, fundido, montaje) como decisiones de ritmo. Ejemplo: cortar de una discusión a la mesa vacía del día siguiente cuenta el desenlace sin explicarlo. El error típico es la escena informativa sin conflicto. Se conecta con Estructura del largometraje, Diálogo cinematográfico y subtexto y, más adelante, con Montaje y postproducción en la parte de producción.",
+   "e": "Tabla de diez escenas con objetivo, obstáculo y cambio de cada una"
   },
   {
-   "t": "Actuación para cámara",
-   "d": "¿Qué cambia cuando el público es una lente? La cámara captura detalles mínimos, así que el gesto se reduce y el pensamiento se vuelve visible; además se filma fuera de orden y con repeticiones. La clase aborda continuidad, tamaño de plano, texto con marcas y trabajo con el equipo. Ejemplo: repetir un diálogo en plano general y primer plano con dos escalas distintas. Cuesta mantener la verdad en la décima toma. Contrasta con Actuación para teatro: voz, cuerpo y texto y se vincula con Dirección cinematográfica: decupaje y puesta en cámara.",
-   "e": "Dos tomas de la misma escena en planos distintos con análisis de escala"
+   "t": "Diálogo cinematográfico y subtexto",
+   "d": "¿Qué dicen los personajes cuando no dicen lo que sienten? En cine el diálogo es breve, funcional y cargado de intención; lo importante suele quedar debajo, en el subtexto. La clase enseña a escribir réplicas que esquivan, interrumpen o mienten, y a dejar que la imagen haga parte del trabajo. Ejemplo: una pareja habla de quién lavará los platos mientras discute si se separan. Cuesta evitar el diálogo explicativo («como sabes, hermano…»). Se relaciona con Personaje y casting en el guion y con Dirección de actores, donde el subtexto se vuelve interpretación.",
+   "e": "Escena de dos páginas con subtexto y anotación de lo que no se dice"
   },
   {
-   "t": "Actuación de voz y doblaje",
-   "d": "¿Cómo se interpreta solo con la voz? La clase cubre locución, voz en animación, doblaje y narración, con micrófono, sincronía labial y cuidado de la salud vocal. Ejemplo: doblar una escena breve ajustando duración y emoción al original. Lo difícil es sonar natural y coincidir con la boca de la imagen. Conecta con Guion de animación, con Narración: voz, interpretación y ritmo de la parte Audiolibro y oralidad y con Producción de audiolibro dirigida. Los derechos de voz e imagen se tratan en Derechos musicales y de imagen en producción.",
-   "e": "Sesión de doblaje de una escena breve con registro de ajustes de sincronía"
+   "t": "Personaje y casting en el guion",
+   "d": "¿Cómo se diseña un personaje que un actor pueda interpretar? La clase une deseo, necesidad, contradicción y arco con la forma de presentarlo en pantalla: primera aparición, acción reveladora y rasgos observables. También explica cómo la descripción de un personaje orienta el casting sin encasillarlo. Ejemplo: describir a una jueza por lo que hace con su café y sus papeles. Los fallos habituales son estereotipos y descripciones físicas innecesarias. Retoma la parte de narrativa y personajes y se enlaza con Casting y audiciones y con Dirección de actores.",
+   "e": "Fichas de tres personajes con deseo, contradicción y primera aparición escrita"
   },
   {
-   "t": "Lectura dramatizada y recital",
-   "d": "¿Cómo se lleva un texto al público con pocos medios? La lectura dramatizada y el recital usan voz, pausa y presencia sin una puesta completa. La clase enseña a elegir el repertorio, ordenar un programa, ensayar con atril y presentar con claridad. Ejemplo: una lectura de media hora de cuentos con tres voces. Cuesta no caer en el tono monótono. Es una vía de bajo costo para probar textos nuevos y se vincula con Actuación para teatro: voz, cuerpo y texto y con Oratoria y entrevista, además de con los derechos de lectura pública.",
-   "e": "Programa de lectura con orden, tiempos y guion de presentación"
+   "t": "Guion de cortometraje",
+   "d": "¿Qué cambia cuando la historia dura entre cinco y veinte minutos? Que hay que contar una sola idea, con pocos personajes y un cambio claro, y que el presupuesto condiciona cada decisión. La clase muestra cómo reducir locaciones, comprimir el arco y elegir un final que resuene. Ejemplo: un corto de un solo espacio, una llamada y una decisión. Cuesta renunciar a subtramas atractivas. Es el ensayo general del Proyecto: guion de un cortometraje con carpeta de desarrollo y usa Formato de guion cinematográfico y Escena, secuencia y transiciones visuales.",
+   "e": "Guion de corto de hasta diez páginas con lista de locaciones y personajes"
   },
   {
-   "t": "Casting y audiciones",
-   "d": "¿Cómo se elige a quien interpretará cada personaje? El casting combina el análisis de roles, la convocatoria, la audición y la decisión final. La clase enseña a escribir descripciones de rol útiles, a preparar pruebas comparables y a dar un trato respetuoso, incluida la devolución. Ejemplo: tres escenas de prueba iguales para todas las personas. Cuesta separar la química del prejuicio. Retoma Personaje y casting en el guion y se une a Contratos de actores, directores y equipo técnico y a Ética en el set y la sala de ensayo.",
-   "e": "Convocatoria, ficha de rol, plantilla de evaluación y acta de decisión"
+   "t": "Guion de series: biblia y arco de temporada",
+   "d": "¿Cómo se escribe algo que debe sostenerse durante muchos episodios? Una serie necesita premisa repetible, personajes con conflicto renovable y una biblia que fije tono, mundo, reglas y arcos. La clase distingue episodio autoconclusivo, serializado y mixto, y enseña a repartir giros en una temporada. Ejemplo: biblia de seis episodios con una pregunta central por episodio. Lo difícil es que la premisa no se agote. Se vincula con Estructura del largometraje, con Sala de guionistas y trabajo colaborativo y con Plataformas de streaming y ventas de formato.",
+   "e": "Biblia de serie de cuatro páginas con premisa, personajes y arco de temporada"
   },
   {
-   "t": "Dirección cinematográfica: decupaje y puesta en cámara",
-   "d": "¿Cómo se decide dónde poner la cámara? El decupaje traduce el guion a planos, ángulos y movimientos, y la puesta en cámara coloca actores y cámara en el espacio. La clase enseña lista de planos, storyboard, eje de acción y cobertura. Ejemplo: una conversación en una mesa resuelta con cinco planos. Cuesta equilibrar intención y tiempo disponible. Se apoya en Escena, secuencia y transiciones visuales y se une a Dirección de fotografía y arte para adaptaciones y a Montaje y postproducción.",
-   "e": "Lista de planos y storyboard de una secuencia con plano de planta"
+   "t": "Sala de guionistas y trabajo colaborativo",
+   "d": "¿Cómo escriben varias personas una misma obra sin perder la voz común? La clase describe la sala como método: discusión de arcos, reparto de episodios, lectura de borradores y decisiones registradas. Explica roles típicos (jefatura de guion, guionistas, asistentes) y reglas para dar y recibir notas. Ejemplo: una sesión de dos horas para fijar la escaleta de un episodio. Cuesta separar la idea de quien la propone. Depende de Guion de series: biblia y arco de temporada y se completa con Showrunner: rol y responsabilidades y Ética en el set y la sala de ensayo.",
+   "e": "Acta de una sesión de sala con decisiones, responsables y escaleta resultante"
   },
   {
-   "t": "Dirección de fotografía y arte para adaptaciones",
-   "d": "¿Cómo se ve una obra adaptada? La fotografía decide luz, color y encuadre; el arte, el espacio, el vestuario y los objetos. La clase muestra cómo derivar un lenguaje visual del libro sin ilustrarlo literalmente. Ejemplo: usar una paleta fría para la casa del pasado y cálida para el presente. Cuesta mantener coherencia con poco presupuesto. Se une a Adaptación, transmedia y narrativa multiformato, a Dirección cinematográfica: decupaje y puesta en cámara y a Presupuestos audiovisuales y escénicos, porque cada elección tiene coste.",
-   "e": "Documento de referencias visuales con paleta, texturas y decisiones justificadas"
+   "t": "Showrunner: rol y responsabilidades",
+   "d": "¿Quién responde por una serie de principio a fin? El showrunner combina visión creativa, gestión del equipo de guion y trato con producción y plataforma. La clase explica qué decide, qué delega y qué riesgos asume, sin idealizar el puesto: las atribuciones cambian según país, contrato y plataforma. Ejemplo: renunciar a una escena cara para salvar un episodio clave. Cuesta equilibrar arte y presupuesto. Conecta con Sala de guionistas y trabajo colaborativo, con Producción ejecutiva y financiamiento y con Contratos de actores, directores y equipo técnico.",
+   "e": "Organigrama de una serie ficticia con decisiones de cada rol y límites de cada uno"
   },
   {
-   "t": "Montaje y postproducción",
-   "d": "¿Dónde se termina de escribir una película? En el montaje, que ordena, recorta y ritma el material rodado, y en la postproducción, que añade color, efectos y mezcla. La clase presenta el flujo: material en bruto, primer corte, ajustes, bloqueo de imagen y entrega. Ejemplo: quitar una escena y descubrir que otra gana fuerza. Cuesta soltar lo filmado con cariño. Se vincula con Escena, secuencia y transiciones visuales, con Música, sonido y diseño sonoro y con Guion documental.",
-   "e": "Primer corte comentado con lista de cambios y razón de cada uno"
+   "t": "Guion de animación",
+   "d": "¿Qué puede la animación que la imagen real no puede? Mundos imposibles, personajes expresivos y una narración muy visual, pero con un coste por segundo alto que obliga a planear antes de dibujar. La clase cubre guion, storyboard y diálogo pensado para la voz y la actuación del animador. Ejemplo: una escena muda de un robot que busca su enchufe. Lo difícil es escribir pocas palabras y mucha acción legible. Se relaciona con Lenguaje audiovisual para escritores y con Actuación de voz y doblaje en la parte de escena y producción.",
+   "e": "Guion de tres páginas con storyboard esquemático de la secuencia principal"
   },
   {
-   "t": "Música, sonido y diseño sonoro",
-   "d": "¿Cómo escucha una historia el público? Música, voces, ambiente y silencios construyen emoción y espacio. La clase distingue diálogo, efectos, ambiente y música, y explica por qué el sonido de rodaje y la mezcla pesan tanto como la imagen. Ejemplo: una escena que cambia de sentido al retirar la música. Cuesta decidir cuándo callar. Se relaciona con Guion radiofónico y audiodrama, con Montaje y postproducción y con Derechos musicales y de imagen en producción, donde se trata la licencia de lo que suena.",
-   "e": "Plano sonoro de una escena con capas, momentos de silencio y música"
+   "t": "Guion documental",
+   "d": "¿Cómo se escribe una película sobre hechos reales? El guion documental es una hipótesis que el rodaje corrige: se parte de una pregunta, se planifican acceso, entrevistas y material de archivo, y se estructura en montaje. La clase trata de ética del retrato, consentimiento y diferencia entre reconstruir e inventar. Ejemplo: documental de barrio con cinco entrevistas y una línea temporal. Cuesta aceptar que la realidad no obedece al guion. Se conecta con Ética en el set y la sala de ensayo y con Montaje y postproducción.",
+   "e": "Tratamiento documental con pregunta central, personajes reales, fuentes y plan de acceso"
   },
   {
-   "t": "Dirección de producción y plan de rodaje",
-   "d": "¿Cómo se logra que lo escrito pueda filmarse en los días disponibles? La dirección de producción desglosa el guion, agrupa escenas por locación y reparte recursos. La clase construye el desglose, el plan de rodaje y la hoja de llamado diaria. Ejemplo: reordenar escenas por locación ahorra dos días. Cuesta prever imprevistos y cumplir descansos del equipo. Se vincula con Presupuestos audiovisuales y escénicos y con Seguros, seguridad y gestión de riesgos en rodaje y escena, y parte del guion de Guion de cortometraje.",
-   "e": "Desglose de guion, plan de rodaje por días y hoja de llamado"
+   "t": "Guion publicitario y de contenido corporativo",
+   "d": "¿Cómo se escribe para vender o informar en pocos segundos? La clase analiza spot, video institucional y contenido de marca: un mensaje, un público, un gancho y una acción final. Explica el briefing, la revisión por el cliente y los límites de lo permitido en publicidad, que dependen de la normativa de cada país. Ejemplo: guion de 30 segundos para una librería de barrio. Cuesta contar con claridad sin exagerar. Se enlaza con Marketing del libro y comunidad y con Edición institucional y corporativa.",
+   "e": "Guion de spot de 30 segundos con briefing, mensaje único y versión de 15"
   },
   {
-   "t": "Producción ejecutiva y financiamiento",
-   "d": "¿Quién consigue que el proyecto exista? La producción ejecutiva reúne dinero, equipo y decisiones: define el plan de financiamiento, negocia con socios y responde por el resultado. La clase compara fuentes (aportes propios, preventas, fondos, coproducción, patrocinio) y explica un plan financiero con calendario. Ejemplo: combinar un fondo público con una preventa. Cuesta aceptar que la financiación condiciona el contenido. Conecta con Showrunner: rol y responsabilidades, con Fondos concursables, coproducción e incentivos y con Presupuestos audiovisuales y escénicos.",
-   "e": "Plan de financiamiento con fuentes, montos supuestos y calendario de entrada"
+   "t": "Dramaturgia teatral: estructura y espacio",
+   "d": "¿Qué es un texto escrito para ser dicho en un escenario? El teatro concentra la acción en el cuerpo del actor y el espacio compartido con el público. La clase estudia estructura dramática, unidades de tiempo y lugar, entradas y salidas, acotaciones y la economía de personajes. Ejemplo: una obra de dos personajes en una sala de espera. Cuesta pensar sin cambios de plano ni montaje. Se apoya en Diálogo cinematográfico y subtexto como contraste y prepara Dramaturgia para el hecho escénico contemporáneo y Dirección teatral: concepto, ensayo y montaje.",
+   "e": "Primer acto de una obra breve con acotaciones y plano del espacio escénico"
   },
   {
-   "t": "Presupuestos audiovisuales y escénicos",
-   "d": "¿Cuánto cuesta una obra y de qué depende? La clase enseña a presupuestar por capítulos (desarrollo, preproducción, rodaje o funciones, postproducción, imprevistos) y a distinguir costos fijos, variables y contingencia. Ejemplo: presupuesto de un cortometraje con cifras supuestas, marcadas como tales. Cuesta estimar sin referencias reales, por eso se pide cotizar y declarar supuestos. Se conecta con Dirección de producción y plan de rodaje y con Fondos concursables, coproducción e incentivos. No se dan cifras de mercado sin fuente.",
-   "e": "Presupuesto con capítulos, supuestos declarados, contingencia y fuente de cada cotización"
+   "t": "Dramaturgia para el hecho escénico contemporáneo",
+   "d": "¿Qué pasa cuando el texto deja de ser el centro? En el teatro contemporáneo conviven obras fragmentarias, documentales, de creación colectiva, con danza, objetos o participación del público. La clase explica la dramaturgia como organización de materiales, no solo de diálogos. Ejemplo: una pieza armada con entrevistas, cartas y movimiento. Cuesta evaluar una obra sin estructura clásica y fijar derechos cuando varias personas crean. Contrasta con Dramaturgia teatral: estructura y espacio y se aplica en Producción de teatro: sala, gira y público.",
+   "e": "Partitura dramatúrgica de una pieza con materiales, orden y rol del texto"
   },
   {
-   "t": "Fondos concursables, coproducción e incentivos",
-   "d": "¿Dónde se busca apoyo para producir? Existen fondos públicos y privados, esquemas de coproducción entre países e incentivos fiscales; sus reglas, plazos y montos cambian según el país y la convocatoria. La clase enseña a leer bases, armar una postulación y evaluar condiciones, incluidas cesiones de derechos. Ejemplo: una checklist de requisitos antes de postular. Cuesta cumplir la documentación. Verifica siempre la vigencia. Se une a Producción ejecutiva y financiamiento y a Contratos de actores, directores y equipo técnico.",
-   "e": "Expediente de postulación con checklist de bases y calendario de plazos"
+   "t": "Guion radiofónico y audiodrama",
+   "d": "¿Cómo se cuenta sin imagen? El oyente construye el espacio con voz, sonido, música y silencio, y el guion debe indicar todo eso con claridad. La clase enseña a presentar personajes por la voz, usar el sonido como escenario y evitar la narración que explica lo que ya se oye. Ejemplo: una puerta, pasos y una respiración que anuncian una amenaza. Cuesta que los personajes no se confundan. Conecta con Audiolibro y oralidad, con Guion de podcast narrativo y con Producción de podcast y audiodrama.",
+   "e": "Guion de audiodrama de cinco minutos con indicaciones de sonido y música"
   },
   {
-   "t": "Contratos de actores, directores y equipo técnico",
-   "d": "¿Qué debe quedar escrito cuando alguien trabaja en una obra? Los contratos fijan tareas, plazos, pago, derechos de imagen y autoría, créditos y condiciones. La clase explica cláusulas frecuentes y cómo leerlas, sin reemplazar a un abogado: depende de la ley aplicable y no es asesoría legal. Ejemplo: revisar quién cede qué y por cuánto tiempo. Cuesta entender cesiones amplias. Se apoya en Propiedad intelectual y derechos, se amplía con Derechos musicales y de imagen en producción y se vincula con Casting y audiciones.",
-   "e": "Lista comentada de cláusulas de un contrato modelo con dudas para consulta legal"
+   "t": "Guion de podcast narrativo",
+   "d": "¿Qué distingue un podcast narrativo de una charla grabada? Tiene una historia, un arco y un diseño sonoro que guía la escucha, ya sea de ficción o de no ficción. La clase cubre formato de episodio, voz del narrador, uso de entrevistas y archivo, y cierres que invitan a seguir. Ejemplo: una serie de tres episodios sobre una librería que cierra. Cuesta mantener ritmo sin imagen y respetar el consentimiento de las voces grabadas. Se relaciona con Guion radiofónico y audiodrama y con Producción de podcast y audiodrama.",
+   "e": "Guion de episodio piloto con estructura, fuentes y señales sonoras"
   },
   {
-   "t": "Derechos musicales y de imagen en producción",
-   "d": "¿Puede sonar esa canción o aparecer ese rostro? La música, la imagen de las personas, las marcas y los espacios tienen derechos que se licencian. La clase distingue obra, interpretación y fonograma, y explica la sincronización, el consentimiento de imagen y los riesgos del material de terceros. Ejemplo: una música de fondo en una escena de bar. Cuesta rastrear titulares. Depende de la ley aplicable; no es asesoría legal. Se relaciona con Música, sonido y diseño sonoro y con Seguros, seguridad y gestión de riesgos en rodaje y escena.",
-   "e": "Matriz de licencias de música, imágenes y locaciones con titular y estado"
+   "t": "Guion de cómic y novela gráfica",
+   "d": "¿Cómo se escribe para una página que otra persona dibuja? El guionista decide viñetas, ritmo de lectura y texto, y se comunica con el dibujante mediante descripciones claras. La clase compara el guion completo con el guion de trama, trata el paso de página como recurso de suspenso y la relación texto-imagen. Ejemplo: una página de seis viñetas que termina en revelación. Cuesta no sobrecargar de texto ni de indicaciones. Enlaza con Edición de libros ilustrados y álbumes y con Lenguaje audiovisual para escritores.",
+   "e": "Guion de cuatro páginas de cómic con descripción de viñetas y textos"
   },
   {
-   "t": "Seguros, seguridad y gestión de riesgos en rodaje y escena",
-   "d": "¿Qué puede salir mal y cómo se previene? La clase organiza el análisis de riesgos: seguridad de personas, escenas peligrosas, equipos, locaciones, clima y responsabilidad civil. Explica el plan de seguridad, el rol del responsable y qué suele cubrir un seguro, que debe verificarse con la póliza. Ejemplo: una escena nocturna en la calle con permiso y personal de apoyo. Cuesta dar prioridad a lo no visible. Se vincula con Dirección de producción y plan de rodaje y con Ética en el set y la sala de ensayo.",
-   "e": "Matriz de riesgos con prevención, responsable y plan de emergencia"
+   "t": "Diseño narrativo de videojuegos",
+   "d": "¿Cómo se cuenta una historia cuando la persona juega? El diseño narrativo integra argumento, mundo, personajes y mecánicas: lo que se hace en el juego también narra. La clase presenta documento de diseño, narrativa ambiental, misiones y diálogos y la coherencia entre historia y jugabilidad. Ejemplo: un objeto que se recoge y cambia lo que dicen los demás personajes. Cuesta renunciar a escenas largas que interrumpen el juego. Prepara Narrativa interactiva: ramificación, estados y agencia y se apoya en Estructura del largometraje.",
+   "e": "Documento de diseño narrativo de dos páginas con misión, personajes y mecánica"
   },
   {
-   "t": "Producción de teatro: sala, gira y público",
-   "d": "¿Cómo se sostiene una obra más allá del estreno? La producción teatral abarca sala, calendario, ventas, difusión, técnica y gira. La clase compara alquiler, coproducción y circuito, y enseña a calcular el punto de equilibrio con supuestos declarados. Ejemplo: temporada de ocho funciones con ficha técnica adaptable a otra sala. Cuesta formar público. Se une a Dirección teatral: concepto, ensayo y montaje, a Presupuestos audiovisuales y escénicos y a Dramaturgia para el hecho escénico contemporáneo.",
-   "e": "Dossier de producción con ficha técnica, calendario de funciones y plan de difusión"
+   "t": "Narrativa interactiva: ramificación, estados y agencia",
+   "d": "¿Cómo se escribe una historia que cambia según lo que elige la persona? Hay que decidir qué elecciones importan, cómo se recuerdan (estados o variables) y cuánta agencia real tiene quien lee o juega. La clase muestra estructuras lineal, de botella, ramificada y modular, y el coste de multiplicar ramas. Ejemplo: una escena que varía según se confió o no en un personaje. Cuesta que las elecciones tengan consecuencias sin explosión de contenido. Continúa Diseño narrativo de videojuegos y se vincula con Producción transmedia: coordinación de medios.",
+   "e": "Diagrama de ramificación con tres decisiones, estados y finales posibles"
   },
   {
-   "t": "Producción de podcast y audiodrama",
-   "d": "¿Qué hace falta para publicar un audio con regularidad? Equipo mínimo, grabación limpia, edición, mezcla, música con licencia, alojamiento y calendario. La clase organiza el flujo de un episodio y calcula tiempos y costos. Ejemplo: un episodio de veinte minutos con ocho horas de edición previstas como supuesto a verificar. Cuesta mantener la regularidad. Aplica Guion radiofónico y audiodrama y Guion de podcast narrativo, y se conecta con Música, sonido y diseño sonoro y con Producción de audiolibro dirigida.",
-   "e": "Plan de producción de una temporada con flujo de episodio y calendario"
+   "t": "Reescrituras, notas de producción y desarrollo",
+   "d": "¿Cómo se mejora un guion con la mirada de otras personas? La reescritura es parte del oficio: se reciben notas de productores, dirección y lectura, se distingue el problema real de la solución propuesta y se decide qué aplicar. La clase organiza borradores, control de versiones y trato de las notas contradictorias. Ejemplo: una nota pide «más ritmo» y se traduce en cortar dos escenas. Cuesta separar el orgullo del texto. Retoma Edición de desarrollo de la parte de corrección y prepara Pitch, logline y dossier de guion.",
+   "e": "Registro de diez notas con diagnóstico, decisión tomada y versión resultante"
   },
   {
-   "t": "Producción de audiolibro dirigida",
-   "d": "¿Cómo se produce un audiolibro con calidad? Se elige a la persona narradora, se prepara el texto, se dirige la grabación, se edita, se revisa y se entrega según las especificaciones de cada plataforma, que deben verificarse. La clase cubre guía de pronunciación, ritmo, control de calidad y derechos. Ejemplo: una hoja de pronunciación de nombres propios. Cuesta mantener consistencia en horas de grabación. Se apoya en Audiolibro y oralidad, en Actuación de voz y doblaje y en Música, sonido y diseño sonoro.",
-   "e": "Hoja de producción con guía de pronunciación, control de calidad y entrega"
+   "t": "Registro y protección del guion",
+   "d": "¿Cómo se deja constancia de que un guion es tuyo? La clase explica la diferencia entre la protección que nace con la obra y el registro, que sirve como prueba, y repasa opciones habituales de depósito y fechado, que varían según el país. También trata contratos de opción y cesión y la gestión de ideas compartidas. Ejemplo: registrar una versión antes de enviarla a una productora. Depende de la ley aplicable; no es asesoría legal. Se apoya en Propiedad intelectual y derechos y en Derechos morales y patrimoniales, y conecta con Contratos de actores, directores y equipo técnico.",
+   "e": "Ficha de registro de un guion con versión, fecha, titulares y vía elegida"
   },
   {
-   "t": "Festivales, mercados y distribución audiovisual",
-   "d": "¿Cómo llega una obra al público? Festivales, mercados, distribuidores y ventanas de exhibición forman el camino. La clase enseña a elegir festivales según la obra, preparar material de promoción, entender tarifas de inscripción y negociar una distribución. Ejemplo: un plan de envío escalonado de un cortometraje. Cuesta aceptar que no todo festival conviene. Verifica requisitos vigentes. Se vincula con Pitch, logline y dossier de guion, con Plataformas de streaming y ventas de formato y con Producción ejecutiva y financiamiento.",
-   "e": "Plan de festivales con criterios de selección, calendario y material de prensa"
+   "t": "Pitch, logline y dossier de guion",
+   "d": "¿Cómo se presenta un guion a quien decide? La logline resume en una o dos frases protagonista, objetivo y obstáculo; el pitch lo cuenta en voz alta; el dossier reúne sinopsis, tratamiento, personajes, nota de intención y datos de contacto. La clase enseña a adaptar el material a festivales, productoras o plataformas. Ejemplo: tres versiones de la misma logline, de vaga a precisa. Cuesta resumir sin traicionar la historia. Se conecta con Reescrituras, notas de producción y desarrollo, con Festivales, mercados y distribución audiovisual y con Pitch de la parte de adaptación.",
+   "e": "Dossier de guion con logline, sinopsis, personajes y nota de intención"
   },
   {
-   "t": "Plataformas de streaming y ventas de formato",
-   "d": "¿Cómo se vende una serie o una idea? Las plataformas compran, encargan o licencian contenido, y los formatos (la estructura reutilizable de un programa) se venden a otros países. La clase explica modelos de contratación en general, derechos que se ceden y la importancia del dossier. Ejemplo: comparar cesión total y licencia por territorio. Las condiciones cambian y deben verificarse. Se une a Guion de series: biblia y arco de temporada, a Festivales, mercados y distribución audiovisual y a Contratos de actores, directores y equipo técnico.",
-   "e": "Cuadro comparativo de tres modelos de venta con derechos cedidos y plazos"
-  },
-  {
-   "t": "Producción transmedia: coordinación de medios",
-   "d": "¿Cómo se coordina un universo que vive en varios medios? La producción transmedia define qué se cuenta en cada medio, quién lo hace, con qué calendario y con qué derechos. La clase usa el mapa de medios, la biblia del universo y un tablero de dependencias. Ejemplo: una novela, un podcast y una serie con una cronología compartida. Cuesta mantener coherencia y presupuesto. Se une a Adaptación, transmedia y narrativa multiformato y a Narrativa interactiva: ramificación, estados y agencia.",
-   "e": "Plan transmedia con mapa de medios, calendario y responsables"
-  },
-  {
-   "t": "Accesibilidad en escena y pantalla: subtítulos y audiodescripción",
-   "d": "¿Quién puede disfrutar la obra? La accesibilidad incorpora subtítulos, subtitulado para personas sordas, audiodescripción, interpretación en lengua de señas y espacios adaptados. La clase enseña a planificarlos desde el inicio y a trabajar con personas especialistas. Ejemplo: guion de audiodescripción de una escena sin diálogo. Cuesta presupuestar tarde. Se vincula con Edición de libros para personas con discapacidad, con Presupuestos audiovisuales y escénicos y con Producción de teatro: sala, gira y público.",
-   "e": "Plan de accesibilidad con medios, responsables y coste estimado"
-  },
-  {
-   "t": "Ética en el set y la sala de ensayo",
-   "d": "¿Cómo se trabaja con respeto cuando hay presión y jerarquía? La clase trata consentimiento, escenas íntimas, acoso, descansos, condiciones laborales y canales de denuncia. Ejemplo: un protocolo para escenas de contacto con ensayo coreografiado. Cuesta hablar a tiempo cuando hay poder desigual. Las normas laborales dependen del país. Se une a Dirección de actores, a Casting y audiciones, a Seguros, seguridad y gestión de riesgos en rodaje y escena y a la parte Ética, sostenibilidad y responsabilidad editorial.",
-   "e": "Protocolo de trabajo seguro con roles, canal de queja y medidas ante incumplimiento"
-  },
-  {
-   "t": "Proyecto: carpeta de producción de una adaptación",
-   "d": "¿Puedes dejar listo un proyecto para producirlo? Se entrega la carpeta de una adaptación a medio elegido: obra de origen con situación de derechos, nota de adaptación, guion o escaleta, plan de producción, presupuesto con supuestos, plan de financiamiento, plan de riesgos y accesibilidad. Criterio de aceptación: cada documento es coherente con los demás y las cifras indican su fuente o supuesto. Integra Presupuestos audiovisuales y escénicos, Contratos de actores, directores y equipo técnico y Festivales, mercados y distribución audiovisual.",
-   "e": "Carpeta de producción completa con plan, presupuesto, riesgos y derechos"
+   "t": "Proyecto: guion de un cortometraje con carpeta de desarrollo",
+   "d": "¿Puedes llevar un guion de la idea a un paquete listo para presentar? Se entrega un cortometraje de hasta quince páginas con formato correcto, más carpeta: logline, sinopsis, tratamiento, desglose de personajes y locaciones, nota de intención y registro. Criterio de aceptación: el guion es filmable, cabe en el presupuesto declarado, tiene cambio claro y las notas de una lectura externa están respondidas. Reúne Formato de guion cinematográfico, Guion de cortometraje, Registro y protección del guion y Pitch, logline y dossier de guion.",
+   "e": "Guion de corto más carpeta de desarrollo y respuesta a notas de lectura"
   }
  ]
 }

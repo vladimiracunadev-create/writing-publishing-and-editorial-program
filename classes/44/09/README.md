@@ -1,395 +1,353 @@
 <div align="center">
 
-# 📗 Clase 44.09 — Libro a podcast y ficción sonora
+# 📗 Clase 44.09 — Feminismo y estudios de género
 
-**Bloque 44 · Adaptación, transmedia y narrativa multiformato · clase 9 de 20**
+**Bloque 44 · Crítica y teoría literaria · clase 9 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 44.08](../../44/08/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.10 →](../../44/10/README.md)**
+**[← Clase 44.08](../../44/08/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.10 →](../../44/10/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
+**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
 
 ## Antes de empezar
 
-En el cómic el lector veía la página entera y avanzaba a su ritmo. En el sonido no hay página ni imagen: la historia pasa una sola vez, en orden, y muchas veces mientras quien escucha camina, cocina o viaja. Traes de clases anteriores la lectura en voz alta y la prosodia, los principios del audiolibro y la adaptación al oído, y la noción de guion. No necesitas equipo de grabación: un teléfono basta para probar.
+En Crítica marxista y sociología de la literatura preguntaste quién trabaja, quién paga y qué se da por supuesto. Al final quedó dicho que Rosaura no era solo pobre: era una mujer pobre. Esta clase examina esa diferencia. Traes de Narratología las categorías de voz y focalización, que aquí se vuelven preguntas sobre quién puede contar y quién es mirado.
 
-El caso conductor es *El cuaderno de las mareas*, novela inventada en la que Nora, de vuelta en Puerto Cal para vender la casa de su madre, halla indicios de que su tío Teo ocultó la verdad sobre el naufragio donde murió Dani, hermano de Bruno. Es una historia de silencios y de papel, y hoy veremos qué hace con ellos el oído.
+El caso conductor es este. Natalia Arrieta, personaje inventado, coordina una colección que va a reeditar un relato ficticio de hacia 1920, *El cuaderno de la señorita Alcalde*, y quiere encargar un prólogo. El borrador que ha recibido dice que la obra es «un alegato feminista adelantado a su tiempo». Otro lector del equipo opina que es «la típica historia sumisa de la época». Ninguno ha mostrado una sola frase del texto.
 
-Vas a producir `guion-sonoro.md`: el guion de un episodio con diálogos, efectos y música indicados.
+Este es el pasaje que discuten, escrito para la clase:
+
+> El doctor Barros explicó durante la sobremesa que la imaginación femenina era de vuelo corto, como el de las gallinas, y que por eso convenía a las señoritas la acuarela y no la química. Todos rieron. La señorita Alcalde rió también, un poco tarde. Luego subió, abrió el cuaderno, anotó la frase del doctor con la fecha y, debajo, el peso exacto del precipitado de aquella mañana: tres gramos y doscientos miligramos. No escribió nada más. Cerró con llave.
+
+Vas a producir `lectura-genero.md`: la lectura de un texto con atención al género, con representación, voz, silencios y una pregunta abierta.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué aporta el sonido y qué pierde frente a la imagen y la página.
-2. Elegir entre narración, dramatización y formato de grabación.
-3. Diseñar un lugar con pocos sonidos reconocibles.
-4. Mantener la orientación del oyente entre voces, espacios y tiempos.
-5. Escribir un guion sonoro que un equipo pueda grabar.
-6. Prever accesibilidad y derechos en una producción de audio.
+1. Distinguir sexo, género e identidad de género tal como se usan en los estudios literarios, sabiendo que las definiciones se discuten.
+2. Analizar en un texto representación, voz, mirada y silencios.
+3. Explicar la diferencia entre estudiar imágenes de las mujeres y recuperar la escritura de mujeres.
+4. Reconocer varias corrientes feministas y de estudios de género sin tratarlas como una sola.
+5. Evitar el anacronismo y también la excusa automática de la época.
+6. Formular una pregunta abierta que el texto plantee y no resuelva.
 
 ## Por qué importa
 
-El audio tiene una cercanía especial: la voz llega sin intermediarios visibles y el oyente construye el mundo en su cabeza. Eso permite intimidad y economía, y por eso muchas historias interiores funcionan en sonido. A la vez exige mucho al guion, porque lo que no se oye no existe. El error más común de quien adapta es leer la novela en voz alta con música de fondo y llamarlo ficción sonora. No lo es: es una lectura musicalizada, que puede ser válida como audiolibro pero no aprovecha lo que el medio permite.
+El género organiza expectativas sobre quién puede desear, saber, mandar, cuidar o narrar. La literatura reproduce esas expectativas, las discute y a veces inventa otras. Una lectura que no las mira puede pasar por alto lo que mueve una obra. En el pasaje, sin atención al género, la escena es una sobremesa con un invitado pedante; con ella, es el choque entre una frase sobre lo que una mujer puede pensar y una medida tomada por una mujer esa misma mañana.
+
+En el sector editorial las consecuencias son directas: qué se reedita, cómo se prologa, qué cubierta recibe una autora, en qué estante la pone una librería, a quién se invita a un jurado. Son decisiones que pueden tomarse mirando o sin mirar.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Voz | Primer plano del relato | Lleva la información y la emoción |
-| Ambiente | Sitúa el lugar | Sustituye el decorado |
-| Efectos | Hacen visible una acción | Muestran sin describir |
-| Música | Marca tono y transición | Puede manipular si abunda |
-| Silencio | Deja espacio a lo no dicho | Es la herramienta más fuerte |
+| Representación | Qué acciones y deseos se atribuyen a cada género | Muestra modelos y estereotipos |
+| Voz | Quién habla y con qué autoridad | Determina qué versión pesa |
+| Mirada | Quién percibe y quién es percibido | Convierte a alguien en sujeto u objeto |
+| Silencio | Lo que no puede o no quiere decirse | A veces es resistencia, a veces exclusión |
+| Autoría | Condiciones para escribir y publicar | Explica ausencias en los catálogos |
+| Canon | Selección y transmisión | Decide qué se puede leer hoy |
 
 ## La idea, paso a paso
 
-### Contar sin imagen
+### Qué estudian estos enfoques
 
-Cuando no hay imagen, el oyente completa. Un sonido de cubiertos y una silla que arrastra bastan para que imagine una cocina. Eso es una ventaja: la imaginación es barata y personal. Pero es ambiguo: el mismo ruido puede ser una puerta o un cajón. La solución es que un sonido llegue acompañado de contexto, una palabra o una reacción, la primera vez, y que después pueda actuar solo.
+La **crítica feminista** es un conjunto de enfoques que leen la literatura atendiendo a la desigualdad entre los sexos y sus representaciones, y que suelen unir el análisis a una voluntad de cambio. Los **estudios de género** amplían el foco a la construcción social de las diferencias, incluidas las masculinidades y las identidades que no encajan en un par. La **teoría queer**, desarrollada desde los años noventa, cuestiona las categorías mismas de identidad sexual y las normas que las estabilizan.
 
-El tiempo es lineal. El oyente no puede volver atrás con facilidad, de modo que un dato importante debe decirse con claridad y, a veces, volver de forma discreta. La repetición que en un libro sobra, en audio orienta.
+Una distinción muy usada separa **sexo**, referido a características biológicas, de **género**, referido a roles, expectativas e identidades socialmente construidos. **Identidad de género** designa la vivencia personal del propio género. Estas definiciones y sus relaciones son objeto de debate intenso, académico y político. Para leer no necesitas resolverlo. Sí necesitas decir en qué sentido usas cada palabra y no atribuir a un texto antiguo categorías que no conocía sin advertir que son tuyas.
 
-### Tres formatos
+### No hay un solo feminismo
 
-La **narración con efectos**: una voz cuenta, el sonido acompaña. Es la más cercana al audiolibro y conserva la voz de la novela. La **dramatización**: los personajes actúan la escena; la voz narrativa aparece poco o nada. La **grabación hallada**: la historia se presenta como registros, mensajes de voz, cintas. Permite omitir y dejar huecos con verosimilitud. Cada uno pide decisiones distintas y puede combinarse.
+Se habla a veces de «olas» para ordenar la historia de los movimientos: las campañas por derechos civiles y políticos del siglo XIX y comienzos del XX, la movilización de los años sesenta y setenta, y etapas posteriores. La metáfora es útil como orientación y engañosa como mapa, porque oculta continuidades y lo ocurrido fuera de unos pocos países.
 
-![Comparación entre narración con efectos, dramatización y ficción en episodios](../../../assets/diagramas/clases/44-09-2.svg)
+En crítica literaria conviven posturas que discrepan. Unas subrayan la igualdad y denuncian que se atribuyan a las mujeres rasgos esenciales. Otras, ligadas al llamado feminismo de la diferencia, exploran una experiencia o una escritura específicas. Los feminismos materialistas unen género y trabajo. Las críticas de feministas negras, latinoamericanas, indígenas y de otros contextos señalaron que hablar de «la mujer» solía significar una mujer de cierta clase, color y lugar.
 
-La comparación ordena las tres opciones según quién conduce el relato. La conclusión es que la elección del formato fija qué se puede saber y cómo. Deja de valer en obras experimentales donde la frontera entre formatos es parte del juego.
+De esa crítica procede la noción de **interseccionalidad**, nombrada por la jurista Kimberlé Crenshaw a finales de los años ochenta: las posiciones de género, raza, clase y otras no se suman como capas independientes, se cruzan y producen situaciones propias. Para leer, significa que la señorita Alcalde, que cierra un cuaderno en una habitación propia, no representa a la criada que sirvió aquella sobremesa.
 
-Para la novela del caso, la grabación hallada tiene un atractivo: la madre anota mareas, pero podría haber grabado. Sin embargo, introducir cintas cambia la novela. Una alternativa fiel: Nora, como narradora interna que habla bajo mientras empaqueta, y la voz de la madre leyendo sus propias anotaciones con un sonido distinto, más pequeño, como un recuerdo.
+### Las primeras preguntas: imágenes y modelos
 
-### El lugar en tres sonidos
+Una tarea temprana de la crítica feminista fue examinar cómo aparecen las mujeres en obras escritas mayoritariamente por hombres. Se señalaron figuras recurrentes, como el ángel del hogar, la seductora fatal, la solterona ridícula o la loca encerrada. Kate Millett, en *Política sexual* (1970), leyó novelas muy celebradas mostrando las relaciones de dominio que sus escenas daban por naturales. Sandra Gilbert y Susan Gubar, en *La loca del desván* (1979), estudiaron cómo escritoras del siglo XIX negociaron con esas imágenes.
 
-Para construir un espacio, escoge pocos sonidos que se puedan identificar y que se repitan. La cocina de Ilse: el hervor de una olla, el reloj, el goteo del grifo. El muelle: el golpeteo de cabos contra los mástiles, una gaviota lejana, agua contra piedra. La casa vacía: eco y pasos. No apiles diez sonidos; el oído se satura y no distingue ninguno.
+Reconocer un estereotipo es solo el inicio. Un texto puede presentarlo para confirmarlo, para ridiculizarlo o para que se rompa. El doctor Barros dice una frase estereotípica. El texto no la dice: la hace decir a un personaje y coloca al lado un dato que la desmiente. Confundir lo que un personaje sostiene con lo que la obra propone es el mismo error que viste en Narratología.
 
-Cada lugar recurrente puede tener una **firma sonora**: el mismo sonido que aparece al entrar. El oyente aprende en dos episodios que el goteo es la cocina.
+Una pregunta práctica para la representación, sin convertirla en puntuación: ¿qué decide cada personaje?, ¿qué desea que no sea otro personaje?, ¿de qué habla cuando habla con alguien de su mismo sexo?, ¿qué le ocurre si se aparta de lo esperado? Algunas pruebas popularizadas en la crítica de cine y cómic, como la asociada a la historietista Alison Bechdel, sirven para notar ausencias en un conjunto de obras; no miden la calidad ni el feminismo de una obra concreta.
 
-![Capas de sonido de una escena de ficción: voz, acciones, ambiente y música, con el silencio alrededor](../../../assets/diagramas/clases/44-09-1.svg)
+### Un mapa de preguntas antes de elegir
 
-Las capas muestran cómo se superponen los sonidos sin taparse. Lo que se ve es que la voz va delante y el resto retrocede. La conclusión es que si un efecto compite con una frase importante, baja o se mueve. Deja de valer en pasajes donde el ruido debe ganar a la voz a propósito, como cuando el temporal ahoga una confesión.
+Antes de entrar en cada asunto conviene ver el conjunto. Las preguntas sobre género en literatura se pueden ordenar según lo que miran: dentro del texto, sus personajes y sus voces; fuera de él, las condiciones de quien escribió y el destino de la obra.
 
-### Voces y orientación
+![Cuatro cuadrantes que ordenan las preguntas de género sobre representación, voz y mirada, autoría y publicación, y canon y recepción](../../../assets/diagramas/clases/44-09-1.svg)
 
-Sin caras, el oyente distingue por el timbre, el ritmo, el vocabulario y la posición en el espacio sonoro. Con muchos personajes, la confusión es el riesgo mayor. Decide cuántas voces hablan en cada escena, da a cada una una firma verbal y haz que se nombren cuando importa. Teo dice «ya veremos»; Bruno habla en medidas; Nora contesta con dos palabras. El oyente las reconoce antes de que digan su nombre.
+La matriz muestra cuatro entradas que se alimentan entre sí. Sostiene que una lectura de género no se agota en contar personajes: la representación puede ser rica y la autora haber sido borrada del catálogo, o al revés. La figura deja de valer si se toma como lista de casillas que hay que rellenar en cada trabajo. Un ensayo serio suele elegir una o dos y decir cuáles deja fuera. Para el pasaje de la señorita Alcalde, las dos primeras se responden con el texto; las dos últimas piden documentos.
 
-Evita que dos voces parecidas compartan la mayor parte de una escena, y evita introducir más de dos personajes nuevos en un tramo corto.
+### Voz y autoridad
 
-![Pasos para que un oyente no se pierda: nombrar, distinguir voces, fijar el lugar, repetir discretamente y probar sin guion](../../../assets/diagramas/clases/44-09-3.svg)
+¿Quién cuenta? En el pasaje hay un narrador externo, focalizado en la sobremesa y luego en los actos de la protagonista, sin acceso declarado a sus pensamientos. El doctor «explicó durante la sobremesa»: tiene tiempo, público y risa. Ella no pronuncia palabra. Su respuesta es escrita, fechada y bajo llave.
 
-El recorrido resume las ayudas a la orientación. La conclusión es que situar pronto y probar a ciegas detectan casi todo. No sustituye la interpretación de los actores, que puede distinguir lo que el guion no distingue, pero el guion no debe depender de ello.
+La voz no se mide solo en líneas de diálogo. Hay autoridad en quién puede generalizar («la imaginación femenina era») y en quién solo anota un caso («tres gramos»). El contraste es formal y muy elocuente: la afirmación universal frente al dato exacto. Puedes describirlo sin ninguna teoría y entenderlo mejor con ella.
 
-### El silencio
+Muchas obras entregan la narración a una voz femenina, lo que no garantiza nada: una narradora puede repetir sin distancia el juicio del doctor. Y un autor varón puede construir una voz femenina compleja. La pregunta es qué permite el texto saber a esa voz y qué autoridad le concede.
 
-El silencio en sonido es arriesgado y potente. Un silencio de dos segundos tras «Tu madre llegó empapada» pesa más que cualquier música. Si dura demasiado, el oyente cree que se cortó el archivo. Se resuelve manteniendo debajo un sonido mínimo, como el reloj, para que el silencio sea de voces y no del mundo.
+### La mirada
 
-### La música
+La teórica del cine Laura Mulvey propuso en 1975 la noción de **mirada masculina** para describir cómo cierto cine organizaba la imagen de las mujeres como objeto de la contemplación de un espectador y de unos protagonistas masculinos. El concepto pasó a otros medios, con el riesgo de usarse sin las condiciones que lo hacían preciso.
 
-La música hace dos cosas: transita y colorea. Úsala en transiciones y en momentos donde el tono lo pida, con la conciencia de que impone una emoción. Una melodía que subraya cada recuerdo anula la contención de Nora. Una sola frase musical breve asociada a la madre, que vuelve transformada en el final, puede bastar.
+En narrativa puedes preguntar: cuando aparece un personaje, ¿se describe su cuerpo o sus actos?, ¿a través de los ojos de quién?, ¿con qué detalle en comparación con otros? En nuestro pasaje no sabemos cómo es físicamente la señorita Alcalde. Sabemos que rió tarde y que pesó un precipitado. La omisión la sitúa como alguien que hace, no como alguien que se contempla.
 
-Los derechos de la música son independientes de los de la historia: usar canciones ajenas requiere permisos. No las incorpores sin saber si puedes.
+### El silencio tiene varias lecturas
 
-### Narrar lo que no se puede oír
+«No escribió nada más». La frase puede leerse de muchas formas: resignación, porque no hay réplica posible; resistencia, porque el peso anotado es la réplica; prudencia, porque escribir más sería peligroso si alguien leyera; o simple método de quien lleva un diario de laboratorio.
 
-Algunas cosas no suenan: un gesto, un color, una palabra escrita. Hay tres salidas: que un personaje lo diga con motivo («¿Por qué has tapado el cuaderno?»), que la narradora lo cuente, o que un sonido lo sugiera, como papel deslizándose bajo tela. Evita que los personajes se describan a sí mismos en voz alta sin razón («Me levanto y abro la puerta»), el defecto más reconocible de la ficción sonora mal escrita.
+No elijas por preferencia. Busca en el texto qué inclina. La llave indica que el cuaderno debe protegerse. La fecha junto a la frase del doctor indica que la frase se registra como un hecho, casi como una observación experimental. La risa tardía indica que la adhesión pública es un acto con esfuerzo. Con eso se sostiene mejor la lectura de una resistencia privada que la de una sumisión, sin que alcance para hablar de alegato: no hay reclamación, proyecto colectivo ni discurso.
 
-### El cuaderno en audio
+![Secuencia de cinco pasos: inventariar acciones y palabras, mirar quién focaliza, buscar silencios, contextualizar sin anacronismo y dejar una pregunta abierta](../../../assets/diagramas/clases/44-09-2.svg)
 
-Las anotaciones de la madre pueden ser una voz. Distíngela con una cualidad constante, más seca, sin eco, con el roce de un lápiz. Lee cifras y fechas. Cuando aparece «Teo sale», cambia solo la respiración. Nora puede interrumpirla. La voz de la madre nunca conversa: es registro. Si de pronto contesta a Nora, se rompe la regla y el oyente entiende que entra en la imaginación de ella; que sea una vez y en el momento elegido.
+El recorrido termina en una pregunta y no en un veredicto. La figura sostiene que la contextualización llega después de mirar el texto, para que el contexto no dicte lo que se ve. Deja de valer como orden rígido cuando el texto es incomprensible sin un dato previo, por ejemplo si no sabes qué le estaba permitido estudiar a una joven en ese lugar. Entonces el dato va antes, con su fuente.
 
-### Formato y escritura del guion sonoro
+### El cuerpo, la escritura y la experiencia
 
-No hay un formato único. Lo común es separar con claridad nombres de personajes, texto, indicaciones de interpretación breves y entradas de sonido y música con su duración aproximada o su relación con las voces. Numera las escenas y las pistas para que la mezcla sea posible. Ejemplo ficticio:
+En los años setenta, autoras francesas como Hélène Cixous y Luce Irigaray exploraron la relación entre lenguaje, cuerpo y diferencia. Cixous usó la expresión **escritura femenina** para una forma de escribir que desbordara las jerarquías heredadas, y en sus manifiestos invitó a las mujeres a escribir desde sí. No la definió como algo que solo pudieran practicar las mujeres por naturaleza, aunque la expresión se ha leído a menudo así.
 
-> ESCENA 2. COCINA DE ILSE. FIRMA: GOTEO.
->
-> SFX: cinta de embalar, dos tirones.
->
-> NORA (cerca, baja): La grande va a la caja.
->
-> TEO (lejos, pela patatas): La grande, para mí.
->
-> SFX: el cuchillo se detiene. Cesa el goteo un instante.
+La propuesta fue fértil para pensar el ritmo, la fragmentación o la ruptura de la sintaxis como gestos con sentido político. Se le objetó el riesgo de **esencialismo**: atribuir a un sexo una manera fija de sentir o escribir, que es justamente la clase de frase que pronuncia el doctor Barros con signo invertido.
 
-### Duración y episodios
+En el taller, la consecuencia práctica es desconfiar de los juicios como «prosa femenina» aplicados a la delicadeza, los interiores o las emociones. No describen ningún rasgo comprobable y arrastran una expectativa sobre qué debe escribir una autora. Si un texto es elíptico, dilo así. Si trata de la casa, dilo así. Y observa si usarías la misma palabra para un texto idéntico firmado por un varón.
 
-La duración de un episodio varía con el formato y la plataforma. Para planificar, mide leyendo en voz alta, incluyendo los sonidos y las pausas; no calcules solo por palabras. Los episodios necesitan su propio inicio que sitúe, aunque el anterior se oyera hace semanas.
+### Los espacios y las cosas
 
-### Accesibilidad
+Una lectura de género gana precisión cuando mira dónde ocurre cada cosa. En el pasaje hay dos espacios: la sobremesa, abierta a todos, donde se habla y se ríe, y el piso de arriba, con un cuaderno y una llave, donde se escribe. La frase del doctor se pronuncia en el primero; la medida se conserva en el segundo. Entre ambos hay una escalera que el texto resume con un solo verbo, «subió».
 
-El audio excluye a quien no oye. Ofrece una transcripción fiel que indique quién habla y qué sonidos significan algo. La norma técnica de accesibilidad web incluye alternativas para contenido solo de audio pregrabado. Publicar transcripción también ayuda a la búsqueda y a quien aprende el idioma.
+También conviene seguir los objetos y quién los maneja. La llave decide quién puede leer. El precipitado exige una balanza y reactivos, de modo que alguien le ha permitido o ella se ha procurado un lugar para hacer química aquella mañana. El pasaje no explica cómo, y esa es una pregunta excelente: la frase sobre la acuarela da por hecho que las señoritas no hacen química el mismo día en que una la ha hecho.
 
-### La voz narradora como personaje
+El análisis de espacios y objetos tiene una virtud pedagógica: obliga a apoyarse en cosas que están en la página. Su límite es el automatismo de asignar lo doméstico a opresión y lo exterior a libertad. Una cocina puede ser lugar de mando y una calle lugar de peligro. El valor de cada espacio lo fija el texto.
 
-Cuando conservas la primera persona, la narradora es un personaje con su propia situación de habla. ¿A quién le habla Nora? Puede hablarse a sí misma, dirigirse a la madre o contar después, desde un futuro que el oyente desconoce. Cada opción cambia la tensión. Si habla después, el público sabe que sobrevivió y que decidió algo; si habla en el momento, todo está abierto. Fija la regla y no la cambies sin motivo, porque una voz que de pronto sabe el futuro desconcierta.
+### Recuperar la escritura de mujeres
 
-La cercanía del micrófono también narra. Una voz pegada al oído se oye como pensamiento; una a cierta distancia, con la habitación alrededor, como habla. Cambiar entre ambas sin avisar puede expresar el paso de lo que Nora piensa a lo que dice, y no requiere ninguna etiqueta. Anota en el guion la distancia de cada línea.
+La segunda gran tarea no mira cómo se representa a las mujeres, sino qué escribieron. Elaine Showalter propuso el término **ginocrítica** para el estudio de las mujeres como escritoras: sus temas, géneros, tradiciones y condiciones. Ese trabajo ha devuelto a la circulación obras que habían desaparecido de catálogos y programas.
 
-### El oyente y la memoria
+Virginia Woolf, en *Un cuarto propio* (1929), formuló la cuestión material con una imagen que sigue funcionando: para escribir ficción una mujer necesitaba dinero y un cuarto propio. E imaginó una hermana de Shakespeare con su mismo talento y ninguna de sus oportunidades. La pregunta vale para cualquier grupo al que se le niegan tiempo, formación o acceso.
 
-Quien escucha retiene menos nombres y cifras que quien lee. Las anotaciones de mareas con horas y alturas pueden ser largas listas en el libro y deben ser breves en audio: dos cifras bastan para transmitir la sensación de registro. La fecha del naufragio, que sí importa, se dice varias veces en contextos distintos: una vez en el margen, otra cuando Teo evita el mes y una tercera en la placa. La repetición no resulta pesada porque cambia quién la pronuncia y con qué intención.
+Los obstáculos han variado mucho según época y lugar: acceso desigual a la educación, restricciones legales sobre bienes y contratos, falta de tiempo por las tareas de cuidado, dobles varas en la crítica. Algunas autoras firmaron con nombres masculinos, como Cecilia Böhl de Faber, que publicó como Fernán Caballero, o Mary Ann Evans, conocida como George Eliot. Las razones de un seudónimo pueden ser varias, y conviene documentarlas en cada caso en lugar de suponer una.
 
-Los datos complejos, como la relación entre Ilse, Teo y Amparo, se plantan con una conversación que los necesita, no con un resumen. Si el oyente no capta quién es Amparo, pon en la primera escena a alguien que la llame «la del faro» y luego por su nombre.
+En el ámbito hispánico hay ejemplos elocuentes de autoridad disputada. Sor Juana Inés de la Cruz defendió en el siglo XVII, en su *Respuesta a sor Filotea de la Cruz*, el derecho de una mujer al estudio. Leerla muestra que discrepar de las ideas dominantes no es un invento reciente.
 
-### El episodio: apertura, desarrollo y cierre
+### Canon y catálogos
 
-Cada episodio necesita situar, avanzar y dejar algo pendiente. La apertura puede ser un sonido que reconozca el oyente habitual seguido de una frase que informe al nuevo. El desarrollo alterna escenas activas y quietas para que no haya cuatro minutos seguidos de explicación. El cierre funciona mejor cuando cambia algo: una llamada que no esperábamos, una frase de Teo que contradice otra, el sonido del motor cuando se suponía que el barco no salía. Si el episodio termina igual que empezó, el oyente no tiene razón para volver.
+Que una obra esté disponible depende de una cadena: se publicó, se conservó, se reseñó, se reeditó, se tradujo, se enseñó. En cada eslabón hay personas e instituciones con criterios. Cuando las obras de un grupo faltan, la explicación puede estar en cualquiera de ellos.
 
-Haz una escaleta de episodio con minuto aproximado, escena, voces y sonidos principales. Te permitirá detectar que hay cinco escenas seguidas en interior o que Bruno desaparece a mitad de la temporada.
+No toda obra recuperada es una obra maestra, ni necesita serlo para merecer estudio. Una novela convencional escrita por una mujer puede ser muy valiosa como documento y modesta como logro, y ambas cosas pueden decirse sin menosprecio. La discusión sobre criterios de valor continúa en Intertextualidad y teoría del canon.
 
-### Mezcla pensada desde el guion
+### Masculinidades y disidencias
 
-No mezclarás tú, pero el guion puede facilitarlo. Separa en la partitura lo que debe sonar delante y lo que queda detrás. Indica si un sonido entra antes de la voz o sobre ella. Evita pedir sonidos que no se distinguen entre sí, como lluvia y fritura, sin contexto: ambos son ruido continuo. Si el guion dice «lluvia», añade un canalón o un paraguas para que se reconozca. Prueba con auriculares y con un altavoz pequeño, porque muchos oyentes escuchan en el segundo y allí se pierden las sutilezas.
+El género no es un atributo solo de las mujeres. Leer las masculinidades es preguntar qué se exige a los varones de un relato: valor, silencio, sustento, dominio del cuerpo. El doctor Barros necesita que le rían. Es un detalle de masculinidad que se sostiene en público.
 
-### Grabaciones reales y privacidad
+Judith Butler, en *El género en disputa* (1990), propuso que el género es **performativo**: no la expresión de una esencia anterior, sino algo que se constituye mediante actos repetidos conforme a normas. No significa que sea un disfraz que se elige cada mañana. La idea permite leer la risa tardía como un acto de género que se ejecuta con un pequeño desajuste. Eve Kosofsky Sedgwick, por su parte, mostró cómo los vínculos entre varones y los secretos sobre la sexualidad estructuran muchos relatos.
 
-Si usas sonido grabado en lugares reales, con voces de personas, necesitas pensar en su consentimiento y en su privacidad. Una conversación ajena captada en el muelle no es un ambiente inocente. Graba tú el ambiente sin voces reconocibles, o usa material con licencia que lo permita, y guarda constancia de dónde proviene cada archivo, con su licencia. Esa hoja de fuentes de sonido te ahorrará problemas cuando quieras publicar.
+Al leer disidencias sexuales o de género en textos antiguos, extrema el cuidado con los nombres: las categorías con que hoy se identifica una persona pueden no corresponder a cómo se vivía o nombraba entonces. Puedes decir que un texto permite una lectura y explicar desde dónde. Afirmar la orientación o identidad de un autor real exige pruebas y respeto.
 
-### Cuando la novela pide silencio largo
+### Autoras vivas, lectoras actuales
 
-Hay pasajes en la prosa cuyo valor es la lentitud: veinte líneas de Nora recorriendo la casa. En audio, veinte líneas de narración pueden ser un minuto y medio de monólogo. Antes de cortarlas, prueba a sustituir parte por sonido: cada habitación con su eco, un cajón, una puerta, la radio de la madre que alguien nunca apagó. El recorrido se vuelve una escena, y la narradora solo dice lo que el sonido no puede, como el recuerdo de quién dormía en el cuarto del fondo.
+Cuando la obra es reciente, la lectura de género toca a personas que pueden leerte. Dos hábitos ayudan. El primero es no exigir a un texto de ficción que sea un programa: un relato puede mostrar a una mujer que obedece, que miente o que daña, sin proponerlo como modelo. El segundo es no reducir a una autora a su condición: preguntarle solo por ser mujer, o reseñar su novela como «literatura de mujeres» mientras la de un colega es literatura a secas, repite la asimetría que se quiere examinar.
 
-### Ejemplo de orientación fallida
+Lo mismo vale al organizar colecciones y mesas. Reunir autoras para hacerlas visibles puede ser útil; encerrarlas siempre en esa mesa puede no serlo. No hay una regla universal. Hay una pregunta que se puede hacer a quien está implicado.
 
-Primera maqueta del episodio: Teo, Bruno y el funcionario de la lonja hablan sobre la placa. El oyente de prueba no supo quién proponía qué. Se corrigió con tres cambios: el funcionario habla desde lejos y con un fondo de teléfono; Bruno pronuncia cifras de la lancha; Teo interrumpe siempre con «vamos». Se eliminó además una cuarta voz innecesaria, cuyo dato pasó a Bruno. La nueva maqueta se entendió a la primera. La lección es que la claridad se diseña y se comprueba, no se supone.
+### Qué puede y qué no puede concluir una lectura así
 
-### Sonido y ética del susto
+Puede mostrar cómo un texto reparte acciones, voz y autoridad, qué da por natural y qué pone en duda. Puede, con documentos, relacionarlo con condiciones de su época. No puede, por sí sola, medir las intenciones de quien escribió, el efecto que tuvo en la sociedad ni la proporción de lectores que lo entendió de una manera. Para cada una de esas afirmaciones hacen falta otras pruebas. Escribir esa frontera en tu trabajo no lo debilita: evita que una objeción justa a una afirmación indemostrable arrastre todo lo que sí habías demostrado.
 
-El audio puede asustar o conmover con muy poco, y por eso conviene ser prudente con ruidos de accidente, gritos o sirenas, que pueden alarmar a quien escucha conduciendo o tiene experiencias difíciles. Si el episodio incluye un naufragio, avisa al comienzo y sugiere el hecho sin reconstrucción estridente. La contención de la novela ya apunta en esa dirección: un golpe sordo, agua, silencio y la voz de la madre anotando la altura. Es suficiente.
+### Ni anacronismo ni coartada
 
-### Versiones de prueba antes de grabar en serio
+![Comparación entre el anacronismo que juzga el pasado solo con criterios actuales y el relativismo de época que impide cualquier pregunta](../../../assets/diagramas/clases/44-09-3.svg)
 
-Grabar con actores cuesta. Antes, lee el guion con dos personas en una habitación y anota dónde se ríen, dónde preguntan y dónde miran el papel para saber quién habla. Esta lectura de mesa sin micrófono detecta la mayoría de los problemas. Después, la maqueta con el teléfono comprueba los sonidos. Solo entonces tiene sentido buscar actores y estudio, y saber cuántas sesiones harán falta, porque ya habrás eliminado las escenas que sobraban.
+La comparación muestra dos atajos que evitan leer. El primero sanciona una obra por no pensar como nosotros. El segundo decreta que todo se explica por la época. La conclusión que sostiene es que la historización debe añadir preguntas, no cerrarlas. No vale para decidir dónde está el punto medio en un caso concreto: eso depende de documentos. En 1920 había personas que defendían lo que el doctor negaba y personas que pensaban como él. Que la obra ponga las dos cosas en escena es un hecho del texto.
 
-### La percepción de la distancia y del espacio
+Una formulación útil es esta: «Desde una pregunta de hoy, sobre quién puede saber, el texto muestra...». Declara el lugar de quien lee sin pretender que la autora usara esos términos.
 
-El oído localiza a partir de volumen, reverberación y claridad. Una voz que suena con más eco se percibe lejos o en un espacio grande; una seca y cercana, al lado. Con estas tres variables puedes colocar personajes sin describirlos: Teo entra por la puerta y su voz crece, Bruno habla desde la calle con un filtro apagado. En una escucha estereofónica se puede situar a izquierda o derecha, pero no des por hecho que el oyente usa auriculares: muchas personas escuchan con un solo altavoz, donde esa posición se pierde. La distancia y el volumen resisten mejor que la posición.
+### La pregunta abierta
 
-La reverberación también define el lugar. Una casa vacía con muebles retirados suena distinta de la misma casa habitada, y ese cambio puede contar la mudanza sin que nadie lo diga. Si en el primer episodio la casa suena llena y en el último resuena, el oyente percibe la pérdida.
-
-### Qué dice un diálogo que no dice la prosa
-
-En la prosa, el narrador puede añadir que Teo mintió. En el audio, la mentira tiene que sonar: una pausa que llega tarde, una frase demasiado fluida, un cambio de tema tras un nombre. El guion puede indicar la intención sin dictar la entonación exacta: «(demasiado rápido)», «(ha preparado esta frase)». El actor hará el resto. Evita indicaciones de emoción genéricas, como «(triste)», que producen interpretaciones planas, y prefiere indicaciones de intención, como «(para que ella no pregunte más)».
-
-### La tensión con poco material
-
-Una historia sin persecuciones puede tener suspense sonoro. Repite un sonido asociado al peligro y hazlo aparecer antes de que Nora sepa por qué. El motor de la furgoneta de Teo, oído tres veces antes de que el oyente conozca su relevancia, se vuelve amenaza. Si luego falta en el momento en que se espera, el silencio trabaja. Este uso de la expectativa es más eficaz que aumentar el volumen y no requiere ningún efecto especial.
-
-### Créditos y colaboración en audio
-
-El episodio tiene guion, interpretación, dirección, diseño sonoro, música y mezcla. Cada oficio puede tener derechos y reconocimiento según el contrato y la ley aplicable. Anota desde el guion quién aporta qué y pide que los créditos aparezcan en la ficha del programa y en la transcripción. Cuando una persona improvisa una línea que se queda, regístralo; las improvisaciones también son aportes.
-
-### La fidelidad cuando se cambia de formato
-
-Adaptar para el oído reabre las cuatro fidelidades. Los sucesos pueden reordenarse para abrir con un sonido que enganche; el tono depende ahora de la voz de una persona concreta, que puede ser más dura o más cálida de lo que imaginó la autora; el sentido puede desplazarse si la música acentúa la culpa o el consuelo; y la experiencia cambia porque el oyente está a menudo haciendo otra cosa. Escribe qué capa priorizas antes de elegir actriz. Una voz joven y vulnerable hará de Nora una víctima; una voz seca y madura, alguien que ya ha decidido algo. No es una elección menor de reparto, es una decisión de adaptación.
-
-Comparte con quien dirija la grabación una nota de una página con el núcleo, el tono y dos ejemplos de la prosa original que orienten la interpretación. Las actrices y los actores trabajan mejor cuando saben qué se quiere conservar, y la nota evita que el silencio de un personaje se convierta en un titubeo.
-
-### Los mensajes de voz como recurso
-
-Las notas de voz y las llamadas son naturales en el audio porque el oyente ya las escucha en su vida. Una llamada de la compradora con ruido de oficina ofrece un plazo sin explicación; un mensaje que Nora no escucha y vuelve a sonar aumenta la presión. La ventaja es que incluyen a alguien sin necesidad de escena. La desventaja es la tentación de usarlas como recurso fácil para informar. Cada mensaje debe pedir una respuesta o cambiar algo; si solo entrega datos, es exposición disfrazada. Define también cómo suena un mensaje grabado, con un filtro leve y constante, para que se distinga sin anuncios del resto.
-
-### Repetición diseñada
-
-En audio la repetición es una herramienta de composición. La frase «nadie pudo preverlo» de Teo puede sonar en la cocina, en el coro de la lonja que Nora oye desde fuera y en la voz de Bruno cuando recita lo que le enseñaron de niño. Tres bocas, una misma frase, y el oyente entiende que no es de nadie: es la versión del pueblo. Cuando Nora diga otra cosa, el contraste será evidente sin explicación. La regla es que la repetición crezca o cambie; repetida igual, cansa.
-
-### Lo que el oyente completa
-
-Cada sonido deja huecos y el oyente los llena con su propia experiencia. Eso es una ventaja para las escenas de recuerdo: un roce de tela, una puerta que se cierra despacio y una respiración bastan para que alguien imagine a una madre volviendo tarde. También es un riesgo, porque dos oyentes pueden imaginar cosas distintas y ambos creer que la obra lo dijo. Si un hecho debe ser único, como que el barco salió, no lo dejes a la imaginación: que alguien lo diga o que un registro lo confirme. Reserva la ambigüedad para estados, intenciones y atmósferas.
-
-La prueba es pedir a tres personas que describan la escena tal como la vieron con los oídos. Las coincidencias muestran lo que el guion transmite; las diferencias, lo que deja abierto. Si las diferencias aparecen donde querías certeza, corrige. Si aparecen donde querías misterio, has acertado. Guarda las tres descripciones: servirán para hablar con quien dirija sobre qué conviene dejar así y qué no.
-
-### Nombres y pronunciación
-
-Los nombres propios, los lugares y los términos náuticos pueden pronunciarse de varias formas. Un guion útil incluye una hoja de pronunciación para que todas las voces digan «Puerto Cal», «lonja» o el apellido de Nora igual en todos los episodios. Si los personajes tienen acentos locales, decide con cuidado cuánto marcarlos: exagerados caricaturizan y borrados pueden quitar lugar. Consulta a personas de la zona si la adaptación representa un habla real, y no imites acentos para hacer reír a costa de una comunidad.
+Un enfoque con compromiso corre el riesgo de saber la respuesta antes de leer. La defensa más práctica es obligarse a terminar con una pregunta que el texto plantee y no resuelva, y que te interese de verdad. ¿Para quién escribe la señorita Alcalde si nadie tiene la llave? ¿El peso es la réplica o lo que habría anotado de todos modos? Una pregunta así impide cerrar el prólogo con un lema.
 
 ## Ejemplo guiado
 
-Fragmento original, inventado:
+### Caso 1: el prólogo de Natalia
 
-> «Envolví la taza azul en el periódico del domingo. Mamá la usaba cuando no quería hablar. No pensaba en eso. A las doce venía la mujer de la inmobiliaria.»
+Borrador recibido, ficticio:
 
-**Paso 1. Efecto.** Contención que se quiebra.
+> «Adelantándose a su tiempo, la autora lanza un grito feminista contra el patriarcado. La protagonista es una heroína que se rebela contra la opresión de los hombres.»
 
-**Paso 2. Qué se oye.** Papel, cerámica, respiración. El reloj marca la urgencia.
+El inventario contradice varias cosas. No hay grito: hay silencio y una llave. No hay rebelión visible: ella ríe con los demás. «Los hombres» no oprimen en bloque en el pasaje: rieron todos, también, se supone, las mujeres presentes. Y «adelantándose a su tiempo» presume que en su tiempo nadie pensaba así, cosa que el propio texto, escrito entonces, desmiente.
 
-**Paso 3. Primera versión, lectura.** La narradora lee el párrafo sobre una música de piano. Todo está; nada ocurre.
+El otro lector propone «típica historia sumisa». Contra eso está el precipitado.
 
-**Paso 4. Versión sonora.**
+Segunda versión:
 
-> SFX: reloj. Papel de periódico que se arruga. Cerámica. Papel. Cerámica.
->
-> NORA (cerca, sin emoción): Las once y diez.
->
-> SFX: papel. Pausa. Un golpe seco de taza sobre madera.
->
-> NORA: ...Las once y diez. (Se interrumpe.) Ya lo he dicho.
->
-> VOZ DE ILSE (pequeña, seca): Nueve y cuarenta. Altura dos con tres.
->
-> SFX: papel rasgado de golpe. Timbre.
->
-> NORA (voz de visita): ¡Pasa! Estaba terminando.
+> «En la sobremesa, el doctor Barros dictamina sobre lo que puede la imaginación de las mujeres y la señorita Alcalde ríe con los demás, un poco tarde. Arriba anota la frase con su fecha y, debajo, lo que ha pesado esa mañana. El relato no le da una réplica en voz alta. Coloca una generalización junto a una medida y deja que el lector las compare. El silencio puede leerse como resignación; la fecha, la cifra y la llave nos inclinan a leer un registro que se protege. Lo que el texto no dice es para quién guarda el cuaderno.»
 
-**Paso 5. Revisión.** La repetición de la hora sustituye al «no pensaba en eso»; la voz de la madre hace presente el recuerdo; el timbre corta. Se pierde la información de que la madre usaba la taza para no hablar: se recupera antes, cuando Teo diga «Tu madre cogía esa cuando no quería que le preguntaran».
+Para el resto del prólogo, Natalia pide dos cosas: datos verificados sobre el acceso de las mujeres a estudios de ciencias en el lugar y la fecha, y sobre la recepción del relato. Hasta tenerlos, esos párrafos no se escriben.
 
-**Paso 6. Prueba.** Una persona escucha sin guion y debe decir: Nora empaqueta, está nerviosa, algo la interrumpe, espera a alguien. Si no lo dice, faltan sonidos o una palabra.
+### Caso 2: la cubierta
 
-### Un segundo caso: la confesión de Amparo
+El equipo de diseño propone una cubierta con una silueta de mujer mirando por una ventana, con flores. Natalia aplica las mismas preguntas a la imagen. La silueta es contemplada, no hace nada; las flores anuncian una historia sentimental. El relato gira en torno a pesar, anotar y cerrar. Se propone una página de cuaderno con una cifra. La observación no es que las flores estén prohibidas, sino que la cubierta crea un horizonte, como viste en Hermenéutica y recepción, y que ese horizonte puede repetir justo lo que el texto discute.
 
-La escena de la cocina de Amparo es la más delicada, porque la prosa la resolvía con una charla sobre humedad y una frase dicha sin mirar. En audio no se puede mostrar que ella no mira. La primera versión usaba una narradora que decía «Amparo no me miró»; funcionaba, pero la intimidad se rompía. La versión elegida traslada el gesto al sonido: Amparo bate algo en un cuenco con ritmo constante. Cuando pronuncia la frase clave, el batido no se interrumpe, y ese «no interrumpirse» es exactamente lo que dice que no quiere darle importancia.
+### Caso 3: la criada
 
-> SFX: tenedor contra cuenco, constante.
->
-> AMPARO (de espaldas, algo lejos): Se te va a cortar esa puerta abierta. Cierra.
->
-> NORA: ¿Vino aquí mi madre el doce?
->
-> AMPARO: La humedad de esta casa me mata. (El batido sigue.) Llegó empapada. Había llamado al puerto.
->
-> SFX: el batido continúa solo, tres segundos. Se detiene. Una gota en el grifo.
->
-> NORA (muy cerca, casi sin aire): ¿Y?
->
-> AMPARO: Y la mayonesa no liga.
+Lautaro, del equipo, pregunta quién sirvió la sobremesa. En otro pasaje ficticio se menciona a Delfina, que «recogía las tazas sin que nadie levantara los codos». Delfina oyó la frase sobre las gallinas y no tiene cuaderno en la historia. La lectura que celebra la habitación cerrada de la señorita debe incluirla: el ocio y la llave de una descansan en parte sobre el trabajo de otra. No invalida la primera lectura. Le pone un límite, y da al prólogo su pregunta más incómoda.
 
-El cambio de lo «constante» a «detenido» es el equivalente sonoro del gesto de no mirar y de mirar. Se perdió la observación de Nora sobre la espera de veinte años, que se recupera en la escena siguiente con la voz de la narradora en una sola frase. La prueba a ciegas mostró que el oyente entendió que algo importante se había dicho porque el ritmo se rompió.
+### Caso 4: la misma pregunta a un verso
 
-### Planificar una temporada sonora
+Toma tres líneas propias: «Me dijeron que mirara al suelo. / Aprendí el dibujo de todas las baldosas. / Ninguno de ustedes sabe cómo es». La representación muestra una orden y una obediencia. La voz, sin embargo, está en primera persona y se dirige al final a un «ustedes». El saber acumulado en la obediencia, el dibujo de las baldosas, se convierte en algo que los otros no tienen.
 
-Si la adaptación tendrá varios episodios, necesitas la misma estructura que en una serie: premisa, arco y conflicto por entrega. La diferencia es que aquí los recuerdos sonoros son la memoria de la temporada. El goteo de la cocina, la frase de Teo, la señal del barco se convierten en señas que el oyente reconoce y que puedes usar para recapitular sin un resumen hablado. Define en una página qué sonidos son marcas de la serie, cuáles de episodio y cuáles no volverán. Esa página evita que alguien cambie el sonido de la nevera en el cuarto episodio y rompa un sistema que el público ya aprendió.
+Ninguna palabra marca el género de quien habla. Muchos lectores lo supondrán femenino por la orden de bajar la vista. Esa suposición es un dato interesante sobre las expectativas, y no un dato sobre el poema. Una lectura honesta puede decir: si se lee como la voz de una niña, la orden remite a una disciplina de la mirada; el texto no lo fija, y leído como la voz de un sirviente, de un preso o de un alumno, la estructura se mantiene. La indeterminación impide atribuir al poema una denuncia concreta y permite discutir por qué completamos el género como lo completamos.
 
 ## Práctica
 
-**Materiales.** Una escena propia o de dominio público, un teléfono para grabar, dos o tres voces si es posible, `guion-sonoro.md`.
+### Taller: representación, voz, silencios, pregunta
 
-**Tiempo.** Tres horas.
+**Materiales.** Un relato breve o un capítulo, en dominio público o propio para poder marcarlo. Tabla de cuatro columnas. Una fuente sobre el contexto si la obra no es actual.
 
-1. (20 min) Define formato, personajes y firma sonora de cada lugar.
-2. (60 min) Escribe el guion del episodio, con entradas de sonido y música.
-3. (20 min) Lee en voz alta y cronometra.
-4. (40 min) Graba una maqueta con lo que tengas.
-5. (20 min) Haz la prueba a ciegas y corrige.
-6. (20 min) Escribe la transcripción accesible de la escena.
+**Tiempo.** Unas dos horas.
 
-**Entregable.** `guion-sonoro.md`, con guion, transcripción y nota de la prueba.
+1. **Inventario (25 min).** Por personaje: acciones propias, decisiones, líneas de diálogo, temas de los que habla.
+2. **Voz y mirada (20 min).** Quién focaliza; qué cuerpos se describen y con qué extensión.
+3. **Silencios (15 min).** Tres momentos donde alguien podría hablar y no lo hace.
+4. **Cruce (15 min).** Qué más pesa además del género: clase, edad, origen, color de piel, salud. Solo lo que el texto muestre.
+5. **Contexto (20 min).** Un dato documentado y uno que solo supones, separados.
+6. **Redacción (25 min).** Entre 500 y 700 palabras con una pregunta abierta al final.
 
-### Hoja de sonidos
+**Entregables.** `lectura-genero.md` e `inventario-genero.md`.
 
-Antes de terminar, prepara una tabla con cada sonido del episodio: nombre, función, dónde aparece, origen y licencia. Si un sonido no tiene función escrita, quítalo. Si no tiene origen claro, sustitúyelo por uno que puedas grabar. La hoja permite a quien mezcle trabajar sin preguntarte todo y a quien publique saber qué puede usar. Añade al final una línea con los sonidos que se repiten en más de dos escenas, para revisar que mantengan el mismo sentido cada vez que aparecen.
+### Cuidado en el trabajo en grupo
 
-### Escucha analítica
-
-Escucha cinco minutos de una ficción sonora que conozcas y anota, segundo a segundo, qué entra y qué sale: voces, ambientes, efectos y música. No la evalúes todavía. Al terminar, subraya los sonidos que te dijeron algo que las palabras no decían y los que solo ilustraban. Compara con tu guion: ¿qué proporción tienes de unos y otros? Si la mayoría ilustra, revisa la escena donde más hay.
-
-### Comparar dos firmas
-
-Diseña dos firmas sonoras para un mismo lugar y grábalas. Reproduce cada una a una persona y pregunta dónde cree estar y qué espera que pase. Conserva la que sitúe sin ayuda y anota la razón de la elección junto a la otra, por si más tarde conviene usarla para un estado distinto del mismo lugar, como la casa de noche o la casa ya vacía.
+Estos temas tocan experiencias personales. Acordad que se discute el texto, que nadie tiene que contar su vida y que quien discrepa de una lectura responde con pasajes.
 
 ## Ejercicios
 
-**1. Tres sonidos.** Describe un lugar con solo tres sonidos. *Criterio:* un oyente lo identifica. *Pista:* elige uno continuo y dos puntuales.
+### 1. Quién decide
 
-**2. Voces.** Escribe un diálogo de tres personas sin acotaciones de nombre. *Criterio:* se distinguen por el habla. *Solución comentada:* cada una con su muletilla, ritmo y vocabulario.
+En un cuento conocido, lista las decisiones que cambian la acción y quién las toma.
 
-**3. Sin decirlo.** Muestra que alguien esconde algo solo con sonido y una frase. *Criterio:* un oyente lo deduce.
+**Criterio de aceptación:** al menos cuatro decisiones localizadas y una observación. **Pista:** incluye las decisiones de no hacer algo.
 
-**4. Silencio.** Coloca una pausa en tu escena y justifica su duración. *Criterio:* tiene algo debajo.
+### 2. Cambiar la mirada
 
-**5. Transcripción.** Transcribe tu maqueta de modo que se entienda sin oírla. *Criterio:* identifica voces y sonidos significativos.
+Reescribe una descripción propia de cien palabras de un personaje, sustituyendo rasgos contemplados por actos.
 
-### Escuchar en condiciones reales
+**Criterio:** antes y después, y explicas qué gana y qué pierde cada versión. **Solución comentada:** la versión de actos suele informar más del carácter y menos de la presencia física; ninguna es siempre preferible.
 
-Prueba tu maqueta donde escuchará tu público: caminando, en un autobús o mientras cocinas. Anota en qué momento dejaste de seguirla. Esos puntos revelan frases demasiado largas, voces demasiado parecidas o sonidos que tapan. Corregirlos cambia más la calidad que añadir efectos nuevos. Repite la prueba con los auriculares de otra persona y compara notas.
+### 3. Tres silencios
 
-### Lista final antes de entregar
+Da tres lecturas de «No escribió nada más» y ordénalas por apoyo textual.
 
-Antes de entregar el guion, responde cuatro preguntas. ¿Se entiende quién habla en cada línea sin mirar el papel? ¿Hay alguna frase que solo existe para contar lo que un sonido ya muestra? ¿Cada música tiene un motivo escrito? ¿La transcripción permite seguir la historia a quien no oye? Una respuesta negativa en cualquiera basta para revisar la escena correspondiente y volver a probar.
+**Criterio:** el orden cita indicios. **Pista:** la llave y la fecha.
 
-### Guardar la versión que se grabó
+### 4. Masculinidad en escena
 
-El guion que se escribió y el audio que sale no siempre coinciden: una frase se recorta, un sonido se cambia, una improvisación se conserva. Antes de publicar, actualiza el guion y la transcripción para que correspondan a lo que se oye. Una transcripción que dice otra cosa que el audio confunde a quien no oye y desconcierta a quien traduce. Guarda ambas versiones con fecha, la de escritura y la de emisión, y anota quién aprobó los cambios. Parece un trabajo administrativo, y lo es, pero evita que dentro de un año nadie sepa qué se publicó de verdad.
+Analiza qué necesita el doctor Barros de su público y qué pasaría si nadie riera.
 
-Conviene también conservar la maqueta original: comparar lo que se probó con lo que se emitió muestra qué decisiones resistieron la grabación y cuáles se sostenían solo en el papel, y esa comparación mejora el guion siguiente.
+**Criterio:** la respuesta se apoya en el pasaje y marca lo conjetural. **Pista:** la risa es el único efecto que el texto registra.
+
+### 5. Del lema a la pregunta
+
+Convierte «esta novela denuncia el machismo» en tres preguntas respondibles.
+
+**Criterio:** cada una indica qué pasaje mirarías. **Solución comentada:** «¿qué coste tiene para cada personaje contradecir al doctor?» es respondible; «¿es machista?» no sin definir a qué se refiere.
+
+### 6. Un catálogo
+
+Revisa veinte títulos de una colección o de tu biblioteca y anota quién firma, quién traduce y quién prologa.
+
+**Criterio:** dices qué muestra la muestra y qué no, sin inferir causas. **Pista:** no atribuyas género a partir de un nombre ambiguo sin comprobarlo, y prevé una categoría para lo que no sepas.
+
+### 7. El género que tú pones
+
+Escribe seis líneas en primera persona sin marca gramatical de género y pide a dos personas que digan quién habla.
+
+**Criterio de aceptación:** registras las respuestas y señalas qué palabra o acción las indujo. **Pista:** en español los adjetivos y participios te delatarán; evítalos o sustitúyelos. **Solución comentada:** si ambas coinciden sin ninguna marca, has encontrado una expectativa compartida, que es material de análisis y no prueba de nada sobre tu texto.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Lectura con música | No se dramatizó | Elige formato y da acción al sonido |
-| Voces que se confunden | Sin firma verbal | Diferencia ritmo y léxico |
-| Personajes que describen sus gestos | Miedo a que no se entienda | Usa sonido o una pregunta con motivo |
-| Saturación de efectos | Se quiso ilustrar todo | Conserva los que informan |
-| Música que impone emoción | Uso continuo | Redúcela a transiciones |
-| Sin transcripción | Se olvida al oyente sordo | Prepárala desde el guion |
+| La obra es «feminista» o «machista» sin pasajes | Etiqueta en lugar de análisis | Describe acciones, voz y mirada |
+| «La mujer» como sujeto único | Generalización | Di qué mujeres, cuáles y desde dónde |
+| Opinión del personaje atribuida a la obra | Niveles confundidos | Mira qué coloca el texto a su lado |
+| «Adelantada a su tiempo» | Se ignora la discrepancia de la época | Documenta quién pensaba qué |
+| «Era la época» como respuesta final | Coartada | Pregunta qué alternativas existían |
+| Orientación de un autor afirmada por sus personajes | Inferencia sobre una persona real | Habla del texto o aporta pruebas, con respeto |
+| Todo silencio es resistencia | Deseo de quien lee | Compara lecturas y busca indicios |
 
-El error más grave es creer que el audiolibro y la ficción sonora son lo mismo; comparten oficio pero no decisiones. El segundo, el guion que se entiende leyendo y no escuchando: pruébalo sin papel.
+El error que más empobrece es el primero, en cualquiera de sus dos direcciones. Una etiqueta ahorra la lectura, y además es lo que hace que estos enfoques parezcan previsibles a quien los rechaza. Cuando la lectura está hecha con pasajes, se puede discrepar de ella sin discrepar de la persona.
 
-### Un mal hábito: explicar el cierre
-
-Muchos guiones acaban un episodio con una frase de la narradora que resume lo ocurrido y anuncia lo que vendrá. Es comprensible en un formato informativo y casi siempre débil en ficción: quita al oyente el placer de relacionar. Prueba a terminar con un sonido o con una línea inconclusa y comprueba con alguien qué espera. Si espera algo concreto, el cierre funciona. Si no sabe qué pasó, falta claridad en la escena, no en el final, y el arreglo está antes.
+El que más daño puede causar es el sexto. Hablar de la vida íntima de personas reales a partir de ficciones es especulación, y en el caso de autores vivos puede tener consecuencias graves.
 
 ## Autoevaluación
 
-**1. ¿Qué puede hacer un sonido que no puede una frase?**
+**1. ¿Qué diferencia se suele establecer entre sexo y género?**
 
 <details><summary>Respuesta</summary>
 
-Situar y mostrar acciones sin explicarlas, dejando que el oyente complete.
+Sexo alude a características biológicas; género, a roles, expectativas e identidades socialmente construidos. La distinción y su alcance se discuten.
 
 </details>
 
-**2. ¿Cuándo conviene la grabación hallada?**
+**2. ¿Qué es la ginocrítica?**
 
 <details><summary>Respuesta</summary>
 
-Cuando los huecos y la voz registrada son parte del sentido y el formato puede sostenerse sin violar la fuente.
+El estudio de las mujeres como escritoras: sus obras, tradiciones, géneros y condiciones, según el término de Elaine Showalter.
 
 </details>
 
-**3. ¿Cómo se orienta al oyente con muchos personajes?**
+**3. ¿Qué nombra la interseccionalidad?**
 
 <details><summary>Respuesta</summary>
 
-Con firmas verbales, nombres en momentos clave, pocas voces por escena y sonidos fijos de lugar.
+El cruce de posiciones como género, raza y clase, que produce situaciones propias y no una simple suma.
 
 </details>
 
-**4. ¿Por qué el silencio puede parecer un fallo?**
+**4. ¿Significa performativo que el género se elige libremente cada día?**
 
 <details><summary>Respuesta</summary>
 
-Porque sin sonido de fondo el oyente cree que se interrumpió el audio.
+No. En Butler designa que se constituye por actos repetidos según normas que no elegimos a voluntad.
 
 </details>
 
-**5. ¿Qué debe incluir una transcripción accesible?**
+**5. ¿Por qué el detalle del cuaderno complica la etiqueta de sumisa?**
 
 <details><summary>Respuesta</summary>
 
-Quién habla, lo que dice y los sonidos o música que aportan significado.
+Porque registra la frase y pone debajo una medida que la contradice, y lo protege. No equivale a una rebelión pública, pero tampoco a una adhesión.
 
 </details>
 
-**6. ¿Qué pasa con los derechos de la música?**
+**6. ¿Qué dos atajos conviene evitar al leer obras antiguas?**
 
 <details><summary>Respuesta</summary>
 
-Son independientes de los de la historia; requieren permisos según la ley y contratos.
+Juzgarlas solo con categorías actuales y excusar cualquier cosa porque era la época.
 
 </details>
 
-**7. ¿Cómo se mide la duración?**
+**7. ¿Sirve la prueba asociada a Bechdel para decidir si una obra es buena?**
 
 <details><summary>Respuesta</summary>
 
-Leyendo en voz alta con pausas y sonidos, no contando palabras.
+No. Ayuda a notar ausencias, sobre todo en conjuntos de obras; no mide calidad ni posición.
+
+</details>
+
+**8. ¿Qué añade la figura de Delfina a la lectura?**
+
+<details><summary>Respuesta</summary>
+
+Muestra que la condición de género se cruza con la de clase y que la habitación de la protagonista depende en parte del trabajo de otra mujer.
 
 </details>
 
@@ -397,67 +355,83 @@ Leyendo en voz alta con pausas y sonidos, no contando palabras.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Ficción sonora | audio drama | Relato dramatizado para escuchar |
-| Efecto sonoro | sound effect (SFX) | Sonido que representa una acción o un objeto |
-| Ambiente | ambience | Sonido continuo que sitúa un lugar |
-| Firma sonora | sonic signature | Sonido constante que identifica un lugar o personaje |
-| Cortinilla | sting, bumper | Música breve de transición |
-| Mezcla | mix | Ajuste de niveles y posiciones de las pistas |
-| Transcripción | transcript | Versión escrita del audio |
-| Maqueta | demo | Grabación provisional de prueba |
+| Crítica feminista | feminist criticism | Lectura atenta a la desigualdad entre los sexos y sus representaciones. |
+| Género | gender | Roles, expectativas e identidades construidos socialmente; definición discutida. |
+| Estudios de género | gender studies | Estudio de cómo se construyen las diferencias de género. |
+| Teoría queer | queer theory | Enfoques que cuestionan categorías y normas sobre identidad y sexualidad. |
+| Estereotipo | stereotype | Imagen simplificada y repetida de un grupo. |
+| Ginocrítica | gynocriticism | Estudio de la escritura de mujeres. |
+| Mirada masculina | male gaze | Organización de la representación desde una contemplación masculina. |
+| Interseccionalidad | intersectionality | Cruce de varias posiciones sociales. |
+| Performatividad | performativity | Constitución del género mediante actos repetidos conforme a normas. |
+| Anacronismo | anachronism | Proyección de categorías de un tiempo sobre otro sin advertirlo. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `guion-sonoro.md`: guion de un episodio con diálogos, efectos y música indicados.
+El artefacto es `lectura-genero.md`: la lectura de un texto con atención al género, con representación, voz, silencios y una pregunta abierta.
 
 Lista de verificación:
 
-- El lugar se entiende en los primeros segundos.
-- Cada voz tiene firma propia.
-- Sonido y música están indicados y tienen función.
-- No hay personajes que describan gestos sin motivo.
-- Prueba a ciegas realizada.
-- Transcripción incluida.
+- Acciones y voces inventariadas con localización.
+- Se distingue lo que dice un personaje de lo que construye el texto.
+- Al menos un silencio se lee de dos maneras.
+- Se considera otra posición además del género.
+- Los datos de contexto tienen fuente o están marcados como supuestos.
+- Termina en una pregunta que el texto deja abierta.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Orientación | Se pierde el oyente | Se sigue | Se sigue sin esfuerzo y con intriga |
-| Sonido | Decorado | Informa | Sustituye explicación |
-| Adaptación | Lectura | Escenas | Reparto consciente de voz, ruido y silencio |
+| Evidencia | Etiquetas | Pasajes en cada afirmación | Rasgos formales y de contenido relacionados |
+| Contexto | Ausente o inventado | Documentado | Muestra posturas diversas de la época |
+| Matiz | Veredicto | Lectura razonada | Revisa su hipótesis con un elemento que la limita |
 
 ## Límites
 
-No se enseña grabación, mezcla ni masterización, que se tratan en el bloque de audiolibro. Las especificaciones de entrega de plataformas cambian; verifica vigencia antes de producir. La duración, el formato del guion y la jerga varían por país y equipo.
+La clase presenta un campo muy amplio en pocas páginas y con un sesgo hacia los nombres más difundidos en español, inglés y francés. No trata en detalle la traducción y el género, la literatura infantil, los estudios trans ni las tradiciones feministas de muchas regiones, que requieren sus propias fuentes.
 
-Adaptar una obra protegida requiere autorización; los derechos de audio pueden estar cedidos por separado, así que revisa el contrato. No es asesoría legal. Obtén consentimiento de las personas que graban y protege sus datos.
+El lenguaje sobre género varía entre países, instituciones y editoriales, y sus usos gramaticales son objeto de discusión. Sigue el criterio de tu publicación, decláralo y respeta cómo se nombra cada persona.
 
-Si usas voces sintéticas, informa al oyente y respeta el consentimiento de las personas cuyas voces se imiten; no clones voces sin permiso. Declara el uso de inteligencia artificial.
+Un asistente de inteligencia artificial puede reproducir estereotipos, inventar biografías de autoras poco documentadas o atribuir posturas a teóricas. Verifica cada dato y declara el uso. No especules sobre identidad u orientación de personas reales. La cita de obras con derechos ha de ser breve; su alcance legal depende de la ley aplicable y esto no es asesoría legal.
 
-### ¿Puedo convertir mi audiolibro en ficción sonora?
+### ¿Puede un hombre hacer crítica feminista?
 
-Como punto de partida, sí; pero habrá que reescribir: muchas frases narrativas se volverán acción sonora o desaparecerán.
+El método consiste en preguntas y pruebas textuales que cualquiera puede usar. La posición de quien lee influye en lo que ve, y declararla es parte del rigor. Quién debe tomar la palabra en un espacio concreto es una discusión política que el método no resuelve.
+
+### ¿Y si el texto no tiene personajes femeninos?
+
+La ausencia puede ser significativa o no, según lo que el mundo narrado haga esperar. Siempre puedes leer las masculinidades.
+
+### ¿Cómo discuto con alguien que rechaza el enfoque?
+
+No discutas el enfoque en abstracto. Elige una observación concreta, por ejemplo que la única respuesta de la protagonista es escrita, y pregunta si es verdad y qué efecto tiene. Muchas resistencias se dirigen a las etiquetas y no a los hallazgos. Si la persona acepta el hecho y le da otro sentido, ya estáis haciendo crítica, y eso es lo que se buscaba.
+
+### ¿Sirven estos conceptos para un manuscrito que estoy revisando?
+
+Sí, como preguntas y nunca como cuota. Puedes señalar a un autor que tres personajes femeninos solo hablan del protagonista, con las escenas delante, y preguntarle si lo busca. Él decide. Lo que no corresponde en un informe es atribuirle una actitud personal a partir de sus personajes, ni reescribir su obra hacia la tesis que tú preferirías. Si hay un riesgo concreto para lectores o para personas retratadas, dilo como tal y explica por qué.
 
 ## Fuentes
 
-- Tim Crook, *Radio Drama: Theory and Practice*. Respalda: principios de la dramaturgia radiofónica. (sugerida, no consultada en esta versión)
-- Michel Chion, *La audiovisión*. Respalda: el vocabulario para analizar el sonido y su relación con la escucha. (sugerida, no consultada en esta versión)
-- Mario Kaplún, *Producción de programas de radio*. Respalda: oficio del guion radiofónico en español. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines 2.2* (https://www.w3.org/TR/WCAG22/). Respalda: la alternativa para contenido solo de audio pregrabado (criterio 1.2.1, nivel A). (oficial, consultada el 2026-12-26)
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículo 14 y artículo 12 (https://www.wipo.int/wipolex/en/text/283698). Respalda: derecho a autorizar adaptaciones. (oficial, consultada el 2026-12-26)
+- Virginia Woolf, *Un cuarto propio*, 1929. Qué respalda: las condiciones materiales de la escritura de las mujeres (sugerida, no consultada en esta versión).
+- Toril Moi, *Teoría literaria feminista*. Qué respalda: un panorama crítico de las corrientes anglosajona y francesa (sugerida, no consultada en esta versión).
+- Elaine Showalter, «Toward a Feminist Poetics», 1979. Qué respalda: la noción de ginocrítica (sugerida, no consultada en esta versión).
+- Sandra M. Gilbert y Susan Gubar, *La loca del desván*, 1979. Qué respalda: el estudio de escritoras del siglo XIX y sus imágenes (sugerida, no consultada en esta versión).
+- Judith Butler, *El género en disputa*, 1990. Qué respalda: la performatividad del género (sugerida, no consultada en esta versión).
+- Kimberlé Crenshaw, «Demarginalizing the Intersection of Race and Sex», 1989. Qué respalda: el concepto de interseccionalidad (sugerida, no consultada en esta versión).
+- Sor Juana Inés de la Cruz, *Respuesta a sor Filotea de la Cruz*, 1691. Qué respalda: la defensa del estudio de las mujeres en su época (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Te apoyas en «Adaptar un texto para el oído», «Podcast narrativo y ficción sonora» y «Radioteatro y dramatización», del bloque de audiolibro, y en «Lectura en voz alta y prosodia». El bloque de guion tiene «Guion radiofónico y audiodrama» y «Guion de podcast narrativo».
+Esta clase se apoya en Narratología para voz y mirada y en Crítica marxista y sociología de la literatura para las condiciones de producción. La discusión sobre qué se conserva sigue en Intertextualidad y teoría del canon, y las responsabilidades de publicar sobre grupos y personas, en Ética, sostenibilidad y responsabilidad editorial.
 
-El siguiente paso invierte el recorrido: «Novelización: cine, serie, juego o podcast hacia libro». Allí se trata de poner en prosa lo que el sonido o la imagen hacían.
+El siguiente paso es Estudios poscoloniales. Hemos preguntado quién habla y quién es mirado dentro de una casa. Ahora haremos la misma pregunta a escala de imperios: quién describe a quién, en qué lengua, desde qué capital se publica y qué voces llegan traducidas o no llegan.
 
 ---
 
 <div align="center">
 
-**[← Clase 44.08](../../44/08/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.10 →](../../44/10/README.md)**
+**[← Clase 44.08](../../44/08/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.10 →](../../44/10/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

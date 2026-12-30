@@ -43,15 +43,15 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 ## 📦 Entregables y evidencias
 
-- Pitch de una página: premisa, personajes, público y formato (ver clase [45.23](../classes/45/23/README.md) como modelo de pitch).
+- Pitch de una página: premisa, personajes, público y formato (ver clase [46.23](../classes/46/23/README.md) como modelo de pitch).
 - Biblia de serie o de tomo, con personajes, mundo y arcos.
-- Guion completo por páginas y viñetas (clase [45.18](../classes/45/18/README.md)).
+- Guion completo por páginas y viñetas (clase [46.18](../classes/46/18/README.md)).
 - Hoja de personajes y referencias visuales para el dibujante.
 - Páginas piloto o historieta corta producida con un/a dibujante.
 - Dossier de presentación a editoriales o concursos de cómic.
 - Contrato de coautoría con reparto de derechos y créditos.
-- Registro de versiones y notas de reescritura (clase [45.21](../classes/45/21/README.md)).
-- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
+- Registro de versiones y notas de reescritura (clase [46.21](../classes/46/21/README.md)).
+- Portafolio profesional del escritor (clase [50.04](../classes/50/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,13 +87,13 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
-  - [45.01 · Lenguaje audiovisual para escritores](../classes/45/01/README.md)
-  - [45.04 · Escena, secuencia y transiciones visuales](../classes/45/04/README.md)
-  - [45.05 · Diálogo cinematográfico y subtexto](../classes/45/05/README.md)
-  - [45.18 · Guion de cómic y novela gráfica](../classes/45/18/README.md)
-  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
-  - [45.23 · Pitch, logline y dossier de guion](../classes/45/23/README.md)
+- **[Parte 46 · Guion, dramaturgia y escritura audiovisual](../classes/46/01/README.md)**
+  - [46.01 · Lenguaje audiovisual para escritores](../classes/46/01/README.md)
+  - [46.04 · Escena, secuencia y transiciones visuales](../classes/46/04/README.md)
+  - [46.05 · Diálogo cinematográfico y subtexto](../classes/46/05/README.md)
+  - [46.18 · Guion de cómic y novela gráfica](../classes/46/18/README.md)
+  - [46.21 · Reescrituras, notas de producción y desarrollo](../classes/46/21/README.md)
+  - [46.23 · Pitch, logline y dossier de guion](../classes/46/23/README.md)
 - **[Parte 08 · Géneros y tipos de libros](../classes/08/01/README.md)**
   - [08.01 · Qué es un género y cómo se negocia](../classes/08/01/README.md)
   - [08.15 · Literatura infantil y álbum ilustrado](../classes/08/15/README.md)
@@ -115,7 +115,7 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 
 - **Modalidades:** trabajo remoto y colaborativo; ritmo marcado por la velocidad del dibujante y los plazos de imprenta.
 - **Remuneración:** anticipo contra regalías (compartido con el dibujante según acuerdo), regalías de ventas, pago por página o por guion, fondos y premios, venta de derechos subsidiarios, ingresos por plataformas y mecenazgo.
-- **Contratación:** contrato de coautoría con reparto de regalías, créditos, titularidad de personajes y derechos de adaptación; contrato de edición con la editorial (ver clases [36.03](../classes/36/03/README.md), [36.07](../classes/36/07/README.md) y [36.08](../classes/36/08/README.md)).
+- **Contratación:** contrato de coautoría con reparto de regalías, créditos, titularidad de personajes y derechos de adaptación; contrato de edición con la editorial (ver clases [37.03](../classes/37/03/README.md), [37.07](../classes/37/07/README.md) y [37.08](../classes/37/08/README.md)).
 - **Titularidad de personajes:** definir quién posee la creación conjunta evita conflictos posteriores.
 - **Sin ingresos garantizados:** la producción de una obra larga puede extenderse años; conviene negociar hitos.
 
@@ -124,10 +124,10 @@ Las variantes son claras. En el modelo de editorial de cómic, el/la guionista y
 - Guiones tan detallados que anulan el aporte del dibujante, o tan vagos que no comunican.
 - Exceso de texto en globos y recuadros que compite con la imagen.
 - Trabajar sin contrato de coautoría ni pacto sobre personajes y derechos.
-- Usar imágenes, marcas o personajes ajenos sin licencia ([36.13](../classes/36/13/README.md) y [36.15](../classes/36/15/README.md)).
-- Retratar a personas reales o hechos sensibles sin verificación en no ficción gráfica ([36.20](../classes/36/20/README.md)).
-- Estereotipos y representaciones dañinas ([48.03](../classes/48/03/README.md)).
-- Uso de imágenes generadas por IA sin transparencia ni claridad de derechos ([32.11](../classes/32/11/README.md) y [48.08](../classes/48/08/README.md)).
+- Usar imágenes, marcas o personajes ajenos sin licencia ([37.13](../classes/37/13/README.md) y [37.15](../classes/37/15/README.md)).
+- Retratar a personas reales o hechos sensibles sin verificación en no ficción gráfica ([37.20](../classes/37/20/README.md)).
+- Estereotipos y representaciones dañinas ([49.03](../classes/49/03/README.md)).
+- Uso de imágenes generadas por IA sin transparencia ni claridad de derechos ([33.11](../classes/33/11/README.md) y [49.08](../classes/49/08/README.md)).
 - Trabajo no remunerado a cambio de "exposición" sin límites claros.
 
 ## ✅ Señales de que estás listo/a

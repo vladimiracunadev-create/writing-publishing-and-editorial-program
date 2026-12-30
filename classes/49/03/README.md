@@ -1,375 +1,328 @@
 <div align="center">
 
-# 📗 Clase 49.03 — Portafolio profesional del editor
+# 📗 Clase 49.03 — Representación, diversidad e inclusión
 
-**Bloque 49 · Evaluación, portafolio y simuladores · clase 3 de 12**
+**Bloque 49 · Ética, sostenibilidad y responsabilidad editorial · clase 3 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 49.02](../../49/02/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.04 →](../../49/04/README.md)**
+**[← Clase 49.02](../../49/02/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.04 →](../../49/04/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+
 ## Antes de empezar
 
-Ya sabes asignar niveles a una competencia y construir rúbricas que otras personas puedan aplicar. Ahora necesitas un lugar donde esas afirmaciones se sostengan con piezas reales: un portafolio. Traes además varios productos de otras partes del programa: informes de lectura, correcciones con control de cambios, fichas de metadatos, quizá una hoja de costos y un plan de producción.
+En Integridad académica y autoría aprendiste a mirar quién firma y con qué criterio. Ahora la pregunta se ensancha: quién aparece en los libros, con qué papel y con qué voz, y quién decide qué se publica. De Personaje y casting en el guion traes la idea de que un personaje puede estar presente y no ser nadie: solo una función, un chiste o un peligro. De las partes sobre mercado y catálogo traes la noción de que una editorial no publica libros sueltos sino un conjunto que dice algo aunque nadie lo haya planeado.
 
-El caso conductor es inventado. Sofía Arce quiere que una editorial pequeña la contrate como asistente de edición. Envía una carpeta con cuarenta y dos archivos: ejercicios, borradores, capturas, tres versiones de un mismo informe. La directora abre dos, no sabe qué está mirando y cierra la carpeta. Sofía tenía material suficiente para convencerla; no lo había convertido en un argumento.
+El caso conductor es inventado. Lucía Bravo dirige la colección infantil y juvenil de una editorial mediana que lleva ocho años publicando. En una reunión, alguien afirma: «Somos una colección muy plural». Otra persona responde: «Todos nuestros protagonistas viven en la ciudad y casi ninguna familia se parece a la mía». Nadie tiene datos. Lucía pide no discutir impresiones y encargar una auditoría de los cuarenta títulos de la colección.
 
-Un portafolio no es un archivo de todo lo que hiciste. Es una selección comentada que responde a una pregunta de su lector: «¿qué puede hacer esta persona por mí?». Vas a producir `portafolio-editor.md`, con cinco evidencias, la reflexión de cada una y el criterio que usaste para elegirlas.
+Vas a producir `auditoria-catalogo.md`: criterios declarados, resultados y acciones propuestas sobre un catálogo o colección real anonimizada o inventada. No es un juicio moral sobre cada libro. Es una fotografía honesta que sirva para decidir.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Definir el lector y el propósito de un portafolio de edición antes de elegir piezas.
-2. Seleccionar evidencias que cubran competencias distintas y justificar la selección.
-3. Presentar cada evidencia como un caso con contexto, decisión, resultado y aprendizaje.
-4. Separar con honestidad tu contribución de la de otras personas o herramientas.
-5. Proteger la confidencialidad de autores y clientes mediante permisos, anonimización o material ficticio.
-6. Organizar, versionar y mantener el portafolio para que sea revisable y accesible.
+1. Diferenciar representación, diversidad e inclusión y explicar en qué se conectan.
+2. Reconocer estereotipos, tokenismo, ausencia y borrado en textos e imágenes.
+3. Diseñar criterios de auditoría explícitos, con unidad de análisis y categorías, y señalar sus límites.
+4. Recoger datos sin adivinar características personales ni invadir la intimidad.
+5. Leer resultados sin convertir un porcentaje en una conclusión simplista.
+6. Proponer acciones concretas en adquisición, edición, imagen, equipo y comunicación.
+7. Argumentar a favor y en contra de medidas debatidas, como las metas numéricas.
 
 ## Por qué importa
 
-El trabajo editorial es en buena parte invisible. Un buen corrector no deja rastro en el libro publicado, y una decisión acertada de producción se nota porque nada salió mal. Si no conservas el proceso, tu mejor trabajo desaparece en el producto de otro. El portafolio es la manera de hacer visible el juicio: no solo el resultado, sino qué había que decidir y por qué decidiste así.
+Los libros no solo informan sobre el mundo; muestran quién puede protagonizarlo. Un niño que no se encuentra en ningún cuento, o que solo se encuentra como problema, aprende algo sobre su lugar. Un adulto que solo lee a ciertos grupos como «casos» y nunca como personas también. No es la única fuente de esas ideas, pero es una.
 
-También sirve para ti. Al escribir qué harías distinto, descubres patrones: que siempre subestimas plazos, que tus notas al autor son largas pero poco accionables, que nunca registras lo que decidiste descartar. Son las mismas cosas que la clase Registro de errores y mejora continua convertirá en procesos.
+Hay además razones de calidad. Un catálogo que repite las mismas vidas y los mismos conflictos aburre y pierde lectores. Los errores sobre un grupo que la editorial no conoce se publican con más facilidad cuando nadie en la cadena tiene experiencia cercana. Y hay razones de justicia: si ciertas personas no llegan a publicar porque los circuitos de lectura, contactos y adelantos les quedan lejos, el talento se pierde.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Lector | Se define quién mira y qué decidirá | Cambia qué piezas y qué explicación hacen falta |
-| Selección | Pocas piezas cubren competencias distintas | La abundancia oculta lo relevante |
-| Reflexión | Se explica contexto, decisión y resultado | Muestra juicio, no solo producto |
-| Autoría | Se declara qué hiciste tú y con qué ayuda | Protege tu credibilidad |
-| Confidencialidad | Se pide permiso, se anonimiza o se ficciona | El portafolio no puede dañar a nadie |
+| Representación | Cómo aparecen personas y colectivos | Moldea expectativas y puede dañar |
+| Diversidad | Variedad de voces, temas y experiencias | Enriquece el catálogo y lo abre a lectores |
+| Inclusión | Condiciones para participar y decidir | Sin ella la variedad es decorativa |
+| Estereotipo y tokenismo | Reducción a un rasgo o a una figura única | Sustituyen a la persona por un tipo |
+| Auditoría | Criterios, datos y lectura honesta | Permite pasar de la impresión a la acción |
+| Límites de la medición | Categorías, adivinación y recorte | Evita nuevas injusticias en nombre de la justicia |
 
 ## La idea, paso a paso
 
-### Tres cosas que se confunden
+### Tres palabras que no son sinónimas
 
-Un **archivo** guarda todo lo producido. Un **currículum** resume trayectoria en líneas. Un **portafolio** selecciona y explica. El archivo responde «¿qué hay?»; el currículum, «¿dónde has estado?»; el portafolio, «¿cómo trabajas y con qué resultado?».
+**Representación** es el modo en que una obra, un catálogo o una institución muestra a personas y colectivos: quién aparece, haciendo qué, contado por quién y para quién. **Diversidad** es la variedad presente: de autorías, personajes, temas, territorios, edades, lenguas, formas. **Inclusión** es que las personas de esa variedad puedan participar en las decisiones y ser tratadas con respeto, no solo exhibidas.
 
-Se puede tener los tres y conviene. El archivo es la cantera: de él salen las piezas. El error típico es enviar la cantera y esperar que el lector haga la selección. No la hará. Quien revisa candidaturas dispone de minutos y lee en diagonal; si la primera pieza no responde a su pregunta, la segunda probablemente no se abre.
+Se relacionan, pero cada una falla sola. Puede haber diversidad en los personajes y ninguna en quienes escriben o editan. Puede haber autoras de origen diverso a quienes se les pide escribir solo sobre su origen. Puede haber una representación respetuosa en un libro aislado dentro de un catálogo donde todo lo demás repite el mismo mundo.
 
-### Primero el lector
+El propósito no es que cada libro lo contenga todo. Un cuento ambientado en una aldea de pescadores no tiene por qué incluir un ascensor, ni una novela sobre una sola familia tiene que representar a la sociedad entera. La pregunta de representación se hace a dos escalas: al libro (¿quienes aparecen son personas o tipos?) y al conjunto (¿qué falta, año tras año?).
 
-Antes de elegir nada, escribe quién abrirá el portafolio y qué decidirá con él. Algunos casos: una directora editorial que necesita saber si puedes llevar un libro de principio a fin; un autor independiente que busca quien corrija su novela; un comité de una beca que quiere ver criterio de catálogo; tú mismo, para medir tu progreso.
+### Cómo se produce una mala representación
 
-Cada uno pregunta cosas distintas. El autor independiente quiere ver cómo corriges sin borrar la voz: una muestra con antes, después y notas explicativas le dice más que un presupuesto. La directora quiere ver plazos, coordinación y decisiones: un plan de producción con un problema resuelto pesa más que una corrección impecable de dos páginas.
+El **estereotipo** es una idea fija y simplificada sobre un grupo, que se aplica a cada persona del grupo. No siempre es negativo en su superficie. «Las abuelas cocinan y son sabias» suena amable y también reduce. El estereotipo ahorra trabajo a quien escribe: no necesita imaginar a alguien concreto.
 
-No hay portafolio universal. Lo sensato es mantener un archivo amplio y armar, para cada destinatario, una selección distinta.
+El **tokenismo** es incluir a una persona de un grupo para mostrar que se incluye, sin darle complejidad ni peso. Se reconoce cuando el personaje solo existe para que se vea, cuando no tiene deseos propios o cuando su función es ayudar al protagonista a aprender algo.
 
-### Qué cuenta como pieza de edición
+La **ausencia** es lo que no está. Es la más difícil de ver, porque no deja frase que subrayar. Se ve al comparar: en cuarenta libros, ¿cuántas familias con una persona con discapacidad?, ¿cuántas protagonistas mayores de sesenta?, ¿cuántos niños en zonas rurales que no sean un lugar de vacaciones?
 
-Las evidencias propias del oficio editorial incluyen, entre otras:
+El **borrado** ocurre cuando se quita o se transforma una identidad: se blanquea un personaje en la cubierta, se cambia el acento de una adaptación, se atribuye una tradición sin nombrar a la comunidad. También sucede al traducir u ordenar de forma que se diluye quién escribió.
 
-- **Informes de lectura** con su recomendación y su razonamiento.
-- **Correcciones** con control de cambios y una muestra de las notas al autor.
-- **Dictámenes** o informes de edición de desarrollo.
-- **Planes de producción** y cronogramas con hitos.
-- **Presupuestos** y cálculos de costos de un título.
-- **Fichas de metadatos** y la sinopsis adaptada a distintos canales.
-- **Briefings** para diseño de cubierta o maquetación.
-- **Registros de decisiones**: qué se cambió, qué se mantuvo y por qué.
+La **apropiación** es el uso de expresiones o experiencias de un grupo sin relación, permiso o beneficio. Es un terreno debatido: casi toda literatura toma materiales de fuera. La pregunta útil no es si se puede escribir sobre otros, que sí, sino con qué trabajo, con qué escucha y quién obtiene el reconocimiento. Sensibilidad cultural y lectores sensibles la desarrolla.
 
-Los productos solos se entienden a medias. Una ficha de metadatos sin contexto parece un formulario; con contexto muestra que elegiste categorías porque dos libros comparables compiten en ellas y descartaste otra por demasiado amplia.
+### Personas complejas frente a papeles fijos
 
-### Seleccionar: cinco piezas, cinco preguntas
+La prueba más sencilla de una representación es preguntar si el personaje tiene **agencia** (hace cosas por sus propias razones), **variedad** (no es el único rasgo que lo define) y **relación** (tiene vínculos que no dependen del protagonista). Si una niña en silla de ruedas aparece en un libro, ¿quiere algo?, ¿se equivoca?, ¿se ríe?, ¿tiene un conflicto que no sea la silla?
 
-La consigna del programa es cinco evidencias. Cinco obliga a elegir y permite cubrir competencias distintas. Un reparto útil para una vacante editorial general: lectura y juicio (un informe), texto (una corrección o una nota de edición), producción (un cronograma o presupuesto), difusión (metadatos o un texto de venta) y relación (una carta al autor o un registro de negociación).
+No se trata de que todos sean virtuosos. Un personaje de un grupo poco representado puede ser mezquino, torpe o culpable. Lo que falta es que pueda serlo sin que su maldad represente a todos. Con una sola figura de su grupo, cualquier defecto pesa como juicio sobre el colectivo. Con varias, cada una es solo una persona. Por eso el problema del tokenismo no se arregla volviendo perfecto al único personaje.
 
-Para elegir entre dos candidatas de la misma competencia, aplica cuatro filtros. **Pertinencia**: ¿responde a lo que el lector necesita? **Dificultad**: ¿había algo que decidir o era mecánico? **Autoría clara**: ¿puedo decir qué fue mío? **Actualidad**: ¿representa lo que hago hoy?
+![Cuatro cuadrantes que cruzan la presencia de un grupo en un catálogo con la complejidad con que se le representa](../../../assets/diagramas/clases/49-03-2.svg)
 
-Puedes usar tu rúbrica de la clase anterior para puntuar candidatas. No para que la puntuación decida sola, sino para obligarte a mirar la pieza con criterios y no con cariño. La que más te costó hacer no siempre es la que mejor demuestra.
+El cuadro cruza cantidad y profundidad. Sostiene una conclusión que las auditorías suelen olvidar: contar presencias no basta. Un catálogo puede aumentar apariciones y quedar en el cuadrante de presentes y planos. Deja de valer si se lee como una nota: la complejidad es un juicio de lectura, discutible, y conviene que lo hagan dos personas y justifiquen con ejemplos.
 
-Deja anotadas las descartadas y la razón. Ese registro es parte del criterio de selección que el portafolio debe mostrar.
+### Cruces: nadie es un solo rasgo
 
-![Secuencia de cinco pasos para armar un portafolio de editor: inventariar, definir al lector, elegir cinco piezas, anonimizar y escribir la reflexión](../../../assets/diagramas/clases/49-03-1.svg)
+Una persona puede ser a la vez niña, migrante, zurda, de pueblo y de familia religiosa. Esas condiciones no se suman como fichas separadas; se combinan y cambian lo que significa cada una. La idea suele llamarse **interseccionalidad**: las formas de ventaja o desventaja se cruzan y producen experiencias que no se ven al mirar un rasgo cada vez.
 
-La secuencia muestra el orden de trabajo. Lo que se ve es que la selección viene después de definir al lector y antes de escribir reflexiones, y que la protección de terceros es un paso propio y no una revisión final. Sostiene que un portafolio se construye por decisiones encadenadas y no por acumulación. Deja de valer si se aplica sin volver atrás: al escribir la reflexión a veces descubres que una pieza no tenía ninguna decisión que contar, y hay que cambiarla.
+Para una auditoría tiene consecuencias prácticas. Puedes comprobar que hay protagonistas niñas y que hay protagonistas de familias humildes, y descubrir que ninguna niña es de familia humilde. Cada recuento por separado parecía razonable. El cruce revela el hueco. Conviene revisar, en un par de parejas que importen para tu catálogo, qué combinaciones aparecen. No hace falta cruzarlo todo: con pocos títulos las casillas quedan casi vacías y la tabla deja de decir algo.
 
-### La pieza como caso
+También tiene una consecuencia para la escritura. El personaje que solo es «la migrante» no tiene intereses que no pasen por su migración. El que además colecciona sellos, discute con su hermano y se aburre en las reuniones deja de ser una categoría. Darle cosas pequeñas y propias es una forma concreta de evitar el estereotipo, más eficaz que añadirle virtudes.
 
-Cada evidencia se presenta como un caso breve, de media página aproximadamente, con cuatro elementos.
+**Contraejemplo.** Una antología anuncia que reúne «voces de la periferia». Todas las firmas son de hombres de la misma generación de barrios de una sola ciudad. La etiqueta es cierta en un sentido y engaña en otro. El remedio no es retirar la antología, sino nombrar con precisión lo que ofrece.
 
-1. **Contexto.** Qué encargo era, para qué público, con qué plazo y cuál fue tu papel exacto.
-2. **Problema.** Qué había que resolver: una estructura confusa, un presupuesto que no cerraba, una sinopsis que revelaba el final.
-3. **Decisión.** Qué elegiste, qué alternativas descartaste y con qué información.
-4. **Resultado y aprendizaje.** Qué pasó después y qué cambiarías.
+### No ficción, divulgación y manuales
 
-![Cuatro capas anidadas de una pieza: contexto, problema, decisión razonada y en el centro lo que cambiarías al repetir](../../../assets/diagramas/clases/49-03-2.svg)
+La representación no es solo asunto de la ficción. Los libros de historia eligen quién actúa y quién padece. En muchos relatos, algunas personas son siempre sujeto («fundaron», «decidieron», «inventaron») y otras siempre objeto («fueron llevadas», «recibieron»). Revisar los verbos por grupo es una técnica sencilla y reveladora. No se trata de falsear los hechos para repartir protagonismo, sino de comprobar si el silencio sobre algunas acciones viene de las fuentes, del autor o de la costumbre.
 
-Las capas muestran que el aprendizaje está en el centro de la pieza y se sostiene sobre el resto. Lo que se ve es una dependencia: sin contexto, la decisión parece arbitraria; sin problema, parece un adorno. Sostiene que la reflexión no es un párrafo que se añade para quedar bien, sino la parte que solo tú puedes aportar. Deja de valer si se convierte en plantilla rígida: una corrección de dos páginas quizá se explique mejor con el antes y el después y tres notas breves.
+En manuales y libros de texto, los ejemplos de los ejercicios pueden repetir siempre el mismo modelo de casa, de trabajo y de familia. En libros de salud, las ilustraciones de síntomas pueden mostrar un solo tono de piel, con lo que un lector no sabe reconocer el síntoma en el suyo. Ahí la representación deja de ser simbólica y afecta la utilidad del libro: un error de cuidado del lector. En diccionarios, atlas y enciclopedias, la selección de ejemplos y topónimos también transmite jerarquías. La clase de Edición de mapas, atlas y cartografía ya te mostró cómo un nombre elegido toma partido.
 
-### Reflexionar sin autoelogio ni confesión
+La pregunta para no ficción es: ¿de dónde vienen las voces que sostienen este capítulo? Si todo el saber sobre una comunidad procede de observadores externos, conviene buscar fuentes de la propia comunidad y decirlo cuando no las hay.
 
-La reflexión fracasa por dos extremos. En uno, todo salió bien gracias a ti: «apliqué rigurosamente los criterios y el resultado fue excelente». En el otro, una lista de disculpas: «no tenía experiencia, quizá no es muy bueno». Ambas ocultan la información útil.
+### Portadas, textos comerciales y canales
 
-La forma que funciona es descriptiva. «La primera versión de la nota al autor tenía dieciocho observaciones; el autor respondió solo a las cinco primeras. En la segunda agrupé por problema y pedí prioridad. Hoy empezaría así desde el principio». Dice qué pasó, qué inferiste y qué cambiaste.
+El modo de anunciar un libro también representa. Un texto de cubierta que describe a una autora solo por su procedencia, y a otra solo por sus premios, trata a las dos de forma distinta. Una colección que coloca a ciertos autores en un estante «de temas sociales» y a otros en «narrativa» sugiere que unos hablan del mundo y otros solo de su mundo. Revisa las descripciones en la web, las palabras clave y las categorías que elegiste para cada ficha. La clase sobre metadatos ya advirtió que las categorías deciden quién encuentra el libro.
 
-Distingue resultado de mérito. Que un libro se vendiera no prueba que tu corrección fuera buena; que no se vendiera no prueba que tu informe fuera malo. Cuenta el resultado cuando tenga relación observable con tu decisión y dilo con prudencia.
+Los canales también importan. Un libro pensado para lectores de una comunidad que solo se distribuye en grandes cadenas de la capital puede no llegar nunca a ellos. Inclusión incluye el acceso: formatos, precios, bibliotecas, lenguas y ediciones accesibles.
 
-### Autoría y contribución
+### Las imágenes dicen lo que el texto calla
 
-El trabajo editorial casi siempre es de varios. El portafolio debe decir qué hiciste tú. «Coordiné el calendario; la maquetación la hizo otra persona» es claro y no te quita mérito. «Maquetamos el libro» deja al lector adivinando y, cuando pregunte, puede decepcionar.
+En libros ilustrados, cubiertas y materiales de promoción, la imagen representa con mucha fuerza. Revisa quién está en primer plano y quién en el fondo, quién actúa y quién mira, qué cuerpos se muestran como normales, qué ocupaciones se asignan a quién, qué rasgos se exageran. Una escena de consulta médica donde todos los profesionales son del mismo grupo y todas las personas atendidas de otro transmite una jerarquía que ninguna frase dice.
 
-Lo mismo vale para las herramientas. Si un borrador de sinopsis salió de un sistema de inteligencia artificial y tú lo reescribiste, dilo y muestra qué cambiaste: la competencia que se evalúa es tu criterio para corregirlo. Presentar como propio un texto generado sin revisión es una falta de integridad que, además, se detecta mal y cuesta cara cuando se detecta.
+Hay que revisar las indicaciones que reciben las ilustradoras. Si el encargo dice solo «una familia feliz», la imagen reproducirá la primera que venga a la cabeza. Si dice «una familia de tres generaciones en un piso pequeño, con la abuela como quien organiza», la imagen se abre. Las indicaciones son parte de la representación y conviene archivarlas.
 
-Si usaste plantillas de otras personas, cítalas. Si la pieza fue un ejercicio de clase con un original ficticio, dilo también: un ejercicio bien hecho es evidencia válida de método, siempre que no se presente como encargo real.
+### Quién decide y quién firma
 
-### Confidencialidad y permisos
+La representación no se arregla solo en el texto. Depende de quién busca originales y en qué circuitos, de cómo se leen (con qué gustos, con qué prejuicios sobre lo que «vende»), de qué adelantos se ofrecen y a quién, y de si la editorial puede trabajar con personas que no viven en la capital o no tienen agente. Una convocatoria cerrada a recomendaciones de conocidos tiende a reproducir a quienes ya se conocen.
 
-Los manuscritos inéditos, los contratos, las cifras de una editorial y los correos con autores no son tuyos para enseñar. Que hayas trabajado en ellos no te da derecho a mostrarlos. Un portafolio que filtra un original o la tarifa de un autor demuestra exactamente lo contrario de lo que un empleador busca.
+![Cuatro capas anidadas de una auditoría: equipos que deciden, quienes firman, lo que el texto muestra y cómo se comunica](../../../assets/diagramas/clases/49-03-3.svg)
 
-Tienes tres vías. **Permiso** escrito de quien corresponda, indicando qué se muestra y dónde. **Anonimización**, que significa quitar nombres y también detalles que identifiquen: el título provisional, la ciudad, un argumento muy singular. Cambiar el nombre del autor no basta si la historia es reconocible. **Reconstrucción ficticia**: inventas un original con problemas parecidos y muestras tu método sobre él, diciendo que es ficticio.
+Las capas muestran que un libro se ve en la superficie, pero se forma en el equipo que decide. La conclusión es que auditar solo personajes dejaría intacto el origen de las decisiones. No vale como orden obligatorio de actuación: a veces conviene empezar por las cubiertas, que se pueden cambiar ya, mientras se revisan los circuitos de adquisición, que requieren más tiempo.
 
-![Cuatro cuadrantes que cruzan el valor demostrativo de una pieza con el riesgo de exponer información de terceros](../../../assets/diagramas/clases/49-03-3.svg)
+### Cómo se audita sin engañarse
 
-La matriz cruza cuánto demuestra una pieza con cuánto expone a otros. Lo que se ve es que el valor demostrativo no compensa el riesgo: una pieza muy reveladora y muy expuesta se rehace, no se publica. Sostiene que la protección de terceros entra en el criterio de selección y no es un trámite posterior. No vale como regla jurídica: los contratos, las cláusulas de confidencialidad y las leyes de protección de datos dependen del lugar y de cada relación, y esto no es asesoría legal.
+Una **auditoría de catálogo** es una revisión sistemática de un conjunto de obras con criterios declarados. Sus pasos son: formular la pregunta, definir la unidad y los criterios, recoger datos, leer resultados y decidir.
 
-**Ejemplo.** Sofía quiere mostrar un informe sobre un manuscrito que leyó en prácticas. No pide permiso porque la editorial ya cerró el proceso. Error: la confidencialidad no termina cuando termina el comité. Lo que sí puede hacer es escribir un informe nuevo sobre un original inventado con el mismo tipo de problema, por ejemplo, un narrador que cambia de persona sin motivo.
+**La pregunta.** «¿Somos diversos?» no sirve. «¿Quiénes protagonizan nuestros libros de 8 a 12 años publicados en los últimos cinco años, y en qué contextos?» sí sirve, porque dice qué mirar.
 
-### Presupuestos y cifras sin revelar
+**La unidad.** Puede ser el título, el protagonista, el personaje con diálogo, la autora, la cubierta o la escena ilustrada. Los resultados cambian según la unidad. Contar títulos y contar personajes no es lo mismo, y conviene decirlo.
 
-Las piezas económicas son muy demostrativas y muy delicadas. No publiques cifras reales de clientes. Construye un ejemplo con valores ficticios, declarados como tales, y muestra la lógica: qué costes son fijos, cuáles dependen de la tirada, qué precio cubre qué. Lo que el lector quiere comprobar es que sabes armar el cálculo y discutir sus supuestos, no cuánto paga una editorial concreta.
+**Las categorías.** Define cada una y ofrece la opción «no se puede determinar». No adivines la etnia, la orientación o la discapacidad de una autora por su nombre o su foto: además de inexacto, es invasivo. Para autoras, usa lo que ellas hayan declarado públicamente o una encuesta voluntaria, con aviso claro de para qué se usa y sin obligar a contestar. Los datos sobre características sensibles suelen estar especialmente protegidos por las leyes de datos personales; verifica qué se permite en tu país y consulta antes de recogerlos.
 
-Por ejemplo, con cifras inventadas: coste fijo de preparación de 1.200 unidades monetarias, coste variable de 3 por ejemplar, ingreso neto de 7 por ejemplar vendido. El punto de equilibrio está en 300 ejemplares, porque cada venta aporta 4 para cubrir 1.200. Añade el supuesto frágil: que no haya devoluciones. Si una parte se devuelve, se necesitan más envíos para vender los mismos 300 netos. Esa línea vale más que una hoja llena de fórmulas.
+Para personajes, solo registra lo que el texto o la imagen dicen. Si el texto no especifica origen, marca «no especificado». No conviertas la ausencia de dato en la mayoría por defecto ni en minoría.
 
-### Formato, orden y acceso
+**La lectura.** Combina recuento y lectura cualitativa. Una tabla puede mostrar que el 20 % de los protagonistas son niñas y que casi todas aparecen cuidando a alguien. El número señala y la lectura explica. Cuidado con los porcentajes en catálogos pequeños: un título en diez es un 10 %; dos en diez, un 20 %. Informa los números absolutos.
 
-El contenido pesa más que el formato, pero un formato confuso esconde el contenido. Empieza por una presentación de diez líneas: quién eres, qué buscas, qué encontrará el lector. Añade un índice con las cinco piezas y una línea de qué demuestra cada una. Ordena de la más sólida y pertinente a las demás, porque la primera se lee con más atención.
+**La comparación.** Un porcentaje solo no dice si es mucho o poco. Puedes comparar con la edad de tus lectores, con la población de referencia cuando haya datos fiables y declarados, o con tu propio catálogo anterior. No fuerces una comparación si no tienes una fuente seria.
 
-Usa nombres de archivo que digan algo: `02-correccion-cuento-ficticio.pdf` comunica más que `final_v3_bueno.pdf`. Evita depender de enlaces a documentos que pueden cambiar de permisos; comprueba que se abren desde una sesión sin tu cuenta. Que el texto se pueda seleccionar, que las imágenes tengan descripción y que el control de cambios se entienda sin color ayuda a quien lee con lector de pantalla o daltonismo, y también a cualquier lector con prisa.
+### De la auditoría al hábito
 
-En cuanto a la forma, un documento PDF estable y una carpeta ordenada bastan para empezar. Un sitio web no añade evidencia por sí mismo. Publicar en línea implica que cualquiera puede ver y copiar: piensa antes qué dejarías en abierto.
+Una auditoría aislada envejece. Para que cambie decisiones conviene meter dos o tres preguntas en momentos que ya existen. En la ficha de evaluación de un original: ¿qué personas y experiencias aporta que el catálogo no tiene? ¿Quién sostiene las afirmaciones sobre ellas? En la reunión de cubierta: ¿qué muestra la imagen y qué supone? En la revisión anual: ¿quién recibió adelantos, promoción y reediciones, y quién no?
 
-### Mantener el portafolio
+Esta última pregunta es incómoda porque mide recursos. Dos libros pueden publicarse por igual y recibir presupuestos de promoción muy distintos. Si la diferencia sigue un patrón de autorías, la inclusión se está rompiendo después de la contratación. Registrar esos datos, con cuidado y sin exponer condiciones individuales, permite verlo.
 
-El portafolio envejece. Dos veces al año, revisa: ¿sigue representándome?, ¿hay una pieza nueva más fuerte?, ¿algún permiso caducó o alguien pidió retirar algo? Guarda las versiones anteriores para ver tu evolución, pero envía solo la actual. Una fecha visible en la portada dice al lector que está mirando algo vivo.
+![Secuencia de cinco pasos para auditar un catálogo: pregunta, unidad y criterios, recogida de datos, lectura de resultados y acciones con revisión](../../../assets/diagramas/clases/49-03-1.svg)
 
-Fíjate en un beneficio poco evidente. Cuando mantienes el portafolio, empiezas a documentar durante el trabajo: guardas el antes, anotas decisiones, pides permisos a tiempo. Eso mejora la calidad del trabajo mismo, no solo su presentación.
+La secuencia resume la auditoría como un circuito, no como un informe que se archiva. Lo que se ve es que la última etapa vuelve a la primera: las acciones producen nuevos datos, que cambian la pregunta. Sostiene que medir sin decidir, o decidir sin volver a medir, deja el ejercicio a medias. Deja de valer si el equipo busca una cifra para publicar y no una decisión que cambiar; entonces la auditoría se convierte en propaganda.
 
-### Cómo se conecta con las competencias
+### Acciones que funcionan y sus límites
 
-Cada pieza debe poder citarse en tu tabla de competencias. Si una evidencia no sostiene ninguna competencia declarada, pregúntate por qué está. Y si una competencia relevante no tiene evidencia, tienes un plan de trabajo: producir la pieza, aunque sea con material ficticio y señalado como tal.
+Las acciones deben unirse a un hallazgo. Si faltan historias rurales, puedes abrir una convocatoria con difusión fuera de las capitales, ofrecer lecturas de acompañamiento y revisar los adelantos para que sean viables. Si los personajes mayores solo ayudan, puedes pedir a lectoras y lectores de esa edad que lean dos originales y considerar esa lectura. Si las cubiertas repiten un tipo, puedes pedir bocetos con más de una solución y decidir con motivos.
 
-Para otros papeles: un corrector puede concentrar las cinco piezas en variantes de su oficio (narrativa, no ficción, bibliografía, pruebas, traducción); una persona que aspira a dirigir necesitará planes, presupuestos y un informe de crisis; un responsable de metadatos mostrará auditorías de fichas y corrección de errores de un feed simulado.
+Las **metas numéricas** son un tema debatido. Quienes las defienden dicen que sin metas las buenas intenciones se disuelven y que medir obliga a actuar. Quienes las critican advierten que se pueden cumplir con tokenismo, que etiquetan a autoras por una característica y que una cuota puede leerse como favor y desmerecer el trabajo. Una posición prudente es fijar objetivos sobre el proceso (dónde se busca, quién lee, qué se ofrece) además de, o en vez de, metas sobre el resultado, y revisar ambas. Di siempre qué crees que logra cada medida y cómo lo sabrás.
 
-### Cómo presentar una corrección con control de cambios
+Hay también riesgos de «corrección» excesiva: modificar obras antiguas sin avisar, exigir a un autor que agregue personajes que el libro no necesita o tratar cada texto como un formulario. El respeto a la obra y a la autoría sigue contando. Censura, autocensura y libertad de expresión entra en esos límites.
 
-Una corrección es la pieza más pedida y la que peor se suele mostrar. Un documento lleno de marcas rojas abruma: el lector no sabe si admirar el número de cambios o preocuparse por él. Muéstrala en tres partes.
+### Conversar con quienes escriben
 
-Primero, un **fragmento corto** de antes y después, con no más de uno o dos párrafos. Segundo, una **tabla de decisiones** con cinco o seis marcas elegidas, cada una clasificada como error, inconsistencia o sugerencia, con su razón. Tercero, una **nota global** al autor: qué patrón viste y qué propones hacer con él.
+Una auditoría puede dañar la relación con las autoras si se presenta como un examen de sus libros. Conviene explicar qué se mide y para qué: el catálogo, no la virtud de cada persona. Si un hallazgo afecta a una obra en preparación, se conversa con quien la escribe, se muestran los pasajes y se escucha su razón. A veces hay una intención que no se había visto; a veces la autora reconoce que repitió un tipo por inercia y agradece saberlo.
 
-Fíjate en que la clasificación muestra lo que ninguna marca suelta muestra: que sabes distinguir entre lo obligatorio y lo opinable. Un corrector que presenta una preferencia como error pierde la confianza del autor, y un portafolio que hace esa distinción explícita anuncia que no la perderá.
+Cuida también un desequilibrio frecuente: pedir a quien pertenece a un grupo poco representado que además asesore gratis, lea originales ajenos y hable en nombre de todos. Es una carga de trabajo real. Si se pide, se paga y se delimita. Y nadie está obligado a aceptar ese papel: una autora puede querer escribir novelas policiales y no ser consultora de nada.
 
-**Ejemplo.** En el texto ficticio aparece «le dije a mis vecinos». Clasificación: concordancia del pronombre, se propone «les dije». Más abajo, «la casa, vieja y callada, la miraba». Clasificación: sugerencia, porque la coma y los dos adjetivos son una elección de ritmo; no se toca. Mostrar la segunda es tan demostrativo como mostrar la primera.
+### Obras del pasado
 
-### El cronograma y el plan como evidencia
-
-Un cronograma por sí solo parece una tabla de fechas. Lo que demuestra criterio son las dependencias y los márgenes. Explica qué tarea no puede empezar hasta que termine otra, dónde pusiste holgura y por qué, y qué harías si la imprenta comunicara un retraso.
-
-Si el plan es un ejercicio, construye un incidente dentro: el ilustrador pide dos semanas más. Muestra la versión del calendario antes y después, la decisión que tomaste y el mensaje que enviaste. Esa secuencia, con dos versiones y una nota, habla de coordinación mejor que cualquier afirmación sobre tu capacidad de trabajar bajo presión.
-
-Cuida también las fechas relativas. En una pieza para el portafolio, usa semanas respecto del lanzamiento (semana menos doce, menos ocho, cero) en lugar de fechas concretas, que envejecen y a veces revelan el título real.
-
-### Los metadatos como pieza
-
-Una ficha de metadatos bien hecha enseña juicio sobre descubribilidad. Incluye el título, la sinopsis corta y la larga, las categorías elegidas y las descartadas, las palabras clave y el porqué. Si conoces un estándar de intercambio como ONIX para libros, puedes explicar qué campos preparas pensando en ese formato, sin fingir que generaste el archivo si no lo hiciste.
-
-La reflexión útil aquí suele ser una corrección: «la primera sinopsis revelaba la muerte del personaje; la reescribí y comprobé que el conflicto seguía claro sin el final». Si detectas errores de una ficha y explicas su efecto (una categoría demasiado amplia esconde el libro entre miles), muestras algo que rara vez se ve.
-
-### Un criterio de selección escrito
-
-El artefacto pide el criterio de selección, no solo las cinco piezas. Escríbelo en un párrafo y en una tabla pequeña. El párrafo dice para quién y para qué. La tabla dice, por cada pieza incluida o descartada, qué competencia muestra, cuál fue la razón y qué riesgo tenía.
-
-Ese documento te obliga a ser coherente. Si el criterio dice «decisiones sobre textos ajenos» y una de tus piezas es un poema propio, algo falla: o el criterio está mal o la pieza sobra. También te sirve para actualizar: dentro de seis meses, sabrás por qué elegiste cada cosa y podrás cambiarlo con razón.
-
-### Preguntas que un lector atento te hará
-
-Antes de enviar, contesta por escrito estas preguntas como si te las hiciera la directora. ¿Qué parte de este cronograma decidiste tú? ¿Qué habrías hecho si el autor rechazara tu propuesta? ¿Qué información te faltaba? ¿Qué parte es real y cuál ficticia? ¿Cuánto tiempo te tomó?
-
-La última es delicada. No inventes rendimientos. Si sabes que un informe te llevó ocho horas, dilo, porque sirve para presupuestar; si no lo sabes, dilo también y empieza a medirlo.
-
-### Conversar sobre el portafolio
-
-El portafolio abre una entrevista, no la sustituye. Prepárate para que señalen una pieza y pregunten por qué. La mejor preparación es releer tu registro de decisiones y ser capaz de decir qué información no tenías. Responder «no lo sé, hoy buscaría esto» demuestra más criterio que inventar una certeza.
-
-Si la entrevista incluye una prueba práctica, tu portafolio puede convertirse en su contexto. No prometas allí resultados que no has sostenido en la carpeta.
-
-También puedes usar la conversación para aprender. Pregunta qué pieza les pareció más útil y cuál no entendieron. Anota las respuestas el mismo día: son una segunda lectura gratuita de tu portafolio, y la próxima versión saldrá mejor si la incorporas con criterio, sin cambiarlo todo por la opinión de una sola persona.
+Muchos catálogos incluyen libros con representaciones que hoy se ven como dañinas. Las opciones van de mantenerlos tal cual a retirarlos, con soluciones intermedias: añadir un prólogo que contextualice, publicar una edición anotada, cambiar la cubierta, informar en la ficha comercial o ajustar el texto con consentimiento y aviso. Cada opción tiene costos. Alterar sin declararlo engaña al lector sobre qué está leyendo. Ninguna opción es automática: la decisión depende de la obra, el público, la edad y los derechos.
 
 ## Ejemplo guiado
 
-Todo lo que sigue es ficticio.
+### Caso 1: la colección de Lucía
 
-### Caso 1: de cuarenta y dos archivos a cinco piezas
+Todo lo que sigue es ficticio. Lucía define la pregunta: «¿Quiénes protagonizan los cuarenta títulos de la colección de 8 a 12 años y qué hacen?». Unidad: protagonista o protagonistas compartidos. Categorías: género según el texto, entorno (ciudad, pueblo, campo, no especificado), edad del personaje, estructura familiar descrita, discapacidad visible en texto o imagen, papel en la trama (decide, acompaña, ayuda, es obstáculo). Para autorías: solo datos declarados públicamente, con «no se sabe» como respuesta legítima.
 
-**Paso 1, lector.** Sofía identifica a la directora de un sello de ficción breve que necesita una asistente para informes, seguimiento de correcciones y fichas.
+Dos personas leen y clasifican por separado una muestra de diez títulos. Discrepan en tres sobre el papel. Acuerdan una regla: «decide» es quien toma una acción que cambia el rumbo de la historia. Releen y clasifican el resto.
 
-**Paso 2, inventario.** Agrupa los 42 archivos en once productos (muchos eran versiones). Anota de cada uno su parte.
+Resultados inventados: de 40 protagonistas, 31 viven en una ciudad, 5 en el campo (4 de ellos en libros donde el campo es vacaciones) y 4 sin especificar. En 23 familias hay una madre y un padre juntos; en 9, la estructura no se describe. Aparece discapacidad visible en 1 título, como personaje secundario que ayuda. Las niñas protagonizan 19 títulos, pero en 8 de ellos la acción decisiva la toma un amigo.
 
-**Paso 3, selección.** Elige: un informe de lectura sobre un manuscrito inventado; una corrección de un cuento propio con control de cambios; un cronograma de producción de una antología de ejercicio; una ficha de metadatos con dos sinopsis; una carta a un autor ficticio pidiendo reordenar capítulos. Descarta el diploma de un curso, las fotos de su biblioteca y dos ejercicios de ortografía: no demuestran juicio.
+Lectura. La queja «todas las historias son de ciudad» tiene apoyo. La afirmación «somos muy plurales» no. El dato de las niñas es un hallazgo de papel que un recuento de protagonistas habría ocultado. El resultado sobre discapacidad, con un solo caso, no permite conclusiones sobre calidad, pero sí sobre ausencia.
 
-**Paso 4, protección.** El cronograma original usaba nombres de compañeros; los sustituye por roles.
+Acciones: abrir en la convocatoria anual una línea para historias fuera de la ciudad, con difusión en bibliotecas rurales y adelanto revisado; incluir en las indicaciones de ilustración variedad de cuerpos y entornos; encargar lectura de los próximos originales con protagonista niña para revisar quién decide; y repetir la auditoría en dos años con las mismas categorías. No se fija porcentaje obligatorio. Se anota que la auditoría no mide origen étnico, porque el catálogo no ofrecía datos fiables, y que eso es un límite, no una ausencia demostrada.
 
-**Paso 5, reflexión.** Para el informe, escribe antes: «Realicé un informe detallado de la novela y recomendé rechazarla». Después: «Manuscrito ficticio de 180 páginas. El problema central es que el conflicto aparece en la página 70. Recomendé revisión y no rechazo porque la voz sostiene la lectura y el defecto es de orden. Descarté pedir recorte general: el texto sobrante está concentrado en los tres primeros capítulos. Si lo repitiera, incluiría un esquema de escenas para que la autora vea el hueco».
+### Cómo se leyó un título
 
-El después permite a la directora evaluar si Sofía piensa como la necesita. El antes solo afirmaba que había trabajado.
+Para que veas cómo se pasa de la impresión a la clasificación, mira la ficha inventada de un libro de la colección, titulado en la ficción «La llave de la casa verde». El protagonista es Tomás, diez años, que vive en una ciudad; su abuela, Carmen, aparece en tres capítulos. La primera lectora clasifica a Carmen como «presente y compleja», porque cocina, riñe y tiene un pasado. El segundo lector la clasifica como «presente y plana»: todo lo que hace sirve para que Tomás aprenda una lección.
 
-### Caso 2: un manuscrito que se rechazó
+No votan. Vuelven al texto con la regla de agencia. Carmen quiere vender la casa y lo dice en el capítulo cuatro, pero nunca vuelve sobre ello; su decisión no cambia la trama. Acuerdan anotar «plana con un indicio de agencia» y lo escriben como observación cualitativa. Esa anotación es más útil para el equipo que una nota numérica: señala qué se podría haber desarrollado.
 
-El ejemplo pedido por el oficio es explicar por qué se rechazó un original y qué se propuso al autor. Mauricio Lagos, inventado, muestra una pieza así.
+Observa además lo que no anotaron. El libro no menciona el origen de la familia. Ninguno lo supuso. Dejaron «no especificado», y en la sección de límites escribieron que el catálogo no permite saber nada de origen a partir de los textos.
 
-**Contexto:** editorial ficticia de ensayo breve con un catálogo sobre ciudad y memoria. Original recibido: cuarenta páginas de crónicas sobre mercados, muy bien escritas. **Problema:** la editorial publica ensayos argumentados de unas cien páginas; el original es una colección sin tesis y con la mitad de extensión. **Decisión:** no rechazar en silencio ni pedir que lo alargue sin más. Mauricio redacta una carta que reconoce lo logrado, explica el desajuste con el catálogo y propone dos caminos: ampliar con un hilo argumental sobre la transformación de los mercados, para volver a presentarlo, o enviarlo a una revista de crónica. **Resultado:** en el ejercicio, el autor elige la primera vía. **Qué cambiaría:** la carta enumeraba cinco observaciones de estilo que no afectaban la decisión y distraían; las dejaría para una segunda conversación.
+### Caso 2: una cubierta
 
-La pieza muestra juicio de catálogo, comunicación respetuosa y capacidad de priorizar. Nótese que la carta se reconstruye sin ningún dato de un autor real.
-
-### Caso 3: lo que casi salió mal
-
-Sofía prepara una pieza de corrección sobre un cuento que corrigió para una amiga. El texto es bueno, la mejora es visible. Antes de incluirlo, pide permiso: la amiga responde que prefiere que no, porque piensa presentarlo a un concurso y publicarlo en abierto podría afectar las bases. Sofía rehace la pieza con un texto propio que contiene los mismos tipos de problema. Ha perdido una tarde y conservado una relación y su reputación.
-
-### Caso 4: la pieza de producción
-
-Sofía quiere una pieza que muestre coordinación. Construye el calendario de una antología ficticia de ocho relatos, con lanzamiento en la semana cero. El plan inicial pone la corrección de pruebas en las semanas menos ocho a menos seis, el envío a imprenta en la menos cinco y la recepción de ejemplares en la menos dos.
-
-Introduce un incidente: dos autores devuelven tarde sus pruebas, diez días después de lo previsto. Sofía considera tres opciones. Acortar la corrección de pruebas, que aumenta el riesgo de erratas. Pedir a la imprenta un plazo más corto, que puede costar más y no está garantizado. Mover el lanzamiento dos semanas, que afecta a la presentación ya anunciada. Elige una solución mixta: cerrar en la fecha los seis relatos ya revisados, maquetar los dos atrasados en una tanda separada y reservar la semana de holgura que había dejado antes de imprenta.
-
-La pieza incluye el calendario antes, el calendario después, el mensaje a los autores, el aviso a la persona de la imprenta y una nota final: «si la holgura no hubiera existido, habría propuesto mover el lanzamiento antes que recortar pruebas; el coste de una errata en portadilla es mayor que el de una fecha cambiada a tiempo». La frase deja ver una prioridad, y quien lee puede discrepar de ella con fundamento.
-
-Observa lo que esta pieza no hace: no asegura que la solución funcionaría en una imprenta real. Los plazos son inventados y así se declaran. Lo que demuestra es el método para decidir cuando el calendario se rompe.
+Para una novela juvenil cuya protagonista se describe como una adolescente de piel oscura y pelo rizado, el primer boceto muestra una silueta vista de espaldas, sin rasgos. El equipo comercial defiende que así «cualquiera se identifica». Lucía aplica el método de la primera clase. Hechos: el texto describe a la protagonista; la silueta borra los rasgos. Afectados: la autora, las lectoras que buscan un espejo, la librería que elige escaparate. Principios: veracidad con la obra y respeto. Alternativa: cubierta que la muestre con claridad, con una ilustradora o fotógrafa que tenga buen conocimiento, y consulta a la autora. Decisión: la segunda, con la autora revisando los bocetos. Antes: silueta anónima. Después: rostro y cabello según el texto, sin convertirlos en el único mensaje de la cubierta.
 
 ## Práctica
 
-### Taller: tu portafolio de editor
+**Objetivo.** Auditar al menos quince obras y redactar `auditoria-catalogo.md`.
 
-**Materiales.** Tu archivo de trabajos, `competencias-nivel.md`, tu rúbrica, la plantilla de declaración de uso de IA y un procesador de textos.
+**Materiales.** Un catálogo real (propio, de una biblioteca o de una editorial) o uno inventado de quince fichas. Acceso a sinopsis y, si es posible, a muestras. Una hoja de cálculo.
 
-**Tiempo.** Tres a cuatro horas, en dos sesiones.
+**Tiempo.** Unas tres horas en dos sesiones.
 
-1. **Lector (15 min).** Escribe destinatario, decisión que tomará y tres preguntas que hará.
-2. **Inventario (30 min).** Productos únicos, con fecha, tu parte y estado de derechos.
-3. **Selección (30 min).** Puntúa candidatas con tu rúbrica; elige cinco y anota descartes.
-4. **Protección (30 min).** Para cada pieza, permiso, anonimización o reconstrucción ficticia.
-5. **Casos (60 min).** Contexto, problema, decisión, resultado y aprendizaje.
-6. **Presentación e índice (20 min).**
-7. **Prueba de lectura (20 min).** Pide a alguien que, en tres minutos, diga qué sabes hacer. Si no coincide con tu intención, reordena.
+1. Escribe la pregunta en una frase y la decisión que podría cambiar (15 minutos).
+2. Elige unidad de análisis y cinco categorías, con definiciones y la opción «no determinable» (30 minutos).
+3. Clasifica tres obras con otra persona, comparen y ajusten las definiciones (30 minutos).
+4. Clasifica el resto sin adivinar datos personales (50 minutos).
+5. Resume con números absolutos y proporciones, y añade tres observaciones cualitativas con ejemplo (30 minutos).
+6. Propón tres acciones, cada una unida a un hallazgo, con responsable y plazo (20 minutos).
+7. Escribe la sección «Límites de esta auditoría» (10 minutos).
 
-**Entregables.** `portafolio-editor.md` (presentación, índice, cinco casos y criterio de selección) y la carpeta `piezas/` con los archivos nombrados y ordenados. Si hubo IA, `declaracion-uso-ia.md`.
+**Entregables.** `auditoria-catalogo.md` y `categorias.csv`. No incluyas información personal que no sea pública y pertinente.
 
 ## Ejercicios
 
-### 1. Un lector, tres portafolios
+### 1. Mismo personaje, dos versiones
 
-Describe qué cinco piezas elegirías para una directora editorial, un autor autopublicado y un comité de beca.
+Escribe una escena de cinco líneas con un personaje mayor que funcione como tipo y reescríbela para que tenga agencia.
 
-**Criterio de aceptación:** las selecciones difieren y cada diferencia se explica por la pregunta del lector. **Pista:** si las tres listas son idénticas, todavía no definiste al lector.
+**Criterio de aceptación:** la segunda versión incluye un deseo propio y una acción que cambia algo. **Pista:** quita el adjetivo «sabio» y dale un error.
 
-### 2. Reescribe una reflexión
+### 2. Categorías que no engañan
 
-Mejora: «Corregí el texto con mucho cuidado y quedó perfecto».
+Para «origen de la autora», define una forma de recoger datos.
 
-**Criterio:** nombra problema, decisión, alternativa y algo que cambiarías. **Solución comentada:** elimina «perfecto», que nadie puede comprobar, y añade un ejemplo concreto de marca y su razón.
+**Criterio:** es voluntaria, explica el uso, permite no contestar y evita inferir por nombre. **Solución comentada:** el formulario debe decir quién ve los datos, cuánto se guardan y cómo se publican agregados.
 
-### 3. Anonimización difícil
+### 3. Números pequeños
 
-Toma un fragmento inventado que mencione un pueblo, un oficio raro y un accidente famoso, y anonimízalo sin destruir su utilidad.
+Un catálogo pasa de 1 a 2 protagonistas con discapacidad en doce títulos. Redacta la frase del informe.
 
-**Criterio:** una persona que conozca los datos originales no puede identificar al autor, y el problema editorial sigue siendo visible. **Pista:** no basta con cambiar nombres propios.
+**Criterio:** da cifras absolutas y no anuncia un avance del 100 % como si fuera amplio. **Pista:** el cambio relativo engaña con bases pequeñas.
 
-### 4. Separa contribuciones
+### 4. Indicaciones de ilustración
 
-Redacta la descripción de una antología hecha entre tres personas y una herramienta de IA.
+Reescribe un encargo de «niños jugando en un parque».
 
-**Criterio:** cada contribución es inequívoca y la tuya no exagera ni se diluye. **Pista:** usa verbos en primera persona solo para lo que hiciste.
+**Criterio:** indica escena, variedad y acción sin convertir a nadie en ejemplo. **Pista:** escribe qué hace cada uno.
 
-### 5. Prueba de tres minutos
+**Solución comentada para el encargo.** Una respuesta posible: «Parque de barrio al atardecer. Una niña en silla de ruedas dirige un juego de persecución y marca las reglas con la mano; dos niños discuten quién la persigue; un abuelo arregla una rueda de bicicleta en un banco». Cada persona hace algo que importa a la escena. Fíjate en que la silla no es el asunto del dibujo, sino una condición de quien manda el juego. Compara tu versión: si al borrar la mención de un rasgo la figura se queda sin nada que hacer, todavía la usas como adorno.
 
-Entrega tu portafolio a alguien que no conozca tu trabajo y pídele que responda qué puedes hacer y qué no queda claro.
+### 5. Debate sobre metas
 
-**Criterio:** registras sus respuestas y haces al menos un cambio justificado. **Pista:** no expliques nada antes; el portafolio debe hablar solo.
+Redacta un argumento a favor y otro en contra de una meta numérica y propón una alternativa de proceso.
 
-### 6. Un incidente en tu cronograma
-
-Toma un calendario de al menos seis hitos, introduce un retraso de dos semanas en uno de ellos y documenta tres respuestas posibles.
-
-**Criterio de aceptación:** cada respuesta indica qué se sacrifica (tiempo, coste, calidad o alcance), cuál eliges y por qué, y qué mensaje enviarías a quien se ve afectado. **Pista:** empieza por identificar qué hitos dependen del atrasado; los que no dependen de él pueden seguir avanzando. **Solución comentada:** si ninguna de tus respuestas tiene un coste visible, probablemente no has contado la holgura que consumes o has supuesto que alguien trabajará más rápido sin preguntarle.
+**Criterio:** ambos argumentos se presentan con justicia y la alternativa se puede verificar. **Pista:** piensa en dónde se difunde una convocatoria y quién la evalúa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Carpeta enorme sin guía | Se envía el archivo completo | Cinco piezas, índice y presentación |
-| Productos sin explicación | Se asume que hablan solos | Convierte cada uno en un caso breve |
-| Aparecen datos de un autor | Se olvida la confidencialidad | Permiso, anonimización o ficción |
-| «Hicimos» sin saber quién | Autoría difusa | Indica tu parte y la de otros |
-| Todo salió excelente | Autoelogio sin evidencia | Describe decisiones y lo que cambiarías |
-| Piezas viejas y distintas a lo que haces | Sin mantenimiento | Revisa y fecha periódicamente |
-| Enlaces que piden permisos | No se probó el acceso | Abre como visitante antes de enviar |
+| «Somos diversos» sin datos | Confundir intención con resultado | Auditar con criterios y cifras absolutas |
+| Adivinar rasgos por nombre o foto | Prisa y prejuicio | Usar datos declarados o «no determinable» |
+| Contar presencias y nada más | Se ignora el papel | Añadir lectura cualitativa de agencia |
+| Resolverlo con un único personaje | Tokenismo | Variar y dar peso a varios |
+| Encargar «solo sobre su grupo» a una autora | Se reduce a su identidad | Invitarla a escribir lo que quiera |
+| Cambiar obras antiguas en silencio | Miedo a críticas | Declarar cambios y ofrecer contexto |
 
-El error más grave es exponer material ajeno: el daño a la persona afectada no se deshace, y tu credibilidad como editor se apoya justamente en guardar confianza.
+El error más grave es adivinar. Cuando una auditoría atribuye identidades por apariencia, comete lo mismo que dice combatir: reducir a una persona a una etiqueta impuesta por otra. Además produce cifras falsas que luego se citan. Usa solo lo declarado o lo escrito, y acepta que el resultado tenga huecos.
 
-El segundo es presentar un ejercicio como encargo real. Un original ficticio bien declarado es evidencia honesta; el mismo original presentado como contrato es una falsedad que invalida todo lo demás.
+El segundo es confundir una acción visible con un cambio. Una campaña con fotos variadas sobre un catálogo sin cambios de adquisición es comunicación, no inclusión. Si las acciones no llegan a quién lee, quién decide y cuánto se paga, el catálogo de dentro de dos años se parecerá mucho al actual.
+
+El tercer fallo que conviene vigilar es cambiar las categorías entre una medición y la siguiente. Si hoy «rural» incluye pueblos de veinte mil habitantes y en dos años solo aldeas, cualquier avance o retroceso será un efecto de la regla. Guarda la definición junto a los datos y, si la cambias, vuelve a clasificar también la muestra anterior para poder comparar. Una auditoría que no se puede repetir es una opinión con tabla.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia un portafolio de un archivo?**
+**1. ¿Por qué un catálogo puede ser diverso en personajes y no inclusivo?**
 
 <details><summary>Respuesta</summary>
 
-El archivo guarda todo; el portafolio selecciona según un lector y explica cada pieza. La selección y la reflexión son parte de la evidencia.
+Porque las decisiones, la autoría y las condiciones de participación pueden seguir en manos de un mismo grupo. La variedad en la ficción no garantiza que personas variadas escriban, lean originales o decidan.
 
 </details>
 
-**2. ¿Por qué elegir piezas de competencias distintas?**
+**2. ¿Qué convierte a un personaje en tokenismo?**
 
 <details><summary>Respuesta</summary>
 
-Porque cinco variantes de la misma tarea demuestran una sola cosa. Repartir permite al lector ver el alcance del perfil.
+Que exista para que se vea la inclusión, sin deseos, agencia ni vínculos propios, o que su función sea enseñar algo al protagonista.
 
 </details>
 
-**3. ¿Basta cambiar el nombre del autor para anonimizar?**
+**3. ¿Por qué se pide cifra absoluta además de porcentaje?**
 
 <details><summary>Respuesta</summary>
 
-No. Título, lugar, argumento o detalles singulares pueden identificarlo. Si la historia es reconocible, hace falta reconstruir o pedir permiso.
+Porque en catálogos pequeños un título mueve mucho el porcentaje. La cifra absoluta permite juzgar cuánto pesa el cambio.
 
 </details>
 
-**4. ¿Qué aporta escribir las alternativas descartadas?**
+**4. ¿Qué hace una auditoría si no tiene datos fiables sobre el origen de las autoras?**
 
 <details><summary>Respuesta</summary>
 
-Muestran que hubo una decisión y con qué criterio se tomó, que es justamente lo que el producto final no revela.
+Lo declara como límite y no lo rellena adivinando. Puede recoger datos voluntarios con consentimiento informado y protección adecuada, verificando la ley aplicable.
 
 </details>
 
-**5. ¿Cómo presentas un trabajo colectivo?**
+**5. ¿Por qué perfeccionar al único personaje de un grupo no resuelve el problema?**
 
 <details><summary>Respuesta</summary>
 
-Con el contexto del equipo y la descripción exacta de lo tuyo, sin atribuirte el resto ni esconder tu parte.
+Porque sigue cargando con representar a todo el grupo y pierde complejidad. La solución es que haya varios, con defectos y virtudes, y que ninguno sea el portavoz de todos.
 
 </details>
 
-**6. ¿Cuándo un ejercicio de clase es evidencia válida?**
+**6. ¿Qué diferencia una meta de proceso de una meta de resultado?**
 
 <details><summary>Respuesta</summary>
 
-Cuando muestra un método sobre un problema realista, está declarado como ejercicio con material ficticio o propio y corresponde a la competencia que se afirma.
+La de proceso cambia cómo se busca, lee y contrata; la de resultado fija una cantidad final. La primera es más difícil de cumplir solo de fachada, pero conviene comprobar que produce efectos.
 
 </details>
 
-**7. ¿Por qué mostrar un presupuesto ficticio y no uno real?**
+**7. ¿Qué riesgos tiene modificar una obra antigua?**
 
 <details><summary>Respuesta</summary>
 
-Porque las cifras reales pueden ser confidenciales. El ficticio muestra la lógica y los supuestos, que es lo que se evalúa.
+Engañar al lector si no se declara, alterar la obra sin consentimiento de quien tenga derechos, y perder contexto histórico. Alternativas: anotar, prologar o informar.
+
+</details>
+
+**8. ¿Cómo evitarías que dos lectores clasifiquen de forma muy distinta?**
+
+<details><summary>Respuesta</summary>
+
+Definiendo cada categoría con ejemplos, clasificando una muestra por separado, discutiendo discrepancias y ajustando las reglas antes de seguir.
 
 </details>
 
@@ -377,86 +330,77 @@ Porque las cifras reales pueden ser confidenciales. El ficticio muestra la lógi
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Portafolio | portfolio | Selección comentada de trabajos que sostiene afirmaciones de competencia. |
-| Pieza de portafolio | artifact | Producto o registro incluido como evidencia. |
-| Caso | case study | Presentación de una pieza con contexto, problema, decisión y resultado. |
-| Anonimización | anonymization | Eliminación de datos que permitan identificar a una persona u obra. |
-| Contribución | contribution | Parte que una persona o herramienta aportó a un trabajo compartido. |
-| Criterio de selección | selection criterion | Razón por la que una pieza se incluye o se descarta. |
-| Reflexión | reflection | Análisis propio de las decisiones tomadas y de lo que se cambiaría. |
-| Versionado | versioning | Registro numerado y fechado de los cambios de un documento. |
+| Representación | representation | Modo en que una obra o catálogo muestra a personas y colectivos. |
+| Diversidad | diversity | Variedad de voces, personas, temas y formas presentes. |
+| Inclusión | inclusion | Condiciones para que personas diversas participen y decidan. |
+| Estereotipo | stereotype | Idea fija y simplificada aplicada a cada miembro de un grupo. |
+| Tokenismo | tokenism | Inclusión simbólica sin peso ni complejidad. |
+| Agencia | agency | Capacidad de un personaje de actuar por razones propias. |
+| Auditoría de catálogo | catalogue audit | Revisión sistemática de obras con criterios declarados. |
+| Unidad de análisis | unit of analysis | Elemento que se cuenta o clasifica. |
+| Borrado | erasure | Supresión o transformación que oculta una identidad. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `portafolio-editor.md`: cinco evidencias con su reflexión y el criterio de selección.
+El artefacto es `auditoria-catalogo.md`: auditoría de un catálogo o colección con criterios, resultados y acciones propuestas.
 
 Lista de verificación:
 
-- El destinatario y la decisión están escritos.
-- Cinco piezas cubren competencias distintas.
-- Cada una tiene contexto, problema, decisión, resultado y aprendizaje.
-- Tu contribución es inequívoca.
-- Ninguna expone material ajeno sin permiso.
-- El material ficticio está señalado.
-- El uso de IA está declarado.
-- Los archivos se abren sin tu cuenta y tienen nombres descriptivos.
-- Hay criterio de selección y descartes anotados.
+- La pregunta y la decisión posible están escritas.
+- Cada categoría tiene definición y opción «no determinable».
+- No se infieren características personales por nombre o apariencia.
+- Hay cifras absolutas y lectura cualitativa.
+- Cada acción se une a un hallazgo y tiene responsable y plazo.
+- Se declaran los límites.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Selección | Acumulación | Cinco piezas pertinentes | Justifica descartes y orden |
-| Reflexión | Descripción del producto | Decisión y aprendizaje | Alternativas y supuestos frágiles |
-| Integridad | Autoría difusa o datos expuestos | Autoría clara y datos protegidos | Declara límites y permisos |
-| Acceso | Confuso o no abre | Índice y nombres claros | Accesible y fechado |
+| Criterios | Vagos o ausentes | Definidos y aplicados | Probados entre dos lectores |
+| Resultados | Impresiones | Cifras y ejemplos | Distingue ausencia de dato de ausencia real |
+| Acciones | Declaraciones | Concretas y asignadas | Con forma de comprobar su efecto |
+| Respeto | Adivina datos | Usa datos declarados | Explica consentimiento y protección |
 
 ## Límites
 
-Un portafolio muestra lo que escogiste; no prueba cómo trabajas bajo presión continuada ni cómo tratas a un equipo. Para eso hacen falta referencias, conversación y, a veces, una prueba. Tampoco garantiza contratación ni ingresos: las expectativas cambian entre países, sellos y puestos, y conviene preguntar qué se pide en cada caso.
+No se fija aquí una lista de categorías válida para todos. Qué identidades son relevantes, cómo se nombran y qué datos pueden recogerse cambian por país y comunidad. La recogida de datos sensibles depende de la ley aplicable; verifica antes y busca asesoría si hace falta. No es asesoría legal.
 
-La forma también varía. En algunos entornos se prefiere un documento breve; en otros, un sitio o una carpeta compartida; en muchos, nadie pide portafolio y lo valoran cuando lo ofreces de forma concisa.
+La clase no decide qué se debe publicar ni prohíbe temas. Tampoco mide el efecto real de una representación en lectores, que requeriría estudios. Las lecturas cualitativas son interpretaciones discutibles. Si usas IA para clasificar, ten en cuenta que puede reproducir sesgos y adivinar identidades; no la uses para inferir características de personas y declara su uso.
 
-Sobre derechos: publicar una pieza puede afectar bases de concursos, contratos de exclusividad o la primera publicación de un texto. Revisa antes; la respuesta depende de cada contrato y de la ley aplicable, y esto no es asesoría legal. Sobre datos personales: nombres, correos y opiniones sobre autores son información sensible que no corresponde mostrar.
+En accesibilidad, la auditoría puede incluir si los libros tienen textos alternativos y formatos legibles, porque excluir por formato también es excluir. En derechos, no copies páginas enteras ni cubiertas sin permiso en informes que circulen fuera del equipo.
 
-Sobre inteligencia artificial: no subas manuscritos ajenos a un servicio externo para que te ayude a resumirlos. Las condiciones de cada servicio cambian y la confidencialidad del original no es tuya para ceder. Verifica vigencia antes de usar cualquier herramienta.
+### ¿Auditar no encorseta la creación?
 
-Sobre accesibilidad: describe las imágenes, no confíes en el color y ofrece texto seleccionable.
+Puede hacerlo si la tabla se convierte en requisito para cada manuscrito. Por eso la auditoría mira el conjunto y orienta la búsqueda, mientras que cada obra conserva el derecho a ser pequeña, concreta y sobre pocas personas. Una novela sobre dos hermanos encerrados en una casa no necesita cumplir nada. Lo que la editorial vigila es que su catálogo, sumado, no repita siempre la misma casa.
 
-### ¿Puedo incluir trabajos hechos sin pago?
+### ¿Qué hago si el resultado incomoda al equipo?
 
-Sí, si tienes derecho a mostrarlos y se describen con exactitud. El pago no hace más o menos verdadera una competencia; la autoría clara, sí.
+Presenta primero las definiciones, después las cifras y al final las propuestas. Cuando las personas conocen cómo se contó, discuten el hallazgo y no tu intención. Si alguien duda de una categoría, invítalo a clasificar una muestra; la discrepancia se vuelve una mejora del criterio.
 
-### ¿Cuánto debe ocupar?
+### ¿Una editorial pequeña puede hacer esto?
 
-No hay una extensión obligatoria. Como orientación de trabajo, una presentación breve, cinco casos de media a una página y los archivos anexos suelen bastar. Lo que sobre irá a un anexo que el lector puede no abrir, y conviene escribirlo sabiendo eso: la información decisiva no puede vivir solo allí.
-
-### ¿Debo incluir una pieza que salió mal?
-
-Puede ser valiosa si el fallo está analizado y ya no expone a nadie. Un caso en que un cambio de último minuto produjo un error, seguido del control que añadiste, muestra madurez. No la uses si el fallo implica responsabilidad de terceros o si no puedes contarlo sin culpar.
-
-### ¿Qué pasa si no tengo ninguna experiencia real?
-
-Construye casos ficticios con problemas realistas y dilo. Un método visible sobre material inventado permite a quien lee juzgar tu criterio, y es mejor que una lista de afirmaciones.
+Sí, a escala. Quince títulos y cuatro categorías se revisan en una tarde. Lo valioso es repetir la medición con los mismos criterios y ver qué cambia.
 
 ## Fuentes
 
-- F. Leon Paulson, Pearl R. Paulson y Carol A. Meyer, «What makes a portfolio a portfolio?», *Educational Leadership*, 1991. Qué respalda: el portafolio como colección seleccionada con reflexión del propio autor (sugerida, no consultada en esta versión).
-- John Zubizarreta, *The Learning Portfolio: Reflective Practice for Improving Student Learning*. Qué respalda: la relación entre evidencia, reflexión y colaboración en portafolios de aprendizaje (sugerida, no consultada en esta versión).
-- Donald A. Schön, *The Reflective Practitioner*, Basic Books, 1983. Qué respalda: la reflexión sobre la acción como forma de aprender del trabajo profesional (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: alternativas de texto, uso del color y documentos perceptibles (sugerida, no consultada en esta versión).
+- UNESCO, *Convención sobre la protección y la promoción de la diversidad de las expresiones culturales*, 2005, https://www.unesco.org/creativity/en/2005-convention. Qué respalda: la existencia de un marco internacional sobre diversidad de expresiones culturales (oficial, consultada el 2026-12-27).
+- Rudine Sims Bishop, «Mirrors, Windows, and Sliding Glass Doors», 1990. Qué respalda: la idea de que los libros pueden servir de espejo, ventana y puerta para lectores jóvenes (sugerida, no consultada en esta versión).
+- Chimamanda Ngozi Adichie, *The Danger of a Single Story*, conferencia, 2009. Qué respalda: la crítica al relato único sobre un grupo (sugerida, no consultada en esta versión).
+- Edward W. Said, *Orientalismo*, 1978. Qué respalda: el análisis de cómo se construye la imagen de otros desde una posición de poder (sugerida, no consultada en esta versión).
+- Cooperative Children's Book Center, Universidad de Wisconsin-Madison, estadísticas de diversidad en libros infantiles. Qué respalda: un ejemplo de recuento sistemático con criterios declarados (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Este portafolio reúne evidencias de Corrección y edición profesional y de Editorial tradicional y cargos, y se apoya en Rúbricas de evidencia para elegirlas. Autoevaluación y coevaluación te dará una segunda lectura; Certificación interna de competencias lo tomará como insumo principal.
+Esta clase aplica el método de Ética editorial: principios al conjunto de un catálogo y usa la atención a la firma de Integridad académica y autoría. Se conecta con Personaje y casting en el guion y con Bibliodiversidad y pluralidad editorial, que observa la variedad a escala de mercado y no solo de una casa.
 
-El siguiente paso es Portafolio profesional del escritor. La lógica es la misma, pero la pregunta cambia: ya no se trata de mostrar decisiones sobre textos ajenos, sino de mostrar una voz y un proceso propios. Guarda tus criterios de selección para compararlos.
+El siguiente paso es Sensibilidad cultural y lectores sensibles. La auditoría muestra dónde hay huecos y riesgos; allí aprenderás cómo leer un manuscrito sobre una experiencia que su autor no vivió. Guarda `auditoria-catalogo.md`; la compararás con la revisión de un texto concreto.
 
 ---
 
 <div align="center">
 
-**[← Clase 49.02](../../49/02/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.04 →](../../49/04/README.md)**
+**[← Clase 49.02](../../49/02/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.04 →](../../49/04/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

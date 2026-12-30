@@ -1,540 +1,461 @@
 <div align="center">
 
-# 📗 Clase 24.09 — LaTeX
+# 📗 Clase 24.09 — Precio, impresión y regalías
 
-**Bloque 24 · Software y producción editorial · clase 9 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 9 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.08](../../24/08/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.10 →](../../24/10/README.md)**
+**[← Clase 24.08](../../24/08/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.10 →](../../24/10/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-En «Markdown» y en «Pandoc y conversión de formatos» escribiste con marcas y convertiste un texto a varios formatos. Viste que el PDF necesita un motor de composición externo, y que a menudo ese motor pertenece a la familia de LaTeX. De «Word y estilos» traes la idea central: declarar la función de cada parte y dejar que una regla decida el aspecto. LaTeX la lleva más lejos que ningún programa que hayas visto en el bloque.
+Ya sabes preparar formatos, archivos, identificadores y metadatos. Ahora llega la pregunta que más curiosidad despierta: «¿Cuánto voy a ganar?». La respuesta honesta empieza por otra: «¿Cuánto queda de cada venta y cuántas ventas harías falta para recuperar lo que invertiste?».
 
-TeX es un sistema de composición tipográfica creado por Donald Knuth, informático que quería que sus libros de matemáticas se compusieran bien. LaTeX es un conjunto de órdenes construido sobre TeX, iniciado por Leslie Lamport, que permite trabajar con ideas como capítulo, sección, teorema o bibliografía en lugar de decidir cada espacio. Se distribuye libremente y sigue mantenido por un proyecto colectivo.
+El caso es ficticio. Alejandro Ortiz escribió un libro de ejercicios de escritura de 180 páginas. Su idea inicial era poner el precio «como los demás» porque había visto libros parecidos a un valor que le pareció razonable. Cuando hizo la cuenta, descubrió que por ejemplar recibiría menos de lo que creía y que, sumando corrector, diseñador y pruebas, necesitaría vender varios cientos para recuperar lo gastado. No era una mala noticia; era la primera información útil.
 
-El caso conductor es ficticio. Hermelinda Castaño, profesora de secundaria, escribe un cuaderno de física para sus alumnos: ecuaciones numeradas, referencias como «véase la ecuación 2.3», figuras, una pequeña bibliografía. En el procesador, cada vez que inserta un ejercicio los números se descuadran. Quiere saber si LaTeX le conviene.
-
-Vas a producir un documento breve con referencias cruzadas, bibliografía y PDF generado.
+Vas a producir una **hoja de costos y regalías con tres escenarios de precio** en `precios-regalias.csv` o una hoja equivalente, acompañada de `decision-precio.md`. Todas las cifras de esta clase son inventadas. Los porcentajes, costos de impresión e impuestos reales se consultan en la fuente oficial y se anotan con fecha.
 
 ## Resultados de aprendizaje
 
-Al finalizar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué hacen el motor, el formato, la clase y los paquetes en un documento LaTeX.
-2. Escribir un documento con preámbulo, estructura de secciones, listas, figuras y tablas.
-3. Numerar ecuaciones y usar etiquetas y referencias que se actualizan solas.
-4. Preparar una base bibliográfica, citar y generar la lista de obras.
-5. Leer el registro de compilación y resolver los errores y avisos más frecuentes.
-6. Valorar con criterios si LaTeX conviene para un proyecto, incluidos accesibilidad y entrega a terceros.
+1. Descomponer el precio de un libro en impuestos, parte del canal, costo de producción y regalía.
+2. Calcular la regalía en modelos de porcentaje sobre precio de lista y de descuento mayorista.
+3. Obtener el precio mínimo de un formato impreso y explicar qué significa.
+4. Calcular el punto de equilibrio de tu inversión con supuestos explícitos.
+5. Comparar tres escenarios de precio considerando lector, mercado y costos.
+6. Planificar la revisión del precio con fechas y criterios.
 
 ## Por qué importa
 
-El problema auténtico de los textos técnicos es la coherencia bajo cambios. Un libro con decenas de ecuaciones, figuras y remisiones es una red: mover una pieza cambia números en muchos sitios. Mantenerla a mano es lento y deja errores que el lector descubre cuando «la figura 4» no es la figura 4.
+El precio es la única decisión que se traduce directamente en dinero, y la que más se toma sin cuentas. Un precio demasiado bajo puede no cubrir la impresión; uno demasiado alto puede frenar la venta; y uno copiado puede ignorar que tu libro tiene más páginas, color o tapa dura. Además, el precio comunica: un valor muy lejano a lo habitual hace que el lector se pregunte qué pasa.
 
-LaTeX resuelve esa red con nombres en lugar de números. Tú escribes «la ecuación cuyo nombre es caída libre» y el sistema calcula qué número le toca. Además compone párrafos y fórmulas con una calidad que explica su presencia en la publicación académica. A cambio, escribes órdenes, lees mensajes a veces oscuros y aceptas que cambiar el diseño puede ser laborioso.
+Las plataformas presentan la regalía como un porcentaje. El porcentaje solo no dice nada: importa sobre qué base se aplica y qué se resta después. Dos porcentajes distintos pueden dar el mismo dinero o uno mayor resultar peor.
 
 | Tema | Mecanismo | Por qué importa |
-|---|---|---|
-| Fuente de texto | Órdenes y contenido en un archivo plano | Se versiona y se revisa |
-| Clases | Definen el diseño de un tipo de documento | Un libro y un artículo se comportan distinto |
-| Paquetes | Añaden funciones | Fórmulas, imágenes, idioma, bibliografía |
-| Etiquetas y referencias | El número se calcula | Los cambios no rompen remisiones |
-| Bibliografía | Datos separados del texto | Una sola fuente de datos, varios estilos |
-| Registro | Informa errores y avisos | Sin leerlo no sabes si salió bien |
+| --- | --- | --- |
+| Base de cálculo | Precio con o sin impuestos, con o sin descuento | Cambia el resultado aunque el porcentaje sea igual |
+| Costo de impresión | Parte fija más parte por página | Marca el piso del precio impreso |
+| Entrega digital | Algunos canales descuentan según tamaño | Afecta libros con muchas imágenes |
+| Costos propios | Se pagan una vez, vendas lo que vendas | Determinan cuántas ventas necesitas |
+| Mercado | Otros libros y expectativas | Limita lo que el lector aceptará |
 
 ## La idea, paso a paso
 
-### Componer no es escribir en pantalla
+### El viaje del dinero
 
-En un procesador ves la página mientras escribes. En LaTeX escribes una fuente y la compilas: el programa lee todo, calcula dónde va cada cosa y produce un PDF. Compilar significa traducir la fuente a la salida.
+![Secuencia del dinero desde el precio que paga el lector, pasando por impuestos, comisión e impresión, hasta la regalía y los costos propios](../../../assets/diagramas/clases/24-09-1.svg)
 
-Esta separación permite que el sistema tome decisiones mirando el conjunto. Por ejemplo, al partir un párrafo en líneas no decide línea por línea, sino buscando un buen reparto para el párrafo entero. También implica que no puedes arrastrar una figura con el ratón: describes lo que quieres y el sistema la coloca según sus reglas.
+La figura sigue el dinero en orden. Lo que se ve es que la regalía no es el último escalón: debajo quedan tus costos y tus impuestos. La conclusión es que un número de regalía alto no significa ganancia. El orden puede variar según el canal: en algunos, la tienda aplica su porcentaje al precio con impuestos ya descontados; en otros, la operación es distinta. Por eso la figura es un mapa de preguntas, no una fórmula única.
 
-![Cuatro capas anidadas: el motor que compone, el formato LaTeX, la clase y paquetes elegidos y el contenido del autor](../../../assets/diagramas/clases/24-09-2.svg)
+Para no perderte, define las palabras. El **precio de lista** (o PVP) es el precio que fijas como referencia. El **precio neto** es el que queda tras restar el impuesto al consumo, como el IVA en los países que lo aplican. La **comisión** o **parte del canal** es lo que la tienda o distribuidor retiene. El **costo de impresión** es lo que cuesta fabricar cada ejemplar bajo demanda. La **regalía** es lo que te liquidan por cada venta.
 
-La figura ordena las piezas. El motor es quien compone; LaTeX le añade órdenes comprensibles; la clase y los paquetes definen diseño y funciones; tú aportas el contenido. Cuando algo falla, saber en qué capa ocurre orienta la búsqueda. En la práctica las capas se entremezclan y un paquete puede modificar mucho el comportamiento de una clase.
+### Modelo 1: regalía sobre el precio de lista
 
-### Instalar o usar en línea
+Muchas plataformas de autopublicación calculan así el impreso:
 
-Puedes instalar una distribución, que es un conjunto de motores, paquetes y herramientas, o usar un editor en línea que compila en sus servidores. La instalación funciona sin conexión y te da control de versiones; ocupa bastante espacio. El servicio en línea evita instalar y facilita colaborar, pero tus textos se alojan en un tercero y sus límites y condiciones cambian. Si tu material es inédito o contiene datos de alumnos, piensa dónde lo subes. Las condiciones de esos servicios no se consultaron para esta versión: léelas y anota la fecha.
+> regalía = porcentaje × precio de lista sin impuestos − costo de impresión
 
-Hay varios motores. El más antiguo de uso común es pdfLaTeX. LuaLaTeX y XeLaTeX manejan con comodidad caracteres de muchas escrituras y permiten usar las fuentes instaladas en el sistema. Para un texto en español con fuentes estándar cualquiera sirve; si necesitas una fuente concreta del sistema, usa uno de los dos últimos.
+Y en el ebook, con frecuencia:
 
-### El documento mínimo
+> regalía = porcentaje × precio de lista sin impuestos − costo de entrega, si existe
 
-Un documento tiene dos partes: el preámbulo, donde se configura, y el cuerpo, donde está el contenido.
+Ejemplo **inventado**. Precio 16,00 sin impuestos; porcentaje 60 %; impresión 5,10. La parte del porcentaje es 9,60; menos 5,10, la regalía es 4,50.
 
-```latex
-\documentclass[11pt]{book}
-\usepackage[spanish]{babel}
-\usepackage{amsmath}
-\usepackage{graphicx}
-\usepackage[hidelinks]{hyperref}
+Atención al orden. Restar primero la impresión y aplicar después el porcentaje daría (16,00 − 5,10) × 0,60 = 6,54. Es otra cuenta y otro resultado. Antes de fiarte de cualquier cifra, lee cómo describe el canal su cálculo y reproduce el ejemplo que ofrezca.
 
-\title{Cuaderno de movimiento}
-\author{Hermelinda Castaño (ficticia)}
+Algunas plataformas tienen dos opciones de porcentaje para ebook según el rango de precio y el territorio, y cambian las condiciones: los libros fuera del rango pueden recibir el porcentaje menor. También puede haber un porcentaje distinto para impreso según el precio, o para ventas en canales ampliados. Verifica vigencia y no memorices cifras.
 
-\begin{document}
-\maketitle
-\tableofcontents
+### Modelo 2: descuento al mayorista o librería
 
-\chapter{Caída}
-Un cuerpo que cae desde el reposo aumenta su rapidez.
+Cuando tu libro llega a librerías a través de un distribuidor, lo habitual es fijar un **descuento**: la parte del precio de lista que se concede a quien compra para revender. La cuenta típica es:
 
-\end{document}
-```
+> regalía = precio de lista × (1 − descuento) − costo de impresión
 
-Las órdenes empiezan con una barra invertida. Los argumentos obligatorios van entre llaves y las opciones entre corchetes. Un entorno empieza con una orden de inicio y termina con la de fin del mismo nombre; si falta el cierre, habrá error.
+Ejemplo inventado: precio 16,00; descuento 45 %; impresión 5,10. El librero paga 8,80 y tu regalía es 3,70. Con un descuento del 30 % sería 11,20 − 5,10 = 6,10. El descuento mayor no solo te cuesta dinero: puede ser condición para que una librería acepte encargarlo. La clase sobre IngramSpark lo desarrolla.
 
-Algunos signos tienen un significado especial: el porcentaje comienza un comentario, el signo de dólar abre fórmulas, el ampersand separa columnas, la almohadilla y el guion bajo tienen usos propios. Para escribirlos literalmente hay que precederlos de una barra invertida. El olvido más clásico: escribir «50% de descuento» y ver desaparecer el resto de la línea, porque quedó comentado.
+![Comparación entre regalía sobre precio de lista menos impresión y modelo de descuento mayorista en el que recibes precio menos descuento menos impresión](../../../assets/diagramas/clases/24-09-2.svg)
 
-El porcentaje, por otra parte, es útil: permite dejar notas en la fuente que no saldrán en el PDF. Saldrán, eso sí, si compartes la fuente.
+Los dos modelos de la figura tienen apariencia distinta y la misma lógica: una parte para quien vende y otra para fabricar. Sirve para no comparar porcentajes que significan cosas opuestas. En el primero, el porcentaje es lo que **recibes** antes de imprimir; en el segundo, el descuento es lo que **cedes**. Deja de valer si un canal combina ambos o añade tarifas, así que siempre lee la definición.
 
-### Clase y diseño
+### El costo de impresión
 
-La primera línea elige la clase. Entre las estándar están `article`, `report` y `book`. Las colecciones `KOMA-Script` y `memoir` ofrecen clases más configurables para libros. La clase decide márgenes, encabezados, cómo se ve un capítulo y si hay páginas pares e impares distintas.
+En impresión bajo demanda, el costo por ejemplar suele tener una parte fija y otra variable por página, que dependen de tinta (blanco y negro o color), tipo de papel, tamaño y país de fabricación. De ahí salen tres consecuencias.
 
-El tamaño de página y los márgenes se ajustan con el paquete `geometry`. Para un cuaderno impreso, decide primero el formato físico, porque afecta a todo lo demás. Las imprentas fijan medidas, márgenes interiores y sangrado que dependen del servicio y cambian; no se consultaron para esta versión. Revísalos antes de componer el interior definitivo.
+Primera: **el número de páginas importa**. Un interior con márgenes generosos o letra grande tiene más páginas y cuesta más. Es una decisión de legibilidad con efecto económico; no reduzcas la letra hasta que cueste leer solo para ahorrar unas décimas.
 
-Un consejo que ahorra disgustos: elige una clase adecuada y modifícala poco. La tentación de rehacer el diseño a base de órdenes sueltas produce preámbulos enormes que nadie entiende.
+Segunda: **el color multiplica el costo**. Un libro con algunas fotografías en color puede pagar color en todas las páginas, según las opciones del servicio.
 
-### Idioma
+Tercera: **el país de fabricación cambia el costo**. El mismo libro puede imprimirse más caro en un mercado que en otro, y tu regalía por mercado será distinta aunque fijes precios equivalentes.
 
-El paquete `babel` con la opción del español cambia los nombres automáticos, como «Capítulo», «Índice» o «Figura», y aplica la partición de palabras correcta. También introduce convenciones que pueden sorprender, como ciertas abreviaturas con signos o la forma de nombrar las tablas. La documentación del módulo para español explica cómo activar o desactivar cada una. Si un signo se comporta de forma extraña, mira allí antes de culpar a tu código.
+El **precio mínimo** es el que hace cero la regalía. En el primer modelo, impresión dividida por porcentaje: 5,10 / 0,60 = 8,50. En el segundo, impresión dividida por (1 − descuento): 5,10 / 0,55 ≈ 9,27. No es el precio que debes poner; es la línea bajo la cual pierdes.
 
-Declarar el idioma afecta a la composición: con las reglas de otro idioma, las palabras se cortan mal al final de línea.
+### Impuestos en el precio
 
-### Estructura y listas
+En muchos países el impuesto al consumo está incluido en el precio que ve el lector; en otros se añade al pagar. En los primeros, tu porcentaje se calcula sobre el precio sin impuesto. Si fijas 17,00 con un impuesto ficticio del 10 %, el precio neto es 17,00 / 1,10 ≈ 15,45, y la regalía al 60 % con impresión 5,10 sería 9,27 − 5,10 = 4,17.
 
-Las órdenes de sección forman la jerarquía: `\chapter`, `\section`, `\subsection`. La numeración y el índice salen solos. No numeres a mano ni escribas «2.1» delante del título.
+No restes el porcentaje de impuesto al precio (17,00 − 10 % = 15,30): la operación correcta, cuando el impuesto va incluido, es dividir. Las tasas y cuáles aplican a libros impresos o digitales dependen de la ley de cada país y cambian. Esto no es asesoría tributaria.
 
-```latex
-\section{Antes de medir}
-Necesitarás:
-\begin{itemize}
-  \item una regla;
-  \item un cronómetro;
-  \item paciencia.
-\end{itemize}
+### Monedas y precios por mercado
 
-\begin{enumerate}
-  \item Marca la altura.
-  \item Suelta sin empujar.
-\end{enumerate}
-```
+Las plataformas permiten fijar precios por mercado o convertirlos automáticamente desde uno. La conversión automática puede producir cifras raras, como 14,87, y desactualizarse con el tipo de cambio. Revisa cada mercado importante y ajusta a los usos locales de precios, cuidando que cada uno cubra su propio costo de impresión y su impuesto.
 
-Los párrafos se separan con una línea en blanco, como en Markdown. No uses la orden de salto de línea para separar párrafos: produce espacios raros y confunde la composición.
+Ten presente además que recibirás pagos en una moneda que quizá no sea la tuya: el banco puede aplicar su tipo de cambio y comisiones. Tu regalía en la pantalla no es lo que llegará a tu cuenta.
 
-### Comillas, rayas y otros detalles del texto
+### Tus costos propios
 
-El texto corriente también tiene sus reglas. Las comillas del teclado no se convierten solas en comillas de apertura y cierre en todos los motores; conviene escribir los caracteres que quieres o usar un paquete que las gestione, como `csquotes`, que además permite cambiar de estilo en todo el documento. En español son habituales las comillas angulares en libros, con las inglesas para las citas dentro de citas, aunque las normas de cada editorial pueden pedir otra cosa.
+La regalía es por ejemplar; tu inversión se paga una vez. Incluye lo que gastes en corrección, edición, portada, maquetación, ilustraciones, permisos, códigos ISBN, pruebas, envíos y promoción. También conviene anotar tus horas aunque no las pagues, porque te dicen si el proyecto es sostenible.
 
-Los guiones son tres signos distintos. El corto une palabras; el mediano suele marcar intervalos de números; la raya abre diálogos e incisos. En la fuente puedes escribir uno, dos o tres guiones seguidos, o directamente el carácter. Escribir el carácter deja la fuente más clara para quien la revise.
+El **punto de equilibrio** es el número de ejemplares que recupera esa inversión:
 
-El espacio duro, que se escribe con la tilde, merece un hábito: úsalo entre un número y su unidad cuando no lo resuelva un paquete, entre la abreviatura y lo abreviado, y antes de una referencia. Evita que un «2» quede al final de línea y los «metros» al principio de la siguiente.
+> ejemplares para recuperar = costos propios / regalía por ejemplar
 
-Para resaltar, la orden de énfasis alterna la cursiva según el contexto: dentro de un párrafo ya en cursiva, el énfasis vuelve a redonda. Es un buen ejemplo de marca que declara función y no forma. Reserva la negrita para lo que de verdad funciona como señal de búsqueda, como un término definido.
+Ejemplo inventado: costos 900,00; regalía 4,50; se necesitan 200 ejemplares. Si la regalía es 3,70, hacen falta 244 (redondea siempre hacia arriba). Si el precio sube y la regalía llega a 5,40, serían 167, siempre que las ventas no bajen.
 
-### Matemáticas
+Observa la trampa de esa última condición. Subir el precio reduce el número de ventas necesarias, pero también puede reducir las que consigues. El punto de equilibrio no predice la demanda; solo te dice cuánto tienes que vender. La comparación honesta es: «¿Es razonable que este libro venda 244 ejemplares a ese precio, con el público que puedo alcanzar?».
 
-Las fórmulas dentro del texto van entre signos de dólar; las destacadas y numeradas, en entornos. El paquete `amsmath` amplía las posibilidades.
+### Tres escenarios, no uno
 
-```latex
-La velocidad crece de forma proporcional al tiempo, $v = g t$.
+Un solo precio oculta la incertidumbre. Trabaja con tres, por ejemplo bajo, medio y alto, y para cada uno calcula regalía, equivalencia y una estimación de ventas **declarada como supuesto**. Con supuestos inventados:
 
-\begin{equation}
-  h = \frac{1}{2} g t^{2}
-  \label{eq:caida}
-\end{equation}
-```
+| Precio | Regalía (60 %, impresión 5,10) | Para recuperar 900,00 | Ventas supuestas | Resultado antes de impuestos |
+| --- | --- | --- | --- | --- |
+| 12,00 | 2,10 | 429 | 350 | 735,00 − 900,00 = −165,00 |
+| 16,00 | 4,50 | 200 | 260 | 1.170,00 − 900,00 = 270,00 |
+| 21,00 | 7,50 | 120 | 130 | 975,00 − 900,00 = 75,00 |
 
-Para varias ecuaciones alineadas se usa el entorno `align`, marcando con un ampersand el punto de alineación. Las letras en modo matemático salen en cursiva porque representan variables. Las unidades y los nombres de funciones no son variables y deben ir en redonda; hay órdenes y paquetes dedicados a escribir magnitudes con unidades de forma coherente.
+Las ventas supuestas no son datos: son hipótesis que debes poder defender. La tabla muestra algo interesante dentro de este ejemplo: el precio bajo vende más pero pierde; el alto deja más por ejemplar y menos en total. El precio intermedio gana en este supuesto, y cambiaría si las ventas estimadas fueran otras. Por eso conviene una prueba de sensibilidad: repite con ventas 30 % menores en cada fila y mira cuál sigue en positivo.
 
-Un detalle del español: con la configuración de idioma, el separador decimal en las fórmulas puede convertirse de punto a coma. Decide qué convención sigue tu libro, mira cómo la controla el paquete de idioma y revísalo en el PDF.
+![Cuatro cuadrantes que cruzan margen alto o bajo por ejemplar con ventas altas o bajas para interpretar un precio](../../../assets/diagramas/clases/24-09-3.svg)
 
-El contenido físico de este ejemplo es simplificado: la relación supone que no hay resistencia del aire. Un libro para alumnos debe decir sus supuestos.
+La matriz ayuda a interpretar lo que ves después de publicar. Sirve para no atribuir todo al precio: margen bajo y pocas ventas indica que bajar más no ayudará. Deja de valer si se usa como diagnóstico automático; una ficha mala, una temporada o la falta de difusión producen el mismo cuadrante.
 
-### Teoremas, ejercicios y cajas propias
+### Qué mirar en el mercado
 
-Un libro didáctico repite estructuras: definiciones, ejemplos, ejercicios, soluciones. LaTeX permite declarar entornos numerados para cada una. Con el paquete `amsthm`, una línea en el preámbulo crea un entorno «ejercicio» que numera solo y se puede etiquetar y citar.
+Para situar el precio, busca libros comparables por formato, extensión, público y tipo de editor. Anota precio, páginas y si es autopublicado o de editorial. Evita comparar tu rústica de 180 páginas con un manual de 500 en color o con una novela de bolsillo de una gran editorial con grandes tiradas. No copies el precio; identifica el rango en que se mueve tu categoría y decide dónde te sitúas y por qué.
 
-```latex
-\theoremstyle{definition}
-\newtheorem{ejercicio}{Ejercicio}[chapter]
+El precio también tiene un efecto de percepción. Muy barato puede sugerir poca calidad en un libro práctico o profesional. Caro respecto del rango exige razones visibles: más contenido, mejor material o especialización.
 
-\begin{ejercicio}
-  \label{ej:balcon}
-  Estima la altura de un balcón a partir del tiempo de caída.
-\end{ejercicio}
-```
+### Ebook: gratis, barato y el costo de entrega
 
-El argumento entre corchetes final hace que la numeración reinicie en cada capítulo. La ganancia es la misma que con las ecuaciones: insertas un ejercicio nuevo y todos se renumeran, con sus remisiones.
+El ebook no tiene costo de impresión, pero algunos canales cobran un costo de entrega según el tamaño del archivo en ciertas condiciones. Un libro con muchas imágenes pesadas puede perder parte de la regalía. Comprime con criterio.
 
-Las soluciones plantean una decisión editorial antes que técnica. Pueden ir tras cada ejercicio, al final del libro o en un solucionario aparte para el profesorado. Existen paquetes que recogen las soluciones escritas junto a cada enunciado y las imprimen donde les digas, o no las imprimen. Si el libro del alumno y el del docente salen de la misma fuente, asegúrate de revisar el PDF del alumno buscando soluciones filtradas. Es el tipo de fallo que no perdona.
+Fijar un precio muy bajo o regalar el primer libro de una serie puede servir para atraer lectores a los siguientes; es una apuesta que funciona solo si hay siguientes y si la muestra gusta. No todos los canales permiten precio cero directamente, y algunos tienen reglas de coherencia de precio entre tiendas: si vendes más barato en otra parte, la plataforma puede ajustar el tuyo. Verifica vigencia antes de planear promociones.
 
-No conviertas todo en caja. Marcos de colores, fondos y filetes pueden ayudar a encontrar un ejemplo, y en exceso compiten entre sí. Además, si la distinción depende solo del color, se pierde en una impresión en blanco y negro y para quien no percibe ese color. Acompáñala siempre de un rótulo en palabras.
+### Venta directa y ejemplares de autor
 
-### Etiquetas y referencias cruzadas
+Si vendes tú mismo, en ferias o por tu sitio, la cuenta cambia: pagas la impresión de un ejemplar, envío si lo hay, comisiones de pago y tu tiempo, y conservas el resto. Los **ejemplares de autor** se compran a costo de impresión más envío, según las condiciones. Recuerda que estas ventas también generan obligaciones tributarias que dependen de la ley aplicable, y que quizá no suman en los rankings de las tiendas.
 
-Aquí está la razón de peso. Pones una etiqueta con un nombre en lo que quieras citar y la llamas después.
+### Cuándo se cobra
 
-```latex
-Como muestra la ecuación~\eqref{eq:caida}, la altura crece
-con el cuadrado del tiempo. Véase la figura~\ref{fig:montaje}
-en la página~\pageref{fig:montaje}.
-```
+La regalía no llega el día de la venta. Las plataformas liquidan por periodos y pagan con un desfase que puede ser de semanas o meses, a veces con un monto mínimo para emitir el pago y con retenciones si corresponde. Planifica tus gastos sin contar con dinero que todavía no existe y verifica las fechas y mínimos vigentes.
 
-La tilde produce un espacio que no permite separar la palabra del número al final de línea. Nombra las etiquetas con un prefijo que indique el tipo, como `eq:`, `fig:` o `sec:`; tus referencias serán legibles.
+### Precio de lanzamiento, cambios y revisión
 
-La etiqueta de una figura o tabla debe ir después de su pie, porque el número se asigna al crear el pie. Si la pones antes, la referencia mostrará otro número, a menudo el de la sección, y nadie te avisará.
+Un precio de lanzamiento rebajado puede impulsar ventas iniciales y reseñas, pero debes decir hasta cuándo y cumplirlo. Cambiar el precio a menudo confunde. Define un calendario de revisión, por ejemplo a los tres y seis meses, y qué dato te haría subir o bajar. Si cambias varias cosas a la vez (precio, portada, descripción), no sabrás cuál influyó.
 
-### Figuras y tablas flotantes
+Las leyes de algunos países regulan el precio de los libros, por ejemplo con precio fijo o límites al descuento. Si vendes allí, revisa la normativa vigente antes de publicar o promocionar. Depende de la ley aplicable; no es asesoría legal.
 
-Una figura en LaTeX suele ser un flotante: un elemento que el sistema puede mover para no dejar huecos.
+### Devoluciones y reembolsos
 
-```latex
-\begin{figure}[tbp]
-  \centering
-  \includegraphics[width=0.7\linewidth]{imagenes/montaje}
-  \caption{Montaje para medir tiempos de caída.}
-  \label{fig:montaje}
-\end{figure}
-```
+La regalía que ves puede reducirse después. Muchas tiendas permiten devolver ebooks dentro de ciertas condiciones, y en el circuito de librerías algunos distribuidores admiten que las librerías devuelvan ejemplares no vendidos. En ese caso la venta que creías cerrada se revierte y, según el acuerdo, puede cargarte además el costo del ejemplar o del envío de vuelta.
 
-Las letras entre corchetes indican preferencias: arriba, abajo, página de flotantes. Al principio desespera que la figura no quede «aquí». La solución sensata es no escribir «la figura de abajo», sino referirse a ella por número, y dejar los ajustes finos para el final, cuando el texto ya no cambie.
+La consecuencia para tu hoja es añadir una fila de **ventas netas**: ejemplares vendidos menos devueltos. Si no tienes datos, usa un supuesto prudente y decláralo. Ejemplo inventado: 200 ejemplares enviados a librerías con un 15 % de devoluciones son 170 ventas netas; si la devolución te cobra la impresión de 5,10 por cada uno de los 30 devueltos, hay además 153,00 de costo. El resultado cambia bastante respecto de la cuenta ingenua. Las reglas de devolución son del distribuidor elegido y debes leerlas antes de activar la opción.
 
-Las tablas usan el entorno `tabular`, donde una letra por columna indica la alineación, el ampersand separa celdas y la doble barra invertida termina la fila. El paquete `booktabs` ofrece filetes horizontales limpios. Las tablas complejas son de lo más trabajoso del sistema.
+### Cuántas veces vale la pena un descuento o una promoción
 
-### Bibliografía
+Una promoción reduce la regalía por unidad y solo compensa si las ventas suben lo suficiente. La pregunta se puede calcular. Si la regalía normal es 4,50 y en promoción baja a 2,10, necesitas vender 4,50 / 2,10 ≈ 2,14 veces más durante el periodo para ganar lo mismo. Con 20 ventas normales, necesitas al menos 43 en promoción.
 
-Los datos de las obras se guardan en un archivo aparte, con una entrada por obra y una clave.
+Esa cuenta deja fuera dos efectos posibles que conviene nombrar. A favor: nuevos lectores pueden comprar otros libros tuyos o dejar opiniones. En contra: parte de quienes compraron habrían pagado el precio normal más adelante, así que no son ventas adicionales. Por eso decide de antemano qué buscas con la promoción y cómo sabrás si lo lograste.
 
-```bibtex
-@book{iturbe2011,
-  author    = {Iturbe, Ramona},
-  title     = {Medir en el aula},
-  publisher = {Ediciones del Patio},
-  year      = {2011}
-}
-```
+### Varios formatos a la vez
 
-La obra es inventada. En el texto se cita por su clave con `\cite` o con las variantes que ofrezca tu paquete. Hoy un camino habitual es el paquete `biblatex` con el programa `biber`; otro, más antiguo y aún exigido por muchas revistas y editoriales, es `BibTeX` con estilos propios. Usa el que te pidan.
+Cada formato tiene su cuenta, pero el libro tiene una sola bolsa de costos. Si gastas 900,00 en preparar texto y portada, ese monto se recupera con las ventas de ebook y rústica juntas, no dos veces. Añade a la hoja la **mezcla de ventas**: qué proporción esperas de cada formato.
 
-El estilo de citas se elige en el preámbulo y se aplica a todas. Los datos, en cambio, los pones tú y el sistema no comprueba que sean ciertos. Verifica cada entrada contra la obra, especialmente las copiadas de catálogos automáticos o generadas por asistentes, que pueden inventar referencias verosímiles.
+Ejemplo inventado: regalía de rústica 4,50, de ebook 4,80 y de tapa dura 3,60, con una mezcla supuesta de 50 %, 40 % y 10 %. La regalía media es 4,50 × 0,50 + 4,80 × 0,40 + 3,60 × 0,10 = 2,25 + 1,92 + 0,36 = 4,53. Con costos totales de 900,00 más 200,00 adicionales de la tapa dura, 1.100,00, necesitas unas 243 ventas en total. Si la mezcla cambia hacia el formato de menor margen, el número sube. Esta es la razón por la que no conviene añadir formatos sin calcular su aporte: cada uno trae sus propios costos fijos.
 
-### Índice analítico
+### Diseñar la hoja para que no te engañe
 
-El índice de materias es distinto del índice de contenido. No sale de los encabezados: lo decides tú marcando en el texto los lugares que trata cada concepto. En LaTeX se usa la orden de índice junto a la palabra, y un paquete como `imakeidx` genera la lista con sus páginas.
+Una hoja de cálculo útil separa las **entradas** (precio, porcentaje, impresión, impuesto, costos propios, ventas supuestas) de los **resultados** (neto, regalía, equilibrio, total). Pinta las entradas de un color y protege las fórmulas. Cada entrada lleva al lado su fuente y su fecha. Si mañana cambia el costo de impresión, modificas una celda y todo lo demás se actualiza.
 
-La parte difícil no es la orden, sino el criterio. Un índice que recoge cada aparición de «velocidad» no sirve; el lector quiere las páginas donde se explica. Decide la forma de las entradas (singular o plural, sustantivo antes que verbo), agrupa las subentradas y revisa los sinónimos para que quien busque «rapidez» llegue al mismo sitio. Marcar al escribir ayuda, pero la revisión final se hace con el texto cerrado y leyendo el índice como lo leería un alumno perdido. Las páginas se actualizan solas; las decisiones, no.
+Añade comprobaciones: que la regalía no sea negativa, que el precio sea mayor que el mínimo y que la mezcla de formatos sume 100 %. Haz una fila de prueba con números redondos cuyo resultado conozcas de antemano: precio 10,00, 50 % y impresión 3,00 debe dar 2,00. Si la hoja no lo da, hay un error antes de que afecte a una decisión real.
 
-### Varias compilaciones y el registro
+No olvides la moneda de cada columna. Mezclar precios de un mercado con costos de otro es un error frecuente y muy difícil de ver, porque las cifras parecen plausibles. Si conviertes monedas, anota el tipo de cambio y la fecha.
 
-![Secuencia de cinco pasos: escribir la fuente, compilar, generar bibliografía, volver a compilar para fijar referencias y revisar el PDF y el registro](../../../assets/diagramas/clases/24-09-1.svg)
+### Cuándo la respuesta es «no publicar así»
 
-El diagrama explica un comportamiento que desconcierta: la primera vez, las referencias aparecen como signos de interrogación. En la primera pasada el sistema anota dónde quedó cada etiqueta; en la siguiente usa esas notas. La bibliografía requiere además ejecutar su programa entre medias. Herramientas como `latexmk` repiten las pasadas necesarias automáticamente. La figura no incluye índices analíticos ni glosarios, que añaden sus propios pasos.
+La cuenta puede decir que ningún precio razonable cubre lo necesario. No es un fracaso: es un resultado. Puedes reducir costos sin perder calidad (una portada más sencilla pero bien hecha), cambiar el producto, buscar una preventa o financiación, aceptar que será un proyecto sin recuperación y decirlo, o no publicarlo por ahora. Lo que no conviene es ocultar el problema con supuestos de ventas generosos para que la hoja cierre.
 
-Cada compilación genera un registro, un archivo con todo lo que pasó. Distingue dos niveles. Los errores detienen o dañan la salida: una orden desconocida, una llave sin cerrar, un entorno mal terminado. Los avisos permiten terminar: referencias sin definir, etiquetas duplicadas, cajas que sobresalen.
+También puede ocurrir lo contrario: la cuenta dice que un libro pequeño y barato de producir puede sostenerse con muy pocas ventas. Es un buen candidato para probar un público antes de invertir en uno mayor.
 
-Ante un error, lee el primero, no el último, porque los siguientes suelen ser consecuencia. El mensaje da un número de línea; el fallo puede estar un poco antes. Si no lo encuentras, comenta la mitad del documento y compila: así acotas dónde está. Es una búsqueda por mitades y funciona siempre que el error sea local.
+### Explicar el precio a quien te ayuda
 
-El aviso de caja demasiado llena significa que una línea se sale del margen porque no hubo forma aceptable de partirla. En pantalla apenas se nota; en papel se ve. Se arregla reescribiendo la frase, indicando dónde puede partirse una palabra o permitiendo más flexibilidad. Hazlo al final, cuando el texto esté cerrado.
+Si trabajas con un coautor, una ilustradora o una pequeña editorial, pon la cuenta sobre la mesa antes de publicar. Quien recibe una parte de la regalía debe saber sobre qué base se calcula, qué costos se descuentan antes del reparto y cada cuánto se paga. Un acuerdo que dice «mitad de las ganancias» sin definir qué es ganancia produce discusiones previsibles. Escribe la fórmula en el acuerdo, con un ejemplo numérico, y revisa con un profesional si el monto lo justifica; los efectos legales dependen de la ley aplicable.
 
-### Proyectos grandes
-
-Un libro se divide en archivos: uno principal con el preámbulo y uno por capítulo, incluidos con `\include` o `\input`. Reúne tus órdenes propias en el preámbulo o en un archivo de estilo.
-
-Las órdenes propias son el equivalente de los estilos de carácter. Si defines una orden para los términos nuevos, puedes cambiar su aspecto en un solo lugar y usarla después para alimentar el índice.
-
-```latex
-\newcommand{\termino}[1]{\textbf{#1}\index{#1}}
-```
-
-Nombra por función, no por apariencia. Una orden llamada «azulgrande» dejará de tener sentido el día que sea roja.
-
-Guarda la fuente, las imágenes y la bibliografía juntas. Los archivos auxiliares que genera la compilación pueden borrarse y recrearse; no los trates como parte del original. Esto hace que un proyecto LaTeX se lleve muy bien con el control de versiones, que verás en la clase siguiente.
-
-### Seguridad y accesibilidad
-
-Un documento LaTeX es en cierta medida un programa. Algunas configuraciones permiten que durante la compilación se ejecuten órdenes del sistema. No actives esa posibilidad para archivos que no entiendes y ten cuidado con proyectos descargados.
-
-La accesibilidad es un punto débil histórico: un PDF de LaTeX puede verse impecable y carecer de la estructura que necesita un lector de pantalla, y las fórmulas son especialmente difíciles. El proyecto LaTeX trabaja en la producción de PDF etiquetado y la situación cambia. Si tu material debe ser accesible, comprueba qué admite la versión que usas, prueba con las herramientas reales y considera ofrecer además una versión HTML. Que compile no dice nada sobre si se puede leer con apoyo técnico.
-
-### Entregar a otros
-
-Antes de enviar tu trabajo, pregunta qué espera recibir la otra parte. Puede ser solo el PDF, la fuente completa o un formato de procesador. Si es la fuente, envía una carpeta que compile desde cero en otro equipo: archivo principal, capítulos, imágenes, bibliografía, tus archivos de estilo y una nota con el motor y la orden. Pruébalo tú mismo copiando la carpeta a un lugar nuevo, porque es frecuente que dependa de un archivo que solo está en tu ordenador.
-
-Si usaste una fuente tipográfica del sistema, el destinatario quizá no la tenga y su copia saldrá distinta o no compilará. Indica cuál es y comprueba su licencia antes de enviarla. Si la otra parte solo lee PDF y anota sobre él, acuerda que las correcciones se hacen en tu fuente y que cada ronda lleva fecha.
-
-Revisa además lo que viaja sin querer. Los comentarios con porcentaje pueden contener notas sobre personas, versiones descartadas o soluciones. Limpiarlos antes de entregar es parte del trabajo.
-
-### Cuándo conviene y cuándo no
-
-![Cuatro cuadrantes que cruzan mucha o poca complejidad estructural con equipo que domina o no domina LaTeX](../../../assets/diagramas/clases/24-09-3.svg)
-
-La matriz resume la decisión. La estructura incluye fórmulas, referencias, índices y bibliografía. El dominio incluye a todos los que deban tocar la fuente. Los cuadrantes son tendencias, no reglas: una editorial puede exigir su propia plantilla y eso decide por ti, o prohibirla porque maqueta en otra herramienta.
-
-LaTeX es excesivo para una novela sencilla si nadie lo conoce. También complica la corrección con personas que solo usan procesador: la conversión de ida y vuelta es imperfecta. Para libros muy visuales, con composición página a página, una herramienta de autoedición resulta más natural.
-
-### Cómo aprender sin ahogarse
-
-La curva de aprendizaje se suaviza si no intentas aprenderlo todo antes de escribir. Empieza por un documento que compile y añade una cosa cada vez, compilando después de cada una. Cuando algo falle, sabrás que la causa está en lo último que tocaste. Guarda una copia del último estado que funcionaba antes de probar un paquete nuevo.
-
-Lleva un cuaderno propio con los fragmentos que ya entiendes: cómo insertar una figura, cómo citar, cómo escribir una magnitud. Será tu referencia más útil, porque está adaptado a tu libro. Cuando busques ayuda, prefiere la documentación del paquete a un fragmento sin fecha: se abre desde la distribución o desde el archivo oficial de paquetes y explica las opciones de la versión que tienes.
-
-Si el proyecto tiene plazo, reserva el aprendizaje antes y no durante. Componer un capítulo de prueba con todos los elementos difíciles, como una tabla ancha, una ecuación larga y una figura grande, muestra en una semana los problemas que de otro modo aparecerían en el último mes.
-
-Ese capítulo de prueba sirve además para hablar con quien vaya a imprimir o a publicar. Con páginas reales delante es más fácil preguntar por márgenes, tamaños y fuentes, y corregir el rumbo cuando todavía cuesta poco. Apunta las respuestas y su fecha en la bitácora, junto con lo que quede pendiente de confirmar.
+La misma transparencia sirve contigo. Una hoja que distingue lo que entra de lo que se queda evita presentarte a ti mismo un éxito que no existe, y te deja ver a tiempo cuándo un proyecto necesita otro canal, otro formato u otro ritmo.
 
 ## Ejemplo guiado
 
-El material es ficticio y simplificado.
+### Caso 1: la hoja de Alejandro
 
-### El cuaderno que se descuadraba
+Todos los datos son ficticios.
 
-Hermelinda tiene en su procesador este fragmento:
+**Paso 1, datos.** 180 páginas, rústica en blanco y negro. Impresión consultada (ficticia) 5,10. Porcentaje 60 %. Costos propios: corrección 350,00, portada 250,00, maquetación 180,00, pruebas 70,00, promoción 50,00. Total 900,00.
 
-```text
-Ecuación 1: h = 1/2 g t2
-Como vimos en la ecuación 1 (pág. 3), ...
-Figura 1. Montaje
-```
+**Paso 2, precio mínimo.** 5,10 / 0,60 = 8,50.
 
-Al insertar una ecuación anterior, el texto sigue diciendo «ecuación 1» y el exponente está escrito como un dos normal. Lo pasa a LaTeX:
+**Paso 3, escenarios.** 12,00; 16,00; 21,00, como en la tabla. Alejandro añade una columna de horas propias, 120, que no paga pero anota.
 
-```latex
-\chapter{Caída}
-\label{sec:caida}
+**Paso 4, mercado.** Recoge seis comparables de ejercicios de escritura de extensión similar. Su rango imaginado va de 13,00 a 19,00. 21,00 queda por encima y requeriría razones; 12,00 queda por debajo.
 
-Si despreciamos la resistencia del aire, la altura recorrida
-desde el reposo es
-\begin{equation}
-  h = \frac{1}{2} g t^{2}
-  \label{eq:caida}
-\end{equation}
+**Paso 5, sensibilidad.** Con ventas 30 % menores: a 16,00 vende 182 ejemplares y la regalía total es 819,00; no alcanza los 900,00. A 21,00 vende 91 y suma 682,50. Ninguno recupera. Alejandro aprende que su plan depende de vender al menos 200 unidades y que debe tener una forma de llegar a ese público.
 
-Con la ecuación~\eqref{eq:caida} (página~\pageref{eq:caida})
-puedes estimar la altura de un balcón, como propone
-\cite{iturbe2011}.
-```
+**Paso 6, decisión.** Escribe:
 
-Compila una vez y ve interrogaciones donde esperaba números. No se alarma: compila de nuevo, ejecuta el programa de bibliografía y vuelve a compilar. Aparecen «1.1», la página y la cita.
+> Fijo 16,00 en el mercado principal. Si en seis meses vendo menos de 100 ejemplares, reviso primero la ficha y la difusión, no el precio. Recuperar la inversión es un objetivo, no una promesa.
 
-Luego inserta antes una ecuación de velocidad media. Compila. La antigua pasa a ser «1.2» y la frase se actualiza sola.
+**Paso 7, segundo formato.** Calcula también el ebook: precio 7,00, porcentaje ficticio 70 %, entrega 0,10: regalía 4,80. Ve que el ebook aporta una regalía similar a la de la rústica con menor precio, y anota que esto depende de las condiciones del canal.
 
-### Un error y su diagnóstico
+El cambio de Alejandro no fue subir o bajar el precio, sino saber qué necesitaba que ocurriera para que la decisión fuera buena.
 
-Al añadir un ejercicio, el registro muestra un error que menciona un signo de dólar ausente, en la línea de esta frase: «usa la variable t_caida». El guion bajo solo tiene sentido en modo matemático. Puede escribirlo literalmente con la barra invertida delante, o escribir la variable como fórmula con un subíndice. Elige la fórmula, porque es una variable. Anota en su lista personal: «guion bajo en texto: escapar o entrar en modo matemático».
+### Caso 2: el recetario en color
 
-Antes de repartir el PDF, abre las páginas, sigue dos enlaces del índice, busca signos de interrogación y revisa el registro en busca de cajas llenas. Encuentra una fórmula larga que sobresale y la parte en dos líneas alineadas. Prueba también a copiar una frase del PDF y pegarla en un editor, para ver si las tildes y las ligaduras se recuperan bien.
+Valeria Salas, personaje inventado, publica un recetario de 120 páginas a color. La impresión ficticia cuesta 14,00 y con 60 % el mínimo es 23,34. Para que la regalía sea 3,00 debe cobrar (14,00 + 3,00) / 0,60 ≈ 28,34.
 
-### Antes y después de la red de referencias
+Su público esperaría algo cercano a 20,00. No hay precio que haga compatibles ambas cosas. Tiene tres salidas: interior en blanco y negro con las fotografías seleccionadas, reducir páginas o producir una tirada tradicional, con su riesgo de inventario. La cuenta no le dice cuál elegir, pero le impide publicar un libro que perdería dinero o que nadie pagaría. Esa es información valiosa antes de gastar en diseño a color.
 
-Haz la cuenta del cambio. Antes, Hermelinda debía releer el cuaderno entero cada vez que insertaba un elemento, buscando números que ya no correspondían; y como la revisión era aburrida, a veces la saltaba. Después, la numeración es una consecuencia de la estructura y la revisión se concentra en lo que el sistema no puede saber: si la frase remite a la ecuación correcta. Una etiqueta equivocada compila sin queja y manda al alumno a otro sitio. La automatización quita los errores de conteo, no los de intención.
+### Caso 3: el mismo libro por dos canales
 
-También cambió el reparto de dificultades. Lo que antes era sencillo, como mover un dibujo un poco a la izquierda, ahora exige aprender algo. Hermelinda decide no pelear con la posición de las figuras hasta la última semana y anotar en la bitácora cualquier ajuste manual, para poder deshacerlo si el texto vuelve a cambiar.
+Cifras y personajes inventados. Camila Torres quiere vender su rústica de 200 páginas directamente en una tienda y también a librerías mediante un distribuidor. En la tienda, con precio 18,00, porcentaje 60 % e impresión 5,60, la regalía es 10,80 − 5,60 = 5,20. Por el distribuidor, con descuento 50 %, la librería paga 9,00 y su regalía es 9,00 − 5,60 = 3,40.
 
-Su colega de departamento, también ficticia, no conoce el sistema y debe corregir los ejercicios. Acuerdan que ella anote sobre el PDF y que Hermelinda integre. Es más lento para una y posible para las dos, y queda escrito en la primera página de la bitácora.
+Podría pensar que el segundo canal «paga mal» y descartarlo. La pregunta correcta es qué ventas añade. Si la librería vende ejemplares a personas que nunca habrían comprado en línea, cada venta de 3,40 es ingreso nuevo. Si en cambio solo desplaza compras que antes hacía en la tienda, pierde 1,80 por cada una. Ninguna hoja puede saberlo de antemano; lo que puede hacer es mostrar cuántas ventas nuevas necesita para compensar las desplazadas: por cada ejemplar que cambia de canal, hace falta aproximadamente medio ejemplar nuevo por la librería (1,80 / 3,40 ≈ 0,53).
+
+Camila decide activar el distribuidor con un precio igual, para que no haya incoherencias, y revisar en seis meses. Anota que el descuento elegido debe ser aceptable para las librerías a las que quiere llegar, algo que conviene preguntarles antes, y que las devoluciones, si las permite, cambiarían la cuenta.
+
+### El precio como mensaje
+
+Las personas no calculan la regalía; comparan. Un precio se lee junto a los de al lado, y también junto a la imagen que el libro ofrece: la portada, la extensión, la autoría, el formato. Un libro bien presentado puede sostener un precio en la parte alta del rango, y uno descuidado parece caro incluso barato. Antes de tocar la cifra, mira la ficha completa.
+
+Algunos usan precios acabados en nueve y otros prefieren números redondos. No hay una regla universal: prueba lo que sea habitual en tu mercado y género y no prometas que una terminación concreta aumentará tus ventas. Lo que sí es claro es la necesidad de coherencia: si tus tres libros de una serie tienen precios muy distintos sin razón visible, el lector se preguntará por qué.
 
 ## Práctica
 
-**Materiales:** una distribución LaTeX instalada desde su fuente oficial o un editor en línea (anota cuál y la fecha), un editor de texto, una imagen propia y dos obras reales que puedas tener delante para sus datos bibliográficos.
+### Taller: costos y regalías
 
-**Tiempo orientativo:** tres a cuatro horas la primera vez.
+**Materiales.** Datos de tu libro o ficticios, una hoja de cálculo, las condiciones oficiales de un canal y seis libros comparables.
 
-1. **Documento mínimo (30 minutos).** Compila el ejemplo de este apartado sin cambios. Si no compila, resuelve eso antes de seguir.
-2. **Estructura (30 minutos).** Añade dos capítulos o secciones, una lista y un índice.
-3. **Fórmulas (30 minutos).** Dos ecuaciones numeradas y una en línea.
-4. **Referencias (30 minutos).** Una figura con pie y etiqueta; tres referencias cruzadas, una con página.
-5. **Bibliografía (45 minutos).** Base con dos obras reales verificadas y dos citas.
-6. **Romper a propósito (20 minutos).** Quita una llave y un cierre de entorno; lee los mensajes y anota qué decían.
-7. **Revisión (20 minutos).** Busca avisos en el registro y prueba el PDF.
+**Tiempo.** Unos 90 minutos.
 
-**Entregables:** «cuaderno.tex», «obras.bib», carpeta «imagenes», «cuaderno.pdf» y «bitacora.md» con motor, versión, orden de compilación y errores provocados con su solución.
+1. **Costos propios (15 min).** Lista cada gasto, real o estimado, y tus horas.
+2. **Condiciones (20 min).** Anota porcentaje, base de cálculo, costo de impresión o entrega, impuestos y pagos, con fecha.
+3. **Fórmulas (15 min).** Escribe en la hoja la fórmula para cada formato con celdas separadas para precio, porcentaje, impresión e impuesto. No escribas números dentro de las fórmulas.
+4. **Precio mínimo y escenarios (15 min).** Calcula tres precios por formato.
+5. **Punto de equilibrio y sensibilidad (15 min).** Añade ventas supuestas y repítelo con menos 30 %.
+6. **Decisión (10 min).** Redacta precio, razones, fecha de revisión y criterio.
+
+**Entregables.** `precios-regalias.csv` (o la hoja en su formato) y `decision-precio.md` con las fuentes y fechas.
+
+Para comprobar la hoja, haz a mano una sola fila y compara. Si no coincide, busca un porcentaje mal referenciado o un impuesto restado en lugar de dividido.
 
 ## Ejercicios
 
-**1. Identificar capas.** En tu preámbulo, di de cada línea si elige clase, añade un paquete o define algo tuyo. *Criterio de aceptación:* todas clasificadas y con su efecto en una frase. *Pista:* comenta una línea y mira qué cambia o qué falla.
+### 1. Regalía simple
 
-**2. Mover sin romper.** Cambia el orden de dos secciones que se referencian. *Criterio:* tras compilar, todas las remisiones son correctas sin editar números. *Solución comentada:* si alguna no cambia, estaba escrita a mano.
+Precio 14,00 sin impuestos, 60 %, impresión 4,80. ¿Regalía y precio mínimo?
 
-**3. Etiqueta mal colocada.** Pon la etiqueta antes del pie y observa. *Criterio:* explicas qué número salió y por qué. *Pista:* el número de figura se genera con el pie.
+**Criterio de aceptación:** muestra las operaciones. **Solución comentada:** 0,60 × 14,00 = 8,40; menos 4,80 es 3,60. Mínimo: 4,80 / 0,60 = 8,00.
 
-**4. Signos especiales.** Escribe una frase con porcentaje, ampersand, almohadilla y guion bajo literales. *Criterio:* el PDF los muestra todos. *Solución:* precédelos de barra invertida.
+### 2. Impuesto incluido
 
-**5. Orden propia.** Define una orden para términos nuevos y úsala tres veces; cambia su aspecto. *Criterio:* un solo cambio modifica los tres. *Pista:* nómbrala por lo que significa.
+Precio con impuesto 22,00, tasa ficticia 10 %, 60 %, impresión 6,00.
 
-**6. Informe de decisión.** Recomienda o descarta LaTeX para un poemario y para un manual de estadística, considerando quién corregirá. *Criterio:* cada recomendación cita estructura, personas y formato de entrega. *Solución comentada:* el manual es buen candidato si el equipo lo maneja; el poemario rara vez lo necesita, salvo que el autor ya lo domine.
+**Criterio:** calcula primero el neto. **Solución:** 22,00 / 1,10 = 20,00; 0,60 × 20,00 = 12,00; menos 6,00 es 6,00.
 
-### Segundo caso: el solucionario filtrado
+### 3. Descuento
 
-Antes de imprimir, Hermelinda hace una prueba que le sugiere su colega. Genera el cuaderno del alumnado y busca en el PDF tres respuestas que conoce de memoria. Encuentra una. La había escrito dentro del enunciado, entre paréntesis, «para acordarse», y no en el entorno de soluciones que se oculta.
+Precio 18,00, impresión 5,00: compara descuentos del 30 % y del 50 %.
 
-El arreglo tiene dos partes. La primera es inmediata: sacar la respuesta del enunciado. La segunda evita la repetición: acuerda consigo misma que toda nota privada va como comentario o dentro del entorno previsto, nunca mezclada con el texto, y añade a su lista de revisión la búsqueda de respuestas en el PDF del alumno. También comprueba el índice, porque un título de ejercicio demasiado explícito puede delatar la solución.
+**Criterio:** explica qué puede justificar el descuento mayor. **Pista:** 12,60 − 5,00 = 7,60; 9,00 − 5,00 = 4,00; piensa en librerías.
 
-El sistema hizo exactamente lo que le pidió. Ningún aviso del registro podía señalar el problema, porque no había nada mal formado. Las pruebas que importan a un lector las tienes que diseñar tú.
+### 4. Equilibrio
+
+Costos propios 1.200,00 y regalía 3,75. ¿Ejemplares necesarios?
+
+**Criterio:** redondea hacia arriba. **Solución:** 320.
+
+### 5. Sensibilidad
+
+Toma tus escenarios y busca el porcentaje de caída de ventas a partir del cual el precio elegido deja de recuperar la inversión.
+
+**Criterio:** lo expresas con la fórmula. **Pista:** ventas mínimas divididas por ventas supuestas.
+
+### 6. Explica a otra persona
+
+Escribe en cinco frases por qué tu regalía no es tu ganancia.
+
+**Criterio:** menciona impuestos, costos propios y desfase de pagos. **Pista:** usa tu propia tabla.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-|---|---|---|
-| Referencias con interrogaciones | Falta recompilar o la etiqueta no existe | Compilar de nuevo y revisar el nombre |
-| Texto que desaparece en una línea | Porcentaje sin escapar | Poner barra invertida delante |
-| Error sobre signo matemático | Guion bajo o acento circunflejo en texto | Escapar o usar modo matemático |
-| Número de figura equivocado | Etiqueta antes del pie | Colocarla después |
-| Línea fuera del margen | No se encontró partición válida | Reescribir o indicar puntos de corte al final |
-| Palabras mal partidas | Idioma no declarado | Configurar el español |
-| Preámbulo inmanejable | Parches copiados sin entender | Volver a una plantilla sencilla y añadir de a uno |
+| --- | --- | --- |
+| Regalía inflada en la hoja | Aplicar el porcentaje después de restar impresión | Seguir la definición del canal |
+| Ignorar el impuesto incluido | Calcular sobre el precio bruto | Dividir por uno más la tasa |
+| Precio bajo el mínimo | No se calculó el piso | Obtenerlo antes de fijar |
+| Creer que la regalía es ganancia | Olvidar costos propios | Calcular equilibrio |
+| Un solo escenario | Optimismo | Tres precios y sensibilidad |
+| Precio copiado | Comparar libros distintos | Comparables de mismo formato y público |
+| Contar con pagos inmediatos | Desconocer calendario | Revisar plazos y mínimos |
 
-El error más costoso es adoptar LaTeX con el plazo encima. La curva de aprendizaje es real y la primera semana es la peor. El segundo es copiar fragmentos de foros sin saber qué hacen: funcionan hasta que chocan entre sí. El tercero es confiar en una bibliografía no verificada porque «ha salido bien formateada».
+El error más grave es el primero porque se esconde en una celda y contamina todas las decisiones. El más frecuente, contar con ventas que son deseos. Obliga a cada supuesto de ventas a declarar de dónde viene.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre TeX y LaTeX?**
+**1. ¿Por qué el porcentaje por sí solo no permite comparar canales?**
 
 <details><summary>Respuesta</summary>
 
-TeX es el sistema de composición de base. LaTeX es un conjunto de órdenes de nivel más alto construido sobre él, orientado a la estructura del documento.
+Porque importa la base (con o sin impuestos, precio de lista o neto), los descuentos, el costo de impresión y las tarifas. El mismo porcentaje puede dar cifras distintas.
 
 </details>
 
-**2. ¿Por qué a veces hay que compilar varias veces?**
+**2. ¿Qué significa el precio mínimo?**
 
 <details><summary>Respuesta</summary>
 
-Porque los números de página y de elementos se registran en una pasada y se usan en la siguiente. La bibliografía añade un programa intermedio.
+El precio al que la regalía es cero en un modelo dado. Es un límite inferior, no una recomendación.
 
 </details>
 
-**3. ¿Qué error miras primero en el registro?**
+**3. Precio 20,00, 60 %, impresión 7,00. ¿Regalía?**
 
 <details><summary>Respuesta</summary>
 
-El primero, porque los posteriores pueden ser consecuencia suya.
+12,00 menos 7,00, es decir 5,00, si el precio no incluye impuestos.
 
 </details>
 
-**4. ¿Qué ocurre con «100%» sin escapar?**
+**4. ¿Qué no te dice el punto de equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-El signo inicia un comentario y se pierde desde ahí hasta el final de la línea, a veces sin ningún aviso.
+No predice cuántos ejemplares venderás. Solo dice cuántos necesitas a una regalía dada.
 
 </details>
 
-**5. ¿Puede una figura aparecer lejos de donde la escribiste?**
+**5. ¿Cuándo un precio alto no conviene aunque deje más por ejemplar?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si es flotante. El sistema la coloca según sus reglas; por eso se referencia por número.
+Cuando reduce tanto las ventas que el total baja, o queda fuera de lo que el público de la categoría acepta.
 
 </details>
 
-**6. ¿El sistema verifica los datos bibliográficos?**
+**6. ¿Por qué un libro en color puede volverse inviable?**
 
 <details><summary>Respuesta</summary>
 
-No. Formatea lo que le das. La verificación es del autor.
+Porque el costo de impresión eleva el precio mínimo por encima de lo que el lector pagará. La solución pasa por cambiar el producto o el método de producción, no solo el precio.
 
 </details>
 
-**7. ¿Que el PDF se vea bien garantiza que sea accesible?**
+**7. ¿Qué fecha debe acompañar cada dato de la hoja?**
 
 <details><summary>Respuesta</summary>
 
-No. La estructura que necesitan las tecnologías de apoyo puede faltar. Hay que comprobarlo y, si hace falta, ofrecer otra versión.
-
-</details>
-
-**8. Una editorial maqueta en otra herramienta y tú escribes en LaTeX. ¿Qué haces?**
-
-<details><summary>Respuesta</summary>
-
-Preguntar qué formato aceptan antes de avanzar mucho, probar la conversión de un capítulo y acordar quién reconstruye fórmulas y referencias.
+La de consulta en la fuente oficial, porque porcentajes, costos e impuestos cambian.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-|---|---|---|
-| Compilar | to compile | Convertir la fuente en el documento de salida |
-| Motor | engine | Programa que compone las páginas |
-| Preámbulo | preamble | Parte inicial donde se configura el documento |
-| Clase | document class | Definición del diseño de un tipo de documento |
-| Paquete | package | Módulo que añade o modifica funciones |
-| Entorno | environment | Bloque delimitado por una orden de inicio y otra de fin |
-| Referencia cruzada | cross-reference | Remisión a un elemento cuyo número se calcula |
-| Flotante | float | Figura o tabla que el sistema puede desplazar |
-| Base bibliográfica | bibliography database | Archivo con los datos de las obras citables |
-| Registro | log file | Archivo que informa de lo ocurrido al compilar |
+| --- | --- | --- |
+| Precio de lista | list price | Precio de referencia fijado para el producto. |
+| Regalía | royalty | Importe liquidado al autor o editor por venta. |
+| Descuento | trade discount | Parte del precio concedida a quien revende. |
+| Costo de impresión | printing cost | Costo de fabricar cada ejemplar bajo demanda. |
+| Precio mínimo | minimum price | Precio que hace cero la regalía. |
+| Punto de equilibrio | break-even point | Ventas que recuperan la inversión. |
+| Sensibilidad | sensitivity analysis | Prueba de cómo cambia el resultado al variar un supuesto. |
+| Liquidación | payment statement | Informe periódico de ventas e importes. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado.
+El artefacto es la hoja de cálculo de costos y regalías con tres escenarios de precio.
 
-**Lista de verificación:**
+Lista de verificación:
 
-- La fuente compila desde una carpeta limpia.
-- Hay dos ecuaciones numeradas y referencias que se actualizan.
-- Figura con pie y etiqueta.
-- Dos obras verificadas y citadas.
-- Sin referencias sin definir ni errores en el registro.
-- Bitácora con motor, versión y orden de compilación.
-- Nota sobre accesibilidad y sus comprobaciones.
+- Cada formato tiene su fórmula y celdas separadas.
+- Condiciones del canal con fecha de consulta.
+- Impuestos tratados correctamente o marcados como pendientes.
+- Precio mínimo y tres escenarios.
+- Costos propios y punto de equilibrio.
+- Ventas supuestas declaradas como supuestos y probadas con caída.
+- Decisión con fecha de revisión.
 
-| Nivel | Descripción |
-|---|---|
-| Insuficiente | No compila o los números están escritos a mano |
-| Suficiente | PDF con referencias y bibliografía correctas |
-| Sólido | Además, resuelve avisos, explica errores provocados y justifica la conveniencia del sistema |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cálculo | Cifras sueltas | Fórmulas correctas | Además varios mercados |
+| Supuestos | Ocultos | Declarados | Probados con sensibilidad |
+| Decisión | «Me parece» | Justificada | Con criterio de revisión |
 
 ## Límites
 
-Esta clase es una introducción. No cubre el diseño de clases propias, los gráficos programados, los índices analíticos complejos ni las plantillas de revistas concretas. Los paquetes evolucionan y algunas opciones cambian entre versiones: consulta la documentación de la que tengas instalada.
+Esta clase no ofrece tarifas, porcentajes ni impuestos reales: cambian y dependen del canal y del país. No es asesoría financiera ni tributaria; para tu caso conviene un profesional. Tampoco modela campañas de publicidad, que añaden costos variables y un análisis propio.
 
-Las editoriales y revistas fijan sus propias plantillas y requisitos, que cambian y no se consultaron para esta versión. Verifícalos y anota la fecha.
+Las convenciones varían: en algunos mercados el precio incluye impuestos, hay precio fijo de libro o la librería trabaja con devoluciones. Sobre ética: no anuncies un falso precio original para aparentar una rebaja, y cumple los plazos de las promociones. Sobre accesibilidad: un precio accesible puede ser una decisión social legítima; decídela sabiendo su costo. Sobre inteligencia artificial: un modelo puede calcular mal o inventar porcentajes; verifica cada número contra la fuente oficial.
 
-La calidad tipográfica no corrige un error de contenido. Una fórmula bellamente compuesta puede estar mal. Las figuras ajenas necesitan permiso según su licencia y la ley aplicable; esto no es asesoría legal. Si un asistente de IA escribe órdenes o entradas bibliográficas, compílalas en una copia, verifica cada referencia contra la obra y declara el uso. No subas a servicios en línea material de terceros o datos de alumnos sin autorización.
+### ¿Debo subir el precio si hay muchas ventas?
 
-### Preguntas frecuentes
+No automáticamente. Puedes probar, con un solo cambio y una fecha, y volver si las ventas caen más de lo que aumenta el margen.
 
-**¿Puedo escribir en Markdown y obtener la calidad de LaTeX?** En parte, convirtiendo con Pandoc. Las necesidades finas acaban exigiendo órdenes de LaTeX.
+### ¿Qué hago si cambian los costos de impresión?
 
-**¿Se puede convertir a EPUB?** Existen herramientas, con resultados variables según los paquetes usados. Prueba pronto si lo necesitas.
+Ocurre. Actualiza la celda de entrada con la nueva cifra y su fecha, revisa que el precio siga por encima del mínimo en cada mercado y mira cuánto se movió el punto de equilibrio. Si la regalía queda muy estrecha, decide entre subir el precio, reducir páginas en una futura edición o aceptar un margen menor durante un tiempo. Conviene revisar las condiciones de tus canales en fechas fijas y no solo cuando llega un aviso, porque los mensajes se pierden. Guarda la versión anterior de la hoja para explicar más adelante por qué cambiaste.
+
+### ¿Debo contar mis horas como costo?
+
+No es obligatorio para saber si recuperas el dinero gastado, pero sí para saber si el proyecto te conviene. Calcula ambas versiones, con horas y sin ellas, y di cuál estás usando cuando compartas el resultado con alguien.
+
+### ¿Puedo poner precios distintos en cada país?
+
+En muchos canales sí, mercado por mercado. Cuida que cada uno cubra su costo e impuesto y revisa las reglas sobre coherencia de precios entre tiendas, además de la normativa local sobre el precio de los libros.
+
+### ¿La regalía del ebook siempre es mayor?
+
+No. Depende del porcentaje, del precio y de los costos de cada canal.
 
 ## Fuentes
 
-- Donald E. Knuth, The TeXbook. Qué respalda: el origen y los principios de composición de TeX. (ficha confirmada: https://lccn.loc.gov/83000830; consultada el 2026-12-25; contenido no consultado).
-- Leslie Lamport, LaTeX: A Document Preparation System. Qué respalda: la concepción de LaTeX como marcado por estructura. (ficha confirmada: https://lccn.loc.gov/93039691; consultada el 2026-12-25; contenido no consultado).
-- LaTeX Project, documentación oficial y guías de usuario. Qué respalda: órdenes, clases estándar y trabajo sobre PDF etiquetado. (oficial; verificada: https://www.latex-project.org/help/documentation/; consultada el 2026-12-25).
-- CTAN, documentación de los paquetes babel, amsmath, graphicx, hyperref y biblatex. Qué respalda: las funciones y opciones citadas. (oficial; verificada: https://ctan.org/pkg/babel , https://ctan.org/pkg/amsmath , https://ctan.org/pkg/graphicx , https://ctan.org/pkg/hyperref , https://ctan.org/pkg/biblatex; consultada el 2026-12-25).
-- Frank Mittelbach y coautores, The LaTeX Companion. Qué respalda: el uso de paquetes y la resolución de problemas. (ficha confirmada: https://lccn.loc.gov/2022947208; consultada el 2026-12-25; contenido no consultado).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: los criterios de estructura y alternativas textuales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Amazon Kindle Direct Publishing, páginas oficiales de regalías y costos de impresión. Qué respalda: cómo calcula un canal concreto (oficial; verificada: https://kdp.amazon.com/en_US/help/topic/G201834330 , https://kdp.amazon.com/en_US/help/topic/G201834340; consultada el 2026-12-25).
+- IngramSpark, documentación oficial de precios, descuentos y compensación. Qué respalda: el modelo de descuento mayorista (oficial; verificada: https://www.ingramspark.com/blog/why-should-i-discount-my-book , https://www.ingramspark.com/pricing; consultada el 2026-12-25).
+- Servicio de Impuestos Internos de Chile, información sobre IVA. Qué respalda: el tratamiento del impuesto en Chile (oficial; verificada: https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_0572.htm; consultada el 2026-12-25; confirma la tasa general de IVA del 19 %).
+- Alison Baverstock, *How to Market Books*. Qué respalda: la fijación de precio como decisión de mercado (ficha confirmada: https://lccn.loc.gov/2019002620; consultada el 2026-12-25; contenido no consultado).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*. Qué respalda: la economía de costos, descuentos y punto de equilibrio en editorial (ficha confirmada: https://lccn.loc.gov/2013047921; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase se conecta con la parte dedicada a publicación científica y editorial académica, donde las plantillas y la bibliografía son habituales, con la parte sobre edición educativa, técnica y especializada, y con «Markdown» y «Pandoc y conversión de formatos».
+Esta clase se apoya en Paperback y POD y en Hardcover y POD, que determinan el costo de fabricación, y prepara POD versus tirada, donde el punto de equilibrio incorpora inventario, y Comparativa de plataformas, donde el dinero es un criterio entre varios.
 
-La siguiente clase es «Control de versiones con Git para textos». Tu proyecto LaTeX es un conjunto de archivos de texto que cambian muchas veces. Aprenderás a guardar cada estado con una explicación, a probar una reescritura sin miedo y a volver atrás. Lleva la carpeta de tu cuaderno.
+El siguiente paso es KDP Select y exclusividad: a veces un canal ofrece ventajas a cambio de no vender en otros, y ahora sabrás calcular qué ganas y qué pierdes.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.08](../../24/08/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.10 →](../../24/10/README.md)**
+**[← Clase 24.08](../../24/08/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.10 →](../../24/10/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

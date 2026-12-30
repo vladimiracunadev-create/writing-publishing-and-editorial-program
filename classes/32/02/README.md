@@ -1,361 +1,400 @@
 <div align="center">
 
-# 📗 Clase 32.02 — IA asistida vs generada
+# 📗 Clase 32.02 — Traducir ficción
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 2 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 2 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 32.01](../../32/01/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.03 →](../../32/03/README.md)**
+**[← Clase 32.01](../../32/01/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.03 →](../../32/03/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Vienes de IA y edición: panorama y vocabulario con una frase de uso de cinco huecos: tarea, herramienta, material, salida con revisor y destino. También sabes que un modelo de lenguaje compone texto verosímil y que eso no equivale a comprobarlo. Hoy añadimos una pregunta que parece sencilla y no lo es: cuando la herramienta ha intervenido en un texto, ¿lo has escrito tú con ayuda, o lo ha producido ella?
+De Traducción literaria: panorama y oficio traes tres herramientas: mirar un fragmento en capas (hechos, voz, sonido, efecto), jerarquizar lo que debe sobrevivir y escribir el costo de cada decisión. De los bloques de narrativa traes la noción de narrador, punto de vista y personaje. Aquí vas a usarlas con las manos, traduciendo.
 
-El caso conductor es inventado. Diego Salas ha escrito una guía sobre huertos en balcones. Al subirla a una plataforma de autopublicación encuentra una casilla que pregunta si el libro contiene material generado por inteligencia artificial. Diego recuerda que pidió a un asistente que le revisara las comas, que le propusiera títulos para los capítulos, que convirtiera sus notas sobre riego en un capítulo y que le dibujara las plagas. No sabe qué responder. Si marca «no», puede estar faltando a la verdad. Si marca «sí», teme que el lector piense que no escribió nada.
+El caso conductor es el de Mateo Ferrer, personaje inventado. Mateo traduce por primera vez un cuento del inglés sobre un adolescente que cuenta, con desparpajo y algo de miedo, la noche en que su padre no volvió a cenar. Su primera versión está impecable de diccionario: cada palabra corresponde. Y sin embargo su amiga, que lee solo en español, le dice que el chico «habla como un notario». Mateo no entiende qué hizo mal, porque nada está mal traducido por separado. Lo que falta es la voz.
 
-Vas a producir una tabla llamada `asistida-o-generada.md` con diez usos reales o verosímiles, cada uno clasificado como asistencia o generación, con la justificación y, cuando corresponda, la marca de «dudoso» y lo que falta para resolverlo.
+Vas a producir dos archivos: `ficcion-traducida.md`, con la traducción de unas dos páginas de ficción (entre 400 y 600 palabras), y `nota-de-voz.md`, con una nota breve sobre voz, registro y soluciones elegidas. Si no lees otra lengua, podrás trabajar con una reescritura de registro, que se explica en la práctica.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir asistencia y generación a partir del origen de la expresión y no de la sensación de esfuerzo.
-2. Clasificar usos claros e intermedios justificando cada veredicto.
-3. Reconocer qué datos faltan para clasificar un caso y cómo obtenerlos.
-4. Distinguir la clasificación de oficio de la que impone una plataforma, un contrato o una institución.
-5. Explicar por qué la distinción afecta a la autoría, a la declaración y a la responsabilidad.
-6. Redactar una declaración breve y exacta del uso de IA en una obra.
-7. Acordar en un equipo una regla que se pueda aplicar antes de usar la herramienta y no solo después.
+1. Describir la voz de un narrador en rasgos observables y usar esa descripción para decidir.
+2. Identificar el registro de cada personaje y sostenerlo de principio a fin.
+3. Traducir diálogo que suene a habla sin convertirlo en jerga local sin motivo.
+4. Resolver juegos de palabras eligiendo entre recrear, compensar o explicar.
+5. Controlar tratamientos, nombres, apodos y expresiones recurrentes con una ficha de coherencia.
+6. Manejar el estilo indirecto libre y los tiempos verbales sin mezclar quién habla.
+7. Justificar en una nota las soluciones más costosas.
 
 ## Por qué importa
 
-El problema de Diego no es teórico. La política de contenidos de Kindle Direct Publishing, consultada para esta clase, pide informar del contenido generado por IA (textos, imágenes o traducciones) al publicar o republicar, y dice que no hace falta informar de la asistencia cuando el contenido lo creaste tú y usaste herramientas para editarlo, pulirlo o buscar errores. También considera generado lo que creó una herramienta aunque después se haya modificado mucho. Es la regla de una empresa en una fecha; otras pueden decidir de otro modo y esta puede cambiar, así que verifícala antes de publicar.
+En la ficción, la información es solo una parte de lo que se entrega. Un lector recuerda a un personaje por cómo habla. Si todos hablan igual, el elenco se vuelve una sola persona. Si el narrador irónico se vuelve serio, el libro cambia de género sin que nadie haya cambiado una sola acción de la trama.
 
-Fíjate en lo que implica. Dos autores con la misma sensación de haber trabajado muchísimo pueden tener obligaciones distintas, según de dónde salió la primera redacción. La distinción no mide mérito ni horas. Mira el origen.
-
-Importa además para la autoría, porque en varios ordenamientos la protección del derecho de autor se vincula a una aportación humana; cómo se aplica depende de la ley y del caso, y esto no es asesoría legal. Y importa para la confianza: un lector, un editor o un jurado que descubre después una generación no declarada suele sentirse engañado, aunque el texto fuera correcto.
+Los errores de voz son difíciles de detectar con un cotejo mecánico, porque cada frase, aislada, parece correcta. Aparecen al leer varias páginas seguidas. Por eso hay que construir la voz antes y vigilarla durante todo el trabajo, no solo corregirla al final.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Asistencia | La herramienta actúa sobre expresión humana existente | La autoría de las palabras sigue siendo trazable |
-| Generación | La herramienta produce expresión nueva desde una petición | Cambian declaración, verificación y derechos |
-| Casos intermedios | Reescrituras, traducciones y expansiones | Ahí se concentran los desacuerdos |
-| Origen frente a retoque | Editar mucho una salida no borra su origen en algunas reglas | Evita declarar de menos |
-| Regla aplicable | Plataforma, contrato o institución define sus categorías | La etiqueta de oficio no sustituye a la norma |
-| Registro | Guardar petición, salida y cambios | Permite justificar el veredicto |
+| Voz narrativa | Rasgos que se repiten y distinguen | Sostiene la identidad del libro |
+| Registro | Nivel de formalidad según quién y con quién | Define relaciones y clase de personaje |
+| Ritmo | Longitud y orden de las frases | Produce tensión, calma o humor |
+| Juegos verbales | Dependen de la forma de las palabras | Obligan a inventar, no solo a transferir |
+| Coherencia | Fichas de nombres y expresiones | Evita que el lector se pierda en una novela larga |
 
 ## La idea, paso a paso
 
-### Dos verbos y un criterio
+### La voz es un sistema, no un adorno
 
-**Asistir** es ayudar a una persona a mejorar algo que ya existe y que ella produjo: señalar erratas, detectar una repetición, preguntar por una incoherencia, resumir para que la autora compruebe qué se entiende. **Generar** es producir contenido que no existía a partir de una instrucción: un capítulo, un poema, una ilustración, una traducción, un texto de contraportada.
+En la ficción, la **voz** es la manera particular en que alguien narra: qué palabras elige, cuánto se detiene, qué juzga, qué deja pasar, cómo ordena lo que sabe. No es un barniz que se aplica al final. Es un sistema de preferencias que opera en cada frase.
 
-El criterio que separa ambos es el **origen de la expresión**: las palabras, trazos o sonidos concretos que llegan a la obra. No es el origen de la idea. Si tú pensaste que el capítulo debía tratar del riego por goteo y la herramienta escribió los párrafos, la idea es tuya y la expresión no. Tampoco es el control: haber dado instrucciones muy detalladas orienta la salida y no convierte en tuyas las frases que no escribiste.
+Para traducirla hay que describirla. Toma una página del original y responde: ¿las frases son largas o cortas?, ¿hay subordinadas o acumulación con «y»?, ¿el narrador habla al lector?, ¿usa palabras abstractas o cosas concretas?, ¿exagera?, ¿se corrige?, ¿usa palabrotas y, si es así, cuáles y cuándo? Con cuatro o cinco respuestas concretas ya tienes una brújula.
 
-Este criterio es útil porque se puede comprobar. Si guardaste lo que entregaste y lo que recibiste, puedes comparar. Las ideas y la intención, en cambio, se discuten sin fin.
+Volvamos al cuento de Mateo. Este es un fragmento inventado del original.
 
-Tiene un coste que conviene admitir desde el principio. La expresión no se reparte en compartimentos limpios. Una frase puede ser tuya en la estructura, de la herramienta en dos palabras y de ambos en el orden. Por eso el veredicto a veces es «dudoso», y «dudoso» es una categoría legítima siempre que vaya seguida de una acción: averiguar, declarar de forma descriptiva o rehacer a mano.
+> "Dad's late, which is fine, Dad is always late, Dad was late to my own birth, according to Mum, who has told this to everyone including the man who came about the boiler."
 
-### La asistencia y sus grados
+Glosa: papá llega tarde, lo cual está bien, papá siempre llega tarde, papá llegó tarde a mi propio nacimiento, según mamá, que se lo ha contado a todo el mundo, incluido el señor que vino por la caldera.
 
-La asistencia más ligera **señala**: subraya una palabra repetida, pregunta si «su» se refiere a la maceta o a la vecina. Tú decides qué hacer y escribes el arreglo. Las palabras finales son tuyas sin duda.
+Los rasgos: enumeración sin puntos, repetición de «Dad», humor que tapa la inquietud, detalle cotidiano como remate. Ahora la versión «de notario» de Mateo.
 
-Un grado más allá **sugiere cambios puntuales**: ofrece «porque» donde escribiste «debido a que», o propone mover una coma. Aceptas o rechazas uno a uno. La expresión sigue siendo básicamente tuya, aunque algunas decisiones pequeñas vengan de fuera. Es lo que hace un corrector humano, y nadie diría que el corrector es el autor.
+> «El padre se está retrasando, lo cual no resulta preocupante, puesto que habitualmente se retrasa; según su madre, incluso se retrasó en el momento del nacimiento del narrador, hecho que ella ha referido a numerosas personas».
 
-El grado siguiente **reescribe**: entregas un párrafo y recibes otro. Aquí se abre la zona intermedia. La idea y la información son tuyas; la redacción que se publica puede ser casi toda de la herramienta.
+Cada dato está. La voz no. «Papá» se volvió «el padre»; el «yo» desapareció; la repetición se sustituyó por una subordinada lógica. Una versión con voz:
 
-![Comparación de tres intervenciones sobre un párrafo propio: señalar problemas, proponer cambios puntuales y reescribirlo entero](../../../assets/diagramas/clases/32-02-3.svg)
+> «Papá llega tarde, y no pasa nada, papá siempre llega tarde, papá llegó tarde hasta a mi parto, según mamá, que se lo ha contado a todo el mundo, incluido el señor que vino a ver la caldera».
 
-La comparación muestra que las tres intervenciones parten del mismo párrafo y difieren en cuánta redacción nueva entra en la obra. Sostiene una recomendación práctica: pide señales o cambios puntuales cuando quieras conservar tu voz y poder justificar la autoría de cada frase. Deja de valer si las sugerencias puntuales se aceptan en bloque y sin leer: cientos de «cambios pequeños» aceptados a la vez pueden transformar un texto tanto como una reescritura.
+Fíjate en las decisiones: «llegar tarde» repetido tres veces reproduce la insistencia que delata la preocupación; «hasta» añade el gesto de exageración que en el original hace «my own»; «mi parto» podría discutirse, porque un hijo no suele llamar así a su nacimiento, y «hasta cuando nací yo» es otra salida con un costo: alarga el ritmo.
 
-Esa advertencia merece atención. La función «aceptar todo» convierte un proceso de asistencia en una sustitución. Lo decisivo es si una persona juzgó cada propuesta. Si no lo hizo, la etiqueta «asistido» describe la herramienta que se usó y no lo que ocurrió.
+### Registro: cuánta formalidad y para quién
 
-### La generación y sus disfraces
+El **registro** es el grado de formalidad y el tipo de relación que el lenguaje deja ver. Un mismo personaje cambia de registro según hable con su hermano, con una profesora o consigo mismo. Esos cambios cuentan cosas: quién tiene poder, quién tiene miedo, quién quiere parecer otra persona.
 
-La generación evidente es pedir «escribe un capítulo sobre plagas del tomate». Hay otras formas que se disfrazan de ayuda.
+El registro se construye con decisiones pequeñas: «mamá» o «mi madre», «¿qué pasa?» o «¿qué ocurre?», «un montón» o «numerosos», contracciones, orden de las palabras, vocativos. En inglés el registro coloquial se apoya en contracciones y en verbos con partícula; en español no hay contracciones equivalentes, así que la oralidad hay que ponerla en otro sitio: en el léxico, en la sintaxis, en las muletillas, en los diminutivos.
 
-**Expandir.** Entregas cinco notas y recibes tres páginas. Tus notas aportan el contenido principal, pero las frases, las transiciones, los ejemplos y con frecuencia datos nuevos vienen de la herramienta. Es generación, y además la de mayor riesgo factual, porque el relleno suele sonar coherente con tus notas y nadie lo distingue.
+El error habitual es compensar por un solo lado. Para que «suene hablado», se llena el texto de palabrotas o de expresiones muy marcadas de una región. El resultado es un personaje más grosero o más local que el original. La oralidad puede lograrse con mucha discreción: una frase que se interrumpe, una pregunta retórica, un «total que» al empezar una explicación, un sujeto pospuesto.
 
-**Completar.** Escribes medio relato y pides el final. La segunda mitad es generada.
+Ejemplo: el inglés dice «I'm not being funny, but». Una traducción palabra por palabra es incomprensible. La función es preparar algo que puede ofender. En español, según el personaje, sirven «no te lo tomes a mal, pero», «no es por nada, pero» o «sin ánimo de molestar, ¿eh?, pero». La última suena a alguien que sí quiere molestar, y por eso puede ser la mejor si el personaje es así.
 
-**Convertir.** Pasas una tabla a prosa o un guion a narración. La información es tuya; la prosa es nueva. Según la regla que apliques, puede contar como generación.
+### La variedad de español
 
-**Traducir.** La traducción automática produce un texto nuevo en otra lengua. La política de KDP citada arriba la nombra expresamente entre los contenidos generados.
+El español tiene variedades cultas y coloquiales muy distintas. La misma escena puede sonar de una ciudad u otra según se diga «coche» o «carro» o «auto», «piso» o «departamento», «vale» o «bueno». Un mercado de destino amplio suele pedir un español que no distraiga, pero la neutralidad total no existe: toda elección suena de algún sitio.
 
-**Ilustrar.** Describir una imagen y recibirla es generación. Recortar el fondo de una fotografía que tú hiciste suele verse como edición, pero «ampliar» ese fondo inventando lo que no estaba ya produce contenido nuevo.
+La decisión es editorial. Pregunta desde el principio para qué mercado se publica. Luego aplícala con consistencia. No es un fracaso que un libro suene a un país; lo que distrae es que suene a tres países en tres páginas, o que un personaje de un pueblo de Irlanda hable con una jerga de barrio tan específica que el lector imagine otro continente.
 
-### La frontera difícil: reescribir
+Un recurso para registros populares sin marcar demasiado: usar rasgos sintácticos compartidos por muchas variedades (reduplicaciones, «que» explicativo, dislocaciones) antes que léxico local.
 
-Diego escribió: «Riega temprano. Si riegas al mediodía, el agua se evapora antes de llegar a la raíz, y las gotas en las hojas no ayudan». Pide: «hazlo más fluido». Recibe: «Lo ideal es regar a primera hora, cuando la evaporación es menor y el agua puede llegar hasta las raíces sin perderse por el camino».
+### Narrador y personaje: quién habla en cada frase
 
-¿Asistido o generado? La información principal es la de Diego. La redacción es casi entera nueva. Además, desapareció la observación sobre las hojas y se añadió un «lo ideal» que él no dijo. Muchas políticas de oficio lo tratarían como asistencia, porque partía de su texto; una lectura estricta del origen de la expresión diría que la versión publicada contiene una redacción producida por la herramienta.
+En mucha ficción el narrador en tercera persona se acerca tanto a un personaje que adopta sus palabras y sus juicios sin comillas ni «pensó». Es el **estilo indirecto libre**. Ejemplo inventado:
 
-No hace falta resolver la filosofía para actuar bien. Hay tres salidas honradas. Una: usar la propuesta como diagnóstico («mi frase era entrecortada») y reescribir tú, con lo que la expresión vuelve a ser tuya. Dos: aceptar la redacción, anotarlo en el registro y declararlo de forma descriptiva: «algunos pasajes se reescribieron con una herramienta a partir de mi borrador y se revisaron». Tres: si la regla aplicable es estricta o está poco clara, preguntar antes o clasificar del lado generado. Lo que no es honrado es elegir la lectura que más conviene después de ver qué casilla quieres marcar.
+> "Marta shut the door. Honestly, the nerve of the man. She would not be spoken to like that in her own kitchen."
 
-**Contraejemplo.** Pides solo: «dime qué frase de este párrafo cuesta más leer y por qué». La herramienta responde que la segunda es larga. La divides tú. No hay discusión: es asistencia, aunque la observación te haya cambiado el párrafo.
+La segunda frase es de Marta, no del narrador objetivo: «Honestly» es su indignación. La tercera mantiene el tiempo del relato, pero expresa su intención. En español el efecto se conserva si no se añaden marcas que lo deshagan:
 
-### El retoque no borra el origen
+> «Marta cerró la puerta. Vaya descaro, el del tío. A ella nadie le hablaba así en su propia cocina».
 
-Una creencia extendida dice que, si cambias bastante un texto generado, pasa a ser tuyo. En términos de oficio, cuanto más transformas, más tuya es la versión final. Pero las reglas no siempre miden eso. La política de KDP consultada mantiene como generado lo creado por una herramienta aun con ediciones sustanciales. Otras normas pueden fijar otro umbral o ninguno.
+Dos tentaciones lo destruyen: añadir «pensó Marta», que separa al narrador, y usar un registro del narrador distinto del de ella, que vuelve neutro el juicio. Fíjate en «el tío»: es la palabra que ella usaría. Si el personaje fuera una señora muy formal, «el señor ese» o «semejante individuo» sería mejor, y la voz cambiaría.
 
-El porqué es comprensible: nadie puede medir desde fuera «cuánto» cambiaste, y un umbral basado en porcentajes invitaría a cambiar palabras para cruzarlo. Contar palabras modificadas tampoco captura lo importante: puedes cambiar la mitad de las palabras con sinónimos y dejar intactos la estructura, los argumentos y los ejemplos que propuso la herramienta.
+**Límite.** No siempre es evidente dónde empieza la voz del personaje. Cuando dudes, mira si la frase contiene un juicio, una exclamación, una expresión propia o una información que solo el personaje conoce.
 
-Si de verdad quieres que un pasaje sea tuyo, el método no es retocar. Es cerrar la salida, escribir desde tu comprensión del tema con tus fuentes delante y comparar solo al final para ver si olvidaste algo. Y aun así, si la estructura del capítulo vino de la herramienta, anótalo: es parte de la historia de la obra.
+### Tiempos verbales
 
-### Quién tuvo la idea, quién puso las palabras
+Cada lengua reparte el pasado de modo distinto. El inglés usa el pretérito simple para acciones y para muchas situaciones habituales; el español distingue entre pretérito perfecto simple e imperfecto. «He walked to school» puede ser «fue andando al colegio» (una vez) o «iba andando al colegio» (costumbre). El original no siempre marca la diferencia; la marca la situación.
 
-La ideación es el caso inverso. Preguntas por posibles enfoques, eliges uno y escribes todo tú. La herramienta influyó en la dirección, pero no hay expresión suya en la obra. Con el criterio de esta clase es asistencia. Tiene sus propios riesgos, que veremos en Ideación con IA: propuestas muy comunes y la posibilidad de que se parezcan a obras existentes.
+La regla práctica: antes de elegir, decide si la acción se presenta como terminada, como repetida o como fondo. Luego verifica que el párrafo no oscile sin motivo. Cuando el original emplea un presente narrativo, conserva el presente salvo que tengas una razón fuerte; cambiarlo al pasado aumenta la distancia y enfría la tensión.
 
-Lo mismo con un resumen de fuentes para orientarte. Si no copias el resumen y compruebas en los originales, la obra no contiene salida de la herramienta. Si pegas una frase del resumen «porque estaba bien dicha», has incorporado expresión generada, y quizá también un error que no detectarás.
+También hay que vigilar el pasado dentro del pasado. El inglés usa «had» y a veces lo abandona después de la primera frase del recuerdo; el español puede necesitar mantener el pluscuamperfecto o cambiar de tiempo con suavidad. Lee el párrafo completo para ver si el lector sigue sabiendo cuándo está.
 
-El esquema merece mención aparte. Un índice propuesto por la herramienta son pocas palabras y muchas decisiones. Algunas reglas solo miran el contenido expresivo; como práctica prudente, anota que el esquema partió de una propuesta, sobre todo si lo seguiste casi intacto.
+### Ritmo y puntuación
 
-### La clasificación de oficio y la regla que te obliga
+El **ritmo** depende de la longitud de las frases, de dónde caen las pausas y de qué queda al final. En una escena de peligro, frases cortas; en una evocación, frases largas. La posición final tiene peso: lo último que se lee es lo que queda resonando.
 
-Hasta aquí has visto un criterio de oficio. No sustituye a las reglas. Antes de clasificar para declarar, identifica quién pregunta.
+El español admite más variación de orden que el inglés. Úsalo: puedes poner al final la palabra del golpe. «Encontraron la carta debajo del fregadero» y «Debajo del fregadero encontraron la carta» dirigen la atención a sitios distintos.
 
-Una plataforma define en sus condiciones qué llama generado. Un contrato editorial puede prohibir toda generación, o también ciertas formas de asistencia, o exigir aviso previo. Una universidad o un concurso puede prohibir incluso la corrección. Una revista académica puede pedir que se describa cualquier uso. El Reglamento europeo de inteligencia artificial establece obligaciones de transparencia para determinados contenidos sintéticos y para ciertos textos sobre asuntos de interés público; a quién obligan y con qué excepciones depende del texto legal y del caso.
+La puntuación también se traduce. La coma que encadena oraciones sin conjunción es frecuente en algunas voces inglesas; en español puede sonar a error si no se usa con intención. Puedes sostenerla cuando la intención es clara, como en la enumeración de Mateo, y evitarla cuando solo produce confusión.
 
-Por eso tu tabla tendrá dos columnas de veredicto: «según mi criterio» y «según la regla aplicable». Cuando coincidan, bien. Cuando no, manda la regla para declarar, y tu criterio te sirve para decidir cómo trabajar.
+En el diálogo, el español usa habitualmente la raya, con sus reglas de colocación respecto de los incisos del narrador; el inglés suele usar comillas. Cambiar la convención es parte de la traducción editorial, y la colección puede tener criterio propio. Las ortotipografías se cuidan en la clase Ortotipografía del programa de corrección.
 
-![Matriz de cuatro cuadrantes que cruza si el texto lo produjo una persona o la herramienta con si llega al lector o es trabajo interno](../../../assets/diagramas/clases/32-02-2.svg)
+### Diálogos que suenen a habla
 
-La matriz cruza el origen de la expresión con el destino. Lo que se ve es que el mayor control cae donde hay generación y publicación, pero que ningún cuadrante está libre de riesgo: en lo humano e interno el problema es dónde acaban los datos, y en lo generado e interno, que un borrador se cuele sin que nadie lo note. No sirve para decidir obligaciones legales, que dependen de la regla concreta y no de un cuadrante.
+Un buen diálogo escrito no es una transcripción. Es una ficción de oralidad: tiene menos vacilaciones que el habla real y más intención. Traducirlo exige preguntar qué hace cada intervención: ¿pide, esquiva, provoca, consuela? La respuesta manda sobre la literalidad.
 
-### Cómo clasificar sin engañarse
+El inciso «he said» se repite en inglés con naturalidad y pasa casi invisible. En español la repetición de «dijo» también es aceptable, pero muchos hábitos empujan a variar con «exclamó», «inquirió» o «manifestó». Variar de forma sistemática suele llamar la atención sobre el inciso y alejarlo del habla. Deja «dijo» cuando dice; usa otro verbo cuando aporta algo.
 
-Aplica las preguntas en orden y escribe la respuesta antes de pasar a la siguiente.
+Los vocativos son otro punto delicado. El inglés repite el nombre del interlocutor más que el español. «I don't know, Tom. What do you want me to say, Tom?» puede perder uno de los dos nombres sin daño, o conservarlos si la repetición es un gesto de impaciencia. Decide según la función.
 
-![Secuencia de cuatro preguntas: quién produjo la expresión, qué entró, qué se conservó y qué exige la regla aplicable, antes de anotar el veredicto](../../../assets/diagramas/clases/32-02-1.svg)
+### Tú, usted y los cambios de relación
 
-La secuencia pone primero el origen de las palabras y deja la regla para el cuarto lugar, de modo que los hechos se fijan antes de saber qué casilla conviene. Sostiene que un buen veredicto se apoya en material guardado: lo que entró y lo que salió. No funciona como algoritmo en los casos mezclados, donde dos personas pueden responder con honradez de modo distinto a la primera pregunta; entonces anotas el desacuerdo y declaras de forma descriptiva.
+El inglés tiene una sola forma «you». El español obliga a elegir entre tú, usted y, en varias regiones, vos, además del ustedes. Esa elección dice cómo se relacionan dos personas, y a veces la historia incluye un momento en que la relación cambia.
 
-Hay sesgos que conviene vigilar. El primero es el **sesgo del esfuerzo**: «me costó tres tardes, así que es mío». El segundo, el **de la herramienta discreta**: como la función está dentro del procesador de textos, no parece inteligencia artificial y no se anota. El tercero, el **del recuerdo amable**: una semana después, cada persona recuerda haber reescrito más de lo que reescribió. El remedio para los tres es el mismo: registrar en el momento.
+Recorre la novela buscando los puntos de cambio: una pareja que se hace íntima, un empleado que deja de obedecer, un desconocido que se vuelve amigo. Decide de antemano cuándo pasan de usted a tú, si pasan, y dónde se anuncia. Si el original no lo marca, tú lo marcas, y eso es una decisión interpretativa que conviene consultar con la editorial cuando pesa en la trama.
 
-### Por qué la frontera no es un capricho
+Ten cuidado con la incoherencia a distancia. En una novela larga es fácil que en el capítulo dos se traten de usted y en el doce, sin motivo, de tú. Regístralo en la ficha.
 
-Puede parecer excesivo discutir por un párrafo reescrito. La razón se entiende si miras para qué sirve cada etiqueta a quien la recibe. Un lector que compra un libro de memorias quiere saber si la voz que le habla es la de la persona que vivió aquello. Una editora que contrata una novela necesita saber si su autor puede asegurar por contrato que la obra es suya y que no copia a nadie. Un jurado que premia un relato quiere comparar personas en igualdad de condiciones. Una plataforma que recibe miles de títulos quiere detectar la publicación masiva de contenido hecho sin cuidado.
+### Nombres, apodos y expresiones recurrentes
 
-Los cuatro preguntan cosas distintas con la misma palabra. Por eso una sola definición no los satisface y por eso tu registro debe guardar hechos, no etiquetas. Con los hechos puedes contestar a cada uno en sus términos; con una etiqueta decidida hace un año, solo puedes repetirla.
+Los nombres propios normalmente se conservan en la ficción actual para adultos, pero hay excepciones: nombres que significan algo y cuyo significado importa, apodos, libros infantiles, mundos fantásticos con topónimos descriptivos. Si un personaje se llama por una cualidad y esa cualidad es parte del chiste, conservar el nombre inglés oculta el chiste.
 
-Hay además una diferencia de riesgo que la etiqueta resume mal. La asistencia tiende a fallar **cambiando** algo que estaba: una negación perdida, un regionalismo normalizado. La generación tiende a fallar **añadiendo** algo que no estaba: un dato, una cita, una recomendación. El primer fallo se caza comparando versiones; el segundo, verificando contra el mundo. Cuando clasificas un pasaje, decides también qué revisión le toca. Un capítulo generado que solo pasa por un cotejo de estilo ha recibido la revisión equivocada.
+Un apodo como «Stretch», para alguien muy alto, puede quedar en «Larguirucho», «Espárrago» o «el Jirafa», cada uno con un matiz distinto: el primero es descriptivo, el segundo burlón, el tercero afectuoso o cruel según el tono. Elige con el personaje delante y mantén la solución.
 
-Diego lo comprobó con su capítulo de riego. El corrector no habría señalado nunca las dos recomendaciones que no sabía justificar, porque estaban perfectamente escritas. Solo aparecieron cuando leyó cada afirmación preguntándose de dónde venía.
+Las **expresiones recurrentes** son hilos. Una frase que un padre repite y que al final dice su hijo debe traducirse de manera que pueda repetirse con sentido las dos veces. Si tradujiste la primera aparición sin saber que volvería, habrá que revisar.
 
-### Qué le debes a cada persona
+La herramienta es una **ficha de coherencia**: una tabla con original, solución, capítulo de primera aparición y nota. Incluye nombres, apodos, topónimos inventados, muletillas, tratamientos y decisiones de estilo. Es la memoria que un libro largo no te va a dar.
 
-La clasificación también ordena conversaciones entre quienes participan en un libro. Si eres autor y tu editora va a invertir en corrección y diseño, conviene que sepa desde el principio qué partes generaste, porque algunas podrían no estar protegidas como esperaba y porque exigirán verificación. Si eres corrector y recibes un texto, puedes preguntar sin ofender: «¿hay pasajes que haya que verificar de un modo especial?». Si eres ilustradora y te piden trabajar a partir de una imagen generada, tienes derecho a saberlo y a decidir en qué condiciones aceptas.
+### Juegos de palabras y humor
 
-Preguntar no es acusar. Una pregunta neutra, hecha a todo el mundo y por escrito en el encargo, funciona mucho mejor que una sospecha dirigida a una persona cuando un texto «suena a máquina». Esa impresión no es una prueba: hay quien escribe con frases muy regulares sin haber usado nunca una herramienta. La clase Detección de texto generado: límites explica por qué.
+Un juego de palabras depende de la forma de las palabras, y la forma no cruza la frontera. La primera pregunta no es «¿cómo se dice?», sino «¿qué hace aquí?». Puede caracterizar a un personaje bromista, aliviar tensión, preparar un desenlace o simplemente divertir.
 
-### Qué guardar
+![Comparación de tres estrategias ante un juego de palabras: recrearlo, compensarlo en otro punto o explicarlo en nota](../../../assets/diagramas/clases/32-02-3.svg)
 
-No necesitas un sistema complejo. Para cada intervención relevante, anota fecha, herramienta, qué entregaste, qué pediste, dónde guardaste la salida y qué hiciste con ella (usada literal, modificada, descartada). Si el texto cambió, conserva la versión anterior. La clase Registro de procedencia de intervenciones convierte esta costumbre en un formato completo.
+La comparación muestra las tres salidas habituales y lo que cada una ofrece. La conclusión es que recrear y compensar mantienen el efecto, mientras que explicar mantiene la información. Deja de valer cuando el juego es clave de la trama: entonces puede que no baste compensar en otra parte, y haya que rediseñar la escena o consultar con la autora.
 
-La utilidad aparece tarde. Seis meses después, cuando una plataforma, un editor o un lector pregunte, la memoria no bastará.
+Ejemplo inventado. Un niño pregunta por qué su abuelo, fontanero, «is always going round the bend». «Go round the bend» significa volverse loco, y «bend» es también el codo de una tubería. En español no hay esa coincidencia. Opciones: hacer que el abuelo «pierda los tornillos» y que el niño pregunte cuáles de sus tornillos de fontanería; o que «esté como una regadera», y el niño pregunte si por eso trabaja con agua. La segunda conserva el mundo del oficio y el registro infantil. Se sacrifica la imagen de la tubería, que quizá no importe.
 
-### Declarar con palabras que informen
+La **compensación** consiste en recuperar el efecto en otro lugar. Si pierdes un juego en la página diez, puedes añadir uno plausible para ese personaje en la once, donde el español te lo ofrece. Tiene límites: no conviertas a un personaje serio en un cómico para saldar cuentas, y no introduzcas referencias que el original no permitiría.
 
-«Este libro usó IA» no dice casi nada: cabe desde una coma hasta el libro entero. Una buena declaración dice qué parte, qué tipo de intervención y qué revisión hubo. Por ejemplo: «El texto lo escribió el autor. Se usó un asistente para señalar erratas. Las ilustraciones de plagas se generaron con un modelo de imagen y se revisaron con una guía de identificación; dos se rehicieron». Cada frase se puede comprobar.
+### Referencias culturales en la ficción
 
-Declarar de más también confunde. Si anuncias como «generado» un libro que solo pasó un corrector, das al lector una idea falsa y diluyes el significado de la etiqueta. La precisión protege en las dos direcciones. El repositorio tiene una plantilla de declaración de uso de IA que te servirá de base.
+Una marca de galletas, un programa de televisión o una fiesta local dan textura. Ante cada una hay un abanico: conservar tal cual, conservar y aclarar dentro de la narración, sustituir por un equivalente, generalizar u omitir. La elección depende de si el detalle importa, de si el público lo reconocería y de si la sustitución rompería la geografía.
 
-### Acordar antes, no después
+Sustituir un dulce británico por uno mexicano en una novela ambientada en Mánchester cambia el lugar de la historia. Generalizar («una galleta rellena») conserva el lugar y pierde la textura. Aclarar con ligereza («una de esas galletas Bourbon, rellenas de chocolate») conserva ambas cosas y añade unas palabras. No existe una respuesta fija; hay criterios.
 
-En un equipo, la clasificación a posteriori genera sospechas. Conviene acordar de antemano qué usos se consideran aceptables, cuáles requieren aviso y cuáles no se permiten, con ejemplos. Una regla útil dice «quien pida reescrituras de párrafos las marca en el documento» y no «se usará la IA con responsabilidad».
+### Lo que no conviene mejorar ni suavizar
 
-Incluye qué ocurre ante la duda: a quién se pregunta y que preguntar no tiene penalización. Si declarar un uso trae consecuencias desproporcionadas, la gente dejará de declarar, y entonces la regla habrá empeorado justo lo que quería proteger.
+Algunas voces son torpes, repetitivas o desagradables a propósito. Un narrador que se equivoca con las palabras caracteriza; un personaje que insulta con crueldad muestra quién es. Suavizarlo, corregirlo o embellecerlo es cambiar la obra. Cuando el material es ofensivo para un público actual, la decisión pasa por el diálogo editorial y la ética, que verás en la clase dedicada. No lo resuelvas en silencio.
 
-### Casos que mezclan capas
+También está el caso opuesto: errores del original. Un dato inconsistente puede ser una errata o una señal del narrador poco fiable. Antes de corregirlo, pregúntate qué pasaría si fuera intencional, y consulta.
 
-Los usos reales rara vez llegan de uno en uno. Un mismo capítulo puede empezar con un esquema propuesto, redactarse a mano, pasar por un corrector, recibir dos párrafos expandidos a partir de notas y terminar con una ilustración generada. La pregunta «¿es un libro asistido o generado?» mezcla objetos distintos. Clasifica por **unidades**: cada capítulo, cada imagen, cada paratexto. La contraportada generada no convierte en generada la novela, y la novela escrita a mano no convierte en asistida la contraportada.
+### Los problemas que no estaban en la lista
 
-Después resume para quien pregunte. Si la regla solo admite sí o no a nivel de libro, basta una unidad generada de las que la regla cubre para que la respuesta sea sí. La tabla detallada te permite explicar el alcance a quien quiera saber más.
+Algunos problemas aparecen solo cuando traduces. Uno es la información que el inglés omite y el español exige, como el género de quien habla. Si un relato en primera persona no lo revela hasta la mitad, hay que evitar adjetivos con marca de género («cansado», «sola») en la primera parte. Se puede escribir «sin fuerzas» en lugar de «agotado», «a solas» en lugar de «solo». Eso es trabajo invisible y muy delicado. El error de delatar el género antes de tiempo destruye un giro que la autora preparó.
 
-Los paratextos se olvidan con facilidad: dedicatoria, biografía, texto de contraportada, descripción de tienda, texto alternativo de las imágenes. Algunas reglas los incluyen y otras hablan solo del libro. Anótalos igual, porque el lector los lee como parte de lo que le prometes.
+Otro es la longitud. El español suele necesitar más sílabas que el inglés para decir lo mismo. En narración no importa mucho, salvo en lo que depende de la brevedad: títulos de capítulo, frases de remate, réplicas secas. Si un diálogo de dos palabras se convierte en diez, la agilidad se pierde. Busca las formas compactas: imperativos, elipsis, «ya», «venga», «así que».
+
+![Cuatro cuadrantes que cruzan si un rasgo es central o secundario y si es fácil o difícil de reproducir en español](../../../assets/diagramas/clases/32-02-1.svg)
+
+La matriz cruza dos preguntas: si un rasgo importa mucho a la obra y si cuesta reproducirlo. Muestra dónde poner el tiempo: en lo central y difícil. La conclusión es que no todo merece la misma energía. Deja de valer si se aplica sin haber leído la obra, porque lo que parece secundario en la página tres puede ser central en la última.
+
+### Leer en voz alta y dejar reposar
+
+La voz alta detecta frases que no se pueden decir, cacofonías, rimas involuntarias, ritmos planos. El reposo de unos días permite leer el texto sin oír debajo el original, que es la causa de muchos calcos: tu cabeza rellena la naturalidad que la página no tiene.
+
+![Secuencia de cinco pasos para traducir un pasaje narrativo: identificar quién habla, describir la voz, marcar problemas, probar soluciones y leer en voz alta](../../../assets/diagramas/clases/32-02-2.svg)
+
+La secuencia del diagrama resume el trabajo pasaje a pasaje. Muestra que la descripción de la voz precede a las soluciones, y que la lectura en voz alta cierra el ciclo. No vale como receta lineal: a menudo la lectura en voz alta revela que la descripción de la voz estaba incompleta y hay que volver al primer paso.
+
+### Cómo se mantiene la voz en doscientas páginas
+
+La coherencia de la voz a lo largo de un libro pide un método, porque el cansancio la desgasta. Traducir tres mil palabras al día durante semanas produce derivas: un narrador coloquial se va puliendo, o uno sobrio se vuelve florido. Para frenarlo, guarda dos páginas «patrón» que te satisfagan y vuelve a leerlas antes de cada sesión. Cuando cierres un tramo, compáralo con el patrón: longitud de frase, vocativos, muletillas, palabrotas.
+
+Lee también saltando. Toma un diálogo del capítulo uno y otro del capítulo quince del mismo personaje. ¿Suenan a la misma persona? Si el segundo se ha vuelto más correcto, revisa los intermedios. Y revisa las soluciones de la ficha: a veces un apodo cambió dos veces y nadie lo notó.
+
+### Oralidad escrita: dialecto, acento y defectos de habla
+
+Un personaje que habla con acento, con un dialecto marcado o con dificultades de dicción es uno de los problemas más serios de la ficción. Reproducir la grafía alterada del original con grafías españolas puede parecer una burla y además es difícil de leer. Sustituir su dialecto por uno del español traslada al personaje a otra geografía y le adjudica asociaciones que no tenía: un acento rural inglés no equivale a ningún acento concreto de un país hispanohablante.
+
+Las salidas habituales son discretas: marcar con sintaxis popular y léxico propio, dosificar rasgos (mejor una construcción característica bien elegida que deformar cada palabra), y dejar que el narrador mencione el acento. «Hablaba con las erres gordas de su pueblo» informa sin caricatura. En cuanto a tartamudeos o trastornos del habla, representa lo necesario para la escena y con respeto; si la obra lo trata como parte importante del personaje, investiga cómo se experimenta antes de decidir.
+
+Hay un costo en cada salida: la neutralidad borra clase y origen; el exceso ridiculiza. Escribe tu decisión y muéstrasela a la editorial, porque a menudo hay una política de colección.
+
+### La poesía dentro de la prosa
+
+Muchas novelas incluyen canciones, versos, refranes o rimas infantiles. No se traducen como la prosa: importan la métrica, la rima y que alguien pueda imaginar cantarlos. Si el verso es parte del argumento, por ejemplo un acertijo cuya solución abre una puerta, el sentido y la forma están atados y hay que reconstruir ambos. Si es ambiental, puede bastar un verso natural con un ritmo reconocible.
+
+Cuidado con las canciones reales protegidas por derechos: su cita o traducción puede requerir permiso según la ley aplicable; no es asesoría legal. Avisa a la editorial en cuanto aparezca una.
 
 ## Ejemplo guiado
 
-### Caso 1: la casilla de Diego
+### Caso 1: dos páginas empiezan así
 
-Los datos son ficticios. Diego reconstruye su proceso con lo que conserva: el historial de conversaciones y tres versiones del manuscrito.
+Texto inventado para la clase:
 
-**Paso 1: lista de intervenciones.** Encuentra cinco: (a) revisión de comas en todo el libro; (b) propuesta de títulos de capítulo; (c) capítulo de riego creado a partir de sus notas; (d) «hazlo más fluido» en la introducción; (e) seis dibujos de plagas.
+> "I counted to a hundred, then I counted to a hundred again, because Lucy says the first hundred doesn't count if you're scared. The kettle clicked off. Nobody had put it on."
 
-**Paso 2: origen de las palabras.** En (a) las frases son suyas y aceptó las comas una a una. En (b) eligió cuatro títulos propuestos tal cual y cambió tres. En (c) sus notas tenían 180 palabras y el capítulo, 1.900. En (d) comparando versiones ve que de tres párrafos sobreviven pocas frases originales. En (e) los dibujos salieron de una descripción.
+Glosa: conté hasta cien, luego conté hasta cien otra vez, porque Lucy dice que el primer cien no vale si tienes miedo. El hervidor se apagó con un clic. Nadie lo había puesto.
 
-**Paso 3: regla aplicable.** La plataforma que usa distingue generado y asistido como la política citada antes. Diego abre la página vigente y anota la fecha.
+**Paso 1, quién habla.** Un niño o adolescente en primera persona. Lucy parece una autoridad cercana, quizá una hermana.
 
-**Paso 4: veredictos.**
+**Paso 2, describir la voz.** Frases cortas y enlazadas con «then», lógica infantil («doesn't count»), después un golpe seco: la tetera sola.
 
-| Uso | Mi criterio | Según la regla consultada |
-| --- | --- | --- |
-| Comas | Asistencia | No pide informar |
-| Títulos usados tal cual | Generación de piezas breves | Dudoso; se prefiere declarar |
-| Capítulo de riego | Generación | Generado, informar |
-| Introducción reescrita | Dudoso, inclinado a generado | Partía de texto propio; se decide rehacer |
-| Dibujos de plagas | Generación | Generado, informar |
+**Paso 3, marcar problemas.** «The first hundred doesn't count» juega con «count» (contar y valer). En español «contar» también significa «tener en cuenta», así que hay una oportunidad. «Kettle» clicked off: en muchos hogares hispanohablantes el hervidor eléctrico existe, pero «se apagó el hervidor» suena claro. Género del narrador no revelado.
 
-**Paso 5: actuar.** Diego decide reescribir el capítulo de riego desde sus notas y sus libros, porque al releerlo encuentra dos recomendaciones que no sabe justificar. Rehace también la introducción a mano. Conserva los dibujos, los coteja con una guía de identificación de plagas y marca «sí» en la casilla, porque las imágenes son generadas. En la nota final del libro escribe qué es generado y qué no.
+**Paso 4, primera versión.**
 
-**Antes:** «No sé qué contestar; casi todo lo hice yo». **Después:** «Contesto que sí por las ilustraciones; el texto es mío, con corrección automática aceptada caso por caso». La segunda respuesta puede defenderse frase por frase.
+> «Conté hasta cien, y luego conté hasta cien otra vez, porque Lucy dice que las primeras cien veces no cuentan si tienes miedo. La tetera se apagó sola. Nadie la había encendido».
 
-Observa que al reescribir el capítulo cambió el veredicto de ese capítulo, porque cambió el proceso real. No se limitó a renombrar lo que ya tenía.
+**Paso 5, comprobar.** «Las primeras cien veces» está mal: son números, no veces. «La tetera» suele ser para infusiones, y la «kettle» es un hervidor. «Se apagó sola» añade «sola», que además adelanta el misterio antes de la frase siguiente, y la frase siguiente lo remata.
 
-### Caso 2: dos versiones de un mismo párrafo
+> «Conté hasta cien, y luego otra vez hasta cien, porque Lucy dice que la primera vez no cuenta si tienes miedo. El hervidor hizo clic. Nadie lo había puesto».
 
-Texto original de Diego, ficticio:
+**Decisiones.** «Contar» doble juego conservado con «la primera vez no cuenta». «Hizo clic» en lugar de «se apagó»: el lector entiende que acababa de hervir y la rareza queda en la frase final. «Puesto» evita «encendido», más formal. Ninguna forma marca el género del narrador.
 
-> «Las macetas pequeñas se secan antes. En julio riego las mías dos veces, y aun así la albahaca protesta».
+Observa el método: la versión final sale de corregir un sentido, quitar un añadido y buscar el ritmo de la voz.
 
-Versión devuelta por una herramienta ante «mejora el estilo»:
+### Caso 2: un diálogo con tratamiento
 
-> «Las macetas de menor tamaño pierden humedad con mayor rapidez. Durante el verano puede ser necesario regarlas dos veces al día para mantener la albahaca saludable».
+Original inventado: una inquilina joven habla con el casero mayor que insiste en tutearla en inglés con «love».
 
-Se perdió la primera persona, desapareció la albahaca que «protesta», se cambió julio por «verano» y apareció «al día», que Diego no había escrito aunque quizá lo pensara. La herramienta convirtió una experiencia personal en una recomendación general.
+> "You want the key, love, you bring the rent, love. That's how it works."
+> "I brought the rent on Monday."
+> "Did you, now."
 
-**Veredicto.** Si publica la segunda, hay redacción generada y además un cambio de contenido: la afirmación ahora es general y requiere respaldo. **Decisión.** Conserva su frase. Toma solo una idea útil de la devolución, precisar la frecuencia, y escribe: «En julio riego las mías dos veces al día, y aun así la albahaca protesta». Eso es asistencia: la herramienta le hizo notar una ambigüedad que él resolvió.
+El «love» no es amor: es un apelativo condescendiente frecuente en algunas zonas de habla inglesa. La salida: «guapa» o «cariño», que en España suenan paternalistas, o «mija», que sitúa en otra región. Además, «Did you, now» expresa desconfianza.
 
-### Lo que habría pasado sin registro
+> —¿Quieres la llave, guapa? Pues trae el alquiler, guapa. Así funciona.
+> —El lunes traje el alquiler.
+> —Ah, ¿sí? Mira tú.
 
-Imagina que Diego no hubiera conservado el historial ni las versiones. Habría tenido que contestar de memoria, y su memoria decía «casi todo lo hice yo». Era cierto en horas de trabajo y falso para el capítulo de riego. Habría marcado «no» de buena fe. La diferencia entre una declaración honrada y una equivocada no estuvo en su carácter, sino en tres archivos guardados. Por eso el taller que sigue empieza por describir los hechos y deja el veredicto para después.
+Ella no puede tutearlo si es de usted en el resto del libro: el casero tutea, ella responde de usted cuando le habla directamente. La asimetría muestra el poder y hay que sostenerla. Si el mercado es americano, «guapa» puede cambiarse por «reina»: otra opción, con otra geografía.
 
 ## Práctica
 
-### Taller: diez usos, dos columnas
+### Taller: dos páginas con ficha
 
-**Materiales.** Un archivo de texto o una hoja de cálculo; la página vigente sobre contenido de IA de una plataforma que uses o te interese; tu inventario de la clase anterior.
+**Materiales.** Un texto de ficción en otro idioma de 400 a 600 palabras, preferentemente en dominio público o escrito por una persona que te autorice. Un diccionario bilingüe, uno monolingüe de la lengua de partida, uno de español. Un cronómetro y dos archivos.
 
-**Tiempo.** Unos 75 minutos.
+**Tiempo.** Unas tres horas en dos sesiones.
 
-1. **Reunir (15 min).** Anota diez usos reales o verosímiles. Incluye al menos una reescritura, una traducción, una imagen, una ideación y una función integrada en otro programa.
-2. **Describir (15 min).** Para cada uno, escribe qué entró, qué salió y qué quedó en la obra.
-3. **Clasificar con tu criterio (15 min).** Asistencia, generación o dudoso, con una frase de justificación.
-4. **Consultar la regla (15 min).** Abre la política elegida, anota título de la página y fecha, y añade la segunda columna. Si la regla no resuelve un caso, escríbelo: «no lo dice».
-5. **Contraste (10 min).** Pide a otra persona que clasifique tres casos dudosos sin ver tu respuesta. Anota las diferencias y qué dato las resolvería.
-6. **Declaración (5 min).** Redacta la declaración de cinco líneas para una obra hipotética que reúna tres de tus casos.
+1. **Lectura doble (20 min).** Lee el fragmento dos veces. La segunda, subraya los cinco rasgos de voz.
+2. **Ficha (20 min).** Crea la tabla de coherencia: nombres, tratamientos, expresiones, objetos culturales, género no revelado.
+3. **Borrador (50 min).** Traduce sin detenerte demasiado. Marca con corchetes las dudas.
+4. **Problemas (30 min).** Para cada corchete, dos soluciones y el costo de cada una.
+5. **Cotejo (20 min).** Compara frase a frase con el original: omisiones, añadidos, sentido.
+6. **Reposo (un día).** No mires el texto.
+7. **Voz alta (20 min).** Lee la versión sin el original. Corrige lo que no puedas decir.
+8. **Lector ciego (opcional).** Pide a alguien que describa al narrador a partir de tu texto. Compara con tu descripción del paso 1.
 
-**Entregables.** `asistida-o-generada.md` con la tabla de diez usos y `declaracion-borrador.md`.
+**Entregables.** `ficcion-traducida.md` con el texto final y la ficha de coherencia; `nota-de-voz.md` con un máximo de 300 palabras: rasgos de la voz, registro, variedad de español elegida y tres soluciones con su costo.
+
+### Variante sin lengua extranjera
+
+Toma dos páginas de un relato tuyo narrado en registro formal y reescríbelas como si las contara un adolescente nervioso. Haz la ficha y la nota igual: el entrenamiento en voz y coherencia es el mismo, aunque no practiques el traslado entre lenguas.
 
 ## Ejercicios
 
-### 1. Cinco casos rápidos
+### 1. Tres voces para una frase
 
-Clasifica: (a) un corrector marca una concordancia y la arreglas; (b) pides un poema y cambias dos versos; (c) transcribes con una herramienta tu propia entrevista grabada; (d) pides sinónimos de «bonito» y usas uno; (e) traduces tu cuento con un traductor automático y lo revisas entero.
+Toma «No voy a ir a la reunión» y reescríbela como tres personajes distintos.
 
-**Criterio de aceptación:** cada caso con veredicto y una razón basada en el origen de la expresión. **Solución comentada:** (c) es asistencia, porque las palabras son las habladas por personas y la herramienta las convierte de formato; exige cotejo. (e) es generación de la versión traducida aunque la revisión sea profunda.
+**Criterio de aceptación:** un lector distingue quién es quién sin etiquetas. **Pista:** cambia la sintaxis y lo que cada uno justifica, no solo el vocabulario.
 
-### 2. Caza el dato que falta
+### 2. Indirecto libre
 
-Para «usé IA en el capítulo cuatro», escribe las preguntas que necesitas antes de clasificar.
+Reescribe en estilo indirecto libre: «Pedro pensó que su hermana era una exagerada y que seguramente llegaría tarde».
 
-**Criterio:** al menos cuatro preguntas cuyas respuestas puedan cambiar el veredicto. **Pista:** una pregunta que no cambia nada, sea cual sea la respuesta, sobra.
+**Criterio:** no aparece «pensó» y el juicio suena a Pedro. **Solución comentada:** por ejemplo, «Menuda exagerada, su hermana. Y encima iba a llegar tarde, como si lo viera».
 
-### 3. Del retoque a la escritura
+### 3. El género escondido
 
-Toma un párrafo generado sobre un tema que conozcas. Primero retócalo cinco minutos. Después, sin mirarlo, escribe tu propia versión cinco minutos. Compara las tres.
+Escribe un párrafo en primera persona de ocho líneas sin revelar el género de quien narra.
 
-**Criterio:** identificas al menos tres cosas que el retoque conservó (orden, ejemplos, afirmaciones) y que tu versión cambió. **Pista:** mira la estructura antes que las palabras.
+**Criterio:** ningún adjetivo ni participio referido al narrador lleva marca de género. **Pista:** sustituye «estaba nervioso» por construcciones con sustantivo («tenía un nudo»).
 
-### 4. Dos reglas en conflicto
+### 4. Juego de palabras
 
-Inventa un contrato que prohíbe «texto generado» sin definirlo y una autora que reescribió párrafos con una herramienta. Escribe los argumentos de ambas partes y redacta una definición que habría evitado el conflicto.
+Traduce o adapta un chiste basado en el doble sentido de una palabra de tu elección y prueba las tres estrategias de la figura.
 
-**Criterio:** la definición resuelve reescritura, traducción y corrección, con un ejemplo de cada una. **Pista:** define por acciones, no por nombres de productos.
+**Criterio:** cada versión explica qué se pierde. **Solución comentada:** la nota suele ser la más fiel al contenido y la menos fiel al efecto.
 
-### 5. Declaración exacta
+### 5. Ficha de coherencia
 
-Reescribe «Parte de esta obra fue creada con ayuda de inteligencia artificial» para tres obras distintas que inventes.
+Extrae de un capítulo de una novela que hayas leído todos los apodos, tratamientos y frases repetidas en una tabla.
 
-**Criterio:** cada versión permite saber qué parte, qué intervención y qué revisión. **Solución comentada:** si las tres declaraciones son intercambiables, ninguna informa.
+**Criterio:** al menos ocho entradas con capítulo o página. **Pista:** los vocativos en diálogo son la fuente más rica y la más olvidada.
+
+### 6. Defiende y ataca
+
+Elige una de tus soluciones y escribe el mejor argumento en contra, como si fueras la editora. Luego responde.
+
+**Criterio:** la objeción es concreta y señala un efecto en el lector. **Pista:** piensa en alguien de otro país hispanohablante.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Lo edité mucho, ya es mío» | Se mide el retoque y no el origen | Comprobar qué dice la regla y, si quieres autoría plena, escribir de nuevo |
-| «Solo le di mis notas» | Confundir aportar ideas con producir expresión | Comparar extensión y contenido de notas y salida |
-| Olvidar funciones integradas | No parecen herramientas de IA | Revisar ajustes del editor y anotar lo que propone texto |
-| Aceptar todos los cambios a la vez | Comodidad | Revisar uno a uno o tratar el resultado como reescritura |
-| Declaración genérica | Miedo a detallar | Decir parte, intervención y revisión |
-| Clasificar pensando en la casilla deseada | Conveniencia | Fijar hechos y veredicto antes de mirar consecuencias |
+| Todos los personajes hablan igual | No se describió la voz de cada uno | Ficha de voz por personaje, con rasgos y ejemplos |
+| El narrador suena a documento | Se traduce la información y se pierde la actitud | Reescribe como lo diría esa persona en español |
+| Palabrotas o jerga que el original no tiene | Se fuerza la oralidad | Usa sintaxis oral antes que léxico marcado |
+| Cambian tú y usted sin motivo | No se registraron los tratamientos | Ficha y búsqueda de puntos de cambio |
+| Se delata un género oculto | Adjetivos con marca automática | Revisa en una pasada solo adjetivos y participios |
+| Un chiste desaparece sin dejar nada | Se tradujo cada palabra por separado | Pregunta qué hace y recrea o compensa |
 
-El error más grave es el segundo, porque combina dos problemas. Quien cree que expandir sus notas es asistencia no declara, y además no verifica: supone que todo lo que aparece en el capítulo estaba en sus notas. Allí es donde entran recomendaciones, cifras o ejemplos que nadie comprobó.
+El primero es el más destructivo y el menos visible para quien traduce. Como tú conoces a los personajes por el original, tu cabeza suple la diferencia que la página no muestra. Pide a alguien que lea solo tu versión y diga quién habla sin mirar los incisos.
 
-El de clasificar mirando la consecuencia es más sutil. Todos tendemos a leer una definición ambigua a nuestro favor. Escribir primero los hechos, y si puedes pedir a otra persona el veredicto, reduce ese margen.
+El quinto es puntual y de consecuencias grandes. Un «cansada» en la página cuatro puede arruinar un final construido sobre la ambigüedad. Haz la pasada específica cuando la narración sea en primera persona.
 
 ## Autoevaluación
 
-**1. ¿Qué criterio separa asistencia de generación en esta clase?**
+**1. ¿Qué es la voz narrativa y cómo se describe?**
 
 <details><summary>Respuesta</summary>
 
-El origen de la expresión que llega a la obra: si las palabras, trazos o sonidos los produjo una persona, con ayuda, o los produjo la herramienta a partir de una petición.
+Es la manera particular de narrar: léxico, longitud de frase, juicios, omisiones, orden. Se describe con rasgos observables y ejemplos, no con adjetivos vagos.
 
 </details>
 
-**2. ¿Instrucciones muy detalladas convierten el resultado en texto propio?**
+**2. ¿Por qué cargar el texto de jerga no es la mejor forma de sonar oral?**
 
 <details><summary>Respuesta</summary>
 
-No en cuanto al origen de las frases. Orientan mucho la salida, pero las palabras concretas las compone la herramienta. Los efectos jurídicos dependen de la ley aplicable.
+Porque sitúa al personaje en una región o clase que quizá no tiene y puede volverlo más grosero. La oralidad se logra también con sintaxis, interrupciones y vocativos.
 
 </details>
 
-**3. ¿Qué dice la política de KDP consultada sobre contenido generado y luego muy editado?**
+**3. ¿Cómo se reconoce el estilo indirecto libre y qué lo destruye en la traducción?**
 
 <details><summary>Respuesta</summary>
 
-Que sigue considerándose generado y debe informarse. Es una regla de una plataforma, en la fecha de consulta, y conviene verificar su vigencia.
+Se reconoce por juicios o expresiones del personaje dentro de una narración en tercera persona sin verbo de pensamiento. Lo destruyen añadir «pensó» o pasar a un registro neutro.
 
 </details>
 
-**4. ¿Pedir un índice y escribir tú el libro es generación?**
+**4. «He walked home alone every night»: ¿qué pasado usarías y por qué?**
 
 <details><summary>Respuesta</summary>
 
-El texto de los capítulos es humano; el esquema partió de una propuesta. Con el criterio de expresión es sobre todo asistencia, pero conviene anotarlo, especialmente si el índice se siguió casi intacto.
+Normalmente el imperfecto («volvía solo a casa cada noche») porque se presenta como costumbre, señalada por «every night».
 
 </details>
 
-**5. ¿Por qué «aceptar todo» cambia la clasificación real?**
+**5. ¿Qué debe contener una ficha de coherencia?**
 
 <details><summary>Respuesta</summary>
 
-Porque la asistencia descansa en que una persona juzgue cada propuesta. Sin ese juicio, muchos cambios pequeños pueden sustituir la redacción sin que nadie lo haya decidido.
+Original, solución, primera aparición y nota, para nombres, apodos, topónimos, muletillas, tratamientos y decisiones de estilo.
 
 </details>
 
-**6. Si tu criterio y el de un contrato difieren, ¿cuál usas para declarar?**
+**6. ¿Cuándo no basta con compensar un juego de palabras?**
 
 <details><summary>Respuesta</summary>
 
-El del contrato, que es la obligación asumida. Tu criterio sirve para decidir cómo trabajar. Si el contrato es ambiguo, pregunta por escrito antes.
+Cuando el juego sostiene la trama o una revelación: entonces hay que reconstruir la escena o consultar, porque recuperar el humor en otra parte no restituye la función.
 
 </details>
 
-**7. ¿Qué tres datos debe tener una declaración informativa?**
+**7. El casero tutea y la inquilina responde de usted. ¿Por qué conservar la asimetría?**
 
 <details><summary>Respuesta</summary>
 
-Qué parte de la obra, qué tipo de intervención y qué revisión humana hubo.
+Porque expresa una relación de poder que forma parte de la escena. Igualarlos cambiaría quién domina a quién.
 
 </details>
 
-**8. ¿Por qué traducir un texto propio con una herramienta produce contenido generado?**
+**8. ¿Cuándo está justificado conservar un error del original?**
 
 <details><summary>Respuesta</summary>
 
-Porque la versión en la otra lengua es expresión nueva compuesta por la herramienta, aunque el original sea tuyo. La revisión la mejora y no cambia su origen.
+Cuando caracteriza al narrador o al personaje, o hay indicios de que es intencional. Ante la duda se consulta antes de corregir o reproducir.
 
 </details>
 
@@ -363,75 +402,73 @@ Porque la versión en la otra lengua es expresión nueva compuesta por la herram
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Asistencia | AI-assisted work | Intervención de una herramienta sobre contenido producido por una persona que decide cada cambio. |
-| Generación | AI-generated content | Producción por la herramienta de expresión que llega a la obra. |
-| Expresión | expression | Palabras, trazos o sonidos concretos que materializan una idea. |
-| Reescritura | rewriting | Nueva redacción de un texto conservando parte de su contenido. |
-| Expansión | expansion | Desarrollo de notas o esquemas en texto mucho más largo. |
-| Paratexto | paratext | Textos que acompañan la obra: cubierta, biografía, descripción. |
-| Declaración de uso de IA | AI use statement | Texto que informa qué herramientas se usaron, dónde y con qué revisión. |
-| Regla aplicable | applicable policy | Norma, contrato o política que obliga en un caso concreto. |
-| Registro | log | Anotación fechada de lo entregado, pedido, recibido y decidido. |
+| Voz narrativa | narrative voice | Conjunto de preferencias que hacen reconocible a quien narra. |
+| Registro | register | Grado de formalidad y relación que muestra el lenguaje. |
+| Estilo indirecto libre | free indirect discourse | Narración en tercera persona que adopta palabras y juicios de un personaje. |
+| Compensación | compensation | Recuperar en otro punto un efecto perdido. |
+| Apelativo | term of address | Palabra con que se llama a alguien, como «guapa» o «jefe». |
+| Ficha de coherencia | style sheet | Registro de soluciones que deben mantenerse en toda la obra. |
+| Oralidad fingida | written orality | Diálogo escrito para dar impresión de habla sin transcribirla. |
+| Glosa | gloss | Explicación breve del sentido, sin pretensión de traducción final. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `asistida-o-generada.md`: una tabla que clasifica diez usos reales como asistencia o generación, con justificación.
+La evidencia es la traducción de dos páginas de ficción (`ficcion-traducida.md`) con una nota sobre voz, registro y soluciones (`nota-de-voz.md`).
 
 Lista de verificación:
 
-- Hay diez usos con material de entrada, salida y destino.
-- Cada veredicto se apoya en el origen de la expresión.
-- Los dudosos dicen qué dato o decisión falta.
-- Hay columna de regla aplicable con fecha de consulta.
-- Al menos un caso cambia de veredicto entre tu criterio y la regla, o se explica por qué ninguno.
-- La declaración de borrador nombra parte, intervención y revisión.
+- La traducción está completa, sin omisiones ni añadidos no justificados.
+- La voz descrita en la nota se reconoce en el texto.
+- La variedad de español está declarada y se mantiene.
+- Tratamientos, nombres y expresiones repetidas coinciden con la ficha.
+- Las tres soluciones de la nota dicen qué se perdió.
+- El original está citado solo en lo necesario y se declara su procedencia y permiso.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Justificación | Etiqueta sin razón | Razón basada en origen | Muestra antes y después en los casos intermedios |
-| Casos dudosos | Se fuerzan a una etiqueta | Se marcan | Se proponen acciones que los resuelven |
-| Regla externa | Citada de memoria | Consultada y fechada | Señala lo que la regla no dice |
+| Voz | Indistinta o rígida | Rasgos visibles y sostenidos | Un lector ajeno describe al narrador igual que tú |
+| Coherencia | Cambios sin razón | Ficha aplicada | Ficha con cambios previstos y revisados |
+| Justificación | Preferencias | Costo de cada solución | Alternativas descartadas con razón |
 
 ## Límites
 
-La distinción de esta clase es una herramienta de oficio. No determina quién tiene derechos sobre una obra ni si una salida está protegida: eso depende de la ley aplicable y de los hechos, y requiere asesoría legal cuando haya dinero o conflicto en juego. La Oficina del Derecho de Autor de Estados Unidos ha publicado un informe sobre la posibilidad de proteger obras hechas con IA generativa; si te afecta, léelo directamente y no te fíes de resúmenes.
+Dos páginas no prueban la capacidad de sostener una novela. La coherencia a lo largo de cientos de páginas es una competencia distinta que se entrena en textos largos. Tampoco cubre la traducción de poesía, de teatro, de cómic o de libro infantil ilustrado, con restricciones propias de métrica, habla escénica o espacio en la viñeta.
 
-Las políticas comerciales cambian y no son iguales entre sí. Una respuesta correcta en una plataforma puede no serlo en otra o dentro de un año.
+Las convenciones de diálogo, de tratamiento y de uso de palabrotas varían entre países, colecciones y épocas. Los ejemplos de «guapa», «reina» o «el tío» son ilustrativos, no recomendaciones universales.
 
-No hemos tratado las consecuencias para quienes viven de escribir, traducir o ilustrar, ni si es aceptable generar en ciertos géneros. Son debates abiertos. En accesibilidad, una persona que dicta o usa predicción de texto porque no puede teclear con comodidad está produciendo su propia expresión; cualquier regla de equipo debe evitar tratar las ayudas técnicas como si fueran generación sin mirar qué hacen.
+Sobre la inteligencia artificial: puede sugerir variantes y detectar repeticiones, pero tiende a homogeneizar voces y a suavizar lo áspero. Decláralo si la usas y no cargues textos con derechos sin permiso.
 
-Sobre derechos: no uses como ejemplo textos ajenos sin permiso ni los pegues en herramientas externas para «ver qué hacen».
+Sobre derechos: traducir para practicar un texto protegido y difundir la traducción puede requerir autorización; depende de la ley aplicable y no es asesoría legal. Sobre ética: un insulto o un estereotipo del original no se resuelve callando; se discute. Sobre accesibilidad: si la nota se publica, usa encabezados y listas simples.
 
-### ¿Y si no recuerdo cómo se hizo un pasaje?
+### ¿Debo traducir literalmente primero y pulir después?
 
-Dilo. «No consta» es un dato. Para la declaración, inclínate por lo que no exagere tu autoría, y si es posible rehaz el pasaje dejando registro.
+Un borrador rápido ayuda a avanzar, siempre que lo sigas de un cotejo y una revisión de voz. Si pules sin volver al original, los errores de sentido quedan enterrados bajo una prosa fluida.
 
-### ¿Un corrector con sugerencias de frase completa es asistencia?
+### ¿Puedo consultar traducciones existentes del mismo texto?
 
-Depende de lo que aceptes. La función puede señalar o redactar. Clasifica lo que ocurrió en tu texto, no el nombre del producto.
+Para aprender sí, después de tener tu versión. Consultarlas antes contamina tus decisiones, y copiar soluciones ajenas en un trabajo propio es un problema de autoría.
 
 ## Fuentes
 
-- Amazon Kindle Direct Publishing, ayuda «Content Guidelines», sección sobre contenido de inteligencia artificial. Qué respalda: la distinción de la plataforma entre contenido generado y asistido y la obligación de informar (oficial, consultada el 2026-12-26).
-- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: la existencia de obligaciones de transparencia para contenido sintético (oficial, consultada el 2026-12-26).
-- U.S. Copyright Office, página «Copyright and Artificial Intelligence». Qué respalda: la publicación de un informe en partes, incluida una sobre protección de obras generadas (oficial, consultada el 2026-12-26).
-- U.S. Copyright Office, *Copyright and Artificial Intelligence, Part 2: Copyrightability*, 2025. Qué respalda: el análisis de la aportación humana en obras con IA (sugerida, no consultada en esta versión).
-- Committee on Publication Ethics (COPE), declaración sobre autoría y herramientas de IA. Qué respalda: que una herramienta no puede ser autora y que el uso se declara (sugerida, no consultada en esta versión).
-- Reglamento (UE) 2024/1689, artículo sobre obligaciones de transparencia. Qué respalda: el marco legal europeo sobre contenido sintético (sugerida, no consultada en esta versión).
+- Umberto Eco, *Decir casi lo mismo*. Qué respalda: la negociación entre pérdidas y compensaciones, incluidos juegos verbales (sugerida, no consultada en esta versión).
+- Antoine Berman, *La traducción y la letra o el albergue de lo lejano*. Qué respalda: los riesgos de homogeneizar registros y voces (sugerida, no consultada en esta versión).
+- Valentín García Yebra, *Teoría y práctica de la traducción*. Qué respalda: recursos del español frente a estructuras extranjeras (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: el uso de la raya en los diálogos (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Nueva gramática de la lengua española*. Qué respalda: tiempos verbales y formas de tratamiento (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta distinción reaparece en Copyright, procedencia y privacidad, donde se examina qué se protege; en Políticas de plataformas sobre IA, donde compararás reglas; y en Registro de procedencia de intervenciones, que te da el formato para probar tus veredictos. La clase Traducción + revisión humana vuelve sobre uno de los casos intermedios más frecuentes.
+Esta clase aplica en la práctica lo que viste en Traducción literaria: panorama y oficio. La voz se construye con los recursos de los bloques de narrativa y la ortotipografía se apoya en los de corrección. El cotejo que hiciste aquí se sistematiza en Revisión de traducción y cotejo.
 
-El siguiente paso es Ideación con IA. Allí la herramienta casi nunca pone las palabras finales, pero puede poner la dirección del libro. Verás cómo usarla como interlocutor sin quedarte con la primera idea que ofrece a todo el mundo.
+El siguiente paso es Traducir no ficción y textos técnicos, donde la jerarquía cambia: la exactitud, la terminología y las cifras pasan al frente. Lleva contigo la ficha de coherencia; allí se convertirá en glosario terminológico.
 
 ---
 
 <div align="center">
 
-**[← Clase 32.01](../../32/01/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.03 →](../../32/03/README.md)**
+**[← Clase 32.01](../../32/01/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.03 →](../../32/03/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

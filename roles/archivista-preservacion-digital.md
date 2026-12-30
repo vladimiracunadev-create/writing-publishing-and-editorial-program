@@ -81,18 +81,18 @@ La política de conservación, los plazos legales y el presupuesto los aprueba l
 
 ## 🎓 Ruta de formación en este programa
 
-- [Parte 30 · Bibliotecología, catalogación y preservación](../classes/30/01/README.md)
-  - [30.11 · Bibliotecas digitales y repositorios](../classes/30/11/README.md)
-  - [30.12 · Depósito legal y bibliotecas nacionales](../classes/30/12/README.md)
-  - [30.15 · Archivística básica para editoriales](../classes/30/15/README.md)
-  - [30.16 · Preservación física: conservación y restauración](../classes/30/16/README.md)
-  - [30.17 · Preservación digital: formatos, migración y OAIS](../classes/30/17/README.md)
-  - [30.18 · Persistencia de enlaces y URN](../classes/30/18/README.md)
-  - [30.19 · Gestión de fondos editoriales históricos](../classes/30/19/README.md)
-- [Parte 26 · Digital publishing, EPUB y accesibilidad](../classes/26/01/README.md)
-  - [26.02 · EPUB: estructura y paquete](../classes/26/02/README.md)
-  - [26.09 · PDF accesible](../classes/26/09/README.md)
-  - [26.19 · DRM, marca de agua y protección](../classes/26/19/README.md)
+- [Parte 31 · Bibliotecología, catalogación y preservación](../classes/31/01/README.md)
+  - [31.11 · Bibliotecas digitales y repositorios](../classes/31/11/README.md)
+  - [31.12 · Depósito legal y bibliotecas nacionales](../classes/31/12/README.md)
+  - [31.15 · Archivística básica para editoriales](../classes/31/15/README.md)
+  - [31.16 · Preservación física: conservación y restauración](../classes/31/16/README.md)
+  - [31.17 · Preservación digital: formatos, migración y OAIS](../classes/31/17/README.md)
+  - [31.18 · Persistencia de enlaces y URN](../classes/31/18/README.md)
+  - [31.19 · Gestión de fondos editoriales históricos](../classes/31/19/README.md)
+- [Parte 27 · Digital publishing, EPUB y accesibilidad](../classes/27/01/README.md)
+  - [27.02 · EPUB: estructura y paquete](../classes/27/02/README.md)
+  - [27.09 · PDF accesible](../classes/27/09/README.md)
+  - [27.19 · DRM, marca de agua y protección](../classes/27/19/README.md)
 
 ## 📈 Progresión de carrera
 

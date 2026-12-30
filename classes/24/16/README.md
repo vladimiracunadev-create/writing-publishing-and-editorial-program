@@ -1,370 +1,377 @@
 <div align="center">
 
-# 📗 Clase 24.16 — Scribus y alternativas libres
+# 📗 Clase 24.16 — Wattpad, Substack y publicación por entregas
 
-**Bloque 24 · Software y producción editorial · clase 16 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 16 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 24.15](../../24/15/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.17 →](../../24/17/README.md)**
+**[← Clase 24.15](../../24/15/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.17 →](../../24/17/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-En las dos clases anteriores maquetaste con programas comerciales o con sus alternativas y aprendiste a trabajar con páginas maestras, estilos, marcos enlazados y comprobación previa. Ahora preguntas si se puede hacer ese trabajo con **software libre**, y qué se gana y se pierde al intentarlo. No necesitas haber usado Linux ni saber programar.
+Vienes de Plataformas de lectura por suscripción, donde viste que una cuota puede dar acceso a muchos libros y que el pago depende de cuánto se lee. Aquí la relación con el lector se alarga en el tiempo de otra manera: el libro no está terminado cuando empiezas a publicarlo, o si lo está, se entrega por tramos. Traes además lo aprendido sobre derechos, sobre metadatos y sobre pruebas de lectura.
 
-El caso conductor es ficticio. Ismael Cruz reúne treinta y dos poemas en un libro titulado «Orillas de un cuaderno». Quiere imprimir una tirada corta en una imprenta local, sin suscripciones y con la posibilidad de abrir sus archivos dentro de muchos años. Algunos poemas tienen versos largos, otros sangrados que forman escaleras, uno está en prosa y otro ocupa dos páginas. Su prioridad declarada es que **cada verso quede como lo escribió**.
+Estudiaremos dos familias de herramientas. **Wattpad** es una plataforma de lectura y escritura social: los autores publican historias por capítulos y los lectores las siguen, votan y comentan, incluso en párrafos concretos. Desde 2021 pertenece a la empresa coreana Naver. **Substack** es una plataforma de boletines: quien escribe envía textos por correo y los publica en una página, con la opción de cobrar una suscripción. Las funciones, programas de pago y condiciones de ambas cambian, así que verifica lo vigente antes de decidir.
 
-Vas a producir un libro breve maquetado con una herramienta libre y un PDF verificado contra las especificaciones de imprenta, con un registro de la verificación. La herramienta principal de la clase es Scribus, un maquetador de código abierto; se mencionan otras vías libres para que elijas con criterio.
+El caso conductor es inventado. Sofía Reyes está escribiendo una novela de fantasía sobre una cartógrafa que dibuja islas que aún no existen. Tiene doce capítulos en borrador de un total previsto de treinta, estudia por las tardes y quiere saber si publicar por entregas le ayudaría a terminarla y a encontrar lectores.
 
-Las versiones de estos programas evolucionan, y la disponibilidad de funciones depende de la que instales. Antes de decidir, descarga solo desde el sitio oficial del proyecto, lee la documentación de tu versión y anota cuál es.
+Vas a producir `plan-serie.md`: un plan editorial de una serie por entregas con calendario, reserva de capítulos, reglas de derechos y criterios de salida a libro.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué garantiza una licencia de código abierto y qué no garantiza.
-2. Crear en un maquetador libre un documento con páginas maestras, estilos y marcos enlazados.
-3. Componer poesía respetando saltos de verso, estrofas y sangrados.
-4. Configurar la gestión de color en términos comprensibles y preguntar lo necesario a la imprenta.
-5. Usar el verificador y exportar un PDF conforme a lo exigido.
-6. Comprobar el resultado fuera del programa y contra una lista.
-7. Elegir entre varias vías libres según el tipo de libro.
+1. Comparar lectura social, boletín y sitio propio según descubrimiento, control y contacto con lectores.
+2. Diseñar una unidad de entrega que funcione sola y a la vez empuje a la siguiente.
+3. Calcular una cadencia sostenible con reserva de capítulos a partir de tu ritmo real.
+4. Leer las señales de lectura y comentarios sin confundirlas con el juicio editorial.
+5. Identificar qué licencia concedes a la plataforma y qué exclusividades podrían bloquear el libro futuro.
+6. Elegir un modelo de monetización y explicar qué promete a quien paga.
+7. Planificar el paso de serie a libro, incluidas la revisión y la comunicación con los lectores.
 
 ## Por qué importa
 
-El software libre importa en edición por razones prácticas antes que ideológicas. No cobra una cuota por abrir tu propio trabajo, funciona en varios sistemas, sus formatos suelen estar documentados y puedes instalar la misma versión en otro equipo. Para una editorial pequeña, una escuela, un colectivo o un poeta con tirada de cien ejemplares, eso cambia lo que es viable.
+Publicar por entregas promete tres cosas atractivas: lectores antes de terminar, una fecha que obliga a escribir y la posibilidad de cobrar durante el proceso. Las tres pueden cumplirse y las tres tienen reverso. Los lectores tempranos pueden empujar la obra hacia donde no quieres. La fecha que obliga puede convertirse en una deuda. Y cobrar crea un compromiso con personas que pagaron por algo que quizá no puedas entregar.
 
-También tiene costes que conviene nombrar. La interfaz puede no parecerse a la que conoces. La documentación puede ser desigual. El soporte depende de una comunidad y no de un servicio contratado. Algunas funciones que das por hechas en programas comerciales pueden faltar o comportarse de otra forma. La única manera honesta de saber si te sirve es probar con tu libro.
+Hay además un problema de derechos que suele descubrirse tarde. Lo publicado ya es público: algunas editoriales no quieren obras que hayan circulado, algunos programas exigen que el texto no esté disponible en otro lugar y toda plataforma pide una licencia para mostrar lo que subes. Conviene saberlo antes del primer capítulo.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Licencia libre | Permite usar, estudiar, compartir y modificar | Reduce la dependencia de un proveedor |
-| Marcos y maestras | Contenedores y plantillas de página | Control de la disposición de cada poema |
-| Estilos | Aspecto definido por función | El verso se trata igual en todo el libro |
-| Gestión de color | Perfiles que describen cómo se ve cada color | Evita sorpresas entre pantalla y papel |
-| Verificador y PDF | Reglas antes de exportar | El archivo se ajusta a lo pedido |
+| Lectura social | Recomendación, votos y comentarios dentro de la plataforma | Puede traer lectores desconocidos |
+| Boletín | Envío directo a quien se apuntó | Construye un vínculo que puedes conservar |
+| Cadencia | Fechas fijas con reserva | Evita el abandono propio y ajeno |
+| Gancho | Cada entrega cierra algo y abre algo | Sostiene la lectura sin engañar |
+| Licencia | Permiso que das para alojar y difundir | Condiciona el futuro del texto |
+| Paso a libro | Revisión, retirada o convivencia | La serie no es todavía el libro |
 
 ## La idea, paso a paso
 
-### Qué significa que un programa sea libre
+### La entrega por partes no es nueva
 
-Un programa de **código abierto** publica su código fuente bajo una licencia que concede permisos: usarlo, estudiarlo, modificarlo y redistribuirlo. Algunas licencias, como la GPL, exigen además que quien redistribuya una versión modificada lo haga bajo las mismas condiciones. Scribus, LibreOffice, GIMP, Inkscape y Calibre se distribuyen bajo licencias libres.
+Publicar novelas por partes es antiguo. En el siglo XIX muchos periódicos incluían novelas en folletín, y obras como Los papeles póstumos del Club Pickwick, de Charles Dickens, aparecieron en entregas mensuales antes de reunirse en volumen. Lo que cambia hoy es quién controla la publicación, la velocidad de la respuesta y la cantidad de series que compiten a la vez.
 
-![Capas anidadas de libertad en un programa de código abierto: usar, estudiar, compartir y modificar, con la comunidad alrededor](../../../assets/diagramas/clases/24-16-3.svg)
+De aquel precedente se puede tomar una idea útil: la forma por entregas modela el texto. Obliga a pensar en cada tramo como una experiencia completa y a la vez parcial. No es cortar un manuscrito cada tres mil palabras.
 
-Las capas muestran que la libertad no es solo precio. Puedes obtener el programa sin pagar, pero la garantía más importante para un proyecto editorial es que nadie puede retirarte el permiso de usar la copia que ya tienes. La figura omite que la libertad del programa no se extiende a tus materiales: las fuentes, las imágenes y las plantillas tienen sus propias licencias.
+### Lectura social: el modelo de Wattpad
 
-Lo que la licencia **no** garantiza: que el programa no tenga errores, que alguien los corrija cuando los necesitas, que abra archivos de otros programas ni que el proyecto siga activo para siempre. Que el código exista permite, en principio, que otros lo mantengan; no promete que lo hagan.
+En una plataforma de lectura social, leer es una actividad visible. Los lectores añaden historias a sus listas, votan capítulos, comentan frases concretas, siguen a autores. La plataforma organiza el descubrimiento por categorías, etiquetas, listas y recomendaciones.
 
-Que sea libre tampoco significa que tus archivos sean portables. Depende del formato. Scribus guarda en un formato propio basado en XML, documentado y legible como texto, lo que ayuda a recuperar contenido. Pero otro maquetador no lo abrirá con sus maestras y estilos. La portabilidad real sigue estando en el texto conservado aparte y en los PDF archivados.
+Sus ventajas para quien empieza son claras: hay gente buscando algo que leer, la respuesta llega pronto y no necesitas montar nada. Sus límites también. Compites con un volumen enorme de historias y la visibilidad depende de reglas que no controlas. Cada comunidad tiene gustos y géneros dominantes; un libro que no encaja puede no encontrar a nadie sin que eso diga nada de su calidad. Y el contacto con tus lectores vive dentro de la plataforma: si la abandonas, no necesariamente te los llevas.
 
-### Scribus en pocas piezas
+Wattpad ha ofrecido vías de pago para determinadas historias, con selección por parte de la empresa. No son algo que se active por publicar. No planifiques ingresos contando con ser elegido.
 
-Scribus trabaja con la lógica de maquetación que ya conoces: un documento con páginas, **marcos** de texto e imagen, **páginas maestras** y **estilos** de párrafo y carácter. Tiene además un editor de texto propio, pensado para escribir y corregir el contenido de un marco sin mirar la página, y herramientas para líneas, formas y capas.
+Ten en cuenta además el público. En las comunidades de lectura social hay lectores muy jóvenes. La plataforma fija edades mínimas y clasificaciones para contenido adulto, y tú eres responsable de etiquetar bien y de cómo te relacionas con quienes comentan.
 
-Dos particularidades sorprenden al principio. La primera: el texto se escribe o se importa **dentro** de un marco; no puedes empezar a teclear sobre la página en blanco. La segunda: la interacción entre aplicar formato directo y usar estilos requiere disciplina, porque el formato local permanece aunque cambies el estilo. Aplica estilos siempre y, si algo no responde, revisa el formato local.
+### Boletines: el modelo de Substack
 
-El enlazado de marcos se hace con una herramienta específica que une un marco con el siguiente. Cuando el texto no cabe, el programa lo indica en el marco. Aprende a reconocer esa señal el primer día.
+En un boletín la lógica se invierte. No publicas en una plaza donde la gente pasea, sino que envías a personas que te dieron su dirección. El descubrimiento es más difícil (aunque estas plataformas añaden recomendaciones entre publicaciones) y el vínculo es más estable.
 
-### Las especificaciones antes de la primera página
+Puedes ofrecer entregas gratuitas, de pago o una mezcla. Si cobras, la plataforma retiene una parte y el procesador de pagos otra; consulta los porcentajes vigentes y la disponibilidad de cobro en tu país antes de anunciar nada. Una ventaja importante es que normalmente puedes exportar tu lista de suscriptores. Confirma qué datos se exportan, incluidos los pagos, porque migrar una lista de pago es más delicado que copiar direcciones.
 
-Ismael pregunta a su imprenta y anota: tamaño de 130 por 200 milímetros, interior a una tinta, sangre de tres milímetros aunque no haya elementos hasta el borde, PDF con fuentes incrustadas y preferencia por una variante de PDF/X. Todo esto es ficticio y sirve como ejemplo; tus valores salen de tu imprenta.
+Una lista de correo contiene datos personales. Eso trae obligaciones: informar para qué usas la dirección, permitir darse de baja, no añadir a nadie sin permiso. Las normas concretas dependen de la ley aplicable; no es asesoría legal.
 
-Con esos datos se crea el documento: página de 130 por 200, páginas enfrentadas, márgenes con el interior mayor y sangre de tres milímetros. Las unidades importan; verifica que el programa está en milímetros.
+El correo impone además su propia forma. Una entrega se lee en un teléfono, entre otros mensajes. Un capítulo muy largo puede quedar cortado por el programa de correo o sin leer. Muchos autores envían el tramo y ofrecen leerlo también en la página.
 
-El margen interior de un libro de poemas merece atención especial, porque los versos largos se acercan al lomo en las páginas pares. Fija el margen pensando en el grosor y en la encuadernación, y comprueba con una maqueta plegada a mano que no se pierda texto.
+![Comparación entre plataforma de lectura social, boletín por correo y sitio propio según quién trae lectores y quién guarda el contacto](../../../assets/diagramas/clases/24-16-1.svg)
 
-### Componer poesía
+La comparación coloca tres lugares según dos preguntas: quién trae a los lectores y quién conserva el contacto. La plataforma social aporta más de lo primero y menos de lo segundo; el sitio propio, al revés. Sirve para ver que no hay opción que dé todo. No vale como regla fija: una lista de correo de cero personas no conserva nada, y un autor conocido puede llevar lectores a cualquier sitio.
 
-La poesía es un buen examen para un maquetador porque la forma es significado. Un verso que se parte porque no cabe deja de ser el verso que el autor escribió; un sangrado que se mueve altera el ritmo.
+### La unidad de entrega
 
-Distingue tres clases de salto. El **salto de línea** dentro de una estrofa es un verso nuevo. El **salto de párrafo** puede representar la separación entre estrofas. Y el **salto automático** es el que hace el programa cuando una línea no cabe: ese no existe en el original y no debe confundirse con un verso.
+Una **entrega** es la porción que el lector recibe cada vez. Una buena entrega cumple tres cosas. Ofrece algo completo: una escena que termina, una decisión, un descubrimiento. Deja algo abierto que importa: una consecuencia pendiente, no un corte arbitrario. Y permite volver: el lector que regresa tras una semana recuerda dónde estaba.
 
-Una estrategia frecuente es definir cada estrofa como un párrafo y cada verso como una línea dentro de él, con salto de línea, para que la estrofa se mantenga unida al pasar de página. Otra es un párrafo por verso con espacio especial antes del primero de cada estrofa. Elige una, úsala en todo el libro y documenta la decisión.
+**Ejemplo ficticio.** Capítulo de la cartógrafa, final débil: «Entonces abrió la puerta y vio». El lector no tiene nada, salvo una promesa vacía.
 
-Para los versos demasiado largos hay salidas, en orden de preferencia. Primero, revisar el tamaño de página, margen o cuerpo si el caso es común en el libro. Segundo, **partir el verso con sangría colgante**, es decir, continuar en la línea siguiente con un sangrado claramente mayor que el de los versos normales, para que se vea que es continuación. Tercero, reducir el cuerpo de un poema concreto, lo que se nota y conviene evitar. Lo que no se hace es comprimir la letra horizontalmente.
+Final mejor: «La isla que dibujó el martes aparecía en el parte de los pescadores del jueves. Había naufragado un bote allí, con su hermano a bordo». Algo se ha resuelto (las islas son reales) y algo se ha abierto (la responsabilidad y el rescate).
 
-Fragmento de muestra escrito para este ejemplo, tal como llegó:
+**Contraejemplo.** Terminar todas las entregas con un peligro mortal. A la quinta vez el lector deja de creerlo. El suspense necesita variación: preguntas, decisiones, revelaciones, calma que inquieta.
 
-> la tarde no termina de irse
-> se queda en el borde de la mesa como quien espera que alguien le pida quedarse y nadie se lo pide
-> yo recojo los vasos
+Para que el lector vuelva, ayuda un resumen de dos líneas al principio, escrito con naturalidad, y un índice de entregas. Esos elementos desaparecerán o cambiarán en el libro.
 
-El segundo verso no cabe en el ancho de la caja. Compuesto con continuación sangrada:
+La extensión depende del lugar y del género. Fíjate en lo que funciona en tu comunidad, pero decide por tu ritmo: es preferible una entrega de 1.500 palabras cada semana durante un año que una de 5.000 tres semanas y luego silencio.
 
-> &emsp;la tarde no termina de irse
->
-> &emsp;se queda en el borde de la mesa como quien espera
->
-> &emsp;&emsp;&emsp;&emsp;que alguien le pida quedarse y nadie se lo pide
->
-> &emsp;yo recojo los vasos
+### Arcos, temporadas y memoria
 
-El sangrado grande dice al lector «esto sigue». El punto de corte se elige donde la frase respira y se consulta con el autor, porque también es una decisión de sentido.
+Una serie necesita una arquitectura por encima de la entrega. Se puede pensar en tres escalas. La **entrega** resuelve una escena. El **arco**, un grupo de entregas, resuelve un problema: rescatar al hermano, descubrir quién robó los mapas. La **temporada** cierra una etapa y deja planteada la siguiente. Cada escala ofrece al lector un punto donde sentirse recompensado y decidir si sigue.
 
-Para las escaleras de sangrados usa **estilos** con distintos sangrados (verso, verso con primer escalón, segundo escalón) o tabuladores definidos en el estilo. Nunca espacios repetidos: su anchura cambia con la letra y con la justificación. Y los poemas se alinean a la izquierda, no justificados.
+Los arcos ayudan también a quien escribe. Un plan de treinta capítulos es demasiado grande para sostenerlo en la cabeza mientras se publica; un arco de seis se puede terminar, revisar y publicar con tranquilidad. Si el arco siguiente aún es borroso, no pasa nada, siempre que las preguntas abiertas estén anotadas.
 
-Decide también si cada poema empieza en página nueva y en qué lado. Empezar siempre en la derecha crea muchas páginas en blanco. Permitir que un poema largo ocupe páginas enfrentadas es mejor para la lectura que partirlo con el paso de la hoja.
+Lleva una **biblia de la serie**: un documento con los nombres, edades, lugares, reglas del mundo, fechas internas y promesas pendientes. En una novela inédita puedes corregir una contradicción en el capítulo tres cuando la descubres en el veinte. En una serie publicada, el capítulo tres ya lo leyeron. Puedes corregirlo en línea y avisar, pero no borrarlo de la memoria de nadie. La biblia es la forma barata de no llegar ahí.
 
-### La página del poema
+**Ejemplo ficticio de ficha.** «Isla de la Garza: dibujada en el capítulo cuatro, al norte del cabo; desaparece si se quema el mapa (establecido en el nueve); nadie sabe aún si vuelve al redibujarla. Promesa abierta.»
 
-Componer un poema no es solo colocar versos. Importa dónde queda el conjunto en la página y cuánto aire lo rodea. Un poema de cuatro líneas y otro de cuarenta no pueden tratarse igual sin pensar.
+Las reglas de un mundo fantástico merecen atención especial: lo que la magia puede y no puede hacer es parte del contrato con el lector. Cambiarlo sin motivo, porque te resolvía un atasco un martes, se nota.
 
-La primera decisión es la **altura de arranque**. Si todos los poemas empiezan a la misma altura, con el título en el mismo lugar, el libro tiene un orden visible y el ojo sabe dónde mirar. Si cada poema se centra verticalmente según su longitud, los comienzos saltan de una página a otra. Ambas soluciones existen; la primera es más fácil de mantener y de revisar.
+### Las primeras entregas
 
-La segunda es la **posición horizontal**. Un poema de versos cortos pegado al margen izquierdo de una página ancha puede parecer desplazado. Algunos diseñadores centran el bloque entero según el verso más largo, manteniendo la alineación a la izquierda de todos los versos. Centrar **cada verso** por separado es otra cosa: cambia la forma del poema y solo se hace si el autor lo escribió así.
+Las tres primeras entregas cargan un peso desproporcionado: casi todos los lectores pasan por ellas y muchos deciden allí. No significa que deban estar llenas de acción. Deben mostrar de qué trata la serie, quién la protagoniza, qué tono tiene y qué puede esperarse. Un prólogo largo sobre la historia del reino antes de que aparezca una persona suele ser una mala apuesta en pantalla.
 
-La tercera es la **interlínea**. La poesía admite, y a menudo agradece, una interlínea algo más abierta que la prosa. El espacio entre estrofas debe distinguirse claramente del que hay entre versos; si la diferencia es mínima, el lector no sabe si hubo estrofa. Un caso delicado es la estrofa que termina justo al pie de la página: en la siguiente no se ve ningún blanco y el lector cree que continúa. Vigílalo y, si ocurre, ajusta qué versos pasan de página con las opciones de separación, sin añadir texto ni quitarlo.
+La ficha de la serie hace parte del mismo trabajo: título, imagen de cubierta, descripción breve, etiquetas honestas y aviso de contenido. Las etiquetas populares pero falsas atraen a quien no quiere tu historia y enfadan a quien sí la querría. Vale aquí lo aprendido sobre metadatos: la ficha promete y el texto cumple.
 
-### Preliminares, índice y colofón
+Conviene publicar al principio más de una entrega el mismo día, de modo que quien llega pueda leer algo con cuerpo, siempre que ese adelanto no consuma la reserva que necesitas.
 
-Un poemario suele llevar portadilla, portada, página de derechos, quizá una dedicatoria o un epígrafe, un índice y, al final, a veces un colofón que cuenta cuándo y dónde se imprimió. El índice puede listar títulos; si hay poemas sin título, se acostumbra usar el primer verso, y conviene distinguirlo tipográficamente para que no parezca un título.
+### Encontrar lectores sin convertirte en anuncio
 
-El índice se genera a partir de los estilos de título si la herramienta lo permite en tu versión; si lo haces a mano, escríbelo al final, cuando las páginas ya no se muevan, y compruébalo entrada por entrada. Un índice que apunta a páginas equivocadas es de los errores que más se notan.
+Las plataformas no traen lectores por el solo hecho de estar. Puedes avisar en tus espacios, participar de verdad en comunidades del género, intercambiar recomendaciones con autores cuyo trabajo hayas leído y te guste, o preparar un pequeño material propio, como el mapa de las islas.
 
-La página de derechos debe decir solo cosas ciertas. No inventes un identificador ni un depósito que no existe. Qué datos son obligatorios depende de la ley aplicable y del canal de distribución, y esto no es asesoría legal.
+Evita el comentario copiado en historias ajenas, los intercambios mecánicos de votos y las cuentas falsas. Suelen incumplir las reglas y, sobre todo, no producen lectores: producen cifras. Si tu propósito es saber si la historia funciona, inflar las cifras destruye el único dato que querías.
 
-### La cubierta y el lomo
+### Medir un mes, con prudencia
 
-La cubierta suele ser un documento aparte, porque es una sola superficie que incluye contracubierta, lomo y portada, con sangre alrededor. El **ancho del lomo** depende del número de páginas y del grosor del papel, y lo calcula o lo indica la imprenta. No lo estimes a ojo: un error de dos milímetros hace que el título del lomo aparezca torcido sobre la portada.
+Este resumen es inventado: 
 
-Con pocas páginas el lomo puede ser demasiado estrecho para llevar texto. Pregúntalo. Y no cierres la cubierta antes de cerrar el interior, porque cada página añadida cambia la medida.
+> Entrega 1: 120 lecturas. Entrega 2: 71. Entrega 3: 58. Entrega 4: 55. Entrega 5: 31.
 
-### La letra
+La caída inicial es la habitual curiosidad que no continúa. Entre la segunda y la cuarta, la cifra se estabiliza: hay un grupo que sigue. La quinta rompe la línea. Antes de concluir que la quinta es mala, pregunta: ¿se publicó en la fecha habitual?, ¿lleva menos días en línea que las otras?, ¿coincidió con vacaciones? Las entregas recientes siempre tienen menos tiempo acumulado. Compara lecturas a igual antigüedad, por ejemplo a los siete días. Si aun así cae, relee y pregunta a dos personas de confianza dónde se aburrieron.
 
-Elige una fuente con **licencia** que permita incrustarla en el PDF e imprimir. Las fuentes libres con licencia abierta facilitan las cosas, pero lee la licencia igualmente. Comprueba que la letra tenga cursiva verdadera, los signos del español, las comillas angulares y la raya.
+Con cifras de este tamaño, una diferencia de diez lecturas no dice casi nada. Lo que sí dice algo es que quince personas vuelvan cada semana y comenten con detalle: es un grupo de lectura valioso, aunque no sea un negocio.
 
-No confundas cursiva verdadera con inclinación simulada. Algunos programas inclinan las letras cuando no existe la variante; en un maquetador normalmente tienes que elegir la variante de la familia. Si tu libro necesita cursiva y la fuente no la trae, elige otra fuente.
+### Cadencia y colchón
 
-### Gestión de color sin misterio
+La **cadencia** es la frecuencia prometida. El **colchón** es la cantidad de entregas terminadas por delante de la que se publica. El colchón protege de la enfermedad, los exámenes, el trabajo y los días sin ideas.
 
-Un color no se ve igual en todas partes. Tu pantalla produce luz; el papel la refleja. La **gestión de color** usa **perfiles**, que describen cómo cada dispositivo reproduce los colores, para que las conversiones sean previsibles.
+Calcúlalo con datos, no con optimismo. Mide durante cuatro semanas cuántas palabras revisadas produces, no cuántas borroneas. Supón que Sofía descubre (cifra ficticia) que produce 1.800 palabras revisadas por semana. Con entregas de 1.500, publicando cada semana, le sobran 300: el colchón crece apenas una entrega cada cinco semanas. Si tiene además exámenes dos veces al año, durante los que no escribe en cuatro semanas, necesita al menos cuatro entregas de reserva antes de cada periodo.
 
-Para un interior en una sola tinta, la preocupación principal es simple: que todo lo que deba ser negro salga en la tinta negra y que las imágenes en grises no contengan color oculto. Para la cubierta a color, pregunta a la imprenta qué perfil usar y si convierte ella. Configura el programa con ese perfil antes de elegir colores y no al final. Los colores de un proyecto se definen en una lista, con nombre, y se aplican desde ella, lo que permite corregirlos en un solo lugar.
+Sus doce capítulos en borrador no son colchón hasta estar revisados. Si cada uno necesita revisión, parte de su tiempo semanal se irá en ello.
 
-La pantalla de tu portátil sin calibrar no es una referencia fiable para juzgar color. Si el color importa, pide una prueba.
+Una regla prudente es no empezar hasta tener un colchón que cubra tu peor periodo previsible, y avisar de las pausas antes de que ocurran. Una pausa anunciada es parte del plan; un silencio es abandono.
 
-### El verificador y la exportación
+![Ciclo semanal de una publicación por entregas: escribir con reserva, revisar, publicar, escuchar y ajustar el plan](../../../assets/diagramas/clases/24-16-2.svg)
 
-Scribus incluye un verificador que revisa el documento antes de exportar y avisa de problemas como texto que no cabe, imágenes de baja resolución, objetos fuera de página o características incompatibles con el perfil de salida elegido. Lee cada aviso, resuelve y vuelve a ejecutar.
+El ciclo muestra la semana de una serie. Lo importante es que escribir va primero y alimenta la reserva, y que escuchar lleva a ajustar lo que vendrá, no a reescribir sin fin lo publicado. La conclusión es que la serie es un sistema que debe poder repetirse. Deja de valer para quien publica por entregas un libro ya terminado: su ciclo es de programación y conversación, y el riesgo de quedarse sin texto desaparece, aunque no el de cansarse de atender.
 
-Al exportar a PDF, elige la variante que te piden, activa la sangre, configura la incrustación de fuentes y revisa la compresión de imágenes. Las variantes disponibles dependen de la versión; si la imprenta exige una que la tuya no genera, pregunta si aceptan otra o busca otro camino, sin declarar conformidad que no puedas demostrar.
+### Comentarios y datos
 
-![Secuencia de seis pasos para producir un libro de poemas en software libre y comprobar el PDF contra las especificaciones de imprenta](../../../assets/diagramas/clases/24-16-2.svg)
+Los comentarios son un regalo y una trampa. Son un regalo porque muestran qué entendió el lector, dónde se emocionó y dónde se perdió, en el momento en que ocurre. Son una trampa porque quienes comentan son pocos, suelen ser los más entusiastas y piden a menudo lo que ya les gusta.
 
-El recorrido sitúa la revisión de versos antes del verificador, porque ningún verificador sabe cómo escribió el poeta. El último paso es la prueba fuera del programa. La figura no muestra el retorno: cada hallazgo en el cotejo obliga a volver a un paso anterior y exportar otra vez.
+Distingue entre **información** y **petición**. «No entendí quién es el capitán» es información sobre la claridad y conviene atenderla. «Que la cartógrafa se quede con el pescador» es una petición; puedes escucharla sin obedecerla. El juicio sobre la obra sigue siendo tuyo.
 
-### Si el libro tiene imágenes
+Las cifras de lectura por capítulo permiten ver dónde cae la gente. Una caída fuerte entre el primer capítulo y el segundo es normal en casi cualquier serie, porque muchos solo prueban. Una caída anómala en un punto intermedio merece que releas esa entrega con ojo frío. No saques conclusiones de diez lectores.
 
-Muchos poemarios incluyen dibujos o fotografías. En Scribus las imágenes van en marcos de imagen que apuntan a un archivo externo. Trata esos archivos como parte del proyecto: una carpeta propia, nombres que no cambien y una copia intacta de cada original. Si mueves la carpeta, el documento puede abrirse con huecos donde había dibujos.
+Ten reglas de convivencia: qué comentarios respondes, cuándo moderas, qué no toleras. Y protege tu tiempo. Contestar durante horas puede parecer promoción y ser, en realidad, la razón de que no haya capítulo.
 
-Dentro del marco puedes escalar y desplazar la imagen. Escalar no crea detalle: al ampliar, los mismos píxeles cubren más papel. Revisa la resolución que resulta al tamaño colocado, que el verificador suele señalar cuando queda por debajo del umbral configurado. Ajusta ese umbral a lo que pida tu imprenta.
+### Monetizar: qué prometes
 
-Para un interior en una tinta, convierte las imágenes a grises en un programa de imagen antes de colocarlas y decide tú el contraste. Si dejas que la conversión ocurra en la imprenta, un dibujo a lápiz de trazo suave puede salir casi invisible o con el fondo gris. La prueba impresa es la única forma de saber cómo quedará el blanco del papel alrededor del trazo.
+Cobrar cambia la relación. Antes de activar un pago, escribe qué recibe quien paga y durante cuánto. Las opciones habituales son el acceso anticipado (lo mismo, antes), contenido adicional (relatos, notas, mapas), la serie entera tras un punto, o el apoyo voluntario sin contraprestación.
 
-Cuida también la relación con el texto. Un dibujo que acompaña a un poema no debe competir con él ni obligar a partirlo. Si el autor lo pensó como pareja de páginas enfrentadas, anota esa condición en la lista de cotejo, porque cualquier página insertada antes la deshará.
+Cada una tiene un riesgo. El acceso anticipado exige colchón. El contenido adicional duplica el trabajo. El muro de pago a mitad de historia puede frustrar a quien empezó gratis si no se anunció. El apoyo voluntario es el más simple y suele ser modesto.
 
-### Comprobar fuera del programa
+Piensa en el caso de que no puedas terminar. ¿Devolverás pagos? ¿Cómo? Escribirlo antes es respeto y protege tu reputación. Los ingresos pueden tener obligaciones tributarias y de consumo según la ley aplicable.
 
-Abre el PDF en otro visor y recorre la lista de especificaciones: tamaño de la página incluida la sangre, número de páginas, fuentes incrustadas, color, resolución de las imágenes. Luego coteja **verso a verso** contra el original. La forma más segura es que otra persona lea en voz alta el original mientras tú sigues el PDF, marcando saltos y sangrados.
+No hagas proyecciones con la cifra de autores muy conocidos. La mayoría de las publicaciones tiene pocos suscriptores de pago. Trata cualquier ingreso como una hipótesis que se mide.
 
-Si tienes un validador de PDF/X, úsalo, sabiendo que comprueba la norma y no tu contenido. Imprime una prueba a tamaño real y ábrela como un libro.
+### Las plataformas cambian
 
-### Las pruebas con el autor
+Un ejemplo reciente y claro: Amazon anunció el cierre de Kindle Vella, su servicio de historias por episodios, con efecto a comienzos de 2025. Quien tenía allí su serie tuvo que decidir qué hacer con ella. Si hubiera guardado solo la versión de la plataforma, habría perdido trabajo, orden o comentarios.
 
-En poesía el autor tiene la última palabra sobre la forma, así que las pruebas deben diseñarse para que pueda ejercerla. Envíale un PDF con las páginas enfrentadas, porque así verá el libro como lo verá un lector. Pídele que marque sobre el PDF y no que reescriba en su documento antiguo, que ya no es la fuente del libro.
+Las reglas son: conserva el manuscrito maestro fuera, con la fecha de cada entrega publicada; exporta la lista de contactos si la hay; no construyas toda tu comunicación en un único lugar; lee los avisos.
 
-Explícale dos cosas antes de que mire. La primera: dónde partiste versos y por qué, señalando cada caso en una lista. Puede preferir otro punto de corte, acortar el verso o pedir un formato de página distinto. La segunda: qué no puede cambiar sin coste, como el tamaño del libro una vez encargada la cubierta.
+### Derechos y licencias
 
-Fija una fecha y un número de rondas. Los poemas invitan a seguir corrigiendo, y cada cambio obliga a cotejar de nuevo. Cuando el autor apruebe, pide una aprobación escrita que mencione el nombre del archivo exacto, con su fecha. Si después aparece otra corrección, se abre una versión nueva; nunca se sobrescribe el archivo aprobado.
+Al subir un texto concedes a la plataforma una **licencia**, es decir, un permiso para alojarlo, copiarlo técnicamente y mostrarlo. En general tú sigues siendo el titular, pero lee el alcance: si es exclusiva o no, si permite adaptaciones o promoción, si puede cederse a terceros, cuánto dura tras retirar el texto. Si te seleccionan para un programa de pago, puede haber un contrato distinto, con exclusividad o con opciones sobre adaptaciones audiovisuales. Léelo con calma y pide consejo antes de firmar.
 
-Al final, archiva junto al proyecto el original recibido, el PDF aprobado, el enviado a imprenta y el registro de verificación. Si dentro de cinco años se quiere reimprimir, el PDF permitirá hacerlo aunque el programa haya cambiado, y el texto conservado aparte permitirá recomponerlo si hace falta.
+Hay tres efectos sobre el libro futuro. Uno: una editorial puede considerar que el texto ya publicado tiene menos interés, o al contrario, que un público demostrado lo aumenta; pregunta, porque no hay regla. Dos: un programa de exclusividad de una tienda puede exigir que retires la versión gratuita antes de inscribir el libro. Tres: algunos concursos exigen obra inédita, y lo publicado por entregas normalmente no lo es. Si quieres presentarlo a un concurso, lee las bases antes de publicar nada.
 
-### Otras vías libres
+Si usas elementos de otros (mapas, canciones, personajes ajenos), necesitas permiso o una base legal que depende del país. La ficción basada en obras de terceros tiene un estatuto propio y, por lo general, no puede venderse sin autorización.
 
-No todo libro pide un maquetador. **LibreOffice Writer** produce buenos PDF de texto corrido con estilos, y puede bastar para una novela o un informe. Es más cómodo para escribir y revisar, con control de cambios. Para poesía con estilos cuidados también es posible, sobre todo si no hay sangre ni maquetas complejas.
+### Qué queda en línea
 
-**LaTeX** y sus derivados componen a partir de texto marcado. Tienen paquetes para poesía, excelente control tipográfico y son muy reproducibles, a cambio de una sintaxis que aprender y mensajes de error poco amables. Existen además sistemas más recientes de composición por marcas, como Typst, cuyas capacidades conviene verificar para tu caso.
+Cuando llega el libro, hay tres caminos. **Dejar la serie completa** en línea: respeta a quien lee gratis y sirve de escaparate, pero puede chocar con exclusividades y restar compras. **Dejar una muestra**, por ejemplo el primer arco: mantiene el escaparate y da una razón para comprar. **Retirar todo**: cumple las condiciones más estrictas y exige avisar con tiempo.
 
-![Comparación de tres rutas de código abierto para producir un libro: maquetador de páginas, procesador de textos y composición por marcas](../../../assets/diagramas/clases/24-16-1.svg)
+La elección depende de las condiciones de la tienda o editorial, del propósito de la serie y de lo que prometiste. Si dijiste que la historia estaría siempre disponible gratis, esa promesa pesa. Por eso conviene no hacerla. Una fórmula honesta desde el primer día es anunciar que la serie podrá retirarse o reducirse cuando se publique como libro.
 
-La comparación ordena las vías por la forma de trabajar y no por calidad. La pregunta útil es cuál de las tres maneras de pensar encaja con tu libro y con quien lo va a mantener. Un poemario con disposiciones visuales pide ver la página; un tratado con cientos de referencias pide marcas. El esquema deja fuera combinaciones, como escribir en un procesador y maquetar después.
+### De la serie al libro
 
-### El ecosistema libre y sus piezas
+El libro no es la suma de las entregas. Al reunirlas aparecen repeticiones, resúmenes que sobran, finales de capítulo que suenan forzados cuando se leen seguidos, contradicciones de meses distintos y personajes que cambiaron porque tú cambiaste. La revisión de estructura es obligatoria.
 
-Un libro rara vez se hace con un solo programa. La cadena libre típica es escribir en un procesador o en texto plano, preparar imágenes en GIMP, dibujar en Inkscape, maquetar en Scribus o LaTeX, y preparar el libro digital con Sigil o Pandoc. Los formatos abiertos ayudan a pasar entre ellos, pero cada traspaso es un lugar donde se pierde información. Anota los traspasos de tu cadena y comprueba cada uno una vez.
+![Secuencia de cinco pasos para convertir una publicación por entregas en un libro sin incumplir derechos ni exclusividades](../../../assets/diagramas/clases/24-16-3.svg)
 
-Instala versiones desde el sitio oficial o desde el repositorio de tu sistema, y anota la versión. Si el proyecto actualiza y cambia el formato de archivo, una versión antigua puede no abrir documentos nuevos. No actualices en mitad de un libro sin guardar una copia y probar.
+La secuencia empieza por los contratos y no por la escritura, porque una exclusividad o una licencia puede determinar qué se puede hacer. Después se decide qué queda en línea, se reescribe, se produce y se avisa. Deja de valer si el libro va a una editorial: en ese caso la producción y parte de las decisiones pasan a negociarse, y la fase de contratos se amplía.
 
-### Qué hacer cuando algo no sale
+Define **criterios de salida**, las condiciones que te harán publicar el libro: historia terminada, revisión completa hecha, número de lectores que llegan al final, presupuesto para corrección y portada. Define también criterios para **parar**: si tras cierto tiempo no puedes sostener la cadencia, o la serie te está dañando el manuscrito, pausar es legítimo. Se avisa y se cierra con honestidad.
 
-El método de diagnóstico es el mismo que en cualquier programa: reduce el problema. Crea un documento de una página con el caso que falla. Comprueba si es el estilo, el formato local, la fuente o la exportación, cambiando una cosa cada vez. Busca en la documentación y en los foros oficiales con la versión y el síntoma exacto. Si hallas un fallo del programa, el proyecto tiene un sistema de reporte; un caso pequeño y reproducible es la forma de ayudar.
+Los lectores que acompañaron la serie merecen saber qué cambia: si la versión gratuita se retira y cuándo, si el libro tiene escenas nuevas, cuánto cuesta. Anunciarlo con margen evita que se sientan engañados.
+
+### Accesibilidad y cuidado
+
+Las entregas deben poder leerse con lector de pantalla: encabezados reales, texto y no imágenes de texto, descripciones en mapas e ilustraciones. Si tu historia toca temas sensibles, avisa de forma clara. Piensa en tu propia seguridad: usar seudónimo y no revelar datos personales es una decisión razonable.
 
 ## Ejemplo guiado
 
-El caso es inventado.
+Todo es ficticio.
 
-**Paso 1. Especificaciones.** Ismael anota en `especificaciones.md` las respuestas de su imprenta ficticia y la fecha.
+**Antes.** Sofía escribe: «Publico los doce capítulos esta semana para llamar la atención, sigo cuando pueda y si va bien cobro».
 
-**Paso 2. Documento y maestra.** Crea 130 por 200 con páginas enfrentadas. La maestra lleva el folio al pie, centrado hacia el exterior, y ninguna cabecera.
+El plan agota en siete días todo lo que tenía, promete un ritmo indefinido y deja el cobro sin contenido.
 
-**Paso 3. Estilos.** Título de poema, verso, verso continuado, escalón uno, escalón dos, prosa poética, dedicatoria.
+**Paso 1: propósito.** Ordena sus objetivos: primero terminar la novela, segundo tener lectores de prueba, tercero y lejos, ingresos.
 
-**Paso 4. Antes y después de la prosa.** El poema en prosa llegó así, con saltos de línea forzados a mitad de frase porque se copió desde un correo:
+**Paso 2: ritmo medido.** Durante cuatro semanas produce en promedio 1.800 palabras revisadas. Sus capítulos tienen unas 3.000. Los parte en dos solo donde la escena lo permite; donde no, los reescribe.
 
-> La casa tenía un reloj que no
-> marcaba las horas sino los nombres de quienes
-> salían por la puerta.
+**Paso 3: lugar.** Elige una plataforma de lectura social para descubrimiento y una lista de correo gratuita para avisos, de modo que el contacto no dependa solo de la primera. Lee la licencia y anota que es no exclusiva según lo que consultó ese día.
 
-El programa habría respetado esos saltos. Ismael los elimina, deja un párrafo continuo y le asigna el estilo de prosa:
+**Paso 4: colchón.** Tiene exámenes en el quinto mes. Decide no empezar hasta tener ocho entregas revisadas y programar pausa de dos semanas en exámenes, anunciada desde el principio.
 
-> La casa tenía un reloj que no marcaba las horas sino los nombres de quienes salían por la puerta.
+**Paso 5: reglas.** Responde comentarios un solo día por semana. Cambios de trama solo por razones que pueda escribir en una frase.
 
-**Paso 5. Verso largo.** Aplica continuación sangrada y confirma el punto de corte.
+**Paso 6: salida.** Publicará libro cuando la historia esté terminada y revisada entera. No activará pagos hasta haber cumplido tres meses seguidos de cadencia.
 
-**Paso 6. Poema doble.** El poema de dos páginas empezaba en página impar y obligaba a pasar la hoja. Lo mueve para que ocupe páginas enfrentadas y coloca antes un poema corto.
+**Después.**
 
-**Paso 7. Verificador.** Avisa de un marco con texto que no cabe: el último verso de un poema había quedado oculto. Lo resuelve ampliando el marco y añade a su lista de cotejo «último verso de cada poema».
+> Entrega quincenal de unas 2.000 palabras durante los primeros tres meses; semanal solo si el colchón supera diez. Sin pagos por ahora. Lista de correo para avisos. Manuscrito maestro fuera de la plataforma. Criterio de pausa: colchón por debajo de dos.
 
-**Paso 8. Exportación y cotejo.** Exporta, abre el PDF, lee con una amiga en voz alta. Encuentran que un escalón se perdió porque tenía formato local. Corrige, reexporta y registra.
+Observa que la cadencia final es menos frecuente que la que imaginaba. La diferencia entre ambas es la que habría convertido la serie en una deuda.
 
-**Resultado.** El registro dice: variante exportada, versión del programa, tres avisos resueltos, un error hallado en cotejo y una duda pendiente para la imprenta sobre el perfil de la cubierta.
+**Tres meses después, en la ficción.** Sofía ha publicado seis entregas quincenales y conserva un colchón de nueve. Dos lectores le señalaron que no se entiende cómo la cartógrafa conoce el parte de los pescadores; añade una frase en la entrega y lo anota en la biblia. Varios piden romance y ella no cambia el plan. El arco del rescate termina en la sexta entrega y las lecturas de la séptima se mantienen. En los exámenes anuncia la pausa con la fecha de regreso y cumple. Lo más valioso que obtiene no es un número de seguidores: es haber terminado dieciocho capítulos revisados, algo que sola no había conseguido.
+
+También apunta lo que no salió: la lista de correo tiene muy pocas personas porque casi nunca la mencionó. Para el siguiente trimestre pondrá el enlace al final de cada entrega, si las reglas de la plataforma lo permiten.
+
+### Segundo caso: no ficción en boletín
+
+Javier, personaje inventado, escribe crónicas sobre oficios de un mercado. Cada envío funciona solo y en un año reunirá doce en un libro. Sus riesgos son otros: las personas retratadas deben saber que habrá libro, no solo boletín, y aceptar ambas cosas; los datos que envejecen se revisan antes de reunirlos; y las fotografías publicadas en la web pueden no tener calidad suficiente para imprimir. Guarda desde el primer día los originales y los permisos.
 
 ## Práctica
 
-**Materiales.** Ocho a doce poemas propios o de dominio público cuyo texto conozcas, Scribus instalado desde su sitio oficial (u otra herramienta libre), una fuente con licencia que permita incrustar, un visor de PDF e impresora si la tienes.
+**Materiales:** un proyecto propio o inventado, calendario, hoja de cálculo y las condiciones vigentes de dos plataformas.
 
-**Tiempo estimado.** Unas cuatro horas.
+**Tiempo estimado:** dos horas, más cuatro semanas opcionales de medición del ritmo.
 
-1. **Instalación y condiciones (30 minutos).** Anota versión, origen de la descarga y licencia en `herramienta.md`.
-2. **Especificaciones (20 minutos).** Escribe `especificaciones.md`.
-3. **Documento y maestra (30 minutos).**
-4. **Estilos (30 minutos).** Al menos cinco.
-5. **Composición (60 minutos).** Coloca los poemas, incluidos un verso que no quepa y una escalera.
-6. **Verificador y exportación (30 minutos).** Genera `orillas-prueba.pdf`.
-7. **Cotejo y prueba impresa (30 minutos).** Registra en `verificacion.md` cada punto de la lista con «cumple», «no cumple» o «no verificado».
+1. **Propósito (10 minutos).** Ordena tus objetivos en `plan-serie.md`.
+2. **Plataformas (30 minutos).** Compara dos en `plataformas.md`: descubrimiento, contacto exportable, pagos, licencia, exclusividad, clasificación por edad. Fuente y fecha.
+3. **Unidad (20 minutos).** Escribe los finales de tres entregas y revisa que cada una cierre algo y abra algo.
+4. **Calendario (25 minutos).** Con tu ritmo, calcula cadencia, colchón inicial, pausas y fechas de doce semanas en una hoja.
+5. **Derechos (20 minutos).** En `derechos.md`: qué concedes, qué quedaría bloqueado, qué permisos de terceros necesitas.
+6. **Salida (15 minutos).** Criterios para publicar el libro y para pausar.
 
-**Entregables.** `herramienta.md`, `especificaciones.md`, el archivo de maqueta, el PDF y `verificacion.md`.
+**Entregables:** `plan-serie.md`, `plataformas.md`, `derechos.md` y el calendario.
+
+No publiques nada para hacer la práctica: publicar es irreversible en parte, porque otros pueden haber copiado el texto.
 
 ## Ejercicios
 
-**1. Tres saltos.** En un poema con estrofas y un verso largo, marca cuáles saltos son de verso, de estrofa y automáticos.
+### 1. Corta una escena
 
-*Criterio de aceptación:* ningún salto automático queda sin señal de continuación.
+Toma un texto tuyo de unas 4.000 palabras y divídelo en dos entregas.
 
-*Pista:* cambia el ancho del marco y observa qué líneas se mueven.
+**Criterio de aceptación:** cada parte tiene un cierre y una pregunta; justificas el punto de corte en dos líneas.
 
-**2. Escalera sin espacios.** Reproduce tres niveles de sangrado con estilos.
+**Pista:** busca el momento en que alguien decide algo, no el instante anterior a que vea algo.
 
-*Criterio de aceptación:* al cambiar la fuente, la escalera conserva su proporción.
+### 2. Calcula el colchón
 
-*Solución comentada:* un estilo por nivel con sangría izquierda creciente; si usas espacios, la distancia cambia con cada letra.
+Produces 1.200 palabras revisadas por semana, publicas 1.000 y tendrás seis semanas sin escribir dentro de cinco meses (cifras ficticias).
 
-**3. Formato local.** Aplica a mano una cursiva y un tamaño distinto a un verso, y luego modifica el estilo.
+**Criterio de aceptación:** dices cuántas entregas de reserva necesitas y si las acumulas a tiempo desde cero.
 
-*Criterio de aceptación:* explicas qué cambió y qué no.
+**Solución:** necesitas seis entregas, 6.000 palabras. Acumulas 200 por semana publicando; en veinte semanas serían 4.000. No llega: hay que empezar con reserva previa de al menos 2.000 palabras, publicar más corto o anunciar pausa.
 
-**4. Especificaciones ausentes.** Redacta las preguntas que harías a una imprenta que solo te dijo «manda un PDF».
+### 3. Información o petición
 
-*Criterio de aceptación:* cubren tamaño, sangre, color, fuentes, variante de PDF y encuadernación.
+Clasifica cinco comentarios inventados por ti y di qué harás con cada uno.
 
-*Pista:* incluye qué ocurre si la imprenta convierte colores por su cuenta.
+**Criterio de aceptación:** al menos uno se atiende, uno se escucha sin obedecer y uno se modera, con razones.
 
-**5. Elegir vía.** Para un recetario con fotos, una tesis con fórmulas y un poemario visual, elige herramienta libre y justifica.
+### 4. Lee la licencia
 
-*Criterio de aceptación:* cada elección menciona un riesgo.
+Localiza en las condiciones de una plataforma qué ocurre con tu texto al borrarlo.
 
-*Solución comentada:* el recetario puede ir a un maquetador; la tesis, a marcas; el poemario visual, a un maquetador. La justificación importa más que la coincidencia.
+**Criterio de aceptación:** resumes con tus palabras y marcas las dudas.
 
-**6. Recuperación.** Abre el archivo de Scribus con un editor de texto y localiza el contenido de un poema.
+**Pista:** busca los apartados sobre contenido del usuario y terminación de la cuenta.
 
-*Criterio de aceptación:* explicas qué recuperarías y qué se perdería, sin modificar el archivo original.
+### 5. Carta de pausa
 
-**7. Página enfrentada.** Toma tres poemas de distinta longitud y ordénalos para que ninguno largo obligue a pasar la hoja sin necesidad.
+Escribe el aviso a tus lectores de una pausa de un mes.
 
-*Criterio de aceptación:* presentas el orden anterior y el nuevo, confirmas que el autor podría aceptarlo sin romper una secuencia de sentido y explicas qué páginas en blanco aparecen.
+**Criterio de aceptación:** dice el hecho, la fecha de regreso o la fecha en que informarás, y qué pasa con los pagos si los hay; sin excusas largas.
 
-*Pista:* dibuja las dobles páginas como casillas numeradas; las pares quedan a la izquierda.
+### 6. La biblia mínima
+
+Toma dos entregas tuyas, o escribe dos breves, y anota todo lo que dejaste establecido: nombres, lugares, fechas, reglas y promesas.
+
+**Criterio de aceptación:** al menos ocho datos y dos promesas abiertas, cada una con la entrega donde aparece.
+
+**Solución comentada:** lee como un lector desconfiado. Lo que más se escapa son las reglas dichas de paso y las promesas implícitas, como un personaje que dice que volverá. Si no anotas la promesa, probablemente no la cumplas.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Verso partido sin señal | Caja estrecha o cuerpo grande | Sangría de continuación o revisar formato |
-| Estrofa separada entre páginas | Cada verso es un párrafo sin regla de unión | Agrupar la estrofa o usar opciones de separación |
-| Sangrados que bailan | Espacios repetidos | Estilos o tabuladores |
-| Cambios de estilo sin efecto | Formato local | Quitar formato directo y reaplicar |
-| Falta un verso en el PDF | Texto que no cabe | Verificador y cotejo del final de cada poema |
-| Color distinto del esperado | Sin perfil o conversión no acordada | Preguntar a la imprenta y pedir prueba |
-| No abre un archivo nuevo | Versión antigua del programa | Anotar versiones y probar antes de actualizar |
+| Silencio tras pocas semanas | Sin colchón ni ritmo medido | Medir, acumular y bajar la cadencia |
+| La historia se deshace | Obedecer cada petición | Plan escrito y filtro de información |
+| Libro que se lee a saltos | Entregas pegadas sin revisión | Revisión estructural completa |
+| No se puede presentar a un concurso | El texto ya era público | Leer bases antes de publicar |
+| Pérdida de lectores al cerrar un servicio | Sin copia ni contacto propio | Manuscrito fuera y lista exportable |
+| Lectores de pago molestos | Promesa vaga | Escribir qué reciben y qué pasa si paras |
 
-El peor es el verso desaparecido: el PDF se ve ordenado y le falta una línea. El verificador suele avisar, pero solo si lo ejecutas y lees el aviso. El cotejo del primer y último verso de cada poema es un control mínimo que no cuesta casi nada.
+Los errores de derechos son los más difíciles de deshacer: borrar un capítulo no hace que nunca haya sido público. El de la cadencia es el más frecuente y se previene con una cifra honesta sobre tu producción.
 
-El segundo es afirmar que un archivo cumple una norma porque se eligió su nombre en un menú. La elección es una intención; la conformidad se comprueba.
+Hay un daño silencioso: escribir para el gancho hasta que cada capítulo grita. Si tú ya no crees los peligros, el lector tampoco.
 
 ## Autoevaluación
 
-**1. ¿Qué garantiza una licencia libre y qué no?**
+**1. ¿Qué diferencia principal hay entre lectura social y boletín?**
 
 <details><summary>Respuesta</summary>
 
-Garantiza permisos de uso, estudio, modificación y redistribución según sus términos. No garantiza ausencia de errores, soporte, compatibilidad ni continuidad del proyecto.
+En la primera la plataforma aporta gran parte del descubrimiento y el vínculo vive dentro de ella. En el segundo tú aportas los lectores y sueles poder llevarte la lista, sujeto a las condiciones y a las normas de datos personales.
 
 </details>
 
-**2. ¿Por qué un salto automático no es un verso?**
+**2. ¿Qué hace que un final de entrega sea bueno?**
 
 <details><summary>Respuesta</summary>
 
-Porque lo produce la falta de espacio y no el autor. Si no se señala, el lector cree que hay dos versos.
+Que entregue algo resuelto y abra una consecuencia que importa. Un corte arbitrario o un peligro repetido sin efecto desgasta la confianza.
 
 </details>
 
-**3. ¿Por qué no usar espacios para sangrar?**
+**3. ¿Qué es el colchón y cómo se dimensiona?**
 
 <details><summary>Respuesta</summary>
 
-Su anchura depende de la fuente y de la justificación; cambia al modificar el diseño y no queda declarada como intención.
+Las entregas terminadas por delante. Se dimensiona con tu producción revisada medida y con los periodos en que sabes que no podrás escribir.
 
 </details>
 
-**4. ¿Qué comprueba el verificador y qué no?**
+**4. ¿Por qué los comentarios no deben dirigir la trama?**
 
 <details><summary>Respuesta</summary>
 
-Reglas técnicas como texto que no cabe o resolución. No comprueba que el texto sea el correcto ni que la disposición respete la intención del autor.
+Porque provienen de una parte pequeña y sesgada de los lectores y suelen pedir lo ya conocido. Sirven como información sobre claridad y reacción, y la decisión sigue siendo editorial.
 
 </details>
 
-**5. ¿Cuándo elegirías un procesador libre en vez de un maquetador?**
+**5. ¿Qué revisar antes de inscribir el libro en un programa exclusivo?**
 
 <details><summary>Respuesta</summary>
 
-Con texto corrido, pocas necesidades de disposición especial y revisión con control de cambios.
+Si las entregas siguen disponibles en alguna parte, qué permite el programa sobre fragmentos y si la plataforma de la serie mantiene licencias o exclusividades que entren en conflicto.
 
 </details>
 
-**6. ¿Qué hace que un PDF sea «verificado»?**
+**6. ¿Qué debe decir una oferta de pago?**
 
 <details><summary>Respuesta</summary>
 
-Haberse contrastado fuera del programa con las especificaciones y el original, con registro de lo cumplido y lo no verificado.
+Qué se recibe, con qué frecuencia, durante cuánto, cómo se cancela y qué ocurre si la serie se interrumpe.
 
 </details>
 
-**7. ¿Qué portabilidad tiene un documento de Scribus?**
+**7. ¿Qué cambia al pasar de serie a libro?**
 
 <details><summary>Respuesta</summary>
 
-Su formato es legible como XML, lo que ayuda a recuperar texto, pero no garantiza que otro programa conserve el diseño.
+Sobran resúmenes, hay que corregir contradicciones y ritmo, se producen portada, identificadores y archivos, y se comunica a los lectores qué pasa con la versión en línea.
 
 </details>
 
@@ -372,79 +379,68 @@ Su formato es legible como XML, lo que ayuda a recuperar texto, pero no garantiz
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| código abierto | open source | Software cuyo código se publica con licencia que permite usarlo y modificarlo |
-| GPL | GNU General Public License | Licencia libre que exige mantener las libertades al redistribuir |
-| sangría colgante | hanging indent | La primera línea empieza antes que las siguientes |
-| verso | line of verse | Unidad de línea de un poema |
-| estrofa | stanza | Grupo de versos separado de otros |
-| perfil de color | color profile | Descripción de cómo un dispositivo reproduce color |
-| verificador | preflight verifier | Herramienta que revisa el documento antes de exportar |
-| incrustación de fuentes | font embedding | Inclusión de la fuente dentro del PDF |
+| Publicación por entregas | Serialization | Publicar una obra en partes sucesivas a lo largo del tiempo |
+| Entrega | Installment | Porción que el lector recibe cada vez |
+| Cadencia | Release schedule | Frecuencia prometida de publicación |
+| Colchón | Buffer, backlog | Entregas terminadas pendientes de publicar |
+| Boletín | Newsletter | Publicación enviada por correo a quienes se suscriben |
+| Lectura social | Social reading | Lectura con comentarios, votos y seguimiento visibles |
+| Licencia | License | Permiso para usar una obra en condiciones determinadas |
+| Muro de pago | Paywall | Límite a partir del cual el contenido requiere pago |
+| Criterio de salida | Exit criterion | Condición fijada de antemano para pasar de fase o detenerse |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un libro breve maquetado con herramienta libre y su PDF verificado contra especificaciones.
+**Artefacto:** `plan-serie.md` con su calendario.
 
-Lista de verificación:
+- [ ] Objetivos ordenados.
+- [ ] Plataforma elegida y comparada, con fechas de consulta.
+- [ ] Cadencia basada en un ritmo declarado y colchón calculado.
+- [ ] Reglas para comentarios.
+- [ ] Análisis de licencia y exclusividades.
+- [ ] Criterios de salida a libro y de pausa.
 
-- Versión, origen y licencia de la herramienta anotados.
-- Especificaciones con fuente y fecha.
-- Estilos para cada clase de verso, sin espacios para sangrar.
-- Ningún salto automático sin señal.
-- Verificador ejecutado y avisos resueltos o justificados.
-- PDF abierto fuera, con tamaño y fuentes comprobados.
-- Cotejo verso a verso registrado.
-
-Rúbrica:
-
-- **Insuficiente:** PDF sin cotejo o sin especificaciones.
-- **Suficiente:** composición fiel, verificación registrada y sin errores de contenido.
-- **Sólido:** además, decisiones de disposición justificadas, prueba impresa y plan para reabrir el proyecto en el futuro.
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Fechas deseadas sin ritmo ni derechos |
+| Suficiente | Calendario realista, plataforma justificada y criterios de salida |
+| Sólido | Además, plan de pausa, copia propia, comunicación a lectores y revisión prevista |
 
 ## Límites
 
-No se enseñan menús concretos ni las funciones de una versión determinada. La disponibilidad de variantes de PDF, el manejo de notas al pie o la importación de formatos cambian según la versión, y debes comprobarlos. No se cubre encuadernación ni preparación profesional de color.
+No es un manual de crecimiento de audiencia y no promete lectores. Los programas de pago, porcentajes y funciones cambian: verificar vigencia. No cubre la publicación de cómics por episodios, que tiene plataformas y ritmos propios. Contratos, datos personales, consumo e impuestos dependen de la ley aplicable; no es asesoría legal.
 
-Las convenciones para versos partidos, inicio de poemas y posición del folio varían entre editoriales y tradiciones; decide con el autor y sé coherente.
-
-Si usas IA para detectar saltos erróneos o diagnosticar un aviso, verifica contra el original y nunca permitas que «corrija» un poema. Declara el uso. No subas poemas inéditos sin consentimiento.
-
-En accesibilidad, un poema impreso no ofrece texto adaptable: si publicas también en digital, revisa cómo se conservan los sangrados con letra grande. En derechos, los poemas de otros necesitan permiso salvo que estén en dominio público según la ley aplicable, y las fuentes tienen su licencia.
+Si usas inteligencia artificial para generar o revisar entregas, decláralo, respeta las reglas de la plataforma sobre contenido generado y recuerda que la responsabilidad del texto es tuya.
 
 ### Preguntas frecuentes
 
-**¿Una imprenta acepta PDF hechos con software libre?** Muchas aceptan cualquier archivo que cumpla sus especificaciones. Pregunta antes y pide una prueba si tienes dudas.
+**¿Puedo publicar por entregas un libro terminado?** Sí, y reduce el riesgo de cadencia. Sigue habiendo que pensar en licencias y exclusividad.
 
-**¿Puedo pedir ayuda a la comunidad enviando mi libro?** Envía solo un ejemplo reducido que reproduzca el problema, con texto inventado. No compartas poemas inéditos ni datos personales en un foro público, y menciona siempre la versión que usas para que las respuestas sirvan.
+**¿Un borrador publicado me quita los derechos?** En general no pierdes la autoría, pero concedes licencias y pierdes la condición de inédito. Lee las condiciones.
 
-**¿Debo aprender LaTeX para un poemario?** Solo si ya te interesa o si necesitas reproducibilidad total. Con un maquetador o un procesador puedes hacerlo bien.
-
-**¿Qué hago si el programa se cierra de forma inesperada?** Guarda a menudo con nombres por etapa, comprueba dónde deja sus copias de recuperación y reproduce el fallo en un documento pequeño antes de informar. Un proyecto con varias versiones fechadas convierte un cierre en una molestia de minutos.
-
-**¿Puedo maquetar la cubierta en el mismo programa?** Sí, como documento aparte, con lomo calculado según las indicaciones de la imprenta.
+**¿Debo estar en las dos plataformas?** Solo si puedes atenderlas y sus condiciones lo permiten.
 
 ## Fuentes
 
-- Documentación oficial de Scribus y su wiki. Respalda funciones, verificador y exportación a PDF. (ficha confirmada: https://sourceforge.net/projects/scribus/; consultada el 2026-12-25; contenido no consultado; página oficial de descargas del proyecto; la web y la wiki de Scribus no permitieron la consulta automatizada).
-- Free Software Foundation, GNU General Public License. Respalda los permisos y obligaciones de la licencia. (oficial; verificada: https://www.gnu.org/licenses/gpl-3.0.html; consultada el 2026-12-25).
-- Open Source Initiative, The Open Source Definition. Respalda qué se entiende por código abierto. (oficial; verificada: https://opensource.org/osd; consultada el 2026-12-25).
-- ISO 15930, PDF/X. Respalda los requisitos de PDF para intercambio gráfico. (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- Documentación oficial de LibreOffice. Respalda las funciones de estilos y exportación de Writer. (ficha confirmada: https://books.libreoffice.org/en/; consultada el 2026-12-25; contenido no consultado; el listado confirma que existe la documentación).
-- Robert Bringhurst, The Elements of Typographic Style. Respalda criterios de composición, también de verso. (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Wattpad, condiciones de servicio y directrices de contenido. Qué respalda: licencia, edades, clasificación y programas vigentes. (verificada: https://policies.wattpad.com/terms/ , https://policies.wattpad.com/content/; consultada el 2026-12-25; no se comprobaron los programas de pago).
+- Substack, condiciones de uso y ayuda para autores. Qué respalda: suscripciones, cobros y exportación de la lista. (verificada: https://substack.com/tos; consultada el 2026-12-25; el centro de ayuda bloqueó la consulta).
+- Amazon Kindle Direct Publishing, aviso oficial sobre el cierre de Kindle Vella. Qué respalda: que un programa de entregas puede cerrar. (verificada: https://www.amazon.com/gp/help/customer/display.html?nodeId=G8M2FFGTJ932PTMJ , https://kdp.amazon.com/en_US/help/topic/GUJHP3574Z3DLPZD; consultada el 2026-12-25).
+- Charles Dickens, The Pickwick Papers, publicada originalmente en entregas mensuales. Qué respalda: el antecedente histórico de la novela por partes. (verificada: https://www.vassar.edu/specialcollections/exhibit-highlights/2006-2010/dickens/info.html , https://www.smith.edu/libraries/libs/rarebook/exhibitions/dickens/4-pickwick-club.htm; consultada el 2026-12-25).
+- Jennifer Hayward, Consuming Pleasures, University Press of Kentucky. Qué respalda: estudio de la ficción seriada y su público. (ficha confirmada: https://lccn.loc.gov/97016851; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Affinity Publisher y Adobe InDesign, de donde salen maestras, estilos y comprobación previa, y en LibreOffice y LaTeX como vías libres ya vistas. Se relaciona con Originales para imprenta: PDF/X y con Jerarquía tipográfica interior.
+Se conecta con Lectura social: reseñas y recomendaciones, de Psicología del lector, y con Marketing del libro y comunidad. Retoma Plataformas de lectura por suscripción y prepara Territorios e idiomas, porque una serie en línea llega a países donde quizá no tengas derechos sobre algún elemento.
 
-La siguiente, Photoshop, GIMP y tratamiento de imagen, entra en el material que tantas veces traba una verificación: las imágenes. Aprenderás por qué una foto que se ve bien en pantalla puede no servir para imprimir y cómo prepararla sin destruir el original.
+El siguiente paso es POD versus tirada. Cuando la serie se convierta en libro y quieras tenerlo en papel, tendrás que decidir si imprimes cada ejemplar cuando se pide o si encargas una cantidad por adelantado.
 
 ---
 
 <div align="center">
 
-**[← Clase 24.15](../../24/15/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.17 →](../../24/17/README.md)**
+**[← Clase 24.15](../../24/15/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.17 →](../../24/17/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

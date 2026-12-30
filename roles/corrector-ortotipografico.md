@@ -96,11 +96,11 @@ El visto bueno final de impresión suele ser del responsable de producción o de
   - [03.06 · Números, cifras y fechas](../classes/03/06/README.md)
   - [03.08 · Dos puntos, raya, paréntesis y comillas](../classes/03/08/README.md)
   - [03.28 · Ejercicio de normalización de un texto](../classes/03/28/README.md)
-- **[Parte 25 · Tipografía, diseño y producción física](../classes/25/01/README.md)**
-  - [25.03 · Legibilidad y lectura continua](../classes/25/03/README.md)
-  - [25.05 · Espaciado: interletra, interlínea, justificación](../classes/25/05/README.md)
-  - [25.07 · Jerarquías y estilos de párrafo](../classes/25/07/README.md)
-  - [25.18 · Pruebas de color y pruebas de máquina](../classes/25/18/README.md)
+- **[Parte 26 · Tipografía, diseño y producción física](../classes/26/01/README.md)**
+  - [26.03 · Legibilidad y lectura continua](../classes/26/03/README.md)
+  - [26.05 · Espaciado: interletra, interlínea, justificación](../classes/26/05/README.md)
+  - [26.07 · Jerarquías y estilos de párrafo](../classes/26/07/README.md)
+  - [26.18 · Pruebas de color y pruebas de máquina](../classes/26/18/README.md)
 
 ## 📈 Progresión de carrera
 

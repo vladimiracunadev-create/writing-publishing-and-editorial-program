@@ -85,18 +85,18 @@ La editorial decide sobre título final, portada, notas y presentación del nomb
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 31 · Localización, traducción e internacionalización](../classes/31/01/README.md)**
-  - [31.01 · Traducción literaria: panorama y oficio](../classes/31/01/README.md)
-  - [31.02 · Traducir ficción](../classes/31/02/README.md)
-  - [31.03 · Traducir no ficción y textos técnicos](../classes/31/03/README.md)
-  - [31.04 · Revisión de traducción y cotejo](../classes/31/04/README.md)
-  - [31.15 · Traducción asistida (TAO) y memorias de traducción](../classes/31/15/README.md)
-  - [31.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/31/17/README.md)
-- **[Parte 36 · Propiedad intelectual y derechos](../classes/36/01/README.md)**
-  - [36.02 · Derechos morales y patrimoniales](../classes/36/02/README.md)
-  - [36.06 · Contrato de edición: cláusulas](../classes/36/06/README.md)
-  - [36.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/36/08/README.md)
-  - [36.18 · Derechos e inteligencia artificial](../classes/36/18/README.md)
+- **[Parte 32 · Localización, traducción e internacionalización](../classes/32/01/README.md)**
+  - [32.01 · Traducción literaria: panorama y oficio](../classes/32/01/README.md)
+  - [32.02 · Traducir ficción](../classes/32/02/README.md)
+  - [32.03 · Traducir no ficción y textos técnicos](../classes/32/03/README.md)
+  - [32.04 · Revisión de traducción y cotejo](../classes/32/04/README.md)
+  - [32.15 · Traducción asistida (TAO) y memorias de traducción](../classes/32/15/README.md)
+  - [32.17 · Ética de la traducción: fidelidad y visibilidad del traductor](../classes/32/17/README.md)
+- **[Parte 37 · Propiedad intelectual y derechos](../classes/37/01/README.md)**
+  - [37.02 · Derechos morales y patrimoniales](../classes/37/02/README.md)
+  - [37.06 · Contrato de edición: cláusulas](../classes/37/06/README.md)
+  - [37.08 · Derechos subsidiarios: traducción, audio, adaptación](../classes/37/08/README.md)
+  - [37.18 · Derechos e inteligencia artificial](../classes/37/18/README.md)
 - **[Parte 03 · Lengua: gramática, ortografía y puntuación](../classes/03/01/README.md)**
   - [03.21 · Barbarismos, extranjerismos y calcos](../classes/03/21/README.md)
   - [03.24 · Variedades del español: Chile, Latinoamérica, España](../classes/03/24/README.md)

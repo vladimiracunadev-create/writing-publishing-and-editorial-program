@@ -75,21 +75,21 @@
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 44 · Adaptación, transmedia y narrativa multiformato](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
-- [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
-- [Parte 46 · Escena, pantalla y producción de obras](../partes/46-escena-pantalla-y-produccion-de-obras.md)
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+- [Parte 45 · Adaptación, transmedia y narrativa multiformato](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
+- [Parte 46 · Guion, dramaturgia y escritura audiovisual](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
+- [Parte 47 · Escena, pantalla y producción de obras](../partes/47-escena-pantalla-y-produccion-de-obras.md)
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
 Clases recomendadas:
 
-- [44.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/44/01/README.md)
-- [44.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/44/02/README.md)
-- [44.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/44/04/README.md)
-- [44.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/44/05/README.md)
-- [44.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/44/10/README.md)
-- [44.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/44/12/README.md)
-- [44.19 · Simulador: adaptar una misma obra a tres medios](../classes/44/19/README.md)
-- [46.28 · Proyecto: carpeta de producción de una adaptación](../classes/46/28/README.md)
+- [45.01 · Adaptar no es copiar: fidelidad, transformación y medio](../classes/45/01/README.md)
+- [45.02 · Del libro al cine: lenguaje audiovisual y núcleo dramático](../classes/45/02/README.md)
+- [45.04 · Libro a serie: biblia, piloto, episodios y temporadas](../classes/45/04/README.md)
+- [45.05 · Libro a teatro: dramaturgia, actos, escena y espacio](../classes/45/05/README.md)
+- [45.10 · Novelización: cine, serie, juego o podcast hacia libro](../classes/45/10/README.md)
+- [45.12 · Derechos audiovisuales, opción, adaptación y derivados](../classes/45/12/README.md)
+- [45.19 · Simulador: adaptar una misma obra a tres medios](../classes/45/19/README.md)
+- [47.28 · Proyecto: carpeta de producción de una adaptación](../classes/47/28/README.md)
 
 ## 👥 Roles relacionados
 

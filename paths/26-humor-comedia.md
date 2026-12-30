@@ -77,14 +77,14 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 ### Etapa 4 · Sátira, ética y traducción
 
-**Partes:** [Parte 10](../partes/10-humor-y-comedia.md) y [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md)
+**Partes:** [Parte 10](../partes/10-humor-y-comedia.md) y [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md)
 
 - [10.07 · Sátira política y social](../classes/10/07/README.md)
 - [10.11 · Límites, ética y daño en el humor](../classes/10/11/README.md)
 - [10.12 · Humor y traducción](../classes/10/12/README.md)
-- [48.03 · Representación, diversidad e inclusión](../classes/48/03/README.md)
-- [48.04 · Sensibilidad cultural y lectores sensibles](../classes/48/04/README.md)
-- [48.05 · Censura, autocensura y libertad de expresión](../classes/48/05/README.md)
+- [49.03 · Representación, diversidad e inclusión](../classes/49/03/README.md)
+- [49.04 · Sensibilidad cultural y lectores sensibles](../classes/49/04/README.md)
+- [49.05 · Censura, autocensura y libertad de expresión](../classes/49/05/README.md)
 
 **Evidencia al cerrar la etapa:** memo ético de una pieza satírica: blanco, riesgo y decisión tomada.
 
@@ -104,7 +104,7 @@ Más perfiles en el [índice de roles](../roles/README.md).
 
 - **Cuaderno de mecanismos.** Criterio de aceptación: cada entrada tiene ejemplo propio y explicación breve. Plantilla: [bitácora de lectura](../templates/bitacora-de-lectura.md).
 - **Monólogo de tres minutos.** Criterio de aceptación: setup y remate identificables, probado ante público real. Plantilla: [evidencia de clase](../templates/evidencia-de-clase.md).
-- **Parodia o pastiche.** Criterio de aceptación: reconoce el original y lo transforma; revisión de límites de derechos (ver la clase [36.05 · Excepciones y límites: cita, parodia, educación](../classes/36/05/README.md)). Plantilla: [matriz de derechos](../templates/matriz-de-derechos.md).
+- **Parodia o pastiche.** Criterio de aceptación: reconoce el original y lo transforma; revisión de límites de derechos (ver la clase [37.05 · Excepciones y límites: cita, parodia, educación](../classes/37/05/README.md)). Plantilla: [matriz de derechos](../templates/matriz-de-derechos.md).
 - **Pieza final con análisis.** Criterio de aceptación: pieza más ensayo breve de mecanismos; ver [Humor y comedia](../docs/HUMOR-COMEDIA.md). Plantilla: [informe de edición](../templates/informe-de-edicion.md).
 
 ## 🧰 Herramientas y estándares
@@ -150,7 +150,7 @@ Más perfiles en el [índice de roles](../roles/README.md).
 - [Parte 04 · Semántica, pragmática y registro](../partes/04-semantica-pragmatica-y-registro.md) · clases 04.01–04.16
 - [Parte 07 · Narrativa, storytelling y personajes](../partes/07-narrativa-storytelling-y-personajes.md) · clases 07.01–07.34
 - [Parte 06 · Oficio de escribir](../partes/06-oficio-de-escribir.md) · clases 06.01–06.26
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 48.01–48.14
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · clases 49.01–49.14
 <!-- partes:fin -->
 
 ---

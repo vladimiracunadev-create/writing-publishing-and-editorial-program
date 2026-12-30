@@ -1,360 +1,379 @@
 <div align="center">
 
-# 📗 Clase 31.03 — Traducir no ficción y textos técnicos
+# 📗 Clase 31.03 — Sistemas de clasificación: Dewey y CDU
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 3 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 3 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.02](../../31/02/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.04 →](../../31/04/README.md)**
+**[← Clase 31.02](../../31/02/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.04 →](../../31/04/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-En Traducir ficción la voz mandaba. Aquí manda otra cosa: que el lector entienda exactamente lo que el original afirma y pueda actuar con ello sin equivocarse. No significa que el estilo no importe. Significa que, cuando estilo y exactitud chocan, la exactitud gana.
+Ya sabes qué funciones cumple una biblioteca y que cada tipo decide según su comunidad. Entre las tareas que hacen posible el servicio está la organización, y dentro de ella la que responde a una pregunta aparentemente trivial: ¿en qué estante va este libro? Conviene que recuerdes de la clase Clasificaciones temáticas: BISAC, Thema, CDU, Dewey, del bloque de metadatos, que existen varios sistemas con propósitos distintos: unos pensados para el comercio y otros para las bibliotecas. Aquí te concentrarás en los dos que dominan en muchas bibliotecas, Dewey y la Clasificación Decimal Universal.
 
-Traes de clases anteriores el hábito de anotar decisiones, la ficha de coherencia y la costumbre de cotejar. La ficha se convierte hoy en un **glosario terminológico**, una herramienta más estricta. No necesitas ser especialista en la materia del texto que traduzcas, pero sí saber investigarla y reconocer cuándo debes preguntar a quien sabe.
+Necesitas tres libros, idealmente de materias muy distintas y uno de ellos difícil de encasillar, acceso a un catálogo de biblioteca donde puedas ver números asignados y, si puedes, las tablas o el resumen oficial de alguno de los dos sistemas. Las tablas completas suelen estar en servicios de suscripción; existen resúmenes de consulta abierta, y para aprender basta con ellos si aceptas sus límites.
 
-El caso conductor es el de Rosa Delgado, personaje inventado. Una asociación de horticultores le pide que traduzca al español una guía sobre riego por goteo. El inglés es sencillo. Rosa entrega un texto correcto, y al cabo de una semana un socio la llama: en la sección de caudales la guía dice «galones» y la traducción dice «litros», con la misma cifra. Nadie se hizo daño, pero el huerto de prueba se inundó. El error no estaba en una palabra difícil. Estaba en un número.
+El caso que nos acompañará es el de Julián Peñaranda, personaje inventado, que coordina la biblioteca de un centro cultural y ha recibido tres cajas. Entre los libros hay uno titulado *La cocina de los inmigrantes: recetas y memorias de un barrio*. ¿Va a gastronomía, a historia, a sociología de las migraciones o a la colección local? Todo depende de qué pese más y de qué ayude más a quien lo busque.
 
-Vas a producir un archivo `glosario-terminologico.md` con veinte términos, cada uno con fuente y justificación, y otro `parrafo-tecnico.md` con la traducción comentada de un párrafo técnico.
+Vas a producir `clasificacion.md`: tres libros clasificados con un número Dewey o CDU y su justificación.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar en qué se diferencia traducir un texto informativo o técnico de traducir ficción.
-2. Construir un glosario que parta del concepto y no de la palabra, con fuente para cada término.
-3. Evaluar la fiabilidad de una fuente terminológica antes de usarla.
-4. Decidir entre traducir, mantener un préstamo o explicarlo, y sostener la decisión.
-5. Controlar cifras, unidades, fórmulas, siglas, citas y referencias con comprobaciones específicas.
-6. Traducir un párrafo técnico con instrucciones sin introducir ambigüedad.
-7. Saber cuándo un texto requiere revisión por un especialista y cómo pedirla.
+1. Explicar qué hace una clasificación y en qué se diferencia de los encabezamientos de materia y de las categorías comerciales.
+2. Describir la estructura decimal de Dewey y de la CDU y cómo se vuelven más precisas.
+3. Elegir un número principal analizando contenido, disciplina y enfoque, y justificar la elección.
+4. Interpretar los auxiliares y signos más habituales de la CDU con un ejemplo de cada uno.
+5. Construir una signatura que combine clasificación y elementos de autoría para ordenar la estantería.
+6. Reconocer los sesgos históricos de los sistemas y decidir cuándo adaptar una práctica local sin romper la coherencia.
 
 ## Por qué importa
 
-Un manual de instalación, un libro de cocina, una guía de primeros auxilios, un ensayo de divulgación científica o un texto escolar son no ficción. Quien los lee suele hacer algo con lo que lee: cocinar, montar, estudiar, decidir. Un error puede pasar desapercibido durante la lectura y aparecer en la acción, a veces con daño físico, pérdida económica o una falsa creencia.
+Una clasificación decide qué libros se tocan. En una biblioteca de acceso libre, muchas personas no buscan en el catálogo: llegan a un estante y miran lo que hay. El número coloca juntos unos libros y separa otros, y con ello determina qué se descubre por azar. Si un manual de jardinería ecológica queda entre tratados de botánica, quizá no lo vea quien quiere plantar tomates.
 
-Además, los textos de no ficción se apoyan unos en otros. Si una serie de manuales llama a la misma pieza de tres formas, el usuario compra la que no es. Si un libro de texto usa un término distinto del programa escolar, el alumno falla el examen aunque haya entendido.
+Para quien edita, la clasificación que proponen los catálogos afecta a la visibilidad institucional. Una descripción que no permite entender de qué trata el libro obliga a adivinar, y un título ingenioso sin subtítulo puede acabar en un lugar absurdo. Para quien escribe, saber dónde quedará su obra ayuda a explicar de qué disciplina es y a quién sirve.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Terminología | Un término por concepto, con fuente | Evita que el lector crea que se habla de cosas distintas |
-| Cifras y unidades | Comprobación dirigida, no lectura fluida | El error suena bien y se ejecuta mal |
-| Siglas y nombres oficiales | Verificación en la fuente | Se evita inventar denominaciones |
-| Citas | Uso de traducciones publicadas cuando existan | Respeta a la fuente y ayuda al lector a localizarla |
-| Revisión especializada | Una persona que conoce la materia | Detecta lo que el dominio lingüístico no ve |
+| Notación | Números que expresan temas y relaciones | Permite ordenar en la estantería sin palabras |
+| Jerarquía | De lo general a lo particular | Los libros afines quedan cerca |
+| Número principal | Una sola ubicación física | Obliga a decidir el enfoque dominante |
+| Auxiliares | Lugar, tiempo, forma, lengua, relación | Afina sin inventar clases nuevas |
+| Signatura | Número más marca de autoría | Ordena ejemplares dentro del mismo tema |
+| Revisión | Los sistemas se actualizan | Un número antiguo puede quedar desfasado |
 
 ## La idea, paso a paso
 
-### Qué cambia cuando manda la exactitud
+### Qué es clasificar
 
-La no ficción es un territorio amplio. Un ensayo literario y un protocolo de laboratorio no piden lo mismo. Sin embargo, comparten un rasgo: afirman cosas sobre el mundo de las que alguien puede pedir cuentas. En un **texto técnico**, además, hay un conjunto de términos especializados, una función práctica y, a menudo, una audiencia que sabe o está aprendiendo un oficio.
+**Clasificar** es asignar a un documento un símbolo que representa su lugar en un esquema del conocimiento. El símbolo, en los sistemas que veremos, es numérico. Permite ordenar los libros de modo que los de temas cercanos queden juntos, y permite localizar uno concreto entre miles sin leer todos los lomos.
 
-Esto cambia la jerarquía. La repetición, que en ficción puede parecer monotonía, aquí es virtud: si la pieza se llama «válvula de retención» en el paso dos, debe llamarse igual en el paso siete. La variación elegante desorienta. La ambigüedad, que en un poema puede ser riqueza, en una instrucción es un defecto.
+Conviene separar tres operaciones que suelen confundirse. **Clasificar** responde a «¿dónde va?» y da un número para la estantería, normalmente uno. **Asignar encabezamientos de materia** responde a «¿de qué trata?» y puede dar varios términos, sin límite físico; lo verás en la clase siguiente. **Categorizar en el comercio** responde a «¿en qué mesa de la librería se vendería?» y usa sistemas como BISAC o Thema, pensados para el mercado. Un mismo libro puede llevar las tres cosas sin contradicción.
 
-También cambia la relación con el original cuando este contiene errores. En ficción, un error puede ser voz. En un manual, casi siempre es un error que conviene señalar. No lo corrijas en silencio: avisa al editor o al autor, y si procede, añade una nota. Una cifra dudosa que decidas por tu cuenta te hace responsable de ella.
+La diferencia clave es física: un ejemplar en papel solo puede estar en un sitio. Por eso la clasificación obliga a una elección que los encabezamientos evitan.
 
-### El concepto antes que la palabra
+**Contraejemplo.** Ordenar por título en orden alfabético es una ordenación, pero no una clasificación temática: dos libros de cocina pueden quedar separados por toda la estantería si sus títulos empiezan por letras distintas. Ordenar por color es decoración.
 
-El fallo más común del traductor técnico novato es buscar una palabra en el diccionario y aceptar la primera. Los diccionarios generales agrupan acepciones; los términos especializados dependen de un campo.
+### Dewey: diez clases y decimales
 
-Un **término** es la designación de un concepto dentro de un ámbito de conocimiento. Para fijarlo conviene trabajar al revés de lo habitual: primero entender el concepto, después buscar cómo se llama en español.
+La **Clasificación Decimal Dewey** fue publicada por primera vez por Melvil Dewey en 1876 y hoy la mantiene OCLC, una organización cooperativa de bibliotecas. Divide el conocimiento en diez clases principales representadas por las centenas:
 
-Ejemplo. «Emitter» en una guía de riego no es un «emisor» de radio. Es la pieza que deja salir el agua gota a gota. En textos en español sobre riego encontrarás «gotero» y «emisor». Para decidir debes saber si hay diferencia: en algunos contextos «emisor» es el nombre genérico que incluye goteros, microaspersores y otros. Si el original habla solo de goteros, «gotero» es claro y preciso; si usa «emitter» para varias cosas, necesitarás «emisor» como genérico y «gotero» para el caso concreto. El diccionario no te lo dirá; la comprensión del sistema sí.
+- 000: informática, información y obras generales.
+- 100: filosofía y psicología.
+- 200: religión.
+- 300: ciencias sociales.
+- 400: lenguas.
+- 500: ciencias naturales y matemáticas.
+- 600: tecnología y ciencias aplicadas.
+- 700: artes y recreación.
+- 800: literatura.
+- 900: historia y geografía.
 
-![Secuencia de cinco pasos para decidir la traducción de un término: definir el concepto, buscar en fuentes, verificar en textos reales, decidir y registrar](../../../assets/diagramas/clases/31-03-1.svg)
+Cada clase se divide en diez divisiones (las decenas) y cada división en diez secciones (las unidades). A partir del tercer dígito aparece un punto y siguen los decimales, que añaden precisión. La lectura es jerárquica: en general, cuantas más cifras, más específico el tema.
 
-La secuencia va del concepto a su registro. Sostiene que decidir un término es un pequeño trabajo de investigación y que el registro es parte del trabajo. Deja de valer para palabras comunes sin valor técnico: no construyas un expediente para «agua». Reserva el proceso para términos que el lector necesitará distinguir.
+![Cuatro capas anidadas que van de la clase principal a la división, la sección y la subdivisión decimal, cada una más precisa](../../../assets/diagramas/clases/31-03-1.svg)
 
-### Dónde buscar y cómo juzgar la fuente
+La figura muestra el descenso desde una gran área hasta un aspecto concreto. Sostiene que la precisión se gana añadiendo cifras y que cada nivel hereda el significado del anterior. Deja de valer si se toma como regla sin excepciones: en los sistemas reales hay números que no siguen la jerarquía de forma limpia, por razones históricas, y hay partes reorganizadas entre ediciones.
 
-No todas las fuentes valen igual. De mayor a menor fiabilidad habitual, para términos: la norma o el vocabulario normalizado del campo si existe; bases terminológicas mantenidas por organismos con criterios declarados, como IATE, de las instituciones de la Unión Europea, o UNTERM, de las Naciones Unidas; obras especializadas y manuales en español de autores competentes; publicaciones de asociaciones profesionales; documentación oficial de fabricantes; y, muy abajo, foros, páginas sin autor y glosarios copiados unos de otros.
+Dewey se apoya en el principio de **disciplina**: un mismo objeto puede tener números distintos según el campo desde el que se estudia. Un libro sobre el café como cultivo, uno sobre su comercio y uno sobre cómo prepararlo no comparten necesariamente clase, aunque todos hablen de café. Esto sorprende al principio: se clasifica el enfoque, no solo el asunto.
 
-El orden no es absoluto. Una base institucional usa los términos de su institución, que pueden no coincidir con los que usan los horticultores de una región. Un fabricante usa su vocabulario comercial, que puede no ser general. La fuente prueba cómo se dice en ese ámbito; no prueba que así deba decirse en todos.
+Las tablas auxiliares de Dewey permiten ampliar números de forma normalizada, por ejemplo para indicar una forma, como diccionario o historia, o un área geográfica. No conviene inventar combinaciones: cada sistema tiene sus reglas sobre cómo se unen, y el número se comprueba en la edición vigente.
 
-Para valorar una fuente, pregunta: ¿quién la escribe y con qué competencia?, ¿a quién se dirige?, ¿está fechada?, ¿es traducción de otra cosa?, ¿el término aparece en un contexto que permite saber a qué se refiere? Una página traducida automáticamente puede repetir justo el error que buscas evitar, y luego tú lo citarás como fuente. Un bucle así se llama a veces contaminación: las malas traducciones alimentan las siguientes.
+### La CDU: decimales que se combinan
 
-**Contraejemplo.** Rosa busca «drip tape», ve en muchos sitios «cinta de goteo» y decide. Eso es correcto si las fuentes son de quienes instalan riego; no lo sería si todas las apariciones fueran fichas de una tienda en línea que tradujo por máquina. Cuenta la calidad antes que el número.
+La **Clasificación Decimal Universal** fue desarrollada a partir de Dewey por Paul Otlet y Henri La Fontaine a finales del siglo XIX y hoy la mantiene un consorcio, el UDC Consortium. Comparte la idea decimal, pero añade una sintaxis que permite combinar números para expresar temas compuestos.
 
-### El glosario como contrato interno
+Sus clases principales son:
 
-Un glosario útil tiene más que dos columnas. Para cada entrada conviene registrar el término original, la traducción elegida, la definición breve, el ámbito, la fuente con fecha de consulta, las variantes descartadas y el estado (propuesto, validado, en duda). Si hay un cliente o autora, se valida con ellos.
+- 0: ciencia y conocimiento, organización, informática, información, documentación.
+- 1: filosofía y psicología.
+- 2: religión y teología.
+- 3: ciencias sociales.
+- 4: vacante.
+- 5: matemáticas y ciencias naturales.
+- 6: ciencias aplicadas, medicina, tecnología.
+- 7: arte, entretenimiento, deportes.
+- 8: lingüística y literatura.
+- 9: geografía, biografía e historia.
 
-El glosario funciona como contrato interno: cuando dos personas traducen capítulos distintos o el revisor propone otro término, el desacuerdo se resuelve contra el registro, no contra la memoria. Un cambio se discute, se aprueba y se aplica a todas las apariciones.
+La clase 4 quedó libre cuando la lengua se reunió con la literatura en la 8. Que un esquema deje un hueco es buen recordatorio de que es una construcción humana, revisada según las necesidades.
 
-Error frecuente: construir el glosario al final, como lista de lo que ya se tradujo. Entonces no guía nada y solo documenta las incoherencias. Constrúyelo al principio con los términos del índice, los títulos y el primer capítulo, y amplíalo mientras avanzas.
+### Los auxiliares de la CDU
 
-### Préstamos, calcos y siglas
+La fuerza de la CDU está en sus **auxiliares** y signos. Conviene conocer los más frecuentes y entender qué pregunta responde cada uno.
 
-Un **préstamo** es una palabra que se toma de otra lengua tal cual o adaptada. Un **calco** es una traducción elemento a elemento de una expresión ajena. Ninguno es bueno o malo por sí mismo. Depende de cómo use el término la comunidad lectora.
+El **signo de relación**, los dos puntos, une dos temas que se relacionan, como la sociología aplicada a la alimentación. El **signo más** indica coordinación de temas no consecutivos que aparecen juntos, y la **barra** indica una serie de números consecutivos.
 
-![Comparación de tres salidas ante un término sin equivalente asentado: traducir, mantener el préstamo o usar préstamo con explicación](../../../assets/diagramas/clases/31-03-2.svg)
+El **auxiliar de lugar** va entre paréntesis con números de 1 a 9, de modo que (460) indica España y (83) Chile. El **auxiliar de forma** va entre paréntesis y empieza por cero; (038) se usa para diccionarios. El **auxiliar de lengua** se introduce con un signo igual. El **auxiliar de tiempo** va entre comillas. Los detalles de cada notación se consultan en las tablas: lo que importa ahora es entender que el número puede decir, además de la materia, dónde, cuándo, en qué forma y en qué lengua.
 
-La comparación muestra las tres salidas. Traducir favorece al lector no especialista; mantener el préstamo favorece al especialista que lo conoce; explicar la primera vez atiende a ambos, pero cuesta espacio y obliga a ser constante después. Deja de valer cuando existe una norma o un uso establecido obligatorio en el programa escolar, en la regulación del sector o en la guía de estilo de la editorial: entonces no hay que elegir, hay que cumplirla.
+**Ejemplo ilustrativo.** La cocina se ubica en CDU en 641.5. Si el libro trata la cocina de un país, se puede añadir el lugar entre paréntesis, como 641.5(460) para la cocina española. Si es un diccionario de cocina, la forma (038). Los números de estos ejemplos son didácticos y deben verificarse en las tablas vigentes antes de usarlos en un catálogo real.
 
-Los falsos amigos abundan en textos técnicos: «eventually» suele significar «finalmente», no «eventualmente»; «actual» es «real»; «library» en informática es «biblioteca» y no «librería»; «sensible» es «sensato». Un calco que se volvió habitual en un sector puede ser aceptado allí y rechazado fuera.
+![Comparación entre la clasificación Dewey, de enfoque disciplinar, y la CDU, que combina números mediante signos auxiliares](../../../assets/diagramas/clases/31-03-3.svg)
 
-Las **siglas** merecen cuidado. Comprueba si la organización o la norma tiene nombre y sigla oficiales en español; si los tiene, úsalos. Si no, conserva la sigla original y añade entre paréntesis la traducción descriptiva la primera vez. No inventes siglas españolas que nadie podrá buscar.
+La comparación resume la diferencia de diseño: Dewey parte de un número ligado a una disciplina y lo amplía con tablas, y la CDU ofrece además una sintaxis para combinar. Sostiene que la CDU puede expresar relaciones con más detalle y que Dewey puede resultar más simple de aplicar en una colección general. No vale como regla sobre cuál es mejor: la elección depende de la colección, de la práctica del país, de los registros que se reutilizan y de los recursos para aprender y mantener el sistema.
 
-### Cifras, separadores y magnitudes
+### Cómo analizar el contenido
 
-Los números parecen no necesitar traducción y son el sitio donde más se falla. Hay varias trampas.
+El paso más difícil no es encontrar el número, sino saber qué es el libro. Un método razonable:
 
-La primera es la escala de los grandes números. En inglés de uso actual «one billion» es mil millones; en español «un billón» es un millón de millones. Traducir «billion» por «billón» multiplica por mil.
+1. Lee el título y el subtítulo sin fiarte de ellos.
+2. Revisa el índice: revela la estructura y los temas que ocupan más espacio.
+3. Lee la introducción o el prólogo, donde suele declararse la intención.
+4. Hojea capítulos para ver el método: ¿es un recetario, un estudio histórico, un ensayo?
+5. Mira la bibliografía: indica con qué disciplinas conversa.
 
-La segunda son los separadores. En inglés «1,500.5» es mil quinientos coma cinco en la forma española. La ortografía de la Real Academia y las academias admite la coma o el punto como separador decimal, y recomienda no usar punto ni coma para separar miles sino, a lo sumo, un espacio en números de cinco cifras o más. En la práctica, los usos varían por país y por editorial: decide según la guía de estilo y aplica lo mismo en texto, tablas y gráficos.
+Con eso formulas una frase: «Este libro estudia X desde Y para Z». La primera parte es el tema, la segunda la disciplina o el enfoque, la tercera el público. El número suele depender sobre todo de la segunda.
 
-La tercera son las unidades. Galones, onzas, pulgadas, pies, grados Fahrenheit. Se puede convertir, mantener o dar ambas. La decisión depende del público y del tipo de libro: en una receta suele convertirse; en una biografía donde alguien mide seis pies, quizá se conserve con aclaración. Si conviertes, hazlo con la precisión adecuada: «about 3 feet» es «alrededor de un metro», no «0,9144 metros». Una falsa precisión es un error.
+### Elegir el número principal
 
-La cuarta son los galones y onzas con dos valores según el país: el galón estadounidense y el imperial no miden lo mismo. Si el original no lo dice, mira su origen y pregunta.
+Cuando una obra tiene varios temas, hay que escoger uno para la estantería. Las reglas de cada sistema orientan estos casos, por ejemplo dando preferencia al tema que ocupa más extensión, al que recibe la influencia cuando uno actúa sobre otro, o a una disciplina específica sobre una general. Estúdialas en el manual del sistema que uses y aplica siempre el mismo criterio.
 
-![Cuatro cuadrantes que cruzan la gravedad de la consecuencia de un error con la facilidad de detectarlo al leer](../../../assets/diagramas/clases/31-03-3.svg)
+![Secuencia de cinco decisiones para clasificar: analizar el contenido, nombrar la disciplina, elegir el enfoque, construir el número y comprobarlo en la estantería](../../../assets/diagramas/clases/31-03-2.svg)
 
-El cuadro cruza la gravedad de un error con la facilidad de verlo. Sostiene que la lectura normal atrapa los errores visibles, y que los graves y ocultos (cifras, unidades, negaciones) necesitan una pasada dedicada. Deja de valer como mapa fijo: en un libro de recetas infantil una errata de estilo puede ser leve y una sola cifra grave; en una guía de estilo una variante de término puede ser lo más caro.
+El recorrido muestra que la decisión empieza en el libro y termina en la estantería. Sostiene que la comprobación de los vecinos es una prueba de sentido: si el libro queda rodeado de obras que no comparten tema ni público, algo falló en el análisis o en el número. Deja de valer cuando la biblioteca tiene colecciones separadas por razones de servicio, como la local o la infantil, donde la vecindad la fija una regla previa.
 
-### Comprobar cifras: un método
+**Ejemplo.** *La cocina de los inmigrantes* tiene recetas y testimonios. Si la mayor parte son recetas, con historias breves, la opción gastronómica tiene sentido. Si las recetas aparecen como hilo de una historia de migraciones, un número de ciencias sociales o de historia representa mejor la obra. Si es parte de la memoria de la ciudad, la biblioteca puede además colocarla en su colección local y dejar el número temático como está.
 
-La lectura fluida no detecta un dígito cambiado. Hay que leer los números contra el original, uno por uno, con un recorrido separado. Un método práctico: extrae de ambos textos todas las cifras con sus unidades a una tabla, en orden. Compara filas. Revisa que cada conversión esté calculada, que los porcentajes sumen lo que dicen sumar, que las referencias a figuras y tablas apunten a las correctas y que las fechas tengan día y mes en orden. La fecha «03/04» es el cuatro de marzo en la convención estadounidense y el tres de abril en muchas convenciones europeas y americanas. Si el texto lo permite, escribe el mes con palabras.
+**Contraejemplo.** Clasificar el libro como cocina solo porque «cocina» está en el título. Es el error clásico de dejar que una palabra mande sobre el contenido.
 
-Las **fórmulas** y los símbolos no se traducen, pero sus explicaciones sí, y a veces las letras de las variables cambian por convención del área. Las unidades del Sistema Internacional tienen símbolos fijos que no llevan plural ni punto: «10 km», no «10 kms.».
+### Cuánta precisión conviene
 
-### Referencias, citas y nombres oficiales
+Se puede alargar un número mucho. En una biblioteca pequeña, un número de diez cifras separa libros que sería mejor tener juntos y complica la colocación. Conviene fijar una política de profundidad: por ejemplo, tres cifras para narrativa, cinco para la colección local, lo que permita la colección. La regla es que dos libros que un lector querría ver juntos no queden separados sin motivo, y que libros distintos no queden mezclados en bloques enormes.
 
-Un ensayo cita libros, leyes, discursos. Cuando la obra citada tiene una traducción publicada al español, lo habitual es usarla y referenciarla, indicando edición. Retraducir un pasaje desde una traducción intermedia multiplica errores. Si no encuentras la edición española, traduce tú y decláralo, por ejemplo con «traducción propia», y conserva la referencia al original.
+La profundidad se revisa: cuando una sección crece, puede necesitar más precisión.
 
-Cuidado con los títulos: un libro puede tener en España un título y en otro país otro. Comprueba en catálogos de bibliotecas. Los nombres de organismos, leyes y programas suelen tener forma oficial en español cuando el organismo publica en español; búscala antes de inventar. Las leyes de un país no se «traducen» a su equivalente del país de llegada: «a federal statute» de un país no es la ley local parecida.
+### Construir un número, paso a paso
 
-### La frase instructiva
+Construir un número no es buscar una palabra en un índice alfabético y copiar lo que aparece. El índice de un sistema es una puerta de entrada: te muestra en qué partes del esquema aparece un término, y muchas veces aparece en varias. Desde ahí hay que ir a las tablas, leer las notas de cada número y decidir.
 
-Las instrucciones tienen forma propia: un paso, una acción, orden temporal claro, verbo al comienzo o sujeto explícito según la guía. Ejemplo inventado:
+Las notas son la parte que más se salta y la que más errores evita. Indican qué entra en un número y qué se clasifica en otro, cuándo se puede ampliar y cuál es la preferencia si un libro toca dos asuntos. Quien se guía solo por el índice o por el aspecto del número trabaja a ciegas.
 
-> "Before opening the main valve, make sure the filter cap is fully tightened, otherwise debris may be forced into the lines."
+Imagina que tienes un libro sobre la historia del libro impreso. El índice alfabético podría llevarte a lugares dedicados al libro como objeto, a la imprenta como técnica, a la edición como actividad y a la historia general. No son lo mismo. Si el libro trata de cómo se fabricaban los impresos, la técnica tiene peso; si trata de cómo circulaban los libros y quién los leía, el enfoque cultural pesa más; si trata de las empresas editoriales, el número de edición se acerca. La frase de análisis, con su «desde Y», decide cuál de las puertas cruzar.
 
-Una versión confusa: «Antes de abrir la válvula principal, asegúrese de que la tapa del filtro esté completamente apretada, de lo contrario, los residuos pueden ser forzados dentro de las líneas».
+La ampliación funciona como una gramática: el número base dice el tema y lo que se añade dice un aspecto. Añadir un lugar, una época o una forma se hace con las reglas de las tablas auxiliares, no juntando cifras por intuición. Si no tienes las tablas completas, detente en el nivel que puedas justificar y anota que la ampliación queda pendiente. Un número corto y correcto es mejor que uno largo e inventado.
 
-Problemas: la coma antes de «de lo contrario» encadena mal; «ser forzados» es una pasiva calcada; «líneas» significa tuberías. Una mejor: «Antes de abrir la válvula principal, compruebe que la tapa del filtro está bien apretada. Si no lo está, la presión puede empujar residuos hacia las tuberías». Dos frases, una condición clara, un efecto. La decisión de tratamiento (usted, tú, infinitivo) sigue la guía del cliente y se mantiene en todo el texto.
+### Cómo se lee un número de la CDU
 
-Observa además la modalidad: «may» expresa posibilidad, «must» obligación, «should» recomendación. Aplanarlas todas en «debe» convierte consejos en obligaciones; en sentido contrario, convertir un «must» en «conviene» reduce una advertencia de seguridad. Estas diferencias son de las más importantes en textos técnicos y normativos.
+Leer un número de la CDU es desarmarlo. Toma el ejemplo didáctico 641.5(460)(038). Primero está la materia, 641.5. Después, el auxiliar de lugar entre paréntesis, (460). Por último, el de forma, también entre paréntesis pero con un cero inicial, (038). Un lector entrenado sabe que se trata de un diccionario sobre la cocina de España sin abrir el libro.
 
-### Divulgación y ensayo: exactitud con voz
+El orden de los auxiliares no es caprichoso: la biblioteca debe decidir y mantener una secuencia de cita, porque cambiar el orden cambia la vecindad en el estante. Si pones primero el lugar, quedarán juntas todas las obras de cocina de un país; si pones primero la forma, quedarán juntos todos los diccionarios de cocina, sea cual sea el país. Ambas opciones son defendibles. La pregunta es cuál ayuda más a quien usa esa colección.
 
-No todo lo no ficticio es manual. Un libro de divulgación tiene una voz que cuida el interés del lector; un ensayo argumenta con un estilo. En esos casos, las técnicas de la clase anterior siguen vigentes, con una condición: las afirmaciones y los datos no se adornan ni se alteran. Una metáfora del original que explica un fenómeno puede sustituirse si no funciona en español, pero la nueva debe explicar lo mismo y no inducir una idea falsa.
+Para el signo de relación ocurre algo parecido: en una relación entre dos temas, el que se escribe primero determina dónde se ordena. Una colección sobre educación querrá que el número educativo vaya delante, y una sobre nutrición, el otro. Algunas bibliotecas registran además el número invertido para que la obra aparezca también en la segunda búsqueda, lo cual es posible en el catálogo aunque el ejemplar esté en un solo sitio.
 
-En los argumentos, los conectores son delicados. «Yet», «while», «since» pueden expresar contraste, tiempo o causa. Elegir mal invierte la lógica. Lee el párrafo entero y reformula el razonamiento antes de traducir.
+### La clasificación en el catálogo y en el estante
 
-### Cuándo se necesita un especialista
+Un número puede vivir en dos lugares con propósitos distintos. En el registro, sirve para buscar y para intercambiar datos con otras bibliotecas, y puede haber más de uno. En la etiqueta del lomo, sirve para colocar el objeto, y solo hay uno.
 
-La competencia lingüística no suple la competencia en la materia. Un texto médico, jurídico o de seguridad pide revisión de alguien que conozca el campo y, según el caso, exigencias profesionales o regulatorias que varían por país. No es asesoría legal ni médica.
+Por eso una biblioteca puede conservar en el registro el número completo heredado de un catálogo compartido y usar en la etiqueta una versión acortada. Es una decisión legítima si está escrita. Lo que no conviene es que la etiqueta y el registro digan cosas que el personal no puede explicar.
 
-Pide ayuda con preguntas concretas, no con «mira si está bien». «¿En tu práctica se dice gotero o emisor para esta pieza?», «¿es correcto este caudal para el tipo de cultivo descrito?». Anota quién revisó y qué aprobó. La responsabilidad se distribuye mejor cuando está escrita.
+El recorrido de una persona usuaria lo muestra bien. Busca en el catálogo, apunta la signatura, va al estante, lee las etiquetas y encuentra el ejemplar. Si la etiqueta usa un orden y el catálogo otro, se pierde en el último paso, justo cuando ya había encontrado lo que quería.
 
-### Límites del glosario
+### La signatura y el orden en el estante
 
-Un glosario asegura que los términos sean coherentes, no que sean correctos ni que las frases signifiquen lo que deben. Un texto puede tener todos los términos aprobados y una negación perdida. Por eso el glosario se combina con el cotejo, que verás en la clase siguiente, y con la lectura por alguien del público objetivo cuando las instrucciones se van a ejecutar.
+El número de clasificación no basta: en una sección habrá muchos libros con el mismo. Por eso se construye la **signatura**, el código que aparece en la etiqueta del lomo. Suele combinar la clasificación con letras tomadas del apellido del primer autor o del título, y a veces el año o el número de volumen. Existen tablas, como las de Cutter, para asignar códigos de autor de manera sistemática.
 
-### Un mismo libro, varios públicos
+**Ejemplo inventado.** Una signatura podría ser 641.5 PEN, donde PEN son las tres primeras letras del apellido Peñaranda. Si hay dos autores con las mismas letras, se añaden otros elementos según la práctica de la biblioteca. La regla local debe estar escrita.
 
-Antes de fijar el primer término conviene preguntar para quién se traduce. Una guía de riego para agrónomos admite «evapotranspiración» sin explicación; una guía para quienes cultivan un huerto doméstico necesita explicarla o reformular el pasaje, sin borrar el concepto. El público condiciona el registro, las unidades, la densidad de explicaciones y hasta el orden de algunas advertencias.
+El orden de lectura de la estantería sigue el número como decimal: 641.5 va antes que 641.55 y este antes que 641.6. Quien coloca debe aprenderlo; el error típico es leer los decimales como enteros y poner 641.6 antes que 641.55.
 
-No confundas adaptar el registro con simplificar el contenido. Puedes explicar un término difícil, pero no puedes quitar una condición porque complica la frase. Si el original dice que un dato vale solo para suelos arenosos, ese límite viaja con la cifra. Las condiciones son parte del significado, y en un texto práctico son lo que evita el daño.
+### Narrativa y colecciones separadas
 
-Cuando el público de llegada sea distinto del original, anótalo como decisión editorial y acuérdala con quien publica. Una traducción dirigida a otro país puede necesitar además cambiar productos disponibles, normas locales o teléfonos de emergencia, lo que ya pertenece a la localización.
+Muchas bibliotecas públicas ordenan la narrativa por autor, sin número detallado, porque así la buscan los lectores. Es una decisión legítima: la clasificación puede seguir en el registro mientras la estantería usa otro criterio. También se separan la sección infantil, la local, la de cómic o las novedades, con marcas visibles. Toda excepción de colocación debe reflejarse en el catálogo, o la persona no encontrará el libro donde cree.
 
-### Índices, leyendas y otros textos que se olvidan
+### Las clasificaciones tienen historia y sesgos
 
-El cuerpo principal suele recibir el cuidado; lo demás, no. Sin embargo, los lectores consultan los índices, las leyendas de figuras, las tablas, los rótulos dentro de las imágenes y los encabezados. Si el término del índice no coincide con el del texto, el índice deja de servir. El índice de materias, además, se **reconstruye**, no se traduce línea a línea: el orden alfabético cambia, algunas entradas se fusionan y los números de página dependen de la maqueta española. Planea ese trabajo al final, cuando la paginación esté cerrada, y asigna responsable.
+Un esquema nacido en una época organiza el mundo según sus prioridades. En Dewey, por ejemplo, la clase de religión dedica gran parte de sus divisiones a una tradición y relega otras a un espacio pequeño; se ha revisado con los años y se discute. También hay términos o ubicaciones que han resultado ofensivos o desactualizados, y los organismos responsables publican cambios.
 
-En los diagramas, el texto puede estar dentro de la imagen. Pide el archivo editable antes de comprometer el calendario. Si solo existe una imagen plana, habrá que rehacerla o añadir una leyenda numerada, con su costo y sus permisos.
+¿Qué hacer? Lo prudente es conocer el sesgo, usar las actualizaciones oficiales y, si la biblioteca adapta una sección localmente, documentarlo para que las siguientes personas entiendan la decisión y puedan deshacerla. Adaptar sin registrar crea un catálogo que nadie más puede leer.
 
-### Variación entre países y entre épocas
+### Actualizaciones y registros heredados
 
-Un término técnico no es eterno ni universal. La informática ofrece ejemplos conocidos: en unos países hispanohablantes se dice «ordenador» y en otros «computadora» o «computador»; «móvil» y «celular» conviven del mismo modo. En los oficios, la variación puede ser mayor y menos documentada: la herramienta que en un país tiene un nombre corriente, en otro apenas se conoce por él.
+Los sistemas cambian: aparecen números para temas nuevos, se reorganizan otros y algunos dejan de usarse. Una biblioteca que copia registros de otra debe mirar qué edición usaron y si el número encaja con su colección. Reclasificar en masa es caro; a menudo se hace cuando se toca el ejemplar. Lo importante es que la política lo diga.
 
-Ante la variación hay tres caminos. Elegir la variedad del mercado principal y aplicarla con coherencia. Buscar una forma que se entienda en muchos sitios, cuando exista sin sonar artificial. O añadir la variante alternativa la primera vez, entre paréntesis o en un cuadro de equivalencias al principio del libro. La tercera sirve en manuales y recetarios que circularán por varios países, a cambio de ocupar espacio.
+### Comprobar un número con ojos de usuario
 
-También cambia el tiempo. Un libro de hace veinte años puede usar un nombre que el campo abandonó, o una clasificación que fue revisada. Si traduces una obra antigua, decide si conservas la terminología de su época, porque es un documento histórico, o la actualizas, porque es un texto de uso. No mezcles: el lector necesita saber si lee un estado del conocimiento pasado o vigente. Una nota de la editorial puede aclararlo en dos líneas.
+Antes de dar por buena una decisión, haz una prueba sencilla que no requiere tablas. Pide a alguien que no haya visto el libro que te diga dónde lo buscaría y con qué palabras. Si señala un lugar distinto del tuyo, no significa que te equivocaras, pero sí que la colocación no es intuitiva y que quizá haga falta una materia adicional, una señal en el estante o una remisión.
 
-### Trabajar con la autora y con el cliente
-
-La persona que escribió el original o el cliente que lo encarga son fuentes de primera mano sobre lo que quisieron decir, aunque no necesariamente sobre cómo se dice en español. Conviene separar ambas cosas al preguntar. «¿Aquí "line" significa la tubería principal o cualquier tramo?» es una pregunta sobre el sentido que la autora puede resolver. «¿En español se dice así?» es una pregunta que probablemente deba resolver otra persona.
-
-Agrupa las consultas y envíalas con contexto: el fragmento original, las dos lecturas posibles y lo que harás si no llega respuesta a tiempo. Una consulta que se responde con «sí» o «no» obtiene respuesta antes que un párrafo de dudas. Cuando recibas la aclaración, regístrala en el glosario; si la respuesta revela un error del original, anótalo también para que la editorial pueda corregirlo en futuras ediciones.
-
-Hay clientes que imponen términos propios, a veces comerciales o poco exactos. Explica con ejemplos por qué un término puede confundir y propón alternativa. Si aun así deciden mantener el suyo, la decisión es del cliente, salvo cuando afecte a la seguridad: en ese caso, déjalo por escrito y consulta antes de entregar.
+También conviene revisar el número desde el otro extremo: toma cuatro libros que ya estén en ese número y pregúntate si el nuevo pertenece al mismo grupo. Cuando un número acumula obras muy dispares, suele ser una señal de que se usó como cajón de sastre. Los cajones de sastre crecen solos porque son cómodos y nadie vuelve a revisarlos. Una revisión anual de los números con más ejemplares, buscando intrusos, es una tarea breve que mantiene la colección legible. Anota qué encontraste, qué moviste y por qué, para que la siguiente revisión no repita el trabajo ni deshaga decisiones que tenían fundamento.
 
 ## Ejemplo guiado
 
-### Caso 1: el párrafo de Rosa
+### Caso 1: tres libros de la caja de Julián
 
-Original inventado:
+Los tres libros son inventados. Los números se presentan como propuestas de trabajo que habría que confirmar en las tablas vigentes.
 
-> "Each emitter delivers 0.5 gallons per hour at 25 psi. Do not exceed 30 psi: higher pressure can dislodge the fittings and may damage the drip tape."
+**Libro A.** *Aves del parque: guía para observar sin molestar*. Guía de campo con fichas por especie. Análisis: trata sobre aves desde la zoología, con intención divulgativa. Dewey sitúa las aves en 598. Propuesta: 598, con subdivisión geográfica si la biblioteca la usa. CDU: 598.2 para aves, con el auxiliar de lugar correspondiente.
 
-**Paso 1, comprender.** Cada gotero entrega medio galón por hora cuando la presión es de 25 libras por pulgada cuadrada. No pasar de 30: más presión puede desconectar las uniones y dañar la cinta.
+Julián comprueba los vecinos: quedan las otras guías de naturaleza. Bien. Si la biblioteca quisiera una sección local, añadiría la marca.
 
-**Paso 2, conceptos y términos.** «Emitter»: gotero (la guía habla de goteros). «Fittings»: conectores o accesorios de unión; en riego «conectores» es claro. «Drip tape»: cinta de goteo. «psi»: unidad de presión inglesa, habitual en el sector en algunos países.
+**Libro B.** *La cocina de los inmigrantes*. Índice: seis capítulos por comunidad, cada uno con historia oral y cuatro recetas. La introducción dice que las recetas son puerta de entrada a las memorias. Las páginas de relato superan claramente a las de receta.
 
-**Paso 3, unidades.** El galón se asume estadounidense porque la guía es de Estados Unidos, lo que habrá que confirmar. Medio galón estadounidense son aproximadamente 1,9 litros. 25 psi son alrededor de 1,7 bar y 30 psi, unos 2,1 bar. Rosa calcula y anota las conversiones, con redondeo coherente. Decide dar ambas unidades en la presión, porque los manómetros del mercado pueden mostrar cualquiera.
+Primera tentación: 641.5, cocina. Julián escribe la frase «estudia la experiencia migratoria desde las ciencias sociales a través de la cocina, para el público general». El enfoque es social, así que propone un número de la clase 300 ligado a grupos o costumbres, a confirmar en las tablas, y añade encabezamientos para cocina y migración. Como además es historia del barrio, lo pone en la colección local.
 
-**Paso 4, borrador.** «Cada emisor suministra 1,9 galones por hora a 25 psi. No exceda 30 psi: una presión mayor puede sacar los accesorios y dañar la cinta».
+**Antes:** 641.5, por el título. **Después:** número social, colección local y dos o tres materias, con la razón anotada: «el recetario es secundario».
 
-**Paso 5, cotejo de cifras.** Detecta que escribió «galones» con la cifra convertida en litros. Es exactamente el tipo de fallo que provoca el daño. Corrige.
+**Libro C.** *Manual de edición para revistas escolares*. Trata sobre la técnica de publicar en un contexto educativo. Dos campos: edición y educación. Julián decide según el público y el propósito: si es para docentes que quieren montar una revista en clase, el enfoque educativo; si es para aprender a editar, el de la edición, que en Dewey está en 070.5 y en la CDU suele ubicarse en la clase 655. Lee el prólogo: está dirigido a profesorado. Lo lleva al número educativo y anota la alternativa descartada.
 
-**Paso 6, versión final.** «Cada gotero entrega unos 1,9 litros por hora a 25 psi (1,7 bar). No supere los 30 psi (2,1 bar): una presión mayor puede desconectar las uniones y dañar la cinta de goteo».
+### Caso 2: dos libros que parecían iguales
 
-**Antes y después.** La primera versión parecía fluida y habría causado daño. La segunda separa la cifra de su conversión, conserva la prohibición, mantiene «puede» como posibilidad y usa el término del glosario.
+Llegan *Historia de la fotografía* y *Cómo fotografiar tu ciudad*. Ambos tienen portadas con cámaras. El primero estudia la evolución de una técnica y un arte; el segundo enseña a hacerlo. En Dewey, la fotografía está en 770; la historia se expresa con una subdivisión de forma, y el manual queda en la parte de técnica fotográfica. En la estantería estarán cerca, que es lo deseable, pero la signatura los distinguirá. El error habría sido llevar uno a historia general: la historia de la fotografía trata de la fotografía, no del pasado en general.
 
-### Caso 2: una afirmación de divulgación
+### Caso 3: una colección que hay que reordenar
 
-Original inventado: "Soil moisture drops faster in sandy beds, since water drains before roots can take it up." «Since» aquí es causal; si se traduce por «desde que» cambia la lógica en una temporal. La versión correcta: «La humedad del suelo baja más deprisa en los bancales arenosos, porque el agua se filtra antes de que las raíces puedan absorberla». Rosa añade «bancales» a la ficha, con una duda sobre su uso en los países de destino, donde quizá se diga «camas» o «canteros», y lo consulta.
+Una asociación ficticia tiene ochocientos libros ordenados por colores de lomo, porque alguien quiso que la sala se viera bonita. Nadie encuentra nada. Julián es llamado a ayudar y se enfrenta a una decisión de diseño, no solo de catalogación.
 
-### Caso 3: una entrada de glosario completa
+**Paso 1, mirar antes de clasificar.** Toma cincuenta libros al azar y anota materias. La mayoría son narrativa, seguida de historia local, oficios y autoayuda.
 
-Así queda una entrada ficticia bien documentada, para que veas cuánto basta y cuánto sobra. Término original: «fittings». Traducción elegida: «conectores». Definición propia: piezas que unen tramos de tubería o conectan accesorios a la línea. Ámbito: riego doméstico. Contexto de ejemplo: «los conectores pueden soltarse si la presión es excesiva». Variantes descartadas: «accesorios», demasiado amplio porque incluye filtros y reguladores; «racores», preciso pero poco conocido por el público de la guía. Estado: en duda hasta que un horticultor del país de destino lo confirme. Fuente: el nombre usado en dos manuales de instalación en español, anotados con autoría y fecha de consulta.
+**Paso 2, decidir el nivel.** Con ochocientos ejemplares, un número de tres cifras agrupa bien la no ficción, y la narrativa puede ir por autor. Para la historia local acuerda una marca propia visible y un número de dos o tres cifras más, porque es el fondo que la asociación quiere distinguir.
 
-La entrada no dice que «conectores» sea la única forma correcta. Dice qué se eligió, para quién, con qué apoyo y qué queda por comprobar. Si mañana alguien del equipo quiere cambiarlo, sabe qué argumentos tiene que rebatir y en cuántos sitios debe aplicar el cambio. Una entrada de dos columnas no permite ninguna de las dos cosas.
+**Paso 3, piloto.** Clasifica cien libros, etiqueta y pide a dos personas que busquen cinco títulos cada una. Una busca por autor y encuentra todo; otra busca «cómo arreglar una bicicleta» y tarda porque el libro quedó entre deportes. Julián no cambia el número: añade señalización y una remisión en el catálogo, porque la decisión es defendible y el problema era de orientación.
 
-Observa también lo que se omitió: no hay etimología ni una lista de diez traducciones halladas en la red. El glosario sirve para decidir y para mantener coherencia, no para exhibir la investigación. Lo que la investigación descartó puede guardarse en notas de trabajo.
+**Paso 4, escribir la regla.** Redacta una página: sistema, profundidad, colecciones separadas, desempate y quién decide las dudas. Sin ese documento, el orden duraría lo que dure la persona que lo hizo.
+
+**Antes:** ochocientos lomos por colores. **Después:** ocho grandes zonas señalizadas, una colección local distinguible y una hoja de criterios que cualquiera puede aplicar.
 
 ## Práctica
 
-### Taller: veinte términos y un párrafo
+### Taller: clasificar, comprobar y justificar
 
-**Materiales.** Un texto técnico de al menos 1.000 palabras en otro idioma, preferentemente de libre distribución o con permiso; acceso a una base terminológica institucional, a dos o tres textos en español del mismo campo y una hoja de cálculo o tabla.
+**Materiales.** Tres libros distintos, uno difícil; acceso a un catálogo nacional o universitario; resumen de Dewey o CDU; hoja de trabajo. Tiempo: 75 minutos.
 
-**Tiempo.** Tres horas.
+1. **Elige el sistema (5 min).** Dewey o CDU. Usa solo uno en esta práctica.
+2. **Analiza (20 min).** Para cada libro, completa «estudia X desde Y para Z» con pruebas del índice o la introducción.
+3. **Propón (20 min).** Asigna un número y escribe la razón. Anota una alternativa razonable y por qué la descartas.
+4. **Comprueba (15 min).** Busca el mismo libro o uno parecido en un catálogo y compara. Si difiere, no corrijas automáticamente: analiza por qué.
+5. **Signatura y vecinos (10 min).** Construye la signatura y describe cuatro libros que quedarían al lado.
+6. **Cierra (5 min).** Escribe el criterio de desempate que usaste.
 
-1. **Lectura y campo (30 min).** Define en cinco líneas qué es el texto, para quién y para qué.
-2. **Extracción (30 min).** Marca veinticinco candidatos a término. Elimina cinco que sean palabras comunes.
-3. **Concepto (30 min).** Escribe para cada uno una definición de una línea con tus palabras.
-4. **Fuentes (50 min).** Busca cada término y anota fuente, fecha y contexto. Valora la fiabilidad con las preguntas de la clase.
-5. **Decisión (20 min).** Elige y anota las variantes descartadas. Marca en duda lo que no puedas resolver.
-6. **Párrafo (30 min).** Traduce un párrafo de entre 120 y 200 palabras usando el glosario.
-7. **Cotejo dirigido (15 min).** Una pasada solo para cifras y unidades; otra para negaciones y verbos modales.
-8. **Consulta (10 min).** Formula tres preguntas concretas para un especialista.
+**Entregables.** `clasificacion.md` con los tres casos y `criterios.md` con la política de profundidad y de desempate.
 
-**Entregables.** `glosario-terminologico.md` con veinte entradas completas y `parrafo-tecnico.md` con original citado en lo necesario, traducción, tabla de cifras y preguntas.
+**Declaración de fuentes.** Si tomaste el número de otro catálogo, anótalo con la biblioteca y la fecha. Si lo dedujiste de un resumen, dilo: un resumen no sustituye las tablas completas.
 
 ## Ejercicios
 
-### 1. Escalas de números
+### 1. Lee la jerarquía
 
-Traduce «three billion seeds», «a 5.5% rise» y «1,250 plants».
+Explica por qué dos números que comparten las primeras cifras suelen quedar juntos, con un ejemplo de tu sistema.
 
-**Criterio de aceptación:** la primera es «tres mil millones de semillas» y las otras usan la convención decimal y de miles declarada. **Pista:** define primero la convención.
+**Criterio:** muestra que cada cifra añade especificidad y da un caso donde esto no se cumple del todo. **Pista:** mira las secciones dedicadas a religión o a informática.
 
-### 2. Modalidad
+### 2. Disciplina antes que objeto
 
-Traduce tres frases con «must», «should» y «may» sobre una tarea doméstica inventada.
+Propón enfoques distintos para tres libros sobre el agua: química, ingeniería y política de abastecimiento.
 
-**Criterio:** un lector distingue obligación, recomendación y posibilidad. **Solución comentada:** «debe», «conviene» y «puede» son puntos de partida, pero el contexto manda.
+**Criterio:** tres clases principales distintas justificadas. **Solución comentada:** la química va a ciencias, la ingeniería a tecnología y la política a ciencias sociales; el objeto es el mismo, pero no el campo.
 
-### 3. Juzga las fuentes
+### 3. Auxiliares de la CDU
 
-Busca un término de tu campo en cinco sitios distintos y ordénalos por fiabilidad justificando el orden.
+Construye un número didáctico para un diccionario de cocina de un país y explica cada parte.
 
-**Criterio:** cada puesto tiene una razón observable. **Pista:** mira autoría, fecha y si el texto parece traducido por máquina.
+**Criterio:** distingue materia, lugar y forma, y declara que se verificó o no en las tablas. **Pista:** forma y lugar van entre paréntesis, pero empiezan de manera distinta.
 
-### 4. Préstamo o no
+### 4. Ordena el estante
 
-Toma tres anglicismos que escuches en un oficio y decide, para un público general, si traducir, mantener o explicar.
+Ordena: 641.6, 641.5, 641.55, 641.509, 641.
 
-**Criterio:** la decisión cambia al menos una vez si cambias de público. **Pista:** imagina el mismo texto para profesionales.
+**Criterio:** orden correcto como decimales. **Solución comentada:** 641, 641.5, 641.509, 641.55, 641.6.
 
-### 5. Tabla de cifras
+### 5. Detecta el sesgo
 
-Extrae todas las cifras de una página de una receta o ficha técnica y conviértelas.
+Encuentra en un esquema una división desequilibrada y escribe cómo la señalarías sin romper la coherencia.
 
-**Criterio:** cada conversión muestra el cálculo y el redondeo. **Solución comentada:** redondear una medida de cocina a 236,6 ml cuando el original dice «a cup» no ayuda; una cantidad práctica y declarada es mejor.
+**Criterio:** describe el hecho, no solo la opinión, y propone documentar la adaptación y consultar la norma vigente.
+
+### 6. Cambia de sistema en el papel
+
+Toma tus tres libros y propón su número en el otro sistema, sin cambiar el análisis. Compara qué información del número se gana o se pierde.
+
+**Criterio de aceptación:** cada par de números se acompaña de una frase sobre la diferencia observable en la estantería y de la indicación de si se verificó en tablas. **Pista:** observa dónde queda un libro con dos temas relacionados: un sistema puede obligarte a elegir y el otro permitir expresar la relación en el número, aunque el ejemplar siga en un solo sitio. **Solución comentada:** si no encuentras diferencias, probablemente los libros elegidos son demasiado sencillos; añade uno que cruce dos disciplinas y repite.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Un mismo objeto con dos nombres | Variación estilística trasladada a lo técnico | Glosario único y búsqueda global |
-| «Billón» por «billion» | Parecido formal | Tabla de escalas y cotejo de cifras |
-| Unidad convertida con número sin convertir | Se cambia la etiqueta y no el valor | Tabla de cifras contrastada fila a fila |
-| Recomendación convertida en obligación | Modales aplanados | Revisión dirigida de «must», «should», «may» |
-| Sigla inventada en español | Falta de consulta de la forma oficial | Verifica en el organismo o conserva la original |
-| Término copiado de una web dudosa | Se valora la cantidad de apariciones | Evalúa autoría y fecha |
+| Clasificar por la palabra del título | No se analizó el contenido | Lee índice e introducción y formula la frase de análisis |
+| Números muy largos en una colección pequeña | Se busca precisión sin utilidad | Fija profundidad por política |
+| Libros de la misma obra en sitios distintos | Criterios cambiantes | Aplica y anota reglas de desempate |
+| Copiar un número sin revisarlo | Se confía en otro catálogo | Compara con tu colección y la edición usada |
+| Colocar mal los decimales | Se leen como enteros | Ordena cifra a cifra |
+| Inventar combinaciones de auxiliares | Se aplica por analogía | Verifica en las tablas vigentes |
+| Excepciones de colocación sin registrar | Se organiza solo en la estantería | Reflejarlas en el catálogo |
 
-El tercero es el que más daño causa porque es silencioso: la frase es natural, la unidad es la local y el valor es falso. El remedio es mecánico y barato: la pasada de cifras con las dos columnas delante.
-
-El sexto se propaga: una mala fuente alimenta la siguiente traducción. Citar la fuente en el glosario permite deshacer el camino si luego se descubre que era mala.
+El más dañino suele ser la inconsistencia: dos personas clasifican libros parecidos con criterios distintos y la colección se fragmenta sin que nadie lo note. Se corrige escribiendo las decisiones y consultándolas antes de catalogar, no confiando en la memoria. El segundo es copiar sin revisar, que propaga errores ajenos con apariencia de autoridad.
 
 ## Autoevaluación
 
-Antes de abrir cada respuesta, escribe la tuya en una línea. Comparar lo que pensabas con lo que lees muestra qué parte entendiste y cuál solo reconoces al verla. Si fallas las preguntas sobre cifras o modalidad, vuelve a los casos de Rosa antes de traducir nada que alguien vaya a ejecutar. Si fallas las de terminología, rehaz tres entradas de tu glosario partiendo de la definición y no de la palabra, y comprueba si cambia alguna elección.
-
-**1. ¿Por qué la repetición de un término es virtud en un manual?**
+**1. ¿Qué diferencia hay entre clasificar y asignar materias?**
 
 <details><summary>Respuesta</summary>
 
-Porque el lector identifica cosas por su nombre; variar el nombre sugiere objetos distintos y provoca errores al ejecutar.
+Clasificar da normalmente un número para ubicar el ejemplar; las materias describen de qué trata y pueden ser varias. La primera responde a dónde, las segundas a de qué.
 
 </details>
 
-**2. ¿Qué significa partir del concepto?**
+**2. ¿Cuántas clases principales tiene Dewey y qué separa sus centenas?**
 
 <details><summary>Respuesta</summary>
 
-Entender qué es la cosa antes de buscar cómo se llama en español, porque el nombre depende del campo y del sentido exacto.
+Diez, identificadas por las centenas, que corresponden a grandes áreas disciplinares, como ciencias sociales en la 300 o historia y geografía en la 900.
 
 </details>
 
-**3. Una base institucional usa un término distinto del que usan los profesionales de la zona de destino. ¿Qué haces?**
+**3. ¿Qué permite la CDU con sus signos?**
 
 <details><summary>Respuesta</summary>
 
-Considerar el público y la finalidad, consultar al cliente, registrar ambas y documentar la elección. La fuente prueba el uso de la institución, no el de todos.
+Combinar números para expresar relaciones, coordinación, lugar, tiempo, forma y lengua, con una sintaxis definida en sus tablas.
 
 </details>
 
-**4. «One billion» en un ensayo actual: ¿cómo lo traduces?**
+**4. ¿Por qué un libro sobre café puede tener números distintos?**
 
 <details><summary>Respuesta</summary>
 
-Como «mil millones», salvo que el contexto indique otra escala antigua o específica, lo que habría que verificar.
+Porque se clasifica desde la disciplina o el enfoque: cultivo, comercio o preparación son campos distintos aunque el objeto sea el mismo.
 
 </details>
 
-**5. ¿Qué dos pasadas dirigidas conviene hacer al final?**
+**5. ¿Qué es una signatura?**
 
 <details><summary>Respuesta</summary>
 
-Cifras con sus unidades y conversiones; y negaciones, condiciones y verbos modales.
+El código de la etiqueta que combina el número de clasificación con elementos como letras del autor, y permite ordenar ejemplares dentro del mismo tema.
 
 </details>
 
-**6. ¿Cuándo usas una traducción publicada de una cita?**
+**6. ¿Qué harías si el número de un catálogo te parece absurdo?**
 
 <details><summary>Respuesta</summary>
 
-Cuando existe y puedes localizar la edición; la citas con sus datos. Si no existe, traduces tú y lo declaras.
+Analizar el libro, revisar las reglas y la edición usada, preguntar por la política local y documentar la decisión, sin asumir que el otro catálogo está equivocado.
 
 </details>
 
-**7. ¿Por qué el glosario no garantiza una buena traducción?**
+**7. ¿Cómo comprobarías que un número tiene sentido?**
 
 <details><summary>Respuesta</summary>
 
-Controla coherencia de términos, no el sentido de las frases, las negaciones, los números ni la exactitud de los propios términos.
+Mirando qué libros quedan al lado, si comparten tema o público, y si una persona que busca el tema miraría ahí.
 
 </details>
 
-**8. ¿Cómo pides revisión a un especialista?**
+**8. ¿Por qué un sistema de clasificación no es neutral?**
 
 <details><summary>Respuesta</summary>
 
-Con preguntas concretas sobre términos, cifras o procedimientos, entregando el contexto, y registrando quién revisó qué.
+Porque refleja las divisiones y prioridades de su época y contexto, con espacios desiguales y términos que pueden quedar desfasados. Por eso se revisa.
 
 </details>
 
@@ -362,78 +381,74 @@ Con preguntas concretas sobre términos, cifras o procedimientos, entregando el 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Término | term | Designación de un concepto en un campo especializado. |
-| Glosario terminológico | terminology glossary | Registro de términos, traducciones, fuentes y estado. |
-| Préstamo | loanword | Palabra tomada de otra lengua, adaptada o no. |
-| Calco | calque | Traducción elemento a elemento de una expresión ajena. |
-| Falso amigo | false friend | Palabra parecida en dos lenguas con sentido distinto. |
-| Modalidad | modality | Matiz de obligación, posibilidad o recomendación. |
-| Base terminológica | term base | Repositorio de términos con criterios de mantenimiento. |
-| Conversión de unidades | unit conversion | Paso de una magnitud a otra unidad, con redondeo declarado. |
+| Clasificación | classification | Ordenación de documentos por tema mediante un sistema de símbolos. |
+| Notación | notation | Conjunto de símbolos que representan las clases. |
+| Clase principal | main class | Gran división inicial de un esquema. |
+| Auxiliar | auxiliary | Notación que añade lugar, tiempo, forma u otra faceta. |
+| Número principal | class number | Número elegido para ubicar el ejemplar. |
+| Signatura | call number | Código de estantería que identifica y ordena el ejemplar. |
+| CDU | UDC | Clasificación Decimal Universal. |
+| Dewey | DDC | Clasificación Decimal Dewey. |
+| Reclasificar | reclassify | Cambiar el número asignado, por revisión o por error. |
 
 ## Evidencia y criterio de aceptación
 
-La evidencia es un glosario terminológico de veinte términos con fuente, y la traducción de un párrafo técnico.
+El artefacto es `clasificacion.md`: tres libros clasificados con un número Dewey o CDU y su justificación.
 
 Lista de verificación:
 
-- Veinte entradas con definición, fuente, fecha de consulta y estado.
-- Las variantes descartadas se anotan cuando las hubo.
-- El párrafo usa los términos del glosario sin excepciones no explicadas.
-- Cifras y unidades verificadas en una tabla contra el original.
-- Las dudas que requieren especialista están formuladas.
-- Cualquier uso de herramientas automáticas está declarado y revisado.
+- Tres libros identificados con autoría, título y año.
+- Análisis con prueba del índice o la introducción.
+- Número propuesto, sistema y edición o fuente de consulta.
+- Alternativa descartada y razón.
+- Signatura construida y vecinos previstos.
+- Indicación de qué falta verificar en las tablas.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Glosario | Lista de palabras sin fuente | Veinte términos con fuente y definición | Fiabilidad valorada y alternativas razonadas |
-| Exactitud | Errores de cifras o modales | Sin errores detectables al cotejar | Comprobaciones documentadas y revisadas por otro |
-| Claridad | Instrucción ambigua | Comprensible | Probada con un lector del público objetivo |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Números sin justificación o tomados del título. |
+| Suficiente | Tres números razonados con fuente de consulta. |
+| Sólido | Además compara con un catálogo, explica discrepancias y aplica un criterio de desempate escrito. |
 
 ## Límites
 
-La clase no cubre la traducción jurídica ni la sanitaria, que tienen requisitos propios y a veces habilitaciones profesionales según el país. No enseña cómo gestionar proyectos grandes con memorias de traducción, que se ve en Traducción asistida (TAO) y memorias de traducción. Tampoco sustituye el conocimiento especializado del campo.
+Los números de esta clase son didácticos; la asignación profesional requiere las tablas completas y vigentes, que pueden estar bajo licencia. La práctica varía entre países y bibliotecas. No cubrimos en profundidad la construcción de números en materias complejas ni la clasificación de la Biblioteca del Congreso de Estados Unidos, que es otro sistema muy usado en universidades.
 
-Las convenciones de cifras, unidades y tratamiento cambian entre países y editoriales. Los valores de conversión de los ejemplos están redondeados y el ejemplo de riego es ficticio: no lo uses como guía de instalación.
+### ¿Puedo usar IA para clasificar?
 
-Sobre inteligencia artificial: puede proponer términos y borradores, y también puede generar términos inexistentes o fuentes que no existen. Verifica cada uno en la fuente, decláralo y no cargues documentos confidenciales sin permiso.
+Puede proponer candidatos, pero suele inventar números o combinaciones plausibles que no existen. Si la usas, decláralo y comprueba cada número en las tablas o en un catálogo fiable. Nunca cargues un número sugerido sin verificarlo.
 
-Sobre derechos: los glosarios y textos ajenos pueden tener condiciones de uso; consulta la licencia. Sobre ética: no ocultes dudas en un texto que otros usarán para actuar. Sobre accesibilidad: las tablas de cifras deben tener encabezados claros.
+### ¿Dewey o CDU para mi biblioteca personal?
 
-### ¿Puedo confiar en el término que usan los foros del oficio?
+Para una colección de casa no necesitas ninguno: basta una ordenación que tú entiendas. Si quieres aprender, usar uno sirve como ejercicio. Si la colección va a compartirse o a integrarse en una red, adopta el sistema que ya use esa red, porque la coherencia con los demás vale más que una preferencia propia. Cambiar de sistema después es un trabajo grande, con reetiquetado y revisión de registros.
 
-Sirven para saber cómo habla la gente, no para afirmar la forma correcta. Úsalos como indicio y busca una fuente con autoría.
+### ¿Qué pasa si un tema es nuevo y no tiene número?
 
-### ¿Cuántos términos debe tener un glosario?
+Se busca el número más cercano que la regla permita y se anota que es provisional. Los sistemas incorporan temas nuevos con sus actualizaciones; conviene revisarlos. Crear números propios sin registrarlo genera una colección ilegible para quien venga después.
 
-Los que el texto exija. Veinte es la medida de esta práctica, no una norma. Un manual extenso puede necesitar cientos; un ensayo, una docena de conceptos delicados. Lo que importa es que cada entrada responda a una decisión que alguien podría tomar de otra manera.
-
-### ¿Qué hago si el original tiene un error evidente?
-
-Comunícalo a quien te encargó el trabajo y propón la corrección. Si no hay respuesta y el error afecta a la seguridad, no publiques sin resolverlo.
+Sobre accesibilidad: la señalización de la estantería debe poder leerse, con letra clara y contraste, y las excepciones de colocación deben estar indicadas. Sobre derechos: las tablas de clasificación son obras protegidas; no reproduzcas grandes partes.
 
 ## Fuentes
 
-- ISO 704, *Terminology work — Principles and methods*. Qué respalda: el trabajo terminológico centrado en conceptos (sugerida, no consultada en esta versión).
-- IATE, base terminológica de las instituciones de la Unión Europea. Qué respalda: un repertorio multilingüe de términos institucionales (sugerida, no consultada en esta versión).
-- UNTERM, base terminológica de las Naciones Unidas. Qué respalda: terminología y nombres usados en la organización (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: escritura de números y símbolos (sugerida, no consultada en esta versión).
-- Oficina Internacional de Pesas y Medidas (BIPM), *The International System of Units (SI)*. Qué respalda: símbolos y reglas de escritura de unidades (sugerida, no consultada en esta versión).
-- María Teresa Cabré, *La terminología: teoría, metodología, aplicaciones*. Qué respalda: la relación entre concepto, término y uso (sugerida, no consultada en esta versión).
+- OCLC, *Dewey Decimal Classification*, edición vigente. Qué respalda: estructura decimal y clases principales. (sugerida, no consultada en esta versión)
+- UDC Consortium, *Universal Decimal Classification* y su resumen. Qué respalda: clases principales, clase 4 vacante y auxiliares. (sugerida, no consultada en esta versión)
+- Lois Mai Chan y Athena Salaba, *Cataloging and Classification: An Introduction*. Qué respalda: principios de análisis y clasificación. (sugerida, no consultada en esta versión)
+- Vanda Broughton, *Essential Classification*. Qué respalda: método de análisis de materia y construcción de números. (sugerida, no consultada en esta versión)
+- Library of Congress, documentación sobre signaturas y tablas de autor. Qué respalda: la construcción de signaturas. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Esta clase completa la pareja con Traducir ficción: allí mandaba la voz, aquí la exactitud. El glosario alimenta Traducción asistida (TAO) y memorias de traducción y la edición especializada del programa. Las conversiones y la adaptación a otro público se retoman en Localización de libros: más allá de traducir.
+La clasificación se relaciona con Clasificaciones temáticas: BISAC, Thema, CDU, Dewey, que mira el problema desde el comercio. También alimenta Proyecto: catalogar una colección pequeña, donde aplicarás tu política de profundidad.
 
-El siguiente paso es Revisión de traducción y cotejo. Aprenderás a comprobar sistemáticamente lo que aquí has hecho a mano y a devolver observaciones útiles sin reescribir el texto de otra persona.
+La siguiente clase, Encabezamientos de materia y tesauros, completa lo que el número no puede hacer: cuando un libro trata de tres cosas, el estante solo admite una ubicación, pero el catálogo puede ofrecer varias puertas de entrada, siempre que las palabras se usen con disciplina.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.02](../../31/02/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.04 →](../../31/04/README.md)**
+**[← Clase 31.02](../../31/02/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.04 →](../../31/04/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

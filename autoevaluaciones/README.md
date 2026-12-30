@@ -4,7 +4,7 @@ Banco inicial de **51 preguntas** de opción múltiple (`preguntas.json`), con l
 
 ```bash
 python3 scripts/quiz.py                # 10 preguntas al azar
-python3 scripts/quiz.py --parte 36 --n 5   # solo derechos
+python3 scripts/quiz.py --parte 37 --n 5   # solo derechos
 ```
 
 - **Aprobación orientativa:** ≥ 70 % por parte, además de la evidencia ([rúbrica](../docs/rubrica-evaluacion.md)).

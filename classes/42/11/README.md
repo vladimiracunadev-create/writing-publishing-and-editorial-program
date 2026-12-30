@@ -1,397 +1,400 @@
 <div align="center">
 
-# 📗 Clase 42.11 — Pronóstico de ventas y de tirada
+# 📗 Clase 42.11 — Industrialización del libro
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 11 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 11 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.10](../../42/10/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.12 →](../../42/12/README.md)**
+**[← Clase 42.10](../../42/10/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.12 →](../../42/12/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-En la clase anterior aprendiste a describir series, a valorar la variación y a no confundir señal con ruido. Ahora vas a mirar hacia delante. De las clases de producción física traes que imprimir tiene costos fijos y variables; de la de cadena de suministro, que las devoluciones llegan tarde y que reimprimir toma semanas.
+En Gutenberg y la imprenta de tipos móviles dibujaste un proceso de taller: fundir letras, componer, entintar, presionar, distribuir. Calculaste que imprimir exige un gasto previo que se reparte entre los ejemplares. En Del siglo XVIII al XIX: prensa y alfabetización viste crecer el público y multiplicarse los periódicos y las entregas. Ahora estudias la maquinaria y la organización que permitieron fabricar para ese público.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Su editora ficticia, Lucía Paredes, tiene que decidir cuántos ejemplares imprimir de una novela de relatos sobre pescadores, de una autora nueva en la casa. La gerencia propone mil, porque «a mayor tirada, menor costo por ejemplar». Lucía sospecha que mil es demasiado, pero necesita mostrar en números y con supuestos por qué.
+La **industrialización del libro** fue la sustitución progresiva, a lo largo del siglo diecinueve sobre todo, de operaciones manuales por máquinas movidas por energía no humana, acompañada de una división nueva del trabajo y de empresas más grandes. No ocurrió de una vez ni en todas partes al mismo tiempo.
 
-Vas a producir `pronostico.md` y una hoja con **tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión**. Las cifras son inventadas y sirven para aprender el método.
+El caso que nos acompañará es inventado. Ignacio Lagos trabaja en una imprenta familiar y quiere contar a sus clientes la historia del oficio. Su abuelo sostiene que «las máquinas abarataron el libro»; una prima responde que «lo empeoraron». Los dos tienen ejemplos. Ignacio decide separar qué operación cambió, cuánto pesaba en el costo y qué ganó o perdió cada persona implicada.
+
+Vas a producir `produccion-industrial.md`: un esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Definir con precisión qué pronosticas, en qué plazo y con qué unidades.
-2. Construir una base a partir de series propias o de títulos comparables elegidos con criterios.
-3. Aplicar ajustes declarados por promoción, precio, temporada y canal.
-4. Armar escenarios bajo, medio y alto y explicar qué distingue cada uno.
-5. Comparar tiradas según su resultado en cada escenario, incluida la opción de reimprimir.
-6. Revisar el pronóstico con las primeras ventas y aprender de su error.
+1. Describir las principales innovaciones en papel, composición, impresión y encuadernación.
+2. Explicar qué cuello de botella resolvía cada una y cuál creaba.
+3. Calcular cómo cambia el costo unitario con la tirada cuando el costo fijo es alto.
+4. Relacionar la mecanización con cambios en el oficio, la empresa y el catálogo.
+5. Explicar el papel del transporte y de los puntos de venta.
+6. Evaluar consecuencias para el lector distinguiendo precio, calidad y duración.
 
 ## Por qué importa
 
-La tirada es una de las decisiones que más dinero comprometen en una editorial pequeña, y se toma antes de saber lo que ocurrirá. Imprimir de más inmoviliza caja y acumula ejemplares que quizá terminen saldados o destruidos. Imprimir de menos deja el libro agotado cuando empieza a venderse, o obliga a reimprimir a mayor costo y con prisa.
+La imprenta donde encargas hoy, el offset, los pliegos, los precios por tirada y la separación entre editor, impresor, distribuidor y librero vienen en buena parte de este periodo. También viene un problema que afecta a las bibliotecas: el papel ácido que se deshace.
 
-Nadie conoce el futuro. Un pronóstico no es una profecía: es una forma ordenada de decir qué creemos, por qué, y qué haremos si nos equivocamos.
+Y hay una lección general. Cuando una parte de una cadena se acelera, el cuello de botella se traslada a otra. Quien introduce una herramienta rápida en un proceso editorial descubre enseguida que la revisión, la aprobación o la venta no se han acelerado.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Definición | Qué se cuenta y en cuánto tiempo | Sin ella no se puede comparar con lo real |
-| Comparables | Libros parecidos como referencia | Dan una base cuando no hay historia |
-| Ajustes | Supuestos sobre lo que cambia | Muestran de dónde sale cada número |
-| Escenarios | Tres futuros coherentes | Ocultar la incertidumbre engaña |
-| Costos asimétricos | Sobrar y faltar no cuestan igual | Orientan la tirada |
-| Revisión | Contrastar con lo real | Convierte errores en aprendizaje |
+| Papel de máquina | Hoja continua y fibra abundante | Más volumen, menor precio y nuevos problemas de duración |
+| Prensas mecánicas | Cilindros y fuerza del vapor | Multiplican la velocidad de impresión |
+| Composición mecánica | Teclado que produce líneas o tipos | Ataca el paso que seguía siendo manual |
+| Encuadernación en serie | Tapas hechas aparte | Uniforma y abarata el volumen |
+| Transporte | Ferrocarril y correo | Amplía el mercado alcanzable |
+| Organización | División de tareas y departamentos | Cambia oficios, jornadas y responsabilidades |
 
 ## La idea, paso a paso
 
-### Qué se pronostica exactamente
+### Qué significa industrializar
 
-«Cuánto se venderá» es demasiado vago. Define: **unidades netas** o entregas; en qué **canales**; en qué **plazo**, por ejemplo los primeros doce meses; y en qué **formato**. Un pronóstico de entregas al canal no es uno de ventas a lector. Para decidir la tirada interesa cuántos ejemplares físicos saldrán de tu bodega sin volver, más los que necesitas para exhibición, prensa, autor y archivo.
+Industrializar no es solo usar una máquina. Son cuatro cosas a la vez: **energía** distinta de la fuerza humana o animal, **máquinas** que repiten una operación, **división del trabajo** en tareas especializadas y **escala**, es decir, producir mucho de lo mismo. Puede haber una sin las otras: una prensa de hierro accionada a mano mejora mucho la herramienta y sigue siendo trabajo manual.
 
-Define también cuándo comprobarás el resultado. Un pronóstico que no tiene fecha de revisión no se aprende de él.
+El punto de partida es la imprenta de tornillo, con mejoras a lo largo de tres siglos pero con principios reconocibles. Hacia 1800, Charles Stanhope construyó en Inglaterra una prensa de hierro que ejercía más presión con menos esfuerzo y permitía imprimir formas mayores.
 
-### De dónde sale la base
+### La prensa de cilindro y el vapor
 
-Hay dos caminos principales. Si tienes **series históricas** de productos estables, como un manual que se vende cada año, puedes proyectar con el promedio o el patrón estacional. Para un libro nuevo no hay serie: se usan **títulos comparables**, libros parecidos en género, público, precio, canal y autor. El tercer camino, **preventas y reservas**, complementa a los otros cuando existe.
+El salto de velocidad vino de abandonar la superficie plana que baja sobre otra plana. Friedrich Koenig, un alemán establecido en Londres, desarrolló una prensa de **cilindro** movida por vapor. El 29 de noviembre de 1814, el periódico *The Times* anunció a sus lectores que el número que tenían en la mano se había impreso con la nueva máquina.
 
-### Elegir comparables
+El principio es que un cilindro presiona una franja cada vez mientras la forma se desplaza por debajo, de manera continua. Más tarde, las **rotativas** pusieron también la forma sobre un cilindro y alimentaron la máquina con papel en bobina, lo que alcanzó velocidades muy superiores; fueron decisivas para la prensa diaria.
 
-Un comparable bueno comparte lo que mueve las ventas. Si la autora es nueva, no uses como comparable el libro de una autora consagrada solo porque trata del mismo tema. Incluye libros que fracasaron, no solo los que anduvieron bien; si miras solo los reimpresos, tu base saldrá inflada, como viste al hablar de supervivencia. Escribe por qué elegiste cada uno y por qué descartaste otros.
+Fíjate en quién adopta primero: un diario, que necesita miles de ejemplares en pocas horas. Los libros, con tiradas menores y más tiempo, incorporaron las máquinas con otro ritmo.
 
-Supón tres comparables inventados de la casa, con ventas netas del primer año: 420, 360 y 300. Su promedio es 360 y su rango, de 300 a 420. La nueva autora no tiene público previo, pero el libro tendrá lanzamiento en dos ferias. Un ajuste de más 10 % por promoción prevista lleva la base a 396. Ese 10 % es un supuesto, y hay que escribirlo como tal, no como un dato.
+### El papel continuo
 
-### Ajustes declarados
+Hacer cada hoja a mano en un molde limitaba la cantidad. A fines del siglo dieciocho, en Francia, Nicolas-Louis Robert patentó una máquina que formaba el papel sobre una tela en movimiento. El desarrollo industrial se hizo en Inglaterra a comienzos del diecinueve, con el apoyo de los hermanos Fourdrinier, cuyo nombre quedó unido a ese tipo de máquina.
 
-Ajustar es corregir la base por lo que difiere. Anota cada ajuste, su razón y su magnitud. Los habituales: **promoción** (ferias, prensa, comunidad del autor), **precio** (más alto o bajo que los comparables), **temporada** (lanzamiento cerca de una fecha de regalos), **canales** (una distribuidora nueva, una cadena que acepta el libro), **formato** (un libro más grande se expone menos).
+El resultado fue una hoja continua, de largo indefinido, más barata y uniforme. Pero la materia prima seguían siendo los trapos, y la demanda creció más que la ropa desechada. El cuello de botella pasó de la formación de la hoja al suministro de fibra.
 
-No amontones ajustes optimistas. Cinco aumentos del 10 % encadenados casi multiplican por 1,6 la base. Pregunta por cada uno qué evidencia lo respalda. Los que no tengan evidencia van en el escenario alto, no en el medio.
+### De los trapos a la madera
 
-![Secuencia para pronosticar: definir qué y en qué plazo, reunir comparables, ajustar con supuestos, abrir escenarios y revisar con lo real](../../../assets/diagramas/clases/42-11-1.svg)
+La solución fue la madera. En la década de 1840, Friedrich Gottlob Keller desarrolló en Alemania un procedimiento de **pasta mecánica**, que consiste en desfibrar la madera frotándola contra una piedra. Después se generalizaron las **pastas químicas**, que disuelven buena parte de los componentes distintos de la celulosa.
 
-La secuencia muestra cómo se arma el número: definición, base, ajustes, escenarios y comparación con lo real. Sostiene que la cifra final debe poder rehacerse paso a paso. Deja de valer cuando no hay ningún comparable ni historia: entonces el pronóstico es casi una apuesta y conviene que la tirada sea mínima.
+La pasta mecánica es barata y rinde mucho, pero conserva lignina, que amarillea y debilita la hoja con la luz y el tiempo. Además, ciertos procedimientos de encolado usados en el periodo dejaban el papel **ácido**, lo que acelera su degradación. Por eso muchos libros y periódicos de finales del siglo diecinueve y de buena parte del veinte están hoy quebradizos, mientras libros mucho más antiguos, de papel de trapo, siguen flexibles.
 
-### Escenarios
+La consecuencia tardó decenios en verse. Bibliotecas y archivos han tenido que desacidificar, reproducir y digitalizar. Hoy existen papeles fabricados para ser permanentes, con normas específicas que puedes pedir a una imprenta.
 
-Un pronóstico único oculta la incertidumbre. Tres **escenarios** la muestran: uno **bajo**, uno **medio** y uno **alto**. No son el promedio más y menos un porcentaje; cada uno cuenta una historia coherente. Bajo: las librerías piden poco, la prensa no llega, el libro se mueve en el círculo cercano. Medio: el lanzamiento cumple lo habitual de los comparables. Alto: una reseña o una recomendación multiplica la visibilidad y las librerías reponen.
+### La composición: el paso que se resistía
 
-Para la novela de Lucía, con cifras inventadas: bajo, 240; medio, 380; alto, 560. Escribe junto a cada uno las condiciones que lo harían plausible. Así, cuando lleguen las primeras señales, podrás ver en cuál estás.
+Imprimir se había acelerado enormemente, pero el texto seguía componiéndose letra a letra. Se ensayaron muchas máquinas. Las que se impusieron llegaron en las últimas décadas del siglo. La **linotipia** de Ottmar Mergenthaler, puesta en uso en 1886 en un periódico de Nueva York, permitía teclear y obtener una línea entera fundida en una pieza. La **monotipia**, asociada a Tolbert Lanston, fundía letras sueltas a partir de una cinta perforada con el teclado, lo que facilitaba corregir carácter a carácter y se apreció para el libro cuidado.
 
-Asignar probabilidades es opcional y subjetivo. Puede ayudar a comparar opciones, por ejemplo 30 %, 50 % y 20 %, siempre que digas que son juicios y no mediciones.
+La diferencia importa para el editor. En la línea fundida, una corrección obliga a rehacer la línea, con riesgo de introducir un error nuevo en ella. Con letras sueltas se puede cambiar un signo. La tecnología decide cuánto cuesta cada tipo de corrección.
 
-### Los costos asimétricos
+### Planchas: imprimir sin recomponer
 
-Sobrar y faltar no cuestan lo mismo. Si sobra, pierdes el dinero de la impresión de los ejemplares no vendidos, más el almacenaje y el costo de saldarlos. Si falta, pierdes el margen de las ventas que no hiciste, la disponibilidad en librerías y quizá la oportunidad de la temporada. Cuál pesa más depende del libro: un anuario se vuelve inútil al acabar el año; una novela de fondo puede venderse despacio durante años.
+La **estereotipia** obtiene de una página compuesta un molde y de él una plancha metálica de una pieza. La **electrotipia** lo consigue por depósito de metal mediante corriente eléctrica. Con planchas, el taller podía devolver las letras a las cajas y guardar las páginas listas para reimprimir meses o años después.
 
-![Comparación entre el costo de imprimir de más, que inmoviliza dinero, y el de imprimir de menos, que pierde ventas y disponibilidad](../../../assets/diagramas/clases/42-11-2.svg)
+Recuerda lo que viste con la xilografía: conservar la página permite ajustar la tirada a la demanda. La industria recuperó esa ventaja sin tallar madera. Las planchas se podían además vender o alquilar a otra empresa, y con ellas se movía una obra entera.
 
-La comparación recuerda que no hay tirada sin riesgo, solo riesgos distintos. Sostiene que la decisión se toma ponderando qué error duele más y qué se puede corregir. Deja de valer si el plazo de reimpresión es muy corto y barato: entonces faltar es casi gratis y conviene imprimir poco.
+![Secuencia de la producción industrial del libro desde la madera y el papel continuo hasta el transporte y la venta](../../../assets/diagramas/clases/42-11-1.svg)
 
-### Comparar tiradas en cada escenario
+La cadena muestra que la industrialización fue un conjunto de soluciones en eslabones distintos. Se ve que papel, texto, plancha, prensa, cubierta y transporte debían avanzar de manera compatible. Sostiene la conclusión de que acelerar un solo eslabón desplaza el atasco al siguiente. Deja de valer como cronología, porque los pasos se mecanizaron en fechas distintas y no en el orden del dibujo, y muchos talleres combinaron durante mucho tiempo máquinas y trabajo manual.
 
-Usa números sencillos e inventados: el costo fijo de preparar una tirada es 400, cada ejemplar cuesta 3 de imprimir y la editorial ingresa 10 por ejemplar vendido. Los ejemplares no vendidos se suponen sin valor, que es una simplificación prudente.
+### La encuadernación y la cubierta editorial
 
-Para una tirada de 300: si la demanda es 240, ingresa 2.400 y gasta 1.300, resultado 1.100. Con demanda 380 o 560 vende solo 300, ingresa 3.000, resultado 1.700. Para 500: con 240, 2.400 menos 1.900 da 500; con 380, 3.800 menos 1.900 da 1.900; con 560 vende 500, 5.000 menos 1.900, 3.100. Para 700: con 240, resultado negativo de 100; con 380, 1.300; con 560, 3.100.
+Antes, los libros se vendían a menudo en rústica provisional o sin encuadernar, y el comprador encargaba las tapas. Desde las primeras décadas del diecinueve se difundió la **encuadernación editorial**: el editor entrega el libro ya vestido. Las tapas se fabrican aparte, a menudo forradas en tela, y se unen después al bloque de hojas. Más tarde se mecanizaron el plegado, el cosido y el montaje.
 
-| Tirada | Demanda 240 | Demanda 380 | Demanda 560 |
-| --- | --- | --- | --- |
-| 300 | 1.100 | 1.700 | 1.700 |
-| 500 | 500 | 1.900 | 3.100 |
-| 700 | −100 | 1.300 | 3.100 |
+El efecto va más allá del costo. La cubierta pasa a ser parte del producto, con título, ornamento, color y marca. Todos los ejemplares se ven iguales en el escaparate. Nace el terreno para el diseño de cubiertas y para las colecciones reconocibles, que estudiarás en la clase siguiente.
 
-Con los pesos 30 %, 50 % y 20 %, el resultado esperado es 1.520 para 300, 1.720 para 500 y 1.240 para 700. La tirada de mil que proponía la gerencia costaría 3.400 y en el mejor escenario vendería 560, con un ingreso de 5.600: resultado 2.200, pero con 240 perdería 1.000.
+### Qué pasó con la letra
 
-### La opción de reimprimir
+La mecanización también afectó al diseño de los tipos. Para funcionar en una máquina de líneas fundidas o en un sistema de caracteres sueltos, las letras tenían que ajustarse a anchos y medidas que el mecanismo admitiera, de modo que algunos diseños se adaptaron y otros nacieron pensados para la máquina. A la vez, el mecanizado de punzones y matrices permitió producir surtidos con mayor regularidad, y la publicidad impulsó letras grandes, gruesas y llamativas para carteles y anuncios.
 
-La tabla anterior trata la tirada como una sola decisión. En la práctica, muchas veces se puede **reimprimir**. Supón que tras imprimir 300 puedes pedir otra tirada pagando de nuevo el costo fijo de 400 y 3 por ejemplar, con tiempo suficiente. Con demanda 240, no reimprimes: 1.100. Con 380, reimprimes 100, pagas 700 y vendes 80 más, que ingresan 800: resultado 1.800. Con 560, reimprimes 300, pagas 1.300 y vendes 260 más: 2.600, resultado 3.000. El esperado es 1.830, más que cualquiera de las tiradas únicas.
+El lector recibió entonces páginas más uniformes y calles llenas de rótulos muy distintos entre sí. Es una buena prueba de que la técnica no impone un solo gusto: la misma época produjo regularidad en el libro y exuberancia en el cartel, porque servían para cosas diferentes.
 
-La conclusión depende de condiciones que hay que comprobar: que la reimpresión llegue antes de perder las ventas, que la librería no retire el libro mientras tanto y que el costo sea el supuesto. Si reimprimir tarda ocho semanas y el libro es de temporada, la opción vale mucho menos. La flexibilidad es valiosa, pero no gratis.
+### La imagen reproducida
 
-### Preventas y reservas
+La ilustración también cambió. La **litografía**, inventada por Alois Senefelder a fines del dieciocho, permite imprimir desde una piedra plana aprovechando que la grasa y el agua se repelen; es el antecedente del offset. La fotografía y el **fotograbado de medios tonos**, que traduce los grises a puntos de distinto tamaño, permitieron reproducir imágenes fotográficas junto al texto hacia fines del siglo.
 
-Las **reservas** informan sobre el interés antes de imprimir. Sirven para mover un escenario, no para calcular la demanda total: quienes reservan suelen ser los más cercanos. Una relación entre reservas y ventas finales solo se puede conocer con tu propia historia; no la inventes. Anota cuántas reservas hubo en cada lanzamiento y cuántas ventas vinieron después, y dentro de algunos libros tendrás una referencia propia.
+### Costos, tiradas y un cálculo
 
-### Devoluciones y ejemplares no vendibles
+Para comparar la producción manual y la industrial, usa el modelo de costo fijo y costo por ejemplar. Cifras inventadas: en un taller, preparar una obra cuesta 100 y cada ejemplar, 5. En una planta con planchas y prensa mecánica, preparar cuesta 600 y cada ejemplar, 1.
 
-El pronóstico de entregas puede ser mayor que el de ventas netas. Si entregas 500 y esperas 25 % de devoluciones, las netas serán 375. Parte de los devueltos puede volver dañada. Reserva además ejemplares para autor, prensa, archivo y envíos, que no generan ingreso. En el ejemplo de Lucía, 30 ejemplares van a esos fines: la tirada de 300 deja 270 para la venta, y los escenarios deben calcularse sobre ese número. Incluir este detalle cambia la tabla, así que escríbelo y rehazlo.
+Con 100 ejemplares: en el taller, 600 en total, 6 cada uno; en la planta, 700, 7 cada uno. Con 1000: en el taller, 5100, 5,1 cada uno; en la planta, 1600, 1,6 cada uno. El punto de equilibrio está en 125 ejemplares.
 
-### Planificar con el ritmo, no solo con el total
+La máquina abarata solo a partir de cierta cantidad. Por debajo, el taller es más económico. Ahora añade lo que el modelo oculta: los ejemplares deben venderse, el almacén cuesta y el dinero inmovilizado tiene precio.
 
-No basta saber cuántos, también cuándo. Un título que vende 360 en doce meses puede haber vendido 200 en los dos primeros y el resto goteando. Si la reimpresión depende del ritmo, define un punto de revisión: a las seis semanas, si las entregas netas superan cierta cantidad, se pide la reimpresión; si no, se espera. Ese umbral se decide antes, con los supuestos de la tabla.
+![Comparación entre la producción artesanal y la industrial de libros según inversión, ritmo, tirada y organización del trabajo](../../../assets/diagramas/clases/42-11-2.svg)
 
-![Ciclo de revisión del pronóstico: pronosticar, observar las primeras ventas, comparar con el escenario y actualizar la decisión](../../../assets/diagramas/clases/42-11-3.svg)
+La comparación resume dos modos de organizar la producción. Se ve que difieren en inversión y en reparto del trabajo, además de la velocidad. Sostiene la idea de que la industria es una forma de empresa tanto como una tecnología. Deja de valer como retrato de cada caso, porque hubo talleres manuales grandes y muy divididos, plantas pequeñas y combinaciones de ambos, y lo artesanal no garantiza más calidad.
 
-El ciclo muestra la revisión como parte del pronóstico y no como una corrección vergonzosa. Sostiene que cada lanzamiento enseña algo para el siguiente. Deja de valer si no se registra: los pronósticos que no se comparan con lo real se repiten con el mismo error.
+### El cambio en el oficio
 
-### Medir el error
+La mecanización transformó el trabajo. Aparecieron maquinistas, operadores de teclado, encuadernadoras en serie, correctores de plantilla, jefes de producción, agentes comerciales. Las jornadas se ajustaron al funcionamiento de las máquinas. Los tipógrafos, obreros instruidos, estuvieron en muchos países entre los primeros en organizarse en sociedades y sindicatos, en parte para defender salarios y condiciones de aprendizaje frente a las nuevas técnicas. En Chile, los obreros tipógrafos tuvieron un papel reconocido en los comienzos del movimiento obrero.
 
-El **error** es la diferencia entre lo pronosticado y lo real. Puedes medirlo en unidades o en porcentaje del real. Con pronóstico 380 y venta 300, el error es 80, un 27 % del real. Lo importante es la dirección: si sueles equivocarte hacia arriba, hay optimismo en tus supuestos. Registra cada lanzamiento y revisa la tendencia de tus errores una vez al año.
+La mano de obra de mujeres y de niños se empleó en tareas como plegar, coser y ordenar pliegos, con salarios menores. Cuando hables de «abaratamiento», recuerda que una parte del ahorro pudo venir de condiciones de trabajo y no solo de la máquina.
 
-### Series propias: el caso de los libros que se repiten
+También se separaron con más claridad las funciones de **editor**, **impresor** y **librero**. El editor se consolidó como quien elige, financia, contrata y vende, encargando la fabricación. Las casas crearon departamentos y catálogos amplios. La clase La editorial como empresa formaliza esa estructura.
 
-Para productos estables, como un manual que se usa cada año, una serie propia es mejor guía que cualquier comparable. Supón ventas netas anuales inventadas de 310, 330 y 320. La media es 320 y el rango, estrecho: el escenario medio puede ser 320, el bajo 300 y el alto 340, salvo que sepas de un cambio, como un programa que deja de usarlo o una nueva edición. Si la serie baja de forma sostenida, 340, 310, 280, el promedio 310 sobrestimará; proyectar la tendencia, unos 250, es más prudente, aunque las tendencias no duran para siempre.
+### El autor en la economía industrial
 
-Cuando hay estacionalidad, proyecta mes a mes. Un libro que vende la mitad de su año en tres meses necesita que el stock esté listo antes, no repartido en doce partes iguales. El plazo de reposición se cruza con este calendario: pedir en febrero para marzo es muy distinto de pedir en septiembre para octubre.
+Cuando las tiradas crecen, la forma de pagar al autor pesa más. A lo largo del siglo convivieron varios acuerdos: la **venta** de la obra o de sus derechos por una suma única, con la que el autor no ganaba más aunque el libro triunfara; el reparto de **beneficios** después de descontar gastos, que obligaba a confiar en las cuentas del editor; la edición **por cuenta del autor**, que asumía el riesgo; y la **regalía**, un porcentaje por ejemplar vendido, que fue ganando terreno.
 
-### Curvas de lanzamiento de los comparables
+Cada fórmula reparte de otro modo el riesgo que la industria había aumentado. La suma única protege al autor de un fracaso y lo excluye del éxito. El porcentaje lo asocia a ambos. Cuando evalúes un contrato actual, reconocerás las mismas alternativas, y su efecto depende de cifras y cláusulas concretas, además de la ley aplicable; esta explicación no es asesoría legal.
 
-Además del total, compara la **forma**. Si los comparables vendieron cerca de la mitad de su primer año en los dos primeros meses, las primeras seis semanas de tu libro permiten proyectar el resto con menos incertidumbre. Construye para cada comparable la proporción acumulada al final de cada mes. Con tres libros inventados cuyo mes dos acumula 50 %, 40 % y 45 % del primer año, un libro que lleva 150 entregas netas a los dos meses podría terminar entre 300 y 375 (150 / 0,50 y 150 / 0,40). El método da un rango, no un número, y falla si la promoción o la distribución difieren mucho.
+En el mismo periodo se consolidaron las leyes nacionales de propiedad literaria y, en 1886, el Convenio de Berna inició una protección internacional entre los países que se adhirieron. Un mercado más amplio hacía más rentable copiar sin permiso y más urgente regularlo. Historia de los derechos de autor desarrolla el asunto.
 
-Es una técnica sencilla y muy útil para la decisión de reimprimir, siempre que los comparables tengan datos mensuales. Si solo tienes totales anuales, no inventes la curva.
+### El precio y los intermediarios
 
-### Canales por separado
+Producir barato no asegura que el precio final se comporte como espera el editor. Con más puntos de venta, los descuentos agresivos de unos minoristas podían arruinar a las librerías pequeñas. En varios países editores y libreros acordaron o las leyes impusieron formas de **precio fijo** o mínimo; en Gran Bretaña, el acuerdo conocido como *Net Book Agreement* funcionó desde 1900 hasta los años noventa del siglo veinte.
 
-Un pronóstico por canal permite ver qué parte es más segura. Para Lucía: librerías por distribuidora, 250; ferias, 80; web propia, 50; total 380. Cada línea tiene su propia incertidumbre. Las librerías dependen de cuántas acepten el libro y devuelvan; las ferias, de las fechas confirmadas; la web, del tamaño de la lista. Si la distribuidora no confirma, el escenario bajo se mueve de forma concreta y discutible. La suma de los canales en escenario alto no es necesariamente el alto total, porque no todos irán bien a la vez.
+La discusión sigue abierta: un precio fijo puede proteger la red de librerías y el surtido, y puede encarecer el libro para el comprador. Compara con evidencia de cada país y periodo, sin convertir un caso en regla.
 
-### La tirada mínima razonable
+### Ferrocarril, estaciones y catálogos
 
-Antes de optimizar, comprueba los mínimos: exhibición en librerías, ejemplares para prensa y autor, y la cantidad que la imprenta acepta. Si la tirada mínima del proveedor es 500 y la demanda probable es 150, la elección no es entre 150 y 300, sino entre 500, otra imprenta con mínimos menores o impresión bajo demanda. Averigua estas condiciones antes de armar la tabla.
+Producir mucho no sirve sin mercado. El ferrocarril redujo el costo y el tiempo del transporte de paquetes, y creó un lugar de venta y de consumo: la estación. En Inglaterra, la firma de W. H. Smith instaló puestos de libros y prensa en estaciones desde mediados de siglo; en Francia, la editorial Hachette desarrolló bibliotecas de estación. Se publicaron colecciones baratas pensadas para el viaje. En Leipzig, el editor Tauchnitz vendía desde 1841 en el continente europeo una colección de autores en inglés, en volúmenes en rústica.
 
-### Saldar y destruir: el final de la tirada
+El canal influye en el producto: un libro para el andén debe ser barato, ligero, reconocible y apto para leer a ratos. Ese hilo conduce directamente a Libro de bolsillo y revolución del paperback.
 
-La tabla supuso que el ejemplar no vendido no vale nada. En la práctica puede venderse en saldo, donarse o destruirse. Cada salida tiene ingreso, costo y efectos sobre la marca y los derechos: un saldo barato puede molestar a la autora y a librerías, y algunas cláusulas exigen avisarle antes. Incluye el valor de recuperación solo si es real y lo has hecho antes, y no permitas que «siempre se pueden saldar» justifique una tirada exagerada.
+### Un día en la planta
 
-### Sensibilidad: qué supuesto pesa más
+Imagina, como reconstrucción verosímil y no como documento, una planta de fines de siglo. A primera hora llegan las bobinas y las resmas; alguien comprueba que no vengan húmedas. En la sala de composición, los operadores teclean originales manuscritos y los correctores leen galeradas, las primeras pruebas en tiras largas. En la de máquinas, el ruido es constante y el maquinista vigila la tensión del papel y el entintado. En otra nave, pliegos doblados se ordenan, se cosen y se prensan. En el patio, los paquetes esperan el carro que los llevará a la estación.
 
-Una forma práctica de concentrar el esfuerzo es mover un supuesto cada vez y ver cuánto cambia la decisión. En la tirada de 500, si el costo unitario sube de 3 a 4, el costo total pasa de 1.900 a 2.400 y el resultado con demanda 380 baja de 1.900 a 1.400. Si el ingreso por ejemplar cae de 10 a 9, baja a 1.520. Si la demanda cae de 380 a 300, baja a 1.100. En este ejemplo, la demanda es lo que más pesa, así que vale más la pena mejorar ese supuesto que negociar el costo. Repite el ejercicio con tus números; no siempre gana el mismo.
+Lo decisivo es la dependencia mutua. Si el corrector se demora, la máquina espera; si la máquina se avería, la encuadernación se detiene; si el tren sale sin los paquetes, el libro no llega para la fecha anunciada. De ahí los horarios, los jefes de sección y las órdenes de trabajo escritas, que acompañan cada encargo con sus especificaciones. Esa hoja es pariente directa del parte de producción que usan hoy las editoriales.
 
-### Preguntar antes de imprimir
+El accidente y la enfermedad formaban parte del trabajo: ruido, polvo, vapores de metal fundido en algunas salas, piezas en movimiento. La regulación de las condiciones laborales llegó por etapas y de manera desigual. Contar la historia del libro industrial sin esas personas sería contar la historia de las máquinas solas.
 
-Cuando el supuesto que más pesa es la demanda, busca formas baratas de reducirlo: enviar el primer capítulo a cinco libreros y preguntar cuántos pedirían; abrir una preventa con una condición clara; anunciar el libro en una feria y contar interesados. Ninguna de estas señales es una venta, pero permite mover un escenario de «adivinado» a «indicado». Escribe cuánto vale cada señal para ti antes de recogerla.
+### La presión de la escala
 
-### Comunicar el pronóstico
+![Ciclo en que la inversión en máquinas exige volumen, el volumen exige mercado y el mercado justifica nueva inversión](../../../assets/diagramas/clases/42-11-3.svg)
 
-Presenta la tabla, los supuestos, el plazo de revisión y lo que se hará en cada caso. Evita la frase «se venderán 380». Di «el escenario medio es 380, con un rango de 240 a 560 bajo estos supuestos». Si la gerencia quiere un solo número para el presupuesto, da el medio y acompáñalo del bajo, porque es el que protege la caja.
+El ciclo explica por qué la industria empuja hacia más volumen. Se ve que la inversión crea una obligación: la máquina parada cuesta. Sostiene la conclusión de que el catálogo y la comercialización responden en parte a la necesidad de alimentar la capacidad instalada. Deja de valer como ley inevitable, porque hubo editores que eligieron tiradas cortas y calidad, encargaron a terceros para no inmovilizar capital o sostuvieron nichos pequeños.
 
-### Pronosticar para un catálogo entero
+### Qué ganó y qué perdió el lector
 
-Cuando pronosticas diez lanzamientos a la vez, los errores individuales se compensan en parte: unos libros venderán más y otros menos. El total del catálogo suele ser más predecible que cada título, salvo que todos compartan un mismo supuesto optimista o una misma dependencia, como una distribuidora. Por eso la planificación de caja puede usar el total con un margen y la tirada de cada libro debe usar su propio rango.
+**Precio**: en muchos mercados, el libro corriente se volvió bastante más accesible, sobre todo en la segunda mitad del siglo. **Surtido**: más títulos y formatos. **Disponibilidad**: más puntos de venta. **Calidad material**: muy variable; junto a ediciones excelentes hubo papel frágil, letra apretada y encuadernaciones débiles. **Duración**: el problema del papel ácido.
 
-Lleva una tabla de catálogo con, para cada lanzamiento, escenario medio, bajo, tirada, fecha de revisión y resultado real. Al año, podrás calcular cuántos libros cayeron bajo el escenario bajo. Si son muchos más de los que esperabas, tu escenario bajo no era suficientemente bajo. Este es un dato muy valioso sobre tu propio juicio y casi nadie lo recoge.
+Frente a las consecuencias de la producción industrial, en la Inglaterra de fines de siglo William Morris fundó la imprenta Kelmscott para hacer libros cuidados con métodos en buena parte manuales. Sus libros eran caros. El contraste muestra una tensión permanente entre acceso y factura, y que la reacción artesanal no resuelve por sí misma el acceso.
 
-### El calendario de la decisión
+### La estandarización y lo que arrastra
 
-Entre la decisión y el libro hay una cadena de plazos: cerrar el archivo, pedir cotización, confirmar, imprimir, encuadernar, transportar, distribuir a las librerías. Cuenta hacia atrás desde la fecha en que necesitas el libro en tienda. Si la suma es de nueve semanas, la revisión a las seis semanas después del lanzamiento puede llegar tarde para una reimpresión que demora nueve. En ese caso conviene revisar antes, imprimir más al inicio o acordar un plazo más corto con la imprenta. El pronóstico y el calendario se deciden juntos.
+Para que una cadena funcione, las piezas tienen que encajar: tamaños de pliego, medidas tipográficas, grosores de cartón, anchos de tela. La industria empujó a **estandarizar** formatos y procedimientos. La estandarización abarata porque permite ajustar las máquinas una vez, comprar en cantidad y sustituir un proveedor por otro.
 
-### La tentación de usar el pronóstico como meta
+También restringe. Un libro que se sale de las medidas habituales desperdicia papel y exige ajustes especiales, de modo que cuesta más. Por eso muchos de los tamaños que hoy te parecen naturales son acuerdos entre papeleros, impresores y editores. Antes de elegir un formato singular, pregunta a la imprenta cuántas páginas salen de su pliego y cuánto recorte sobra: es la misma cuenta que se hacía entonces.
 
-El pronóstico describe lo que crees probable; una meta, lo que quieres lograr. Si la gerencia convierte el escenario alto en la meta del equipo y la tirada se calcula con él, el riesgo se mezcla con el deseo. Mantén separadas ambas cosas en el documento: «pronóstico para decidir tirada» y «objetivo comercial». Un equipo puede aspirar al alto y, al mismo tiempo, imprimir para el medio con plan de reposición.
+La estandarización afectó además a la lectura. La uniformidad dentro de una tirada se volvió una expectativa: el comprador reclama un ejemplar igual al que vio. Las pequeñas variaciones que eran normales en el taller manual pasaron a considerarse defectos, y apareció el control de calidad como función separada.
 
-### Documentar el cambio de idea
+### El desecho y el entorno
 
-Los supuestos cambian: cae una feria, la autora consigue una entrevista, la distribuidora rechaza el título. Actualiza el pronóstico con fecha y razón, sin borrar la versión anterior. La historia de cambios muestra cuándo y por qué se movió la estimación y protege a quien decidió con la información de entonces.
+Fabricar pasta y papel a gran escala consume agua, energía y bosques, y genera residuos; las pastas químicas añadieron vertidos que afectaron a ríos en muchas zonas productoras. No conviene proyectar sobre el siglo diecinueve normas ambientales que no existían, y tampoco omitir que esos costos existieron y recayeron en personas que no leían necesariamente los libros producidos.
 
-### Costo unitario frente a costo total
+Para una decisión actual, puedes pedir información sobre el origen de la fibra y las certificaciones que declare el proveedor, y verificar su alcance y vigencia antes de anunciarlas. Ética, sostenibilidad y responsabilidad editorial trata este asunto con criterios de hoy.
 
-La frase «imprimiendo más, cada libro sale más barato» es cierta y engañosa. Con costo fijo 400 y unitario 3, el costo medio de 300 ejemplares es 4,33, el de 500 es 3,80 y el de 1.000 es 3,40. El ahorro por unidad existe, pero solo se cobra en los ejemplares que vendes. Si la tirada de 1.000 vende 380, los 620 restantes cuestan 1.860 en impresión sin haber aportado ingreso, sin contar bodega. La pregunta correcta no es cuánto cuesta cada ejemplar impreso, sino cuánto cuesta cada ejemplar vendido y cuánto dinero queda inmovilizado. Calcula ambos y muéstralos juntos.
+### Desarrollos desiguales
 
-Del mismo modo, la disponibilidad de caja es una restricción y no un detalle. Un proyecto con buen resultado esperado puede ser imposible si exige pagar de golpe más de lo que la editorial tiene, o si compromete el dinero de la siguiente novedad. El pronóstico debe presentarse junto a esa restricción, de modo que la mejor opción financiera factible no sea la mejor en abstracto.
+El relato anterior se apoya sobre todo en Europa y Estados Unidos. En gran parte de América Latina, la mecanización llegó con maquinaria importada, a ritmos propios, y el papel y los repuestos siguieron dependiendo a menudo del exterior. Para hablar de tu país necesitas fuentes sobre tu país.
 
-### Aprender de la historia propia
+### Cómo comprobar una fecha de invención
 
-Cada lanzamiento añade un dato a tu archivo de pronósticos: qué dijiste, qué pasó, cuánto y en qué dirección te equivocaste y qué supuesto falló. Después de unos cuantos, verás qué ajustes funcionan en tu casa, por ejemplo si tus ferias suman de verdad el 10 % o casi nada. Ese archivo es un comparable mucho mejor que cualquier libro ajeno, porque refleja tu forma de lanzar.
+Las máquinas invitan a escribir «tal aparato se inventó en tal año». Antes de hacerlo, distingue al menos cuatro fechas que suelen confundirse: la de la **patente**, que protege una idea quizá todavía inservible; la del **primer prototipo** que funcionó; la del **primer uso comercial**, que es la que suele importar para el libro; y la de la **adopción general**, que puede llegar decenios después. Dos obras que dan años distintos para la misma máquina pueden estar hablando de cosas distintas.
 
-### Cuando hay reediciones o ediciones de bolsillo
+El ejemplo del papel continuo lo muestra: la patente francesa, el desarrollo inglés y la extensión a otros países son momentos separados. En tu esquema, añade junto a cada fecha a cuál de las cuatro corresponde y en qué lugar. Si la fuente no lo dice, escríbelo así. Esta costumbre vale igual para cualquier tecnología actual que se anuncie como ya implantada cuando apenas se ha demostrado.
 
-Para una reedición o una edición en otro formato, la referencia natural es la historia de la propia obra. Pero cuidado: parte de la demanda ya se satisfizo y la nueva versión puede quitar ventas a la anterior en lugar de sumar. Pronostica la obra en conjunto, con una estimación de cuántas ventas del formato nuevo serían adicionales y cuántas sustituyen a otras. Si no puedes estimar la sustitución, haz un escenario en el que la mayor parte sustituye; es el que evita imprimir de más.
+### Qué cambia según tu papel
 
-Lo mismo ocurre cuando un libro impreso coexiste con su versión digital. No proyectes cada formato por separado como si sus compradores fueran distintos; suma con una hipótesis explícita sobre el solapamiento.
+Como **lector**, mira el color y la flexibilidad del papel de tus libros viejos. Como **autor**, recuerda que la extensión de tu obra se traduce en pliegos y precio. Como **editor**, decide tiradas pensando en ventas y no solo en costo unitario. Como **impresor**, identifica tu cuello de botella antes de comprar una máquina. Como **bibliotecario**, prioriza la conservación de fondos en papel frágil.
 
-### Negociar el costo fijo y los plazos
+### Del pliego a la obra: el ejemplo de la corrección
 
-La tabla depende de dos cifras que puedes mejorar antes de decidir: el costo fijo de preparar la tirada y el plazo de reposición. Pregunta a la imprenta si conserva las planchas o los archivos y cuánto baja el costo de una segunda tirada, si admite reimpresiones pequeñas y en cuántos días. Si la segunda tirada no paga de nuevo todo el costo fijo, la estrategia de imprimir corto y reponer gana fuerza. Pide las cifras por escrito con su fecha de validez; un presupuesto vencido puede llevar a una decisión sobre números que ya no existen.
+Para sentir cómo la máquina cambia decisiones editoriales, sigue una sola errata. En el taller manual, si se descubre antes de tirar, se cambia la letra en la forma en un momento. Si se descubre a mitad de la tirada, se detiene la prensa, se corrige y conviven dos estados. Con la línea fundida de la linotipia hay que volver a teclear la línea entera, fundirla y sustituirla, y releerla completa. Con una plancha de estereotipia ya hecha, corregir exige cortar el trozo afectado e insertar una pieza, o rehacer la plancha. Y si el libro está encuadernado, solo quedan la fe de erratas, la hoja sustituida o la reimpresión.
 
-Negocia también con la distribuidora cuánto tardan en estar los ejemplares en las librerías después de llegar a la bodega. Muchas roturas de stock se deben a ese tramo y no a la imprenta.
+El costo de corregir crece a medida que el texto avanza por la cadena. Esta regla sobrevivió a todas las tecnologías. En una producción actual, corregir en el manuscrito es casi gratis, corregir en la maqueta puede mover páginas e índices, y corregir después de imprimir significa retirar o convivir con el fallo.
 
-### Riesgos que no aparecen en la tabla
-
-La tabla mira unidades y dinero. Hay otros riesgos que conviene anotar al lado: que el papel o la encuadernación no estén disponibles en la fecha, que la autora cambie el texto a último momento, que un error de portada obligue a reimprimir, que un canal retire el libro. No todos se cuantifican, pero sí se pueden prever con una respuesta: a quién avisar, qué costo tendría y qué plazo perdería. Una tirada prudente también deja margen para corregir un error sin arruinar el proyecto.
-
-### Decidir con otras personas
-
-Una tirada rara vez la decide una sola persona. Quien edita conoce el libro, quien vende conoce a las librerías y quien administra conoce la caja. Pídeles que escriban su escenario bajo y medio antes de reunirse, para evitar que todos se alineen con la primera cifra que se diga en voz alta. En la reunión, discutan las diferencias de supuestos y no las de opinión. Al final, una persona decide y queda escrito qué se supuso, para que en la revisión nadie tenga que reconstruirlo de memoria. Si alguien discrepa, anota también su escenario: cuando lleguen los resultados, podrá compararse con los demás sin que nadie tenga que reivindicar nada. El propósito no es saber quién tenía razón, sino mejorar el criterio común para el siguiente lanzamiento.
-
-### Señales tempranas que merecen atención
-
-En las primeras semanas mira, además de las entregas, cuántas librerías reponen, cuántas devuelven pronto, si hay pedidos repetidos y si las consultas de lectores crecen o se apagan. Una reposición es una señal más fuerte que un primer pedido, porque indica que el libro salió de la mesa. Anota también la fecha de cada señal: un pedido tardío puede llegar cuando ya no quede tiempo para reimprimir. Ninguna de estas señales es concluyente sola, pero juntas permiten decidir si el escenario que se está cumpliendo es el bajo, el medio o el alto.
-
-### Libros sin comparables
-
-Hay libros que no se parecen a nada. Entonces el pronóstico debe admitir su debilidad: rango muy amplio, tirada corta, impresión bajo demanda como alternativa o preventa como condición. Imprimir bajo demanda evita inventario a cambio de un costo unitario más alto. Compara ambos casos con el mismo método, incluyendo que la tienda puede exigir plazos o condiciones distintas.
-
-### El factor humano
-
-Quien pronostica suele querer el libro. El cariño por el proyecto infla la base. Antes de decidir, pide a otra persona que proponga su escenario bajo sin ver el tuyo. Si ambas estimaciones difieren mucho, investiga por qué. La diferencia enseña dónde están los supuestos dudosos.
+De aquí se desprende una práctica que puedes adoptar desde hoy: definir momentos de congelación. Acordar con autor y diseñador qué clase de cambios se admiten en cada etapa evita sorpresas en el presupuesto. La industria lo aprendió pagando planchas; tú puedes aprenderlo con un calendario.
 
 ## Ejemplo guiado
 
-### Caso: la tirada de la novela de relatos
+### Caso 1: la discusión de la familia de Ignacio
 
-Ficticio.
+Las frases son ficticias.
 
-**Antes.** «Imprimamos mil; el costo unitario baja».
+> Abuelo: «Las máquinas abarataron el libro». Prima: «Las máquinas empeoraron el libro».
 
-**Paso 1: definición.** Ventas netas en los primeros doce meses, todos los canales, en papel.
+**Paso 1, concretar la máquina.** ¿Papel continuo, pasta de madera, prensa, linotipia, encuadernación?
 
-**Paso 2: comparables.** 420, 360 y 300, tres autores sin trayectoria previa en la casa, mismo precio y distribuidora.
+**Paso 2, concretar el resultado.** Precio por ejemplar, duración del papel, calidad de la composición.
 
-**Paso 3: ajuste.** Ferias de lanzamiento: más 10 %; base 396. El escenario medio se redondea a 380 porque dos comparables salieron en mejor época.
+**Paso 3, asignar efectos.** La prensa mecánica redujo el costo de impresión en tiradas largas. La pasta mecánica abarató la hoja y redujo su duración. La encuadernación editorial abarató la cubierta y la uniformó.
 
-**Paso 4: escenarios.** 240, 380, 560 con sus condiciones.
+**Paso 4, concretar quién gana y quién pierde.** Lector: precio. Tipógrafo manual: empleo y condiciones. Biblioteca: conservación.
 
-**Paso 5: tabla de tiradas.** Como arriba.
+**Paso 5, reescribir.**
 
-**Paso 6: restricciones.** Caja disponible para producción: 2.000. La tirada de 700 cuesta 2.500 y queda fuera. La de 500 cuesta 1.900.
+> «La mecanización permitió fabricar muchos libros a menor precio cuando las tiradas eran grandes. Algunas soluciones, como ciertos papeles de madera, ahorraron dinero a costa de la duración. Y cambió quién hacía el trabajo y en qué condiciones».
 
-**Paso 7: recomendación escrita.**
+**Antes y después.** La discusión pasa de dos veredictos a tres afirmaciones que se pueden comprobar.
 
-> «Recomiendo imprimir 300 y reservar la decisión de reimprimir en la semana sexta si las entregas netas superan 120. El costo inicial es 1.300. Riesgo: rotura de stock si la demanda es alta y la reimpresión tarda. Alternativa si el plazo de reimpresión supera cuatro semanas: imprimir 500 (1.900), con riesgo de 200 ejemplares sin vender en el escenario bajo, descontados los de autor y prensa».
+### Caso 2: elegir método para tres encargos
 
-**Paso 8: registro.** Se anota la fecha del pronóstico, los supuestos y la fecha de revisión.
+Con las cifras inventadas del cálculo anterior, la imprenta recibe tres pedidos.
 
-**Después.** La gerencia acepta 300 y el plan de revisión. Si a la sexta semana las entregas fueran 60, no se reimprime; si fueran 150, se pide de inmediato.
+**Encargo A:** 60 ejemplares de una memoria familiar. Taller: 400; planta: 660. Taller.
 
-### Lo que el escenario bajo enseña
+**Encargo B:** 800 ejemplares de un manual escolar. Taller: 4100; planta: 1400. Planta, si la venta está asegurada.
 
-Lucía dedica tiempo al escenario bajo porque es el que puede hacer daño. Con demanda 240 y tirada de 500, quedarían 260 ejemplares sin vender, menos los 30 de autor y prensa: unos 230 en bodega, que costaron 690 en impresión. Con la tirada de 300 quedan unos 30. La diferencia de dinero inmovilizado, junto con el resultado del escenario medio, es lo que hace razonable la recomendación corta con plan de reposición. Si el escenario bajo no le diera miedo a nadie, la elección podría ser otra.
+**Encargo C:** 150 ejemplares ahora y quizá 150 en un año. En una sola vez, 300: taller 1600, planta 900. En dos pedidos de 150: taller 850 cada vez, planta con planchas guardadas 750 la primera y 150 la segunda.
 
-### Seis semanas después
+**Comentario.** En C, guardar la plancha cambia la decisión: la segunda tirada no repite el costo fijo. El ahorro depende de que la obra no necesite correcciones, porque corregir una plancha cuesta.
 
-Para completar el ejercicio, imaginemos que a la sexta semana las entregas netas son 135. El umbral era 120, así que se pide reimpresión. Antes de pedir, Lucía comprueba dos cosas: que las 135 no incluyan un pedido grande de una sola librería que aún puede devolver, y que la imprenta confirme el plazo. La mitad de las 135 corresponde a tres librerías con buena liquidación; la reimprime por 150 ejemplares y no por 300, ajustando hacia la prudencia. Anota la decisión y el motivo. No es un fracaso del pronóstico que la cifra cambie: es el método funcionando.
+### Caso 3: una máquina nueva que no resuelve
 
-### Caso breve: un autor con bajo demanda
+Situación y cifras inventadas. La imprenta de Ignacio compra un equipo que duplica la velocidad de impresión. Antes, un libro pasaba 10 días en revisión y aprobación, 4 en impresión y 6 en encuadernación: 20 días.
 
-Tomás Vidal, ficticio, piensa imprimir 200 para vender en talleres. Sus talleres de los últimos doce meses vendieron, en total, 90 ejemplares de su libro anterior. Con ese comparable, 200 le duraría más de dos años si el interés se mantiene. Imprime 60 y repone según se agoten. Sacrifica algo de precio unitario para no tener cajas en casa.
+**Paso 1.** La impresión baja a 2 días y el total a 18, una mejora del diez por ciento, aunque la máquina sea el doble de rápida.
+
+**Paso 2.** La encuadernación, con 6 días, y la aprobación, con 10, dominan el plazo.
+
+**Paso 3.** Fijar con los clientes una fecha límite de aprobación y pasar las pruebas con una lista de comprobación reduce la revisión a 6 días. El total baja a 14 sin comprar nada más.
+
+**Comentario.** La discusión de hace dos siglos sigue en el taller: la herramienta más visible no siempre es la que limita. Medir cada etapa antes de invertir es una decisión editorial y económica.
 
 ## Práctica
 
-### Taller: tres escenarios y una tirada
+### Taller: tu esquema comparativo
 
-**Materiales.** Hoja de cálculo, tres comparables propios o inventados, costos de impresión supuestos.
+**Materiales.** Hoja de cálculo, tres libros de épocas distintas si los tienes, lupa, regla, hojas de periódico viejo y de papel actual.
 
-**Tiempo.** 120 minutos.
+**Tiempo.** Unos 110 minutos.
 
-1. **Definición (10 min).** Qué, plazo, canales, fecha de revisión.
-2. **Comparables (20 min).** Tabla con razones de elección y de descarte.
-3. **Ajustes (15 min).** Cada uno con evidencia o marcado como supuesto.
-4. **Escenarios (15 min).** Con condiciones.
-5. **Tabla de tiradas (30 min).** Al menos tres tiradas en tres escenarios, incluidos ejemplares no vendibles.
-6. **Reimpresión (15 min).** Calcula la opción y sus condiciones.
-7. **Recomendación (15 min).** Una página con tirada, riesgo y revisión.
+1. **Observación (25 min).** En cada libro anota año, tipo de cubierta, color y flexibilidad del papel, cosido o pegado. Dobla solo en libros tuyos sin valor y nunca en ejemplares frágiles.
+2. **Cadena (20 min).** Dibuja las dos cadenas, artesanal e industrial, con sus eslabones.
+3. **Cálculo (30 min).** Define costos fijos y unitarios propios, declarados como ficticios, y grafica el costo por ejemplar para 50, 100, 500, 1000 y 5000.
+4. **Sensibilidad (15 min).** Supón que solo vendes la mitad de la tirada y recalcula el costo por ejemplar vendido.
+5. **Consecuencias (20 min).** Escribe efectos para lector, trabajador y biblioteca, cada uno con su grado de certeza.
 
-**Entregables.** `pronostico.md` y la hoja con la tabla.
-
-**Contraste.** Antes de cerrar, pide a otra persona su escenario bajo sin mostrarle el tuyo y compara. Si difieren mucho, identifica en qué supuesto está la diferencia y cómo se podría comprobar antes de imprimir.
+**Entregables.** `produccion-industrial.md` y `costos.ods` o `costos.xlsx`.
 
 ## Ejercicios
 
-Cada ejercicio pide una cifra y el supuesto que la sostiene; sin el supuesto, la respuesta está incompleta.
+### 1. Cuello de botella
 
-### 1. Base con comparables
+Para cada innovación, di qué atasco alivia y dónde aparece el siguiente: prensa de cilindro, papel continuo, linotipia.
 
-Con comparables 250, 310 y 190, calcula promedio y rango y aplica un ajuste de −15 % por precio más alto.
+**Criterio de aceptación:** los tres con ambos puntos. **Solución comentada:** impresión y luego papel y composición; formación de la hoja y luego fibra; composición y luego corrección, encuadernación o venta.
 
-**Criterio de aceptación:** base ajustada y supuesto escrito. **Solución comentada:** promedio 250, rango 190 a 310, base ajustada 212,5.
+### 2. Punto de equilibrio
 
-### 2. Resultado por tirada
+Preparación 900 y 0,8 por copia en planta; 150 y 3,8 en taller. Calcula.
 
-Costo fijo 400, unitario 3, ingreso 10. ¿Resultado de imprimir 400 con demanda 250?
+**Criterio:** ecuación resuelta y decisión para 200 y 400. **Solución comentada:** la diferencia fija es 750 y la unitaria 3, así que el equilibrio está en 250.
 
-**Criterio:** cálculo visible. **Solución comentada:** ingreso 2.500, costo 1.600, resultado 900.
+### 3. Costo por vendido
 
-### 3. Punto de equilibrio de una tirada
+Imprimes 1000 con costo total de 1800 y vendes 400. Calcula costo por copia impresa y por copia vendida y explica la diferencia.
 
-¿Cuántos ejemplares de 500 hay que vender para cubrir su costo?
+**Criterio:** 1,8 y 4,5 con interpretación. **Pista:** el segundo es el que decide si ganas.
 
-**Criterio:** dividir costo entre ingreso. **Solución comentada:** 1.900 / 10 = 190.
+### 4. Lee el papel
 
-### 4. Escenarios con historia
+Describe dos hojas envejecidas y propón una explicación, con lo que habría que analizar para confirmarla.
 
-Escribe las condiciones de un escenario alto sin usar la palabra «éxito».
+**Criterio:** la explicación se presenta como hipótesis. **Pista:** la luz y la humedad también envejecen.
 
-**Criterio:** hechos observables. **Pista:** reposiciones de librerías, reseñas, invitaciones.
+### 5. Quién paga el ahorro
 
-### 5. Error
+Elige un abaratamiento y rastrea quién asumió un costo.
 
-Pronosticaste 500 y vendiste 350. Calcula el error y propone dos causas comprobables.
+**Criterio:** al menos un afectado con fuente o como hipótesis. **Pista:** salarios, duración, medio ambiente.
 
-**Criterio:** error en unidades y porcentaje sobre el real. **Solución comentada:** 150 unidades, 43 % sobre el real.
+### 6. Herramienta rápida
+
+Aplica la idea de cuello de botella a una herramienta digital que uses para publicar.
+
+**Criterio:** nombra qué se aceleró y qué no. **Solución posible:** generar borradores deprisa traslada el atasco a la verificación y la edición.
+
+### 7. El formato y el pliego
+
+Con un pliego imaginario del que salen dieciséis páginas, calcula cuántos pliegos necesita un libro de 170 páginas y qué harías con las sobrantes.
+
+**Criterio:** cálculo redondeado hacia arriba y una decisión sobre las páginas libres. **Solución comentada:** 170 dividido por 16 da 10,6, así que son once pliegos y 176 páginas; sobran seis, que puedes usar para índice o notas, dejar en blanco o evitar recortando texto.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tirada grande por costo unitario | Se olvida el dinero inmovilizado | Compara resultado por escenario |
-| Un solo número | Se oculta la incertidumbre | Tres escenarios con condiciones |
-| Comparables solo exitosos | Supervivencia | Incluye los que no anduvieron |
-| Ajustes optimistas encadenados | Deseo | Cada ajuste con evidencia |
-| Olvidar ejemplares no vendibles | Cálculo sobre la tirada total | Réstalos antes |
-| No revisar tras el lanzamiento | El pronóstico se archiva | Fecha de revisión y umbral |
+| Hablar de «la máquina» en singular | Se funden innovaciones distintas | Nombra la operación y la fecha |
+| Creer que todo abarató siempre | Se ignora el costo fijo | Calcula por tirada |
+| Decir que lo viejo se conserva peor | Se supone que la edad manda | Distingue papel de trapo y papel ácido |
+| Suponer que industrial significa mala calidad | Nostalgia de lo artesanal | Evalúa cada ejemplar |
+| Contar solo inventores | Se omiten trabajadores | Incluye oficios, condiciones y género |
+| Confundir costo por copia impresa y vendida | Se asume que todo se vende | Calcula ambos |
+| Extender el calendario británico a todas partes | Falta de fuentes locales | Sitúa país y fecha |
 
-El error más dañino es justificar una tirada grande por el costo unitario: un ejemplar barato que no se vende sale carísimo. El segundo, no registrar los errores, condena a repetirlos.
+El error más caro, hoy como entonces, es mirar solo el costo unitario impreso. La tirada larga parece siempre conveniente en la hoja de cálculo y llena almacenes en la realidad. El remedio es calcular por ejemplar vendido y considerar el plazo.
+
+El segundo es el veredicto global, favorable o adverso, que impide ver que una misma innovación puede favorecer a unos y perjudicar a otros.
 
 ## Autoevaluación
 
-**1. ¿Qué debes definir antes de pronosticar?**
+En cada respuesta intenta nombrar la operación concreta, el eslabón siguiente que se ve afectado y una persona que gana o pierde. Si respondes solo «las máquinas», todavía no has contestado.
+
+**1. ¿Qué cuatro rasgos definen la industrialización?**
 
 <details><summary>Respuesta</summary>
 
-Unidades, canales, formato, plazo y fecha de revisión.
+Energía no humana, máquinas que repiten operaciones, división del trabajo y producción a escala.
 
 </details>
 
-**2. ¿Por qué un comparable de autor famoso puede engañar?**
+**2. ¿En qué se diferencia la prensa de cilindro de la plana?**
 
 <details><summary>Respuesta</summary>
 
-Porque su público previo mueve ventas que un autor nuevo no tendrá.
+Presiona por franjas sucesivas mientras la forma se desplaza, lo que permite un movimiento continuo y más rápido.
 
 </details>
 
-**3. ¿Qué distingue un escenario de un porcentaje arbitrario?**
+**3. ¿Por qué se buscó fibra de madera?**
 
 <details><summary>Respuesta</summary>
 
-Una historia coherente con condiciones observables.
+Porque los trapos no bastaban para una producción de papel que las máquinas y la demanda habían multiplicado.
 
 </details>
 
-**4. ¿Cuándo conviene imprimir más de una vez la mitad?**
+**4. ¿Por qué muchos papeles del periodo amarillean?**
 
 <details><summary>Respuesta</summary>
 
-Cuando la reimpresión es rápida, el costo fijo es moderado y la demanda muy incierta.
+Por la lignina de la pasta mecánica y por la acidez de ciertos encolados, agravadas por luz, calor y humedad.
 
 </details>
 
-**5. ¿Por qué no usar las reservas como demanda total?**
+**5. ¿Qué ventaja daban las planchas?**
 
 <details><summary>Respuesta</summary>
 
-Quienes reservan son los más cercanos; la relación con la venta total solo se conoce con historia propia.
+Reimprimir sin recomponer, ajustar tiradas a la demanda y liberar los tipos.
 
 </details>
 
-**6. ¿Qué significa que tus errores sean siempre hacia arriba?**
+**6. ¿Con qué costos fijo y unitario conviene la tirada larga?**
 
 <details><summary>Respuesta</summary>
 
-Que hay optimismo sistemático en la base o en los ajustes y hay que corregirlo.
+Cuando el fijo es alto y el unitario bajo, y la cantidad vendida supera el punto de equilibrio.
 
 </details>
 
-**7. Calcula las netas si entregas 600 y devuelven el 20 %.**
+**7. ¿Cómo influyó el ferrocarril en el libro?**
 
 <details><summary>Respuesta</summary>
 
-480 ejemplares netos, antes de descontar daños o ejemplares de prensa.
+Abarató la distribución, creó puntos de venta en estaciones y favoreció formatos baratos para el viaje.
+
+</details>
+
+**8. ¿Qué responderías a «las máquinas empeoraron el libro»?**
+
+<details><summary>Respuesta</summary>
+
+Que depende de qué máquina y qué cualidad: hubo pérdida en algunos papeles y encuadernaciones, ganancias de precio y disponibilidad, y ediciones de calidad muy distinta.
 
 </details>
 
@@ -399,77 +402,72 @@ Que hay optimismo sistemático en la base o en los ajustes y hay que corregirlo.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Pronóstico | forecast | Estimación ordenada de un resultado futuro. |
-| Comparable | comparable title | Libro usado como referencia. |
-| Escenario | scenario | Futuro coherente con supuestos. |
-| Tirada | print run | Ejemplares impresos de una vez. |
-| Reimpresión | reprint | Nueva tirada del mismo libro. |
-| Preventa | preorder | Pedido previo a la disponibilidad. |
-| Error de pronóstico | forecast error | Diferencia entre estimado y real. |
-| Impresión bajo demanda | print on demand | Producción por ejemplar o lotes mínimos. |
-| Valor esperado | expected value | Promedio ponderado por probabilidades supuestas. |
+| Prensa de cilindro | cylinder press | Máquina que imprime presionando con un cilindro. |
+| Rotativa | rotary press | Prensa en que la forma es cilíndrica y gira. |
+| Máquina Fourdrinier | Fourdrinier machine | Máquina que fabrica papel en banda continua. |
+| Pasta mecánica | groundwood pulp | Pasta obtenida desfibrando madera. |
+| Lignina | lignin | Componente de la madera que favorece el amarilleo. |
+| Linotipia | Linotype | Máquina que funde líneas enteras a partir de un teclado. |
+| Monotipia | Monotype | Sistema que funde caracteres sueltos con teclado y cinta. |
+| Estereotipia | stereotyping | Obtención de planchas a partir de la composición. |
+| Encuadernación editorial | publisher's binding | Cubierta que el editor entrega con el libro. |
+| Economía de escala | economy of scale | Reducción del costo unitario al producir más. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** hoja de pronóstico con tres escenarios, supuestos escritos, tirada recomendada y riesgo de cada decisión.
+El artefacto es `produccion-industrial.md`: un esquema comparativo de producción artesanal e industrial con costos, tiradas y consecuencias para el lector.
 
 Lista de verificación:
 
-- Definición completa del objeto y plazo.
-- Comparables justificados.
-- Ajustes con evidencia o marcados como supuestos.
-- Tres escenarios con condiciones.
-- Tabla de tiradas y opción de reimpresión.
-- Recomendación, riesgo y revisión.
+- Dos cadenas con sus eslabones.
+- Tabla de costos con cifras declaradas como ficticias o con fuente.
+- Cálculo del punto de equilibrio y del costo por ejemplar vendido.
+- Consecuencias para lector, trabajo y conservación.
+- Fechas de innovaciones con fuente y lugar.
+- Uso de inteligencia artificial declarado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Una cifra sin supuestos |
-| Suficiente | Escenarios, tabla y recomendación |
-| Sólido | Además, restricciones de caja, plazos, ejemplares no vendibles y plan de revisión |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comparación | Opiniones | Cadenas y costos | Identifica cuellos de botella |
+| Cálculo | Sin supuestos | Correcto y declarado | Incluye ventas parciales y reimpresión |
+| Consecuencias | Todo bueno o malo | Varios afectados | Separa certezas, hipótesis y lugar |
 
 ## Límites
 
-Los modelos aquí son simples: no usan estadística avanzada ni descuentan el valor del dinero en el tiempo ni impuestos. Los costos de impresión y los plazos dependen de cada proveedor y cambian; pide cotizaciones con fecha. Las probabilidades son juicios, no mediciones. El tratamiento contable de las existencias depende de normas y de la ley aplicable.
+La clase no explica en detalle la mecánica de cada máquina ni la química del papel. No cubre la producción actual en offset y digital, que corresponde a Tipografía, diseño y producción física. El modelo de costos omite plazos de pago, devoluciones, intereses y gastos generales. La cronología es principalmente europea y estadounidense.
 
-Destruir ejemplares sobrantes tiene un costo ambiental y simbólico que conviene considerar al fijar la tirada. Si usas inteligencia artificial para proponer escenarios, no le entregues datos confidenciales sin autorización y comprueba los cálculos. Presenta las tablas con encabezados claros y no marques el resultado negativo solo con color.
+Sobre la inteligencia artificial: suele mezclar inventores y fechas de máquinas; verifica cada una y declara el uso. Sobre ética: la historia industrial incluye trabajo infantil y condiciones duras; nómbralo sin sensacionalismo. Sobre seguridad: no manipules maquinaria de imprenta sin formación. Sobre derechos y accesibilidad: cita la procedencia de imágenes de máquinas, cuyo uso depende de la institución y de la ley aplicable, y describe en texto tus gráficos.
 
-### ¿Cuántos escenarios hacen falta?
+### ¿El offset es del siglo diecinueve?
 
-Tres suelen bastar. Más pueden confundir sin mejorar la decisión.
+Desciende de la litografía, pero el offset sobre papel se desarrolló a comienzos del siglo veinte y se generalizó en el libro más tarde.
 
-### ¿Qué hago si el primer mes no se parece a nada?
+### ¿Cómo sé si un papel de hoy es permanente?
 
-Comprueba primero los datos: un pedido grande, una devolución temprana o una liquidación pendiente pueden distorsionarlo. Si el dato es firme, mira en qué escenario cae, actualiza los supuestos y decide con el plazo de reposición delante, sin abandonar la tabla.
-
-### ¿Puedo pronosticar un libro digital con este método?
-
-Sí para unidades y ingresos; la tirada desaparece como problema y la incertidumbre pasa al gasto de producción y promoción. Conviene comparar los escenarios con el punto de equilibrio de ese gasto.
-
-### ¿Y si la gerencia exige la tirada grande?
-
-Muestra la tabla y el dinero inmovilizado en el escenario bajo, y propón un umbral de reimpresión. La decisión final puede no ser tuya; tu trabajo es que se tome con los números a la vista.
+Pide a la imprenta la ficha técnica y pregunta por la norma de permanencia que declara cumplir. Verifica su vigencia; no lo deduzcas del color.
 
 ## Fuentes
 
-- Manuales de gestión de inventarios y de decisiones bajo incertidumbre: base del valor esperado y de la asimetría de costos (sugerida, no consultada en esta versión).
-- John B. Thompson, Merchants of Culture: riesgo de tirada y devoluciones en la edición comercial angloamericana (sugerida, no consultada en esta versión).
-- Cotizaciones de imprentas, con fecha: costos fijos y unitarios que deben verificarse (sugerida, no consultada en esta versión).
-- Rob J. Hyndman y George Athanasopoulos, Forecasting: Principles and Practice, para quien quiera métodos con series (sugerida, no consultada en esta versión).
+- Michael Twyman, *The British Library Guide to Printing*. Qué respalda: las técnicas de impresión y reproducción de imágenes (sugerida, no consultada en esta versión).
+- James Moran, *Printing Presses: History and Development from the Fifteenth Century to Modern Times*. Qué respalda: las prensas de hierro, de cilindro y rotativas (sugerida, no consultada en esta versión).
+- Richard D. Altick, *The English Common Reader*. Qué respalda: precios, público y venta en estaciones en Inglaterra (sugerida, no consultada en esta versión).
+- Dard Hunter, *Papermaking*. Qué respalda: la mecanización del papel y las nuevas fibras (sugerida, no consultada en esta versión).
+- Frédéric Barbier, *Historia del libro*. Qué respalda: la industrialización del libro y la transformación de los oficios (sugerida, no consultada en esta versión).
+- ISO 9706, norma sobre permanencia del papel para documentos. Qué respalda: la existencia de requisitos normalizados de permanencia (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se enlaza con Tipografía, diseño y producción física, con Cadena de suministro, distribución y ventas y con Estadística básica para decisiones editoriales.
+Los pliegos, papeles y acabados siguen en Tipografía, diseño y producción física. El transporte y los puntos de venta, en Cadena de suministro, distribución y ventas. La estructura de departamentos, en La editorial como empresa. La fragilidad del papel, en Bibliotecología, catalogación y preservación.
 
-La siguiente clase, Elasticidad de precios, pregunta qué pasa con la demanda cuando cambias el precio, un supuesto que hasta ahora dabas por fijo.
+El siguiente paso es Edición moderna: colecciones y bolsillo. Con capacidad de producir mucho y uniforme, el problema pasa a ser cómo hacer que un lector elija. La colección, con su criterio, su diseño y su nombre, fue una respuesta. Lleva tu cálculo: una serie también es una manera de repartir costos fijos entre varios títulos.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.10](../../42/10/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.12 →](../../42/12/README.md)**
+**[← Clase 42.10](../../42/10/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.12 →](../../42/12/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

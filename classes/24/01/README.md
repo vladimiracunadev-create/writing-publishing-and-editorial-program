@@ -1,403 +1,367 @@
 <div align="center">
 
-# 📗 Clase 24.01 — Elegir herramientas: criterios y flujo de trabajo
+# 📗 Clase 24.01 — Autopublicación: panorama y decisiones
 
-**Bloque 24 · Software y producción editorial · clase 1 de 29**
+**Bloque 24 · Autopublicación y plataformas online · clase 1 de 25**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 23.25 (otro bloque)](../../23/25/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.02 →](../../24/02/README.md)**
+**[← Clase 23.26 (otro bloque)](../../23/26/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.02 →](../../24/02/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
+**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
 
 ## Antes de empezar
 
-Esta es la primera clase del bloque Software y producción editorial. Vienes de Construcción integral de un libro, donde viste qué piezas tiene un libro y qué archivos necesita, y del bloque Oficio de escribir, donde trabajaste el proceso de escritura. También acabas de cerrar Autopublicación y plataformas online, así que sabes qué formatos piden los destinos. Ahora la pregunta es con qué programas produces todo eso.
+Con esta clase empieza el bloque Autopublicación y plataformas online. Traes del bloque Autor profesional y negocio tres cosas que vas a usar de inmediato: la lectura de contratos, la idea de que cada obra puede tomar una vía distinta y un plan con horas y dinero reales. Aquí entras en la vía propia y miras qué contiene.
 
-El caso conductor es inventado. Antonia Paredes va a escribir una novela de unas cien mil palabras. Trabaja en dos computadores, uno en casa y otro en el trabajo, y prevé enviar el manuscrito a una correctora. Tres personas le han recomendado tres programas distintos, cada una con entusiasmo. Antonia está a punto de comprar el que tiene mejores videos.
+El caso conductor es inventado. Héctor Ferrada ha terminado una novela. La envió a cinco editoriales hace ocho meses; dos contestaron que no y tres no contestaron. Ha decidido no esperar más. Quiere lanzarla en dos meses. Dice que solo necesita «subirla» y ya tiene una portada que le hizo un sobrino. Cuando le preguntas quién la ha corregido, qué precio pondrá, con qué ISBN, dónde se venderá y cuánto está dispuesto a perder, descubre que cada respuesta es una decisión que antes habría tomado otra persona.
 
-Vas a producir `matriz-herramientas.md`: una matriz de decisión con criterios ponderados y el flujo de trabajo elegido para un proyecto concreto.
-
-Antes de empezar el bloque prepara un texto de prueba de unas dos mil palabras con encabezados, una cita, una lista, una tabla, notas y una imagen. Lo usarás aquí y en las clases siguientes para comparar herramientas con el mismo material. Las versiones, precios y funciones de cualquier programa cambian; cuando algo dependa de ello, compruébalo en el sitio oficial y anota la fecha.
+Vas a producir un archivo llamado `matriz-vias-titulo.md`: una matriz de decisión que compara tres vías de publicación para un título propio, con criterios ponderados, costes, tareas, riesgos y una decisión con condiciones.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir un proyecto por su producto, sus destinos, sus colaboradores y sus restricciones antes de nombrar programas.
-2. Separar requisitos obligatorios de preferencias.
-3. Construir y leer una matriz de decisión ponderada, y reconocer sus trampas.
-4. Evaluar la dependencia de un proveedor y la salida de datos de una herramienta.
-5. Diseñar un flujo de trabajo con sus traspasos, formatos y puntos de control.
-6. Probar una candidata con un mismo texto de ensayo y registrar la decisión.
+1. Definir autopublicación y distinguirla de la edición tradicional y de los servicios pagados.
+2. Enumerar las funciones editoriales que asume quien publica por su cuenta y decidir cuáles hará, cuáles contratará y cuáles no hará.
+3. Estimar el capital y el tiempo que exige un título, separando cifras consultadas de supuestos.
+4. Calcular cuántas ventas harían falta para recuperar la inversión bajo un ingreso neto dado.
+5. Construir una matriz de decisión con criterios explícitos y ponderados, y probar su sensibilidad.
+6. Identificar las obligaciones legales y los riesgos que deben consultarse antes de publicar.
 
 ## Por qué importa
 
-Elegir herramientas parece un asunto menor hasta que cambias de idea a mitad de un proyecto. Migrar un manuscrito de doscientas páginas puede costar días de arreglar estilos, notas y caracteres. Una herramienta que no exporta lo que pide la imprenta obliga a rehacer la maqueta. Y un programa que guarda tu texto en un formato que solo él lee te ata a él.
+Publicar un archivo se ha vuelto sencillo. Publicar un libro sigue siendo un conjunto de oficios. La facilidad del primer acto hace creer que los demás no existen, y entonces aparecen las consecuencias: erratas que las reseñas señalan, una portada que no dice el género, un precio que no deja nada, un identificador que no permite cambiar de imprenta, un texto ajeno incluido sin permiso.
+
+Decidir bien no significa elegir siempre la autopublicación ni evitarla. Significa saber qué estás comprando con tu tiempo y tu dinero, y qué entregas cuando prefieres que lo haga otro.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Producto final | Fija formatos y calidad necesaria | Descarta herramientas que no llegan |
-| Colaboración | Impone formatos y modo de comentar | El más cómodo para ti puede no servir a otros |
-| Coste | Compra, suscripción, aprendizaje y mantenimiento | El precio de la etiqueta es solo una parte |
-| Curva de aprendizaje | Tiempo hasta trabajar con soltura | Puede comerse el plazo |
-| Dependencia | Dificultad de irse | Riesgo a largo plazo |
-| Salida de datos | Formatos abiertos o exportables | Protege tu trabajo |
+| Tres vías | Reparten decisión, coste, riesgo e ingreso de formas distintas | Evitan comparar solo porcentajes |
+| Funciones editoriales | El trabajo existe aunque no haya editorial | Define presupuesto y calendario |
+| Capital | Se gasta antes de vender | Determina cuánto puedes perder |
+| Tiempo | Gestionar compite con escribir | Cambia la viabilidad más que el dinero |
+| Distribución | Estar disponible no es ser visto ni comprado | Ajusta expectativas |
+| Obligaciones | Quien publica responde por lo publicado | Protege a terceros y a ti |
 
 ## La idea, paso a paso
 
-### Una herramienta es un medio
+### Qué significa publicar por cuenta propia
 
-Una **herramienta** editorial es cualquier programa o servicio que ayuda a escribir, revisar, componer, convertir, guardar o coordinar. Ninguna escribe el libro por ti, y ninguna arregla un texto que no funciona. Su valor está en quitar fricción de un trabajo que ya sabes qué es.
+**Autopublicar** es asumir el papel de editor de tu propia obra: decides cómo es el libro, financias su producción, eliges dónde y a qué precio se vende, y respondes por él. Puedes hacer las tareas tú o contratarlas. Lo que define la autopublicación no es trabajar en soledad, sino tener la dirección y el riesgo.
 
-La moda es un mal criterio porque responde a otro proyecto. Alguien que publica poesía ilustrada tiene necesidades distintas de quien escribe un manual técnico. Cuando una recomendación llega con entusiasmo, pregunta qué producto hacía quien la da, con quién colaboraba y qué problema resolvió.
+La definición descarta dos confusiones. Usar una plataforma no te convierte en cliente de una editorial: la plataforma imprime, vende o distribuye según sus condiciones, pero no edita ni apuesta por tu libro. Y contratar correctora y diseñador no te quita la condición de autor autopublicado.
 
-Tampoco es buen criterio «lo que ya uso», aunque tiene un peso legítimo: conocer un programa vale dinero. Lo que hay que evitar es que la costumbre decida sin mirar.
+Cuando Héctor acepte las condiciones de una tienda, estará otorgando a esa tienda una licencia para reproducir, mostrar y vender su obra. No le cede la titularidad, pero conviene leer el alcance, el plazo y las formas de terminarla, como aprendiste con los contratos.
 
-### Empieza por el producto
+### Las tres vías comparadas
 
-![Secuencia de cinco pasos para elegir herramientas partiendo del producto final y terminando en una prueba con el mismo texto](../../../assets/diagramas/clases/24-01-1.svg)
+En la **edición tradicional**, una editorial selecciona la obra, asume los costes de producción y distribución, y paga al autor regalías, a veces con anticipo. A cambio, recibe derechos por un plazo y decide gran parte del producto: título definitivo, cubierta, precio, fecha. Sus ventajas suelen estar en la edición profesional, el acceso a librerías y prensa y la ausencia de inversión propia. Sus costes son la selección, los plazos largos, la menor participación por ejemplar y la pérdida de control sobre lo cedido. Que una editorial te publique no garantiza promoción ni ventas.
 
-El flujo ordena las preguntas: primero el producto y sus destinos, después las personas, después los requisitos, y solo entonces las candidatas. La conclusión es que nombrar programas al principio invierte la lógica y convierte la elección en una defensa de una preferencia. Deja de valer cuando hay una restricción dura que ya decide, por ejemplo una editorial que solo acepta un formato y trabaja con un programa concreto: en ese caso los pasos se reducen, aunque conviene seguir preguntando qué pasa con tu copia.
+En la **edición híbrida o de servicios**, el autor paga una parte o la totalidad. Viste en la clase sobre autor híbrido que bajo ese nombre conviven sellos con selección y distribución real, proveedores honestos que venden tareas y empresas que halagan y cobran caro. Se evalúa por el contrato y por la evidencia, no por la etiqueta.
 
-Responde por escrito: ¿qué archivo final necesitas? ¿Un EPUB, un PDF para imprenta, un documento para una editorial, una web? ¿Qué tiene el libro: notas, tablas, fórmulas, imágenes, índice, bibliografía? ¿Cuántas ediciones y en cuántos idiomas? Un libro con ecuaciones y referencias cruzadas pide algo distinto de una novela corrida.
+En la **autopublicación**, decides todo y pagas todo. Recibes por cada venta lo que quede tras las comisiones y costes del canal, que suele ser una porción mayor del precio que una regalía tradicional. Esa comparación de porcentajes engaña si olvidas que de tu porción salen la edición, el diseño, la promoción y tus horas.
 
-Los destinos ponen reglas. Una plataforma puede aceptar ciertos formatos; una revista, una plantilla; una imprenta, un PDF con condiciones. Consulta la documentación del destino, porque cambia.
+![Comparación de tres vías de publicación según quién decide, quién adelanta los costes y quién asume el riesgo comercial](../../../assets/diagramas/clases/24-01-1.svg)
 
-### Personas y traspasos
+La figura deja ver que las tres vías se distinguen sobre todo por el reparto de decisiones y riesgo. De ahí que la pregunta útil no sea cuál paga más por ejemplar, sino qué riesgo puedes sostener y qué decisiones quieres conservar. La comparación simplifica: hay editoriales pequeñas que piden colaboración al autor, contratos tradicionales muy acotados y servicios que actúan casi como sello. El contrato manda sobre el dibujo.
 
-La segunda pregunta es quién toca el texto y cuándo. Cada vez que el trabajo pasa de una persona o un programa a otro hay un **traspaso**, y en los traspasos se pierde información: estilos que se convierten en formato suelto, notas que se rompen, comentarios que desaparecen.
+### Cuándo conviene y cuándo no
 
-Dibuja el recorrido: autora, lector de prueba, correctora, maquetador, imprenta. Para cada flecha, escribe qué formato viaja y quién devuelve qué. Si la correctora trabaja con control de cambios en un procesador de texto, tu herramienta debe poder intercambiar ese formato sin destruirlo, o tendrás que usar el suyo para esa etapa.
+Algunas situaciones favorecen la vía propia. Obras de nicho que interesan mucho a un grupo pequeño y que tú puedes alcanzar, como un manual sobre un oficio o una historia local. Obras de formato poco frecuente en catálogos. Obras con fecha, que perderían sentido en un calendario largo. Series de género para lectores que compran en tiendas digitales y piden continuidad. Obras descatalogadas cuyos derechos recuperaste. Libros que acompañan una actividad tuya, como talleres o conferencias.
 
-### Requisitos y preferencias
+Otras la desaconsejan o la complican. Libros que dependen de librerías, escuelas o premios que no admiten obras autopublicadas. Libros que exigen una producción cara, como álbumes ilustrados en tapa dura, sin capital ni público probado. Obras con riesgos legales altos, como investigaciones que nombran personas, donde el respaldo de un equipo editorial y jurídico pesa. Y situaciones en que no quieres, de verdad, administrar nada.
 
-Un **requisito** es algo sin lo cual el proyecto no puede entregarse. Una **preferencia** mejora la experiencia. «Exportar a DOCX para la correctora» es un requisito. «Tema oscuro» es una preferencia. Si mezclas ambas, una preferencia vistosa puede pesar más que un requisito silencioso.
+El motivo de Héctor, el cansancio de esperar, es comprensible y es mala base si es la única. La impaciencia no dice nada sobre el libro ni sobre sus lectores. Puede autopublicar, pero debe poder explicar por qué aparte de «no me contestan».
 
-Aplica los requisitos como filtros antes de puntuar: la candidata que no cumple uno queda fuera, por muy alta que sea su puntuación en lo demás. Esto evita la trampa de compensar una carencia grave con muchas comodidades.
+### Qué se conserva y qué se entrega
 
-### Los criterios
+Una razón frecuente para autopublicar es «conservar los derechos». Conviene precisarla. Cuando publicas por tu cuenta no cedes la titularidad de tu obra a una editorial, y puedes decidir sobre traducciones, adaptaciones o nuevas ediciones. Eso es valioso si alguien se interesa por ellas. Pero un derecho que conservas y nadie gestiona no produce nada: vender una traducción o una opción audiovisual es un trabajo que requiere contactos, contratos y tiempo.
 
-Los criterios habituales, que puedes adaptar, son estos.
+Además, tu libertad tiene bordes. Algunos programas de tiendas piden exclusividad temporal de la edición digital. Un proveedor puede ser titular del archivo de maqueta si no pactaste lo contrario, de modo que para mudarte tendrías que rehacerlo. Una cubierta comprada en un banco de diseños puede tener límites de tirada o de usos. Un identificador gratuito entregado por una plataforma puede no acompañarte fuera de ella.
 
-**Ajuste al producto**: hace bien lo que tu libro necesita. **Formatos de entrada y salida**: lee y escribe lo que se intercambia. **Colaboración**: comentarios, sugerencias, historial, permisos. **Coste total**: compra o suscripción, actualizaciones, complementos, equipo. **Curva de aprendizaje**: horas hasta trabajar sin atascarte. **Estabilidad y soporte**: quién la mantiene, documentación, comunidad. **Dependencia del proveedor**: qué ocurre si sube el precio o cierra. **Salida de datos**: puedes sacar tu contenido completo y legible. **Accesibilidad**: la usas con tu teclado, tu vista y tu lector de pantalla, y produce salidas accesibles. **Privacidad y seguridad**: dónde se guarda el texto y quién puede leerlo.
+Por eso, antes de decidir, escribe una tabla de activos: manuscrito, archivo maestro, cubierta editable, tipografías, imágenes, identificadores, cuenta de la tienda, lista de lectores. Para cada uno anota quién es titular, dónde está la copia y qué pasa si la relación termina. Si no puedes llenar una casilla, has encontrado una pregunta que hacer.
 
-Elige cinco a siete. Con quince criterios, los pesos se diluyen y la matriz deja de informar.
+Ejemplo. Héctor descubre que su sobrino hizo la portada con una imagen sacada de un buscador. No puede acreditar licencia alguna. No tiene un activo, sino un problema. Contraejemplo: una diseñadora entrega el archivo editable, la factura, el nombre de la imagen de archivo y el texto de su licencia. Héctor guarda todo en la misma carpeta.
 
-### Coste que no se ve
+### El calendario de un lanzamiento propio
 
-El **coste total** incluye lo que no está en la etiqueta: la suscripción multiplicada por los años que durará el proyecto, las horas de aprender, las de arreglar exportaciones, el programa extra para convertir, el dispositivo que hace falta y el dinero de salir si algún día cambias. Una herramienta gratuita puede costar más en horas; una de pago puede ahorrarlas. No hay regla: estímalo para tu caso.
+Sin editorial no hay quien marque fechas, y sin fechas todo se solapa. Trabaja hacia atrás desde el día de publicación. Antes de ese día tienes que haber aprobado la prueba impresa; antes de la prueba, los archivos finales; antes de los archivos, la maqueta, que necesita el texto corregido; y antes de la corrección, la edición. La cubierta corre en paralelo, pero no se cierra hasta conocer el número de páginas.
 
-Fíjate también en la forma de pago. Una licencia de una vez y una suscripción tienen riesgos distintos: la primera puede quedarse sin actualizaciones; la segunda deja de funcionar, o reduce funciones, si dejas de pagar. Comprueba qué ocurre con tus archivos en ese caso.
+Añade lo que depende de otros: la agenda de la correctora, la entrega de la diseñadora, el envío de la prueba, la revisión de la tienda, la respuesta de quien lea el libro antes para comentarlo. Ninguno de esos tiempos lo fijas tú. Pregunta a cada persona su plazo y agrega holgura.
 
-### Dependencia y salida de datos
+Para Héctor, dos meses no alcanzan: solo la corrección que contrató tiene una espera de varias semanas en la agenda de la profesional, según le dice. Mueve el lanzamiento a cinco meses y usa la espera para lo que sí puede hacer: escribir la descripción, preparar a sus lectores y revisar permisos.
 
-La **dependencia del proveedor**, a veces llamada en inglés *lock-in*, es lo difícil que resulta irte. Depende de tres cosas: el formato en que se guarda tu contenido, lo completa que es la exportación y lo que la herramienta hace que otras no.
+El contraejemplo es anunciar la fecha primero y ajustar el trabajo después. La fecha pública se convierte en una presión que recorta justamente las etapas finales, las que evitan errores visibles.
 
-La prueba de salida es sencilla: con tu texto de ensayo, exporta a un formato abierto o ampliamente usado y abre el resultado en otro programa. ¿Están los encabezados, las notas, la tabla, la imagen, los comentarios? Lo que falte es el precio de irte. Haz la prueba antes de invertir doscientas páginas.
+### Primeros lectores y señales antes de publicar
 
-Los formatos de texto plano, como Markdown, son legibles casi en cualquier parte, a costa de dejar fuera parte de la presentación. Los formatos abiertos de oficina, como ODT, están especificados públicamente. Los formatos propios de un programa pueden ser excelentes para trabajar y malos como archivo de conservación. Por eso muchas personas guardan, además, una copia en un formato neutro.
+Antes de invertir en la producción completa puedes buscar evidencia sobre el interés. Comparte el primer capítulo con personas del público al que apuntas y que no te deban cariño. Pregunta qué esperan que pase después, qué género creen que es y si seguirían leyendo. Muestra dos cubiertas en tamaño miniatura y pregunta de qué trata cada libro. Si dicen romance y es un policial, la cubierta falla aunque les guste.
 
-### La curva de aprendizaje
+Estas pruebas son pequeñas y no predicen ventas. Sirven para corregir malentendidos baratos antes de que sean caros. Registra quién respondió y qué relación tiene contigo, para no confundir el entusiasmo de tu familia con una respuesta del mercado.
 
-Todo programa tiene un primer periodo en que vas más lento. La pregunta no es si la curva es alta o baja, sino si cabe en tu plazo y si lo aprendido te servirá en otros libros. Aprender un sistema de composición exigente para un único folleto es mala inversión; para una serie de manuales con fórmulas puede ser excelente.
+También puedes fijar de antemano qué contarás como éxito. Recuperar la inversión es un criterio; otro puede ser llegar a cierto número de lectores, tener el libro para tus talleres o aprender el proceso para el siguiente. Escríbelo antes, porque después es fácil declarar éxito o fracaso según el ánimo del día.
 
-Haz una prueba de tiempo: dedica un rato fijo a cada candidata con la misma tarea, por ejemplo dar formato a tu texto de ensayo y exportarlo. Anota dónde te atascaste. La facilidad de los primeros minutos engaña: algunas herramientas son sencillas al inicio y rígidas después.
+### Qué asumes: la cadena completa
 
-### La matriz ponderada
+**Edición.** Un texto pasa por varias lecturas distintas: la que mira la estructura, la que mira el estilo y la que caza errores. No las hace la misma mirada en la misma tarde. Como mínimo, alguien que no seas tú debe leer el libro antes de publicarlo. Si el presupuesto no alcanza para todo, decide qué riesgo asumes y dilo en tu plan.
 
-Una **matriz de decisión ponderada** asigna a cada criterio un peso que expresa su importancia y a cada candidata una nota en ese criterio. El total es la suma de peso por nota. Sirve para hacer explícito lo que valoras y para discutirlo.
+**Diseño.** El interior debe leerse sin esfuerzo en cada formato. La cubierta comunica género y promesa en el tamaño de una miniatura. Que sea «bonita» para tu familia no la hace legible para un desconocido que pasa una lista de resultados.
 
-Ejemplo inventado, con pesos que suman 100 y notas de 1 a 5:
+**Identificación y registro.** El ISBN identifica cada edición y formato; según el país puede haber además depósito legal y registro de propiedad intelectual, con efectos distintos. Lo verás en la clase sobre identificadores.
 
-| Criterio | Peso | Candidata A | Candidata B |
-| --- | --- | --- | --- |
-| Ajuste al producto | 30 | 4 | 3 |
-| Colaboración | 25 | 5 | 3 |
-| Salida de datos | 20 | 3 | 5 |
-| Curva de aprendizaje | 15 | 4 | 2 |
-| Coste total | 10 | 3 | 4 |
-| Total ponderado | 100 | 395 | 335 |
+**Precio y canales.** Calculas costes, eliges tiendas y territorios, y decides si das exclusividad.
 
-La cuenta de A: 30 por 4 son 120, 25 por 5 son 125, 20 por 3 son 60, 15 por 4 son 60 y 10 por 3 son 30; suma 395. Haz tus cuentas a la vista para que cualquiera las revise.
+**Publicación y comprobación.** Cargas archivos, rellenas datos, revisas vistas previas y pides una prueba impresa.
 
-La matriz tiene trampas. Puedes ajustar los pesos hasta que gane tu favorita. Las notas pueden ser impresiones disfrazadas de medidas. Y diferencias pequeñas en el total no significan nada. Para defenderte: fija los pesos antes de puntuar, escribe la evidencia de cada nota y prueba qué pasa si cambias el peso más discutible. Si el ganador cambia con un ajuste razonable, la decisión está ajustada, y dilo.
+**Difusión.** Nadie hará que se conozca si tú no lo organizas. Disponible en una tienda no significa visible.
 
-### Dificultad de reversa
+**Mantenimiento.** Corriges erratas, actualizas la ficha, miras informes, declaras ingresos, respondes a lectores y, algún día, retiras o reeditas.
 
-![Cuatro cuadrantes que cruzan importancia para el proyecto con facilidad de sustituir la herramienta](../../../assets/diagramas/clases/24-01-3.svg)
+![Siete etapas de trabajo que recaen en quien autopublica, desde la edición del texto hasta la gestión posterior a la venta](../../../assets/diagramas/clases/24-01-2.svg)
 
-La matriz cruza dos cosas que la puntuación no muestra: cuánto importa la función y cuánto cuesta cambiar de herramienta. La conclusión es que el esfuerzo de evaluar debe concentrarse donde la elección es importante y difícil de deshacer, como el formato en que escribes un libro largo. Deja de valer si se usa para justificar no probar nada en lo secundario: un programa secundario puede guardar datos personales y entonces la privacidad sube su importancia.
+La cadena muestra que «subir el libro» es el quinto paso de siete. Sirve para presupuestar en tiempo y dinero: cada etapa necesita responsable y fecha. No es estrictamente lineal; la difusión conviene prepararla mucho antes, y una prueba física puede devolverte al diseño.
 
-### El flujo de trabajo
+### Hacer, contratar u omitir
 
-Un **flujo de trabajo** es la secuencia de etapas con sus herramientas, formatos, responsables y controles. No es la lista de programas. Un flujo dice: en borrador escribo en tal programa; congelo la versión y exporto a tal formato; la correctora devuelve con cambios; incorporo; paso a maquetación; verifico; guardo copia.
+Para cada función hay tres opciones. **Hacer** cuesta horas y aprendizaje. **Contratar** cuesta dinero y requiere saber pedir y revisar. **Omitir** tiene un coste que no se ve en el presupuesto y sí en el libro.
 
-Cada etapa tiene una **entrada**, una **salida** y un **criterio de paso**. El criterio puede ser «todos los encabezados con estilo» o «cero comentarios sin resolver». Sin criterios, las etapas se mezclan y siempre estás corrigiendo mientras maquetas.
+Cuando contrates, pide muestra de trabajo, un presupuesto escrito que diga qué incluye, cuántas rondas, en qué plazo y qué derechos obtienes sobre el resultado. Para corrección, una página de prueba con tu texto enseña mucho. Para cubierta, entrega el género, tres libros comparables, el formato y el número estimado de páginas, y pregunta por la licencia de imágenes y tipografías.
 
-Decide también dónde vive la **versión principal**: en cada momento solo un archivo o repositorio es la verdad. Si tú y la correctora editáis copias a la vez, habrá que fusionar a mano.
+Ejemplo. Héctor decide contratar corrección y cubierta, hacer él la maqueta del ebook y pagar una maqueta impresa. Contraejemplo: gastar casi todo en anuncios y dejar el texto sin corregir. La promoción amplifica lo que hay, también las erratas.
 
-### Comparar dos flujos
+### El capital
 
-![Comparación entre un flujo con un solo programa para todo y un flujo con texto estructurado y maquetación separada](../../../assets/diagramas/clases/24-01-2.svg)
+Antes de vender un ejemplar habrás gastado en edición, corrección, diseño, identificadores, pruebas y quizá difusión. No hay cifras generales que te sirvan: pide presupuestos en tu país y anótalos con fecha.
 
-La figura compara dos familias. En la primera, un mismo programa escribe, organiza y exporta: hay menos traspasos, pero quedas sujeto a lo que ese programa permite en cada etapa. En la segunda, escribes en texto estructurado y compones en otra herramienta: ganas portabilidad y control, y pagas con disciplina. La comparación deja de valer si se lee como una jerarquía; un flujo simple que la autora domina suele rendir más que uno sofisticado que abandona a la mitad.
+El cálculo que importa es el **punto de equilibrio**: cuántos ejemplares necesitas vender para recuperar lo invertido. Divide los costes fijos por el ingreso neto por ejemplar. Con cifras inventadas: si inviertes 1.200 unidades y cada ebook te deja 3, necesitas 400 ventas. Si cada impreso te deja 4, necesitas 300 impresos o una mezcla.
 
-### Herramientas combinadas
+Luego pregunta de dónde saldrían esas ventas. Si tu boletín tiene ochenta personas, 400 ventas exigen lectores que hoy no conoces. No es imposible; no debes darlo por supuesto. Decide una **pérdida máxima aceptable**: la cifra que puedes no recuperar sin dañar tu vida. Si el presupuesto la supera, reduce el alcance.
 
-Rara vez una sola herramienta lo hace todo bien. Se combina un lugar de escritura, un canal de revisión, una herramienta de maquetación, una de imagen y algo para guardar versiones. La combinación tiene sentido si cada paso está definido. Lo que no tiene sentido es acumular programas que hacen lo mismo y dejan copias dispersas.
+Cuenta también tus horas. No siempre tendrás que cobrarlas, pero sí saber cuántas son: una maqueta aprendida desde cero, varias correcciones de archivos y la atención a la ficha pueden sumar semanas.
 
-### Accesibilidad y privacidad
+![Matriz de cuatro cuadrantes que cruza el tiempo y el dinero disponibles para orientar qué forma de publicar es viable](../../../assets/diagramas/clases/24-01-3.svg)
 
-Pregunta si puedes usar el programa con teclado, si respeta el tamaño de letra del sistema y si las salidas pueden ser accesibles: con encabezados reales, texto alternativo y orden de lectura. Sobre privacidad, averigua si el texto se guarda en servidores ajenos, si se usa para entrenar modelos y qué dicen las condiciones. Para material sensible, como entrevistas o datos de terceros, esto puede ser un requisito y no una preferencia.
+El cuadro cruza los dos recursos que más condicionan. Muestra que la falta de dinero se puede compensar con aprendizaje y alcance reducido, y la falta de tiempo con contratación o con una editorial, pero que la falta de ambos pide paciencia o un proyecto menor. Los cuadrantes no miden otra cosa decisiva, que es si hay lectores para el libro, y tampoco son estados fijos.
 
-### El texto de prueba como instrumento
+### Distribución: estar disponible no es estar
 
-Comparar herramientas con textos distintos no compara nada. El **texto de prueba** es un documento pequeño, siempre igual, que contiene a propósito las cosas que suelen romperse. Constrúyelo una vez y consérvalo intacto, trabajando siempre sobre copias.
+Una plataforma puede hacer que tu libro se pueda comprar en muchos países el mismo día. Eso es disponibilidad. Para que alguien lo compre tiene que saber que existe, encontrarlo, creer que le interesa y confiar en el producto.
 
-Conviene que incluya tres niveles de encabezado; un párrafo con cursivas y negritas; diálogos con raya; comillas angulares e inglesas; eñes, tildes y signos de apertura; una nota al pie; una cita larga; una lista numerada con un subnivel; una tabla con encabezados; una imagen con su texto alternativo; una referencia interna del tipo «véase el apartado dos»; y un salto de página intencionado. Si tu libro tiene fórmulas, versos sangrados, columnas o dos idiomas, añádelos.
+En librerías físicas la distancia es mayor. Que un libro figure en el catálogo de un distribuidor permite pedirlo, no lo pone en una mesa. Las librerías miran el descuento, la posibilidad de devolver ejemplares, la calidad y la demanda. La impresión bajo demanda a veces ofrece condiciones que a una librería no le convienen. Si las librerías son esenciales para tu libro, averígualo preguntando a dos o tres, antes de decidir la vía.
 
-Antes de probar, anota qué esperas de cada elemento. «La nota se numera sola y sigue siendo nota al exportar» es una expectativa. Así la prueba tiene un resultado claro: cumple, cumple con arreglos o no cumple. Cuenta también los arreglos, porque diez minutos de corrección en dos mil palabras pueden ser muchas horas en cien mil.
+### Obligaciones legales
 
-### La prueba de ida y vuelta
+Quien publica responde por lo que publica. Antes de salir revisa, al menos, estos frentes. **Derechos de terceros**: citas extensas, letras de canciones, poemas, fotografías, mapas, tipografías. **Personas**: difamación, intimidad e imagen, sobre todo en memorias y en ficción reconocible. **Marcas** y títulos que induzcan a confusión. **Impuestos**: los ingresos se declaran según tu país, y las plataformas extranjeras pueden aplicar retenciones. **Depósito legal** e identificadores según tu jurisdicción. **Consumo y datos** si vendes desde tu sitio. **Contratos previos** que limiten lo que puedes publicar.
 
-Muchos proyectos no solo exportan: el archivo va y vuelve. La **prueba de ida y vuelta** consiste en exportar desde tu herramienta, abrir en la del colaborador, hacer un cambio y un comentario allí, guardar y traer de regreso. Es distinta de la prueba de salida y revela otros fallos: comentarios que pierden su ancla, estilos duplicados con nombres parecidos, imágenes recomprimidas o numeraciones reiniciadas.
+Todo depende de la ley aplicable; esto no es asesoría legal. Si un riesgo es serio, la consulta profesional entra en el presupuesto.
 
-Hazla con la persona real si es posible, o al menos con el programa y la versión que ella use. Si no puede haber ida y vuelta limpia, no es necesariamente un descarte: puedes decidir que a partir de cierta etapa el trabajo vive en el programa del colaborador y no regresa. Lo que no conviene es descubrirlo con el manuscrito completo y una fecha encima.
+### Inteligencia artificial en la cadena
 
-### Preguntas a la documentación
+Puedes encontrar herramientas que proponen portadas, traducen, narran o corrigen. Cada uso plantea preguntas: si la plataforma exige declararlo, qué derechos tienes sobre el resultado, si reproduce obras ajenas, qué errores introduce y qué pensará tu lector. La herramienta no asume la responsabilidad; tú sí. Registra los usos con la declaración correspondiente y revisa cada salida como revisarías a un colaborador desconocido.
 
-Antes de probar, lee la ayuda oficial de cada candidata con preguntas concretas en la mano. ¿En qué formato guarda el proyecto? ¿Qué formatos importa y exporta, y con qué limitaciones declaradas? ¿Funciona sin conexión? ¿Qué pasa con mis archivos si cancelo o si la licencia caduca? ¿Cómo se restaura una versión anterior? ¿Cuántas personas pueden trabajar a la vez y con qué permisos?
+### Una matriz de decisión que no engañe
 
-Anota la respuesta, la dirección de la página, la versión y la fecha. Si la documentación no responde, escribe «no encontrado». Los videos y foros sirven para orientarse, pero una opinión de hace varios años puede describir un programa que ya cambió. Distingue siempre lo que comprobaste de lo que te contaron.
+Una **matriz de decisión** ordena opciones según criterios. Para que sirva, define los criterios antes de puntuar, asigna a cada uno un peso según tu situación, puntúa cada vía de 1 a 5 con una razón escrita y multiplica.
 
-### Cuando la elección es compartida
+Criterios posibles: control creativo, inversión propia, riesgo de perder dinero, tiempo de gestión, plazo hasta publicar, acceso al público objetivo, calidad editorial esperable, derechos que conservas y posibilidad de salida.
 
-Si trabajas con otras personas, la herramienta también es un acuerdo. Una mejor para ti que obliga a tu correctora a aprender algo nuevo le traslada a ella un coste que quizá no esté en tu presupuesto. Pregunta antes: qué usa, qué no está dispuesta a cambiar y qué necesita ver. Puntúa la colaboración con su respuesta y no con tu suposición.
+Después prueba la **sensibilidad**: cambia el peso de un criterio y mira si gana otra vía. Si un cambio pequeño invierte el resultado, la matriz no decide por ti; te muestra que la elección depende de cuánto valoras esa cosa. Eso ya es útil. Y añade criterios de veto: si una vía exige más dinero del que puedes perder, queda fuera aunque puntúe alto.
 
-Acuerden además reglas mínimas, que importan tanto como el programa: cómo se nombran los archivos, cómo se marca un cambio propuesto, quién acepta cambios, dónde se comenta y cuándo se considera cerrada una ronda. Una herramienta excelente sin reglas produce el mismo desorden que una mediocre.
+Distingue además la disponibilidad de la opción. No puedes «elegir» la edición tradicional; puedes elegir intentarlo durante un tiempo. Escríbelo así, con un plazo.
 
-### Cambiar de herramienta a mitad de camino
+### Trabajar con proveedores sin perder el control
 
-A veces hay que migrar: un programa deja de abrir, cambia sus condiciones o llega un colaborador con otra exigencia. Hazlo como un pequeño proyecto. Guarda una copia completa e intacta del estado actual. Migra primero un capítulo representativo y compara. Haz una lista de lo que se pierde y cómo se repondrá. Elige un momento entre etapas, no en plena corrección. Y compara al final el recuento de palabras, de notas y de imágenes entre origen y destino, que es una forma sencilla de detectar pérdidas silenciosas.
+Contratar no te quita la dirección del libro, pero la dirección hay que ejercerla. Antes de empezar, acuerda por escrito el alcance, el plazo, el precio, las rondas de cambios, la forma de pago y los derechos sobre el resultado. Entrega un encargo claro y reúne tus observaciones en una sola tanda por ronda, con la página y el motivo.
 
-Si la migración falla, vuelve a la copia intacta sin vergüenza. Haberla guardado es lo que te permite decidir con calma.
+Compara dos mensajes inventados a una diseñadora. «No me convence, dale una vuelta» no dice qué falla. «En miniatura no se lee el título y la imagen sugiere una novela romántica; el libro es un policial rural, te envío tres referencias» permite trabajar. Juzga contra el objetivo del libro y no solo contra tu gusto, y escucha cuando un profesional te explica por qué una idea tuya no funcionará.
 
-### Licencias y origen del programa
+Planifica también el desacuerdo: qué ocurre si el trabajo no cumple, cómo se termina el encargo y qué se paga por lo hecho. Ponerlo al principio es más fácil que discutirlo cuando ya hay molestia. La validez de las cláusulas depende de la ley aplicable.
 
-Antes de instalar, comprueba qué te permite la licencia. No es lo mismo un programa gratuito, uno de código abierto y uno de prueba. **Gratuito** significa que no pagas, pero puede tener límites de uso, funciones reservadas o condiciones sobre tus datos. **Código abierto** significa que su licencia permite estudiar, modificar y redistribuir el código bajo ciertas condiciones; no implica soporte ni calidad. Una **versión de prueba** caduca o añade marcas al resultado. Lee si la licencia permite uso comercial, porque vas a vender un libro, y si cubre los equipos en que trabajas.
+### Después de decidir: la primera semana
 
-Las tipografías, plantillas y complementos que vienen con un programa o que descargas aparte tienen sus propias licencias. Que una plantilla esté disponible no significa que puedas incrustar sus fuentes en un EPUB. Anota en tu registro qué recurso usas y con qué permiso.
+Una decisión sin primera acción se queda en el cuaderno. Si elegiste intentar la vía editorial, la primera semana reúne la lista de destinatarios, lee sus condiciones de envío y anota la fecha en que revisarás el resultado. Si elegiste autopublicar, pide dos presupuestos de corrección, abre la carpeta de permisos y bloquea en tu calendario las horas que contaste.
 
-Descarga siempre desde el sitio oficial o desde la tienda de tu sistema. Las copias no autorizadas de programas de pago son una infracción y, además, una vía frecuente para instalar software malicioso en el mismo equipo donde guardas tu manuscrito.
-
-### Sesgos que distorsionan la elección
-
-Conocer algunos tropiezos del juicio ayuda a no caer en ellos. El **coste hundido**: sigues con un programa porque ya pagaste o ya aprendiste, aunque no sirva para este libro. Lo gastado no vuelve con ninguna de las dos opciones; compara solo lo que falta por pagar y por hacer. La **novedad**: lo recién lanzado parece mejor porque todavía no conoces sus límites. La **autoridad prestada**: un autor admirado usa algo, y su éxito se atribuye a la herramienta. La **ilusión de la configuración**: pasar horas ajustando temas, plantillas y atajos produce sensación de avance sin una sola página nueva.
-
-Un antídoto práctico es fijar un plazo para decidir y otro para no volver a mirar. Por ejemplo, una semana de pruebas y después nada de comparar hasta terminar el borrador, salvo que algo falle de verdad. Define «fallar de verdad» antes: perder texto, no poder entregar un formato exigido, no poder colaborar. Que aparezca una función atractiva en otro programa no está en la lista.
-
-También ayuda escribir, junto a tu elección, lo que aceptas perder con ella. Toda herramienta deja algo fuera. Si lo nombras al principio, cuando lo eches de menos sabrás que fue un intercambio consciente y no una sorpresa.
-
-### Revisar la decisión
-
-Ninguna elección es para siempre. Anota qué haría que la revisaras: un cambio de precio, una función que deja de existir, un colaborador nuevo, un destino nuevo. Revisa entre proyectos, no a mitad de uno salvo que algo bloquee.
-
-### Un registro de decisiones breve
-
-Cada elección queda en una nota de pocas líneas: fecha, qué se decidió, para qué proyecto, qué alternativas se descartaron y por qué, qué evidencia hubo y qué obligaría a revisar. No es burocracia. Dentro de un año no recordarás por qué descartaste una opción, y sin esa nota volverás a probarla desde cero o cambiarás por un motivo que ya habías evaluado. Guarda el registro junto al manuscrito y sus copias, en texto plano, para poder leerlo sin ningún programa en particular.
+En ambos casos, escribe en tres líneas por qué decidiste así y qué te haría cambiar. Cuando llegue el cansancio, una reseña dura o la comparación con alguien que publicó antes, esas líneas te devolverán a las razones. Y si las razones ya no valen, podrás cambiar de vía con la misma calma con que la elegiste, sin contar como pérdida lo que aprendiste preparando el libro.
 
 ## Ejemplo guiado
 
-Volvemos a Antonia. Cifras y preferencias son inventadas.
+### Caso 1: la novela de Héctor
 
-### Paso 1: describir el proyecto
+Todo es ficticio, con unidades inventadas.
 
-Novela, unas cien mil palabras, capítulos con escenas; destino: correctora con control de cambios, después EPUB y PDF. Dos computadores, sin que el texto pueda perderse. Plazo: un año, seis horas por semana.
+**Paso 1, datos.** Novela de misterio de extensión media, sin ilustraciones. Público: lectores de policial que compran ebook e impreso. Comunidad propia: 90 suscriptores. Ahorro que puede perder: 800. Horas: seis semanales.
 
-### Paso 2: requisitos
+**Paso 2, presupuesto de autopublicación.** Lectura externa 150, corrección 350, cubierta 200, pruebas y envíos 60, difusión 100. Total 860. Supera su pérdida máxima.
 
-Intercambio de DOCX con la correctora conservando cambios; acceso desde los dos equipos; copia recuperable; exportación completa del texto. Preferencias: reorganizar escenas fácilmente, modo sin distracciones.
+**Paso 3, ajustar.** Sustituye la lectura externa pagada por dos lectores de confianza con una guía de preguntas, y reduce difusión a 50. Total 660, con 140 de margen. No recorta corrección.
 
-### Paso 3: candidatas
+**Paso 4, equilibrio.** Con un ingreso neto supuesto de 2,5 por ebook y 3,5 por impreso, y tres ebooks por cada impreso, el ingreso medio es de 2,75. Necesita 240 ejemplares. Con 90 suscriptores, aunque compraran uno de cada tres, serían 30.
 
-A: un procesador de texto en línea. B: un programa de proyectos largos para escritorio. C: texto plano con maquetación aparte. C queda fuera: Antonia no está dispuesta a aprender conversión en este plazo, y lo escribe como motivo, no como defecto de la herramienta.
+**Paso 5, matriz.** Pesos: riesgo económico 5, acceso a público 4, plazo 3, control 2, calidad esperable 5.
 
-### Paso 4: prueba con el mismo texto
+| Criterio | Peso | Tradicional | Servicios pagados | Autopublicación |
+| --- | --- | --- | --- | --- |
+| Riesgo económico | 5 | 5 | 1 | 3 |
+| Acceso a público | 4 | 4 | 2 | 2 |
+| Plazo | 3 | 1 | 4 | 4 |
+| Control | 2 | 2 | 3 | 5 |
+| Calidad esperable | 5 | 4 | 3 | 3 |
 
-Carga las dos mil palabras de ensayo en A y B, les aplica encabezados, inserta la nota y exporta a DOCX. En A todo llega; en B llega, pero la numeración de una lista cambia al abrirse en el procesador. Lo anota como hallazgo, con la versión de cada programa y la fecha.
+Las sumas son 68 para tradicional, 46 para servicios y 60 para autopublicación.
 
-### Paso 5: antes y después
+**Paso 6, leer el resultado.** La vía tradicional gana, pero no está disponible solo por desearlo. Héctor define: enviará a seis editoriales nuevas, especializadas en policial, durante seis meses. En paralelo corrige el manuscrito. Si no hay interés, autopublica con el presupuesto ajustado y fija como éxito recuperar al menos la mitad en un año.
 
-Antes, su decisión era: «Compro B porque lo recomiendan para novelas». Después: «Escribo y organizo en B en el borrador; al cerrar el manuscrito exporto a DOCX y desde ahí la versión principal es el documento compartido con la correctora. No vuelvo a B con los cambios. Motivo: reorganizar escenas pesa mucho en el borrador y colaboración pesa mucho en la revisión».
+**Paso 7, sensibilidad.** Si sube el peso del plazo a 5 y baja el del riesgo a 3, tradicional queda en 60 y autopublicación en 62. La decisión depende de cuánto le importa publicar pronto. Héctor reconoce que le importa, pero no al punto de perder lo que no puede.
 
-### Paso 6: criterios de paso y copia
+**Antes y después.** Antes: «la subo en dos meses con la portada de mi sobrino». Después: una fecha de revisión, un tope de gasto, una corrección contratada, una cubierta encargada con referencias y una condición clara para cada camino.
 
-De borrador a revisión: todos los capítulos con título de estilo y sin notas «pendiente». Copia: exportación semanal a texto y a DOCX en una segunda ubicación. Condición de revisión: si la exportación de B pierde contenido, o si la correctora cambia de sistema.
+### Caso 2: el manual de Mónica
 
-Fíjate en que Antonia no eligió «la mejor herramienta», sino dos herramientas con una frontera clara entre ellas.
+Mónica Salvatierra, inventada, escribe un manual de encuadernación artesanal y da talleres a unas doscientas personas al año. Su público está identificado, el contenido se actualiza y necesita fotografías. La misma matriz favorece la autopublicación: tiene canal propio, control sobre las actualizaciones y ventas directas previsibles en sus talleres. Aun así, anota dos límites: las fotografías con manos de alumnos necesitan autorización, y la impresión en color encarece cada ejemplar, por lo que probará primero un interior en blanco y negro con las láminas clave en un anexo descargable.
 
-### Segundo caso: un manual con fotografías
+### Caso 3: el libro que no convenía autopublicar todavía
 
-Tomás Benítez, inventado, prepara un manual de reparación de bicicletas con ciento veinte fotografías y pasos numerados. Colabora con una fotógrafa y quiere vender un PDF e imprimir bajo demanda. Su primera idea es usar el mismo procesador de texto con el que escribe correos.
+Bárbara Salvatierra, inventada, escribió una investigación sobre el cierre de una fábrica en su comuna. Entrevistó a antiguos trabajadores, cita documentos internos y atribuye decisiones a personas con nombre. Quiere publicarla antes del aniversario, que es en tres meses.
 
-Al describir el producto aparecen requisitos que una novela no tenía: imágenes que deben quedar junto a su paso, numeración que no se descuadre al insertar uno nuevo, pies de foto, control del tamaño final de cada imagen y un PDF apto para imprenta. La colaboración es ligera: la fotógrafa solo entrega archivos con un nombre acordado.
+Su matriz inicial favorece la autopublicación por plazo y control. Al listar obligaciones aparece lo que la matriz no ponderaba: afirmaciones sobre personas vivas que podrían disputarse, documentos cuya difusión puede estar restringida y entrevistas sin autorización escrita. Añade un criterio de veto: no publicar por ninguna vía sin revisión de esos puntos.
 
-Compara dos flujos. En uno, todo se compone en el procesador. En otro, redacta en el procesador y compone en un programa de maquetación cuando el texto está cerrado. La prueba se hace con un capítulo real de ocho fotos, no con el texto genérico. En el primero, al insertar un paso, tres imágenes saltan de página y debe recolocarlas. En el segundo, el control es mayor, pero necesita aprender a enlazar imágenes y a definir estilos de párrafo.
+Consigue las autorizaciones que puede, verifica cada afirmación con una segunda fuente y separa lo documentado de lo que un entrevistado cree recordar. Pide una consulta profesional y la incorpora al presupuesto, que sube. El aniversario pasa a ser la fecha de un adelanto, un texto breve sobre los testimonios autorizados, y el libro queda para más tarde. También decide escribir a una editorial universitaria, que podría aportar revisión y respaldo.
 
-Tomás decide según su horizonte. Si fuera un único folleto, se quedaría con el procesador y aceptaría los arreglos. Como planea tres manuales más, invierte en la maquetación y lo escribe así en la matriz, con el peso del criterio «reutilización». La misma evidencia habría justificado otra elección con otro plan, y eso no es una contradicción: la decisión depende del proyecto.
+La lección no es que la autopublicación sea inadecuada para investigar. Es que la responsabilidad que en otra vía se comparte aquí es tuya entera, y el calendario no la reduce.
 
 ## Práctica
 
-**Taller: matriz y flujo.** Tiempo orientativo: dos horas y media. Materiales: el texto de prueba de dos mil palabras, dos o tres herramientas que puedas instalar o usar en línea de forma legal, y una hoja de cálculo.
+### Taller: tres vías para tu título
 
-1. (20 minutos) Describe producto, destinos, personas, plazo y restricciones en `proyecto.md`.
-2. (15 minutos) Separa requisitos de preferencias.
-3. (10 minutos) Elige de cinco a siete criterios y asigna pesos antes de probar.
-4. (60 minutos) Haz la misma tarea en cada candidata: formato, nota, tabla, imagen y exportación. Anota versión, fecha y atascos.
-5. (20 minutos) Completa la matriz con la evidencia de cada nota y prueba un cambio de peso.
-6. (25 minutos) Dibuja el flujo con entradas, salidas, criterios de paso, versión principal y copias en `flujo.md`.
+**Materiales.** Un manuscrito propio o un proyecto inventado, hoja de cálculo, tres libros comparables, acceso a tarifas de dos proveedores, condiciones públicas de una plataforma y de una convocatoria o política de envío de una editorial.
 
-Comprueba licencia y precio en el sitio oficial antes de instalar y descarga solo desde fuentes oficiales.
+**Tiempo.** Tres horas.
+
+1. **Ficha del título (20 min).** Género, extensión, formato, público, estado y derechos comprometidos.
+2. **Tres comparables (20 min).** Quién publica, en qué formatos, a qué precio visible y con qué fecha de consulta.
+3. **Funciones (30 min).** Para cada una: hacer, contratar u omitir, con horas y coste.
+4. **Presupuesto y equilibrio (30 min).** Marca dato, consulta o supuesto. Fija pérdida máxima.
+5. **Matriz (40 min).** Criterios, pesos, puntuaciones con razón y vetos.
+6. **Sensibilidad (15 min).** Cambia dos pesos y anota qué ocurre.
+7. **Riesgos legales (15 min).** Lista de preguntas pendientes y a quién se las harás.
+8. **Decisión (10 min).** Vía, plazo, condición de cambio y primera acción.
+
+**Entregables.** `matriz-vias-titulo.md` y `presupuesto-titulo.csv`.
 
 ## Ejercicios
 
-### 1. Requisito o preferencia
+### 1. Nombrar la vía
 
-Clasifica seis características para un poemario con ilustraciones.
+Describe cuatro situaciones inventadas y clasifica cada una: editorial que paga anticipo, empresa que cobra un paquete, autora que contrata diseño y publica en tienda, sello que comparte costes con contrato.
 
-**Criterio de aceptación:** cada requisito se justifica con el producto o un colaborador. **Pista:** pregunta qué pasa si falta.
+**Criterio de aceptación:** cada clasificación nombra quién decide, quién paga y quién responde. **Pista:** la presencia de pagos a terceros no convierte en híbrida a una autopublicación.
 
-### 2. Arregla la matriz
+### 2. Equilibrio
 
-Una matriz tiene quince criterios y pesos iguales. Redúcela a seis con pesos.
+Costes fijos de 900, ingreso neto de 4 por impreso y 2 por ebook, ventas en proporción de un impreso por cada dos ebooks. ¿Cuántos ejemplares totales necesitas?
 
-**Criterio de aceptación:** explicas qué fusionaste o quitaste y por qué. **Solución comentada:** criterios que se solapan, como «fácil» e «intuitivo», cuentan dos veces.
+**Criterio:** operación visible. **Solución comentada:** cada grupo de tres deja 8, así que hacen falta 113 grupos, unos 339 ejemplares; el redondeo se hace hacia arriba.
 
-### 3. Prueba de salida
+### 3. Lo que se omite
 
-Exporta tu texto de ensayo desde una herramienta y ábrelo en otra.
+Elige una función que omitirías y describe el riesgo concreto y cómo lo mitigarías.
 
-**Criterio de aceptación:** registras qué se conservó y qué se perdió. **Pista:** revisa notas, tablas, comillas y eñes.
+**Criterio:** el riesgo se formula como un suceso observable. **Pista:** «omitir corrección» se traduce en reseñas que señalan errores y en una segunda versión apresurada.
 
-### 4. Traspasos
+### 4. Cambiar pesos
 
-Dibuja el flujo de una antología con cuatro autoras y una correctora.
+Toma la matriz de Héctor y busca un conjunto de pesos que haga ganar a la autopublicación por más de diez puntos.
 
-**Criterio de aceptación:** cada flecha tiene formato, responsable y devolución; hay una versión principal.
+**Criterio:** explicas qué vida o proyecto justificaría esos pesos. **Pista:** piensa en alguien con público propio y sin urgencia de librerías, y revisa también las puntuaciones.
 
-### 5. Coste total
+### 5. Preguntar a una librería
 
-Calcula a tres años el coste de una suscripción frente a una licencia inventada, incluyendo horas de aprendizaje.
+Redacta tres preguntas para saber si aceptaría tu libro autopublicado.
 
-**Criterio de aceptación:** los supuestos están escritos y la conclusión dice cuándo cambiaría.
+**Criterio:** cubren condiciones de compra, devoluciones y formato de pago. **Pista:** no preguntes solo si «les interesa».
 
-### 6. Decisión ajustada
+### 6. Auditoría de derechos
 
-Dos candidatas quedan a cinco puntos. Redacta qué harías.
+Revisa un manuscrito o proyecto y lista cada elemento ajeno.
 
-**Criterio de aceptación:** no tratas la diferencia como decisiva y propones una prueba adicional concreta.
-
-### 7. Ida y vuelta
-
-Envía tu texto de prueba a otra persona, pídele un cambio y un comentario, y recupéralo.
-
-**Criterio de aceptación:** registras qué se conservó, qué se alteró y qué regla acordarías. **Pista:** mira la lista de estilos al volver; los duplicados delatan problemas.
-
-### 8. Migrar un capítulo
-
-Traslada un capítulo de una herramienta a otra y verifica la integridad.
-
-**Criterio de aceptación:** comparas recuento de palabras, notas e imágenes antes y después y explicas cada diferencia.
-
-### 9. Aceptar lo que se pierde
-
-Para tu elección, escribe tres cosas que la herramienta no hace y cómo convivirás con cada una.
-
-**Criterio de aceptación:** cada carencia tiene una solución, un sustituto o una renuncia explícita, y ninguna es un requisito. **Solución comentada:** si una resulta ser requisito, la matriz estaba mal filtrada y hay que revisarla.
+**Criterio:** origen, titular, permiso o duda para cada uno. **Solución comentada:** un epígrafe de una canción es un caso frecuente que requiere permiso o retirada; no asumas que por ser breve es libre.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Migrar a mitad del libro | Se eligió por moda | Definir producto y requisitos antes |
-| Notas y estilos rotos al entregar | Traspaso sin probar | Ensayar el intercambio con el texto de prueba |
-| Gana siempre la favorita | Pesos ajustados después | Fijar pesos antes y registrar evidencia |
-| Dos versiones del manuscrito | No hay versión principal | Definir dónde vive la verdad en cada etapa |
-| Texto atrapado en un formato | No se probó la salida | Exportación periódica a formato neutro |
-| Programa abandonado | Curva mayor que el plazo | Estimar horas y probar con tarea real |
+| Lanzar con prisa un texto sin revisar | Cansancio de esperar | Fijar lectura externa y corrección antes de la fecha |
+| Comparar solo porcentajes | Se olvidan costes y horas | Calcular ingreso neto y punto de equilibrio |
+| Creer que la plataforma promocionará | Confundir disponibilidad con visibilidad | Planificar difusión y lectores antes |
+| Gastar en anuncios antes que en el producto | Buscar ventas rápidas | Ordenar el presupuesto por riesgo del libro |
+| Elegir un paquete por halago | No pedir desglose ni evidencia | Preguntar quién paga, decide y distribuye |
+| Ignorar impuestos y permisos | Se cree que son asunto de la tienda | Listar obligaciones y consultar |
+| Matriz que confirma lo ya decidido | Pesos puestos después de puntuar | Fijar criterios antes y probar sensibilidad |
 
-El error de fondo es confundir la herramienta con el trabajo. Cambiar de programa puede sentirse como avanzar mientras el manuscrito sigue igual. El segundo es descubrir la dependencia tarde: cuando el texto ya está dentro, la salida cuesta. Ambos se evitan con la misma prueba pequeña hecha al principio.
+El error más grave es publicar material sobre el que no tienes derechos o que daña a una persona, porque puede causar un perjuicio que una retirada no repara. El más frecuente es subestimar el tiempo: el libro sale tarde, a las corridas, y la difusión ni empieza.
 
 ## Autoevaluación
 
-1. ¿Qué se define antes de nombrar herramientas?
+**1. ¿Qué define la autopublicación?**
 
 <details><summary>Respuesta</summary>
 
-El producto final, los destinos, las personas que colaboran, los plazos y las restricciones.
+Que el autor dirige, financia y responde por la edición, haga las tareas él mismo o las contrate. No la define trabajar solo ni usar una tienda concreta.
 
 </details>
 
-2. ¿Por qué los requisitos son filtros y no notas?
+**2. ¿Por qué un porcentaje mayor por venta no prueba que una vía sea mejor?**
 
 <details><summary>Respuesta</summary>
 
-Porque una carencia imprescindible no se compensa con comodidades; la candidata que no cumple queda fuera.
+Porque de ese porcentaje salen costes que en otra vía asume la editorial, y porque las ventas pueden ser distintas según el canal. Importa el resultado neto, el riesgo y las horas.
 
 </details>
 
-3. ¿Qué es la prueba de salida?
+**3. ¿Qué es el punto de equilibrio y qué pregunta abre?**
 
 <details><summary>Respuesta</summary>
 
-Exportar el contenido a un formato ampliamente legible y abrirlo en otro programa para ver qué se conserva.
+Es el número de ventas que recupera los costes fijos con un ingreso neto dado. Abre la pregunta de dónde vendrían esas ventas.
 
 </details>
 
-4. ¿Cómo evitas manipular una matriz?
+**4. ¿Qué diferencia hay entre disponibilidad y visibilidad?**
 
 <details><summary>Respuesta</summary>
 
-Fijando pesos antes de puntuar, anotando evidencia y probando cambios en los pesos discutibles.
+Disponible significa que se puede comprar; visible, que alguien lo encuentra y le presta atención. Ninguna garantiza la compra.
 
 </details>
 
-5. ¿Qué es un criterio de paso?
+**5. ¿Para qué sirve probar la sensibilidad de la matriz?**
 
 <details><summary>Respuesta</summary>
 
-La condición que debe cumplirse para pasar de una etapa a la siguiente del flujo.
+Para saber si la decisión depende de un peso discutible. Si cambia fácilmente, hay que aclarar la prioridad o buscar más información.
 
 </details>
 
-6. ¿Por qué el precio no es el coste total?
+**6. ¿Cómo tratas la edición tradicional si nadie te ha ofrecido contrato?**
 
 <details><summary>Respuesta</summary>
 
-Faltan horas de aprendizaje, mantenimiento, complementos, equipo y el costo de salir.
+Como un intento con plazo y lista de destinatarios, no como una opción que se elige. Al vencer el plazo se decide según la condición escrita.
 
 </details>
 
-7. ¿Qué significa versión principal?
+**7. Cita tres obligaciones que no desaparecen por usar una plataforma.**
 
 <details><summary>Respuesta</summary>
 
-El único archivo o repositorio que se considera la verdad en una etapa; las demás copias derivan de él.
-
-</details>
-
-8. ¿Cuándo un flujo con un solo programa puede ser mejor?
-
-<details><summary>Respuesta</summary>
-
-Cuando cubre los requisitos, la autora lo domina y el plazo no permite aprender traspasos; se conserva una exportación neutra.
+Respetar derechos de terceros, no dañar a personas identificables y declarar los ingresos. Según el país, además, depósito legal y normas de consumo y datos.
 
 </details>
 
@@ -405,84 +369,73 @@ Cuando cubre los requisitos, la autora lo domina y el plazo no permite aprender 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Flujo de trabajo | Workflow | Secuencia de etapas con herramientas, formatos, responsables y controles |
-| Traspaso | Handoff | Paso del trabajo entre personas o programas |
-| Requisito | Requirement | Condición sin la cual el proyecto no puede entregarse |
-| Matriz ponderada | Weighted decision matrix | Tabla que combina pesos de criterios con notas de opciones |
-| Coste total | Total cost of ownership | Suma de todos los gastos y esfuerzos durante la vida de uso |
-| Dependencia del proveedor | Vendor lock-in | Dificultad de abandonar una herramienta o servicio |
-| Formato abierto | Open format | Formato con especificación pública que otros pueden implementar |
-| Versión principal | Source of truth | Copia única de referencia en una etapa |
+| Autopublicación | self-publishing | Publicación en que el autor dirige, financia y responde. |
+| Edición tradicional | traditional publishing | El sello selecciona, financia y paga regalías según contrato. |
+| Servicios editoriales | author services | Tareas de edición o producción contratadas por el autor. |
+| Punto de equilibrio | break-even point | Ventas necesarias para recuperar los costes fijos. |
+| Ingreso neto por ejemplar | net revenue per copy | Lo que queda de cada venta tras costes y comisiones del canal. |
+| Matriz de decisión | decision matrix | Comparación de opciones por criterios ponderados. |
+| Análisis de sensibilidad | sensitivity analysis | Cambiar supuestos o pesos para ver si cambia la conclusión. |
+| Distribución | distribution | Hacer que un libro pueda pedirse o comprarse en ciertos canales. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `matriz-herramientas.md`, con criterios ponderados y el flujo elegido.
+El artefacto es `matriz-vias-titulo.md`, una matriz de decisión con tres vías de publicación para un título propio.
 
 Lista de verificación:
 
-- Producto, destinos, personas y restricciones descritos.
-- Requisitos separados de preferencias.
-- Entre cinco y siete criterios con pesos fijados antes de puntuar.
-- Prueba con el mismo texto, con versiones y fecha.
-- Prueba de salida registrada.
-- Flujo con entradas, salidas, criterios de paso, versión principal y copias.
-- Condición de revisión.
+- El título está descrito con público, formato y derechos.
+- Las tres vías se evalúan con los mismos criterios y pesos definidos antes.
+- Cada puntuación tiene una razón.
+- Hay presupuesto con origen de las cifras, equilibrio y pérdida máxima.
+- Cada función editorial tiene responsable o se declara omitida.
+- Se probó la sensibilidad.
+- Las dudas legales están listadas.
+- La decisión incluye plazo y condición de cambio.
 
-Rúbrica:
-
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Elección por preferencia sin criterios ni prueba |
-| Suficiente | Matriz con evidencia y flujo coherente |
-| Sólido | Además, sensibilidad de pesos, prueba de salida y condición de revisión |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comparación | Solo porcentajes | Decisión, coste, riesgo e ingreso | Con vetos y sensibilidad |
+| Costes | Sin origen | Presupuesto marcado | Equilibrio contrastado con público real |
+| Responsabilidad | No se menciona | Lista de obligaciones | Preguntas concretas y responsable de resolverlas |
+| Decisión | Deseo | Vía y razones | Plazo, condición de cambio y primera acción |
 
 ## Límites
 
-Esta clase no recomienda un programa ni reproduce precios o funciones, porque cambian. Las clases siguientes estudian herramientas concretas. No cubre la gestión de grandes equipos ni sistemas editoriales corporativos, que aparecen en Sistemas de gestión editorial y DAM.
+Esta clase da un panorama para decidir; no enseña a operar ninguna plataforma, que es materia de las siguientes. No aporta cifras de ventas, costes ni regalías, porque dependen de país, género, proveedor y momento. Las condiciones comerciales cambian: verifica su vigencia y anota la fecha. Lo legal y tributario depende de la ley aplicable; no es asesoría.
 
-Las convenciones varían: en algunas disciplinas hay formatos obligatorios. Si usas inteligencia artificial para comparar programas, verifica cada afirmación en fuentes oficiales: puede inventar funciones. Declara su uso y no subas manuscritos ajenos. Sobre derechos, usa solo software con licencia válida.
+Las convenciones varían: en algunos ámbitos académicos, infantiles o de premios, la autopublicación pesa de forma distinta. En accesibilidad, quien publica por su cuenta decide si el libro podrá leerse con lector de pantalla o ampliación, y eso debe estar en el presupuesto. En ética, no presentes un sello propio como si fuera una editorial que te seleccionó, ni compres reseñas.
 
-### ¿Debo aprender la herramienta más potente?
+### ¿Autopublicar cierra la puerta a una editorial?
 
-Solo si tu proyecto necesita esa potencia o la reutilizarás. La potencia que no usas es coste de aprendizaje sin retorno.
+Depende de la editorial, del género y de la obra. Algunas no consideran libros ya publicados; otras sí, en ciertos casos. Pregunta antes si ese camino te importa.
 
-### ¿Y si mi editorial impone un programa?
+### ¿Puedo publicar primero solo en digital para probar?
 
-Entonces es un requisito. Aun así, guarda tu propia copia en un formato neutro y aclara qué archivos te pertenecen.
-
-### ¿Conviene esperar a tener la herramienta perfecta para empezar a escribir?
-
-No. Para el primer borrador casi cualquier editor que guarde bien y exporte texto sirve. Puedes empezar, dejar anotada la decisión pendiente y resolverla antes de que aparezcan notas, imágenes y colaboradores, que es cuando cambiar se encarece. Ponle fecha a esa revisión, para que no quede aplazada hasta que ya sea tarde.
-
-### ¿Qué hago si tres personas me recomiendan tres programas distintos?
-
-Agradece y pregunta a cada una qué libro hizo con él, con quién trabajó y qué fue lo que más le costó. Las respuestas suelen revelar que hablaban de proyectos diferentes. Usa esa información para añadir requisitos o pruebas a tu matriz, no para contar votos. La recomendación más útil suele ser la que incluye una limitación concreta, porque te dice qué comprobar antes de comprometerte.
-
-### ¿Puede cambiar la respuesta para mi próximo libro?
-
-Sí, y es normal. Un proyecto nuevo trae otro producto, otros destinos y quizá otras personas. Reutiliza la matriz como plantilla, pero vuelve a fijar los pesos y a probar lo que haya cambiado. Lo que conservas de un libro a otro es el método, el texto de prueba y el registro de decisiones.
+Puedes, con dos cautelas: una primera versión descuidada deja reseñas que permanecen, y la publicación digital puede contar como publicación para concursos y editoriales.
 
 ## Fuentes
 
-- OASIS, especificación Open Document Format (ODF). Qué respalda: existencia de un formato abierto de documentos de oficina. (verificada: https://docs.oasis-open.org/office/OpenDocument/v1.3/os/part1-introduction/OpenDocument-v1.3-os-part1-introduction.html; consultada el 2026-12-25).
-- Ecma International, norma ECMA-376 Office Open XML. Qué respalda: especificación del formato DOCX. (verificada: https://ecma-international.org/publications-and-standards/standards/ecma-376/; consultada el 2026-12-25).
-- W3C, especificación EPUB. Qué respalda: requisitos del formato digital de destino. (verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
-- W3C, Web Content Accessibility Guidelines. Qué respalda: principios de accesibilidad. (verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
-- Documentación oficial de cada programa candidato. Qué respalda: funciones, licencias y formatos; cambian y requieren fecha de consulta. (sin confirmar: es una remisión genérica, no una fuente concreta).
+- Amazon Kindle Direct Publishing, ayuda oficial. Qué respalda: lo que asume quien publica en esa plataforma y las licencias que otorga (oficial; verificada: https://kdp.amazon.com/en_US/terms-and-conditions , https://kdp.amazon.com/en_US/help/topic/G201834170; consultada el 2026-12-25; términos actualizados el 21 de octubre de 2026).
+- IngramSpark, guías oficiales para editores y autores. Qué respalda: la distinción entre disponibilidad en catálogo y venta en librerías, y sus condiciones (oficial; verificada: https://www.ingramspark.com/how-it-works/distribute , https://www.ingramspark.com/blog/making-your-book-returnable; consultada el 2026-12-25).
+- Alliance of Independent Authors, guías para autores independientes. Qué respalda: las funciones que asume el autor editor y la evaluación de servicios (ficha confirmada: https://www.allianceindependentauthors.org/; consultada el 2026-12-25; contenido no consultado).
+- Jane Friedman, *The Business of Being a Writer*, 2018. Qué respalda: la comparación de vías y sus costes (ficha confirmada: https://lccn.loc.gov/2017038268; consultada el 2026-12-25; contenido no consultado).
+- Guy Kawasaki y Shawn Welch, *APE: Author, Publisher, Entrepreneur*, 2012. Qué respalda: la idea de los tres papeles del autor que se publica; sus datos de plataformas están fechados (ficha confirmada: https://archive.org/details/apeauthorpublish0000kawa; consultada el 2026-12-25; contenido no consultado; el registro fecha el ejemplar en 2013).
+- Agencia Internacional del ISBN, manual del usuario. Qué respalda: la función del identificador y la asignación por edición y formato (oficial; verificada: https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Se relaciona con Automatización editorial: macros, scripts y plantillas y con Copias de seguridad y gestión de archivos, y sus decisiones alimentan todo el bloque.
+Autor profesional y negocio aporta el marco: Autor híbrido: tradicional y autopublicado, para combinar vías, y Contratos: cláusulas clave, para leer las condiciones de cualquier proveedor. Dentro de este bloque, ISBN, ASIN, sello y ediciones, Precio, impresión y regalías y Comparativa de plataformas desarrollan piezas que aquí solo nombraste.
 
-La siguiente clase, Word y estilos, baja a un caso concreto: cómo estructurar un documento para que un traspaso no lo rompa.
+El siguiente paso es Amazon KDP: flujo, políticas, ventajas y desventajas. Pasarás de la decisión general a una plataforma concreta. Lleva tu lista de funciones: verás cuáles cubre la plataforma, cuáles no y qué reglas te impone.
 
 ---
 
 <div align="center">
 
-**[← Clase 23.25 (otro bloque)](../../23/25/README.md) · [📘 Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.02 →](../../24/02/README.md)**
+**[← Clase 23.26 (otro bloque)](../../23/26/README.md) · [📘 Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 24.02 →](../../24/02/README.md)**
 
-[⏮ Bloque 23](../../../partes/23-autopublicacion-y-plataformas-online.md) · [Bloque 25 ⏭](../../../partes/25-tipografia-diseno-y-produccion-fisica.md)
+[⏮ Bloque 23](../../../partes/23-premios-literarios-certamenes-internacionales-y-oportunidade.md) · [Bloque 25 ⏭](../../../partes/25-software-y-produccion-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

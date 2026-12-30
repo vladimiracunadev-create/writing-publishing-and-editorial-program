@@ -3,13 +3,13 @@
 
 # 📘 Bloque 19 — Corrección y edición profesional
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-19%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-36-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-72-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-19%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-36-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-72-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 18 Oratoria y entrevista](18-oratoria-y-entrevista.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [20 Construcción integral de un libro →](20-construccion-integral-de-un-libro.md)**
+**[← 18 Oratoria y entrevista](18-oratoria-y-entrevista.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [20 Construcción integral de un libro →](20-construccion-integral-de-un-libro.md)**
 
 </div>
 
@@ -40,7 +40,7 @@ Este bloque llega después de la base de lengua y escritura: Lengua: gramática,
 
 También se apoya en Lectura crítica y comprensión (parte 5): para dar un informe útil hay que leer con atención y distinguir lo que el texto dice de lo que el autor quiso decir. Sin esa lectura, la edición se reduce a cambiar frases por gusto personal.
 
-Lo que habilita es amplio. Construcción integral de un libro (parte 20) usa estas competencias para cerrar un libro entero. Editorial tradicional y cargos (parte 21) te muestra dónde encaja el corrector y el editor en una casa editorial. Ética, sostenibilidad y responsabilidad editorial (parte 48) retoma los límites legales y de integridad que aquí solo se introducen.
+Lo que habilita es amplio. Construcción integral de un libro (parte 20) usa estas competencias para cerrar un libro entero. Editorial tradicional y cargos (parte 21) te muestra dónde encaja el corrector y el editor en una casa editorial. Ética, sostenibilidad y responsabilidad editorial (parte 49) retoma los límites legales y de integridad que aquí solo se introducen.
 
 ## 🎒 Antes de empezar
 
@@ -158,7 +158,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 09. Lectura beta y lectura de dictamen
 
-¿Cómo reacciona un lector real, y cómo decide una editorial si publica? La lectura beta recoge opiniones de lectores previos a la publicación; la lectura de dictamen es una evaluación profesional para aceptar o rechazar un original. Ejemplo: tres lectores beta marcan que el capítulo cuarto aburre; el dictamen lo confirma y propone recorte. Cuesta separar gusto personal de criterio. Prepara el Informe de lectura editorial y conecta con Psicología del lector (parte 34).
+¿Cómo reacciona un lector real, y cómo decide una editorial si publica? La lectura beta recoge opiniones de lectores previos a la publicación; la lectura de dictamen es una evaluación profesional para aceptar o rechazar un original. Ejemplo: tres lectores beta marcan que el capítulo cuarto aburre; el dictamen lo confirma y propone recorte. Cuesta separar gusto personal de criterio. Prepara el Informe de lectura editorial y conecta con Psicología del lector (parte 35).
 
 **Evidencia:** Una guía de preguntas para lectores beta y un dictamen breve de un texto. · [Abrir la clase →](../classes/19/09/README.md)
 
@@ -200,7 +200,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 16. Verificación de datos y citas
 
-¿Es verdad lo que el texto afirma y están bien atribuidas las citas? La verificación contrasta datos, nombres, cifras y citas con fuentes fiables. Ejemplo: comprobar que una frase atribuida a un autor realmente aparece en su obra. Cuesta decidir cuándo basta una fuente. Si no se confirma, se consulta al autor o se matiza. Se conecta con Investigación y documentación (parte 33) y con Errores graves: riesgos legales y de integridad.
+¿Es verdad lo que el texto afirma y están bien atribuidas las citas? La verificación contrasta datos, nombres, cifras y citas con fuentes fiables. Ejemplo: comprobar que una frase atribuida a un autor realmente aparece en su obra. Cuesta decidir cuándo basta una fuente. Si no se confirma, se consulta al autor o se matiza. Se conecta con Investigación y documentación (parte 34) y con Errores graves: riesgos legales y de integridad.
 
 **Evidencia:** Una lista de datos verificados con su fuente y los pendientes marcados. · [Abrir la clase →](../classes/19/16/README.md)
 
@@ -224,13 +224,13 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 20. Tipografía para correctores: comillas, rayas, espacios
 
-¿Qué signo va en cada lugar? La tipografía corregible incluye comillas latinas y altas, raya de diálogo, guion, espacios finos, cursivas y versalitas. Ejemplo: una raya de diálogo pegada al texto y una incisa con raya de cierre. Cuesta porque el procesador de textos a veces cambia signos solo. Se relaciona con Corrección ortotipográfica y con Tipografía, diseño y producción física (parte 25), donde se profundiza el diseño.
+¿Qué signo va en cada lugar? La tipografía corregible incluye comillas latinas y altas, raya de diálogo, guion, espacios finos, cursivas y versalitas. Ejemplo: una raya de diálogo pegada al texto y una incisa con raya de cierre. Cuesta porque el procesador de textos a veces cambia signos solo. Se relaciona con Corrección ortotipográfica y con Tipografía, diseño y producción física (parte 26), donde se profundiza el diseño.
 
 **Evidencia:** Una guía personal de signos con ejemplos y una página corregida con ella. · [Abrir la clase →](../classes/19/20/README.md)
 
 ### 21. Corrección de notas, bibliografía e índices
 
-¿Cómo se revisa el aparato crítico de un libro? Las notas, la bibliografía y los índices tienen sus propias reglas: orden, sistema de cita, enlaces entre llamada y nota, y coherencia con el texto. Ejemplo: una nota cuya llamada apunta a otra página o una referencia sin entrada bibliográfica. Cuesta porque se revisa tras cambios de maquetación. Se conecta con Bibliografía, glosario y apéndices (parte 20) y con Publicación científica y editorial académica (parte 28).
+¿Cómo se revisa el aparato crítico de un libro? Las notas, la bibliografía y los índices tienen sus propias reglas: orden, sistema de cita, enlaces entre llamada y nota, y coherencia con el texto. Ejemplo: una nota cuya llamada apunta a otra página o una referencia sin entrada bibliográfica. Cuesta porque se revisa tras cambios de maquetación. Se conecta con Bibliografía, glosario y apéndices (parte 20) y con Publicación científica y editorial académica (parte 29).
 
 **Evidencia:** Un cotejo de llamadas, notas y bibliografía de un capítulo con incidencias. · [Abrir la clase →](../classes/19/21/README.md)
 
@@ -242,49 +242,49 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 23. Corrección de poesía y teatro
 
-¿Qué cambia cuando el texto no es prosa continua? En poesía importan el verso, la mancha, la puntuación deliberada y el blanco; en teatro, las acotaciones, los nombres de personajes y el formato. Ejemplo: un verso cortado en distinta línea cambia el ritmo y el sentido. Se corrige con prudencia: lo raro puede ser intencional. Se conecta con Poesía y antipoesía (parte 9) y con Guion, dramaturgia y escritura audiovisual (parte 45).
+¿Qué cambia cuando el texto no es prosa continua? En poesía importan el verso, la mancha, la puntuación deliberada y el blanco; en teatro, las acotaciones, los nombres de personajes y el formato. Ejemplo: un verso cortado en distinta línea cambia el ritmo y el sentido. Se corrige con prudencia: lo raro puede ser intencional. Se conecta con Poesía y antipoesía (parte 9) y con Guion, dramaturgia y escritura audiovisual (parte 46).
 
 **Evidencia:** Un poema y una escena teatral corregidos con criterios anotados de qué se respeta. · [Abrir la clase →](../classes/19/23/README.md)
 
 ### 24. Corrección de literatura infantil
 
-¿Cómo se corrige un texto para niños? Hay que cuidar vocabulario, longitud de frases, claridad, tipografía legible y la relación entre texto e imagen. Ejemplo: en un álbum ilustrado, una línea que se corta mal al pasar de página rompe la sorpresa. Cuesta no empobrecer el lenguaje ni sermonear. Conviene probar con lectores reales. Se conecta con Edición de libros ilustrados y álbumes (parte 47) y con Géneros y tipos de libros (parte 8).
+¿Cómo se corrige un texto para niños? Hay que cuidar vocabulario, longitud de frases, claridad, tipografía legible y la relación entre texto e imagen. Ejemplo: en un álbum ilustrado, una línea que se corta mal al pasar de página rompe la sorpresa. Cuesta no empobrecer el lenguaje ni sermonear. Conviene probar con lectores reales. Se conecta con Edición de libros ilustrados y álbumes (parte 48) y con Géneros y tipos de libros (parte 8).
 
 **Evidencia:** Un texto infantil corregido con nota sobre vocabulario, ritmo y relación con imágenes. · [Abrir la clase →](../classes/19/24/README.md)
 
 ### 25. Corrección de textos técnicos
 
-¿Cómo se corrige un manual o un texto especializado sin ser experto? Se cuida la terminología, la consistencia de términos, las unidades, las siglas y la claridad de instrucciones. Ejemplo: una unidad escrita de dos formas distintas en un mismo capítulo. Cuesta saber cuándo consultar al especialista. Se trabaja con glosario propio. Se conecta con Edición técnica: manuales y documentación (parte 47) y con Corrección de tablas, listas y elementos gráficos.
+¿Cómo se corrige un manual o un texto especializado sin ser experto? Se cuida la terminología, la consistencia de términos, las unidades, las siglas y la claridad de instrucciones. Ejemplo: una unidad escrita de dos formas distintas en un mismo capítulo. Cuesta saber cuándo consultar al especialista. Se trabaja con glosario propio. Se conecta con Edición técnica: manuales y documentación (parte 48) y con Corrección de tablas, listas y elementos gráficos.
 
 **Evidencia:** Un glosario de términos y unidades de un texto técnico y su corrección aplicada. · [Abrir la clase →](../classes/19/25/README.md)
 
 ### 26. Corrección de traducciones
 
-¿Cómo se corrige un texto que viene de otra lengua? Hay que detectar calcos, falsos amigos, sintaxis forzada y pérdida de matiz, y decidir cuándo cotejar con el original. Ejemplo: «realizar una decisión» calca el inglés «make a decision»; en español se toma una decisión. Cuesta no reescribir al traductor. Se coordina con él. Se conecta con Revisión de traducción y cotejo (parte 31) y con Cotejo y lectura de confrontación.
+¿Cómo se corrige un texto que viene de otra lengua? Hay que detectar calcos, falsos amigos, sintaxis forzada y pérdida de matiz, y decidir cuándo cotejar con el original. Ejemplo: «realizar una decisión» calca el inglés «make a decision»; en español se toma una decisión. Cuesta no reescribir al traductor. Se coordina con él. Se conecta con Revisión de traducción y cotejo (parte 32) y con Cotejo y lectura de confrontación.
 
 **Evidencia:** Una traducción revisada con calcos señalados y propuestas consultadas con el traductor. · [Abrir la clase →](../classes/19/26/README.md)
 
 ### 27. Corrección en lengua inclusiva y sensible
 
-¿Cómo se trata un texto con lenguaje inclusivo o temas delicados? La clase aborda criterios de claridad, respeto y coherencia, sin imponer una postura. Ejemplo: revisar si se usan términos ofensivos o estereotipos sin necesidad, y proponer alternativas. Hay debate en la comunidad hispanohablante y las normas académicas son parte del marco. Cuesta decidir con el autor y respetar la línea de la casa. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48).
+¿Cómo se trata un texto con lenguaje inclusivo o temas delicados? La clase aborda criterios de claridad, respeto y coherencia, sin imponer una postura. Ejemplo: revisar si se usan términos ofensivos o estereotipos sin necesidad, y proponer alternativas. Hay debate en la comunidad hispanohablante y las normas académicas son parte del marco. Cuesta decidir con el autor y respetar la línea de la casa. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 49).
 
 **Evidencia:** Una nota de criterios de lenguaje con ejemplos revisados y el acuerdo con el autor. · [Abrir la clase →](../classes/19/27/README.md)
 
 ### 28. Corrección de pruebas de imprenta
 
-¿Qué se revisa en la prueba que va a imprenta y cómo se da el visto bueno? Se comprueban folios, cabeceras, imposición, color, cortes y que se aplicaron las correcciones anteriores. Ejemplo: un cambio pedido en la ronda anterior que no se aplicó. Cuesta porque el visto bueno tiene consecuencias económicas. Se conecta con Corrección de pruebas, con Pruebas de color y ploteado (parte 20) y con Tipografía, diseño y producción física (parte 25).
+¿Qué se revisa en la prueba que va a imprenta y cómo se da el visto bueno? Se comprueban folios, cabeceras, imposición, color, cortes y que se aplicaron las correcciones anteriores. Ejemplo: un cambio pedido en la ronda anterior que no se aplicó. Cuesta porque el visto bueno tiene consecuencias económicas. Se conecta con Corrección de pruebas, con Pruebas de color y ploteado (parte 20) y con Tipografía, diseño y producción física (parte 26).
 
 **Evidencia:** Una lista de comprobación de prueba de imprenta aplicada a un pliego de ejemplo. · [Abrir la clase →](../classes/19/28/README.md)
 
 ### 29. Corrección de ebooks y archivos digitales
 
-¿Qué cambia al corregir un libro digital? Hay que revisar enlaces, índice navegable, imágenes con texto alternativo, saltos de página y cómo se ve en distintos lectores. Ejemplo: un enlace de nota que lleva a la nota equivocada. Cuesta probar en varios dispositivos. Se conecta con Archivos digitales: EPUB y PDF (parte 20) y con Digital publishing, EPUB y accesibilidad (parte 26).
+¿Qué cambia al corregir un libro digital? Hay que revisar enlaces, índice navegable, imágenes con texto alternativo, saltos de página y cómo se ve en distintos lectores. Ejemplo: un enlace de nota que lleva a la nota equivocada. Cuesta probar en varios dispositivos. Se conecta con Archivos digitales: EPUB y PDF (parte 20) y con Digital publishing, EPUB y accesibilidad (parte 27).
 
 **Evidencia:** Un informe de revisión de un EPUB con enlaces, índice y renderizado comprobados. · [Abrir la clase →](../classes/19/29/README.md)
 
 ### 30. Corrección asistida por herramientas
 
-¿Qué pueden hacer los correctores automáticos y qué no? Revisores ortográficos, comparadores y herramientas de IA detectan patrones, pero fallan con contexto, ironía y términos propios. Ejemplo: un corrector que propone cambiar un nombre propio. Se usan como apoyo, nunca como sustituto del criterio. Si se usa IA, se declara. Cuesta no confiarse. Se conecta con IA aplicada al ecosistema editorial (parte 32) y con Control de cambios en Word y Google Docs.
+¿Qué pueden hacer los correctores automáticos y qué no? Revisores ortográficos, comparadores y herramientas de IA detectan patrones, pero fallan con contexto, ironía y términos propios. Ejemplo: un corrector que propone cambiar un nombre propio. Se usan como apoyo, nunca como sustituto del criterio. Si se usa IA, se declara. Cuesta no confiarse. Se conecta con IA aplicada al ecosistema editorial (parte 33) y con Control de cambios en Word y Google Docs.
 
 **Evidencia:** Una comparación de lo detectado por herramientas y por revisión humana en un mismo texto. · [Abrir la clase →](../classes/19/30/README.md)
 
@@ -296,19 +296,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 32. Tarifas, plazos y presupuesto del corrector
 
-¿Cómo se calcula cuánto cuesta y cuánto tarda una corrección? Se estima por extensión, estado del texto, nivel de intervención y urgencia. Ejemplo: dos textos de igual longitud pueden requerir esfuerzos muy distintos; una muestra ayuda a presupuestar. Las tarifas orientativas cambian según país y mercado: verificar vigencia en fuentes actuales. Cuesta fijar plazos realistas. Se conecta con Contratos y condiciones de trabajo freelance y con Carrera, innovación y proyecto final (parte 50).
+¿Cómo se calcula cuánto cuesta y cuánto tarda una corrección? Se estima por extensión, estado del texto, nivel de intervención y urgencia. Ejemplo: dos textos de igual longitud pueden requerir esfuerzos muy distintos; una muestra ayuda a presupuestar. Las tarifas orientativas cambian según país y mercado: verificar vigencia en fuentes actuales. Cuesta fijar plazos realistas. Se conecta con Contratos y condiciones de trabajo freelance y con Carrera, innovación y proyecto final (parte 51).
 
 **Evidencia:** Un presupuesto modelo con método de estimación y plazos, a partir de una muestra. · [Abrir la clase →](../classes/19/32/README.md)
 
 ### 33. Contratos y condiciones de trabajo freelance
 
-¿Qué se pone por escrito al trabajar por cuenta propia? Alcance del trabajo, plazos, pagos, número de revisiones, confidencialidad, créditos y qué ocurre si hay retrasos. Ejemplo: aclarar si una segunda ronda de correcciones está incluida. Depende de la ley aplicable; no es asesoría legal. Cuesta negociar sin sentirse incómodo. Se conecta con Tarifas, plazos y presupuesto del corrector y con Propiedad intelectual y derechos (parte 36).
+¿Qué se pone por escrito al trabajar por cuenta propia? Alcance del trabajo, plazos, pagos, número de revisiones, confidencialidad, créditos y qué ocurre si hay retrasos. Ejemplo: aclarar si una segunda ronda de correcciones está incluida. Depende de la ley aplicable; no es asesoría legal. Cuesta negociar sin sentirse incómodo. Se conecta con Tarifas, plazos y presupuesto del corrector y con Propiedad intelectual y derechos (parte 37).
 
 **Evidencia:** Un modelo de acuerdo de servicio con cláusulas explicadas, para revisión legal posterior. · [Abrir la clase →](../classes/19/33/README.md)
 
 ### 34. Errores graves: riesgos legales y de integridad
 
-¿Qué errores de corrección tienen consecuencias serias? Atribuciones falsas, citas alteradas, datos de personas, plagio, difamación o cambios no autorizados. Ejemplo: cambiar una cita textual «para mejorarla» altera lo que alguien dijo. Es una introducción; depende de la ley aplicable y no es asesoría legal. Cuesta reconocer el límite entre corregir y alterar. Se conecta con Verificación de datos y citas y con Propiedad intelectual y derechos (parte 36).
+¿Qué errores de corrección tienen consecuencias serias? Atribuciones falsas, citas alteradas, datos de personas, plagio, difamación o cambios no autorizados. Ejemplo: cambiar una cita textual «para mejorarla» altera lo que alguien dijo. Es una introducción; depende de la ley aplicable y no es asesoría legal. Cuesta reconocer el límite entre corregir y alterar. Se conecta con Verificación de datos y citas y con Propiedad intelectual y derechos (parte 37).
 
 **Evidencia:** Un cuadro de riesgos con ejemplos, señales de alerta y a quién consultar en cada caso. · [Abrir la clase →](../classes/19/34/README.md)
 
@@ -483,7 +483,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 18 Oratoria y entrevista](18-oratoria-y-entrevista.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [20 Construcción integral de un libro →](20-construccion-integral-de-un-libro.md)**
+**[← 18 Oratoria y entrevista](18-oratoria-y-entrevista.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [20 Construcción integral de un libro →](20-construccion-integral-de-un-libro.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

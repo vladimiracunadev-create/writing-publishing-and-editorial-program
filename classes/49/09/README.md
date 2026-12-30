@@ -1,410 +1,378 @@
 <div align="center">
 
-# 📗 Clase 49.09 — Simulador: manuscrito problemático
+# 📗 Clase 49.09 — Sostenibilidad ambiental del libro
 
-**Bloque 49 · Evaluación, portafolio y simuladores · clase 9 de 12**
+**Bloque 49 · Ética, sostenibilidad y responsabilidad editorial · clase 9 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 49.08](../../49/08/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.10 →](../../49/10/README.md)**
+**[← Clase 49.08](../../49/08/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.10 →](../../49/10/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+
 ## Antes de empezar
 
-Ya leíste manuscritos ajenos en el bloque de lectura crítica y practicaste la edición en el de corrección y edición profesional. En los simuladores anteriores decidiste sobre una editorial y sobre una crisis. Ahora la decisión es sobre un texto y sobre una persona: un original con varios problemas a la vez, que no se pueden arreglar todos ni en el mismo orden en que aparecen.
+En Transparencia en el uso de IA aprendiste que una declaración útil dice qué se hizo, con qué se comprobó y quién responde. La misma exigencia se aplica al ambiente, donde abundan las frases bonitas y escasean los datos. De Tipografía, diseño y producción física traes el papel, el gramaje, el formato y los acabados. De Cadena de suministro, distribución y ventas, el recorrido de un ejemplar y las devoluciones. De Costos de producción de un libro, que el tiraje cambia el costo unitario y que un libro no vendido también cuesta.
 
-El caso conductor es inventado. Editorial Peumo recibe «Las horas del dique», de Ismael Ponce: una novela corta sobre el derrumbe de un muelle en un puerto pequeño y las tres personas que sobreviven. El prólogo asegura que todo es verdad. Hay párrafos cuyo tono cambia de golpe, datos de ingeniería sin origen, un personaje secundario que se parece demasiado a alguien real y un autor que ha escrito dos veces en una semana para saber «cuándo sale». La editorial pide: diagnóstico, recomendación y carta.
+El caso conductor es inventado. Germán Vega publica una guía de aves de 176 páginas a color para una editorial pequeña. Una imprenta ofrece un tiraje de 2.000 ejemplares con buen precio por unidad; una segunda opción es imprimir 500 y reponer según ventas. La autora quiere papel «ecológico» y quiere poner una frase verde en la contraportada. Nadie ha preguntado cuántos se venderán, de dónde viene el papel ni qué pasará con los que sobren.
 
-Todo el original y sus extractos son material ficticio creado para este simulador. Vas a producir `informe-diagnostico.md`, `recomendacion.md` y `carta-autor.md`.
+Vas a producir `ficha-impacto.md`: decisiones de papel, tiraje y logística justificadas, con los datos que tienes y los que te faltan. No vas a calcular una huella con precisión científica; vas a evitar decisiones ciegas y afirmaciones que no puedes sostener.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Hacer una primera lectura que registre efectos antes de diagnosticar causas.
-2. Identificar problemas de estructura, voz, fuentes, tema y relación, con evidencia localizada.
-3. Priorizar los problemas según riesgo, dependencia y costo de arreglo.
-4. Formular una recomendación argumentada con condiciones que la cambiarían.
-5. Escribir una carta al autor clara, respetuosa y accionable.
-6. Reconocer lo que no te corresponde decidir y escalarlo.
+1. Describir las etapas de la vida de un libro donde se consumen recursos o se genera desperdicio.
+2. Preguntar a un proveedor por origen de la fibra, certificaciones, procesos y datos disponibles.
+3. Distinguir los sellos de cadena de custodia y lo que cada uno garantiza y no garantiza.
+4. Estimar un tiraje con escenarios de venta y razonar el riesgo de sobrantes.
+5. Comparar opciones de producción con criterios declarados y ponderados.
+6. Considerar el impacto de lo digital sin suponer que es inexistente.
+7. Redactar afirmaciones ambientales concretas y verificables, y detectar las vagas.
 
 ## Por qué importa
 
-Los manuscritos con un solo problema casi no existen. Lo difícil es que los problemas se enredan: la voz irregular puede venir de textos copiados; la estructura floja, de que el autor no ha decidido qué libro escribe; las disputas con el autor, de expectativas que nadie fijó. Si respondes a lo más visible, puedes pulir frases de un libro que no se puede publicar.
+Un libro parece un objeto pequeño y limpio. Detrás hay fibra, agua, energía, tintas, cajas y camiones. Y una parte puede no llegar a ningún lector: ejemplares que se imprimieron de más, que volvieron de las librerías o que se destruyeron porque almacenarlos costaba más que venderlos. Ese desperdicio es a la vez un costo económico y un consumo de recursos sin beneficio.
 
-Además, la carta importa casi tanto como el diagnóstico. Un juicio correcto mal comunicado pierde a un autor que tenía potencial, y un juicio amable pero vago le hace gastar un año sin saber qué hacer.
+Además, las afirmaciones sobre ambiente orientan decisiones de compra. Un «libro verde» sin detalle aprovecha la buena intención del lector y hace más difícil distinguir a quien sí cambió algo. La ética aquí combina dos cosas: reducir donde se puede y no afirmar lo que no se sabe.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Lectura completa | Registra dónde y cómo afecta el texto | Evita diagnosticar por la primera página |
-| Mapa de problemas | Cada uno con página, evidencia y efecto | Permite discutir y verificar |
-| Prioridad | Riesgos antes que acabado | No se gasta trabajo en lo que puede no publicarse |
-| Recomendación | Decisión con condiciones | Da al comité algo accionable |
-| Carta | Comunica y fija expectativas | Cuida la relación y el texto |
+| Papel | Fibra virgen o reciclada, origen, gramaje | Define buena parte de los materiales |
+| Tiraje | Ejemplares impresos frente a demanda | Los sobrantes son recursos sin uso |
+| Transporte | Distancia, modo y devoluciones | Suma consumo y daños |
+| Fin de vida | Reuso, reciclaje o destrucción | Decide si el objeto sirve de nuevo |
+| Lo digital | Dispositivos, servidores y redes | Tiene costos que no se ven |
+| Afirmaciones | Concretas y comprobables | Evitan engañar al lector |
 
 ## La idea, paso a paso
 
-### Qué significa «problemático»
+### Dónde está el impacto
 
-Un manuscrito es problemático cuando presenta dificultades que condicionan la decisión editorial, no solo la corrección. Un texto con erratas es normal. Uno con una acusación sin pruebas contra una persona identificable, o con capítulos copiados, o cuya promesa no se cumple, cambia lo que se puede hacer con él.
+El **impacto ambiental** es el efecto que una actividad tiene sobre recursos y sistemas naturales: uso de materias primas, energía, agua, emisiones y residuos. Para un libro impreso conviene pensar en el **ciclo de vida**, es decir, todas las etapas desde la materia prima hasta el destino final.
 
-Las dificultades se agrupan en cinco familias: estructura, voz y punto de vista, fuentes y derechos, tema delicado y relación con el autor. Esta clase recorre las cinco sobre el mismo original.
+![Secuencia de seis etapas de la vida de un libro impreso: materia prima, impresión, almacén, transporte, uso y destino final](../../../assets/diagramas/clases/49-09-1.svg)
 
-### La primera lectura
+La secuencia de la figura recorre seis etapas. Lo que se ve es que no basta con mirar el papel: un libro impreso con buen papel y destruido sin leer habrá consumido recursos sin producir lectura. La conclusión que sostiene es que la primera palanca suele ser no producir lo que no se usará. Deja de valer si se toma como orden de importancia universal: el peso de cada etapa depende del libro, de la distancia, de la tecnología y de los datos disponibles.
 
-Lee todo sin corregir ni anotar más que tres cosas en el margen: dónde te engancha, dónde te pierdes y dónde dudas de lo que se afirma. Al terminar, antes de releer, escribe en media página de qué trata el libro que crees haber leído, qué promete su comienzo y si cumple.
+No vamos a dar cifras de emisiones por libro. Existen estudios con resultados muy distintos según qué se cuenta, y usar un número sin entender sus supuestos sería engañoso. Si necesitas cuantificar, pide el método de cálculo, el alcance y la fuente, y compáralos solo cuando coincidan.
 
-Esta nota es valiosa porque después ya no podrás leerlo por primera vez. Los lectores futuros solo tendrán una primera vez, y tu impresión es el dato más parecido a la suya que tendrás.
+### Decidir antes de diseñar
 
-![Secuencia de cinco pasos para abordar un manuscrito problemático: primera lectura completa, mapa de problemas, priorización, recomendación y carta al autor](../../../assets/diagramas/clases/49-09-1.svg)
+Muchas decisiones ambientales se cierran antes de que alguien hable de ambiente. El formato define cuántas páginas caben en cada pliego y cuánto papel se desperdicia al cortar. El número de páginas depende de la maqueta, el cuerpo de letra, los márgenes y las imágenes. El color en todo el libro obliga a ciertos procesos y papeles. Las solapas, los desplegables y los encartes añaden material y manipulación.
 
-La secuencia muestra que la carta es el último paso y depende de todos los anteriores. Lo que se ve es que no se recomienda nada antes de mapear y ordenar. Sostiene que una recomendación dictada por la primera impresión salta dos decisiones. Deja de valer como orden estricto si aparece en la página tres algo que obliga a actuar ya, como datos personales de un menor o una amenaza: entonces se escala antes de seguir leyendo.
+Por eso conviene que la conversación sobre impacto ocurra en la reunión de diseño y no al pedir presupuesto. Pregunta a la imprenta qué formatos aprovechan mejor sus pliegos. A veces cambiar unos milímetros reduce merma sin que el lector note nada. Eso sí: no cambies el formato de modo que las ilustraciones pierdan lectura, ni reduzcas márgenes hasta que el texto se hunda en el lomo.
 
-### Estructura floja
+**Ejemplo.** La guía de Germán tiene fichas de aves en dos columnas. Si el formato original produce mucho recorte, se prueba otro cercano y se comprueba la legibilidad de los mapas. **Contraejemplo.** Se reduce el cuerpo de letra para ahorrar treinta y dos páginas; los observadores mayores no pueden leer las fichas en el campo y el libro se abandona.
 
-El síntoma habitual es la sensación de que no pasa nada o que pasa lo mismo varias veces. Para diagnosticar, haz un **esquema de escenas**: por cada una, una línea con quién quiere qué, qué se lo impide y qué cambia. Las escenas donde nada cambia están a la vista.
+### Pruebas, merma y correcciones
 
-En «Las horas del dique» el derrumbe ocurre en la página 4 y el capítulo dos vuelve a contarlo desde otro personaje, con los mismos hechos. Los capítulos tres y cuatro son recuerdos de infancia sin relación con el muelle. La pregunta del libro, si los supervivientes dirán lo que vieron, aparece recién en la página 60 de 110.
+Antes de la tirada hay pruebas y ajustes de color; las primeras hojas salen imperfectas y se descartan. Parte de esa merma es inevitable. Otra se reduce entregando archivos correctos: imágenes en el espacio de color que pide la imprenta, sangrados, fuentes incrustadas, correcciones cerradas. Un cambio de última hora que obliga a repetir planchas o reimprimir pliegos consume material y tiempo. La disciplina de cierre que aprendiste en corrección de pruebas es también una medida ambiental.
 
-No digas «el ritmo es lento». Di: «entre las páginas 20 y 45 ningún personaje toma una decisión relacionada con el derrumbe». El autor puede discutir el diagnóstico, pero no confundirse sobre qué se señala.
+Pregunta por la prueba de color: una prueba digital en pantalla evita desplazamientos pero no sustituye una prueba física cuando el color es decisivo. Decide según el riesgo de tener que repetir toda la tirada.
 
-### Voz irregular
+### El papel: fibra, gramaje y certificación
 
-La voz cambia a veces por decisión y a veces sin querer. Compara dos fragmentos del original ficticio:
+El papel puede fabricarse con **fibra virgen** (de madera u otras plantas), con **fibra reciclada** o con mezcla. La reciclada aprovecha material usado, pero requiere procesos propios y no siempre está disponible en la blancura y resistencia que se quiere. La virgen puede venir de bosques gestionados con criterios o de fuentes sin control. No hay una respuesta automática: se decide según el uso, la durabilidad y los datos.
 
-> «El hierro cedió como ceden las cosas cansadas. Rosa no gritó. Se quedó mirando el agua, que se había tragado el quiosco y el olor a fritura».
+El **gramaje** es el peso por metro cuadrado. Un papel más ligero consume menos fibra por hoja y pesa menos en el transporte, pero puede transparentar y empeorar la lectura o la reproducción de imágenes. En una guía de aves, donde el color importa, reducir demasiado sería ahorrar en lo que justifica el libro. Elegir el gramaje es también un problema de cuidado del lector.
 
-> «La estructura colapsó debido a un proceso de fatiga del material producto de la corrosión, lo cual se evidencia en las inspecciones realizadas con anterioridad por las autoridades competentes».
+Una **certificación** es una verificación por un tercero de que algo cumple ciertos requisitos. En papel, las más conocidas son las del Forest Stewardship Council (FSC) y del Programme for the Endorsement of Forest Certification (PEFC). El FSC describe tres etiquetas: **FSC 100 %**, con material de bosques certificados; **FSC Reciclado**, con material reciclado; y **FSC Mix**, que combina material certificado, reciclado o de madera controlada. La madera controlada no viene de bosques certificados, pero la organización declara que reduce el riesgo de fuentes inaceptables. Leer la etiqueta exacta importa: «Mix» no es «todo de bosques certificados».
 
-El primero tiene un punto de vista (lo que Rosa ve y huele) y un ritmo corto. El segundo habla desde fuera, con vocabulario de informe. No es peor de por sí, pero en una escena contada desde Rosa rompe la experiencia. Además, ese registro suele ser señal de que se pegó un texto ajeno. No lo afirmes sin comprobar: anótalo como indicio.
+Además, la marca solo puede usarse cuando la cadena de custodia está certificada según las reglas del sello, incluida la imprenta. Que el proveedor de papel tenga un certificado no permite poner el logo si la imprenta no puede. Pide el código de licencia y comprueba su vigencia en el registro oficial antes de imprimirlo.
 
-El diagnóstico útil localiza los cambios y pregunta si son deliberados. Si el autor quiere insertar documentos, deben estar marcados como tales y justificados.
+Un sello **no dice** que el libro tenga huella baja, que no haya impacto en transporte o que las tintas sean inocuas. Responde a una pregunta sobre el origen y la trazabilidad de la fibra, no a todas.
 
-### Fuentes sin citar
+**Contraejemplo.** Una editorial escribe «libro sostenible porque usa papel certificado» y tira 5.000 ejemplares cuando vende 700. El dato del papel puede ser verdadero y la frase del libro es engañosa.
 
-Este es el punto que puede detener todo. Indicios: cambios bruscos de registro, datos muy precisos sin origen, frases que suenan a publicación oficial, citas sin autor. Ninguno de ellos demuestra nada por sí solo, y todos justifican mirar dos veces. Ante ellos:
+### Tintas, colas y acabados
 
-1. **No acuses.** Un indicio no es una prueba.
-2. **Verifica** buscando frases exactas y comparando con las fuentes posibles.
-3. **Documenta** coincidencias con referencias.
-4. **Pregunta al autor**: de dónde salen y qué permisos tiene.
-5. **Escala** según la gravedad.
+Los **acabados** influyen en la reparación y el reciclaje. Plastificados, barnices, relieves y encuadernaciones complejas mejoran el aspecto y la resistencia, pero pueden dificultar la separación de materiales. Las tintas varían en composición y en la forma de secarse. Pregunta a la imprenta qué usa, qué alternativas ofrece y qué datos tiene, y desconfía de calificativos como «ecológica» sin explicación.
 
-Las reglas sobre cita, reproducción y permisos dependen de la ley aplicable, y esto no es asesoría legal. Lo que sí es claro editorialmente: no se publica texto ajeno presentado como propio. Si el autor resulta haber copiado pasajes, la recomendación cambia, y mucho.
+La durabilidad es un criterio ambiental poco nombrado. Una guía de campo que se rompe al primer viaje se reemplaza; una resistente puede durar años y pasar de mano en mano. A veces un acabado que parece un lujo reduce reposiciones. Di qué supones.
 
-Distingue además plagio de desconocimiento de convenciones: un autor puede haber tomado datos públicos y redactarlos mal, sin intención de apropiarse. El arreglo es citar y reescribir; el juicio sobre intenciones no te corresponde desde un párrafo.
+### Leer un certificado sin ser experto
 
-### Tema delicado
+Cuando una imprenta afirma tener cadena de custodia certificada, pide tres cosas: el código de licencia, el alcance del certificado y la fecha de validez. Luego consulta el registro público del sello. Comprueba que el nombre de la empresa coincide y que el certificado está vigente. Un certificado puede haber caducado o cubrir productos distintos del tuyo.
 
-El derrumbe, las víctimas y la posible negligencia son temas delicados. No porque no se puedan escribir, sino porque exigen cuidado: con personas reales, con dolor y con quienes leen. Pregunta:
+Guarda una captura o el enlace con fecha en la ficha. Así, si alguien pregunta dos años después, podrás mostrar qué comprobaste. Si la comprobación no es posible antes de imprimir, no imprimas el logo: puedes añadir la mención en una reimpresión. La marca de un sello es propiedad de su organización y tiene reglas de uso; no la copies de una web.
 
-- ¿Hay personas reales reconocibles? ¿Vivas? ¿Se les atribuyen hechos o delitos?
-- ¿El texto dice ser verdad? ¿Qué pruebas tiene?
-- ¿Cómo se representan el dolor y la violencia? ¿Sirven al libro?
-- ¿Se necesita la lectura de alguien con experiencia en el tema o en la comunidad?
+Desconfía también de los sellos propios o inventados: un icono de hoja diseñado por la editorial parece certificación y no lo es. Si quieres mostrar un compromiso, escríbelo como compromiso y explica quién lo verifica: nadie, si nadie lo hace.
 
-En el original, el «inspector Valdés» tiene el cargo, el apellido parecido y la edad de un funcionario real del puerto ficticio, y el texto insinúa que cobró por callar. Aquí hay riesgo para una persona. No es tema de estilo: se escala a dirección y asesoría. Una etiqueta de «ficción» no protege automáticamente si la persona es identificable.
+### El tiraje: la decisión de mayor efecto en una editorial pequeña
 
-Si el texto toca suicidio, autolesiones u otros temas que pueden afectar a quien lee, se consideran las orientaciones de las entidades competentes y un aviso de contenido si corresponde.
+El **tiraje** es el número de ejemplares que se imprimen de una vez. Un tiraje grande baja el costo por unidad porque reparte la preparación, y eso tienta a imprimir de más. El coste real incluye almacén, devoluciones, saldos y destrucción, además del costo ambiental de producir lo que no se usó.
 
-### Verificar sin convertirse en detective
+Para decidir, construye **escenarios**, no una cifra. Pregunta: ¿cuántos vendieron libros parecidos?, ¿qué pedidos previos hay?, ¿qué canales? Fija un escenario bajo, uno medio y uno alto, con su razón. Luego compara qué pasa con 2.000 y con 500 en cada uno.
 
-La verificación tiene un alcance razonable. Escoge entre tres y cinco frases que suenen ajenas y búscalas entre comillas; comprueba las cifras que sostienen la trama contra una fuente pública; revisa si los nombres de lugares e instituciones existen y si se usan como se dice. Anota qué buscaste, dónde y qué no encontraste, porque no encontrar una coincidencia no prueba originalidad.
+**Ejemplo con cifras inventadas.** Escenarios de venta en dos años: 400, 900 y 1.500. Con 2.000 impresos sobrarían 1.600, 1.100 o 500. Con 500 y reposiciones, sobrarían pocos o ninguno, a cambio de un costo por unidad mayor y de tener que reponer a tiempo. Ninguna opción gana siempre. Depende de cuánto cueste el dinero parado, el almacén y los plazos de reimpresión.
 
-Los programas de comparación de textos pueden ayudar y también engañar: señalan como coincidencias citas legítimas, frases comunes o nombres propios, y no detectan lo que no está en sus bases. Cada resultado se lee. Y antes de usar uno sobre un original ajeno, comprueba que tienes permiso para cargarlo y qué hace el servicio con el archivo; esas condiciones cambian, así que verifica vigencia.
+### Impresión bajo demanda y tiradas cortas
 
-Cuando la trama depende de un dato técnico, como la resistencia de un pilar, no basta con que suene verosímil. Si el libro lo presenta como hecho, pide una fuente o una lectura especializada. Si lo presenta como invención, asegúrate de que nada en el aparato del libro invite a creerlo real.
+La **impresión bajo demanda** produce ejemplares cuando se piden, uno o unos pocos, normalmente con tecnología digital. Reduce existencias y sobrantes. A cambio, puede tener límites de formato, papel y color, costo unitario mayor y distancias de envío distintas según dónde esté la planta. No es automáticamente mejor: enviar ejemplares sueltos con su embalaje a muchos puntos puede costar más que agruparlos.
 
-### Autor difícil
+![Comparación entre una tirada larga en imprenta y la impresión bajo demanda, según existencias, costo unitario y riesgo de sobrantes](../../../assets/diagramas/clases/49-09-2.svg)
 
-«Difícil» no es un diagnóstico. Observa conductas: exige fechas antes de que haya lectura, rechaza cualquier observación, cambia el texto sin avisar, escribe a horas y en tonos que dañan al equipo. Cada una tiene un remedio: fijar proceso y plazos por escrito, pedir observaciones en una sola ronda, designar un contacto, poner límites claros.
+La comparación muestra dos estrategias con riesgos opuestos. Sostiene que la pregunta correcta no es cuál es más verde en abstracto, sino cuál desperdicia menos con la demanda que esperas y los medios que tienes. No vale para todos los libros: un libro de imagen exigente puede necesitar imprenta offset para verse bien, y eso es parte del cuidado.
 
-Separa a la persona de la obra. Un autor insistente puede haber escrito un libro excelente; uno encantador, uno impublicable. La relación afecta a la viabilidad del proyecto, no al juicio del texto. Si hay insultos o amenazas, ya no es un asunto de edición: se avisa a dirección, se guardan los mensajes y se decide con quien corresponda cómo protegerse, sin que la persona que lee el manuscrito tenga que resolverlo sola.
+Las **tiradas cortas** con reposición rápida son una solución intermedia. Exigen calcular plazos: si reimprimir tarda seis semanas y la temporada dura cuatro, el ahorro de almacén se paga con ventas perdidas.
 
-Y revisa tu parte: ¿le dijimos cuándo tendría respuesta? Muchas presiones nacen del silencio.
+### Reimpresión, plazos y riesgo de quedarse sin libros
 
-### El proyecto que el autor cree haber escrito
+La alternativa a imprimir de más no es imprimir poco sin plan. Si te quedas sin existencias en la temporada de mayor venta, pierdes ventas y quizá haces un pedido urgente con transporte peor. Define un **punto de reposición**: el nivel de existencias a partir del cual pides una nueva tirada. Se calcula con la venta semanal y el plazo de la imprenta.
 
-Muchos problemas de estructura son en realidad un desacuerdo entre el libro prometido y el libro escrito. El prólogo de «Las horas del dique» promete una reconstrucción verídica. El texto, en cambio, se comporta como novela: diálogos que nadie pudo recordar, pensamientos de personas, escenas sin testigo. Cada modo tiene sus reglas. Una crónica exige poder sostener lo que afirma; una novela inspirada en hechos puede inventar, pero debe cuidar lo que hace creer.
+Con cifras inventadas: si vendes unos 20 ejemplares por semana y reimprimir tarda cinco semanas, necesitas pedir cuando queden alrededor de 100, y algo más como margen. Esa regla simple se escribe en la ficha y alguien la vigila. Sin responsable, el punto de reposición no existe.
 
-Pregunta al autor, o infiere y luego confirma: ¿qué quiere que el lector crea al terminar? Si la respuesta es «que pasó así», hay que revisar cada afirmación. Si es «que algo así pudo ocurrir», el prólogo debe cambiar y los nombres, rasgos y circunstancias deben alejarse de las personas reales. Decidir el proyecto resuelve de golpe varios problemas que parecían separados. También cambia a quién se dirige el libro y cómo se vende.
+Para libros de rotación lenta conviene la tirada corta o la demanda. Para libros con pico estacional, como una guía escolar, se planifica la tirada del pico y se vigila el sobrante de fin de temporada. La estrategia cambia con el ciclo del libro.
 
-### Cuando los problemas se enredan
+### Transporte y devoluciones
 
-Los problemas de un original no vienen en fila. Piensa en las páginas 31 a 33: la voz cambia, el vocabulario es de informe, las cifras no tienen origen y el capítulo se detiene. Son cuatro síntomas de una misma cosa. Si los anotas por separado, el autor creerá que tiene cuatro tareas y puede resolver solo una, por ejemplo reescribiendo el vocabulario para que suene a novela, con lo que la copia queda disimulada pero no resuelta.
+El transporte pesa según distancia, medio y carga. Imprimir cerca de los lectores, cuando hay calidad y precio comparables, reduce trayectos. Agrupar envíos y usar el embalaje justo también. Pero la proximidad no lo resuelve todo: una imprenta cercana con más merma puede salir peor.
 
-Antes de escribir el informe, agrupa los síntomas por causa probable y di qué verificación la confirmaría. Una causa confirmada reduce el trabajo de todos y evita que la solución cosmética tape el problema grave.
+Las **devoluciones** duplican el viaje y dañan ejemplares. Se reducen ajustando las cantidades iniciales a cada punto de venta, vigilando ventas reales y usando pedidos firmes cuando se puede. Es una conversación comercial con consecuencias ambientales.
 
-### El informe no es la carta
+### El final de un libro
 
-El informe de diagnóstico es un documento interno para decidir. Puede incluir dudas sobre la persona real, opciones de costo, sospechas todavía sin verificar (marcadas como tales) y la discusión entre lectores. La carta es para el autor y contiene la decisión, lo que se le puede decir con certeza y los pasos. Mezclar ambos es una fuente de problemas: una sospecha interna que llega al autor como acusación, o una frase dura de trabajo que se lee como desprecio.
+Un libro que no se vende puede saldarse, donarse, devolverse al autor, reciclarse o destruirse. Ofrecer a la autora comprar o recibir ejemplares antes de destruir es un buen trato, y donar requiere que el receptor quiera esos libros: una donación masiva de libros inútiles traslada el problema. Reciclar recupera fibra, pero según el acabado no siempre se separa con facilidad.
 
-Ten presente además que un autor puede pedir ver lo que se escribió sobre él o su obra, y que según la ley aplicable eso puede ser un derecho. Escribe el informe como si pudiera leerlo: preciso, sin burlas, con hechos.
+El préstamo, la segunda mano y las bibliotecas alargan la vida de un ejemplar y reducen la necesidad de producir más. Diseñar para que dure y se pueda reparar tiene ese efecto.
 
-### Un informe legible para el comité
+### La logística del autor y del evento
 
-El comité tiene poco tiempo. La primera página debe permitir decidir: de qué trata el original, la recomendación, los tres asuntos principales y lo que se necesita para avanzar. Después, el mapa de problemas completo y el anexo con las verificaciones. Si alguien solo lee la primera página, no debe poder concluir que el libro está listo cuando hay un riesgo sin resolver. Pon los bloqueos arriba y con nombre propio.
+Parte del transporte no aparece en la cadena comercial: ejemplares que viajan a la casa del autor, a ferias y presentaciones, y que regresan sin venderse. Pide con criterio a las ferias, comparte envíos con otras editoriales cuando se pueda y evita mandar cajas «por si acaso». También hay materiales efímeros: folletos, marcapáginas, bolsas y carteles. Pregunta si su uso justifica su producción y si el diseño permite reutilizarlos en la siguiente campaña, quitando fechas.
 
-Cuando haya varios lectores, registren por separado y luego contrasten, como en la coevaluación. Si uno ve un riesgo y otro no, el riesgo se investiga; la unanimidad no es requisito para detenerse.
+Los desplazamientos de personas, como giras, pesan según el medio. No es necesario renunciar a los encuentros, que tienen valor cultural, pero sí decidir cuáles merecen el viaje y cuáles funcionan en línea. Cada caso se decide con su contexto.
 
-### Priorizar
+### Lo digital no es gratis
 
-![Cuatro niveles de prioridad de un diagnóstico: riesgos legales y éticos, proyecto y estructura, voz y escena, y acabado de la lengua](../../../assets/diagramas/clases/49-09-2.svg)
+Un libro electrónico o una web no usa papel, pero requiere dispositivos, redes y servidores que consumen materiales y energía. La comparación depende de cuántos libros se lean en un dispositivo, cuánto dure, qué tan pesados sean los archivos y de dónde venga la energía. No se puede afirmar sin datos que un formato es siempre mejor. Sí se puede decir qué se hizo: archivos ligeros, imágenes optimizadas sin perder lo necesario, sin reproducción automática de vídeo.
 
-Las capas muestran un orden de atención desde lo que puede impedir publicar hasta lo que se arregla al final. Lo que se ve es que la lengua está abajo de la lista aunque sea lo primero que salta a la vista. Sostiene que no se corrige un texto que aún puede cambiar de forma o no publicarse. Deja de valer si se entiende como que la lengua no importa: un original ilegible no permite juzgar lo demás, y a veces habrá que arreglar lo mínimo para poder leer.
+### Comparar con criterios declarados
 
-Para cada problema, anota: **gravedad** (bloquea, pesa, menor), **dependencia** (qué debe resolverse antes), **costo** (trabajo de quién y cuánto) y **quién decide**. Una tabla así convierte veinte observaciones en tres líneas de acción.
+Cuando los datos son incompletos, una tabla de criterios ayuda a decidir sin disimular la incertidumbre. Elige cuatro o cinco: existencias sobrantes esperadas, origen de la fibra, distancia de transporte, durabilidad para el uso y costo. Para cada opción anota lo que sabes, lo que supones y lo que ignoras. Si usas puntuaciones, di los pesos antes de puntuar, para no ajustarlos a la opción preferida.
 
-### Las fortalezas también se diagnostican
+### Afirmaciones ambientales honradas
 
-Un informe que solo enumera fallos no permite decidir, porque el comité no sabe qué se perdería al rechazar ni qué habría que proteger al revisar. Localiza dos o tres fortalezas con la misma exigencia que los problemas: página, rasgo y efecto. En el original, la mirada de Rosa sobre el quiosco, la escena en que Nelson toca el pilar corroído y el diálogo en que Beto se niega a hablar son momentos donde el libro ya sabe lo que quiere. En la revisión, esas páginas son la medida: lo que se cambie alrededor no debe apagarlas.
+Una afirmación vaga como «respetuoso con el planeta» no informa nada y puede engañar. En muchos lugares existen normas contra la publicidad engañosa, incluidas las afirmaciones ambientales; depende de la ley aplicable y no es asesoría legal. La práctica prudente es decir lo concreto: «Interior impreso en papel con etiqueta FSC Mix, licencia verificada el [fecha]».
 
-Las fortalezas también orientan el costo. Un autor que ya escribe escenas con punto de vista sólido puede aprender a ordenar su libro con poca ayuda; uno que solo explica necesitará mucho más acompañamiento.
+![Cuatro cuadrantes que cruzan si una afirmación ambiental es concreta o vaga con si está comprobada o no](../../../assets/diagramas/clases/49-09-3.svg)
 
-### La recomendación
+La matriz cruza concreción y comprobación. Sostiene que solo un cuadrante se publica tal cual. Deja de valer si se usa como permiso para callar: a veces lo más honrado es decir que aún no se ha medido y qué se está haciendo para hacerlo.
 
-![Comparación de las tres recomendaciones: aceptar con edición, pedir revisión y volver a presentar, o rechazar con razones](../../../assets/diagramas/clases/49-09-3.svg)
+Evita también el énfasis selectivo: destacar una mejora pequeña y omitir un gran tiraje sobrante. Si anuncias lo bueno, no escondas lo que cambia el juicio.
 
-La comparación muestra que las tres opciones difieren en el compromiso que asume la editorial. Lo que se ve es que «pedir revisión» no promete publicar. Sostiene que esa claridad protege al autor y a la casa. Deja de valer si se usa la revisión como rechazo diferido: pedir cambios a sabiendas de que no se publicará es injusto.
+### Sesgos al decidir sobre ambiente
 
-Una recomendación completa dice qué, por qué (las dos o tres razones principales), con qué condiciones, qué la cambiaría y qué recursos exige. En nuestro caso: pedir revisión con condición previa sobre fuentes y sobre el personaje identificable. Sin respuesta satisfactoria, rechazar.
+Las decisiones ambientales tienen sus propios autoengaños. El primero es la **compensación moral**: como se eligió papel certificado, se relaja el cuidado del tiraje, como si una buena acción comprara una mala. El segundo es mirar lo visible: el embalaje preocupa más que las toneladas almacenadas que nadie ve. El tercero es la preferencia por lo que se puede anunciar, como un sello, frente a lo que no, como haber ajustado bien los pedidos.
 
-### La carta al autor
+Para protegerte, ordena las acciones por el efecto que esperas y no por lo que se puede contar en redes, y anota cuando no sepas el efecto. Una decisión poco vistosa, como revisar el pedido inicial a cada librería, puede evitar más sobrantes que cualquier acabado.
 
-La carta comunica la decisión y el camino. Antes de redactarla, escribe en una frase qué quieres que el autor haga al terminar de leerla: aclarar dos puntos, reescribir, buscar otra casa. Si la frase no sale, la carta tampoco saldrá clara, y habrá que volver a la recomendación. Comprueba además que el autor pueda actuar sin preguntarte qué quisiste decir en ningún párrafo.
+### Cuando la autora y la editorial no coinciden
 
-Estructura que funciona:
+La autora quiere un papel con textura y un acabado especial; la editorial quiere ahorrar. Ambos pueden invocar la sostenibilidad de formas opuestas. No decidas por quién grita más. Pon los datos sobre la mesa: durabilidad, origen, costo, legibilidad. Puede haber una solución intermedia, como una edición ordinaria y una tirada pequeña especial a demanda. Si la autora insiste en una afirmación que no se puede probar, la editorial tiene derecho a no imprimirla: la responsabilidad de lo publicado es también suya.
 
-1. **Agradecimiento concreto**, con algo que se leyó de verdad.
-2. **Decisión, al principio.** No obligar a buscarla.
-3. **Lo que funciona**, con un ejemplo localizado.
-4. **Los problemas principales**, pocos, con ejemplo y efecto.
-5. **Lo que hace falta aclarar**, con preguntas precisas.
-6. **Próximos pasos y plazos**, y lo que no se promete.
+### Qué hacer con los sobrantes que ya existen
 
-Escribe en segunda persona y en el registro que acostumbra la editorial. Evita adjetivos absolutos sobre el libro («aburrido», «brillante»). No hagas promesas sin respaldo y no menciones sospechas como hechos. Las observaciones detalladas van en el informe o en una reunión, no todas en la carta.
+No todo es prevención. Muchas editoriales tienen cajas de libros de hace años. Antes de decidir, clasifícalos: en buen estado y con demanda posible, en buen estado sin demanda, dañados. Para el primer grupo, ofertas, ferias, ventas a instituciones o paquetes temáticos. Para el segundo, donación solo si hay un receptor que los quiera y pueda usarlos, por ejemplo una biblioteca que confirme que los incorporará. Para el tercero, reciclaje, verificando cómo se separan cubiertas plastificadas.
 
-### Valorar la viabilidad y el costo
+Revisa los contratos antes de saldar o destruir. Muchos prevén avisar a la autora y ofrecerle ejemplares, y puede haber derechos sobre el destino. Anota en la ficha cuántos se destruyeron y por qué. Esa cifra, incómoda, es la mejor información para decidir el siguiente tiraje.
 
-Recomendar es también estimar el trabajo que la decisión exige. Un manuscrito con un núcleo valioso puede requerir una ronda de desarrollo, una lectura legal, una lectura de sensibilidad, corrección y un autor dispuesto a trabajar varios meses. Cada elemento tiene un costo y ocupa capacidad del equipo. Escríbelos aunque sea de forma aproximada: «dos rondas de desarrollo, unas tres semanas de editor, una consulta legal».
+### Cómo se sigue el resultado
 
-Luego compara con lo que la editorial puede. Un buen libro que exige más de lo que la casa puede dar no es un buen proyecto para esa casa en ese momento, y conviene decirlo sin convertirlo en juicio sobre la obra. También aquí la clave es no prometer: la estimación orienta a quien decide, no asegura el resultado.
+Una ficha sin seguimiento es una intención. Define pocas medidas que puedas obtener: ejemplares impresos, vendidos, devueltos, saldados y destruidos a un año. Con eso puedes calcular qué proporción de lo impreso se quedó sin lector. No hace falta software: una hoja con una fila por título basta. Compara entre títulos y busca patrones: qué colecciones sobreproducen, qué canales devuelven más.
 
-### Lectura de sensibilidad: qué pedir y qué no
+Cuidado con comparar libros muy distintos como si fueran iguales. Un libro de regalo estacional y un ensayo de fondo tienen ciclos diferentes. La medida sirve para preguntar, no para castigar.
 
-Cuando el libro representa a una comunidad o una experiencia que el equipo no conoce, se puede pedir una lectura de sensibilidad. Encarga preguntas concretas: ¿este retrato del oficio portuario es verosímil?, ¿qué expresiones suenan impuestas?, ¿qué daño podría causar esta escena a quien vivió algo así? No pidas que la persona «apruebe» el libro ni la hagas responsable de la decisión final. Su aporte es experiencia; la decisión sigue siendo de la editorial y del autor. Y es trabajo que debe remunerarse y acordarse por escrito.
+### Proveedores pequeños y datos que no existen
 
-### Lo que no decides tú
+Muchas imprentas pequeñas no tienen cálculos de huella ni informes ambientales. Eso no las convierte en peores; significa que la pregunta debe adaptarse. Pide lo que sí pueden saber: el papel que compran y de dónde, qué hacen con los recortes, si usan tintas de una ficha técnica disponible y cuántas hojas descartan en el arranque de un trabajo como el tuyo. Ofrece un formulario breve y explica para qué lo usas.
 
-Hay decisiones que no corresponden a un lector o editor junior: valorar un riesgo legal, resolver una disputa de derechos, decidir publicar contra la opinión del comité, hablar en nombre de la editorial sobre condiciones. Tu trabajo es señalarlo con claridad y con los datos, y pasarlo a quien corresponde. Escalar no es debilidad; es parte del criterio.
+Si no saben, escribe «sin dato» y no rellenes con lo que sería deseable. Un vacío declarado permite mejorar el año siguiente y protege de una afirmación que no resistiría una pregunta. También puedes acordar con la imprenta medir una sola cosa en la siguiente tirada, por ejemplo la merma, y construir desde ahí.
 
-### La conversación posterior
+### Cómo preguntar a la imprenta
 
-Muchas cartas llevan a una reunión o llamada. Prepárala: qué quieres que el autor entienda al final, qué decisión pide la reunión y qué no está en discusión (por ejemplo, la necesidad de revisar el personaje identificable). Empieza preguntando qué entendió de la carta, y escucha antes de explicar. Puede aportar datos que cambian el diagnóstico: un permiso que no mencionó, una fuente que citó mal, una persona que consintió.
-
-Si el autor se enfada, no respondas al tono. Vuelve a los hechos verificados y a las condiciones. Si no puedes responder una pregunta legal, dilo: «eso lo revisa nuestra asesoría y te contesto». Anota el resultado y envíalo por escrito con lo acordado, para que nadie recuerde una promesa que no se hizo.
-
-### La confidencialidad del original
-
-Un manuscrito enviado para evaluación no es material de prueba. No se copia, no se comparte fuera del proceso ni se sube a herramientas externas sin autorización. En este simulador el original es ficticio; en la vida, la regla se cumple siempre.
+Escribe preguntas concretas: ¿qué papel propones y con qué etiqueta?, ¿tu cadena de custodia está certificada y con qué código?, ¿cuánta merma prevés en el arranque?, ¿qué tintas y colas usas?, ¿tienes datos de consumo o huella y cómo se calculan?, ¿qué pasa con los restos?, ¿puedes reimprimir en qué plazo? Pide respuesta por escrito. Una respuesta «somos muy ecológicos» sin datos debe tratarse como no respondida.
 
 ## Ejemplo guiado
 
-Todo es ficticio.
+### Caso 1: la guía de aves
 
-### Caso: «Las horas del dique»
+Todo es ficticio, con cifras de ejemplo. Germán reúne: preventas 120; libros parecidos de la casa vendieron entre 500 y 900 en dos años; almacén con costo mensual; el papel con etiqueta FSC Mix propuesto por la imprenta A, cuya licencia consta, y un papel reciclado en la imprenta B, que no muestra certificado.
 
-**Primera lectura.** Nota: «novela corta sobre tres supervivientes de un derrumbe; el comienzo es fuerte; se pierde entre los recuerdos; dudo de los datos de ingeniería y del inspector».
+Criterios, decididos antes: sobrantes (peso 3), legibilidad del color (3), origen comprobado de fibra (2), costo (2), transporte (1). Las puntuaciones son juicios de Germán y la autora, no mediciones, y así se anota.
 
-**Mapa de problemas** (extracto):
+Opción 1: 2.000 en A. Sobrantes probables altos. Opción 2: 700 en A con reposición en cuatro semanas. Opción 3: bajo demanda, con color que la muestra hace ver apagado. Opción 4: 700 en B con papel reciclado sin certificado verificado.
 
-| Nº | Problema | Dónde | Evidencia | Gravedad | Quién decide |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Personaje identificable con insinuación de soborno | caps. 5 y 8 | cargo, apellido parecido, frase del sobre | Bloquea | Dirección y asesoría |
-| 2 | Posible texto ajeno | p. 31-33 | registro de informe, cifras sin origen | Bloquea hasta verificar | Editor y autor |
-| 3 | Pregunta central tardía | p. 60 | esquema de escenas | Pesa | Autor con editor |
-| 4 | Capítulo dos repite el uno | p. 12-19 | mismos hechos | Pesa | Autor |
-| 5 | Voz cambia en escenas de Rosa | varias | dos fragmentos arriba | Pesa | Autor |
-| 6 | Erratas y puntuación de diálogo | todo | muestra | Menor | Corrección |
+Decisión: opción 2. Motivo: con los escenarios de venta, imprimir 2.000 deja más de la mitad sin destino probable; la reposición es posible antes de que se agoten; el color se conserva; la licencia consta. Condición de revisión: si los pedidos superan 500 en tres meses, se reimprimen 500. Pendiente: pedir datos de transporte y comprobar el certificado de B para la siguiente edición.
 
-**Verificación.** Se buscan frases de las páginas 31-33 y se compara con un informe público ficticio. Coinciden tres párrafos casi literalmente. Se anota con referencia, sin conclusiones sobre intención.
+Antes y después de la frase de contraportada:
 
-**Recomendación.** «No aceptar en la forma actual. Invitar a revisión si el autor aclara las fuentes de las páginas 31-33 y si se transforma o documenta el personaje del inspector, previa consulta legal. El núcleo (tres miradas sobre lo que callaron) sostiene un libro de unas 120 páginas; la forma actual dispersa. Costo estimado: una ronda de desarrollo, lectura legal y corrección. Si las coincidencias resultan de copia deliberada o el autor no acepta modificar al personaje, rechazar».
+> Antes: «¡Un libro 100 % ecológico!».
 
-**Carta.**
+> Después: «Interior en papel con etiqueta FSC Mix. Primera tirada ajustada a la demanda prevista. Sabemos que no medimos todo el impacto; seguimos mejorando».
 
-> «Estimado Ismael Ponce: gracias por confiarnos “Las horas del dique”. La escena en que Rosa mira el agua donde estaba el quiosco tiene una fuerza que queremos destacar. No podemos aceptar el manuscrito en su forma actual. Sí nos interesa leer una versión revisada si se resuelven dos asuntos previos.
->
-> Primero, en las páginas 31 a 33 hay pasajes que coinciden casi palabra por palabra con un informe sobre el puerto. Necesitamos saber de dónde provienen y si cuenta con permiso; en cualquier caso, habrá que citarlos o reescribirlos.
->
-> Segundo, el personaje del inspector puede ser identificado con una persona real y el texto le atribuye una conducta grave. Antes de continuar debemos revisar ese punto.
->
-> Además, a nuestro juicio la pregunta de la novela, si los tres dirán lo que vieron, llega tarde. Podría probar a adelantarla y a reducir la repetición del capítulo dos. Con gusto lo conversamos.
->
-> Le proponemos respondernos sobre los dos primeros puntos antes de fin de mes; no le pedimos reescribir nada todavía. Este envío no constituye una aceptación ni compromiso de publicación. Atentamente, la editorial».
+La segunda frase es menos seductora y se puede defender.
 
-**Antes y después.** Borrador inicial: «La novela es muy buena pero necesita trabajo. Hay cosas que suenan copiadas. ¿Puede arreglarlas?». Versión final: decisión clara, dos puntos previos concretos y un paso que el autor puede dar. La primera lanza una acusación sin apoyo y promete lo que no existe.
+### Caso 2: el archivo digital pesado
 
-### Segunda ronda: la respuesta del autor
+Una editorial publica en web un atlas con imágenes enormes que se cargan todas al abrir la página. Se ahorra peso ofreciendo imágenes del tamaño necesario, con versión ampliable bajo petición, y reduciendo vídeos automáticos. La medida también mejora la accesibilidad en conexiones lentas. No se anuncia una cifra de ahorro de energía porque no se midió; se anuncia el cambio.
 
-Ismael contesta diez días después. Explica que los párrafos de las páginas 31 a 33 salieron de un informe municipal que copió como «material de trabajo» y olvidó sustituir; no tenía intención de presentarlo como propio. Sobre el inspector, dice que es «una mezcla de varios».
+### Caso 3: el pedido urgente
 
-El editor registra. La primera explicación es plausible y no se puede confirmar ni negar su intención; lo que importa es que el texto no se publicará así y que el autor lo reescribirá con sus palabras y citará el informe, previa revisión de qué permite la ley aplicable. La segunda no basta: el cargo, el apellido y la edad siguen apuntando a una persona, aunque el autor la considere una mezcla. Se le pide cambiar esos rasgos y suprimir la insinuación del sobre, y se somete a lectura legal.
+Cuatro semanas antes de una feria, el equipo de ventas pide 1.000 ejemplares de la guía por miedo a agotarlos. Germán tiene 300 en almacén y el libro ha vendido unos 25 por semana. La feria suele multiplicar las ventas, pero no hay datos propios. Se aplica el método. Hechos: existencias, venta semanal, plazo de reimpresión de tres semanas. Supuesto: multiplicador de la feria. Alternativas: imprimir 1.000; imprimir 300 como refuerzo y llevar solo 200 a la feria; o imprimir bajo demanda lo que falte.
 
-Tres semanas después llega la versión revisada. Comprueba cada condición contra el texto, no contra la carta del autor. El inspector ahora es una funcionaria del área de obras, de otra edad y sin apellido reconocible, y la escena del sobre desapareció. Los tres párrafos están reescritos con la fuente citada. La pregunta central aparece en la página 25. La voz, sin embargo, aún cambia en dos escenas. La recomendación pasa de «pedir revisión» a «aceptar con edición», condicionada a la lectura legal; el comité decide y el lector no. Esa última línea es importante: cumplir las condiciones abre la puerta a una decisión, no la toma.
-
-### Variante: el autor insiste
-
-Ismael responde: «¿Cuándo sale? Ya lo anuncié en mis redes». La editorial contesta en una frase clara: no hay contrato ni fecha; pide que retire el anuncio que implique a la editorial y confirma cuándo tendrá respuesta sobre las fuentes. Se designa un solo contacto. El insistir no cambia el diagnóstico.
-
-### Ejemplo de esquema de escenas
-
-Así se ve parte del esquema que reveló el problema de estructura, con datos inventados:
-
-| Escena | Quién quiere qué | Obstáculo | Qué cambia |
-| --- | --- | --- | --- |
-| 1 (p. 4) | Rosa quiere salir del muelle | El suelo cede | Pierde el quiosco |
-| 2 (p. 12) | Beto quiere llegar a Rosa | El mismo derrumbe | Nada nuevo |
-| 3 (p. 20) | Rosa recuerda a su padre | Ninguno | Nada |
-| 4 (p. 27) | Nelson quiere encontrar su bote | El agua | Descubre el daño del pilar |
-| 5 (p. 60) | Los tres quieren acordar qué dirán | El miedo al inspector | Se rompe la alianza |
-
-La columna final muestra dos filas sin cambio y un salto de más de treinta páginas entre el descubrimiento del pilar y la decisión de hablar. Un autor puede ver esta tabla y entender sin que nadie le diga que su libro es aburrido. Puede además proponer su propia solución: que Nelson muestre el pilar en la página 25 y que la escena del acuerdo llegue antes.
+Germán pide a la imprenta un precio por 300 y decide esa cantidad, con la condición de revisar el sobrante al cierre de la feria y registrar la venta real para el año siguiente. El acta anota que el miedo a quedarse sin libros es legítimo, pero que la cifra de 1.000 no salía de ningún dato. Al año siguiente la estimación tendrá una base.
 
 ## Práctica
 
-### Taller: tu diagnóstico
+**Objetivo.** Elaborar `ficha-impacto.md` para un libro.
 
-**Materiales.** El caso de esta clase o un original ficticio que tú escribas con problemas de al menos tres familias (diez a quince páginas), la rúbrica de informes, la plantilla de informe de lectura y la de declaración de IA.
+**Materiales.** Un libro propio o inventado; dos presupuestos (reales o ficticios) de imprenta; datos o supuestos de ventas.
 
-**Tiempo.** Cuatro a cinco horas.
+**Tiempo.** Dos a tres horas.
 
-1. **Primera lectura (45 min).** Margen mínimo y nota de media página.
-2. **Esquema de escenas (45 min).**
-3. **Mapa de problemas (45 min).** Página, evidencia, gravedad y quién decide.
-4. **Verificación (30 min).** Contrasta al menos una sospecha de origen.
-5. **Prioridad y recomendación (30 min).**
-6. **Carta (45 min).** Máximo una página.
-7. **Lectura ajena (20 min).** Alguien lee la carta como si fuera el autor y dice qué haría.
+1. Describe el libro y su uso: quién lo lee, cómo y cuánto debe durar (15 minutos).
+2. Dibuja sus etapas y anota en cada una qué datos tienes (20 minutos).
+3. Envía o redacta preguntas al proveedor (20 minutos).
+4. Construye tres escenarios de venta con su razón (30 minutos).
+5. Compara al menos tres opciones con criterios y pesos declarados antes (40 minutos).
+6. Decide y redacta la justificación con condiciones de revisión (20 minutos).
+7. Redacta una frase publicable y una lista de lo que no se puede afirmar (15 minutos).
 
-**Entregables.** `informe-diagnostico.md`, `recomendacion.md`, `carta-autor.md`.
+**Entregables.** `ficha-impacto.md` con datos, supuestos, opciones y decisión; `preguntas-imprenta.md`.
 
 ## Ejercicios
 
-### 1. De impresión a diagnóstico
+### 1. Frases que no informan
 
-Convierte «es aburrido», «no se entiende» y «suena raro» en observaciones localizadas.
+Reescribe «libro verde», «impresión responsable» y «cero impacto».
 
-**Criterio de aceptación:** cada una con página, evidencia y efecto. **Pista:** responde «¿qué escena?» antes de escribir.
+**Criterio de aceptación:** cada reescritura tiene un hecho comprobable o se elimina. **Pista:** «cero» es casi siempre insostenible.
 
-### 2. Ordena seis problemas
+**Ejemplo resuelto de la primera frase.** «Libro verde» podría pasar a «interior impreso en papel con etiqueta FSC Reciclado, licencia comprobada antes de imprimir». Si no existe esa etiqueta ni ese comprobante, la versión honrada no añade ninguna mención. Guarda en la ficha la frase descartada y el motivo: la próxima vez que alguien la proponga, ya estará contestada.
 
-Toma seis problemas inventados y colócalos en las capas de prioridad.
+**Pista para la frase sin fundamento.** Para cada frase original escribe primero la pregunta que haría un lector desconfiado: verde respecto de qué, responsable según quién, cero en qué etapa. Tu reescritura debe contestar esa pregunta con un dato que puedas mostrar; si no lo tienes, la mejor versión es no decir nada o decir qué piensas medir.
 
-**Criterio:** explica qué dependencia existe entre al menos dos. **Solución comentada:** corregir puntuación antes de decidir si el capítulo se suprime es trabajo que puede perderse.
+### 2. Escenarios
 
-### 3. Fragmento de voz
+Calcula sobrantes para tres escenarios y dos tirajes.
 
-Reescribe el fragmento de informe para que encaje con la mirada de Rosa sin inventar datos.
+**Criterio:** muestra la resta y comenta qué escenario sostiene la decisión. **Solución comentada:** la decisión que solo funciona en el escenario alto es una apuesta, no un plan.
 
-**Criterio:** ningún hecho nuevo y se nota el punto de vista. **Pista:** qué puede ver, oír u oler ella.
+### 3. Lee la etiqueta
 
-### 4. Carta de rechazo
+Di qué asegura y qué no «FSC Mix».
 
-Redacta una para el mismo original si la copia se confirma.
+**Criterio:** menciona material certificado, reciclado o controlado y lo que queda fuera. **Pista:** no es todo de bosques certificados.
 
-**Criterio:** decisión clara, razón verificada, tono sin acusaciones de intención y puerta que no sea promesa. **Pista:** describe las coincidencias como hecho comprobado.
+### 4. Digital o papel
 
-### 5. Límite de la función
+Escribe tres preguntas cuyo dato cambiaría tu respuesta.
 
-Indica tres decisiones del caso que no tomarías y a quién irían.
+**Criterio:** son medibles. **Pista:** vida del dispositivo y número de lecturas.
 
-**Criterio:** cada una con la información que entregarías. **Pista:** el escalamiento sin datos no ayuda.
+### 5. Devoluciones
 
-### 6. Un autor que no acepta
+Propón dos medidas para reducirlas en una campaña.
 
-Responde a «mi libro es así y no lo cambio».
+**Criterio:** cada una dice quién la ejecuta y cómo se comprobará. **Pista:** pedidos iniciales y seguimiento de ventas.
 
-**Criterio:** reconoce su decisión, explica la consecuencia para la editorial y deja un camino. **Pista:** no cambies el diagnóstico por la presión.
+**Orientación para reducir devoluciones.** Una medida útil nombra quién hace qué y cuándo se mira: «La persona de ventas acuerda pedidos iniciales pequeños con las librerías nuevas y revisa a las seis semanas lo vendido antes de reponer». Compárala con «mejorar la comunicación con las librerías», que no permite saber si ocurrió. Añade la cifra que mirarás, por ejemplo ejemplares devueltos sobre enviados, y el periodo en que la compararás con la campaña anterior.
 
-**Variante adicional: agrupa síntomas.** Toma cuatro anotaciones de un mismo pasaje (voz, vocabulario, cifras, ritmo) y formula una causa probable y la verificación que la confirmaría.
+### 6. Pesos
 
-**Criterio:** la causa explica al menos tres síntomas y la verificación es realizable. **Pista:** pregunta de dónde pudo venir el texto antes de preguntar cómo mejorarlo.
+Cambia los pesos de la tabla del caso y observa si cambia la decisión.
+
+**Criterio:** explica la sensibilidad. **Pista:** si la decisión cambia con pesos razonables, dilo.
+
+**Cómo revisar el ejercicio de los pesos.** Haz tres rondas: con los pesos del caso, igualando todos a uno y dando el doble al costo. Si la misma opción gana en las tres, la decisión es robusta; si cambia, escribe qué valor la está sosteniendo. No escondas ese resultado: es exactamente lo que el equipo necesita discutir antes de firmar el pedido.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Informe lleno de comas | Se empieza por el acabado | Prioriza riesgos y estructura |
-| Acusar plagio por un indicio | Se confunde sospecha y prueba | Verifica y pregunta |
-| «Falta trabajo» sin más | Diagnóstico vago | Página, evidencia y efecto |
-| Carta ambigua | Miedo a decepcionar | Decisión al principio |
-| Promesas de publicación | Entusiasmo | Escribe qué no se compromete |
-| Ignorar a la persona real | Se lee solo como ficción | Escala antes de seguir |
-| Juzgar al autor | Frustración | Habla del texto y de conductas |
+| Mirar solo el precio por unidad | Se olvida el sobrante | Incluir almacén y devoluciones |
+| «Papel reciclado = verde» | Se ignoran otras etapas | Mirar el ciclo y el uso |
+| Logo de sello sin licencia | Desconocimiento | Verificar código y cadena de custodia |
+| Cifras sin método | Se quiere parecer riguroso | Publicar método o no dar cifra |
+| Suponer que lo digital no impacta | No se ve | Preguntar por dispositivos y uso |
+| Frases absolutas | Entusiasmo comercial | Decir hechos concretos y sus límites |
 
-El error más grave es dejar pasar el riesgo legal o ético porque la prosa gusta. El segundo es el opuesto: tachar un manuscrito entero por un problema que tiene solución, sin proponer el camino.
+El más caro es tirar de más «porque sale barato». El precio por unidad baja y el coste total puede subir, con el agravante de que la destrucción de sobrantes rara vez aparece en la hoja de cálculo original. Incluye esa línea desde el principio.
+
+El más visible es la frase verde vacía. Si un lector pregunta qué significa, deberías poder contestar con un documento. Si no puedes, no la pongas.
+
+Otro error discreto es comparar un dato medido con una estimación como si tuvieran la misma firmeza. Si la imprenta A entrega un informe de consumo y la B responde de memoria, no pongas ambos números en la misma columna sin marcarlos. La diferencia de calidad de la prueba puede pesar tanto como la diferencia de valor, y conviene que se vea.
 
 ## Autoevaluación
 
-**1. ¿Por qué no empezar por la corrección?**
+**1. ¿Por qué el tiraje es a la vez una decisión económica y ambiental?**
 
 <details><summary>Respuesta</summary>
 
-Porque el texto puede cambiar de forma o no publicarse; corregirlo antes es gastar trabajo y da una falsa señal de aceptación.
+Porque cada ejemplar no vendido consumió materiales y energía y además cuesta almacenarlo o destruirlo.
 
 </details>
 
-**2. ¿Qué haces con un cambio brusco de registro?**
+**2. ¿Qué no garantiza un sello forestal?**
 
 <details><summary>Respuesta</summary>
 
-Lo anotas como indicio, lo verificas y preguntas al autor sobre su origen, sin afirmar copia.
+No garantiza una huella total baja, ni tintas o transporte, ni que el libro se vaya a usar. Informa sobre el origen y la trazabilidad de la fibra.
 
 </details>
 
-**3. ¿Basta llamar «ficción» a un texto para eliminar riesgo sobre personas reales?**
+**3. ¿Qué diferencia FSC 100 % de FSC Mix?**
 
 <details><summary>Respuesta</summary>
 
-No. Si la persona es identificable y se le atribuyen hechos graves, puede haber riesgo; depende de la ley aplicable y hay que consultarlo.
+El primero usa material de bosques certificados; el Mix combina certificado, reciclado o madera controlada.
 
 </details>
 
-**4. ¿Qué diferencia pedir revisión de aceptar?**
+**4. ¿Cuándo la impresión bajo demanda puede ser peor?**
 
 <details><summary>Respuesta</summary>
 
-Pedir revisión no compromete la publicación; expresa interés condicionado a resolver problemas.
+Si obliga a muchos envíos pequeños, si la calidad reduce la vida útil o si no permite el formato necesario. Se compara con datos.
 
 </details>
 
-**5. ¿Dónde va la decisión en la carta?**
+**5. ¿Qué debe acompañar una cifra de emisiones?**
 
 <details><summary>Respuesta</summary>
 
-Al comienzo, después del agradecimiento concreto, para que no haya que buscarla.
+Método, alcance, supuestos, fuente y fecha. Sin ellos no es comparable.
 
 </details>
 
-**6. ¿Qué hace «autor difícil» un diagnóstico útil?**
+**6. ¿Por qué declarar los pesos antes de puntuar?**
 
 <details><summary>Respuesta</summary>
 
-Describir conductas concretas y su remedio en el proceso, sin juzgar la obra por la relación.
+Para no ajustarlos a la opción preferida y que otros puedan revisar el razonamiento.
 
 </details>
 
-**7. ¿Qué no decides como lector?**
+**7. ¿Qué haces con una afirmación que no puedes comprobar?**
 
 <details><summary>Respuesta</summary>
 
-La valoración legal, la disputa de derechos y la publicación contra la decisión de quien tiene esa responsabilidad.
+No publicarla como hecho: verificarla, precisarla como intención o retirarla.
+
+</details>
+
+**8. ¿Cómo se relaciona la durabilidad con el ambiente?**
+
+<details><summary>Respuesta</summary>
+
+Un libro que dura y circula sustituye reposiciones; reducir materiales a costa de la vida útil puede salir peor.
 
 </details>
 
@@ -412,81 +380,77 @@ La valoración legal, la disputa de derechos y la publicación contra la decisi�
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Diagnóstico editorial | editorial assessment | Descripción priorizada de fortalezas y problemas de un original. |
-| Esquema de escenas | scene outline | Lista de escenas con deseo, obstáculo y cambio. |
-| Indicio | red flag | Señal que pide verificación, no una prueba. |
-| Personaje identificable | identifiable character | Personaje reconocible como persona real. |
-| Revisión y reenvío | revise and resubmit | Invitación a revisar sin compromiso de publicar. |
-| Escalar | escalate | Pasar una decisión a quien tiene competencia. |
-| Carta de devolución | editorial letter | Comunicación al autor con decisión y camino. |
-| Aviso de contenido | content note | Advertencia sobre temas que pueden afectar al lector. |
+| Ciclo de vida | life cycle | Etapas desde la materia prima hasta el destino final. |
+| Gramaje | grammage | Peso del papel por unidad de superficie. |
+| Cadena de custodia | chain of custody | Seguimiento certificado del material a lo largo de la cadena. |
+| Tiraje | print run | Ejemplares impresos de una vez. |
+| Impresión bajo demanda | print on demand | Producción de ejemplares cuando se piden. |
+| Devolución | return | Ejemplar que vuelve del punto de venta. |
+| Ecoblanqueo | greenwashing | Afirmación ambiental engañosa o exagerada. |
+| Merma | waste | Material perdido en el proceso. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son el informe de diagnóstico, la recomendación y la carta al autor. El criterio: diagnóstico priorizado, recomendación argumentada y carta respetuosa y clara.
+El artefacto es `ficha-impacto.md`: ficha de impacto de un libro con decisiones de papel, tiraje y logística justificadas.
 
 Lista de verificación:
 
-- Nota de primera lectura.
-- Problemas con ubicación, evidencia y efecto.
-- Priorización con dependencias y quién decide.
-- Sospechas verificadas y no afirmadas sin prueba.
-- Riesgos escalados.
-- Recomendación con condiciones y lo que la cambiaría.
-- Carta de una página con decisión clara.
-- Original rotulado como ficticio y uso de IA declarado.
+- Describe el ciclo de vida del libro concreto.
+- Separa datos, supuestos y desconocidos.
+- Incluye escenarios de venta.
+- Compara opciones con criterios y pesos previos.
+- La etiqueta citada se verificó o se marca pendiente.
+- La frase pública es concreta.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Diagnóstico | Impresiones | Problemas localizados | Priorizados con dependencias |
-| Fuentes y riesgo | Ignorados o afirmados | Señalados y verificados | Escalados con datos |
-| Recomendación | Sin razón | Argumentada | Con condiciones y costo |
-| Carta | Vaga o hiriente | Clara y respetuosa | Accionable y sin promesas |
+| Datos | Opiniones | Datos y supuestos separados | Fuentes y fechas, con vacíos declarados |
+| Decisión | Solo precio | Varios criterios | Sensibilidad y condiciones de revisión |
+| Comunicación | Frases verdes | Hechos concretos | Incluye límites y vía para preguntar |
 
 ## Límites
 
-El simulador no enseña derecho ni reemplaza la lectura de especialistas en los temas tratados. La responsabilidad por difamación, intimidad, derechos de autor y permisos depende de la ley aplicable y requiere asesoría; esta clase no la ofrece.
+No se ofrece un cálculo de huella de carbono, ni valores de emisiones por libro, ni una clasificación de formatos. Esos resultados dependen de métodos y datos que varían. Las certificaciones, sus etiquetas y normas cambian; verifica en la fuente oficial y con fecha. La regulación de afirmaciones ambientales depende de la ley aplicable y no es asesoría legal.
 
-Los criterios sobre extensión, género y tono varían entre sellos. Un manuscrito rechazado aquí puede tener lugar en otra parte.
+Tampoco se tratan a fondo cuestiones sociales de la cadena de producción, como las condiciones de trabajo en las plantas, que se abordan parcialmente en la clase siguiente. Si usas IA para preparar escenarios, decláralo y comprueba cada cifra. En accesibilidad, evita que la reducción de tamaño o de gramaje haga ilegible el texto para quienes lo necesitan; sostenibilidad y lectura no deben enfrentarse.
 
-Sobre ética: cuida la dignidad del autor y de las personas retratadas. Sobre inteligencia artificial: no subas originales reales a servicios externos sin autorización; las herramientas pueden sugerir coincidencias o señalar plagio sin fundamento, así que cada hallazgo se verifica. Sobre accesibilidad: el informe usa encabezados y no depende del color.
+### ¿Debo esperar a tener datos perfectos?
 
-### ¿Debo leer el manuscrito completo si ya sé que lo rechazaré?
+No. Decide con lo que hay, anota lo que falta y revisa. La parálisis también produce decisiones, casi siempre las de costumbre.
 
-Para una carta con razones, lee lo suficiente para fundamentarlas, y di en qué medida lo hiciste. No atribuyas al libro cosas que no leíste. Si el rechazo se debe a un motivo que no requiere leer más, como que el género está fuera del catálogo, dilo así y ahorra al autor una crítica que no puedes sostener.
+### ¿Sirve de algo en una editorial de tres personas?
 
-### ¿Cuánto tiempo puedo tardar en responder?
+Sí, porque el tamaño no cambia dónde se toman las decisiones. Tres personas deciden tiraje, papel y pedidos cada semana. Una ficha de una página por libro, con datos, supuestos y sobrante real al cabo de un año, cabe en cualquier rutina. Lo que no conviene es copiar informes de grandes grupos con indicadores que nadie va a medir: elige dos o tres que puedas sostener y amplíalos cuando haya práctica. También ayuda compartir preguntas con otras editoriales pequeñas que trabajan con la misma imprenta, porque un cliente solo consigue pocas respuestas y varios juntos suelen conseguir más.
 
-Lo que se haya prometido al recibir el original, y si no se prometió, conviene fijarlo. Si vas a tardar más, avisa antes de que venza, con una fecha nueva y realista. El silencio prolongado genera la mayoría de los mensajes insistentes que luego llamamos «autor difícil».
+### ¿Y si el cliente exige una frase verde?
 
-### ¿Qué hago si el comité quiere aceptar de todos modos?
+Explica qué puedes sostener y ofrece esa redacción. Si insiste en una afirmación sin base, deja por escrito tu objeción: quien publica la frase responde de ella junto con quien la pidió.
 
-Registra tu recomendación y sus razones, especialmente las condiciones sin resolver. Si hay un riesgo legal o ético, dilo por escrito a quien pueda decidir y pide la consulta pertinente. No es tu papel bloquear por tu cuenta, pero tampoco callar un hecho que conoces. Si más tarde el problema aparece, el registro permitirá aprender sin discutir quién dijo qué.
+### ¿Un libro electrónico siempre gana?
 
-### ¿Puedo sugerir cómo arreglarlo?
-
-Sí, como opciones y señalando el costo; el autor decide. Evita reescribir el libro por él.
+No se puede afirmar en general. Depende de uso, dispositivos y vida útil.
 
 ## Fuentes
 
-- Scott Norton, *Developmental Editing*, University of Chicago Press, 2009. Qué respalda: la edición de desarrollo y el diagnóstico de estructura (sugerida, no consultada en esta versión).
-- Renni Browne y Dave King, *Self-Editing for Fiction Writers*. Qué respalda: problemas frecuentes de punto de vista, escena y voz (sugerida, no consultada en esta versión).
-- Carol Fisher Saller, *The Subversive Copy Editor*, University of Chicago Press. Qué respalda: la relación respetuosa entre quien edita y quien escribe (sugerida, no consultada en esta versión).
-- Committee on Publication Ethics (COPE), orientaciones sobre sospecha de plagio. Qué respalda: el principio de verificar y preguntar antes de concluir, desarrollado para publicaciones académicas (sugerida, no consultada en esta versión).
+- Forest Stewardship Council, etiquetas FSC, https://fsc.org/en/fsc-labels. Qué respalda: las etiquetas FSC 100 %, Reciclado y Mix y lo que significa la madera controlada (oficial, consultada el 2026-12-27).
+- Programme for the Endorsement of Forest Certification (PEFC), documentación de cadena de custodia. Qué respalda: la existencia de otro sistema de certificación forestal; verificar alcance y vigencia (sugerida, no consultada en esta versión).
+- ISO 14040, *Environmental management: Life cycle assessment, principles and framework*. Qué respalda: el enfoque de ciclo de vida (sugerida, no consultada en esta versión).
+- ISO 14021, *Environmental labels and declarations: self-declared environmental claims*. Qué respalda: requisitos para afirmaciones ambientales autodeclaradas (sugerida, no consultada en esta versión).
+- Book Industry Study Group y organizaciones gremiales, orientaciones sobre sostenibilidad en la edición. Qué respalda: la existencia de guías del sector; verificar vigencia (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Retoma Lectura de manuscritos ajenos y Corrección y edición profesional; usa las Rúbricas de evidencia y el Registro de errores y mejora continua, y deja material para el Portafolio profesional del editor, siempre con datos ficticios.
+Esta clase aplica Cadena de suministro, distribución y ventas y Costos de producción de un libro a una decisión con criterios éticos, y usa lo aprendido en Tipografía, diseño y producción física sobre papeles y formatos. La exigencia de decir hechos comprobables continúa la de Transparencia en el uso de IA.
 
-El siguiente paso es Simulador: lanzamiento de un libro. Supón que el manuscrito superó la revisión: ahora hay que coordinar fechas, metadatos, distribución y mensajes, y la honestidad que mostraste en la carta debe mantenerse en la publicidad.
+El siguiente paso es Condiciones laborales en la cadena editorial. Miraremos a las personas que editan, traducen, ilustran e imprimen. Guarda `ficha-impacto.md`: sus criterios pueden entrar en la política institucional.
 
 ---
 
 <div align="center">
 
-**[← Clase 49.08](../../49/08/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.10 →](../../49/10/README.md)**
+**[← Clase 49.08](../../49/08/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.10 →](../../49/10/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

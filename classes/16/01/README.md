@@ -406,12 +406,12 @@ Las convenciones varían: algunos autores usan «lenguaje» y «lengua» de form
 
 ## Fuentes
 
-- W. Tecumseh Fitch, *The Evolution of Language*, Cambridge University Press, 2010. Qué respalda: la revisión de indicios e hipótesis (sugerida, no consultada en esta versión).
-- Michael C. Corballis, *From Hand to Mouth*, Princeton University Press, 2002. Qué respalda: la hipótesis gestual (sugerida, no consultada en esta versión).
-- Michael Tomasello, *Origins of Human Communication*, MIT Press, 2008. Qué respalda: la cooperación y las intenciones compartidas (sugerida, no consultada en esta versión).
-- Robin Dunbar, *Grooming, Gossip, and the Evolution of Language*, 1996. Qué respalda: la hipótesis social del acicalamiento (sugerida, no consultada en esta versión).
-- Robert C. Berwick y Noam Chomsky, *Why Only Us*, MIT Press, 2016. Qué respalda: la propuesta de la capacidad combinatoria (sugerida, no consultada en esta versión).
-- Steven Pinker y Paul Bloom, «Natural language and natural selection», *Behavioral and Brain Sciences*, 1990. Qué respalda: la defensa de una evolución gradual (sugerida, no consultada en esta versión).
+- W. Tecumseh Fitch, *The Evolution of Language*, Cambridge University Press, 2010. Qué respalda: la revisión de indicios e hipótesis. (ficha confirmada: https://openlibrary.org/works/OL15543439W; consultada el 2026-12-27; contenido no consultado).
+- Michael C. Corballis, *From Hand to Mouth*, Princeton University Press, 2002. Qué respalda: la hipótesis gestual. (ficha confirmada: https://openlibrary.org/works/OL4455473W; consultada el 2026-12-27; contenido no consultado).
+- Michael Tomasello, *Origins of Human Communication*, MIT Press, 2008. Qué respalda: la cooperación y las intenciones compartidas. (ficha confirmada: https://openlibrary.org/works/OL15251118W; consultada el 2026-12-27; contenido no consultado).
+- Robin Dunbar, *Grooming, Gossip, and the Evolution of Language*, 1996. Qué respalda: la hipótesis social del acicalamiento. (ficha confirmada: https://openlibrary.org/works/OL3264648W; consultada el 2026-12-27; contenido no consultado).
+- Robert C. Berwick y Noam Chomsky, *Why Only Us*, MIT Press, 2016. Qué respalda: la propuesta de la capacidad combinatoria. (ficha confirmada: https://openlibrary.org/works/OL17722512W; consultada el 2026-12-27; contenido no consultado).
+- Steven Pinker y Paul Bloom, «Natural language and natural selection», *Behavioral and Brain Sciences*, 1990. Qué respalda: la defensa de una evolución gradual. (ficha confirmada: https://api.crossref.org/works/10.1017/S0140525X00081061; consultada el 2026-12-27; contenido no consultado).
 
 ## Conexiones y siguiente paso
 

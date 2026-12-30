@@ -1,140 +1,362 @@
 {
  "parte": 36,
- "resumen": "Entender los derechos que recaen sobre una obra y manejarlos con método: titularidad, contratos, licencias, permisos, límites, infracciones y datos personales.",
+ "resumen": "Aprendes a pasar un texto al oído: adaptarlo, narrarlo, grabarlo, entregarlo con estándares técnicos y publicarlo respetando derechos, accesibilidad y costos.",
  "trata": [
-  "Este bloque explica los derechos que nacen cuando alguien crea una obra y cómo se gestionan en el mundo del libro. No convierte a nadie en abogado. Enseña a reconocer qué derechos existen, quién los tiene, cómo se ceden o se licencian, cuándo hacen falta permisos y cuándo conviene consultar a un profesional del derecho.",
-  "La primera mitad cubre los fundamentos: principios del derecho de autor, derechos morales y patrimoniales, titularidad y obra por encargo, plazos de protección y dominio público, y las excepciones y límites como la cita, la parodia y la educación. Con esas bases se entiende por qué un autor conserva ciertas facultades aun después de firmar un contrato.",
-  "La segunda mitad pasa a la práctica contractual y comercial. Se estudian las cláusulas del contrato de edición, la diferencia entre cesión y licencia, los derechos subsidiarios de traducción, audio y adaptación, los derechos audiovisuales, las licencias abiertas, los registros y la gestión colectiva. También se trata cómo pedir permisos para imágenes, textos y música.",
-  "El bloque aborda además temas actuales: plagio, apropiación e inspiración, marcas y títulos, piratería, plataformas digitales, inteligencia artificial, protección de datos y derechos de información, difamación y privacidad. Cierra con contratos modelo, negociación y un proyecto en el que se construye la matriz de derechos de un título.",
-  "Las leyes cambian según el país y la época, y las decisiones judiciales matizan su aplicación. Por eso el bloque enseña a identificar la pregunta jurídica y a contrastar con la ley aplicable, sin ofrecer respuestas universales. Nada de lo que aquí se explica es asesoría legal."
+  "Este bloque trata del libro que se escucha. Un audiolibro no es un texto leído en voz alta sin más: es una obra distinta, con ritmo, silencios y recursos propios, que se produce con voz, estudio, edición y entrega técnica. El bloque recorre todo ese proceso para que puedas producir, dirigir o contratar un audiolibro con criterio.",
+  "La primera mitad se ocupa del medio y de la preparación. Revisa la historia y el mercado del audiolibro, enseña a adaptar un texto para el oído, a narrar con voz, interpretación y ritmo, a dirigir una narración y a preparar el guion de grabación. Cada clase muestra qué decisiones se toman antes de encender el micrófono y por qué importan.",
+  "La segunda mitad cubre la producción y la vida comercial. Trata el estudio y la acústica, la grabación, la edición y la masterización, los estándares de entrega, los metadatos, el podcast narrativo y la ficción sonora, el radioteatro, las voces sintéticas, los contratos con narradores, los costos, la accesibilidad y el marketing.",
+  "El bloque no te vuelve ingeniero de sonido ni actor. Te da el mapa completo para entender qué hace cada persona del equipo, qué se puede verificar en un archivo de audio y qué decisiones son artísticas, técnicas, legales o económicas. Termina con un capítulo de audiolibro producido y entregable."
  ],
  "lugar": [
-  "Este bloque se apoya en Construcción integral de un libro, Autor profesional y negocio y Autopublicación y plataformas online, donde aparecen ya contratos, identificadores, permisos y condiciones de plataformas. Da por sabido que has trabajado con un libro real o simulado y que reconoces las etapas de producción.",
-  "Habilita La editorial como empresa y Dirección y gerencia editorial, que dependen de la gestión de catálogo y de derechos. También se relaciona con Localización, traducción e internacionalización, con Adaptación, transmedia y narrativa multiformato y con Ética, sostenibilidad y responsabilidad editorial, porque cada una requiere saber qué se puede hacer con una obra y qué no.",
-  "Conviene cursarlo antes de firmar o redactar contratos, de pedir permisos o de publicar contenido ajeno, y repasarlo cuando se prepara una traducción, una adaptación o la edición de un libro con muchas imágenes."
+  "Este bloque viene después de Corrección y edición profesional (parte 19), porque un texto destinado a la narración debe estar limpio antes de grabarse; un error de texto grabado es caro de corregir. Se apoya también en Digital publishing, EPUB y accesibilidad (parte 27), donde se trata la accesibilidad del libro digital, y en IA aplicada al ecosistema editorial (parte 33), que introduce la voz sintética y su uso responsable.",
+  "Da por sabido que entiendes el recorrido editorial de un libro y que conoces nociones de metadatos y de derechos. No pide formación en sonido; las ideas técnicas se explican con ejemplos y comprobaciones que se hacen con programas de edición de uso común.",
+  "Habilita Metadatos, identificadores y descubribilidad (parte 28) aplicados al audio, Propiedad intelectual y derechos (parte 37) con los derechos de grabación y de interpretación, Marketing del libro y comunidad (parte 41) para la promoción del audiolibro, y Adaptación, transmedia y narrativa multiformato (parte 45), donde el audio es un formato más de una obra."
  ],
- "prerrequisitos": [20, 22, 23],
+ "prerrequisitos": [
+  19,
+  27,
+  33
+ ],
  "antes": [
-  "Necesitas una carpeta con un título real o simulado y todos sus materiales: manuscrito, ilustraciones, citas, imágenes y cualquier contrato existente. Ten a mano la ley de propiedad intelectual de tu país y un tratado internacional de referencia. Lleva un registro de fuentes con fecha de consulta, porque las normas cambian. Prepara también una hoja de cálculo para la matriz de derechos.",
-  "Usa las plantillas del programa para la matriz de derechos, la solicitud de permiso y la lista de verificación de contrato. Si empleas inteligencia artificial para resumir leyes o redactar cláusulas, decláralo en tu bitácora y recuerda que estos sistemas pueden inventar artículos o confundir países: toda afirmación jurídica debe comprobarse en la norma. Nada de lo que prepares sustituye la revisión de un abogado."
+  "Necesitas un texto propio o libre de derechos de unas dos o tres páginas para usar como material de práctica, unos auriculares cerrados y una forma de grabar y editar audio. Basta un teléfono o un micrófono sencillo y un editor gratuito; el bloque explica cómo mejorar el entorno sin gastar. Reserva un espacio silencioso, como un armario con ropa colgada, para las pruebas.",
+  "Adquiere tres hábitos: escuchar siempre con auriculares antes de dar por buena una grabación, guardar el archivo original sin procesar antes de editar y fechar cada versión. Usa las plantillas del repositorio para el guion de grabación y para el contrato con el narrador. Si usas voz sintética o IA en cualquier fase, regístralo con la plantilla de declaración de uso de IA y confirma el permiso sobre la voz empleada."
  ],
  "fases": [
-  {"nombre": "Fundamentos: derechos, titularidad, plazos y límites", "desde": 1, "hasta": 5, "color": "amber"},
-  {"nombre": "Contratos, cesiones y derechos derivados", "desde": 6, "hasta": 12, "color": "blue"},
-  {"nombre": "Permisos, infracciones y entornos digitales", "desde": 13, "hasta": 20, "color": "green"},
-  {"nombre": "Negociación e integración", "desde": 21, "hasta": 22, "color": "violet"}
+  {
+   "nombre": "El medio, el texto y la voz",
+   "desde": 1,
+   "hasta": 6,
+   "color": "amber"
+  },
+  {
+   "nombre": "Producción técnica y entrega",
+   "desde": 7,
+   "hasta": 10,
+   "color": "blue"
+  },
+  {
+   "nombre": "Formatos, voces y derechos",
+   "desde": 11,
+   "hasta": 14,
+   "color": "green"
+  },
+  {
+   "nombre": "Negocio, accesibilidad y proyecto",
+   "desde": 15,
+   "hasta": 18,
+   "color": "violet"
+  }
  ],
  "clases": [
-  {"t": "Derecho de autor: principios", "d": "¿Qué protege el derecho de autor y qué no? Se explica que protege la expresión original de una obra, no las ideas, los hechos ni los métodos, y que la protección nace con la creación en la mayoría de los sistemas. Ejemplo: dos novelas pueden tratar de un naufragio, pero solo cada texto concreto está protegido. Cuesta separar idea de expresión. Se presentan el Convenio de Berna y las leyes nacionales como marco. Abre el bloque y se conecta con Derechos morales y patrimoniales.", "e": "Resumen propio de principios con cinco ejemplos de lo protegido y lo no protegido"},
-  {"t": "Derechos morales y patrimoniales", "d": "¿Qué facultades tiene un autor sobre su obra? Los derechos morales protegen el vínculo personal: reconocimiento de autoría e integridad de la obra, entre otros. Los patrimoniales permiten explotar la obra económicamente: reproducir, distribuir, comunicar, traducir. Ejemplo: un autor cede la edición pero sigue figurando como tal. Cuesta que el alcance de los derechos morales varía según el país. Se conecta con Cesión, licencia y reversión de derechos y con Contrato de edición: cláusulas.", "e": "Cuadro de derechos morales y patrimoniales con un ejemplo editorial de cada uno"},
-  {"t": "Obra, titularidad y obra por encargo", "d": "¿Quién es el titular de una obra? Generalmente el autor, pero hay casos de obra colectiva, coautoría, obra por encargo y creación en relación laboral. Ejemplo: un diseñador que realiza una portada por encargo de la editorial. Cuesta que las reglas varían según el país y que el contrato debe aclarar lo que la ley deja abierto. Depende de la ley aplicable. Se conecta con Contrato de edición: cláusulas y con Permisos de imágenes, textos y música.", "e": "Matriz de titularidad de los elementos de un libro: texto, portada, ilustraciones y fotos"},
-  {"t": "Plazos de protección y dominio público", "d": "¿Hasta cuándo dura la protección y qué pasa después? En muchos países el plazo general es la vida del autor más un número de años que varía por ley, y luego la obra pasa al dominio público. Ejemplo: reeditar una novela cuyo autor falleció hace muchas décadas. Cuesta que traducciones, ediciones críticas e ilustraciones pueden tener titulares distintos. Hay que verificar el plazo en el país correspondiente. Se conecta con Excepciones y límites: cita, parodia, educación y con Copyright, copyleft y Creative Commons.", "e": "Tabla de plazos de tres países para un mismo autor con fuente legal citada"},
-  {"t": "Excepciones y límites: cita, parodia, educación", "d": "¿Cuándo se puede usar una obra sin permiso? La ley establece excepciones, como la cita con fines de crítica o estudio, usos educativos, parodia y accesibilidad para personas con discapacidad, siempre con condiciones. Ejemplo: citar un párrafo breve con su fuente en un ensayo. Cuesta que la extensión, el fin y el país cambian lo permitido. No hay un número mágico de palabras. Se conecta con Plagio, apropiación e inspiración y con Permisos de imágenes, textos y música.", "e": "Análisis de cinco casos de uso con decisión, fundamento y duda pendiente"},
-  {"t": "Contrato de edición: cláusulas", "d": "¿Qué dice un contrato entre autor y editorial? Se estudian objeto, derechos cedidos, territorio, idioma, plazo, remuneración, anticipo, entrega, obligaciones de publicar, cuentas, devoluciones y terminación. Ejemplo: una cláusula de territorio que limita la venta a un país. Cuesta leer con atención y no firmar bajo presión. Los contratos se negocian y la ley fija mínimos en algunos países. Es la base de Cesión, licencia y reversión de derechos y de Contratos modelo y negociación.", "e": "Lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor"},
-  {"t": "Cesión, licencia y reversión de derechos", "d": "¿Se vende la obra o se autoriza su uso? La cesión transfiere derechos y la licencia autoriza usos concretos, con alcance, plazo y territorio. La reversión devuelve los derechos al autor, por ejemplo si el libro se agota o no se explota. Ejemplo: licencia exclusiva por cinco años. Cuesta distinguir exclusiva de no exclusiva y entender qué queda con el autor. Se conecta con Derechos subsidiarios: traducción, audio, adaptación.", "e": "Redacción de una cláusula de reversión con condiciones y plazos justificados"},
-  {"t": "Derechos subsidiarios: traducción, audio, adaptación", "d": "¿Qué otros derechos tiene una obra además de la edición impresa? Se tratan traducción, audiolibro, edición digital, club de lectores, extractos y adaptación. Ejemplo: vender los derechos de traducción a una editorial extranjera mediante una agencia. Cuesta decidir qué derechos ceder con el contrato principal y cuáles reservar. Se conecta con Localización, traducción e internacionalización y con Audiolibro y oralidad.", "e": "Inventario de derechos subsidiarios de un título con estado, titular y posible comprador"},
-  {"t": "Derechos audiovisuales y derivados", "d": "¿Qué se necesita para llevar un libro al cine, la televisión, el teatro o a productos derivados? Se revisan opciones, cesiones, participación del autor, derechos de personajes y de marca. Ejemplo: un contrato de opción que reserva la obra por un tiempo para desarrollar un proyecto. Cuesta valorar un derecho que aún no se explota. Se conecta con Adaptación libro, cine, serie, teatro y con Adaptación, transmedia y narrativa multiformato.", "e": "Esquema de contrato de opción con plazos, pagos y derechos reservados por el autor"},
-  {"t": "Copyright, copyleft y Creative Commons", "d": "¿Qué licencias permiten compartir y reutilizar? Se compara el modelo de reserva de derechos, el copyleft que obliga a compartir bajo las mismas condiciones y las licencias Creative Commons con sus condiciones de atribución, uso no comercial, sin obra derivada y compartir igual. Ejemplo: publicar un libro de texto con licencia abierta. Cuesta elegir una licencia sin entender sus efectos. Se conecta con Plazos de protección y dominio público y con Edición educativa, técnica y especializada.", "e": "Elección razonada de una licencia para un título con pros, contras y texto de aviso"},
-  {"t": "Registros de obra y depósito", "d": "¿Hay que registrar una obra para protegerla? En general la protección nace sin registro, pero registrar facilita la prueba de autoría y de titularidad, y el depósito legal cumple una función de preservación. Ejemplo: registro en el organismo de derechos intelectuales y depósito en la biblioteca nacional según la ley aplicable. Cuesta distinguir registro de depósito legal e ISBN. Se conecta con ISBN, ASIN, sello y ediciones y con Bibliotecología, catalogación y preservación.", "e": "Guía de trámites de registro y depósito de un país con organismos, plazos y costos verificados"},
-  {"t": "Gestión colectiva y sociedades de autores", "d": "¿Quién cobra por usos que el autor no puede controlar uno a uno? Las sociedades de gestión colectiva administran derechos como reprografía, préstamo, copia privada y ejecución pública, según el país. Ejemplo: fotocopias de un libro en una universidad. Cuesta saber cuándo afiliarse y qué se cede. Se conecta con Excepciones y límites: cita, parodia, educación y con Bibliotecas, escuela y mediación lectora.", "e": "Ficha comparativa de dos sociedades de gestión con servicios, requisitos y cesiones"},
-  {"t": "Permisos de imágenes, textos y música", "d": "¿Cómo se pide autorización para incluir material ajeno? Se identifica el titular, se define uso, territorio, plazo, medios y formato, se negocia el precio y se guarda constancia. Ejemplo: pedir permiso para reproducir un poema entero en un libro. Cuesta rastrear titulares y reconocer que el permiso de una imagen no siempre incluye su uso comercial. Se conecta con Obra, titularidad y obra por encargo y con la Auditoría prepublicación en Autopublicación y plataformas online.", "e": "Carta de solicitud de permiso y registro de permisos para un libro con material ajeno"},
-  {"t": "Plagio, apropiación e inspiración", "d": "¿Dónde termina la influencia y empieza la copia? Se distinguen plagio, copia sustancial, apropiación artística, homenaje e inspiración, y se muestran criterios habituales de análisis. Ejemplo: dos textos con una trama parecida pero distinta expresión. Cuesta separar el ámbito jurídico del ético y del académico. Se conecta con Ética básica: autoría, citas y plagio en Fundamentos de escritura y con Derecho de autor: principios.", "e": "Informe comparativo de dos textos con criterios de similitud y conclusión prudente"},
-  {"t": "Marcas, títulos y nombres", "d": "¿Se puede proteger un título o un nombre de personaje? Los títulos sueltos suelen tener protección limitada por derecho de autor, pero pueden protegerse como marca o por competencia desleal en ciertos casos. Ejemplo: una colección con nombre registrado como marca. Cuesta que la protección depende del país y de la clase de producto. Se conecta con Derechos audiovisuales y derivados y con Metadatos, identificadores y descubribilidad.", "e": "Búsqueda previa de un título y nombre de colección con resultados y riesgos"},
-  {"t": "Piratería y gestión de infracciones", "d": "¿Qué se hace cuando alguien copia o distribuye un libro sin permiso? Se revisan formas de infracción, avisos de retirada a plataformas, cartas de requerimiento y acciones legales, y el costo y el efecto real de cada una. Ejemplo: solicitar la baja de un archivo en un sitio de descargas. Cuesta decidir cuándo vale la pena actuar. Se conecta con Derechos y plataformas digitales y con Cadena de suministro, distribución y ventas.", "e": "Protocolo de respuesta a una infracción con pasos, plantillas y criterios de escalada"},
-  {"t": "Derechos y plataformas digitales", "d": "¿Cómo se aplican los derechos en tiendas, redes y servicios de contenido? Se tratan términos de servicio, licencias que el autor otorga a la plataforma, filtros, mecanismos de notificación y retirada, y responsabilidad de intermediarios. Ejemplo: leer qué licencia concede un autor al subir un texto a una plataforma de lectura. Cuesta que los términos cambian. Hay que verificar vigencia. Se conecta con Autopublicación y plataformas online.", "e": "Resumen de los términos de dos plataformas con licencias concedidas y fecha de consulta"},
-  {"t": "Derechos e inteligencia artificial", "d": "¿Qué ocurre con la autoría y los derechos cuando interviene una IA? La clase presenta preguntas abiertas: entrenamiento con obras protegidas, autoría de textos o imágenes generadas, uso de voces y estilos, y políticas de plataformas. Ejemplo: contrato que prohíbe usar el libro para entrenar modelos. Cuesta que la ley y la jurisprudencia están en evolución y varían por país. Se conecta con IA aplicada al ecosistema editorial y con Plagio, apropiación e inspiración.", "e": "Cláusula de IA para un contrato con permisos, prohibiciones y declaración de uso"},
-  {"t": "Protección de datos de autores y lectores", "d": "¿Cómo se manejan los datos personales en una editorial? Se tratan principios de legalidad, finalidad, consentimiento, minimización, seguridad y derechos de las personas, y casos como listas de correo, ventas directas y contratos con autores. Ejemplo: recoger correos para un boletín con consentimiento claro. Cuesta que la ley varía según el país y que algunas se aplican fuera de su territorio. Se conecta con Ventas directas y suscripciones y con Investigación de lectores y encuestas.", "e": "Registro de tratamientos de datos de una editorial con finalidad, base y plazo"},
-  {"t": "Derecho a la información, difamación y privacidad", "d": "¿Hasta dónde se puede contar la vida de personas reales? Se estudia el equilibrio entre libertad de expresión, derecho a la información, honra, vida privada e imagen. Ejemplo: una biografía o una novela con personajes reconocibles. Cuesta que las reglas y la jurisprudencia varían, y que la verdad no siempre basta. Se recomienda revisión legal previa en casos sensibles. Se conecta con Periodismo y con Ética, sostenibilidad y responsabilidad editorial.", "e": "Lista de verificación de riesgo legal para un manuscrito con personas reales"},
-  {"t": "Contratos modelo y negociación", "d": "¿Cómo se prepara y se negocia un contrato? Se revisan modelos de contratos de edición, de cesión, de traducción y de ilustración, y se enseña a identificar puntos negociables, a priorizar y a documentar acuerdos. Ejemplo: negociar plazo de reversión y territorio. Cuesta separar lo irrenunciable de lo flexible. Un modelo no reemplaza el asesoramiento de un abogado. Retoma Contrato de edición: cláusulas y Cesión, licencia y reversión de derechos.", "e": "Contrato modelo comentado con puntos negociables y propuesta alternativa"},
-  {"t": "Proyecto: matriz de derechos de un título", "d": "Entrega una matriz de derechos de un título real o simulado. Debe listar cada elemento (texto, traducción, portada, ilustraciones, citas, fotos, música, datos personales), su titular, la base jurídica del uso, el permiso o contrato, el territorio, el plazo, las licencias y los riesgos pendientes. Criterio de aceptación: cada fila con fuente o documento de respaldo y un resumen de pasos antes de publicar. Cuesta ser exhaustivo. Usa todo lo visto desde Derecho de autor: principios.", "e": "Matriz de derechos completa con documentos de respaldo y plan de riesgos"}
+  {
+   "t": "Historia del audiolibro",
+   "d": "¿De dónde viene el libro que se escucha? La clase recorre la tradición oral, la lectura en voz alta, las grabaciones para personas ciegas, los discos y casetes, el paso al formato digital y el crecimiento en plataformas. El hilo central es que cada soporte cambió quién escuchaba, dónde y cuánto duraba una obra. Un ejemplo: las lecturas para personas con discapacidad visual mostraron que escuchar es una forma plena de leer. Lo que cuesta es no tomar el audiolibro como invento reciente. Se conecta con Mercado y plataformas de audiolibros e Historia del libro y de la edición (parte 42).",
+   "e": "Línea de tiempo comentada con diez hitos del audiolibro y la fuente de cada uno."
+  },
+  {
+   "t": "Mercado y plataformas de audiolibros",
+   "d": "¿Cómo llega un audiolibro al oyente? La clase describe los canales: tiendas, suscripciones, bibliotecas, plataformas propias y venta directa, y cómo se reparte el ingreso en cada modelo. Verás qué géneros y duraciones suelen funcionar y por qué un catálogo en español tiene condiciones distintas de uno en inglés. Las políticas y porcentajes de cada plataforma cambian, hay que verificar su vigencia. Un ejemplo es comparar si un título conviene en exclusiva o en varios canales. Prepara Costos y modelos de negocio y Metadatos y archivos de audio.",
+   "e": "Cuadro comparativo de tres plataformas con condiciones, formato exigido y fecha de consulta."
+  },
+  {
+   "t": "Adaptar un texto para el oído",
+   "d": "Lo que se lee bien no siempre se escucha bien. La clase muestra cómo preparar el texto: frases largas con incisos que el oído pierde, notas al pie, tablas, listas e imágenes que no se pueden oír, y cifras o siglas difíciles de pronunciar. Un ejemplo: una nota al pie se convierte en una frase integrada o se omite con acuerdo del autor. Lo difícil es respetar la obra al cambiarla. Conviene tener el permiso del titular. Enlaza con Guion de grabación y preparación del texto y con Accesibilidad en audio.",
+   "e": "Versión adaptada de un capítulo con lista de cambios, justificación y aprobación del autor."
+  },
+  {
+   "t": "Narración: voz, interpretación y ritmo",
+   "d": "¿Qué hace buena a una narración? La clase trata respiración, dicción, volumen, pausas, tono y los límites entre narrar e interpretar. Un narrador de novela distingue personajes sin caricaturizarlos; uno de no ficción busca claridad y calidez. Ejemplo: leer un diálogo con dos cambios sutiles de timbre en lugar de voces exageradas. Lo que cuesta es sostener la energía durante horas sin vicios de entonación. Practicarás con un pasaje y compararás grabaciones. Se enlaza con Dirigir una narración y con Oratoria y entrevista (parte 18).",
+   "e": "Grabación de dos minutos de un pasaje con ficha de decisiones de voz y ritmo."
+  },
+  {
+   "t": "Dirigir una narración",
+   "d": "El director de audiolibro cuida que el resultado sirva a la obra. La clase explica su papel: preparar al narrador, escuchar tomas, señalar errores de lectura, de pronunciación y de continuidad, y decidir cuándo repetir. Ejemplo: detectar que un personaje cambió de tono sin motivo entre dos sesiones y repetir el pasaje. Cuesta dar indicaciones claras sin imponer una interpretación. Se trabaja con una hoja de seguimiento. Depende de Narración: voz, interpretación y ritmo y de Guion de grabación y preparación del texto.",
+   "e": "Hoja de dirección de una sesión con tomas, correcciones pedidas y decisiones finales."
+  },
+  {
+   "t": "Guion de grabación y preparación del texto",
+   "d": "Antes de grabar se prepara un guion que anticipa problemas. La clase enseña a marcar el texto con pausas, énfasis y pronunciaciones, a elaborar una lista de nombres propios y términos extranjeros, a definir voces de personajes y a dividir el trabajo en sesiones. Ejemplo: consultar cómo se pronuncia un topónimo antes de grabar cuatro horas. Lo habitual es descubrir las dudas en plena sesión. Se une con Adaptar un texto para el oído y con Estudio, equipo y acústica.",
+   "e": "Guion marcado de un capítulo con glosario de pronunciación y plan de sesiones."
+  },
+  {
+   "t": "Estudio, equipo y acústica",
+   "d": "El sonido de una grabación depende más del espacio que del micrófono. La clase explica cómo el eco, el ruido de fondo y las reflexiones deterioran la voz, y cómo reducirlos con materiales blandos y buena ubicación. Verás qué hace un micrófono, una interfaz de audio y un filtro antipop, y cuándo vale la pena invertir. Un ejemplo: grabar en un armario cubierto con mantas puede superar a una sala vacía con mejor micrófono. Lo que cuesta es oír el defecto sin prueba. Prepara Grabación, edición y masterización.",
+   "e": "Informe de prueba del espacio con nivel de ruido, eco y mejoras aplicadas, con audios antes y después."
+  },
+  {
+   "t": "Grabación, edición y masterización",
+   "d": "Tres etapas con objetivos distintos. En la grabación se capta una voz limpia y a nivel adecuado; en la edición se eliminan errores, respiraciones excesivas y ruidos y se unen tomas; en la masterización se ajusta el volumen y la uniformidad para cumplir la entrega. Ejemplo: un capítulo con sesiones en días distintos exige igualar timbre y nivel. Lo difícil es no sobreprocesar la voz. Se verifica con medidores y con escucha. Se apoya en Estudio, equipo y acústica y alimenta Estándares técnicos de entrega (ACX y otros).",
+   "e": "Capítulo editado y masterizado con archivo original, archivo final y registro de procesos aplicados."
+  },
+  {
+   "t": "Estándares técnicos de entrega (ACX y otros)",
+   "d": "Las plataformas exigen parámetros técnicos para aceptar un archivo: formato, nivel de volumen, ruido de fondo, silencios al inicio y fin, y estructura de capítulos. La clase explica qué mide cada requisito y cómo comprobarlo con un analizador. ACX es un caso conocido, pero las especificaciones cambian y hay que verificarlas en la fuente oficial. Ejemplo: un archivo rechazado por ruido de fondo se corrige con mejor registro, no con más filtros. Se conecta con Grabación, edición y masterización y con Metadatos y archivos de audio.",
+   "e": "Informe de verificación técnica de un archivo contra los requisitos de una plataforma, con fecha."
+  },
+  {
+   "t": "Metadatos y archivos de audio",
+   "d": "Un audiolibro necesita datos que lo identifiquen y lo hagan encontrable: título, autoría, narración, duración, idioma, sinopsis, materia y portada con medidas propias. La clase explica cómo se incrustan en el archivo y cómo se declaran a las plataformas, y cómo se nombran y organizan los capítulos. Un error de narrador mal escrito dificulta la búsqueda del oyente. Se relaciona con Metadatos, identificadores y descubribilidad (parte 28) y con Estándares técnicos de entrega (ACX y otros).",
+   "e": "Hoja de metadatos completa de un audiolibro y estructura de carpetas y nombres de archivo."
+  },
+  {
+   "t": "Podcast narrativo y ficción sonora",
+   "d": "El podcast narrativo cuenta con voz, música y efectos una historia o una investigación, y la ficción sonora crea mundos solo con sonido. La clase analiza guion, estructura en episodios, uso del silencio, música y mezcla, y las diferencias con un audiolibro. Ejemplo: en una escena de ficción sonora, el sonido de una puerta puede sustituir una descripción entera. Lo difícil es no saturar. Se usa material sonoro con licencia y se cita su origen. Se conecta con Radioteatro y dramatización y con Adaptación, transmedia y narrativa multiformato (parte 45).",
+   "e": "Guion y boceto sonoro de un episodio de tres minutos con lista de sonidos y licencias."
+  },
+  {
+   "t": "Radioteatro y dramatización",
+   "d": "El radioteatro dramatiza una obra con reparto, narración mínima y recursos sonoros. La clase explica cómo adaptar un relato a diálogos, cómo se diferencian personajes solo por la voz, cómo se dirige un reparto y cómo se mezclan efectos y música sin tapar las palabras. Ejemplo: convertir un cuento corto en una escena con tres voces y un ambiente. Cuesta mantener claro quién habla. Se basa en Dirigir una narración y se vincula con Guion, dramaturgia y escritura audiovisual (parte 46).",
+   "e": "Guion dramatizado de una escena con reparto, indicaciones sonoras y grabación de prueba."
+  },
+  {
+   "t": "Voces sintéticas: ventajas, riesgos y ética",
+   "d": "Una voz sintética genera locución a partir de texto y puede abaratar y acelerar una producción. La clase examina qué logra y qué no: errores de entonación, falta de interpretación, pronunciaciones erróneas. Trata también el consentimiento y la compensación cuando se clona la voz de una persona, el aviso al oyente de que la voz es sintética y las reglas de cada plataforma, que cambian. Ejemplo: decidir si usar voz sintética para una guía técnica pero no para una novela. Se apoya en IA aplicada al ecosistema editorial (parte 33).",
+   "e": "Política escrita de uso de voz sintética con casos permitidos, aviso al oyente y consentimiento requerido."
+  },
+  {
+   "t": "Derechos de audio y contratos con narradores",
+   "d": "Un audiolibro involucra derechos del texto, de la grabación y de la interpretación. La clase explica qué se debe pedir al titular del libro, qué cede o conserva el narrador, y qué modelos de pago existen: tarifa fija, reparto de regalías o mixto. Ejemplo: un contrato que no aclare si la grabación sirve para otras plataformas genera conflictos. Los contratos y leyes dependen de la jurisdicción y esto no es asesoría legal. Se conecta con Propiedad intelectual y derechos (parte 37) y con Costos y modelos de negocio.",
+   "e": "Borrador de contrato con narrador con cláusulas de cesión, pago, plazos y crédito, para revisión profesional."
+  },
+  {
+   "t": "Costos y modelos de negocio",
+   "d": "Producir un audiolibro cuesta tiempo de narración, dirección, edición y masterización, y su retorno depende del canal. La clase enseña a elaborar un presupuesto por hora terminada, a calcular cuánto debe venderse para recuperar la inversión y a comparar tarifa fija con reparto de regalías. Ejemplo: un libro de cincuenta mil palabras supone muchas horas de trabajo detrás de pocas horas de audio. Lo difícil es estimar demanda. Las condiciones de las plataformas cambian y se verifican. Se apoya en Mercado y plataformas de audiolibros.",
+   "e": "Presupuesto de producción y proyección de retorno de un título, con supuestos explícitos."
+  },
+  {
+   "t": "Accesibilidad en audio",
+   "d": "El audio amplía la lectura para personas ciegas, con baja visión, dislexia o dificultades de lectura, pero también tiene barreras: personas sordas o con problemas de audición requieren transcripción. La clase trata navegación por capítulos, velocidad de reproducción, descripción de elementos no verbales y la oferta de transcripciones o texto alternativo. Ejemplo: anunciar verbalmente el contenido de una tabla que no puede leerse. Lo habitual es pensar la accesibilidad al final. Se relaciona con Digital publishing, EPUB y accesibilidad (parte 27).",
+   "e": "Lista de verificación de accesibilidad de un audiolibro con transcripción y navegación probadas."
+  },
+  {
+   "t": "Marketing de audiolibros",
+   "d": "¿Cómo se da a conocer un audiolibro? La clase trata el uso de muestras de audio, la ficha en plataformas, el trabajo con el narrador como parte de la promoción, las reseñas, las listas y la combinación con el libro impreso o digital. Ejemplo: una muestra de dos minutos del pasaje más intenso suele decir más que una descripción. Se evita la manipulación de reseñas. Cuesta medir qué acciones funcionan. Se vincula con Marketing del libro y comunidad (parte 41) y con Metadatos y archivos de audio.",
+   "e": "Plan de promoción de un audiolibro con muestra de audio, calendario y medición."
+  },
+  {
+   "t": "Proyecto: capítulo de audiolibro producido",
+   "d": "Es la integración del bloque. Entregas un capítulo de audiolibro terminado, de entre cinco y diez minutos, a partir de un texto con permiso. Incluye texto adaptado, guion de grabación con pronunciaciones, grabación original, archivo editado y masterizado, informe de verificación técnica, hoja de metadatos y declaración del uso de IA. Criterio de aceptación: el archivo cumple los requisitos técnicos elegidos y una persona ajena entiende el capítulo sin ver el texto. Reúne Adaptar un texto para el oído, Grabación, edición y masterización y Estándares técnicos de entrega (ACX y otros).",
+   "e": "Capítulo producido con archivo original, final, informe técnico, metadatos y declaración de uso de IA."
+  }
  ],
  "conceptos": [
-  {"t": "Idea frente a expresión", "d": "El derecho de autor protege la forma en que una idea se expresa, no la idea misma. Una premisa como la de un amor imposible entre familias rivales es de todos. Lo protegido es el texto concreto, con sus frases, estructura y detalles originales. Este principio explica por qué se puede escribir sobre temas conocidos y por qué copiar páginas enteras es un problema."},
-  {"t": "Cesión y licencia", "d": "Ceder es transferir un derecho, y licenciar es autorizar un uso sin transferir la titularidad. Ambas pueden ser exclusivas o no, con alcance de territorio, idioma, formato y duración. Lo que no se menciona en el contrato suele quedar con el autor, pero las reglas cambian por país. Por eso se leen las cláusulas de alcance con tanto cuidado como las de pago."},
-  {"t": "Permiso documentado", "d": "Un permiso útil consta por escrito, identifica al titular, la obra y el uso, y fija territorio, plazo, formato y pago. Si falta uno de estos datos, el permiso puede quedar corto para una nueva edición o para un ebook. Guarda siempre copia y fecha. Un permiso verbal es difícil de probar."},
-  {"t": "Dominio público", "d": "Una obra está en el dominio público cuando ya no tiene derechos patrimoniales vigentes, y cualquiera puede usarla respetando derechos morales donde existan. Pero una edición moderna, una traducción reciente o un prólogo pueden estar protegidos. Verifica siempre qué versión usas y en qué país."},
-  {"t": "Derechos territoriales", "d": "Los derechos se conceden por territorios, y lo permitido en un país puede no serlo en otro. Un libro en español puede venderse por territorios distintos con editoriales diferentes. Antes de vender en línea, revisa si tienes derechos para los países donde llegará el libro."},
-  {"t": "Debida diligencia", "d": "Es el hábito de comprobar antes de publicar: quién es el titular, qué permisos existen, qué riesgos hay con personas reales y qué plazos aplican. Una lista de verificación y una matriz de derechos permiten dejar constancia. No evita todo problema, pero reduce los previsibles y muestra buena fe."}
+  {
+   "t": "Escuchar no es leer",
+   "d": "El ojo puede volver atrás, saltar y ver la estructura de la página. El oído recibe un flujo que avanza sin pausa. Por eso un texto para el oído necesita frases que se sostengan solas, repeticiones útiles y señales claras de cambio de tema. Entender esta diferencia explica por qué se adapta el texto, cómo se narra y qué errores conviene evitar. No es empobrecer la obra, sino servirla en otro medio."
+  },
+  {
+   "t": "Relación señal-ruido",
+   "d": "Una grabación contiene la voz que quieres y los sonidos que no: ventilador, tráfico, eco, respiración. La relación señal-ruido compara el volumen de la voz con el del ruido de fondo. Cuanto mayor, más limpio el audio. Se mejora en la fuente, con un espacio tranquilo y buena colocación del micrófono, porque quitar ruido después daña la voz. Los estándares de entrega fijan límites medibles."
+  },
+  {
+   "t": "Nivel y volumen percibido",
+   "d": "El nivel de un audio se mide con indicadores que muestran su pico máximo y su volumen medio. Dos archivos con el mismo pico pueden sonar muy distinto. Las plataformas piden valores de pico y de volumen medio para que los capítulos suenen parejos. La masterización ajusta esos valores sin aplastar la voz. Se comprueba con un medidor y se confirma escuchando."
+  },
+  {
+   "t": "Tres capas de derechos",
+   "d": "Un audiolibro reúne el derecho sobre la obra escrita, el de la grabación como producto y el de la interpretación del narrador. Cada capa puede tener un titular distinto. Por eso se pide autorización al titular del texto, se pacta con el narrador qué cede y se aclara quién posee la grabación y en qué plataformas puede usarse. Depende de la ley aplicable."
+  },
+  {
+   "t": "Voz sintética con consentimiento",
+   "d": "Una voz sintética puede ser genérica o clonada a partir de una persona real. En el segundo caso la voz es un rasgo personal y se necesita consentimiento claro, límites de uso y compensación pactada. Además, al oyente se le informa si la voz es sintética. Las reglas de plataformas y las normas legales varían y cambian, así que se verifican antes de publicar."
+  }
  ],
  "ejemplos": [
-  {"t": "Ejemplo: incluir un poema en un ensayo", "d": "Una autora quiere citar un poema completo de una poeta contemporánea. Pasos: 1) Verifica si el poema está en dominio público; no lo está. 2) Evalúa si la cita puede ampararse en una excepción: al ser el poema entero, es dudoso. 3) Identifica al titular, que puede ser la autora o su editorial. 4) Redacta una solicitud con uso, tirada, territorio, formatos y plazo. 5) Negocia la tarifa. 6) Guarda el permiso firmado. 7) Si no hay respuesta, reduce a un fragmento y cita la fuente. Conclusión: nunca se publica con la expectativa de que no habrá reclamo."},
-  {"t": "Ejemplo: revisar un contrato de edición", "d": "Un autor recibe un contrato para su primer libro. Pasos: 1) Lee todo el texto con una lista de cláusulas. 2) Marca derechos cedidos: ¿incluyen audiolibro, traducción y adaptación? 3) Revisa territorio, idioma y plazo. 4) Comprueba la remuneración, las cuentas y los plazos de pago. 5) Revisa obligaciones de publicar y la reversión. 6) Escribe preguntas y propuestas de cambio. 7) Pide revisión de un abogado o de una asociación de autores. Conclusión: el autor sabe qué cede y puede negociar con información."},
-  {"t": "Ejemplo: construir la matriz de un título", "d": "Un título tiene texto, traducción de poemas, tres fotos de archivo y una portada ilustrada. Pasos: 1) Haz una fila por cada elemento. 2) Identifica al titular de cada uno. 3) Anota el instrumento que habilita el uso: contrato, licencia, permiso o dominio público. 4) Registra territorio, plazo y formatos. 5) Señala lo que falta: el permiso de una foto no cubre el ebook. 6) Asigna responsable y fecha para cerrar los pendientes. Conclusión: antes de imprimir, ninguna fila queda en blanco o con riesgo crítico."}
+  {
+   "t": "Ejemplo: adaptar un pasaje con nota al pie",
+   "d": "Un ensayo contiene una frase con una nota al pie que cita una carta. 1) Se lee en voz alta el pasaje y se marca dónde el oído se pierde. 2) La nota al pie interrumpe la frase, así que se decide integrarla: «como escribió el autor en una carta de 1923...». 3) Se comprueba que el dato es exacto contra la fuente. 4) Se anota el cambio en la lista de adaptaciones. 5) Se pide al autor su aprobación. 6) Se graba una prueba y se escucha sin el texto. Conclusión: la adaptación conserva la información, cambia la forma y queda registrada para que el autor la revise."
+  },
+  {
+   "t": "Ejemplo: diagnosticar una grabación rechazada",
+   "d": "Una plataforma rechaza el primer capítulo por ruido de fondo. 1) Se abre el archivo original en un editor y se observa el fragmento de silencio entre frases. 2) Se mide el nivel de ese silencio y resulta superior al máximo permitido. 3) Se escucha con auriculares y se detecta un zumbido constante. 4) Se descubre que viene de un ventilador del ordenador. 5) Se vuelve a grabar con el ventilador apartado y la puerta cerrada. 6) Se mide de nuevo y se documenta la mejora. Conclusión: el problema estaba en la captación y se resolvió en la fuente, no con filtros."
+  },
+  {
+   "t": "Ejemplo: decidir sobre voz sintética",
+   "d": "Una editorial pequeña quiere publicar en audio una guía técnica y una novela. 1) Lista los requisitos de cada título. 2) La guía es informativa, de bajo presupuesto y con terminología repetitiva. 3) La novela depende de interpretación y emoción. 4) Prueba una voz sintética con un fragmento de cada una. 5) Evalúa entonación y pronunciación con tres oyentes. 6) Decide usar voz sintética en la guía, avisándolo al oyente, y narrador humano en la novela. 7) Registra la decisión y revisa las condiciones de la plataforma. Conclusión: la herramienta se elige por título, no por principio."
+  }
  ],
  "errores": [
-  {"error": "Creer que lo que está en internet se puede usar libremente", "causa": "La facilidad de copiar se confunde con permiso.", "correccion": "Buscar al titular y la licencia; usar solo material con permiso, licencia abierta o dominio público verificado."},
-  {"error": "Pensar que una idea queda protegida si se registra", "causa": "Se confunde idea con expresión.", "correccion": "Recordar que se protege la expresión original; documentar la autoría del texto, no de la premisa."},
-  {"error": "Firmar un contrato sin entender el alcance de la cesión", "causa": "Urgencia o confianza excesiva.", "correccion": "Leer cláusulas de derechos, territorio y plazo, preguntar y pedir revisión profesional antes de firmar."},
-  {"error": "Usar una imagen porque es gratuita", "causa": "Se confunde acceso gratuito con licencia que permita uso comercial.", "correccion": "Leer los términos de la licencia, comprobar uso comercial y atribución, y guardar prueba."},
-  {"error": "Suponer que el dominio público alcanza a toda edición", "causa": "Se olvida que traducciones y ediciones pueden estar protegidas.", "correccion": "Verificar la versión exacta y el país, y citar la fuente utilizada."},
-  {"error": "Escribir sobre personas reales sin revisar riesgos", "causa": "Se cree que la verdad o el cambio de nombre protegen siempre.", "correccion": "Aplicar la lista de riesgo legal y pedir revisión jurídica en casos sensibles."},
-  {"error": "Olvidar los datos personales en listas y ventas directas", "causa": "No se percibe como un tema legal.", "correccion": "Registrar tratamientos, pedir consentimiento claro y revisar la ley aplicable."},
-  {"error": "Tomar los modelos de contrato como definitivos", "causa": "Parecen oficiales.", "correccion": "Adaptarlos al caso y a la ley, y someterlos a revisión de un abogado."}
+  {
+   "error": "Grabar el texto tal cual salió del libro",
+   "causa": "Se supone que lo que funciona en papel funciona al oído.",
+   "correccion": "Lee en voz alta, marca los pasajes confusos y adapta con aprobación del autor."
+  },
+  {
+   "error": "Dejar las dudas de pronunciación para la sesión",
+   "causa": "No se prepara una lista de nombres y términos.",
+   "correccion": "Elabora un glosario de pronunciación antes de grabar y consúltalo con fuentes fiables."
+  },
+  {
+   "error": "Invertir en micrófono antes de tratar el espacio",
+   "causa": "Se cree que el equipo caro compensa una sala ruidosa.",
+   "correccion": "Mide y mejora primero el ruido y el eco; después valora el equipo."
+  },
+  {
+   "error": "Quitar el ruido con filtros fuertes",
+   "causa": "Se intenta arreglar al final lo que debió resolverse al grabar.",
+   "correccion": "Regraba con mejor entorno y usa procesado mínimo, comprobando que la voz no suene artificial."
+  },
+  {
+   "error": "Entregar sin medir contra los requisitos",
+   "causa": "Se juzga el archivo solo por escucha.",
+   "correccion": "Usa un analizador y compara con la especificación oficial vigente de la plataforma."
+  },
+  {
+   "error": "Cerrar un contrato sin aclarar derechos de grabación",
+   "causa": "Se asume que el pago implica cesión total.",
+   "correccion": "Pacta por escrito qué se cede, dónde, por cuánto tiempo y con qué crédito, con revisión profesional."
+  },
+  {
+   "error": "Usar una voz clonada sin consentimiento claro",
+   "causa": "Se considera la voz como un recurso técnico y no como un rasgo personal.",
+   "correccion": "Obtén permiso expreso, define usos y compensación, e informa al oyente."
+  },
+  {
+   "error": "Dejar la accesibilidad para el final",
+   "causa": "Se piensa que el audio ya es accesible por definición.",
+   "correccion": "Prevé transcripción, navegación por capítulos y descripción de elementos no verbales desde el guion."
+  }
  ],
  "glosario": [
-  {"es": "derecho de autor", "en": "copyright", "def": "Conjunto de derechos que la ley reconoce a quien crea una obra original."},
-  {"es": "derechos morales", "en": "moral rights", "def": "Derechos personales del autor, como ser reconocido y proteger la integridad de su obra."},
-  {"es": "derechos patrimoniales", "en": "economic rights", "def": "Derechos de explotación económica de una obra, como reproducirla o distribuirla."},
-  {"es": "cesión", "en": "assignment", "def": "Transferencia de derechos de una persona a otra."},
-  {"es": "licencia", "en": "license", "def": "Autorización para usar una obra bajo condiciones determinadas."},
-  {"es": "dominio público", "en": "public domain", "def": "Estado de una obra cuyos derechos patrimoniales ya no están vigentes."},
-  {"es": "obra por encargo", "en": "work made for hire", "def": "Obra creada por encargo de otra persona, cuya titularidad depende de la ley y del contrato."},
-  {"es": "reversión de derechos", "en": "reversion of rights", "def": "Retorno de los derechos al autor por las causas previstas en el contrato o la ley."},
-  {"es": "copyleft", "en": "copyleft", "def": "Modelo de licencia que permite reutilizar una obra si las nuevas versiones se comparten igual."},
-  {"es": "Creative Commons", "en": "Creative Commons", "def": "Familia de licencias estandarizadas para compartir obras con condiciones claras."},
-  {"es": "gestión colectiva", "en": "collective management", "def": "Administración de derechos de muchos autores por una entidad que cobra y reparte."},
-  {"es": "depósito legal", "en": "legal deposit", "def": "Entrega obligatoria de ejemplares a una institución para conservar la producción editorial."},
-  {"es": "datos personales", "en": "personal data", "def": "Información que identifica o permite identificar a una persona."},
-  {"es": "difamación", "en": "defamation", "def": "Afirmación falsa que daña la reputación de una persona."}
+  {
+   "es": "Audiolibro",
+   "en": "audiobook",
+   "def": "Grabación de la lectura narrada de una obra, producida para ser escuchada."
+  },
+  {
+   "es": "Narrador",
+   "en": "narrator",
+   "def": "Persona que da voz al texto en la grabación."
+  },
+  {
+   "es": "Masterización",
+   "en": "mastering",
+   "def": "Ajuste final del volumen y la uniformidad de un audio para su entrega."
+  },
+  {
+   "es": "Relación señal-ruido",
+   "en": "signal-to-noise ratio",
+   "def": "Comparación entre el volumen de la voz y el del ruido de fondo."
+  },
+  {
+   "es": "Acústica",
+   "en": "acoustics",
+   "def": "Comportamiento del sonido en un espacio, incluidos eco y reflexiones."
+  },
+  {
+   "es": "Pico",
+   "en": "peak",
+   "def": "Valor máximo de volumen que alcanza un audio."
+  },
+  {
+   "es": "Interfaz de audio",
+   "en": "audio interface",
+   "def": "Dispositivo que convierte la señal del micrófono en datos para el ordenador."
+  },
+  {
+   "es": "Ficción sonora",
+   "en": "audio fiction",
+   "def": "Obra narrativa que se cuenta con voz, música y efectos de sonido."
+  },
+  {
+   "es": "Radioteatro",
+   "en": "radio drama",
+   "def": "Obra dramatizada para ser escuchada, con reparto y recursos sonoros."
+  },
+  {
+   "es": "Voz sintética",
+   "en": "synthetic voice",
+   "def": "Locución generada por un programa a partir de texto."
+  },
+  {
+   "es": "Clonación de voz",
+   "en": "voice cloning",
+   "def": "Creación de una voz artificial que imita la de una persona concreta."
+  },
+  {
+   "es": "Metadatos",
+   "en": "metadata",
+   "def": "Datos que describen un archivo o una obra, como título, autoría y duración."
+  }
  ],
  "al_terminar": [
-  "Podrás explicar qué protege el derecho de autor y qué queda fuera de su protección.",
-  "Podrás diferenciar derechos morales y patrimoniales y reconocer cuáles conserva un autor tras ceder derechos.",
-  "Podrás identificar titulares de cada elemento de un libro y los instrumentos que habilitan su uso.",
-  "Podrás leer un contrato de edición, señalar cláusulas críticas y preparar preguntas para un abogado.",
-  "Podrás preparar una solicitud de permiso completa y llevar un registro de permisos.",
-  "Podrás elegir una licencia abierta adecuada y explicar sus efectos.",
-  "Podrás aplicar una lista de verificación de riesgo legal a un manuscrito con personas reales.",
-  "Podrás explicar en términos generales los temas de IA, plataformas y datos personales y saber dónde verificar la ley aplicable.",
-  "Podrás construir una matriz de derechos de un título con pendientes y responsables."
+  "Podrás adaptar un texto escrito para que se entienda al oído y registrar los cambios.",
+  "Podrás preparar un guion de grabación con pronunciaciones y plan de sesiones.",
+  "Podrás evaluar y dirigir una sesión de narración con criterios claros.",
+  "Podrás diagnosticar el ruido y la acústica de un espacio de grabación y mejorarlos.",
+  "Podrás editar y masterizar un capítulo y verificarlo contra una especificación técnica.",
+  "Podrás elaborar los metadatos de un audiolibro.",
+  "Podrás redactar un presupuesto de producción y comparar modelos de pago.",
+  "Podrás explicar qué derechos intervienen y qué pactar con un narrador.",
+  "Podrás decidir con criterio el uso de una voz sintética y declararlo."
  ],
  "hilo": [
-  "El bloque empieza por lo básico: qué es una obra, qué se protege y qué derechos tiene su autor. Sobre esa base se entiende quién es el titular, cuánto dura la protección y qué usos están permitidos sin permiso. Estas primeras clases forman el mapa mental sobre el que se apoya el resto.",
-  "Después se pasa a los contratos, donde esos derechos se ceden o se licencian. Cada cláusula afecta cuánto control conserva el autor y cuánto puede explotar la editorial. Los derechos subsidiarios, los audiovisuales y las licencias abiertas muestran cuántas vidas puede tener una obra. Los registros y la gestión colectiva completan el ecosistema.",
-  "La parte final aborda la práctica y los problemas actuales: permisos, plagio, marcas, piratería, plataformas, IA, datos y privacidad. El bloque termina con la negociación y con una matriz de derechos que reúne todos los controles necesarios para publicar con seguridad."
+  "El bloque se cuenta como el viaje de un texto que deja la página y llega a un oído. Primero se entiende el medio: de dónde viene y quién lo compra. Después se prepara el texto, porque lo que funciona escrito no siempre funciona hablado, y se trabaja la voz y la dirección para que la interpretación sirva a la obra.",
+  "Con el texto y la voz listos, comienza la parte técnica. El espacio decide la calidad del sonido, la grabación capta, la edición limpia y la masterización iguala. Los estándares y los metadatos traducen todo eso a requisitos que una plataforma puede comprobar. Quien llega a este punto sabe por qué un archivo es aceptado o rechazado.",
+  "Los formatos vecinos, como el podcast narrativo y el radioteatro, muestran cómo se amplía el medio, y las voces sintéticas plantean preguntas nuevas sobre ética y derechos. El final trata la vida del producto: contratos, costos, accesibilidad y promoción, y el proyecto reúne todo en un capítulo que se puede entregar."
  ],
  "debates": [
-  "Este campo está lleno de debates abiertos. Se discute la duración de los plazos de protección, el equilibrio entre derechos de autor y acceso a la cultura, el alcance de las excepciones, la responsabilidad de las plataformas y el tratamiento de las obras huérfanas. En inteligencia artificial hay preguntas sin resolver sobre entrenamiento con obras protegidas y sobre la autoría de contenido generado, y la respuesta puede variar según el país y el tribunal.",
-  "Las leyes, los plazos y los modelos de contrato cambian entre países y con el tiempo. Lo que aquí se explica es un marco general y no cubre todos los sistemas jurídicos. Depende de la ley aplicable; no es asesoría legal. Para decisiones concretas, como firmar un contrato, publicar sobre personas reales o usar material de terceros, conviene consultar a un abogado especializado en propiedad intelectual o a una asociación de autores o de editores."
+  "La voz sintética divide al sector. Algunos la ven como una forma de publicar títulos que no podrían pagar un narrador; otros, como una amenaza para el oficio de la narración y para la confianza del oyente. Las plataformas han cambiado sus reglas varias veces y seguirán haciéndolo, así que cualquier decisión se toma con la política vigente a la vista y con aviso claro al oyente.",
+  "Hay también un debate sobre cuánto se debe adaptar una obra. Para algunos autores, cualquier cambio es una intromisión; para otros, la adaptación es parte del oficio. Un criterio práctico es que los cambios sean mínimos, estén registrados y los apruebe el titular. Otra discusión es si el narrador debe actuar o solo leer: hay escuelas y mercados con preferencias distintas, y varían por país y género.",
+  "Los límites del bloque son claros. Las condiciones de cada plataforma, sus especificaciones técnicas y sus porcentajes cambian y deben verificarse en la fuente oficial. Los contratos, la cesión de derechos de interpretación y la clonación de voz dependen de la ley aplicable; nada de esto es asesoría legal, y conviene que un profesional revise los acuerdos. Tampoco se ofrece garantía de ingresos."
  ],
  "estudiar": [
-  "Estudia con casos concretos. En cada clase, aplica la idea a un libro real o simulado y anota qué derechos hay, quién es titular y qué documento falta. Una pregunta útil es: ¿qué pasaría si mañana alguien reclamara este uso? Responderla te acerca a la mirada de quien gestiona derechos.",
-  "Lee la ley de tu país, no solo resúmenes. Subraya los artículos que cita cada clase y escribe con tus palabras qué dicen. Si algo no queda claro, anótalo como pregunta para un abogado, en vez de rellenar con suposiciones. Evita copiar plantillas sin entenderlas.",
-  "Usa la evidencia de cada clase para armar la matriz de derechos desde el inicio. Antes de entregar el proyecto, repasa con una lista de autoevaluación: ¿cada fila tiene fuente? ¿hay permisos vigentes? ¿marqué lo que debe revisar un profesional?"
+  "Estudia con un texto breve que conserves durante todo el bloque. Cada clase añade una capa al mismo capítulo: adaptación, guion, grabación, edición, verificación y metadatos. Así terminas con un producto y no con apuntes sueltos. Trabaja en sesiones cortas, porque la escucha crítica se cansa; media hora atenta rinde más que tres horas de fatiga.",
+  "Escucha mucho y con intención. Antes de cada práctica, oye un fragmento de un audiolibro que admires y anota qué hace con las pausas, el ritmo y los personajes. Si algo no te sale, graba la misma frase de cinco maneras y compara. Si el audio suena mal y no sabes por qué, mide primero el ruido y el nivel, y luego decide.",
+  "Usa la evidencia de cada clase como espejo: guarda las grabaciones sucesivas y compáralas al final del bloque. Pide a una persona que escuche tu capítulo sin ver el texto y diga qué entendió y qué le costó. Esa prueba vale más que cualquier opinión propia."
  ],
  "cierre": [
-  "Tienes un resumen propio de principios del derecho de autor con ejemplos de lo protegido y lo no protegido.",
-  "Elaboraste una lista comentada de cláusulas de un contrato de edición con preguntas para un abogado.",
-  "Registraste permisos de al menos tres materiales ajenos con titular, uso, territorio y plazo.",
-  "Elegiste y justificaste una licencia para un título propio o simulado.",
-  "Aplicaste una lista de verificación de riesgo legal a un manuscrito con personas reales.",
-  "Preparaste un protocolo de respuesta a infracciones y un registro de tratamientos de datos.",
-  "Construiste la matriz de derechos de un título con pendientes asignados y revisión profesional indicada."
+  "Tienes un capítulo adaptado con registro de cambios y aprobación del titular.",
+  "Tienes un guion de grabación con glosario de pronunciación.",
+  "Has grabado, editado y masterizado un capítulo conservando el original.",
+  "Un informe técnico muestra que el archivo cumple una especificación elegida, con fecha de consulta.",
+  "Tienes la hoja de metadatos completa del título.",
+  "Has redactado un presupuesto y un borrador de contrato para revisión profesional.",
+  "Has escrito tu política de uso de voz sintética y de aviso al oyente.",
+  "Una persona ajena escuchó el capítulo y comprendió su contenido."
  ],
  "referencias": [
-  {"ref": "Organización Mundial de la Propiedad Intelectual (OMPI), Convenio de Berna para la Protección de las Obras Literarias y Artísticas", "uso": "Marco internacional del derecho de autor", "estado": "oficial"},
-  {"ref": "OMPI, Tratado sobre Derecho de Autor (WCT), 1996", "uso": "Derechos en el entorno digital", "estado": "oficial"},
-  {"ref": "Chile, Ley N.º 17.336 sobre Propiedad Intelectual", "uso": "Marco legal chileno de derechos de autor", "estado": "oficial"},
-  {"ref": "Creative Commons, textos de las licencias y guía de uso", "uso": "Licencias abiertas y sus condiciones", "estado": "oficial"},
-  {"ref": "Servicio Nacional del Patrimonio Cultural de Chile, Departamento de Derechos Intelectuales", "uso": "Registro de obras en Chile", "estado": "oficial"},
-  {"ref": "CERLALC, materiales sobre derecho de autor y contratos editoriales en Iberoamérica", "uso": "Prácticas contractuales en el ámbito iberoamericano", "estado": "sugerida"},
-  {"ref": "International Publishers Association, materiales sobre copyright y derechos", "uso": "Posición y práctica de la industria editorial", "estado": "sugerida"},
-  {"ref": "Agencia internacional del ISBN, International ISBN Agency, Manual del usuario del ISBN", "uso": "Distinción entre ISBN, registro y depósito", "estado": "oficial"}
+  {
+   "ref": "ACX (Audible), requisitos de producción de audio, versión vigente",
+   "uso": "Ejemplo de especificación técnica de entrega; verificar vigencia.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Audio Publishers Association, informes y recursos del sector",
+   "uso": "Contexto de mercado del audiolibro.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
+   "uso": "Marco internacional de derechos de autor sobre la obra.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Tratado de la OMPI sobre Interpretación o Ejecución y Fonogramas (WPPT)",
+   "uso": "Derechos de artistas intérpretes y de productores de fonogramas.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Web Content Accessibility Guidelines (WCAG), W3C, versión vigente",
+   "uso": "Principios de accesibilidad aplicables a transcripciones y navegación.",
+   "estado": "oficial"
+  },
+  {
+   "ref": "Bob Katz, Mastering Audio: The Art and the Science, ediciones sucesivas",
+   "uso": "Fundamentos de masterización y nivel.",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "Walter Murch, In the Blink of an Eye, edición revisada",
+   "uso": "Reflexión sobre montaje y ritmo, útil para la edición de audio narrativo.",
+   "estado": "sugerida"
+  }
  ],
  "propuestas": [
-  {"titulo": "Obras huérfanas y búsqueda diligente de titulares", "motivo": "Muchos libros históricos incluyen material cuyo titular no se localiza y falta un procedimiento.", "despues_de": "Permisos de imágenes, textos y música"},
-  {"titulo": "Derecho de autor en bibliotecas y préstamo digital", "motivo": "El préstamo, la digitalización y el acceso en bibliotecas tienen reglas propias.", "despues_de": "Gestión colectiva y sociedades de autores"},
-  {"titulo": "Derechos de traductores e ilustradores", "motivo": "Traductores e ilustradores tienen contratos y derechos específicos que no se tratan por separado.", "despues_de": "Derechos subsidiarios: traducción, audio, adaptación"},
-  {"titulo": "Cumplimiento y gestión de riesgos legales en la editorial", "motivo": "Una editorial necesita procedimientos internos para revisar riesgos antes de publicar.", "despues_de": "Derecho a la información, difamación y privacidad"}
+  {
+   "titulo": "Audiolibro de no ficción con material visual",
+   "motivo": "Tablas, gráficos y fórmulas plantean problemas propios de adaptación que el bloque solo toca de paso.",
+   "despues_de": "Adaptar un texto para el oído"
+  }
  ]
 }

@@ -1,368 +1,365 @@
 <div align="center">
 
-# 📗 Clase 31.18 — Mercados y territorios editoriales
+# 📗 Clase 31.18 — Persistencia de enlaces y URN
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 18 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 18 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.17](../../31/17/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.19 →](../../31/19/README.md)**
+**[← Clase 31.17](../../31/17/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.19 →](../../31/19/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-Traes de Metadatos y precios internacionales que un mismo libro puede tener precios, derechos y fechas distintos en cada país, y de Ferias internacionales de derechos que las licencias se negocian con editoriales que conocen su mercado. De Cómo vender derechos de traducción traes la idea de identificar editoriales afines. Aquí das un paso atrás y preguntas primero dónde conviene y por qué.
+En Preservación digital: formatos, migración y OAIS conseguiste que un archivo siga existiendo y siendo legible. Falta una mitad del problema: que alguien pueda llegar hasta él. Un documento perfectamente conservado en un servidor al que ningún enlace conduce es, para quien lee, lo mismo que perdido.
 
-El caso conductor es el de Julián Ferreyra, personaje inventado. Julián dirige una editorial pequeña y tiene un libro de cocina regional que funciona bien en su país. «Hay que sacarlo en Japón», dice, porque leyó que allí se compran muchos libros. Su socia, Inés Lagos, contesta: «¿Muchos libros de qué, a quién, por qué canal y con qué prueba de que quieren el nuestro?». Julián no lo sabe. Ha confundido el tamaño de un mercado con la demanda de su título.
+Traes además, de ISSN, DOI, ORCID y otros identificadores, la idea de que un identificador es una etiqueta única asignada según reglas, y de Bibliotecas digitales y repositorios, que las instituciones ofrecen acceso estable a sus colecciones. No necesitas saber de redes; basta con usar un navegador y una hoja de cálculo.
 
-Vas a producir un archivo `analisis-mercados.md`: el análisis comparado de tres mercados para un título, con fuentes fechadas y una decisión justificada. No necesitas cifras exactas de ventas. Necesitas distinguir lo que sabes, lo que supones y lo que podrías comprobar.
+El caso es ficticio. Ediciones Marjal publicó hace seis años un ensayo con ochenta notas, muchas con direcciones web. Una lectora escribe: «Varios enlaces de la bibliografía no funcionan». Nieves quiere saber cuántos, por qué y qué hacer en la segunda edición.
+
+Tu producto es `auditoria-enlaces.md`: veinte enlaces de un documento, con su estado, la causa del fallo y una alternativa persistente.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Separar el tamaño de un mercado del potencial de un título concreto.
-2. Elegir indicadores observables y comparables para analizar mercados.
-3. Evaluar una fuente según quién la produce, qué mide, cuándo y con qué método.
-4. Usar comparables para estimar interés sin convertirlos en promesa.
-5. Considerar canales, reglas y requisitos de cada territorio.
-6. Decidir con supuestos explícitos y fijar qué haría cambiar la decisión.
+1. Explicar por qué una URL deja de funcionar o cambia de contenido.
+2. Distinguir una URL, un URN y un DOI, y describir cómo resuelve un identificador persistente.
+3. Auditar enlaces de un documento con una muestra declarada y un registro reproducible.
+4. Elegir la mejor alternativa para cada fallo: identificador, copia archivada o sustitución de la fuente.
+5. Redactar referencias que aguanten mejor el paso del tiempo.
+6. Proponer un mantenimiento periódico con responsables.
 
 ## Por qué importa
 
-Una decisión de mercado compromete dinero y tiempo: traducción, derechos, producción, envíos, promoción. Las cifras tienen un aire de certeza que no siempre merecen: pueden medir otra cosa, referirse a otro año o sumar categorías que no comparten nada. Un análisis honesto no promete éxito; reduce la posibilidad de equivocarse de forma evitable.
+Una cita es una promesa: quien lee puede comprobar lo que se afirma. Si el enlace lleva a una página de error, la promesa se rompe. Peor es cuando el enlace funciona pero la página ya no dice lo que decía, porque quien lee creerá que el libro mintió o, al contrario, dará por buena una versión que nadie revisó.
+
+El fenómeno es conocido como **deterioro de enlaces**. No hace falta una cifra para tomárselo en serio: cualquier persona que haya revisado una bibliografía de hace unos años ha encontrado algunos rotos. Para una editorial, un libro impreso no se actualiza solo, y un libro digital con enlaces muertos da una impresión de descuido que perdura.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Tamaño de mercado | Ventas totales, en unidades o valor | No equivale a demanda de tu libro |
-| Comparables | Libros similares y su recorrido | Indicio concreto de interés |
-| Canales | Por dónde se compra | Determinan costo y visibilidad |
-| Reglas | Impuestos, precio, contenidos | Pueden cambiar la viabilidad |
-| Fuentes | Quién mide qué y cuándo | Separa hecho de suposición |
+| URL | Indica ubicación y protocolo | La ubicación cambia |
+| Deriva de contenido | La página se edita sin avisar | Un enlace «sano» puede engañar |
+| Identificador persistente | Nombra y se resuelve por un servicio | Sobrevive a los traslados |
+| Copia archivada | Conserva una versión fechada | Permite ver lo que se citó |
+| Compromiso institucional | Alguien actualiza el registro | La persistencia no es automática |
+| Cita completa | Incluye datos para buscar de otro modo | Si falla el enlace, queda el rastro |
 
 ## La idea, paso a paso
 
-### Mercado y territorio
+### Qué hace una URL
 
-Un **territorio** es una zona geográfica para la que se conceden o ejercen derechos. Un **mercado** es el conjunto de personas, instituciones y canales que pueden comprar un tipo de libro. Coinciden a veces y no siempre: un mercado puede cruzar fronteras, como el de lectores de una lengua en varios países, y un país puede contener mercados muy distintos, por lengua o por región.
+Una **URL**, localizador uniforme de recursos, indica cómo y dónde acceder a algo: un protocolo, un servidor y una ruta dentro de él. Funciona como la dirección de una casa. Si la persona que vivía allí se muda, la dirección sigue existiendo y ya no la encuentra.
 
-Esta distinción evita dos errores. Uno es tratar «el mercado en español» como uno solo, cuando las preferencias, la distribución, los precios y las palabras cambian entre países. Otro es creer que adquirir un derecho para un territorio equivale a haber llegado a sus lectores.
+Las causas habituales de fallo son prosaicas. El sitio se rediseña y cambian las rutas. La organización se fusiona y cambia de dominio. El dominio no se renueva y lo compra otra persona. Un archivo se renombra. Un contenido se retira por decisión editorial, legal o presupuestaria. Una dirección incluía parámetros de sesión que caducan. Se exige ahora registrarse o pagar.
 
-### La pregunta antes que la búsqueda
+**Ejemplo.** Un artículo institucional se publica en una ruta con el año y el nombre del departamento. Dos años después el departamento se renombra y el sitio genera direcciones nuevas sin redirigir las antiguas. El texto sigue ahí, con otro nombre, pero cada cita anterior conduce a la nada.
 
-La mayoría de los análisis fallan porque empiezan por los datos que aparecen con facilidad. Es más útil empezar por la decisión que hay que tomar. «¿Dónde hay mercado?» no se puede responder. «¿Merece la pena encargar una muestra traducida de este libro al alemán este año?» sí, porque dice qué se arriesga, en qué plazo y qué respuesta bastaría.
+### Qué dice el servidor
 
-Escribe la pregunta en una frase y añade tres datos: cuánto cuesta equivocarte, qué harás con un resultado favorable y qué harás con uno desfavorable. Si un resultado desfavorable no cambia nada porque ya decidiste, no estás analizando: estás buscando permiso. En ese caso, di que se trata de una apuesta y fija cuánto estás dispuesto a perder.
+Cuando pides una página, el servidor responde con un **código de estado**. Los que más te interesan: 200, la petición se cumplió; 301 y 302, el recurso está en otra dirección, de forma permanente o temporal; 401 o 403, se requiere identificarse o no tienes permiso; 404, no encontrado; 410, ya no está y no va a volver; 500 o 503, el servidor falla o no está disponible.
 
-La pregunta también ordena el nivel de detalle. Para decidir si asistir a una feria basta una revisión de catálogos y contactos; para abrir una distribuidora en otro país hace falta mucho más y, probablemente, asesoría profesional.
+No te fíes solo del número. Algunos sitios devuelven 200 con un texto que dice «la página no existe», y se llama «falso 404 suave». Otros redirigen cualquier dirección antigua a la portada: técnicamente responde, pero la fuente se perdió. Para auditar hay que mirar el contenido, no solo la respuesta.
 
-### Tamaño no es demanda
+Un 503 puede ser una caída temporal. Antes de declarar roto un enlace, vuelve a intentarlo otro día y desde otra conexión. Una auditoría honrada distingue «no respondió hoy» de «comprobado varias veces que ya no está».
 
-Que un país tenga muchos lectores o mucha venta no significa que haya demanda para un recetario regional de otro país. La pregunta es cuántas personas, entre quienes compran libros de ese tipo, podrían querer este, encontrarlo y pagarlo. El tamaño total es un techo muy lejano; rara vez dice algo sobre tu título.
+### Deriva de contenido
 
-Un razonamiento por estrechamiento ayuda: población lectora en esa lengua, quienes compran libros de cocina, quienes compran cocina extranjera, quienes buscan la cocina de tu región. Cada paso reduce la cifra, y casi ninguna de esas proporciones está publicada. Puedes estimar rangos si dices que son supuestos. Lo que no debes hacer es multiplicar porcentajes inventados y presentar el resultado como dato.
+La **deriva de contenido** ocurre cuando la dirección responde pero lo que hay ha cambiado. Una guía oficial que se actualiza, una página sobre una política comercial que se reescribe, un artículo corregido sin nota. Para detectar la deriva necesitas saber qué había cuando citaste: la fecha de consulta, una copia archivada o un extracto breve.
 
-![Cinco niveles anidados para analizar un mercado editorial: población y lengua, lectura y compra, canales, reglas y el título concreto](../../../assets/diagramas/clases/31-18-1.svg)
+![Matriz de cuatro resultados de un enlace según si responde y si su contenido sigue siendo el citado](../../../assets/diagramas/clases/31-18-2.svg)
 
-Las capas muestran que la información general está abajo y la específica arriba, y que las superiores pesan más en tu decisión aunque sean las más difíciles de obtener. El esquema no dice que la capa superior dependa matemáticamente de las inferiores; sirve para recordar no quedarse en las primeras.
+La matriz cruza dos preguntas que suelen mezclarse: ¿responde? y ¿dice lo mismo? La conclusión que sostiene es que «responde» es una condición necesaria pero no suficiente. Deja de valer si no hay forma de saber qué decía la fuente en el momento de citar; entonces solo puedes decir que responde hoy.
 
-### El mercado del título: segmentos
+### Nombre frente a ubicación
 
-Dentro de un país, los compradores no son un bloque. Un recetario regional puede interesar a quien añora esa cocina porque creció con ella, a quien viaja a la región, a quien colecciona libros de cocina, a escuelas de gastronomía y a bibliotecas. Cada segmento compra por razones distintas, en canales distintos y a precios distintos. Una sola estrategia para todos suele no servir a ninguno.
+La solución conceptual es separar el nombre del recurso de su ubicación. Un nombre persistente no cambia; un servicio intermedio, llamado **resolutor**, traduce el nombre a la dirección vigente.
 
-Describe dos o tres segmentos con una frase cada uno: quién es, por qué compraría, dónde busca y qué objeción tendría. La objeción es lo más útil: «no conozco los ingredientes», «las fotos parecen para turistas», «cuesta más que un libro local parecido». Cada objeción apunta a una decisión de adaptación, de cubierta, de precio o de canal. No presentes los segmentos como datos: son hipótesis que probarás.
+![Comparación entre una URL que indica dónde está un recurso y un identificador persistente que lo nombra con independencia del lugar](../../../assets/diagramas/clases/31-18-3.svg)
 
-El lector institucional merece atención aparte. Bibliotecas, centros educativos u organizaciones pueden comprar en cantidad, con sus propios procesos, plazos y requisitos de accesibilidad o de formato. No los des por hechos: averigua cómo compran antes de contar con ellos.
+La comparación muestra dónde se produce la fragilidad. Sostiene que la persistencia depende de que alguien mantenga la traducción. Deja de valer si se cree que un identificador persistente es eterno por sí mismo: si nadie actualiza el registro, el nombre resolverá a un lugar muerto. La persistencia es un compromiso de una organización, no una propiedad mágica del código.
 
-### Qué indicadores mirar
+### El recorrido de una resolución
 
-Elige pocos y observables. Ejemplos: cuántos libros de tema afín publicó el año pasado un conjunto de editoriales del país (contados en catálogos); presencia del tema en librerías y plataformas, con la fecha; precios de libros comparables; existencia de traducciones del género desde tu lengua; editoriales que han comprado derechos afines; población que habla la lengua; presencia de comunidades de tu país; tipos de impuesto y de precio; canales disponibles para ti.
+Sigue el camino completo de una cita con identificador. Quien lee ve en la nota una cadena estable. Al pulsarla o teclearla, la petición no va al servidor de la editorial ni de la universidad, sino al servicio de resolución. Este consulta su registro, encuentra la dirección que el responsable haya declarado como vigente y envía allí a quien lee. Si mañana la institución cambia de plataforma, modifica el registro una vez y todas las citas impresas en el mundo siguen apuntando bien.
 
-Para cada uno escribe qué mide y qué no. El número de títulos publicados mide oferta, no ventas. Las posiciones en una tienda miden un momento y un algoritmo. Las búsquedas miden curiosidad, no compra. Una comunidad de tu país en el extranjero puede no comprar libros en tu lengua.
+![Secuencia de cuatro pasos: la cita guarda el identificador, se consulta el resolutor, este devuelve la dirección vigente y se abre el recurso](../../../assets/diagramas/clases/31-18-1.svg)
 
-### Fuentes: quién, qué, cuándo, cómo
+La secuencia muestra que el intermediario es el elemento que absorbe los cambios. La conclusión que sostiene es que la cita no tiene que corregirse cuando el recurso se muda, siempre que alguien actualice el registro. Deja de valer en dos casos: si el intermediario deja de operar o si el responsable no mantiene la dirección. En ambos la cadena seguirá siendo correcta y no llevará a nada útil.
 
-Antes de citar, responde: quién produce la cifra y con qué interés; qué mide exactamente (unidades, valor, títulos registrados, encuesta); de qué año; con qué método y cobertura; si incluye importaciones, digital, educativo o segunda mano. Dos informes pueden discrepar porque miden cosas distintas, sin que ninguno mienta.
+De este recorrido sale una consecuencia práctica para quien audita. Un identificador que no abre puede fallar en tres puntos distintos, y cada uno pide una acción diferente: el servicio de resolución puede estar temporalmente caído, el registro puede apuntar a una dirección antigua o el recurso puede haber sido retirado. Anota en cuál falla, porque en el segundo caso tiene sentido avisar al responsable para que corrija el registro, algo que muchas veces agradecen.
 
-Hay fuentes con propósito institucional. La International Publishers Association es una federación de asociaciones de editores y mantiene un apartado de datos y estadísticas y de informes; las cámaras o gremios nacionales del libro suelen publicar estadísticas sectoriales; el Cerlalc ha publicado informes sobre el libro en Iberoamérica; las agencias de ISBN pueden informar títulos registrados. Las consultoras privadas venden datos de venta en algunos países. Cada una mide lo que puede: verifica antes de usar y anota la fecha de consulta.
+### URN
 
-Contraejemplo: «Se venden tantos millones de libros» sin año, sin país, sin unidad y copiado de un blog. No lo uses. Mejor escribir «no encontré un dato fiable».
+Un **URN**, nombre uniforme de recursos, es un identificador con la forma `urn:espacio:nombre`, pensado para nombrar de manera persistente e independiente de la ubicación. La especificación que define su sintaxis es la RFC 8141, publicada en 2017. Cada **espacio de nombres** tiene sus reglas; por ejemplo, existe uno para los ISBN, de modo que un ISBN puede expresarse como URN.
 
-### Buscar en catálogos sin engañarte
+Un URN no se abre por sí solo en el navegador como una página corriente. Necesita que alguien ofrezca resolución para ese espacio. Varias bibliotecas nacionales mantienen servicios de este tipo para sus publicaciones. Si no hay resolutor para tu URN, sigue identificando pero no te lleva a ninguna parte.
 
-Contar en catálogos es una fuente al alcance de cualquiera, si se hace con método. Elige un conjunto definido antes de mirar, por ejemplo cinco editoriales de cocina del país, y un periodo, por ejemplo los dos últimos años. Anota cada libro que cumpla el criterio, con su origen y precio. Si cambias el conjunto a mitad porque los resultados no gustan, el recuento ya no dice nada.
+### DOI
 
-Declara lo que se escapa: editoriales pequeñas, autoediciones, ediciones solo digitales o libros sin ficha completa. Un recuento de cinco editoriales no describe el país; describe esas cinco, y eso puede bastar para una decisión limitada si lo dices así.
+El **DOI**, identificador de objeto digital, es un identificador persistente gestionado mediante agencias de registro, con una norma, ISO 26324, cuya edición vigente conviene comprobar. Tiene un prefijo asignado a una organización y un sufijo que ella elige. Se resuelve a través del servicio de doi.org, de modo que una referencia escrita como `https://doi.org/` seguido del DOI lleva a la página que el registrante haya indicado.
 
-Las plataformas en línea son otra ventana, con trampas propias. Las listas de «más vendidos» responden a algoritmos, promociones y momentos; los resultados dependen de dónde estés conectado; y una etiqueta mal puesta saca de la lista un libro pertinente. Guarda capturas con fecha y compara en días distintos.
+El registrante se compromete a mantener actualizada esa dirección y los metadatos. Si una revista cambia de plataforma, actualiza el registro y las citas antiguas siguen funcionando. Si una organización desaparece sin transferir sus contenidos, el DOI puede dejar de resolver a algo útil.
 
-### Los comparables
+Para una editorial que quiere asignar DOI a sus libros o capítulos, el camino pasa por una agencia de registro y sus condiciones y tarifas, que cambian; verifica su vigencia. Antes de decidirlo, pregúntate quién mantendrá las direcciones dentro de diez años.
 
-Un **comparable** es un libro parecido en tema, formato, público y, si es posible, origen. Te dice qué precios, portadas, extensiones y promesas funcionan en ese mercado, o al menos se ofrecen. No te dice que el tuyo venderá igual: detrás de un comparable puede haber una autora famosa, una serie de televisión o una campaña.
+### Otras soluciones
 
-Elige varios, incluidos algunos modestos. Elegir solo los éxitos produce una imagen optimista. Para cada uno anota editorial, año, formato, precio, si es traducción y qué señales de recorrido encontraste (reediciones, reseñas, presencia). Las señales son indicios, no ventas.
+Existen otros sistemas. Los **ARK** son identificadores pensados para objetos de archivos y bibliotecas. Los servicios de tipo **PURL** ofrecen direcciones que se redirigen. Algunos repositorios asignan identificadores propios estables, a menudo basados en el sistema Handle, que también está detrás del DOI. Cada uno tiene una comunidad y unas condiciones. No elijas por moda: elige por quién lo mantiene y por cuánto confías en que lo haga.
 
-### Conversaciones con quien conoce el mercado
+### Copias archivadas
 
-Muchas preguntas no tienen respuesta en un catálogo y la tienen en una conversación de veinte minutos. Una librera sabe qué le piden y qué devuelve; un distribuidor sabe qué no llega a entrar; una agente sabe qué editoriales están comprando en tu género; una autora que ya publicó allí sabe qué le sorprendió. Pide conversaciones concretas, ofrece tu tiempo a cambio cuando proceda y prepara pocas preguntas abiertas: qué libro parecido recuerdan, qué fue difícil, qué harían distinto.
+Cuando no hay identificador, puede haber una **copia archivada** de la página. El Internet Archive mantiene un servicio que guarda capturas fechadas de muchas páginas y permite pedir que se capture una. Hay servicios de enlaces permanentes orientados a citas académicas y jurídicas. Son útiles, con límites: no capturan todo, pueden fallar con contenido interactivo, pueden retirar capturas y no sustituyen la fuente original.
 
-Trata cada respuesta como un testimonio, no como una estadística. Anota quién lo dijo en términos generales, cuándo y con qué posible interés. Si tres personas independientes coinciden en una objeción, merece una prueba; si solo una la menciona, anótala como pista. Cuando cites a alguien en tu documento, acuerda antes cómo y si puede aparecer su nombre.
+La costumbre útil es capturar en el momento de citar, no cuando ya se rompió. Anota la dirección original, la de la copia y la fecha. Respeta los derechos y las condiciones de uso: una captura para comprobar una cita no te autoriza a republicar el contenido.
 
-### Canales y distribución
+### Fallos que no son del enlace
 
-Un libro llega por librerías físicas, plataformas en línea, bibliotecas, ventas institucionales, ventas directas, ferias o tiendas especializadas. Para cada mercado pregunta por dónde se compra ese tipo de libro, qué descuento piden, quién distribuye, cuánto cuesta enviar, cuánto tarda y qué devoluciones se admiten. Sin distribución, un mercado atractivo es inalcanzable.
+Algunos problemas se confunden con enlaces rotos y no lo son. Un filtro de una red corporativa o educativa puede bloquear una dirección que funciona desde casa. Un certificado caducado hace que el navegador muestre una advertencia; el recurso existe, pero quien lee puede no atreverse a continuar, y con razón. Una página que exige aceptar condiciones o registrarse no está muerta, pero deja de ser accesible para quien no tiene cuenta. Una web que detecta el país puede mostrar otra versión.
 
-La vía puede ser exportar tu edición, licenciar una traducción a una editorial local o publicar directamente. Cada una reparte riesgo y control. La licencia reduce inversión y control; exportar mantiene control y suele tener menor alcance si el idioma es otro; publicar directo exige conocer y administrar todo.
+Anota estas circunstancias sin convertirlas en «roto». El informe debe decir lo que observaste y desde dónde: «restringido tras registro», «advertencia de certificado», «no accesible desde la red de la oficina; funciona desde otra». La precisión evita que alguien sustituya una fuente que estaba bien.
 
-![Cuatro cuadrantes que cruzan atractivo del mercado para el título con capacidad real de la editorial para llegar a él](../../../assets/diagramas/clases/31-18-2.svg)
+También ten cuidado con las direcciones sospechosas. Si una cita antigua lleva ahora a una página que no tiene relación con el texto, quizá el dominio cambió de dueño. No sigas enlaces desde esa página ni descargues nada; marca el caso, elimina el vínculo en la siguiente revisión y busca otra alternativa.
 
-La matriz separa lo atractivo de lo alcanzable, que Julián había mezclado. El cuadrante superior derecho invita a una licencia o un socio; no a invertir solo. El cuadrante del descarte merece una frase de razón, porque una decisión negativa documentada evita reabrir la discusión. Las posiciones son juicios, no mediciones.
+### Automatizar la comprobación con prudencia
 
-### Idioma, variedad y lectura compartida
+Existen programas y servicios que revisan muchos enlaces de una vez. Ahorran horas y avisan de los códigos de error evidentes. No detectan la deriva de contenido ni la redirección a la portada, a menos que comparen el texto, y pueden generar falsos positivos cuando un servidor rechaza peticiones automáticas. Trata su informe como una lista de candidatos a revisar, no como un diagnóstico.
 
-El mismo idioma puede exigir ediciones distintas. Un recetario en español para otro país hispanohablante quizá no necesite traducción, pero sí cambiar nombres de ingredientes, medidas y algunas expresiones, o añadir un glosario. Un libro en inglés circula en muchos países con ediciones locales o importadas según los contratos. No presupongas que el idioma compartido abre el territorio: puede haber un editor local con derechos sobre un libro similar o un precio que la importación no alcanza.
+Antes de ejecutar uno sobre enlaces ajenos, respeta las normas del sitio y no lances peticiones masivas en poco tiempo. Para veinte o cincuenta enlaces de un libro, abrirlos a mano suele ser más fiable y te obliga a mirar lo que dicen.
 
-La tradición lectora también cuenta. En algunos géneros se prefieren tapas duras, en otros ediciones de bolsillo; en ciertos lugares se compra mucho en papel y en otros crece la lectura digital. Estas afirmaciones solo valen con fuente. Si no la tienes, observa las estanterías y pregunta a libreras, y preséntalo como observación.
+Combina los dos enfoques cuando tengas cientos de enlaces: una pasada automática para separar los claramente sanos de los dudosos y una revisión humana de todos los dudosos y de una muestra de los sanos. La muestra de los sanos es la que revela cuántos «sanos» no lo eran.
 
-Los acuerdos previos pesan tanto como los lectores. Puede que el derecho de un título de la misma autora ya esté en manos de otra editorial en ese país, con preferencia sobre los siguientes. Antes de evaluar el mercado, revisa tus contratos: lo que no puedes licenciar no es una oportunidad.
+### Cómo auditar
 
-### Reglas del territorio
+Un método sencillo y repetible:
 
-Cada país tiene normas sobre impuestos, importación, etiquetado, precio de venta, depósito legal, contenidos y protección de datos. Algunas afectan directamente a la viabilidad: un impuesto a la importación, una norma de precio fijo, requisitos de registro. No las supongas iguales a las de tu país. Para lo que afecte a dinero o legalidad, consulta una fuente oficial o a un profesional. No es asesoría legal ni fiscal, y las reglas cambian.
+1. Reúne todos los enlaces del documento en una tabla, con la nota o página donde aparecen.
+2. Si son muchos, elige una muestra declarando cómo: por ejemplo, uno de cada cuatro. Veinte es suficiente para aprender; no para extrapolar con precisión.
+3. Abre cada uno y anota fecha, respuesta observada, contenido visto y si coincide con la afirmación del texto.
+4. Clasifica el fallo: caído temporalmente, movido, eliminado, restringido, contenido distinto, mal escrito.
+5. Busca la alternativa.
+6. Decide qué cambiar y quién lo revisa.
 
-### Contar costos de entrar
+Ojo con la causa más humilde: el enlace mal copiado. Un punto final pegado a la dirección, un guion de partición en la maquetación o una letra cambiada rompen un enlace que nunca estuvo roto en la fuente.
 
-Antes de comparar atractivos, anota los costos de entrar en cada mercado: traducción y muestra, derechos de imágenes para otro territorio, envíos de ejemplares de prueba, viajes o ferias, asesoría, adaptación y tiempo propio. No necesitan ser exactos al comienzo; basta con rangos declarados como supuestos. Un mercado muy atractivo que exige una inversión que no puedes recuperar en el plazo previsto es, para ti, poco alcanzable.
+### La jerarquía de alternativas
 
-El tiempo también cuesta. Las respuestas a una oferta de derechos pueden tardar meses, y una traducción aún más. Si tu flujo de caja no resiste la espera, la vía más lenta no es una opción aunque prometa más. Pon en el análisis cuándo entraría cada ingreso y cuándo saldría cada gasto.
+Para cada enlace problemático, prueba en orden. Primero, un identificador persistente del mismo objeto, si existe. Segundo, la nueva ubicación oficial del mismo documento, buscándolo por título y autoría en el sitio de la institución. Tercero, una copia archivada con fecha cercana a la consulta original. Cuarto, otra fuente que respalde la misma afirmación, revisando que diga realmente lo que afirmas. Quinto, si nada sirve, retirar o reformular la afirmación.
 
-### Cultura y adecuación del título
+El último paso es incómodo y necesario. No se cambia una fuente por cualquier otra que parezca parecida.
 
-Un libro de cocina depende de ingredientes, utensilios y tradiciones. Antes de decidir, pregunta a alguien del mercado: ¿se consiguen los ingredientes?, ¿qué medidas usan?, ¿el formato encaja en sus estanterías?, ¿la cubierta comunica lo que crees? Estas respuestas son cualitativas y valiosas. No generalices a partir de una sola persona.
+### Citar para que dure
 
-### Las tres vías y lo que cambia cada una
+Una referencia completa incluye autoría, título, entidad responsable, fecha de publicación o actualización, identificador o dirección y fecha de consulta. Si el enlace falla, esos datos permiten buscar. Prefiere enlaces a la página de referencia del recurso en lugar del archivo directo, que cambia más, y evita direcciones con parámetros de seguimiento. Para fuentes cambiantes, indica la versión o la fecha de la edición.
 
-La misma pregunta sobre un mercado tiene respuestas distintas según la vía. Con una **licencia**, una editorial local invierte en traducción y producción y te paga según lo pactado; tu riesgo económico baja, pero también tu control sobre cubierta, precio y promoción. El análisis que necesitas se centra en quién publica cosas afines y cómo se comporta: su catálogo, su distribución, su forma de pagar y de informar.
+En el libro impreso, las direcciones largas son frágiles al teclearse. Puedes agrupar referencias en una página de la editorial que mantengas, siempre que de verdad te comprometas a mantenerla. Una página de enlaces abandonada es un fallo más, concentrado.
 
-Con la **exportación**, envías tu edición. Si el idioma coincide, es la vía natural, pero los costos de envío, los descuentos, las devoluciones y los impuestos pueden comerse el margen. Aquí el análisis necesita cifras de logística y comparables de precio, y una distribuidora que conteste.
+### Mantenimiento
 
-Con la **publicación propia** en otro idioma, asumes todo: traducción, adaptación, producción, metadatos, distribución y promoción. Es la opción con más control y más riesgo, y solo tiene sentido si puedes sostener esa estructura o contratar quien la sostenga. En cada vía cambia qué significa «alcanzable» en la matriz, así que anota la vía junto a cada mercado.
+La persistencia propia se cuida. Si la editorial publica direcciones, define una estructura estable, sin fechas ni nombres de departamento innecesarios, redirige cuando cambies algo y no reutilices una dirección para otro contenido. Revisa los enlaces de tus obras vivas cada cierto tiempo, en particular las digitales, y actualiza en la siguiente reimpresión o edición.
 
-### Ponderar sin engañarte
+Declara además la fecha en que comprobaste los enlaces. Quien lee sabrá que la comprobación tiene fecha y no una garantía permanente.
 
-Una tabla con criterios y puntuaciones ayuda a ordenar la comparación, pero sus números dan una precisión falsa si nacen de impresiones. Si la usas, define la escala, los pesos y por qué, y muestra qué pasa si cambias un peso. Si el ganador cambia con un pequeño ajuste, la decisión no está clara y conviene obtener más información. Deja visibles los huecos: «sin dato» es una respuesta, no un cero.
+### Quién decide el nombre y qué pasa si cambia
 
-### Una estimación ficticia
+Asignar un identificador obliga a decidir qué se identifica. ¿El libro como obra, una edición concreta, un capítulo, un archivo PDF? Si asignas uno solo a «el libro» y después publicas una segunda edición con cambios, quien lo siga puede recibir algo distinto de lo que citó. Muchas organizaciones prefieren asignar identificadores distintos a versiones cuando el contenido cambia de manera sustantiva y enlazarlas entre sí.
 
-Ejemplo inventado, para ver el método. Para un mercado A: comparables hallados, 6; precio habitual, 24 unidades; vía de entrada, licencia; interés de editoriales, dos preguntas en una feria ficticia. Para B: comparables, 2; precio, 15; vía, exportación con envío caro. Para C: comparables, 0 encontrados; precio, sin dato; vía, desconocida.
+Hay además una regla de oro: un identificador asignado no se reutiliza para otra cosa. Si retiras un recurso, el nombre no debe pasar a designar otro; conviene que resuelva a una página que explique qué fue y por qué ya no está. Esa página de retirada, a veces llamada página lápida, es útil porque evita que la persona piense que se equivocó al teclear.
 
-No concluyas que A es el mejor porque tiene más comparables: muchos comparables pueden indicar competencia. Ni que C no tiene demanda porque no encontraste nada: puede faltar información o haber un hueco. La decisión razonable de Julián sería explorar A con una muestra traducida y preguntas concretas, medir envío en B antes de descartarlo y no invertir en C sin más pruebas.
+### Lo que no se puede resolver con identificadores
 
-![Secuencia de cinco pasos para analizar mercados: formular la pregunta, elegir indicadores, buscar y fechar fuentes, comparar y decidir con supuestos](../../../assets/diagramas/clases/31-18-3.svg)
+No toda fuente web tiene un identificador persistente ni lo tendrá. Una página de una asociación pequeña, un comentario en una red social, un archivo en un servicio de almacenamiento personal. Para esos casos quedan la copia archivada, la descripción completa y, a veces, la decisión de no depender de una fuente tan frágil para una afirmación importante.
 
-El flujo insiste en decidir qué significa que funcione antes de buscar datos, para no escoger indicadores que confirmen lo que querías. El último paso convierte la decisión en una hipótesis revisable.
+Aplica un criterio proporcional: cuanto más pesa la afirmación en tu libro, más robusta debe ser la fuente. Un dato central apoyado solo en una publicación efímera es un punto débil aunque el enlace funcione hoy.
 
-### Presupuesto y plazo del análisis
+### Persistencia en el libro digital y en el impreso
 
-El análisis también cuesta. Fija cuántas horas le dedicarás y cuándo se toma la decisión, para no convertir la búsqueda en una forma de postergar. Cuando la información disponible no cambia el resultado aunque busques más, has llegado al límite útil. Si después de ese tiempo faltan datos decisivos, la respuesta puede ser una prueba pequeña y reversible en lugar de otro informe.
+En un libro digital un enlace se pulsa, y quien lee espera que funcione. Puedes actualizarlo en una nueva versión del archivo, si la plataforma permite distribuirla y si quienes ya lo compraron la reciben, algo que depende de cada canal y conviene verificar. En un libro impreso no hay actualización: la dirección queda para siempre en esa tirada. Por eso se justifica prestar más atención a las obras impresas y preferir en ellas identificadores persistentes o referencias descriptivas sobre direcciones largas.
 
-Distingue también lo reversible de lo que no lo es. Enviar un dossier a una editorial cuesta poco y se puede repetir. Imprimir cinco mil ejemplares de una edición en otro idioma no se deshace. Cuanto más difícil de revertir, más evidencia exige la decisión y más conviene repartir el riesgo mediante una licencia o una primera tirada corta.
+Un recurso intermedio es una dirección corta propia de la editorial que redirija a cada fuente. Permite corregir destinos sin reimprimir. A cambio, crea una dependencia: si la editorial deja de mantenerla, todos los enlaces del libro fallan a la vez. Antes de adoptarla, decide quién la cuidará y durante cuánto tiempo.
 
-### Cuándo un mercado cambia bajo tus pies
+En ambos formatos, el texto del enlace importa para la accesibilidad: un lector de pantalla puede listar los enlaces fuera de contexto, y una serie de direcciones largas o de «aquí» no orienta. Escribe el título del recurso como texto del enlace y deja la dirección en la referencia completa.
 
-Un análisis envejece. Puede cerrar una distribuidora, cambiar una norma de impuestos, aparecer un competidor o moverse la moneda. Fija señales que te harían volver a mirar: un comparable nuevo, una oferta recibida, una variación de costos mayor que la que soportarías, el fin de un contrato. No hace falta rehacer todo; basta con actualizar las filas afectadas y decir qué cambia en la decisión. Guarda las versiones anteriores para poder explicar por qué cambiaste de parecer, sin fingir que siempre pensaste lo mismo.
+### Cuando el fallo es tuyo: enlaces a tus propios contenidos
 
-### Encuestas y listas de espera: qué prueban
+Las editoriales publican páginas de recursos, descargas y correcciones de erratas. Cada vez que un libro las cita, asumen la misma obligación que exigen a otros. Antes de imprimir una dirección propia, comprueba que sea corta, sin parámetros, que no contenga el nombre de la campaña ni la fecha y que tenga una política escrita: qué habrá allí, quién lo mantiene, cuánto tiempo como mínimo y qué se mostrará cuando deje de ofrecerse.
 
-Es tentador preguntar en redes «¿comprarían este libro en tu país?» y tomar cientos de respuestas como demanda. Quien responde suele seguirte ya, no representa al comprador medio y no paga nada por decir que sí. Una pregunta que exige un pequeño compromiso, como dejar un correo para recibir aviso o reservar un ejemplar con un pago reembolsable según las condiciones que publiques, informa más que una intención. Aun así, las reglas sobre preventas y datos personales dependen del país: explica qué harás con los correos, pide solo lo necesario y consulta si vas a cobrar.
+Si retiras un recurso, deja la página lápida y explica dónde encontrar lo equivalente, si existe. Una página de error desnuda transmite descuido; una explicación de dos líneas, respeto por quien compró el libro.
 
-Las pruebas pequeñas también pueden engañar en sentido contrario. Que diez personas no respondan a un mensaje no demuestra que no haya lectores; puede que el mensaje, el canal o el momento fueran malos. Cuando un resultado te sorprenda, revisa el diseño de la prueba antes de concluir algo sobre el mercado, y repítela una vez con un solo cambio.
+### Metadatos que acompañan al identificador
 
-### Probar antes de comprometer
+Un identificador persistente vale mucho más cuando viene con metadatos: título, autoría, fecha, tipo de recurso, versión y relaciones con otros objetos. Las agencias de registro de DOI exigen ciertos datos al registrar, y esos datos permiten que catálogos, gestores de referencias y buscadores reconozcan el recurso aunque alguien lo cite de forma incompleta.
 
-Muchas veces la mejor fuente es una prueba barata: enviar el dossier a algunas editoriales y ver si piden el manuscrito, ofrecer una muestra, medir interés con una preventa limitada, preguntar a libreras. Define de antemano qué respuesta consideras suficiente y en qué plazo. Sin ese umbral, cualquier señal te parecerá positiva.
+Para una editorial esto es parte del mismo oficio que describiste en catalogación: una descripción pobre envejece mal. Si registras un identificador con un título provisional, sin autoría normalizada o con una fecha equivocada, el error se copia a sistemas que no controlas. Antes de registrar, comprueba los datos contra la portada y la página de créditos, y planifica cómo corregirás después. Un nombre de autor escrito de dos maneras en dos registros deshace el trabajo del control de autoridades.
 
-### Cómo presentar la decisión
+Los identificadores de personas, como ORCID, se pueden incluir en esos metadatos para evitar confusiones entre homónimos. Son voluntarios y los gestiona cada persona, así que no los inventes ni los atribuyas sin su confirmación.
 
-El documento final se lee deprisa y se discute. Ordénalo así: primero la decisión en tres líneas, con lo que se hará y cuánto se arriesga; luego la pregunta y el criterio de éxito; después la tabla de mercados con indicadores, fuentes y fechas; a continuación los supuestos y lo que no se sabe; y al final la prueba, el umbral y la fecha de revisión. Quien tiene poco tiempo debe poder leer la primera página y entender qué se le pide aprobar.
+### Repositorios y depósito como fuente estable
 
-Usa verbos distintos para distintas certezas. «Contamos seis comparables» es un hecho que alguien puede verificar. «Estimamos que una editorial podría interesarse» es una inferencia. «Suponemos que el envío no superará tal cifra» es una suposición pendiente. Si todo se escribe en el mismo tono afirmativo, el lector no puede distinguir qué descansa en datos y qué en deseos.
+Cuando una fuente tiene una copia depositada en un repositorio institucional, esa copia suele ofrecer un identificador y un compromiso de permanencia mejores que una web personal. Muchas investigaciones tienen varias versiones: el manuscrito aceptado, la versión publicada, una corrección posterior. Cita la que leíste y dilo. Si la versión libre del repositorio difiere de la publicada, no des por hecho que las páginas coinciden.
 
-Incluye también una frase sobre lo que te haría abandonar el plan. Es la parte que más cuesta redactar y la que más protege: cuando el dinero ya está comprometido, es difícil admitir que la señal esperada no llegó.
+El mismo criterio sirve para tus propios textos. Si la autora publica en su web una versión anterior de un capítulo, conviene que la página enlace a la edición definitiva y declare que no es la misma. Así nadie cita por error un borrador como si fuera el libro.
 
-### Lo que un análisis no puede darte
+### Un plan proporcional
 
-Un buen análisis no garantiza el éxito ni exime de juicio editorial. Algunos libros funcionan donde nadie lo esperaba y otros fracasan con todos los indicadores a favor. Lo que sí consigue es que sepas por qué apostaste, cuánto arriesgaste y qué aprendiste. Esa memoria vale para el próximo título: si registras tus predicciones y lo que ocurrió, con el tiempo sabrás en qué supuestos te equivocas con más frecuencia, por ejemplo los plazos, el interés de las editoriales o el precio que aceptan los lectores, y corregirás tu forma de estimar en lugar de culpar a la suerte. Para empezar ese registro basta una tabla con la predicción, la fecha, el resultado y lo que cambiarás la próxima vez.
+No todos los enlaces merecen el mismo esfuerzo. Puedes dividirlos en tres grupos. Los críticos, que sostienen afirmaciones centrales, reciben identificador o copia archivada, comprobación al entregar el texto y revisión en cada reimpresión. Los de apoyo reciben copia archivada cuando sea fácil y revisión en la siguiente edición. Los meramente complementarios, como una lista de lecturas sugeridas, pueden revisarse con menos frecuencia o incluso omitirse si no aportan.
+
+Clasificarlos tiene un coste pequeño y evita el extremo contrario, que consiste en no revisar nada porque revisarlo todo parece imposible. La clasificación la propone quien escribe, porque sabe qué pesa, y la revisa la editorial.
+
+### Comunicar el resultado sin alarmar ni minimizar
+
+Cuando presentes una auditoría, separa lo que afecta a una afirmación del libro de lo que solo afecta a la comodidad de quien consulta. Un enlace caído que sostiene una cifra importante exige acción antes de reimprimir. Un enlace caído de una lectura opcional puede esperar. Indica cuántos casos hay de cada clase, qué has resuelto y qué queda abierto, y propone fechas. Quien decide necesita una lista priorizada, no una nube de errores que parece imposible de corregir.
+
+A la lectora que escribió se le responde con la misma honradez: gracias, se revisaron estos enlaces, estos se corregirán en la próxima edición y para estos te ofrecemos esta alternativa ahora. Es una respuesta corta que demuestra que el aviso sirvió.
 
 ## Ejemplo guiado
 
-### Caso 1: el recetario de Julián
+### Caso: la bibliografía de Marjal
 
-Título ficticio: cocina de una región de montaña. Julián escribe la pregunta: «¿En qué país, fuera del mío, hay mejor posibilidad de que una editorial licencie este libro o de que lo compremos vendiéndolo nosotros en los próximos dos años?». Define «funcionar»: una oferta de licencia o un resultado que cubra costos.
+El caso y los resultados son ficticios.
 
-Escoge tres mercados: uno hispanohablante cercano, uno de lengua distinta con comunidad de su región, y uno grande sin vínculo conocido, el que él quería. Indicadores: comparables de cocina regional extranjera, vía de entrada, precio, ingredientes disponibles, contactos. Recoge lo que puede en catálogos y librerías en línea, con fecha.
+**Paso 1.** Nieves extrae 62 direcciones del libro y elige 20 tomando una de cada tres, aproximadamente, de principio a fin.
 
-Resultado ficticio: el primero tiene varios comparables y distribuidora conocida; el segundo, pocas publicaciones pero una editorial especializada; el tercero, ningún comparable encontrado y ningún contacto. Decisión: licencia o exportación al primero con una prueba de cincuenta ejemplares, contacto a la editorial especializada del segundo, y el tercero queda en espera, con la condición de revisión «si aparece un interesado o un comparable reciente». Antes: «hay que sacarlo en el país más grande». Después: tres acciones distintas con criterios.
+**Paso 2.** Las abre en una mañana y vuelve a abrir las que fallan dos días después desde otra red.
 
-### Caso 2: una cifra que no sirve
+**Paso 3. Resultados.** 11 responden y coinciden. 2 redirigen a la portada del sitio: la fuente se perdió. 3 devuelven 404. 2 responden con un contenido distinto, una guía actualizada. 1 pide registro. 1 tenía un punto final pegado.
 
-Inés encuentra un artículo que dice que en cierto país «crece la venta de libros de cocina». No indica año, método ni fuente. Lo registra como «pista sin verificar», busca el informe original, no lo halla y no lo incorpora como dato. Lo que sí hace es contar en catálogos cuántos libros de cocina extranjera publicaron tres editoriales en el último año, y anota que mide oferta, no ventas.
+**Paso 4. Alternativas.** El enlace mal copiado se corrige. Para una de las páginas 404 encuentra el documento en la nueva web de la institución; para otra, una copia archivada de fecha cercana; para la tercera no encuentra nada y revisa si la frase del texto se sostiene con otra fuente. Las dos redirigidas se sustituyen por los documentos en su nuevo lugar, si existen. Para la guía actualizada, decide citar la versión archivada que respaldaba la frase y añadir que hay una versión posterior.
 
-### Caso 3: sensibilidad de la decisión
+**Paso 5. Conclusión.** «De veinte enlaces de muestra, nueve presentaron algún problema. La muestra no permite dar un porcentaje exacto de las sesenta y dos; justifica revisar todas antes de la segunda edición.»
 
-En la tabla ficticia, el mercado A supera a B por un punto con peso alto en «contactos». Inés baja ese peso y B gana. Conclusión: la decisión depende de cuánto confían en sus contactos; lo escriben y deciden probar ambos a menor escala.
+**Antes y después.** Antes: «Disponible en: servidor/2019/depto/informe.pdf». Después: «Institución Tal (2019). Informe sobre tal cosa. Disponible en la nueva dirección oficial; copia archivada de tal fecha; consultado el día tal». La segunda forma da a quien lee tres caminos.
 
-### Caso 4: segmentos y objeciones
+### Caso 2: un documento que se mueve pero no desaparece
 
-Para el mercado cercano, Julián escribe tres segmentos ficticios. Primero, personas originarias de la región que viven allí y quieren recetas familiares; objeción probable: los nombres locales de ingredientes no coinciden. Segundo, aficionados a la cocina que compran libros con fotografías; objeción: ya hay muchos recetarios de montaña. Tercero, escuelas de gastronomía; objeción: necesitan cantidades precisas y técnicas explicadas. Cada objeción produce una prueba: preguntar a tres personas del primer grupo por los ingredientes, mirar cinco comparables para el segundo y escribir a dos escuelas para el tercero. Antes: un lector imaginado y único. Después: tres hipótesis con su prueba.
+Una nota citaba un informe que ahora tiene DOI. Nieves no sustituye a ciegas: abre el DOI, comprueba que el título, la autoría y la fecha coinciden, y que la versión es la citada. El DOI apunta a una versión revisada; lo anota y decide cuál corresponde según lo que la frase afirmaba.
 
-### Caso 5: el contrato que cambiaba el mapa
+### Caso 3: el enlace que cambió de sentido
 
-Al revisar sus papeles, Julián descubre que la autora ya cedió a otra editorial el derecho de una adaptación abreviada en ese país. No impide vender su edición completa en su país, pero afecta cómo presentar la traducción allí. Procedimiento: reunir el contrato, describir el alcance exacto, pedir asesoría y marcar en el análisis que el mercado queda condicionado. No concluye por su cuenta que está prohibido ni que está permitido. El análisis cambia de «explorar» a «aclarar primero».
+El caso es ficticio. Una nota del libro afirma que cierta institución «recomienda archivar en formato abierto» y cita su página de guías. La dirección responde, el título de la página es el mismo y, a primera vista, todo está bien. Al leer, Nieves descubre que la guía se reescribió y ahora habla de requisitos distintos, sin la frase citada.
 
-### Caso 6: comparar en una sola hoja
+No hay error de servidor que lo avise. Lo detectó porque comparó la afirmación del libro con el contenido, que es la parte de la auditoría que ningún programa hace solo. Busca una captura de la época de la consulta, la encuentra, confirma que allí estaba la recomendación y decide citar la versión archivada con su fecha, añadiendo que la institución publicó después otra redacción. Así no atribuye a la institución una posición que quizá ya no sostiene.
 
-Julián resume los tres mercados ficticios en una hoja con las mismas columnas: segmentos, comparables contados, precio observado, vía, costos de entrada, contactos, reglas pendientes y fecha. Donde no hay dato escribe «sin dato», nunca un cero. Al compararlos ve que el mercado cercano tiene respuestas en casi todas las columnas, el segundo tiene un contacto pero pocos comparables y el grande está casi vacío. La hoja no decide por él, pero muestra de un vistazo dónde falta información y cuánto cuesta conseguirla. Con eso Inés y él aprueban una prueba de tres meses: muestra traducida para la editorial especializada, diez ejemplares a librerías del mercado cercano y ninguna inversión en el grande.
+### Lo que se anota de cada comprobación
 
-### Lo que Julián aprende
-
-Al terminar, Julián admite que su primera frase mezclaba tres cosas: un país con muchas ventas, un deseo de prestigio y la idea de que su libro merecía leerse allí. Las tres pueden ser legítimas, pero solo la primera parecía un argumento de mercado y ni siquiera lo era. Escribe en su archivo una línea que repetirá en otros títulos: «Antes de decir dónde, decir a quién, cómo llega y qué prueba lo desmentiría». Inés le pide añadir una segunda: «Lo que no sabemos se escribe». No son reglas universales, pero le ahorran volver a confundir entusiasmo con evidencia, y le dan a su socia una forma clara de frenar una apuesta sin discutir sobre gustos.
+Una fila de la tabla bien rellenada permite que otra persona entienda tu decisión sin preguntarte. Escribe la dirección original tal cual figuraba, la fecha y hora del intento, el código o el mensaje que viste, una frase sobre el contenido observado, la causa que supones y con qué seguridad, la alternativa probada y la decisión final con tu nombre. Distingue siempre la observación de la hipótesis: «la dirección redirige a la portada» es observación; «la institución borró el informe» es hipótesis hasta que lo confirmes.
 
 ## Práctica
 
-**Taller: tres mercados comparados.** Materiales: un título real o ficticio, catálogos de editoriales y tiendas, una hoja de cálculo. Tiempo estimado: tres horas.
+**Materiales.** Un documento propio o de libre uso con al menos veinte enlaces, o una lista preparada por ti; navegador; hoja de cálculo.
 
-1. (20 min) Escribe la pregunta y qué significa funcionar.
-2. (20 min) Elige tres mercados, incluyendo uno que creas obvio y otro que no.
-3. (30 min) Define entre cinco y siete indicadores con qué mide cada uno y qué no.
-4. (60 min) Recoge datos con fuente y fecha. Marca «sin dato» donde no haya.
-5. (20 min) Busca comparables por mercado, con modestos incluidos.
-6. (20 min) Compara, prueba cambiar un peso y observa.
-7. (20 min) Escribe la decisión, los supuestos, la prueba que harás y cuándo revisarás.
+**Tiempo.** Dos a tres horas en dos días.
 
-Entregables: `analisis-mercados.md` y `comparables.csv`.
+**Pasos.**
 
-### Antes de dar el análisis por bueno
+1. Extrae los enlaces y numéralos (20 minutos).
+2. Define la muestra y escribe cómo la elegiste (10 minutos).
+3. Comprueba cada enlace y anota respuesta, contenido y fecha (60 minutos).
+4. Dos días después, repite los fallidos (20 minutos).
+5. Busca alternativas siguiendo la jerarquía (50 minutos).
+6. Redacta la conclusión y el plan de mantenimiento (20 minutos).
 
-Pásale tres comprobaciones. Primera: cubre cualquier cifra y pregunta si la decisión seguiría en pie; si depende de un solo número, busca una segunda fuente o decláralo como apuesta. Segunda: pide a alguien que lea tu análisis defendiendo el mercado que descartaste; si no encuentras respuesta a sus argumentos, todavía no lo has descartado. Tercera: revisa las fechas de las fuentes y marca como pendientes las que superen el plazo que tú consideres razonable para tu sector. Ese plazo es un criterio de trabajo, no una norma; lo importante es que el lector sepa cuán reciente es lo que lee. Termina guardando las capturas y enlaces con su fecha en una carpeta del proyecto, para que dentro de un año puedas ver qué sabías cuando decidiste y qué cambió.
+**Entregables.** `auditoria-enlaces.md` y `enlaces.csv` con columnas: número, nota, URL, fecha, respuesta, contenido, causa, alternativa, decisión.
 
 ## Ejercicios
 
-### 1. Tamaño o demanda
+**1. Diagnóstico.** Clasifica cinco situaciones: 404, redirección a portada, página actualizada, servidor caído un día, parámetro de sesión. *Criterio:* causa y acción. *Solución comentada:* eliminado o movido; fuente perdida; deriva; comprobar de nuevo; reescribir la dirección limpia.
 
-Explica por qué un mercado grande puede ser una mala opción. **Criterio:** describes el estrechamiento. *Pista:* piensa en canal, competencia y adecuación cultural.
+**2. Nombre o ubicación.** Di cuáles de tres cadenas son URL, URN o DOI. *Criterio:* explicas la forma. *Pista:* el URN empieza por «urn:».
 
-### 2. Evalúa una cifra
+**3. Resolver.** Abre un DOI de una publicación real que tengas a mano y anota a qué llega. *Criterio:* comparas título y autoría con la referencia.
 
-Te dan una cifra sin contexto. Haz las cinco preguntas. **Criterio:** decides usarla, matizarla o descartarla con razón. *Solución posible:* descartar hasta saber fuente, unidad y año.
+**4. Jerarquía.** Para un enlace muerto inventado, escribe el recorrido de alternativas. *Criterio:* incluyes la opción de reformular.
 
-### 3. Comparables
+**5. Referencia resistente.** Reescribe tres referencias. *Criterio:* autoría, título, fecha, identificador o dirección y fecha de consulta.
 
-Busca cinco comparables de un título y señala qué no te dicen. **Criterio:** incluyes uno modesto y uno no traducido.
+**6. Política.** Redacta media página sobre enlaces para una editorial. *Criterio:* responsables, frecuencia y qué se hace ante un fallo.
 
-### 4. Matriz
-
-Coloca tres mercados en los cuadrantes y justifica. **Criterio:** cada posición tiene evidencia o se declara suposición.
-
-### 5. Umbral
-
-Define qué respuesta a una prueba te haría invertir. **Criterio:** número o hecho y plazo.
-
-### 6. Canales
-
-Para un mercado, describe la ruta desde tu almacén al lector. **Criterio:** nombras descuento, envío, devolución y quién responde.
-
-### 7. Pregunta accionable
-
-Convierte «queremos vender en Europa» en una pregunta que se pueda responder. **Criterio:** dice qué título, qué acción, en qué plazo y con qué riesgo. *Solución posible:* «¿Encargamos una muestra al francés de tal libro este trimestre, con un costo máximo definido, para enviarla a cuatro editoriales?».
-
-### 8. Segmentos
-
-Escribe tres segmentos para un libro infantil y la objeción de cada uno. **Criterio:** las objeciones producen acciones distintas.
+**7. Página lápida.** Redacta el texto que mostraría tu editorial al retirar un recurso citado en un libro. *Criterio:* dice qué fue, desde cuándo no está y dónde encontrar algo equivalente, sin prometer lo que no existe. *Pista:* escribe para alguien que llegó con el libro en la mano.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Es un mercado enorme» como razón | Confundir tamaño con demanda | Estrechar hasta tu título y sus canales |
-| Cifras sin año ni método | Copiar de segundas fuentes | Ir al origen o marcar como no verificado |
-| Solo comparables exitosos | Sesgo de selección | Incluir modestos y fracasos conocidos |
-| Puntuaciones con falsa precisión | Números sobre impresiones | Declarar pesos, sensibilidad y huecos |
-| Extrapolar de un país a otro | Misma lengua, se asume mismo mercado | Buscar fuentes por país |
-| Sin distribución prevista | Se pensó en lectores, no en cómo llegan | Definir canal antes de decidir |
+| Declarar roto tras un solo intento | Caída temporal | Repetir en otro día y red |
+| Aceptar un 200 sin leer | Falso 404 o portada | Comprobar el contenido |
+| Sustituir por una fuente parecida | Prisa | Verificar que respalda la afirmación |
+| Creer que un DOI es eterno | Se olvida el mantenimiento | Comprobarlo y saber quién responde |
+| Reutilizar una dirección | Se ahorra trabajo | Crear una nueva y redirigir |
+| Sin fecha de consulta | Se omite | Anotarla siempre |
 
-El más caro es el primero; el más difícil de detectar, el sesgo de selección, porque los comparables elegidos se ven convincentes. El más honesto remedio en ambos es escribir lo que no se sabe.
+El más grave es reemplazar una fuente sin leer la nueva: cambia la prueba de una afirmación sin que nadie lo sepa. El segundo, tratar el enlace como la cita, cuando la cita son todos los datos que permiten encontrarla.
 
 ## Autoevaluación
 
-1. ¿Qué diferencia hay entre territorio y mercado?
+**1. ¿Qué diferencia hay entre URL y URN?**
 
 <details><summary>Respuesta</summary>
 
-El territorio es la zona de derechos; el mercado, el conjunto de compradores y canales para un tipo de libro, que puede cruzar fronteras o dividir un país.
+La URL indica dónde y cómo acceder; el URN nombra con independencia de la ubicación y necesita un servicio de resolución.
 
 </details>
 
-2. ¿Por qué el tamaño total dice poco sobre tu libro?
+**2. ¿Qué es la deriva de contenido?**
 
 <details><summary>Respuesta</summary>
 
-Porque hay que estrechar por tipo, interés, canal y precio; el total es un techo lejano.
+El cambio de lo que hay en una dirección que sigue respondiendo.
 
 </details>
 
-3. ¿Qué preguntas haces a una cifra?
+**3. ¿Por qué un 200 no basta?**
 
 <details><summary>Respuesta</summary>
 
-Quién la produce, qué mide, de qué año, con qué método y cobertura.
+Porque puede mostrar un mensaje de error, la portada o un contenido distinto.
 
 </details>
 
-4. ¿Qué no te dice un comparable?
+**4. ¿Quién sostiene la persistencia de un DOI?**
 
 <details><summary>Respuesta</summary>
 
-Que tu libro venderá igual; puede haber fama, campaña u otra razón detrás.
+El registrante que actualiza las direcciones y metadatos, junto con el sistema de resolución.
 
 </details>
 
-5. ¿Qué haces cuando no hay dato?
+**5. ¿Cuál es la primera alternativa ante un fallo?**
 
 <details><summary>Respuesta</summary>
 
-Lo dices, no lo rellenas con cero ni con una suposición disfrazada, y buscas una prueba barata.
+Un identificador persistente del mismo objeto, comprobando que corresponda a la versión citada.
 
 </details>
 
-6. ¿Para qué cambiar pesos en una tabla?
+**6. ¿Por qué capturar al citar?**
 
 <details><summary>Respuesta</summary>
 
-Para ver si la decisión depende de una ponderación frágil.
+Porque después quizá la página ya no exista o haya cambiado.
 
 </details>
 
-7. ¿Por qué distinguir atractivo de alcanzable?
+**7. ¿Qué indica un 410?**
 
 <details><summary>Respuesta</summary>
 
-Porque un mercado atractivo sin canal ni recursos pide socio o licencia, no inversión propia.
+Que el recurso ya no está disponible y no se espera que vuelva.
 
 </details>
 
-8. ¿Cuándo revisas una decisión?
+**8. ¿Cómo eliges una muestra honrada?**
 
 <details><summary>Respuesta</summary>
 
-En la fecha fijada o cuando cambie un supuesto: un comparable, una oferta, una norma, un costo.
+Con un método declarado y reproducible, sin elegir los enlaces que te parecen sospechosos.
 
 </details>
 
@@ -370,76 +367,97 @@ En la fecha fijada o cuando cambie un supuesto: un comparable, una oferta, una n
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Territorio | Territory | Zona geográfica de un derecho |
-| Mercado | Market | Compradores y canales de un tipo de libro |
-| Comparable | Comparable title | Libro similar usado como referencia |
-| Canal | Channel | Vía por la que llega al comprador |
-| Indicador | Indicator | Dato observable que informa una decisión |
-| Sesgo de selección | Selection bias | Conclusión deformada por elegir casos |
-| Licencia | Licence | Permiso de publicar en idioma y territorio |
-| Exportación | Export | Venta de tu edición en otro país |
-| Depósito legal | Legal deposit | Obligación de entregar ejemplares, según país |
-| Sensibilidad | Sensitivity analysis | Cómo cambia el resultado al variar supuestos |
+| URL | Uniform Resource Locator | Dirección que localiza un recurso |
+| URN | Uniform Resource Name | Nombre persistente independiente de la ubicación |
+| DOI | Digital Object Identifier | Identificador persistente gestionado por agencias de registro |
+| resolutor | resolver | Servicio que traduce un identificador a una dirección |
+| deterioro de enlaces | link rot | Enlaces que dejan de funcionar |
+| deriva de contenido | content drift | Cambio del contenido bajo la misma dirección |
+| espacio de nombres | namespace | Conjunto de identificadores con reglas propias |
+| redirección | redirect | Envío automático a otra dirección |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `analisis-mercados.md` y `comparables.csv`.
+El artefacto es `auditoria-enlaces.md` con `enlaces.csv`.
 
-Lista de verificación:
+- [ ] Veinte enlaces con estado y fecha.
+- [ ] Método de muestreo declarado.
+- [ ] Causa del fallo para cada problema.
+- [ ] Alternativa persistente o decisión razonada.
+- [ ] Segundo intento para los fallidos.
+- [ ] Plan de mantenimiento con responsable.
 
-- Pregunta y criterio de éxito escritos.
-- Tres mercados con los mismos indicadores.
-- Cada dato con fuente y fecha, o marcado como supuesto o sin dato.
-- Comparables con límites declarados.
-- Decisión, prueba barata, umbral y fecha de revisión.
-
-Rúbrica breve:
-
-- **Insuficiente:** cifras sin fuente o elección por tamaño.
-- **Suficiente:** comparación coherente con decisión justificada.
-- **Sólido:** además, sensibilidad, huecos declarados y prueba con umbral.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comprobación | Solo «va» o «no va» | Contenido revisado | Contenido, fecha y reintento |
+| Alternativas | Cualquier fuente | Identificador o copia | Verificada contra la afirmación |
+| Conclusión | Cifra sin contexto | Muestra declarada | Límites y acción proporcionada |
 
 ## Límites
 
-Esta clase no ofrece datos de mercado ni promete resultados. Las cifras, reglas y canales cambian y varían; verifica vigencia y cita fecha. No es asesoría legal, fiscal ni de inversión. Los ejemplos son inventados.
+No cubre la configuración técnica de servidores, redirecciones avanzadas ni la asignación operativa de identificadores. La disponibilidad y las tarifas de agencias y servicios cambian: verificar vigencia. Las capturas de terceros están sujetas a derechos y condiciones de uso; depende de la ley aplicable. Uso de IA: un sistema puede proponer referencias que no existen, así que comprueba cada dirección y cada DOI abriéndolo. Accesibilidad: el texto del enlace debe describir el destino.
 
-La IA puede resumir informes, pero también inventa cifras y fuentes con seguridad: abre cada fuente y declara su uso. En accesibilidad y ética, evita generalizar sobre los lectores de un país como si fueran uno, y respeta la privacidad si haces encuestas.
+### ¿Debo enlazar a una copia archivada en lugar de la original?
 
-### ¿Necesito comprar un informe de mercado?
+Es útil dar las dos cuando la original es cambiante. La original sigue siendo la referencia; la copia documenta lo que viste.
 
-Depende del riesgo. Para una primera decisión, catálogos, librerías y conversaciones pueden bastar. Si la inversión es grande, un informe puede ayudar, siempre que sepas qué mide.
+### ¿Los enlaces acortados son aceptables?
 
-### ¿Qué pasa si los tres mercados salen flojos?
+En publicaciones duraderas conviene evitarlos: añaden otro punto de fallo y ocultan el destino.
 
-Es un resultado válido. Puedes decidir no salir, esperar un comparable o una oferta, o reformular el libro para un público que sí identificaste. Escribe la razón y la fecha de revisión; así no repetirás el mismo análisis desde cero.
+### ¿Sirve poner la fecha de consulta si el enlace ya está roto?
 
-### ¿Puedo decidir con intuición?
+Sí. La fecha permite buscar capturas cercanas y saber qué versión de un documento se usó.
 
-La intuición de quien conoce un mercado vale como hipótesis. Escríbela y busca qué la refutaría.
+### ¿Quién debe hacer el mantenimiento en una editorial pequeña?
 
-### ¿Debo analizar mercados si solo vendo derechos?
+Alguien con nombre, aunque sea la misma persona que coordina las reimpresiones. Lo que importa es que la tarea aparezca en el calendario y no dependa de que una lectora escriba.
 
-Sí, aunque de otra manera. Necesitas saber qué editoriales publican cosas afines, cómo suelen recibir propuestas y qué requisitos de entrega piden. El análisis te evita enviar el dossier a quien nunca publicaría tu libro, y te da argumentos concretos para quien sí podría.
+### ¿Sirve una captura de pantalla como prueba?
+
+Sirve como recuerdo de lo que viste, con su fecha, pero es fácil de cuestionar y no permite a quien lee comprobarlo. Una copia en un servicio de archivo de acceso público es mejor cuando existe.
+
+### ¿Qué hago si la institución responsable desapareció?
+
+Busca si sus documentos pasaron a otra entidad o a un archivo. Si no, apóyate en una copia archivada y declara la situación en la nota. Si no hay copia, revisa si la afirmación puede sostenerse de otro modo.
+
+### ¿Con qué frecuencia conviene revisar?
+
+Depende de cuánto cambien las fuentes y de cuánto pese el enlace. Una revisión anual de las obras vivas y otra antes de cada reimpresión es un punto de partida razonable que puedes ajustar con lo que encuentres.
+
+### ¿Puedo pedir a la institución que repare el enlace?
+
+Sí. Un correo breve con la dirección antigua, el título del documento y dónde fue citado suele bastar. No siempre habrá respuesta, así que no retrases la corrección de tu edición esperando. Si responden con una dirección nueva, compruébala antes de usarla y anota de dónde salió, porque esa constancia forma parte del historial de la referencia.
+
+### ¿Qué enlace pongo si hay varios para el mismo documento?
+
+Prefiere el identificador persistente cuando exista y apunte a la versión que leíste. Si hay varias copias sin identificador, elige la de la entidad responsable del contenido antes que la de un tercero que lo reproduce, porque es quien puede corregirlo o retirarlo y quien da contexto. Anota en tu archivo de trabajo las demás como respaldo, sin llenar la página impresa con todas. Si el texto del tercero difiere del original, no uses el tercero para respaldar la afirmación: comprueba siempre qué versión dice exactamente lo que tú dices.
+
+### ¿Qué digo si un enlace no se puede recuperar?
+
+Dilo con claridad. Indica que la fuente ya no está disponible, qué versión consultaste y en qué fecha, y qué otra evidencia sostiene la afirmación, si la hay. Quien lee valorará mejor una nota honrada que una dirección que aparenta funcionar. Si ninguna otra fuente respalda la frase, considera suavizarla o retirarla en la próxima edición. Conserva además el registro de la comprobación junto al archivo del libro. En la siguiente edición no tendrás que empezar de cero y podrás distinguir los enlaces que fallan por primera vez de los que ya dieron problemas, señal de que conviene sustituir esa fuente.
 
 ## Fuentes
 
-- International Publishers Association, sitio institucional con apartados de datos, estadísticas e informes. https://internationalpublishers.org/ Qué respalda: existencia de la federación y de sus publicaciones; no cifras concretas. (oficial, consultada el 2026-12-26)
-- Cerlalc, boletín *El libro en cifras* y estudios sobre el libro en Iberoamérica. Qué respalda: estadísticas regionales de registro y sector; comprobar vigencia de la edición. (sugerida, no consultada en esta versión)
-- Cámaras y gremios nacionales del libro. Qué respalda: estadísticas sectoriales por país. (sugerida, no consultada en esta versión)
-- EDItEUR, esquema Thema. Qué respalda: categorías temáticas comparables entre países. (sugerida, no consultada en esta versión)
-- Thompson, John B. *Merchants of Culture*, Polity. Qué respalda: estructura y dinámica de la edición comercial. (sugerida, no consultada en esta versión)
+- RFC 8141, *Uniform Resource Names (URNs)*, IETF, 2017. Qué respalda: sintaxis y principios de los URN (oficial, consultada el 2026-12-26).
+- ISO 26324:2025, *Information and documentation — Digital object identifier system*. Qué respalda: el sistema DOI (sugerida, no consultada en esta versión).
+- DOI Foundation, *DOI Handbook*. Qué respalda: funcionamiento de la resolución y responsabilidades de los registrantes (sugerida, no consultada en esta versión).
+- Internet Archive, servicio Wayback Machine. Qué respalda: capturas fechadas de páginas web (sugerida, no consultada en esta versión).
+- Jonathan Zittrain, Kendra Albert y Lawrence Lessig, estudio sobre el deterioro de enlaces en citas jurídicas. Qué respalda: la existencia del problema en citas académicas (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase conecta Metadatos y precios internacionales con Ferias internacionales de derechos, y anticipa el bloque de Datos, analítica y economía editorial. La siguiente, Proyecto: dossier de localización, reúne todo el bloque en un documento que otra persona podría ejecutar: tu análisis de mercado será su primer capítulo y la razón de las decisiones que siguen.
+La persistencia continúa el trabajo de ISSN, DOI, ORCID y otros identificadores, y es parte de Bibliotecas digitales y repositorios. Con Preservación digital: formatos, migración y OAIS comparte la idea de que un compromiso vale más que un formato.
+
+La siguiente clase, Gestión de fondos editoriales históricos, reúne lo aprendido sobre archivo, conservación física y digital e identificadores para ocuparse del catálogo antiguo de una editorial.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.17](../../31/17/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.19 →](../../31/19/README.md)**
+**[← Clase 31.17](../../31/17/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.19 →](../../31/19/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

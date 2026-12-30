@@ -1,390 +1,415 @@
 <div align="center">
 
-# 📗 Clase 37.07 — Flujo de caja editorial
+# 📗 Clase 37.07 — Cesión, licencia y reversión de derechos
 
-**Bloque 37 · La editorial como empresa · clase 7 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 7 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.06](../../37/06/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.08 →](../../37/08/README.md)**
+**[← Clase 37.06](../../37/06/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.08 →](../../37/08/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Has calculado costos, precio, márgenes y punto de equilibrio. Todo eso responde si un libro puede ganar. Hoy la pregunta cambia: ¿habrá dinero en la cuenta cuando haya que pagar? Puedes tener un título que supera su equilibrio y, aun así, no poder pagar la imprenta del siguiente. Necesitas tus hojas de costos y de equilibrio, y el calendario de tu plan editorial.
+En Contrato de edición: cláusulas viste que un contrato dice qué puede hacer la editorial, dónde y por cuánto tiempo. Ahora vas a mirar la mecánica profunda: cuando permites que otro use tu obra, ¿le estás entregando algo para siempre o solo le estás dejando usarlo? Y, sobre todo, ¿cómo vuelve a ti?
 
-El caso es Editorial Arrayán, ficticia, con sus seis novedades anuales, sus encargos y su venta directa. Todas las cifras son inventadas, en unidades monetarias (um). En la clase de modelo de negocio viste que la casa espera ingresar 78.000 um al año; aquí verás en qué meses llegan.
+El caso conductor es ficticio. Camila Arriagada publicó hace seis años un libro de cuentos infantiles. La editorial dejó de reimprimirlo, el ebook nunca salió y la autora recibe liquidaciones con cero ventas. Una productora de audio quiere producirlo. El contrato dice que Camila «cede en exclusiva» los derechos «por el plazo de protección». Camila cree que ya no puede hacer nada.
 
-Vas a producir `caja.csv`: una proyección de caja de doce meses con los meses críticos marcados y opciones para cubrirlos. Servirá para el presupuesto anual y para el plan de negocio final.
+Vas a producir `clausula-reversion.md`: la redacción propia de una cláusula de reversión con condiciones y plazos justificados.
+
+Las reglas sobre forma y efectos de cesiones y licencias cambian según el país. Aquí usaremos ejemplos de normas concretas para mostrar cómo pensar. No es asesoría legal y tu cláusula necesita revisión profesional antes de usarse.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar la diferencia entre ganancia y dinero disponible con un ejemplo de un libro.
-2. Construir una tabla mensual de cobros y pagos con saldo inicial y final.
-3. Situar cada ingreso y cada gasto en el mes en que se mueve el dinero, no en el que se produce.
-4. Detectar meses de tensión y calcular la necesidad máxima de financiamiento.
-5. Comparar opciones para cubrir un déficit por costo, plazo, riesgo y efecto.
-6. Actualizar la proyección con lo ocurrido y revisar sus supuestos.
+1. Distinguir cesión, licencia exclusiva y licencia no exclusiva y explicar sus efectos.
+2. Describir el alcance de una concesión con sus cinco ejes: derechos, formatos, territorio, idioma y plazo.
+3. Explicar qué puede y qué no puede hacer quien recibe cada tipo de concesión.
+4. Reconocer cuándo una concesión es irrevocable y qué implica.
+5. Identificar causas de reversión pactadas y legales.
+6. Redactar una cláusula de reversión con disparadores verificables, aviso, plazo de remedio y efectos.
+7. Planificar qué hacer con licencias y existencias cuando los derechos vuelven.
 
 ## Por qué importa
 
-Una editorial paga antes de cobrar. Paga a quienes preparan el libro, paga la imprenta, envía los ejemplares y después espera. La distribuidora puede liquidar semanas o meses más tarde, descontando devoluciones. Entretanto hay que pagar sueldos, arriendo y el siguiente título.
+Los derechos inmovilizados son el peor resultado para todos. El libro no se vende, el autor no puede llevarlo a otra parte, la editorial no gana y el lector no lo encuentra. Una buena cláusula de reversión es una válvula: si el derecho no se explota, vuelve y puede tener otra vida.
 
-Muchas empresas viables cierran no porque sus libros sean malos ni porque sus cuentas anuales den pérdida, sino porque en un mes concreto no pueden pagar. Proyectar la caja convierte esa sorpresa en una fecha que se conoce con antelación y que se puede preparar.
+También importa antes de firmar. Elegir entre ceder y licenciar, o entre exclusiva y no exclusiva, decide cuántas veces puedes aprovechar la misma obra. Un mismo texto puede ser impreso por una editorial, narrado por otra, traducido en tres países y usado en un manual escolar, siempre que cada concesión deje libre lo que las demás necesitan.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Saldo | Dinero disponible en una fecha | Si es negativo, no se puede pagar |
-| Desfase | Los cobros llegan después que los pagos | Obliga a financiar el intervalo |
-| Estacionalidad | Las ventas se concentran en ciertos meses | Crea valles previsibles |
-| Devoluciones | Parte de lo colocado vuelve y se descuenta | Reduce y retrasa el cobro |
-| Reserva | Dinero guardado para imprevistos | Compra tiempo para decidir |
+| Cesión | Transfiere derechos en el alcance pactado | El autor deja de decidir sobre ellos |
+| Licencia | Autoriza usos sin transferir | El autor conserva la titularidad |
+| Exclusividad | Excluye a terceros, a veces al autor | Define cuántas veces se puede vender |
+| Alcance | Derechos, formatos, territorio, idioma, plazo | Lo no incluido se discute |
+| Reversión | Retorno por causas previstas | Libera obras inactivas |
+| Registro | Constancia formal donde la ley lo pide | Afecta prueba y eficacia |
 
 ## La idea, paso a paso
 
-### Qué es el flujo de caja
+### Dos preguntas que ordenan todo
 
-El **flujo de caja** es el movimiento de dinero que entra y sale en un periodo. Las **entradas** son los cobros; las **salidas**, los pagos. El **saldo** es lo que queda: saldo inicial, más entradas, menos salidas.
+Ante cualquier concesión pregunta: ¿cambia quién es el titular? y ¿puede alguien más hacer lo mismo? La primera separa cesión de licencia. La segunda, exclusiva de no exclusiva.
 
-Se organiza por fechas, normalmente por meses y, cuando la situación es ajustada, por semanas. La clave es anotar cada movimiento en el mes en que el dinero cambia de cuenta. Una venta de marzo que la distribuidora paga en julio va en julio. Una imprenta de marzo que se paga en abril va en abril.
+Atención con las palabras. En algunos países la ley llama «cesión» a lo que en otros se llamaría licencia, o usa «autorización» para ambas cosas. La chilena, por ejemplo, entiende por autorización el permiso del titular en cualquier forma contractual para usar la obra. La española habla de cesión de derechos de explotación, y dentro de ella distingue exclusiva y no exclusiva. No te guíes solo por el título del documento: lee qué dice que pasa.
 
-### Ganancia y caja no son lo mismo
+### La cesión
 
-El **resultado** de un periodo compara ingresos y costos que corresponden a ese periodo, se cobren o no. La caja mira solo lo cobrado y pagado.
+Ceder es transferir un derecho a otra persona, en todo o en el alcance pactado. Quien lo recibe puede actuar como titular dentro de ese alcance, lo que normalmente incluye perseguir a quien lo infrinja. El autor conserva la condición de autor y los derechos morales, como viste en Derechos morales y patrimoniales, pero deja de decidir sobre lo cedido.
 
-**Ejemplo.** En marzo, Arrayán entrega libros a la distribuidora por 3.000 um netas y paga 2.000 de imprenta. En el resultado, marzo puede mostrar una ganancia. En la caja, salen 2.000 y no entra nada: los 3.000 llegan en julio. Si además hay que pagar 2.300 de gastos fijos, marzo cierra con menos dinero que al comienzo.
+Una cesión puede ser temporal y parcial. No todas las cesiones son perpetuas y totales. La ley española lo refleja: la cesión queda limitada a los derechos, las modalidades expresamente previstas, el tiempo y el territorio que se determinen. Si no se dice el tiempo, cinco años; si no se dice el territorio, el país donde se realiza; si no se especifican las modalidades, lo que se deduzca necesariamente del contrato y sea indispensable. Además, declara nula la cesión de derechos sobre todas las obras futuras del autor.
 
-![Comparación entre el resultado, que mide si se gana o se pierde en el periodo, y la caja, que mide si hay dinero en cada fecha](../../../assets/diagramas/clases/37-07-2.svg)
+**Ejemplo.** «Cede el derecho de reproducción y distribución en ebook, para América, por siete años». Es una cesión acotada.
 
-La comparación muestra dos preguntas distintas. El resultado responde si la actividad crea valor; la caja, si puedes seguir operando mañana. La distinción desaparecería solo si cobraras y pagaras al contado en el mismo momento, algo que en la edición casi nunca ocurre.
+**Contraejemplo.** «Cede todos los derechos, ahora y para siempre, sobre cualquier cosa que escriba». Es exactamente el tipo de cláusula que algunas leyes rechazan, y que en otras puede tener efecto y dejar sin margen al autor.
 
-### El ciclo del dinero
+### La licencia
 
-El libro recorre un ciclo. Se paga la preparación durante meses, se paga la imprenta, se entregan los ejemplares, se espera la liquidación y finalmente se cobra, para volver a invertir.
+Licenciar es autorizar un uso sin transferir la titularidad. El licenciante sigue siendo titular; el licenciatario tiene permiso dentro de límites. Puede ser gratuita o pagada, temporal o indefinida, para un uso puntual o amplio.
 
-![Ciclo en el que la editorial paga la preparación, imprime, entrega a la cadena, espera la liquidación y cobra antes de invertir de nuevo](../../../assets/diagramas/clases/37-07-1.svg)
+La licencia es la herramienta natural para usos acotados: una antología que incluye tu cuento, una plataforma que lo pone en una suscripción, una escuela que reproduce un capítulo. Permite repetir la concesión a otros, si no es exclusiva.
 
-El ciclo enseña por qué el crecimiento puede ahogar: si publicas más títulos, inviertes más antes de cobrar los anteriores. La figura deja de valer cuando cambia la dirección del dinero, como en suscripciones o preventas, donde el cliente paga antes de que la editorial produzca.
+### Exclusiva y no exclusiva
 
-El tiempo entre pagar y cobrar se llama a menudo **ciclo de conversión de efectivo**. Cuanto más largo, más dinero propio o prestado necesitas para sostener la misma actividad.
+Una concesión **exclusiva** significa que solo el beneficiario puede explotar ese uso. En España la cesión en exclusiva debe otorgarse expresamente como tal y atribuye al cesionario la facultad de explotar con exclusión de cualquiera, incluido el cedente, y salvo pacto en contrario, la de autorizar usos no exclusivos a terceros. La **no exclusiva** permite al cesionario usar la obra en concurrencia con otros y con el propio autor, y en principio es intransmisible.
 
-### Saber cuándo cobra cada canal
+La exclusividad tiene precio. Quien la pide puede invertir más porque nadie competirá; quien la concede renuncia a otras oportunidades. La pregunta es si el beneficio compensa y si el plazo es razonable.
 
-Antes de proyectar, averigua las condiciones de cada fuente. ¿Cuándo liquida la distribuidora y con qué descuentos? ¿Retiene una parte contra devoluciones? ¿Cuándo pagan las ferias, el mismo día o después de cerrar caja? ¿Cuándo pagan los encargos, al firmar, en hitos o a la entrega, y cuánto tarda el trámite del cliente? ¿Cuándo entra un fondo y en cuántas cuotas? Anota las respuestas como supuestos si no están firmadas.
+![Comparación entre cesión y licencia según si cambia la titularidad, qué puede hacer quien la recibe y cómo se recupera](../../../assets/diagramas/clases/37-07-1.svg)
 
-### Los pagos, uno por uno
+La figura compara las tres formas. Sostiene que el criterio decisivo no es el nombre sino si cambia la titularidad y quién más puede usar lo concedido. Deja de valer si se cree que las categorías son idénticas en todos los países o que un contrato puede elegir libremente sus efectos sin atender a la ley.
 
-Los pagos se agrupan en unos pocos bloques. La **estructura**: sueldos, arriendo, servicios, contabilidad y herramientas; suele ser constante. La **preparación de títulos**: edición externa, corrección, diseño, maqueta, traducción. La **imprenta**. La **logística**. Las **regalías y anticipos**, que se pagan en fechas pactadas. Los **costos de los encargos**. Los **impuestos** y las obligaciones laborales, con su calendario propio. Y las **deudas**, con sus cuotas.
+### El alcance en cinco ejes
 
-Los pagos grandes e irregulares son los que rompen la caja. Ponlos primero en la tabla.
+Para describir cualquier concesión, rellena cinco columnas: **derechos** (reproducir, distribuir, comunicar, traducir, adaptar), **formatos** o modalidades (rústica, ebook, audio, película), **territorio**, **idioma** y **plazo**. Añade exclusividad y pago. Lo que no aparece en las columnas es zona de duda.
 
-### La tabla de doce meses
+**Ejemplo.** «Reproducción y distribución; audiolibro digital; Chile; español; cinco años desde la publicación del audio; exclusiva; 20 % de ingresos netos». Cualquiera puede saber si un nuevo uso está dentro o fuera.
 
-Arrayán parte con un saldo de 6.000 um. Sus gastos de estructura son 2.000 um al mes y la logística, 300. La preparación de cada libro cuesta 3.000 um y se paga el mes anterior a imprenta; la impresión, 2.000, se paga el mes siguiente. Las seis novedades se imprimen en marzo, abril, junio, agosto, septiembre y octubre. Los costos de encargos, 11.000, se pagan en marzo, abril y septiembre; las regalías, 6.000, en marzo y septiembre.
+**Contraejemplo.** «Derechos de audio». ¿Qué significa? ¿Incluye audio en directo, podcast, lectura por voz sintética? ¿En qué idiomas y países?
 
-Las entradas: las librerías liquidan con tres meses de desfase y suman 30.000 en el año; la venta directa, 10.000; los encargos, 26.000, con anticipos y saldos; los derechos, 3.000; los fondos, 9.000 en dos cuotas.
+### Sublicencias y transmisión
 
-| Mes | Saldo inicial | Entradas | Salidas | Saldo final |
-| --- | --- | --- | --- | --- |
-| Enero | 6.000 | 2.900 | 2.300 | 6.600 |
-| Febrero | 6.600 | 7.500 | 5.300 | 8.800 |
-| Marzo | 8.800 | 2.000 | 12.300 | −1.500 |
-| Abril | −1.500 | 6.700 | 7.300 | −2.100 |
-| Mayo | −2.100 | 3.600 | 7.300 | −5.800 |
-| Junio | −5.800 | 11.000 | 2.300 | 2.900 |
-| Julio | 2.900 | 3.400 | 7.300 | −1.000 |
-| Agosto | −1.000 | 7.900 | 5.300 | 1.600 |
-| Septiembre | 1.600 | 3.200 | 14.300 | −9.500 |
-| Octubre | −9.500 | 8.400 | 4.300 | −5.400 |
-| Noviembre | −5.400 | 7.200 | 4.300 | −2.500 |
-| Diciembre | −2.500 | 14.200 | 2.300 | 9.400 |
+¿Puede el beneficiario conceder a su vez a otro? Depende del contrato y de la ley. En España el cesionario exclusivo puede transmitir su derecho con consentimiento expreso del cedente, salvo disolución o cambio de titularidad de la empresa, y el no exclusivo no puede transmitirlo en general. Pide que las sublicencias requieran aprobación y que el autor reciba una parte pactada.
 
-Comprueba la tabla sumando: las entradas del año son 78.000 um y las salidas, 74.600. El saldo final de diciembre, 9.400, es el inicial más la diferencia de 3.400. En el papel, un buen año. En el camino, siete meses en negativo y un valle de 9.500 en septiembre.
+### Revocabilidad
 
-### Leer los meses críticos
+Una licencia puede ser revocable o no. Las licencias abiertas de Creative Commons, por ejemplo, son irrevocables una vez concedidas, salvo incumplimiento del licenciatario, y aun así la extinción afecta a quien incumple. Puedes dejar de distribuir la obra bajo ellas, pero las copias ya circulando siguen bajo sus condiciones. Antes de elegir algo irrevocable, decide que de verdad lo quieres.
 
-Un **mes crítico** es el que cierra con saldo negativo o por debajo de un mínimo que la casa fija. Aquí son marzo, abril, mayo, julio, septiembre, octubre y noviembre. El peor es septiembre, con −9.500. Esa cifra es la **necesidad máxima de caja**: lo que habría que tener, sumado al saldo mínimo deseado, para no incumplir.
+### Reversión: cómo vuelven los derechos
 
-El mes crítico no llega de sorpresa: en este caso se explica por tres cosas. En septiembre coinciden la preparación de un título, la imprenta del anterior, los costos de un encargo y las regalías. Además, la venta por librerías todavía no refleja las novedades del verano. El problema es de calendario, no solo de monto.
+La **reversión** es el retorno de los derechos al autor por una causa. Las causas pueden venir de la ley o del contrato.
 
-### El saldo mínimo y la reserva
+La ley española permite al autor resolver el contrato de edición si el editor no publica en plazo, incumple ciertas obligaciones tras requerimiento, liquida ejemplares sin cumplir los requisitos, cede indebidamente sus derechos o, con varias ediciones previstas y la última agotada, no reedita en un año desde que se le pide; una edición se considera agotada a estos efectos si quedan sin vender menos del cinco por ciento del total y menos de cien ejemplares. La chilena permite dejar sin efecto el contrato si el editor no publica en plazo o en un año desde la entrega sin plazo, o no reedita tras agotarse una edición autorizada en un año desde la notificación, y permite al autor pedirlo si a los cinco años de puesta en venta se ha vendido no más del veinte por ciento, adquiriendo lo no vendido a precio de costo.
 
-Conviene fijar un **saldo mínimo**, por ejemplo dos meses de gastos fijos. Para Arrayán serían 4.600 um. La necesidad de financiamiento es entonces el peor saldo más ese mínimo: 9.500 + 4.600 = 14.100 um. El mínimo protege de una liquidación que se atrasa o de una factura que no estaba prevista.
+Las causas legales son un piso o un complemento; el contrato puede prever más. Y en algunos países, como Estados Unidos, existe además un derecho del autor a terminar ciertas cesiones pasadas muchos años, con plazos y formalidades estrictas. Se trata de un régimen especializado que conviene consultar.
 
-La **reserva** es dinero apartado que no se gasta en la operación normal. Construirla requiere excedentes de años buenos. Si no existe, el plan debe decir de dónde saldrá el dinero en el peor mes.
+### Por qué «agotado» ya no basta
 
-### Opciones para cubrir un déficit
+En el libro impreso «agotado» tenía un sentido claro. Con la impresión bajo demanda y el ebook, un libro puede estar siempre disponible sin venderse. Si la reversión depende solo de que la obra esté agotada, nunca se activará. Por eso los contratos modernos usan disparadores medibles: ventas o ingresos por debajo de un umbral durante un periodo, ausencia de promoción, no publicación de un formato o falta de liquidaciones.
 
-![Secuencia de decisiones ante un mes crítico: confirmar la cifra, mover pagos, adelantar cobros, financiar y recortar o aplazar](../../../assets/diagramas/clases/37-07-3.svg)
+**Ejemplo.** «Si las ventas en todos los formatos suman menos de una cantidad acordada en dos años consecutivos, el autor podrá pedir la reversión». El umbral se negocia según el tipo de libro.
 
-La secuencia ordena las medidas desde las que no cuestan nada, como corregir un error, hasta las que cambian el plan. Muestra que financiar es la cuarta opción, no la primera. Deja de valer en una urgencia real, en la que hay que combinar varias a la vez y hablar con los acreedores antes del vencimiento, nunca después.
+**Contraejemplo.** «Mientras la obra esté disponible en alguna forma». Con un archivo en línea, la disponibilidad es eterna.
 
-Cada opción tiene un precio. **Negociar cuotas** con la imprenta puede costar un precio algo mayor. **Pedir anticipo** en un encargo exige que el cliente acepte y que la casa cumpla los hitos. **Una preventa** adelanta dinero, pero es una promesa al comprador. **Un crédito** tiene intereses, comisiones y garantías que dependen de la entidad y la ley. **Aplazar** una novedad reduce el gasto y también el ingreso futuro, y puede afectar contratos.
+### La reversión parcial
 
-**Ejemplo de opciones.** Para septiembre, Inés puede: pedir a la imprenta dos cuotas, lo que mueve 2.000 a octubre; negociar que el segundo encargo pague 4.800 a la firma en agosto y no en septiembre; retrasar un título de octubre a enero, lo que evita 3.000 de preparación en septiembre; o usar una línea de crédito de 10.000. Cada medida se prueba en la tabla antes de decidir.
+No todo tiene que volver a la vez. Se puede revertir el audio si no se produce en dos años, la traducción si no se vende en tres o el formato de bolsillo si no se publica. La reversión por partes es más fácil de aceptar para la editorial y libera oportunidades concretas.
 
-### Regalías y anticipos en la caja
+![Ciclo de cinco etapas desde que el derecho está libre hasta que se revierte y vuelve a estar disponible](../../../assets/diagramas/clases/37-07-2.svg)
 
-Un anticipo sale en la firma o en hitos, mucho antes de que el libro genere ventas. Las regalías se liquidan en fechas pactadas y a veces con retención por devoluciones. Si varias liquidaciones coinciden con un valle, la casa se enfrenta a la tentación de retrasarlas. No lo hagas sin acuerdo: el autor tiene derecho a cobrar según su contrato, y el incumplimiento tiene consecuencias. La clase Anticipos y regalías: impacto financiero lo desarrolla.
+El ciclo muestra que la concesión no es un punto sino un proceso: disponibilidad, pacto, explotación, alerta y retorno. Sostiene que la reversión se prepara desde el principio, no cuando ya hay un problema. Deja de valer como recorrido obligatorio: muchas concesiones se extinguen por vencimiento del plazo sin pasar por una alerta.
 
-### Impuestos y obligaciones
+### Cómo escribir una buena cláusula
 
-Los impuestos y las cargas laborales tienen vencimientos propios que no dependen de las ventas. Un impuesto al consumo puede recaudarse hoy y pagarse el mes siguiente; si se usa ese dinero para pagar la imprenta, habrá un hueco cuando venza. Anota cada obligación con su fecha, que depende del país, y pídela a quien lleve la contabilidad.
+Una cláusula de reversión útil tiene siete piezas. Un **disparador** verificable: qué hecho la activa. Una **fuente de datos**: quién informa y cuándo. Un **aviso**: forma y destinatario. Un **plazo de remedio**: cuánto tiene la editorial para corregir. El **efecto**: qué derechos vuelven y desde cuándo. El **destino de lo pendiente**: existencias, licencias concedidas, anticipos. Y la **formalidad**: carta o documento que lo declare y, si la ley lo pide, inscripción.
 
-### La proyección es un instrumento vivo
+![Secuencia de cinco pasos para pedir la reversión de derechos cuando se cumple la causa pactada](../../../assets/diagramas/clases/37-07-3.svg)
 
-Cada mes, sustituye la proyección por lo real y mueve lo demás. Si la distribuidora paga 2.000 en lugar de 2.500, cambia el saldo de los meses siguientes. Compara lo previsto con lo ocurrido y anota la razón: un pedido que no llegó, una devolución mayor, un proveedor que facturó antes.
+La secuencia recorre la activación desde la causa verificada hasta el orden de lo pendiente. Sostiene que el autor no recupera nada solo por tener razón: tiene que seguir el procedimiento. Deja de valer cuando la ley exige otra vía, como una resolución judicial o una autoridad administrativa.
 
-Proyecta siempre **doce meses hacia adelante**, aunque pasen los primeros. Y prueba escenarios: ¿qué pasa si las ventas por librería son un 20 % menores?, ¿si el encargo se atrasa dos meses? El escenario prudente muestra cuán frágil es la caja.
+### Qué pasa con las licencias ya concedidas
 
-### Las preguntas de una proyección honesta
+Si la editorial concedió una traducción a una casa extranjera, ¿sobrevive? Muchos contratos establecen que las licencias válidamente concedidas antes de la reversión continúan hasta su vencimiento, con el reparto de ingresos pactado. Otros transfieren la relación al autor. Decide cuál quieres y escríbelo, o descubrirás la respuesta en una disputa.
 
-Antes de dar por buena la tabla, pregunta: ¿cada cobro tiene un origen y una fecha realistas?, ¿están las devoluciones?, ¿están los impuestos?, ¿hay algún mes con pagos que dependen de que alguien pague a tiempo?, ¿qué haría si el peor cliente paga tarde? Una tabla que solo funciona si todo ocurre como se desea no es una proyección, es una esperanza.
+### Qué pasa con las existencias
 
-### Cómo se arma una fila sin equivocarse
+Los ejemplares ya impresos se pueden vender durante un plazo, comprar por el autor a un precio fijado o destruir. La ley española permite al editor, extinguido el contrato y salvo pacto en contrario, enajenar los ejemplares que le queden dentro de los tres años siguientes, con derecho del autor a adquirirlos en ciertas condiciones. Un pacto puede acortar ese plazo.
 
-Cada mes de la tabla tiene la misma lógica, y conviene comprobarla con uno. Febrero empieza con 6.600 um, el saldo que dejó enero. Entran 7.500: 1.500 de librerías, que corresponden a ventas de meses anteriores; 400 de venta directa; y 5.600 del anticipo del primer encargo. Salen 5.300: 2.000 de estructura, 300 de logística y 3.000 de preparación del libro que se imprime en marzo. El saldo final es 6.600 + 7.500 − 5.300 = 8.800.
+Los archivos de maqueta y la portada plantean otra pregunta: quién puede usarlos. La reversión de los derechos sobre el texto no entrega automáticamente el diseño de la editorial ni la portada de su diseñador.
 
-El detalle que más se equivoca aquí es el origen de los cobros de librerías. Los 1.500 de febrero no son ventas de febrero: son liquidaciones de libros vendidos a finales del año anterior. Por eso una editorial que empieza, sin fondo previo, tendrá meses enteros sin cobrar nada de librerías aunque venda desde el primer día. Ese vacío inicial es una de las razones por las que un proyecto nuevo necesita más capital del que sugiere su resultado anual.
+### El registro y la forma
 
-El mismo razonamiento vale al final del año. Las ventas de noviembre y diciembre se cobrarán en febrero y marzo del siguiente. Una proyección que termina en diciembre debe recordar que esos cobros existen, y el plan del año siguiente debe incluirlos al comienzo.
+En varios países las transferencias y sus terminaciones se formalizan o registran. La ley chilena exige que la transferencia total o parcial conste en instrumento público o privado autorizado ante notario y que se inscriba dentro de sesenta días desde el acto o contrato, y lo mismo para las resoluciones de esos contratos. Si el país exige registro, la reversión no está completa hasta hacerlo.
 
-### Vigilar semanas cuando el margen es estrecho
+### Morales, plazo y herencia
 
-La tabla mensual oculta lo que ocurre dentro del mes. Si la estructura se paga el día 5, la imprenta vence el 10 y la distribuidora liquida el 28, el saldo mensual puede parecer correcto y la cuenta quedar vacía tres semanas. Cuando un mes cierra cerca de cero, conviene descomponerlo por semanas, con cada pago y cobro en su fecha.
+La reversión devuelve lo patrimonial; los derechos morales nunca salieron. Si el autor muere, los herederos pueden ocupar su posición en el contrato según la ley. Prevé quién recibe avisos y quién puede activar la reversión.
 
-En el ejemplo, marzo pasa de 8.800 a −1.500. Semana a semana podría ocurrir que la cuenta quede negativa desde el día 12, cuando se paga el costo del encargo, hasta que llegue la liquidación a fin de mes. La medida útil entonces no es pedir más dinero, sino negociar la fecha de ese pago o de la factura de imprenta.
+### Ceder, licenciar o reservar: una decisión
 
-No hace falta una tabla semanal permanente. Úsala en los meses críticos y vuelve a la mensual cuando pasen.
+Para decidir, piensa en tres preguntas. ¿Quién puede explotar mejor este uso? ¿Cuánto cuesta no poder usarlo tú mientras dure? ¿Cómo sabrás que no se está explotando? Si la editorial no tiene capacidad para vender audio, mejor reservar ese derecho o conceder una licencia con plazo de producción.
 
-### Qué hacer con los excedentes
+**Ejemplo.** Camila podría conceder a la productora una licencia exclusiva de audiolibro en español por cinco años desde el lanzamiento, con obligación de publicar en doce meses, si recupera antes los derechos de audio de la editorial.
 
-Un saldo alto en junio o diciembre no es dinero libre. Parte de él cubrirá el valle siguiente y parte puede estar comprometida: impuestos recaudados por pagar, regalías devengadas, anticipos de encargos que aún hay que ejecutar. Antes de gastar un excedente, resta lo comprometido y conserva el saldo mínimo.
+### Cómo pensar la contraprestación
 
-Si queda dinero libre, las opciones son distintas en riesgo y efecto: formar reserva, amortizar deuda, pagar mejor a colaboradores, adelantar una novedad o invertir en venta directa. Elegir requiere mirar el plan, no el saldo de un día.
+Cesión y licencia suelen ir acompañadas de un pago, que puede ser proporcional, alzado o mixto. En España la remuneración proporcional es la regla, con excepciones. Cuanto más largo y amplio es lo concedido, más razonable es pedir participación proporcional y causas de salida. Un pago único por todo, para siempre, traslada todo el futuro al comprador.
 
-### Encargos y anticipos del cliente
+### Antes de firmar: probar la cláusula con un escenario
 
-El anticipo que paga una institución mejora la caja, pero genera una obligación. Ese dinero ya tiene destino: financia la preparación, la imprenta y el trabajo del encargo. Si se usa para cubrir la estructura general y el encargo se alarga, la casa puede quedar sin recursos para terminarlo. Conviene anotar al lado de cada anticipo lo que todavía hay que gastar para cumplir.
+Imagina el peor caso: a los tres años el libro no vende, la editorial no responde correos y la traductora interesada espera. ¿Qué haces, paso a paso, según la cláusula? Si no sabes, reescríbela. La mejor cláusula de reversión es la que se puede ejecutar sin interpretar nada.
 
-Las consecuencias de no cumplir un encargo dependen del contrato: devolución de anticipos, penalidades o pérdida del cliente. Lee esas cláusulas antes de contar el dinero como disponible.
+### Un ejemplo de reparto: la misma obra, cinco manos
 
-### Estacionalidad y fondo
+Para entender la utilidad de separar derechos, imagina una novela corta inventada y sigue su historia. La editorial local recibe una licencia exclusiva para publicar en papel y ebook en español en su país durante siete años. Una productora recibe otra, también exclusiva, para el audiolibro en español, por cinco años desde el lanzamiento, con obligación de publicar en doce meses. Una agencia recibe el encargo de buscar traducciones, sin adquirir ningún derecho: solo representa. Una escuela obtiene una licencia no exclusiva para reproducir un capítulo en un material interno. Y la autora conserva teatro, cine y adaptación gráfica.
 
-Muchas editoriales venden de forma desigual a lo largo del año: fin de año, ferias, inicio escolar. La tabla debe reflejar esa forma, no repartir ventas en doce partes iguales. Si repartes 30.000 um de librerías en 2.500 cada mes, el valle de febrero parecerá menor y el de octubre también; la realidad puede ser mucho más dura.
+Fíjate en lo que hace posible que todo conviva: cada concesión dice con precisión qué incluye. Si la licencia de la editorial hubiera dicho «toda forma digital», la productora de audio habría chocado con ella. Si la de la escuela hubiera sido exclusiva, el mismo capítulo no podría aparecer en una antología. La arquitectura de derechos es un rompecabezas donde las piezas no deben superponerse.
 
-Para estimar la forma, usa tu historia de ventas mes a mes. Si no tienes, pregunta a la distribuidora cómo se concentran las ventas en tu tipo de libro y marca la respuesta como supuesto. El fondo suele vender de forma más pareja que las novedades, y es un amortiguador valioso de los meses flojos.
+Cuando un autor negocia una segunda concesión, el primer paso no es mirar la oferta nueva, sino releer las concesiones vivas y marcar cualquier solapamiento. Si lo hay, hace falta consultar a quien tenga el derecho anterior.
 
-### Ordenar los pagos sin engañarse
+**Ejemplo.** Antes de firmar el audiolibro, la autora confirma por escrito con la editorial que su licencia no cubre audio. Guarda la respuesta.
 
-Cuando falta dinero, hay que decidir qué pagar primero, y conviene haberlo pensado antes. Las obligaciones con consecuencias legales, como impuestos y remuneraciones, tienen prioridades que la ley puede fijar; las deudas con garantías, las suyas; y los proveedores y autores, los plazos pactados. No es una lista que puedas inventar en el momento, y las reglas dependen de la jurisdicción. Con anticipación, casi siempre hay margen para acordar fechas; sin ella, solo quedan atrasos.
+**Contraejemplo.** Vender el audio confiando en que la editorial no lo producirá. No producir no es lo mismo que no tener derecho.
 
-Lo que nunca conviene es ocultar la situación. Un proveedor avisado a tiempo suele aceptar un calendario; uno que se entera cuando el pago no llega deja de confiar, y en un mercado pequeño esa confianza tarda en recuperarse.
+### La opción: reservar sin comprar todavía
 
-### Escenarios de caja
+A veces alguien no quiere adquirir un derecho, pero sí asegurarse de poder hacerlo más adelante. Una **opción** concede, por un tiempo, la preferencia para adquirir o licenciar en condiciones pactadas. Es habitual en proyectos audiovisuales, que verás en Derechos audiovisuales y derivados. La opción no transfiere el derecho mientras no se ejerce, pero sí limita lo que puede hacer el titular durante su vigencia.
 
-El mismo modelo de hoja permite tres versiones. En la probable, se usan las fechas pactadas o habituales. En la prudente, las ventas por librería bajan un 20 %, un cobro grande se atrasa dos meses y aparece un gasto imprevisto. En la severa, falla un encargo completo. La pregunta no es si el escenario severo ocurrirá, sino qué harías si ocurriera y cuánto tiempo tendrías para reaccionar.
+Define duración, precio, si se descuenta del pago final, cómo se ejerce y qué pasa si nadie lo ejerce. Una opción sin fecha de fin funciona como una reserva indefinida: rechazala o acótala.
 
-Con las cifras de Arrayán, perder el segundo encargo, 12.000 um de ingresos y digamos 5.000 de costos, restaría 7.000 um de saldo al final del año y empeoraría los meses centrales. La casa debería saber esto antes de firmar un compromiso de imprenta que no pueda anular.
+### Interpretar la duda
 
-### Indicios de que la caja se está tensando
+Cuando un contrato es ambiguo, algunas leyes o tribunales resuelven en favor del autor o limitan lo concedido a lo necesario para cumplir la finalidad. La ley española lo refleja en la limitación a las modalidades que se deducen necesariamente. No cuentes con que todos los sistemas interpretan así: en otros, lo que decidirá será el texto y lo que las partes habrían entendido. La lección práctica es no dejar la duda.
 
-Antes del saldo negativo suelen aparecer señales: pagos que se piden con más plazo, liquidaciones que se posponen, proveedores que exigen adelanto, una línea de crédito que se usa todos los meses, anticipos nuevos que se gastan en gastos viejos. Ninguna prueba un problema por sí sola, pero varias juntas justifican sentarse con la tabla y decir con claridad cuánto falta y cuándo.
+**Ejemplo.** Un contrato cede «publicar la obra» sin formatos, firmado cuando el ebook ya existía. La editorial quiere publicar ebook. En un sistema podría argumentarse que es necesario para publicar; en otro, que no se especificó. Negociar la aclaración por escrito cuesta menos que descubrir la respuesta en un juicio.
 
-### Qué pasa con las devoluciones en la caja
+### Derechos que se conceden sin querer
 
-Una devolución puede llegar meses después de la venta y descontarse de una liquidación posterior. En la tabla aparece como un cobro menor, no como un pago, y por eso es fácil olvidarla. Si la distribuidora retiene una parte contra devoluciones, el efectivo que entra es menor que el neto que calculaste, y el resto puede liberarse más tarde.
+Las licencias también nacen fuera de contratos editoriales. Cuando subes un texto a una plataforma, sueles otorgarle una licencia para alojarlo y distribuirlo. Cuando envías un cuento a un concurso, las bases pueden pedir la cesión o licencia de los textos presentados, a veces incluso de los que no ganan. Cuando participas en una antología solidaria, puede que el formulario autorice usos promocionales.
 
-Para proyectar, estima la devolución como porcentaje de lo colocado, réstalo de la liquidación del mes en que normalmente se descuenta y anota la retención liberada en la fecha esperada. Si tu experiencia es corta, usa un porcentaje prudente y sustitúyelo en cuanto tengas liquidaciones reales. Una novedad colocada en muchas librerías en noviembre puede volver en febrero; la caja de febrero debe saberlo.
+Lee cada vez qué concedes: alcance, plazo, exclusividad y si puede retirarse. La clase Derechos y plataformas digitales examina los términos de las plataformas. Un texto cedido en exclusiva a un concurso ya no estará libre para una editorial.
 
-### Un tablero mínimo de caja
+**Contraejemplo.** Enviar el mismo relato a tres concursos, dos de los cuales exigen exclusividad desde la inscripción.
 
-Para seguir la caja sin abrir toda la tabla, basta un resumen de cuatro números que revises cada mes: el saldo de hoy, el saldo más bajo de los próximos seis meses y en qué mes ocurre, los cobros que vencen en los próximos treinta días y los pagos grandes del mismo periodo. Con ellos puedes decidir si hoy conviene firmar una imprenta, aceptar un proyecto que exige adelantar dinero o posponer un gasto.
+### Pedir reversión sin romper puentes
 
-Un tablero no sustituye el detalle. Cuando alguno de esos números sorprenda, vuelve a la tabla y busca la fila que lo explica.
+La reversión puede ser cordial. A menudo la editorial prefiere devolver un derecho que no explota a mantenerlo y soportar reclamaciones. Escribe con datos: fechas, ventas, disponibilidad, la causa del contrato que invocas y lo que propones. Ofrece soluciones: un plazo para reeditar, la compra de existencias, el mantenimiento de una traducción viva. Evita reproches.
 
-### Quién actualiza la proyección
+Si no responde, sigue el procedimiento del contrato y, si la ley exige una vía formal, úsala. Guarda pruebas del envío y de la recepción.
 
-En una casa de dos personas, la tabla suele quedar a cargo de una. Conviene que ambas sepan leerla y que la editora conozca los meses críticos antes de firmar contratos o comprometer fechas. Acordar una reunión breve al cierre de cada mes, con los saldos reales y los cambios previstos, evita que una decisión editorial se tome sin conocer su efecto financiero.
+**Ejemplo.** «Entendemos que el libro tuvo su recorrido. Proponemos recuperar los derechos desde el primer día del próximo semestre; ustedes pueden vender las existencias durante ese tiempo». Es una oferta que facilita el sí.
 
-También ayuda anotar quién gestiona cada cobro: quién envía la factura del encargo, quién reclama un pago atrasado, quién confirma con la distribuidora la fecha de liquidación. Un ingreso que nadie persigue suele llegar tarde, y la tabla no lo corrige por sí sola.
+### Las licencias de un derecho revertido
 
-### Cómo contar la historia de la tabla
+Cuando recuperes un derecho, prepara su nueva vida. Verifica qué materiales necesitas: el texto final, permisos de imágenes que quizá solo cubrían la edición anterior, ISBN nuevo si hay nueva edición de otro editor, y las licencias vivas de traducción. Vuelve a comprobar titularidad de la portada: casi siempre necesitarás una nueva.
 
-Quien financia o decide contigo no quiere recorrer doce filas sin guía. Acompaña la proyección con un párrafo que diga cuál es el peor mes, cuánto falta, por qué ocurre, qué medidas propones y cuáles de ellas ya están acordadas. Distingue con claridad lo que está firmado de lo que todavía es una conversación. Un anticipo «hablado» no es un cobro, y una línea de crédito «probable» no es una línea concedida. Esa franqueza evita que la siguiente decisión se apoye en dinero que todavía no existe.
+No olvides la información: actualizar catálogos, avisar a tiendas para retirar la edición vieja y que no convivan dos productos confusos.
 
-Deja además constancia de las decisiones de caja que tomaste y su resultado: si la imprenta aceptó cuotas, si el cliente cumplió el hito, si la línea se usó y cuánto costó. Al preparar la proyección del año siguiente, esas notas dicen qué medidas funcionaron de verdad y cuáles solo parecían buenas en la hoja, y evitan volver a confiar en un acuerdo que ya falló una vez.
+### Sucesiones y empresas que cambian
+
+Un autor puede fallecer antes de que venza una concesión. Los herederos heredan los derechos patrimoniales según la ley y ocupan la posición en el contrato. Conviene que el contrato diga quién recibe avisos y cómo se designa un representante cuando hay varios herederos. Si la editorial cambia de dueño o desaparece, revisa las reglas de transmisión y las causas de salida. La ley española contempla la resolución por liquidación o cambio de titularidad cuando aún no ha comenzado la reproducción, con devolución del anticipo en su caso.
+
+### Plazos que justifican una cláusula
+
+Los plazos de una reversión no se eligen al azar. Un libro de actualidad que envejece en dos años necesita plazos más cortos que un manual de referencia. Para producir audio, doce meses puede ser razonable; para una película, mucho más. Explica cada número con una razón: cuánto tarda el proceso, cuánto dura la relevancia del contenido y cuánto pierde el autor mientras espera.
+
+**Ejemplo.** «Dos años sin ventas suficientes» se justifica porque deja pasar al menos dos campañas de liquidación. «Un mes» sería injusto con la editorial; «diez años», con el autor.
+
+### Llevar el inventario de lo concedido
+
+Con varias concesiones, la memoria falla. Lleva una tabla viva con una fila por derecho concedido: beneficiario, tipo (cesión, exclusiva, no exclusiva, opción), los cinco ejes, fecha de inicio y fin, causas de salida, avisos pendientes y documento archivado. Añade una fila también para lo que conservas, porque saber que el audio sigue libre es tan importante como saber que el papel está comprometido.
+
+Revísala una o dos veces al año. Cuando llegue una propuesta nueva, mira la tabla antes de responder. Cuando venza un plazo, decide si renegocias o dejas que expire. Si un derecho está a punto de revertir, prepara su nueva vida con meses de ventaja.
+
+**Ejemplo.** Una autora recibe una oferta de traducción al portugués. Su tabla le muestra que la traducción está reservada y que la única limitación es una cláusula de opción de la editorial sobre su próximo libro, que no afecta a este. Responde en una tarde.
+
+### Errores de redacción que anulan la protección
+
+Una cláusula puede parecer completa y no poder ejecutarse. «Si la obra no se explota adecuadamente, el autor podrá recuperarla» deja sin definir qué es adecuado, quién lo decide, cómo se avisa y qué sucede después. «La reversión requerirá el acuerdo de ambas partes» convierte la reversión en un deseo: la otra parte puede negarse siempre. «El autor podrá recuperar los derechos pagando el anticipo no recuperado» puede ser razonable o impagable según las cifras; prevé cómo se calcula.
+
+También ojo con los plazos que se reinician: si una reimpresión mínima de cincuenta ejemplares vuelve a contar el periodo desde cero, la editorial puede evitar la reversión indefinidamente con un coste pequeño. Define qué explotación cuenta.
+
+**Contraejemplo.** Una tirada simbólica que se hace solo para impedir la salida y no llega a las tiendas. Si la cláusula exige disponibilidad comercial real y ventas, no la evita.
+
+### La negociación de la reversión en el primer contrato
+
+El mejor momento para pactar la salida es cuando todos están contentos. Nadie pelea por una puerta que cree que nunca usará. Propón disparadores razonables y explica que protegen también a la editorial de tener derechos que no puede explotar y conflictos futuros. Si solo concede una parte, pide al menos reversión de audio, traducción y adaptación por falta de explotación, porque son los que más a menudo quedan dormidos.
+
+Acompaña la propuesta con la tabla de alcance. Cuanto más claro esté qué se concede, menos miedo tendrá el editor a las causas de salida.
+
+### Cesión parcial de la coautoría y otros casos mezclados
+
+Cuando la obra tiene varios autores, ceder o licenciar puede requerir el consentimiento de todos, y la reversión puede afectar a unos y no a otros. Imagina un libro con dos autores y una ilustradora. Si la editorial solo recibió del texto una licencia y de las ilustraciones una cesión, una reversión del texto deja las imágenes donde estaban. El autor que quiera reeditar con ellas tendrá que volver a pedirlas.
+
+Antes de activar la salida, verifica qué se concedió por cada creador y bajo qué condiciones vuelve. Coordina el aviso: es más limpio que todos los titulares firmen la misma carta que tres comunicaciones con fechas distintas.
+
+**Ejemplo.** Los dos autores envían un aviso conjunto y acuerdan previamente qué harán con los derechos que recuperen, para no pasar de una disputa con la editorial a otra entre ellos.
+
+### Qué dejar por escrito al cerrar
+
+El último documento de la historia debe declarar qué derechos vuelven, desde qué fecha, qué licencias siguen y quién cobra por ellas, qué pasa con existencias y archivos, qué liquidaciones quedan pendientes y que las partes no tienen otras reclamaciones, si así lo acuerdan. No firmes la renuncia a reclamaciones si todavía no viste la última liquidación.
+
+Conserva la carta con el contrato original y la constancia de registro. Un comprador futuro, por ejemplo una editorial extranjera, pedirá exactamente esa prueba de que los derechos son tuyos de nuevo.
+
+**Contraejemplo.** Un «ok, puedes quedarte con ellos» en un mensaje de voz. No tiene fecha precisa, no identifica derechos y nadie podrá demostrarlo cuando haga falta.
+
+### Una última pregunta antes de firmar
+
+Antes de aceptar cualquier concesión, contéstate en voz alta: ¿qué quiero poder hacer con esta obra dentro de cinco años? Quizá traducirla, narrarla, reunirla en un volumen con otras o ponerla en abierto. Compara esa respuesta con los cinco ejes de la cláusula. Cada choque entre lo que deseas y lo que concedes es un punto a negociar ahora, mientras todavía tienes capacidad de decir que no.
+
+Si la respuesta es «no lo sé», conserva lo que no necesites entregar. Siempre es más fácil conceder después que recuperar. Vuelve a esa pregunta cada vez que firmes una adenda o aceptes una nueva oferta, porque tus planes cambian con el tiempo y un contrato antiguo puede seguir respondiendo a una versión de ti que ya no existe. Anotar la respuesta junto a la fecha te permitirá ver cómo cambiaron tus prioridades y explicar a quien te represente por qué tomaste cada decisión.
+
+### Un resumen para recordar
+
+Si te quedas con tres ideas, que sean estas: mira qué se transfiere y qué solo se autoriza; describe el alcance con los cinco ejes; y no concedas nada en exclusiva sin una puerta de salida que puedas activar sin discutir qué significa cada palabra.
 
 ## Ejemplo guiado
 
-### Caso 1: cerrar el valle de septiembre
+### Caso: el libro dormido de Camila
 
-El caso es ficticio. Inés y Tomás buscan una combinación que mantenga todos los meses por encima de cero.
+Los textos son ficticios y no constituyen modelo.
 
-**Paso 1, verificar.** Revisan fechas. Descubren que la venta directa de septiembre estaba bien, pero que los costos de encargo de septiembre incluían 1.000 um que en realidad vencen en octubre. La cifra baja a 3.000 en septiembre y sube 1.000 en octubre.
+Primero, Camila lee la cláusula: «cede en exclusiva los derechos por el plazo de protección». No menciona audio. Según la ley aplicable, una cesión de edición puede no incluirlo; la chilena dice que el contrato de edición solo confiere imprimir, publicar y vender, y conserva las adaptaciones sonoras. En España habría que ver las modalidades expresas. Antes de ofrecer nada, lo confirma con un profesional.
 
-**Paso 2, negociar pagos.** La imprenta acepta cobrar la mitad de cada factura al mes siguiente y la mitad dos meses después. En septiembre se paga 1.000 en lugar de 2.000; el resto se traslada. Para no complicar el ejemplo, aquí solo se recalcula el mes de septiembre; en la hoja completa hay que mover también las cuotas de los demás meses.
+Segundo, revisa las causas de reversión: el libro lleva tiempo sin reimpresión. Reúne las liquidaciones con cero ventas y las comunicaciones pidiendo reedición.
 
-**Paso 3, adelantar cobros.** El segundo encargo ya paga un 40 % en agosto y el resto en diciembre. Inés propone añadir un hito: el 20 % del total contra la primera maqueta, en septiembre. La institución acepta, y 2.400 um que llegaban en diciembre pasan a septiembre, con el saldo de diciembre reducido en la misma cantidad.
+Tercero, envía un aviso, inventado como muestra:
 
-**Paso 4, recalcular.** Septiembre mejora en 1.000 (costo movido), 1.000 (imprenta) y 2.400 (hito): 4.400. El saldo pasa de −9.500 a −5.100.
+> «Según las liquidaciones de los dos últimos años, la obra no registra ventas y no está disponible en librerías. Solicito que en un plazo de noventa días confirmen la reedición con fecha de publicación; de lo contrario, solicitaré la resolución y la devolución de los derechos».
 
-**Paso 5, financiar el resto.** Mayo sigue en −5.800 y septiembre, en −5.100. Inés pide una línea de 8.000 um. Añade el costo de intereses y comisiones como supuesto, 400 um al año, y la cuota de devolución en diciembre.
+Cuarto, propone una nueva cláusula para su próximo contrato:
 
-**Antes y después.** Antes: «el año cierra con 9.400 um, estamos bien». Después: «el año cierra bien, pero necesitamos hasta 6.000 um en mayo y en septiembre, con una línea de 8.000 y dos acuerdos de pago que hay que firmar en febrero».
+> «1. Si durante dos años consecutivos las ventas en todos los formatos fueran inferiores al umbral del anexo, el autor podrá notificar por escrito su intención de recuperar los derechos. 2. La editorial tendrá noventa días para publicar una nueva edición o acreditar ventas suficientes. 3. Vencido el plazo sin remedio, los derechos revertirán sin más trámite que una carta declarativa, sin perjuicio de la inscripción que exija la ley. 4. Las licencias concedidas continuarán hasta su término y los ingresos se repartirán como estaba pactado. 5. La editorial podrá vender existencias durante doce meses».
 
-### Caso 2: cuando la distribuidora se atrasa
-
-En julio, la distribuidora avisa que liquidará en septiembre, no en agosto. Tomás mueve 2.500 um de agosto a septiembre. Agosto queda en −900 en lugar de 1.600 y septiembre sigue igual, porque allí entra lo que antes entraba en agosto. El problema se concentra en un mes ya conocido y se puede cubrir adelantando una venta institucional o usando la línea. Sin la tabla, la noticia habría llegado el día de pagar la factura de agosto.
-
-### Caso 3: una tirada que se paga antes de tiempo
-
-Una oferta de la imprenta propone un descuento del 6 % si la factura de octubre se paga al contado en el momento del pedido, en septiembre. La factura normal es de 2.000 um; con descuento serían 1.880 y se ahorran 120.
-
-Tomás mira la tabla. Septiembre ya es el mes peor: adelantar 1.880 um lo llevaría de −9.500 a −11.380, sin contar las medidas anteriores. El ahorro de 120 es menor que el costo de financiar ese adelanto si la casa usa la línea a la tasa supuesta. Inés rechaza la oferta y la anota para un año con más caja. La misma oferta, en junio, habría sido razonable. Un descuento no es bueno o malo por sí solo: depende de cuándo hay que pagar y de qué cuesta el dinero que se adelanta.
-
-Antes de cerrar la proyección, vuelve a leerla con una sola pregunta: si dentro de tres meses la realidad fuera un poco peor que lo previsto, ¿sabrías qué hacer el primer día? Si la respuesta es no, escribe ahora esa primera acción, quién la ejecuta y en qué fecha se revisa. Es más fácil decidirlo con calma que con una factura vencida sobre la mesa.
+Antes, Camila creía que no podía hacer nada. Ahora tiene una pregunta jurídica concreta, un aviso y una propuesta. No sabe todavía si ganará, pero sabe qué dato pedir, qué plazo contar y qué documento tendrá que firmar si la editorial acepta. Y ya no confunde el silencio de una liquidación en cero con la pérdida definitiva de su obra.
 
 ## Práctica
 
-### Taller: doce meses de caja
+### Taller: redactar y probar una reversión
 
-**Materiales.** Tu plan editorial, costos, reparto y equilibrio; una hoja de cálculo; condiciones de cobro y pago, reales o supuestas.
+**Materiales.** Un contrato real o ficticio, datos de ventas inventados, la ley de tu país, una hoja.
 
-**Tiempo.** Unos 120 minutos.
+**Tiempo.** 90 minutos.
 
-1. **Fuentes y plazos (20 min).** Lista cada ingreso con el mes en que se cobra y su origen.
-2. **Pagos (25 min).** Estructura, títulos, imprenta, logística, regalías, encargos, impuestos y deudas, por mes.
-3. **Tabla (25 min).** Saldo inicial, entradas, salidas y saldo final con fórmulas.
-4. **Meses críticos (10 min).** Marca los negativos y los que caen bajo el mínimo; calcula la necesidad máxima.
-5. **Opciones (25 min).** Prueba tres medidas y calcula su efecto y su costo.
-6. **Escenario prudente (15 min).** Reduce ventas un 20 % y atrasa un cobro grande dos meses.
+1. **Mapa de concesiones (15 min).** Cinco columnas de alcance para cada derecho.
+2. **Causas legales (20 min).** Qué dice tu ley sobre terminación y plazos.
+3. **Disparadores (15 min).** Tres hechos verificables y sus fuentes.
+4. **Redacción (20 min).** Cláusula con las siete piezas.
+5. **Prueba de escenarios (15 min).** Ejecútala con un caso de ventas cero, otro de ebook disponible sin ventas y otro con traducción vigente.
+6. **Ajuste (5 min).** Corrige lo que no se pudo ejecutar.
 
-**Entregables.** `caja.csv` y `caja-analisis.md` con meses críticos, medidas elegidas y supuestos.
+**Entregables.** `clausula-reversion.md` con justificación de condiciones y plazos.
 
-### Comprobaciones
-
-Verifica que el saldo final de cada mes sea igual al inicial del siguiente y que la suma de entradas menos salidas explique la variación anual. Si no cuadra, hay una fila fuera de la fórmula.
-
-Anota también el nombre de quien revisó la proyección y la fecha. Una segunda mirada suele encontrar un cobro situado un mes antes o un impuesto que faltaba.
+Termina entregando la cláusula a otra persona sin explicársela y pídele que la ejecute ante un escenario que tú elijas. Debe decir qué dato comprueba, a quién avisa, cuánto espera y qué derechos vuelven. Cada pregunta que te haga es un hueco de la redacción; corrígelo y repite hasta que no necesite preguntar nada.
 
 ## Ejercicios
 
-### 1. Caja o resultado
+### 1. Clasifica
 
-Se vende en enero por 5.000 um, se cobra en abril y la imprenta, 2.000, se paga en enero. ¿Qué muestra la caja de enero y de abril?
+Cesión, licencia exclusiva o no exclusiva: (a) una antología usa tu cuento junto a otras ediciones; (b) una editorial es la única que puede imprimirlo en Chile por cinco años; (c) vendes para siempre un guion.
 
-**Criterio:** fechas correctas. **Solución comentada:** enero −2.000; abril +5.000. El resultado del primer trimestre puede mostrar ganancia mientras la caja está negativa.
+**Criterio:** justifica con titularidad y exclusión. **Solución:** (a) no exclusiva; (b) exclusiva; (c) cesión, sujeta a lo que permita la ley.
 
-### 2. Encuentra el valle
+### 2. Cinco ejes
 
-Saldo inicial 1.000; entradas por mes: 2.000, 1.000, 500, 6.000; salidas: 2.500, 2.000, 2.000, 2.000. ¿Cuál es el peor saldo?
+Completa las cinco columnas para «derechos digitales».
 
-**Criterio:** tabla mensual. **Solución comentada:** 500, −500, −2.000, 2.000; el peor es −2.000 en el tercer mes.
+**Criterio:** cada columna concreta. **Pista:** ¿incluye audio?
 
-### 3. Necesidad máxima
+### 3. Disparador
 
-Con el valle anterior y un saldo mínimo de 1.500, ¿cuánto necesitas financiar?
+Reescribe «cuando el libro esté agotado» para un catálogo con impresión bajo demanda.
 
-**Criterio:** explica el mínimo. **Solución comentada:** 2.000 + 1.500 = 3.500 um.
+**Criterio:** hecho medible y fuente. **Pista:** usa ventas o ingresos.
 
-### 4. Costo de una medida
+### 4. Licencias vivas
 
-Una línea de crédito cobra 2 % mensual sobre 3.500 um durante tres meses. ¿Cuánto cuesta aproximadamente en intereses simples?
+Redacta dos opciones sobre qué ocurre con una traducción concedida cuando hay reversión.
 
-**Criterio:** muestra la cuenta. **Solución comentada:** 3.500 × 0,02 × 3 = 210 um, sin comisiones. Las condiciones reales dependen de la entidad.
+**Criterio:** cada una dice quién cobra. **Pista:** prevé la fecha de fin.
 
-### 5. Plan de atraso
+### 5. Riesgo de irrevocabilidad
 
-Escribe qué harás si un cliente de encargo paga dos meses tarde.
+Explica a un colega qué cambia si licencia con Creative Commons.
 
-**Criterio:** orden de medidas y quién habla con quién. **Pista:** primero confirma la causa y la nueva fecha por escrito.
+**Criterio:** menciona que no puede revocarse para quien ya recibió la obra bajo condiciones. **Pista:** separa dejar de distribuir de revocar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se cuenta la venta el mes de la entrega | Se confunde con el cobro | Anotar en el mes en que entra el dinero |
-| Faltan impuestos y cuotas | No se piden a contabilidad | Incluir el calendario de obligaciones |
-| Saldo anual positivo y meses negativos ocultos | Solo se mira el total | Mirar cada mes y el mínimo |
-| Todo depende de que paguen a tiempo | No hay escenario prudente | Atrasar un cobro grande y ver |
-| Financiamiento sin costo | Se olvida el interés | Sumar intereses, comisiones y devolución |
-| Tabla que no se actualiza | Se hace una vez al año | Revisar cada mes con datos reales |
+| Creer que toda cesión es para siempre | Confundir palabra y alcance | Leer plazo y causas |
+| Exclusividad sin obligación | Conceder sin exigir explotación | Fijar plazos de producción |
+| Reversión por «agotado» con POD | Disparador inservible | Umbral de ventas o ingresos |
+| Olvidar sublicencias | No prever continuidad | Cláusula de licencias vivas |
+| Suponer que vuelven portada y maqueta | Confundir texto y diseño | Pactar materiales |
+| No formalizar la reversión | Creer que basta un correo | Carta declarativa y registro si aplica |
 
-El error más caro es mirar solo el total. Un saldo de fin de año amplio puede esconder meses en que no hay dinero para pagar sueldos. La tabla mensual no promete que no ocurrirá, pero impide que te tome por sorpresa.
+El más frecuente es el segundo. La exclusividad sin obligación es un derecho dormido por contrato. El remedio es pedir siempre, junto a la exclusiva, un plazo para explotar y una consecuencia clara si ese plazo vence sin que nada haya ocurrido, con la fecha anotada en tu calendario desde el día de la firma.
 
 ## Autoevaluación
 
-**1. ¿Por qué puede una editorial rentable quedarse sin dinero?**
+**1. ¿Qué diferencia cesión y licencia?**
 
 <details><summary>Respuesta</summary>
 
-Porque paga antes de cobrar. El resultado cuenta ingresos devengados, la caja solo lo cobrado; el desfase puede dejar saldo negativo.
+La cesión transfiere derechos en el alcance pactado; la licencia autoriza usos sin transferir la titularidad.
 
 </details>
 
-**2. ¿En qué mes se anota una venta liquidada a noventa días?**
+**2. ¿Qué pasa en España si no se menciona el plazo?**
 
 <details><summary>Respuesta</summary>
 
-En el mes en que se recibe el dinero, no en el de la entrega.
+La cesión queda limitada a cinco años.
 
 </details>
 
-**3. ¿Qué es la necesidad máxima de caja?**
+**3. ¿Puede una licencia no exclusiva otorgarse a varios?**
 
 <details><summary>Respuesta</summary>
 
-El peor saldo proyectado, al que conviene sumar el saldo mínimo deseado.
+Sí, por definición concurre con otras y con el titular.
 
 </details>
 
-**4. ¿Por qué financiar no es la primera opción?**
+**4. ¿Qué disparador evita el problema de la disponibilidad eterna?**
 
 <details><summary>Respuesta</summary>
 
-Porque cuesta dinero y a veces garantías; antes conviene corregir errores, negociar pagos y adelantar cobros.
+Un umbral de ventas o ingresos, o la falta de producción de un formato en un plazo.
 
 </details>
 
-**5. ¿Qué efecto tiene aplazar una novedad?**
+**5. ¿Qué siete piezas tiene una reversión útil?**
 
 <details><summary>Respuesta</summary>
 
-Reduce salidas ahora y también ingresos futuros, y puede afectar contratos y fechas con clientes.
+Disparador, fuente de datos, aviso, plazo de remedio, efecto, destino de lo pendiente y formalidad.
 
 </details>
 
-**6. ¿Qué probarías en un escenario prudente?**
+**6. ¿La reversión devuelve la portada de la editorial?**
 
 <details><summary>Respuesta</summary>
 
-Ventas menores, un cobro grande atrasado y devoluciones mayores, para ver cuánto aguanta la casa.
+No automáticamente; los derechos sobre el diseño tienen su propio titular.
 
 </details>
 
-**7. ¿Por qué el crecimiento puede ahogar la caja?**
+**7. ¿Qué hace irrevocable una licencia abierta?**
 
 <details><summary>Respuesta</summary>
 
-Porque cada título nuevo exige inversión antes de que se cobren los anteriores.
-
-</details>
-
-**8. ¿Cómo compruebas que la tabla está bien armada?**
-
-<details><summary>Respuesta</summary>
-
-El saldo final de cada mes es el inicial del siguiente y la diferencia total entre entradas y salidas explica el cambio anual.
+Sus condiciones: en las Creative Commons no puede revocarse salvo incumplimiento del usuario.
 
 </details>
 
@@ -392,80 +417,70 @@ El saldo final de cada mes es el inicial del siguiente y la diferencia total ent
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Flujo de caja | cash flow | Movimiento de dinero que entra y sale en un periodo. |
-| Saldo | balance | Dinero disponible en una fecha. |
-| Resultado | profit and loss | Diferencia entre ingresos y costos de un periodo. |
-| Devengar | accrue | Reconocer un ingreso o gasto cuando corresponde, se cobre o no. |
-| Mes crítico | cash shortfall month | Mes que cierra bajo cero o bajo el mínimo. |
-| Saldo mínimo | minimum balance | Colchón que la casa decide mantener. |
-| Liquidación | settlement | Rendición y pago periódico de ventas. |
-| Línea de crédito | credit line | Préstamo disponible hasta un límite, con costo. |
+| Cesión | assignment | Transferencia de derechos en el alcance pactado. |
+| Licencia | license | Autorización de uso sin transferir titularidad. |
+| Exclusividad | exclusivity | Facultad de explotar con exclusión de otros. |
+| Sublicencia | sublicense | Autorización que el beneficiario concede a un tercero. |
+| Reversión | reversion | Retorno de derechos por causa prevista. |
+| Disparador | trigger | Hecho verificable que activa una cláusula. |
+| Plazo de remedio | cure period | Tiempo para corregir un incumplimiento. |
+| Resolución | termination | Extinción del contrato. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `caja.csv`: proyección de caja de doce meses con meses críticos marcados y opciones para cubrirlos.
+El artefacto es `clausula-reversion.md`: cláusula de reversión con condiciones y plazos justificados.
 
 Lista de verificación:
 
-- Saldo inicial, entradas, salidas y saldo por mes.
-- Cada cobro en el mes en que se recibe.
-- Impuestos, regalías y deudas incluidos.
-- Meses críticos marcados y necesidad máxima calculada.
-- Al menos tres opciones con efecto y costo.
-- Un escenario prudente.
+- Disparador verificable y fuente de datos.
+- Aviso, plazo de remedio y efecto definidos.
+- Destino de licencias, existencias, anticipo y materiales.
+- Formalidad e inscripción según la ley consultada.
+- Cada plazo lleva una razón.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Temporalidad | Ventas y pagos sin fecha real | Meses correctos | Condiciones documentadas |
-| Análisis | Total anual | Meses críticos | Causas y necesidad máxima |
-| Respuesta | «Pedir crédito» | Opciones comparadas | Plan con responsables y fechas |
+| Disparador | Vago | Medible | Probado con escenarios |
+| Procedimiento | Falta | Completo | Con modelo de aviso |
+| Justificación | Sin razones | Razones por plazo | Ley citada y alternativas |
 
 ## Límites
 
-La proyección no es un estado contable. La Norma Internacional de Contabilidad 7 regula cómo presentar el estado de flujos de efectivo, separando actividades de operación, inversión y financiación, para quienes aplican esas normas; la proyección de gestión que haces aquí usa la misma idea de fondo pero no sustituye a la contabilidad ni a su auditoría. Tampoco calcula impuestos ni ofrece asesoría financiera.
+No cubre la terminación legal estadounidense de cesiones ni los efectos en insolvencias, que son materia especializada. Las normas citadas pueden cambiar y otros países fijan reglas distintas. Una cláusula aceptable en un sitio puede ser nula en otro.
 
-Las condiciones de cobro, los intereses y los plazos cambian por país, entidad y acuerdo; verifícalos. Las cifras del caso son inventadas.
+Si usas inteligencia artificial para redactar, revisa cada frase contra la ley y declara el uso; una redacción fluida puede esconder efectos no deseados. Para accesibilidad, redacta con frases cortas. Para ética, no presentes como estándar algo que no conoces.
 
-Sobre ética: no financies un déficit reteniendo regalías o pagos a proveedores sin acuerdo. Sobre datos: la hoja puede contener información sensible de la empresa y de las personas; limita quién la ve. Si usas inteligencia artificial para armarla, no introduzcas datos confidenciales sin permiso y revisa cada fórmula.
+Nada de esto es asesoría legal.
 
-### ¿Con qué frecuencia reviso la caja?
+### ¿Puedo recuperar derechos si la editorial deja de responder?
 
-Mensualmente como mínimo; semanalmente cuando los saldos estén cerca de cero o haya pagos grandes en camino.
+El silencio no basta; documenta avisos, revisa causas legales y contractuales y consulta.
 
-### ¿Qué hago si no puedo pagar?
+### ¿La licencia gratuita me quita la autoría?
 
-Habla con el acreedor antes del vencimiento, propón un calendario realista, busca asesoría y no asumas nuevos compromisos que no puedas cumplir.
-
-### ¿Cuánto capital necesita empezar?
-
-La proyección responde esta pregunta mejor que cualquier cifra general. Arma la tabla desde el primer mes, con saldo inicial cero, incluyendo los meses en que todavía no hay ventas que cobrar. El punto más bajo de la línea de saldos, más el saldo mínimo que quieras conservar, es el capital que hace falta, sea propio, prestado o aportado por un apoyo. Si ese número es mayor de lo que puedes conseguir, no hay que empezar así: cambia el calendario, los canales o el modelo.
-
-Suma además un margen para lo que no salió como esperabas. Un proyecto nuevo tiene menos información propia y más probabilidad de equivocarse en plazos y ventas que una editorial con varios años de registros.
-
-### ¿Qué diferencia hay entre una preventa y un anticipo?
-
-Ambos adelantan dinero, pero de distinta forma. La preventa la paga el comprador por un libro que todavía no existe; si no se publica, hay que devolver o compensar según lo pactado y la ley. El anticipo del cliente de un encargo lo paga quien encargó el trabajo, con condiciones contractuales. En ninguno de los dos casos el dinero es ganancia hasta que cumplas lo prometido.
+No. Autorizar un uso no cambia quién creó.
 
 ## Fuentes
 
-- IFRS Foundation, NIC 7 Estado de flujos de efectivo, https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/. Qué respalda: la clasificación de flujos en operación, inversión y financiación y la distinción entre movimientos de efectivo y otras transacciones (oficial, consultada el 2026-12-26).
-- Richard A. Brealey, Stewart C. Myers y Franklin Allen, *Principios de finanzas corporativas*, McGraw-Hill. Qué respalda: el valor de la liquidez y el financiamiento del capital de trabajo (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: el desfase entre inversión y cobro y el peso de las devoluciones en la edición (sugerida, no consultada en esta versión).
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la economía del capital de trabajo en editoriales (sugerida, no consultada en esta versión).
+- España, Real Decreto Legislativo 1/1996, artículos 43, 45, 48 a 50, 68 a 70. Qué respalda: límites de la cesión, exclusividad, transmisión, resolución y efectos (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336, artículos 20, 48 a 52 y 73, texto en WIPO Lex. Qué respalda: autorización, terminación de la edición y formalidades (oficial, consultada el 2026-12-26).
+- Creative Commons, preguntas frecuentes sobre las licencias. Qué respalda: la irrevocabilidad de las licencias abiertas (oficial, consultada el 2026-12-26).
+- Estados Unidos, Copyright Law, título 17, sección 203. Qué respalda: la terminación de cesiones por el autor en ese país (sugerida, no consultada en esta versión).
+- The Authors Guild, materiales sobre cláusulas de reversión. Qué respalda: práctica de disparadores por ingresos (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase usa los costos de Costos de producción de un libro, el reparto de Precio de venta y márgenes y el umbral de Punto de equilibrio y tirada. El flujo se vuelve plan en Presupuesto anual, y las devoluciones se tratan en Gestión de inventario y devoluciones. Los fondos y créditos aparecen en Financiamiento y fondos concursables.
+Se conecta con Contratos modelo y negociación y con Copyright, copyleft y Creative Commons, donde las licencias son públicas en lugar de bilaterales.
 
-El siguiente paso es Anticipos y regalías: impacto financiero. Verás cómo un anticipo sale de la caja mucho antes de recuperarse, cómo se liquidan las regalías con devoluciones y cómo explicar un estado de cuenta a un autor.
+El siguiente paso es Derechos subsidiarios: traducción, audio, adaptación. Ya sabes cómo conceder y recuperar; ahora verás qué más puede concederse además de la edición principal y cómo decidir qué reservar. Lleva tu mapa de cinco columnas.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.06](../../37/06/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.08 →](../../37/08/README.md)**
+**[← Clase 37.06](../../37/06/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.08 →](../../37/08/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,388 +1,437 @@
 <div align="center">
 
-# 📗 Clase 43.16 — Escribir una reseña
+# 📗 Clase 43.16 — Economía de plataformas y algoritmos
 
-**Bloque 43 · Crítica y teoría literaria · clase 16 de 18**
+**Bloque 43 · Datos, analítica y economía editorial · clase 16 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 43.15](../../43/15/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.17 →](../../43/17/README.md)**
+**[← Clase 43.15](../../43/15/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.17 →](../../43/17/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
 
 ## Antes de empezar
 
-En Retórica, argumentación y falacias devolviste una reseña que juzgaba a una autora por su edad y pedía al lector elegir entre dos males. Ahora toca escribir una. Vas a juntar lo que traes: los tres actos de Qué es la crítica literaria, la atención a la voz y al tiempo de Narratología, las preguntas sobre expectativas de Hermenéutica y recepción y la disciplina de premisas y evidencias de la clase anterior. La diferencia es que ahora hay un límite de espacio y un lector que aún no ha abierto el libro.
+En la clase anterior calculaste cuántos ejemplares recuperan la inversión de un libro. La cuenta suponía que los lectores podían encontrarlo. Ahora te preguntas quién decide si lo encuentran. De metadatos, identificadores y descubribilidad traes la ficha del libro; de autopublicación y plataformas, los canales; de inteligencia artificial aplicada al ecosistema editorial, la idea de sistemas que ordenan y recomiendan sin explicar del todo cómo.
 
-El caso conductor es este. Marina Silva, personaje inventado, colabora por primera vez en el boletín de una biblioteca. Le encargan quinientas palabras sobre *Turno de noche*, una novela breve ficticia de Carlos Alcalde: Rosaura, enfermera jubilada, vuelve a trabajar de noche en una residencia y descubre que un residente finge no reconocerla. Marina ha escrito mil doscientas palabras, de las cuales novecientas cuentan el argumento, incluido el final.
+El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Su editora ficticia, Lucía Paredes, descubre que la tienda que reúne la mayor parte de sus ventas digitales cambió una regla y, en el mismo mes, las ventas de todo el catálogo en esa tienda bajaron. No puede saber la causa exacta. Sí puede medir cuánto depende de esa puerta.
 
-Este fragmento de la novela, escrito para la clase, es el que ella quiere citar:
-
-> «A las tres, don Severo me preguntó cómo me llamaba. Se lo dije. Me pidió que lo repitiera más despacio, como si fuera un nombre extranjero, y mientras yo lo repetía me miró las manos».
-
-Vas a producir `resena.md`: una reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada.
+Vas a producir `plataformas.md`: un **análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta**. Las cifras son inventadas; las reglas de las plataformas cambian y deben verificarse.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar la clase podrás:
 
-1. Distinguir la reseña de la sinopsis comercial y del ensayo crítico.
-2. Escribir una ficha completa y correcta de la obra.
-3. Resumir lo necesario sin revelar lo que la lectura debe descubrir.
-4. Sostener una valoración con al menos un acierto y una limitación ejemplificados.
-5. Citar con exactitud y brevedad, y verificar cada dato contra el ejemplar.
-6. Ajustar extensión, tono y recomendación al público, declarando tus vínculos.
+1. Explicar el papel de una plataforma como intermediario que ordena, muestra y cobra.
+2. Distinguir lo que una plataforma declara de lo que infieres sobre su algoritmo.
+3. Medir la concentración de ventas por canal y simular el efecto de un cambio.
+4. Identificar riesgos de dependencia: visibilidad, condiciones, datos y acceso.
+5. Proponer alternativas realistas con su costo y su plazo.
+6. Registrar fuentes, fechas y cambios sin prometer resultados.
 
 ## Por qué importa
 
-La reseña es quizá la forma de crítica que más gente lee. Ayuda a decidir qué leer, da visibilidad a libros que no tienen publicidad y deja constancia de cómo se recibió una obra, lo que un día puede ser el testimonio que alguien use, como hiciste en Hermenéutica y recepción. Para quien empieza en el mundo editorial o el periodismo cultural, es además una puerta de entrada y una escuela de concisión.
+Las plataformas concentran compradores, cobros y recomendaciones. Para una editorial pequeña o un autor, estar en ellas abre puertas que de otro modo estarían cerradas. El precio de esa apertura es que otro decide cómo se ordena la estantería, qué porcentaje se retiene y qué está permitido. Si casi todo tu ingreso pasa por una sola, un cambio que no controlas puede convertir un año bueno en uno difícil.
 
-Es también un texto con consecuencias para otra persona. Detrás del libro hay alguien que trabajó en él y lectores que van a gastar tiempo o dinero. La reseña se debe sobre todo a estos últimos, sin maltratar a la primera.
+No se trata de abandonarlas, sino de saber cuánto dependes y qué harías si la situación cambiara.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Ficha | Identifica la obra y su edición | El lector puede encontrarla |
-| Resumen | Sitúa sin agotar | Protege la experiencia de lectura |
-| Análisis | Muestra cómo está hecha | Distingue la reseña de la opinión |
-| Citas | Dejan oír el texto | Permiten al lector juzgar |
-| Valoración | Criterio y destinatario | Orienta la decisión |
-| Transparencia | Vínculos y origen del ejemplar | Permite calibrar la confianza |
+| Intermediación | La plataforma conecta y cobra | Define condiciones |
+| Visibilidad | Búsqueda, listas y recomendación | Sin ella no hay compras |
+| Algoritmo | Reglas automáticas no publicadas | Solo se infiere |
+| Reseñas y posición | Señales que otros ven | Influyen en la decisión |
+| Concentración de canal | Mucho ingreso en una puerta | Riesgo de cambio |
+| Datos | La plataforma sabe más que tú | Limita la relación directa |
 
 ## La idea, paso a paso
 
-### Qué es una reseña
+### Qué es una plataforma
 
-Una **reseña** es un texto breve que informa sobre una obra, normalmente reciente, y la valora con razones para un lector que todavía no la conoce o que quiere contrastar su lectura. Las dos funciones, informar y valorar, van juntas. Una ficha sin juicio es un aviso de novedad; un juicio sin información deja al lector sin saber de qué se habla.
+Una **plataforma** es un servicio que pone en contacto a quienes ofrecen con quienes buscan, y que establece las reglas de ese encuentro. Una tienda en línea de libros, un servicio de suscripción de lectura, una red social o un buscador lo son en distinto grado. Unas cobran comisión por venta, otras venden publicidad y otras las dos cosas.
 
-![Comparación en tres columnas entre la sinopsis editorial, la reseña y el ensayo crítico según su propósito y lo que se permiten contar](../../../assets/diagramas/clases/43-16-3.svg)
+Quien publica no compra un espacio fijo: accede a condiciones que la empresa puede modificar, según los términos aceptados y la ley aplicable.
 
-La comparación separa tres textos que a menudo se confunden. Sostiene que el propósito decide qué se puede contar: la sinopsis no objeta, la reseña no destripa y el ensayo puede necesitar el final. La figura deja de valer en los márgenes: hay reseñas largas de revista que son pequeños ensayos, y reseñas académicas que discuten un libro de estudio con su conclusión, porque su lector necesita saberla.
+### Qué hace una plataforma por ti
 
-### Qué libro elegir y para quién
+Reúne compradores, gestiona pagos y entregas, ofrece búsqueda, a veces imprime bajo demanda, muestra reseñas y puede recomendar tu libro a quien no te conocía. Es trabajo real que costaría mucho reproducir. Por eso la pregunta no es si usarlas sino en qué proporción y con qué red de seguridad.
 
-A menudo el libro te lo asignan. Cuando puedes elegir, la elección ya es un juicio: el espacio que das a uno se lo quitas a otros. Pregúntate qué aporta al público de ese medio, si hay algo que decir más allá de que existe y si eres la persona adecuada. No hace falta ser especialista para reseñar una novela; sí conviene serlo, o pedir ayuda, para juzgar la exactitud de un manual de medicina o una traducción de una lengua que no lees.
+### El algoritmo y lo que puedes saber de él
 
-Después define al lector. El de un boletín de biblioteca busca saber si llevarse el libro prestado. El de una revista de traductores querrá atención a la versión. El de una publicación para docentes, si sirve en el aula y con qué edad. La misma novela pide tres reseñas distintas, con la misma honestidad y distinto reparto del espacio.
+Un **algoritmo** es un conjunto de pasos que una máquina sigue para ordenar o seleccionar. Las plataformas usan algoritmos para decidir qué aparece primero en una búsqueda o en una lista. En general no publican la fórmula completa y la cambian con el tiempo. Lo que puedes hacer es leer lo que declaran, observar lo que ocurre y formular hipótesis con cautela.
 
-Si no hay encargo, inventa uno concreto antes de escribir. «Para socios de una biblioteca, adultos, que leen dos o tres novelas al mes» te dará decisiones que «para cualquiera» no te da.
+Cuando alguien afirma saber exactamente cómo funciona el algoritmo de una tienda, pide la fuente. Sin documentación oficial, es una inferencia, quizá basada en pocos casos.
 
-### Leer para reseñar
+### Documentado, observado e inferido
 
-La reseña se escribe mientras lees, o no se escribe bien. Lee con lápiz o con fichas. Anota la página de cada cosa que te llame la atención, para bien o para mal, y por qué en tres palabras. Copia las posibles citas en el momento, con exactitud.
+Separa tres tipos de enunciado. **Documentado**: la plataforma lo dice en sus reglas, con fecha. **Observado**: viste que algo cambió en tus datos o en la tienda. **Inferido**: explicas el cambio con una causa que no puedes comprobar. «Las ventas bajaron un 20 % en marzo» es observado. «La tienda penaliza los libros sin reseñas recientes» es inferido si nadie lo documenta.
 
-Pregúntate tres cosas durante la lectura. ¿Qué intenta hacer este libro? ¿Con qué medios? ¿Lo consigue? La primera pregunta es la más importante y la más olvidada. Juzgar una novela de ambiente porque no tiene acción, o un manual introductorio porque no es exhaustivo, es reseñar un libro que no existe. Puedes pensar que lo que intenta no merece la pena, pero dilo así y por separado.
+En tu entregable, cada afirmación lleva una de esas etiquetas.
 
-Lee hasta el final. Si por alguna razón comentas sin haber terminado, lo honesto es decirlo, y en la mayoría de los medios simplemente no se publica.
+### La visibilidad como circuito
 
-### La idea central
+![Ciclo en que la visibilidad trae visitas, las visitas pueden traer ventas y reseñas, y esas señales pueden influir en la visibilidad siguiente](../../../assets/diagramas/clases/43-16-1.svg)
 
-Antes de redactar, escribe en una frase tu juicio. No «una novela interesante sobre la vejez», sino algo como: «*Turno de noche* convierte la rutina de una residencia en un duelo de memorias, y lo sostiene mientras no intenta explicarlo». Esa frase no tiene por qué aparecer literalmente. Gobierna lo que entra y lo que no. Todo lo que no la apoye, la matice o sea información necesaria, sobra.
+El ciclo sugiere cómo la visibilidad y las ventas pueden reforzarse. La conclusión que sostiene es que un libro sin visitas difícilmente genera señales, y sin señales puede seguir sin visitas. Deja de valer como certeza: no sabes qué señales pesan ni cuánto, y otras causas, como un artículo en prensa o una campaña externa, rompen el ciclo desde fuera.
 
-Si no puedes escribirla, todavía no tienes una reseña. Tienes notas.
+### Reseñas y puntuaciones
 
-### La estructura y el reparto del espacio
+Las reseñas informan a quien duda y pueden influir en lo que la plataforma muestra. Con pocas, la puntuación media se mueve mucho con una sola opinión: con cuatro reseñas de 5 y una de 1, la media es 4,2; una reseña más de 1 la baja a 3,7. No compres reseñas ni ofrezcas recompensas a cambio de opiniones positivas: engaña a lectores, suele estar prohibido por las reglas y puede infringir la ley. Pedir a quien recibió un ejemplar que opine libremente, declarando la relación cuando corresponda, es distinto. Revisa las reglas vigentes.
 
-Con quinientas palabras, un reparto orientativo podría ser: entrada de cincuenta, resumen de cien, análisis de doscientas veinte, limitación de ochenta y cierre de cincuenta. No es una norma. Sirve para no descubrir en la palabra cuatrocientas que aún no has dicho nada del estilo.
+### Rankings y listas
 
-![Capas que van de la ficha de la obra al resumen sin destripar, el análisis con ejemplos y, en el centro, la valoración razonada con recomendación](../../../assets/diagramas/clases/43-16-1.svg)
+Una posición en una lista refleja ventas o actividad en un periodo corto y en una categoría concreta. Ser primero en una categoría pequeña puede significar pocas ventas. No presentes un ranking momentáneo como prueba de éxito sostenido, ni ocultes su categoría y fecha.
 
-Las capas muestran los componentes. Sostienen que la valoración se apoya en el análisis y este en un resumen que ha dado contexto. La figura deja de valer como orden de redacción: muchas buenas reseñas empiezan por el juicio o por una cita, y colocan el resumen después. La ficha suele ir aparte, al comienzo o al final, según el medio.
+### Recomendaciones
 
-La **ficha** incluye autoría, título, traductor si lo hay, editorial, lugar, año y páginas; a veces precio y formato. Cópialos de la página de créditos, no de una tienda ni de memoria. Un apellido mal escrito invalida ante el lector todo lo demás.
+Las tiendas sugieren libros según lo que la persona vio o compró, lo que compraron otros parecidos y, quizá, acuerdos comerciales. No sabes la mezcla. Sí puedes cuidar lo que está en tus manos: título, descripción, categorías y palabras clave veraces que ayuden a ubicar el libro donde pertenece. Las categorías engañosas pueden traer visitas equivocadas y sanciones.
 
-### La entrada
+### Publicidad en la plataforma
 
-La primera frase compite con todo lo que el lector podría hacer. Las entradas que fallan son las genéricas: «Desde siempre la literatura ha explorado la memoria». Valen para cualquier libro y aplazan el asunto.
+Muchas plataformas venden posiciones destacadas. Es un gasto que puede dar visibilidad temporal y debe evaluarse como cualquier campaña: cuánto cuesta cada venta atribuida y cuánto deja. Si el margen por libro es 4 y el anuncio cuesta 6 por venta, pierdes 2 por cada una. La atribución que ofrece la plataforma puede incluir compras que habrían ocurrido sin el anuncio.
 
-Funcionan mejor las que ponen algo concreto sobre la mesa: una situación del libro, un rasgo de su forma, una cita muy breve, el juicio dicho sin rodeos. «La enfermera de *Turno de noche* dice su nombre tres veces en una semana al mismo hombre, y cada vez le cuesta más» sitúa, intriga y no revela nada que no esté en las primeras páginas.
+### Poder de negociación
 
-### Resumir sin destripar
+Cuando una plataforma reúne a muchos compradores, los vendedores pequeños tienen poco margen para negociar. Aceptan comisiones, plazos y cambios de términos. No significa que todo cambio sea abusivo, pero sí que debes prever cómo responderás. Algunas normativas, como las que en ciertos lugares regulan la relación entre plataformas y empresas usuarias, establecen obligaciones de transparencia y preaviso; consulta si alguna te aplica. No es asesoría legal.
 
-El **resumen** responde quién, dónde, cuándo y qué pone en marcha el conflicto. Se detiene ahí. La regla práctica: no cuentes nada que el libro tarde en revelar. En una novela de intriga, eso puede ser casi todo después del primer capítulo.
+### Medir la concentración de canal
 
-También destripan las insinuaciones: «el sorprendente giro final» avisa de que hay un giro y cambia la lectura; «nada es lo que parece» hace lo mismo. Y destripan los juicios: «el desenlace, con la confesión, resulta forzado».
+Calcula qué parte del ingreso neto llega por cada canal. Supuesto, con 100 de ingreso: tienda A, 70; tienda B, 20; venta directa y librerías, 10. La cifra principal es el 70 %. Para resumir varios canales puedes sumar los cuadrados de las proporciones: 0,49 más 0,04 más 0,01, es decir 0,54. Cuanto más cerca de 1, más concentrado. No existe un umbral universal; sirve para comparar tu propia situación a lo largo del tiempo. Ojo: si agrupas canales distintos en una línea, la cifra engaña.
 
-Si tu objeción está en el final y no puedes explicarla sin contarlo, tienes dos salidas: describirla en abstracto y con honestidad, «el último tramo explica lo que hasta entonces se sugería», o avisar claramente de que vas a revelar información. La segunda solo si el medio lo admite.
+### Simular un cambio
 
-Escribe el resumen en presente y con tus palabras. No copies la contracubierta: además de ser texto ajeno, su función es vender.
+Supón que en la tienda A las ventas caen un 30 %. El ingreso total baja 0,70 por 30, es decir 21 puntos, a 79. Si la caída es total, por cierre de cuenta, queda el 30 %. Con gastos generales que requieren 75 de cada 100, el primer escenario deja un margen mínimo y el segundo no sobrevive. Haz la cuenta con tus datos.
 
-### Qué mirar según el género
+Simula también un aumento de comisión. Por cada 100 de ventas brutas en A, con una retención del 30 % recibes 70; si pasa al 40 %, recibes 60, un 14 % menos en ese canal con las mismas ventas.
 
-Las preguntas cambian con el tipo de libro, y aplicar a todos las de la novela es un error común. En un libro de cuentos, mira si el conjunto suma algo, si hay piezas claramente superiores y cuál es el orden; no resumas uno por uno. En poesía, di de dónde habla el libro, qué formas usa y cómo suena, y cita versos con mucha mesura, porque el resumen apenas sirve.
+### Los cuatro riesgos de dependencia
 
-En ensayo y no ficción, expón la tesis con justicia, di cómo la sostiene, con qué fuentes, y dónde flaquea; el lector necesita saber si puede fiarse de los datos, y si tú no puedes comprobarlo, dilo. En una memoria, separa el juicio sobre el libro del juicio sobre la vida que cuenta. En libro infantil e ilustrado, la relación entre imagen y texto es la mitad de la obra, y conviene nombrar a quien ilustra. En un libro práctico, lo decisivo es si las instrucciones se pueden seguir: prueba alguna antes de elogiarlas.
+**Visibilidad**: cambia cómo se ordena y te encuentran menos. **Condiciones**: cambian comisiones, precios permitidos o reglas de contenido. **Acceso**: una cuenta se suspende, por error o por incumplimiento, y todo el catálogo desaparece a la vez. **Datos**: no conoces a tus compradores y no puedes contactarlos sin la plataforma.
 
-En una obra traducida, nombra a quien tradujo. Juzga la traducción solo en lo que puedas: la naturalidad y coherencia del texto en tu lengua se perciben; su fidelidad exige leer el original. «La prosa en castellano fluye» es una afirmación que puedes hacer; «la traducción es fiel», no sin comparar.
+![Cuatro cuadrantes que cruzan probabilidad alta o baja de un cambio con impacto alto o bajo en los ingresos para priorizar respuestas](../../../assets/diagramas/clases/43-16-2.svg)
 
-### Analizar en poco espacio
+El cuadro cruza probabilidad e impacto. Sostiene que no todos los riesgos piden la misma respuesta. Deja de valer si las probabilidades se inventan con precisión falsa: usa «alta» o «baja» y escribe por qué.
 
-El análisis es lo que distingue tu texto de una nota de «me gustó». No caben diez rasgos. Elige dos: el que mejor explica lo que el libro consigue y el que mejor explica dónde falla.
+### Lo propio, lo compartido y lo ajeno
 
-Para cada uno, di el procedimiento, da un ejemplo y explica el efecto. «Las conversaciones nocturnas repiten casi las mismas preguntas; la diferencia de una palabra entre una noche y otra hace que el lector vigile como la enfermera». Eso es análisis en treinta palabras, y usa lo que sabes de repetición con variante sin nombrarlo.
+![Tres capas de control: lo propio como fichas y lista de correo, lo compartido como acuerdos con tiendas y lo ajeno como algoritmos y reglas](../../../assets/diagramas/clases/43-16-3.svg)
 
-Evita el vocabulario técnico que tu público no comparte. «Narradora en primera persona que no lo sabe todo» sirve donde «focalización interna autodiegética» ahuyenta. La precisión está en la observación.
+Las capas separan lo que puedes mover. La conclusión que sostiene es que la respuesta al riesgo consiste en engrosar lo propio. Deja de valer si crees que lo propio es gratis: un sitio, una lista y unos archivos exigen mantenimiento, consentimiento y trabajo.
 
-### Citar
+### Alternativas y diversificación
 
-Una cita buena hace algo que tu paráfrasis no puede: deja oír la voz. Basta una o dos, cortas. Cópialas letra por letra con su puntuación, marca con corchetes cualquier cambio y con puntos suspensivos entre corchetes lo que omitas, y no recortes de modo que cambie el sentido. Indica la página si el medio lo pide.
+Entre las alternativas: vender en varias tiendas, trabajar con agregadores que distribuyen a muchas, venta directa en sitio propio, librerías independientes, ferias, bibliotecas, boletín de correo y alianzas con otras editoriales. Cada una tiene costo, plazo y límites. La exclusividad que algunas plataformas ofrecen a cambio de beneficios reduce la diversificación por contrato; compara lo que ganas con lo que dejas y cuánto dura el compromiso.
 
-No cites pruebas sin corregir como si fueran el libro definitivo sin advertirlo: si trabajas con un ejemplar de prensa previo a la publicación, comprueba las citas en la versión final o dilo, porque el texto puede haber cambiado.
+Diversificar no es estar en todas partes. Es no tener un único punto cuyo fallo te deje sin nada.
 
-La extensión de lo que puede citarse sin permiso depende de la ley aplicable; en poesía, donde pocas líneas son una parte grande de la obra, extrema la contención. No es asesoría legal.
+### Guardar lo tuyo
 
-### La comparación en una reseña
+Conserva fuera de las plataformas los archivos fuente, portadas, metadatos, contratos, ISBN, historial de ventas descargado y, con consentimiento, los correos de tus lectores. Si la cuenta desaparece, podrás publicar en otra parte en días y no en meses.
 
-Situar un libro junto a otros orienta mucho en pocas palabras, y es donde más fácil resulta presumir. «Para quienes disfruten de las novelas de ambiente hospitalario» ayuda. «El nuevo» seguido del nombre de un autor célebre promete demasiado y coloca el libro a la sombra de otro, como viste en Literatura comparada.
+### Los tipos de plataforma que intervienen
 
-Compara solo con lo que hayas leído, di en qué se parecen y en qué no, y que la comparación sirva al lector de tu medio, que quizá no conozca tus referencias. Un recurso muy útil es comparar el libro con otro anterior de la misma persona, si lo conoces: permite decir qué ha cambiado sin salir de su propio camino.
+No todas cumplen la misma función y conviene listarlas por separado. Las **tiendas** venden ejemplares o archivos. Las **suscripciones** ofrecen lectura a cambio de una cuota y reparten el dinero según sus propias reglas, por ejemplo por páginas leídas o por préstamos. Las **redes sociales** muestran publicaciones y pueden traer visitas, pero no venden necesariamente. Los **buscadores** dirigen a quien busca hacia una tienda o un sitio. Los **agregadores** reparten un libro a varias tiendas y cobran por el servicio. Un catálogo puede depender de varias a la vez sin notarlo, porque una red trae el tráfico y una tienda cobra.
 
-### Valorar
+Para cada una anota qué hace por ti, cuánto cuesta y qué pasaría si desapareciera mañana.
 
-La valoración ha de tener **criterio**, **prueba** y **destinatario**. «Es muy buena» no tiene ninguno de los tres. «A quien disfrute de las novelas que se juegan en lo que no se dice, las noches centrales le parecerán de una tensión notable» tiene los tres.
+### La dependencia de tráfico
 
-Una reseña matizada no es una reseña tibia. Matizar es decir con precisión qué es bueno, cuánto y para quién. Tibieza es repartir elogios y reparos de igual tamaño para no comprometerse: «tiene luces y sombras».
+Aunque vendas en varias tiendas, quizá casi todos tus compradores lleguen desde una sola red o un solo buscador. Si esa fuente cambia su forma de mostrar enlaces, las tres tiendas bajan a la vez y parecerá que cada una decidió algo. Mira de dónde llegan las visitas, con las herramientas que tengas y respetando la privacidad. La concentración de tráfico se mide igual que la de ventas.
 
-No estás obligado a incluir una objeción por cortesía ni un elogio por compensar. Sí a no callar lo que cambiaría la decisión del lector. Si el libro es flojo, dilo con respeto y con ejemplos; si no merece ni eso, quizá la mejor decisión editorial sea no reseñarlo.
+Los parámetros de campaña que viste en la clase de analítica web ayudan a separar lo que viene de tu boletín de lo que viene de una búsqueda o de una publicación. Sin ellos, casi todo aparece como tráfico directo o desconocido.
 
-Las escalas de estrellas o notas, cuando el medio las usa, deben corresponder a lo que dice el texto. Tres estrellas con un texto entusiasta desorientan.
+### Lectura por suscripción
 
-### La claridad como cortesía
+En las suscripciones, el ingreso no depende de un precio por ejemplar sino de cuánto se lee y de cómo se reparte un fondo o una tarifa, según las reglas de cada servicio. El valor por lectura puede variar de un periodo a otro. Antes de depender de ellas, observa varios periodos, lee la regla de reparto y revisa si exigen exclusividad. No proyectes el mejor mes como si fuera el normal.
 
-Con quinientas palabras, cada frase debe dar algo. Revisa las que empiezan con fórmulas como «cabe destacar que» o «se trata de un libro que», y bórralas: la oración que queda suele ser mejor. Sustituye las parejas de adjetivos casi sinónimos por uno. Prefiere verbos que digan qué hace la obra, «alterna», «demora», «omite», a verbos comodín como «aborda» o «plasma».
+### Los datos que la plataforma conserva
 
-Ordena los párrafos para que cada uno responda una pregunta del lector: qué es, cómo está hecho, qué falla, para quién. Si puedes intercambiar dos párrafos sin que nada se resienta, quizá falta un hilo. La última frase no debe repetir la primera con otras palabras ni terminar en una fórmula de despedida. Termina cuando el lector ya puede decidir.
+La tienda sabe quién compró, qué miró antes y cuánto leyó. Tú, por lo general, recibes cantidades, fechas y a veces país. Esa asimetría limita tu capacidad para saber si vuelven los lectores o qué les interesa. Puedes compensarla con relación directa, por ejemplo un boletín con suscripción clara y voluntaria, sin intentar extraer datos que no te corresponden.
 
-Lee el texto en voz alta antes de entregarlo. La frase que te obliga a tomar aire dos veces casi siempre se puede partir.
+### Cambios de términos
 
-### El tono y la persona
+Las condiciones pueden cambiar con aviso, a veces breve. Al recibir un aviso, pregúntate: qué cambia, desde cuándo, a qué títulos afecta, cuánto dinero representa y qué puedo hacer antes. Guarda el texto anterior y el nuevo. Algunas condiciones obligan a aceptar para seguir publicando; decidir no aceptar es legítimo, pero requiere haber preparado el traslado.
 
-Escribe sobre el libro. «La novela no consigue» es una afirmación sobre una obra; «el autor no sabe» es una sobre una persona y rara vez la puedes probar. Evita el sarcasmo que luce a tu costa y a la suya. Evita también el halago que suena a favor: «una voz imprescindible», «no se la pierdan».
+### Suspensiones y errores
 
-Usar la primera persona es aceptable en muchos medios y sirve para marcar que un juicio es tuyo. No la conviertas en el tema: el lector quiere saber del libro más que de tu semana.
+Una cuenta puede suspenderse por una reclamación de derechos, un contenido marcado por error o un incumplimiento. Ten a mano la documentación que prueba tus derechos sobre textos, imágenes y portadas, y conoce el procedimiento de reclamación. Escribe de antemano quién responde y con qué datos. Responde con calma y hechos; no abras otra cuenta para esquivar la suspensión, porque las reglas suelen prohibirlo y empeora la situación.
 
-### Transparencia
+### Cómo probar un cambio en tu ficha
 
-Declara lo que un lector querría saber para calibrar tu juicio: si eres amigo, colega o familiar del autor, si trabajas para la editorial o para una competidora, si el ejemplar fue regalado cuando el medio o la ley lo exigen, si hay pago o patrocinio. Las obligaciones sobre publicidad y regalos varían entre países y plataformas; revisa las vigentes. Ante una amistad estrecha, la solución suele ser no reseñar.
+Para aprender sobre visibilidad, cambia una sola cosa por vez: la descripción o las categorías, no ambas. Registra la fecha, observa un periodo comparable y revisa visitas y compras. Con pocas ventas, casi nunca podrás concluir; dilo así. No hagas pruebas que engañen a lectores, como categorías que no corresponden, para ver si el sistema reacciona.
 
-Un embargo, la fecha antes de la cual la editorial pide no publicar, se respeta si lo aceptaste.
+### La relación con las librerías
 
-### Reseñas en distintos medios
+Las librerías físicas y las tiendas independientes son canales con sus propias dinámicas: la recomendación la hace una persona. No reemplazan el volumen de una gran plataforma en todos los casos, pero reducen la concentración y sostienen presencia local. Requieren trabajo de distribución, visitas y condiciones claras. Incluye en tu análisis cuánto cuesta mantener esa relación.
 
-La misma lectura toma formas distintas. En un diario, pocas palabras y público amplio. En una revista especializada, más espacio y comparación con otras obras. En una reseña académica de un libro de estudio, hay que exponer la tesis, el método, la aportación y las limitaciones. En redes o vídeo, brevedad extrema y tono personal. En los comentarios de una tienda, a menudo basta decir qué es, para quién y un dato útil.
+### El costo de la diversificación
 
-Las reglas de fondo no cambian con el formato: informar con exactitud, no destripar sin aviso, no inventar, declarar vínculos.
+Cada canal nuevo exige subir archivos, mantener precios coherentes, conciliar liquidaciones, atender dudas y vigilar reglas. Con cinco canales que aportan poco, puedes gastar más horas que dinero recibes. Prioriza dos o tres alternativas con criterio: cuánto pueden aportar, cuánto cuestan y cuánto reducen el riesgo. Revisa en unos meses y cierra las que no rindan.
 
-### Dejar reposar y revisar
+### Una hoja de dependencia
 
-Si el plazo lo permite, deja el borrador una noche. Al volver léelo como si fueras quien no conoce el libro. Las preguntas que te hagas entonces son las de tu lector: quién es este personaje que aparece sin presentación, a qué se refiere «lo del capítulo central», por qué el libro es para alguien a quien le guste «ese tipo de cosas».
+Resume todo en una tabla con columnas: canal, parte del ingreso, parte del tráfico, costo, regla clave con fecha, riesgo principal, alternativa y responsable. Ninguna celda debe quedar vacía sin una marca que diga «no lo sé». Esa hoja se actualiza cada semestre y permite comparar la concentración con la anterior.
 
-Haz después tres pasadas cortas, cada una con un solo objetivo. En la primera, los datos: nombres, título, año, páginas, oficios de los personajes. En la segunda, las citas, con el ejemplar abierto. En la tercera, las promesas: cada vez que anuncias un mérito o un fallo, comprueba que la frase siguiente lo muestre. Separar las pasadas importa porque quien busca errores de dato no oye el tono, y quien escucha el tono no nota que un apellido ha cambiado a mitad del texto.
+### Cuando una plataforma ofrece más a cambio de exclusividad
 
-Guarda tus notas y el borrador. Si alguien cuestiona una cita o un juicio semanas después, sabrás de dónde salió, y si un día reseñas otra obra de la misma persona, podrás leer lo que dijiste y ver si tus criterios siguen siendo los mismos.
+La oferta puede incluir herramientas de promoción, mayor porcentaje o inclusión en un programa. Calcula qué ingresos perderías en los demás canales, qué ganarías con el beneficio en un escenario prudente y cuánto tiempo estarás obligado. Si no puedes salir antes del plazo, trata esa decisión con el cuidado de cualquier contrato. La respuesta correcta depende de cuánto venden hoy los otros canales, no de la promesa.
 
-### Publicar y responder
+### Cómo leer un aviso oficial
 
-Si la envías a un medio, pide sus normas antes: extensión, plazo, ficha, derechos sobre tu texto y pago si lo hay. No supongas que cualquiera de esas cosas funciona como en otro. Si tras publicarse el autor o un lector señala un error de hecho, corrígelo de forma visible. Si discrepa del juicio, puedes responder una vez con razones o no responder. No discutas por agotamiento.
+Un aviso de cambio suele mezclar lo que se modifica con explicaciones y ejemplos. Busca cinco cosas: a quién aplica, desde qué fecha, qué regla anterior sustituye, qué debes hacer y qué ocurre si no lo haces. Copia la frase exacta que describe el cambio en tu registro, junto con la dirección y la fecha en que la leíste. Si el aviso es ambiguo, pregunta al soporte y guarda la respuesta. Una interpretación tuya, por razonable que sea, sigue siendo una inferencia hasta que la confirmen.
+
+### Separar la caída propia de la del mercado
+
+Antes de atribuir una baja a una plataforma, pregunta si el resto de tu actividad también bajó. Si caen las ventas en la tienda A, en las librerías y en la web al mismo tiempo, es poco probable que la causa sea una regla de A. Si solo cae A mientras lo demás se mantiene, la sospecha gana fuerza, aunque no se confirme. Comparar canales es el control más barato que tienes. También ayuda comparar con el mismo mes del año anterior, cuando existe historia.
+
+### Los cambios de precio permitido
+
+Algunas plataformas fijan rangos de precio para ciertos beneficios o exigen que el precio no sea más alto que en otros sitios. Una condición así limita lo que puedes hacer en la venta directa o en otras tiendas. Antes de ofrecer un descuento propio, revisa si la regla lo impide y qué consecuencias tendría. Anota la condición con su fecha: es parte de la dependencia, aunque no aparezca en ninguna cifra de ventas.
+
+### La portabilidad de tu audiencia
+
+Los seguidores de una red social no son tuyos: la plataforma decide cuántos ven cada publicación y puede limitar o cerrar la cuenta. Un boletín con consentimiento es más portátil, porque puedes llevar la lista a otro proveedor respetando la ley. No conviertas seguidores en contactos sin que ellos lo pidan. Invitar a suscribirse, explicando qué recibirán, es la vía honrada.
+
+### El plan de contingencia
+
+Un plan de contingencia cabe en una página. Dice qué dispara la acción, por ejemplo una caída de ventas de más de un umbral durante dos meses o una notificación de suspensión; qué se hace el primer día, la primera semana y el primer mes; quién lo hace; qué archivos se necesitan y dónde están; y cómo se avisa a autores y lectores. Ensáyalo una vez: intenta publicar un título en otra tienda con los archivos guardados y anota lo que falló. Descubrirás así que faltaba una portada con las medidas correctas o que nadie recuerda la contraseña.
+
+### Las reglas sobre contenido
+
+Cada tienda define qué contenidos acepta y cómo se etiquetan, incluidos los generados con inteligencia artificial cuando lo exija. Un libro puede ser retirado o perder visibilidad por no cumplir. Revisa las reglas de contenido antes de publicar y declara lo que la plataforma pida. No las supongas iguales en todas; escribe cuál consultaste y cuándo.
+
+### El tiempo como recurso
+
+La dependencia también es de horas. Si una sola persona sabe cargar libros, leer informes y contestar reclamaciones, el riesgo no está solo fuera. Documenta los pasos, comparte accesos con las medidas de seguridad que correspondan y evita que las contraseñas vivan en la memoria de alguien. La continuidad de tu presencia en las plataformas depende de que otra persona pueda tomar el relevo.
+
+### Cuando varias editoriales se unen
+
+Las editoriales pequeñas pueden compartir distribución, una tienda común, ferias o información no sensible sobre cómo les afecta un cambio. La cooperación reparte costos y aumenta la voz. Cuida lo que se comparte: acordar precios entre competidores puede infringir las leyes de competencia. Antes de coordinar algo comercial, consulta qué está permitido.
+
+### La parte del catálogo que depende más
+
+La concentración del total puede esconder diferencias entre libros. Uno puede vender casi solo en una tienda y otro, casi solo en librerías. Calcula la parte del canal principal por título o por línea. Con datos inventados de Faro de Tinta, la tienda A aporta 70 % del ingreso total, pero 95 % del de la colección digital de relatos y apenas 20 % de la poesía. Un cambio en A no afecta por igual, y el plan puede priorizar la colección más expuesta.
+
+Esa vista también muestra qué enseña un canal. Si la poesía se vende en presentaciones y librerías, quizá haya allí una forma de relación que los relatos todavía no intentan.
+
+### El margen de cada canal
+
+Un canal que aporta mucho ingreso puede dejar poco margen, y uno pequeño, mucho. Resta comisión, publicidad en la plataforma, costos de entrega y horas. La dependencia que importa para sobrevivir es la de margen, no solo la de ventas. Si A aporta 70 % del ingreso pero, tras publicidad, solo 55 % del margen, el escenario de su caída es menos grave de lo que parecía, y la publicidad merece una revisión propia.
+
+### Lo que no conviene hacer ante una caída
+
+Cambiar todo a la vez, bajar precios en pánico, comprar reseñas, abrir cuentas paralelas o publicar versiones infladas del libro para ocupar más resultados son reacciones que suelen empeorar la situación y algunas infringen reglas. La primera respuesta es mirar datos y avisos; la segunda, un solo cambio cuyo efecto puedas observar; la tercera, fortalecer lo propio. Esta disciplina parece lenta y evita que una mala semana se transforme en un daño permanente.
+
+### Informar a los autores
+
+Si una baja afecta las liquidaciones, los autores lo notarán. Explica qué se observó, qué se sabe y qué no, y qué se hará. Evita prometer que las ventas volverán o culpar sin pruebas. Si la editorial depende de un canal para pagar regalías, los autores merecen conocer ese riesgo, en los términos que permitan los contratos y la confidencialidad.
+
+### Una mirada a largo plazo
+
+La dependencia no se reduce en un mes. Un sitio propio, una lista de lectores con consentimiento, relaciones con librerías o un fondo que se venda en varios lugares se construyen con trimestres y años. Fija una meta modesta y comprobable, por ejemplo que la parte del canal principal baje algunos puntos en un año sin perder ingreso total, y revisa cada semestre. Si la meta se cumple a costa de horas que no tienes, ajústala. La resiliencia se sostiene con hábitos que caben en tu vida de trabajo, no con un proyecto heroico de una sola vez.
+
+### Qué pedir a una plataforma antes de decidir
+
+Antes de concentrar un lanzamiento en un canal, reúne por escrito las respuestas a unas preguntas: qué porcentaje retiene y sobre qué base, con qué plazo paga, qué informes entrega y si se pueden descargar, cómo se suspende una cuenta y cómo se reclama, qué exclusividad exige y cómo se sale, y con cuánta antelación avisa de los cambios. Si una pregunta no tiene respuesta publicada, anótalo como riesgo. Comparar estas respuestas entre dos o tres canales suele decir más que comparar solo el porcentaje.
+
+### El registro de incidencias
+
+Crea una tabla con fecha, canal, qué ocurrió, qué hiciste y cómo terminó: una ficha que desapareció, un precio mostrado mal, una liquidación incompleta, un aviso de contenido. Con el tiempo verás si un canal da problemas repetidos y cuánto tarda en resolverlos. Esa historia propia es una evidencia que ningún comentario en redes puede sustituir, y sirve cuando negocias o reclamas.
+
+### Ética de la visibilidad
+
+Competir por atención no autoriza cualquier medio. Las categorías falsas, los títulos que imitan a un libro conocido, las reseñas pagadas como si fueran libres o los comentarios negativos sobre la competencia dañan a lectores y a otros autores. Además de arriesgar sanciones, erosionan la confianza en todo el ecosistema. Puedes pedir apoyo, anunciar con transparencia y mejorar tus fichas; no puedes engañar a quien busca.
+
+### Cuando la plataforma también compite contigo
+
+En algunos casos la empresa que gestiona la tienda publica sus propios libros o promueve servicios que rivalizan con los tuyos. Entonces quien ordena la estantería tiene además un interés en lo que se muestra. No puedes saber desde fuera si eso altera tu posición y no conviene afirmarlo sin prueba. Sí puedes anotarlo como una razón más para no depender de un solo lugar, y revisar qué dicen sus reglas y las normas aplicables sobre el trato a terceros.
+
+### Lo que sigue siendo tuyo
+
+Tus obras, según los contratos que hayas firmado, tus metadatos bien escritos, la calidad de cada ficha, la relación con quienes te leen y tu manera de explicar para quién es cada libro no desaparecen cuando cambia una regla. Invertir en eso es la defensa más estable. Un lector que sabe el nombre de tu editorial puede buscarla en otro lugar; uno que solo llegó por una recomendación automática, probablemente no.
+
+### De la cifra a la decisión
+
+Un porcentaje de dependencia no dice por sí mismo qué hacer. Depende de cuánto margen quedaría si el canal fallara, de cuánto tardarías en reemplazarlo y de cuántos meses puedes sostener con lo demás. Calcula ese último número: si los ingresos de otros canales y tu reserva alcanzan para cuatro meses y el traslado tardaría seis, tienes un hueco concreto que resolver. Es una pregunta más útil que discutir si setenta por ciento es mucho.
+
+### Preparar la conversación con la plataforma
+
+Si necesitas reclamar o pedir explicaciones, escribe con datos: fechas, identificadores de los libros, capturas y una descripción breve de lo observado, sin acusaciones. Pregunta qué regla se aplicó y qué puedes corregir. Guarda cada respuesta. Un mensaje ordenado tiene más posibilidades de recibir una contestación útil que una queja general, y deja constancia si más adelante hace falta acudir a un organismo competente.
+
+### Fecha de consulta
+
+Todo lo que copies de una regla lleva la fecha en que la leíste. Sin esa marca, dentro de seis meses no sabrás si tu análisis describe la norma vigente o una que ya cambió. Escríbela junto a la cita, no solo al final del documento, porque distintas reglas se habrán leído en días distintos. En el caso de Lucía, cada fila de la hoja tiene su propia columna de consulta y una nota cuando no pudo abrir la página oficial.
+
+### Un ejemplo de lectura prudente
+
+Supón que un colega cuenta que sus ventas subieron tras cambiar las palabras clave y te aconseja hacer lo mismo. Es un caso, en otro catálogo, en otro momento, quizá con una reseña o una campaña de por medio. Puedes probar la idea en un título, con su registro y su plazo, pero no adoptarla como regla. Lo mismo vale para los consejos que circulan sobre horarios de publicación o longitudes de descripción: son hipótesis hasta que los compruebes en tus datos, y aun entonces con la cautela de las muestras pequeñas.
+
+Pregunta siempre quién gana si aceptas el consejo. Quien vende cursos o servicios sobre algoritmos tiene un interés en que creas que existe una receta.
+
+### Vigilar los cambios
+
+Elige una periodicidad, por ejemplo mensual, para leer los avisos de cada plataforma, y conserva una copia de las reglas relevantes con su fecha. Cuando observes una caída, comprueba primero tus datos, luego tus fichas y, después, los avisos oficiales. Explica con etiquetas de documentado, observado e inferido.
 
 ## Ejemplo guiado
 
-### Caso 1: de mil doscientas a quinientas
+### Caso: la caída de marzo
 
-![Secuencia de seis pasos para escribir una reseña: leer con notas, fijar la idea central, planificar, redactar, verificar datos y citas y revisar tono y transparencia](../../../assets/diagramas/clases/43-16-2.svg)
+Ficticio.
 
-El recorrido es el que Marina sigue al reescribir. Sostiene que la idea central se fija antes de recortar, porque es la que dice qué recortar. No vale como garantía de calidad: se pueden cumplir los seis pasos y tener un juicio pobre.
+**Antes.** «La tienda A nos hundió con su algoritmo». Es una causa sin prueba.
 
-Su primer párrafo, ficticio:
+**Paso 1: observar.** Ventas de A en unidades: 400 en febrero, 280 en marzo. Las otras dos, sin cambios relevantes.
 
-> «Turno de noche es una interesante novela que nos habla de la memoria, un tema que siempre ha preocupado al ser humano. Cuenta la historia de Rosaura, que era enfermera y se jubiló, pero después volvió a trabajar porque...»
+**Paso 2: descartar.** Se revisan fichas y precios: sin cambios. Febrero tuvo una promoción de una semana que sumó unas 60 ventas.
 
-Y siguen novecientas palabras que llegan hasta la confesión de don Severo. Marina escribe su idea central, borra el resumen y reparte el espacio. Este es el resultado completo:
+**Paso 3: ajustar.** Sin la promoción, febrero serían unas 340. La caída comparable es de 340 a 280, alrededor del 18 %, no del 30 %.
 
-> **Carlos Alcalde, *Turno de noche*.** Novela breve (ficha inventada para la clase).
->
-> Rosaura se presenta tres veces en una semana al mismo residente, y cada vez le cuesta más decir su nombre. Enfermera jubilada, ha vuelto a trabajar de noche en una residencia donde don Severo, que según su ficha apenas reconoce a nadie, la recibe como a una desconocida. Ella tiene motivos para pensar que sabe perfectamente quién es.
->
-> Con ese punto de partida, Alcalde podría haber escrito una intriga. Prefiere otra cosa: una novela de pasillos, pastilleros y turnos, narrada por una mujer que anota la hora de todo y no dice nunca qué teme. Las conversaciones de madrugada repiten casi las mismas preguntas, y el cambio de una sola palabra entre una noche y la siguiente obliga a leer con la atención de quien vigila un sueño ajeno. «Me pidió que lo repitiera más despacio, como si fuera un nombre extranjero, y mientras yo lo repetía me miró las manos»: la frase no explica nada y lo inquieta todo.
->
-> Las manos vuelven a lo largo del libro, las de ella y las de él, y en ese motivo discreto la novela encuentra su mejor herramienta. El lector aprende a mirarlas antes de que la narradora diga por qué importan. Las escenas con las compañeras de turno, breves y con humor, dan además al lugar una vida que no depende del duelo central.
->
-> El último tercio es menos seguro. Allí la narradora empieza a explicar lo que hasta entonces dejaba deducir, y un capítulo entero retrocede treinta años para aclarar un vínculo que el lector ya había imaginado, y quizá mejor. La contención que hacía grande una pregunta sobre un nombre se convierte en informe.
->
-> Aun así, *Turno de noche* se sostiene por sus noches centrales, de una tensión nada común con materiales tan modestos. A quien busque giros y revelaciones puede parecerle que pasa poco. A quien le interese cómo dos personas pueden pelear sin levantar la voz, y qué hace con ello la memoria, sea la que falla o la que se finge que falla, le dará mucho en pocas páginas.
+**Paso 4: documentar.** La tienda publicó un cambio en la forma de ordenar categorías el 3 de marzo, según un aviso simulado.
 
-El texto tiene ficha, situación sin desenlace, dos procedimientos con ejemplo, una limitación localizada sin revelar nada y una recomendación para dos tipos de lector. Ronda las trescientas palabras; Marina dispone de doscientas más, que puede dedicar a situar la novela entre otras o a desarrollar el humor de las compañeras. Añadir adjetivos no sería usar ese espacio.
+**Paso 5: etiquetar.** Documentado: el cambio anunciado. Observado: caída de 340 a 280. Inferido: parte de la caída puede deberse al cambio; no se puede separar de la estacionalidad.
 
-### Caso 2: la objeción que destripa
+**Paso 6: responder.** Revisar categorías de los títulos, mantener el boletín, ampliar la presencia en B y medir en tres meses.
 
-En un borrador intermedio Marina había escrito: «El capítulo en que descubrimos que don Severo fue el médico que la denunció es innecesario». Revela el centro de la historia. La versión final dice que un capítulo aclara un vínculo que el lector había imaginado. La crítica es la misma y el libro queda intacto para quien no lo ha leído.
+**Después.** El análisis dice cuánto depende la editorial de A, qué riesgo asume y qué hará, sin afirmar saber lo que el algoritmo hace.
 
-### Caso 3: el ejemplar y la vecina
+### La respuesta en tres tiempos
 
-El ejemplar se lo regaló la editorial y el autor es vecino de Marina, con quien cruza saludos. Lo primero se anota como exija la norma del boletín. Sobre lo segundo consulta a la coordinadora: un trato de saludo no es amistad, pero conviene que lo sepa quien edita. La coordinadora decide publicarla con una línea de transparencia.
+Lucía escribe qué hará cuándo. Esta semana: descargar los informes de los doce meses, guardar archivos y metadatos y revisar las categorías de los tres títulos principales. Este trimestre: publicar el catálogo digital en una segunda tienda, sin exclusividad, e invitar en el sitio a suscribirse al boletín con una explicación clara. Este año: visitar librerías y medir otra vez la concentración. Para cada acción pone responsable y un resultado observable.
 
-### Caso 4: la nota del editor de la sección
+También anota lo que no hará: no abandonar la tienda A ni gastar en publicidad para compensar la caída antes de saber su causa. La gerencia pregunta si el plan garantiza recuperar las ventas. Responde que no: reduce la exposición a una sola puerta y permite detectar antes el próximo cambio.
 
-La coordinadora del boletín, Natalia Ulloa en la ficción, devuelve la versión de Marina con tres observaciones. «La frase sobre las manos promete algo que no explicas: está bien, es lo que quiero como lectora». «Dices que las escenas con compañeras tienen humor y no me das nada; una línea». Y «falta saber cuánto dura la lectura».
+### Caso breve: un solo título y una sola tienda
 
-Marina añade un ejemplo de humor sin revelar trama: una compañera lleva la cuenta de las galletas que desaparecen y sospecha de la dirección antes que de los residentes. Añade la extensión del libro con el dato de la página de créditos, no una estimación de horas, que varía con cada lector. Y discute con respeto una cuarta propuesta, poner «imprescindible» en el titular: ella recomienda el libro a un tipo de lector, no a todos, y el titular no debería prometer lo que el texto matiza. Acuerdan titular con la situación: «Tres veces el mismo nombre».
-
-Editar una reseña es un trabajo de dos. Quien la firma responde del juicio; quien la publica, de que se entienda, sea exacta y no prometa más que el texto. Un titular contrario al contenido daña a ambos.
+Marina, ficticia, vende todo su libro en exclusiva en una plataforma. Su riesgo es alto en acceso y visibilidad, pero el impacto económico es pequeño porque sus ingresos principales no vienen del libro. Decide mantener la exclusividad hasta que venza el plazo, guardar los archivos y revisar entonces.
 
 ## Práctica
 
-### Taller: tu reseña de quinientas palabras
+### Taller: análisis de dependencia
 
-**Materiales.** Una obra que hayas leído completa en las últimas semanas, o que puedas releer; el ejemplar a mano; un contador de palabras.
+**Materiales.** Ventas por canal de doce meses, propias o inventadas, y las condiciones actuales de cada plataforma.
 
-**Tiempo.** Tres horas, sin contar la lectura.
+**Tiempo.** 130 minutos.
 
-1. **Notas (30 min).** Ordena aciertos y debilidades con página.
-2. **Idea central (10 min).** Una frase.
-3. **Público y medio (10 min).** Escribe para quién y dónde se publicaría.
-4. **Plan (10 min).** Palabras por parte.
-5. **Borrador (60 min).**
-6. **Poda (30 min).** Llega a 450-550 palabras.
-7. **Verificación (20 min).** Ficha, nombres y citas contra el ejemplar.
-8. **Lectura ajena (10 min).** Pregunta: ¿de qué trata?, ¿qué opina quien escribe?, ¿sabes algo que habrías preferido no saber?
+1. **Ingreso por canal (20 min).** Neto y porcentaje.
+2. **Concentración (10 min).** Principal y suma de cuadrados.
+3. **Reglas (30 min).** Lee condiciones oficiales; anota fecha.
+4. **Riesgos (25 min).** Los cuatro tipos y la matriz.
+5. **Escenarios (20 min).** Caída, comisión y cierre.
+6. **Alternativas (15 min).** Costo, plazo y responsable.
+7. **Revisión (10 min).** Fecha.
 
-**Entregables.** `resena.md` y `notas-lectura.md`.
+**Entregables.** `plataformas.md` y la tabla.
 
-### La prueba de las tres preguntas
-
-Si tu lector contesta mal la segunda, falta juicio; si contesta que sí a la tercera, sobra resumen.
-
-### Cuánto tarda una reseña
-
-No tomes los tiempos del taller como medida profesional. Una primera reseña suele pedir mucho más: releer pasajes, buscar la idea central, cortar lo que costó escribir. La poda es la parte que más enseña. Cada frase que quitas te obliga a decidir si aportaba información, razón o solo compañía, y esa decisión, repetida, es la que con el tiempo permite escribir corto desde el principio.
+**Prueba de contingencia.** Simula que mañana no puedes entrar en tu canal principal. Con solo tus archivos guardados, intenta preparar la publicación de un título en otro y anota cada cosa que te faltó. Ese listado es la parte más útil del taller y suele revelar huecos que la matriz de riesgos no muestra.
 
 ## Ejercicios
 
-### 1. Ficha
+Van de calcular a preparar una respuesta. En cada uno, indica qué parte es cálculo, qué parte observación y qué parte juicio.
 
-Redacta la ficha completa de tres libros distintos, uno traducido.
+### 1. Concentración
 
-**Criterio de aceptación:** cada dato coincide con la página de créditos. **Pista:** distingue año de la edición del año de la primera publicación.
+Canales 50, 30 y 20. Calcula la suma de cuadrados.
 
-### 2. Resumen de sesenta palabras
+**Criterio de aceptación:** resultado correcto. **Solución comentada:** 0,25 más 0,09 más 0,04, 0,38.
 
-Resume una novela sin revelar nada posterior al primer quinto.
+### 2. Escenario
 
-**Criterio:** quien no la leyó entiende el conflicto. **Solución comentada:** basta con personaje, situación y lo que la altera.
+El canal principal, 60 % del ingreso, cae 25 %. ¿Cuánto baja el total?
 
-### 3. Cinco entradas
+**Criterio:** puntos porcentuales. **Solución comentada:** 15, hasta 85.
 
-Escribe cinco primeras frases para la misma reseña.
+### 3. Etiquetas
 
-**Criterio:** ninguna serviría para otro libro. **Pista:** empieza por un objeto, una acción, un rasgo formal, una cita y el juicio.
+Clasifica: «la tienda subió la comisión según su aviso», «vendimos menos», «odia los libros cortos».
 
-### 4. De adjetivo a ejemplo
+**Criterio:** una etiqueta cada uno. **Solución comentada:** documentado, observado, inferido sin fundamento.
 
-Sustituye «prosa cuidada», «personajes entrañables» y «ritmo ágil» por observaciones con ejemplo.
+### 4. Reseñas
 
-**Criterio:** cada una es comprobable. **Pista:** di qué hace la prosa.
+Cinco reseñas de 4 y una nueva de 1. ¿Media?
 
-### 5. Reseña de un libro que no te gustó
+**Criterio:** cálculo. **Solución comentada:** 21 entre 6, 3,5.
 
-Escribe 200 palabras justas.
+### 5. Plan
 
-**Criterio:** dices qué intenta, qué no logra con un ejemplo y quién podría apreciarlo. **Solución comentada:** la última parte es la prueba de que no has confundido tu gusto con el valor.
+Diseña una respuesta a la suspensión de una cuenta.
 
-### 6. Dos formatos
-
-Convierte tu reseña en un comentario de ochenta palabras.
-
-**Criterio:** conserva juicio, criterio y destinatario. **Pista:** sacrifica resumen antes que razones.
-
-### 7. Editar la reseña de otro
-
-Intercambia tu borrador con alguien y devuelve tres observaciones concretas.
-
-**Criterio de aceptación:** cada una señala una frase y explica su efecto en un lector, sin imponer tu juicio sobre el libro. **Pista:** busca una promesa incumplida, un adjetivo sin prueba y un dato que falte. **Solución comentada:** la buena edición de una reseña respeta que la otra persona opine distinto y exige que lo demuestre.
+**Criterio:** pasos, archivos y plazo. **Pista:** qué puedes hacer el primer día sin la plataforma.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Tres cuartos de argumento | Contar es más fácil que juzgar | Fija un máximo para el resumen |
-| Desenlace revelado | Se olvida al lector | Haz la tercera pregunta a alguien |
-| Elogios intercambiables | Falta de ejemplos | Un adjetivo, una prueba |
-| Se reseña el libro que se habría querido | No se preguntó qué intenta | Separa propósito y logro |
-| Cita inexacta | De memoria | Copia y coteja |
-| Ataque o halago a la persona | Se pierde el objeto | El sujeto de las frases es la obra |
-| Vínculo callado | Parece irrelevante a quien lo tiene | Decláralo o no escribas |
-| Cierre con fórmula | Cansancio | Di para quién y por qué |
+| «El algoritmo me castiga» | Inferencia presentada como hecho | Etiquetar y buscar fuente |
+| Todo en una tienda | Comodidad | Medir y diversificar |
+| Comprar reseñas | Prisa | Pedir opiniones libres |
+| Citar un ranking sin categoría | Entusiasmo | Fecha y categoría |
+| No guardar archivos | Confianza | Copia propia |
+| Reglas de memoria | No se revisan | Fecha de consulta |
 
-El error que más cuesta ver en uno mismo es el cuarto. Si tu reseña dice varias veces «habría sido mejor que», estás proponiendo otro libro. Una vez puede iluminar una carencia; como método, sustituye la obra por tu plan.
+El error más caro es descubrir la dependencia el día que algo falla. El más común es explicar cualquier cambio con el algoritmo y dejar de mirar lo que sí se puede mejorar.
 
 ## Autoevaluación
 
-**1. ¿En qué se distingue una reseña de una sinopsis comercial?**
+**1. ¿Qué diferencia hay entre observado e inferido?**
 
 <details><summary>Respuesta</summary>
 
-La sinopsis busca vender y no objeta; la reseña informa y valora con razones para el lector, y puede señalar limitaciones.
+Lo observado está en tus datos; lo inferido es una causa que propones y no puedes comprobar.
 
 </details>
 
-**2. ¿Qué pregunta conviene hacer antes de juzgar el logro?**
+**2. ¿Qué mide la suma de cuadrados de las proporciones?**
 
 <details><summary>Respuesta</summary>
 
-Qué intenta hacer el libro. Sin ello se puede reprochar que no sea otra cosa.
+La concentración entre canales; más cerca de 1, más concentrado.
 
 </details>
 
-**3. ¿Destripa decir que el final es sorprendente?**
+**3. ¿Cuáles son los cuatro riesgos de dependencia?**
 
 <details><summary>Respuesta</summary>
 
-En parte sí: avisa de un giro y cambia la manera de leer.
+Visibilidad, condiciones, acceso y datos.
 
 </details>
 
-**4. ¿Qué tres elementos tiene una valoración útil?**
+**4. ¿Por qué no comprar reseñas?**
 
 <details><summary>Respuesta</summary>
 
-Criterio, prueba y destinatario.
+Engaña a lectores, suele incumplir las reglas y puede ser ilegal.
 
 </details>
 
-**5. ¿Cómo citas si omites palabras?**
+**5. ¿Es un número uno en una categoría prueba de éxito?**
 
 <details><summary>Respuesta</summary>
 
-Marcando la omisión, por ejemplo con puntos suspensivos entre corchetes, sin alterar el sentido.
+No sin conocer categoría, fecha y ventas.
 
 </details>
 
-**6. ¿Qué vínculos conviene declarar?**
+**6. ¿Qué conservarías fuera de la plataforma?**
 
 <details><summary>Respuesta</summary>
 
-Relaciones con autor o editorial, intereses económicos y, según medio y ley, ejemplares regalados o patrocinio.
+Archivos fuente, portadas, metadatos, contratos, ISBN, historial y contactos consentidos.
 
 </details>
 
-**7. ¿Es obligatorio incluir un defecto?**
+**7. ¿Cuándo una caída de ventas no es culpa de la tienda?**
 
 <details><summary>Respuesta</summary>
 
-No. Lo obligatorio es no callar lo que cambiaría la decisión del lector ni inventar equilibrios.
-
-</details>
-
-**8. ¿Qué haces si publicaste un dato erróneo?**
-
-<details><summary>Respuesta</summary>
-
-Corregirlo de forma visible cuanto antes.
+Cuando se explica por promociones anteriores, estacionalidad o cambios propios; hay que descartarlos.
 
 </details>
 
@@ -390,100 +439,77 @@ Corregirlo de forma visible cuanto antes.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Reseña | review | Texto breve que informa y valora una obra con razones. |
-| Ficha bibliográfica | bibliographic details | Datos que identifican una obra y su edición. |
-| Sinopsis | synopsis, blurb | Resumen, a menudo con fin comercial. |
-| Destripe | spoiler | Revelación de información que la lectura debía descubrir. |
-| Entrada | lead | Primer párrafo que sitúa y atrae. |
-| Ejemplar de prensa | review copy | Ejemplar entregado para su reseña. |
-| Pruebas | proofs | Versión previa que puede cambiar. |
-| Embargo | embargo | Fecha antes de la cual no debe publicarse. |
-| Conflicto de interés | conflict of interest | Vínculo que puede afectar al juicio. |
+| Plataforma | platform | Intermediario que conecta oferta y demanda con reglas. |
+| Algoritmo | algorithm | Pasos automáticos para ordenar o seleccionar. |
+| Visibilidad | visibility | Probabilidad de que se muestre algo. |
+| Ranking | ranking | Posición en una lista según un criterio. |
+| Exclusividad | exclusivity | Compromiso de no ofrecer en otros canales. |
+| Concentración | concentration | Peso de pocos canales en el total. |
+| Agregador | aggregator | Servicio que distribuye a varias tiendas. |
+| Contingencia | contingency | Plan para si algo ocurre. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `resena.md`: una reseña de unas quinientas palabras con datos, análisis, citas breves y valoración argumentada.
+**Artefacto:** análisis de dependencia de plataformas de un catálogo con riesgos, alternativas y fecha de consulta.
 
 Lista de verificación:
 
-- Ficha completa y cotejada.
-- Entrada específica del libro.
-- Resumen sin desenlace.
-- Dos rasgos analizados con ejemplo.
-- Citas exactas y breves.
-- Valoración con criterio y destinatario.
-- Vínculos declarados.
-- Entre 450 y 550 palabras.
+- Ingreso por canal y concentración.
+- Reglas citadas con fecha.
+- Afirmaciones etiquetadas.
+- Cuatro riesgos evaluados.
+- Escenarios calculados.
+- Alternativas con costo y plazo.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Información | Errores o destripes | Correcta y contenida | Sitúa la obra con una comparación pertinente |
-| Análisis | Adjetivos | Ejemplos con efecto | Relaciona procedimientos con el juicio |
-| Valoración | Gusto | Argumentada | Matizada y clara para distintos lectores |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Opinión sobre el algoritmo sin datos |
+| Suficiente | Concentración, riesgos y alternativas |
+| Sólido | Además, escenarios, etiquetas, fechas y plan de contingencia |
 
 ## Límites
 
-La clase se centra en la reseña de narrativa; poesía, ensayo, libro infantil o técnico piden atender a otras cosas, como la ilustración, la utilidad o la exactitud. No trata la economía del periodismo cultural ni la gestión de canales propios.
+No puedes conocer los algoritmos privados. Tus datos solo muestran tu parte del mercado. Las reglas y porcentajes cambian; verifica su vigencia. La normativa sobre plataformas difiere entre países y no es asesoría legal.
 
-Las convenciones varían entre medios y países: extensión, primera persona, puntuación con estrellas, dureza admisible.
+No recopiles datos de usuarios de una plataforma sin permiso ni infrinjas sus condiciones para estudiarla. Si usas inteligencia artificial, no le entregues credenciales ni datos privados y declara el uso. Presenta la matriz con texto además de color.
 
-Un asistente de inteligencia artificial puede escribir una reseña convincente de un libro que no ha leído, con escenas y citas inventadas. No publiques como tuya una lectura que no hiciste; comprueba cada dato y declara el uso según las reglas del medio. No subas libros protegidos a servicios que no tengas derecho a usar para ello.
+### ¿Debo salir de la plataforma más grande?
 
-Sobre accesibilidad, si tu reseña incluye la imagen de la cubierta, descríbela en el texto alternativo. Si el libro tiene formatos accesibles o contenidos que algunos lectores querrán anticipar, mencionarlo puede ser útil.
+No necesariamente. Mide cuánto aporta y cuánto arriesgas, y construye alternativas antes de decidir.
 
-### ¿Puedo reseñar un libro autopublicado de alguien que me lo pide?
+### ¿Qué hago si no puedo descargar los informes?
 
-Sí, con las mismas reglas y con claridad previa: qué harás si no te convence y que no garantizas un juicio favorable. Si no puedes ser honesto, declina.
+Anota las cifras que la pantalla muestre, con la fecha, y declara la limitación. Pide al soporte una exportación. Un canal que no te deja conservar tu propia historia también es un riesgo que se registra.
 
-### ¿Debo leer otras reseñas antes de escribir?
+### ¿Es mejor tener muchos canales pequeños?
 
-Mejor después del borrador. Antes, es fácil heredar juicios. Después, sirven para comprobar datos y detectar lo que no viste, citando si tomas una idea.
+No siempre. Muchos canales cuestan atención; importa más que ninguno concentre tanto que su fallo te deje sin ingresos, y que puedas atenderlos bien.
 
-### ¿Qué hago si el libro es muy malo?
+### ¿Puedo saber qué hace que el algoritmo me recomiende?
 
-Comprueba que lo has leído en sus propios términos. Decide con quien edita si aporta algo publicarla; a veces sí, cuando el libro va a circular mucho o contiene errores que conviene advertir. Si la publicas, di exactamente qué falla, con ejemplos, sin burla y sin suposiciones sobre la persona. Un debut modesto que casi nadie verá rara vez necesita un escarmiento.
-
-### ¿Puedo reutilizar la reseña en otro sitio?
-
-Depende de lo que hayas acordado con el primer medio sobre los derechos de tu texto. Léelo antes. Si no hay nada escrito, pregunta; las reglas por defecto varían según la ley aplicable.
-
-### ¿Puedo reseñar un libro que no terminé?
-
-No como reseña del libro. Si abandonarlo dice algo útil, puedes contarlo en un espacio de opinión donde quede claro hasta dónde llegaste y por qué lo dejaste, sin juzgar lo que no leíste. En un medio que promete reseñas, lo correcto es avisar a quien te la encargó y decidir juntos.
-
-### ¿Qué hago si el autor me escribe molesto?
-
-Lee con calma y separa dos cosas: errores de hecho, que se corrigen, y desacuerdo con el juicio, que se respeta sin obligarte a cambiarlo. Responde con brevedad y cortesía, o remite a quien edita. No lleves la discusión a las redes. Si el mensaje contiene amenazas o acoso, no contestes y avisa al medio.
-
-### ¿Sirve de algo una reseña de un libro antiguo?
-
-Sí, si el medio la admite y tienes una razón para volver a él: una reedición, una nueva traducción, una adaptación o simplemente que merece lectores. Di cuál es la razón y qué edición reseñas. Las reglas sobre destripes se relajan menos de lo que parece: que un libro tenga muchos años no significa que tu lector lo conozca. Trátalo como si pudiera estar a punto de leerlo por primera vez, porque para eso escribes.
-
-Si mencionas cómo se leyó en su momento, documéntalo, como aprendiste al reconstruir una recepción. La fama heredada de una obra no sustituye a tu lectura.
-
-Indica además dónde puede conseguirse, si lo sabes y sigue siendo cierto: un libro descatalogado que solo está en bibliotecas es un dato útil para quien quiera leerlo.
+Solo en parte. Lee la documentación, prueba cambios en tus fichas de a uno y concluye con límites.
 
 ## Fuentes
 
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, *Cómo convertirse en un hábil investigador* (*The Craft of Research*). Qué respalda: la relación entre afirmación, razones y evidencia en un texto argumentativo (sugerida, no consultada en esta versión).
-- George Orwell, «Confessions of a Book Reviewer», 1946. Qué respalda: la reflexión sobre las condiciones y rutinas del oficio de reseñar (sugerida, no consultada en esta versión).
-- Virginia Woolf, «Reviewing», 1939. Qué respalda: la discusión sobre la función de la reseña y su relación con la crítica (sugerida, no consultada en esta versión).
-- Gail Pool, *Faint Praise: The Plight of Book Reviewing in America*, 2007. Qué respalda: los problemas de selección, ética y calidad en el reseñismo (sugerida, no consultada en esta versión).
-- Federación de Asociaciones de Periodistas de España, Código Deontológico. Qué respalda: principios de veracidad y rectificación en el periodismo (sugerida, no consultada en esta versión).
+- Amazon KDP, ayuda sobre KDP Reports: informes disponibles, plazos de actualización y diferencias entre estimaciones y pagos (oficial, consultada el 2026-12-26).
+- Google Play Books Partner Center, ayuda sobre informes: visitas al libro, clics de compra y fechas de ganancias (oficial, consultada el 2026-12-26).
+- Condiciones de uso y contenido de cada plataforma en que publiques, con fecha (sugerida, no consultada en esta versión).
+- Reglamento (UE) 2019/1150 sobre equidad y transparencia para las empresas usuarias de servicios de intermediación en línea, como ejemplo de regulación (sugerida, no consultada en esta versión).
+- John B. Thompson, Book Wars: la revolución digital en la edición y el peso de las plataformas (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase pone en práctica Qué es la crítica literaria y Retórica, argumentación y falacias, y se cruza con Periodismo, donde encontrarás más sobre verificación y normas de publicación.
+Se une a Metadatos, identificadores y descubribilidad, a Autopublicación y plataformas y a IA aplicada al ecosistema editorial.
 
-El siguiente paso es Escribir un ensayo crítico. En la reseña te contuviste: no contar el final, no desarrollar más de dos rasgos, orientar a quien no ha leído. En el ensayo tendrás espacio, podrás hablar del desenlace y tendrás que sostener una sola tesis de principio a fin.
+La siguiente clase, Ética y privacidad de datos, se ocupa de los datos de las personas: qué puedes recoger, para qué y por cuánto tiempo.
 
 ---
 
 <div align="center">
 
-**[← Clase 43.15](../../43/15/README.md) · [📘 Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.17 →](../../43/17/README.md)**
+**[← Clase 43.15](../../43/15/README.md) · [📘 Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 43.17 →](../../43/17/README.md)**
 
-[⏮ Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [Bloque 44 ⏭](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md)
+[⏮ Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [Bloque 44 ⏭](../../../partes/44-critica-y-teoria-literaria.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,438 +1,331 @@
 <div align="center">
 
-# 📗 Clase 45.02 — Formato de guion cinematográfico
+# 📗 Clase 45.02 — Del libro al cine: lenguaje audiovisual y núcleo dramático
 
-**Bloque 45 · Guion, dramaturgia y escritura audiovisual · clase 2 de 24**
+**Bloque 45 · Adaptación, transmedia y narrativa multiformato · clase 2 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 45.01](../../45/01/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.03 →](../../45/03/README.md)**
+**[← Clase 45.01](../../45/01/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.03 →](../../45/03/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
 
 ## Antes de empezar
 
-Traes de la clase Lenguaje audiovisual para escritores la regla de escribir solo lo que se ve y se oye, y un archivo, `pensamientos-filmables.md`, con diez traducciones. Ahora aprenderás a poner ese material en la forma que un equipo espera encontrar.
+De la clase anterior traes la diferencia entre efecto y procedimiento, y la idea de que ser fiel exige decir a qué. Hoy aplicas todo eso al paso más visitado de todos: convertir un libro en película. No necesitas saber escribir guiones. Sí conviene que hayas visto una película basada en un libro que conozcas.
 
-El caso conductor es este. Teo Salvatierra, personaje inventado, ha escrito su primer guion en un procesador de textos, con los diálogos entre comillas, las acciones en cursiva y los lugares en negrita donde le pareció bonito. Envía las primeras páginas a una productora pequeña. Le responden con una frase cortés: «No podemos presupuestarlo así; ¿puedes mandarlo en formato de guion?». La historia no se leyó. El problema no era de talento sino de herramienta compartida.
+El caso conductor sigue siendo *El cuaderno de las mareas*, la novela inventada en la que Nora Vidal vuelve a Puerto Cal para vender la casa de su madre y descubre en sus anotaciones que el naufragio donde murió Dani, hermano de su amigo Bruno, pudo no ser un accidente del que nadie tuvo culpa. El barco era de Teo, su tío. La novela tiene ciento veinte páginas, una docena de personajes, varias líneas secundarias (la venta de la casa, el regreso de una antigua pareja de Nora, la enfermedad de Amparo, el cierre de la lonja) y largos tramos de pensamiento. Una película corriente no puede llevar todo eso.
 
-Necesitarás un programa que produzca formato de guion (los hay de pago y gratuitos) o un editor de texto plano donde escribir en la sintaxis Fountain, que varios programas convierten en página formateada. También conviene tener a la vista dos o tres guiones publicados legalmente para observar cómo resuelven casos concretos.
-
-Vas a producir las primeras diez páginas de un guion con formato correcto, más una nota de una página donde expliques tres decisiones de formato que tomaste y qué gana quien las lee.
+Vas a producir un documento de una página, `nucleo-y-sacrificios.md`, en el que fijas el núcleo dramático de una obra, enumeras lo que conservas y lo que sacrificas, y explicas el efecto que perderás con cada corte importante. Es la primera pieza de trabajo real de un proyecto de adaptación, la que se discute antes de escribir una sola escena.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Escribir encabezados de escena que informen lugar y momento sin ambigüedad.
-2. Redactar acción en presente, con párrafos cortos y sin interioridad no filmable.
-3. Usar correctamente nombres de personaje, diálogo, acotaciones y las marcas de voz fuera de la escena.
-4. Distinguir un guion de lectura de uno de rodaje y explicar por qué cambian.
-5. Aplicar la estimación de una página por minuto como aproximación y reconocer cuándo falla.
-6. Escribir en un programa de guion o en Fountain y exportar un archivo legible.
-7. Revisar una página ajena y señalar defectos de formato que afecten a producción.
+1. Formular el núcleo dramático de una obra como conflicto, deseo, obstáculo y precio.
+2. Distinguir lo que sostiene ese núcleo de lo que solo lo rodea, usando la prueba de resta.
+3. Traducir pensamientos, descripciones y saltos de tiempo a imagen, sonido y montaje.
+4. Decidir sobre personajes y subtramas (suprimir, fundir, transformar o inventar) y justificarlo.
+5. Redactar un documento de una página que registre decisiones y pérdidas.
+6. Reconocer cuándo una obra no conviene al cine en su forma actual.
 
 ## Por qué importa
 
-El formato de guion parece una manía de burócratas. No lo es. Cada elemento de la página tiene una función para alguien concreto. El encabezado permite contar cuántas escenas son de noche y en qué lugares. El nombre del personaje centrado permite a un actor encontrar sus líneas. La acción separada permite a arte saber qué objetos hay. La tipografía de ancho fijo y los márgenes habituales permiten que la extensión de la página se relacione, aproximadamente, con la duración.
+Una película de duración habitual cuenta mucho menos material que una novela. No porque el cine sea pobre, sino porque su tiempo es continuo y lo gobierna la proyección: quien mira no puede detenerse ni volver atrás, y cada minuto compite por la atención. Quien adapta sin un criterio de corte acaba con uno de dos desastres. El primero es la película resumen, donde todo aparece y nada se vive: escenas breves que informan de sucesos, como un índice con actores. El segundo es el corte arbitrario, donde sobreviven las escenas vistosas y desaparece la que daba sentido a todas.
 
-Quien lee muchos guiones reconoce en segundos una página que no sigue las convenciones, y esa impresión tiñe todo lo demás. La página de recursos de las becas Nicholl de la Academia de Hollywood advierte que no existe un formato absolutamente estándar, pero que los guiones profesionales suelen seguir una guía común con variaciones menores, y recomienda Courier de 12 puntos; también señala que las erratas y los problemas de formato en las primeras páginas pueden dar mala impresión.
+El núcleo dramático es la herramienta que evita ambos. Te dice cuál es la historia que estás contando, y desde ahí cada corte deja de ser un duelo personal para convertirse en una respuesta a una pregunta: ¿esto alimenta el conflicto o no?
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Encabezado | Declara espacio y luz de cada escena | Permite desglosar y agrupar el rodaje |
-| Acción | Describe en presente lo registrable | Es el material de dirección, arte y sonido |
-| Personaje y diálogo | Aíslan lo que dice cada quien | Sirven al reparto, ensayo y sonido |
-| Acotación | Aclara intención o destinatario | Evita malentendidos sin dirigir al actor |
-| Extensión de página | Relaciona texto y minutos | Ayuda a estimar costo y duración |
-| Software o Fountain | Automatiza márgenes y estilos | Reduce errores y facilita revisiones |
+| Núcleo dramático | Conflicto sin el cual la historia deja de serlo | Es el criterio de todos los cortes |
+| Lenguaje audiovisual | Imagen, sonido y montaje producen sentido juntos | Permite decir sin explicar |
+| Acción visible | El espectador deduce a partir de conductas | Sustituye el acceso al pensamiento |
+| Economía de personajes | Una figura puede cumplir varias funciones | Reduce presentaciones y concentra conflicto |
+| Sacrificio declarado | Cada pérdida se escribe y se justifica | Permite revisar decisiones y negociarlas |
 
 ## La idea, paso a paso
 
-### Qué es un formato y a quién sirve
+### Qué es el núcleo dramático
 
-Un **formato de guion** es un conjunto de convenciones tipográficas y de orden para que distintas personas lean el mismo documento y extraigan lo que necesitan. Es parecido a un plano de arquitectura: el plano de una casa no intenta ser bonito como una pintura; intenta que el albañil, el electricista y el propietario entiendan sin preguntar.
+El núcleo dramático es el conflicto central sin el cual la historia dejaría de ser esa historia. Se distingue del tema y de la trama. El tema es de qué habla en general: la culpa, la lealtad, el duelo. La trama es la cadena concreta de sucesos. El núcleo está en medio: es la tensión específica que hace avanzar los sucesos y da cuerpo al tema.
 
-De esta función salen casi todas las reglas. Si una elección ayuda a quien tiene que hacer algo con la página, es buena. Si solo adorna o si obliga a adivinar, estorba. Cuando dudes sobre un caso raro, pregúntate quién necesita saberlo y cómo se lo dices con menos esfuerzo.
+Una forma práctica de formularlo tiene cuatro partes: **quién** quiere **qué**, **qué se lo impide** y **qué pierde** si falla o si triunfa. En la novela del caso: «Nora quiere vender la casa y marcharse sin mirar atrás, pero el cuaderno de su madre le muestra que su tío mintió sobre la muerte de Dani; si calla, se va libre pero cómplice; si habla, pierde a la única familia que le queda y la venta». Fíjate en que no menciona la enfermedad de Amparo, ni a la antigua pareja, ni la lonja. Esos elementos pueden ser valiosos, pero la historia existiría sin ellos.
 
-Hay un límite importante: las convenciones varían según país, género y tipo de producción. La guía anglosajona es la más difundida para largometraje de ficción. Televisión con público en vivo, documental o publicidad usan a menudo otras disposiciones, como dos columnas para imagen y sonido. Antes de enviar, mira las bases de la convocatoria o las preferencias de la productora.
+La frase incluye el precio en ambas direcciones. Es importante. Un conflicto en el que solo hay una opción razonable no es un dilema, es un trámite con suspense. Si hablar no le costara nada, Nora hablaría en la primera página y la historia acabaría.
 
-### La página: tipografía, márgenes y aire
+### La prueba de resta
 
-La convención más extendida es una fuente de ancho fijo tipo Courier a 12 puntos, con márgenes definidos y columnas distintas para acción, nombre de personaje, acotación y diálogo. No necesitas memorizar las medidas: el software las aplica. Lo importante es entender por qué existen.
+Para saber si has acertado, quita cada elemento y pregunta: ¿la elección de Nora sigue siendo difícil y sigue siendo la misma? Si quitas la enfermedad de Amparo, sí. Si quitas a Bruno, no: el precio del silencio se vuelve abstracto, porque nadie concreto sufre la mentira. Si quitas el cuaderno, Nora no sabe nada y no hay historia. Si quitas la venta, se debilita la prisa, que es lo que empuja el calendario.
 
-Una fuente de ancho fijo hace que cada carácter ocupe lo mismo y que, con márgenes constantes, la cantidad de texto por página sea comparable entre guiones. Sin eso, un autor podría apretar doscientas páginas en ciento veinte reduciendo el cuerpo de letra. Algunas convocatorias advierten que ese tipo de maniobra puede contarse en contra.
+La prueba de resta tiene un límite: tiende a favorecer lo que es útil para la trama y a despreciar lo que da mundo. La lonja cerrada no altera la elección, pero explica por qué Teo necesita que su barco siga siendo «el que salvaba al pueblo». Un elemento puede salir como línea y quedarse como textura: una puerta con candado, un cartel despintado.
 
-El aire, es decir, los espacios en blanco, también informa. Una página con bloques densos se lee como una película lenta y pide paciencia; una página con párrafos cortos se lee ágil. No conviene falsear el ritmo poniendo una palabra por línea para aparentar acción: el lector se da cuenta.
+**Contraejemplo.** Alguien define el núcleo como «el duelo de Nora por su madre». Es verdad que Nora está en duelo, pero el duelo no la obliga a decidir nada. Con ese núcleo, el guion acumularía escenas de recuerdo y el naufragio quedaría como un secreto más. El núcleo debe contener una presión.
 
-### El encabezado de escena
+### Buscar la elección que no puede evitarse
 
-El **encabezado** abre una escena y declara tres cosas: si ocurre en interior o exterior, en qué lugar y en qué momento. Se escribe en mayúsculas. La forma habitual es:
+En muchas historias hay un momento en que el protagonista ya no puede no hacer. Conviene localizarlo antes de ordenar nada, porque es la cima hacia la que todo debe subir. En la novela, Bruno, que no sabe nada, pide a Nora que le ayude a solicitar una placa en la lonja en memoria de Dani y le pide que escriba el texto porque «tú siempre sabías decir las cosas». Ahí callar pasa a ser un acto: Nora tendría que escribir ella misma la versión falsa. Es la escena que hay que proteger.
 
-> INT. COCINA DE MARTA – NOCHE
+Si una obra no tiene ningún momento así, puede que su fuerza esté en otra parte: en la acumulación, en la voz, en la observación. Eso no la descalifica como libro. Sí la convierte en un candidato más difícil para el largometraje de estructura clásica, y habrá que buscar otra forma o reconocer que la película tendrá que construir una presión que la novela no tenía.
 
-**INT.** significa interior; **EXT.**, exterior. Cuando una acción atraviesa ambos, se usa INT./EXT. (por ejemplo, el interior de un coche en movimiento). El lugar debe ser el nombre que usarás siempre: si alternas «COCINA», «COCINA DE MARTA» y «CASA – COCINA», producción puede creer que son tres sets. Elige un nombre y cúmplelo.
+![Cinco pasos para aislar el conflicto central de una novela antes de decidir qué pasa a la película](../../../assets/diagramas/clases/45-02-1.svg)
 
-El momento se reduce normalmente a DÍA o NOCHE, con matices como AMANECER o ATARDECER cuando la luz cambia el sentido de la escena. MÁS TARDE o CONTINUO indican relación temporal con la escena anterior. Usa la hora exacta solo si la historia depende de ella, y entonces dilo también con algo visible, como un reloj, porque el espectador no lee el encabezado.
+La figura ordena el procedimiento en cinco pasos. Lo que muestra es que la decisión de cortar viene después de la frase y de la elección, no antes: quien empieza recortando episodios está cortando a ciegas. La conclusión es que el documento de sacrificios se escribe al final de este recorrido y no como lista de preferencias. Deja de valer como secuencia rígida cuando la obra es coral o episódica; en ese caso el núcleo puede ser una pregunta compartida por varias historias y la prueba de resta se aplica a cada una respecto de esa pregunta.
 
-Este último punto se olvida con frecuencia: el encabezado informa al equipo, no al público. Si es importante que sea lunes por la mañana, hace falta una señal en pantalla.
+### El lenguaje audiovisual: qué puede decir la imagen
 
-**Consecuencias de decidir mal.** Un encabezado ambiguo provoca preguntas en preproducción y, en el peor caso, se rueda algo distinto. Un lugar que cambia de nombre infla el presupuesto aparente. Una escena sin encabezado que salta de la casa a la calle hace que nadie sepa dónde termina una unidad y empieza otra.
+El cine cuenta con imagen, sonido y montaje, es decir, con la combinación de planos y el orden en que se suceden. La idea central de esta parte es que el sentido no reside en cada elemento por separado sino en su relación.
 
-**Ejemplo y contraejemplo.** Ejemplo: «INT. LAVANDERÍA – SALA DE PLANCHA – DÍA». Contraejemplo: «En la lavandería, más tarde, quizá de día». El segundo suena a novela y no permite desglosar.
+**La imagen** muestra cuerpos, objetos, espacios y luz, y puede decidir qué mirar. Un plano cercano de unas manos que dudan sobre un cajón dice que algo importante está ahí. Un plano lejano que deja a Nora pequeña en el muelle dice aislamiento sin que nadie lo pronuncie.
 
-### La acción
+**El sonido** incluye el diálogo, los ruidos, la música y el silencio. Puede contradecir lo que se ve: la conversación ligera sobre la venta mientras se oye, muy bajo, el golpe de un motor en el puerto, que Nora asocia con la noche del naufragio.
 
-El bloque de **acción** (a veces llamado descripción) cuenta lo que se ve y se oye. Se escribe en presente y en tercera persona: «Marta cierra el cajón», no «Marta cerrará» ni «cerró». El presente responde a la experiencia del espectador, que asiste a las cosas mientras pasan.
+**El montaje** crea relaciones entre planos que ninguno tiene solo. Si vemos a Nora leer una fecha en el cuaderno y el siguiente plano muestra a Teo pintando el casco del barco, entendemos que ella los ha relacionado, aunque nadie lo diga. El montaje permite la elipsis, el salto de tiempo que se deja adivinar, y también la anticipación, mostrar al espectador algo que el personaje aún ignora.
 
-Los párrafos deben ser cortos, de una a cuatro líneas en la mayoría de los casos, agrupando lo que la cámara atendería junto. Empieza por lo que primero debe verse. La primera vez que aparece un personaje con texto, su nombre suele escribirse en mayúsculas dentro de la acción, con una mínima indicación de edad y de un rasgo observable: «NOA (9, mochila más grande que ella)».
+Lo que el cine hace con dificultad es afirmar generalidades y explicar estados complejos en abstracto. «Nora había pasado años intentando no parecerse a su madre» necesita convertirse en conducta: Nora que guarda las cosas exactamente como su madre, se da cuenta y las desordena a propósito.
 
-Algunos guionistas ponen en mayúsculas sonidos importantes o elementos que producción debe notar. Es una convención opcional y varía. Úsala con sobriedad: si todo está en mayúsculas, nada destaca.
+### Traducir el pensamiento en conducta
 
-**Qué no va en la acción.** Biografías del personaje, explicaciones de la causa de lo que pasa, juicios del autor y sensaciones que no se pueden filmar. Tampoco instrucciones sobre cómo rodar, salvo cuando la narración dependa de ello.
+El pensamiento es el gran problema de la adaptación de novelas íntimas. Hay cinco soluciones habituales, cada una con un precio.
 
-Una pregunta útil: ¿qué haría un asistente de dirección con esta línea? Si puede anotar un objeto, una persona o un sonido, la línea trabaja. Si solo puede encogerse de hombros, probablemente sobra.
+La **acción que revela**: el personaje hace algo que solo tiene sentido si piensa cierta cosa. Nora esconde el cuaderno cuando Teo entra, aunque Teo no sabría qué es. Es la más económica y la más respetuosa con la inteligencia del espectador; exige que la conducta sea legible.
 
-### El nombre del personaje y sus marcas
+El **interlocutor**: alguien con quien hablar. Puede ser un personaje existente o uno fundido de varios. Permite decir en voz alta lo que en la prosa era interior, pero obliga a que el diálogo tenga conflicto propio; si solo sirve para informar, se nota.
 
-Antes de cada intervención aparece el **nombre del personaje**, en mayúsculas y sangrado hacia el centro. Usa siempre la misma forma: si es MARTA, no la llames después SEÑORA IBARRA en otra línea de diálogo. Para producción serían dos personas.
+El **objeto**: algo que carga con el sentido. La taza azul de Ilse, el candado, el rotulador. Funciona cuando el objeto se planta pronto y vuelve cambiado.
 
-Junto al nombre pueden ir marcas entre paréntesis. Las más habituales:
+La **voz en off**: acceso directo. Puede ser muy buena cuando dice algo distinto de lo que se ve, ironía o engaño. Es floja cuando repite la imagen.
 
-- **(V.O.)**, voz en off: la voz se oye y quien habla no está diciendo eso en la escena (narración, voz al otro lado del teléfono según la convención del equipo).
-- **(O.S.)** u **(O.C.)**, fuera de campo: el personaje está en el lugar o cerca, pero no se le ve.
-- **(CONT'D)** o **(CONT.)**: continúa la intervención interrumpida por una acción o por un salto de página.
+La **forma**: cambios de sonido, de color o de ritmo que sitúan al espectador en una percepción. Un sonido del puerto que se apaga cuando Nora lee. Es poderosa y arriesgada: si se abusa, el público mira el truco.
 
-La diferencia entre V.O. y O.S. importa a sonido y montaje: en un caso hay que grabar la voz por separado y tratarla como narración o teléfono; en el otro, se oye desde el espacio de la escena.
+![Comparación entre cómo la novela y el cine hacen saber al público que un personaje oculta algo](../../../assets/diagramas/clases/45-02-2.svg)
 
-### El diálogo
+La comparación muestra las dos vías por las que el público sabe que alguien oculta algo. Lo que se ve es que en la pantalla el espectador trabaja por inferencia, y ese trabajo es parte del placer. La conclusión que sostiene es que sobra explicar lo que ya puede deducirse. No vale como prohibición de la voz: hay películas excelentes construidas sobre narradores; vale como advertencia contra usar la voz por comodidad.
 
-El **diálogo** va debajo del nombre, en una columna más estrecha. Se escribe sin comillas ni guiones. La columna estrecha permite ver de un vistazo cuánto habla alguien y reconocer un parlamento largo.
+### Personajes: suprimir, fundir, transformar, inventar
 
-Para lenguas, énfasis o interrupciones hay convenciones: los puntos suspensivos para una frase que se apaga y el doble guion o la raya para una frase cortada. La puntuación española sigue siendo la puntuación española: no copies del inglés signos que aquí confunden. Si un personaje habla en otra lengua y hay que subtitular, indícalo una vez de forma clara.
+Cada personaje consume tiempo de presentación y atención. Con doce en la novela y un núcleo sobre Nora, Teo y Bruno, hay que decidir qué hace cada uno en la película.
 
-Si un parlamento ocupa media página, pregúntate si es un monólogo que la escena sostiene. A veces lo es. Muchas veces es el autor que explica.
+**Suprimir** cuando su función no toca el núcleo. La antigua pareja puede desaparecer sin daño.
 
-### La acotación
+**Fundir** cuando dos personajes cumplen funciones parecidas. Amparo, que sabe lo que pasó, y la vieja vecina que recuerda a Ilse pueden ser una sola: alguien que guardó silencio durante veinte años. La fusión gana densidad, pero hay que cuidar que la nueva persona sea coherente: no puede saberlo todo y a la vez recordar mal.
 
-La **acotación** es una indicación breve entre paréntesis, debajo del nombre o dentro del diálogo, que aclara cómo o a quién se dice algo. Ejemplo:
+**Transformar** cuando la función es útil pero el personaje no. La agente inmobiliaria, que en la novela apenas aparece, puede convertirse en el reloj de la historia: cada visita trae un plazo.
 
-> JULIÁN
-> (a la niña)
-> Tú no viste nada.
+**Inventar** cuando la novela resolvía con narrador algo que necesita un cuerpo. Un comprador que hace preguntas sobre la casa obliga a Nora a contar historias de su madre y a tropezar con lo que calla.
 
-Es útil cuando sin ella se entendería mal: a quién se dirige, si hay ironía que la frase no revela, o si el personaje hace algo pequeño mientras habla. Es un abuso cuando dirige la actuación: «(triste)», «(con rabia contenida)», «(sonriendo melancólicamente)». El actor y el director toman esas decisiones y tu texto debería sostenerlas sin ayuda.
+La regla de prudencia es que cada invención debe poder justificarse por una función que antes cumplía la prosa. Si solo está porque es divertido, se notará que es un injerto. Y con personajes basados en personas reales, las transformaciones pueden tener consecuencias legales, que dependen de la ley aplicable.
 
-**Criterio.** Quita la acotación y relee. Si la línea sigue entendiéndose igual, sobra. Si cambia de sentido, quédate con ella.
+### Subtramas: la línea de apoyo y la textura
 
-![Secuencia de los elementos de una escena en el orden habitual: encabezado, acción, personaje, acotación, diálogo y transición](../../../assets/diagramas/clases/45-02-1.svg)
+Una subtrama ayuda cuando complica la elección central o la refleja. La venta de la casa complica: da plazo y dinero. La enfermedad de Amparo refleja: ella también decidió callar y ahora quiere hablar antes de morir. El cierre de la lonja es textura: explica el clima. La antigua pareja es un adorno respecto de este núcleo.
 
-La figura ordena las piezas de una escena tal como aparecen en la página. Lo que se ve es una secuencia que va de lo más general, el lugar y la luz, a lo más particular, la intención de una línea y el modo de pasar a la siguiente escena. Sostiene que cada elemento tiene su sitio y que mezclar dos en una misma línea confunde a quien busca uno solo. No vale como orden obligatorio dentro de la escena: la acción y el diálogo se alternan libremente, muchas escenas no tienen acotaciones y la mayoría no necesita transición.
+![Cuatro capas alrededor del núcleo dramático: conflicto central, línea de apoyo, texturas y adornos](../../../assets/diagramas/clases/45-02-3.svg)
 
-### Transiciones, títulos y otros elementos
+Las capas ordenan los elementos según su distancia al núcleo. Lo que se ve es un orden de sacrificio: se corta de fuera hacia dentro. La conclusión es que una subtrama querida pero periférica debe salir antes que un momento del conflicto, por mucho que sea la favorita del lector. El dibujo deja de valer cuando la obra original usa lo periférico como núcleo, por ejemplo en una historia donde el retrato del pueblo es la historia; entonces la lectura del núcleo estaba mal hecha y hay que rehacerla.
 
-Las **transiciones** (CORTE A:, FUNDIDO A NEGRO.) se escriben solo cuando el modo de pasar es relevante. El corte es la transición por defecto y no necesita decirse. FUNDIDO A NEGRO al final de un acto o de la película tiene sentido; repetirlo entre cada escena no.
+### El tiempo de la película y el orden
 
-Para montajes (una secuencia de imágenes breves) hay varias formas aceptadas: un encabezado MONTAJE seguido de una lista de imágenes, o varias escenas cortas. Elige la que mejor se lea y sé coherente. Para insertos (un mensaje de texto, una carta) se puede indicar INSERTO y describir lo que se lee, o integrarlo en la acción. Los flashbacks se suelen declarar en el encabezado o en una línea clara de inicio y final; lo importante es que nadie dude si estamos en el pasado.
+La novela alterna el presente de Nora y las anotaciones de Ilse. En cine, esa alternancia puede resolverse con fragmentos en voz de la madre, con escenas del pasado o con el objeto físico del cuaderno. Las escenas del pasado son caras y tienen un efecto específico: muestran lo que pasó, y entonces dejan de ser dudoso. Si el filme muestra la noche del naufragio, el espectador sabrá la verdad antes que Nora y la pregunta cambiará de «¿qué pasó?» a «¿qué hará?». No es peor; es otra película. Decide cuál quieres antes de rodar nada.
 
-Los títulos en pantalla y subtítulos forzosos se indican cuando hacen falta para entender: «TÍTULO: Tres años antes».
+El orden también decide la tensión. Puedes abrir con el hallazgo del cuaderno, en media acción, o con la llegada de Nora a una casa que quiere vaciar en una semana. La segunda opción da al hallazgo un terreno que alterar. La primera engancha antes pero obliga a explicar quién es Nora mientras ella ya está en crisis.
 
-### Escenas maestras
+### Cuándo decir que no conviene
 
-El guion de ficción para lectura suele organizarse en **escenas maestras**: se describe la acción y el diálogo de la escena completa, sin dividirla plano por plano. La descomposición en planos (guion técnico, lista de planos, storyboard) es trabajo posterior de dirección. Escribir escenas maestras no impide que la página sugiera la atención que quieres, como viste en la clase anterior.
+A veces la honestidad consiste en admitir que una obra no tiene forma de película tal como está. Señales: el valor está en la voz y no en los sucesos; no hay elección que se pueda hacer visible; el elenco no se puede reducir sin borrar la obra; la obra es un sistema de ideas sin conflicto. En esos casos cabe otro medio, como una serie, el teatro o el podcast, o una película muy personal que asuma la voz en off como forma. Decirlo pronto ahorra trabajo y daño a la relación con la autora.
 
-### Lectura frente a rodaje
+### Fidelidad a la promesa de género
 
-Un guion que se envía a lectores, becas o productoras suele llamarse de **lectura** o de presentación. Un guion que se usa para producir es de **rodaje** y suma marcas: escenas numeradas, páginas bloqueadas, revisiones señaladas con asteriscos o páginas de colores, y a veces indicaciones técnicas pactadas.
+Adaptar al cine también reabre el pacto de género. Si *El cuaderno de las mareas* se vende como drama familiar contenido y la película se anuncia como thriller marino, el público esperará persecuciones, pistas y un culpable atrapado. Cada una de esas expectativas tira del núcleo: el thriller necesita una amenaza creciente y un desenlace que resuelva el enigma, y la novela resuelve el enigma hacia la mitad para quedarse con la decisión. Nada impide cambiar el género, pero hacerlo cambia la pregunta, y entonces la fidelidad que defendías en las capas profundas queda comprometida.
 
-El motivo es práctico. Una vez que producción ha desglosado el guion y planificado el rodaje, no se puede renumerar sin romper los planes. Por eso se bloquea la numeración: si se añade una escena entre la 12 y la 13, se llama 12A. La página de recursos de las becas Nicholl describe los guiones de presentación como habitualmente sin números de escena, con pocas indicaciones de cámara y en escenas maestras.
+Por eso conviene escribir, junto al núcleo, la promesa que la película hará al espectador en su primer cuarto de hora. ¿Promete un misterio, un duelo, un enfrentamiento familiar? Si la primera secuencia muestra el naufragio con música de tensión, has prometido un thriller. Si muestra a Nora contando cajas, has prometido un drama de lo que se calla. La promesa se cumple o se traiciona en el clímax, y el espectador nota la estafa aunque no sepa nombrarla.
 
-![Comparación entre el guion que se escribe para ser leído y evaluado y el que producción usa para rodar, con sus marcas propias](../../../assets/diagramas/clases/45-02-2.svg)
+### Los primeros minutos y la presentación del conflicto
 
-La comparación muestra dos documentos con la misma historia y distinto uso. Lo que ves es que las marcas de producción resuelven problemas de coordinación que un lector de desarrollo no tiene. Sostiene una conclusión: no añadas al guion de lectura los recursos del de rodaje, porque estorban. Deja de valer en proyectos donde quien escribe también dirige y produce, que a menudo mezclan ambas capas desde el principio por comodidad.
+El cine no tiene las páginas de calentamiento que un lector concede a un autor. La presentación debe hacer, en pocas escenas, cuatro cosas: decir quién es Nora por lo que hace, mostrar lo que quiere (irse pronto), enseñar lo que ha venido a evitar (la madre) y dejar ver a la persona que pagará su silencio (Bruno). Fíjate en que ninguna de las cuatro requiere explicar la historia del pueblo. Se puede entrar en la lonja cerrada porque Nora la cruza para llegar a la casa, y ahí ver a Bruno cargando cajas de otro; no hace falta que nadie diga que la lonja cerró.
 
-### El desglose: por qué producción lee así
+Un error frecuente es el exceso de antecedentes: dos personajes que se cuentan lo que ambos saben para informar al público. Cuando escribas una escena así, pregunta qué pierde si la borras. Casi siempre el dato puede aparecer más tarde, cuando alguien lo necesita para golpear o defenderse.
 
-Producción no lee el guion como una historia, sino como una lista de necesidades. A esto se llama **desglose**: por cada escena se anota qué personajes aparecen, cuántos figurantes, qué objetos, vestuario, maquillaje, vehículos, animales, efectos y cuánta página ocupa.
+### El final y lo que la imagen afirma
 
-Con esos datos se planifica el rodaje agrupando por localización, disponibilidad de actores y horas de luz. Casi nunca se rueda en el orden de la historia. Si tu guion nombra el mismo lugar de tres formas, o mete en una línea un caballo, un incendio y una multitud sin destacarlo, alguien lo descubrirá tarde.
+La novela puede terminar con Nora pensando, sin saber aún si enviará el texto de la placa. Una película también puede terminar abierta, pero su apertura se lee de otro modo: la imagen final tiene mucho peso y el público tiende a entenderla como la respuesta. Si cierras con Nora alejándose en el autobús, muchos leerán que huye. Si cierras con ella sentada frente a Bruno, sin hablar, leerán que va a hablar. Decide qué quieres que puedan deducir y qué quieres que discutan al salir, y comprueba con alguien ajeno al libro qué dedujo.
 
-La tradición anglosajona mide las escenas en octavos de página. No necesitas usar esa unidad al escribir; sí saber que la extensión de cada escena se cuenta.
+La ambigüedad que funciona es la que ofrece dos lecturas apoyadas en la película. La que no funciona es la falta de decisión de quien escribe, que el público percibe como un final sin terminar. La prueba es simple: ¿puedes argumentar ambas lecturas con escenas concretas? Si solo puedes argumentar una, la ambigüedad es decorado.
 
-![Cuatro pasos por los que producción usa el formato: separar escenas, desglosar elementos, agrupar por localización y estimar tiempo](../../../assets/diagramas/clases/45-02-3.svg)
+### Cómo se negocia una pérdida
 
-La figura recorre el camino desde tus encabezados hasta una estimación de rodaje. Cada paso depende del anterior: sin escenas separadas no hay desglose, y sin desglose no hay agrupación. Sostiene que un error de formato en la primera fase se multiplica después. No vale como plan de producción real, que incorpora presupuesto, permisos, clima y muchas otras restricciones que este esquema omite.
+Quien adapta rara vez decide sola. La autora, el productor y la dirección tendrán favoritos. El documento de sacrificios sirve para discutirlos sin convertirlo todo en una cuestión de gusto: la antigua pareja sale porque no toca la elección; si alguien quiere conservarla, debe mostrar qué le añade al dilema. Esta carga de la prueba no es agresiva, es justa, y protege la película de la acumulación. También protege la relación: se puede conceder una escena favorita si, al probar, resulta que presiona de verdad.
 
-### Una página por minuto, con reservas
+### El punto de vista cuando ya no hay narrador
 
-Se repite que una página formateada equivale aproximadamente a un minuto en pantalla. Es una **regla práctica**, no una ley. Funciona razonablemente como promedio en guiones con mezcla de acción y diálogo. Falla en los extremos: una línea como «Los dos ejércitos chocan» puede costar cinco minutos; dos páginas de diálogo rapidísimo pueden durar mucho menos de dos minutos; una escena de silencios puede alargarse.
+La novela está atada a Nora: solo sabemos lo que ella sabe. El cine puede abandonar al personaje en cualquier momento y seguir a otro, y esa libertad es una decisión con consecuencias. Si la cámara acompaña a Teo cuando está solo y lo vemos quemar un papel, el espectador sospecha antes que Nora. La tensión aumenta, pero Teo deja de ser el tío querido cuya culpa ella se resiste a creer: pasa a ser un sospechoso. Lo que en el libro era un descubrimiento doloroso se convierte en una espera de confirmación.
 
-Úsala para detectar desproporciones, no para afirmar duraciones. Si tu cortometraje de diez minutos ocupa veinticinco páginas, algo hay que revisar. Si ocupa nueve, todavía no sabes cuánto dura: léelo en voz alta, actuando las pausas, con un cronómetro.
+Puedes elegir entre tres posiciones. Seguir solo a Nora, con la ventaja de que el público duda con ella y la desventaja de que todo lo que ella no presencia queda fuera. Seguir a Nora y permitir unas pocas escenas ajenas con una función precisa, por ejemplo, Bruno solo mirando una foto para que sepamos lo que arriesga. O repartir el punto de vista entre tres personajes, lo que convierte la historia en coral y obliga a que cada uno tenga su propio dilema. Escribe cuál es tu regla antes de la escaleta y no la rompas sin motivo, porque el espectador aprende la regla y se desorienta cuando cambia sin aviso.
 
-En cuanto a la extensión de un largometraje, la referencia habitual ronda las noventa a ciento veinte páginas; convocatorias concretas fijan sus propios límites y conviene leer sus bases vigentes.
+### El diálogo que no dice lo que dice
 
-### Escribir en Fountain
+En la prosa, un narrador puede añadir después de una réplica «mentía». En pantalla la réplica tiene que mostrar por sí misma que hay algo debajo. Se llama subtexto a esa distancia entre las palabras y la intención. Se construye con la situación: cuando el espectador sabe algo que hace que una frase inocente tenga filo, la frase trabaja sola. Si ya vimos el cuaderno, un «en el mar nadie tiene la culpa» dicho por Teo a la hora de cenar pesa el doble sin que nadie levante la voz.
 
-**Fountain** es una sintaxis de texto plano para guiones. Su ventaja es que puedes escribir en cualquier editor y convertir después a página formateada. Según su documentación oficial:
+De aquí se sigue una regla de escritura: coloca la información antes de la frase que la carga. Muchas líneas que parecen planas en un guion no lo son porque estén mal escritas, sino porque llegan antes de que el público tenga con qué oírlas. Al adaptar, revisa el orden de revelaciones de la novela: el libro puede permitirse explicar después; la película suele necesitar que la clave esté plantada antes del golpe.
 
-- Un encabezado se reconoce cuando la línea empieza por INT, EXT, EST, INT./EXT, INT/EXT o I/E; puedes forzar uno con un punto inicial.
-- Un párrafo que no encaja en otro elemento es acción; se puede forzar con un signo de exclamación.
-- Un nombre en mayúsculas, con una línea en blanco antes y ninguna después, se lee como personaje; con arroba inicial se fuerza.
-- Las acotaciones van entre paréntesis tras el personaje o dentro del diálogo.
-- Una línea en mayúsculas terminada en TO:, rodeada de líneas en blanco, es transición; el signo mayor que al inicio la fuerza.
-- Las notas van entre dobles corchetes y las secciones empiezan por almohadillas y no aparecen en la versión final.
+### Preguntas que aparecen siempre
 
-Observa que la detección automática del inglés (TO:) no reconoce por sí sola «CORTE A:». En español tendrás que forzar la transición con el marcador o configurar tu programa. Del mismo modo, los prefijos INT y EXT funcionan igual porque se usan así también en español. Comprueba siempre la vista de salida, no confíes solo en el texto plano.
+**¿Debe el protagonista de la película ser el del libro?** Lo habitual es que sí, pero si la novela tiene narrador testigo, la película puede desplazar el centro a quien actúa. Declaralo, porque cambia la experiencia.
 
-Este es un fragmento de ejemplo en texto plano, inventado:
+**¿Se puede conservar el final?** Sí, si la película ha construido las condiciones que lo hacen inevitable. Un final que dependía de un pensamiento necesitará una acción equivalente.
 
-```text
-INT. LAVANDERÍA - SALA DE PLANCHA - DÍA
-
-El vapor cubre los cristales. MARTA (42) dobla una sábana sola.
-
-ROSA (O.S.)
-¿Te cambiaron el turno?
-
-MARTA
-(sin mirar)
-Me lo cambié yo.
-```
-
-### Programas de guion: criterios para elegir
-
-No necesitas un programa caro para aprender. Lo que necesitas es que el archivo se exporte a PDF con la forma correcta y que puedas abrirlo dentro de un año. Criterios para elegir: que maneje bien las tildes y la eñe, que permita exportar a PDF y a texto, que no encierre tu trabajo en un formato que solo él lee, que ofrezca revisiones si vas a producir y que su costo sea asumible. Las funciones y precios cambian; verifícalos en la web oficial antes de decidir, sin dar por hecho nada de lo que recuerdes.
-
-Un procesador de textos con estilos propios también puede servir si se configura con cuidado, pero tendrás que cuidar saltos de página, nombres huérfanos al final de una página y diálogos cortados. Los programas de guion resuelven esas cosas automáticamente.
-
-### Saltos de página y lectura limpia
-
-Cuando un diálogo se parte entre dos páginas, se indica la continuidad para que nadie crea que es una intervención nueva. Evita que un encabezado quede solo al final de una página y que un nombre de personaje quede separado de su primera línea. La mayoría del software lo hace solo, pero revisa el PDF final página a página, porque los errores de exportación existen.
-
-Antes de enviar, comprueba: portada con título y datos de contacto según las bases (algunas convocatorias exigen anonimato y prohíben datos identificativos en cualquier página), numeración de página, ausencia de erratas en las primeras diez páginas y nombre de archivo claro.
-
-### La hoja de nombres y lugares
-
-Hay una herramienta pequeña que evita buena parte de los errores anteriores: una hoja donde anotas, antes de escribir, cómo se llama cada personaje y cada lugar. Junto a cada nombre pones la forma exacta que usarás en la página: MARTA y no «MARTA IBARRA», COCINA DE MARTA y no «COCINA». Si una misma persona aparece de niña y de adulta, decide si serán dos nombres distintos (MARTA NIÑA y MARTA), porque las interpretarán dos personas y producción necesita contarlas por separado.
-
-La hoja sirve también para los personajes sin nombre propio. Si hay un cartero que dice dos frases, llámalo CARTERO desde su primera aparición hasta la última. Si hay dos, numéralos. Una línea dicha por «UN HOMBRE» y otra por «VECINO» que resultan ser el mismo actor provocan una pregunta que tú podías haber resuelto en un segundo.
-
-Revisa la hoja al terminar cada sesión y busca en el archivo las variantes que se hayan colado. Es una comprobación de dos minutos que mejora la lectura más que muchas horas puliendo adjetivos, y deja preparado el desglose que alguien hará después.
-
-### Lo que cambia en series, documental y publicidad
-
-En televisión es frecuente dividir el guion en actos marcados con títulos (PILOTO, ACTO UNO, FIN DEL ACTO UNO) cuando la emisión o la plataforma lo pide. En animación puede haber indicaciones pensadas para el storyboard. En documental y publicidad se usa a menudo la disposición de dos columnas, con imagen a la izquierda y audio a la derecha. Cada una de estas variantes aparece en su propia clase. El principio es el mismo: el formato sirve a quien tiene que usar la página.
+**¿El núcleo lo decide el autor?** El autor puede dar su opinión y tener derechos contractuales. Quien adapta debe poder argumentar su lectura con escenas.
 
 ## Ejemplo guiado
 
-### Caso 1: la página de Teo
+El material es ficticio. Partimos de la novela y construimos el documento.
 
-El siguiente texto es ficticio y muestra el antes y el después.
+**Paso 1. Frase del núcleo.** «Nora quiere vender la casa y marcharse, pero el cuaderno de su madre revela que su tío Teo falseó la historia del naufragio en que murió Dani; si calla, se va libre y escribe ella misma la mentira en la placa; si habla, pierde a su familia y la venta».
 
-**Antes.**
+**Paso 2. Elección inevitable.** Bruno le pide el texto de la placa.
 
-> **En el bar**. *Teo entra, está nervioso porque hace un mes que no ve a Lola. Lola le mira.* «¿Qué haces aquí?», dice ella, muy fría. Él contesta: «He venido a devolverte esto» y saca una caja. Pasa un rato. *Después están afuera, ya de noche.*
+**Paso 3. Prueba de resta.** Quedan Nora, Teo, Bruno, Amparo (fundida con la vecina), la agente. Salen: antigua pareja, dos primos, el alcalde, la historia de la lonja como línea.
 
-**Diagnóstico.** No hay encabezado desglosable; la acción incluye una explicación no filmable; los diálogos con comillas no se distinguen; «muy fría» dirige la actuación; «pasa un rato» y el salto a la calle no abren una escena nueva.
+**Paso 4. Traducir pensamientos.** Muestra del original, inventada: «No era culpa de nadie. Lo repetí mientras quitaba los clavos del cuadro, tantas veces que se me fue el sentido de la palabra culpa».
 
-**Después.**
+Versión literal (descartada):
 
-> INT. BAR DE LOLA – TARDE
->
-> Sillas volcadas sobre las mesas. LOLA (35) cuenta monedas detrás de la barra.
->
-> La puerta se abre. TEO (37) entra con una caja de zapatos bajo el brazo. Se queda junto a la entrada.
->
-> LOLA
-> Está cerrado.
->
-> TEO
-> Ya. Vengo a devolver esto.
->
-> Deja la caja en la barra. Ella no la toca.
->
-> LOLA
-> Un mes.
->
-> TEO
-> Veintiséis días.
->
-> EXT. CALLE FRENTE AL BAR – NOCHE
->
-> La persiana metálica a medio bajar. Teo, sin la caja, enciende y apaga el mechero sin encender nada.
+> NORA (V.O.)
+> No era culpa de nadie. Lo repetí mientras quitaba los clavos...
 
-**Comentario.** El nerviosismo se volvió conducta (no avanza, el mechero). La frialdad de Lola se volvió una respuesta y un gesto (no toca la caja). El salto a la calle tiene encabezado propio. La corrección del número de días muestra, sin decirlo, que Teo los contó.
+Versión transformada:
 
-### Caso 2: un montaje y una llamada
+> INT. CASA DE ILSE — SALÓN — DÍA
+> Nora arranca los clavos de la pared con unas tenazas. Uno. Otro. El tercero se dobla. Insiste, cada vez con más fuerza, hasta que salta un trozo de yeso. Desde la calle, Teo: «¿Todo bien ahí dentro?». Ella se queda quieta, el cuadro contra el pecho. «Sí. Los clavos.» Vuelve a tirar.
 
-Segundo fragmento ficticio. Marta busca dinero en una semana.
+El gesto violento sobre los clavos y la respuesta demasiado corta hacen inferir lo que antes se decía. Se pierde la reflexión sobre la palabra «culpa»; para recuperarla, se planta la palabra antes: Teo dice en la cena «en el mar la culpa es del mar». Cuando Nora ataca el yeso, el espectador la tiene en la cabeza.
 
-> MONTAJE – MARTA JUNTA LO QUE PUEDE
->
-> – En su cocina, vacía un tarro de monedas sobre un paño.
->
-> – En la lavandería, pide un adelanto. El jefe niega con la cabeza sin soltar el teléfono.
->
-> – En una casa de empeño, se quita la cadena que lleva al cuello. Duda. La vuelve a abrochar.
->
-> FIN DEL MONTAJE
->
-> INT. COCINA DE MARTA – NOCHE
->
-> El móvil vibra: en la pantalla, BANCO.
->
-> VOZ DE OPERADORA (V.O.)
-> Le llamamos por una oportunidad de financiación.
->
-> Marta mira el tarro. Cuelga.
+**Paso 5. Sacrificios.**
 
-El montaje agrupa acciones breves con un mismo objetivo. La voz del banco es V.O. porque llega por el teléfono. Obsérvese que la casa de empeño no tiene encabezado propio: en un guion de rodaje producción probablemente querrá separarla en escenas, porque son tres lugares distintos. En una versión de lectura, la lista es legible; en una de rodaje, conviene numerar cada lugar.
+| Sale | Motivo | Se pierde | Compensación |
+| --- | --- | --- | --- |
+| Antigua pareja | No toca la elección | Otra cara de Nora que huye | La llamada de su jefa exigiendo la vuelta |
+| Historia de la lonja | Textura | Contexto económico | Carteles de cierre; Teo sin trabajo |
+| Monólogos largos | El cine no los sostiene | La ironía de Nora | Réplicas secas y gestos |
+| Dos primos | Duplican presión familiar | Coro del pueblo | Teo concentra la presión |
+
+El documento completo cabe en una página, con la frase del núcleo, la elección, la tabla y un párrafo final sobre el riesgo principal: que sin la voz interior Nora resulte fría.
+
+### Un segundo caso: comprimir el tiempo
+
+En la novela, Nora pasa tres semanas en Puerto Cal. Una película puede concentrarlas en una sola semana con una fecha límite visible. Muestra inventada del calendario original y del transformado:
+
+| Original | Versión para cine |
+| --- | --- |
+| Llegada, limpieza sin prisa | Llegada con la firma de la venta fijada para el viernes |
+| Hallazgo del cuaderno en la segunda semana | Hallazgo el martes, mientras embala |
+| Visitas a Amparo repartidas | Dos visitas, la segunda en el hospital |
+| Bruno pide la placa sin plazo | La placa se descubre el domingo, en la fiesta del puerto |
+
+Compara los efectos. La compresión da urgencia y junta en un fin de semana dos obligaciones que chocan: firmar y hablar en público. Pero pierde la lentitud que dejaba a Nora engañarse. Para compensarlo, en la primera escena de limpieza se deja durar el plano mientras cuenta platos, sin música: el público siente el peso del tiempo antes de que el reloj empiece a apretar. La decisión se anota en la página de sacrificios con su pérdida: la gradualidad de la toma de conciencia.
+
+Comprimir también exige revisar la causalidad. Si Nora tardaba diez días en atreverse a preguntar a Teo y ahora tarda dos, necesita un detonante más fuerte, como ver al propio Teo repintar el nombre del barco antes de la fiesta. Cada vez que acortes el tiempo, pregunta qué hizo posible el cambio y si sigue ocurriendo en menos páginas.
 
 ## Práctica
 
-### Taller: diez páginas con formato
+**Materiales.** Una novela corta o un relato largo (de dominio público o propio), rotuladores de dos colores o una hoja de cálculo, el archivo `nucleo-y-sacrificios.md`.
 
-**Materiales.** Tu archivo de traducciones filmables, un programa de guion o un editor para Fountain, un cronómetro y, si puedes, dos páginas de un guion publicado legalmente para observar.
+**Tiempo.** Dos horas, además de la relectura si la necesitas.
 
-**Tiempo.** Unas tres horas, repartibles en dos sesiones.
+1. (15 min) Lista todos los personajes y todas las líneas de trama.
+2. (15 min) Escribe tres versiones distintas de la frase del núcleo y elige la que sobrevive mejor a la prueba de resta.
+3. (20 min) Localiza la elección inevitable o declara que no la hay.
+4. (30 min) Marca cada escena como presiona, revela o descansa. Las de «descansa» son candidatas al corte.
+5. (30 min) Traduce tres pasajes interiores a conducta, cada uno con una técnica distinta.
+6. (10 min) Completa la tabla de sacrificios y escribe el riesgo principal.
 
-1. **Elegir (15 min).** Toma dos de tus traducciones y decide una historia breve que las una: un personaje, un problema, un lugar principal.
-2. **Escaleta mínima (20 min).** Lista de seis a diez escenas con encabezado y una frase de qué cambia.
-3. **Configurar (15 min).** Crea el documento, fija nombres de lugares y personajes. Haz una prueba de exportación a PDF antes de escribir diez páginas.
-4. **Redactar (90 min).** Escribe las diez páginas. No pulas el diálogo todavía; cuida formato y claridad.
-5. **Desglose de prueba (20 min).** Para tres escenas, anota personajes, objetos, sonidos y lugar. Si no puedes, el guion no informa.
-6. **Cronómetro (10 min).** Lee en voz alta dos páginas actuando pausas y compara con la regla de una página por minuto.
-7. **Revisión (20 min).** Corrige y escribe la nota de tres decisiones de formato.
-
-**Entregables.** `guion-diez-paginas.fountain` (o el archivo del programa), `guion-diez-paginas.pdf`, `desglose-prueba.md` y `decisiones-formato.md`.
-
-### Variante de revisión cruzada
-
-Intercambia tus páginas con otra persona. Cada uno marca solo problemas que afecten a producción o lectura: nombre inconsistente, encabezado ausente, acción no filmable, acotación que dirige. Devuelvan notas con número de página y propuesta.
+**Entregable.** `nucleo-y-sacrificios.md`, de una página (más un anexo con las tres traducciones).
 
 ## Ejercicios
 
-### 1. Encabezados limpios
+**1. Una frase.** Formula el núcleo de un cuento popular en una sola frase con las cuatro partes. *Criterio:* incluye precio en ambas direcciones. *Pista:* pregunta qué perdería el protagonista si ganara.
 
-Convierte en encabezados: «de noche en el coche de Julián mientras conduce», «la azotea al atardecer», «el pasillo del hospital, un rato después», «sueño de Noa en el colegio».
+**2. Resta.** Quita un personaje de tu historia y describe qué se rompe. *Criterio:* señalas una escena concreta. *Solución comentada:* si no se rompe nada, el personaje es candidato a fundirse; si se rompe la elección, está en el núcleo.
 
-**Criterio de aceptación:** cada uno informa interior o exterior, lugar estable y momento; el sueño queda señalado de forma inequívoca. **Pista:** el coche en movimiento admite INT./EXT.
+**3. Sin voz.** Convierte un párrafo de pensamiento de seis líneas en una escena sin diálogo de reflexión ni voz en off. *Criterio:* un lector externo deduce el pensamiento. *Pista:* usa un objeto que el personaje use mal.
 
-### 2. Acción en presente
+**4. Fusión.** Funde dos personajes con funciones distintas y muestra una contradicción que habrás de resolver. *Criterio:* la nueva persona tiene una sola motivación coherente. *Pista:* decide quién sabe qué.
 
-Reescribe este párrafo inventado: «Ramiro, que había sido boxeador y todavía echaba de menos el ring, se levantó con dificultad y recordó a su entrenador».
-
-**Criterio:** presente, sin biografía no filmable, con al menos un dato de su pasado convertido en algo visible. **Solución comentada:** unas manos con nudillos aplastados o un guante viejo colgado dicen más que la frase «había sido boxeador».
-
-### 3. V.O. u O.S.
-
-Decide la marca y justifica: (a) una madre habla desde la habitación de al lado; (b) el protagonista, ya adulto, narra su infancia; (c) un jefe habla por altavoz de teléfono; (d) alguien detrás de la puerta de entrada.
-
-**Criterio:** cada caso con razón ligada a sonido. **Pista:** en (c) las convenciones varían; di la tuya y sé coherente.
-
-### 4. Acotaciones a dieta
-
-Toma una escena de una página con seis acotaciones y deja las imprescindibles.
-
-**Criterio:** nadie entiende algo distinto. **Pista:** prueba a quitarlas todas y añadir solo las que alguien necesite.
-
-### 5. Fountain desde cero
-
-Escribe en texto plano una escena de media página con encabezado, acción, dos personajes, una acotación y una transición forzada; conviértela y revisa la salida.
-
-**Criterio:** todos los elementos aparecen donde deben en el PDF. **Pista:** si la transición no se reconoce, usa el marcador de forzado.
-
-### 6. Regla de la página
-
-Escribe dos escenas de una página cada una, una de acción intensa y otra de silencio. Actúalas con cronómetro.
-
-**Criterio:** registras las dos duraciones y explicas la diferencia respecto a un minuto.
+**5. No conviene.** Elige un libro que consideres difícil de llevar al cine y argumenta por qué, con las señales del texto. *Criterio:* propones un medio alternativo y un motivo ligado al efecto.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El mismo lugar con tres nombres | No se fijó una lista de localizaciones | Elige un nombre y búscalo y reemplázalo |
-| Acción en pasado o con pensamientos | Hábito de prosa | Presente y solo lo registrable |
-| Acotaciones emocionales en cada línea | Desconfianza en el actor o en la escena | Quita y revisa si la línea se sostiene |
-| Números de escena en un guion de lectura | Se copió un guion de rodaje | Elimínalos salvo que te los pidan |
-| Transiciones entre todas las escenas | Se cree que hay que señalar cada corte | Deja el corte implícito |
-| Márgenes o letra reducidos para caber | Exceso de extensión | Corta texto, no tipografía |
-| Personaje con dos nombres | Se alternan nombre y apellido | Unifica el nombre en toda intervención |
+| Película resumen de muchos episodios | No se fijó el núcleo | Aplica la prueba de resta antes de escribir escaleta |
+| Personajes que explican lo que sienten | Miedo a que no se entienda | Busca una acción que lo haga inferible y pruébala con alguien |
+| Subtrama querida que frena | Apego del autor o del lector | Pásala a textura o elimínala y anota el porqué |
+| Voz en off redundante | Traslado mecánico de la prosa | Úsala solo si añade contradicción o información |
+| Escenas del pasado que aclaran todo | Se quiso informar sin decidir la pregunta | Decide si el espectador debe saber antes que el personaje |
+| Personaje inventado sin función | Deseo de variedad | Asígnale una función que antes cumplía la prosa |
 
-El error que más problemas causa en producción es el nombre inconsistente, de lugar o de personaje, porque el desglose lo cuenta como elementos distintos. Es fácil de evitar con una lista previa. El que más daña la lectura es la acotación emocional: además de dirigir al actor, ralentiza y convierte la página en una sucesión de instrucciones sobre cómo sentir.
-
-Otro error discreto es confiar en la vista previa del editor sin revisar el PDF. Las exportaciones pueden partir mal un diálogo o perder una marca. Abre siempre el archivo que vas a enviar.
+Los dos errores más caros son no fijar el núcleo y no escribir lo sacrificado. El primero produce un guion largo que nadie sabe recortar; el segundo provoca que cada revisión reabra decisiones ya tomadas, porque nadie recuerda por qué se cortó algo. Una página de sacrificios ahorra muchas reuniones.
 
 ## Autoevaluación
 
-**1. ¿Qué tres datos da un encabezado de escena?**
+**1. ¿En qué se diferencian tema, trama y núcleo dramático?**
 
 <details><summary>Respuesta</summary>
 
-Si es interior o exterior, el lugar y el momento del día o la relación temporal. Con ellos producción puede separar y agrupar escenas.
+El tema es el asunto general; la trama, la cadena de sucesos; el núcleo, la tensión concreta que obliga a elegir y sin la cual la historia sería otra.
 
 </details>
 
-**2. ¿Por qué se escribe la acción en presente?**
+**2. ¿Para qué sirve la prueba de resta y cuál es su punto ciego?**
 
 <details><summary>Respuesta</summary>
 
-Porque el espectador asiste a los hechos mientras suceden; el presente describe lo que habrá en pantalla en ese momento y evita narrar como novela.
+Para saber qué elementos sostienen la elección central. Su punto ciego es que desprecia la textura que da mundo y puede no alterar la elección pero sí el efecto.
 
 </details>
 
-**3. ¿Qué diferencia hay entre (V.O.) y (O.S.)?**
+**3. Nombra tres formas de hacer visible un pensamiento.**
 
 <details><summary>Respuesta</summary>
 
-V.O. es una voz que no se produce en el espacio visible de la escena, como narración o una línea telefónica según convención; O.S. es un personaje presente en el lugar o cercano que no se ve. Importa para sonido y montaje.
+Acción que revela, interlocutor, objeto cargado, voz en off con contradicción o recursos de sonido y ritmo. Cada una tiene un coste.
 
 </details>
 
-**4. ¿Cuándo está justificada una acotación?**
+**4. ¿Qué cambia si el filme muestra el naufragio al principio?**
 
 <details><summary>Respuesta</summary>
 
-Cuando sin ella la línea se entendería de otra manera, por ejemplo para indicar a quién se dirige o una ironía no evidente. No para dictar emociones.
+El espectador sabe la verdad antes que Nora, la incógnita deja de ser qué pasó y pasa a ser qué hará. Cambia la experiencia del público.
 
 </details>
 
-**5. ¿Por qué un guion de rodaje numera y bloquea escenas?**
+**5. ¿Cuándo conviene fundir personajes?**
 
 <details><summary>Respuesta</summary>
 
-Para que el desglose, el plan de rodaje y las referencias del equipo sigan siendo válidos cuando hay cambios; las escenas añadidas reciben designaciones intermedias.
+Cuando cumplen funciones parecidas y la fusión concentra conflicto sin introducir contradicciones de conocimiento o motivación.
 
 </details>
 
-**6. ¿Qué valor tiene la regla de una página por minuto?**
+**6. ¿Qué señales indican que una obra no conviene al largometraje tal como está?**
 
 <details><summary>Respuesta</summary>
 
-Es una aproximación promedio útil para detectar desproporciones. Acción, silencio o diálogo rápido la alteran mucho; la duración real se estima leyendo con cronómetro y se conoce al montar.
+Valor basado en la voz, ausencia de una elección visible, elenco imposible de reducir o una obra que es sobre todo argumento de ideas.
 
 </details>
 
-**7. En Fountain, ¿qué pasa con «CORTE A:» y por qué?**
+**7. ¿Por qué se escribe la página de sacrificios antes del guion?**
 
 <details><summary>Respuesta</summary>
 
-Puede no reconocerse como transición, porque la detección automática busca líneas en mayúsculas terminadas en TO:. Conviene forzarla con el marcador y comprobar la salida.
-
-</details>
-
-**8. ¿Qué revisarías en el PDF antes de enviar?**
-
-<details><summary>Respuesta</summary>
-
-Saltos de página, diálogos partidos, encabezados huérfanos, erratas en las primeras páginas, requisitos de portada o anonimato y que las tildes y la eñe se vean bien.
+Porque fija el criterio de corte, permite negociar con quienes tienen derechos u opiniones y evita que cada revisión reabra decisiones.
 
 </details>
 
@@ -440,76 +333,69 @@ Saltos de página, diálogos partidos, encabezados huérfanos, erratas en las pr
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Encabezado de escena | scene heading / slugline | Línea que declara interior o exterior, lugar y momento. |
-| Acción | action lines | Descripción en presente de lo que se ve y se oye. |
-| Acotación | parenthetical | Indicación breve sobre cómo o a quién se dice una línea. |
-| Voz en off | voice-over (V.O.) | Voz que no se produce en el espacio visible de la escena. |
-| Fuera de campo | off-screen (O.S.) | Personaje presente en el lugar que no aparece en imagen. |
-| Escena maestra | master scene | Escena descrita entera, sin dividir en planos. |
-| Guion de lectura | spec script | Versión escrita para evaluarse, sin marcas de producción. |
-| Guion de rodaje | shooting script | Versión numerada y bloqueada que usa el equipo. |
-| Desglose | breakdown | Listado por escena de elementos necesarios para producir. |
+| Núcleo dramático | dramatic core | Conflicto central sin el cual la historia sería otra |
+| Montaje | editing | Unión y ordenación de planos, que crea relaciones de sentido |
+| Elipsis | ellipsis | Salto de tiempo o de acción que el público reconstruye |
+| Voz en off | voice-over | Voz que se oye sin que quien habla aparezca diciéndola |
+| Subtrama | subplot | Línea secundaria que complica o refleja el conflicto principal |
+| Fusión de personajes | composite character | Figura que reúne las funciones de varias de la fuente |
+| Acción visible | visible action | Conducta de la que el espectador deduce estados interiores |
+| Plano detalle | insert | Plano cercano sobre un objeto o parte que carga información |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son las primeras diez páginas de un guion con formato correcto, escritas en software de guion o en Fountain, exportadas a PDF.
+El artefacto es `nucleo-y-sacrificios.md`, una página con el núcleo dramático y lo que se sacrifica.
 
 Lista de verificación:
 
-- Todas las escenas tienen encabezado y los lugares se nombran siempre igual.
-- La acción está en presente y sin interioridad no filmable.
-- Los nombres de personaje son estables y las marcas V.O. y O.S. correctas.
-- Las acotaciones son pocas y necesarias.
-- No hay números de escena salvo que se pidan.
-- El PDF se abre bien y sin saltos defectuosos.
-- Se adjunta la nota de tres decisiones de formato.
+- La frase del núcleo tiene quién, qué, obstáculo y precio.
+- Se indica la elección inevitable o se declara que no existe.
+- Cada corte importante tiene motivo y pérdida asociada.
+- Al menos una decisión de fusión o invención está justificada por su función.
+- Se nombra el riesgo principal de la versión.
+- Cabe en una página y lo entiende alguien que no leyó la obra.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Formato | Elementos mezclados | Elementos separados y coherentes | Además cuida saltos y continuidades |
-| Claridad de producción | No se puede desglosar | Se desglosa con dudas menores | Se desglosa sin preguntas |
-| Economía | Acotaciones y transiciones en exceso | Uso moderado | Cada marca tiene función explicable |
-| Exportación | Archivo defectuoso | PDF correcto | PDF y fuente portable verificados |
+| Núcleo | Es un tema o un resumen | Tiene conflicto y deseo | Tiene precio doble y sobrevive a la resta |
+| Cortes | Lista sin razones | Razones breves | Razones, pérdidas y compensaciones |
+| Traducción audiovisual | Voz que repite | Acciones visibles | Acciones, objetos y montaje coordinados |
 
 ## Límites
 
-El formato descrito es el más común para ficción cinematográfica en tradición anglosajona, adoptado ampliamente, pero no es el único. No cubre en detalle la televisión multicámara, el formato de dos columnas ni el guion de cómic, que se trata en su propia clase. Las convenciones tipográficas y los requisitos de convocatorias cambian: verifica las bases vigentes de cada una.
+Esta clase presenta un modo de trabajo asociado a la estructura narrativa de causa y efecto, muy extendida en el largometraje comercial. Hay cine que no funciona así: coral, contemplativo, ensayístico o no lineal. Allí el núcleo puede ser una pregunta, una atmósfera o un sistema de ecos, y la prueba de resta debe adaptarse.
 
-Sobre inteligencia artificial: algunos programas ofrecen asistentes que formatean o generan texto. El formateo automático puede ser útil; el contenido generado debe declararse con la plantilla de uso de IA y revisarse, y no es fuente primaria.
+La duración habitual de una película y los límites de presupuesto varían por país, mercado y producción. No tomes nada de aquí como regla de la industria. La adaptación de una obra protegida requiere permiso del titular de los derechos; lo jurídico depende de la ley aplicable y esto no es asesoría legal.
 
-Sobre derechos: estudia guiones publicados legalmente o facilitados por sus titulares. No redistribuyas copias de guiones que circulan sin permiso. El tratamiento de citas y usos depende de la ley aplicable y esto no es asesoría legal.
+No transcribas diálogos ni escenas de obras protegidas en tus ejercicios; usa las tuyas o textos de dominio público. Si usas inteligencia artificial para proponer cortes, ten presente que tiende a conservar lo más llamativo y no lo más necesario; verifica cada propuesta con la prueba de resta y declara el uso.
 
-Sobre accesibilidad: un PDF exportado desde texto conserva mejor la lectura con lector de pantalla que una imagen escaneada. Si compartes páginas con personas que usan tecnología de asistencia, ofrece también el archivo de texto plano.
+La accesibilidad también es lenguaje: piensa si tus soluciones dependen solo del color, de un susurro o de un detalle que no se ve en pantallas pequeñas, y prevé cómo se audiodescribirán.
 
-### ¿Puedo poner música concreta en el guion?
+### ¿Y las series?
 
-Puedes mencionar la función («suena una canción de radio que Marta apaga»). Nombrar una obra protegida crea una dependencia que producción tendría que negociar. Si la historia depende de esa canción, decláralo, sabiendo que habrá que obtener los permisos correspondientes.
-
-### ¿Debo registrar el guion antes de enviarlo?
-
-Es una decisión que depende del país. Se trata en la clase Registro y protección del guion. No mezcles esa decisión con el formato.
+Muchas novelas con varias líneas de trama respiran mejor en formato seriado. Esa decisión es la materia de la clase sobre biblia, piloto y temporadas.
 
 ## Fuentes
 
-- Fountain, documentación de sintaxis. Qué respalda: los marcadores de encabezado, acción, personaje, acotación, transición, notas y secciones (oficial, consultada el 2026-12-26). https://fountain.io/syntax/
-- Academy of Motion Picture Arts and Sciences, página de recursos de escritura de las becas Nicholl. Qué respalda: Courier de 12 puntos, ausencia de un formato único absoluto y características de guiones de presentación (oficial, consultada el 2026-12-26). https://www.oscars.org/nicholl/screenwriting-resources
-- Christopher Riley, *The Hollywood Standard*. Qué respalda: convenciones detalladas de formato en la tradición estadounidense (sugerida, no consultada en esta versión).
-- David Trottier, *The Screenwriter's Bible*. Qué respalda: elementos de formato y guion de presentación (sugerida, no consultada en esta versión).
-- Eve Light Honthaner, *The Complete Film Production Handbook*. Qué respalda: desglose y planificación a partir del guion (sugerida, no consultada en esta versión).
+- Syd Field, *Screenplay: The Foundations of Screenwriting*. Respalda: la estructura dramática del largometraje como herramienta de trabajo. (sugerida, no consultada en esta versión)
+- Robert McKee, *El guion*. Respalda: conflicto, elección y escena como unidades de diseño. (sugerida, no consultada en esta versión)
+- David Bordwell y Kristin Thompson, *Film Art: An Introduction*. Respalda: imagen, sonido y montaje como sistema de sentido. (sugerida, no consultada en esta versión)
+- George Bluestone, *Novels into Film*. Respalda: diferencias de medios entre la novela y la película. (sugerida, no consultada en esta versión)
+- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículo 14 (https://www.wipo.int/wipolex/en/text/283698). Respalda: el derecho del autor a autorizar la adaptación cinematográfica de su obra. (oficial, consultada el 2026-12-26)
 
 ## Conexiones y siguiente paso
 
-Esta clase da forma material a lo aprendido en Lenguaje audiovisual para escritores. La volverás a aplicar en el Proyecto: guion de un cortometraje con carpeta de desarrollo y en Guion de cortometraje. Las variantes aparecerán en Guion de series: biblia y arco de temporada, Guion de animación, Guion documental y Guion publicitario y de contenido corporativo. El desglose conecta con la parte de escena, pantalla y producción de obras, donde otras personas usarán tus encabezados.
+Te apoyas en «Adaptar no es copiar: fidelidad, transformación y medio», en «Trama y subtrama» y en «Conflicto interno y externo». Para profundizar en el oficio de la imagen verás «Storyboard y lenguaje visual», y en el bloque de guion, «Lenguaje audiovisual para escritores».
 
-El siguiente paso es Estructura del largometraje. Con el formato resuelto, podrás pensar en la arquitectura de la historia completa sin que la página te distraiga. Guarda tus diez páginas: serán el material para identificar tu primer punto de giro.
+El siguiente paso es «Novela a largometraje: tratamiento, secuencias y guion». Con el núcleo y los sacrificios decididos, toca convertirlos en documentos concretos: una sinopsis, un tratamiento, una escaleta y las primeras páginas de guion.
 
 ---
 
 <div align="center">
 
-**[← Clase 45.01](../../45/01/README.md) · [📘 Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.03 →](../../45/03/README.md)**
+**[← Clase 45.01](../../45/01/README.md) · [📘 Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 45.03 →](../../45/03/README.md)**
 
-[⏮ Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 46 ⏭](../../../partes/46-escena-pantalla-y-produccion-de-obras.md)
+[⏮ Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [Bloque 46 ⏭](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

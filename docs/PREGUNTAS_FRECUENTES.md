@@ -8,7 +8,7 @@
 
 **¿Debo hacerlo todo?** No. Elige una [ruta](../paths/README.md) o un [rol](../roles/README.md). El [syllabus](syllabus.md) da horas y plan.
 
-**¿Sirve para autopublicar?** Sí: partes 22–27 (autor, autopublicación, software, producción, digital y metadatos).
+**¿Sirve para autopublicar?** Sí: partes 22–28 (autor, autopublicación, software, producción, digital y metadatos).
 
 **¿Reemplaza una carrera, un título o una certificación?** No. Prepara y ordena el aprendizaje; consulta [credenciales y formación](CREDENCIALES.md).
 

@@ -76,8 +76,8 @@
 ## 🎓 Dónde se aprende en el programa
 
 - [Parte 16 · Historia del lenguaje y de la escritura](../partes/16-historia-del-lenguaje-y-de-la-escritura.md)
-- [Parte 41 · Historia del libro y de la edición](../partes/41-historia-del-libro-y-de-la-edicion.md)
-- [Parte 30 · Bibliotecología, catalogación y preservación](../partes/30-bibliotecologia-catalogacion-y-preservacion.md)
+- [Parte 42 · Historia del libro y de la edición](../partes/42-historia-del-libro-y-de-la-edicion.md)
+- [Parte 31 · Bibliotecología, catalogación y preservación](../partes/31-bibliotecologia-catalogacion-y-preservacion.md)
 
 Clases recomendadas:
 

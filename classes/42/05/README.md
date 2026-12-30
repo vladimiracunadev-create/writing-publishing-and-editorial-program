@@ -1,401 +1,354 @@
 <div align="center">
 
-# 📗 Clase 42.05 — Panel de control editorial
+# 📗 Clase 42.05 — Gutenberg y la imprenta de tipos móviles
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 5 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 5 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.04](../../42/04/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.06 →](../../42/06/README.md)**
+**[← Clase 42.04](../../42/04/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.06 →](../../42/06/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-Vienes de cuatro clases que te dejaron materia prima: un inventario de fuentes, una tabla de indicadores, un informe de segmento y una ficha crítica. Ahora juntas lo que sirve para el día a día en una sola vista. De las clases de dirección y gerencia editorial traes la idea de que alguien debe responder por cada decisión.
+En Papel y su difusión viste que en la Europa del siglo quince había molinos capaces de fabricar hojas en cantidad. En Códice y libro manuscrito aprendiste la estructura de cuadernos, y en Scriptoria, copistas y bibliotecas medievales, que cada copia era un trabajo nuevo con sus errores propios. Esta clase estudia la técnica que permitió producir muchos ejemplares con un mismo texto compuesto: la **imprenta de tipos móviles** asociada a Johannes Gutenberg, de Maguncia.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Lucía Paredes, su editora ficticia, abre cada lunes un archivo lleno de pestañas. Tiene treinta y dos columnas, colores sin leyenda y tres totales que no coinciden. La semana pasada se dio cuenta de que un título acumulaba devoluciones desde hacía tres meses y nadie lo había visto, porque la columna estaba a la derecha de todo, sin señal alguna.
+La pregunta conductora es concreta: ¿qué inventó realmente? La respuesta de sobremesa, «la imprenta», es demasiado grande. Ya se imprimía en Asia siglos antes, y en Europa se estampaban imágenes con bloques de madera. Lo que se asocia a Gutenberg es un conjunto de soluciones que funcionaron juntas y a escala de libro.
 
-Vas a producir `panel.md` y una hoja con un **panel de una hoja con ocho indicadores**, sus definiciones, fuente, frecuencia y la decisión que cada uno apoya. Los datos de los ejemplos son ficticios.
+El caso que nos acompañará es inventado. Matías Vergara, profesor de secundaria, prepara una clase con el título «El hombre que inventó los libros». Un estudiante levanta la mano: «¿Y antes no había libros?». Otra pregunta: «¿Y en China?». Matías decide convertir su clase en una investigación sobre qué está documentado y qué se cuenta por costumbre.
+
+Vas a producir `proceso-imprenta.md`: un diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Elegir indicadores a partir de decisiones, no de la disponibilidad de datos.
-2. Escribir para cada indicador su definición, fórmula, fuente, frecuencia, responsable y umbral.
-3. Separar indicadores que anticipan de los que describen lo ya ocurrido.
-4. Diseñar una vista legible y accesible que muestre alertas sin depender solo del color.
-5. Mantener la trazabilidad entre cada cifra del panel y su archivo de origen.
-6. Reconocer cuándo un panel induce a actuar sobre ruido o a perseguir el indicador en lugar del objetivo.
+1. Explicar el funcionamiento de la impresión con tipos móviles, desde el punzón hasta la hoja impresa.
+2. Identificar qué problema resolvía cada componente: tipo, molde, tinta, prensa y organización del taller.
+3. Situar antecedentes asiáticos y europeos sin convertirlos en una cadena de causas no probada.
+4. Separar, sobre Gutenberg, lo documentado, lo inferido, lo discutido y lo legendario.
+5. Razonar cuándo compensa imprimir y cuándo copiar, con el concepto de costo fijo y costo por ejemplar.
+6. Describir qué cambió y qué no cambió de inmediato con la nueva técnica.
 
 ## Por qué importa
 
-Un panel es la forma en que una organización pequeña presta atención. Si muestra lo que importa en el momento en que se puede actuar, una devolución que crece se corrige, una rotura de stock se anticipa y una novedad que no arranca recibe apoyo a tiempo. Si muestra todo, nadie mira nada. Si muestra cifras sin definición, se discute el número en vez de decidir.
+La impresión introdujo en el libro europeo una lógica que sigue mandando hoy: un gran esfuerzo antes de obtener el primer ejemplar y un esfuerzo pequeño para cada ejemplar adicional. Esa es la razón de que una tirada tenga un número mínimo razonable, de que una errata se multiplique y de que sobren libros en un almacén. Cuando decides entre imprimir en digital bajo demanda o encargar una tirada en offset, estás haciendo la misma cuenta.
 
-El costo de un mal panel no es solo estético. Cada casilla que se actualiza a mano consume tiempo de alguien; cada alerta falsa gasta credibilidad; cada indicador que premia la conducta equivocada la produce. Si al equipo se le mide por unidades entregadas, entregará unidades.
+También importa porque Gutenberg es el ejemplo favorito de los relatos de invención. Aprender a tratarlo con rigor te vacuna contra frases como «la primera vez en la historia» o «todo cambió de golpe», tan frecuentes en la promoción de cualquier novedad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Selección | Parte de la decisión y busca el número | Evita medir por medir |
-| Definición | Fórmula, fuente y periodo escritos | Hace comparables las semanas |
-| Umbral | Valor que activa una revisión | Convierte la mirada en acción |
-| Alerta | Señal visible y con texto | Dirige la atención |
-| Frecuencia | Ritmo acorde al cambio del dato | Evita ruido y trabajo inútil |
-| Trazabilidad | Cada cifra se abre hasta su origen | Permite confiar y corregir |
+| Tipo móvil | Piezas sueltas con una letra, combinables y reutilizables | Permite componer cualquier texto con el mismo juego |
+| Molde y matriz | Fundición repetida de piezas de medidas coherentes | Hace posible la línea y la página regulares |
+| Tinta y prensa | Adherencia al metal y presión uniforme | Convierte la composición en impresión legible |
+| Costo fijo | Se paga antes de vender nada | Explica el riesgo y la necesidad de tiradas |
+| Antecedentes | Impresión con bloques y tipos en Asia | Sitúa la novedad en su justa medida |
+| Fuentes | Pleitos, cartas y ejemplares | Separan lo sabido de lo contado |
 
 ## La idea, paso a paso
 
-### Qué es un panel de control
+### Imprimir antes de Gutenberg
 
-Un **panel de control editorial** es una vista que reúne pocos indicadores clave para seguir un negocio y disparar decisiones. No es un informe, que explica y concluye sobre un asunto. No es una base de datos, que guarda todo. Es un tablero de instrumentos: responde de un vistazo «¿hay algo que requiera mi atención ahora?».
+**Imprimir**, en sentido amplio, es transferir a una superficie una forma preparada de antemano, de modo que se pueda repetir. Los sellos hacen eso desde la antigüedad.
 
-De esa definición salen tres exigencias. Debe ser **pequeño**, porque la atención es limitada. Debe ser **estable**, porque comparar semanas exige que las reglas no cambien a cada rato. Y debe ser **accionable**: cada elemento debería conectar con algo que alguien puede hacer.
+En China se desarrolló la **xilografía**: el texto de una página se tallaba en relieve e invertido en una tabla de madera, se entintaba y se frotaba una hoja encima. El ejemplar impreso fechado más célebre es un rollo del *Sutra del diamante*, con fecha correspondiente al año 868, conservado en la British Library. Hay además impresos budistas anteriores en Asia oriental. La técnica sostuvo durante siglos una producción editorial enorme.
 
-Cuando un número no conecta con ninguna acción posible, no pertenece a la vista principal. Puede vivir en un informe de contexto. Las estadísticas de un sector que se publican una vez al año, por ejemplo, no tienen lugar en una pantalla que se mira cada lunes.
+También en China se ensayaron los tipos móviles. El escritor Shen Kuo describió en el siglo once el procedimiento de un artesano llamado Bi Sheng, con tipos de arcilla cocida. Más tarde se usaron tipos de madera. En Corea se imprimió con tipos metálicos antes que en Europa; el libro conocido como *Jikji*, impreso en 1377 y conservado en la Biblioteca Nacional de Francia, es el testimonio más antiguo que se conserva de un libro impreso con ellos.
 
-### Empieza por las decisiones
+¿Significa esto que Gutenberg copió? No hay prueba de una transmisión directa del conocimiento de los tipos asiáticos a su taller. Lo que puedes afirmar es que hubo invenciones anteriores en Asia y que no está demostrada la conexión. Las dos partes de la frase son importantes.
 
-El error de origen de casi todos los paneles es empezar por los datos disponibles: «tengo unidades, visitas, seguidores, así que los pongo». El orden correcto es al revés. Escribe primero las decisiones que se toman con regularidad y luego pregunta qué número las apoyaría.
+**Por qué la xilografía fue tan útil en Asia oriental.** Con un sistema de escritura que requiere miles de signos distintos, tallar la página completa podía ser más práctico que fabricar, almacenar y buscar miles de tipos. Con un alfabeto de pocas decenas de letras, aun sumando mayúsculas, abreviaturas y variantes, la combinación de piezas sueltas resulta mucho más atractiva. La escritura influye en qué técnica compensa; no lo decide todo.
 
-En Faro de Tinta son cinco: reimprimir o no, dónde hacer promoción, cuánto entregar a cada canal, qué título revisar por devoluciones y si la caja aguanta el calendario de novedades. De estas salen los indicadores: ventas netas recientes, devolución, días de stock, plazo de reposición, novedades en sus primeros noventa días, ingreso cobrado y pendiente, y cobertura de gastos comprometidos.
+En Europa, antes de mediados del siglo quince, se estampaban con madera imágenes religiosas y naipes, y también se usaban prensas de tornillo para la uva, el aceite o el papel. Había orfebres que dominaban el grabado y la fundición. Cada ingrediente tenía historia.
 
-Para cada indicador completa una frase: «Si este número supera tal valor, haré tal cosa». Si no puedes completarla, quítalo. La frase obliga a pensar en el umbral y en la acción antes de dibujar un gráfico.
+### Quién fue Gutenberg
 
-### Cuántos indicadores
+Johannes Gutenberg nació en Maguncia hacia 1400 y murió en 1468. Sabemos de él sobre todo por documentos administrativos y judiciales. Pasó años en Estrasburgo, donde un pleito muestra que trabajaba con socios en empresas técnicas descritas con cierta reserva. De regreso en Maguncia, tomó préstamos de Johann Fust, comerciante acomodado, para su obra de impresión.
 
-No hay un número mágico. El temario pide ocho como ejercicio, y es una cifra razonable para una editorial pequeña porque cabe en una hoja y obliga a elegir. Si alguien propone añadir el noveno, pregunta cuál de los ocho se quita. Esta regla de canje es la defensa más sencilla contra la acumulación.
+En 1455 Fust lo demandó por la devolución del dinero. El acta notarial de ese proceso, conocida como instrumento de Helmasperger, es una fuente fundamental: habla de préstamos, de gastos en materiales y de una «obra de los libros». Tras el pleito, Fust continuó el negocio de impresión con Peter Schöffer, que había trabajado con Gutenberg, y ambos publicaron en 1457 un salterio en el que figuran sus nombres y la fecha.
 
-Un conjunto equilibrado combina ámbitos: venta, inventario, devolución, dinero y novedades. Un panel con seis indicadores de ventas y ninguno de dinero cobrado puede mostrar un negocio boyante que no puede pagar la imprenta.
+Observa la ironía documental: conocemos bien el nombre de quienes firmaron sus libros y el de Gutenberg no aparece impreso en la obra que se le atribuye. La atribución descansa en la convergencia de documentos, testimonios posteriores y análisis de los ejemplares. Es una atribución sólida, y sigue siendo una inferencia.
 
-### Los ocho candidatos de Faro de Tinta
+### La Biblia de 42 líneas
 
-Una primera propuesta, inventada, con su razón:
+La gran obra asociada a su taller es una Biblia en latín, en dos volúmenes, con la página a dos columnas y en la mayoría de ellas cuarenta y dos líneas, de donde procede su nombre habitual. Se fecha hacia 1454 y 1455. Una carta de Eneas Silvio Piccolomini, quien después fue el papa Pío II, menciona que en Fráncfort había visto en 1454 cuadernos de una Biblia de letra muy limpia, y que se había dicho que los ejemplares estaban ya comprometidos antes de terminarse.
 
-1. **Ventas netas de las últimas cuatro semanas** por título: para ver el ritmo actual.
-2. **Variación frente a las cuatro semanas anteriores**, mostrada con los valores absolutos: para detectar cambios.
-3. **Tasa de devolución acumulada** por lanzamiento: para revisar entregas.
-4. **Días de stock** con la referencia de cálculo: para prever roturas.
-5. **Títulos con stock bajo el punto de pedido**: para actuar en reimpresión.
-6. **Venta directa** (web y ferias): la que se conoce con seguridad a lector.
-7. **Dinero cobrado y por cobrar** con fechas: para la caja.
-8. **Avance de novedades en sus primeros 90 días** frente a su plan: para apoyar lanzamientos.
+Se imprimió parte de la tirada en papel y parte en vitela. Las estimaciones habituales hablan de una tirada de alrededor de ciento ochenta ejemplares; se conservan menos de cincuenta, completos o no. Presenta estas cifras como estimaciones y conteos que la investigación puede ajustar.
 
-No son los únicos posibles. Otra editorial, por ejemplo una de libros de texto, pondría en primer lugar los pedidos de establecimientos y el calendario escolar. El panel depende del modelo de negocio.
+Fíjate en un detalle técnico que dice mucho: la Biblia imita un manuscrito de calidad. La letra reproduce una escritura gótica formal, con muchas variantes y abreviaturas, y los espacios para iniciales y rúbricas se dejaron para completar a mano. El objetivo no parecía ser que el libro se viera «moderno», sino que se viera bien según las expectativas de sus compradores.
 
-### Ficha de cada indicador
+### El tipo: punzón, matriz y molde
 
-Cada casilla necesita una ficha que viva junto al panel. Contiene: nombre, pregunta que responde, fórmula, fuente y archivo, periodo, frecuencia de actualización, responsable de cargar, responsable de actuar, umbral, acción prevista y limitaciones.
+El corazón del sistema es poder producir miles de piezas con letras, todas con la misma altura y ajustadas entre sí. El método que describen los talleres posteriores es este.
 
-Ejemplo de ficha: «Días de stock. ¿Cuánto dura lo que queda? Stock disponible / (ventas netas de las últimas 8 semanas / 56). Fuente: inventario de bodega y planilla de movimientos. Actualización semanal. Umbral: menor que el plazo de reposición más el colchón. Acción: preparar presupuesto de reimpresión. Límite: no sirve en lanzamientos ni en libros estacionales».
+Un grabador talla en la punta de una barra de metal duro una letra en relieve e invertida: el **punzón**. Con él golpea una pieza de metal más blando y deja la letra hundida: la **matriz**. La matriz se coloca en un **molde de mano** ajustable, en el que se vierte metal fundido. Sale un **tipo**: un pequeño prisma con la letra en relieve en un extremo. El molde permite variar la anchura, porque una eme y una i no ocupan lo mismo, y mantener constantes las demás medidas.
 
-Con la ficha, dos personas obtendrán el mismo número. Sin ella, cada una calculará el suyo y discutirán cuál está mal.
+La aleación habitual combinaba plomo, estaño y antimonio, que funde a temperatura relativamente baja y llena bien el molde. Las proporciones variaron.
 
-### Indicadores que anticipan y que describen
+Aquí aparece un debate técnico. Estudios de las formas de las letras en impresos muy tempranos han señalado variaciones difíciles de explicar si todas las piezas de una letra salieran de la misma matriz metálica, y han propuesto que los primeros procedimientos pudieron ser distintos, quizá con matrices menos duraderas. La cuestión está abierta. Puedes explicar el método clásico como el que se consolidó en los talleres, sin afirmar que Gutenberg lo tuviera completo desde el primer día.
 
-Un indicador **rezagado** describe lo que ya pasó: ingresos del mes, resultado del título. Un indicador **adelantado** da una señal antes de que el resultado se consolide: pedidos anticipados, reservas, consultas de librerías, inscripciones a avisos, ritmo de la primera semana. Los adelantados son más inciertos, pero permiten actuar.
+![Secuencia de siete pasos del proceso de impresión con tipos móviles, desde grabar el punzón hasta redistribuir las letras usadas](../../../assets/diagramas/clases/42-05-1.svg)
 
-Un panel con solo rezagados es un espejo retrovisor. Uno con solo adelantados puede perseguir humo. Combínalos y etiqueta cada uno. Un caso: los pedidos anticipados de una novedad pueden sugerir que la tirada es corta, pero un librero entusiasta que pide cincuenta ejemplares también puede devolver cuarenta.
+El diagrama recorre el ciclo completo del taller. Se ve que las tres primeras operaciones se hacen una vez y sirven para muchas obras, las tres siguientes se repiten para cada página y la última devuelve el material al principio de la composición. Sostiene la conclusión de que la ventaja está en la reutilización. Deja de valer si se toma como retrato exacto del primer taller de Maguncia, porque describe el procedimiento tal como se conoce por tradiciones y manuales de época posterior.
 
-### Umbrales y alertas
+### Componer, imponer y entintar
 
-Un **umbral** es el valor acordado que activa una revisión. No es un juicio de calidad: es una invitación a mirar. Fijarlo requiere conocer la variación normal del indicador. Si las ventas semanales de un título suelen oscilar entre 20 y 35, alertar cuando bajen de 25 producirá alarmas constantes. Lo verás con más precisión en la clase de estadística.
+El **cajista** o componedor toma las letras de una caja con compartimentos y las ordena, una a una y en espejo, en una pequeña regla llamada componedor. Ajusta los espacios para que las líneas tengan el mismo ancho: eso es **justificar**. Reúne líneas en páginas, y coloca las páginas en un marco, la **forma**, en el orden necesario para que, impreso y plegado el pliego, se lean seguidas. Es la imposición que hiciste a mano al construir tu códice.
 
-Los umbrales pueden ser de tres tipos. **Fijos**, como una tasa de devolución por encima del 30 %. **Relativos al plan**, como ventas inferiores al 70 % de lo previsto. **Relativos a la propia historia**, como una caída mayor que la variación habitual. El último evita comparar títulos muy distintos, pero exige una serie suficiente.
+La tinta de escribir, acuosa, resbala sobre el metal. Se necesitaba una tinta espesa, con un vehículo oleoso, emparentada con las preparaciones de los pintores, que se adhiriera al tipo y pasara al papel. Se aplicaba golpeando la forma con unas almohadillas de cuero.
 
-La alerta debe decir qué pasa y qué hacer. En lugar de una celda roja, escribe «Devolución alta: revisar entregas con la distribuidora antes del viernes». Si usas color, acompáñalo de texto o símbolo: quien no distingue ciertos colores debe entender la alerta. Las pautas de accesibilidad web piden, para contenidos en pantalla, que el color no sea el único medio de transmitir información y fijan mínimos de contraste; aplicar el mismo criterio a una hoja interna es una buena práctica.
+La **prensa** de tornillo daba una presión fuerte y pareja. El papel se humedecía ligeramente para que recibiera mejor la tinta. Se imprimía una cara, se dejaba secar, se imprimía la otra, procurando que las dos cajas coincidieran.
 
-### La frecuencia correcta
+Cada uno de estos pasos resuelve un problema. Sin tipos de medidas coherentes la forma no se sostiene; sin tinta adecuada la letra sale manchada o pálida; sin presión uniforme una esquina imprime y otra no. Por eso se habla de un **sistema**, y por eso buscar «la» pieza inventada lleva a confusión.
 
-No todo se actualiza cada día. El ritmo depende de cuánto cambia el dato y de cuánto tarda en llegar. Las ventas directas pueden actualizarse a diario; las liquidaciones de consignación, cada mes o trimestre; los informes de plataformas, según sus propios plazos, que conviene verificar. Algunas ayudas oficiales advierten que sus cifras estimadas pueden diferir de las finales y que ciertas métricas se cierran semanas después del mes.
+### Las personas del taller
 
-Anota en el panel la **fecha de corte** de cada dato. Una vista con números de distintas fechas mezcladas parece coherente y no lo es. Si los datos de una librería tienen tres meses, pon «corte: marzo» junto a la cifra.
+Un libro de cientos de páginas no salía de unas solas manos. Alguien preparaba el texto de partida, a menudo marcando en él dónde cortar las páginas. Los cajistas componían. Uno o dos operarios trabajaban la prensa: quien entintaba y quien colocaba el papel y accionaba la palanca. Alguien leía las pruebas. Otros humedecían, colgaban y ordenaban los pliegos. Fuera del taller quedaban quienes suministraban papel, metal y tinta, quien prestaba el dinero y quienes después rubricaban, iluminaban y encuadernaban cada ejemplar.
 
-### Diseñar la vista
+Ese reparto tiene una consecuencia práctica: el ritmo de cada puesto condiciona a los demás. Si la composición se atrasa, la prensa se detiene y los salarios siguen corriendo. Si faltan hojas, ocurre lo mismo. Coordinar una cadena así es un problema de gestión, además de técnico, y reaparece en cualquier producción editorial con calendario.
 
-La jerarquía visual sigue a la urgencia. Arriba y a la izquierda, lo que exige acción: alertas. Luego, los indicadores de seguimiento. Abajo, el contexto. Usa títulos descriptivos («Días de stock por título») en lugar de abreviaturas internas. Muestra unidades y periodo en el encabezado.
+También cambia lo que significa la responsabilidad sobre el texto. En una copia manuscrita, una persona respondía de su trabajo. En el taller, una errata puede venir del original, del cajista, de una corrección mal hecha o de una letra mal devuelta a la caja. Por eso la revisión necesita un momento propio y alguien que la tenga a su cargo.
 
-Evita decoraciones que no informan: medidores circulares, fondos degradados, gráficos tridimensionales. Para una tendencia, una línea pequeña y sin ejes adornados puede bastar. Para comparar títulos, barras ordenadas. La clase de visualización ampliará estas decisiones.
+### Costo fijo y costo por ejemplar
 
-Prueba la vista con alguien que no la haya hecho. Dale un minuto y pregúntale qué haría. Si no sabe, el panel falló aunque los datos estén bien.
+Para entender el negocio, separa dos gastos. El **costo fijo** es lo que pagas antes de tener un solo ejemplar: fabricar tipos, preparar la prensa, componer las páginas. El **costo por ejemplar** es lo que añade cada copia: papel, tinta, tiempo de prensa.
 
-![Secuencia que une cada indicador del panel con una pregunta, un umbral, una señal, una acción y una fecha de revisión](../../../assets/diagramas/clases/42-05-1.svg)
+Supón, con unidades inventadas, que componer una obra cuesta 1000 y cada ejemplar impreso cuesta 2. Con 10 ejemplares, cada uno sale a 102. Con 500, a 4. Ahora supón que copiar a mano cada ejemplar cuesta 40, sin costo previo. Para 10 ejemplares conviene copiar; para 500, imprimir. El punto de equilibrio está donde 1000 más 2 por ejemplar iguala 40 por ejemplar, poco más de 26.
 
-La secuencia muestra el camino completo que debería tener cada casilla: comienza en la decisión y termina en una fecha. Sostiene la conclusión de que un indicador sin umbral ni acción es decoración. Deja de valer para los indicadores de contexto, que no disparan acciones pero ayudan a interpretar; conviene ponerlos aparte y declararlos como tales.
+La consecuencia tiene dos filos. La imprenta abarata cada copia solo si se venden muchas, y obliga a gastar primero. Quien se equivoca de título o de cantidad se queda con hojas impresas y deudas. Gutenberg mismo conoció el problema del capital.
 
-### Trazabilidad: del número al origen
+![Comparación entre copia manuscrita, impresión con bloques de madera e impresión con tipos móviles según preparación, reutilización y conveniencia](../../../assets/diagramas/clases/42-05-2.svg)
 
-Cada cifra del panel debe poder abrirse. Cuando alguien pregunte «¿de dónde salen los 91 días?», la respuesta es una ruta: vista, cálculo, hoja de datos, archivo original. Una estructura de tres capas lo facilita.
+La comparación ordena tres maneras de obtener varias copias. Se ve que la diferencia no es de calidad, sino de dónde se concentra el trabajo. La madera tiene una ventaja que a menudo se olvida: las tablas talladas se guardan y se reimprime cuando haya demanda, sin volver a componer. Los tipos, en cambio, se deshacen para usarlos en otra página, así que una reimpresión exige componer de nuevo. La figura deja de valer si se usa para decidir cuál es «superior»: depende de la escritura, del número de copias y del mercado.
 
-![Tres capas: la vista resumen con pocos indicadores, el detalle por título y los datos de origen con sus definiciones](../../../assets/diagramas/clases/42-05-2.svg)
+### Qué cambió con la impresión y qué no
 
-La figura muestra que la vista resumen se apoya en el detalle y este en los datos con sus definiciones. La conclusión que sostiene es que se puede ser breve arriba sin perder rigor abajo. Deja de valer si los niveles se copian a mano: cuando el detalle y el resumen se actualizan por separado, divergen. Las fórmulas deben calcular el resumen desde el detalle.
+Cambió la **escala**: en el tiempo en que antes se hacían unas pocas copias, un taller podía obtener cientos. Cambió la **identidad entre ejemplares**: los de una misma edición comparten texto y disposición, de modo que dos personas en ciudades distintas pueden referirse al mismo lugar de la misma página. Cambió la **economía**, con inversión previa y necesidad de vender lejos.
 
-Para construirlo en una hoja de cálculo: una pestaña para datos sin fórmulas, otra para cálculos, otra para el panel y una de documentación. El panel solo lee. Nadie escribe números a mano en él. La clase de hojas de cálculo te dará las herramientas.
+No todo quedó idéntico. Durante la impresión se detenía a veces la prensa para corregir errores, y las hojas ya tiradas no se desechaban, así que ejemplares de una misma edición pueden tener pequeñas diferencias. No desaparecieron los manuscritos, que siguieron produciéndose durante generaciones. No se extendió la lectura de inmediato a toda la población. Y el error no desapareció: se multiplicó por la tirada.
 
-### La rutina semanal
+Algunos historiadores, como Elizabeth Eisenstein, han defendido que la imprenta transformó profundamente la conservación y la difusión del saber. Otros han subrayado las continuidades y han advertido que la fijeza de los primeros impresos se ha exagerado. Puedes presentar ambas posiciones: la técnica creó condiciones, y los efectos dependieron de instituciones, mercados y usos.
 
-Un panel sin reunión o momento de revisión es un archivo más. Define cuándo se mira, quién asiste y qué se hace con las alertas. Una rutina corta y constante vale más que una reunión larga y ocasional.
+### Cómo se atribuye un impreso sin firma
 
-![Ciclo de cuatro pasos semanales: actualizar los datos, revisar alertas, decidir acciones y comprobar lo decidido la semana anterior](../../../assets/diagramas/clases/42-05-3.svg)
+Si la Biblia de 42 líneas no dice quién la hizo, ¿cómo se le asigna un taller y una fecha? El razonamiento combina indicios que por separado no bastan. Los **documentos** sitúan en Maguncia, en esos años, una empresa de libros financiada con préstamos. El **testimonio** de la carta de 1454 confirma que circulaban cuadernos de una Biblia. Las **anotaciones** hechas a mano en algún ejemplar indican cuándo se terminó de rubricar y encuadernar: un volumen así anotado tuvo que imprimirse antes de esa fecha. El **análisis del papel**, mediante las filigranas que estudiaste, orienta sobre las existencias usadas. Y la **comparación de tipos** permite relacionar unas impresiones con otras que sí tienen lugar, fecha o nombre.
 
-El ciclo recuerda que la última etapa, comprobar, es la que convierte el panel en aprendizaje: sin ella, las acciones se olvidan y las alertas vuelven. Sostiene la idea de que cada decisión queda registrada. Deja de valer si el dato se actualiza más lento que la reunión; en ese caso, revisar semanalmente no aporta y se pasa a un ritmo mensual.
+Observa la lógica de la anotación manuscrita, porque es muy útil: no dice cuándo se imprimió, sino antes de cuándo. Los historiadores llaman a ese límite *terminus ante quem*. El límite contrario, después de cuándo, puede darlo un texto que menciona un hecho conocido. Con dos límites se cierra un intervalo, que es una respuesta honesta aunque no sea un día exacto.
 
-En Faro de Tinta, la reunión de los lunes dura veinte minutos: cinco para actualizar la fecha de corte y ver cambios, diez para las alertas, cinco para comprobar lo acordado. Las decisiones se anotan en una columna «acción», con nombre y fecha.
+El estudio del libro como objeto físico para establecer cómo se produjo se llama **bibliografía material** o analítica. Te interesa como editor porque enseña que cada decisión de producción deja huella: un cambio de papel a mitad de tirada, una línea apretada para que quepa el texto, una página con un renglón de más. Lo que el impresor quiso ocultar con habilidad, el examen lo puede mostrar.
 
-### Cuando el indicador se vuelve objetivo
+**Contraejemplo.** «Está en letra gótica, luego es de Gutenberg» no vale: muchos talleres posteriores usaron letras góticas. Un rasgo general no identifica; identifican las coincidencias específicas y acumuladas.
 
-Si se premia o castiga a alguien por un número, la conducta se orienta hacia él. Si la meta es el número de entregas, las entregas crecen y las devoluciones también. Si la meta es «novedades publicadas», aparecen libros apresurados. Este efecto, conocido en ciencias sociales, significa que cada indicador de desempeño debe ir acompañado de otro que vigile el daño posible: entregas junto con devoluciones, novedades junto con ventas netas a seis meses y errores detectados.
+### Documentado, inferido, discutido y legendario
 
-El panel es un medio, no el fin. Las decisiones editoriales incluyen criterios que no se miden bien: valor cultural, compromiso con una autora, construcción de un catálogo. Deja un espacio para anotarlos junto a la cifra, para que la casilla no decida sola.
+Este es el instrumento central de la evidencia que vas a producir. Un hecho **documentado** tiene un testimonio de época que lo dice. Una **inferencia** combina testimonios para concluir algo que ninguno afirma por sí solo. Un punto **discutido** tiene especialistas en desacuerdo con razones. Una **leyenda** se repite sin apoyo o contra la evidencia.
 
-### Actuar sobre ruido
+![Cuatro cuadrantes que ordenan afirmaciones sobre Gutenberg según estén documentadas, inferidas, discutidas o sean leyenda](../../../assets/diagramas/clases/42-05-3.svg)
 
-Una semana mala puede ser azar. Si cambias el precio, la promoción y la entrega cada vez que un número baja, nunca sabrás qué funcionó. Antes de reaccionar, pregunta: ¿está fuera de la variación habitual?, ¿se repite?, ¿hay una causa conocida, como un feriado? Una regla útil es actuar de forma reversible ante la primera señal y de forma más firme si persiste.
+El cuadro aplica las cuatro categorías a Gutenberg. Se ve que una atribución muy aceptada puede seguir siendo inferida y que lo discutido no es lo mismo que lo falso. Sostiene la idea de que cada frase sobre el pasado tiene un grado de apoyo que conviene declarar. Deja de valer si se toma como lista cerrada: un hallazgo de archivo o un análisis material puede mover una afirmación de un cuadrante a otro.
 
-### Comparar contra el plan, no solo contra ayer
+Un ejemplo de leyenda: que Gutenberg se arruinó por completo y murió en la miseria. Perdió el pleito y con él material, pero hay indicios de actividad posterior, y en 1465 el arzobispo de Maguncia le concedió un reconocimiento con beneficios materiales. La historia del genio traicionado es más dramática que los documentos.
 
-Un número sin referencia no se puede juzgar. Las referencias habituales son tres: el **periodo anterior**, el **mismo periodo del año anterior** y el **plan**. Cada una responde a una pregunta distinta. La primera dice si algo cambió hace poco; la segunda ayuda a separar la estacionalidad; la tercera dice si el título va como se esperaba cuando se decidió la tirada.
+### La difusión del oficio
 
-Para que la referencia del plan exista, alguien tuvo que escribirlo. En Faro de Tinta, cada lanzamiento lleva una línea: «esperamos vender tantos ejemplares netos en los primeros noventa días y tantos en el primer año, con tales supuestos». No es una promesa, es una hipótesis que permite aprender. Si el panel solo compara con la semana anterior, un libro que desde el principio va a la mitad de lo previsto puede pasar como estable.
+El oficio salió pronto de Maguncia, llevado en buena parte por impresores alemanes que viajaban. En las décadas siguientes hubo talleres en ciudades de Italia, Francia, los Países Bajos, España, Inglaterra y otros lugares. El saqueo de Maguncia en 1462, en un conflicto por el arzobispado, suele citarse entre los motivos de la dispersión de artesanos; es razonable, pero no fue la única causa, porque la demanda y las oportunidades comerciales empujaban en la misma dirección.
 
-Cuando el plan resulta muy equivocado, no lo borres ni lo reescribas. Guarda la versión original y añade la revisión con su fecha y motivo. Así el panel muestra tanto el desempeño del libro como la calidad de tus previsiones.
+La clase Incunables y primeros impresores estudia esos talleres. Retén que un invento se propaga cuando hay personas que saben hacerlo, herramientas que se pueden transportar o reconstruir y clientes que paguen.
 
-### Agregar y desagregar sin perder información
+### Cómo recibieron la técnica quienes copiaban
 
-La vista resumen suma. Sumar esconde. Un total de ventas estable puede ocultar que un título sube y otro cae en la misma cantidad. Por eso, junto a cada total, permite ver su composición: los títulos que más suben, los que más bajan y los que no tienen dato. Las filas «sin dato» merecen estar a la vista. Un título que desaparece de la tabla porque la librería no liquidó parece vender cero y no lo es.
+Es fácil imaginar una pelea entre copistas e impresores con un vencedor inmediato. La situación fue más mezclada. Hubo quienes desconfiaron de los impresos, por sus errores o porque los consideraban menos dignos. El abad Juan Tritemio escribió a finales del siglo quince un elogio de los copistas en el que defendía que la copia a mano seguía teniendo valor; el texto, significativamente, se difundió impreso. Otras personas del oficio del manuscrito pasaron a trabajar con los impresores, iluminando, rubricando, corrigiendo o diseñando letras.
 
-Define también la unidad de agregación. ¿Se agrupa por obra, por formato, por ISBN? En una alerta de stock importa el formato físico concreto. En un resumen de ingresos por obra, quizá la agrupación de formatos. Dilo en el encabezado y mantenlo.
+De ahí puedes sacar una pauta útil para pensar los cambios técnicos de tu propio tiempo. Cuando aparece una técnica, las posturas no se reparten en dos bandos limpios: la misma persona puede criticarla y usarla. Describe lo que cada cual hizo, además de lo que dijo.
 
-### Los plazos de cada fuente en la práctica
+### Qué cambia según tu papel
 
-Imagina que el lunes reúnes ventas de cuatro vías. La web propia llega hasta el domingo. Las ferias, hasta la última realizada. La distribuidora, hasta el cierre del mes anterior. Una plataforma de autopublicación o de libros digitales entrega cifras con su propio calendario: algunas ventas aparecen en uno o dos días, mientras los ingresos definitivos se conocen al cierre del mes y los pagos aún después. Si sumas todo sin distinguir, el total es una mezcla de fechas.
+Como **lector**, das por hecho que todos los ejemplares de tu novela son iguales; es una propiedad construida. Como **autor**, piensa que una errata impresa vive tanto como la tirada. Como **editor**, haces la cuenta de costo fijo cada vez que decides una edición. Como **responsable de producción**, ejecutas en software pasos que antes eran físicos: componer, justificar, imponer. Los nombres de muchas cosas que manejas, como caja, cuerpo, interlínea, vienen de ese taller.
 
-Dos soluciones son razonables. La primera es presentar cada canal por separado con su corte y no sumar. La segunda, sumar solo hasta la fecha que todas las fuentes cubren, aunque sea más antigua, y mostrar aparte lo reciente como señal provisional. La peor es sumar y callar, porque el panel dará por caída una venta que simplemente no ha llegado.
+### El vocabulario del taller que todavía usas
 
-### Probar el panel con datos imposibles
+Varias palabras de cualquier programa de maquetación nacieron junto a los tipos de metal. La **caja alta** y la **caja baja** designan las mayúsculas y las minúsculas porque, en la disposición tradicional de las cajas de los talleres, unas quedaban arriba y otras abajo. El **interlineado** se llama así por las tiras de metal que se intercalaban entre líneas para separarlas. El **cuerpo** de la letra era la medida física de la pieza, y por eso dos tipos del mismo cuerpo pueden verse de distinto tamaño: el dibujo de la letra no tiene por qué ocupar toda la cara. Una **fuente** o **póliza** era un surtido completo de piezas de un tipo y tamaño, con muchas más unidades de las letras frecuentes que de las raras.
 
-Antes de usarlo, somételo a pruebas. Pon un stock de cero, una devolución mayor que la entrega, una semana sin ventas y un título nuevo sin historia. Observa qué muestra. Las divisiones por cero deben presentarse como «sin venta registrada», no como error ni como un número enorme. Un título sin historia no debe disparar la alerta de caída. Una devolución mayor que la entrega del periodo debe marcarse como desfase, no como éxito negativo.
+Esa última idea explica una restricción que hoy no sientes. Con un surtido limitado, el taller no podía tener compuestas a la vez todas las páginas de un libro largo: componía una parte, la imprimía, deshacía las páginas y devolvía las letras a la caja para seguir. Por eso el cajista y los prensistas tenían que coordinar su ritmo, y por eso corregir una línea tarde podía obligar a recorrer las siguientes y, a veces, la página entera.
 
-Estas pruebas tardan poco y evitan que la primera falla del panel aparezca en la reunión, delante de quienes decidirán si confían en él. Anota cada prueba y su resultado en la pestaña de documentación.
-
-### Cuando el panel contradice lo que se sabe
-
-A veces el número dice una cosa y la librera otra. No resuelvas el conflicto automáticamente en favor del panel. Revisa primero la carga: ¿se importó el archivo correcto?, ¿hubo una fila duplicada?, ¿cambió el nombre del título en la fuente? Si la carga está bien, considera que la persona puede saber algo que el dato no ve, como una entrega que aún no se registra o un pedido anticipado. La respuesta correcta es comprobar, no elegir el que suena más firme.
-
-### Quién es dueño de cada número
-
-Para cada indicador nombra a dos personas, aunque sea la misma en una editorial diminuta: quien lo **carga** y quien **actúa** ante su alerta. Si nadie actúa, la alerta es ruido; si nadie carga, el dato envejece. Cuando la persona que carga está ausente, debe existir una instrucción escrita para que otra lo haga. Un panel que solo entiende quien lo construyó deja de funcionar el día que se va.
-
-Un buen ejercicio de relevo: entrega el panel y las fichas a alguien que no participó y pídele que actualice una semana. Cada duda que aparezca es una línea que falta en la documentación.
-
-### Qué no debería estar en el panel
-
-No toda curiosidad merece una casilla. Seguidores en redes, reseñas sueltas, comentarios o premios pueden ser relevantes para otras conversaciones, pero raramente disparan una decisión semanal. Si se incluyen, deben estar en una zona de contexto claramente separada, sin alerta. Tampoco deben estar cifras que no puedas sostener, como una participación de mercado calculada con supuestos frágiles: en un panel, el número pierde sus advertencias y parece un hecho.
-
-### Riesgos de privacidad y de acceso
-
-Un panel puede contener nombres de clientes, correos o ventas por autor, datos que no todos deben ver. Define quién puede abrirlo y muestra datos agregados cuando no haga falta el detalle. Las cifras de regalías de un autor no deben quedar a la vista de quien no las necesita. El tratamiento de datos personales depende de la ley aplicable y la clase de ética lo trata.
-
-### Versiones del panel y memoria
-
-Guarda una copia del panel en cada revisión, con la fecha en el nombre. No para llenar carpetas, sino para responder preguntas que aparecerán: ¿qué sabíamos cuando decidimos reimprimir?, ¿el dato estaba mal o la decisión fue precipitada? Sin copias, los datos corregidos reescriben el pasado y parece que siempre se supo lo que hoy se sabe.
-
-Una hoja de cambios acompaña esas copias: «se cambió la fórmula de días de stock de doce semanas a ocho», «se agregó el canal de ferias», «la distribuidora cambió el formato del archivo». Quien lea la serie dentro de un año agradecerá saber dónde hay un salto artificial.
-
-### Un panel para una sola persona
-
-Un autor o una microeditorial no necesitan reunión ni jerarquías, pero sí la disciplina de fondo. Basta una hoja con cuatro o cinco casillas, una nota de decisiones al pie y un día fijo del mes. La ventaja de trabajar solo es la rapidez; el riesgo es que nadie cuestione una lectura optimista. Una forma de compensarlo es escribir antes de abrir el panel qué esperas ver, y comparar luego. La diferencia entre lo esperado y lo observado enseña más que el número mismo.
-
-### La caja: el indicador que más se olvida
-
-Una editorial puede vender bien y quedarse sin dinero para la siguiente imprenta, porque cobra tarde y paga antes. Por eso el panel de Faro de Tinta incluye dinero **cobrado** y **por cobrar** con sus fechas previstas, junto a los pagos comprometidos: imprenta, anticipos, regalías y servicios. La pregunta no es cuánto se vendió, sino si lo que entrará en las próximas semanas cubre lo que hay que pagar.
-
-No hace falta una contabilidad completa para ver una tensión. Una tabla con tres columnas, semana, entradas esperadas y salidas comprometidas, y un saldo proyectado, avisa de los meses difíciles. Las entradas esperadas son estimaciones: una liquidación puede retrasarse. Márcalas como tales y no las sumes a lo ya cobrado. Si el saldo proyectado baja de un mínimo acordado, la alerta pide una acción concreta, como mover la fecha de una reimpresión, negociar un plazo o aplazar un gasto. La clase de economía de la industria profundiza en los tiempos del dinero.
-
-### Tres formas de mostrar una tendencia
-
-Para un indicador que importa por su evolución, como las ventas de un título, puedes usar una **mini gráfica** de las últimas doce semanas al lado de la cifra, una **flecha** con el valor anterior escrito o una **tabla** de cuatro periodos. La mini gráfica muestra la forma; la flecha es compacta pero invita a exagerar cambios pequeños; la tabla es la más exacta y la que más ocupa. Elige según la decisión: si lo que importa es si hay caída sostenida, la forma es esencial. Nunca uses una flecha sin decir respecto de qué.
-
-### Mantener y retirar indicadores
-
-Cada cierto tiempo, por ejemplo cada seis meses, revisa el panel: ¿qué alertas nunca se activan?, ¿cuáles se activan siempre?, ¿qué indicador no ha producido ninguna decisión? Retira lo que no sirve. Cambiar un indicador es legítimo, pero registra la fecha del cambio para no comparar series distintas.
+Cuando en tu programa añades una frase y todo el capítulo se reacomoda en un instante, disfrutas de algo que en el taller costaba horas. La decisión editorial de fondo se conserva: a partir de cierto momento del proceso, cada cambio es caro porque arrastra a otros. Fijar ese momento, y avisar al autor, sigue siendo parte del oficio.
 
 ## Ejemplo guiado
 
-### Caso: el panel de Faro de Tinta
+### Caso 1: la diapositiva de Matías
 
-Datos inventados.
+El texto es ficticio.
 
-**Antes.** Treinta y dos columnas, sin fichas, colores sin leyenda.
+> «Gutenberg inventó la imprenta en 1440 y así nacieron los libros. Antes solo había manuscritos que nadie podía leer».
 
-**Paso 1: decisiones.** Lucía escribe las cinco decisiones y descarta veintidós columnas que no conectan con ninguna.
+**Paso 1, detectar problemas.** «Inventó la imprenta» omite antecedentes; 1440 es una fecha convencional de ensayos, no un acto documentado de invención; los libros existían; los manuscritos sí se leían.
 
-**Paso 2: ocho indicadores.** Redacta las fichas.
+**Paso 2, precisar el objeto.** Lo que se asocia a Gutenberg es un sistema europeo de impresión con tipos móviles metálicos, tinta adecuada y prensa, puesto en práctica en Maguncia a mediados del siglo quince.
 
-**Paso 3: umbrales.** Para devolución, revisión si supera el 25 % en los seis primeros meses. Para días de stock, alerta si es menor que 60, porque el plazo de reposición es de 42 días más un colchón.
+**Paso 3, reescribir.**
 
-**Paso 4: vista.** Una tabla por título, con alertas en texto.
+> «Hacia 1450, en Maguncia, Gutenberg y su taller lograron imprimir libros con letras de metal reutilizables. En Asia ya se imprimía desde siglos antes, con madera y también con tipos. No sabemos que él conociera esas técnicas».
 
-| Título (ficticio) | Netas 4 sem. | Días de stock | Devolución | Alerta |
-| --- | --- | --- | --- | --- |
-| Faros del sur | 60 | 180 | 10 % | Sin alerta |
-| Mareas lentas | 30 | 300 | 40 % | Devolución alta: revisar entregas |
-| Cuaderno de boyas | 36 | 54 | 5 % | Stock corto: preparar presupuesto |
+**Paso 4, preparar la respuesta a las preguntas.** Para «¿antes no había libros?», Matías mostrará su códice casero. Para «¿y en China?», una línea de tiempo con el sutra de 868, los tipos descritos por Shen Kuo y el *Jikji*.
 
-**Paso 5: lectura.** Para *Cuaderno de boyas*, 54 días son menos que el umbral de 60. Los 54 salen de 70 ejemplares en stock a 36 ventas en 28 días, es decir 1,29 al día. Con un plazo de reposición de 42 días, queda un margen de unos 12 días para decidir.
+**Paso 5, comprobar.** Pide a cada estudiante clasificar tres frases como documentadas, inferidas o legendarias y justificar una.
 
-**Después.** El lunes, la reunión dura veinte minutos y quedan dos acciones con nombre: pedir presupuesto antes del miércoles y llamar a la distribuidora sobre las devoluciones antes del viernes.
+**Antes y después.** La primera diapositiva no admitía preguntas. La segunda las provoca y ofrece con qué contestarlas.
 
-**Paso 6: comprobar.** El lunes siguiente se anota que el presupuesto llegó y que la distribuidora atribuye la devolución a una entrega inicial grande. La segunda afirmación queda como «declarada por la distribuidora», sin verificar.
+### Caso 2: ¿imprimir o copiar un boletín?
 
-### Una ficha completa, como muestra
+Situación y unidades inventadas. Una asociación quiere distribuir un boletín de una hoja. Preparar la impresión en un taller cuesta 30 unidades y cada copia, 0,1. Fotocopiar no tiene preparación y cuesta 0,4 por copia.
 
-Texto ficticio del panel de Lucía:
+**Paso 1.** Plantear: taller, 30 más 0,1 por copia; fotocopia, 0,4 por copia.
 
-> **Indicador:** Devolución acumulada del lanzamiento.
-> **Pregunta:** ¿entregamos más de lo que el canal puede vender?
-> **Fórmula:** ejemplares devueltos desde el lanzamiento dividido por entregados desde el lanzamiento.
-> **Fuente:** planilla de movimientos, hoja «devoluciones». **Periodo:** desde el lanzamiento.
-> **Frecuencia:** mensual. **Carga:** Lucía. **Actúa:** quien lleve ventas.
-> **Umbral:** revisar si supera el 25 % dentro de los seis primeros meses.
-> **Acción:** pedir detalle por cliente; ajustar la próxima entrega.
-> **Límite:** provisional los primeros tres meses; no muestra la causa.
+**Paso 2.** Igualar: la diferencia por copia es 0,3, y 30 dividido por 0,3 da 100.
 
-Fíjate en que el límite forma parte de la ficha. Cuando alguien vea un 10 % a las cinco semanas, sabrá que no es una buena noticia consolidada.
+**Paso 3.** Decidir: con menos de cien copias conviene fotocopiar; con más, el taller.
 
-### Caso breve: un autor autopublicado
+**Paso 4.** Añadir lo que la cuenta no ve: plazos, calidad, posibilidad de corregir entre tandas y riesgo de que sobren.
 
-Tomás Vidal, ficticio, construye un panel de cuatro casillas: unidades por formato, ingreso estimado, ingreso confirmado y gasto en promoción. Separa estimado de confirmado porque sus plataformas advierten que las cifras pueden cambiar antes del cierre. Cuatro es suficiente: cuando alguien le sugiere añadir seguidores, pregunta qué decisión cambiaría y no encuentra ninguna.
+**Comentario.** Es la misma estructura que separaba al copista del impresor. Las cifras son inventadas; antes de decidir en la realidad hay que pedir presupuestos.
 
 ## Práctica
 
-### Taller: panel de una hoja
+### Taller: tipos de goma y diagrama
 
-**Materiales.** Hoja de cálculo y los datos de la clase de indicadores.
+**Materiales.** Gomas de borrar o trozos de corcho, un cúter con protección, tinta de sello o témpera espesa, una tabla pequeña y un libro pesado como prensa, papel, regla, cronómetro. Si prefieres no cortar, usa letras adhesivas en relieve o sellos ya hechos.
 
-**Tiempo.** 110 minutos.
+**Tiempo.** Unos 120 minutos.
 
-1. **Decisiones (15 min).** Lista las decisiones recurrentes y su frecuencia.
-2. **Indicadores (20 min).** Elige ocho y redacta sus fichas.
-3. **Datos (15 min).** Crea la pestaña de datos con fecha de corte.
-4. **Cálculos (20 min).** Construye las fórmulas sin números escritos a mano.
-5. **Vista (20 min).** Diseña la hoja con alertas en texto.
-6. **Prueba de minuto (10 min).** Pide a otra persona que diga qué haría.
-7. **Rutina (10 min).** Define día, asistentes, duración y registro de acciones.
+1. **Punzones (30 min).** Talla las letras de una palabra de cuatro o cinco, en espejo. Corta siempre alejando la hoja de tus dedos.
+2. **Composición (10 min).** Ordénalas y sujétalas con una goma elástica. Anota qué error cometiste con la orientación.
+3. **Impresión (20 min).** Entinta y estampa diez veces. Numera las pruebas.
+4. **Corrección (10 min).** Cambia una letra después de la quinta copia y observa que ahora tienes dos estados de una misma tirada.
+5. **Cuentas (15 min).** Mide el tiempo de preparación y el tiempo por copia, compáralo con escribir la palabra a mano y calcula desde cuántas copias compensa tu sello.
+6. **Diagrama (20 min).** Dibuja el proceso histórico en siete pasos, indicando qué problema resuelve cada uno.
+7. **Párrafo de certeza (15 min).** Escribe cuatro frases sobre Gutenberg, una por categoría.
 
-**Entregables.** Archivo de hoja de cálculo con cuatro pestañas y `panel.md` con las ocho fichas.
-
-**Criterio para revisarte.** Antes de cerrar, responde por escrito: ¿qué haría distinto si cada alerta saltara mañana?, ¿qué dato está más atrasado y lo sé mostrar?, ¿podría otra persona actualizar la hoja sin llamarme? Si alguna respuesta es «no sé», vuelve a la ficha correspondiente. El taller no termina cuando la hoja se ve ordenada, sino cuando alguien más puede usarla para decidir.
-
-**Si trabajas en equipo.** Repartan los papeles: una persona carga los datos, otra los revisa contra el origen y una tercera actúa como quien decide. Cambien de papel a la semana siguiente. Así cada quien descubre qué información le falta desde su lugar, y las fichas mejoran con preguntas reales en vez de con suposiciones sobre lo que otros necesitan.
+**Entregables.** `proceso-imprenta.md` con el diagrama, las cuentas y el párrafo; `pruebas-impresas.jpg`.
 
 ## Ejercicios
 
-### 1. Quitar lo que sobra
+### 1. Ordena el taller
 
-Toma una lista de quince métricas inventadas, como visitas, seguidores, unidades, devolución, correos enviados. Reduce a ocho con justificación.
+Ordena: distribuir tipos, entintar, grabar punzón, imponer, fundir, componer líneas, presionar, golpear la matriz.
 
-**Criterio de aceptación:** cada eliminada tiene motivo y cada conservada una decisión. **Pista:** pregunta qué harías si bajara a cero.
+**Criterio de aceptación:** orden correcto y una dependencia explicada. **Solución comentada:** punzón, matriz, fundición, composición, imposición, entintado, presión y distribución; sin matriz no hay tipos iguales.
 
-### 2. Ficha completa
+### 2. Clasifica afirmaciones
 
-Escribe la ficha de «ventas directas» con los once campos.
+Clasifica: «Fust demandó a Gutenberg en 1455»; «Gutenberg imprimió la Biblia de 42 líneas»; «usó exactamente el molde descrito en manuales posteriores»; «nadie había pensado antes en imprimir».
 
-**Criterio:** otra persona calcula el mismo número. **Solución comentada:** la fórmula debe decir qué canales incluye, si resta reembolsos y con qué fecha, de compra o de cobro.
+**Criterio:** categoría y razón. **Pista:** el pleito está en un acta; la última contradice los testimonios asiáticos y la xilografía europea.
 
-### 3. Umbral con variación
+### 3. Punto de equilibrio
 
-Las ventas semanales de un título fueron 22, 31, 27, 35, 24, 29. ¿Pondrías alerta bajo 28?
+Preparación 600, costo por copia 1, copia manual 25. Calcula desde cuántos ejemplares conviene imprimir y explica qué supuesto podría cambiar el resultado.
 
-**Criterio:** razonas con la variación. **Solución comentada:** no; los valores oscilan entre 22 y 35 y tres de seis quedan por debajo de 28, así que la alerta saltaría por azar. Un umbral inferior a 20 o una media móvil serían más sensatos.
+**Criterio:** ecuación y supuesto. **Solución comentada:** 600 dividido por 24 da 25; con 26 o más conviene imprimir, siempre que se vendan.
 
-### 4. Indicador perverso
+### 4. Madera contra tipos
 
-Describe un indicador de desempeño que empuje a una conducta dañina y su contrapeso.
+Describe un proyecto en el que la tabla tallada sea mejor que los tipos móviles.
 
-**Criterio:** el contrapeso mide el daño concreto. **Pista:** piensa en entregas, novedades o seguidores.
+**Criterio:** se apoya en reimpresión, escritura o imagen. **Pista:** una estampa que se vende poco a poco durante años.
 
-### 5. Accesibilidad
+### 5. Errores multiplicados
 
-Convierte una tabla que solo usa rojo y verde en una que se entienda en blanco y negro.
+Compara las consecuencias de una errata en una copia manuscrita y en una tirada de quinientos, y propone dos momentos para detectarla.
 
-**Criterio:** todas las alertas se leen sin color. **Pista:** añade texto o símbolo y una leyenda.
+**Criterio:** menciona prueba antes de tirar y corrección durante la tirada. **Pista:** la fe de erratas es un tercer recurso.
+
+### 6. Titular honesto
+
+Escribe un titular de no más de doce palabras para la clase de Matías sin usar «primero», «inventó la imprenta» ni «cambió todo».
+
+**Criterio:** dice algo verificable. **Solución posible:** «Maguncia, 1450: letras de metal para imprimir libros en serie».
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Decenas de casillas que nadie mira | Se partió de los datos disponibles | Empieza por decisiones y aplica la regla de canje |
-| Dos personas obtienen números distintos | Faltan fichas de definición | Escribe fórmula, fuente y periodo |
-| Alarmas constantes que se ignoran | Umbral dentro de la variación normal | Ajusta con la historia del indicador |
-| Cifras de fechas distintas mezcladas | No hay fecha de corte | Muestra el corte de cada dato |
-| Solo color para las alertas | Diseño sin accesibilidad | Añade texto y símbolo |
-| Se actúa y nunca se revisa | No hay registro de acciones | Columna de acción, responsable y fecha |
+| Atribuir a Gutenberg la invención de la imprenta en general | Relato popular del inventor único | Precisa que se trata de tipos móviles metálicos en Europa |
+| Decir que copió a China o Corea | Se supone conexión a partir de la precedencia | Afirma la precedencia y que la transmisión no está demostrada |
+| Reducir el invento a la prensa | La prensa es la pieza más visible | Describe el sistema completo |
+| Creer que todos los ejemplares eran idénticos | Se proyecta la industria actual | Menciona las correcciones en prensa |
+| Pensar que el manuscrito desapareció enseguida | Se imagina un corte | Señala la convivencia durante generaciones |
+| Imprimir es siempre más barato | Se olvida el costo fijo | Calcula el punto de equilibrio |
+| Dar cifras de tirada como exactas | Las estimaciones pierden su cautela al copiarse | Escribe «se estima» y la fuente |
 
-El error más grave es el panel que se actualiza con esfuerzo y no cambia ninguna decisión: consume horas y da sensación de control. El segundo es premiar un solo número sin contrapeso, que produce la conducta que no querías. Ambos se revisan preguntando cada trimestre qué decisión cambió gracias al panel.
+El error del inventor solitario es el más resistente porque es cómodo: una persona, una fecha, una consecuencia. El remedio no consiste en quitarle mérito a Gutenberg, sino en describirlo con más exactitud: reunió, adaptó y perfeccionó técnicas, con socios, capital prestado y trabajadores cuyos nombres en buena parte no conocemos.
+
+El segundo más frecuente es confundir precedencia con influencia. Que algo ocurriera antes en otro lugar no prueba que causara lo posterior. Necesitas un camino documentado.
 
 ## Autoevaluación
 
-**1. ¿Por dónde empieza el diseño de un panel?**
+**1. ¿Qué diferencia hay entre xilografía y tipos móviles?**
 
 <details><summary>Respuesta</summary>
 
-Por las decisiones que se toman con regularidad. Luego se busca el indicador que las apoye; no al revés.
+En la xilografía se talla la página entera en un bloque; con tipos móviles se arma a partir de piezas sueltas que luego se reutilizan.
 
 </details>
 
-**2. ¿Qué es un indicador adelantado? Da un ejemplo y su riesgo.**
+**2. ¿Para qué sirven la matriz y el molde?**
 
 <details><summary>Respuesta</summary>
 
-Una señal que anticipa un resultado, como los pedidos anticipados. Su riesgo es que sea optimista o ruidosa, por ejemplo un pedido grande que luego se devuelve.
+Para producir muchas piezas iguales de cada letra, con altura constante y anchura adecuada a cada signo.
 
 </details>
 
-**3. ¿Por qué un panel necesita fecha de corte?**
+**3. ¿Por qué hacía falta una tinta distinta de la de escribir?**
 
 <details><summary>Respuesta</summary>
 
-Porque sus datos llegan con ritmos distintos y mezclarlos sin fecha crea una imagen falsa de simultaneidad.
+Porque la tinta acuosa no se adhiere bien al metal; se necesitaba una preparación espesa de base oleosa.
 
 </details>
 
-**4. ¿Qué debe decir una alerta?**
+**4. ¿Qué es el costo fijo en una edición impresa?**
 
 <details><summary>Respuesta</summary>
 
-Qué pasa y qué hacer, con texto además de color, y quién y cuándo revisa.
+El gasto previo al primer ejemplar, como tipos, composición y preparación. Se reparte entre los ejemplares vendidos.
 
 </details>
 
-**5. ¿Qué es la trazabilidad en un panel?**
+**5. ¿Qué documento de 1455 es clave y qué muestra?**
 
 <details><summary>Respuesta</summary>
 
-Poder abrir cada cifra hasta el cálculo, los datos y el archivo original, con sus definiciones.
+El acta del pleito entre Fust y Gutenberg, conocida como instrumento de Helmasperger: muestra préstamos, gastos y una empresa de libros.
 
 </details>
 
-**6. ¿Cómo evitas actuar sobre ruido?**
+**6. ¿Se puede afirmar que Gutenberg se inspiró en la imprenta coreana?**
 
 <details><summary>Respuesta</summary>
 
-Comparando con la variación habitual, comprobando persistencia y causas conocidas, y actuando primero de forma reversible.
+No con la evidencia habitual. La impresión coreana con tipos metálicos es anterior, pero no está demostrada la transmisión.
 
 </details>
 
-**7. ¿Cuándo debe retirarse un indicador?**
+**7. ¿Por qué dos ejemplares de una misma edición antigua pueden diferir?**
 
 <details><summary>Respuesta</summary>
 
-Cuando no ha apoyado decisiones, cuando su alerta nunca o siempre salta, o cuando ya no corresponde al modelo de negocio. Se anota la fecha del cambio.
+Porque se corregía mientras se imprimía y las hojas ya tiradas se aprovechaban, además de las intervenciones a mano posteriores.
+
+</details>
+
+**8. ¿Cómo contestarías «antes de Gutenberg no había libros»?**
+
+<details><summary>Respuesta</summary>
+
+Con ejemplos: códices manuscritos en Europa y libros impresos con madera en Asia. Lo que cambió en Europa fue la forma de producir copias en serie.
 
 </details>
 
@@ -403,82 +356,74 @@ Cuando no ha apoyado decisiones, cuando su alerta nunca o siempre salta, o cuand
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Panel de control | dashboard | Vista con pocos indicadores para seguir un negocio. |
-| Umbral | threshold | Valor que activa una revisión. |
-| Indicador adelantado | leading indicator | Señal previa a un resultado. |
-| Indicador rezagado | lagging indicator | Medida de lo ya ocurrido. |
-| Fecha de corte | cut-off date | Momento hasta el que llegan los datos. |
-| Alerta | alert | Señal de que algo requiere atención. |
-| Ficha de indicador | metric definition | Documento con fórmula, fuente y responsables. |
-| Contrapeso | counter-metric | Indicador que vigila el daño de otro. |
-| Trazabilidad | traceability | Camino de cada cifra hasta su origen. |
+| Xilografía | woodblock printing | Impresión a partir de una tabla tallada en relieve. |
+| Tipo móvil | movable type | Pieza suelta y reutilizable con un signo en relieve. |
+| Punzón | punch | Barra con la letra grabada en relieve que sirve para hacer la matriz. |
+| Matriz | matrix | Pieza con la letra hundida de la que se funden tipos. |
+| Molde de mano | hand mould | Instrumento ajustable para fundir tipos. |
+| Componedor | composing stick | Regla donde se arman las líneas. |
+| Forma | forme | Conjunto de páginas compuestas y fijadas en un marco para imprimir. |
+| Imposición | imposition | Disposición de las páginas para que queden en orden al plegar. |
+| Tirada | print run | Número de ejemplares impresos de una vez. |
+| Costo fijo | fixed cost | Gasto que no depende del número de ejemplares. |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** panel de una hoja con ocho indicadores, definiciones, fuente, frecuencia y una decisión que cada uno apoya.
+El artefacto es `proceso-imprenta.md`: un diagrama del proceso de impresión con tipos móviles y un párrafo que separa hechos documentados de leyenda.
 
 Lista de verificación:
 
-- Ocho indicadores, cada uno con ficha completa.
-- Cada indicador apoya una decisión escrita.
-- Fecha de corte visible.
-- Alertas comprensibles sin color.
-- Ningún número del panel está escrito a mano.
-- Rutina de revisión con registro de acciones.
+- El diagrama incluye punzón, matriz, fundición, composición, entintado, presión y distribución.
+- Cada paso dice qué problema resuelve.
+- El párrafo marca cada afirmación como documentada, inferida, discutida o legendaria.
+- Se mencionan antecedentes asiáticos sin afirmar transmisión no probada.
+- Las cifras van como estimaciones y con fuente.
+- Las cuentas del taller declaran sus supuestos.
+- El uso de inteligencia artificial queda anotado.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Tabla de datos sin decisiones ni definiciones |
-| Suficiente | Ocho indicadores con ficha, decisión y alertas |
-| Sólido | Además, trazabilidad, umbrales razonados, contrapesos y prueba con otra persona |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Proceso | Solo menciona la prensa | Pasos completos en orden | Explica dependencias y reutilización |
+| Certeza | Todo como hecho | Distingue hecho y leyenda | Usa cuatro categorías con razones |
+| Contexto | Inventor aislado | Antecedentes citados | Explica qué condiciones europeas influyeron |
 
 ## Límites
 
-Un panel no reemplaza la conversación ni el criterio. Muestra lo medible y deja fuera buena parte de lo que justifica un libro. No existe un conjunto de indicadores válido para todas las editoriales. Las condiciones de las plataformas y la forma en que calculan sus informes cambian; verifica la vigencia.
+La clase no reconstruye en detalle el taller de Maguncia, sobre el que hay una bibliografía técnica especializada y puntos abiertos. No trata a fondo la historia de la impresión en China, Corea o Japón, que merece estudio propio. El cálculo de costos es un modelo didáctico y omite intereses, plazos, devoluciones y gastos de distribución.
 
-Los paneles con datos de clientes o autores requieren control de acceso y respeto de la ley aplicable; nada de esto es asesoría legal. Si usas inteligencia artificial para generar fórmulas o resumir alertas, declara su uso y comprueba cada resultado, porque puede inventar causas. En accesibilidad, cuida contraste, encabezados de tabla y texto en las alertas. Las capturas del panel no deben circular con datos personales.
+Sobre la inteligencia artificial: los asistentes suelen mezclar fechas y añadir anécdotas sobre Gutenberg con gran aplomo. Contrasta cada una antes de usarla y declara el uso. Sobre ética: citar antecedentes de otras culturas no es un gesto decorativo, sino exactitud. Sobre derechos: las imágenes de ejemplares conservados tienen condiciones de reutilización propias; revísalas, porque depende de la institución y de la ley aplicable. Sobre seguridad y accesibilidad: el taller usa cuchillas, así que puede sustituirse por sellos ya hechos; acompaña tu diagrama con una versión en texto.
 
-### ¿Hace falta un programa especial?
+### ¿Cuál es el libro impreso más antiguo?
 
-No. Una hoja de cálculo bien ordenada basta para este volumen. Las herramientas especializadas ayudan con automatización y permisos, pero no eligen indicadores por ti.
+Depende de qué entiendas por libro y de qué se haya conservado. Para Asia se cita el *Sutra del diamante* de 868 como impreso fechado, con testimonios anteriores sin la misma fecha explícita. Para Europa con tipos metálicos, las obras de Maguncia.
 
-### ¿Cada cuánto debe revisarse el diseño?
+### ¿Trabajaba Gutenberg solo?
 
-Cuando cambie el negocio, por ejemplo al abrir un canal o al cambiar de distribuidora, y como mínimo una o dos veces al año. Cambiar el diseño cada semana impide aprender de la serie; no cambiarlo nunca lo deja midiendo un negocio que ya no existe.
-
-### ¿Y si nadie quiere abrirlo?
-
-Suele ser señal de que no responde una pregunta que alguien tenga. Pregunta a quien debería usarlo qué decidió la semana pasada y qué dato le faltó. Empieza por ahí, con dos o tres casillas, y crece solo cuando aparezca una necesidad real. Un panel pequeño que se usa vale más que uno completo que se admira.
-
-### ¿Un panel puede reemplazar el informe anual?
-
-No. El panel mira lo que exige atención ahora; el informe explica un periodo, discute causas y propone. Comparten datos y definiciones, pero responden preguntas distintas.
-
-### ¿Qué hago si los datos llegan tarde?
-
-Muestra la fecha, usa indicadores propios más recientes como complemento y decide con la prudencia que ese retraso exige.
+No. Los documentos mencionan socios, prestamistas y colaboradores, y una obra como la Biblia requería varias personas en composición y prensa. Cuando hables de «la Biblia de Gutenberg», recuerda que el nombre resume un trabajo colectivo.
 
 ## Fuentes
 
-- W3C, Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2, criterios sobre uso del color y contraste (oficial, consultada el 2026-12-26).
-- Amazon KDP, ayuda sobre KDP Reports: plazos de actualización distintos por informe y cifras estimadas que pueden cambiar; verificar vigencia (oficial, consultada el 2026-12-26).
-- Google Play Books Partner Center, ayuda sobre informes: plazos y definiciones de informes de ventas e ingresos (oficial, consultada el 2026-12-26).
-- Edward Tufte, The Visual Display of Quantitative Information: principios de presentación clara de datos (sugerida, no consultada en esta versión).
-- Literatura de gestión sobre indicadores de desempeño y sus efectos no deseados: antecedente del problema de convertir un indicador en objetivo (sugerida, no consultada en esta versión).
+- Albert Kapr, *Johann Gutenberg: The Man and His Invention*. Qué respalda: la biografía y los documentos conocidos (sugerida, no consultada en esta versión).
+- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: las condiciones técnicas y económicas de la imprenta europea (sugerida, no consultada en esta versión).
+- Elizabeth L. Eisenstein, *La revolución de la imprenta en la Edad Moderna europea*. Qué respalda: la tesis sobre los efectos culturales de la impresión (sugerida, no consultada en esta versión).
+- Philip Gaskell, *A New Introduction to Bibliography*. Qué respalda: el proceso de taller en la imprenta manual (sugerida, no consultada en esta versión).
+- British Library, ficha y materiales sobre el *Sutra del diamante*. Qué respalda: la fecha del ejemplar impreso de 868 (sugerida, no consultada en esta versión).
+- Biblioteca Nacional de Francia, ejemplar del *Jikji*. Qué respalda: la impresión coreana con tipos metálicos de 1377 (sugerida, no consultada en esta versión).
+- Gutenberg-Museum de Maguncia, materiales divulgativos. Qué respalda: la demostración del proceso de impresión (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Indicadores de ventas y rotación y en Fuentes de datos editoriales, y sirve a Dirección y gerencia editorial. La mejora de su lectura continúa en Visualización de datos editoriales y sus fórmulas en Hojas de cálculo para editores.
+Lo que has armado conecta con Tipografía, diseño y producción física, donde composición, caja y justificación siguen vigentes en otra tecnología, y con Industrialización del libro, que mecanizará cada paso del diagrama. La distinción entre documentado y legendario te acompañará en todas las clases del bloque.
 
-La siguiente clase, Analítica de plataformas de autopublicación, examina los informes que entregan esas plataformas: qué definen, qué demoran y qué no muestran. Muchos de esos datos alimentan un panel, así que conviene entenderlos antes de confiar en ellos.
+El siguiente paso es Incunables y primeros impresores. Ya sabes cómo se imprimía; ahora toca ver cómo eran esos libros, quién los pagaba y por qué tantos talleres duraron poco. Lleva tu cálculo de punto de equilibrio: allí se convertirá en una cuestión de supervivencia.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.04](../../42/04/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.06 →](../../42/06/README.md)**
+**[← Clase 42.04](../../42/04/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.06 →](../../42/06/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

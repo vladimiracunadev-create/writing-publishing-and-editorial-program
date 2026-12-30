@@ -1,453 +1,404 @@
 <div align="center">
 
-# 📗 Clase 46.14 — Producción ejecutiva y financiamiento
+# 📗 Clase 46.14 — Dramaturgia teatral: estructura y espacio
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 14 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 14 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.13](../../46/13/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.15 →](../../46/15/README.md)**
+**[← Clase 46.13](../../46/13/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.15 →](../../46/15/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Showrunner: rol y responsabilidades viste a una persona que sostiene la visión y la operación de una serie. En Dirección de producción y plan de rodaje aprendiste a calcular días y recursos. Ahora la pregunta es anterior y más incómoda: ¿quién consigue que el proyecto exista y con qué dinero?
+Traes de las clases de guion la escena con objetivo, obstáculo y cambio, el subtexto, los personajes definidos por lo que hacen y la economía del cortometraje. Traes también un reflejo que aquí te va a estorbar: el de resolver las cosas con un corte. En una pantalla puedes pasar de la cocina a la carretera en un instante y mostrar en primer plano una mano que tiembla. En un escenario no hay corte que decida por ti ni primer plano. Hay un espacio, unas personas vivas y otras personas vivas que las miran.
 
-El caso conductor es ficticio. *El injerto* quiere pasar de corto casero a producción con equipo pagado. Marcela actúa como productora ejecutiva. Hay un borrador de presupuesto de un total que llamaremos 100 unidades, para no usar cifras de ningún país ni moneda. La autora de la novela, Carmen, debe autorizar la adaptación. Marcela puede aportar una parte propia; hay una convocatoria de fondo de cortometrajes cuyas bases debe leer; una plataforma local ha expresado interés en comprarlo antes de rodar, y un vivero podría patrocinar con especies y espacio.
+El caso conductor de la clase es una pieza breve inventada, *Número cuarenta y siete*. Ocurre en la sala de espera de una oficina de pensiones. Ofelia, de setenta años, espera desde la mañana. Damián, de treinta, funcionario recién contratado, debe cerrar la oficina a las cinco. Ofelia trae una carpeta y no quiere irse sin que alguien la mire. Damián no puede atenderla: el sistema está caído y tiene orden de no recibir documentos en papel. Dos personajes, una sala, una hora.
 
-Vas a producir `plan-financiamiento.md` con fuentes, montos supuestos y calendario de entrada. Es la evidencia de la clase.
+Vas a producir un archivo llamado `primer-acto.md` con el primer acto de una obra breve propia, sus acotaciones y un plano del espacio escénico dibujado o descrito. Conviene que tengas a mano una silla, una puerta cualquiera y una persona dispuesta a leer en voz alta contigo.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar las responsabilidades de la producción ejecutiva.
-2. Comparar fuentes de financiamiento por lo que exigen a cambio.
-3. Armar un plan con fuentes, montos, estado y supuestos declarados.
-4. Proyectar un calendario de cobros y pagos y detectar huecos de caja.
-5. Negociar con criterios claros sin comprometer lo que no puedes.
-6. Reconocer cómo la financiación puede condicionar el contenido.
-7. Informar a socios y financiadores con honestidad.
+1. Explicar qué cambia en la escritura cuando el público comparte el espacio y el tiempo con los intérpretes.
+2. Construir una situación teatral con una razón creíble para que los personajes permanezcan juntos.
+3. Escribir diálogo que funcione como acción, es decir, que intente conseguir algo del otro.
+4. Usar entradas, salidas y objetos para modificar la situación.
+5. Redactar acotaciones que informen sin usurpar el trabajo de dirección e interpretación.
+6. Dibujar un plano del espacio y comprobar con él que las acciones escritas se pueden hacer.
+7. Organizar un primer acto que termine dejando una pregunta que exija el segundo.
 
 ## Por qué importa
 
-Un guion sin dinero es un texto. Un proyecto con dinero mal organizado puede quedarse a medias, dejar deudas o impagos a quienes trabajaron. La producción ejecutiva responde por ambos resultados.
+El teatro es una escuela de rigor para cualquiera que escriba diálogo. Sin montaje, sin música que subraye y sin cambio de plano, una escena floja se nota enseguida: el público ve a dos personas que hablan sin que nada ocurra y empieza a mirar el programa. Aprender a sostener una sala obliga a preguntarse en cada página qué está en juego ahora.
 
-Además, cada fuente tiene condiciones. Un fondo pide informes y puede exigir que el gasto ocurra en cierto lugar; una preventa compromete fechas y entregas; un patrocinador puede querer su producto en pantalla. Si no se ven antes, se descubren cuando ya se rodó.
-
-Para quien escribe, saberlo permite entender por qué un productor pide cambios. Para quien edita o adapta, muestra cuánto pesa la autorización de los derechos al inicio.
+Además, el texto teatral tiene una vida larga y colectiva. Puede montarse muchas veces, por compañías que no conocerás, en espacios que no imaginaste. Si tu texto depende de un efecto que solo existe en tu cabeza, no viajará. Si tiene una situación clara y acciones jugables, cada montaje podrá encontrar su forma.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Producción ejecutiva | Reunir dinero, equipo y decisiones | Alguien responde por el conjunto |
-| Plan de financiamiento | Fuentes, montos y estado | Muestra cuánto falta de verdad |
-| Flujo de caja | Fechas de entrada y salida | Un proyecto con fondos puede quedar sin efectivo |
-| Condiciones | Lo que cada fuente exige | Afectan contenido, plazo y derechos |
-| Derechos | Permiso para producir | Sin ellos no hay proyecto |
-| Rendición | Informes y comprobantes | Sostiene la confianza y cumple contratos |
+| Presencia | Público y actores comparten el mismo tiempo | El ritmo no se arregla después |
+| Espacio | Lugar concreto con accesos y obstáculos | Genera acciones y conflictos |
+| Unidad | Restringir tiempo y lugar aumenta la presión | Hace creíble que nadie escape |
+| Diálogo | Hablar es intentar cambiar al otro | Sostiene la atención sin efectos |
+| Entradas y salidas | Alteran quién puede decir qué | Son los cortes del teatro |
+| Acotaciones | Indican lo necesario para entender | Orientan sin dirigir desde el papel |
 
 ## La idea, paso a paso
 
-### Qué hace la producción ejecutiva
+### Qué es un texto para la escena
 
-La **producción ejecutiva** reúne dinero, equipo y decisiones de alto nivel: define el plan de financiamiento, negocia con socios, asegura derechos, controla el presupuesto y responde por el resultado. El título se usa de formas distintas según el país y el formato: puede designar a quien aporta dinero, a quien lo consigue, a un showrunner o a una empresa. Por eso conviene escribir qué hace cada persona y qué puede firmar.
+Una obra escrita no es todavía teatro. El teatro ocurre cuando alguien, en un lugar, hace algo delante de alguien. El texto dramático es la propuesta que hace posible ese acontecimiento: quiénes hablan, qué dicen, qué hacen y en qué condiciones.
 
-No confundas la producción ejecutiva con la dirección de producción. La primera pregunta si el proyecto puede existir y a quién se le promete qué; la segunda, cómo se rueda.
+**Definición en contexto.** Llamaremos **texto dramático** a la escritura destinada a ser encarnada: un conjunto de réplicas y acotaciones que otros convertirán en presencia. La réplica es lo que dice un personaje en su turno. La **acotación** es la indicación que no se pronuncia: entradas, gestos necesarios, sonidos, cambios de luz.
 
-### La base: derechos y documentos
+La consecuencia principal es que escribes para intérpretes, no para lectores solamente. Una frase puede ser muy bella y ser indecible porque acumula incisos y deja sin aire a quien la pronuncia. La única manera de saberlo es oírla.
 
-Antes de pedir dinero hay que tener derecho a hacer la obra. Para *El injerto*, Carmen debe autorizar la adaptación por escrito, con territorio, plazo, medios y lo que puede hacerse con el resultado. Sin ese acuerdo, ningún fondo ni plataforma debería comprometerse, y quien aporte dinero estaría expuesto.
+### El tiempo que no se puede cortar
 
-Junto a los derechos: guion, sinopsis, plan, presupuesto, currículum de quienes participan, carta de intención de quienes quieran apoyar. Una **carta de intención** expresa interés; no suele obligar a pagar. No la cuentes como dinero.
+En una escena teatral continua, cinco minutos de acción son cinco minutos de sala. Si Ofelia tiene que rellenar un formulario, el público la verá rellenarlo. Eso puede ser insoportable o puede ser lo mejor de la obra: depende de que mientras tanto pase algo, por ejemplo que Damián mire el reloj, que ella pregunte cómo se escribe una fecha y que él, sin querer, empiece a ayudarla.
 
-![Cuatro niveles anidados de la producción ejecutiva, desde la idea y sus derechos hasta el control del dinero y los compromisos](../../../assets/diagramas/clases/46-14-1.svg)
+Puedes saltar en el tiempo, desde luego. Se hace con oscuros, cambios de luz, una canción, un personaje que narra o una simple convención declarada. Lo que no puedes es olvidar que cada salto es visible y tiene un coste. Un oscuro interrumpe la tensión y obliga a volver a construirla. Si tu primer acto de quince páginas tiene nueve oscuros, probablemente estás escribiendo una película.
 
-La figura ordena las capas. Sostiene que el financiamiento descansa en los derechos y el presupuesto, de modo que un problema abajo invalida lo de arriba. Deja de valer como orden temporal estricto: a menudo se buscan apoyos mientras se negocian derechos, siempre que se declare que están en trámite.
+**Ejemplo.** *Número cuarenta y siete* transcurre entre las cuatro y las cinco, sin cortes. El reloj de la sala está a la vista. El cierre no se anuncia como amenaza: el público ve avanzar las agujas. **Contraejemplo.** Una versión en la que se salta de la sala a la casa de Ofelia, a la oficina del jefe y a un recuerdo de juventud pide tres decorados y disuelve la presión, que era lo único que la historia tenía.
 
-### Fuentes habituales
+### Unidad de lugar y de acción
 
-**Aportes propios.** Dinero, equipos o trabajo de quienes producen. Flexibles, pero el riesgo recae en ellos. Decide por escrito cuánto estás dispuesto a perder.
+La tradición habla de unidades de acción, tiempo y lugar. Aristóteles, en la *Poética*, insiste sobre todo en la unidad de acción; las otras dos se convirtieron en preceptos en siglos posteriores, muy discutidos. No son obligaciones. Muchas obras mayores las ignoran.
 
-**Fondos públicos o privados de fomento.** Concursos con bases: gastos admitidos, plazos, cofinanciación exigida, informes. Se tratan en la clase siguiente.
+Aun así son una herramienta valiosa para aprender. Restringir el lugar te obliga a responder por qué nadie se va. Restringir el tiempo te obliga a que las cosas ocurran ahora. Restringir la acción, es decir, mantener un solo asunto central, te obliga a descartar lo que no empuja.
 
-**Preventa.** Una cadena, plataforma o distribuidor compra derechos antes de que la obra exista y paga, en todo o en parte, contra entregas. Condiciona calendario, formato y a veces contenido.
+La razón para permanecer es la pieza más importante. Puede ser física (una puerta cerrada, una tormenta), práctica (Ofelia perderá su turno si sale) o moral (Damián no se atreve a echarla). Las razones morales y prácticas suelen ser más ricas que las físicas, porque el personaje podría irse y decide no hacerlo, y esa decisión se renueva a cada minuto.
 
-**Coproducción.** Dos o más productoras comparten dinero, derechos y riesgo. Exige un contrato que reparta todo y decida quién manda en qué.
+### Deseo y diálogo como acción
 
-**Patrocinio y apoyo en especie.** Una empresa aporta dinero, bienes o servicios a cambio de visibilidad. El vivero puede prestar rosales y espacio; tiene valor, pero no paga sueldos.
+Sobre el escenario, hablar es hacer. Quien habla intenta convencer, asustar, seducir, apartar, retener, obtener una disculpa. Cuando una réplica solo informa, el intérprete no tiene nada que jugar.
 
-**Financiación colectiva.** Muchas personas aportan pequeñas cantidades, a menudo a cambio de recompensas. Requiere campaña, comisiones de la plataforma y entrega de lo prometido.
+![Capas anidadas de una escena teatral, desde el deseo que mueve a un personaje hasta la sala compartida con el público](../../../assets/diagramas/clases/46-14-1.svg)
 
-**Préstamos e inversión.** El dinero se devuelve o da participación en ingresos. No asumas ingresos que no puedes justificar.
+La figura muestra las capas de una escena, desde el deseo en el centro hasta la sala que las contiene. La conclusión que sostiene es que la réplica visible es la penúltima capa hacia dentro: la mueve un deseo y la recibe un espacio. Deja de valer como orden de escritura; muchas obras nacen de una imagen del espacio o de una voz, y el deseo se descubre después.
 
-![Tres columnas que comparan aportes propios, un fondo público y una preventa según lo que exigen a cambio](../../../assets/diagramas/clases/46-14-2.svg)
+Haz esta prueba. Junto a cada réplica escribe en el margen un verbo que diga qué intenta: «retrasar», «obtener compasión», «cerrar el tema». Si durante media página el verbo no cambia, la escena se ha estancado. Si no encuentras verbo, la réplica sobra o está ahí para informarte a ti.
 
-La comparación muestra tres fuentes según lo que piden a cambio. Sostiene que no hay dinero neutro: cambia la flexibilidad y las obligaciones. Deja de valer como descripción universal, porque cada acuerdo concreto puede ser más o menos estricto.
+**Ejemplo.** Damián: «Señora, el sistema no está funcionando». Intenta que se vaya sin tener que decirlo. Ofelia: «Yo tampoco funciono muy bien a esta hora, y sin embargo vine». Intenta que él la vea como persona. Ninguno de los dos expone su biografía, y ambos han atacado. **Contraejemplo.** Damián: «Como usted sabe, esta oficina atiende trámites de pensiones de lunes a viernes». Ofelia lo sabe. La frase no le hace nada.
 
-### Montos supuestos y estados
+El monólogo también es acción. Un personaje que habla solo, o al público, está intentando convencerse, decidir o justificarse. Si solo recuerda, el público escucha una anécdota.
 
-El plan de financiamiento es una tabla. Cada fila tiene fuente, monto, tipo (dinero o especie), estado, condiciones y fecha prevista de cobro. Los estados deben ser honestos: confirmado con documento, en negociación, postulado, solo posible.
+### El espacio como colaborador
 
-| Fuente | Monto (unidades) | Tipo | Estado | Condición principal |
-| --- | --- | --- | --- | --- |
-| Aporte de Marcela | 15 | Dinero | Confirmado | Límite de riesgo propio |
-| Fondo de cortos | 40 | Dinero | Postulado | Bases por leer y cumplir |
-| Preventa a plataforma local | 25 | Dinero | En negociación | Entrega y ventana exclusiva |
-| Vivero | 8 | Especie | Carta firmada | Crédito y cuidado de plantas |
-| Por cubrir | 12 | — | Sin fuente | |
+Antes de escribir, dibuja la planta. Un rectángulo basta: por dónde se entra, dónde está el público, qué muebles hay, qué se puede tocar. En la sala de Ofelia hay una fila de sillas, un mesón con un vidrio, un dispensador de números, un reloj, una puerta a la calle y otra que dice «Solo personal».
 
-Las cifras son ficticias. La fila «por cubrir» es la más útil: dice cuánto falta. No la escondas sumando dinero que no tienes.
+Cada elemento es una posibilidad de acción. El vidrio separa y obliga a hablar alto, o a que alguien pase al otro lado, lo que será un acontecimiento. El dispensador entrega números que ya no significan nada. La puerta de personal puede abrirse o quedar muda toda la obra.
 
-### Flujo de caja: cuándo entra y cuándo sale
+En teatro se usan los términos **proscenio** (la sala con el público de un solo lado, frente a un marco), **tres frentes** y **circular** o arena. Cambian lo que se puede ver. En una disposición circular siempre hay alguien de espaldas a una parte del público, así que un gesto diminuto de un rostro no puede cargar solo con la información decisiva. Como autor no sueles decidir la disposición, pero conviene que tu texto no dependa de una.
 
-Puedes tener financiado el proyecto y no poder pagar el rodaje. Los fondos suelen pagar en tramos, con parte al firmar y parte contra informes; una preventa puede pagar al entregar. Los sueldos, el alquiler y la comida se pagan antes.
+### Guiar la mirada sin cámara
 
-El **flujo de caja** es la tabla por semanas o meses de cobros y pagos con el saldo acumulado. Si el saldo cae por debajo de cero, hay que adelantar dinero, renegociar fechas de pago, pedir un anticipo o cambiar el calendario. No se resuelve dejando de pagar a las personas.
+![Comparación entre cómo el cine y el teatro dirigen la atención y cambian de tiempo en un mismo momento dramático](../../../assets/diagramas/clases/46-14-2.svg)
 
-| Momento | Entra | Sale | Saldo |
-| --- | --- | --- | --- |
-| Preproducción | 15 (propio) | 10 | 5 |
-| Rodaje | 0 | 45 | -40 |
-| Postproducción | 24 (primer tramo del fondo) | 20 | -36 |
-| Entrega | 25 (preventa) | 10 | -21 |
+La figura compara cómo se dirige la atención en los dos medios. En cine el encuadre elige; en teatro elige el público y tú solo puedes invitar. La conclusión es que la información importante necesita apoyos: un silencio previo, un desplazamiento, una frase que nombre el objeto, una pausa después. La comparación deja de valer en montajes que usan proyecciones o cámaras en vivo, donde ambos regímenes se mezclan.
 
-El ejemplo muestra un hueco en el rodaje aunque al final entren más recursos. Un plan que solo mira el total no lo ve. Las cifras ficticias no incluyen el saldo restante del fondo ni lo que falta cubrir, y conviene mostrarlo así.
+Para el autor esto se traduce en redundancia calculada. Si la carta que Ofelia saca de la carpeta es esencial, no basta una acotación que diga que la saca. Haz que Damián pregunte «¿Qué es eso?», o que ella la ponga contra el vidrio. Lo que en una película sería un inserto de dos segundos aquí necesita ser un pequeño acontecimiento.
 
-![Secuencia de cinco momentos en que el dinero se confirma, entra y se gasta, con el desfase entre gasto y cobro](../../../assets/diagramas/clases/46-14-3.svg)
+### Entradas y salidas
 
-El flujo resume el calendario: buscar, confirmar, cobrar, gastar y rendir. Sostiene que entre confirmación y cobro puede haber meses y que el gasto no espera. Deja de valer si la fuente paga por adelantado todo, algo que no conviene suponer.
+![Secuencia de cinco momentos de una entrada en escena que modifica lo que los presentes quieren y pueden decir](../../../assets/diagramas/clases/46-14-3.svg)
 
-### Contingencia y riesgo financiero
+La figura descompone una entrada en cinco momentos. Se ve que la entrada no es solo alguien que aparece: es un cambio en lo que los demás pueden hacer. La conclusión es que si después de la entrada todos siguen hablando de lo mismo y en el mismo tono, ese personaje no entró para nada. Deja de valer para figuras de fondo o coros, cuya función es crear ambiente.
 
-Reserva una partida para imprevistos en el presupuesto y piensa qué pasa si una fuente cae. Para cada fila no confirmada, escribe el plan B: recortar, aplazar, buscar otra fuente o no producir. Decidir no producir con estas condiciones es una decisión legítima de la producción ejecutiva.
+Las salidas son igual de potentes. Cuando Damián sale a buscar a su jefa, Ofelia se queda sola con el mesón y el vidrio abierto. Lo que haga en ese momento la revela: puede pasar al otro lado, puede mirar el computador, puede no atreverse. Una salida regala al que queda un momento sin testigos, y al público la sensación de saber algo que el otro no sabe.
 
-Define un **punto de decisión**: una fecha en la que, si no se han confirmado ciertos fondos, se aplaza. Así nadie firma contratos confiando en la esperanza.
+Cada salida necesita motivo y debe recordarse. El personaje que desaparece «a hacer café» porque estorbaba en la escena es un problema de construcción que se nota.
 
-### Cómo condiciona el dinero
+### Objetos
 
-Aceptar un patrocinio puede implicar mostrar una marca; una preventa, ajustar la duración o evitar un tema; un fondo, rodar en una región. A veces es razonable y a veces cambia la obra. El criterio: ¿la condición altera lo que la historia necesita? Si sí, negocia o renuncia.
+Un objeto en escena es real y está ahí todo el tiempo. Si lo pones, el público lo mirará y esperará algo de él. La carpeta de Ofelia puede abrirse en el primer minuto o mantenerse cerrada hasta el final del acto. Mantenerla cerrada es una promesa. Entregarla es un traspaso de poder: quien tiene la carpeta tiene el asunto.
 
-Escribe en el acuerdo quién aprueba qué y hasta dónde. «Se consultará» no es lo mismo que «requiere aprobación».
+Elige pocos objetos y hazlos cambiar de manos, de lugar o de sentido. Un número de atención arrugado puede pasar de ser un trámite a ser lo único que Ofelia puede romper.
 
-### Negociar
+### Acotaciones: lo justo
 
-Prepara lo que necesitas, lo que puedes ceder y lo que no, y la alternativa si no hay acuerdo. No prometas lo que no controlas: fechas de un intérprete que no ha firmado, derechos que no tienes, audiencias que no puedes demostrar.
+La acotación útil dice lo que sin ella no se entendería: «Ofelia pone la carta contra el vidrio». La acotación inútil dicta la emoción y el tono de cada línea: «(con tristeza contenida, mirando al horizonte)». Quien dirige y quien actúa tienen ideas; si les dictas cada respiración, o te obedecerán sin vida o te ignorarán por sistema.
 
-Pide todo por escrito. Antes de firmar, que alguien con conocimiento jurídico revise, especialmente exclusividad, derechos cedidos, garantías, penalidades y forma de pago. Lo que sigue depende de la ley aplicable y no es asesoría legal.
+Escribe en presente, con verbos concretos, y distingue lo necesario de lo sugerido. Si un gesto es imprescindible para la trama, decláralo. Si solo es como tú lo imaginaste, bórralo. Las convenciones tipográficas (cursiva, paréntesis, nombres en versalitas) varían entre editoriales, países y compañías. Elige una y sé consistente.
 
-### Control, rendición y confianza
+Las acotaciones iniciales merecen cuidado. En pocas líneas sitúan el lugar, la hora y lo que hay. «Sala de espera de una oficina pública. Sillas fijas. Un mesón tras un vidrio. Un reloj marca las cuatro. Hay una sola persona.» No necesitas el color de las paredes salvo que importe.
 
-Una vez que entra dinero, se registra cada gasto con comprobante, se compara con el presupuesto y se informa a los socios con la periodicidad pactada. Si algo cambia, se avisa temprano. Una mala noticia a tiempo se puede negociar; una tardía rompe la relación.
+### Economía de personajes
 
-Separa las cuentas del proyecto de las personales, aunque sea pequeño. Guarda contratos y recibos.
+Cada personaje añadido cuesta un intérprete y atención del público. Eso no obliga a escribir siempre para dos, pero sí a que cada uno tenga un deseo propio que no pueda cumplir otro. Si la jefa de Damián solo entra a decir lo que Damián podría haber leído en un correo, puede ser una voz tras la puerta, o el correo.
 
-### El expediente que abre puertas
+Dos personajes dan intensidad y poco respiro. Tres permiten alianzas: dos contra uno, y cambios de bando. Cuando sientas que una pelea de dos se repite, pregunta qué traería un tercero antes de meterlo.
 
-Casi toda fuente pide un paquete de documentos. Prepararlo una vez y actualizarlo evita empezar de cero en cada puerta. Suele incluir una sinopsis breve, la propuesta de la dirección, el guion o tratamiento, la prueba de derechos o el estado de la negociación, el plan de rodaje resumido, el presupuesto, el plan de financiamiento, los perfiles de las personas principales y cartas de apoyo. Cada convocatoria pide cosas distintas y con formatos propios; sigue las instrucciones y no entregues más de lo que piden.
+### El público sabe y no sabe
 
-Lo que se escribe para un fondo no sirve sin cambios para una plataforma. El fondo quiere saber cómo se cumplen sus objetivos y sus reglas; la plataforma, qué público verá la obra y cuándo estará lista; el patrocinador, qué obtiene y qué riesgos asume. Cambia el énfasis, no los hechos. Las cifras, fechas y compromisos deben ser coherentes en todos los documentos, porque quienes financian se comparan notas y las contradicciones destruyen la confianza.
+El teatro permite jugar con la diferencia de conocimiento. Si el público ha leído en la puerta un cartel que dice que la oficina cerrará definitivamente a fin de mes y Ofelia no lo ha visto, cada vez que ella dice «volveré la próxima semana» la frase duele de otra manera. A eso se le suele llamar **ironía dramática**. No pide explicación; pide sembrar el dato de modo que se vea.
 
-### Negociar una preventa: qué se vende exactamente
+### El pasado en un presente que no se detiene
 
-Cuando una plataforma dice que quiere «la película», hay que preguntar qué derechos, en qué territorio, durante cuánto tiempo, con qué exclusividad y en qué medios. Una licencia exclusiva por varios años en todo el mundo vale cosas muy distintas de una no exclusiva por un año en un país. También importan cuándo se paga, qué se entrega, con qué especificaciones técnicas, quién paga las correcciones y qué ocurre si la plataforma decide no emitir.
+Casi toda historia teatral arrastra algo que ocurrió antes: una muerte, una traición, una deuda. El escenario solo muestra el presente, así que el pasado tiene que entrar en forma de acción actual. La manera más fiable es que alguien lo necesite para ganar algo ahora. Ofelia no cuenta la muerte de su marido para informar; la menciona cuando Damián le dice que el trámite puede esperar, porque quiere que él sepa qué es esperar.
 
-Comprueba que lo que vendes coincide con lo que la autoría te licenció. Si Carmen cedió la adaptación para exhibición en festivales y la plataforma pide streaming mundial, no puedes prometerlo sin ampliar el acuerdo. Esta cadena de derechos es parte del financiamiento y se vuelve a ver en Derechos musicales y de imagen en producción.
+También puede entrar por un objeto, por una contradicción («usted dijo que venía por primera vez») o por un relato que otro personaje discute. Lo que se discute está vivo. Lo que se recibe con un «ya veo» se convierte en un paréntesis en la obra.
 
-### La coproducción en breve
+Ten presente el orden. La misma noticia dicha al principio es un dato; dicha justo después de que Damián la haya tratado con frialdad es un golpe. No preguntes solo qué hay que saber, sino cuándo saberlo cambia algo.
 
-Una coproducción reparte trabajo, dinero y decisiones entre dos o más entidades. Antes de firmar conviene definir quién aporta qué, quién controla las cuentas, quién tiene la última palabra sobre el corte, cómo se reparten ingresos y derechos, qué pasa si una parte incumple y cómo se resuelven los desacuerdos. Entre países hay acuerdos de coproducción que permiten a una obra acceder a apoyos de ambos, con requisitos propios que cambian; verifícalos en las autoridades de cada país antes de planificar sobre ellos.
+### Silencio, pausa y lo que no se dice
 
-Una coproducción mal definida puede costar más que no tener socio, porque multiplica las aprobaciones y los calendarios.
+En escena el silencio se oye. Una pausa puede ser una decisión que se toma, una ofensa que se traga o un peligro de que alguien se vaya. Pero solo funciona cuando el público sabe qué se está decidiendo. Si escribes «pausa» después de cada réplica, ninguna pesa.
 
-### Financiación colectiva con cuidado
+Reserva la indicación para el silencio que la trama necesita, y muéstralo con una tarea: Damián cuenta los sellos de un cajón mientras decide si la mira. El intérprete tiene algo que hacer y el público ve una duda sin que nadie la nombre. El subtexto que aprendiste para la pantalla se sostiene aquí con duración: el espectador puede mirar al que calla todo lo que quiera.
 
-Una campaña de este tipo es un trabajo de comunicación con fechas. Calcula las comisiones de la plataforma y del medio de pago, el coste de producir y enviar recompensas y el tiempo de atender preguntas. Promete solo recompensas que puedas cumplir y da fechas realistas. Define qué haces si no llegas a la meta, pues cada plataforma tiene su modalidad y puede devolver el dinero o no.
+### Ritmo y humor
 
-Quienes apoyan no son inversores salvo que el acuerdo lo establezca y la ley lo permita. No ofrezcas participación en ingresos sin asesoría, porque en muchos países las ofertas de inversión al público están reguladas.
+El ritmo de una obra es la sucesión de presiones y alivios. Una escena que sube sin descanso agota y deja de subir, porque no queda con qué comparar. El humor es uno de los alivios más eficaces, sobre todo cuando nace de la situación: la solemnidad del dispensador de números en una sala vacía, o la seriedad con que Damián endereza un cartel.
 
-### El presupuesto como puente
+El humor no suspende el conflicto. La broma de Ofelia sobre sus zapatos es un ataque. Si un chiste puede quitarse sin que nadie pierda ni gane nada, es adorno.
 
-El financiamiento solo es creíble si el presupuesto lo es. Cada cifra debe poder explicarse: cotización, tarifa publicada o supuesto marcado. La siguiente clase detalla la construcción; aquí basta con exigir que el total incluya lo que a menudo se olvida: seguros, permisos, transporte, comidas, honorarios de contabilidad y revisión legal, copias, entrega y promoción mínima. Si estos conceptos aparecen después, el hueco por cubrir crece y la confianza baja.
+Lee en voz alta buscando tres cosas: tramos donde las réplicas tienen siempre la misma longitud, tramos sin acción física y tramos en que los dos personajes usan el mismo vocabulario. La monotonía de cualquiera de ellas suele indicar que has dejado de escucharlos por separado.
 
-Pide a alguien que no participó que revise el presupuesto buscando olvidos. Es una tarde bien invertida.
+### Voces distinguibles
 
-### Cómo se habla con quien aporta dinero
+El público no tiene nombres encima de las réplicas. Distingue a los personajes por su cuerpo y por cómo hablan. Ofelia contesta con comparaciones concretas y no usa palabras de oficina. Damián se refugia en frases en plural, como «no estamos llamando», hasta que un día dice «yo». Ese paso de «nosotros» a «yo» puede ser el giro entero del personaje, y es algo que un autor controla por completo.
 
-Una conversación de financiamiento no es una súplica ni una venta a cualquier precio. Di qué es el proyecto en pocas frases, qué está resuelto y qué no, cuánto falta, qué pides y qué ofreces a cambio, y cuándo necesitas respuesta. Escucha las preocupaciones y contesta las que puedas. Si no sabes, di que lo averiguarás y cumple.
+No confundas voz con muletilla. Repetir una expresión cada tres líneas no crea un carácter. La voz es la forma de atacar y defenderse: quién pregunta, quién afirma, quién cambia de tema, quién termina las frases del otro.
 
-No inventes apoyos, audiencias ni interés de otras entidades para crear urgencia. Se descubre y, además de romper la relación, puede tener consecuencias legales. La credibilidad de quien produce es un activo que se construye proyecto a proyecto.
+### Forma del primer acto
 
-### Cerrar: rendición final y lo que sigue
+Un primer acto establece la situación, revela qué quiere cada quien, introduce un obstáculo que no se salva con buena voluntad y termina en un cambio que impide volver al principio. No necesita un estallido. Puede terminar con un gesto pequeño: Damián, que repetía que no puede recibir papeles, toma la carta y la guarda en su bolsillo. Ahora es cómplice de algo que no entiende. El segundo acto está obligado a existir.
 
-Al terminar, reúne comprobantes, compara lo gastado con lo presupuestado, entrega informes a quienes corresponde y conserva la documentación el tiempo que exijan los contratos y la ley. Devuelve o comunica lo que sobre según lo pactado. Informa a quienes apoyaron en especie o en campaña qué se hizo y dónde verlo.
+**Contraejemplo.** El acto termina porque los personajes han dicho todo lo que tenían que decir y se quedan callados. El silencio puede ser hermoso, pero si no abre una pregunta, el público cree que la obra terminó.
 
-Revisa también qué salió distinto del plan: fuentes que tardaron, gastos olvidados, condiciones que no habías entendido. Ese aprendizaje vale para la siguiente solicitud.
+### Cómo leer una obra ajena para aprender
 
-### Construir el flujo de caja paso a paso
+Antes de seguir escribiendo, abre una obra publicada y léela como quien reconstruye un mecanismo. Ve primero al final y anota qué situación queda. Luego retrocede preguntando, en cada paso, qué tuvo que ocurrir para que eso fuera posible. Este recorrido hacia atrás, que David Ball propone para leer teatro, muestra qué acciones son necesarias y cuáles solo acompañan.
 
-Hacer un flujo de caja no requiere contabilidad. Escribe en filas los momentos del proyecto, por semanas si el calendario es corto. En una columna pon lo que entra, solo desde fuentes con fecha conocida o marcadas como supuesto. En otra, lo que sale: honorarios y sueldos con la fecha de pago pactada, alquileres y sus depósitos, comida, transporte, seguros, permisos, postproducción y entrega. La tercera columna es el saldo acumulado.
+En una segunda pasada marca las entradas y salidas y escribe al lado qué cambió con cada una. En la tercera, subraya la primera vez que aparece cada objeto y la última vez que se usa. Verás que las obras que funcionan rara vez dejan un objeto importante sin consecuencia.
 
-Luego somete la tabla a dos pruebas. La primera: retrasa cada cobro uno o dos meses y mira qué pasa. La segunda: aumenta los gastos en la contingencia que previste. Si cualquiera de las dos hunde el saldo, el plan es frágil. No es razón para abandonar, sí para buscar un anticipo, mover pagos con el acuerdo de quienes cobran o reducir el alcance antes de empezar.
+Desconfía de una sola lectura mental. Lo que en la página parece lento puede ser intensísimo en la sala porque alguien está haciendo una tarea con riesgo, y lo que parece brillante puede sonar a discurso. Si puedes ver un montaje, compara qué acotaciones se siguieron y cuáles se ignoraron. Esa comparación enseña más sobre qué escribir que cualquier regla.
 
-Anota junto a cada fecha quién la confirma. Un «a treinta días» de una entidad cuenta desde un hecho, por ejemplo la aprobación de un informe, y esa aprobación puede tardar.
+### Límites de la situación cerrada
 
-### Impuestos y obligaciones que no se ven
-
-Los ingresos y los pagos pueden acarrear impuestos, retenciones, contribuciones sociales y obligaciones de facturación. Quién debe pagarlos y cuándo depende del país, de la forma jurídica de quien produce y del tipo de contrato. Si no se prevé, lo que parecía un presupuesto suficiente resulta corto, o aparecen deudas meses después. Consulta a una persona competente antes de recibir el primer cobro y añade la partida correspondiente al presupuesto y al flujo de caja. Esta clase no puede ni debe dar esa respuesta.
-
-Piensa también en la forma jurídica: producir como persona o como entidad cambia quién responde por las deudas. Es una decisión para tomar con asesoría y antes de firmar contratos de peso.
-
-### Pagar bien y a tiempo
-
-Al hablar de financiamiento es fácil tratar los sueldos como una variable más. No lo son. Acordar el pago por escrito, con importe, fecha y condiciones, protege a quien trabaja y al proyecto. Si alguien participa sin pago, debe saberlo de antemano, entender el motivo y aceptarlo libremente, y aun así pueden existir obligaciones legales, especialmente si hay relación de dependencia o menores.
-
-Si el dinero falta, se reduce el proyecto antes que recortar en silencio lo acordado. La reputación de una productora se construye con esas decisiones y circula rápido en un medio pequeño.
-
-### Patrocinio y marcas en pantalla
-
-El patrocinio de una empresa puede tomar la forma de dinero, productos o servicios a cambio de un agradecimiento, de una marca visible o de acciones de promoción. Acuerda qué se mostrará, en qué escena, cuánto tiempo y quién aprueba. Define qué pasa si la escena se corta en montaje, porque ocurre. En algunos lugares la publicidad integrada en una obra tiene reglas sobre identificación al público; verifícalas.
-
-Piensa en la coherencia: un producto que aparece de forma forzada puede restar credibilidad a la historia y perjudicar tanto a la obra como a la marca. A veces el mejor patrocinio es el que se ve solo en los créditos.
-
-### Informar sin adornar
-
-Un informe periódico breve basta: qué se hizo, qué se gastó frente a lo previsto, qué fondos se confirmaron o cayeron, qué riesgos aparecieron y qué decisiones se necesitan y para cuándo. Una página, la misma estructura cada vez. Quien lee debe poder decir en un minuto si el proyecto va bien.
-
-Evita las palabras que ocultan, como «casi asegurado». Di la etapa: conversado, propuesta enviada, acuerdo en revisión, firmado, cobrado.
-
-### Cuándo decir que no
-
-A veces la financiación que aparece es peor que no tenerla: exige ceder todos los derechos sin contraprestación clara, obliga a fechas imposibles, pide que se omita a la autora o condiciona el contenido de forma que destruye la obra. Rechazarla protege a las personas y al proyecto. Antes de negar, explica qué necesitarías para aceptar; a veces hay margen. Y deja constancia de la decisión y de su razón.
-
-### Producción teatral y sonora: la misma lógica
-
-Lo dicho vale para una obra escénica o un audiodrama, con fuentes distintas. En teatro pesan la taquilla, las cesiones de sala, los acuerdos de reparto de ingresos, las giras y las ayudas a la creación; la taquilla es incierta y no debe presentarse como dinero disponible antes de la función. En audio pueden aparecer encargos de plataformas, suscripciones, publicidad y apoyos de oyentes, cada uno con sus condiciones. En todos los casos la producción ejecutiva se pregunta lo mismo: qué se promete, a quién, cuándo entra el dinero y qué ocurre si no entra.
-
-Si el proyecto nace de un libro, vale la pena distinguir qué ingresos corresponden a la obra original y cuáles a la adaptación. El contrato de cesión o licencia suele fijar el reparto, y sin verlo no se pueden proyectar cifras.
-
-### El tiempo de quien produce
-
-La producción ejecutiva consume horas de reuniones, correos, lectura de bases y seguimiento. Ese trabajo tiene valor y, si no se presupuesta, alguien lo regala o el proyecto se detiene cuando esa persona no puede más. Decide si habrá un honorario de producción, cómo se pagará y cuándo, o si se difiere y en qué condiciones. Un honorario diferido significa que se cobra solo si hay ingresos, y debe quedar escrito para evitar expectativas distintas.
-
-### Las decisiones con sus firmantes
-
-Define qué decisiones puede tomar una sola persona y cuáles requieren acuerdo: gastos por encima de un umbral, cambios de guion con coste, contratación de personas clave, cesión de derechos, firma de preventas. Un documento de una página con esos niveles de aprobación evita que alguien comprometa al proyecto sin autoridad y protege a quien firma.
-
-Guarda además un registro de decisiones con fecha, motivo y quién la tomó. Cuando meses después un socio pregunte por qué se redujo el rodaje, la respuesta estará escrita.
-
-### Calendario de financiamiento y calendario de rodaje
-
-Los dos calendarios deben leerse juntos. Las convocatorias tienen plazos de presentación, fechas de resolución, firma y primer pago, y entre la presentación y el dinero pueden pasar muchos meses. Si planificas rodar en la estación en que florecen los rosales y el fondo resuelve después, tendrás que elegir entre rodar sin él, esperar un año o cambiar la escena. Esa elección debe hacerse con anticipación y no cuando ya se ha reservado al equipo.
-
-Marca en una sola línea de tiempo las fechas de postulación, resolución, firma, cobros, locaciones, reparto y entrega. Los cruces se ven enseguida. Revisa la línea cada vez que cambie una fecha y avisa a quienes dependen de ella.
-
-### Lo que se puede y lo que no se puede prometer
-
-A quien aporta se le puede prometer cómo se usará el dinero, con qué informes, en qué plazos estimados y qué recibirá según el acuerdo. No se puede prometer el éxito, la selección en un festival, una audiencia determinada ni beneficios. Si escribes una proyección de ingresos, preséntala como escenario con sus supuestos, incluyendo el caso en que no haya ingresos. En el cine y la escena pequeños, muchos proyectos no recuperan su coste, y decirlo al principio evita reclamaciones y decepciones después.
-
-La honestidad también protege a quien produce: nadie puede exigirte lo que no prometiste.
-
-### Guardar la evidencia
-
-Cada estado de la tabla debe poder demostrarse. Guarda en una carpeta, con nombre y fecha, las cartas, los acuerdos, los acuses de recibo de las postulaciones y los comprobantes de cobro. Si una fuente está en negociación, conserva el último intercambio escrito. Así, cuando alguien pregunte en qué situación está el dinero, la respuesta no depende de la memoria ni del optimismo de ese día, y otra persona puede hacerse cargo del proyecto si hace falta.
-
-### Seguros dentro del plan
-
-Muchas locaciones, fondos y plataformas piden un seguro como condición, y su coste debe estar en el presupuesto y en el calendario desde el principio. Qué cubre cada póliza, qué excluye y qué documentos exige la aseguradora cambia según el país y la compañía, así que se consulta con antelación. La clase sobre seguros, seguridad y gestión de riesgos retoma el asunto; aquí basta con no descubrir el requisito la semana del rodaje.
-
-### Revisar el plan cada mes
-
-Aunque no ocurra nada, fija una revisión periódica del plan de financiamiento. Actualiza estados y fechas, borra las fuentes que dejaron de ser posibles y comprueba que las cartas y bases siguen vigentes, porque las condiciones cambian entre una convocatoria y otra. Un plan con meses sin tocar describe un proyecto que ya no existe y puede llevar a comprometer dinero que no llegará.
-
-Deja la fecha de cada revisión escrita en el propio plan, junto al nombre de quien la hizo, para que cualquiera sepa hasta cuándo puede confiar en lo que lee.
-
-### Preguntas frecuentes sobre financiamiento
-
-**¿Cuánto del proyecto debo poner yo?** No hay regla. Depende de tu capacidad de perderlo y de las bases que exijan cofinanciación.
-
-**¿Puedo contar ingresos futuros como financiación?** Solo como hipótesis explícita, nunca como dinero para pagar el rodaje.
-
-**¿Una carta de interés sirve?** Para mostrar apoyo, sí; como fondo disponible, no.
+La sala única con reloj es un buen ejercicio y también puede volverse una trampa. Cuando todo depende de que nadie salga, el autor se ve tentado a inventar obstáculos cada vez más forzados. Si notas eso, pregunta si el deseo es suficientemente grande para que el personaje se quede sin candado. Y recuerda que una obra con muchos lugares puede resolverse sobre un escenario vacío, donde una frase basta para que estemos en otro país, siempre que la convención se establezca pronto y se respete.
 
 ## Ejemplo guiado
 
-### El plan de *El injerto*, de la ilusión al documento
+Lo que sigue es ficticio y escrito para esta clase.
 
-**Primera versión.**
+### Primer intento
 
-> «Tenemos el fondo (40), la plataforma está encantada (30) y el vivero pone todo (20). Me sobra.»
+*Sala de espera. Ofelia, triste, sentada. Damián entra.*
 
-Problemas: cuenta como seguros lo que está postulado o conversado, infla el valor del apoyo en especie, no incluye calendario ni derechos.
+DAMIÁN: Buenas tardes. Soy Damián, trabajo aquí desde hace un mes.
 
-**Revisión.** Marcela pregunta a Carmen por el acuerdo de adaptación, que aún no está firmado: el plan queda condicionado. Lee las bases del fondo: exige que se presente el acuerdo de derechos y que parte del presupuesto venga de otra fuente. Con la plataforma, pide propuesta por escrito. El vivero firma una carta de apoyo en especie por un valor acordado, no por todo lo que imaginó.
+OFELIA: Buenas tardes. Yo soy Ofelia. Vengo porque mi pensión está mal calculada desde que murió mi marido, hace dos años.
 
-**Segunda versión:** la tabla de arriba, con 12 por cubrir y un flujo de caja que muestra el hueco en rodaje.
+DAMIÁN: Lamento mucho su pérdida. Lamentablemente el sistema está caído.
 
-**Decisiones.**
+OFELIA: Qué pena. He venido tres veces.
 
-1. Fecha límite para el acuerdo de derechos: antes de enviar la postulación.
-2. Negociar con la plataforma un anticipo al firmar, con entregas definidas.
-3. Recortar un día de rodaje, lo que baja gasto en rodaje según el plan de Dirección de producción, y revisar la historia para que no pierda escenas esenciales.
-4. Punto de decisión: si al llegar la fecha fijada no está el fondo, se aplaza.
+DAMIÁN: Lo entiendo, pero vamos a cerrar.
 
-**Informe a Carmen y a los socios** (extracto):
+Todo está dicho en cinco líneas y no hay dónde ir. Los personajes se presentan para el público, entregan la historia completa y se resignan. Nadie quiere nada con urgencia.
 
-> «Hoy tenemos confirmado el 15 por ciento del total en dinero y 8 en especie. El resto está postulado o en negociación. No firmaremos contratos con el equipo antes de la fecha de decisión.»
+### Segundo intento
 
-**Lo que se enseña.** La honestidad del estado permite pedir apoyo sin mentir y planificar qué pasa si no llega.
+*Sala de espera de una oficina pública. Sillas fijas. Un mesón tras un vidrio. Un reloj marca las cuatro y diez. OFELIA, sola, sostiene un número de papel. DAMIÁN sale por la puerta de personal con un cartel en la mano y lo pega en el vidrio: «SIN SISTEMA».*
 
-### La condición de la plataforma
+OFELIA: Cuarenta y siete.
 
-La plataforma pide que la duración no supere los quince minutos y que se mantenga una escena con un adulto visible. Lo primero no afecta; lo segundo tampoco. Más adelante pide cambiar el final para que Amelia venda la casa. Carmen y Ernesto consideran que altera el sentido. Marcela responde que aceptaría ajustes de ritmo pero no el desenlace, y ofrece alternativa: una ventana de exclusividad más larga. Se anota la respuesta y lo que ocurriría si la plataforma se retira.
+DAMIÁN: Ya no estamos llamando.
 
-### Cuando el fondo no sale
+OFELIA: No llamaron el cuarenta y siete.
 
-Supón que la resolución del fondo llega y *El injerto* no es seleccionado. Marcela no lo llama fracaso ni lo oculta. Revisa el plan B que escribió: recortar a una sola locación, reducir un día, mantener el pago acordado a quienes participan y buscar de nuevo en la siguiente convocatoria. Calcula que la versión reducida cuesta menos y que el hueco sigue existiendo. Decide aplazar, informa a Carmen y a la plataforma con las nuevas fechas y no firma contratos con el equipo.
+DAMIÁN: Se cayó el sistema.
 
-El vivero mantiene la carta de apoyo, con una fecha límite que anotan. El expediente queda listo para actualizarse. Aplazar evita que personas trabajen con una promesa de pago que dependía de un resultado incierto.
+OFELIA: ¿Y a usted también se le cayó algo, o puede oírme?
 
-### El flujo de caja con retraso
+DAMIÁN: *(mira el reloj)* La puedo oír hasta las cinco. No le puedo recibir nada.
 
-Marcela somete el plan a la prueba del retraso: supone que el primer tramo del fondo entra dos meses tarde. El hueco de la postproducción pasa a ser insostenible. Con la plataforma negocia que parte del anticipo llegue al inicio del rodaje, a cambio de entregar una versión previa para revisión. Pide además que las facturas de laboratorio de sonido se paguen al entregar. No hay dinero nuevo, pero el calendario se sostiene. Las dos condiciones se escriben y quedan pendientes de la firma.
+OFELIA: No le he dado nada.
 
-### Las cuatro preguntas del expediente
+DAMIÁN: Trae una carpeta.
 
-Antes de enviar cualquier solicitud, Marcela revisa cuatro cosas. Primera: ¿puede demostrar lo que afirma? Las cartas existen y las cifras tienen origen. Segunda: ¿puede cumplir lo que promete si le dan el dinero, con las fechas actuales del reparto y la locación? Tercera: ¿sabe qué hará si le dan menos de lo pedido, y lo dice si las bases lo preguntan? Cuarta: ¿está claro quién responde de los informes y para cuándo? Cuando una respuesta es «no», corrige el expediente antes de enviarlo, aunque eso signifique esperar a la siguiente convocatoria.
+OFELIA: También traigo zapatos. ¿Quiere que le explique que no se los voy a entregar?
 
-El caso muestra además algo sobre el orden: primero derechos, luego un presupuesto honesto, después las fuentes, y solo entonces las promesas al equipo.
+*Damián se queda. Arranca un extremo del cartel, lo vuelve a pegar, derecho.*
 
-### Qué queda escrito al final de la semana
+### Qué cambió
 
-El archivo de Marcela termina con una tabla de pendientes: acuerdo de derechos en revisión, bases del fondo leídas y con una duda enviada a la entidad, propuesta de la plataforma sin recibir por escrito, carta del vivero firmada y punto de decisión fijado. Cada línea tiene responsable y fecha. No hay nada que celebrar todavía, pero se sabe qué falta y quién lo mueve.
+El cartel es una acción que instala el obstáculo sin discurso. El número da a Ofelia un derecho que defender. Cada réplica ataca o se cubre. La razón para permanecer es doble: ella no se irá sin ser atendida y él no puede cerrar con alguien dentro. El dato del marido no se ha dicho y puede entrar más tarde, cuando cueste decirlo. La puntería de Ofelia la caracteriza mejor que una ficha. Damián, al enderezar el cartel en vez de irse, muestra que es meticuloso y que duda.
+
+### El final del acto
+
+*El reloj marca las cinco menos cinco. Ofelia, de pie, saca de la carpeta un sobre. No lo abre. Lo apoya en el vidrio.*
+
+OFELIA: No es para la oficina. Es para que lo lea alguien que sepa leer estas cosas. ¿Usted sabe?
+
+*Damián mira la puerta de personal. Mira el sobre. Abre la ventanilla.*
+
+DAMIÁN: Deme.
+
+*Guarda el sobre en el bolsillo de su pantalón. Apaga la luz del mesón. Oscuro.*
+
+La pregunta del segundo acto queda clara sin que nadie la formule: qué hará él con ese sobre y qué riesgo corre.
+
+### Caso 2: diagnóstico de una escena que no avanza
+
+Supón que en tu segunda lectura el tramo central, entre el cartel y el sobre, se arrastra. Ofelia pide, Damián niega, Ofelia insiste, Damián niega. Con la prueba de los verbos descubres cuatro páginas de «exigir» contra «rechazar».
+
+Hay varias salidas y conviene probarlas una por una. La primera es cambiar de táctica: Ofelia deja de exigir y pide permiso para quedarse sentada porque le duelen las rodillas. Damián no puede negarse a eso, y ahora ella está dentro por invitación suya. La segunda es introducir un hecho: suena el teléfono y la jefa ordena cerrar ya, de modo que Damián tiene que mentir sobre quién queda en la sala. La tercera es mover el espacio: el vidrio se traba abierto y la barrera desaparece.
+
+Se elige la segunda. La mentira compromete a Damián antes del sobre, y el final del acto deja de ser un impulso aislado para convertirse en el segundo paso de una pendiente. La versión ficticia queda así.
+
+*Suena el teléfono del mesón. Damián mira a Ofelia antes de contestar.*
+
+DAMIÁN: Sí. No, ya no queda nadie. *(Pausa.)* Ese ruido es la impresora.
+
+*Ofelia, que no ha hecho ningún ruido, mira la impresora apagada.*
+
+OFELIA: Qué bien imprime.
+
+Tres réplicas cambiaron la relación. Ahora ella sabe algo de él que podría usar, y él lo sabe. Observa además que la escena no necesitó que ninguno explicara lo que había pasado.
 
 ## Práctica
 
-### Taller: tu plan de financiamiento
+Reserva unas cuatro horas en dos sesiones. Necesitas papel para el plano, un texto en blanco, un cronómetro y un lector o lectora.
 
-**Materiales:** un proyecto pequeño propio, una hoja de cálculo, el presupuesto estimado (aunque sea provisional), bases de una convocatoria real si la hay y papel para el calendario.
+**Paso 1, situación (30 minutos).** Escribe en cinco líneas quiénes son dos personajes, qué quiere cada uno ahora, por qué no pueden separarse y qué hora es.
 
-**Tiempo orientativo:** 3 horas.
+**Paso 2, plano (20 minutos).** Dibuja la planta del espacio, el lado del público, los accesos y no más de cuatro objetos. Guárdalo dentro del documento como imagen o descripción.
 
-1. **Derechos (20 minutos).** Lista qué autorizaciones faltan.
-2. **Presupuesto resumido (30 minutos).** Partidas y contingencia, marcando supuestos.
-3. **Fuentes (40 minutos).** Al menos cuatro, con condiciones y estado.
-4. **Flujo de caja (40 minutos).** Por momentos o semanas.
-5. **Plan B (20 minutos).** Qué pasa si cae cada fuente no confirmada.
-6. **Condiciones de contenido (15 minutos).** Lo que aceptas y lo que no.
-7. **Informe (15 minutos).** Una página para un socio.
+**Paso 3, borrador (90 minutos).** Escribe entre ocho y doce páginas. Incluye al menos una entrada o salida y un objeto que cambie de manos.
 
-Entregable: `plan-financiamiento.md`. Si usas bases reales, anota la fecha de consulta y no copies cifras sin verificarlas.
+**Paso 4, verbos (20 minutos).** Anota un verbo de acción junto a cada réplica de las tres primeras páginas. Marca las que se quedan sin verbo.
+
+**Paso 5, lectura de pie (30 minutos).** Con tu lector, leed el acto moviéndoos por un espacio marcado con sillas. Anotad dónde alguien no sabe qué hacer con el cuerpo, dónde falta aire y dónde una acotación es imposible.
+
+**Paso 6, reescritura (40 minutos).** Corrige y anota tres cambios y su causa.
+
+Entrega `primer-acto.md` con la lista de personajes, el plano, el texto del acto y la nota de cambios.
 
 ## Ejercicios
 
-### 1. Clasifica el estado
+### 1. Una razón para quedarse
 
-Ordena: un correo entusiasta, un contrato firmado, una postulación y una carta de apoyo en especie.
+Inventa tres razones distintas, física, práctica y moral, para que dos hermanas que no se hablan permanezcan en una cocina.
 
-**Criterio de aceptación:** estado, qué falta y si puede pagar gastos.
+**Criterio de aceptación:** cada razón se puede mostrar en escena. **Pista:** la moral suele necesitar un objeto o una promesa anterior.
 
-### 2. Encuentra el hueco
+### 2. Convertir información en acción
 
-Dibuja el flujo de caja de una producción donde el fondo paga al final.
+Toma la réplica «Desde que papá vendió el taller no hemos vuelto a hablar» y sustitúyela por un intercambio de no más de seis réplicas en el que el dato se deduzca.
 
-**Criterio de aceptación:** momento de saldo negativo y dos soluciones que no impliquen impago.
+**Criterio de aceptación:** cada réplica intenta algo. **Pista:** una puede pedir una herramienta que ya no está.
 
-**Pista:** mueve fechas de cobro o de gasto.
+### 3. Una entrada
 
-### 3. Condiciones
+Escribe dos personajes en plena discusión y haz entrar a un tercero que lo cambie todo sin conocer el asunto.
 
-Un patrocinador pide que su producto salga en la escena final.
+**Criterio de aceptación:** después de la entrada cambian el tema visible y la posición física. **Solución comentada:** funciona bien quien llega con una urgencia trivial, porque obliga a disimular.
 
-**Criterio de aceptación:** evaluación narrativa, respuesta y alternativa.
+### 4. Acotaciones mínimas
 
-### 4. Punto de decisión
+Toma una página tuya y borra todas las acotaciones de tono y emoción. Repón solo las imprescindibles.
 
-Define una fecha y un umbral para tu proyecto.
+**Criterio de aceptación:** un lector entiende la acción y tú puedes justificar cada acotación que volvió. **Pista:** si la réplica ya suena así, la acotación sobra.
 
-**Criterio de aceptación:** umbral en cifras, qué se hace si no se cumple y quién decide.
+### 5. Plano imposible
 
-### 5. Informe honesto
+Revisa tu plano y busca una acción que no pueda hacerse, como salir por una puerta que quedó detrás de un mueble o hablar al oído a través del vidrio.
 
-Redacta un mensaje a socios tras perder una fuente.
+**Criterio de aceptación:** encuentras al menos un problema o demuestras con el recorrido que no lo hay.
 
-**Criterio de aceptación:** hechos, efecto en calendario y presupuesto, propuesta, sin culpar.
+### 6. Cambiar la sala
+
+Imagina tu acto con público en círculo. Señala qué momentos se perderían y propón cómo apoyarlos con palabra, sonido o desplazamiento.
+
+**Criterio de aceptación:** dos momentos identificados y una solución que no dependa del primer plano.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Fuentes sumadas como seguras | Confundir interés con dinero | Columna de estado y documentos |
-| Sin efectivo en rodaje | No se miró el calendario | Flujo de caja |
-| Contratos antes de fondos | Optimismo | Punto de decisión |
-| Condiciones descubiertas tarde | No se leyeron bases y acuerdos | Revisar antes de postular |
-| Derechos sin firmar | Se pensó después | Primero la autorización |
-| Especie contada como dinero | Se infla el total | Separar tipos |
-| Socios mal informados | Se evita la mala noticia | Informes periódicos |
+| Los personajes se cuentan su vida | Se escribe exposición para el público | Entrega cada dato cuando alguien lo use contra otro |
+| Cualquiera podría irse y nadie se va | No hay razón para permanecer | Define una razón física, práctica o moral y ponla a prueba |
+| Muchos oscuros breves | Se piensa en cortes de cine | Une escenas o convierte el cambio de lugar en relato |
+| Los actores no saben qué hacer | Réplicas sin intención | Anota un verbo por réplica y reescribe las vacías |
+| Acotaciones larguísimas | Se intenta dirigir desde el papel | Deja solo lo necesario para la acción |
+| La información clave no se percibe | Se confió en un gesto diminuto | Apóyala con palabra, pausa o movimiento |
 
-El más grave es pagar a la gente con esperanzas: comprometer trabajo sin fondos es injusto y puede ser ilegal. El más común es contar lo posible como confirmado.
+El más grave es la falta de razón para permanecer, porque contamina todo: las réplicas se vuelven decorativas y la tensión hay que inflarla con gritos. El segundo es la exposición. Se corrige con paciencia: pregunta qué necesita saber el público en esta página, y deja lo demás para cuando duela.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre producción ejecutiva y dirección de producción?**
+**1. ¿Por qué el texto dramático no es todavía teatro?**
 
 <details><summary>Respuesta</summary>
 
-La ejecutiva se ocupa de que el proyecto exista: dinero, derechos, socios y responsabilidad; la dirección de producción organiza cómo se rueda.
+Porque el teatro es un acontecimiento entre intérpretes y público en un lugar. El texto propone ese acontecimiento, pero otras personas deciden espacio, ritmo, voz y gesto.
 
 </details>
 
-**2. ¿Qué es un flujo de caja?**
+**2. ¿Las tres unidades son obligatorias?**
 
 <details><summary>Respuesta</summary>
 
-El calendario de cobros y pagos con saldo acumulado, que muestra si habrá efectivo cuando haga falta.
+No. Son una restricción útil para aprender a generar presión. La unidad de acción tiene un lugar central en la *Poética*; las de tiempo y lugar se codificaron después y muchas obras las ignoran.
 
 </details>
 
-**3. ¿Por qué separar especie y dinero?**
+**3. ¿Qué significa que el diálogo sea acción?**
 
 <details><summary>Respuesta</summary>
 
-Porque el apoyo en especie no sirve para pagar salarios u otros gastos en efectivo.
+Que cada réplica intenta modificar al otro o a quien la dice. Puedes comprobarlo asignando un verbo. Las réplicas que solo informan no ofrecen nada que interpretar.
 
 </details>
 
-**4. ¿Qué es un punto de decisión?**
+**4. ¿Cómo guías la atención sin primer plano?**
 
 <details><summary>Respuesta</summary>
 
-Una fecha con un umbral de fondos confirmados; si no se cumple, se aplaza o cambia.
+Con pausas, desplazamientos, una mirada de otro personaje, una frase que nombre el objeto y tiempo suficiente. Lo decisivo no debe depender de un gesto que media sala no ve.
 
 </details>
 
-**5. ¿Puede una preventa cambiar el contenido?**
+**5. ¿Qué convierte una entrada en un acontecimiento?**
 
 <details><summary>Respuesta</summary>
 
-Sí, si el acuerdo lo permite; por eso se negocian aprobaciones y límites por escrito.
+Que modifique lo que los presentes pueden decir o hacer: trae un deseo, un dato o un testigo que obliga a reacomodar alianzas, tema y posición.
 
 </details>
 
-**6. ¿Qué va primero, los derechos o el dinero?**
+**6. ¿Cuándo una acotación es necesaria?**
 
 <details><summary>Respuesta</summary>
 
-Los derechos sostienen todo; se pueden negociar en paralelo, pero sin autorización el proyecto no está listo para comprometer fondos.
+Cuando sin ella la acción o la trama no se entendería. Las indicaciones de emoción que la réplica ya contiene suelen sobrar.
 
 </details>
 
-**7. ¿Qué informas a un socio si una fuente cae?**
+**7. ¿Para qué sirve dibujar el plano?**
 
 <details><summary>Respuesta</summary>
 
-El hecho, el efecto, las opciones y la decisión propuesta, a tiempo.
+Para comprobar que las acciones son posibles y descubrir acciones nuevas en los obstáculos: distancias, accesos, barreras y objetos.
+
+</details>
+
+**8. ¿Cómo debe terminar un primer acto?**
+
+<details><summary>Respuesta</summary>
+
+Con un cambio que impida volver al inicio y abra una pregunta concreta. No requiere estruendo; un gesto que comprometa a alguien puede bastar.
 
 </details>
 
@@ -455,62 +406,76 @@ El hecho, el efecto, las opciones y la decisión propuesta, a tiempo.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Producción ejecutiva | Executive production | Responsabilidad sobre financiamiento y conjunto del proyecto |
-| Plan de financiamiento | Finance plan | Fuentes, montos, estados y condiciones |
-| Preventa | Pre-sale | Venta de derechos antes de terminar la obra |
-| Coproducción | Co-production | Producción compartida entre entidades |
-| Patrocinio | Sponsorship | Apoyo a cambio de visibilidad |
-| Aporte en especie | In-kind contribution | Bienes o servicios en lugar de dinero |
-| Flujo de caja | Cash flow | Entradas y salidas en el tiempo |
-| Carta de intención | Letter of intent | Manifestación de interés, con fuerza limitada |
-| Contingencia | Contingency | Reserva para imprevistos |
+| Texto dramático | Dramatic text | Escritura destinada a ser encarnada en escena |
+| Réplica | Line | Intervención de un personaje en su turno |
+| Acotación | Stage direction | Indicación no pronunciada sobre acción, sonido, luz o espacio |
+| Acto | Act | Gran unidad de la obra, a menudo separada por una pausa |
+| Proscenio | Proscenium | Disposición con el público frente a un marco escénico |
+| Arena | Theatre in the round | Disposición con público alrededor del espacio de juego |
+| Ironía dramática | Dramatic irony | Situación en que el público sabe algo que un personaje ignora |
+| Oscuro | Blackout | Apagado de la luz para marcar un cambio o un final |
+| Monólogo | Monologue | Intervención extensa de un personaje sin respuesta inmediata |
+| Planta | Ground plan | Dibujo del espacio visto desde arriba |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el plan de financiamiento con fuentes, montos supuestos y calendario de entrada.
+La evidencia es `primer-acto.md`: lista de personajes, plano del espacio, primer acto de ocho a doce páginas con acotaciones y una nota de tres cambios tras la lectura de pie.
 
-**Lista de verificación**
+Comprueba antes de entregar:
 
-- Derechos necesarios identificados y su estado.
-- Cada fuente con tipo, estado, condición y fecha.
-- Fila de lo que falta por cubrir.
-- Flujo de caja con huecos señalados.
-- Plan B y punto de decisión.
-- Cifras marcadas como supuestos o documentadas.
+- Cada personaje quiere algo en el presente.
+- Hay una razón para permanecer que un lector puede nombrar.
+- Las acciones son posibles en el plano dibujado.
+- Al menos una entrada o salida altera la situación.
+- Las acotaciones son las necesarias.
+- El final deja una pregunta que exige continuar.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Honestidad | Todo seguro | Estados indicados | Documentos y plan B |
-| Calendario | Solo totales | Fechas de cobro | Caja completa y soluciones |
-| Condiciones | Ignoradas | Listadas | Evaluadas y negociadas |
-| Riesgo | Sin reserva | Contingencia | Punto de decisión definido |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Personajes que informan, sin razón para quedarse, acciones imposibles o final sin cambio |
+| Suficiente | Situación clara, diálogo con intención, plano coherente y cambio al final del acto |
+| Sólido | Además, el espacio y los objetos generan acciones, la información decisiva se percibe desde cualquier lado y la reescritura responde a la lectura |
 
 ## Límites
 
-No es un curso de finanzas, contabilidad ni impuestos. Las formas de financiar, los incentivos, las obligaciones fiscales y laborales cambian por país y época: verifica las vigentes y consulta a profesionales. Nada es asesoría legal ni de inversión.
+Esta clase se centra en una forma dramática con personajes, situación y diálogo. No cubre el teatro de imagen, la creación colectiva, el teatro documental ni las piezas sin personajes, que verás en la clase siguiente. Tampoco enseña dirección, actuación ni diseño escénico.
 
-Las plataformas de financiación colectiva y sus comisiones cambian; lee sus condiciones actuales. Respeta a quienes aportan: informa lo que se hará con su dinero y cumple lo prometido. Si usas inteligencia artificial para proyectar cifras, no la tomes como fuente y declara su uso.
+Las convenciones varían: formato del texto, número de actos, duración, uso de acotaciones y expectativas de cada circuito. Si presentas la obra a un concurso o a una sala, sigue sus bases y verifica su vigencia.
+
+En cuanto a derechos, adaptar una novela, usar canciones o reproducir textos ajenos requiere revisar quién los tiene; montar la obra de otra persona exige autorización cuando está protegida. Depende de la ley aplicable y no es asesoría legal. En cuanto a ética, si te basas en personas reales, piensa en su intimidad y en cómo quedan representadas. En cuanto a accesibilidad, muchas salas incorporan sobretítulos, interpretación en lengua de señas o audiodescripción; escribir con claridad facilita ese trabajo.
+
+La inteligencia artificial puede servir para proponer variantes de una réplica, pero no oye la sala ni conoce a tus intérpretes. Declara su uso.
+
+### ¿Cuántas páginas dura un minuto de teatro?
+
+No hay una equivalencia fiable como la que se usa de forma aproximada en el guion de cine. Depende del formato, del ritmo, de las pausas y de la acción sin palabras. Cronometra una lectura de pie.
+
+### ¿Puedo romper la cuarta pared?
+
+Sí. Hablar al público es una convención antigua y viva. Decide qué es el público cuando le hablan (confidente, jurado, testigo) y mantén esa regla o rómpela con intención.
 
 ## Fuentes
 
-- Louise Levison, *Filmmakers and Financing* — planes de negocio para producciones (sugerida, no consultada en esta versión).
-- John W. Cones, *43 Ways to Finance Your Feature Film* — formas de financiación (sugerida, no consultada en esta versión).
-- OMPI, Convenio de Berna para la Protección de las Obras Literarias y Artísticas — autorización de adaptaciones como derecho del autor (oficial, consultada el 2026-12-26) https://www.wipo.int/wipolex/en/text/283698
-- Eve Light Honthaner, *The Complete Film Production Handbook* — control de gastos y documentación (sugerida, no consultada en esta versión).
+- Aristóteles, *Poética*. Qué respalda: la primacía de la acción y la unidad de la trama (sugerida, no consultada en esta versión).
+- David Ball, *Backwards and Forwards: A Technical Manual for Reading Plays*. Qué respalda: leer una obra como cadena de acciones que se provocan (sugerida, no consultada en esta versión).
+- José Sanchis Sinisterra, *Dramaturgia de textos narrativos*. Qué respalda: el trabajo de traducir narración en escena (sugerida, no consultada en esta versión).
+- Peter Brook, *El espacio vacío*. Qué respalda: la idea de que un espacio, alguien que lo cruza y alguien que mira bastan para el acto teatral (sugerida, no consultada en esta versión).
+- Patrice Pavis, *Diccionario del teatro*. Qué respalda: la terminología escénica y dramatúrgica (sugerida, no consultada en esta versión).
+- Jeffrey Hatcher, *The Art and Craft of Playwriting*. Qué respalda: situación, espacio y deseo como herramientas del dramaturgo (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Conecta con Showrunner: rol y responsabilidades, con Fondos concursables, coproducción e incentivos, con Presupuestos audiovisuales y escénicos y con Dirección de producción y plan de rodaje.
+Esta clase contrasta con Diálogo cinematográfico y subtexto: allí la imagen podía cargar parte del sentido y aquí la palabra y el cuerpo llevan más peso. Retoma la escena con objetivo, obstáculo y cambio de Escena, secuencia y transiciones visuales, y prepara Dirección teatral: concepto, ensayo y montaje, donde tu acto pasará a manos de quien lo monta.
 
-La siguiente clase, Presupuestos audiovisuales y escénicos, baja al detalle de las cifras que aquí trataste como unidades: cómo se construye cada partida y cómo se justifica.
+El siguiente paso es Dramaturgia para el hecho escénico contemporáneo. Allí pondrás en duda varias cosas que aquí diste por sentadas, como que haya personajes estables, una historia continua o un solo autor. Guarda `primer-acto.md` para tener con qué comparar.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.13](../../46/13/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.15 →](../../46/15/README.md)**
+**[← Clase 46.13](../../46/13/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.15 →](../../46/15/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,394 +1,406 @@
 <div align="center">
 
-# 📗 Clase 50.05 — Redes profesionales y comunidades
+# 📗 Clase 50.05 — Autoevaluación y coevaluación
 
-**Bloque 50 · Carrera, innovación y proyecto final · clase 5 de 19**
+**Bloque 50 · Evaluación, portafolio y simuladores · clase 5 de 12**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 50.04](../../50/04/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.06 →](../../50/06/README.md)**
+**[← Clase 50.04](../../50/04/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.06 →](../../50/06/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md)
-
 ## Antes de empezar
 
-En las clases anteriores preparaste tu ruta, tus muestras y tu forma de ofrecer un servicio. Todo eso funciona mejor cuando hay personas que te conocen, que pueden avisarte de una oportunidad, resolver una duda o revisar un trabajo. Esas relaciones no se improvisan el día en que las necesitas.
+Ya sabes escribir descriptores, armar una rúbrica y seleccionar piezas para un portafolio. Falta una pieza incómoda: evaluar tu propio trabajo sin autoengaño y el de otra persona sin hacer daño. Traes además la clase Feedback: pedirlo, recibirlo y usarlo, de Fundamentos de escritura, que te enseñó a pedir comentarios concretos. Aquí el intercambio se vuelve sistemático: dos personas, los mismos criterios, un registro.
 
-Traes del bloque sobre marketing del libro y comunidad la idea de que una comunidad no es una audiencia: en una audiencia se habla hacia fuera, en una comunidad se responde. Traes del bloque sobre edición profesional la costumbre de justificar con fuentes. Ambas cosas sirven aquí, cambiando el objeto: ya no promocionas un libro, construyes tu lugar entre colegas.
+El caso conductor es inventado. Pilar Núñez y Andrés Soto cursan el mismo programa. Intercambian sus informes de lectura sobre un original ficticio. Pilar escribe en el margen: «Esto está flojo, se nota que no lo leíste bien». Andrés responde con siete líneas explicando por qué sí lo leyó, y ninguno cambia una palabra. A la semana siguiente repiten el intercambio con la misma rúbrica y una regla: cada comentario debe decir dónde, qué se observa y qué efecto produce. La conversación dura menos y ambos corrigen algo.
 
-El caso será el de Dalia Robledo, personaje inventado, correctora en formación. Vive en una ciudad pequeña, trabaja sola y ha escrito tres mensajes en un grupo de correctores, los tres pidiendo algo: que le revisen una frase, que le digan cuánto cobrar y que la recomienden. Nadie ha contestado al tercero. Dalia concluye que «el sector es cerrado». Quizá lo sea en parte; también es posible que todavía nadie tenga motivo para recordarla.
-
-Producirás `comunidades.md`: diez comunidades o asociaciones relevantes para tu ruta, con lo que has comprobado de cada una y una acción concreta, además de un plan de participación de tres meses.
+Vas a producir `autoevaluacion.md`, tu puntaje con la rúbrica y su justificación, y `coevaluacion.md`, el intercambio con los comentarios dados, recibidos y lo que hiciste con ellos.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir asociaciones, encuentros, comunidades en línea, grupos de pares y mentorías por su función y su coste.
-2. Evaluar una comunidad antes de entrar, comprobando quién la sostiene, sus normas y su actividad.
-3. Preguntar de forma que otros quieran y puedan responderte.
-4. Aportar valor verificable, citando fuentes y reconociendo dudas.
-5. Preparar y aprovechar una feria o encuentro, con seguimiento posterior.
-6. Plantear una mentoría con expectativas, duración y límites claros.
-7. Proteger tu tiempo, tus datos y tu integridad, y actuar ante conductas inaceptables.
+1. Autoevaluar un trabajo con una rúbrica citando evidencia para cada nivel.
+2. Organizar una coevaluación con reglas acordadas de plazo, confidencialidad y uso.
+3. Redactar comentarios que se refieran al trabajo y no a la persona.
+4. Recibir comentarios sin defenderte de entrada y clasificarlos antes de actuar.
+5. Resolver desacuerdos con evidencia o dejarlos registrados como desacuerdos.
+6. Reconocer los riesgos de sesgo, poder y reciprocidad en un intercambio entre pares.
 
 ## Por qué importa
 
-Una parte del trabajo editorial circula por confianza: quien necesita una traductora pregunta a alguien que conoce una. No es justo del todo, porque favorece a quien ya está dentro, pero ignorarlo no lo cambia. Participar de forma útil es una de las pocas maneras de entrar sin tener contactos heredados.
+La edición es un oficio de conversaciones sobre trabajo ajeno: el autor recibe un informe, el corrector devuelve un texto marcado, el comité discute una propuesta, la diseñadora muestra una cubierta. Quien no sabe separar la crítica de la obra del juicio sobre la persona pierde autores, colegas y, con ellos, información.
 
-Además, el aislamiento degrada el trabajo. Quien nunca contrasta sus criterios acaba defendiendo manías como normas, desconoce cambios en las herramientas y no sabe si sus condiciones son razonables. Los colegas son una fuente de corrección.
-
-Y hay un riesgo en la dirección contraria. Convertir cada relación en una oportunidad de venta produce rechazo y, con el tiempo, agota. La pregunta que ordena esta clase es: ¿qué hace que otras personas se alegren de que estés?
+La autoevaluación es la otra cara. Antes de que alguien más lea tu trabajo, tú puedes encontrar buena parte de los problemas, y así la lectura ajena se gasta en lo que no podías ver. Además, comparar tu puntaje con el de otra persona muestra dónde tu juicio se desvía, que es la información más valiosa de todo el ejercicio.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Asociación | Organización con fines, normas y miembros | Ofrece representación, formación y referencias |
-| Encuentro | Coincidencia acotada en lugar y tiempo | Permite conocer en persona a muchos |
-| Comunidad en línea | Conversación continua a distancia | Acceso sin depender de la ciudad |
-| Mentoría | Acompañamiento de alguien con más experiencia | Acorta errores, si tiene límites |
-| Reciprocidad | Dar y recibir a lo largo del tiempo | Sostiene la confianza sin contabilidad rígida |
+| Autoevaluación | Comparas tu trabajo con criterios explícitos | Detecta lo que puedes ver antes de que otros lo vean |
+| Coevaluación | Otra persona usa los mismos criterios | Aporta lo que no ves por cercanía |
+| Comentario | Lugar, observación, efecto y propuesta | Permite actuar sin adivinar |
+| Recepción | Escuchar, preguntar, clasificar y decidir | Evita obedecer o rechazar todo |
+| Registro | Se anota lo dicho y lo hecho | Deja evidencia y permite ver patrones |
 
 ## La idea, paso a paso
 
-### Qué es una red profesional, sin mística
+### Qué es autoevaluarse y qué no
 
-Una **red profesional** es el conjunto de personas y grupos con los que mantienes algún vínculo relacionado con tu trabajo. No es una lista de contactos acumulados en una aplicación. Un nombre guardado que no recuerda quién eres no forma parte de tu red en ningún sentido útil.
+**Autoevaluarse** es juzgar el propio trabajo contra criterios explícitos, con pruebas. No es contar cuánto te gusta, ni cuánto te esforzaste, ni adivinar qué pondrá otro. La rúbrica cumple un papel muy concreto: te obliga a mirar aspectos que, por cercanía, saltarías.
 
-Los vínculos tienen distinta intensidad. Hay unos pocos estrechos, con quienes compartes dudas y a veces trabajo, y muchos débiles, conocidos de un taller o de un foro. La investigación sociológica ha descrito que los vínculos débiles pueden ser importantes para recibir información nueva, porque conectan grupos distintos; no significa que basten los contactos superficiales ni que funcione igual en todos los lugares. La idea práctica es cuidar unos pocos y no despreciar el resto.
+El método tiene cuatro movimientos. Toma distancia: deja el trabajo al menos un día, o cambia su aspecto (otra tipografía, lectura en voz alta, impresión). Puntúa criterio por criterio, y no el conjunto, para que una impresión general no lo tiña todo. Para cada nivel, cita el fragmento o el hecho que lo apoya. Y anota una duda: qué no sabes juzgar sin ayuda.
 
-Una red se construye con repetición. Una sola interacción rara vez deja huella. Varias, a lo largo de meses, en las que cumples y aportas, sí.
+Esa duda es importante. Una autoevaluación que puntúa todo con seguridad suele ser menos informativa que una que dice «no sé si la recomendación convence a alguien que no leyó el manuscrito». La segunda indica exactamente qué pedirle a tu par.
 
-### Los tipos de espacios
+**Contraejemplo.** «Creo que mi informe está bastante bien porque lo trabajé mucho». No hay criterio, evidencia ni duda. No es una autoevaluación; es un estado de ánimo.
 
-![Comparación entre asociación profesional, feria o encuentro y comunidad en línea según cómo se entra, qué se obtiene y qué cuesta](../../../assets/diagramas/clases/50-05-3.svg)
+### Qué aporta la segunda mirada
 
-La comparación ordena tres espacios frecuentes. Las **asociaciones** suelen tener requisitos, cuota y compromisos, y ofrecen continuidad; las **ferias y encuentros** concentran personas en pocos días y exigen seguimiento; las **comunidades en línea** son accesibles en cualquier momento, con calidad desigual. La conclusión es que no compiten: cada una resuelve un problema distinto. La figura deja de valer en los híbridos, como asociaciones que funcionan sobre todo a distancia o encuentros que mantienen un foro todo el año.
+Tu par no conoce tus intenciones. Eso es una ventaja. Donde tú lees lo que quisiste decir, él lee lo que dijiste. También trae otros supuestos: quizá detecta un tecnicismo sin definir que para ti es evidente.
 
-Añade dos espacios que no suelen anunciarse. El **grupo de pares**: tres a seis personas de nivel parecido que se reúnen con regularidad para revisar trabajos y apoyarse. No requiere permiso de nadie y suele ser el más transformador. Y los **espacios del propio entorno**: bibliotecas, librerías, centros culturales, talleres y universidades, donde a menudo se encuentra la gente que produce publicaciones sin llamarse editores.
+La coevaluación no reemplaza a un editor ni a un experto. Dos principiantes pueden coincidir en un error. Su valor principal no es certificar calidad, sino mostrar cómo responde un lector informado y obligar a quien comenta a aplicar criterios, que es en sí una forma de aprender. Quien lee veinte informes ajenos suele empezar a ver defectos en los propios.
 
-### Evaluar antes de entrar
+### Acordar antes de intercambiar
 
-No toda comunidad merece tu tiempo, y algunas buscan tu dinero o tus datos. Antes de entrar, averigua:
+La mayoría de los intercambios fracasan por falta de acuerdo, no por mala voluntad. Antes de enviar nada, convengan:
 
-- **Quién la sostiene.** ¿Hay una organización, personas identificables, un reglamento?
-- **Para qué existe.** ¿Formación, representación, promoción, venta de cursos?
-- **Cómo se entra y cuánto cuesta.** Cuota, requisitos, renovación, cancelación.
-- **Si está viva.** Fecha de la última actividad, respuestas a preguntas recientes.
-- **Qué normas tiene.** Confidencialidad, publicidad, trato, uso de lo que publicas.
-- **Qué pasa con tus datos.** Quién ve tu perfil y tus mensajes.
+- **Qué se evalúa** y con qué versión de la rúbrica.
+- **Qué se pide**: ¿detectar fallos, discutir una decisión, revisar solo la estructura?
+- **Plazo** y extensión de los comentarios.
+- **Confidencialidad**: si el texto es inédito, quién puede verlo y si se borra después.
+- **Uso**: si algún comentario puede citarse en un portafolio, con qué permiso.
+- **Herramientas**: si alguna de las partes puede usar inteligencia artificial y con qué material.
 
-Anota la fecha de la comprobación. Las comunidades cambian de dueños, de normas y de plataforma. Si no has podido verificar un dato, escríbelo como no verificado y no inventes una descripción a partir del nombre.
+La última no es un detalle. Cargar el texto de tu par en un servicio externo sin permiso transfiere material que no es tuyo.
 
-**Contraejemplo.** Un grupo con miles de miembros donde cada día hay cien anuncios y ninguna respuesta tiene tamaño, pero casi no es una comunidad. Uno de veinte personas que contestan con cuidado puede valer mucho más.
+![Secuencia de seis pasos de un intercambio entre pares: acordar, leer a solas, puntuar, anotar evidencia, conversar y decidir qué cambia cada quien](../../../assets/diagramas/clases/50-05-1.svg)
 
-### Entrar: observar primero
+La secuencia muestra un orden deliberado: la autoevaluación va antes de ver nada ajeno y la conversación va después de puntuar por separado. Lo que se ve es que el diálogo ocupa solo dos de los seis pasos. Sostiene que la independencia de los juicios es la condición para que compararlos diga algo. Deja de valer en proyectos donde dos personas coescriben y ya han discutido cada decisión; allí hace falta una tercera mirada que no haya participado.
 
-![Cuatro capas de participación desde observar y leer las normas, pasando por preguntar bien y aportar, hasta cuidar la comunidad](../../../assets/diagramas/clases/50-05-1.svg)
+### Puntuar por separado
 
-Las capas describen una progresión. Observar te enseña el tono; preguntar bien te presenta como alguien serio; aportar te hace útil; cuidar te convierte en parte del sostén. Lo que sostiene la figura es que cada capa hace creíble la siguiente. No es una escala obligatoria: alguien con experiencia puede aportar desde el primer día, y nadie tiene que llegar a moderar para participar de forma valiosa.
+Si puntuáis juntos desde el principio, quien habla primero o con más seguridad arrastra al otro. Cada quien completa la rúbrica y escribe la evidencia antes de la reunión. Si no es posible una reunión, se envían los dos puntajes a la vez, para que nadie ajuste el suyo al ver el otro.
 
-Durante las primeras semanas, lee las normas, revisa preguntas anteriores y mira cómo se corrigen los desacuerdos. Si hay un hilo de presentación, úsalo con brevedad: quién eres, en qué estás trabajando, qué te interesa y en qué podrías echar una mano.
+Respecto del trabajo ajeno, aplica la misma exigencia que a ti: cada nivel con una cita o un hecho. Si no puedes señalar nada, probablemente estás puntuando una impresión.
 
-### Preguntar de modo que respondan
+### Cómo redactar un comentario
 
-Una buena pregunta ahorra trabajo a quien contesta. Incluye el contexto, el problema concreto, lo que ya consultaste y lo que propones.
+![Cuatro capas anidadas de un buen comentario: el lugar del texto, lo que se observa, el efecto que produce y una pregunta o propuesta abierta](../../../assets/diagramas/clases/50-05-2.svg)
 
-Compara. «¿Se pone coma aquí?» frente a: «En un manual de instrucciones escribo “Si la luz parpadea, apague el equipo”. La autora quiere quitar la coma porque la frase es corta. Entiendo que la coma tras la condicional antepuesta es lo habitual en la norma académica, aunque en frases muy breves hay quien la omite. ¿Alguna casa lo trata de otra forma en manuales técnicos?».
+Las capas muestran que el comentario empieza por el lugar y termina dejando la decisión a quien escribe. Lo que se ve es que la observación y el efecto son cosas distintas: la primera es comprobable en el texto; el segundo es tu experiencia de lector. Sostiene que separar ambas permite discutir sin pelear: se puede disentir sobre el efecto sin negar lo observado. Deja de valer como molde obligatorio: una errata no necesita cuatro partes, y un comentario de elogio tampoco, aunque mejora cuando dice dónde y por qué.
 
-La segunda muestra que trabajaste, permite responder con precisión y deja algo útil para quien lea después. Protege además el texto ajeno: cambia nombres y contenido si la frase pertenece a un cliente, y no pegues páginas enteras sin autorización.
+Compara estos comentarios sobre el mismo fragmento.
 
-Cierra el hilo. Cuando recibas respuestas, agradece y cuenta qué decidiste. Quien ayudó quiere saber si sirvió, y quien llegue después sabrá cómo terminó.
+- **Malo:** «Está confuso».
+- **Mejor:** «En el segundo párrafo de la recomendación, "esto" puede referirse a la estructura o al ritmo».
+- **Completo:** «En el segundo párrafo de la recomendación, "esto" puede referirse a la estructura o al ritmo. Tuve que releer dos veces y no supe cuál condiciona tu recomendación. ¿Puedes nombrarlo?».
 
-### Aportar con fuentes y humildad
+El completo se puede atender sin conversación previa. El malo exige que la otra persona adivine, y cuando adivina, adivina mal.
 
-El ejemplo del bloque es claro: responder a una comunidad de correctores con fuentes, no solo pedir ayuda. Una respuesta útil distingue tres cosas: lo que dice una norma o una obra de referencia, con la cita localizable; lo que es uso extendido o costumbre de una casa; y lo que es tu preferencia. Mezclarlas es la forma más común de desinformar con buena intención.
+### El trabajo y la persona
 
-**Ejemplo ficticio.** «Según el manual que sigue esta colección, los títulos de capítulo van en redonda. En mi experiencia con guías institucionales he visto ambas cosas. Si el cliente no tiene manual, yo propondría redonda y lo anotaría en la hoja de estilo».
+Separar el juicio del trabajo del juicio de la persona no consiste en suavizar. Consiste en que las frases hablen del texto. «No te esforzaste» habla de la persona, y además afirma algo que no puedes saber. «La recomendación no remite a ningún pasaje» habla del trabajo y se puede comprobar.
 
-No tienes que ser experta para aportar. Puedes ordenar respuestas dispersas en un resumen, avisar de una convocatoria con su enlace oficial, contar cómo resolviste un problema de herramienta o revisar la muestra de otra persona con observaciones concretas. Lo que no debes hacer es afirmar con seguridad lo que no sabes. «No estoy segura, miraría en tal obra» es una respuesta honrada.
+Vigila las generalizaciones: «siempre haces esto», «no sabes titular». Vigila los elogios a la persona cuando lo relevante es el trabajo: «eres brillante» no ayuda a nadie a repetir lo que hizo bien. Y vigila la ironía escrita: por correo se pierde el tono y queda la burla.
 
-### Dar observaciones sin herir ni halagar
+Separar no significa esconder el problema. Si el informe inventa una escena que no está en el manuscrito, hay que decirlo con toda claridad: es un fallo grave. Se dice sobre el hecho: «la escena del puente no aparece en el original; revisa de dónde salió».
 
-Revisar el trabajo de otro es una de las aportaciones más apreciadas y más delicadas. Pregunta primero qué quiere que mires. Di algo que funcione y por qué, señala uno o dos problemas prioritarios con su efecto en el lector y ofrece una vía, no una reescritura. Y habla de la muestra, no de la persona.
+### Equilibrar sin fórmulas vacías
 
-Si recibes observaciones, no respondas a cada una defendiendo tu decisión. Toma nota, pregunta lo que no entiendas, agradece. Decidirás después, con calma.
+Se suele recomendar el «sándwich»: elogio, crítica, elogio. Puede funcionar o sonar a trámite. Mejor una regla de contenido: indica lo que ya funciona y debería conservarse, y explica por qué; luego los problemas, ordenados por importancia. Saber qué no tocar es información de revisión, no cortesía.
 
-### Ferias, jornadas y encuentros
+Limita el número. Tres problemas principales bien argumentados se pueden trabajar; veinte observaciones sin orden paralizan. Puedes adjuntar detalles menores en el margen, pero di cuáles son los que importan.
 
-Un encuentro aprovechado tiene tres momentos.
+### Preguntar antes de proponer
 
-**Antes.** Define un objetivo modesto y verificable: «conversar con tres personas que produzcan publicaciones institucionales» o «entender cómo trabajan las pequeñas editoriales de poesía». Revisa el programa, identifica actividades y prepara una presentación de dos frases y dos preguntas. Calcula el coste completo: entrada, transporte, alojamiento, comidas y días sin ingresos.
+Muchas «soluciones» del par corrigen un problema que no existe, porque el par no sabe qué buscabas. Una pregunta lo descubre: «¿querías que el lector sospechara del narrador aquí?». Si la respuesta es sí, el problema cambia de naturaleza: ya no es quitar la sospecha, sino comprobar si el texto la produce.
 
-**Durante.** Escucha más de lo que hablas. En una feria comercial, quienes atienden un puesto están trabajando: elige momentos tranquilos y no entregues un manuscrito sin que te lo pidan. Anota después de cada conversación quién, de qué hablaron y qué quedó pendiente.
+Cuando propongas, hazlo como opción y explica el coste: «si mueves el dato al principio, ganas claridad, pero pierdes la sorpresa del final».
 
-**Después.** En pocos días, escribe solo a quienes quedó algo por hacer, con referencia concreta: «Hablamos de cómo cuidan los créditos de traducción; te paso el enlace que mencioné». Si prometiste algo, cúmplelo. Sin seguimiento, un encuentro se disuelve en un montón de tarjetas.
+### Recibir sin defenderse
 
-Considera la accesibilidad: recintos grandes, ruido y horarios largos excluyen a muchas personas. Si asistir es difícil, los programas en línea, las actas y las conversaciones posteriores uno a uno son alternativas legítimas.
+Recibir es una habilidad distinta de comentar. La primera reacción suele ser explicar. Pero cada explicación que ofreces es algo que el lector no encontró en el texto.
 
-### Presentarte en dos frases
+Prueba tres reglas. Primera: lee todos los comentarios antes de responder a ninguno. Segunda: responde al principio solo con preguntas de aclaración. Tercera: deja pasar unas horas antes de decidir. No tienes que estar de acuerdo para agradecer: estás agradeciendo que alguien haya leído con atención.
 
-En un encuentro o en un hilo de bienvenida tendrás que decir quién eres en muy poco espacio. Prepara una versión corta que incluya qué haces o estás aprendiendo, sobre qué tipo de material y qué te interesa ahora. La tercera parte es la que abre conversación, porque invita a la otra persona a contar algo suyo.
+### Clasificar antes de actuar
 
-«Soy Dalia, me estoy formando en corrección y me interesan los manuales y las guías. Estos días intento entender cómo se organizan las consultas cuando hay muchos autores; ¿te ha tocado?». Funciona porque es verdadera, concreta y termina en una pregunta que la otra persona puede contestar desde su experiencia. No funciona recitar el currículum ni ofrecer servicios antes de saber con quién hablas.
+No todos los comentarios piden lo mismo. La guía de evaluación del programa propone clasificar el feedback antes de actuar, y es un hábito muy útil:
 
-Si te preguntan algo que no sabes, dilo sin disculparte en exceso. Si la conversación no prende, despídete con cortesía; no todas las personas están disponibles y no hace falta insistir.
+- **Error objetivo** (dato, ortografía, formato): corrige y registra la causa.
+- **Preferencia**: decide tú, con razón.
+- **Patrón repetido**: si varias personas lo señalan, trátalo como problema.
+- **Problema de audiencia**: el texto quizá funciona para otro lector; vuelve a quién quieres llegar.
+- **Riesgo editorial** (legal, ético, de seguridad): no lo resuelvas solo.
+- **Decisión autoral**: se mantiene si el texto cumple su objetivo, y se anota por qué.
 
-### Cómo acoger a quien llega
+La clasificación impide dos extremos: aceptar todo por deferencia o rechazar todo por apego.
 
-Si alguna vez te toca recibir a alguien nuevo, tres gestos bastan: saludar por el nombre, señalar dónde están las normas y las preguntas ya resueltas, y responder a su primera duda sin ironía. Quien fue bien recibido suele quedarse y, con el tiempo, aporta. Es también una forma de practicar la explicación clara, que te servirá con autores y clientes. No prometas un acompañamiento que no podrás dar: es mejor ofrecer una respuesta concreta hoy que un apoyo indefinido que se apague en dos semanas.
+### Comentar lo que funciona
 
-### Lo que se escribe queda
+Cuesta más escribir un buen comentario positivo que uno negativo, y por eso muchos elogios son inútiles: «me gustó», «buen trabajo». Aplica la misma estructura. Lugar: la penúltima frase de la recomendación. Observación: nombra qué haría cambiar la decisión. Efecto: supe que el juicio era revisable. Puerta abierta: ¿podrías hacer lo mismo en el análisis?
 
-Antes de publicar en cualquier espacio, imagina que lo lee la persona a la que aludes, un posible cliente y tú dentro de dos años. No es una invitación a callar, sino a escribir lo que puedas sostener. Las quejas sobre un cliente, aunque no lleven nombre, suelen reconocerse en ciudades o especialidades pequeñas. Las bromas sobre los errores de autores dicen a quien busca corrector qué trato recibirá su propio texto.
+Este tipo de comentario tiene tres funciones. Protege las decisiones acertadas de ser borradas en la siguiente revisión, que ocurre con más frecuencia de lo que se piensa cuando alguien intenta arreglarlo todo. Enseña al autor qué hizo que funcione, para repetirlo a propósito y no por azar. Y sube la credibilidad de las críticas, porque demuestra que leíste con atención y no solo buscando fallos.
 
-Si necesitas desahogarte o contrastar un conflicto, hazlo en privado con una persona de confianza o en un grupo de pares con regla de confidencialidad. Y si lo que quieres es advertir a colegas sobre una práctica abusiva, limita el mensaje a hechos que puedas documentar, evita calificativos y revisa las normas del espacio y la ley sobre difamación de tu país.
+Cuida una tentación: compensar. No inventes virtudes para equilibrar un juicio severo, porque quien las reciba aprenderá a desconfiar de tus elogios. Si no hay nada que destacar en un criterio, no lo destaques y describe con respeto lo que falta.
 
-### Cuando hay un desacuerdo público
+### Ordenar por importancia
 
-Las comunidades de oficio discuten sobre normas, herramientas y ética, y es bueno que lo hagan. Un desacuerdo útil describe la posición ajena de un modo que su autor aceptaría, distingue hechos de preferencias y aporta una fuente o un caso. No pone en duda la competencia de nadie ni se alarga por orgullo.
+Cuando has leído un trabajo completo, sueles tener una lista larga. Antes de enviarla, ordénala en tres grupos. **Bloqueantes**: problemas que impiden usar el trabajo para su fin, como una recomendación sin razones. **Importantes**: reducen la calidad sin invalidar, como un análisis incompleto. **Menores**: erratas y detalles de estilo. Di a la otra persona que así están ordenados.
 
-Antes de responder en caliente, espera. Pregúntate si tu mensaje añade información o solo insiste. Si has cometido un error, corrígelo de forma visible y breve: «Tenía mal la referencia; la correcta es otra, gracias por avisar». Esa frase construye más confianza que diez aciertos.
+El orden importa porque el autor tiene poco tiempo y atención. Si las comas aparecen primero, es razonable que las arregle primero y se quede sin energía para lo sustancial. Además, algunos detalles menores desaparecen solos cuando se reescribe el párrafo por un problema mayor; corregirlos antes sería trabajo perdido.
 
-Y si la discusión deriva en ataques, no la alimentes. Avisa a quien modera y sal. No respondas por mensaje privado a quien te ha atacado buscando tener la última palabra.
+### Comparar tu puntaje con el del par
 
-### Pedir un favor que se pueda negar
+Con las dos rúbricas lado a lado, mira criterio por criterio.
 
-Tarde o temprano pedirás algo: una revisión, una recomendación, una presentación. Un buen favor es **concreto, acotado y rechazable**. Concreto, porque dice qué. Acotado, porque dice cuánto tiempo pide y para cuándo. Rechazable, porque deja explícito que un no está bien.
+![Cuatro cuadrantes que cruzan la autoevaluación alta o baja con la coevaluación alta o baja para decidir qué investigar en cada caso](../../../assets/diagramas/clases/50-05-3.svg)
 
-> «¿Tendrías veinte minutos en las próximas dos semanas para mirar dos páginas de mi muestra? Me interesa solo saber si las consultas al autor se entienden. Si no te va bien, lo comprendo perfectamente».
+La matriz muestra que la diferencia entre puntajes pide una acción distinta según su dirección. Lo que se ve es que dos cuadrantes señalan coincidencia y dos señalan un punto de investigación. Sostiene que el desacuerdo es información y no un fracaso. Deja de valer si el par puntuó sin citar evidencia, o si tiene motivos para ser generoso o severo: entonces la diferencia no dice nada sobre tu trabajo sino sobre el intercambio.
 
-Cuando te ayuden, cuenta después el resultado. Y cuando te lo pidan a ti, también puedes decir que no, sin explicación larga. Una comunidad donde nadie puede negarse acaba cargando siempre sobre las mismas personas.
+Cuando diverjan, el orden es: ¿miramos el mismo pasaje?, ¿entendimos igual el descriptor?, ¿hay un hecho que uno no vio? Si, agotado eso, persiste la diferencia, anótenla como desacuerdo. Un registro que dice «sin acuerdo en tono; él percibe brusquedad, yo franqueza» es más útil que un promedio.
 
-### El trabajo gratuito que se disfraza de visibilidad
+### Una autoevaluación que se puede auditar
 
-En las redes del libro circulan invitaciones a colaborar «a cambio de visibilidad»: reseñar, corregir un número de una revista, diseñar un cartel. Algunas son proyectos colectivos en los que nadie cobra y todos deciden. Otras son organizaciones que sí ingresan y esperan que la mano de obra sea gratuita.
+Para que tu autoevaluación sirva a alguien más, o a ti dentro de seis meses, escríbela de modo que se pueda revisar. Por criterio, tres líneas: el nivel, la evidencia citada y lo que te haría bajarlo o subirlo. Fecha la versión del trabajo a la que se refiere.
 
-Para distinguirlas, pregunta quién cobra, quién decide, cuánto tiempo se espera, qué crédito se ofrece y si puedes mostrar el resultado. Si aceptas, hazlo por una razón que puedas escribir, como apoyar el proyecto o construir una muestra concreta, y con fecha de fin. La visibilidad que no lleva tu nombre junto a algo que alguien pueda examinar no es visibilidad.
+Cuando vuelvas a ella, puedes comprobar dos cosas. Si hoy puntuarías igual, tu criterio es estable. Si puntuarías distinto, averigua por qué: aprendiste algo, cambió el propósito o entonces eras indulgente. Cualquiera de las tres explicaciones es útil y ninguna es un fracaso. Lo que no sirve es borrar la versión anterior y quedarte solo con la nueva, porque perderías la prueba de tu propio aprendizaje.
 
-### Mentorías con límites
+### Sesgos, poder y reciprocidad
 
-Una **mentoría** es una relación en la que alguien con más experiencia te acompaña durante un periodo para pensar decisiones y evitar errores. No es empleo, ni terapia, ni corrección gratuita ilimitada.
+Los pares no son neutrales. La **amistad** infla. La **rivalidad** rebaja. La **reciprocidad** (te pongo bien para que me pongas bien) produce intercambios agradables y vacíos. La **semejanza**: se valora más lo que se parece a lo propio. El **estatus**: si una de las partes es más experimentada, la otra puede aceptar sin discutir.
 
-Puede ser formal, mediante un programa de una asociación o institución, o informal. En ambos casos conviene acordar: objetivo, duración, frecuencia, canal, qué material se comparte y confidencialidad. Por ejemplo: cuatro conversaciones de treinta minutos en cuatro meses, sobre cómo conseguir los primeros encargos, con una muestra enviada una semana antes.
+Tres contrapesos ayudan. Puntuar con evidencia citada, que dificulta el favor vacío. Usar pares rotativos cuando es posible. Y acordar que un desacuerdo no tiene consecuencias sociales: nadie pierde por decir que algo falla.
 
-Pide con precisión y acepta un no. Llega preparada, haz lo que decidiste probar y cuenta el resultado. Una persona mentora no tiene que decidir por ti, y puedes discrepar con respeto.
+En contextos de trabajo, la coevaluación puede mezclarse con decisiones de contratación o salario. Entonces cambia todo: la gente se protege, puntúa estratégicamente y lo que era aprendizaje se vuelve arma. No mezcles ambas cosas sin decirlo, y ten cuidado con lo que registras sobre personas.
 
-Atiende a las señales de una relación que se tuerce: peticiones de trabajo gratuito disfrazado de aprendizaje, exigencias de exclusividad, comentarios humillantes, insinuaciones personales. Ninguna es el precio de aprender. Puedes terminar la relación y, si hay programa u organización, informar.
+### Comentario escrito y conversación
 
-### Mantener vínculos sin convertirlos en promoción
+El comentario escrito y el hablado sirven para cosas distintas. El escrito permite localizar con precisión, releer y dejar registro; también pierde tono y se lee con menos paciencia. La conversación permite preguntar, matizar y notar cuando alguien no entendió; también se olvida, y la persona con más soltura verbal pesa más.
 
-El ejemplo del bloque señala la dificultad: cómo conservar contactos sin que todo suene a anuncio.
+Una combinación razonable: el detalle y la evidencia por escrito, la priorización y los desacuerdos en conversación, y al final una nota breve con lo acordado. Si la conversación es lo único posible, quien recibe toma notas y las lee en voz alta antes de terminar, para comprobar que ambos se refieren a lo mismo.
 
-![Ciclo de cuatro pasos de una relación profesional: conocer, aportar algo útil, cumplir lo prometido y retomar el contacto con motivo](../../../assets/diagramas/clases/50-05-2.svg)
+En pantalla, el control de cambios ayuda a comentar en el lugar, pero tiende a convertir sugerencias en modificaciones. Distingue entre una marca que cambia el texto y una nota que propone. Aplicar cambios directos en el texto de otra persona sin que sea lo acordado es una forma de decidir por ella.
 
-El ciclo muestra que el vínculo se alimenta de utilidad y cumplimiento. Sostiene que retomar contacto es natural cuando hay un motivo que beneficia o interesa a la otra persona. No conviene leerlo como una máquina: no se trata de «invertir» favores para cobrarlos, y algunas de las mejores relaciones no producen nunca un encargo.
+### Coevaluación en grupo
 
-Una regla práctica: que la mayoría de tus mensajes y publicaciones profesionales sirvan a quien los lee, y que pedir o anunciar sea una parte pequeña y clara. Cuando anuncies disponibilidad, hazlo sin rodeos; disfrazar una venta de consejo irrita más que venderse con franqueza.
+Con tres o más pares aparece la posibilidad de distinguir patrones: si dos de tres tropiezan en el mismo párrafo, el problema es probablemente del texto. Aparecen también dinámicas nuevas. Quien habla primero marca el marco; los demás lo confirman por comodidad. Para evitarlo, cada quien escribe sus observaciones antes de escuchar y luego se leen en voz alta por turnos, cambiando quién empieza.
 
-Presenta personas solo con permiso de ambas. «¿Puedo dar tu correo a una editora que busca traducción del italiano?» protege la privacidad y evita compromisos no deseados.
+Alguien modera y cuida el tiempo. La persona cuyo trabajo se discute no interrumpe durante la primera ronda y al final dice qué necesita. Al cerrar, el grupo separa lo que varias personas vieron de lo que vio solo una, sin tratar lo segundo como falso: a veces quien está solo en una observación es quien más conoce ese aspecto.
 
-### Tu tiempo, tus datos y tu integridad
+### Coevaluar trabajos que no son texto corrido
 
-La participación puede devorar la semana. Fija un tope y un momento, por ejemplo dos horas repartidas, y revisa cada tres meses qué espacios te aportan y en cuáles aportas. Salir de uno es normal.
+Los mismos principios valen para una ficha de metadatos, una cubierta o un cronograma, con adaptaciones. En una cubierta, el lugar es una zona de la imagen y el efecto es lo que ves a distintos tamaños: «en miniatura no leo el subtítulo». En un cronograma, la observación es una dependencia: «la corrección de pruebas empieza antes de que termine la maquetación». En una ficha, es un campo: «la categoría elegida es la más general y la sinopsis habla de un tema específico».
 
-Antes de compartir, piensa que casi todo puede capturarse y circular. No publiques datos de clientes, capturas de conversaciones privadas ni condiciones que un acuerdo te obligue a callar. Sé prudente con las conversaciones sobre tarifas: en algunos países las normas de competencia limitan que profesionales independientes acuerden precios entre sí. Intercambiar información general y coordinar precios no es lo mismo; si una asociación trata el tema, sigue sus orientaciones y la ley aplicable.
+La regla que no cambia es que cada observación se pueda señalar. Cambia la competencia que hace falta para juzgar. Si no sabes nada de imprenta, puedes decir qué no entiendes del cronograma, pero no afirmar que un plazo es imposible.
 
-Ante acoso, discriminación o engaño, documenta, usa los canales de la comunidad y, si hace falta, los legales. No tienes que seguir en un espacio que te daña para «no perder contactos».
+### Volver a comprobar
 
-### Cuidar la comunidad
+El intercambio no termina cuando se entregan los comentarios. Una semana después, vuelve sobre ellos: ¿el cambio aplicado resolvió el problema observado?, ¿introdujo otro? La prueba más limpia es pedir a una persona distinta que lea la versión nueva con la misma pregunta que detectó el fallo, sin contarle la historia. Si responde bien, el cambio funcionó para ese lector. Si no, habías corregido el síntoma y no la causa.
 
-Las comunidades útiles existen porque alguien hace trabajo poco visible: moderar, ordenar recursos, recordar normas, acoger. Cuando lleves un tiempo, puedes asumir una parte acotada. Define cuánto tiempo, hasta cuándo y con qué apoyo, para no quedar atrapado. Y cuando alguien nuevo haga una pregunta torpe, recuerda la tuya.
+Anota también lo que aprendiste sobre tu propio juicio. Si sistemáticamente puntúas tu análisis un nivel por encima que tus pares, tienes un sesgo estable que puedes corregir: antes de puntuar, busca de forma activa la frase que sería la prueba en contra.
 
-Fundar un grupo propio es una opción cuando no existe lo que necesitas. Empieza pequeño: propósito en una frase, frecuencia, número de miembros, normas de confidencialidad y una fecha para decidir si sigue.
+### Una conversación de muestra
 
-### Cuando la comunidad está en otra lengua o en otro país
+Fragmento inventado de la reunión entre Pilar y Andrés, para ver el tono.
 
-Muchas asociaciones y foros de referencia funcionan en otro idioma o responden a las reglas de otro mercado. Pueden ser muy valiosos para aprender métodos, herramientas y formas de organizar el trabajo, y conviene usarlos con una traducción en la cabeza: lo que allí es costumbre, como una forma de acordar plazos, una figura fiscal o un criterio ortográfico, puede no existir o estar prohibido donde tú trabajas.
+> Andrés: «En la recomendación, mi duda es esta: dices que hay problemas de ritmo, pero no sé cuáles son». Pilar: «¿Qué habrías necesitado ver?». Andrés: «Una escena concreta. Si es la del mercado o la del banco, cambia lo que le pediría al autor». Pilar: «Pensaba en las dos del mercado. Lo anoto. ¿Te convence la decisión de pedir revisión y no rechazar?». Andrés: «Sí, por la voz. Eso sí está apoyado, con el pasaje del puente».
 
-Al preguntar en un espacio internacional, di desde dónde escribes y en qué variante de la lengua. Al responder, haz lo mismo: «en las guías que he trabajado en mi país» es mucho más útil que «se hace así». Cuando recomiendes una comunidad extranjera a alguien, adviértelo. Y ten presente los husos horarios y las cuotas en otra moneda antes de comprometer una participación regular.
+Fíjate en tres cosas. Pilar pregunta antes de explicar. Andrés habla del informe y de lo que necesitaba como lector. Y el acuerdo sobre lo que funciona aparece sin que nadie lo fuerce.
 
-La lengua también define quién queda fuera. Si en tu entorno hay personas que publican en lenguas con menos presencia, un grupo pequeño que comparta recursos en esa lengua puede aportar algo que ningún espacio grande ofrece.
+### Cuando no hay par
 
-### Saber si la participación está sirviendo
+Si estudias solo, hay sustitutos parciales: releer tras una semana, leer en voz alta, poner el trabajo al lado de un ejemplo que consideres sólido y comparar criterio por criterio, buscar una comunidad de lectura con reglas claras. Ninguno equivale a una persona que no conoce tus intenciones. Si usas un asistente de inteligencia artificial para recibir comentarios, úsalo como generador de preguntas y contrasta cada observación con el texto: puede afirmar problemas inexistentes con mucha seguridad. No cuenta como segunda persona y debe declararse.
 
-Sin convertir las relaciones en cifras, puedes revisar cada tres meses unas pocas señales. ¿Hay personas cuyo nombre y trabajo conoces mejor que antes? ¿Alguien te ha pedido una opinión o una referencia? ¿Has cambiado algún criterio o herramienta por algo aprendido allí? ¿Has cumplido las acciones previstas? ¿El tiempo dedicado te deja energía para tu trabajo?
+### Qué hacer con un comentario equivocado
 
-Si las respuestas son negativas, prueba cambios concretos antes de abandonar: otro espacio, otra forma de aportar, menos canales con más constancia o un grupo de pares propio. La ausencia de encargos no es por sí sola un fracaso; las relaciones tardan y muchas no tienen ese fin. La ausencia de aprendizaje y de conversación, en cambio, sí indica que algo debe cambiar.
+A veces el par se equivoca de hecho: cree que falta una fecha que sí está. Antes de descartarlo, pregúntate por qué no la vio. Quizá está en un lugar improbable. El comentario falso sobre el contenido puede ser verdadero sobre la presentación.
 
-Evita medir por seguidores, reacciones o invitaciones aceptadas. Son fáciles de contar y dicen poco sobre si alguien confiaría un texto a tu cuidado.
-
-### Salir de un espacio
-
-No toda comunidad merece quedarse, y marcharse también se hace bien. Señales para revisarlo: reglas que se aplican según quién seas, burlas a quien pregunta, promoción constante que tapa la conversación, peticiones de trabajo sin pago como peaje o un malestar que se repite después de cada visita.
-
-Antes de irte, separa lo que quieres conservar. Guarda tus propios textos y apunta con quién deseas seguir en contacto, pidiéndole permiso para escribirle por otra vía. No copies listas de miembros ni conversaciones ajenas: lo que se compartió dentro tenía un destinatario y unas condiciones.
-
-No hace falta una despedida larga. Si tenías compromisos, como moderar, entregar una lectura o coordinar un encuentro, avisa con tiempo, entrega lo pendiente y explica a quién acudir. Eso es lo que la gente recordará.
-
-Si hubo acoso o una infracción grave, documenta fechas y mensajes, usa los canales de denuncia del espacio y, cuando corresponda, los de fuera. Proteger tu seguridad pesa más que la cortesía. Y revisa tus ajustes: perfiles, avisos y permisos que diste al entrar pueden seguir activos meses después de que dejaras de mirar. Anota por último qué señales habrías visto antes de entrar, para evaluar mejor el siguiente sitio.
+Si la equivocación es de criterio (juzga como error una convención válida), muestra la referencia: la hoja de estilo, el manual adoptado, la indicación del encargo. Y si no hay referencia, es preferencia: decide y anota.
 
 ## Ejemplo guiado
 
-### Caso 1: Dalia cambia de forma de participar
+Todo lo que sigue es ficticio.
 
-Personas, mensajes y grupos son inventados.
+### Caso 1: el informe de Pilar
 
-**Paso 1, diagnóstico.** Dalia relee sus tres mensajes. Todos piden; ninguno da contexto. El tercero solicita una recomendación a personas que nunca han visto su trabajo.
+Pilar evalúa su informe de lectura de un original inventado, «La casa de sal», con cinco criterios de tres niveles.
 
-**Paso 2, observar.** Lee un mes de conversaciones. Nota que las preguntas sobre aparato crítico y citas reciben muchas respuestas dispersas y que nadie las reúne.
+**Paso 1, distancia.** Lo deja dos días y lo imprime.
 
-**Paso 3, preguntar bien.** Su nuevo mensaje, antes y después:
+**Paso 2, puntaje propio.** Fidelidad: nivel 3, porque los hechos coinciden con el original. Análisis: nivel 2; relaciona la estructura con la tensión, pero la voz queda como adjetivo. Recomendación: nivel 3. Tono: nivel 3. Presentación: nivel 3. Duda: «no sé si la recomendación convence a alguien que no leyó el manuscrito».
 
-> Antes: «¿Cómo cito una página web? Urgente».
->
-> Después: «Estoy unificando citas en un informe de una asociación. El cliente no tiene manual. He revisado dos estilos académicos y difieren en dónde va la fecha de consulta. Propongo seguir uno y declararlo en la hoja de estilo. ¿Alguien ha visto un problema con esa opción en informes no académicos? Cambié los datos del ejemplo».
+**Paso 3, coevaluación de Andrés, sin ver el de Pilar.** Fidelidad 3, análisis 2, recomendación 2, tono 3, presentación 3. En recomendación anota: «en la penúltima frase recomiendas revisión, pero la única razón es el ritmo; el comité no sabría si el ritmo es la causa o el síntoma».
 
-**Paso 4, aportar.** Con permiso de quien administra, prepara una página que resume los hilos sobre citas, distinguiendo norma, costumbre y opinión, y enlaza las fuentes. La firma con fecha y pide correcciones.
+**Paso 4, comparación.** Coinciden en análisis: confirmada una debilidad. Divergen en recomendación, justo donde estaba la duda de Pilar.
 
-**Paso 5, lo que pasa.** En esta historia ficticia, dos personas corrigen errores de su resumen. Ella agradece y los cambia. Una de ellas le propone formar un grupo de pares de cuatro. Nadie le ha dado un encargo. Ahora hay tres personas que saben cómo trabaja.
+**Paso 5, conversación.** Pilar pregunta, sin defenderse: «¿qué información te faltaba?». Andrés responde que no sabe qué escena es lenta. Pilar ve que la razón existía en su cabeza y no en la página.
 
-No conviertas este relato en promesa: participar bien aumenta las posibilidades de vínculo, no asegura ningún resultado.
+**Paso 6, decisión.** Clasifica: problema objetivo de apoyo, no preferencia. Añade dos pasajes concretos. El registro queda: «comentario de A. aceptado; causa: di por sabido el manuscrito; cambio de proceso: cada recomendación llevará al menos dos pasajes».
 
-### Caso 2: el grupo de pares
+**Antes:** «Se recomienda pedir revisión por problemas de ritmo». **Después:** «Se recomienda pedir revisión: el conflicto no aparece hasta la escena del embargo, hacia la mitad, y las dos escenas previas del mercado no cambian la situación de la protagonista. La voz sostiene la lectura, por lo que no se aconseja rechazar».
 
-El grupo acuerda por escrito: una reunión quincenal de una hora; cada vez, una persona trae dos páginas con permiso; las otras leen antes; lo compartido no sale del grupo; a los tres meses deciden si continúan. En la cuarta reunión alguien llega sin haber leído dos veces seguidas. En lugar de callar o expulsar, recuerdan la norma, preguntan qué pasa y ajustan el horario. El acuerdo escrito permitió hablarlo sin que pareciera un ataque.
+### Caso 2: el comentario que hizo daño
 
-### Caso 3: la tabla de Dalia
+Andrés había escrito la primera vez: «No entendiste nada del libro». Pilar no corrigió nada. La versión reescrita: «En el resumen dices que la madre vende la casa; en el original la casa la venden sus hijos (capítulo nueve). Este cambio altera tu lectura del conflicto, ¿lo revisamos?». El segundo comentario es duro con el fallo, que es grave, y no juzga a la persona. Pilar lo comprueba y corrige.
 
-Sigue siendo ficticio. Dalia no conoce todavía los datos reales de las organizaciones de su zona, así que rellena las filas con lo que ha podido comprobar y marca el resto. Tres filas de su tabla, con nombres inventados:
+### Caso 3: el desacuerdo que se queda
 
-| Espacio | Qué comprobé | Acción y fecha |
-| --- | --- | --- |
-| Asociación de correctores del Litoral (ficticia) | Tiene reglamento público; cuota sin verificar | Leer el reglamento y preguntar por actividades abiertas, antes del día 10 |
-| Club de lectura de la biblioteca (ficticio) | Se reúne cada dos semanas, entrada libre | Asistir a dos sesiones y ofrecer revisar el boletín, en el mes |
-| Foro de estilo en línea (ficticio) | Última respuesta de ayer; prohíbe publicidad | Responder una duda con fuente, esta semana |
+Andrés opina que el tono de Pilar es demasiado directo para el autor. Pilar sostiene que un informe para el comité no necesita suavizar. Ninguno tiene un hecho que resuelva. Miran el encargo: el informe lo leerá solo el comité. Pilar mantiene su tono y anota el desacuerdo, con la condición que lo cambiaría: si el informe se enviara al autor, reescribiría la recomendación.
 
-Observa que ninguna acción es «hacer contactos». Cada una se puede marcar como hecha o no hecha. A los tres meses, Dalia revisa: asistió al club, respondió cuatro veces en el foro y nunca leyó el reglamento de la asociación. No se reprocha nada; decide que en este periodo la asociación no es prioridad, lo anota y libera esa hora para el grupo de pares.
+### Caso 4: seguimiento una semana después
+
+Pilar entrega la versión nueva a una tercera persona, ficticia como las demás, que no sabe qué se cambió, con una sola pregunta: «¿por qué recomienda revisión y no rechazo?». La lectora responde: «porque el conflicto llega tarde y las escenas del mercado no mueven nada, pero la voz vale la pena». La respuesta reproduce las dos razones y su relación. El problema que detectó Andrés quedó resuelto para este lector.
+
+Luego Pilar prueba otra pregunta: «¿qué pediría que se cambie primero?». La lectora duda entre acortar el mercado y adelantar el conflicto. El informe no lo decía. No es un fallo de la primera corrección, sino una carencia distinta que el seguimiento reveló. Pilar la anota para el próximo informe: la recomendación terminará con la primera acción que propone. El registro de errores de la clase siguiente tratará este tipo de aprendizaje como un cambio de proceso.
 
 ## Práctica
 
-### Taller: diez comunidades y una acción para cada una
+### Taller: autoevaluación y un intercambio
 
-**Materiales.** Tu `decision-de-ruta.md`, un navegador, una hoja de cálculo y un calendario.
+**Materiales.** Un informe de lectura o de edición propio, el de otra persona (o una segunda versión tuya de hace tiempo), la rúbrica de la clase anterior y un registro de comentarios.
 
-**Tiempo.** Dos horas de investigación y una de planificación.
+**Tiempo.** Dos a tres horas repartidas en una semana.
 
-1. **Tipos (15 min).** Decide cuántas asociaciones, encuentros, comunidades en línea, espacios locales y grupos de pares quieres.
-2. **Búsqueda (60 min).** Localiza al menos quince candidatas. Usa la web oficial de cada organización para lo que afirmes.
-3. **Evaluación (30 min).** Aplica las seis preguntas y fecha la comprobación.
-4. **Selección (10 min).** Quédate con diez y justifica las descartadas.
-5. **Acción (20 min).** Para cada una, una acción concreta, pequeña y con fecha: leer las normas, asistir a una sesión abierta, responder una duda, ofrecer un resumen.
-6. **Presupuesto de tiempo (10 min).** Horas por semana y coste en dinero de tres meses.
-7. **Revisión (5 min).** Fecha para decidir qué se mantiene.
+1. **Acuerdo (15 min).** Escriban las reglas en media página.
+2. **Autoevaluación (30 min).** Puntaje, evidencia y una duda por trabajo.
+3. **Intercambio (45 min).** Puntúa el trabajo ajeno sin ver su autoevaluación; redacta tres comentarios principales con lugar, observación, efecto y puerta abierta.
+4. **Comparación (20 min).** Coloquen las diferencias y clasifíquenlas.
+5. **Conversación (30 min).** Primero preguntas de aclaración, después desacuerdos.
+6. **Decisiones (20 min).** Para cada comentario recibido: clase, decisión y razón.
+7. **Nueva versión (30 min).** Aplica los cambios aceptados.
 
-**Entregables.** `comunidades.md` con la tabla (nombre, tipo, quién la sostiene, requisitos, coste verificado o no, fecha de consulta, acción, fecha) y `plan-participacion.md`.
+**Entregables.** `autoevaluacion.md` y `coevaluacion.md`. El segundo registra comentarios dados, recibidos, clasificación, decisión y estado.
+
+Un formato de registro que funciona:
+
+| Comentario | Clase | Decisión | Razón | Hecho |
+| --- | --- | --- | --- | --- |
+| «esto» ambiguo | error objetivo | aceptar | confunde la recomendación | sí |
+| tono directo | preferencia | mantener | lo lee solo el comité | sí |
+
+Sin un par disponible, repite el taller como dos versiones tuyas separadas por una semana y di que así lo hiciste.
 
 ## Ejercicios
 
-### 1. Reescribe la pregunta
+### 1. De juicio a observación
 
-Mejora esta: «Alguien sabe de imprentas?».
+Reescribe: «aburrido», «no sabes puntuar», «muy lindo», «cámbialo».
 
-**Criterio de aceptación:** incluye producto, cantidad, ubicación o alcance, lo que ya averiguaste y qué necesitas saber. **Pista:** imagina que quien responde solo tiene dos minutos.
+**Criterio de aceptación:** cada versión tiene lugar, observación y efecto, o pregunta. **Pista:** imagina que no puedes hablar con la persona: ¿podrá actuar solo con tu frase?
 
-### 2. Norma, costumbre o preferencia
+### 2. Clasifica ocho comentarios
 
-Clasifica tres afirmaciones sobre escritura que hayas oído en un grupo.
+Inventa o toma ocho comentarios y asígnalos a error, preferencia, patrón, audiencia, riesgo o decisión autoral.
 
-**Criterio:** para las normas citas la fuente exacta o las rebajas a «sin verificar». **Solución comentada:** si no puedes localizar la norma, no la presentes como tal; muchas «reglas» son hábitos aprendidos.
+**Criterio:** cada uno con razón. **Solución comentada:** «no me gusta que empiece con diálogo» es preferencia mientras venga de una sola persona y el texto cumpla su objetivo; si tres lectores dicen que no saben quién habla, es un patrón de comprensión.
 
-### 3. Seguimiento tras un encuentro
+### 3. La autoevaluación con duda
 
-Redacta dos mensajes de seguimiento para conversaciones inventadas.
+Puntúa un trabajo y redacta una duda por cada criterio donde tu confianza sea baja.
 
-**Criterio:** cada uno menciona algo específico, cumple una promesa o la fecha, y no pide nada desproporcionado. **Pista:** cuatro líneas bastan.
+**Criterio:** cada duda se puede responder preguntando a un lector. **Pista:** «¿está bien?» no sirve; «¿sabes quién decide en la última escena?» sí.
 
-### 4. Acuerdo de mentoría
+### 4. Acuerdo de confidencialidad
 
-Escribe media página con objetivo, duración, frecuencia, material y límites.
+Redacta en diez líneas las reglas de un intercambio de textos inéditos.
 
-**Criterio:** dice cómo termina y cómo puede interrumpirse sin conflicto. **Pista:** incluye qué no se pedirá a la persona mentora.
+**Criterio:** dice quién lee, qué pasa con los archivos, si se usan herramientas externas y si se puede citar. **Pista:** piensa en el caso en que una de las partes abandone el intercambio.
 
-### 5. Situación difícil
+### 5. Responder a un comentario falso
 
-En un foro, alguien publica una captura de la queja privada de un cliente para pedir consejo. Escribe qué harías.
+Escribe la respuesta a «no pusiste la fecha» cuando la fecha está en el pie.
 
-**Criterio:** proteges a la persona expuesta, respetas las normas y ayudas a quien preguntó. **Solución comentada:** un mensaje privado pidiendo que retire o anonimice, aviso a moderación si no lo hace y consejo sobre el problema sin reproducir los datos.
+**Criterio:** no descalifica, verifica y saca un aprendizaje sobre presentación. **Pista:** pregunta dónde la esperaba.
+
+### 6. La prueba de seguimiento
+
+Aplica un cambio surgido de la coevaluación y pide a una tercera persona que responda a la pregunta que antes fallaba.
+
+**Criterio:** registras la pregunta, la respuesta y si el problema quedó resuelto. **Pista:** no expliques el cambio antes de la lectura.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Solo se escribe para pedir | La comunidad se ve como un servicio | Observa y aporta antes, y cierra tus hilos |
-| Perfil que anuncia en cada intervención | Se confunde presencia con publicidad | Separa consejos de anuncios y sé franco |
-| Veinte grupos y ninguna relación | Miedo a perderse algo | Elige pocos y fija un tope de tiempo |
-| Feria sin resultados | No hubo objetivo ni seguimiento | Define uno y escribe en los días siguientes |
-| Afirmaciones rotundas sin base | Deseo de parecer experto | Distingue norma, costumbre y opinión |
-| Mentoría que se vuelve trabajo gratis | No se acordaron límites | Escribe objetivo, duración y qué queda fuera |
+| Todos se ponen notas altas | Reciprocidad y amistad | Exigir evidencia citada en cada nivel |
+| Comentarios como «mejorar estilo» | Sin lugar ni observación | Usar las cuatro capas |
+| Larga defensa del autor | Se responde antes de entender | Solo preguntas en la primera ronda |
+| Se hace todo lo que dice el par | Sin clasificar | Clasificar y justificar cada decisión |
+| Desacuerdo que acaba en silencio | No se registra | Anotar y decir qué dato lo resolvería |
+| El comentario ataca a la persona | Lenguaje sobre rasgos, no sobre texto | Reescribir sobre lo que está en la página |
+| Se comparte material inédito | Falta acuerdo | Reglas de confidencialidad antes de enviar |
 
-El error más común es el primero, y suele nacer de la prisa: se llega a una comunidad cuando hay un problema. La solución es entrar antes de necesitarla. El más dañino es compartir lo que no te pertenece para pedir ayuda; una buena pregunta casi nunca necesita el texto real.
+El error más destructivo es el comentario sobre la persona: una vez leído, la conversación sobre el texto casi no vuelve. El más silencioso es la coevaluación complaciente, que deja a ambos sin información y con la sensación de haber trabajado.
 
 ## Autoevaluación
 
-**1. ¿Por qué un grupo muy grande puede valer menos que uno pequeño?**
+**1. ¿Por qué autoevaluarse antes de ver el juicio del par?**
 
 <details><summary>Respuesta</summary>
 
-Porque el tamaño no garantiza respuestas, cuidado ni confianza. Lo que vale es la actividad útil, las normas y la posibilidad de que se reconozca el trabajo de cada cual.
+Para que ambos juicios sean independientes. Ver antes el ajeno arrastra el propio y la comparación deja de decir dónde se desvía tu juicio.
 
 </details>
 
-**2. ¿Qué elementos tiene una buena pregunta?**
+**2. ¿Qué cuatro elementos tiene un comentario útil?**
 
 <details><summary>Respuesta</summary>
 
-Contexto, problema concreto, lo que ya se consultó y una propuesta, con el material ajeno protegido. Así se responde rápido y el hilo sirve a otros.
+Lugar, observación, efecto en quien lee y una pregunta o propuesta que deja decidir a quien escribe.
 
 </details>
 
-**3. Te preguntan algo que crees saber, sin fuente a mano. ¿Cómo respondes?**
+**3. ¿Cómo se separa la crítica del trabajo de la crítica de la persona?**
 
 <details><summary>Respuesta</summary>
 
-Diciendo que es tu experiencia o tu recuerdo, indicando dónde lo comprobarías y sin presentarlo como norma.
+Haciendo que las frases hablen de hechos del texto y efectos observados, sin atribuir intenciones, capacidades o actitudes.
 
 </details>
 
-**4. ¿Qué harías antes, durante y después de una feria?**
+**4. ¿Qué harías si tu puntaje es alto y el del par bajo en un criterio?**
 
 <details><summary>Respuesta</summary>
 
-Antes, fijar un objetivo y calcular el coste; durante, escuchar, respetar el trabajo de los puestos y anotar; después, escribir a quienes quedó algo pendiente y cumplir lo prometido.
+Pedir la frase exacta que lo apoya, revisar si ambos entendimos igual el descriptor y considerar un punto ciego antes de defenderme.
 
 </details>
 
-**5. ¿Qué distingue una mentoría de una corrección gratuita ilimitada?**
+**5. ¿Por qué no promediar un desacuerdo?**
 
 <details><summary>Respuesta</summary>
 
-Tiene objetivo, duración, frecuencia y límites acordados; busca que decidas mejor, no que la otra persona haga tu trabajo.
+Porque borra la información sobre qué se vio distinto. Se anota el desacuerdo y qué dato o condición lo resolvería.
 
 </details>
 
-**6. ¿Por qué pedir permiso antes de presentar a dos personas?**
+**6. ¿Qué riesgo tiene mezclar coevaluación con decisiones laborales?**
 
 <details><summary>Respuesta</summary>
 
-Porque compartes datos de contacto y generas una expectativa. Con permiso de ambas se respeta la privacidad y la disponibilidad.
+Que las personas puntúen para protegerse o dañar, y deje de servir para aprender; además se manejan datos sensibles sobre ellas.
 
 </details>
 
-**7. ¿Cuándo conviene salir de una comunidad?**
+**7. ¿Cuál es el papel de una herramienta de IA cuando no hay par?**
 
 <details><summary>Respuesta</summary>
 
-Cuando no aporta ni puedes aportar en la proporción del tiempo que consume, o cuando tolera acoso o engaño. Salir es legítimo.
+Generar preguntas que se contrastan con el texto, sin contar como segunda persona, declarando su uso y sin subir material ajeno.
+
+</details>
+
+**8. ¿Qué haces con un comentario que es factualmente falso?**
+
+<details><summary>Respuesta</summary>
+
+Comprobarlo y preguntarte por qué el lector no vio el dato; puede revelar un problema de presentación.
 
 </details>
 
@@ -396,74 +408,86 @@ Cuando no aporta ni puedes aportar en la proporción del tiempo que consume, o c
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Red profesional | professional network | Vínculos de trabajo mantenidos a lo largo del tiempo. |
-| Asociación profesional | professional association | Organización de personas de un oficio con fines comunes. |
-| Grupo de pares | peer group | Grupo pequeño de nivel parecido que revisa y apoya. |
-| Mentoría | mentoring | Acompañamiento acordado por alguien con más experiencia. |
-| Seguimiento | follow-up | Contacto posterior para cumplir o continuar algo concreto. |
-| Vínculo débil | weak tie | Relación poco frecuente que conecta grupos distintos. |
-| Moderación | moderation | Cuidado de las normas y la convivencia de un espacio. |
-| Reciprocidad | reciprocity | Intercambio de ayuda a lo largo del tiempo. |
+| Autoevaluación | self-assessment | Juicio del propio trabajo contra criterios explícitos y con evidencia. |
+| Coevaluación | peer assessment | Juicio entre pares usando criterios compartidos. |
+| Retroalimentación | feedback | Información sobre un trabajo que sirve para decidir un cambio. |
+| Observación | observation | Hecho del texto que puede señalarse y comprobarse. |
+| Efecto | effect | Lo que experimenta quien lee ante un rasgo del texto. |
+| Reciprocidad complaciente | reciprocal leniency | Tendencia a puntuar alto esperando el mismo trato. |
+| Punto ciego | blind spot | Problema propio que no se percibe sin ayuda. |
+| Desacuerdo registrado | recorded disagreement | Diferencia anotada con lo que haría falta para resolverla. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una lista de diez comunidades o asociaciones con una acción para cada una y un plan de participación.
+El artefacto es la autoevaluación con rúbrica y una coevaluación con sus comentarios registrados.
 
-**Lista de verificación**
+Lista de verificación:
 
-- Diez espacios relevantes para tu ruta, de al menos tres tipos.
-- Cada uno con quién lo sostiene, acceso, coste y fecha de comprobación, o marca de no verificado.
-- Una acción concreta, pequeña y fechada por espacio.
-- Al menos la mitad de las acciones consisten en aportar o escuchar, no en pedir.
-- Presupuesto de tiempo y dinero a tres meses.
-- Reglas propias sobre confidencialidad y datos.
+- Las reglas del intercambio están escritas.
+- Autoevaluación con evidencia por criterio y al menos una duda.
+- El puntaje del par se hizo por separado.
+- Tres comentarios principales con lugar, observación y efecto.
+- Cada comentario recibido tiene clase, decisión y razón.
+- Los desacuerdos quedan registrados.
+- Se respetó la confidencialidad y se declaró el uso de IA.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista de nombres sin comprobación ni acciones |
-| Suficiente | Diez espacios comprobados con acción concreta |
-| Sólido | Además, presupuesto, criterios de salida y primera acción ya realizada y registrada |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Autoevaluación | Impresiones | Evidencia por criterio | Dudas que orientan la lectura ajena |
+| Comentarios | Vagos o personales | Lugar y efecto | Priorizados y con propuesta abierta |
+| Uso del feedback | Todo o nada | Clasificado | Cambio de proceso derivado |
+| Ética | Sin reglas | Reglas acordadas | Reglas cumplidas y revisadas |
 
 ## Límites
 
-Las redes no son neutrales: la ciudad, el idioma, el dinero para asistir a eventos, los cuidados a cargo y los prejuicios influyen en quién accede. Participar con constancia ayuda, pero no elimina esas desigualdades. La clase no recomienda ninguna asociación concreta, porque su existencia, requisitos y cuotas deben comprobarse en tu contexto.
+La coevaluación entre personas en formación no certifica calidad. Para decisiones con consecuencias (publicar, contratar, certificar ante terceros) hacen falta evaluadores con la experiencia pertinente y, a veces, criterios institucionales.
 
-Las normas de competencia, protección de datos y convivencia dependen del país y de cada organización; no es asesoría legal.
+Las formas de comentar varían: lo que en un grupo es franqueza en otro suena agresivo, y el silencio puede significar respeto o desacuerdo. Pregunta cómo se habla en ese equipo y acuérdalo.
 
-La inteligencia artificial puede ayudarte a ordenar notas o redactar un borrador de mensaje, pero un seguimiento genérico se nota. No introduzcas en herramientas externas conversaciones privadas ni datos de contacto de terceros, y no publiques en una comunidad respuestas generadas sin verificarlas: degradan el archivo que otros consultarán.
+Los intercambios pueden tocar temas personales, sobre todo en memoria o autoficción. Quien comenta no está obligado a opinar sobre la vida del otro. Si un texto revela una situación de riesgo para alguien, eso no se resuelve con una rúbrica: se acompaña y se busca ayuda adecuada.
 
-### Preguntas frecuentes
+Sobre derechos y privacidad: los textos inéditos pertenecen a sus autores; no los copies ni reenvíes sin permiso. El tratamiento de datos depende de la ley aplicable; no es asesoría legal. Sobre accesibilidad: acuerden un formato de comentarios que ambos puedan leer, no solo anotaciones en color.
 
-**Soy tímido, ¿puedo hacer red?** Sí. La escritura asincrónica, los grupos pequeños y las tareas concretas, como resumir o moderar un hilo, permiten participar sin conversar en salas llenas.
+### ¿Debo darme puntajes si no me siento capaz de juzgar?
 
-**¿Debo pagar cuotas al principio?** Solo si puedes permitírtelo y sabes qué usarás. Muchas tienen actividades abiertas que permiten conocerlas antes.
+Puntúa lo que puedas señalar y declara el resto como duda. «No sé si el análisis de la voz es correcto; puedo comprobar que no cita pasajes» es un juicio parcial y honesto. Con el tiempo, los criterios que hoy no alcanzas a juzgar se vuelven accesibles, en parte gracias a ver cómo los juzgan otros. No asignes un nivel solo para completar la tabla.
 
-**¿Puedo participar solo leyendo?** Sí, y al principio es recomendable. Leer también enseña. Pero si pasados unos meses nunca has respondido ni agradecido nada, los demás no tendrán forma de conocerte; empieza por algo pequeño, como confirmar que una solución te funcionó o añadir un enlace oficial que faltaba.
+### ¿Qué pasa si recibo un comentario que me afecta mucho?
 
-**¿Cómo separo la amistad del trabajo?** No siempre se separan, y está bien. Lo que conviene mantener claro son los acuerdos: aunque encargues o aceptes algo de una persona amiga, escribe alcance y plazo. Protege la relación si el trabajo sale peor de lo previsto, porque el desacuerdo tendrá un documento al que volver y no dependerá del recuerdo de cada uno.
+Es normal. Deja el registro, no respondas en caliente y vuelve cuando puedas leer la observación sin la frase que la envolvía. Pregunta si hay un hecho dentro del comentario que se pueda comprobar. Si el trato fue ofensivo, puedes decirlo y pedir que se reformule; recibir con apertura no exige aceptar faltas de respeto, y las reglas acordadas al principio te dan respaldo para hacerlo.
 
-**¿Qué hago si nadie responde?** Revisa la claridad de la pregunta y el momento, y si el espacio está activo. No tomes el silencio como sentencia.
+### ¿Cuántos pares necesito?
+
+Uno permite empezar; dos ayudan a distinguir preferencia de patrón. No multipliques lectores sin tiempo para procesar lo que dicen: cada comentario que no vas a revisar es un esfuerzo ajeno desperdiciado y una deuda que el otro percibirá la próxima vez que le pidas ayuda.
+
+### ¿Y si mi par no entrega o entrega de forma superficial?
+
+Acuerden desde el principio qué pasa: nuevo plazo, reemplazo o cierre del intercambio con aviso. Si lo recibido es superficial, pide una cosa concreta («¿dónde te perdiste en la sección dos?») antes de concluir que no quiere ayudar. Si persiste, busca otra lectura sin castigar: el registro dirá que no hubo coevaluación útil y por qué.
+
+### ¿Puedo coevaluar un trabajo de nivel mucho más alto que el mío?
+
+Sí, si lo haces desde tu posición de lector: di qué entiendes, dónde te pierdes y qué efecto percibes, sin fingir experiencia que no tienes.
 
 ## Fuentes
 
-- Mark S. Granovetter, «The Strength of Weak Ties», American Journal of Sociology, 1973. Qué respalda: la idea de que los vínculos débiles pueden transmitir información entre grupos. (sugerida, no consultada en esta versión)
-- Etienne Wenger, Communities of Practice: Learning, Meaning, and Identity. Qué respalda: el aprendizaje mediante participación progresiva en una comunidad de práctica. (sugerida, no consultada en esta versión)
-- Chartered Institute of Editing and Proofreading (CIEP), códigos y recursos de práctica. Qué respalda: la conducta profesional y la confidencialidad en el trabajo editorial. (sugerida, no consultada en esta versión)
-- Asociaciones nacionales de editores, traductores, correctores y bibliotecarios de tu país. Qué respalda: requisitos de acceso, actividades y normas; deben comprobarse una a una. (sugerida, no consultada en esta versión)
+- David Boud, *Enhancing Learning through Self Assessment*, Kogan Page, 1995. Qué respalda: la autoevaluación como capacidad que se aprende, ligada a criterios (sugerida, no consultada en esta versión).
+- Keith J. Topping, «Peer assessment between students in colleges and universities», *Review of Educational Research*, 1998. Qué respalda: la evaluación entre pares, sus usos y variables (sugerida, no consultada en esta versión).
+- John Hattie y Helen Timperley, «The power of feedback», *Review of Educational Research*, 2007. Qué respalda: que la utilidad de la retroalimentación depende de su foco y del modo en que se usa (sugerida, no consultada en esta versión).
+- David J. Nicol y Debra Macfarlane-Dick, «Formative assessment and self-regulated learning», *Studies in Higher Education*, 2006. Qué respalda: principios para que la retroalimentación ayude a autorregular el aprendizaje (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Currículum, portafolio y presencia profesional y en el bloque de marketing del libro y comunidad, y completa los canales vistos en Búsqueda de trabajo y freelance en edición.
+Esta clase retoma Feedback: pedirlo, recibirlo y usarlo y lo combina con Rúbricas de evidencia. Aporta segundas lecturas a los portafolios de editor y escritor, y prepara la conversación de Simulador: manuscrito problemático, donde tendrás que escribir a un autor con firmeza y respeto.
 
-La siguiente, Formación continua y certificaciones, usa parte de estos espacios como fuentes de aprendizaje y te enseña a decidir en qué cursos y credenciales merece la pena invertir.
+El siguiente paso es Registro de errores y mejora continua. Muchas de las cosas que tu par descubra son síntomas de una causa en tu proceso. Allí aprenderás a convertirlas en cambios que se puedan comprobar.
 
 ---
 
 <div align="center">
 
-**[← Clase 50.04](../../50/04/README.md) · [📘 Bloque 50](../../../partes/50-carrera-innovacion-y-proyecto-final.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.06 →](../../50/06/README.md)**
+**[← Clase 50.04](../../50/04/README.md) · [📘 Bloque 50](../../../partes/50-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 50.06 →](../../50/06/README.md)**
 
-[⏮ Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · ⛔ último bloque
+[⏮ Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 51 ⏭](../../../partes/51-carrera-innovacion-y-proyecto-final.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

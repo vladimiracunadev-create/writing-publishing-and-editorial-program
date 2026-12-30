@@ -1,339 +1,366 @@
 <div align="center">
 
-# 📗 Clase 25.17 — Preprensa: sangrado, trazado y troquel
+# 📗 Clase 25.17 — Photoshop, GIMP y tratamiento de imagen
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 17 de 24**
+**Bloque 25 · Software y producción editorial · clase 17 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.16](../../25/16/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.18 →](../../25/18/README.md)**
+**[← Clase 25.16](../../25/16/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.18 →](../../25/18/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Ya sabes preparar un color, elegir una resolución y exportar un PDF que cumpla una norma de intercambio. Sabes qué papel pides, qué formato tiene tu libro, cómo se encuaderna, qué acabados lleva la cubierta y por qué método se imprimirá. Ahora todas esas decisiones tienen que caber en unos archivos que una máquina ejecutará sin interpretar tus intenciones.
+Ya has colocado imágenes en maquetas y has visto que un aviso de «resolución baja» puede detener una exportación. Esta clase explica de dónde sale ese aviso y qué hacer con él. Recordarás de clases anteriores que se trabaja sobre copias, que cada imagen necesita una ficha y un permiso, y que el archivo se comprueba fuera del programa que lo generó.
 
-Seguimos con Amparo Villagrán, editora inventada que dirige un sello muy pequeño. Tiene cerrada la maqueta de su novela ficticia, *La hora de los tordos*, a 14 por 21 centímetros, en rústica fresada con solapas. La cubierta lleva un fondo azul oscuro hasta los bordes, un título en amarillo claro, una faja troquelada como material promocional y un lomo con el nombre de la autora. La imprenta, también inventada, le ha escrito una sola línea: «Mándenos los finales listos». Amparo descubre que no sabe qué significa «listos».
+El caso conductor es ficticio. Carmen Ledesma prepara un libro sobre los oficios de un pueblo. Tiene una fotografía de su abuelo en el taller de cerería: una copia en papel de trece por dieciocho centímetros, con una esquina doblada, una mancha amarillenta y poco contraste. Quiere que ocupe media página en el libro impreso y que aparezca también en la edición digital.
 
-Vas a producir dos cosas: **un archivo de cubierta con sangrado y marcas correctas**, y **una lista de revisión de preprensa** que puedas reutilizar con otros libros.
+Vas a producir esa imagen, o una equivalente tuya, en **dos versiones**, una para imprenta y otra para EPUB, con una ficha de parámetros que permita repetir el proceso. Como herramientas se usan Photoshop, comercial, y GIMP, de código abierto; los conceptos valen para otras. Las funciones y condiciones de ambos cambian; verifícalas en la documentación oficial y anota la fecha, porque para esta versión no se consultó.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Calcular las medidas de un documento de interior y de cubierta a partir del formato, el sangrado y el lomo.
-2. Situar fondos, textos y elementos críticos respecto del corte, los pliegues y el lomo.
-3. Explicar qué son el reventado, la sobreimpresión y la imposición, y decidir quién se ocupa de cada uno.
-4. Preparar un trazado de troquel separado del diseño impreso.
-5. Exportar un PDF con marcas que no invadan el sangrado y revisarlo con una lista propia.
-6. Escribir una nota de entrega que no deje decisiones sin declarar.
+1. Calcular los píxeles necesarios para un tamaño impreso y detectar cuándo no alcanzan.
+2. Distinguir recorte, redimensionado y remuestreo, y sus efectos sobre la calidad.
+3. Corregir tono, contraste y defectos sin destruir el original.
+4. Explicar la diferencia entre RGB, CMYK y escala de grises y preguntar a la imprenta lo necesario.
+5. Elegir formato y compresión según el destino.
+6. Entregar dos versiones con una ficha de parámetros completa.
+7. Reconocer cuándo una edición altera el valor documental de una imagen.
 
 ## Por qué importa
 
-La preprensa es el último momento en que un error cuesta minutos. Después cuesta planchas, pliegos o una tirada. Además, los fallos de esta fase tienen una característica incómoda: en la pantalla no se ven. La pantalla muestra una página perfecta con borde exacto; la guillotina trabaja con hojas apiladas que se mueven, las tintas se depositan una tras otra con pequeños desajustes y el lomo mide lo que mida el papel.
+Una imagen mal preparada arruina una página que por lo demás está bien. Se ve borrosa, grisácea, con bloques de compresión o con colores que no se parecen a los de la pantalla. Y suele descubrirse tarde, cuando el libro está impreso.
 
-El problema auténtico es el de la línea blanca. Una fotografía que «llega hasta el borde» en la maqueta aparece en algunos ejemplares con un filete claro en un lado. Nadie cortó mal en sentido estricto: el corte cayó una fracción de milímetro fuera de donde terminaba la imagen. Si la imagen hubiera continuado, no habría pasado nada.
+El error también ocurre al revés. Quien incluye en un libro digital la fotografía a resolución de imprenta produce un archivo enorme que tarda en abrir, ocupa memoria en lectores modestos y puede superar límites o encarecer la distribución según las condiciones de cada tienda, que hay que verificar. Cada destino pide su versión.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Sangrado | El fondo continúa más allá del corte | Absorbe el movimiento de la guillotina |
-| Zona segura | Lo importante se aleja del borde | Evita textos cortados o descentrados |
-| Lomo | Grosor calculado con papel y páginas | Centra el título y ubica los pliegues |
-| Reventado | Solape mínimo entre tintas vecinas | Oculta fallos de registro |
-| Imposición | Orden de páginas en el pliego | Determina múltiplos y compensaciones |
-| Troquel | Trazo que guía un corte con forma | Se comunica sin imprimirse |
-| Marcas | Señales fuera de la página | Orientan corte y registro |
+| Píxeles y tamaño | La densidad depende del tamaño final | Determina si la imagen se verá nítida |
+| Remuestreo | Crea o elimina píxeles calculando | No recupera detalle que no existe |
+| Edición no destructiva | Los cambios se guardan aparte | Permite volver atrás y justificar |
+| Modo de color | Cómo se codifica cada color | Evita sorpresas entre pantalla y papel |
+| Formato y compresión | Cómo se guarda y cuánto se pierde | Afecta calidad, peso y compatibilidad |
 
 ## La idea, paso a paso
 
-### Qué es la preprensa y quién hace qué
+### Qué es una imagen rasterizada
 
-Llamamos **preprensa** al conjunto de operaciones que convierten un diseño aprobado en algo que se puede imprimir: comprobar archivos, ajustar colores, disponer las páginas en el pliego, preparar planchas o el flujo de la máquina digital y generar pruebas. Parte la hace quien diseña, parte el taller.
+Una imagen **rasterizada**, o de mapa de bits, es una rejilla de puntos llamados **píxeles**. Cada uno tiene un color. Una foto de 1.800 por 1.200 píxeles tiene 1.800 columnas y 1.200 filas. No hay nada más: el detalle que puede mostrar está limitado por esa rejilla.
 
-El reparto no es universal, y ahí nacen los conflictos. Una imprenta puede revisar los archivos y avisar de una imagen de baja resolución, o puede imprimir exactamente lo que recibe. Puede aplicar el reventado en su sistema o esperar que venga hecho. Puede corregir un sangrado ausente ampliando la página, lo que reduce márgenes sin avisar, o puede devolver el archivo. Por eso la primera tarea de preprensa no es técnica: es preguntar.
+Los píxeles no tienen tamaño físico hasta que decides dónde se mostrarán. Los mismos 1.800 píxeles pueden ocupar quince centímetros de papel o una pared entera. En el segundo caso cada píxel se ve como un cuadro.
 
-Antes de preparar nada, pide por escrito estos datos: formato final, sangrado, distancia mínima de resguardo, norma de PDF admitida, perfil de color o condición de impresión, cobertura total de tinta máxima, grosor de lomo o calibre del papel para calcularlo, plantilla de cubierta si la tienen, forma de entregar el troquel y quién hace el reventado. Si alguna respuesta es «como siempre», pregunta qué es siempre.
+La relación entre píxeles y tamaño se expresa en **píxeles por pulgada**, abreviados ppi. Una pulgada son 2,54 centímetros. En impresión se habla también de **puntos por pulgada** o dpi, que en sentido estricto se refiere a la máquina de imprimir o al escáner; en la práctica se usan a veces como sinónimos y conviene saber de qué se habla.
 
-### El corte no es una línea
+### La cuenta que evita casi todos los problemas
 
-En la maqueta, la página termina en un borde matemático. En el taller, los libros se cortan en bloque o de uno en uno con una cuchilla que baja sobre papel que ha sido plegado, encolado y apilado. Cada operación tiene una tolerancia. El corte real cae cerca del previsto, a veces un poco dentro, a veces un poco fuera, y no siempre paralelo.
+Para saber cuántos píxeles necesitas:
 
-Cuánto se desvía depende del equipo, del papel y del cuidado. No inventes una cifra: pregunta la tolerancia de tu taller. Lo que sí puedes dar por seguro es que no vale cero, y todo lo que sigue se deduce de ahí.
+> &emsp;píxeles = tamaño impreso en pulgadas × densidad en ppi
 
-### El sangrado
+Carmen quiere la foto a 12 centímetros de ancho. Doce entre 2,54 da 4,72 pulgadas. A 300 ppi, una cifra muy usada como referencia para fotografía impresa, salen unos 1.417 píxeles de ancho. El valor que exige tu imprenta puede ser otro: pregúntalo.
 
-El **sangrado** es la prolongación de fondos, imágenes y filetes más allá de la línea de corte. Esa franja está pensada para desaparecer. Es muy habitual pedir 3 milímetros por lado; en talleres y servicios que trabajan en pulgadas se ve a menudo 0,125 pulgadas, unos 3,2 milímetros. Algunos piden 5 o más, sobre todo en tapa dura. Usa la cifra que te den.
+La cuenta inversa sirve para saber hasta dónde llega lo que ya tienes. Si el archivo mide 900 píxeles de ancho, a 300 ppi da tres pulgadas, unos 7,6 centímetros. A doce centímetros quedaría en unos 190 ppi, probablemente blando.
 
-Para el interior, la cuenta es sencilla. Una página de 140 por 210 con 3 milímetros de sangrado en los cuatro lados mide 146 por 216 en el archivo. Hay una excepción frecuente: en libros encolados, muchos talleres no quieren sangrado en el lado del lomo, porque ese borde se fresa y se pega; otros lo piden igual. Es uno de los puntos que hay que preguntar.
+La cifra de 300 es una convención para imágenes de tono continuo, como las fotografías. El **dibujo de línea**, negro puro sobre blanco, como un grabado, suele pedir densidades mucho mayores, porque los bordes duros delatan la rejilla. Consulta lo que pida la imprenta.
 
-Sangrar no es agrandar. Si escalas la imagen entera para que sobresalga, puede que pierdas parte del motivo cerca del borde. Lo correcto es que la imagen haya sido pensada con material de sobra. Si el original no lo tiene, hay que recortarlo de otro modo, extender un fondo uniforme con criterio o cambiar la composición. No rellenes con un reflejo del borde sin mirar: una oreja duplicada se nota.
+Atención a un malentendido muy extendido. Cambiar el número de ppi que figura en el archivo, **sin remuestrear**, no cambia la imagen: solo cambia la etiqueta que dice a qué tamaño se imprimiría. Una foto de 900 píxeles no mejora por decir «300».
 
-Un contraejemplo: un margen blanco deliberado no necesita sangrado de imagen, porque nada toca el borde. Pero entonces aparece otro problema, el del marco.
+### Obtener el mejor original
 
-### La zona segura y los marcos
+Antes de editar, consigue la mejor fuente posible. Si existe el negativo o un archivo de cámara, mejor que una copia. Si solo hay una copia en papel, escanéala con cuidado.
 
-La **zona segura**, o resguardo interior, es la parte de la página donde pones todo lo que no puede perderse: textos, folios, logotipos, códigos, caras. La distancia al corte suele ser de al menos 3 a 5 milímetros en el interior, y más en cubiertas con solapa o tapa dura. De nuevo, manda el taller.
+Para escanear, limpia el cristal, no apliques filtros automáticos agresivos y elige una resolución que dé los píxeles que necesitas con margen. La copia de Carmen mide 13 por 18 y la quiere a 12 de ancho: escanear a 600 le da unos 3.000 píxeles en el lado de 13 centímetros, de sobra para recortar y conservar un maestro amplio. Guarda el escaneo en un formato sin pérdida, como TIFF o PNG, y no lo vuelvas a tocar.
 
-![Cuatro niveles anidados, desde el área de sangrado exterior hasta la zona segura donde viven los textos](../../../assets/diagramas/clases/25-17-1.svg)
+Una foto descargada de una red social o enviada por mensajería suele llegar reducida y recomprimida. Pide el archivo original. Y si la foto no es tuya, pide también el permiso.
 
-Las capas se leen de fuera hacia dentro: lo que sobra, donde se cortará, lo que conviene no usar y lo que sí. La conclusión es que la página tiene dos fronteras, una para los fondos, que deben rebasar el corte, y otra para los contenidos, que deben quedarse lejos. El modelo deja de bastar cerca del lomo, donde además del corte importa la curvatura de la apertura, y allí el resguardo ha de ser mucho mayor.
+Si el original está impreso en una revista o un libro, al escanearlo pueden aparecer patrones de interferencia llamados **muaré**, por la trama de puntos de la impresión. Hay filtros que lo reducen a costa de detalle. Además, reproducir lo ya publicado plantea preguntas de derechos.
 
-Los marcos finos paralelos al borde son el caso más traicionero. Un filete a 3 milímetros del corte, desviado 1 milímetro, se convierte en un marco de 2 milímetros por un lado y 4 por el otro. El ojo detecta enseguida esa diferencia. Si quieres un marco, sepáralo mucho del borde, hazlo ancho o renuncia a él.
+### Recortar, redimensionar y remuestrear
 
-### Lo que ocurre en el lomo de la página interior
+Son tres operaciones distintas.
 
-En una doble página, los dos lados interiores desaparecen en parte hacia la encuadernación. Cuánto, depende de la unión, del grosor y del papel. Una imagen a doble página en rústica fresada puede perder varios milímetros visibles en el centro; en una cosida que abre plano, mucho menos. No pongas en ese centro nada que deba leerse.
+**Recortar** elimina parte de la imagen. Reduce los píxeles disponibles: si cortas la mitad del ancho, te queda la mitad de los píxeles. Recorta con la proporción del hueco de la maqueta en mente, y deja margen si la imagen va a sangre.
 
-En cuadernos grapados y en libros cosidos por cuadernillos aparece además el **desplazamiento**, en inglés *creep*: al meter unos pliegos dentro de otros, las hojas interiores sobresalen y, tras el corte, pierden más margen exterior que las de fuera. El taller puede compensarlo en la imposición. Tú ayudas dejando margen suficiente y evitando elementos pegados al borde que hagan visible la diferencia.
+**Redimensionar sin remuestrear** cambia el tamaño impreso declarado sin tocar los píxeles.
 
-### La cubierta se construye como una sola pieza
+**Remuestrear** cambia el número de píxeles, calculando valores nuevos. Reducir suele funcionar bien. Ampliar inventa píxeles a partir de sus vecinos: la imagen se ve más suave, no más detallada. Existen métodos avanzados de ampliación, algunos basados en aprendizaje automático, que producen resultados que parecen nítidos porque **generan detalles plausibles**. En una fotografía documental, un detalle plausible puede ser falso: una letra en un cartel, un rasgo de un rostro. Si usas uno, decláralo, y no lo uses donde el detalle sea la información.
 
-La cubierta de una rústica se imprime normalmente extendida: contracubierta, lomo y cubierta frontal en una hoja, leídas de izquierda a derecha cuando el libro occidental está abierto boca abajo. Si hay solapas, se añaden a ambos extremos. El ancho total es:
+### Editar sin destruir
 
-> sangrado + solapa posterior + contracubierta + lomo + cubierta + solapa anterior + sangrado
+La edición **destructiva** modifica los píxeles; al guardar encima, lo anterior desaparece. La **no destructiva** guarda las correcciones como instrucciones separadas que puedes ajustar o quitar.
 
-El alto es el formato más dos sangrados. Con 140 por 210, solapas de 70, lomo de 14 y sangrado de 3, el ancho es 3 + 70 + 140 + 14 + 140 + 70 + 3, es decir, 440 milímetros. El alto, 216.
+En Photoshop las **capas de ajuste** y los objetos inteligentes cumplen esa función. GIMP trabaja con capas y, según la versión, ofrece filtros que se pueden reeditar; comprueba lo que permite la tuya. Cuando no haya ajuste reversible, duplica la capa antes de modificarla y conserva la original oculta.
 
-El **lomo** sale del interior. Una forma habitual de estimarlo es multiplicar el número de hojas, que es la mitad de las páginas, por el espesor de una hoja. El espesor puede derivarse del gramaje y el volumen que aprendiste en la clase de papel: gramaje por volumen da micras aproximadas. A eso se suma, según el taller, el grueso de la cartulina y de la cola. Para 224 páginas de un papel de 90 gramos y volumen 1,5, cada hoja mide unas 135 micras; 112 hojas, unos 15,1 milímetros, más el añadido que indiquen. Es una estimación. El dato que vale es el que confirme la imprenta, idealmente con un maquetón en el papel real.
+Guarda un **maestro** con capas en el formato nativo del programa (PSD o XCF) o en un TIFF. De él derivan las versiones finales. Nunca uses como maestro un JPEG que abres y vuelves a guardar, porque cada guardado puede degradarlo un poco más.
 
-Con lomos estrechos, pregunta si admiten texto. Los pliegues pueden desplazarse, y un título que ocupa casi todo el ancho acaba doblándose hacia la cubierta. Deja aire a ambos lados del lomo y evita que un cambio de color coincida exactamente con el pliegue: cualquier desviación deja una tira del color contiguo donde no toca. Es mejor que el color del lomo se extienda unos milímetros a las caras, o que no haya cambio de color.
+![Secuencia de seis pasos: conservar el original, evaluar, corregir sin destruir, guardar un maestro y derivar una versión para imprenta y otra para EPUB](../../../assets/diagramas/clases/25-17-1.svg)
 
-Las solapas suelen ser algo más estrechas que la cubierta y el taller puede pedir que la cubierta frontal crezca uno o dos milímetros para que el pliegue no se corte al guillotinar. Ese tipo de ajuste viene en la plantilla. Si te dan plantilla, úsala como capa de guía, sin moverla ni escalarla.
+La secuencia muestra que las dos versiones finales salen del mismo maestro y no una de la otra. Si derivas la de imprenta a partir de la de pantalla, heredas su escasez de píxeles; si derivas la de pantalla a partir de la de imprenta ya convertida a cuatricromía, puedes heredar una pérdida de color. La figura no vale cuando el destino exige retoques propios: entonces cada rama tendrá sus ajustes, anotados en la ficha.
 
-### La tapa dura es otra geometría
+### No todas las imágenes son fotografías
 
-En tapa dura de papel impreso forrado, la hoja envuelve dos cartones y un lomo. Necesita un excedente mucho mayor que un sangrado, a menudo del orden de 15 a 20 milímetros por lado, para doblar hacia el interior. Además hay **canales** o bisagras entre cada tapa y el lomo, donde el material se hunde al abrir, y las tapas sobresalen de las páginas en las cejas. Nada de esto se deduce del formato: la plantilla del encuadernador es imprescindible. Con sobrecubierta, las medidas vuelven a ser distintas, porque envuelve las tapas ya montadas.
+El procedimiento cambia según lo que la imagen contiene, y aplicar a todas el mismo tratamiento es una fuente frecuente de malos resultados. Conviene reconocer al menos cuatro casos.
 
-### Color en preprensa: negros y coberturas
+El **tono continuo** es la fotografía o la pintura: transiciones suaves entre valores. Admite niveles, enfoque ligero y compresión con pérdida a calidad alta.
 
-Ya conoces los modos de color. En preprensa conviene repasar tres situaciones concretas.
+El **dibujo de línea** es negro sobre blanco sin grises: un grabado, un plano a tinta, una partitura escaneada. Aquí interesa que el trazo sea nítido y el fondo blanco de verdad. Se escanea en grises a densidad alta, se ajusta con niveles y, si procede, se aplica un **umbral**, que convierte cada píxel en negro o blanco según su luminosidad. Un umbral mal elegido rompe las líneas finas o engorda las sombras. Prueba varios y compara ampliando. No guardes dibujo de línea en JPEG: la compresión deja una nube gris alrededor de cada trazo.
 
-El texto pequeño en negro va en **una sola tinta**, el negro. Si está compuesto con las cuatro, cualquier desajuste lo rodea de halos de color y se lee peor. Revisa que las imágenes de texto escaneado o los logotipos no hayan convertido ese negro en una mezcla.
+La **captura de pantalla** tiene bordes duros y texto pequeño. Su problema es que nace con pocos píxeles. Ampliarla con un método de suavizado emborrona las letras; a veces es mejor un remuestreo que respete los píxeles, o volver a hacer la captura con la interfaz ampliada o en una pantalla de mayor densidad. Guárdala en PNG. Antes de publicarla, revisa que no muestre nombres, correos o notificaciones ajenas.
 
-Las grandes masas negras solo con tinta negra pueden verse grisáceas. Se suele usar un **negro enriquecido**, con algo de las otras tintas. La receta depende de la condición de impresión; pídela. No lo uses en textos finos.
+La **imagen con transparencia**, como un adorno o una firma, necesita un formato que la conserve, como PNG o TIFF. Piensa dónde irá: un trazo negro sobre fondo transparente desaparece en un lector con modo oscuro. En la versión digital puede ser preferible un fondo claro explícito o una versión que se adapte, y siempre hay que probarlo con el fondo invertido.
 
-La **cobertura total** de tinta es la suma de los porcentajes de las cuatro en un punto. Una sombra con valores altísimos tarda en secar, repinta la hoja siguiente y puede pelarse al plegar. Cada combinación de papel y máquina tiene un límite; los perfiles de color lo respetan al convertir, pero los colores puestos a mano, no. Los visores profesionales permiten señalar las zonas que superan la cifra que indiques.
+### Metadatos escondidos
 
-Existe también el color llamado **registro**, que imprime en todas las planchas. Sirve para las marcas, nunca para el diseño. Un texto en color registro sale empastado y desajustado.
+Un archivo de imagen puede llevar información que no se ve: cámara, fecha, ajustes y a veces las coordenadas del lugar donde se tomó. Se suele llamar metadatos EXIF, e IPTC o XMP para autoría y derechos. Esto es útil en tu maestro, porque documenta origen y autor. Puede ser un problema en el archivo publicado si revela el domicilio de una persona.
 
-### Registro, reventado y sobreimpresión
+Decide qué viaja en la versión final. Conserva autoría y aviso de derechos si corresponde; elimina ubicación y datos personales que nadie necesita. Los programas suelen ofrecer opciones de exportación para ello. Compruébalo abriendo las propiedades del archivo exportado, no confiando en la casilla.
 
-En offset de cuatro colores, cada tinta se imprime por separado. El **registro** es la coincidencia entre ellas. Nunca es perfecta. Si un título amarillo se recorta sobre un fondo azul, el fondo tiene un hueco con la forma de las letras. Si la plancha amarilla llega desplazada, aparece un filo blanco de papel a un lado.
+### Muchas imágenes a la vez
 
-El **reventado**, en inglés *trapping*, evita ese filo solapando ligeramente los dos colores: normalmente el más claro se expande sobre el más oscuro, porque así el solape se percibe menos. Los anchos son de centésimas o décimas de milímetro. Se aplica en el sistema del taller o en un programa especializado.
+Un libro de oficios no tiene una foto, tiene sesenta. La disciplina que funciona con una se hunde si no se organiza.
 
-La **sobreimpresión** consiste en imprimir una tinta encima de otra sin reservar hueco. El caso habitual es el texto negro pequeño sobre un fondo de color: si sobreimprime, no puede haber filo blanco. El riesgo está en activarla donde no toca. Un texto blanco marcado para sobreimprimir desaparece, porque el blanco no es tinta. Un amarillo sobreimpreso sobre azul se vuelve verdoso.
+Usa nombres estables y ordenables que no dependan de la página, porque las páginas cambian. Por ejemplo, capítulo, número de orden y descripción breve: `c03-02-cereria-maestro.tif`. Evita espacios, tildes y nombres como «foto buena.jpg». Mantén carpetas separadas para originales, maestros, imprenta y digital.
 
-![Comparación entre reservar el color de fondo, reventar los bordes y sobreimprimir una tinta sobre otra](../../../assets/diagramas/clases/25-17-3.svg)
+Lleva una hoja de cálculo o una tabla con una fila por imagen: archivo, procedencia, permiso, tamaño previsto, píxeles disponibles, estado y observaciones. La columna de píxeles disponibles, rellenada al principio, avisa de qué imágenes no podrán ir grandes antes de que el diseño cuente con ello.
 
-La comparación muestra tres formas de resolver el encuentro entre colores. La conclusión es que ninguna es la buena en abstracto: la reserva es el comportamiento normal, el reventado protege los bordes y la sobreimpresión sirve para elementos oscuros y finos. Todo esto pesa poco en muchas impresiones digitales de una sola pasada, donde el registro entre colores se comporta de otro modo; no apliques ajustes de offset sin preguntar.
+Los procesos por lotes, mediante acciones en Photoshop o mediante funciones de automatización en otros programas, pueden reducir y convertir muchas derivadas. Úsalos solo en la última etapa, sobre copias, y con un muestreo posterior. Cada imagen necesita su corrección de tono; el lote sirve para lo que es igual en todas, como el formato de salida.
 
-La decisión práctica para alguien que edita es simple: no hagas reventado a mano salvo que te lo pidan y sepas hacerlo. Evita diseños que lo exijan al límite, como letras finísimas de un color sobre otro. Y activa en tu visor la previsualización de sobreimpresión antes de enviar.
+### Tono y contraste
 
-### Imposición: lo justo para no estorbar
+Una foto vieja suele tener el blanco amarillento y el negro grisáceo. El **histograma** es un gráfico que muestra cuántos píxeles hay de cada luminosidad, de negro a la izquierda a blanco a la derecha. Si la curva ocupa solo el centro, faltan negros y blancos: poco contraste.
 
-La **imposición** coloca las páginas en la hoja para que, tras plegar, queden en orden. La hace el taller. Tú no entregas páginas impuestas, ni dobles páginas unidas, salvo petición expresa: entregas páginas sueltas en orden, incluidas las blancas, para que el archivo tenga exactamente el número de páginas que tendrá el libro.
+Las herramientas de **niveles** y **curvas** permiten decir qué valor debe ser negro y cuál blanco, y cómo se reparten los intermedios. Ajusta con moderación. Si empujas demasiado, las sombras se empastan y las luces se queman: zonas planas donde antes había textura. Mira el histograma y mira la foto a tamaño real.
 
-Sí te afecta de dos maneras. La primera, los múltiplos: si el total no cuadra con los cuadernillos, habrá que añadir o quitar. La segunda, las páginas blancas: si no las incluyes, alguien las pondrá donde le parezca, o los capítulos que abrían a la derecha pasarán a la izquierda. La primera página del PDF es una derecha; compruébalo mirando en qué lado caen tus aperturas.
+En papel, la tinta tiende a expandirse un poco, fenómeno conocido como **ganancia de punto**, y las imágenes pueden imprimirse más oscuras y apagadas que en pantalla, sobre todo en papeles sin estucar. Por eso una sombra que en pantalla apenas se distingue puede desaparecer. Pide una prueba cuando la imagen importe.
 
-### El troquel
+Para la mancha amarillenta, convertir a escala de grises la elimina visualmente en parte. Pero piensa si el tono de la copia es información: un libro sobre objetos del pasado quizá quiera conservar el aspecto de la fotografía tal como está. Es una decisión editorial; escríbela.
 
-Un **troquel** es una herramienta con cuchillas y filos de hendido que da forma a una pieza: una ventana en la cubierta, una esquina redondeada, una faja, una caja. El diseño lo describe con un **trazado**, un dibujo de líneas que indican dónde cortar y dónde doblar.
+### Defectos y retoque
 
-Ese dibujo no debe imprimirse. La práctica común es ponerlo en una capa aparte, con un color directo propio, con un nombre inequívoco como «troquel», configurado para sobreimprimir, o entregarlo en un archivo separado con las mismas medidas. Usa líneas vectoriales, distingue corte y hendido con dos estilos y explícalos en una leyenda. Cada taller tiene sus preferencias.
+Las herramientas de clonado y corrección copian textura de una zona sana sobre una dañada. Sirven para polvo, rayas y dobleces pequeños. Trabaja en una capa nueva y amplía para ver lo que haces.
 
-El troquel también tiene tolerancia. Alrededor del corte se aplican las mismas reglas que en la guillotina: los fondos rebasan la línea y los contenidos se alejan de ella. En las ventanas, piensa qué se verá a través: la portadilla interior tiene que coincidir, y el reverso de la cubierta quizá necesite impresión. Los ángulos muy agudos y los puentes estrechos se rompen; pide opinión al troquelador antes de enamorarte de una forma. El troquel cuesta una herramienta, que se amortiza en la tirada, y se conecta con lo que viste sobre acabados.
+Con la esquina doblada de Carmen hay una frontera. Reconstruir un fondo liso de pared es razonable. Inventar la mano que la doblez tapó es crear algo que nadie fotografió. En ese caso es preferible recortar o dejar el daño visible.
 
-### Las capas de acabado
+![Cuatro cuadrantes que cruzan el tipo de imagen, documental o ilustrativa, con el tipo de cambio, técnico o de contenido](../../../assets/diagramas/clases/25-17-3.svg)
 
-Un barniz selectivo, un estampado o un relieve se preparan de manera parecida al troquel: un archivo o capa con la forma de la zona, normalmente en negro sólido o en un color directo con nombre claro, sin degradados salvo que el proceso los admita. Debe coincidir en medidas con la cubierta. El registro entre el acabado y la tinta también tiene tolerancia, así que un barniz que perfila exactamente cada letra fina es una invitación al desajuste.
+La matriz separa dos preguntas que suelen mezclarse: qué clase de imagen es y qué clase de cambio haces. En una imagen documental, el cambio de contenido compromete la confianza del lector. En una ilustración, el problema es sobre todo el derecho de su autor sobre la obra. La frontera entre técnico y contenido no siempre es nítida: un recorte que deja fuera a una persona puede cambiar lo que la foto cuenta.
 
-### Imágenes, fuentes y transparencias
+### Color: RGB, CMYK y grises
 
-La revisión final comprueba cosas que ya conoces. Las imágenes tienen resolución suficiente **al tamaño en que se colocan**: una foto de 300 píxeles por pulgada ampliada al doble queda en 150. Las imágenes de línea, como grabados en blanco y negro puro, piden bastante más. Las fuentes van incrustadas. No hay contenidos en un modo de color que la norma elegida no admita. Las transparencias y sombras se comportan como esperas, algo que depende de la variante de PDF/X.
+**RGB** describe el color como mezcla de luz roja, verde y azul; es el modo de las pantallas. **CMYK** describe mezcla de tintas cian, magenta, amarillo y negro; es el de la impresión a color habitual. **Escala de grises** usa un solo canal de luminosidad.
 
-Ojo con lo invisible: una capa oculta que se exporta, un marco vacío con relleno blanco que tapa un fondo, una nota de revisión impresa en el margen, un texto que desbordó su caja y quedó cortado. El programa de maquetación suele avisar del desbordamiento; el aviso hay que leerlo.
+Hay colores de pantalla que las tintas no pueden reproducir: quedan fuera de la **gama** de la impresión. Al convertir, se sustituyen por otros cercanos, y los azules o verdes intensos suelen apagarse.
 
-### Marcas de corte y exportación
+La conversión a CMYK depende del **perfil**, que corresponde a una combinación de máquina, tinta y papel. No existe un CMYK universal. Muchas imprentas piden imágenes en RGB con perfil incrustado y convierten ellas; otras exigen CMYK con un perfil concreto. Pregunta antes de convertir, y si conviertes, hazlo al final, desde el maestro en RGB.
 
-Las **marcas de corte** son líneas finas, fuera de la página, que señalan dónde cortar. Las de registro ayudan a alinear planchas, y las barras de color, a controlar la tinta. Muchas veces el taller las añade al imponer y no las quiere en tu archivo. Si las pide, deben estar **desplazadas al menos tanto como el sangrado**, para que ningún trazo de marca quede dentro de la franja que podría verse.
+Photoshop permite trabajar y convertir a CMYK. En GIMP el soporte de CMYK ha sido históricamente limitado y ha ido cambiando: verifica en tu versión qué puede previsualizar y exportar. Si no alcanza, entrega en RGB o grises según acuerdo, o convierte con otra herramienta.
 
-Un PDF bien hecho define además unas cajas internas: la de recorte, que coincide con la página terminada, y la de sangrado, que incluye el excedente. Los programas de maquetación las generan cuando defines el formato del documento como la página final y añades el sangrado en su opción correspondiente. Si en cambio creas un documento de 146 por 216 «para que quepa el sangrado», el taller no sabrá dónde termina la página. Es el error más corriente de quien empieza.
+Para interior en una tinta, convierte a grises y ajusta el contraste **después** de convertir, porque dos colores distintos pueden volverse el mismo gris.
 
-![Secuencia de seis pasos desde la recepción de especificaciones hasta la aprobación previa a la impresión](../../../assets/diagramas/clases/25-17-2.svg)
+### Enfoque
 
-El flujo sitúa las preguntas antes del diseño final y la aprobación al final. La conclusión es que el control del taller no sustituye el tuyo: ellos pueden detectar problemas técnicos, pero no saben que ese párrafo no era la versión buena. En trabajos con un servicio automatizado algunos pasos se funden, y una plataforma valida el archivo sin que hables con nadie; la lista propia se vuelve todavía más necesaria.
+El remuestreo suaviza. Un enfoque ligero al final, sobre la versión ya en su tamaño de salida, recupera sensación de nitidez. No crea detalle y, en exceso, produce halos claros alrededor de los bordes. Aplícalo en la derivada, no en el maestro, porque cada tamaño pide un grado distinto.
 
-### La verificación automática y sus límites
+### Formatos y compresión
 
-Los programas de verificación previa revisan resoluciones, fuentes, espacios de color, sangrado y cumplimiento de normas. Son muy útiles y ciegos al sentido. Un informe en verde dice que el archivo cumple las reglas que configuraste. No dice que el lomo tenga el grosor correcto, que el código de barras corresponda al ISBN ni que la contracubierta no hable de otro libro. Lo que la máquina no puede saber va en tu lista.
+**TIFF** admite compresión sin pérdida y es habitual para imprenta. **PNG** es sin pérdida y adecuado para capturas, gráficos y transparencias. **JPEG** comprime con pérdida: descarta información que el ojo nota menos; a calidad alta es apenas visible y a calidad baja aparecen bloques y halos. EPUB 3 admite como tipos de imagen básicos JPEG, PNG, GIF, SVG y, desde su versión 3.3, WebP, aunque conviene probar el comportamiento en los lectores a los que apuntas.
 
-El código de barras merece una línea. Colócalo sobre fondo claro, con su zona libre alrededor, lejos del corte y del pliegue, sin escalarlo fuera de lo que permita su especificación, y escanéalo en la prueba impresa. Comprueba también a ojo los dígitos contra la ficha del libro.
+![Comparación entre la versión de una imagen para imprenta y la versión para libro digital en tamaño, color, formato y peso](../../../assets/diagramas/clases/25-17-2.svg)
 
-### La entrega
+La comparación muestra que no hay una «mejor calidad» en abstracto, sino adecuación al destino. Para la versión digital, decide el ancho en píxeles según cómo se mostrará: una foto a ancho de pantalla rara vez necesita los miles de píxeles de un maestro. Las pantallas de alta densidad piden más que las antiguas, y el lector puede querer ampliar, así que deja margen sin exagerar. El esquema no cubre libros de diseño fijo con ampliación intensiva.
 
-Nombra los archivos de modo que no se confundan: título breve, parte y versión o fecha, por ejemplo `tordos_cubierta_v3.pdf` y `tordos_interior_v3.pdf`. Acompáñalos con una nota: formato, páginas, sangrado, lomo calculado y con qué dato, norma de PDF, perfil, capas especiales, qué está pendiente de confirmar y a quién preguntar. Si reenvías una corrección, sube el número de versión y di qué cambió. Dos archivos llamados `final` son una apuesta.
+### Comprobar la imagen dentro del libro
+
+Una imagen no está terminada cuando se ve bien en el editor, sino cuando funciona donde se va a leer. Son dos comprobaciones distintas.
+
+En la maqueta, coloca la versión de imprenta al tamaño previsto y mira tres cosas. La primera, la resolución efectiva que indica el programa: confirma que tu cálculo era correcto y que nadie escaló el marco después. La segunda, la relación con la página: una foto oscura junto a texto ligero pesa más de lo que parecía aislada, y a veces pide aligerar las sombras o darle más aire. La tercera, el pie: que esté junto a su imagen, que identifique lo que se ve y que cite a quien corresponda.
+
+Después exporta el PDF y ábrelo fuera. Las opciones de exportación pueden volver a comprimir o reducir las imágenes sin que lo notes. Amplía una zona con detalle y compárala con tu derivada. Si ha perdido nitidez, revisa los ajustes de compresión y de reducción de resolución del exportador.
+
+En el libro digital, abre el EPUB en al menos dos lectores. Comprueba que la imagen no se sale de la pantalla en un teléfono, que no queda diminuta en una tableta, que el pie no se separa de ella en una página distinta y que se ve aceptable en modo oscuro y en una pantalla en grises. Activa la lectura en voz alta si tienes una a mano y escucha cómo se anuncia la imagen. Si oyes el nombre del archivo, falta el texto alternativo.
+
+Anota lo que viste en la ficha. Una frase como «probado en dos lectores; en el de tinta electrónica las sombras pierden detalle, aceptado» es suficiente y evita que alguien repita la misma investigación.
+
+### Cuando el original no alcanza
+
+A veces la cuenta dice que la imagen no puede ir al tamaño que quieres y no hay otra copia. No es un fracaso; es una decisión con varias salidas. Puedes publicarla más pequeña, que suele ser la mejor. Puedes acompañar la reducida con un detalle recortado solo si el detalle tiene píxeles suficientes para su propio tamaño. Puedes encargar un dibujo basado en ella, declarado como tal. O puedes publicarla grande y blanda, diciendo en el pie que se reproduce desde un original pequeño, cuando su valor testimonial lo justifique.
+
+Lo que no conviene es disimular. Un enfoque exagerado o una ampliación generativa producen una apariencia de calidad que engaña al lector y, si la imagen es un documento, también a quien investigue con tu libro en la mano.
+
+### Texto dentro de la imagen y texto alternativo
+
+No pongas texto importante dentro de la imagen si puede ir como texto del libro: un pie de foto compuesto se amplía, se busca y se lee en voz alta. En la versión digital, escribe **texto alternativo** que diga lo que la imagen aporta en ese punto. Para la foto de Carmen: «Un hombre con delantal sumerge mechas en un recipiente; detrás cuelgan velas en racimos». No digas «foto del abuelo», que no dice qué se ve; el parentesco puede ir en el pie.
 
 ## Ejemplo guiado
 
-El caso es ficticio. Amparo recibe la cubierta de su diseñador, un documento de 297 por 210 milímetros sin sangrado, con esta nota:
+El caso es inventado.
 
-> «Va lista. El lomo lo puse de 12, a ojo. El título amarillo quedó precioso pegadito arriba».
+**Paso 1. Original y ficha.** Carmen escanea la copia a 600 en color, guarda `cereria-original.tif` y abre una ficha: procedencia, álbum familiar; autor desconocido; quién la presta; permiso de la familia; daños observados.
 
-**Paso 1. Reunir datos.** Amparo pide a la imprenta las especificaciones. La respuesta inventada dice: sangrado de 3, resguardo de 5, solapas de 70, papel interior de 90 gramos y volumen 1,5, cartulina de cubierta que añade en total 0,6 milímetros al lomo, PDF/X-4, cobertura máxima indicada en su perfil, troquel de la faja en archivo aparte.
+**Paso 2. Evaluación.** El histograma muestra que faltan negros y blancos. La doblez toca la pared, no al hombre ni las velas.
 
-**Paso 2. Calcular.** El interior tiene 224 páginas. Cada hoja, 90 por 1,5, unas 135 micras. Ciento doce hojas, 15,1 milímetros. Con los 0,6, 15,7. Amparo anota «lomo estimado 15,7, a confirmar con maquetón». El lomo de 12 puesto a ojo habría dejado casi 4 milímetros de error.
+**Paso 3. Maestro.** Duplica, endereza y recorta dejando margen. Añade un ajuste de niveles. Clona textura de pared sobre la doblez en una capa aparte. Guarda `cereria-maestro`.
 
-**Paso 3. Rehacer el documento.** Página final de ancho total 70 + 140 + 15,7 + 140 + 70, o sea 435,7 milímetros, por 210 de alto, con 3 de sangrado declarado en el programa. Guías en los cuatro pliegues y resguardos a 5 milímetros de cortes y pliegues.
+**Antes y después.** Antes: blancos beis, negros grises, raya blanca diagonal en la esquina. Después: rango tonal completo sin sombras empastadas, esquina continua, grano conservado. No elimina el grano, porque forma parte de la copia.
 
-**Paso 4. Revisar contenidos.**
+**Paso 4. Decisión de color.** El interior va a una tinta. Convierte a grises y reajusta el contraste.
 
-| Elemento | Antes | Después |
-| --- | --- | --- |
-| Fondo azul | Terminaba en el borde | Se extiende 3 milímetros fuera |
-| Título | A 2 milímetros del corte superior | A 12 milímetros |
-| Nombre en el lomo | Ocupaba 11 de 12 milímetros | Cuerpo menor, con aire a ambos lados |
-| Sinopsis en solapa | Negro de cuatro tintas | Texto blanco sin sobreimpresión |
-| Código de barras | Sobre el azul | En caja blanca con zona libre |
-| Faja | Dibujada sobre la cubierta | Archivo aparte, trazo vectorial y leyenda |
+**Paso 5. Versión imprenta.** La foto irá a 12 centímetros. Remuestrea, si hace falta, a unos 1.417 píxeles de ancho a 300 ppi, el valor que su imprenta ficticia ha confirmado. Enfoca levemente. Guarda `cereria-imprenta.tif`.
 
-**Paso 5. Exportar y mirar.** Exporta en la norma pedida, sin marcas porque el taller no las quiere. Abre el PDF, activa la previsualización de sobreimpresión y descubre que el nombre de la editorial, en blanco sobre el azul, desaparece: alguien le había activado la sobreimpresión. Lo corrige y sube la versión.
+**Paso 6. Versión EPUB.** Desde el maestro, en RGB o grises según quiera el aspecto, reduce a 1.200 píxeles de ancho y guarda como JPEG de calidad alta. Mira el peso y la abre al 100 % para buscar artefactos.
 
-**Paso 6. Escribir la nota.**
+**Paso 7. Comprobación.** Coloca la de imprenta en la maqueta: el panel de vínculos indica la resolución efectiva esperada. Abre la del EPUB en un lector con ampliación. Imprime la página en su impresora para ver las sombras, sabiendo que no sustituye una prueba de imprenta.
 
-> «Adjuntamos cubierta v3 y troquel de faja v1. Página final 435,7 por 210, sangrado 3 en los cuatro lados. Lomo de 15,7 estimado con 224 páginas, 90 gramos y volumen 1,5 más 0,6 de cartulina: confirmen antes de planchas. Sin marcas de corte. Si algo no cumple, avisen; no escalen ni reubiquen elementos sin escribirnos».
+**Ficha final.** Tamaño impreso, píxeles, ppi, modo de color, formato, calidad, correcciones, perfil, fecha y persona. Con ella, alguien puede rehacer ambas versiones desde el original.
 
-**Paso 7. La respuesta.** El taller confirma un lomo de 16 tras medir un maquetón. Amparo ajusta tres décimas de milímetro, desplaza las guías y envía la versión 4. Es un cambio diminuto, hecho en el momento en que era gratis.
+### Segundo caso: un plano dibujado
 
-### Segundo caso: la imagen que no alcanzaba
+Carmen tiene además un plano del taller hecho por su tío con bolígrafo azul en una hoja cuadriculada. También es un caso inventado. El tratamiento es distinto del de la fotografía.
 
-También inventado. La guía de aves de Amparo abre cada sección con una foto a sangre. Una de ellas, de una garza, ha sido colocada exactamente al tamaño de la página, con el pico a un milímetro del borde derecho. Al pedir sangrado no hay más imagen: el original termina ahí.
+Lo que importa en el plano son las líneas y los rótulos: dónde estaba la caldera, dónde los moldes. La cuadrícula es ruido. Escanea en color a densidad alta. Como el trazo es azul y la cuadrícula gris claro, mira los canales por separado: en alguno la cuadrícula casi desaparece y el trazo queda oscuro. Parte de ese canal, ajusta niveles hasta que el papel sea blanco y revisa que ninguna línea fina se haya cortado.
 
-Las salidas son tres. Ampliar la foto hasta cubrir el sangrado, con lo que el pico cae todavía más cerca del corte o fuera de él. Extender artificialmente el fondo, lo que en un cielo liso puede funcionar y en un juncal se nota, y que en una guía de identificación plantea además una cuestión de fidelidad que habría que declarar. O renunciar a la sangre en esa página y enmarcar la foto con un margen amplio. Amparo elige lo tercero para las tres fotos con este problema y pide a quien fotografía que, en adelante, entregue encuadres con aire.
+Los rótulos manuscritos son apenas legibles al reducir el plano a media página. Hay dos opciones. Conservar la letra del tío y añadir en el pie una leyenda numerada con la transcripción, o borrar los rótulos y componerlos como texto. La primera respeta el documento; la segunda se lee mejor. Carmen conserva el dibujo y añade números pequeños en una capa aparte, con su leyenda compuesta debajo. Declara en el pie que los números fueron añadidos.
+
+El texto alternativo del plano no puede ser «plano del taller». Debe decir lo que alguien necesita saber: «Plano de una habitación rectangular; la caldera está al fondo a la izquierda, la mesa de moldes en el centro y la puerta a la calle en el lado corto derecho». Si hay más información, ofrécela en el texto del libro, donde todos la aprovechan.
+
+Este plano también muestra un límite de la imagen rasterizada: si quisieras redibujarlo limpio y ampliable, lo harías con vectores, que es el tema de la clase siguiente.
 
 ## Práctica
 
-**Materiales.** Un programa de maquetación o de diseño que permita declarar sangrado y exportar PDF, un visor con previsualización de salida si tienes acceso a uno, una impresora doméstica, regla, cúter o tijeras, y una hoja de cálculo o papel.
+**Materiales.** Una fotografía propia o de dominio público, con defectos si es posible; un escáner o el archivo original; GIMP o Photoshop con licencia legítima; una maqueta o un documento de prueba y un lector de EPUB.
 
-**Tiempo estimado.** Unas tres horas.
+**Tiempo estimado.** Unas dos horas y media.
 
-**Paso 1 (20 minutos).** Define las especificaciones de un libro ficticio o propio: formato, páginas, papel, sangrado, resguardo y solapas. Si no tienes imprenta, inventa los datos y márcalos como supuestos.
+1. **Original y derechos (20 minutos).** Crea la carpeta `original/` y la ficha.
+2. **Cálculo (15 minutos).** Define tamaño impreso y calcula píxeles.
+3. **Maestro (50 minutos).** Recorte, tono y defectos en capas.
+4. **Derivada de imprenta (20 minutos).** Guarda `imagen-imprenta`.
+5. **Derivada digital (20 minutos).** Guarda `imagen-epub`.
+6. **Comprobación (20 minutos).** Colócalas, mídelas y amplíalas.
+7. **Ficha (15 minutos).** Completa `ficha-parametros.md` con texto alternativo.
 
-**Paso 2 (20 minutos).** Calcula el lomo y las medidas totales de la cubierta. Escribe la suma completa, término por término.
-
-**Paso 3 (60 minutos).** Construye la cubierta con texto y formas propias o con materiales que tengas derecho a usar. Incluye un fondo a sangre, un título, texto de lomo y un recuadro para el código.
-
-**Paso 4 (20 minutos).** Añade una capa de troquel o de barniz con color directo y nombre claro.
-
-**Paso 5 (20 minutos).** Exporta. Comprueba en el visor el tamaño de la página final, el sangrado y la sobreimpresión.
-
-**Paso 6 (30 minutos).** Imprime a tamaño real, en dos hojas unidas si hace falta, recorta con tres cortes deliberadamente desviados un milímetro hacia dentro, hacia fuera y torcido, y dobla el lomo. Anota qué se rompe.
-
-**Paso 7 (20 minutos).** Redacta la lista de revisión y la nota de entrega.
-
-**Entregables.** `cubierta-preprensa.pdf`, `revision-preprensa` con casillas y observaciones, y `nota-entrega`.
-
-Una base posible para la lista, que debes ampliar: datos del taller anotados; página final correcta; sangrado en todos los lados pedidos; resguardos respetados; número de páginas y blancas; lomo calculado y confirmado; textos negros en una tinta; sobreimpresión revisada; cobertura dentro del límite; imágenes suficientes a tamaño de colocación; fuentes incrustadas; capas especiales identificadas; código escaneado; versión y nota.
+**Entregables.** Original intacto, maestro, dos derivadas y ficha.
 
 ## Ejercicios
 
-**Ejercicio 1. Medidas de interior.** Un libro de 15 por 23 centímetros con 3 milímetros de sangrado, sin sangrado en el lomo. ¿Qué mide cada página del archivo? *Criterio de aceptación:* distingues ancho y alto. *Solución comentada:* 153 de ancho, porque solo se suma al lado exterior, y 236 de alto.
+**1. La cuenta.** Calcula los píxeles para imprimir a 300 ppi una imagen de 8 por 10 centímetros.
 
-**Ejercicio 2. Cubierta sin solapas.** Formato 130 por 200, lomo de 9, sangrado de 3. *Criterio:* escribes la suma. *Solución:* 3 + 130 + 9 + 130 + 3 = 275 de ancho y 206 de alto.
+*Criterio de aceptación:* muestra conversión y resultado.
 
-**Ejercicio 3. Lomo.** 320 páginas, 80 gramos, volumen 1,8. *Criterio:* calculas hojas, espesor y declaras lo que falta. *Pista:* 160 hojas de 144 micras. *Solución:* unos 23 milímetros, más lo que añada la cubierta, a confirmar.
+*Solución comentada:* 8 cm son 3,15 pulgadas y 10 cm son 3,94; salen alrededor de 945 por 1.181 píxeles.
 
-**Ejercicio 4. Diagnóstico.** En una prueba, un título blanco no aparece sobre fondo rojo. *Criterio:* propones dos causas y cómo comprobarlas. *Pista:* atributos de objeto y orden de capas. *Solución:* sobreimpresión activada en el blanco, visible al previsualizarla; o el fondo está por encima del texto.
+**2. Hasta dónde llega.** Un archivo mide 1.000 píxeles de ancho. ¿Qué ancho impreso da a 300 ppi?
 
-**Ejercicio 5. Rediseñar un marco.** Te piden un filete de medio milímetro a 4 milímetros del corte en toda la cubierta. *Criterio:* explicas con números el riesgo y ofreces dos alternativas. *Pista:* calcula qué pasa con una desviación de 1 milímetro.
+*Criterio de aceptación:* respuesta en centímetros y alternativas si se quiere más grande.
 
-**Ejercicio 6. Nota para un troquel.** Redacta en menos de cien palabras la indicación para una ventana circular en la cubierta. *Criterio:* incluye diámetro, posición respecto de dos bordes, capa, resguardo y qué se ve a través.
+*Pista:* divide, convierte y compara con la opción de pedir otro original.
+
+**3. Etiqueta frente a píxeles.** Cambia los ppi de un archivo con y sin remuestreo y compara dimensiones.
+
+*Criterio de aceptación:* explicas por qué una operación no altera la imagen.
+
+**4. Compresión.** Guarda una misma imagen en JPEG a calidad alta y baja. Amplía y compara peso y defectos.
+
+*Criterio de aceptación:* tabla con peso y defectos observados.
+
+*Pista:* mira bordes con texto y cielos lisos.
+
+**5. Alternativo.** Escribe tres textos alternativos para la misma foto en tres contextos: oficios, moda, historia familiar.
+
+*Criterio de aceptación:* cada uno destaca lo relevante para su contexto sin inventar.
+
+*Solución comentada:* cambia el foco: la técnica, la ropa, la persona. Si no sabes quién es, no lo digas.
+
+**6. Frontera documental.** Describe tres cambios y sitúalos en la matriz.
+
+*Criterio de aceptación:* indicas qué declararías en el pie o la nota.
+
+**7. Umbral.** Escanea un dibujo a lápiz o tinta propio y prueba tres umbrales distintos.
+
+*Criterio de aceptación:* comparas los tres ampliados y al tamaño impreso, señalas qué líneas se pierden y justificas tu elección, incluida la de no usar umbral.
+
+*Pista:* un trazo a lápiz con presión variable suele perder los finales suaves; puede convenir dejarlo en grises.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Filete blanco en un borde | Fondo sin sangrado | Extender fondos hasta la medida pedida |
-| Texto muy cerca del corte | Se ignoró el resguardo | Mover contenidos hacia dentro |
-| Título del lomo doblado hacia la cara | Lomo estimado mal o texto sin aire | Confirmar grosor y reducir cuerpo |
-| El archivo no indica dónde cortar | Sangrado sumado al tamaño del documento | Declarar página final y sangrado aparte |
-| Halos de color en el texto | Negro compuesto de cuatro tintas | Texto en una sola tinta |
-| Elemento claro desaparecido | Sobreimpresión en un objeto blanco | Revisar atributos y previsualizar |
-| Troquel impreso como línea | Trazo mezclado con el arte | Capa y color directo propios |
-| Se imprimió la versión vieja | Nombres ambiguos | Numerar versiones y confirmar recepción |
+| Foto borrosa impresa | Pocos píxeles para el tamaño | Original mayor o tamaño menor |
+| Pixelada pese a «300 ppi» | Se cambió solo la etiqueta o se amplió | Calcular píxeles reales |
+| Original perdido | Se guardó encima | Carpeta de originales intacta |
+| Sombras empastadas | Contraste excesivo o ganancia de punto | Suavizar sombras y pedir prueba |
+| Colores apagados | Conversión a cuatricromía no prevista | Previsualizar con el perfil acordado |
+| Bloques y halos | JPEG recomprimido o calidad baja | Derivar desde el maestro |
+| EPUB muy pesado | Se usó la versión de imprenta | Versión propia para pantalla |
 
-Los dos más graves son el lomo a ojo y la versión equivocada, porque afectan a la tirada entera y no hay corrección parcial. Los dos se previenen con gestos baratos: un dato pedido por escrito y una nota que diga qué archivo es el bueno. El más frecuente es el del sangrado mal declarado, y se evita aprendiendo una sola vez dónde está esa opción en tu programa.
+El más irreversible es sobrescribir el original. No hay ajuste que devuelva los píxeles perdidos, y con una fotografía familiar prestada puede no haber segunda oportunidad. La carpeta intacta y la copia de seguridad son el control más barato de todo el bloque.
+
+El segundo es editar mirando solo al 25 %. A esa escala no se ven ni los halos ni los parches clonados repetidos. Revisa al 100 % y también a tamaño impreso.
 
 ## Autoevaluación
 
-**1. ¿Por qué hace falta sangrado si el diseño llega exactamente al borde?**
+**1. ¿Cuántos píxeles de ancho pide una imagen de 10 cm a 300 ppi?**
 
 <details><summary>Respuesta</summary>
 
-Porque el corte real tiene tolerancia. Si cae un poco fuera de lo previsto y el fondo termina en el borde, aparece papel sin tinta.
+Unos 1.181: diez entre 2,54 son 3,94 pulgadas, por 300.
 
 </details>
 
-**2. ¿Qué diferencia hay entre sangrado y zona segura?**
+**2. ¿Por qué ampliar no recupera detalle?**
 
 <details><summary>Respuesta</summary>
 
-El sangrado está fuera del corte y lleva fondos que se perderán; la zona segura está dentro y es donde se coloca lo que no puede perderse.
+Porque los píxeles nuevos se calculan a partir de los existentes o se generan por un modelo; no proceden de la escena fotografiada.
 
 </details>
 
-**3. ¿Con qué datos estimas un lomo y por qué hay que confirmarlo?**
+**3. ¿Qué ventaja tiene un ajuste en capa aparte?**
 
 <details><summary>Respuesta</summary>
 
-Con las páginas, el gramaje y el volumen o el calibre, más la cubierta. El papel real, la cola y el equipo introducen variaciones que solo conoce el taller o revela un maquetón.
+Puede modificarse o quitarse después y deja constancia de lo hecho.
 
 </details>
 
-**4. ¿Qué hace el reventado?**
+**4. ¿Por qué no hay un único CMYK?**
 
 <details><summary>Respuesta</summary>
 
-Solapa ligeramente colores contiguos para que un pequeño desajuste de registro no deje ver el papel.
+Porque la conversión depende de la combinación de máquina, tinta y papel descrita en un perfil.
 
 </details>
 
-**5. ¿Cuándo es peligrosa la sobreimpresión?**
+**5. ¿Cuándo usar PNG en vez de JPEG?**
 
 <details><summary>Respuesta</summary>
 
-Cuando se aplica a blancos, que desaparecen, o a colores claros sobre fondos que los alteran.
+Con capturas, gráficos de bordes duros, texto o transparencia, donde la compresión con pérdida se nota.
 
 </details>
 
-**6. ¿Entregas el interior en dobles páginas impuestas?**
+**6. ¿Qué debe llevar la ficha de parámetros?**
 
 <details><summary>Respuesta</summary>
 
-Normalmente no: páginas sueltas, en orden y con las blancas incluidas. La imposición la hace el taller.
+Procedencia y permiso, tamaño y píxeles, modo y perfil, formato y calidad, correcciones, fecha y responsable.
 
 </details>
 
-**7. ¿Cómo comunicas un troquel?**
+**7. ¿Cuándo una corrección deja de ser técnica?**
 
 <details><summary>Respuesta</summary>
 
-Con un trazado vectorial en capa o archivo aparte, color directo con nombre inequívoco, sobreimpresión, mismas medidas que el arte y leyenda de cortes y hendidos, según indique el taller.
-
-</details>
-
-**8. ¿Un informe automático sin errores garantiza el resultado?**
-
-<details><summary>Respuesta</summary>
-
-No. Comprueba reglas técnicas configuradas, no el contenido, la versión, el grosor del lomo ni la correspondencia del código.
+Cuando cambia lo que la imagen afirma que ocurrió o estaba presente: añadir, quitar o combinar elementos.
 
 </details>
 
@@ -341,76 +368,77 @@ No. Comprueba reglas técnicas configuradas, no el contenido, la versión, el gr
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Preprensa | Prepress | Preparación y control previos a la impresión |
-| Sangrado | Bleed | Prolongación del diseño más allá del corte |
-| Resguardo | Safe margin | Distancia mínima de los contenidos al corte o pliegue |
-| Marca de corte | Crop mark | Línea exterior que señala dónde cortar |
-| Registro | Registration | Coincidencia entre las distintas tintas |
-| Reventado | Trapping | Solape entre colores para ocultar desajustes |
-| Sobreimpresión | Overprint | Impresión de una tinta sobre otra sin reserva |
-| Imposición | Imposition | Colocación de las páginas en el pliego |
-| Desplazamiento | Creep | Avance de las hojas interiores de un cuadernillo |
-| Troquel | Die | Herramienta que corta o hiende con forma |
-| Hendido | Creasing | Marca que facilita un doblez limpio |
-| Verificación previa | Preflight | Revisión técnica del archivo antes de producir |
+| píxel | pixel | Unidad mínima de una imagen rasterizada |
+| ppi | pixels per inch | Densidad de píxeles al tamaño mostrado |
+| remuestreo | resampling | Cálculo de un nuevo número de píxeles |
+| histograma | histogram | Gráfico de distribución de luminosidad |
+| capa de ajuste | adjustment layer | Corrección que se aplica sin alterar la imagen base |
+| gama | gamut | Conjunto de colores reproducibles por un dispositivo |
+| perfil de color | color profile | Descripción del comportamiento de color de un dispositivo |
+| ganancia de punto | dot gain | Expansión de la tinta que oscurece la impresión |
+| compresión con pérdida | lossy compression | Reducción de tamaño que descarta información |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es **un archivo de cubierta con sangrado y marcas correctas, acompañado de una lista de revisión de preprensa**.
+El artefacto es una imagen en dos versiones, para imprenta y para EPUB, con ficha de parámetros.
 
 Lista de verificación:
 
-- La página final y el sangrado están declarados, no solo dibujados.
-- La suma del ancho de cubierta aparece desglosada.
-- El lomo indica de qué datos sale y si está confirmado.
-- Las marcas, si las hay, no invaden el sangrado.
-- Las capas especiales tienen nombre y no se imprimen con el arte.
-- La lista se ha aplicado y registra hallazgos.
+- Existe el original sin modificar.
+- El cálculo de píxeles figura y coincide con la derivada.
+- Las dos derivadas salen del maestro.
+- El modo de color responde a un acuerdo o está marcado como pendiente.
+- La ficha incluye permisos, correcciones y texto alternativo.
+- Se revisó al 100 % y en el destino.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | PDF sin sangrado declarado o sin cálculo de lomo |
-| Suficiente | Medidas correctas, resguardos, exportación y lista aplicada |
-| Sólido | Además, prueba recortada con desviaciones, nota de entrega y pendientes identificados |
+Rúbrica:
+
+- **Insuficiente:** una sola versión, sin original o sin parámetros.
+- **Suficiente:** dos versiones adecuadas y ficha completa.
+- **Sólido:** además, decisiones documentales razonadas y proceso reproducible por otra persona.
 
 ## Límites
 
-Esta clase no enseña a manejar un programa concreto ni a imponer pliegos. Tampoco cubre envases complejos ni encuadernaciones especiales. Las cifras de sangrado, resguardo y excedentes son usos frecuentes, no normas universales. Las plataformas de autopublicación e impresión bajo demanda publican sus propias exigencias de archivo; son políticas comerciales que cambian, no se consultaron para esta versión y debes leer la vigente, anotando la fecha de consulta.
+No se cubre fotografía, calibración profesional ni retoque avanzado. Las cifras de densidad son referencias habituales, no requisitos universales; manda la especificación del destino. La calidad final en papel solo la demuestra una prueba impresa.
 
-Sobre herramientas de inteligencia artificial: algunas amplían fondos o corrigen imágenes. Pueden inventar detalles, así que revisa al tamaño final, declara su uso y no las apliques a imágenes documentales sin decirlo. Sobre derechos, ampliar o alterar una ilustración ajena puede requerir permiso según el contrato y la ley aplicable; no es asesoría legal. Sobre accesibilidad, un resguardo generoso y textos en una sola tinta ayudan a la lectura, pero no convierten por sí solos un libro en accesible.
+Las herramientas con IA que rellenan, amplían o colorean generan contenido que no estaba en la foto. En un libro documental evítalo o decláralo claramente, y no subas fotografías de personas a servicios externos sin consentimiento.
+
+En derechos, poseer la copia en papel no equivale a ser titular de los derechos sobre la imagen; la situación depende de la ley aplicable y no es asesoría legal. En ética, considera a las personas retratadas y a sus familias.
 
 ### Preguntas frecuentes
 
-**¿Puedo enviar el archivo nativo del programa en vez del PDF?** Solo si lo piden, y con fuentes e imágenes respetando sus licencias. El PDF fija mejor lo que aprobaste.
+**¿Sirve una foto del móvil de una copia en papel?** A veces, si no hay otra opción, con luz difusa y sin reflejos. Un escaneo suele ser más regular.
 
-**¿Qué hago si no tengo el calibre del papel?** Pide el dato o un maquetón en blanco. Si no puedes, declara la estimación y evita texto en lomos estrechos.
+**¿A qué densidad debo escanear?** A la que dé los píxeles que necesitas tras el recorte, con margen. Para una copia pequeña que quieres ampliar, la densidad sube en la misma proporción que la ampliación: doblar el tamaño impreso pide doblar la densidad de escaneo. Más allá del detalle que la copia contiene, solo obtienes archivos grandes con el mismo contenido.
 
-**¿Las marcas de corte mejoran el archivo?** No por sí mismas. Si el taller impone automáticamente, pueden estorbar.
+**¿Puedo usar imágenes generadas por IA para rellenar huecos?** No en un libro que documenta hechos sin declararlo, porque el lector supondrá que son testimonios. Si las usas como ilustración, identifícalas como tales, registra la herramienta y revisa las condiciones de uso vigentes.
 
-**¿El libro digital necesita sangrado?** El de texto adaptable no se corta. Estas operaciones son del impreso.
+**¿Debo colorear una foto antigua?** Es una intervención de contenido. Si lo haces, dilo en el pie y conserva la versión original.
+
+**¿Qué hago con una foto en la que aparece alguien que no puedo identificar?** Publica la duda como duda. Puedes escribir que la persona no ha sido identificada y ofrecer una vía de contacto para quien la reconozca. No le pongas un nombre por parecido, porque un pie impreso se repite después como si fuera un dato comprobado.
 
 ## Fuentes
 
-- ISO 15930, familia de normas PDF/X para el intercambio de archivos destinados a impresión. Qué respalda: existencia y propósito de las variantes de PDF/X (oficial; ficha confirmada: https://committee.iso.org/standard/55843.html , https://committee.iso.org/committee/52214/x/catalogue/p/1/u/0/w/0/d/0; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 12647, control del proceso de producción de separaciones, pruebas e impresos. Qué respalda: que la condición de impresión determina parámetros de color y tinta (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- Ghent Workgroup, especificaciones para intercambio de PDF en artes gráficas. Qué respalda: criterios de verificación previa (ficha confirmada: https://gwg.org/; consultada el 2026-12-25; contenido no consultado).
-- European Color Initiative, perfiles de color para condiciones de impresión. Qué respalda: uso de perfiles y límites de cobertura (ficha confirmada: https://eci.org/; consultada el 2026-12-25; contenido no consultado).
-- Helmut Kipphan, *Handbook of Print Media*, Springer. Qué respalda: preprensa, registro, imposición y procesos (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
-- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación práctica de archivos (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
+- Documentación oficial de GIMP. Respalda capas, niveles, curvas y exportación. (ficha confirmada: https://docs.gimp.org/; consultada el 2026-12-25; contenido no consultado).
+- Documentación oficial de Adobe Photoshop. Respalda capas de ajuste, remuestreo y conversión de color. (verificada: https://helpx.adobe.com/photoshop/desktop.html; consultada el 2026-12-25).
+- W3C, EPUB 3.3. Respalda los tipos de imagen admitidos. (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Respalda el texto alternativo. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- Bruce Fraser, Chris Murphy y Fred Bunting, Real World Color Management. Respalda perfiles y conversión de color. (ficha confirmada: https://lccn.loc.gov/2004559374; consultada el 2026-12-25; contenido no consultado).
+- ISO 12647, control de procesos de impresión. Respalda que la reproducción depende de condiciones de impresión definidas. (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html; consultada el 2026-12-25; contenido no consultado; el título de la ficha respalda la atribución general).
 
 ## Conexiones y siguiente paso
 
-Esta clase reúne Resolución, formatos de imagen y PDF/X, Papel: tipos, gramaje y volumen, Encuadernación: rústica, tapa dura, cosido, hot-melt y Acabados: laminado, barniz, estampado. Sus archivos son parte de lo que entregarás en Proyecto: especificación técnica para imprenta.
+Se relaciona con Ilustraciones, figuras y permisos, donde se trata quién puede autorizar una imagen, y con Adobe InDesign, donde se colocan y se comprueba su resolución efectiva. Se enlaza con Pruebas de color y ploteado para confirmar el resultado en papel.
 
-Tienes un archivo técnicamente preparado. Todavía no has visto cómo quedará en papel ni has dejado constancia de qué aceptas. En Pruebas de color y pruebas de máquina aprenderás qué muestra cada tipo de prueba, qué no muestra y qué estás firmando cuando la apruebas.
+La siguiente, Illustrator, Inkscape y vectores, presenta la otra gran familia gráfica: dibujos descritos por trazos, que no dependen de una rejilla y que para diagramas, mapas y logotipos resuelven problemas que aquí no tenían solución.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.16](../../25/16/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.18 →](../../25/18/README.md)**
+**[← Clase 25.16](../../25/16/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.18 →](../../25/18/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

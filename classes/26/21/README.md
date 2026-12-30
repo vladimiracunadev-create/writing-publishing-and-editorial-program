@@ -1,364 +1,351 @@
 <div align="center">
 
-# 📗 Clase 26.21 — Proyecto: EPUB3 accesible validado
+# 📗 Clase 26.21 — Autopsia de un libro físico defectuoso
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 21 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 21 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.20](../../26/20/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.22 →](../../26/22/README.md)**
+**[← Clase 26.20](../../26/20/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.22 →](../../26/22/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-Este es el primer proyecto de integración del bloque. Traes todo lo necesario: cómo es el paquete de un EPUB, cuándo conviene texto que fluye, cómo escribir un CSS que no rompa los ajustes del lector, cómo construir la navegación, cómo incluir imágenes y fuentes con licencia, cómo validar con EPUBCheck, cómo redactar texto alternativo, marcar la semántica, probar con un lector de pantalla y declarar metadatos de accesibilidad. La novedad es hacer que todo encaje en un solo objeto, con pruebas que otro pueda repetir.
+Llegas a esta clase después de recorrer el libro como objeto: la letra y la página, el color y el archivo, el papel, el formato, la encuadernación, los acabados, los métodos de impresión, la preprensa, las pruebas, los costos y la cotización. Hasta ahora has tomado decisiones hacia delante, para que algo salga bien. Ahora vas a recorrer el camino al revés: partes de algo que salió mal y reconstruyes qué decisión o qué paso lo produjo.
 
-El caso conductor es inventado. Valentina Ríos, personaje ficticio, coordina un proyecto de un libro breve titulado «Pequeño manual de huertos urbanos»: cinco capítulos, ocho imágenes, una tabla de cultivos, algunas notas y un glosario. Lo escribió un grupo de vecinos y lo van a compartir con licencia abierta. Quieren que lo pueda leer cualquiera, incluida una de las autoras, que usa lector de pantalla.
+El caso conductor es este. Julián Vera, personaje inventado, coordina una colección de narrativa en una editorial pequeña. Recibe la tirada de una novela de 288 páginas en rústica fresada y, a las tres semanas, una librería le devuelve cinco ejemplares. En dos se desprenden hojas, en uno la cubierta se curva hacia fuera y en todos el título del lomo queda ligeramente desplazado hacia la portada. Julián piensa de inmediato que la imprenta usó mala cola. Puede que tenga razón, y puede que no. Tu trabajo es averiguarlo sin decidirlo antes de mirar.
 
-Vas a producir un EPUB 3 validado, con un informe de pruebas, metadatos de accesibilidad y una declaración de uso de IA.
+Vas a producir un archivo llamado `autopsia-libro.md`: un informe de diagnóstico sobre un libro real con al menos dos defectos (o uno ficticio bien construido, si no tienes a mano ninguno), con descripción, evidencia, hipótesis, pruebas de descarte, causa probable con su grado de certeza y medidas preventivas. La palabra clave es probable. En este oficio casi nunca se tiene la prueba definitiva desde un solo ejemplar, y un buen informe dice hasta dónde llega.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Planificar un proyecto de EPUB accesible con alcance, fases, responsables y condiciones de paso.
-2. Construir un EPUB 3 con estructura semántica, navegación, hoja de estilo, imágenes con texto alternativo y metadatos.
-3. Validar, corregir los errores en el origen y repetir la validación hasta no tener errores.
-4. Probar el libro con lector de pantalla, con teclado y en tres lectores, con tareas definidas.
-5. Redactar metadatos de accesibilidad y una declaración de conformidad que se correspondan con lo probado.
-6. Documentar el proceso, el estado de cada prueba y el uso de IA para que otra persona pueda auditarlo.
+1. Describir un defecto físico con precisión, localizándolo y midiéndolo, sin mezclar la observación con la explicación.
+2. Clasificar un defecto según las etapas donde puede haber nacido: diseño, archivo, materiales, impresión, encuadernación o uso.
+3. Proponer al menos dos causas alternativas para un mismo síntoma y señalar qué observación descartaría cada una.
+4. Usar el patrón de la tirada (cuántos ejemplares fallan y de qué manera) como pista diagnóstica.
+5. Redactar un informe que distinga hechos, inferencias y lo que aún no se sabe.
+6. Convertir un diagnóstico en una medida preventiva concreta y comprobable en el archivo, la cotización o el control de recepción.
+7. Comunicar un reclamo a una imprenta con respeto y con evidencia, sin asignar culpas antes de tiempo.
+
+Ninguno exige que seas técnico de artes gráficas. Exigen que mires con método y que sepas cuándo llamar a quien sí lo es.
 
 ## Por qué importa
 
-Cada parte que aprendiste se puede hacer bien por separado y fallar al juntarse. Una descripción de imagen excelente no sirve si la imagen quedó fuera del orden de lectura; una navegación perfecta se rompe si cambias un nombre de archivo; los metadatos que escribiste al principio dejan de ser ciertos si el último cambio quitó descripciones. El proyecto te obliga a mirar las dependencias.
+Un libro defectuoso tiene tres costos. El primero es material: ejemplares que no se pueden vender, reimpresiones, portes de ida y vuelta. El segundo es de confianza: un lector que abre un libro y se le queda una hoja en la mano duda de la editorial entera. El tercero es el menos visible y quizá el más caro: si no se entiende la causa, el defecto se repite en la siguiente tirada.
 
-También te enseña a terminar. «Casi listo» es el estado en que viven muchos libros durante meses. Un criterio de aceptación escrito antes de empezar define cuándo está terminado y qué queda declarado como pendiente.
+La reacción habitual ante un fallo es señalar al último que tocó el objeto. La imprenta entregó las cajas, así que la imprenta tiene la culpa. A veces es verdad. Pero un corte que se come el número de página puede deberse a un margen exterior demasiado estrecho en el diseño; un azul que salió violáceo puede venir de una conversión de color que nadie revisó; un lomo que se abre puede deberse a la combinación de un papel con fibra atravesada y una cola poco flexible. Las causas se suman y a menudo cruzan etapas. Quien sabe rastrearlas obtiene dos ventajas: arregla lo que puede arreglar y pide lo correcto a quien corresponde.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Alcance | Se fija qué incluye el libro | Evita añadir sin fin |
-| Puertas | Cada fase tiene condición de salida | Los errores no se arrastran |
-| Fuente única | Se corrige en origen y se regenera | No se pierden arreglos |
-| Tres tipos de prueba | Formato, automática y de uso | Ninguna sustituye a las otras |
-| Trazabilidad | Versiones, fechas y decisiones | Permite auditar y mantener |
-| Veracidad | Declarar solo lo comprobado | Protege al lector y al equipo |
+| Descripción del síntoma | Separar lo que se ve de lo que se supone | Evita que la primera hipótesis contamine todo |
+| Patrón en la tirada | Cuántos fallan y si fallan igual | Orienta entre causa sistemática y accidente |
+| Cadena de etapas | Cada paso hereda lo del anterior | Impide culpar solo al último eslabón |
+| Hipótesis y descarte | Buscar la observación que la refute | Protege contra el sesgo de confirmación |
+| Prevención | Cambiar archivo, especificación o control | Convierte un problema en aprendizaje |
 
 ## La idea, paso a paso
 
-### Fijar el alcance y el criterio de aceptación antes de empezar
+### Qué es un defecto y qué no
 
-Escribe, antes de abrir un editor, qué entra: número de capítulos, imágenes, tablas, notas, idioma, formatos de entrega y lectores objetivo. Escribe también qué no entra: audio, vídeo, interacción, diseño fijo. Si aparece una idea nueva, se anota para una segunda edición.
+Antes de diagnosticar hay que acordar qué se considera un fallo. Un defecto es una diferencia entre lo que el objeto es y lo que debía ser según lo acordado o lo razonablemente esperable para su uso. La definición tiene dos partes y ambas importan. «Lo acordado» es la especificación, la prueba firmada, la plantilla de la imprenta, las tolerancias pactadas. «Lo razonablemente esperable» es lo que cualquier lector asumiría: que las páginas no se caigan, que el texto no quede cortado.
 
-El criterio de aceptación del proyecto es concreto: el archivo pasa EPUBCheck sin errores; se lee con un lector de pantalla en un recorrido de tareas; funciona en al menos tres lectores; los metadatos son veraces; y se adjunta un informe y la declaración de IA. Fíjate en que «funciona» se define con tareas y no con impresiones. Si no puedes decir cómo comprobar un punto, el punto está mal escrito.
+De ahí se sigue que no todo lo que te disgusta es un defecto. Si aprobaste una prueba de color con un rojo apagado y la tirada salió igual de apagada, el resultado coincide con lo acordado: puede ser una mala decisión, pero no un incumplimiento. Si el corte varía medio milímetro entre ejemplares, puede estar dentro de la tolerancia normal de guillotinado. Pregunta a tu imprenta qué tolerancias aplica antes de tener un problema, no después. Esas cifras dependen del taller y del equipo, y no existe una única que sirva para todos.
 
-### Planificar las fases
+Un contraejemplo útil: una lectora dice que «el libro se ve barato». No es un diagnóstico; es una impresión. Puede apuntar a algo concreto (papel muy transparente, cubierta que se raya, cola visible) o a una preferencia estética. Traducir la impresión a una observación medible es el primer trabajo.
 
-![Secuencia de seis fases del proyecto desde la preparación del texto hasta la entrega, con una condición de paso en cada una](../../../assets/diagramas/clases/26-21-1.svg)
+### La regla de oro: describir antes de explicar
 
-Las fases de la figura son secuenciales en lo principal, y cada una termina con una puerta: una condición que debe cumplirse para seguir. No empezar a maquetar con el texto abierto es la puerta más valiosa, porque los cambios tardíos de texto obligan a revisar descripciones, enlaces y pruebas. La figura deja de valer si trabajas en iteraciones cortas, un capítulo entero hasta el final y luego el resto: también es válido, y es un buen modo de descubrir problemas pronto. Lo importante es que cada capítulo pase las mismas puertas.
+Cuando alguien dice «la cola es mala» ya ha mezclado dos cosas: el síntoma (se sueltan hojas) y la causa supuesta (la cola). En cuanto la causa entra en la frase, todo lo demás se interpreta para confirmarla. Por eso la primera sección de un informe describe sin explicar.
 
-Pon un responsable a cada fase aunque sea una sola persona. Anota quién revisa lo que otro escribió: quien redacta las descripciones de imágenes no debería ser el único que las apruebe.
+Una buena descripción responde a cinco preguntas. Qué se ve: «hojas completas separadas del bloque, con el borde del lomo limpio, sin restos de papel adheridos». Dónde: «entre las páginas 97 y 128». Cuánto: «cuatro hojas en un ejemplar, una en otro». Cuándo se notó: «tras unas tres semanas en librería». Cómo se provocó: «al abrir el libro a 180 grados con las manos».
 
-### El contenido y los derechos
+Observa que el detalle del borde del lomo limpio es oro. Si el papel se hubiera desgarrado y dejado fibras en la cola, la unión habría sido más fuerte que el papel. Si la hoja sale limpia, la cola no llegó a anclar en él, y eso dirige la mirada hacia el fresado, la temperatura de aplicación, el papel o el tiempo de fraguado. Una descripción precisa ya descarta hipótesis.
 
-Antes de marcar, reúne el texto final y los permisos. Para cada imagen necesitas saber quién la hizo, con qué licencia se puede usar y si requiere atribución. Lo mismo para las fuentes: no toda fuente que puedes usar en tu ordenador puede incrustarse en un libro. Guarda las pruebas. Si el libro tendrá licencia abierta, confirma que todos sus componentes lo permiten.
+### Documentar antes de manipular
 
-En el ejemplo, una de las fotos la tomó una vecina y otra procede de una web sin licencia clara. La segunda sale del libro: es preferible una imagen menos a un problema de derechos. Depende de la ley aplicable; no es asesoría legal.
+Antes de doblar, abrir o arrancar, fotografía el ejemplar: cubierta, contracubierta, lomo, cortes, y cada zona afectada con una regla al lado. Anota de dónde viene, quién lo tuvo, en qué condiciones estuvo y la fecha. Si forma parte de un reclamo, guarda el ejemplar tal como está y numera los que recibas. Cada prueba destructiva (arrancar una hoja, cortar el lomo) se hace sobre un ejemplar extra, nunca sobre el único y nunca sobre un libro prestado o de biblioteca.
 
-Organiza los archivos con nombres estables: `cap01.xhtml`, `cap02.xhtml`, `img/tomate-semillero.jpg`. Un nombre que no cambia evita enlaces rotos.
+El motivo es práctico: un defecto manipulado deja de ser evidencia. Si despegas la cubierta para mirar la cola y luego la imprenta quiere examinarla, ya no sabrá si el daño era de fábrica o tuyo.
 
-### Partir de un procesador de texto sin heredar el desorden
+![Secuencia de seis pasos para diagnosticar un defecto: documentar, describir, contar, proponer causas, comprobar y prevenir](../../../assets/diagramas/clases/26-21-1.svg)
 
-La mayoría de textos llegan en un procesador de texto. El camino más corto al EPUB es limpiar el origen antes de convertir, porque todo lo que arregles allí no tendrás que repetirlo.
+La figura muestra el orden que conviene respetar. Lo importante no es la cantidad de pasos, sino que contar ejemplares y proponer varias causas ocurren antes de comprobar ninguna. Si compruebas primero tu favorita, la encontrarás plausible. El esquema deja de valer en casos donde el riesgo apremia: si hay una tirada ya en imprenta con un fallo evidente, primero se detiene la máquina y luego se investiga.
 
-Aplica estilos de encabezado a todos los títulos y no simules títulos con negrita. Usa listas automáticas en lugar de números escritos a mano. Haz las tablas como tablas con una fila de cabecera marcada como tal. Inserta las notas con la función de notas y no con superíndices manuales. Quita los saltos de línea múltiples que se usan para separar: el espacio lo dará el estilo. Declara el idioma del documento y marca los fragmentos en otra lengua. Revisa que las imágenes estén en línea con el texto, porque las flotantes suelen acabar en lugares inesperados.
+### El patrón de la tirada
 
-Después de convertir, no confíes en que el resultado conserve todo. Abre el EPUB, recorre los documentos y busca lo que la conversión pierde a menudo: clases con nombres raros, párrafos vacíos, estilos repetidos que fijan tamaños o colores, imágenes renombradas y notas sin enlace de regreso. Corrige en el origen cuando sea posible y anota qué se corrige siempre en el archivo convertido, para no olvidarlo en la siguiente versión. Si hay muchos retoques manuales, es señal de que conviene cambiar de herramienta o de plantilla.
+Un solo ejemplar dice poco. Antes de buscar causas, averigua cuántos fallan y si fallan igual. Revisa una muestra: abre varios ejemplares de cajas distintas, no solo los de arriba de la primera. No hay un tamaño de muestra universal; para un control de tirada formal existen planes de muestreo normalizados, como los de la serie ISO 2859, que la imprenta o un especialista puede aplicar. Para tu informe basta con declarar cuántos miraste y de dónde salieron.
 
-### Un calendario realista para un equipo pequeño
+![Cuatro cuadrantes que cruzan cuántos ejemplares fallan con si el defecto es constante o variable, para orientar la causa probable](../../../assets/diagramas/clases/26-21-3.svg)
 
-No hace falta un gran plan, pero sí uno honesto. Reparte las fases en sesiones con un resultado concreto cada una y deja margen para la segunda vuelta de validación y pruebas, que casi siempre es más larga de lo previsto. Si hay dos personas, una puede preparar contenido y descripciones mientras la otra construye la plantilla y el estilo con un capítulo de prueba. Ese capítulo de prueba, completo de principio a fin, es la mejor inversión inicial: descubre pronto si la conversión rompe tablas, si el lector de pantalla entiende las notas y cuánto tarda cada paso.
+La matriz resume la intuición: un defecto presente en todos los ejemplares y siempre en el mismo sitio apunta a algo fijado antes de imprimir o repetido por la máquina; uno que aparece en algunos y cambia de forma apunta a un proceso inestable o a algo posterior. No la uses como sentencia. Un archivo defectuoso puede producir síntomas que solo se ven con ciertas cubiertas o papeles, y un fallo de transporte puede dañar toda una paleta por igual. La matriz ordena las sospechas, no las confirma.
 
-Escribe también qué ocurre si te retrasas. Es preferible reducir alcance, por ejemplo dejar fuera un capítulo, que recortar las pruebas. Las pruebas son lo único que permite afirmar algo sobre el libro, y sin ellas el resto es esperanza.
+### Las etapas donde nace un defecto
 
-### Construir el paquete
+Cada etapa hereda el trabajo de la anterior. Por eso el recorrido va desde el diseño hasta el uso, y en cada capa preguntas si el síntoma pudo nacer ahí.
 
-El contenido va en documentos XHTML; el documento del paquete lista todos los archivos en el manifiesto y fija el orden de lectura en el spine; el documento de navegación contiene la tabla de contenido y los landmarks; una hoja CSS da el aspecto; y el contenedor señala dónde está el paquete. Puedes generarlo con un editor como Sigil, desde un procesador de texto con estilos y un conversor, o desde texto marcado con una herramienta de conversión. Sea cual sea la vía, abre el resultado y revísalo: ninguna herramienta adivina qué querías decir.
+![Capas de origen de un defecto, desde el diseño hasta el almacenamiento, porque cada etapa hereda lo que hizo la anterior](../../../assets/diagramas/clases/26-21-2.svg)
 
-Los metadatos generales mínimos incluyen identificador único, título, idioma y la fecha de modificación que exige EPUB 3. Añade autoría, descripción y licencia. El identificador no debe cambiar entre correcciones de la misma obra si quieres que los lectores la reconozcan.
+La capa de arriba es la más lejana del objeto físico y la que más fácilmente se olvida. Un defecto de diseño o de archivo no se arregla pidiendo a la imprenta que sea cuidadosa. La capa de abajo, el transporte y el uso, tampoco es culpa de la fábrica: un libro dejado al sol en un escaparate o apilado en una bodega húmeda cambia de forma. La limitación del esquema es que dibuja capas separadas, cuando en realidad se mezclan; el alabeo, por ejemplo, suele sumar material y ambiente.
 
-### Marcar la estructura
+### Defectos de texto e imagen cortados
 
-Cada capítulo empieza con un encabezado de primer nivel y sus apartados descienden sin saltos. Las listas son listas, las tablas tienen cabeceras marcadas, las notas tienen su semántica y sus enlaces de ida y vuelta, los términos del glosario están enlazados cuando ayuda, y cada documento declara su idioma. Una palabra en latín lleva marcado su idioma.
+Síntoma: números de página pegados al borde o cortados, textos que desaparecen en el lomo, imágenes con un filo blanco.
 
-El orden de lectura se comprueba leyendo el código en secuencia o con el lector de pantalla: los recuadros laterales deben ir donde tienen sentido, no donde el diseño los dibuja. No uses tablas para maquetar.
+Causas posibles. En el diseño, márgenes insuficientes o texto fuera de la zona de seguridad. En el archivo, falta de sangrado: la imagen llega justo al borde del formato y, con cualquier variación del corte, aparece una línea blanca. En la imposición o el plegado, el desplazamiento de las páginas interiores en pliegos plegados y cosidos a caballete, por el grosor acumulado del papel, puede hacer que las hojas centrales tengan menos margen exterior que las de fuera; se llama desplazamiento o creep y se compensa al imponer. En el corte, una guillotina desajustada.
 
-La semántica de división de los landmarks permite decir dónde empieza la lectura, dónde está el índice y dónde el glosario. Añádela en el documento de navegación y prueba que cada enlace lleve al sitio correcto.
+Cómo discriminar. Mira el mismo elemento en varias páginas y en varios ejemplares. Si el corte se mueve igual en todo el libro pero distinto entre ejemplares, apunta al guillotinado. Si el texto está siempre a la misma distancia de un borde que de por sí es pequeña, mide el archivo: el margen ya era escaso. Si el problema crece hacia el centro de un folleto grapado, piensa en desplazamiento.
 
-### Tablas, notas y glosario: los tres puntos de fricción
+El texto que se hunde en el lomo de un libro fresado tiene otra explicación habitual: el margen interior se diseñó como si el libro se abriera plano, y no lo hace. Los libros encolados sin costura pierden apertura, y cuanto más grueso el bloque, más margen interior hace falta.
 
-La tabla de cultivos del ejemplo tiene una fila de cabeceras con cultivo, mes de siembra y mes de cosecha, y una fila por planta. Márcala con celdas de cabecera y un título visible que diga qué contiene. Cuando una tabla necesita cabeceras en filas y columnas, márcalas ambas. Evita celdas combinadas si puedes: el lector de pantalla puede anunciarlas de forma confusa, y la combinación suele indicar que conviene dividir la tabla. Acompaña la tabla con una frase que adelante lo principal: «casi todo se siembra entre marzo y mayo, salvo la acelga, que admite otoño». Esa frase ayuda a todos y es una alternativa de orientación.
+### Color desviado y manchas
 
-Las notas tienen dos sentidos. El lector salta a la nota y debe poder volver exactamente donde estaba. Cada llamada tiene un identificador, y el enlace de regreso apunta a ese identificador y no al inicio del capítulo. Las notas breves pueden ir al final del capítulo; si usas la semántica adecuada, algunos lectores las muestran en ventana emergente. Comprueba ambas cosas: que la ventana funciona donde existe y que, donde no, el salto y el regreso son correctos.
+Síntoma: los colores de la cubierta o las ilustraciones no coinciden con lo esperado, hay dominantes, o dos mitades de la tirada se ven distintas.
 
-El glosario gana valor si los términos enlazan a su definición la primera vez que aparecen en cada capítulo, no siempre: demasiados enlaces cansan y hacen que un lector de pantalla anuncie «enlace» en cada frase. Márcalo como glosario en la navegación y ofrece un enlace de regreso cuando sea práctico.
+Causas posibles. En el archivo, imágenes en RGB convertidas sin control, perfiles de color erróneos, colores directos convertidos a cuatricromía sin avisar, negros compuestos con demasiada tinta que no seca. En el material, un papel estucado, offset o ahuesado cambia mucho el resultado: un mismo archivo se ve más apagado y con más ganancia de punto en papel poroso. En la impresión, densidad de tinta mal ajustada, registro deficiente (los cuatro colores no coinciden y aparecen halos en los contornos) o secado insuficiente.
 
-### Dar estilo sin estorbar
+Dos fenómenos tienen nombre propio y se confunden a menudo. El repinte es tinta que pasa de una hoja a la otra porque se apilaron antes de secar: en las páginas enfrentadas aparece una sombra invertida. El transparentado es que la impresión del reverso se ve a través del papel, por baja opacidad. Se distinguen así: el repinte es espejo de la página de enfrente; el transparentado es espejo de la página de detrás de la misma hoja. Haz la prueba con una mano sobre la hoja: una hoja negra detrás hará evidente la transparencia.
 
-Usa unidades relativas, márgenes modestos, interlineado cómodo y ningún color de texto fijo que desaparezca en tema oscuro. Evita forzar tamaños y tipografías que anulen la preferencia del lector. Las imágenes tienen un ancho máximo del cien por cien. La tabla de cultivos, si es ancha, se divide o se reorganiza. Los saltos de página se sugieren antes de cada capítulo, sabiendo que no todos los lectores los respetan.
+Contraejemplo: dos libros comprados en años distintos difieren en color. Antes de concluir que la impresión es mala, considera que puede ser otra reimpresión, otro papel, otra máquina o una exposición a la luz distinta. Compara el colofón y las fechas si el libro los incluye.
 
-### Describir las imágenes
+### Cubiertas que se curvan, laminados que se agrietan y barnices que se rayan
 
-Para cada imagen decide su función. Las decorativas se marcan como tales y se anuncian como nada. Las informativas llevan una descripción breve que diga lo que aporta en ese lugar. La tabla de cultivos no es una imagen: es una tabla real. Un esquema de riego complejo lleva texto breve y una explicación larga en el cuerpo, disponible para todos.
+Síntoma: la cubierta se abarquilla hacia dentro o hacia fuera; aparecen grietas blancas en la doblez del lomo; la película se desprende; la superficie oscura muestra cada huella y cada rasguño.
 
-Registra las descripciones en un documento con la imagen, la función, el texto y quién lo revisó. Ese registro permite revisarlas en bloque y detectar repeticiones, como «foto de planta» en tres sitios.
+El alabeo suele ser un desequilibrio de humedad y tensiones entre las dos caras. Un laminado solo por un lado, combinado con un ambiente que cambia, hace que una cara absorba agua y se expanda más que la otra. La dirección de fibra influye mucho, y también el almacenamiento. La grieta en la doblez suele indicar una cartulina con la fibra atravesada al lomo, un hendido (la marca previa que facilita doblar) insuficiente o ausente, o una película poco flexible. El desprendimiento del laminado puede deberse a tinta mal curada antes de laminar o a presión y temperatura mal ajustadas. Los rasguños en negro mate no son siempre un defecto: es una propiedad conocida de ciertos acabados, y la pregunta correcta es si se eligió sabiéndolo.
 
-### La navegación como primer documento de prueba
+### La dirección de fibra: el concepto que más explica
 
-Antes de escribir metadatos, revisa la navegación a fondo, porque es lo primero que un lector usa y lo primero que falla tras cambiar nombres de archivos. La tabla de contenido debe reflejar la jerarquía real de encabezados, con un nivel suficiente para consultar: en un manual, los apartados importan tanto como los capítulos. Si el libro tiene versión impresa o referencias por página, añade una lista de páginas y declara de dónde salen los números; si no la tiene, no inventes páginas.
+El papel fabricado en máquina no es igual en todas las direcciones. Las fibras tienden a alinearse con la dirección en que avanza la banda durante la fabricación. El papel se dobla más fácil a lo largo de la fibra y se expande más a través de ella cuando absorbe humedad. En un libro, la recomendación habitual es que la fibra corra paralela al lomo, tanto en el interior como en la cubierta. Así las hojas se abren mejor y las variaciones de humedad producen menos ondulación y tensión en la cola.
 
-Los landmarks señalan la portada, la tabla de contenido y el comienzo del cuerpo. Pruébalos en un lector que los muestre. Luego recorre cada entrada de la tabla de contenido con el teclado, una por una, y anota las que no lleven al título correcto. Es una tarea aburrida y muy rentable: en un libro de cinco capítulos son pocos minutos, y evita la queja más común. Repite la comprobación después de cualquier cambio de nombre de archivo o de identificador.
+Cuando la fibra queda atravesada, el libro tiende a resistirse a abrirse, las hojas se ondulan, el lomo acumula tensión y puede agrietarse o soltar hojas. Para comprobarlo sin instrumentos puedes usar un ejemplar sacrificable: corta una tira de una hoja en cada sentido y sostén las dos por un extremo; la que se dobla menos tiene la fibra a lo largo. Otra pista es humedecer ligeramente un recorte: se curva en torno a un eje paralelo a la fibra. Estas pruebas son orientativas. La confirmación corresponde al proveedor o a la imprenta, que conocen cómo cortaron la hoja.
 
-### Declarar metadatos de accesibilidad
+¿Por qué ocurre el error? Porque cambiar la orientación puede permitir más páginas por pliego y menos desperdicio. Es un conflicto real entre costo y calidad, y conviene que esté escrito en la especificación: «fibra paralela al lomo» es una línea corta que evita discusiones largas.
 
-El bloque de metadatos se escribe al final, cuando sabes lo que es cierto. Según la especificación EPUB Accessibility, se requieren modos de acceso, características y peligros, y se recomiendan un resumen y los modos suficientes. Para nuestro libro sería, de forma ilustrativa:
+### Hojas sueltas y lomos que se abren
 
-```xml
-<meta property="schema:accessMode">textual</meta>
-<meta property="schema:accessMode">visual</meta>
-<meta property="schema:accessModeSufficient">textual</meta>
-<meta property="schema:accessibilityFeature">alternativeText</meta>
-<meta property="schema:accessibilityFeature">structuralNavigation</meta>
-<meta property="schema:accessibilityFeature">tableOfContents</meta>
-<meta property="schema:accessibilityHazard">none</meta>
-<meta property="schema:accessibilitySummary">Texto que fluye, con encabezados, tabla de contenido y descripciones de las imágenes informativas. Sin audio ni video.</meta>
-```
+Síntoma: páginas que se desprenden, lomo que cruje o se parte, bloque que se separa de la cubierta.
 
-Cada línea es una afirmación que debes poder defender. «Textual» como modo suficiente significa que se puede comprender el libro solo leyendo texto, incluidas las alternativas de imágenes. Si una figura solo se entiende viéndola, no es cierto. Los valores de los vocabularios se consultan en su documentación vigente.
+En el fresado encolado, las hojas se cortan en el lomo, se rasca la superficie para exponer fibra y se aplica cola que sujeta el bloque y la cubierta. Las causas posibles se agrupan así. Fresado insuficiente o sucio: la cola no penetra. Cola aplicada a temperatura inadecuada o en capa demasiado delgada o desigual. Tiempo de fraguado insuficiente antes de cortar o empacar. Cola poco adecuada para ese papel: los papeles estucados y muy satinados agarran peor. Fibra atravesada. Bloque demasiado grueso para el método. Y, en el uso, forzar la apertura a golpes o exponerlo a calor o frío extremos.
 
-Si vas a declarar conformidad, la especificación define un patrón para el valor de conformidad que indica la versión de EPUB Accessibility y el nivel de WCAG, y exige indicar quién evaluó. No declares conformidad si no evaluaste todos los criterios que implica: es preferible describir lo que comprobaste.
+Las colas termofusibles (hot-melt, habitualmente a base de EVA) y las de poliuretano reactivo (PUR) se comportan distinto. La PUR suele ofrecer más flexibilidad y resistencia a temperaturas, y por eso se propone para papeles difíciles o libros de uso intensivo, pero tarda más en curar, cuesta más y requiere equipo específico. No conviertas esto en regla: un libro fresado con hot-melt bien ejecutado puede durar muchos años.
 
-### Validar
+En los libros cosidos el síntoma es otro: cuadernillos enteros que se sueltan, hilos rotos o páginas centrales abiertas. Allí conviene mirar el número de puntadas, la tensión del hilo y el encolado posterior.
 
-Ejecuta EPUBCheck con su versión anotada. Lee cada mensaje, distingue errores de advertencias y corrige en el origen. Vuelve a validar. No cierres la fase con errores, y decide qué haces con cada advertencia: corregir o justificar.
+### Orden y orientación de páginas
 
-Después, un comprobador automático de accesibilidad para EPUB, como Ace by DAISY, ayuda a detectar imágenes sin alternativa, problemas de navegación o metadatos ausentes. Lee sus informes como indicios, no como veredicto. Una herramienta automática no sabe si una descripción es correcta, si el orden tiene sentido o si el libro es cómodo.
+Síntoma: páginas repetidas, faltantes, invertidas o en desorden.
 
-![Tres niveles de evidencia anidados: validación del formato, comprobación automática de accesibilidad y prueba con personas y lector de pantalla](../../../assets/diagramas/clases/26-21-3.svg)
+Casi siempre es un error de alzado (la reunión de los pliegos en orden), de plegado o de imposición. Se distingue mirando cuadernillos completos: si falta o se repite un bloque entero de 16 o 32 páginas, es alzado; si las páginas de un mismo pliego están barajadas, la imposición o el plegado; si la numeración salta solo en el archivo, el error está en la maqueta. El número de páginas de un cuadernillo depende del formato y de la máquina, así que confírmalo.
 
-La figura ordena las tres comprobaciones. La validación responde «¿está bien formado?»; la automática, «¿hay fallos evidentes?»; la prueba de uso, «¿se puede leer?». Cada nivel puede pasar mientras el superior falla. Deja de valer si piensas que la prueba de uso reemplaza a las de abajo: un libro que alguien logra leer puede seguir teniendo errores de formato que lo rechacen en una tienda.
+Muchas imprentas imprimen en el lomo de cada cuadernillo una pequeña marca escalonada que, una vez alzado correctamente, forma una diagonal. Sirve para detectar saltos antes de encuadernar. Si en tu ejemplar aún se ve parte de ella, es una pista excelente.
 
-### Leer el informe de EPUBCheck sin perderse
+### Lomos torcidos y títulos desplazados
 
-Cuando EPUBCheck devuelve veinte mensajes, el orden importa. Muchos errores son consecuencia de uno solo: un archivo ausente en el manifiesto genera además quejas de enlaces que apuntan a él. Empieza por los errores de estructura del paquete y del contenedor, sigue con los de los documentos de contenido y deja las advertencias para el final. Tras cada tanda de correcciones, vuelve a validar, porque pueden aparecer errores nuevos que antes quedaban ocultos.
+Síntoma: el título del lomo cae hacia la portada o la contraportada, la franja de color no coincide con la arista.
 
-Anota cada mensaje con su código, el archivo, la causa y la corrección. Ese registro, además de ser evidencia, te enseña qué errores produce tu herramienta de conversión y permite prevenirlos en la siguiente edición. Para las advertencias, escribe la decisión: «se corrige» o «se acepta porque...», con una razón que no sea «no molesta». Si no entiendes un mensaje, busca su código en la documentación del proyecto antes de ignorarlo.
+Causas posibles: el ancho de lomo del archivo no coincide con el grosor real del bloque, sea porque cambió el papel o el número de páginas, o porque se calculó con un volumen supuesto; el plegado de la cubierta quedó desplazado; o la tolerancia normal del proceso supera el margen que diste al diseño. Un lomo estrecho con texto grande y un borde de color que termina exactamente en la arista son diseños frágiles: cualquier variación pequeña se ve.
 
-### Probar con tareas
+Para discriminar, mide el grosor real del bloque y compáralo con el usado para la cubierta. Si el archivo decía 14 mm y el bloque mide 16, la causa está en el cálculo o en un cambio no comunicado. Si el archivo coincide y algunos ejemplares se desvían hacia un lado y otros hacia otro, es variación de máquina.
 
-Define un recorrido de tareas que cubra lo difícil: ir al capítulo tres desde el índice; encontrar el apartado sobre riego; escuchar la descripción de la imagen del semillero; leer la tabla y decir qué se siembra en primavera; abrir una nota y volver; buscar un término en el glosario. Ejecútalo con lector de pantalla, con teclado y con letra grande, en tres lectores distintos. Anota resultado, versión, aparato y fecha.
+### Hipótesis que se puedan refutar
 
-Si puedes, invita a una persona usuaria de tecnología de apoyo, con consentimiento, tareas claras y compensación justa. Observa sin explicar. La primera vez que alguien se pierde en tu libro aprendes más que con cualquier herramienta.
+Una hipótesis útil hace una predicción que podría fallar. «La cola es mala» no predice nada. «La cola no penetró porque el fresado fue insuficiente» predice que, al abrir un ejemplar sacrificable, el borde de las hojas sueltas estará liso y sin rascado. Si lo ves rascado y con restos de cola bien anclados, la hipótesis pierde fuerza.
 
-### Elegir los tres lectores
+Exígete siempre dos hipótesis en etapas distintas. Para las hojas sueltas: fresado deficiente (encuadernación) y fibra atravesada (material). Para el título desplazado: cálculo de lomo equivocado (archivo) y plegado desviado (acabado). Tener dos te obliga a buscar lo que las separa.
 
-Tres lectores iguales no prueban tres cosas. Elige al menos uno de escritorio y uno móvil, y si es posible motores o sistemas distintos, porque las diferencias aparecen ahí. Incluye el que probablemente use tu público y uno que permita probar a fondo la accesibilidad. Anota la versión de cada uno y del sistema, porque una actualización puede cambiar el resultado entre la primera y la última prueba.
+También conviene distinguir causa de condición. La fibra atravesada puede ser una condición que vuelve frágil al libro, y el calor de un escaparate el detonante que la rompe. Un informe que solo nombra el detonante deja intacta la fragilidad.
 
-Con el lector de pantalla, aprende antes los gestos o atajos básicos: leer siguiente, saltar por encabezados, listar enlaces y leer una tabla. Sin ellos, atribuirás al libro problemas que son de manejo. Dedica media hora a un libro que sepas bien construido antes de probar el tuyo; así tendrás una referencia de cómo debe sonar.
+### Certeza declarada
 
-Cuando un problema aparece en un solo lector, repite la prueba con un archivo mínimo que contenga solo ese elemento. Si persiste, está en el programa; si desaparece, está en algo de tu libro que interactúa con él.
+Acompaña cada conclusión con un grado: «confirmada» (hay evidencia directa, como un ancho de lomo medido distinto del archivo), «probable» (varias señales coinciden y se descartaron alternativas), «posible» (compatible, sin descarte) o «desconocida». Escribir «probable» no es debilidad; es honestidad. Una imprenta toma más en serio un informe que reconoce sus límites que uno que afirma sin pruebas.
 
-### Corregir sin romper
+### Del diagnóstico a la prevención
 
-![Ciclo de cinco pasos para corregir un fallo: reproducir, localizar la causa, arreglar en el origen, validar y volver a probar las tareas afectadas](../../../assets/diagramas/clases/26-21-2.svg)
+Cada causa debe terminar en una acción con un responsable y un momento. Si la causa fue el margen interior, la acción es corregir la plantilla de maquetación antes de la próxima tirada. Si fue un lomo mal calculado, pedir a la imprenta el grosor confirmado con muestra de papel y actualizar el archivo de cubierta si cambia el número de páginas. Si fue la cola, pactar el tipo de encuadernación y una prueba de apertura en la recepción. Si fue el almacenamiento, cambiar el lugar donde se guardan las cajas. «Tener más cuidado» no es una medida: nadie puede comprobar que se cumplió.
 
-El ciclo de la figura evita el hábito de parchear el archivo de salida, que se pierde en la siguiente regeneración. La causa se arregla donde nació: en el texto, en el estilo, en la plantilla o en el dato. Después se valida y se repiten las tareas afectadas y sus vecinas. Deja de valer cuando el origen es del programa de lectura: entonces se documenta y se busca un diseño que no dependa de esa función.
+### Comunicar el problema
 
-### Priorizar lo que queda
+Un reclamo eficaz describe, adjunta y pregunta. Describe el síntoma y el alcance, adjunta fotos con escala, el número de ejemplares revisados y la especificación o prueba acordada, y pregunta por datos que solo la imprenta tiene: lote de cola, orientación de la fibra, condiciones de secado, registro de la máquina. Evita afirmar la causa antes de conocerla. Los plazos para reclamar y lo que cubre cada parte dependen de tu contrato y de la ley aplicable; no es asesoría legal, y conviene leer las condiciones generales antes de firmar el pedido, además de revisar los ejemplares apenas lleguen.
 
-Rara vez se arregla todo a la vez. Ordena los hallazgos según dos preguntas: ¿impide acceder al contenido? y ¿a cuántas personas afecta? Primero, lo que bloquea, como un capítulo que no se abre o una imagen informativa sin descripción. Después, lo que dificulta mucho, como una tabla que se anuncia sin cabeceras. Por último, lo que molesta, como un margen poco cómodo. Un fallo que afecta a pocos pero les impide leer va por delante de una molestia general.
+### Lo que la autopsia no puede decir
 
-Cada pendiente lleva responsable, fecha prevista y la alternativa mientras tanto. Publicar con pendientes es aceptable si están declarados y si ninguno impide usar el libro; publicar con un bloqueo no lo es, y en ese caso se retrasa la entrega.
-
-### El informe y la trazabilidad
-
-El informe no es un adorno. Contiene: título y versión; alcance; herramientas y versiones; lectores y aparatos; tareas; resultados por tarea; errores y advertencias de la validación y su tratamiento; lo no probado; metadatos declarados; y responsable y fecha. Incluye una tabla de cambios entre versiones.
-
-Guarda el archivo final, las fuentes, los permisos, el registro de descripciones y el informe juntos, con copia de seguridad. Si publicas una corrección, sube una versión con fecha y repite las pruebas que correspondan.
-
-### Declaración de uso de IA
-
-Si usaste IA para sugerir descripciones, corregir texto, generar código o imágenes, decláralo con la plantilla del repositorio: qué herramienta, para qué tarea, qué revisó una persona y qué no. La IA puede inventar detalles de una foto o describir lo que no está. La revisión humana es obligatoria, y en el proyecto es parte del criterio de aceptación. No subas a servicios externos material inédito o datos personales sin autorización.
-
-### Entregar pensando en quien recibe
-
-La carpeta de entrega debe poder abrirla alguien que no estuvo en el proyecto. Incluye un archivo breve de lectura inicial que diga qué es cada cosa: el EPUB final y su versión, el informe de pruebas, el registro de descripciones, los permisos y la declaración de IA. Usa nombres claros y sin fechas ambiguas, por ejemplo `huertos-v1.0.epub`. Añade cómo reportar un problema, con un canal accesible.
-
-Comprueba la carpeta copiándola a otro equipo y abriendo el EPUB desde allí. Parece una precaución excesiva hasta que descubres que un archivo quedó enlazado a una carpeta de tu ordenador o que la versión entregada no era la última validada. Una comprobación de cinco minutos protege todo el trabajo anterior y permite que otra persona continúe el libro sin adivinar.
-
-### Cuando algo no cumple
-
-No todo proyecto llega a cumplirlo todo. Si un punto no se puede resolver, se declara: qué falta, por qué, a quién afecta, qué alternativa existe y cuándo se revisará. Un proyecto con un punto pendiente y bien declarado vale más que uno que lo oculta. Lo que no puedes hacer es marcarlo como aprobado.
+Un solo ejemplar rara vez prueba la causa de una tirada. No puedes medir desde tu mesa la temperatura de la cola del día de la producción. Muchas pruebas concluyentes (resistencia de las hojas a la tracción, pruebas de flexión de páginas, análisis de la cola) requieren un laboratorio o equipo especializado. Declara esas fronteras en tu informe en lugar de rellenarlas con suposiciones.
 
 ## Ejemplo guiado
 
-### Caso: el manual de huertos
+Caso ficticio: la novela de Julián Vera, con 288 páginas, rústica fresada, cubierta laminada mate.
 
-Todo es ficticio. Valentina escribe la hoja de alcance: cinco capítulos, ocho imágenes, una tabla, seis notas, un glosario, licencia abierta, sin audio. Criterio de aceptación copiado del proyecto.
+### Paso 1: documentar y describir
 
-**Fase de contenido.** El grupo cierra el texto un lunes. Una foto sin licencia se reemplaza por un dibujo de Claudio Gil, un vecino inventado, con permiso escrito.
+Julián fotografía los cinco ejemplares devueltos con una regla y los numera. Escribe:
 
-**Fase de estructura.** En el origen, los títulos estaban hechos con negrita y tamaño mayor. Se cambian a estilos de encabezado. Antes y después en el código:
+«Ejemplar 1: hojas 71 a 74 (páginas 141 a 148) separadas; borde del lomo liso, sin fibras adheridas. Ejemplar 2: una hoja separada (páginas 143 a 144); borde liso. Ejemplar 3: cubierta curvada hacia fuera unos 9 mm en el borde delantero, medida con el libro apoyado en mesa. Ejemplares 1 a 5: título del lomo desplazado hacia la portada entre 1 y 2 mm.»
 
-> Antes: `<p class="titulo">Riego</p>`
->
-> Después: `<h2>Riego</h2>`
+Fíjate en que no dice por qué. Tampoco dice «pegado defectuoso».
 
-**Fase de estilo.** La tabla de seis columnas se corta en el teléfono. Se divide en dos tablas por temporada.
+### Paso 2: contar
 
-**Fase de descripciones.** Primera versión de la imagen del semillero: «Foto de un semillero». Revisada: «Semillero de tomate con dos hojas verdaderas en cada maceta: momento de trasplantar». La segunda dice por qué está ahí la foto.
+Pide a la librería que abra diez ejemplares de otra caja y a su almacén que revise veinte de tres cajas distintas. Resultado ficticio: en los treinta, el título está desplazado en la misma dirección; dos más tienen una hoja suelta en la zona media; ninguno de los del almacén presenta curvatura, pero sí dos de los de la librería, que estuvieron en un escaparate con sol.
 
-**Fase de validación.** El primer informe de EPUBCheck, ficticio, muestra dos errores: un identificador duplicado en dos capítulos y un archivo referenciado que no figura en el manifiesto. Se corrigen en el origen y la segunda validación no muestra errores, con una advertencia que se justifica por escrito.
+Ese reparto ya separa problemas. El desplazamiento es sistemático. Las hojas sueltas aparecen en una minoría y en la misma zona. La curvatura parece ligada al sitio.
 
-**Fase de pruebas.** El lector de pantalla de la autora anuncia la nota pero, al volver, salta al principio del capítulo. Se revisan los enlaces: el enlace de regreso apuntaba al encabezado. Se corrige. En el tercer lector, el glosario funciona pero las notas no se abren en ventana; se documenta como comportamiento del programa.
+### Paso 3: hipótesis
 
-El informe de resultados, inventado, resume:
+Para el lomo: H1, el ancho usado en la cubierta no coincide con el bloque real; H2, la cubierta se plegó desplazada. Para las hojas: H3, fresado o aplicación de cola deficiente en un tramo; H4, fibra atravesada. Para la curvatura: H5, sol y humedad sobre laminado de una sola cara; H6, fibra atravesada en la cubierta.
 
-| Tarea | Lector A | Lector B | Lector C |
-| --- | --- | --- | --- |
-| Ir al capítulo 3 | Correcto | Correcto | Correcto |
-| Leer la tabla | Correcto | Correcto | Cabeceras no anunciadas |
-| Nota y regreso | Correcto tras cambio | Correcto | Sin ventana emergente |
-| Descripción de imagen | Correcta | Correcta | Correcta |
+### Paso 4: comprobar
 
-El problema de las cabeceras en el lector C queda como pendiente: se documenta, se prueba un marcado alternativo y, si no mejora, se avisa en la ficha.
+Julián revisa el archivo de cubierta: se usó un lomo de 16 mm. Mide el bloque de diez ejemplares sin la cubierta considerada y obtiene alrededor de 18 mm. Revisa el correo con la imprenta: al final de la producción se cambió a un papel ahuesado de mayor volumen. H1 queda confirmada. H2 pierde fuerza porque la desviación es consistente con la mitad de la diferencia de grosor.
 
-**Fase de entrega.** La nota final del informe: «Validado sin errores con la versión de EPUBCheck indicada. Probado en tres lectores; una limitación documentada en uno. No se declara conformidad formal porque no se evaluaron todos los criterios; sí se describen las características comprobadas».
+Para las hojas, sacrifica un ejemplar de los dos nuevos: el fresado presenta una franja lisa en la zona central del lomo, como si la herramienta no hubiera rascado allí. Es compatible con H3. Luego hace la prueba de tiras con el papel interior: la fibra corre paralela al lomo, así que H4 pierde fuerza para el interior. H3 queda como probable.
 
-### Segundo caso: cuando la persona usuaria encuentra algo nuevo
+Para la curvatura, el ejemplar del almacén guardado en sombra está plano; el de escaparate, curvado. La prueba de tiras en la cartulina sugiere fibra paralela al lomo, de modo que H6 pierde fuerza. H5 queda como probable.
 
-Carolina Ibáñez, voluntaria inventada que usa lector de pantalla a diario, prueba el manual con la tarea «di qué se siembra en primavera». La tabla pasa la validación, el comprobador automático no la señala y en la prueba de Valentina funcionó. Carolina tarda cinco minutos porque la tabla, dividida en dos, se llama «Tabla» las dos veces y no sabe cuál es cuál. La corrección es un título distinto para cada una, «Siembra de primavera y verano» y «Siembra de otoño e invierno». Tres líneas de cambio y un problema que ninguna herramienta habría detectado.
+### Paso 5: antes y después
 
-Valentina agradece, registra el hallazgo, corrige en el origen, valida y repite la tarea. En el informe aparece con la forma: hallazgo, evidencia (lo que se oyó), causa, cambio y resultado de la repetición.
+El primer borrador de reclamo de Julián decía: «Los libros salieron mal por cola de mala calidad. Exijo reposición total». La versión revisada dice:
 
-### Segunda revisión: los metadatos
+«Recibimos devoluciones de la novela entregada en la fecha del albarán. Revisamos 35 ejemplares de cuatro procedencias. El título del lomo está desplazado en todos: el archivo de cubierta usó 16 mm y el bloque mide cerca de 18 tras el cambio de papel; entendemos que debimos actualizar el archivo y queremos confirmar cuándo se comunicó el cambio. Cuatro ejemplares presentan hojas sueltas en la zona media; en uno observamos una franja sin fresar. Les pedimos revisar el ajuste de la fresadora y el lote, e indicarnos si conservan registro. Adjuntamos fotos con escala.»
 
-Una integrante propone añadir «MathML» y «ttsMarkup» porque «suena completo». Valentina pregunta qué fórmulas hay. Ninguna. Se eliminan ambos. La regla: cada valor apunta a algo comprobable en el libro.
+La segunda versión reconoce la parte propia, separa los problemas y pide datos concretos. Eso abre la conversación en lugar de cerrarla.
 
-### Tercer momento: el cambio de última hora
+### Paso 6: prevenir
 
-La víspera de la entrega, un vecino pide añadir un párrafo sobre plagas con una foto. Valentina acepta solo con la condición de repetir las comprobaciones que toca. Añade el texto en el origen, incorpora la imagen con su licencia, redacta su descripción, regenera, valida y abre el capítulo en los tres lectores. Descubre que la conversión ha perdido el idioma marcado en un nombre científico de otro capítulo, porque al regenerar se aplicó una plantilla antigua. Lo corrige y revisa de nuevo los metadatos. El episodio deja una regla en su informe: «ningún cambio se entrega sin validar y sin repetir las tareas vecinas». La regresión apareció lejos de lo que se había tocado, que es exactamente por lo que se vuelve a probar.
+Acciones: (a) la plantilla de cubierta solo se cierra cuando la imprenta confirma por escrito el grosor con el papel definitivo; (b) todo cambio de papel dispara una revisión de cubierta; (c) al recibir la tirada, abrir a 180 grados diez ejemplares de cajas distintas y revisar lomo y alineación; (d) indicar a las librerías que eviten la exposición directa al sol.
 
 ## Práctica
 
-Duración: entre ocho y doce horas repartidas. Materiales: un texto breve propio o de licencia abierta (cuatro a seis capítulos, imágenes, una tabla, notas), un editor de EPUB o un conversor, EPUBCheck, un comprobador automático, un lector de pantalla y tres aplicaciones de lectura.
+Taller de unas dos horas y media.
 
-1. **Alcance (45 minutos).** `alcance.md` con contenido, exclusiones, criterio de aceptación, responsables y fechas.
-2. **Contenido y derechos (60 minutos).** Texto cerrado y `permisos.md`.
-3. **Estructura y estilo (3 horas).** Capítulos, navegación, glosario, CSS. Primera validación.
-4. **Imágenes y metadatos (90 minutos).** `descripciones.md` y bloque de metadatos.
-5. **Validación y corrección (90 minutos).** Guarda el primer y el último informe de EPUBCheck.
-6. **Pruebas (2 horas).** Tareas en tres lectores y con lector de pantalla. Entrega `informe-pruebas.md`.
-7. **Cierre (45 minutos).** `declaracion-ia.md`, carpeta `entrega/` con el EPUB final y la lista de verificación firmada.
+Materiales: un libro con algún defecto visible (de tu casa, de saldos, de una caja de descartes; nunca de biblioteca ni prestado), regla o calibre, cámara o teléfono, lápiz, un cuaderno, y si es posible un segundo ejemplar del mismo título. Si no tienes ninguno, construye un caso ficticio con datos inventados y señalados como tales.
+
+1. (15 minutos) Fotografía el ejemplar completo y cada defecto con escala. Guarda las imágenes en una carpeta llamada `evidencia-autopsia`.
+2. (25 minutos) Redacta la descripción sin ninguna palabra causal. Si aparece «porque», «por culpa» o «mal hecho», reescribe.
+3. (20 minutos) Cuenta: revisa otros ejemplares si puedes y anota cuántos viste; si solo tienes uno, escríbelo y explica qué no puedes concluir.
+4. (30 minutos) Para cada defecto, escribe dos hipótesis en etapas distintas y la observación que descartaría cada una.
+5. (30 minutos) Comprueba lo que se pueda sin destruir; si destruyes, hazlo en el ejemplar extra. Anota resultados contrarios a tu favorita.
+6. (20 minutos) Cierra con causa probable, grado de certeza y al menos dos medidas preventivas verificables.
+
+Entregables: `autopsia-libro.md` con la carpeta de fotos y una `lista-recepcion.md` de cinco comprobaciones que harías al recibir una tirada.
 
 ## Ejercicios
 
-**1. Criterios verificables.** Reescribe tres criterios vagos («se ve bien», «es accesible», «está correcto») como tareas con resultado. *Criterio:* cada uno se puede ejecutar por otra persona. *Pista:* añade qué, dónde, con qué y qué esperas.
+### Ejercicio 1: separar síntoma y causa
 
-**2. Puertas.** Define la condición de salida de cada fase. *Criterio:* ninguna es subjetiva. *Solución orientativa:* «texto cerrado: nadie cambia sin registrar».
+Reescribe estas frases dejando solo la observación: «La imprenta escatimó en tinta», «Las páginas se caen por la cola barata», «El diseñador no supo hacer el lomo».
 
-**3. Error en el origen.** Un enlace de nota falla tras regenerar. Describe cómo corregirlo sin perderlo. *Criterio:* el arreglo queda en la fuente. *Pista:* parchear la salida no sirve.
+Criterio de aceptación: cada reescritura incluye qué se ve, dónde y cuánto, sin atribuir intención ni causa. Pista: pregunta «¿qué vería otra persona con el libro en la mano?».
 
-**4. Metadatos.** Para un libro con imágenes sin descripción en dos capítulos, redacta el bloque honesto. *Criterio:* no declara lo que falta y el resumen lo dice.
+### Ejercicio 2: elegir la etapa
 
-**5. Informe mínimo.** Con cinco hallazgos inventados, redacta la sección de resultados. *Criterio:* cada hallazgo con evidencia y acción.
+Para cada síntoma indica dos etapas posibles: filo blanco en el borde de una imagen a sangre; rojo apagado en toda la tirada; un cuadernillo repetido.
 
-**6. Revisión cruzada.** Intercambia tu EPUB con otra persona o revísalo tras una pausa de un día con la lista. *Criterio:* al menos tres observaciones nuevas, o la razón por la que no las hubo.
+Criterio de aceptación: dos etapas por síntoma con una observación que las separe. Solución comentada: el filo blanco puede venir del archivo sin sangrado (aparece siempre en el mismo borde del archivo) o del corte (varía entre ejemplares). El rojo apagado, de la conversión o del papel; compara con la prueba firmada. El cuadernillo repetido apunta a alzado, o a un archivo con páginas duplicadas; revisa la maqueta.
+
+### Ejercicio 3: leer un patrón
+
+Ficticio: de 50 ejemplares, 3 tienen la cubierta rayada, con rayas en lugares distintos. Indica qué etapa sospechas y qué verificarías.
+
+Criterio de aceptación: nombras manipulación o transporte como sospecha principal y propones comprobar el embalaje, sin descartar un acabado frágil. Pista: el patrón variable y minoritario es la clave.
+
+### Ejercicio 4: hipótesis refutable
+
+Convierte «el papel es malo» en una hipótesis con predicción. Criterio de aceptación: incluye una propiedad concreta (opacidad, fibra, superficie) y una observación que podría contradecirla. Ejemplo de solución: «el papel tiene poca opacidad; si fuera así, al poner una hoja sobre una superficie negra veré el texto del reverso con claridad; si no lo veo, descarto».
+
+### Ejercicio 5: reclamo
+
+Redacta un reclamo de unas 150 palabras sobre un defecto ficticio. Criterio de aceptación: describe, cuenta, adjunta, referencia lo acordado y pregunta; no asigna culpa sin evidencia.
+
+### Ejercicio 6: prevención
+
+Toma una causa y diseña un control que la habría detectado antes de la tirada. Criterio de aceptación: dice quién, cuándo y con qué medida se comprueba. Pista: una prueba de máquina o una maqueta en blanco del lomo suele servir para problemas de grosor y apertura.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Los arreglos desaparecen | Se editó la salida y se regeneró | Corregir en la fuente |
-| Metadatos que no coinciden | Se escribieron al principio y no se actualizaron | Escribirlos al final y revisarlos tras cambios |
-| Cero errores y libro incómodo | Se probó solo el formato | Añadir pruebas de uso |
-| Texto alternativo genérico | Se completó por cumplir | Describir la función y revisar en bloque |
-| Alcance que crece | No se fijó antes | Anotar ideas para otra edición |
-| Fuente incrustada sin licencia | Se supuso permiso | Verificar la licencia y guardar prueba |
-| Informe sin versiones | Prisa | Registrar herramientas y fechas |
+| Culpar al primer sospechoso | La causa visible parece suficiente | Exigir dos hipótesis en etapas distintas |
+| Informe sin medidas | Se describe con adjetivos | Incluir milímetros, páginas y número de ejemplares |
+| Conclusión desde un solo ejemplar | No se preguntó por el patrón | Revisar una muestra de cajas distintas |
+| Evidencia destruida | Se manipuló antes de fotografiar | Documentar primero y usar un ejemplar extra |
+| Medidas vagas | Se escribe «más cuidado» | Definir una comprobación con responsable |
+| Olvidar el propio archivo | Se asume que la fábrica falló | Revisar la especificación y el PDF enviado |
+| Confundir preferencia con defecto | No hay referencia acordada | Comparar con prueba firmada y tolerancias |
 
-El error más grave es declarar un resultado que no se obtuvo, sea «validado» o «accesible». El segundo, no poder repetir las pruebas: sin versiones y tareas, el informe es una opinión.
+El error más grave es el primero, porque contamina todos los demás: quien ya sabe la causa deja de medir y de contar. El segundo más grave es olvidar el propio archivo; revisar lo que enviaste cuesta unos minutos y a veces cambia el diagnóstico por completo.
 
 ## Autoevaluación
 
-**1. ¿Qué incluye el criterio de aceptación del proyecto?**
+1. ¿Por qué se describe el síntoma antes de proponer causas?
 
 <details><summary>Respuesta</summary>
 
-EPUBCheck sin errores, recorrido de tareas con lector de pantalla, funcionamiento en tres lectores, metadatos veraces, informe y declaración de IA.
+Porque una causa incluida en la descripción sesga lo que se observa después y hace que se busquen solo confirmaciones.
 
 </details>
 
-**2. ¿Por qué corregir en el origen?**
+2. ¿Qué sugiere que todos los ejemplares tengan el mismo desplazamiento del título?
 
 <details><summary>Respuesta</summary>
 
-Porque la salida se regenera y un parche se perdería, y porque así la causa queda resuelta.
+Una causa sistemática, como un ancho de lomo erróneo en el archivo o un ajuste de máquina mantenido; no un accidente de transporte.
 
 </details>
 
-**3. ¿Qué no detecta un comprobador automático?**
+3. ¿Cómo distingues repinte de transparentado?
 
 <details><summary>Respuesta</summary>
 
-Si las descripciones son correctas, si el orden tiene sentido y si el libro es usable.
+El repinte reproduce en espejo la página enfrentada; el transparentado muestra el reverso de la misma hoja.
 
 </details>
 
-**4. ¿Cuándo es cierto el modo suficiente textual?**
+4. ¿Por qué la dirección de fibra influye en hojas sueltas y ondulaciones?
 
 <details><summary>Respuesta</summary>
 
-Cuando el contenido se comprende solo con texto, incluidas las alternativas de las imágenes.
+El papel se expande más a través de la fibra y se dobla mejor a lo largo; con fibra atravesada, la apertura y la humedad generan más tensión en el lomo.
 
 </details>
 
-**5. ¿Por qué no declarar conformidad formal en el ejemplo?**
+5. ¿Qué hace que una hipótesis sea útil?
 
 <details><summary>Respuesta</summary>
 
-Porque no se evaluaron todos los criterios que implica; se describieron las características comprobadas.
+Que predice una observación concreta que podría contradecirla.
 
 </details>
 
-**6. ¿Qué es una puerta de fase?**
+6. ¿Qué diferencia hay entre causa condicionante y detonante?
 
 <details><summary>Respuesta</summary>
 
-Una condición verificable que debe cumplirse antes de pasar a la siguiente fase.
+La condicionante vuelve frágil al libro (fibra atravesada); el detonante produce la rotura (calor o apertura forzada). Hay que atender a ambas.
 
 </details>
 
-**7. ¿Qué debe decir la declaración de IA?**
+7. ¿Cuándo es honesto escribir «probable»?
 
 <details><summary>Respuesta</summary>
 
-Herramienta, tarea, qué revisó una persona y qué no, sin atribuir a la IA el papel de fuente.
+Cuando varias señales coinciden y se descartaron alternativas razonables, pero falta evidencia directa.
 
 </details>
 
-**8. ¿Qué haces con un fallo que es del lector y no de tu archivo?**
+8. ¿Qué medida preventiva sirve ante un cambio de papel?
 
 <details><summary>Respuesta</summary>
 
-Documentarlo, intentar un diseño que no dependa de la función, avisar al lector y, si procede, informar al proveedor.
+Recalcular el lomo con el dato confirmado del proveedor y revisar la cubierta antes de imprimirla.
 
 </details>
 
@@ -366,81 +353,72 @@ Documentarlo, intentar un diseño que no dependa de la función, avisar al lecto
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Alcance | scope | Lo que el proyecto incluye y excluye |
-| Criterio de aceptación | acceptance criterion | Condición comprobable para dar por terminado |
-| Puerta de fase | phase gate | Condición para pasar a la siguiente fase |
-| Fuente única | single source | Origen desde el que se genera el libro |
-| Trazabilidad | traceability | Posibilidad de saber qué cambió, cuándo y por qué |
-| Manifiesto | manifest | Lista de los archivos de la publicación |
-| Spine | spine | Orden de lectura de los documentos |
-| Modo de acceso suficiente | access mode sufficient | Combinación de modos con la que se comprende todo |
-| Regresión | regression | Fallo nuevo en algo que antes funcionaba |
+| Defecto | defect | Diferencia entre el objeto y lo acordado o esperable para su uso |
+| Dirección de fibra | grain direction | Orientación predominante de las fibras del papel según la fabricación |
+| Fresado | spine milling | Corte y rascado del lomo para que la cola ancle en las fibras |
+| Repinte | set-off | Transferencia de tinta fresca a la hoja vecina |
+| Transparentado | show-through | Visibilidad de lo impreso en el reverso a través del papel |
+| Registro | registration | Coincidencia exacta de las separaciones de color |
+| Desplazamiento | creep | Avance de las páginas interiores en un plegado por el grosor acumulado |
+| Alzado | gathering | Reunión ordenada de cuadernillos antes de encuadernar |
+| Alabeo | curling, warping | Deformación de una hoja o cubierta que pierde la planitud |
+| PUR | polyurethane reactive adhesive | Adhesivo que cura por reacción y suele ser más flexible que el hot-melt común |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el EPUB 3 validado con informe de pruebas, metadatos de accesibilidad y declaración de IA.
+El artefacto es `autopsia-libro.md` con sus fotografías y la lista de recepción.
 
 Lista de verificación:
 
-- `alcance.md` y `permisos.md` completos.
-- EPUB con navegación, landmarks, CSS, imágenes descritas y metadatos generales y de accesibilidad.
-- EPUBCheck sin errores, con versión y advertencias justificadas.
-- Informe automático revisado.
-- Recorrido de tareas con lector de pantalla y en tres lectores, con versiones y fechas.
-- Metadatos coherentes con lo probado.
-- Pendientes declarados con plan.
-- Declaración de uso de IA.
+- Hay al menos dos defectos descritos sin atribuir causa.
+- Cada defecto tiene localización y medida.
+- Se declara cuántos ejemplares se revisaron.
+- Cada defecto tiene dos hipótesis en etapas distintas con su prueba de descarte.
+- La conclusión lleva grado de certeza.
+- Hay medidas preventivas comprobables.
+- Se indica qué no se pudo verificar.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Errores de validación, sin pruebas o metadatos inventados |
-| Suficiente | Cumple el criterio de aceptación con informe completo |
-| Sólido | Además, prueba con persona usuaria, pendientes priorizados y proceso repetible |
+| Insuficiente | Mezcla síntoma y causa, una sola hipótesis, medidas vagas |
+| Suficiente | Descripción limpia, dos hipótesis y una comprobación por defecto |
+| Sólido | Añade patrón de tirada, descarte razonado, certeza declarada y prevención con responsable |
 
 ## Límites
 
-El proyecto es un libro breve: un catálogo entero requiere plantillas, automatización y control de calidad a otra escala. No cubrimos diseño fijo, audio ni interacción, que tienen sus propias exigencias. Las versiones de EPUB, EPUB Accessibility, WCAG y las herramientas cambian; verifica las vigentes.
+Esta clase no sustituye el dictamen de un laboratorio ni de un perito gráfico, y no enseña a ajustar máquinas. Los nombres de defectos y las tolerancias varían entre países, talleres y equipos; pregunta cómo los llama y mide tu proveedor. Las características de colas, papeles y acabados que ofrece cada empresa cambian: no se consultó ninguna ficha comercial para esta clase, revísalas tú y anota la fecha.
 
-Superar las pruebas no certifica cumplimiento legal: eso depende de la ley aplicable y no es asesoría legal. Ética: compensa a quienes prueban, pide consentimiento y protege sus datos. Derechos: respeta las licencias de cada componente y conserva la prueba. Uso de IA: declarar y revisar. Accesibilidad: tu informe también debe ser accesible.
+Los plazos, garantías y responsabilidades ante un defecto dependen del contrato y de la ley aplicable; no es asesoría legal. Si usas IA para interpretar fotos o proponer causas, trátala como generadora de hipótesis, no como prueba: una imagen no muestra temperatura ni lote. Declara su uso y no subas fotos con datos de terceros sin permiso.
 
-### ¿Puedo usar un solo lector de pantalla?
+Accesibilidad: acompaña las fotos con una descripción en texto, porque quien lee el informe puede no ver bien los detalles. Derechos: fotografiar un libro para documentar un defecto es distinto de reproducir sus páginas; limita las imágenes al detalle necesario.
 
-Para aprender, sí, y declarándolo. Para afirmar más, amplía a otros sistemas y personas.
+### Preguntas frecuentes
 
-### ¿Qué hago si no tengo acceso a una persona usuaria?
+¿Y si solo tengo un ejemplar? Describe, propone hipótesis y declara que no puedes separar fallo aislado de sistemático. Es un informe honesto y útil.
 
-Haz la prueba tú con método, declara esa limitación y planifica buscarla. No escribas que se probó con usuarios si no ocurrió.
-
-### ¿Cuántas versiones debo guardar?
-
-Al menos la primera entregada, cada versión publicada y la que está en trabajo, con una nota de cambios. Sin ellas no podrás saber si un fallo lo introdujo tu último cambio.
-
-### ¿Se puede añadir una imagen después de la entrega?
-
-Sí, pero vuelve a hacer el recorrido afectado: descripción, manifiesto, orden de lectura, validación y metadatos. Un cambio pequeño puede invalidar una afirmación de los metadatos.
+¿Debo saber de química de colas? No. Debes saber describir el borde, el patrón y el papel, y preguntar al taller lo demás.
 
 ## Fuentes
 
-- W3C, EPUB 3.3. Qué respalda: paquete, manifiesto, spine, navegación y metadatos. (oficial, consultada el 2026-12-26)
-- W3C, EPUB Accessibility 1.1. Qué respalda: metadatos requeridos y recomendados y declaración de conformidad. (oficial, consultada el 2026-12-26)
-- W3C, EPUBCheck, documentación del proyecto. Qué respalda: validación de formato. (sugerida, no consultada en esta versión)
-- DAISY Consortium, Ace by DAISY. Qué respalda: comprobación automática de accesibilidad de EPUB. (sugerida, no consultada en esta versión)
-- W3C, Web Content Accessibility Guidelines. Qué respalda: criterios de accesibilidad de referencia. (sugerida, no consultada en esta versión)
-- Sigil, documentación del editor. Qué respalda: edición directa de EPUB. (sugerida, no consultada en esta versión)
+- ISO 2859 (serie), procedimientos de muestreo para inspección por atributos: respalda la idea de planes de muestreo para aceptar o rechazar lotes. (ficha confirmada: https://committee.iso.org/standard/1141.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la parte 1 de 1999 figura retirada y sustituida por ISO 2859-1:2026).
+- ISO 12647 (serie), control de procesos gráficos: respalda el control de color y la producción de pruebas. (ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 15930 (serie), PDF/X: respalda las condiciones de entrega de archivos para impresión. (ficha confirmada: https://committee.iso.org/standard/55843.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Helmut Kipphan, Handbook of Print Media (Springer): respalda la descripción de procesos de impresión y acabado. (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
+- Arthur W. Johnson, The Thames and Hudson Manual of Bookbinding: respalda la comprensión de estructuras de encuadernación y la dirección de fibra. (ficha confirmada: https://lccn.loc.gov/78311571; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Reúne «EPUB: estructura y paquete», «Validación con EPUBCheck», «Texto alternativo y descripciones de imágenes» y «Metadatos de accesibilidad», y se apoya en «Navegación, tabla de contenido y landmarks» y «Lectores de pantalla y pruebas con usuarios».
+Esta clase se apoya en Encuadernación: rústica, tapa dura, cosido, hot-melt; en Preprensa: sangrado, trazado y troquel; en Pruebas de color y pruebas de máquina; y en Papel: tipos, gramaje y volumen. También dialoga con Cotización y trato con imprentas, donde se fijan las tolerancias y las condiciones que luego sirven para reclamar.
 
-La última clase del bloque, «Auditoría de accesibilidad de un libro existente», invierte la posición: en lugar de construir, examinarás un libro ajeno y dirás con rigor qué está comprobado y qué no.
+La siguiente clase, Sostenibilidad: papel, tintas y logística, cambia la pregunta. Aquí miraste lo que un libro falla para el lector; allí mirarás lo que cuesta al ambiente fabricarlo, moverlo y, a veces, destruirlo. Un libro que no se rompe y se vende bien ya desperdicia menos, y desde ahí se construye el resto.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.20](../../26/20/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.22 →](../../26/22/README.md)**
+**[← Clase 26.20](../../26/20/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.22 →](../../26/22/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

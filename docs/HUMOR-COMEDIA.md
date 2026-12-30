@@ -76,8 +76,8 @@
 ## 🎓 Dónde se aprende en el programa
 
 - [Parte 10 · Humor y comedia](../partes/10-humor-y-comedia.md)
-- [Parte 45 · Guion, dramaturgia y escritura audiovisual](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
-- [Parte 36 · Propiedad intelectual y derechos](../partes/36-propiedad-intelectual-y-derechos.md)
+- [Parte 46 · Guion, dramaturgia y escritura audiovisual](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md)
+- [Parte 37 · Propiedad intelectual y derechos](../partes/37-propiedad-intelectual-y-derechos.md)
 
 Clases recomendadas:
 

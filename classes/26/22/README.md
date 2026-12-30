@@ -1,378 +1,351 @@
 <div align="center">
 
-# 📗 Clase 26.22 — Auditoría de accesibilidad de un libro existente
+# 📗 Clase 26.22 — Sostenibilidad: papel, tintas y logística
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 22 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 22 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.21](../../26/21/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.01 (otro bloque) →](../../27/01/README.md)**
+**[← Clase 26.21](../../26/21/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.23 →](../../26/23/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-En el proyecto anterior construiste un EPUB accesible y lo sometiste a tus propias pruebas. Ahora cambias de papel: recibes un libro que otra persona hizo, que ya está publicado, y debes decir qué tan accesible es, con qué evidencia y qué habría que hacer. Traes la estructura semántica y el orden de lectura, las pruebas con lectores de pantalla y usuarios, la validación, los metadatos de accesibilidad y el panorama normativo.
+Traes de clases previas un vocabulario que aquí vas a usar de otra manera. En Papel: tipos, gramaje y volumen aprendiste a elegir un papel por cómo se lee y se comporta. En Formatos y tamaños de libro viste que el formato afecta al costo. En Offset, digital y tirada corta, y en Impresión bajo demanda, comparaste métodos. Hoy haces las mismas preguntas con un criterio añadido: qué consecuencias materiales tiene cada decisión para el ambiente, y qué parte de eso se puede demostrar.
 
-El caso conductor es inventado. Rodrigo Robledo, personaje ficticio, representa a una biblioteca comunitaria que ofrece a sus usuarios «Historias del puerto», un libro de relatos y fotografías publicado hace unos años bajo una licencia abierta. Una usuaria que usa lector de pantalla se quejó: «no puedo saber dónde empieza cada relato». Rodrigo pide una auditoría. No quiere un sermón ni una lista interminable; quiere saber qué pasa, qué es grave y qué se puede hacer.
+El caso conductor es este. Inés Robles, personaje inventado, dirige una editorial de poesía y ensayo breve. Quiere escribir en la contracubierta de su próximo libro «impreso de forma sostenible». Su imprenta le ofrece un papel con certificación forestal y su distribuidora le cuenta que un porcentaje de cada tirada vuelve en devoluciones. Inés no sabe si su frase es verdadera, ni siquiera qué significaría que lo fuera. A lo largo de la clase la ayudarás a cambiar esa frase por decisiones y por afirmaciones que se puedan comprobar.
 
-Vas a producir un informe de auditoría con alcance, método, herramientas, pruebas con lector de pantalla, hallazgos por criterio, gravedad, recomendaciones priorizadas y plan de corrección. Un requisito previo: audita solo un libro que tengas permiso para examinar o que sea de licencia abierta, y trabaja sobre una copia.
+Vas a producir `plan-impacto.md`: cinco decisiones de producción para un libro concreto, cada una con su efecto esperado, la evidencia que la respalda, lo que se desconoce y la frase (si alguna) que podrías publicar sobre ella.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir el alcance y los límites de una auditoría y obtener el permiso que corresponda.
-2. Elegir un método reproducible que combine revisión del archivo, herramientas y pruebas de uso.
-3. Registrar hallazgos con evidencia que otra persona pueda repetir.
-4. Vincular cada hallazgo a un principio de accesibilidad y a una acción concreta.
-5. Clasificar por gravedad y extensión y priorizar un plan de corrección.
-6. Redactar conclusiones que distingan lo comprobado, lo inferido y lo supuesto, sin exagerar ni minimizar.
+1. Describir las etapas del ciclo de vida de un libro impreso y señalar en cuáles puedes influir como autor o editor.
+2. Distinguir fibra virgen certificada, papel reciclado y mezclas, y explicar qué afirma y qué no afirma una certificación.
+3. Calcular el efecto de formato, número de páginas y gramaje sobre la cantidad de papel de una tirada.
+4. Comparar el riesgo ambiental de sobrantes y devoluciones con el de métodos de producción a demanda.
+5. Reconocer una afirmación verde vaga y reescribirla como afirmación concreta y comprobable.
+6. Priorizar decisiones según su efecto probable y la calidad de la evidencia disponible.
+7. Señalar qué datos faltan y a quién pedirlos.
 
 ## Por qué importa
 
-Una auditoría mal hecha hace daño de dos maneras. Si es superficial, da tranquilidad falsa: el libro pasa un comprobador automático y nadie vuelve a mirarlo. Si es desmesurada, llena cien páginas de observaciones sin prioridad y el responsable no sabe por dónde empezar, así que no empieza. La buena auditoría permite actuar.
+Un libro parece un objeto inocente, y muchas veces lo es en comparación con otros bienes. Pero sumado a miles de títulos con tiradas que no se venden, devoluciones que viajan dos veces y ejemplares que acaban destruidos, el impacto es real. Y la decisión de producirlo así o de otra manera está, en buena medida, en manos de quien publica.
 
-También tiene una dimensión de respeto. Quien escribió el libro, quien lo maquetó y quien lo publicó trabajaron con las herramientas y conocimientos que tenían. El informe juzga el libro y no a las personas, y dice lo que funciona además de lo que falla.
+Hay además un riesgo de comunicación. El público es sensible a las promesas ambientales y las autoridades de muchos lugares vigilan las que no se pueden sostener. Una frase como «amigo del planeta» no informa de nada y puede exponer a la editorial a críticas o sanciones según la ley aplicable; no es asesoría legal. Aprender a decir solo lo que puedes probar protege la credibilidad.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Alcance | Se declara qué se revisó y qué no | Evita que se lea como certificación total |
-| Método | Criterios y pasos repetibles | Otra persona puede verificar |
-| Evidencia | Ubicación, acción y resultado | Convierte opiniones en hallazgos |
-| Gravedad | Según el efecto en el acceso | Ordena el trabajo |
-| Recomendación | Acción concreta en el origen | Permite corregir |
-| Honestidad | Distingue certeza y duda | Protege a lectores y a responsables |
+| Papel | Origen de la fibra y proceso de fabricación | Suele ser una parte grande del material del libro |
+| Diseño | Formato y extensión determinan pliegos usados | Se decide antes de imprimir y casi no cuesta cambiarlo |
+| Tintas y acabados | Químicos, secado y posibilidad de reciclar | Algunos adornos complican el final del objeto |
+| Logística | Peso, distancia, modo y devoluciones | Un ejemplar que viaja y vuelve no aporta lectura |
+| Afirmaciones | Lo que se declara debe poder demostrarse | Evita el lavado verde |
 
 ## La idea, paso a paso
 
-### Qué es una auditoría y qué no
+### Qué significa impacto, y por qué no es una sola cosa
 
-Una **auditoría de accesibilidad** es un examen sistemático de un producto frente a criterios declarados, con un resultado documentado. No es una opinión general («el libro me parece bien»), ni un mero informe de una herramienta, ni una certificación legal. Una certificación, cuando existe, la otorga quien tiene facultades para ello según un esquema definido; tu informe describe lo que observaste.
+El impacto ambiental de un producto se reparte en varias dimensiones: uso de materias primas, agua, energía, emisiones que calientan el clima, sustancias peligrosas y residuos. Mejorar una puede empeorar otra. Un papel reciclado reduce la demanda de fibra nueva, pero su destintado genera lodos; un transporte más lento emite menos, pero exige planificar antes. Por eso no existe una decisión «sostenible» sin adjetivos, sino decisiones que reducen un impacto concreto bajo ciertas condiciones.
 
-Distingue también auditar de arreglar. Puedes proponer cómo corregir, pero si corriges mientras auditas dejas de saber qué encontraste. Primero registra, después repara.
+La herramienta formal para evaluar todo esto se llama análisis de ciclo de vida: cuantifica entradas y salidas desde las materias primas hasta el final de uso. Las normas ISO 14040 y 14044 describen cómo hacerlo. No vas a realizar un análisis así en esta clase, porque requiere datos de proveedores y una persona con formación, pero sí vas a pensar con su lógica: cada etapa cuenta, y mejorar la que menos pesa no compensa descuidar la que más.
 
-### El permiso y los datos
+![Secuencia de seis etapas de un libro físico, de la fibra al destino final, donde en cada una se toman decisiones con efecto ambiental](../../../assets/diagramas/clases/26-22-1.svg)
 
-Un libro publicado no es tuyo para copiarlo, modificarlo o difundirlo. Si auditas una obra ajena, necesitas permiso del titular o una licencia que lo permita, y aun así respeta sus condiciones. No publiques fragmentos extensos en tu informe: cita lo mínimo necesario para identificar el problema. Si el archivo está protegido, no lo desprotejas: audita lo que puedas por las vías legítimas y declara la limitación. Depende de la ley aplicable; no es asesoría legal.
+La cadena muestra dónde caben las decisiones. Fíjate en que las etapas de diseño y de venta, que suelen dejarse de lado, dependen casi por completo de la editorial. La figura no dice cuánto pesa cada etapa: esa proporción varía según el libro, el país y el método, y sin datos no la inventes.
 
-Acuerda también quién verá el informe. Un informe de accesibilidad puede contener datos de la biblioteca, de la usuaria que se quejó o de la plataforma. No pongas nombres de personas que prueban sin su consentimiento.
+### El papel: fibra virgen, reciclada y certificada
 
-### Reunir el contexto antes de abrir el archivo
+La fibra virgen procede de madera u otras plantas y la reciclada de papel ya usado. Ninguna es intrínsecamente buena. La pregunta útil es doble: de dónde viene la fibra y cómo se fabricó el papel.
 
-Antes de mirar el libro conviene saber para qué se quiere la auditoría y para quién. No es lo mismo un sello que prepara una nueva edición, una biblioteca que decide si ofrecer un título o una persona que reclama porque no puede leerlo. El propósito cambia la profundidad, el orden y la forma de las conclusiones.
+Las certificaciones forestales, como las del Forest Stewardship Council (FSC) y del Programme for the Endorsement of Forest Certification (PEFC), acreditan que la fibra proviene de fuentes gestionadas según ciertos criterios y que se rastrea a lo largo de la cadena de custodia. Cadena de custodia significa que cada eslabón (fabricante de papel, comerciante, imprenta) debe documentar el recorrido. De ahí una consecuencia práctica: que un papel esté certificado no autoriza por sí mismo a poner el logotipo en el libro. Normalmente la imprenta debe estar certificada y el uso del sello sigue reglas propias. Pregúntalo por escrito antes de diseñar la página de créditos.
 
-Haz unas pocas preguntas y anota las respuestas. ¿Qué motivó el encargo? ¿Quién lee el libro y con qué aparatos? ¿Hay quejas concretas? ¿Se puede modificar la obra o solo informar? ¿Quién tomará las decisiones y en qué plazo? ¿Existe una versión fuente, además del archivo publicado? La última es decisiva, porque sin fuente las correcciones se harán sobre el archivo de salida, con más riesgo y menos mantenimiento.
+Lo que una certificación no afirma es tan importante como lo que afirma. No dice que el libro tenga baja huella de carbono, ni que sea reciclable sin problemas, ni que la impresión use químicos inocuos. Dice algo sobre la fibra y su trazabilidad, según las reglas del esquema. Las etiquetas también distinguen categorías según el porcentaje de fibra certificada o reciclada; lee cuál figura en el papel concreto.
 
-Escribe también qué no prometes. Si el encargo pide «certificar que cumple», responde con precisión que puedes auditar frente a criterios declarados e informar, y que la certificación o el dictamen legal son otra cosa. Aclararlo al principio evita decepciones al final.
+El papel reciclado se describe con un porcentaje y, con suerte, con la indicación de si es preconsumo (recortes de fábrica que nunca llegaron a un usuario) o posconsumo (papel que ya circuló). La diferencia importa porque el posconsumo es el que se retira efectivamente del residuo. Un papel reciclado puede tener otro tono, menor resistencia o distinta opacidad, así que pide muestra y prueba impresa. No supongas que será peor; hay reciclados de muy buena calidad.
 
-### Delimitar el alcance
+Contraejemplo: un editor escribe «papel ecológico» porque el papel es ahuesado y tiene aspecto rústico. El color no informa del origen de la fibra. Es un error de apariencia.
 
-El alcance responde a: qué obra y versión, qué formato, qué partes, frente a qué criterios, con qué herramientas, en qué aparatos, con qué fecha y qué queda fuera. Si el libro es largo, se audita una **muestra** representativa, elegida con criterio y declarada: la portada y créditos, el índice, un capítulo típico, cada tipo de elemento (tabla, imagen, nota, fórmula) al menos una vez y todo lo que la queja mencione.
+Existe además regulación en evolución sobre el origen de la madera. En la Unión Europea, el reglamento sobre productos libres de deforestación, Reglamento (UE) 2023/1115, ha visto modificados su calendario y su alcance desde que se aprobó; en particular, el Reglamento (UE) 2025/2650 suprimió de su anexo I la línea de los libros y demás productos impresos (consultado el 2026-12-25). Si publicas o exportas allí, consulta el texto consolidado vigente y la fecha, porque no se consultó para esta clase.
 
-Ejemplo del caso: el libro tiene doce relatos, veinte fotografías, un índice, notas de la editora y un mapa. Se audita la navegación completa, tres relatos, todas las fotografías con su texto alternativo, el mapa y las notas. No se auditan los otros nueve relatos en detalle, aunque sí se comprueba que sus encabezados existan.
+### Gramaje, volumen y peso: la aritmética del consumo
 
-Contraejemplo: «revisé el libro» sin decir cuánto. El lector del informe supondrá todo, y tú solo viste dos capítulos.
+Recuerda que el gramaje es la masa por metro cuadrado. El peso del interior de un ejemplar se calcula multiplicando el número de hojas (la mitad de las páginas) por el área de cada hoja en metros cuadrados y por el gramaje. No cuenta el desperdicio, que añade papel comprado y no encuadernado.
 
-### Cómo elegir una muestra que no engañe
+Ejemplo con datos inventados pero verificables a mano: un libro de 256 páginas en formato 15 por 23 centímetros tiene 128 hojas; cada hoja mide 0,0345 metros cuadrados. Con papel de 80 gramos, el interior pesa 128 × 0,0345 × 80, es decir, unos 353 gramos. Con 90 gramos, unos 397. La diferencia es de 44 gramos por ejemplar y de 44 kilos en mil ejemplares, que además se pagan en transporte.
 
-Una muestra es una apuesta razonada: lo que veas en ella se usará para hablar del libro. Elige con tres criterios. **Variedad**: incluye cada tipo de contenido que aparezca. **Riesgo**: añade lo que suele fallar, como tablas, gráficos, notas, fórmulas, fragmentos en otro idioma y páginas con diseño especial. **Uso**: incluye el recorrido que un lector hace de verdad, desde abrir hasta encontrar y volver.
+El volumen (grosor respecto del peso) añade un matiz. Un papel de mayor volumen puede lograr un libro igual de grueso con menos gramos. Si tu objetivo era que el lomo se viera consistente, quizá no necesitas más gramaje, sino un papel más voluminoso. Pero cuidado con la opacidad: bajar demasiado el gramaje hace que se transparente y empeora la lectura, y un libro incómodo que se abandona no es una buena compra.
 
-Añade además una parte elegida al azar, por ejemplo un capítulo cualquiera, para no confirmar solo tus sospechas. Y antes de cerrar, pregúntate: si hubiera un problema grave en lo que no miré, ¿lo habría detectado alguna comprobación global, como la validación o el comprobador automático? Lo global cubre algunas cosas, como idioma declarado o alternativas ausentes, y deja otras, como la calidad de las descripciones, sin mirar. Dilo en los límites.
+Decisión y consecuencia: cada página que sobra cuesta papel en todos los ejemplares. Reducir páginas mediante un diseño más eficiente es una mejora real, siempre que no se apriete la caja de texto hasta cansar la vista. La legibilidad que estudiaste en clases anteriores es una restricción, no un lujo que se sacrifica.
 
-Si la muestra revela un patrón, amplíala para confirmarlo antes de extender la conclusión. Si el patrón se sostiene en más capítulos, puedes inferir con más fundamento; si no, ajusta el hallazgo.
+### El formato y el pliego: desperdiciar menos sin que nadie lo note
 
-### Elegir los criterios
+El papel llega a la imprenta en hojas grandes o en bobinas. Las páginas se colocan en el pliego según la imposición, dejando espacio para sangrado, cortes y pinzas de la máquina. Si el formato encaja mal, parte de la hoja se tira.
 
-Los criterios permiten que el juicio no dependa del gusto. Para un EPUB, las referencias razonables son la especificación EPUB Accessibility y las pautas WCAG, con sus cuatro principios: perceptible, operable, comprensible y robusto. Indica qué versión usas y qué nivel tomas como objetivo. Cada hallazgo se vincula a un principio y, cuando puedas, a un criterio concreto; consulta el texto para no citarlo mal.
+Ejemplo ilustrativo, con márgenes técnicos supuestos: en una hoja de 70 por 100 centímetros, un formato de 15 por 23 permite colocar unas 16 páginas por cara (cuatro por cuatro, con medio centímetro más en el ancho y algo más en el alto para cortes), es decir, 32 por hoja. Un formato de 17 por 24 puede caber solo en 8 páginas por cara, porque la disposición de cuatro por cuatro ya no deja sitio para los cortes y las pinzas. El segundo desaprovecha mucho más. Con otra medida de hoja o con bobina el resultado cambia.
 
-Cuando el libro está en el ámbito de una norma legal, como se estudió en la clase de normativa, añade una columna aparte con el requisito correspondiente, sin afirmar incumplimiento legal: esa conclusión la toma quien tiene competencia. Puedes decir «este hallazgo se relaciona con el requisito de navegación del anexo de la directiva», con la cautela de que no es un dictamen.
+La conclusión no es «usa siempre 15 por 23», sino «pregunta a la imprenta qué formatos aprovechan bien el papel que usa». Una variación de unos milímetros puede no cambiar la lectura y sí cambiar mucho el aprovechamiento. Si el libro necesita un formato particular por su contenido (un atlas, un libro de fotografía), acéptalo con conciencia y anótalo.
 
-### Qué funciona también se registra
+### Tintas, barnices y químicos
 
-Un informe que solo enumera fallos pierde información útil. Anota lo que sí funciona, con la misma precisión: «la tabla de contenido enlaza a los doce relatos», «el texto se amplía sin recortes en las dos aplicaciones probadas», «el idioma está declarado». Esto tiene tres efectos. Quien corrige sabe qué no tocar. La usuaria o la biblioteca saben qué pueden usar ya, mientras se arregla el resto. Y el equipo original recibe una valoración justa, lo que hace más probable que actúe.
+Las tintas tienen pigmentos, un vehículo que los transporta y aditivos. En muchas tintas de offset el vehículo incluye aceites de origen mineral o vegetal. Las de base vegetal sustituyen parte de los aceites minerales por aceites como el de soja u otros. Eso no las vuelve inocuas ni totalmente vegetales, porque el pigmento y los aditivos siguen ahí, así que pide la ficha de seguridad y la composición cuando te importe.
 
-No infles esta sección para suavizar un bloqueo. Cada punto positivo necesita la misma evidencia que los negativos.
+Las tintas y barnices de secado ultravioleta curan al instante con luz, evitan ciertos disolventes y ahorran tiempo de secado, pero requieren lámparas que consumen energía y su comportamiento en el reciclaje depende del sistema. La impresión offset tradicional ha usado alcohol en la solución de mojado, y muchos talleres lo reducen para bajar emisiones de compuestos volátiles. Son detalles del proceso del impresor, y lo que te corresponde es preguntar y valorar su respuesta.
 
-### El método en seis fases
+La cobertura de tinta también es una decisión de diseño. Una cubierta o un interior con grandes fondos sólidos usa más tinta, tarda más en secar y puede complicar el destintado. No es razón para prohibir el color, pero sí para usarlo con intención.
 
-![Secuencia de seis fases de una auditoría de accesibilidad: acordar alcance, preparar método, explorar, probar, clasificar hallazgos e informar](../../../assets/diagramas/clases/26-22-1.svg)
+### Acabados y final de vida
 
-Las fases avanzan desde el acuerdo hasta el informe. La secuencia sostiene que las pruebas de uso vienen después de explorar el archivo, porque al saber cómo está hecho puedes elegir mejor qué tareas probar. Deja de valer como orden rígido en una auditoría urgente a partir de una queja: entonces se empieza reproduciendo la queja y luego se completa el método.
+El laminado añade una película plástica sobre la cartulina. Protege contra el roce, pero combina materiales que pueden dificultar la separación al reciclar. Barnices acrílicos o al agua, estampados metálicos y troqueles especiales tienen comportamientos distintos. La pregunta útil es: ¿qué protege este acabado y qué pasa si lo quito? Si el libro es de uso breve, quizá un barniz baste. Si va a prestarse cien veces en una biblioteca, un laminado que alargue su vida puede ser la opción con menor impacto total, porque evita reemplazarlo.
 
-### Explorar el archivo
+Este es un caso claro de conflicto entre reciclabilidad y durabilidad. No lo resuelvas con un eslogan; descríbelo.
 
-Trabaja sobre una copia. Ábrela como archivo comprimido o con un editor y mira: el documento del paquete, los metadatos, el manifiesto, el spine, el documento de navegación, las hojas de estilo y algunos documentos de contenido. Pasa EPUBCheck y un comprobador automático como Ace by DAISY y guarda sus informes completos con la versión usada.
+La durabilidad también se ve en la encuadernación. Un libro que se deshace a la tercera lectura obliga a comprar otro. Un libro cosido que dura décadas reparte su impacto entre muchas lecturas y puede revenderse o donarse.
 
-Preguntas guía en esta fase: ¿existe el documento de navegación y coincide con los encabezados? ¿Los encabezados son etiquetas de encabezado o texto en negrita? ¿Las imágenes tienen texto alternativo, o están marcadas como decorativas, o ninguna de las dos cosas? ¿Hay texto en forma de imagen? ¿El idioma está declarado? ¿Las tablas tienen cabeceras? ¿Hay estilos que fijen tamaños o colores? ¿Qué declaran los metadatos de accesibilidad y qué muestra el contenido?
+### Sobrantes, devoluciones y destrucción
 
-Para cada dato anota dónde: archivo y línea o fragmento. La ubicación exacta es la mitad de la evidencia.
+Aquí suele estar lo que más se olvida. Imprimir de más reduce el costo unitario, pero deja ejemplares en almacén que ocupan espacio, se deterioran y a veces terminan destruidos. En muchos mercados las librerías pueden devolver libros no vendidos: cada devolución implica un viaje de ida, otro de vuelta, manipulación, ejemplares dañados y, a veces, destrucción. Las condiciones de devolución dependen de cada contrato y cambian; no se consultaron para esta clase, así que léelas en tu acuerdo y anota la fecha.
 
-### Cómo leer un informe automático
+Las estrategias posibles son varias: tiradas ajustadas a ventas previstas con reimpresiones ágiles, preventas, impresión bajo demanda para títulos de salida lenta, acuerdos con librerías sobre cantidades, donación planificada de sobrantes en buen estado y venta de saldos antes de destruir.
 
-Un comprobador automático entrega una lista de mensajes con gravedades propias. No las copies sin más. Para cada mensaje decide si es un fallo real, un falso positivo o algo que requiere juicio. Una imagen sin texto alternativo suele ser un fallo real, pero puede ser decorativa y estar mal marcada: la corrección es distinta. Un aviso sobre un encabezado vacío puede deberse a un adorno mal maquetado.
+![Comparación entre imprimir muchos ejemplares de una vez y producir a demanda, con sus riesgos ambientales opuestos](../../../assets/diagramas/clases/26-22-2.svg)
 
-Agrupa los mensajes repetidos en un solo hallazgo con el número de casos, y abre algunos para comprobar que la herramienta acierta. Luego busca lo que la herramienta no ve: descripciones erróneas, orden de lectura absurdo, tablas con sentido perdido, enlaces que llevan a otro sitio, contraste en imágenes con texto. Esa segunda búsqueda es el trabajo que distingue una auditoría de un escaneo.
+La comparación recuerda que ninguna vía es gratis. Producir a demanda evita sobrantes pero envía ejemplares sueltos con su embalaje, y suele tener un costo unitario superior. La tirada larga aprovecha mejor la preparación, pero apuesta a que venderás. Las tiradas cortas repetidas son un punto intermedio cuya merma de arranque se repite cada vez. La figura no dice cuál conviene: eso depende de tus ventas reales y de datos que tú deberás pedir.
 
-Guarda el informe completo como anexo. Quien verifique podrá comparar la versión nueva con la antigua y ver si los mensajes desaparecen.
+Un cálculo de cuidado, con supuestos inventados: una editorial imprime 2.000 ejemplares de un libro de 353 gramos de interior y vende 1.200. Los 800 sobrantes representan 282 kilos de papel interior que se fabricó, imprimió, almacenó y quizá transportó sin ser leído. Si una reimpresión de 1.200 más 300 adicionales habría bastado, se evitaban 500 ejemplares, unos 177 kilos. El argumento es claro sin necesidad de cifras de emisiones que no conoces.
 
-### Probar el uso
+### Transporte y distancia
 
-El archivo puede parecer correcto y ser incómodo, o al revés. Define tareas como hiciste en el proyecto, incluida la de la queja. Ejecuta con lector de pantalla, con teclado, con letra muy grande y con tema oscuro, en al menos dos aplicaciones. Para cada tarea anota qué hiciste, qué oíste o viste y qué esperabas.
+El transporte depende de cuatro cosas: peso, distancia, modo y ocupación. El transporte aéreo emite más por tonelada y kilómetro que el marítimo, y a menudo más que el terrestre; la magnitud exacta depende de la ruta y la carga, y conviene usar factores de emisión oficiales si necesitas cuantificar. Imprimir cerca del mercado reduce recorridos; imprimir lejos puede ser más barato pero exige plazos largos, lo que empuja a tiradas mayores por miedo a quedarse corto. Ese vínculo es importante: el ahorro unitario puede llevar a sobrar.
 
-Ejemplo de registro: «Aplicación X, versión indicada, sistema indicado, lector de pantalla indicado. Tarea: saltar al relato tres por encabezados. Resultado: la lista de encabezados está vacía. Esperado: un encabezado por relato». Esto es evidencia reproducible. En cambio, «la navegación está mal» no lo es.
+Los embalajes también cuentan. Cajas ajustadas, menos relleno plástico y consolidar envíos son medidas modestas y verificables.
 
-Si hay personas usuarias que puedan colaborar, con consentimiento, tareas y compensación justa, su observación es muy valiosa. Indica en el informe si participaron y cuántas, sin datos que las identifiquen, y no generalices lo que dijo una como si fuera de todas.
+### Lo que la imprenta hace dentro de su taller
 
-### Las tareas que no pueden faltar
+Una imprenta puede tener sistema de gestión ambiental, por ejemplo conforme a ISO 14001, que certifica que gestiona sus aspectos ambientales con procedimientos y mejora continua. No certifica que su producto sea sostenible. Pregunta también cómo gestiona los recortes, las planchas usadas, los disolventes y la energía. Sus respuestas son datos útiles aunque no tengan sello.
 
-Para que dos auditores obtengan resultados comparables, parte de una lista común y añade las tareas propias del libro. Abrir el libro y saber qué es. Encontrar la tabla de contenido y saltar a un capítulo. Moverse por encabezados. Recorrer una imagen informativa y decir qué aporta. Leer una tabla y contestar una pregunta sobre ella. Abrir una nota y volver. Cambiar el tamaño de letra y el tema. Cerrar y reanudar.
+### Afirmaciones y lavado verde
 
-Añade la tarea de la queja tal como la describió la persona, con sus palabras, y prueba a reproducirla en su aplicación y sistema si puedes saber cuáles son. Si no logras reproducirla, no la descartes: registra en qué condiciones lo intentaste y pregunta más. Muchas quejas reales dependen de una combinación concreta de programa, ajustes y lector de pantalla.
+Se llama lavado verde a presentar un producto como más beneficioso para el ambiente de lo que se puede demostrar. Puede ser una mentira directa o una verdad que sugiere otra cosa: destacar el papel certificado y callar que la mitad de la tirada se destruye.
 
-Cuida el orden. Haz las tareas antes de mirar demasiado el código de la parte que pruebas, para no resolver con tu conocimiento interno lo que un lector no sabría. Y anota también el esfuerzo: completar una tarea en dos gestos no es lo mismo que completarla tras cinco intentos.
+La familia de normas ISO 14020 trata las etiquetas y declaraciones ambientales. Dentro de ella, ISO 14024 se refiere a etiquetas de tercera parte con criterios definidos, ISO 14021 a las declaraciones que hace el propio fabricante, e ISO 14025 a las declaraciones ambientales con datos cuantificados de ciclo de vida. La distinción te ayuda a preguntar quién afirma y con qué verificación. Algunos sistemas de etiquetado ecológico, como la Etiqueta Ecológica de la Unión Europea o el Ángel Azul alemán, establecen criterios que incluyen productos impresos; comprueba su alcance vigente.
 
-### Cómo se escribe un hallazgo
+![Cuatro cuadrantes que cruzan si la afirmación es concreta con si existe evidencia verificable, para detectar lavado verde](../../../assets/diagramas/clases/26-22-3.svg)
 
-Un buen hallazgo tiene campos fijos: identificador, título corto, ubicación, pasos para reproducir, resultado observado, resultado esperado, criterio o principio, a quién afecta, gravedad, recomendación y estado de certeza. La disciplina del formato evita el ensayo libre.
+El cuadrante que sirve de verdad es el de arriba a la izquierda. Una frase de ese tipo dice qué, cuánto y cómo se comprueba, por ejemplo: «interior en papel con certificación forestal; la cadena de custodia consta en la factura». Una vaga como «respetamos el planeta» no pasa. La matriz es una ayuda de criterio, no una norma legal: en tu país puede haber exigencias más estrictas sobre lo que puedes declarar.
 
-Ejemplo ficticio:
+Reglas prácticas para escribir. Nombra el elemento concreto (el papel del interior, no «el libro»). Da el porcentaje solo si lo tienes por escrito. No compares («más verde») sin decir con qué. No uses «neutro en carbono» sin una metodología que puedas mostrar, porque las compensaciones son debatidas y la regulación cambia. Si algo es incierto, di que es un esfuerzo y no un resultado.
 
-> **H-02. Los títulos de relato no son encabezados.** Ubicación: `relato3.xhtml`, primer párrafo. Pasos: abrir lista de encabezados con el lector de pantalla. Observado: ninguno. Esperado: título de cada relato. Principio: perceptible y operable; relación y navegación por estructura. Afecta a: quienes navegan por encabezados. Gravedad: alta. Recomendación: marcar como `h1` o `h2` según jerarquía en la fuente y regenerar. Certeza: comprobado en tres relatos; inferido en los demás por usar la misma clase de estilo.
+### Priorizar
 
-Fíjate en la última línea: el hallazgo se comprobó en tres y se extiende a los demás por inferencia, y lo dice. Si el comprobador automático apunta a veinte casos y solo viste cinco, di cuántos viste y cuántos señaló la herramienta.
+No puedes hacer todo. Ordena cada medida por dos criterios: cuánto material o viaje evita y qué tan firme es la evidencia. Primero van las que evitan producir cosas inútiles (tirada realista, menos devoluciones), después las que reducen material sin daño a la lectura (formato eficiente, gramaje ajustado), luego las de origen de materiales (certificación o reciclado) y al final los detalles de acabado. No es un orden universal: en un libro de fotografía el acabado puede pesar mucho, y en uno de larga vida la durabilidad manda. Lo que sí es constante es anotar el criterio usado.
 
-### Los tres niveles de certeza
+### Datos que conviene pedir
 
-![Comparación de tres niveles de certeza de una afirmación en un informe: comprobado, inferido y supuesto, con su forma de escribirse](../../../assets/diagramas/clases/26-22-3.svg)
+A la imprenta: certificación y número de cadena de custodia, porcentaje reciclado y su tipo, formatos que aprovechan su hoja, merma de arranque prevista, gestión de residuos y lugar de impresión. A la distribuidora: tasa de devoluciones histórica por canal y destino de los devueltos. A ti: ventas reales de títulos parecidos. Si un dato no existe, escríbelo como desconocido; no lo completes con una estimación disfrazada.
 
-La figura separa lo que viste de lo que deduces y de lo que no miraste. La conclusión que sostiene es que la utilidad del informe depende de que nadie confunda las tres cosas. Deja de valer como clasificación estricta cuando una inferencia es casi segura: igual escríbela como inferencia, porque el coste de hacerlo es mínimo y el de equivocarte, grande.
+### Fabricar papel: agua, energía y blanqueo
 
-### Gravedad y prioridad
+El origen de la fibra es solo la mitad de la historia del papel. La otra mitad es la fábrica. Para separar y preparar las fibras se usa agua en cantidad, energía y, según el tipo de pasta, productos químicos. La pasta mecánica aprovecha más de la madera pero conserva lignina, la sustancia que amarillea con la luz; la pasta química la elimina en buena parte, con menor rendimiento. El blanqueo ha pasado en muchas fábricas de procesos con cloro elemental a otros descritos como libres de cloro elemental (ECF) o totalmente libres de cloro (TCF).
 
-La **gravedad** mide el efecto en el acceso. Una escala simple: bloqueante, no se puede leer o completar una tarea; alta, se puede con gran esfuerzo o pérdida de información; media, dificulta; baja, molesta o es mejora. La extensión, cuántas veces se repite, completa el juicio.
+No necesitas dominar estos procesos para editar, pero sí saber qué preguntar y cómo afecta al libro. Un papel con pasta mecánica puede ser suficiente para un libro de lectura breve y amarillear antes en uno de consulta que debe durar. Un libro que envejece mal acaba sustituido o desechado. Si la permanencia te importa, existen normas sobre papel permanente para documentos, como la ISO 9706, que describen requisitos de estabilidad. Pide la ficha técnica del papel al proveedor y léela; si afirma cumplir una norma, anota cuál.
 
-![Cuatro cuadrantes que cruzan si un fallo impide o solo dificulta el acceso con si afecta a pocas o a muchas partes del libro](../../../assets/diagramas/clases/26-22-2.svg)
+La blancura también es una decisión. Un papel muy blanco suele requerir más tratamiento y, además, refleja más luz, lo que puede cansar en lectura larga. Un tono ahuesado o natural resuelve a veces dos problemas a la vez, aunque no lo conviertas en prueba de menor impacto: el color no informa por sí solo del proceso.
 
-La matriz ordena el trabajo: lo que impide y es extendido va primero. Un fallo puntual que impide acceder a una fotografía clave va antes que muchos márgenes incómodos. Deja de valer cuando el elemento puntual es el único que contiene una información necesaria, como un mapa sin alternativa en un libro que depende de él: entonces es bloqueante aunque sea uno solo.
+### Diseñar para que el libro dure y circule
 
-No uses la gravedad para presionar. Si etiquetas todo como bloqueante, el responsable deja de creerte. Explica cada nivel con su efecto.
+La manera más segura de repartir el impacto de un ejemplar es que lo lean muchas veces. Esto depende de decisiones físicas que ya conoces. Una encuadernación cosida aguanta mejor la apertura repetida que una fresada mal ejecutada. Una cubierta que resiste el roce llega presentable a la segunda mano. Unos márgenes generosos permiten reencuadernar un libro de biblioteca sin comerse el texto. Un lomo legible ayuda a encontrarlo en un estante y a que alguien lo pida.
 
-### Vincular cada hallazgo a un principio
+También hay decisiones de contenido y de venta. Un libro que incluye páginas pensadas para escribir o recortar tiene una vida de un solo lector, por diseño; puede ser lo correcto, pero conviene saberlo y quizá ofrecer las plantillas para copiar. Una cubierta que anuncia un precio o una promoción temporal envejece antes que el texto y hace que ejemplares sanos parezcan caducados. Una edición que se actualiza cada año por cambios menores convierte la anterior en sobrante; pregunta si una fe de erratas o un anexo resolvería el problema.
 
-El vínculo con los cuatro principios ayuda a explicar por qué importa un fallo. **Perceptible**: la información no llega, como una imagen sin alternativa. **Operable**: no se puede actuar, como un control sin teclado o una estructura que no permite navegar. **Comprensible**: se recibe pero no se entiende, como un idioma no declarado que hace pronunciar mal o una tabla sin cabeceras claras. **Robusto**: la tecnología de apoyo no puede interpretar el marcado, como un elemento construido sin semántica.
+Contraejemplo: un editor añade encuadernación de lujo a una novela que se espera leer una vez y regalar. El material adicional no se compensa con más lecturas, y la razón real es el precio de venta. No es un pecado, pero no debe presentarse como decisión ambiental.
 
-Un mismo fallo puede tocar varios principios. Elige el principal y menciona el secundario si cambia la recomendación. No fuerces el vínculo: si algo es una preferencia tuya de diseño sin efecto en el acceso, escríbelo como sugerencia aparte, sin principio ni gravedad. Mezclar gustos con barreras es una de las formas más rápidas de perder la confianza de quien lee el informe.
+### Qué hacer con lo que sobra
 
-### Recomendaciones que se puedan ejecutar
+Aunque planifiques bien, habrá ejemplares que no se vendan. Antes de la primera tirada conviene decidir una jerarquía de salidas, porque decidirlo con el almacén lleno lleva a la solución más rápida, que suele ser destruir. Una secuencia razonable es: venderlos a precio reducido en canales que no perjudiquen la edición en catálogo; ofrecerlos al autor según el contrato; donarlos a bibliotecas, escuelas o entidades que los hayan pedido realmente; y, al final, reciclar el papel.
 
-Cada recomendación dice qué cambiar, dónde y cómo comprobar que funcionó. «Mejorar la accesibilidad de las imágenes» no sirve. «Añadir texto alternativo a las 14 fotografías informativas, marcar como decorativas las 6 de adorno y comprobar cada una con lector de pantalla» sí. Distingue corregir la causa de parchear: si todos los títulos comparten un estilo, el cambio está en la plantilla.
+Cada salida tiene condiciones. Los contratos de edición suelen regular los saldos y los derechos del autor sobre ellos, así que revísalos, porque depende del contrato y de la ley aplicable; no es asesoría legal. Las donaciones deben responder a una necesidad: enviar cajas de un título que nadie pidió traslada el problema a otro almacén. Y si un libro se recicla, retirar cubiertas plastificadas puede mejorar la calidad del material recuperado, según lo que admita el gestor local.
 
-Cuando hay varias soluciones, ofrece opciones con su coste aproximado en trabajo, sin inventar horas. «Cambiar el estilo en la fuente y regenerar» es poco trabajo; «describir veinte fotografías con contexto» requiere a alguien que conozca el libro. Ofrece también alivios temporales: mientras se corrige, la biblioteca puede publicar una guía de orientación o un índice alternativo.
+Anota las cantidades de cada destino. Ese registro, repetido durante varios títulos, es la mejor fuente propia para fijar la tirada siguiente.
 
-### Auditar textos alternativos con contexto
+### El costo de la mejora y quién lo decide
 
-Las imágenes merecen un tratamiento aparte, porque una herramienta solo sabe si hay un texto, no si es bueno. Para cada imagen de la muestra pregunta qué función cumple en esa página y compara la respuesta con el texto. ¿Transmite lo que aporta? ¿Repite el pie de foto sin añadir nada? ¿Describe colores y formas cuando lo que importaba era la relación entre elementos? ¿Es un nombre de archivo? ¿Debería estar marcada como decorativa?
-
-Cuando no conoces lo que la imagen quería decir, no lo inventes. Escribe «la descripción no permite saber qué relación tiene con el relato; hace falta confirmación de la autora». Ese hallazgo es honesto y señala a quién preguntar. Las descripciones generadas automáticamente que aparezcan en el libro se revisan igual que las demás: el origen no cambia el criterio.
-
-### Lo que no se puede comprobar
-
-Algunas cosas quedan fuera: el comportamiento en aplicaciones que no probaste, la experiencia de grupos que no participaron, la exactitud de descripciones de imágenes que solo el autor conoce, la legalidad del caso. Enuméralas. Esta sección no debilita el informe: lo hace creíble.
-
-### El plan de corrección
-
-El plan convierte los hallazgos en trabajo ordenado. Para cada bloque indica qué se hará, quién podría hacerlo, qué se necesita (la fuente, permisos, alguien que conozca las imágenes), cuándo se revisará y cómo se sabrá que quedó resuelto. Agrupa los cambios que comparten causa: si tres hallazgos se arreglan modificando la plantilla, preséntalos como una sola tarea con tres comprobaciones.
-
-Ordena por fases cortas. La primera corrige lo que engaña y lo que bloquea; la segunda, lo que dificulta mucho; la tercera, mejoras. Una fase inicial pequeña y alcanzable suele ser la diferencia entre un informe que se ejecuta y uno que se archiva. No prometas plazos que no puedas sostener: propón, y deja que quien tiene los recursos confirme.
-
-Añade el mantenimiento. ¿Qué se hará para que el problema no vuelva? Una plantilla con estilos de encabezado, una lista de comprobación antes de publicar, un responsable de revisar descripciones. La auditoría que termina en «se corrigió este libro» deja intacto el proceso que produjo el fallo.
-
-### La estructura del informe
-
-Un informe útil empieza por lo que el lector necesita decidir.
-
-1. **Resumen** de una página: estado general, lo bloqueante, lo que funciona y lo que hacer primero.
-2. **Alcance y método**: obra, versión, muestra, criterios, herramientas, versiones, fechas, participantes.
-3. **Hallazgos**, ordenados por gravedad.
-4. **Aspectos que funcionan**.
-5. **Recomendaciones priorizadas y plan**, con responsables sugeridos y fechas propuestas.
-6. **Límites y certeza**.
-7. **Anexos**: informes automáticos, registro de pruebas, declaración de IA.
-
-El informe mismo debe ser accesible: encabezados reales, tablas con cabeceras, texto alternativo en capturas, nada solo en color. Sería incoherente entregar una auditoría que la persona afectada no puede leer.
-
-### El resumen de una página
-
-Muchas personas solo leerán la primera página, así que tiene que sostenerse sola. Escribe en tres o cuatro frases el estado general, sin jerga; nombra lo bloqueante y a quién afecta; di qué funciona; indica las tres primeras acciones; y cierra con el alcance en una línea, para que nadie extienda la conclusión más allá. Evita las puntuaciones inventadas y los porcentajes de accesibilidad: un número único aparenta una precisión que el método no tiene.
-
-Ejemplo ficticio: «En la muestra examinada, una persona que usa lector de pantalla puede abrir el libro y llegar a cada relato desde el índice, pero no puede saltar entre relatos por encabezados ni saber qué muestran las fotografías ni el mapa. Además, los metadatos afirman que hay texto alternativo y no lo hay. Primero: corregir esa afirmación; segundo: marcar encabezados; tercero: describir imágenes. Se revisaron la navegación, tres relatos, las fotografías, el mapa y las notas».
-
-### Comunicar sin exagerar ni suavizar
-
-Elige palabras exactas. «No se pudo navegar por relatos» en lugar de «desastre». «No se probó en lectores de libros electrónicos» en lugar de «funciona en todos». Evita afirmar intenciones («lo hicieron con descuido») y evita también suavizar un bloqueo hasta volverlo invisible («podría mejorarse»). El tono que ayuda a corregir es firme sobre los hechos y amable con las personas.
+Muchas medidas cuestan igual o menos: imprimir menos sobrantes, ajustar el formato, quitar un acabado. Otras cuestan más, como algunos papeles reciclados o imprimir cerca. Presenta la diferencia a quien decide con una tabla simple: costo adicional por ejemplar, efecto esperado, nivel de evidencia. Así la decisión es explícita y no un gesto.
 
 ## Ejemplo guiado
 
-### Caso: «Historias del puerto»
+Caso ficticio: el libro de ensayos de Inés Robles, 192 páginas, formato previsto de 17 por 24, papel de 100 gramos, laminado mate, tirada de 1.500, impreso a distancia.
 
-Todo es ficticio. Rodrigo da permiso y confirma que la licencia permite examinar el archivo y adaptarlo.
+### Paso 1: línea de partida
 
-**Alcance.** Versión del EPUB del sitio de la biblioteca; navegación completa; relatos uno, seis y doce; las veinte fotografías; el mapa; las notas. Fuera: versión en papel, otros nueve relatos en detalle, aplicaciones móviles distintas de dos.
+Interior: 96 hojas × 0,0408 metros cuadrados × 100 gramos son unos 392 gramos. Para 1.500 ejemplares, unos 588 kilos de papel interior sin contar mermas. Las ventas esperadas, por títulos parecidos de Inés, rondan los 700 en el primer año. Todo ello es inventado.
 
-**Exploración.** EPUBCheck señala un error y varias advertencias. El comprobador automático indica imágenes sin alternativa. Los metadatos declaran que el libro tiene texto alternativo.
+### Paso 2: cinco decisiones
 
-**Pruebas.** Con lector de pantalla en una aplicación, la lista de encabezados aparece vacía: coincide con la queja. Las fotografías se anuncian como «imagen» y en tres casos con un nombre de archivo. El mapa no tiene descripción. La tabla de contenido enlaza a los relatos y funciona.
+Primera, ajustar la tirada a 900 y prever reimpresión. Ahorra 600 ejemplares, unos 235 kilos de papel interior. Evidencia: ventas de títulos comparables. Riesgo: si vende más, habrá una reimpresión con costo mayor.
 
-**Antes y después de la redacción.** Primer borrador de Rodrigo:
+Segunda, pasar a 15 por 23 y 90 gramos. La imprenta confirma, en el caso ficticio, que aprovecha mejor la hoja. Con 208 páginas por la caja menor, el interior pasa a 104 hojas × 0,0345 × 90, unos 323 gramos. Evidencia: cálculo y confirmación de imprenta. Riesgo: comprobar legibilidad con una prueba impresa.
 
-> «El libro no es accesible, está todo mal hecho y no cumple la ley».
+Tercera, papel con certificación forestal y constancia de cadena de custodia en la factura. Efecto: trazabilidad de la fibra, no menor huella demostrada.
 
-Redacción final:
+Cuarta, cambiar el laminado por un barniz, previa prueba de resistencia al roce. Efecto probable en reciclaje: desconocido en su magnitud; riesgo de rayones. Si la prueba falla, se conserva el laminado y se explica.
 
-> «En la muestra examinada, los títulos de relato no están marcados como encabezados, por lo que no se puede saltar entre ellos con esa función; la tabla de contenido sí permite llegar a cada uno. Las fotografías y el mapa carecen de descripción, y los metadatos declaran texto alternativo que no está presente. No se evaluó el cumplimiento legal».
+Quinta, imprimir en un taller más cercano si la diferencia de costo es asumible. Evidencia: distancia y modo de transporte; las emisiones no se cuantifican sin factores.
 
-**Hallazgos priorizados.**
+### Paso 3: antes y después de la frase
 
-| Id | Hallazgo | Gravedad | Certeza |
-| --- | --- | --- | --- |
-| H-01 | Metadatos declaran texto alternativo ausente | Alta | Comprobado |
-| H-02 | Títulos de relato no son encabezados | Alta | Comprobado en tres |
-| H-03 | Mapa sin descripción | Bloqueante para su información | Comprobado |
-| H-04 | Fotografías sin descripción | Alta | Comprobado |
-| H-05 | Error de validación en el paquete | Media | Comprobado |
+Antes: «Este libro ha sido impreso de forma sostenible y respetuosa con el planeta».
 
-Fíjate en que H-01 va primero en la corrección, aunque su efecto directo sea menor: mientras el libro declare algo falso, engaña a quien lo busca por esa característica. La recomendación inmediata es quitar o corregir esa declaración antes incluso de describir las fotografías.
+Después: «Interior impreso en papel con certificación forestal, con cadena de custodia documentada. La tirada se ajustó a la demanda prevista para reducir sobrantes».
 
-**Plan.** Primera semana: corregir metadatos y publicar una nota en la ficha. Segunda: marcar encabezados en la fuente y regenerar; validar. Siguientes: describir fotografías y mapa con ayuda de alguien que conozca las historias; repetir pruebas con la usuaria si quiere participar.
+La segunda dice menos y vale más. Aun así, Inés debe comprobar con la imprenta si puede usar el nombre de la certificación y en qué forma, y conservar las facturas.
 
-**Límites declarados.** «No se probó en lectores de tinta electrónica ni con línea braille. La descripción de las fotografías requiere información que no está en el archivo».
+### Paso 4: revisión
 
-### Segundo caso breve: verificar la corrección
+Al cabo de un año, Inés compara ventas, devoluciones y sobrantes con lo previsto. Si vendió 1.100, la reimpresión estuvo justificada. Si vendió 500, la lección es reducir aún más o pasar a demanda. La medida de impacto sin seguimiento es una intención.
 
-Un mes después, Rodrigo pide revisar. No basta leer que se hizo: se repiten exactamente los pasos de cada hallazgo. H-02 queda resuelto en los doce relatos, comprobado uno por uno. H-04 queda resuelto en dieciocho fotografías; en dos, la descripción dice «foto del puerto», genérica: el hallazgo se reescribe como parcial, con su razón.
+### Segundo caso: un catálogo que no quiere sobrar
 
-### Tercer caso: un hallazgo que resultó ser otra cosa
+Caso ficticio y breve. Un museo local prepara el catálogo de una exposición que durará tres meses. La directora pide 2.000 ejemplares porque así el precio por unidad baja. La última exposición vendió 600 catálogos y quedan cajas.
 
-Durante la auditoría del mismo libro inventado, Rodrigo anota que una nota de la editora «no se puede leer». Antes de escribir el hallazgo, repite la tarea en la segunda aplicación y ahí funciona. Abre el archivo y el marcado de la nota es correcto. Vuelve a la primera aplicación y descubre que, con la letra al máximo, la ventana emergente sale fuera de la pantalla y se puede desplazar con un gesto que él no conocía. El hallazgo cambia: ya no es «la nota no se puede leer» sino «en la aplicación y el tamaño indicados, la nota emergente requiere desplazamiento sin indicación visible». La gravedad baja de alta a media, la recomendación es informar al proveedor y no modificar el libro, y la certeza queda como comprobada en esa configuración.
+Antes: «Imprimimos 2.000; el costo por ejemplar es mejor y los que sobren se regalan».
 
-El caso muestra por qué no conviene escribir conclusiones con la primera observación. Reproducir, comparar y aislar, como viste al estudiar las aplicaciones de lectura, también forma parte de auditar.
+El análisis escribe las cuentas. Si el interior pesa 450 gramos, 2.000 ejemplares son 900 kilos de papel interior y 800 serían 360. Aunque se venda un tercio más que la vez anterior, unos 800 cubren la demanda. Y la frase «se regalan» no tiene destinatario: nadie ha pedido esos libros.
 
-### Cómo responder a las objeciones
-
-Al entregar, es normal recibir respuestas como «en mi aparato funciona» o «nadie más se ha quejado». Contesta con evidencia y no con insistencia. Ofrece repetir juntos los pasos del hallazgo en la configuración indicada; si en la suya no se reproduce, anota ambas configuraciones y ajusta el alcance. Que nadie se haya quejado no prueba que no haya barrera: quien no puede usar un libro suele abandonarlo sin escribir.
-
-Si te muestran que te equivocaste, corrige el informe y deja constancia del cambio. Una auditoría que se puede revisar es más fiable que una que se defiende a toda costa.
+Después: «Imprimimos 800 en digital o tirada corta, según cotización equivalente, con posibilidad de reimpresión en la última semana; reservamos 50 para instituciones que los solicitaron y revisamos las ventas al mes». La decisión puede costar más por unidad. Se presenta con la diferencia total y los ejemplares evitados, y decide quien tiene el presupuesto. Si la imprenta no puede reimprimir a tiempo, ese riesgo se declara y se discute la cantidad inicial, no se oculta.
 
 ## Práctica
 
-Duración: entre seis y ocho horas. Materiales: un EPUB de licencia abierta o con permiso escrito, EPUBCheck, un comprobador automático, un lector de pantalla, dos aplicaciones de lectura y las plantillas del repositorio.
+Taller de dos horas.
 
-1. **Permiso y alcance (45 minutos).** `alcance-auditoria.md` con obra, versión, muestra, criterios, fuera de alcance y licencia o permiso.
-2. **Método (30 minutos).** Tareas, herramientas, versiones y formato de hallazgo.
-3. **Exploración (90 minutos).** Informes automáticos y notas con ubicación.
-4. **Pruebas de uso (2 horas).** Registro por tarea en `registro-pruebas.md`.
-5. **Hallazgos (60 minutos).** Fichas completas, con certeza.
-6. **Priorización y plan (45 minutos).** Matriz y calendario propuesto.
-7. **Informe (90 minutos).** `informe-auditoria.md` y declaración de IA.
+Materiales: un libro de tu estantería o un proyecto propio, regla, balanza de cocina si tienes, hoja de cálculo, y cinco preguntas preparadas para una imprenta.
+
+1. (15 minutos) Mide formato, cuenta páginas y, si puedes, pesa el libro.
+2. (20 minutos) Estima el peso del interior suponiendo un gramaje; anótalo como supuesto y compáralo con el peso real.
+3. (25 minutos) Recorre las seis etapas y escribe una decisión posible en cada una.
+4. (30 minutos) Elige cinco, escribe para cada una efecto, evidencia, riesgo y dato faltante.
+5. (15 minutos) Redacta una solicitud de datos a la imprenta.
+6. (15 minutos) Reescribe una afirmación verde que hayas visto (sin nombrar a la empresa) en versión concreta.
+
+Entregables: `plan-impacto.md`, `calculo-papel.csv` y `preguntas-imprenta.md`.
 
 ## Ejercicios
 
-**1. Alcance.** Para un manual de trescientas páginas, propón una muestra y justifícala. *Criterio:* cubre cada tipo de elemento y declara lo que queda fuera. *Pista:* piensa en qué se repite y qué es único.
+### Ejercicio 1: peso de papel
 
-**2. Reescribir hallazgos.** Convierte «las tablas están mal» en una ficha completa con datos inventados. *Criterio:* otra persona puede repetir los pasos. *Solución orientativa:* ubicación, tarea, lo oído y lo esperado.
+Calcula el interior de un libro de 320 páginas, 14 por 21 centímetros, papel de 80 gramos.
 
-**3. Certeza.** Clasifica cinco afirmaciones como comprobado, inferido o supuesto. *Criterio:* una frase de razón en cada una.
+Criterio de aceptación: muestra las hojas, el área y el resultado. Solución: 160 hojas × 0,0294 × 80 son unos 376 gramos.
 
-**4. Gravedad.** Asigna gravedad a: índice sin enlaces, color usado como única señal en un gráfico, margen estrecho, imagen decorativa anunciada. *Criterio:* explica el efecto. *Pista:* piensa quién y cómo se queda sin información.
+### Ejercicio 2: sobrantes
 
-**5. Metadatos falsos.** Explica qué recomendarías y con qué urgencia si un libro declara una característica ausente. *Criterio:* corrige primero la declaración y propone plan.
+Con 3.000 ejemplares y 2.100 vendidos, calcula los sobrantes y el papel interior que representan con el dato del ejercicio anterior.
 
-**6. Informe accesible.** Toma tu informe y compruébalo con lector de pantalla. *Criterio:* encabezados, tablas y enlaces navegables; corrige lo que falle.
+Criterio de aceptación: 900 ejemplares y unos 339 kilos, más una propuesta de qué hacer con ellos. Pista: saldo, donación o distribución a bibliotecas antes de destruir.
+
+### Ejercicio 3: certificación
+
+Explica qué puede y qué no puede afirmar un editor cuyo papel es certificado pero cuya imprenta no lo está.
+
+Criterio de aceptación: separa la propiedad del papel del derecho a usar la etiqueta, y propone verificar las reglas del esquema.
+
+### Ejercicio 4: afirmación verde
+
+Reescribe «libro 100 % ecológico». Criterio de aceptación: nombra el elemento, la propiedad y la prueba. Pista: si no tienes prueba, la frase final puede ser ninguna.
+
+### Ejercicio 5: conflicto
+
+Un libro infantil de uso intensivo: ¿laminado o sin laminado? Criterio de aceptación: argumenta durabilidad y reciclabilidad y dice qué prueba harías.
+
+### Ejercicio 6: prioridad
+
+Ordena cuatro medidas (cubierta sin laminado, tirada realista, tinta vegetal, envíos consolidados) para un título concreto y justifica. Criterio de aceptación: indica qué evita cada una y con qué evidencia.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Informe de herramienta pegado | Se confunde auditoría con escaneo | Añadir pruebas de uso y análisis |
-| Cien hallazgos sin orden | Falta priorizar | Gravedad, extensión y plan |
-| «No cumple la ley» | Se salta a una conclusión legal | Describir hechos y derivar a quien corresponda |
-| Hallazgos no repetibles | Faltan ubicación y pasos | Usar ficha fija |
-| Muestra presentada como total | Alcance mal declarado | Separar comprobado e inferido |
-| Se corrige mientras se audita | Prisa | Registrar primero |
-| Tono acusatorio | Frustración | Hablar del libro y de los hechos |
+| Lema ambiental sin datos | Se quiere sonar responsable | Publicar solo lo comprobable |
+| Creer que certificado significa baja huella | Se confunde origen con impacto total | Explicar qué cubre el sello |
+| Elegir reciclado sin muestra | Se supone equivalente | Pedir prueba impresa |
+| Ahorrar gramaje y transparentar | Se olvida la lectura | Comprobar opacidad |
+| Tirada inflada por costo unitario | Se mira solo el precio por ejemplar | Sumar sobrantes, almacén y devoluciones |
+| Sello en créditos sin permiso | Se ignoran las reglas del esquema | Confirmar con la imprenta certificada |
+| Cifras de emisiones sin fuente | Se copian de la web | Usar factores oficiales o no dar cifra |
 
-El error más grave es afirmar más de lo comprobado. Perjudica a la biblioteca, que puede tomar decisiones equivocadas, y a la usuaria, que puede creer resuelto lo que no se miró.
+El error más costoso es el de la tirada inflada, porque combina daño económico y ambiental y suele justificarse con una cuenta incompleta. El más dañino para la reputación es el lema sin datos.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia una auditoría de un informe de herramienta?**
+1. ¿Por qué no existe una decisión sostenible sin adjetivos?
 
 <details><summary>Respuesta</summary>
 
-La auditoría tiene alcance, método, criterios, pruebas de uso, análisis y prioridades; la herramienta solo señala indicios automáticos.
+Porque el impacto tiene varias dimensiones y mejorar una puede empeorar otra; hay que decir cuál se reduce y bajo qué condiciones.
 
 </details>
 
-**2. ¿Qué campos hacen repetible un hallazgo?**
+2. ¿Qué afirma una certificación forestal?
 
 <details><summary>Respuesta</summary>
 
-Ubicación, pasos, resultado observado y esperado, herramientas y versiones, y certeza.
+Algo sobre el origen y la trazabilidad de la fibra según su esquema; no prueba la huella total ni la reciclabilidad.
 
 </details>
 
-**3. ¿Por qué declarar lo que no se revisó?**
+3. ¿Cómo se calcula el peso del interior?
 
 <details><summary>Respuesta</summary>
 
-Para que el informe no se lea como una garantía total y el responsable sepa qué queda por comprobar.
+Hojas (páginas entre dos) por área de la hoja en metros cuadrados por gramaje.
 
 </details>
 
-**4. ¿Qué es más urgente, una declaración falsa en los metadatos o un margen incómodo?**
+4. ¿Qué diferencia preconsumo de posconsumo?
 
 <details><summary>Respuesta</summary>
 
-La declaración falsa: engaña a quien busca esa característica y puede tener consecuencias.
+El preconsumo son recortes de fabricación; el posconsumo es papel que ya fue usado y se recuperó.
 
 </details>
 
-**5. ¿Qué principio se asocia a un capítulo sin encabezados?**
+5. ¿Qué riesgo tiene la tirada larga y cuál la demanda?
 
 <details><summary>Respuesta</summary>
 
-Perceptible, porque la estructura no se transmite, y operable, porque no se puede navegar por ella.
+La larga, sobrantes y destrucción; la demanda, costo unitario mayor y envíos sueltos.
 
 </details>
 
-**6. ¿Puede tu informe concluir que el libro incumple una norma legal?**
+6. ¿Cuándo un laminado puede reducir el impacto total?
 
 <details><summary>Respuesta</summary>
 
-No como dictamen. Puede señalar la relación entre hallazgos y requisitos y derivar la conclusión a quien tenga competencia.
+Cuando alarga mucho la vida útil de un libro de uso intensivo y evita reemplazarlo, aunque complique el reciclaje.
 
 </details>
 
-**7. ¿Qué haces si el archivo está protegido?**
+7. ¿Qué hace verificable una afirmación?
 
 <details><summary>Respuesta</summary>
 
-No desprotegerlo; auditar lo que sea posible por vías legítimas y declarar la limitación o pedir un archivo al titular.
+Nombrar el elemento concreto, la propiedad, la cantidad si existe y la prueba documental.
 
 </details>
 
-**8. ¿Cómo se verifica una corrección?**
+8. ¿Qué haces si no tienes un dato?
 
 <details><summary>Respuesta</summary>
 
-Repitiendo los mismos pasos en la versión nueva y registrando el resultado, sin fiarse del aviso de que está hecho.
+Declararlo desconocido, pedirlo al proveedor y no sustituirlo por una cifra inventada.
 
 </details>
 
@@ -380,73 +353,70 @@ Repitiendo los mismos pasos en la versión nueva y registrando el resultado, sin
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Auditoría | audit | Examen sistemático frente a criterios declarados |
-| Alcance | scope | Qué se revisa y qué queda fuera |
-| Muestra | sample | Partes representativas examinadas |
-| Hallazgo | finding | Observación documentada con evidencia |
-| Gravedad | severity | Efecto del fallo en el acceso |
-| Recomendación | recommendation | Acción propuesta para corregir |
-| Reproducible | reproducible | Que otra persona puede repetir y obtener lo mismo |
-| Certeza | confidence | Grado en que una afirmación se ha comprobado |
-| Verificación | verification | Repetición de pruebas tras la corrección |
+| Ciclo de vida | life cycle | Etapas de un producto desde las materias primas hasta su final |
+| Cadena de custodia | chain of custody | Registro que rastrea la fibra certificada entre eslabones |
+| Fibra posconsumo | post-consumer fibre | Fibra recuperada de productos ya usados |
+| Destintado | de-inking | Eliminación de la tinta durante el reciclaje del papel |
+| Lavado verde | greenwashing | Presentar beneficios ambientales sin prueba o de forma engañosa |
+| Merma | waste, spoilage | Material comprado que no llega al producto final |
+| Devolución | returns | Ejemplares no vendidos que regresan a la editorial o distribuidora |
+| Compuestos orgánicos volátiles | volatile organic compounds | Sustancias que se evaporan y pueden afectar salud y aire |
+| Gestión ambiental | environmental management | Sistema organizativo para controlar aspectos ambientales |
+| Gramaje | grammage | Masa del papel por metro cuadrado |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `informe-auditoria.md` con alcance, método, hallazgos con evidencia y plan priorizado.
+El artefacto es `plan-impacto.md` con `calculo-papel.csv`.
 
 Lista de verificación:
 
-- Permiso o licencia registrado.
-- Alcance, muestra y exclusiones declarados.
-- Criterios, herramientas, versiones y fechas.
-- Pruebas con lector de pantalla y teclado.
-- Cada hallazgo con ubicación, pasos, principio, gravedad, acción y certeza.
-- Sección de lo que funciona.
-- Plan priorizado y límites.
-- Informe accesible y declaración de IA.
+- Hay cinco decisiones, cada una con efecto, evidencia y riesgo.
+- Hay al menos un cálculo de papel con supuestos declarados.
+- Los datos faltantes aparecen como desconocidos, con a quién pedirlos.
+- Ninguna afirmación pública carece de prueba.
+- Se comprueba que la lectura y la durabilidad no se sacrifican sin decirlo.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de quejas o informe automático sin método |
-| Suficiente | Cada hallazgo tiene evidencia, principio y acción, y hay plan |
-| Sólido | Además, participación de usuarios, certeza clara y verificación prevista |
+| Insuficiente | Lemas sin datos y decisiones genéricas |
+| Suficiente | Cinco decisiones con evidencia y cálculo |
+| Sólido | Prioriza con criterio, declara incertidumbres y propone seguimiento anual |
 
 ## Límites
 
-La auditoría de una muestra no garantiza el libro completo ni su comportamiento en todos los programas. No sustituye un dictamen legal ni una certificación. Las pautas y especificaciones cambian; anota la versión y vuelve a revisar. No cubre PDF ni audio en profundidad, aunque el método se adapta.
+Esta clase no hace un análisis de ciclo de vida ni calcula huellas de carbono. No compara proveedores ni precios, y las certificaciones, etiquetas, normativas y condiciones comerciales cambian: no se consultaron para esta versión, revísalas tú en la fuente oficial y anota la fecha. Las obligaciones legales sobre declaraciones ambientales dependen de la ley aplicable; no es asesoría legal.
 
-Ética: respeta a los autores y a las personas usuarias; no publiques el informe sin acordarlo. Derechos: trabaja sobre copia y según la licencia. Uso de IA: puede ayudar a redactar o resumir, pero no es evidencia: nunca escribas un hallazgo que no hayas comprobado, y declara su uso. No subas a servicios externos obras o datos sin permiso. Accesibilidad: el informe debe poder leerlo quien se quejó.
+Las prácticas de devolución y la infraestructura de reciclaje varían mucho entre países, así que lo que sirve en un mercado puede no servir en otro. Si usas IA para estimar impactos, trata sus cifras como sin verificar y decláralo. Ética: no presentes como logro lo que es obligación legal ni ocultes el peor impacto detrás del mejor. Accesibilidad: un ahorro de papel no debe reducir la letra ni el contraste por debajo de lo cómodo. Derechos: las marcas de certificación tienen reglas de uso propias; no las reproduzcas sin autorización.
 
-### ¿Qué hago si el responsable no quiere corregir?
+### Preguntas frecuentes
 
-Entrega el informe con los hechos y el impacto, propone alivios y deja constancia. La decisión y sus consecuencias son suyas; no modifiques la obra sin derecho a hacerlo.
+¿Es mejor el libro digital? Depende del dispositivo, de cuántos libros leas en él y de la energía usada; sin datos no hay respuesta general.
 
-### ¿Cuánto debe durar una auditoría?
-
-Depende del libro y del alcance. Mide tu primera auditoría por fases y usa ese dato para estimar las siguientes.
+¿Merece la pena para una tirada de cien? Sí en lo que no cuesta: cantidad ajustada, formato eficiente y afirmaciones honestas.
 
 ## Fuentes
 
-- W3C, EPUB Accessibility 1.1. Qué respalda: criterios de evaluación, metadatos y declaración de conformidad. (oficial, consultada el 2026-12-26)
-- W3C, Web Content Accessibility Guidelines. Qué respalda: principios y criterios a los que se vinculan los hallazgos. (sugerida, no consultada en esta versión)
-- W3C, EPUBCheck, documentación del proyecto. Qué respalda: validación de formato. (sugerida, no consultada en esta versión)
-- DAISY Consortium, Ace by DAISY. Qué respalda: comprobación automática de accesibilidad. (sugerida, no consultada en esta versión)
-- Unión Europea, Directiva (UE) 2019/882. Qué respalda: requisitos de libros electrónicos a los que se puede relacionar un hallazgo. (oficial, consultada el 2026-12-26 en la reproducción del sitio de legislación del Reino Unido)
-- W3C, Website Accessibility Conformance Evaluation Methodology. Qué respalda: ideas de alcance y muestreo, originalmente para sitios web. (sugerida, no consultada en esta versión)
+- ISO 14040 e ISO 14044, gestión ambiental y análisis de ciclo de vida: respaldan la lógica de evaluar por etapas. (oficial; ficha confirmada: https://committee.iso.org/standard/37456.html , https://committee.iso.org/standard/38498.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- ISO 14021, ISO 14024 e ISO 14025, etiquetas y declaraciones ambientales: respaldan la distinción entre tipos de declaraciones. (oficial; ficha confirmada: https://committee.iso.org/standard/66652.html , https://committee.iso.org/standard/72458.html , https://committee.iso.org/standard/38131.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; las tres ediciones citadas en las fichas están retiradas y sustituidas por las de 2026).
+- ISO 14001, sistemas de gestión ambiental: respalda lo que certifica y lo que no certifica un sistema de gestión. (oficial; ficha confirmada: https://committee.iso.org/standard/60857.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 2015 está retirada, sustituida por ISO 14001:2026).
+- Forest Stewardship Council (FSC), estándares de gestión forestal y cadena de custodia: respalda la trazabilidad de la fibra. (oficial; verificada: https://fsc.org/en/chain-of-custody; consultada el 2026-12-25; verificada la cadena de custodia, no el estándar de gestión forestal).
+- Programme for the Endorsement of Forest Certification (PEFC), estándares de cadena de custodia: respalda la certificación alternativa. (oficial; verificada: https://cdn.pefc.org/pefc.org/media/2020-02/66954288-f67f-4297-9912-5a62fcc50ddf/23621b7b-3a5d-55c9-be4d-4e6a5f61c789.pdf; consultada el 2026-12-25).
+- ISO 9706, papel para documentos y requisitos de permanencia: respalda la mención de papel permanente. (ficha confirmada: https://committee.iso.org/standard/17562.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 1994 está retirada, sustituida por ISO 9706:2025).
+- Reglamento (UE) 2023/1115 sobre productos libres de deforestación y sus modificaciones: respalda la existencia de regulación cambiante; verifica el texto consolidado. (oficial; verificada: http://publications.europa.eu/resource/celex/32023R1115 , http://publications.europa.eu/resource/celex/32025R2650; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Reúne «Estructura semántica y orden de lectura», «Lectores de pantalla y pruebas con usuarios» y «Normativa de accesibilidad: European Accessibility Act y otras», y usa la base de «Proyecto: EPUB3 accesible validado».
+Esta clase se apoya en Papel: tipos, gramaje y volumen; en Formatos y tamaños de libro; en Offset, digital y tirada corta; en Impresión bajo demanda; y en Cálculo de costos de producción, donde la merma ya aparecía como dinero. Se conecta más adelante con las clases sobre ética, sostenibilidad y responsabilidad editorial y con las de cadena de suministro y distribución.
 
-Con este informe cierras el bloque de libros digitales y accesibilidad. El siguiente comienza con «Qué son los metadatos y por qué importan»: los datos que permiten que un libro, ya accesible, se encuentre y se reconozca.
+La siguiente clase, Libros accesibles impresos: braille y letra grande, añade otra responsabilidad del objeto físico: que pueda leerlo más gente. Aparecerá una tensión conocida, porque la letra grande y el braille necesitan más papel. Ahora tienes herramientas para discutirla con honestidad en lugar de tratar un valor como enemigo del otro.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.21](../../26/21/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.01 (otro bloque) →](../../27/01/README.md)**
+**[← Clase 26.21](../../26/21/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.23 →](../../26/23/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

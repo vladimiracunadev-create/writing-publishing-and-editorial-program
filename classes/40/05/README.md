@@ -1,375 +1,362 @@
 <div align="center">
 
-# 📗 Clase 40.05 — Dossier de prensa y nota de prensa
+# 📗 Clase 40.05 — Logística y almacenaje
 
-**Bloque 40 · Marketing del libro y comunidad · clase 5 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 5 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.04](../../40/04/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.06 →](../../40/06/README.md)**
+**[← Clase 40.04](../../40/04/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.06 →](../../40/06/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-Traes de Sinopsis, solapas y textos de venta un paquete de textos verificados y de Título, subtítulo y portada como marketing una cubierta decidida. De las clases de Periodismo traes la idea de noticia, de fuente y de verificación, y la costumbre de separar hechos de opiniones. Aquí esos materiales se ordenan para alguien que tiene poco tiempo y muchas propuestas: una persona que trabaja en un medio.
+Hasta aquí el libro se ha movido en diagramas: flechas de la imprenta al distribuidor y de este a las librerías. En Consignación, devolución y descuentos usaste una cifra supuesta de 400 u.m. por cada ejemplar devuelto. En esta clase vas a averiguar de qué está hecha una cifra así, porque mover libros cuesta dinero, tiempo y atención, y esos costos cambian mucho según cómo se agrupen los pedidos.
 
-El caso es inventado. La pequeña editorial Cal y Canto publica *Los nombres del secano*, un ensayo de Elena Vidal sobre las palabras con que una comarca agrícola nombraba la lluvia, la tierra y la sequía. La responsable de comunicación, que es también la correctora, redacta una nota que comienza así: «Cal y Canto tiene el orgullo de presentar una obra excepcional de una autora imprescindible». El ISBN de la nota no coincide con el del libro, la fecha dice «próximamente» y la única fotografía es un recorte de una red social.
+El caso sigue siendo *Huertos en poco espacio*, de la editorial ficticia Faro Chico: 160 páginas, unos 260 gramos, formato mediano, tirada de 1.000 ejemplares. Tiene que entregar parte de la tirada a un distribuidor, enviar pedidos de un solo libro a compradores de su web y cajas pequeñas a viveros y librerías cercanas. Todas las tarifas y tiempos que verás son inventados para practicar.
 
-Vas a producir dos archivos: `dossier-prensa.pdf`, de dos páginas, y `nota-prensa.md`, de una, acompañados de una hoja de verificación donde conste de dónde sale cada dato.
+Vas a producir `costo-logistico.csv` con su explicación: un cálculo de costo logístico por ejemplar para dos tipos de pedido. Conviene tener a mano una balanza de cocina, una regla y, si es posible, las tarifas publicadas de un transportista real de tu país, con la fecha de consulta.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir la función de una nota de prensa, un dossier y un correo de presentación.
-2. Encontrar el ángulo de actualidad o de interés de un libro sin forzarlo.
-3. Redactar un titular y un primer párrafo que contengan la noticia y los datos esenciales.
-4. Reunir un dossier completo, ordenado y accesible, con imágenes y citas autorizadas.
-5. Verificar cada dato, cita, imagen y enlace antes de enviar y corregir un error ya enviado.
-6. Reconocer la diferencia entre información y publicidad y escribir como la primera.
+1. Describir las operaciones logísticas de un libro y los costos asociados a cada una.
+2. Calcular peso y volumen de un envío, y explicar por qué un transportista puede cobrar por cualquiera de los dos.
+3. Estimar el costo logístico por ejemplar para pedidos de distinto tamaño.
+4. Identificar costos ocultos: almacenaje, seguro, errores, daños y capital inmovilizado.
+5. Fijar condiciones de envío que no destruyan el margen, como mínimos de pedido o cobro al comprador.
+6. Medir y registrar datos logísticos para mejorarlos.
 
 ## Por qué importa
 
-Un periodista o una responsable de una sección cultural recibe más propuestas de las que puede atender. No está esperando tu libro. Decide en segundos si hay algo para su público, y si lo hay, necesita datos que pueda usar sin perseguirte. Una nota confusa se descarta; una nota con un dato erróneo puede terminar publicada con el error y dañar la confianza en quien la envió.
+Una pequeña editorial abre una tienda en su web, ofrece envío gratis para animar las ventas y recibe su primer pedido: un libro, a la otra punta del país. El embalaje, la preparación y el transporte suman más que lo que queda después de la impresión y la regalía. La venta, que parecía una buena noticia, pierde dinero. Si el pedido se repite cien veces, la pérdida se repite cien veces.
 
-La dificultad de fondo es de punto de vista. Para ti, que el libro salga ya es un acontecimiento. Para el medio, se publican libros todos los días. La noticia está en otra parte: en lo que el libro descubre, en el momento en que sale, en el lugar al que afecta, en la conversación en la que puede entrar.
+El error no estaba en vender un solo libro, sino en no saber cuánto costaba enviarlo. La logística tiene una particularidad: los costos fijos por envío pesan mucho cuando el pedido es pequeño. Entenderlo permite decidir precios de envío, mínimos, puntos de retiro, cajas y calendarios con algo más que intuición.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Ángulo | Une el libro con un interés del público del medio | Da razón para publicar ahora |
-| Titular | Dice la noticia | Decide si se sigue leyendo |
-| Primer párrafo | Concentra los datos esenciales | Permite usar la nota aunque se corte |
-| Dossier | Reúne materiales listos | Ahorra trabajo y errores |
-| Verificación | Cada dato contra su fuente | Protege credibilidad |
-| Accesibilidad | Texto real y alternativas | Todos pueden leerlo y copiarlo bien |
+| Almacenaje | Los ejemplares ocupan espacio y se deterioran | Determina daños y costos que crecen con el tiempo |
+| Embalaje | Protege y también pesa y cuesta | Un mal embalaje produce devoluciones |
+| Transporte | Se cobra por peso, volumen, distancia y servicio | Cambia el margen según el destino |
+| Agrupación | Varios ejemplares reparten costos fijos | Explica por qué los pedidos pequeños pierden |
+| Registro | Medir permite comparar y corregir | Sin datos no hay mejora |
 
 ## La idea, paso a paso
 
-### Tres piezas que se confunden
+### Qué incluye la logística
 
-![Comparación de la función de la nota de prensa, del dossier de prensa y del correo que presenta el envío](../../../assets/diagramas/clases/40-05-2.svg)
+Llamamos **logística** al conjunto de operaciones que hacen que el producto esté donde debe, en el estado correcto y en el momento acordado. En un libro impreso incluye recibir la tirada, guardarla, preparar pedidos, embalar, transportar, entregar, gestionar incidencias y recibir lo que vuelve. Parece simple y lo es en cada paso, pero la suma de pasos pequeños es donde se pierden tiempo y dinero.
 
-La comparación asigna a cada pieza un momento. El correo abre la puerta y es personal. La nota dice qué ocurre. El dossier responde a quien ya se interesó. La separación no es una ley: en proyectos pequeños, el correo puede incluir la nota en el cuerpo y enlazar el dossier. Lo que no conviene es mandar veinte páginas adjuntas a quien no te conoce.
+Todas estas operaciones pueden hacerse en casa, subcontratarse a un operador logístico, o dejarse a un distribuidor. La elección no cambia los pasos; cambia quién los ejecuta, qué se cobra y qué información recibes.
 
-Una **nota de prensa** es un texto breve que anuncia una novedad con datos verificables, escrito de modo que alguien pueda basarse en él para informar. Un **dossier de prensa** es el conjunto de materiales sobre el libro y su autor. No son folletos de venta, aunque compartan datos con ellos.
+### La recepción
 
-### Encontrar el ángulo
+Cuando la imprenta entrega, el primer gesto es **recibir**: contar cajas, comparar con el documento de entrega, abrir algunas al azar, mirar cubiertas, pliegos y lomo, y anotar cualquier daño antes de firmar, si es posible. Un reclamo presentado semanas después cuesta mucho más que una nota en la recepción. El registro del **lote**, con fecha, cantidad e identificación de la tirada, permitirá saber más tarde qué ejemplares salieron de cuál, algo que se retoma en Trazabilidad y sostenibilidad logística.
 
-El **ángulo** es el punto de vista desde el que un hecho interesa a un público. Un mismo libro admite varios. *Los nombres del secano* puede ser noticia como rescate de un vocabulario que se pierde, como mirada a la sequía desde el habla, como trabajo de una vecina de la comarca o como material para docentes de lengua. Cada ángulo apunta a medios distintos.
+Para *Huertos*, si las cajas traen 40 ejemplares, la tirada de 1.000 son 25 cajas de algo más de 10 kilos cada una: 260 gramos por 40 son 10,4 kilos, más el cartón. No es un volumen enorme, pero tampoco es poco: hay que tener dónde ponerlas y alguien que pueda levantarlas sin lesionarse. Si pides las cajas a la imprenta, especifica cuántos ejemplares y qué peso máximo admiten.
 
-Para encontrarlos pregunta: ¿qué sabe este libro que no se sabía o no estaba reunido? ¿A quién afecta? ¿Hay una fecha, una conmemoración, una conversación pública en la que encaje sin forzar? ¿Hay un vínculo local? ¿Hay una historia verificable detrás de su elaboración?
+### El almacenaje
 
-El ángulo debe ser cierto y proporcionado. Unir un libro a una desgracia reciente para ganar atención puede resultar oportunista y herir. Si el vínculo necesita tres frases de justificación, probablemente no existe. Y si no hay ninguna novedad más allá de la publicación, dilo con sencillez: una nota de «novedad editorial» bien hecha sirve a las secciones que reseñan libros.
+Guardar libros parece no costar nada si caben en un cuarto de la casa. Cuesta, aunque no se facture: ocupan un espacio que tiene alquiler, se dañan con la humedad, la luz y los golpes, atraen insectos, y obligan a contar. En una bodega contratada el costo aparece como cargo por metro, por pallet o por unidad de espacio, y suele haber cargos por entrada y salida.
 
-El contraejemplo es el ángulo que solo interesa a quien publica: «nuestra editorial cumple su quinto título». Puede importar a un boletín del sector, casi nunca al lector general.
+Las condiciones importan. El papel absorbe humedad y se deforma; el calor y la luz alteran cubiertas. No apoyes cajas directamente en el piso, no las apiles más allá de lo que resista el cartón, y aleja de ventanas y tuberías. Ordena por título y edición y marca las cajas abiertas.
 
-### El titular
+**El tiempo multiplica.** Supón que Faro Chico paga 30.000 u.m. al mes por un espacio donde caben sus 1.000 ejemplares. Si el promedio almacenado durante el año es de 500, el costo anual de 360.000 equivale a 720 u.m. por ejemplar medio guardado. Guardar un libro tres años puede costar más que imprimirlo. Este razonamiento vuelve en Gestión de stock y reimpresiones.
 
-El titular informa. Contiene quién o qué y lo que pasa: «Un ensayo reúne más de trescientas palabras del secano que casi no se usan». Si la cifra es cierta y está contada en el libro, es un buen titular. «Una joya imprescindible de nuestra tierra» no informa de nada.
+### La preparación del pedido
 
-Evita mayúsculas sostenidas, signos de exclamación y juegos que solo se entienden después de leer. Una **bajada** o subtitular de una o dos líneas puede añadir el dato que no cupo: autora, sello, fecha.
+**Preparar** es localizar el título, contar, comprobar que la edición sea la correcta y juntar lo que corresponde al destinatario. Para pedidos pequeños, el tiempo por ejemplar es alto: imprimir la etiqueta, buscar la caja, pegar, anotar. Si tardas seis minutos en un pedido de un libro y veinte en uno de veinte libros, el segundo consume un minuto por ejemplar y el primero seis.
 
-Escribe también el asunto del correo, que es el primer titular que se ve. Debe decir de qué va sin engañar: no simules una respuesta con «Re:» ni una urgencia que no existe.
+El tiempo de una persona tiene costo aunque sea tu propia hora. Elige un valor y úsalo con coherencia. En este ejercicio supondremos 6.000 u.m. por hora, es decir, 100 por minuto.
 
-### El primer párrafo y la pirámide
+### El embalaje
 
-El periodismo informativo usa a menudo la **pirámide invertida**: lo más importante primero y después, en orden decreciente, los detalles. Sirve a quien lee deprisa y a quien recorta desde el final.
+El **embalaje** tiene tres tareas: proteger de golpes y humedad, identificar el envío y no desperdiciar material ni peso. Un libro que llega con las esquinas dobladas genera una devolución o una queja, y el costo total de reemplazarlo suele superar lo que habría costado protegerlo. Un sobre acolchado o una caja ajustada con un cartón rígido suelen bastar para un ejemplar; para varios, una caja sin huecos, porque los libros que bailan dentro se golpean entre sí.
 
-![Cuatro niveles de una nota de prensa en orden de importancia: titular, primer párrafo, desarrollo y datos de referencia](../../../assets/diagramas/clases/40-05-1.svg)
+El exceso también cuesta. Una caja grande para un libro pequeño paga volumen, material y relleno. La elección correcta se puede probar: dejar caer desde poca altura un paquete con un ejemplar de prueba y mirar las esquinas es una comprobación barata y reveladora.
 
-La figura muestra que los niveles superiores deben sostenerse solos. Si solo se publican el titular y el primer párrafo, el lector sabrá qué libro es, de quién, cuándo sale y por qué importa. La figura deja de valer en textos narrativos, como un reportaje propio o una carta de autor, donde el orden es otro; no la impongas a todo.
+### Peso y volumen
 
-El primer párrafo responde qué, quién, cuándo, dónde y por qué. Para el caso: «Cal y Canto publica el 14 de abril *Los nombres del secano*, de Elena Vidal, un ensayo que recoge el vocabulario con que los agricultores de una comarca interior describían la lluvia y la tierra, a partir de conversaciones con vecinos y documentos municipales». Si el libro no se basa en documentos municipales, esa frase no va.
+Muchos transportistas calculan el precio por el **peso real** o por el **peso volumétrico**, y cobran el mayor. El peso volumétrico se obtiene multiplicando largo, ancho y alto de la caja y dividiendo por un factor que cada empresa publica. La idea es sencilla: una caja liviana y grande ocupa espacio en el vehículo que también hay que pagar.
 
-### El desarrollo y la cita
+**Ejemplo.** Una caja de 40 por 30 por 25 centímetros tiene 30.000 centímetros cúbicos. Con un factor hipotético de 5.000, su peso volumétrico es 6 kilos. Si el contenido pesa 3 kilos, se cobrará por 6. Con los libros, que son densos, suele ganar el peso real, pero un embalaje holgado puede invertirlo. Antes de elegir cajas, pregunta a tu transportista cómo calcula.
 
-Dos o tres párrafos amplían: cómo se hizo, qué contiene, un ejemplo concreto. El ejemplo vale más que la descripción: citar tres palabras del glosario y lo que significan muestra el libro mejor que llamarlo «fascinante».
+### El transporte
 
-La **cita** es el lugar de la valoración. Se atribuye a una persona con nombre y función, suena como se habla y aporta algo que el resto no dice. «Estamos muy contentos de publicar esta obra» no aporta nada. Una frase de la autora sobre una palabra que solo una vecina recordaba aporta escena y motivo. La cita debe haber sido dicha o aprobada por quien se atribuye. No se inventan citas «en nombre de».
+El precio depende de la distancia, el peso tarifable, la urgencia, el tipo de entrega, el seguro y a veces de zonas remotas. Puede haber recargos por combustible, por intento fallido o por devolución al remitente. La tarifa publicada puede diferir de la que obtienes con un contrato. Pide cotización por escrito y anota su fecha de validez.
 
-### Cifras que ayudan y cifras que estorban
+Los transportistas ofrecen distintos niveles: entrega a domicilio, retiro en sucursal, puntos de recogida, entrega programada. El retiro en un punto puede ser más barato y evitar intentos fallidos. Para viveros cercanos, a veces una ruta semanal en persona cuesta menos que cinco envíos, pero hay que contar el tiempo y el traslado.
 
-Un número concreto da peso a una nota cuando el lector puede entender qué cuenta y cómo se obtuvo: entradas de un glosario, años que abarca una crónica, personas entrevistadas. Estorba cuando es un adorno, como los miles de horas de trabajo que nadie midió, o cuando necesita explicación para no inducir a error. Antes de incluirlo, escribe al margen qué contaste, con qué criterio y en qué versión del archivo. Si no puedes escribir esas tres cosas en una línea, la cifra no está lista para salir y es mejor describir con palabras.
+![Secuencia de seis operaciones logísticas desde la recepción de la tirada en bodega hasta la confirmación de entrega al destinatario](../../../assets/diagramas/clases/40-05-1.svg)
 
-### La ficha técnica y el contacto
+La secuencia muestra que cada pedido atraviesa las mismas operaciones, sea grande o pequeño. La conclusión es que un error en una etapa temprana, como una recepción sin contar, aparece después como faltante sin explicación. No representa la devolución, que recorre varios de estos pasos en sentido contrario, ni la venta digital, donde casi todos desaparecen.
 
-Al final, en bloque y sin adornos: título y subtítulo exactos, autor y otros colaboradores, sello, ISBN de cada formato que corresponda, número de páginas, formato, precio con moneda y país, fecha de publicación, idioma y puntos de venta si es relevante. Y el contacto: una persona con nombre, correo y, si lo acepta, teléfono, que de verdad conteste.
+### La dirección, los datos y la etiqueta
 
-Si el texto debe no publicarse antes de una fecha, se indica un **embargo** de forma clara, con día, hora y zona horaria. Un embargo es un acuerdo de cortesía con quien lo acepta, no una obligación automática; no envíes información que te perjudicaría si saliera antes.
+Un envío falla a menudo antes de salir. La dirección está incompleta, falta el número de departamento, el nombre no coincide o el teléfono está mal. Cada error se paga con un segundo intento, un retorno al remitente o un paquete perdido. La corrección más barata ocurre en el formulario de compra: campos separados, comuna o municipio obligatorio, teléfono de contacto y un resumen que el comprador revisa antes de pagar.
 
-### Qué lleva el dossier
+La **etiqueta** debe ser legible, resistente y única. Si reutilizas cajas, tapa las etiquetas antiguas: un código viejo puede desviar el paquete. Anota en la caja, además, algo que te permita saber qué lleva sin abrirla, como el número de pedido. Guarda el comprobante de entrega al transportista, porque es la prueba de que el paquete salió de tus manos si hay reclamo.
 
-Un dossier manejable tiene dos páginas y enlaces a materiales descargables: ficha del libro; sinopsis corta y larga; biografía en dos tamaños; presentación del ángulo o temas de conversación; preguntas posibles para entrevista; citas y opiniones verificables con autorización; imágenes (cubierta y retrato) en alta y baja resolución con crédito y condiciones de uso; fragmento autorizado; calendario de actos y contacto.
+Trata los datos con medida. Pide solo lo necesario para entregar y cobrar, no los copies en hojas que circulan sin control y borra o anonimiza lo que ya no necesites según la norma aplicable. Una lista de direcciones es un activo sensible, y también una responsabilidad.
 
-Las **preguntas sugeridas** ayudan a quien tiene poco tiempo, sin obligarle a usarlas. No incluyas respuestas que la autora no pueda sostener improvisando.
+### Preparación por lotes
 
-Las imágenes necesitan **crédito** y permiso. Quien hizo el retrato suele ser titular de derechos sobre la foto; pide por escrito la autorización para difusión en prensa. Si aparecen otras personas, considera también su consentimiento. Depende de la ley aplicable y no es asesoría legal. Nombra los archivos con sentido, por ejemplo `vidal-elena-retrato-credito.jpg`, para que no se pierdan en una carpeta ajena.
+Cuando varios pedidos llegan a la vez, preparar uno por uno obliga a repetir cada gesto: ir a buscar el libro, cortar la protección, imprimir la etiqueta. Agrupar tareas reduce el tiempo por pedido. Primero se imprimen todas las etiquetas, luego se cuentan todos los libros, después se embalan en serie y finalmente se verifica cada paquete contra la lista antes de cerrarlo.
 
-### Escribir como noticia y no como publicidad
+La verificación final no debe eliminarse para ganar velocidad. Un libro equivocado cuesta un envío de ida, otro de vuelta, uno nuevo y la paciencia del comprador. Una segunda mirada de pocos segundos evita la mayor parte. Si trabajas en pareja, que quien verifica no sea quien preparó; si trabajas solo, deja un rato entre preparar y revisar.
 
-Este es el punto difícil. La publicidad valora; la noticia informa y atribuye las valoraciones. Para convertir una en otra, aplica tres reglas. Sustituye cada adjetivo de elogio por el hecho que lo motivaba. Si quieres conservar una valoración, ponla en boca de alguien identificado. Escribe en tercera persona, sin «te invitamos» ni «no te pierdas».
+Con una preventa grande esto es decisivo. Ciento cincuenta pedidos de un libro, a seis minutos cada uno, son quince horas. Si por lotes bajan a tres minutos, son siete y media. La diferencia es un día de trabajo, que puede ser justo el que falta antes del lanzamiento.
 
-Antes: «Una obra excepcional que emocionará a todos». Después: «El libro incluye un glosario de trescientas doce entradas y relatos de dieciséis vecinos sobre los años secos». Las cifras son del ejemplo ficticio; en tu nota, solo las que hayas contado.
+### La logística de vuelta
 
-Tampoco escribas la nota como si fuera una reseña de un tercero. Si un medio la reproduce tal cual, el lector debe poder saber que la información viene de la editorial; si pagas por su publicación, es publicidad y ha de señalarse conforme a las normas aplicables.
+Las devoluciones de librerías y las de compradores particulares recorren el camino al revés y suelen estar peor organizadas. Al recibir un retorno hay que registrarlo, inspeccionarlo y decidir: vuelve al stock vendible, se separa como dañado o se descarta. Si todo entra a la misma caja, en unos meses nadie sabrá cuántos ejemplares vendibles hay.
 
-### Verificar antes de enviar
+El costo de vuelta incluye flete si lo pagas, tiempo de revisión y, a veces, reembalaje. Para un comprador particular, el derecho a devolver en ventas a distancia depende de la normativa de cada país; escribe tu política con claridad y revisa que no contradiga la ley. Pide fotografías ante un daño: ayudan a decidir si el problema fue el embalaje, el transporte o el propio libro.
 
-![Secuencia de cinco comprobaciones previas al envío: datos del libro, citas, imágenes, enlaces y lectura por otra persona](../../../assets/diagramas/clases/40-05-3.svg)
+Considera cuándo no conviene pedir que el libro vuelva. Si el retorno cuesta más que el ejemplar, puede ser razonable reponerlo y permitir que el comprador conserve o done el dañado. Esa decisión debe estar prevista, para no improvisarla cada vez y para evitar abusos.
 
-El flujo pone la comprobación de datos antes que la de estilo, porque un error de fecha cuesta más que una frase torpe. No elimina todos los errores, y su límite está en que verificar contra una fuente equivocada confirma el error: el ISBN se contrasta con el asignado por la agencia o el que aparece en el archivo final, no con un correo antiguo.
+### Subcontratar: qué preguntar
 
-Haz la hoja de verificación como tabla: dato, valor, fuente, quién comprobó, fecha. Para cifras de contenido, cuenta en el archivo definitivo. Para cargos y premios de personas, pide documento o fuente pública. Para frases como «el primer libro sobre…», desconfía: casi nunca puedes demostrar que no existe otro. Escribe «un estudio dedicado a» en su lugar.
+Antes de contratar un operador que almacene y despache, pide por escrito cuánto cobra por recibir, por guardar, por preparar cada pedido y cada unidad, por material y por devolución; cuál es el mínimo mensual; en qué plazo despacha; cómo informa existencias y errores; qué seguro tiene; y cómo se sale. Calcula con esas tarifas los dos pedidos de esta clase y compáralos con hacerlo tú.
 
-### Formato y accesibilidad
+No olvides que un operador no decide por ti. Si cargas una dirección mal, la enviará mal; si no le avisas de una edición nueva, mezclará ambas. El registro maestro de productos, con identificador, peso, medidas y edición, sigue siendo tu responsabilidad.
 
-La nota va en el cuerpo del correo y, si se quiere, en un documento. Un documento hecho de imagen no se puede copiar ni leer con un lector de pantalla. Usa texto real, encabezados marcados, textos alternativos en las imágenes y un contraste suficiente. Comprueba el peso del archivo: muchos buzones rechazan o penalizan adjuntos grandes, y los enlaces de descarga deben abrirse sin pedir cuenta.
+### Seguridad de quien mueve cajas
 
-### Quién lee tu nota y en qué condiciones
+Una caja de libros pesa más de lo que parece. Levantar muchas veces al día, desde el suelo y girando el tronco, produce lesiones. Usa cajas de peso moderado, levanta con las piernas, evita apilar a una altura que obligue a estirarse y usa un carro cuando sea posible. Mantén pasillos libres y salidas despejadas, y no guardes papel cerca de fuentes de calor. Si hay personas contratadas, las obligaciones de seguridad laboral están reguladas en cada país.
 
-Ayuda imaginar el recorrido real de tu mensaje. Llega a un buzón entre muchos otros. La persona mira el remitente y el asunto, abre algunos, lee dos o tres líneas y decide: descartar, guardar para más tarde o responder. Si guarda, quizá vuelva semanas después buscando «aquel ensayo sobre la sequía»; para entonces necesita encontrarlo por palabras que estén en el asunto o el cuerpo. Si decide escribir, necesita datos, imagen y contacto sin tener que pedirlos.
+Este punto parece ajeno al plan de distribución, y no lo es. Una lesión detiene despachos y afecta a una persona. La distribución que funciona es la que se puede sostener sin que nadie se rompa la espalda.
 
-Cada etapa exige algo. El asunto ha de permitir reconocer el tema. Las primeras líneas, decir la noticia. El cuerpo, ser copiable sin arrastrar formatos raros. El archivo, llamarse de modo que se entienda fuera de su contexto. Y el contacto, responder pronto, porque un periodista con plazo no esperará tres días.
+### El costo por ejemplar
 
-No todos los lectores de tu nota son periodistas. Puede llegar a una bibliotecaria, a quien organiza un ciclo o a un creador de contenido. Los principios valen para ellos, aunque el ángulo cambie.
+La unidad útil es el **costo logístico por ejemplar**: la suma de los costos de un pedido dividida entre los libros que lleva. Mirar solo el total mensual engaña, porque crece con las ventas y no dice si se vende bien o mal.
 
-### Lo que no es noticia, y qué hacer con ello
+Tomemos dos pedidos inventados. **Pedido 1**, un ejemplar a un particular: sobre protector 450, preparación de seis minutos 600, transporte 3.500. Total: 4.550 u.m. para un solo libro. **Pedido 2**, una caja con veinte ejemplares para una librería: caja y protección 900, preparación de veinte minutos 2.000, transporte 7.000. Total: 9.900 u.m., o 495 por ejemplar.
 
-Muchas cosas importan a quien publica y no sirven como anuncio: que la portada quedó preciosa, que costó tres años, que el equipo está emocionado. No las descartes; cambia de canal. El proceso de tres años puede ser un buen texto para el boletín o las redes propias, donde te leen quienes ya quieren saber de ti. La emoción del equipo cabe en una publicación personal. La nota se reserva para lo que un tercero podría contar a su público.
+La diferencia es de casi nueve veces por ejemplar. No porque la librería sea «mejor cliente», sino porque los costos de cada envío se reparten entre veinte. Si Faro Chico vende un libro directo a 15.000 y paga 3.000 de impresión, 1.500 de regalía y 4.550 de logística, le quedan 5.950 antes de comisiones de cobro. Si no cobra envío y el destino es caro, la cifra se estrecha.
 
-Hay un caso intermedio: la historia de cómo se hizo el libro a veces es el ángulo. Si la autora reconstruyó un vocabulario grabando a vecinos mayores, el modo de trabajar explica el valor del resultado. La condición es que sea verificable y que quienes participaron estén de acuerdo en que se cuente.
+![Comparación entre el envío de un ejemplar a un particular y el envío de una caja de veinte a una librería según el costo por ejemplar](../../../assets/diagramas/clases/40-05-2.svg)
 
-### Citas de terceros y fragmentos
+La comparación ilustra el efecto de la agrupación. Sirve para decidir dónde poner mínimos y qué canal merece envío gratis. Deja de valer si el pedido grande implica costos propios, como una paletización, una cita de entrega o la devolución de parte de la caja, que también deben sumarse.
 
-El dossier puede incluir opiniones sobre el libro. Cada una necesita autor identificable, función, permiso y contexto. Indica si esa persona tiene relación con la editorial o con la autora: un prologuista que opina del libro no es una voz independiente, y presentarlo como tal engaña. Las opiniones de lectores dejadas en una tienda no son material libre; pertenecen a sus autores y las reglas de la plataforma pueden restringir su uso. Pide permiso o no las uses.
+### Costos que no se ven en la factura
 
-El **fragmento** es una muestra autorizada del libro que un medio puede reproducir. Define cuál, hasta qué extensión, con qué mención y hasta cuándo. Elige uno que se entienda solo y que no contenga la revelación principal ni datos sensibles de terceros. En una obra con varios titulares de derechos, como un texto con ilustraciones ajenas o poemas citados, comprueba que puedes autorizarlo: quizá la licencia obtenida para el libro no cubra la difusión en prensa. Depende de la ley aplicable y de los contratos, y esto no es asesoría legal.
+El flete es lo visible. Debajo hay capas. El **material** y el **trabajo** ya los contamos. El **almacenaje** y el **seguro** son periódicos y no acompañan a ningún pedido concreto, así que hay que repartirlos. Los **errores** cuestan: dirección mal escrita, libro equivocado, faltante, paquete perdido; cada uno exige un segundo envío y atención. Y el **capital inmovilizado** es el dinero invertido en ejemplares que todavía no se venden, que no está disponible para otra cosa.
 
-### La biografía y el retrato para prensa
+![Capas anidadas de costos logísticos desde el flete visible hasta los costos de errores, seguros y capital inmovilizado](../../../assets/diagramas/clases/40-05-3.svg)
 
-El dossier pide una biografía en tercera persona, en dos tamaños, con datos que un periodista pueda repetir sin comprobar cada línea por su cuenta: nombre como quiere ser citada, dedicación, obras previas con año, vínculo con el tema. Indica la pronunciación si el nombre suele decirse mal en radio. Evita los juicios y los rangos vagos como «amplia trayectoria».
+Las capas enseñan que lo que primero se mira no es lo único que se paga. La conclusión útil es añadir al costo directo un porcentaje o una cantidad por errores y almacenaje, declarada como supuesto. No son capas que se sumen de forma exacta: algunas solo aparecen en ciertos meses y otras se solapan, así que conviene llevarlas en la contabilidad y no en la intuición.
 
-Para el retrato, envía una versión grande apta para impresión y otra ligera para web, con el crédito escrito en el nombre del archivo y en el propio dossier. Si la foto tiene restricciones, como no recortarla o usarla solo en relación con ese libro, dilo. Un retrato sin permiso claro puede obligar al medio a descartar la pieza o a buscar otra imagen por su cuenta.
+**Seguro.** Averigua qué cubre el transportista por defecto, hasta qué monto y en qué plazo hay que reclamar, y si tu bodega tiene seguro de contenidos. Lo que cubre una póliza depende de su texto y de la ley aplicable.
 
-### El correo que acompaña
+### Plazos de entrega
 
-El correo es la parte que más se personaliza y la que más se descuida. Cuatro elementos bastan: una línea que muestre por qué escribes a esa persona, la noticia en dos frases, qué ofreces (ejemplar, entrevista, fragmento) y cómo contestar. No copies la nota entera antes del saludo ni adjuntes archivos pesados. Si envías a varias personas, hazlo por separado; poner a todos en copia visible expone sus direcciones y muestra que es un envío masivo.
+El plazo que promete la tienda no es solo el tiempo en camión. Incluye el día en que se procesa el pago, la preparación, el retiro, el tránsito y posibles fines de semana. Promete un plazo que puedas cumplir en una semana mala, no en tu mejor semana. Para una fecha de lanzamiento, calcula hacia atrás: fecha de venta, tránsito a tiendas, preparación en el distribuidor, recepción en bodega y entrega de la imprenta, con margen.
 
-Ejemplo inventado: «Marta, en tu sección del sábado contaste cómo ha cambiado el riego en la vega. Elena Vidal acaba de reunir las palabras con que los agricultores de secano hablaban de la lluvia; sale el 14 de abril. Puedo enviarte un ejemplar y ella puede conversar contigo esa semana. ¿Te interesa?». La clase siguiente desarrolla la relación; aquí importa que el correo y la nota no digan cosas distintas.
+### Cómo calcular hacia atrás una fecha
 
-### Dónde alojar los materiales
+Supongamos que Faro Chico quiere que *Huertos* esté en las librerías el 15 de septiembre, al inicio de la temporada de siembra. No sirve contar desde el día en que se termine el diseño. Hay que caminar al revés. Las librerías necesitan recibir unos días antes: fecha límite de llegada, 10 de septiembre. El distribuidor necesita recibir, registrar y preparar: supongamos diez días hábiles, así que la tirada debe estar en su bodega a fines de agosto. La imprenta necesita su plazo de fabricación y transporte: si promete tres semanas, los archivos aprobados deben entregarse a comienzos de agosto. Y la aprobación de pruebas requiere otra semana.
 
-Una página de prensa en el sitio de la editorial o de la autora permite actualizar sin reenviar. Debe abrirse sin registro, mostrar la fecha de actualización y ofrecer las descargas por separado y juntas. Si usas un servicio de almacenamiento, comprueba los permisos desde una ventana sin sesión: es común que el enlace pida autorización y que nadie te lo diga, simplemente no usan el material.
+El resultado es que la fecha de cierre de diseño cae en julio. Cada plazo es un supuesto que debe confirmarse con su responsable. Conviene añadir un margen explícito, por ejemplo una semana, y decidir qué se hace si la imprenta se atrasa: mover la fecha, lanzar en tiendas cercanas con una primera parte o comunicar la nueva fecha a los canales con anticipación. Anunciar una fecha que no se puede cumplir daña la confianza de las librerías mucho más que anunciar una posterior.
 
-Conserva una sola versión maestra de cada dato. Los errores más frecuentes nacen de documentos duplicados: la nota dice un precio, el dossier otro y la tienda un tercero. Una pequeña hoja de datos del libro, de la que copien todos, evita casi todos esos casos.
+### Imprimir y entregar en varios puntos
 
-### Varios medios, varios ángulos, un solo conjunto de hechos
+La imprenta puede entregar en una sola dirección o repartir entre la bodega, el distribuidor y la oficina. Dividir puede ahorrar un segundo transporte, pero cuesta más si cada punto se cobra aparte y complica el control. Pide cotización para ambas opciones y suma el costo de volver a mover los ejemplares. En el caso, si 600 van directo al distribuidor y 400 a la oficina, evitas trasladar 600 libros, unos 160 kilos, desde un cuarto que además no tiene espacio para ellos.
 
-Puedes escribir versiones de la nota para la prensa comarcal, para una revista especializada y para centros educativos. Cambian el titular, el primer párrafo y el ejemplo elegido. No cambian los hechos, las cifras ni la fecha. Si una versión necesita afirmar algo que las otras no, verifica que no esté estirando el libro para ajustarse al destinatario.
+Acuerda por escrito quién comprueba cada entrega y qué documento se firma. Sin una persona responsable en cada destino, una caja puede quedar sin contar durante semanas y el faltante aparecerá cuando ya no sea reclamable.
 
-Ofrecer una exclusiva, es decir, dar primero a un medio un material o entrevista, es una posibilidad. Si la ofreces, cúmplela y avisa con claridad de qué es exclusivo y hasta cuándo. Prometer lo mismo a dos es la forma más rápida de perder a ambos.
+### Condiciones de envío que protegen el margen
 
-### El calendario interno del envío
+Hay varias herramientas. **Cobrar el envío** al comprador, con una tarifa clara antes de pagar. **Envío gratis a partir de un monto**, que anima a comprar dos libros y reparte costos. **Mínimo de pedido** para tiendas, como diez ejemplares. **Días fijos de despacho**, que agrupan la preparación. **Retiro en eventos o puntos**, sin flete. **Paquetes** con dos títulos.
 
-Una nota buena enviada tarde sirve de poco, y el retraso casi nunca viene de la escritura. Viene de las aprobaciones: la autora revisa la cita, la fotógrafa tarda en autorizar, la distribuidora no confirma la fecha. Haz un calendario hacia atrás desde el día del envío y pon nombre a cada permiso. Deja al menos unos días para correcciones. Si una autorización no llega, envía sin ese elemento en lugar de usarlo por si acaso.
+Ninguna es gratis en términos comerciales: el envío cobrado puede disuadir y el mínimo puede alejar a una librería pequeña. Elige según tu público y revisa los resultados. Las obligaciones de informar precios y plazos, y el derecho de desistimiento en ventas a distancia, dependen de la normativa de cada país.
 
-Fija también el momento en que los datos se congelan. A partir de ahí, cualquier cambio de precio, fecha o título se comunica a quien mantiene el dossier antes que a nadie. Sin ese acuerdo, diseño, ventas y prensa acaban trabajando con hojas distintas.
+### Medir para mejorar
 
-Piensa además en quién contesta. Una entrevista pedida un viernes para el lunes exige saber si la autora está disponible, en qué horarios y por qué medios. Prepara con ella tres ideas que quiera transmitir y las preguntas difíciles que podrían surgir: por qué ese tema, qué no sabe el libro, a quién se ha consultado. Prepararse no es memorizar un guion, sino evitar improvisar afirmaciones que luego no se sostengan. Si no quiere hablar de algo personal, acordadlo antes y decidid cómo se declina con cortesía. Las destrezas de la entrevista se trabajan en Oratoria y entrevista; para la nota basta con no prometer una disponibilidad que no existe.
+Sin registro, la mejora es opinión. Anota por pedido: fecha, cantidad, peso, destino, costo del transporte, material, minutos y resultado, incluidas incidencias. Con un mes de datos sabrás tu costo medio por ejemplar y por tipo de pedido. Con tres, verás qué destinos cuestan más, qué errores se repiten y si cambiar de caja ahorró algo.
 
-### Libros que no son novedad
+Cuida los datos personales: direcciones y nombres de compradores se usan para lo que se pidieron y se conservan lo necesario, según la norma de protección de datos aplicable.
 
-También se puede escribir sobre un libro que lleva tiempo publicado, si hay un motivo actual verdadero: una nueva edición con cambios que puedes enumerar, una traducción, un premio, una exposición o una conversación pública a la que aporta algo. La nota debe decir con claridad que la obra no es nueva e indicar la fecha de la primera publicación. Presentar una reimpresión como novedad confunde a librerías y lectores y suele notarse. El ángulo de un libro de fondo pide más trabajo, porque compite sin la ventaja de la actualidad editorial, pero a veces llega mejor que el día de la salida: el tema de *Los nombres del secano* puede interesar mucho más durante un verano sin lluvias que en la semana de su lanzamiento, siempre que se trate con respeto hacia quienes la padecen.
+### Qué indicadores mirar cada mes
 
-Para autores que se autopublican vale todo lo anterior con una diferencia práctica: el emisor y el autor son la misma persona. Escribe igualmente en tercera persona, identifica quién edita el libro sin inventar un sello que aparente una estructura mayor y deja claro que el contacto es tuyo. La modestia verificable resulta más creíble que una fachada.
+No necesitas un tablero complejo. Cuatro cifras bastan para una editorial pequeña. El **costo logístico por ejemplar**, separado entre pedidos individuales y en caja. El **plazo de despacho**, días entre el pago y la entrega al transportista. La **proporción de envíos con incidencia**, que incluye daños, errores y pérdidas. Y las **existencias disponibles** frente a lo que dice el registro, comprobadas con un conteo parcial.
 
-### Medir si sirvió
+Cada cifra debe tener una definición escrita para que no cambie según quién la calcule. ¿El costo por ejemplar incluye el almacenaje o no? ¿El plazo cuenta fines de semana? Cuando compares meses, asegúrate de que la definición sea la misma, y mira el tamaño de la muestra: con ocho pedidos, una sola pérdida parece una crisis que no es.
 
-Anota a quién enviaste, cuándo, qué respondió y qué se publicó. Con pocos envíos no hay estadística, pero sí aprendizaje: qué ángulo obtuvo respuesta, qué dato preguntaron y faltaba, qué imagen usaron. Si tres personas piden lo mismo, ponlo en el dossier. Si nadie contesta, revisa la afinidad de la lista y el asunto antes de concluir que el libro no interesa. No prometas a la autora un número de apariciones: puedes comprometer el trabajo de difusión, no la decisión ajena.
-
-### Cuando ya se envió con un error
-
-Ocurre. Envía pronto una corrección breve, a las mismas personas, con «Corrección» en el asunto, el dato erróneo y el correcto. No reenvíes toda la nota sin señalar qué cambió. Si un medio ya publicó el dato, pide la enmienda con cortesía. Corrige el dossier y el documento maestro, y anota la causa para que no se repita: suele ser que había dos versiones en circulación.
-
-Si el error afecta a una persona, como una cita mal atribuida, discúlpate con ella antes que con nadie.
-
-### Cuándo enviar
-
-El momento depende del tipo de medio. Algunas revistas preparan sus contenidos con meses de antelación; una radio local, con días. No hay un plazo universal: pregunta o mira con qué anticipación anuncian los eventos. Para reseñas, los ejemplares deben llegar semanas antes de la fecha. Para una presentación, la nota va unos días antes, con un recordatorio si procede.
-
-### Archivo de lo enviado
-
-Guarda cada envío tal como salió, con fecha y destinatarios, y junto a él las autorizaciones de citas e imágenes. Si meses después alguien reclama por una fotografía o pregunta de dónde salió una cifra, la respuesta estará a mano. El archivo también ahorra trabajo en la reimpresión o en el libro siguiente: sabrás qué fotógrafa autorizó qué, qué frase aprobó la autora y qué datos hubo que corregir. Limita el acceso a las carpetas con datos de contacto y borra lo que ya no necesites, de acuerdo con la norma de protección de datos que te corresponda.
-
-Cuando cambie la persona responsable de prensa, ese archivo y la hoja de datos son lo primero que conviene entregarle. Así no tendrá que reconstruir los permisos a partir de correos sueltos ni volver a pedir a la autora lo que ya entregó.
+Las cifras sirven para preguntar, no para sentenciar. Si el costo sube, busca si cambió la tarifa, el destino o el tamaño de los pedidos antes de concluir que alguien trabaja peor. Anota junto a cada dato lo que pasó ese mes, como una campaña o un cambio de caja, y el registro explicará solo buena parte de las variaciones.
 
 ## Ejemplo guiado
 
-Todo el contenido es ficticio.
+### Caso 1: el costo por ejemplar de dos pedidos
 
-### Antes
+Datos ficticios.
 
-«NOTA DE PRENSA. Cal y Canto tiene el orgullo de presentar una obra excepcional de una autora imprescindible. Elena Vidal nos regala un viaje mágico a las raíces que no dejará a nadie indiferente. Próximamente en librerías. ¡No te lo pierdas!».
+**Paso 1, pesar y medir.** Un ejemplar pesa 260 gramos; en sobre protector, el paquete pesa 320 gramos. La caja de veinte pesa 5,6 kilos con relleno y mide 35 por 25 por 18 centímetros, 15.750 centímetros cúbicos. Con factor 5.000, su peso volumétrico es 3,15 kilos: se cobra el real.
 
-No dice de qué trata, cuándo sale, dónde comprarlo ni a quién llamar.
+**Paso 2, costos directos.** Pedido 1: 450 más 600 más 3.500, 4.550. Pedido 2: 900 más 2.000 más 7.000, 9.900.
 
-### Decidir el ángulo
+**Paso 3, incidencias.** Supongamos que dos de cada cien envíos individuales requieren reenvío. El costo esperado adicional por envío individual es 2 % de 4.550 más un ejemplar de reposición: 91 más 2 % de 3.000, o 60. Total aproximado: 151.
 
-La editora y la autora listan tres: vocabulario que se pierde, sequía contada por quienes la vivieron, material de aula. Para la prensa comarcal eligen el segundo y el primero unidos; la versión docente irá en un correo distinto a centros y bibliotecas.
+**Paso 4, almacenaje.** Con el costo anual de 360.000 y 800 ejemplares salidos en el año, el reparto es 450 por ejemplar.
 
-### Después
+**Paso 5, total.** Pedido 1: 4.550 más 151 más 450, 5.151 u.m. por libro. Pedido 2: 495 más 450 más un pequeño margen por daños, unos 970.
 
-Titular: «Un ensayo recupera las palabras con que el secano nombraba la sequía».
+**Decisión.** La editorial cobrará el envío individual, ofrecerá envío gratis a partir de dos ejemplares solo si la tarifa del destino lo permite, y pedirá a los viveros un mínimo de diez. No decide nada definitivo sobre almacenaje hasta tener tres meses de datos.
 
-Bajada: «Elena Vidal publica el 14 de abril en Cal y Canto un libro con testimonios de dieciséis vecinos y un glosario».
+### Caso 2: un mensaje que ahorra dinero
 
-Primer párrafo: el citado más arriba, con lugar y fecha.
+La primera confirmación de pedido decía solo «Gracias por tu compra». La nueva, ficticia, es esta:
 
-Segundo: tres ejemplos de palabras y su sentido, tomados del libro.
+> «Recibimos tu pedido de 1 ejemplar. Despachamos los martes y viernes. Revisa que esta dirección esté completa, con número de departamento; si no, responde a este correo antes del lunes».
 
-Cita: «Una vecina me explicó que no toda lluvia contaba: había un nombre para la que mojaba la piedra y no llegaba a la raíz», dice Elena Vidal, autora. La autora revisó y aprobó la frase.
+El cambio evita reenvíos por direcciones incompletas. No garantiza nada, pero traslada la verificación al momento en que corregir es gratis.
 
-Cierre: presentación el 18 de abril en la biblioteca municipal, ficha técnica y contacto de la responsable.
+### Caso 3: la semana de la preventa
 
-### Verificación
+Caso inventado. Faro Chico tiene 150 pedidos de preventa de un ejemplar, que deben salir la semana en que llegan los libros.
 
-| Dato | Fuente | Resultado |
-| --- | --- | --- |
-| ISBN | Archivo final y registro de la agencia | La nota tenía el de la edición digital como si fuera impresa; se ponen los dos |
-| Dieciséis vecinos | Índice de testimonios | Son catorce con nombre y dos anónimos: se mantiene dieciséis y se aclara |
-| Fecha | Confirmación de imprenta y distribuidora | 14 de abril |
-| Retrato | Correo de la fotógrafa | Autoriza prensa con crédito |
-| Precio | Tarifa de la editorial | Se añade moneda y país |
+**Paso 1, estimar.** A seis minutos por pedido son 900 minutos, quince horas. Materiales: 150 sobres a 450, 67.500 u.m. Transporte a 3.500 en promedio, 525.000. Trabajo valorado a 100 por minuto, 90.000.
 
-### Envío y seguimiento
+**Paso 2, preparar antes.** Antes de que lleguen los libros se imprimen etiquetas, se arman sobres, se valida cada dirección y se ordenan los pedidos por destino. El tiempo de la semana crítica baja, en este supuesto, a tres minutos por pedido: 450 minutos.
 
-Se envía personalizado a ocho destinos, no a una lista de trescientos. Una radio comarcal pide entrevista y usa dos preguntas sugeridas. Un periódico no contesta; se envía un único recordatorio con la fecha de la presentación. Todo queda anotado.
+**Paso 3, planificar el retiro.** Se acuerda con el transportista un retiro grande en un día fijo en vez de ir varias veces a la sucursal, y se pregunta si el volumen permite una tarifa distinta. No se supone el descuento: se pide por escrito.
 
-La diferencia entre antes y después no es de brillo. La segunda nota puede publicarse.
+**Paso 4, comunicar.** A los compradores se les escribe: «Los libros llegan a la editorial el lunes. Despacharemos entre el martes y el jueves. Si tu dirección cambió, responde antes del domingo». El texto es ficticio y concreto, y avisa una semana antes.
 
-### Segundo caso breve: una nota que no debía enviarse así
+**Paso 5, controlar.** Cada paquete se marca en la lista al cerrarse y otra vez al entregarse al transportista. Al final, pedidos, paquetes y comprobantes deben coincidir. Si faltan dos, se sabe el mismo día y no tres semanas después, cuando el comprador pregunte.
 
-El caso es ficticio. Una autora va a publicar memorias de sus años como cuidadora. El borrador de nota abre con el nombre y la enfermedad de la persona cuidada, porque «eso engancha». La familia no lo sabe. La responsable detiene el envío.
-
-La versión revisada habla del libro como relato sobre cuidar a un familiar mayor, sin identificar diagnóstico ni datos que la persona no haya autorizado, y ofrece a la autora como voz sobre el agotamiento de quien cuida, un asunto en el que puede hablar de sí misma. El ángulo pierde morbo y gana en algo importante: puede sostenerse en una entrevista sin que la autora tenga que exponer a nadie. Antes de difundir, la editorial revisa qué dice el propio libro sobre terceros y busca asesoramiento jurídico, porque publicar y promocionar son actos distintos y la nota llega a más personas que no lo habrían leído.
-
-La pregunta útil antes de cualquier nota con materia delicada es esta: si la frase más llamativa fuera el único texto que alguien lee, ¿quién podría resultar dañado?
+El resultado del ejercicio es que la preventa, que parecía solo dinero por adelantado, exige una semana de trabajo organizado. Ese costo debe figurar en la propuesta de venta directa.
 
 ## Práctica
 
-**Materiales:** los textos de la clase anterior, archivo final o datos del libro, cubierta, un retrato autorizado, una persona para la lectura en frío. **Tiempo orientativo:** tres horas.
+### Taller: costo logístico de dos pedidos
 
-1. **Ángulos (30 minutos).** Lista cinco y para cada uno el tipo de medio. Elige dos.
-2. **Titular y primer párrafo (30 minutos).** Cinco titulares y dos entradas; elige.
-3. **Nota completa (40 minutos).** Una página, con cita aprobada y ficha.
-4. **Dossier (50 minutos).** Dos páginas con materiales enlazados y créditos.
-5. **Verificación (20 minutos).** Tabla dato a dato.
-6. **Lectura en frío (10 minutos).** Pide que te digan la noticia sin mirar el texto.
+**Materiales.** Tu libro o una maqueta del mismo formato, balanza, regla, sobre o caja, una hoja de cálculo y una tarifa de transportista con fecha, o tarifas inventadas y marcadas como tales.
 
-**Entregables:** `nota-prensa.md`, `dossier-prensa.pdf`, `verificacion-prensa.csv` y carpeta `imagenes-prensa` con créditos.
+**Tiempo.** Unos 90 minutos.
 
-### Revisión cruzada en pareja
+1. **Medidas (10 min).** Pesa y mide el libro y dos embalajes.
+2. **Materiales (10 min).** Anota precio de cada material, con origen.
+3. **Tiempo (15 min).** Prepara de verdad un paquete individual y simula una caja de veinte; cronometra.
+4. **Transporte (20 min).** Cotiza dos destinos, uno cercano y uno lejano, con peso real y volumétrico.
+5. **Ocultos (15 min).** Añade almacenaje, incidencias y seguro como supuestos.
+6. **Resultado (10 min).** Costo total y por ejemplar para ambos pedidos.
+7. **Condiciones (10 min).** Define mínimos, cobro de envío y días de despacho.
 
-Si trabajas con alguien, intercambiad las notas y revisadlas con un papel definido: una persona actúa como periodista con diez minutos y solo puede preguntar lo que no está. ¿Cuánto cuesta? ¿Cuándo se puede entrevistar a la autora? ¿De dónde sale esa cifra? Cada pregunta que el texto no responde es una corrección. Quien ha escrito no puede explicar de palabra; si tiene que hacerlo, falta una frase. Después cambiad los papeles y anotad qué fallos se repiten en ambas notas, porque suelen ser hábitos y no descuidos.
+**Entregables.** `costo-logistico.csv` y `condiciones-envio.md`.
 
-Comprueba al final que el dossier cumple también su promesa de brevedad: si pasa de dos páginas, mueve a enlaces lo que un periodista no necesita para decidir, como la trayectoria completa o las imágenes adicionales, y deja delante la ficha, la sinopsis, el ángulo y el contacto.
+### Prueba del paquete
+
+Deja caer el paquete individual desde la altura de una mesa sobre una esquina y revisa el libro. Si se marca, cambia la protección y repite.
 
 ## Ejercicios
 
-**1. Titulares.** Reescribe «Gran éxito asegurado: llega la novela del año».
-*Criterio:* informa quién, qué y un rasgo verificable, sin predicciones.
+### 1. Peso volumétrico
 
-**2. Ángulo local.** Un libro de recetas de una autora nacida en un pueblo y residente en otro país. Propón dos ángulos y sus medios.
-*Criterio:* ambos ciertos y distintos. *Pista:* memoria local y vida migrante son públicos diferentes.
+Una caja mide 30 por 30 por 30 y contiene 4 kilos. Con factor 5.000, ¿qué peso se cobra?
 
-**3. Información o elogio.** Clasifica cinco frases de una nota real tuya o inventada y convierte los elogios en hechos o citas atribuidas.
-*Criterio:* ninguna valoración queda sin atribuir.
+**Criterio de aceptación:** cálculo completo. **Solución:** 27.000 entre 5.000 son 5,4 kilos; se cobra 5,4.
 
-**4. Primer párrafo recortable.** Escribe una entrada de sesenta palabras que funcione sola.
-*Criterio:* contiene título, autor, sello, fecha y razón de interés.
+### 2. Margen de un envío gratis
 
-**5. Corrección.** Se envió la presentación con el día equivocado. Redacta el correo.
-*Criterio:* asunto claro, dato malo y bueno, disculpa breve, sin excusas largas. *Solución posible:* «Corrección: la presentación es el jueves 18, no el viernes 19».
+Precio 15.000, impresión 3.000, regalía 1.500, logística 5.151. ¿Cuánto queda?
 
-**6. Cifra dudosa.** La autora dice que el libro tiene «unas quinientas palabras». El glosario tiene trescientas doce entradas. ¿Qué escribes?
-*Criterio:* usas lo contado y explicas la diferencia si hay palabras fuera del glosario.
+**Criterio:** resta y comentario. **Solución:** 5.349 u.m. antes de comisiones de cobro, costos de la web e impuestos. No es pérdida, pero es menor que lo que sugiere el precio.
+
+### 3. Mínimo de pedido
+
+Un envío cuesta 2.900 en material y preparación más 7.000 de flete, sin importar si lleva 5 o 20. ¿Cuál es el costo por ejemplar en cada caso?
+
+**Criterio:** dos cifras y una decisión. **Solución:** 1.980 y 495. Un mínimo entre ambos puede equilibrar costo y disposición de la tienda a comprar.
+
+### 4. Ruta propia
+
+Cinco viveros a lo largo de una ruta de 40 kilómetros; envío por transportista 4.000 cada uno. Calcula la alternativa de ir en persona con tus propios supuestos de tiempo y traslado.
+
+**Criterio:** incluye horas valoradas y no solo combustible. **Pista:** una visita también sirve para contar existencias y cobrar.
+
+### 5. Checklist de recepción
+
+Redacta una lista de ocho puntos para recibir la tirada.
+
+**Criterio:** cubre cantidad, estado, lote, documento, fotos y plazo de reclamo. **Pista:** pregunta a la imprenta ese plazo antes de la entrega.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Nota que parece anuncio | Se escribe desde el orgullo del emisor | Hechos en el cuerpo, valoraciones atribuidas |
-| No se entiende qué pasa | Falta ángulo o se entierra al final | Noticia en titular y primer párrafo |
-| ISBN o fecha erróneos | Se copió de una versión antigua | Tabla de verificación contra fuente |
-| Fotos sin crédito | Se recogieron de redes | Pide archivo y permiso a quien las hizo |
-| Adjuntos enormes | Se manda todo | Enlaces de descarga sin registro |
-| Nadie responde al contacto | Buzón genérico sin responsable | Nombra persona y turno |
-| «El primero en…» | Deseo de destacar | Elimina lo que no puedas demostrar |
+| Envío gratis que pierde dinero | No se calculó el costo por ejemplar | Cobrar envío o fijar umbral |
+| Libros dañados al llegar | Embalaje holgado o débil | Probar y ajustar la protección |
+| Costo de flete mayor de lo previsto | No se consideró el volumen | Calcular peso volumétrico |
+| Faltantes sin explicación | No se contó al recibir | Registrar lote y conteo |
+| Reenvíos frecuentes | Direcciones incompletas | Validar antes de despachar |
+| Bodega llena de títulos que no salen | Tirada optimista | Revisar cobertura y decidir destino |
 
-El más grave es el dato falso, porque puede publicarse y repetirse fuera de tu control. El segundo es la cita inventada o no aprobada: rompe la confianza de la persona citada y del medio a la vez.
+El error más grave es no conocer el costo por ejemplar de los pedidos pequeños, porque cuanto mejor funciona la tienda, más se pierde. El más fácil de corregir son las direcciones incompletas, y sin embargo se repite en muchas tiendas nuevas. Un campo obligatorio y una confirmación clara ahorran dinero desde el primer día.
 
 ## Autoevaluación
 
-**1. ¿Para qué sirve el primer párrafo?**
+**1. ¿Por qué un ejemplar solo cuesta mucho más de enviar que uno dentro de una caja?**
 
 <details><summary>Respuesta</summary>
 
-Para dar la noticia con sus datos esenciales de modo que funcione aunque no se lea ni se publique el resto.
+Porque los costos de cada envío, como preparación, material y parte del flete, no crecen en proporción y se reparten entre más libros en la caja.
 
 </details>
 
-**2. ¿Qué es un ángulo y cuándo es forzado?**
+**2. ¿Qué es el peso volumétrico y cuándo importa?**
 
 <details><summary>Respuesta</summary>
 
-Es el punto de vista que hace interesante el libro para un público. Es forzado cuando el vínculo necesita mucha justificación, no se sostiene con el contenido o explota una desgracia.
+Un peso calculado a partir de las dimensiones con un factor del transportista. Importa cuando el paquete es grande y liviano, porque se cobra el mayor.
 
 </details>
 
-**3. ¿Dónde van las valoraciones?**
+**3. ¿Cómo repartirías el almacenaje?**
 
 <details><summary>Respuesta</summary>
 
-En citas atribuidas a personas identificadas que las dijeron o aprobaron.
+Dividiendo el costo del periodo entre los ejemplares salidos o guardados según un criterio declarado, y revisando el criterio con datos.
 
 </details>
 
-**4. ¿Qué imágenes incluyes en el dossier?**
+**4. ¿Qué comprobarías al recibir una tirada?**
 
 <details><summary>Respuesta</summary>
 
-Cubierta y retrato con permiso, crédito y resoluciones útiles para impresión y web.
+Cantidad de cajas y ejemplares, estado de cubiertas, encuadernación y pliegos en una muestra, documento de entrega y registro de lote, anotando daños de inmediato.
 
 </details>
 
-**5. ¿Por qué no basta con que la nota se vea bien?**
+**5. ¿Por qué el tiempo propio debe entrar en el costo?**
 
 <details><summary>Respuesta</summary>
 
-Porque si es una imagen no se puede copiar ni leer con tecnología de apoyo, y porque lo que decide es la exactitud y la utilidad.
+Porque esas horas no se dedican a otra cosa. Valorarlas en cero hace que canales caros parezcan rentables.
 
 </details>
 
-**6. ¿Obliga un embargo?**
+**6. ¿Qué límite tiene el envío gratis por monto?**
 
 <details><summary>Respuesta</summary>
 
-Es un acuerdo con quien lo acepta. Puede incumplirse, así que no envíes así lo que no puedas permitirte ver publicado antes.
+Anima a comprar más, pero puede perder en destinos caros o si el umbral es bajo. Hay que calcularlo por zona y revisarlo.
 
 </details>
 
-**7. ¿Qué haces ante un error ya enviado?**
+**7. ¿Qué datos registrarías por pedido?**
 
 <details><summary>Respuesta</summary>
 
-Corregir pronto a las mismas personas, señalando qué cambia, actualizar los documentos y anotar la causa.
+Fecha, cantidad, peso, destino, costos, minutos e incidencias, respetando la protección de datos personales.
 
 </details>
 
@@ -377,62 +364,72 @@ Corregir pronto a las mismas personas, señalando qué cambia, actualizar los do
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Nota de prensa | press release | Texto breve que anuncia una novedad con datos verificables |
-| Dossier de prensa | press kit | Conjunto de materiales para quien informa sobre el libro |
-| Ángulo | angle | Punto de vista que hace pertinente un tema para un público |
-| Entradilla | lead | Primer párrafo, con la información esencial |
-| Embargo | embargo | Acuerdo de no publicar antes de una fecha |
-| Crédito | credit line | Mención de la autoría de una imagen o texto |
+| Logística | logistics | Operaciones que llevan el producto a su destino en buen estado y a tiempo. |
+| Almacenaje | warehousing | Guarda de existencias y los costos asociados. |
+| Preparación de pedidos | picking and packing | Selección, verificación y embalaje de lo pedido. |
+| Peso volumétrico | dimensional weight | Peso calculado desde las dimensiones para tarificar. |
+| Flete | freight | Precio del transporte de la mercancía. |
+| Lote | batch | Conjunto de ejemplares de una misma producción o entrega. |
+| Incidencia | incident | Error, daño o pérdida que exige acción adicional. |
+| Operador logístico | third-party logistics provider | Empresa que almacena y despacha por cuenta de otra. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el dossier de dos páginas y la nota de una, con datos verificados.
+El artefacto es `costo-logistico.csv` con `condiciones-envio.md`: cálculo del costo logístico por ejemplar para dos tipos de pedido.
 
 Lista de verificación:
 
-- Ángulo declarado y destinatarios.
-- Titular informativo y primer párrafo autónomo.
-- Cita atribuida y aprobada.
-- Ficha técnica completa y contacto real.
-- Imágenes con crédito y permiso.
-- Tabla de verificación firmada con fecha.
-- Documentos con texto seleccionable y alternativas.
-- Enlaces probados desde otro equipo.
+- Aparecen dos pedidos de tamaño distinto.
+- Cada costo indica su origen: medido, cotizado con fecha o supuesto.
+- Se calcula peso real y volumétrico.
+- Se incluyen almacenaje, incidencias y tiempo.
+- Hay costo total y por ejemplar.
+- Las condiciones de envío se derivan de los números.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Texto publicitario, datos sin comprobar, sin contacto |
-| Suficiente | Nota informativa y dossier completo y verificado |
-| Sólido | Además adapta el ángulo por destino, documenta permisos y prevé la corrección de errores |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cálculo | Solo flete | Costos directos y ocultos | Con sensibilidad a destino y cantidad |
+| Evidencia | Cifras sin origen | Marcadas y fechadas | Medidas propias y cotizaciones reales |
+| Decisión | No hay | Condiciones coherentes | Plan de medición y revisión |
 
 ## Límites
 
-La clase no garantiza cobertura: un medio decide con criterios propios. No trata la gestión de crisis ni la comunicación corporativa de una editorial. Las costumbres cambian entre países y entre medios; algunos prefieren un formulario, otros rechazan adjuntos. Averígualo antes.
+Las tarifas, factores volumétricos, seguros y servicios cambian entre transportistas y países, y con el tiempo. Los valores de esta clase son inventados. No se cubren transporte internacional, que se trata en Exportación e importación de libros, ni manejo de grandes volúmenes en pallets con sus requisitos específicos.
 
-Cuando un libro cuenta hechos sobre personas reales, la nota puede amplificar un daño. Revisa con especial cuidado las acusaciones y los datos sensibles; busca asesoramiento si hay riesgo de difamación o de vulnerar la intimidad. Lo jurídico depende de la ley aplicable y esto no es asesoría legal.
+La venta a distancia tiene obligaciones de información, plazos y devolución que dependen de la ley aplicable; no hay aquí asesoría legal. En accesibilidad, considera que etiquetas e instrucciones legibles y opciones de retiro cercanas facilitan la compra a más personas. En ética y seguridad, respeta límites de peso y levantamiento. Si usas inteligencia artificial para estimar tarifas, no le des crédito: cotiza con la fuente real y declara el uso.
 
-Si usas inteligencia artificial para borradores, no dejes que complete cifras, fechas o citas. Declara el uso. No introduzcas datos personales de contactos en herramientas cuyas condiciones no hayas revisado.
+### ¿Conviene contratar un operador logístico?
+
+Depende del volumen, de tu tiempo y de cómo cobra. Compara su costo por pedido con tu costo calculado, incluidas tus horas, y pregunta por integraciones, reportes y salida.
+
+### ¿Qué hago si un paquete se pierde?
+
+Primero confirma con el comprador que no lo recibió un vecino o la conserjería y revisa el seguimiento. Pide también que compruebe los datos que escribió al comprar, porque un número de casa equivocado explica bastantes extravíos y cambia a quién corresponde el costo del reenvío según tu política publicada. Después abre el reclamo ante el transportista dentro de su plazo, con el comprobante de entrega. Al comprador no lo hagas esperar el resultado de ese reclamo: decide de antemano si reenvías o devuelves el dinero, según tu política y la normativa aplicable, y comunícalo con una fecha. Registra el caso como incidencia, porque varias pérdidas en la misma zona o con el mismo servicio son una señal para cambiar de opción.
+
+### ¿Vale la pena imprimir bolsas o cajas con marca?
+
+Puede ayudar a la imagen, pero sube el costo y el inventario de material. Prueba primero con un sello o una tarjeta, y mide si cambia algo.
 
 ## Fuentes
 
-- Federación de Asociaciones de Periodistas de España (FAPE), Código Deontológico. Qué respalda: la separación entre información y publicidad como principio profesional. Estado: (sugerida, no consultada en esta versión).
-- Bill Kovach y Tom Rosenstiel, *Los elementos del periodismo*. Qué respalda: la verificación como disciplina central de la información. Estado: (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: que cada formato de publicación se identifica por separado. Estado: (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: la alternativa textual para contenido no textual. Estado: (oficial, consultada el 2026-12-26).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: la distribución física como función de la editorial o del distribuidor (sugerida, no consultada en esta versión).
+- Organización Internacional de Normalización, normas sobre embalaje y ensayos de transporte. Qué respalda: que existen métodos formales para probar embalajes (sugerida, no consultada en esta versión).
+- Cámara Chilena del Libro, información sectorial. Qué respalda: punto de partida para consultar proveedores del sector en Chile (sugerida, no consultada en esta versión).
+- Cámara de Comercio Internacional, reglas Incoterms 2020. Qué respalda: que las responsabilidades, costos y riesgos del transporte pueden pactarse en el contrato de compraventa (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Retoma Sinopsis, solapas y textos de venta y los criterios de Periodismo. Alimenta Lanzamiento: calendario y plan, Sitio web y SEO, donde el dossier puede alojarse, y Presentaciones y eventos.
+Esta clase pone costo físico a lo que viste en Consignación, devolución y descuentos y se conecta con Distribuidores y mayoristas, que pueden asumir estas tareas. El almacenaje vuelve en Gestión de stock y reimpresiones, y el impacto del transporte en Trazabilidad y sostenibilidad logística.
 
-Tener buenos materiales no basta: hay que hacerlos llegar a quien puede querer usarlos. En Relaciones con medios y reseñistas construirás una lista afín, escribirás el primer contacto y aprenderás a hacer seguimiento sin presionar.
+El siguiente paso es Ventas directas y suscripciones. Allí el costo del pedido individual que acabas de calcular deja de ser un detalle y pasa a decidir si un canal directo es viable. Lleva `costo-logistico.csv` y úsalo como primera línea de tu plan operativo.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.04](../../40/04/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.06 →](../../40/06/README.md)**
+**[← Clase 40.04](../../40/04/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.06 →](../../40/06/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

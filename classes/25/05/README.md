@@ -1,408 +1,403 @@
 <div align="center">
 
-# 📗 Clase 25.05 — Espaciado: interletra, interlínea, justificación
+# 📗 Clase 25.05 — Scrivener
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 5 de 24**
+**Bloque 25 · Software y producción editorial · clase 5 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.04](../../25/04/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.06 →](../../25/06/README.md)**
+**[← Clase 25.04](../../25/04/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.06 →](../../25/06/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Ya elegiste letras para cada función en Tipografía para texto, títulos y notas, y en Legibilidad y lectura continua viste que la medida y el interlineado condicionan cómo se recorre una página. Ahora vas a ocuparte del material que casi nadie nombra y que ocupa buena parte de cada página: el blanco entre las cosas.
+Vienes de trabajar con procesadores de texto y con una suite libre. En ellos tu libro es, sobre todo, un documento largo que se recorre de arriba abajo. Traes de esas clases el hábito de declarar la función de cada párrafo con estilos y la costumbre de abrir y revisar todo archivo exportado. Aquí los necesitarás, pero la pregunta cambia: ¿cómo se organiza un proyecto largo que tiene muchas piezas y que no siempre se escribe en orden?
 
-El espacio no es lo que sobra después de poner las letras. Es lo que permite verlas. Dos páginas con la misma fuente, el mismo cuerpo y la misma caja pueden verse una pareja y tranquila y otra llena de manchas y agujeros. La diferencia está en cómo se repartió el blanco.
+Scrivener es un programa comercial de escritura, desarrollado por la empresa Literature & Latte, pensado para proyectos largos: novelas, ensayos, tesis, guiones. No es un maquetador y no intenta serlo. Su idea central es separar la escritura y la organización de la presentación final: escribes en piezas, las ordenas como quieras y al final las reúnes en un solo archivo mediante un paso que el programa llama compilación.
 
-El caso conductor es el de Domitila Carrasco, personaje inventado, que corrige las pruebas de una novela corta compuesta en una columna estrecha y justificada. La autora se queja de que hay «rayas blancas que bajan por la página» y de que varios renglones parecen deletreados. Quien maquetó responde que el programa lo hace solo. Domitila tiene que entender qué ocurre y pedir correcciones concretas.
+El caso conductor es ficticio. Teodoro Quintanilla escribe una novela policial ambientada en un puerto, con dos líneas temporales que se alternan. Tiene unas cuarenta escenas, apuntes sobre barcos, fotos propias del muelle y una duda persistente: no sabe en qué orden contar las cosas. Su correctora le pide un borrador en un solo archivo, con los capítulos numerados y sin sus notas privadas.
 
-Vas a producir una **comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados**.
+Vas a producir un proyecto pequeño con carpetas, fichas y metadatos, y una compilación exportada a un formato de entrega. No necesitas una novela terminada: bastan ocho o diez escenas breves, incluso de unas pocas líneas.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al finalizar podrás:
 
-1. Distinguir espaciado propio de la fuente, kerning y tracking.
-2. Explicar cuándo conviene abrir o cerrar el espaciado y cuándo no tocarlo.
-3. Ajustar el interlineado en función de medida, letra y cuerpo.
-4. Explicar cómo justifica un programa y por qué aparecen ríos, huecos y líneas apretadas.
-5. Comparar justificado y bandera y elegir según el texto y la medida.
-6. Revisar cortes de palabra según las reglas del español y el sentido.
-7. Identificar líneas viudas y huérfanas y proponer soluciones que no deformen la letra.
+1. Describir la estructura de un proyecto de Scrivener y explicar por qué es una carpeta y no un solo documento.
+2. Dividir un texto en documentos con un criterio de tamaño que puedas justificar.
+3. Reorganizar escenas en el tablero de fichas y en el esquema, y decir qué pregunta responde cada vista.
+4. Definir metadatos útiles, como estado, punto de vista o línea temporal, y usarlos para detectar problemas.
+5. Compilar un borrador eligiendo qué entra, cómo se titula y en qué formato sale.
+6. Revisar el archivo compilado y distinguir un fallo de contenido de un fallo de compilación.
+7. Proteger el proyecto con versiones de documentos y copias de seguridad, y explicar sus límites.
 
 ## Por qué importa
 
-Los defectos de espaciado son de los que un lector siente sin poder nombrar. Una línea muy abierta seguida de otra muy cerrada produce manchas claras y oscuras que tiran del ojo. Un río de blanco dibuja un camino vertical que compite con la lectura horizontal. Una palabra mal cortada obliga a releer y, a veces, produce un sentido involuntario y ridículo.
+El problema auténtico aparece hacia la mitad de un libro largo. El autor descubre que la escena del capítulo doce debería ir antes que la del cuatro. En un documento único eso significa seleccionar miles de palabras, cortar, buscar el destino y pegar, con miedo a perder algo. Muchos no hacen el cambio y el libro queda peor por una razón puramente mecánica.
 
-Además, estos defectos son de los que más se escapan cuando nadie los busca. El corrector de texto lee palabras; quien mira la composición debe leer formas. Si nadie tiene ese encargo, llegan a imprenta.
+Cuando las piezas son objetos separados, probar un orden distinto cuesta segundos y deshacerlo también. Eso cambia la forma de pensar la estructura. A cambio, aparece un coste nuevo: hay que entender cómo el programa vuelve a unirlo todo, y la compilación es la parte que más frustra a quien empieza.
 
 | Tema | Mecanismo | Por qué importa |
-| --- | --- | --- |
-| Interletra | Distancia entre glifos, por pares o por tramos | Cambia textura y reconocimiento de palabras |
-| Espacio entre palabras | Elástico en la justificación | Origen de huecos y ríos |
-| Interlineado | Separación entre líneas base | Guía el ojo y define el color de la página |
-| Alineación | Justificado o bandera | Reparte la irregularidad en sitios distintos |
-| Partición | Corte de palabra al final de renglón | Afecta al blanco, al sentido y a la norma |
+|---|---|---|
+| Proyecto | Carpeta en disco con muchos archivos | Reúne texto, investigación y ajustes, y debe copiarse entero |
+| Árbol de documentos | Jerarquía de carpetas y piezas | La estructura del libro se ve y se manipula |
+| Tablero de fichas | Cada documento es una tarjeta con sinopsis | Permite decidir el orden sin releer todo |
+| Metadatos | Datos descriptivos por documento | Revelan desequilibrios que la lectura no muestra |
+| Compilación | Reúne y da formato a lo seleccionado | Separa lo que escribes de lo que entregas |
+| Copias y versiones | Instantáneas y respaldo del proyecto | Permiten arriesgar sin perder |
 
 ## La idea, paso a paso
 
-### El color de la página
+### El proyecto: una carpeta, no un documento
 
-En tipografía se llama **color** a la densidad de gris que produce un bloque de texto visto de lejos. No tiene que ver con tintas de colores. Si entrecierras los ojos ante una página bien compuesta verás un gris uniforme. Si ves franjas claras, manchas oscuras o canales, algo en el espaciado está fallando.
+Cuando creas un proyecto, Scrivener genera una carpeta con extensión propia que contiene muchos archivos. En algunos sistemas se presenta como si fuera un solo elemento y en otros ves la carpeta. Dentro están los textos, cada uno por separado, los archivos de investigación que importaste, los ajustes y los índices que el programa necesita para saber qué es qué.
 
-Este truco de entrecerrar los ojos, o de mirar la página boca abajo, es tu primera herramienta de revisión. Al no poder leer, el cerebro atiende a las formas.
+Esto tiene tres consecuencias. Primera: para mover o respaldar tu libro hay que copiar la carpeta completa. Si copias solo un archivo de dentro, no tienes nada utilizable. Segunda: no conviene renombrar ni tocar a mano lo que hay dentro, porque el programa perdería las referencias. Tercera: sincronizar el proyecto mediante un servicio en la nube exige cuidado. Si cierras en un ordenador y abres en otro antes de que termine la sincronización, puedes encontrarte con archivos de distintas versiones mezclados. La regla práctica es cerrar el programa, esperar a que la sincronización termine y solo entonces abrir en el segundo equipo, y nunca tenerlo abierto en los dos a la vez.
 
-![Niveles anidados de espacio tipográfico: dentro de la letra, entre letras, entre palabras, entre líneas y entre párrafos](../../../assets/diagramas/clases/25-05-1.svg)
+El fabricante publica indicaciones sobre qué servicios de sincronización tratan bien sus proyectos. Esas indicaciones cambian; consúltalas antes de confiar tu libro a uno.
 
-La primera figura sitúa los espacios en niveles. La conclusión que sostiene es que cada nivel debe ser visiblemente menor que el siguiente: el blanco entre letras, menor que entre palabras; el de entre palabras, menor que el que separa líneas; y el de entre párrafos o bloques, mayor aún. Cuando esa escalera se rompe, los elementos se agrupan mal. La regla deja de valer como medida exacta, porque se juzga a la vista y porque en algunos estilos de título se altera a propósito.
+### El árbol: Manuscrito, Investigación y Papelera
 
-### El espaciado que ya trae la fuente
+A la izquierda hay un panel que el programa llama carpetero o archivador. Muestra el árbol del proyecto. Suele incluir una carpeta principal para el manuscrito, otra para investigación y una papelera. Lo que pongas en el manuscrito es candidato a formar el libro; lo que pongas en investigación es material de consulta.
 
-Cada glifo tiene a sus lados un pequeño blanco previsto por quien diseñó la letra. Esos márgenes laterales hacen que la mayoría de las combinaciones queden equilibradas al tamaño para el que se pensó la fuente. Es un trabajo minucioso, y por eso la primera regla es respetarlo en el texto corrido.
+La separación es valiosa. Teodoro guarda en investigación sus apuntes sobre amarres, el plano dibujado del muelle y las fotografías. Puede abrirlos junto a una escena, dividiendo la ventana, sin que haya ningún riesgo de que acaben dentro del archivo que recibe la correctora.
 
-El **kerning** es la corrección de pares concretos. Entre una «A» y una «V», o una «T» y una «o», las formas dejan un hueco que se ve excesivo; el kerning las acerca. Las buenas fuentes incluyen tablas con muchos pares. Los programas suelen ofrecer usar esa tabla, a menudo llamada ajuste métrico, o calcular según las formas, llamado óptico. El métrico es la opción prudente con una fuente bien hecha; el óptico puede ayudar en fuentes con tablas pobres o al mezclar tamaños. Compara antes de decidir.
+Un límite: importar material al proyecto lo hace más pesado y lo convierte en una copia. Si guardas allí el único ejemplar de una fotografía o de una transcripción de entrevista, depende de la salud del proyecto. Conserva los originales fuera. Además, si el material es de otra persona, ten presente que copiarlo no te da derechos sobre él.
 
-El **tracking** es el aumento o reducción uniforme del espacio a lo largo de un tramo: una palabra, una línea o un párrafo. Se expresa a menudo en milésimas de cuadratín. El **cuadratín** es una medida igual al cuerpo: en texto a 10 puntos, un cuadratín mide 10 puntos.
+### Cuánto debe medir un documento
 
-### Cuándo tocar el tracking
+Scrivener no impone un tamaño. Cada documento puede tener una palabra o cincuenta mil. La decisión importa, porque el documento es la unidad que se mueve, se describe y se marca.
 
-En texto corrido, lo mejor es casi siempre dejarlo en cero. En títulos grandes, el espaciado pensado para texto puede verse flojo, y cerrar un poco mejora la unidad de la palabra. En mayúsculas y versalitas suele ocurrir lo contrario: agradecen que las abras algo, porque sus formas anchas y rectas se amontonan. En cuerpos muy pequeños, una leve apertura puede ayudar si la fuente no tiene versión óptica.
+La escena suele ser una buena unidad en narrativa: tiene lugar, tiempo y un cambio, y es lo que un autor suele querer reordenar. En no ficción funciona bien la sección que defiende una idea. Si las piezas son demasiado grandes, vuelves al problema del documento único. Si son demasiado pequeñas, el árbol se llena de fragmentos y pierdes la vista de conjunto.
 
-El contraejemplo es abrir el tracking de un párrafo en minúsculas para «que respire». Las palabras pierden cohesión y se acercan unas a otras hasta confundirse. Otro contraejemplo, muy común, es cerrarlo para ganar una línea: la mancha se oscurece y el párrafo retocado se distingue de sus vecinos.
+La prueba es esta: ¿puedo decir en una o dos frases qué pasa o qué se sostiene en este documento? Si necesito un párrafo entero, probablemente son dos. Si la frase es «aquí saluda», probablemente es parte de otro.
 
-Un caso concreto. El título inventado «AVENIDA TAJAMAR» en mayúsculas, a 30 puntos. Sin ajuste, los pares «AV» y «TA» se ven separados y «NI» apretado. Primero activas el kerning; después, si hace falta, abres ligeramente todo el título; por último corriges a mano el par que sigue desentonando. El orden importa: si corriges pares antes de decidir el tracking general, tendrás que rehacerlos.
+Puedes dividir un documento en el punto del cursor y fusionar varios. Así que no hace falta acertar al principio. Teodoro importa su borrador antiguo como un bloque y lo va partiendo en las marcas de escena.
 
-### Lo que no se debe hacer: deformar
+### El tablero de fichas
 
-Estrechar o ensanchar las letras con la escala horizontal del programa cambia el grosor de los trazos verticales sin cambiar el de los horizontales. La letra deja de ser la que dibujó su autor. Algunos sistemas de composición permiten variaciones mínimas de glifo para mejorar la justificación; si se usan, deben ser imperceptibles. A la escala que alguien puede notar, es un defecto. Si necesitas una letra estrecha, usa una condensada dibujada.
+Cada documento puede representarse como una ficha con título y sinopsis. El tablero muestra las fichas de una carpeta una junto a otra, y arrastrarlas cambia su orden en el árbol. El texto se mueve con la ficha.
 
-### Espacio entre palabras
+La sinopsis es lo que hace útil el tablero. No es un adorno ni un resumen de estilo: es una nota para ti sobre la función de la pieza. Una buena sinopsis dice qué cambia. «Marta va al puerto» no ayuda. «Marta descubre que el registro del barco fue alterado y deja de confiar en su jefe» permite decidir si la escena puede ir antes o después, porque muestra qué debe saber el lector para entenderla.
 
-El espacio de palabra lo define la fuente, y suele ser una fracción del cuadratín. En bandera queda fijo. En justificado es elástico. El programa permite fijar un mínimo, un valor deseado y un máximo, a menudo como porcentajes del espacio de la fuente.
+Cuando reordenes, lee las sinopsis en fila y busca dos fallos. El primero es una causa que aparece después de su efecto sin intención. El segundo es un personaje que sabe algo antes de haberlo averiguado. El tablero no detecta ninguno por ti; solo te pone las piezas a la vista para que tú lo hagas.
 
-Si el margen es muy estrecho, el programa no puede cumplirlo y se salta la regla en las líneas difíciles. Si es muy amplio, admite huecos grandes sin protestar. Como punto de partida muchos programas vienen con valores en torno a un mínimo del 80 por ciento, un deseado del 100 y un máximo del 133; revisa los de tu herramienta y ajusta mirando.
+![Cuatro niveles anidados: el proyecto contiene carpetas, estas contienen documentos y cada documento lleva su texto y su información descriptiva](../../../assets/diagramas/clases/25-05-1.svg)
 
-### Cómo justifica un programa
+La figura muestra la anidación que hace posible todo esto. El proyecto contiene carpetas, las carpetas documentos y cada documento lleva su texto junto con datos que lo describen. Al mover un documento se mueven juntos texto y datos. El esquema no refleja las colecciones, que son listas que agrupan documentos de lugares distintos sin moverlos, ni los ajustes de compilación, que pertenecen al proyecto.
 
-Justificar es hacer que todas las líneas, salvo la última del párrafo, midan lo mismo. Para lograrlo, el programa decide dónde cortar cada línea y después reparte la diferencia: estira o comprime los espacios entre palabras y, si se le permite, entre letras.
+### El esquema y el editor continuo
 
-Hay dos maneras de decidir. La composición línea a línea llena un renglón, lo cierra y pasa al siguiente sin mirar atrás. La composición por párrafo evalúa muchas combinaciones de cortes y elige la que reparte mejor el conjunto; por eso un cambio en la última línea puede modificar la primera. Varios programas profesionales permiten elegir entre ambas. La segunda suele dar un color más parejo.
+El tablero no es la única vista. El esquema presenta los documentos en filas con columnas: título, sinopsis, estado, etiqueta, número de palabras y los campos que definas. Sirve para ver proporciones. Si una línea temporal tiene capítulos de tres mil palabras y la otra de ochocientas, lo verás de inmediato.
 
-Cuando la columna es estrecha, hay pocas palabras por línea y, por tanto, pocos espacios donde repartir la diferencia. Cada uno tiene que estirarse mucho. Esa es la causa principal de los huecos, y ningún ajuste la elimina del todo: la cura de fondo es ensanchar la medida, reducir el cuerpo dentro de lo legible, permitir la partición o abandonar la justificación.
+Existe también una vista continua, que el programa llama Scrivenings, en la que varios documentos se muestran seguidos como si fueran uno, separados por una marca. Puedes leer un capítulo entero y corregir sobre la marcha, y cada cambio se guarda en el documento que corresponde.
 
-### Ríos, calles y líneas sueltas
+![Tres columnas que comparan el editor continuo, el tablero de fichas y el esquema en filas según la pregunta que responde cada uno](../../../assets/diagramas/clases/25-05-3.svg)
 
-Un **río** es un canal de blanco que aparece cuando espacios de líneas sucesivas coinciden más o menos en vertical. Una **línea abierta** es la que tiene espacios excesivos; una **línea cerrada** o apretada, la que los tiene mínimos. Peor que cualquiera de ellas es la alternancia.
+La comparación indica que cada vista contesta una pregunta distinta. Usa el editor para oír el texto, el tablero para decidir el orden y el esquema para medir. Un error común es quedarse solo en el tablero y reorganizar una estructura que nunca se ha leído de corrido: las fichas pueden encajar y las transiciones chirriar.
 
-Para ver un río, mira la página inclinada, casi a ras del papel, o entrecierra los ojos. Para corregirlo, provoca un cambio de cortes en alguna línea anterior: con una partición discrecional, con un tracking de unas pocas milésimas en todo el párrafo o, si hay acuerdo editorial, alterando una palabra.
+### Metadatos: etiquetas, estado y campos propios
 
-### Bandera
+Un metadato es un dato sobre el texto, no parte del texto. Scrivener ofrece, entre otros, una etiqueta con color, un estado, palabras clave y campos personalizados.
 
-En la composición **en bandera** las líneas se alinean por un lado, normalmente el izquierdo, y quedan irregulares por el otro. Los espacios entre palabras son constantes, así que desaparecen huecos y ríos causados por el estiramiento. La irregularidad se traslada al borde derecho.
+Úsalos para preguntas que de verdad quieras responder. Teodoro necesita saber de qué línea temporal es cada escena y desde qué personaje se cuenta. Crea un campo «Línea» con los valores «1998» y «presente», y otro «Punto de vista». Después ordena el esquema por estos campos y descubre que hay seis escenas seguidas del presente y que el inspector narra casi todo el segundo acto. Ninguna de las dos cosas era evidente leyendo.
 
-No es gratis ni automática. Una buena bandera alterna líneas largas y cortas sin formar figuras. Hay que evitar escalones, vientres, una línea diminuta entre dos muy largas o una preposición o artículo colgando al final cuando rompe la frase. Cuesta tolerar ese borde si se asocia «libro serio» con bloques rectos, pero en columnas estrechas, notas, pies y textos para lectores con dificultades suele ser una solución excelente.
+El contraejemplo es el autor que define quince campos el primer día. Rellenarlos cuesta más que escribir, se quedan a medias y un campo a medias engaña más que uno ausente. Empieza con dos o tres. Añade otro cuando surja una pregunta que no puedas contestar.
 
-![Comparación entre texto justificado y texto alineado a la izquierda según espacios entre palabras, borde derecho y necesidad de partición](../../../assets/diagramas/clases/25-05-2.svg)
+El estado merece una nota. «Borrador», «revisado» y «listo» son etiquetas tuyas; el programa no comprueba nada. Define qué significa cada una. Por ejemplo, «revisado» podría querer decir «leído en voz alta y sin preguntas pendientes».
 
-La comparación resume el intercambio: el justificado regulariza el contorno y paga en los espacios; la bandera regulariza los espacios y paga en el contorno. La conclusión es que no hay una opción superior en abstracto. La figura no recoge las soluciones intermedias, como una bandera con partición controlada, que a menudo dan el mejor resultado.
+### Notas, instantáneas y seguridad
 
-El texto **centrado** y el alineado a la derecha se reservan para pocas líneas: portadillas, epígrafes, dedicatorias, pies junto a una imagen. En un párrafo largo, el comienzo de cada línea cambia de sitio y el retorno del ojo se complica.
+Cada documento tiene un panel lateral, el inspector, donde caben sinopsis, notas, comentarios y metadatos. Las notas de documento son el lugar para dudas como «comprobar si en ese año había teléfono en la garita». Allí no ensucian el texto ni corren el riesgo de salir publicadas, siempre que no actives su inclusión al compilar.
 
-### Partición de palabras
+Antes de reescribir una escena puedes tomar una instantánea: una copia del texto de ese documento en ese momento, que podrás consultar o restaurar. Es una red para arriesgar. Tiene límites claros: guarda el documento, no la estructura completa del proyecto, y vive dentro del mismo proyecto. Si el proyecto se daña, las instantáneas van con él.
 
-La partición a final de línea tiene reglas. En español, la Ortografía académica establece cómo dividir: en general se respeta la división silábica, los dígrafos como «ch», «ll» o «rr» no se separan, no debe quedar una vocal sola al final o al comienzo de línea, y hay indicaciones sobre secuencias de vocales, prefijos, nombres propios, siglas y cifras. No memorices desde aquí: consulta la norma para los casos dudosos.
+Por eso, además, necesitas copias de seguridad externas. El programa permite configurar copias automáticas del proyecto, habitualmente comprimidas, al abrir o cerrar. Comprueba dónde se guardan y cuántas conserva; una copia automática en el mismo disco no protege contra un disco roto. Y, como con cualquier copia, restaura alguna de vez en cuando para saber que funciona.
 
-Configura siempre el idioma del texto. Un programa con el diccionario de otra lengua partirá mal en español. Y si el libro tiene fragmentos en otros idiomas, márcalos.
+### La compilación
 
-Además de la norma están el oficio y el sentido. Muchos manuales limitan el número de líneas consecutivas terminadas en guion, con frecuencia a dos o tres; exigen un mínimo de letras antes y después del corte, y evitan partir en el último renglón de una página impar, porque hay que girar la hoja para acabar la palabra. También se vigilan las particiones que dejan una palabra malsonante o que cambia el sentido.
+Compilar es reunir los documentos elegidos, en el orden del árbol, aplicarles un formato y generar un archivo. Aquí está el concepto que cuesta: el aspecto que ves al escribir no tiene por qué ser el aspecto del archivo compilado. Puedes escribir con letra grande y fondo oscuro y entregar un documento con el formato de manuscrito que pida la correctora.
 
-### Cortes que no deben ocurrir
+Hay tres decisiones. La primera es qué entra: puedes compilar todo el manuscrito o una parte, y cada documento tiene una casilla que indica si se incluye. La segunda es qué es cada pieza. En las versiones actuales esto se organiza con tipos de sección, como «escena» o «título de capítulo», que se asignan a los documentos según su posición en el árbol o a mano. La tercera es cómo se presenta cada tipo, mediante diseños de sección dentro de un formato de compilación: si lleva título, si se numera, si va en página nueva, qué separa dos escenas.
 
-Hay elementos que no conviene separar en dos líneas: una cifra y su unidad, como «25 kg»; una inicial y su apellido; el número de un artículo y su abreviatura; un nombre de fecha que quede incomprensible. Para ello existe el **espacio de no separación**, que mantiene unidas dos piezas, y el guion de no separación. Para proponer dónde partir una palabra concreta existe el **guion discrecional**, que solo aparece si la palabra cae al final del renglón.
+![Cinco pasos que van de ordenar fichas en el tablero a compilar, revisar el archivo exportado y guardar qué ajustes se usaron](../../../assets/diagramas/clases/25-05-2.svg)
 
-Nunca cortes a mano escribiendo un guion normal y un salto de línea. Cuando el texto se mueva, quedará un «ca-mino» en mitad del párrafo. Es uno de los errores que más delatan una maqueta improvisada.
+El diagrama sigue el orden recomendable. Fíjate en que asignar tipos va antes de elegir diseños: si el programa no sabe qué es cada documento, ningún formato puede tratarlo bien. La secuencia no refleja la realidad de las primeras veces, que suelen ser varias vueltas entre compilar, mirar y ajustar. Es normal.
 
-### Interlineado, otra vez
+Los formatos de salida disponibles incluyen habitualmente documentos de procesador de texto, PDF, texto con marcas y libros electrónicos, con diferencias entre las versiones para cada sistema operativo. Comprueba la lista en tu instalación.
 
-En Legibilidad y lectura continua viste su efecto en la lectura. Aquí importa además su efecto en la página. El interlineado determina cuántas líneas caben, cómo coinciden las de páginas enfrentadas y cuánto se oscurece el bloque.
+### Diagnosticar una compilación
 
-El interlineado automático de los programas suele ser un porcentaje del cuerpo, a menudo el 120. Es un valor por defecto, no una decisión. Fíjalo tú en puntos. En títulos grandes, en cambio, conviene a menudo reducirlo en proporción: un título de dos líneas con el mismo porcentaje que el texto puede verse desunido. Vigila que las descendentes de la primera línea no toquen las tildes de las mayúsculas de la segunda.
+Cuando el archivo sale mal, no adivines. Pregunta en orden. ¿Falta texto? Mira la casilla de inclusión y qué carpeta se está compilando. ¿Sobran notas o comentarios? Revisa las opciones de compilación. ¿Los títulos no aparecen o salen repetidos? Mira el diseño asignado al tipo de sección: puede que esté añadiendo el nombre del documento además del título que escribiste dentro. ¿Los separadores de escena están mal? Se definen en el formato. ¿Las cursivas desaparecieron? Comprueba si el formato de compilación está sustituyendo el formato del texto.
 
-Un superíndice, una fracción o un signo de otra fuente pueden empujar una línea si el interlineado es automático. Con un valor fijo, el ritmo se conserva.
+Separar los fallos de contenido de los de compilación ahorra tiempo. Si una palabra está mal escrita en el PDF y también en el proyecto, corrige el proyecto y vuelve a compilar. Nunca corrijas solo el archivo exportado, porque la próxima compilación borrará tu corrección. La excepción es cuando el archivo sale hacia otra persona que lo devuelve corregido: entonces tienes que decidir quién manda.
 
-### Viudas y huérfanas
+### Formatos de compilación y plantillas propias
 
-Se llama habitualmente **viuda** a la última línea de un párrafo que queda sola al comienzo de una página o columna, y **huérfana** a la primera línea de un párrafo que queda sola al pie. El uso de ambos nombres varía y a veces se intercambian, así que al pedir una corrección describe la posición. También se evita que un párrafo termine en una sola sílaba o en una palabra muy corta, lo que se llama a veces línea ladrona o línea corta final.
+Un formato de compilación es un conjunto guardado de decisiones de presentación. El programa trae varios. Conviene no modificar los originales, sino duplicar el más cercano a lo que necesitas y cambiar la copia, porque así siempre tienes un punto de partida limpio al que volver cuando algo se enreda.
 
-Para corregirlas puedes retocar ligeramente el tracking de un párrafo anterior, permitir que la página enfrentada tenga una línea más o menos, o ajustar el texto con permiso. No las resuelvas cambiando el interlineado de una sola página ni dejando huecos entre párrafos.
+Piensa en tres formatos distintos para un mismo libro. El de lectura personal puede llevar letra cómoda, los títulos de trabajo visibles y las sinopsis al comienzo de cada escena, para que revises la estructura en el sofá. El de entrega a la correctora sigue las normas que ella o la editorial pidan y oculta todo lo privado. El de lectores de prueba es un archivo agradable de leer, sin notas, quizá con una frase inicial que diga que es un borrador. El texto es el mismo en los tres; cambia lo que entra y cómo se ve.
 
-### Un orden de remedios
+De aquí sale un principio que vale para todo el bloque: cuando una salida distinta exige tocar el texto a mano, algo está mal planteado. Si para los lectores de prueba tienes que borrar tus notas escena por escena, la próxima vez las borrarás mal. Deja que el formato haga ese trabajo.
 
-![Secuencia de remedios ordenados desde el menos invasivo hasta la reescritura acordada para corregir una línea con defectos de composición](../../../assets/diagramas/clases/25-05-3.svg)
+Hay un matiz sobre los elementos preliminares. La portadilla, la página de derechos, la dedicatoria o los agradecimientos pueden ser documentos del proyecto, guardados en una carpeta aparte que se añade al compilar. Así existen una sola vez. Si tu libro va a maquetarse en otra herramienta, probablemente convenga dejarlos fuera del borrador para la corrección o entregarlos como archivo propio; pregunta a quien lo reciba qué prefiere.
 
-La secuencia va de lo general a lo particular y de lo técnico a lo textual. La conclusión es que primero se corrigen las reglas, porque arreglan muchas líneas a la vez, y solo al final se tocan casos sueltos. Deja de valer cuando el defecto revela un problema de diseño: si casi todos los párrafos fallan, no hay que retocar líneas, sino revisar medida, cuerpo o alineación.
+### El viaje de vuelta
 
-### Entre párrafos: sangría o aire
+Aquí está el límite más importante del programa para un flujo editorial. La compilación es de ida. Si la correctora devuelve un documento de Word con cambios, no existe un botón fiable que los reparta por tus cuarenta escenas. Tienes dos caminos habituales.
 
-El último nivel de la escalera es el espacio entre párrafos. En prosa de libro se suele marcar el comienzo con sangría de primera línea, a menudo de un cuadratín o algo más, y sin blanco adicional. En manuales y textos de consulta es frecuente el blanco sin sangría, porque los párrafos son unidades que se buscan sueltas. Usar ambas señales a la vez duplica la información y desgrana la página.
+El primero es declarar que, a partir de la entrega, el maestro pasa a ser el documento corregido, y el proyecto queda como archivo de la fase de escritura. El segundo es trasladar a mano las correcciones al proyecto. El primero suele ser más sensato cuando empieza la corrección profesional; el segundo, cuando los cambios son pocos o habrá una reescritura grande. Decídelo antes de enviar, y comunícalo.
 
-Si eliges el blanco, fíjalo como parte del estilo, en una medida relacionada con el interlineado, por ejemplo media línea o una línea. Nunca pulses la tecla de retorno dos veces para conseguirlo: ese párrafo vacío puede quedar al comienzo de una página, sumar espacios imprevistos al exportar y complicar la versión digital. Lo mismo vale para las sangrías hechas con espacios o tabuladores sueltos.
+Scrivener puede además sincronizar documentos con una carpeta externa de archivos de texto, para trabajar desde otra aplicación. Es útil, pero añade un segundo lugar donde el texto puede cambiar. Si lo usas, ensaya primero con un proyecto de prueba.
 
-El primer párrafo después de un título no necesita sangría. Los **saltos de escena**, en cambio, sí necesitan una señal que sobreviva a la paginación: un blanco que cae justo al pie de una página desaparece a la vista, y por eso muchos libros ponen un pequeño signo centrado.
+### Cuándo conviene y cuándo no
 
-### La raya y las comillas
+Conviene cuando el libro tiene muchas piezas, el orden no está decidido, hay mucho material de consulta o escribes de forma no lineal. No conviene tanto para un texto corto y lineal, para un trabajo en el que varias personas editan a la vez, ya que no está pensado para colaboración simultánea, o cuando necesitas maqueta final controlada.
 
-En los diálogos en español, la raya de apertura va pegada a la primera palabra. Cuando hay un inciso del narrador, las rayas abrazan el inciso según las reglas de la Ortografía. Para la composición esto tiene dos consecuencias. La primera es que la raya no debe quedar sola al final de un renglón, separada de lo que introduce. Revisa esos casos en la prueba. La segunda es que el espacio que sigue a una raya de cierre forma parte de la línea justificada y puede estirarse; si el hueco resulta llamativo, se corrige con los mismos remedios que cualquier línea abierta.
+Es un programa de pago, con licencias separadas según la plataforma y con periodo de prueba. Precios, condiciones y funciones por sistema cambian y no se reproducen en esta clase: verifica en el sitio oficial y anota la fecha de consulta. Hay alternativas libres o gratuitas con ideas parecidas, y también puedes lograr parte del efecto con carpetas de archivos de texto. Lo que importa es el principio de separar piezas, orden y salida.
 
-Las comillas y los signos de puntuación junto a ellas siguen normas que conviene fijar en la hoja de estilo antes de maquetar. No uses las comillas rectas del teclado en lugar de las tipográficas, ni el acento o el apóstrofo recto como si fueran lo mismo. Son detalles pequeños que, repetidos mil veces, cambian la apariencia del libro.
+### Objetivos de sesión y medida del avance
 
-### Cómo marcar una corrección de espaciado
+El programa permite fijar metas de palabras para el proyecto y para una sesión, y también por documento. Sirven para planificar: si tu novela apunta a una extensión determinada y el segundo acto ya la dobla, lo sabrás antes de terminar. No sirven para medir calidad. Un día en el que borraste una escena que sobraba puede ser excelente y mostrar un número negativo.
 
-Quien revisa debe poder señalar el defecto sin ambigüedad. Indica página, párrafo y línea; copia las primeras palabras del renglón; nombra el defecto con su término y propone, si puedes, el objetivo y no la técnica. «Página 22, línea 7, empieza por "cada péndulo": muy abierta; redistribuir sin partir el nombre propio» es una instrucción completa. «Arreglar aquí» no lo es.
+Usa la cuenta por documento como señal de proporción. Una escena cuatro veces más larga que sus vecinas quizá contiene dos escenas, o quizá es el momento central y merece ese espacio. La cifra te invita a mirar; la decisión sale de leer.
 
-Cada corrección puede mover las líneas siguientes. Por eso, en la prueba nueva, no revises solo el renglón marcado: recorre hasta el final del párrafo y mira si la página ganó o perdió una línea. Si la perdió o la ganó, el cambio se propaga a las siguientes y pueden aparecer viudas, huérfanas o particiones nuevas donde antes no había nada. Las correcciones de composición se cierran en el orden de las páginas, de la primera a la última.
+Ten presente además que distintos programas cuentan palabras de manera algo diferente, por ejemplo con guiones, cifras o rayas de diálogo. Si un contrato o unas bases de concurso fijan una extensión, comprueba con qué criterio la miden y cuenta sobre el archivo que vas a entregar, no sobre el proyecto.
 
-### Espacios en los signos del español
+### Un contraejemplo completo
 
-Los signos de puntuación en español van pegados a la palabra que les corresponde y separados de la siguiente, sin espacio antes de coma, punto o dos puntos. Los signos de apertura van pegados a lo que abren. Tras un punto se pone un solo espacio, no dos: la costumbre del doble espacio viene de la máquina de escribir y produce huecos. La raya de diálogo va pegada a la intervención. Entre una cifra y el símbolo de unidad se deja un espacio, preferiblemente de no separación. Revisar los dobles espacios con una búsqueda es una de las tareas más rentables antes de maquetar.
+Imagina a una autora que escribe un ensayo breve de cinco capítulos, en orden, con un índice decidido desde el principio y una coautora que comenta en el mismo archivo cada semana. Adopta Scrivener porque leyó que es la herramienta de los escritores. A las dos semanas exporta a un documento para que su compañera opine, recibe comentarios que no puede devolver al proyecto, los copia a mano y en la segunda ronda ya no sabe cuál versión manda.
 
-### Límites de los ajustes
-
-El espaciado no salva una letra mal elegida ni una columna imposible. Además, en el libro electrónico reflujable el texto se vuelve a componer en cada aparato: los cortes que arreglaste a mano no sirven, y por eso esos retoques pertenecen solo a la versión impresa o de página fija y no deben contaminar el original que alimentará otros formatos.
+Ningún fallo del programa produjo ese lío. El proyecto no necesitaba reordenar piezas y sí necesitaba colaboración continua, así que la herramienta resolvía un problema que no existía y agravaba el que sí. Un documento compartido con estilos habría bastado. La lección es volver a la pregunta de la primera clase del bloque: qué producto, qué personas, qué pasos.
 
 ## Ejemplo guiado
 
-El caso es ficticio. Domitila recibe este párrafo, compuesto en una columna de 70 milímetros a 10,5 puntos:
+Todo el material de este apartado es ficticio y se escribió para la clase.
 
-> Don Anselmo reparaba relojes en un zaguán tan angosto que los clientes esperaban en la vereda. Extraordinariamente puntilloso, anotaba en una libreta la hora exacta en que cada péndulo recobraba su compás, como si el tiempo de los demás dependiera de su caligrafía.
+### Montar el proyecto de la novela del puerto
 
-**Primera versión, justificada sin partición.** El renglón que contiene «Extraordinariamente puntilloso,» reúne dos palabras con un hueco enorme entre ellas. El anterior va muy apretado. En las líneas tres a cinco los espacios coinciden y forman un canal.
+Teodoro crea un proyecto en blanco llamado «Marea_baja». Dentro del manuscrito crea dos carpetas, «Primera parte» y «Segunda parte», y en la primera cuatro documentos. Cada uno recibe título de trabajo y sinopsis.
 
-**Segunda, justificada con partición en español.** El programa corta «Extraor-dinariamente» y el hueco desaparece. Quedan dos líneas terminadas en guion seguidas, dentro del límite que la editorial fijó.
+| Documento | Sinopsis | Línea | Punto de vista |
+|---|---|---|---|
+| Garita | El guardia anota una salida que luego negará | 1998 | Ramiro |
+| Registro | La inspectora nota que falta una hoja | presente | Inés |
+| Muelle tres | Ramiro ve cargar de noche y decide callar | 1998 | Ramiro |
+| La llamada | Inés sabe que Ramiro mintió y va a buscarlo | presente | Inés |
 
-**Tercera, en bandera.** Los espacios son iguales. La palabra larga baja entera y deja una línea muy corta en medio del párrafo, que forma un escalón. Con un guion discrecional tras «Extraor» el borde mejora.
+Al leer las sinopsis en fila, Teodoro advierte un fallo. En «La llamada», Inés ya sabe que Ramiro mintió, pero ninguna escena anterior se lo ha mostrado. Arrastrar fichas no lo arregla: falta una pieza. Crea un documento nuevo, «El testigo», entre «Muelle tres» y «La llamada», con esta sinopsis: «Un pescador contradice la hora que Ramiro declaró».
 
-**Las anotaciones** que entrega Domitila:
+El texto de la escena nueva, en primer borrador:
 
-| Versión | Ajustes | Observación |
-| --- | --- | --- |
-| Justificada A | Sin partición, espacios 80/100/133 | Línea abierta en «Extraordinariamente puntilloso»; canal en líneas 3 a 5 |
-| Justificada B | Partición en español, compositor de párrafo | Color parejo; dos guiones seguidos |
-| Bandera C | Partición limitada, un corte discrecional | Sin huecos; borde aceptable |
+> El pescador no quiso sentarse. Dijo que aquella noche había oído el motor a las dos, no a las once, y que lo sabía porque su nieta había despertado llorando. Inés le preguntó si alguien más podía confirmarlo. Él miró hacia el muelle y tardó en contestar.
 
-**La nota para quien maqueta, antes y después.** Antes: «Hay rayas blancas y letras separadas, arreglar». Después: «En todo el texto: idioma español, compositor por párrafo, partición con un máximo de dos guiones consecutivos, sin espaciado entre letras en la justificación. En la página 14, segundo párrafo, comprobar el canal. No escalar letras ni usar guiones escritos a mano».
+Antes de reescribirla toma una instantánea. Luego prueba una versión más corta:
 
-**Segundo pasaje: el título.** La portadilla del capítulo dice «LA VEREDA». El par «LA» se ve abierto. Domitila pide activar el kerning métrico, abrir ligeramente el conjunto y revisar el par a la vista. Comprueba la solución impresa, porque en pantalla al 400 por ciento todo par parece imperfecto.
+> El pescador no se sentó. A las dos, dijo, no a las once: la nieta se había despertado con el motor. Cuando Inés preguntó quién más lo había oído, él miró el muelle.
 
-**Decisión final.** Para la novela, la editorial elige la justificada B. La bandera queda para los epígrafes y las notas. Domitila registra la razón: la columna estrecha permite justificar con partición sin defectos graves, y la autora y la colección prefieren el bloque. Si en la maqueta completa los huecos fueran frecuentes, la decisión se reabrirá.
+Lee las dos en la vista continua, junto a la escena anterior y la siguiente, y se queda con la segunda porque el silencio final empuja a la llamada. La instantánea conserva la primera por si cambia de opinión.
 
-### Segundo caso: cuando el arreglo está en el diseño
+### Compilar el borrador para la correctora
 
-Este ejemplo también es inventado. Un folleto de una biblioteca se compone en tres columnas de 45 milímetros, justificadas, a 10 puntos. Casi todos los párrafos tienen huecos. Quien lo maqueta ha pasado una tarde ajustando el tracking línea por línea, con resultados desiguales: unos renglones quedaron negros y otros siguen abiertos.
+La correctora pide un solo archivo de procesador de texto, capítulos numerados, escenas separadas por un signo centrado y nada de notas. Teodoro asigna a las carpetas de capítulo el tipo «título de capítulo» y a los documentos el tipo «escena». Elige un formato de compilación de manuscrito, lo duplica para no alterar el original, y ajusta el diseño de las escenas para que no muestren el título del documento.
 
-Domitila no corrige ninguna línea. Calcula la media de caracteres por renglón y obtiene alrededor de 26. Con tan pocas letras, hay líneas con solo dos o tres espacios donde repartir. El defecto es estructural. Propone tres caminos: pasar a bandera con partición moderada, reducir a dos columnas, o bajar medio punto el cuerpo manteniendo la justificación. El tercero apenas suma caracteres y perjudica la lectura, así que lo descarta después de una prueba.
-
-El folleto sale en dos columnas y en bandera. Pasa de dos caras apretadas a dos caras con un texto algo más corto, porque la redacción recortó un párrafo repetido. La lección es la de la última figura leída al revés: si el mismo defecto aparece en todas partes, la causa está arriba, en las reglas o en el diseño, y los retoques locales solo gastan horas y dejan trampas para la próxima edición.
-
-### Una lista de revisión para la última prueba
-
-Cuando el texto está cerrado, recorre las páginas varias veces, buscando una cosa cada vez. En la primera pasada, entrecierra los ojos y marca manchas claras, oscuras y canales. En la segunda, mira solo el borde derecho: guiones consecutivos o figuras de la bandera. En la tercera, lee los finales y comienzos de línea en busca de cortes desafortunados y unidades separadas. En la cuarta, mira pies y cabezas de página para hallar viudas, huérfanas y palabras partidas entre páginas. Al final, revisa los títulos.
-
-Intentar verlo todo a la vez no funciona, porque la atención salta a leer el contenido. Una tarea estrecha por pasada encuentra más y cansa menos.
+La primera compilación falla de dos formas: aparecen los títulos de trabajo, como «Garita», encima de cada escena, y las notas sobre el teléfono de la garita salen al final. Corrige el diseño de sección de escena, desactiva la inclusión de notas y compila de nuevo. Abre el archivo en un procesador, comprueba la numeración, el primer párrafo de cada capítulo, los separadores y una cursiva que sabe que existe. Guarda el formato duplicado con el nombre «Entrega correctora» y anota en un archivo de texto la versión del programa, la fecha y los pasos, para que la próxima entrega sea idéntica.
 
 ## Práctica
 
-**Materiales.** Un programa de maquetación o un procesador con opciones de espaciado y partición; un párrafo propio de al menos 100 palabras con alguna palabra larga, una cifra con unidad y un nombre con inicial; impresora; lápiz.
+**Materiales:** Scrivener, en versión con licencia o en periodo de prueba descargado del sitio oficial, o bien un equivalente si no puedes instalarlo (indica cuál y qué no pudiste hacer); ocho escenas o secciones breves; un procesador de texto para revisar la salida.
 
-**Tiempo estimado.** Unas dos horas.
+**Tiempo orientativo:** unas dos horas y media.
 
-**Paso 1 (15 minutos).** Escribe el párrafo y busca dobles espacios. Configura el idioma.
+1. **Tutorial y proyecto (30 minutos).** Recorre las primeras páginas del tutorial incluido. Crea un proyecto en blanco en una carpeta local, fuera de la sincronización en la nube mientras aprendes.
+2. **Piezas (30 minutos).** Crea dos carpetas y ocho documentos. Escribe en cada uno al menos un párrafo y una sinopsis que diga qué cambia.
+3. **Metadatos (20 minutos).** Define dos campos propios o etiquetas que respondan preguntas reales. Rellénalos en todos los documentos.
+4. **Reordenar (20 minutos).** En el tablero prueba dos órdenes. Anota en tres líneas cuál eliges y qué problema resuelve o crea.
+5. **Instantánea (10 minutos).** Guarda una, reescribe un documento y compara.
+6. **Compilar (30 minutos).** Genera un archivo de procesador de texto y un PDF. Excluye notas y un documento de prueba.
+7. **Copia (10 minutos).** Haz una copia de seguridad del proyecto, restáurala en otra carpeta y ábrela.
 
-**Paso 2 (25 minutos).** Compón en una columna de unos 70 milímetros, justificado sin partición. Imprime y marca líneas abiertas, cerradas y ríos.
+**Entregables:** el proyecto comprimido, «borrador_entrega.docx», «borrador_entrega.pdf» y «bitacora_compilacion.md» con versión, fecha, formato usado, ajustes cambiados y fallos encontrados.
 
-**Paso 3 (25 minutos).** Activa la partición y, si tu programa lo ofrece, la composición por párrafo. Imprime y marca de nuevo.
-
-**Paso 4 (20 minutos).** Compón en bandera. Corrige el borde con guiones discrecionales y espacios de no separación.
-
-**Paso 5 (20 minutos).** Compón un título en mayúsculas a 30 puntos con y sin kerning y con dos valores de tracking.
-
-**Paso 6 (15 minutos).** Redacta la tabla de ajustes y observaciones y elige una versión justificando la decisión.
-
-**Entregable.** `comparacion-justificado-bandera`, con las versiones impresas o en PDF anotadas.
+Si no puedes usar Scrivener, simula el método con una carpeta por capítulo, un archivo por escena numerado y una hoja de cálculo con sinopsis y campos. La unión final puedes hacerla con el conversor que verás en la clase de Pandoc. Declara la sustitución en la bitácora.
 
 ## Ejercicios
 
-**Ejercicio 1. Nombrar.** Para cada caso di si es kerning, tracking, espacio de palabra o interlineado: el hueco entre «T» y «o»; un subtítulo en versalitas apretado; renglones que se tocan; huecos en una columna justificada. *Criterio de aceptación:* los cuatro con razón. *Solución comentada:* par concreto, kerning; tramo entero, tracking; distancia entre líneas, interlineado; estiramiento, espacio de palabra.
+**1. Partir.** Toma un capítulo corrido y divídelo en documentos. *Criterio de aceptación:* cada uno admite una sinopsis de una o dos frases que expresa un cambio. *Pista:* busca cambios de lugar, de tiempo o de quién percibe.
 
-**Ejercicio 2. Cazar ríos.** Marca ríos y líneas abiertas en dos páginas de un periódico o libro. *Criterio:* fotografía anotada y causa probable de cada uno. *Pista:* mira la página boca abajo.
+**2. Sinopsis con función.** Reescribe tres sinopsis que solo describen acciones. *Criterio:* cada nueva versión dice qué sabe, pierde o decide alguien. *Solución comentada:* «Inés visita el archivo» puede pasar a «Inés comprueba que la hoja fue arrancada después del juicio y entiende que hay alguien dentro».
 
-**Ejercicio 3. Partir bien.** Indica por dónde partirías «constelación», «carretilla», «océano» y «subrayar», y consulta la Ortografía para verificar. *Criterio:* cada corte comprobado en la norma, con las dudas anotadas. *Pista:* atiende a dígrafos, vocales aisladas y prefijos.
+**3. Encontrar un salto de conocimiento.** En tu tablero localiza una pieza que dependa de información aún no dada. *Criterio:* señalas las dos piezas implicadas y propones mover una o crear otra. *Pista:* subraya en cada sinopsis lo que el personaje da por sabido.
 
-**Ejercicio 4. Unir.** En un párrafo con «Dra. J. Ríos», «12 km» y «siglo XIX», inserta los espacios de no separación necesarios. *Criterio:* al estrechar la columna no se rompe ninguna unidad.
+**4. Compilación parcial.** Compila solo la línea temporal de 1998, o el equivalente en tu proyecto. *Criterio:* el archivo contiene únicamente esas piezas, en su orden. *Solución comentada:* puedes marcar la inclusión documento a documento o reunirlos en una colección y compilar esa selección, según lo que permita tu versión.
 
-**Ejercicio 5. Sin deformar.** Sobra una línea en la última página de un capítulo. Propón tres formas de recuperarla que no escalen letras. *Criterio:* cada una con su riesgo. *Solución comentada:* tracking mínimo en un párrafo con final corto, una línea más en el par de páginas enfrentadas, o una supresión acordada con quien edita.
+**5. Diagnóstico.** Recibes un compilado donde cada escena muestra dos veces su título. Explica dos causas posibles. *Criterio:* una se refiere al diseño de sección y otra al contenido escrito. *Pista:* mira si escribiste el título dentro del texto.
 
-**Ejercicio 6. Elegir alineación.** Decide para un folleto de dos columnas, un poema y una novela. *Criterio:* razones ligadas a medida, texto y lector. *Pista:* en el poema los cortes de verso son del autor y no deben alterarse; si un verso no cabe, se indica la continuación con sangría.
+**6. Política de vuelta.** Redacta para tu correctora un acuerdo de cinco líneas sobre cuál es el maestro tras la entrega. *Criterio:* dice dónde se hacen las correcciones, quién integra y cómo se nombran los archivos. *Solución comentada:* por ejemplo, desde la entrega se trabaja en el documento de procesador; la autora integra; los nombres llevan fecha y ronda.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-| --- | --- | --- |
-| Palabras «deletreadas» | La justificación reparte entre letras | Poner el espaciado entre letras en cero o casi |
-| Huecos grandes | Columna estrecha sin partición | Activar partición, ensanchar o pasar a bandera |
-| Cortes absurdos | Idioma mal configurado | Asignar español y revisar diccionario |
-| Guion en mitad de línea | Partición escrita a mano | Sustituir por guion discrecional |
-| Cifra separada de su unidad | Espacio normal | Usar espacio de no separación |
-| Un párrafo más negro | Tracking cerrado para ganar línea | Reducir el ajuste o repartir de otro modo |
-| Líneas desiguales entre sí | Interlineado automático | Fijar un valor en puntos |
+|---|---|---|
+| El proyecto no abre en otro equipo | Se copió solo parte de la carpeta o no terminó de sincronizar | Copiar la carpeta completa con el programa cerrado |
+| Falta un capítulo en el archivo | Documentos excluidos de la compilación | Revisar la inclusión y la carpeta seleccionada |
+| Salen títulos de trabajo en el libro | El diseño de la sección muestra el título del documento | Cambiar el diseño o el tipo de sección |
+| El tablero está lleno de fichas vacías | Demasiados fragmentos sin función | Fusionar y escribir sinopsis |
+| Correcciones que reaparecen sin hacer | Se corrigió el exportado y no el proyecto | Decidir el maestro y corregir en él |
+| Metadatos inútiles | Demasiados campos definidos al inicio | Dejar solo los que responden preguntas |
+| Instantáneas perdidas con el proyecto | Se confió en ellas como respaldo | Mantener copias externas y probarlas |
 
-El más grave es arreglar línea por línea antes de cerrar el texto. Cada corrección de contenido mueve los renglones y destruye los retoques, que quedan como tracking inexplicable en párrafos que ya no lo necesitan. Primero texto cerrado, después reglas generales y al final los casos.
+El error más dañino es tratar el proyecto como un documento cualquiera: mandarlo por correo comprimido a medias, abrirlo en dos equipos o guardar la única copia en una carpeta que se sincroniza mientras se escribe. El segundo es pasar semanas afinando la organización y no escribir. Si llevas una hora cambiando colores de etiquetas, el programa dejó de ayudarte.
 
-El segundo es aceptar «lo hace el programa» como respuesta. El programa hace lo que sus parámetros le piden. Pregunta cuáles son.
+El tercero es dejar la primera compilación para el día de la entrega. Ensáyala cuando el libro tiene tres escenas.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre kerning y tracking?**
+**1. ¿Por qué no basta con copiar un archivo del proyecto para respaldarlo?**
 
 <details><summary>Respuesta</summary>
 
-El kerning ajusta el espacio entre dos glifos concretos; el tracking modifica por igual el de todo un tramo.
+Porque el proyecto es una carpeta con muchos archivos relacionados: textos, investigación, ajustes e índices. Uno suelto no conserva la estructura ni permite reconstruirlo con seguridad.
 
 </details>
 
-**2. ¿Por qué una columna estrecha justificada produce huecos?**
+**2. ¿Qué hace útil una sinopsis?**
 
 <details><summary>Respuesta</summary>
 
-Hay pocas palabras y pocos espacios por línea, de modo que cada espacio absorbe una parte grande de la diferencia.
+Que diga qué cambia en la pieza. Así puedes decidir su posición viendo qué debe saber el lector antes y qué queda abierto después.
 
 </details>
 
-**3. ¿Qué ventaja tiene la bandera y qué hay que cuidar?**
+**3. ¿Qué pregunta responde mejor el esquema que el tablero?**
 
 <details><summary>Respuesta</summary>
 
-Espacios constantes. Hay que cuidar la forma del borde, los escalones y los cortes que rompen el sentido.
+Las de proporción y completitud: cuántas palabras tiene cada parte, qué campos están sin rellenar, cuántas piezas seguidas comparten línea temporal o punto de vista.
 
 </details>
 
-**4. ¿Cuándo abrirías el tracking?**
+**4. ¿Puede el texto verse distinto al escribir y al compilar?**
 
 <details><summary>Respuesta</summary>
 
-Con frecuencia en mayúsculas y versalitas y a veces en cuerpos muy pequeños, siempre comprobando a la vista. No como norma en minúsculas de texto.
+Sí. La compilación puede aplicar otro formato. Es una ventaja, porque escribes como te resulte cómodo, y un riesgo si no revisas la salida.
 
 </details>
 
-**5. ¿Por qué no usar la escala horizontal para ganar espacio?**
+**5. ¿Qué límite tienen las instantáneas?**
 
 <details><summary>Respuesta</summary>
 
-Deforma los trazos y altera el diseño de la letra. Si se necesita menos anchura, se usa una condensada o se ajusta la composición.
+Guardan el texto de un documento en un momento y viven dentro del proyecto. No sustituyen una copia externa ni registran toda la estructura.
 
 </details>
 
-**6. ¿Qué es un guion discrecional?**
+**6. La correctora devuelve cambios en un documento de procesador. ¿Qué opciones tienes?**
 
 <details><summary>Respuesta</summary>
 
-Una marca que indica dónde puede partirse una palabra y que solo se ve si la palabra queda al final de la línea.
+Declarar ese documento como nuevo maestro, o trasladar los cambios a mano al proyecto. No hay una reintegración automática fiable, así que conviene decidirlo antes de enviar.
 
 </details>
 
-**7. ¿Sirven los retoques de línea para el libro electrónico reflujable?**
+**7. ¿Cuándo no recomendarías Scrivener?**
 
 <details><summary>Respuesta</summary>
 
-No, porque el texto se recompone según pantalla y ajustes del lector. Deben quedar en la maqueta de página fija.
+Para textos cortos y lineales, para edición simultánea de varias personas, o cuando la necesidad principal es la maqueta final. También si el coste o la curva de aprendizaje no compensan.
+
+</details>
+
+**8. El compilado incluye tus notas de dudas. ¿Qué revisas?**
+
+<details><summary>Respuesta</summary>
+
+Las opciones de compilación sobre notas y comentarios, y si alguna duda fue escrita dentro del texto del documento en lugar de en el panel de notas.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-| --- | --- | --- |
-| Interletra | Letter spacing | Espacio entre glifos |
-| Kerning | Kerning | Ajuste de pares concretos |
-| Tracking | Tracking | Ajuste uniforme de un tramo |
-| Cuadratín | Em | Medida igual al cuerpo de la letra |
-| Interlineado | Leading | Distancia entre líneas base |
-| Color tipográfico | Typographic color | Densidad de gris de un bloque de texto |
-| Justificación | Justification | Alineación por ambos lados |
-| Bandera | Ragged setting | Alineación por un solo lado |
-| Río | River | Canal de blanco en líneas sucesivas |
-| Guion discrecional | Discretionary hyphen | Punto de corte opcional |
-| Espacio de no separación | Non-breaking space | Espacio que impide el salto de línea |
-| Viuda y huérfana | Widow and orphan | Líneas de párrafo aisladas en página o columna |
+|---|---|---|
+| Proyecto | project | Carpeta que reúne textos, material y ajustes de un libro en Scrivener |
+| Archivador | binder | Panel con el árbol de carpetas y documentos del proyecto |
+| Tablero de fichas | corkboard | Vista en que cada documento aparece como tarjeta reordenable |
+| Esquema | outliner | Vista en filas y columnas con datos de cada documento |
+| Sinopsis | synopsis | Nota breve sobre la función o el contenido de una pieza |
+| Metadato | metadata | Dato que describe un texto sin formar parte de él |
+| Instantánea | snapshot | Copia del texto de un documento en un momento dado |
+| Compilación | compile | Reunión y formato de los documentos elegidos en un archivo de salida |
+| Tipo de sección | section type | Función que se asigna a un documento para decidir cómo se compila |
+| Diseño de sección | section layout | Reglas de presentación que se aplican a un tipo al compilar |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una **comparación de un párrafo justificado y en bandera con ajustes de espaciado anotados**.
+El artefacto es un proyecto con carpetas y fichas, y una compilación exportada a un formato de entrega.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- Mismo texto, letra y medida en ambas versiones.
-- Parámetros de espacio y partición registrados.
-- Defectos señalados sobre la muestra.
-- Cortes verificados con la norma del idioma.
-- Sin letras deformadas ni guiones manuales.
-- Elección final justificada.
+- Hay al menos dos carpetas y ocho documentos con sinopsis.
+- Los metadatos definidos están completos y responden una pregunta declarada.
+- Existe una nota que explica un cambio de orden y su razón.
+- La compilación excluye notas y material de investigación.
+- El archivo exportado se abrió y se revisó.
+- La bitácora permite repetir la compilación.
+- Se restauró una copia del proyecto.
 
 | Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Dos versiones sin parámetros ni defectos señalados |
-| Suficiente | Comparación anotada con correcciones pertinentes |
-| Sólido | Además, distingue reglas generales de arreglos locales y redacta una instrucción aplicable |
+|---|---|
+| Insuficiente | Un solo documento largo o compilación sin revisar |
+| Suficiente | Piezas con sinopsis, salida correcta y bitácora básica |
+| Sólido | Además, usa los datos para detectar un problema de estructura, lo corrige y justifica la política de maestro |
 
 ## Límites
 
-No cubrimos la composición de poesía compleja, fórmulas ni escrituras con otros sistemas de justificación, como la árabe, que puede alargar trazos. Los valores mencionados para espacios y límites de guiones son costumbres que varían entre editoriales: sigue la hoja de estilo de la tuya.
+La clase no recorre todos los menús ni las funciones de guion, ni las diferencias entre las versiones para cada sistema. Los nombres de opciones pueden variar entre versiones y traducciones de la interfaz; los que se usan aquí son orientativos. Comprueba la documentación de tu versión.
 
-Los nombres y el comportamiento de las opciones dependen del programa y de la versión; consulta su documentación y anota cuál usaste. Una herramienta de inteligencia artificial puede proponer particiones erróneas con seguridad aparente: verifica con la norma y declara su uso.
+Un programa de organización no decide si tu estructura funciona. Puede mostrar que dos líneas temporales están desequilibradas, pero el desequilibrio puede ser justo lo que la historia necesita. El criterio es tuyo y de tus lectores.
 
-Para lectores con dislexia o baja visión, la bandera y un espaciado regular suelen recomendarse, pero las necesidades varían; prueba con las personas. Cambiar palabras de un autor para arreglar una línea afecta a su obra: requiere su acuerdo o el de quien tenga esa facultad, según el contrato y la ley aplicable, y esto no es asesoría legal.
+Sobre licencias, precios y condiciones: cambian, no se reproducen en esta clase y conviene revisarlos en la fuente oficial anotando la fecha.
+
+Si importas entrevistas o documentos con datos de personas, protégelos: un proyecto comprimido que viaja por correo lleva también la investigación. Antes de compartir el proyecto, revisa qué hay dentro. Guardar un artículo o una fotografía ajena como referencia no autoriza a publicarlos; eso depende de la ley aplicable y de la licencia, y esto no es asesoría legal.
+
+Si usas IA para generar sinopsis o proponer órdenes, verifica que no atribuya a tus escenas cosas que no ocurren, no le entregues material ajeno sin permiso y declara el uso. En accesibilidad, el archivo compilado hereda tus decisiones: los títulos deben salir como encabezados reales, no solo como letra grande.
 
 ### Preguntas frecuentes
 
-**¿Los ríos son siempre un defecto?** Un canal corto y tenue puede pasar inadvertido. Se corrige cuando atrae la mirada.
+**¿Puedo maquetar el libro para imprenta con la compilación?** Puede producir un PDF presentable y para algunos interiores sencillos quizá baste. Si hay requisitos estrictos de imprenta, usa una herramienta de maquetación y revisa las exigencias vigentes.
 
-**¿Puedo desactivar toda la partición?** En bandera a veces sí; en justificado suele empeorar mucho los huecos.
-
-**¿Qué hago con una URL larga?** No le añadas guiones, porque alterarían la dirección. Córtala en un separador según la norma que sigas, o sácala a una nota.
-
-**¿Cuánto tracking es «invisible»?** No hay una cifra válida para todas las fuentes y tamaños. La prueba es que una persona no advertida no distinga, en el papel, el párrafo retocado de sus vecinos. Si lo distingue, el ajuste es demasiado grande y conviene buscar otro remedio. Anota los párrafos retocados para revisarlos si el texto vuelve a cambiar.
-
-**¿Debo pedir siempre las reglas al maquetador?** Pedir que queden escritas es razonable: idioma, márgenes de espacio, límites de partición y modo de composición. Sirve para la siguiente edición, para otra persona que continúe el trabajo y para que las correcciones no dependan de la memoria de nadie. No es desconfianza, es documentación del libro.
+**¿Puedo trabajar en tableta y en ordenador?** Existen versiones para distintas plataformas. La compatibilidad y la forma de sincronizar cambian; verifícalas y prueba con un proyecto sin importancia.
 
 ## Fuentes
 
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: reglas de división de palabras a final de línea y uso de signos (oficial; verificada: https://www.rae.es/obras-academicas/ortografia/ortografia-2010 , https://www.rae.es/ortograf%C3%ADa/como-signo-de-divisi%C3%B3n-de-palabras-a-final-de-l%C3%ADnea , https://www.rae.es/ortograf%C3%ADa/las-comillas; consultada el 2026-12-25).
-- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: espaciado, interlineado, justificación y bandera (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
-- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: espacio entre letras, palabras y líneas y su percepción (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D993107346&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, Detail in Typography, Hyphen Press, 2008).
-- José Martínez de Sousa, *Manual de estilo de la lengua española*, Trea. Qué respalda: usos ortotipográficos y criterios de composición en español (ficha confirmada: https://trea.es/producto/manual-de-estilo-de-la-lengua-espanola/; consultada el 2026-12-25; contenido no consultado; 5.ª edición, 2012).
-- Donald E. Knuth y Michael F. Plass, «Breaking Paragraphs into Lines». Qué respalda: el planteamiento de la composición por párrafo completo (ficha confirmada: https://api.crossref.org/works/10.1002/spe.4380111102; consultada el 2026-12-25; contenido no consultado).
+- Literature & Latte, manual de usuario de Scrivener. Qué respalda: estructura del proyecto, vistas, instantáneas, copias y compilación. (oficial; ficha confirmada: https://www.literatureandlatte.com/learn-and-support/user-guides; consultada el 2026-12-25; contenido no consultado; la página confirma el manual; las funciones de instantáneas y compilación constan en https://www.literatureandlatte.com/scrivener/overview).
+- Literature & Latte, tutorial interactivo incluido en Scrivener. Qué respalda: el recorrido básico por las funciones tratadas. (sin confirmar: no se abrió ninguna página que confirme el tutorial incluido).
+- Literature & Latte, artículos de ayuda sobre sincronización en la nube. Qué respalda: las precauciones al trabajar con proyectos en varios equipos. (sin confirmar: no se abrió el artículo oficial).
+- Gwen Hernandez, Scrivener For Dummies, Wiley. Qué respalda: explicación didáctica de la compilación y la organización. (ficha confirmada: https://lccn.loc.gov/2012515408; consultada el 2026-12-25; contenido no consultado).
+- The Chicago Manual of Style. Qué respalda: convenciones habituales de preparación de manuscritos, que cada editorial puede modificar. (ficha confirmada: https://www.chicagomanualofstyle.org/home.html; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Esta clase prolonga Legibilidad y lectura continua y usa las letras elegidas en Tipografía para texto, títulos y notas. Las reglas de puntuación y partición vienen de la parte de Lengua: gramática, ortografía y puntuación, que conviene tener a mano.
+Esta clase se apoya en «Estructura de un libro de ficción», porque el tablero solo sirve si sabes qué función cumple cada parte, y en la parte dedicada al oficio de escribir, donde se trabaja el proceso. Enlaza con «Elegir herramientas: criterios y flujo de trabajo» en la decisión de cuál es el maestro, con «Colaboración y control de cambios» en el viaje de vuelta y con «Copias de seguridad y gestión de archivos».
 
-Has ordenado el blanco que hay dentro del texto. Falta el que lo rodea. En Retícula, mancha y márgenes decidirás dónde se coloca ese bloque en la página, cuánto aire deja en cada lado y cómo la encuadernación se come parte de él.
+La siguiente clase es «Obsidian». Scrivener organiza las piezas de un libro. Obsidian organiza notas que pueden alimentar varios libros y que se conectan entre sí sin un orden obligatorio. Antes de pasar, anota qué material de tu investigación querrías reutilizar en otro proyecto: esa lista es el punto de partida.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.04](../../25/04/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.06 →](../../25/06/README.md)**
+**[← Clase 25.04](../../25/04/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.06 →](../../25/06/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,442 +1,421 @@
 <div align="center">
 
-# 📗 Clase 27.07 — Registros MARC
+# 📗 Clase 27.07 — Validación con EPUBCheck
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 7 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 7 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.06](../../27/06/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.08 →](../../27/08/README.md)**
+**[← Clase 27.06](../../27/06/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.08 →](../../27/08/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-Has visto cómo ONIX transporta los datos que el comercio necesita para vender. Las bibliotecas hacen otra cosa: describen recursos para que se puedan encontrar, identificar y conservar durante años, con reglas compartidas. Para eso usan un formato propio. Basta que sepas qué es un registro y que hayas consultado alguna vez un catálogo de biblioteca.
+Has abierto un EPUB en EPUB: estructura y paquete, has declarado recursos en Imágenes, fuentes y multimedia en EPUB y has construido la navegación en Navegación, tabla de contenido y landmarks. Ahora vas a comprobar si todo eso cumple la especificación. La herramienta de referencia es **EPUBCheck**, que mantiene la comunidad del W3C. A la fecha de esta clase, la versión más reciente publicada es la 5.4.0; comprueba siempre cuál es la actual.
 
-El caso conductor es inventado. Una biblioteca municipal ficticia recibe como donación un ejemplar de *La sal de los tejados*, de Berta Ocaña. Emilia Paredes, la persona que cataloga, abre el catálogo colectivo de la red, encuentra un registro creado por otra biblioteca, lo copia y lo ajusta. En la pantalla hay líneas como «245 13 $a La sal de los tejados». Para quien no lo conoce es un jeroglífico; para Emilia, una frase exacta.
+El caso es inventado. Javier Torres entrega a la editorial el EPUB del ensayo *La memoria del barrio*, de Andrés Ortega, autor ficticio. «Se abre sin problema en mi aplicación», dice. La tienda lo rechaza con un mensaje poco útil: «el archivo no supera la validación». Lucía Ferrer, editora, tiene que averiguar qué pasa sin perder una semana.
 
-Al terminar habrás producido un registro MARC básico de un libro, con sus campos, indicadores y subcampos explicados uno a uno.
+Vas a producir `informe-epubcheck.md`, con los errores clasificados, las correcciones aplicadas y una segunda validación, junto con los dos informes originales. Usa un libro propio o de libre uso y trabaja sobre copias.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Explicar qué es MARC 21 y para qué usan los registros las bibliotecas.
-2. Distinguir etiqueta, indicador, subcampo y campo de control.
-3. Leer los campos más frecuentes de un registro de libro: ISBN, autoría, título, publicación, descripción física y materias.
-4. Explicar el papel de las autoridades y de las normas de contenido.
-5. Comparar un registro MARC con un registro ONIX del mismo libro y señalar diferencias legítimas.
-6. Crear un registro mínimo con las decisiones justificadas.
-7. Detectar errores de codificación que afectan la búsqueda.
+1. Ejecutar EPUBCheck sobre un archivo y guardar el informe.
+2. Leer un mensaje identificando gravedad, código, archivo y ubicación.
+3. Distinguir problemas que impiden publicar de avisos que conviene valorar.
+4. Encontrar la causa común de muchos mensajes repetidos y corregirla en el origen.
+5. Explicar qué no comprueba la validación y complementarla con lectura en aparatos.
+6. Registrar el proceso de forma que otra persona pueda repetirlo.
 
 ## Por qué importa
 
-Un registro mal hecho hace que un libro exista en la estantería y no en la búsqueda. Si la autora figura con una forma que no coincide con la de sus otros libros, el catálogo la mostrará como dos personas. Si el título empieza con un artículo mal señalado, se ordenará bajo «La» en lugar de «Sal». Si falta la materia, nadie que busque sobre el tema lo descubrirá.
+Un programa de lectura puede perdonar muchas cosas; una tienda, una biblioteca o un distribuidor pueden no hacerlo. La validación es el control que separa «en mi computadora funciona» de «cumple el formato acordado». Sin ella, los errores aparecen cuando ya hay un plazo encima y quien tiene que resolverlos no sabe por dónde empezar.
 
-Para quien publica, entender MARC sirve para prever qué datos necesitará una biblioteca, leer lo que aparece en un catálogo sin indignarse ante diferencias normales y dialogar con precisión cuando hay un error.
+Además ahorra tiempo. Un mensaje señala un archivo y una línea, que es mucho más que «no se ve bien». Quien sabe leer el informe corrige la causa; quien no, cambia cosas al azar y a veces añade problemas nuevos.
+
+Hay un límite que conviene tener presente desde el principio, para no prometer de más: un libro puede pasar la validación y ser ilegible, incómodo o inaccesible. La herramienta comprueba reglas, no experiencia.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Etiquetas | Números que identifican el tipo de dato | Permiten que cualquier sistema sepa qué es cada cosa |
-| Indicadores | Posiciones que modifican el significado | Cambian cómo se muestra u ordena |
-| Subcampos | Letras que separan partes | Hacen posible buscar por título, lugar o fecha |
-| Autoridades | Formas establecidas de nombres y materias | Reúnen obras y evitan duplicados |
-| Normas | Reglas sobre qué escribir | Dan coherencia entre bibliotecas |
+| Validación | Comparar el archivo con las reglas del formato | Detecta fallos antes de publicar |
+| Gravedad | Cada mensaje tiene un nivel | Decide qué se arregla primero |
+| Código de mensaje | Identificador estable del tipo de problema | Permite buscar y documentar |
+| Ubicación | Archivo, línea y columna | Acota la búsqueda |
+| Segunda validación | Repetir tras cada cambio | Confirma la corrección y detecta regresiones |
 
 ## La idea, paso a paso
 
-### Qué es MARC
+### Qué hace un validador
 
-**MARC** viene de *Machine-Readable Cataloging*, catalogación legible por máquina. **MARC 21** es la familia de formatos vigente para registros bibliográficos, de autoridades, fondos y otros, mantenida principalmente por la Biblioteca del Congreso de Estados Unidos con otras instituciones. No dice cómo decidir qué es el título; dice **cómo se codifica** una vez decidido.
+Un **validador** compara un archivo con un conjunto de reglas y reporta cada incumplimiento que sabe detectar. En el caso del EPUB comprueba el contenedor, el documento del paquete, el manifiesto y el spine, la sintaxis de los documentos de contenido y de la navegación, las referencias entre archivos, los tipos declarados y muchas otras cosas.
 
-Conviene separar tres capas. El **contenedor** es el formato de registro, que puede serializarse en un formato binario de intercambio basado en la norma ISO 2709 o en XML (MARCXML). El **formato MARC 21** define campos, indicadores y subcampos. Las **normas de contenido**, como las Resource Description and Access (RDA), indican qué datos registrar y cómo transcribirlos; muchas bibliotecas combinan además la puntuación de la descripción bibliográfica internacional. Un catalogador competente maneja las tres.
+Lo que no hace es leer el libro. No sabe si una frase está mal, si un capítulo está en el orden equivocado, si un texto alternativo describe otra imagen o si el estilo deja la letra invisible sobre fondo negro. Un validador que no reporta errores dice una cosa precisa: no encontró incumplimientos de las reglas que comprueba. Nada más.
 
-**Límite.** Dos registros en MARC correctos pueden verse distintos porque aplican normas o políticas diferentes. El formato no iguala las decisiones.
+Este matiz es útil para escribir informes. «El archivo pasó EPUBCheck 5.4.0 sin errores ni avisos» es una afirmación verificable. «El archivo está perfecto» no lo es.
 
-### La estructura de un registro
+### Cómo se ejecuta
 
-Un registro tiene una **cabecera** (*leader*) de veinticuatro posiciones con información sobre el tipo de registro y su estado; un directorio que indica dónde está cada campo, que las herramientas gestionan solas; **campos de control** (etiquetas 00X), como el número de control (001) o un campo de datos codificados de longitud fija (008); y **campos de datos**, que son los que leerás.
+EPUBCheck es un programa que se ejecuta desde la línea de órdenes y necesita un entorno de Java. Se descarga del sitio oficial del proyecto. Con la versión en archivo comprimido, la orden básica es:
 
-![Capas anidadas de un registro MARC: registro, campo con etiqueta, indicadores y subcampos](../../../assets/diagramas/clases/27-07-1.svg)
-
-Las capas muestran la jerarquía que repetirás en cada línea: etiqueta, dos indicadores y subcampos. Se ve que la etiqueta dice de qué se habla, los indicadores matizan y los subcampos separan las piezas. La conclusión es que para leer MARC se baja siempre en ese orden. Deja de valer para los campos de control 00X, que no tienen indicadores ni subcampos.
-
-La notación que verás varía según el sistema. A menudo se escribe el indicador vacío como `#` o como barra baja, y el subcampo como `$a` o `|a`. No son significados distintos, sino formas de mostrar lo mismo.
-
-### Etiquetas por bloques
-
-Las etiquetas se agrupan por centenas y eso ayuda a orientarse:
-
-- **0XX:** números y códigos, como el ISBN (020), la fuente de catalogación (040), la lengua (041) o clasificaciones (080 para CDU, 082 para Dewey).
-- **1XX:** entrada principal, como la persona autora (100) o una entidad (110).
-- **2XX:** título y mención de responsabilidad (245), edición (250) y publicación (264).
-- **3XX:** descripción física y tipo de contenido y soporte (300, 336, 337, 338).
-- **4XX:** series (490).
-- **5XX:** notas (500, 504, 520).
-- **6XX:** materias (650, 651, 655).
-- **7XX:** entradas adicionales, como otras personas (700).
-- **8XX:** entradas de serie, localización y enlaces (856).
-
-No necesitas memorizar la lista. Consulta la documentación cuando un número no te diga nada, y aprende primero los diez que aparecen en casi todo libro.
-
-### Los indicadores
-
-Cada campo de datos tiene dos indicadores. Su significado depende del campo, así que no se generalizan. Ejemplos:
-
-En **100** (autoría principal personal), el primer indicador dice cómo está construido el nombre; el valor 1 indica que la entrada empieza por apellido. El segundo suele estar sin definir.
-
-En **245** (título), el primer indicador dice si el título genera una entrada adicional para la búsqueda (1) o no (0). El segundo indica cuántos caracteres iniciales ignorar al ordenar: para «La sal de los tejados», el artículo «La» y el espacio suman 3, así que el segundo indicador es 3. Con 0 el libro se ordenaría bajo la L.
-
-En **264**, el segundo indicador con valor 1 indica publicación, frente a producción, distribución o fabricación.
-
-En **650**, el segundo indicador indica el vocabulario de la materia; por ejemplo, 0 para los encabezamientos de la Biblioteca del Congreso, y 7 cuando la fuente se declara en el subcampo `$2`.
-
-Los indicadores son donde más errores pasan inadvertidos, porque no se ven en la presentación pública y solo se notan en la ordenación o en la agrupación.
-
-### Subcampos
-
-Los subcampos dividen un dato para poder usarlo. En **245**, `$a` es el título propiamente dicho, `$b` la parte restante, como el subtítulo, y `$c` la mención de responsabilidad tal como aparece. En **264**, `$a` es el lugar, `$b` el nombre del editor y `$c` la fecha. En **300**, `$a` es la extensión (páginas), `$b` otros detalles (ilustraciones) y `$c` las dimensiones. En **020**, `$a` es el ISBN y `$q` un calificador como «rústica».
-
-Se puede repetir un campo y, en algunos casos, un subcampo. Un libro con dos ISBN lleva dos campos 020, no dos números en el mismo.
-
-### El registro de la novela
-
-El registro es inventado y simplificado. La biblioteca ficticia lo abre así.
-
-```text
-020 ## $a 9788400990015 $q (rústica)
-040 ## $a ES-XX $b spa $c ES-XX $e rda
-041 0# $a spa
-082 04 $a 863 $2 23
-100 1# $a Ocaña, Berta, $e autora
-245 13 $a La sal de los tejados : $b una novela de puerto / $c Berta Ocaña
-264 #1 $a Puerto Real : $b Ediciones Tres Orillas, $c 2026
-300 ## $a 224 páginas ; $c 21 cm
-336 ## $a texto $b txt $2 rdacontent
-337 ## $a sin mediación $b n $2 rdamedia
-338 ## $a volumen $b nc $2 rdacarrier
-520 ## $a Una familia de un puerto a finales del siglo XIX se enfrenta al contrabando.
-650 #4 $a Contrabando $v Novela
-651 #4 $a España $x Historia $y Siglo XIX $v Novela
+```bash
+java -jar epubcheck.jar memoria-barrio.epub
 ```
 
-El lugar «Puerto Real» y la biblioteca «ES-XX» son inventados en este ejemplo y el número Dewey se incluye como ilustración que un catalogador debe confirmar en las tablas.
+Si tu distribución instala una orden propia, basta `epubcheck memoria-barrio.epub`. Para guardar un informe en un formato que puedas archivar, puedes pedir salida en JSON o en XML:
 
-Léelo línea por línea. **020** dice el ISBN y el formato. **040** identifica quién catalogó, la lengua de la catalogación y la norma usada. **041** la lengua del texto (este campo se usa sobre todo cuando hay traducción o varias lenguas, porque la lengua principal ya se codifica en el 008; aquí se incluye para mostrarlo). **082** la clasificación Dewey con la edición de las tablas en `$2`. **100** la persona autora, apellido primero, con su función en `$e`. **245** el título, el subtítulo separado y la responsabilidad. El indicador 13 dice que el título genera entrada y que hay que saltar tres caracteres al ordenar. **264** la publicación. **300** la descripción física. **336 a 338** el tipo de contenido (texto), de medio (sin mediación) y de soporte (volumen). **520** un resumen. **650** y **651** las materias: un tema y un lugar, con subdivisiones de forma y época.
+```bash
+java -jar epubcheck.jar memoria-barrio.epub --json informe.json
+java -jar epubcheck.jar memoria-barrio.epub --out informe.xml
+```
 
-Fíjate en la puntuación dentro de los subcampos: los dos puntos antes del subtítulo y la barra antes de la responsabilidad provienen de las convenciones de descripción, y muchos sistemas permiten o exigen aplicarlas de una manera u otra. No las improvises: sigue la política de tu biblioteca.
+Puedes también validar una carpeta descomprimida, lo que ahorra pasos mientras corriges:
 
-### Autoridades
+```bash
+java -jar epubcheck.jar carpeta-del-libro -mode exp
+```
 
-El nombre «Ocaña, Berta» debe coincidir con la forma que la biblioteca usa en sus otros registros. Para eso existe un **registro de autoridad**, también en formato MARC, que fija la forma preferida y enlaza variantes. Si la autora firmó otro libro como «B. Ocaña López», el registro de autoridad lo remite a la forma preferida.
+Varias aplicaciones de edición incorporan EPUBCheck o un comprobador propio, y existen servicios en línea. Las aplicaciones son cómodas, pero mira qué versión usan, porque puede estar atrasada. Con los servicios en línea, piensa antes de subir un libro inédito a un sitio de terceros: estás enviando la obra completa fuera de tu control.
 
-El control de autoridades vale también para materias: un vocabulario controlado establece que «Contrabando» es el término preferido y no un sinónimo libre. Sin autoridades, el catálogo se llena de variantes y las búsquedas fallan.
+La herramienta devuelve un código de salida que un programa puede leer: distingue si hubo errores. Con la opción de fallar ante avisos, también los avisos cuentan. Esto permite automatizar la comprobación en una cadena de producción, aunque no sustituye la lectura humana.
 
-**Límite.** No toda biblioteca pequeña mantiene autoridades propias; muchas usan las de un catálogo colectivo o de la biblioteca nacional. Eso es correcto siempre que se sigan.
+### Leer un mensaje
 
-### Cómo nace y circula un registro
+Un mensaje típico, con datos ficticios, se parece a esto:
 
-![Secuencia de cinco pasos desde que una biblioteca recibe el libro hasta que otra copia y adapta su registro](../../../assets/diagramas/clases/27-07-3.svg)
+```text
+ERROR(RSC-005): memoria.epub/OEBPS/cap02.xhtml(14,22): Error while
+parsing file: Duplicate ID "nota1"
+```
 
-El flujo muestra que catalogar casi siempre empieza por buscar, no por escribir. La conclusión es que un error en el primer registro se copia a muchas bibliotecas y por eso conviene avisar a quien lo creó. Deja de valer para recursos únicos o muy locales, que obligan a crear el registro desde cero.
+Se lee por partes. `ERROR` es la **gravedad**. `RSC-005` es el **código**, que identifica el tipo de problema y sirve para buscarlo. A continuación viene el **archivo** dentro del paquete y, entre paréntesis, **línea y columna**. Al final, la **descripción**. En este ejemplo, hay dos elementos con el identificador `nota1` en el capítulo dos.
 
-Copiar no es descargar y olvidar. El catalogador compara el objeto en la mano con el registro: ¿coinciden el ISBN, la edición, las páginas, la fecha? Una segunda impresión con cambios o un formato distinto puede exigir ajustes o un registro aparte.
+La línea y la columna señalan dónde la herramienta notó el problema, que no siempre es donde está la causa. Un elemento sin cerrar puede detectarse muchas líneas después, cuando la estructura ya no cuadra. Si en la línea indicada no ves nada raro, mira hacia arriba.
 
-### MARC y ONIX
+Los códigos se agrupan por familias según la zona del libro: algunos refieren al paquete, otros a los recursos, a los documentos de contenido o al estilo. No necesitas memorizarlos. Necesitas copiarlos en tu registro y buscarlos cuando el texto no sea claro.
 
-![Dos columnas que comparan la finalidad y el tipo de dato de ONIX frente a MARC 21](../../../assets/diagramas/clases/27-07-2.svg)
+### Los niveles de gravedad
 
-Las columnas muestran que no compiten: responden a necesidades distintas. La conclusión es que un mapeo entre ambos traslada lo que coincide y debe aceptar pérdidas. Deja de valer si se supone que el registro de biblioteca «corrige» el comercial o al revés: cada uno tiene su autoridad en su ámbito.
+La herramienta distingue varios niveles. Un **fatal** impide analizar parte o todo el archivo: por ejemplo, un XML tan mal formado que no se puede leer. Un **error** incumple una regla obligatoria. Un **aviso** señala algo que puede causar problemas o que la especificación desaconseja. Los niveles informativos y de uso aportan datos sin indicar necesariamente un fallo.
 
-Hay correspondencias evidentes: el ISBN, el título, la autoría, la extensión. Otras son aproximadas: las materias comerciales (Thema, BISAC) no son los encabezamientos de materia de la biblioteca. El precio y la disponibilidad no tienen lugar natural en el registro bibliográfico principal; se gestionan en otros datos, como los de fondos o adquisiciones. El texto de ventas puede aparecer como nota de resumen si la biblioteca lo decide, o no aparecer.
+La distinción práctica es esta: los fatales y errores se corrigen antes de publicar. Los avisos se valoran uno por uno. Algunos anuncian un fallo real en ciertos aparatos; otros son tolerables. Lo que no se hace es ignorarlos sin leerlos ni declarar el libro «sin problemas» cuando los hay.
 
-Existen herramientas y tablas que convierten de ONIX a MARC, pero el resultado se revisa: convertir no es catalogar.
+Ten presente que la herramienta evoluciona. Una versión nueva puede convertir un aviso antiguo en error o añadir comprobaciones. Por eso un libro que pasaba hace un año puede no pasar hoy, sin que nadie lo haya tocado. Anota la versión en tu informe.
 
-### Qué puede hacer una editorial
+![Ciclo de cinco pasos para validar un EPUB, leer el informe, clasificar, corregir la causa y volver a validar](../../../assets/diagramas/clases/27-07-1.svg)
 
-Ofrecer datos claros y coherentes, una página de créditos ordenada, los ISBN correctos y el depósito legal donde proceda. En algunos países existen programas de catalogación en publicación, que incluyen en el propio libro un registro resumido preparado por una biblioteca antes de imprimir; las condiciones varían y hay que consultarlas. No prometas a una autora que la biblioteca usará tu sinopsis o tu materia.
+El ciclo describe el trabajo como repetición, no como un examen único. La conclusión es que cada corrección termina en una nueva validación, porque un arreglo puede descubrir fallos que estaban ocultos o crear otros. Deja de valer si se entiende como que basta llegar a cero errores: después del cero quedan las pruebas en aparatos.
 
-### Límites de MARC
+### Errores frecuentes y su causa
 
-MARC se diseñó en una época de fichas y transmisión en cinta. Es expresivo pero complicado; muchos datos quedan en texto dentro de subcampos que son difíciles de enlazar. Por eso se trabaja en modelos de datos enlazados, como BIBFRAME, sin que MARC haya desaparecido. Muchas bibliotecas usan ambos mundos a la vez durante la transición.
+Algunas familias de mensajes aparecen una y otra vez. Conocer su origen acorta el diagnóstico.
 
-### Errores que no se ven en la pantalla pública
+**Identificadores duplicados.** Dos elementos del mismo documento con el mismo `id`. Suele venir de copiar y pegar un bloque, por ejemplo una nota o un encabezado.
 
-Un indicador equivocado no se ve. Tampoco que la materia se haya escrito en texto libre dentro de un campo de materia, que se ignore la forma preferida de un nombre o que falte el subcampo de fecha. El catálogo los revela en ordenación, facetas y agrupaciones. Conviene revisar de vez en cuando una muestra de registros mirando su vista MARC y no solo la pública.
+**Referencias a recursos inexistentes.** Un enlace o una imagen apunta a un archivo que no está, o la ruta difiere en mayúsculas. Ocurre tras renombrar o mover.
 
-### Cómo se lee un registro ajeno sin asustarse
+**Archivo presente y no declarado, o declarado y ausente.** El manifiesto y la carpeta no coinciden. Sobran restos o faltan líneas.
 
-Cuando abras la vista MARC en un catálogo, no intentes comprender cada línea. Sigue un orden fijo: busca el 100 para saber quién, el 245 para saber qué, el 264 para saber dónde y cuándo se publicó, el 300 para la forma física y el 020 para el número. Si esos cinco coinciden con el libro que tienes en la mano, ya sabes que el registro habla de tu ejemplar o de uno equivalente. Después lee las materias y las notas, que dicen lo que el catalogador consideró relevante.
+**XML mal formado.** Etiquetas sin cerrar, atributos sin comillas, un signo «&» sin codificar, o entidades propias de HTML que en XML no existen, como `&nbsp;`. Para un espacio de no separación se usa su referencia numérica.
 
-Cuando una línea te desconcierte, anota su etiqueta, sus indicadores y sus subcampos, y consulta la documentación. La tentación de interpretar por parecido es la fuente de muchos malentendidos; las etiquetas tienen definiciones precisas y el número 245 no significa nada parecido en otros formatos.
+**Metadatos ausentes o mal escritos.** Falta el idioma, la fecha de modificación o el identificador, o el formato de la fecha no es el pedido.
 
-### Qué decidir cuando los datos faltan
+**Problemas de paquete ZIP.** El archivo `mimetype` no va primero, está comprimido o tiene contenido distinto.
 
-No toda la información está disponible. Un libro puede no indicar fecha; una autora puede usar seudónimo sin más datos; las páginas pueden no estar numeradas. Las normas de contenido tienen formas establecidas de registrar incertidumbres, como fechas aproximadas entre corchetes o datos tomados de fuera del recurso, que indican que no se transcriben del objeto. La regla de honestidad es la de siempre: distingue lo que leíste en el libro de lo que dedujiste, y deja constancia.
+**Navegación inválida.** Falta la tabla de contenido, o la lista no respeta la forma esperada.
 
-### Los campos de control: el 001 y el 008
+**Contenido obsoleto o no permitido.** Etiquetas o atributos de versiones antiguas de HTML que la especificación no admite.
 
-Además de los campos de datos, un registro tiene campos de control que casi nunca se leen en la vista pública, pero que organizan el trabajo. El **001** guarda el número de control que el sistema asigna al registro; no es el ISBN y no sirve fuera de ese catálogo, aunque ayuda a referirse a él en un mensaje: «el registro con número de control tal». El **008** es una cadena de longitud fija con datos codificados: en los registros de libros incluye, por ejemplo, el tipo de fecha, la o las fechas, el país de publicación y la lengua. Cada posición significa algo, y por eso un error de un carácter cambia la interpretación.
+Ante un mensaje que no entiendes, haz tres cosas en orden: localiza la línea, busca el código en la documentación del proyecto y, si todavía no está claro, reduce el problema: copia el libro, borra la mitad de los capítulos y vuelve a validar. Si el error desaparece, está en la mitad eliminada. Es el método más simple y eficaz.
 
-No necesitas leer el 008 de memoria. Las herramientas de catalogación suelen ofrecer una pantalla que lo descompone en casillas con nombres. Lo que conviene saber es que de ahí salen muchas de las facetas que ves en un catálogo, como el filtro por lengua o por año. Si un libro no aparece al filtrar por su año, revisa si la fecha del 008 coincide con la del 264. Una discrepancia entre ambos es un error frecuente tras copiar un registro y modificar solo la parte visible.
+### Cuatro errores de sintaxis, de cerca
 
-### Traductores, ilustradores y obras con varias personas
+Como los documentos de contenido son XML, la sintaxis estricta es la primera fuente de fatales. Verla con ejemplos evita muchos sustos.
 
-Cuando una obra tiene una autora principal y otras personas colaboran, la primera ocupa el 100 y las demás van en campos 700, con su función en `$e` cuando la norma lo pide. En las obras con responsabilidad compartida o en las que no hay una principal clara, las normas de contenido dicen cómo proceder, y a veces la entrada principal es el título. No decidas por el orden de la cubierta: comprueba la regla.
+El primero es el **elemento sin cerrar**. En HTML de la web, un navegador perdona un párrafo sin cierre; en XHTML no:
 
-La mención de responsabilidad del `$c` del 245 transcribe lo que el libro dice, con su orden y sus palabras; las entradas en 100 y 700 usan las formas autorizadas. Por eso puedes ver en el 245 «texto de M. Vilar» y en el 100 «Vilar Soler, Marta». No es una contradicción, sino dos funciones distintas: transcribir y controlar.
+```xml
+<p>Aquí empieza la cita
+<blockquote><p>texto citado</p></blockquote>
+```
 
-### Series, notas y enlaces
+El primer párrafo nunca se cierra y la estructura queda torcida. El mensaje suele apuntar más abajo, cuando aparece un cierre que no corresponde.
 
-Si el libro pertenece a una serie, el 490 transcribe la mención tal como aparece, con su número. Si la biblioteca controla el título de la serie, añade una entrada en los campos 8XX que permite reunir todos los volúmenes. Cuando la serie tiene ISSN, se puede registrar junto a ella, lo que conecta esta clase con lo que viste sobre identificadores.
+El segundo es el **anidamiento cruzado**, como `<em><strong>texto</em></strong>`. Cada elemento debe cerrarse en orden inverso al que se abrió.
 
-Las notas 5XX dicen cosas que no caben en otra parte: que el libro incluye índice o bibliografía, que es traducción de una obra, que tiene una particularidad del ejemplar (esto último en datos de fondos, no en el registro compartido). Escribe notas útiles y sin juicios: «Incluye glosario de términos marineros» ayuda; «excelente obra» no.
+El tercero es el **atributo sin comillas**, como `class=nota`, que en XML no vale.
 
-El campo 856 registra una dirección electrónica relacionada, por ejemplo la del recurso en línea. Como toda dirección, caduca si nadie la mantiene.
+El cuarto es la **entidad desconocida**. XML solo trae de fábrica unas pocas, para el signo «&», los signos de menor y mayor y las comillas. Las entidades con nombre que se usan en la web, como la del espacio de no separación, fallan si no se declaran. Usa el carácter directamente en un archivo UTF-8 o su referencia numérica, `&#160;`.
 
-### Registros de ediciones distintas
+Estos fallos suelen venir de pegar texto desde un procesador o desde una página web. El remedio de fondo es que la herramienta de origen produzca XHTML correcto y que las retoques a mano se hagan en un editor que avise de la mala formación mientras escribes.
 
-Una regla práctica de las bibliotecas es describir cada manifestación: la primera edición en rústica, la segunda, el EPUB. Los registros se relacionan, pero no se funden. Esto explica que un catálogo muestre tres entradas para «el mismo libro». Algunos sistemas las agrupan en la interfaz como si fueran una; los registros de fondo siguen separados. Al pedir una corrección, identifica exactamente cuál: número de control, ISBN y año.
+### Errores de estilo y de recursos
 
-Un caso delicado es el formato digital. El registro del libro impreso no describe el EPUB: cambian el soporte, el tipo de medio y a veces la extensión. Copiar el registro impreso y cambiar solo el ISBN deja campos como el 300 y 338 describiendo un volumen que no existe en la versión digital.
+La herramienta también revisa hojas de estilo y recursos. Un archivo CSS con una llave sin cerrar puede provocar un mensaje, y una imagen declarada con un tipo de medio que no coincide con su contenido también. Las fuentes mal declaradas o los recursos remotos sin marcar aparecen aquí.
 
-### Buscar y reutilizar registros con prudencia
+Cuando una propiedad de estilo no está permitida o genera un aviso, pregúntate antes si la necesitas. Muchas veces la solución más limpia es quitarla, porque no se aplicaba de todos modos.
 
-Un catálogo colectivo ofrece muchos registros para el mismo ISBN. Elegir bien el que se copia ahorra trabajo. Mira quién lo creó, si tiene materias y autoridades, si está completo y si coincide con tu ejemplar. Un registro breve de adquisición, creado para pedir el libro antes de recibirlo, puede estar incompleto a propósito y no debe tratarse como descripción final.
+Los mensajes sobre enlaces rotos son especialmente útiles porque se corresponden con algo que la persona habría notado. Revisa cada uno con el destino a la vista: a veces el archivo existe, pero el identificador al final de la dirección cambió.
 
-Si detectas un fallo, avisa a la red según sus normas. Corregir solo tu copia deja el error donde otros lo seguirán copiando.
+### Cuando hay cientos de mensajes
 
-### Qué espera un usuario del catálogo
+Un informe largo asusta y con razón. Pero a menudo diez causas explican quinientas líneas. Una plantilla con un identificador repetido genera un mensaje en cada capítulo. Una hoja de estilo con una propiedad no admitida aparece una vez por cada documento que la usa.
 
-Detrás de cada campo hay una pregunta que una persona hace: ¿tienen obras de esta autora?, ¿qué hay sobre este tema?, ¿esta es la edición que me piden en clase?, ¿puedo leerlo en pantalla? Un registro se evalúa bien cuando responde esas preguntas sin ambigüedad. Antes de dar por terminado uno, prueba las búsquedas que una persona haría y mira qué aparece. Si el libro sale bajo la forma de nombre correcta, se ordena por «sal», tiene materia de tema y lugar y distingue la edición, has catalogado para alguien.
+![Secuencia de cuatro pasos para ordenar muchos mensajes: fatales primero, luego causas repetidas, después errores aislados y al final avisos](../../../assets/diagramas/clases/27-07-3.svg)
 
-### Lo que se pierde y lo que se gana al normalizar
+El flujo da un orden para no perderse. La conclusión es que se empieza por lo que oculta lo demás y por lo que se repite, no por la primera línea. Deja de valer cuando hay pocos mensajes, donde se corrigen todos sin más.
 
-Normalizar tiene un precio. Una biblioteca puede sustituir el nombre artístico por una forma establecida, o usar un término de materia más antiguo o más amplio que el que tú elegirías. A cambio, el libro queda reunido con sus parientes: todas las obras de la autora, todos los libros sobre el mismo asunto. Cuando una forma te parezca incorrecta, argumenta con fuentes: una declaración de la autora sobre cómo firma, un uso establecido en sus obras, un término que la comunidad descrita prefiere. Las bibliotecas tienen procedimientos para revisar formas y vocabularios, lentos pero reales.
+Ordena el informe por código y cuenta. Corrige la causa en el origen: en la plantilla, en el conversor, en el documento de trabajo. Si la corriges a mano en cada capítulo del EPUB, volverá con la próxima exportación.
 
-También conviene saber qué no está controlado. Las notas y los resúmenes son texto libre; se pueden buscar, pero no agrupan de forma fiable. Si quieres que algo sea recuperable como tema, debe entrar en un campo de materia con un término del vocabulario, no en una frase de resumen.
+El origen es la palabra clave. La cadena de producción tiene un principio, el documento, y un final, el EPUB. Arreglar en el final es parchear; arreglar en el principio es curar. A veces no se puede, porque la herramienta que exporta tiene un defecto. En ese caso se documenta el parche y se repite de forma controlada, idealmente con un guion que lo aplique igual cada vez.
 
-### Un ejemplo de lectura de líneas sueltas
+### El método de dividir para encontrar
 
-Supón que ves estas líneas, inventadas, sin más contexto: `020 ## $a 9788400990022 $q (EPUB)`, `250 ## $a Primera edición digital` y `856 40 $u dirección del recurso`. De la primera sabes que se trata del EPUB; de la segunda, que la mención de edición transcribe la que el recurso declara; de la tercera, que hay un acceso en línea. No sabes todavía quién la escribió ni cuándo: para eso debes mirar el 100, el 245 y el 264. El hábito de decir en voz alta qué sabes y qué falta es el mismo que has usado al leer un texto: distinguir lo dicho de lo inferido.
+Cuando un fallo no se deja ver, el método de dividir es infalible en la práctica para muchos casos. Parte de una copia que falla. Retira la mitad de los capítulos, incluidos sus elementos del manifiesto, del spine y del índice, y valida. Si el error persiste, está en la mitad que quedó; si desaparece, en la que retiraste. Vuelve a partir la mitad sospechosa. En pocas vueltas habrás pasado de treinta documentos a uno, y de ahí a un párrafo.
 
-### MARC y las bibliotecas pequeñas
+Dos precauciones. Primera: al quitar capítulos aparecerán errores nuevos, porque habrá enlaces que apuntan a lo que quitaste. Ignóralos mientras buscas el que te interesa. Segunda: trabaja sobre copia y no olvides que estás en una sala de pruebas; la corrección se hace después en la fuente.
 
-No todas las bibliotecas crean sus registros. Muchas los toman de un catálogo colectivo, de la biblioteca nacional o de un proveedor, y solo añaden sus datos de ejemplar, como la signatura y la ubicación. Eso ahorra trabajo y explica que un error se repita en muchos sitios. Para una editorial pequeña, la consecuencia práctica es que conviene que su primer registro público sea bueno: es probable que otros lo hereden. Si tu país tiene un programa de catalogación previa a la publicación o un depósito legal que genera registros, averigua cómo se alimentan y qué datos aportas tú.
+El mismo método sirve con el estilo: comenta la mitad de las reglas y observa. Es lento comparado con entender la causa, y muy rápido comparado con leer el archivo entero sin saber qué buscas.
 
-Una biblioteca pequeña puede además usar un programa que oculta MARC bajo un formulario sencillo. El formato sigue ahí, guardado en el fondo, y saber qué campo corresponde a cada casilla ayuda a entender por qué un dato no aparece donde esperabas.
+### Un registro que sirva a otra persona
 
-### Cómo preguntar a quien cataloga
+El informe de la herramienta no es todavía un registro. Para que lo sea, añade tu trabajo. Una tabla con estas columnas suele bastar: número, código, gravedad, archivo y línea, causa, corrección, dónde se aplicó y resultado de la segunda validación.
 
-Cuando no entiendas una decisión de catalogación, pregunta con datos concretos y sin reproche: número de control, ISBN, el campo y lo que esperabas. Pregunta qué norma o política explica la elección. Muchas veces la respuesta es razonable y aprenderás algo sobre cómo busca el público de esa biblioteca. Si es un error, habrás ahorrado tiempo a la persona que lo corrige. En los dos casos conviene dejar por escrito la consulta y la respuesta junto a la ficha del título, con la fecha, para que quien venga después no tenga que repetir la misma conversación desde cero ni adivinar por qué el catálogo muestra una forma distinta de la tuya. Ese registro de decisiones es, en sí mismo, un metadato útil sobre cómo se cuida tu catálogo y sobre quién tomó cada criterio y en qué momento exacto lo hizo.
+La columna «dónde se aplicó» es la más útil a largo plazo. Si dice «plantilla de notas», la próxima edición no repetirá el problema. Si dice «a mano en el EPUB», alguien sabrá que hay que repetirlo y que existe una deuda.
+
+Anota también lo que decidiste no corregir y por qué. Un aviso que aceptas hoy con una razón escrita es una decisión; uno que ignoras es un olvido, y ambos se ven igual un año después.
+
+### Qué no detecta
+
+Vale la pena enumerar lo que queda fuera, para planear las otras pruebas.
+
+No detecta que un capítulo esté en el orden equivocado. No detecta texto alternativo inútil, del tipo «imagen». No detecta una tabla sin cabeceras con significado, ni un título hecho con negrita, ni el contraste insuficiente. No sabe si el libro cumple las pautas de accesibilidad: para eso existen herramientas específicas, como Ace de DAISY, y la revisión humana. Tampoco sabe si el estilo se ve bien ni si una tienda aplicará condiciones propias.
+
+![Cuatro cuadrantes que cruzan la comprobación automática o humana con las reglas del formato o la experiencia de lectura](../../../assets/diagramas/clases/27-07-2.svg)
+
+La matriz sitúa la validación en una esquina de un conjunto de comprobaciones. La conclusión es que ningún control aislado basta. Deja de valer si se interpreta como que los cuadrantes humanos son opcionales cuando no hay errores automáticos: son precisamente lo que el automático no puede cubrir.
+
+### Versiones de la especificación y del validador
+
+EPUBCheck se actualiza junto con la especificación. La versión 5.4.0 declara que comprueba las publicaciones EPUB 3 contra EPUB 3.4, que a la fecha de esta clase es un borrador de Recomendación Candidata, y valida también EPUB 2. La Recomendación vigente sigue siendo EPUB 3.3. Si tu contrato o tu distribuidor exige una versión concreta, anótalo y usa la herramienta adecuada. Las herramientas antiguas pueden aceptar cosas que las nuevas rechazan, y al revés.
+
+No actualices la herramienta a mitad de una entrega sin avisar. Congela la versión para el libro en curso, y actualiza entre proyectos, revalidando el catálogo si tu política lo exige.
+
+### Comprobar el paquete a mano
+
+Hay un fallo que conviene entender porque lo causan las propias correcciones. Cuando editas los archivos descomprimidos y vuelves a comprimirlos con el menú del sistema, el archivo `mimetype` puede quedar en mitad del paquete o comprimido. La herramienta lo señala como un problema de empaquetado. El remedio es reconstruir el ZIP en dos pasos, como viste en EPUB: estructura y paquete, o usar un editor que lo haga solo.
+
+Fíjate en que este error no tiene que ver con el texto ni con el estilo, y por eso despista. Si lo primero que aparece tras una edición manual es un mensaje sobre el contenedor, mira cómo empaquetaste antes de buscar en los capítulos.
+
+Otra comprobación manual barata es mirar el listado del comprimido. Si ves archivos como copias de seguridad, carpetas ocultas del sistema o borradores, se colaron al comprimir. Pueden no causar error y no deberían viajar. Límpialos.
+
+### Qué exigen los canales además
+
+La validación del formato es solo una puerta. Una tienda puede exigir medidas de portada, un peso máximo, metadatos propios o la ausencia de ciertos enlaces. Una biblioteca puede pedir declaraciones de accesibilidad. Un distribuidor puede tener su propio comprobador que rechaza por motivos distintos.
+
+Antes de dar por terminado un libro, apunta qué exige cada destino y cuándo lo consultaste. No asumas que un requisito recordado de un proyecto anterior sigue igual. Y si un canal rechaza un archivo que EPUBCheck aprueba, pide el mensaje exacto. Sin él solo puedes adivinar.
+
+### Automatizar sin perder el juicio
+
+Cuando un equipo publica con regularidad, conviene que la validación ocurra sola: al exportar o al guardar la versión final, se ejecuta la herramienta y el informe queda junto al archivo. La opción que hace que los avisos cuenten como fallo puede servir como umbral estricto para libros nuevos, siempre que antes se hayan resuelto los avisos previstos.
+
+La automatización tiene un riesgo: que la gente deje de mirar. Un tablero en verde da una confianza que puede no merecer. Por eso el guion comprueba lo mecánico y la revisión humana conserva un lugar en la lista de entrega, con nombre de quien la hace.
+
+Empieza pequeño. Un guion que valide todos los EPUB de una carpeta y produzca un resumen con errores por archivo ya ahorra horas. No necesitas una infraestructura para eso.
+
+### Errores que no son tuyos
+
+A veces la herramienta que exporta produce código que no pasa. Si no puedes cambiarlo en el origen, documenta el defecto, la versión de la herramienta y el parche aplicado. Comunícalo a quien mantiene la herramienta, si es posible, con un ejemplo pequeño que lo reproduzca: un archivo de pocas líneas es mucho más útil que un libro entero. Revisa en cada actualización si ya se corrigió, para retirar el parche cuando sobre.
+
+### Validar no es abrir
+
+Después de la validación, abre el archivo en al menos dos programas. Comprueba que la portada aparece, que el índice lleva a su sitio, que los capítulos están en orden, que las imágenes se ven y que la letra grande no rompe nada. Activa la voz un momento en un capítulo. Este paso tarda poco comparado con el coste de publicar un libro que valida y no se puede leer.
+
+Un buen ejemplo de esta diferencia es un capítulo vacío. Si un documento de contenido tiene la estructura correcta pero el texto se perdió en una exportación, la validación puede no decir nada. Solo lo ve quien abre el libro.
+
+### La validación en la cadena de producción
+
+El mejor momento para validar es antes de que importe. Si validas al terminar cada capítulo o tras cada exportación, los errores aparecen de uno en uno, cuando aún sabes qué cambiaste. Si validas el último día, llegan todos juntos.
+
+En un equipo conviene acordar tres cosas: quién valida, cuándo y qué se hace con los avisos. Un archivo no se entrega sin informe, y el informe viaja con el archivo. Quien recibe puede repetir la validación y obtener lo mismo. Si no coincide, o las herramientas difieren o el archivo cambió, y las dos cosas merecen saberse.
+
+Un guion que valide toda una carpeta de libros y guarde los informes es una tarea pequeña y muy rentable para quien tiene catálogo. Automatizar no quita la obligación de leer los resultados.
+
+### Cómo decidir sobre un aviso
+
+Ante un aviso, hazte cuatro preguntas en orden. ¿Qué dice exactamente y qué parte del libro toca? ¿Puede romper algo en algún aparato o dejar fuera a alguien? ¿Cuánto cuesta corregirlo y qué riesgo tiene la corrección? ¿Lo exige algún canal de destino? Si la respuesta a la segunda es sí, o la cuarta es sí, se corrige. Si el coste es mínimo, también, porque un informe limpio facilita detectar lo nuevo la próxima vez. Si decides dejarlo, escribe la razón con nombre y fecha.
+
+El peligro de los informes con muchos avisos tolerados es que el aviso importante se pierde entre ellos. Cuanto más silencioso es el informe habitual, más destaca lo que cambia. Por eso muchos equipos aspiran a cero avisos aunque la norma no lo obligue: no por purismo, sino porque simplifica la revisión.
+
+Revisa esas decisiones cuando cambies de versión de la herramienta o añadas un destino nuevo. Una razón que era buena el año pasado puede haber dejado de serlo, y un aviso aceptado entonces puede haberse convertido en error.
+
+### Hablar de errores con quien produce
+
+Cuando el fallo está en el trabajo de otra persona, el informe ayuda a la conversación. Manda el mensaje exacto, el archivo, la línea, la versión de la herramienta y lo que esperas. Evita «está mal hecho». Distingue lo obligatorio de lo deseable. Pide que corrijan el origen para que la próxima entrega no repita el problema, y fija cómo se comprobará.
 
 ## Ejemplo guiado
 
-### Caso 1: Emilia copia y ajusta
+Lucía diagnostica *La memoria del barrio*. Todo el informe es ficticio.
 
-El caso es inventado.
+**Paso 1: reproducir.** Copia el archivo, ejecuta EPUBCheck y guarda `informe-1.json`. Obtiene, resumido:
 
-**Paso 1: buscar.** Emilia busca el ISBN en el catálogo colectivo y encuentra un registro.
+```text
+FATAL(RSC-016): cap03.xhtml(88,5): Fatal Error while parsing file
+ERROR(RSC-005): cap01.xhtml(20,31): Duplicate ID "nota1"
+ERROR(RSC-005): cap02.xhtml(17,28): Duplicate ID "nota1"
+ERROR(RSC-007): cap04.xhtml(9,40): Referenced resource not found
+WARNING(OPF-014): content.opf(12,3): Property should be declared
+```
 
-**Paso 2: comparar.** El libro tiene 224 páginas; el registro dice 208. La fecha en el libro es 2026; el registro dice 2025.
+Los códigos y textos son ilustrativos: el informe real dirá lo suyo.
 
-**Paso 3: investigar.** Mira la página de créditos: es una segunda impresión revisada. La biblioteca que creó el registro tenía la primera.
+**Paso 2: empezar por lo fatal.** Abre el capítulo tres, línea ochenta y ocho, y no ve nada. Sube: en la línea sesenta hay un párrafo que se abrió con `p` y nunca se cerró, tras pegar una cita. Cierra el párrafo.
 
-**Paso 4: decidir.** Si hay cambios que la norma trata como una edición distinta, crea un registro nuevo y lo relaciona; si es una reimpresión con correcciones menores, usa el existente y añade una nota de fondo en su ejemplar. Consulta la política de la red y la página de créditos: menciona texto revisado y páginas añadidas, así que crea un registro nuevo.
+**Paso 3: revalidar.** El fatal desaparece y aparecen dos errores nuevos en el capítulo tres, que antes estaban ocultos. Esto es normal y no significa que la corrección haya fallado.
 
-**Antes y después.**
+**Paso 4: causas repetidas.** Los identificadores duplicados salen de una plantilla de notas. Javier las numeraba desde uno en cada capítulo, pero el exportador las juntaba en un mismo documento de notas. Lucía pide corregir la plantilla para que los identificadores lleven el número de capítulo, por ejemplo `c01-n1`.
 
-> Antes: copia sin revisar con 208 páginas y 2025.
->
-> Después: registro con `300 ## $a 224 páginas ; $c 21 cm`, fecha 2026, nota `500 ## $a Segunda edición revisada` (si la publicación la declara así) y enlace a la anterior.
+**Paso 5: recurso ausente.** La imagen se llama `Plaza.jpg` en la carpeta y `plaza.jpg` en el enlace. Unifican en minúsculas.
 
-**Paso 5: avisar.** Envía una nota a la biblioteca que creó el registro por si el dato de páginas está mal también allí.
+**Paso 6: el aviso.** Lee la documentación del código, entiende que se refiere a una propiedad del manifiesto y la declara. Si hubiera sido tolerable, habría escrito por qué lo dejaba.
 
-### Caso 2: el artículo del título
+**Paso 7: segunda validación y lectura.** Sin errores ni avisos, abre el libro en dos lectores. Descubre que la nota tres salta a un lugar equivocado: el arreglo de identificadores no actualizó esa llamada. La validación no lo vio porque el destino existe. Lo corrige y repite.
 
-Un registro muestra «La sal de los tejados» ordenado junto a otros títulos que empiezan por «La». El 245 tiene indicadores `10`. Emilia corrige a `13` y la ordenación usa «sal». El título visible no cambia: cambia cómo lo trata el sistema. Sin revisar la vista MARC, este error habría seguido invisible.
+**Registro antes y después.** Antes: cinco mensajes iniciales, con un fatal que ocultaba más. Después: cero errores y cero avisos en la versión 5.4.0, y prueba de lectura satisfactoria en los lectores anotados.
 
-### Caso 3: el registro del EPUB
+### Segundo caso: la entrega que pasa y aun así falla
 
-Ficticio. Emilia recibe el enlace a la versión digital y quiere ofrecerla en el catálogo. Parte del registro impreso y revisa campo por campo.
+Un mes después, Javier entrega otro libro con informe limpio. La tienda lo acepta, pero una lectora escribe: el capítulo seis aparece en blanco. Lucía valida de nuevo y no hay errores. Abre el archivo y ve que el documento del capítulo seis contiene la estructura completa, con su encabezado, y ningún párrafo. La exportación había perdido el texto.
 
-**Qué se mantiene:** 100, 245, 520, materias y las menciones de autoría, porque el contenido es el mismo.
+La validación no miente: un documento con encabezado y sin párrafos puede ser válido. El fallo es de contenido. Antes: la única comprobación era la herramienta. Después: el equipo añade dos controles rápidos a la entrega, comparar el número de palabras de cada capítulo del EPUB con el del manuscrito aprobado y hojear cada capítulo en un lector. El primero detecta pérdidas enteras; el segundo, lo que un recuento no ve.
 
-**Qué cambia:** el 020 lleva el ISBN del EPUB con su calificador; el 300 ya no dice páginas y centímetros sino un recurso en línea con su extensión según la norma; los campos 336 a 338 cambian el tipo de medio y soporte; se añade un 856 con la dirección de acceso y una nota si hay restricciones.
-
-**Antes y después.** La copia inicial decía «volumen» en 338 para un archivo, lo que habría mostrado el EPUB como un libro en la estantería. Tras la revisión, el catálogo lo presenta como recurso electrónico y ofrece el enlace.
-
-**Lección.** Copiar un registro es empezar, no terminar. La forma del recurso se describe aparte del contenido.
-
-### Qué comprobar antes de dar por bueno un registro
-
-Antes de cerrar, recorre una lista corta. ¿El número del 020 es el de tu formato y su dígito de control cuadra? ¿El título del 245 coincide con la portada interior, no solo con la cubierta? ¿El segundo indicador salta exactamente los caracteres del artículo? ¿La fecha del 264 coincide con la codificada? ¿El nombre del 100 usa la forma autorizada o, si no existe, una forma consistente con las obras de la misma persona? ¿Las materias salen de un vocabulario declarado? Si una respuesta es «no lo sé», anota la duda en lugar de rellenar con una suposición. Un registro con una duda señalada es más útil que uno seguro y equivocado.
+El caso muestra una regla general de control de calidad: cada herramienta cubre un tipo de fallo, y la lista de comprobaciones se diseña a partir de los fallos que importan, no de las herramientas que ya tienes.
 
 ## Práctica
 
-### Taller: un registro mínimo
+**Materiales.** Un EPUB de trabajo propio, EPUBCheck instalado con Java, un editor de código, dos lectores. Tiempo estimado: dos horas y media.
 
-**Materiales.** Un libro real, acceso a un catálogo que permita ver la vista MARC (por ejemplo el de una biblioteca nacional o universitaria), la documentación de MARC 21 y un editor de texto.
+1. (15 minutos) Instala la herramienta desde su sitio oficial y ejecuta `--version`; anota el resultado.
+2. (15 minutos) Valida el libro sin cambios y guarda `informe-original.json`.
+3. (30 minutos) Introduce a propósito cuatro fallos: un identificador duplicado, una etiqueta sin cerrar, un archivo renombrado y el idioma ausente. Valida tras cada uno.
+4. (30 minutos) Para cada mensaje escribe causa, ubicación y corrección.
+5. (20 minutos) Corrige y obtén `informe-final.json`.
+6. (20 minutos) Abre el libro en dos lectores y busca un fallo que la validación no haya señalado.
+7. (10 minutos) Redacta el resumen para otra persona.
 
-**Tiempo.** Unos 90 minutos.
-
-1. **Observar (15 min).** Busca tu libro y copia su vista MARC. Anota fecha de consulta.
-2. **Redactar (30 min).** Escribe tu registro con 020, 041, 100, 245, 264, 300, 520 y al menos un 650.
-3. **Explicar (20 min).** Junto a cada campo, di qué significa la etiqueta, los indicadores y cada subcampo.
-4. **Comparar (15 min).** Diferencias con el registro consultado y por qué.
-5. **Revisar (10 min).** Comprueba indicadores y el título para ordenar.
-
-**Entregables.** `registro-marc.txt` y `explicacion.md`.
+**Entregables.** `informe-epubcheck.md` con la tabla de errores clasificados, `informe-original.json` e `informe-final.json`. Anota versión de la herramienta, de Java y fecha.
 
 ## Ejercicios
 
-### 1. Etiqueta
+**1. Desmontar un mensaje.** Con `ERROR(RSC-005): libro.epub/OEBPS/nav.xhtml(5,12)` identifica gravedad, código, archivo y ubicación. *Criterio de aceptación:* las cuatro partes correctas. *Pista:* la ubicación son dos números.
 
-Di en qué etiqueta va: la persona traductora, el ISBN, las páginas, el resumen, una serie.
+**2. Priorizar.** Tienes un fatal, cuarenta errores iguales y tres avisos distintos. Di el orden. *Criterio de aceptación:* explicas por qué. *Solución comentada:* primero el fatal, luego la causa de los cuarenta, después los avisos uno a uno.
 
-**Criterio de aceptación:** cinco respuestas correctas. **Solución comentada:** traductora en 700 con su función; ISBN en 020; páginas en 300; resumen en 520; serie en 490 (y su entrada de serie en campos 8XX si la biblioteca la controla).
+**3. Causa aguas arriba.** Un mensaje indica la línea 200 y allí todo parece bien. Propón un método. *Criterio de aceptación:* incluyes revisar hacia atrás o dividir el problema. *Pista:* un elemento sin cerrar se nota tarde.
 
-### 2. Indicador de no alfabetización
+**4. Qué no verá.** Lista cinco fallos que la validación no detecta y cómo los comprobarías. *Criterio de aceptación:* cada uno tiene una prueba concreta. *Solución comentada:* orden de capítulos por lectura, texto alternativo con revisión humana, contraste con medición, navegación con recorrido, estilo en lectores.
 
-Calcula el segundo indicador del 245 para «El faro», «Los días», «Un año en el puerto» y «Cartas».
-
-**Criterio:** cuenta artículo y espacio. **Solución:** 3, 4, 3 y 0. **Pista:** la política puede tratar el artículo indeterminado de forma específica; consúltala.
-
-### 3. Comparar
-
-Toma el ONIX de la clase anterior y señala tres datos que no tienen equivalente directo en MARC bibliográfico.
-
-**Criterio:** explica dónde iría cada uno o por qué no va. **Pista:** precio, disponibilidad y textos comerciales.
-
-### 4. Encuentra el error
-
-Un registro pone dos autoras en un único 100. Corrígelo.
-
-**Criterio:** 100 para la principal y 700 para la otra. **Pista:** la entrada principal es una sola.
-
-### 5. Materias
-
-Propón dos materias para un ensayo sobre puertos y contrabando, indicando de qué vocabulario serían.
-
-**Criterio:** término, subdivisión y fuente. **Pista:** no uses palabras libres sin declarar el vocabulario.
-
-### 6. Autoridad
-
-Diseña un mini registro de autoridad para una autora que firma de dos formas.
-
-**Criterio:** forma preferida, variante y fuente. **Pista:** cita el libro del que tomas cada forma.
-
-### 7. EPUB desde impreso
-
-Di qué cambiarías en un registro impreso para describir su EPUB.
-
-**Criterio de aceptación:** menciona 020, 300, 336 a 338 y 856, con razón. **Pista:** separa lo que describe la obra de lo que describe el soporte.
-
-### 8. Fechas incoherentes
-
-El catálogo no muestra tu libro al filtrar por 2026, pero el 264 dice 2026. ¿Qué revisas?
-
-**Criterio:** revisa las fechas codificadas del 008 y la indexación. **Pista:** los filtros suelen alimentarse del campo codificado.
+**5. Informe para un proveedor.** Redacta un mensaje que pida una corrección. *Criterio de aceptación:* contiene versión, mensaje, ubicación, expectativa y cómo se comprobará. *Pista:* evita juicios sobre la persona.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El libro se ordena por el artículo | Segundo indicador del 245 en cero | Contar artículo y espacio |
-| La autora aparece dividida | Formas distintas sin control | Usar la forma autorizada y remisiones |
-| Dos ISBN en un solo subcampo | Se abrevia | Un campo 020 por número |
-| Materia en texto libre | No se usa un vocabulario | Elegir término controlado y declarar fuente |
-| Registro copiado de otra edición | No se compara con el objeto | Verificar páginas, fecha y edición |
-| Indicadores copiados sin entender | Se trabaja por imitación | Consultar la definición del campo |
+| Se corrige y aparecen nuevos errores | Un fatal los ocultaba | Seguir validando hasta estabilizar |
+| El error vuelve en la siguiente exportación | Se parcheó el EPUB y no la fuente | Corregir plantilla o documento de origen |
+| «Valida» pero la tienda rechaza | Condiciones propias de la tienda o versión distinta | Consultar sus requisitos vigentes y su informe |
+| Libro sin errores pero ilegible | La validación no mira la experiencia | Probar en lectores y con voz |
+| No se sabe qué versión se usó | Informe sin registro | Anotar versión, orden y fecha |
+| Avisos ignorados | Se asume que no importan | Leer cada uno y justificar la decisión |
 
-El error más frecuente es copiar sin comparar. El más difícil de detectar es el indicador equivocado, porque la presentación pública parece perfecta.
+El más caro es el parche en el EPUB, porque obliga a repetirlo para siempre. El más engañoso es confundir ausencia de errores con calidad.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia hay entre una etiqueta y un subcampo?**
+**1. ¿Qué afirma una validación sin errores?**
 
 <details><summary>Respuesta</summary>
 
-La etiqueta identifica el tipo de campo; el subcampo identifica una parte concreta del dato dentro de ese campo.
+Que la herramienta, en esa versión, no encontró incumplimientos de las reglas que comprueba. No afirma que el libro sea correcto, legible o accesible.
 
 </details>
 
-**2. ¿Para qué sirve el segundo indicador del 245?**
+**2. ¿Qué diferencia un fatal de un error?**
 
 <details><summary>Respuesta</summary>
 
-Para indicar cuántos caracteres iniciales ignorar al ordenar, como el artículo y el espacio.
+El fatal impide analizar parte o todo el archivo y puede ocultar otros problemas. El error incumple una regla pero permite seguir analizando.
 
 </details>
 
-**3. ¿MARC dice qué es el título?**
+**3. ¿Qué indican los números entre paréntesis?**
 
 <details><summary>Respuesta</summary>
 
-No. Lo codifica; las normas de contenido dicen cómo determinarlo y transcribirlo.
+La línea y la columna donde la herramienta detectó el problema, que no siempre es donde está la causa.
 
 </details>
 
-**4. ¿Por qué una biblioteca puede tener otras materias que la tienda?**
+**4. Un identificador duplicado aparece en veinte capítulos. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Porque usa sus vocabularios y políticas, con fines de recuperación y no de venta.
+Buscar la causa común, normalmente una plantilla o el conversor, y corregirla en el origen. Luego volver a generar y validar.
 
 </details>
 
-**5. ¿Cuándo crear un registro nuevo?**
+**5. ¿Se puede publicar con avisos?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el recurso es una edición o formato distinto según las normas aplicables; las correcciones menores no suelen justificarlo.
+Depende del aviso y de las exigencias del canal. Hay que leerlos, decidir uno por uno y dejar constancia de la razón.
 
 </details>
 
-**6. ¿Qué hace un registro de autoridad?**
+**6. ¿Por qué anotar la versión de la herramienta?**
 
 <details><summary>Respuesta</summary>
 
-Fija la forma preferida de un nombre o materia y enlaza variantes para reunir registros.
+Porque las comprobaciones cambian entre versiones y un resultado solo se puede reproducir sabiendo cuál se usó.
 
 </details>
 
-**7. ¿Qué campo llevaría una ilustradora?**
+**7. ¿Qué riesgo tiene un validador en línea?**
 
 <details><summary>Respuesta</summary>
 
-Una entrada adicional, 700, con su función en el subcampo correspondiente.
+Envías la obra completa a un servicio ajeno. Con libros inéditos conviene ejecutarlo en tu equipo o revisar las condiciones del servicio.
 
 </details>
 
-**8. ¿Por qué el precio no suele estar en el registro bibliográfico?**
+**8. ¿Qué pruebas añades tras validar?**
 
 <details><summary>Respuesta</summary>
 
-Porque pertenece a la adquisición y los fondos; cambia con el tiempo y no describe la obra.
+Abrir en al menos dos lectores, recorrer navegación y notas, probar letra grande y voz, y revisar descripciones e imágenes.
 
 </details>
 
-**9. ¿Por qué el 245 `$c` puede decir otra cosa que el 100?**
+**9. ¿Por qué un libro puede validar y mostrar un capítulo en blanco?**
 
 <details><summary>Respuesta</summary>
 
-Porque el primero transcribe lo que figura en el recurso y el segundo registra la forma autorizada del nombre. Cumplen funciones distintas.
+Porque el documento puede estar bien formado y contener solo el encabezado. La herramienta no compara el contenido con el manuscrito. Se detecta contando palabras y leyendo.
 
 </details>
 
-**10. ¿Qué hay que revisar al copiar un registro de una biblioteca?**
+**10. Editaste a mano y ahora la herramienta señala el contenedor. ¿Qué revisas?**
 
 <details><summary>Respuesta</summary>
 
-ISBN, edición, fecha, páginas, soporte, fechas codificadas y materias, comparando con el objeto en la mano y la calidad del registro de origen.
+La forma de empaquetar: que `mimetype` vaya primero y sin compresión, y que no se hayan colado archivos ajenos.
 
 </details>
 
@@ -444,74 +423,69 @@ ISBN, edición, fecha, páginas, soporte, fechas codificadas y materias, compara
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| MARC 21 | MARC 21 | Familia de formatos para registros bibliográficos y afines. |
-| Etiqueta | tag | Número de tres cifras que identifica un campo. |
-| Indicador | indicator | Posición que modifica la interpretación de un campo. |
-| Subcampo | subfield | Parte de un campo señalada con un código. |
-| Campo de control | control field | Campo 00X sin indicadores ni subcampos. |
-| Registro de autoridad | authority record | Registro que fija la forma preferida de un nombre o tema. |
-| Catalogación por copia | copy cataloging | Adaptar un registro creado por otra institución. |
-| RDA | Resource Description and Access | Norma de contenido para describir recursos. |
+| Validador | validator | Programa que comprueba un archivo contra un conjunto de reglas. |
+| Error fatal | fatal error | Problema que impide analizar correctamente el archivo. |
+| Aviso | warning | Indicación de un posible problema o práctica desaconsejada. |
+| Código de mensaje | message ID | Identificador del tipo de problema reportado. |
+| Archivo expandido | expanded EPUB | Carpeta con el contenido descomprimido de la publicación. |
+| Regresión | regression | Fallo que aparece o reaparece tras un cambio. |
+| Informe | report | Registro de resultados de una validación. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es un registro MARC básico con campos, indicadores y subcampos explicados.
+El artefacto es el informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación.
 
 Lista de verificación:
 
-- Al menos ocho campos, incluidos 020, 100, 245, 264, 300 y 650.
-- Cada indicador y subcampo explicado.
-- Comparación con un registro real y fecha de consulta.
-- Diferencias justificadas.
-- Los datos inventados están marcados.
+- Consta la versión de la herramienta y la fecha.
+- Hay informe original e informe final.
+- Cada mensaje tiene gravedad, ubicación, causa y corrección.
+- Los avisos pendientes tienen justificación.
+- Se registró una prueba de lectura posterior.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Codificación | Campos mezclados | Campos e indicadores correctos | Justifica decisiones dudosas |
-| Explicación | Solo copia | Explica cada parte | Relaciona con búsqueda y ordenación |
-| Comparación | Sin contraste | Diferencias listadas | Distingue política de error |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Captura de pantalla sin explicación ni segunda validación. |
+| Suficiente | Errores clasificados y corregidos, con informe final. |
+| Sólido | Además corrige en origen, reduce causas repetidas y detecta un fallo que la validación no ve. |
 
 ## Límites
 
-No es un curso de catalogación: las normas de contenido, la puntuación, los vocabularios y las políticas de cada biblioteca son extensos y varían. Los ejemplos están simplificados y no deben cargarse en un sistema real. Las condiciones de depósito legal y catalogación en publicación dependen de la ley y los programas de cada país; no es asesoría legal.
+La clase no recorre todos los códigos ni las opciones de la herramienta, que están en la documentación del proyecto. No cubre la conversión a otros formatos ni las comprobaciones de cada tienda. La validación no sustituye las pruebas de accesibilidad ni las de usuarios.
 
-Un asistente de IA puede producir registros que parecen correctos con etiquetas o indicadores equivocados; verifica cada campo en la documentación y declara el uso. No son fuente primaria. Los registros también pueden contener datos personales de autores; publica solo lo pertinente.
+Los nombres de las opciones y los mensajes pueden cambiar con las versiones; comprueba la ayuda de la que tengas instalada. No envíes obras inéditas a servicios en línea sin permiso. Sobre inteligencia artificial: un asistente puede explicar un mensaje, pero a veces inventa códigos o causas; contrasta con la documentación y con una nueva validación, y declara el uso. Sobre ética: no declares un libro validado si no lo está ni ocultes avisos a quien lo recibe.
 
-### ¿Necesito aprender MARC si publico libros?
+### ¿Puedo corregir solo lo que la tienda pide?
 
-No para catalogar, sí para entender qué datos necesita una biblioteca y leer lo que muestra.
+Puedes priorizarlo, pero un archivo con errores restantes puede fallar en otro canal o en un aparato. Anota lo pendiente y por qué.
 
-### ¿MARCXML es otro formato?
+### ¿Qué guardo de cada entrega?
 
-Es la misma estructura de MARC 21 expresada en XML; cambia la sintaxis, no los campos.
+El archivo entregado tal cual, el informe que lo acompañó, la versión de la herramienta y la lista de decisiones sobre avisos. Con eso puedes explicar meses después por qué se publicó así y comparar con la siguiente versión sin reconstruir nada de memoria.
 
-### ¿Qué hago si el catálogo muestra mi nombre de forma incorrecta?
+### ¿Sirve EPUBCheck para PDF?
 
-Reúne una prueba de cómo firmas: la portada, la página de créditos y, si lo tienes, tu identificador de autora. Escribe a la biblioteca con el número de control del registro y el ISBN, explica la forma que usas y pregunta cómo la registran según sus normas. Evita pedir que borren una forma establecida; pide que valoren la variante o la remisión. Guarda la respuesta. Si la biblioteca mantiene su criterio, tu ficha maestra puede recoger ambas formas para que tus búsquedas y tus comunicaciones las reconozcan.
-
-No publiques en el proceso datos personales que no hagan falta, como tu fecha de nacimiento o documentos, sin saber para qué se usarán y cómo se guardan.
+No. El PDF tiene sus propias reglas y herramientas, que verás en PDF accesible.
 
 ## Fuentes
 
-- Library of Congress, *MARC 21 Format for Bibliographic Data*. Qué respalda: campos, indicadores y subcampos (sugerida, no consultada en esta versión).
-- Library of Congress, *MARC 21 Format for Authority Data*. Qué respalda: registros de autoridad (sugerida, no consultada en esta versión).
-- RDA Steering Committee, *Resource Description and Access*. Qué respalda: norma de contenido (sugerida, no consultada en esta versión).
-- IFLA, *International Standard Bibliographic Description (ISBD)*. Qué respalda: puntuación y áreas de descripción (sugerida, no consultada en esta versión).
-- International Organization for Standardization, ISO 2709, formato de intercambio de información. Qué respalda: la estructura de intercambio (sugerida, no consultada en esta versión).
+- W3C, repositorio y documentación del proyecto EPUBCheck: notas de la versión 5.4.0 y uso desde la línea de órdenes. Qué respalda: órdenes básicas, modo expandido, salidas JSON y XML y niveles de gravedad (oficial, consultada el 2026-12-26).
+- W3C, EPUB 3.3, Recomendación. Qué respalda: las reglas sobre identificadores, manifiesto, navegación y contenedor que la herramienta comprueba (oficial, consultada el 2026-12-26).
+- W3C, EPUB 3.4, borrador de Recomendación Candidata. Qué respalda: la versión posterior contra la que declara comprobar la herramienta (oficial, consultada el 2026-12-26).
+- W3C, Extensible Markup Language (XML) 1.0. Qué respalda: la sintaxis que hace que un documento esté bien formado (sugerida, no consultada en esta versión).
+- DAISY Consortium, Ace by DAISY. Qué respalda: la existencia de herramientas de apoyo a la revisión de accesibilidad de EPUB (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se compara con ONIX para libros y se prepara con Metadatos para bibliotecas. Registros MARC en la práctica, en el bloque de biblioteconomía, desarrolla la catalogación a fondo, y Datos de autoridad y control de nombres se apoya en lo visto aquí.
-
-El siguiente paso es BIBFRAME y datos enlazados. Verás cómo se intenta pasar de fichas aisladas a descripciones que se conectan entre sí.
+La validación continúa la estructura de EPUB: estructura y paquete y la mentalidad de control de QA digital. Los dos proyectos del bloque, empezando por Proyecto: EPUB3 accesible validado, exigirán el informe que hoy aprendiste a producir. En la siguiente clase, Ebooks en Kindle y conversión, verás cómo un archivo que valida pasa por una plataforma que lo transforma.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.06](../../27/06/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.08 →](../../27/08/README.md)**
+**[← Clase 27.06](../../27/06/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.08 →](../../27/08/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

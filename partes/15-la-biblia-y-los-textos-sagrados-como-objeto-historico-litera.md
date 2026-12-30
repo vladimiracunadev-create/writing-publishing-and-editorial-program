@@ -3,13 +3,13 @@
 
 # 📘 Bloque 15 — La Biblia y los textos sagrados como objeto histórico-literario
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-15%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-15%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-12-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-24-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 14 Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [16 Historia del lenguaje y de la escritura →](16-historia-del-lenguaje-y-de-la-escritura.md)**
+**[← 14 Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [16 Historia del lenguaje y de la escritura →](16-historia-del-lenguaje-y-de-la-escritura.md)**
 
 </div>
 
@@ -40,7 +40,7 @@ Este bloque viene después de Literatura mundial y tradiciones (parte 14), donde
 
 Da por sabido que distingues texto, edición y versión, y que sabes qué es una traducción. No exige conocimientos de hebreo, griego ni árabe: se trabaja con transliteraciones, ejemplos traducidos y descripciones de manuscritos. Lo que sí necesitas es disposición a leer con distancia metodológica, sin que ese método sea una crítica ni una defensa de ninguna creencia.
 
-Después habilita, sobre todo, el trabajo con ediciones críticas y anotadas, la lectura de la Historia del libro y de la edición (parte 41), que retoma el códice y la imprenta en clave general, y la Crítica y teoría literaria (parte 43), donde la hermenéutica y la recepción ofrecen marcos para hablar de interpretación sin salir del terreno académico.
+Después habilita, sobre todo, el trabajo con ediciones críticas y anotadas, la lectura de la Historia del libro y de la edición (parte 42), que retoma el códice y la imprenta en clave general, y la Crítica y teoría literaria (parte 44), donde la hermenéutica y la recepción ofrecen marcos para hablar de interpretación sin salir del terreno académico.
 
 ## 🎒 Antes de empezar
 
@@ -84,7 +84,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 01. Cómo estudiar un texto sagrado como objeto histórico
 
-¿Cómo se estudia un texto que para muchos es sagrado sin ofender ni proselitizar? La idea central es separar tres planos: lo que el texto dice, lo que una tradición enseña sobre él y lo que la investigación puede documentar. Un ejemplo: afirmar que un manuscrito del siglo cuarto contiene cierto pasaje es un dato verificable; afirmar su origen divino es una creencia que este bloque no evalúa. Cuesta mantener ese lenguaje neutral cuando el tema es personal. Se conecta con Oralidad y epopeya antigua, de la parte 14, y con Hermenéutica y recepción, de la parte 43.
+¿Cómo se estudia un texto que para muchos es sagrado sin ofender ni proselitizar? La idea central es separar tres planos: lo que el texto dice, lo que una tradición enseña sobre él y lo que la investigación puede documentar. Un ejemplo: afirmar que un manuscrito del siglo cuarto contiene cierto pasaje es un dato verificable; afirmar su origen divino es una creencia que este bloque no evalúa. Cuesta mantener ese lenguaje neutral cuando el tema es personal. Se conecta con Oralidad y epopeya antigua, de la parte 14, y con Hermenéutica y recepción, de la parte 44.
 
 **Evidencia:** Hoja de método con tres planos (texto, tradición, investigación) y lenguaje neutral de ejemplo. · [Abrir la clase →](../classes/15/01/README.md)
 
@@ -96,7 +96,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 03. Manuscritos antiguos y crítica textual
 
-¿Cómo sabemos qué decía un texto si solo conservamos copias tardías con diferencias? La crítica textual compara manuscritos, agrupa variantes y propone la lectura más probable según criterios explícitos, como la antigüedad del testimonio o la lectura más difícil. Un ejemplo: dos códices difieren en una palabra y el editor anota la variante al pie. Cuesta entender que variante no significa falsificación: la mayoría son errores de copia menores. Se conecta con Orígenes: tablillas, rollos y papiros y con Códice y libro manuscrito, de la parte 41, y con Aparato crítico y ediciones de estudio.
+¿Cómo sabemos qué decía un texto si solo conservamos copias tardías con diferencias? La crítica textual compara manuscritos, agrupa variantes y propone la lectura más probable según criterios explícitos, como la antigüedad del testimonio o la lectura más difícil. Un ejemplo: dos códices difieren en una palabra y el editor anota la variante al pie. Cuesta entender que variante no significa falsificación: la mayoría son errores de copia menores. Se conecta con Orígenes: tablillas, rollos y papiros y con Códice y libro manuscrito, de la parte 42, y con Aparato crítico y ediciones de estudio.
 
 **Evidencia:** Tabla de tres variantes de un pasaje con testimonios, tipo de cambio y decisión editorial. · [Abrir la clase →](../classes/15/03/README.md)
 
@@ -114,19 +114,19 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 06. Géneros literarios bíblicos
 
-¿Se lee igual un relato, un poema, una ley y una carta? No. La Biblia reúne narrativa, poesía, textos legales, sabiduría, profecía, evangelios y epístolas, y cada género tiene sus convenciones. Reconocer el género evita lecturas anacrónicas: un salmo usa paralelismo y metáfora, no pretende ser crónica. Un ejemplo: comparar un salmo, un relato y una carta a una comunidad. Cuesta separar género de interpretación teológica. Se conecta con Géneros literarios en la parte de teoría y con Estilística y estilometría y Narratología, de la parte 43.
+¿Se lee igual un relato, un poema, una ley y una carta? No. La Biblia reúne narrativa, poesía, textos legales, sabiduría, profecía, evangelios y epístolas, y cada género tiene sus convenciones. Reconocer el género evita lecturas anacrónicas: un salmo usa paralelismo y metáfora, no pretende ser crónica. Un ejemplo: comparar un salmo, un relato y una carta a una comunidad. Cuesta separar género de interpretación teológica. Se conecta con Géneros literarios en la parte de teoría y con Estilística y estilometría y Narratología, de la parte 44.
 
 **Evidencia:** Ficha de cinco pasajes clasificados por género con rasgos formales que lo justifican. · [Abrir la clase →](../classes/15/06/README.md)
 
 ### 07. Historia de la edición bíblica: del códice a la imprenta
 
-¿Cómo pasó la Biblia de rollos y códices copiados a mano a libros impresos? Se sigue el soporte, desde el rollo hasta el códice, que permitió reunir muchos libros en un volumen; el trabajo de scriptoria y universidades, y las primeras ediciones impresas y poliglotas. Un ejemplo: una edición que presenta varias lenguas en columnas paralelas. Cuesta no tratar la imprenta como corte brusco, porque convivió décadas con la copia manual. Se conecta con Scriptoria, copistas y bibliotecas medievales y Gutenberg y la imprenta de tipos móviles, de la parte 41.
+¿Cómo pasó la Biblia de rollos y códices copiados a mano a libros impresos? Se sigue el soporte, desde el rollo hasta el códice, que permitió reunir muchos libros en un volumen; el trabajo de scriptoria y universidades, y las primeras ediciones impresas y poliglotas. Un ejemplo: una edición que presenta varias lenguas en columnas paralelas. Cuesta no tratar la imprenta como corte brusco, porque convivió décadas con la copia manual. Se conecta con Scriptoria, copistas y bibliotecas medievales y Gutenberg y la imprenta de tipos móviles, de la parte 42.
 
 **Evidencia:** Esquema de cuatro etapas de la edición bíblica con soporte, agentes y ejemplo conservado. · [Abrir la clase →](../classes/15/07/README.md)
 
 ### 08. Biblia de Gutenberg y la imprenta
 
-¿Qué fue la Biblia de Gutenberg y por qué se estudia? Es uno de los primeros grandes libros impresos en Europa con tipos móviles, hacia mediados del siglo quince, en latín y en dos volúmenes. Interesa por su técnica, por su imitación de la caligrafía de manuscritos y por los ejemplares conservados, descritos en catálogos de bibliotecas. Un ejemplo: ver cómo el impresor dejó espacios para iniciales decoradas a mano. Cuesta separar el mito del dato. Se conecta con Incunables y primeros impresores y Gutenberg y la imprenta de tipos móviles, de la parte 41.
+¿Qué fue la Biblia de Gutenberg y por qué se estudia? Es uno de los primeros grandes libros impresos en Europa con tipos móviles, hacia mediados del siglo quince, en latín y en dos volúmenes. Interesa por su técnica, por su imitación de la caligrafía de manuscritos y por los ejemplares conservados, descritos en catálogos de bibliotecas. Un ejemplo: ver cómo el impresor dejó espacios para iniciales decoradas a mano. Cuesta separar el mito del dato. Se conecta con Incunables y primeros impresores y Gutenberg y la imprenta de tipos móviles, de la parte 42.
 
 **Evidencia:** Ficha de un ejemplar o facsímil: ubicación, rasgos materiales y fuente de cada dato. · [Abrir la clase →](../classes/15/08/README.md)
 
@@ -309,7 +309,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 14 Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [16 Historia del lenguaje y de la escritura →](16-historia-del-lenguaje-y-de-la-escritura.md)**
+**[← 14 Literatura mundial y tradiciones](14-literatura-mundial-y-tradiciones.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [16 Historia del lenguaje y de la escritura →](16-historia-del-lenguaje-y-de-la-escritura.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

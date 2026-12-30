@@ -9,14 +9,14 @@ No necesitas instalar nada: el programa es una colección de documentos Markdown
 | Escribir poesía | [Parte 09](../partes/09-poesia-y-antipoesia.md) | [Parte 03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md), [Parte 13](../partes/13-autores-obras-y-escuelas.md) |
 | Hacer periodismo o ensayo | [Parte 11](../partes/11-periodismo.md) | [Parte 12](../partes/12-articulos-ensayo-y-no-ficcion.md) |
 | Corregir y editar textos | [Parte 19](../partes/19-correccion-y-edicion-profesional.md) | [Parte 03](../partes/03-lengua-gramatica-ortografia-y-puntuacion.md), [Parte 20](../partes/20-construccion-integral-de-un-libro.md) |
-| Trabajar en una editorial | [Roles](../roles/README.md) | [Parte 21](../partes/21-editorial-tradicional-y-cargos.md), [Parte 37](../partes/37-la-editorial-como-empresa.md), [Parte 38](../partes/38-direccion-y-gerencia-editorial.md) |
-| Publicar por tu cuenta | [Parte 23](../partes/23-autopublicacion-y-plataformas-online.md) | [Parte 24](../partes/24-software-y-produccion-editorial.md), [Parte 26](../partes/26-digital-publishing-epub-y-accesibilidad.md), [Parte 27](../partes/27-metadatos-identificadores-y-descubribilidad.md) |
-| Maquetar y producir libros | [Parte 25](../partes/25-tipografia-diseno-y-produccion-fisica.md) | [Parte 26](../partes/26-digital-publishing-epub-y-accesibilidad.md) |
-| Metadatos, bibliotecas y archivo | [Parte 27](../partes/27-metadatos-identificadores-y-descubribilidad.md) | [Parte 30](../partes/30-bibliotecologia-catalogacion-y-preservacion.md) |
-| Publicación científica | [Parte 28](../partes/28-publicacion-cientifica-y-editorial-academica.md) | [Parte 29](../partes/29-revistas-y-publicaciones-seriadas.md) |
-| Escribir guion o teatro | [Parte 45](../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) | [Parte 44](../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) |
-| Actuar, dirigir o producir adaptaciones | [Parte 46](../partes/46-escena-pantalla-y-produccion-de-obras.md) | [Parte 36](../partes/36-propiedad-intelectual-y-derechos.md) |
-| Usar IA con criterio editorial | [Parte 32](../partes/32-ia-aplicada-al-ecosistema-editorial.md) | [IA](IA.md) |
+| Trabajar en una editorial | [Roles](../roles/README.md) | [Parte 21](../partes/21-editorial-tradicional-y-cargos.md), [Parte 38](../partes/38-la-editorial-como-empresa.md), [Parte 39](../partes/39-direccion-y-gerencia-editorial.md) |
+| Publicar por tu cuenta | [Parte 24](../partes/24-autopublicacion-y-plataformas-online.md) | [Parte 25](../partes/25-software-y-produccion-editorial.md), [Parte 27](../partes/27-digital-publishing-epub-y-accesibilidad.md), [Parte 28](../partes/28-metadatos-identificadores-y-descubribilidad.md) |
+| Maquetar y producir libros | [Parte 26](../partes/26-tipografia-diseno-y-produccion-fisica.md) | [Parte 27](../partes/27-digital-publishing-epub-y-accesibilidad.md) |
+| Metadatos, bibliotecas y archivo | [Parte 28](../partes/28-metadatos-identificadores-y-descubribilidad.md) | [Parte 31](../partes/31-bibliotecologia-catalogacion-y-preservacion.md) |
+| Publicación científica | [Parte 29](../partes/29-publicacion-cientifica-y-editorial-academica.md) | [Parte 30](../partes/30-revistas-y-publicaciones-seriadas.md) |
+| Escribir guion o teatro | [Parte 46](../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) | [Parte 45](../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) |
+| Actuar, dirigir o producir adaptaciones | [Parte 47](../partes/47-escena-pantalla-y-produccion-de-obras.md) | [Parte 37](../partes/37-propiedad-intelectual-y-derechos.md) |
+| Usar IA con criterio editorial | [Parte 33](../partes/33-ia-aplicada-al-ecosistema-editorial.md) | [IA](IA.md) |
 | Enseñar con este material | [Programa maestro](PROGRAMA-MAESTRO.md) | [Rúbrica](rubrica-evaluacion.md) |
 
 ## Cómo estudiar una clase

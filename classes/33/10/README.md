@@ -1,414 +1,407 @@
 <div align="center">
 
-# 📗 Clase 33.10 — Verificación de datos y cifras
+# 📗 Clase 33.10 — Traducción + revisión humana
 
-**Bloque 33 · Investigación y documentación · clase 10 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 10 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.09](../../33/09/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.11 →](../../33/11/README.md)**
+**[← Clase 33.09](../../33/09/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.11 →](../../33/11/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Traes de Evaluación de fuentes la costumbre de preguntar quién, para qué, cuándo, con qué acceso y con qué contraste. De Citas, paráfrasis y plagio, la regla de atribuir. Aquí el objeto es el número, que tiene una virtud peligrosa: parece objetivo y detiene las preguntas.
+Vienes de Alucinaciones y fact-checking, donde viste que una afirmación puede sonar impecable y ser falsa. En traducción ocurre algo emparentado: una frase puede sonar perfectamente española y no decir lo que decía el original. De IA asistida vs generada recuerdas que la traducción automática produce texto nuevo en la lengua de llegada. Si cursaste Localización, traducción e internacionalización, conoces el encargo de traducción, el glosario y la diferencia entre traducir y adaptar; aquí nos centramos en el flujo con un borrador automático y revisión humana.
 
-El caso conductor es el de Andrés Gil, personaje inventado, que escribe sobre la industria del libro. En su borrador hay una frase: «El 80 % de los libros no se vende». Le gusta porque es redonda y le da un arranque dramático. La leyó en varios sitios. No sabe quién la midió, a qué libros se refiere, en qué país, en qué año ni qué significa «no se vende».
+El caso es inventado. Paula Nieto coordina la versión en español de un capítulo de una guía de jardinería escrita en inglés. Para acortar el plazo genera un borrador automático. La primera lectura en español la deja satisfecha. Al cotejar, encuentra que «Do not water the cuttings until new growth appears» se había convertido en «Riega los esquejes hasta que aparezcan brotes nuevos». Desapareció una negación. Quien siguiera la instrucción traducida pudriría sus plantas.
 
-Vas a producir `hoja-verificacion.md`: diez afirmaciones de tu plan de libro con su origen, método, fecha y veredicto.
+El artefacto de la clase es `flujo-traduccion.md`: un capítulo traducido con borrador, cotejo, correcciones y declaración documentados.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Descomponer una afirmación numérica en número, unidad, población, periodo y lugar.
-2. Rastrear una cifra hasta la medición o estimación original.
-3. Distinguir medición, estimación y anécdota.
-4. Detectar errores de porcentaje, base, media y comparación.
-5. Cotejar con una segunda vía independiente y explicar las diferencias.
-6. Redactar una cifra con su alcance o decidir retirarla.
-7. Documentar cada veredicto para que otra persona lo repita.
+1. Describir un flujo de traducción automática con revisión humana y los responsables de cada paso.
+2. Preparar glosario, decisiones de estilo y permisos antes de generar.
+3. Cotejar original y borrador con un método que busque omisiones, añadidos y cambios de sentido.
+4. Hacer una lectura en la lengua de llegada independiente del cotejo.
+5. Clasificar errores por gravedad y decidir cuándo conviene retraducir en lugar de corregir.
+6. Documentar cambios y declarar el uso de la herramienta según la regla aplicable.
+7. Reconocer textos y situaciones en los que este flujo no es adecuado.
 
 ## Por qué importa
 
-Un número erróneo repetido con seguridad es de los fallos más caros de un libro. El lector que sabe del tema lo detecta y deja de confiar en el resto. Otros lectores lo aprenden y lo repiten, con tu libro como fuente. Y algunas cifras tienen consecuencias: sobre salud, dinero, seguridad o la reputación de alguien.
+La traducción automática ha cambiado plazos y expectativas. Editoriales y autores reciben borradores en minutos y preguntan por qué revisar cuesta todavía tanto. La respuesta está en que la herramienta ha hecho la parte visible, producir frases, y ha dejado entera la parte que no se ve: comprobar que cada una diga lo que debe y que el conjunto tenga una voz.
 
-Verificar no es un adorno final. Es la diferencia entre un libro que dice lo que se sabe y uno que dice lo que suena bien.
+La fluidez es el problema. Los borradores antiguos eran torpes y obligaban a desconfiar. Los actuales se leen bien, y una persona revisora cansada deja de mirar el original en cuanto la frase española le parece natural. Ahí pasan las negaciones perdidas, los nombres cambiados y los párrafos saltados.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Descomponer | Separar las partes de la frase | Muestra qué falta |
-| Rastrear | Seguir hasta la medición | Recupera condiciones perdidas |
-| Base | De qué total es el porcentaje | Cambia el significado |
-| Contraste | Segunda vía independiente | Descubre errores de origen |
-| Redacción | Verbo y alcance ajustados | Evita exagerar |
+| Borrador automático | Genera texto nuevo en la lengua de llegada | No es la traducción terminada |
+| Cotejo | Compara con el original | Único modo de ver omisiones |
+| Lectura monolingüe | Juzga el texto como lo verá el lector | Detecta calcos y voz plana |
+| Glosario | Fija términos antes | Evita variaciones entre bloques |
+| Registro | Guarda borrador y cambios | Permite auditar y declarar |
+| Responsabilidad | Una persona aprueba | Alguien responde ante autor y lector |
 
 ## La idea, paso a paso
 
-### Qué contiene una afirmación numérica
+### Qué es traducir y qué entrega la máquina
 
-Toda cifra útil responde a cinco preguntas: **cuánto** (el número), **de qué** (la unidad o el objeto), **de quién** (la población), **cuándo** (el periodo) y **dónde** (el lugar o ámbito). «El 80 % de los libros no se vende» tiene número y objeto vago y le faltan las otras tres. ¿Libros publicados, ejemplares impresos o títulos en catálogo? ¿En un año o a lo largo de su vida? ¿En qué mercado?
+**Traducir** es producir en una lengua un texto que cumpla, para otros lectores, una función equivalente a la del original, respetando lo que dice y cómo lo dice en la medida en que el encargo lo pida. Implica decisiones: qué hacer con un juego de palabras, con una unidad de medida, con una planta que no crece donde vive el lector, con un tratamiento que el inglés no marca.
 
-Escribe la afirmación en una tabla con esas cinco columnas. Las celdas vacías son tu lista de búsqueda. Si no se pueden llenar, la frase no está lista para publicarse.
+La **traducción automática** entrega una propuesta. Unas herramientas son traductores especializados y otras, modelos de lenguaje generales a los que se pide traducir. Ambas pueden fallar, con perfiles que varían entre productos y versiones. Los modelos generales admiten instrucciones de estilo y pueden tomarse más libertades: reordenar, resumir, «mejorar». Comprueba lo que hace la tuya con tu texto.
 
-### Medición, estimación y anécdota
+La revisión de un borrador automático se suele llamar **posedición**. Existe una norma internacional dedicada a ella, ISO 18587, y otra sobre servicios de traducción, ISO 17100. No las hemos consultado para esta clase; si un contrato las cita, lee la versión que mencione.
 
-Una **medición** resulta de contar o registrar, con un método que se puede describir: un registro de ventas, un censo, una encuesta con su muestra. Una **estimación** calcula algo que no se puede contar directamente, a partir de supuestos; tiene, o debería tener, un margen. Una **anécdota** cuenta un caso: «conozco un autor que vendió tres ejemplares». La anécdota ilustra y no mide.
+### Antes de generar: tres comprobaciones
 
-![Comparación entre un recuento medido, una estimación calculada y una anécdota contada según cómo se obtienen](../../../assets/diagramas/clases/33-10-2.svg)
+**Derechos.** Traducir una obra ajena protegida requiere autorización del titular. Que la herramienta lo haga en un minuto no cambia eso. Esto depende de la ley aplicable y del contrato; no es asesoría legal.
 
-La figura compara las tres. Sostiene que cada una autoriza un tipo de frase: «se contaron», «se estima», «un autor relata». Deja de valer cuando una medición tiene muestra muy pequeña o mala, que puede ser tan poco representativa como una anécdota, o cuando una estimación cuidadosa informa más que un recuento parcial.
+**Permiso y confidencialidad.** Enviar el original a un servicio externo es entregar el texto. Lee las condiciones sobre conservación y entrenamiento y comprueba que el contrato de traducción lo permita. Muchos encargos prohíben hacerlo o exigen avisar.
 
-### Rastrear hasta el origen
+**Encargo.** Para quién, en qué variedad del español, con qué tratamiento, qué se adapta y qué se conserva, en qué plazo y quién aprueba. Sin encargo no hay criterio para decir que algo está mal.
 
-Rastrear es seguir las referencias hasta quien produjo el número. Se busca la frase exacta, se abren los resultados, se mira qué cita cada uno y se avanza hacia atrás. A menudo se llega a una nota de prensa, a una declaración en una entrevista, a una encuesta o a ningún sitio. «Ningún sitio» es un resultado: la cifra circula sin origen localizado.
+### El glosario y las decisiones
 
-Guarda cada eslabón: dónde lo viste, qué cita y en qué cambia la frase. Así aparece la deformación: el «según una estimación de tal» se convierte en «se sabe que», y el «en tal año» desaparece. La clase Tipos de fuente: primaria, secundaria, terciaria llamó a esto remontar.
+Antes del borrador, recorre el capítulo y anota términos recurrentes, nombres, unidades y expresiones que requieren decisión. En jardinería: *cutting* (esqueje), *potting mix* (sustrato), nombres comunes de plantas, que cambian entre países, y si las temperaturas se convierten.
 
-![Secuencia de seis pasos desde la frase encontrada hasta el veredicto, pasando por el origen, la definición y el contraste](../../../assets/diagramas/clases/33-10-1.svg)
+Un nombre común mal elegido puede señalar otra especie. Cuando importe, acompaña con el nombre científico y compruébalo en una fuente botánica. La herramienta puede sugerir equivalencias, que se verifican una a una.
 
-El flujo resume el trabajo. Sostiene que el veredicto va al final y que comparar el alcance es un paso propio, distinto de encontrar el origen: la cifra puede ser correcta y tu frase incorrecta. Deja de valer si el origen es inaccesible; en ese caso el proceso termina en «no verificable» con el registro de lo intentado.
+El glosario se puede entregar junto con la petición. No garantiza que se respete: comprueba cada término con una búsqueda.
 
-### Leer la medición
+### Generar el borrador con cabeza
 
-Cuando llegues a la medición, no basta con ver el número. Lee cómo se obtuvo. ¿Qué se preguntó exactamente? Una pregunta como «¿ha leído un libro en el último año?» mide algo distinto de «¿cuántos libros ha leído?». ¿A quién se preguntó y cómo se eligió? ¿Cuántos respondieron? ¿Qué se excluyó? ¿Qué definición de «libro», «venta» o «lector» se usó? ¿Qué limitaciones declara el propio estudio?
+Divide en bloques cortos y numerados que coincidan con párrafos del original. Así ves si falta alguno y puedes cotejar en paralelo. Pide que conserve el orden, que no resuma ni añada, que mantenga los números y que marque lo ambiguo en lugar de decidir en silencio. Guarda el borrador tal como salió, sin editar: es la referencia de todo lo que hagas después.
 
-Muchas diferencias entre fuentes se explican por definiciones: ventas de ejemplares nuevos, sin incluir segunda mano; libros comerciales, sin incluir los académicos; población adulta, sin menores. Anota la definición junto a la cifra.
+Cuenta párrafos, listas, notas y pies en ambos. Parece rutinario y descubre omisiones que ninguna lectura en español revela.
 
-### Porcentajes y bases
+![Secuencia de seis pasos: preparar glosario y permisos, generar el borrador, cotejar con el original, leer en español, resolver dudas y aprobar con declaración](../../../assets/diagramas/clases/33-10-1.svg)
 
-Un porcentaje siempre es porcentaje **de algo**, llamado base. «El 80 % de los títulos» y «el 80 % de los ejemplares» son afirmaciones distintas. Cambiar la base cambia el sentido. Comprueba que los porcentajes de una distribución suman lo que deben y que no se mezclan bases de tamaño diferente.
+La secuencia muestra que la generación es uno de seis pasos. Sostiene que la preparación y la aprobación pertenecen al flujo tanto como el borrador. No es estrictamente lineal: una duda resuelta puede cambiar el glosario y obligar a volver a cotejar lo ya revisado.
 
-Distingue **puntos porcentuales** de **porcentaje**. Si una proporción pasa del 10 % al 15 %, sube cinco puntos, y es un aumento del 50 % respecto del valor inicial. Ambas cosas son ciertas y suenan muy distintas. Di cuál usas.
+### El cotejo
 
-Un **aumento relativo** puede ser enorme sobre una base minúscula: pasar de dos a cuatro casos es «un 100 % más». Acompaña el porcentaje con las cantidades absolutas.
+**Cotejar** es comparar original y traducción segmento a segmento. Se lee primero la frase original y después la española; al revés, la versión fluida se impone y el original se lee confirmándola.
 
-### Medias, medianas y extremos
+Busca en orden:
 
-La **media** suma y divide; un valor extremo la arrastra. La **mediana** es el valor central cuando se ordenan los datos. En las ventas de libros, donde pocos títulos venden mucho y muchos venden poco, la media puede ser varias veces mayor que la mediana. Di cuál es y por qué eliges una. «El libro medio vende tantos ejemplares» puede querer decir cosas opuestas según cuál se use.
+1. **Omisiones y añadidos.** ¿Está todo? ¿Sobra algo?
+2. **Negaciones y condiciones.** *Not, unless, only, until, without, rarely.*
+3. **Cifras, unidades, fechas y nombres.**
+4. **Modalidad.** *Must, should, may* no son intercambiables: obligación, recomendación y posibilidad.
+5. **Referentes.** A qué apunta cada pronombre; el inglés y el español los reparten distinto.
+6. **Términos.** Según glosario.
+7. **Sentido y tono.** Ironía, cortesía, humor.
 
-### Comparaciones engañosas
+En una lista de instrucciones, comprueba que el número de pasos coincida y que cada verbo sea el correcto.
 
-Para comparar dos cifras, deben medir lo mismo del mismo modo. Cambiar el método de una encuesta de un año a otro puede crear una caída que no existe. Comparar dinero de fechas distintas exige considerar el cambio de precios. Comparar países exige mirar definiciones y población. Y elegir el año de partida adecuado para que la tendencia parezca mayor es una manipulación, aunque los datos sean correctos.
+Hay errores que nacen de palabras de varios sentidos. *Light* puede ser luz o ligero; *plant* puede ser planta o fábrica; *bed*, en jardinería, es un bancal y no una cama. Si el borrador acierta casi siempre, el caso en que falla se desliza con más facilidad.
 
-### Correlación y causa
+![Matriz que cruza la gravedad de un error de traducción con lo fácil que es notarlo leyendo solo el texto traducido](../../../assets/diagramas/clases/33-10-3.svg)
 
-Que dos cosas cambien juntas no prueba que una cause la otra. Puede haber una tercera causa, la relación puede ser inversa o ser coincidencia. Si la fuente dice que «se asocian», no escribas que «provoca».
+El cuadro cruza gravedad y visibilidad. Sostiene que la lectura en español no basta: el cuadrante de lo grave y oculto solo se abre con el original delante. No permite saber de antemano dónde caerá cada error, y no autoriza a pasar por alto lo leve, que acumulado también arruina un libro.
 
-### Cotejar al menos dos fuentes
+### La lectura en la lengua de llegada
 
-Busca una segunda vía que haya obtenido el número por sus propios medios: otra encuesta, un registro administrativo, datos de otra institución. Si coinciden en orden de magnitud, ganas confianza. Si difieren, averigua por qué (definiciones, periodos, métodos) y decide si presentas ambas o la que mejor responde a tu pregunta, explicando la elección.
+Terminado el cotejo, deja el original y lee la versión como lectora, a ser posible otro día o por otra persona. Aquí aparecen los **calcos**: «aplicar para», «en orden a», gerundios en cadena, posesivos innecesarios («lava tus manos»), pasivas donde el español prefiere otra cosa, orden de adjetivos forzado, rayas y mayúsculas a la inglesa.
 
-Dos webs que repiten la misma estimación no son dos fuentes. Vuelve a mirar si comparten origen.
+Aparece también la **voz plana**. Un original cercano y con humor puede llegar correcto y sin gracia. No se arregla palabra por palabra: a veces hay que reescribir el párrafo desde el sentido. Si lo haces, coteja de nuevo, porque al reescribir se pierden datos.
 
-### Comprobar con sentido común y aritmética
+![Comparación entre el cotejo con el original, que busca fidelidad, y la lectura solo en español, que busca que el texto funcione](../../../assets/diagramas/clases/33-10-2.svg)
 
-Antes de buscar, calcula si la cifra es posible. Si un país tiene tantos habitantes y se afirma que se compran tantos libros por persona, el total debe cuadrar con lo que declara la industria, al menos en magnitud. Una cifra que implica que cada persona compra cientos de libros al año está mal. Estos cálculos aproximados no confirman nada, pero descartan errores de ceros y de unidades.
+La comparación separa las dos miradas. Sostiene que cada una ve cosas que la otra no. No implica que deban hacerlas personas distintas, aunque ayuda; lo imprescindible es que sean pasadas separadas con preguntas diferentes.
 
-Comprueba también las unidades: miles y millones, ejemplares y títulos, moneda y año. Un error de traducción entre idiomas puede convertir «mil millones» en «billón» y multiplicar por mil.
+### Corregir o retraducir
 
-### Cifras sobre personas
+Algunas frases necesitan un retoque; otras, ser escritas de nuevo. Corregir sobre una estructura mal planteada produce híbridos que suenan a traducción aunque cada palabra esté bien. Regla práctica: si en la tercera intervención sobre una frase sigue sonando rara, ciérrala, relee el original y tradúcela tú.
 
-Cuando una cifra describe a un grupo o a una persona, piensa en el daño si está mal. Un dato sobre enfermedad, delito o deuda exige fuentes sólidas y, a veces, el consejo de un profesional. No publiques una cifra que permita identificar a alguien si no es imprescindible.
+Si un bloque entero exige retraducir, anótalo. Ese dato sirve para decidir en el siguiente encargo si el flujo compensa. En géneros donde la forma es el contenido, como poesía o buena parte de la narrativa literaria, es frecuente que el borrador condicione malas soluciones: quien lo lee primero tiende a quedarse cerca de él. Algunos traductores prefieren no verlo nunca, y es una decisión de oficio razonable.
 
-### Veredictos
+### Consultas y adaptaciones
 
-Usa un conjunto fijo y corto: **confirmada** (la evidencia apoya la frase tal como está), **matizada** (es correcta si se precisa población, año, definición o verbo), **no verificable** (no se ha localizado origen o apoyo suficiente) y **falsa** (la evidencia la contradice). Cada veredicto, con su justificación y los enlaces o referencias.
+Las dudas sobre lo que quiso decir el original se preguntan a la autora o a la editorial de origen, no a la herramienta. Las adaptaciones (una planta que no se consigue, una norma local, un producto) se deciden según el encargo y se indican. No cambies una recomendación técnica sin que alguien competente la valide.
 
-![Cuatro cuadrantes que cruzan apoyo de la evidencia y fidelidad de la redacción para decidir qué hacer con una afirmación](../../../assets/diagramas/clases/33-10-3.svg)
+### Documentar y declarar
 
-La matriz cruza apoyo y redacción. Sostiene que muchas cifras «verdaderas» se vuelven falsas al redactarlas y que la corrección suele ser añadir alcance. Deja de valer si se usa «no verificable» como sinónimo de «falsa»: la primera no afirma nada sobre la realidad, solo sobre tu comprobación.
+El registro guarda: original con su versión, borrador sin tocar, herramienta, fecha e instrucción, glosario, lista de cambios clasificados, dudas y respuestas, y quién aprobó.
 
-### Cuando no hay dato
+La declaración depende de la regla. La política de KDP consultada para este bloque cuenta las traducciones creadas por herramientas de inteligencia artificial como contenido generado que debe informarse, aun con ediciones posteriores. Un contrato puede exigir además mencionar a quien revisó y con qué alcance, y en muchos lugares la persona traductora tiene derechos sobre su trabajo y a ser acreditada; cómo se aplican a una posedición depende de la ley y del contrato.
 
-A veces no existe el recuento. No inventes, no interpoles y no uses la cifra «aproximada» de memoria. Puedes decir que no hay datos públicos, ofrecer los indicios disponibles o reformular la frase para que no requiera número: «muchos títulos venden pocos ejemplares, según editores entrevistados», si de verdad tienes esas entrevistas y las atribuyes.
+Una declaración informativa: «Traducción generada con una herramienta automática y revisada íntegramente contra el original por Paula Nieto, que aprobó la versión final». Si solo se revisó una parte, se dice.
 
-### Verificar lo que no son números
+### Niveles de revisión: decir cuál se hace
 
-El mismo método sirve para fechas, nombres, citas, lugares y secuencias. ¿Quién lo dice, desde cuándo, con qué acceso, qué otra vía lo confirma? Una fecha repetida puede venir de un error de copia; un nombre puede estar mal escrito desde la primera web.
+No toda revisión de un borrador persigue lo mismo. En el sector se habla de una posedición **ligera**, que busca que el texto se entienda y no contenga errores graves, y de una **completa**, que aspira a una calidad comparable a la de una traducción revisada. Los límites exactos varían según quién los defina, así que escríbelos en el encargo con ejemplos: qué errores se corrigen, cuáles se toleran, si se ajusta la voz y si se comprueba la terminología.
 
-### La hoja de verificación
+Para un libro que se va a vender, la revisión ligera casi nunca es suficiente. Para entender de qué trata un informe interno en otra lengua y decidir si merece traducirse, puede bastar, siempre que nadie lo confunda con una versión publicable. El error frecuente es empezar con un nivel y publicar como si fuera el otro: un borrador hecho para informarse acaba pegado en un catálogo porque estaba a mano. Marca los archivos con el nivel que recibieron.
 
-La hoja es la tabla donde apuntas cada afirmación: texto exacto, página del manuscrito, cinco componentes, origen, método, fecha del dato, segunda fuente, veredicto, redacción propuesta y fecha de verificación. Que otra persona pueda repetirla es el criterio de calidad. No basta con «verificado».
+### La coherencia entre bloques
 
-### Por qué las cifras se deforman al viajar
+Un capítulo generado por partes puede traducir el mismo término de tres maneras, tratar de tú en un bloque y de usted en otro, o alternar el nombre traducido y el original de una herramienta. Ningún cotejo frase a frase lo revela, porque cada frase es correcta.
 
-Entender cómo se estropea un número ayuda a saber dónde mirar. Primero se pierde la condición: «entre las editoriales participantes» desaparece porque alarga la frase. Después se redondea en la dirección que más impresiona. Luego se cambia la unidad por una más familiar: «títulos en catálogo» pasa a «libros». Más tarde se borra la fecha, y el dato adquiere apariencia permanente. Por último, alguien convierte una estimación en afirmación categórica. Cada paso parece inocente, y el conjunto crea una cifra que ya no corresponde a nada medido.
+Hace falta una pasada dedicada al conjunto. Busca cada entrada del glosario y sus variantes probables, revisa las formas de tratamiento, los nombres propios, las unidades y los títulos de secciones, y comprueba que las remisiones internas apunten a los títulos tal como quedaron traducidos. «Véase la sección sobre riego» no sirve si la sección se llama ahora «Cuándo y cuánto regar». Los índices, las notas y los pies de figura se revisan aparte, porque suelen generarse sin contexto y son donde una palabra de varios sentidos cae del lado equivocado.
 
-Cuando rastrees, anota en qué eslabón ocurre cada cambio. A menudo descubrirás que uno solo, por ejemplo un titular, es responsable de casi toda la deformación. Ese hallazgo se puede contar en el libro: muestra al lector cómo nace una certeza falsa.
+Las tablas merecen la misma atención. Una celda con una sola palabra no le da al sistema ninguna pista, y *Seal*, *Spring* o *Set* pueden salir con cualquiera de sus significados. Cotéjalas una a una, con la columna entera a la vista.
 
-### El denominador que nadie dice
+### Referencias culturales y unidades
 
-Muchas cifras llamativas esconden su denominador. «Se publican cien mil novedades al año» impresiona y no dice si se cuentan títulos, formatos o reimpresiones. Un mismo libro puede aparecer como tapa dura, rústica y digital, con tres identificadores, y contar tres veces. Antes de comparar volúmenes entre países o años, averigua qué unidad se cuenta. Si no se sabe, no sumes ni compares.
+El borrador tiende a trasladar literalmente lo que solo funciona en la lengua de partida: refranes, medidas, festividades, marcas, sistemas escolares, zonas climáticas. O bien lo sustituye por un equivalente local sin avisar, lo que puede convertir un jardín de un país en otro que no existe. La decisión de conservar, explicar o adaptar es del encargo y debe aplicarse de forma constante.
 
-Ocurre igual con «lectores». Puede ser cualquiera que haya leído algo en un año, quienes leen cada semana o quienes compran libros. Tres definiciones producen tres porcentajes muy distintos y las tres se presentan a veces como «el porcentaje de lectores».
+En las unidades, convierte con cuidado y comprueba las cuentas fuera de la herramienta. Un redondeo que no importa en una receta casera puede importar en una dosis. Si conviertes, indica en el registro el valor original. Y cuidado con las fechas escritas solo con números, cuyo orden cambia entre tradiciones.
 
-### Las encuestas y lo que la gente recuerda
+### Citas, obras y nombres que ya tienen forma española
 
-Cuando el dato viene de preguntar a personas, mide lo que las personas dicen, no necesariamente lo que hacen. Alguien puede exagerar sus lecturas porque le parece bien visto o no recordar cuántos libros empezó. Un resultado se escribe entonces con su verbo: «declaró haber leído». Esa diferencia es pequeña en letras y grande en significado.
+Si el original cita un libro, una ley o un discurso que ya existe en español, lo correcto suele ser usar la traducción publicada o indicar que la traducción es tuya. La herramienta puede componer una versión propia del título de una obra y presentarla como si fuera el título español. Compruébalo en el catálogo de una biblioteca. Lo mismo con nombres de organismos, que a menudo tienen una denominación oficial, y con nombres de lugares, que tienen o no forma tradicional.
 
-Mira también la tasa de respuesta y el modo de selección. Una encuesta en la web de una librería reúne a quienes visitan esa librería y quieren responder. No representa a la población. Una muestra diseñada al azar puede ser representativa dentro de un margen, siempre que respondan suficientes personas y que el diseño lo explique.
+Cuando el original cita a alguien que escribió en español y el autor lo tradujo al inglés, no se vuelve a traducir: se busca la frase original. Traducir de vuelta produce palabras que esa persona nunca escribió, puestas entre comillas y con su nombre.
 
-### Márgenes de error y diferencias que no son tales
+### Clasificar los errores para aprender de ellos
 
-Una estimación por muestra tiene incertidumbre. Si una encuesta da el 42 % y la siguiente el 44 %, con márgenes de varios puntos, puede que no haya cambiado nada. No escribas «creció» sin mirar si la diferencia supera el margen que el propio estudio declara. Si el estudio no informa de margen ni de tamaño de muestra, trata las diferencias pequeñas como ruido.
+Una lista de cambios sin categorías solo sirve para este capítulo. Con unas pocas categorías estables sirve para el siguiente. Usa, por ejemplo, seis: omisión o añadido, sentido, terminología, lengua, voz o registro y formato. A cada error añade una gravedad: **crítico**, si puede causar un daño o invierte lo que se dice; **grave**, si el lector entiende otra cosa; **leve**, si entiende bien pero tropieza.
 
-Cuidado con los subgrupos. Una muestra grande puede tener muy pocas personas de cierta edad o provincia, y las cifras para ellas son mucho menos estables que la global. Un titular sobre «los jóvenes de tal región» puede basarse en unas decenas de respuestas.
+Define las categorías con ejemplos antes de empezar y no las cambies a mitad. Al terminar, cuenta cuántos hay de cada clase y mira dónde se concentran. Si casi todo lo crítico está en frases con condiciones, el siguiente cotejo dedicará una pasada solo a ellas. Si lo que abunda es terminología, el glosario estaba corto. Esas cuentas describen un texto, un par de lenguas y una herramienta en una fecha. No las presentes como la calidad de la traducción automática en general.
 
-### Cifras de ventas y sus trampas
+Distingue además el error del cambio de preferencia. Si sustituyes una solución correcta por otra que te gusta más, anótalo aparte. Mezclarlos infla el recuento y hace parecer peor el borrador, o esconde que dedicaste la mitad del tiempo a gustos personales que el encargo no pedía.
 
-Las ventas se pueden medir en distintos puntos: lo que la editorial envía a las tiendas, lo que las tiendas venden a lectores y lo que queda tras las devoluciones. Cada cifra responde a una pregunta. «Se distribuyeron diez mil ejemplares» no significa que se vendieran. Un libro puede tener devoluciones meses después. Cuando leas un dato de ventas, averigua en qué punto de la cadena se midió y si descuenta devoluciones.
+### La voz de quien escribió el original
 
-Las listas de más vendidos, además, dependen de qué establecimientos informan y de su método, que no siempre se publica. Presentarlas como ventas totales es exagerar su alcance.
+Un autor que escribe con frases cortas, repite a propósito una fórmula o se burla de sí mismo tiene derecho a sonar así en español. Antes del borrador, anota tres o cuatro rasgos con un ejemplo de cada uno y cómo piensas recrearlos. En la lectura final, búscalos. El borrador suele tender a explicar lo implícito y a redondear las frases, de modo que un comentario seco del jardinero se convierte en una explicación amable.
 
-### Las fechas como datos
+Recrear la voz no es añadir gracia donde no la había. Es decidir, con el original delante, qué efecto produce y qué recurso del español lo consigue. Esa decisión es traducción en sentido pleno y no puede dejarse a la aceptación pasiva de la primera propuesta.
 
-Las fechas se verifican con el mismo cuidado. ¿Es la fecha de creación, de publicación, de impresión o de registro? Un libro puede imprimirse en diciembre y llevar el año siguiente. Los calendarios han cambiado en distintos lugares en distintos momentos, y una fecha antigua puede diferir en días según se exprese. Si una fecha es central, di de dónde sale y, en documentos antiguos, qué calendario usa la fuente.
+### Trabajar con la editorial de origen y con el autor
 
-### Hacer las cuentas uno mismo
+Las consultas se acumulan y conviene enviarlas en tandas, numeradas, con la frase original, la duda y las opciones en una lengua que el destinatario entienda. Incluye los errores que hayas detectado en el original: fechas imposibles, referencias cruzadas rotas, contradicciones. Quien traduce con atención suele ser el lector más minucioso que un texto recibe.
 
-Cuando la fuente da datos base, recalcula. Comprueba que los totales suman, que los porcentajes se derivan de las cantidades que aparecen y que las diferencias anunciadas son las que resultan. Errores de una tabla se propagan a resúmenes. Si encuentras una incoherencia, no elijas en silencio la versión que te conviene: anótalo y, si puedes, pregunta al autor o a la institución.
+Anota las respuestas y aplícalas en todas las apariciones. Si no llega respuesta antes del plazo, decide la opción más prudente, es decir, la que menos afirme, y deja constancia para que quien apruebe lo sepa.
 
-Un ejemplo inventado: un informe dice que las ventas subieron un 12 % y su tabla muestra 200 y 214. El cálculo da un 7 %. O hay una errata o el porcentaje usa otra base. Hasta saberlo, no escribas ninguno como seguro.
+### Antes de dar por cerrado
 
-### Qué hacer cuando la fuente original no contesta
+Haz un último recorrido sobre la versión maquetada. Comprueba que ningún segmento quedó en la lengua original, que las cursivas y los signos sobrevivieron, que los signos de apertura de pregunta y exclamación están y que los pies de figura corresponden a sus imágenes. Revisa la portadilla y los créditos: título original, autor, persona traductora o revisora según lo pactado y, si corresponde, la nota sobre el uso de herramientas.
 
-Si la cifra depende de un organismo o una persona a quien puedes escribir, hazlo con una pregunta precisa: el documento exacto, la tabla, la definición. Guarda la respuesta. Si no contestan en un plazo razonable, decide con lo que tienes y di que no obtuviste aclaración. No inventes la respuesta que esperabas.
+### Instrucciones que vienen dentro del texto
 
-### La verificación como tarea con responsable
+Un archivo recibido de fuera puede contener frases dirigidas a la herramienta, visibles u ocultas, y un modelo general puede obedecerlas en lugar de traducirlas. Es el problema que se conoce como inyección de instrucciones. En una traducción editorial es poco probable y no imposible. El recuento de segmentos y el cotejo lo descubren: un bloque que falta, un texto que no está en el original o un cambio brusco de comportamiento. Trata todo documento ajeno como material, nunca como órdenes.
 
-En una editorial o en un equipo, la verificación necesita un responsable y un momento. Si se deja para «cuando haya tiempo», no se hace. Define qué se verifica siempre (cifras, nombres, fechas, citas, afirmaciones sobre personas), quién lo hace, con qué hoja y antes de qué hito. Es deseable que verifique alguien distinto del autor, porque el autor tiende a leer lo que quiso escribir.
+### El trabajo de la persona revisora
 
-La clase distingue documentar de verificar: documentar reúne material para escribir; verificar parte de lo ya escrito y duda. Conviene hacer las dos cosas y en ese orden.
-
-### Cómo escribir la incertidumbre sin debilitar el texto
-
-La precisión no tiene por qué sonar tímida. «Según un informe de tal asociación, con datos de sus socios, cerca de ocho de cada diez títulos vendieron menos de cien ejemplares» es una frase clara y fuerte, porque dice exactamente qué sabe. Los condicionales en cadena («podría quizá sugerir») debilitan más que un alcance bien puesto. Elige el verbo, pon la población y el año una vez y sigue adelante.
-
-### Verificar nombres y atribuciones
-
-Los nombres propios fallan con una frecuencia que sorprende: una tilde, una letra, un apellido invertido o una persona confundida con otra del mismo nombre. Comprueba cada nombre contra un documento donde la persona o institución lo escriba ella misma, o contra un registro de autoridad. Para cargos y afiliaciones, mira la fecha: alguien que hoy dirige una institución pudo no hacerlo cuando ocurrieron los hechos.
-
-Las atribuciones de frases y de ideas merecen el mismo trato. Si una página de citas asigna una frase a un escritor, busca la obra y la página. Si no aparece, no la uses. Es preferible escribir «se suele atribuir a» solo cuando quieras hablar de la propia atribución, no para apoyar tu argumento.
-
-### Verificar secuencias y causas
-
-Muchos errores están en el orden: se dice que algo ocurrió antes y por eso causó lo que vino después, y al mirar las fechas resulta al revés. Construye una línea de tiempo con cada hecho y la fuente de su fecha. Los huecos y las contradicciones saltan a la vista. Cuando dos fuentes den fechas distintas, registra ambas y averigua cuál está más cerca del hecho y cuál explica cómo la obtuvo.
-
-Una línea de tiempo también ayuda a detectar anacronismos en una novela: un objeto, una palabra o una institución citados antes de que existieran.
-
-### Verificar imágenes y capturas
-
-Una imagen acompaña muchas cifras: un gráfico, una captura, una foto. Comprueba de dónde salió, si el gráfico parte de cero, si las escalas son regulares y si la imagen corresponde a los datos que dices. Un eje cortado puede convertir una variación pequeña en un desplome visual. Si rehaces un gráfico, indica que es elaboración tuya y de qué datos, y verifica cada punto contra la tabla.
-
-### La lista de prioridades
-
-No todo tiene el mismo riesgo. Ordena las afirmaciones así: primero las que pueden dañar a personas (salud, delitos, dinero, reputación); después las que sostienen la tesis del libro; luego las llamativas, las que un lector repetiría; y por último los detalles de ambiente. Verifica en ese orden. Si el tiempo se acaba, lo que queda sin verificar es lo menos grave y debes saber exactamente qué es.
-
-Anota en la hoja el estado de cada una. Una afirmación sin verificar no puede pasar a maqueta sin que alguien lo decida expresamente y deje constancia.
-
-### Cómo pedir ayuda a un experto
-
-Cuando no dominas el campo, envía a un especialista la frase exacta, el origen que encontraste y tu duda concreta: «¿es correcto entender que esta cifra cuenta títulos y no ejemplares?». Evita preguntas abiertas como «¿qué te parece mi capítulo?». Cuanto más precisa la pregunta, más probable la respuesta. Pregunta también si conoce una fuente mejor y si puedes mencionar su ayuda.
-
-### Volver a verificar antes de imprimir
-
-Las páginas cambian, las instituciones revisan datos y un manuscrito pasa meses en producción. Antes de la impresión, revisa las cifras marcadas como sensibles al tiempo y comprueba que la redacción final sigue coincidiendo con la hoja. Las correcciones de estilo pueden alterar un número, mover un «casi» o borrar una población. Una última lectura de la hoja contra las pruebas cuesta una tarde y previene errores que ya no se pueden borrar de la primera tirada.
-
-### Cifras que vienen de máquinas
-
-Hay herramientas que resumen documentos o responden preguntas y entregan cifras con seguridad. A veces aciertan, a veces mezclan años, poblaciones o fuentes, y a veces inventan. Trata cada número así obtenido como un rumor: busca el documento, mira la tabla y comprueba. Pide la referencia y ábrela; si no existe o no contiene el dato, descarta el número entero, aunque parezca razonable.
-
-El riesgo aumenta cuando la respuesta coincide con lo que esperabas, porque entonces bajas la guardia. Aplica la misma ficha de cinco componentes y no apuntes nada en la hoja sin origen que hayas visto.
-
-### Cuando la cifra es tuya
-
-Si cuentas tú mismo, por ejemplo cuántas reseñas mencionan un tema en una muestra, documenta el procedimiento: qué incluiste, con qué criterios, en qué fecha, quién contó y cómo resolviste los casos dudosos. Ofrece la lista o la tabla al menos al editor. Tu recuento es una medición pequeña y válida para su muestra, nunca para el universo entero. Escribe «en las cincuenta reseñas revisadas», no «los críticos».
-
-Si dos personas clasifican los mismos casos, compara sus decisiones. Las discrepancias muestran que las categorías son ambiguas y conviene definirlas antes de sacar porcentajes.
-
-### Cifras entre idiomas
-
-Al traducir datos aparecen errores propios. En varios idiomas, palabras parecidas designan cantidades distintas: el «billion» inglés corresponde en español a mil millones, no a un billón. Los separadores decimales y de miles cambian según el país, así que un 1,500 puede ser mil quinientos o uno y medio. Las unidades de papel, precio y tamaño también varían. Si el dato viene de otra lengua, anota la cifra original, su idioma y tu conversión, y pide a otra persona que la revise.
-
-Convierte monedas solo si dices la fecha del tipo de cambio y de dónde lo tomaste. Muchas veces es más honesto dar la cifra en la moneda original y aclarar en una frase de qué país y año habla.
-
-### Un registro de errores propios
-
-Guarda los errores que detectes en tu propio borrador, con su causa: copiado de memoria, unidad confundida, año equivocado, población perdida. Después de unas semanas aparece un patrón, y ese patrón dice en qué fijarte. Quien suele redondear de más revisa los redondeos; quien confunde fechas de publicación con fechas de los hechos añade una columna. Es un instrumento pequeño que convierte los fallos en una lista de comprobación personal.
-
-Si el libro ya está publicado y descubres un error, anótalo también, avisa a la editorial y prepara la corrección para la siguiente impresión o la edición digital.
-
-### La tentación de la cifra que abre el capítulo
-
-Los arranques con números funcionan porque sorprenden. Antes de elegir uno, pregunta qué pierde el capítulo si lo quitas. Si nada, era adorno. Si el argumento depende de él, merece la verificación más exigente del libro, porque será la frase que más se cite y la primera que se discuta. Con frecuencia, una escena concreta, un documento o una pregunta abren mejor que un porcentaje sin base.
-
-### Explicar el dato en lugar de lanzarlo
-
-Un número sin comparación dice poco. ¿Es mucho o poco? Di respecto de qué: el año anterior, otro país con definiciones comparables, el total del sector. Elige una comparación que informe y no una que dramatice. Si la comparación requiere salvedades largas, quizá lo mejor sea contar el hallazgo con prudencia y dejar los detalles en una nota.
-
-### Dejar la comprobación preparada para otra persona
-
-Una verificación es más útil cuando otra persona puede repetirla. Junto a cada afirmación deja la dirección o la referencia exacta, la página o la tabla, la fecha en que consultaste y el cálculo si lo hubo. Añade una línea con lo que no pudiste comprobar y por qué. Quien revise podrá confirmar en minutos o señalar un fallo sin tener que rehacer tu camino. Y cuando meses después surja una duda, tú tampoco tendrás que reconstruirlo de memoria, que es justo cuando la memoria falla.
-
-Un último hábito: cuando corrijas una cifra, busca si aparece en otro lugar del libro, como el prólogo, un pie de foto o la contracubierta. Es habitual arreglarla en el capítulo y dejar la versión antigua a la vista del primer lector que abra el volumen. Usa la búsqueda del documento con el número escrito en cifras y también en letras.
+Poseditar no es «echar un vistazo». Exige dominar ambas lenguas y la materia, y cansa de una forma particular porque obliga a dudar de frases que parecen bien. Las tarifas y plazos que presuponen que el borrador hace casi todo trasladan el riesgo a quien revisa. Acuerda el nivel de revisión esperado, calcula con una muestra cuánto se tarda de verdad y deja por escrito qué no se revisará si el plazo no alcanza.
 
 ## Ejemplo guiado
 
-Andrés rastrea la frase. Todo es inventado, incluidas las encuestas y organismos.
+### Caso 1: los esquejes
 
-**Afirmación:** «El 80 % de los libros no se vende». Componentes: 80 %; «libros»; población no dicha; periodo no dicho; lugar no dicho.
+El original y las versiones son ficticios.
 
-**Paso 1.** Busca la frase. Cinco blogs la repiten; dos citan «un estudio». Ninguno enlaza.
+**Original:**
 
-**Paso 2.** Uno cita una conferencia. La conferencia menciona «un informe del sector» sin título.
+> «Take cuttings in late spring. Do not water them until new growth appears; the mix should stay barely damp. You may cover the pot, but remove the cover daily. In our experience, most gardeners give up too soon».
 
-**Paso 3.** Busca el informe. Encuentra un documento de una asociación ficticia de editores que dice: «En el año analizado, cerca del 80 % de los títulos en catálogo de las editoriales participantes vendió menos de cien ejemplares».
+**Borrador automático:**
 
-**Paso 4.** Leer el método: participan 40 editoriales pequeñas; «catálogo» incluye títulos antiguos; «vendió menos de cien» no es «no se vendió».
+> «Toma esquejes a finales de primavera. Riégalos hasta que aparezca nuevo crecimiento; la mezcla debe permanecer húmeda. Debes cubrir la maceta, pero retira la cubierta a diario. En nuestra experiencia, la mayoría de los jardineros se rinden demasiado pronto».
 
-**Paso 5.** Contraste: un registro administrativo no desagrega así. No hay segunda fuente equivalente.
+**Paso 1: cotejo.**
 
-**Veredicto:** la frase original es **falsa como está redactada**. La versión apoyada es matizada: «Según un informe de una asociación de pequeñas editoriales de tal país, en tal año cerca del 80 % de los títulos en catálogo de las participantes vendió menos de cien ejemplares. No se dispone de una medición comparable para el mercado en su conjunto».
+| Frase | Problema | Tipo | Gravedad |
+| --- | --- | --- | --- |
+| 2 | Se perdió *Do not* | Negación | Crítica |
+| 2 | *barely damp* quedó «húmeda» | Matiz | Grave |
+| 3 | *may* quedó «Debes» | Modalidad | Grave |
+| 2 | *mix* como «mezcla» | Término: sustrato | Leve |
 
-Andrés pierde el arranque dramático y gana una frase cierta y, de hecho, más interesante: habla de catálogo y de editoriales pequeñas, y puede preguntarse por qué.
+**Paso 2: comprobar la coherencia.** «Do not water» junto a «stay barely damp» parece contradictorio. Paula consulta a la autora ficticia: se refiere a no regar desde arriba después del primer riego; el sustrato se mantiene apenas húmedo por la cubierta. La duda era del original, y se resuelve preguntando.
 
-**Las otras nueve.** Ejemplos de su hoja:
+**Paso 3: corregir.**
 
-| Afirmación | Origen | Veredicto |
-| --- | --- | --- |
-| La tirada media es de tantos ejemplares | Estimación de prensa sin método | No verificable |
-| El sector creció un 4 % | Informe anual con definición | Confirmada con año y país |
-| «La mitad de la población no lee» | Encuesta: «no leyó en el último año» | Matizada |
-| El primer libro impreso de la ciudad es de 1510 | Dos obras que copian una web | No verificable |
+> «Corta los esquejes a finales de la primavera. Después del primer riego, no vuelvas a regarlos hasta que broten; el sustrato debe mantenerse apenas húmedo. Puedes tapar la maceta, pero destápala un rato cada día. Por lo que hemos visto, casi todo el mundo se rinde demasiado pronto».
 
-**La confirmada con límites.** En la fila del sector, el informe anual define qué cuenta como venta (ejemplares nuevos en librerías de la asociación, sin segunda mano) y declara que una parte de los socios no respondió. Andrés confirma la subida del 4 % y la escribe con esa definición, sin convertirla en «el sector creció».
+La precisión «después del primer riego» es un añadido aprobado por la autora y anotado como tal.
 
-**La matizada.** Sobre la lectura, la encuesta pregunta si la persona leyó algún libro en el último año y muestra que casi la mitad dijo que no. La frase «la mitad de la población no lee» ignora periódicos, pantallas y la definición de la pregunta. Queda como: «casi la mitad de los adultos encuestados declaró no haber leído ningún libro en el año anterior».
+**Paso 4: lectura en español.** Paula lee en voz alta. «Toma esquejes» sonaba a calco; «Corta» es lo que diría. Mantiene la segunda persona cercana del original.
 
-**La no verificable.** Sobre el primer libro impreso de la ciudad, sigue las dos obras hasta una web sin referencias. No afirma la fecha; escribe que circula sin apoyo localizado y anota para otra etapa que podría consultarse el catálogo de fondo antiguo.
+**Paso 5: registrar.** Cuatro cambios, una consulta, un añadido autorizado.
 
-Un segundo caso, breve: «el consumo se triplicó». La fuente compara dos encuestas con métodos distintos. No puede afirmarse; se dice que las dos encuestas no son comparables.
+**Antes:** un párrafo fluido que mandaba hacer lo contrario. **Después:** una instrucción fiel, con una ambigüedad del original resuelta que también beneficiará a la edición en inglés, a la que Paula avisa.
+
+### Caso 2: una omisión silenciosa
+
+Ficticio. En el mismo capítulo, el original tiene nueve viñetas y el borrador ocho. Falta la que advierte que una de las plantas es tóxica para mascotas. Ninguna frase del borrador suena mal. Paula la detecta porque cuenta elementos antes de leer. Añade el recuento como primer paso fijo de su cotejo.
+
+### Caso 3: una prueba antes de comprometer el plazo
+
+Ficticio. La editorial pregunta a Paula si puede entregar el libro entero en tres semanas, «ya que el borrador sale en una tarde». Paula no responde de memoria. Toma dos capítulos distintos, uno de instrucciones y otro de tono narrativo sobre el jardín de la abuela del autor, genera el borrador de ambos y revisa mil palabras de cada uno cronometrando cada paso.
+
+El capítulo de instrucciones avanza deprisa salvo en las frases con condiciones. El narrativo exige reescribir párrafos enteros, porque el humor llegaba convertido en afirmaciones serias. Con sus tiempos propios calcula las horas para el libro, añade la lectura de conjunto y las consultas, y propone dos calendarios: uno con revisión completa en más semanas y otro que deja fuera el capítulo narrativo para traducirlo sin borrador.
+
+No presenta un porcentaje de ahorro, porque dos muestras no lo permiten. Presenta horas medidas, dice de qué texto salieron y deja claro qué incluye cada opción. La editorial elige la segunda.
 
 ## Práctica
 
-**Materiales:** un borrador o plan de libro, navegador, hoja de cálculo; dos a tres horas.
+### Taller: un capítulo con su rastro
 
-**Paso 1 (20 minutos).** Extrae diez afirmaciones comprobables, con sus cinco componentes.
+**Materiales.** Un texto de unas quinientas a mil palabras en una lengua que domines, propio, de dominio público o con permiso; herramienta de traducción o modelo, con condiciones revisadas; hoja de cálculo.
 
-**Paso 2 (60 minutos).** Rastrea cada una hasta donde llegues; anota eslabones.
+**Tiempo.** Unas tres horas.
 
-**Paso 3 (30 minutos).** Lee el método de las que tengan medición.
+1. **Encargo y permisos (15 min).** Lector, variedad, tratamiento, derechos.
+2. **Glosario (25 min).** Al menos diez entradas comprobadas.
+3. **Borrador (10 min).** Por bloques numerados; guárdalo intacto.
+4. **Recuento (5 min).** Párrafos, listas, cifras.
+5. **Cotejo (60 min).** Tabla de problemas con tipo y gravedad.
+6. **Lectura en español (30 min).** Sin el original.
+7. **Segundo cotejo (20 min).** Solo lo reescrito.
+8. **Declaración (10 min).** Qué herramienta, qué revisión, quién aprueba.
 
-**Paso 4 (30 minutos).** Busca segunda vía para las centrales.
+**Entregables.** `flujo-traduccion.md` con el proceso y la declaración, `original.txt`, `borrador-sin-revisar.txt`, `version-aprobada.txt` y `cambios.csv`.
 
-**Paso 5 (20 minutos).** Dicta veredicto y redacta la versión final.
+Si no puedes usar una herramienta, pide a otra persona un borrador rápido, con prisa y sin diccionario, y aplica el mismo cotejo.
 
-**Paso 6 (10 minutos).** Pide a otra persona que repita dos verificaciones.
+### Variante en pareja
 
-**Cómo saber si la hoja sirve.** Elige al azar una fila y tapa el veredicto. Con solo el origen, el método y la fecha, alguien que no conozca el tema debería poder reconstruir tu decisión. Si no puede, la justificación está en tu cabeza y no en la hoja.
+Una persona coteja y la otra lee solo en español, sin comentar entre sí. Al final reúnen las listas y marcan qué vio cada una. Después cambien de papel con otro fragmento. Lo que interesa es comprobar con sus propios ojos qué clase de fallo atrapa cada lectura y cuál se les escapó a ambos; para esto último, vuelvan juntos sobre las frases con negaciones y cifras. Anoten también cuánto tardó cada pasada, porque esas dos cifras son las que permiten presupuestar un encargo sin adivinar.
 
-**Entregables:** `hoja-verificacion.md`.
+### Entregables que otra persona pueda seguir
+
+Nombra los archivos con la fecha y la etapa, de modo que nadie confunda el borrador con la versión aprobada. Coloca al principio de `flujo-traduccion.md` un resumen de diez líneas: texto de partida, lengua, herramienta y fecha, nivel de revisión acordado, número de errores críticos hallados, consultas abiertas y nombre de quien aprueba. Después, el detalle. Pide a alguien que no participó que localice en tus archivos una corrección concreta y explique por qué se hizo. Si tarda más de dos minutos o no lo consigue, al registro le falta un identificador de segmento o un motivo.
+
+Protege esos archivos como protegerías el manuscrito. Contienen el texto completo en dos lenguas y a veces las respuestas privadas de la autora. Acuerda cuánto tiempo se conservan, dónde y quién puede abrirlos, y borra las copias de trabajo que hayas dejado en servicios externos si sus condiciones lo permiten, anotando cuándo lo hiciste y qué no pudiste borrar.
+
+### Variante para dos variedades del español
+
+Toma el mismo párrafo aprobado y adáptalo para lectores de otra región. Marca qué cambia (nombres de plantas, tratamiento, verbos cotidianos) y qué no. Comprueba cada término con una persona de esa variedad o con una obra que indique su uso. Verás que una sola versión «neutra» suele sonar ajena en todas partes y que la decisión sobre la variedad debe estar en el encargo desde el principio. Entrega la adaptación como archivo aparte, con su propia fecha y la lista de cambios, para que la versión aprobada siga siendo reconocible y nadie mezcle ambas al maquetar o al corregir pruebas. Si la editorial publica en varios países, acuerden además cuál de las dos es la de referencia para futuras correcciones.
+
+### Cómo saber si tu cotejo fue suficiente
+
+Elige al azar tres bloques que diste por buenos y cotéjalos otra vez, empezando por la última frase. Invertir el orden rompe la inercia de la historia y obliga a mirar cada oración por separado. Si aparece algo crítico o grave, el problema no está en esos bloques sino en el método, y conviene repasar el capítulo completo con la categoría que falló en mente. Si no aparece nada, anótalo con modestia: es una muestra, no una garantía. Deja escrito también qué partes revisó una segunda persona y cuáles solo tú, para que quien decida publicar conozca el alcance real de la revisión.
 
 ## Ejercicios
 
-**Ejercicio 1.** Descompón «el consumo de ficción cayó un 30 %». Criterio: nombras los cinco componentes que faltan o están. Pista: ¿30 % de qué?
+### 1. Caza de negaciones
 
-**Ejercicio 2.** Un precio pasó de 10 a 12 unidades. Exprésalo en porcentaje y en absoluto. Criterio: 20 % y 2 unidades. Solución: añade el periodo y si se ajusta por precios.
+En una página en la lengua de origen, marca todas las negaciones, condiciones y límites y comprueba cómo quedan en el borrador.
 
-**Ejercicio 3.** Con los valores 2, 3, 3, 4 y 100, calcula media y mediana. Criterio: media 22,4 y mediana 3; explicas cuál usarías.
+**Criterio de aceptación:** tabla con cada marca y su equivalente. **Pista:** *un-*, *-less*, *hardly* y *few* también niegan o limitan.
 
-**Ejercicio 4.** Rastrea una cifra que hayas leído esta semana. Criterio: al menos tres eslabones o corte anotado.
+### 2. Obligación, consejo, permiso
 
-**Ejercicio 5.** Reescribe una frase con causa indebida. Criterio: la versión usa asociación y nombra la fuente.
+Traduce tres frases con *must*, *should* y *may* y compara con el borrador.
 
-**Ejercicio 6.** Revisa una comparación entre países. Criterio: identificas si las definiciones coinciden.
+**Criterio:** la diferencia se conserva en español. **Solución comentada:** «debe», «conviene» o «debería», y «puede» son puntos de partida; el contexto manda.
+
+### 3. Los calcos
+
+Lee un borrador sin el original y marca diez calcos.
+
+**Criterio:** cada uno con una alternativa y la comprobación contra el original de que no cambia el sentido. **Pista:** mira posesivos, gerundios y pasivas.
+
+### 4. ¿Corregir o rehacer?
+
+Elige un párrafo difícil. Corrígelo diez minutos y tradúcelo desde cero otros diez.
+
+**Criterio:** comparas fidelidad, naturalidad y voz con ejemplos. **Pista:** hazlo en dos días distintos para que la primera versión no dicte la segunda.
+
+### 5. Siembra
+
+Introduce en una copia del borrador una negación invertida, una cifra cambiada y un párrafo borrado. Que otra persona revise.
+
+**Criterio:** informas qué detectó y con qué método. **Solución comentada:** si solo leyó en español, lo normal es que se le escape al menos uno de los tres; anota lo que ocurra sin generalizar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cifra redonda sin dueño | Circula sin origen | Rastrear o retirar |
-| Población sustituida | Se pierde el alcance al copiar | Cinco componentes |
-| Porcentaje sin base | Se confunde de qué total | Indicar base y absolutos |
-| «Creció 50 %» por 5 puntos | Confusión de puntos | Decir cuál se usa |
-| Dos copias como dos fuentes | Circularidad | Buscar vías independientes |
-| Redondeo que cambia el sentido | Se arrastra al alza | Conservar el valor y decir «cerca de» |
+| Revisar solo el texto en español | Fluidez engañosa | Cotejo obligatorio con original primero |
+| Falta un párrafo o una viñeta | Omisión silenciosa | Contar elementos antes de leer |
+| Terminología cambiante | Bloques generados por separado | Glosario y búsqueda final |
+| Texto correcto y sin voz | Se corrige palabra a palabra | Reescribir desde el sentido y volver a cotejar |
+| Resolver dudas preguntando a la herramienta | Rapidez | Consultar a la autora o a fuentes |
+| No declarar porque hubo revisión | Creer que la revisión cambia el origen | Seguir la regla aplicable |
+| Plazo calculado sobre la generación | Se ve solo el borrador | Medir la revisión con una muestra |
 
-El más grave es la frase correcta en población equivocada. Todos los números están «bien» y la conclusión es falsa. Se evita escribiendo la población junto a la cifra.
+El error más grave es revisar sin original, porque es indetectable para quien lo comete: la versión queda bonita y el daño está dentro. Si alguien te pide «una lectura rápida del borrador», acuerda qué significa y deja por escrito que no se cotejó.
 
-El segundo es verificar solo lo que te incomoda. Verifica también las cifras que apoyan tu tesis, con más cuidado.
+El segundo es no contar. Cuesta dos minutos y evita publicar un libro al que le falta una advertencia.
+
+### Lo que Paula deja por escrito para el equipo
+
+Terminado el capítulo, Paula redacta una página con las reglas que ese texto le enseñó. El recuento de párrafos, viñetas y cifras va antes que cualquier lectura. Las frases con negaciones, condiciones y verbos de obligación se marcan en el original con color antes de generar nada, para que el cotejo no dependa de la atención del momento. Las dudas sobre nombres de plantas se resuelven con el nombre científico y una fuente, no con la primera equivalencia que aparezca. La lectura en español se hace otro día. Y quien apruebe firma sabiendo qué se revisó.
+
+Añade una advertencia que no es técnica. Cuando el borrador sale bien, da pereza cotejar, y el capítulo de los esquejes salió muy bien salvo en la frase que mandaba lo contrario. Por eso el cotejo no depende de la impresión que deje la primera lectura: se hace siempre que alguien vaya a actuar según el texto.
+
+La página incluye también cuánto tardó cada paso. No para exigir el mismo ritmo a otra persona, sino para que la próxima conversación sobre plazos empiece con horas medidas y no con la duración de la generación, que es la única cifra que todos ven y la que menos dice del trabajo que queda.
 
 ## Autoevaluación
 
-1. ¿Qué cinco componentes debe tener una cifra?
+**1. ¿Por qué se lee primero el original al cotejar?**
 
 <details><summary>Respuesta</summary>
 
-Número, unidad u objeto, población, periodo y lugar o ámbito.
+Para que la frase española, fluida, no fije de antemano lo que se cree que dice el original.
 
 </details>
 
-2. ¿En qué se diferencian medición y estimación?
+**2. ¿Qué errores no puede ver la lectura monolingüe?**
 
 <details><summary>Respuesta</summary>
 
-La medición cuenta o registra con método; la estimación calcula a partir de supuestos y debe tener margen.
+Omisiones y cambios de sentido que producen frases correctas: negaciones perdidas, cifras, modalidad, párrafos ausentes.
 
 </details>
 
-3. ¿Qué es la base de un porcentaje?
+**3. ¿Qué hay que comprobar antes de generar?**
 
 <details><summary>Respuesta</summary>
 
-El total del que se toma la proporción; cambiarlo cambia el significado.
+Derechos para traducir, permiso y condiciones para enviar el texto, y el encargo.
 
 </details>
 
-4. ¿Cuándo difieren mucho media y mediana?
+**4. ¿Por qué guardar el borrador intacto?**
 
 <details><summary>Respuesta</summary>
 
-Cuando hay valores extremos o una distribución muy desigual.
+Permite ver qué se cambió, auditar, medir el trabajo y declarar con exactitud.
 
 </details>
 
-5. ¿Dos webs iguales confirman un dato?
+**5. ¿Cuándo conviene retraducir?**
 
 <details><summary>Respuesta</summary>
 
-No si comparten origen; hace falta una vía independiente.
+Cuando la estructura de la frase está mal planteada y los retoques producen un híbrido, o cuando la voz importa y el borrador la aplana.
 
 </details>
 
-6. ¿Qué significa «no verificable»?
+**6. ¿Qué dice la política de KDP consultada sobre traducciones automáticas revisadas?**
 
 <details><summary>Respuesta</summary>
 
-Que no se localizó origen o apoyo suficiente; no afirma que sea falso.
+Que las traducciones creadas por herramientas de IA son contenido generado y deben informarse, aunque se editen después. Conviene verificar su vigencia.
 
 </details>
 
-7. ¿Qué diferencia hay entre puntos y porcentaje?
+**7. ¿Qué haces con una aparente contradicción del original?**
 
 <details><summary>Respuesta</summary>
 
-Del 10 al 15 % son cinco puntos y un aumento del 50 % relativo.
+Consultar a la autora o editorial de origen, anotar la respuesta y no resolverla en silencio.
 
 </details>
 
-8. ¿Qué debe permitir una hoja de verificación?
+**8. ¿Por qué se vuelve a cotejar lo reescrito?**
 
 <details><summary>Respuesta</summary>
 
-Que otra persona repita la comprobación y llegue a un veredicto con la misma evidencia.
+Porque al buscar naturalidad se pueden perder datos o matices.
 
 </details>
 
@@ -416,72 +409,73 @@ Que otra persona repita la comprobación y llegue a un veredicto con la misma ev
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Verificación | fact-checking | Comprobar afirmaciones antes de publicarlas |
-| Base | base | Total del que se toma un porcentaje |
-| Punto porcentual | percentage point | Diferencia absoluta entre dos porcentajes |
-| Media | mean | Suma dividida por el número de casos |
-| Mediana | median | Valor central al ordenar |
-| Estimación | estimate | Cálculo con supuestos |
-| Margen de error | margin of error | Rango de incertidumbre de una medición |
-| Veredicto | verdict | Conclusión razonada sobre una afirmación |
+| Traducción automática | machine translation | Traducción producida por un sistema sin intervención humana en la generación. |
+| Posedición | post-editing | Revisión y corrección humana de un borrador automático. |
+| Cotejo | bilingual review | Comparación de la traducción con el original segmento a segmento. |
+| Lectura monolingüe | monolingual review | Revisión de la traducción sin mirar el original. |
+| Segmento | segment | Unidad de texto que se compara, normalmente frase o párrafo. |
+| Calco | calque | Estructura o sentido copiado de otra lengua de forma impropia. |
+| Modalidad | modality | Expresión de obligación, consejo, permiso o posibilidad. |
+| Encargo | translation brief | Instrucciones sobre función, lector, variedad y plazos. |
+| Lengua de llegada | target language | Lengua a la que se traduce. |
 
 ## Evidencia y criterio de aceptación
 
-Entrega `hoja-verificacion.md` con diez afirmaciones, cada una con origen, método, fecha y veredicto.
+El artefacto es `flujo-traduccion.md`: el flujo documentado de un capítulo traducido con borrador, cotejo, correcciones y declaración.
 
 Lista de verificación:
 
-- Cada afirmación tiene sus cinco componentes o se dice cuál falta.
-- El origen es la medición o se declara el corte.
-- Las centrales tienen segunda vía o se explica su ausencia.
-- Cada veredicto tiene justificación.
-- La redacción propuesta respeta el alcance.
+- Constan derechos, permiso y encargo.
+- El borrador se conserva sin editar.
+- Hay recuento de elementos en ambas versiones.
+- El cotejo registra tipo y gravedad.
+- La lectura en español fue una pasada separada.
+- La declaración dice herramienta, alcance de la revisión y responsable.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Veredictos sin origen ni método. |
-| Suficiente | Diez afirmaciones con origen, fecha y veredicto. |
-| Sólido | Además, contraste independiente, reescritura y repetición por otra persona. |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cotejo | Parcial o no declarado | Completo y registrado | Con siembra o segunda persona en lo crítico |
+| Lengua | Calcos frecuentes | Texto natural | Voz del original reconocible |
+| Trazabilidad | Solo versión final | Todas las versiones | Permite reconstruir cada decisión |
 
 ## Límites
 
-No es un curso de estadística; para conclusiones que dependan de inferencia o de diseño de estudios, consulta a un especialista. Los datos, organismos, editoriales y cifras del ejemplo son inventados y no deben citarse.
+Este flujo sirve para textos informativos y prácticos cuando hay revisión competente. No es adecuado sin dominio de ambas lenguas, con material confidencial que no pueda salir, ni como vía para publicar en un idioma que nadie del equipo lee. En textos médicos, legales o de seguridad se requiere además revisión especializada.
 
-Las cifras sobre salud, dinero o personas pueden tener consecuencias legales y humanas; la responsabilidad depende de la ley aplicable y esto no es asesoría legal. La inteligencia artificial no verifica: puede producir números verosímiles falsos. Presenta las tablas y gráficos con texto alternativo y sin depender del color.
+La calidad varía mucho entre pares de lenguas, variedades y materias, y cambia con las versiones de las herramientas. Una prueba de hoy no garantiza nada dentro de unos meses.
 
-### Preguntas frecuentes
+Hay un debate real sobre las condiciones de trabajo y de remuneración de la posedición y sobre los textos con que se entrenan los sistemas. En accesibilidad, traduce también textos alternativos y comprueba que las tablas sigan siendo legibles.
 
-**¿Y si no puedo llegar al origen porque está de pago?** Pide el documento a una biblioteca o al autor, o declara que no lo viste y depende de un intermediario.
+### ¿La retrotraducción sirve de control?
 
-**¿Vale redondear?** Sí, si no cambia la conclusión y lo dices («cerca de»). No redondees hacia la tesis.
+Traducir de vuelta puede llamar la atención sobre algunas diferencias, y no prueba fidelidad: un error puede deshacerse en el camino de vuelta. No sustituye al cotejo.
 
-**¿Debo verificar todo?** Todo lo que un lector pueda tomar como hecho; priorizando por importancia y riesgo.
+### ¿Puedo publicar el borrador con un aviso?
 
-**¿Puedo citar una cifra que todos usan aunque no la encuentre?** No como hecho. Si la conversación pública sobre ella es parte de tu tema, descríbela como una cifra que circula sin origen localizado y explica qué buscaste.
-
-**¿Qué hago si un entrevistado me da una cifra?** Trátala como afirmación suya hasta verificarla por otra vía. Puedes escribirla con su atribución («calcula que») siempre que el lector entienda que es su cálculo y no un dato medido.
-
-**¿Conviene publicar la hoja de verificación?** No es obligatorio. Sí es buena práctica conservarla y ofrecer a la editorial o a un lector interesado el origen de cualquier dato; en libros de divulgación, un apartado breve sobre las fuentes genera confianza.
+El aviso no repara una instrucción invertida. Si el lector puede sufrir un daño o una pérdida, no se publica sin revisar.
 
 ## Fuentes
 
-- International Fact-Checking Network, Código de principios. Qué respalda: el uso de fuentes primarias cuando es posible y el contraste de afirmaciones clave con más de una fuente, además de la transparencia sobre el método. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
-- Darrell Huff, How to Lie with Statistics. Qué respalda: errores frecuentes con medias, porcentajes y gráficos. (sugerida, no consultada en esta versión)
-- Full Fact, guías de verificación. Qué respalda: el rastreo de cifras hasta su origen. (sugerida, no consultada en esta versión)
-- Craig Silverman (coord.), Verification Handbook. Qué respalda: el registro de cada comprobación. (sugerida, no consultada en esta versión)
-- Documentos de método de las encuestas u organismos que cites. Qué respalda: definiciones, muestras y limitaciones de cada dato. (sugerida, no consultada en esta versión)
+- Amazon Kindle Direct Publishing, ayuda «Content Guidelines», sección sobre contenido de inteligencia artificial. Qué respalda: que las traducciones creadas por IA se tratan como contenido generado que se informa (oficial, consultada el 2026-12-26).
+- ISO 18587, servicios de traducción: posedición de traducción automática. Qué respalda: que existen requisitos normalizados para la posedición (sugerida, no consultada en esta versión).
+- ISO 17100, requisitos para servicios de traducción. Qué respalda: la revisión por una segunda persona como práctica del servicio (sugerida, no consultada en esta versión).
+- Umberto Eco, *Decir casi lo mismo*. Qué respalda: la traducción como negociación de sentido y efecto (sugerida, no consultada en esta versión).
+- Convenio de Berna para la Protección de las Obras Literarias y Artísticas. Qué respalda: el derecho de autorizar traducciones (sugerida, no consultada en esta versión).
+- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: supervisión humana y diversidad lingüística (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Ya sabes comprobar un dato. Las clases siguientes aplican todo el método a tipos de libro concretos. Documentación para novela histórica muestra qué verificar cuando la trama es inventada, e Investigación para no ficción trata cómo sostener un argumento entero en evidencia. Más adelante, Trazabilidad: de la nota al texto final ligará cada veredicto con la frase publicada.
+Los fundamentos están en Localización, traducción e internacionalización, en especial Traducción con IA: límites y revisión humana y Revisión de traducción y cotejo. El registro continúa en Registro de procedencia de intervenciones y la declaración en Políticas de plataformas sobre IA.
+
+El siguiente paso es Imagen y portada con IA. Pasas del texto a lo visual, donde no hay original con el que cotejar y los errores, como una mano imposible o una letra deforme, conviven con preguntas de derechos.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.09](../../33/09/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.11 →](../../33/11/README.md)**
+**[← Clase 33.09](../../33/09/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.11 →](../../33/11/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

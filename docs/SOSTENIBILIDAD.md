@@ -71,16 +71,16 @@ El libro físico consume papel, tintas, energía y transporte, y genera residuos
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 48 · Ética, sostenibilidad y responsabilidad editorial](../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md).
-- [Parte 25 · Tipografía, diseño y producción física](../partes/25-tipografia-diseno-y-produccion-fisica.md).
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md).
+- [Parte 49 · Ética, sostenibilidad y responsabilidad editorial](../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md).
+- [Parte 26 · Tipografía, diseño y producción física](../partes/26-tipografia-diseno-y-produccion-fisica.md).
+- [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md).
 - Clases recomendadas:
-  - [25.22 · Sostenibilidad: papel, tintas y logística](../classes/25/22/README.md)
-  - [23.17 · POD versus tirada](../classes/23/17/README.md)
-  - [39.15 · Trazabilidad y sostenibilidad logística](../classes/39/15/README.md)
-  - [48.09 · Sostenibilidad ambiental del libro](../classes/48/09/README.md)
-  - [48.10 · Condiciones laborales en la cadena editorial](../classes/48/10/README.md)
-  - [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md)
+  - [26.22 · Sostenibilidad: papel, tintas y logística](../classes/26/22/README.md)
+  - [24.17 · POD versus tirada](../classes/24/17/README.md)
+  - [40.15 · Trazabilidad y sostenibilidad logística](../classes/40/15/README.md)
+  - [49.09 · Sostenibilidad ambiental del libro](../classes/49/09/README.md)
+  - [49.10 · Condiciones laborales en la cadena editorial](../classes/49/10/README.md)
+  - [38.10 · Gestión de inventario y devoluciones](../classes/38/10/README.md)
 
 ## 👥 Roles relacionados
 

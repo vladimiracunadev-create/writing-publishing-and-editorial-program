@@ -1,362 +1,389 @@
 <div align="center">
 
-# 📗 Clase 40.14 — Publicidad paga: Amazon Ads, Meta y otras
+# 📗 Clase 40.14 — Datos de ventas: fuentes y uso
 
-**Bloque 40 · Marketing del libro y comunidad · clase 14 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 14 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.13](../../40/13/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.15 →](../../40/15/README.md)**
+**[← Clase 40.13](../../40/13/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.15 →](../../40/15/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-De Público objetivo y posicionamiento traes la descripción de tu lector y tus comparables. De Sinopsis, solapas y textos de venta, la frase gancho y los textos cortos que ahora tendrás que condensar todavía más. De Sitio web y SEO, la página a la que puedes enviar tráfico. De La editorial como empresa y de Autor profesional y negocio, la costumbre de saber cuánto te queda por cada ejemplar vendido. Esta clase se apoya en todo eso porque la publicidad no arregla nada: solo lleva gente hacia lo que ya existe.
+En Gestión de stock y reimpresiones usaste ventas netas mensuales para decidir cuándo imprimir. Aquellas cifras estaban ya ordenadas. En la vida real llegan de lugares distintos, en formatos distintos, con semanas o meses de retraso y con definiciones que no coinciden. Antes de sacar conclusiones hay que reunirlas y saber cuánto merecen confianza.
 
-El caso es inventado. Rosa Quiroga ha publicado por su cuenta *La huerta del balcón*, un libro práctico para cultivar verduras en espacios pequeños. Lleva tres meses a la venta, tiene una ficha correcta, unas pocas reseñas de lectores reales y ventas muy lentas. Un domingo lee que «con anuncios se disparan las ventas», carga una tarjeta en una plataforma, escribe treinta palabras sueltas y deja un presupuesto diario sin fecha de fin. Diez días después ha gastado más de lo que ha ingresado y no sabe qué pasó. Te pide que la ayudes a rehacer la prueba con cabeza.
+El caso es ficticio: la editorial Faro Chico recibe en el mismo mes un reporte trimestral del distribuidor, una exportación de su tienda web, una planilla de un marketplace, una nota escrita a mano de la feria y un correo de un vivero. Quiere saber cuántos ejemplares de *Huertos en poco espacio* se vendieron y por dónde. Las cifras son inventadas.
 
-Vas a producir `plan-campana-prueba.md`, con presupuesto, segmentación, dos anuncios y criterio de parada, y `registro-campana.csv`, donde anotarás cada día o cada semana lo que gastas y lo que obtienes. Si no vas a gastar dinero real, harás el ejercicio completo con cifras ficticias: la lógica es la misma y no cuesta nada equivocarse sobre el papel.
+Vas a producir `ventas-unificadas.csv` y `notas-calidad.md`: un reporte unificado de ventas por canal para un título con notas sobre la calidad de los datos.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar con tus palabras qué es una subasta publicitaria y por qué no gana siempre quien más ofrece.
-2. Calcular el margen por ejemplar y el gasto máximo que puedes permitirte por cada venta.
-3. Elegir entre segmentación por búsqueda, por libros afines y por intereses según tu libro.
-4. Escribir dos anuncios que difieran en una sola variable y que no prometan lo que el libro no da.
-5. Redactar, antes de gastar, una regla de parada con cifras y fechas.
-6. Leer los datos de una campaña distinguiendo lo que muestran de lo que solo sugieren.
-
-No se te pide dominar una plataforma concreta. Las pantallas, los nombres de los botones, las tarifas y las políticas cambian con frecuencia, y cualquier detalle de ese tipo se verifica vigente antes de usarlo. Se te pide entender el mecanismo, que cambia mucho menos.
+1. Identificar las fuentes de datos de ventas y qué mide cada una.
+2. Distinguir ventas al canal, ventas al lector, ingresos cobrados y devoluciones.
+3. Unificar reportes distintos en una tabla con un esquema común.
+4. Detectar errores de calidad: duplicados, desfases, identificadores mezclados y huecos.
+5. Conciliar datos de ventas con pagos y existencias.
+6. Presentar resultados con sus límites y evitar conclusiones que los datos no sostienen.
 
 ## Por qué importa
 
-La publicidad paga es la única parte del marketing del libro en la que puedes perder dinero deprisa mientras duermes. Un boletín mal escrito cuesta una tarde; una campaña sin tope puede costar el ingreso de meses. A la vez, es una de las pocas formas de poner un libro delante de personas que no te conocen, sin depender de que alguien quiera recomendarte. Por eso conviene mirarla sin entusiasmo ni rechazo, como una herramienta con un precio y un riesgo.
+Una editorial decide reimprimir, promocionar, mantener un canal o pagar regalías a partir de cifras. Si la cifra mezcla envíos a tiendas con compras de lectores, la decisión puede ser errónea en ambas direcciones. Si un reporte se cargó dos veces, el canal parece un éxito. Si falta el último trimestre de una tienda, parece un fracaso.
 
-Hay además una razón de honestidad. Un anuncio es un texto de venta comprimido, y la tentación de exagerar aumenta cuando quedan pocos caracteres. «El mejor libro sobre huertos» no se puede sostener; «cultiva tomates, lechugas y aromáticas en un balcón de dos metros» describe lo que el libro contiene, si de verdad lo contiene.
+Los datos de ventas tienen una propiedad incómoda: parecen exactos porque son números. Un número de dos decimales con una definición confusa engaña más que una estimación declarada. El trabajo de esta clase es más de disciplina que de fórmulas.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Subasta | Varias ofertas compiten por un mismo espacio | Explica por qué el precio por clic no es fijo |
-| Margen | Lo que ingresas menos lo que cuesta cada ejemplar | Marca el límite de lo que puedes gastar por venta |
-| Segmentación | Criterio para decidir quién ve el anuncio | Evita pagar por personas que no leerían el libro |
-| Anuncio | Mensaje que provoca o no un clic | Es la parte que tú controlas por completo |
-| Regla de parada | Condición escrita antes de gastar | Protege contra el «un poco más, a ver» |
-| Atribución | Criterio con que se asigna una venta a un anuncio | Determina cuánto puedes creer en el informe |
+| Fuente | Quién registra y con qué método | Define qué puede y no puede decir |
+| Definición | Qué se cuenta como venta | Evita sumar cosas distintas |
+| Periodo | Fechas cubiertas y de llegada | Explica desfases |
+| Unificación | Esquema común e identificadores | Permite comparar canales |
+| Calidad | Huecos, errores y estimaciones | Determina cuánto confiar |
 
 ## La idea, paso a paso
 
-### Qué compras cuando pagas publicidad
+### De dónde salen los números
 
-Cuando pagas un anuncio no compras ventas. Compras la posibilidad de que un mensaje aparezca ante alguien. Si la persona lo ve y no hace nada, has comprado una impresión. Si pulsa, has comprado un clic. Si además compra el libro, has obtenido una venta, pero eso ya no lo decide la plataforma sino la persona, la ficha, el precio, la portada y el momento.
+Las fuentes habituales son cinco. El **distribuidor**, con envíos, devoluciones y liquidaciones. Las **librerías** que venden en consignación, que informan lo vendido. Las **plataformas** y marketplaces, con reportes propios, incluidas las digitales. La **venta directa**, de la tienda web y de eventos. Y **servicios de seguimiento de mercado**, que en algunos países recogen ventas de puntos de venta adheridos y venden informes; BookScan es un nombre conocido en algunos mercados. Su cobertura es parcial, depende de qué tiendas participan y de cuánto cuesta acceder, y no todos los países tienen un servicio así.
 
-Piensa en una cadena con cuatro eslabones: mostrar, atraer, convencer y entregar. El anuncio trabaja sobre los dos primeros. La ficha del libro trabaja sobre el tercero. La disponibilidad trabaja sobre el cuarto. Si el libro figura como agotado o tarda semanas en llegar, el anuncio más brillante paga clics que terminan en nada.
+Ninguna fuente es la verdad completa. El distribuidor sabe lo que salió hacia tiendas, no siempre lo que compraron los lectores. La tienda web sabe quién compró, pero solo por su canal. El servicio de mercado ve ventas al público en sus puntos, pero no la venta en una feria o en un taller.
 
-De aquí sale la primera regla práctica: antes de anunciar, revisa que la cadena esté entera. Abre la página a la que enviarás a la gente desde un teléfono. Comprueba portada, precio, formatos, sinopsis, muestra de lectura y botón de compra. Rosa descubrió que su ficha mostraba una sinopsis antigua, con el subtítulo de un borrador. Había pagado diez días de visitas hacia un texto que no describía su libro.
+### La pregunta antes que el dato
 
-### La subasta, explicada sin misterio
+Reunir todo lo disponible es tentador y poco útil. Empieza por escribir qué decisión quieres tomar y qué pregunta la desbloquea. «¿Reimprimo antes de la primavera?» necesita ventas netas recientes y disponibilidad. «¿Sigo en el marketplace?» necesita ingreso neto y horas por venta. «¿Qué le pago a la autora?» necesita las ventas en la base que dice el contrato. Cada pregunta pide columnas distintas y un grado de exactitud distinto.
 
-La mayoría de las plataformas publicitarias reparten sus espacios mediante subastas automáticas. Cada vez que hay un hueco disponible, el sistema compara los anuncios que podrían ocuparlo y elige uno. Tú no estás presente: fijas de antemano cuánto estás dispuesto a pagar y el sistema puja por ti.
+Con la pregunta escrita, sabes qué fuente falta y cuánto vale conseguirla. Quizá la respuesta cambie poco con el dato que no tienes, y entonces puedes decidir sin él, declarándolo. O quizá toda la decisión dependa de saber cuántos ejemplares hay en librerías, y entonces vale la pena llamar a tres tiendas. La disciplina de preguntar antes evita tablas enormes que nadie mira.
 
-La idea importante es que la puja no lo decide todo. La guía de Amazon Ads para autores indica que la puja y la relevancia del anuncio para la búsqueda del lector determinan juntas si el anuncio se muestra. Otras plataformas describen mecanismos parecidos, en los que pesa también la estimación de que la persona reaccione. No conoces la fórmula exacta ni la necesitas. Necesitas entender la consecuencia: un anuncio poco relacionado con lo que la persona busca puede no mostrarse aunque pujes mucho, o mostrarse caro y sin resultado.
+Anota también qué resultado te haría cambiar de idea. Si ningún número posible cambiaría tu decisión, estás buscando confirmación y no información.
 
-Un ejemplo. Rosa incluyó en su primera campaña la palabra «jardín». Quien busca «jardín» puede querer muebles de exterior, una novela con esa palabra en el título o un manual de paisajismo para grandes fincas. Su libro habla de macetas en un balcón. La palabra es amplia, hay mucha competencia por ella y casi ninguna de esas personas es su lectora. En cambio, «cultivar tomates en maceta» la buscará menos gente, pero casi toda quiere lo que ella ofrece.
+### Fuente por fuente: qué preguntar
 
-El contraejemplo también enseña. No toda búsqueda muy específica sirve: si escribes una frase tan larga que nadie la teclea, el anuncio no se muestra nunca. No gastas, lo cual no es grave, pero tampoco aprendes. La prueba consiste en encontrar expresiones lo bastante concretas para que sean tuyas y lo bastante comunes para que alguien las use.
+Cuando recibas por primera vez un reporte, pregunta lo que evita malentendidos. ¿Qué eventos registra: pedidos, envíos, facturas o entregas? ¿Incluye cancelaciones y reembolsos? ¿Las devoluciones aparecen en negativo en el mismo periodo o en otro? ¿Los importes son con o sin impuestos, antes o después de comisiones? ¿En qué moneda y con qué tasa? ¿Qué periodo cubre y cuándo se emite? ¿Pueden corregirse periodos ya informados, y cómo lo sabré?
 
-### Cómo se cobra
+Guarda las respuestas en el diccionario de datos, con la fecha y el nombre de quien contestó. Cuando cambie el formato, sabrás qué preguntar de nuevo. Los cambios silenciosos de formato son una fuente clásica de errores: una columna que se mueve, un importe que pasa a incluir impuestos o una fecha que cambia de orden entre día y mes.
 
-En el modelo de **coste por clic** pagas cuando alguien pulsa el anuncio. Es el modelo que la guía de Amazon Ads describe para los anuncios de productos patrocinados. En el modelo de **coste por mil impresiones** pagas por las veces que el anuncio se muestra, pulsen o no. Algunas redes permiten elegir qué quieres que optimicen: clics, visualizaciones, visitas a tu sitio.
+### Tres cosas que no son lo mismo
 
-La diferencia tiene consecuencias. Si pagas por clic, un anuncio que nadie pulsa no te cuesta dinero, pero tampoco sirve. Si pagas por impresiones, un anuncio flojo te cuesta lo mismo que uno bueno. Para una primera prueba con poco dinero, pagar por clic suele ser más fácil de entender, porque cada gasto corresponde a una acción visible.
+![Comparación entre ventas al canal, ventas al lector e ingresos cobrados, tres mediciones que no coinciden](../../../assets/diagramas/clases/40-14-3.svg)
 
-Dos palabras más. **Puja** es lo máximo que ofreces por un clic o por un millar de impresiones. **Presupuesto** es el tope que la campaña puede gastar en un día o en total. Son cosas distintas y conviene fijar ambas. Una puja baja con presupuesto sin límite sigue siendo una campaña sin límite. Lee además en las condiciones de la plataforma cómo se aplica el presupuesto diario, porque algunas permiten que un día concreto se gaste algo más y lo compensen otro día; verifica la regla vigente.
+La comparación separa tres medidas. La **venta al canal**, en inglés *sell-in*, es lo que la editorial o distribuidor envía y factura a quien revende. La **venta al lector**, *sell-out*, es lo que el comprador final se lleva. El **ingreso cobrado** es el dinero que entró, con descuentos, comisiones y plazos. Sostiene que sumar o comparar las tres sin decirlo conduce a errores. No implica que siempre se puedan medir: muchas editoriales no tienen ventas al lector en librerías.
 
-### La aritmética que no puedes saltarte
+**Ejemplo.** En marzo, el distribuidor envía 200 ejemplares a tiendas. Los lectores compran 60. El dinero del distribuidor llega en junio por los 200 facturados, menos retornos posteriores. Quien escriba «vendimos 200 en marzo» ha dicho algo falso sobre los lectores.
 
-Antes de abrir ninguna plataforma, haz una cuenta en papel. Todas las cifras que siguen son inventadas y sirven solo para mostrar el método.
+### Quién registra y para qué
 
-Rosa vende el libro en papel a 18 unidades de su moneda. De esa cifra, la tienda retiene su parte y hay un coste de impresión. Supón que a ella le quedan 6 por ejemplar. Ese es su **margen unitario**: el dinero que de verdad entra con cada venta, antes de impuestos y antes de publicidad.
+Cada fuente fue creada para resolver un problema distinto del tuyo, y eso explica sus rarezas. El sistema del distribuidor existe para facturar y despachar: por eso habla de pedidos, facturas y abonos. La caja de una librería existe para cobrar y reponer: registra una venta en el momento, quizá sin guardar el formato exacto si nadie lo escanea bien. La plataforma digital existe para liquidar a muchos proveedores: resume por periodos y aplica sus propias definiciones de devolución. La hoja de la feria existe para no perder la caja del día.
 
-Si para vender un ejemplar mediante anuncios gasta 4, le quedan 2. Si gasta 6, ha trabajado gratis. Si gasta 9, paga 3 por el privilegio de vender. Ese número, el gasto publicitario dividido entre las ventas atribuidas, se llama **coste por venta** o coste de adquisición.
+Comprender el propósito de cada registro te ayuda a anticipar lo que le falta. Si un sistema no fue pensado para saber quién compró, no le pidas ese dato. Si un registro se llena a mano en un momento de mucho público, espera errores en los minutos de más movimiento y compáralo con el efectivo y con las existencias. Ningún canal miente por informar menos de lo que quisieras; informa lo que su tarea exige.
 
-Ahora añade los clics. Si cada clic cuesta 0,30 y de cada veinte personas que entran una compra, el coste por venta es 0,30 multiplicado por 20, es decir, 6. Justo el margen: no gana ni pierde. Para ganar necesita clics más baratos, una ficha que convenza a más gente o un margen mayor.
+Cuando diseñes tu propio registro, por ejemplo el de ferias, piensa al revés: qué preguntarás en tres meses. Fecha, título, formato, precio cobrado y medio de pago suelen bastar. Añadir diez columnas que nadie llenará bajo presión produce datos peores que pedir cinco bien.
 
-Fíjate en lo que revela esta cuenta. La proporción de visitantes que compran, llamada **conversión**, pesa tanto como el precio del clic. Si la ficha mejora y compra una de cada diez personas, el coste por venta baja a 3 sin tocar la campaña. Por eso, cuando una campaña pierde dinero, el primer sospechoso no siempre es la puja.
+### Las devoluciones en el dato
 
-Hay excepciones legítimas. Si el libro es el primero de una serie, parte de quienes lo compran pueden comprar después los siguientes, y entonces puedes aceptar perder un poco en el primero. Si vendes un curso o una consulta asociados al libro, el ejemplar es una puerta. Pero esas cuentas solo valen si tienes datos propios sobre cuántos pasan al segundo paso. «Seguro que después compran más» no es un dato.
+Las devoluciones restan, pero pueden aparecer en un periodo distinto al del envío. Si en mayo llegan 40 devoluciones de envíos de febrero, las ventas netas de mayo pueden ser negativas. No es un error: es el efecto de registrar el retorno cuando ocurre. Para analizar el comportamiento del título conviene, cuando los datos lo permiten, asociar el retorno al envío original.
 
-### La segmentación: a quién le hablas
+### Los regalos, las muestras y lo que no es venta
 
-Segmentar es decidir quién puede ver el anuncio. Hay tres familias principales, y la figura final de esta clase las compara. La primera parte de lo que la persona **busca**: eliges palabras o expresiones y el anuncio aparece cuando alguien las escribe. La segunda parte de lo que la persona **está mirando**: eliges libros o categorías y el anuncio aparece en sus páginas. La tercera parte de **quién es o qué le interesa**, según lo que la red social infiere de su actividad.
+No todo ejemplar que sale es una venta. Los de prensa, los de cortesía a la autora, las muestras a librerías, los que van a concursos y los dañados salen del stock sin ingreso. Si se registran como ventas, inflan la demanda y quizá las regalías; si no se registran, el inventario no cuadra. Dales un motivo propio en la tabla y súmalos aparte.
 
-La guía de Amazon Ads para autores distingue una modalidad automática, en la que el sistema decide a partir de los datos del libro, y dos manuales, por palabras clave y por productos. La automática sirve para descubrir búsquedas que no habrías imaginado; las manuales sirven para concentrar el gasto en lo que ya sabes. Una secuencia razonable es empezar con una automática de tope bajo, leer qué búsquedas trajeron clics y después mover las buenas a una campaña manual.
+Lo mismo vale para los paquetes. Si vendes tres libros juntos con un precio único, ¿cómo reparte el ingreso el reporte? Define una regla, por ejemplo proporcional a los precios de cada título, y aplícala siempre. Anota que es una convención y no un hecho. Cambiar la regla a mitad de año hace que un título parezca subir o bajar sin que nada haya ocurrido.
 
-En las manuales aparece además el **tipo de concordancia**, que regula cuánto debe parecerse la búsqueda del lector a tu expresión. Cuanto más estricta, menos apariciones y más precisas; cuanto más abierta, más apariciones y más ruido. Los nombres y el comportamiento exacto de cada tipo varían, así que léelos en la ayuda vigente antes de elegir.
+### El esquema común
 
-Para una red social, el razonamiento cambia. La persona no está buscando un libro: está mirando fotos de amigos o videos. Tu anuncio interrumpe. Eso exige un mensaje que se entienda en un segundo y una imagen que se reconozca en pantalla pequeña. La intención de compra suele ser menor que en una tienda, y conviene contarlo en las expectativas.
+Para unir fuentes necesitas un **esquema**, una lista de columnas iguales para todas. Uno mínimo: canal, subcanal o punto de venta, identificador, título, formato, periodo de la venta, fecha de recepción del reporte, unidades enviadas, unidades vendidas al lector, unidades devueltas, importe bruto, descuento o comisión, importe neto, moneda, fuente y nota de calidad. No todas las fuentes llenan todas las columnas. Un espacio vacío significa «no lo informa», no «cero»; esa diferencia debe respetarse.
 
-### Los comparables como punto de partida
+Define cada columna en un **diccionario de datos**: qué es, en qué unidad, cómo se calcula. Si «fecha» a veces es la del pedido y a veces la del pago, la tabla miente.
 
-En la segmentación por libros afines, tus comparables de Público objetivo y posicionamiento se convierten en objetivos. Elige obras que tu lector haya podido leer y que el tuyo complemente. Rosa escogió manuales de cultivo en maceta y libros sobre vida sostenible en pisos pequeños.
+### El identificador
 
-Evita dos tentaciones. La primera es apuntar solo a los superventas del tema: tienen mucha competencia y sus visitantes buscan precisamente ese libro. La segunda es apuntar a obras que no tienen nada que ver porque venden mucho. Pagarás visitas de personas que no quieren lo tuyo.
+El **identificador** permite unir. Para libros impresos y digitales, el ISBN por formato es la clave natural. Las plataformas pueden usar códigos propios, así que necesitas una tabla de equivalencias. Unir por título es frágil: una tilde, un subtítulo o una edición nueva bastan para duplicar o confundir. La clase Metadatos, identificadores y descubribilidad explica cómo mantener estos datos.
 
-Ten presente también que usar el nombre de otra persona o de otra obra en el **texto** del anuncio es un asunto distinto de usarlo como criterio de segmentación. Muchas plataformas restringen lo primero, y además pueden entrar en juego marcas y normas de competencia. Depende de la ley aplicable y de la política vigente; no es asesoría legal.
+### Nombres que cambian
 
-### El anuncio: pocas palabras y una promesa cumplible
+Los canales escriben títulos, autores y tiendas de muchas maneras. «Mardones, E.», «Elisa Mardones» y «ELISA MARDONES» son la misma persona; «La Ventana Verde» y «Ventana Verde Libros», quizá la misma tienda. Crea tablas de equivalencias: una para productos, una para puntos de venta, una para canales. Cada vez que aparezca una variante nueva, decide, anótala y no la corrijas solo en la celda.
 
-Un anuncio tiene una tarea modesta: hacer que la persona adecuada pulse y que la inadecuada siga de largo. Lo segundo es tan valioso como lo primero cuando pagas por clic. Si tu texto es vago y atractivo, atraerás curiosos que no comprarán y pagarás cada uno.
+Ese trabajo parece menor y es el que hace que los totales sean estables. Sin él, una tienda aparece partida en dos, con la mitad de las ventas cada una, y el canal parece más pequeño o más disperso de lo que es. Al revisar, desconfía de cualquier nombre que aparezca solo una vez.
 
-Compara estas dos versiones, escritas para el caso:
+### Unificar, paso a paso
 
-> «El libro que cambiará tu vida verde. Descúbrelo ya.»
+![Secuencia de cinco pasos para unificar reportes de ventas: guardar el original, mapear columnas, limpiar, conciliar con el dinero y documentar la calidad](../../../assets/diagramas/clases/40-14-2.svg)
 
-> «Tomates, lechugas y hierbas en un balcón pequeño. Calendario de siembra y macetas paso a paso.»
+La secuencia insiste en guardar el original antes de tocar nada. Sostiene que toda corrección debe poder rastrearse. No elimina la necesidad de preguntar al canal cuando un dato no se entiende.
 
-La primera no dice qué es, promete algo imposible de comprobar y podría anunciar cualquier cosa. La segunda dice para quién es, qué contiene y en qué formato. Quien no tenga balcón no pulsará, y eso está bien.
+**Guardar el original** con un nombre como `distribuidor_2026-T2.xlsx` en una carpeta que no se edita. **Mapear** cada columna del original a la del esquema, con una nota de las que no tienen equivalente. **Limpiar**: convertir fechas a un formato único, quitar filas de totales que se sumarían dos veces, unificar identificadores, revisar signos de las devoluciones y monedas. **Conciliar** con pagos y stock. **Anotar** la calidad.
 
-En una tienda, a menudo el anuncio es la propia portada con título, precio y valoración. Ahí el margen de redacción es mínimo y la portada hace casi todo el trabajo. Si la portada no se lee en miniatura, ningún ajuste de puja lo compensará: vuelve a Título, subtítulo y portada como marketing.
+### Monedas e impuestos
 
-### Probar una cosa cada vez
+Las ventas en otra moneda necesitan una **tasa de cambio**. Puedes usar la del día de la venta, la promedio del periodo o la efectiva del pago, que es la única que coincide con el banco. Elige según la pregunta y escribe cuál. Si conviertes con la tasa del día y concilias contra lo que llegó al banco, las diferencias serán parcialmente cambiarias y conviene no perseguirlas como si fueran errores.
 
-Publicar dos anuncios sirve para aprender algo. Para que aprendas, deben diferir en **una sola** variable: el texto, la imagen o el público. Si cambias las tres y uno funciona mejor, no sabrás por qué.
+Con los impuestos sucede algo parecido. Un canal puede informar el precio con impuesto incluido y otro sin él. Para comparar, lleva todo a importe sin impuestos, y guarda también el dato original. Las retenciones en origen que aplican algunas plataformas extranjeras reducen lo que recibes sin reducir la venta: regístralas en una columna propia, porque su tratamiento contable puede ser distinto. Pregunta a un contador cómo deben registrarse en tu país.
 
-Rosa probó dos textos con la misma portada y la misma segmentación. El anuncio A hablaba de «ahorrar en la compra»; el B, de «cosechar en poco espacio». Tras la prueba, B tuvo más clics en proporción a sus apariciones. ¿Demuestra que la gente no quiere ahorrar? No. Demuestra que, en esa plataforma, con ese público y en esas fechas, el segundo texto atrajo más pulsaciones. Es una pista para la siguiente prueba, no una ley.
+### El punto de partida sin historia
 
-Además, con pocos datos las diferencias pueden ser azar. Si A tiene tres clics y B tiene cinco, no hay nada que concluir. No existe un número mágico, pero sí una actitud: cuanto más pequeña la muestra, más prudente la frase con la que la resumes.
+El primer trimestre de un título es el más difícil de leer. No hay con qué comparar, parte de las unidades está en camino a las tiendas y las devoluciones todavía no empiezan. En ese momento conviene mirar señales que no son ventas cerradas: reposiciones pedidas, preguntas de librerías, ejemplares que salieron en actividades y visitas a la ficha, si tu tienda las muestra. Ninguna equivale a una venta, así que van en una sección aparte del reporte, con su nombre propio. Marca además que todo el periodo es provisional y fija la fecha en que volverás a leerlo con las primeras devoluciones ya registradas. Quien reciba ese informe temprano sabrá que describe un comienzo y no un resultado.
 
-### La regla de parada
+### Desfases
 
-Escribe antes de empezar en qué condiciones apagarás la campaña. Si lo decides sobre la marcha, decidirá la esperanza. Una regla útil tiene tres partes: un tope total de gasto, un plazo y un umbral de rendimiento.
+Un dato tiene dos fechas: cuándo ocurrió la venta y cuándo lo supiste. Los reportes llegan con retraso, y algunos se corrigen después. Si comparas canales hoy, uno puede tener datos hasta el mes pasado y otro hasta hace cuatro. Muestra en la tabla hasta qué fecha llega cada canal. No compares periodos incompletos como si fueran iguales.
 
-Ejemplo ficticio para Rosa: «Tope total de 90. Duración máxima de 21 días. Si al gastar 45 no hay ninguna venta atribuida, pauso y reviso la ficha. Si el coste por venta acumulado supera 8 al llegar a 60, paro. Si es igual o menor que 5, puedo renovar con el mismo tope, sin subirlo».
+### Reproducir la tabla desde cero
 
-Observa que la regla contempla qué hacer cuando no hay ventas, cuando las hay caras y cuando las hay rentables. No deja ningún caso a la improvisación. Y prohíbe la reacción más habitual ante un mal resultado, que es subir el presupuesto para «dar tiempo al algoritmo».
+Una buena prueba de que tu trabajo es confiable es poder rehacerlo. Si mañana borraras la tabla unificada, ¿podrías reconstruirla igual desde los originales? Para lograrlo, escribe los pasos en orden: qué archivo se importa, qué filas se quitan, qué equivalencias se aplican, qué fórmulas calculan los netos. No hace falta programar; una lista numerada y las tablas de equivalencias alcanzan.
 
-![Secuencia de seis pasos de una campaña de prueba: tope de gasto, meta, segmentación, anuncios, lectura de datos y decisión de parar o seguir](../../../assets/diagramas/clases/40-14-1.svg)
+Cuando corrijas algo a mano, anota la celda, el valor anterior, el nuevo, la fuente de la corrección y la fecha. Una hoja de «cambios» evita que dentro de un año alguien, tú incluido, se pregunte por qué la feria tiene 60 si la nota decía 62. Además permite deshacer una corrección que resultó equivocada.
 
-La figura muestra la campaña como una secuencia que empieza por el dinero que puedes perder y termina en una decisión. Lo que sostiene es que la parada no es un fracaso añadido al final, sino una pieza que se diseña desde el principio. Deja de valer si la tomas como lineal: en la práctica volverás a los pasos anteriores varias veces, y cada vuelta debe tener su propio tope.
+### Controles que avisan antes
 
-### Atribución: qué venta es de quién
+No hace falta revisar fila por fila cada vez. Unos pocos controles automáticos en la hoja detectan la mayoría de los tropiezos: el total de cada reporte importado debe coincidir con el total que trae el original; no puede haber dos filas con el mismo canal, identificador, periodo y fuente; ningún identificador debe quedar sin equivalencia; las unidades vendidas no pueden ser negativas salvo en filas marcadas como devolución; y la fecha de la venta no puede ser posterior a la de recepción del reporte. Cuando un control falla, la fila se marca y se revisa antes de sumar. Con estas cinco reglas, un error de carga aparece el mismo día y no en la reunión en la que alguien pregunta por qué las cifras no cuadran.
 
-El informe de una plataforma dice cuántas ventas «atribuye» a tu anuncio. La atribución es una convención: la plataforma decide que una compra hecha dentro de cierto plazo después de un clic cuenta para la campaña. Ese plazo y esa regla varían, y conviene leerlos.
+### Calidad de los datos
 
-Esto produce dos errores opuestos. Puede contarse como fruto del anuncio una compra que habría ocurrido igual, por ejemplo la de alguien que ya te seguía y pulsó el anuncio por comodidad. Y pueden no contarse ventas que sí provocó, como la de quien vio el anuncio y compró el libro en una librería de su barrio.
+Revisa cinco cosas. **Completitud**: ¿faltan periodos o tiendas? **Unicidad**: ¿hay filas duplicadas? **Consistencia**: ¿las unidades coinciden con las existencias? **Exactitud**: ¿los importes cuadran con el precio y el descuento? **Actualidad**: ¿de cuándo es el dato? Asigna a cada canal una nota simple, como alta, media o baja, con la razón.
 
-Por eso conviene mirar dos cosas a la vez: lo que dice el informe y lo que pasa con tus ventas totales. Si el informe muestra diez ventas y tus ventas totales no se mueven respecto a las semanas anteriores, sospecha. La guía de Amazon Ads menciona un indicador que compara el gasto publicitario con las ventas totales, no solo con las atribuidas, precisamente para mirar el conjunto. Lo trabajarás a fondo en Medición de campañas.
+![Capas anidadas que muestran cómo un hecho de venta pasa por registro, reporte del canal, unificación e interpretación antes de ser una conclusión](../../../assets/diagramas/clases/40-14-1.svg)
 
-### Leer los datos sin engañarte
+Las capas recuerdan que cada paso puede distorsionar lo que ocurrió. La consecuencia es que la interpretación, la capa más interior, hereda todos los errores anteriores. No mide cuánto se pierde en cada paso: eso solo lo muestra la conciliación.
 
-Los datos básicos de casi cualquier campaña son impresiones, clics, gasto y ventas atribuidas. De ellos salen tres cocientes. La **proporción de clics** divide clics entre impresiones y habla del anuncio y del público. El **coste por clic** divide gasto entre clics y habla de la subasta. La **conversión** divide ventas entre clics y habla sobre todo de la ficha y del precio.
+### Calidad con ejemplos
 
-![Cuatro cuadrantes que cruzan muchos o pocos clics con muchas o pocas ventas para saber qué parte de la cadena revisar en cada caso](../../../assets/diagramas/clases/40-14-2.svg)
+La completitud falla cuando falta un mes: por ejemplo, el marketplace informa abril y junio, no mayo. La unicidad falla cuando se carga dos veces el mismo archivo. La consistencia falla cuando el canal informa 60 ventas y del stock salieron 45. La exactitud falla cuando 18 ejemplares a un neto de 6.000 aparecen con un importe de 81.000. La actualidad falla cuando el último dato de un vivero es de hace cinco meses y se usa como si fuera de hoy.
 
-Los cuatro cuadrantes muestran que un mismo mal resultado puede venir de sitios distintos y que cada uno pide un arreglo diferente. La conclusión es que no se responde a todo subiendo la puja. El límite es que la matriz separa en cuatro casillas lo que en realidad es gradual, y que con muy pocos datos un anuncio puede saltar de una casilla a otra por azar.
+Para cada canal, escribe una frase: «Calidad media: llega trimestral, sin ventas al lector, con un periodo corregido en mayo». Una etiqueta sola, sin razón, no sirve. Con la razón, quien lee sabe si el defecto afecta a su pregunta. Para decidir una reimpresión, que un canal no informe ventas al lector pesa mucho; para saber cuánto dinero entró, menos.
 
-No mires la campaña cada hora. Los informes suelen actualizarse con retraso, las ventas pueden registrarse días después y los cambios frecuentes impiden saber qué efecto tuvo cada uno. Fija un día de revisión, anota las cifras y modifica como mucho una cosa.
+### Conciliar
 
-### Elegir plataforma
+**Conciliar** es comprobar que dos registros del mismo hecho coinciden. Tres conciliaciones básicas: unidades informadas contra movimientos de stock; importes informados contra pagos recibidos, teniendo en cuenta plazos y comisiones; y reporte del canal contra tus propios envíos. Cada diferencia se anota con importe, causa probable, acción y estado.
 
-La plataforma se elige por dónde está el lector y por qué tipo de intención tiene allí. Una tienda de libros reúne personas con la tarjeta a mano; una red social reúne personas que no pensaban comprar; un buscador reúne personas con una pregunta. Ningún orden es universal.
+### Un caso de conciliación paso a paso
 
-Considera también el idioma y el país. No todas las tiendas permiten anunciar en todos los mercados, ni todos los formatos pueden anunciarse igual. La ayuda de KDP enumera los mercados admitidos y requisitos como tener el libro reclamado en la página de autor para ciertos casos; comprueba la lista vigente antes de planificar. Si tus lectores compran sobre todo en librerías físicas, quizá ningún anuncio de tienda en línea sea tu mejor gasto.
+El marketplace informa 18 unidades vendidas y 2 devueltas, con 16 netas a un precio de 18 u.m. de ejercicio y comisión del 15 %. El cálculo esperado es 16 por 15,3, es decir, 244,80. La transferencia fue de 226,11.
 
-![Comparación entre anuncios por búsqueda en una tienda, por libros afines y por intereses en una red social](../../../assets/diagramas/clases/40-14-3.svg)
+La diferencia, 18,69, puede tener varias causas. Se revisa el detalle: una tarifa mensual, cargos de reembolso por las dos devoluciones, un impuesto retenido o un pedido del periodo anterior. Supongamos que aparecen 9,90 de tarifas por artículo, 4,79 por gestión de reembolsos y 4,00 de retención. Suman 18,69: la conciliación cierra. Cada concepto se registra en su columna, y la hoja de margen de la clase Comercio electrónico y marketplace se actualiza con la retención que no habías previsto. Si no cierra, se anota la diferencia pendiente y se escribe al soporte con los tres primeros pedidos afectados.
 
-La comparación ordena las tres formas de elegir público según la cercanía de la persona a la decisión de compra. Sirve para ajustar expectativas: no pidas a una interrupción lo que da una búsqueda. No la leas como una jerarquía fija, porque un libro muy visual puede rendir mejor interrumpiendo que respondiendo a búsquedas que casi nadie hace.
+### Indicadores simples
 
-### Cuándo no anunciar
+Con la tabla unificada puedes calcular: ventas netas por canal y por mes; participación de cada canal; tasa de devolución por canal, con la salvedad de los desfases; ingreso neto por ejemplar por canal; y cobertura, como en la clase anterior. Los porcentajes sobre muestras pequeñas cambian mucho con pocas unidades: con 12 ventas, un ejemplar son ocho puntos.
 
-A veces la decisión correcta es no gastar. No anuncies si el margen es tan pequeño que casi cualquier clic te deja en pérdida; si la ficha está incompleta; si el libro no tiene todavía ninguna señal de que interese a alguien fuera de tu círculo; si no puedes permitirte perder la cifra entera; o si no vas a tener tiempo de revisar los resultados.
+### Ventas por periodo y ventas acumuladas
 
-Tampoco anuncies para calmar la ansiedad. Un libro lento provoca ganas de hacer algo, y pagar es la acción más rápida. Pregúntate antes si el problema es de visibilidad o de propuesta. Si las pocas personas que llegan a la ficha no compran, traer más gente solo multiplicará el problema.
+Las dos vistas son útiles y confunden si se mezclan. La vista **por periodo** muestra lo que ocurrió cada mes o trimestre y deja ver estacionalidad y picos. La **acumulada** suma desde el lanzamiento y sirve para saber cuánto de la tirada ha salido o si se alcanzó un umbral de regalías. Una curva acumulada siempre sube o, con devoluciones grandes, baja ligeramente; no sirve para ver si el último mes fue bueno o malo.
+
+Comparar títulos requiere igualar el punto de partida. Un libro publicado hace dos años y otro hace dos meses no se comparan por ventas totales sino por ventas en sus primeras ocho semanas, por ejemplo. Aun así, temporada, precio y canales difieren, de modo que la comparación orienta y no demuestra.
+
+### Lo que los datos no dicen
+
+Que las ventas subieran en abril no dice por qué. Puede haber sido la temporada, una nota en un medio, una promoción o el atraso de un reporte de marzo. Para atribuir una causa hacen falta comparaciones y, a menudo, no alcanzan. Di «coincidió con» cuando no puedas decir «se debió a». El bloque Datos, analítica y economía editorial profundiza en estos límites.
+
+### Presentar sin engañar con la forma
+
+Una tabla o un gráfico pueden ser correctos y engañar. Un eje que no empieza en cero exagera una subida pequeña; comparar meses de distinta duración o con canales que aún no informaron inventa caídas; poner porcentajes sin el número de unidades hace que 2 de 4 parezca «la mitad de los lectores». Muestra siempre la base, las unidades y la fecha de corte.
+
+Redacta una lectura en tres partes: lo que se observa, lo que podría explicarlo y lo que falta saber. Por ejemplo: «La venta directa registrada subió de 30 a 45 entre trimestres. Puede deberse a la preventa o a la mención en una radio local; no tenemos forma de separar ambas. Falta el reporte de dos viveros». Esa estructura permite decidir sin fingir certeza y deja a otros corregirte.
+
+### De la tabla a la decisión
+
+El último paso es convertir el reporte en una acción, o en la decisión explícita de no actuar. Supón que el resumen muestra que la feria y la web concentran la mayor parte de las ventas conocidas y que de las librerías no sabes casi nada. Hay varias lecturas posibles y no todas piden lo mismo. Podrías concentrar esfuerzo en los canales que informan, pero eso premiaría al canal que se mide y no necesariamente al que más vende. Podrías pedir a cinco librerías sus ventas al lector, lo que cuesta unas llamadas y llena el hueco más importante. O podrías esperar al siguiente reporte del distribuidor.
+
+Elige la acción que más reduzca la incertidumbre con menos costo. Escríbela con responsable y fecha: «llamar a cinco librerías antes del día quince para saber cuántos ejemplares quedan». Así el reporte no termina en un archivo sino en una pregunta que alguien responderá. En la revisión siguiente, comienza por esa respuesta antes de mirar cifras nuevas.
+
+Cuidado también con decidir sobre una sola cifra llamativa. Un canal que dobló sus ventas de 3 a 6 ejemplares no ha cambiado el negocio. Mira el valor absoluto, el margen que deja y las horas que pide, los tres juntos, antes de mover recursos de un lado a otro.
+
+### Contar lo que se decidió
+
+Guarda, junto a cada reporte, la decisión que se tomó con él y lo que se esperaba que pasara. En la revisión siguiente compara. Si se decidió reimprimir porque las ventas subían y se detuvieron, no hace falta buscar culpables: basta preguntar qué dato se interpretó de más. Con dos o tres ciclos, la editorial aprende cuáles de sus señales anticipan algo y cuáles solo hacen ruido. Ese aprendizaje no sale de ninguna fuente externa; solo aparece si las decisiones quedan escritas al lado de los números que las motivaron.
+
+### Privacidad y confidencialidad
+
+Los reportes de venta directa traen datos de personas. Para analizar, agrega y elimina nombres y direcciones. Los datos de librerías pueden ser confidenciales por contrato. Comparte solo lo necesario y sabe quién puede abrir cada archivo.
+
+### Con qué frecuencia y quién
+
+Un sistema de datos que depende de la buena voluntad se abandona en la segunda semana difícil. Fija un ritmo realista: por ejemplo, anotar ventas directas al momento, cargar reportes el día que llegan y revisar el conjunto el primer lunes de cada mes. Nombra a una persona responsable de cada paso y a una suplente. Si la revisión mensual no puede hacerse, mejor declarar el último corte que mostrar cifras mezcladas de fechas distintas.
+
+El tiempo dedicado también es un costo. Si reunir los datos de un canal consume una hora al mes y ese canal vende tres libros, quizá convenga revisarlo por trimestre o dejar de atenderlo. La calidad que necesitas depende del valor de la decisión que alimenta.
+
+### Nombrar y guardar los archivos
+
+Un sistema de carpetas modesto evita pérdidas. Una carpeta de originales, con nombres que empiecen por el periodo y el canal; una de tablas de equivalencias; una de resultados con la fecha de corte en el nombre. No sobrescribas un resultado anterior: guarda la versión nueva al lado, para poder explicar por qué una cifra cambió entre dos informes. Haz una copia de seguridad en otro lugar, porque un disco dañado puede llevarse años de ventas. Define quién puede leer cada carpeta, especialmente la que contiene datos de compradores, y cuánto tiempo se conservan según la norma que te corresponda.
+
+La misma regla vale para lo que compartes fuera de la editorial: un resumen sin fecha de corte ni fuentes circula durante meses y termina citado como si fuera actual. Ponle siempre ambas cosas, además de una línea sobre lo que no incluye.
 
 ## Ejemplo guiado
 
-El caso completo es inventado, incluidas las cifras, y no indica qué resultados cabe esperar en ninguna plataforma.
+### Caso 1: cinco fuentes en una tabla
 
-### Primer intento: lo que salió mal
+Todo ficticio.
 
-Rosa gastó 120 en diez días. Su informe mostraba 40.000 impresiones, 300 clics y 5 ventas atribuidas. La cuenta es rápida: coste por clic de 0,40; proporción de clics de 0,75 por ciento; conversión de una venta por cada sesenta clics; coste por venta de 24. Con un margen de 6 por ejemplar, cada venta le costó cuatro veces lo que ingresaba.
+**Fuentes del segundo trimestre.** Distribuidor: 150 enviados, 20 devueltos, sin ventas al lector. Web: 45 vendidos. Marketplace: 18 vendidos, 2 devueltos. Feria: nota manual, 62 vendidos. Vivero: correo, «se vendieron unos diez».
 
-Antes de tocar la puja, miró las tres cosas que la cadena pide. Las expresiones eran genéricas: «jardín», «plantas», «libros de regalo». La ficha tenía la sinopsis antigua. El presupuesto diario no tenía fecha de fin. Había tres fallos independientes, y subir o bajar la puja no resolvía ninguno.
+**Paso 1, mapear.** Cada fuente al esquema. La columna «vendidas al lector» queda vacía en el distribuidor.
 
-### Segundo intento: el plan escrito
+**Paso 2, limpiar.** La planilla del marketplace trae una fila «TOTAL» que se quita; si se sumara, aparecerían 36.
 
-Corrigió la ficha y esperó unos días para ver las ventas sin publicidad: esa sería su línea de base, el ritmo con el que comparar. Fueron dos ejemplares en una semana.
+**Paso 3, preguntar.** El «unos diez» del vivero se reemplaza tras un mensaje por 11, con su fecha. La nota de la feria se revisa con la hoja de ventas: 60, no 62.
 
-Después escribió el plan:
+**Paso 4, tabla resumen.**
 
-> **Meta:** saber si las búsquedas sobre cultivo en maceta traen compradores a un coste por venta igual o menor que 5.
->
-> **Tope:** 90 en total, 21 días como máximo, presupuesto diario de 4.
->
-> **Segmentación:** doce expresiones concretas sobre balcón, maceta y huerto urbano, y seis libros afines.
->
-> **Anuncios:** A, «Cosecha en poco espacio»; B, «Ahorra cultivando en casa». Misma portada.
->
-> **Parada:** pausa a los 45 sin ventas; fin a los 60 si el coste por venta supera 8.
->
-> **Revisión:** lunes y jueves.
+| Canal | Al lector | Enviado neto | Calidad |
+| --- | --- | --- | --- |
+| Distribuidor | sin dato | 130 | Media |
+| Web | 45 | no aplica | Alta |
+| Marketplace | 16 | no aplica | Alta |
+| Feria | 60 | no aplica | Media |
+| Vivero | 11 | no aplica | Media |
 
-Fíjate en que la meta no es «vender más», sino responder una pregunta. Si la respuesta es «no», la campaña habrá cumplido su función con 90 como mucho.
+**Paso 5, lectura.** Ventas conocidas al lector: 132. No se suma al distribuidor porque mide otra cosa. La editorial puede decir: «al menos 132 lectores compraron por canales que informan; las librerías recibieron 130 netos, sin saber cuántos vendieron».
 
-### Lo que ocurrió y cómo se interpretó
+### Caso 2: la nota de calidad
 
-Al cabo de 21 días había gastado 78, con 195 clics y 13 ventas atribuidas. Coste por clic de 0,40; conversión de una venta por cada quince clics; coste por venta de 6. La conversión mejoró mucho respecto al primer intento, y la explicación más probable es la suma de una ficha corregida y un público más preciso. No puede separar cuánto se debe a cada cosa, porque cambió ambas.
+Muestra ficticia:
 
-El coste por venta, 6, iguala el margen. No pierde y no gana. Su regla no decía qué hacer entre 5 y 8, y ahí descubrió un hueco en el plan. Lo anotó y decidió no renovar tal cual, sino quitar las expresiones que habían gastado sin vender y repetir con 45 de tope.
+> «Distribuidor: trimestral, llega 45 días después del cierre; informa envíos y retornos, no ventas al lector. Feria: registro manual; una diferencia de 2 unidades corregida con la hoja de cobros. Vivero: cifra confirmada por correo. No comparar el trimestre con el anterior sin recordar que la feria no existió entonces».
 
-Las ventas totales de esas tres semanas fueron 21, frente a un ritmo previo de unas 6 en el mismo plazo. La diferencia, 15, es compatible con las 13 atribuidas. Tampoco es una prueba: en esas fechas empezaba la temporada de siembra. Rosa escribió en su registro: «Las ventas subieron durante la campaña; parte puede deberse a la primavera. Repetir en un mes sin temporada antes de concluir».
+### Caso 3: dos fuentes que se contradicen
 
-Esa frase es el resultado más valioso del ejercicio. Dice lo que se vio, lo que puede haberlo causado y lo que falta por comprobar.
+Caso inventado. El distribuidor informa que una librería devolvió 12 ejemplares. La librera dice que devolvió 8.
+
+**Paso 1, no elegir todavía.** Ambos datos pueden ser ciertos si se refieren a cosas distintas.
+
+**Paso 2, buscar el documento.** La librería tiene una guía de envío por 8 ejemplares de junio. El distribuidor tiene una nota por 12.
+
+**Paso 3, explicar.** La nota del distribuidor incluye 4 ejemplares de otra librería cargados por error, que figuran con su nombre.
+
+**Paso 4, corregir.** Se pide al distribuidor una rectificación por escrito. Mientras llega, la tabla registra 12 informados y una nota: «en disputa, 4 probablemente mal asignados». No se cambia el dato original en la carpeta de originales ni se sobrescribe sin rastro.
+
+**Paso 5, verificar después.** La liquidación siguiente muestra el ajuste. Se cierra la incidencia y se actualiza el stock. La lección: cada corrección lleva fecha, fuente y motivo.
 
 ## Práctica
 
-Taller de unas tres horas, más el tiempo que dure la prueba si decides hacerla con dinero.
+### Taller: reporte unificado
 
-**Materiales:** la ficha de tu libro (real o hipotético), tu ficha de público, el precio y el margen, una hoja de cálculo.
+**Materiales.** Al menos tres fuentes de datos, reales y anonimizadas o las del caso; una hoja de cálculo.
 
-**Paso 1 (30 minutos). La cadena.** Abre la página de destino desde un teléfono y revisa portada, precio, sinopsis, formatos, muestra y botón. Anota cada fallo en `plan-campana-prueba.md` y corrígelo si puedes.
+**Tiempo.** Unos 120 minutos.
 
-**Paso 2 (30 minutos). La aritmética.** Escribe precio, lo que retiene el canal, coste de producción y margen. Calcula el coste por venta máximo y, suponiendo tres niveles de conversión (una de cada diez, veinte y cuarenta visitas), el coste por clic máximo que soportarías en cada uno.
+1. **Inventario de fuentes (15 min).** Qué mide, cada cuánto llega, qué periodo cubre y con qué retraso.
+2. **Diccionario (20 min).** Columnas y definiciones.
+3. **Originales (10 min).** Guarda copias sin tocar.
+4. **Mapeo y limpieza (35 min).** Registra cada corrección.
+5. **Conciliación (20 min).** Al menos una con pagos o stock.
+6. **Reporte (20 min).** Resumen por canal y notas de calidad.
 
-**Paso 3 (40 minutos). La segmentación.** Haz una lista de veinte expresiones que una persona escribiría buscando tu libro sin conocerlo y diez libros afines. Marca cada una como concreta, amplia o dudosa y descarta las amplias.
+**Entregables.** `ventas-unificadas.csv`, `diccionario-datos.md` y `notas-calidad.md`.
 
-**Paso 4 (30 minutos). Dos anuncios.** Escribe dos versiones que difieran en una sola variable. Junto a cada afirmación, anota en qué parte del libro se sostiene.
+### Prueba de lectura
 
-**Paso 5 (20 minutos). La regla de parada.** Redacta tope, plazo y umbrales, incluidos los casos intermedios.
-
-**Paso 6 (20 minutos). El registro.** Crea `registro-campana.csv` con las columnas fecha, gasto, impresiones, clics, ventas atribuidas, ventas totales, cambio realizado y observaciones.
-
-**Paso 7 (10 minutos). La declaración.** Si usaste IA para proponer expresiones o textos, declara el uso y confirma que no introdujo cifras, premios ni reseñas inventadas.
-
-**Entregables:** `plan-campana-prueba.md` y `registro-campana.csv`.
+Entrega el resumen a alguien y pregúntale cuántos lectores compraron. Si da una cifra con más certeza de la que tienes, reescribe.
 
 ## Ejercicios
 
-### Ejercicio 1: margen y límite
+### 1. Qué mide
 
-Un libro se vende a 15, el canal retiene 6 y producirlo cuesta 4. Calcula el margen y el coste por venta a partir del cual pierdes dinero.
+Para «envíos a librerías», «descargas pagadas» y «depósito del distribuidor», di qué mide cada uno.
 
-**Criterio de aceptación:** muestra la resta y formula el límite en una frase. **Solución comentada:** el margen es 5; gastar más de 5 por venta es pérdida, salvo que tengas datos propios de compras posteriores.
+**Criterio de aceptación:** tres respuestas distintas. **Solución:** venta al canal, venta al lector digital e ingreso cobrado.
 
-### Ejercicio 2: el clic máximo
+### 2. Total con duplicado
 
-Con ese margen de 5, compra una de cada veinticinco personas que llegan a la ficha. ¿Cuánto puedes pagar como mucho por clic para no perder?
+Un reporte tiene 12, 8, 5 y una fila «total 25». ¿Qué da la suma ingenua y la correcta?
 
-**Criterio:** la cifra correcta y la operación. **Pista:** divide el margen entre el número de clics necesarios para una venta. El resultado es 0,20.
+**Criterio:** dos cifras. **Solución:** 50 y 25.
 
-### Ejercicio 3: podar expresiones
+### 3. Tasa
 
-De esta lista para un recetario de panes sin gluten, decide cuáles conservas y por qué: «libros», «pan», «pan sin gluten casero», «recetas para celíacos», «cocina», «masa madre sin trigo».
+Enviados 200, devueltos 30 hasta hoy. ¿Qué tasa informas?
 
-**Criterio:** una razón por cada expresión, referida a la intención de quien busca. **Solución comentada:** descarta «libros» y «cocina» por amplias; «pan» es dudosa; las otras tres describen una necesidad concreta. «Masa madre sin trigo» exige comprobar que el libro trata ese método.
+**Criterio:** cifra con salvedad. **Solución:** 15 % provisional; puede subir.
 
-### Ejercicio 4: una sola variable
+### 4. Mapear
 
-Te dan dos anuncios que cambian a la vez texto, imagen y público. Reescribe el diseño de la prueba para que puedas aprender algo.
+Mapea tres columnas de un reporte con nombres extraños.
 
-**Criterio:** se identifica la variable que se prueba y se fijan las otras dos. **Pista:** empieza por la que más dudas te genere.
+**Criterio:** equivalencia y duda declarada. **Pista:** pregunta antes de inventar.
 
-### Ejercicio 5: regla de parada completa
+### 5. Frase honesta
 
-Escribe una regla para una prueba con tope de 60 que no deje ningún resultado sin decisión prevista.
+Reescribe: «La feria triplicó las ventas del libro».
 
-**Criterio:** contempla cero ventas, ventas con pérdida, punto de equilibrio y ganancia, con cifras y fechas. **Pista:** revisa que los intervalos no dejen huecos, como le pasó a Rosa.
-
-### Ejercicio 6: interpretar un informe
-
-Una campaña muestra 20.000 impresiones, 40 clics y 4 ventas. Di qué está funcionando y qué no.
-
-**Criterio:** calcula proporción de clics (0,2 por ciento) y conversión (una de cada diez) y propone qué revisar. **Solución comentada:** quien llega compra con frecuencia, pero pulsa poca gente; revisa portada, texto o precisión del público antes que la ficha. Con solo cuatro ventas, la conclusión es provisional.
+**Criterio:** sin causalidad no probada. **Solución comentada:** «en el trimestre con feria se registraron 60 ventas directas en ella; no tenemos datos para saber cuántas habrían ocurrido sin ella».
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| El gasto crece sin que sepas cuándo parará | Presupuesto diario sin fecha ni tope total | Fija tope total, fecha de fin y regla de parada |
-| Muchos clics y casi ninguna venta | La ficha, el precio o el público no encajan | Corrige la ficha y precisa la segmentación antes de pujar más |
-| Casi ninguna impresión | Expresiones demasiado raras o puja muy baja | Añade expresiones afines y sube con límite |
-| No sabes qué anuncio fue mejor ni por qué | Cambiaste varias variables a la vez | Prueba una variable cada vez |
-| El informe dice que vendes y tus totales no se mueven | La atribución cuenta compras que habrían ocurrido | Compara con la línea de base |
-| Anuncio rechazado o cuenta suspendida | Texto que incumple la política de la plataforma | Lee la política vigente y reescribe sin superlativos |
-| Subes el presupuesto tras un mal resultado | La esperanza sustituye a la regla | Aplica lo escrito y abre una prueba nueva con tope propio |
+| Total inflado | Filas de totales o duplicados | Filtrar y revisar unicidad |
+| Canal «sin ventas» | Reporte no recibido | Marcar falta, no cero |
+| Comparación injusta | Periodos distintos | Mostrar fecha de corte |
+| Envíos llamados ventas | Definiciones mezcladas | Separar columnas |
+| Cifras que no cuadran con pagos | Comisiones o plazos | Conciliar y anotar |
+| Causa atribuida sin prueba | Coincidencia temporal | Escribir «coincidió con» |
 
-El más grave es el primero, porque es el único que puede causar un daño económico serio. Todos los demás se aprenden con poco dinero si existe un tope. El penúltimo merece atención por otra razón: una cuenta publicitaria suspendida puede afectar a futuras campañas, y las posibilidades de recurso dependen de cada plataforma.
+El error más grave es sustituir un hueco por un cero: convierte la ignorancia en una mala noticia. El segundo es sumar ventas al canal y al lector, porque el total parece mayor y esconde que parte de los ejemplares aún está en las estanterías.
 
 ## Autoevaluación
 
-**1. ¿Por qué no gana siempre la puja más alta?**
+**1. ¿Qué diferencia hay entre venta al canal y al lector?**
 
 <details><summary>Respuesta</summary>
 
-Porque muchas plataformas combinan la puja con la relevancia del anuncio o con la probabilidad estimada de que la persona reaccione. Un anuncio mal relacionado con la búsqueda puede mostrarse poco aunque ofrezca más. La fórmula concreta varía y no se conoce con detalle.
+La primera es lo que se factura a quien revende; la segunda, lo que compra el usuario final. Pueden diferir mucho por el stock en tiendas y las devoluciones.
 
 </details>
 
-**2. ¿Qué diferencia hay entre puja y presupuesto?**
+**2. ¿Por qué un espacio vacío no es un cero?**
 
 <details><summary>Respuesta</summary>
 
-La puja es el máximo que ofreces por una acción, como un clic. El presupuesto es el tope de gasto de la campaña en un día o en total. Una puja baja no protege si el presupuesto no tiene límite.
+Porque significa que la fuente no informa ese dato; sustituirlo por cero altera totales y conclusiones.
 
 </details>
 
-**3. Si el coste por venta iguala el margen, ¿la campaña ha sido inútil?**
+**3. ¿Para qué guardar el original?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. No ha ganado dinero, pero ha podido aportar información sobre qué expresiones y textos funcionan y ha puesto ejemplares en manos de lectores. Que eso justifique repetirla depende de si tienes datos sobre su efecto posterior, no de suposiciones.
+Para rastrear correcciones, rehacer la tabla y responder reclamos.
 
 </details>
 
-**4. ¿Por qué conviene medir las ventas antes de anunciar?**
+**4. ¿Qué identificador usar para unir?**
 
 <details><summary>Respuesta</summary>
 
-Porque sin línea de base no puedes saber cuánto cambió. Aun con ella, la comparación no prueba causalidad: pueden intervenir la temporada, una mención en un medio o un cambio de precio.
+El ISBN por formato, con tabla de equivalencias para códigos de plataforma.
 
 </details>
 
-**5. Un anuncio muy llamativo y vago obtiene muchos clics. ¿Es buena noticia?**
+**5. ¿Qué es conciliar?**
 
 <details><summary>Respuesta</summary>
 
-No, si pagas por clic y esas personas no compran. El anuncio debe atraer a quien puede querer el libro y dejar pasar a quien no. Además, la vaguedad suele ir acompañada de promesas que no se pueden sostener.
+Comparar registros del mismo hecho, como reportes y pagos, y explicar diferencias.
 
 </details>
 
-**6. ¿Para qué sirve una campaña automática si no eliges las expresiones?**
+**6. ¿Por qué un servicio de mercado no basta?**
 
 <details><summary>Respuesta</summary>
 
-Para descubrir búsquedas y páginas que no habías pensado. Con un tope bajo, revisas cuáles trajeron clics y ventas y las trasladas a una campaña manual donde controlas el gasto.
+Cubre solo puntos adheridos y algunos mercados; no ve ferias ni talleres.
 
 </details>
 
-**7. ¿Cuándo es razonable perder dinero en el primer libro de una serie?**
+**7. ¿Puedes decir que una promoción causó un alza?**
 
 <details><summary>Respuesta</summary>
 
-Cuando tienes datos propios de qué proporción de lectores compra los siguientes y la ganancia esperada de esas compras compensa la pérdida, y además puedes permitirte que no ocurra. Sin esos datos es una apuesta.
-
-</details>
-
-**8. ¿Qué significa que una venta esté «atribuida» a un anuncio?**
-
-<details><summary>Respuesta</summary>
-
-Que la plataforma, según su propia regla de plazos y acciones, la asigna a la campaña. No significa que sin el anuncio no habría ocurrido, ni que sean todas las que el anuncio provocó.
+Solo con una comparación que lo sustente; en general, se dice que coincidieron.
 
 </details>
 
@@ -364,82 +391,79 @@ Que la plataforma, según su propia regla de plazos y acciones, la asigna a la c
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Subasta publicitaria | ad auction | Sistema automático que elige qué anuncio ocupa un espacio |
-| Puja | bid | Máximo que ofreces por un clic o por impresiones |
-| Presupuesto | budget | Tope de gasto de una campaña por día o total |
-| Impresión | impression | Cada vez que el anuncio se muestra |
-| Coste por clic | cost per click | Gasto dividido entre clics |
-| Proporción de clics | click-through rate | Clics divididos entre impresiones |
-| Conversión | conversion rate | Compras divididas entre visitas o clics |
-| Coste por venta | cost per acquisition | Gasto dividido entre ventas atribuidas |
-| Margen unitario | unit margin | Lo que te queda por ejemplar antes de publicidad |
-| Segmentación | targeting | Criterio que decide quién puede ver el anuncio |
-| Atribución | attribution | Regla que asigna una venta a una acción publicitaria |
-| Línea de base | baseline | Comportamiento previo con el que se compara |
+| Venta al canal | sell-in | Unidades facturadas a quien revende. |
+| Venta al lector | sell-out | Unidades compradas por el usuario final. |
+| Esquema de datos | data schema | Estructura de columnas común. |
+| Diccionario de datos | data dictionary | Definición de cada campo. |
+| Conciliación | reconciliation | Comparación y explicación de diferencias entre registros. |
+| Desfase | reporting lag | Tiempo entre el hecho y el dato. |
+| Calidad del dato | data quality | Grado en que sirve para decidir. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el par formado por `plan-campana-prueba.md` y `registro-campana.csv`.
+El artefacto es `ventas-unificadas.csv` con `notas-calidad.md`: reporte unificado de ventas por canal para un título con notas de calidad de datos.
 
 Lista de verificación:
 
-- La página de destino está revisada y sus fallos anotados.
-- El margen y el coste por venta máximo aparecen calculados.
-- La segmentación justifica cada grupo de expresiones o libros.
-- Los dos anuncios difieren en una sola variable y sus afirmaciones se sostienen en el libro.
-- La regla de parada tiene tope, plazo y umbrales sin huecos.
-- El registro permite comparar gasto, resultados y línea de base.
-- El uso de IA, si lo hubo, está declarado.
+- Cada fuente está descrita: qué mide, periodo, retraso.
+- Hay esquema y diccionario.
+- Los originales se conservan sin cambios.
+- Ventas al canal y al lector están separadas.
+- Los huecos se marcan como huecos.
+- Hay al menos una conciliación y notas de calidad.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Aritmética | No hay margen o está mal | Margen y límite correctos | Escenarios de conversión y decisión derivada |
-| Segmentación | Términos genéricos | Expresiones justificadas | Grupos separados y plan para depurarlos |
-| Anuncios | Superlativos o varias variables | Una variable y texto verificable | Hipótesis explícita para la prueba |
-| Parada | Ausente o vaga | Tope y umbrales | Cubre todos los resultados y prevé revisiones |
-| Lectura de datos | Afirma causas sin base | Distingue atribución de efecto | Propone cómo comprobarlo |
+| Definiciones | Mezcladas | Claras | Con diccionario y ejemplos |
+| Limpieza | Sin registro | Correcciones anotadas | Reproducible desde originales |
+| Interpretación | Sin límites | Con salvedades | Separa hecho, hipótesis y pendiente |
 
 ## Límites
 
-Esta clase enseña a diseñar una prueba pequeña, no a gestionar campañas grandes ni a manejar las funciones avanzadas de una plataforma, como audiencias similares, píxeles de seguimiento o automatizaciones de puja. Las tarifas, los formatos, los países admitidos y las políticas cambian: verifica la vigencia en la ayuda oficial el día que vayas a gastar.
+La clase no enseña estadística avanzada ni herramientas de visualización. Tampoco cubre la integración automática entre sistemas, que tiene sentido cuando el volumen crece, ni la medición de audiencias en redes o sitios web, cuyos números responden a otras definiciones y no deben sumarse a las ventas. Si los usas como contexto, ponlos en una sección separada y di de qué herramienta salen. Las fuentes, los formatos y la disponibilidad de servicios de mercado varían por país y cambian. Las cifras son inventadas.
 
-No hay garantía de retorno. Un diseño correcto puede terminar en que la publicidad no es rentable para tu libro, y ese es un resultado válido.
+El uso de datos personales y los acuerdos de confidencialidad se rigen por la ley y los contratos aplicables; no es asesoría legal. En ética, no publiques cifras de otros sin permiso ni infles las tuyas para parecer más grande. Si usas inteligencia artificial para limpiar o resumir, no subas datos personales ni confidenciales sin revisar condiciones, verifica los totales contra el original y declara el uso.
 
-Hay cuestiones legales. Los anuncios están sujetos a normas de publicidad y de protección del consumidor, y el seguimiento de personas mediante herramientas en tu sitio puede exigir consentimiento. Depende de la ley aplicable; no es asesoría legal. La publicidad dirigida a menores tiene restricciones adicionales que verás en Marketing de literatura infantil.
+### ¿Qué hago si un canal no entrega detalle?
 
-Cuida también la accesibilidad: un anuncio cuyo mensaje vive solo en una imagen con letra diminuta excluye a parte del público. Usa texto alternativo donde la plataforma lo permita. Respeta los derechos de las imágenes, tipografías y citas que incluyas: que tengas el libro no significa que puedas usar cualquier elemento de él en publicidad.
+Pide lo mínimo que necesitas por escrito: unidades, periodo y identificador. Si no es posible, registra el total que entregue, con nota de calidad baja, y no lo repartas inventando títulos o meses. Considera si ese canal merece seguir cuando no puedes saber qué se vende en él.
 
-Sobre la IA: puede proponer listas de expresiones y variantes de texto, pero también inventa datos con aplomo. Todo lo que se publique pasa por tu comprobación y se declara según la plantilla del programa.
+### ¿Cuánto historial debo guardar?
 
-### Preguntas frecuentes
+El que necesiten tus contratos, la ley y tus decisiones. Las regalías y las obligaciones tributarias suelen exigir conservar respaldos durante años, con plazos que varían según el país, así que pregunta a un contador. Para analizar estacionalidad conviene tener al menos varios ciclos completos del mismo título o de títulos parecidos. Lo que ya no tenga utilidad ni obligación, sobre todo si incluye datos personales, debe eliminarse de forma segura en lugar de acumularse indefinidamente. Anota la regla que decidas para que no dependa de quién esté.
 
-**¿Cuánto dinero hace falta para empezar?** No hay una cifra correcta. La que puedas perder sin problema. Con muy poco aprenderás menos, pero aprenderás.
+### ¿Qué hago cuando dos personas cuentan distinto?
 
-**¿Debo contratar a alguien?** Puede tener sentido si el presupuesto es grande. Pide acceso propio a la cuenta, informes completos y que la regla de parada sea tuya.
+Pide que cada una muestre qué filas sumó y con qué definición. Casi siempre una incluyó envíos y otra ventas al lector, o usaron fechas de corte diferentes. Resuelvan la definición primero, escríbanla en el diccionario y solo entonces comparen los totales. Si aun así difieren, vuelvan a los archivos originales y recorran juntas las filas del periodo en disputa.
 
-**¿Y los servicios que prometen ventas?** Desconfía de cualquier promesa de resultados. Nadie controla la decisión de compra de los lectores.
+### ¿Cómo informo a la autora?
+
+Explica qué mide cada cifra y hasta cuándo llega, y distingue lo que se envió a tiendas de lo que se vendió. La liquidación de regalías sigue el contrato y puede usar otra base.
+
+### ¿Vale la pena pagar un servicio de mercado?
+
+Depende de tu tamaño, tu mercado y lo que decidirás con ese dato. Pregunta por cobertura, periodicidad y precio antes, y compara con lo que ya puedes reunir.
 
 ## Fuentes
 
-- Amazon Ads, guía para autores sobre anuncios de productos patrocinados. Qué respalda: cobro por clic, papel de la puja y la relevancia, tipos de segmentación y requisitos para anunciar libros (oficial, consultada el 2026-12-26).
-- Kindle Direct Publishing, ayuda sobre publicidad de libros. Qué respalda: tipos de anuncio, mercados admitidos, moderación previa y diferencias entre informes (oficial, consultada el 2026-12-26).
-- Meta, documentación de ayuda sobre la subasta de anuncios. Qué respalda: la combinación de puja, probabilidad de reacción y calidad (sugerida, no consultada en esta versión).
-- Philip Kotler y Kevin Lane Keller, *Dirección de marketing*, Pearson. Qué respalda: fundamentos de segmentación y comunicación pagada (sugerida, no consultada en esta versión).
-- Federal Trade Commission, guías sobre endosos y publicidad. Qué respalda: que la publicidad debe poder reconocerse y no engañar (sugerida, no consultada en esta versión).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: el uso de la información de ventas en las decisiones editoriales (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: la relevancia de los datos de punto de venta en la industria (sugerida, no consultada en esta versión).
+- EDItEUR, ONIX for Books, versión 3.1, revisión 3.1.3. Qué respalda: el estándar de intercambio de información de producto que ayuda a identificar ediciones (oficial, consultada el 2026-12-26).
+- International ISBN Agency, manual de usuarios del ISBN. Qué respalda: la asignación de identificadores por forma de producto (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase usa lo construido en Público objetivo y posicionamiento, Sinopsis, solapas y textos de venta, Título, subtítulo y portada como marketing y Sitio web y SEO. Se completa con Medición de campañas, donde afinarás la comparación con la línea de base, y con Marketing de fondo y largo plazo, donde una publicidad modesta puede acompañar un relanzamiento.
+Esta clase alimenta Gestión de stock y reimpresiones y se apoya en Consignación, devolución y descuentos. Continúa en Datos, analítica y economía editorial y en Liquidaciones y auditoría de regalías.
 
-El siguiente paso es Reseñas y prelectores (ARC). Verás por qué las opiniones de lectores reales influyen en lo que ocurre después del clic y cómo pedirlas sin comprarlas ni condicionarlas.
+El siguiente paso es Trazabilidad y sostenibilidad logística. Allí los datos sirven para otra cosa: saber de qué tirada es cada ejemplar, por dónde pasó y qué impacto tuvo moverlo. Tu esquema unificado puede sumar una columna de lote.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.13](../../40/13/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.15 →](../../40/15/README.md)**
+**[← Clase 40.13](../../40/13/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.15 →](../../40/15/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

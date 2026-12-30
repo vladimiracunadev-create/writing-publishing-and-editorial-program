@@ -1,432 +1,382 @@
 <div align="center">
 
-# 📗 Clase 49.10 — Simulador: lanzamiento de un libro
+# 📗 Clase 49.10 — Condiciones laborales en la cadena editorial
 
-**Bloque 49 · Evaluación, portafolio y simuladores · clase 10 de 12**
+**Bloque 49 · Ética, sostenibilidad y responsabilidad editorial · clase 10 de 14**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 49.09](../../49/09/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.11 →](../../49/11/README.md)**
+**[← Clase 49.09](../../49/09/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.11 →](../../49/11/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 </div>
 
 ---
 
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+
 ## Antes de empezar
 
-Ya dirigiste una editorial simulada, respondiste a una crisis y decidiste sobre un manuscrito. Ahora llega el momento en que un libro sale al mundo. Traes de Metadatos, identificadores y descubribilidad cómo describir un libro para que se encuentre, de Marketing del libro y comunidad cómo dirigir mensajes a lectores, y de producción cómo se preparan archivos. Aquí los pones en un solo calendario, con dependencias y responsables.
+En Sostenibilidad ambiental del libro miraste los recursos que consume un libro. Ahora miras a las personas. Detrás de cada ejemplar hay autores, traductores, correctores, ilustradoras, diseñadores, maquetistas, indexadores, personas que imprimen, empaquetan, transportan y venden. De La editorial como empresa traes que un libro tiene presupuesto y márgenes reales. De Transparencia y trato con autores, que informar condiciones por escrito es parte de la ética. De las clases de edición y corrección, que cada tarea tiene un volumen y una dificultad que se pueden estimar.
 
-El caso conductor es inventado. Editorial Peumo publicará «Cuaderno de la marea alta», un libro de crónicas de una autora ficticia, Jimena Fernández, sobre tres pueblos costeros. El equipo quiere lanzarlo coincidiendo con una feria regional, dentro de catorce semanas. La autora ya escribió en sus redes «sale el mes que viene». La imprenta pide cinco semanas. La ficha de una tienda ficticia tarda un tiempo en aparecer. Hay que decidir qué se promete, a quién y cuándo.
+El caso conductor es inventado. Lorena Paz coordina un libro de 240 páginas con 60 ilustraciones. Escribe a Ricardo Lizana, corrector autónomo: «Necesito la corrección para el lunes, es cosa de un par de días, te pago cuando cobremos y agradeceríamos que la primera vez fuera un precio de amigos». Es jueves. No hay contrato, no hay tarifa y nadie ha contado las palabras.
 
-Todas las fechas, plazos y servicios del simulador son ficticios. Vas a producir `cronograma.md`, `ficha-metadatos.md` y `plan-comunicacion.md`.
+Vas a producir `carta-encargo.md`: un modelo de carta de encargo con tarifa, plazo, derechos y crédito. Es un documento de trabajo, no un contrato modelo válido en todos los países.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Construir un cronograma hacia atrás desde la fecha de venta, con hitos, dependencias y responsables.
-2. Distinguir fecha anunciada, de entrega y de disponibilidad.
-3. Completar una ficha de metadatos coherente entre canales.
-4. Diseñar mensajes veraces por canal, con un calendario de acciones.
-5. Identificar riesgos y preparar planes alternativos con fecha de activación.
-6. Evaluar el lanzamiento sin atribuir a la comunicación lo que no puedes comprobar.
+1. Describir quiénes trabajan en la cadena editorial y en qué regímenes habituales.
+2. Estimar el tiempo de una tarea y calcular una tarifa que cubra más que las horas productivas.
+3. Redactar un encargo con alcance, plazo, entregables, revisiones, precio y forma de pago.
+4. Explicar derechos y crédito en el trabajo por encargo y qué depende de la ley.
+5. Identificar prácticas injustas: plazos imposibles, pago diferido sin fecha, trabajo gratis y cambios de alcance no pagados.
+6. Negociar y decir no con razones.
+7. Proponer medidas de equipo para que las condiciones no dependan de la buena voluntad.
 
 ## Por qué importa
 
-Un lanzamiento es el punto donde todos los trabajos anteriores chocan con el calendario. Si el metadato está mal, el libro no se encuentra; si la imprenta se retrasa, se anuncia un evento sin ejemplares; si la promoción promete algo que el libro no es, los lectores se decepcionan y devuelven. Además, muchos errores de un lanzamiento se ven en público y de inmediato.
+Gran parte del trabajo editorial lo hacen personas autónomas, sin salario fijo ni protección de un equipo. Quien encarga suele tener más poder: decide quién recibe el próximo trabajo. En esa desigualdad, los malos hábitos prosperan: urgencias que son mala planificación, pagos que se demoran meses, un nombre que no aparece en los créditos, correcciones que se duplican sin que cambie el precio.
 
-Planificar no garantiza éxito comercial. Sirve para que lo que depende de ti ocurra, para detectar pronto lo que no y para decidir con calma qué hacer.
+El efecto no es solo moral. Un corrector con un plazo imposible deja errores. Una traductora mal pagada deja la profesión. Un diseñador que no cobra a tiempo no vuelve. Las condiciones de la cadena se ven al final en el libro, en quien puede permitirse trabajar en él y en la calidad que se sostiene.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Cronograma | Hitos hacia atrás desde la venta | Revela si la fecha es posible |
-| Dependencias | Una tarea no empieza sin otra | Un retraso se propaga |
-| Metadatos | Descripción única y coherente | Hace que el libro se encuentre |
-| Mensajes | Adaptados por canal y veraces | Informan sin prometer de más |
-| Plan B | Disparador y alternativa | Evita improvisar bajo presión |
+| Régimen de trabajo | Empleo, autónomo o por obra | Cambia protecciones y obligaciones |
+| Estimación | Volumen, ritmo y revisiones | Base de un plazo y una tarifa realistas |
+| Carta de encargo | Acuerdo escrito previo | Evita conflictos y protege a ambas partes |
+| Pago | Fecha, forma y factura | El retraso es un costo que paga quien menos puede |
+| Crédito | Nombre y función visibles | Reconoce y permite construir carrera |
+| Poder desigual | Dependencia del próximo encargo | Obliga a quien contrata a ser claro y justo |
 
 ## La idea, paso a paso
 
-### Qué es un lanzamiento
+### Quién trabaja y cómo
 
-No es un día, sino un periodo que empieza cuando se puede anunciar el libro y termina cuando se revisa qué pasó. La fecha de venta es un hito central, pero buena parte del trabajo ocurre semanas antes (metadatos, prensa, preventa) y después (seguimiento, reposición, correcciones).
+En una editorial conviven personas empleadas, **autónomas** (trabajadores por cuenta propia que facturan cada encargo), contratadas por obra, becarias y personas de empresas proveedoras. Cada régimen tiene derechos y obligaciones distintos según el país. La distinción importa: un «autónomo» que trabaja todos los días en la oficina, con horario fijo y sin otros clientes, puede ser en realidad un empleado, y llamarlo de otra forma puede ser una infracción. Cuál es su situación depende de la ley aplicable y requiere asesoría.
 
-El lanzamiento tampoco es solo comunicación. Si no hay ejemplares, ni ficha, ni archivo digital, ninguna campaña lo compensa. Y al revés: un libro bien producido que nadie sabe que existe tampoco llega. Por eso el simulador pide las tres piezas a la vez, el cronograma, la ficha y el plan de comunicación, y no permite que una suplante a las otras. Si una falta, las demás describen un libro que no puede encontrarse, comprarse o entregarse.
+También hay trabajo invisible: quien hace el índice, quien maqueta las notas, quien empaqueta en la imprenta. Una auditoría honrada de la cadena no se detiene en los nombres que aparecen en la cubierta.
 
-### Empezar por el final
+### El mapa de la cadena
 
-La herramienta básica es el **cronograma inverso**: fijas la fecha de venta y vas restando lo que tarda cada tarea, con holgura. Si el total no cabe, la fecha es la que debe cambiar o el alcance, no la realidad.
+Antes de hablar de condiciones, conviene dibujar quién interviene en un libro concreto y en qué momento. Para el libro de Lorena: la autora entrega el manuscrito; una persona edita la estructura; otra corrige el estilo; una ilustradora prepara sesenta dibujos; alguien diseña y maqueta; se corrigen pruebas; una persona hace el índice; se prepara el archivo para la imprenta; una imprenta imprime y encuaderna; una distribuidora almacena y transporta; las librerías venden; alguien lleva la promoción y alguien atiende las cuentas.
 
-Supón catorce semanas. Contando hacia atrás en semanas respecto de la venta (S0):
+Cada flecha entre pasos es un posible cuello de botella. Cuando un paso se atrasa, el siguiente suele absorberlo con menos tiempo. El último eslabón antes de imprimir, que suele ser corrección de pruebas y maqueta, recibe toda la demora acumulada. Ver el mapa permite preguntar quién paga los retrasos y no dejar que la respuesta sea siempre la persona más precaria.
 
-- S-14: texto aprobado y contrato firmado.
-- S-12: cubierta aprobada y metadatos principales completos.
-- S-10: ficha enviada a distribuidor y tiendas; preventa posible.
-- S-8: archivo de imprenta aprobado.
-- S-7: inicio de impresión (con un plazo de cinco semanas).
-- S-2: recepción de ejemplares; envío a librerías.
-- S0: venta.
-- S+4: primer balance.
+El mapa también muestra quién no está en tu relación directa, como el personal de la imprenta. No decides su salario, pero sí puedes preguntar por condiciones, evitar pedidos urgentes innecesarios y elegir proveedores que respondan. La responsabilidad disminuye con la distancia, pero no desaparece.
 
-La impresión termina en S-2 solo si se inicia en S-7 y no hay retraso. Hay una sola semana de holgura entre aprobar en S-8 y empezar en S-7, y dos semanas entre la llegada del stock y la venta. Si la aprobación de cubierta se atrasa dos semanas, todo lo que depende de ella se mueve, o se consume la holgura.
+### Principios de un trabajo decente
 
-Los plazos reales varían: depende de la imprenta, del formato, de la época y del distribuidor. Pide confirmación por escrito y no supongas.
+La Organización Internacional del Trabajo declara como principios y derechos fundamentales en el trabajo la libertad de asociación y la negociación colectiva, la eliminación del trabajo forzoso, la abolición del trabajo infantil, la eliminación de la discriminación y un entorno de trabajo seguro y saludable. No son un reglamento sobre tarifas editoriales, pero marcan un piso. Sobre él, una editorial puede exigirse claridad, pago puntual, plazos razonables y reconocimiento.
 
-![Secuencia de dependencias de un lanzamiento: archivos aprobados, metadatos cargados, producción, distribución a tiendas y, al final, comunicación y evento](../../../assets/diagramas/clases/49-10-1.svg)
+### Estimar antes de poner precio
 
-La secuencia muestra que la comunicación depende de todo lo anterior. Lo que se ve es un orden de dependencias y no de calendario: la prensa puede empezar antes de la venta, pero no antes de que texto y cubierta estén aprobados. Sostiene que un retraso temprano arrastra a los demás. Deja de valer si se lee como que nada puede hacerse en paralelo: los textos de venta se pueden redactar mientras se imprime, siempre que se sepa qué puede cambiar.
+Un plazo sensato empieza por medir. ¿Cuántas palabras o páginas? ¿Qué tipo de tarea: corrección ortotipográfica, de estilo, de pruebas, traducción, ilustración? ¿Qué calidad tiene el material? Un manuscrito sin unificar exige mucho más que uno limpio. Lo mejor es hacer una **muestra**: corregir diez páginas, medir el tiempo y extrapolar.
 
-### Objetivo del lanzamiento
+**Ejemplo con cifras inventadas.** El libro tiene 70.000 palabras. En la muestra Ricardo avanza 2.000 palabras por hora en una primera pasada de estilo. Serían 35 horas, más 8 de consultas y unificación, más 7 de revisión: 50 horas. No cabe en un par de días. Con cinco horas productivas al día, son diez días de trabajo, y si tiene otros compromisos, tres semanas.
 
-Antes del primer hito, escribe para qué lanzas. No es lo mismo querer presentar una autora nueva a las librerías de su región, mover el fondo de la colección, o conseguir lectores previos para un segundo libro. Cada objetivo cambia canales, presupuesto y criterio de éxito. Un objetivo útil es concreto y observable: «que las librerías de los tres pueblos tengan el libro en su primera semana» o «reunir cincuenta reservas antes de la venta». Las cifras del simulador son decisiones tuyas, no promesas, y deben ir rotuladas así.
+**Contraejemplo.** «Es cosa de un par de días» se dice sin mirar el archivo. El plazo se calcula desde el calendario de la editorial y no desde la tarea. Cuando no cabe, alguien lo compensará con horas nocturnas o con peor calidad.
 
-Si el objetivo no cabe en los recursos, redúcelo pronto. Un plan modesto y cumplido enseña más que uno amplio abandonado a mitad de camino.
+### Tipos de tarea y sus ritmos
 
-### Dependencias y responsables
+No toda «corrección» cuesta lo mismo. La **corrección ortotipográfica** atiende ortografía, puntuación y errores de composición y suele avanzar más rápido. La **corrección de estilo** reorganiza frases, unifica términos y detecta incoherencias, y es más lenta. La **edición de desarrollo** trabaja estructura y argumento y puede llevar semanas. La **corrección de pruebas** compara la maqueta con el original y requiere atención a cortes de línea, numeración y llamadas. En traducción, un texto literario, uno técnico y uno promocional no tienen el mismo ritmo, y en ilustración, un boceto a lápiz no es un arte final a color.
 
-Cada tarea del cronograma lleva: nombre, duración estimada, **dependencias** (qué debe terminar antes), **responsable** (una persona, no «el equipo»), fecha límite, y cómo se sabe que terminó. La última columna evita el clásico «ya casi».
+Si la carta dice solo «corregir», cada parte imaginará un nivel. La mayoría de las disputas sobre precio nacen de aquí. Pon ejemplos en la carta: «detectar y corregir errores de concordancia: sí; reescribir un párrafo confuso: proponer, no sustituir; comprobar fechas: no». Con ello, quien trabaja sabe dónde parar y quien paga sabe qué esperar.
 
-Una tarea está terminada cuando alguien la acepta. «Cubierta aprobada» significa que la persona que aprueba la aprobó por escrito, con el archivo y la versión, no que el diseñador la envió.
+El estado del material cambia el ritmo tanto como la tarea. Un original con notas sin formato, citas sin referencia o imágenes sin resolución suficiente obliga a trabajo previo que nadie presupuestó. Pide una mirada antes de cerrar el precio y declara qué encontraste.
 
-Busca la **ruta crítica**: la cadena de tareas sin holgura cuyo retraso mueve el final. No necesitas un programa para verla: marca las que dependen unas de otras y no tienen margen. Vigílala cada semana.
+### Cuánto cuesta una hora autónoma
 
-### Tres fechas
+Quien trabaja por cuenta propia no puede cobrar solo lo que ganaría un empleado por una hora. Debe cubrir impuestos y cotizaciones, vacaciones, enfermedad, equipos, programas, formación, tiempo de gestión y los periodos sin encargos. No todas sus horas se facturan. Un cálculo sencillo: ingreso anual deseado más gastos, dividido por las horas facturables, que pueden ser bastante menos de las horas totales de trabajo.
 
-![Comparación entre la fecha de publicación anunciada, la de entrega a distribución y la de disponibilidad real en tiendas](../../../assets/diagramas/clases/49-10-2.svg)
+No vamos a dar tarifas de referencia: varían por país, especialidad y época, y algunas asociaciones profesionales publican orientaciones que conviene consultar con fecha. Lo que sí importa: una oferta que no permitiría vivir a nadie competente está transfiriendo el costo a quien la acepta.
 
-La comparación muestra que el mismo libro tiene al menos tres fechas que se mezclan en las conversaciones. Lo que se ve es que solo la última es lo que experimenta el comprador. Sostiene que se anuncia una fecha cuando las otras dos la permiten. Deja de valer si se supone que cada canal se comporta igual: una tienda puede mostrar la ficha antes de tener stock y una librería puede tardar en recibirlo.
+![Comparación entre pago por tarea, pago por hora y regalías o participación, según quién asume el riesgo del tiempo y de las ventas](../../../assets/diagramas/clases/49-10-3.svg)
 
-La preventa agrega una obligación: lo que alguien paga hoy debe entregarse cuando dijiste. Si la fecha cambia, avisa y ofrece lo que corresponda según las condiciones y la ley aplicable.
+La comparación muestra quién carga el riesgo. En el pago por tarea, quien ejecuta carga el tiempo extra; por hora, quien contrata paga el tiempo pero quiere una estimación; en participación, quien trabaja depende de ventas que no controla. La conclusión es que una oferta de «parte de las ventas» en vez de tarifa no es neutral: traslada el riesgo a la persona con menos información. Deja de valer si se supone que una forma es siempre mejor; depende de la tarea y de la negociación.
 
-### La ficha de metadatos
+### Poder, información y miedo
 
-Los metadatos describen el libro para que sistemas y personas lo identifiquen y encuentren. La plantilla del programa incluye: título y subtítulo, autor y roles, idioma, ISBN por formato, editorial y sello, fecha, formato y páginas, precio y moneda, clasificación temática, palabras clave, sinopsis corta y larga, biografía, derechos territoriales, accesibilidad, licencia y cubierta.
+La desigualdad no es solo de dinero. Quien contrata sabe el presupuesto, el calendario real y si hay otros candidatos. Quien trabaja solo sabe lo que le dicen. Además teme que una negativa o una queja le cierre la puerta. Por eso una persona puede aceptar un plazo imposible «voluntariamente» y no estar en libertad real de negarse.
 
-Varias reglas prácticas:
+La editorial puede reducir esa asimetría sin renunciar a gestionar: decir el presupuesto disponible, explicar el calendario, avisar si habrá más trabajo o no, y garantizar que rechazar un encargo no tiene castigo. Esta última promesa solo vale si se cumple: si quien dice que no desaparece de la lista, todos aprenden la lección.
 
-- **Cada formato** (impreso, EPUB, audio) es un producto distinto y suele necesitar su propio identificador; verifica las reglas de la agencia que asigna el ISBN en tu país.
-- **Coherencia:** título, autor y fecha deben coincidir en ficha, portada, página legal y tienda.
-- **Clasificación:** elige la categoría que describe el libro y no la más amplia ni la que crees que vende más; una categoría engañosa molesta al lector. Sistemas como Thema o BISAC tienen sus propios esquemas y versiones.
-- **Fuente única:** una ficha aprobada de la que se copia todo, como aprendiste en el registro de errores.
+**Ejemplo.** Lorena le dice a Ricardo: «Tenemos una cantidad máxima y necesitamos saber si cabe la corrección de estilo completa. Si no, preferimos reducir el nivel de corrección a que la hagas mal. Puedes decir que no sin que eso afecte otros encargos». Ricardo puede proponer una solución porque ve el problema. **Contraejemplo.** «¿Puedes? Contesta hoy, hay otra persona esperando». La urgencia fabricada impide calcular.
 
-Para intercambiar datos entre empresas existe **ONIX para libros**, un estándar XML mantenido por EDItEUR; su página indica la versión 3.1 como la recomendada para implementaciones nuevas, con revisiones posteriores, y que la 2.1 quedó obsoleta. No necesitas generar ONIX para el simulador, pero conviene saber que la ficha que preparas es su materia prima.
+![Secuencia de seis pasos de un encargo justo: definir la tarea, estimar horas, ofrecer condiciones, firmar la carta, acompañar el trabajo y pagar a tiempo](../../../assets/diagramas/clases/49-10-1.svg)
 
-### Derechos antes de publicar
+La secuencia muestra que la carta es el centro, pero no el principio: antes hay que definir la tarea y estimar; después, acompañar y pagar. Sostiene que un contrato firmado sobre una estimación inventada no protege a nadie. Deja de valer en encargos mínimos, donde un correo claro y aceptado cumple la función sin necesidad de un documento formal.
 
-Antes de anunciar, confirma que cada elemento del libro se puede usar: texto, fotografías, ilustraciones, citas largas, tipografías de la cubierta y mapas. Un permiso pendiente es un riesgo de calendario tanto como legal, porque retrasa la cubierta y con ella la ficha. Lleva una matriz sencilla con elemento, titular, permiso, alcance y vigencia. Si el plan incluye un fragmento de lectura en la web, comprueba que el contrato con la autora lo permite. La respuesta depende del contrato y de la ley aplicable; no es asesoría legal.
+### La carta de encargo
 
-Ten en cuenta también los territorios, que suelen olvidarse en los lanzamientos pequeños. Si la tienda digital vende en varios países, la ficha declara dónde puedes venderlo; declarar más de lo que tienes es un incumplimiento que se descubre tarde.
+Una **carta de encargo** es el acuerdo escrito antes de empezar. Debe decir:
 
-### Sinopsis y veracidad
+- **Partes** y datos de contacto.
+- **Tarea** y **alcance**: qué entra y qué no. «Corrección de estilo; no incluye reescritura de capítulos ni búsqueda de fuentes».
+- **Material** que se entregará y en qué estado, y cuándo.
+- **Entregables**, formato y sistema de marcas.
+- **Plazo** y fechas intermedias, con qué pasa si la editorial entrega tarde.
+- **Revisiones** incluidas: cuántas rondas.
+- **Precio**, base de cálculo y gastos.
+- **Forma y fecha de pago**, y qué ocurre con los retrasos.
+- **Derechos** sobre lo que se produzca.
+- **Crédito**: nombre y función, dónde.
+- **Confidencialidad** y uso de herramientas, como la IA.
+- **Cancelación**: qué se paga si el encargo se detiene.
 
-La sinopsis vende diciendo lo cierto. Debe dejar claro de qué trata el libro, para quién y en qué género, sin revelar lo que destruye la lectura ni prometer lo que no hay. «La crónica definitiva del mar» es una afirmación que nadie puede sostener; «tres crónicas sobre oficios de la costa» se puede comprobar.
+Una carta breve que cubre esto vale más que un documento largo que nadie lee.
 
-No inventes elogios ni premios. Una cita de prensa o de un lector necesita su autor, su contexto y su permiso. No pagues ni publiques reseñas falsas. La clase de ética del marketing del bloque de marketing trata esto.
+### Qué hacer cuando la editorial entrega tarde
 
-### El calendario de comunicación
+Casi siempre el plazo del profesional depende de materiales que entrega la editorial: el manuscrito cerrado, las respuestas del autor, las imágenes. Cuando llegan tarde, lo justo es mover las fechas proporcionalmente. La carta lo debe decir, porque si no, el retraso se convierte en horas nocturnas del último eslabón.
 
-Cada acción tiene objetivo, público, canal, mensaje, responsable, fecha y modo de saber si ocurrió. Un esquema de la plantilla del programa: con doce semanas, metadatos y preventa; con ocho, lectores previos y ejemplares de reseña; con cuatro, nota de prensa y dossier; con una, avisos a la comunidad; en la fecha, lanzamiento y presentación; cuatro semanas después, seguimiento.
+Define también cuánto tiempo tiene la editorial para responder consultas. Si el corrector envía dudas el miércoles y nadie contesta hasta el lunes, no es razonable exigir la entrega del lunes. Anota quién recibe las preguntas y quién decide. Una persona que centraliza evita respuestas contradictorias que obligan a rehacer.
 
-Adapta los plazos a tu escala. Los medios y las librerías trabajan con anticipación distinta, y algunos cierran su programación mucho antes de lo que imaginas: pregunta.
+### Comunicación durante el trabajo
 
-### Mensajes por canal
+Una comunicación honrada avisa de los problemas pronto. El profesional que descubre que el manuscrito necesita mucho más de lo previsto debe decirlo al principio, con ejemplos: tres páginas con los problemas y una estimación revisada. Quien contrata decide entonces: subir el precio, acotar la tarea o cambiar el plazo. Lo que no conviene es el silencio de ambas partes, que termina con una entrega de baja calidad y un reproche.
 
-El mensaje central es uno; la forma cambia.
+Pide además consentimiento para usar el material fuera del encargo, por ejemplo mostrar el trabajo en un portafolio. Una ilustradora quiere enseñar sus dibujos; la editorial puede querer que esperen a la publicación. Se pacta y se escribe.
 
-- **Librerías:** datos de compra (ISBN, precio, fecha, condiciones de distribución) y una razón para exhibirlo.
-- **Prensa:** un ángulo informativo y verificable, contacto y material en alta resolución.
-- **Lectores:** de qué trata y dónde conseguirlo, con un fragmento.
-- **Comunidad propia:** el proceso, con honestidad, y cómo participar.
-- **Autora:** calendario acordado, qué puede anunciar y cuándo.
+### Alcance y cambios
 
-El acuerdo con la autora es crucial. Si anuncia una fecha antes que tú, el plan debe prevenirlo con un calendario compartido y una frase aprobada. Si ya lo hizo, como en el caso, se corrige juntos sin reproches.
+Los conflictos más comunes no son por el precio inicial, sino por el **alcance que crece**. «Ya que estás, revisa también las referencias». Cada añadido razonable requiere un acuerdo: nueva tarifa, nuevo plazo o ambos, por escrito aunque sea en un correo. Quien contrata debe evitar la petición gratuita disfrazada de favor; quien ejecuta, avisar antes de hacer el trabajo, no después.
 
-### Ejemplares de lectura previa
+![Cuatro cuadrantes que cruzan si el plazo es realista con si el alcance está definido, para anticipar conflictos en un encargo](../../../assets/diagramas/clases/49-10-2.svg)
 
-Antes de la venta, muchas editoriales envían ejemplares a personas que pueden reseñar o recomendar: prensa, libreras, lectores previos. Para que sirva, hace falta tiempo (quien lee necesita semanas), un archivo o ejemplar que no cambiará en lo sustancial y una indicación clara de que es una versión anterior si lo es. Si el texto aún tiene pruebas sin corregir, dilo: «copia de lectura no corregida».
+El cuadro cruza plazo y alcance. Sostiene que un plazo realista con alcance vago sigue siendo un riesgo y que ambos se arreglan antes de empezar. Deja de valer si se toma «realista» como algo objetivo: depende de la persona y de su carga, y hay que preguntarlo.
 
-Las condiciones importan. No se pide una reseña positiva a cambio del ejemplar, y quien reseña debe poder decir que lo recibió, según las normas aplicables a la publicidad y la transparencia en su país. Verifica esas reglas. Lleva una tabla: a quién, cuándo, en qué formato y qué respondió. No persigas a quien no contesta más allá de un recordatorio amable.
+### Cómo negociar sin dañar la relación
 
-### Preventa: qué abre y qué cierra
+Negociar un encargo no es regatear. Es buscar una combinación de alcance, plazo y precio que las dos partes puedan cumplir. Si una de las tres cambia, al menos otra debe cambiar. Cuando alguien pide lo mismo en menos tiempo, la respuesta honrada es preguntar qué se sacrifica: el nivel de revisión, el número de rondas, o el precio que compensa las horas extra.
 
-La preventa permite medir interés temprano y asegurar ventas, y da a las librerías una señal. Exige que la ficha esté correcta, porque el comprador decide con ella. Decide de antemano qué pasa si cambia la fecha, el precio o el formato, y cómo se gestionan reembolsos.
+Para quien trabaja, conviene tener pensado de antemano su mínimo aceptable, lo que ofrecería a cambio y lo que no hará. Responder con números y ejemplos funciona mejor que con molestia: «Con cinco días puedo hacer una corrección ortotipográfica; la de estilo requiere diez». Para quien encarga, ayuda decir cuál es la restricción verdadera. A veces el plazo se puede mover y el dinero no; a veces al revés. Si las dos personas saben dónde está la rigidez, encuentran soluciones que no se ven desde la postura.
 
-No leas la preventa como pronóstico fiable de las ventas totales. Un libro con una comunidad movilizada puede concentrar compras al inicio y decaer; otro puede vender poco al principio y crecer con recomendaciones. Anota la cifra como dato de interés inicial y no como promesa.
+Y un «no» debe ser posible sin explicaciones largas. Si toda negativa necesita justificarse como si fuera un agravio, la libertad de la que hablamos al describir el poder desigual es solo aparente.
 
-### Librerías y distribuidores
+### Plazos y urgencias
 
-Las librerías necesitan información con tiempo y en una forma útil: identificador, precio, fecha de disponibilidad, condiciones de devolución, distribuidor al que pedir, y por qué les conviene tener el libro. Una nota de prensa general no suele ser lo que necesitan.
+Las urgencias existen: una noticia, una convocatoria, un error grave. Lo que no debe normalizarse es la urgencia como método. Una urgencia real se paga con un recargo y se ofrece sin penalizar a quien la rechaza. Si siempre hay urgencia, falta planificación, y quien la paga es quien trabaja al final de la cadena. Mira el calendario de atrás hacia adelante: imprenta, pruebas, corrección, maquetación, edición. Si la corrección queda con tres días, el problema nació meses antes.
 
-Coordina con el distribuidor quién informa a quién. Si ambos escriben con datos distintos, la librería dudará de los dos. Para una feria, confirma cantidad de ejemplares, lugar de entrega, horario, quién vende y cómo se devuelve lo no vendido. Los acuerdos se ponen por escrito.
+### Precio bajo, precio cerrado y presupuesto corto
 
-### Prensa y medios
+Cuando el presupuesto no alcanza, hay salidas honradas. Reducir el número de rondas, limitar la tarea a lo que más importa, repartirla en fases, pedir menos ilustraciones o ampliar el plazo para que la persona lo combine con otros trabajos. Cada salida cambia el producto, y hay que decirlo: una corrección de una sola pasada dejará más errores. Lo que no es salida es esperar que la persona haga lo mismo por menos.
 
-Un medio rara vez publica solo que un libro sale: suele publicar algo que interesa a sus lectores, y el libro entra como parte de esa historia. Busca el ángulo: una efeméride local, un tema de actualidad, la historia de la investigación. No fuerces una actualidad que no existe. Ofrece a cada medio material útil: resumen de tres líneas, datos de la autora, imagen con créditos y derechos resueltos, contacto y disponibilidad.
+Con un precio cerrado, acuerda qué pasa si el volumen real supera el estimado en cierta proporción. Puede fijarse un porcentaje de margen a partir del cual se renegocia. Con pago por hora, pide una estimación con tope y aviso antes de acercarse a él.
 
-Si ofreces una exclusiva, cumple lo pactado: no envíes lo mismo a otro medio. Registra los envíos y las respuestas y respeta los silencios.
+### Pagar a tiempo
 
-### Comunidad y redes
+El pago tardío convierte al trabajador en prestamista sin interés. Fija una fecha concreta vinculada a un hecho que controles, por ejemplo treinta días desde la entrega aceptada, y no «cuando cobremos». Si el dinero depende de una subvención que no ha llegado, dilo antes de encargar y permite decidir. En muchos lugares hay normas sobre plazos de pago entre empresas; depende de la ley aplicable.
 
-La comunidad propia no es un canal de publicidad ilimitada. Ofrece algo que valga: el proceso, una lectura, una conversación. Pide acciones concretas y pequeñas, como reservar o recomendar a alguien que disfrutaría el libro. Evita la urgencia inventada («quedan pocas unidades») cuando no es cierta.
+Define también la aceptación: cuándo se considera entregado, quién lo revisa y en qué plazo. Si no, la aceptación puede demorarse indefinidamente.
 
-Decide qué respondes y en qué plazo. Un lanzamiento genera preguntas sobre envíos, formatos y disponibilidad; una sección de respuestas preparada ahorra horas y errores.
+### Derechos del trabajo por encargo
 
-### El dinero del lanzamiento
+Lo que una persona crea por encargo puede generar derechos a su favor: una traducción, una ilustración, una fotografía, a veces un diseño. Quién los conserva y qué puede hacer la editorial depende del contrato y de la ley. La frase «pago y es mío» no es cierta en todas partes. Di con claridad qué se cede o licencia: para qué libro, formatos, reimpresiones, traducciones, promoción, plazo y territorio. Una ilustradora que cede solo para la primera edición debe saber si la segunda paga de nuevo.
 
-Aun con presupuesto pequeño, escribe las partidas: ejemplares de lectura y envíos, diseño de piezas, local y sonido del evento, desplazamiento de la autora, publicidad si la hay, imprevistos. Contrasta con lo que el título puede aportar: en el simulador de dirección calculaste la contribución; un lanzamiento que gasta más de lo que el título puede devolver debe justificarse por otra razón, como visibilidad del fondo, y decirlo.
+### Exclusividad, urgencia y disponibilidad
 
-### Accesibilidad y formatos
+Algunas editoriales piden que la persona esté disponible «para lo que surja» sin garantizar trabajo. Esa disponibilidad tiene un costo: rechaza otros encargos. Si la quieres, págala o no la pidas. Lo mismo ocurre con las cláusulas de exclusividad que prohíben trabajar para competidores sin compensación.
 
-Si hay edición digital, prevé la accesibilidad desde la producción y no al final. El estándar **EPUB Accessibility 1.1** del W3C pide, entre otras cosas, cumplir al menos las pautas WCAG en nivel A (recomienda AA), declarar la conformidad en los metadatos del paquete e incluir metadatos de accesibilidad. En la Unión Europea, la Directiva 2019/882 incluye los libros electrónicos entre los servicios cubiertos y se aplica desde el 28 de junio de 2025; tiene condiciones y excepciones que debes verificar según tu caso. No es asesoría legal.
+Las consultas fuera de horario y las respuestas en minutos son costumbres que se instalan sin decidirlas. Acuerda horarios de respuesta razonables y diferencia la urgencia real. Una persona que puede desconectar trabaja mejor, y eso también se ve en el texto.
 
-Para el lanzamiento significa: probar el archivo en varios lectores, incluir texto alternativo en imágenes y no anunciar «accesible» sin haberlo comprobado.
+### El crédito
 
-### Distribución
+El nombre en los créditos es parte de la retribución: construye trayectoria y responsabilidad. Decide qué funciones se acreditan y aplica el mismo criterio a todos, como hiciste con la tabla de contribuciones. Si alguien pide anonimato, respétalo. No pongas el nombre de quien no hizo el trabajo ni omitas al que lo hizo, aunque se contratara como proveedor.
 
-Antes de prometer disponibilidad, responde: ¿por qué canales?, ¿quién recibe el stock y cuándo?, ¿cuántos ejemplares por canal?, ¿cuáles son las condiciones de devolución?, ¿qué pasa con venta directa? Anota además quién repone si el primer envío se agota y en cuánto tiempo, porque la reposición suele decidir las ventas de las semanas siguientes. Los canales difieren en tiempos de alta de fichas, de recepción y de reposición, y cambian; verifica vigencia con cada uno. Para la feria, los ejemplares deben estar físicamente allí, no «en camino».
+### Uso de herramientas automáticas en el encargo
 
-### Colchones y decisiones de último momento
+Aparece una pregunta nueva: ¿puede el profesional usar IA?, ¿puede la editorial pedir que la use y pagar menos? La carta debe decir qué está permitido, qué datos no pueden cargarse y cómo se declara el uso, como viste en Transparencia en el uso de IA. Si la editorial entrega un borrador generado para que lo revisen, debe decirlo y estimar de nuevo: revisar a fondo un texto automático puede llevar tanto o más que trabajar uno humano. Pagar menos porque «ya viene hecho» sin medirlo es trasladar el riesgo.
 
-La holgura no es pereza: es el precio de la incertidumbre. Ponla donde más duele, por lo general antes de imprenta y antes de la fecha de venta, y no la repartas en trozos diminutos que nadie ve. Cuando una tarea consume parte del colchón, anótalo; si al llegar a la mitad del calendario ya gastaste casi todo, tienes una señal temprana de que la fecha peligra.
+### Trabajo gratis, pruebas y becas
 
-Acuerda además una fecha de decisión irreversible: después de ella no se cambia la cubierta, el texto ni el precio. Sin esa frontera, una corrección de último momento altera un archivo que ya está en la imprenta, o una ficha que las librerías usaron para pedir. Si aparece un error grave después de la fecha, se trata como la crisis que es, con evaluación y aviso, y no como un cambio más.
+Pedir una muestra breve para evaluar es razonable si es corta, igual para todos y no se usa en la obra. Pedir un capítulo entero «de prueba» que luego se publica es trabajo sin pagar. «Exposición» y «experiencia» no pagan alquiler. Las prácticas y becas pueden ser valiosas si forman de verdad, tienen supervisión y cumplen la ley; no deben sustituir puestos pagados.
 
-### Qué se puede medir y cuándo
+### Antigüedad, dependencia y representación
 
-Define antes del lanzamiento dos o tres preguntas que puedas responder. Por ejemplo: ¿llegaron los ejemplares a tiempo a los puntos previstos?, ¿quedaron las fichas correctas en todos los canales?, ¿cuántas personas reservaron antes de la venta? Son observables. «¿Fue un éxito?» no es una pregunta medible sin decir qué éxito esperabas y con qué coste.
+Muchas relaciones se sostienen años sin revisar la tarifa. Lo que era justo al principio deja de serlo cuando suben los costos. Una revisión anual, abierta y sin que la persona tenga que pedirla, es una señal de buena fe. También conviene observar la dependencia: si una persona vive casi solo de tu editorial, retirarle encargos sin aviso es un golpe grave. Avisa con tiempo cuando cambien los planes.
 
-Fija también los momentos de revisión: una semana después, para detectar fallos de datos y de stock; cuatro semanas, para el primer balance; algunos meses más tarde, para ver si el libro sigue moviéndose. Los datos de cada canal llegan con distinto ritmo y algunos solo en liquidaciones posteriores, de modo que un balance temprano es provisional y debe decirlo.
+Las personas pueden organizarse en asociaciones o gremios para informar tarifas, compartir contratos o negociar. Una editorial puede escucharlas sin verlas como amenaza. La libertad de asociación es uno de los principios que la OIT declara fundamentales.
 
-### Riesgos y plan alternativo
+### Cuidado y seguridad
 
-![Cuatro cuadrantes que cruzan probabilidad e impacto de cada riesgo para decidir entre prevenir, vigilar, preparar respaldo o aceptar](../../../assets/diagramas/clases/49-10-3.svg)
+El trabajo de editar implica a veces leer contenidos duros: testimonios de violencia, material sensible. Avisa antes, permite rechazar sin penalización y prevé pausas. El cuidado incluye no escribir a medianoche esperando respuesta inmediata y respetar los días libres. En una imprenta o almacén, la seguridad es responsabilidad de la empresa que los gestiona y conviene preguntar a los proveedores.
 
-El cuadro cruza probabilidad con impacto. Lo que se ve es que lo improbable pero grave no se ignora: se deja preparado. Sostiene que el esfuerzo de prevención se reparte. Deja de valer como cálculo exacto, porque las probabilidades en un simulador son juicios, y conviene escribir por qué se estiman así.
+### Qué puede hacer una editorial como equipo
 
-Cada riesgo serio lleva un **disparador** (dato y fecha) y una **alternativa**. Riesgo: retraso de imprenta. Disparador: si en S-8 no hay aprobación de archivo. Alternativa: mover la venta dos semanas y presentar en la feria con lectura y preventa, sin ejemplares. Alternativa secundaria: tirada corta digital de calidad comparable, si es viable y está presupuestada.
-
-Riesgo de que la autora no pueda asistir: plan B con lectura grabada. Riesgo de error en la ficha: revisión cruzada en S-10. Riesgo de polémica: la clase de crisis.
-
-### El evento
-
-Un evento presencial es la parte más visible y la que menos admite improvisación, porque hay personas en un lugar a una hora. Define objetivo, lugar, fecha, duración, participantes, accesibilidad del espacio, presupuesto y quién vende. No pongas el evento antes de confirmar stock. Si es inevitable fijar la fecha antes, avisa de que habrá presentación y preventa, y no prometas ejemplares. Prevé quién abre, quién cobra, quién registra preguntas y qué pasa si asisten pocas o muchas personas.
-
-### La reunión semanal del lanzamiento
-
-Un cronograma se mantiene vivo con una reunión corta y regular, de quince a treinta minutos. No es para contar todo lo que hizo cada quien, sino para tres preguntas: ¿qué hito vence esta semana y está hecho según su prueba de término?, ¿qué dependencia está en riesgo?, ¿qué disparador se cumplió o está por cumplirse? Cada respuesta termina en una acción con nombre o en una decisión anotada.
-
-Publica después un resumen de cinco líneas para quienes no asistieron, incluida la autora. El silencio entre reuniones es donde nacen los malentendidos: alguien cree que la cubierta está aprobada porque vio un correo, otra persona sigue trabajando con la versión anterior. Si cambia una fecha, el resumen lo dice en la primera línea, junto con las tareas que se movieron.
-
-Cuando el equipo es una sola persona, la reunión es una revisión semanal frente al calendario, con las mismas tres preguntas. Escribir las respuestas obliga a ver que un hito se ha quedado en «casi» tres semanas seguidas, una señal que la memoria suele suavizar.
-
-### Versiones y la fuente única
-
-Durante un lanzamiento, los datos cambian: precio, fecha, subtítulo, número de páginas tras la maquetación definitiva. Cada cambio debe entrar primero en la ficha aprobada, con fecha y quién lo aprobó, y desde allí propagarse a fichas de tiendas, nota de prensa, sitio y materiales del evento. Mantén una lista de los lugares donde se copió cada dato, porque propagar de memoria deja siempre uno atrás.
-
-Comprueba el resultado mirando cada canal como comprador. Una ficha enviada no es una ficha actualizada.
-
-### Accesibilidad del evento y de los materiales
-
-Pensar en quién no puede asistir o no puede leer tu material amplía el público y es parte del cuidado. Pregunta por el acceso físico al lugar y a los baños, ofrece asientos, considera micrófono y ubicación de quien habla, y publica con anticipación la información necesaria. En los materiales digitales, texto alternativo en las imágenes, contraste suficiente y texto real en lugar de imágenes con la fecha. Si grabas, anúncialo y pide consentimiento para registrar a quienes asisten.
-
-### Después
-
-A las cuatro semanas, compara con lo planeado: hitos cumplidos, errores, ventas donde haya dato, reseñas, asistencia. Cuidado con las causas: que las ventas suban tras una nota de prensa no prueba que la causara. Anota lo que observaste, lo que inferiste y lo que no puedes saber. Los datos de ventas de algunos canales llegan tarde o incompletos.
+Que las condiciones no dependan de quién encarga: una plantilla común de carta, un calendario que incluya el tiempo de cada tarea, una fecha fija de pago semanal o mensual, un registro de encargos con plazo, precio y fecha de pago real, y una revisión anual. Permite a las personas externas decir qué salió mal sin miedo a perder el próximo encargo, por ejemplo mediante una encuesta anónima.
 
 ## Ejemplo guiado
 
-Todo es ficticio.
+### Caso 1: rehacer el encargo de Ricardo
 
-### Caso: «Cuaderno de la marea alta»
+Todo es ficticio. Ricardo responde a Lorena: «No puedo hacerlo bien en dos días. Con una muestra estimo cincuenta horas. Puedo entregar la primera pasada en diez días hábiles y revisar consultas después. Si la fecha es fija, puedo corregir solo los capítulos que van a imprenta primero». Lorena aplica el método. Hechos: fecha de imprenta, horas estimadas, presupuesto. Afectados: Ricardo, autor, lectores, equipo. Alternativas: retrasar la imprenta, dividir el libro, contratar a dos correctores con hoja de estilo común, reducir el tipo de corrección. Decide mover la imprenta una semana y pagar la tarifa propuesta.
 
-**Paso 1, fecha.** La feria es en S0, a catorce semanas. Cronograma inverso: cabe, con dos semanas de holgura al final si todo se cumple.
+La carta final, resumida e inventada:
 
-**Paso 2, tarea en riesgo.** La cubierta espera una foto cuyos derechos no están confirmados. Depende de ella la ficha completa (S-12) y la preventa (S-10). Responsable: Jimena Salas, producción. Disparador: si no hay permiso escrito en S-13, se usa la ilustración alternativa ya presupuestada.
+> «Tarea: corrección de estilo de 70.000 palabras. No incluye reescritura ni verificación de datos. Material: archivo el lunes 8. Entrega: primera pasada el viernes 19; consultas resueltas antes del 24. Precio: cantidad acordada, con dos pagos, 40 % al entregar la primera pasada y 60 % al cierre, cada uno a quince días. Crédito: "Corrección de estilo: Ricardo Lizana". Si la editorial entrega tarde, las fechas se mueven igual. Si se cancela, se paga lo trabajado».
 
-**Paso 3, autora.** Jimena Fernández anunció «el mes que viene». Acuerdan publicar juntas: «Nos equivocamos con la fecha: “Cuaderno de la marea alta” saldrá en la feria regional. La preventa abrirá cuando esté confirmada». Sin culpar.
+Antes y después:
 
-**Paso 4, ficha (extracto, con datos inventados):**
+> Antes: «Es cosa de un par de días, te pago cuando cobremos».
 
-| Campo | Valor |
-| --- | --- |
-| Título | Cuaderno de la marea alta |
-| Autora | Jimena Fernández |
-| Formatos | Rústica (ISBN ficticio 000-0-0000-0000-1), EPUB (ISBN ficticio 000-0-0000-0000-2) |
-| Extensión | 168 páginas |
-| Precio | 16 u (rústica), 9 u (digital) |
-| Clasificación | crónica, oficios, zonas costeras |
-| Sinopsis corta | Tres crónicas sobre pescadoras, mareas y los oficios que sostienen tres pueblos de la costa. |
+> Después: «Cincuenta horas estimadas, entrega en diez días hábiles, pago en dos fechas concretas y tu nombre en los créditos».
 
-**Paso 5, mensajes.** A librerías: ISBN, precio, fecha, condiciones y una frase sobre el interés local. A lectores: «Tres crónicas de oficios que viven con la marea. Lee un fragmento y resérvalo». A prensa: el ángulo de los oficios, con datos de la autora.
+### Caso 2: la ilustradora y la segunda edición
 
-**Paso 6, cronograma (extracto).**
+Carmen ilustró un libro por una tarifa. Dos años después la editorial prepara una edición en otro formato con las mismas imágenes. La carta decía «para la primera edición». Lorena no usa las ilustraciones sin más. Escribe a Carmen, explica el nuevo uso, ofrece una cifra y plazo, y espera respuesta. Si Carmen rechaza, se buscan otras imágenes. La editorial aprende: la carta debe prever reediciones, formatos y promoción.
 
-| Semana | Tarea | Depende de | Responsable | Se da por hecha cuando |
-| --- | --- | --- | --- | --- |
-| S-14 | Texto aprobado | Correcciones | Editor | Autora confirma por escrito |
-| S-12 | Cubierta aprobada | Permiso de la foto | Producción | Archivo y versión firmados |
-| S-10 | Fichas enviadas | Cubierta y texto | Metadatos | Confirmación de cada canal |
-| S-8 | Archivo de imprenta | Pruebas cotejadas | Producción | Imprenta lo acepta |
-| S-7 | Impresión | Archivo aceptado | Imprenta | Orden confirmada |
-| S-4 | Nota de prensa | Ficha correcta | Comunicación | Enviada y registrada |
-| S-2 | Ejemplares recibidos | Impresión | Producción | Conteo y revisión de muestra |
-| S0 | Venta y presentación | Stock y fichas | Dirección | Se puede comprar en cada canal |
+### Caso 3: la traductora y la subvención
 
-La última columna convierte «hecho» en algo que otra persona puede comprobar. Observa que en S-2 la tarea no es solo recibir cajas: se revisa una muestra, porque descubrir un pliego mal impreso el día de la feria no deja margen.
+Natalia encarga a una traductora, con cifras inventadas, un libro de 50.000 palabras. La editorial espera una subvención de apoyo a la traducción que aún no está resuelta. La primera idea es encargar ya y pagar «cuando salga». El método revela el problema: la traductora asumiría el riesgo de una decisión que no controla. Natalia le explica la situación y le ofrece tres caminos: esperar la resolución antes de empezar; empezar con una muestra pagada y resolver después; o firmar con un primer pago garantizado por la editorial, pase lo que pase con la subvención, y un segundo condicionado solo si ella lo acepta. La traductora elige la muestra pagada.
 
-**Paso 7, suceso.** La imprenta avisa en S-7 de un atraso de dos semanas. Con los disparadores, decisión: la venta pasa a S+2, la presentación en la feria se mantiene como lectura con preventa y fecha de envío clara. Se avisa a librerías antes que al público. El mensaje público: «La feria tendrá lectura con la autora. El libro llegará dos semanas después; quienes reserven recibirán su ejemplar en cuanto llegue a nuestra bodega». No se dice «por causas ajenas» si la causa está en discusión.
-
-**Paso 8, revisión de veracidad.** Antes de publicar, el equipo marca cada afirmación promocional. «La primera crónica sobre los oficios de la marea» se elimina, porque nadie puede comprobar que sea la primera. «Tres pueblos de la costa» se mantiene, porque el texto lo muestra. Una frase atribuida a una pescadora exige su consentimiento para usarse en la contraportada; al no tenerlo, se reemplaza por una descripción. La revisión toma veinte minutos y evita que la campaña prometa lo que el libro o las personas no dan.
-
-**Balance (S+4).** Se cumplió la lectura; la preventa fue menor de lo previsto; la ficha de una tienda mostró la fecha antigua tres días. Cambio de proceso: revisar fichas en las tiendas después de cada cambio de fecha, no solo enviar la corrección.
-
-**Antes:** «Sale en la feria, ya está anunciado». **Después:** fecha condicionada a hitos, plan B con disparador y mensajes que aguantan un retraso.
-
-### Variante: un lanzamiento solo digital
-
-Si Peumo lanzara solo el EPUB, desaparecen imprenta y distribución física, pero no los plazos. Las tiendas necesitan tiempo para revisar y publicar archivos, y pueden rechazar uno por errores; los canales actualizan a ritmos distintos; la preventa digital tiene reglas propias en cada plataforma. El cronograma reemplaza «impresión» por «validación del archivo», «alta en tiendas» y «comprobación de la ficha visible». La prueba de término es abrir el libro comprado en un dispositivo real, no ver el archivo en el ordenador.
-
-El plan B cambia: ante un rechazo de la tienda, corregir y reenviar, o abrir la venta en un canal ya aprobado y avisar de los demás.
+La carta anota el nombre de la traductora en cubierta o portada según acuerden, los derechos sobre la traducción, las fechas y qué pasa si la subvención no llega. Antes: «Traduce, ya cobrarás». Después: «Muestra de 3.000 palabras pagada a fecha fija; decisión sobre el resto el día que se resuelva la ayuda; si no sale, se cancela sin penalización y se paga lo hecho». Es un acuerdo menos cómodo para la editorial y mucho más honesto.
 
 ## Práctica
 
-### Taller: tu lanzamiento
+**Objetivo.** Redactar `carta-encargo.md`.
 
-**Materiales.** El libro ficticio de esta clase u otro que definas, hoja de cálculo, plantillas de plan de lanzamiento y ficha de metadatos, el registro de errores.
+**Materiales.** Un encargo real anonimizado o inventado (corrección, traducción o ilustración), una muestra de diez páginas y un calendario.
 
-**Tiempo.** Cuatro horas.
+**Tiempo.** Unas dos horas.
 
-1. **Libro y objetivo (20 min).**
-2. **Cronograma inverso (60 min).** Tareas, duración, dependencias, responsable y prueba de término.
-3. **Ficha (45 min).** Completa y con fuente única.
-4. **Plan de comunicación (60 min).** Cinco canales, mensaje, fecha y responsable.
-5. **Riesgos (30 min).** Matriz, disparadores y alternativas.
-6. **Suceso (20 min).** Un compañero introduce un retraso; actualiza.
-7. **Revisión de veracidad (10 min).** Marca cada afirmación promocional y su respaldo.
+1. Describe la tarea y lo que queda fuera (15 minutos).
+2. Haz la muestra, cronométrala y estima horas totales con margen (40 minutos).
+3. Calcula una tarifa por hora mínima con gastos y horas facturables inventadas o propias (20 minutos).
+4. Redacta la carta con todos los apartados (30 minutos).
+5. Simula una negociación con otra persona: plazo corto, presupuesto bajo, nueva tarea (15 minutos).
+6. Anota los cambios acordados.
 
-**Entregables.** `cronograma.md`, `ficha-metadatos.md`, `plan-comunicacion.md`. Declara el uso de IA si la hubo y verifica cada dato.
+**Entregables.** `carta-encargo.md` y `estimacion.md` con la muestra y el cálculo.
 
 ## Ejercicios
 
-### 1. Cronograma inverso
+### 1. Plazo imposible
 
-Calcula las fechas de una venta a dieciséis semanas con imprenta de seis y alta de ficha de cuatro.
+Responde por escrito al «lunes» de Lorena.
 
-**Criterio de aceptación:** ruta crítica marcada y holgura visible. **Pista:** empieza por S0 y resta.
+**Criterio de aceptación:** explica estimación, ofrece alternativas y no insulta. **Pista:** propone qué partes pueden priorizarse.
 
-### 2. Dependencias
+### 2. Alcance
 
-Indica qué se detiene si la cubierta se retrasa dos semanas.
+Reescribe «corrige el libro» como una tarea definida.
 
-**Criterio:** distingue lo que se mueve de lo que puede avanzar. **Solución comentada:** el texto de prensa puede redactarse; la ficha completa y las imágenes no.
+**Criterio:** incluye lo que no entra. **Solución comentada:** nombra el nivel de corrección y los formatos.
 
-### 3. Corrige una sinopsis
+**Pista para definir el alcance.** Prueba tu redacción con un caso raro: una cita mal atribuida que el corrector descubre de paso. ¿Debe corregirla, avisar o ignorarla? Si la carta no contesta, añade una línea sobre hallazgos fuera de la tarea: avisar sin resolver suele ser una buena regla, porque respeta el precio pactado y no deja que el error pase en silencio.
 
-Mejora «La obra maestra definitiva sobre el océano que cambiará tu vida».
+### 3. Tarifa
 
-**Criterio:** solo afirmaciones comprobables y un lector claro. **Pista:** di qué pasa y a quién.
+Calcula la tarifa mínima con supuestos declarados.
 
-### 4. Coherencia de ficha
+**Criterio:** incluye tiempo no facturable y gastos. **Pista:** no divide por todas las horas del año.
 
-Detecta errores en una ficha con dos fechas distintas y un ISBN igual para dos formatos.
+**Ejemplo de cálculo con datos inventados.** Si quieres ingresar 24.000 unidades al año, tienes 6.000 de gastos e impuestos propios y estimas 1.000 horas facturables, la tarifa mínima sería de 30 por hora. Si las horas facturables bajan a 800, sube a 37,5. El cambio muestra por qué no se divide entre todas las horas del año: las de gestión, búsqueda de clientes, formación y descanso no las paga nadie por separado.
 
-**Criterio:** explica el efecto de cada error. **Pista:** piensa en lo que verá una librería.
+### 4. Cambio de alcance
 
-### 5. Mensaje de retraso
+Redacta el mensaje que añade la revisión de la bibliografía.
 
-Redacta uno para quienes compraron en preventa.
+**Criterio:** precio y plazo adicionales antes de empezar. **Pista:** un correo basta si queda aceptado.
 
-**Criterio:** nueva fecha o fecha de la próxima noticia, y opción. **Pista:** no prometas lo que no está confirmado.
+**Orientación para el mensaje de cambio de alcance.** Debe poder responderse con un sí o un no: «La revisión de la bibliografía no está incluida. Calculo seis horas más, a la tarifa acordada, y la entrega pasaría al lunes 22. ¿La hago?». Un mensaje así protege a ambas partes: quien paga decide con la cifra delante y quien trabaja no empieza hasta tener respuesta.
 
-### 6. Atribución prudente
+### 5. Créditos
 
-Las ventas se duplican tras una entrevista. Escribe qué afirmarías.
+Propón la página de créditos de un libro ilustrado y traducido.
 
-**Criterio:** separa hecho, inferencia y lo que no sabes. **Pista:** busca otra causa posible.
+**Criterio:** incluye quienes hicieron trabajo sustantivo y respeta anonimatos. **Pista:** usa el criterio de la tabla de contribuciones.
 
-**Variante adicional: prueba de término.** Escribe cómo sabrás que cinco tareas de tu cronograma están terminadas.
+### 6. Regla de equipo
 
-**Criterio:** cada prueba la puede verificar alguien distinto de quien hizo la tarea. **Pista:** «enviado» rara vez basta; busca la aceptación o la visibilidad del resultado.
+Diseña el registro de encargos.
+
+**Criterio:** permite ver retrasos de pago. **Pista:** fecha prometida y fecha real.
+
+**Orientación para el registro de equipo.** Una hoja con columnas de persona, tarea, fecha de encargo, fecha prometida de entrega, fecha de aceptación, fecha prometida de pago y fecha real de pago basta. Revísala una vez al mes y mira la diferencia entre las dos últimas columnas. Si se repite un retraso de la misma área, el problema no es de la persona externa sino del proceso de aprobación de facturas, y se corrige ahí.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Fecha anunciada sin imprenta confirmada | Entusiasmo | Anuncia cuando los hitos lo permitan |
-| Tareas sin dueño | «El equipo lo hace» | Nombra una persona |
-| Ficha distinta en cada canal | Copias sueltas | Fuente única aprobada |
-| Promesas infladas | Deseo de vender | Cada afirmación con respaldo |
-| Evento sin ejemplares | No se confirmó el stock | Verifica recepción |
-| Sin plan B | Optimismo | Disparadores y alternativas |
-| «La campaña funcionó» sin datos | Correlación leída como causa | Distingue observado e inferido |
+| Empezar sin nada escrito | Confianza y prisa | Carta breve antes del primer archivo |
+| «Pago cuando cobre» | Se traslada el riesgo | Fecha concreta o avisar antes |
+| Añadidos gratis | Alcance no definido | Cada cambio con precio o plazo |
+| Plazo de calendario, no de tarea | Mala planificación | Estimar y planificar hacia atrás |
+| Crédito omitido | Se ve como proveedor | Criterio de créditos igual para todos |
+| Encargo gratis por visibilidad | Se confunde oportunidad y pago | Pagar o reducir la petición |
 
-El error más visible es anunciar lo que no existe todavía. El más dañino a la larga es publicar datos incoherentes: un libro con dos fechas o dos precios parece descuidado y puede confundir a sistemas y compradores.
+El más dañino es pagar tarde de forma habitual. No se ve en el libro, pero expulsa a las personas que no pueden financiar a la editorial y selecciona a quienes sí, con lo que la cadena se vuelve más estrecha y menos diversa.
+
+Otro error serio es creer que escribir un contrato es desconfianza. Es lo contrario: protege la relación cuando la memoria de cada parte difiere.
+
+Un fallo más es acreditar mal. Poner «revisión» a quien corrigió a fondo, mezclar en una sola línea a quien tradujo y a quien revisó, o escribir el nombre con errores borra trabajo real. Envía los créditos a las personas antes de imprimir y pide que confirmen cómo quieren aparecer. Es un minuto y evita un error permanente en cientos de ejemplares.
 
 ## Autoevaluación
 
-**1. ¿Para qué sirve el cronograma inverso?**
+**1. ¿Por qué una hora autónoma cuesta más que una de salario?**
 
 <details><summary>Respuesta</summary>
 
-Para comprobar si la fecha es posible y ver qué hitos sostienen la venta.
+Porque debe cubrir impuestos, vacaciones, enfermedad, equipos, gestión y periodos sin trabajo, y no todas las horas se facturan.
 
 </details>
 
-**2. ¿Qué es la ruta crítica?**
+**2. ¿Cómo estimarías un plazo?**
 
 <details><summary>Respuesta</summary>
 
-La cadena de tareas dependientes y sin holgura cuyo retraso mueve el final.
+Midiendo el volumen y haciendo una muestra cronometrada, más consultas, revisiones y margen, y comparándolo con la disponibilidad real.
 
 </details>
 
-**3. ¿Por qué distinguir tres fechas?**
+**3. ¿Qué es un cambio de alcance y cómo se maneja?**
 
 <details><summary>Respuesta</summary>
 
-Porque anunciar, entregar a distribución y estar disponible ocurren en momentos distintos; confundirlos genera promesas rotas.
+Una tarea añadida a la pactada; se acuerda precio o plazo por escrito antes de hacerla.
 
 </details>
 
-**4. ¿Basta un ISBN para el impreso y el EPUB?**
+**4. ¿Qué riesgo traslada el pago por participación?**
 
 <details><summary>Respuesta</summary>
 
-Por lo general cada formato se identifica por separado; verifica la regla de tu agencia.
+El de las ventas, que la persona no controla, además del tiempo. Exige información clara y decisión libre.
 
 </details>
 
-**5. ¿Qué es un disparador en este plan?**
+**5. ¿Qué hay que decidir sobre derechos en una ilustración por encargo?**
 
 <details><summary>Respuesta</summary>
 
-Un dato con fecha que activa la alternativa, por ejemplo, no tener el archivo aprobado en una semana dada.
+Qué se cede o licencia, para qué usos, formatos, plazo, territorio y reediciones; la ley aplicable determina qué puede hacerse.
 
 </details>
 
-**6. ¿Qué hace veraz una sinopsis?**
+**6. ¿Cuándo es abusiva una prueba gratuita?**
 
 <details><summary>Respuesta</summary>
 
-Que describa contenido y público sin afirmaciones que no se puedan sostener ni elogios inventados.
+Cuando es larga, se usa en la obra, se pide a una sola persona o sustituye el trabajo pagado.
 
 </details>
 
-**7. ¿Qué implica declarar accesibilidad?**
+**7. ¿Qué principios marcan un piso internacional?**
 
 <details><summary>Respuesta</summary>
 
-Haber comprobado el archivo contra criterios concretos y registrarlo en sus metadatos.
+Los de la declaración de la OIT: libertad de asociación y negociación colectiva, contra el trabajo forzoso e infantil, no discriminación y entorno seguro y saludable.
 
 </details>
 
-**8. ¿Qué puedes concluir de un alza de ventas?**
+**8. ¿Cómo evitar que dependa de la buena voluntad?**
 
 <details><summary>Respuesta</summary>
 
-Que ocurrió; atribuirla a una acción exige descartar otras causas, algo que a menudo no puedes.
+Con plantillas, calendario por tareas, fecha de pago fija, registro y vía para reclamar.
 
 </details>
 
@@ -434,82 +384,80 @@ Que ocurrió; atribuirla a una acción exige descartar otras causas, algo que a 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Cronograma inverso | backward scheduling | Planificación que parte de la fecha final. |
-| Hito | milestone | Punto verificable del proyecto. |
-| Dependencia | dependency | Relación que impide empezar una tarea sin otra. |
-| Ruta crítica | critical path | Cadena sin holgura que determina la fecha final. |
-| Preventa | pre-order | Venta anterior a la disponibilidad. |
-| Metadatos | metadata | Datos que describen e identifican el libro. |
-| ONIX | ONIX for Books | Estándar XML para intercambiar metadatos de libros. |
-| Disparador | trigger | Condición que activa un plan alternativo. |
+| Autónomo | freelancer | Persona que trabaja por cuenta propia y factura encargos. |
+| Carta de encargo | commissioning letter | Acuerdo escrito previo sobre una tarea y sus condiciones. |
+| Alcance | scope | Lo que incluye y excluye un encargo. |
+| Muestra | sample | Parte trabajada para estimar tiempo y calidad. |
+| Horas facturables | billable hours | Horas que se pueden cobrar a clientes. |
+| Aceptación | acceptance | Momento en que se da por entregado el trabajo. |
+| Cesión o licencia | assignment or licence | Transferencia o permiso de uso de derechos. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son el cronograma, la ficha de metadatos y el plan de comunicación. El criterio: hitos y dependencias, ficha completa y mensajes por canal, con veracidad, fechas realistas y alternativa.
+El artefacto es `carta-encargo.md`: modelo de carta de encargo con tarifa, plazo, derechos y crédito.
 
 Lista de verificación:
 
-- Cronograma inverso con responsables y prueba de término.
-- Ruta crítica marcada.
-- Ficha completa y coherente.
-- Mensajes para al menos cuatro canales.
-- Riesgos con disparador y alternativa.
-- Preventa y evento condicionados a hitos.
-- Afirmaciones promocionales con respaldo.
-- Datos rotulados como ficticios.
+- Define tarea, alcance y exclusiones.
+- Plazo basado en una estimación mostrada.
+- Precio, forma y fecha de pago.
+- Revisiones, cambios y cancelación.
+- Derechos descritos y ley pendiente de asesoría.
+- Crédito con nombre y función.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Cronograma | Lista de fechas | Hitos y dependencias | Holgura y ruta crítica |
-| Ficha | Campos vacíos | Completa | Coherente y con fuente única |
-| Comunicación | Un mensaje | Por canal | Veraz y con seguimiento |
-| Riesgos | Ninguno | Listados | Disparadores y plan B probado |
+| Realismo | Plazo sin estimación | Con muestra | Con margen y alternativas |
+| Claridad | Huecos | Todos los apartados | Probado en una negociación |
+| Equidad | Traslada riesgo | Equilibrado | Prevé retrasos y vía de queja |
 
 ## Límites
 
-El simulador no predice ventas ni reproduce condiciones de distribución reales. Los plazos, costos, reglas de tiendas y de agencias de ISBN varían y cambian: verifica vigencia. Las obligaciones de consumo, publicidad, accesibilidad y preventa dependen de la ley aplicable; no es asesoría legal.
+Las leyes laborales, de autónomos, de plazos de pago y de propiedad intelectual varían por país y no son asesoría legal. Esta clase no fija tarifas ni describe el mercado real de ninguno. Las normas de la OIT citadas marcan principios, no detalles editoriales, y su aplicación depende de ratificaciones y leyes nacionales.
 
-Sobre ética: no uses datos personales de lectores sin base para ello, no compres reseñas y no presiones a la comunidad. Sobre IA: si redacta sinopsis o mensajes, verifica cada hecho. Sobre accesibilidad: los materiales de prensa y el evento también deben ser accesibles.
+No trata en profundidad la negociación colectiva ni las condiciones de fábricas e imprentas. Si usas IA para redactar la carta, revísala contra la ley y no introduzcas datos personales. En accesibilidad, ofrece la carta en un formato legible y adaptable; en derechos, no uses trabajos de prueba sin permiso.
 
-### ¿Cuánto tiempo antes debo empezar?
+### ¿Cómo sé que el plazo que propongo es razonable?
 
-Depende del libro y del canal. Calcula hacia atrás y añade holgura en lugar de copiar un plazo ajeno.
+Compáralo con lo que tú podrías hacer en una semana normal, no en la mejor semana de tu vida. Cuenta los otros compromisos, los fines de semana y un margen para lo imprevisto. Después pregunta a la persona y cree su respuesta: ella conoce su ritmo. Si no tienes referencias, la muestra cronometrada es la mejor herramienta y cuesta poco para lo que evita.
 
-### ¿Puedo reutilizar este plan para el siguiente libro?
+### ¿Y si la editorial no tiene presupuesto?
 
-Reutiliza la estructura: las tareas, las pruebas de término y la matriz de riesgos. No reutilices los plazos, los canales ni los mensajes sin revisarlos, porque cambian con el formato, el género, la época y el público. Empieza cada lanzamiento leyendo el balance del anterior: qué hito se atrasó, qué pregunta se repitió y qué ficha quedó mal. Esa lectura de diez minutos es la forma más barata de mejorar, y convierte cada lanzamiento en aprendizaje para el equipo y no solo para quien lo coordinó.
+Reduce la tarea, amplía el plazo o no encargues. Ofrecer menos a alguien sin decirle por qué no resuelve el problema.
 
-Guarda además los archivos definitivos con su versión y fecha, para saber qué circuló si alguien pregunta meses después.
+### ¿Debo pagar las consultas y reuniones?
 
-### ¿Qué hago si la autora no quiere exponerse?
+Las reuniones, las consultas y las lecturas previas son parte del trabajo si las pides tú. Inclúyelas en la estimación o factúralas aparte según lo pactado. Una reunión de una hora para explicar el proyecto, repetida varias veces, puede sumar más que una jornada. Si no la quieres pagar, envía el resumen por escrito y deja que la persona pregunte lo que necesite. Lo que no es razonable es esperar asistencia sin límite y tratarla como cortesía.
 
-Se respeta. Acuerda qué acciones sí aceptará, como una entrevista escrita o una lectura grabada, y diseña el plan sin depender de su presencia. No publiques datos personales ni fotos sin consentimiento, y no insinúes que la ausencia es desinterés. Un libro puede presentarse con lectores, libreras u otras voces.
+### ¿Qué hago si la carta llega con el trabajo empezado?
 
-### ¿Y si no hay presupuesto para publicidad?
+Firma igual y anota la fecha real de inicio. Es mejor fijar condiciones tarde que dejarlas a la memoria. Evita la retroactividad que cambie lo hablado, como un plazo más corto del acordado de palabra, y deja por escrito lo que se hizo antes de la firma para que se pague según lo conversado. Aprovecha para mejorar el proceso: la próxima carta se envía antes del primer archivo.
 
-El plan puede apoyarse en librerías, comunidad, bibliotecas y prensa local, con acciones pequeñas y responsables claros.
+### ¿Puedo pedir que el corrector asuma errores?
+
+Puedes pedir diligencia; la ausencia total de errores no puede garantizarse. Cualquier cláusula de responsabilidad depende de la ley y debe ser proporcionada.
 
 ## Fuentes
 
-- EDItEUR, *ONIX for Books*, página de presentación. Qué respalda: la función del estándar y la versión recomendada (oficial, consultada el 2026-12-27). https://www.editeur.org/83/Overview/
-- W3C, *EPUB Accessibility 1.1*, Recomendación. Qué respalda: requisitos de conformidad y metadatos de accesibilidad (oficial, consultada el 2026-12-27). https://www.w3.org/TR/epub-a11y-11/
-- Unión Europea, Directiva (UE) 2019/882 sobre requisitos de accesibilidad de productos y servicios. Qué respalda: la inclusión de los libros electrónicos y la fecha de aplicación (oficial, consultada el 2026-12-27). https://eur-lex.europa.eu/eli/dir/2019/882/oj
-- Agencia Internacional del ISBN, orientaciones de asignación por formato. Qué respalda: la identificación de productos editoriales (sugerida, no consultada en esta versión).
-- EDItEUR, *Thema*, sistema de categorías temáticas. Qué respalda: la clasificación por temas en el comercio del libro (sugerida, no consultada en esta versión).
+- Organización Internacional del Trabajo, *Declaración relativa a los principios y derechos fundamentales en el trabajo*, https://www.ilo.org/ilo-declaration-fundamental-principles-and-rights-work. Qué respalda: los cinco principios fundamentales citados (oficial, consultada el 2026-12-27).
+- Chartered Institute of Editing and Proofreading (CIEP), orientaciones sobre condiciones y tarifas. Qué respalda: la práctica de acordar alcance y condiciones; verificar vigencia (sugerida, no consultada en esta versión).
+- Society of Authors y asociaciones de traductores e ilustradores, modelos de contrato y códigos de práctica. Qué respalda: cláusulas habituales en trabajo por encargo (sugerida, no consultada en esta versión).
+- Conseil Européen des Associations de Traducteurs Littéraires (CEATL), documentos sobre condiciones de traductores literarios. Qué respalda: la existencia de reflexiones sobre remuneración y crédito (sugerida, no consultada en esta versión).
+- PEN America o PEN International, materiales sobre derechos de traductores. Qué respalda: la defensa del reconocimiento en los créditos (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Integra Metadatos, identificadores y descubribilidad, Marketing del libro y comunidad y Construcción integral de un libro. Aprovecha la clase Simulador: crisis editorial para los riesgos graves y deja evidencia para el Portafolio profesional del editor.
+Esta clase se une a Transparencia y trato con autores y a La editorial como empresa, y continúa las tablas de Integridad académica y autoría en la página de créditos. Ética en el set y la sala de ensayo trata un problema vecino en las artes escénicas y audiovisuales.
 
-El siguiente paso es Auditoría de proyecto editorial. Allí revisarás este lanzamiento, u otro proyecto, con criterios explícitos, y convertirás lo que encontraste en hallazgos y acciones.
+El siguiente paso es Bibliodiversidad y pluralidad editorial. Las condiciones de quien trabaja afectan qué voces pueden sostenerse; ahora mirarás la variedad del conjunto del mercado. Guarda `carta-encargo.md`, que pasará a la política institucional.
 
 ---
 
 <div align="center">
 
-**[← Clase 49.09](../../49/09/README.md) · [📘 Bloque 49](../../../partes/49-evaluacion-portafolio-y-simuladores.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.11 →](../../49/11/README.md)**
+**[← Clase 49.09](../../49/09/README.md) · [📘 Bloque 49](../../../partes/49-etica-sostenibilidad-y-responsabilidad-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 49.11 →](../../49/11/README.md)**
 
-[⏮ Bloque 48](../../../partes/48-etica-sostenibilidad-y-responsabilidad-editorial.md) · [Bloque 50 ⏭](../../../partes/50-carrera-innovacion-y-proyecto-final.md)
+[⏮ Bloque 48](../../../partes/48-edicion-educativa-tecnica-y-especializada.md) · [Bloque 50 ⏭](../../../partes/50-evaluacion-portafolio-y-simuladores.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

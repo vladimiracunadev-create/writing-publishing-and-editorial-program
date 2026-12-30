@@ -1,350 +1,350 @@
 <div align="center">
 
-# 📗 Clase 40.03 — Título, subtítulo y portada como marketing
+# 📗 Clase 40.03 — Librerías: independientes, cadenas y online
 
-**Bloque 40 · Marketing del libro y comunidad · clase 3 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 3 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.02](../../40/02/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.04 →](../../40/04/README.md)**
+**[← Clase 40.02](../../40/02/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.04 →](../../40/04/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-En Público objetivo y posicionamiento escribiste para quién es tu libro, qué comparables elegiría esa persona y en qué se distingue. Ahora toca comprobar si lo primero que ve dice lo mismo. Traes también de Tipografía, diseño y producción física las nociones de jerarquía, contraste y legibilidad, y de Metadatos, identificadores y descubribilidad la idea de que título y subtítulo viajan como datos por catálogos y tiendas.
+Ya tienes el mapa de la cadena y sabes qué hace un distribuidor. En esta clase llegas al lugar donde el libro se encuentra con su comprador. Aunque la venta pase por un intermediario, quien decide si *Huertos en poco espacio* estará en una mesa, en un estante o solo en una base de datos es la librería. Conviene entender cómo piensa cada tipo de punto de venta, porque el mismo libro, con el mismo precio, necesita cosas distintas en cada uno.
 
-El caso es inventado. Teresa Aldunate ha escrito un ensayo sobre los ríos urbanos entubados, esos que corren bajo las calles. Lo ha titulado *Lo que suena debajo*. Es un título hermoso y nadie adivina de qué trata. Las tres personas que han visto la maqueta de cubierta, una mancha azul oscura sobre negro, han supuesto que es una novela de misterio, un libro de poemas o un tratado sobre acústica. La editorial quiere cerrar el diseño la semana que viene.
+El caso es el de la editorial ficticia Faro Chico. Su comercial improvisado, Tomás Riquelme, que también hace la maquetación, va a visitar librerías por primera vez. Lleva ejemplares, una ficha y muchas dudas: cuánto descuento ofrecer, si dejar libros en consignación, qué decir en dos minutos y qué materiales pedirán. Los personajes y las librerías de la clase son inventados.
 
-Vas a producir `titulo-portada.md`, con tres propuestas de título y cubierta, el registro de una prueba con cinco lectores de tu perfil principal y una decisión razonada. No necesitas saber dibujar: un boceto con bloques de color, texto real y una foto provisional propia basta para probar.
+Vas a producir `fichas-librerias.md`: tres fichas de librerías, reales o verosímiles, una independiente, una cadena y una tienda en línea, con política de compra, descuento esperado y materiales requeridos. Si no puedes obtener una condición, anótala como desconocida y di cómo la averiguarías.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué trabajo hace cada elemento: título, subtítulo, imagen, composición y nombre del autor.
-2. Analizar las convenciones visibles de un género a partir de comparables y decidir cuáles respetar.
-3. Proponer títulos que se puedan recordar, buscar y pronunciar, y subtítulos que aclaren sin repetir.
-4. Evaluar una cubierta en miniatura, en la mesa y con criterios básicos de accesibilidad.
-5. Diseñar y conducir una prueba con cinco lectores sin inducir las respuestas.
-6. Decidir con razones cuando el gusto del autor, el de la editorial y el efecto en el lector no coinciden.
+1. Comparar la forma de decidir y de vender de una librería independiente, una cadena y una tienda en línea.
+2. Explicar qué mira un librero para pedir un título y cuántos ejemplares.
+3. Preparar los materiales y la información que cada canal necesita.
+4. Reconocer los distintos niveles de visibilidad y lo que cuesta cada uno.
+5. Conducir una visita breve y respetuosa a una librería, y registrar lo acordado.
+6. Planificar cómo repartir el esfuerzo entre canales según el público del libro.
 
 ## Por qué importa
 
-El título, el subtítulo y la cubierta actúan antes que cualquier otro texto. En una tienda en línea se ven como una imagen del tamaño de un sello junto a otras muchas; en una mesa de librería, a un metro y de reojo. En esas condiciones nadie interpreta: reconoce o pasa de largo.
+Una librería tiene un espacio limitado y recibe muchas más novedades de las que puede exhibir. Elegir es su oficio. Cada libro que pone en la mesa ocupa el sitio de otro y compromete dinero, tiempo de alguien y la confianza de su clientela. Cuando una editorial llega diciendo «este libro es muy bueno», el librero oye algo que ha oído muchas veces. Lo que necesita saber es para quién es, por qué se vendería en su tienda y qué pasa si no se vende.
 
-El error caro no es una cubierta fea. Es una cubierta que promete otro libro. Atrae a quien no lo quería y no la nota quien sí lo habría querido. Ambos efectos aparecen juntos y son difíciles de ver desde dentro, porque quien conoce el contenido lo proyecta sobre la imagen.
+Para la editorial, entender esto ahorra frustración. No todas las librerías son tu cliente, y tratar de estar en todas suele producir muchos ejemplares colocados, pocas ventas y devoluciones. Es preferible estar bien en veinte lugares donde está tu lector que mal en doscientos.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Título | Nombra y evoca | Es lo que se recuerda, se pide y se busca |
-| Subtítulo | Aclara tema, enfoque o lector | Compensa un título metafórico |
-| Convención de género | Señales que el lector ya conoce | Permite clasificar el libro de un vistazo |
-| Miniatura | La imagen reducida pierde detalle | Es como se verá en muchas tiendas |
-| Prueba | Otros dicen qué entienden | Separa intención de efecto |
-| Derechos | Imágenes, fuentes y nombres tienen dueño | Evita retiradas y reclamaciones |
+| Selección | La librería filtra según su público y su espacio | Determina si el libro llega a existir para sus clientes |
+| Modalidad de compra | Firme, consignación u otras fórmulas | Decide quién arriesga y cuándo se cobra |
+| Exhibición | El lugar en la tienda cambia la probabilidad de verlo | La disponibilidad no es visibilidad |
+| Descuento | Margen que retiene quien vende | Condiciona el precio y el interés del canal |
+| Materiales | Datos, imagen y argumento para vender | Sin ellos el personal no puede recomendar |
 
 ## La idea, paso a paso
 
-### La cubierta como promesa
+### Qué hace una librería además de vender
 
-Una cubierta es una **promesa**: dice qué clase de experiencia o de utilidad vas a encontrar dentro. La promesa se hace con palabras y con señales no verbales: color, tipo de letra, imagen, cantidad de espacio libre, acabado. El lector no las analiza una por una; obtiene una impresión conjunta.
+Es tentador imaginar la librería como una estantería con caja. En realidad presta servicios que el precio incluye. **Selecciona**: decide qué entra y qué no, y con eso ahorra al lector un trabajo imposible. **Exhibe**: ordena, agrupa, pone de frente. **Recomienda**: una persona pregunta, escucha y ofrece. **Guarda y encarga**: pide lo que no tiene y avisa cuando llega. **Organiza**: presentaciones, clubes, talleres. Y **asume costos**: alquiler, sueldos, inventario y libros que se estropean por hojearlos.
 
-De aquí sale el criterio de toda la clase. La pregunta no es «¿es bonita?», sino «¿qué cree que es este libro quien la ve por primera vez, y es eso lo que es?». Una cubierta puede ser bellísima y prometer mal. Otra puede ser modesta y prometer con exactitud.
+El descuento que retiene la librería paga todo eso. Cuando lo discutas, recuerda que no es una comisión por pasar una caja registradora. También puedes reconocer que no todos los puntos de venta prestan los mismos servicios, y que por eso las condiciones pueden variar.
 
-![Comparación de las funciones del título, del subtítulo y de la imagen de cubierta dentro de una misma presentación](../../../assets/diagramas/clases/40-03-3.svg)
+### La librería independiente
 
-La comparación reparte el trabajo. Si el título evoca, alguien tiene que aclarar. Si el título ya es descriptivo, el subtítulo puede aportar enfoque o sobrar. La separación no es rígida: hay cubiertas en las que la imagen aclara lo que el título sugiere y no necesitan subtítulo, y géneros donde el nombre del autor pesa más que todo lo demás.
+Llamamos **librería independiente** a la que no pertenece a una cadena y toma sus decisiones localmente. Suele ser pequeña o mediana, tener una personalidad reconocible y una relación cercana con su clientela. Quien compra es con frecuencia quien atiende o quien dirige. Esto tiene ventajas para una editorial pequeña: puedes hablar con la persona que decide, explicarle el libro y obtener una respuesta. También tiene límites: compra pocos ejemplares, dispone de poco espacio y poco tiempo, y puede preferir pagar solo lo vendido.
 
-### El título: qué se le pide
+¿Qué mira una librera al evaluar *Huertos*? Si su clientela se interesa por jardinería, hogar o vida sostenible; si ya tiene algo parecido y por qué el nuevo aportaría; si el precio está en línea con su sección; si el libro aguanta el manoseo; y si podrá reponerlo o devolverlo sin complicaciones. La autora local puede ser un argumento fuerte, sobre todo si está dispuesta a una actividad en la tienda.
 
-Un título cumple varias funciones que a veces tiran en direcciones opuestas. **Nombra**: permite referirse al libro. **Evoca**: sugiere tono o tema. **Distingue**: no se confunde con otros. **Circula**: se puede recordar, decir en voz alta, escribir en un buscador sin equivocarse.
+**Ejemplo.** Una librería de barrio inventada, La Ventana Verde, recibe la propuesta y pide cinco ejemplares en consignación, con revisión a los sesenta días. Cinco parecen pocos. Para ella es una prueba prudente, y para Faro Chico la oportunidad de medir. Si vende los cinco en un mes y pide diez, la relación habrá empezado sobre datos.
 
-Para probar la circulación, hazle tres preguntas. ¿Puede alguien que lo oye por la radio escribirlo? Juegos de ortografía, números escritos como cifras o palabras extranjeras complican la búsqueda. ¿Puede una persona pedirlo sin sonrojarse o trabarse? ¿Qué aparece al buscarlo? Si ya hay varios libros recientes con el mismo título, la confusión es probable.
+### Las cadenas
 
-Los títulos descriptivos, como *Cómo reparar ventanas de madera*, informan de inmediato y se encuentran bien, pero se parecen entre sí. Los evocadores, como *Lo que suena debajo*, se distinguen y crean curiosidad, pero no informan solos. Ninguna familia es superior. En libros prácticos suele pesar la claridad; en narrativa y poesía, la evocación tiene más espacio, porque el lector espera que el sentido se complete leyendo.
+Una **cadena** opera varias tiendas bajo una misma dirección. La compra suele decidirse, al menos en parte, en una central: una persona o un equipo evalúa catálogos, decide qué entra, cuántos ejemplares y en qué tiendas. Las tiendas pueden tener más o menos autonomía para pedir o destacar.
 
-Hay también un asunto de derechos. En muchas legislaciones un título corto no se protege por derecho de autor como la obra, pero puede estar registrado como marca o generar un conflicto por confusión, sobre todo en series. Depende de la ley aplicable y esto no es asesoría legal. Ante una coincidencia llamativa, consulta antes de imprimir.
+Para el proveedor esto cambia el juego. Una sola decisión puede colocar cientos de ejemplares, y una sola negativa cierra muchas puertas. Las cadenas suelen exigir procedimientos formales: alta como proveedor, información en formatos definidos, plazos de anuncio largos, condiciones de entrega precisas, a veces un distribuidor. Pueden ofrecer acciones de exhibición pagadas o condicionadas a descuentos mayores. El que un libro esté en la mesa de entrada puede reflejar una campaña comercial y no solo un juicio literario; conviene saberlo, y preguntar qué se paga, cuánto dura y cómo se medirá.
 
-### El subtítulo: aclarar sin repetir
+El riesgo específico es la **devolución concentrada**. Una cadena que pide mucho y no rota puede devolver mucho de una vez, con efecto directo en la caja de la editorial. Antes de celebrar un pedido grande, calcula qué pasaría si volviera la mitad.
 
-El **subtítulo** completa lo que el título deja abierto. Puede decir el tema (*los ríos enterrados de la ciudad*), el enfoque (*una historia caminada*), el lector (*para quienes empiezan*) o el límite (*en clima templado*). No conviene que diga las cuatro cosas: un subtítulo de tres líneas no se lee.
+### La tienda en línea
 
-Aplica la regla de no repetición. Si el título contiene «jardín», el subtítulo no necesita volver a decirlo; debe añadir qué jardín, para quién o con qué propósito. Y la regla de palabras corrientes: usa las que tu lector usaría al hablar o buscar. «Hidrografía urbana soterrada» es exacto y ajeno; «ríos escondidos bajo las calles» es igual de exacto y se entiende.
+La **tienda en línea** puede ser la web de una librería física, una librería solo digital o una plataforma generalista. No tiene límite de estante: puede listar millones de títulos. Su problema es el contrario: la abundancia. El libro se descubre por búsqueda, por categorías, por recomendaciones automáticas o porque alguien llega con un enlace.
 
-El contraejemplo típico es el subtítulo de promesa: «el libro que cambiará tu forma de ver la ciudad». No aclara tema ni enfoque y afirma algo que nadie puede asegurar.
+Aquí los **metadatos** hacen el trabajo del librero. Título, subtítulo, autora, materia, descripción, palabras clave, cubierta, formato, páginas, precio y disponibilidad deciden si el libro aparece y si convence. Un error en la materia puede mandar un manual de huertos a una sección de paisajismo profesional donde nadie lo busca. La clase Metadatos, identificadores y descubribilidad profundiza en ello.
 
-Ten presente que título y subtítulo se registran como datos. Deben coincidir en cubierta, portada interior, ISBN, ficha de la tienda y catálogo. Un subtítulo que cambia entre un sitio y otro produce fichas duplicadas y confusión. No uses el campo de subtítulo para amontonar palabras de búsqueda: las tiendas suelen tener reglas contra ello, que conviene verificar en su versión vigente.
+La tienda en línea de una librería independiente es un caso intermedio: tiene el catálogo del distribuidor, a veces sin existencias, y la confianza de su clientela. Las plataformas donde pueden vender muchos vendedores se tratan en Comercio electrónico y marketplace, con sus reglas propias.
 
-### Las convenciones de género
+![Comparación de librería independiente, cadena y tienda en línea según quién decide, cómo se descubre el libro y qué piden al proveedor](../../../assets/diagramas/clases/40-03-1.svg)
 
-Cada género ha desarrollado señales visibles. No son leyes y cambian con los años y entre países, pero el lector habitual las reconoce. Se descubren mirando, no suponiendo: pon juntas las cubiertas de diez o doce libros recientes que tu lector elegiría y anota qué se repite en color, imagen, tipografía, posición del título y del autor.
+La comparación resume quién decide en cada caso y cómo se descubre el libro. La consecuencia es que no sirve un único discurso: con la independiente se conversa, con la cadena se sigue un procedimiento y con la tienda en línea se cuidan datos. Es una simplificación. Hay cadenas con mucha autonomía local, independientes que compran casi todo por internet y tiendas en línea con recomendaciones hechas por personas.
 
-Luego decide elemento por elemento. Las señales que indican la familia conviene respetarlas. Las que solo son moda se pueden romper para distinguirte. La fórmula útil es «reconocible a primera vista, distinta a la segunda».
+### Cómo decide cuánto pedir
 
-Romper la convención no está prohibido. Funciona cuando hay algo que sostenga la sorpresa: un autor conocido, una colección con identidad, un canal donde alguien explica el libro, como una librera que lo recomienda en mano. Para una primera obra que se vende sobre todo en miniatura, desobedecer la convención suele significar no ser reconocido.
+Un librero estima la demanda con poca información. Mira ventas anteriores de libros parecidos, la trayectoria de la autora o del sello, la época del año, las apariciones en medios y su propio olfato. Después corrige con la prudencia que le imponen el espacio y el dinero.
 
-Las colecciones editoriales añaden otra restricción: un diseño común que identifica al sello. La identidad de colección ayuda a quien ya la conoce y quita margen a cada título. En ese caso el subtítulo y el texto de cubierta trabajan más.
+La cantidad que pide es una apuesta. Si pide de menos, pierde ventas y tiene que reponer; si pide de más, inmoviliza capital o devuelve. La modalidad cambia la apuesta: en consignación puede pedir más porque arriesga menos, y en firme pedirá con más cuidado. Tú no deberías empujar cantidades altas para celebrar una colocación que luego volverá. Una oferta honesta es «empecemos con seis y reviso con usted en un mes».
 
-### La imagen y la composición
+Importa también la **rotación**, que es la velocidad con la que el stock se vende y se repone. Un libro que se vende despacio puede seguir siendo valioso para una librería especializada, y uno que no rota ocupa dinero. No hay una cifra buena universal.
 
-La imagen no tiene que ilustrar literalmente el contenido. Tiene que transmitir familia y tono. Un ensayo sobre ríos entubados puede usar un plano antiguo con un trazo azul que se hunde bajo una cuadrícula: sugiere ciudad, historia y algo oculto. Una fotografía de un río limpio entre árboles diría naturaleza y excursión, que es otra cosa.
+### Las cuentas de la librería
 
-La **jerarquía** es el orden en que la vista recorre los elementos. Decide qué se ve primero. En general, para un autor desconocido, el título y la imagen; el nombre puede ir discreto. Cuando todo grita a la vez, nada se ve. Tres tamaños bien diferenciados ordenan más que seis.
+Comprender cómo hace sus cuentas quien te compra evita peticiones absurdas. Tomemos un caso inventado. La Ventana Verde vende un ejemplar de *Huertos* a 15.000 u.m. con un descuento del 40 %: le quedan 6.000. Esa cifra no es ganancia. De ella salen el alquiler, los sueldos, la electricidad, las comisiones por cobrar con tarjeta, los libros dañados y el transporte de lo que devuelve.
 
-Cuida el **espacio libre**: no es desperdicio, es lo que permite que el título se lea. Y cuida las franjas, sellos y frases añadidas al final. Cada añadido compite. Un sello de premio o una cita solo pueden ir si son verdaderos, verificables y autorizados.
+Ahora mira el espacio. Supón que la tienda dispone de una mesa en la que caben veinte pilas de libros. Si *Huertos* ocupa una durante un mes y vende tres ejemplares, esa pila produjo 18.000 u.m. de margen bruto. Si el libro que desplaza vendía ocho, el cambio fue malo para la librería aunque el tuyo sea mejor libro. Cuando una librera retira tu título de la mesa no está emitiendo un juicio sobre su calidad: está administrando metros.
 
-La cubierta impresa incluye además lomo y contracubierta. El lomo es lo único que se ve en muchas estanterías: comprueba que título y autor caben y se leen con el grosor real, que depende del número de páginas y del papel. Las plantillas de la imprenta o plataforma dan las medidas; verifica las vigentes.
+El dinero inmovilizado es la tercera cuenta. Comprar en firme diez ejemplares a 9.000 cada uno son 90.000 u.m. que no estarán disponibles para otra cosa hasta que se vendan. Una librería pequeña compra cientos de títulos; multiplica. Por eso la consignación y las devoluciones existen y por eso un sello nuevo, sin historial, rara vez consigue compra firme de entrada.
 
-### El nombre de quien firma
+La consecuencia práctica es que tu propuesta mejora cuando reduce alguna de las tres cargas. Puedes ofrecer entrega en pedidos pequeños sin mínimo, reposición rápida desde tu propia bodega, una fecha clara de revisión o una actividad que traiga público. Ninguna de esas cosas exige subir el descuento.
 
-El nombre del autor es parte de la cubierta y tiene su propio trabajo. Para quien ya tiene lectores, es la señal principal y conviene que se vea pronto. Para quien publica por primera vez, casi nadie lo buscará todavía: debe leerse con claridad, sin disputar el primer lugar al título. Decide además una forma estable de escribirlo, con o sin segundo apellido o inicial, porque los catálogos y las tiendas agrupan las obras por ese dato y dos grafías pueden separar tus libros. Si usas seudónimo, comprueba que no coincida con el de otra persona que publique en tu mismo campo y acuerda en el contrato cómo se declarará. Y si el libro es de varias manos, el orden de los nombres y la mención de quien ilustra o traduce no son un adorno: pueden estar pactados y, según la ley aplicable, ser un derecho. Revísalos antes de la prueba, porque corregirlos después de imprimir cuesta una tirada.
+### Novedad y fondo
 
-### La prueba de la miniatura
+Las librerías trabajan con dos tipos de libros que se comportan de manera distinta. La **novedad** acaba de publicarse, tiene un periodo breve de atención y compite con todas las otras novedades del mes. El **fondo** son los títulos anteriores que se siguen vendiendo, muchas veces despacio y de forma constante.
 
-Reduce tu cubierta hasta que mida unos dos o tres centímetros de ancho en pantalla, ponla entre las de tus comparables y míralas desde la distancia habitual de lectura. Anota qué se conserva.
+Un libro práctico como *Huertos* tiene vocación de fondo: la gente seguirá queriendo sembrar en balcones el año que viene. Esto cambia lo que conviene pedirle a la librería. En el lanzamiento, visibilidad; después, permanencia en la estantería y reposición cuando se venda. Si planificas solo el lanzamiento, el libro desaparecerá de la tienda al tercer mes aunque hubiera podido venderse durante años.
 
-![Cuatro niveles de lectura de una cubierta vista en la tienda, desde la impresión de género hasta los detalles que solo se ven de cerca](../../../assets/diagramas/clases/40-03-1.svg)
+Para sostener el fondo hacen falta motivos periódicos. El calendario ayuda: el comienzo de la temporada de siembra, las fechas de regalos, una feria local, el inicio de un taller. Una nota breve a tus librerías antes de cada momento, con una sugerencia concreta, es un trabajo pequeño que muchas editoriales olvidan. «En dos semanas empieza la temporada de siembra; les quedan dos ejemplares según nuestro registro, ¿reponemos?» es un mensaje útil, porque informa, propone y se puede contestar con un sí o un no.
 
-La figura ordena lo que sobrevive a la reducción. Lo de arriba debe funcionar en miniatura; lo del fondo puede esperar a la mano. Si el único indicio del tema es un detalle fino de la ilustración, se perderá. La figura tiene un límite: los tamaños reales dependen del dispositivo y de la tienda, así que conviene mirar en un teléfono además de en el ordenador.
+### Cómo compran las librerías a través de un distribuidor
 
-Prueba también en blanco y negro. Algunos dispositivos de lectura muestran la cubierta en grises, y personas con distintas percepciones del color pueden no distinguir un rojo de un verde de la misma luminosidad. El criterio de contraste de las pautas de accesibilidad WCAG, pensado para contenido web, pide una relación mínima de 4,5 a 1 para texto normal y de 3 a 1 para texto grande. No es una norma para cubiertas impresas, pero sirve de referencia prudente para el texto de la imagen que publicarás en la web. Y donde la publiques, acompáñala de un texto alternativo que diga título y autor.
+Muchas librerías no quieren tratar directamente con editoriales. Piden a través de su distribuidor, con una sola cuenta y un solo envío. En ese caso tu visita sigue siendo útil, pero con otro fin: das a conocer el libro y la librería lo pide por su canal habitual. Es importante que sepas decir por quién se consigue, con qué identificador y si hay existencias. Un librero interesado que no encuentra el título en el sistema de su proveedor rara vez insiste.
 
-### Gusto propio y efecto en el lector
+También puede ocurrir que la librería quiera comprarte directamente aunque tengas distribuidor exclusivo. Aceptar puede incumplir tu contrato. La respuesta correcta es derivar el pedido y avisar al distribuidor, o haber pactado antes las excepciones, como se vio en Distribuidores y mayoristas.
 
-Lo difícil es esto. El autor lleva meses con una imagen en la cabeza. La editora tiene preferencias de diseño. El diseñador quiere una pieza de la que sentirse orgulloso. Todos son juicios informados y ninguno es el efecto en quien no sabe nada.
+### Actividades y colaboración
 
-Ayuda separar dos preguntas. «¿Te gusta?» mide agrado. «¿De qué crees que trata?» mide comunicación. Pueden dar resultados opuestos: la versión más querida puede ser la que peor comunica. Para vender, la segunda pregunta va primero. El agrado importa también, porque nadie quiere tener un objeto que le desagrada, pero entre versiones que comunican bien.
+Una presentación, un taller o una firma pueden mover más ejemplares que semanas en la estantería, siempre que alguien convoque. La sala vacía es el fracaso típico: la editorial confía en que la librería llame al público y la librería confía en que lo haga la editorial. Acordad por escrito quién difunde, con qué materiales y con cuánta anticipación, cuántos ejemplares habrá, quién cobra y qué se hace con los que sobren.
 
-El autor suele tener derecho a opinar y a veces a aprobar, según su contrato. Acuerda antes quién decide y con qué criterio. Una discusión sobre azules sin criterio previo no termina nunca.
+Para *Huertos*, un taller de una hora para sembrar hierbas en macetas reutilizadas tiene más sentido que una presentación formal: da una razón para ir a quien no conoce a la autora. Hay costos, como tierra, semillas y tiempo de Elisa, que deben anotarse. El resultado se mide con ejemplares vendidos ese día y en las semanas siguientes, sabiendo que no podrás separar con precisión qué venta se debió al taller.
 
-### Cómo probar con cinco lectores
+### Registrar la relación
 
-![Secuencia de cinco pasos para probar título y portada: hipótesis, versiones, miniatura con comparables, preguntas abiertas y decisión](../../../assets/diagramas/clases/40-03-2.svg)
+Con tres librerías la memoria alcanza; con veinte, no. Una tabla simple resuelve: nombre, persona de contacto, fecha del último contacto, condiciones, ejemplares entregados, vendidos, devueltos y próxima acción. Guarda solo los datos personales necesarios y trátalos según la normativa de protección de datos que te corresponda. El registro permite además detectar patrones, por ejemplo que las tiendas con taller reponen más, o que un barrio concreto responde mejor. Son indicios, no pruebas, mientras las cantidades sean pequeñas.
 
-La secuencia obliga a declarar la intención antes de enseñar nada; así la prueba tiene con qué compararse. No produce un veredicto estadístico, y ese es su límite: con cinco personas se detectan confusiones gruesas, no preferencias finas.
+### Niveles de visibilidad
 
-Elige cinco personas del perfil principal que no conozcan el libro. Muestra cada versión dentro de una fila de comparables, durante unos segundos, y retírala. Pregunta en este orden: qué recuerdas; qué clase de libro es; de qué crees que trata; a quién crees que le interesaría; qué esperarías encontrar; y solo al final, cuál cogerías y por qué. No expliques ni corrijas. Si alguien se equivoca, ese es el dato.
+Estar «en librerías» puede significar cosas muy distintas. En el nivel más bajo, el libro figura en el sistema y se puede **encargar**. Más arriba, hay un ejemplar en la estantería, **de lomo**, y lo encuentra quien ya busca en esa sección. Más arriba, está **de frente** en una mesa o vitrina, donde lo ve quien no lo buscaba. Y en lo más alto, alguien lo **recomienda** a una persona concreta.
 
-Cambia el orden de las versiones entre personas, porque la primera que se ve condiciona las siguientes. Anota las palabras exactas, sin nombres. Si cuatro de cinco leen «novela» donde hay un ensayo, no hace falta más. Si las respuestas se reparten, puede que las versiones difieran poco o que tu pregunta sea ambigua.
+![Capas anidadas de visibilidad de un libro en una librería, desde estar en catálogo hasta ser recomendado por una persona](../../../assets/diagramas/clases/40-03-3.svg)
 
-No conviertas la prueba en votación. Una versión que gana por dos a tres en preferencia no ha demostrado nada. Lo que se busca son patrones de comprensión y razones repetidas.
+Las capas muestran que cada nivel incluye al anterior y agrega un costo en espacio o en atención. La conclusión útil es que puedes planificar hacia arriba: primero que se pueda pedir, luego que esté, luego que se vea y por último que alguien lo quiera recomendar. No es una escalera garantizada. Un libro puede saltar a la vitrina por una efeméride y bajar al mes siguiente, y la recomendación nace de que alguien lo conozca, no de un pedido comercial.
 
-Existen pruebas con anuncios en línea que comparan cuál de dos cubiertas recibe más clics. Pueden aportar, pero miden curiosidad en un contexto concreto, cuestan dinero y requieren suficientes exposiciones para no confundir azar con diferencia. La cubierta más pulsada puede ser la más engañosa.
+### Los materiales que cada canal necesita
 
-### Cambiar después
+Un conjunto mínimo sirve a casi todos: **ficha del producto** con identificador, título, autora, sello, formato, medidas, páginas, peso, precio, fecha y materia; **cubierta** en buena resolución; **descripción** corta y larga; **argumento de venta** de dos o tres frases; datos de **distribución** y condiciones; y una **muestra** física o digital. Para la independiente suma la disposición de la autora a una actividad. Para la cadena, los formatos que exija su alta. Para la tienda en línea, palabras clave, categorías, muestra de páginas interiores y biografía breve.
 
-Los datos se pueden corregir, pero un título publicado con ISBN no se cambia a la ligera: cambiarlo suele tratarse como un producto nuevo y deja rastros en catálogos. La cubierta se renueva con más facilidad, por ejemplo en una reimpresión. Las reglas concretas sobre cuándo hace falta un nuevo ISBN las fija la agencia de cada país y conviene consultarlas. Por eso el título merece decidirse antes de cargar los metadatos de preventa.
+Un argumento de venta bueno dice para quién, qué resuelve y en qué se distingue, sin superlativos. Compara dos versiones para *Huertos*. «Un libro imprescindible y maravilloso para todos los amantes de las plantas». No dice nada comprobable ni a quién sirve. «Para quien tiene un balcón o una ventana y quiere comer algo que cultivó: calendario por estación y veinte fichas de plantas que caben en macetas». El segundo permite al librero imaginar a la persona.
 
-### Errores de encargo
+### La visita
 
-Muchos problemas nacen antes del diseño, en el **encargo**, el documento con que se pide la cubierta. Un buen encargo de una página incluye: frase de posicionamiento, perfil principal, cuatro comparables con lo que conviene tomar y evitar de cada uno, título y subtítulo exactos, textos obligatorios, medidas, usos (impreso, miniatura, redes), presupuesto, plazos y quién aprueba. No incluye «quiero algo que impacte» sin más, ni una imagen de internet que se desea copiar.
+Antes de ir, mira la tienda. ¿Tiene sección de jardinería? ¿Qué hay en ella? ¿Qué tipo de público entra? Averigua quién compra y cuál es un buen momento; aparecer un sábado a la hora punta es una manera segura de caer mal. Si puedes, pide cita.
 
-Sobre la imagen: necesitas licencia para fotografías, ilustraciones y tipografías, y los términos varían; algunas licencias limitan el número de ejemplares o excluyen la venta. Las personas reconocibles pueden requerir autorización. Si se usan imágenes generadas con inteligencia artificial, declara el uso, verifica las condiciones de la herramienta y de la plataforma y revisa los detalles absurdos. Depende de la ley aplicable y no es asesoría legal.
+En la conversación, presenta el libro en un minuto, muestra un ejemplar, explica por qué crees que encaja con su clientela y pregunta cómo compran. Luego escucha. Muchas respuestas útiles aparecen cuando dejas de hablar: «los de este precio se mueven poco», «en otoño no se vende jardinería», «trabajamos solo con distribuidor». No discutas la primera negativa. Pregunta qué tendría que pasar para reconsiderarlo y anótalo.
 
-### La cubierta según dónde se vea
+![Secuencia de cinco pasos desde conocer la librería hasta reponer: investigar, presentar, acordar condiciones, entregar y seguir las ventas](../../../assets/diagramas/clases/40-03-2.svg)
 
-El mismo diseño vive en lugares que piden cosas distintas. En la **mesa de novedades** se ve entero, desde arriba y entre volúmenes de tamaños diferentes; ahí cuentan el formato, el acabado y el contraste con lo que tiene al lado. En la **estantería** solo asoma el lomo. En la **tienda en línea** es una imagen pequeña acompañada de título, autor, precio y valoración escritos aparte, de modo que la imagen no necesita repetirlo todo, pero sí distinguirse. En una **publicación de redes** aparece a menudo recortada a un cuadrado o a un rectángulo vertical, y los bordes se pierden. En un **audiolibro**, muchas plataformas piden una imagen cuadrada, que no se obtiene estirando la vertical: hay que recomponerla.
+La secuencia muestra que una venta a librería no termina en la entrega. Se ve que los dos últimos pasos suelen olvidarse: confirmar que la ficha está bien en su sistema y volver a preguntar. Cada paso puede fallar por separado, y el orden puede alterarse si es la librería quien te contacta porque un cliente pidió el libro.
 
-Antes de cerrar el diseño haz una lista de los usos reales de tu libro y una comprobación por cada uno. No hace falta un diseño distinto para cada sitio; hace falta que los elementos principales soporten el recorte y la reducción. Pide al diseñador los archivos preparados para esos usos y el texto de la cubierta separado de la imagen, para poder corregir una errata sin rehacerlo todo.
+### El acuerdo por escrito
 
-El contraejemplo es frecuente: una cubierta con el título pegado al borde inferior, preciosa en papel, que en el recorte cuadrado de una red pierde la última palabra. El problema no estaba en el gusto ni en la promesa, sino en no haber pensado dónde se iba a ver.
+Aunque sea pequeño, deja constancia: ejemplares entregados, fecha, modalidad, descuento, plazo de pago, plazo de revisión, condiciones de devolución y quién paga el transporte. Un correo resumen basta. Sin él, a los tres meses cada parte recuerda cosas distintas. Las obligaciones de facturación y documentos de entrega dependen de la normativa de cada país; no es asesoría legal ni contable.
 
-### Acabados y objeto
+La clase Consignación, devolución y descuentos explica a fondo esas modalidades.
 
-En el libro impreso la cubierta también se toca. El acabado mate o brillante, el gramaje de la cartulina, las solapas y los relieves comunican. Un poemario con papel áspero sugiere cuidado artesanal; un manual de cocina necesitará resistir manos mojadas. Cada acabado tiene un costo por ejemplar y algunos no están disponibles en impresión bajo demanda o en tiradas pequeñas. Conviene preguntar a la imprenta antes de enamorarse de un efecto y pedir una prueba física, porque en pantalla los colores se ven distintos de como salen en papel.
+### Lo que una librería valora de un proveedor
 
-El costo se evalúa contra lo que aporta. Si el libro se vende sobre todo en línea, un relieve caro apenas se percibe antes de la compra. Si se vende en mano en ferias, puede invitar a cogerlo. No hay una regla: hay un canal principal y un presupuesto.
+Además del libro, la tienda evalúa cómo es trabajar contigo. Que lo anunciado llegue en la fecha, que las cantidades coincidan con el documento, que las cajas protejan las esquinas, que haya alguien que conteste cuando falta un ejemplar y que las condiciones no cambien sin aviso. Son detalles que no aparecen en ningún catálogo y que deciden si habrá un segundo pedido.
 
-### Ficción, ensayo, práctico, infantil
+Para una editorial pequeña esta es una ventaja posible frente a proveedores enormes: puede responder rápido, entregar en mano cuando la tienda está cerca y conocer a la persona por su nombre. La ventaja existe solo si se cumple. Prometer reposición en un día y tardar tres semanas cuesta más que no haber prometido nada. Fija plazos que puedas sostener incluso en la semana en que estás cerrando otro libro.
 
-El peso de cada elemento cambia con el tipo de libro. En **narrativa**, la imagen suele sugerir atmósfera más que argumento, el subtítulo es raro y, cuando un autor ya tiene lectores, su nombre puede ocupar más que el título. En **ensayo**, la combinación de título con carácter y subtítulo explicativo es habitual porque el lector quiere saber la tesis o el campo antes de arriesgar tiempo. En **libros prácticos**, la persona necesita saber si resolverá su problema: el título claro, el nivel y a veces una indicación de contenido pesan más que la originalidad.
+Conviene además preguntar cómo prefiere la tienda que la contactes. Algunas quieren un correo mensual con novedades, otras un mensaje breve y otras la visita en un día determinado. Respetar esa preferencia es una forma de cuidar su tiempo, que es tan escaso como su espacio.
 
-En **infantil**, quien compra mira además la edad orientativa, la extensión y la calidad de la ilustración, y la criatura reacciona a personajes y colores. La cubierta debe representar de forma fiel el estilo del interior: una portada de un ilustrador y páginas de otro estilo es una decepción segura. Y si muestra menores reales, las exigencias de autorización son especialmente estrictas.
+### Cuando la librería dice que no
 
-En **poesía**, donde la compra es a menudo en librería, en recital o por recomendación, la identidad de colección del sello puede pesar mucho. La prueba sigue valiendo, pero la pregunta cambia: no «de qué trata», que en un poemario puede no tener respuesta corta, sino qué tono esperarían.
+Las razones habituales son el espacio, el perfil de la clientela, la falta de un distribuidor que simplifique la compra, el precio o la saturación de la materia. Algunas tienen arreglo y otras no. Un «no» por falta de proveedor se resuelve con distribución; un «no» porque su público no cultiva nada en balcones no se resuelve con insistencia. Respeta la selección: el criterio de la librería es precisamente lo que hace valiosa su mesa.
 
-### Cuando hay que renovar
+También puedes ofrecer algo que sirva a la tienda aunque no compre de inmediato: un taller de siembra en macetas, una hoja de calendario para su mostrador, o simplemente avisar cuando aparezca una nota de prensa. Las relaciones se construyen en plazos largos.
 
-Un libro que lleva años a la venta puede parecer viejo aunque su contenido no lo sea. Antes de renovar la cubierta, comprueba qué falla: quizá la imagen ya no corresponde a la familia actual, quizá los datos de la ficha están incompletos, quizá simplemente nadie lo está mostrando. La renovación tiene sentido cuando puedes señalar el problema y tienes ocasión de contarlo, como una edición revisada o una temporada favorable.
+### Relación entre tu venta directa y las librerías
 
-Cambiar solo la cubierta no convierte la obra en nueva y no debe presentarse así. Si el interior no cambió, decir «edición actualizada» engaña. Los lectores que ya la tenían pueden comprarla por error y con razón se quejarán.
+Si vendes en tu web más barato que en la tienda, el librero puede sentirse usado como escaparate. El conflicto es real y conviene anticiparlo: fija el mismo precio, donde la ley no obligue ya a hacerlo, y diferencia la venta directa con otros incentivos o con servicios. En la clase Precios fijos y políticas de descuento verás que en algunos países la ley limita las rebajas.
 
-Guarda un expediente de cada cubierta: versiones, pruebas, licencias, tipografías y quién aprobó. Cuando dos años después haya que hacer un cartel o una reedición, sabrás qué puedes reutilizar sin pedir permiso de nuevo y qué no.
+Puedes además enviar lectores a las librerías: publicar en tu web dónde encontrar el libro. Cuesta poco y dice que ves a la tienda como socia.
 
-### Las palabras que ya pesan
+### Elegir puntos de venta según el lector
 
-Antes de fijar un título conviene escuchar cómo suena fuera de tu cabeza. Una palabra puede tener otro significado en una región o variedad del español donde quieres vender, formar con las siguientes un chiste involuntario o recordar un producto, una campaña o una polémica. No se detecta leyendo en silencio. Pide a alguien que lo diga en voz alta sin contexto y que cuente qué le viene a la mente. Si el libro circulará en varios países, incluye a lectores de más de uno. Lo mismo vale para la imagen: un color, un gesto o un objeto pueden leerse de manera distinta según el lugar.
-
-El orden de las palabras también importa. En una miniatura, en una lista de resultados o en el lomo, un título largo se corta. Las primeras palabras deberían ser las que más distinguen. Si cinco libros de la misma búsqueda empiezan por «Guía práctica de», tu comprador tendrá que leer hasta el final para saber cuál es cuál.
-
-Las series añaden una exigencia más: cada título debe mostrar que pertenece al conjunto y, a la vez, no confundirse con los otros. Decide desde el primer volumen cómo se indicará el número y el nombre de la serie, en la cubierta y en los metadatos. Arreglarlo en el tercero obliga a rehacer los dos anteriores.
-
-### Preguntas habituales
-
-**¿Puedo diseñar yo la cubierta?** Puedes, si aceptas someterla a la misma prueba que cualquier otra. Las plantillas ayudan con las medidas y no garantizan comunicación. Si el presupuesto permite pagar un solo servicio profesional de presentación, la cubierta es una candidata fuerte, pero depende de tus habilidades.
-
-**¿El subtítulo es obligatorio?** No. Sobra cuando título e imagen bastan, como en muchas novelas, donde a menudo se añade solo la indicación de género.
-
-**¿Y si el título es de trabajo?** Márcalo así y fija una fecha límite anterior a la carga de metadatos.
+Vuelve al lector descrito en tu diagrama de la cadena. Para *Huertos*, además de librerías generales hay viveros, tiendas de productos para el hogar y ferias de barrio. No todos son librerías, y sus condiciones se negocian distinto: pueden no tener sistema de libros, ni personal que sepa recomendarlos. La regla práctica es preguntar si el comprador del libro entra allí y si alguien podrá cuidarlo. Un estante al sol en un vivero dañará cubiertas en pocas semanas.
 
 ## Ejemplo guiado
 
-El ejemplo es ficticio.
+### Caso 1: tres fichas para Huertos
 
-### Paso 1: intención declarada
+Todo es ficticio, incluidos nombres y condiciones.
 
-Teresa y su editor, Joaquín, escriben: «Debe entenderse que es un ensayo de historia urbana, legible para no especialistas, sobre ríos que corren bajo calles; tono curioso, no catastrofista; lectora principal: quien camina la ciudad y lee crónica e historia local».
+**La Ventana Verde (independiente).** Decide la dueña. Compra en consignación a editoriales nuevas, con revisión a sesenta días; espera un descuento del 40 %; pide ficha de una página y un ejemplar de muestra. Visibilidad probable: estantería de jardinería y, si hay taller, mesa de entrada una semana.
 
-### Paso 2: diagnóstico de la maqueta
+**Librerías Andén (cadena, 14 tiendas).** Decide una central de compras. Exige alta de proveedor y trabaja con distribuidor; anuncio de novedades con tres meses; descuento esperado del 45 %; pide datos en planilla propia y cubierta en alta resolución. Visibilidad: estantería; mesa solo con campaña acordada.
 
-La maqueta: fondo negro, mancha azul, título en letra fina gris, sin subtítulo. En miniatura solo se ve la mancha. Comparada con doce cubiertas de historia local y crónica urbana, parece de otra estantería.
+**Página y Raíz (tienda en línea).** Decide una persona de catálogo con apoyo de datos. Compra bajo pedido al distribuidor y tiene existencias solo de lo que rota; descuento del 40 %; pide metadatos completos, muestra interior y palabras clave. Visibilidad: resultados de búsqueda en jardinería urbana.
 
-### Paso 3: tres versiones
+**Lectura de las fichas.** Tomás descubre que solo una de las tres permite decidir en una conversación. Para la cadena necesita distribuidor y tres meses de anticipación, así que la feria de primavera no le sirve como fecha de lanzamiento en Andén si imprime en agosto. Reordena el calendario: anunciar primero y negociar consignación local mientras tanto.
 
-| Versión | Título y subtítulo | Imagen | Qué pone a prueba |
-| --- | --- | --- | --- |
-| A | *Lo que suena debajo*. Los ríos escondidos de la ciudad | Plano antiguo con trazo azul | Si el subtítulo rescata el título |
-| B | *Ríos enterrados*. Un paseo por el agua que no vemos | Fotografía de una tapa de alcantarilla mojada | Si el título descriptivo comunica mejor |
-| C | *Lo que suena debajo*. Historia de una ciudad sobre el agua | Corte dibujado de calle y cauce | Si la imagen explica el ocultamiento |
+### Caso 2: un minuto en la librería
 
-### Paso 4: prueba
+Guion ficticio de Tomás:
 
-Cinco lectoras y lectores del perfil, versiones en orden distinto. Resumen de respuestas, sin nombres: con A, cuatro dicen «historia de la ciudad» y uno «guía de paseos»; con B, los cinco entienden ríos tapados, dos esperan una denuncia ecológica; con C, tres piensan en un libro escolar por el estilo del dibujo. Al final, preferencias repartidas: tres A, dos B.
+> «Soy de Faro Chico, una editorial pequeña de la ciudad. Publicamos *Huertos en poco espacio*, para quien tiene un balcón y quiere cultivar algo que se come. Trae un calendario por estación y veinte fichas de plantas. Vi que tienen una sección de jardinería con libros de paisajismo y pocos para quien empieza. ¿Cómo suelen probar un título nuevo?».
 
-### Paso 5: decisión razonada
+La frase final es la más importante: pregunta por el procedimiento en vez de pedir una cantidad. La dueña responde que acepta cinco en consignación y que la última vez que un proveedor no volvió a preguntar, los libros se quedaron dos años. Tomás anota una fecha de seguimiento.
 
-Eligen A con un cambio: la letra del título pasa a ser más gruesa y clara porque dos personas no lo leyeron en miniatura. La razón escrita no es «ganó tres a dos». Es: A comunica tema y tono declarados; B comunica el tema, pero sugiere un tono de denuncia que el libro no sostiene; C sitúa el libro en una franja escolar. Queda en duda si «sonar» evoca acústica; lo comprobarán con dos libreras antes de cargar los metadatos.
+**Antes y después.** Antes, Tomás pensaba dejar veinte ejemplares «para que se vean». Después deja cinco, con fecha de revisión, y gana la confianza de poder volver.
 
-### Paso 6: antes y después
+### Caso 3: la ficha en la tienda en línea, antes y después
 
-Antes: título evocador sin ayuda, contraste bajo, familia irreconocible. Después: título conservado, subtítulo en palabras corrientes, plano que dice «ciudad e historia», contraste suficiente y una prueba documentada. El título que le gustaba a la autora sobrevivió porque se le dio compañía, no porque alguien cediera por cortesía.
+Este caso es ficticio. Tomás revisa cómo aparece *Huertos* en Página y Raíz tras la carga de datos.
 
-### Segundo caso breve: un libro práctico
+**Antes.**
 
-El caso es ficticio. Baltasar Reyes tiene un manual que se titula provisionalmente *Madera viva*, con una cubierta de vetas en primer plano. Quiere vender a quien tiene ventanas viejas en casa. En la prueba con cinco propietarios, tres creen que es un libro de talla artística y dos, de botánica. La imagen es atractiva y el título suena bien, pero ninguno de los dos menciona ventanas ni reparación.
+> Título: HUERTOS EN POCO ESPACIO FARO CHICO. Autor: no indicado. Categoría: Paisajismo. Descripción: «Un libro sobre huertos». Imagen: portada recortada.
 
-La corrección no consiste en abandonar la madera. Baltasar pasa el asunto al título, *Reparar ventanas de madera*, lleva la expresión antigua al subtítulo, con la indicación de que es para hacerlo en casa, y sustituye el primer plano por una hoja de ventana a medio restaurar sobre un banco, con las herramientas a la vista. En la segunda prueba los cinco dicen que es un manual de reparación; dos añaden que parece exigir experiencia por las herramientas. Se reduce el número de herramientas en la foto y se añade, de forma discreta, que empieza desde el principio, algo que el índice confirma.
+Los problemas son varios. El título incluye el sello y está en mayúsculas; falta la autora, así que no aparece al buscarla; la categoría es equivocada; la descripción repite el título y la imagen impide leer. La tienda no es responsable de todo: parte vino de una planilla incompleta.
 
-De este caso quédate con una idea: en un libro práctico, la creatividad que impide saber para qué sirve sale cara. Y con una cautela: la fotografía debe mostrar un resultado que el libro permite alcanzar, no un trabajo de taller profesional que ningún capítulo explica.
+**Después.**
+
+> Título: Huertos en poco espacio. Autora: Elisa Mardones. Editorial: Faro Chico. Categoría: Jardinería y horticultura urbana. Descripción: «¿Tienes un balcón o una ventana con sol? Esta guía explica qué sembrar en cada estación, cómo elegir macetas y sustrato, y cómo cuidar veinte plantas comestibles». Datos: rústica, 160 páginas, medidas y peso. Imagen: cubierta completa y tres páginas interiores.
+
+**Lo que se hizo.** Tomás corrige la planilla maestra, la envía al distribuidor y a la tienda, y anota una fecha para comprobar que el cambio se publicó. Pide además que el nombre de la autora aparezca igual en todas partes, porque dos grafías distintas dividen los resultados.
+
+**Lo que no se hizo.** No promete que la nueva ficha venderá más. Sí puede comprobar que el libro aparece al buscar por autora y por «huerto en balcón», y esa es la prueba disponible. Si las visitas o las ventas cambian después, habrá que considerar otras causas, como la temporada o una mención en un medio, antes de atribuir el efecto a la ficha.
 
 ## Práctica
 
-**Materiales:** tu ficha de público, doce cubiertas de comparables (fotografiadas en una librería con permiso o consultadas en catálogos, solo para análisis), un editor de imágenes o papel y rotuladores, cinco lectores. **Tiempo orientativo:** cuatro horas.
+### Taller: tres fichas de librerías
 
-1. **Mapa de convenciones (45 minutos).** Anota color, imagen, tipografía, jerarquía y subtítulos de los comparables. Separa lo que se repite de lo excepcional.
-2. **Intención (15 minutos).** Escribe en cuatro líneas qué debe entenderse.
-3. **Títulos (40 minutos).** Genera quince combinaciones, descarta por las tres pruebas de circulación y busca coincidencias.
-4. **Bocetos (60 minutos).** Prepara tres versiones que difieran en algo nombrable.
-5. **Miniatura y grises (20 minutos).** Reduce, pon en fila, convierte a grises y corrige.
-6. **Prueba (45 minutos).** Cinco personas, preguntas en orden, sin explicar.
-7. **Decisión (15 minutos).** Redacta la razón, los cambios y la duda abierta.
+**Materiales.** Un título real o simulado; acceso a las webs de librerías; si es posible, una visita o una llamada; una plantilla de ficha.
 
-**Entregables:** `titulo-portada.md`, carpeta `bocetos` con tres imágenes y `registro-prueba.csv`.
+**Tiempo.** Unos 120 minutos, más la visita.
+
+1. **Lector (10 min).** Describe a quién buscas y dónde compra.
+2. **Selección (20 min).** Elige una independiente, una cadena y una tienda en línea donde ese lector tenga motivos para entrar.
+3. **Observación (30 min).** Para cada una anota sección, libros parecidos, rango de precios y formas visibles de destacar.
+4. **Condiciones (20 min).** Busca en su web cómo se presentan propuestas. Si no hay información, prepara la pregunta. No inventes descuentos: marca «supuesto».
+5. **Materiales (20 min).** Arma el paquete mínimo y lo que cada una añade.
+6. **Guion (10 min).** Escribe tu minuto de presentación y dos preguntas.
+7. **Seguimiento (10 min).** Pon fechas para volver a contactar.
+
+**Entregables.** `fichas-librerias.md` y `paquete-librero.md` con ficha del producto y argumento.
+
+### Visita con respeto
+
+Si vas en persona, pide permiso antes de fotografiar, no interrumpas la atención a clientes y agradece aunque la respuesta sea negativa. Anota lo que te digan como experiencia de esa tienda, con fecha.
 
 ## Ejercicios
 
-**1. Trabajo de cada parte.** Para un título metafórico de un libro sobre finanzas domésticas, escribe tres subtítulos: de tema, de lector y de límite.
-*Criterio:* ninguno repite palabras del título ni promete resultados. *Pista:* el de límite puede indicar país o situación a la que se aplica.
+### 1. Quién decide
 
-**2. Convención o moda.** Observas que ocho de doce cubiertas de un género llevan la silueta de una persona de espaldas. ¿La adoptas?
-*Criterio:* argumentas qué comunica y qué riesgo tiene confundirse con las demás. *Comentario:* puede señalar familia; otro rasgo, como color o escenario concreto, debe distinguirte.
+Para cinco librerías de tu entorno, di quién decide la compra y cómo lo averiguaste.
 
-**3. Prueba mal hecha.** Un autor envía dos cubiertas a su familia preguntando «¿a que la segunda es mejor?». Lista los defectos y reescribe la prueba.
-*Criterio:* al menos tres defectos (muestra, pregunta inducida, orden, sin contexto) y un guion nuevo.
+**Criterio de aceptación:** una fuente por cada respuesta o «no confirmado». **Pista:** el personal de tienda suele saberlo si se pregunta bien.
 
-**4. Miniatura.** Toma una cubierta propia o un boceto y redúcela. Haz una lista de lo que desaparece y propón dos cambios.
-*Criterio:* los cambios atacan jerarquía o contraste, no solo tamaño general.
+### 2. Reescribe el argumento
 
-**5. Conflicto de criterios.** La autora prefiere la versión que solo dos de cinco entienden. Redacta el correo de la editora.
-*Criterio:* explica con datos observados, propone una alternativa que conserve algo valioso y recuerda quién decide según lo acordado, sin presentar cinco respuestas como prueba definitiva.
+Mejora: «Una obra única que no puede faltar en ninguna biblioteca».
 
-**6. Derechos.** Quieres usar una fotografía encontrada en una red social. ¿Qué haces antes?
-*Criterio:* identificas autoría, pides licencia por escrito para ese uso, consideras personas reconocibles y tienes alternativa. *Solución:* encontrarla en línea no concede permiso.
+**Criterio:** dice para quién, qué resuelve y un rasgo comprobable. **Solución comentada:** «Para lectores de balcón que empiezan: veinte plantas en maceta con fecha de siembra por estación». Sin superlativos, con algo que se puede ver en el índice.
+
+### 3. Cuántos pedir
+
+Una librería vendió 4, 6 y 3 ejemplares de libros de jardinería parecidos en sus primeros dos meses. ¿Cuántos propondrías y en qué modalidad?
+
+**Criterio:** justificación con el rango y un plan de reposición. **Pista:** empieza cerca del promedio y revisa pronto.
+
+### 4. Calendario de cadena
+
+Una cadena exige anuncio noventa días antes. Quieres estar en tiendas el 1 de octubre. ¿Qué fechas límite fijas para ficha, cubierta, impresión y entrega?
+
+**Criterio:** fechas coherentes y con margen. **Solución:** anuncio a inicios de julio, cubierta y ficha cerradas antes, impresión recibida hacia mediados de septiembre; la holgura exacta depende de la imprenta y del distribuidor.
+
+### 5. Un no útil
+
+Una librera responde: «Ya tengo tres libros de huertos y no se mueven». Escribe tu respuesta.
+
+**Criterio:** acepta el dato, pregunta algo y ofrece una prueba de bajo riesgo o se retira con cortesía. **Pista:** pregunta qué les falta a esos tres.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se toma por novela un ensayo | Señales de otra familia | Analiza comparables y ajusta imagen e indicación |
-| El título no se lee en pequeño | Letra fina y bajo contraste | Aumenta peso y contraste y prueba en grises |
-| Subtítulo que repite el título | Se escribe sin función | Decide qué aclara: tema, enfoque, lector o límite |
-| Cubierta que ilustra una escena querida | La entiende quien ya leyó | Comunica tono y tema, no un momento interno |
-| Demasiados elementos | Cada persona añadió el suyo | Fija jerarquía de tres niveles |
-| Prueba que siempre confirma | Preguntas de agrado a allegados | Lectores del perfil y preguntas de comprensión |
-| Datos distintos en cada ficha | Se cambió el título tarde | Congela título y subtítulo antes de los metadatos |
+| Muchos envíos y muchas devoluciones | Se empujó cantidad en lugar de probar | Empezar pequeño y reponer |
+| La librería no sabe de qué trata | Faltó argumento breve | Escribir para quién y qué resuelve |
+| Aparece con precio o portada equivocados | Ficha sin actualizar | Revisar su sistema tras la entrega |
+| Los libros desaparecen del radar | Sin fecha de seguimiento | Agendar al acordar |
+| La cadena rechaza por forma | No se cumplió su procedimiento | Pedir requisitos antes de ofrecer |
+| La tienda física se siente traicionada | Rebaja propia en la web | Alinear precios y comunicar dónde comprar |
 
-El más grave es la promesa equivocada, porque no se arregla con más difusión y produce reseñas de lectores decepcionados. El segundo es usar material sin licencia: puede obligar a retirar ejemplares ya impresos.
+El error más grave es tratar a todas las librerías como una sola cosa, porque produce a la vez materiales que no sirven, plazos imposibles y ofertas inadecuadas. El más frecuente es no volver. Una consignación sin seguimiento es, en la práctica, un préstamo sin fecha: nadie cuenta, nadie cobra y el libro envejece en un rincón.
 
 ## Autoevaluación
 
-**1. ¿Qué pregunta mide la comunicación de una cubierta?**
+**1. ¿Qué servicios paga el descuento de una librería?**
 
 <details><summary>Respuesta</summary>
 
-Qué clase de libro cree que es y de qué cree que trata quien la ve por primera vez. «¿Te gusta?» mide agrado.
+Selección, exhibición, recomendación, atención, encargos, espacio y el riesgo y costo de tener inventario, según lo que cada tienda ofrezca.
 
 </details>
 
-**2. ¿Cuándo conviene un título evocador?**
+**2. ¿Por qué un pedido grande de una cadena puede ser un riesgo?**
 
 <details><summary>Respuesta</summary>
 
-Cuando el género admite completar el sentido leyendo y hay algo, subtítulo o imagen, que sitúe el libro. En obras prácticas pesa más la claridad.
+Porque si no rota, puede devolverse de golpe y descontarse de una liquidación, afectando la caja. Conviene calcular un escenario de retorno alto.
 
 </details>
 
-**3. ¿Cómo distingues convención de moda?**
+**3. ¿Qué reemplaza a la recomendación personal en una tienda en línea?**
 
 <details><summary>Respuesta</summary>
 
-No hay frontera fija. Observa qué señales permiten reconocer la familia a lo largo de varios años y cuáles solo se repiten en novedades recientes; prueba con lectores.
+En gran parte los metadatos, las categorías, las búsquedas y los sistemas de recomendación; por eso la ficha debe ser precisa. También puede haber reseñas y selecciones hechas por personas.
 
 </details>
 
-**4. ¿Por qué probar en miniatura y en grises?**
+**4. ¿Por qué «está en librerías» es una frase ambigua?**
 
 <details><summary>Respuesta</summary>
 
-Porque muchas veces se verá así, y porque revela dependencias de detalles finos o de diferencias de color que algunas personas no perciben.
+Puede significar que se puede encargar, que hay un ejemplar de lomo, que está en una mesa o que alguien lo recomienda. Son niveles con efectos muy distintos.
 
 </details>
 
-**5. ¿Qué no puede concluirse de cinco lectores?**
+**5. ¿Qué harías antes de presentar un libro en una librería?**
 
 <details><summary>Respuesta</summary>
 
-Porcentajes ni preferencias generales. Sí permite detectar confusiones claras y razones que se repiten.
+Observar su sección y su público, averiguar quién decide y cuándo conviene hablar, y preparar un argumento y los materiales mínimos.
 
 </details>
 
-**6. ¿Por qué cambiar el orden de las versiones?**
+**6. ¿Qué debe quedar por escrito tras una consignación?**
 
 <details><summary>Respuesta</summary>
 
-Porque la primera imagen orienta la lectura de las demás; alternar el orden reduce ese efecto.
+Ejemplares, fecha, descuento, plazo de revisión y pago, devoluciones, transporte y contacto. Las obligaciones documentales dependen del país.
 
 </details>
 
-**7. ¿Qué debe contener un encargo de cubierta?**
+**7. Una librería rechaza el libro por saturación de la materia. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Posicionamiento, lector, comparables comentados, textos exactos, medidas, usos, presupuesto, plazos y quién aprueba.
-
-</details>
-
-**8. ¿Puede ir en la cubierta una frase elogiosa de un lector?**
-
-<details><summary>Respuesta</summary>
-
-Solo si es auténtica, se cuenta con autorización y no induce a error sobre quién la dice ni su relación con el autor. Las condiciones dependen de la ley aplicable.
+Aceptar su criterio, preguntar qué falta en lo que ya tiene, ofrecer una prueba pequeña si hay motivo y, si no, retirarte sin insistir y registrar la respuesta.
 
 </details>
 
@@ -352,61 +352,72 @@ Solo si es auténtica, se cuenta con autorización y no induce a error sobre qui
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Subtítulo | subtitle | Texto que completa el título aclarando tema, enfoque o destinatario |
-| Jerarquía visual | visual hierarchy | Orden en que la vista recorre los elementos |
-| Miniatura | thumbnail | Versión reducida con que se muestra la cubierta |
-| Lomo | spine | Canto encuadernado visible en la estantería |
-| Encargo de diseño | design brief | Documento que define lo que se pide y con qué criterios |
-| Texto alternativo | alt text | Descripción que sustituye una imagen para quien no la ve |
+| Librería independiente | independent bookshop | Tienda de libros que decide localmente y no pertenece a una cadena. |
+| Cadena | bookshop chain | Grupo de tiendas bajo una misma dirección, con compra total o parcialmente centralizada. |
+| Exhibición | display | Forma y lugar en que se muestra un producto. |
+| Rotación | stock turn | Velocidad con la que se venden y reponen las existencias. |
+| Ficha de producto | product information sheet | Documento con los datos necesarios para pedir y vender un título. |
+| Encargo | special order | Pedido de un libro que la tienda no tiene, hecho para un cliente. |
+| Colocación | placement | Cantidad enviada a puntos de venta antes de saber lo vendido. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `titulo-portada.md` con tres propuestas, prueba a cinco lectores y decisión.
+El artefacto es `fichas-librerias.md`: ficha de tres librerías con política de compra, descuento esperado y materiales requeridos.
 
 Lista de verificación:
 
-- Intención escrita antes de la prueba.
-- Mapa de convenciones con al menos diez comparables.
-- Tres versiones con una diferencia nombrable.
-- Comprobación en miniatura y en grises.
-- Respuestas anotadas de cinco lectores del perfil, sin datos personales.
-- Decisión con razón, cambios y duda pendiente.
-- Licencia o autoría identificada de cada imagen y tipografía.
+- Hay una independiente, una cadena y una tienda en línea.
+- Cada ficha indica quién decide, modalidad, descuento, materiales y plazos.
+- Cada dato tiene origen y fecha, o dice «supuesto» o «desconocido».
+- Se anota el nivel de visibilidad esperable.
+- Cada una tiene próximo paso y fecha.
+- El argumento de venta no usa superlativos sin apoyo.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Una sola versión o prueba de agrado entre allegados |
-| Suficiente | Tres versiones probadas con preguntas de comprensión y decisión escrita |
-| Sólido | Además relaciona cada cambio con una respuesta observada, comprueba accesibilidad y documenta licencias |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Comparación | Fichas casi iguales | Diferencias de decisión y condiciones | Explica cómo cambia tu plan por ellas |
+| Datos | Inventados o sin fuente | Marcados y fechados | Contrastados con una conversación |
+| Materiales | Lista genérica | Ajustada a cada canal | Incluye el guion y una prueba del argumento |
 
 ## Límites
 
-La clase no enseña diseño gráfico ni tipografía en profundidad, ni preparación de archivos de impresión. Las convenciones de género cambian con el tiempo y difieren entre mercados: lo observado en una tienda de un país puede no valer en otro. Las exigencias técnicas de imprentas y plataformas deben verificarse en su versión vigente.
+Las prácticas de las librerías varían mucho entre países, ciudades y tamaños. Los descuentos, plazos y nombres de esta clase son ficticios y no describen ningún mercado. Cada condición debe confirmarse con la tienda y verificarse vigente. La clase no cubre la gestión de una librería, que es un oficio propio.
 
-La prueba con pocos lectores no predice ventas. Tampoco autoriza a usar estereotipos porque «se entienden»: una cubierta que representa a personas por clichés de género, origen o cuerpo comunica algo, y ese algo puede dañar. Revisa quién aparece y cómo.
+Las reglas sobre precio, competencia, documentos de venta y protección de datos dependen de la ley aplicable; esto no es asesoría legal. En accesibilidad, considera si el espacio y los materiales permiten a distintas personas encontrar y usar el libro, y si existe edición en formatos accesibles. Si usas inteligencia artificial para redactar argumentos, comprueba que no atribuya al libro contenidos que no tiene y declara el uso.
 
-Si usas inteligencia artificial para bocetos o ideas de título, declara el uso, busca coincidencias de cada propuesta y no atribuyas a la máquina una comprobación de derechos que no ha hecho. Todo lo jurídico depende de la ley aplicable y no es asesoría legal.
+### ¿Qué hago si no puedo visitar en persona?
+
+Un correo breve y bien dirigido puede abrir la puerta: asunto claro, el argumento en dos frases, la ficha adjunta o enlazada, el modo de conseguir el libro y una sola pregunta. Evita los envíos masivos con archivos pesados. Si no hay respuesta, un segundo mensaje pasado un tiempo razonable es correcto; insistir cada semana no lo es. También puedes pedir al distribuidor que presente el título, sabiendo que lo hará junto con muchos otros.
+
+### ¿Debo pagar por estar en una mesa?
+
+Depende de la oferta y del objetivo. Si se paga, define cuánto, por cuánto tiempo, en qué tiendas y cómo medirás el efecto. Sin medición no sabrás si sirvió.
+
+### ¿Y si la librería no tiene sección de mi tema?
+
+Puedes proponer un lugar afín o una mesa temporal, pero pregunta antes. Un libro sin sección suele perderse en un estante que nadie revisa.
 
 ## Fuentes
 
-- Andrew Haslam, *Book Design* (edición en español: *Creación, diseño y producción de libros*, Blume). Qué respalda: funciones de la cubierta y principios de composición del libro. Estado: (sugerida, no consultada en esta versión).
-- Robert Bringhurst, *Los elementos del estilo tipográfico*. Qué respalda: jerarquía y legibilidad tipográfica. Estado: (sugerida, no consultada en esta versión).
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/. Qué respalda: las relaciones mínimas de contraste para texto en contenido web y la exigencia de alternativa textual. Estado: (oficial, consultada el 2026-12-26).
-- Agencia Internacional del ISBN, manual de usuarios del ISBN. Qué respalda: que la asignación de identificadores sigue reglas sobre cambios en una publicación. Estado: (sugerida, no consultada en esta versión).
+- Giles Clark y Angus Phillips, *Inside Book Publishing*, varias ediciones. Qué respalda: las funciones de ventas y la relación con minoristas (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, 2010. Qué respalda: la importancia de las cadenas y de la visibilidad en tienda en el comercio del libro (sugerida, no consultada en esta versión).
+- CERLALC, publicaciones sobre librerías y circulación del libro en Iberoamérica. Qué respalda: contexto regional del canal librero (sugerida, no consultada en esta versión).
+- Cámara Chilena del Libro, información sectorial. Qué respalda: punto de partida para identificar librerías y gremios en Chile (sugerida, no consultada en esta versión).
+- EDItEUR, ONIX for Books, versión 3.1 con revisión 3.1.3. Qué respalda: la existencia de un estándar para enviar información de producto a minoristas (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Esta clase aplica la frase de Público objetivo y posicionamiento, usa criterios de Tipografía, diseño y producción física y deja datos para Metadatos, identificadores y descubribilidad.
+Esta clase se apoya en Cadena del libro: autor a lector y en Distribuidores y mayoristas, que explicaron cómo llegan los libros al punto de venta. Las tiendas en línea con vendedores múltiples se amplían en Comercio electrónico y marketplace, y la reacción del lector en plataforma en Reseñas, ranking y algoritmos.
 
-La cubierta consigue que alguien se detenga. Lo que ocurre después depende de las palabras: en Sinopsis, solapas y textos de venta escribirás el gancho, las sinopsis y la contracubierta que sostienen la misma promesa sin exagerarla.
+El siguiente paso es Consignación, devolución y descuentos. En tus fichas anotaste modalidades y porcentajes; ahora aprenderás qué hacen con el dinero y cómo estimar lo que volverá. Lleva `fichas-librerias.md`: cada ficha alimentará un escenario de ingresos.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.02](../../40/02/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.04 →](../../40/04/README.md)**
+**[← Clase 40.02](../../40/02/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.04 →](../../40/04/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

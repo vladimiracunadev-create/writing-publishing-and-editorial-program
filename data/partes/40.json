@@ -1,411 +1,380 @@
 {
  "parte": 40,
- "resumen": "Aprendes a dar a conocer un libro con honestidad: definir público, preparar textos de venta, planificar el lanzamiento, usar canales, formar comunidad y medir resultados.",
+ "resumen": "Entender el recorrido del libro desde el autor hasta el lector y diseñar un plan de distribución con canales, condiciones, logística y datos.",
  "trata": [
-  "Este bloque trata de cómo un libro encuentra a sus lectores. Marketing editorial no es adornar un producto: es entender a quién le sirve el libro, decirlo con claridad y poner el libro donde esas personas puedan encontrarlo. Sirve a autores independientes, a editoriales pequeñas y a quien trabaja en comunicación o ventas.",
-  "La primera mitad construye la base: principios del marketing editorial, público y posicionamiento, título, subtítulo y portada, sinopsis y textos de venta, dossier y nota de prensa, relación con medios, calendario de lanzamiento, presentaciones y eventos, ferias y festivales, y el trabajo con creadores de contenido y redes sociales.",
-  "La segunda mitad desarrolla los canales y los casos: boletín por correo, sitio web y buscadores, publicidad paga, reseñas y lectores previos, comunidad y clubes, librerías y bibliotecas, premios, marketing de fondo, de no ficción, de infantil y de poesía, merchandising, ética y medición. Termina con un plan de marketing de lanzamiento completo.",
-  "El bloque no promete ventas. Ofrece método para decidir qué hacer con recursos limitados, para no engañar al lector y para medir si algo funcionó. Las plataformas, algoritmos y precios de publicidad cambian con rapidez, así que lo que se enseña son principios y comprobaciones, no trucos."
+  "Este bloque explica cómo un libro llega a quien lo va a leer. Un libro terminado no se vende solo: pasa por distribuidores, librerías, plataformas, bibliotecas, ferias y tiendas en línea, y en cada tramo hay condiciones de precio, de plazo, de devolución y de logística. Entender esa cadena evita decisiones que parecen buenas en papel y resultan costosas en la práctica.",
+  "La primera mitad cubre el mapa de la cadena y sus actores: el recorrido del autor al lector, los distribuidores y mayoristas, las librerías independientes, las cadenas y las tiendas en línea. Se estudian las condiciones comerciales más importantes, como consignación, devoluciones y descuentos, y los aspectos prácticos de logística y almacenaje.",
+  "La segunda mitad abre canales alternativos y especializados: ventas directas y suscripciones, ventas institucionales y compras públicas, ferias y eventos, exportación e importación, distribución digital de ebooks y marketplaces. Después se tratan los precios fijos y las políticas de descuento, la gestión de stock y las reimpresiones.",
+  "El bloque cierra con los datos de ventas, la trazabilidad y la sostenibilidad logística, y con un proyecto en el que se arma el plan de distribución de un título. Las ideas se explican con ejemplos del mercado hispanohablante y con atención a las diferencias entre países.",
+  "Las condiciones comerciales, los plazos y los porcentajes cambian según el país, el acuerdo y la época. El bloque no entrega cifras fijas: enseña a pedir, comparar y verificar las condiciones vigentes."
  ],
  "lugar": [
-  "Este bloque viene después de La editorial como empresa (parte 37), porque un plan de marketing necesita un presupuesto y un precio coherentes, y de Autor profesional y negocio (parte 22), que enseña a pensar el libro como parte de una carrera. También usa Metadatos, identificadores y descubribilidad (parte 27), pues muchas ventas dependen de que el libro se encuentre en buscadores y catálogos.",
-  "Da por sabido que entiendes cómo se produce y distribuye un libro y que sabes leer un presupuesto sencillo. No exige experiencia previa en redes sociales ni en publicidad; los canales se explican desde cero.",
-  "Habilita Cadena de suministro, distribución y ventas (parte 39), donde se une la promoción con la disponibilidad, Datos, analítica y economía editorial (parte 42), que profundiza la medición, y Ética, sostenibilidad y responsabilidad editorial (parte 48), que amplía la discusión sobre reseñas falsas y manipulación."
+  "Este bloque supone que ya conoces las partes Autopublicación y plataformas online, Propiedad intelectual y derechos y La editorial como empresa, donde se trata el producto, sus derechos y la estructura de una editorial. Aquí se sigue la historia: el libro ya existe, tiene derechos claros y debe llegar al público.",
+  "Habilita Dirección y gerencia editorial, donde la distribución se vuelve decisión de catálogo y de caja, y Marketing del libro y comunidad, que depende de que el libro esté disponible donde se promociona. También prepara Datos, analítica y economía editorial, que analiza las ventas, y Ética, sostenibilidad y responsabilidad editorial, por el impacto ambiental y social de la logística.",
+  "Conviene cursarlo antes de negociar con un distribuidor o una librería, y repasarlo cuando se planifica una reimpresión, una exportación o un cambio de precio."
  ],
  "prerrequisitos": [
-  22,
-  27,
-  37
+  24,
+  37,
+  38
  ],
  "antes": [
-  "Necesitas un libro sobre el que trabajar: uno propio, uno que edites o uno publicado que te interese. Con él construirás en cada clase una pieza real: público, sinopsis, calendario, plan de canales. Reúne los datos básicos del libro, su precio, el formato y el presupuesto disponible, aunque sea pequeño.",
-  "Adopta tres hábitos: escribir para una persona concreta y no para «todo el mundo», registrar cada acción con su costo y su resultado, y no afirmar en un texto de venta nada que no puedas sostener. Usa las plantillas del repositorio para el plan de marketing y la nota de prensa. Si usas IA para redactar textos de venta o ideas de campaña, declara su uso con la plantilla de declaración de uso de IA y revisa que no invente reseñas, cifras ni premios."
+  "Necesitas un título real o simulado con datos básicos: formato, número de páginas, peso, precio sugerido, ISBN y público. Prepara una hoja de cálculo para costos, márgenes y escenarios, y una carpeta con las condiciones de dos o tres distribuidores o plataformas reales, con fecha de consulta. Si es posible, conversa con un librero o un distribuidor para contrastar lo que leas.",
+  "Usa las plantillas del programa para la ficha de canal, la hoja de márgenes y el plan de distribución. Si empleas inteligencia artificial para estimar costos o redactar propuestas comerciales, decláralo en tu bitácora y comprueba cada número con una fuente real: las cifras generadas por IA pueden ser inexactas. Las condiciones comerciales son siempre «verificar vigencia»."
  ],
  "fases": [
   {
-   "nombre": "Base: público, textos y lanzamiento",
+   "nombre": "Mapa de la cadena y condiciones comerciales",
    "desde": 1,
-   "hasta": 8,
+   "hasta": 6,
    "color": "amber"
   },
   {
-   "nombre": "Canales y creadores",
-   "desde": 9,
-   "hasta": 15,
+   "nombre": "Canales especiales y alcance geográfico",
+   "desde": 7,
+   "hasta": 11,
    "color": "blue"
   },
   {
-   "nombre": "Comunidad, alianzas y largo plazo",
-   "desde": 16,
-   "hasta": 22,
+   "nombre": "Precios, stock, datos y sostenibilidad",
+   "desde": 12,
+   "hasta": 15,
    "color": "green"
   },
   {
-   "nombre": "Ética, medición y proyecto",
-   "desde": 23,
-   "hasta": 26,
+   "nombre": "Proyecto de integración",
+   "desde": 16,
+   "hasta": 16,
    "color": "violet"
   }
  ],
  "clases": [
   {
-   "t": "Marketing editorial: principios",
-   "d": "¿Qué es promocionar un libro con honestidad? La clase presenta los principios: conocer al lector, comunicar el valor del libro, estar presente donde esa persona busca y medir. Un libro no se vende solo por existir, y tampoco por gritar más fuerte. Ejemplo: un ensayo sobre jardinería urbana se promueve en comunidades de jardinería y no en foros generales. Lo que cuesta es renunciar a la fantasía de que un solo canal lo resolverá. Se conecta con Público objetivo y posicionamiento y con Autor profesional y negocio (parte 22).",
-   "e": "Resumen de una página con los principios de marketing aplicados a tu libro y los límites del presupuesto."
+   "t": "Cadena del libro: autor a lector",
+   "d": "¿Por qué camino llega un libro a una persona? La clase dibuja la cadena: autor, agente, editorial, imprenta, distribuidor, librería o plataforma, y lector, con bibliotecas y otros intermediarios. Ejemplo: un título que sale de la imprenta, pasa por un distribuidor y llega a veinte librerías. Cuesta ver que cada eslabón se queda con parte del precio y asume riesgos. Da el mapa que se detalla en Distribuidores y mayoristas y en Librerías: independientes, cadenas y online.",
+   "e": "Diagrama propio de la cadena de un título con actores, flujos de dinero y de libros"
   },
   {
-   "t": "Público objetivo y posicionamiento",
-   "d": "¿Para quién es este libro y por qué lo elegiría? La clase enseña a describir al lector concreto: qué lee, dónde se informa, qué problema o deseo tiene. El posicionamiento resume qué lugar ocupa el libro frente a otros. Ejemplo: una novela negra ambientada en un puerto se dirige a lectores de novela negra regional, no a todos los de novela. Lo habitual es definir públicos demasiado amplios. Se usa evidencia, no suposiciones. Prepara Título, subtítulo y portada como marketing y Sinopsis, solapas y textos de venta.",
-   "e": "Ficha de público con dos perfiles de lector, comparables en el mercado, y frase de posicionamiento."
+   "t": "Distribuidores y mayoristas",
+   "d": "¿Qué hace un distribuidor y por qué una editorial pequeña lo necesita? Se estudian funciones: almacenar, vender a librerías, facturar, cobrar, gestionar devoluciones, y los acuerdos de exclusividad por territorio. Ejemplo: comparar un distribuidor que cobra comisión alta con otro que exige mínimos de catálogo. Cuesta evaluar la oferta sin conocer el mercado. Se conecta con Consignación, devolución y descuentos y con Distribución multicanal en Autopublicación y plataformas online.",
+   "e": "Comparación de dos ofertas de distribución con condiciones, costos y riesgos señalados"
   },
   {
-   "t": "Título, subtítulo y portada como marketing",
-   "d": "El título, el subtítulo y la portada son lo primero que ve el lector y tienen que decir de qué trata, para quién y qué tono tiene. La clase examina cómo se prueban: comparando con libros del género, mostrando versiones a lectores objetivo y mirando cómo se ven en miniatura en una tienda en línea. Ejemplo: un subtítulo que aclara el tema en un ensayo de título poético. Lo difícil es separar el gusto propio del efecto en el lector. Se conecta con Tipografía, diseño y producción física (parte 25).",
-   "e": "Tres propuestas de título y portada con prueba a cinco lectores del público objetivo y decisión razonada."
+   "t": "Librerías: independientes, cadenas y online",
+   "d": "¿Cómo compran las librerías y qué esperan de las editoriales? Se comparan librerías independientes, cadenas y tiendas en línea, con sus políticas de selección, de compra, de exhibición y de descuento. Ejemplo: una librería de barrio que compra pocos ejemplares en consignación. Cuesta que cada canal exige materiales, plazos y atención distintos. Se conecta con Consignación, devolución y descuentos y con Comercio electrónico y marketplace.",
+   "e": "Ficha de tres librerías con política de compra, descuento esperado y materiales requeridos"
   },
   {
-   "t": "Sinopsis, solapas y textos de venta",
-   "d": "El texto de venta convence en pocos segundos. La clase enseña a escribir una frase gancho, una sinopsis de cien palabras y otra de trescientas, una biografía de autor y el texto de solapa y contraportada. Ejemplo: contar el conflicto central sin desvelar el final. Se evitan superlativos vacíos y se cuida que cada afirmación pueda sostenerse. Lo habitual es resumir la trama en lugar de mostrar por qué leerlo. Los textos se reutilizan en metadatos. Se une con Metadatos, identificadores y descubribilidad (parte 27).",
-   "e": "Paquete de textos de venta con frase gancho, dos sinopsis, biografía y texto de solapa."
+   "t": "Consignación, devolución y descuentos",
+   "d": "¿Cómo se acuerda la venta con una librería? En consignación, el libro queda en la tienda y se paga lo vendido; en compra firme, la librería paga el pedido; los descuentos fijan el margen de cada eslabón, y las devoluciones permiten retirar lo no vendido. Ejemplo: una devolución masiva que reduce los ingresos de un trimestre. Cuesta calcular las provisiones. Todas las condiciones deben verificarse según acuerdo vigente. Se conecta con Gestión de stock y reimpresiones.",
+   "e": "Simulación de ingresos de una tirada con tres escenarios de devolución y descuento"
   },
   {
-   "t": "Dossier de prensa y nota de prensa",
-   "d": "Un dossier de prensa reúne lo que un periodista necesita: ficha del libro, sinopsis, biografía, imágenes, citas verificables, contacto. La nota de prensa anuncia una novedad con un titular claro y datos útiles en el primer párrafo. Ejemplo: enviar una nota que explica por qué el libro importa esta semana. Lo difícil es escribir como noticia y no como publicidad. Se verifican todos los datos antes de enviar. Se conecta con Periodismo (parte 11) y con Relaciones con medios y reseñistas.",
-   "e": "Dossier de prensa de dos páginas y nota de prensa de una página con datos verificados."
+   "t": "Logística y almacenaje",
+   "d": "¿Dónde está el libro y cómo se mueve? Se revisan almacenaje, embalaje, despacho, transporte, costos por pallet o por pedido y plazos de entrega. Ejemplo: un pedido pequeño con costo de envío mayor que su margen. Cuesta estimar costos ocultos, como el seguro o el almacenaje prolongado. Se conecta con Distribuidores y mayoristas y con Trazabilidad y sostenibilidad logística. Para decidir, conviene medir el costo por ejemplar enviado y no solo el costo total del mes.",
+   "e": "Cálculo de costo logístico por ejemplar para dos tipos de pedido"
   },
   {
-   "t": "Relaciones con medios y reseñistas",
-   "d": "¿Cómo se consigue que alguien hable de un libro? La clase trata cómo elaborar una lista de medios y personas afines, cómo escribir un primer contacto breve y personal, cómo hacer seguimiento sin presionar y cómo agradecer. Ejemplo: enviar el libro solo a quien reseña ese género. Lo habitual es enviar mensajes masivos. No hay garantía de cobertura. Se respeta la independencia del reseñista y no se pagan reseñas encubiertas. Se une con Dossier de prensa y nota de prensa y con Ética del marketing: reseñas falsas y manipulación.",
-   "e": "Lista de veinte contactos con criterio de afinidad, mensaje personalizado modelo y registro de seguimiento."
+   "t": "Ventas directas y suscripciones",
+   "d": "¿Cuándo conviene vender sin intermediarios? Se estudian la tienda propia, la venta en eventos, las preventas, los clubes y las suscripciones, con sus ventajas de margen y de relación con el lector, y sus costos de atención, envío y pago. Ejemplo: una editorial pequeña que financia un libro con preventa. Cuesta asumir tareas de logística y de atención. Se relaciona con Protección de datos de autores y lectores en Propiedad intelectual y derechos.",
+   "e": "Propuesta de oferta directa o suscripción con precios, costos y plan operativo"
   },
   {
-   "t": "Lanzamiento: calendario y plan",
-   "d": "Un lanzamiento reúne acciones en torno a una fecha. La clase enseña a planificar desde tres meses antes hasta tres meses después: anuncio, preventa, envío de ejemplares, reseñas, presentación, publicidad y balance. Ejemplo: concentrar las acciones la semana de salida para generar visibilidad. Lo difícil es evitar saturar al público o agotar el presupuesto al principio. Se define qué éxito se espera. Se coordina con la distribución. Se une con Cadena de suministro, distribución y ventas (parte 39) y Medición de campañas.",
-   "e": "Calendario de lanzamiento semana a semana con responsables, presupuesto y metas medibles."
+   "t": "Ventas institucionales y compras públicas",
+   "d": "¿Cómo se vende a bibliotecas, escuelas, universidades y organismos públicos? Se revisan licitaciones, convenios, catálogos aprobados y programas de compra, con requisitos de documentación, precio y plazos de pago. Ejemplo: participar en una compra de libros para bibliotecas escolares. Cuesta la burocracia y los pagos diferidos. Las reglas dependen de cada país. Se conecta con Bibliotecas, escuela y mediación lectora en Psicología del lector.",
+   "e": "Ficha de un proceso de compra pública con requisitos, plazos y documentos"
   },
   {
-   "t": "Presentaciones y eventos",
-   "d": "Una presentación de libro es una conversación pública que da razones para leer. La clase trata cómo elegir el lugar, quién acompaña al autor, cómo estructurar el acto, cuánto debe durar, cómo convocar y cómo aprovechar la presencia para vender y recoger contactos. Ejemplo: una presentación breve con lectura de un fragmento y preguntas. Lo habitual es hablar demasiado del autor y poco del libro. También se cuidan accesibilidad y costos. Se relaciona con Oratoria y entrevista (parte 18) y con Ferias, festivales y circuitos literarios.",
-   "e": "Guion de una presentación de cuarenta minutos con convocatoria, orden del acto y recogida de contactos."
+   "t": "Ferias del libro y eventos",
+   "d": "¿Qué aportan las ferias a la venta y a la visibilidad? Se tratan ferias locales, nacionales e internacionales, ferias de derechos y eventos de autor, con costos de stand, de traslado y de personal. Ejemplo: evaluar si participar en una feria justifica su costo. Cuesta medir retorno más allá de las ventas del día. Se conecta con Marketing del libro y comunidad y con Derechos subsidiarios: traducción, audio, adaptación.",
+   "e": "Presupuesto y plan de participación en una feria con metas de venta y contactos"
   },
   {
-   "t": "Ferias, festivales y circuitos literarios",
-   "d": "Las ferias y festivales concentran lectores, libreros y prensa, pero tienen costos y condiciones. La clase enseña a evaluar si conviene participar según público, costo, ventas posibles y contactos, a preparar un espacio y a atender. Ejemplo: elegir un festival pequeño de la propia región antes que una gran feria costosa. Las tarifas y calendarios cambian y se verifican. Lo difícil es medir el retorno. Se une con Presentaciones y eventos y con Alianzas con librerías y bibliotecas.",
-   "e": "Evaluación de tres ferias o festivales con costo, público, retorno esperado y decisión."
+   "t": "Exportación e importación de libros",
+   "d": "¿Qué cambia al enviar libros a otro país? Se estudian aranceles, documentos de aduana, transporte, impuestos, distribuidores locales y derechos territoriales. Ejemplo: enviar un contenedor a un distribuidor en otro país. Cuesta prever tiempos y costos de aduana. Se conecta con Territorios e idiomas en Autopublicación y plataformas online y con Localización, traducción e internacionalización. Un buen punto de partida es pedir a un agente de carga una cotización real y compararla con la de un distribuidor local.",
+   "e": "Simulación del costo de llegada de un envío internacional con documentos requeridos"
   },
   {
-   "t": "Booktubers, bookstagram y booktok",
-   "d": "Los creadores de contenido recomiendan libros a comunidades que confían en su gusto. La clase explica cómo identificarlos por afinidad y no por tamaño, cómo contactarlos con respeto, qué condiciones proponer y cómo declarar los acuerdos. Ejemplo: un creador pequeño de un género específico puede llegar mejor que uno enorme y generalista. Las plataformas y su alcance cambian rápido. Lo difícil es preservar su independencia. La publicidad debe señalarse según las normas aplicables. Se une con Redes sociales para libros.",
-   "e": "Lista de diez creadores afines con criterio, propuesta de colaboración y forma de declarar el acuerdo."
+   "t": "Ebooks y distribución digital",
+   "d": "¿Cómo se distribuye un libro digital a tiendas, bibliotecas y plataformas? Se revisan agregadores, formatos, metadatos, precios por territorio, DRM y modelos de venta o préstamo. Ejemplo: enviar un catálogo digital con metadatos en un formato estándar. Cuesta mantener los datos coherentes entre canales. Se conecta con Draft2Digital y Smashwords, Streetlib y otros agregadores en Autopublicación y plataformas online. En la práctica, un solo error en el identificador o en el precio puede dejar el libro fuera de una tienda durante días.",
+   "e": "Plan de distribución digital de un título con canales, formatos y metadatos"
   },
   {
-   "t": "Redes sociales para libros",
-   "d": "Las redes sirven para mostrar el libro, conversar con lectores y construir presencia, no solo para anunciar. La clase enseña a elegir una o dos plataformas según el público, a definir qué se publica, con qué frecuencia y con qué tono, y a no depender de una sola cuenta. Ejemplo: compartir fragmentos, procesos de escritura y recomendaciones, no solo enlaces de compra. Las normas y alcances de cada red cambian. Lo habitual es abandonar a las pocas semanas. Se conecta con Newsletter y marketing de correo.",
-   "e": "Plan de contenidos de un mes con plataforma elegida, tipos de publicación, frecuencia y objetivo."
+   "t": "Comercio electrónico y marketplace",
+   "d": "¿Cómo se vende en tiendas en línea y marketplaces? Se estudian cuentas de vendedor, comisiones, cumplimiento, devoluciones, reseñas y posicionamiento. Ejemplo: vender en un marketplace con envío propio y gestionar quejas. Cuesta depender de reglas ajenas y competir con muchos vendedores. Verificar vigencia de condiciones. Se conecta con Reseñas, ranking y algoritmos en Autopublicación y plataformas online. Conviene empezar con un solo marketplace, aprender sus reglas y medir resultados antes de abrir otros.",
+   "e": "Análisis de dos marketplaces con comisiones, requisitos y riesgos para un título"
   },
   {
-   "t": "Newsletter y marketing de correo",
-   "d": "Un boletín por correo llega a personas que dieron su permiso y no depende de un algoritmo. La clase trata cómo reunir suscriptores con consentimiento, qué enviar, con qué frecuencia y cómo medir apertura y clics. Ejemplo: un boletín mensual con adelantos, recomendaciones y noticias de lanzamiento. Las normas de privacidad y consentimiento dependen de la ley aplicable y no es asesoría legal. Lo difícil es sostener el ritmo. Se une con Sitio web y SEO y con Comunidad de lectores y clubes.",
-   "e": "Diseño de boletín con formulario de alta, texto de bienvenida, calendario y tres envíos redactados."
+   "t": "Precios fijos y políticas de descuento",
+   "d": "¿Quién decide el precio al que se vende un libro? Algunos países tienen leyes de precio fijo y otros no. La clase explica precio de tapa, descuentos a canales, ofertas y promociones, y su efecto sobre el margen y sobre la relación con las librerías. Ejemplo: rebajar un libro en línea y enojar a las librerías. Cuesta que la ley varía. Verificar la normativa del país. Se conecta con Precio, impresión y regalías.",
+   "e": "Política de precios y descuentos de un título con límites y justificación"
   },
   {
-   "t": "Sitio web y SEO",
-   "d": "El sitio web es la casa propia del libro y del autor. La clase enseña qué debe tener: página de cada libro, enlaces de compra, biografía, contacto y suscripción. SEO es el conjunto de prácticas que ayudan a que una página aparezca en buscadores: títulos claros, textos útiles, datos estructurados y velocidad. Ejemplo: una página de libro con sinopsis, reseñas verificables y enlaces a varias tiendas. Los algoritmos cambian. Se vincula con Metadatos, identificadores y descubribilidad (parte 27).",
-   "e": "Página de libro publicada o maquetada con metadatos, textos optimizados y lista de verificación de SEO."
+   "t": "Gestión de stock y reimpresiones",
+   "d": "¿Cuántos ejemplares hay y cuándo imprimir más? Se revisan inventario, rotación, cobertura, punto de pedido, tirada mínima y costos de almacenamiento. Ejemplo: agotar un título sin reimprimir a tiempo y perder ventas. Cuesta predecir la demanda. Se conecta con POD versus tirada en Autopublicación y plataformas online y con Consignación, devolución y descuentos. Una hoja simple con ventas mensuales, existencias y plazo de la imprenta basta para tomar una buena decisión.",
+   "e": "Tabla de control de stock de un título con punto de reimpresión y justificación"
   },
   {
-   "t": "Publicidad paga: Amazon Ads, Meta y otras",
-   "d": "La publicidad paga compra visibilidad. La clase explica cómo funcionan las subastas por palabras clave y por segmentación, cómo definir un presupuesto pequeño, cómo escribir un anuncio, qué medir y cuándo parar. Ejemplo: empezar con una cifra baja, probar dos anuncios y comparar el costo por venta. Las plataformas, reglas y precios cambian y se verifican. Lo difícil es no gastar sin medir. No hay garantía de retorno. Se une con Medición de campañas y con Marketing de fondo y largo plazo.",
-   "e": "Plan de campaña de prueba con presupuesto, segmentación, dos anuncios, criterio de parada y registro."
+   "t": "Datos de ventas: fuentes y uso",
+   "d": "¿De dónde salen los números de ventas y cómo se leen? Se tratan reportes de distribuidores, de plataformas y de librerías, y servicios de seguimiento de mercado. Ejemplo: comparar ventas y devoluciones por canal. Cuesta que los datos llegan tarde y con formatos distintos. Se conecta con Datos, analítica y economía editorial y con Metadatos, identificadores y descubribilidad. Antes de sacar conclusiones, anota qué mide cada fuente, cada cuánto llega y qué periodo cubre.",
+   "e": "Reporte unificado de ventas por canal para un título con notas de calidad de datos"
   },
   {
-   "t": "Reseñas y prelectores (ARC)",
-   "d": "Los lectores previos reciben el libro antes de salir y pueden ofrecer reseñas honestas. La clase trata cómo reunir un grupo de prelectores, qué enviar, qué plazos pedir, cómo pedir reseña sin condicionar el sentido de la opinión y cómo agradecer. Ejemplo: enviar el archivo a veinte lectores del género seis semanas antes. Se declara la gratuidad del ejemplar según la norma de cada plataforma. Lo difícil es no presionar. Se relaciona con Ética del marketing: reseñas falsas y manipulación.",
-   "e": "Programa de prelectores con lista, plazo, mensaje de solicitud y política de reseñas honestas."
+   "t": "Trazabilidad y sostenibilidad logística",
+   "d": "¿Se puede saber dónde está cada lote y reducir el impacto de moverlo? Se estudian identificadores de lote, seguimiento de envíos, impacto del transporte, devoluciones, embalajes y política de excedentes. Ejemplo: reducir envíos pequeños y consolidar pedidos. Cuesta medir el impacto con datos reales. Se conecta con Logística y almacenaje y con Ética, sostenibilidad y responsabilidad editorial. Empieza por registrar lotes y envíos, porque sin esos registros no hay nada que mejorar ni medir.",
+   "e": "Propuesta de mejoras logísticas con indicadores de impacto y trazabilidad"
   },
   {
-   "t": "Comunidad de lectores y clubes",
-   "d": "Una comunidad es un grupo que comparte intereses y se habla entre sí, más allá de comprar. La clase enseña a participar en clubes de lectura, ofrecer guías de lectura, crear espacios propios y escuchar. Ejemplo: preparar preguntas de discusión para clubes y ofrecer una charla con el autor. Una comunidad crece despacio y no se compra. Lo habitual es hablar solo de ventas. Se respeta la privacidad de los miembros. Se une con Newsletter y marketing de correo y con Psicología del lector (parte 34).",
-   "e": "Guía de lectura de diez preguntas y plan para acercarse a cinco clubes de lectura."
-  },
-  {
-   "t": "Alianzas con librerías y bibliotecas",
-   "d": "Las librerías y bibliotecas son puntos de encuentro con lectores y prescriptores. La clase trata cómo presentar un libro a un librero, cómo ofrecer condiciones claras, cómo organizar actividades conjuntas y cómo acercarse a bibliotecas, con sus programas de adquisición y sus clubes. Ejemplo: proponer una presentación en una librería de barrio con ejemplares en depósito. Los acuerdos comerciales varían. Lo difícil es sostener la relación después. Se conecta con Cadena de suministro, distribución y ventas (parte 39).",
-   "e": "Propuesta tipo para libreros y bibliotecarios con condiciones, materiales y calendario de actividades."
-  },
-  {
-   "t": "Premios y reconocimientos",
-   "d": "Los premios dan visibilidad, pero tienen costos, bases y probabilidades bajas. La clase enseña a revisar bases, plazos, derechos exigidos y reputación del premio, a decidir a cuáles postular y a usar los resultados en la comunicación. Ejemplo: escoger tres premios afines al género en lugar de postular a todos. Las convocatorias cambian cada año y se verifican. Se desconfía de los que cobran por premiar. Se une con Relaciones con medios y reseñistas.",
-   "e": "Calendario de premios elegidos con bases leídas, costo, plazo y justificación de la postulación."
-  },
-  {
-   "t": "Marketing de fondo y largo plazo",
-   "d": "El libro que salió hace dos años sigue vendiendo si alguien lo mantiene visible. La clase trata campañas de fondo: reediciones, nuevos formatos, temporadas, aniversarios, ofertas temporales y revisión de metadatos y portada. Ejemplo: relanzar un libro cuando una película o noticia vuelve actual el tema. Lo difícil es sostener un esfuerzo sin la energía de la novedad. Se prioriza con datos de ventas. Se une con Gestión de portafolio de títulos y colecciones de la parte 38 y con Metadatos, identificadores y descubribilidad (parte 27).",
-   "e": "Plan de revitalización de un libro de fondo con cuatro acciones, calendario y medida de resultado."
-  },
-  {
-   "t": "Marketing de no ficción y autoridad",
-   "d": "En no ficción, el autor vende también su credibilidad. La clase enseña a construir autoridad con artículos, charlas, entrevistas, cursos y recursos útiles, y a vincular el libro con esa presencia. Ejemplo: un autor de finanzas personales ofrece una guía gratuita y usa el libro como profundización. Se cuidan la exactitud y la humildad: la autoridad se pierde con un error. No se prometen resultados al lector. Se une con Investigación para no ficción (parte 33) y con Artículos, ensayo y no ficción (parte 12).",
-   "e": "Plan de autoridad con tres contenidos de apoyo, tres plataformas de presencia y tema de cada uno."
-  },
-  {
-   "t": "Marketing de literatura infantil",
-   "d": "Quien compra y quien lee un libro infantil no son la misma persona. La clase trata cómo dirigirse a madres, padres, docentes y bibliotecarios, y a la vez cuidar lo que ven los niños. Ejemplo: ofrecer fichas de actividades para el aula junto al libro. Se tiene especial cuidado con la privacidad de menores y con las normas sobre publicidad dirigida a ellos, que dependen de la ley aplicable. Lo difícil es mostrar el valor sin infantilizar. Se une con Psicología del lector (parte 34).",
-   "e": "Plan para adultos mediadores con guía didáctica, materiales para aula y política de privacidad con menores."
-  },
-  {
-   "t": "Marketing de poesía y nichos",
-   "d": "La poesía y otros nichos tienen públicos pequeños, fieles y muy conectados. La clase enseña a trabajar con recitales, revistas, redes de talleres, ferias específicas y suscripción. Ejemplo: vender un poemario en lecturas y por correo a una comunidad que ya sigue al autor. Se acepta que las cifras serán modestas y se mide de otro modo: relaciones y continuidad. Lo difícil es no copiar estrategias de bestsellers. Se vincula con Poesía y antipoesía (parte 9).",
-   "e": "Mapa de circuito de un nicho con diez espacios de difusión y plan de presencia anual."
-  },
-  {
-   "t": "Merchandising y extensiones de marca",
-   "d": "El merchandising y las extensiones, como marcapáginas, láminas, ediciones especiales o experiencias, pueden aumentar el vínculo con el libro, pero no siempre dejan ganancia. La clase enseña a calcular costo, margen, inventario y riesgo, y a decidir si el producto refuerza la obra. Ejemplo: una edición limitada para lectores fieles con tirada corta. Se respetan derechos de ilustraciones y licencias. Lo habitual es producir demasiado. Se une con Costos de producción de un libro de la parte 37.",
-   "e": "Ficha de un producto derivado con costo, margen, tirada, riesgo y relación con el libro."
-  },
-  {
-   "t": "Ética del marketing: reseñas falsas y manipulación",
-   "d": "Prometer lo que el libro no es, comprar reseñas, crear cuentas falsas o manipular clasificaciones daña al lector y al sector. La clase traza la frontera entre persuadir y engañar, revisa las normas de plataformas y de consumo, que cambian y dependen de la ley aplicable, y propone un código propio. Ejemplo: pedir reseñas a lectores reales sin condicionar su sentido es legítimo; pagarlas sin declararlo, no. Se usa IA con transparencia. Se amplía en Ética, sostenibilidad y responsabilidad editorial (parte 48).",
-   "e": "Código de ética de marketing de una página con prácticas permitidas, prohibidas y declaraciones obligatorias."
-  },
-  {
-   "t": "Medición de campañas",
-   "d": "Sin medición, no se sabe qué funcionó. La clase enseña a fijar una meta antes de actuar, a elegir indicadores como alcance, visitas, suscripciones, ventas y costo por venta, y a leer resultados con cautela: correlación no es causa. Ejemplo: comparar ventas de las semanas con y sin campaña, teniendo en cuenta otros factores. Los datos de plataformas son parciales. Lo difícil es resistirse a medir solo lo fácil. Se une con Datos, analítica y economía editorial (parte 42).",
-   "e": "Informe de una campaña con meta, indicadores, resultados, costos y conclusiones sobre qué repetir."
-  },
-  {
-   "t": "Proyecto: plan de marketing de lanzamiento",
-   "d": "Es la integración del bloque. Entregas el plan de marketing de lanzamiento de un libro real o hipotético: público y posicionamiento, paquete de textos, título y portada probados, dossier de prensa, calendario semanal, selección de canales con presupuesto, plan de prelectores, código de ética y sistema de medición con metas. Criterio de aceptación: cada acción tiene responsable, fecha, costo y manera de medirse, y ninguna afirmación del texto de venta carece de sustento. Se declara el uso de IA. Reúne Público objetivo y posicionamiento, Lanzamiento: calendario y plan y Medición de campañas.",
-   "e": "Plan de lanzamiento con calendario, presupuesto, textos, código ético, metas medibles y declaración de IA."
+   "t": "Proyecto: plan de distribución de un título",
+   "d": "Entrega un plan de distribución de un título real o simulado. Debe incluir canales elegidos, condiciones comerciales con fecha de consulta, precio y descuentos, simulación de ingresos con devoluciones, logística, plan de stock, datos que se medirán y riesgos. Criterio de aceptación: cada número con su fuente o supuesto marcado, y un calendario de lanzamiento. Cuesta mantener la coherencia entre canales y precios. Reúne todo lo visto desde Cadena del libro: autor a lector.",
+   "e": "Plan de distribución completo con simulación de ingresos y calendario de lanzamiento"
   }
  ],
  "conceptos": [
   {
-   "t": "Lector concreto, no «todo el mundo»",
-   "d": "Cuando un libro se dirige a todos, no llega a nadie. Describir a un lector concreto, con lo que lee, dónde se informa y qué busca, permite elegir canales, tono y mensaje. No excluye a otros lectores: simplemente evita malgastar recursos. Una descripción útil se puede contrastar: si no puedes nombrar tres lugares donde esa persona se encuentra, la descripción todavía es vaga."
+   "t": "Margen por eslabón",
+   "d": "El precio de tapa se reparte entre quienes participan: librería, distribuidor, editorial, imprenta y autor. Cada uno se queda con un porcentaje que cubre sus costos y riesgos. Si cambias un descuento, cambia el margen de todos. Antes de fijar un precio, dibuja la cadena y calcula cuánto llega a cada actor. Las proporciones concretas dependen del mercado y del acuerdo."
   },
   {
-   "t": "Posicionamiento",
-   "d": "Es el lugar que ocupa el libro en la mente del lector frente a otros que ya conoce. Se expresa con una frase que dice qué es, para quién y qué lo distingue, apoyada en comparaciones verdaderas con libros similares. Un buen posicionamiento ayuda a escribir la sinopsis, elegir la portada y decidir qué canales usar. Si no se puede decir en una frase, el libro corre riesgo de confundir."
+   "t": "Venta firme y consignación",
+   "d": "En la venta firme, el cliente compra y paga los ejemplares, aunque no los venda. En consignación, los ejemplares quedan en la tienda y se pagan al venderse. La venta firme traslada el riesgo al comprador, y la consignación lo deja en la editorial. Suele ser más fácil colocar un libro en consignación, pero se asumen devoluciones y retrasos de pago."
   },
   {
-   "t": "Embudo de atención",
-   "d": "El lector pasa por etapas: conoce el libro, se interesa, lo considera, lo compra y quizá lo recomienda. Cada etapa necesita acciones distintas. Pensar así evita ofrecer el enlace de compra a quien aún no sabe qué es el libro, o contar la historia entera a quien ya decidió comprar. Sirve también para ver en qué etapa se pierde la gente y qué arreglar."
+   "t": "Devoluciones",
+   "d": "Una devolución es el retorno de ejemplares no vendidos. Reduce los ingresos y puede dañar el libro si regresa golpeado. Se calcula una provisión, es decir, una parte de las ventas que se espera que vuelva. Si no se provisiona, un buen mes puede ocultar pérdidas futuras. La política de devoluciones forma parte de las condiciones que se negocian."
   },
   {
-   "t": "Canal propio y canal alquilado",
-   "d": "El canal propio, como un boletín o un sitio web, te pertenece y depende de ti. El canal alquilado, como una red social o una tienda, depende de las reglas y algoritmos de otro. Conviene usar ambos, pero construir el propio, porque el alquilado puede cambiar sin aviso. Una lista de suscriptores es un activo que sobrevive a una red que desaparece."
+   "t": "Rotación y cobertura",
+   "d": "La rotación indica con qué velocidad se vende el inventario. La cobertura señala cuántos meses de venta alcanzan con lo que hay en stock. Si la cobertura es corta, se corre el riesgo de agotarse. Si es muy larga, se inmoviliza dinero y espacio. Estos indicadores guían las reimpresiones."
   },
   {
-   "t": "Persuadir frente a engañar",
-   "d": "Persuadir es dar razones verdaderas para que alguien elija el libro. Engañar es provocar una decisión con información falsa o incompleta: reseñas inventadas, premios que no existen, promesas que el libro no cumple. La frontera se comprueba con una pregunta: si el lector supiera todo lo que sé yo, ¿seguiría pensando que fue bien tratado? Si no, hay engaño."
+   "t": "Canal y condición comercial",
+   "d": "Cada canal tiene sus reglas: quién fija el precio, qué descuento recibe, quién paga el envío, cuándo se paga y cómo se devuelve. Una buena ficha de canal registra todo esto y su fecha de consulta. Así se comparan opciones con datos y no con impresiones."
   },
   {
-   "t": "Medir antes de repetir",
-   "d": "Una acción de marketing es una prueba. Se define una meta, se actúa, se mide y se decide si repetir, ajustar o abandonar. Sin esa secuencia, solo se acumulan acciones. Medir exige cuidado: las ventas pueden subir por otra causa y los datos de las plataformas son parciales. Se concluye con cautela y se registran los resultados."
+   "t": "Trazabilidad",
+   "d": "Es la capacidad de seguir un lote o un pedido de un punto a otro: de la imprenta al almacén, del almacén a la librería. Sirve para resolver pérdidas, para controlar devoluciones y para informar con exactitud al comprador. Con identificadores de lote y registros ordenados, un problema se ubica rápido."
   }
  ],
  "ejemplos": [
   {
-   "t": "Ejemplo: afinar el público de una novela",
-   "d": "Una autora tiene una novela de misterio ambientada en un pueblo de montaña. 1) Escribe su primera idea de público: «lectores de misterio». 2) Se pregunta dónde se encuentran esas personas y descubre que son demasiado diversas. 3) Observa qué libros parecidos se recomiendan juntos en tiendas y clubes. 4) Afina: lectores de misterio rural con ambiente cerrado y ritmo lento. 5) Identifica tres lugares: clubes de lectura de novela negra, blogs de misterio y librerías especializadas. 6) Escribe el posicionamiento: «para quien disfruta de misterios de pueblo, con personajes que se conocen demasiado». Conclusión: el público más concreto da canales y tono de mensaje."
+   "t": "Ejemplo: repartir el precio de un libro",
+   "d": "Un libro tiene un precio de tapa definido. Pasos: 1) Anota el precio de tapa. 2) Pide al distribuidor su condición de descuento para librerías y su comisión. 3) Resta el porcentaje de librería y el del distribuidor. 4) Descuenta el costo de impresión por ejemplar. 5) Descuenta una provisión por devoluciones. 6) Calcula el margen que queda para la editorial y para el autor. 7) Repite con otro descuento. Conclusión: si el margen desaparece con un descuento mayor, el precio de tapa o el costo deben cambiar. Verificar vigencia de cada condición con fecha."
   },
   {
-   "t": "Ejemplo: calendario de lanzamiento con presupuesto pequeño",
-   "d": "Una editorial pequeña lanza un ensayo con un presupuesto de unas cifras hipotéticas. 1) Fija la meta: vender la mitad de la tirada en tres meses. 2) Tres meses antes: página de libro, boletín y lista de prelectores. 3) Seis semanas antes: envío de ejemplares a prelectores y a diez reseñistas afines. 4) Cuatro semanas antes: preventa con un pequeño beneficio. 5) Semana de salida: presentación en una librería, nota de prensa y publicaciones coordinadas. 6) Después: publicidad de prueba y seguimiento de reseñas. 7) A los tres meses: balance con ventas y costos. Conclusión: la secuencia distribuye el esfuerzo y deja una medida de éxito."
+   "t": "Ejemplo: decidir cuándo reimprimir",
+   "d": "Un título vendió bien en tres meses y quedan pocos ejemplares. Pasos: 1) Calcula el promedio mensual de venta de los últimos tres meses. 2) Divide el stock por ese promedio para obtener la cobertura. 3) Estima el plazo de reimpresión de la imprenta. 4) Si la cobertura es menor que el plazo más un margen, hay que decidir ya. 5) Considera el costo de una tirada mínima frente a la impresión bajo demanda. 6) Decide y deja constancia de los supuestos. Conclusión: la decisión se toma con datos y plazos, no por ansiedad."
   },
   {
-   "t": "Ejemplo: decidir si una reseña pagada es aceptable",
-   "d": "Un autor recibe una oferta: pagar a un blog por una reseña positiva sin indicarlo. 1) Identifica el problema: el lector creerá que es una opinión libre. 2) Revisa las normas de la plataforma donde se publicará y la ley de publicidad aplicable. 3) Considera la alternativa: enviar el libro gratis sin condicionar la opinión. 4) Si se paga por visibilidad, exige que la colaboración se declare como publicidad. 5) Rechaza la reseña pagada encubierta. 6) Registra la decisión en su código de ética. Conclusión: la práctica legítima es transparente; la que se esconde suele ser la engañosa."
+   "t": "Ejemplo: elegir canales para un libro de nicho",
+   "d": "Una editorial pequeña publica un libro de poesía. Pasos: 1) Define el público: lectores de poesía y bibliotecas. 2) Lista los canales posibles: librerías independientes, tienda propia, ferias y plataformas digitales. 3) Para cada canal anota condiciones, costo y esfuerzo. 4) Descarta los que no cubren su costo con la tirada prevista. 5) Prioriza dos o tres canales y un calendario. 6) Define qué datos medirás. Conclusión: un buen plan elige pocos canales y los atiende bien, en vez de dispersarse."
   }
  ],
  "errores": [
   {
-   "error": "Dirigirse a «todo el público»",
-   "causa": "Se teme excluir lectores posibles.",
-   "correccion": "Describe dos perfiles concretos con lugares donde encontrarlos y concentra ahí los esfuerzos."
+   "error": "Fijar el precio sin calcular los descuentos de la cadena",
+   "causa": "Se mira solo el costo de impresión.",
+   "correccion": "Dibujar la cadena, aplicar descuentos reales y calcular el margen restante antes de decidir el precio."
   },
   {
-   "error": "Resumir la trama en lugar de vender la lectura",
-   "causa": "Se piensa que contar más convence más.",
-   "correccion": "Muestra el conflicto, el tono y a quién le sirve, sin desvelar el final."
+   "error": "No provisionar devoluciones",
+   "causa": "Se celebra la venta sin pensar en el retorno.",
+   "correccion": "Estimar un porcentaje de devolución con datos propios o del canal y reservarlo en el cálculo de ingresos."
   },
   {
-   "error": "Afirmar en el texto de venta lo que no puede sostenerse",
-   "causa": "Se usan superlativos y promesas para llamar la atención.",
-   "correccion": "Comprueba cada afirmación con una fuente y elimina lo que no puedas respaldar."
+   "error": "Aceptar condiciones de un distribuidor sin comparar",
+   "causa": "Urgencia por tener el libro en tiendas.",
+   "correccion": "Pedir ofertas a más de un distribuidor y compararlas en una misma tabla."
   },
   {
-   "error": "Enviar mensajes masivos a medios y creadores",
-   "causa": "Se confunde cantidad de contactos con calidad.",
-   "correccion": "Elige pocas personas afines y escribe un mensaje personal que explique por qué les interesa."
+   "error": "Imprimir una tirada grande sin demanda comprobada",
+   "causa": "Se busca bajar el costo unitario.",
+   "correccion": "Evaluar impresión bajo demanda o tirada corta y calcular el costo de almacenar lo no vendido."
   },
   {
-   "error": "Gastar el presupuesto en la semana de salida",
-   "causa": "Se concentra todo en el lanzamiento y se olvida el seguimiento.",
-   "correccion": "Reparte el gasto antes, durante y después y reserva una parte para probar y ajustar."
+   "error": "Ignorar los costos logísticos de pedidos pequeños",
+   "causa": "Se subestima el envío y el embalaje.",
+   "correccion": "Calcular el costo por pedido y fijar un mínimo o una política de envío."
   },
   {
-   "error": "Abrir muchas redes y abandonarlas",
-   "causa": "Se subestima el tiempo que exige cada canal.",
-   "correccion": "Elige una o dos plataformas, define una frecuencia sostenible y construye un canal propio."
+   "error": "Descontar en línea sin considerar a las librerías",
+   "causa": "Se persigue la venta rápida.",
+   "correccion": "Revisar la política de precios y las leyes aplicables, y comunicar con los socios de canal."
   },
   {
-   "error": "Interpretar una subida de ventas como efecto de la campaña",
-   "causa": "No se consideran otras causas, como un artículo, una fecha o un precio.",
-   "correccion": "Fija meta, compara periodos y revisa otros factores antes de concluir."
+   "error": "Medir solo las ventas y no las devoluciones",
+   "causa": "Los reportes iniciales no incluyen el retorno.",
+   "correccion": "Registrar ventas netas y devoluciones por canal en el mismo reporte."
   },
   {
-   "error": "Comprar reseñas o inflar valoraciones",
-   "causa": "Se busca visibilidad rápida.",
-   "correccion": "Pide reseñas a lectores reales sin condicionar su sentido y declara toda colaboración remunerada."
+   "error": "Exportar sin revisar derechos territoriales",
+   "causa": "Se supone que el libro puede venderse en todas partes.",
+   "correccion": "Comprobar territorios en los contratos antes de enviar ejemplares o abrir ventas."
   }
  ],
  "glosario": [
   {
-   "es": "Posicionamiento",
-   "en": "positioning",
-   "def": "Lugar que ocupa un libro frente a otros en la percepción del lector."
+   "es": "distribuidor",
+   "en": "distributor",
+   "def": "Empresa que almacena libros de varias editoriales y los vende a librerías y otros clientes."
   },
   {
-   "es": "Sinopsis",
-   "en": "synopsis",
-   "def": "Resumen breve de un libro escrito para dar razones de lectura."
+   "es": "mayorista",
+   "en": "wholesaler",
+   "def": "Empresa que compra libros en cantidad y los revende a librerías o bibliotecas."
   },
   {
-   "es": "Dossier de prensa",
-   "en": "press kit",
-   "def": "Conjunto de materiales que se entrega a periodistas sobre un libro o autor."
+   "es": "consignación",
+   "en": "consignment",
+   "def": "Acuerdo por el cual los libros quedan en la tienda y se pagan solo cuando se venden."
   },
   {
-   "es": "Nota de prensa",
-   "en": "press release",
-   "def": "Texto breve que anuncia una novedad con datos verificables."
+   "es": "devolución",
+   "en": "return",
+   "def": "Retorno de ejemplares no vendidos a la editorial o al distribuidor."
   },
   {
-   "es": "Lector previo",
-   "en": "advance reader",
-   "def": "Persona que recibe el libro antes de su salida para leerlo y opinar."
+   "es": "descuento comercial",
+   "en": "trade discount",
+   "def": "Porcentaje que se descuenta del precio de tapa al vender a un canal."
   },
   {
-   "es": "ARC",
-   "en": "advance reader copy",
-   "def": "Ejemplar o archivo de lectura previa enviado antes de la publicación."
+   "es": "precio de tapa",
+   "en": "list price",
+   "def": "Precio de venta al público indicado en el libro o en el catálogo."
   },
   {
-   "es": "SEO",
-   "en": "search engine optimization",
-   "def": "Prácticas que ayudan a que una página aparezca en los resultados de un buscador."
+   "es": "precio fijo",
+   "en": "fixed book price",
+   "def": "Régimen en que el editor fija el precio y los vendedores no pueden rebajarlo libremente."
   },
   {
-   "es": "Boletín por correo",
-   "en": "newsletter",
-   "def": "Mensaje periódico que se envía a personas que se suscribieron."
+   "es": "cobertura de stock",
+   "en": "stock cover",
+   "def": "Tiempo que durará el inventario actual al ritmo de venta."
   },
   {
-   "es": "Preventa",
-   "en": "pre-order",
-   "def": "Venta de un libro antes de su fecha de publicación."
+   "es": "reimpresión",
+   "en": "reprint",
+   "def": "Nueva tirada de un título ya publicado."
   },
   {
-   "es": "Segmentación",
-   "en": "targeting",
-   "def": "Selección del grupo de personas al que se dirige un anuncio."
+   "es": "marketplace",
+   "en": "marketplace",
+   "def": "Plataforma en línea donde varios vendedores ofrecen productos."
   },
   {
-   "es": "Costo por venta",
-   "en": "cost per acquisition",
-   "def": "Dinero gastado en publicidad dividido entre las ventas que se atribuyen a ella."
+   "es": "compra pública",
+   "en": "public procurement",
+   "def": "Adquisición de bienes por organismos del Estado con reglas de licitación o convenio."
   },
   {
-   "es": "Marketing de fondo",
-   "en": "backlist marketing",
-   "def": "Acciones para mantener la venta de libros publicados hace tiempo."
+   "es": "trazabilidad",
+   "en": "traceability",
+   "def": "Posibilidad de seguir el recorrido de un lote o pedido."
   },
   {
-   "es": "Mediador",
-   "en": "gatekeeper",
-   "def": "Persona que decide o recomienda qué libros llegan a otro lector, como docente o librero."
+   "es": "venta firme",
+   "en": "firm sale",
+   "def": "Compra en la que el comprador paga los ejemplares aunque no los venda."
   }
  ],
  "al_terminar": [
-  "Podrás describir un público concreto y escribir una frase de posicionamiento.",
-  "Podrás probar título y portada con lectores del público objetivo.",
-  "Podrás redactar un paquete de textos de venta honestos y verificables.",
-  "Podrás preparar un dossier y una nota de prensa y contactar medios con criterio.",
-  "Podrás planificar un lanzamiento con calendario, presupuesto y responsables.",
-  "Podrás elegir canales según público y recursos y justificar lo que descartas.",
-  "Podrás diseñar un programa de prelectores y una relación con librerías y bibliotecas.",
-  "Podrás aplicar un código de ética que distinga persuadir de engañar.",
-  "Podrás definir metas, medir una campaña y decidir con cautela qué repetir."
+  "Podrás dibujar la cadena del libro de un título con sus actores, flujos y márgenes.",
+  "Podrás comparar ofertas de distribuidores y librerías con una misma tabla de condiciones.",
+  "Podrás simular ingresos con descuentos, devoluciones y costos logísticos.",
+  "Podrás evaluar canales directos, institucionales, digitales y marketplaces según el título.",
+  "Podrás estimar el costo de participar en una feria o de exportar un envío.",
+  "Podrás fijar una política de precios y descuentos consistente con las condiciones de cada canal.",
+  "Podrás controlar stock con indicadores de rotación y cobertura y decidir una reimpresión.",
+  "Podrás reunir y leer datos de ventas de varias fuentes con sus límites.",
+  "Podrás entregar un plan de distribución completo con riesgos y calendario."
  ],
  "hilo": [
-  "El bloque comienza con una pregunta: ¿quién es el lector y qué le ofrece este libro? De ahí salen el público, el posicionamiento y las piezas que lo expresan: título, portada, sinopsis y dossier. Son los materiales que acompañarán al libro en todas las acciones posteriores, por eso se hacen primero y se hacen bien.",
-  "Con los materiales listos se planifica el lanzamiento y se eligen canales: prensa, eventos, ferias, creadores, redes, correo, sitio web y publicidad. Cada canal se evalúa por su afinidad con el público y por su costo, y se aprende a combinar los propios con los alquilados. Después se pasa a las relaciones de más largo plazo: lectores previos, clubes, librerías, bibliotecas y premios.",
-  "El tramo final adapta el marketing a casos concretos, como el fondo, la no ficción, la infantil y los nichos, y plantea la ética y la medición como condiciones de todo lo anterior. El proyecto reúne todo en un plan que puede ejecutarse, medirse y revisarse con honestidad."
+  "El bloque comienza con el mapa de la cadena y sus actores principales: distribuidores, mayoristas y librerías. Con ese mapa se entiende dónde nace cada costo y quién asume cada riesgo, lo que explica las condiciones de consignación, devolución y descuento. La logística aparece como la parte física de ese recorrido.",
+  "Luego se exploran caminos distintos al canal tradicional: la venta directa, las compras institucionales, las ferias, la exportación, el comercio electrónico y la distribución digital. Cada uno tiene ventajas y exigencias propias. Los precios fijos y las políticas de descuento aparecen para mantener la coherencia entre ellos.",
+  "El bloque termina con el control del negocio: stock, reimpresiones, datos y trazabilidad. El proyecto final reúne todo en un plan de distribución que se puede simular, medir y ajustar."
  ],
  "debates": [
-  "Se discute cuánto debe un autor hacer su propio marketing. Para algunos, la promoción forma parte del oficio hoy; para otros, recae en la editorial y el autor debe poder dedicarse a escribir. Las expectativas varían por país, tamaño de la casa y género. Un acuerdo explícito en el contrato sobre quién hace qué evita malentendidos y frustraciones.",
-  "Las plataformas cambian sus algoritmos, políticas de publicidad y reglas de reseñas con frecuencia, y lo que funcionaba un año deja de funcionar al siguiente. Por eso el bloque insiste en principios y en canales propios. También se debate el papel de la IA en la promoción: puede ayudar a borradores y variantes de texto, pero no debe inventar reseñas, cifras ni perfiles, y su uso se declara.",
-  "Hay límites éticos y legales. La publicidad encubierta, la recolección de datos de lectores, la comunicación a menores y las reseñas incentivadas están reguladas de distinto modo según el país y la plataforma; esto no es asesoría legal y conviene consultar la norma aplicable. Tampoco hay garantía de ventas: el marketing mejora las probabilidades, pero ningún método asegura resultados."
+  "En la distribución hay debates vigentes. Se discute si los precios fijos protegen a las librerías pequeñas o limitan la competencia, si el sistema de consignación y devoluciones es sostenible para editoriales pequeñas, y cuánto poder concentran los grandes distribuidores y las plataformas en línea. Las leyes y costumbres varían por país, y este bloque no toma partido, sino que enseña a calcular el efecto de cada opción.",
+  "Las condiciones comerciales cambian con rapidez, y los porcentajes, plazos y tarifas que aparezcan en un ejemplo deben verificarse según la vigencia. Además, las normas aduaneras, tributarias y de compras públicas dependen de la ley aplicable. Este bloque no es asesoría legal ni tributaria: para decisiones concretas, consulta a un contador, a un agente aduanero o a un abogado según corresponda."
  ],
  "estudiar": [
-  "Estudia con un libro concreto y cada semana produce una pieza: público, textos, calendario, boletín, plan de canales. Al final del bloque tendrás un plan armado con piezas que probaste. Evita leer todo de seguido: el marketing se aprende haciendo cosas pequeñas, mirando qué ocurre y ajustando.",
-  "Si algo se resiste, reduce el alcance. Si no sabes quién es tu lector, entrevista a tres personas que compraron un libro parecido y pregúntales cómo lo encontraron. Si los textos de venta te suenan vacíos, léelos en voz alta a alguien y pregúntale qué entendió. Si una campaña no funciona, no la repitas mayor; revisa si el público, el mensaje o el canal fallaron.",
-  "Registra cada acción con fecha, costo, resultado y lo que aprendiste. Ese registro es tu evidencia y también tu mejor material de estudio. Al cerrar el bloque, vuelve sobre los resultados y decide qué conservarías si tuvieras la mitad de recursos: esa pregunta separa lo esencial de lo accesorio."
+  "Estudia con una hoja de cálculo abierta. Cada clase agrega una pestaña o una fila al modelo de un título: descuentos, logística, devoluciones, stock. Al final del bloque tendrás un modelo funcional que servirá para el proyecto.",
+  "Habla con personas del oficio. Una conversación de media hora con un librero o un distribuidor aclara más que varias lecturas. Prepara tres preguntas concretas, como cuánto tarda en pagar o qué porcentaje de devoluciones tiene. Anota lo que digan con fecha y contrasta con otras fuentes.",
+  "Usa la evidencia de cada clase como portafolio y revisa tus supuestos antes de entregar el plan. Si no puedes justificar un número, márcalo como supuesto y propón cómo comprobarlo."
  ],
  "cierre": [
-  "Tienes una ficha de público con dos perfiles y una frase de posicionamiento.",
-  "Tu paquete de textos de venta no contiene afirmaciones sin sustento.",
-  "Tienes dossier y nota de prensa con datos verificados.",
-  "Tu calendario de lanzamiento tiene responsables, fechas, costos y metas.",
-  "Elegiste canales con justificación y descartaste otros por escrito.",
-  "Tu código de ética distingue prácticas permitidas y prohibidas.",
-  "Definiste indicadores y metas antes de actuar y registraste resultados de una prueba.",
-  "Declaraste el uso de IA y revisaste que no se inventen reseñas ni cifras."
+  "Tienes un diagrama de la cadena de un título con actores, flujos y márgenes por eslabón.",
+  "Comparaste al menos dos ofertas de distribución en una tabla con condiciones y fecha de consulta.",
+  "Simulaste los ingresos de una tirada con tres escenarios de devolución y descuento.",
+  "Evaluaste al menos tres canales alternativos para tu título con costos y esfuerzo.",
+  "Definiste una política de precios y descuentos con límites y justificación.",
+  "Elaboraste una tabla de control de stock con punto de reimpresión.",
+  "Entregaste un plan de distribución con supuestos marcados, datos a medir y calendario."
  ],
  "referencias": [
   {
-   "ref": "Philip Kotler y Kevin Lane Keller, Dirección de marketing, Pearson, edición vigente",
-   "uso": "Fundamentos de público, posicionamiento y mezcla de marketing.",
+   "ref": "John B. Thompson, Merchants of Culture: The Publishing Business in the Twenty-First Century, 2010",
+   "uso": "Análisis de la industria editorial y de sus canales",
    "estado": "sugerida"
   },
   {
-   "ref": "Seth Godin, La vaca púrpura, edición en español",
-   "uso": "Reflexión sobre distinguirse en un mercado saturado.",
+   "ref": "Giles Clark y Angus Phillips, Inside Book Publishing, varias ediciones",
+   "uso": "Visión general del negocio editorial y la distribución",
    "estado": "sugerida"
   },
   {
-   "ref": "John B. Thompson, Merchants of Culture, Polity Press, 2.ª ed.",
-   "uso": "Contexto del mercado del libro y su promoción.",
+   "ref": "Michael Bhaskar, The Content Machine, 2013",
+   "uso": "Contexto de la edición y de los cambios digitales",
    "estado": "sugerida"
   },
   {
-   "ref": "Reglamento (UE) 2016/679, Reglamento General de Protección de Datos",
-   "uso": "Ejemplo de marco de consentimiento para listas de correo; aplicar la norma local.",
+   "ref": "CERLALC, estudios sobre el espacio iberoamericano del libro y comercio exterior del libro",
+   "uso": "Datos regionales de producción, comercio y distribución",
    "estado": "oficial"
   },
   {
-   "ref": "Federal Trade Commission, Guías sobre endosos y testimonios en publicidad",
-   "uso": "Ejemplo de regulación sobre colaboraciones remuneradas y reseñas; verificar vigencia y norma local.",
+   "ref": "Cámara Chilena del Libro, información sobre el sector editorial y ferias",
+   "uso": "Contexto del mercado chileno",
+   "estado": "sugerida"
+  },
+  {
+   "ref": "EDItEUR, estándar ONIX para el intercambio de metadatos de libros",
+   "uso": "Intercambio de datos comerciales con distribuidores y tiendas",
    "estado": "oficial"
   },
   {
-   "ref": "Documentación de ayuda de las plataformas publicitarias y de venta",
-   "uso": "Reglas y funciones de anuncios; verificar vigencia y fecha de consulta.",
+   "ref": "GS1, estándares de identificación de productos y códigos de barras",
+   "uso": "Códigos de barras y trazabilidad",
    "estado": "oficial"
   },
   {
-   "ref": "Convenio de Berna para la Protección de las Obras Literarias y Artísticas",
-   "uso": "Marco de derechos al usar textos, imágenes y citas en promoción.",
-   "estado": "oficial"
+   "ref": "International Publishers Association, informes sobre el mercado editorial mundial",
+   "uso": "Panorama internacional del sector",
+   "estado": "sugerida"
   }
  ],
  "propuestas": [
   {
-   "titulo": "Marketing de libros digitales y suscripción",
-   "motivo": "Las promociones, precios temporales y catálogos de suscripción tienen dinámica propia que el bloque solo menciona.",
-   "despues_de": "Publicidad paga: Amazon Ads, Meta y otras"
+   "titulo": "Contratos y términos comerciales con distribuidores",
+   "motivo": "Falta una clase para leer y negociar el contrato de distribución cláusula por cláusula.",
+   "despues_de": "Distribuidores y mayoristas"
+  },
+  {
+   "titulo": "Libros de segunda mano, saldos y outlet",
+   "motivo": "El circuito de saldos y libros usados afecta precios y ventas, y no se aborda.",
+   "despues_de": "Precios fijos y políticas de descuento"
+  },
+  {
+   "titulo": "Cobranza, facturación y gestión de cuentas por cobrar",
+   "motivo": "Cobrar a tiempo es un problema central de la distribución y requiere procesos.",
+   "despues_de": "Consignación, devolución y descuentos"
+  },
+  {
+   "titulo": "Librerías de nicho y venta en espacios no librerías",
+   "motivo": "Museos, cafés, papelerías y tiendas especializadas son canales con lógica propia.",
+   "despues_de": "Librerías: independientes, cadenas y online"
   }
  ]
 }

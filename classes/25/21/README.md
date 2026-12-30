@@ -1,351 +1,343 @@
 <div align="center">
 
-# 📗 Clase 25.21 — Autopsia de un libro físico defectuoso
+# 📗 Clase 25.21 — Calibre
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 21 de 24**
+**Bloque 25 · Software y producción editorial · clase 21 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.20](../../25/20/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.22 →](../../25/22/README.md)**
+**[← Clase 25.20](../../25/20/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.22 →](../../25/22/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-Llegas a esta clase después de recorrer el libro como objeto: la letra y la página, el color y el archivo, el papel, el formato, la encuadernación, los acabados, los métodos de impresión, la preprensa, las pruebas, los costos y la cotización. Hasta ahora has tomado decisiones hacia delante, para que algo salga bien. Ahora vas a recorrer el camino al revés: partes de algo que salió mal y reconstruyes qué decisión o qué paso lo produjo.
+Ya sabes qué hay dentro de un EPUB: en la clase sobre Sigil abriste el paquete, viste el manifiesto, el orden de lectura, las hojas de estilo y la tabla de contenido. En la clase sobre Pandoc y conversión de formatos comprobaste que transformar un documento no es copiarlo, porque cada formato guarda las cosas a su manera. Y en la clase sobre Kindle Create viste una herramienta pensada para un solo ecosistema. Calibre reúne varias de esas capacidades en un programa libre y gratuito que sirve para muchos formatos y para organizar colecciones enteras.
 
-El caso conductor es este. Julián Vera, personaje inventado, coordina una colección de narrativa en una editorial pequeña. Recibe la tirada de una novela de 288 páginas en rústica fresada y, a las tres semanas, una librería le devuelve cinco ejemplares. En dos se desprenden hojas, en uno la cubierta se curva hacia fuera y en todos el título del lomo queda ligeramente desplazado hacia la portada. Julián piensa de inmediato que la imprenta usó mala cola. Puede que tenga razón, y puede que no. Tu trabajo es averiguarlo sin decidirlo antes de mirar.
+El caso conductor es el de Ramiro Quiroga, personaje inventado, que coordina las publicaciones de un taller de escritura de barrio. En cinco años han producido catorce antologías. De algunas conserva el EPUB; de otras, solo un documento de texto; de dos, solo un PDF. Los archivos tienen nombres como «antologia final.epub» y «antologia final2 ahora si.epub». Una socia le ha pedido la antología del segundo año para leerla en su lector de tinta electrónica, que no abre bien el archivo que él tiene. Ramiro quiere resolver dos cosas: saber qué tiene y entregar a la socia una versión legible sin estropear los originales.
 
-Vas a producir un archivo llamado `autopsia-libro.md`: un informe de diagnóstico sobre un libro real con al menos dos defectos (o uno ficticio bien construido, si no tienes a mano ninguno), con descripción, evidencia, hipótesis, pruebas de descarte, causa probable con su grado de certeza y medidas preventivas. La palabra clave es probable. En este oficio casi nunca se tiene la prueba definitiva desde un solo ejemplar, y un buen informe dice hasta dónde llega.
+Vas a producir un archivo llamado `registro-conversion.md` en el que anotarás los metadatos que editaste, los ajustes de una conversión, la comparación entre el antes y el después y los problemas encontrados. Acompáñalo con los dos archivos, el de origen y el convertido.
+
+Las funciones, los nombres de los menús y las opciones de Calibre cambian entre versiones. Aquí aprendes la lógica; los detalles se comprueban en la documentación oficial de la versión que instales, y conviene anotar cuál es.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Describir un defecto físico con precisión, localizándolo y midiéndolo, sin mezclar la observación con la explicación.
-2. Clasificar un defecto según las etapas donde puede haber nacido: diseño, archivo, materiales, impresión, encuadernación o uso.
-3. Proponer al menos dos causas alternativas para un mismo síntoma y señalar qué observación descartaría cada una.
-4. Usar el patrón de la tirada (cuántos ejemplares fallan y de qué manera) como pista diagnóstica.
-5. Redactar un informe que distinga hechos, inferencias y lo que aún no se sabe.
-6. Convertir un diagnóstico en una medida preventiva concreta y comprobable en el archivo, la cotización o el control de recepción.
-7. Comunicar un reclamo a una imprenta con respeto y con evidencia, sin asignar culpas antes de tiempo.
-
-Ninguno exige que seas técnico de artes gráficas. Exigen que mires con método y que sepas cuándo llamar a quien sí lo es.
+1. Explicar la diferencia entre administrar, convertir y editar un libro, y prever qué operación altera el contenido.
+2. Organizar una pequeña colección con metadatos coherentes y buscables.
+3. Describir las etapas de una conversión y localizar en cuál se originó un defecto.
+4. Convertir un EPUB a otro formato con ajustes justificados y registrados.
+5. Comparar origen y destino con una lista de comprobación y clasificar las diferencias.
+6. Decidir cuándo una conversión automática basta y cuándo hay que volver a la fuente.
+7. Reconocer los límites legales y técnicos: protección anticopia, derechos y fidelidad.
 
 ## Por qué importa
 
-Un libro defectuoso tiene tres costos. El primero es material: ejemplares que no se pueden vender, reimpresiones, portes de ida y vuelta. El segundo es de confianza: un lector que abre un libro y se le queda una hoja en la mano duda de la editorial entera. El tercero es el menos visible y quizá el más caro: si no se entiende la causa, el defecto se repite en la siguiente tirada.
+Un libro digital vive más tiempo que la herramienta que lo creó. Dentro de cuatro años alguien pedirá una copia, un aparato nuevo exigirá otro formato o habrá que demostrar cuál fue la versión publicada. Si no sabes qué tienes ni puedes convertirlo con criterio, acabas rehaciendo el trabajo o entregando archivos rotos.
 
-La reacción habitual ante un fallo es señalar al último que tocó el objeto. La imprenta entregó las cajas, así que la imprenta tiene la culpa. A veces es verdad. Pero un corte que se come el número de página puede deberse a un margen exterior demasiado estrecho en el diseño; un azul que salió violáceo puede venir de una conversión de color que nadie revisó; un lomo que se abre puede deberse a la combinación de un papel con fibra atravesada y una cola poco flexible. Las causas se suman y a menudo cruzan etapas. Quien sabe rastrearlas obtiene dos ventajas: arregla lo que puede arreglar y pide lo correcto a quien corresponde.
+Además, la conversión automática tiene una cualidad peligrosa: casi siempre produce algo. No se detiene para avisarte de que una tabla se deshizo, de que las notas ya no vuelven al texto o de que el poema perdió sus sangrías. El archivo abre, la portada aparece y parece que todo salió bien.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Descripción del síntoma | Separar lo que se ve de lo que se supone | Evita que la primera hipótesis contamine todo |
-| Patrón en la tirada | Cuántos fallan y si fallan igual | Orienta entre causa sistemática y accidente |
-| Cadena de etapas | Cada paso hereda lo del anterior | Impide culpar solo al último eslabón |
-| Hipótesis y descarte | Buscar la observación que la refute | Protege contra el sesgo de confirmación |
-| Prevención | Cambiar archivo, especificación o control | Convierte un problema en aprendizaje |
+| Biblioteca | Una base de datos registra cada libro y sus formatos | Encuentras la versión correcta sin abrir diez archivos |
+| Metadatos | Campos descriptivos dentro y fuera del archivo | Lectores y catálogos muestran título, autoría y orden |
+| Conversión | El libro se descompone y se reconstruye | Puede perder estructura sin dar ningún error |
+| Vista previa | Un visor interpreta el resultado | Detecta defectos, pero no sustituye al aparato real |
+| Protección anticopia | Cifrado que restringe el uso | Marca un límite que no debes saltarte |
 
 ## La idea, paso a paso
 
-### Qué es un defecto y qué no
+### Qué es Calibre y qué no es
 
-Antes de diagnosticar hay que acordar qué se considera un fallo. Un defecto es una diferencia entre lo que el objeto es y lo que debía ser según lo acordado o lo razonablemente esperable para su uso. La definición tiene dos partes y ambas importan. «Lo acordado» es la especificación, la prueba firmada, la plantilla de la imprenta, las tolerancias pactadas. «Lo razonablemente esperable» es lo que cualquier lector asumiría: que las páginas no se caigan, que el texto no quede cortado.
+Calibre es un programa de código abierto para escritorio, creado y mantenido por Kovid Goyal con colaboraciones de una comunidad. Se le describe como un gestor de libros electrónicos porque su centro es una biblioteca: añades archivos, los describes, los buscas, los envías a un aparato. Alrededor de ese centro lleva un conversor de formatos, un visor, un editor para el interior de libros y varias utilidades de línea de comandos.
 
-De ahí se sigue que no todo lo que te disgusta es un defecto. Si aprobaste una prueba de color con un rojo apagado y la tirada salió igual de apagada, el resultado coincide con lo acordado: puede ser una mala decisión, pero no un incumplimiento. Si el corte varía medio milímetro entre ejemplares, puede estar dentro de la tolerancia normal de guillotinado. Pregunta a tu imprenta qué tolerancias aplica antes de tener un problema, no después. Esas cifras dependen del taller y del equipo, y no existe una única que sirva para todos.
+Lo que no es: una herramienta de maquetación de imprenta, un procesador de textos ni un sistema de gestión editorial para un equipo. Puede producir un PDF, pero no te da el control de página que exige un interior impreso. Puede guardar muchos libros, pero no está pensado para que seis personas los modifiquen a la vez con permisos distintos.
 
-Un contraejemplo útil: una lectora dice que «el libro se ve barato». No es un diagnóstico; es una impresión. Puede apuntar a algo concreto (papel muy transparente, cubierta que se raya, cola visible) o a una preferencia estética. Traducir la impresión a una observación medible es el primer trabajo.
+Entender esto evita dos decepciones. Quien lo usa como maquetador obtiene páginas pobres. Quien lo usa como fuente única de una editorial descubre que varias personas escribiendo sobre la misma biblioteca pueden dañarla. Úsalo para lo que hace bien: catalogar, convertir para lectura, inspeccionar y reparar.
 
-### La regla de oro: describir antes de explicar
+![Comparación entre administrar una biblioteca, convertir formatos y editar el interior de un libro, con lo que cambia cada operación](../../../assets/diagramas/clases/25-21-2.svg)
 
-Cuando alguien dice «la cola es mala» ya ha mezclado dos cosas: el síntoma (se sueltan hojas) y la causa supuesta (la cola). En cuanto la causa entra en la frase, todo lo demás se interpreta para confirmarla. Por eso la primera sección de un informe describe sin explicar.
+La figura separa tres operaciones que se confunden porque ocurren en la misma ventana. Administrar no toca el texto del libro, aunque sí puede cambiar datos que lo describen. Convertir genera un libro nuevo a partir del anterior. Editar modifica exactamente los archivos que tú abras. La conclusión práctica es que, antes de pulsar un botón, debes saber en cuál de las tres columnas estás. La figura deja de valer en los bordes: actualizar metadatos puede reescribir parte del archivo, y una conversión de un formato a ese mismo formato es, en realidad, una reconstrucción completa.
 
-Una buena descripción responde a cinco preguntas. Qué se ve: «hojas completas separadas del bloque, con el borde del lomo limpio, sin restos de papel adheridos». Dónde: «entre las páginas 97 y 128». Cuánto: «cuatro hojas en un ejemplar, una en otro». Cuándo se notó: «tras unas tres semanas en librería». Cómo se provocó: «al abrir el libro a 180 grados con las manos».
+### La biblioteca: dónde viven tus archivos
 
-Observa que el detalle del borde del lomo limpio es oro. Si el papel se hubiera desgarrado y dejado fibras en la cola, la unión habría sido más fuerte que el papel. Si la hoja sale limpia, la cola no llegó a anclar en él, y eso dirige la mirada hacia el fresado, la temperatura de aplicación, el papel o el tiempo de fraguado. Una descripción precisa ya descarta hipótesis.
+Cuando añades un libro, Calibre no se limita a recordar dónde estaba. Copia el archivo a una carpeta propia, la biblioteca, ordenada por autor y por título, y apunta sus datos en una base de datos. Junto a cada libro guarda además un pequeño archivo con los metadatos y, si la hay, la portada.
 
-### Documentar antes de manipular
+De ese mecanismo salen varias consecuencias. La primera es que tu original sigue donde estaba: lo que Calibre maneja es una copia. La segunda es que, si borras o renombras cosas dentro de la carpeta de la biblioteca con el explorador de archivos, la base de datos deja de coincidir con el disco. Se modifica desde el programa. La tercera es que la biblioteca entera es una carpeta que puedes copiar, y por eso debe entrar en tus copias de seguridad. La cuarta es que no conviene dejarla en una unidad de red o en una carpeta sincronizada mientras el programa está abierto, porque la sincronización puede copiar la base de datos a medio escribir.
 
-Antes de doblar, abrir o arrancar, fotografía el ejemplar: cubierta, contracubierta, lomo, cortes, y cada zona afectada con una regla al lado. Anota de dónde viene, quién lo tuvo, en qué condiciones estuvo y la fecha. Si forma parte de un reclamo, guarda el ejemplar tal como está y numera los que recibas. Cada prueba destructiva (arrancar una hoja, cortar el lomo) se hace sobre un ejemplar extra, nunca sobre el único y nunca sobre un libro prestado o de biblioteca.
+Un libro de la biblioteca puede tener varios formatos a la vez. La antología del segundo año puede figurar una sola vez y contener el documento de texto, el EPUB y una versión para lector. Esto es útil y engañoso. Útil, porque agrupa lo que es una misma obra. Engañoso, porque nada garantiza que esos tres archivos tengan el mismo texto. Si corregiste una errata solo en el EPUB, el registro los presenta como hermanos cuando ya no lo son.
 
-El motivo es práctico: un defecto manipulado deja de ser evidencia. Si despegas la cubierta para mirar la cola y luego la imprenta quiere examinarla, ya no sabrá si el daño era de fábrica o tuyo.
+La decisión sensata es declarar cuál es la versión de referencia. Ramiro puede añadir un campo propio, que el programa permite crear, con valores como «fuente», «publicado» o «borrador». También puede usar etiquetas. Lo importante es que la respuesta a «¿cuál es el bueno?» esté escrita y no dependa de su memoria.
 
-![Secuencia de seis pasos para diagnosticar un defecto: documentar, describir, contar, proponer causas, comprobar y prevenir](../../../assets/diagramas/clases/25-21-1.svg)
+### Metadatos: describir para encontrar
 
-La figura muestra el orden que conviene respetar. Lo importante no es la cantidad de pasos, sino que contar ejemplares y proponer varias causas ocurren antes de comprobar ninguna. Si compruebas primero tu favorita, la encontrarás plausible. El esquema deja de valer en casos donde el riesgo apremia: si hay una tirada ya en imprenta con un fallo evidente, primero se detiene la máquina y luego se investiga.
+Los **metadatos** son los datos que describen el libro: título, autoría, lengua, editorial, fecha, identificadores, serie, número dentro de la serie, etiquetas, descripción y portada. Calibre los maneja en dos lugares: en su base de datos y, para ciertos formatos, dentro del propio archivo.
 
-### El patrón de la tirada
+Esta distinción es la causa de la mitad de las sorpresas. Corriges el apellido de una autora en la biblioteca, envías el EPUB por correo y el nombre sigue mal, porque enviaste el archivo tal como estaba, sin escribirle los datos nuevos. Para que viajen, hay que guardarlos en el archivo, ya sea exportando desde el programa, convirtiendo o usando la función que incrusta metadatos. Después, abre el archivo fuera de Calibre y comprueba.
 
-Un solo ejemplar dice poco. Antes de buscar causas, averigua cuántos fallan y si fallan igual. Revisa una muestra: abre varios ejemplares de cajas distintas, no solo los de arriba de la primera. No hay un tamaño de muestra universal; para un control de tirada formal existen planes de muestreo normalizados, como los de la serie ISO 2859, que la imprenta o un especialista puede aplicar. Para tu informe basta con declarar cuántos miraste y de dónde salieron.
+Hay convenciones que merecen decisión previa. El nombre para mostrar y el nombre para ordenar son campos distintos: «Ana María de la Fuente» se muestra así y puede ordenarse por «Fuente» o por «De la Fuente», según la norma que adoptes. En una colección de taller, además, muchas obras tienen varios autores: decide si figuran todos, si figura quien coordina o si usas «Varios autores» y detallas en la descripción. Cualquiera puede ser correcto; mezclar criterios, no.
 
-![Cuatro cuadrantes que cruzan cuántos ejemplares fallan con si el defecto es constante o variable, para orientar la causa probable](../../../assets/diagramas/clases/25-21-3.svg)
+El identificador merece cuidado. Un ISBN identifica una edición en un formato concreto. No copies el ISBN del libro impreso en el EPUB, ni inventes uno para que el campo no quede vacío. Si la antología no tiene ISBN, el campo queda vacío y no pasa nada.
 
-La matriz resume la intuición: un defecto presente en todos los ejemplares y siempre en el mismo sitio apunta a algo fijado antes de imprimir o repetido por la máquina; uno que aparece en algunos y cambia de forma apunta a un proceso inestable o a algo posterior. No la uses como sentencia. Un archivo defectuoso puede producir síntomas que solo se ven con ciertas cubiertas o papeles, y un fallo de transporte puede dañar toda una paleta por igual. La matriz ordena las sospechas, no las confirma.
+Calibre puede buscar metadatos en fuentes de internet. Es cómodo para una biblioteca de lectura y arriesgado para tus propias publicaciones: puede traer la portada de otra obra con título parecido o una descripción ajena. En libros tuyos, la fuente de verdad eres tú.
 
-### Las etapas donde nace un defecto
+### Los formatos y lo que cada uno promete
 
-Cada etapa hereda el trabajo de la anterior. Por eso el recorrido va desde el diseño hasta el uso, y en cada capa preguntas si el síntoma pudo nacer ahí.
+Antes de convertir, conviene saber qué estás pidiendo. Un **formato reajustable** permite que el texto se acomode a la pantalla y al tamaño de letra elegido por quien lee; EPUB es el ejemplo más extendido, y los formatos propios de Kindle siguen la misma idea. Un **formato de página fija** conserva la posición de cada elemento; el PDF es el caso habitual.
 
-![Capas de origen de un defecto, desde el diseño hasta el almacenamiento, porque cada etapa hereda lo que hizo la anterior](../../../assets/diagramas/clases/25-21-2.svg)
+Convertir entre reajustables suele dar resultados aceptables, porque ambos describen estructura y estilo. Convertir de reajustable a página fija obliga al programa a decidir dónde cortar páginas, y lo decide de manera mecánica. Convertir de página fija a reajustable es lo más difícil de todo: el PDF no sabe qué es un párrafo, solo sabe dónde está cada trazo de texto. El programa tiene que adivinar qué líneas forman una frase, si un número al pie es un folio o una nota y si un guion al final de línea parte una palabra o pertenece a ella.
 
-La capa de arriba es la más lejana del objeto físico y la que más fácilmente se olvida. Un defecto de diseño o de archivo no se arregla pidiendo a la imprenta que sea cuidadosa. La capa de abajo, el transporte y el uso, tampoco es culpa de la fábrica: un libro dejado al sol en un escaparate o apilado en una bodega húmeda cambia de forma. La limitación del esquema es que dibuja capas separadas, cuando en realidad se mezclan; el alabeo, por ejemplo, suele sumar material y ambiente.
+Por eso las dos antologías que Ramiro solo conserva en PDF son un problema de otra categoría. Puede intentar la conversión para ver qué sale, pero lo razonable es tratar el resultado como materia prima que habrá que corregir línea por línea, no como un libro terminado. Antes de eso, merece la pena preguntar a los autores si alguien guarda el documento original.
 
-### Defectos de texto e imagen cortados
+### Cómo funciona una conversión
 
-Síntoma: números de página pegados al borde o cortados, textos que desaparecen en el lomo, imágenes con un filo blanco.
+![Secuencia de cinco etapas de una conversión: lectura del archivo de entrada, representación intermedia, transformaciones, escritura del formato de salida y revisión](../../../assets/diagramas/clases/25-21-1.svg)
 
-Causas posibles. En el diseño, márgenes insuficientes o texto fuera de la zona de seguridad. En el archivo, falta de sangrado: la imagen llega justo al borde del formato y, con cualquier variación del corte, aparece una línea blanca. En la imposición o el plegado, el desplazamiento de las páginas interiores en pliegos plegados y cosidos a caballete, por el grosor acumulado del papel, puede hacer que las hojas centrales tengan menos margen exterior que las de fuera; se llama desplazamiento o creep y se compensa al imponer. En el corte, una guillotina desajustada.
+La figura muestra que no hay un traductor directo de cada formato a cada formato. El programa lee la entrada y la lleva a una representación intermedia basada en HTML, hojas de estilo, imágenes y metadatos; sobre ella aplica cambios; y por último escribe el formato pedido. La conclusión es que un defecto puede nacer en la lectura, en las transformaciones o en la escritura, y cada origen se corrige de manera distinta. La figura deja de valer como descripción exacta de todos los casos: algunos formatos de entrada o salida tienen tratamientos particulares, y la documentación oficial los detalla.
 
-Cómo discriminar. Mira el mismo elemento en varias páginas y en varios ejemplares. Si el corte se mueve igual en todo el libro pero distinto entre ejemplares, apunta al guillotinado. Si el texto está siempre a la misma distancia de un borde que de por sí es pequeña, mide el archivo: el margen ya era escaso. Si el problema crece hacia el centro de un folleto grapado, piensa en desplazamiento.
+Las transformaciones son la parte menos visible. El programa puede recalcular los tamaños de letra para adaptarlos a un perfil de aparato, reescribir los nombres de las clases de estilo, eliminar márgenes, detectar comienzos de capítulo a partir del código y construir una tabla de contenido nueva si no encuentra una o si se lo pides. Por eso, al abrir un EPUB convertido, verás a veces clases con nombres genéricos numerados donde antes había nombres como «epígrafe» o «dedicatoria». El aspecto puede ser el mismo, pero el archivo ya es más difícil de mantener.
 
-El texto que se hunde en el lomo de un libro fresado tiene otra explicación habitual: el margen interior se diseñó como si el libro se abriera plano, y no lo hace. Los libros encolados sin costura pierden apertura, y cuanto más grueso el bloque, más margen interior hace falta.
+Existe una opción de depuración que guarda en una carpeta el estado del libro tras cada etapa. Cuando un defecto es inexplicable, comparar esas carpetas te dice dónde apareció: si ya estaba tras la lectura, el problema es el archivo de origen; si aparece tras la transformación, es un ajuste; si solo está en la salida, es el formato de destino.
 
-### Color desviado y manchas
+### Los ajustes que de verdad cambian el resultado
 
-Síntoma: los colores de la cubierta o las ilustraciones no coinciden con lo esperado, hay dominantes, o dos mitades de la tirada se ven distintas.
+La ventana de conversión tiene muchas pestañas. No hace falta tocarlas todas; hace falta saber qué pregunta responde cada grupo.
 
-Causas posibles. En el archivo, imágenes en RGB convertidas sin control, perfiles de color erróneos, colores directos convertidos a cuatricromía sin avisar, negros compuestos con demasiada tinta que no seca. En el material, un papel estucado, offset o ahuesado cambia mucho el resultado: un mismo archivo se ve más apagado y con más ganancia de punto en papel poroso. En la impresión, densidad de tinta mal ajustada, registro deficiente (los cuatro colores no coinciden y aparecen halos en los contornos) o secado insuficiente.
+El **perfil de salida** indica para qué tipo de pantalla preparas el archivo. Afecta sobre todo al tamaño de las imágenes y a ciertos cálculos de letra. Elegir un perfil de un aparato pequeño puede reducir la resolución de ilustraciones que luego se verán borrosas en una tableta.
 
-Dos fenómenos tienen nombre propio y se confunden a menudo. El repinte es tinta que pasa de una hoja a la otra porque se apilaron antes de secar: en las páginas enfrentadas aparece una sombra invertida. El transparentado es que la impresión del reverso se ve a través del papel, por baja opacidad. Se distinguen así: el repinte es espejo de la página de enfrente; el transparentado es espejo de la página de detrás de la misma hoja. Haz la prueba con una mano sobre la hoja: una hoja negra detrás hará evidente la transparencia.
+Los ajustes de **apariencia** tratan fuentes, tamaños, interlineado, justificación y espacio entre párrafos. Aquí está la tentación de «mejorar» el libro a golpe de opciones. Cada vez que fuerzas un valor, le quitas a la persona que lee una decisión que su aparato le permite tomar. La regla prudente es no forzar nada que no haya resuelto un problema que hayas visto.
 
-Contraejemplo: dos libros comprados en años distintos difieren en color. Antes de concluir que la impresión es mala, considera que puede ser otra reimpresión, otro papel, otra máquina o una exposición a la luz distinta. Compara el colofón y las fechas si el libro los incluye.
+La **detección de estructura** y la **tabla de contenido** usan expresiones que señalan qué elementos del código marcan capítulos. Si tus capítulos son encabezados de verdad, la detección funciona casi sin ayuda. Si son párrafos con letra grande, el programa no tiene de dónde agarrarse, y eso revela un defecto de origen: faltan estilos, como viste en la clase sobre Word y estilos.
 
-### Cubiertas que se curvan, laminados que se agrietan y barnices que se rayan
+El **CSS adicional** permite añadir reglas propias sin editar el archivo de origen. Es el ajuste más limpio cuando quieres corregir algo concreto, porque queda escrito y puedes repetirlo.
 
-Síntoma: la cubierta se abarquilla hacia dentro o hacia fuera; aparecen grietas blancas en la doblez del lomo; la película se desprende; la superficie oscura muestra cada huella y cada rasguño.
+La **búsqueda y sustitución** permite cambiar texto durante la conversión con expresiones regulares. Sirve para quitar encabezados de página repetidos al convertir un PDF, pero una expresión demasiado amplia borra frases legítimas sin avisar. Úsala solo después de comprobar en una vista previa qué coincide.
 
-El alabeo suele ser un desequilibrio de humedad y tensiones entre las dos caras. Un laminado solo por un lado, combinado con un ambiente que cambia, hace que una cara absorba agua y se expanda más que la otra. La dirección de fibra influye mucho, y también el almacenamiento. La grieta en la doblez suele indicar una cartulina con la fibra atravesada al lomo, un hendido (la marca previa que facilita doblar) insuficiente o ausente, o una película poco flexible. El desprendimiento del laminado puede deberse a tinta mal curada antes de laminar o a presión y temperatura mal ajustadas. Los rasguños en negro mate no son siempre un defecto: es una propiedad conocida de ciertos acabados, y la pregunta correcta es si se eligió sabiéndolo.
+### Convertir desde la línea de comandos
 
-### La dirección de fibra: el concepto que más explica
+Todo lo que hace la ventana puede pedirse con la utilidad `ebook-convert`, que recibe un archivo de entrada, uno de salida y opciones. La ventaja no es la velocidad, sino que la orden queda escrita y se puede repetir.
 
-El papel fabricado en máquina no es igual en todas las direcciones. Las fibras tienden a alinearse con la dirección en que avanza la banda durante la fabricación. El papel se dobla más fácil a lo largo de la fibra y se expande más a través de ella cuando absorbe humedad. En un libro, la recomendación habitual es que la fibra corra paralela al lomo, tanto en el interior como en la cubierta. Así las hojas se abren mejor y las variaciones de humedad producen menos ondulación y tensión en la cola.
+```bash
+ebook-convert antologia-02.epub antologia-02-lector.azw3 --extra-css ajustes.css
+ebook-convert antologia-02.epub revision.epub --debug-pipeline depuracion
+ebook-meta antologia-02.epub
+```
 
-Cuando la fibra queda atravesada, el libro tiende a resistirse a abrirse, las hojas se ondulan, el lomo acumula tensión y puede agrietarse o soltar hojas. Para comprobarlo sin instrumentos puedes usar un ejemplar sacrificable: corta una tira de una hoja en cada sentido y sostén las dos por un extremo; la que se dobla menos tiene la fibra a lo largo. Otra pista es humedecer ligeramente un recorte: se curva en torno a un eje paralelo a la fibra. Estas pruebas son orientativas. La confirmación corresponde al proveedor o a la imprenta, que conocen cómo cortaron la hoja.
+La primera orden convierte aplicando una hoja adicional. La segunda guarda las etapas intermedias en una carpeta llamada `depuracion`. La tercera muestra los metadatos que lleva el archivo, y es una forma rápida de comprobar qué viajará de verdad. Las opciones disponibles dependen de la versión; consulta la ayuda del propio programa antes de copiar órdenes de cualquier sitio.
 
-¿Por qué ocurre el error? Porque cambiar la orientación puede permitir más páginas por pliego y menos desperdicio. Es un conflicto real entre costo y calidad, y conviene que esté escrito en la especificación: «fibra paralela al lomo» es una línea corta que evita discusiones largas.
+### Editar por dentro y pulir
 
-### Hojas sueltas y lomos que se abren
+Calibre incluye un editor de libros que abre EPUB y AZW3 y muestra sus archivos internos, parecido en intención a Sigil. Permite corregir una errata, arreglar un estilo o rehacer la tabla de contenido sin reconvertir todo. Tiene además una comprobación de errores propia, útil para detectar enlaces rotos o archivos sin usar.
 
-Síntoma: páginas que se desprenden, lomo que cruje o se parte, bloque que se separa de la cubierta.
+La diferencia con convertir es decisiva. Si solo quieres corregir un apellido en la página de créditos, convertir es matar moscas a cañonazos: reconstruyes el libro entero para cambiar una palabra. Editas el archivo interno y todo lo demás queda igual.
 
-En el fresado encolado, las hojas se cortan en el lomo, se rasca la superficie para exponer fibra y se aplica cola que sujeta el bloque y la cubierta. Las causas posibles se agrupan así. Fresado insuficiente o sucio: la cola no penetra. Cola aplicada a temperatura inadecuada o en capa demasiado delgada o desigual. Tiempo de fraguado insuficiente antes de cortar o empacar. Cola poco adecuada para ese papel: los papeles estucados y muy satinados agarran peor. Fibra atravesada. Bloque demasiado grueso para el método. Y, en el uso, forzar la apertura a golpes o exponerlo a calor o frío extremos.
+Hay también una función para «pulir» libros que aplica cambios acotados, como actualizar la portada o los metadatos o reducir las fuentes incrustadas a los caracteres usados, sin una conversión completa. Conviene conocerla, y conviene recordar que reducir una fuente implica modificarla: comprueba que su licencia lo permita.
 
-Las colas termofusibles (hot-melt, habitualmente a base de EVA) y las de poliuretano reactivo (PUR) se comportan distinto. La PUR suele ofrecer más flexibilidad y resistencia a temperaturas, y por eso se propone para papeles difíciles o libros de uso intensivo, pero tarda más en curar, cuesta más y requiere equipo específico. No conviertas esto en regla: un libro fresado con hot-melt bien ejecutado puede durar muchos años.
+La comprobación interna del editor no equivale a una validación formal del formato. Para saber si un EPUB cumple la especificación se usa EPUBCheck, que verás en la parte dedicada a la publicación digital. Un archivo puede pasar una revisión y fallar la otra.
 
-En los libros cosidos el síntoma es otro: cuadernillos enteros que se sueltan, hilos rotos o páginas centrales abiertas. Allí conviene mirar el número de puntadas, la tensión del hilo y el encolado posterior.
+### Revisar la salida: comparar, no contemplar
 
-### Orden y orientación de páginas
+Abrir el resultado y decir «se ve bien» no es revisar. Revisar es comparar contra algo. Pon a un lado el origen y al otro el destino y recorre las mismas paradas en ambos:
 
-Síntoma: páginas repetidas, faltantes, invertidas o en desorden.
+Primero, la portada y los metadatos tal como los muestra el visor. Después, la tabla de contenido: pulsa cada entrada y comprueba que llega al comienzo correcto, y que no faltan niveles ni sobran entradas como líneas sueltas convertidas en capítulos. Luego, el primer y el último párrafo de cada capítulo, porque los cortes mal hechos se notan en los extremos. A continuación, los elementos frágiles: tablas, listas anidadas, notas de ida y vuelta, poemas, citas sangradas, versalitas, caracteres de otras lenguas, imágenes y sus textos alternativos. Por último, cambia el tamaño de letra y el fondo a oscuro, para ver si hay colores o medidas forzadas que hagan el texto ilegible.
 
-Casi siempre es un error de alzado (la reunión de los pliegos en orden), de plegado o de imposición. Se distingue mirando cuadernillos completos: si falta o se repite un bloque entero de 16 o 32 páginas, es alzado; si las páginas de un mismo pliego están barajadas, la imposición o el plegado; si la numeración salta solo en el archivo, el error está en la maqueta. El número de páginas de un cuadernillo depende del formato y de la máquina, así que confírmalo.
+Clasifica cada diferencia. Es **pérdida** si desaparece información, como una nota o una cursiva con significado. Es **deformación** si la información sigue pero se entiende peor, como un poema sin sus sangrías. Es **variación** si solo cambia el aspecto sin afectar a la lectura, como otra fuente. Las pérdidas bloquean la entrega; las deformaciones se valoran; las variaciones se anotan.
 
-Muchas imprentas imprimen en el lomo de cada cuadernillo una pequeña marca escalonada que, una vez alzado correctamente, forma una diagonal. Sirve para detectar saltos antes de encuadernar. Si en tu ejemplar aún se ve parte de ella, es una pista excelente.
+Calibre tiene visor propio. Sirve para una primera pasada, pero es un intérprete entre muchos. El archivo debe probarse donde se va a leer. Si la socia usa un lector concreto, la prueba que cuenta es la de ese aparato.
 
-### Lomos torcidos y títulos desplazados
+### Cuánto revisar según lo que está en juego
 
-Síntoma: el título del lomo cae hacia la portada o la contraportada, la franja de color no coincide con la arista.
+![Cuatro cuadrantes que cruzan complejidad del libro con destino del archivo para decidir la intensidad de la revisión](../../../assets/diagramas/clases/25-21-3.svg)
 
-Causas posibles: el ancho de lomo del archivo no coincide con el grosor real del bloque, sea porque cambió el papel o el número de páginas, o porque se calculó con un volumen supuesto; el plegado de la cubierta quedó desplazado; o la tolerancia normal del proceso supera el margen que diste al diseño. Un lomo estrecho con texto grande y un borde de color que termina exactamente en la arista son diseños frágiles: cualquier variación pequeña se ve.
+La matriz ajusta el esfuerzo a dos variables: lo complicado que es el libro y a quién se lo vas a dar. Una novela convertida para tu propio viaje no necesita el mismo examen que un manual con tablas que venderás. La conclusión que sostiene es que, para publicar un libro complejo, la conversión automática no es el camino: se corrige la fuente y se genera la salida con un flujo controlado. La figura deja de valer en libros sencillos con un riesgo alto en un solo punto, como un recetario donde una cantidad mal convertida tiene consecuencias: ahí ese punto se revisa siempre.
 
-Para discriminar, mide el grosor real del bloque y compáralo con el usado para la cubierta. Si el archivo decía 14 mm y el bloque mide 16, la causa está en el cálculo o en un cambio no comunicado. Si el archivo coincide y algunos ejemplares se desvían hacia un lado y otros hacia otro, es variación de máquina.
+### Protección anticopia y derechos
 
-### Hipótesis que se puedan refutar
+Muchos libros comprados llevan una **gestión de derechos digitales**, conocida por sus siglas en inglés DRM: un cifrado que limita en qué aparatos o programas se abren. Calibre, tal como se distribuye, no convierte libros protegidos y muestra un aviso. No debes buscar la manera de saltarlo. En muchos países eludir una protección técnica es ilícito aunque hayas comprado el libro; las excepciones y sus condiciones dependen de la ley aplicable, y esto no es asesoría legal.
 
-Una hipótesis útil hace una predicción que podría fallar. «La cola es mala» no predice nada. «La cola no penetró porque el fresado fue insuficiente» predice que, al abrir un ejemplar sacrificable, el borde de las hojas sueltas estará liso y sin rascado. Si lo ves rascado y con restos de cola bien anclados, la hipótesis pierde fuerza.
+El mismo criterio vale para lo que no está cifrado. Que un archivo pueda convertirse no te autoriza a redistribuirlo. Ramiro puede convertir la antología de su taller para una socia si el taller tiene derechos para entregarla. Si los autores cedieron sus textos solo para una edición impresa, la versión digital requiere preguntarles. La conversión es una operación técnica; el permiso es otra cosa y se comprueba en el acuerdo.
 
-Exígete siempre dos hipótesis en etapas distintas. Para las hojas sueltas: fresado deficiente (encuadernación) y fibra atravesada (material). Para el título desplazado: cálculo de lomo equivocado (archivo) y plegado desviado (acabado). Tener dos te obliga a buscar lo que las separa.
+### Causas frecuentes de una mala conversión
 
-También conviene distinguir causa de condición. La fibra atravesada puede ser una condición que vuelve frágil al libro, y el calor de un escaparate el detonante que la rompe. Un informe que solo nombra el detonante deja intacta la fragilidad.
+Cuando el resultado sale mal, la causa casi siempre está en una de estas cuatro. La primera es un origen sin estructura: capítulos que no son encabezados, sangrías hechas con espacios, saltos de página hechos con líneas vacías. La segunda es un origen de página fija. La tercera es un ajuste forzado que aplasta estilos intencionados. La cuarta es una limitación del destino o del aparato, que no admite cierta propiedad.
 
-### Certeza declarada
+El orden de diagnóstico va de lo barato a lo caro. Convierte sin ningún ajuste y mira si el defecto persiste. Si desaparece, fue una opción tuya. Si persiste, abre el origen y busca el elemento en el código. Si el origen está bien, prueba otro visor. Si solo falla en un aparato, la solución puede ser simplificar el estilo o aceptar la diferencia y documentarla.
 
-Acompaña cada conclusión con un grado: «confirmada» (hay evidencia directa, como un ancho de lomo medido distinto del archivo), «probable» (varias señales coinciden y se descartaron alternativas), «posible» (compatible, sin descarte) o «desconocida». Escribir «probable» no es debilidad; es honestidad. Una imprenta toma más en serio un informe que reconoce sus límites que uno que afirma sin pruebas.
+### Preservar no es lo mismo que acumular
 
-### Del diagnóstico a la prevención
+Una biblioteca llena no es un archivo preservado. Preservar implica saber qué versión es la definitiva, conservarla en un formato que se pueda abrir en el futuro, mantener copias en más de un lugar y guardar la fuente, no solo los derivados. Para un taller, eso significa conservar el documento con estilos o el texto en Markdown, el EPUB publicado y el PDF de imprenta, cada uno con su fecha.
 
-Cada causa debe terminar en una acción con un responsable y un momento. Si la causa fue el margen interior, la acción es corregir la plantilla de maquetación antes de la próxima tirada. Si fue un lomo mal calculado, pedir a la imprenta el grosor confirmado con muestra de papel y actualizar el archivo de cubierta si cambia el número de páginas. Si fue la cola, pactar el tipo de encuadernación y una prueba de apertura en la recepción. Si fue el almacenamiento, cambiar el lugar donde se guardan las cajas. «Tener más cuidado» no es una medida: nadie puede comprobar que se cumplió.
-
-### Comunicar el problema
-
-Un reclamo eficaz describe, adjunta y pregunta. Describe el síntoma y el alcance, adjunta fotos con escala, el número de ejemplares revisados y la especificación o prueba acordada, y pregunta por datos que solo la imprenta tiene: lote de cola, orientación de la fibra, condiciones de secado, registro de la máquina. Evita afirmar la causa antes de conocerla. Los plazos para reclamar y lo que cubre cada parte dependen de tu contrato y de la ley aplicable; no es asesoría legal, y conviene leer las condiciones generales antes de firmar el pedido, además de revisar los ejemplares apenas lleguen.
-
-### Lo que la autopsia no puede decir
-
-Un solo ejemplar rara vez prueba la causa de una tirada. No puedes medir desde tu mesa la temperatura de la cola del día de la producción. Muchas pruebas concluyentes (resistencia de las hojas a la tracción, pruebas de flexión de páginas, análisis de la cola) requieren un laboratorio o equipo especializado. Declara esas fronteras en tu informe en lugar de rellenarlas con suposiciones.
+No conviertas en masa toda la colección «por si acaso». Multiplicas archivos sin revisar y, dentro de un año, no sabrás cuáles miraste. Convierte cuando haya una necesidad concreta y registra qué hiciste.
 
 ## Ejemplo guiado
 
-Caso ficticio: la novela de Julián Vera, con 288 páginas, rústica fresada, cubierta laminada mate.
+Los textos, nombres y archivos de este caso son ficticios.
 
-### Paso 1: documentar y describir
+Ramiro empieza por inventariar. Crea una biblioteca nueva y vacía llamada `taller-antologias` para no mezclar estas obras con sus lecturas personales. Añade los archivos de la segunda antología, titulada «Lo que dejamos en el andén»: un documento de texto y un EPUB con el nombre «antologia final2 ahora si.epub».
 
-Julián fotografía los cinco ejemplares devueltos con una regla y los numera. Escribe:
+El programa crea un registro con datos deducidos del archivo. El título aparece como «antologia final2», la autoría como el nombre de usuario de un ordenador y la lengua vacía. Este es el antes:
 
-«Ejemplar 1: hojas 71 a 74 (páginas 141 a 148) separadas; borde del lomo liso, sin fibras adheridas. Ejemplar 2: una hoja separada (páginas 143 a 144); borde liso. Ejemplar 3: cubierta curvada hacia fuera unos 9 mm en el borde delantero, medida con el libro apoyado en mesa. Ejemplares 1 a 5: título del lomo desplazado hacia la portada entre 1 y 2 mm.»
+> Título: antologia final2 &emsp; Autoría: PC-SALON &emsp; Lengua: sin indicar &emsp; Serie: ninguna
 
-Fíjate en que no dice por qué. Tampoco dice «pegado defectuoso».
+Ramiro corrige los campos con la información de la página de créditos, no con su recuerdo:
 
-### Paso 2: contar
+> Título: Lo que dejamos en el andén &emsp; Autoría: Taller La Estación (coord.) &emsp; Lengua: español &emsp; Serie: Antologías del taller, número 2
 
-Pide a la librería que abra diez ejemplares de otra caja y a su almacén que revise veinte de tres cajas distintas. Resultado ficticio: en los treinta, el título está desplazado en la misma dirección; dos más tienen una hoja suelta en la zona media; ninguno de los del almacén presenta curvatura, pero sí dos de los de la librería, que estuvieron en un escaparate con sol.
+En la descripción anota los ocho autores. Crea un campo propio llamado «estado» y marca el EPUB como «publicado». Antes de seguir, compara el documento con el EPUB en tres puntos al azar y descubre que el documento contiene un cuento que termina con un párrafo que el EPUB no tiene. Pregunta a la autora: fue un añadido posterior a la publicación. Lo anota. Esa comprobación de dos minutos evita que dentro de un año alguien regenere el libro desde un texto que no es el publicado.
 
-Ese reparto ya separa problemas. El desplazamiento es sistemático. Las hojas sueltas aparecen en una minoría y en la misma zona. La curvatura parece ligada al sitio.
+Ahora abre el EPUB en el visor y entiende el problema de la socia. El texto aparece en un tamaño diminuto y no responde bien al cambio de letra. Abre el archivo en el editor y encuentra en la hoja de estilo una regla heredada de la exportación:
 
-### Paso 3: hipótesis
+```css
+p { font-size: 9px; line-height: 11px; color: #222; }
+```
 
-Para el lomo: H1, el ancho usado en la cubierta no coincide con el bloque real; H2, la cubierta se plegó desplazada. Para las hojas: H3, fresado o aplicación de cola deficiente en un tramo; H4, fibra atravesada. Para la curvatura: H5, sol y humedad sobre laminado de una sola cara; H6, fibra atravesada en la cubierta.
+Las medidas fijas en píxeles impiden que el aparato escale con comodidad y el color oscuro forzado puede volverse invisible sobre fondo negro. Hay dos caminos. Uno es convertir y confiar en que el programa recalcule. Otro es corregir la regla. Ramiro elige corregir en una copia, porque sabe exactamente qué está mal:
 
-### Paso 4: comprobar
+```css
+p { margin: 0; text-indent: 1.3em; }
+```
 
-Julián revisa el archivo de cubierta: se usó un lomo de 16 mm. Mide el bloque de diez ejemplares sin la cubierta considerada y obtiene alrededor de 18 mm. Revisa el correo con la imprenta: al final de la producción se cambió a un papel ahuesado de mayor volumen. H1 queda confirmada. H2 pierde fuerza porque la desviación es consistente con la mitad de la diferencia de grosor.
+Quita tamaño, interlínea y color, y deja que el lector decida. Guarda como `antologia-02-v2.epub`, sin tocar el original.
 
-Para las hojas, sacrifica un ejemplar de los dos nuevos: el fresado presenta una franja lisa en la zona central del lomo, como si la herramienta no hubiera rascado allí. Es compatible con H3. Luego hace la prueba de tiras con el papel interior: la fibra corre paralela al lomo, así que H4 pierde fuerza para el interior. H3 queda como probable.
+Después convierte esa copia al formato que el aparato de la socia admite, sin ajustes adicionales, y compara. La tabla de contenido tiene nueve entradas, igual que el origen. Las dos notas van y vuelven. Un poema breve del quinto texto ha perdido la sangría alterna de los versos pares. El poema original, inventado para este ejemplo, decía:
 
-Para la curvatura, el ejemplar del almacén guardado en sombra está plano; el de escaparate, curvado. La prueba de tiras en la cartulina sugiere fibra paralela al lomo, de modo que H6 pierde fuerza. H5 queda como probable.
+> El tren no sabe quién lo espera.
+>
+> &emsp;Frena igual, con la misma queja.
 
-### Paso 5: antes y después
+En la salida ambos versos arrancan en el margen. Es una deformación: se lee, pero el autor quiso el desplazamiento. Ramiro abre el código y ve que la sangría estaba hecha con espacios seguidos, que el programa redujo a uno. La causa está en el origen. Los sustituye por una clase:
 
-El primer borrador de reclamo de Julián decía: «Los libros salieron mal por cola de mala calidad. Exijo reposición total». La versión revisada dice:
+```css
+.verso-sangrado { margin-left: 2em; text-indent: 0; }
+```
 
-«Recibimos devoluciones de la novela entregada en la fecha del albarán. Revisamos 35 ejemplares de cuatro procedencias. El título del lomo está desplazado en todos: el archivo de cubierta usó 16 mm y el bloque mide cerca de 18 tras el cambio de papel; entendemos que debimos actualizar el archivo y queremos confirmar cuándo se comunicó el cambio. Cuatro ejemplares presentan hojas sueltas en la zona media; en uno observamos una franja sin fresar. Les pedimos revisar el ajuste de la fresadora y el lote, e indicarnos si conservan registro. Adjuntamos fotos con escala.»
+Vuelve a convertir, y el poema conserva su forma. En su registro escribe el defecto, la causa, la corrección y la versión del programa. Entrega el archivo a la socia y le pide una sola cosa: que abra el poema de la página señalada y le diga si ve el segundo verso desplazado. Ella confirma que sí.
 
-La segunda versión reconoce la parte propia, separa los problemas y pide datos concretos. Eso abre la conversación en lugar de cerrarla.
-
-### Paso 6: prevenir
-
-Acciones: (a) la plantilla de cubierta solo se cierra cuando la imprenta confirma por escrito el grosor con el papel definitivo; (b) todo cambio de papel dispara una revisión de cubierta; (c) al recibir la tirada, abrir a 180 grados diez ejemplares de cajas distintas y revisar lomo y alineación; (d) indicar a las librerías que eviten la exposición directa al sol.
+Fíjate en lo que Ramiro no hizo. No convirtió el original, no usó ajustes que no entendía y no dio por bueno el visor del programa como prueba final.
 
 ## Práctica
 
-Taller de unas dos horas y media.
+### Materiales
 
-Materiales: un libro con algún defecto visible (de tu casa, de saldos, de una caja de descartes; nunca de biblioteca ni prestado), regla o calibre, cámara o teléfono, lápiz, un cuaderno, y si es posible un segundo ejemplar del mismo título. Si no tienes ninguno, construye un caso ficticio con datos inventados y señalados como tales.
+Un ordenador con Calibre instalado desde su sitio oficial, el texto de prueba del bloque exportado a EPUB, un segundo lector o aplicación de lectura distinta del visor de Calibre y la plantilla de registro que crearás.
 
-1. (15 minutos) Fotografía el ejemplar completo y cada defecto con escala. Guarda las imágenes en una carpeta llamada `evidencia-autopsia`.
-2. (25 minutos) Redacta la descripción sin ninguna palabra causal. Si aparece «porque», «por culpa» o «mal hecho», reescribe.
-3. (20 minutos) Cuenta: revisa otros ejemplares si puedes y anota cuántos viste; si solo tienes uno, escríbelo y explica qué no puedes concluir.
-4. (30 minutos) Para cada defecto, escribe dos hipótesis en etapas distintas y la observación que descartaría cada una.
-5. (30 minutos) Comprueba lo que se pueda sin destruir; si destruyes, hazlo en el ejemplar extra. Anota resultados contrarios a tu favorita.
-6. (20 minutos) Cierra con causa probable, grado de certeza y al menos dos medidas preventivas verificables.
+### Pasos y tiempos
 
-Entregables: `autopsia-libro.md` con la carpeta de fotos y una `lista-recepcion.md` de cinco comprobaciones que harías al recibir una tirada.
+**1. Preparación (10 minutos).** Anota la versión del programa. Crea una biblioteca nueva solo para la práctica. Copia tu EPUB de prueba a una carpeta `origen` que no modificarás.
+
+**2. Catalogación (15 minutos).** Añade el EPUB. Completa título, autoría, lengua, descripción y etiquetas. Crea un campo propio para el estado de la versión. Anota los valores anteriores y posteriores.
+
+**3. Comprobación de viaje de metadatos (10 minutos).** Exporta el libro a una carpeta y examina el archivo fuera de la biblioteca, con otro lector o con `ebook-meta`. Registra qué campos viajaron.
+
+**4. Conversión base (15 minutos).** Convierte a otro formato reajustable sin cambiar ningún ajuste. Guarda la orden o una captura de las opciones.
+
+**5. Comparación (25 minutos).** Recorre la lista: portada, metadatos, tabla de contenido, extremos de capítulos, tabla, notas, imagen, lista, cita, tamaño de letra y modo oscuro. Clasifica cada diferencia como pérdida, deformación o variación.
+
+**6. Corrección dirigida (20 minutos).** Elige el defecto más grave. Escribe tu hipótesis sobre su causa, corrígelo en una copia o con CSS adicional y vuelve a convertir. Comprueba que no apareció otro.
+
+**7. Cierre (10 minutos).** Completa el registro y decide, con una frase, si ese archivo podría entregarse.
+
+### Entregables
+
+`registro-conversion.md`, `origen.epub`, el archivo convertido y, si la usaste, la hoja `ajustes.css`.
 
 ## Ejercicios
 
-### Ejercicio 1: separar síntoma y causa
+**Ejercicio 1. Tres operaciones.** Clasifica como administrar, convertir o editar: añadir una etiqueta, pasar de EPUB a AZW3, corregir una errata en el editor, cambiar el orden de la lista por autor, pasar de EPUB a EPUB. Criterio de aceptación: cada una con su efecto sobre el contenido. Pista: la última no es inocua, porque reconstruye el libro.
 
-Reescribe estas frases dejando solo la observación: «La imprenta escatimó en tinta», «Las páginas se caen por la cola barata», «El diseñador no supo hacer el lomo».
+**Ejercicio 2. Metadatos que viajan.** Cambia el nombre de autoría de un libro en la biblioteca y averigua si el archivo que enviarías lo lleva. Criterio: describes el paso que lo incorpora y lo verificas fuera de la biblioteca. Pista: mira el archivo, no el catálogo.
 
-Criterio de aceptación: cada reescritura incluye qué se ve, dónde y cuánto, sin atribuir intención ni causa. Pista: pregunta «¿qué vería otra persona con el libro en la mano?».
+**Ejercicio 3. Forzar y observar.** Convierte dos veces el mismo libro, la segunda forzando un tamaño de letra y la justificación. Criterio: describes qué pierde quien lee en la segunda. Solución comentada: se suele ver que las preferencias del aparato dejan de tener efecto o lo tienen a medias; el ajuste que parecía una mejora es una restricción.
 
-### Ejercicio 2: elegir la etapa
+**Ejercicio 4. Desde página fija.** Convierte un PDF de dos o tres páginas escrito por ti, con encabezado repetido y folio. Criterio: listas al menos tres defectos y explicas por qué el origen no permite evitarlos. Pista: busca palabras partidas, folios incrustados en el texto y párrafos cortados.
 
-Para cada síntoma indica dos etapas posibles: filo blanco en el borde de una imagen a sangre; rojo apagado en toda la tirada; un cuadernillo repetido.
+**Ejercicio 5. Localizar la etapa.** Provoca un defecto con un ajuste de estructura y usa la opción de depuración para señalar en qué carpeta aparece por primera vez. Criterio: indicas la etapa y la opción responsable.
 
-Criterio de aceptación: dos etapas por síntoma con una observación que las separe. Solución comentada: el filo blanco puede venir del archivo sin sangrado (aparece siempre en el mismo borde del archivo) o del corte (varía entre ejemplares). El rojo apagado, de la conversión o del papel; compara con la prueba firmada. El cuadernillo repetido apunta a alzado, o a un archivo con páginas duplicadas; revisa la maqueta.
-
-### Ejercicio 3: leer un patrón
-
-Ficticio: de 50 ejemplares, 3 tienen la cubierta rayada, con rayas en lugares distintos. Indica qué etapa sospechas y qué verificarías.
-
-Criterio de aceptación: nombras manipulación o transporte como sospecha principal y propones comprobar el embalaje, sin descartar un acabado frágil. Pista: el patrón variable y minoritario es la clave.
-
-### Ejercicio 4: hipótesis refutable
-
-Convierte «el papel es malo» en una hipótesis con predicción. Criterio de aceptación: incluye una propiedad concreta (opacidad, fibra, superficie) y una observación que podría contradecirla. Ejemplo de solución: «el papel tiene poca opacidad; si fuera así, al poner una hoja sobre una superficie negra veré el texto del reverso con claridad; si no lo veo, descarto».
-
-### Ejercicio 5: reclamo
-
-Redacta un reclamo de unas 150 palabras sobre un defecto ficticio. Criterio de aceptación: describe, cuenta, adjunta, referencia lo acordado y pregunta; no asigna culpa sin evidencia.
-
-### Ejercicio 6: prevención
-
-Toma una causa y diseña un control que la habría detectado antes de la tirada. Criterio de aceptación: dice quién, cuándo y con qué medida se comprueba. Pista: una prueba de máquina o una maqueta en blanco del lomo suele servir para problemas de grosor y apertura.
+**Ejercicio 6. Política de biblioteca.** Redacta en una página las reglas de catalogación para un taller: nombres, series, estado de versión, quién puede modificar y dónde se copia. Criterio: otra persona podría añadir un libro sin preguntarte. Pista: incluye un ejemplo completo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Culpar al primer sospechoso | La causa visible parece suficiente | Exigir dos hipótesis en etapas distintas |
-| Informe sin medidas | Se describe con adjetivos | Incluir milímetros, páginas y número de ejemplares |
-| Conclusión desde un solo ejemplar | No se preguntó por el patrón | Revisar una muestra de cajas distintas |
-| Evidencia destruida | Se manipuló antes de fotografiar | Documentar primero y usar un ejemplar extra |
-| Medidas vagas | Se escribe «más cuidado» | Definir una comprobación con responsable |
-| Olvidar el propio archivo | Se asume que la fábrica falló | Revisar la especificación y el PDF enviado |
-| Confundir preferencia con defecto | No hay referencia acordada | Comparar con prueba firmada y tolerancias |
+| El nombre corregido no aparece en el archivo enviado | Los datos se cambiaron solo en la base | Incrustar metadatos o exportar y verificar fuera |
+| Libros duplicados o perdidos tras ordenar carpetas | Se movieron archivos dentro de la biblioteca a mano | Modificar desde el programa y restaurar copia si hace falta |
+| Texto diminuto o ilegible en modo oscuro | Medidas y colores fijos en la hoja de estilo | Quitar lo forzado y usar unidades relativas |
+| Capítulos sin entrada en el índice | El origen no usa encabezados reales | Corregir estilos en la fuente y reconvertir |
+| Líneas cortadas tras convertir un PDF | El origen no describe párrafos | Buscar el documento original o corregir a mano |
+| El libro se ve bien en el visor y mal en el aparato | Cada intérprete aplica los estilos a su modo | Probar en el destino y simplificar reglas |
 
-El error más grave es el primero, porque contamina todos los demás: quien ya sabe la causa deja de medir y de contar. El segundo más grave es olvidar el propio archivo; revisar lo que enviaste cuesta unos minutos y a veces cambia el diagnóstico por completo.
+El error más caro es perder la cuenta de la versión de referencia. No produce ningún mensaje, se descubre meses después y puede llevar a publicar de nuevo un texto sin las correcciones. El segundo es convertir sobre el único ejemplar: trabaja siempre en copia y conserva el origen intacto.
 
 ## Autoevaluación
 
-1. ¿Por qué se describe el síntoma antes de proponer causas?
+**1. ¿Qué diferencia hay entre añadir un libro a la biblioteca y abrirlo en el visor?**
 
 <details><summary>Respuesta</summary>
 
-Porque una causa incluida en la descripción sesga lo que se observa después y hace que se busquen solo confirmaciones.
+Añadirlo crea una copia dentro de la carpeta de la biblioteca y un registro en la base de datos. Abrirlo en el visor solo lo muestra. La consecuencia es que el original permanece donde estaba y que la copia gestionada puede diferir de él.
 
 </details>
 
-2. ¿Qué sugiere que todos los ejemplares tengan el mismo desplazamiento del título?
+**2. ¿Por qué convertir desde PDF es especialmente problemático?**
 
 <details><summary>Respuesta</summary>
 
-Una causa sistemática, como un ancho de lomo erróneo en el archivo o un ajuste de máquina mantenido; no un accidente de transporte.
+Porque el PDF describe posiciones en una página, no la estructura del texto. El programa debe adivinar párrafos, notas, encabezados y palabras partidas, y cualquier suposición puede fallar.
 
 </details>
 
-3. ¿Cómo distingues repinte de transparentado?
+**3. Tienes una errata en la página de créditos de un EPUB publicado. ¿Conviertes o editas?**
 
 <details><summary>Respuesta</summary>
 
-El repinte reproduce en espejo la página enfrentada; el transparentado muestra el reverso de la misma hoja.
+Editas el archivo interno correspondiente en una copia. Convertir reconstruiría el libro completo y podría alterar estilos y estructura para resolver un cambio de una palabra.
 
 </details>
 
-4. ¿Por qué la dirección de fibra influye en hojas sueltas y ondulaciones?
+**4. Un archivo convertido abre sin errores. ¿Qué queda por demostrar?**
 
 <details><summary>Respuesta</summary>
 
-El papel se expande más a través de la fibra y se dobla mejor a lo largo; con fibra atravesada, la apertura y la humedad generan más tensión en el lomo.
+Que conserva la información y la estructura del origen y que se lee bien en el destino. Hay que comparar índice, notas, tablas, imágenes, estilos con significado y comportamiento al cambiar la letra.
 
 </details>
 
-5. ¿Qué hace que una hipótesis sea útil?
+**5. ¿Para qué sirve guardar las etapas intermedias de una conversión?**
 
 <details><summary>Respuesta</summary>
 
-Que predice una observación concreta que podría contradecirla.
+Para saber en qué etapa aparece un defecto y así decidir si hay que corregir el origen, cambiar un ajuste o adaptarse al formato de salida.
 
 </details>
 
-6. ¿Qué diferencia hay entre causa condicionante y detonante?
+**6. ¿Qué haces con un libro protegido que quieres convertir?**
 
 <details><summary>Respuesta</summary>
 
-La condicionante vuelve frágil al libro (fibra atravesada); el detonante produce la rotura (calor o apertura forzada). Hay que atender a ambas.
+No eludes la protección. Buscas una edición que el proveedor permita usar en tu aparato o solicitas permiso o una copia sin protección a quien tenga los derechos. La legalidad de cada excepción depende de la ley aplicable.
 
 </details>
 
-7. ¿Cuándo es honesto escribir «probable»?
+**7. ¿Por qué no conviene que varias personas usen a la vez la misma biblioteca en una carpeta sincronizada?**
 
 <details><summary>Respuesta</summary>
 
-Cuando varias señales coinciden y se descartaron alternativas razonables, pero falta evidencia directa.
+Porque la base de datos no está pensada para escrituras simultáneas desde varios equipos y la sincronización puede copiarla a medias o crear versiones en conflicto. El resultado puede ser una biblioteca dañada.
 
 </details>
 
-8. ¿Qué medida preventiva sirve ante un cambio de papel?
+**8. ¿Cuándo una diferencia visual es aceptable?**
 
 <details><summary>Respuesta</summary>
 
-Recalcular el lomo con el dato confirmado del proveedor y revisar la cubierta antes de imprimirla.
+Cuando no quita información ni dificulta entenderla, como un cambio de fuente sin valor significativo. Si la forma comunica algo, como en un poema o una tabla, deja de ser una simple variación.
 
 </details>
 
@@ -353,72 +345,67 @@ Recalcular el lomo con el dato confirmado del proveedor y revisar la cubierta an
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Defecto | defect | Diferencia entre el objeto y lo acordado o esperable para su uso |
-| Dirección de fibra | grain direction | Orientación predominante de las fibras del papel según la fabricación |
-| Fresado | spine milling | Corte y rascado del lomo para que la cola ancle en las fibras |
-| Repinte | set-off | Transferencia de tinta fresca a la hoja vecina |
-| Transparentado | show-through | Visibilidad de lo impreso en el reverso a través del papel |
-| Registro | registration | Coincidencia exacta de las separaciones de color |
-| Desplazamiento | creep | Avance de las páginas interiores en un plegado por el grosor acumulado |
-| Alzado | gathering | Reunión ordenada de cuadernillos antes de encuadernar |
-| Alabeo | curling, warping | Deformación de una hoja o cubierta que pierde la planitud |
-| PUR | polyurethane reactive adhesive | Adhesivo que cura por reacción y suele ser más flexible que el hot-melt común |
+| Biblioteca | library | Carpeta gestionada con los libros, sus datos y una base de datos que los registra |
+| Metadatos | metadata | Datos que describen una obra: título, autoría, lengua, identificadores y otros |
+| Conversión | conversion | Reconstrucción de un documento en otro formato, con posibles pérdidas |
+| Formato reajustable | reflowable format | Formato cuyo texto se acomoda a la pantalla y a las preferencias de lectura |
+| Página fija | fixed layout | Formato que conserva la posición de cada elemento en la página |
+| Perfil de salida | output profile | Conjunto de supuestos sobre la pantalla de destino |
+| Protección anticopia | digital rights management | Medida técnica que restringe dónde y cómo se abre un archivo |
+| Incrustar metadatos | embed metadata | Escribir los datos descriptivos dentro del propio archivo |
+| Depuración de conversión | debug pipeline | Guardado de las etapas intermedias para localizar un defecto |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `autopsia-libro.md` con sus fotografías y la lista de recepción.
+El artefacto es `registro-conversion.md` acompañado del origen y del archivo convertido. Lista de verificación:
 
-Lista de verificación:
-
-- Hay al menos dos defectos descritos sin atribuir causa.
-- Cada defecto tiene localización y medida.
-- Se declara cuántos ejemplares se revisaron.
-- Cada defecto tiene dos hipótesis en etapas distintas con su prueba de descarte.
-- La conclusión lleva grado de certeza.
-- Hay medidas preventivas comprobables.
-- Se indica qué no se pudo verificar.
+- Consta la versión del programa y la fecha.
+- Se muestran los metadatos antes y después y se indica cuáles viajan dentro del archivo.
+- Los ajustes usados están escritos de forma repetible.
+- La comparación cubre índice, notas, tabla, imagen y cambio de tamaño y fondo.
+- Cada diferencia está clasificada y al menos una tiene causa explicada.
+- El origen quedó sin modificar.
+- Hay una decisión de entrega razonada.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Mezcla síntoma y causa, una sola hipótesis, medidas vagas |
-| Suficiente | Descripción limpia, dos hipótesis y una comprobación por defecto |
-| Sólido | Añade patrón de tirada, descarte razonado, certeza declarada y prevención con responsable |
+| Insuficiente | Solo dice que convirtió y que se ve bien; no compara ni registra ajustes |
+| Suficiente | Registra ajustes, compara los puntos principales y clasifica diferencias |
+| Sólido | Localiza la causa de un defecto, lo corrige sin crear otros y verifica en el destino |
 
 ## Límites
 
-Esta clase no sustituye el dictamen de un laboratorio ni de un perito gráfico, y no enseña a ajustar máquinas. Los nombres de defectos y las tolerancias varían entre países, talleres y equipos; pregunta cómo los llama y mide tu proveedor. Las características de colas, papeles y acabados que ofrece cada empresa cambian: no se consultó ninguna ficha comercial para esta clase, revísalas tú y anota la fecha.
+Esta clase no cubre la validación formal del EPUB, el diseño de CSS para muchos lectores, la conversión profesional para tiendas concretas ni la catalogación bibliotecaria con normas. Cada uno tiene su lugar en otras clases.
 
-Los plazos, garantías y responsabilidades ante un defecto dependen del contrato y de la ley aplicable; no es asesoría legal. Si usas IA para interpretar fotos o proponer causas, trátala como generadora de hipótesis, no como prueba: una imagen no muestra temperatura ni lote. Declara su uso y no subas fotos con datos de terceros sin permiso.
+Las opciones, los formatos admitidos y el comportamiento de Calibre cambian con las versiones. Los formatos que aceptan las tiendas y los aparatos también cambian; las condiciones de cualquier plataforma no se consultaron para esta versión, así que revisa su documentación y anota la fecha de consulta.
 
-Accesibilidad: acompaña las fotos con una descripción en texto, porque quien lee el informe puede no ver bien los detalles. Derechos: fotografiar un libro para documentar un defecto es distinto de reproducir sus páginas; limita las imágenes al detalle necesario.
+Sobre accesibilidad, una conversión puede perder textos alternativos, niveles de encabezado o el orden de lectura. Comprueba que se conservan y no des por accesible un archivo solo porque lo leíste tú sin dificultad. Sobre derechos, convertir no concede permiso para distribuir. Sobre IA, si la usas para escribir expresiones de búsqueda o reglas de estilo, revisa el efecto en una copia y declara el uso.
 
 ### Preguntas frecuentes
 
-¿Y si solo tengo un ejemplar? Describe, propone hipótesis y declara que no puedes separar fallo aislado de sistemático. Es un informe honesto y útil.
+**¿Puedo usar Calibre para producir el EPUB que voy a vender?** Puede servir, pero tendrás más control si generas el EPUB desde tu fuente con una herramienta de edición o conversión y usas Calibre para inspeccionar y para versiones de lectura.
 
-¿Debo saber de química de colas? No. Debes saber describir el borde, el patrón y el papel, y preguntar al taller lo demás.
+**¿La biblioteca es una copia de seguridad?** No. Es una copia de trabajo en el mismo equipo. Si el disco falla, se pierde con todo lo demás.
 
 ## Fuentes
 
-- ISO 2859 (serie), procedimientos de muestreo para inspección por atributos: respalda la idea de planes de muestreo para aceptar o rechazar lotes. (ficha confirmada: https://committee.iso.org/standard/1141.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la parte 1 de 1999 figura retirada y sustituida por ISO 2859-1:2026).
-- ISO 12647 (serie), control de procesos gráficos: respalda el control de color y la producción de pruebas. (ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 15930 (serie), PDF/X: respalda las condiciones de entrega de archivos para impresión. (ficha confirmada: https://committee.iso.org/standard/55843.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- Helmut Kipphan, Handbook of Print Media (Springer): respalda la descripción de procesos de impresión y acabado. (ficha confirmada: https://lccn.loc.gov/2001034398; consultada el 2026-12-25; contenido no consultado).
-- Arthur W. Johnson, The Thames and Hudson Manual of Bookbinding: respalda la comprensión de estructuras de encuadernación y la dirección de fibra. (ficha confirmada: https://lccn.loc.gov/78311571; consultada el 2026-12-25; contenido no consultado).
+- Documentación oficial de Calibre, manual de usuario: respalda el funcionamiento de la biblioteca, la conversión y el editor (oficial; verificada: https://manual.calibre-ebook.com/conversion.html , https://manual.calibre-ebook.com/gui.html; consultada el 2026-12-25).
+- Documentación oficial de las utilidades de línea de comandos de Calibre: respalda las órdenes de conversión y metadatos (oficial; verificada: https://manual.calibre-ebook.com/generated/en/ebook-convert.html; consultada el 2026-12-25).
+- W3C, especificación EPUB 3: respalda la estructura del paquete y de los metadatos de un EPUB (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
+- W3C, especificaciones de CSS: respaldan el sentido de las propiedades y unidades citadas (oficial; verificada: https://www.w3.org/Style/CSS/; consultada el 2026-12-25).
+- Dublin Core Metadata Initiative, términos de metadatos: respalda el vocabulario descriptivo usado en EPUB (oficial; verificada: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Esta clase se apoya en Encuadernación: rústica, tapa dura, cosido, hot-melt; en Preprensa: sangrado, trazado y troquel; en Pruebas de color y pruebas de máquina; y en Papel: tipos, gramaje y volumen. También dialoga con Cotización y trato con imprentas, donde se fijan las tolerancias y las condiciones que luego sirven para reclamar.
-
-La siguiente clase, Sostenibilidad: papel, tintas y logística, cambia la pregunta. Aquí miraste lo que un libro falla para el lector; allí mirarás lo que cuesta al ambiente fabricarlo, moverlo y, a veces, destruirlo. Un libro que no se rompe y se vende bien ya desperdicia menos, y desde ahí se construye el resto.
+Se apoya en Sigil, donde editaste un EPUB por dentro, y en Pandoc y conversión de formatos, que plantea la misma cautela ante cualquier transformación. Conversa con Kindle Create y con la parte dedicada a bibliotecología, catalogación y preservación. La siguiente clase, HTML/CSS para EPUB, te da lo que aquí usaste de pasada: el lenguaje con el que se describe la estructura y el aspecto de un libro reajustable, para que dejes de corregir a ciegas y sepas qué regla produce cada efecto.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.20](../../25/20/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.22 →](../../25/22/README.md)**
+**[← Clase 25.20](../../25/20/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.22 →](../../25/22/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

@@ -1,410 +1,337 @@
 <div align="center">
 
-# 📗 Clase 33.18 — Proyecto: dossier de investigación para un libro
+# 📗 Clase 33.18 — Humano vs IA vs humano+IA
 
-**Bloque 33 · Investigación y documentación · clase 18 de 18**
+**Bloque 33 · IA aplicada al ecosistema editorial · clase 18 de 26**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 33.17](../../33/17/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.01 (otro bloque) →](../../34/01/README.md)**
+**[← Clase 33.17](../../33/17/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.19 →](../../33/19/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
+**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
 
 ## Antes de empezar
 
-Este es el proyecto que integra el bloque de investigación y documentación. Has aprendido a formular preguntas, buscar en catálogos y archivos, evaluar fuentes, tomar notas, citar sin plagiar, verificar, entrevistar, revisar derechos, escribir un dossier, trazar afirmaciones y revisar literatura. Ahora harás todo a la vez sobre un libro real o hipotético.
+A lo largo del bloque has visto usos de la inteligencia artificial en ideación, investigación, consistencia, corrección, edición, traducción, imagen, voz y marketing. En cada uno se repetía una advertencia: comprueba. Ahora vas a dar un paso más y preguntar si el uso compensa, comparando. Traes de Corrección asistida el registro de sugerencias aceptadas y rechazadas y de Pipeline multiagente + humano la idea de sembrar errores para probar un flujo.
 
-El caso conductor es el de Gabriel Ruiz, personaje inventado, que planea un libro sobre los antiguos lavaderos públicos de su comarca ficticia. Tiene mucha ilusión, unas fotos, el recuerdo de su abuela y ninguna idea de qué es seguro. Seguiremos su proyecto de principio a fin.
+El caso conductor es inventado. En la editorial de Lucía Ferrer, Mateo sostiene que corrige mejor solo. Valeria asegura que con una herramienta se tarda la mitad. Lucía escucha las dos cosas y nota que ninguno ha medido nada: Mateo recuerda las veces que la herramienta estropeó una frase y Valeria las veces que encontró algo que se le había pasado. Deciden hacer una prueba pequeña con capítulos de unas tres mil palabras.
 
-Vas a producir un dossier de investigación entregable, con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA.
+La prueba no va a decidir quién tiene razón sobre la inteligencia artificial en general. Va a responder a algo mucho más estrecho: para corregir este tipo de texto, con esta herramienta, en estas condiciones, ¿qué forma de trabajo da mejor resultado y a qué coste? Vas a producir un archivo llamado `experimento.md` con tres variantes de una tarea, criterios fijados de antemano, resultados y una conclusión que declare sus límites.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Convertir una idea de libro en preguntas de investigación.
-2. Planificar la búsqueda con alcance y calendario.
-3. Reunir, evaluar y clasificar al menos quince fuentes.
-4. Mantener notas con trazabilidad hasta el punto exacto.
-5. Verificar las cifras y afirmaciones centrales.
-6. Registrar permisos y condiciones de uso.
-7. Entregar una lista de vacíos y una declaración de uso de IA.
-8. Superar la prueba de rastreo en menos de dos minutos.
+1. Formular una pregunta de comparación acotada y ligada a una decisión.
+2. Definir antes de empezar criterios de calidad, daño, tiempo, coste y riesgo.
+3. Preparar material con respuestas conocidas, incluidas trampas.
+4. Controlar las ventajas injustas: orden, aprendizaje, conocimiento previo y puntuación interesada.
+5. Calcular e interpretar aciertos, omisiones y cambios indebidos.
+6. Extraer una conclusión proporcionada a una muestra pequeña y decidir cuándo repetir.
 
 ## Por qué importa
 
-Cada habilidad por separado es útil; juntas, convierten una idea en algo que se puede defender. El proyecto muestra además las fricciones entre ellas: la fuente mejor evaluada puede no permitir reproducción, la cifra más atractiva puede no resistir la verificación, la entrevista puede abrir preguntas que el plan no preveía.
+Las decisiones sobre herramientas se toman a menudo con la anécdota más vívida. Un acierto sorprendente convence a una persona; un disparate convence a otra. Ambos ocurrieron, y ninguno dice con qué frecuencia. Sin medir, gana quien habla con más seguridad.
+
+Comparar mal es casi peor que no comparar, porque produce cifras que parecen zanjar la cuestión. Si la herramienta recibe un texto fácil y la persona uno difícil, si quien puntúa quiere que gane una opción, si solo se cuenta el tiempo de generar y no el de revisar, el número será preciso y falso.
+
+Además, lo que está en juego no es solo productividad. Se decide qué hace una persona en su trabajo, qué se le paga y qué calidad recibe el lector. Una decisión así merece algo mejor que una impresión y algo más modesto que una proclama.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Preguntas | Guían la búsqueda | Evitan acumular |
-| Fuentes | Evaluadas y clasificadas | Sostienen afirmaciones |
-| Trazabilidad | Camino al punto | Permite comprobar |
-| Permisos | Tabla y estado | Permite publicar |
-| Vacíos | Lista visible | Orienta lo que sigue |
+| Pregunta acotada | Fija tarea, material y decisión | Impide conclusiones que la prueba no sostiene |
+| Criterios previos | Se escriben antes de ver resultados | Evita elegir la medida que favorece |
+| Errores sembrados | Se sabe de antemano qué hay que encontrar | Permite contar omisiones |
+| Trampas | Cosas correctas que parecen errores | Permite contar daños |
+| Puntuación a ciegas | No se sabe qué variante produjo cada salida | Reduce la preferencia de quien evalúa |
+| Coste completo | Incluye preparar, revisar y corregir | La rapidez de generar engaña |
 
 ## La idea, paso a paso
 
-### Qué se entrega
+### Qué se compara exactamente
 
-El entregable es un dossier con siete partes: preguntas (central y subpreguntas); plan de búsqueda; al menos quince fuentes evaluadas y clasificadas; notas con trazabilidad; verificación de cifras clave; tabla de permisos; lista de vacíos. Cierra la declaración de uso de IA, con la plantilla del repositorio de materiales si trabajas en él, o con una equivalente.
+«Humano contra IA» no es una comparación: es un eslogan. Lo comparable es una **tarea** concreta, hecha de formas concretas, sobre un material concreto. Corregir erratas y puntuación en un capítulo de divulgación es una tarea. «Editar el libro» son veinte.
 
-![Capas del proyecto final desde las preguntas hasta la declaración de uso de inteligencia artificial](../../../assets/diagramas/clases/33-18-1.svg)
+Las tres variantes habituales son: una persona sola, una herramienta sola y una persona que trabaja con la herramienta. La tercera no es una sino muchas. La persona puede revisar las propuestas una a una, puede leer primero sin ayuda y consultar después, o puede partir del texto ya cambiado por la herramienta. Cada orden produce resultados distintos, así que escribe cuál pruebas.
 
-La figura apila las partes. Sostiene que cada capa se apoya en las anteriores y que la declaración de uso de IA es parte del dossier y no un trámite aparte. Deja de valer como orden cronológico estricto: los permisos conviene empezarlos pronto.
+![Comparación de tres formas de hacer la misma corrección: solo persona, solo herramienta y persona que revisa las propuestas de la herramienta](../../../assets/diagramas/clases/33-18-1.svg)
 
-El criterio de aceptación es concreto: una persona ajena puede tomar cualquier afirmación importante del plan del libro y llegar a su fuente en menos de dos minutos.
+La figura recuerda que ninguna variante es pura ventaja. Lo que sostiene es que la combinación no suma automáticamente: una persona puede dejar de buscar donde la herramienta no marcó nada, o aceptar un cambio por inercia. Este efecto se suele llamar **sesgo de automatización**, la tendencia a confiar de más en la propuesta de un sistema. El cuadro no vale si se toman las tres como únicas opciones; a veces la mejor variante es persona más una comprobación mecánica sencilla, sin ningún modelo.
 
-### Elegir el libro
+### Cuatro maneras de trabajar juntos
 
-Puede ser real o hipotético. Elige un tema abarcable, con fuentes a tu alcance. «La historia del agua» es demasiado; «los lavaderos públicos de una comarca entre 1900 y 1970» es abordable. Escribe la promesa en tres líneas: para quién, qué sabrá el lector y qué no tratarás.
+Merece la pena detenerse en la variante combinada, porque bajo ese nombre caben prácticas muy distintas y sus resultados no se trasladan de una a otra.
 
-### Preguntas y plan
+En la primera, **persona primero**, se corrige sin ayuda y después se consultan las propuestas como segunda mirada. Protege la atención propia y suele costar más tiempo. En la segunda, **herramienta primero con marcas visibles**, la persona revisa cada propuesta y además lee el resto. Es rápida y corre el riesgo de que lo no marcado se lea en diagonal. En la tercera, **herramienta primero con cambios aplicados**, la persona recibe el texto ya modificado. Es la más peligrosa: lo que se borró no está a la vista, y para detectar un cambio de sentido hay que comparar con el original, cosa que la prisa suele omitir. En la cuarta, **reparto por tipo**, cada parte se ocupa de clases de error distintas, por ejemplo una comprobación automática de dobles espacios y nombres inconsistentes, y una persona para el sentido.
 
-Redacta una pregunta central y tres a cinco subpreguntas, cada una con lo que contaría como respuesta. Para cada subpregunta, lista dónde buscarás, con qué términos, qué idiomas y qué periodo. Asigna fechas. Fija una regla de parada: cuándo consideras suficiente la búsqueda o cuándo declaras un vacío.
+La cuarta no siempre requiere un modelo de lenguaje. Buscar un nombre escrito de dos formas puede hacerlo una función del procesador de textos. Antes de comparar herramientas sofisticadas, incluye en la prueba la opción más sencilla que podría resolver la misma parte del problema. Si no está, atribuirás a la inteligencia artificial un beneficio que habrías obtenido con una búsqueda.
 
-![Secuencia de seis etapas desde elegir el libro hasta probar el dossier con una persona externa](../../../assets/diagramas/clases/33-18-2.svg)
+En todas ellas, la regla de trabajo importa tanto como la herramienta: cómo se presentan las propuestas, si se aceptan una a una o en bloque, si hay un botón para aceptarlo todo. Prueba la disposición que de verdad usarás.
 
-El flujo ordena las etapas. Sostiene que la prueba es la última y la que más cambia el dossier. Deja de valer como secuencia rígida: se vuelve atrás cuando la búsqueda modifica las preguntas, y eso se registra.
+### La pregunta y la decisión
 
-### Quince fuentes
+Antes de diseñar, escribe qué decidirás con el resultado. «Vamos a saber si usamos la herramienta como primera pasada en las guías prácticas durante el próximo semestre.» Esa frase limita el material, el plazo y el tipo de libro, y te dice qué diferencia importaría.
 
-Quince es un mínimo de práctica, no una garantía de calidad. Deben ser variadas: catálogo, archivo, prensa de época, obra especializada, documento técnico, testimonio. Para cada una, ficha con datos, tipo, relación con la subpregunta, evaluación de una o dos líneas y acceso. Agrupa las que dependen de un mismo origen y dilo: tres recortes que copian una nota son una sola vía.
+Añade qué resultado te haría cambiar de práctica. Por ejemplo: adoptar la variante combinada solo si detecta al menos tantos errores como la persona sola, no introduce ningún cambio de sentido sin detectar y reduce el tiempo total. Fijar el umbral antes impide moverlo después para que salga lo que ya preferías.
 
-### Notas y trazabilidad
+### Criterios: qué es «mejor»
 
-Cada nota tiene código, localizador, tipo y copia o enlace estable cuando sea lícito. La tabla de trazabilidad enlaza las afirmaciones importantes del plan con sus notas, con la columna de inferencia. Usa identificadores que no dependan de la página.
+La calidad de una corrección no es un número. Se descompone en criterios que se puedan observar.
 
-### Verificación
+**Errores detectados**: cuántos de los que sabías que había fueron corregidos bien. **Errores omitidos**: cuántos quedaron. **Cambios indebidos**: modificaciones de algo que estaba bien. **Cambios de sentido**: el subconjunto grave de los anteriores, que merece cuenta aparte. **Tiempo total** de persona, desde que abre el material hasta que entrega, incluyendo preparar la instrucción y revisar. **Coste** del servicio, si lo hay. **Riesgo**: qué datos salieron de casa y qué pasaría si se filtraran.
 
-Elige las cifras, fechas, nombres y causas centrales. Para cada una, busca la fuente de origen y una segunda vía independiente cuando sea posible. Marca el estado: verificada, atribuida, en disputa, no verificada. No subas el estado por deseo.
+Dos medidas resumen lo principal. La **cobertura** es la proporción de errores reales que se detectaron: detectados dividido entre existentes. La **precisión** es la proporción de cambios que eran correctos: cambios acertados dividido entre cambios hechos. Una variante que cambia todo puede tener alta cobertura y pésima precisión. Una que cambia solo lo evidente, al revés. Hacen falta las dos.
 
-### Permisos y personas
+No promedies cosas de distinta gravedad sin avisar. Una coma omitida y una negación borrada no valen lo mismo. Puedes dar pesos a cada tipo, siempre que los fijes antes y muestres también las cuentas sin ponderar.
 
-Para cada material que quieras reproducir, anota titular probable, situación de derechos, condiciones de acceso, personas identificables, permiso solicitado y estado. Para entrevistas, el consentimiento con alcance. Las reglas dependen de la ley aplicable; no es asesoría legal.
+![Cuatro cuadrantes que cruzan errores detectados con cambios indebidos para mostrar que una variante que encuentra mucho puede también estropear mucho](../../../assets/diagramas/clases/33-18-3.svg)
 
-### Vacíos
+La matriz cruza las dos cuentas y muestra que detectar mucho no basta. Sostiene que la decisión sobre una variante depende de cuánto daño introduce y de si ese daño se ve. Deja de valer cuando los ejes se calculan con muy pocos casos: con cinco errores sembrados, uno de diferencia mueve la variante de cuadrante.
 
-Cierra con lo que no sabes, clasificado: no buscado, buscado sin éxito, no accesible, no existe según las pruebas o fuera del alcance. Con impacto y siguiente acción.
+### El material: saber la respuesta
 
-### Declaración de uso de IA
+Para contar omisiones necesitas saber qué había que encontrar. La forma práctica es **sembrar errores**: tomar un texto revisado con cuidado e introducir un número conocido de fallos de los tipos que te importan. Erratas, concordancias, puntuación que cambia el sentido, un nombre escrito de dos maneras, una fecha incompatible con otra.
 
-Indica qué herramientas usaste, para qué, qué revisaste tú y qué no se usó. No la presentes como fuente. Si no usaste ninguna, dilo también. No subas datos personales ni material con derechos sin permiso a servicios de terceros.
+Siembra también **trampas**: cosas correctas que parecen errores. Un regionalismo legítimo, una repetición deliberada, un nombre propio poco común, una fragmentación intencionada en un diálogo. Las trampas miden la tendencia a normalizar.
 
-### La prueba de dos minutos
+Ten en cuenta dos límites. Los errores sembrados se parecen a lo que imaginas, no necesariamente a lo que ocurre; conviene inspirarlos en los que has visto en originales reales, sin copiar texto ajeno. Y el texto «revisado» de partida puede tener errores que nadie vio: cuando una variante encuentre algo no previsto, compruébalo y, si es real, añádelo a la lista para todas.
 
-Pide a otra persona que elija tres afirmaciones del plan y llegue a la fuente. Cronometra sin ayudar. Si falla una, revisa códigos, enlaces y estructura.
+**Ejemplo.** En un capítulo de divulgación inventado, se siembran: diez erratas, cinco fallos de concordancia, cinco comas que alteran el sentido y tres incoherencias de datos. Y cuatro trampas. Son veintitrés errores y cuatro cosas que no deben tocarse.
 
-![Ciclo de cuatro pasos para probar el dossier con una persona externa y mejorar donde falle](../../../assets/diagramas/clases/33-18-3.svg)
+**Contraejemplo.** Sembrar solo letras cambiadas. Cualquier corrector automático las encuentra y la herramienta parecerá imbatible en una tarea que no es la que te preocupaba.
 
-El ciclo muestra la prueba y corrección. Sostiene que el dossier mejora probándolo. Deja de valer si quien prueba ya conoce el proyecto.
+### Condiciones justas
 
-### Plan de trabajo
+Una comparación es justa cuando las diferencias en el resultado se pueden atribuir a la forma de trabajo y no a otra cosa. Varias cosas la estropean.
 
-Una distribución orientativa en cuatro semanas: semana uno, preguntas y plan; dos, búsqueda, evaluación y notas; tres, verificación, entrevistas y permisos; cuatro, integración, prueba y correcciones. Ajusta según tu tiempo.
+El **orden y el aprendizaje**: si Mateo corrige el capítulo primero solo y luego con la herramienta, la segunda vez ya conoce los errores. Nadie debe ver dos veces el mismo material. Usa textos distintos de dificultad parecida y alterna qué texto va con qué variante. A ese reparto cruzado se le llama a veces **contrabalanceo**.
 
-### Empezar por el plan del libro, no por las fuentes
+La **diferencia entre personas**: si Mateo hace una variante y Valeria otra, comparas a Mateo con Valeria. Con dos personas y dos textos, cada una puede probar ambas formas de trabajo en textos distintos. Con una sola persona, dilo: tus resultados son sobre esa persona.
 
-El criterio de aceptación habla de las afirmaciones importantes del plan del libro. Por eso el primer documento no es una lista de enlaces sino un esquema: los capítulos previstos y, en cada uno, tres a seis afirmaciones que crees que vas a hacer. Escríbelas aunque sean provisionales y márcalas como hipótesis. Ese esquema dirige la búsqueda, muestra qué necesitas comprobar y evita que el dossier se convierta en un museo de curiosidades. A medida que avances, algunas afirmaciones cambiarán o caerán; guarda la versión anterior con su motivo, porque el cambio es parte del resultado.
+La **pericia con la herramienta**: comparar a alguien con veinte años de oficio contra la primera instrucción improvisada no es justo para la herramienta, ni al contrario. Permite una práctica previa con material que no entra en la prueba y fija la instrucción antes de empezar.
 
-Gabriel empieza con un plan de cinco capítulos. Su primera afirmación fuerte es que «los lavaderos eran el corazón social de cada pueblo». Al escribirla como hipótesis se da cuenta de que no sabe cómo comprobar la palabra «corazón». La reformula en preguntas observables: quién acudía, cuántas veces y qué contaron quienes lo vivieron.
+El **tiempo disponible**: si una variante tiene una hora y otra media tarde, la diferencia es del reloj. Fija el mismo límite o deja que cada quien termine y mide cuánto tardó, pero no mezcles.
 
-### Alcance y regla de parada
+La **variabilidad de la herramienta**: la misma instrucción puede dar salidas distintas. Ejecuta la variante automática varias veces y anota el rango, no solo la mejor.
 
-El alcance protege tu tiempo. Escribe qué periodo, lugares y asuntos incluyes y cuáles dejas fuera, y por qué. La regla de parada se decide antes: por ejemplo, detenerte cuando dos nuevas fuentes consecutivas de cada subpregunta no aporten nada distinto, o en una fecha fija, lo que ocurra primero. No es una verdad universal; es una manera de evitar que la búsqueda no termine nunca y de poder explicar por qué paraste. Si al parar quedan huecos, van a la lista de vacíos.
+### El sesgo de automatización, visto de cerca
 
-### Un plan de búsqueda que se puede ejecutar
+Conviene entender por qué revisar propuestas es una tarea distinta de buscar errores. Cuando buscas, recorres el texto preguntando qué puede estar mal. Cuando revisas, vas saltando de marca en marca preguntando si esta propuesta está bien. La segunda pregunta es más estrecha, y la atención tiende a seguir su forma.
 
-Un plan útil tiene filas, no intenciones. Cada fila: subpregunta, recurso, términos o tipo de documento, fecha prevista y resultado. Incluye gestiones que dependen de otros, como pedir cita en un archivo o escribir a un posible entrevistado, y ponlas primero porque tardan. Cuando algo no salga, anótalo en el resultado: «archivo cerrado por obras», «no responde», «fondo sin catalogar». Esas anotaciones son parte del método y explican vacíos que de otro modo parecerían descuido.
+Dos fallos nacen de ahí. El de **omisión**: no ves un error porque el sistema no lo señaló. El de **comisión**: aceptas una propuesta equivocada porque venía bien presentada. Tu experimento puede medir los dos por separado. Para el primero, siembra errores que la herramienta probablemente no detecte, como una fecha que contradice otra tres páginas antes, y observa si la persona los encuentra igual que cuando trabaja sola. Para el segundo, mira cuántas de las propuestas malas se aceptaron.
 
-### Clasificar quince fuentes con criterio
+Si aparecen, hay remedios modestos antes que descartar la herramienta: leer una vez sin marcas, aceptar de una en una, ver siempre el texto original al lado, hacer pausas. Y cada remedio es una variante nueva, con su propio tiempo, que merece probarse en lugar de darse por eficaz.
 
-No basta con contar. Organízalas por subpregunta y por tipo, y dibuja cuáles dependen de cuáles. Para cada una, escribe en una línea qué aporta que ninguna otra aporta. Si no puedes, quizá sea redundante. Marca además la relación temporal: si es de la época, posterior o actual, porque cambia lo que puede decir. Un recuerdo de hoy sobre 1940 informa de la memoria; un acta de 1940, de lo que se anotó entonces. Ambos son valiosos y no son intercambiables.
+### Puntuar sin saber de quién es
 
-Para las obras de historia local, mira sus propias notas: a veces remiten a un documento que conviene consultar directamente. Para la prensa, comprueba si la noticia es un anuncio oficial reproducido o una crónica propia.
+Quien puntúa tiene preferencias, aunque no lo quiera. Si sabe que una salida viene de la herramienta, puede ser más severo o más indulgente. La **puntuación a ciegas** elimina la etiqueta: las salidas se renombran con letras al azar, se les quitan rastros de formato que delaten su origen y otra persona guarda la correspondencia.
 
-### Las notas en este proyecto
+Contar errores sembrados es casi mecánico. Juzgar si un cambio empeora una frase no lo es. Para lo segundo, escribe de antemano la regla: se considera indebido todo cambio que no corrija un error identificado según la norma consultada o el libro de estilo, o que altere el sentido o la voz. Si hay dos puntuadores, que puntúen por separado una parte y comparen; las discrepancias muestran dónde la regla es vaga.
 
-Reutiliza el método de la clase de notas: una nota por idea, con código de fuente, localizador exacto y marca de si es cita, resumen o comentario tuyo. En el proyecto, añade el capítulo al que podría servir. Toma copia de las páginas cuando las condiciones lo permitan, y anota la fecha de consulta de las páginas web. Si algo se consultó una sola vez y no se puede volver a ver, la nota debe ser más completa.
+### El tiempo que no se ve
 
-### Contradicciones que aparecerán
+La generación dura segundos y por eso domina la impresión. El coste real incluye preparar el archivo, quitar datos sensibles, redactar y ajustar la instrucción, copiar el resultado, revisar cambio por cambio, arreglar formato perdido y registrar. Cronometra todo.
 
-No esperes que las fuentes coincidan. Las fechas de obras suelen variar entre la aprobación, el inicio, la inauguración y la puesta en uso. Los nombres de lugares cambian. Las memorias mezclan épocas. Anota cada discrepancia con sus versiones, busca qué tipo de hecho mide cada una y decide si la resuelves, la muestras o la omites. En el proyecto, una contradicción bien tratada vale más que tres datos limpios sin origen.
+Distingue además el **coste de arranque**, que se paga una vez, como aprender y escribir la instrucción, del **coste por unidad**, que se paga en cada capítulo. En un capítulo piloto el arranque pesa mucho; en un catálogo, poco. Informa de los dos separados.
 
-### Entrevistas dentro del proyecto
+Incluye el coste de los fallos que escapen. Es difícil de poner en cifras, así que descríbelo: una errata en una guía es molesta; una cantidad equivocada en una receta puede hacer daño.
 
-Si haces entrevistas, prepara el consentimiento antes, pregunta por experiencias concretas, registra el minuto y ofrece revisar citas si es lo acordado. Guarda la clave de seudónimos separada del dossier. No entrevistes a quien no pueda o no quiera consentir, y ante menores o personas en situación delicada, pide asesoramiento. El testimonio aporta lo que los documentos no contienen; no lo uses para confirmar fechas que la memoria no suele fijar con precisión.
+### Cuándo se paga solo
 
-### Permisos como parte del diseño
+Con los dos tipos de coste puedes hacer una cuenta sencilla. Supón, con cifras inventadas, que preparar la instrucción, probarla y aprender el manejo lleva seis horas, y que después cada capítulo ahorra veinte minutos. Seis horas son 360 minutos; divididas entre 20, dan 18. A partir del capítulo dieciocho, el tiempo invertido se recupera. En un libro de doce capítulos no se recupera; en una colección de cinco libros parecidos, sí, siempre que la herramienta no cambie por el camino y la instrucción siga sirviendo.
 
-Al escribir el esquema, marca dónde querrás imágenes, mapas o textos ajenos, y abre ya sus filas en la tabla de permisos. Así descubres temprano que la foto que imaginabas en la portada no tiene titular localizable. Para cada material, ten una alternativa. Es mejor escribir el capítulo sabiendo que habrá un dibujo que rehacer todo en la maqueta.
+La cuenta tiene tres agujeros que debes nombrar. No incluye el precio del servicio. Supone que el ahorro es constante, cuando los capítulos difíciles pueden no ahorrar nada. Y no incluye el mantenimiento: volver a probar cuando el producto se actualiza. Aun así, es mejor que la intuición, porque obliga a preguntar cuántos capítulos así vas a tener de verdad.
 
-### La verificación de las cifras clave
+![Secuencia de seis pasos: formular la pregunta, fijar criterios, preparar material con errores conocidos, repartir las variantes, puntuar a ciegas y decidir con límites](../../../assets/diagramas/clases/33-18-2.svg)
 
-Elige las cinco o seis cifras y afirmaciones de las que depende el libro y trátalas como en la clase de verificación: origen, unidad, fecha, población, cálculo y segunda vía. Registra el estado. Si solo hay una fuente, escríbelo así y decide si el texto lo atribuye. No conviertas un número aproximado de un recuerdo en una cifra exacta por comodidad.
+El flujo ordena el experimento de la pregunta a la decisión. Sostiene que los criterios y el material se cierran antes de ejecutar y que la puntuación a ciegas va antes de saber quién gana. No pretende ser un protocolo científico completo: con una muestra tan pequeña sirve para decidir en tu casa, no para publicar un hallazgo.
 
-### Declaración de uso de IA en la práctica
+### Leer resultados con pocas cifras
 
-Anota el uso en el momento, no al final: herramienta, fecha, tarea, qué devolvió y qué comprobaste. Los usos habituales son proponer términos de búsqueda, resumir un documento para decidir si leerlo, ayudar a ordenar una tabla o revisar redacción. En todos, la comprobación es tuya. Declara también lo que no hiciste, por ejemplo, que no subiste transcripciones ni datos personales. La plantilla del repositorio de materiales ofrece los campos; si usas otra, incluye al menos los mismos.
+Con veintitrés errores y dos textos, una diferencia de uno o dos aciertos no significa nada: podría cambiar al repetir. Informa de las cuentas tal cual, «detectó 19 de 23», antes que de porcentajes con decimales que sugieren una exactitud inexistente.
 
-### Integrar sin duplicar
+Mira los errores uno a uno. A menudo lo más informativo no es cuántos, sino cuáles. Si la herramienta encuentra todas las erratas y ninguna incoherencia de datos, y la persona al contrario en parte, las dos se complementan de una manera que la cifra total no muestra. Ese patrón sugiere un reparto de tareas mejor que un ganador.
 
-El dossier final puede ser un documento principal corto que remite a anexos: la tabla de fuentes, la de trazabilidad, la de permisos, los vacíos y la declaración. Cada dato tiene un solo lugar principal y los demás lo citan por código. Revisa que los códigos coincidan en todos los archivos y que los enlaces abran en otro ordenador. Pon versión y fecha en cada uno.
+Distingue lo observado de lo interpretado. Observado: la variante combinada dejó pasar dos comas que la persona sola corrigió. Interpretación posible: al revisar propuestas se leyó menos entre ellas. La interpretación es una hipótesis que la siguiente prueba puede examinar.
 
-### La prueba, hecha en serio
+### Desviaciones y resultados que no gustan
 
-Pide a alguien que no conozca el proyecto que abra la carpeta sin explicaciones. Dale el plan del libro y pídele tres afirmaciones: una fácil, una sensible y una que sea inferencia. Cronometra cada una. Si tarda más de dos minutos, no lo resuelvas contestando tú: cambia la estructura hasta que lo haga solo. Con frecuencia basta con un índice inicial, una columna de enlaces o nombres de archivo coherentes. Repite con otra persona si puedes.
+Casi ninguna prueba sale como se planeó. Se interrumpe un cronometraje, alguien ve la clave sin querer, la herramienta falla a mitad. Decide cuanto antes qué harás: repetir esa parte con material nuevo, excluirla diciendo por qué o conservarla marcada. Lo que no vale es excluir en silencio justo el dato que estropea la conclusión.
 
-### Qué se evalúa y qué no
+Puede ocurrir también que las variantes queden empatadas. No es un fracaso. Significa que, con este material, no se ve una diferencia que justifique cambiar, o que la prueba era demasiado pequeña para verla. Las dos lecturas llevan a la misma decisión provisional: seguir como estabas, anotar lo aprendido sobre qué errores encuentra cada forma y volver a probar si cambia algo que haga esperar otra cosa.
 
-El proyecto no evalúa si tu libro será bueno ni si tus conclusiones son correctas. Evalúa si el camino es visible y si el nivel de seguridad que declaras corresponde a tus pruebas. Un dossier con muchos vacíos bien descritos puede ser sólido; uno sin vacíos y con afirmaciones rotundas sin punto exacto es insuficiente. Tampoco se evalúa la extensión: quince fichas útiles pesan más que cincuenta páginas de recortes pegados. Si trabajas con una persona que te revisa, dile de antemano estos criterios y pídele que juzgue el rastro, no el estilo.
+### Lo que la prueba no puede medir
 
-### Semana uno: preguntas y esqueleto
+Hay efectos que no aparecen en un capítulo. Cómo evoluciona el criterio de una correctora que pasa meses aceptando propuestas. Si las voces de distintos autores se van pareciendo. Qué aprende una persona nueva que nunca corrigió sin ayuda. Cuánto confía un autor al saber cómo se corrigió su libro.
 
-El primer objetivo es tener una promesa, cinco subpreguntas como máximo, el esquema de capítulos con afirmaciones tentativas y la carpeta creada con sus archivos vacíos. Envía también las solicitudes que tardan: la cita en el archivo, el mensaje a posibles entrevistados, las primeras consultas sobre permisos. Al terminar la semana deberías poder explicar en dos minutos qué buscas y cómo sabrás que lo has encontrado. Si no puedes, las preguntas todavía son temas.
+No los conviertas en números inventados. Escríbelos como riesgos que se observarán, con una fecha para volver sobre ellos. Y ten presente que la conclusión caduca: cambia la herramienta, cambia el tipo de texto o cambia el equipo, y hay que medir de nuevo.
 
-### Semana dos: buscar, evaluar y anotar
+### Calidad que solo ve el lector
 
-Busca por subpregunta y anota cada búsqueda. Evalúa a medida que encuentras, no al final, y descarta con motivo. Cuando una fuente abra una pista nueva, escríbela en una lista de pendientes y decide después si entra en el alcance. Cierra cada jornada con diez minutos: qué aprendiste, qué falta y qué cambia en el plan. Esa costumbre produce casi solo el apartado de método del dossier.
+Los criterios de taller miran el texto como lo mira quien lo corrige. A veces la decisión depende de otra cosa: si las instrucciones se entienden, si un capítulo se sigue sin perderse, si una descripción despierta interés sin engañar. Para eso hace falta preguntar a personas parecidas a quienes leerán el libro, con una tarea concreta. En una guía de jardinería, por ejemplo, pedir que alguien diga qué haría primero después de leer el apartado sobre riego. Si la mitad entiende lo contrario, ninguna cuenta de erratas lo habría mostrado.
 
-### Semana tres: comprobar, conversar y autorizar
+Es una prueba pequeña y barata, y tiene las mismas reglas que las demás: versiones sin etiqueta, la misma pregunta para todas, anotar lo que la persona hace y no solo lo que opina, y no generalizar a partir de tres lecturas.
 
-Ahora ataca las afirmaciones de riesgo. Verifica, entrevista, compara versiones y envía o renueva las solicitudes de permiso. Aparecerán contradicciones: no las resuelvas por cansancio. Actualiza los estados y la columna de grado. Si una afirmación central se queda sin apoyo, decide pronto si la reformulas, buscas en otra vía o la quitas del plan, y regístralo.
+Elige a esas personas con criterio. Quien ya conoce el tema entenderá un apartado aunque esté mal explicado, porque completa lo que falta; quien no tiene ningún interés quizá no llegue al final y no te diga nada útil. Busca lectores que se parezcan al público en lo que importa para la tarea, dales el mismo tiempo para cada versión y evita explicarles lo que quisiste decir. Si preguntan, anota la pregunta: señala el lugar donde el texto no se sostiene solo, que es justo lo que querías averiguar.
 
-### Semana cuatro: integrar y probar
+### Informar sin trampa
 
-Escribe la síntesis, limpia los códigos, comprueba los enlaces y prueba con otra persona. Reserva tiempo para corregir después de la prueba: casi siempre revela algo. La última tarea es leer el dossier entero buscando tres cosas: afirmaciones más seguras que su prueba, datos personales que no deberían viajar y promesas a terceros que no estén anotadas. Luego pon versión y fecha.
+El informe debe permitir que otra persona discrepe con fundamento. Incluye la pregunta, los criterios, el material o su descripción, las instrucciones, las condiciones, las cuentas por variante, los casos graves, las desviaciones respecto al plan y la conclusión con su alcance. Si algo salió mal, por ejemplo una interrupción que estropeó un cronometraje, dilo.
 
-### Qué hacer si el tema se desmorona
-
-Es posible que descubras que casi no hay fuentes, que las principales están inaccesibles o que la pregunta era falsa. No rellenes. El dossier puede concluir que el libro, tal como se planteó, no puede sostenerse, explicar por qué y proponer un giro: ficción documentada, ensayo sobre la memoria o un alcance menor. Esa conclusión, con su rastro, es un resultado válido del proyecto y ahorra meses de escritura sobre una base que no existe.
-
-### La relación con la editorial
-
-Si el libro tiene editor, comparte la promesa y el plan antes de invertir mucho, y entrega el dossier en la fecha acordada con sus límites visibles. Explica qué afirmaciones requieren revisión legal y qué permisos están pendientes. Un editor que conoce los riesgos puede planificar; uno que los descubre en la maqueta solo puede recortar.
-
-### Ordenar la carpeta antes de tener prisa
-
-Define la estructura el primer día. Un documento principal, una carpeta para fuentes con un archivo por código, otra para notas, otra para permisos y consentimientos con acceso restringido, y una de versiones anteriores. Nombra cada archivo empezando por su código, de modo que F07 sea evidente en el explorador, en la tabla y en el texto. Haz copia de seguridad en un segundo lugar. Si usas un servicio en línea, comprueba quién puede ver cada carpeta. La hora dedicada a esto se recupera en la prueba de dos minutos.
-
-### Riesgos del proyecto y cómo reducirlos
-
-Antes de empezar, escribe tres riesgos y qué harás con cada uno. Los habituales son no conseguir acceso a un archivo, no obtener respuesta de las personas y descubrir que una fuente central no es fiable. Para el primero, busca copias o publicaciones que reproduzcan el documento y anota que son indirectas. Para el segundo, ten un plazo y una alternativa que no dependa del testimonio. Para el tercero, busca pronto una segunda vía para lo que sea decisivo. Una tabla de tres filas, revisada cada semana, evita que el problema aparezca cuando ya no queda margen.
-
-### Distinguir en el texto lo que sabes de lo que supones
-
-El proyecto prepara la escritura. En el plan de capítulos, marca cada afirmación con su estado: verificada, atribuida, inferencia o pendiente. Al redactar después, esos estados se traducen en verbos: «el acta registra», «según recuerda», «parece probable que», «no hemos hallado». El lector percibe con esa variedad cuánto puede confiar. Escribir todo en el mismo tono rotundo borra el trabajo del dossier y arriesga que una frase atribuida pase por hecho establecido.
-
-### Fuentes digitales que cambian
-
-Una parte de tus fuentes estará en la web y puede moverse o desaparecer. Anota autoría, título, fecha de publicación si aparece, fecha de consulta y dirección, y guarda una copia cuando las condiciones lo permitan. Para materiales efímeros, existen servicios de archivo web que permiten conservar una instantánea de una página; no garantizan conservar todo ni sustituyen tu propia nota. Si una fuente desaparece y no tienes copia, rebaja el grado de lo que sostenía.
-
-### Qué pedir a quien te ayude a revisar
-
-Entrega a tu revisora una hoja con las preguntas: ¿llegas en dos minutos a cada afirmación que te pido?, ¿hay alguna que suene más segura que su apoyo?, ¿echas en falta una voz o una fuente?, ¿algo que no debería estar en la carpeta?, ¿qué te confundió? Pide respuestas concretas y anótalas en un registro de cambios. No discutas las observaciones en el momento; primero entiende dónde se atascó y luego decide qué modificar.
-
-### Cómo saber si las preguntas eran buenas
-
-Al terminar la semana dos, haz una revisión de las preguntas. Una pregunta funciona si te permitió decidir qué buscar y qué descartar, y si se puede responder, aunque sea parcialmente, con las fuentes a tu alcance. Si una pregunta atrae todo y no excluye nada, es un tema; si no atrae nada porque nadie registró eso, conviene reformularla hacia algo observable. Cambiarlas no es un fracaso: la investigación enseña a preguntar mejor. Lo que importa es que quede escrita la versión anterior, la nueva y la razón, para que se entienda por qué algunas fuentes aparecen en la carpeta aunque ya no respondan a nada.
-
-### Dos minutos también sin ti
-
-La prueba de rastreo simula el momento real en que alguien necesita comprobar y tú no estás. Por eso importa que la carpeta se explique sola: un archivo de inicio de media página que diga qué es el proyecto, dónde está cada cosa, qué significan los códigos y cuál es la versión vigente. Sin ese archivo, quien revisa pierde el primer minuto averiguando por dónde empezar. Con él, el resto del tiempo se dedica a seguir el dato. Escríbelo al final, cuando la estructura ya es definitiva, y pruébalo con la primera persona que nunca haya visto el proyecto.
-
-### Preguntas éticas que el proyecto obliga a contestar
-
-Un libro sobre personas, aunque trate de lugares, pone en juego a gente real. Antes de cerrar el dossier contesta por escrito: ¿quién puede salir perjudicado por lo que afirmas? ¿Has pedido su versión o la de su entorno cuando atribuyes una conducta? ¿Aparecen menores, enfermos o personas que no saben que figuran en una fuente? ¿Lo que cuentas se hizo con consentimiento? ¿Qué devolverás a la comunidad que te ayudó, como copias, un agradecimiento o una presentación? Estas respuestas no necesitan ser largas, pero deben existir, y a veces cambian el plan: un nombre se sustituye, una foto se retira, un capítulo suma la voz que faltaba.
-
-### Accesibilidad de la entrega
-
-El dossier lo puede leer una persona con lector de pantalla o con poca visión. Usa encabezados con jerarquía, tablas con fila de cabecera, enlaces con texto que describa el destino en lugar de la dirección desnuda y ningún significado transmitido solo con color. Si incluyes imágenes o capturas como evidencia, añade su texto alternativo y, cuando contengan texto, transcríbelo. Es un pequeño esfuerzo que además facilita las búsquedas dentro del propio archivo.
-
-### Guardar el proyecto para después
-
-Al terminar, archiva la carpeta con la versión entregada, una lista de lo que quedó pendiente y la fecha en que conviene revisarlo, por ejemplo antes de publicar o de reeditar. Respeta los plazos de conservación y borrado que prometiste a las personas entrevistadas: si dijiste que borrarías una grabación, hazlo y anótalo. Un proyecto bien cerrado permite volver a él sin miedo y entregar a otra persona lo que necesite, sin contraseñas pegadas en notas ni claves de seudónimos mezcladas con el resto.
-
-### Cómo redactar la síntesis de una página
-
-El documento principal debe empezar con una síntesis que se lea sola. Cinco bloques cortos bastan: qué libro es y para quién; qué sabemos con seguridad; qué es discutible o solo atribuido; qué no sabemos todavía; y qué hay que hacer antes de escribir o publicar. Escríbela al final, cuando los hallazgos estén ordenados, y compárala con las tablas para que no prometa más de lo que ellas sostienen. Si un bloque queda vacío, sospecha: casi ningún proyecto carece de dudas o de tareas pendientes, y lo más probable es que falte mirarlas.
-
-Gabriel escribe que los lavaderos existieron y en qué lugares hay prueba documental, que la vida diaria se conoce sobre todo por testimonios, que la causa del abandono es gradual y discutida, que no hay cifras de usuarias y que falta confirmar herederos de una foto. Cabe en media página y cualquiera entiende dónde está el proyecto.
-
-### Qué cambia si el libro es de ficción
-
-Puedes aplicar el proyecto a una novela documentada. Las preguntas versarán sobre época, oficios, lugares y lenguaje; las fuentes, igual de evaluadas; la trazabilidad enlazará detalles del manuscrito o del plan con sus apoyos; los permisos, con los materiales reproducidos y con las personas reales que aparezcan. Lo que cambia es la sección de decisiones: separa lo documentado, lo inventado y lo alterado a propósito, para que nadie, ni tú, confunda una licencia narrativa con un hallazgo. El criterio de los dos minutos se aplica a lo que el texto presente como histórico.
-
-### El registro de cambios del proyecto
-
-Lleva un archivo con una línea por cambio relevante: fecha, qué cambió y por qué. Entran las preguntas reformuladas, los capítulos que se caen, las fuentes que bajan de grado, los permisos denegados y las decisiones sobre nombres. Quien evalúe el proyecto entenderá que la investigación evolucionó y no que se improvisó, y tú podrás responder cuando alguien pregunte por qué el libro ya no dice lo que anunciaste al principio. No necesita estilo: necesita ser constante y breve.
-
-### Cuándo dar el proyecto por terminado
-
-Termina cuando se cumplan cuatro condiciones: cada parte del dossier existe y tiene fecha; las afirmaciones centrales llevan estado y punto de origen; los vacíos y los permisos pendientes están a la vista con su siguiente acción; y una persona ajena superó la prueba de rastreo. No esperes a que no queden dudas, porque siempre quedará alguna. Lo que distingue un proyecto cerrado de uno abandonado es que las dudas están escritas, tienen dueño y se sabe qué haría falta para resolverlas. Guarda entonces una copia de la versión entregada y no la modifiques; las mejoras posteriores van en una versión nueva.
-
-### Lo que te llevas del proyecto
-
-Al cerrar, escribe media página sobre lo aprendido del método, no del tema: qué paso te costó más, qué habrías hecho antes, qué herramienta sobró y qué regla mantendrás. Incluye el tiempo real que dedicaste a cada etapa y compáralo con lo que habías previsto. En el siguiente libro, esa nota te permitirá planificar con datos propios y no con optimismo. También ayuda a explicar a una editora por qué pides un plazo concreto para documentar y qué entregarás al final de él.
-
-Comparte esa nota con quien te acompañó en la revisión y pregúntale en qué discrepa. Quien te vio trabajar desde fuera suele recordar atascos que tú ya habías olvidado, y distinguir los que se debieron al tema de los que se debieron al modo de organizarte. Los primeros se aceptan; los segundos se corrigen en tu plantilla.
-
-Conserva junto a ella la plantilla de carpeta vacía, con el archivo de inicio, las tablas con sus columnas y la declaración de uso de IA sin rellenar. Empezar el próximo proyecto desde esa base te ahorra decisiones repetidas y deja más tiempo para lo que de verdad cambia de un libro a otro: las preguntas, las fuentes y las personas a las que habrá que escuchar.
+Y habla con las personas antes de medir. Mateo debe saber que se evalúa una forma de trabajo y no su valía, y qué se hará con los datos. Una prueba usada para vigilar a alguien produce resistencia y resultados deformados, con razón.
 
 ## Ejemplo guiado
 
-Gabriel desarrolla su proyecto. Todo es inventado.
+Todas las cifras de este ejemplo son inventadas para mostrar el método. No describen el rendimiento de ninguna herramienta ni de ninguna persona.
 
-**Promesa.** Un libro para vecinos y visitantes sobre cómo funcionaban los lavaderos y quién los usaba, entre 1900 y 1970; no trata la red de agua moderna.
+**Antes.** La prueba que Valeria propuso: «Le paso el capítulo a la herramienta y vemos si queda bien». No hay criterios, ni respuesta conocida, ni comparación, y «queda bien» lo decidirá quien ya tiene opinión.
 
-**Preguntas.** ¿Dónde estaban y cuándo se construyeron?, ¿quién los mantenía?, ¿cómo se vivía el trabajo de lavar?, ¿por qué dejaron de usarse?
+**Después.** Pregunta: ¿conviene usar la herramienta como apoyo en la corrección de guías prácticas? Material: dos capítulos inventados, A y B, con veintitrés errores sembrados y cuatro trampas cada uno. Variantes: persona sola, herramienta sola y persona que primero lee y marca y después consulta las propuestas. Mateo corrige A solo y B combinado; Valeria, B sola y A combinada, para que nadie vea dos veces el mismo texto. La herramienta procesa ambos tres veces. Puntúa Lucía, con las salidas renombradas.
 
-**Plan.** Archivo municipal, hemeroteca, catálogo provincial, planos, cuatro entrevistas, dos obras de historia local.
+Regla de decisión escrita antes: adoptar la combinada si en ambos capítulos detecta al menos tanto como la persona sola, ningún cambio de sentido llega al final y el tiempo por capítulo no aumenta.
 
-**Fuentes.** Reúne dieciocho: cinco documentos de archivo, seis piezas de prensa, tres obras, cuatro testimonios. Dos recortes resultan ser el mismo texto.
+| Variante (ficticia) | Detectados de 23 | Cambios indebidos | Cambios de sentido | Minutos por capítulo |
+| --- | --- | --- | --- | --- |
+| Persona, A / B | 18 / 19 | 1 / 0 | 0 / 0 | 95 / 90 |
+| Herramienta, A / B (rango) | 14-17 / 15-16 | 6-9 / 5-7 | 1-2 / 0-1 | 6 / 6 |
+| Combinada, A / B | 21 / 20 | 2 / 1 | 0 / 0 | 80 / 85 |
 
-| Código | Afirmación | Fuente y punto | Estado |
-| --- | --- | --- | --- |
-| A01 | Lavadero de la plaza terminado en 1912 | Acta F02, folio 4; prensa F07 | Verificada |
-| A02 | «Las mujeres pasaban allí todo el día» | Entrevista E02, min 11 | Atribuida |
-| A03 | Se cerraron por la red de agua en 1965 | Acta F05; entrevista E03 | En disputa |
+Lucía no dice «gana la combinada». Escribe: en los dos capítulos la combinada detectó dos y un error más que la persona sola, con uno o dos cambios indebidos menores y sin cambios de sentido; el tiempo bajó entre cinco y quince minutos. La herramienta sola introdujo cambios de sentido en alguna ejecución y queda descartada como variante única. Al mirar cuáles, las incoherencias de datos solo las detectaron con regularidad las personas.
 
-**Permisos.** Una foto familiar pendiente; una de archivo con condición de atribución; un plano descartado por no hallar titular.
+Decisión: usar la combinada, con lectura propia antes de consultar, en guías prácticas, durante seis meses, registrando los cambios rechazados. Alcance: dos personas, dos capítulos, una herramienta en una fecha. La diferencia en aciertos es pequeña y podría no repetirse. Mateo pide una condición, que se acepta: la herramienta no se usa en los libros de narrativa sin una prueba aparte.
 
-**Vacíos.** V1: número de usuarias (no existe registro hallado). V2: acta de cierre del lavadero del sur (no accesible).
+### Segundo caso: cuando no hay respuesta correcta
 
-**Declaración.** Usó una herramienta para proponer sinónimos de búsqueda; comprobó cada resultado.
+Valeria quiere repetir la prueba con textos de contracubierta, también en la editorial inventada. Aquí no hay errores sembrados que contar: dos contracubiertas pueden ser correctas y una mejor para este libro.
 
-**Prueba.** Una amiga llega a A01 en un minuto y a A03 en cuatro: la entrevista no tenía enlace a la nota. Gabriel añade códigos de minuto y repite la prueba.
+Cambian los criterios y el método. Fijan antes cuatro preguntas: ¿dice de qué trata el libro sin prometer lo que no cumple?, ¿se entiende a quién va dirigido?, ¿suena a este libro y no a cualquiera?, ¿contiene algún dato que no esté en la ficha? La última se responde con sí o no y es eliminatoria. Las otras tres las valoran dos personas que no escribieron ninguna versión, en una escala de tres grados descrita con palabras, sin saber el origen de cada texto. Además, cada una elige cuál pondría en la cubierta y explica por qué.
 
-**El recorrido de una afirmación.** La frase de partida era «los lavaderos se cerraron cuando llegó el agua a las casas». Gabriel la descompone en fecha de cierre, llegada del agua y relación entre ambas. Halla un acta que aprueba la red en una fecha y un testimonio que dice que su familia siguió yendo al lavadero años después porque en casa la presión era mala. La causa única no se sostiene. El plan del capítulo cambia: ahora habla de un abandono gradual, atribuye el testimonio y deja la fecha del último uso en la lista de vacíos.
+Hay tres variantes: escrita por Valeria desde cero, generada a partir de la ficha y elegida entre cinco, y escrita por Valeria después de leer las cinco. Como Valeria no puede olvidar lo que leyó, usan dos libros distintos y alternan.
 
-**La tabla de permisos.** La foto familiar la cede la nieta de quien la tomó, para una edición impresa y digital, con su nombre en el pie; aún falta saber si hay otros herederos. La del archivo exige una fórmula de atribución. El plano sin titular se sustituye por un croquis propio hecho sobre datos comprobados.
+El resultado, inventado, es incómodo: las dos evaluadoras coinciden en eliminar una generada porque menciona una ciudad que no figura en la ficha, y discrepan sobre las demás. La conclusión honrada no es un ganador. Es que la prueba detectó un riesgo de datos añadidos, que la preferencia de dos lectoras no basta para decidir y que para hacerlo harían falta más libros y lectores del público al que se dirigen. Valeria decide conservar la escritura propia y usar la herramienta solo para buscar verbos cuando se atasca.
 
-**Lo que Gabriel entrega.** Un documento principal de ocho páginas con promesa, riesgos y hallazgos, y cinco anexos con nombres claros. La versión lleva fecha. En la portada escribe tres cosas que no sabe todavía.
-
-Segundo caso breve: un dossier con quince enlaces sin evaluar ni puntos exactos no pasa la prueba; se rehace como fichas y tabla.
+El contraste entre los dos casos enseña a elegir el método según la tarea. Donde hay clave, cuentas. Donde hay juicio, recoges valoraciones a ciegas y dices que son valoraciones.
 
 ## Práctica
 
-**Materiales:** tema de libro, acceso a bibliotecas o catálogos, gestor de referencias u hoja de cálculo; cuatro semanas a ritmo parcial.
+**Materiales.** Una tarea editorial breve, dos textos propios o inventados de extensión parecida, cronómetro, una herramienta aprobada si dispones de ella. Sin herramienta, compara dos formas humanas de trabajo, por ejemplo corregir en pantalla y en papel: el método es el mismo.
 
-**Paso 1.** Escribe promesa y preguntas (2 horas).
+**Paso 1 (15 minutos).** Escribe en `pregunta.md` la tarea, la decisión y la regla que la determinará.
 
-**Paso 2.** Redacta el plan de búsqueda (2 horas).
+**Paso 2 (20 minutos).** Define criterios y cómo se cuentan. Anota pesos si los usas.
 
-**Paso 3.** Reúne y evalúa quince fuentes (10 a 15 horas).
+**Paso 3 (40 minutos).** Prepara los dos textos con errores sembrados y trampas. Guarda la clave en `clave.md` sin mostrarla a quien corrige.
 
-**Paso 4.** Toma notas y construye trazabilidad (5 horas).
+**Paso 4 (60 minutos).** Ejecuta las variantes. Cronometra todas las fases.
 
-**Paso 5.** Verifica cifras y causas centrales (3 horas).
+**Paso 5 (30 minutos).** Renombra las salidas y puntúa a ciegas. Si trabajas a solas, deja pasar un día antes de puntuar y reconoce la limitación.
 
-**Paso 6.** Completa permisos y consentimientos (3 horas).
+**Paso 6 (25 minutos).** Redacta `experimento.md` con tabla, casos graves, observaciones separadas de interpretaciones, límites y decisión.
 
-**Paso 7.** Escribe vacíos y declaración (1 hora).
-
-**Paso 8.** Haz la prueba de dos minutos y corrige (2 horas).
-
-**Hitos intermedios.** Al final de cada semana escribe en tres líneas qué está cerrado, qué está en duda y qué cambió en el plan. Compártelo con quien revise el proyecto y ajusta el calendario antes de que el retraso se acumule. Si un hito no se cumple, decide qué se recorta: primero el alcance, nunca la comprobación de lo central.
-
-**Entregables:** `dossier-investigacion.md`, `fuentes.md`, `trazabilidad.md`, `permisos.md`, `vacios.md`, `declaracion-ia.md`.
+**Entregables:** `pregunta.md`, `clave.md` y `experimento.md`.
 
 ## Ejercicios
 
-**Ejercicio 1.** Reescribe la promesa en tres líneas. Criterio: público, contenido y exclusión.
+**1. Acota la pregunta.** Reescribe «¿Es mejor la IA para hacer libros?».
+*Criterio de aceptación:* nombra tarea, material, variantes y decisión. *Pista:* elige una sola tarea.
 
-**Ejercicio 2.** Para cada subpregunta, define qué contaría como respuesta. Criterio: verificable.
+**2. Calcula.** En un texto con 20 errores, una variante hizo 25 cambios, de los cuales 16 corregían errores sembrados. Halla cobertura y precisión.
+*Criterio de aceptación:* muestra las divisiones. *Solución comentada:* cobertura 16/20, o 80 %; precisión 16/25, o 64 %, suponiendo que ninguno de los otros nueve cambios era una mejora real, lo que hay que revisar uno a uno.
 
-**Ejercicio 3.** Clasifica tus fuentes y detecta dependencias. Criterio: al menos una agrupación razonada si existe.
+**3. Detecta la ventaja injusta.** «Ana corrigió sola el capítulo 1; después, con la herramienta, el mismo capítulo, y tardó la mitad.»
+*Criterio de aceptación:* identifica el aprendizaje del material y propone un reparto cruzado.
 
-**Ejercicio 4.** Elige la cifra más importante y verifícala con dos vías. Criterio: estado justificado.
+**4. Diseña trampas.** Escribe cuatro fragmentos correctos que una corrección apresurada cambiaría.
+*Criterio de aceptación:* cada uno explica por qué es correcto y con qué norma o intención se sostiene.
 
-**Ejercicio 5.** Redacta la declaración de uso de IA. Criterio: herramientas, usos, revisión y límites.
+**5. Pondera.** Asigna pesos a errata, concordancia, coma que cambia sentido y dato incoherente.
+*Criterio de aceptación:* justifica por consecuencia para el lector y muestra cómo cambia el resultado respecto a la cuenta simple.
 
-**Ejercicio 6.** Somete el dossier a la prueba de rastreo. Criterio: tres afirmaciones en menos de dos minutos cada una, una de ellas sensible y otra una inferencia. Solución orientativa: si una falla, mejora códigos o índice y repite con otra persona.
+**6. Concluye con modestia.** Redacta la conclusión de una prueba de un solo texto.
+*Criterio de aceptación:* dice qué se observó, qué no se puede afirmar y qué prueba vendría después.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Quince enlaces sin evaluar | Cantidad como meta | Fichas con juicio |
-| Fuentes que se copian contadas aparte | No rastrear origen | Agrupar |
-| Permisos al final | Se posterga | Empezar pronto |
-| Vacíos omitidos | Miedo | Lista con impacto |
-| Declaración genérica | Trámite | Usos concretos |
-| Prueba fallida | Códigos o enlaces rotos | Corregir estructura |
+| Gana la opción que ya se prefería | Criterios elegidos después | Escribir criterios y regla antes |
+| La herramienta parece perfecta | Errores demasiado fáciles | Sembrar tipos relevantes y trampas |
+| La segunda variante siempre mejora | Se reutiliza el texto | Textos distintos y reparto cruzado |
+| La rapidez es espectacular | No se cuenta la revisión | Cronometrar todo el ciclo |
+| Porcentajes con decimales | Falsa precisión sobre pocos casos | Dar cuentas y declarar la muestra |
+| Se extiende a todo el catálogo | Generalización | Alcance explícito y nueva prueba |
 
-El más grave es presentar como verificado lo que solo está atribuido.
-
-El segundo es ampliar el tema cuando aparecen fuentes atractivas, sin registrar el cambio de alcance.
+El más difícil de ver es el primero, porque nadie siente que esté haciendo trampa. Simplemente, ante los resultados, el criterio que favorece lo propio parece el importante. La única defensa es la fecha de un documento escrito antes.
 
 ## Autoevaluación
 
-1. ¿Cuál es el criterio de aceptación central?
+**1. ¿Por qué «humano contra IA» no es una pregunta útil?**
 
 <details><summary>Respuesta</summary>
 
-Que una persona ajena llegue de cualquier afirmación importante a su fuente en menos de dos minutos.
+No fija tarea, material, forma de trabajo ni decisión. Cualquier resultado podría interpretarse como se quiera.
 
 </details>
 
-2. ¿Quince fuentes garantizan calidad?
+**2. ¿Qué miden la cobertura y la precisión?**
 
 <details><summary>Respuesta</summary>
 
-No; son un mínimo de práctica. Importan la evaluación y la independencia.
+La cobertura, qué parte de los errores existentes se detectó. La precisión, qué parte de los cambios hechos era correcta.
 
 </details>
 
-3. ¿Qué es una regla de parada?
+**3. ¿Para qué sirven las trampas?**
 
 <details><summary>Respuesta</summary>
 
-La condición acordada para terminar la búsqueda o declarar un vacío.
+Para medir los cambios indebidos sobre cosas correctas, como regionalismos o repeticiones intencionadas.
 
 </details>
 
-4. ¿Qué estados puede tener una afirmación?
+**4. ¿Qué es puntuar a ciegas?**
 
 <details><summary>Respuesta</summary>
 
-Verificada, atribuida, en disputa o no verificada.
+Evaluar sin saber qué variante produjo cada salida, con la correspondencia guardada por otra persona.
 
 </details>
 
-5. ¿Qué incluye la tabla de permisos?
+**5. ¿Por qué la variante combinada puede rendir peor que la persona sola?**
 
 <details><summary>Respuesta</summary>
 
-Titular, situación, condiciones, personas, permiso solicitado y estado.
+Porque las propuestas pueden orientar la atención: se lee menos donde no hay marcas y se aceptan cambios por inercia.
 
 </details>
 
-6. ¿Qué se declara del uso de IA?
+**6. ¿Qué incluye el tiempo real?**
 
 <details><summary>Respuesta</summary>
 
-Herramientas, usos, revisión humana y límites.
+Preparación, instrucción, generación, revisión, arreglos y registro, separando el coste de arranque del de cada unidad.
 
 </details>
 
-7. ¿Qué pasa si el tema crece?
+**7. ¿Cuándo caduca la conclusión?**
 
 <details><summary>Respuesta</summary>
 
-Se registra el cambio de alcance y se decide, no se deja crecer en silencio.
+Cuando cambia la herramienta, el tipo de texto, el equipo o las condiciones, y en la fecha de revisión fijada.
 
 </details>
 
-8. ¿Qué haces si la prueba falla?
+**8. ¿Qué haces con un efecto que no puedes medir?**
 
 <details><summary>Respuesta</summary>
 
-Corregir códigos, enlaces o estructura y repetir.
+Describirlo como riesgo a observar, con fecha de revisión, sin inventar un número.
 
 </details>
 
@@ -412,72 +339,84 @@ Corregir códigos, enlaces o estructura y repetir.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Dossier de investigación | research dossier | Entrega integrada de la documentación |
-| Plan de búsqueda | search plan | Recursos, términos y fechas previstos |
-| Regla de parada | stopping rule | Condición para dejar de buscar |
-| Afirmación central | key claim | La que sostiene el libro |
-| Atribuida | attributed | Presentada como dicho de una fuente |
-| En disputa | disputed | Con fuentes que discrepan |
-| Alcance | scope | Qué entra y qué no |
-| Declaración de uso de IA | AI use statement | Registro de ayudas automáticas |
+| Variante | condition | Cada forma de trabajo que se compara |
+| Error sembrado | seeded error | Fallo introducido a propósito y anotado |
+| Trampa | decoy | Elemento correcto que puede parecer erróneo |
+| Cobertura | recall | Errores detectados entre los existentes |
+| Precisión | precision | Cambios correctos entre los hechos |
+| Puntuación a ciegas | blind scoring | Evaluación sin conocer el origen de cada salida |
+| Contrabalanceo | counterbalancing | Reparto cruzado de textos, personas y variantes |
+| Sesgo de automatización | automation bias | Confiar de más en lo que propone un sistema |
+| Coste de arranque | setup cost | Esfuerzo que se paga una sola vez |
+| Umbral de decisión | decision threshold | Resultado fijado de antemano que cambia la práctica |
 
 ## Evidencia y criterio de aceptación
 
-Entrega el dossier de investigación con fuentes evaluadas, trazabilidad, permisos y declaración de uso de IA.
+El artefacto es `experimento.md`. Debe cumplir:
 
-Lista de verificación:
-
-- Pregunta central, subpreguntas y plan.
-- Al menos quince fuentes evaluadas y clasificadas.
-- Trazabilidad hasta el punto exacto.
-- Cifras clave verificadas o marcadas.
-- Tabla de permisos.
-- Vacíos con impacto.
-- Declaración de uso de IA.
-- Prueba de dos minutos superada.
+- pregunta, variantes y decisión explícitas;
+- criterios y regla escritos antes de ejecutar;
+- material con clave y trampas;
+- ninguna persona repite un texto;
+- cuentas por variante, con casos graves descritos;
+- tiempo completo;
+- conclusión con alcance y fecha de revisión.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Faltan partes o no se puede rastrear. |
-| Suficiente | Partes completas y prueba superada en la mayoría. |
-| Sólido | Además, independencia de fuentes analizada, decisiones justificadas y prueba superada en todas. |
+| Insuficiente | Impresiones sobre una sola salida |
+| Suficiente | Tres variantes, criterios previos y cuentas comparables |
+| Sólido | Además puntuación ciega, reparto cruzado, análisis de cuáles errores y límites honrados |
 
 ## Límites
 
-El proyecto es un ejercicio de formación; no garantiza que el libro sea correcto ni publicable. No sustituye asesoramiento legal ni especializado. Los lavaderos, las personas, los documentos y las cifras del caso son inventados.
+Medir también cambia lo que se mide. Quien sabe que está en una prueba suele leer con más cuidado del que tendrá un viernes por la tarde con tres entregas pendientes, y ese exceso de atención afecta más a unas variantes que a otras. Por eso conviene, después de adoptar una práctica, seguir anotando durante el trabajo normal lo que se escapa y lo que se estropea: las erratas que avisa un lector, los cambios de sentido detectados en pruebas de imprenta, el tiempo real de una temporada. Si esas notas contradicen el experimento, creételas y vuelve a medir.
 
-Protege datos personales, consentimientos y derechos según la ley aplicable. Presenta las tablas con encabezados claros y añade texto alternativo a las imágenes. La inteligencia artificial puede ayudar en tareas delimitadas; no verifica por ti y su uso se declara.
+Tampoco compares una vez y cierres la conversación. Una prueba es un argumento, no una sentencia, y el equipo puede tener razones que no caben en la tabla para preferir otra forma de trabajar.
+
+Una prueba de este tamaño orienta una decisión local. No mide «la capacidad de la IA» ni la de una profesión, y no permite inferencias estadísticas. Para afirmaciones generales harían falta muchas más personas, textos y repeticiones, y alguien con formación en diseño experimental.
+
+Los errores sembrados no reproducen toda la dificultad de un original. En edición de fondo o en literatura, donde no hay una respuesta correcta conocida, el método se debilita mucho: allí puedes comparar valoraciones de lectores a ciegas, sabiendo que miden preferencias.
+
+Si la prueba usa textos ajenos o datos personales, aplica lo visto sobre derechos y privacidad. Medir el trabajo de personas puede estar regulado por la ley laboral o de datos; depende de la ley aplicable y esto no es asesoría legal.
+
+Sobre accesibilidad, comprueba que la forma de trabajo comparada sea utilizable por quien la va a usar. Marcas que solo se distinguen por color, paneles que un lector de pantalla no anuncia o una interfaz que obliga a usar el ratón pueden cambiar por completo el resultado para una persona concreta. Si el equipo es diverso, pruébalo con quienes lo componen y no supongas que la variante más rápida para uno lo es para todos.
+
+Y una cuestión ética: el resultado informa la decisión, no la toma. Que una forma sea más barata no dice si la editorial quiere trabajar así ni cómo repartir lo que se ahorre.
 
 ### Preguntas frecuentes
 
-**¿Puedo usar un libro hipotético?** Sí, con fuentes reales que puedas consultar; no inventes resultados como si fueran reales.
+**¿Cuántos errores hay que sembrar?** No hay un número mágico. Más casos dan cuentas menos frágiles, pero un texto lleno de fallos se corrige de otra manera. Procura que la densidad se parezca a la de tus originales y repite con otro texto.
 
-**¿Puedo reutilizar evidencias de clases anteriores?** Sí, y es lo esperado: protocolo, permisos, trazabilidad y hoja de verificación se integran, siempre que correspondan al mismo libro y estén actualizados.
+**¿Puedo puntuar con otra IA?** Puede ayudar a comparar contra la clave, pero sus juicios habría que verificarlos. Para contar errores sembrados basta una revisión atenta.
 
-**¿Puedo hacer el proyecto en equipo?** Sí. Acordad quién es responsable de cada subpregunta y de la versión final, un solo sistema de códigos y cómo resolver desacuerdos sobre el grado de apoyo.
+**¿Puedo reutilizar el material sembrado para la siguiente medición?** Solo con personas que no lo hayan visto. Conviene guardar varios juegos y anotar quién conoce cada uno. Con la herramienta puedes repetir el mismo material para comprobar si una versión nueva se comporta de otra manera, recordando que un texto publicado o compartido podría dejar de ser una prueba limpia.
 
-**¿Hace falta publicar el dossier?** No; es un documento de trabajo que puede contener datos que no deben circular.
+**¿Debo compartir el informe con la autora del libro?** Si la decisión afecta a cómo se trabajará su obra, sí, al menos un resumen claro: qué se probó, qué se decidió y qué revisión humana habrá. Permite que objete antes y no después.
 
-**¿Qué pasa si no hay quince fuentes?** Ajusta el tema o explica con evidencia la escasez; no rellenes con fuentes irrelevantes.
+**¿Y si nadie quiere ser cronometrado?** Que cada persona anote sus tiempos y entregue solo el total por variante, sin nombres cuando sea posible.
 
 ## Fuentes
 
-- International Fact-Checking Network, Código de principios. Qué respalda: transparencia de fuentes y correcciones. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
-- Organización Mundial de la Propiedad Intelectual, resumen del Convenio de Berna. Qué respalda: la protección automática de las obras. (oficial, consultada el 2026-12-26) https://www.wipo.int/treaties/en/ip/berne/summary_berne.html
-- Oral History Association, principios y buenas prácticas. Qué respalda: consentimiento informado en entrevistas. (oficial, consultada el 2026-12-26) https://oralhistory.org/best-practices/
-- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: preguntas, argumentos y evidencia. (sugerida, no consultada en esta versión)
+- NIST, *Artificial Intelligence Risk Management Framework* (AI RMF 1.0). Qué respalda: medir el desempeño en el contexto de uso antes de decidir (sugerida, no consultada en esta versión).
+- NIST, *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1). Qué respalda: la atención a la configuración entre personas y sistemas como fuente de riesgo (sugerida, no consultada en esta versión).
+- Raja Parasuraman y Victor Riley, «Humans and Automation: Use, Misuse, Disuse, Abuse», *Human Factors*, 1997. Qué respalda: la confianza excesiva o escasa en sistemas automáticos (sugerida, no consultada en esta versión).
+- Donald T. Campbell y Julian C. Stanley, *Experimental and Quasi-Experimental Designs for Research*. Qué respalda: las amenazas a una comparación, como el orden y el aprendizaje, y el contrabalanceo (sugerida, no consultada en esta versión).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: la norma contra la que se juzga un cambio de puntuación u ortografía (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Reúne Preguntas de investigación, Evaluación de fuentes, Dossier de documentación y Trazabilidad: de la nota al texto final. El paso siguiente es escribir: con el dossier a la vista, podrás afirmar con la seguridad que tus pruebas permiten y saber dónde volver cuando algo cambie.
+Esta clase recoge Corrección asistida y Edición asistida y las somete a comparación. Se relaciona con Evaluación y métricas de calidad editorial con IA, que amplía los criterios y la rúbrica, y con Registro de procedencia de intervenciones, que permite reconstruir qué hizo cada variante.
+
+Medir dice qué forma de trabajo conviene. No dice qué ocurrió en una obra concreta ya terminada. Para eso está Auditoría de obra asistida: cómo revisar hacia atrás un libro en cuyo proceso intervino la IA, contrastar lo que se declaró con lo que se hizo y proponer correcciones.
 
 ---
 
 <div align="center">
 
-**[← Clase 33.17](../../33/17/README.md) · [📘 Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.01 (otro bloque) →](../../34/01/README.md)**
+**[← Clase 33.17](../../33/17/README.md) · [📘 Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 33.19 →](../../33/19/README.md)**
 
-[⏮ Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 34 ⏭](../../../partes/34-psicologia-del-lector.md)
+[⏮ Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 34 ⏭](../../../partes/34-investigacion-y-documentacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

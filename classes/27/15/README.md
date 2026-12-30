@@ -1,376 +1,390 @@
 <div align="center">
 
-# 📗 Clase 27.15 — Calidad de metadatos y auditoría
+# 📗 Clase 27.15 — Metadatos de accesibilidad
 
-**Bloque 27 · Metadatos, identificadores y descubribilidad · clase 15 de 22**
+**Bloque 27 · Digital publishing, EPUB y accesibilidad · clase 15 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 27.14](../../27/14/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.16 →](../../27/16/README.md)**
+**[← Clase 27.14](../../27/14/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.16 →](../../27/16/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
 
 ## Antes de empezar
 
-Has construido fichas para tiendas, para distribución y para bibliotecas. Sabes qué es un identificador, cómo se valida un dígito de control y cómo se describe un producto en ONIX. Todo eso respondía a la pregunta «¿cómo se hace un dato?». Ahora la pregunta es otra: «¿cómo sé que los datos que ya existen están bien?».
+En las clases anteriores hiciste un libro más accesible: estructura, navegación, descripciones, contraste, ajustes. Ahora falta contarlo. Quien busca un libro no puede abrir cien archivos para saber si las imágenes tienen descripción o si hay una lista de páginas. Necesita que el libro lo diga, con un lenguaje que las tiendas, las bibliotecas y las aplicaciones puedan procesar y que una persona pueda leer. Eso son los metadatos de accesibilidad.
 
-El caso es inventado. La distribuidora Norte Libros ha recibido tres reclamaciones en un mes: un libro que llegó con otro contenido del que decía la ficha, una preventa anunciada para una fecha que ya había pasado y una biblioteca que no encontró un título por el nombre de su autora. Inés Robledo, responsable de catálogo, administra algo más de dos mil fichas. No puede revisarlas todas esta semana. Tampoco puede contestar «creo que están bien».
+El caso es inventado. Gabriel Ortiz publica un manual de cocina casera en EPUB. Encargó a un colaborador que «le pusiera los metadatos accesibles». El resultado declara que tiene texto alternativo, navegación estructurada, descripciones largas, audio sincronizado y conformidad con el nivel más alto. Teresa, una lectora ciega, lo compra confiando en eso. Las fotografías de los platos se anuncian como «imagen», no hay audio y los pasos de las recetas están en una sola columna de texto sin lista. Teresa pide su dinero de vuelta. Gabriel aprende que una etiqueta de accesibilidad es una promesa, y que se cumple o se rompe.
 
-Vas a producir `informe-auditoria.md`, un informe con la muestra revisada, los criterios, los errores hallados, sus causas probables y las acciones correctivas, con la hoja de revisión que lo respalda.
+Vas a producir `metadatos-accesibilidad.xml`, un bloque completo para tu EPUB, y `respaldo-metadatos.md`, donde cada valor declarado remite a una comprobación. Necesitas el libro y los registros de las clases anteriores.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir criterios de calidad operativos para campos concretos, con ejemplos de cumplimiento y fallo.
-2. Distinguir completitud, validez, exactitud, coherencia y actualidad, y saber cómo se comprueba cada una.
-3. Elegir una muestra adecuada a la pregunta y explicar qué no permite concluir.
-4. Registrar hallazgos de modo que otra persona pueda reproducirlos.
-5. Calcular indicadores sencillos sin atribuirles más precisión de la que tienen.
-6. Priorizar correcciones por gravedad y frecuencia y proponer una causa raíz.
-
-La auditoría que aprenderás es modesta a propósito: se puede hacer con una hoja de cálculo y paciencia. Lo que la hace seria no es el instrumento, sino que cada afirmación se pueda comprobar.
+1. Explicar para qué sirven los metadatos de accesibilidad y quién los lee.
+2. Distinguir modos de acceso, modos suficientes, características, peligros, resumen y conformidad.
+3. Elegir valores del vocabulario a partir del contenido real y de pruebas.
+4. Escribir un resumen claro que incluya lo que falta.
+5. Evitar la sobredeclaración y la omisión.
+6. Incorporar el bloque al paquete, validarlo y mantenerlo al día.
 
 ## Por qué importa
 
-Los errores de metadatos tienen una propiedad incómoda: casi nunca se ven desde dentro. Quien cargó la ficha la mira y reconoce lo que quiso escribir. El sistema la acepta porque el formato es correcto. El fallo aparece fuera, en la pantalla de un librero o en la búsqueda de un lector, y muchas veces nadie lo reporta: simplemente no compran o no encuentran.
+Los metadatos permiten que una persona decida antes de comprar o pedir en préstamo, que un servicio bibliotecario filtre y que una tienda muestre información comparable. Sin ellos, la accesibilidad que tu libro tenga se vuelve invisible. Con metadatos falsos, se vuelve dañina: quien confió pierde tiempo y dinero, y aprende a desconfiar de todas las etiquetas.
 
-Auditar es ir a buscar esos fallos antes de que los encuentre otro, y hacerlo de manera que la conclusión no dependa de la impresión de quien revisa. Además, una auditoría bien hecha cambia la conversación. «Las fichas están fatal» no permite decidir nada. «De cien fichas revisadas, dieciocho tenían la fecha contradictoria entre dos sistemas, y catorce de ellas provenían de la misma importación» permite actuar.
+La especificación de accesibilidad de EPUB exige, además, ciertos metadatos para que una publicación cumpla. Y el contexto normativo en varios países atiende a la información sobre accesibilidad de productos y servicios; el alcance depende de la ley aplicable y de la clase sobre normativa.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Criterios | Convierten la opinión en comprobación | Dos revisores llegan al mismo resultado |
-| Muestra | Permite estimar sin mirar todo | Ahorra tiempo y limita conclusiones |
-| Evidencia | Cada hallazgo apunta a una fuente | Hace corregible el error |
-| Causa raíz | Sitúa el origen en un proceso | Evita que el fallo vuelva |
-| Seguimiento | Se mide de nuevo | Comprueba que la corrección sirvió |
+| Modo de acceso | Qué sentidos pide el contenido | Anticipa si es legible para alguien |
+| Modo suficiente | Con qué combinación basta | Es la pregunta práctica del lector |
+| Características | Rasgos presentes: alternativas, navegación | Permiten filtrar |
+| Peligros | Destellos, movimiento, sonido | Protegen salud y comodidad |
+| Resumen | Explicación en lenguaje claro | Dice matices que las etiquetas no |
+| Conformidad | Estándar y evaluador | Solo vale con evaluación |
 
 ## La idea, paso a paso
 
-### Calidad significa adecuada para un uso
+### Qué es un metadato de accesibilidad y dónde vive
 
-Un dato no es bueno en abstracto. Es bueno para algo. El grosor del lomo es irrelevante para quien busca en un catálogo y decisivo para quien embala. La descripción de dos mil caracteres es útil en una tienda y sobra en un registro de almacén. Por eso la primera tarea de una auditoría es preguntar: ¿para qué se usan estos datos y quién sufre si fallan?
+Ya conoces los metadatos generales del libro: título, autoría, identificador, idioma. Los de **accesibilidad** informan de cómo se puede acceder al contenido. En un EPUB van en el documento del paquete, como propiedades dentro de la sección de metadatos, usando un vocabulario compartido que proviene en buena parte de un conjunto de términos ampliamente utilizado en la web, con prefijos reconocidos en la especificación.
 
-Con esa respuesta eliges los campos que revisarás y el nivel de exigencia. Inés responde que las reclamaciones vienen de tres usos: pedir el producto correcto, saber cuándo está disponible y encontrar el libro por su autoría. Su auditoría empezará por identificador, título, formato, fecha, disponibilidad y nombres. La materia y la descripción quedan para una segunda ronda, y lo dirá en el informe.
+No bastan en una ficha externa. La especificación indica que un registro vinculado, fuera del archivo, no cumple por sí solo el requisito de que la publicación sea localizable. Van dentro, y además puedes trasladarlos a los sistemas de distribución con los códigos que estos usen; el intercambio comercial de datos tiene sus propios formatos y listas, que debes verificar.
 
-**Contraejemplo.** Auditar «todos los campos de todas las fichas» suena riguroso y suele terminar en una hoja inmensa que nadie lee. Lo importante queda enterrado entre comas sobrantes.
+### Quién los lee
 
-### Las dimensiones de la calidad
+Cuatro tipos de lectores de metadatos conviene tener en la cabeza. La **persona** que busca un libro y lee un resumen o una ficha. La **tienda o biblioteca** que procesa los valores para filtrar. La **aplicación de lectura** que puede mostrar un aviso. Y tu **propio equipo**, que los usa para saber qué se hizo y qué falta. Cada uno necesita una cosa distinta: la máquina, valores exactos; la persona, frases claras.
 
-Conviene separar propiedades que se comprueban de modos distintos.
+### Modos de acceso
 
-La **validez** pregunta si el valor tiene la forma permitida: un ISBN de trece dígitos con dígito de control correcto, una fecha que existe, un código que está en la lista. Se puede automatizar casi por completo.
+El **modo de acceso** describe por qué sentidos o sistemas se percibe el contenido original. Los valores más usados son textual, visual, auditivo y táctil. El vocabulario incluye además indicaciones para información que solo aparece en imágenes: texto en lo visual, gráficos, diagramas, fórmulas, notación musical, dependencia del color.
 
-La **completitud** pregunta si están los campos que el uso exige. Un campo vacío es visible; uno relleno con «sin datos», «ver web» o un punto es un vacío disfrazado, y hay que contarlo como tal.
+Se declaran los modos que el contenido exige tal como está. Una novela sin imágenes informativas es textual. Un manual con fotografías que muestran pasos tiene modo textual y visual. Un álbum ilustrado depende mucho de lo visual. Que exista una descripción no borra que el original sea visual: el modo de acceso describe el material, no tu intención.
 
-La **coherencia** pregunta si los valores no se contradicen, dentro de una ficha y entre sistemas: dos fechas distintas, un formato electrónico con peso, una edición segunda sin fecha posterior a la primera.
+### Modos suficientes
 
-La **exactitud** pregunta si el dato corresponde a la realidad. Exige mirar el libro, el archivo o el contrato. Una fecha puede ser válida, completa y coherente en todos los sistemas, y falsa, porque todos la copiaron del mismo error.
+El **modo de acceso suficiente** responde a la pregunta que más interesa: ¿con qué basta para leer todo lo esencial? Se expresa como un conjunto de modos, y puede haber varios conjuntos. Si las imágenes tienen descripciones completas, entonces «textual» basta, además de «textual y visual». Si no las tienen, solo la combinación con lo visual es suficiente.
 
-La **actualidad** pregunta si el dato sigue siendo cierto. La disponibilidad de ayer no es la de hoy.
+Fíjate en el detalle: declarar que lo textual basta es una afirmación muy fuerte. Significa que una persona que no ve ni oye nada salvo el texto, por ejemplo con línea braille, puede obtener todo lo esencial. Si falta una sola descripción de un diagrama esencial, no es verdad.
 
-![Cuatro niveles de comprobación desde la forma del dato hasta su correspondencia con el libro real](../../../assets/diagramas/clases/27-15-3.svg)
+![Comparación entre modo de acceso, que dice qué sentidos pide el contenido original, y modo suficiente, que dice con cuáles basta para leerlo](../../../assets/diagramas/clases/27-15-1.svg)
 
-La figura apila cuatro de esas propiedades desde la que se comprueba con una regla hasta la que exige contrastar con el objeto. Sostiene que cada nivel superior cuesta más y aporta algo que los inferiores no pueden dar: una ficha puede superar los tres primeros y seguir siendo falsa. No vale como orden rígido de trabajo, porque a veces un fallo de exactitud se descubre antes por una reclamación que por una regla, y la actualidad atraviesa todas las capas.
+La comparación separa dos preguntas que se confunden. Sostiene que el modo de acceso describe el objeto y el modo suficiente describe las rutas posibles. No vale para juzgar la calidad de las rutas: declarar suficiente lo textual no garantiza que las descripciones sean buenas, y eso se comprueba con la clase sobre texto alternativo y con personas.
 
-### De la propiedad al criterio
+### Características
 
-Un **criterio** es una regla concreta que permite decir «cumple» o «no cumple». «Fecha correcta» no es un criterio. «La fecha de publicación tiene formato año, mes y día, existe en el calendario y coincide con la de la ficha maestra» sí lo es.
+Las **características de accesibilidad** son los rasgos que ayudan. El vocabulario es amplio y conviene agruparlo por función. De estructura y navegación: tabla de contenido, lista de páginas, marcas de salto de página, navegación estructurada, orden de lectura, índice, anotaciones, PDF etiquetado cuando aplica. De adaptación: texto alternativo, descripción larga, transcripción, audiodescripción, subtítulos, lengua de señas, descripción de fórmulas. De control de la presentación: transformabilidad de la presentación, que indica que el lector puede cambiar el aspecto del texto; texto sincronizado con audio; control de tiempos. De marcado especializado: MathML y otros. De claridad: alto contraste, letra grande. También existen valores especiales como «ninguno» y «desconocido».
 
-Cada criterio útil declara cinco cosas: el campo, la regla, la fuente contra la que se compara, la gravedad y qué hacer cuando no se puede comprobar. Esta última evita un error habitual: marcar como correcto lo que no se ha podido verificar. Si no tienes el ejemplar para comprobar el número de páginas, el resultado es «no comprobable», no «cumple».
+Dos términos confunden. La **lista de páginas** permite navegar a una página impresa y tiene su valor de navegación por página. Las **marcas de salto de página** son los puntos del texto; antes se usaba un nombre relacionado con números de página impresos, que hoy es sinónimo y no el preferido. No los intercambies: tener marcas no es lo mismo que ofrecer la lista.
 
-Ejemplos de la hoja de Inés:
+Cada característica que declaras es una afirmación verificable. «Texto alternativo» significa que las imágenes informativas lo tienen, no que alguna lo tiene. «Navegación estructurada» significa encabezados y estructuras usables, no una tabla de contenido sola. «Transformabilidad» significa que la persona puede cambiar tipografía, colores y espaciado, y eso lo prueba la clase sobre dislexia y baja visión.
 
-- ISBN: trece dígitos, dígito de control correcto y asociado al mismo título en la ficha maestra. Gravedad alta.
-- Autoría: la forma coincide con la preferida registrada; las variantes se anotan aparte. Gravedad media.
-- Disponibilidad: coincide con la existencia real del almacén en la fecha de revisión. Gravedad alta.
-- Descripción: no está vacía, no contiene precios ni fechas caducas y habla de este libro. Gravedad baja en esta ronda.
+### Peligros
 
-### Error o decisión
+La propiedad de **peligros** informa de contenido que puede causar problemas: destellos, simulación de movimiento, sonido. Puedes declarar que hay un peligro, que no lo hay, o que no lo sabes, para cada tipo, o usar «ninguno» o «desconocido» como valor global, que no se combina con otros. Que un libro sea de texto no te autoriza a escribir «ninguno» sin mirar: si tiene un GIF que parpadea o un vídeo incrustado, hay que evaluarlo. Si de verdad no has podido comprobarlo, «desconocido» es la respuesta honesta.
 
-No todo lo que sorprende es un error. Una descripción distinta en dos canales puede ser una adaptación deliberada. Un subtítulo ausente en un sistema que no tiene ese campo es una pérdida conocida. Un precio diferente en otro país es una política.
+### El resumen de accesibilidad
 
-Para separarlos necesitas un sitio donde las decisiones estén escritas: la tabla de equivalencias y el registro de cambios que aprendiste a mantener. Si la diferencia está explicada allí, es una decisión. Si no está, es un hallazgo, y la respuesta puede ser corregir el dato o documentar la decisión. Ambas cierran el hallazgo; callar no.
+El **resumen** es un texto para personas. Explica lo que los valores no dicen: qué tipo de descripciones hay, qué falta, qué se probó y cómo informar de problemas. Un buen resumen es breve, concreto, en lenguaje claro y en el idioma del libro. Evita siglas y elogios.
 
-**Ejemplo.** Inés ve que un libro aparece como de 208 páginas en la distribuidora y 224 en la editorial. Antes de marcar error pregunta el criterio: una cuenta páginas numeradas y la otra todas las del interior. No hay dato falso, hay un criterio no compartido. El hallazgo es real, pero es de proceso: hay que acordar qué se cuenta.
+Malo: «Este libro cumple los más altos estándares de accesibilidad». Mejor: «Las recetas tienen encabezados y listas navegables. Las fotografías de los pasos tienen descripción; las tres láminas decorativas están marcadas como tales. No hay audio. Pendiente: la tabla de equivalencias no se ha probado con línea braille. Escribe a la editorial si encuentras una barrera».
 
-### La muestra
+No repitas en el resumen la cadena de valores: aprovecha para aportar matiz. Y actualízalo cuando cambie el libro.
 
-Revisar dos mil fichas a mano llevaría semanas. Una **muestra** es un subconjunto que se revisa para aprender algo del conjunto. Cómo la elijas decide qué puedes afirmar.
+### Conformidad y evaluación
 
-Una **muestra aleatoria** da a cada ficha la misma posibilidad de salir; con una hoja de cálculo basta asignar un número al azar y ordenar. Sirve para estimar la proporción general de fallos. Una **muestra dirigida** elige las fichas donde sospechas problemas: las importadas en cierta fecha, las reclamadas, las de un sello. Sirve para encontrar errores y entender sus causas, pero no para decir qué porcentaje del catálogo falla.
+Si la publicación cumple un estándar y alguien la evaluó, se declara con un metadato de conformidad, que tiene una forma fija, del tipo «EPUB Accessibility 1.1 - WCAG 2.2 Level AA», y se indica quién la evaluó. Se pueden añadir credenciales, fecha y enlace al informe. Si no la evaluaste o no cumple, no declares conformidad; los demás metadatos siguen siendo útiles y obligatorios para quien quiera cumplir los requisitos de descubrimiento.
 
-Las dos son legítimas si no se confunden. Inés toma cien fichas al azar para medir y, aparte, las veinte relacionadas con las reclamaciones para diagnosticar. No las suma.
+Atención a la evolución: la versión 1.1 de la especificación es la recomendación consultada, y hay un borrador posterior que cambia, entre otras cosas, qué metadatos de modo son obligatorios o recomendados. Antes de fijar la plantilla de tu editorial, comprueba cuál versión está vigente.
 
-**Cuánto es suficiente.** Depende de la precisión que necesites y de lo raro que sea el fallo. Una muestra pequeña detecta bien lo frecuente y puede no ver un error grave que ocurre en una de cada quinientas fichas. Si algo así sería intolerable, por ejemplo un ISBN equivocado, no confíes en la muestra: revisa todo el catálogo con una regla automática.
+### Qué exige la versión consultada
 
-### Registrar los hallazgos
+En la versión 1.1, los metadatos obligatorios para todas las publicaciones son el modo de acceso, las características y los peligros. Se recomiendan el resumen y los modos suficientes. Recomendado no significa opcional en tu casa: si puedes declararlos con respaldo, hazlo, porque son los que más ayudan a decidir.
 
-Cada hallazgo es una fila con: identificador de la ficha, campo, criterio incumplido, valor encontrado, valor esperado, fuente con la que se comprobó, gravedad, quién revisó y cuándo. Con eso otra persona puede verificarlo sin preguntarte.
+### Cómo se escribe en el paquete
 
-Evita dos costumbres. La primera, corregir mientras revisas: destruyes la evidencia y ya no puedes contar ni buscar la causa. Primero se registra, después se corrige. La segunda, escribir juicios en lugar de hechos: «ficha descuidada» no se puede arreglar; «el campo autor contiene el nombre de la traductora» sí.
+Un ejemplo ficticio para un manual con fotografías descritas:
 
-Guarda además una copia de los datos tal como estaban al empezar, con su fecha. Si el catálogo cambia durante la auditoría, sabrás de qué versión hablas.
+```xml
+<meta property="schema:accessMode">textual</meta>
+<meta property="schema:accessMode">visual</meta>
+<meta property="schema:accessModeSufficient">textual,visual</meta>
+<meta property="schema:accessModeSufficient">textual</meta>
+<meta property="schema:accessibilityFeature">alternativeText</meta>
+<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+<meta property="schema:accessibilityFeature">tableOfContents</meta>
+<meta property="schema:accessibilityFeature">displayTransformability</meta>
+<meta property="schema:accessibilityHazard">none</meta>
+<meta property="schema:accessibilitySummary">Recetas con
+encabezados y listas; fotografías de pasos descritas.</meta>
+```
 
-### Indicadores sencillos
+Cada línea tiene respaldo: hay modo visual porque las fotos existen; basta lo textual porque todas las informativas están descritas y se comprobó; el peligro es ninguno porque se revisó que no hay movimiento ni sonido; la transformabilidad porque se probó en dos aplicaciones. Si alguna de esas comprobaciones falla, se quita la línea correspondiente.
 
-Con las filas puedes calcular proporciones. La **proporción de fichas con al menos un fallo** indica cuántos libros están afectados. La **proporción de cumplimiento por criterio** indica qué regla falla más. La **tasa de no comprobables** indica lo que no sabes.
+### De la prueba al metadato
 
-**Ejemplo ficticio.** De cien fichas al azar, 23 tienen al menos un fallo. Por criterio: fecha, 14; autoría, 9; disponibilidad, 6; ISBN, 1. La suma supera 23 porque varias fichas fallan en más de un campo. Siete disponibilidades no se pudieron comprobar. Inés escribe: «23 de 100 fichas revisadas presentan algún fallo en los campos auditados». No escribe «el 23 por ciento del catálogo está mal»: la muestra estima, con un margen que no conviene ocultar, y solo sobre los campos revisados.
+El orden correcto es inventariar, comprobar, declarar. Nunca al revés. Si escribes los valores antes, tu cabeza buscará confirmarlos. Haz el inventario del contenido; para cada rasgo, apunta la prueba: «imágenes informativas, 14, con alternativa revisada, sesión del 3 de marzo»; elige valores; redacta el resumen; insértalo; valida.
 
-Un indicador único de calidad, del tipo «puntuación 87», resume y esconde. Si lo usas, acompáñalo siempre del desglose, porque diez descripciones cortas y un ISBN erróneo no son equivalentes.
+![Secuencia de seis pasos: inventariar el contenido, comprobar cada rasgo, escoger valores, redactar el resumen, escribir en el paquete y validar](../../../assets/diagramas/clases/27-15-2.svg)
 
-### Priorizar
+El flujo pone la comprobación antes de la elección de valores. La conclusión es que un metadato sin prueba es una suposición, y el proceso deja registro de dónde vino cada afirmación. No vale como trámite único: cada nueva versión del libro pide repetir los pasos afectados.
 
-![Cuatro cuadrantes que cruzan gravedad del error con su frecuencia para ordenar las correcciones](../../../assets/diagramas/clases/27-15-2.svg)
+### Sobredeclarar, omitir y decir lo que falta
 
-El cuadro ordena las correcciones cruzando cuánto daña un error y cuántas veces aparece. Sostiene que lo grave va primero aunque sea raro, y que lo frecuente pide actuar sobre el proceso aunque sea leve. Deja de valer cuando hay dependencias: a veces un error leve, como un formato de fecha mal interpretado, es la causa de uno grave, y hay que arreglarlo antes. También cambia con el momento: antes de un lanzamiento, los campos de ese libro suben de prioridad.
+![Cuatro cuadrantes que cruzan lo que se declara con lo que el libro tiene, mostrando cuándo se informa bien, se omite o se miente](../../../assets/diagramas/clases/27-15-3.svg)
 
-Gravedad se define por el efecto: impide vender o entrega otra cosa; cobra mal; promete una fecha falsa; reduce la visibilidad; afea. Escribe la escala antes de revisar para que no se decida según el humor.
+La matriz muestra cuatro situaciones. La peor, con diferencia, es declarar lo que no está: la persona confía y es engañada. La segunda mala es tener algo y no decirlo: se pierde visibilidad y quien lo necesitaba no lo encuentra. La que muchas editoriales olvidan es la cuarta: decir con claridad que algo falta. Sostiene que la honestidad incluye las carencias. No vale como excusa para publicar con barreras: informar de una falta no la arregla.
 
-### La causa raíz
+Errores de sobredeclaración típicos: declarar descripciones largas porque hay pies de figura; declarar texto alternativo cuando hay una alternativa en cada imagen pero vacía de contenido; declarar navegación estructurada cuando los títulos son párrafos agrandados; declarar contraste alto porque el diseño se ve bien; declarar conformidad porque el validador no dio errores.
 
-Si catorce fechas fallan del mismo modo, hay un proceso produciéndolas. Para encontrarlo, pregunta por qué varias veces y comprueba cada respuesta. ¿Por qué la fecha difiere? Porque el sistema de la distribuidora muestra día y mes cambiados. ¿Por qué? Porque una importación leyó las fechas en otro orden. ¿Por qué? Porque la hoja de origen no fijaba el formato. La acción correctiva no es arreglar catorce fichas: es exigir un formato inequívoco en la importación y añadir una comprobación que rechace lo dudoso.
+### Metadatos para otros formatos y canales
 
-No te quedes con «error humano». Las personas se equivocan siempre; la pregunta es qué permitió que la equivocación llegara al catálogo sin que nada la detuviera.
+Los PDF tienen sus propios campos y propiedades, como el etiquetado y el idioma, y algunos sistemas comerciales usan formatos de intercambio con listas de códigos para describir la accesibilidad. Los audiolibros tienen metadatos propios. La regla común es la misma: declarar solo lo que se probó en el formato que se entrega. No copies los metadatos del EPUB al audiolibro, porque no describen el mismo objeto. Cuando tu distribuidor pida una ficha, mira cómo traduce cada valor, porque algunos campos se muestran a la persona lectora y otros se pierden.
 
-### Corregir y comprobar
+### Mantener los metadatos vivos
 
-La corrección sigue el orden que ya conoces: se arregla la fuente maestra y desde ella se propagan los canales. Después se mira el destino. Una corrección enviada no es una corrección aplicada. Algunos sistemas conservan el dato antiguo, o una fuente de terceros lo vuelve a imponer.
+Un libro cambia: se corrigen erratas, se añaden láminas, se sustituye una fuente. Cualquier cambio puede invalidar una afirmación. Incluye en tu flujo una comprobación por versión y conserva el informe asociado. Guarda la fecha de evaluación. Si recibes un aviso de una persona lectora, investiga, corrige o actualiza el resumen, y responde.
 
-Cierra el ciclo midiendo de nuevo: una muestra nueva, con los mismos criterios, pasado un tiempo razonable. Si la proporción no baja, la causa no era la que creías.
+### Elegir valores según el tipo de libro
 
-![Ciclo de cinco pasos: definir criterios, tomar muestra, revisar, analizar causas y corregir, para volver a definir](../../../assets/diagramas/clases/27-15-1.svg)
+Para una novela de texto sin imágenes informativas, el perfil habitual es modo textual, suficiente textual, características de navegación y transformabilidad, y peligros revisados. No declares texto alternativo «porque sí» si no hay imágenes que lo necesiten; la ausencia de imágenes no es una característica.
 
-El ciclo muestra la auditoría como algo que vuelve a empezar, con criterios que se afinan tras cada vuelta. Sostiene que el producto de una auditoría no es solo una lista de errores, sino una mejora del proceso. No implica revisar sin parar: la frecuencia se decide según el volumen de cambios y el riesgo, y un catálogo pequeño y estable puede necesitar una revisión anual y controles automáticos entre medias.
+Para un manual con fotografías descritas, textual y visual como modos; suficiente textual solo si las descripciones cubren lo esencial; alternativa textual, y descripción larga si la hay.
 
-### Comprobaciones que puede hacer una máquina
+Para un libro de diseño fijo con ilustraciones, modos textual y visual; suficiente probablemente solo la combinación, salvo que las descripciones y el orden lo permitan de verdad; transformabilidad casi nunca.
 
-Muchas reglas de validez y coherencia se automatizan con fórmulas: longitud y dígito de control del ISBN, fechas posibles, precio con moneda, presencia de campos obligatorios, ISBN repetidos entre fichas distintas, títulos idénticos con identificadores diferentes. En un feed ONIX, además, existe la validación contra el esquema, que comprueba la estructura.
+Para un libro con fórmulas, modos textual y quizá «fórmula en lo visual» si son imágenes; si usas marcado matemático y lo probaste, la característica correspondiente.
 
-Recuerda el límite: la validación aprueba un archivo perfectamente formado con un precio equivocado. Las máquinas descartan lo imposible; las personas comprueban lo falso. Y una regla automática mal escrita produce falsas alarmas que enseñan a ignorar las alarmas, así que pruébala primero con casos que sabes correctos e incorrectos.
+Para un libro con vídeo, modos textual, visual y auditivo; transcripción y subtítulos si existen; y una revisión de peligros más cuidadosa.
 
-### Dos revisores
+### Cómo leer un metadato ajeno con sentido crítico
 
-Si dos personas revisan la misma ficha y no coinciden, el problema suele estar en el criterio. Antes de repartir el trabajo, haz que ambas revisen las mismas diez fichas y comparen. Cada desacuerdo se resuelve reescribiendo la regla, no votando. Es la forma más barata de mejorar una auditoría.
+Como editor o bibliotecario vas a encontrar declaraciones de otros. Lee con preguntas: ¿hay evaluador y fecha?, ¿el resumen dice algo concreto?, ¿declara muchas características y ningún pendiente?, ¿coincide con lo que ves al abrir el libro? Una lista larga de rasgos sin resumen ni evaluador no es prueba. Comprueba una muestra: tres imágenes, una tabla, los encabezados. Si la muestra contradice la etiqueta, desconfía del resto e infórmalo al proveedor con ejemplos.
 
-### Comparar canales: emparejar antes de juzgar
+### El caso de las características que dependen del lector
 
-Muchas auditorías consisten en contrastar dos listas, por ejemplo la ficha maestra y la exportación de un distribuidor. Antes de decir que algo difiere, hay que **emparejar**: saber qué fila de una corresponde a qué fila de la otra. La llave natural es el ISBN. Si un lado no lo tiene o lo tiene mal, el emparejamiento falla y el libro parece faltar en una lista y sobrar en la otra.
+Algunas declaraciones dependen de cómo se comporte la aplicación. La transformabilidad es la más clara: tú puedes dejar el estilo libre, pero una aplicación puede no ofrecer ajuste alguno. Lo honesto es declarar lo que tu archivo permite y explicar en el resumen en qué aplicaciones lo comprobaste, sin prometer que todas se comporten igual. Algo parecido sucede con el marcado matemático o la narración sincronizada, cuyo soporte es desigual.
 
-Por eso el primer resultado de la comparación son tres grupos: fichas presentes en ambas, solo en la maestra y solo en el destino. Cada grupo cuenta una historia distinta. Las que solo están en la maestra quizá nunca se enviaron o se rechazaron. Las que solo están en el destino pueden ser libros descatalogados que nadie dio de baja, o fichas creadas a mano por un tercero, o un ISBN mal escrito. Revisa esos dos grupos antes de comparar campo a campo, porque un ISBN equivocado explica de golpe dos anomalías.
+### Traducir el vocabulario a lenguaje de persona
 
-No emparejes por título si puedes evitarlo. Dos ediciones de la misma obra comparten título y son productos distintos; una diferencia de tildes o de subtítulo separa lo que es igual. Cuando no haya más remedio, usa el título junto con autoría y formato, marca el emparejamiento como dudoso y confírmalo a mano.
+Un valor como «displayTransformability» no significa nada para la mayoría de la gente. Si tienes una ficha web o una página del libro, traduce cada valor a una frase: «puedes cambiar el tamaño, la fuente y los colores», «tiene un índice navegable», «las imágenes tienen descripción», «no contiene sonidos ni destellos». Hay guías de la comunidad sobre cómo presentar estos metadatos a los lectores; consulta la vigente si tu tienda te deja mostrar información propia. La traducción debe conservar la precisión: no conviertas «algunas imágenes descritas» en «imágenes descritas».
 
-Después de emparejar, compara valores normalizados: mismos espacios, mismo formato de fecha, misma unidad. Si no, la lista de diferencias se llena de ruido, como «24 cm» frente a «240 mm», y las verdaderas se pierden. Guarda el valor original junto al normalizado, porque el original es la evidencia.
+### Conformidad autodeclarada y evaluación externa
 
-### Estratos: asegurar que ningún grupo quede fuera
+Puedes evaluar tú y decirlo. Lo que no debes hacer es presentar esa evaluación como si la hubiera hecho un organismo independiente. El metadato de evaluador sirve precisamente para que quien lee sepa de quién proviene la afirmación y decida cuánto confiar. Si contratas una revisión externa, anota su nombre, fecha e informe, y conserva la versión del libro que evaluaron: un informe sobre la primera edición no certifica la tercera.
 
-Un catálogo no es homogéneo. Los libros electrónicos tienen campos que los impresos no, las novedades cambian más que el fondo antiguo y un sello puede usar una plantilla distinta. Si tomas cien fichas al azar y el catálogo tiene solo un tres por ciento de audiolibros, quizá salgan dos o ninguno.
+Además, evaluar no es aprobar en bloque. El informe puede concluir que se cumple en todo salvo en un punto. En ese caso no declares conformidad hasta resolverlo, y di en el resumen cuál es. Es tentador redondear; quien encuentra el fallo dejará de creer en el resto.
 
-El **muestreo estratificado** divide el catálogo en grupos, llamados estratos, y toma fichas al azar dentro de cada uno. Así sabes algo de todos. A cambio, ya no puedes promediar sin más: si elegiste a propósito muchas fichas de un grupo pequeño, el total debe ponderar cada estrato según su peso real. Para una auditoría sencilla basta presentar los resultados por estrato, sin sumar.
+### Cuando hay varias ediciones del mismo título
 
-### Auditar campos de texto
+Una editorial puede vender el mismo libro como EPUB fluido, PDF y edición de diseño fijo. Cada archivo necesita su propia descripción, porque lo que se puede hacer con uno no se puede hacer con otro. El fluido quizá permite cambiar la letra; el PDF la mantiene y puede estar etiquetado; el de diseño fijo conserva la maqueta y tal vez no deje ajustar nada. Si la ficha del catálogo mezcla los rasgos de los tres, una persona puede comprar la edición que no le sirve creyendo que tiene lo de la otra. Separa los perfiles, y si la tienda solo permite uno, describe el archivo que realmente se entrega.
 
-Los códigos y las fechas se comprueban con reglas; los textos exigen juicio, y el juicio necesita preguntas fijas. Para una descripción: ¿habla de este libro y no de otro?, ¿menciona algo que ya no es cierto, como un precio o una fecha?, ¿promete un contenido que el índice no tiene?, ¿conserva restos de formato o caracteres mal convertidos?, ¿está en el idioma que declara la ficha?
+Lo mismo con las traducciones y reediciones: las descripciones de imágenes se traducen y se revisan, no se presumen. Una alternativa que quedó en el idioma original convierte una característica declarada en una promesa incumplida para el lector de la traducción.
 
-Las palabras clave se revisan contra las reglas del canal que anotaste con su fecha y contra el libro. La materia se revisa preguntando si alguien que busca ese tema quedaría satisfecho al abrir el libro. Ninguna de estas preguntas produce un sí o no perfecto. Puedes mejorar la consistencia con una escala de tres valores, cumple, dudoso, no cumple, y con un ejemplo escrito de cada uno. El valor «dudoso» se discute y alimenta los ejemplos.
+### Errores de sintaxis que invalidan la buena intención
 
-### El coste de no encontrar y el de revisar
+Los valores se escriben exactamente como están en el vocabulario, con sus mayúsculas internas. Una palabra traducida al español, un espacio de más o un prefijo mal puesto hacen que la máquina no lo reconozca aunque una persona lo entienda. El resumen, en cambio, va en tu lengua. Comprueba también que no haya dos propiedades que se contradigan, como «ninguno» junto a un peligro concreto en la misma lista. El validador detecta errores de estructura y la herramienta de accesibilidad señala metadatos ausentes, pero ninguna sabe si el valor es verdad.
 
-Toda auditoría tiene un presupuesto, aunque no se escriba. Antes de empezar, estima cuántos minutos cuesta revisar una ficha con sus fuentes, probando con cinco. Si son seis minutos, cien fichas son diez horas. Esa cuenta te obliga a elegir: menos campos, muestra menor o más revisores.
+### Quién firma y quién responde
 
-El otro lado es el daño. Un error que obliga a retirar ejemplares o a devolver dinero justifica revisar el cien por cien de ese campo. Un error estético no justifica diez horas. Decir explícitamente por qué se revisa lo que se revisa protege a quien audita cuando más tarde aparezca un fallo en un campo que quedó fuera.
+En una editorial pequeña, alguien tiene que ser responsable de lo declarado. No el colaborador que copia una plantilla, sino quien conoce las pruebas. Conviene un proceso simple: producción propone, quien evalúa confirma y la edición aprueba, con una línea en el registro de versiones. Cuando un aviso de un lector llegue, esa cadena permite responder con rapidez y saber qué revisar. También ayuda a no heredar metadatos de un libro anterior, que es una fuente frecuente de falsedades involuntarias cuando se usa un archivo como plantilla.
 
-### Contar al equipo lo encontrado
+### Tres perfiles de libro, de principio a fin
 
-Un informe de auditoría se lee mal cuando parece una acusación. Separa hechos, causas y propuestas. No nombres a personas como origen de los errores: nombra pasos del proceso. Empieza por lo que hay que hacer esta semana, indica quién y cuándo, y deja el detalle en un anexo. Si algo no se pudo comprobar, dilo al principio, no en una nota final.
+Para ver cómo cambian las decisiones, sigue tres casos ficticios. El primero es una **novela** sin imágenes, con capítulos y una tabla de contenido. Se revisa que los títulos sean encabezados y que los ajustes de fuente funcionen. El bloque declara modo textual, suficiente textual, navegación estructurada, tabla de contenido y transformabilidad, sin peligros. El resumen puede ser muy breve: capítulos navegables, sin imágenes que describir, ajustes probados en dos aplicaciones.
 
-### La línea base y la tendencia
+El segundo es un **recetario** con fotografías. La pregunta decisiva es si las fotos aportan algo que el texto no diga. Si en una receta la única pista del punto de cocción es la foto, la descripción tiene que entregarla; si no, lo textual no basta y el suficiente textual no puede declararse. Aquí el inventario vale más que cualquier plantilla: una sola foto esencial sin describir cambia la respuesta.
 
-La primera auditoría no dice si estás mejor o peor: dice cómo estás. Ese primer resultado es tu **línea base**, y solo tiene valor futuro si guardas con él los criterios exactos, la forma de elegir la muestra y la fecha. Si en la segunda ronda cambias una regla, por ejemplo aceptas iniciales en los nombres cuando antes las rechazabas, la mejora aparente puede ser solo un cambio de vara.
+El tercero es un **libro de texto** con diagramas, una fórmula en imagen y un vídeo corto. Los modos de acceso son textual, visual y auditivo, y puede declararse además que hay fórmulas y diagramas presentes en forma visual. El suficiente textual solo se sostiene si cada diagrama tiene una descripción completa, la fórmula está verbalizada o marcada como matemática probada y el vídeo tiene transcripción que incluya lo que se ve. Basta una pieza sin equivalente para retirar esa afirmación y explicarlo en el resumen.
 
-Cuando tengas que modificar un criterio, hazlo y dilo. Una opción es calcular la segunda ronda de las dos maneras, con la regla antigua y con la nueva, para separar lo que mejoró el proceso de lo que cambió la definición. Con muestras pequeñas, además, las proporciones suben y bajan por azar. Pasar de 23 fichas con fallos a 19 sobre cien no demuestra por sí solo una mejora. Mira primero si el fallo concreto que atacaste ha desaparecido, que es una señal mucho más clara que el total.
+### Escribir el resumen con un método
 
-Anota también lo que pasó entre medias: una migración de sistema, una campaña con muchas altas, una persona nueva en el equipo. Sin ese contexto, dentro de un año nadie sabrá por qué la cifra de marzo fue tan distinta de la de febrero.
+Si el resumen te cuesta, sigue cuatro frases en este orden. Primera, qué se puede hacer: navegar por capítulos, consultar notas, ajustar el texto. Segunda, qué tiene de no textual y cómo se ofrece: descripciones, transcripciones, fórmulas. Tercera, qué falta o no se ha comprobado. Cuarta, cómo avisar de un problema y, si existe, dónde está el informe.
 
-### Cuándo auditar
+Después haz la prueba de la persona: pídele a alguien que lea el resumen y diga si compraría o pediría prestado el libro y qué dudas le quedan. Si la duda es «¿puedo consultar las tablas?», y el resumen no lo dice, falta una frase. Si no entiende una palabra, sustitúyela. Un resumen de ochenta palabras concreto vale más que uno de trescientas lleno de adjetivos.
 
-Hay momentos en que revisar rinde más que en otros. Antes de un lanzamiento, los campos de esos títulos. Antes y después de cambiar de sistema o de distribuidor, porque las importaciones son donde nacen muchos errores masivos. Cuando cambia un estándar o una lista de códigos que usas. Cuando se acumulan reclamaciones sobre un mismo campo. Y, al margen de todo, con una periodicidad fijada de antemano, para que la calidad no dependa de que alguien se queje.
+### El inventario como base de la declaración
 
-Una auditoría previa a una migración merece una mención. Si trasladas datos sucios a un sistema nuevo, el sistema nuevo los heredará con apariencia de recién estrenados, y ya no podrás distinguir qué error venía de antes y cuál introdujo el traslado. Mide antes, traslada, mide después con los mismos criterios.
+El inventario es la parte que más se salta y la que más errores evita. Hazlo como una tabla con una fila por tipo de contenido y cuatro columnas: cuántos hay, qué alternativa o rasgo tienen, cómo se comprobó y qué queda pendiente. En el caso del manual de cocina ficticio: fotografías informativas, veinticuatro, todas descritas, revisadas una por una escuchándolas, ninguna pendiente; fotografías de ambiente, seis, marcadas como decorativas, comprobadas en el marcado; tablas, una, con cabeceras, recorrida con lector de pantalla, pendiente la prueba en braille; audio y vídeo, ninguno, comprobado en el manifiesto del paquete.
+
+El manifiesto es una buena fuente para no olvidar nada: lista todos los recursos del libro, incluidas las imágenes, las fuentes y los archivos de sonido. Comparar esa lista con tu inventario descubre el vídeo que alguien añadió en una revisión o la imagen huérfana que nadie describió. También conviene abrir las hojas de estilo y mirar si hay animaciones declaradas, porque no aparecen como archivo aparte.
+
+Cuando el inventario esté completo, cada valor del bloque se deduce casi solo, y la discusión sobre qué declarar se vuelve breve: o hay evidencia en una fila o no la hay.
+
+### Qué hacer cuando el plazo no permite comprobar
+
+A veces el libro sale antes de que puedas revisar todo. No rellenes para cumplir. Declara lo que sí se comprobó, usa el valor de desconocido donde el vocabulario lo admite, escribe en el resumen qué está sin revisar y fija una fecha para completarlo. Si la publicación necesita cumplir un requisito legal o contractual, lleva ese hecho a quien decide antes de publicar, con la lista de pendientes en la mano, en lugar de ocultarlo dentro de una etiqueta. La decisión de publicar con carencias es editorial y debe quedar registrada; la de mentir en los metadatos no es una opción.
+
+### Versiones de la ficha y coherencia entre canales
+
+El mismo libro suele describirse en varios sitios: el archivo, el catálogo de la editorial, la tienda, el catálogo de la biblioteca y a veces un formulario del distribuidor. Si cada uno dice una cosa distinta, ninguno merece confianza. Mantén una sola fuente, tu `respaldo-metadatos.md`, y genera desde ahí el resto. Cuando cambie el libro, actualiza primero la fuente y después las copias, y apunta la fecha de cada actualización.
+
+Ten en cuenta que algunos canales reescriben o recortan la información que envías. Revisa cómo aparece finalmente en la ficha visible, porque una propiedad que se perdió por el camino no informa a nadie. Si ves una diferencia, escríbelo al canal con el valor exacto y un ejemplo del libro, que es más útil que una queja general sobre la accesibilidad.
 
 ## Ejemplo guiado
 
-### Caso: la auditoría de Norte Libros
+### Caso 1: rehacer los metadatos de Gabriel
 
-Todos los datos son ficticios.
+Ficticio.
 
-**Paso 1, pregunta.** ¿Qué fallos explican las tres reclamaciones y con qué frecuencia aparecen en el catálogo activo?
+**Paso 1, retirar.** Gabriel borra los valores heredados. Parte de cero.
 
-**Paso 2, criterios.** Inés escribe seis reglas con gravedad y fuente: ficha maestra de la editorial para título, autoría y fecha; existencias del almacén para disponibilidad; dígito de control para el ISBN.
+**Paso 2, inventariar.** Veinte recetas, treinta fotografías, una tabla de equivalencias, sin audio, sin vídeo, una animación de vapor en la portadilla.
 
-**Paso 3, muestra.** Cien fichas al azar de las activas, y veinte dirigidas alrededor de las reclamaciones. Guarda la exportación con fecha.
+**Paso 3, comprobar.** Abre las treinta fotografías. Veinticuatro muestran pasos o resultados; seis ambientan. Solo diez tienen alternativa útil. La animación de vapor es un bucle: la evalúa; no parpadea de forma frecuente, pero no se puede detener. Los pasos están como párrafos.
 
-**Paso 4, prueba entre revisoras.** Con su compañera Luz revisa diez fichas. Discrepan en dos autorías: una admitía «J. L. Vidal» y la otra exigía el nombre completo. Reescriben la regla: coincide con la forma preferida; si no hay forma preferida registrada, el resultado es «no comprobable».
+**Paso 4, corregir antes de declarar.** Describe las fotos informativas, marca las decorativas, convierte los pasos en listas y quita la animación. Prueba los ajustes de fuente y tema.
 
-**Paso 5, revisión.** Extracto de la hoja:
+**Paso 5, declarar.** Escoge: modos textual y visual; suficientes textual y visual, y textual; características de texto alternativo, navegación estructurada, tabla de contenido, orden de lectura y transformabilidad; peligros ninguno. No declara descripción larga, audio sincronizado ni conformidad, porque no ha evaluado todos los criterios.
 
-| Ficha | Campo | Encontrado | Esperado | Gravedad |
-| --- | --- | --- | --- | --- |
-| A-014 | Fecha | 2027-04-03 | 2027-03-04 | Alta |
-| A-031 | Autoría | Nombre de la traductora | Nombre de la autora | Media |
-| A-077 | Disponibilidad | En existencias | Sin existencias | Alta |
+**Paso 6, resumen.** «Veinte recetas con encabezados y listas de ingredientes y pasos. Las fotografías informativas tienen descripción; las de ambiente están marcadas como decorativas. No hay audio ni vídeo. La tabla de equivalencias no se ha probado con línea braille. No se ha declarado conformidad con un estándar. Si encuentras una barrera, escríbenos».
 
-**Paso 6, análisis.** Catorce fechas erróneas tienen día y mes intercambiados y proceden de una misma importación; el patrón solo es visible porque el día es menor que trece, así que Inés revisa además, con una regla, todas las fichas de esa importación, no solo las de la muestra. Las autorías mal puestas vienen de una plantilla donde la columna de traducción quedaba antes que la de autoría.
+**Paso 7, respaldo.** Para cada valor anota la prueba y la fecha en `respaldo-metadatos.md`.
 
-**Paso 7, informe.** Antes:
+**Antes y después.** Antes: cinco afirmaciones falsas. Después: menos etiquetas y todas comprobables. Teresa puede decidir sabiendo qué encontrará.
 
-> «Hay muchos errores de fechas y algunos nombres mal. Habría que revisar todo».
+### Caso 2: una discrepancia de versión
 
-Después:
+Ficticio. Un colega copia de una plantilla la frase de conformidad con una versión antigua de las pautas y añade características que el libro no tiene. Al validar, la herramienta señala que falta la propiedad de peligros. Gabriel añade «desconocido» porque aún no revisó el único vídeo, y lo revisa después: no tiene destellos ni movimiento intenso, pero sí sonido que se reproduce solo. Corrige el vídeo para que no arranque solo y cambia a los valores que describen la ausencia de cada peligro, comprobada uno a uno. La lección: «desconocido» es un estado temporal honesto, no un destino.
 
-> «En 100 fichas activas elegidas al azar, 23 presentan algún fallo en los seis campos revisados; 7 disponibilidades no pudieron comprobarse. El fallo más frecuente es la fecha (14), concentrado en una importación que leyó mal el orden de día y mes. Acciones: corregir esa importación completa en la fuente antes del viernes, exigir fechas con año, mes y día, rechazar las ambiguas y medir de nuevo en un mes».
+### Caso 3: responder a una queja
 
-El segundo texto permite decidir, asignar y verificar.
+Ficticio. Teresa escribe otra vez: en la nueva edición el recetario anuncia descripciones, pero la receta del pan tiene una foto de la miga que el texto no describe. Gabriel no discute. Abre el archivo y confirma que la imagen quedó marcada como decorativa por un error al reemplazar la foto. Corrige la descripción, revisa las otras treinta imágenes para buscar el mismo patrón, vuelve a validar y actualiza la fecha del respaldo. Responde a Teresa con lo que cambió, cuándo estará disponible la nueva versión y cómo descargarla si la tienda lo permite. Añade un paso al flujo: cada vez que se sustituya una imagen, se revisa su alternativa antes de publicar.
 
-**Paso 8, seguimiento.** Un mes después, otra muestra al azar. Si los fallos de fecha casi desaparecen pero la autoría se mantiene, la plantilla no se cambió o hay otra causa, y el ciclo vuelve a empezar.
-
-### Caso: auditar las descripciones antes de un lanzamiento
-
-Segundo caso, también inventado. La editorial Tres Puertas lanza en quince días una colección de ocho libros. Aquí no hace falta muestra: se revisan los ocho, en todos los canales, en los campos que verá el público.
-
-La responsable, Marcos Díaz, define cuatro preguntas para la descripción, además de las reglas de ISBN y fecha. En el quinto libro encuentra una frase que habla de «recetas de invierno» en un volumen dedicado a verano; la causa es que se partió de la ficha del cuarto como plantilla. Busca entonces en los otros siete restos de la misma plantilla y halla uno más, en las palabras clave.
-
-El hallazgo no es «dos errores», sino «copiar una ficha para crear la siguiente arrastra contenido». La acción correctiva es una plantilla en blanco con campos obligatorios y una regla que avise cuando dos descripciones compartan frases largas. Marcos registra además que la corrección se envió a los dos canales y que la comprueba cinco días después: en uno ya aparece; en el otro no, y abre una consulta con la referencia del envío. La auditoría no termina al corregir, termina al ver.
-
-El contraste con el caso de Norte Libros es útil. Allí la pregunta era cuánto falla un catálogo grande y por qué; aquí, si estos ocho libros están listos. Cambian la muestra, la prisa y el umbral: antes de un lanzamiento, una descripción equivocada en un solo libro impide darlo por cerrado.
+El metadato anterior no era falso cuando se escribió; dejó de serlo al cambiar el libro. Por eso la fecha y la versión son parte de la información.
 
 ## Práctica
 
-### Taller: auditar treinta fichas
+### Taller: bloque completo con respaldo
 
-**Materiales.** Una hoja con al menos treinta fichas de libros. Puedes crearla copiando a mano datos de libros de tu estantería e introduciendo a propósito algunos errores que otra persona ignore, o exportar tu propio catálogo sin datos personales. Una calculadora y los libros para contrastar.
+**Materiales.** Tu EPUB, el inventario de la clase sobre pautas, los resultados de tus pruebas, un editor EPUB, el validador y, si puedes, una herramienta de comprobación de accesibilidad.
 
-**Tiempo.** Unos 100 minutos.
+**Tiempo.** Unas dos horas.
 
-1. **Uso y campos (10 min).** Escribe quién usa los datos y elige cinco campos.
-2. **Criterios (20 min).** Redacta cada regla con fuente, gravedad y qué hacer si no se puede comprobar.
-3. **Muestra (10 min).** Elige quince fichas al azar y explica cómo lo hiciste.
-4. **Revisión (30 min).** Registra cada hallazgo sin corregir nada.
-5. **Análisis (15 min).** Calcula fichas afectadas y fallos por criterio; agrupa por posible causa.
-6. **Informe (15 min).** Escribe `informe-auditoria.md` con alcance, resultados, límites y acciones.
+1. **Inventario (20 min).** Lista el contenido no textual y lo que se mueve o suena.
+2. **Comprobación (30 min).** Verifica cada rasgo que piensas declarar.
+3. **Selección de valores (20 min).** Con el vocabulario vigente.
+4. **Resumen (20 min).** En lenguaje claro, con pendientes.
+5. **Escritura (15 min).** Inserta en el paquete.
+6. **Validación y cotejo (15 min).** Valida y compara con el libro abierto.
+7. **Respaldo (15 min).** Completa la tabla valor-prueba.
 
-**Entregables.** `informe-auditoria.md` y `hoja-revision.csv`.
+**Entregables.** `metadatos-accesibilidad.xml`, `respaldo-metadatos.md` y el EPUB actualizado.
 
 ## Ejercicios
 
-### 1. Convierte opiniones en criterios
+### 1. ¿Modo de acceso o suficiente?
 
-Reescribe «la descripción es mala» y «los autores están desordenados».
+Para cinco libros imaginarios, escribe los modos.
 
-**Criterio:** dos reglas que permitan decir cumple o no cumple. **Pista:** define longitud mínima y contenido prohibido para la primera; para la segunda, orden acordado y fuente.
+**Criterio:** los suficientes justificados por la presencia o ausencia de alternativas. **Pista:** si falta una descripción esencial, lo textual no basta.
 
-### 2. Qué propiedad falla
+### 2. Detectar falsedades
 
-Clasifica: fecha 2027-13-01; campo de peso con «-»; libro electrónico con grosor; precio antiguo igual en todos los canales.
+Se te da un bloque que declara audio sincronizado y descripción larga en una novela sin imágenes ni audio.
 
-**Criterio:** validez, completitud, coherencia y actualidad o exactitud, con razón. **Solución comentada:** el último puede superar cualquier regla interna; solo se detecta comparando con la decisión de precio vigente.
+**Criterio:** señalas cada error y propones corrección. **Solución:** elimina ambos; en su lugar, navegación y transformabilidad si se probaron.
 
-### 3. Lo que la muestra no dice
+### 3. Resumen claro
 
-Revisas las cincuenta fichas reclamadas y el 60 por ciento tiene errores. Redacta una conclusión correcta.
+Reescribe: «Accesibilidad WCAG AA total».
 
-**Criterio:** no extrapola al catálogo. **Pista:** las reclamadas no se eligieron al azar.
+**Criterio:** dice qué hay, qué falta, qué se probó y cómo avisar, sin siglas sin explicar. **Pista:** máximo cien palabras.
 
-### 4. Encuentra la causa
+### 4. Peligros
 
-Diez fichas de un mismo sello tienen el mismo peso, 300 gramos, con páginas muy distintas. Propón causas y cómo comprobarlas.
+Decide qué declarar para un libro con un GIF y un audio de ambiente.
 
-**Criterio:** al menos dos hipótesis verificables. **Pista:** un valor por defecto en una plantilla y una copia de ficha como punto de partida.
+**Criterio:** cada peligro evaluado y la razón. **Pista:** no uses «ninguno» sin mirar.
 
-### 5. Prioriza
+### 5. Ficha para una biblioteca
 
-Ordena: un ISBN erróneo en una ficha, cuarenta descripciones con doble espacio, ocho fechas pasadas en libros anunciados.
+Traduce tus valores a cuatro frases para un catálogo.
 
-**Criterio:** orden justificado por gravedad y frecuencia. **Solución comentada:** ISBN y fechas van antes que los espacios; entre los dos primeros depende de si el ISBN afecta a un título en venta activa.
+**Criterio:** coinciden exactamente con el bloque. **Solución:** una frase por dimensión: modos, navegación, imágenes, peligros.
+
+### 6. Cambio de versión
+
+Añades un mapa sin descripción. ¿Qué metadatos cambian?
+
+**Criterio:** identificas modo suficiente, resumen y, si aplica, conformidad. **Pista:** revisa también la característica de texto alternativo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Cada revisor marca cosas distintas | Criterios vagos | Probar con diez fichas y reescribir las reglas |
-| No se puede contar nada | Se corrigió mientras se revisaba | Registrar primero y conservar la copia inicial |
-| Se anuncia un porcentaje del catálogo | La muestra era dirigida | Declarar cómo se eligió y limitar la conclusión |
-| Los mismos errores vuelven | Se arregló la ficha, no el proceso | Buscar la causa y añadir un control |
-| Todo aparece como correcto | Lo no comprobado se marcó como cumplido | Crear el resultado «no comprobable» |
-| Informe que nadie aplica | No dice quién ni cuándo | Asignar responsable y fecha a cada acción |
+| Valores copiados de una plantilla | Se confunde la forma con la evidencia | Partir del inventario |
+| Se declara texto suficiente con fotos sin describir | No se cotejó | Revisar cada imagen |
+| Peligros en «ninguno» sin mirar | Se completa por cumplir | Evaluar o usar desconocido temporalmente |
+| Resumen publicitario | Presión comercial | Decir hechos y pendientes |
+| Conformidad declarada tras validar | Validez no es accesibilidad | Evaluar criterios e indicar evaluador |
+| Metadatos desactualizados | No hay revisión por versión | Añadir paso al flujo |
+| Solo en la ficha de la tienda | Falta en el archivo | Incluir en el paquete |
 
-El más engañoso es el falso cumplimiento. Una hoja llena de «sí» transmite tranquilidad y puede significar solo que el revisor miró que el campo no estaba vacío. Pide, para una pequeña parte de los cumplimientos, la evidencia con la que se comprobó.
-
-El segundo es corregir solo en el canal donde apareció la queja. La reclamación se cierra y el dato erróneo sigue en la fuente, listo para reaparecer en la siguiente exportación.
+El más grave es el primero combinado con el segundo: una plantilla que promete lo que nadie comprobó. Además de daño a la persona lectora, puede tener consecuencias según la ley y los contratos aplicables. El segundo problema serio es la omisión: trabajo bien hecho que nadie puede encontrar.
 
 ## Autoevaluación
 
-**1. ¿Puede un dato ser válido y coherente y, aun así, falso?**
+**1. ¿Qué diferencia hay entre modo de acceso y modo suficiente?**
 
 <details><summary>Respuesta</summary>
 
-Sí. Un precio bien formado, idéntico en todos los canales, puede no ser el decidido. La exactitud exige contrastar con la fuente real.
+El primero describe los sentidos que el contenido exige tal como está; el segundo, las combinaciones con las que se puede acceder a todo lo esencial.
 
 </details>
 
-**2. ¿Para qué sirve una muestra aleatoria y para qué una dirigida?**
+**2. ¿Cuáles son los metadatos obligatorios en la versión 1.1 consultada?**
 
 <details><summary>Respuesta</summary>
 
-La aleatoria permite estimar la proporción de fallos del conjunto; la dirigida ayuda a encontrar y diagnosticar errores, pero no a estimar.
+Modo de acceso, características de accesibilidad y peligros; resumen y modos suficientes son recomendados. Conviene comprobar la versión vigente.
 
 </details>
 
-**3. ¿Qué se anota cuando no puedes verificar un campo?**
+**3. ¿Qué significa declarar texto alternativo como característica?**
 
 <details><summary>Respuesta</summary>
 
-«No comprobable», con el motivo. Contarlo como cumplido ocultaría una parte de lo que no se sabe.
+Que las imágenes informativas tienen alternativas útiles, no que alguna la tenga ni que existan atributos vacíos.
 
 </details>
 
-**4. ¿Por qué no corregir mientras se revisa?**
+**4. ¿Cuándo usar «desconocido» en peligros?**
 
 <details><summary>Respuesta</summary>
 
-Porque se pierde la evidencia, se falsean los recuentos y se dificulta encontrar el patrón que señala la causa.
+Cuando no se ha podido comprobar; no se combina con otros valores y conviene resolverlo pronto.
 
 </details>
 
-**5. Una diferencia entre dos canales, ¿siempre es un error?**
+**5. Un validador no da errores. ¿Puedes declarar conformidad?**
 
 <details><summary>Respuesta</summary>
 
-No. Puede ser una adaptación documentada. Si no está documentada, es un hallazgo que se cierra corrigiendo o explicando.
+No. Hay que evaluar los criterios de accesibilidad e indicar quién evaluó.
 
 </details>
 
-**6. ¿Qué acompaña a un indicador global de calidad?**
+**6. ¿Por qué un buen resumen menciona lo que falta?**
 
 <details><summary>Respuesta</summary>
 
-El desglose por criterio y gravedad, el tamaño y la forma de la muestra y los campos no revisados.
+Porque permite decidir: la persona sabe qué barreras puede encontrar y busca otra vía si lo necesita.
 
 </details>
 
-**7. ¿Cómo sabes que la acción correctiva sirvió?**
+**7. ¿Sirven los metadatos de un EPUB para su audiolibro?**
 
 <details><summary>Respuesta</summary>
 
-Midiendo de nuevo, con los mismos criterios y una muestra nueva, y comprobando el dato en el destino.
+No sin revisar: son objetos distintos con modos y características distintas.
 
 </details>
 
@@ -378,78 +392,71 @@ Midiendo de nuevo, con los mismos criterios y una muestra nueva, y comprobando e
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Auditoría de metadatos | metadata audit | Revisión sistemática de datos contra criterios declarados. |
-| Criterio | criterion | Regla que permite decidir si un valor cumple. |
-| Validez | validity | Conformidad del valor con la forma permitida. |
-| Exactitud | accuracy | Correspondencia del dato con la realidad. |
-| Coherencia | consistency | Ausencia de contradicciones entre datos o sistemas. |
-| Muestra aleatoria | random sample | Subconjunto elegido de modo que cada elemento tenga la misma posibilidad. |
-| Causa raíz | root cause | Condición del proceso que produce un fallo repetido. |
-| Hallazgo | finding | Incumplimiento registrado con su evidencia. |
+| Modo de acceso | access mode | Sentido o sistema por el que se percibe el contenido. |
+| Modo suficiente | sufficient access mode | Combinación de modos que basta para acceder a lo esencial. |
+| Característica de accesibilidad | accessibility feature | Rasgo presente que facilita el acceso. |
+| Peligro | accessibility hazard | Contenido que puede causar daño o malestar: destellos, movimiento o sonido. |
+| Resumen de accesibilidad | accessibility summary | Explicación en lenguaje claro para personas. |
+| Conformidad | conformance | Cumplimiento declarado de un estándar. |
+| Evaluador | certifier | Persona o entidad que comprobó la conformidad. |
+| Descubribilidad | discoverability | Capacidad de que un libro pueda encontrarse por sus rasgos. |
+| Transformabilidad | display transformability | Posibilidad de cambiar el aspecto del texto. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `informe-auditoria.md`: un informe de auditoría con muestra, criterios, errores hallados y acciones correctivas.
+El artefacto son `metadatos-accesibilidad.xml` y `respaldo-metadatos.md`.
 
 Lista de verificación:
 
-- Declara el uso de los datos, los campos revisados y los que no.
-- Cada criterio tiene regla, fuente, gravedad y salida para lo no comprobable.
-- La forma de elegir la muestra está descrita.
-- Cada hallazgo puede reproducirse.
-- Las cifras no se extrapolan más allá de la muestra.
-- Las acciones tienen responsable, fecha y comprobación posterior.
+- Están modo de acceso, características y peligros.
+- El resumen es claro e incluye pendientes.
+- Los modos suficientes se justifican.
+- Cada valor tiene una prueba anotada.
+- No se declara conformidad sin evaluación e identificación del evaluador.
+- El EPUB valida con el bloque insertado.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Criterios | Vagos | Aplicables por otra persona | Probados entre dos revisores |
-| Resultados | Impresiones | Recuentos con evidencia | Desglose, no comprobables y límites |
-| Acciones | Arreglar fichas sueltas | Corregir en la fuente | Atacan la causa y prevén una nueva medición |
+| Veracidad | Hay afirmaciones sin prueba | Todas probadas | Con fecha, método y versión |
+| Resumen | Vago o publicitario | Claro y concreto | Útil para decidir y con vía de contacto |
+| Mantenimiento | Sin plan | Revisión por versión | Integrada en el flujo y en los canales |
 
 ## Límites
 
-Esta clase no enseña estadística de muestreo ni permite calcular márgenes de error; si vas a tomar decisiones costosas con una estimación, pide ayuda a quien sepa de estadística. Tampoco describe normas formales de calidad de datos ni certificaciones.
+No cubre en detalle los formatos de intercambio comercial ni los sistemas de cada tienda o biblioteca, que cambian; verificar vigencia. El vocabulario y la especificación evolucionan, así que consulta la versión vigente antes de cada proyecto. Las obligaciones legales dependen de la ley aplicable y esto no es asesoría legal.
 
-Los criterios, los campos obligatorios y las reglas de cada canal varían y cambian. Una auditoría vale para la fecha y los datos revisados.
+La inteligencia artificial puede rellenar metadatos con aplomo y sin haber comprobado nada; si la usas para redactar el resumen, verifica cada frase y declara el uso. Sobre ética: no uses los metadatos como publicidad. Sobre privacidad: el registro de pruebas con personas no debe exponer sus datos.
 
-La inteligencia artificial puede ayudar a detectar incoherencias o redactar fórmulas, pero puede inventar valores «correctos»: nunca aceptes como esperado un dato que no provenga de una fuente tuya. Declara su uso y no subas catálogos con datos personales o condiciones comerciales confidenciales a servicios sin permiso. En accesibilidad, entrega el informe con encabezados y tablas sencillas, sin depender del color para marcar la gravedad. En ética, la auditoría evalúa procesos y datos, no la valía de las personas.
+### ¿Puedo declarar características parciales?
 
-### ¿Vale la pena auditar un catálogo de diez libros?
+El vocabulario describe lo presente; una característica que solo cubre parte del material conviene explicarla en el resumen o, si es engañosa, no declararla.
 
-Sí, y es más fácil: puedes revisar todos, sin muestra. El ejercicio de escribir los criterios te servirá cuando sean cien.
+### ¿Los metadatos hacen accesible el libro?
 
-### ¿Quién debería auditar: quien carga los datos u otra persona?
-
-Las dos cosas aportan. Quien carga conoce el origen y las excepciones, pero tiende a leer lo que quiso escribir. Otra persona lee lo que hay. Si sois dos, que revise quien no cargó la ficha; si trabajas solo, deja pasar un tiempo entre cargar y revisar, contrasta contra el libro y no contra tu memoria, y apóyate más en reglas automáticas para lo que se deje comprobar así.
-
-### ¿Qué hago si la auditoría descubre un error que ya ha causado daño?
-
-Primero detén el efecto: corrige la fuente y los destinos, y avisa a quien haya recibido el dato con el valor correcto y la fecha. Después registra lo ocurrido sin adornos. Las consecuencias comerciales o legales dependen de los acuerdos y de la ley aplicable; si las hay, consulta a quien corresponda antes de prometer compensaciones.
-
-### ¿Cuánto tiempo se guarda la evidencia?
-
-Lo suficiente para poder responder una reclamación y comparar la siguiente ronda. Conserva la exportación inicial, la hoja de hallazgos y el informe, con fecha en el nombre del archivo. Si contienen condiciones comerciales o datos de personas, limita quién puede abrirlos y bórralos cuando dejen de ser necesarios, según las obligaciones que te apliquen.
+No. Solo lo describen. Primero el libro, después la descripción.
 
 ## Fuentes
 
-- Thomas R. Bruce y Diane I. Hillmann, «The Continuum of Metadata Quality: Defining, Expressing, Exploiting», 2004. Qué respalda: las dimensiones de calidad como completitud, exactitud, coherencia y actualidad (sugerida, no consultada en esta versión).
-- ISO/IEC 25012, modelo de calidad de datos. Qué respalda: la idea de que la calidad se descompone en características evaluables (sugerida, no consultada en esta versión).
-- EDItEUR, especificación ONIX para libros y sus esquemas de validación. Qué respalda: la comprobación estructural de un feed (sugerida, no consultada en esta versión).
-- Agencia Internacional del ISBN, manual del usuario del ISBN. Qué respalda: la comprobación del identificador y su asignación (sugerida, no consultada en esta versión).
+- W3C, *EPUB Accessibility 1.1*, https://www.w3.org/TR/epub-a11y-11/ . Qué respalda: metadatos obligatorios y recomendados, declaración de conformidad y evaluador (oficial, consultada el 2026-12-26).
+- W3C, *EPUB Accessibility 1.2*, historial de publicación, https://www.w3.org/standards/history/epub-a11y-12/ . Qué respalda: que existe una versión posterior en fase de recomendación candidata; comprueba cuál está vigente antes de declarar conformidad (oficial, consultada el 2026-12-26 mediante búsqueda web).
+- W3C, Accessibility Discoverability Vocabulary Community Group, *Accessibility Discoverability Vocabulary for Schema.org*, informe de julio de 2023, https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20230718/ . Qué respalda: los valores de modos, características y peligros (oficial, consultada el 2026-12-26).
+- W3C, *EPUB 3.3*, https://www.w3.org/TR/epub-33/ . Qué respalda: la ubicación de los metadatos en el documento del paquete (oficial, consultada el 2026-12-26).
+- EDItEUR, *ONIX for Books*, listas de códigos sobre accesibilidad. Qué respalda: que el intercambio comercial tiene códigos propios (sugerida, no consultada en esta versión).
+- DAISY Consortium, *Accessible Publishing Knowledge Base*. Qué respalda: prácticas para escribir metadatos y resúmenes (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase vuelve sobre Qué son los metadatos y por qué importan con un instrumento para medir. Usa ISBN: estructura, asignación y errores y Metadatos para librerías y distribuidores como fuente de criterios. Lo que aquí haces a mano se convierte en controles automáticos en Gestión de metadatos a escala, y el Simulador: corregir un feed ONIX defectuoso te pondrá a auditar un archivo con errores sembrados.
+Se apoya en Accesibilidad: principios WCAG y EPUB Accessibility, Texto alternativo y descripciones de imágenes y Lectores de pantalla y pruebas con usuarios, y se conecta con Ficha del libro y metadatos, del bloque de producción, y con el bloque de metadatos, identificadores y descubribilidad.
 
-El siguiente paso es Metadatos de accesibilidad y de derechos, dos familias de datos en las que la exactitud tiene un peso especial: declarar lo que un archivo no cumple o lo que no puedes autorizar no es un descuido menor.
+La siguiente es Normativa de accesibilidad: European Accessibility Act y otras. Verás qué obligaciones pueden afectar a tus libros y por qué la información veraz sobre su accesibilidad también es parte de ese cumplimiento, siempre según la ley aplicable.
 
 ---
 
 <div align="center">
 
-**[← Clase 27.14](../../27/14/README.md) · [📘 Bloque 27](../../../partes/27-metadatos-identificadores-y-descubribilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.16 →](../../27/16/README.md)**
+**[← Clase 27.14](../../27/14/README.md) · [📘 Bloque 27](../../../partes/27-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 27.16 →](../../27/16/README.md)**
 
-[⏮ Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [Bloque 28 ⏭](../../../partes/28-publicacion-cientifica-y-editorial-academica.md)
+[⏮ Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [Bloque 28 ⏭](../../../partes/28-metadatos-identificadores-y-descubribilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

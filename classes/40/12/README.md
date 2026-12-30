@@ -1,401 +1,364 @@
 <div align="center">
 
-# 📗 Clase 40.12 — Newsletter y marketing de correo
+# 📗 Clase 40.12 — Precios fijos y políticas de descuento
 
-**Bloque 40 · Marketing del libro y comunidad · clase 12 de 26**
+**Bloque 40 · Cadena de suministro, distribución y ventas · clase 12 de 16**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 40.11](../../40/11/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.13 →](../../40/13/README.md)**
+**[← Clase 40.11](../../40/11/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.13 →](../../40/13/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Autor/a independiente (autopublicado)](../../../roles/autor-independiente.md) · [Redactor/a y copywriter](../../../roles/redactor-copywriter.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
+**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md) · [Librero/a](../../../roles/librero.md) · [Organizador/a de ferias y festivales](../../../roles/organizador-ferias-festivales.md)
 
 ## Antes de empezar
 
-Traes de Redes sociales para libros la distinción entre canales propios y alquilados, y la costumbre de preparar con antelación. De Sinopsis, solapas y textos de venta, el hábito de verificar lo que afirmas. De clases anteriores, el permiso explícito para recoger contactos en actos. No necesitas haber usado nunca un programa de envíos.
+En Consignación, devolución y descuentos calculaste cómo el descuento que recibe cada eslabón reparte el precio. En Comercio electrónico y marketplace apareció la tentación de rebajar para competir. Falta la pregunta que está detrás de ambas: ¿quién decide el precio al que se vende un libro, y hasta dónde se puede rebajar?
 
-El caso es inventado. Cecilia Romo escribe novelas policiales ambientadas en ciudades de provincia. Tiene una hoja con trescientas direcciones: compañeros de un antiguo trabajo, personas que le escribieron una vez, asistentes a una feria que dejaron una tarjeta y contactos copiados de correos colectivos. Quiere enviarles mañana el anuncio de su libro. Las cifras son del ejemplo.
+La respuesta depende del país. Algunos tienen leyes de **precio fijo**, por las que el editor o el importador establece un precio de venta al público que los vendedores deben respetar dentro de ciertos márgenes. Otros dejan el precio libre. Esta clase explica la lógica de ambos, muestra un ejemplo de texto legal consultado y te enseña a escribir una política que no dependa de la improvisación.
 
-Vas a producir `boletin.md`, con el diseño del formulario de alta, el texto de confirmación y bienvenida, un calendario de envíos y tres números redactados.
+El caso es ficticio: la editorial Faro Chico prepara *Huertos en poco espacio* a 15.000 u.m. y recibe tres propuestas de rebaja: una librería quiere hacer un 20 % en la primera semana, un marketplace sugiere bajar para ganar la opción principal y una biblioteca pide un descuento institucional. Vas a producir `politica-precios.md`: política de precios y descuentos de un título con límites y justificación.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué aporta un boletín frente a una red y qué obligaciones crea.
-2. Diseñar un alta con consentimiento claro, confirmación y baja sencilla.
-3. Escribir una bienvenida y tres envíos que cumplan lo prometido.
-4. Fijar una frecuencia sostenible y un calendario.
-5. Reconocer qué condiciones técnicas afectan a que el correo llegue.
-6. Interpretar aperturas, clics y bajas conociendo sus límites.
+1. Explicar qué es el precio fijo, qué busca y qué críticas recibe.
+2. Distinguir precio de tapa, descuento al canal, rebaja al lector y promoción.
+3. Calcular el precio mínimo con el que un título no pierde dinero en cada canal.
+4. Leer una norma de precio y extraer reglas, excepciones y sujetos obligados.
+5. Diseñar una política de descuentos con límites, autorizaciones y fechas.
+6. Anticipar el efecto de una rebaja sobre las librerías, los lectores y el margen.
 
 ## Por qué importa
 
-Un **boletín** llega a personas que lo pidieron, a un buzón que consultan, sin depender de que un sistema de recomendación decida mostrarlo. La lista, si está bien obtenida y cuidada, acompaña a un autor de un libro a otro y de una plataforma a otra.
+Una librería de barrio compra *Huertos* con 40 % de descuento. Una semana después lo ve en una tienda en línea a un precio que ni siquiera cubre lo que ella pagó. La librera no discutirá el mercado en abstracto: retirará el libro de la mesa, y quizá no vuelva a pedir a esa editorial. Al revés, una editorial que no puede hacer ninguna oferta puede quedarse con la bodega llena.
 
-Esa ventaja se pierde si la lista se llena sin permiso. Escribir a quien no lo pidió genera quejas, daña la entrega de todos los envíos posteriores y puede incumplir la ley. Y trata a las personas como direcciones.
+El precio comunica y reparte. Comunica valor y posición: un libro muy barato puede parecer menor, uno muy caro puede quedar fuera de alcance. Reparte el dinero de toda la cadena. Y en muchos países está regulado, de modo que equivocarse puede tener consecuencias legales.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Consentimiento | La persona pide recibirlo | Base legal y de confianza |
-| Confirmación | Un clic desde su buzón | Evita direcciones ajenas o erróneas |
-| Promesa | Se dice qué y cada cuánto | Reduce bajas y quejas |
-| Entrega | Autenticación y reputación | Sin llegar no hay lectura |
-| Baja | Fácil e inmediata | Derecho y señal de respeto |
-| Métricas | Señales imperfectas | Evita conclusiones falsas |
+| Precio fijo | La ley impone un precio de referencia al vendedor final | Limita la competencia por precio |
+| Precio libre | Cada vendedor fija su precio | Permite ofertas y también guerras |
+| Descuento al canal | Margen para quien revende | Financia el servicio del punto de venta |
+| Rebaja al lector | Reducción del precio final | Puede mover ventas y erosionar margen |
+| Política | Reglas propias escritas | Evita decisiones contradictorias |
 
 ## La idea, paso a paso
 
-### Qué es y qué no es
+### Cuatro cosas que se llaman «precio»
 
-Un boletín es un mensaje periódico enviado a una lista de personas suscritas. No es un correo personal a muchos en copia, que expone direcciones y no permite gestionar bajas. No es publicidad enviada a direcciones compradas. Y no es un diario íntimo que se manda cuando apetece, si prometiste otra cosa.
+Conviene no mezclarlas. El **precio de tapa** o precio de venta al público es la cifra con la que se ofrece el libro al lector, a veces impresa o publicada por la editorial. El **precio de cesión** o a librería es lo que paga quien lo revende, resultado de restar el descuento. El **precio efectivo** es lo que el lector paga realmente después de rebajas, cupones o envíos. Y el **ingreso neto** de la editorial es lo que le queda tras descuentos, comisiones y devoluciones.
 
-Frente a la red, tiene menos alcance espontáneo, porque nadie se tropieza con él, y más estabilidad. Puedes cambiar de proveedor y llevarte la lista, si conservas los registros de permiso.
+Una frase como «vendemos a 15.000» puede referirse a cualquiera de las cuatro. En una conversación comercial, pregunta siempre cuál.
 
-### Permiso: la base de todo
+### Cómo se forma un precio de tapa
 
-El **consentimiento** es una autorización libre, informada y clara para un fin concreto. En el Reglamento General de Protección de Datos de la Unión Europea es una de las bases posibles para tratar datos, con requisitos propios; otras leyes de comunicaciones comerciales y de datos, en otros países, fijan los suyos. Depende de la ley aplicable y esto no es asesoría legal.
+Antes de saber si se puede rebajar, hay que saber de dónde salió la cifra. Una editorial suele cruzar tres miradas. La primera es la de **costos**: cuánto hay que cobrar para recuperar edición, fabricación, regalías y un margen con los canales previstos. La segunda es la de **mercado**: qué cuestan libros comparables en tema, extensión, formato y público. La tercera es la de **valor percibido**: qué está dispuesto a pagar quien lo necesita, algo que se estima observando y preguntando con cuidado.
 
-Como práctica prudente: la casilla no viene marcada; el texto dice quién escribe y para qué; apuntarse al boletín no es condición para comprar ni para asistir a un acto; y se puede demostrar cuándo y cómo se dio. Haber escrito una vez, dejado una tarjeta o figurar en un correo colectivo no es pedir un boletín.
+Las tres rara vez coinciden. Si el costo pide 17.000 y los comparables rondan 13.000, no basta con poner 17.000 y esperar. Se puede revisar la extensión, el papel, el color, la tirada, el canal o el proyecto. A veces la respuesta honesta es que ese libro, así diseñado, no es viable al precio que el público pagará. La clase Precio, impresión y regalías desarrolla los componentes del costo.
 
-¿Qué hace Cecilia con sus trescientas direcciones? No importarlas. Puede escribir individualmente a quienes tengan con ella una relación real, contarles que abre un boletín y enlazar el formulario, sin añadir a nadie que no se apunte. Antes debe comprobar si incluso ese mensaje es admisible donde está. A quienes no tienen relación, nada.
+El precio también envía señales. Un número redondo se recuerda, una cifra muy baja puede leerse como liquidación y una muy alta exige que el objeto y la promesa la sostengan. No hay reglas universales sobre terminaciones ni «precios psicológicos», y conviene desconfiar de quien las presente como leyes.
 
-### El formulario
+### Qué es el precio fijo
 
-Pide lo mínimo: la dirección, y el nombre solo si vas a usarlo. Junto al botón, en palabras corrientes: «Recibirás un correo al mes con adelantos, lecturas recomendadas y avisos de publicaciones de Cecilia Romo. Puedes darte de baja en cada envío». Enlaza el aviso de privacidad, que explica responsable, finalidad, proveedor, conservación y derechos, según lo que la norma exija.
+En un sistema de **precio fijo** o único, la ley obliga a que un libro se venda al público a un precio determinado por el editor o el importador, con los descuentos que la propia ley permita. El objetivo declarado suele ser proteger la diversidad: que las librerías pequeñas no tengan que competir por precio con grandes superficies, que los libros de venta lenta sigan teniendo espacio y que el lector encuentre el mismo precio en distintos lugares.
 
-No escondas otras finalidades. Si quieres además pasar datos a la editorial, pide permiso aparte.
+Sus críticas son igualmente serias: que encarece el libro para el consumidor, que dificulta ofertas, que protege ineficiencias o que no impide el peso de las grandes plataformas. La evaluación de sus efectos es materia de discusión y depende del país y del periodo. Aquí no se resuelve: se enseña a operar dentro del sistema que te toque y a no presentar como hecho lo que es debate.
 
-### Confirmación
+### Las preguntas para leer una norma de precio
 
-En el alta con **doble confirmación**, la persona recibe un mensaje y pulsa un enlace antes de quedar en la lista. Evita que alguien apunte una dirección ajena, reduce errores de tecleo y deja prueba. Algunas normas o proveedores la piden o la recomiendan; aun donde no es obligatoria, es una buena costumbre. Pierdes a quien no confirma: es un coste aceptable.
+Cuando abras el texto legal de cualquier país, responde en orden. **¿Qué productos** alcanza: libros impresos, electrónicos, audiolibros, importados, usados? **¿Quién fija** el precio y dónde debe constar o registrarse? **¿Qué vendedores** quedan obligados, incluidas las tiendas en línea y las ventas desde el extranjero? **¿Qué margen** puede aplicar el vendedor? **¿Qué excepciones** hay y con qué condiciones: ferias, instituciones, saldos, clubes, ediciones especiales? **¿Cuánto dura** la obligación desde la publicación? **¿Qué sanciones** y quién fiscaliza? **¿Cuándo cambió** por última vez?
 
-![Secuencia de cinco pasos de un alta correcta: formulario claro, confirmación, registro del permiso, bienvenida y envíos según lo prometido](../../../assets/diagramas/clases/40-12-1.svg)
+Escribe cada respuesta con el número del artículo. Lo que no encuentres, anótalo como pendiente y no lo rellenes con lo que te contaron. Las normas reglamentarias y las resoluciones posteriores pueden detallar o modificar lo que dice la ley principal, así que busca también en la publicación oficial si hay versiones consolidadas.
 
-El recorrido muestra que el permiso se registra antes del primer número y que la bienvenida forma parte del alta. Deja de valer como descripción si las altas se recogen en papel: ahí hay que conservar la hoja con el texto que se aceptó y enviar igualmente la confirmación.
+### Un ejemplo leído: España
 
-### La bienvenida
+La Ley 10/2007, de la lectura, del libro y de las bibliotecas, consultada para esta clase en el Boletín Oficial del Estado, establece en su artículo 9 que quien edita, importa o reimporta libros está obligado a fijar un precio de venta al público, y que el precio de venta al consumidor puede oscilar entre el 95 % y el 100 % de ese precio. El artículo 10 excluye categorías, como libros de bibliófilo, antiguos, usados o descatalogados, ciertas ediciones institucionales o promocionales, los libros de texto de la enseñanza obligatoria, y libros editados o importados hace al menos dos años que se hayan ofrecido durante un mínimo de seis meses, bajo condiciones. El artículo 11 permite hasta un 10 % de descuento en el Día del Libro y en ferias o congresos del libro, y hasta un 15 % a bibliotecas, archivos, museos, centros escolares, universidades e instituciones científicas cuando son consumidores finales, además de prever acuerdos sectoriales.
 
-Es el mensaje más esperado, porque la persona acaba de actuar. Agradece, recuerda qué recibirá y cuándo, entrega lo prometido si ofreciste algo, y dice cómo salir. Puede incluir una pregunta: «¿Qué fue lo último que leíste con un buen detective?». Las respuestas enseñan y ayudan a la conversación.
+El ejemplo muestra la anatomía de una norma de precio: quién fija, qué margen hay para el vendedor, qué queda fuera y qué excepciones se permiten. No es una guía para otros países ni asesoría legal. Las normas se modifican: léela en su versión consolidada vigente.
 
-Si ofreces un obsequio a cambio del alta, como un relato, que sea tuyo o con permiso, entrégalo tal como lo describiste y di con claridad que después llegarán envíos.
+### Otros países
 
-### El papel también cuenta
+Francia tiene precio único desde la ley de 1981 conocida como ley Lang; Alemania tiene su ley de precio fijo de los libros; en América Latina, Argentina cuenta con la Ley 25.542 de defensa de la actividad librera y México con la Ley de Fomento para la Lectura y el Libro, que incorpora el precio único. Los detalles, como la duración de la obligación, los descuentos permitidos o la inclusión del libro electrónico, difieren y han sido objeto de reformas y debates. Verifica en la fuente oficial antes de actuar. En muchos otros mercados, como el del Reino Unido, donde desapareció un antiguo acuerdo de precios en los años noventa, o el de Estados Unidos, el precio al lector es en general libre.
 
-Muchas altas nacen lejos de la pantalla: en una mesa de firma, al final de un libro o en el mostrador de una librería. Si recoges direcciones a mano, la hoja debe llevar impreso el mismo texto que el formulario digital, con quién escribe, qué enviará, con qué frecuencia y cómo salir. Pide letra clara y, al pasar los datos, no adivines lo que no se lee: una dirección mal transcrita puede pertenecer a otra persona. Envía la confirmación en los días siguientes, mientras recuerdan haberse apuntado, y menciona el lugar donde os conocisteis. Guarda la hoja como prueba solo el tiempo que tenga sentido según la norma aplicable y destrúyela después de forma que no pueda leerse.
+![Comparación entre un mercado con precio fijo por ley y un mercado de precio libre según quién decide y qué rebajas se permiten](../../../assets/diagramas/clases/40-12-1.svg)
 
-En el propio libro, imprime una dirección corta que controles y que puedas redirigir. Un libro impreso dura años y los servicios cambian: si escribes la dirección de un proveedor concreto, un día llevará a ninguna parte. Una página de tu dominio que apunte al formulario vigente resuelve el problema, y de paso permite saber cuántas personas llegan desde el libro, si lo mides e informas de ello. Comprueba esa dirección cada cierto tiempo, porque nadie te avisará de que dejó de funcionar.
+La comparación resume la diferencia de quién decide. Sostiene que la política de precios de una editorial no puede ser la misma en todos los mercados. Es una simplificación: dentro de «precio fijo» hay grados y excepciones, y en «precio libre» existen otras normas, como las de competencia y publicidad.
 
-### Qué enviar
+### Argumentos a favor y en contra, sin elegir por ti
 
-La pregunta es qué quiere recibir quien se apuntó a tu nombre. Ideas: un adelanto con contexto; el origen de una escena; una recomendación de otro libro con razón; una noticia de publicación o acto; una respuesta a una duda de lectores. Una estructura fija ahorra trabajo: una pieza principal, una recomendación y un aviso breve.
+Quienes defienden el precio fijo sostienen que la competencia por precio favorece a quienes venden gran volumen, que así desaparecen librerías que ofrecen catálogo amplio y recomendación, y que los libros de poca venta pierden espacio. Añaden que el lector sale beneficiado a largo plazo por la diversidad. Quienes lo critican responden que impide que el consumidor pague menos, que no está probado que salve librerías frente a las grandes plataformas, que las ventas en línea y las importaciones abren huecos y que existen otras políticas de apoyo, como compras públicas o ayudas directas.
 
-El anuncio de venta tiene su sitio, con claridad. Lo que cansa es que todo sea anuncio.
+Para evaluar estas afirmaciones harían falta datos comparables antes y después, con control de otros factores como el ingreso, la digitalización o la pandemia. Cuando alguien te presente una cifra, pregunta quién la produjo, con qué método y qué periodo cubre. Un estudio que encuentra precios más altos en libros de precio fijo no demuestra por sí solo que la ley los causó ni mide la diversidad que se buscaba proteger.
 
-### El asunto y la forma
+Para tu trabajo basta con esto: no digas «el precio fijo salva a las librerías» ni «el precio fijo arruina al lector» como si fueran hechos; di qué norma se aplica, qué permite y qué efecto observas en tu caso.
 
-El asunto dice lo que hay dentro. Sin falsas respuestas, urgencias inventadas ni nombres que no son. Un remitente reconocible y constante. Dentro, texto real, párrafos cortos, un enlace principal con palabras descriptivas, no «clic aquí». Imágenes con texto alternativo y nunca como único soporte del mensaje. Versión legible en teléfono. Pie con identidad de quien envía, forma de contacto y baja.
+### El piso: cuánto puedes bajar
 
-### El número uno, desmontado
+Antes de discutir descuentos, calcula tu **piso**: el precio por debajo del cual cada venta pierde dinero. Con *Huertos*, supón que impresión cuesta 3.000, regalía 10 % del precio y que por distribuidor la editorial recibe el 42 % del precio final, que corresponde a 40 % de librería y 18 % de distribución. El ingreso neto por ejemplar, después de regalía, es 0,42 veces el precio menos 0,10 veces el precio: 0,32. Para cubrir 3.000 de impresión hace falta un precio de 9.375.
 
-Para ver cómo encajan las decisiones, mira un número completo del ejemplo. **Remitente:** Cecilia Romo, desde una dirección de su dominio. **Asunto:** el de la farmacia de guardia. **Primera línea visible:** la de la ventanilla. **Cuerpo:** tres párrafos sobre el origen de la escena y uno breve del capítulo, marcado como fragmento sin corregir. **Recomendación:** una novela ajena descrita con palabras propias, sin copiar su contracubierta. **Aviso:** la fecha aproximada del libro, dicha como aproximada porque lo es. **Petición:** una sola, contestar con un lugar de la ciudad del lector, explicando que no usará esos relatos sin preguntar. **Pie:** quién envía, cómo contactar y baja.
+Ese piso no incluye edición ni estructura. Si quieres recuperar 1.500.000 de edición con 800 vendidos, hay 1.875 más por ejemplar, que requieren 5.860 adicionales de precio con el mismo 0,32. El precio con el que no pierdes queda cerca de 15.235. El dato dice que el precio de 15.000 ya es ajustado y que una rebaja del 20 % no puede salir del bolsillo de la editorial sin pérdida.
 
-Faltan cosas a propósito. No hay botón de compra, porque el libro todavía no está disponible. No hay seis noticias, porque competirían entre sí. No hay imágenes imprescindibles. Cada ausencia responde a la promesa del formulario y a lo que la autora puede sostener cada mes.
+Calcula el piso por canal. En venta directa, el margen es mucho mayor, y el piso, más bajo.
 
-### Frecuencia y calendario
+### El piso no es el precio
 
-Elige el ritmo que puedas sostener y anúncialo. Mensual es un punto de partida razonable para muchos autores, no una norma. Si vas a escribir más durante un lanzamiento, avisa antes: «en mayo serán tres». Un silencio de ocho meses seguido de una venta hace que muchos no recuerden haberse apuntado y marquen el correo como no deseado.
+Que un libro no pierda dinero a partir de cierta cifra no significa que esa cifra sea la correcta. El piso es una frontera: por debajo, cada venta empeora las cosas; por encima, hay un rango en el que decides según el mercado, el público y tu estrategia. Confundir ambas cosas lleva a poner precios mínimos «para vender más», sin margen para devoluciones, envíos más caros o una subida del papel.
 
-Planifica con un número de reserva ya escrito.
+Añade al piso un **colchón** declarado. Si el piso calculado es 9.375 sin edición, y esperas devoluciones, incidencias y alguna promoción, un precio muy cercano a él deja sin defensa al título. El colchón no es codicia: es lo que permite que un error no convierta el libro en pérdida. Revisa además el piso cuando cambien costos, porque una reimpresión más corta suele costar más por ejemplar que la primera tirada.
 
-### Un calendario de seis meses, comentado
+### Elasticidad sin ilusiones
 
-Escribir el calendario obliga a mirar de frente lo que se promete. Tomemos el de Cecilia, también ficticio. En marzo sale el número sobre el origen de una escena; en abril, el fragmento corregido y la fecha; en mayo, por el lanzamiento, dos envíos anunciados en abril: dónde conseguirlo y la invitación al acto; en junio, la crónica de la presentación con permiso de quienes aparecen y una pregunta de lectores contestada; en julio, tres libros ajenos para el verano; en agosto, descanso avisado en el número de julio.
+La **elasticidad** es cuánto cambia la cantidad vendida cuando cambia el precio. Con pocos datos, no sabrás la tuya. Se puede observar lo que ocurre en una promoción, sabiendo que hay otras causas: temporada, mención en medios, stock. Una regla útil es preguntar cuánto tendrían que subir las ventas para compensar la rebaja. Si el margen por ejemplar baja de 4.800 a 1.800, hay que vender 2,7 veces más para ganar lo mismo. Si no esperas eso, la rebaja cuesta dinero.
 
-El descanso escrito es parte del plan. La persona sabe que no habrá correo y quien escribe no vive con una deuda. Junto a cada número figura quién lo redacta, cuándo debe estar el borrador, quién revisa y qué permisos faltan. Los borradores se cierran una semana antes, porque una fecha de acto o un precio que se confirma tarde puede obligar a cambiar el envío entero.
+### Descuento, canal y conflicto
 
-Deja un número comodín que no dependa de la actualidad: una escena eliminada, una lista de lecturas, una respuesta a la pregunta más repetida. Cuando algo falle, sale ese. Y revisa al terminar el semestre si la frecuencia fue la correcta, comparando lo que costó con lo que devolvió en respuestas, clics y conversaciones, no solo en ventas.
+Cuando distintos canales pagan precios distintos, todos preguntarán por qué. Una respuesta sólida apoya cada diferencia en un servicio o en un riesgo: la librería que compra en firme recibe más porque asume más; el distribuidor, porque almacena y cobra; la institución, porque compra volumen y la ley lo prevé. Lo que no se puede explicar, tarde o temprano se vuelve un reclamo.
 
-### Accesibilidad en el correo
+Registra cada excepción con fecha, motivo y quién la autorizó. Si la concedes una vez «porque sí», dejará de ser excepción. Y revisa que la suma de concesiones no rompa el piso: un 40 % estándar, más 5 % por volumen, más un ejemplar de regalo, más envío incluido, puede producir un descuento real muy superior al que nadie aprobó como total.
 
-Muchos mensajes comerciales son difíciles de leer para quien usa lector de pantalla o amplía el texto. Usa encabezados reales si tu herramienta los permite, una sola columna, contraste alto y un tamaño de letra cómodo. No escribas frases importantes en mayúsculas sostenidas ni con letras separadas. Describe los enlaces por su destino: «ver dónde conseguir el libro» se entiende fuera de contexto, «aquí» no. Ofrece la versión de solo texto, que muchos servicios generan y conviene revisar, porque la automática puede quedar llena de direcciones ilegibles.
+### Los tipos de rebaja
 
-Prueba además a leerlo con el modo oscuro del teléfono: un logotipo negro sobre fondo transparente puede desaparecer. Son comprobaciones de minutos que deciden si una parte de tus lectores puede leerte.
+El **descuento de lanzamiento** busca ventas rápidas al inicio. La **promoción temporal** responde a una fecha o campaña. El **paquete** vende varios libros juntos con un precio conjunto. El **cupón** aplica a un grupo. La **liquidación** saca stock antiguo. El **descuento institucional** responde a compras de organismos. Cada una tiene efectos y límites legales distintos, y en algunos países el paquete o el regalo pueden considerarse rebaja encubierta.
 
-### Que llegue
+Para cada rebaja, define cinco cosas: quién puede autorizarla, a quién alcanza, en qué fechas, con qué piso y cómo se medirá.
 
-![Cuatro niveles necesarios para que un correo sea recibido y leído: permiso, autenticación técnica, reputación y contenido](../../../assets/diagramas/clases/40-12-2.svg)
+![Secuencia de cinco pasos para fijar una política de precios: costos, referencias, ley aplicable, límites de descuento y revisión](../../../assets/diagramas/clases/40-12-2.svg)
 
-Las capas muestran que un buen texto no sirve si el correo no es entregado. La **autenticación** se configura en el dominio con registros llamados SPF, DKIM y DMARC, que permiten a quien recibe comprobar que el envío está autorizado. Las directrices de Google para remitentes hacia Gmail exigen a todos autenticar con SPF o DKIM y mantener baja la tasa de correo marcado como no deseado; a quienes envían grandes volúmenes, más de 5.000 mensajes diarios, les exigen además los tres mecanismos y la baja con un solo clic. Otros proveedores de buzón tienen sus propias reglas. Verifica las vigentes.
+La secuencia muestra que la ley se revisa antes de escribir la política, no después de anunciar la oferta. Cada paso puede obligar a volver atrás. No sustituye una revisión jurídica cuando el riesgo es alto.
 
-Para una lista pequeña, en la práctica: usa un servicio de envío especializado, envía desde un dominio propio con la autenticación que el servicio indique y no desde una dirección gratuita, limpia direcciones que rebotan y no compres listas. La figura tiene un límite: aun con todo correcto, un mensaje puede acabar en otra carpeta.
+### El descuento al canal
 
-### Entrega: diagnóstico cuando algo no llega
+El descuento que das a la librería o al distribuidor no es lo mismo que la rebaja al lector. Es el margen con el que ellos operan. Puede variar por volumen, por modalidad, por plazo de pago y por servicios. Aplícalo con criterios escritos y aplica criterios iguales a situaciones iguales: diferencias arbitrarias generan conflictos y, según la ley de competencia aplicable, riesgos.
 
-Si varias personas dicen no haber recibido un número, no lo reenvíes a toda la lista. Comprueba primero en el informe del servicio si el mensaje se entregó, rebotó o se marcó. Pide a una de ellas que mire en otras carpetas y que añada tu dirección a sus contactos. Revisa que los registros del dominio sigan en su sitio, porque un cambio de proveedor de alojamiento puede borrarlos sin avisar. Mira si el número tenía algo distinto: muchos enlaces, un archivo adjunto, un acortador de direcciones o un asunto exagerado.
+No impongas precios finales a tus clientes en mercados donde eso está prohibido. En muchos países, fuera del régimen legal de precio fijo, acordar el precio de reventa puede infringir las normas de competencia. El mismo acto puede ser obligatorio en un país y prohibido en otro. Consulta.
 
-Cambia una cosa cada vez y prueba con direcciones tuyas en proveedores distintos, sabiendo que la prueba es orientativa. Si la tasa de correo no deseado es alta, la solución no es técnica: es enviar menos, a quienes de verdad quieren, con lo que prometiste. La reputación se recupera despacio.
+### Medir una promoción
 
-Anota en tu registro cada incidencia con su fecha y lo que hiciste. Con dos o tres casos empezarás a ver si el problema está en un proveedor concreto, en una clase de mensaje o en direcciones antiguas que conviene retirar.
+Antes de lanzar una promoción, anota cuántos ejemplares vendías en un periodo comparable y qué esperas vender durante ella. Después compara unidades, margen total y, si puedes, ventas de las semanas siguientes, porque una rebaja puede adelantar compras que igual habrían ocurrido. Si en la promoción vendes 60 con margen de 1.800 en lugar de 20 con margen de 4.800, obtienes 108.000 frente a 96.000. Parece bueno. Si en las dos semanas posteriores vendes 8 en lugar de 20, perdiste 57.600 y el balance es negativo en 45.600 respecto de no haber hecho nada.
 
-### Trabajar con otros autores
+Estos cálculos son aproximados, porque no sabrás qué habría pasado sin la rebaja. Dilo al informar. Lo que sí se puede hacer es evitar celebrar solo las unidades, mirar el margen total y repetir la observación en más de una promoción antes de generalizar.
 
-Los envíos cruzados, en los que dos autoras se recomiendan ante sus listas, pueden ser útiles cuando los libros comparten lectores. La regla es que cada una escriba a su propia lista: no se intercambian direcciones. Se recomienda lo que se ha leído, se dice que es un acuerdo mutuo si lo es, y se evita que el número entero parezca un anuncio ajeno. Acordad fecha, texto, enlace y qué ocurre si una no cumple. Si después de una recomendación suben las bajas, probablemente la afinidad era menor de lo que parecía, y ese dato vale para elegir a la siguiente persona. Una antología o un acto conjunto ofrecen ocasiones naturales para estos cruces sin forzarlos.
+### Precio en preventa y en lanzamiento
 
-### La baja
+Una preventa con beneficio para quien compra antes puede servir para financiar y medir, pero en mercados de precio fijo la rebaja sobre el precio puede no estar permitida, o solo dentro del margen legal o de excepciones expresas como la suscripción previa a la publicación que la norma española menciona entre sus exclusiones. Lee la condición completa antes de anunciarla. En cualquier mercado, anuncia cuándo termina el beneficio y cuál será el precio después, y cumple lo anunciado.
 
-Visible, sin contraseña, sin preguntas obligatorias y sin demora. Quien se va no te traiciona. No vuelvas a añadirlo aunque figure en otra hoja: conserva una lista de exclusión con lo mínimo necesario para respetarlo. Atiende también las peticiones de acceso o borrado.
+### La relación con las librerías
 
-### Medir con cuidado
+Aun donde la rebaja es legal, avisa. Planifica las promociones con las tiendas, permíteles participar en las mismas condiciones y evita que tu web compita agresivamente con ellas. Una librería que conoce la campaña puede prepararse y sumarse.
 
-Los servicios informan de **aperturas**, **clics**, rebotes, bajas y quejas. La apertura se detecta normalmente con una imagen diminuta que se descarga al abrir. Desde que Apple ofrece en su aplicación de correo la Protección de Privacidad en Mail, que descarga el contenido remoto en segundo plano aunque el mensaje no se abra, muchas aperturas registradas no indican lectura. Otros bloquean imágenes y ocurre lo contrario. Trata la apertura como dato muy débil.
+![Cuatro cuadrantes que cruzan si la ley permite la rebaja con si la rebaja mejora el resultado esperado del título](../../../assets/diagramas/clases/40-12-3.svg)
 
-![Cuatro cuadrantes que cruzan aperturas y clics altos o bajos para interpretar con cautela un envío de boletín](../../../assets/diagramas/clases/40-12-3.svg)
+El cuadro cruza dos preguntas que suelen responderse en el orden equivocado. La conclusión es que la conveniencia no habilita lo prohibido, y que lo permitido no siempre conviene. No reemplaza el análisis de margen ni el juicio sobre la relación con los canales.
 
-El cruce sirve para hacer preguntas, no para dictaminar. Un clic puede hacerlo un filtro de seguridad que revisa enlaces. Con listas pequeñas, dos personas mueven los porcentajes. Más útiles: respuestas, clics en enlaces concretos, ventas con un código y la evolución a lo largo de varios números.
+### Ediciones distintas, precios distintos
 
-El seguimiento de aperturas y clics es también tratamiento de datos; informa de él y desactívalo si no vas a usarlo.
+Una forma legítima de ofrecer un precio menor es crear un producto distinto: una edición de bolsillo, una edición en rústica sencilla después de una de tapa dura, una edición institucional con condiciones propias o una edición digital. Cada una necesita su identificador, su ficha y, si la ley de precio lo exige, su propio precio fijado. La diferencia debe ser real; cambiar un detalle mínimo para esquivar una norma puede ser una maniobra ilícita.
 
-### Archivo y continuidad
+Estas decisiones también tienen calendario. Publicar la edición económica demasiado pronto puede quitar ventas a la anterior y molestar a quien la compró; hacerlo demasiado tarde puede perder el interés. Pregunta a tus canales, mira libros parecidos y revisa lo que dicen los contratos, porque la autora puede tener derecho a opinar o a recibir una regalía distinta por cada edición.
 
-Guarda cada número con su fecha, su asunto y los datos que observaste. Ese archivo evita repetir temas sin querer, sirve de cantera para la página del libro y permite a quien te sustituya mantener la voz y la promesa. Anota también lo que prometiste dentro de un número, como enviar una fecha o responder una duda común, y cúmplelo en el siguiente. Una promesa pequeña cumplida construye más confianza que una campaña vistosa. Si el archivo se publica en tu sitio, revisa antes que no contenga nombres de lectores, códigos personales ni ofertas caducadas que alguien pueda creer vigentes.
+### Alternativas a rebajar
 
-Revisa una vez al año el formulario y el aviso de privacidad. Si cambiaste de proveedor, de frecuencia o de finalidad, los textos antiguos ya no dicen la verdad, y quien se apunta hoy tiene derecho a saber lo que ocurre hoy.
+Si la rebaja no conviene o no se puede, hay otros incentivos: envío incluido a partir de cierta cantidad, material complementario, dedicatoria, actividad asociada, ediciones especiales con identificador y precio propios, contenido adicional. Verifica que no sean descuentos encubiertos según tu ley.
 
-### Proveedores y datos
+### Publicidad de precios y ofertas
 
-Al usar un servicio, das datos de tus lectores a un tercero. Lee sus condiciones: dónde se almacenan, qué puede hacer con ellos, cómo se exportan y borran, cuánto cuesta al crecer. Guarda una copia de la lista con fechas y origen, protegida. Cambiar de proveedor es posible si tienes esos registros.
+Anunciar una oferta también está regulado en muchos lugares. Las normas de consumo suelen exigir que la rebaja sea real, que el precio anterior que se tacha se haya cobrado efectivamente, que las condiciones y el plazo se informen y que el anuncio no confunda. Un «antes 20.000, ahora 15.000» cuando el libro nunca se vendió a 20.000 es engaño, además de un posible incumplimiento.
 
-### Limpiar la lista
+Escribe las condiciones donde se vean: fechas, stock si es limitado, canales que participan y exclusiones. Guarda la evidencia del precio anterior y de la fecha de la oferta. Si dos canales anuncian ofertas distintas, coordina para que el comprador no sienta que fue engañado al descubrir la otra.
 
-De vez en cuando, revisa quién lleva mucho sin dar señales. Como las aperturas engañan, no borres solo por ellas. Puedes escribir preguntando si quieren seguir y retirar a quien no responda ni haya pulsado nada en un periodo largo que fijes. Una lista menor y atenta vale más que una grande indiferente.
+### Impuestos y moneda
 
-### Cómo consigue suscriptores un boletín honrado
+El precio al público suele incluir impuestos en muchos países; en otros se suman al pagar. Un libro puede tener tasa reducida, general o exenta según la jurisdicción. Calcula siempre sobre el ingreso sin impuesto. Si vendes en varias monedas, revisa los precios cuando el cambio se mueva, respetando las leyes de cada destino.
 
-Una lista crece despacio y eso está bien. Las fuentes legítimas son las que ponen a la persona ante una decisión informada: un formulario visible en tu página y junto a cada ficha de libro; una línea al final de la novela, con una dirección fácil de teclear; una hoja en las presentaciones, con el texto que se acepta; la mención en tu perfil de redes; una recomendación de una librería que lo conoce. Cada una pide su propio registro de origen, que luego te dirá de dónde viene la gente que se queda.
+### Vender a otros países
 
-Los sorteos y las promociones conjuntas con otros autores multiplican altas y atraen a muchas personas que querían el premio. Si participas en uno, cada persona debe saber exactamente a qué listas se apunta y poder elegir cada una por separado. Un intercambio en el que te entregan direcciones de gente que se apuntó «a un sorteo» sin nombrarte no es permiso para ti.
+Una misma editorial puede vender en mercados con reglas opuestas. Para cada destino anota si hay precio fijo, quién debe fijarlo cuando el libro se importa, qué impuesto se aplica y cómo se anuncian las ofertas. En el texto español consultado, por ejemplo, la obligación de fijar precio alcanza también a quien importa o reimporta. Si exportas a un distribuidor, probablemente sea él quien cumpla esas obligaciones en su país, pero conviene que el contrato lo diga.
 
-No midas el éxito por el tamaño. Una lista de ochenta personas que responden enseña más y vende mejor, en proporción, que una de miles conseguida con premios. Y cuesta menos, porque muchos servicios cobran según el número de direcciones.
+En las tiendas en línea que venden a varios países, revisa qué precio muestra cada una según el lugar del comprador. La conversión automática puede situar tu libro por debajo de un mínimo legal o por encima de cualquier comparable. Fija precios por mercado cuando la plataforma lo permita y revisa los resultados en lugar de suponer que la herramienta conoce la ley. La clase Ebooks y distribución digital trata ese punto para archivos.
 
-### Escribir como carta, no como cartel
+### Un ejemplo de compensación por volumen
 
-El buzón es un lugar personal. Un boletín funciona cuando suena a alguien que escribe a un lector: en primera persona, con una sola idea central, sin columnas ni botones por todas partes. Puedes tener diseño, pero pregúntate qué pasa si las imágenes no se cargan. Si el mensaje desaparece, estaba en el sitio equivocado.
+Una librería pide subir su descuento de 40 a 45 % si compra 30 ejemplares en firme en lugar de 10 en consignación. Con el precio de 15.000, el ingreso de Faro Chico por ejemplar en venta directa a la tienda baja de 9.000 a 8.250, pero cobra 30 seguros: 247.500, frente a un máximo de 90.000 si los diez de la consignación se vendieran todos. A cambio de 750 u.m. menos por unidad, desaparece el riesgo de retorno y se adelanta el cobro. La oferta puede convenir, siempre que la tienda sea capaz de venderlos y no termine rebajándolos o dejando de pedir, y que un descuento igual se ofrezca a quien compre en las mismas condiciones.
 
-Cuida la extensión. Quien abre en el teléfono quiere saber pronto de qué va. Si tienes mucho que contar, resume y enlaza. La primera línea, que muchos programas muestran junto al asunto, no debería ser «si no ves este correo, haz clic aquí».
+### Cambiar el precio
 
-Ejemplo inventado de apertura: «La farmacia de guardia de mi barrio tiene una ventanilla a la altura del pecho. Una noche de enero, mientras esperaba, pensé que por ahí solo se ve medio cliente, y de esa mitad salió el testigo del capítulo cuatro». Sitúa, muestra y deja una curiosidad, sin anunciar nada todavía.
+Subir o bajar el precio de tapa exige avisar a distribuidor y tiendas, actualizar metadatos, etiquetas y, en mercados de precio fijo, cumplir los procedimientos. Los ejemplares ya en tiendas pueden tener el precio anterior. Fija una fecha y comunica por adelantado. Cambios frecuentes desgastan la confianza.
 
-### Segmentar sin complicar
+### Quién autoriza y cómo se registra
 
-**Segmentar** es enviar cosas distintas a partes de la lista. Puede tener sentido: quien vive en una ciudad recibe el aviso de un acto allí; quien se apuntó por tu libro práctico no quiere necesariamente adelantos de tu novela. Pero cada segmento es trabajo y datos que guardar. Empieza con una sola lista y añade una pregunta voluntaria solo cuando vayas a usar la respuesta.
+En una editorial de tres personas todo parece decidirse conversando, y por eso las excepciones se multiplican. Nombra a una sola persona que autoriza descuentos fuera de la política y a una suplente. Cada autorización se anota en una línea: fecha, cliente o canal, condición concedida, razón, vencimiento. Quien atiende un pedido consulta la política y, si no está prevista, pregunta antes de prometer.
 
-No deduzcas rasgos sensibles a partir de lo que alguien pulsa. No etiquetes a una persona como interesada en una enfermedad porque abrió un número que la mencionaba.
-
-### Vender desde el boletín
-
-Está permitido y es esperable si lo dijiste. Haz que el anuncio sea claro: qué libro, qué precio si procede, dónde conseguirlo, hasta cuándo dura una condición real. Ofrece la librería además de la tienda grande. Si usas enlaces de afiliación, dilo junto al enlace. No inventes urgencias ni escasez.
-
-Después del anuncio, no insistas tres veces en la misma semana. Un recordatorio antes de que termine una preventa es razonable; más suele costar bajas.
-
-### Errores de envío
-
-Algún día mandarás un enlace roto, una fecha equivocada o dos veces el mismo número. No entres en pánico. Si afecta a una decisión, envía una corrección breve con el dato bueno. Si es un detalle, corrígelo en la página enlazada. Antes de cada envío, una lista corta evita casi todo: asunto, remitente, enlaces pulsados uno a uno, fecha, segmento elegido, texto alternativo, baja visible y prueba enviada a tu propio correo.
-
-Si el fallo expone direcciones u otros datos, es un asunto distinto y serio: detén los envíos, documenta, avisa a tu proveedor y consulta qué obligaciones de notificación establece la norma aplicable, que pueden tener plazos cortos.
-
-### El costo en horas y dinero
-
-El servicio puede ser gratuito con pocas direcciones y de pago al crecer; las condiciones cambian, así que verifica antes de elegir. Hay además un dominio, quizá una imagen o una corrección, y sobre todo tiempo. Un número cuidado puede llevar dos o tres horas al principio. Ponlo en el calendario como cualquier otro trabajo.
-
-Decide de antemano qué harás en los meses sin libro nuevo. Es cuando el boletín demuestra si tiene algo que ofrecer: lecturas, hallazgos, el proceso del siguiente. Si no quieres escribir en esos meses, promete «aviso cuando haya novedades» en lugar de una periodicidad, y cumple esa otra promesa.
-
-### Canal propio no significa sin obligaciones
-
-Conviene decirlo sin rodeos: tener una lista te convierte en responsable de datos de otras personas. Debes saber dónde están, quién accede, para qué se usan y cuándo se borran. Si trabajas con una editorial y ambas queréis escribir a los mismos lectores, decidid antes de quién es la lista, qué puede hacer cada parte y qué pasa al terminar el contrato. Un autor que descubre que sus suscriptores se quedan en la casa, o una editorial que ve cómo se los llevan, tiene un conflicto que se evitaba con una cláusula clara y con un formulario que dijera quién recoge los datos. No traspases una lista a otra persona o empresa sin base para hacerlo y sin informar a quienes están en ella.
-
-Protege el acceso con contraseña propia y verificación en dos pasos, limita quién puede exportar, borra las copias que ya no necesitas y no mandes la lista por correo para que alguien la mire. Estas medidas no exigen conocimientos especiales y evitan la mayoría de los disgustos.
-
-### Lectores menores
-
-Si escribes para niños o adolescentes, el boletín requiere otra decisión. Las normas sobre consentimiento de menores varían y en muchos lugares exigen el de sus responsables por debajo de cierta edad. Lo más sencillo y prudente suele ser dirigir el boletín a las personas adultas, como familias y docentes, decirlo así en el formulario y no pedir edad ni datos de criaturas. No ofrezcas premios que empujen a un menor a entregar su dirección. Consulta la norma aplicable antes de diseñar el alta.
-
-### Contestar es parte del boletín
-
-Cuando alguien responde, hay una persona esperando. Usa una dirección de remitente que acepte respuestas; las direcciones de «no responder» cierran justo lo más valioso del canal. Calcula el tiempo para contestar en tu presupuesto. Si recibes muchas, agradece y responde a las preguntas, sin prometer correspondencia.
-
-No publiques respuestas de lectores en el número siguiente sin permiso explícito, aunque sean elogios. Pregunta cómo quieren que se les nombre y acepta el anonimato. Guarda las respuestas solo lo necesario. Y si alguien cuenta una situación de riesgo, contesta con humanidad y orienta hacia ayuda profesional de su zona, sin convertirte en algo que no eres.
-
-### Leer las bajas
-
-Las bajas son normales. Mira cuándo se concentran. Si aumentan tras el número de venta insistente, ya sabes algo. Si suben tras un mes con tres envíos, revisa el ritmo. Si hay muchas quejas de correo no deseado, detente: algo falla en el permiso o en las expectativas. Un formulario de salida con una pregunta opcional puede ayudar, siempre que la baja se complete sin contestarla.
-
-No compares tus cifras con supuestos promedios de la industria sin saber cómo se calcularon, para qué tipo de listas y con qué sistema de medida. Tu comparación útil es tu propia serie, número a número, con las cautelas sobre aperturas y clics.
-
-### Preguntas que suelen surgir
-
-**¿Cuándo empiezo?** Antes de necesitarlo. Una lista abierta el mes del lanzamiento casi no tiene tiempo de formarse.
-
-**¿Puedo publicar el mismo texto en mi web?** Sí, y ayuda a que quien duda vea cómo es antes de apuntarse. Si prometiste algo exclusivo, cúmplelo.
-
-**¿Debo ofrecer un regalo?** No es necesario. Si lo haces, que se relacione con tu trabajo; un premio genérico atrae a quien no quiere leerte.
-
-**¿Sirve una red social en lugar de boletín?** Cumplen funciones distintas. Si solo puedes sostener uno, elige según dónde esté tu lector y cuánto te importe no depender de un tercero.
-
-**¿Y si dejo de escribir?** Avisa en un último número, di qué harás con los datos y bórralos cuando ya no haya motivo para conservarlos, respetando las obligaciones que existan.
+Ese registro ayuda en dos momentos. Cuando un cliente pide «lo mismo que el año pasado», se sabe qué se le dio y por qué. Y al revisar la política, muestra qué excepciones se repiten: si la mitad de los pedidos piden 45 %, quizá la condición estándar no refleja cómo se vende, o quizá alguien está concediendo demasiado.
 
 ## Ejemplo guiado
 
-Todo es ficticio.
+### Caso 1: tres peticiones
 
-### Antes
+Todo ficticio. La editorial opera en un país inventado, Valle Claro, donde no hay precio fijo.
 
-Trescientas direcciones mezcladas, un correo con todas en copia oculta: «Compra mi nueva novela». Sin baja.
+**Petición de la librería: 20 % al lector la primera semana.** La librería absorbe la rebaja de su propio margen. Faro Chico no impone el precio, pero conversa sobre la fecha. Pide que se anuncie como promoción temporal.
 
-### Paso 1: decidir
+**Petición del marketplace: bajar precio.** La editorial calcula el piso en ese canal. Con envío y comisiones, el margen desaparece bajo 12.500. Decide no bajar de 14.000 y revisar la ficha en lugar de competir por precio.
 
-Cecilia no importa la hoja. Escribe uno a uno a veintidós personas con relación real y reciente; el resto queda fuera.
+**Petición de la biblioteca: descuento.** Ofrece 10 % por pedidos de 20 o más, con entrega única. El margen se mantiene positivo porque no hay costo de librería.
 
-### Paso 2: formulario y confirmación
+**Justificación escrita.** Cada respuesta tiene su razón de margen y de relación, y su fecha de revisión.
 
-Texto del formulario: el citado arriba, mensual. Mensaje de confirmación: «Alguien, esperamos que tú, pidió el boletín de Cecilia Romo con esta dirección. Para confirmar, pulsa aquí. Si no fuiste, ignora este correo y no recibirás nada más».
+### Caso 2: la misma petición en un país con precio fijo
 
-### Paso 3: bienvenida
+Si Faro Chico vendiera en España, la librería no podría aplicar un 20 %: el artículo 9 limita el margen al 95 % del precio fijado, salvo excepciones previstas. El marketplace tampoco podría rebajar más. La biblioteca, en cambio, puede recibir hasta un 15 % según el artículo 11. La misma empresa necesita tres respuestas distintas en dos países.
 
-«Gracias por apuntarte. El primer jueves de cada mes te escribiré con una escena o su historia, un libro ajeno que recomiendo y las novedades. Aquí tienes el relato prometido. Si respondes, leo. Y si te cansas, abajo está la baja».
+### Caso 3: la política escrita
 
-### Paso 4: tres números
+Muestra ficticia de `politica-precios.md`:
 
-| Número | Asunto | Contenido | Llamada |
-| --- | --- | --- | --- |
-| 1 | La farmacia de guardia que dio origen a una escena | Fragmento y contexto; recomendación | Responder con un lugar de su ciudad |
-| 2 | Lo que borré del capítulo tres | Antes y después de un párrafo; fecha de salida | Ver la ficha |
-| 3 | Ya está en librerías | Dónde conseguirlo, acto y biblioteca | Reservar plaza en el acto |
+> «Precio de tapa: 15.000. Rebajas al lector en tienda propia: solo en fechas anunciadas, máximo 10 %, con aviso previo a las librerías. Descuento a librerías: 40 % estándar; 45 % desde 30 ejemplares en firme. Instituciones: hasta 10 % desde 20 ejemplares. Liquidación: a partir de 24 meses y con aprobación de la dirección. Autoriza: la editora. Revisión: cada seis meses. Antes de vender fuera del país se verifica la norma local».
 
-### Paso 5: resultados
+### Caso 4: liquidar sobrantes sin romper nada
 
-A los tres meses: 41 altas confirmadas de 55 solicitudes, una baja, nueve respuestas y catorce clics en la ficha del número 3. El servicio muestra un porcentaje de apertura muy alto que Cecilia no usa para decidir. No sabe cuántos compraron por el boletín salvo los tres que usaron el código de la librería.
+Ficticio. Dos años después, Faro Chico tiene 300 ejemplares de *Huertos* sin rotar y va a publicar una edición revisada.
 
-La lista es siete veces menor que la hoja original y está compuesta por personas que quieren leerla.
+**Paso 1, costo hundido.** La impresión ya está pagada. Cada ejemplar vendido aporta lo que entre, menos regalía, envío y comisión. Eso no significa que cualquier precio sirva: hay que respetar la ley y la relación con quienes venden el libro.
 
-### Segundo caso breve: el boletín de una librería de viejo
+**Paso 2, ley.** En un país con precio fijo, se comprueban las condiciones de exclusión para saldos, como antigüedad y tiempo de oferta, y el modo de anunciarlos. En Valle Claro no hay restricción legal, pero sí contratos.
 
-El caso es ficticio. Un librero mandaba cada semana, desde su correo personal, la lista de entradas a unas doscientas direcciones en copia oculta, acumuladas durante años. Algunos mensajes rebotaban y varios clientes decían no recibirlos. No había forma clara de salir.
+**Paso 3, contratos.** El de Elisa puede exigir avisarle antes de saldar, ofrecerle ejemplares a un precio especial y pagar una regalía distinta. Se lee antes de decidir.
 
-El cambio se hace en tres pasos. Primero avisa de que abrirá un boletín con un servicio de envío y pide que se apunte quien quiera seguir; no traslada direcciones por su cuenta porque no puede demostrar cómo las obtuvo. Segundo, ofrece dos ritmos, semanal con la lista y mensual con tres libros comentados. Tercero, configura el dominio según las instrucciones del servicio.
+**Paso 4, canales.** Se avisa a las librerías, que pueden devolver o sumarse. Se evita que la liquidación de la edición vieja se confunda con la nueva.
 
-Se apuntan sesenta y siete personas. Parece una pérdida de dos tercios. A los dos meses, las reservas de libros por respuesta al correo son parecidas a las de antes y ya no hay reclamaciones de mensajes que no llegan. El librero no concluye que la lista pequeña venda más: concluye que sabe quién quiere recibirla y que puede escribir sin temor a molestar.
+**Paso 5, alternativas.** Donar a bibliotecas o programas que los quieran, usar en talleres o reciclar. Cada opción tiene costo de traslado y gestión, que se calcula.
+
+**Decisión.** Ofrecer 200 en una venta anunciada como edición anterior, reservar 50 para talleres y donar 50 con un convenio. Se revisa a los tres meses lo que no se movió.
+
+La política, por lo demás, no debe leerse como promesa eterna. Sirve para el periodo que declara y se revisa con las ventas, los costos y la norma en la mano. Cuando cambie, se comunica a quienes la conocían, con la fecha desde la que rige, para que nadie descubra la nueva condición en una factura.
 
 ## Práctica
 
-**Materiales:** tus textos, un servicio de envío en modo de prueba o un documento, una dirección propia. **Tiempo orientativo:** tres horas y media.
+### Taller: política de precios
 
-1. **Promesa (20 minutos).** Qué, cada cuánto, para quién.
-2. **Formulario y aviso (40 minutos).** Textos y campos.
-3. **Confirmación y bienvenida (30 minutos).**
-4. **Calendario (20 minutos).** Seis meses.
-5. **Tres números (75 minutos).**
-6. **Prueba (25 minutos).** Envíate los mensajes, léelos en teléfono, prueba enlaces y baja.
+**Materiales.** Datos de costo del título, `margenes.csv`, texto de la norma vigente de tu país o la constancia de que no hay precio fijo.
 
-**Entregables:** `boletin.md`, `aviso-privacidad-borrador.md` y `calendario-boletin.csv`. El aviso es un borrador que debe revisar quien conozca la norma aplicable.
+**Tiempo.** Unos 120 minutos.
 
-Antes del primer envío real, pide a una persona de confianza que se apunte como si no te conociera y que narre en voz alta lo que ve en cada paso, desde el formulario hasta la baja. No la ayudes. Donde dude, falta una frase. Repite la prueba cuando cambies de herramienta.
+1. **Norma (30 min).** Busca si hay precio fijo; anota sujetos, márgenes, excepciones y fecha de consulta.
+2. **Piso (20 min).** Calcula por canal.
+3. **Comparables (20 min).** Cinco libros parecidos y sus precios.
+4. **Reglas (30 min).** Precio, descuentos, promociones, autorizaciones.
+5. **Escenarios (20 min).** Tres peticiones posibles y tu respuesta.
+
+**Entregables.** `politica-precios.md` y `pisos.csv`.
+
+### Revisión cruzada
+
+Pide a otra persona que te haga una petición difícil y responde solo con lo escrito. Si tienes que inventar la regla, falta en la política.
 
 ## Ejercicios
 
-**1. ¿Puedo escribirle?** Clasifica cinco orígenes: formulario confirmado, tarjeta en feria, comprador de tu tienda, lista comprada, lector que envió un correo.
-*Criterio:* razonas cada uno y señalas qué depende de la ley. *Solución:* solo el primero autoriza claramente el boletín; la lista comprada no.
+### 1. Piso por canal
 
-**2. Formulario.** Corrige: casilla marcada, «acepto todo», cuatro datos obligatorios.
-*Criterio:* mínimo, claro y separado.
+Impresión 3.000, regalía 10 %, canal directo con 3 % de comisión y 1.000 de preparación. ¿Precio mínimo sin contar edición?
 
-**3. Asuntos.** Reescribe «Re: urgente» y «No creerás esto».
-*Criterio:* describen el contenido.
+**Criterio de aceptación:** ecuación. **Solución:** 0,87 del precio debe cubrir 4.000; unos 4.598.
 
-**4. Frecuencia.** Tienes una hora y media al mes. Diseña.
-*Criterio:* ritmo sostenible y número de reserva.
+### 2. Compensación
 
-**5. Métricas.** 80 % de aperturas y 1 % de clics. Explica.
-*Criterio:* al menos dos hipótesis y qué comprobarías.
+El margen baja de 6.000 a 4.000. ¿Cuánto deben crecer las ventas?
 
-**6. Baja.** Alguien pide que borres todo lo que tienes. Redacta respuesta y pasos.
-*Criterio:* confirmas, ejecutas en proveedor y copias, y respetas obligaciones de conservación si existen.
+**Criterio:** cálculo. **Solución:** hay que vender 1,5 veces lo anterior, 50 % más.
+
+### 3. Leer una norma
+
+Con el ejemplo de España, di si un libro editado hace tres años y ofrecido durante un año puede venderse bajo el precio fijo.
+
+**Criterio:** condición completa. **Solución comentada:** el artículo 10 prevé la exclusión para libros de al menos dos años ofrecidos al menos seis meses, con condiciones como exhibirlos aparte; hay que leer el texto vigente.
+
+### 4. Promoción
+
+Diseña una promoción lícita para tu país o para Valle Claro.
+
+**Criterio:** fecha, alcance, piso y medición. **Pista:** define cómo termina.
+
+### 5. Carta a una librería
+
+Explica por qué habrá una promoción en tu web.
+
+**Criterio:** honestidad y propuesta para la librería. **Pista:** ofrece que participe.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Muchas quejas | Direcciones sin permiso | Solo altas confirmadas |
-| Correos no entregados | Sin autenticación o listas sucias | Dominio configurado y limpieza |
-| Bajas tras cada envío | No coincide con la promesa | Ajusta contenido o anuncia cambios |
-| Silencios largos | Ritmo irreal | Menos frecuencia y reserva |
-| Se decide por aperturas | Se ignora su error | Mira respuestas y clics |
-| Direcciones visibles | Envío manual en copia | Servicio de envío |
-| Baja difícil | Miedo a perder | Un clic |
+| Rebaja que pierde dinero | Sin piso calculado | Calcular por canal |
+| Librerías molestas | Promoción sin aviso | Planificar y avisar |
+| Infracción legal | Se copió la práctica de otro país | Leer la norma local |
+| Precios distintos en cada canal | Sin política | Escribir reglas y autorizaciones |
+| Promoción permanente | Sin fecha de término | Poner inicio y fin |
+| Imposición de precio de reventa | Desconocimiento de competencia | Consultar antes |
 
-El más grave es añadir personas sin permiso. El segundo es descuidar los datos: una lista expuesta daña a quienes confiaron.
+El error más grave es copiar reglas de un país a otro: lo obligatorio en uno puede ser ilícito en el siguiente. El más frecuente es rebajar sin calcular, porque las ventas visibles tapan la pérdida por unidad hasta que se revisan las cuentas.
 
 ## Autoevaluación
 
-**1. ¿Qué hace válido un permiso como práctica prudente?**
+**1. ¿Qué busca una ley de precio fijo y qué se le critica?**
 
 <details><summary>Respuesta</summary>
 
-Libre, informado, para un fin concreto, con acto claro de la persona y prueba de cuándo y cómo; los requisitos legales dependen del país.
+Busca proteger la diversidad y la red librera evitando la competencia por precio; se le critica que puede encarecer el libro y limitar ofertas. Sus efectos se discuten.
 
 </details>
 
-**2. ¿Para qué sirve la doble confirmación?**
+**2. ¿Qué diferencia hay entre descuento al canal y rebaja al lector?**
 
 <details><summary>Respuesta</summary>
 
-Para evitar direcciones ajenas o mal escritas y dejar constancia.
+El primero es el margen de quien revende; la segunda reduce lo que paga el comprador.
 
 </details>
 
-**3. ¿Qué debe decir un formulario?**
+**3. ¿Qué margen permite al vendedor el artículo 9 consultado?**
 
 <details><summary>Respuesta</summary>
 
-Quién escribe, qué enviará, con qué frecuencia, cómo salir y dónde está el aviso de privacidad.
+Entre el 95 % y el 100 % del precio fijo, sin perjuicio de excepciones; debe comprobarse la versión vigente.
 
 </details>
 
-**4. ¿Qué son SPF, DKIM y DMARC, en términos sencillos?**
+**4. ¿Qué es el piso?**
 
 <details><summary>Respuesta</summary>
 
-Registros y políticas del dominio que ayudan a quien recibe a comprobar que el correo está autorizado y qué hacer si no.
+El precio por debajo del cual cada venta no cubre sus costos, según lo que se incluya en el cálculo.
 
 </details>
 
-**5. ¿Por qué la apertura es un dato débil?**
+**5. ¿Puede una editorial imponer a una librería su precio de venta en un país de precio libre?**
 
 <details><summary>Respuesta</summary>
 
-Porque algunos sistemas descargan contenido sin que nadie lea y otros bloquean las imágenes.
+En muchos lugares no, porque las normas de competencia lo restringen. Hay que verificar la ley aplicable.
 
 </details>
 
-**6. ¿Puedes importar los contactos de un acto?**
+**6. ¿Cómo estimas si una rebaja conviene?**
 
 <details><summary>Respuesta</summary>
 
-Solo los de quienes pidieron el boletín con información clara.
+Calculando cuánto deben crecer las ventas para igualar la ganancia anterior y comparándolo con lo que razonablemente esperas.
 
 </details>
 
-**7. ¿Qué haces si cambias la frecuencia?**
+**7. ¿Qué elementos mínimos tiene una promoción?**
 
 <details><summary>Respuesta</summary>
 
-Avisar antes y facilitar la baja o una opción de menor frecuencia.
+Autorización, alcance, fechas, piso, comunicación y forma de medir.
 
 </details>
 
@@ -403,60 +366,77 @@ Avisar antes y facilitar la baja o una opción de menor frecuencia.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Boletín | newsletter | Mensaje periódico a personas suscritas |
-| Doble confirmación | double opt-in | Alta que se completa desde el propio buzón |
-| Tasa de apertura | open rate | Proporción de envíos registrados como abiertos |
-| Tasa de clics | click rate | Proporción con clic en algún enlace |
-| Rebote | bounce | Envío devuelto por no poder entregarse |
-| Entregabilidad | deliverability | Capacidad de llegar al buzón |
-| Lista de exclusión | suppression list | Direcciones a las que no debe escribirse |
+| Precio fijo | fixed book price | Régimen legal que obliga a vender al precio fijado, con excepciones. |
+| Precio de tapa | cover price | Precio de venta al público indicado por la editorial. |
+| Precio de reventa | resale price | Precio al que un revendedor vende al público. |
+| Descuento institucional | institutional discount | Rebaja para compradores como bibliotecas o escuelas. |
+| Elasticidad | price elasticity | Sensibilidad de la demanda al precio. |
+| Piso de precio | price floor | Mínimo que cubre costos definidos. |
+| Liquidación | clearance | Venta rebajada de existencias antiguas. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el diseño del boletín con formulario, bienvenida, calendario y tres envíos.
+El artefacto es `politica-precios.md`: política de precios y descuentos de un título con límites y justificación.
 
 Lista de verificación:
 
-- Promesa clara y coherente con los envíos.
-- Casilla sin marcar y datos mínimos.
-- Confirmación y registro del permiso.
-- Baja en cada envío.
-- Tres números completos y accesibles.
-- Calendario realista.
-- Indicadores con sus límites.
+- Norma aplicable identificada con fuente y fecha, o ausencia declarada con la búsqueda hecha.
+- Piso calculado por canal.
+- Precio y descuentos con justificación.
+- Reglas de promoción con fechas y autorización.
+- Respuestas a tres peticiones.
+- Fecha de revisión.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Lista sin permiso o sin baja |
-| Suficiente | Alta correcta y tres envíos |
-| Sólido | Además prueba en dispositivos, autentica, protege datos y revisa con prudencia |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Norma | No se consultó | Identificada | Excepciones y sujetos aplicados |
+| Números | Sin piso | Piso por canal | Sensibilidad y compensación |
+| Política | Frases vagas | Reglas claras | Casos límite resueltos |
 
 ## Límites
 
-No sustituye el asesoramiento en protección de datos ni en comunicaciones comerciales, que varían por país y afectan especialmente a menores. No enseña la configuración técnica de cada proveedor. Los requisitos de entrega cambian.
+La clase no es un estudio de derecho comparado. Tampoco resuelve cómo se aplican las reglas de precio a casos complejos, como las ventas desde el extranjero a un comprador local, los paquetes que mezclan libros con otros productos o las membresías que incluyen descuentos, donde la respuesta depende del texto de cada norma y de cómo la interpretan las autoridades y los tribunales. Ante uno de esos casos, anota la duda y busca asesoría antes de anunciar. Las leyes citadas cambian y algunas se mencionan sin haberse consultado su texto vigente para esta versión; solo la española se revisó. La normativa de competencia, consumo, impuestos y publicidad de ofertas depende de la jurisdicción; no es asesoría legal.
 
-Declara el uso de inteligencia artificial y revisa que no invente hechos ni testimonios. No reproduzcas textos ajenos sin permiso. Cuida la accesibilidad y la frecuencia: el buzón de otra persona es un espacio prestado.
+No se cubre la fijación de precios en mercados de ocasión, saldos o segunda mano, que tienen circuitos propios. En ética, evita precios de referencia inflados para fingir descuentos. En accesibilidad, considera que el precio también es una barrera: bibliotecas y ediciones asequibles amplían el acceso. Si usas inteligencia artificial para resumir normas, contrasta siempre con el texto oficial y declara el uso.
+
+### ¿Qué hago si un cliente pide un descuento que no está en la política?
+
+No respondas en el momento. Di cuándo contestarás, calcula el margen con la condición pedida, comprueba que la ley la permita y piensa qué pasará si otro cliente pide lo mismo. Puedes ofrecer a cambio algo que mejore el acuerdo para ti, como compra en firme, pago anticipado, una sola entrega o mayor cantidad. Si la respuesta es no, explica el límite sin discutir la persona. Si es sí, anótala como excepción con vencimiento.
+
+### ¿Puedo regalar ejemplares con la compra?
+
+Depende de la ley. Donde hay precio fijo, un regalo puede considerarse rebaja encubierta y estar limitado o prohibido; en precio libre, se rige por las normas de consumo y promoción. Calcula además su costo: un ejemplar regalado cuesta impresión, envío y quizá regalía, según el contrato.
+
+### ¿El precio fijo incluye los libros electrónicos?
+
+Depende del país y de la norma. Algunos los incluyen y otros no, y hay reformas en curso en distintos lugares. Verifica antes de publicar en digital.
+
+### ¿Qué pasa si encuentro a un vendedor que rompe el precio?
+
+Reúne pruebas y averigua la norma. Algunas leyes prevén mecanismos de reclamación o sanción; otras vías son comerciales. Consulta antes de acusar públicamente.
 
 ## Fuentes
 
-- Google, directrices para remitentes de correo, https://support.google.com/a/answer/81126. Qué respalda: los requisitos de autenticación, tasa de correo no deseado y baja para envíos a Gmail. Estado: (oficial, consultada el 2026-12-26).
-- Apple, información legal sobre Mail Privacy Protection, https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/. Qué respalda: que el contenido remoto se descarga en segundo plano y el remitente no puede saber cuándo se lee. Estado: (oficial, consultada el 2026-12-26).
-- Reglamento (UE) 2016/679, Reglamento General de Protección de Datos. Qué respalda: el consentimiento como base de tratamiento con condiciones propias. Estado: (sugerida, no consultada en esta versión).
-- Directiva 2002/58/CE sobre privacidad en las comunicaciones electrónicas. Qué respalda: la existencia de normas específicas sobre comunicaciones comerciales por correo en la Unión Europea. Estado: (sugerida, no consultada en esta versión).
+- España, Ley 10/2007, de 22 de junio, de la lectura, del libro y de las bibliotecas, artículos 9 a 11, Boletín Oficial del Estado. Qué respalda: el ejemplo de precio fijo, exclusiones y descuentos (oficial, consultada el 2026-12-26).
+- Francia, Loi n° 81-766 du 10 août 1981 relative au prix du livre. Qué respalda: la existencia del precio único en Francia (sugerida, no consultada en esta versión).
+- Argentina, Ley 25.542 de defensa de la actividad librera. Qué respalda: la existencia de un régimen de precio uniforme (sugerida, no consultada en esta versión).
+- México, Ley de Fomento para la Lectura y el Libro. Qué respalda: el precio único de venta al público (sugerida, no consultada en esta versión).
+- Alemania, Gesetz über die Preisbindung für Bücher. Qué respalda: la existencia del precio fijo en Alemania (sugerida, no consultada en esta versión).
+- CERLALC, estudios sobre políticas del libro en Iberoamérica. Qué respalda: contexto regional del debate sobre precio (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se une con Sitio web y SEO, donde vivirá el formulario, con Comunidad de lectores y clubes y con Medición de campañas.
+Esta clase se apoya en Consignación, devolución y descuentos y completa Precio, impresión y regalías. Las compras de organismos aparecen en Ventas institucionales y compras públicas y la presencia en plataformas en Comercio electrónico y marketplace.
 
-El boletín necesita un lugar propio donde apuntarse y donde quien busca el libro encuentre información fiable. En Sitio web y SEO construirás ese lugar.
+El siguiente paso es Gestión de stock y reimpresiones. El precio decide cuánto entra por cada ejemplar; el stock decide cuántos hay para vender. Lleva tu piso de precio: te dirá cuánto puedes rebajar si algún día te sobran libros.
 
 ---
 
 <div align="center">
 
-**[← Clase 40.11](../../40/11/README.md) · [📘 Bloque 40](../../../partes/40-marketing-del-libro-y-comunidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.13 →](../../40/13/README.md)**
+**[← Clase 40.11](../../40/11/README.md) · [📘 Bloque 40](../../../partes/40-cadena-de-suministro-distribucion-y-ventas.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 40.13 →](../../40/13/README.md)**
 
-[⏮ Bloque 39](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md) · [Bloque 41 ⏭](../../../partes/41-historia-del-libro-y-de-la-edicion.md)
+[⏮ Bloque 39](../../../partes/39-direccion-y-gerencia-editorial.md) · [Bloque 41 ⏭](../../../partes/41-marketing-del-libro-y-comunidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

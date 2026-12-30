@@ -1,439 +1,360 @@
 <div align="center">
 
-# 📗 Clase 42.17 — Ética y privacidad de datos
+# 📗 Clase 42.17 — Edición digital y Kindle
 
-**Bloque 42 · Datos, analítica y economía editorial · clase 17 de 18**
+**Bloque 42 · Historia del libro y de la edición · clase 17 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 42.16](../../42/16/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.18 →](../../42/18/README.md)**
+**[← Clase 42.16](../../42/16/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.18 →](../../42/18/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Analista de datos editoriales](../../../roles/analista-datos-editoriales.md)
-
 ## Antes de empezar
 
-Las clases de este bloque usaron datos de ventas, visitas, campañas y lectura. Muchos hablan de personas. De ética, sostenibilidad y responsabilidad editorial traes la idea de que el oficio tiene deberes; de analítica web y de campañas, las métricas que se recogen al medir; de la psicología del lector, que leer es una actividad íntima.
+En Edición independiente y contracultura viste proyectos que publicaban con poco: mimeógrafo, fotocopia, cartón. En Libro de bolsillo y revolución del paperback viste que abaratar el objeto y cambiar de canal amplió el público. El libro electrónico lleva ambas ideas a un extremo: el ejemplar adicional casi no cuesta fabricar y el escaparate es una pantalla. Aquí estudias qué cambió de verdad y qué no.
 
-El caso conductor es la editorial inventada **Ediciones Faro de Tinta**. Tiene un boletín de correo, una tienda propia y formularios para talleres. Su editora ficticia, Lucía Paredes, encuentra una hoja con nombres, correos, teléfonos, fechas de nacimiento y comentarios sobre los gustos de 900 personas. Nadie recuerda para qué se pidió cada dato.
+El caso conductor es ficticio. Joaquín Meza dirige una pequeña editorial y tiene una novela lista para imprimir. Un socio insiste en publicar solo en digital, porque «el papel se acabó». Otro dice que el libro electrónico «no vende nada y además se piratea». Joaquín tiene que decidir qué ediciones hacer y a qué precio, y no quiere decidir con frases. Vas a ayudarle a reunir lo que se puede saber, con fecha, y a escribir lo que sigue siendo incierto.
 
-Vas a producir `politica-datos.md`: una **política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege**. Esta clase no es asesoría legal. La ley aplicable depende del país de la editorial, del de las personas y de otras circunstancias; verifica la norma vigente y consulta a un profesional cuando corresponda.
+El producto se llamará `impreso-vs-digital.md`: un resumen comparativo entre libro impreso y digital con costos, distribución, ventajas y límites, con la fecha en que consultaste cada condición comercial.
 
 ## Resultados de aprendizaje
 
-Al terminar la clase podrás:
+Al terminar esta clase podrás:
 
-1. Reconocer qué es un dato personal y cuáles requieren especial cuidado.
-2. Explicar finalidad, base legítima, consentimiento, minimización, plazo y seguridad.
-3. Distinguir seudonimizar de anonimizar y detectar riesgos de reidentificación.
-4. Diseñar formularios y boletines con información clara y baja sencilla.
-5. Responder a solicitudes de las personas y a un incidente.
-6. Redactar una política de una página coherente con lo que de verdad se hace.
+1. Ubicar antecedentes del libro electrónico y el papel de los lectores de tinta electrónica.
+2. Explicar qué es un formato de libro electrónico y en qué se diferencia el texto adaptable de la página fija.
+3. Describir cómo cambian los costos, la distribución y la relación de propiedad en el libro digital.
+4. Interpretar las condiciones de una tienda, con fecha, y calcular un ingreso por venta.
+5. Evaluar pronósticos sobre el papel y lo digital con criterios.
+6. Comparar ambas ediciones para una decisión concreta, sin extremos.
 
 ## Por qué importa
 
-Quien se suscribe a un boletín o compra un libro confía en que su información no acabará donde no imaginó. Un descuido, una lista compartida sin permiso o una filtración rompe esa confianza y puede tener consecuencias legales. Además, guardar datos tiene un costo: hay que protegerlos, actualizarlos y responder por ellos.
+Cualquier persona que publique hoy decide sobre lo digital, aunque sea para descartarlo. La elección afecta el precio, el público, la accesibilidad, los derechos, el archivo y la dependencia de unas pocas empresas. Además, el discurso sobre el libro digital está lleno de anuncios rotundos en ambos sentidos. Aprender a leerlos te protege de invertir por entusiasmo o de renunciar por temor.
 
-Lo comercialmente útil no es siempre lo correcto. Cruzar compras con gustos íntimos puede vender más y también incomodar o perjudicar.
+Hay una razón histórica: cada cambio de soporte que estudiaste trajo convivencia más que sustitución inmediata. El códice tardó en desplazar al rollo; la imprenta convivió con el manuscrito. No es una ley, pero sí una advertencia contra la prisa.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Finalidad | Para qué se usa cada dato | Limita usos nuevos |
-| Base legítima | Razón que permite tratarlo | Sin ella no hay tratamiento |
-| Minimización | Solo lo necesario | Menos riesgo |
-| Plazo | Cuánto se conserva | Evita acumular |
-| Seguridad | Medidas contra pérdida y acceso | Protege a las personas |
-| Derechos | Acceder, corregir, borrar y más | Devuelven control |
+| Formato | Texto estructurado que se reajusta | Permite cambiar letra y leer en muchos aparatos |
+| Lector dedicado | Pantalla que imita el papel | Hizo cómoda la lectura larga en pantalla |
+| Tienda | Catálogo, pago y entrega en un lugar | Concentra poder de precio y visibilidad |
+| Licencia | Se adquiere uso, no siempre propiedad | Cambia préstamo, reventa y permanencia |
+| Costo marginal bajo | Otra copia cuesta casi nada | Permite precios y ofertas distintos |
 
 ## La idea, paso a paso
 
-### Qué es un dato personal
+### Antecedentes: leer en una máquina
 
-Un **dato personal** es cualquier información sobre una persona identificada o identificable. No solo el nombre: también el correo, el teléfono, la dirección de envío, un identificador de cliente o la combinación de datos que permita saber de quién se trata. Las definiciones legales varían; consulta la que te aplique.
+La idea de leer en una máquina es anterior a los teléfonos. En 1971, Michael Hart empezó el **Proyecto Gutenberg** tecleando en un computador textos de dominio público para que cualquiera pudiera copiarlos; el proyecto sigue y reúne una gran biblioteca de obras libres. En los años ochenta y noventa circularon enciclopedias y diccionarios en discos, y algunos aparatos de lectura que no encontraron un público amplio.
 
-Una hoja sin nombres pero con ciudad pequeña, edad y título comprado puede permitir reconocer a alguien. No basta con borrar la columna de nombre.
+Los obstáculos de entonces explican lo que vino. Las pantallas cansaban, las baterías duraban poco, había pocos títulos, cada aparato usaba su propio formato y comprar un libro requería pasos complicados. Un libro electrónico exitoso necesitaba resolver todo eso a la vez, no solo tener una pantalla.
 
-### Datos que piden más cuidado
+### La tinta electrónica y el Kindle
 
-Muchas leyes distinguen categorías sensibles, como salud, ideas políticas o religiosas, origen étnico u orientación sexual. En una editorial pueden aparecer de forma indirecta: quien compra libros sobre una enfermedad, sobre fe o sobre identidad puede estar revelando algo íntimo. Las compras y la lectura pueden decir mucho de una persona. No infieras ni etiquetes esas características para vender.
+La **tinta electrónica** muestra texto mediante partículas que cambian de posición y permanecen sin gastar energía hasta el siguiente cambio. La pantalla refleja la luz como el papel, sin retroiluminación en los primeros modelos. Sony lanzó en Japón en 2004 un lector con esta tecnología, el Librié.
 
-### Menores
+El 19 de noviembre de 2007, Amazon presentó el primer **Kindle** en Estados Unidos, a 399 dólares, según su comunicado. Ofrecía descarga inalámbrica sin computador y sin cuota mensual de datos, una tienda con más de noventa mil libros, además de periódicos y revistas, capacidad para más de doscientos títulos, diccionario, anotaciones y varios tamaños de letra. La novedad decisiva fue la combinación: aparato, tienda, catálogo y entrega en un mismo sistema.
 
-Si publicas libros infantiles o juveniles, tus formularios pueden llegar a niñas y niños. La ley suele exigir cuidado especial y, a menudo, intervención de quien los representa. No recojas datos de menores que no necesites, y pregunta por las reglas de tu país antes de abrir un club o un concurso.
+Fíjate en el mecanismo. El lector compraba y empezaba a leer en poco tiempo, sin cables ni archivos que mover. Cada paso eliminado reducía el motivo para no comprar. El precio de esa comodidad fue entrar en el sistema de un solo vendedor.
 
-### La finalidad
+### Otras pantallas
 
-Antes de recoger un dato, escribe para qué. «Enviar el boletín mensual» es una finalidad. «Para lo que surja» no lo es. Los usos posteriores que la persona no podía esperar requieren revisar la base y, muchas veces, pedir permiso otra vez.
+Pronto hubo más lectores dedicados de distintas marcas, como los de Kobo, y tabletas y teléfonos que leen libros entre muchas otras cosas. En 2010 Apple presentó el iPad con su tienda de libros. Cada tipo de pantalla invita a una lectura distinta: el lector de tinta favorece sesiones largas sin distracciones; el teléfono está siempre a mano y compite con mensajes y juegos.
 
-### La base legítima
+No supongas que todos leen en un lector dedicado. En muchos mercados el teléfono es la pantalla principal. Si vas a publicar, prueba tu libro en una pantalla pequeña.
 
-Para tratar datos se necesita una razón admitida por la ley. El **consentimiento** es una de ellas, pero no la única: también puede haber contratos, obligaciones legales u otros supuestos, según la norma aplicable. Para el envío de una compra, el contrato suele ser la razón; para publicidad, muchas veces se exige consentimiento. No des por hecho cuál aplica.
+### Formatos: texto adaptable y página fija
 
-### El consentimiento que vale
+Un libro electrónico es un conjunto de archivos con texto, imágenes, estilos y datos descriptivos. El formato abierto más extendido es **EPUB**. La especificación vigente que consulté es **EPUB 3.3**, publicada como Recomendación del W3C, con página fechada el 13 de enero de 2026. EPUB se basa en tecnologías web: el contenido se escribe en lenguaje de marcado y se empaqueta en un solo archivo.
 
-Cuando dependes del consentimiento, debe ser libre, informado, específico y demostrable según lo que la norma pida. Una casilla marcada de antemano no expresa decisión. Mezclar «acepto las condiciones» con «quiero publicidad» en una sola casilla no es claro. Guarda cuándo, cómo y qué texto aceptó la persona. Retirarlo debe ser tan fácil como darlo.
+En un EPUB **adaptable** (*reflowable*), el texto fluye según el tamaño de pantalla y las preferencias: el lector aumenta la letra y cambian las líneas y las «páginas». En el de **disposición fija**, cada página conserva su diseño, útil para álbumes o libros muy gráficos, a costa de comodidad en pantallas chicas. El **PDF** conserva la página tal como se maquetó y suele resultar incómodo en un teléfono.
 
-### La minimización
+La consecuencia editorial es fuerte. Las referencias a «la página 47» dejan de funcionar en texto adaptable; hay que usar encabezados, índices enlazados y numeración de secciones. Y el diseñador pierde parte del control que tenía sobre el papel, a cambio de que el lector adapte el texto a sus necesidades.
 
-**Minimización** significa recoger solo lo que la finalidad requiere. Para un boletín basta el correo, y quizá un nombre para saludar. La fecha de nacimiento, el teléfono y la dirección no hacen falta. Lo que no tienes no se puede filtrar.
+![Secuencia de cinco pasos por los que un texto digital pasa del archivo editorial a la tienda y de allí al dispositivo y a la cuenta del lector](../../../assets/diagramas/clases/42-17-1.svg)
 
-![Cuatro cuadrantes que cruzan utilidad alta o baja con sensibilidad alta o baja de un dato para decidir si recogerlo](../../../assets/diagramas/clases/42-17-3.svg)
+La secuencia muestra los pasos entre tu archivo y la lectura. Sostiene que la calidad depende de todo el recorrido: un buen texto mal estructurado se ve mal en cualquier aparato. No sirve como manual técnico, porque cada tienda tiene requisitos propios que cambian y deben consultarse.
 
-El cuadro cruza utilidad y sensibilidad. La conclusión que sostiene es que la mayoría de los datos poco útiles deben dejarse sin recoger. Deja de valer si «útil» se define como «quizá algún día»: la utilidad se mide contra una finalidad escrita.
+### Accesibilidad como requisito
 
-### Informar con claridad
+El texto digital bien estructurado puede leerse en voz alta por un programa, ampliarse o cambiar de contraste. Para eso necesita encabezados reales, orden de lectura correcto, descripciones de imágenes y navegación. Un PDF hecho de imágenes escaneadas no ofrece nada de esto.
 
-En el momento de recoger, di quién eres, qué datos pides, para qué, con quién los compartes, cuánto los conservas y cómo ejercer derechos. Usa palabras corrientes. Un aviso largo que nadie lee no informa; puedes dar lo esencial en pocas líneas y un enlace a la política completa.
+En la Unión Europea, la **Ley Europea de Accesibilidad**, aplicable desde junio de 2025, incluye los libros electrónicos entre los productos y servicios que abarca, con condiciones y excepciones. Si vendes en ese mercado, consulta la norma y su aplicación nacional; aquí no se ofrece asesoría legal. La clase Digital publishing, EPUB y accesibilidad enseña a preparar los archivos.
 
-### El boletín de Faro de Tinta
+### Los costos: qué desaparece y qué permanece
 
-El ejemplo del temario: una editorial conserva solo los datos necesarios y permite darse de baja fácilmente. En la práctica: pide solo correo; explica que enviará novedades una vez al mes; confirma la suscripción con un mensaje; incluye en cada envío un enlace de baja que funcione sin iniciar sesión; y borra o bloquea la dirección según lo que la ley y la finalidad exijan tras la baja. No pidas razones para irse ni escondas el enlace.
+El libro electrónico no tiene papel, imprenta, almacén de ejemplares ni transporte físico, y no se agota. La copia adicional cuesta muy poco. Pero siguen allí casi todos los costos anteriores a la impresión: autoría, edición, corrección, diseño, traducción, metadatos, promoción. Se agregan la producción y prueba del archivo, la comisión de la tienda y, a veces, costos de entrega.
 
-### El plazo de conservación
+Decir que un libro electrónico «no cuesta nada» confunde el costo marginal con el costo total. **Costo marginal** es lo que cuesta producir una unidad más. **Costo total** incluye todo lo que hubo que pagar antes de la primera venta. Joaquín, que ya pagó la edición para el papel, podrá repartirla entre dos formatos; no desaparece.
 
-Define cuánto tiempo guardas cada tipo de dato y qué pasa al terminar. Las facturas suelen tener plazos fijados por la ley; la lista del boletín dura mientras la persona siga suscrita, y los formularios de un taller, poco después de terminado. «Indefinidamente» casi nunca es una respuesta. Programa la revisión en el calendario.
+### El dinero en una tienda: un ejemplo con fecha
 
-![Ciclo de vida de un dato personal: decidir la finalidad, recoger lo mínimo, usar y proteger, y borrar o anonimizar antes de revisar de nuevo](../../../assets/diagramas/clases/42-17-1.svg)
+Según la ayuda de Kindle Direct Publishing consultada el 26 de diciembre de 2026, los autores y editores que publican allí eligen una regalía del **35 %** o del **70 %** del precio sin impuestos. La opción del 70 % descuenta un costo de entrega según el tamaño del archivo, solo aplica a ventas en los territorios incluidos en esa opción (las demás ventas pagan el 35 %) y está reservada a obras protegidas por derechos; las obras de dominio público quedan en el 35 % salvo contenido original sustancial. La opción exige además precios dentro de rangos que la propia tienda indica: verifícalos antes de fijar el tuyo.
 
-El ciclo recorre la vida de un dato. Sostiene que borrar forma parte del diseño y no es un accidente. Deja de valer si hay obligaciones legales que impiden borrar antes de un plazo; en ese caso se restringe el acceso y se anota la razón.
+**Ejemplo ficticio con esas reglas.** Precio de 4,99 dólares sin impuestos y costo de entrega de 0,10. Con 70 %: 0,70 por (4,99 menos 0,10), es decir, unos 3,42. Con 35 %: unos 1,75. La cifra cambia si hay impuestos, si el comprador está fuera de los territorios o si la tienda ajusta el precio para igualar a otro vendedor. No la traslades a otras tiendas, que tienen sus propias condiciones.
 
-### Seguridad proporcionada
+### La política de precios
 
-No hace falta un departamento de seguridad para hacer lo básico: contraseñas largas y distintas guardadas en un gestor, verificación en dos pasos cuando exista, acceso solo para quien lo necesita, copias de respaldo protegidas, actualización de programas, evitar enviar listas por correo y borrar archivos de trabajo cuando ya no sirven. Si usas un proveedor, revisa qué hace con los datos y firma lo que la ley exija.
+Con lo digital aparecieron precios muy distintos para el mismo texto: ofertas de un día, primeros tomos gratuitos para enganchar a una serie, suscripciones en que se paga una cuota por leer lo que haya en un catálogo. También hubo un conflicto sobre quién fija el precio. En el modelo **mayorista**, la tienda compra con descuento y decide el precio final; en el modelo de **agencia**, el editor fija el precio y la tienda cobra comisión.
 
-### Compartir y proveedores
+En 2012, las autoridades de Estados Unidos demandaron a Apple y a varias grandes editoriales por acordar precios de libros electrónicos; las editoriales llegaron a acuerdos y los tribunales fallaron contra Apple. No concluyas de ello que el modelo de agencia sea ilegal en sí: lo sancionado fue la coordinación. Las reglas de precio fijo de algunos países añaden otra capa; verifícalas en cada mercado.
 
-Un servicio de correo o una tienda en línea tratan datos por tu cuenta. Debes saber quiénes son, qué hacen y dónde guardan la información, sobre todo si sale del país. Vender o regalar una lista a terceros, incluso a editoriales amigas, requiere una base clara; lo habitual y prudente es no hacerlo.
+### El dominio público en pantalla
 
-### Seudonimizar y anonimizar
+Las obras cuyo plazo de protección venció pueden copiarse libremente donde así sea, y la red facilitó que circulen en muchas versiones. El Proyecto Gutenberg es el ejemplo más antiguo de los que viste. La consecuencia es que un clásico puede encontrarse gratis en digital y venderse a la vez en ediciones de pago.
 
-**Seudonimizar** es reemplazar el nombre por un código y guardar la clave aparte. El dato sigue siendo personal para quien puede unirlo. **Anonimizar** es transformarlo para que la persona no pueda identificarse con medios razonables, y eso es más difícil de lo que parece.
+Lo que se paga en esas ediciones es el trabajo añadido: traducción nueva, texto revisado, notas, diseño, un archivo bien hecho. Cuando una edición de pago copia un texto libre sin mejorar nada, el lector sale perdiendo, y la tienda de tu ejemplo de regalías distingue ese caso: sin contenido original sustancial, la obra de dominio público queda en la opción del 35 %.
 
-![Comparación entre un dato seudonimizado, que aún puede unirse a una persona con otra información, y uno anonimizado, que no permite identificarla](../../../assets/diagramas/clases/42-17-2.svg)
+Dos cuidados. «Libre en un país» no significa libre en todos, porque los plazos varían, y una traducción o un prólogo recientes tienen su propia protección aunque la obra sea antigua. Antes de reutilizar un texto digital, identifica de dónde viene, qué edición reproduce y bajo qué permiso. La clase Historia de los derechos de autor explica por qué existen esos plazos.
 
-La comparación separa dos operaciones que se confunden. La conclusión que sostiene es que cambiar nombres por códigos no quita obligaciones. Deja de valer si se cree que anonimizado significa eternamente seguro: con nuevos datos disponibles, lo que era anónimo puede dejar de serlo.
+### Precios, percepción y lectores
 
-### Agregar para proteger
+El precio de un archivo se percibe de otro modo que el de un ejemplar. Sin papel ni peso, muchos esperan pagar menos, y algunos editores temen que un precio bajo desvalorice la obra. Ambas reacciones merecen atención y ninguna es una ley. Las ofertas temporales, la entrega gratuita del primer tomo de una serie o la inclusión en una suscripción son herramientas cuyo efecto depende del libro y del público.
 
-En informes usa totales y grupos, no filas de personas. Cuidado con los grupos pequeños: si «lectores mayores de 70 en una localidad que compraron poesía» es una sola persona, la cifra la delata. Define un mínimo, por ejemplo no mostrar grupos de menos de 10, y declara que es una convención propia.
+Para probar en lugar de adivinar, cambia una sola cosa por vez, define de antemano qué medirás y durante cuánto tiempo, y no atribuyas al precio lo que pudo causar una reseña o una fecha festiva. Con pocas ventas, las diferencias pueden ser puro azar; dilo en tu informe en vez de sacar una regla de tres compradores.
 
-### Datos de lectura y compras
+En un modelo de suscripción, el ingreso del editor suele depender de cuánto se lee o de reglas internas de reparto, no de un precio fijo por título. Antes de incluir un libro, averigua cómo se calcula, qué exige a cambio y cuánto puede variar, con la fecha de la consulta.
 
-Algunas plataformas y aplicaciones registran qué se abre, cuánto se avanza y qué se subraya. Aunque esa información exista, no significa que debas usarla. Pregunta si el lector lo sabe, si le sorprendería y si el beneficio es para él o solo para ti. Usar el historial para sugerir un libro puede ser aceptable; deducir una crisis personal para venderle algo, no.
+### La licencia: tienes acceso, no siempre un objeto
 
-### Derechos de las personas
+Al comprar un libro en papel, el ejemplar es tuyo: lo prestas, lo regalas, lo revendes. Al «comprar» un libro electrónico en una tienda, con frecuencia adquieres una **licencia** para usarlo bajo condiciones. Puede estar ligado a una cuenta, protegido con **gestión digital de derechos** (DRM) que impide copiarlo o abrirlo en otras aplicaciones, y sujeto a cambios del servicio.
 
-Según la ley aplicable, una persona puede pedir acceso a sus datos, corrección, eliminación, oposición a ciertos usos o portabilidad. Prepara un canal de contacto, una forma de verificar la identidad sin pedir más de lo necesario y un plazo interno de respuesta compatible con el legal. Registra cada solicitud y cómo se resolvió.
+![Comparación entre comprar un libro impreso y adquirir un libro electrónico respecto de propiedad, préstamo, reventa y permanencia](../../../assets/diagramas/clases/42-17-2.svg)
 
-### Cuando algo sale mal
+La comparación resume la diferencia. Permite concluir que «mismo texto» no significa «mismo producto». Deja de ser tan nítida cuando el editor vende el archivo sin protección y con permisos amplios; por eso hay que leer las condiciones concretas y no suponerlas.
 
-Un **incidente** es una pérdida, un acceso indebido o una divulgación de datos. Escribe de antemano quién actúa: contener, averiguar qué y a cuántos afectó, documentar, avisar a la autoridad y a las personas si la norma lo exige y en los plazos que fije, y corregir la causa. No ocultes el problema ni prometas lo que no sabes.
+Las bibliotecas viven este cambio de modo directo: no pueden simplemente comprar un ejemplar y prestarlo para siempre; dependen de licencias con límites de préstamos o de tiempo. Lo verás en Historia de las bibliotecas.
 
-### El inventario de datos
+### La piratería
 
-No puedes proteger lo que no sabes que tienes. Un **inventario** es una tabla con una fila por conjunto de datos: qué contiene, de quién, de dónde llegó, para qué se usa, quién puede verlo, dónde está, cuánto se conserva y qué proveedor interviene. Incluye lo que está en correos personales, hojas sueltas, teléfonos y carpetas compartidas. En el caso de Faro de Tinta, además de la hoja de 900 había una lista antigua de una feria en un cuaderno y una copia del boletín en el ordenador de una persona que ya no trabaja allí.
+Copiar un archivo es fácil, y la distribución no autorizada existe. Cuánto afecta a las ventas es discutido y depende del género, el mercado y el precio. Poner candados puede reducir algunas copias y molestar a quien compró legítimamente. No des porcentajes de pérdidas sin una fuente y sin decir cómo se calcularon: muchas estimaciones suponen que cada copia no autorizada habría sido una venta, algo que no se puede dar por hecho.
 
-El inventario no necesita un programa especial. Una hoja mantenida al día vale más que un sistema que nadie actualiza.
+### Lo que cambió en la producción
 
-### Las bases de los distintos usos
+El libro digital obligó a preparar los textos con **estructura**: títulos marcados como tales, notas enlazadas, imágenes descritas. Muchas editoriales adoptaron flujos en que un mismo archivo maestro genera la edición impresa y la electrónica. Esto ahorra errores si se hace bien y los multiplica si la corrección se aplica a una versión y no a la otra.
 
-Separa los usos, porque cada uno puede apoyarse en una razón distinta. Para enviar un libro comprado necesitas la dirección: está ligada a cumplir lo que la persona pidió. Para guardar la factura puede haber una obligación tributaria. Para enviarle novedades cada mes puede hacer falta su consentimiento. Mezclarlos lleva a errores, como borrar lo que la ley obliga a conservar o usar una dirección de envío para publicidad que nunca aceptó.
+Los **metadatos** —título, autoría, materias, descripción, identificador, público— pasaron a ser decisivos, porque en una tienda no hay estante que hojear: el libro se encuentra por búsqueda y recomendación. Un libro sin buena ficha es casi invisible. Cada edición y formato suele llevar su propio identificador.
 
-Escribe junto a cada uso la base que crees aplicable y marca como pendiente lo que necesite confirmación profesional.
+### Qué es exactamente un libro electrónico
 
-### Medir sin vigilar
+Conviene separar tres cosas que se llaman igual. La **obra** es el texto, con su autoría. El **archivo** es la forma concreta que toma, con sus marcas, imágenes y datos. El **servicio** es lo que te permite obtenerlo y leerlo: tienda, cuenta, aplicación, sincronización. Cuando alguien dice «compré un libro electrónico», suele haber comprado acceso a un archivo a través de un servicio.
 
-En analítica se puede aprender mucho con poco. Para saber si una campaña trae visitas basta contar visitas por origen; no necesitas seguir a cada persona por distintos sitios. Los parámetros de campaña identifican el envío, no a quien lo abrió. Algunos sistemas de correo registran aperturas con imágenes invisibles, y ciertas protecciones de privacidad, como la de Mail en iPhone, ocultan la dirección IP e impiden saber con certeza si se abrió. Es otra razón para no depender de medir conductas individuales.
+La distinción aclara muchos malentendidos. Si la tienda cierra una cuenta, la obra sigue existiendo, pero tu acceso puede perderse. Si el editor corrige una errata, el archivo cambia y algunos servicios actualizan el que ya tienes, lo que es útil y también inquietante: el texto que citaste puede no ser el mismo mañana. Si cambias de aparato, lo que puedas llevarte depende del formato y de la protección.
 
-Antes de activar un rastreador o un píxel publicitario, pregunta qué datos envía a terceros y si tu país exige permiso previo. Si no lo necesitas, no lo instales.
+Para tu trabajo editorial, esta separación obliga a llevar **control de versiones**: saber qué archivo está en cada tienda, con qué fecha y qué cambios incluye. Una corrección aplicada al papel y olvidada en el digital produce dos libros distintos con el mismo título, y el lector que compare no sabrá cuál es el bueno.
 
-### Los datos de autores y colaboradores
+### La tienda como escaparate
 
-Una editorial también guarda datos de autores, traductores, correctoras y proveedores: documentos de identidad, cuentas bancarias, direcciones, contratos, a veces datos de salud por una ausencia. Se aplican los mismos principios y el acceso debe ser todavía más restringido. No los mezcles con las listas comerciales ni los compartas en hojas que ve todo el equipo. Borra o archiva lo que ya no sea necesario, respetando los plazos legales.
+En una librería, los libros compiten por un espacio limitado y por la atención de quien pasa. En una tienda en línea el espacio es casi infinito y la competencia es por aparecer en los primeros resultados, en recomendaciones y en listas. Los criterios de esos sistemas no suelen ser públicos en detalle y cambian.
 
-### Las opiniones y comentarios en formularios
+El editor puede influir en lo que sí controla: título y subtítulo claros, descripción honesta, materias bien elegidas, palabras que un lector usaría para buscar, portada legible en miniatura. Hay publicidad pagada dentro de las tiendas, con un costo que debe entrar en las cuentas. Y están las reseñas de lectores, que pesan en la decisión y que no deben comprarse ni fingirse: además de engañar, incumple normas de las plataformas y puede incumplir leyes de consumo.
 
-Los campos de texto libre son una puerta a datos que no pediste: alguien cuenta una enfermedad o una situación familiar para explicar por qué quiere un libro. No los uses para clasificar. Limita quién puede leerlos, no los copies a otras listas y bórralos cuando cumplan su función. Si no necesitas texto libre, no lo pongas.
+Una tienda dominante reúne catálogo, pago, aparato y datos de lectura. Eso le da poder para fijar condiciones que el editor pequeño no puede discutir. La historia del bolsillo te mostró que el canal cambia quién compra; aquí cambia además quién conoce al comprador. El editor muchas veces no sabe quién leyó su libro ni puede escribirle.
 
-### Cesiones entre editoriales y eventos
+### Autoría, derechos y contratos en lo digital
 
-En ferias y alianzas es común pedir datos para varias organizaciones a la vez. Di quién los recibirá, permite elegir por separado y no des por hecho que aceptar un sorteo significa aceptar publicidad de todos. Si compartes una lista para un evento común, acuerda por escrito para qué se usará y cuándo se borrará.
+Muchos contratos firmados antes de que existiera el libro electrónico no lo mencionaban, y eso generó disputas sobre quién podía publicarlo. Los contratos actuales suelen incluir cláusulas específicas sobre formatos digitales, con regalías distintas de las del papel, calculadas a veces sobre el ingreso neto de la editorial y no sobre el precio de venta.
 
-### El diseño de un formulario
+Esa diferencia importa mucho. Un 25 % del neto no es un 25 % del precio: si la editorial recibe 3,42 por una venta, el 25 % son unos 0,86. Antes de comparar porcentajes, pregunta sobre qué base se calculan, qué descuentos se restan y con qué frecuencia se liquida. Las cifras que uses en un ejemplo son supuestos, no tarifas del sector.
 
-Pon cada campo con su motivo a la vista, marca cuáles son obligatorios y por qué, usa casillas separadas y sin marcar para cada finalidad, escribe el aviso breve junto al botón y prueba el formulario con teclado y lector de pantalla. Confirma la suscripción con un correo que pida activarla: así evitas que alguien inscriba la dirección de otra persona. La experiencia de baja debe ser igual de sencilla.
+También reaparece la reversión de derechos: un libro digital nunca se «agota», de modo que una cláusula basada en la disponibilidad puede no activarse jamás. Conviene acordar un umbral de ventas o de ingresos. Lo jurídico depende de la ley aplicable y del texto; no es asesoría legal.
 
-### Seguridad en el trabajo diario
+### Datos de lectura y privacidad
 
-La mayor parte de los incidentes pequeños vienen de hábitos: enviar un correo con todas las direcciones visibles, adjuntar la hoja equivocada, dejar un archivo en una carpeta pública, compartir una contraseña por mensaje. Reglas sencillas ayudan: usar el envío del proveedor y no el correo personal para campañas, revisar destinatarios antes de enviar, no descargar listas completas sin necesidad y cerrar el acceso de quien deja el equipo el mismo día.
+Un lector electrónico conectado puede registrar qué páginas se leen, cuánto se tarda y qué se subraya. Esos datos sirven para sincronizar aparatos y, en manos del vendedor, para recomendar y medir. También revelan intereses, convicciones o problemas personales.
 
-### Evaluar antes de empezar algo nuevo
+Una biblioteca tradicionalmente cuida la reserva de lo que cada persona lee. El préstamo digital a través de proveedores comerciales añade terceros a esa relación. Al elegir un proveedor o diseñar un servicio, pregunta qué datos se recogen, para qué, cuánto se guardan y si el lector puede negarse. La respuesta está en las políticas de privacidad y en la ley de protección de datos del país.
 
-Antes de un proyecto que use datos de forma distinta, por ejemplo un sistema de recomendación propio, un club de lectura con perfiles o la combinación de compras y visitas, hazte preguntas por escrito. ¿Qué datos usa? ¿Quién podría resultar perjudicado y cómo? ¿Es esperable para la persona? ¿Hay una forma menos invasiva de lograr lo mismo? ¿Qué pasa si se filtra? ¿Puede alguien decir que no sin perder el servicio? Algunas normas exigen una evaluación formal cuando el riesgo es alto; verifica si la tuya lo hace.
+Para un editor, los datos pueden ser valiosos: saber dónde abandonan los lectores una guía práctica ayuda a mejorarla. Pero conviene usarlos agregados, sin identificar personas, y no prometer a los autores mediciones que la tienda no entrega.
 
-Si la respuesta a la segunda pregunta incluye a menores o a personas vulnerables, detente y pide asesoría antes de seguir.
+### Lo que el papel conserva
 
-### La asimetría entre lo que sabes y lo que la persona cree
+El ejemplar impreso no necesita batería, cuenta ni compatibilidad. Se presta, se anota, se regala y puede durar mucho si el papel es bueno. Permite hojear y recordar dónde estaba algo por su posición física. En aulas, cárceles, zonas sin buena conexión o para niños pequeños, esas cualidades pesan.
 
-Una buena prueba es imaginar que lees en voz alta, ante la persona afectada, lo que haces con sus datos. Si explicas «guardamos tu correo para enviarte novedades», no hay sorpresa. Si tuvieras que decir «cruzamos lo que compraste con tus visitas para adivinar si estás pasando un mal momento», probablemente no querrías decirlo. Lo que no te atreves a explicar es una señal de que no deberías hacerlo, aunque una interpretación de la norma lo permitiera.
+Sus límites son los que viste en otras clases: hay que imprimir antes de vender, almacenar, transportar y asumir devoluciones; se agota; cambiar el tamaño de letra exige otra edición. No hay un ganador: hay usos. Un manual de consulta que se actualiza cada año, una novela de viaje, un libro de arte y un texto escolar piden decisiones distintas.
 
-### Elegir proveedores
+La impresión bajo demanda difumina la frontera: un archivo digital se convierte en un ejemplar cuando alguien lo pide. Reduce existencias y riesgo, a cambio de un costo por ejemplar mayor. La verás en la clase sobre autopublicación.
 
-Antes de contratar un servicio de correo, de tienda o de encuestas, revisa qué datos guarda, dónde, cuánto tiempo, quién puede acceder, cómo se exportan y cómo se borran al terminar el contrato. Busca las condiciones de tratamiento y los acuerdos que la ley requiera entre quien decide y quien trata por encargo. Prefiere herramientas que permitan exportar y eliminar sin depender de soporte. Anota la fecha en que revisaste sus condiciones, porque cambian.
+### Audiolibro y otras formas
 
-### Responder una solicitud
+El audiolibro existe desde las grabaciones en discos y cintas, y creció con la descarga y la escucha en el teléfono. No es un libro electrónico: es una interpretación grabada, con narrador, estudio y derechos propios. Puede abrir el libro a quienes no pueden leer texto, a quienes prefieren escuchar o leen mientras hacen otra cosa.
 
-Cuando alguien pide sus datos o su borrado, sigue siempre el mismo camino. Registra la fecha, comprueba con un medio proporcionado que es quien dice ser, busca en todos los lugares del inventario, responde en el plazo que marque la ley y explica qué se hizo y qué se conserva por obligación. No pidas más datos de los necesarios para verificar: un documento de identidad completo para dar de baja un boletín es excesivo. Si no puedes atender algo, di por qué y cómo reclamar.
+Hay además lecturas por entregas en aplicaciones y plataformas donde los autores publican capítulos y los lectores comentan. Retoman el folletín que estudiaste en la clase sobre prensa y alfabetización, con ritmos, medición y modos de pago nuevos. Ninguna de estas formas reemplaza por sí sola a las demás.
 
-### Borrar de verdad
+### La convivencia con el papel
 
-Eliminar una fila de una hoja no borra las copias: la exportación descargada, el respaldo, el correo reenviado o el cuaderno de la feria. El inventario permite localizarlas. Los respaldos suelen tener un ciclo propio; explica cuándo se sobrescriben. Y deja anotado que se atendió la solicitud sin conservar los datos borrados, salvo lo imprescindible para demostrarlo, como una fecha y un identificador.
+A comienzos de los años 2010 abundaron los anuncios de que el papel desaparecería pronto. No ocurrió: en muchos mercados el impreso siguió siendo la mayor parte de las ventas, mientras el digital ocupaba una porción importante en ciertos géneros, como la ficción de consumo rápido, y el audiolibro crecía. La proporción varía según país, género y año, y las estadísticas no siempre incluyen la autopublicación. Por eso no doy aquí cifras: búscalas con fecha y fuente para tu mercado.
 
-### Las cifras que se publican
+![Cuatro cuadrantes que cruzan afirmaciones sobre el libro digital según si tienen datos fechados y si hablan del futuro o del pasado](../../../assets/diagramas/clases/42-17-3.svg)
 
-Cuando compartas resultados de lectores, encuestas o ventas, piensa en quién puede ser reconocido. Agrupa, redondea y no muestres casos individuales aunque sean anecdóticos y parezcan simpáticos. Si citas un comentario de un lector, pide permiso y quita detalles que lo identifiquen. La cita que parece anónima puede no serlo en un pueblo pequeño o en un grupo de amigos.
+La matriz sirve para clasificar lo que leas. Sostiene que un pronóstico solo es útil si dice de qué depende y qué lo refutaría. No elimina la incertidumbre: un escenario bien escrito también puede fallar.
 
-### Cultura interna
+### Cambios en la lectura
 
-Una política funciona si las personas que manejan datos la conocen. Dedica una breve reunión a explicarla, muestra un caso, deja claro a quién preguntar y haz que avisar de un error no tenga castigo automático. La mayoría de los problemas se contienen cuando alguien se atreve a decir pronto que se equivocó.
+Se discute si leer en pantalla reduce la comprensión o la atención. Hay investigaciones con resultados que dependen de la tarea, la extensión del texto, el aparato y la persona. Evita afirmar que el papel «siempre» es superior o que no hay diferencia. Lo que sí puedes observar es que las pantallas permiten buscar, subrayar con registro automático y cambiar la letra, y que la relectura y la orientación dentro del libro se sienten distintas.
 
-### Un ejemplo de reidentificación
+### Archivo y permanencia
 
-Con datos inventados: un informe de un club de lectura muestra «mujeres, 60 a 70 años, barrio Norte, que compraron el libro sobre duelo: 1». Quien conoce el barrio puede saber quién es. Ninguna columna decía su nombre. La solución no es solo quitar la columna del barrio: se puede agrupar edades en tramos más amplios, juntar barrios, publicar solo totales o no publicar el cruce. Antes de compartir una tabla, mira las celdas pequeñas y pregunta quién podría reconocerse o ser reconocido en ellas.
+Un libro en papel bien guardado puede leerse dentro de un siglo sin más herramienta que los ojos. Un archivo depende de que existan programas que lo abran, soportes donde copiarlo y alguien que se ocupe de migrarlo. La historia del libro te mostró que lo que sobrevive es lo que alguien volvió a copiar; lo digital no rompe esa regla, la acelera.
 
-Recuerda que combinar dos informes aparentemente inocentes puede revelar lo que ninguno muestra solo. Si publicas el total de compradores de un libro y el total sin un grupo, la resta delata al resto.
+Para una editorial pequeña, las medidas son concretas: guardar el archivo maestro y las versiones publicadas en más de un lugar, con nombres claros y fecha; conservar fuentes, imágenes y permisos junto al texto; usar formatos abiertos siempre que se pueda; y revisar cada cierto tiempo que los respaldos se abren. El depósito legal, donde exista para publicaciones digitales, añade una copia institucional. Averigua qué exige tu país, porque las obligaciones difieren.
 
-### Cuando la persona cambia de opinión
-
-El consentimiento se puede retirar, y la retirada debe surtir efecto donde se usa el dato, no solo en la hoja principal. Si alguien se da de baja del boletín, comprueba que no siga en una campaña publicitaria, en una audiencia personalizada de una red social o en la lista de un proveedor. Guardar una lista de bajas con lo mínimo evita volver a escribirle por error cuando se importe una copia antigua. Explica en la política que conservas ese registro y por qué.
-
-### Regalos, sorteos y ofertas
-
-Los sorteos son una tentación para recoger muchos datos. Separa la participación de la publicidad, di quién organiza, cuánto duran los datos, cómo se elige y avisa al ganador, y qué pasa con el resto. Pide a los ganadores los datos de entrega solo cuando lo sean. Algunos países regulan los sorteos y concursos; revisa las reglas antes de anunciarlo.
-
-### Lo que no se soluciona con una política
-
-Un texto bien escrito no corrige una lista comprada, un formulario que pide lo que no necesita ni una contraseña compartida por todo el equipo. La política es la promesa; la práctica es el cumplimiento. Haz una revisión corta cada semestre: elige tres datos del inventario y comprueba que existen donde dice, que se borran cuando dice y que acceden quienes dice. Los desajustes que encuentres valen más que otra versión del texto.
-
-### El dato que se hereda
-
-Las editoriales cambian de personas, de programas y a veces de dueño. Los datos viajan con esos cambios y con ellos sus condiciones. Antes de migrar una lista a otro programa, limpia lo que ya no corresponde, documenta de dónde salió y qué permiso tenía cada dirección y no la mezcles con otra cuya procedencia desconoces. En una fusión o compra, las personas pueden tener derecho a saber que sus datos cambian de responsable; verifícalo. Lo que nadie puede explicar de dónde vino conviene no usarlo.
-
-### Escuchar sin recoger de más
-
-Para conocer a tus lectores no hace falta acumular perfiles. Puedes preguntar en una presentación, hacer una encuesta anónima y breve, conversar en una librería o mirar qué libros se piden juntos en totales agregados. Explica para qué preguntas y qué harás con las respuestas. La información que la gente ofrece con gusto suele ser más útil que la que se deduce sin que lo sepa.
-
-### Cuando hay un conflicto entre interés y respeto
-
-Habrá momentos en que una campaña más personalizada prometa más ventas y el respeto aconseje menos. Resuelve con criterios escritos de antemano: qué datos nunca se cruzan, qué grupos no se segmentan y quién puede aprobar una excepción. Si una decisión te exigiera ocultarla a la persona afectada, esa es la respuesta. La confianza tarda años en construirse y un solo episodio puede perderla, algo que ninguna métrica de la campaña mostrará a tiempo.
-
-### Las cookies y los rastreadores en tu sitio
-
-Un sitio puede guardar pequeños archivos o identificadores en el dispositivo de quien lo visita, para recordar un carrito, mantener una sesión o medir y anunciar. No todos tienen la misma razón de ser: los que permiten que la tienda funcione suelen tratarse distinto de los publicitarios o analíticos. En varios países se exige informar y, para algunos, pedir permiso antes de activarlos, con la posibilidad real de rechazar. Haz un listado de los que tu sitio usa, incluidos los que añaden vídeos o botones de terceros, y elimina los que no sabes para qué están.
-
-Un aviso que solo ofrece aceptar, o que esconde el rechazo, no da una elección. Aunque tu ley local sea menos exigente, ofrecer rechazar con la misma facilidad es una práctica respetuosa.
-
-### Las transferencias a otros países
-
-Muchos proveedores almacenan datos fuera del país. La norma aplicable puede exigir condiciones para ello, como garantías contractuales o que el destino cumpla ciertos requisitos. No basta con que el servicio sea popular. Anota dónde se guardan, qué garantías declara el proveedor y si tu ley pide algo más. Si no puedes averiguarlo, trátalo como un punto pendiente en el inventario.
-
-### Qué escribir cuando no sabes
-
-Una política honesta puede decir que un aspecto está en revisión y qué se hace mientras tanto. Lo que no puede es afirmar un cumplimiento que no has comprobado. Frases como «cumplimos con toda la normativa» no informan de nada y comprometen. Es preferible describir acciones concretas que la persona pueda entender y que tú puedas sostener si alguien pregunta.
-
-### Revisar la política cuando algo cambia
-
-Cambia la política cuando añadas un formulario, contrates un proveedor, empieces a medir algo nuevo o cambie la ley. Anota la fecha y resume qué se modificó. Si el cambio afecta a usos ya consentidos, informa a las personas y, cuando corresponda, pide permiso de nuevo. No lo cambies en silencio confiando en que nadie lo leerá. Conserva las versiones anteriores para poder saber qué se prometió a cada quien en el momento en que dio sus datos.
-
-### Una pregunta para cada dato
-
-Si tienes que resumir la clase en una sola práctica, que sea esta: ante cada dato, pregunta qué pasaría con la persona si mañana lo viera alguien que no debe. Si la respuesta es vergüenza, pérdida de empleo, violencia o un daño difícil de reparar, o no lo recojas o protégelo como algo muy delicado. Si la respuesta es «casi nada», igual necesita una finalidad y un plazo.
-
-### Designar a una persona responsable
-
-Aunque el equipo sea pequeño, alguien debe tener el encargo de mantener el inventario, atender solicitudes, revisar proveedores y convocar la revisión semestral. No significa que cargue sola con las consecuencias: la dirección responde por lo que la editorial hace. Significa que ninguna tarea queda sin dueño. Escribe su nombre en el procedimiento interno y quién la reemplaza cuando está ausente, con un canal que las personas puedan usar para escribir, distinto de una dirección personal. Algunas normas exigen nombrar un responsable formal en ciertos casos; verifica si es el tuyo.
-
-### Lo que se puede aprender sin datos personales
-
-Muchas decisiones editoriales se toman con totales: ejemplares por título, visitas por origen, asistentes a un taller. Antes de pedir un dato individual, comprueba si el total responde la pregunta. En la mayoría de los casos, sí. Es la forma más sencilla de cumplir, proteger y simplificar a la vez, y deja el trabajo analítico de las clases anteriores intacto.
-
-### Formar el hábito de dudar
-
-Cada vez que una herramienta nueva ofrezca «conocer mejor a tu audiencia», pregunta qué recoge, de quién y con qué permiso antes de activarla. La facilidad de instalarla no dice nada sobre si conviene. Un no a tiempo cuesta menos que retirar después una función de la que ya dependes, con datos acumulados que no sabes cómo justificar ni borrar. Anota la decisión y su motivo, para no repetir la discusión cuando el mismo ofrecimiento vuelva con otro nombre.
-
-También conviene revisar lo que ya está instalado. Las herramientas se quedan funcionando mucho después de que terminó la campaña que las justificó, y siguen recogiendo sin que nadie mire los resultados.
-
-### Las leyes cambian
-
-En Chile existe una ley de protección de datos vigente y una reforma aprobada, la Ley 21.719, cuya entrada en vigencia se aplazó; según una nota jurídica consultada el 2026-12-26, la Ley 21.855 la fijó en el 15 de octubre de 2027. No se revisó el texto oficial; verifica la fecha y las obligaciones antes de usar este dato. En otros países rigen otras normas; la europea suele aplicarse también a quienes están fuera de la Unión cuando tratan datos de personas en ella, en ciertas condiciones. Confirma siempre tu caso.
-
-### Inteligencia artificial y datos
-
-Antes de pegar una lista o un manuscrito con datos de personas en una herramienta de inteligencia artificial, comprueba qué hace con lo que recibe y si tienes permiso. Normalmente basta trabajar con datos inventados o agregados. Declara el uso.
+Sin estas precauciones, una editorial que cierra puede llevarse consigo sus libros digitales, mientras que los de papel quedarían repartidos en casas y bibliotecas.
 
 ## Ejemplo guiado
 
-### Caso: la hoja de 900
+### La decisión de Joaquín
 
-Ficticio.
+Todo el caso es ficticio, salvo las condiciones de tienda citadas con su fecha.
 
-**Antes.** Una columna de nombres, correos, teléfonos, fechas de nacimiento y notas como «le interesa la depresión».
+**Situación.** Novela de 240 páginas. Costos previos ya pagados: 1.800 de edición, corrección y diseño. Impresión de 500 ejemplares: 1.500. Precio de papel: 16. Venta en librerías con 45 % de descuento. Precio digital propuesto: 4,99.
 
-**Paso 1: inventario.** Cada columna, su origen y su uso actual.
+**Paso 1: ingreso por canal.** Papel: 16 por 0,55, es decir, 8,80 por ejemplar, antes de regalías. Digital con la opción del 70 % en un territorio elegible y entrega de 0,10: unos 3,42, antes de repartir con la autora según su contrato.
 
-**Paso 2: finalidad.** Boletín, talleres y pedidos.
+**Paso 2: punto de equilibrio.** Si solo hay papel, debe recuperar 3.300 con 8,80 menos, digamos, 1,60 de regalías: 7,20 por ejemplar, unos 459 ejemplares. Si hay ambas ediciones, los 1.800 previos se comparten; los 1.500 de impresión siguen siendo del papel. El digital no cubre nada hasta vender, pero cada venta suma sin imprimir.
 
-**Paso 3: decidir.** Correo para el boletín; dirección solo en pedidos; teléfono solo si un taller lo necesita; fecha de nacimiento, se elimina; notas sobre salud, se eliminan.
+**Paso 3: la canibalización.** Algunos compradores digitales habrían comprado el papel. Joaquín no sabe cuántos. Calcula dos escenarios: ninguno y uno de cada cinco, y observa que aun en el segundo el digital aporta.
 
-**Paso 4: base y permiso.** Para quienes no hay prueba de haber aceptado publicidad, se consulta a un profesional sobre cómo proceder; no se asume el permiso.
+**Paso 4: la frase de cada socio.** «El papel se acabó» no tiene dato; «el digital no vende nada» tampoco. Joaquín pide cifras de libros parecidos de su propio catálogo.
 
-**Paso 5: plazo y acceso.** Dos personas con acceso; revisión semestral.
+**Paso 5: decisión provisional.** Edita ambos; tirada de papel prudente; revisará a los seis meses con sus ventas. Anota como incierto el porcentaje que comprará en digital y como comprobado, con fecha, las condiciones de la tienda.
 
-**Paso 6: política.**
+### Segundo caso: probar un archivo
 
-> «Pedimos tu correo para enviarte novedades una vez al mes. Puedes darte de baja desde cualquier envío. No vendemos ni cedemos la lista. La guardamos mientras estés suscrita. Para consultar, corregir o borrar tus datos, escríbenos a la dirección de contacto. Usamos un proveedor de correo que la almacena».
+Joaquín abre su EPUB en un teléfono con la letra grande. El índice no tiene enlaces, una tabla se corta por la mitad y los versos citados pierden sus sangrías. Corrige los encabezados, convierte la tabla en una lista estructurada y marca los versos con estilo propio. La segunda prueba muestra además que una imagen decorativa se anuncia como «imagen» en la lectura en voz alta: la marca como decorativa. Ninguna de estas fallas se veía en la versión impresa ni en la pantalla grande.
 
-**Después.** La lista tiene menos columnas, menos riesgo y una persona responsable.
+### Tercer caso: la errata que ya se vendió
 
-### La versión completa de la página
+Después del lanzamiento, una lectora escribe a Joaquín: en el capítulo cuatro hay un nombre cambiado. En papel quedan 320 ejemplares en bodega; en digital, el archivo está en dos tiendas. Joaquín no puede corregir los ejemplares ya impresos sin un costo alto. Sí puede subir un archivo corregido.
 
-La política final de Faro de Tinta tiene apartados cortos: quién es responsable y cómo contactarlo; qué datos se piden en el boletín, en los pedidos y en los talleres; para qué y con qué razón; quién los trata por encargo; si salen del país; cuánto tiempo se conservan; qué medidas se toman; qué puede pedir cada persona y cómo; qué pasa si hay un incidente; y fecha de la última revisión. Cabe en una página porque no promete lo que no hace.
+Decide tres cosas. Registra la errata con su ubicación y la fecha en que la conoció. Sube la versión corregida a ambas tiendas y comprueba cuándo queda activa; no supone que quienes ya compraron la recibirán, sino que lo consulta en la ayuda de cada una. Y para el papel prepara una nota de una línea en la web y corrige el archivo maestro para que la reimpresión salga bien. La próxima vez, el mismo archivo maestro alimentará las dos versiones y la corrección se hará una vez.
 
-Antes de publicarla, Lucía la prueba con una persona ajena al equipo. Le pide que encuentre cómo darse de baja y para qué se usa su correo. Tarda en hallar el contacto, así que lo sube al principio. La prueba cuesta diez minutos y corrige un defecto que ninguna revisión interna había visto.
-
-Queda una tarea abierta que la página no oculta: confirmar con asesoría cómo tratar a quienes están en la lista antigua sin constancia de permiso. Hasta entonces, no se les envían novedades.
-
-### Caso breve: el concurso de relatos
-
-Ignacio Reyes, ficticio, organiza un concurso. Pide nombre, correo y texto. No pide documento de identidad hasta saber quién gana, y solo si las bases y la ley lo exigen. Informa que borrará los datos de quienes no ganen a los tres meses y que no publicará ningún texto sin permiso escrito.
+El episodio muestra algo del nuevo soporte: la edición ya no termina con la imprenta. Eso mejora los libros y exige decir qué versión se lee. Una línea de créditos con fecha de actualización es un gesto pequeño que evita confusiones a quien cita.
 
 ## Práctica
 
-### Taller: tu política de una página
+**Objetivo:** escribir `impreso-vs-digital.md`.
 
-**Materiales.** Inventario de formularios y listas, propios o inventados, sin datos reales de terceros en el entregable.
+**Materiales:** un libro impreso y su edición electrónica, o una muestra gratuita; un teléfono o lector; las páginas de ayuda de una tienda; hoja de cálculo.
 
-**Tiempo.** 120 minutos.
+1. **Elegir (10 min).** Un título con ambas ediciones.
+2. **Precio y condiciones (30 min).** Anota precios con fecha y país; copia las condiciones de la tienda con la fecha de consulta.
+3. **Objeto y archivo (30 min).** Prueba letra grande, búsqueda, índice, notas e imágenes.
+4. **Derechos de uso (20 min).** Lee qué puedes prestar, copiar o conservar.
+5. **Costos (40 min).** Lista costos previos, marginales y por canal, con supuestos.
+6. **Tabla comparativa (30 min).** Costos, distribución, ventajas y límites.
+7. **Conclusión (20 min).** Qué harías y qué dato te haría cambiar.
 
-1. **Inventario (25 min).** Dato, origen, uso, quién accede.
-2. **Finalidad y base (20 min).** Por cada uno.
-3. **Recorte (15 min).** Elimina lo innecesario.
-4. **Plazos (15 min).** Y qué pasa al vencer.
-5. **Seguridad (15 min).** Medidas concretas.
-6. **Redacción (20 min).** Una página.
-7. **Prueba (10 min).** Que alguien intente darse de baja y entender.
+**Entregables:** `impreso-vs-digital.md` y `calculo-ingresos.csv`.
 
-**Entregables.** `politica-datos.md` y el inventario.
+**Verificación:** toda condición comercial con fecha de consulta; toda cifra estimada marcada como estimación.
 
-**Regla del taller.** No uses nombres, correos ni teléfonos reales en el entregable: inventa ejemplos. Si revisas una lista real, anota solo categorías y cantidades, nunca filas.
+Un último punto para tus comparaciones: compara ediciones equivalentes. Si el impreso trae índice analítico e ilustraciones y el archivo no, la diferencia de precio y de experiencia no se debe solo al soporte. Anota qué contiene cada edición antes de sacar conclusiones.
 
 ## Ejercicios
 
-En cada ejercicio responde desde la persona afectada antes que desde la editorial: qué esperaría que ocurriera con su información.
+**1. Marginal y total.** Un libro cuesta 2.000 de preparación y 0,05 de entrega por copia digital. Calcula costo por copia con 100 y 10.000 ventas.
+*Criterio:* distingues marginal y promedio.
+*Solución comentada:* marginal 0,05; promedio 20,05 y 0,25.
 
-### 1. Recorte
+**2. Elegir regalía.** Con las reglas citadas, compara 70 % y 35 % para un precio de 2,99 y un archivo de 5 MB con entrega de 0,15 por MB, supuesto.
+*Criterio:* cuentas claras y mención de rangos de precio y territorios a verificar.
+*Pista:* 70 % de (2,99 menos 0,75) frente a 35 % de 2,99.
 
-Un formulario de boletín pide cinco campos. Deja los necesarios y justifica.
+**3. Licencia en palabras simples.** Reescribe en cinco frases las condiciones de uso de una tienda.
+*Criterio:* no inventas derechos ni omites restricciones.
 
-**Criterio de aceptación:** cada campo con razón. **Solución comentada:** correo; nombre opcional.
+**4. Pronóstico.** Toma «el papel desaparecerá en diez años» y conviértelo en escenario con supuestos y señales.
+*Criterio:* incluye qué observación lo refutaría.
 
-### 2. Casilla
+**5. Accesibilidad.** Revisa un capítulo y lista cinco problemas posibles para lectura con voz.
+*Criterio:* cada uno con su corrección.
 
-Corrige una casilla premarcada que mezcla condiciones y publicidad.
-
-**Criterio:** dos decisiones separadas y sin marcar. **Pista:** el texto de cada una dice qué se acepta.
-
-### 3. Reidentificación
-
-Una tabla sin nombres con edad, comuna y libro. ¿Qué riesgo hay?
-
-**Criterio:** ejemplo concreto. **Solución comentada:** grupos de una persona.
-
-### 4. Plazo
-
-Fija plazo y destino para datos de un taller terminado.
-
-**Criterio:** plazo y excepción legal. **Pista:** pagos pueden conservarse más.
-
-### 5. Incidente
-
-Se envió la lista en copia visible. Escribe las primeras acciones.
-
-**Criterio:** contener, evaluar, documentar, avisar según la norma. **Pista:** no minimices sin saber.
+**6. Biblioteca.** Explica por qué una biblioteca puede no tener un título electrónico que sí tiene en papel.
+*Criterio:* mencionas licencias, costo o disponibilidad, sin afirmar un caso no verificado.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Pedir de todo «por si acaso» | Comodidad | Minimizar con finalidad |
-| Casilla premarcada | Buscar más suscritos | Acción voluntaria |
-| Baja escondida | Temor a perderlos | Enlace directo |
-| Sin nombre, sin problema | Confundir seudónimo | Revisar combinaciones |
-| Conservar para siempre | No decidir | Plazo y revisión |
-| Política copiada | Prisa | Describir lo que haces |
+| «Digital es gratis de producir» | Se confunde costo marginal y total | Separar ambos en la cuenta |
+| Condiciones de tienda sin fecha | Se asumen permanentes | Anotar fecha y volver a comprobar |
+| Archivo revisado solo en computador | No se prueba en pantallas pequeñas | Probar en teléfono con letra grande |
+| Decir que se «compró» y prometer préstamo | Se ignora la licencia | Leer condiciones antes de prometer |
+| Porcentajes de piratería sin método | Cifra repetida | Exigir fuente y forma de cálculo |
+| Profecías sobre el papel | Extrapolar un periodo corto | Escribir escenarios con señales |
 
-El error más dañino es publicar una política que no coincide con la práctica. El más común, no saber dónde están los datos.
+El más caro para una editorial es el segundo: un cambio de condiciones puede convertir una oferta rentable en pérdida. El más dañino para el lector es el tercero, porque entrega un libro que no puede leer.
 
 ## Autoevaluación
 
-**1. ¿Un correo es dato personal?**
+1. ¿Qué combinó el primer Kindle según su comunicado?
 
 <details><summary>Respuesta</summary>
 
-Sí, cuando permite identificar a una persona; muchas veces lo permite.
+Pantalla de tinta electrónica, descarga inalámbrica sin computador ni cuota de datos, una tienda amplia y almacenamiento en el aparato.
 
 </details>
 
-**2. ¿Qué significa minimizar?**
+2. ¿Qué diferencia hay entre EPUB adaptable y de disposición fija?
 
 <details><summary>Respuesta</summary>
 
-Recoger solo lo necesario para una finalidad declarada.
+En el adaptable el texto se reorganiza según pantalla y preferencias; en el fijo cada página conserva su diseño.
 
 </details>
 
-**3. ¿Seudonimizar es anonimizar?**
+3. ¿Por qué «la página 47» es un problema en digital?
 
 <details><summary>Respuesta</summary>
 
-No. Si existe forma de volver a la persona, sigue siendo dato personal.
+Porque en texto adaptable las páginas cambian con el tamaño de letra; conviene referirse a secciones o usar enlaces.
 
 </details>
 
-**4. ¿Cómo debe ser la baja?**
+4. ¿Qué distingue agencia de mayorista?
 
 <details><summary>Respuesta</summary>
 
-Fácil, visible y sin obstáculos; al menos tanto como suscribirse.
+En agencia el editor fija el precio y la tienda cobra comisión; en mayorista la tienda compra con descuento y fija el precio.
 
 </details>
 
-**5. ¿Qué haces ante un incidente?**
+5. ¿Qué diferencia una licencia de la propiedad de un ejemplar?
 
 <details><summary>Respuesta</summary>
 
-Contener, averiguar alcance, documentar, avisar según la norma y corregir.
+La licencia permite usar el contenido bajo condiciones y puede limitar préstamo, reventa y permanencia.
 
 </details>
 
-**6. ¿Puedes inferir salud a partir de compras para vender?**
+6. ¿Cuándo un pronóstico sirve para decidir?
 
 <details><summary>Respuesta</summary>
 
-No conviene hacerlo: es sensible, puede perjudicar y suele estar restringido.
+Cuando declara supuestos, señales a observar y qué lo haría falso.
 
 </details>
 
-**7. ¿Qué incluye el aviso al recoger datos?**
+7. ¿Qué costos no desaparecen al pasar a digital?
 
 <details><summary>Respuesta</summary>
 
-Quién, qué, para qué, con quién, cuánto tiempo y cómo ejercer derechos.
+Autoría, edición, corrección, diseño, traducción, metadatos y promoción, entre otros.
+
+</details>
+
+8. ¿Puedes citar la regalía de una tienda dentro de tres años sin revisar?
+
+<details><summary>Respuesta</summary>
+
+No. Las condiciones cambian; debes volver a la fuente oficial y anotar la nueva fecha.
 
 </details>
 
@@ -441,89 +362,68 @@ Quién, qué, para qué, con quién, cuánto tiempo y cómo ejercer derechos.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Dato personal | personal data | Información sobre persona identificada o identificable. |
-| Finalidad | purpose | Para qué se trata un dato. |
-| Consentimiento | consent | Aceptación libre e informada. |
-| Minimización de datos | data minimisation | Recoger solo lo necesario. |
-| Seudonimización | pseudonymisation | Reemplazar identidad por un código con clave. |
-| Anonimización | anonymisation | Impedir la identificación. |
-| Reidentificación | re-identification | Volver a saber de quién es un dato. |
-| Incidente de seguridad | data breach | Pérdida o acceso indebido. |
+| Libro electrónico | E-book | Obra preparada para leerse en un aparato con pantalla |
+| Tinta electrónica | E-ink | Tecnología de pantalla reflectiva que mantiene la imagen sin consumo continuo |
+| EPUB | EPUB | Formato abierto de libros electrónicos mantenido en el W3C |
+| Texto adaptable | Reflowable | Contenido que se reacomoda a la pantalla y preferencias |
+| Gestión de derechos digitales | DRM | Protección técnica que limita copia y uso |
+| Costo marginal | Marginal cost | Costo de producir una unidad adicional |
+| Modelo de agencia | Agency model | El editor fija el precio y la tienda cobra comisión |
+| Metadatos | Metadata | Datos que describen la obra para catalogar y descubrir |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** política de datos de una página con qué se recopila, para qué, cuánto tiempo y cómo se protege.
+**Artefacto:** `impreso-vs-digital.md` con costos, distribución, ventajas y límites, con fecha de consulta.
 
 Lista de verificación:
 
-- Datos, finalidad y base.
-- Plazo por tipo.
-- Medidas de protección.
-- Proveedores y destinos.
-- Derechos y contacto.
-- Baja sencilla.
+- [ ] Mismo título comparado en ambos formatos.
+- [ ] Costos separados en previos, marginales y de canal.
+- [ ] Condiciones de tienda con fecha y enlace o nombre de la página.
+- [ ] Prueba del archivo en pantalla pequeña.
+- [ ] Derechos de uso descritos.
+- [ ] Conclusión con lo que la haría cambiar.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Texto genérico sin relación con la práctica |
-| Suficiente | Cubre los cuatro elementos con claridad |
-| Sólido | Además, inventario, plazos aplicables, incidente y prueba con una persona |
+| Insuficiente | Opinión general sobre papel o pantalla |
+| Suficiente | Comparación con datos fechados y cálculo |
+| Sólido | Escenarios, accesibilidad probada y supuestos explícitos |
 
 ## Límites
 
-Una política no reemplaza el cumplimiento ni la asesoría. Las obligaciones varían por país, tipo de dato y actividad. Las reglas de cookies y publicidad son un tema aparte que también hay que revisar. La accesibilidad importa: que el aviso y la baja se puedan usar con lector de pantalla y teclado.
+No se enseña a producir un EPUB, a configurar una tienda ni a negociar contratos. Las condiciones citadas son de una sola plataforma en la fecha indicada y no describen el mercado completo; verifica su vigencia. El audiolibro, la suscripción y la lectura en plataformas sociales se mencionan poco. Las cuestiones legales sobre licencias, precios y accesibilidad dependen de la ley aplicable y no son asesoría legal.
 
-El respeto a las personas va más allá de la ley: aunque algo sea legal, puede ser inoportuno. No publiques datos de autores ni lectores sin permiso.
+Con inteligencia artificial, no aceptes cifras de mercado, comisiones ni especificaciones técnicas sin abrir la fuente: cambian y los modelos suelen mezclar años. Declara el uso. Al probar archivos comprados, respeta las condiciones y no elimines protecciones sin saber si la ley lo permite.
 
-### ¿Una editorial pequeña está obligada?
+### Preguntas frecuentes
 
-Muchas leyes no excluyen a las pequeñas, aunque algunas modulan obligaciones. Verifícalo.
+**¿Necesito un ISBN para el digital?** Depende del canal y del país; muchas tiendas asignan su propio identificador. Un ISBN propio ayuda a distinguir ediciones.
 
-### ¿Puedo guardar los datos por si vuelven a comprar?
-
-No como razón genérica. Define una finalidad y un plazo concretos, conforme a la norma aplicable.
-
-### ¿Basta con un enlace a la política en el pie?
-
-Ayuda, pero lo esencial debe estar junto al formulario, en el momento en que la persona decide.
-
-### ¿Sirve una plantilla de política?
-
-Sirve como lista de temas, no como respuesta. Sustituye cada frase por lo que tu editorial hace de verdad y elimina lo que no ocurre.
-
-### ¿Cada cuánto debo revisar los plazos?
-
-Al menos en cada revisión semestral del inventario, y siempre que termine un taller, un concurso o una campaña. Así el borrado ocurre cuando toca y no cuando alguien se acuerda.
-
-### ¿Qué hago si un proveedor no permite borrar?
-
-Regístralo como riesgo, pide la eliminación por escrito y valora cambiar de servicio. No prometas en tu política lo que no puedes cumplir.
-
-### ¿Puedo usar datos de compras antiguos para publicidad nueva?
-
-Depende de cómo se recogieron y de la norma aplicable. Ante la duda, pide permiso.
+**¿Debo poner DRM?** Es una decisión de negocio y de trato al lector. Pesa cuánto protege en tu caso frente a lo que estorba.
 
 ## Fuentes
 
-- Legislación de protección de datos personales de tu país y su autoridad competente (sugerida, no consultada en esta versión).
-- Reglamento (UE) 2016/679, artículo 5, principios relativos al tratamiento (sugerida, no consultada en su texto oficial).
-- Ley 21.719 y Ley 21.855 de Chile, en la Biblioteca del Congreso Nacional (sugerida, no consultada en esta versión).
-- Cuatrecasas, nota jurídica sobre la Ley 21.855 y el aplazamiento de la entrada en vigencia de la Ley 21.719: fecha del 15 de octubre de 2027 (fuente secundaria, no oficial, consultada el 2026-12-26).
-- Apple, guía de usuario de iPhone sobre Protección de la privacidad en Mail: oculta la dirección IP y si se abrió un mensaje (oficial, consultada el 2026-12-26).
+- Amazon, comunicado «Introducing Amazon Kindle», 19 de noviembre de 2007: fecha, precio y funciones del primer modelo. (oficial, consultada el 2026-12-26) https://press.aboutamazon.com/2007/11/introducing-amazon-kindle
+- Kindle Direct Publishing, ayuda sobre regalías de libros electrónicos: opciones del 35 % y 70 %, entrega y condiciones. (oficial, consultada el 2026-12-26) https://kdp.amazon.com/en_US/help/topic/G200644210
+- W3C, *EPUB 3.3*: estado de Recomendación y base del formato. (oficial, consultada el 2026-12-26) https://www.w3.org/TR/epub-33/
+- Directiva (UE) 2019/882, sobre requisitos de accesibilidad de productos y servicios: inclusión de libros electrónicos y fecha de aplicación. (sugerida, no consultada en esta versión)
+- John B. Thompson, *Book Wars: The Digital Revolution in Publishing*: estudio del cambio digital en la edición. (sugerida, no consultada en esta versión)
+- Robert Darnton, *The Case for Books*: reflexión de un historiador sobre lo impreso y lo digital. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Se une a Ética, sostenibilidad y responsabilidad editorial, a Analítica web y de campañas y a la Psicología del lector.
+Esta clase continúa la línea de Industrialización del libro y Libro de bolsillo y revolución del paperback: cada una bajó un costo y cambió un canal. Se conecta con Digital publishing, EPUB y accesibilidad, con Metadatos, identificadores y descubribilidad y con Autopublicación y plataformas online.
 
-La siguiente clase, Proyecto: informe de analítica de un catálogo, reúne todo lo anterior y exige tratar los datos como aquí: con fuente, finalidad y límites.
+La siguiente clase, Autopublicación y plataformas, mira quién usa esta infraestructura para publicar sin editorial y en qué condiciones. Guarda tu tabla y tus fechas: la próxima tarea será comparar varias plataformas.
 
 ---
 
 <div align="center">
 
-**[← Clase 42.16](../../42/16/README.md) · [📘 Bloque 42](../../../partes/42-datos-analitica-y-economia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.18 →](../../42/18/README.md)**
+**[← Clase 42.16](../../42/16/README.md) · [📘 Bloque 42](../../../partes/42-historia-del-libro-y-de-la-edicion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 42.18 →](../../42/18/README.md)**
 
-[⏮ Bloque 41](../../../partes/41-historia-del-libro-y-de-la-edicion.md) · [Bloque 43 ⏭](../../../partes/43-critica-y-teoria-literaria.md)
+[⏮ Bloque 41](../../../partes/41-marketing-del-libro-y-comunidad.md) · [Bloque 43 ⏭](../../../partes/43-datos-analitica-y-economia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

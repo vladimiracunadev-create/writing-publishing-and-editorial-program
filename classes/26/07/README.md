@@ -1,421 +1,353 @@
 <div align="center">
 
-# 📗 Clase 26.07 — Validación con EPUBCheck
+# 📗 Clase 26.07 — Jerarquías y estilos de párrafo
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 7 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 7 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.06](../../26/06/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.08 →](../../26/08/README.md)**
+**[← Clase 26.06](../../26/06/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.08 →](../../26/08/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-Has abierto un EPUB en EPUB: estructura y paquete, has declarado recursos en Imágenes, fuentes y multimedia en EPUB y has construido la navegación en Navegación, tabla de contenido y landmarks. Ahora vas a comprobar si todo eso cumple la especificación. La herramienta de referencia es **EPUBCheck**, que mantiene la comunidad del W3C. A la fecha de esta clase, la versión más reciente publicada es la 5.4.0; comprueba siempre cuál es la actual.
+En la parte sobre software aprendiste, con Word y estilos, que un estilo es un conjunto de atributos con nombre. En Tipografía para texto, títulos y notas armaste una hoja con la letra de cada elemento. En Retícula, mancha y márgenes fijaste la página y su ritmo vertical. Esta clase une las tres cosas: transforma las decisiones en un sistema que el programa puede aplicar, revisar y cambiar.
 
-El caso es inventado. Javier Torres entrega a la editorial el EPUB del ensayo *La memoria del barrio*, de Andrés Ortega, autor ficticio. «Se abre sin problema en mi aplicación», dice. La tienda lo rechaza con un mensaje poco útil: «el archivo no supera la validación». Lucía Ferrer, editora, tiene que averiguar qué pasa sin perder una semana.
+La idea central es separar dos preguntas. La primera es qué es este fragmento: un título de capítulo, una cita, un paso numerado. La segunda es cómo se ve. Los estilos responden la primera al asignar un nombre y la segunda en la definición de ese nombre. Cuando las separas, puedes cambiar el aspecto sin volver a identificar nada.
 
-Vas a producir `informe-epubcheck.md`, con los errores clasificados, las correcciones aplicadas y una segunda validación, junto con los dos informes originales. Usa un libro propio o de libre uso y trabaja sobre copias.
+El caso conductor es el de Palmira Antivil, personaje inventado, que recibe el manuscrito de un manual de huerta escrito por cuatro personas. Cada una formateó a su gusto. Hay títulos en negrita de 14, otros en mayúsculas de 12, advertencias en rojo, sangrías hechas con la barra espaciadora y listas numeradas a mano. Tiene que maquetarlo y, en dos semanas, llegarán cambios.
+
+La evidencia es una **guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos**.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Ejecutar EPUBCheck sobre un archivo y guardar el informe.
-2. Leer un mensaje identificando gravedad, código, archivo y ubicación.
-3. Distinguir problemas que impiden publicar de avisos que conviene valorar.
-4. Encontrar la causa común de muchos mensajes repetidos y corregirla en el origen.
-5. Explicar qué no comprueba la validación y complementarla con lectura en aparatos.
-6. Registrar el proceso de forma que otra persona pueda repetirlo.
+1. Definir una jerarquía de niveles que refleje la estructura del contenido.
+2. Distinguir estilos de párrafo de estilos de carácter y usar cada uno para lo suyo.
+3. Organizar estilos con herencia para que un cambio se propague de forma prevista.
+4. Configurar espacios, sangrías, saltos y reglas de conservación dentro del estilo.
+5. Limpiar un original formateado a mano sin perder cursivas ni distinciones de sentido.
+6. Documentar una guía de estilos que otra persona pueda aplicar.
+7. Explicar por qué los estilos son la base de la estructura en formatos digitales accesibles.
 
 ## Por qué importa
 
-Un programa de lectura puede perdonar muchas cosas; una tienda, una biblioteca o un distribuidor pueden no hacerlo. La validación es el control que separa «en mi computadora funciona» de «cumple el formato acordado». Sin ella, los errores aparecen cuando ya hay un plazo encima y quien tiene que resolverlos no sabe por dónde empezar.
+Una página permite ver qué importa más porque alguien lo decidió y lo aplicó con constancia. Si el nivel dos cambia de aspecto entre capítulos, la persona no sabe si bajó o subió en la estructura. En un manual, puede no darse cuenta de que una advertencia pertenece al paso anterior.
 
-Además ahorra tiempo. Un mensaje señala un archivo y una línea, que es mucho más que «no se ve bien». Quien sabe leer el informe corrige la causa; quien no, cambia cosas al azar y a veces añade problemas nuevos.
-
-Hay un límite que conviene tener presente desde el principio, para no prometer de más: un libro puede pasar la validación y ser ilegible, incómodo o inaccesible. La herramienta comprueba reglas, no experiencia.
+Los estilos tienen además un efecto de producción. Un sumario se genera solo si los títulos están marcados como títulos. La cornisa puede tomar el nombre del capítulo. La exportación a un libro electrónico produce encabezados que un lector de pantalla puede recorrer. Nada de eso funciona con un párrafo que solo «parece» un título.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Validación | Comparar el archivo con las reglas del formato | Detecta fallos antes de publicar |
-| Gravedad | Cada mensaje tiene un nivel | Decide qué se arregla primero |
-| Código de mensaje | Identificador estable del tipo de problema | Permite buscar y documentar |
-| Ubicación | Archivo, línea y columna | Acota la búsqueda |
-| Segunda validación | Repetir tras cada cambio | Confirma la corrección y detecta regresiones |
+| Jerarquía | Niveles ordenados y distinguibles | Permite entender y navegar |
+| Estilo de párrafo | Atributos aplicados al párrafo entero | Coherencia y cambios globales |
+| Estilo de carácter | Atributos aplicados a un fragmento | Conserva énfasis y funciones internas |
+| Herencia | Un estilo se basa en otro | Cambios controlados y menos repetición |
+| Estructura | El nombre declara la función | Sumarios, exportación y accesibilidad |
 
 ## La idea, paso a paso
 
-### Qué hace un validador
+### Jerarquía: primero es estructura
 
-Un **validador** compara un archivo con un conjunto de reglas y reporta cada incumplimiento que sabe detectar. En el caso del EPUB comprueba el contenedor, el documento del paquete, el manifiesto y el spine, la sintaxis de los documentos de contenido y de la navegación, las referencias entre archivos, los tipos declarados y muchas otras cosas.
+Jerarquizar es ordenar por dependencia: una parte contiene capítulos, un capítulo contiene secciones, una sección puede contener subsecciones. Antes de pensar en tamaños, escribe el esquema del libro como una lista sangrada. Si ahí hay un problema, el diseño no lo resolverá.
 
-Lo que no hace es leer el libro. No sabe si una frase está mal, si un capítulo está en el orden equivocado, si un texto alternativo describe otra imagen o si el estilo deja la letra invisible sobre fondo negro. Un validador que no reporta errores dice una cosa precisa: no encontró incumplimientos de las reglas que comprueba. Nada más.
+Problemas habituales del esquema: un nivel con un solo hijo, que suele indicar que sobra; un salto del nivel uno al tres; títulos del mismo nivel que no son del mismo tipo, como «Riego», «Cómo plantar ajos» y «Advertencia», o una profundidad de cinco niveles que nadie distinguirá. Son asuntos editoriales que se consultan con la autoría.
 
-Este matiz es útil para escribir informes. «El archivo pasó EPUBCheck 5.4.0 sin errores ni avisos» es una afirmación verificable. «El archivo está perfecto» no lo es.
+Una pauta razonable para muchos libros es que tres niveles de títulos dentro del capítulo ya son bastantes. No es un límite legal: una obra de referencia puede necesitar más y entonces suele numerarlos para que la posición sea evidente.
 
-### Cómo se ejecuta
+### Cómo se hace visible un nivel
 
-EPUBCheck es un programa que se ejecuta desde la línea de órdenes y necesita un entorno de Java. Se descarga del sitio oficial del proyecto. Con la versión en archivo comprimido, la orden básica es:
+La vista ordena por señales: tamaño, peso, blanco, posición, caja, estilo y color. Cada nivel debe tener una combinación distinta y la diferencia debe ir en el sentido correcto: lo que manda no puede verse menos que lo que depende de ello.
 
-```bash
-java -jar epubcheck.jar memoria-barrio.epub
-```
+El blanco es especialmente eficaz. Un título se entiende como comienzo de lo que sigue cuando tiene más espacio por encima que por debajo. Si los dos espacios son iguales, parece flotar entre dos bloques. Si hay más debajo, se pega al texto anterior.
 
-Si tu distribución instala una orden propia, basta `epubcheck memoria-barrio.epub`. Para guardar un informe en un formato que puedas archivar, puedes pedir salida en JSON o en XML:
+Un ejemplo con texto a 10,5 sobre 14: nivel uno, 16 puntos, redonda, dos líneas de aire antes; nivel dos, 11 puntos en seminegrita, una línea antes; nivel tres, 10,5 en cursiva, media línea antes. Se distinguen aislados. El contraejemplo: 16, 15 y 14 puntos, todos en negrita, con el mismo espacio. Solo se sabe el nivel comparando, y nadie lee así.
 
-```bash
-java -jar epubcheck.jar memoria-barrio.epub --json informe.json
-java -jar epubcheck.jar memoria-barrio.epub --out informe.xml
-```
+### Estilos de párrafo y de carácter
 
-Puedes también validar una carpeta descomprimida, lo que ahorra pasos mientras corriges:
+Un **estilo de párrafo** se aplica al párrafo completo. Controla familia, cuerpo, interlineado, alineación, sangrías, espacios anterior y posterior, tabulaciones, partición, idioma y comportamiento en los saltos de página.
 
-```bash
-java -jar epubcheck.jar carpeta-del-libro -mode exp
-```
+Un **estilo de carácter** se aplica a un fragmento dentro del párrafo: una palabra extranjera, el título de un libro citado, el nombre de un botón, el término que se define. Solo debe declarar lo que cambia; todo lo demás lo hereda del párrafo. Así, «énfasis» funciona igual en el texto que en una nota: se vuelve cursivo sin cambiar de tamaño.
 
-Varias aplicaciones de edición incorporan EPUBCheck o un comprobador propio, y existen servicios en línea. Las aplicaciones son cómodas, pero mira qué versión usan, porque puede estar atrasada. Con los servicios en línea, piensa antes de subir un libro inédito a un sitio de terceros: estás enviando la obra completa fuera de tu control.
+La tentación es dar formato directo: seleccionar y pulsar la cursiva. Se ve igual, pero el programa no sabe si es un énfasis, un título o un nombre científico. Si mañana la norma pide otra marca para uno de esos casos, habrá que revisar todas las cursivas a ojo. No hace falta un estilo por cada matiz; hace falta uno por cada función que puedas necesitar tratar distinto.
 
-La herramienta devuelve un código de salida que un programa puede leer: distingue si hubo errores. Con la opción de fallar ante avisos, también los avisos cuentan. Esto permite automatizar la comprobación en una cadena de producción, aunque no sustituye la lectura humana.
+### Nombrar por función
 
-### Leer un mensaje
+«Negrita 12 rojo» describe un aspecto que puede cambiar. «Advertencia» describe una función que no cambia. Usa nombres de función: Capítulo, Sección, Texto, Texto primero, Cita, Lista numerada, Advertencia, Pie de foto. Agrupa o prefija para que se encuentren: «Título 1», «Título 2», «Lista, números», «Lista, viñetas».
 
-Un mensaje típico, con datos ficticios, se parece a esto:
+Acuerda los nombres con quienes entregan originales. Si el procesador y el maquetador usan los mismos, la importación puede asignarlos automáticamente. Si no, habrá que hacer una correspondencia.
 
-```text
-ERROR(RSC-005): memoria.epub/OEBPS/cap02.xhtml(14,22): Error while
-parsing file: Duplicate ID "nota1"
-```
+### Herencia
 
-Se lee por partes. `ERROR` es la **gravedad**. `RSC-005` es el **código**, que identifica el tipo de problema y sirve para buscarlo. A continuación viene el **archivo** dentro del paquete y, entre paréntesis, **línea y columna**. Al final, la **descripción**. En este ejemplo, hay dos elementos con el identificador `nota1` en el capítulo dos.
+La mayoría de programas permiten **basar** un estilo en otro. El hijo copia los atributos del padre y solo declara las diferencias. Si cambias la familia en el padre, los hijos la cambian, salvo que hayan fijado la suya.
 
-La línea y la columna señalan dónde la herramienta notó el problema, que no siempre es donde está la causa. Un elemento sin cerrar puede detectarse muchas líneas después, cuando la estructura ya no cuadra. Si en la línea indicada no ves nada raro, mira hacia arriba.
+![Niveles anidados que muestran un estilo base del que derivan el cuerpo de texto, sus variantes y finalmente los estilos de carácter](../../../assets/diagramas/clases/26-07-1.svg)
 
-Los códigos se agrupan por familias según la zona del libro: algunos refieren al paquete, otros a los recursos, a los documentos de contenido o al estilo. No necesitas memorizarlos. Necesitas copiarlos en tu registro y buscarlos cuando el texto no sea claro.
+La primera figura muestra la cadena desde un estilo base. La conclusión es que las decisiones comunes se toman una vez y las particulares quedan a la vista. Deja de valer cuando la cadena se alarga y cruza tipos distintos: si el título se basa en el texto, subir la sangría del texto sangrará los títulos sin que nadie lo haya querido. Los títulos suelen merecer su propia rama.
 
-### Los niveles de gravedad
+Antes de cambiar un padre, mira quiénes dependen de él. Y después del cambio revisa páginas con todos los tipos de elementos, no solo la que estabas mirando.
 
-La herramienta distingue varios niveles. Un **fatal** impide analizar parte o todo el archivo: por ejemplo, un XML tan mal formado que no se puede leer. Un **error** incumple una regla obligatoria. Un **aviso** señala algo que puede causar problemas o que la especificación desaconseja. Los niveles informativos y de uso aportan datos sin indicar necesariamente un fallo.
+Muchos programas permiten además definir el **estilo siguiente**: al terminar un título, el párrafo nuevo toma «Texto primero», y después «Texto». Ahorra clics y evita que el primer párrafo quede con sangría.
 
-La distinción práctica es esta: los fatales y errores se corrigen antes de publicar. Los avisos se valoran uno por uno. Algunos anuncian un fallo real en ciertos aparatos; otros son tolerables. Lo que no se hace es ignorarlos sin leerlos ni declarar el libro «sin problemas» cuando los hay.
+### Cuando la jerarquía se numera
 
-Ten presente que la herramienta evoluciona. Una versión nueva puede convertir un aviso antiguo en error o añadir comprobaciones. Por eso un libro que pasaba hace un año puede no pasar hoy, sin que nadie lo haya tocado. Anota la versión en tu informe.
+Numerar títulos añade una señal que no depende de la vista: «3.2.1» dice por sí solo que se trata del tercer nivel. Es habitual en manuales, normas internas y obras académicas, donde hay remisiones del tipo «véase 3.2». En narrativa y ensayo literario suele sobrar.
 
-![Ciclo de cinco pasos para validar un EPUB, leer el informe, clasificar, corregir la causa y volver a validar](../../../assets/diagramas/clases/26-07-1.svg)
+Si numeras, hazlo con la numeración automática ligada a los estilos de título, de modo que insertar un apartado renumere los siguientes. Y comprueba las remisiones: un número escrito a mano en mitad de un párrafo no se enterará del cambio. La numeración tampoco arregla una estructura confusa. Si el lector necesita «4.3.2.1.5» para situarse, el libro pide reorganizarse.
 
-El ciclo describe el trabajo como repetición, no como un examen único. La conclusión es que cada corrección termina en una nueva validación, porque un arreglo puede descubrir fallos que estaban ocultos o crear otros. Deja de valer si se entiende como que basta llegar a cero errores: después del cero quedan las pruebas en aparatos.
+### Los comienzos y finales de bloque
 
-### Errores frecuentes y su causa
+Muchos problemas de jerarquía aparecen en las fronteras. Un título seguido inmediatamente de otro título suma dos espacios anteriores y deja un hueco exagerado. Una lista que termina antes de un párrafo sin separación parece continuar. Una cita en bloque seguida de la explicación del autor debe dejar claro dónde vuelve su voz.
 
-Algunas familias de mensajes aparecen una y otra vez. Conocer su origen acorta el diagnóstico.
+Se resuelven definiendo qué ocurre en cada combinación frecuente. Algunos programas permiten ajustar el espacio entre párrafos del mismo estilo de forma distinta al de estilos diferentes; otros obligan a crear una variante, como «Sección tras capítulo». Haz variantes solo para combinaciones que se repitan. La prueba consiste en poner juntas, en una página de ensayo, todas las parejas posibles de elementos y mirar. Es una página que nadie leerá y que evita muchos disgustos.
 
-**Identificadores duplicados.** Dos elementos del mismo documento con el mismo `id`. Suele venir de copiar y pegar un bloque, por ejemplo una nota o un encabezado.
+### El estilo como acuerdo de trabajo
 
-**Referencias a recursos inexistentes.** Un enlace o una imagen apunta a un archivo que no está, o la ruta difiere en mayúsculas. Ocurre tras renombrar o mover.
+En un equipo, los estilos son un contrato. La autoría puede entregar con un juego reducido: título de capítulo, dos niveles de subtítulo, texto, cita, lista, nota. La edición revisa que cada párrafo tenga el correcto. La maquetación define su aspecto. La corrección señala cuando algo está mal marcado, no solo mal escrito.
 
-**Archivo presente y no declarado, o declarado y ausente.** El manifiesto y la carpeta no coinciden. Sobran restos o faltan líneas.
+Para que funcione, entrega una plantilla y una nota de media página con tres reglas, por ejemplo: no uses la barra espaciadora para sangrar; no des formato directo a los títulos; si no encuentras el estilo que necesitas, escribe un comentario. La tercera es la más importante, porque sin ella cada persona inventa su solución. Las notas largas con cuarenta instrucciones no se leen.
 
-**XML mal formado.** Etiquetas sin cerrar, atributos sin comillas, un signo «&» sin codificar, o entidades propias de HTML que en XML no existen, como `&nbsp;`. Para un espacio de no separación se usa su referencia numérica.
+Al recibir los archivos, comprueba antes de editar. Un recorrido rápido por el esquema del documento muestra en segundos si los títulos están marcados. Corregirlo en ese momento cuesta minutos; hacerlo después de la maqueta cuesta una nueva ronda de pruebas.
 
-**Metadatos ausentes o mal escritos.** Falta el idioma, la fecha de modificación o el identificador, o el formato de la fecha no es el pedido.
+### Espacios, sangrías y saltos dentro del estilo
 
-**Problemas de paquete ZIP.** El archivo `mimetype` no va primero, está comprimido o tiene contenido distinto.
+Lo que muchas personas hacen con la tecla de retorno o la barra espaciadora tiene un lugar en la definición. La sangría de primera línea es un atributo. El blanco antes y después, otro. El comienzo de capítulo en página nueva o en página impar, otro.
 
-**Navegación inválida.** Falta la tabla de contenido, o la lista no respeta la forma esperada.
+Las reglas de conservación evitan desastres sin tocar nada a mano. «Conservar con el siguiente» impide que un título quede solo al pie. «Mantener líneas juntas» evita que un párrafo breve o una advertencia se parta. El control de líneas viudas y huérfanas fija cuántas líneas como mínimo pueden quedar separadas. Úsalas con medida: si todo debe conservarse con todo, el programa producirá páginas medio vacías.
 
-**Contenido obsoleto o no permitido.** Etiquetas o atributos de versiones antiguas de HTML que la especificación no admite.
+### Listas, tablas y elementos especiales
 
-Ante un mensaje que no entiendes, haz tres cosas en orden: localiza la línea, busca el código en la documentación del proyecto y, si todavía no está claro, reduce el problema: copia el libro, borra la mitad de los capítulos y vuelve a validar. Si el error desaparece, está en la mitad eliminada. Es el método más simple y eficaz.
+Las listas numeradas deben usar la numeración automática vinculada al estilo. Una numeración escrita a mano se rompe cuando se inserta un paso. Define si la lista reinicia en cada sección y comprueba las referencias del tipo «ver paso 4», que no se actualizan solas salvo que sean referencias cruzadas reales.
 
-### Cuatro errores de sintaxis, de cerca
+Las tablas pueden tener estilos propios de tabla y celda, además de los de párrafo para su contenido. Marca la fila de encabezado como tal: permite que se repita si la tabla salta de página y, en formatos accesibles, que se anuncie qué es cada columna.
 
-Como los documentos de contenido son XML, la sintaxis estricta es la primera fuente de fatales. Verla con ejemplos evita muchos sustos.
+Los recuadros y advertencias conviene definirlos como estilo, con su filete o fondo, y con la palabra que los identifica. Si la única señal es el color rojo, se perderá en una impresión en negro y para quien no distingue bien los colores.
 
-El primero es el **elemento sin cerrar**. En HTML de la web, un navegador perdona un párrafo sin cierre; en XHTML no:
+### Coherencia y modificabilidad
 
-```xml
-<p>Aquí empieza la cita
-<blockquote><p>texto citado</p></blockquote>
-```
+![Comparación entre aplicar atributos sueltos en cada párrafo y asignar estilos con nombre según su función](../../../assets/diagramas/clases/26-07-2.svg)
 
-El primer párrafo nunca se cierra y la estructura queda torcida. El mensaje suele apuntar más abajo, cuando aparece un cierre que no corresponde.
+La comparación expone el costo diferido del formato manual: no se nota hasta que hay que cambiar. La conclusión es que los estilos se rentabilizan con la primera corrección global. No valen como garantía: un documento puede tener estilos y estar lleno de excepciones locales encima. Muchos programas señalan esas **sobrescrituras** con una marca; revísalas y decide si sobran o si revelan un estilo que falta.
 
-El segundo es el **anidamiento cruzado**, como `<em><strong>texto</em></strong>`. Cada elemento debe cerrarse en orden inverso al que se abrió.
+El ejemplo típico es cambiar el cuerpo de todos los subtítulos. Con estilos, se modifica un número. Sin ellos, hay que buscar cada uno y confiar en no olvidar ninguno. Y después del ajuste, vigila la paginación: un cambio de medio punto puede mover saltos, sumario y referencias.
 
-El tercero es el **atributo sin comillas**, como `class=nota`, que en XML no vale.
+### Sumarios, cornisas y referencias
 
-El cuarto es la **entidad desconocida**. XML solo trae de fábrica unas pocas, para el signo «&», los signos de menor y mayor y las comillas. Las entidades con nombre que se usan en la web, como la del espacio de no separación, fallan si no se declaran. Usa el carácter directamente en un archivo UTF-8 o su referencia numérica, `&#160;`.
+Un sumario automático recoge los párrafos con ciertos estilos y sus páginas. Por eso un título sin estilo desaparece del índice, y un párrafo de texto con estilo de título aparece donde no debe. Revisar el sumario es una forma rápida de auditar la estructura. Las cornisas variables y las referencias cruzadas funcionan por el mismo principio. Actualízalos al final y vuelve a revisarlos.
 
-Estos fallos suelen venir de pegar texto desde un procesador o desde una página web. El remedio de fondo es que la herramienta de origen produzca XHTML correcto y que las retoques a mano se hagan en un editor que avise de la mala formación mientras escribes.
+### Estructura para la publicación digital y la accesibilidad
 
-### Errores de estilo y de recursos
+En un libro electrónico, el estilo se traduce, si la exportación está bien configurada, en marcas de estructura y reglas de presentación. En HTML, un título de nivel dos es un encabezado de nivel dos; un párrafo grande y en negrita sigue siendo un párrafo. Las tecnologías de apoyo permiten saltar de encabezado en encabezado solo si existen.
 
-La herramienta también revisa hojas de estilo y recursos. Un archivo CSS con una llave sin cerrar puede provocar un mensaje, y una imagen declarada con un tipo de medio que no coincide con su contenido también. Las fuentes mal declaradas o los recursos remotos sin marcar aparecen aquí.
+Por eso, muchos programas permiten asociar a cada estilo una etiqueta de exportación. Define la correspondencia: Capítulo a encabezado de nivel uno, Sección a nivel dos, Cita a cita en bloque, Lista a lista. El aspecto lo decidirá la hoja de estilos del libro digital y, en parte, la persona lectora. Lo estudiarás en la parte sobre publicación digital, EPUB y accesibilidad.
 
-Cuando una propiedad de estilo no está permitida o genera un aviso, pregúntate antes si la necesitas. Muchas veces la solución más limpia es quitarla, porque no se aplicaba de todos modos.
+### Limpiar un original ajeno
 
-Los mensajes sobre enlaces rotos son especialmente útiles porque se corresponden con algo que la persona habría notado. Revisa cada uno con el destino a la vista: a veces el archivo existe, pero el identificador al final de la dirección cambió.
+![Secuencia de seis pasos para convertir un documento formateado a mano en uno estructurado con estilos sin perder información](../../../assets/diagramas/clases/26-07-3.svg)
 
-### Cuando hay cientos de mensajes
+La secuencia protege la información antes de ordenar. La conclusión es que no se debe «borrar todo el formato» de entrada, porque con él desaparecen cursivas, superíndices o distinciones que significaban algo. El esquema deja de bastar si el documento tiene tablas complejas, ecuaciones o control de cambios pendiente; resuélvelos aparte y antes.
 
-Un informe largo asusta y con razón. Pero a menudo diez causas explican quinientas líneas. Una plantilla con un identificador repetido genera un mensaje en cada capítulo. Una hoja de estilo con una propiedad no admitida aparece una vez por cada documento que la usa.
+La búsqueda y sustitución por atributos ayuda: puedes buscar todo lo que esté en cursiva y aplicarle el estilo «énfasis» de una vez. Activa la visualización de caracteres ocultos para ver dobles retornos, tabulaciones y espacios repetidos. Haz cada sustitución global sobre una copia y comprueba cuántos cambios informa; una cifra inesperada es una alarma.
 
-![Secuencia de cuatro pasos para ordenar muchos mensajes: fatales primero, luego causas repetidas, después errores aislados y al final avisos](../../../assets/diagramas/clases/26-07-3.svg)
+### Cuántos estilos
 
-El flujo da un orden para no perderse. La conclusión es que se empieza por lo que oculta lo demás y por lo que se repite, no por la primera línea. Deja de valer cuando hay pocos mensajes, donde se corrigen todos sin más.
+Tan pocos como permita la estructura y tantos como funciones reales haya. Cinco estilos no alcanzan para un manual con pasos, advertencias, tablas y glosario. Sesenta, con nombres como «Texto 2 bis», indican que cada excepción se convirtió en estilo. Revisa periódicamente cuáles no se usan y cuáles son idénticos.
 
-Ordena el informe por código y cuenta. Corrige la causa en el origen: en la plantilla, en el conversor, en el documento de trabajo. Si la corriges a mano en cada capítulo del EPUB, volverá con la próxima exportación.
+### Estilos de objeto, de tabla y páginas tipo
 
-El origen es la palabra clave. La cadena de producción tiene un principio, el documento, y un final, el EPUB. Arreglar en el final es parchear; arreglar en el principio es curar. A veces no se puede, porque la herramienta que exporta tiene un defecto. En ese caso se documenta el parche y se repite de forma controlada, idealmente con un guion que lo aplique igual cada vez.
+Los programas de maquetación extienden la misma idea a otros elementos. Un **estilo de objeto** fija cómo se comporta un marco: su filete, su fondo, su margen interior, cómo lo rodea el texto. Un **estilo de tabla** reúne líneas y rellenos, y un estilo de celda, la alineación y el aire de cada casilla. Una **página maestra** o página tipo contiene lo que se repite en muchas páginas: folio, cornisa, posición de la mancha.
 
-### El método de dividir para encontrar
+La lógica no cambia: se define una vez, se aplica muchas y se corrige en un solo lugar. En el manual de huerta, el recuadro de advertencia puede combinar un estilo de objeto para el marco y un estilo de párrafo para su texto. Si las fotografías llevan todas el mismo margen respecto al pie, eso también es un estilo y no una medida que alguien recuerda.
 
-Cuando un fallo no se deja ver, el método de dividir es infalible en la práctica para muchos casos. Parte de una copia que falla. Retira la mitad de los capítulos, incluidos sus elementos del manifiesto, del spine y del índice, y valida. Si el error persiste, está en la mitad que quedó; si desaparece, en la que retiraste. Vuelve a partir la mitad sospechosa. En pocas vueltas habrás pasado de treinta documentos a uno, y de ahí a un párrafo.
+Conviene no confundir niveles. La página maestra no decide la jerarquía del texto, y el estilo de párrafo no debería simular la posición de un folio a fuerza de saltos de línea. Cada herramienta tiene su trabajo, y una maqueta ordenada se reconoce porque al preguntar dónde se cambia algo hay una sola respuesta.
 
-Dos precauciones. Primera: al quitar capítulos aparecerán errores nuevos, porque habrá enlaces que apuntan a lo que quitaste. Ignóralos mientras buscas el que te interesa. Segunda: trabaja sobre copia y no olvides que estás en una sala de pruebas; la corrección se hace después en la fuente.
+### Versiones y cambios tardíos
 
-El mismo método sirve con el estilo: comenta la mitad de las reglas y observa. Es lento comparado con entender la causa, y muy rápido comparado con leer el archivo entero sin saber qué buscas.
+El libro real cambia mientras se maqueta. Llega una sección nueva, desaparece otra, la autoría reordena capítulos. Con un sistema de estilos, lo nuevo entra ya formateado si viene marcado; sin él, cada añadido trae su propio aspecto.
 
-### Un registro que sirva a otra persona
+Guarda una copia del archivo antes de cada cambio grande y anota en un registro breve qué se modificó: «cuerpo de Sección de 14 a 13,5; motivo, dos títulos pasaban a tres líneas». Después de modificar, repite la comprobación de sumario, referencias, saltos y páginas enfrentadas. Si el cambio llegó con las pruebas ya revisadas, avisa a quien corrigió que la paginación se movió, porque sus anotaciones de página dejarán de coincidir. Es un detalle de coordinación que ahorra confusiones caras.
 
-El informe de la herramienta no es todavía un registro. Para que lo sea, añade tu trabajo. Una tabla con estas columnas suele bastar: número, código, gravedad, archivo y línea, causa, corrección, dónde se aplicó y resultado de la segunda validación.
-
-La columna «dónde se aplicó» es la más útil a largo plazo. Si dice «plantilla de notas», la próxima edición no repetirá el problema. Si dice «a mano en el EPUB», alguien sabrá que hay que repetirlo y que existe una deuda.
-
-Anota también lo que decidiste no corregir y por qué. Un aviso que aceptas hoy con una razón escrita es una decisión; uno que ignoras es un olvido, y ambos se ven igual un año después.
-
-### Qué no detecta
-
-Vale la pena enumerar lo que queda fuera, para planear las otras pruebas.
-
-No detecta que un capítulo esté en el orden equivocado. No detecta texto alternativo inútil, del tipo «imagen». No detecta una tabla sin cabeceras con significado, ni un título hecho con negrita, ni el contraste insuficiente. No sabe si el libro cumple las pautas de accesibilidad: para eso existen herramientas específicas, como Ace de DAISY, y la revisión humana. Tampoco sabe si el estilo se ve bien ni si una tienda aplicará condiciones propias.
-
-![Cuatro cuadrantes que cruzan la comprobación automática o humana con las reglas del formato o la experiencia de lectura](../../../assets/diagramas/clases/26-07-2.svg)
-
-La matriz sitúa la validación en una esquina de un conjunto de comprobaciones. La conclusión es que ningún control aislado basta. Deja de valer si se interpreta como que los cuadrantes humanos son opcionales cuando no hay errores automáticos: son precisamente lo que el automático no puede cubrir.
-
-### Versiones de la especificación y del validador
-
-EPUBCheck se actualiza junto con la especificación. La versión 5.4.0 declara que comprueba las publicaciones EPUB 3 contra EPUB 3.4, que a la fecha de esta clase es un borrador de Recomendación Candidata, y valida también EPUB 2. La Recomendación vigente sigue siendo EPUB 3.3. Si tu contrato o tu distribuidor exige una versión concreta, anótalo y usa la herramienta adecuada. Las herramientas antiguas pueden aceptar cosas que las nuevas rechazan, y al revés.
-
-No actualices la herramienta a mitad de una entrega sin avisar. Congela la versión para el libro en curso, y actualiza entre proyectos, revalidando el catálogo si tu política lo exige.
-
-### Comprobar el paquete a mano
-
-Hay un fallo que conviene entender porque lo causan las propias correcciones. Cuando editas los archivos descomprimidos y vuelves a comprimirlos con el menú del sistema, el archivo `mimetype` puede quedar en mitad del paquete o comprimido. La herramienta lo señala como un problema de empaquetado. El remedio es reconstruir el ZIP en dos pasos, como viste en EPUB: estructura y paquete, o usar un editor que lo haga solo.
-
-Fíjate en que este error no tiene que ver con el texto ni con el estilo, y por eso despista. Si lo primero que aparece tras una edición manual es un mensaje sobre el contenedor, mira cómo empaquetaste antes de buscar en los capítulos.
-
-Otra comprobación manual barata es mirar el listado del comprimido. Si ves archivos como copias de seguridad, carpetas ocultas del sistema o borradores, se colaron al comprimir. Pueden no causar error y no deberían viajar. Límpialos.
-
-### Qué exigen los canales además
-
-La validación del formato es solo una puerta. Una tienda puede exigir medidas de portada, un peso máximo, metadatos propios o la ausencia de ciertos enlaces. Una biblioteca puede pedir declaraciones de accesibilidad. Un distribuidor puede tener su propio comprobador que rechaza por motivos distintos.
-
-Antes de dar por terminado un libro, apunta qué exige cada destino y cuándo lo consultaste. No asumas que un requisito recordado de un proyecto anterior sigue igual. Y si un canal rechaza un archivo que EPUBCheck aprueba, pide el mensaje exacto. Sin él solo puedes adivinar.
-
-### Automatizar sin perder el juicio
-
-Cuando un equipo publica con regularidad, conviene que la validación ocurra sola: al exportar o al guardar la versión final, se ejecuta la herramienta y el informe queda junto al archivo. La opción que hace que los avisos cuenten como fallo puede servir como umbral estricto para libros nuevos, siempre que antes se hayan resuelto los avisos previstos.
-
-La automatización tiene un riesgo: que la gente deje de mirar. Un tablero en verde da una confianza que puede no merecer. Por eso el guion comprueba lo mecánico y la revisión humana conserva un lugar en la lista de entrega, con nombre de quien la hace.
-
-Empieza pequeño. Un guion que valide todos los EPUB de una carpeta y produzca un resumen con errores por archivo ya ahorra horas. No necesitas una infraestructura para eso.
-
-### Errores que no son tuyos
-
-A veces la herramienta que exporta produce código que no pasa. Si no puedes cambiarlo en el origen, documenta el defecto, la versión de la herramienta y el parche aplicado. Comunícalo a quien mantiene la herramienta, si es posible, con un ejemplo pequeño que lo reproduzca: un archivo de pocas líneas es mucho más útil que un libro entero. Revisa en cada actualización si ya se corrigió, para retirar el parche cuando sobre.
-
-### Validar no es abrir
-
-Después de la validación, abre el archivo en al menos dos programas. Comprueba que la portada aparece, que el índice lleva a su sitio, que los capítulos están en orden, que las imágenes se ven y que la letra grande no rompe nada. Activa la voz un momento en un capítulo. Este paso tarda poco comparado con el coste de publicar un libro que valida y no se puede leer.
-
-Un buen ejemplo de esta diferencia es un capítulo vacío. Si un documento de contenido tiene la estructura correcta pero el texto se perdió en una exportación, la validación puede no decir nada. Solo lo ve quien abre el libro.
-
-### La validación en la cadena de producción
-
-El mejor momento para validar es antes de que importe. Si validas al terminar cada capítulo o tras cada exportación, los errores aparecen de uno en uno, cuando aún sabes qué cambiaste. Si validas el último día, llegan todos juntos.
-
-En un equipo conviene acordar tres cosas: quién valida, cuándo y qué se hace con los avisos. Un archivo no se entrega sin informe, y el informe viaja con el archivo. Quien recibe puede repetir la validación y obtener lo mismo. Si no coincide, o las herramientas difieren o el archivo cambió, y las dos cosas merecen saberse.
-
-Un guion que valide toda una carpeta de libros y guarde los informes es una tarea pequeña y muy rentable para quien tiene catálogo. Automatizar no quita la obligación de leer los resultados.
-
-### Cómo decidir sobre un aviso
-
-Ante un aviso, hazte cuatro preguntas en orden. ¿Qué dice exactamente y qué parte del libro toca? ¿Puede romper algo en algún aparato o dejar fuera a alguien? ¿Cuánto cuesta corregirlo y qué riesgo tiene la corrección? ¿Lo exige algún canal de destino? Si la respuesta a la segunda es sí, o la cuarta es sí, se corrige. Si el coste es mínimo, también, porque un informe limpio facilita detectar lo nuevo la próxima vez. Si decides dejarlo, escribe la razón con nombre y fecha.
-
-El peligro de los informes con muchos avisos tolerados es que el aviso importante se pierde entre ellos. Cuanto más silencioso es el informe habitual, más destaca lo que cambia. Por eso muchos equipos aspiran a cero avisos aunque la norma no lo obligue: no por purismo, sino porque simplifica la revisión.
-
-Revisa esas decisiones cuando cambies de versión de la herramienta o añadas un destino nuevo. Una razón que era buena el año pasado puede haber dejado de serlo, y un aviso aceptado entonces puede haberse convertido en error.
-
-### Hablar de errores con quien produce
-
-Cuando el fallo está en el trabajo de otra persona, el informe ayuda a la conversación. Manda el mensaje exacto, el archivo, la línea, la versión de la herramienta y lo que esperas. Evita «está mal hecho». Distingue lo obligatorio de lo deseable. Pide que corrijan el origen para que la próxima entrega no repita el problema, y fija cómo se comprobará.
+También conviene decidir qué no se cambia. Si el índice alfabético ya está hecho sobre páginas definitivas, un ajuste de medio punto puede invalidarlo. En esa fase, una mejora menor de diseño suele esperar a la siguiente edición; anótala para no perderla.
 
 ## Ejemplo guiado
 
-Lucía diagnostica *La memoria del barrio*. Todo el informe es ficticio.
+El caso es ficticio. Palmira trabaja en el manual «Huerta en patio chico».
 
-**Paso 1: reproducir.** Copia el archivo, ejecuta EPUBCheck y guarda `informe-1.json`. Obtiene, resumido:
+**Antes.** Un fragmento del original:
 
-```text
-FATAL(RSC-016): cap03.xhtml(88,5): Fatal Error while parsing file
-ERROR(RSC-005): cap01.xhtml(20,31): Duplicate ID "nota1"
-ERROR(RSC-005): cap02.xhtml(17,28): Duplicate ID "nota1"
-ERROR(RSC-007): cap04.xhtml(9,40): Referenced resource not found
-WARNING(OPF-014): content.opf(12,3): Property should be declared
-```
+> SEMBRAR EL AJO
+> Elija dientes firmes. No use los que estén blandos.
+> OJO: no regar en exceso el primer mes!!
+> 1) separar los dientes 2) enterrar con la punta arriba 3) cubrir
 
-Los códigos y textos son ilustrativos: el informe real dirá lo suyo.
+El título está en mayúsculas escritas así, la advertencia en rojo, los pasos en una sola línea y las sangrías hechas con espacios.
 
-**Paso 2: empezar por lo fatal.** Abre el capítulo tres, línea ochenta y ocho, y no ve nada. Sube: en la línea sesenta hay un párrafo que se abrió con `p` y nunca se cerró, tras pegar una cita. Cierra el párrafo.
+**Paso 1: copia e inventario.** Guarda el original con fecha. Anota: títulos de tres niveles, texto, advertencias, pasos, nombres científicos en cursiva, tablas de siembra y pies.
 
-**Paso 3: revalidar.** El fatal desaparece y aparecen dos errores nuevos en el capítulo tres, que antes estaban ocultos. Esto es normal y no significa que la corrección haya fallado.
+**Paso 2: esquema.** Capítulo «Hortalizas de bulbo»; sección «Ajo»; subsecciones «Cuándo», «Cómo sembrar», «Cuidados». Descubre que un autor puso «Ajo» como capítulo y lo consulta.
 
-**Paso 4: causas repetidas.** Los identificadores duplicados salen de una plantilla de notas. Javier las numeraba desde uno en cada capítulo, pero el exportador las juntaba en un mismo documento de notas. Lucía pide corregir la plantilla para que los identificadores lleven el número de capítulo, por ejemplo `c01-n1`.
+**Paso 3: definir estilos.**
 
-**Paso 5: recurso ausente.** La imagen se llama `Plaza.jpg` en la carpeta y `plaza.jpg` en el enlace. Unifican en minúsculas.
+| Estilo | Basado en | Parámetros principales | Siguiente |
+| --- | --- | --- | --- |
+| Base | — | Familia de texto, idioma español | — |
+| Texto | Base | 10,5/14, justificado, sangría | Texto |
+| Texto primero | Texto | Sin sangría | Texto |
+| Capítulo | Base | 20/28, página nueva | Texto primero |
+| Sección | Base | 14/14, 28 antes y 14 después, conservar con siguiente | Texto primero |
+| Subsección | Base | 10,5/14 seminegrita, 14 antes, conservar con siguiente | Texto primero |
+| Paso | Texto | Numeración automática, sin justificar | Paso |
+| Advertencia | Texto | Filete lateral, líneas juntas | Texto primero |
+| Científico (carácter) | — | Cursiva | — |
+| Atención (carácter) | — | Seminegrita | — |
 
-**Paso 6: el aviso.** Lee la documentación del código, entiende que se refiere a una propiedad del manifiesto y la declara. Si hubiera sido tolerable, habría escrito por qué lo dejaba.
+Comprueba el ritmo: la sección usa 28 de espacio, 14 de su línea y 14 después, que suman cuatro líneas de 14.
 
-**Paso 7: segunda validación y lectura.** Sin errores ni avisos, abre el libro en dos lectores. Descubre que la nota tres salta a un lugar equivocado: el arreglo de identificadores no actualizó esa llamada. La validación no lo vio porque el destino existe. Lo corrige y repite.
+**Paso 4: aplicar.** Primero los títulos, luego bloques especiales y al final el texto. Las cursivas pasan a «Científico» antes de limpiar.
 
-**Registro antes y después.** Antes: cinco mensajes iniciales, con un fatal que ocultaba más. Después: cero errores y cero avisos en la versión 5.4.0, y prueba de lectura satisfactoria en los lectores anotados.
+**Después:**
 
-### Segundo caso: la entrega que pasa y aun así falla
+> Sembrar el ajo
+> Elija dientes firmes y descarte los blandos.
+> Atención: no riegue en exceso durante el primer mes.
+> 1. Separe los dientes. 2. Entiérrelos con la punta hacia arriba. 3. Cúbralos.
 
-Un mes después, Javier entrega otro libro con informe limpio. La tienda lo acepta, pero una lectora escribe: el capítulo seis aparece en blanco. Lucía valida de nuevo y no hay errores. Abre el archivo y ve que el documento del capítulo seis contiene la estructura completa, con su encabezado, y ningún párrafo. La exportación había perdido el texto.
+En la maqueta, cada paso ocupa su línea. Los cambios de redacción, como unificar el tratamiento de «usted» y quitar las exclamaciones, se marcan y se envían a la autoría; no se mezclan con la limpieza de formato.
 
-La validación no miente: un documento con encabezado y sin párrafos puede ser válido. El fallo es de contenido. Antes: la única comprobación era la herramienta. Después: el equipo añade dos controles rápidos a la entrega, comparar el número de palabras de cada capítulo del EPUB con el del manuscrito aprobado y hojear cada capítulo en un lector. El primero detecta pérdidas enteras; el segundo, lo que un recuento no ve.
+**Paso 5: la corrección global.** Dos semanas después piden que las advertencias se vean más. Palmira cambia el estilo: añade la palabra «Atención» con su estilo de carácter y engruesa el filete. Las 23 advertencias del libro, cifra de este ejemplo, cambian a la vez. Después recorre las páginas y encuentra dos saltos nuevos, que resuelve ajustando un pie de foto.
 
-El caso muestra una regla general de control de calidad: cada herramienta cubre un tipo de fallo, y la lista de comprobaciones se diseña a partir de los fallos que importan, no de las herramientas que ya tienes.
+**Paso 6: comprobar.** Genera el sumario y ve que falta «Riego del ajo»: era un párrafo con formato directo. Lo asigna y vuelve a generar. Exporta un EPUB de prueba y recorre los encabezados en el lector.
+
+### Segundo caso: dos voces que se confunden
+
+También es un ejemplo inventado. Un libro de conversaciones reúne preguntas de una entrevistadora y respuestas de un carpintero de ribera. En el original, las preguntas van en negrita y las respuestas en redonda, todo a mano. Algunas respuestas tienen varios párrafos, y en ellos el autor de la transcripción olvidó a veces quién hablaba.
+
+Palmira define «Pregunta», «Respuesta primera» y «Respuesta continuación». La pregunta se distingue por una inicial de quien habla, cursiva y más blanco por encima. La respuesta primera lleva la inicial del carpintero. Las continuaciones van con sangría y sin inicial. Además configura «Pregunta» para conservar con el siguiente, de manera que ninguna quede al pie separada de su respuesta.
+
+La decisión de no depender de la negrita tiene motivo. Con más de cien preguntas, los bloques negros convertirían cada página en un tablero, y la voz protagonista quedaría visualmente por debajo de las preguntas. La cursiva con aire distingue sin imponerse. En la prueba, una lectora abre el libro por una página cualquiera y sabe quién habla en cada párrafo, salvo en dos que empiezan en la página anterior. Palmira añade a la cornisa de la página impar el tema de la conversación, pero no intenta resolver con diseño esos dos casos: propone dividir los párrafos largos, y el autor acepta uno y rechaza el otro.
+
+El caso deja una enseñanza. El inventario de funciones encontró una tercera función, la continuación, que no se veía en el original. Los estilos obligan a preguntar qué es cada cosa, y a veces la respuesta revela un problema del texto que el formato a mano ocultaba.
+
+### Revisar sin leer y leer sin revisar
+
+Para aprobar un capítulo de prueba haz dos recorridos. En el primero no leas: pasa las páginas en vista reducida y comprueba que los niveles se distinguen, que los espacios se repiten igual y que no hay páginas medio vacías. En el segundo, lee como un lector que busca algo: la sección sobre riego, la advertencia de un paso, el pie de una tabla. Si tardas en encontrarlo, la jerarquía no está cumpliendo su trabajo, por ordenada que se vea.
+
+Anota cada hallazgo con su estilo afectado. «La advertencia de la página 7 se ve como nota: revisar el estilo Advertencia» es una corrección que se aplica una vez y arregla todas. «Poner más grande esto de la página 7» invita a un retoque local que dentro de un mes nadie sabrá explicar.
 
 ## Práctica
 
-**Materiales.** Un EPUB de trabajo propio, EPUBCheck instalado con Java, un editor de código, dos lectores. Tiempo estimado: dos horas y media.
+**Materiales.** Un capítulo propio o inventado de al menos 1.500 palabras con tres niveles, una cita, una lista, una nota y alguna cursiva; un programa con estilos; la hoja tipográfica y la plantilla de las clases anteriores.
 
-1. (15 minutos) Instala la herramienta desde su sitio oficial y ejecuta `--version`; anota el resultado.
-2. (15 minutos) Valida el libro sin cambios y guarda `informe-original.json`.
-3. (30 minutos) Introduce a propósito cuatro fallos: un identificador duplicado, una etiqueta sin cerrar, un archivo renombrado y el idioma ausente. Valida tras cada uno.
-4. (30 minutos) Para cada mensaje escribe causa, ubicación y corrección.
-5. (20 minutos) Corrige y obtén `informe-final.json`.
-6. (20 minutos) Abre el libro en dos lectores y busca un fallo que la validación no haya señalado.
-7. (10 minutos) Redacta el resumen para otra persona.
+**Tiempo estimado.** Unas tres horas.
 
-**Entregables.** `informe-epubcheck.md` con la tabla de errores clasificados, `informe-original.json` e `informe-final.json`. Anota versión de la herramienta, de Java y fecha.
+**Paso 1 (20 minutos).** Escribe el esquema de niveles y corrige incoherencias.
+
+**Paso 2 (20 minutos).** Lista las funciones de párrafo y de carácter y nómbralas.
+
+**Paso 3 (50 minutos).** Crea los estilos con herencia, estilo siguiente, espacios en múltiplos de línea y reglas de conservación.
+
+**Paso 4 (40 minutos).** Aplícalos al capítulo. No uses formato directo.
+
+**Paso 5 (20 minutos).** Genera un sumario y activa la señal de sobrescrituras. Corrige.
+
+**Paso 6 (20 minutos).** Simula dos cambios globales: cuerpo de subtítulos y marca de advertencias. Registra qué se movió.
+
+**Paso 7 (10 minutos).** Redacta la guía: tabla de estilos, esquema de herencia y tres reglas de uso.
+
+**Entregables.** `guia-de-estilos` y `capitulo-de-prueba` en el formato del programa y en PDF.
 
 ## Ejercicios
 
-**1. Desmontar un mensaje.** Con `ERROR(RSC-005): libro.epub/OEBPS/nav.xhtml(5,12)` identifica gravedad, código, archivo y ubicación. *Criterio de aceptación:* las cuatro partes correctas. *Pista:* la ubicación son dos números.
+**Ejercicio 1. Esquema.** Toma un libro de no ficción y reconstruye sus niveles. *Criterio de aceptación:* lista sangrada de un capítulo y cómo se distingue cada nivel. *Pista:* mira blancos además de tamaños.
 
-**2. Priorizar.** Tienes un fatal, cuarenta errores iguales y tres avisos distintos. Di el orden. *Criterio de aceptación:* explicas por qué. *Solución comentada:* primero el fatal, luego la causa de los cuarenta, después los avisos uno a uno.
+**Ejercicio 2. Función.** Renombra «azul grande», «texto chico», «cursiva», «rojo». *Criterio:* nombres de función y una pregunta cuando no puedas saber qué significaba. *Solución comentada:* «rojo» podría ser advertencia, corrección pendiente o enlace; hay que preguntar, no adivinar.
 
-**3. Causa aguas arriba.** Un mensaje indica la línea 200 y allí todo parece bien. Propón un método. *Criterio de aceptación:* incluyes revisar hacia atrás o dividir el problema. *Pista:* un elemento sin cerrar se nota tarde.
+**Ejercicio 3. Herencia.** Dibuja la cadena de tus estilos y predice qué cambia si modificas la sangría del texto. *Criterio:* predicción escrita y comprobada.
 
-**4. Qué no verá.** Lista cinco fallos que la validación no detecta y cómo los comprobarías. *Criterio de aceptación:* cada uno tiene una prueba concreta. *Solución comentada:* orden de capítulos por lectura, texto alternativo con revisión humana, contraste con medición, navegación con recorrido, estilo en lectores.
+**Ejercicio 4. Ritmo.** Con línea de 13 puntos, ajusta un título de dos líneas a 18 puntos de interlineado para que el conjunto sume múltiplos de 13. *Criterio:* cuenta a la vista. *Solución:* las dos líneas suman 36; con 65 como objetivo, o sea cinco líneas, quedan 29 para repartir, por ejemplo 20 antes y 9 después.
 
-**5. Informe para un proveedor.** Redacta un mensaje que pida una corrección. *Criterio de aceptación:* contiene versión, mensaje, ubicación, expectativa y cómo se comprobará. *Pista:* evita juicios sobre la persona.
+**Ejercicio 5. Rescate.** Limpia un párrafo inventado con sangrías de espacios, dobles retornos y dos cursivas. *Criterio:* cursivas conservadas y caracteres ocultos limpios.
+
+**Ejercicio 6. Traspaso.** Pide a otra persona que añada una sección con tu guía. *Criterio:* cero formato directo y lista de dudas resueltas en la guía.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se corrige y aparecen nuevos errores | Un fatal los ocultaba | Seguir validando hasta estabilizar |
-| El error vuelve en la siguiente exportación | Se parcheó el EPUB y no la fuente | Corregir plantilla o documento de origen |
-| «Valida» pero la tienda rechaza | Condiciones propias de la tienda o versión distinta | Consultar sus requisitos vigentes y su informe |
-| Libro sin errores pero ilegible | La validación no mira la experiencia | Probar en lectores y con voz |
-| No se sabe qué versión se usó | Informe sin registro | Anotar versión, orden y fecha |
-| Avisos ignorados | Se asume que no importan | Leer cada uno y justificar la decisión |
+| Subtítulos distintos entre capítulos | Formato a mano | Asignar estilo y eliminar sobrescrituras |
+| Falta un título en el sumario | No tiene estilo de título | Asignarlo y regenerar |
+| Cursivas desaparecidas | Se borró el formato antes de marcarlas | Restaurar de la copia y convertir primero |
+| Título solo al pie | Falta conservar con el siguiente | Activarlo en el estilo |
+| Páginas con huecos grandes | Demasiadas reglas de conservación | Aflojar las menos necesarias |
+| Cambio que altera lo que no debía | Herencia no prevista | Revisar dependientes y separar ramas |
+| Numeración rota | Números escritos a mano | Usar lista automática |
 
-El más caro es el parche en el EPUB, porque obliga a repetirlo para siempre. El más engañoso es confundir ausencia de errores con calidad.
+El más grave es aplicar formato directo «solo por esta vez» al final de la producción. Las excepciones no se anuncian, sobreviven a la siguiente edición y aparecen en la exportación digital como rarezas. Si la excepción tiene una razón que puede repetirse, crea un estilo; si no la tiene, probablemente sobra.
+
+El segundo es arreglar la estructura con diseño. Si hay seis niveles que confunden, el problema es del texto: propón reorganizarlo.
 
 ## Autoevaluación
 
-**1. ¿Qué afirma una validación sin errores?**
+**1. ¿Qué diferencia hay entre estilo de párrafo y de carácter?**
 
 <details><summary>Respuesta</summary>
 
-Que la herramienta, en esa versión, no encontró incumplimientos de las reglas que comprueba. No afirma que el libro sea correcto, legible o accesible.
+El de párrafo afecta al párrafo completo, incluidos espacios y saltos; el de carácter, solo a un fragmento y solo en lo que declara.
 
 </details>
 
-**2. ¿Qué diferencia un fatal de un error?**
+**2. ¿Por qué nombrar por función?**
 
 <details><summary>Respuesta</summary>
 
-El fatal impide analizar parte o todo el archivo y puede ocultar otros problemas. El error incumple una regla pero permite seguir analizando.
+Porque el aspecto puede cambiar y la función no. Permite modificar el diseño sin que los nombres mientan y facilita la exportación.
 
 </details>
 
-**3. ¿Qué indican los números entre paréntesis?**
+**3. ¿Qué es la herencia y qué riesgo tiene?**
 
 <details><summary>Respuesta</summary>
 
-La línea y la columna donde la herramienta detectó el problema, que no siempre es donde está la causa.
+Un estilo toma atributos de otro. Un cambio en el padre se propaga, a veces a elementos que no se esperaba.
 
 </details>
 
-**4. Un identificador duplicado aparece en veinte capítulos. ¿Qué haces?**
+**4. ¿Por qué un título necesita más blanco arriba que abajo?**
 
 <details><summary>Respuesta</summary>
 
-Buscar la causa común, normalmente una plantilla o el conversor, y corregirla en el origen. Luego volver a generar y validar.
+Para que se perciba unido al contenido que encabeza.
 
 </details>
 
-**5. ¿Se puede publicar con avisos?**
+**5. ¿Qué haces antes de borrar el formato de un original?**
 
 <details><summary>Respuesta</summary>
 
-Depende del aviso y de las exigencias del canal. Hay que leerlos, decidir uno por uno y dejar constancia de la razón.
+Guardar copia, inventariar qué significan las distinciones y convertir en estilos las que deben sobrevivir.
 
 </details>
 
-**6. ¿Por qué anotar la versión de la herramienta?**
+**6. ¿Cómo auditas rápidamente la estructura?**
 
 <details><summary>Respuesta</summary>
 
-Porque las comprobaciones cambian entre versiones y un resultado solo se puede reproducir sabiendo cuál se usó.
+Generando el sumario o viendo el esquema del documento y comparándolo con el previsto.
 
 </details>
 
-**7. ¿Qué riesgo tiene un validador en línea?**
+**7. ¿Basta que un título se vea grande en el libro electrónico?**
 
 <details><summary>Respuesta</summary>
 
-Envías la obra completa a un servicio ajeno. Con libros inéditos conviene ejecutarlo en tu equipo o revisar las condiciones del servicio.
-
-</details>
-
-**8. ¿Qué pruebas añades tras validar?**
-
-<details><summary>Respuesta</summary>
-
-Abrir en al menos dos lectores, recorrer navegación y notas, probar letra grande y voz, y revisar descripciones e imágenes.
-
-</details>
-
-**9. ¿Por qué un libro puede validar y mostrar un capítulo en blanco?**
-
-<details><summary>Respuesta</summary>
-
-Porque el documento puede estar bien formado y contener solo el encabezado. La herramienta no compara el contenido con el manuscrito. Se detecta contando palabras y leyendo.
-
-</details>
-
-**10. Editaste a mano y ahora la herramienta señala el contenedor. ¿Qué revisas?**
-
-<details><summary>Respuesta</summary>
-
-La forma de empaquetar: que `mimetype` vaya primero y sin compresión, y que no se hayan colado archivos ajenos.
+No. Debe exportarse como encabezado del nivel correcto para que se pueda navegar.
 
 </details>
 
@@ -423,69 +355,86 @@ La forma de empaquetar: que `mimetype` vaya primero y sin compresión, y que no 
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Validador | validator | Programa que comprueba un archivo contra un conjunto de reglas. |
-| Error fatal | fatal error | Problema que impide analizar correctamente el archivo. |
-| Aviso | warning | Indicación de un posible problema o práctica desaconsejada. |
-| Código de mensaje | message ID | Identificador del tipo de problema reportado. |
-| Archivo expandido | expanded EPUB | Carpeta con el contenido descomprimido de la publicación. |
-| Regresión | regression | Fallo que aparece o reaparece tras un cambio. |
-| Informe | report | Registro de resultados de una validación. |
+| Jerarquía | Hierarchy | Orden de importancia y dependencia |
+| Estilo de párrafo | Paragraph style | Atributos con nombre para párrafos |
+| Estilo de carácter | Character style | Atributos con nombre para fragmentos |
+| Herencia | Inheritance | Un estilo basado en otro |
+| Sobrescritura | Override | Cambio local sobre un estilo |
+| Estilo siguiente | Next style | Estilo del párrafo que se crea a continuación |
+| Conservar con el siguiente | Keep with next | Impide separar un párrafo del que sigue |
+| Sumario | Table of contents | Lista de títulos con su localización |
+| Referencia cruzada | Cross-reference | Remisión que puede actualizarse |
+| Etiqueta de exportación | Export tag | Marca de estructura asignada a un estilo |
+| Guía de estilos | Style guide | Documento de niveles, parámetros y reglas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es el informe de EPUBCheck con errores clasificados, correcciones aplicadas y segunda validación.
+El artefacto es una **guía de estilos con niveles, parámetros y un capítulo de prueba maquetado con ellos**.
 
 Lista de verificación:
 
-- Consta la versión de la herramienta y la fecha.
-- Hay informe original e informe final.
-- Cada mensaje tiene gravedad, ubicación, causa y corrección.
-- Los avisos pendientes tienen justificación.
-- Se registró una prueba de lectura posterior.
+- Esquema de niveles coherente.
+- Estilos de párrafo y carácter nombrados por función.
+- Parámetros y herencia documentados.
+- Capítulo sin formato directo injustificado.
+- Sumario generado correcto.
+- Cambio global probado y efectos anotados.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Captura de pantalla sin explicación ni segunda validación. |
-| Suficiente | Errores clasificados y corregidos, con informe final. |
-| Sólido | Además corrige en origen, reduce causas repetidas y detecta un fallo que la validación no ve. |
+| Insuficiente | Estilos sin función o formato a mano predominante |
+| Suficiente | Sistema aplicado y documentado en un capítulo |
+| Sólido | Además, herencia razonada, exportación con estructura verificada y guía usada por otra persona |
+
+La distinción entre «guía de estilos» de maqueta y «hoja de estilo» editorial merece cuidado: la segunda recoge ortografía y convenciones de redacción. Si tu proyecto tiene ambas, que se citen y no se contradigan.
 
 ## Límites
 
-La clase no recorre todos los códigos ni las opciones de la herramienta, que están en la documentación del proyecto. No cubre la conversión a otros formatos ni las comprobaciones de cada tienda. La validación no sustituye las pruebas de accesibilidad ni las de usuarios.
+Los nombres de las funciones varían entre programas y versiones; los conceptos se trasladan, los menús no. No se explica aquí la programación de hojas de estilo en cascada ni la composición automatizada desde marcado, que tienen su propio aprendizaje.
 
-Los nombres de las opciones y los mensajes pueden cambiar con las versiones; comprueba la ayuda de la que tengas instalada. No envíes obras inéditas a servicios en línea sin permiso. Sobre inteligencia artificial: un asistente puede explicar un mensaje, pero a veces inventa códigos o causas; contrasta con la documentación y con una nueva validación, y declara el uso. Sobre ética: no declares un libro validado si no lo está ni ocultes avisos a quien lo recibe.
+Si una herramienta de inteligencia artificial asigna estilos o reestructura un texto, coteja todo contra la copia: puede alterar palabras además del formato. No subas originales confidenciales a servicios sin permiso y declara el uso.
 
-### ¿Puedo corregir solo lo que la tienda pide?
+En accesibilidad, los estilos son condición necesaria pero no suficiente: faltan textos alternativos, orden de lectura y pruebas. Sobre derechos, reorganizar la estructura o cambiar la redacción de una obra requiere acuerdo de quien corresponda según contrato y ley aplicable; no es asesoría legal.
 
-Puedes priorizarlo, pero un archivo con errores restantes puede fallar en otro canal o en un aparato. Anota lo pendiente y por qué.
+### Preguntas frecuentes
 
-### ¿Qué guardo de cada entrega?
+**¿Sirven los estilos para un poemario?** Sí. Verso, verso sangrado, separación de estrofa y título son funciones. Lo que no hay que automatizar es el corte de verso, que es del autor.
 
-El archivo entregado tal cual, el informe que lo acompañó, la versión de la herramienta y la lista de decisiones sobre avisos. Con eso puedes explicar meses después por qué se publicó así y comparar con la siguiente versión sin reconstruir nada de memoria.
+**¿Puedo tener estilos para correcciones pendientes?** Puedes usar uno de resaltado temporal, con nombre claro, y comprobar que no quede ninguno antes de exportar.
 
-### ¿Sirve EPUBCheck para PDF?
+**¿Qué hago si el programa de maquetación y el procesador no coinciden en los nombres?** Prepara una tabla de correspondencia antes de importar y prueba con un capítulo corto. Comprueba después que las cursivas, las listas y las notas llegaron como esperabas, porque son lo que más suele alterarse al pasar de un programa a otro. Si algo falla, corrige la tabla o el original y vuelve a importar, en lugar de arreglarlo a mano en la maqueta.
 
-No. El PDF tiene sus propias reglas y herramientas, que verás en PDF accesible.
+**¿Cuándo congelar los estilos?** Cuando el capítulo de prueba está aprobado. A partir de ahí, cada cambio de definición se anota con fecha y motivo, y se revisa la paginación completa. No significa que no se pueda cambiar, sino que ya no es gratis y todos deben saberlo.
+
+**¿Los estilos sirven si el libro es muy corto?** Sí, aunque el ahorro sea menor. Un folleto de ocho páginas también se corrige, se traduce, se reedita o se convierte a otro formato. Crear cinco estilos toma pocos minutos y deja el archivo legible para quien lo abra después. Lo que puedes ahorrarte es la guía extensa: una tabla breve dentro de la carpeta del proyecto suele bastar.
+
+**¿Qué hago con un elemento que aparece una sola vez?** Si tiene una función propia, como una dedicatoria o un colofón, merece su estilo, porque así queda identificado y puede exportarse correctamente. Si es una variación caprichosa de algo que ya existe, usa el estilo existente. La pregunta que decide no es cuántas veces aparece, sino si alguien necesitará tratarlo de otra manera.
+
+**¿Debo enseñar la guía a la autoría?** Comparte la parte que le afecta: qué estilos usar al escribir y qué no tocar. Los parámetros tipográficos pueden interesarle, pero no los necesita para entregar bien, y una guía demasiado técnica desanima. Explica el motivo de cada regla en una frase; las personas respetan mejor una norma cuyo sentido entienden, y te avisarán cuando su texto tenga algo que la guía no previó.
+
+**¿Cómo sé si el sistema quedó bien?** Pide un cambio y observa cuánto trabajo cuesta. Si se resuelve en una definición y una revisión de páginas, el sistema funciona. Si obliga a recorrer el libro retocando párrafos, todavía hay formato a mano escondido.
 
 ## Fuentes
 
-- W3C, repositorio y documentación del proyecto EPUBCheck: notas de la versión 5.4.0 y uso desde la línea de órdenes. Qué respalda: órdenes básicas, modo expandido, salidas JSON y XML y niveles de gravedad (oficial, consultada el 2026-12-26).
-- W3C, EPUB 3.3, Recomendación. Qué respalda: las reglas sobre identificadores, manifiesto, navegación y contenedor que la herramienta comprueba (oficial, consultada el 2026-12-26).
-- W3C, EPUB 3.4, borrador de Recomendación Candidata. Qué respalda: la versión posterior contra la que declara comprobar la herramienta (oficial, consultada el 2026-12-26).
-- W3C, Extensible Markup Language (XML) 1.0. Qué respalda: la sintaxis que hace que un documento esté bien formado (sugerida, no consultada en esta versión).
-- DAISY Consortium, Ace by DAISY. Qué respalda: la existencia de herramientas de apoyo a la revisión de accesibilidad de EPUB (sugerida, no consultada en esta versión).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: jerarquías, títulos, citas y ritmo vertical (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Ellen Lupton, *Thinking with Type*, Princeton Architectural Press. Qué respalda: jerarquía visual y organización del texto (ficha confirmada: https://lccn.loc.gov/2023022254; consultada el 2026-12-25; contenido no consultado; 3.ª edición, 2024).
+- WHATWG, *HTML Living Standard*. Qué respalda: semántica de encabezados, listas, citas y tablas (oficial; verificada: https://html.spec.whatwg.org/multipage/; consultada el 2026-12-25).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: que la información y las relaciones de la presentación puedan determinarse por programa, y que el color no sea el único medio (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
+- W3C, *EPUB 3.3*. Qué respalda: la base de contenido estructurado en las publicaciones electrónicas (oficial; verificada: https://www.w3.org/TR/epub-33/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-La validación continúa la estructura de EPUB: estructura y paquete y la mentalidad de control de QA digital. Los dos proyectos del bloque, empezando por Proyecto: EPUB3 accesible validado, exigirán el informe que hoy aprendiste a producir. En la siguiente clase, Ebooks en Kindle y conversión, verás cómo un archivo que valida pasa por una plataforma que lo transforma.
+Esta clase convierte en sistema lo decidido en Tipografía para texto, títulos y notas y en Retícula, mancha y márgenes, y retoma Word y estilos. Se proyecta hacia la parte sobre publicación digital, EPUB y accesibilidad, donde verás que un buen estilo se vuelve estructura navegable.
+
+Con el interior resuelto, falta la cara del libro. En Cubierta: composición, color y lectura aplicarás la jerarquía a un espacio pequeño que debe informar y atraer a la vez, a tamaño real y en miniatura.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.06](../../26/06/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.08 →](../../26/08/README.md)**
+**[← Clase 26.06](../../26/06/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.08 →](../../26/08/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

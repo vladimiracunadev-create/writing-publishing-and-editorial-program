@@ -1,373 +1,366 @@
 <div align="center">
 
-# 📗 Clase 44.12 — Derechos audiovisuales, opción, adaptación y derivados
+# 📗 Clase 44.12 — Literatura comparada
 
-**Bloque 44 · Adaptación, transmedia y narrativa multiformato · clase 12 de 20**
+**Bloque 44 · Crítica y teoría literaria · clase 12 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 44.11](../../44/11/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.13 →](../../44/13/README.md)**
+**[← Clase 44.11](../../44/11/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.13 →](../../44/13/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a transmedia](../../../roles/productor-transmedia.md)
+**Roles que más usan esta parte:** [Crítico/a literario](../../../roles/critico-literario.md)
 
 ## Antes de empezar
 
-Este bloque ya te pidió varias veces que verificaras derechos antes de adaptar. Hoy veremos qué significa eso. Traes de Propiedad intelectual y derechos la distinción entre derechos morales y patrimoniales, el contrato de edición y las nociones de cesión y licencia. Nada de lo que sigue es asesoría legal: las reglas dependen de la ley aplicable y de cada contrato, y antes de firmar algo que importe consulta a un abogado especializado.
+En Ecocrítica pusiste juntos un poema pastoral y el comienzo de una novela porque en ambos un lugar marca el ritmo de la vida. Quedó la pregunta de si eso basta. Esta clase la contesta: comparar es una operación que hay que justificar. Traes de Estudios poscoloniales la desconfianza hacia las generalizaciones sobre culturas y la atención a la traducción, y de Hermenéutica y recepción la idea de que cada lectura tiene un horizonte.
 
-El caso conductor es la posible película basada en *El cuaderno de las mareas*, novela inventada de una autora ficticia, Marina Ríos, publicada por una editorial ficticia. Una productora inventada quiere opcionarla. Las cifras que aparezcan son ejemplos didácticos y no reflejan precios de mercado.
+El caso conductor es este. Ignacio Ulloa, personaje inventado, quiere escribir sobre dos novelas, también ficticias, que tratan del exilio. Una, *La maleta de Irún*, cuenta la vida de un impresor que abandona su país y abre un taller en otro. La otra, *Cartas al número doce*, reúne las cartas que una mujer escribe a su antigua casa, donde ya viven desconocidos. Su primer título es «Dos visiones del exilio: semejanzas y diferencias», y su primer borrador es una lista de catorce coincidencias y nueve discrepancias que no llega a ninguna parte.
 
-Vas a producir `tabla-derechos.md`: una tabla de derechos de una obra, con lo cedido, lo reservado y los plazos de ejemplo.
+Estos son los comienzos, escritos para la clase.
+
+> *La maleta de Irún*: «En la frontera le preguntaron el oficio. Dijo impresor. El funcionario escribió obrero y él, que había corregido pruebas treinta años, no se atrevió a tocar la errata».
+
+> *Cartas al número doce*: «Señores: no me conocen. En el segundo cajón de la cocina, si no lo han cambiado, hay una cuchara con el mango torcido. No la reclamo. Solo quiero saber si todavía tropieza al abrir».
+
+Vas a producir `ensayo-comparativo.md`: un ensayo breve sobre dos obras con criterio de comparación, hallazgos y límites.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar qué es una opción y en qué se distingue de la cesión o licencia.
-2. Identificar quién puede autorizar una adaptación y qué verificar antes.
-3. Describir alcance, territorio, plazo, reserva y reversión.
-4. Distinguir derivados como secuelas, remakes y merchandising.
-5. Elaborar una tabla de derechos clara con lo cedido y lo reservado.
-6. Reconocer cuándo el caso exige un profesional.
+1. Explicar qué estudia la literatura comparada y cómo han cambiado sus preguntas.
+2. Formular un criterio de comparación a partir de una pregunta.
+3. Distinguir relaciones de contacto, semejanzas sin contacto y problemas comunes.
+4. Situar cada obra en sus contextos antes de cruzarlas.
+5. Tratar la traducción como mediación y declarar qué puedes afirmar leyendo en traducción.
+6. Evitar que una obra funcione como modelo y la otra como copia o variante.
 
 ## Por qué importa
 
-Un libro puede tener muchos derechos separables: traducción, audio, cine, serie, teatro, videojuego, productos. Quien los firma sin entender su alcance puede entregar mucho más de lo que creía o perder la oportunidad de trabajar con otros. Quien adapta sin verificarlos puede invertir meses en una obra que no podrá mostrar. La información correcta, ordenada, es la defensa más barata.
+Comparar es algo que hacemos sin parar: esta novela recuerda a aquella, esta autora es la versión local de otra. Frases así venden libros y organizan catálogos, y a menudo se dicen sin ningún criterio. «El heredero de» o «la respuesta de su país a» colocan a una obra a la sombra de otra y deciden de antemano qué se va a ver en ella.
+
+Una buena comparación hace lo contrario: ilumina en cada obra algo que leída sola pasaba inadvertido. Para eso necesita una pregunta, un criterio y honestidad sobre lo que no se sabe.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Titularidad | Quién puede autorizar | Sin ella, el acuerdo no vale |
-| Opción | Derecho temporal a adquirir | Da tiempo para desarrollar |
-| Alcance | Medios, territorio, plazo | Define lo que se entrega |
-| Reserva | Lo que no se cede | Protege otros usos |
-| Reversión | Retorno de derechos | Evita que queden dormidos |
-| Crédito | Cómo se nombra al autor | Reconocimiento y reputación |
+| Pregunta | Define qué se busca | Evita la lista sin conclusión |
+| Criterio | Fija el rasgo comparado | Hace comparables dos cosas distintas |
+| Contexto | Sitúa cada obra | Impide semejanzas falsas |
+| Contacto | Influencia o lectura documentada | Distingue relación de coincidencia |
+| Traducción | Media lo que llega | Limita lo que se puede afirmar |
+| Simetría | Ninguna obra es la norma | Evita jerarquías encubiertas |
 
 ## La idea, paso a paso
 
-### La obra original sigue siendo de su titular
+### Para qué le sirve a quien no investiga
 
-El Convenio de Berna protege las adaptaciones y otras transformaciones como obras originales, sin perjuicio de los derechos sobre la obra original, y reconoce al autor el derecho exclusivo de autorizar adaptaciones. Además, para el cine, prevé el derecho de autorizar la adaptación cinematográfica. En España, la ley considera derivadas las adaptaciones sin perjuicio de los derechos sobre la original, y la transformación requiere autorización del titular. En Estados Unidos, la protección de una obra derivada cubre lo nuevo y no el material preexistente, y el uso no autorizado puede infringir.
+Puede que no vayas a escribir nunca un artículo académico. La destreza de comparar con criterio aparece igualmente en tareas corrientes. Un comité compara manuscritos para una colección y necesita decir con qué medida. Una traductora coteja soluciones de dos ediciones anteriores antes de proponer la suya. Un librero arma una mesa sobre un asunto y decide qué libros se iluminan entre sí. Una profesora elige dos cuentos para que el alumnado vea que un mismo problema admite respuestas distintas. Un autor busca obras cercanas a la suya para presentar una propuesta editorial.
 
-La idea común, con variaciones según país: adaptar crea una obra nueva encima de otra, y para explotarla necesitas permiso de quien controla la de abajo.
+En todos esos casos hay un riesgo parecido: usar la obra conocida como plantilla y la nueva como copia mejor o peor. Las herramientas de esta clase sirven para lo contrario, preguntar qué hace cada una con una dificultad que comparten. Cambia el formato, desde un ensayo hasta una nota de tres líneas, y se mantienen las preguntas: por qué estas dos, respecto de qué, qué sé de cada una y qué no puedo afirmar.
 
-### Antes de negociar: la cadena de titularidad
+### Qué es la literatura comparada
 
-La **cadena de titularidad** es el conjunto de documentos que demuestra quién tiene cada derecho desde el autor hasta quien quiere producir. La guía de la OMPI sobre el cine señala que, sin prueba escrita de esa cadena, es muy difícil financiar o vender una película. Incluye el contrato de edición (para saber si la editorial obtuvo los derechos audiovisuales), cesiones anteriores, coautorías, herederos, permisos de citas o imágenes usadas en el libro y los acuerdos con quien escriba el guion.
+La **literatura comparada** estudia relaciones entre obras, géneros, movimientos y tradiciones que cruzan fronteras de lengua, país o medio. También puede comparar literatura con otras artes y discursos. Más que un método, es una disposición: preguntar qué se ve cuando no se lee dentro de una sola tradición.
 
-Preguntas mínimas: ¿la autora cedió a la editorial los derechos de adaptación? ¿Hubo una opción anterior que aún corre? ¿Hay coautores o ilustradores? ¿El libro cuenta hechos de personas reales?
+Como disciplina universitaria se consolidó en los siglos XIX y XX. Goethe había popularizado en la década de 1820 la idea de una **literatura universal**, *Weltliteratur*, como intercambio creciente entre naciones. Durante mucho tiempo, una parte importante de los estudios comparados se concentró en demostrar influencias entre literaturas europeas: quién leyó a quién, qué tema viajó desde dónde. Ese trabajo exige documentos y sigue siendo valioso.
 
-### La opción
+A mediados del siglo XX se le criticó que acumulaba datos de préstamos sin estudiar las obras como obras; René Wellek fue una de las voces más conocidas en esa discusión. Después se amplió el interés hacia semejanzas sin contacto, hacia la traducción, hacia las literaturas fuera de Europa y hacia las desigualdades entre unas y otras. En las últimas décadas se ha reabierto el debate sobre la literatura mundial, con propuestas como la de David Damrosch, que la piensa como un modo de circulación y lectura de obras más allá de su cultura de origen, o la de Pascale Casanova, que describe un espacio literario internacional con centros y periferias, y la de Franco Moretti, que propuso estudiar grandes conjuntos mediante lo que llamó lectura distante.
 
-Una **opción** es un derecho temporal, pagado normalmente, para decidir más tarde si se adquieren o licencian los derechos en condiciones pactadas de antemano. Quien opciona no compra la película: compra el tiempo de intentarlo. Si ejerce la opción dentro del plazo, se activa el acuerdo de adquisición; si no, los derechos quedan libres y, según lo pactado, la suma pagada no se devuelve.
+### Temas, motivos y formas que viajan
 
-Sus elementos habituales: la duración, a menudo con una posible renovación; el precio de la opción y si se descuenta del precio final; las condiciones de la renovación; el precio de ejercicio; lo que se puede hacer durante el plazo (desarrollar, buscar financiación) y el contrato de adquisición anexo, ya redactado.
+Antes de decidir el criterio conviene afinar el vocabulario de lo que se repite entre obras, porque «tema» sirve para demasiado. Un **tema** es un asunto amplio, como el exilio o la vejez. Un **motivo** es una unidad menor y reconocible que reaparece, como la carta que no se abre, el regreso a la casa ocupada o la llave que se conserva sin puerta. Un **tópico** es una formulación heredada de la tradición retórica, como el elogio de la vida retirada. Y una **forma** es un molde de organización, como el soneto, la novela epistolar o el diario.
 
-Ejemplo didáctico inventado: dieciocho meses de opción por una suma pequeña, renovable doce meses más con un segundo pago; si se ejerce, un precio pactado. Ningún número aquí es orientación de mercado.
+Cada uno permite una comparación de distinta finura. La llave sin puerta es un motivo que aparece en relatos de muchos desplazamientos; compararlo es más preciso que comparar el exilio, y menos obvio. La forma epistolar permite preguntar qué hace cada obra con la ausencia de respuesta.
 
-![Secuencia desde verificar la titularidad hasta la opción, el desarrollo, el ejercicio y la cesión o la reversión de derechos](../../../assets/diagramas/clases/44-12-1.svg)
+La historia de una forma es además un buen recordatorio de que las cosas viajan cambiando. El soneto pasó del italiano al español y a otras lenguas, y en cada una tuvo que acomodarse a su métrica. Quien compare dos sonetos de lenguas distintas no puede dar por sentado que «el mismo molde» produzca el mismo sonido ni que tuviera igual prestigio en ambos lugares.
 
-El recorrido muestra que la opción es un punto intermedio y no el final. La conclusión es que se negocia la compra junto con la opción, porque quien cede no querrá discutir el precio cuando la productora ya invirtió. Deja de valer en licencias directas sin opción, que también existen.
+### La comparación no empieza por las semejanzas
 
-### Cesión y licencia
+El error de Ignacio es el más común: reunir dos obras por el tema y anotar en qué se parecen y en qué no. Dos textos cualesquiera tienen infinitas semejanzas y diferencias. Sin una pregunta, ninguna pesa más que otra.
 
-Aunque los términos cambian entre países, conviene distinguir una **cesión** (transferencia de derechos) de una **licencia** (permiso de uso en condiciones). Lo que importa en cada contrato es qué derecho, exclusivo o no, por cuánto tiempo, en qué territorio y para qué modos de explotación. En España la ley establece, entre otras reglas, que la cesión en vida queda limitada a los derechos y modalidades expresamente previstos; que sin plazo fijado dura cinco años y sin territorio se limita al país donde se realiza; y que no alcanza a modalidades de difusión inexistentes o desconocidas al firmar. Otros países siguen reglas distintas, por eso no se trasladan.
+La pregunta debe cumplir tres condiciones. Que no se pueda responder con una sola de las obras. Que se pueda responder mirando ambas. Y que la respuesta importe: que cambie algo en cómo entiendes el problema o las obras.
 
-### Alcance: medios, territorio y plazo
+«¿Se parecen en su tratamiento del exilio?» no las cumple: se responde «sí y no». «¿Cómo hace cada una perceptible la pérdida de una identidad que no depende de las grandes cosas?» sí: apunta a un fenómeno, pide pasajes y permite que las respuestas difieran. El impresor pierde su oficio en una palabra mal escrita. La mujer se aferra a una cuchara torcida. Hay ya un hallazgo en germen.
 
-**Medios**: cine, televisión, plataformas, teatro, radio, juego. Di cuáles. Una cláusula de «todos los medios» abarca lo que no imaginas. **Territorio**: un país, varios o el mundo. **Plazo**: cuántos años, contados desde cuándo, y qué pasa si no se produce. **Idiomas**. **Exclusividad**: si se puede autorizar a otro lo mismo.
+### El criterio de comparación
 
-![Cuatro cuadrantes que cruzan la amplitud de medios cedidos con la duración del permiso](../../../assets/diagramas/clases/44-12-2.svg)
+El **criterio** es el aspecto según el cual se comparan las obras. Los latinos hablaban del *tertium comparationis*, el tercer elemento que dos cosas comparten y permite medirlas. Puede ser temático, formal, de función, de recepción o de circulación.
 
-La matriz cruza amplitud y duración. La conclusión es que el precio y las condiciones deben leerse junto con el alcance. No mide la calidad del acuerdo, que depende también de reversión, crédito y control.
+Un criterio temático, como el exilio, es el más accesible y el más resbaladizo, porque la misma palabra cubre experiencias muy distintas: huida política, emigración por hambre, destierro dictado por un tribunal, mudanza forzada. Define qué entiendes por él. Un criterio formal, como la forma epistolar frente a la narración en tercera persona, se observa con precisión. A menudo el mejor criterio combina ambos: cómo una elección formal trabaja un problema temático.
 
-### Reserva de derechos
+En nuestro caso: **el papel de un objeto o detalle menor como portador de la pérdida**. La errata y la cuchara. Es concreto, localizable y deja sitio a la diferencia: la errata es algo que se le impone al impresor y que él no corrige; la cuchara es algo que ella recuerda y sobre lo que pregunta.
 
-Lo que no se cede se reserva, pero conviene decirlo: publicación del libro, audiolibro, teatro, adaptación a cómic, personajes en secuelas, merchandising. Un contrato claro lista lo cedido y lo reservado, y define qué pasa con lo no mencionado. La ley española, por ejemplo, prevé que, salvo pacto, el autor de la obra preexistente conserva los derechos sobre la edición gráfica y la representación escénica al ceder una adaptación audiovisual; en otros países puede no haber una regla así.
+### Cómo se documenta un contacto
 
-### Derivados: secuela, precuela, remake, productos
+Si tu comparación afirma que una obra leyó, tradujo o respondió a otra, entras en un terreno de historia literaria con sus reglas. Los indicios más fuertes son los explícitos: una cita con referencia, una dedicatoria, una carta donde se comenta la lectura, una traducción firmada, un ejemplar anotado conservado. Son más débiles las coincidencias verbales extensas, que pueden apoyar la hipótesis cuando son raras y varias. Muy débiles son el parecido de argumento o de ambiente.
 
-Una **secuela** continúa la historia; una **precuela** cuenta lo anterior; un **remake** rehace una obra audiovisual; un **spin-off** sigue a un secundario. Los **productos** como juguetes, ropa o juegos de mesa suelen negociarse aparte y pueden involucrar marcas. Pregunta por cada uno: quién decide, quién cobra, qué aprobación hay.
+Comprueba siempre el calendario, y con dos fechas: la de escritura y la de publicación, porque un texto pudo circular en manuscrito o en revista antes de salir como libro. Comprueba también el acceso: ¿podía esa persona leer esa lengua o había una traducción disponible entonces? Muchas influencias afirmadas con aplomo se caen ante esa pregunta.
 
-### Reversión
+La influencia no es pasividad. Quien lee transforma, contradice o malentiende, y a veces el malentendido es lo creativo. La estudiosa Anna Balakian y otros insistieron en distinguir la imitación de la apropiación que produce algo nuevo. Cuando documentes un contacto, el paso interesante viene después: qué hizo con ello la segunda obra.
 
-La **reversión** devuelve derechos al titular si no se produce en un plazo, si se deja de explotar o si ocurre algún supuesto pactado. Sin ella, una opción ejercida puede dejar la obra bloqueada durante muchos años. Fija el plazo y las condiciones, y cómo se notifica.
+### Tres clases de relación
 
-### Crédito y control
+![Comparación en tres columnas entre comparar por contacto documentado, por semejanza sin contacto y por un problema común que las obras resuelven de modo distinto](../../../assets/diagramas/clases/44-12-1.svg)
 
-El **crédito** es la forma en que se nombra al autor («basada en la novela de»). Algunos gremios tienen reglas sobre créditos de guion, historia y material de partida. El **control creativo** va desde consulta hasta aprobación; la aprobación es poco frecuente y difícil de obtener. Los derechos morales, como el crédito y la integridad, tienen en algunos países un peso legal propio que el contrato no puede eliminar.
+La figura distingue tres motivos para juntar obras. Sostiene que cada uno exige una prueba distinta: documentos en el primero, una explicación de la relevancia en el segundo, una definición del problema en el tercero. Deja de valer si se entiende que son excluyentes. Dos autores pueden haberse leído y además responder de modo distinto a un problema común.
 
-![Capas de derechos en una adaptación audiovisual: obra original, guion, música y contribuciones, y la producción](../../../assets/diagramas/clases/44-12-3.svg)
+La **relación de contacto** incluye influencia, traducción, lectura, imitación, respuesta. Para afirmarla hacen falta indicios: declaraciones, cartas, la presencia del libro en una biblioteca personal, citas reconocibles, fechas compatibles. Que dos obras se parezcan no prueba que una leyera a la otra. Pueden beber de una fuente común o responder a circunstancias parecidas.
 
-Las capas muestran que una adaptación acumula titulares. La conclusión es que no basta con un solo contrato. Deja de valer como orden: la jerarquía legal de cada aporte depende del país.
+La **semejanza sin contacto**, que la tradición ha llamado a veces analogía o comparación tipológica, es legítima si explicas qué enseña: por ejemplo, que dos sociedades sin relación literaria inventaron recursos parecidos ante una situación parecida.
 
-### Participación económica
+El **problema común** es el más productivo para un trabajo breve: no afirma parentesco, solo que ambas obras se enfrentan a una misma dificultad.
 
-Además del precio, puede haber una participación en ingresos o en beneficios. La definición de «beneficio neto» puede ser muy estrecha y en la práctica no producir pagos. Pide la definición escrita y asesórate. No confundas lo que se promete con lo que se cobra.
+### Cada obra en su sitio
 
-### Audiovisual en otros casos: producción y autores
+Antes de cruzar, sitúa. Fecha de escritura y de publicación, lengua, país, género, lugar en la producción de quien escribe, edición que usas. Pregunta además qué significaba entonces y allí lo que a ti te parece evidente. Una carta a desconocidos no es el mismo gesto donde el correo es seguro que donde se abre y se censura.
 
-En muchos países las obras audiovisuales tienen un régimen propio. Por ejemplo, la ley española menciona como autores de la obra audiovisual al director, a los autores del argumento, adaptación, guion o diálogos y a los compositores de la música creada para ella, y presume cesiones al productor por el contrato de producción, con ciertas reservas. Esto muestra que la adaptación no es solo un trato entre autora y productora: hay otros autores con derechos.
+Luego lee cada obra **en sus propios términos**, como si la otra no existiera. ¿Qué pregunta se hace ella? ¿Qué convenciones sigue? Solo así la comparación evita amoldar una a la otra. Un recurso práctico es redactar dos párrafos independientes y comprobar que cada uno podría publicarse solo.
 
-### Cuándo pedir ayuda
+![Secuencia de seis pasos para comparar dos obras: pregunta, criterio, contexto de cada una, lectura separada, cruce y límites](../../../assets/diagramas/clases/44-12-2.svg)
 
-Siempre que haya dinero, exclusividad, plazos largos, personas reales, coautorías, herencias o dos países. Lleva al profesional la tabla que vas a hacer hoy: le ahorrará tiempo y te ayudará a preguntar mejor.
+El recorrido sitúa la lectura separada antes del cruce. Sostiene que comparar es un segundo momento. No vale como orden fijo: a menudo el cruce hace ver algo que obliga a releer una de las obras, y hay que volver, como en el círculo de la comprensión.
 
-### Cómo se lee una cláusula
+### Leer una obra de una tradición que no conoces
 
-Lee cada cláusula con cuatro preguntas. ¿Quién puede hacer qué? ¿Cuándo y dónde? ¿Qué pasa si no lo hace? ¿Quién decide si hay desacuerdo? Si alguna queda sin respuesta, marca la cláusula. Desconfía de las expresiones que abarcan todo, como «cualquier medio conocido o por conocer» o «en perpetuidad», y pregunta su efecto en tu país. No firmes nada que no puedas explicar con tus palabras a otra persona.
+La comparación te llevará a textos cuyas convenciones ignoras. Es una de sus virtudes y uno de sus riesgos: lo convencional puede parecerte original, y lo audaz, torpe. Una fórmula de apertura que allí es tan corriente como «érase una vez» puede leerse como hallazgo poético.
 
-### Por qué las categorías se cruzan
+Hay medidas modestas y eficaces. Lee el prólogo y las notas de una buena edición. Busca una historia literaria de esa lengua. Lee otra obra del mismo género y época para calibrar qué es habitual. Consulta a alguien que conozca la tradición. Y en la redacción, marca el grado de seguridad: «desde mi lectura de la traducción» es una frase útil, no una debilidad.
 
-Los mismos derechos pueden nombrarse de modos distintos en cada país y en cada contrato. Un «derecho subsidiario» en un contrato de edición puede incluir la adaptación audiovisual que la autora creía conservar, o solo la facultad de la editorial de negociarla en su nombre y repartir lo obtenido. La diferencia es enorme: en el primer caso la editorial decide y firma; en el segundo, actúa como intermediaria y la autora conserva la última palabra, según lo pactado. Por eso, antes de hablar con una productora, busca en tu contrato de edición las palabras adaptación, audiovisual, derivados, subsidiarios, merchandising y también «todos los derechos». Copia cada párrafo en una hoja y escribe debajo, con tus palabras, lo que crees que dice. Si no puedes parafrasear una frase, no la entiendes todavía, y conviene llevarla marcada a quien te asesore.
+No caigas en el extremo contrario, el de no atreverte a leer nada que no domines. Toda lectura empieza desde fuera de algo. La condición es saberlo y dejar abierta la corrección.
 
-El reparto de ingresos entre autor y editorial, cuando existe, figura normalmente como porcentaje. No hay un porcentaje universal y no te lo daremos como norma. Lo que sí puedes pedir es que el contrato explique sobre qué base se calcula, cuándo se paga y qué información recibirás.
+### La traducción como mediación
 
-### Qué pasa cuando hay varias personas
+Muchísimas comparaciones se hacen leyendo en traducción. Es legítimo y necesario: nadie lee todas las lenguas. Pero una traducción es una lectura escrita, con decisiones que afectan precisamente lo que quieres comparar.
 
-Las obras con coautores exigen acordar entre ellos quién autoriza y cómo se reparte. En algunos países se requiere el consentimiento de todos; en otros, las reglas son distintas. Una novela con ilustraciones tiene además dos autorías, la del texto y la de las imágenes, y adaptar la historia puede requerir o no permiso del ilustrador según lo que se use. Si la adaptación conserva el diseño de los personajes, el ilustrador tiene algo que decir. La muerte de un autor traslada el problema a sus herederos, que pueden ser varios y no estar de acuerdo. Localizarlos puede llevar meses, y ese tiempo debe entrar en el calendario de la opción.
+![Capas entre el original y quien lee una traducción: texto fuente, decisiones de traducción, edición y paratextos y expectativas del lector](../../../assets/diagramas/clases/44-12-3.svg)
 
-### Opciones sucesivas y cómo evitar solapamientos
+Las capas muestran cuánto hay entre un texto de partida y la experiencia de quien lee otro. La conclusión es que debes decir sobre qué capa hablas. La figura deja de valer si sugiere que el original está debajo, puro, y todo lo demás es pérdida: las traducciones también crean, y hay obras cuya vida más influyente fue la traducida.
 
-Una misma obra puede haber sido opcionada antes. Si la opción venció sin ejercerse, los derechos vuelven, pero pueden quedar obligaciones: por ejemplo, el guion que escribió la productora anterior sigue siendo de ella y no puede usarse sin acuerdo, y la nueva productora debe escribir de cero o comprarlo. Pregunta siempre por opciones previas, vencidas o vigentes, y guarda las notificaciones de vencimiento. Si un plazo depende de una notificación, comprueba que se envió como pedía el contrato; un error de forma puede mantener viva una opción que creías extinguida.
+Puedes afirmar con razonable seguridad, leyendo una traducción fiable, cosas sobre la estructura, el orden de los hechos, las voces y muchas imágenes. Con mucha menos, sobre sonido, ritmo, juegos de palabras, registro, ambigüedades gramaticales o repeticiones léxicas, como viste en Estilística y estilometría. Si tu argumento depende de una palabra, consulta el original, a alguien que lo lea o dos traducciones distintas, y declara lo que no has podido comprobar. Cita el nombre de quien tradujo siempre.
 
-### Obras sobre personas reales
+### La simetría
 
-Cuando la fuente es unas memorias o una crónica, los derechos de autor son solo parte del asunto. Las personas que aparecen pueden tener derechos sobre su imagen, su intimidad y su honor, y las productoras suelen pedir consentimientos o revisiones legales. Los hechos en sí no suelen pertenecer a nadie, pero la forma en que se cuentan y los materiales usados pueden estar protegidos. No concluyas que puedes usar la vida de alguien porque es pública; depende de la ley aplicable, del interés público y de cómo se presente.
+Comparar tiende a jerarquizar. La obra que leíste primero, la de la tradición que mejor conoces o la más célebre se convierte en la medida, y la otra aparece como variante, eco o versión tardía. «La novela del exilio según el modelo de...» ya ha decidido.
 
-### El calendario como herramienta
+Tres preguntas ayudan. ¿Podría invertir el orden de presentación sin que el argumento se caiga? ¿Uso categorías nacidas de una tradición para juzgar la otra sin justificarlo? ¿Doy de una obra contexto abundante y de la otra ninguno? La asimetría de saberes es inevitable; lo evitable es no declararla.
 
-Una opción es, sobre todo, un conjunto de fechas: inicio, vencimiento de la opción, fecha límite para notificar la renovación, fecha límite de ejercicio, inicio previsto de rodaje, disparador de reversión. Ponlas en una hoja con aviso anticipado, porque un vencimiento olvidado puede favorecer a una parte o a la otra sin intención. Anota para cada fecha quién debe actuar, cómo se notifica y qué documento prueba que se hizo. Este trabajo, aparentemente administrativo, es la forma más eficaz de no perder derechos por descuido.
+Conceptos como «realismo», «vanguardia» o incluso «novela» tienen historias distintas en distintas lenguas. Las periodizaciones de una literatura no se trasladan sin más a otra: un movimiento con el mismo nombre puede llegar décadas después y significar otra cosa, como ocurre con el modernismo, que en el ámbito hispánico y en el anglosajón designa fenómenos distintos.
 
-### Qué pasa con las obras que nacen de la adaptación
+### La tentación de explicar la diferencia
 
-El guion, el tratamiento, los diseños y la música son obras nuevas. Debe decirse quién es su titular y qué ocurre con ellos si la adaptación no se produce. En la práctica, si la productora paga el guion, suele ser suyo, pero el guionista puede conservar ciertas facultades según la ley y el contrato. Para la autora esto importa porque un guion ajeno basado en su novela no puede explotarse sin ella, pero tampoco ella puede explotarlo sin su autor. El acuerdo debe prever ese bloqueo mutuo.
+Una vez hallada una diferencia, apetece explicarla: el impresor calla porque su cultura valora la discreción, la mujer escribe porque la suya es expresiva. Ese salto convierte un rasgo de dos personajes en un rasgo de dos pueblos, que es exactamente lo que viste criticar en Estudios poscoloniales.
 
-### Derechos morales: lo que el dinero no compra
+Las explicaciones posibles son varias: el género, las convenciones de la forma elegida, el momento, la trayectoria de quien escribe, la trama. Antes de acudir a las culturas, agota las que están más cerca del texto. Si aun así quieres proponer una explicación histórica, preséntala como hipótesis y di qué habría que estudiar para sostenerla, por ejemplo un conjunto amplio de novelas de cada ámbito.
 
-Junto a los derechos de explotación, que se pueden ceder, muchos ordenamientos reconocen derechos morales. El Convenio de Berna recoge el derecho del autor a reclamar la paternidad de la obra y a oponerse a modificaciones que perjudiquen su honor o reputación, con independencia de los derechos patrimoniales y aun después de cederlos. La ley española declara irrenunciables e inalienables facultades como decidir la divulgación, exigir el reconocimiento de la autoría o el respeto a la integridad de la obra. En otros países el alcance es más limitado o se admiten renuncias. Para una adaptación esto significa que una productora puede tener el derecho de transformar y aun así no tener libertad para atribuir a la autora un contenido que la perjudique, ni para omitir su nombre donde corresponda. No confundas derecho moral con aprobación creativa: una autora puede no tener voz sobre el reparto y sí conservar un límite sobre la integridad.
+Lo mismo vale para las semejanzas. Que ambas usen un detalle menor no revela una esencia humana del exilio. Puede revelar una convención narrativa muy extendida. Decidirlo requiere más casos.
 
-### El alcance de la exclusividad
+### Qué se puede concluir de dos casos
 
-Una cesión o licencia puede ser exclusiva, y entonces quien cede tampoco puede autorizar ese uso a otro, o incluso usarlo él mismo, según la redacción; o no exclusiva, y entonces puede autorizar a varios. Para una adaptación audiovisual las productoras suelen pedir exclusividad, porque invierten mucho y no quieren competencia. Para usos pequeños, como una lectura dramatizada, puede bastar un permiso no exclusivo. Si concedes exclusividad, limita su alcance y su duración, y pregunta qué puedes seguir haciendo, por ejemplo publicar fragmentos o anunciar tu libro con referencias a la adaptación.
+Con dos obras puedes mostrar posibilidades: que un mismo problema admite al menos dos soluciones formales. No puedes concluir cómo es «la literatura del exilio» ni cómo escriben los de un país. Escribe el alcance en la conclusión.
 
-### Ley aplicable y jurisdicción
+Lo que sí ofrece una comparación de dos es un instrumento. Si descubres que el detalle menor carga la pérdida en ambas, tienes una pregunta que llevar a una tercera, donde podría fallar. Ese fallo sería informativo.
 
-Cuando las partes están en países distintos, el contrato suele elegir la ley que lo rige y dónde se resolverán las disputas. Es una cláusula que parece formal y puede decidir el resultado. Una ley puede presumir cesiones que otra no presume; un tribunal lejano puede hacer inviable reclamar. Pregunta a quien te asesore cómo te afecta. No dejes esa casilla vacía en tu tabla: escribe la ley propuesta y si está por negociar.
+### Comparar versiones de una misma obra
 
-### Preguntas sobre ingresos
+Hay una comparación que no cruza fronteras entre autores y que enseña muchísimo: la de dos versiones de un mismo texto. Un cuento publicado en revista y revisado para libro, un poema con variantes entre ediciones, un manuscrito antes y después de la corrección. Aquí el contacto está fuera de duda y cada diferencia es una decisión de alguien, aunque no siempre de quien escribió.
 
-Cuando hay participación, pregunta cómo se define la base, qué gastos se descuentan antes, con qué frecuencia se informa, si puedes revisar la contabilidad y qué pasa si no hay ingresos. La expresión «beneficios netos» puede admitir deducciones tan amplias que el resultado sea cero incluso en una obra que se vio mucho. Una alternativa es pactar pagos fijos por hitos: inicio de rodaje, estreno, renovación. Se cobran cuando ocurre algo comprobable. No presupongas cuál es mejor: depende del caso y de la fuerza de negociación.
+Supón, en nuestro caso ficticio, que la primera impresión de *Cartas al número doce* terminara la carta inicial con «Solo quiero saber si todavía funciona». El cambio a «si todavía tropieza» convierte una pregunta práctica en otra sobre el defecto, que es justamente lo que solo ella conoce. La comparación hace visible qué aporta la palabra final mejor que cualquier explicación abstracta.
 
-### Reversión por falta de explotación
+La cautela es triple. Comprueba qué versión es anterior, porque el orden de las ediciones no siempre sigue el de la escritura. No atribuyas al autor cambios que pudieron introducir un editor, un censor o una errata. Y no des por hecho que la última versión es la mejor: es la última. La disciplina que se ocupa de establecer y explicar estas variantes, la crítica textual, tiene métodos propios que conviene consultar si el argumento depende de ellas.
 
-Además de la reversión por no producir, algunos contratos prevén que vuelvan derechos si la obra se produce y luego deja de estar disponible. Los límites de esa cláusula varían mucho y en la práctica puede ser difícil demostrar que algo «dejó de explotarse». Define qué significa, por ejemplo, que no esté disponible en ninguna plataforma ni sala durante un número de meses, y cómo se comprueba. Sin definición, la cláusula invita a discutir.
+### La comparación entre medios
 
-### Los aportes del equipo y la cadena hacia delante
-
-La cadena de titularidad no se cierra con la autora. La productora tendrá que obtener derechos del guionista, del director, de los músicos, del diseñador y de quienes aporten contenido protegido, y conservar esos documentos para que distribuidores y aseguradoras puedan verificarlos. Si te contratan como adaptador, pregunta qué cedes tú, si te acreditan y si puedes usar tu trabajo en tu portafolio. Un adaptador que firma sin leer puede encontrar que no puede mostrar ni una página.
-
-### Las licencias abiertas no son lo mismo
-
-Algunas obras se publican con licencias que permiten ciertos usos por adelantado, como las de tipo Creative Commons. Permiten o no obras derivadas y usos comerciales según la licencia concreta, y exigen condiciones como atribución. No des por hecho que todo lo marcado como abierto admite una película. Lee la licencia, guarda la versión consultada y la fecha, y verifica que quien la puso tenía derecho a hacerlo.
-
-### Qué significa «basada en»
-
-La frase de crédito es también un mensaje al público sobre la distancia entre obra y fuente. «Basada en» sugiere continuidad; «inspirada en» sugiere libertad. No son categorías jurídicas universales, pero pueden tener efectos en el contrato y en las reglas de gremios. Acuerda la fórmula por escrito y no la cambies al final sin consultar, porque afecta a la reputación de la autora y a la expectativa del público.
-
-### Negociar con información
-
-Negociar no es solo pedir más. Es entender qué necesita la otra parte. Una productora necesita exclusividad y plazo suficiente para financiar; una autora necesita reversión, reservas y crédito. Si cada parte pide lo que necesita con razones, los acuerdos mejoran. Una tabla de derechos hecha antes de la primera reunión permite ofrecer alternativas concretas: en lugar de «no quiero ceder todo», «cedo largometraje, reservo serie, y acordamos derecho de primera oferta sobre serie si se produce la película». Esta última fórmula, la primera oferta, significa que antes de ofrecer a otros se ofrece a esta productora; no obliga a aceptar.
-
-### Riesgos frecuentes de la negociación rápida
-
-La prisa es enemiga. Un plazo corto para firmar no debe sustituir la revisión. Pide tiempo, y si la otra parte no puede darlo, pregunta por qué. Lee el documento completo y los anexos, porque las definiciones de la primera página cambian el sentido de la última. No aceptes anexos que «se enviarán después» si definen el precio o el alcance.
-
-### Lo que la autora puede pedir aparte del dinero
-
-Además del precio, hay condiciones que a veces importan más. Recibir copia de los borradores en fechas fijas. Ser consultada sobre el título si cambia. Que se indique en la promoción el título del libro. Que la editorial pueda lanzar una edición con imagen de la adaptación, lo cual requiere permisos sobre las fotografías. Que no se use el nombre de la autora para respaldar productos sin su acuerdo. Cada petición es negociable y ninguna está garantizada. Ordénalas por importancia antes de la reunión, porque pedirlo todo con la misma fuerza hace que se pierda lo principal.
-
-También conviene decidir qué harás si la adaptación cambia mucho la obra. Puedes pactar consulta, renunciar al crédito en el producto si no quieres asociarte, o aceptar la libertad del equipo. La última opción es legítima; la sorpresa tardía es la que daña.
-
-### Qué se registra y por qué
-
-En algunos países existen registros de obras que sirven como prueba de fecha y autoría. No crean el derecho, que en muchos sistemas nace con la creación, pero pueden ayudar en una disputa. Conserva también versiones fechadas, correos y el contrato firmado. Para la cadena de titularidad, una carpeta ordenada con cada documento y un índice que diga qué prueba cada uno vale más que la mejor memoria.
-
-### Un ejemplo de cláusula leída despacio
-
-Frase inventada: «La autora cede a la productora los derechos de adaptación de la obra, en cualquier soporte, incluidos los que se creen en el futuro, para todo el universo y sin limitación temporal». Lee por partes. «Adaptación de la obra»: no dice a qué medios, así que abarca todos. «En cualquier soporte, incluidos los futuros»: en algunas legislaciones la cesión no alcanza a medios desconocidos al firmar, en otras la cláusula puede intentar incluirlos; pide que se quite o se limite. «Todo el universo»: territorio mundial, expresión que además puede sorprender si se discute en un país que exige concretarlo. «Sin limitación temporal»: nada vuelve. La reescritura propuesta sería: «La autora concede a la productora, en exclusiva y para un largometraje de ficción, la facultad de adaptar la obra durante el plazo fijado, en el territorio indicado, reservando los demás usos; si no comienza el rodaje en el plazo pactado, los derechos revierten a la autora». No es un modelo para firmar, solo una demostración de cómo cada expresión cambia el alcance.
-
-### Cuando quien adapta eres tú
-
-Si eres la autora o el autor y quieres adaptar tu propio libro a una obra teatral o un guion, comprueba antes si cediste el derecho a la editorial. Si lo hiciste, incluso tu propia adaptación puede requerir permiso. Si no, puedes hacerlo y conservar el derecho sobre la nueva obra, pero cuando la ofrezcas a un productor tendrás que separar qué entregas: el derecho sobre el libro, sobre tu guion, o ambos. Separarlos te permite negociar cada uno y recuperar el guion si la producción no avanza. Ponlo en tu tabla como dos filas distintas.
-
-### Cómo preparar la primera reunión con un profesional
-
-Una consulta legal rinde más si llegas con los papeles ordenados. Lleva el contrato de edición completo, cualquier propuesta recibida, la tabla de derechos, un resumen de una página de tu historia y una lista de lo que quieres conseguir y de lo que no estás dispuesto a ceder. Indica los plazos que te han puesto. Pide que te explique los riesgos con ejemplos y que distinga lo que la ley impone de lo que es negociable. Anota las respuestas y quién debe hacer qué antes de cuándo. Si el coste de la consulta te preocupa, pregunta por las asociaciones de autores y entidades de gestión de tu país, que a veces ofrecen orientación; verifica qué incluyen y en qué condiciones.
-
-### Un último criterio para leer cualquier propuesta
-
-Ante una propuesta que no entiendas del todo, pregunta qué sería lo peor que podría pasar si la firmas tal como está y si podrías vivir con ello. La respuesta ayuda a decidir qué cláusulas negociar primero y cuáles admiten flexibilidad.
+También se compara una novela con su adaptación al cine, un poema con una canción, un relato con un cómic. Las reglas son las mismas, con una advertencia: cada medio tiene recursos propios. Reprochar a una película que no «diga» lo que pensaba el personaje es pedirle que sea una novela. La pregunta útil es cómo resuelve con sus medios el mismo problema. La clase Adaptación, transmedia y narrativa multiformato lo desarrolla.
 
 ## Ejemplo guiado
 
-Marina Ríos, personaje inventado, recibe una propuesta. Sus derechos según su contrato de edición (ficticio): la editorial publica en papel y digital; la autora conserva adaptaciones audiovisuales, con obligación de informar a la editorial.
+### Caso 1: de la lista al argumento
 
-**Paso 1. Verificar.** El contrato de edición no cede audiovisual. No hay coautor. La ilustración de la cubierta es de otra persona y no se usará.
+Párrafo del primer borrador de Ignacio, ficticio:
 
-**Paso 2. Propuesta inicial (ficticia).** «Todos los derechos audiovisuales y derivados, en todo el mundo, sin límite de tiempo, a cambio de un pago único».
+> «Las dos novelas tratan el exilio. En ambas hay nostalgia. Una está escrita en tercera persona y la otra en cartas. En las dos aparecen objetos. El impresor es hombre y la narradora mujer.»
 
-**Paso 3. Lectura crítica.** Todos los medios, mundo entero, sin fin, sin reversión, sin reservas, sin crédito.
+Cada frase es cierta y ninguna empuja a la siguiente. Ignacio formula la pregunta, fija el criterio y redacta cada obra por separado.
 
-**Paso 4. Contrapropuesta didáctica.** Opción de dieciocho meses, renovable una vez; cesión solo para largometraje; territorio mundial (la productora lo pide para distribuir); reversión si no se inicia rodaje a los cuatro años del ejercicio; reservados libro, audiolibro, teatro y cómic; secuelas sujetas a acuerdo nuevo; crédito «basada en la novela de Marina Ríos»; consulta sobre el guion.
+Sobre *La maleta de Irún*: el narrador externo cuenta en pretérito; el detalle es una categoría escrita por otro; la competencia del protagonista, corregir, queda inutilizada en el momento en que más la necesita. La pérdida es una identidad que otro redacta.
 
-**Paso 5. Tabla.**
+Sobre *Cartas al número doce*: primera persona, presente, destinatarios que ocupan la casa; el detalle es una imperfección que solo conoce quien la usó; la pregunta, «si todavía tropieza», pide noticias de algo sin valor. La pérdida es un saber que ya no sirve.
 
-| Derecho | Situación | Titular o beneficiario | Plazo de ejemplo |
-| --- | --- | --- | --- |
-| Largometraje | Opción | Productora | 18 meses, renovable 12 |
-| Serie | Reservado | Marina | — |
-| Teatro | Reservado | Marina | — |
-| Cómic | Reservado | Marina | — |
-| Audiolibro | Reservado (revisar contrato de edición) | Marina o editorial | Verificar |
-| Secuelas | Acuerdo futuro | Marina | — |
-| Merchandising | Reservado | Marina | — |
+Cruce, segunda versión:
 
-**Paso 6. Dudas para el profesional.** ¿El contrato de edición contiene alguna preferencia sobre audiovisual? ¿Cómo se define ingresos? ¿Qué ley rige y qué jurisdicción?
+> «Las dos novelas confían la pérdida a algo que cualquiera pasaría por alto, y lo hacen en direcciones opuestas. En *La maleta de Irún*, un funcionario escribe "obrero" y el protagonista no corrige: el mundo nuevo nombra y él calla. En *Cartas al número doce*, la narradora nombra un defecto que los nuevos ocupantes quizá no han advertido: ella habla y espera respuesta. Una pérdida es sufrir una descripción ajena; la otra, conservar una descripción que nadie más puede usar. La diferencia de forma acompaña la diferencia: la tercera persona deja al impresor tan descrito como lo dejó el funcionario, y las cartas dan a la mujer un "ustedes" al que dirigirse, aunque no conteste. Dos comienzos no permiten saber cómo evoluciona ninguna de las dos relaciones.»
 
-### Un segundo caso: una adaptación teatral
+El texto nuevo tiene menos datos y una idea. Y la idea es comparativa: ninguna de las dos novelas, leída sola, habría sugerido la oposición entre ser descrito y describir.
 
-Una compañía escolar quiere representar una escena de la novela en una muestra sin cobrar entrada. Muchas personas suponen que, al no haber dinero, no hace falta permiso. Esa suposición es arriesgada: las excepciones por educación o actos sin ánimo de lucro, cuando existen, tienen condiciones estrictas y distintas según el país. El camino prudente es pedir autorización por escrito, describiendo qué se usará, cuántas funciones, dónde, sin coste, y si habrá grabación. La autora puede autorizar con condiciones, como citar el origen y no difundir el video. Guarda la autorización junto al programa. Si la compañía luego quiere ampliar la obra o cobrar, el permiso inicial no lo cubre y habrá que negociar de nuevo.
+### Caso 2: una influencia que no está
 
-### Tercer caso: usar una canción en la adaptación
+Sandra propone que la autora de las cartas «se inspiró» en la otra novela, porque ambas empiezan con un detalle. Ignacio pregunta por las fechas, ficticias: las cartas se publicaron antes. La hipótesis de influencia en ese sentido es imposible. ¿Al revés? Haría falta algún indicio de lectura, y no lo hay. El recurso del detalle significativo es además muy común. Se descarta la influencia y se conserva la comparación, que no la necesitaba.
 
-El guion propone que la madre tararee una canción popular conocida. La canción tiene sus propios titulares de composición, y una grabación concreta tiene otros. Pedir permiso para la novela no sirve para la canción. Tres salidas: conseguir los permisos, sustituirla por una composición original encargada con sus propias cesiones, o usar una canción en dominio público verificada, teniendo en cuenta que un arreglo moderno puede estar protegido. La tabla de derechos debe incluir una fila de música aunque hoy esté vacía, para que no se olvide cuando el equipo ya esté grabando.
+### Caso 3: una traducción en medio
+
+Supón que *Cartas al número doce* estuviera escrita en una lengua que Ignacio no lee. En su traducción, la cuchara «tropieza». Una segunda traducción dice «se atasca». «Tropezar» personifica; «atascarse» no. Si su lectura se apoyara en que la cuchara se comporta como una persona, tendría que consultar el original. Como se apoya en que es un defecto conocido solo por quien la usó, ambas versiones la sostienen. Escribe en nota qué traducción cita y esa divergencia. Saber qué parte de tu argumento resiste el cambio de traducción es una prueba excelente y barata.
+
+### Caso 4: una comparación para un catálogo
+
+Marina Riquelme, editora ficticia, debe escribir la ficha de ventas de la traducción de *Cartas al número doce*. El departamento comercial propone: «La respuesta epistolar a *La maleta de Irún*». La frase vende asociando la novedad a una obra conocida, pero afirma una respuesta que no existió, y que las fechas desmienten.
+
+Marina busca una comparación verdadera y útil: «Para quienes hayan leído sobre el exilio desde el que se va, aquí habla alguien que escribe a la casa que dejó». No afirma contacto, no jerarquiza y ayuda al librero a situar el libro. Comercial pide algo más corto. Acuerdan mencionar la otra novela en una sección de «también puede interesar», que es una recomendación y no una afirmación sobre la historia de la obra.
+
+El caso muestra que las comparaciones de catálogo también son afirmaciones. Algunas son inofensivas orientaciones de lectura; otras fijan para años cómo se ve a una autora, sobre todo si llega traducida y esa ficha es lo primero y casi lo único que se dice de ella. Conviene preguntarse si el autor aceptaría la compañía, y si la frase se sostiene ante alguien que haya leído los dos libros.
 
 ## Práctica
 
-**Materiales.** Una obra propia o inventada, o la del caso; `tabla-derechos.md`.
+### Taller: un ensayo comparativo breve
 
-**Tiempo.** Dos horas.
+**Materiales.** Dos obras breves o dos capítulos que puedas leer con calma, preferiblemente de tradiciones o lenguas distintas; datos de edición; una fuente de contexto para cada una.
 
-1. (20 min) Lista todos los derechos separables de la obra.
-2. (20 min) Anota quién es titular de cada uno y qué documento lo prueba.
-3. (30 min) Diseña una opción de ejemplo con plazo, renovación y ejercicio.
-4. (30 min) Completa la tabla con cedidos, reservados y plazos.
-5. (20 min) Escribe las preguntas para un profesional.
+**Tiempo.** Tres a cuatro horas, además de la lectura.
 
-**Entregable.** `tabla-derechos.md`, con la advertencia de que es un ejercicio y no un contrato.
+1. **Pregunta (20 min).** Escribe tres y elige la que pase las tres condiciones.
+2. **Criterio (15 min).** Defínelo y busca un pasaje de cada obra donde se observe.
+3. **Fichas (40 min).** Fecha, lengua, género, edición, traductor, contexto, con fuente.
+4. **Lecturas separadas (60 min).** Un párrafo autónomo por obra.
+5. **Cruce (30 min).** Qué responden las dos a la pregunta.
+6. **Inversión (10 min).** Presenta la otra obra primero y mira si cambia tu juicio.
+7. **Redacción (45 min).** Entre 800 y 1.000 palabras, con un apartado de límites.
 
-### Parafrasear una cláusula
+**Entregables.** `ensayo-comparativo.md` y `fichas-obras.md`.
 
-Toma una cláusula de un contrato inventado, escríbela con tus palabras y enumera las preguntas que quedan sin respuesta. Compara tu paráfrasis con la de un compañero: donde difieran, la cláusula es ambigua. Propón una redacción más clara y marca que debe revisarla un profesional. El objetivo no es redactar contratos, sino aprender a detectar dónde un texto deja margen para dos lecturas, que es la raíz de la mayoría de los conflictos.
+### Cómo organizar el texto
 
-### Calendario de la opción
+Puedes ir obra por obra y cruzar al final, o ir por aspectos alternando. La primera forma es más clara y corre el riesgo de quedar en dos resúmenes; la segunda integra mejor y exige que el lector conozca pronto ambas obras. Elige según tu pregunta.
 
-A partir del ejemplo, construye las fechas de una opción inventada con inicio en un mes concreto, renovación y ejercicio. Indica qué aviso hay que enviar, por qué medio y con cuánta antelación. Intercambia el calendario con un compañero y pide que detecte un vencimiento sin responsable. Corrige hasta que cada fecha tenga a quién le corresponde actuar.
+### Antes de redactar: una prueba de un minuto
 
-### Releer la propuesta una semana después
-
-Guarda la propuesta inicial y la contrapropuesta, deja pasar unos días y vuelve a leerlas como si las hubiera escrito otra persona. Anota qué cláusula te parece distinta ahora y por qué. La distancia descubre ambigüedades que la prisa ocultó y ayuda a distinguir lo que de verdad te importa de lo que pediste por reflejo. Ajusta la tabla en consecuencia y registra la fecha del cambio.
+Di en voz alta, sin mirar tus notas, qué pregunta te haces, por qué necesitas las dos obras para responderla y qué sospechas que vas a encontrar. Si la explicación se convierte en el resumen de los dos argumentos, vuelve al criterio. Si puedes decirla en tres frases y tu interlocutor entiende qué podría desmentirte, estás listo para escribir.
 
 ## Ejercicios
 
-**1. Opción o cesión.** Clasifica cinco frases de propuestas inventadas. *Criterio:* razón por cada una. *Pista:* pregunta si hay decisión posterior.
+### 1. Tres preguntas
 
-**2. Alcance.** Reescribe «todos los derechos para siempre» en una cláusula concreta. *Criterio:* medios, territorio, plazo y reserva.
+Para dos obras que conozcas, escribe una pregunta inútil, una respondible con una sola obra y una comparativa válida.
 
-**3. Reversión.** Propón dos disparadores de reversión. *Criterio:* son comprobables. *Solución comentada:* «no iniciar rodaje en X meses» es comprobable; «no hacer esfuerzos» no.
+**Criterio de aceptación:** justificas cada clasificación. **Pista:** si la respuesta es «en algunas cosas sí», es la inútil.
 
-**4. Cadena.** Dibuja la cadena de titularidad de una obra con coautor. *Criterio:* identifica cada documento.
+### 2. Definir el tema
 
-**5. Preguntas.** Redacta ocho preguntas para un abogado sobre una propuesta. *Criterio:* incluyen ley aplicable y definición de ingresos.
+Define «exilio» de modo que excluya al menos un caso dudoso y explica por qué.
 
-### Revisión final de la tabla
+**Criterio:** la definición permite decidir sobre una obra concreta. **Solución comentada:** quien se muda por trabajo queda fuera si exiges imposibilidad de volver.
 
-Antes de entregar tu tabla, recorre cada fila y pregunta si otra persona, sin tu explicación, sabría quién puede autorizar ese uso mañana. Si la respuesta es «depende», escribe de qué depende y qué documento lo resolvería. Una tabla honesta incluye filas con el valor «por verificar». Es mejor que una fila afirmada sin prueba, porque alguien la usará como si fuera cierta.
+### 3. Influencia o coincidencia
 
-### Lo que se pierde al no escribir
+Enumera qué pruebas necesitarías para sostener que un autor leyó a otro.
 
-Los acuerdos verbales entre amigos son frecuentes en proyectos pequeños y causan los conflictos más dolorosos, porque cada uno recuerda algo distinto. Aunque el proyecto sea modesto, escribe en un correo quién puede usar qué, durante cuánto tiempo y qué pasa si el proyecto se detiene, y pide respuesta de conformidad. No sustituye un contrato ni es válido en todas partes, pero deja constancia de lo que ambos entendieron en ese momento, y si algún día hace falta formalizarlo, será el punto de partida.
+**Criterio:** tres tipos de indicio y qué vale cada uno. **Pista:** un parecido es el más débil.
 
-### Releer antes de firmar
+### 4. Dos traducciones
 
-El último día antes de firmar, lee el documento completo en voz alta y compara cada cifra, fecha y nombre con lo negociado. Los errores de copia son reales y una vez firmados cuestan mucho. Si algo cambió respecto a la versión anterior, pide que lo señalen y que lo expliquen antes de poner tu nombre.
+Compara cinco líneas de una obra en dos traducciones y anota qué afirmación crítica cambiaría.
 
-Y conserva una copia firmada por todas las partes en un lugar distinto del equipo de trabajo, con sus anexos, porque el contrato que no se puede encontrar no protege a nadie cuando surge la duda.
+**Criterio:** citas breves con traductor y edición. **Pista:** mira tiempos verbales y repeticiones.
+
+### 5. Invertir
+
+Toma una frase como «es la versión local de» y reescríbela sin jerarquía.
+
+**Criterio:** ninguna obra queda como medida. **Solución comentada:** «ambas usan el viaje de vuelta para preguntar qué se reconoce, con resultados distintos».
+
+### 6. La tercera obra
+
+Propón una tercera obra donde tu hallazgo podría fallar.
+
+**Criterio:** dices qué observación lo desmentiría. **Pista:** un relato de exilio sin ningún objeto.
+
+### 7. La ficha que compara
+
+Reúne tres frases comparativas de contracubiertas o catálogos y analiza qué afirman.
+
+**Criterio de aceptación:** para cada una indicas si afirma contacto, semejanza o solo orientación, y qué prueba requeriría. **Pista:** atiende a «heredero», «respuesta», «la versión». **Solución comentada:** «para lectores de» es una orientación; «en la estela de» sugiere un contacto que habría que poder mostrar.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se firma «todo» | No se leyó el alcance | Lista medios y reservas |
-| Se desarrolla sin opción | Entusiasmo | Verifica y firma antes |
-| Plazos sin reversión | No se previó | Añade disparadores |
-| Titular equivocado | Se asumió que es el autor | Revisa la cadena |
-| Confiar en participación sin definición | Cláusula vaga | Pide definición |
-| Dar por libre lo antiguo | Se ignora país y edición | Verifica dominio público |
+| Lista de semejanzas y diferencias | No hay pregunta | Formula una que exija ambas obras |
+| Una obra ocupa tres cuartas partes | Asimetría de conocimiento | Documenta la otra o declara el desequilibrio |
+| «Influyó en» por parecido | Coincidencia tomada por contacto | Busca indicios y fechas |
+| Argumento sobre el sonido leyendo traducción | Mediación ignorada | Consulta el original o limita la afirmación |
+| El tema da por hecha la comparabilidad | Palabra amplia sin definir | Define y revisa los casos |
+| «Los escritores de ese país» a partir de una novela | Generalización | Habla de la obra |
+| Categorías de una tradición como universales | Medida no declarada | Explica su origen y si encajan |
 
-El más grave es desarrollar sin derechos. El segundo, firmar un alcance que no se comprende. Ambos tienen la misma cura: leer con calma y pedir ayuda.
+El error que arruina más trabajos es el primero. La lista tiene la apariencia de un análisis exhaustivo y no contiene ninguna tesis. Una prueba simple: escribe en una frase qué sabe ahora tu lector que no sabía. Si no puedes, falta la pregunta.
 
 ## Autoevaluación
 
-**1. ¿Qué compra una opción?**
+**1. ¿Qué condiciones debe cumplir una buena pregunta comparativa?**
 
 <details><summary>Respuesta</summary>
 
-Tiempo y el derecho a decidir después si adquiere o licencia en condiciones pactadas.
+Que no se pueda responder con una sola obra, que se pueda responder con ambas y que la respuesta cambie algo en la comprensión.
 
 </details>
 
-**2. ¿Qué es la cadena de titularidad?**
+**2. ¿Qué es el criterio de comparación?**
 
 <details><summary>Respuesta</summary>
 
-Los documentos que prueban quién tiene cada derecho desde el autor hasta quien quiere producir.
+El aspecto definido según el cual se comparan las obras, el elemento común que permite medir sus diferencias.
 
 </details>
 
-**3. ¿Por qué importa listar lo reservado?**
+**3. ¿Prueba una semejanza que hubo influencia?**
 
 <details><summary>Respuesta</summary>
 
-Para evitar dudas sobre si algo quedó incluido y conservar otros usos.
+No. Puede deberse a una fuente común, a circunstancias parecidas o a recursos muy difundidos. Se necesitan indicios de contacto.
 
 </details>
 
-**4. ¿Qué es la reversión?**
+**4. ¿Qué afirmaciones son más arriesgadas leyendo en traducción?**
 
 <details><summary>Respuesta</summary>
 
-El retorno de los derechos si se cumple el supuesto pactado, como no producir en plazo.
+Las que dependen del sonido, el ritmo, el registro, la ambigüedad gramatical, los juegos de palabras o la repetición léxica.
 
 </details>
 
-**5. ¿La adaptación transfiere la obra original?**
+**5. ¿Cómo detectarías una asimetría?**
 
 <details><summary>Respuesta</summary>
 
-No: la obra derivada no afecta los derechos sobre la original, que requieren autorización para usarse.
+Invirtiendo el orden, mirando cuánto contexto recibe cada obra y si las categorías proceden de una sola tradición.
 
 </details>
 
-**6. ¿Qué riesgo tiene la participación en beneficios netos?**
+**6. ¿Qué permite concluir una comparación de dos obras?**
 
 <details><summary>Respuesta</summary>
 
-La definición puede ser tan estrecha que no produzca pagos.
+Que existen al menos esas maneras de responder a un problema. No cómo es un género, un país o una época.
 
 </details>
 
-**7. ¿Cuándo consultar a un profesional?**
+**7. ¿Qué diferencia hay entre relación de contacto y problema común?**
 
 <details><summary>Respuesta</summary>
 
-Cuando hay dinero, plazos largos, exclusividad, personas reales, coautores, herencias o varios países.
+La primera afirma que una obra conoció a la otra o a una fuente compartida; el segundo solo que ambas afrontan una misma dificultad.
+
+</details>
+
+**8. ¿En el ejemplo, qué opone la comparación?**
+
+<details><summary>Respuesta</summary>
+
+Ser descrito por otro sin replicar frente a conservar una descripción propia que se dirige a otros.
 
 </details>
 
@@ -375,65 +368,91 @@ Cuando hay dinero, plazos largos, exclusividad, personas reales, coautores, here
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Opción | option | Derecho temporal para decidir adquirir o licenciar |
-| Cesión | assignment | Transferencia de derechos |
-| Licencia | license | Permiso de uso en condiciones |
-| Reserva de derechos | reserved rights | Usos que el titular conserva |
-| Reversión | reversion | Retorno de derechos al titular |
-| Cadena de titularidad | chain of title | Documentos que prueban la propiedad de cada derecho |
-| Derivados | derivative uses | Secuelas, remakes, productos y otras explotaciones |
-| Crédito | credit | Forma de nombrar a quienes contribuyen |
+| Literatura comparada | comparative literature | Estudio de relaciones entre obras y tradiciones que cruzan fronteras. |
+| Literatura mundial | world literature | Obras que circulan y se leen más allá de su origen; concepto debatido. |
+| Criterio de comparación | basis of comparison | Aspecto definido según el cual se compara. |
+| Influencia | influence | Efecto de una lectura o contacto en una obra, que requiere indicios. |
+| Analogía | analogy | Semejanza entre obras sin contacto probado. |
+| Tematología | thematics | Estudio de temas y motivos a través de obras y épocas. |
+| Mediación | mediation | Lo que interviene entre una obra y quien la lee. |
+| Texto de partida | source text | Texto desde el que se traduce. |
+| Lectura distante | distant reading | En Moretti, estudio de grandes conjuntos sin lectura detallada de cada obra. |
+| Periodización | periodization | División de la historia literaria en etapas. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `tabla-derechos.md`: tabla de derechos de una obra con cedidos, reservados y plazos de ejemplo.
+El artefacto es `ensayo-comparativo.md`: un ensayo breve sobre dos obras con criterio de comparación, hallazgos y límites.
 
 Lista de verificación:
 
-- Indica que los datos son de ejercicio.
-- Cada derecho tiene situación, titular y plazo o motivo de ausencia.
-- Incluye opción con renovación y ejercicio.
-- Hay reserva y reversión.
-- Lista preguntas para un profesional.
+- La pregunta está escrita y exige las dos obras.
+- El criterio está definido.
+- Cada obra tiene ficha con edición y traductor si lo hay.
+- Hay una lectura propia de cada una antes del cruce.
+- Toda afirmación de influencia tiene indicios.
+- Los hallazgos son comparativos, no dos resúmenes.
+- Los límites nombran la traducción y el alcance.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Completitud | Solo «cine» | Varios derechos | Derechos, territorio, plazo y reserva |
-| Verificación | Sin titular | Titular declarado | Documento que lo prueba |
-| Prudencia | Sin advertencias | Advertencia | Preguntas concretas para asesoría |
+| Criterio | Tema vago | Definido y aplicado | Une forma y tema |
+| Hallazgo | Lista | Una idea apoyada en ambas | Revela algo invisible en cada obra sola |
+| Honestidad | Sin límites | Declarados | Probados con otra traducción o una tercera obra |
 
 ## Límites
 
-Esto es orientación general. Las leyes sobre derechos de autor, contratos audiovisuales y autoría varían entre países, y las prácticas de la industria cambian. No uses las cifras del ejemplo ni copies cláusulas como modelo. No se cubren impuestos ni el detalle de la negociación.
+La clase no hace historia detallada de la disciplina ni discute sus escuelas nacionales. Los debates sobre literatura mundial están abiertos y aquí se han resumido en una línea por autor. Tampoco se enseña teoría de la traducción.
 
-Las obras sobre hechos reales añaden derechos de la personalidad, privacidad y difamación, que dependen de la ley. Los documentos que subas a herramientas de inteligencia artificial pueden contener datos confidenciales; no subas contratos sin permiso y declara el uso de estas herramientas. No son fuente de derecho.
+La posibilidad de leer en una lengua condiciona qué obras entran en una comparación, y con ello qué tradiciones quedan siempre fuera. Conviene decirlo.
 
-### ¿Puedo adaptar si el libro está agotado?
+Un asistente de inteligencia artificial puede afirmar influencias, cartas y lecturas que no existieron, y presentar su propia traducción como si fuera una publicada. Verifica cada dato de contacto y no cites traducciones automáticas como ediciones; declara el uso. Las citas de traducciones tienen dos autorías con derechos, la del original y la de quien tradujo; su uso depende de la ley aplicable y esto no es asesoría legal.
 
-Que esté agotado no lo vuelve libre. Sigue protegido mientras no venza el plazo y hay que localizar al titular.
+### ¿Puedo comparar una obra clásica con un manuscrito propio?
+
+Puedes hacerlo como ejercicio de taller para entender tus decisiones. No presentes el resultado como estudio crítico de tu propia obra ni midas tu texto como copia o superación: compara soluciones a un problema.
+
+### ¿Tienen que ser del mismo género?
+
+No. Si el problema es común, la diferencia de género puede ser lo más interesante. Explica qué permite cada género.
+
+### ¿Cuántas obras debo comparar?
+
+Las que puedas leer bien para responder tu pregunta. Dos permiten detalle; tres obligan a distinguir qué es común de qué era azar entre las dos primeras; muchas exigen un método distinto, cercano al estudio de corpus. Más obras no hacen mejor un trabajo breve: suelen convertirlo en desfile.
+
+### ¿Qué hago si una de las dos obras me gusta mucho más?
+
+Dilo si vas a valorar, con el criterio, y vigila la asimetría. La preferencia suele colarse en los verbos: una obra «consigue», «explora» y «revela», mientras la otra «intenta», «se limita» y «apenas sugiere». Haz una pasada solo para revisar esos verbos. Si la diferencia de trato se sostiene con pasajes, consérvala y explícala; si no, iguala el lenguaje. También puede pasar que la obra que te gustaba menos responda mejor a tu pregunta, y ese descubrimiento es uno de los beneficios de comparar.
+
+### ¿Puedo compararlas si solo una está disponible en mi país?
+
+Puedes, pero piensa en quien te lee. Da de la obra inaccesible el contexto y las citas breves necesarias para que el argumento se entienda, y precisa la edición para que pueda localizarse. No sustituyas la lectura del lector por un resumen que solo confirme tu tesis.
+
+### ¿Se puede comparar una obra consigo misma en dos lecturas?
+
+Eso es lo que hiciste en Hermenéutica y recepción: allí el elemento que cambiaba era el público. Aquí comparas textos. Puedes combinar ambas cosas y preguntar cómo dos obras sobre un mismo problema fueron recibidas, con la condición de tener testimonios de las dos y no suponer una recepción a partir de la otra.
 
 ## Fuentes
 
-- Organización Mundial de la Propiedad Intelectual, Convenio de Berna, artículos 2.3, 6 bis, 12, 14 y 14 bis (https://www.wipo.int/wipolex/en/text/283698). Respalda: protección de adaptaciones sin perjuicio del original, derecho moral y derechos de adaptación cinematográfica. (oficial, consultada el 2026-12-26)
-- Boletín Oficial del Estado (España), texto refundido de la Ley de Propiedad Intelectual, artículos 11, 21, 43 y 86 a 89 (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930). Respalda: las reglas españolas sobre obra derivada, cesión y obra audiovisual. (oficial, consultada el 2026-12-26)
-- U.S. Copyright Office, *Circular 14: Copyright in Derivative Works and Compilations*. Respalda: en ese derecho, la protección de la obra derivada cubre lo nuevo. (oficial, consultada el 2026-12-26)
-- Organización Mundial de la Propiedad Intelectual, *How to make a living from movie copyright* (https://www.wipo.int/es/web/copyright/creative-industries/how-to-make-a-living-from-movie-copyright). Respalda: la cadena de titularidad y la distinción entre licencia y cesión. (oficial, consultada el 2026-12-26)
-- Organización Mundial de la Propiedad Intelectual, *Rights, Camera, Action!*, guía sobre propiedad intelectual y producción de cine. Respalda: contexto de opciones y cadena de titularidad. (sugerida, no consultada en esta versión)
-- Writers Guild of America, *Screen Credits Manual* (https://www.wga.org/contracts/credits/manuals/screen-credits-manual). Respalda: la existencia de créditos para historia, guion y material de partida en ese ámbito. (oficial, consultada el 2026-12-26)
+- Claudio Guillén, *Entre lo uno y lo diverso: introducción a la literatura comparada*. Qué respalda: las preguntas y la historia de la disciplina en español (sugerida, no consultada en esta versión).
+- René Wellek, «La crisis de la literatura comparada». Qué respalda: la crítica al estudio de influencias sin atención a las obras (sugerida, no consultada en esta versión).
+- David Damrosch, *What Is World Literature?*, 2003. Qué respalda: la literatura mundial como modo de circulación y lectura (sugerida, no consultada en esta versión).
+- Pascale Casanova, *La República mundial de las Letras*, 1999. Qué respalda: la desigualdad del espacio literario internacional (sugerida, no consultada en esta versión).
+- Franco Moretti, «Conjectures on World Literature», 2000. Qué respalda: la propuesta de lectura distante (sugerida, no consultada en esta versión).
+- Susan Bassnett, *Comparative Literature: A Critical Introduction*, 1993. Qué respalda: la relación entre comparatismo y estudios de traducción (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Te apoyas en «Cesión, licencia y reversión de derechos», «Derechos subsidiarios: traducción, audio, adaptación», «Derechos audiovisuales y derivados» y «Proyecto: matriz de derechos de un título», del bloque de propiedad intelectual.
+Esta clase se apoya en Literatura mundial y tradiciones y en Estudios poscoloniales para no tomar una tradición como medida. La traducción se trata en Localización, traducción e internacionalización. Las comparaciones entre medios continúan en Adaptación, transmedia y narrativa multiformato.
 
-El siguiente paso es «Industria y cargos de cine, TV, teatro y transmedia»: quién firma, quién decide y quién responde en una producción.
+El siguiente paso es Intertextualidad y teoría del canon. Aquí has descartado una influencia por falta de pruebas. Pero hay obras que citan, parodian y reescriben a otras a la vista de todos, y el conjunto de las que se citan una y otra vez acaba formando algo llamado canon. Cómo se forma y quién decide es la próxima pregunta.
 
 ---
 
 <div align="center">
 
-**[← Clase 44.11](../../44/11/README.md) · [📘 Bloque 44](../../../partes/44-adaptacion-transmedia-y-narrativa-multiformato.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.13 →](../../44/13/README.md)**
+**[← Clase 44.11](../../44/11/README.md) · [📘 Bloque 44](../../../partes/44-critica-y-teoria-literaria.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 44.13 →](../../44/13/README.md)**
 
-[⏮ Bloque 43](../../../partes/43-critica-y-teoria-literaria.md) · [Bloque 45 ⏭](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md)
+[⏮ Bloque 43](../../../partes/43-datos-analitica-y-economia-editorial.md) · [Bloque 45 ⏭](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

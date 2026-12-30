@@ -1,387 +1,540 @@
 <div align="center">
 
-# 📗 Clase 25.09 — Color: RGB, CMYK y Pantone
+# 📗 Clase 25.09 — LaTeX
 
-**Bloque 25 · Tipografía, diseño y producción física · clase 9 de 24**
+**Bloque 25 · Software y producción editorial · clase 9 de 29**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 25.08](../../25/08/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.10 →](../../25/10/README.md)**
+**[← Clase 25.08](../../25/08/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.10 →](../../25/10/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
+**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md)
 
 ## Antes de empezar
 
-En las clases anteriores aprendiste a elegir letras, a construir la página y a componer una cubierta que se entienda de un vistazo. Cuando hablaste de la cubierta ya apareció el color como herramienta de jerarquía: atrae, separa el título del fondo y sugiere un género. Faltaba una pregunta incómoda. Ese color que elegiste, ¿existe fuera de tu pantalla?
+En «Markdown» y en «Pandoc y conversión de formatos» escribiste con marcas y convertiste un texto a varios formatos. Viste que el PDF necesita un motor de composición externo, y que a menudo ese motor pertenece a la familia de LaTeX. De «Word y estilos» traes la idea central: declarar la función de cada parte y dejar que una regla decida el aspecto. LaTeX la lleva más lejos que ningún programa que hayas visto en el bloque.
 
-El caso conductor es el de Ramiro Ossandón, personaje inventado, que prepara la cubierta de un poemario titulado *Luz de estero*, también ficticio. El autor quiere un azul «eléctrico», el mismo que ve en su teléfono, con el título en un naranja muy vivo. La tirada es pequeña, el presupuesto es corto y la presentación tiene fecha.
+TeX es un sistema de composición tipográfica creado por Donald Knuth, informático que quería que sus libros de matemáticas se compusieran bien. LaTeX es un conjunto de órdenes construido sobre TeX, iniciado por Leslie Lamport, que permite trabajar con ideas como capítulo, sección, teorema o bibliografía en lugar de decidir cada espacio. Se distribuye libremente y sigue mantenido por un proyecto colectivo.
 
-Vas a producir una **tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual**. No necesitas equipos de medición. Necesitas entender qué representa cada número, qué se puede prometer y qué solo se sabrá al ver una prueba.
+El caso conductor es ficticio. Hermelinda Castaño, profesora de secundaria, escribe un cuaderno de física para sus alumnos: ecuaciones numeradas, referencias como «véase la ecuación 2.3», figuras, una pequeña bibliografía. En el procesador, cada vez que inserta un ejercicio los números se descuadran. Quiere saber si LaTeX le conviene.
+
+Vas a producir un documento breve con referencias cruzadas, bibliografía y PDF generado.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al finalizar podrás:
 
-1. Explicar la diferencia entre mezclar luces y mezclar tintas.
-2. Describir qué es una gama y por qué algunos colores de pantalla no se pueden imprimir en cuatricromía.
-3. Decidir si un proyecto justifica una tinta directa.
-4. Reconocer la función de un perfil de color y pedirlo correctamente a una imprenta.
-5. Detectar problemas frecuentes en negros, coberturas de tinta y sobreimpresiones.
-6. Registrar un color en tres sistemas sin presentar las equivalencias como exactas.
-7. Comunicar a un autor, con honestidad, qué cambiará al imprimir.
+1. Explicar qué hacen el motor, el formato, la clase y los paquetes en un documento LaTeX.
+2. Escribir un documento con preámbulo, estructura de secciones, listas, figuras y tablas.
+3. Numerar ecuaciones y usar etiquetas y referencias que se actualizan solas.
+4. Preparar una base bibliográfica, citar y generar la lista de obras.
+5. Leer el registro de compilación y resolver los errores y avisos más frecuentes.
+6. Valorar con criterios si LaTeX conviene para un proyecto, incluidos accesibilidad y entrega a terceros.
 
 ## Por qué importa
 
-El color es la parte del libro sobre la que más se discute y menos se acuerda por escrito. Alguien dice «quiero ese azul», otra persona responde «sí», y cada una está mirando algo distinto: un teléfono con el brillo al máximo, un monitor de oficina, una impresora doméstica. Cuando llegan los ejemplares, el azul es más apagado y nadie sabe quién falló.
+El problema auténtico de los textos técnicos es la coherencia bajo cambios. Un libro con decenas de ecuaciones, figuras y remisiones es una red: mover una pieza cambia números en muchos sitios. Mantenerla a mano es lento y deja errores que el lector descubre cuando «la figura 4» no es la figura 4.
 
-Casi nunca falló una sola persona. Falló la suposición de que un color es una cosa fija que viaja intacta. En realidad es el resultado de una luz, una superficie y un ojo, y si cambias cualquiera de los tres cambia lo que ves. Quien edita no necesita ser especialista en gestión del color, pero sí saber dónde se produce la diferencia para anunciarla a tiempo y reducirla.
+LaTeX resuelve esa red con nombres en lugar de números. Tú escribes «la ecuación cuyo nombre es caída libre» y el sistema calcula qué número le toca. Además compone párrafos y fórmulas con una calidad que explica su presencia en la publicación académica. A cambio, escribes órdenes, lees mensajes a veces oscuros y aceptas que cambiar el diseño puede ser laborioso.
 
 | Tema | Mecanismo | Por qué importa |
-| --- | --- | --- |
-| Síntesis aditiva | La pantalla suma luces | Explica los colores intensos que ves al diseñar |
-| Síntesis sustractiva | La tinta absorbe parte de la luz | Explica por qué el papel apaga y oscurece |
-| Gama | Cada sistema alcanza un conjunto de colores | Anticipa qué tonos cambiarán |
-| Perfil | Describe cómo responde un dispositivo o condición | Permite convertir con criterio |
-| Color directo | Tinta preparada aparte | Da consistencia a un tono concreto, con costo |
-| Separaciones | Una plancha o canal por tinta | Revela errores que la pantalla oculta |
+|---|---|---|
+| Fuente de texto | Órdenes y contenido en un archivo plano | Se versiona y se revisa |
+| Clases | Definen el diseño de un tipo de documento | Un libro y un artículo se comportan distinto |
+| Paquetes | Añaden funciones | Fórmulas, imágenes, idioma, bibliografía |
+| Etiquetas y referencias | El número se calcula | Los cambios no rompen remisiones |
+| Bibliografía | Datos separados del texto | Una sola fuente de datos, varios estilos |
+| Registro | Informa errores y avisos | Sin leerlo no sabes si salió bien |
 
 ## La idea, paso a paso
 
-### Qué es un color para quien imprime
+### Componer no es escribir en pantalla
 
-Para trabajar basta una idea: el color que percibes depende de la luz que llega a tus ojos. Esa luz puede salir directamente de una fuente, como una pantalla, o rebotar en una superficie, como la cubierta de un libro. En el segundo caso hay un tercer actor, la iluminación del lugar. La misma cubierta se ve distinta bajo un tubo fluorescente, una bombilla cálida o la luz de una ventana.
+En un procesador ves la página mientras escribes. En LaTeX escribes una fuente y la compilas: el programa lee todo, calcula dónde va cada cosa y produce un PDF. Compilar significa traducir la fuente a la salida.
 
-De ahí salen dos consecuencias prácticas. La primera: no puedes juzgar un impreso sin decir bajo qué luz lo miraste. La industria gráfica usa cabinas de visionado con una iluminación normalizada, cercana a una luz de día llamada D50, para que dos personas en dos lugares puedan comparar. Si no tienes cabina, mira las pruebas cerca de una ventana sin sol directo y, además, bajo la luz donde se venderá o leerá el libro. La segunda: tu ojo se adapta. Después de mirar un rato una pantalla azulada, el papel te parece amarillo. Por eso conviene comparar muestras una junto a otra y no de memoria.
+Esta separación permite que el sistema tome decisiones mirando el conjunto. Por ejemplo, al partir un párrafo en líneas no decide línea por línea, sino buscando un buen reparto para el párrafo entero. También implica que no puedes arrastrar una figura con el ratón: describes lo que quieres y el sistema la coloca según sus reglas.
 
-### RGB: mezclar luces
+![Cuatro capas anidadas: el motor que compone, el formato LaTeX, la clase y paquetes elegidos y el contenido del autor](../../../assets/diagramas/clases/25-09-2.svg)
 
-Las pantallas forman los colores sumando luz roja, verde y azul. De ahí las siglas **RGB**. Cada punto de la pantalla tiene las tres, y la intensidad de cada una se suele expresar en una escala de 0 a 255. Con las tres apagadas ves negro; con las tres al máximo, blanco. Se llama **síntesis aditiva** porque agregar luz aclara.
+La figura ordena las piezas. El motor es quien compone; LaTeX le añade órdenes comprensibles; la clase y los paquetes definen diseño y funciones; tú aportas el contenido. Cuando algo falla, saber en qué capa ocurre orienta la búsqueda. En la práctica las capas se entremezclan y un paquete puede modificar mucho el comportamiento de una clase.
 
-Los números RGB, por sí solos, no definen un color exacto. El valor 0, 80, 255 significa «nada de rojo, algo de verde, todo el azul que este aparato pueda dar», y cada aparato puede dar un azul distinto. Para que los números signifiquen algo hay que decir en qué **espacio de color** están escritos. El más extendido en pantallas y en la web es sRGB, definido en una norma internacional. Existen espacios más amplios, como Adobe RGB, que muchas cámaras ofrecen.
+### Instalar o usar en línea
 
-La consecuencia es directa. Si recibes una fotografía sin indicación de espacio y el programa supone uno equivocado, los colores se verán lavados o exagerados antes siquiera de pensar en la imprenta. El primer cuidado es conservar esa indicación, que viaja dentro del archivo como perfil incrustado.
+Puedes instalar una distribución, que es un conjunto de motores, paquetes y herramientas, o usar un editor en línea que compila en sus servidores. La instalación funciona sin conexión y te da control de versiones; ocupa bastante espacio. El servicio en línea evita instalar y facilita colaborar, pero tus textos se alojan en un tercero y sus límites y condiciones cambian. Si tu material es inédito o contiene datos de alumnos, piensa dónde lo subes. Las condiciones de esos servicios no se consultaron para esta versión: léelas y anota la fecha.
 
-Un contraejemplo frecuente: alguien copia el código hexadecimal de un color de una página web, como los que empiezan por almohadilla, y lo entrega a la imprenta como «el color oficial del libro». Ese código es otra forma de escribir tres valores RGB. No dice qué tintas usar ni en qué proporción.
+Hay varios motores. El más antiguo de uso común es pdfLaTeX. LuaLaTeX y XeLaTeX manejan con comodidad caracteres de muchas escrituras y permiten usar las fuentes instaladas en el sistema. Para un texto en español con fuentes estándar cualquiera sirve; si necesitas una fuente concreta del sistema, usa uno de los dos últimos.
 
-### CMYK: mezclar tintas
+### El documento mínimo
 
-El papel no emite luz. La tinta actúa como un filtro: absorbe una parte de la luz que la atraviesa y deja que el resto rebote en el papel. Las tres tintas primarias de imprenta son cian, magenta y amarillo. Cada una quita sobre todo uno de los componentes: el cian quita rojo, el magenta quita verde, el amarillo quita azul. Al superponerlas se absorbe cada vez más y el resultado se oscurece. Por eso se llama **síntesis sustractiva**.
+Un documento tiene dos partes: el preámbulo, donde se configura, y el cuerpo, donde está el contenido.
 
-En teoría, las tres juntas al máximo darían negro. En la práctica dan un marrón oscuro y turbio, además de cargar el papel de tinta. Se añade entonces una cuarta, el negro, designada con la K. Las cuatro forman la **cuatricromía**, o **CMYK**.
+```latex
+\documentclass[11pt]{book}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
 
-Los valores CMYK se expresan en porcentajes de 0 a 100. No significan «cantidad de litros», sino cuánta superficie cubre la **trama**: una rejilla de puntos tan pequeños que el ojo los funde. Un 30 de cian es una zona donde los puntos cubren alrededor del 30 por ciento. Con una lupa puedes ver esa trama en casi cualquier libro ilustrado; hazlo una vez y entenderás mucho de lo que sigue.
+\title{Cuaderno de movimiento}
+\author{Hermelinda Castaño (ficticia)}
 
-Aquí el papel entra en la mezcla. El blanco del CMYK es el del soporte, no hay tinta blanca en la cuatricromía ordinaria. Si el papel es crema, todos los colores se entibian. Si es absorbente, como muchos papeles sin estucar, los puntos se expanden al penetrar en las fibras y la imagen se oscurece y pierde detalle. Este aumento aparente del punto se llama **ganancia de punto**, y las imprentas lo compensan si saben con qué condiciones trabajan.
+\begin{document}
+\maketitle
+\tableofcontents
 
-![Comparación de RGB, CMYK y color directo según de dónde sale la luz o la tinta y para qué soporte se usa cada uno](../../../assets/diagramas/clases/25-09-1.svg)
+\chapter{Caída}
+Un cuerpo que cae desde el reposo aumenta su rapidez.
 
-La primera figura pone los tres sistemas lado a lado. La conclusión es que no son tres «dialectos» del mismo color, sino tres procedimientos físicos distintos: uno emite, otro filtra con cuatro tintas y otro aplica una tinta ya mezclada. Deja de valer como descripción completa cuando hay más tintas, como en algunos sistemas de gama ampliada o en ciertas impresoras de inyección con varias tintas claras; el principio de filtrar la luz sigue siendo el mismo, pero los números cambian.
+\end{document}
+```
 
-### La gama: lo que cada sistema no alcanza
+Las órdenes empiezan con una barra invertida. Los argumentos obligatorios van entre llaves y las opciones entre corchetes. Un entorno empieza con una orden de inicio y termina con la de fin del mismo nombre; si falta el cierre, habrá error.
 
-La **gama** es el conjunto de colores que un dispositivo o proceso puede reproducir. Ningún sistema los cubre todos. Las gamas de una pantalla y de una cuatricromía se solapan mucho, pero no coinciden. Los azules intensos, los violetas, algunos verdes y los naranjas muy luminosos que una pantalla muestra con facilidad suelen quedar fuera de lo que cuatro tintas logran sobre papel. También ocurre al revés en menor medida: ciertos cianes y amarillos densos de imprenta exceden algunas pantallas.
+Algunos signos tienen un significado especial: el porcentaje comienza un comentario, el signo de dólar abre fórmulas, el ampersand separa columnas, la almohadilla y el guion bajo tienen usos propios. Para escribirlos literalmente hay que precederlos de una barra invertida. El olvido más clásico: escribir «50% de descuento» y ver desaparecer el resto de la línea, porque quedó comentado.
 
-Cuando conviertes un color que está fuera de la gama de destino, el programa tiene que sustituirlo por uno cercano que sí se pueda imprimir. No hay magia que lo evite. Tu azul eléctrico saldrá como un azul más oscuro o más apagado. El naranja vivo del título se acercará a un naranja más terroso.
+El porcentaje, por otra parte, es útil: permite dejar notas en la fuente que no saldrán en el PDF. Saldrán, eso sí, si compartes la fuente.
 
-La manera de hacer esa sustitución se llama **intención de conversión**. Dos aparecen a menudo. La *colorimétrica relativa* conserva los colores que ya caben y lleva los que no caben al borde de la gama; puede aplanar matices en zonas saturadas. La *perceptual* comprime el conjunto para mantener las relaciones entre tonos; puede alterar un poco colores que sí cabían. No hay una siempre mejor. En una fotografía con muchos tonos intensos conviene comparar ambas en pantalla y elegir mirando los detalles.
+### Clase y diseño
 
-### Perfiles: el traductor y sus límites
+La primera línea elige la clase. Entre las estándar están `article`, `report` y `book`. Las colecciones `KOMA-Script` y `memoir` ofrecen clases más configurables para libros. La clase decide márgenes, encabezados, cómo se ve un capítulo y si hay páginas pares e impares distintas.
 
-Un **perfil de color**, habitualmente en el formato definido por el International Color Consortium y conocido como perfil ICC, describe cómo responde un dispositivo o una condición de impresión concreta: este monitor, este papel con esta máquina y estas tintas. Con el perfil de origen y el de destino, el programa calcula qué números CMYK producirán una apariencia cercana a la del original.
+El tamaño de página y los márgenes se ajustan con el paquete `geometry`. Para un cuaderno impreso, decide primero el formato físico, porque afecta a todo lo demás. Las imprentas fijan medidas, márgenes interiores y sangrado que dependen del servicio y cambian; no se consultaron para esta versión. Revísalos antes de componer el interior definitivo.
 
-Hay perfiles de condiciones normalizadas, como los basados en los datos de caracterización de la entidad alemana Fogra para papeles estucados y sin estucar, o los que se usan en otros mercados. La norma ISO 12647 establece condiciones de control para distintos procesos, entre ellos el offset. No necesitas memorizarlos. Necesitas hacer una pregunta: «¿Con qué perfil de salida debo entregar, para este papel?». Si la imprenta responde con un nombre, úsalo. Si responde «mándalo en RGB, nosotros convertimos», anótalo, porque entonces la conversión, y su resultado, quedan en sus manos y conviene ver una prueba.
+Un consejo que ahorra disgustos: elige una clase adecuada y modifícala poco. La tentación de rehacer el diseño a base de órdenes sueltas produce preámbulos enormes que nadie entiende.
 
-El error típico es convertir dos veces. Se pasa la imagen a un CMYK cualquiera, luego alguien la vuelve a RGB para retocarla y después se convierte otra vez con otro perfil. Cada paso por un espacio más estrecho descarta información que no vuelve. Guarda siempre el original en RGB y convierte una sola vez, al final, desde una copia.
+### Idioma
 
-Los perfiles tienen límites. Un monitor sin calibrar miente aunque el perfil de salida sea correcto. Una **prueba en pantalla**, que simula el papel dentro del programa, orienta sobre qué tonos cambiarán, pero sigue siendo luz emitida: no reproduce el brillo, la textura ni el reflejo del laminado.
+El paquete `babel` con la opción del español cambia los nombres automáticos, como «Capítulo», «Índice» o «Figura», y aplica la partición de palabras correcta. También introduce convenciones que pueden sorprender, como ciertas abreviaturas con signos o la forma de nombrar las tablas. La documentación del módulo para español explica cómo activar o desactivar cada una. Si un signo se comporta de forma extraña, mira allí antes de culpar a tu código.
 
-### Colores directos
+Declarar el idioma afecta a la composición: con las reglas de otro idioma, las palabras se cortan mal al final de línea.
 
-Un **color directo**, también llamado plano o *spot*, es una tinta preparada antes de imprimir, con un tono determinado, que se aplica con su propia plancha. Pantone es el nombre comercial de una empresa cuyos muestrarios son muy usados para identificar esos tonos; no es el único sistema y sus condiciones de licencia y disponibilidad son comerciales, cambian, no se consultaron para esta versión y debes revisarlas anotando la fecha.
+### Estructura y listas
 
-¿Qué ganas? Consistencia: el azul sale de una tinta, no de la coincidencia de cuatro tramas. Acceso a tonos que la cuatricromía no alcanza, incluidos algunos muy intensos, metalizados o fluorescentes. Y limpieza: un texto pequeño en color directo es un solo golpe de tinta, sin el riesgo de que cuatro planchas queden desalineadas y aparezca un halo.
+Las órdenes de sección forman la jerarquía: `\chapter`, `\section`, `\subsection`. La numeración y el índice salen solos. No numeres a mano ni escribas «2.1» delante del título.
 
-¿Qué pagas? Una tinta más significa, en offset, otra plancha y otro cuerpo de impresión o una pasada adicional. En tiradas cortas ese costo de preparación pesa mucho. Muchas máquinas digitales, además, no aplican tintas directas: simulan el tono con sus propias tintas o tóneres, y la palabra «Pantone» en tu archivo no garantiza nada. Hay que preguntar.
+```latex
+\section{Antes de medir}
+Necesitarás:
+\begin{itemize}
+  \item una regla;
+  \item un cronómetro;
+  \item paciencia.
+\end{itemize}
 
-El mismo código de tinta se ve distinto según el papel. Por eso los muestrarios distinguen versiones para papel estucado y sin estucar, identificadas con letras como C y U. Elegir el color mirando la muestra estucada e imprimir sobre papel absorbente es un contraejemplo clásico de promesa mal hecha.
+\begin{enumerate}
+  \item Marca la altura.
+  \item Suelta sin empujar.
+\end{enumerate}
+```
 
-Los muestrarios físicos envejecen: la exposición a la luz y el uso alteran el tono. Un abanico viejo y manoseado no es una referencia fiable. Las equivalencias CMYK que muestran los programas para un color directo son aproximaciones calculadas para ciertas condiciones; cuando el directo está fuera de la gama de cuatro tintas, la «equivalencia» es solo lo más parecido posible.
+Los párrafos se separan con una línea en blanco, como en Markdown. No uses la orden de salto de línea para separar párrafos: produce espacios raros y confunde la composición.
 
-![Cuatro situaciones que cruzan si el libro lleva imágenes a todo color y si exige un tono exacto, con la solución que suele convenir](../../../assets/diagramas/clases/25-09-3.svg)
+### Comillas, rayas y otros detalles del texto
 
-La matriz resume la decisión. Lo que sostiene es que la tinta directa se justifica por una necesidad de tono, no por prestigio, y que las fotografías a todo color obligan a la cuatricromía aunque además añadas un directo. No vale sin consultar la tecnología de impresión: en digital la columna de «directo» puede no existir, y en una tirada larga de offset el costo adicional por ejemplar puede volverse pequeño.
+El texto corriente también tiene sus reglas. Las comillas del teclado no se convierten solas en comillas de apertura y cierre en todos los motores; conviene escribir los caracteres que quieres o usar un paquete que las gestione, como `csquotes`, que además permite cambiar de estilo en todo el documento. En español son habituales las comillas angulares en libros, con las inglesas para las citas dentro de citas, aunque las normas de cada editorial pueden pedir otra cosa.
 
-### Negro no es un solo negro
+Los guiones son tres signos distintos. El corto une palabras; el mediano suele marcar intervalos de números; la raya abre diálogos e incisos. En la fuente puedes escribir uno, dos o tres guiones seguidos, o directamente el carácter. Escribir el carácter deja la fuente más clara para quien la revise.
 
-El texto corrido se imprime normalmente solo con la tinta negra: 0, 0, 0, 100. Es nítido y no depende de que varias planchas coincidan. Un error grave y habitual es que el texto de un interior llegue a la imprenta compuesto por las cuatro tintas, porque se creó como negro RGB y se convirtió. A la vista en pantalla no se nota; en papel aparecen bordes coloreados y, en muchos servicios, el interior se cobra o se procesa como color.
+El espacio duro, que se escribe con la tilde, merece un hábito: úsalo entre un número y su unidad cuando no lo resuelva un paquete, entre la abreviatura y lo abreviado, y antes de una referencia. Evita que un «2» quede al final de línea y los «metros» al principio de la siguiente.
 
-En cambio, una mancha grande de solo negro puede verse gris oscuro y poco densa. Para superficies amplias, como el fondo de una cubierta, se usa a veces un **negro enriquecido**, que añade al 100 de negro ciertos porcentajes de las otras tintas. Los valores recomendados varían según imprenta y papel: pídelos. Nunca uses el negro enriquecido en letra pequeña o filetes finos.
+Para resaltar, la orden de énfasis alterna la cursiva según el contexto: dentro de un párrafo ya en cursiva, el énfasis vuelve a redonda. Es un buen ejemplo de marca que declara función y no forma. Reserva la negrita para lo que de verdad funciona como señal de búsqueda, como un término definido.
 
-Existe además el llamado **negro de registro**, 100 en las cuatro tintas, reservado para las marcas que sirven para alinear planchas. Usarlo en un diseño deposita un exceso de tinta que puede no secar.
+### Matemáticas
 
-### Cobertura total de tinta
+Las fórmulas dentro del texto van entre signos de dólar; las destacadas y numeradas, en entornos. El paquete `amsmath` amplía las posibilidades.
 
-Si sumas los porcentajes de las cuatro tintas en un punto obtienes la **cobertura total**. El máximo matemático es 400. Ningún papel trabaja bien con eso: la tinta tarda en secar, se transfiere al pliego de encima o satura las sombras. Cada condición de impresión fija un límite, habitualmente más alto en estucados que en papeles sin estucar. El número concreto pídeselo a la imprenta. Un perfil de salida correcto ya limita la cobertura al convertir imágenes, pero no corrige los colores que definiste a mano en el programa de diseño.
+```latex
+La velocidad crece de forma proporcional al tiempo, $v = g t$.
 
-### Sobreimpresión y calado
+\begin{equation}
+  h = \frac{1}{2} g t^{2}
+  \label{eq:caida}
+\end{equation}
+```
 
-Cuando un objeto está encima de otro, hay dos posibilidades. Lo normal es que se **cale**: en la plancha de abajo se deja un hueco para que las tintas no se mezclen. La alternativa es que **sobreimprima**: una tinta se deposita encima de la otra. El texto negro pequeño suele sobreimprimirse, para que un leve desajuste no deje una rendija blanca. En cambio, un objeto claro marcado por error como sobreimpresión puede desaparecer o cambiar de color al imprimir, aunque en tu pantalla se vea perfecto. La mayoría de los programas profesionales tiene una vista de salida o de separaciones que simula ambas cosas. Aprende a activarla.
+Para varias ecuaciones alineadas se usa el entorno `align`, marcando con un ampersand el punto de alineación. Las letras en modo matemático salen en cursiva porque representan variables. Las unidades y los nombres de funciones no son variables y deben ir en redonda; hay órdenes y paquetes dedicados a escribir magnitudes con unidades de forma coherente.
 
-### Del archivo al ejemplar
+Un detalle del español: con la configuración de idioma, el separador decimal en las fórmulas puede convertirse de punto a coma. Decide qué convención sigue tu libro, mira cómo la controla el paquete de idioma y revísalo en el PDF.
 
-![Recorrido de un color desde el archivo original hasta el ejemplar impreso, con las conversiones y comprobaciones intermedias](../../../assets/diagramas/clases/25-09-2.svg)
+El contenido físico de este ejemplo es simplificado: la relación supone que no hay resistencia del aire. Un libro para alumnos debe decir sus supuestos.
 
-El flujo muestra dónde puedes intervenir. La conclusión es que la conversión es una decisión con momento y responsable, no algo que «pasa solo», y que la prueba es el único paso donde alguien ve el resultado antes de gastar toda la tirada. El esquema deja de valer en impresión a una tinta, donde el problema se reduce a cómo pasan los colores a grises, y en servicios automatizados que no ofrecen prueba de color: allí tu prueba es un ejemplar de muestra, con las variaciones que ese servicio tenga de una máquina a otra.
+### Teoremas, ejercicios y cajas propias
 
-### Cuando el interior va en negro
+Un libro didáctico repite estructuras: definiciones, ejemplos, ejercicios, soluciones. LaTeX permite declarar entornos numerados para cada una. Con el paquete `amsthm`, una línea en el preámbulo crea un entorno «ejercicio» que numera solo y se puede etiquetar y citar.
 
-Muchos libros llevan cubierta en color e interior a una tinta. Las ilustraciones en color se convertirán a escala de grises, y dos colores muy distintos, un rojo y un verde de igual luminosidad, pueden volverse el mismo gris. Un gráfico que dependía del color queda mudo. La solución es editorial antes que técnica: usar diferencias de claridad, tramas, etiquetas directas o símbolos. Esto ayuda además a lectores con dificultades para distinguir colores, que son una parte real del público aunque no lo digan.
+```latex
+\theoremstyle{definition}
+\newtheorem{ejercicio}{Ejercicio}[chapter]
 
-### Color y lectura
+\begin{ejercicio}
+  \label{ej:balcon}
+  Estima la altura de un balcón a partir del tiempo de caída.
+\end{ejercicio}
+```
 
-La cuatricromía no cambia lo que aprendiste sobre contraste. Un título naranja sobre azul puede vibrar en pantalla y perderse impreso si ambos se oscurecen y sus luminosidades se acercan. Antes de enamorarte de una pareja de colores, mírala en escala de grises. Si el título desaparece, depende solo del tono y conviene separar más la claridad.
+El argumento entre corchetes final hace que la numeración reinicie en cada capítulo. La ganancia es la misma que con las ecuaciones: insertas un ejercicio nuevo y todos se renumeran, con sus remisiones.
 
-### Cómo hablar del color con un autor
+Las soluciones plantean una decisión editorial antes que técnica. Pueden ir tras cada ejercicio, al final del libro o en un solucionario aparte para el profesorado. Existen paquetes que recogen las soluciones escritas junto a cada enunciado y las imprimen donde les digas, o no las imprimen. Si el libro del alumno y el del docente salen de la misma fuente, asegúrate de revisar el PDF del alumno buscando soluciones filtradas. Es el tipo de fallo que no perdona.
 
-Buena parte del oficio aquí es de conversación. Promete procedimientos, no resultados idénticos. «Vamos a acercarnos a ese azul, te mostraré una prueba y aprobarás sobre ella» es una frase que puedes cumplir. «Saldrá igual que en tu teléfono» no lo es. Deja por escrito sobre qué objeto se aprobó el color, con fecha, y conserva ese objeto protegido de la luz. Cuando haya una reimpresión, será tu referencia, y aun así conviene advertir que pueden existir diferencias entre tiradas dentro de una tolerancia que se acuerda con la imprenta.
+No conviertas todo en caja. Marcos de colores, fondos y filetes pueden ayudar a encontrar un ejemplo, y en exceso compiten entre sí. Además, si la distinción depende solo del color, se pierde en una impresión en blanco y negro y para quien no percibe ese color. Acompáñala siempre de un rótulo en palabras.
+
+### Etiquetas y referencias cruzadas
+
+Aquí está la razón de peso. Pones una etiqueta con un nombre en lo que quieras citar y la llamas después.
+
+```latex
+Como muestra la ecuación~\eqref{eq:caida}, la altura crece
+con el cuadrado del tiempo. Véase la figura~\ref{fig:montaje}
+en la página~\pageref{fig:montaje}.
+```
+
+La tilde produce un espacio que no permite separar la palabra del número al final de línea. Nombra las etiquetas con un prefijo que indique el tipo, como `eq:`, `fig:` o `sec:`; tus referencias serán legibles.
+
+La etiqueta de una figura o tabla debe ir después de su pie, porque el número se asigna al crear el pie. Si la pones antes, la referencia mostrará otro número, a menudo el de la sección, y nadie te avisará.
+
+### Figuras y tablas flotantes
+
+Una figura en LaTeX suele ser un flotante: un elemento que el sistema puede mover para no dejar huecos.
+
+```latex
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.7\linewidth]{imagenes/montaje}
+  \caption{Montaje para medir tiempos de caída.}
+  \label{fig:montaje}
+\end{figure}
+```
+
+Las letras entre corchetes indican preferencias: arriba, abajo, página de flotantes. Al principio desespera que la figura no quede «aquí». La solución sensata es no escribir «la figura de abajo», sino referirse a ella por número, y dejar los ajustes finos para el final, cuando el texto ya no cambie.
+
+Las tablas usan el entorno `tabular`, donde una letra por columna indica la alineación, el ampersand separa celdas y la doble barra invertida termina la fila. El paquete `booktabs` ofrece filetes horizontales limpios. Las tablas complejas son de lo más trabajoso del sistema.
+
+### Bibliografía
+
+Los datos de las obras se guardan en un archivo aparte, con una entrada por obra y una clave.
+
+```bibtex
+@book{iturbe2011,
+  author    = {Iturbe, Ramona},
+  title     = {Medir en el aula},
+  publisher = {Ediciones del Patio},
+  year      = {2011}
+}
+```
+
+La obra es inventada. En el texto se cita por su clave con `\cite` o con las variantes que ofrezca tu paquete. Hoy un camino habitual es el paquete `biblatex` con el programa `biber`; otro, más antiguo y aún exigido por muchas revistas y editoriales, es `BibTeX` con estilos propios. Usa el que te pidan.
+
+El estilo de citas se elige en el preámbulo y se aplica a todas. Los datos, en cambio, los pones tú y el sistema no comprueba que sean ciertos. Verifica cada entrada contra la obra, especialmente las copiadas de catálogos automáticos o generadas por asistentes, que pueden inventar referencias verosímiles.
+
+### Índice analítico
+
+El índice de materias es distinto del índice de contenido. No sale de los encabezados: lo decides tú marcando en el texto los lugares que trata cada concepto. En LaTeX se usa la orden de índice junto a la palabra, y un paquete como `imakeidx` genera la lista con sus páginas.
+
+La parte difícil no es la orden, sino el criterio. Un índice que recoge cada aparición de «velocidad» no sirve; el lector quiere las páginas donde se explica. Decide la forma de las entradas (singular o plural, sustantivo antes que verbo), agrupa las subentradas y revisa los sinónimos para que quien busque «rapidez» llegue al mismo sitio. Marcar al escribir ayuda, pero la revisión final se hace con el texto cerrado y leyendo el índice como lo leería un alumno perdido. Las páginas se actualizan solas; las decisiones, no.
+
+### Varias compilaciones y el registro
+
+![Secuencia de cinco pasos: escribir la fuente, compilar, generar bibliografía, volver a compilar para fijar referencias y revisar el PDF y el registro](../../../assets/diagramas/clases/25-09-1.svg)
+
+El diagrama explica un comportamiento que desconcierta: la primera vez, las referencias aparecen como signos de interrogación. En la primera pasada el sistema anota dónde quedó cada etiqueta; en la siguiente usa esas notas. La bibliografía requiere además ejecutar su programa entre medias. Herramientas como `latexmk` repiten las pasadas necesarias automáticamente. La figura no incluye índices analíticos ni glosarios, que añaden sus propios pasos.
+
+Cada compilación genera un registro, un archivo con todo lo que pasó. Distingue dos niveles. Los errores detienen o dañan la salida: una orden desconocida, una llave sin cerrar, un entorno mal terminado. Los avisos permiten terminar: referencias sin definir, etiquetas duplicadas, cajas que sobresalen.
+
+Ante un error, lee el primero, no el último, porque los siguientes suelen ser consecuencia. El mensaje da un número de línea; el fallo puede estar un poco antes. Si no lo encuentras, comenta la mitad del documento y compila: así acotas dónde está. Es una búsqueda por mitades y funciona siempre que el error sea local.
+
+El aviso de caja demasiado llena significa que una línea se sale del margen porque no hubo forma aceptable de partirla. En pantalla apenas se nota; en papel se ve. Se arregla reescribiendo la frase, indicando dónde puede partirse una palabra o permitiendo más flexibilidad. Hazlo al final, cuando el texto esté cerrado.
+
+### Proyectos grandes
+
+Un libro se divide en archivos: uno principal con el preámbulo y uno por capítulo, incluidos con `\include` o `\input`. Reúne tus órdenes propias en el preámbulo o en un archivo de estilo.
+
+Las órdenes propias son el equivalente de los estilos de carácter. Si defines una orden para los términos nuevos, puedes cambiar su aspecto en un solo lugar y usarla después para alimentar el índice.
+
+```latex
+\newcommand{\termino}[1]{\textbf{#1}\index{#1}}
+```
+
+Nombra por función, no por apariencia. Una orden llamada «azulgrande» dejará de tener sentido el día que sea roja.
+
+Guarda la fuente, las imágenes y la bibliografía juntas. Los archivos auxiliares que genera la compilación pueden borrarse y recrearse; no los trates como parte del original. Esto hace que un proyecto LaTeX se lleve muy bien con el control de versiones, que verás en la clase siguiente.
+
+### Seguridad y accesibilidad
+
+Un documento LaTeX es en cierta medida un programa. Algunas configuraciones permiten que durante la compilación se ejecuten órdenes del sistema. No actives esa posibilidad para archivos que no entiendes y ten cuidado con proyectos descargados.
+
+La accesibilidad es un punto débil histórico: un PDF de LaTeX puede verse impecable y carecer de la estructura que necesita un lector de pantalla, y las fórmulas son especialmente difíciles. El proyecto LaTeX trabaja en la producción de PDF etiquetado y la situación cambia. Si tu material debe ser accesible, comprueba qué admite la versión que usas, prueba con las herramientas reales y considera ofrecer además una versión HTML. Que compile no dice nada sobre si se puede leer con apoyo técnico.
+
+### Entregar a otros
+
+Antes de enviar tu trabajo, pregunta qué espera recibir la otra parte. Puede ser solo el PDF, la fuente completa o un formato de procesador. Si es la fuente, envía una carpeta que compile desde cero en otro equipo: archivo principal, capítulos, imágenes, bibliografía, tus archivos de estilo y una nota con el motor y la orden. Pruébalo tú mismo copiando la carpeta a un lugar nuevo, porque es frecuente que dependa de un archivo que solo está en tu ordenador.
+
+Si usaste una fuente tipográfica del sistema, el destinatario quizá no la tenga y su copia saldrá distinta o no compilará. Indica cuál es y comprueba su licencia antes de enviarla. Si la otra parte solo lee PDF y anota sobre él, acuerda que las correcciones se hacen en tu fuente y que cada ronda lleva fecha.
+
+Revisa además lo que viaja sin querer. Los comentarios con porcentaje pueden contener notas sobre personas, versiones descartadas o soluciones. Limpiarlos antes de entregar es parte del trabajo.
+
+### Cuándo conviene y cuándo no
+
+![Cuatro cuadrantes que cruzan mucha o poca complejidad estructural con equipo que domina o no domina LaTeX](../../../assets/diagramas/clases/25-09-3.svg)
+
+La matriz resume la decisión. La estructura incluye fórmulas, referencias, índices y bibliografía. El dominio incluye a todos los que deban tocar la fuente. Los cuadrantes son tendencias, no reglas: una editorial puede exigir su propia plantilla y eso decide por ti, o prohibirla porque maqueta en otra herramienta.
+
+LaTeX es excesivo para una novela sencilla si nadie lo conoce. También complica la corrección con personas que solo usan procesador: la conversión de ida y vuelta es imperfecta. Para libros muy visuales, con composición página a página, una herramienta de autoedición resulta más natural.
+
+### Cómo aprender sin ahogarse
+
+La curva de aprendizaje se suaviza si no intentas aprenderlo todo antes de escribir. Empieza por un documento que compile y añade una cosa cada vez, compilando después de cada una. Cuando algo falle, sabrás que la causa está en lo último que tocaste. Guarda una copia del último estado que funcionaba antes de probar un paquete nuevo.
+
+Lleva un cuaderno propio con los fragmentos que ya entiendes: cómo insertar una figura, cómo citar, cómo escribir una magnitud. Será tu referencia más útil, porque está adaptado a tu libro. Cuando busques ayuda, prefiere la documentación del paquete a un fragmento sin fecha: se abre desde la distribución o desde el archivo oficial de paquetes y explica las opciones de la versión que tienes.
+
+Si el proyecto tiene plazo, reserva el aprendizaje antes y no durante. Componer un capítulo de prueba con todos los elementos difíciles, como una tabla ancha, una ecuación larga y una figura grande, muestra en una semana los problemas que de otro modo aparecerían en el último mes.
+
+Ese capítulo de prueba sirve además para hablar con quien vaya a imprimir o a publicar. Con páginas reales delante es más fácil preguntar por márgenes, tamaños y fuentes, y corregir el rumbo cuando todavía cuesta poco. Apunta las respuestas y su fecha en la bitácora, junto con lo que quede pendiente de confirmar.
 
 ## Ejemplo guiado
 
-El caso es ficticio. Ramiro escribe la primera petición del autor tal como llegó:
+El material es ficticio y simplificado.
 
-> «Quiero la tapa de *Luz de estero* con el azul de mi pantalla, bien encendido, y el nombre en naranja, que grite. Ah, y que no se vea opaco».
+### El cuaderno que se descuadraba
 
-**Paso 1. Traducir el deseo a requisitos.** Ramiro pregunta qué es lo esencial: ¿el tono exacto del azul, la intensidad general o que el título se lea desde lejos? El autor responde que lo que más le importa es que la tapa «no parezca apagada» y que el título destaque. Eso cambia el problema: no hay un color corporativo que respetar, sino un efecto que lograr.
+Hermelinda tiene en su procesador este fragmento:
 
-**Paso 2. Anotar el origen.** El azul del boceto está en sRGB, 0, 82, 255. El naranja, 255, 110, 0. Ramiro anota que son valores de diseño, no de imprenta.
+```text
+Ecuación 1: h = 1/2 g t2
+Como vimos en la ecuación 1 (pág. 3), ...
+Figura 1. Montaje
+```
 
-**Paso 3. Preguntar condiciones.** La imprenta, inventada para el ejemplo, contesta que la cubierta irá en cartulina estucada a una cara, impresa en digital, con laminado, y que entreguen con un perfil concreto que le indican. No admite tintas directas en esa máquina.
+Al insertar una ecuación anterior, el texto sigue diciendo «ecuación 1» y el exponente está escrito como un dos normal. Lo pasa a LaTeX:
 
-**Paso 4. Simular.** Ramiro activa la prueba en pantalla con ese perfil. El azul baja de intensidad y vira un poco hacia el violeta; el naranja se apaga menos, pero pierde luminosidad. Los valores CMYK que propone el programa en su simulación son, para este ejemplo, cercanos a 90, 65, 0, 0 el azul y 0, 65, 95, 0 el naranja. No son universales: con otro perfil saldrían otros.
+```latex
+\chapter{Caída}
+\label{sec:caida}
 
-**Paso 5. Explorar el directo.** Busca en un muestrario un azul y un naranja cercanos al boceto. Como la máquina no los admite, la columna sirve para entender la distancia entre el deseo y lo posible, y para presupuestar una alternativa en offset que el autor descarta por costo.
+Si despreciamos la resistencia del aire, la altura recorrida
+desde el reposo es
+\begin{equation}
+  h = \frac{1}{2} g t^{2}
+  \label{eq:caida}
+\end{equation}
 
-**Paso 6. Rediseñar en vez de resignarse.** En lugar de perseguir el azul imposible, oscurece deliberadamente el fondo hasta un azul profundo que la máquina reproduce con seguridad y aclara el naranja. El contraste de claridad aumenta: en la vista en grises el título ahora se distingue mucho mejor. La tapa «grita» por contraste, no por saturación.
+Con la ecuación~\eqref{eq:caida} (página~\pageref{eq:caida})
+puedes estimar la altura de un balcón, como propone
+\cite{iturbe2011}.
+```
 
-**Paso 7. Probar.** Pide un ejemplar de prueba. Lo mira junto a la ventana y bajo la luz de la librería donde será la presentación.
+Compila una vez y ve interrogaciones donde esperaba números. No se alarma: compila de nuevo, ejecuta el programa de bibliografía y vuelve a compilar. Aparecen «1.1», la página y la cita.
 
-La tabla que entrega queda así, en versión antes y después:
+Luego inserta antes una ecuación de velocidad media. Compila. La antigua pasa a ser «1.2» y la frase se actualiza sola.
 
-| Uso | RGB del boceto | CMYK propuesto | Directo de referencia | Observación |
-| --- | --- | --- | --- | --- |
-| Fondo, versión 1 | 0, 82, 255 | 90, 65, 0, 0 | Azul intenso cercano | Más apagado y algo violáceo en simulación |
-| Fondo, versión 2 | 20, 45, 120 | 100, 85, 25, 10 | No necesario | Estable; la prueba coincide razonablemente |
-| Título, versión 1 | 255, 110, 0 | 0, 65, 95, 0 | Naranja vivo cercano | Pierde luminosidad; se confunde en grises |
-| Título, versión 2 | 255, 165, 60 | 0, 40, 80, 0 | No necesario | Buen contraste con el fondo oscuro |
+### Un error y su diagnóstico
 
-Y la nota al autor:
+Al añadir un ejercicio, el registro muestra un error que menciona un signo de dólar ausente, en la línea de esta frase: «usa la variable t_caida». El guion bajo solo tiene sentido en modo matemático. Puede escribirlo literalmente con la barra invertida delante, o escribir la variable como fórmula con un subíndice. Elige la fórmula, porque es una variable. Anota en su lista personal: «guion bajo en texto: escapar o entrar en modo matemático».
 
-> «El azul de tu pantalla no se puede imprimir con este sistema. Te propongo un azul más profundo y un naranja más claro. En la prueba el título se lee desde tres pasos. Si quieres el tono original, hay que pasar a otra tecnología con una tinta aparte, y te doy ese presupuesto por separado. Aprobamos sobre el ejemplar de prueba, no sobre la pantalla».
+Antes de repartir el PDF, abre las páginas, sigue dos enlaces del índice, busca signos de interrogación y revisa el registro en busca de cajas llenas. Encuentra una fórmula larga que sobresale y la parte en dos líneas alineadas. Prueba también a copiar una frase del PDF y pegarla en un editor, para ver si las tildes y las ligaduras se recuperan bien.
 
-Observa que Ramiro no culpa a la imprenta ni esconde el cambio. Explica la causa, ofrece una solución, pone precio a la alternativa y fija el objeto de aprobación.
+### Antes y después de la red de referencias
 
-### Segundo caso: el logotipo de la asociación
+Haz la cuenta del cambio. Antes, Hermelinda debía releer el cuaderno entero cada vez que insertaba un elemento, buscando números que ya no correspondían; y como la revisión era aburrida, a veces la saltaba. Después, la numeración es una consecuencia de la estructura y la revisión se concentra en lo que el sistema no puede saber: si la frase remite a la ecuación correcta. Una etiqueta equivocada compila sin queja y manda al alumno a otro sitio. La automatización quita los errores de conteo, no los de intención.
 
-También inventado. Una asociación de vecinos publica un folleto y exige su verde institucional. El manual de identidad entrega un color directo y «su equivalente» en CMYK. Al imprimir en digital, el equivalente sale amarillento. Ramiro no discute el manual: imprime una tira con cinco variaciones del verde, cambiando en pasos pequeños el amarillo y el cian, sobre el papel definitivo. La asociación elige una mirando la tira, y se anota: «verde para este papel y esta máquina», con fecha. La equivalencia oficial era un punto de partida, no una verdad.
+También cambió el reparto de dificultades. Lo que antes era sencillo, como mover un dibujo un poco a la izquierda, ahora exige aprender algo. Hermelinda decide no pelear con la posición de las figuras hasta la última semana y anotar en la bitácora cualquier ajuste manual, para poder deshacerlo si el texto vuelve a cambiar.
+
+Su colega de departamento, también ficticia, no conoce el sistema y debe corregir los ejercicios. Acuerdan que ella anote sobre el PDF y que Hermelinda integre. Es más lento para una y posible para las dos, y queda escrito en la primera página de la bitácora.
 
 ## Práctica
 
-**Materiales.** Un programa de diseño o de imagen que permita ver valores RGB y CMYK y simular un perfil; si no dispones de uno de pago, hay alternativas libres con funciones parciales, y debes comprobar cuáles ofrece la que uses. Una impresora cualquiera. Un libro o revista a color, una lupa y, si consigues uno prestado, un muestrario de tintas.
+**Materiales:** una distribución LaTeX instalada desde su fuente oficial o un editor en línea (anota cuál y la fecha), un editor de texto, una imagen propia y dos obras reales que puedas tener delante para sus datos bibliográficos.
 
-**Tiempo estimado.** Unas dos horas.
+**Tiempo orientativo:** tres a cuatro horas la primera vez.
 
-**Paso 1 (15 minutos).** Mira con lupa tres zonas de un impreso a color: un tono de piel, un azul del cielo y un negro grande. Anota qué puntos ves y de qué colores.
+1. **Documento mínimo (30 minutos).** Compila el ejemplo de este apartado sin cambios. Si no compila, resuelve eso antes de seguir.
+2. **Estructura (30 minutos).** Añade dos capítulos o secciones, una lista y un índice.
+3. **Fórmulas (30 minutos).** Dos ecuaciones numeradas y una en línea.
+4. **Referencias (30 minutos).** Una figura con pie y etiqueta; tres referencias cruzadas, una con página.
+5. **Bibliografía (45 minutos).** Base con dos obras reales verificadas y dos citas.
+6. **Romper a propósito (20 minutos).** Quita una llave y un cierre de entorno; lee los mensajes y anota qué decían.
+7. **Revisión (20 minutos).** Busca avisos en el registro y prueba el PDF.
 
-**Paso 2 (20 minutos).** Elige tres colores para una cubierta ficticia tuya: uno muy saturado, uno medio y uno oscuro. Anota sus valores RGB y el espacio en que están.
-
-**Paso 3 (25 minutos).** Simula la salida con dos perfiles distintos, uno para estucado y otro para sin estucar. Registra los valores CMYK resultantes y describe con palabras el cambio: más oscuro, menos vivo, vira hacia otro tono.
-
-**Paso 4 (20 minutos).** Si tienes muestrario, busca el directo más cercano a cada color. Si no, escribe en la columna «pendiente de muestrario» y explica qué preguntarías. No copies un código de una web y lo des por bueno.
-
-**Paso 5 (20 minutos).** Imprime los tres colores y míralos bajo dos iluminaciones. Recuerda que tu impresora doméstica no representa la imprenta; sirve solo para entrenar la observación.
-
-**Paso 6 (20 minutos).** Redacta una nota de cinco líneas para un autor imaginario explicando qué cambiará y cómo se aprobará.
-
-**Entregables.** `color-tres-sistemas`, una tabla con columnas de uso, RGB con espacio declarado, CMYK con perfil declarado, directo o pendiente, observación y condición de luz; y `nota-al-autor`.
+**Entregables:** «cuaderno.tex», «obras.bib», carpeta «imagenes», «cuaderno.pdf» y «bitacora.md» con motor, versión, orden de compilación y errores provocados con su solución.
 
 ## Ejercicios
 
-**Ejercicio 1. Aditiva o sustractiva.** Explica qué pasa al combinar rojo y verde en una pantalla y al superponer magenta y amarillo en papel. *Criterio de aceptación:* nombras el resultado y el mecanismo de cada caso. *Solución comentada:* en pantalla, rojo y verde suman luz y se percibe amarillo; en papel, magenta quita verde y amarillo quita azul, queda sobre todo rojo.
+**1. Identificar capas.** En tu preámbulo, di de cada línea si elige clase, añade un paquete o define algo tuyo. *Criterio de aceptación:* todas clasificadas y con su efecto en una frase. *Pista:* comenta una línea y mira qué cambia o qué falla.
 
-**Ejercicio 2. Cobertura.** Calcula la cobertura total de 70, 60, 60, 100 y de 40, 30, 30, 100, y di qué preguntarías antes de usar cualquiera como fondo. *Criterio:* sumas correctas y una pregunta sobre el límite de esa condición de impresión. *Solución:* 290 y 200; el límite lo fija la imprenta según papel y proceso.
+**2. Mover sin romper.** Cambia el orden de dos secciones que se referencian. *Criterio:* tras compilar, todas las remisiones son correctas sin editar números. *Solución comentada:* si alguna no cambia, estaba escrita a mano.
 
-**Ejercicio 3. El gris traidor.** Convierte a grises un gráfico de tres líneas diferenciadas solo por color. *Criterio:* rediseñas para que se distinga sin color, con al menos dos recursos. *Pista:* trazo continuo, discontinuo y etiquetas junto a cada línea.
+**3. Etiqueta mal colocada.** Pon la etiqueta antes del pie y observa. *Criterio:* explicas qué número salió y por qué. *Pista:* el número de figura se genera con el pie.
 
-**Ejercicio 4. Encuentra el riesgo.** Un archivo tiene texto de 8 puntos en cuatro tintas, un fondo en negro de registro y un logotipo blanco marcado como sobreimpresión. *Criterio:* identificas el efecto probable de cada error y su corrección. *Pista:* ¿qué tinta blanca hay en cuatricromía?
+**4. Signos especiales.** Escribe una frase con porcentaje, ampersand, almohadilla y guion bajo literales. *Criterio:* el PDF los muestra todos. *Solución:* precédelos de barra invertida.
 
-**Ejercicio 5. ¿Directo o no?** Un cuaderno sin fotografías lleva dos colores de marca y una tirada larga en offset. Argumenta si usarías dos directas. *Criterio:* consideras costo de preparación, consistencia, tirada y alternativa en cuatricromía, y señalas qué dato de cotización falta.
+**5. Orden propia.** Define una orden para términos nuevos y úsala tres veces; cambia su aspecto. *Criterio:* un solo cambio modifica los tres. *Pista:* nómbrala por lo que significa.
 
-**Ejercicio 6. Reimpresión.** Seis meses después, la segunda tirada se ve algo distinta. Redacta las preguntas que harías antes de reclamar. *Criterio:* preguntas por referencia aprobada, papel, máquina, perfil, archivo usado, luz de comparación y tolerancia pactada.
+**6. Informe de decisión.** Recomienda o descarta LaTeX para un poemario y para un manual de estadística, considerando quién corregirá. *Criterio:* cada recomendación cita estructura, personas y formato de entrega. *Solución comentada:* el manual es buen candidato si el equipo lo maneja; el poemario rara vez lo necesita, salvo que el autor ya lo domine.
+
+### Segundo caso: el solucionario filtrado
+
+Antes de imprimir, Hermelinda hace una prueba que le sugiere su colega. Genera el cuaderno del alumnado y busca en el PDF tres respuestas que conoce de memoria. Encuentra una. La había escrito dentro del enunciado, entre paréntesis, «para acordarse», y no en el entorno de soluciones que se oculta.
+
+El arreglo tiene dos partes. La primera es inmediata: sacar la respuesta del enunciado. La segunda evita la repetición: acuerda consigo misma que toda nota privada va como comentario o dentro del entorno previsto, nunca mezclada con el texto, y añade a su lista de revisión la búsqueda de respuestas en el PDF del alumno. También comprueba el índice, porque un título de ejercicio demasiado explícito puede delatar la solución.
+
+El sistema hizo exactamente lo que le pidió. Ningún aviso del registro podía señalar el problema, porque no había nada mal formado. Las pruebas que importan a un lector las tienes que diseñar tú.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
-| --- | --- | --- |
-| Colores apagados respecto de la pantalla | Tonos fuera de la gama de impresión | Simular con el perfil de destino y avisar antes |
-| Texto del interior con halos de color | Negro compuesto por cuatro tintas | Definirlo solo en el canal negro y revisar separaciones |
-| Fondo negro grisáceo | Solo tinta negra en una mancha grande | Usar el negro enriquecido que indique la imprenta |
-| Pliegos manchados | Cobertura total excesiva | Respetar el límite del proceso |
-| Un elemento desaparece | Sobreimpresión activada en un objeto claro | Revisar en vista de salida y quitarla |
-| Imagen sin detalle en sombras | Conversión repetida o papel absorbente no previsto | Partir del original RGB y usar el perfil correcto |
-| El directo sale distinto | Muestrario de otro papel o máquina que lo simula | Confirmar tecnología y aprobar en el soporte real |
+|---|---|---|
+| Referencias con interrogaciones | Falta recompilar o la etiqueta no existe | Compilar de nuevo y revisar el nombre |
+| Texto que desaparece en una línea | Porcentaje sin escapar | Poner barra invertida delante |
+| Error sobre signo matemático | Guion bajo o acento circunflejo en texto | Escapar o usar modo matemático |
+| Número de figura equivocado | Etiqueta antes del pie | Colocarla después |
+| Línea fuera del margen | No se encontró partición válida | Reescribir o indicar puntos de corte al final |
+| Palabras mal partidas | Idioma no declarado | Configurar el español |
+| Preámbulo inmanejable | Parches copiados sin entender | Volver a una plantilla sencilla y añadir de a uno |
 
-El error más costoso es aprobar un color en pantalla. No porque las pantallas sean malas, sino porque muestran otra cosa. El segundo es tratar las equivalencias entre sistemas como si fueran una tabla de conversión de unidades. Convertir metros a centímetros no pierde nada; convertir un color entre sistemas sí puede perder.
+El error más costoso es adoptar LaTeX con el plazo encima. La curva de aprendizaje es real y la primera semana es la peor. El segundo es copiar fragmentos de foros sin saber qué hacen: funcionan hasta que chocan entre sí. El tercero es confiar en una bibliografía no verificada porque «ha salido bien formateada».
 
 ## Autoevaluación
 
-**1. ¿Por qué RGB aclara al sumar y CMYK oscurece?**
+**1. ¿Qué diferencia hay entre TeX y LaTeX?**
 
 <details><summary>Respuesta</summary>
 
-Porque en RGB cada canal añade luz emitida, mientras que en CMYK cada tinta absorbe parte de la luz que rebota en el papel. Más tinta significa menos luz de vuelta.
+TeX es el sistema de composición de base. LaTeX es un conjunto de órdenes de nivel más alto construido sobre él, orientado a la estructura del documento.
 
 </details>
 
-**2. ¿Qué significa que un color está fuera de gama?**
+**2. ¿Por qué a veces hay que compilar varias veces?**
 
 <details><summary>Respuesta</summary>
 
-Que el proceso de destino no puede reproducirlo y habrá que sustituirlo por uno cercano. La apariencia cambiará.
+Porque los números de página y de elementos se registran en una pasada y se usan en la siguiente. La bibliografía añade un programa intermedio.
 
 </details>
 
-**3. ¿Basta escribir 0, 80, 255 para definir un color?**
+**3. ¿Qué error miras primero en el registro?**
 
 <details><summary>Respuesta</summary>
 
-No. Hay que indicar el espacio de color, y aun así el aparato que lo muestre debe estar en condiciones de representarlo.
+El primero, porque los posteriores pueden ser consecuencia suya.
 
 </details>
 
-**4. ¿Qué preguntas a la imprenta antes de convertir?**
+**4. ¿Qué ocurre con «100%» sin escapar?**
 
 <details><summary>Respuesta</summary>
 
-El perfil de salida para ese papel y proceso, el límite de cobertura, los valores de negro enriquecido y si admite tintas directas.
+El signo inicia un comentario y se pierde desde ahí hasta el final de la línea, a veces sin ningún aviso.
 
 </details>
 
-**5. ¿Cuándo tiene sentido una tinta directa?**
+**5. ¿Puede una figura aparecer lejos de donde la escribiste?**
 
 <details><summary>Respuesta</summary>
 
-Cuando un tono concreto debe ser consistente o no se alcanza con cuatro tintas, la tecnología lo permite y el costo de preparación se justifica para la tirada.
+Sí, si es flotante. El sistema la coloca según sus reglas; por eso se referencia por número.
 
 </details>
 
-**6. ¿Por qué el texto corrido va solo en negro?**
+**6. ¿El sistema verifica los datos bibliográficos?**
 
 <details><summary>Respuesta</summary>
 
-Porque una sola plancha da bordes nítidos, sin riesgo de desajuste entre tintas, y no convierte un interior de una tinta en uno de color.
+No. Formatea lo que le das. La verificación es del autor.
 
 </details>
 
-**7. ¿Qué valor tiene la simulación en pantalla?**
+**7. ¿Que el PDF se vea bien garantiza que sea accesible?**
 
 <details><summary>Respuesta</summary>
 
-Orienta sobre qué tonos cambiarán si el monitor está razonablemente ajustado. No reproduce papel, brillo ni acabado y no sustituye la prueba física.
+No. La estructura que necesitan las tecnologías de apoyo puede faltar. Hay que comprobarlo y, si hace falta, ofrecer otra versión.
 
 </details>
 
-**8. ¿Qué escribes al aprobar un color?**
+**8. Una editorial maqueta en otra herramienta y tú escribes en LaTeX. ¿Qué haces?**
 
 <details><summary>Respuesta</summary>
 
-Sobre qué objeto se aprobó, en qué papel y proceso, con qué archivo, quién y cuándo, y bajo qué luz se comparó.
+Preguntar qué formato aceptan antes de avanzar mucho, probar la conversión de un capítulo y acordar quién reconstruye fórmulas y referencias.
 
 </details>
 
 ## Glosario
 
 | Término | Inglés | Definición |
-| --- | --- | --- |
-| Síntesis aditiva | Additive mixing | Formación de colores sumando luces |
-| Síntesis sustractiva | Subtractive mixing | Formación de colores restando luz con filtros o tintas |
-| Cuatricromía | Process color | Impresión con cian, magenta, amarillo y negro |
-| Gama | Gamut | Conjunto de colores que un sistema puede reproducir |
-| Perfil de color | ICC profile | Descripción de la respuesta de un dispositivo o condición |
-| Color directo | Spot color | Tinta preparada aparte, impresa con su propia plancha |
-| Trama | Halftone screen | Patrón de puntos que simula tonos intermedios |
-| Ganancia de punto | Dot gain | Aumento aparente del punto al imprimir |
-| Negro enriquecido | Rich black | Negro reforzado con otras tintas para manchas grandes |
-| Cobertura total | Total area coverage | Suma de porcentajes de tinta en un punto |
-| Sobreimpresión | Overprint | Impresión de una tinta encima de otra sin calar |
-| Separaciones | Separations | Imágenes de cada tinta por separado |
+|---|---|---|
+| Compilar | to compile | Convertir la fuente en el documento de salida |
+| Motor | engine | Programa que compone las páginas |
+| Preámbulo | preamble | Parte inicial donde se configura el documento |
+| Clase | document class | Definición del diseño de un tipo de documento |
+| Paquete | package | Módulo que añade o modifica funciones |
+| Entorno | environment | Bloque delimitado por una orden de inicio y otra de fin |
+| Referencia cruzada | cross-reference | Remisión a un elemento cuyo número se calcula |
+| Flotante | float | Figura o tabla que el sistema puede desplazar |
+| Base bibliográfica | bibliography database | Archivo con los datos de las obras citables |
+| Registro | log file | Archivo que informa de lo ocurrido al compilar |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es una **tabla de un mismo color en RGB, CMYK y directo con observaciones del cambio visual**, referida al menos a tres colores.
+El artefacto es un documento breve compuesto en LaTeX con referencias cruzadas, bibliografía y PDF generado.
 
-Lista de verificación:
+**Lista de verificación:**
 
-- El espacio RGB está declarado.
-- El perfil o condición usado para CMYK está declarado.
-- La columna de directo indica referencia y tipo de papel, o explica por qué falta.
-- Cada fila describe el cambio observado con palabras.
-- Se indica si la observación es en pantalla, en impresora doméstica o en prueba de imprenta.
-- No se presenta ninguna equivalencia como exacta.
+- La fuente compila desde una carpeta limpia.
+- Hay dos ecuaciones numeradas y referencias que se actualizan.
+- Figura con pie y etiqueta.
+- Dos obras verificadas y citadas.
+- Sin referencias sin definir ni errores en el registro.
+- Bitácora con motor, versión y orden de compilación.
+- Nota sobre accesibilidad y sus comprobaciones.
 
 | Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Números sin espacio ni perfil y equivalencias presentadas como idénticas |
-| Suficiente | Tres sistemas registrados con condiciones declaradas y cambios descritos |
-| Sólido | Además, propone rediseño cuando hace falta, revisa separaciones y redacta la nota de aprobación |
+|---|---|
+| Insuficiente | No compila o los números están escritos a mano |
+| Suficiente | PDF con referencias y bibliografía correctas |
+| Sólido | Además, resuelve avisos, explica errores provocados y justifica la conveniencia del sistema |
 
 ## Límites
 
-Esta clase no te convierte en especialista en gestión del color. No explica colorimetría, medición con espectrofotómetro, calibración de monitores ni control de máquina. Las diferencias entre colores se cuantifican con fórmulas como las de la familia Delta E; si una imprenta te habla de tolerancias en esos términos, pide que te las traduzcan a muestras que puedas ver.
+Esta clase es una introducción. No cubre el diseño de clases propias, los gráficos programados, los índices analíticos complejos ni las plantillas de revistas concretas. Los paquetes evolucionan y algunas opciones cambian entre versiones: consulta la documentación de la que tengas instalada.
 
-Las condiciones normalizadas y los perfiles habituales varían entre regiones y se actualizan. Los muestrarios, las licencias y los servicios que aceptan tintas directas dependen de políticas comerciales que cambian; no se consultaron para esta versión, así que revísalas y anota la fecha de consulta antes de depender de ellas.
+Las editoriales y revistas fijan sus propias plantillas y requisitos, que cambian y no se consultaron para esta versión. Verifícalos y anota la fecha.
 
-Si una herramienta de inteligencia artificial te sugiere «el equivalente Pantone» de un color, no lo des por válido: puede inventar códigos o mezclar ediciones de muestrarios. Compruébalo en una fuente del fabricante o en el muestrario físico y declara el uso.
-
-Sobre accesibilidad, no transmitas información solo mediante color. Sobre derechos, un color de identidad puede estar asociado a una marca; usar signos distintivos ajenos tiene límites que dependen de la ley aplicable, y esto no es asesoría legal.
+La calidad tipográfica no corrige un error de contenido. Una fórmula bellamente compuesta puede estar mal. Las figuras ajenas necesitan permiso según su licencia y la ley aplicable; esto no es asesoría legal. Si un asistente de IA escribe órdenes o entradas bibliográficas, compílalas en una copia, verifica cada referencia contra la obra y declara el uso. No subas a servicios en línea material de terceros o datos de alumnos sin autorización.
 
 ### Preguntas frecuentes
 
-**¿Diseño desde el principio en CMYK?** Depende del proyecto. Para una cubierta de tipografía y planos, puede evitarte sorpresas. Para fotografías, suele convenir conservar el original en RGB, simular la salida y convertir al final.
+**¿Puedo escribir en Markdown y obtener la calidad de LaTeX?** En parte, convirtiendo con Pandoc. Las necesidades finas acaban exigiendo órdenes de LaTeX.
 
-**¿Y el libro digital?** Las pantallas trabajan en RGB. Si usaste una cubierta convertida a CMYK para la versión electrónica, puede verse apagada o mal interpretada. Exporta cada destino desde el original.
-
-**¿La impresora de casa sirve como prueba?** No para aprobar. Tiene otras tintas, otro papel y su propio tratamiento del color.
-
-**¿Qué hago si la imprenta no quiere dar un perfil?** Pregunta qué condición normalizada usan de referencia y pide un ejemplar o pliego de muestra. Si tampoco es posible, déjalo por escrito como riesgo asumido.
+**¿Se puede convertir a EPUB?** Existen herramientas, con resultados variables según los paquetes usados. Prueba pronto si lo necesitas.
 
 ## Fuentes
 
-- International Color Consortium, especificación de perfiles ICC. Qué respalda: estructura y función de los perfiles de color (oficial; verificada: https://www.color.org/icc_specs2/; consultada el 2026-12-25).
-- IEC 61966-2-1, espacio de color sRGB. Qué respalda: definición del espacio RGB de uso común (oficial; ficha confirmada: https://webstore.iec.ch/en/publication/6169; consultada el 2026-12-25; contenido no consultado; el resumen de la ficha respalda la definición).
-- ISO 12647, control de procesos de impresión gráfica, con su parte para offset. Qué respalda: condiciones normalizadas de reproducción (oficial; ficha confirmada: https://committee.iso.org/standard/57816.html , https://committee.iso.org/standard/57833.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
-- ISO 3664, condiciones de visualización en tecnología gráfica y fotografía. Qué respalda: iluminación para comparar pruebas e impresos (oficial; ficha confirmada: https://committee.iso.org/standard/43234.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general; la edición de 2009 está retirada, sustituida por ISO 3664:2025; la referencia a la luz D50 consta en https://www.eci.org/doku.php?id=en:colorstandards_offset).
-- Fogra, datos de caracterización para condiciones de impresión. Qué respalda: existencia de referencias para perfiles (ficha confirmada: https://eci.org/ , https://fogra.org/; consultada el 2026-12-25; contenido no consultado; la ECI distribuye perfiles basados en datos de caracterización Fogra).
-- Bruce Fraser, Chris Murphy y Fred Bunting, *Real World Color Management*, Peachpit Press. Qué respalda: conversión, perfiles e intenciones (ficha confirmada: https://lccn.loc.gov/2004559374; consultada el 2026-12-25; contenido no consultado).
+- Donald E. Knuth, The TeXbook. Qué respalda: el origen y los principios de composición de TeX. (ficha confirmada: https://lccn.loc.gov/83000830; consultada el 2026-12-25; contenido no consultado).
+- Leslie Lamport, LaTeX: A Document Preparation System. Qué respalda: la concepción de LaTeX como marcado por estructura. (ficha confirmada: https://lccn.loc.gov/93039691; consultada el 2026-12-25; contenido no consultado).
+- LaTeX Project, documentación oficial y guías de usuario. Qué respalda: órdenes, clases estándar y trabajo sobre PDF etiquetado. (oficial; verificada: https://www.latex-project.org/help/documentation/; consultada el 2026-12-25).
+- CTAN, documentación de los paquetes babel, amsmath, graphicx, hyperref y biblatex. Qué respalda: las funciones y opciones citadas. (oficial; verificada: https://ctan.org/pkg/babel , https://ctan.org/pkg/amsmath , https://ctan.org/pkg/graphicx , https://ctan.org/pkg/hyperref , https://ctan.org/pkg/biblatex; consultada el 2026-12-25).
+- Frank Mittelbach y coautores, The LaTeX Companion. Qué respalda: el uso de paquetes y la resolución de problemas. (ficha confirmada: https://lccn.loc.gov/2022947208; consultada el 2026-12-25; contenido no consultado).
+- W3C, Web Content Accessibility Guidelines. Qué respalda: los criterios de estructura y alternativas textuales. (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-Esta clase continúa lo trabajado en Cubierta: composición, color y lectura, donde el color era una decisión de diseño, y añade las condiciones materiales que la hacen posible. Se conecta hacia delante con Pruebas de color y pruebas de máquina, donde aprenderás a aprobar formalmente, y con Acabados: laminado, barniz, estampado, porque un laminado altera cómo se percibe el tono.
+Esta clase se conecta con la parte dedicada a publicación científica y editorial académica, donde las plantillas y la bibliografía son habituales, con la parte sobre edición educativa, técnica y especializada, y con «Markdown» y «Pandoc y conversión de formatos».
 
-El color vive casi siempre dentro de imágenes y dentro de un archivo que hay que entregar. En Resolución, formatos de imagen y PDF/X verás cuántos píxeles hacen falta, qué formato conserva qué y cómo empaquetar todo para que la imprenta reciba lo que creíste enviar.
+La siguiente clase es «Control de versiones con Git para textos». Tu proyecto LaTeX es un conjunto de archivos de texto que cambian muchas veces. Aprenderás a guardar cada estado con una explicación, a probar una reescritura sin miedo y a volver atrás. Lleva la carpeta de tu cuaderno.
 
 ---
 
 <div align="center">
 
-**[← Clase 25.08](../../25/08/README.md) · [📘 Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.10 →](../../25/10/README.md)**
+**[← Clase 25.08](../../25/08/README.md) · [📘 Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 25.10 →](../../25/10/README.md)**
 
-[⏮ Bloque 24](../../../partes/24-software-y-produccion-editorial.md) · [Bloque 26 ⏭](../../../partes/26-digital-publishing-epub-y-accesibilidad.md)
+[⏮ Bloque 24](../../../partes/24-autopublicacion-y-plataformas-online.md) · [Bloque 26 ⏭](../../../partes/26-tipografia-diseno-y-produccion-fisica.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

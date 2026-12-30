@@ -3,13 +3,13 @@
 
 # 📘 Bloque 08 — Géneros y tipos de libros
 
-**Programa Integral del Libro y la Edición · 50 bloques · 1097 clases · versión 0.1.0**
+**Programa Integral del Libro y la Edición · 51 bloques · 1123 clases · versión 0.1.0**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-08%2F50-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-39-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-78-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md) [![bloque](https://img.shields.io/badge/bloque-08%2F51-7c5cff?style=flat-square)](README.md) [![clases](https://img.shields.io/badge/clases%20del%20bloque-39-1f6feb?style=flat-square)](#-las-clases) [![horas](https://img.shields.io/badge/horas%20aprox.-78-2e8b57?style=flat-square)](../docs/syllabus.md) [![estado](https://img.shields.io/badge/clases-desarrolladas-2e8b57?style=flat-square)](../docs/ESTADO.md) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 50 bloques](../README.md#-los-50-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [👋 Empieza](../docs/EMPIEZA-AQUI.md) · [📚 Los 51 bloques](../README.md#-los-51-bloques) · [📋 Clases](../classes/README.md) · [👥 Roles](../roles/README.md) · [🧭 Rutas](../paths/README.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📎 Fuentes](../sources/README.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
-**[← 07 Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [09 Poesía y antipoesía →](09-poesia-y-antipoesia.md)**
+**[← 07 Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [09 Poesía y antipoesía →](09-poesia-y-antipoesia.md)**
 
 </div>
 
@@ -40,7 +40,7 @@ Este bloque viene después de Oficio de escribir (parte 6) y Narrativa, storytel
 
 Da por sabido que lees con atención, que conoces las ideas básicas de narración y que sabes qué es un texto expositivo y uno argumentativo. No exige haber leído todos los géneros, aunque conviene probar algunos que no frecuentes.
 
-Habilita Poesía y antipoesía (parte 9), Humor y comedia (parte 10) y Artículos, ensayo y no ficción (parte 12), que profundizan en géneros que aquí se presentan en panorama. También informa a Construcción integral de un libro (parte 20), Editorial tradicional y cargos (parte 21) y Marketing del libro y comunidad (parte 40), donde el género decide el trato editorial y comercial.
+Habilita Poesía y antipoesía (parte 9), Humor y comedia (parte 10) y Artículos, ensayo y no ficción (parte 12), que profundizan en géneros que aquí se presentan en panorama. También informa a Construcción integral de un libro (parte 20), Editorial tradicional y cargos (parte 21) y Marketing del libro y comunidad (parte 41), donde el género decide el trato editorial y comercial.
 
 ## 🎒 Antes de empezar
 
@@ -113,7 +113,7 @@ Cada descripción responde a la pregunta de la clase, su idea central, un ejempl
 
 ### 01. Qué es un género y cómo se negocia
 
-Define el género como un pacto de expectativas entre autor, editor y lector, más que como una caja cerrada. Un lector de policial espera un enigma y una resolución; si no llegan, se siente engañado. Se ven los géneros, subgéneros y etiquetas de librería, y cómo las fronteras cambian con épocas y mercados. Lo que cuesta es distinguir convención útil de fórmula vacía. Es la base de todo el bloque y se conecta con Metadatos, identificadores y descubribilidad (parte 27).
+Define el género como un pacto de expectativas entre autor, editor y lector, más que como una caja cerrada. Un lector de policial espera un enigma y una resolución; si no llegan, se siente engañado. Se ven los géneros, subgéneros y etiquetas de librería, y cómo las fronteras cambian con épocas y mercados. Lo que cuesta es distinguir convención útil de fórmula vacía. Es la base de todo el bloque y se conecta con Metadatos, identificadores y descubribilidad (parte 28).
 
 **Evidencia:** Mapa de tres géneros con sus promesas, convenciones y ejemplos reales · [Abrir la clase →](../classes/08/01/README.md)
 
@@ -125,7 +125,7 @@ Trata de la novela que busca verosimilitud y profundidad, con atención al lengu
 
 ### 03. Novela histórica
 
-Explica cómo se ambienta una ficción en un pasado documentado. Exige investigar época, lenguaje y costumbres, y decidir qué se inventa y qué se respeta. Ejemplo: una novela sobre una imprenta del siglo XV que mezcla personajes inventados con hechos reales. Lo difícil es el anacronismo y el exceso de datos que frena el relato. Se apoya en Investigación y documentación (parte 33) y en Historia del libro y de la edición (parte 41).
+Explica cómo se ambienta una ficción en un pasado documentado. Exige investigar época, lenguaje y costumbres, y decidir qué se inventa y qué se respeta. Ejemplo: una novela sobre una imprenta del siglo XV que mezcla personajes inventados con hechos reales. Lo difícil es el anacronismo y el exceso de datos que frena el relato. Se apoya en Investigación y documentación (parte 34) y en Historia del libro y de la edición (parte 42).
 
 **Evidencia:** Plan de documentación para una escena histórica con fuentes y licencias · [Abrir la clase →](../classes/08/03/README.md)
 
@@ -137,7 +137,7 @@ Distingue dos tradiciones cercanas. El policial plantea un crimen y una investig
 
 ### 05. Thriller y suspenso
 
-Aborda el género que se construye sobre la tensión y la amenaza. El lector sabe o intuye que algo malo puede ocurrir, y el ritmo se organiza para mantener esa expectativa. Ejemplo: un capítulo que termina antes de que el protagonista abra la puerta. Cuesta sostener el suspenso sin abusar de giros inverosímiles. Se relaciona con Novela policial y negra y con Guion, dramaturgia y escritura audiovisual (parte 45), donde el suspenso es herramienta central.
+Aborda el género que se construye sobre la tensión y la amenaza. El lector sabe o intuye que algo malo puede ocurrir, y el ritmo se organiza para mantener esa expectativa. Ejemplo: un capítulo que termina antes de que el protagonista abra la puerta. Cuesta sostener el suspenso sin abusar de giros inverosímiles. Se relaciona con Novela policial y negra y con Guion, dramaturgia y escritura audiovisual (parte 46), donde el suspenso es herramienta central.
 
 **Evidencia:** Gráfico de tensión de una historia breve con los giros marcados · [Abrir la clase →](../classes/08/05/README.md)
 
@@ -155,7 +155,7 @@ Trata del género que busca provocar miedo o inquietud. El gótico aporta ambien
 
 ### 08. Fantasía
 
-Explica el género que construye mundos con elementos imposibles según la realidad. Se revisan subgéneros como alta fantasía, urbana o épica y la importancia de reglas internas coherentes. Ejemplo: un sistema de magia con coste claro que limita las soluciones fáciles. Lo difícil es no volcar la construcción del mundo sobre el lector. Se conecta con Ciencia ficción, con Narrativa, storytelling y personajes (parte 7) y con los universos de Adaptación, transmedia y narrativa multiformato (parte 44).
+Explica el género que construye mundos con elementos imposibles según la realidad. Se revisan subgéneros como alta fantasía, urbana o épica y la importancia de reglas internas coherentes. Ejemplo: un sistema de magia con coste claro que limita las soluciones fáciles. Lo difícil es no volcar la construcción del mundo sobre el lector. Se conecta con Ciencia ficción, con Narrativa, storytelling y personajes (parte 7) y con los universos de Adaptación, transmedia y narrativa multiformato (parte 45).
 
 **Evidencia:** Ficha de un mundo con reglas, límites y conflictos que generan · [Abrir la clase →](../classes/08/08/README.md)
 
@@ -173,7 +173,7 @@ Distingue dos formas de introducir lo extraordinario. El realismo mágico lo pre
 
 ### 11. Romance y novela sentimental
 
-Presenta uno de los géneros más leídos y con comunidad más activa. Su promesa central es una relación que se desarrolla y, en gran parte de sus subgéneros, un final satisfactorio. Ejemplo: dos personajes con objetivos opuestos que se ven obligados a colaborar. Cuesta evitar clichés sin romper la promesa del género. Se conecta con Psicología del lector (parte 34) y con la comunidad de Marketing del libro y comunidad (parte 40).
+Presenta uno de los géneros más leídos y con comunidad más activa. Su promesa central es una relación que se desarrolla y, en gran parte de sus subgéneros, un final satisfactorio. Ejemplo: dos personajes con objetivos opuestos que se ven obligados a colaborar. Cuesta evitar clichés sin romper la promesa del género. Se conecta con Psicología del lector (parte 35) y con la comunidad de Marketing del libro y comunidad (parte 41).
 
 **Evidencia:** Mapa de arco de relación con obstáculos y momentos de giro · [Abrir la clase →](../classes/08/11/README.md)
 
@@ -185,13 +185,13 @@ Trata de relatos de viaje, riesgo y acción donde el movimiento y los obstáculo
 
 ### 13. Distopía y utopía
 
-Explica dos géneros que usan una sociedad imaginada para pensar la actual. La utopía muestra un orden deseable; la distopía, uno que amenaza. Ejemplo: un mundo donde todo está vigilado y se llama seguridad. Cuesta que el mensaje no sustituya a la historia y a los personajes. Se conecta con Ciencia ficción y con Ensayo, por su carga argumentativa, y con Crítica y teoría literaria (parte 43).
+Explica dos géneros que usan una sociedad imaginada para pensar la actual. La utopía muestra un orden deseable; la distopía, uno que amenaza. Ejemplo: un mundo donde todo está vigilado y se llama seguridad. Cuesta que el mensaje no sustituya a la historia y a los personajes. Se conecta con Ciencia ficción y con Ensayo, por su carga argumentativa, y con Crítica y teoría literaria (parte 44).
 
 **Evidencia:** Descripción de una sociedad con reglas, beneficiados y costos humanos · [Abrir la clase →](../classes/08/13/README.md)
 
 ### 14. Novela juvenil (Young Adult)
 
-Trata de libros dirigidos a lectores adolescentes, que abordan identidad, pertenencia y primeras decisiones. Ejemplo: una historia de cambio de colegio contada con voz cercana. No es un género literario sino una categoría de público que alberga muchos géneros. Cuesta no caer en paternalismo ni en moralina. Se relaciona con Literatura infantil y álbum ilustrado y con Psicología del lector (parte 34), donde se estudia la lectura según edad.
+Trata de libros dirigidos a lectores adolescentes, que abordan identidad, pertenencia y primeras decisiones. Ejemplo: una historia de cambio de colegio contada con voz cercana. No es un género literario sino una categoría de público que alberga muchos géneros. Cuesta no caer en paternalismo ni en moralina. Se relaciona con Literatura infantil y álbum ilustrado y con Psicología del lector (parte 35), donde se estudia la lectura según edad.
 
 **Evidencia:** Perfil de lector joven con temas, voz y límites de contenido razonados · [Abrir la clase →](../classes/08/14/README.md)
 
@@ -203,31 +203,31 @@ Aborda libros para niños, en los que texto e ilustración trabajan juntos. En e
 
 ### 16. Libros de imágenes y primeros lectores
 
-Trata de libros para quienes aún no leen o dan sus primeros pasos: cartonés, libros sin palabras, abecedarios y lectores iniciales. El diseño, el formato y la seguridad del objeto importan tanto como el texto. Ejemplo: un libro de formas con solapas. Cuesta pensar en el niño y en el adulto que media. Se apoya en Literatura infantil y álbum ilustrado y en Tipografía, diseño y producción física (parte 25).
+Trata de libros para quienes aún no leen o dan sus primeros pasos: cartonés, libros sin palabras, abecedarios y lectores iniciales. El diseño, el formato y la seguridad del objeto importan tanto como el texto. Ejemplo: un libro de formas con solapas. Cuesta pensar en el niño y en el adulto que media. Se apoya en Literatura infantil y álbum ilustrado y en Tipografía, diseño y producción física (parte 26).
 
 **Evidencia:** Ficha de un libro para primera infancia con formato, materiales y uso · [Abrir la clase →](../classes/08/16/README.md)
 
 ### 17. Cómic, manga y novela gráfica
 
-Explica el lenguaje de la narrativa secuencial: viñeta, cuadro, globo, elipsis y ritmo de página. Distingue cómic occidental, manga con sus convenciones de lectura y novela gráfica de formato largo. Ejemplo: cómo una elipsis entre dos viñetas oculta una escena. Cuesta trabajar guion y dibujo como un solo relato. Se conecta con Libro a cómic y novela gráfica de la parte 44 y con Storyboard y lenguaje visual.
+Explica el lenguaje de la narrativa secuencial: viñeta, cuadro, globo, elipsis y ritmo de página. Distingue cómic occidental, manga con sus convenciones de lectura y novela gráfica de formato largo. Ejemplo: cómo una elipsis entre dos viñetas oculta una escena. Cuesta trabajar guion y dibujo como un solo relato. Se conecta con Libro a cómic y novela gráfica de la parte 45 y con Storyboard y lenguaje visual.
 
 **Evidencia:** Guion de una página de cómic de seis viñetas con intención narrativa · [Abrir la clase →](../classes/08/17/README.md)
 
 ### 18. Cuento y antología
 
-Trata de la forma breve de ficción y de cómo se reúne en volumen. El cuento se rige por la economía: poca extensión, mucho efecto. Una antología o libro de cuentos necesita un criterio de orden y selección. Ejemplo: ordenar diez cuentos por tono para que el lector avance sin cansarse. Cuesta que el conjunto tenga unidad. Se conecta con Libros de poesía por la selección y con Revistas y publicaciones seriadas (parte 29).
+Trata de la forma breve de ficción y de cómo se reúne en volumen. El cuento se rige por la economía: poca extensión, mucho efecto. Una antología o libro de cuentos necesita un criterio de orden y selección. Ejemplo: ordenar diez cuentos por tono para que el lector avance sin cansarse. Cuesta que el conjunto tenga unidad. Se conecta con Libros de poesía por la selección y con Revistas y publicaciones seriadas (parte 30).
 
 **Evidencia:** Índice razonado de una antología con criterio de orden y de selección · [Abrir la clase →](../classes/08/18/README.md)
 
 ### 19. Teatro y dramaturgia publicada
 
-Explica cómo se publica el teatro, una forma pensada para ser representada que también se lee. El texto incluye acotaciones, diálogos y estructura de actos. Ejemplo: una obra publicada con notas de puesta en escena. Cuesta que la lectura no pierda lo que daba la representación. Se conecta con Libro a teatro: dramaturgia, actos, escena y espacio de la parte 44 y con Escena, pantalla y producción de obras (parte 46).
+Explica cómo se publica el teatro, una forma pensada para ser representada que también se lee. El texto incluye acotaciones, diálogos y estructura de actos. Ejemplo: una obra publicada con notas de puesta en escena. Cuesta que la lectura no pierda lo que daba la representación. Se conecta con Libro a teatro: dramaturgia, actos, escena y espacio de la parte 45 y con Escena, pantalla y producción de obras (parte 47).
 
 **Evidencia:** Ficha de una obra publicada con estructura, acotaciones y público lector · [Abrir la clase →](../classes/08/19/README.md)
 
 ### 20. Memoria, autobiografía y biografía
 
-Distingue tres formas de contar una vida. La autobiografía la cuenta quien la vivió; la memoria recorta un periodo o tema; la biografía la escribe otra persona con documentación. Ejemplo: una memoria sobre un año de enfermedad frente a una biografía de un escritor. Cuesta equilibrar verdad, memoria y privacidad de terceros. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Propiedad intelectual y derechos (parte 36). No es asesoría legal.
+Distingue tres formas de contar una vida. La autobiografía la cuenta quien la vivió; la memoria recorta un periodo o tema; la biografía la escribe otra persona con documentación. Ejemplo: una memoria sobre un año de enfermedad frente a una biografía de un escritor. Cuesta equilibrar verdad, memoria y privacidad de terceros. Se relaciona con Ética, sostenibilidad y responsabilidad editorial (parte 49) y con Propiedad intelectual y derechos (parte 37). No es asesoría legal.
 
 **Evidencia:** Plan de una memoria breve con alcance, fuentes y personas implicadas · [Abrir la clase →](../classes/08/20/README.md)
 
@@ -245,61 +245,61 @@ Explica el género de la reflexión personal argumentada. El ensayo no demuestra
 
 ### 23. Divulgación científica
 
-Trata de libros que explican ciencia a público no especialista. Exige precisión rigurosa con lenguaje claro y ejemplos. Ejemplo: explicar un descubrimiento con una analogía y señalar dónde la analogía falla. Cuesta simplificar sin falsear. Se apoya en Evaluar fuentes y su fiabilidad de la parte 5 y se conecta con Publicación científica y editorial académica (parte 28) y con Libros de divulgación histórica.
+Trata de libros que explican ciencia a público no especialista. Exige precisión rigurosa con lenguaje claro y ejemplos. Ejemplo: explicar un descubrimiento con una analogía y señalar dónde la analogía falla. Cuesta simplificar sin falsear. Se apoya en Evaluar fuentes y su fiabilidad de la parte 5 y se conecta con Publicación científica y editorial académica (parte 29) y con Libros de divulgación histórica.
 
 **Evidencia:** Explicación de un concepto científico en 500 palabras con límites señalados · [Abrir la clase →](../classes/08/23/README.md)
 
 ### 24. Libros de divulgación histórica
 
-Aborda libros que cuentan el pasado a lectores generales. Mezclan narración, contexto y fuentes, y pueden ser más narrativos o más analíticos. Ejemplo: un libro sobre la historia de las bibliotecas con relatos y notas. Cuesta distinguir divulgación de simplificación o de mito. Se relaciona con Novela histórica en su método de documentación y con Historia del libro y de la edición (parte 41).
+Aborda libros que cuentan el pasado a lectores generales. Mezclan narración, contexto y fuentes, y pueden ser más narrativos o más analíticos. Ejemplo: un libro sobre la historia de las bibliotecas con relatos y notas. Cuesta distinguir divulgación de simplificación o de mito. Se relaciona con Novela histórica en su método de documentación y con Historia del libro y de la edición (parte 42).
 
 **Evidencia:** Esquema de un libro de divulgación con fuentes y tratamiento narrativo · [Abrir la clase →](../classes/08/24/README.md)
 
 ### 25. Autoayuda y desarrollo personal
 
-Trata de libros que prometen una mejora práctica de la vida. Se analizan su estructura habitual, el uso de casos y ejercicios, y la responsabilidad ante afirmaciones sobre salud o resultados. Ejemplo: separar lo que es experiencia personal de lo que está respaldado por evidencia. Cuesta evitar promesas excesivas. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 48) y con Marketing del libro y comunidad (parte 40).
+Trata de libros que prometen una mejora práctica de la vida. Se analizan su estructura habitual, el uso de casos y ejercicios, y la responsabilidad ante afirmaciones sobre salud o resultados. Ejemplo: separar lo que es experiencia personal de lo que está respaldado por evidencia. Cuesta evitar promesas excesivas. Se conecta con Ética, sostenibilidad y responsabilidad editorial (parte 49) y con Marketing del libro y comunidad (parte 41).
 
 **Evidencia:** Análisis de un libro con promesas, evidencia ofrecida y límites declarados · [Abrir la clase →](../classes/08/25/README.md)
 
 ### 26. Negocios y liderazgo
 
-Aborda libros de gestión, emprendimiento y liderazgo. Suelen combinar un marco central, casos y herramientas. Ejemplo: un modelo en cuatro pasos ilustrado con ejemplos de empresas. Cuesta distinguir un buen marco de una lista de consejos obvios y evitar el sesgo de elegir solo casos exitosos. Se conecta con Autor profesional y negocio (parte 22) y con La editorial como empresa (parte 37).
+Aborda libros de gestión, emprendimiento y liderazgo. Suelen combinar un marco central, casos y herramientas. Ejemplo: un modelo en cuatro pasos ilustrado con ejemplos de empresas. Cuesta distinguir un buen marco de una lista de consejos obvios y evitar el sesgo de elegir solo casos exitosos. Se conecta con Autor profesional y negocio (parte 22) y con La editorial como empresa (parte 38).
 
 **Evidencia:** Esquema de un libro de negocios con marco central, casos y herramientas · [Abrir la clase →](../classes/08/26/README.md)
 
 ### 27. Libros prácticos y de cocina
 
-Trata de libros de uso: recetas, manualidades, jardinería, bienestar. Lo esencial es que el lector pueda hacer lo que el libro dice, así que importan la claridad de los pasos y la probada replicabilidad. Ejemplo: una receta con cantidades, tiempos y fotografía útil. Cuesta probar todo y mantener coherencia de formato. Se conecta con Tipografía, diseño y producción física (parte 25) y con Libros de arte y fotografía.
+Trata de libros de uso: recetas, manualidades, jardinería, bienestar. Lo esencial es que el lector pueda hacer lo que el libro dice, así que importan la claridad de los pasos y la probada replicabilidad. Ejemplo: una receta con cantidades, tiempos y fotografía útil. Cuesta probar todo y mantener coherencia de formato. Se conecta con Tipografía, diseño y producción física (parte 26) y con Libros de arte y fotografía.
 
 **Evidencia:** Tres fichas de receta o procedimiento con prueba de replicabilidad · [Abrir la clase →](../classes/08/27/README.md)
 
 ### 28. Libros de viajes
 
-Explica el género que cuenta lugares, ya sea como relato, guía práctica o mezcla. Una guía exige datos actualizados; un relato de viaje, voz y mirada. Ejemplo: una guía que declara la fecha de revisión de cada dato. Cuesta mantener la información vigente. Se conecta con Aventuras y con Crónica y reportaje largo, y con Metadatos, identificadores y descubribilidad (parte 27) por su clasificación.
+Explica el género que cuenta lugares, ya sea como relato, guía práctica o mezcla. Una guía exige datos actualizados; un relato de viaje, voz y mirada. Ejemplo: una guía que declara la fecha de revisión de cada dato. Cuesta mantener la información vigente. Se conecta con Aventuras y con Crónica y reportaje largo, y con Metadatos, identificadores y descubribilidad (parte 28) por su clasificación.
 
 **Evidencia:** Ficha de un libro de viajes con tipo, vigencia de datos y público · [Abrir la clase →](../classes/08/28/README.md)
 
 ### 29. Libros de arte y fotografía
 
-Trata de libros donde la imagen es protagonista. Importan la calidad de reproducción, el papel, la secuencia y los derechos de las obras reproducidas. Ejemplo: un catálogo de exposición con textos críticos y créditos de cada imagen. Cuesta el costo de producción y el trámite de permisos. Se apoya en Tipografía, diseño y producción física (parte 25) y en Propiedad intelectual y derechos (parte 36). No es asesoría legal.
+Trata de libros donde la imagen es protagonista. Importan la calidad de reproducción, el papel, la secuencia y los derechos de las obras reproducidas. Ejemplo: un catálogo de exposición con textos críticos y créditos de cada imagen. Cuesta el costo de producción y el trámite de permisos. Se apoya en Tipografía, diseño y producción física (parte 26) y en Propiedad intelectual y derechos (parte 37). No es asesoría legal.
 
 **Evidencia:** Presupuesto básico y lista de permisos de imágenes para un libro ilustrado · [Abrir la clase →](../classes/08/29/README.md)
 
 ### 30. Libros de texto y educativos
 
-Aborda libros diseñados para enseñar. Se organizan por objetivos, secuencia, ejercicios y evaluación, y suelen estar ligados a currículos oficiales. Ejemplo: una unidad con objetivo, explicación, práctica y comprobación. Cuesta equilibrar rigor pedagógico y claridad. Se conecta con Edición educativa, técnica y especializada (parte 47) y con Psicología del lector (parte 34). Un error frecuente es llenar de contenido sin pensar en cómo se practica y se comprueba lo aprendido. Se vincula además con la accesibilidad y con la validación de contenidos por docentes.
+Aborda libros diseñados para enseñar. Se organizan por objetivos, secuencia, ejercicios y evaluación, y suelen estar ligados a currículos oficiales. Ejemplo: una unidad con objetivo, explicación, práctica y comprobación. Cuesta equilibrar rigor pedagógico y claridad. Se conecta con Edición educativa, técnica y especializada (parte 48) y con Psicología del lector (parte 35). Un error frecuente es llenar de contenido sin pensar en cómo se practica y se comprueba lo aprendido. Se vincula además con la accesibilidad y con la validación de contenidos por docentes.
 
 **Evidencia:** Unidad didáctica de ejemplo con objetivo, contenido, práctica y evaluación · [Abrir la clase →](../classes/08/30/README.md)
 
 ### 31. Libros técnicos y manuales
 
-Trata de libros que enseñan a usar una herramienta o a resolver un problema técnico. Valoran exactitud, orden y actualización. Ejemplo: un manual con versión del software indicada y ejercicios reproducibles. Cuesta que el contenido envejece rápido. Se relaciona con Libros prácticos y de cocina por su carácter de uso y con Edición educativa, técnica y especializada (parte 47). Conviene indicar la versión de la herramienta, probar cada paso en un entorno limpio y planificar actualizaciones. Un manual desactualizado es peor que ninguno, porque el lector confía en él.
+Trata de libros que enseñan a usar una herramienta o a resolver un problema técnico. Valoran exactitud, orden y actualización. Ejemplo: un manual con versión del software indicada y ejercicios reproducibles. Cuesta que el contenido envejece rápido. Se relaciona con Libros prácticos y de cocina por su carácter de uso y con Edición educativa, técnica y especializada (parte 48). Conviene indicar la versión de la herramienta, probar cada paso en un entorno limpio y planificar actualizaciones. Un manual desactualizado es peor que ninguno, porque el lector confía en él.
 
 **Evidencia:** Estructura de un manual con versión indicada y ejercicios reproducibles · [Abrir la clase →](../classes/08/31/README.md)
 
 ### 32. Libros académicos y monografías
 
-Explica libros dirigidos a un público especializado: tesis, monografías, volúmenes colectivos. Se apoyan en un aparato crítico de citas y bibliografía y pasan por revisión de pares en muchos casos. Ejemplo: una monografía con índice analítico. Cuesta llegar también a lectores no expertos. Se conecta con Publicación científica y editorial académica (parte 28). Importan el rigor de las citas, la claridad de la tesis central y un índice que permita consultar el libro por temas. Los plazos de evaluación son largos y las tiradas suelen ser pequeñas.
+Explica libros dirigidos a un público especializado: tesis, monografías, volúmenes colectivos. Se apoyan en un aparato crítico de citas y bibliografía y pasan por revisión de pares en muchos casos. Ejemplo: una monografía con índice analítico. Cuesta llegar también a lectores no expertos. Se conecta con Publicación científica y editorial académica (parte 29). Importan el rigor de las citas, la claridad de la tesis central y un índice que permita consultar el libro por temas. Los plazos de evaluación son largos y las tiradas suelen ser pequeñas.
 
 **Evidencia:** Ficha de una monografía con aparato crítico y proceso de evaluación · [Abrir la clase →](../classes/08/32/README.md)
 
@@ -323,25 +323,25 @@ Trata de libros cuya promesa es hacer reír: sátira, parodia, humor gráfico o 
 
 ### 36. Libros por encargo e institucionales
 
-Aborda libros que no nacen de una idea del autor, sino de una necesidad de una institución: libros corporativos, conmemorativos, informes ilustrados. Ejemplo: un libro por los cien años de una empresa. Hay brief, plazos, aprobaciones y un cliente. Cuesta equilibrar independencia editorial y expectativas del cliente. Se conecta con La editorial como empresa (parte 37) y con Dirección y gerencia editorial (parte 38).
+Aborda libros que no nacen de una idea del autor, sino de una necesidad de una institución: libros corporativos, conmemorativos, informes ilustrados. Ejemplo: un libro por los cien años de una empresa. Hay brief, plazos, aprobaciones y un cliente. Cuesta equilibrar independencia editorial y expectativas del cliente. Se conecta con La editorial como empresa (parte 38) y con Dirección y gerencia editorial (parte 39).
 
 **Evidencia:** Brief y presupuesto de un libro institucional con aprobaciones y plazos · [Abrir la clase →](../classes/08/36/README.md)
 
 ### 37. Libros de regalo y beautiful books
 
-Trata de libros cuyo valor incluye el objeto: formato cuidado, papel, encuadernación y estacionalidad. Se venden por impulso en temporadas. Ejemplo: un libro de aforismos en tapa dura con ilustraciones. Cuesta que el contenido no quede sacrificado a la apariencia. Se conecta con Tipografía, diseño y producción física (parte 25) y con Cadena de suministro, distribución y ventas (parte 39).
+Trata de libros cuyo valor incluye el objeto: formato cuidado, papel, encuadernación y estacionalidad. Se venden por impulso en temporadas. Ejemplo: un libro de aforismos en tapa dura con ilustraciones. Cuesta que el contenido no quede sacrificado a la apariencia. Se conecta con Tipografía, diseño y producción física (parte 26) y con Cadena de suministro, distribución y ventas (parte 40).
 
 **Evidencia:** Ficha de producto con formato, materiales, costo y temporada de venta · [Abrir la clase →](../classes/08/37/README.md)
 
 ### 38. Fan fiction y literatura derivada
 
-Explica obras que se basan en universos o personajes ajenos, escritas por comunidades de aficionados o publicadas profesionalmente. Plantea la pregunta de la originalidad y de los derechos del universo original. Ejemplo: historias que continúan una saga con nuevos personajes. Cuesta distinguir homenaje, parodia y apropiación. Es un tema legal y ético; depende de la ley aplicable y no es asesoría legal. Se conecta con Adaptar un clásico: dominio público y reescrituras de la parte 44 y con Propiedad intelectual y derechos (parte 36).
+Explica obras que se basan en universos o personajes ajenos, escritas por comunidades de aficionados o publicadas profesionalmente. Plantea la pregunta de la originalidad y de los derechos del universo original. Ejemplo: historias que continúan una saga con nuevos personajes. Cuesta distinguir homenaje, parodia y apropiación. Es un tema legal y ético; depende de la ley aplicable y no es asesoría legal. Se conecta con Adaptar un clásico: dominio público y reescrituras de la parte 45 y con Propiedad intelectual y derechos (parte 37).
 
 **Evidencia:** Análisis de una obra derivada con relación al original y límites de derechos · [Abrir la clase →](../classes/08/38/README.md)
 
 ### 39. Libros híbridos y experimentales
 
-Cierra el bloque con libros que mezclan géneros o rompen su forma: ensayo narrativo, novela en fragmentos, libro-objeto, texto con código o imágenes. Ejemplo: un libro de memoria que usa recetas como estructura. Cuesta decidir cómo se clasifica, se describe y se vende algo que no cabe en ninguna categoría. Se conecta con Qué es un género y cómo se negocia, con Metadatos, identificadores y descubribilidad (parte 27) y con Digital publishing, EPUB y accesibilidad (parte 26).
+Cierra el bloque con libros que mezclan géneros o rompen su forma: ensayo narrativo, novela en fragmentos, libro-objeto, texto con código o imágenes. Ejemplo: un libro de memoria que usa recetas como estructura. Cuesta decidir cómo se clasifica, se describe y se vende algo que no cabe en ninguna categoría. Se conecta con Qué es un género y cómo se negocia, con Metadatos, identificadores y descubribilidad (parte 28) y con Digital publishing, EPUB y accesibilidad (parte 27).
 
 **Evidencia:** Propuesta de clasificación y de venta para un libro que no encaja en un género · [Abrir la clase →](../classes/08/39/README.md)
 
@@ -506,7 +506,7 @@ Licencia del contenido educativo original: CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md]
 
 <div align="center">
 
-**[← 07 Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) · [📚 Todos los bloques](../README.md#-los-50-bloques) · [🏠 README principal](../README.md) · [09 Poesía y antipoesía →](09-poesia-y-antipoesia.md)**
+**[← 07 Narrativa, storytelling y personajes](07-narrativa-storytelling-y-personajes.md) · [📚 Todos los bloques](../README.md#-los-51-bloques) · [🏠 README principal](../README.md) · [09 Poesía y antipoesía →](09-poesia-y-antipoesia.md)**
 
 **[Inicio](../README.md)** · **[Clases](../classes/README.md)** · **[Roles](../roles/README.md)** · **[Rutas](../paths/README.md)** ·
 **[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../sources/README.md)** · **[Estado](../docs/ESTADO.md)** ·

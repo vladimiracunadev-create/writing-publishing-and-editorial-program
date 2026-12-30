@@ -555,6 +555,34 @@ Autor híbrido: tradicional y autopublicado
 Salud, hábitos y sostenibilidad del escritor
 Plan de carrera a cinco años
 """),
+("Premios literarios, certámenes internacionales y oportunidades profesionales del escritor", "Conocer, verificar y elegir premios, concursos, becas y fondos antes de decidir cómo publicar.", """
+Ecosistema mundial de premios y certámenes literarios
+Clasificación de premios, reconocimientos, becas y subvenciones
+Premios literarios de España
+Premios literarios de Chile
+Premios literarios de Argentina, Uruguay y Paraguay
+Premios literarios de México y Centroamérica
+Premios literarios de Colombia, Venezuela, Ecuador, Perú y Bolivia
+Premios literarios del Caribe hispanohablante
+Premios internacionales y participación transfronteriza
+Certámenes de novela y narrativa extensa
+Concursos de cuento, relato breve y microrrelato
+Certámenes de poesía y antipoesía
+Premios de ensayo, filosofía, pensamiento y no ficción
+Premios de investigación y divulgación científica y tecnológica
+Premios de periodismo, crónica y reportaje
+Literatura infantil, juvenil, cómic y novela gráfica
+Premios de dramaturgia, guion y adaptaciones
+Becas de creación, residencias y fondos culturales
+Investigación de convocatorias y verificación de fuentes oficiales
+Análisis comparado de bases, elegibilidad y restricciones
+Jurados, criterios de evaluación y selección de manuscritos
+Preparación profesional del expediente de postulación
+Autoría, inteligencia artificial, originalidad e ineditud
+Dotaciones, anticipos, regalías, contratos y fiscalidad internacional
+Estrategia anual, seguimiento, rechazos y gestión posterior al premio
+Proyecto integrador: portafolio profesional y plan internacional de postulaciones
+"""),
 ("Autopublicación y plataformas online", "Publicar de forma independiente.", """
 Autopublicación: panorama y decisiones
 Amazon KDP: flujo, políticas, ventajas y desventajas

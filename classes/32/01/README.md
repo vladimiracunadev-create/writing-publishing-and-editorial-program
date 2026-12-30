@@ -1,355 +1,373 @@
 <div align="center">
 
-# 📗 Clase 32.01 — IA y edición: panorama y vocabulario
+# 📗 Clase 32.01 — Traducción literaria: panorama y oficio
 
-**Bloque 32 · IA aplicada al ecosistema editorial · clase 1 de 26**
+**Bloque 32 · Localización, traducción e internacionalización · clase 1 de 20**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.20 (otro bloque)](../../31/20/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.02 →](../../32/02/README.md)**
+**[← Clase 31.24 (otro bloque)](../../31/24/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.02 →](../../32/02/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Especialista en IA editorial](../../../roles/especialista-ia-editorial.md)
+**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
 
 ## Antes de empezar
 
-Esta clase abre el bloque sobre inteligencia artificial en el trabajo editorial. Traes de bloques anteriores la idea de cómo recorre un libro el camino desde el original hasta el lector: alguien escribe, alguien edita, alguien corrige, alguien diseña y alguien publica y promociona. Si ya cursaste Corrección y edición profesional, sabes además que cada intervención sobre un texto tiene un responsable. No necesitas saber programar ni haber usado antes una herramienta de inteligencia artificial.
+Para esta clase te conviene traer dos cosas del programa. La primera es la costumbre de separar lo que un texto dice de lo que tú añades al leerlo, que viste en los bloques de lectura. La segunda es el oficio de edición y corrección: saber que una observación útil señala un lugar concreto, explica el efecto y propone sin imponer. No necesitas haber traducido nunca. Sí ayuda leer con cierta soltura algún idioma además del español; los ejemplos usan inglés y van acompañados de una glosa para que puedas seguirlos aunque lo leas despacio.
 
-El caso que nos acompañará es inventado. Lucía Ferrer coordina una editorial de cuatro personas que publica guías prácticas y algo de narrativa. Un lunes, en la reunión de equipo, propone «usar IA para ir más rápido». Mateo, que corrige, contesta que ni hablar de que una máquina reescriba los manuscritos. Valeria, que lleva la promoción, dice que ella ya la usa todos los días. Jorge, el diseñador, pregunta si hablan de las imágenes. Al cabo de media hora han discutido mucho y no han decidido nada, porque cada persona llamaba «IA» a una cosa distinta.
+El caso conductor es el de Irene Salas, personaje inventado. Irene lee mucho en inglés y una editorial pequeña le pide una opinión: tienen dos traducciones de prueba de la primera página de una novela y deben elegir con quién firmar. Irene lee ambas y dice que le gusta más la segunda «porque suena mejor». La editora le pregunta: «¿Suena mejor que qué? ¿Y el original suena así?». Irene no puede responder. Ha juzgado el texto en español como si no viniera de ninguna parte.
 
-Ese es el problema que vas a resolver: tener palabras precisas. Con ellas podrás decir qué herramienta se usa, qué entra en ella, qué sale, quién lo revisa y qué se guarda. Vas a producir un archivo llamado `glosario-ia-editorial.md` con quince términos, cada uno con una definición sencilla y un ejemplo editorial propio. Ese glosario te servirá en todas las clases del bloque, y en las reuniones de tu equipo si lo tienes.
+Esa situación resume el problema de la clase. Una traducción literaria se lee como texto propio y, a la vez, responde por otro texto. Juzgarla pide mirar las dos caras. Al final vas a producir un archivo, `comparacion-traducciones.md`, con un fragmento de una obra, dos traducciones publicadas de ese fragmento y tres decisiones analizadas con su costo.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir un modelo, un producto que lo usa y un flujo de trabajo que incluye personas.
-2. Explicar con palabras propias por qué un modelo de lenguaje produce texto verosímil sin consultar una verdad.
-3. Diferenciar modelos de lenguaje, modelos de imagen, voz sintética y sistemas que combinan herramientas.
-4. Usar con precisión los términos instrucción, contexto, salida, entrenamiento, alucinación, agente y procedencia.
-5. Separar lo que una herramienta hace de lo que aparenta hacer, mediante una prueba concreta.
-6. Describir un uso de IA en una sola frase que diga tarea, material, resultado y responsable.
-7. Redactar un glosario de quince términos con un ejemplo editorial de cada uno.
-
-Fíjate en que ninguno pide saber construir un modelo. Piden hablar de él sin magia y sin miedo, que es lo que hace falta para decidir.
+1. Describir qué hace una persona que traduce literatura, desde la primera lectura hasta la entrega.
+2. Explicar por qué no existe una traducción única y qué obliga a elegir en cada caso.
+3. Distinguir en un fragmento lo que se cuenta, la voz, la forma sonora y el efecto buscado.
+4. Jerarquizar qué debe sobrevivir en un pasaje concreto y justificar lo que sacrificas.
+5. Comparar dos traducciones de un mismo pasaje sin reducir el juicio a «me gusta más».
+6. Identificar qué competencias, herramientas y relaciones profesionales forman parte del oficio.
+7. Reconocer los límites de lo que puedes afirmar cuando no dominas la lengua de partida.
 
 ## Por qué importa
 
-Una palabra demasiado amplia produce decisiones malas. Si la política de una editorial dice «no se permite usar IA», quedan prohibidos, leído al pie de la letra, el corrector ortográfico del procesador de textos, el dictado del teléfono y el filtro de correo no deseado. Nadie quiso decir eso. Si dice «se permite usar IA», cabe desde pedir un sinónimo hasta subir un manuscrito inédito a un servicio gratuito cuyas condiciones nadie ha leído. Tampoco quiso decir eso nadie.
+Buena parte de lo que leemos fue escrito en otro idioma, y quien lo lee traducido lee las decisiones de otra persona. Si esas decisiones aplanan una voz, una novela irónica llega como una novela seria; si calcan la sintaxis, un narrador ágil llega torpe. El lector no suele saber dónde ocurrió el daño: simplemente concluye que el libro es flojo. Por eso la traducción afecta a la recepción de una obra, a la reputación de quien la escribió y al catálogo de quien la publica.
 
-El vocabulario tiene además consecuencias fuera de la editorial. Las plataformas de venta, algunos contratos y algunas normas distinguen entre contenido generado y contenido asistido, o exigen informar de ciertas salidas sintéticas. Para cumplir cualquiera de esas reglas primero tienes que poder describir lo que hiciste. Quien no tiene palabras para su proceso declara de más, de menos o al azar.
-
-Hay, por último, una razón de oficio. Buena parte del entusiasmo y del rechazo descansa en imaginar que la máquina «sabe», «entiende», «busca» o «decide» como una persona. A veces hace algo que se parece mucho al resultado de saber. Parecerse no es lo mismo, y la diferencia se paga en erratas, en citas inexistentes y en promesas que el libro no cumple.
+También importa para quien no va a traducir. Una editora elige traductores, revisa pruebas y responde a quejas. Un agente vende derechos con una muestra traducida. Un autor autoriza ediciones en idiomas que no lee. Todos necesitan un vocabulario para hablar de la traducción que vaya más allá del gusto.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Modelo y producto | El producto añade instrucciones, filtros y memoria al modelo | La misma pregunta puede dar resultados distintos en dos servicios |
-| Entrenamiento | Los parámetros se ajustan con ejemplos previos | Explica lo que el modelo conoce y lo que no |
-| Generación | La salida se compone por probabilidad | Lo verosímil puede ser falso |
-| Contexto | Lo que entra en la conversación condiciona la salida | Sin tu material, la herramienta rellena |
-| Alucinación | Afirmación inventada con forma correcta | Obliga a verificar datos, citas y nombres |
-| Agente | Encadena pasos y usa herramientas | Un error se propaga y puede ejecutar acciones |
+| Lectura previa | La obra entera fija la voz y revela repeticiones y siembras | Sin ella, se decide a ciegas y se corrige tarde |
+| Jerarquía de efectos | Se elige qué sobrevive cuando no puede sobrevivir todo | Convierte el gusto en una decisión explicable |
+| Reconstrucción | El idioma de llegada usa sus propios recursos | Evita el calco y la traducción rígida |
+| Comparación | Dos versiones revelan prioridades distintas | Enseña a ver decisiones que una sola oculta |
+| Oficio | Plazos, contratos, consultas y revisión | La calidad también depende de condiciones materiales |
 
 ## La idea, paso a paso
 
-### Antes del nombre: tres preguntas sobre cualquier herramienta
+### Qué es traducir literatura
 
-Deja por un momento la sigla. Ante cualquier programa que te ofrezca «inteligencia», hazte tres preguntas: ¿qué le doy?, ¿qué me devuelve? y ¿cómo se fabricó la regla que convierte lo primero en lo segundo?
+**Traducir** es producir en un idioma un texto que pueda ocupar el lugar de otro escrito en un idioma distinto. La fórmula parece sencilla, pero cada parte pide atención. «Producir un texto» significa escribir: la traducción tiene párrafos, ritmo y sintaxis propios. «Ocupar el lugar» significa que quien lee la toma como la obra, no como un resumen ni como una explicación de la obra. «De otro» significa que hay una fuente a la que se debe algo.
 
-En un programa clásico, alguien escribió la regla. Si el corrector marca dos espacios seguidos, es porque una persona le dijo: cuando veas dos espacios, avisa. Puedes leer la regla, discutirla y predecir qué hará siempre.
+La traducción **literaria** añade una condición. En un prospecto o en un manual, lo principal es que la información llegue exacta y que nadie se equivoque al actuar. En un cuento, una novela, un poema o un ensayo de autor, la forma participa en el significado. Que una frase sea larga y sinuosa puede representar la duda de un personaje. Que dos capítulos empiecen con las mismas palabras puede ser el hilo que une la obra. Si traduces solo la información, entregas otra cosa.
 
-En los sistemas de aprendizaje automático, nadie escribe la regla completa. Se le muestran muchos ejemplos y un procedimiento matemático ajusta millones de números internos, llamados parámetros, hasta que las salidas se parecen a lo esperado. El resultado es una regla que funciona y que nadie puede leer como se lee una norma ortográfica. Puedes observar qué hace, probarlo, medirlo; no puedes abrirlo y encontrar la línea que dice por qué escogió esa palabra.
+Esto no quiere decir que la literatura admita cualquier libertad. Quiere decir que hay más elementos a los que ser fiel: a los hechos, a la voz, a la forma y al efecto. Cuando esos elementos tiran en direcciones opuestas, hay que elegir.
 
-De ahí salen dos consecuencias prácticas. La primera: la confianza en una herramienta de este tipo se gana probándola en tu tarea y con tu material, no leyendo su publicidad. La segunda: puede acertar noventa veces y fallar la siguiente de un modo raro, que un programa de reglas jamás produciría.
+**Contraejemplo.** Alguien convierte un poema en una explicación en prosa de lo que el poema quiere decir. La explicación puede ser útil en una edición anotada, pero no es una traducción literaria del poema: no ocupa su lugar.
 
-### Inteligencia artificial: un nombre paraguas
+### Por qué no hay una traducción única
 
-**Inteligencia artificial** es un nombre amplio para sistemas que realizan tareas que asociamos con capacidades humanas: reconocer, clasificar, predecir, generar, planificar. No designa una tecnología única ni un producto. El filtro de correo no deseado, el reconocimiento de caracteres que convierte una página escaneada en texto y la herramienta que redacta una contraportada caben todos bajo el paraguas, y no plantean los mismos riesgos.
+Las lenguas no son listas de etiquetas paralelas para las mismas cosas. Una palabra reúne sentidos, registros, asociaciones y sonidos que rara vez coinciden con los de su supuesta equivalente. El inglés «home» puede ser casa, hogar, patria o el lugar al que se vuelve, y la elección depende de la frase. El español distingue «ser» y «estar» donde el inglés usa un solo verbo, de modo que quien traduce debe decidir algo que el original no necesitaba decidir.
 
-Por eso conviene no usarlo solo. En una frase útil, el paraguas se cambia por la función: «un modelo que transcribe audio», «un clasificador que ordena manuscritos por género», «un asistente que propone títulos». La decisión editorial cambia con la función. Transcribir una entrevista grabada para luego cotejarla no se parece a puntuar automáticamente qué originales merecen lectura, porque lo segundo afecta a personas y puede dejar fuera a quien escribe de forma menos habitual.
+Las diferencias gramaticales obligan en los dos sentidos. A veces el idioma de llegada exige información que la fuente no da: el género de un narrador, el trato de tú o de usted entre dos personajes, si una acción está acabada o en curso. Otras veces permite omitirla: el español puede callar el sujeto y dejar en suspenso quién actúa, cosa que el inglés hace con más dificultad. Cada una de esas asimetrías es una decisión.
 
-**Inteligencia artificial generativa** es la parte del paraguas que produce contenido nuevo: texto, imagen, audio, video o código. Nuevo quiere decir que la salida no estaba almacenada tal cual esperando tu pregunta. No quiere decir original en sentido literario ni jurídico, ni garantiza que no se parezca mucho a algo existente.
+A esto se suman las referencias culturales, el humor y los juegos de palabras. Un chiste basado en que dos palabras suenan igual en inglés no funciona si las traduces por separado: las palabras españolas no suenan igual. Tienes que elegir entre conservar la literalidad y perder el chiste, inventar otro chiste que cumpla la misma función, o explicar en nota y perder la risa. Ninguna opción es gratuita.
 
-### El modelo de lenguaje
+De aquí sale una idea central: cada decisión tiene un costo. El oficio consiste en saber cuál es, elegir el menor para ese pasaje y esa obra, y mantener la coherencia. Dos buenos traductores pueden elegir distinto y ambos hacerlo bien. Eso no significa que todas las versiones valgan igual: una versión que invierte el sentido de una frase, pierde una siembra del argumento o convierte a un niño en un catedrático está fallando.
 
-Un **modelo de lenguaje** es un sistema entrenado para producir texto a partir de texto. Su operación básica se puede describir sin fórmulas: dado lo que hay hasta ahora, calcula qué fragmentos podrían venir después y con qué probabilidad, escoge uno, lo añade y repite. Esos fragmentos se llaman **unidades** o, en inglés, *tokens*: pueden ser una palabra corta, un trozo de palabra o un signo.
+### Las capas de un fragmento
 
-Piensa en la frase «La editora revisó el manuscrito y devolvió sus». Lo probable es «notas», «comentarios», «correcciones»; lo improbable, «zanahorias». El modelo no ha visto a esa editora ni ese manuscrito. Sabe, en el sentido estadístico, qué continuaciones encajan con esa forma de decir las cosas.
+Antes de traducir un pasaje conviene mirarlo como una construcción con varios niveles. Tomemos un fragmento inventado en inglés.
 
-Que la operación sea simple de describir no significa que el resultado lo sea. Para continuar bien un argumento jurídico o un diálogo irónico, los parámetros tienen que recoger regularidades muy complejas de la lengua y del mundo descrito en los textos. Por eso estos sistemas resumen, traducen, cambian de registro y razonan sobre problemas con una soltura que habría parecido imposible hace pocos años. Sería un error decir que «solo adivinan la siguiente palabra» como si eso los volviera inútiles.
+> "My aunt kept the letters in a biscuit tin. She said they were nobody's business, and then she read them to anyone who stayed past nine."
 
-El error contrario es concluir que consultan la verdad. La generación, por sí sola, no incluye un paso de comprobación contra los hechos. Si la continuación más verosímil coincide con lo cierto, acierta. Si lo cierto es raro, reciente o está mal representado en lo que aprendió, puede producir con el mismo aplomo algo falso. La fluidez de la frase no informa sobre su verdad.
+Glosa orientativa: mi tía guardaba las cartas en una lata de galletas; decía que no eran asunto de nadie y luego se las leía a cualquiera que se quedara pasadas las nueve.
 
-**Ejemplo.** Pides: «¿En qué año se fundó la imprenta Hermanos Solana de mi pueblo?». La imprenta es inventada y el modelo no tiene nada sobre ella. Una buena respuesta dice que no lo sabe. Una mala respuesta ofrece un año redondo y una breve historia de la familia. Ambas se escriben con la misma sintaxis impecable.
+Lo que se cuenta es claro: una tía, unas cartas, una lata, una contradicción entre lo que dice y lo que hace. La voz es la de alguien que la quiere y la observa con ironía suave. La forma tiene dos frases: la primera corta y plana, la segunda con un giro después de «and then» que funciona como remate. El efecto es una sonrisa que llega al final.
 
-**Contraejemplo.** Pides que convierta en plural una frase que le pegas. Aquí no necesita saber nada del mundo: la tarea se resuelve con el material que tiene delante, y el fallo posible es de ejecución, visible al cotejar.
+![Cuatro capas anidadas de un fragmento literario: información, voz, forma sonora y efecto en quien lee, de la base al centro](../../../assets/diagramas/clases/32-01-3.svg)
 
-![Secuencia de cinco pasos: entrenamiento con ejemplos, ajuste, instrucción del usuario, generación trozo a trozo y revisión humana de la salida](../../../assets/diagramas/clases/32-01-2.svg)
+La figura ordena esas capas desde los hechos hasta lo que provoca el pasaje. Muestra que se puede acertar en la base y fallar arriba: una versión con todos los datos correctos puede haber perdido la sonrisa. La conclusión práctica es que revisar solo la información no basta. La figura deja de valer si se lee como una escala de importancia fija: en una novela de intriga, un dato mínimo de la base, como la hora, puede pesar más que cualquier ritmo.
 
-La secuencia muestra el recorrido desde los ejemplos de entrenamiento hasta lo que lees en pantalla. Sostiene una idea central: entre tu instrucción y la respuesta no aparece ningún paso que garantice la verdad, y por eso la revisión está dibujada como parte del proceso y no como un extra. La figura deja de valer en los productos que añaden una búsqueda o una consulta a documentos antes de generar; ese paso reduce ciertos errores, pero introduce otros, como resumir mal lo encontrado o elegir una página poco fiable.
+Mira ahora dos versiones posibles, escritas para esta clase.
 
-### Entrenamiento, fecha de corte y contexto
+> Versión A: «Mi tía conservaba la correspondencia en un recipiente de galletas. Manifestaba que no era de la incumbencia de nadie, y posteriormente procedía a leerla a toda persona que permaneciera después de las nueve».
 
-El **entrenamiento** es el proceso por el que se ajustan los parámetros con ejemplos. Ocurre antes de que tú llegues. Los **datos de entrenamiento** son esos ejemplos, y su origen es hoy materia de disputa legal y ética, que se trata en la clase Datos de entrenamiento y licencias.
+> Versión B: «Mi tía guardaba las cartas en una lata de galletas. Decía que no eran asunto de nadie, y luego se las leía a todo el que se quedara pasadas las nueve».
 
-Como el entrenamiento termina en algún momento, el modelo tiene una **fecha de corte**: lo ocurrido después no está en sus parámetros. Si la herramienta no consulta nada externo, una política de plataforma cambiada el mes pasado sencillamente no existe para ella, y puede describirte la anterior como si siguiera vigente.
+La versión A conserva los hechos. Pierde la voz: convierte a una sobrina irónica en un funcionario. Al estirar la segunda frase, además, debilita el remate. La versión B mantiene registro y ritmo. No es «la» traducción: podría decirse «con quien aguantara hasta después de las nueve», que añade una pizca de humor y también una pizca que el original no tenía. Ahí ya hay una decisión con costo.
 
-El **contexto** es todo lo que el modelo tiene disponible al generar una respuesta: tu instrucción, lo conversado antes, los archivos que adjuntaste y las instrucciones que el producto añade sin mostrártelas. Tiene un tamaño máximo. En un documento largo puede ocurrir que parte quede fuera o reciba poca atención, y la respuesta no siempre te avisa de ello.
+### El trabajo antes de la primera frase
 
-Conviene separar con cuidado dos cosas que la gente mezcla. Que un texto esté en el contexto no significa que el modelo lo haya aprendido para siempre. Y que el proveedor guarde tus conversaciones, o las use para entrenar versiones futuras, depende de sus condiciones y de la configuración de tu cuenta, no de cómo funciona el modelo en abstracto. Antes de pegar un manuscrito, lee esas condiciones; son cambiantes y hay que verificar su vigencia.
+Quien traduce literatura empieza por leer. Lo ideal es leer la obra entera antes de escribir una sola línea, porque muchas decisiones del principio dependen de lo que ocurre al final. Si un objeto que aparece en la página tres resulta ser la clave del desenlace, conviene haberlo nombrado desde el comienzo de modo que el lector pueda reconocerlo después. Si un personaje usa una muletilla que al final cobra otro sentido, hay que elegir una que soporte los dos.
 
-### La instrucción
+En esa lectura se toman notas: cómo habla cada personaje, qué palabras se repiten, qué referencias hay que investigar, qué pasajes prometen dificultad. De ahí nacen dos herramientas que ya conoces del mundo editorial: un **glosario** de términos y nombres con la solución elegida, y una **hoja de estilo** con las decisiones de convenciones (comillas o rayas, tratamiento, extranjerismos, medidas).
 
-La **instrucción**, o *prompt*, es el texto con el que pides la tarea. No es un conjuro. Es un encargo, y se mejora como se mejora cualquier encargo: diciendo para quién es, qué material usar, qué forma debe tener el resultado, qué no tocar y qué hacer si falta un dato.
+A veces no es posible leerlo todo antes: hay obras que se traducen mientras se escriben, o plazos que obligan a avanzar. Entonces la consecuencia es conocida: habrá que volver atrás y revisar decisiones. Quien lo sabe, lo incluye en el calendario y marca en sus notas las soluciones provisionales.
 
-Compara «mejora este texto» con «señala las concordancias dudosas de este párrafo, sin reescribirlo; para cada una, cita la frase y explica la duda; si no hay ninguna, dilo». La segunda reduce el margen para que la herramienta cambie la voz del autor, produce una salida revisable línea a línea y le ofrece una salida honrosa cuando no encuentra nada, lo que disminuye la tentación de inventar hallazgos.
+La segunda parte del trabajo previo es investigar. Una novela ambientada en un puerto puede pedir vocabulario de navegación; una protagonista enfermera, términos clínicos; una escena de cocina, nombres de ingredientes que cambian de un país hispanohablante a otro. No se trata de saberlo todo, sino de saber a quién preguntar y dónde comprobar. Las preguntas a la autora o al autor, cuando viven y quieren responder, son un recurso valioso; conviene reunirlas y hacerlas concretas.
 
-Aun así, una instrucción precisa no obliga. El modelo puede reescribir aunque le pidas que no lo haga. La instrucción baja la probabilidad de ese desvío; el cotejo es el que lo detecta.
+### El ciclo de decidir y comprobar
 
-Guarda tus instrucciones. La misma tarea con otra formulación, otro modelo o incluso en otro momento puede dar otra salida. Sin la instrucción, la fecha y el nombre de la herramienta no puedes explicar después cómo se obtuvo un texto.
+Traducir un pasaje puede describirse como una secuencia: leer, diagnosticar, jerarquizar, reconstruir y comprobar.
 
-### Modelos de imagen, voz sintética y sistemas multimodales
+**Diagnosticar** es preguntar qué hace el texto en ese punto. ¿Informa, caracteriza, acelera, bromea, prepara algo, cierra algo? Una frase aparentemente banal puede tener una función estructural.
 
-No todo lo generativo es lenguaje. Un **modelo de imagen** produce una ilustración o una fotografía aparente a partir de una descripción o de otra imagen. Aprendió regularidades visuales, no anatomía ni física, y por eso puede dar una mano con un dedo de más o un libro cuyas páginas se abren hacia ningún sitio. También puede escribir letras deformes dentro de la imagen, un problema serio en una portada.
+**Jerarquizar** es decidir qué debe sobrevivir sí o sí. En el ejemplo de la tía, la contradicción entre decir y hacer es irrenunciable; la mención exacta del recipiente es importante pero podría adaptarse si el público no conociera las latas de galletas como escondite; la puntuación puede cambiar.
 
-La **voz sintética** es habla producida por un sistema, sin que una persona grabe esas frases. Puede partir de voces genéricas del proveedor o imitar una voz concreta, lo que se llama clonación de voz y exige consentimiento de la persona imitada. Sus fallos son de otro tipo: acentos mal puestos en nombres propios, siglas leídas como palabras, ironías dichas con tono de manual.
+**Reconstruir** es escribir en español con recursos del español. No se trata de sustituir palabra por palabra y luego suavizar. Se trata de preguntarse cómo diría esto, con esa voz, alguien que escribe en español.
 
-Un modelo **multimodal** admite o produce más de un tipo de contenido: recibe una foto de una página y te devuelve el texto, o escucha una grabación y la resume. Para la editorial eso significa que un solo producto puede tocar texto, imagen y audio, con riesgos distintos en cada uno. La política interna tiene que mirar la tarea, no la marca.
+**Comprobar** es volver a la fuente para verificar que no falta nada ni sobra nada, y luego leer el resultado sin mirar la fuente, mejor en voz alta, para saber si se sostiene como texto.
 
-Y hay sistemas que no generan nada y que conviene nombrar aparte: **clasificadores** que ordenan o etiquetan, **recomendadores** que sugieren libros, **reconocimiento óptico de caracteres**, **transcripción**. Muchos llevan años en el sector. Meterlos en la misma discusión que la generación de capítulos confunde.
+![Secuencia de cinco pasos del trabajo de traducir: leer, diagnosticar, jerarquizar lo que debe sobrevivir, reconstruir y comprobar contra la fuente](../../../assets/diagramas/clases/32-01-1.svg)
 
-### Modelo, producto y flujo
+El diagrama muestra la secuencia de arriba abajo. Lo que sostiene es que la comprobación viene al final y tiene dos direcciones: hacia el original y hacia el lector. La secuencia deja de ser fiel a la práctica si se entiende como una línea que se recorre una vez: se vuelve atrás constantemente, y una decisión tomada en el capítulo veinte puede obligar a revisar el primero.
 
-Aquí está la distinción que más discusiones ahorra. El **modelo** es el sistema que calcula. El **producto** es lo que usas: una página web, una aplicación, una función dentro del procesador de textos. El producto envuelve al modelo con instrucciones propias, filtros, memoria, conexión a buscadores, límites de uso y unas condiciones legales. El **flujo** es cómo encaja todo eso en tu trabajo: quién pide, con qué material, quién revisa, qué se guarda y quién firma.
+### Dos orientaciones y el espacio entre ellas
 
-![Capas anidadas: el modelo en la base, encima el producto que lo envuelve, después las herramientas conectadas y arriba el flujo editorial con personas](../../../assets/diagramas/clases/32-01-1.svg)
+En la reflexión sobre traducción aparece a menudo una tensión que se formuló de distintas maneras. El filósofo Friedrich Schleiermacher, a comienzos del siglo XIX, distinguió entre llevar al lector hacia el autor y llevar al autor hacia el lector. En las últimas décadas, Lawrence Venuti ha discutido esa tensión con los términos de **extranjerización** y **domesticación**, y ha cuestionado que la fluidez haga invisible a quien traduce.
 
-Las capas muestran que cada nivel contiene al anterior y añade decisiones. Sostienen una conclusión práctica: evaluar «el modelo» no basta para aprobar un uso, porque el riesgo de confidencialidad está en el producto y el riesgo de publicar un error está en el flujo. La imagen deja de valer si se toma como una jerarquía de importancia, o si se olvida que algunas organizaciones ejecutan modelos en sus propios equipos, donde las capas existen pero las condiciones las fija quien administra la máquina.
+![Comparación entre acercar el texto al lector de llegada y acercar al lector al texto de partida, con lo que gana y pierde cada orientación](../../../assets/diagramas/clases/32-01-2.svg)
 
-**Ejemplo.** Mateo prueba la misma corrección en dos servicios que anuncian usar modelos parecidos. Uno conserva el voseo; el otro lo normaliza. La diferencia puede estar en las instrucciones ocultas de cada producto. Su conclusión correcta no es «este modelo es mejor», sino «en esta tarea, con esta configuración y esta fecha, este producto respetó la variedad».
+El cuadro compara las dos orientaciones y lo que cuesta cada una. La conclusión que sostiene es que la naturalidad no es neutral: hacer que un texto suene como si hubiera nacido en español es una decisión con consecuencias. Deja de valer si lo conviertes en una elección única para todo el libro. En la práctica se combinan: una novela puede mantener fiestas, comidas y formas de tratamiento propias del original, y a la vez usar un español que no tropieza.
 
-### Alucinación
+Un ejemplo. En una novela ambientada en una ciudad japonesa, los personajes se saludan con fórmulas que no tienen equivalente exacto. Puedes traducirlas por «buenas tardes», conservar la palabra original con una aclaración integrada en la narración, o alternar según la función de la escena. La elección depende del público, del género, de la colección y del peso que ese gesto tenga en la historia. Si el saludo revela jerarquía y la jerarquía importa, borrarlo cuesta caro.
 
-**Alucinación** es el nombre habitual para una afirmación falsa o inventada que el sistema presenta con apariencia de verdad. El término es cómodo y algo engañoso: sugiere una percepción perturbada, cuando lo que ocurre es que la generación produjo una continuación verosímil sin respaldo. Algunas personas prefieren decir «invención» o «fabulación». Usa el que quieras, pero define qué incluye.
+### Qué significa la voz
 
-Incluye referencias bibliográficas que no existen, frases atribuidas a quien nunca las dijo, fechas y cifras sin base, resúmenes de documentos que añaden lo que no estaba y descripciones de funciones que un programa no tiene. No incluye una opinión discutible ni un estilo pobre.
+Se habla mucho de «la voz» y conviene darle contenido. La **voz** es el conjunto de rasgos que hacen reconocible a quien narra o habla: el registro, la longitud habitual de las frases, la preferencia por palabras concretas o abstractas, la ironía, las muletillas, lo que comenta y lo que calla.
 
-Lo peligroso es su forma. Una referencia inventada suele tener autor plausible, título plausible, año y editorial. Nada en su aspecto la distingue de una real. La única defensa es salir de la conversación y buscar la fuente: en un catálogo, en el documento original, en la web oficial. Preguntarle a la misma herramienta «¿estás segura?» no es una comprobación; produce otra continuación, que puede disculparse por algo correcto o reafirmar algo falso.
+Para traducir una voz primero hay que describirla. Un método útil: toma una página y escribe cinco rasgos observables, con ejemplos. «Frases cortas en los momentos tensos», «usa diminutivos para burlarse», «nunca dice "triste", describe gestos». Esa descripción funciona como brújula: cuando dudes entre dos soluciones, elegirás la que respete los rasgos.
 
-### Agentes y pipelines
+La voz puede fallar por exceso de corrección. Un narrador que habla con anacolutos y repeticiones no está mal escrito; está caracterizado. Corregirlo en la traducción es traicionarlo. Y puede fallar por exceso de color: convertir un registro coloquial neutro en una jerga muy local sitúa la historia en un barrio que el original no tenía. En el mercado hispanohablante, donde conviven variedades muy distintas, este es un problema habitual: una expresión de una ciudad puede resultar extraña o ridícula en otra. La decisión sobre qué variedad de español usar suele ser editorial y conviene tomarla al principio.
 
-Un **agente** es un sistema que, para cumplir un objetivo, encadena varios pasos, decide cuál viene después y usa herramientas: buscar, abrir un archivo, ejecutar una operación, escribir un resultado. Un **pipeline** es una cadena de pasos fijada de antemano por una persona. La diferencia está en quién decide el orden.
+### La persona que traduce y su trabajo
 
-Importa porque cambia la naturaleza del riesgo. Cuando un asistente te responde mal, lees un texto malo. Cuando un agente con permisos se equivoca, puede haber modificado un archivo, enviado un mensaje o publicado algo. Cuantos más pasos encadenados, más lugares donde un error inicial se convierte en premisa de los siguientes. Las clases Agentes editoriales y Pipeline multiagente + humano desarrollan el diseño.
+El oficio no es solo lingüístico. Quien traduce literatura suele trabajar por encargo de una editorial, con un contrato que fija idioma, plazo, remuneración, créditos y derechos. En muchos ordenamientos la traducción es una obra derivada protegida, y quien la hace tiene derechos sobre ella, con alcances que dependen de la ley aplicable y del contrato. La clase Traducción y derechos: licencias y contratos entra en ese terreno; aquí basta con saber que existe y que no es asesoría legal.
 
-### Humano en el circuito, responsabilidad y procedencia
+El día a día incluye tareas que no se ven en el libro. Calcular la extensión y el plazo realista; entregar muestras antes de ser contratado; acordar con la editorial criterios de estilo; responder las consultas de la revisión y discutir cambios; corregir pruebas; a veces, acompañar la presentación del libro. Muchas personas combinan la traducción literaria con otros trabajos, y las condiciones varían mucho entre países y editoriales.
 
-**Humano en el circuito** nombra un diseño con puntos donde una persona revisa y puede detener el proceso. El nombre promete más de lo que a veces cumple. Si quien revisa tiene treinta segundos por página, no conoce el tema o no puede rechazar sin que la culpen del retraso, hay una firma, no un control.
+En la relación con la editorial, la comunicación importa. Si descubres a mitad del trabajo que una solución del primer capítulo no funciona, dilo pronto y propón el cambio. Si el original contiene un error evidente, como un personaje que cambia de edad, consulta antes de corregirlo o de reproducirlo: la decisión no es solo tuya.
 
-La **responsabilidad** no se delega en una herramienta. Ante el lector, el autor o la ley responde alguien: una persona o una organización. Cómo se reparte en términos jurídicos depende de la ley aplicable y de los contratos, y aquí no se da asesoría legal. En términos de oficio, la regla de trabajo del bloque es que cada salida usada tiene una persona identificable que la revisó.
+### Competencias y su forma de crecer
 
-La **procedencia** es la historia documentada de cómo llegó un contenido a su forma: quién hizo qué, con qué herramienta y cuándo. No es un adorno burocrático. Permite localizar de dónde salió un error, repetir lo que funcionó y declarar con exactitud.
+El conocimiento de la lengua de partida es necesario y no basta. Quien traduce literatura necesita escribir muy bien en la lengua de llegada, porque el resultado es un texto en esa lengua. Por eso se suele traducir hacia la lengua que se domina como escritor, aunque hay excepciones y contextos donde se trabaja en la otra dirección con revisión especializada.
 
-### Lo que hace y lo que parece hacer
+Necesita también conocer el género. Una novela negra, un libro infantil y un ensayo filosófico piden soluciones distintas, y quien no ha leído el género en español corre el riesgo de inventar convenciones que ya existen. Necesita saber documentarse. Y necesita tolerar la revisión: recibir un texto lleno de observaciones forma parte del trabajo.
 
-La interfaz conversacional invita a tratar la herramienta como a un colega. Responde en primera persona, agradece, se disculpa, dice «he revisado el documento». Esas frases son parte de la salida y no prueban que la revisión haya ocurrido como la imaginas.
+¿Cómo se entrena? Traduciendo fragmentos breves y comparándolos con traducciones publicadas; pidiendo a alguien que lea solo el resultado y marque lo que le suena raro; anotando cada decisión con su razón; y releyendo tu propia traducción semanas después, cuando ya no escuchas el original por debajo.
 
-![Cuatro cuadrantes que cruzan la apariencia de competencia con la capacidad comprobada, para separar lo fiable de lo que solo suena bien](../../../assets/diagramas/clases/32-01-3.svg)
+### Comparar para aprender a ver
 
-El cuadro cruza la apariencia de competencia con lo que puedes comprobar. El cuadrante que más daño hace es el de lo que parece y no hace, porque desactiva tu vigilancia: una bibliografía bien formateada da menos ganas de revisar que una desordenada. No sirve para clasificar herramientas de una vez y para siempre; una tarea puede cambiar de cuadrante con otro producto, otro idioma o un archivo más largo. Sirve para recordarte que la celda se decide con una prueba.
+Comparar dos traducciones es una de las mejores escuelas, porque cada diferencia señala un lugar donde alguien tuvo que decidir. Al leer una sola versión, las soluciones parecen inevitables. Al leer dos, ves que no lo eran.
 
-Hay una prueba barata que puedes aplicar hoy. Antes de confiar en una función, dale un caso en el que conozcas la respuesta y que incluya una trampa. Si quieres que revise nombres en un capítulo, siembra tú dos variaciones y mira si las encuentra y cuántas inventa. Pide que resuma una cláusula con una excepción y comprueba si la excepción sobrevive. Lo que aprendas vale para esa tarea; no lo extiendas al resto sin probar.
+Para comparar con provecho, sigue un orden. Primero, mira el original y describe qué hace el pasaje. Después lee cada versión por separado. Luego alinéalas frase a frase. Marca las diferencias y clasifícalas: de sentido, de registro, de ritmo, de referencia cultural, de convención. Por último, para cada diferencia relevante, pregúntate qué ganó y qué perdió cada solución.
 
-### Una frase que describe un uso
+Evita dos atajos. El primero es declarar ganadora a la versión que se parece más a lo que tú habrías escrito. El segundo es concluir que «cada una es válida a su manera» sin mirar. Algunas diferencias son de gusto defendible; otras son errores. Distinguirlas es el objetivo.
 
-Con todo lo anterior puedes construir la herramienta más útil de la clase: la frase de uso. Tiene cinco huecos.
+Ten presente también la época. Una traducción de hace décadas puede usar un español que hoy suena formal o marcado, sin que entonces lo fuera. Antes de llamarlo defecto, considera cuándo se hizo y para qué público.
 
-> Para **[tarea]**, se entrega a **[producto y versión si consta]** el **[material]**; produce **[salida]**, que **[persona]** revisa contra **[criterio]** antes de **[destino]**.
+### Cuando no lees bien la lengua de partida
 
-Aplícala a Valeria: «Para preparar el boletín, se entrega a un asistente de texto la sinopsis ya aprobada y el calendario; produce diez asuntos de correo, que Valeria revisa contra el contenido real del libro antes de enviar». De pronto la discusión es concreta. Se ve que no entra ningún manuscrito ajeno, que la salida es corta y revisable y que hay responsable.
+Puedes comparar traducciones aunque tu nivel del idioma original sea limitado, siempre que declares ese límite. Lo que sí puedes hacer: observar diferencias entre las dos versiones españolas, señalar incoherencias internas, juzgar la naturalidad, y formular preguntas concretas para alguien que domine la fuente. Lo que no puedes afirmar sin ayuda: cuál es más fiel al sentido, si una ironía se conservó o si falta un matiz.
 
-Ahora imagina otra: «Para acelerar, se suben a un servicio gratuito los originales recibidos; produce una puntuación, que nadie revisa, antes de contestar a sus autores». La misma sigla, «IA», cubría ambas. La frase deja a la vista permisos que faltan, personas afectadas y ausencia de revisión.
+Las herramientas automáticas pueden darte una glosa aproximada de una frase. No la tomes como prueba de sentido: una traducción automática puede equivocarse con fluidez. Úsala para formular dudas, no para resolverlas, y declara su uso.
 
-Cuando no puedas rellenar un hueco, no tienes un uso definido. Tienes una idea, y conviene no aprobarla todavía.
+### Por qué la traducción envejece y se vuelve a traducir
 
-### Decidir con el vocabulario en la mano
+Es frecuente que una obra clásica tenga varias traducciones al español hechas en momentos distintos. No siempre es porque la anterior fuera mala. Cambian el idioma de llegada, las expectativas del público, el conocimiento sobre la obra y las convenciones editoriales. Una edición antigua pudo suprimir pasajes por censura o por pudor, o adaptar nombres porque era costumbre. Una nueva traducción puede restituirlos, o puede simplemente proponer otra lectura.
 
-El vocabulario no decide por ti, pero ordena las preguntas. Para cada uso mira el material (¿es tuyo, ajeno, confidencial, con datos personales?), la salida (¿es interna o la verá el público?), la reversibilidad (¿se puede deshacer?) y la verificación (¿puedes comprobar el resultado y cuánto cuesta hacerlo?). Si comprobar cuesta más que hacer la tarea a mano, la ganancia prometida no existe, por impresionante que sea la demostración.
+La retraducción también tiene un motivo comercial y jurídico: una editorial que no puede usar una traducción anterior, porque los derechos sobre ella pertenecen a otro, encarga una propia. Las dos razones conviven. Para quien estudia el oficio, las retraducciones son un material excelente, porque muestran el mismo problema resuelto en contextos diferentes.
 
-También hay razones para no usar la herramienta aunque funcione: un contrato que lo prohíbe, un autor que no consiente, una tarea que es precisamente lo que quieres aprender a hacer. Decir «no, en este caso» es una decisión técnica tan legítima como decir que sí.
+### Las condiciones que rodean la calidad
+
+La calidad no depende solo del talento. Depende del plazo, de la remuneración, de si hubo revisión, de si la persona pudo leer antes la obra y consultar dudas, de si la editorial definió criterios. Un encargo con plazo imposible empuja a soluciones fáciles. Un proceso sin cotejo deja pasar omisiones.
+
+Si trabajas del lado de la editorial, pregúntate qué condiciones ofreces antes de juzgar el resultado. Un buen encargo describe el público, la colección, la variedad de español, las convenciones, el calendario, el canal de consultas y el proceso de revisión. Esa información reduce errores más que cualquier corrección tardía. Si trabajas como traductor o traductora, pide por escrito lo que no te den: preguntar por la variedad de destino o por quién revisa no es impertinencia, es la forma de evitar que dos personas trabajen con supuestos opuestos y lo descubran al final.
+
+### La prueba de traducción
+
+Muchas editoriales piden una muestra antes de encargar un libro. La prueba sirve a las dos partes si se plantea bien. Debe tener una extensión razonable, incluir un pasaje representativo, tal vez con diálogo y una dificultad, y evaluarse contra criterios conocidos. Si la editorial evalúa con «a ver cuál me gusta», premiará la fluidez y castigará las decisiones arriesgadas, aunque sean correctas.
+
+Una evaluación útil mira, como mínimo, la exactitud de sentido, la voz, la naturalidad del español, la coherencia interna y las consultas que la persona hizo o anotó. Las consultas son reveladoras: quien señala una ambigüedad del original y propone dos soluciones demuestra haber leído con atención. Las condiciones de las pruebas, incluida si se remuneran, varían; conviene acordarlas por escrito.
+
+### Qué no es parte del oficio literario
+
+Para cerrar la definición conviene marcar los bordes. **Adaptar** es modificar una obra para un medio, un público o una cultura distintos, cambiando más que el idioma: convertir una novela en versión para niños, por ejemplo. **Localizar** incluye traducir y adaptar formato, unidades, precios y metadatos, y se verá en su propia clase. La **posedición** es revisar un texto generado por una máquina, con sus riesgos particulares. Un mismo profesional puede hacer las cuatro cosas, pero son encargos distintos, con expectativas y, a menudo, con remuneraciones distintas. Confundirlos genera conflictos: si pides una traducción y esperas una adaptación, o al revés, el desacuerdo llegará tarde.
 
 ## Ejemplo guiado
 
-### Caso 1: la reunión de Lucía, traducida a frases de uso
+### Caso 1: tres decisiones en una escena
 
-Los personajes y diálogos son ficticios. Lucía pide repetir la reunión con una condición: nadie puede decir «IA» a secas.
+Todo el material siguiente es inventado para la clase. El original, de una novela ficticia:
 
-**Paso 1: recoger lo que cada persona quería decir.** Lucía anota las frases originales. Lucía: «Usar IA para ir más rápido». Mateo: «Que no reescriba manuscritos». Valeria: «Yo ya la uso». Jorge: «¿Imágenes también?».
+> "Don't you start," said Nan, without looking up from the peas. "You start, and then your father starts, and then we're all started, and the roast goes cold."
 
-**Paso 2: preguntar por la tarea.** ¿Ir más rápido en qué? Lucía responde, tras pensar, que en contestar a quienes envían originales y en preparar fichas de catálogo. Mateo teme una corrección que cambie frases sin marcarlo. Valeria redacta publicaciones. Jorge a veces hace bocetos de ambientación para hablar con los autores.
+Glosa: «No empieces», dijo la abuela sin levantar la vista de los guisantes. «Empiezas tú, luego empieza tu padre, luego ya estamos todos empezados y el asado se enfría».
 
-**Paso 3: completar la frase de uso.** El equipo rellena cuatro:
+**Paso 1, diagnosticar.** Nan es una abuela que manda con humor. El pasaje caracteriza. La gracia está en la repetición de «start», que culmina en la construcción rara «we're all started», casi infantil, y en la caída doméstica: el asado.
 
-- Para redactar el acuse de recibo, se entrega a un asistente la plantilla propia sin datos del remitente; produce una versión más clara que Lucía revisa antes de guardarla como plantilla.
-- Para detectar erratas, se entrega a una función de corrección un capítulo autorizado por escrito; produce marcas, que Mateo acepta o rechaza una a una antes de pasar a pruebas.
-- Para las publicaciones, se entrega a un asistente la ficha aprobada del libro; produce borradores que Valeria contrasta con el libro antes de programarlos.
-- Para bocetos internos, se entrega a un modelo de imagen una descripción sin nombres de artistas; produce ambientes que Jorge muestra al autor como referencia, nunca como arte final.
+**Paso 2, jerarquizar.** Irrenunciable: la repetición creciente y el remate cotidiano. Importante: el registro oral. Negociable: la palabra exacta que se repite, siempre que permita la acumulación.
 
-**Paso 4: mirar lo que la frase revela.** En la segunda aparece una condición que nadie tenía: autorización escrita del autor. En la primera, que no hace falta enviar ningún dato personal. En la cuarta, un límite de destino. Las puntuaciones automáticas de originales, que Lucía había insinuado al principio, no sobreviven al ejercicio: nadie quiso poner su nombre como revisor de una nota que no sabrían justificar.
+**Paso 3, primera versión.**
 
-**Antes:** «Vamos a usar IA». **Después:** «Aprobamos tres usos con revisor y destino definidos, uno de ellos sujeto a permiso, y descartamos puntuar originales». Nadie ha cambiado de opinión sobre la tecnología en general. Han dejado de discutir sobre ella.
+> «No te pongas —dijo la abuela sin levantar la vista de los guisantes—. Te pones tú, luego se pone tu padre, luego ya estamos todos puestos y se enfría el asado».
 
-### Caso 2: una respuesta que parece una consulta
+**Paso 4, comprobar.** «Ponerse» permite repetir tres veces y el «todos puestos» conserva la rareza cómica. El costo: «no te pongas» sin complemento puede sonar incompleto en algunas variedades, y «puestos» puede leerse como «ebrios» en algunos contextos. Irene lo anota y prueba otra opción.
 
-El intercambio siguiente es inventado para mostrar el mecanismo.
+> «No empieces —dijo la abuela sin apartar los ojos de los guisantes—. Empiezas tú, después empieza tu padre, después estamos todos empezando, y el asado, frío».
 
-> Persona: ¿Has revisado mi archivo de estilo?
-> Herramienta: Sí, lo he revisado. Recomiendas la raya para incisos y las comillas angulares.
+Aquí la construcción final es más correcta y algo menos cómica; a cambio, «el asado, frío» añade un golpe seco. La tercera decisión es cómo nombrar a la abuela: «Nan» es un apodo familiar. Opciones: conservar «Nan» (el lector puede no entender que es la abuela), usar «la abuela» (se pierde el apodo) o inventar «la Nana» (suena a niñera en muchos países). Irene elige «la abuela» y anota que, si más adelante el apodo se vuelve importante, deberá revisar.
 
-Jorge nunca adjuntó el archivo. La respuesta suena a confirmación y describe convenciones frecuentes en español, así que tiene muchas posibilidades de coincidir con la realidad por azar estadístico.
+**Decisiones registradas.** Repetición: verbo «empezar», motivo: registro claro en más variedades. Remate: elipsis final, motivo: conserva la caída. Apodo: «la abuela», motivo: comprensión; riesgo: perder un rasgo de la voz familiar.
 
-**Diagnóstico.** La herramienta produjo una continuación coherente con la pregunta. No hubo lectura, porque no había nada que leer en el contexto.
+Observa que la versión final no es indiscutible. Es defendible, y cada elección tiene su costo escrito.
 
-**Prueba.** Jorge abre una conversación nueva, adjunta el archivo y añade una norma extravagante e inventada: los títulos de capítulo terminan siempre en dos puntos. Pide que cite textualmente las tres primeras normas y que indique si no puede leer el archivo. Si la cita coincide letra por letra, el contenido entró en el contexto. Si la norma extravagante no aparece cuando la busca, algo falla.
+### Caso 2: juzgar dos muestras
 
-**Lección para el glosario.** Bajo «contexto» escribe: «lo que la herramienta tiene delante al responder; que diga que leyó algo no demuestra que lo tuviera».
+La editorial de Irene recibe dos muestras de la escena de la tía. La primera es la versión A de antes, correcta en datos y rígida. La segunda dice así:
+
+> «Las cartas vivían en una lata de galletas. Mi tía juraba que no eran cosa de nadie, y a las nueve en punto se ponía a leérselas al primero que no se hubiera ido».
+
+Irene ahora compara por capas. En los hechos, la segunda introduce un cambio: el original dice «past nine», pasadas las nueve, y no que la lectura empiece a las nueve en punto. También «juraba» intensifica «she said», y «las cartas vivían» agrega una personificación que no estaba. En la voz y el efecto, la segunda es más viva. Su informe queda así: la muestra A necesita trabajo de registro en todo el texto; la muestra B tiene buena voz y un problema de control de sentido que se puede corregir con indicaciones claras y un cotejo. Recomienda B condicionada a una segunda prueba con el criterio explícito: no añadir imágenes ni precisiones.
+
+Antes, Irene habría dicho «la segunda suena mejor». Ahora dice por qué, y qué riesgo trae elegirla.
 
 ## Práctica
 
-### Taller: tu glosario y tu mapa de usos
+### Taller: un fragmento, dos versiones, tres decisiones
 
-**Materiales.** Un archivo de texto; la lista de términos de esta clase; acceso opcional a una herramienta generativa; las condiciones de privacidad de esa herramienta si decides usarla. No subas textos ajenos ni datos personales.
+**Materiales.** Una obra literaria en lengua extranjera de la que existan al menos dos traducciones publicadas al español. Los clásicos en dominio público son una buena opción porque suelen tener varias; recuerda que la obra original puede estar en dominio público y sus traducciones no. Elige un fragmento de entre 100 y 250 palabras. Un diccionario de la lengua de partida, un diccionario de español y tu archivo de notas.
 
-**Tiempo.** Unos noventa minutos.
+**Tiempo.** Dos sesiones de una hora y cuarto.
 
-1. **Inventario (10 min).** Anota todos los programas de tu trabajo o estudio que creas que usan inteligencia artificial. Junto a cada uno escribe qué le das y qué devuelve.
-2. **Clasificación (10 min).** Etiqueta cada uno: genera, clasifica, recomienda, reconoce o no lo sé. «No lo sé» es una respuesta válida que señala qué investigar.
-3. **Primera versión del glosario (30 min).** Escribe quince términos sin consultar herramientas: inteligencia artificial, IA generativa, modelo, modelo de lenguaje, entrenamiento, instrucción, contexto, salida, alucinación, agente, humano en el circuito, procedencia, voz sintética, multimodal y condiciones de uso. Cada uno con definición de una o dos frases y un ejemplo editorial.
-4. **Prueba de circularidad (10 min).** Subraya las definiciones que usan la palabra definida o un sinónimo sin explicarlo. Reescríbelas.
-5. **Prueba con otra persona (15 min).** Lee cinco definiciones a alguien ajeno y pídele un ejemplo nuevo de cada una. Si no puede, corrige.
-6. **Frases de uso (15 min).** Escribe tres frases completas con sus cinco huecos, una de ellas sobre un uso que rechazarías, y explica por qué.
+1. **Contexto (15 min).** Anota obra, autoría, año de publicación del original, y de cada traducción el nombre de quien tradujo, editorial y año.
+2. **Lectura del original (20 min).** Describe el pasaje en las cuatro capas. Señala dos dificultades que esperas.
+3. **Lectura de cada versión por separado (15 min).** Sin compararlas todavía, anota dos aciertos y dos dudas de cada una.
+4. **Alineación (20 min).** Coloca las versiones frase a frase junto al original en una tabla de tres columnas.
+5. **Tres decisiones (30 min).** Elige tres diferencias significativas, de tipos distintos. Para cada una: qué dice la fuente, qué hizo cada versión, qué gana y qué pierde, y cuál defenderías y por qué.
+6. **Límites (10 min).** Escribe qué no pudiste verificar y a quién preguntarías.
+7. **Segunda lectura (20 min, otro día).** Lee solo las versiones españolas en voz alta. Corrige en tu análisis lo que ahora veas distinto.
 
-**Entregables.** `glosario-ia-editorial.md` con los quince términos y `frases-de-uso.md` con las tres frases y el inventario.
+**Entregables.** `comparacion-traducciones.md` con los pasos anteriores y `decisiones.md` con un glosario de al menos cinco soluciones observadas. Cita solo el fragmento breve necesario, con su procedencia; no copies capítulos ni subas el texto completo a ningún servicio.
 
-### Si no puedes o no quieres usar una herramienta
+### Variante si no lees la lengua original
 
-Todo el taller funciona sin ella. Para la prueba de lo que parece y lo que hace, pide a una persona que escriba cuatro respuestas breves a preguntas sobre un libro que no ha leído, procurando sonar segura, y marca qué indicios te habrían permitido sospechar. Comprobarás que casi ninguno está en la forma del texto.
+Elige dos traducciones de la misma obra y compara solo lo que puedes: registro, coherencia, decisiones visibles sobre nombres y referencias. Formula tres preguntas precisas para alguien que sí lea el original, y declara que no evaluaste fidelidad.
 
 ## Ejercicios
 
-### 1. Sustituye el paraguas
+### 1. Nombra las capas
 
-Reescribe estas frases sin la sigla: «La IA corrigió el libro», «Usamos IA en marketing», «La portada es de IA», «La IA leyó los originales».
+Toma un párrafo de ficción en español y describe qué se cuenta, qué voz lo cuenta, cómo suena y qué provoca.
 
-**Criterio de aceptación:** cada reescritura dice qué tipo de sistema, sobre qué material y quién revisó; si falta información, lo dice en lugar de suponerla. **Pista:** «la portada es de IA» puede querer decir que se generó entera, que se amplió el fondo o que se retocó un objeto.
+**Criterio de aceptación:** cada capa lleva al menos un rasgo observable con una cita breve. **Pista:** si «cómo suena» se te resiste, cuenta las palabras de cada frase y mira dónde cambia la longitud.
 
-### 2. Modelo, producto o flujo
+### 2. El costo de cada solución
 
-Asigna cada problema a una capa: (a) el servicio conserva las conversaciones; (b) nadie comprueba las citas antes de imprimir; (c) la salida cambia una forma regional; (d) la aplicación no admite archivos largos; (e) se aprueba sin tiempo para leer.
+Escribe en inglés o en otra lengua una frase con un juego de palabras sencillo, o toma una de tu propia cosecha en español y tradúcela a otra lengua. Propón tres soluciones y di qué pierde cada una.
 
-**Criterio:** cada asignación con una razón y una medida posible. **Solución comentada:** (c) puede deberse al modelo o a las instrucciones del producto; lo honrado es decir que sin probar no puedes separarlos.
+**Criterio:** las tres soluciones deben ser distintas en estrategia, no sinónimos entre sí. **Solución comentada:** las estrategias típicas son reproducir el juego con otras palabras, conservar el sentido y perder el juego, o compensarlo en otro punto cercano del texto.
 
-### 3. Verosímil o verificado
+### 3. Detecta la voz falseada
 
-Toma cinco afirmaciones de cualquier origen sobre un libro o una editorial y clasifícalas en verificadas, no verificadas o falsas. Indica dónde comprobaste cada una.
+Reescribe un párrafo coloquial tuyo en registro administrativo y otro en jerga muy local. Explica qué personaje aparece en cada caso.
 
-**Criterio:** ninguna se marca como verificada sin una fuente que hayas abierto. **Pista:** «aparece en muchas webs» no identifica el origen; todas pueden copiar la misma página.
+**Criterio:** las tres versiones comunican los mismos hechos. **Pista:** observa los verbos; «proceder a» y «efectuar» cambian al hablante de inmediato.
 
-### 4. Diseña una prueba con trampa
+### 4. Jerarquiza
 
-Elige una función que te gustaría usar y escribe un caso de prueba con respuesta conocida, una dificultad escondida y un criterio de aprobado fijado antes de probar.
+Para un pasaje de diálogo, ordena cuatro elementos que podrían perderse y justifica el orden. Luego cambia el género de la obra, de comedia a novela negra, y revisa el orden.
 
-**Criterio:** otra persona podría ejecutarlo y llegar al mismo veredicto. **Pista:** si el criterio es «que quede bien», todavía no hay criterio.
+**Criterio:** al menos una posición cambia y explicas por qué. **Pista:** el género modifica qué efecto es irrenunciable.
 
-### 5. Explica sin metáforas humanas
+### 5. Evalúa una muestra
 
-Explica en ciento cincuenta palabras cómo produce texto un modelo de lenguaje sin usar «sabe», «piensa», «entiende» ni «quiere».
+Escribe un informe de media página sobre una de las versiones del caso 2, dirigido a una editora que no lee inglés.
 
-**Criterio:** la explicación menciona ejemplos de entrenamiento, probabilidad, contexto y ausencia de comprobación automática. **Solución comentada:** puedes escribir «calcula», «ajusta», «produce» y «recibe». Si te cuesta, has descubierto cuánto del lenguaje habitual presupone una mente.
+**Criterio:** separa hechos comprobables de juicios de estilo y propone una acción concreta. **Solución comentada:** un buen informe dice qué se verificó contra el original, qué falta cotejar y qué instrucción daría para la versión siguiente.
+
+### 6. Encargo por escrito
+
+Redacta el encargo de traducción de una novela inventada: público, variedad de español, convenciones, plazo, consultas y revisión.
+
+**Criterio:** una persona ajena podría empezar a trabajar sin hacerte preguntas básicas. **Pista:** revisa si dijiste quién decide cuando haya desacuerdo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «La IA dice que…» usado como argumento | Se trata la salida como fuente | Buscar la fuente original o presentarlo como borrador sin valor de prueba |
-| Una política que prohíbe o permite «la IA» | Término paraguas sin funciones | Enumerar usos con material, salida, revisor y destino |
-| Creer que la herramienta recuerda para siempre lo pegado | Confusión entre contexto y entrenamiento | Leer condiciones y ajustes de la cuenta antes de entregar nada |
-| Preguntar «¿estás segura?» para verificar | Se confunde insistencia con comprobación | Contrastar fuera de la conversación |
-| Generalizar de una demostración | La prueba fue fácil o elegida por quien vende | Probar con material propio y trampas |
-| Llamar control humano a una firma | La persona no tiene tiempo ni autoridad | Definir qué revisa, cuánto tarda y que puede rechazar |
+| La versión suena rígida y extraña | Se calca la sintaxis de la fuente | Cierra el original y reescribe la frase como la diría la voz en español |
+| Se elige la traducción «que suena mejor» | Se juzga sin mirar la fuente | Compara por capas, con el original delante |
+| Un personaje cambia de forma de hablar | No se describió la voz ni se registró | Fija cinco rasgos y un glosario antes de avanzar |
+| Aparecen imágenes o precisiones nuevas | El afán de vivacidad sustituye al cotejo | Verifica cada añadido y justifícalo o quítalo |
+| Las referencias se explican en exceso | Se desconfía del lector | Mide qué necesita el público y prefiere integrar antes que anotar |
+| Se descubre tarde que una palabra era clave | Se tradujo sin leer la obra completa | Lee antes y marca soluciones provisionales |
 
-El error más grave del cuadro es el primero, porque convierte una frase sin respaldo en autoridad. En una reunión, «lo dijo la herramienta» cierra discusiones que deberían abrirse; en un libro, deja una afirmación sin origen que alguien tendrá que defender cuando un lector la cuestione. Trata cada salida como trataría una nota anónima: puede ser útil, pero todavía no prueba nada.
+El más dañino es el segundo, porque lo comete quien decide. Una editora que solo lee la versión de llegada premiará la fluidez, y la fluidez puede esconder omisiones e inversiones. El remedio es incluir en el proceso a alguien que coteje, aunque sea en una muestra representativa.
 
-El segundo en importancia es la política de una sola palabra. Parece prudente y produce el efecto contrario: como no se puede cumplir literalmente, cada persona interpreta por su cuenta y nadie declara lo que hace por miedo a haber incumplido.
+El cuarto merece atención aparte. La tentación de mejorar el original es fuerte en quien escribe bien. Algunas obras tienen frases planas a propósito; volverlas brillantes es cambiar la obra.
 
 ## Autoevaluación
 
-**1. ¿Qué diferencia un modelo de un producto?**
+**1. ¿Por qué la traducción literaria no puede reducirse a transmitir información?**
 
 <details><summary>Respuesta</summary>
 
-El modelo calcula una salida a partir de una entrada. El producto lo envuelve con interfaz, instrucciones propias, filtros, memoria, herramientas y condiciones de uso. Por eso dos productos pueden comportarse de forma distinta aunque partan de modelos parecidos.
+Porque en la literatura la forma participa del significado: la voz, el ritmo, las repeticiones y el efecto forman parte de la obra. Una versión con los datos correctos puede haber perdido aquello que la hace literatura.
 
 </details>
 
-**2. ¿Por qué un texto fluido y seguro puede ser falso?**
+**2. ¿Qué quiere decir que cada decisión tiene un costo?**
 
 <details><summary>Respuesta</summary>
 
-Porque la generación compone continuaciones verosímiles y no incluye por sí misma una comprobación contra los hechos. La corrección de la forma no depende de la verdad del contenido.
+Que al conservar un elemento a menudo se sacrifica o se modifica otro. Reproducir un juego de palabras puede cambiar los objetos mencionados; conservarlos puede perder la broma. Decidir es elegir qué pérdida es menor en ese pasaje.
 
 </details>
 
-**3. Una herramienta afirma haber leído tu archivo. ¿Cómo lo compruebas?**
+**3. ¿Dos versiones distintas pueden ser ambas buenas? ¿Toda versión es buena?**
 
 <details><summary>Respuesta</summary>
 
-Pidiendo algo que solo pueda saberse leyéndolo, como citar un detalle singular que hayas puesto, y cotejando letra por letra. La afirmación de haber leído forma parte de la salida y no prueba nada.
+Sí a lo primero: hay más de una solución defendible. No a lo segundo: una versión que invierte el sentido, borra la voz o pierde una siembra del argumento falla, y puede demostrarse contra la fuente.
 
 </details>
 
-**4. ¿Qué distingue un agente de un pipeline?**
+**4. ¿Por qué conviene leer la obra completa antes de empezar?**
 
 <details><summary>Respuesta</summary>
 
-En el pipeline una persona fija de antemano la secuencia de pasos. El agente decide qué paso sigue y qué herramienta usa para alcanzar un objetivo. Esa autonomía exige limitar permisos y prever aprobaciones.
+Porque las decisiones tempranas dependen de datos posteriores: objetos que serán claves, muletillas que cambian de sentido, información sobre género o relaciones que condiciona la gramática de llegada.
 
 </details>
 
-**5. ¿Pegar un texto en una conversación implica que el modelo lo aprende?**
+**5. ¿Qué diferencia hay entre domesticar y extranjerizar, y por qué no se elige una vez para siempre?**
 
 <details><summary>Respuesta</summary>
 
-No necesariamente. Entra en el contexto de esa respuesta. Que se conserve o se use para entrenar depende de las condiciones y la configuración del servicio, que hay que leer y que pueden cambiar.
+Domesticar acerca el texto a las costumbres de llegada; extranjerizar mantiene rasgos ajenos aunque exijan más al lector. Se combinan según el elemento y su función, porque borrar o conservar no tiene el mismo valor en un saludo decorativo que en uno que define una jerarquía.
 
 </details>
 
-**6. ¿Qué cinco datos contiene una frase de uso?**
+**6. Comparas dos versiones pero no lees bien el original. ¿Qué puedes afirmar?**
 
 <details><summary>Respuesta</summary>
 
-Tarea, herramienta, material entregado, salida con su revisor y criterio, y destino. Si falta alguno, el uso no está definido todavía.
+Diferencias internas, coherencia, naturalidad y decisiones visibles sobre nombres o referencias, y preguntas para un cotejador. No puedes afirmar cuál es más fiel sin ayuda competente.
 
 </details>
 
-**7. ¿Cuándo un control humano es de pura formalidad?**
+**7. ¿Qué información de un encargo reduce errores antes de que ocurran?**
 
 <details><summary>Respuesta</summary>
 
-Cuando quien revisa no dispone de tiempo, conocimiento o autoridad para rechazar. Existe la firma pero no la posibilidad real de detener un error.
+Público y colección, variedad de español, convenciones ortotipográficas, calendario, canal de consultas, proceso de revisión y quién decide en caso de desacuerdo.
 
 </details>
 
-**8. ¿Es toda inteligencia artificial generativa?**
+**8. ¿Por qué una retraducción no implica que la anterior fuera mala?**
 
 <details><summary>Respuesta</summary>
 
-No. Hay sistemas que clasifican, recomiendan, reconocen caracteres o transcriben sin producir contenido creativo nuevo. Mezclarlos en una misma regla genera confusiones.
+Porque cambian la lengua, el público, el conocimiento de la obra y las convenciones; además, motivos de derechos pueden llevar a encargar una versión nueva aunque la anterior fuera buena.
 
 </details>
 
@@ -357,78 +375,75 @@ No. Hay sistemas que clasifican, recomiendan, reconocen caracteres o transcriben
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Modelo | model | Sistema ajustado con ejemplos que convierte una entrada en una salida. |
-| Modelo de lenguaje | language model | Modelo que produce texto componiendo fragmentos según probabilidades. |
-| Unidad o fragmento | token | Trozo de texto con el que el modelo opera: palabra, parte de palabra o signo. |
-| Entrenamiento | training | Ajuste de los parámetros del modelo a partir de ejemplos. |
-| Instrucción | prompt | Encargo escrito que orienta la salida. |
-| Contexto | context window | Material disponible para generar una respuesta, con un tamaño máximo. |
-| Fecha de corte | knowledge cutoff | Límite temporal de lo aprendido en el entrenamiento. |
-| Alucinación | hallucination | Afirmación inventada presentada con apariencia de verdad. |
-| Multimodal | multimodal | Que admite o produce varios tipos de contenido. |
-| Voz sintética | synthetic voice | Habla producida por un sistema sin grabar esas frases a una persona. |
-| Agente | agent | Sistema que decide y encadena pasos usando herramientas. |
-| Procedencia | provenance | Historia documentada de cómo se creó y modificó un contenido. |
+| Lengua de partida | source language | Idioma en que está escrito el texto que se traduce. |
+| Lengua de llegada | target language | Idioma en que se escribe la traducción. |
+| Voz | voice | Rasgos que hacen reconocible a quien narra o habla. |
+| Domesticación | domestication | Orientación que acerca el texto a las costumbres del público de llegada. |
+| Extranjerización | foreignization | Orientación que conserva rasgos ajenos aunque exijan más al lector. |
+| Calco | calque | Reproducción de una estructura o expresión de la fuente que resulta impropia en la llegada. |
+| Compensación | compensation | Recuperar en otro lugar del texto un efecto que se perdió. |
+| Retraducción | retranslation | Nueva traducción de una obra que ya había sido traducida. |
+| Encargo | translation brief | Descripción de lo que se pide: público, criterios, plazo y condiciones. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `glosario-ia-editorial.md`: quince términos con definición sencilla y un ejemplo editorial de cada uno.
+El artefacto es `comparacion-traducciones.md`: un fragmento breve con su procedencia, dos traducciones publicadas, una tabla alineada y tres decisiones analizadas.
 
 Lista de verificación:
 
-- Hay quince términos y ninguno se define con su propio nombre.
-- Cada ejemplo ocurre en una tarea editorial reconocible.
-- Las definiciones no atribuyen a la herramienta intenciones ni comprensión sin matizar.
-- Se distinguen al menos modelo, producto y flujo.
-- Al menos cinco definiciones se han probado con otra persona.
-- Lo que no pudiste comprobar está marcado como duda.
+- Constan autor, traductores, editoriales y años de las tres piezas.
+- El original está descrito en sus capas antes de comparar.
+- Las tres decisiones son de tipos distintos y cada una explica ganancia y pérdida.
+- Los juicios de estilo se distinguen de los errores comprobables.
+- Se declaran los límites de tu competencia y cualquier herramienta usada.
+- El fragmento citado es breve y no se reproduce la obra.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Precisión | Definiciones vagas o circulares | Cada término se distingue de los vecinos | Incluye un contraejemplo en los términos confusos |
-| Ejemplos | Genéricos o repetidos | Uno editorial por término | Muestran material, salida y revisor |
-| Honestidad | Afirma sin base | Marca dudas | Indica cómo resolver cada duda y con qué fuente |
+| Análisis del original | No se describe | Cuatro capas con ejemplos | Además anticipa dificultades que luego se confirman |
+| Decisiones | «Me gusta más» | Tres diferencias con costo | Incluye una tercera solución propia razonada |
+| Rigor | Afirmaciones sin apoyo | Cada juicio remite al texto | Separa lo verificado de lo pendiente y propone cómo resolverlo |
 
 ## Límites
 
-Esta clase da vocabulario de trabajo, no una explicación técnica del aprendizaje automático. La descripción de un modelo que compone texto por probabilidades es correcta en lo esencial y omite muchos detalles de arquitectura y ajuste que no necesitas para decidir en una editorial.
+Esta clase da un panorama. No enseña a traducir desde una lengua concreta ni sustituye la formación en esa lengua. La poesía, la traducción dramática, la de libro infantil ilustrado y la de cómic tienen exigencias propias que solo se mencionan de paso.
 
-Las palabras varían. «Asistente», «copiloto», «agente» o «autónomo» se usan de forma distinta en cada producto, a veces con fines comerciales. Las definiciones legales tampoco coinciden necesariamente con las de oficio: una norma puede definir «sistema de IA» a su manera, y para cumplirla manda su texto, no tu glosario.
+Las convenciones varían entre países hispanohablantes, editoriales, géneros y épocas: la puntuación del diálogo, la presencia de notas, la adaptación de nombres. Lo que aquí se presenta como criterio es una forma de razonar, no una norma universal.
 
-El uso de estas herramientas plantea cuestiones de empleo, consentimiento de quienes crearon los datos de entrenamiento, consumo de recursos y acceso desigual. No se resuelven con un glosario, y se retoman en otras clases. En accesibilidad, algunas funciones como la transcripción o la lectura en voz alta abren posibilidades reales a muchas personas; rechazarlas en bloque también tiene un coste.
+Sobre herramientas de inteligencia artificial: pueden proponer borradores y alternativas, pero no leen la obra como conjunto de la manera que exige el oficio, y pueden inventar o omitir con fluidez. Si las usas, decláralo y no introduzcas textos con derechos sin permiso ni sin conocer las condiciones del servicio.
 
-Lo que afirmes sobre condiciones de un servicio debe llevar fecha de consulta. Y nada de esta clase es asesoría legal.
+Sobre derechos: comparar fragmentos breves con fines de estudio puede estar amparado por excepciones que dependen de la ley aplicable; no es asesoría legal. Sobre ética: el nombre de quien tradujo debe constar en tu análisis. Sobre accesibilidad: presenta la tabla comparativa también en texto lineal si quien va a leerla usa lector de pantalla.
 
-### ¿El corrector de mi procesador de textos es inteligencia artificial?
+### ¿Hace falta ser escritor para traducir literatura?
 
-Depende de cómo esté construido y de qué definición uses. Algunos combinan reglas escritas y modelos aprendidos. Para tu política interna importa menos la etiqueta que dos preguntas: si cambia texto sin que lo apruebes y si envía el contenido fuera de tu equipo.
+Hace falta escribir bien en la lengua de llegada. No es necesario tener obra propia, pero sí la capacidad de producir un texto que funcione por sí mismo.
 
-### ¿Debo decir «la herramienta escribió» o «escribí con la herramienta»?
+### ¿Las notas del traductor son un fracaso?
 
-Elige la formulación que deje claro quién decidió y quién revisó. Atribuir autoría a la herramienta oscurece la responsabilidad; borrar su intervención puede incumplir una obligación de declarar. La frase de uso evita ambos extremos.
+No por sí mismas. Una nota puede ser la mejor opción en una edición académica o cuando la información es necesaria. En una novela, muchas notas interrumpen; conviene preguntarse si el dato puede integrarse sin falsear la voz o si el lector puede vivir sin él.
 
 ## Fuentes
 
-- Unión Europea, Reglamento (UE) 2024/1689 de Inteligencia Artificial. Qué respalda: que existe un marco legal con definiciones propias y obligaciones de transparencia (sugerida, no consultada en esta versión).
-- Comisión Europea, página de política «Regulatory framework for AI». Qué respalda: el calendario de aplicación y las obligaciones de informar y marcar contenido sintético (oficial, consultada el 2026-12-26).
-- NIST, *Artificial Intelligence Risk Management Framework* (AI RMF 1.0) y su página oficial. Qué respalda: la gestión de riesgos por funciones y contexto de uso; la página anuncia además un borrador de revisión (oficial, consultada el 2026-12-26).
-- UNESCO, Recomendación sobre la ética de la inteligencia artificial, 2021. Qué respalda: la supervisión humana y la transparencia como principios (oficial, consultada el 2026-12-26).
-- Emily M. Bender, Timnit Gebru, Angelina McMillan-Major y Margaret Mitchell, «On the Dangers of Stochastic Parrots», 2021. Qué respalda: la advertencia sobre confundir fluidez con comprensión (sugerida, no consultada en esta versión).
-- Ashish Vaswani y otros, «Attention Is All You Need», 2017. Qué respalda: la arquitectura en la que se basan muchos modelos de lenguaje actuales (sugerida, no consultada en esta versión).
+- Umberto Eco, *Decir casi lo mismo* (2003, edición en español posterior). Qué respalda: la idea de la traducción como negociación con pérdidas y ganancias (sugerida, no consultada en esta versión).
+- Lawrence Venuti, *The Translator's Invisibility*. Qué respalda: la discusión sobre domesticación, extranjerización y visibilidad (sugerida, no consultada en esta versión).
+- Antoine Berman, *La traducción y la letra o el albergue de lo lejano*. Qué respalda: la crítica de las deformaciones que borran la letra del original (sugerida, no consultada en esta versión).
+- Valentín García Yebra, *Teoría y práctica de la traducción*. Qué respalda: problemas de equivalencia y recursos del español (sugerida, no consultada en esta versión).
+- Friedrich Schleiermacher, conferencia de 1813 sobre los diferentes métodos de traducir. Qué respalda: la distinción entre llevar al lector hacia el autor y al autor hacia el lector (sugerida, no consultada en esta versión).
+- Federación Internacional de Traductores (FIT), Carta del Traductor. Qué respalda: principios profesionales del oficio (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-El glosario de hoy se usa en todo el bloque. La distinción entre salida y verdad se desarrolla en Alucinaciones y fact-checking; la de modelo, producto y flujo reaparece en Seguridad y confidencialidad de manuscritos; agente y pipeline se trabajan en Agentes editoriales y en Pipeline multiagente + humano; y procedencia tiene su clase propia en Registro de procedencia de intervenciones.
+Esta clase abre el bloque. Las cuatro capas reaparecen en Traducir ficción, donde la voz se trabaja en detalle, y en Traducir no ficción y textos técnicos, donde cambia la jerarquía y la exactitud pasa al frente. La comparación entre versiones prepara Revisión de traducción y cotejo. La cuestión de la visibilidad vuelve en Ética de la traducción: fidelidad y visibilidad del traductor.
 
-El siguiente paso es IA asistida vs generada. Ahora que puedes decir qué herramienta hace qué, toca decidir cuándo ha ayudado sobre tu texto y cuándo lo ha producido. Lleva contigo tus tres frases de uso: serán el primer material que clasificarás.
+El siguiente paso es Traducir ficción. Allí dejarás de analizar decisiones ajenas para tomar las tuyas sobre dos páginas narrativas. Guarda `decisiones.md`: el hábito de anotar por qué elegiste te ahorrará discutir de memoria.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.20 (otro bloque)](../../31/20/README.md) · [📘 Bloque 32](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.02 →](../../32/02/README.md)**
+**[← Clase 31.24 (otro bloque)](../../31/24/README.md) · [📘 Bloque 32](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 32.02 →](../../32/02/README.md)**
 
-[⏮ Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [Bloque 33 ⏭](../../../partes/33-investigacion-y-documentacion.md)
+[⏮ Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 33 ⏭](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

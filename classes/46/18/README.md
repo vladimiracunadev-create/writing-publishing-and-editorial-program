@@ -1,387 +1,411 @@
 <div align="center">
 
-# 📗 Clase 46.18 — Derechos musicales y de imagen en producción
+# 📗 Clase 46.18 — Guion de cómic y novela gráfica
 
-**Bloque 46 · Escena, pantalla y producción de obras · clase 18 de 28**
+**Bloque 46 · Guion, dramaturgia y escritura audiovisual · clase 18 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 46.17](../../46/17/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.19 →](../../46/19/README.md)**
+**[← Clase 46.17](../../46/17/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.19 →](../../46/19/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Dramaturgo/a](../../../roles/dramaturgo.md) · [Narrador/a de audiolibros y actor/actriz de voz](../../../roles/narrador-audiolibros.md) · [Director/a de audiolibro y productor/a de audio](../../../roles/director-produccion-audio.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Guionista de cine y televisión](../../../roles/guionista-cine-tv.md) · [Dramaturgo/a](../../../roles/dramaturgo.md) · [Guionista de cómic y novela gráfica](../../../roles/guionista-comic-novela-grafica.md) · [Diseñador/a narrativo de videojuegos](../../../roles/disenador-narrativo-videojuegos.md) · [Actor/actriz (teatro, cámara y adaptaciones)](../../../roles/actor-actriz.md) · [Director/a de teatro y cine](../../../roles/director-teatro-cine.md)
 
 ## Antes de empezar
 
-En Contratos de actores, directores y equipo técnico viste cómo autorizan el uso de su trabajo quienes participan. En Música, sonido y diseño sonoro decidiste qué debe oírse. En Dirección de fotografía y arte para adaptaciones decidiste qué debe verse. Falta una pregunta que atraviesa las tres: de todo eso que se oye y se ve, ¿qué pertenece a otra persona?
+Traes de las clases anteriores la escena con cambio, el subtexto, la siembra y el pago, y la costumbre de pensar en qué se percibe. En el cómic vuelves a la imagen, pero no es cine dibujado. Las imágenes están quietas, conviven varias en una misma superficie y quien lee decide cuánto tiempo pasa en cada una. Además, otra persona suele dibujar lo que tú escribes, de modo que tu primer público es un artista que necesita entenderte y tener libertad.
 
-El caso conductor es ficticio. En *La última ronda*, Lucía Ferrán quiere que suene en la radio del guardia una canción conocida por su familia. Detrás de él cuelga un cartel de una exposición. Sobre la mesa hay una lata de refresco con su marca. Al fondo de la calle, por la ventana, pasa gente. Y la visitante enseña una fotografía antigua. Nadie pensó en permisos porque «son cosas que están ahí».
+El caso conductor es una historia breve inventada, *El último tren de la sierra*. Emilia, una mujer mayor que fue telegrafista en una estación de montaña, vuelve el día en que van a demoler el edificio. Lleva en el bolso un telegrama que nunca entregó. Su nieto Nico la acompaña y quiere irse antes de que oscurezca. La historia cabe en cuatro páginas y termina con una decisión sobre ese papel.
 
-Vas a producir `matriz-de-licencias.md` o una hoja de cálculo equivalente: cada música, imagen, objeto y locación, con su titular, el permiso necesario, el estado y la alternativa. Lo que sigue es orientación general. Depende de la ley aplicable y no es asesoría legal.
+Vas a producir un archivo llamado `comic-cuatro-paginas.md` con el guion de cuatro páginas, la descripción de cada viñeta, los textos y unas miniaturas hechas a mano. No necesitas saber dibujar: bastan rectángulos, palitos y círculos para comprobar que todo cabe. Ten a mano también un cómic que te guste, para medirlo con ojos de autor.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir los derechos sobre la obra musical, la interpretación y la grabación.
-2. Explicar qué es una licencia de sincronización y qué otros usos requieren permisos aparte.
-3. Separar el derecho sobre una fotografía o un cartel del consentimiento de la persona que aparece en él.
-4. Identificar riesgos en marcas, obras visibles, locaciones y material de archivo.
-5. Describir un uso con precisión suficiente para pedir una licencia.
-6. Construir una matriz con titular, alcance, estado, vencimiento y plan alternativo.
-7. Decidir cuándo sustituir, encargar, pedir o consultar.
+1. Usar la viñeta, la calle, la página y la doble página como unidades de tiempo y de ritmo.
+2. Elegir qué instante de una acción merece dibujarse y qué puede quedar en el espacio entre viñetas.
+3. Escribir un guion que un dibujante entienda, con descripciones claras y margen para sus decisiones.
+4. Comparar el guion completo y el guion de trama y escoger según la colaboración.
+5. Colocar globos, cartelas y onomatopeyas en un orden que se lea sin ambigüedad.
+6. Usar el paso de página para retener y revelar.
+7. Comprobar con miniaturas que la cantidad de texto y de acciones cabe.
 
 ## Por qué importa
 
-Una obra puede estar terminada, ser buena y no poder mostrarse. Basta una canción sin permiso en la escena central, porque retirarla obliga a volver a montar y mezclar, y a veces la escena deja de funcionar. El momento barato para resolverlo es antes de rodar.
+El cómic es un medio con lenguaje propio, con públicos de todas las edades y géneros que van de la aventura a la memoria, el periodismo y la divulgación. Quien escribe para él comprueba pronto que una buena historia contada con demasiadas palabras se vuelve un folleto ilustrado, y que una descripción confusa puede costar a otra persona horas de dibujo perdido.
 
-Los problemas aparecen además con retraso. Un corto visto por veinte personas quizá no despierte ninguna reclamación. Cuando lo selecciona un festival o lo pide una plataforma, se exige la prueba de cada permiso, y el uso que parecía inofensivo detiene el acuerdo.
-
-Y hay personas detrás. Quien compuso la canción vive, entre otras cosas, de esos usos. Quien aparece en la fotografía quizá no quiera estar en una historia sobre robos. Pedir permiso no es un trámite vacío: es preguntar.
+Dibujar una página exige mucho más tiempo que escribirla. Esa desproporción es la razón ética y práctica de la claridad: cada viñeta que pides es trabajo de alguien. Planificar antes, con miniaturas y con conversación, es respeto.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Obra y grabación | Titulares distintos sobre una misma canción | Un permiso no sustituye al otro |
-| Sincronización | Autoriza unir música e imagen | Es el permiso típico del audiovisual |
-| Imagen personal | La persona consiente su aparición | Es independiente de la autoría de la foto |
-| Marcas y obras visibles | Signos y creaciones ajenas en cuadro | Pueden exigir retiro o permiso |
-| Locaciones | Acuerdo con quien controla el espacio | Permite entrar y filmar, no todo lo que hay dentro |
-| Matriz | Registro de titulares y estados | Hace visibles los vacíos antes de rodar |
+| Viñeta | Selecciona un instante y un encuadre | Es la unidad que se dibuja |
+| Calle | El lector une dos imágenes | Permite elipsis sin explicar |
+| Página | El conjunto se ve antes que las partes | Regula el ritmo y la jerarquía |
+| Paso de página | Oculta lo que viene | Sostiene la sorpresa |
+| Texto | Ocupa espacio y tiempo de lectura | Puede ahogar el dibujo |
+| Colaboración | Otra persona interpreta el guion | Exige claridad y libertad |
 
 ## La idea, paso a paso
 
-### Cosas distintas pueden pertenecer a personas distintas
+### Arte secuencial
 
-Cuando escuchas una canción percibes una sola cosa. Jurídicamente suele haber varias superpuestas. La **obra** es la composición: melodía, armonía y letra, creadas por personas que pueden haber entregado la gestión a una editorial musical. La **interpretación** es lo que hacen quienes la cantan o tocan. El **fonograma** es la grabación concreta, que pertenece habitualmente a quien la produjo, con frecuencia un sello.
+**Definición en contexto.** El **cómic** cuenta mediante imágenes dispuestas en secuencia, casi siempre combinadas con texto. Will Eisner popularizó la expresión «arte secuencial» para referirse a él. La **novela gráfica** designa habitualmente una obra de cómic extensa publicada como libro; es una categoría editorial y cultural más que un lenguaje distinto.
 
-![Tres niveles anidados de una canción grabada: la obra compuesta, la interpretación de quienes la tocan y la grabación concreta](../../../assets/diagramas/clases/46-18-1.svg)
+Cada imagen delimitada es una **viñeta**. El espacio entre ellas se llama **calle**, o medianil. Lo que ocurre en la calle no está dibujado: lo pone el lector. Scott McCloud llamó clausura a esa operación de completar lo que falta entre dos viñetas, y es el motor del medio.
 
-La figura muestra que la grabación que te gusta contiene dentro una interpretación y una obra. La conclusión es que usar ese registro exige mirar los tres niveles, y que grabar tu propia versión elimina la necesidad de la grabación ajena, pero no la de la obra. Deja de valer como esquema fijo cuando una sola persona reúne todo, por ejemplo quien compone, toca y graba en su casa, o cuando la ley local organiza estos derechos de otra manera.
+**Ejemplo.** Viñeta uno: Emilia con la mano en el picaporte de la estación. Viñeta dos: Emilia sentada ante la mesa del telégrafo, con el bolso en el regazo. No dibujamos que abrió, caminó y se sentó, y nadie lo echa de menos. **Contraejemplo.** Seis viñetas de Emilia cruzando la sala paso a paso. Salvo que la lentitud signifique algo, es espacio gastado.
 
-Los derechos de autor protegen las obras; los derechos llamados conexos o afines protegen, entre otros, a intérpretes y productores de fonogramas. La Convención de Roma es uno de los marcos internacionales sobre estos segundos. Los plazos y alcances concretos varían de un país a otro.
+### El instante elegido
 
-### Del guion a la lista de elementos ajenos
+Una viñeta congela un momento. No puede mostrar a alguien que entra, saluda, deja la maleta y se sienta. Puede mostrar uno de esos momentos, o sugerir el anterior y el siguiente con la postura. Este es el error más frecuente de quien viene del cine: escribir en una viñeta una acción que dura.
 
-El problema de los permisos se resuelve mal cuando se busca de memoria. Conviene una lectura dedicada, distinta de la que haces para planificar el rodaje, con una sola pregunta: ¿qué de lo que aquí se oye, se ve, se lee o se dice no lo hemos creado nosotros?
+Pregunta qué instante contiene más: el que está a punto de ocurrir, el que ocurre o el que acaba de ocurrir. Para el telegrama, el momento de máxima tensión quizá no sea cuando Emilia lo rompe, sino cuando tiene los pulgares en el borde y todavía no tiró.
 
-Lee primero las acotaciones. «Suena una canción de moda» es un aviso. «La habitación está llena de pósters» es otro. Después lee los diálogos: versos, letras, frases de una película, nombres de personas o empresas reales. Por último imagina el espacio con sus objetos y pregunta a arte, vestuario y sonido qué piensan traer.
+Una sola figura puede aparecer una sola vez por viñeta, salvo que uses la repetición como recurso y lo digas. «Nico entra y abraza a Emilia» son dos viñetas, o una en que ya la abraza.
 
-Hay una tercera pasada que se olvida, la del propio rodaje. Una radio encendida en el bar de al lado, un televisor en la sala o el tono de un teléfono pueden quedar registrados en el sonido directo. La persona de sonido necesita saber que debe avisar y que se apaga lo que se pueda. Una canción captada por accidente complica el montaje y puede exigir permiso como cualquier otra.
+### Calle y transiciones
 
-Cada hallazgo se convierte en una fila de la matriz, aunque todavía no sepas qué harás. Es preferible una fila que después cierras con «no requiere permiso, motivo anotado» que un elemento que nadie registró.
+El salto entre viñetas puede ser pequeño o enorme. Puede ir de un gesto al siguiente, de una acción a su efecto, de un personaje a lo que mira, de una escena a otra separada por cuarenta años. Cuanto mayor el salto, más necesita el lector un puente: un objeto que se repite, una forma que rima, una cartela con la fecha o una frase que empieza en una viñeta y termina en la otra.
 
-### La sincronización y lo que no cubre
+En el caso, pasamos del presente a la juventud de Emilia manteniendo la misma mesa en el mismo sitio de la viñeta. Cambia la mano: ahora es lisa. El lector entiende el salto sin cartela.
 
-Se llama **licencia de sincronización** al permiso para fijar música junto a imágenes. La otorga quien controla la obra, y para usar una grabación existente hace falta además el permiso de quien controla el fonograma, que en el sector se suele llamar licencia de máster.
+### Ritmo: tamaño y número
 
-Tener la sincronización no resuelve todo. La obra audiovisual después se reproduce, se distribuye y se comunica al público. En algunos lugares la comunicación pública de la música se gestiona mediante **entidades de gestión colectiva** que cobran a quien exhibe o emite. Quién paga qué depende del sistema.
+El tiempo de lectura se controla con la cantidad, el tamaño y el contenido de las viñetas. Muchas viñetas pequeñas e iguales dan un pulso regular o una urgencia nerviosa. Una viñeta grande detiene al lector y pide que mire. Una viñeta sin texto puede leerse deprisa o despacio según lo que haya que descubrir en ella.
 
-Una licencia se define por sus límites: la obra y la grabación exactas, el proyecto, la escena, la duración del fragmento, cómo se usa (de fondo, en primer plano, cantada por un personaje, en créditos), medios, territorio, plazo, exclusividad y precio. Una licencia para festivales durante un año no permite publicar el corto en internet el año siguiente.
+No hay equivalencias fijas entre tamaño y segundos. Lo que hay es contraste: una viñeta pesa porque las otras pesan menos. Si todas son espectaculares, ninguna lo es.
 
-### Qué cuesta y quién pone el precio
+Como punto de partida para aprender, entre cuatro y seis viñetas por página permiten respirar. Verás obras excelentes con nueve fijas o con una sola. Elige según lo que la escena necesita.
 
-No hay una tarifa universal para sincronizar. Quien controla el derecho fija condiciones según la obra, el uso, los medios, el territorio, el plazo y el tipo de producción, y puede negarse sin explicar por qué. Una canción muy conocida puede quedar fuera de alcance para un corto, y una compositora local puede ceder un tema por una suma simbólica con crédito. Ninguna de las dos cosas se puede suponer.
+### La página se ve entera
 
-Por eso en el presupuesto la música ajena es un supuesto hasta que haya respuesta escrita. Anota también los costos laterales: tiempo de rastreo, traducción, envío de pagos a otro país y la grabación de una versión si la necesitas.
+Antes de leer la primera viñeta, el ojo ha visto la página: las manchas oscuras, la viñeta grande, el color rojo al fondo. Una sorpresa colocada en mitad de una página no sorprende mucho, porque ya se vio de reojo. Y en una edición en papel, la página de al lado también está a la vista.
 
-Cuando negocies, ofrece escalones. Puedes pedir primero el uso en festivales por un año y dejar escrita una opción para ampliar a publicación en línea por un precio ya pactado. La opción protege de una sorpresa: sin ella, cuando la obra tenga éxito, el titular sabrá que ya no puedes quitar la canción y podrá pedir lo que quiera. Muchas licencias incluyen además una cláusula de igualdad de trato entre la obra y la grabación, para que ambas partes cobren de forma comparable; si aparece, significa que subir un precio sube el otro.
+![Recorrido del ojo del lector desde la primera viñeta de la página izquierda hasta el gesto de pasar la hoja](../../../assets/diagramas/clases/46-18-2.svg)
 
-### Los mitos que conviene olvidar
+La figura sigue el recorrido del ojo en una doble página con lectura de izquierda a derecha. La conclusión que sostiene es que la última viñeta de la página derecha es el lugar de la pregunta y la primera de la página siguiente, el de la respuesta. Deja de valer en el manga y en otras tradiciones que leen de derecha a izquierda, donde el recorrido se invierte, y en la lectura en pantalla con desplazamiento vertical, donde el corte lo produce la altura visible.
 
-No existe una duración segura. La idea de que se pueden usar unos pocos segundos sin permiso no es una regla general.
+Por eso, al escribir, anota si cada página cae a la izquierda o a la derecha. En un libro, la numeración y la imposición deciden eso, y una página de más en las preliminares puede desplazar todas tus sorpresas. Pregunta al editor o a quien maquete.
 
-Citar a quien creó la música no equivale a tener permiso. Haber comprado el disco o pagar una suscripción te deja escucharlo, no incorporarlo a una película. Que no ganes dinero tampoco autoriza por sí solo. Y que la obra esté en internet sin advertencias no significa que sea de nadie.
+### Cómo se describe una viñeta
 
-Existen limitaciones y excepciones, como la cita, la parodia o el uso incidental, pero su existencia y su alcance cambian según el país y el caso. No las uses como plan de producción. Si tu escena depende de una excepción, necesitas asesoría.
+La descripción es una carta a quien dibuja. Debe responder lo que no puede adivinar: quién está, dónde, qué hace, qué es importante que se vea, desde qué distancia si importa y qué expresión o relación debe leerse.
 
-### Dominio público y licencias abiertas
+Escribe lo esencial primero. «P1.V1. Plano amplio. La estación vista desde las vías, pequeña contra el cerro. Un camión de demolición estacionado. Emilia y Nico, diminutos, caminan hacia la puerta.» Si hay un detalle que se pagará después, dilo: «Sobre la puerta, el reloj detenido en las seis y diez; volverá en la página cuatro».
 
-Una obra entra en **dominio público** cuando vence la protección patrimonial. El plazo se cuenta según la ley, a menudo desde la muerte de quien creó; el Convenio de Berna fija como regla general un mínimo de cincuenta años después de la muerte y muchos países establecen más.
+No describas lo que no se puede dibujar. «Emilia recuerda la noche de la avalancha» no es una viñeta. «Primer plano del bolso abierto; asoma un papel amarillento doblado» sí.
 
-El error típico es confundir obra y grabación. Una composición antigua puede ser libre y la grabación que encontraste, hecha hace poco, estar protegida. También pueden estar protegidos un arreglo moderno o una edición con aportes nuevos.
+Distingue lo obligatorio de la sugerencia. «Si te sirve, el vapor del termo puede hacer eco del humo de la locomotora en la viñeta cuatro» invita. Una lista de treinta objetos en el fondo ordena y agobia. Adjunta referencias cuando haya algo específico, como un aparato telegráfico, y verifica que sean correctas: un lector aficionado a los trenes notará el error.
 
-Las **licencias abiertas** permiten ciertos usos con condiciones. Lee cuál es: algunas prohíben el uso comercial, otras las obras derivadas, otras exigen compartir bajo la misma licencia. Sincronizar música con imagen puede considerarse una adaptación. Guarda una copia de la licencia y de la página donde la obtuviste, con fecha, y comprueba que quien la puso tenía derecho a hacerlo.
+### Guion completo y guion de trama
 
-### Bibliotecas de música y encargos
+![Comparación entre describir cada viñeta antes de dibujar y entregar una trama para que el dibujante componga las páginas](../../../assets/diagramas/clases/46-18-1.svg)
 
-Las **bibliotecas** ofrecen música con condiciones prefijadas. «Libre de regalías» suele significar que no se paga por cada uso adicional, no que sea gratis ni ilimitada. Mira qué usos cubre la modalidad contratada, si sirve para publicidad, cine, plataformas o monetización, y qué ocurre si cancelas la suscripción.
+La figura compara dos modos de colaborar. La conclusión es que el primero da control al guionista y el segundo da más peso a la composición del dibujante. Deja de valer como dicotomía: hay equipos que trabajan con miniaturas compartidas, guiones que se reescriben sobre el lápiz y autores que escriben y dibujan, para quienes el guion puede ser una libreta de bocetos.
 
-El **encargo** a una persona que componga permite ajustar la música a la escena. Necesita contrato: qué se entrega, rondas de cambios, quién es titular, qué licencia o cesión se otorga, crédito y pago. Si la compositora está afiliada a una entidad de gestión, puede haber derechos que no puede licenciar por sí sola. Pregúntalo.
+En el **guion completo** describes cada página y cada viñeta con sus textos. Sirve cuando aún no conoces al dibujante, cuando la historia depende de un mecanismo preciso o cuando el editor quiere revisar antes de dibujar. En el **guion de trama**, a veces llamado método Marvel por el modo en que se difundió en esa editorial, entregas lo que pasa en cada página o secuencia; el dibujante decide viñetas y luego escribes los diálogos sobre su dibujo. Sirve cuando hay confianza y el artista narra muy bien.
 
-La música generada con herramientas de IA plantea dudas propias sobre titularidad, condiciones del servicio y posibles parecidos con obras existentes. Lee los términos vigentes y declara el uso.
+Sea cual sea, acordad antes quién puede cambiar qué.
 
-### Cómo se busca a los titulares
+### El texto en la página
 
-Empieza por los datos exactos: título, autores, intérpretes, año y sello de la grabación. Consulta los créditos del disco, las bases de datos públicas de las entidades de gestión del país y los sitios de editoriales y sellos.
+Hay varios tipos de texto. El **globo** o bocadillo contiene lo que alguien dice; su cola apunta a quien habla. El globo de pensamiento o la cartela interior contienen lo que piensa. La **cartela** es un recuadro para narración, lugar o fecha. La **onomatopeya** dibuja un sonido y forma parte de la imagen.
 
-Una canción puede tener varias personas autoras con distintas editoriales, y cada una controlar un porcentaje. En ese caso un permiso parcial no basta: se necesitan todas las partes, salvo que la ley o un acuerdo entre ellas digan otra cosa.
+El orden de lectura de los globos sigue el de la página. Si Nico habla primero, debe estar, o su globo debe estar, a la izquierda o arriba. No pidas una viñeta donde la persona de la derecha abre la conversación y la de la izquierda contesta, sin avisar de cómo resolverlo: el dibujante tendrá que cruzar colas.
 
-Si hay herederos, el rastreo puede ser lento. Fija una fecha límite en tu calendario y una alternativa que puedas ejecutar ese día. La frase «ya pedimos permiso» no es un permiso, y el silencio tampoco.
+El texto ocupa superficie. Un globo de cuarenta palabras tapa caras y fondo. Como punto de partida, procura globos de una o dos frases y pocas intervenciones por viñeta, y comprueba en la miniatura escribiendo el texto a mano en su tamaño aproximado. Si no cabe en tu boceto, no cabrá en la página.
 
-![Secuencia de seis pasos para conseguir una música: identificar, localizar titulares, describir el uso, pedir, documentar la respuesta o sustituir](../../../assets/diagramas/clases/46-18-2.svg)
+Una viñeta tiene además un tiempo interno marcado por el diálogo. Si hay pregunta, respuesta y réplica en un mismo cuadro donde alguien apenas levanta una taza, la imagen y el texto duran distinto. Separa.
 
-El recorrido muestra que la respuesta negativa o la falta de respuesta también son salidas del proceso. La conclusión es que la sustitución se prepara desde el principio. Deja de ser lineal cuando hay varios titulares: cada uno recorre los pasos a su ritmo y el más lento marca el plazo.
+### Texto e imagen
 
-### Imagen de las personas
+![Matriz de cuatro relaciones entre palabra y dibujo dentro de una viñeta, desde la repetición hasta la contradicción](../../../assets/diagramas/clases/46-18-3.svg)
 
-Las personas tienen, en muchos ordenamientos, derechos sobre su imagen, su voz y su intimidad. Son distintos del derecho de autor. Quien tomó una fotografía puede autorizarte a reproducirla y eso no significa que la persona retratada haya consentido aparecer.
+La figura presenta cuatro maneras de relacionar palabra y dibujo. La conclusión es que el texto aporta más cuando no repite. Deja de valer como regla absoluta: en libros para lectores que están aprendiendo, la redundancia ayuda, y en ciertos estilos la repetición es un efecto.
 
-Pide un **consentimiento** informado: quién eres, qué obra, qué escena o contexto, dónde se verá, por cuánto tiempo y si habrá usos promocionales. El contexto importa mucho. Una persona puede aceptar aparecer como público de un concierto y no como sospechosa en un relato de delitos.
+**Ejemplo de complemento.** Imagen: Emilia guarda el telegrama. Cartela: «Lo habría entregado el lunes». Ni la imagen ni la frase bastan solas. **Ejemplo de contradicción.** Nico dice «Te espero todo lo que quieras» mientras mira la hora en el teléfono. **Contraejemplo.** Cartela: «Emilia entró en la vieja estación», sobre un dibujo de Emilia entrando en la vieja estación.
 
-Con el público de la calle hay reglas que varían mucho: en unos sitios hay margen para tomas generales donde nadie es reconocible o protagonista, en otros se exige más. Las menores y los menores requieren una protección reforzada, normalmente con autorización de sus representantes y atención a su propio parecer.
+### Personajes que se reconocen
 
-Soluciones de rodaje: encuadrar para que no se reconozcan rostros, usar figurantes con acuerdo, rodar en horario sin gente o poner avisos en la zona. Un aviso no siempre equivale a consentimiento.
+En el cómic el personaje se redibuja cientos de veces. Conviene que tenga una silueta y algunos rasgos estables que permitan reconocerlo de lejos: el bastón, el pañuelo, la forma de encorvarse. Indícalos una vez en una ficha y no en cada viñeta. Cuando haya dos edades, define qué permanece: la joven Emilia se muerde el labio igual que la anciana.
 
-### Retirar un consentimiento
+### Encuadre y punto de vista sin cámara
 
-Una persona puede cambiar de opinión. Si puede retirar su consentimiento, con qué efectos y hasta cuándo depende del tipo de permiso, de si hubo pago, de las normas sobre datos personales y del daño en juego. No existe una respuesta única.
+Aunque las viñetas no se muevan, cada una tiene un encuadre: desde qué distancia y altura vemos. Un plano amplio sitúa y puede empequeñecer a una persona frente a un cerro. Un primer plano obliga a mirar una mano o un ojo. Una vista desde arriba aplasta, una desde abajo engrandece. Son tendencias y no leyes, y el dibujante suele resolverlas mejor que tú. Pide un encuadre solo cuando cuente algo.
 
-Lo que sí puedes hacer es prever el momento. Pacta que la persona pueda ver la escena antes del corte final cuando el tema sea delicado, o que comunique sus objeciones antes de una fecha. Guarda el material de modo que puedas localizar en qué planos aparece. Y si alguien pide salir de la obra por una razón seria, escúchalo aunque el papel te ampare: la obligación legal es el mínimo, no toda la respuesta.
+El cambio de encuadre entre viñetas consecutivas también habla. Acercarse tres veces al rostro de Emilia mientras Nico pregunta crea presión sin una palabra. Alejarse cuando ella responde la deja sola en la sala. Si mantienes el mismo encuadre varias viñetas y cambia una sola cosa, el lector buscará ese cambio; es una de las herramientas más precisas del medio y muy fácil de escribir: «mismo encuadre; ahora el reloj marca las siete menos diez».
 
-Con personas en situación vulnerable, por ejemplo quien atraviesa una crisis, no conoce bien el idioma o depende de quien le pide la firma, un formulario rápido no basta. Explica despacio, ofrece llevárselo y volver otro día, y acepta un no.
+Piensa además en quién mira. Si una viñeta muestra lo que Emilia ve, dilo, y prepara la anterior con ella mirando. Sin ese enlace, el lector creerá que es una vista neutra del narrador.
 
-### Personas reales dentro de la ficción
+### El silencio dibujado
 
-Poner a una persona real como personaje, imitar su voz o usar su nombre puede afectar su honor, intimidad o imagen, incluso si no aparece ninguna foto. Si además la voz se genera sintéticamente, el riesgo de engaño crece.
+Una viñeta sin texto es el equivalente más cercano a la pausa de las clases anteriores. Funciona cuando hay algo que mirar y una razón para detenerse. Una serie de tres viñetas mudas después de una revelación da tiempo a que se asiente. Una viñeta muda puesta porque no se te ocurrió qué decir se nota.
 
-No hay una fórmula que lo resuelva. Pregunta si la persona es identificable, si el público podría creer que hizo lo que muestras, qué daño podría causarle y si necesitas realmente que sea ella. A menudo un personaje inventado sirve mejor a la historia. Los avisos de «obra de ficción» ayudan a contextualizar, pero no curan un daño.
+Cuida que el lector sepa que sigue pasando tiempo. Un detalle que avanza, como la luz que se desplaza por el suelo o el vapor que desaparece de una taza, convierte el silencio en duración. Si además una figura cambia de postura de una viñeta a la siguiente, ese cambio es la réplica.
 
-### Marcas, objetos y obras que aparecen en cuadro
+### Escenas largas y conversaciones
 
-Una **marca** es un signo que distingue productos o servicios. Que aparezca un coche o una lata no es por sí solo una infracción en muchos lugares. El riesgo crece cuando la marca se muestra de forma destacada, se sugiere que patrocina la obra o se asocia a algo que la daña. Además, festivales, emisoras o plataformas pueden exigir que no haya publicidad no acordada.
+Las conversaciones son el terreno donde más se acumulan globos y menos pasa en el dibujo. La solución habitual es darles algo que hacer a los personajes: Nico y Emilia discuten mientras él intenta abrir una ventana que se traba, y ella, mientras, ordena sobre la mesa las piezas del aparato. Cada viñeta puede mostrar un avance de la tarea que comenta lo que dicen.
 
-Los carteles, cuadros, esculturas, ilustraciones, tapas de libros y diseños pueden estar protegidos como obras. Comprar el cartel no te da el derecho de reproducirlo en una película. Algunas leyes admiten la aparición incidental o la reproducción de obras situadas en la vía pública; sus condiciones difieren.
+Divide la conversación en momentos con un cambio cada uno y deja que la composición los marque: una tira para el ataque, otra para la defensa, una viñeta grande para lo que cambia todo. Y revisa las frases que solo sirven para que hable el otro, como «¿Qué quieres decir?», que ocupan un globo y no hacen avanzar nada.
 
-![Cuatro cuadrantes que cruzan si un elemento ajeno es protagonista o de fondo y si es fácil o difícil de reemplazar](../../../assets/diagramas/clases/46-18-3.svg)
+### Numeración y formato del documento
 
-La matriz muestra que la decisión depende de cuánto pesa el elemento y de cuánto cuesta cambiarlo. La conclusión es que lo más económico suele ser decidir en arte, antes de rodar, qué entra en el cuadro. Deja de valer para elementos con riesgo especial, como la imagen de una persona menor, donde el peso dramático no atenúa nada.
+Usa un formato constante: encabezado de página, número de viñeta, descripción y luego los textos, cada uno con quien habla. Numera los globos si una viñeta tiene varios. Quien rotula agradecerá poder copiar los textos sin mezclarlos con las descripciones, y quien revisa podrá decir «cambiemos P3.V2» sin ambigüedad.
 
-### Locaciones
+Añade al comienzo una nota de una página con el tono, la época, la ficha de personajes y el número de páginas. No repitas en cada viñeta lo que ya está allí. Marca las revisiones con fecha, porque el dibujante puede estar trabajando sobre una versión anterior, y avisa qué cambió, sobre todo si afecta páginas ya bocetadas.
 
-El acuerdo de locación lo firma quien tiene facultad para permitir el uso: la persona propietaria, quien arrienda con permiso, la administración. Debe decir espacios, fechas y horas, actividades permitidas, electricidad, ruido, daños, seguro, limpieza, pago si lo hay, derecho a mostrar lo filmado y qué pasa si se cancela.
+### Trabajar con quien dibuja
 
-Ese permiso te deja entrar y filmar el lugar. No cubre automáticamente las obras colgadas, que pueden ser de otra persona, ni a los vecinos, ni la vía pública, que suele requerir autorización municipal. Algunos edificios o instituciones imponen condiciones sobre su representación.
+El guion no termina al entregarlo. Lo razonable es revisar los bocetos o lápices antes de la tinta, porque los cambios posteriores cuestan mucho más. Cuando algo no coincida con lo que imaginaste, pregunta primero si cuenta lo mismo o mejor. Muchas veces el dibujante habrá encontrado un gesto o una composición que tú no podías prever.
 
-Haz fotos del estado antes y después. Protegen a ambas partes.
+Si sí se perdió algo, nombra la función y deja que él proponga la forma: «en esta viñeta necesito que se vea que el papel está sin abrir», en lugar de «mueve el brazo dos centímetros». Si cambias el texto después, comprueba que sigue cabiendo en los globos dibujados.
 
-### Obras huérfanas y titulares que no aparecen
+### La estructura en pocas páginas
 
-A veces se sabe que algo está protegido y no se consigue saber por quién. Se habla entonces de **obras huérfanas**. Algunos países tienen procedimientos para autorizar ciertos usos tras una búsqueda diligente; otros no, y los procedimientos que existen suelen estar pensados para ciertas instituciones o usos.
+Cuatro páginas piden una sola idea. Puedes pensar cada una como un movimiento: llegada y objeto, pasado, choque en el presente, decisión. Cada página termina con algo que empuja a la siguiente, aunque no todas necesiten sorpresa.
 
-No confundas «no encontré a nadie» con «nadie tiene derechos». Documenta la búsqueda con fuentes consultadas y fechas, y decide con esa información. Para una obra breve, casi siempre la respuesta sensata es sustituir: el riesgo de que alguien aparezca después pesa más que el valor de esa pieza concreta.
+En una obra larga, el mismo principio se aplica por escenas, que suelen empezar al comienzo de una página para que el lector sienta el cambio.
 
-### Archivo, fotografías y textos
+### Dibujar, entintar, colorear, rotular
 
-El material de archivo tiene capas: quién lo creó, quién conserva el soporte, quién aparece y qué música suena dentro. Que un archivo te entregue una copia no significa que te conceda los derechos; puede cobrar el acceso y remitirte a otro titular.
+Detrás de una página hay varias tareas que pueden hacer personas distintas: lápiz, tinta, color, rotulación y diseño. El color puede llevar información narrativa, como distinguir épocas; dilo en el guion si es necesario y no dependas solo de él, porque habrá lectores que no distingan ciertos tonos y ediciones en blanco y negro. La rotulación necesita los textos limpios y numerados.
 
-La fotografía antigua de la visitante es un buen caso. Hay que saber quién la hizo o si el plazo venció, quién es la persona retratada y si vive o tiene familia que pueda verse afectada, y quién tiene el original. Si es una foto familiar inventada para el rodaje y hecha por el equipo, todo se resuelve con los acuerdos propios. Esa suele ser la mejor decisión.
+### Onomatopeyas y sonido dibujado
 
-Los textos que un personaje lee en voz alta, los poemas y las letras de canciones citadas en diálogo también son obras. Escribir un texto original evita la gestión y a veces mejora la escena.
+El sonido en cómic se ve. Una onomatopeya puede ser diminuta y gastada, como el tic de un reloj, o romper los bordes de la viñeta, como un derrumbe. Su tamaño y su trazo dicen la intensidad, y ese diseño suele quedar en manos de quien rotula o dibuja. En el guion basta con decir qué suena, quién lo oye y cuán fuerte debe sentirse.
 
-### La matriz de licencias
+No pongas sonidos para cada acción. En una página silenciosa, un solo golpe de la bola de demolición contra el muro, aún lejano, cambia la urgencia de todo. Las onomatopeyas también tienen idioma: lo que suena de cierta forma en español puede escribirse de otra manera en una traducción, y los sonidos integrados al dibujo son costosos de reemplazar. Si la obra se va a traducir, conviene preverlo con quien la edite.
 
-Una fila por elemento. Columnas mínimas: identificación, escena y modo de uso, tipo de derecho, titular, contacto, fecha de solicitud, estado, alcance concedido (medios, territorio, plazo), costo, documento archivado, alternativa y fecha límite.
+### Retrospectivas sin confusión
 
-Los estados deben ser pocos y claros: por identificar, por pedir, pedido, concedido, denegado, sustituido. «Hablado» no es un estado. «Concedido» solo se marca cuando hay un documento que puedas abrir.
+Los saltos al pasado son cómodos en cómic porque el dibujo puede distinguirlos: bordes distintos, otro color, otro trazo, una cartela con el año. Elige una convención y sostenla. Cambiarla a mitad de la historia obliga al lector a volver atrás.
 
-Conecta la matriz con el plan de rodaje. Si una escena depende de un permiso no concedido, márcala y prepara la versión alternativa. Conéctala también con el presupuesto, porque cada licencia tiene costo posible y cada sustitución, también.
+Cuida también la entrada y la salida. Un objeto que está en ambos tiempos, como la mesa o el papel doblado, sirve de puerta. Sal del pasado con la misma puerta por la que entraste y el lector sabrá dónde está sin una sola palabra. Si el pasado ocupa media historia, dale además su propia pregunta, para que no sea solo un desvío informativo antes de volver al presente.
 
-### Cómo se guardan las pruebas
+### Novela gráfica y adaptación
 
-Una licencia que no encuentras no te sirve. Crea una carpeta por elemento, con el nombre de la fila de la matriz, y guarda dentro la solicitud, la respuesta, el documento firmado, el comprobante de pago y una copia de las condiciones vigentes del día en que las aceptaste, cuando vengan de una biblioteca o de un servicio en línea.
+Una obra larga necesita escaleta, plan de páginas y un presupuesto de tiempo de dibujo. En imprenta, la extensión suele ajustarse a múltiplos ligados al pliego, así que pregunta antes de fijarla. Si adaptas una novela, no transcribas sus párrafos en cartelas: decide qué pasa a ser imagen. Adaptar una obra ajena protegida requiere autorización, según la ley aplicable.
 
-Nombra los archivos de forma que se entiendan sin abrirlos: elemento, titular, fecha. Haz una copia de seguridad fuera del ordenador de edición. Y deja en el primer archivo de la carpeta general una nota para quien llegue después: qué está concedido, qué vence y cuándo, qué no se puede hacer con la obra.
+### Revisar antes de enviar
 
-Esa nota es la que usarás dentro de dos años, cuando alguien te ofrezca publicar el corto en un sitio nuevo y tengas que responder en una tarde si puedes aceptar.
-
-### La hoja de música al terminar
-
-Muchas emisoras, festivales y plataformas piden una **hoja de música** o lista de entradas musicales: cada pieza, su duración en la obra, autores, editoriales, intérpretes y tipo de uso. Sirve, entre otras cosas, para repartir lo recaudado por comunicación pública.
-
-Rellénala durante el montaje, con el código de tiempo de cada entrada. Reconstruirla meses después es pesado y propenso a errores.
-
-### Lo que tú produces también tiene que poder licenciarse
-
-Hasta aquí has mirado lo que tomas de otras personas. Mira ahora en la otra dirección: cuando alguien quiera usar un fragmento de tu obra, su música original o una imagen del rodaje, tendrás que saber si puedes autorizarlo.
-
-La respuesta está en tus propios acuerdos. Si la compositora solo te dio permiso para la obra, no puedes autorizar su tema en un anuncio. Si los intérpretes aceptaron promoción del corto, no puedes ceder su imagen para promocionar otra cosa. Si una fotografía del rodaje la hizo un amigo sin acuerdo, quizá ni siquiera puedas ponerla en el dossier.
-
-Añade a la matriz una columna breve, «lo que puedo conceder a terceros», y rellénala para los elementos propios. Te evitará prometer en una negociación algo que pertenece a otra persona.
-
-### Preguntas frecuentes sobre música e imagen
-
-**¿Puede un personaje tararear una canción protegida?** Tararear o cantar es un uso de la obra aunque no uses ninguna grabación. Trátalo como tal salvo que una asesoría indique otra cosa.
-
-**¿Puedo editar con una canción provisional?** Muchos equipos lo hacen. El riesgo es enamorarse de ella. Márcala como provisional y no difundas ese corte.
-
-**¿Sirve el permiso verbal del músico amigo?** Puede tener valor y es difícil de probar; además, quizá él no controle todo. Escríbelo.
-
-**¿Las licencias de la plataforma donde subiré el video me cubren?** Lo que una plataforma acuerda con titulares no te autoriza necesariamente fuera de ella ni para cualquier uso. Lee sus condiciones vigentes.
+Haz una pasada final con tres preguntas por página: qué cambia, dónde está la mirada y qué se quita sin pérdida. Una página que no cambia nada quizá deba unirse a otra, y una viñeta que se puede quitar sin que nadie lo note es trabajo de dibujo que te puedes ahorrar.
 
 ## Ejemplo guiado
 
-### La canción de la radio (ficticia)
+Todo lo siguiente es ficticio.
 
-Lucía quiere *Vuelve tarde*, una canción inventada para este ejercicio, grabada por el grupo Los Faroles. Sonaría cuarenta segundos, de fondo y con un momento en primer plano cuando el guardia sube el volumen.
+### Primer borrador de la página 1
 
-Identifica: letra y música de Berta Sol y Hugo Marín; editorial de Berta, Ediciones Puente; Hugo gestiona sus propios derechos; la grabación es del sello Faro. Son tres permisos distintos para una sola radio.
+«Viñeta 1. Emilia y su nieto llegan a la estación, bajan del auto, ella mira el edificio y recuerda cuando trabajaba allí hace cuarenta años, luego entra. Cartela: Emilia Rojas, antigua telegrafista, regresa emocionada a la estación que van a demoler porque guarda un secreto.»
 
-Su primera solicitud decía: «Queremos usar su canción en un corto. Es algo pequeño, sin fines de lucro. ¿Hay problema?».
+Una sola viñeta pide cuatro acciones y un recuerdo, y la cartela anuncia toda la historia.
 
-La segunda dice:
+### Segunda versión
 
-> «Produzco *La última ronda*, cortometraje de ficción de unos doce minutos. Solicito autorización para sincronizar la obra *Vuelve tarde* durante unos cuarenta segundos en la escena 4, como música que emite una radio, con una subida de volumen por el personaje. Usos previstos: festivales, exhibiciones educativas y publicación en línea de la obra completa; territorio mundial; plazo de cinco años. Presupuesto disponible para música: el que indico abajo. Necesito respuesta antes del día 15 para decidir el montaje».
+PÁGINA 1 (derecha, apertura)
 
-Llegan respuestas inventadas: Ediciones Puente acepta, Hugo acepta y el sello no contesta. El día 15 Lucía no tiene la grabación. Ejecuta la alternativa prevista: con los permisos de la obra por escrito, graba una versión con músicos amigos, con acuerdo sobre su interpretación y sobre la nueva grabación. Comprueba que las dos autorizaciones de la obra cubren una nueva versión; si no lo dijeran, tendría que pedirlo.
+V1. Grande, ancho completo. La estación contra el cerro, desde las vías sin uso. Camión de demolición. Reloj sobre la puerta, detenido en las 6:10.
+CARTELA: Sierra Alta. Último día.
 
-### La pared, la lata y la ventana
+V2. Emilia, de espaldas, pañuelo, bastón, frente a la puerta. Nico detrás, mira su teléfono.
+NICO: A las siete cortan el camino, abuela.
 
-El cartel de la exposición es de una ilustradora que nadie ha contactado: arte lo reemplaza por un cartel diseñado por el equipo, con cesión anotada. La lata se gira y se sustituye por una taza. Para la ventana se decide rodar de noche con dos figurantes que firman consentimiento. La fotografía antigua se crea con los intérpretes. Cuatro problemas se resuelven en una reunión de arte y ninguno cuesta más que unas horas.
+V3. Primer plano de la mano de Emilia sobre el picaporte. No lo gira.
+EMILIA: Entonces tenemos hasta las siete.
 
-### Un pedido de última hora
+V4. Interior. Polvo, ventanilla rota. La mesa del telégrafo bajo una sábana. Emilia entra en la luz de la puerta.
+Sin texto.
 
-El último caso ocurre en sala de montaje. Nadia, que dirige, propone terminar con un poema que le gusta mucho, leído por la visitante. Es de una autora contemporánea inventada para este ejercicio, Celia Ramos. La escena se grabaría la semana siguiente.
+V5. Detalle del bolso entreabierto: esquina de un papel amarillento.
+Sin texto.
 
-Lucía añade la fila: texto, lectura en voz alta dentro de la obra, titular por identificar, editorial del libro como primer contacto, plazo de respuesta diez días. La grabación es en siete. No puede rodar con certeza. Escribe con Nadia un texto original de seis líneas que cumple la misma función dramática y lo graban. Envía igualmente la solicitud: si llega una respuesta favorable antes del cierre del montaje, podrán decidir. La obra ya no depende de ella.
+### Página 2 y el salto
 
-### Qué aprende Lucía del conjunto
+V1 repite el encuadre de la V4 anterior, pero la sábana no está y la mesa brilla. Una joven con el mismo pañuelo teclea. Afuera nieva. El lector entiende el pasado por la repetición del encuadre y el pañuelo. V2 a V4 muestran el mensaje que llega, su cara al leer lo que transcribe y un hombre que entra preguntando si hay algo para él. V5: ella esconde el papel bajo su mano. V6: «No, don Vicente. Nada». Es la última viñeta de la página izquierda, y la respuesta ya se ve a su derecha, así que no pongo aquí la mayor sorpresa.
 
-Al cerrar la reunión, Lucía cuenta sus filas. La mayoría se resolvieron con decisiones de arte y de guion, sin escribir a nadie. Solo la música y el poema exigían gestiones con terceros, y ambas tenían una alternativa antes de que llegara la respuesta.
+### Página 3 y el borde
 
-La lección que anota es de calendario. Cada elemento que se detectó en preproducción costó una conversación. El mismo elemento detectado en montaje habría costado repetir una toma o pedir un permiso cuando ya no había margen para recibir un no.
+En el presente, Nico pregunta qué es el papel. Emilia lee. La última viñeta, abajo a la derecha, muestra a Nico que se queda con la boca entreabierta y un globo de Emilia: «Vicente era tu abuelo». Antes de pasar la hoja no sabemos qué decía el mensaje.
+
+### Miniaturas
+
+Al bocetar la página 3 aparecen nueve intervenciones de diálogo en cuatro viñetas. No cabe. Se quitan la explicación de cómo funcionaba el telégrafo y la disculpa anticipada de Emilia. Quedan cinco globos y una viñeta muda antes de la revelación, que ahora pesa más.
+
+### Caso 2: la página de explicación
+
+Supón que necesitas que el lector entienda cómo funcionaba el telégrafo de la estación. La primera versión pone a Emilia explicándoselo a Nico en seis viñetas de cabezas y globos. El lector salta los globos y el dibujante dibuja seis veces la misma cara.
+
+La segunda versión convierte la explicación en acción. Viñeta uno: la mano joven de Emilia sobre el manipulador, con pequeñas marcas que representan los golpes. Viñeta dos: el cable que sale por la ventana y sigue los postes hasta perderse en el cerro. Viñeta tres: en otra estación, un hombre con auriculares escribe. Una cartela corta acompaña: «Lo que yo oía, él no lo había dicho todavía en voz alta». Se entiende el recorrido y se gana una frase que prepara el asunto del mensaje no entregado.
+
+Antes de dar un detalle técnico, verifica cómo funcionaba el aparato en la época y el lugar que representas, o declara que es una versión libre. Lo que no conviene es inventar con aire de precisión. Si la mecánica exacta no importa para la historia, dibújala de modo que no se afirme nada que no puedas sostener.
+
+### Cuando el formato no es la página
+
+Si publicas en pantalla con desplazamiento vertical, las unidades cambian. No hay doble página, y la revelación se consigue con espacio en blanco que obliga a seguir bajando antes de ver la viñeta siguiente. El texto debe leerse en un teléfono, lo que limita todavía más la extensión de cada globo. Un guion pensado para libro no se traslada solo cortando las viñetas en una columna: hay que volver a decidir los ritmos. Pregunta por el destino antes de escribir y, si hay dos destinos, planifica las dos versiones.
 
 ## Práctica
 
-### Taller: la matriz de una escena
+Reserva unas cinco horas.
 
-Materiales: un guion breve propio o el del ejemplo, hoja de cálculo, fotografías de una habitación real que uses como locación imaginaria. Tiempo estimado: tres horas.
+**Paso 1, lectura de autor (30 minutos).** Toma cuatro páginas de un cómic. Cuenta viñetas y palabras, marca qué hay en cada calle y qué hay en el borde de cada página.
 
-1. Recorre el guion y subraya todo lo que suena o se ve y podría ser ajeno (treinta minutos).
-2. Recorre las fotografías de la locación y anota objetos, obras, marcas y personas (veinte minutos).
-3. Crea `matriz-de-licencias.md` con las columnas descritas (quince minutos).
-4. Para una canción real que te guste, investiga quién figura como autor, editorial y sello en fuentes consultables y anota la fecha; no pidas nada (cuarenta minutos).
-5. Redacta `solicitud-de-licencia.md` con el uso descrito (veinte minutos).
-6. Define alternativa y fecha límite para cada fila (treinta minutos).
-7. Intercambia la matriz con otra persona y pídele que busque un elemento omitido en las fotos (quince minutos).
+**Paso 2, idea (20 minutos).** Escribe en tres líneas una historia con un lugar, dos personajes, un objeto y una decisión.
 
-### Explicar la matriz al equipo
+**Paso 3, plan de páginas (30 minutos).** Una línea por página: qué pasa, qué cambia y con qué se cierra. Indica izquierda o derecha.
 
-La matriz solo sirve si la conocen quienes pueden estropearla sin querer. Dedica diez minutos de la reunión de preproducción a mostrar las filas abiertas. Arte sabrá qué no puede colgar, sonido qué debe apagar, dirección qué escena tiene versión alternativa y quién hace fotografías en el rodaje qué no puede publicar en sus redes.
+**Paso 4, miniaturas (60 minutos).** Dibuja las cuatro páginas en pequeño, con rectángulos y figuras simples, y escribe los globos.
 
-Acordad además una regla sencilla: cualquier elemento nuevo que alguien quiera introducir se comunica a una persona concreta antes de usarlo. No necesita un formulario. Necesita un nombre al que avisar y una respuesta rápida, porque una norma que retrasa el rodaje acaba ignorándose.
+**Paso 5, guion (90 minutos).** Pásalo a texto con el código P1.V1, descripciones y textos.
+
+**Paso 6, lectura por otra persona (30 minutos).** Pídele que dibuje en bruto una página solo con tu guion, o que te cuente lo que imagina. Anota dónde se desvía de tu intención y si eso importa.
+
+**Paso 7, ajuste (30 minutos).** Corrige y anota tres decisiones.
+
+Entrega `comic-cuatro-paginas.md` con la ficha de personajes, el plan, el guion y fotos o descripción de las miniaturas.
+
+### Revisión con la página en la mano
+
+Antes de dar por terminado, imprime o dibuja las miniaturas a tamaño pequeño y míralas como lector, sin leer el guion. Anota qué viñeta ves primero en cada página, si es la que querías y cuántas palabras hay que leer antes de llegar al final. Si la primera mirada cae siempre en un sitio que no importa, cambia el tamaño o la posición en el plan y vuelve a comprobar.
 
 ## Ejercicios
 
-### 1. Separa las capas
+### 1. Un instante
 
-Para una sinfonía antigua grabada hace dos años por una orquesta, indica qué podría estar libre y qué no.
+Convierte «Juana se levanta, apaga la radio y sale dando un portazo» en el menor número de viñetas que lo cuente.
 
-Criterio de aceptación: distingues obra, interpretación y grabación y declaras lo que hay que verificar. Solución comentada: la composición puede estar en dominio público; la grabación reciente, casi seguro protegida.
+**Criterio de aceptación:** ninguna viñeta contiene dos acciones sucesivas. **Pista:** quizá baste la radio aún sonando y la puerta vibrando.
 
-### 2. Completa la solicitud
+### 2. La calle
 
-«¿Puedo usar tu tema en mi video?». Reescríbelo.
+Escribe dos viñetas entre las que pase algo importante que no se dibuja.
 
-Criterio: incluye proyecto, escena, duración, modo de uso, medios, territorio, plazo y fecha de respuesta.
+**Criterio de aceptación:** un lector ajeno cuenta lo ocurrido. **Solución comentada:** muestra antes el objeto intacto y después roto, con la postura de quien pudo romperlo.
 
-### 3. Lee una licencia
+### 3. El borde
 
-Texto inventado: «Se autoriza el uso en el cortometraje para su exhibición en festivales durante un año».
+Planifica dos páginas de modo que la primera termine en pregunta y la segunda la responda arriba.
 
-Criterio: enumeras tres usos que quedan fuera. Pista: publicación en línea, venta, promoción, año siguiente.
+**Criterio de aceptación:** la respuesta no puede verse antes de pasar la hoja. **Pista:** comprueba de qué lado cae cada una.
 
-### 4. Dos derechos en una foto
+### 4. Texto que no repite
 
-Explica qué pedirías para usar el retrato de una persona viva tomado por un fotógrafo profesional.
+Escribe tres cartelas para una misma imagen: una que repita, otra que complete y otra que contradiga.
 
-Criterio: autorización sobre la fotografía y consentimiento de la persona, con contexto descrito.
+**Criterio de aceptación:** explicas qué historia distinta nace de cada una.
 
-### 5. Decide con la matriz
+### 5. Poda de globos
 
-Clasifica en los cuatro cuadrantes: un logotipo en una camiseta de un figurante, un cuadro que el protagonista contempla, un libro en una estantería lejana, un mural fijo en la fachada de la locación.
+Toma un diálogo tuyo de doce réplicas y ponlo en una página de cinco viñetas.
 
-Criterio: justificas cada decisión y marcas las dudas legales.
+**Criterio de aceptación:** cabe en la miniatura y conserva el cambio de la escena.
 
-### 6. Hoja de música
+### 6. Carta al dibujante
 
-Inventa tres entradas musicales y completa su hoja.
+Describe una viñeta compleja separando lo obligatorio de lo sugerido.
 
-Criterio: cada una tiene código de entrada y salida, duración, autoría, titular y tipo de uso, señalados como ficticios.
+**Criterio de aceptación:** lo obligatorio cabe en tres frases y cada elemento tiene función.
+
+Guarda además una versión de tus miniaturas antes de cada cambio grande. Comparar dos composiciones de la misma página, una junto a otra, enseña más que discutirlas en abstracto: verás en cuál el objeto importante se encuentra antes, en cuál los globos respiran y en cuál la última viñeta invita a seguir. Anota la razón de la elección, porque al llegar el dibujo final alguien preguntará por qué esa viñeta es la grande.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Son solo diez segundos» | Se cree en un umbral universal | Pedir permiso o sustituir |
-| Licencia de la obra sin la grabación | Se confunden capas | Identificar todos los titulares |
-| Música «libre» reclamada | No se leyó la modalidad | Guardar licencia, factura y alcance |
-| Foto autorizada y persona molesta | Se olvidó la imagen personal | Pedir consentimiento contextual |
-| Cartel visible en la escena clave | Arte decoró sin revisar derechos | Revisar objetos en preproducción |
-| Permiso vencido al vender la obra | No se registró el plazo | Columna de vencimiento y alerta |
-| Montaje dependiente de un tema sin permiso | Se usó como provisional | Fecha límite y alternativa probada |
+| Viñetas imposibles de dibujar | Varias acciones o un pensamiento en un cuadro | Elige un instante o divide |
+| Páginas tapadas de globos | El guion no se midió en miniatura | Recorta réplicas y deja viñetas mudas |
+| La sorpresa se ve antes | Se ignoró la doble página | Ubícala tras la vuelta de hoja |
+| El lector no sabe quién habla primero | Orden de globos contrario a la lectura | Redistribuye personajes o turnos |
+| Saltos de tiempo confusos | No hay puente visual ni cartela | Repite encuadre, objeto o rasgo |
+| El dibujante se bloquea o se desentiende | Descripciones confusas o asfixiantes | Di lo esencial y marca las sugerencias |
 
-El error más grave es dar por concedido lo que solo se conversó. El segundo es pedir menos de lo que el plan de circulación necesita: ampliar después suele costar más, porque la obra ya no puede prescindir de la pieza.
+Los dos primeros son los más graves porque cuestan trabajo de otra persona antes de detectarse. Las miniaturas, aunque sean torpes, los descubren en minutos. El tercero es el más frustrante, porque la página está bien hecha y la sorpresa igual se pierde.
 
 ## Autoevaluación
 
-1. ¿Qué capas puede haber en una canción grabada?
+**1. ¿Qué ocurre en la calle entre viñetas?**
 
 <details><summary>Respuesta</summary>
 
-La obra (música y letra), la interpretación y la grabación, con titulares que pueden ser distintos.
+El lector completa lo que no está dibujado. El guionista decide cuánto saltar y qué puente ofrecer.
 
 </details>
 
-2. Si grabas tu propia versión, ¿qué permiso sigue haciendo falta?
+**2. ¿Por qué una viñeta no puede contener «entra, saluda y se sienta»?**
 
 <details><summary>Respuesta</summary>
 
-El de la obra, si está protegida, para el uso previsto. No el de la grabación ajena, que no utilizas. Hay que sumar los acuerdos con quienes interpreten la versión.
+Porque es una imagen fija. Puede mostrar un instante; las acciones sucesivas necesitan varias viñetas o quedar implícitas.
 
 </details>
 
-3. ¿Por qué no basta con atribuir?
+**3. ¿Qué diferencia un guion completo de uno de trama?**
 
 <details><summary>Respuesta</summary>
 
-La atribución reconoce autoría, pero no concede el permiso de usar, salvo que una licencia lo dé con esa condición.
+El completo fija viñetas y textos antes del dibujo; el de trama entrega sucesos y deja la composición al dibujante, con diálogos ajustados después.
 
 </details>
 
-4. ¿Qué significa que un permiso de locación no cubre todo?
+**4. ¿Dónde conviene la revelación en un libro impreso?**
 
 <details><summary>Respuesta</summary>
 
-Autoriza el uso del espacio. Las obras que contenga, las personas que pasen y la vía pública pueden requerir permisos distintos.
+Después de pasar la hoja, al comienzo de la página izquierda siguiente en lectura occidental, con la pregunta en la última viñeta de la derecha.
 
 </details>
 
-5. ¿Cuándo marcas «concedido»?
+**5. ¿Cómo sabes si el texto cabe?**
 
 <details><summary>Respuesta</summary>
 
-Cuando existe un documento archivado que indica quién autoriza, qué, dónde, cuánto tiempo y en qué condiciones.
+Escribiéndolo a mano en una miniatura a escala aproximada y contando intervenciones por viñeta.
 
 </details>
 
-6. ¿Puede una obra antigua tener una grabación protegida?
+**6. ¿Cuándo el texto e imagen redundantes son aceptables?**
 
 <details><summary>Respuesta</summary>
 
-Sí. Los plazos de la composición y del fonograma son independientes.
+Cuando se busca apoyar a lectores que aprenden o un efecto de insistencia deliberado. En general conviene que cada canal aporte algo.
 
 </details>
 
-7. ¿Para qué sirve la hoja de música?
+**7. ¿Qué hace que un personaje se reconozca?**
 
 <details><summary>Respuesta</summary>
 
-Para documentar qué música contiene la obra, facilitar exigencias de difusores y permitir el reparto de derechos de comunicación pública.
+Silueta, gestos y pocos rasgos estables, definidos en una ficha y mantenidos entre épocas.
+
+</details>
+
+**8. ¿Qué debes preguntar al editor antes de fijar la extensión?**
+
+<details><summary>Respuesta</summary>
+
+El total de páginas posible según la imposición, en qué lado empieza la historia y el formato y sentido de lectura previstos.
+
+</details>
+
+**9. ¿Para qué sirve mantener el mismo encuadre en varias viñetas?**
+
+<details><summary>Respuesta</summary>
+
+Para que el lector busque lo único que cambia. Sirve para mostrar el paso del tiempo, una decisión o un detalle que se vuelve importante, y también para unir presente y pasado. Es fácil de escribir y exige que el cambio esté descrito con precisión.
+
+</details>
+
+**10. ¿Qué cambia si la obra se publica con desplazamiento vertical?**
+
+<details><summary>Respuesta</summary>
+
+Desaparece la doble página. La revelación se logra con distancia y espacio que obligan a seguir bajando, los textos deben leerse en un teléfono y el ritmo hay que volver a planificarlo, no solo apilar las viñetas.
 
 </details>
 
@@ -389,72 +413,72 @@ Para documentar qué música contiene la obra, facilitar exigencias de difusores
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Obra musical | Musical work | Composición de música y letra |
-| Fonograma | Phonogram, master | Fijación sonora concreta |
-| Sincronización | Synchronization | Unión de música con imagen mediante autorización |
-| Derechos conexos | Related rights | Protección de intérpretes, productores y emisoras |
-| Entidad de gestión | Collecting society | Organización que administra derechos de sus miembros |
-| Dominio público | Public domain | Situación de una obra cuya protección patrimonial no rige |
-| Consentimiento de imagen | Image release | Autorización de la persona para mostrarla en un contexto |
-| Marca | Trademark | Signo que distingue productos o servicios |
-| Hoja de música | Music cue sheet | Lista de las entradas musicales de una obra |
-| Libre de regalías | Royalty-free | Sin pago por uso adicional dentro de las condiciones de la licencia |
+| Viñeta | Panel | Imagen delimitada que forma parte de la secuencia |
+| Calle o medianil | Gutter | Espacio entre viñetas donde el lector completa la acción |
+| Globo o bocadillo | Speech balloon | Contenedor del habla de un personaje |
+| Cartela | Caption | Recuadro con narración, lugar, tiempo o pensamiento |
+| Onomatopeya | Sound effect lettering | Sonido representado con letras integradas al dibujo |
+| Doble página | Spread | Dos páginas enfrentadas que se ven a la vez |
+| Miniatura | Thumbnail | Boceto pequeño de la composición de página |
+| Guion completo | Full script | Guion que describe cada viñeta y sus textos |
+| Guion de trama | Plot-first script | Sucesos entregados al dibujante antes de los diálogos |
+| Rotulación | Lettering | Colocación y dibujo de textos en la página |
 
 ## Evidencia y criterio de aceptación
 
-Entrega la matriz, la solicitud redactada y las alternativas.
+La evidencia es `comic-cuatro-paginas.md`.
 
-Lista de verificación:
+- Cuatro páginas numeradas, con lado de cada una.
+- Cada viñeta describe un instante dibujable.
+- Los globos están en orden de lectura.
+- Hay al menos una viñeta donde la imagen dice algo sin texto.
+- El paso de página se usa a propósito.
+- Las miniaturas confirman que el texto cabe.
 
-- [ ] Todo sonido e imagen ajenos tienen fila.
-- [ ] La música separa obra y grabación.
-- [ ] Las personas tienen consentimiento descrito aparte de la autoría.
-- [ ] Cada permiso concedido indica alcance y vencimiento.
-- [ ] Cada elemento pendiente tiene alternativa y fecha límite.
-- [ ] La matriz coincide con el plan de rodaje y el presupuesto.
-- [ ] No se presenta ninguna regla local como universal.
-
-| Nivel | Criterio |
+| Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Lista de canciones sin titulares ni alcance |
-| Suficiente | Titulares, estados y permisos diferenciados con alternativas |
-| Sólido | Además, coherencia con circulación prevista, vencimientos y dudas legales priorizadas |
-
-### Revisión final antes de cerrar el montaje
-
-Antes de dar la imagen por cerrada, haz un visionado dedicado solo a derechos. Detén la reproducción en cada plano nuevo y nombra lo que ves al fondo; escucha después la pista de sonido con los ojos cerrados. Compara cada hallazgo con la matriz.
-
-Es normal que aparezca algo que nadie anotó, como una portada de libro que alguien dejó sobre la mesa entre tomas. En ese momento todavía puedes reencuadrar, difuminar, cambiar de toma o pedir permiso. Después de la mezcla y de las copias de entrega, cada una de esas salidas cuesta bastante más.
+| Insuficiente | Viñetas con varias acciones, texto excesivo o sin plan de páginas |
+| Suficiente | Guion claro, dibujable, con ritmo variado y cambio final |
+| Sólido | Además, la prueba con otra persona confirma la lectura, el paso de página revela y la relación texto e imagen aporta |
 
 ## Límites
 
-No se explica la legislación de ningún país ni las tarifas de ninguna entidad de gestión. Las excepciones, los plazos, los derechos de imagen y el tratamiento de obras en espacios públicos cambian de un lugar a otro. No cubre a fondo patentes, secretos comerciales, datos personales ni libertad de expresión, que pueden intervenir.
+No enseña a dibujar, entintar, colorear ni rotular, ni cubre en detalle el manga, el cómic digital vertical o el álbum ilustrado, que tienen convenciones propias. Los formatos, extensiones y flujos de trabajo cambian entre editoriales y países; pide las especificaciones antes de escribir.
 
-En ética, que algo sea legal no lo hace considerado: piensa en quien aparece en una escena dolorosa o en una comunidad cuyos cantos tradicionales se usan como decorado. Pregunta a quienes guardan esas expresiones. En accesibilidad, las letras y sonidos relevantes deben poder trasladarse a subtítulos. En el uso de IA, no des por buena una afirmación sobre quién tiene los derechos de una canción sin comprobarla en una fuente.
+Guionista y dibujante suelen ser coautores de una obra en colaboración, pero la titularidad, el crédito y el reparto dependen de la ley aplicable y del contrato; conviene acordarlos por escrito antes de dibujar la primera página. No es asesoría legal. Usar fotografías o el estilo y los personajes de otros como referencia tiene límites que dependen también de la ley.
 
-Tampoco sustituye la lectura de cada licencia concreta. Dos documentos con el mismo título pueden conceder cosas muy distintas, y el resumen que alguien te cuenta por teléfono no vale como alcance. Lee el texto entero, incluidas las condiciones generales a las que remita, y pregunta por lo que no entiendas antes de pagar, porque después la devolución no suele estar prevista.
+En accesibilidad, el cómic es difícil para lectores ciegos; un guion bien escrito puede ser base de una descripción. Cuida el tamaño de letra y el contraste. Las herramientas de inteligencia artificial generadoras de imágenes plantean dudas de derechos y de consentimiento de artistas; si las usas para bocetos, decláralo y no presentes ese material como trabajo de un dibujante.
+
+### ¿Cuántas páginas de guion ocupa una página de cómic?
+
+Varía mucho según el estilo de quien escribe. Lo que importa es que sea claro y que la página resultante quepa.
+
+### ¿Puedo escribir y dibujar yo?
+
+Sí. El guion puede ser más breve, pero conviene igualmente planificar páginas y miniaturas antes del arte final.
 
 ## Fuentes
 
-1. Organización Mundial de la Propiedad Intelectual, resumen del Convenio de Berna (oficial, consultada el 2026-12-26). Qué respalda: derechos sobre obras, adaptación y comunicación pública, derechos morales y duración general mínima.
-2. Organización Mundial de la Propiedad Intelectual, resumen de la Convención de Roma (oficial, consultada el 2026-12-26). Qué respalda: la protección separada de intérpretes, productores de fonogramas y organismos de radiodifusión.
-3. Donald S. Passman, *All You Need to Know About the Music Business* (sugerida, no consultada en esta versión). Qué respalda: funcionamiento de editoriales, sellos y licencias de sincronización en el mercado estadounidense.
-4. Creative Commons, textos de sus licencias (sugerida, no consultada en esta versión). Qué respalda: que las licencias abiertas tienen condiciones distintas que deben leerse.
-5. Ley de derecho de autor y normas de imagen del país aplicable (sugerida, no consultada en esta versión). Qué respalda: excepciones, plazos y consentimiento en cada lugar.
+- Will Eisner, *El cómic y el arte secuencial*. Qué respalda: la noción de arte secuencial, el control del tiempo y la composición de página (sugerida, no consultada en esta versión).
+- Scott McCloud, *Entender el cómic*. Qué respalda: la clausura entre viñetas y las transiciones (sugerida, no consultada en esta versión).
+- Scott McCloud, *Hacer cómics*. Qué respalda: la elección del momento, el encuadre y el flujo de lectura (sugerida, no consultada en esta versión).
+- Brian Michael Bendis, *Words for Pictures*. Qué respalda: la práctica del guion y la colaboración con dibujantes (sugerida, no consultada en esta versión).
+- Thierry Groensteen, *Sistema de la historieta*. Qué respalda: la página como sistema de viñetas relacionadas (sugerida, no consultada en esta versión).
+- Santiago García, *La novela gráfica*. Qué respalda: el contexto histórico y editorial de la categoría (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Música, sonido y diseño sonoro, en Dirección de fotografía y arte para adaptaciones y en Contratos de actores, directores y equipo técnico. Sus filas alimentan la carpeta final y condicionan Festivales, mercados y distribución audiovisual.
+Retoma Lenguaje audiovisual para escritores, adaptado a imágenes quietas, y Guion de animación por su relación con el dibujo como actuación. Se enlaza con Edición de libros ilustrados y álbumes, donde el paso de página y la relación texto-imagen vuelven con otras reglas.
 
-La siguiente clase, Seguros, seguridad y gestión de riesgos en rodaje y escena, pasa de los riesgos de papel a los que pueden herir a alguien. Usa la misma forma de pensar: nombrar lo que puede fallar, asignar una persona y tener preparada la respuesta.
+El siguiente paso es Diseño narrativo de videojuegos. Allí el lector deja de pasar hojas y empieza a actuar: el ritmo ya no lo decides tú solo, y lo que la persona hace en el mundo se vuelve parte del relato. Conserva `comic-cuatro-paginas.md`; el plano de la estación puede convertirse en un escenario jugable.
 
 ---
 
 <div align="center">
 
-**[← Clase 46.17](../../46/17/README.md) · [📘 Bloque 46](../../../partes/46-escena-pantalla-y-produccion-de-obras.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.19 →](../../46/19/README.md)**
+**[← Clase 46.17](../../46/17/README.md) · [📘 Bloque 46](../../../partes/46-guion-dramaturgia-y-escritura-audiovisual.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 46.19 →](../../46/19/README.md)**
 
-[⏮ Bloque 45](../../../partes/45-guion-dramaturgia-y-escritura-audiovisual.md) · [Bloque 47 ⏭](../../../partes/47-edicion-educativa-tecnica-y-especializada.md)
+[⏮ Bloque 45](../../../partes/45-adaptacion-transmedia-y-narrativa-multiformato.md) · [Bloque 47 ⏭](../../../partes/47-escena-pantalla-y-produccion-de-obras.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

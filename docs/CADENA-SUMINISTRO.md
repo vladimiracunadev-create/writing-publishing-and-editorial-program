@@ -70,16 +70,16 @@ La mayoría de los problemas de caja de una editorial nacen en la cadena, no en 
 
 ## 🎓 Dónde se aprende en el programa
 
-- [Parte 39 · Cadena de suministro, distribución y ventas](../partes/39-cadena-de-suministro-distribucion-y-ventas.md).
-- [Parte 37 · La editorial como empresa](../partes/37-la-editorial-como-empresa.md) para flujo de caja e inventario.
+- [Parte 40 · Cadena de suministro, distribución y ventas](../partes/40-cadena-de-suministro-distribucion-y-ventas.md).
+- [Parte 38 · La editorial como empresa](../partes/38-la-editorial-como-empresa.md) para flujo de caja e inventario.
 - Clases recomendadas:
-  - [39.01 · Cadena del libro: autor a lector](../classes/39/01/README.md)
-  - [39.02 · Distribuidores y mayoristas](../classes/39/02/README.md)
-  - [39.04 · Consignación, devolución y descuentos](../classes/39/04/README.md)
-  - [39.05 · Logística y almacenaje](../classes/39/05/README.md)
-  - [39.13 · Gestión de stock y reimpresiones](../classes/39/13/README.md)
-  - [37.10 · Gestión de inventario y devoluciones](../classes/37/10/README.md)
-  - [39.16 · Proyecto: plan de distribución de un título](../classes/39/16/README.md)
+  - [40.01 · Cadena del libro: autor a lector](../classes/40/01/README.md)
+  - [40.02 · Distribuidores y mayoristas](../classes/40/02/README.md)
+  - [40.04 · Consignación, devolución y descuentos](../classes/40/04/README.md)
+  - [40.05 · Logística y almacenaje](../classes/40/05/README.md)
+  - [40.13 · Gestión de stock y reimpresiones](../classes/40/13/README.md)
+  - [38.10 · Gestión de inventario y devoluciones](../classes/38/10/README.md)
+  - [40.16 · Proyecto: plan de distribución de un título](../classes/40/16/README.md)
 
 ## 👥 Roles relacionados
 

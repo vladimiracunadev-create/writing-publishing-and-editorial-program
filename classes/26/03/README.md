@@ -1,332 +1,309 @@
 <div align="center">
 
-# 📗 Clase 26.03 — EPUB reflowable y fixed layout
+# 📗 Clase 26.03 — Legibilidad y lectura continua
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 3 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 3 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.02](../../26/02/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.04 →](../../26/04/README.md)**
+**[← Clase 26.02](../../26/02/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.04 →](../../26/04/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-En las dos clases anteriores viste qué cambia al pasar a digital y qué hay dentro de un EPUB. Sabes que el paquete declara recursos y un orden de lectura, y que los capítulos son documentos XHTML con estilos. Ahora toca una decisión que condiciona todo lo demás: si el contenido va a **fluir** o si cada página va a quedar **fijada**.
+Ya sabes describir una letra y situarla en un grupo. Aprendiste que la altura de x altera el tamaño que percibes, que las aberturas ayudan a distinguir signos y que un contraste extremo puede perderse en el papel. Ahora dejamos la letra aislada y miramos la página entera: cientos de líneas que alguien va a recorrer durante horas.
 
-El caso es inventado. La ilustradora Marina Ortiz y el autor Andrés Ortega, personajes ficticios, preparan *La nube que no quería llover*, un álbum infantil de treinta y dos páginas. En muchas de ellas el texto rodea el dibujo, sube con la lluvia o está escrito sobre el cielo. La pequeña editorial que lo publica también tiene en catálogo un ensayo sin imágenes sobre la memoria del barrio y un manual de cocina con fotos paso a paso. Lucía Ferrer, la editora, quiere un criterio que sirva para los tres libros y no una intuición distinta para cada uno.
+También viene a cuento lo que estudiaste al comienzo del programa sobre lectura: leer no es descifrar letra por letra, sino construir sentido anticipando, comprobando y volviendo atrás. La composición puede acompañar ese proceso o interrumpirlo a cada paso.
 
-Vas a producir un archivo llamado `criterio-formato.md` con tu regla de decisión por tipo de libro y dos muestras probadas, una que fluye y otra de diseño fijo, con lo que observaste en cada una. Te servirá para el proyecto de EPUB accesible al final del bloque.
+El caso conductor es el de Celinda Arriagada, personaje inventado, que edita el boletín anual de una biblioteca popular: ochenta páginas de crónicas y testimonios. El año pasado compuso el texto en una sola columna ancha, en cuerpo pequeño, para ahorrar papel. Varios socios le dijeron que «se perdían». Este año quiere demostrar, con algo más que su intuición, qué composición se lee mejor y cuánto papel cuesta.
+
+Vas a producir una **prueba de lectura con dos composiciones de un mismo texto y tus observaciones**. No es un experimento científico. Es una comparación honesta, con una variable cambiada cada vez, que te sirve para decidir y para explicar la decisión.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Explicar cómo se compone un EPUB que fluye y uno de diseño fijo.
-2. Identificar, en un libro concreto, qué parte del significado depende de la posición.
-3. Elegir formato justificando el contenido, el público y los dispositivos.
-4. Reconocer en el paquete las propiedades que declaran el diseño fijo.
-5. Enumerar los costes del diseño fijo en adaptación, accesibilidad y compatibilidad.
-6. Proponer alternativas que conserven la función de un diseño sin fijar todo el libro.
+1. Distinguir legibilidad de signos, legibilidad de lectura continua y comprensión del contenido.
+2. Explicar cómo influyen el cuerpo aparente, la longitud de línea, el interlineado y el contraste.
+3. Calcular la longitud media de línea en caracteres de una composición.
+4. Diagnosticar causas probables de fatiga, pérdida de renglón o confusión de signos.
+5. Diseñar una comparación sencilla que cambie una sola variable.
+6. Separar en un informe lo observado, lo inferido y lo que no se puede concluir.
+7. Adaptar la composición a un público y un contexto de lectura concretos.
 
 ## Por qué importa
 
-La elección de formato parece un detalle técnico y es una decisión editorial. Determina si una abuela con la vista cansada podrá agrandar la letra del cuento que lee a su nieto, si el libro podrá escucharse, si se verá en un teléfono y cuánto costará corregir una errata. También determina en qué tiendas y aparatos funcionará bien, porque el soporte del diseño fijo es desigual.
+Un libro que se lee con esfuerzo se abandona antes, o se lee peor. La persona no siempre sabe por qué. Puede creer que el texto es denso, que el autor escribe mal o que ella está cansada. Parte de ese cansancio puede venir de una línea demasiado larga, de un gris pálido sobre papel crema o de una letra diminuta.
 
-Equivocarse en una dirección produce un álbum desarmado: el texto se separa del dibujo que lo explica. Equivocarse en la otra produce una novela atrapada en páginas diminutas, que obliga a ampliar y desplazarse en cada renglón. El segundo error es frecuente cuando alguien convierte un PDF de imprenta «para que quede igual» sin preguntarse qué significa igual en una pantalla.
+Para quien edita, además, la legibilidad compite con el costo. Apretar la caja ahorra páginas. La pregunta no es si ahorrar, sino cuánto se puede ahorrar antes de que el ahorro lo pague quien lee. Sin una prueba, esa discusión se gana con la voz más alta.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Texto que fluye | El programa reparte el contenido según pantalla y ajustes | Permite adaptar la lectura a la persona |
-| Diseño fijo | Cada documento tiene dimensiones y posiciones declaradas | Conserva composiciones donde la posición significa |
-| Propiedades de diseño | El paquete declara cómo presentar cada documento | El programa no adivina la intención |
-| Pantalla de lectura | La página fija se escala, no se recompone | En pantallas pequeñas la letra se vuelve ilegible |
-| Accesibilidad | El orden y el texto real deben existir bajo el diseño | Un dibujo con letras no se puede escuchar |
+| Reconocimiento | El ojo distingue signos por sus rasgos | Evita confusiones entre cifras y letras |
+| Medida | La longitud de línea condiciona el retorno | Reduce saltos y repeticiones de renglón |
+| Interlineado | El blanco guía el ojo a lo largo de la línea | Ayuda o estorba según medida y letra |
+| Contraste | Diferencia de luminosidad entre letra y fondo | Sin ella, el signo no se ve |
+| Contexto | Público, luz, distancia y motivo de lectura | Cambia lo que es adecuado |
 
 ## La idea, paso a paso
 
-### Lo que hace un EPUB que fluye
+### Tres cosas que se suelen confundir
 
-En un EPUB que fluye, llamado en inglés *reflowable*, el documento describe contenido en orden: un título, un párrafo, una imagen, otro párrafo. El programa de lectura coloca cada cosa a continuación de la anterior, parte las líneas según el ancho disponible y reparte todo en pantallas o en un desplazamiento continuo. Si el lector sube la letra, el texto ocupa más pantallas, y nada se rompe porque nada tenía un lugar fijo.
+En inglés se distinguen *legibility* y *readability*, y en español a veces se traduce todo como «legibilidad». Conviene separarlas.
 
-El editor controla la jerarquía, el orden y una propuesta de estilo. No controla dónde acaba cada pantalla. Puede pedir que un capítulo empiece en pantalla nueva o que un título no se separe de su primer párrafo, pero son peticiones que el programa atiende en mayor o menor medida, como verás en la clase sobre estilo.
+La primera es la **discriminación de signos**: si puedes reconocer cada letra y cada cifra y no confundir una con otra. Depende sobre todo del diseño de la letra, del tamaño y de la impresión. La segunda es la **facilidad de lectura continua**: si puedes recorrer páginas seguidas sin esfuerzo añadido. Depende de la composición: medida, interlineado, espaciado, márgenes, contraste. La tercera es la **comprensibilidad** del texto: vocabulario, sintaxis, orden de las ideas. Depende de la escritura y la edición.
 
-Las imágenes en un libro que fluye se comportan como un bloque más. Se les pide que no superen el ancho de la pantalla y que acompañen al texto que las menciona. Puede que aparezcan al final de una vista, con el pie en la siguiente, si no se cuida.
+Las tres se influyen, pero se arreglan en sitios distintos. Si un lector confunde el número 1 con la letra «l» en un código, cambia la letra. Si se salta renglones, cambia la caja. Si no entiende un párrafo perfectamente compuesto, el problema está en la frase, y ningún interlineado lo salvará. Las fórmulas automáticas de lecturabilidad que cuentan sílabas y palabras miden algo de la tercera y nada de las otras dos.
 
-### Lo que hace un EPUB de diseño fijo
+### Cómo lee el ojo
 
-En el **diseño fijo** cada documento de contenido corresponde a una página, con unas dimensiones declaradas. Los elementos se colocan con coordenadas: esta frase aquí, este dibujo detrás. El programa no recompone; escala la página completa para que quepa en la pantalla, como si ajustaras el zoom de una lámina.
+Cuando lees, los ojos no se deslizan de forma continua. Avanzan a saltos rápidos y se detienen brevemente en puntos sucesivos. Esas detenciones se llaman **fijaciones** y los saltos, **sacadas**. En cada fijación ves con nitidez solo unos pocos caracteres; el resto se percibe de forma borrosa y sirve para preparar el salto siguiente. A veces el ojo retrocede, en lo que se llama **regresión**, porque algo no se entendió o no se vio bien. Al final de la línea hace un barrido largo hacia el margen izquierdo para hallar el comienzo de la siguiente.
 
-En el paquete, esto se declara con la propiedad `rendition:layout` con valor `pre-paginated`. El valor por defecto, cuando no se dice nada, es el que fluye. Puede declararse para todo el libro o variarse documento por documento, de modo que la mayor parte fluya y unas páginas concretas queden fijas.
+![Ciclo de la lectura continua: fijación sobre un punto, reconocimiento, salto hacia delante, regresión ocasional y retorno al comienzo de la línea siguiente](../../../assets/diagramas/clases/26-03-1.svg)
 
-```xml
-<meta property="rendition:layout">pre-paginated</meta>
-<meta property="rendition:spread">landscape</meta>
-```
+La primera figura muestra ese recorrido como un ciclo. La conclusión para quien compone es que hay momentos frágiles: el reconocimiento, que depende de la letra y el contraste, y el cambio de línea, que depende de la medida y el interlineado. El esquema simplifica mucho: la lectura varía con la experiencia, la lengua, la dificultad del texto y el propósito, y ojear un índice no se parece a leer una novela.
 
-Cada documento XHTML de diseño fijo indica su tamaño con una etiqueta `viewport`:
+### Tamaño: lo que importa es el que se ve
 
-```xml
-<meta name="viewport" content="width=1200, height=1600"/>
-```
+El tamaño adecuado depende de la altura de x real, de la distancia a la que se sostiene el texto y de los ojos de quien lee. Un libro en la mano se lee a una distancia distinta que un cartel o un atril.
 
-Las cifras del ejemplo son ilustrativas. Lo importante es que la proporción corresponda a la del arte original y que todas las coordenadas se calculen sobre ella. Si el documento es SVG, sus medidas se toman del atributo `viewBox`.
+Como punto de partida muchos libros de prosa para adultos se componen con cuerpos que rondan los 9,5 a 12 puntos. No es una norma ni una garantía: con una letra de ojo pequeño, 10 puede resultar diminuto; con una de ojo grande, holgado. La forma fiable de decidir es imprimir en el formato real y leer varias páginas sin hacer zoom. En pantalla todo parece legible porque amplías sin darte cuenta.
 
-La segunda propiedad del ejemplo, `rendition:spread`, orienta sobre cuándo mostrar dos páginas enfrentadas. Con ella y con propiedades que indican qué página va a la izquierda o a la derecha puedes recuperar, donde el aparato lo permita, la doble página del papel. La palabra clave es «orienta»: un teléfono en vertical mostrará normalmente una sola página.
+Para lectores que empiezan, para personas mayores o con baja visión, se suelen preferir cuerpos mayores y más blanco. Existen recomendaciones específicas de organizaciones dedicadas a la discapacidad visual para la letra grande; varían, así que consulta la del país o entidad a la que sirves. Lo estudiarás en la clase de accesibilidad impresa.
 
-### Por qué las dos opciones tienen costes distintos
+### Longitud de línea
 
-El texto que fluye paga con apariencia. No puedes asegurar dónde caerá un corte, qué tipografía se verá ni cuántas líneas habrá junto a un dibujo. El diseño fijo paga con adaptación. La persona que lee no puede agrandar solo la letra: agranda la página entera y entonces debe desplazarse. Y el paquete tiene más trabajo de producción, porque cada página se compone, se revisa y se corrige por separado.
+La **medida** o longitud de línea es el ancho de la columna de texto. Se puede expresar en milímetros o picas, pero para pensar en lectura conviene contar **caracteres por línea**, incluidos espacios y signos, porque eso relaciona el ancho con el tamaño de la letra.
 
-Hay un coste menos visible. Si el texto está en capas absolutas, su orden en el código puede no coincidir con el orden visual. Una voz sintética lee el código, no la vista. Una página donde la frase de abajo está escrita primero en el archivo sonará al revés. Con el texto que fluye ese riesgo es menor, porque el orden visual suele seguir al del documento.
+Los manuales de tipografía suelen proponer, para texto en una columna, algo en torno a 45 a 75 caracteres, con valores cercanos a 65 como cómodos. Tómalo como orientación de oficio, no como ley. En columnas estrechas de revista se trabaja con menos; en algunos libros académicos, con más.
 
-También hay diferencias de **compatibilidad**. El soporte del diseño fijo varía entre programas y aparatos, y algunas tiendas aplican sus propias condiciones. Antes de producir un libro así, hay que probar en los destinos previstos y consultar la documentación vigente de cada plataforma.
+¿Qué pasa con las líneas largas? El barrido de retorno es más largo y es más fácil aterrizar en el renglón equivocado, volviendo a leer el mismo o saltando uno. ¿Y con las muy cortas? El ojo cambia de línea constantemente, la frase se trocea y, si el texto va justificado, aparecen espacios enormes y muchos cortes de palabra.
 
-![Comparación entre el EPUB que fluye, cuyo texto se recompone según el lector, y el de diseño fijo, que conserva posiciones](../../../assets/diagramas/clases/26-03-1.svg)
+Para calcular la media, toma diez líneas completas que no sean finales de párrafo, cuenta los caracteres con espacios y divide entre diez. Muchos programas permiten seleccionar y contar. Un ejemplo: diez líneas suman 682 caracteres, la media es de unos 68. Si otra composición suma 1.040, la media es 104, y ya sabes dónde mirar cuando alguien diga que se pierde.
 
-La figura contrapone dos promesas. La primera se cumple repartiendo, la segunda conservando. La conclusión es que no son mejoras una de otra, sino respuestas a necesidades distintas. Deja de valer en los libros mixtos, donde unas páginas fluyen y otras se fijan, y en los libros donde la imagen única con texto transcrito resuelve ambas cosas a la vez.
+### Interlineado
 
-### Preguntar qué significa la posición
+El **interlineado** es la distancia entre la línea base de un renglón y la del siguiente. Se escribe junto al cuerpo: «10 sobre 13» significa letra de 10 puntos con líneas separadas 13. Cuando cuerpo e interlineado coinciden se dice que la composición va **sólida**.
 
-El criterio central es este: ¿la posición de los elementos **transmite** algo que se perdería al reordenar?
+El blanco entre renglones hace de carril. Si es escaso, las ascendentes y descendentes se acercan y la mancha se vuelve un bloque; el ojo cuesta más en mantenerse en su línea. Si es excesivo, las líneas dejan de formar un párrafo y la vista tiene que saltar demasiado.
 
-En el ensayo sobre la memoria del barrio, no. Que un párrafo empiece a mitad de página no quiere decir nada. Puede fluir con toda tranquilidad.
+Como orientación, en texto de libro se suele usar un interlineado entre el 120 y el 145 por ciento del cuerpo, aproximadamente. Dos factores lo empujan hacia arriba: una medida larga y una altura de x grande. Dos lo permiten más bajo: líneas cortas y ascendentes pequeñas respecto al cuerpo. Son tendencias para orientar una prueba.
 
-En el manual de cocina, parcialmente. Las fotos ilustran pasos y deben quedar junto a ellos. Pero la relación «paso y foto» se puede expresar con orden y con pies de foto, sin necesidad de posiciones. El lector que agranda la letra seguirá viendo la foto del paso tres antes o después del paso tres. Para este libro, fluir bien diseñado suele ser mejor que fijar.
+![Cuatro cuadrantes que cruzan líneas cortas o largas con interlineado apretado o amplio y describen el efecto probable](../../../assets/diagramas/clases/26-03-2.svg)
 
-En el álbum, sí en varias páginas. Cuando la nube dice «me quedo arriba» y las palabras están arriba del todo, y en la página siguiente caen en diagonal con la lluvia, la disposición es parte del relato. Si el texto fluye, las palabras que caían quedan en un párrafo recto y la escena pierde su gracia. Esa es una razón legítima para el diseño fijo.
+El cuadrante cruza medida e interlineado. La conclusión es que no se pueden decidir por separado: la misma separación entre líneas basta en una columna estrecha y falla en una ancha. Deja de valer como veredicto numérico, porque «largo» y «apretado» dependen de la letra, el cuerpo y el lector.
 
-Fíjate en que «hay muchas imágenes» no basta como argumento. Un libro de divulgación lleno de fotografías puede fluir perfectamente. Lo que pide fijar es que las imágenes y el texto dependan de su relación espacial.
+### Contraste, color y papel
 
-![Cuatro cuadrantes que cruzan la dependencia de la posición con la cantidad de texto para orientar la elección de formato](../../../assets/diagramas/clases/26-03-2.svg)
+El **contraste** aquí ya no es el de los trazos, sino la diferencia de luminosidad entre texto y fondo. Negro sobre blanco o sobre ahuesado ofrece mucha. Un gris claro, un texto fino de color sobre fondo de color o letras sobre una fotografía la reducen.
 
-La matriz cruza dos variables: cuánto depende el significado de la posición y cuánto texto hay. La conclusión es que el diseño fijo tiene su terreno natural donde la posición importa mucho y el texto es breve. Deja de valer como regla automática: el público, el aparato y la accesibilidad pueden desplazar un libro de cuadrante, por ejemplo un álbum que se leerá sobre todo en teléfonos.
+El papel muy blanco y satinado puede deslumbrar bajo una lámpara; muchas editoriales de narrativa prefieren tonos crema. Un papel demasiado oscuro o con demasiada transparencia, que deja ver la página del reverso, también estorba. La **opacidad** del papel cuenta, y la verás en la clase sobre papel.
 
-### El cómic y los formatos intermedios
+El texto en **negativo**, claro sobre fondo oscuro, funciona en rótulos y frases breves. En bloques largos e impresos suele exigir más: la tinta del fondo invade los trazos finos y las letras se adelgazan. Si no puedes evitarlo, usa un peso mayor, un cuerpo mayor y una letra de poco contraste.
 
-El cómic plantea un caso particular. La página es una composición de viñetas y el orden de lectura es parte del lenguaje. Suele entregarse como diseño fijo o como secuencia de imágenes. Algunas plataformas ofrecen una lectura guiada que amplía viñeta por viñeta. Esa función depende de la plataforma y no la garantiza el formato por sí solo.
+Para el contraste en pantalla existen criterios medibles en las pautas de accesibilidad web WCAG, que fijan una relación mínima de 4,5 a 1 para texto normal y 3 a 1 para texto grande. Son normas para contenido web, no para impresión, pero te dan un punto de comparación cuando diseñas en pantalla una cubierta o una pieza digital.
 
-El problema es la accesibilidad. Un globo de diálogo dentro de un dibujo es una imagen para el programa. Para que pueda escucharse hace falta un texto asociado, en orden, que describa la viñeta y transcriba los diálogos. Es un trabajo editorial serio y rara vez se hace sin planificarlo.
+### El párrafo como señal
 
-Los libros mixtos permiten otra salida: texto que fluye para casi todo y unas láminas fijas donde hacen falta. Ten presente que la mezcla exige probar la transición en cada lector, porque algunos la manejan mal.
+Entre la línea y la página está el párrafo, y también tiene que verse. Las dos señales más usadas son la **sangría** de primera línea y el **espacio** entre párrafos. La sangría es un pequeño blanco al comienzo del renglón; en libros de prosa suele bastar con algo del orden del cuadratín, es decir, un ancho igual al cuerpo, o un poco más. El espacio separa bloques con más fuerza, y es habitual en manuales y pantallas.
 
-### La pantalla es parte de la composición
+Usar las dos a la vez es redundante. Además, el espacio entre párrafos rompe la alineación de las líneas entre páginas enfrentadas y alarga el libro. El primer párrafo tras un título o un salto de sección suele ir sin sangría, porque el título ya anuncia el comienzo.
 
-En papel, el formato de página lo eliges tú. En digital, la página fija se encaja en pantallas que no elegiste. Cuando la proporción de tu página no coincide con la del aparato, sobran franjas vacías arriba y abajo o a los lados. Una página muy alargada se ve cómoda en un teléfono en vertical y pequeña en una tableta apaisada, y con una doble página ocurre lo contrario.
+El contraejemplo es frecuente en originales maquetados a la carrera: párrafos sin sangría ni espacio. Cuando el renglón anterior termina casi al borde, nadie puede saber si empieza otro párrafo. En un diálogo, eso cambia quién habla. El problema no es de la letra ni de la medida, pero el lector lo siente como la misma incomodidad.
 
-No existe una proporción que sirva para todo. Lo razonable es elegir la que corresponda al aparato principal de tu público y aceptar las franjas en los demás. Si el álbum se va a leer en tabletas, la proporción puede acercarse a la del libro impreso. Si la mayoría leerá en teléfono, quizá el diseño fijo no sea la respuesta.
+### Del síntoma a la causa
 
-La **orientación** también se declara. Puedes indicar que una publicación se prefiere en horizontal o en vertical, pero no puedes girar el aparato de nadie. En una prueba, pide a alguien que abra la muestra sin instrucciones y observa si se pregunta cómo girar el teléfono. Si tiene que adivinarlo, la composición no está ayudando.
+Cuando alguien te dice que un libro «cansa», conviene interrogar antes de tocar nada. ¿Dónde estaba leyendo y con qué luz? ¿Le cuesta ver las letras o le cuesta seguir el texto? ¿Le pasa en todo el libro o en las notas, los cuadros y los pies de foto? ¿Tiene que sujetar el libro con fuerza para que no se cierre? ¿La tinta se ve pareja en todas las páginas?
 
-Las dobles páginas exigen un cuidado extra con el **lomo** virtual, la línea central donde se juntan las dos mitades. En un aparato que las muestra juntas, un dibujo que cruza ambas puede quedar con una ligera separación o perfectamente unido según el programa. No pongas en esa línea un rostro ni una palabra que no se pueda partir.
+Cada respuesta apunta a un lugar. Si solo fallan las notas, mira su cuerpo y su interlineado. Si el problema aparece cerca del lomo, el margen interior es estrecho o la encuadernación abre mal, asunto que verás al estudiar márgenes. Si unas páginas son más pálidas que otras, puede tratarse de la impresión y no del diseño. Si la queja desaparece con gafas nuevas, tu composición quizá no era la causa, aunque sigue valiendo preguntarse cuántos lectores están en la misma situación.
 
-### Probar la voz en una página fija
+Este interrogatorio evita el remedio reflejo de agrandar la letra para todo. Agrandar sin ensanchar el formato acorta las líneas, multiplica los cortes en una columna justificada y añade páginas. Puede ser la solución correcta, pero solo después de saber qué falla.
 
-El caso de la voz merece un ejemplo, porque es donde más se nota el descuido. Supongamos una página ficticia con tres elementos: una frase de la nube arriba, el dibujo en el centro y la respuesta del jardín abajo. En el archivo, por cómo se fue construyendo, están así: primero la respuesta, después el dibujo, después la pregunta. Visualmente la página está bien. Al escucharla, el jardín contesta antes de que la nube hable.
+### Lo vistoso frente a lo legible
 
-La corrección es reordenar los elementos en el documento para que el orden del código sea el orden de lectura, y dejar que el estilo los coloque donde van. Es el mismo principio que en la estructura semántica: la posición visual se pone con CSS y la secuencia lógica con el orden del contenido.
+Cuesta aceptarlo: los recursos que hacen destacar una página suelen dificultar su lectura continua. Párrafos enteros en mayúsculas pierden la silueta de las palabras. La cursiva extensa es más estrecha e irregular y muchas personas la leen con más esfuerzo. La negrita abundante ennegrece y anula la jerarquía. La letra muy condensada ahorra papel a cambio de formas apretadas. El texto sobre textura o imagen obliga a separar figura y fondo en cada signo.
 
-Después hay que escuchar otra vez. No basta con confiar en el código, porque algunos programas tratan los elementos posicionados de forma particular. La prueba es el criterio. Anota qué aplicación usaste, qué voz y qué escuchaste exactamente.
+Ninguno está prohibido. Todos tienen un precio proporcional a la cantidad de texto. Una línea en versalitas es un adorno útil; tres páginas son una prueba de resistencia.
 
-El texto alternativo de la imagen también se escucha. Si repite la frase de la nube, la oirás dos veces. Si describe la escena en tres párrafos, interrumpe el cuento. Una frase breve que aporte lo que el texto no dice, por ejemplo que el jardín está agrietado y la nube es gris, suele bastar. El bloque de accesibilidad enseña a decidirlo.
+### Familiaridad y hábito
 
-### Alternativas antes de fijar todo
+Parte de lo que sentimos como legible es costumbre. Leemos con facilidad las formas que hemos visto muchas veces. Por eso una letra muy original puede resultar incómoda aunque sus signos sean nítidos, y por eso es difícil concluir que «las letras con remates se leen mejor» o lo contrario. La investigación sobre ese punto, desde los estudios de Miles Tinker del siglo pasado hasta los actuales, no permite una respuesta universal; los resultados dependen de las letras comparadas, los tamaños, los soportes y las personas.
 
-Antes de decidir por el diseño fijo conviene recorrer las alternativas. Muchas veces la función se conserva sin posiciones.
+La consecuencia práctica es modesta y útil: no discutas sobre categorías en abstracto. Compara dos composiciones concretas con tus lectores.
 
-**Imagen y texto en bloques.** La ilustración ocupa el ancho de la pantalla y el texto va debajo, como un párrafo real. El lector agranda la letra sin tocar el dibujo. Se pierde que las palabras «caigan», pero la escena se entiende y puede escucharse.
+### El lector y la situación
 
-**Imagen única con texto transcrito.** La composición completa se entrega como imagen, con una descripción y el texto en párrafos a continuación. Se conserva la vista y se ofrece una vía legible. A cambio se duplica contenido.
+Una guía de campo se consulta de pie, con mala luz, buscando una especie. Pide entradas cortas, jerarquía clara y letra robusta. Una novela se lee en la cama durante una hora. Pide mancha pareja y márgenes para sujetar el libro sin tapar el texto. Un manual escolar convive con ilustraciones y actividades. Pide columnas y recorridos evidentes.
 
-**Rediseñar la disposición.** Un recuadro lateral se convierte en recuadro después del párrafo. Dos columnas se convierten en dos secciones. Una tabla ancha se divide. Aquí se cambia la forma y se guarda la relación.
+La pregunta que ordena las decisiones es: ¿quién, dónde, para qué y durante cuánto tiempo? Sin respuesta, no hay composición «legible», solo composición agradable para quien la diseñó.
 
-**Ofrecer dos ediciones.** Una fija para tabletas y una que fluye para lectores pequeños o con voz. Es una solución honesta y cara: duplica producción, pruebas y correcciones. Solo vale si hay capacidad de mantener las dos.
+### Cómo probar sin engañarte
 
-### Qué se rompe al fijar y cómo se nota
+![Secuencia de cinco pasos para comparar dos composiciones de un mismo texto con lectores y registrar observaciones sin exagerar conclusiones](../../../assets/diagramas/clases/26-03-3.svg)
 
-La mejor manera de medir los costes es mirar. Toma una página fija con texto superpuesto a un dibujo y ábrela en un teléfono. Si el ancho de la página es mayor que el de la pantalla, el programa la reduce y la letra se hace pequeña. Si amplías para leer, pierdes el dibujo completo y tienes que moverte. Un niño o una persona con baja visión pueden abandonar ahí.
+La secuencia de la prueba evita el error más común, que es comparar dos páginas que difieren en letra, cuerpo, margen y papel a la vez y atribuir la preferencia a lo que uno quería demostrar. La conclusión que sostiene es limitada: sirve para detectar problemas gruesos y decidir entre opciones, no para demostrar un efecto general. Deja de valer si los lectores ya conocen el texto o saben cuál es tu favorita, porque su respuesta se contamina.
 
-Luego activa la voz del sistema. Puede que no lea nada, porque el texto está dibujado en la imagen. O que lea las frases en un orden extraño. O que anuncie «imagen» sin más. Cada uno de estos síntomas señala un trabajo pendiente: texto real en el documento, orden lógico en el código y descripciones para las imágenes.
+Hay varias trampas. La primera es el orden: quien lee dos veces el mismo pasaje lo entiende mejor la segunda. Usa dos pasajes parecidos en dificultad y alterna qué composición va primero. La segunda es preguntar solo «¿cuál te gusta?». La preferencia no es lo mismo que la comodidad de lectura, aunque importa. Pregunta también si se perdieron, si releyeron, qué les molestó. La tercera es la velocidad: cronometrar a tres personas produce diferencias que pueden deberse a cualquier cosa. La cuarta es generalizar: cuatro socios de una biblioteca no representan a «los lectores».
 
-Un truco de comprobación: desactiva los estilos en un navegador de escritorio al abrir el XHTML suelto. Lo que veas, en ese orden, es aproximadamente lo que recibirá una tecnología que ignore la disposición. Si el texto aparece desordenado, el orden del archivo necesita trabajo.
+Si hay personas participando, explícales para qué es, que pueden dejarlo cuando quieran y que no estás evaluando su capacidad. No anotes datos personales que no necesites.
 
-### Cómo se produce un diseño fijo sin perder el texto
+### Límites de la composición
 
-La manera cuidadosa de fijar una página es separar capas. El dibujo va como imagen de fondo sin letras. El texto se coloca encima como texto real, con posiciones en el estilo. Así las palabras se pueden seleccionar, buscar y leer en voz alta, y se corrigen sin rehacer el dibujo.
-
-```xml
-<div class="pagina">
-  <img src="../imagenes/p07.jpg" alt="Una nube gris mira un jardín seco desde arriba."/>
-  <p class="voz">Me quedo aquí, dijo la nube.</p>
-</div>
-```
-
-El ejemplo es ilustrativo: en una obra real la hoja de estilo colocaría el párrafo sobre el cielo. El texto alternativo describe lo que el dibujo aporta y no repite la frase que ya está escrita.
-
-Muchos programas de diseño exportan diseño fijo directamente. La exportación suele ser cómoda y puede dejar cientos de fragmentos de texto, uno por línea o por letra, que la voz lee a trozos. Abre el resultado y revisa. La clase EPUB: estructura y paquete te dio los medios para hacerlo.
-
-![Secuencia de cinco preguntas para elegir entre texto que fluye y diseño fijo, con una prueba en pantalla pequeña antes de decidir](../../../assets/diagramas/clases/26-03-3.svg)
-
-El flujo ordena las preguntas y termina con una prueba. La conclusión es que la decisión no se toma en la mesa sino con una muestra en el aparato de destino. Deja de valer si las respuestas ya vienen impuestas por un contrato o por la plataforma, y entonces sirve para informar de lo que se perderá.
-
-### Hablar con quien ilustra y con quien diseña
-
-La decisión de formato se comparte, y conviene ponerla sobre la mesa antes de que exista el arte final. Una conversación útil cubre cuatro preguntas: qué páginas dependen de la posición, en qué aparatos se leerá, si el texto irá dibujado o separado y quién describirá las imágenes. Con esas respuestas, el diseño puede planificarse con márgenes de seguridad y la ilustración puede prever zonas libres.
-
-También hay que hablar de expectativas. Quien ilustra puede preferir el control total y con razón: cada página es una obra. Quien edita tiene que defender además a quien no puede ver bien o lee en un aparato pequeño. No se trata de que alguien gane. Se trata de decir los costes con claridad y decidir juntos, dejando por escrito la razón.
-
-Si el contrato de ilustración fija la entrega en capas, con el texto aparte, se evita una discusión meses después. Qué debe figurar en un contrato depende de cada caso y de la ley aplicable; esto no es asesoría legal.
-
-### Decisiones y consecuencias a largo plazo
-
-Elegir formato también es elegir cuánto costará mantener el libro. Una errata en un libro que fluye se corrige en el texto y se vuelve a exportar. Una errata en un diseño fijo puede obligar a mover líneas para que no se salgan del globo o del recuadro. Una traducción al mismo formato multiplica el trabajo, porque el texto traducido suele ocupar más o menos espacio y las posiciones dejan de cuadrar.
-
-Por eso conviene que las cajas de texto tengan holgura, que el arte se entregue sin letras incrustadas y que se guarde el archivo de origen por capas. Son decisiones que se toman antes de ilustrar y son mucho más baratas en ese momento. Una ilustradora informada dibuja dejando aire donde irá el texto y no pinta palabras dentro de las nubes.
+Una buena composición no rescata un texto confuso ni compensa una impresión defectuosa. Tampoco sirve a todas las personas a la vez: quien tiene baja visión puede necesitar un cuerpo que a otros les parecerá excesivo. A veces la respuesta correcta es ofrecer más de una versión, o un formato digital que permita ajustar el texto.
 
 ## Ejemplo guiado
 
-Lucía aplica el criterio a los tres libros. Todo es ficticio.
+El caso es ficticio. Celinda compone la crónica «El invierno del puente», escrita para este ejemplo. Un fragmento:
 
-**Ensayo sobre la memoria del barrio.** Posición sin significado, mucho texto. Decisión: texto que fluye. Muestra: capítulo dos, probado con letra mínima y máxima. Observación: las citas largas se distinguen por margen y espacio; los números de nota siguen llevando y devolviendo.
+> Cuando el río se llevó las tablas, nadie pensó que pasaríamos tres meses cruzando en la balsa de don Eusebio. Él cobraba en leña, en huevos o en promesas, y apuntaba las promesas en la pared de su cocina con un trozo de carbón.
 
-**Manual de cocina.** Primera idea de la diseñadora: fijar las páginas de receta, porque «la foto va junto al paso». Lucía pregunta qué significa ese «junto». Significa que cada foto ilustra un paso y debe aparecer cerca. Propone esto:
+**Composición A, la del año anterior.** Página de 17 por 24 centímetros, una columna de 135 milímetros, letra de 9,5 con interlineado de 11, gris oscuro. Celinda cuenta diez líneas y obtiene una media de 98 caracteres.
 
-- Antes: página fija con dos columnas, foto a la derecha, pasos a la izquierda.
-- Después: cada paso como elemento de una lista numerada, seguido de su foto con texto alternativo; lista de ingredientes como bloque previo.
+**Diagnóstico.** La medida es muy larga para ese cuerpo, el interlineado es estrecho para esa medida y el gris resta contraste. Son tres sospechosos. Si cambia los tres a la vez y funciona, no sabrá cuál importaba. Como su prioridad es decidir la caja, fija el color en negro para ambas versiones y compara medida e interlineado como un solo cambio de «caja», declarándolo así.
 
-En la prueba en teléfono, la versión que fluye se lee sin mover la página y la voz anuncia los pasos en orden. La pérdida es que ya no se ven ingredientes y pasos a la vez. La editorial añade un enlace desde cada paso a los ingredientes.
+**Composición B.** La misma página, columna de 105 milímetros con márgenes mayores, 10 sobre 13,5, negro. Media: 68 caracteres.
 
-**Álbum.** Posición con significado en doce de las treinta y dos páginas. Se evalúan dos caminos. Primero, imagen y texto en bloques: la historia se entiende pero la lluvia de palabras desaparece. Segundo, diseño fijo con capas: el juego se conserva. Se decide el segundo para la edición destinada a tabletas, con texto real sobre el dibujo, orden comprobado con voz y descripciones. Y se escribe una nota para la ficha del libro:
+**Costo.** El boletín pasa, en la maqueta completa, de 80 a 104 páginas. Con la imprenta, Celinda confirmará que la cifra encaje en múltiplos de pliego y pedirá precio para ambas. No supone cuánto costarán.
 
-> «Edición de diseño fijo: conserva la composición de las páginas y está pensada para tabletas. La letra no se puede agrandar sin ampliar la página.»
+**Prueba.** Imprime cuatro páginas de cada versión. Seis personas, de entre 30 y 78 años, leen en la biblioteca, tres empiezan por A y tres por B, con dos pasajes distintos. Celinda observa si vuelven atrás o siguen con el dedo y después pregunta.
 
-La nota es una frase ficticia de ejemplo, y es importante porque evita que alguien compre el libro pensando que funcionará igual en un lector pequeño. Lo que Lucía no promete es la conformidad de accesibilidad: hasta que se pruebe, no la declara.
+**Observaciones registradas.** En A, cuatro personas dijeron haberse saltado o repetido una línea al menos una vez; dos usaron el dedo como guía. En B, una dijo haberse perdido. Una persona prefirió A «porque hay que pasar menos páginas». La mayor del grupo leyó B sin quitarse las gafas de cerca y A, con dificultad.
 
-### Segundo caso: la guía de aves
+**Interpretación.** «La caja B redujo en esta prueba las pérdidas de renglón que las personas declararon. No sé si se debe a la medida, al interlineado o a ambos. La muestra es pequeña y de una sola biblioteca».
 
-Lucía recibe otra consulta. Un naturalista ficticio, Javier Torres, quiere publicar una guía de aves con una ficha por especie: dibujo, mapa, nombre, descripción y calendario. En el papel cada especie ocupa una página. Javier asume que la versión digital debe conservar esa página.
+**Decisión, antes y después.** Antes, la nota para la junta decía: «La letra chica se lee mal, hay que cambiar». Después: «Proponemos B. En una prueba con seis personas hubo menos pérdidas de renglón. Cuesta 24 páginas más. Alternativa intermedia: columna de 115 milímetros a 10 sobre 13, que aún no se ha probado». La junta puede decidir con datos modestos y con el costo a la vista.
 
-Lucía aplica el criterio. La posición no transmite nada: las cinco piezas forman una ficha y su orden puede ser cualquiera que se mantenga estable. El público consultará en el campo, con el teléfono en la mano y quizá con sol. La letra ampliable y el buen contraste importan más que la composición. Decide texto que fluye con una sección por especie, enlaces a un índice de nombres y el calendario como tabla con encabezados.
+**Segunda iteración.** La junta pide probar la intermedia. Celinda repite la comparación entre B y C con otras personas, mantiene el color y el papel y añade a la tabla una columna de páginas totales. Descubre que C ahorra ocho páginas respecto de B y que nadie declara una diferencia clara. Registra «sin diferencia observada», que no es lo mismo que «son iguales», y elige C por costo, con el compromiso de recoger comentarios tras la distribución.
 
-Javier objeta que con el texto fluyendo no verá el mapa junto a la descripción. Es cierto, y Lucía lo reconoce. Le ofrece colocar el mapa inmediatamente después del nombre, con un pie que diga la zona en palabras, de modo que el dato exista aunque el mapa no se vea. Prueban con la letra al máximo y la ficha se recorre de arriba abajo sin desplazamiento lateral. Se anota la pérdida, la visión simultánea, y se acepta.
+### Segundo caso: las notas que nadie lee
 
-El contraste con el álbum muestra la regla en acción: dos libros muy ilustrados y dos decisiones opuestas, porque en uno la posición es parte del relato y en el otro es solo una forma de organizar.
+También es un ejemplo inventado. En el mismo boletín, Celinda descubre que las notas al pie, a 7 puntos con 7,5 de interlineado y a todo el ancho de la columna de 105 milímetros, reúnen más de 95 caracteres por línea. Aplica a las notas lo aprendido con el texto: el cuerpo es pequeño, la medida relativa es larga y apenas hay blanco.
+
+Prueba dos remedios por separado. En el primero sube a 8 sobre 10 sin cambiar el ancho. En el segundo mantiene 7,5 y parte las notas en dos columnas. El primero mejora el reconocimiento de las cifras de las fechas; el segundo acorta el recorrido, pero trocea los enlaces y las referencias largas. Dos lectoras prefieren el primero y una no nota diferencia.
+
+Celinda adopta 8 sobre 10 y, además, pregunta a la redacción si todas las notas son necesarias. Varias repetían lo que ya decía el texto. Al suprimirlas, el aumento de cuerpo no suma páginas. La enseñanza es doble: la composición secundaria también es lectura continua para quien la necesita, y a veces la mejor mejora tipográfica es editorial.
+
+Su informe cierra con una línea que conviene imitar: «No probamos las notas con personas con baja visión; queda pendiente antes de la próxima edición». Declarar lo que no se comprobó permite a otra persona completar el trabajo.
 
 ## Práctica
 
-**Materiales.** Dos o tres páginas de un libro con imágenes (propias o con licencia), un editor de EPUB o de código, un teléfono o una tableta, un lector de EPUB de escritorio y la voz del sistema. Tiempo estimado: tres horas.
+**Materiales.** Un texto propio o escrito para la ocasión de unas 600 palabras, dividido en dos pasajes equivalentes; un programa de maquetación o un procesador de texto; una impresora; el papel más parecido al previsto; de dos a seis personas voluntarias o, en su defecto, tú con un día de separación.
 
-1. (20 minutos) Describe por escrito qué significa la posición en cada página. Si no puedes decir qué aporta, escribe «nada».
-2. (40 minutos) Construye una versión que fluye: texto en párrafos, imagen con texto alternativo y orden lógico.
-3. (60 minutos) Construye una versión fija de la página más difícil: dimensiones en el `viewport`, texto real encima de la imagen y la declaración en el paquete.
-4. (30 minutos) Abre ambas en dos dispositivos. Anota letra, desplazamiento, orientación y doble página.
-5. (20 minutos) Activa la voz y anota el orden en que lee.
-6. (20 minutos) Rellena una ficha por página con la decisión y la pérdida aceptada.
+**Tiempo estimado.** Unas dos horas y media.
 
-**Entregables.** `criterio-formato.md` con la regla de decisión, las dos muestras (`muestra-fluye.epub` y `muestra-fija.epub`) y las capturas. Anota aplicaciones, versiones y fecha.
+**Paso 1 (15 minutos).** Define lector, lugar, motivo y duración de la lectura en cuatro líneas.
+
+**Paso 2 (20 minutos).** Compón la versión A con los parámetros que usarías por defecto. Anota formato, familia, cuerpo, interlineado, ancho de columna, alineación, color y papel.
+
+**Paso 3 (20 minutos).** Crea la versión B cambiando una sola variable, por ejemplo la medida. Si necesitas cambiar dos a la vez, decláralo.
+
+**Paso 4 (10 minutos).** Calcula la media de caracteres por línea de cada versión sobre diez líneas y el número de páginas que tendría la obra completa.
+
+**Paso 5 (45 minutos).** Imprime al tamaño real. Pide leer, alternando el orden. Observa sin interrumpir. Después pregunta: ¿te perdiste alguna vez?, ¿releíste?, ¿algo te molestó?, ¿cuál elegirías y por qué?
+
+**Paso 6 (30 minutos).** Redacta el informe con tres apartados separados: observado, interpretado y no concluible. Termina con una decisión y con qué probarías después.
+
+**Entregable.** `prueba-de-lectura` con las dos composiciones en PDF, la tabla de parámetros y las observaciones.
 
 ## Ejercicios
 
-**1. Clasificar.** Ubica en la matriz un poemario con caligramas, una biografía con láminas al final, un libro de actividades para colorear y una guía de viajes con mapas. *Criterio de aceptación:* cada uno lleva una razón y una duda. *Pista:* algunos pertenecen a dos cuadrantes según el público.
+**Ejercicio 1. Contar.** Calcula la medida media en caracteres de tres libros de tu casa. *Criterio de aceptación:* diez líneas por libro, excluidas las finales de párrafo, con el cálculo a la vista. *Pista:* cuenta los espacios.
 
-**2. Traducir sin fijar.** Elige una composición que dependa de la posición y propón cómo conservar su función en texto que fluye. *Criterio de aceptación:* nombras la función y lo que se pierde. *Solución comentada:* un diálogo en dos columnas enfrentadas puede convertirse en turnos con el nombre del personaje; se pierde la simultaneidad, que puedes anunciar en una línea inicial.
+**Ejercicio 2. Separar problemas.** Clasifica estas quejas en discriminación de signos, lectura continua o comprensión: «no sé si es un cero o una o», «me vuelvo a leer la misma línea», «no entiendo a qué se refiere "esto"», «las notas se ven grises». *Criterio:* cada una con su lugar de arreglo. *Solución comentada:* la primera es de signos; la segunda, de lectura continua; la tercera, de redacción; la cuarta apunta a contraste o peso, que afecta a signos y lectura.
 
-**3. Leer el paquete.** Dado un EPUB que declara `pre-paginated` para todo el libro, pero con un capítulo de texto largo al final, propón el cambio. *Criterio de aceptación:* usas el ajuste por documento. *Pista:* cada elemento del orden de lectura puede declarar su propia presentación.
+**Ejercicio 3. Interlineado.** Compón un párrafo a 10 puntos con 10, 12, 13,5 y 18 de interlineado. *Criterio:* describes qué cambia en cada uno y eliges uno para una medida de 65 caracteres y otro para 90. *Pista:* mira las zonas donde una descendente queda sobre una tilde.
 
-**4. Escribir la ficha honesta.** Redacta la nota para una tienda que describa una edición fija. *Criterio de aceptación:* menciona el tipo de aparato recomendado y lo que no se puede ajustar. *Pista:* no prometas lo que no comprobaste.
+**Ejercicio 4. Variable oculta.** Alguien concluye que una letra sin remates «se lee peor» porque su versión tenía además más caracteres por línea y gris claro. Explica en cinco líneas por qué la conclusión no vale y cómo rehacer la prueba. *Criterio:* identificas las variables mezcladas y propones cambiar solo la letra, igualando altura de x.
 
-**5. Estimar el mantenimiento.** Calcula en horas, con tus propios datos de práctica, cuánto costó corregir una errata en cada versión. *Criterio de aceptación:* los números salen de tu cronómetro y explicas la diferencia. *Solución comentada:* lo habitual es que la fija cueste más porque hay que revisar la disposición, pero informa lo que mediste.
+**Ejercicio 5. Público concreto.** Propón parámetros iniciales para un folleto de instrucciones de un centro de mayores, ficticio. *Criterio:* justificas cada parámetro por la situación de lectura y declaras qué probarías antes de imprimir. *Solución comentada:* cuerpo generoso, medida moderada, alto contraste, sin cursivas largas ni fondos con imagen; las cifras finales salen de la prueba.
+
+**Ejercicio 6. El ahorro honesto.** Tienes que reducir 16 páginas de un libro. Enumera tres formas y su posible efecto en la lectura. *Criterio:* incluyes al menos una que no toque la caja, como recortar texto redundante o rediseñar los comienzos de capítulo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Novela con letra diminuta en el teléfono | Se fijó un libro de texto corrido | Producir texto que fluye desde el manuscrito |
-| La voz no lee nada | Texto dibujado dentro de la imagen | Separar arte y texto real |
-| La voz lee en desorden | El orden del código no sigue el visual | Reordenar el documento y volver a probar |
-| Frases que se salen del globo | Traducción o fuente distinta sin holgura | Ampliar cajas y probar con la letra final |
-| Doble página partida en teléfono | Se asumió vista de dos páginas | Diseñar cada página para leerse sola |
-| Álbum desarmado | Se hizo fluir una composición que significaba | Fijar esas páginas o entregar imagen con texto |
+| El lector repite o salta renglones | Línea larga con interlineado escaso | Estrechar la columna o abrir el interlineado |
+| Página pálida | Gris claro, letra muy fina o papel absorbente | Aumentar peso o contraste y probar en el papel real |
+| Aprobado en pantalla, ilegible impreso | Se revisó con zoom | Imprimir al cien por cien antes de decidir |
+| Muchos cortes y huecos | Columna demasiado estrecha y justificada | Ensanchar, pasar a bandera o ajustar partición |
+| Informe que «demuestra» lo que se quería | Varias variables cambiadas y preguntas dirigidas | Cambiar una, alternar orden, preguntar neutro |
+| Títulos largos ilegibles | Todo en mayúsculas apretadas | Usar caja mixta o abrir el espaciado |
 
-El primer error es el más común y el más fácil de evitar: preguntar antes de convertir. El segundo es el más grave para quien lee, porque el libro no existe para esa persona aunque se vea perfecto en pantalla.
+El más grave es decidir solo desde la mesa de quien diseña. Esa persona conoce el texto, mira ampliado y busca belleza. Los tres factores la alejan de la experiencia del lector. El remedio cuesta poco: imprimir y dar a leer.
+
+El segundo es convertir las orientaciones de oficio en reglas. «Nunca más de 66 caracteres» o «siempre 120 por ciento de interlineado» sustituyen la mirada por un número. Úsalos para empezar y abandónalos cuando la prueba lo pida.
 
 ## Autoevaluación
 
-**1. ¿Cuál es la diferencia esencial entre los dos tipos?**
+**1. ¿Qué diferencia hay entre discriminar signos y leer con facilidad?**
 
 <details><summary>Respuesta</summary>
 
-En el texto que fluye el programa decide dónde cae cada línea según la pantalla y los ajustes. En el diseño fijo cada página tiene dimensiones y posiciones declaradas y se escala entera.
+Discriminar es reconocer cada letra o cifra sin confundirla; la facilidad de lectura continua es poder avanzar muchas líneas sin esfuerzo añadido. Una letra muy nítida puede componerse en líneas tan largas que canse.
 
 </details>
 
-**2. ¿Cómo se declara el diseño fijo en el paquete?**
+**2. ¿Por qué las líneas muy largas causan problemas?**
 
 <details><summary>Respuesta</summary>
 
-Con la propiedad `rendition:layout` y el valor `pre-paginated`, para todo el libro o por documento, y con las dimensiones de cada documento en su etiqueta de ventana gráfica o en el `viewBox` si es SVG.
+El barrido de retorno es largo y es fácil caer en el renglón equivocado. El efecto se agrava si el interlineado es escaso.
 
 </details>
 
-**3. ¿Que un libro tenga muchas fotos exige diseño fijo?**
+**3. ¿Qué significa «10 sobre 13»?**
 
 <details><summary>Respuesta</summary>
 
-No. Lo exige que el significado dependa de la relación espacial. Las fotos que acompañan pasos pueden fluir si el orden y los pies conservan la relación.
+Cuerpo de 10 puntos con una distancia de 13 puntos entre líneas base.
 
 </details>
 
-**4. ¿Qué riesgo de accesibilidad es típico del diseño fijo?**
+**4. ¿Cómo calculas la medida media?**
 
 <details><summary>Respuesta</summary>
 
-Que el texto esté dentro de la imagen o que el orden del código no coincida con el visual, de modo que una voz sintética no lea o lea mal. Además no se puede agrandar solo la letra.
+Sumando los caracteres, con espacios, de diez líneas completas y dividiendo entre diez.
 
 </details>
 
-**5. ¿Qué puede hacer la propiedad de doble página?**
+**5. ¿Por qué no basta preguntar qué versión gusta más?**
 
 <details><summary>Respuesta</summary>
 
-Orientar al programa sobre cuándo mostrar dos páginas enfrentadas, según orientación y aparato. No obliga: en pantallas pequeñas lo habitual es una página.
+La preferencia puede deberse a costumbre, estética o número de páginas y no coincidir con las dificultades de lectura. Hay que observar y preguntar por pérdidas, relecturas y molestias.
 
 </details>
 
-**6. ¿Cuándo tendría sentido ofrecer dos ediciones?**
+**6. ¿Se puede afirmar que las romanas con remates son siempre más legibles en papel?**
 
 <details><summary>Respuesta</summary>
 
-Cuando hay públicos o aparatos que una sola no sirve y existe capacidad para producir, probar y corregir las dos sin que diverjan.
+No. Depende de las letras concretas, los tamaños, la composición, el soporte y los lectores, incluida su familiaridad.
 
 </details>
 
-**7. ¿Por qué conviene dibujar sin texto?**
+**7. ¿Qué escribes si no observaste diferencia entre dos versiones?**
 
 <details><summary>Respuesta</summary>
 
-Porque permite usar texto real, corregir y traducir sin rehacer la ilustración, y hace posible la búsqueda y la lectura en voz alta.
+Que en esa prueba no se observó diferencia, con quiénes y cuántos. No que sean equivalentes en general.
 
 </details>
 
-**8. Una autora insiste en «que se vea igual que el papel». ¿Qué le preguntas?**
+**8. ¿Sirven las relaciones de contraste de WCAG para un libro impreso?**
 
 <details><summary>Respuesta</summary>
 
-Qué elementos de la disposición significan algo y en qué aparatos quiere que se lea. Con eso decides qué conservar, qué traducir y qué coste aceptar, y le muestras muestras probadas.
-
-</details>
-
-**9. ¿Por qué la proporción de la página fija importa?**
-
-<details><summary>Respuesta</summary>
-
-Porque la página se escala para caber en la pantalla. Si las proporciones no coinciden quedan franjas vacías y el contenido se ve más pequeño. Conviene elegirla según el aparato principal del público y probar en los demás.
+Están definidas para contenido web. Pueden orientar la comparación en pantalla, pero el impreso depende de tinta, papel y luz y debe revisarse en prueba física.
 
 </details>
 
@@ -334,75 +311,83 @@ Porque la página se escala para caber en la pantalla. Si las proporciones no co
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Texto que fluye | reflowable | Contenido que el programa redistribuye según pantalla y ajustes. |
-| Diseño fijo | fixed layout | Presentación con dimensiones y posiciones declaradas por página. |
-| Presentación por defecto | default rendition | Forma de mostrar el libro que declara el paquete si no se indica otra cosa. |
-| Ventana gráfica | viewport | Declaración de ancho y alto con la que se calcula la disposición de un documento. |
-| Doble página sintética | synthetic spread | Dos páginas que el programa muestra juntas en una pantalla. |
-| Lectura guiada | guided view | Función de algunas plataformas que amplía una zona de la página tras otra. |
-| Capa de texto | text layer | Texto real colocado sobre el arte en una página fija. |
+| Legibilidad de signos | Legibility | Facilidad para distinguir letras y cifras |
+| Lectura continua | Continuous reading | Lectura sostenida de texto extenso |
+| Fijación | Fixation | Detención breve del ojo al leer |
+| Sacada | Saccade | Salto rápido entre fijaciones |
+| Regresión | Regression | Retroceso del ojo a una zona ya vista |
+| Medida | Measure | Longitud de la línea de texto |
+| Interlineado | Leading, line spacing | Distancia entre líneas base consecutivas |
+| Composición sólida | Set solid | Interlineado igual al cuerpo |
+| Contraste de fondo | Luminance contrast | Diferencia de luminosidad entre letra y soporte |
+| Negativo | Reversed type | Texto claro sobre fondo oscuro |
+| Opacidad | Opacity | Capacidad del papel de ocultar lo impreso detrás |
+| Mancha | Type area | Zona de la página ocupada por el texto |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `criterio-formato.md`: criterio de decisión por tipo de libro con un ejemplo probado de cada formato.
+El artefacto es una **prueba de lectura con dos composiciones de un mismo texto y tus observaciones**.
 
 Lista de verificación:
 
-- La regla nombra el significado de la posición, el público y los aparatos.
-- Hay una muestra que fluye y otra fija, abiertas en al menos dos dispositivos.
-- Se anotan orden de lectura con voz y ampliación.
-- Cada decisión declara qué se pierde.
-- No se declaran conformidades que no se comprobaron.
+- Las dos composiciones usan texto propio o autorizado.
+- Están todos los parámetros anotados.
+- Se indica qué variable cambió.
+- Se calculan caracteres por línea y efecto en páginas.
+- Se imprimió al tamaño real.
+- Lo observado está separado de lo interpretado.
+- Se declaran límites de la muestra.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Elige por gusto o por costumbre, sin muestra probada. |
-| Suficiente | Justifica cada tipo de libro y prueba ambas muestras. |
-| Sólido | Además plantea alternativas al diseño fijo, registra la voz y el coste de corrección y redacta la advertencia para quien compra. |
+| Insuficiente | Varias variables mezcladas sin declarar y conclusiones de gusto |
+| Suficiente | Comparación controlada con observaciones y decisión razonada |
+| Sólido | Además, alterna orden, incluye lectores del público previsto, cuantifica el costo y propone la siguiente prueba |
 
 ## Límites
 
-La clase no enseña a maquetar un diseño fijo completo ni cubre los formatos propietarios de cada plataforma. No trata en profundidad las obras con sonido sincronizado ni los libros interactivos, que tienen clases propias.
+No aprendes aquí métodos de investigación experimental ni estadística. Tu prueba sirve para decidir un diseño, no para publicar un hallazgo. Los rangos de medida, cuerpo e interlineado son orientaciones de oficio para escritura latina y lenguas de lectura de izquierda a derecha; otras escrituras tienen necesidades distintas.
 
-El soporte varía. Una propiedad descrita en la especificación puede no respetarse en un programa concreto, y las condiciones de las tiendas cambian: verifica la vigencia antes de producir. Las observaciones de tu práctica valen para las versiones que probaste.
+Si una herramienta de inteligencia artificial te propone parámetros «óptimos», trátalos como hipótesis: no ha leído tu página impresa. Declara su uso si influyó en la decisión.
 
-Sobre accesibilidad: el diseño fijo no impide por sí mismo que haya texto real y orden lógico, pero suele dejar sin ajuste a parte del público. Sé transparente. Sobre derechos: no uses ilustraciones de terceros sin permiso; las licencias de una imagen pueden limitar el formato o la tirada. Sobre inteligencia artificial: si generas descripciones o maquetas con ella, revísalas página por página y declara el uso.
+Sobre ética y accesibilidad, no presiones a nadie para participar, no guardes datos innecesarios y no des a entender que una prueba pequeña certifica que el libro es accesible. Sobre derechos, usa textos propios o con permiso; reproducir páginas de un libro ajeno para una prueba interna puede tener límites según la ley aplicable, y esto no es asesoría legal.
 
-### ¿Puedo convertir mi PDF de imprenta a EPUB fijo?
+### Preguntas frecuentes
 
-Se puede con algunas herramientas, pero el resultado suele arrastrar texto partido en fragmentos y orden incorrecto. Conviene partir del original de diseño y revisar.
+**¿Puedo probar en pantalla?** Si el libro se leerá en pantalla, sí, en el dispositivo real. Para un impreso, la pantalla solo sirve para descartar lo evidente.
 
-### ¿Puedo cambiar de formato después de publicar?
+**¿Cuántas personas necesito?** Para detectar problemas gruesos, unas pocas ya ayudan. Para afirmar que una opción es mejor en general harían falta muchas más y un diseño riguroso.
 
-Sí en lo técnico, pero tiene consecuencias. Un cambio de diseño fijo a texto que fluye, o al revés, produce un libro distinto para quien ya lo compró: puede perder marcas, posiciones de lectura y la sensación de continuidad. Algunas plataformas tratan el cambio como una publicación nueva y otras como una actualización, según sus reglas vigentes. Antes de decidirlo, consulta la documentación de cada canal, avisa de qué cambia y conserva la versión anterior en tu archivo para poder compararlas.
+**¿Y si el autor prefiere la versión que se lee peor?** Muéstrale las observaciones y el costo de cada opción. La preferencia estética es legítima; la decisión debe tomarse sabiendo qué se sacrifica.
 
-### ¿Cómo sé qué aparato usa mi público?
+**¿La letra grande sirve para todo el mundo?** No necesariamente. Ayuda a muchas personas, pero un cuerpo muy grande en una página pequeña deja pocas palabras por línea, obliga a pasar página a cada momento y puede dificultar el seguimiento de la frase. Por eso las ediciones en letra grande suelen repensar también formato, interlineado, márgenes y alineación, y no se limitan a ampliar la página con la fotocopiadora.
 
-Pregunta en lugar de suponer. Una encuesta corta a lectores anteriores, lo que cuentan las librerías o bibliotecas con las que trabajas y los datos que ofrezcan tus canales de venta dan pistas. Ninguna fuente es completa, así que prueba siempre en el aparato más pequeño que te parezca razonable: si el libro funciona ahí, funcionará en los grandes con menos problemas.
+**¿Qué hago si el presupuesto no admite la versión cómoda?** Explora las alternativas antes de resignarte: recortar texto repetido, cambiar de familia por una de mayor ojo y menor anchura, ajustar el formato o reducir blancos que no cumplen función. Prueba cada una. Y si al final aceptas una composición más apretada, dilo en la decisión escrita y ofrece, cuando sea posible, una versión digital cuyo tamaño de letra pueda ajustarse.
 
-### ¿El diseño fijo es «menos EPUB»?
-
-No. Es parte del formato. Es una elección con ventajas y costes, y la honestidad consiste en decirlos.
+**¿Cuándo repito la prueba?** Cada vez que cambie algo que afecte a lo que probaste: la familia o su versión, el formato, el papel, el sistema de impresión o el público. Una caja que funcionó en papel crema de una imprenta puede verse más pálida en otra. No hace falta rehacer todo el estudio; a menudo basta con imprimir unas páginas en las nuevas condiciones, compararlas con la muestra aprobada que guardaste y anotar la fecha. Esa muestra archivada vale más que el recuerdo de cómo se veía.
 
 ## Fuentes
 
-- W3C, EPUB 3.3, Recomendación. Qué respalda: la propiedad `rendition:layout`, sus valores, las dimensiones por documento, la orientación y la doble página (oficial, consultada el 2026-12-26).
-- W3C, EPUB Accessibility 1.1. Qué respalda: que las publicaciones declaren sus características de accesibilidad y que el contenido cumpla las pautas en su totalidad (oficial, consultada el 2026-12-26).
-- W3C, Web Content Accessibility Guidelines (WCAG) 2.2. Qué respalda: los criterios sobre cambio de tamaño y redistribución del contenido (oficial, consultada el 2026-12-26).
-- Amazon KDP, ayuda sobre vías de preparación de contenido; política comercial, verificar vigencia. Qué respalda: que las ediciones de réplica de página no permiten redimensionar el texto y que el formato cómic o infantil con lectura guiada no admite lectores de pantalla (oficial, consultada el 2026-12-26).
-- DAISY Consortium, materiales sobre publicaciones accesibles. Qué respalda: buenas prácticas para libros ilustrados accesibles (sugerida, no consultada en esta versión).
+- Miles A. Tinker, *Legibility of Print*, Iowa State University Press. Qué respalda: antecedente clásico de la investigación sobre variables de la composición impresa (ficha confirmada: https://lccn.loc.gov/63016674; consultada el 2026-12-25; contenido no consultado).
+- Robert Bringhurst, *The Elements of Typographic Style*, Hartley & Marks. Qué respalda: orientaciones de oficio sobre medida e interlineado (ficha confirmada: https://lccn.loc.gov/2004053913; consultada el 2026-12-25; contenido no consultado).
+- Jost Hochuli, *El detalle en la tipografía*. Qué respalda: efecto de letras, palabras, líneas e interlineado en la lectura (ficha confirmada: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D993107346&recordSchema=oai_dc; consultada el 2026-12-25; contenido no consultado; registro de la edición inglesa, Detail in Typography, Hyphen Press, 2008).
+- Gerard Unger, *¿Qué ocurre mientras lees?*, Campgràfic. Qué respalda: relación entre diseño de letra, hábito y percepción al leer (ficha confirmada: https://www.polifemo.com/libros/que-ocurre-mientras-lees-tipografia-y-legibilidad/175935/; consultada el 2026-12-25; contenido no consultado).
+- Stanislas Dehaene, *Reading in the Brain*. Qué respalda: bases cognitivas del reconocimiento visual de palabras (ficha confirmada: https://lccn.loc.gov/2009009389; consultada el 2026-12-25; contenido no consultado).
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Qué respalda: relaciones mínimas de contraste para contenido web (oficial; verificada: https://www.w3.org/TR/WCAG22/; consultada el 2026-12-25).
 
 ## Conexiones y siguiente paso
 
-La decisión de hoy se apoya en la estructura que viste en EPUB: estructura y paquete y prepara Libros interactivos y enriquecidos, donde la disposición se combina con acciones. Los tipos de libro que distinguiste en Literatura infantil y álbum ilustrado y en Cómic, manga y novela gráfica encuentran aquí su traducción digital. En la siguiente clase, CSS para ebooks y compatibilidad en lectores, aprenderás a proponer estilos que aguanten la libertad del lector en los libros que fluyen.
+Esta clase se apoya en Anatomía de la letra y familias tipográficas, que te explicó el tamaño aparente, y en Clasificación tipográfica, que te dio material para comparar. Se relaciona con los fundamentos de lectura vistos al inicio del programa: la composición acompaña la construcción de sentido, pero no la sustituye.
+
+Ya sabes qué hace cómodo un texto corrido. Un libro, sin embargo, tiene además títulos, notas, pies de foto y citas. En Tipografía para texto, títulos y notas elegirás y combinarás letras para cada función, y más adelante, en Espaciado: interletra, interlínea, justificación, afinarás los ajustes que aquí solo asomaron.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.02](../../26/02/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.04 →](../../26/04/README.md)**
+**[← Clase 26.02](../../26/02/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.04 →](../../26/04/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

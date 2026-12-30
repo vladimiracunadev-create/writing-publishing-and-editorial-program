@@ -1,360 +1,377 @@
 <div align="center">
 
-# 📗 Clase 34.06 — Lectura adolescente
+# 📗 Clase 34.06 — Evaluación de fuentes
 
-**Bloque 34 · Psicología del lector · clase 6 de 18**
+**Bloque 34 · Investigación y documentación · clase 6 de 18**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 34.05](../../34/05/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.07 →](../../34/07/README.md)**
+**[← Clase 34.05](../../34/05/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.07 →](../../34/07/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de marketing editorial](../../../roles/gerente-marketing-editorial.md) · [Librero/a](../../../roles/librero.md) · [Community manager editorial y creador/a de contenido lector](../../../roles/community-manager-booktuber.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
+**Roles que más usan esta parte:** [Escritor/a de no ficción y ensayista](../../../roles/escritor-no-ficcion-ensayista.md) · [Periodista y cronista](../../../roles/periodista-cronista.md) · [Divulgador/a científico](../../../roles/divulgador-cientifico.md) · [Editor/a académico y científico](../../../roles/editor-academico-cientifico.md)
 
 ## Antes de empezar
 
-En Lectura infantil y desarrollo viste cómo se forman el lenguaje, la decodificación y el primer gusto. En Motivación y hábito lector aprendiste que la elección, la competencia y el vínculo sostienen la costumbre, y que los cambios de vida la rompen. La adolescencia junta todo eso: cambios de rutina, de centro escolar, de amistades, de dispositivos y de preguntas sobre quién se es.
+Traes de la clase Tipos de fuente: primaria, secundaria, terciaria la idea de que la distancia al hecho no es lo mismo que la fiabilidad. De Búsqueda avanzada y operadores y de Archivos, hemerotecas y fuentes orales traes materiales. Ahora toca decidir cuánto peso dar a cada uno.
 
-El caso conductor es inventado. Rosario Fuentes, bibliotecaria de un barrio, escucha en una reunión que «los chicos de ahora no leen». La frase le molesta porque cada tarde ve a una chica, Tránsito, escribir y leer en una plataforma de historias por entregas, y a un chico, Eleazar, discutir con otros el trasfondo de un videojuego con textos de varias páginas. Los dos abandonaron la novela clásica que les tocó en el instituto. Rosario quiere saber qué leen, por qué, y qué puede hacer la biblioteca sin ponerse a perseguirlos.
+El caso conductor es el de Pablo Serrano, personaje inventado, que escribe un libro sobre remedios domésticos tradicionales. Ha encontrado en la red una página de aspecto impecable, con fotos cuidadas y un tono seguro, que afirma que cierta infusión cura una dolencia y cita «estudios científicos». No tiene autor, no tiene fecha y los estudios no se nombran. Por otro lado, tiene un informe de una institución sanitaria inventada que describe su método, sus límites y sus fechas. Pablo se siente atraído por la primera porque está mejor escrita y dice justo lo que quería oír.
 
-Vas a producir `informe-adolescentes.md`: un informe breve sobre prácticas lectoras de adolescentes con tres entrevistas o tres fuentes, con conclusiones acotadas y propuestas respetuosas. Si no puedes entrevistar, usa fuentes publicadas y declara el cambio.
+Vas a producir `evaluacion-fuentes.md`: una ficha de cinco fuentes con criterio, puntuación razonada y decisión de uso o descarte.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Describir cambios que suelen influir en la lectura durante la adolescencia sin tratarlos como iguales para todos.
-2. Explicar el papel de la identidad, los pares y las comunidades en la elección de textos.
-3. Analizar la tensión entre lecturas obligatorias y lectura elegida.
-4. Reconocer como lectura las prácticas en plataformas y pantallas, y señalar qué habilidades ejercitan y cuáles no.
-5. Diseñar entrevistas breves y éticas con adolescentes, o una revisión de fuentes alternativa.
-6. Redactar conclusiones que no generalicen más allá de la evidencia.
+1. Aplicar preguntas sobre autoría, propósito, fecha, acceso y contraste a una fuente cualquiera.
+2. Distinguir apariencia de autoridad de autoridad verificable.
+3. Detectar sesgo, desactualización y circularidad y explicar qué efecto tienen sobre el dato.
+4. Leer lateralmente para informarte sobre una fuente antes de creer lo que dice de sí misma.
+5. Decidir el uso de una fuente en proporción al peso de la afirmación.
+6. Redactar en el texto el grado de confianza que corresponde.
+7. Explicar tu decisión de modo que otra persona pueda discutirla.
 
 ## Por qué importa
 
-La adolescencia es el tramo en que muchos estudios registran un descenso de la lectura por gusto. Editoriales de literatura juvenil, bibliotecas y escuelas toman decisiones sobre ese público, a menudo hablando de él sin escucharlo. Las consecuencias son libros que los adultos quieren que los jóvenes quieran, campañas que suenan a reproche y prácticas reales que quedan invisibles.
+Un libro hereda la calidad de sus apoyos. Si afirmas algo sanitario, jurídico o histórico sobre una base floja, el lector puede tomar decisiones con ello, tu editorial puede tener que retirar ejemplares y tu nombre queda unido al error. La evaluación no garantiza la verdad, pero reduce mucho el riesgo y, sobre todo, te dice dónde no sabes.
 
-El problema auténtico es doble. Hay cambios verdaderos, en tiempo disponible y en ocio, que conviene entender sin negarlos. Y hay una mirada adulta que solo llama lectura a lo que se parece a la suya. Una buena investigación tiene que ver ambas cosas.
+También protege contra ti mismo. Tendemos a creer lo que confirma nuestra idea y a examinar con lupa lo que la contradice. Unas preguntas fijas, aplicadas a todas, equilibran la balanza.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Identidad | Buscar modelos y lenguaje propios | Orienta qué se elige |
-| Pares | Recomendar y pertenecer | Mueve lecturas más que muchos anuncios |
-| Autonomía | Querer decidir | La imposición puede producir rechazo |
-| Escuela | Lectura obligatoria y evaluada | Puede formar o alejar |
-| Pantalla | Textos breves, plataformas, fragmentos | Cambia el modo de leer y de compartir |
-| Método | Escuchar con consentimiento | Evita prejuicios y daños |
+| Autoría | Quién responde de lo dicho | Permite saber qué competencia tiene |
+| Propósito | Para qué se produjo | Anticipa qué se omite o exagera |
+| Fecha | Cuándo se midió y escribió | Detecta datos caducos |
+| Circularidad | Varias copias de un origen | Evita contar ecos como pruebas |
+| Proporción | Peso del dato frente a solidez | Orienta cuánto exigir |
 
 ## La idea, paso a paso
 
-### Un período de cambios, no un tipo de persona
+### Confianza proporcional
 
-La adolescencia es una etapa de transformaciones corporales, sociales y de pensamiento, cuyos límites de edad varían según las culturas y las definiciones. La Organización Mundial de la Salud suele situarla entre los diez y los diecinueve años. Dentro de ese rango hay personas muy distintas: alguien de once años y alguien de dieciocho comparten poco más que la etiqueta.
+No existe la fuente perfecta. Todo documento tiene un autor con un punto de vista, un momento y unos límites. Evaluar no es separar fuentes buenas de malas como si fueran dos cajones, sino decidir **cuánto apoyo** puede dar cada una a una afirmación concreta.
 
-En términos de lectura, suelen aparecer capacidades crecientes para el pensamiento abstracto, para sostener perspectivas múltiples y para leer textos más largos y complejos. A la vez, aumentan las responsabilidades escolares, cambian las rutinas, se gana más control sobre el ocio y llegan dispositivos propios. No hay una única causa que explique por qué alguien lee menos.
+De ahí sale una regla: la exigencia crece con la importancia y el riesgo. Que un barrio tuviera tres panaderías puede apoyarse en un directorio de época. Que una sustancia cure una enfermedad exige evidencia médica de calidad, y en un libro de divulgación lo prudente es no prometer curas en absoluto y remitir a profesionales. El mismo documento puede bastar para lo primero y ser inaceptable para lo segundo.
 
-**Límite.** Cuando oigas «el cerebro adolescente es así», pide precisión. La investigación sobre desarrollo cerebral describe cambios reales, pero no justifica frases como «no pueden concentrarse» ni autoriza a predecir lo que leerá una persona.
+### Quién la produjo
 
-### Identidad: leer para saber quién se es
+Identifica al responsable: persona, empresa, institución, colectivo. Pregunta qué tiene que ver con el asunto. ¿Es especialista, testigo, parte interesada, aficionado? ¿Puedes verificar que existe fuera de la propia página? Una institución sanitaria con dirección, responsables y publicaciones se puede comprobar; una web «Equipo Bienestar» sin nombres, no.
 
-Muchos adolescentes buscan textos que hablen de lo que están viviendo: amistad, amor, injusticia, cuerpo, pertenencia, familia, futuro. La lectura puede servir de espejo, que devuelve algo de uno, o de ventana, que muestra una vida distinta. La metáfora de espejos, ventanas y puertas corredizas se atribuye a la investigadora Rudine Sims Bishop, que la propuso hablando de libros infantiles y diversidad.
+La competencia es específica. Un premio de literatura no convierte a nadie en autoridad sobre nutrición. Un título académico en un campo no lo extiende a otro. Y la falta de título no anula a quien tiene experiencia directa: una campesina sabe de su huerto cosas que un manual ignora, aunque eso no la haga experta en fitopatología.
 
-![Ciclo en que una pregunta sobre uno mismo lleva a elegir textos, los textos dan modelos y lenguaje, se comentan con otros y surgen preguntas nuevas](../../../assets/diagramas/clases/34-06-1.svg)
+### Para qué se escribió
 
-El ciclo muestra que la lectura nace de una pregunta, permite probar identidades y se completa al compartirla, lo que abre preguntas nuevas. Sostiene que la lectura de esta etapa suele estar unida a la vida social. Deja de valer si imaginas que todo lector sigue el ciclo: hay quien lee para aislarse y no quiere comentar nada, y eso también es una forma legítima de leer.
+El **propósito** explica qué se incluye y qué se omite. Una página que vende el producto del que habla tiene un incentivo claro. Un informe de un grupo de interés puede ser riguroso y, a la vez, destacar lo que favorece su postura. Un documento interno de una empresa que no esperaba publicarse puede ser más franco que su nota de prensa.
 
-**Ejemplo.** Una chica que se pregunta si es rara por preferir estar sola puede encontrar una novela con un personaje así y, después, un foro donde otras comentan lo mismo. El libro abrió la puerta; la conversación le dio nombre.
+El interés no descalifica; obliga a preguntar qué habría dicho la fuente si la realidad fuera la contraria. Si respondería lo mismo, su afirmación aporta poco. Busca además señales de transparencia: ¿declara financiación?, ¿publica correcciones?, ¿separa información de publicidad?
 
-**Contraejemplo.** Escoger por un adolescente «libros sobre sus problemas» puede resultar invasivo. A nadie le gusta que le regalen un espejo que no pidió, sobre todo si señala algo que quería mantener en privado.
+### Cuándo
 
-### Los pares
+Conviene distinguir tres fechas: la de los hechos, la de la redacción y la de la última revisión. Un artículo de este año puede resumir datos de hace dos décadas. Una estadística es de la fecha de medición, no de la de tu consulta. En campos que cambian rápido, como la salud, la tecnología o la normativa, una fuente anticuada puede ser perjudicial. En historia, una obra antigua puede seguir siendo valiosa si nadie ha revisado sus datos con nuevas pruebas.
 
-Los iguales ganan peso como fuente de recomendación. Un libro puede propagarse porque alguien lo lee en el recreo, porque un vídeo breve lo muestra, porque se vuelve un motivo de conversación. No leerlo puede dejar fuera; leerlo puede ser una forma de pertenecer.
+Si no hay fecha, no puedes saber si algo sigue vigente. Eso no prueba que sea falso, pero reduce mucho su uso.
 
-La influencia de los pares no es solo positiva. Puede haber presión para que ciertos libros «se lleven» y otros den vergüenza. Algunos jóvenes esconden lecturas por miedo a la burla, o leen lo que se comenta y abandonan lo que de verdad les interesaba.
+### Con qué acceso al hecho
 
-Para quien media, la consecuencia es ofrecer espacios donde recomendar y discrepar sin ridículo, y donde también se pueda no participar.
+¿Cómo sabe la fuente lo que dice? Puede haber observado, medido, entrevistado, leído documentos o repetido a otros. Una fuente sólida suele explicar su **método**: a quién preguntó, cuántos, cómo midió, qué dejó fuera. Cuando no lo explica, pregúntate si podrías reconstruirlo. Una frase como «estudios demuestran» sin identificar ninguno es un acceso inexistente.
 
-### Lecturas obligatorias
+Un testigo presencial tiene acceso directo a lo que vio y ninguno a lo que ocurrió a la vuelta de la esquina. Un resumen académico tiene acceso a muchos documentos pero ninguno vivencial. Cada acceso habilita a afirmar cosas distintas.
 
-La escuela asigna textos por razones legítimas: compartir referentes culturales, enseñar a leer obras exigentes, garantizar que nadie quede fuera de ciertas experiencias. También se ha observado que la obligación y la evaluación pueden transformar la experiencia: se lee para responder el examen, se busca el resumen y el libro queda asociado a la tarea.
+![Secuencia de cinco preguntas para juzgar una fuente: quién, para qué, cuándo, con qué acceso y con qué contraste](../../../assets/diagramas/clases/34-06-1.svg)
 
-![Comparación entre lectura escolar obligatoria, lectura elegida larga y lectura breve en pantalla según quién decide y qué se hace con ella](../../../assets/diagramas/clases/34-06-2.svg)
+El flujo resume las cinco preguntas. Sostiene que conviene hacerlas siempre en el mismo orden para no saltarse la incómoda (la de contraste) cuando las anteriores salen bien. Deja de valer como prueba mecánica: responder «sí» a las cinco no certifica la verdad y responder mal a una no la anula. Son un modo de pensar, no un baremo.
 
-La comparación separa tres lecturas que conviven en una semana. Se ve que la diferencia principal no está en el soporte sino en quién decide y qué se hace después. Sostiene que un mismo adolescente puede rechazar una y disfrutar de otra sin contradicción. Deja de valer si se trata la lectura breve en pantalla como menor por definición: también puede exigir atención, ironía y contraste de fuentes.
+### Contrastar y detectar circularidad
 
-No es un argumento contra los clásicos. Un clásico bien mediado, con contexto, con lectura en voz alta, con espacio para preguntar y discrepar, puede apasionar. El problema suele estar en el modo: un libro difícil entregado sin apoyo y medido con preguntas de detalle.
+**Contrastar** es comparar lo que dice una fuente con lo que dicen otras que obtuvieron la información por su cuenta. La independencia es la clave. Diez páginas que repiten la misma frase, con las mismas cifras y el mismo error, son probablemente copias. Se llama **circularidad**, y puede ser perversa: una fuente cita a otra que cita a la primera, o un libro toma un dato de internet y luego internet cita el libro como prueba.
 
-**Decisión para una editorial escolar.** Una edición anotada puede ayudar si las notas explican lo que el lector no puede deducir y no comentan cada línea. Una introducción que cuente el final quita motivos para leer; es mejor colocarla al final o advertirlo.
+![Comparación entre varias fuentes independientes y varias que copian un mismo origen, que solo parecen confirmar](../../../assets/diagramas/clases/34-06-2.svg)
 
-### Pantallas y plataformas
+La comparación muestra la diferencia. Sostiene que lo que cuenta es el número de caminos distintos hacia el dato, no el de páginas que lo repiten. Deja de valer si no puedes averiguar de dónde copió cada una; entonces no presumas independencia.
 
-Muchos adolescentes leen en el teléfono: mensajes, redes, noticias breves, subtítulos, guías, letras de canciones, historias por entregas, relatos escritos por admiradores de una obra, conocidos como **fanfiction**. Parte de esa lectura es extensa y sostenida, y a menudo va acompañada de escritura: comentar, continuar, traducir.
+Indicios de copia: frases idénticas, el mismo error de ortografía o de fecha, igual redondeo, falta de cualquier detalle nuevo. Cuando los encuentres, busca el primer eslabón y evalúa ese.
 
-Las plataformas de publicación por entregas, como Wattpad entre otras, permiten leer capítulos, votar y comentar mientras la obra se escribe. La relación autor y lector es inmediata. Esta lectura tiene rasgos propios: entregas cortas, finales que invitan a volver, comentarios que acompañan cada párrafo. La parte sobre autopublicación y plataformas online trata su funcionamiento editorial.
+### Leer lateralmente
 
-Las habilidades que se ejercitan no son las mismas en todos los casos. Un hilo de mensajes entrena la lectura de intención y de contexto social. Una saga de cientos de páginas entrena sostener una trama. Una lectura que salta de enlace en enlace entrena a seleccionar, pero puede no entrenar a seguir un argumento largo. Decir «todo es lectura» es cierto en un sentido y engañoso en otro: conviene preguntar qué pide cada práctica.
+Para saber quién es una fuente, no te quedes dentro de ella. Abre otras pestañas y busca qué dicen terceros sobre el autor, la organización o la publicación. Se llama **lectura lateral**, y es el hábito de quienes verifican información: la página habla bien de sí misma por diseño.
 
-**Sobre la seguridad.** Las plataformas con contacto entre usuarios pueden exponer a menores a contenidos inapropiados, acoso o personas que no conviene. La responsabilidad de las empresas y las normas sobre menores dependen de la ley aplicable y de las políticas de cada servicio, que cambian; hay que verificarlas vigentes antes de recomendarlas.
+Mira si hay reseñas, menciones en bibliotecas, críticas, correcciones, vínculos financieros. No te fíes de la apariencia: un logotipo, una sección «Sobre nosotros» con fotos y un tono experto son baratos de producir.
 
-### El descenso de la lectura por gusto: qué se sabe
+### Sesgo y punto de vista
 
-Distintas encuestas, entre ellas las que acompañan a las pruebas PISA de la OCDE sobre alumnado de quince años, han recogido que una parte notable de adolescentes declara leer poco o nada por placer, y que en varios países esa proporción aumentó entre ediciones. Estas son respuestas autoinformadas sobre qué cada uno entiende por leer, y las preguntas pueden no captar la lectura en plataformas. Antes de citar una cifra, abre el informe concreto, comprueba el año, la edad, el país y la formulación de la pregunta.
+El **sesgo** es una inclinación sistemática en lo que se selecciona o interpreta. Puede venir del interés, de la ideología, de la disciplina, de la época o de lo que fue posible registrar. Todas las fuentes tienen alguno, también las tuyas. Lo relevante es su dirección y su tamaño para tu pregunta. Un censo que no contaba a quienes trabajaban en casa subestima el trabajo de muchas mujeres; no hace falta mala fe.
 
-Asociaciones frecuentes: el disfrute de la lectura se relaciona con mejores resultados en comprensión lectora. No se sigue que obligar a leer más produzca disfrute ni resultados. La causalidad puede ir en ambas direcciones: a quien lee con facilidad le gusta más, y quien lee más gana facilidad.
+Para compensarlo, busca fuentes con sesgos distintos. Si la patronal y el sindicato coinciden en un dato, su coincidencia vale más. Si discrepan, di en qué y por qué puede ser.
 
-### Las diferencias entre adolescentes
+### La revisión por pares y otros sellos
 
-Los promedios ocultan la variedad. Hay lectores voraces, lectores de un solo tema, lectores que escuchan audiolibros, lectores en dos lenguas, quienes tienen dificultades de decodificación que arrastran desde la primaria y han aprendido a disimularlas, y quienes no tienen acceso a libros ni a una conexión estable. Las diferencias de género que muestran algunos promedios existen en ciertos datos y no permiten predecir a una persona concreta.
+Que un artículo haya pasado revisión por pares o que un libro salga en una editorial reconocida son señales útiles de que alguien lo examinó. No garantizan que sea correcto: hay errores, fraudes y artículos retractados. Comprueba si tu fuente tiene correcciones o ha sido retirada; los gestores de referencias y las bases a veces lo señalan. Hay también publicaciones que imitan el formato académico sin revisión real, así que mira quién las edita y cómo seleccionan.
 
-Si alguien evita leer en voz alta, se cansa con páginas densas o dice que «se le mueven las letras», no asumas pereza: puede convenir una revisión de visión o una evaluación especializada.
+Las webs enciclopédicas colaborativas son un punto de partida excelente y cambian constantemente. Si citas algo de ellas, ve a las referencias que aportan.
 
-### Escuchar a adolescentes: método y ética
+### Documentos que pueden estar manipulados
 
-Investigar con menores exige más cuidado. Hace falta el permiso de los responsables y el **asentimiento** del adolescente, es decir, su acuerdo explícito para participar, en un lenguaje que entienda. Hay que explicar el propósito, qué se guarda, quién lo verá, y que puede no contestar o retirarse. Los detalles legales dependen del país.
+Imágenes, audios y vídeos pueden recortarse, editarse o generarse artificialmente. Ante un documento sensible, busca el origen, la versión más completa y la de mayor resolución, y si es posible que un tercero conservara copia. Si no puedes acreditar autenticidad, no lo presentes como prueba. Una cita atribuida sin origen identificable no se arregla con la palabra «atribuida»; conviene no usarla.
 
-![Secuencia de cinco pasos para investigar prácticas lectoras adolescentes: pregunta, consentimiento, escuchar, contrastar y limitar las conclusiones](../../../assets/diagramas/clases/34-06-3.svg)
+### La respuesta de un asistente de inteligencia artificial
 
-La secuencia coloca los permisos antes de escuchar y el límite al final. Sostiene que la validez y el respeto empiezan antes de la primera pregunta. Deja de valer como lista suficiente para una investigación académica o con datos sensibles, que puede requerir revisión por un comité de ética según la institución.
+Un asistente puede proponer datos y referencias con total aplomo y equivocarse o inventarlas. No es una fuente que evaluar con estas preguntas como si tuviera autoría, método o acceso: es una herramienta que produce texto. Si te sugiere algo, búscalo en una fuente con nombre y evalúa esa. Declara su uso.
 
-Preguntas que suelen dar buen material: «¿Qué fue lo último que leíste y querías seguir?», «¿Dónde estabas?», «¿Cómo llegaste a eso?», «¿Con quién lo comentaste?», «¿Hay algo que leíste en el colegio y te sorprendió?», «¿Qué te haría dejar un libro?». Evita: «¿Te gusta leer?», que invita a la respuesta esperada, y «¿Por qué no lees clásicos?», que ya juzga.
+### Puntuar sin engañarse
 
-No pidas revisar el teléfono ni los perfiles. Pregunta y deja que la persona muestre lo que quiera, sin capturas con nombres de terceros.
+Puntuar cada criterio de cero a dos ayuda a comparar y a justificar, siempre que no confundas la suma con una medida objetiva. Una fuente con puntuación alta en forma puede fallar en lo decisivo. Escribe junto al número una razón. La **decisión** importa más que la cifra: usar, usar con atribución, usar solo como pista, descartar. Cada una con su motivo y con qué evidencia la cambiaría.
 
-### Fuentes en lugar de entrevistas
+![Cuatro cuadrantes que cruzan importancia de la afirmación y solidez de la fuente para decidir si se usa, se atribuye o se descarta](../../../assets/diagramas/clases/34-06-3.svg)
 
-Si no puedes entrevistar, usa tres fuentes distintas: una encuesta estadística reciente con su método, un estudio cualitativo que describa prácticas y una observación pública, como comentarios visibles en una plataforma, citando de forma que no se identifique a menores. Los comentarios públicos siguen siendo de personas: no los copies literalmente si pueden rastrearse.
+La matriz cruza importancia y solidez. Sostiene que la exigencia se calibra con el riesgo de equivocarse. Deja de valer si la importancia se subestima: un detalle accesorio para ti puede afectar a una persona real, y entonces ya no es accesorio.
 
-### De las prácticas a las propuestas
+### Escribir la confianza
 
-Una propuesta útil parte de lo que la persona ya hace. Si le gustan las historias por entregas, un club que lea por capítulos y comente puede encajar. Si le interesa el trasfondo de un juego, pueden sumarse novelas, ensayos o talleres de escritura de mundos. Si le pesa la obligación, ofrecer un espacio sin evaluación cambia el contrato.
+El lector no ve tu ficha; ve tus verbos. «Se midió», «se estima», «una fuente sostiene», «no hemos podido comprobar». Ajusta la seguridad del verbo a tu evidencia. Evita los absolutos cuando tienes una sola fuente. Y no escondas la duda en una nota si cambia lo que el lector debe creer: ponla en el texto.
 
-Lo que no conviene: convertir las prácticas propias en anzuelo disfrazado para «llevarlos a lo serio». Los jóvenes detectan la trampa y sienten que sus lecturas se toman como escalón.
+### Fuentes en lenguas y disciplinas que no dominas
 
-### El tiempo y el cuerpo también cuentan
+Evaluar un artículo de un campo ajeno exige humildad. No puedes juzgar su método con pleno criterio. Puedes mirar quién lo publicó, si otros especialistas lo citan para apoyarlo o para criticarlo, si el resumen de tu fuente coincide con las conclusiones originales y si hay una revisión que lo sitúe. Cuando el dato sea central, pide a una persona experta que lo mire.
 
-Hay factores muy prosaicos que pesan más de lo que parece. El horario escolar, los deberes, las actividades, los desplazamientos, el cuidado de hermanos y, en muchos casos, el trabajo, dejan huecos pequeños y a horas de cansancio. El sueño suele retrasarse durante la adolescencia, y leer en la cama puede competir con el teléfono o quedar vencido por el sueño.
+### Evaluar no es descartar lo que incomoda
 
-Eso no explica todo, pero cambia la pregunta. Antes de atribuir la falta de lectura a una actitud, pregunta cuándo podría ocurrir. Una propuesta que exige una hora seguida cada día fracasa en una semana llena. Una que aprovecha veinte minutos en el trayecto o que ofrece audio puede encontrar sitio.
+Una señal de alarma en tu propio proceso: que las fuentes que descartas sean, casi siempre, las que contradicen tu idea. Haz el recuento. Si es así, aplica a las favorables el mismo rigor y anota por qué aceptas las que aceptas. Un libro honesto presenta la evidencia contraria relevante y explica por qué no cambia la conclusión, o cambia la conclusión.
 
-### La dificultad que se esconde
+### Separar la fuente, la afirmación y el dato
 
-A los quince años, muy pocos adolescentes confiesan que leer les cuesta. Quien arrastra problemas de fluidez ha aprendido estrategias: pide que le cuenten el argumento, mira la película, copia el resumen, se sienta atrás. Desde fuera se ve como desinterés o rebeldía.
+Una misma fuente puede ser fiable en unas cosas y débil en otras. El informe sanitario de Pablo es sólido al describir qué estudios revisó y débil, quizá, al contar la historia del uso popular de la planta, porque no era su asunto. El libro del herbolario es valioso al nombrar costumbres de su comarca y pobre al afirmar efectos fisiológicos. Por eso conviene evaluar la pareja fuente y afirmación, no la fuente entera como si fuera un bloque.
 
-La señal no es una sola. Puede ser una lectura en voz alta vacilante, evitar los libros largos pero entender muy bien lo que escucha, o una ortografía con errores persistentes. Ninguna permite diagnosticar. Lo que sí permite es ofrecer apoyos sin etiquetas: audio junto al texto, libros con temas de su edad y lengua accesible, tiempo sin presión para leer y la opción de consultar a un profesional con discreción y con las familias.
+En la práctica, escribe en la ficha «apoya bien» y «no sirve para». Te ahorra el error de extender la confianza ganada en un punto a todo lo demás que aparezca en el mismo documento, que es el mecanismo habitual por el que una obra respetable introduce un dato dudoso en libros ajenos.
 
-**Contraejemplo.** Obligar a leer en voz alta delante de la clase a quien tropieza, para «que practique», suele producir vergüenza y más evitación.
+### Las señales de una fuente que se cuida
 
-### Escribir y leer a la vez
+No hay una lista infalible, pero algunas señales suelen acompañar a las fuentes que intentan ser exactas. Identifican quién firma y cómo contactarlo. Distinguen lo que saben de lo que suponen. Declaran su financiación o su relación con el asunto. Muestran de dónde sacaron cada dato. Publican correcciones visibles cuando se equivocan. Cuando hablan de cantidades, dicen la población y el periodo.
 
-Muchos adolescentes que leen en plataformas también escriben. La escritura cambia la lectura: quien ha intentado sostener una escena nota cómo lo hace otra persona. Los comentarios entre pares funcionan como un taller informal, con sus virtudes y sus defectos. Hay ánimo y compañía; también elogios automáticos y críticas crueles.
+Las señales de alerta son el reverso: ausencia de fecha y autor, urgencia emocional, promesas de resultados, enlaces que no llevan a ningún documento, lenguaje que ridiculiza a quien duda. Ninguna prueba falsedad por sí sola. Varias juntas justifican buscar otra fuente antes de gastar más tiempo en esta.
 
-La fanfiction tiene además una historia propia. Toma personajes o mundos de otros y los continúa, cambia sus relaciones o explora lo que la obra original no contó. Para leerla hay que conocer la fuente y comparar, lo que es una forma de lectura crítica. Su situación jurídica es compleja y varía según el país y el uso: algunos titulares la toleran y otros no. No des por hecho que se puede publicar o vender; depende de la ley aplicable y de los permisos.
+### Evaluar una fuente estadística
 
-Para una editorial, estas prácticas muestran intereses vivos. No autorizan a captar obras ni datos de menores sin las garantías que exijan la ley y el sentido común: un contrato con un menor requiere intervención de sus responsables, y las condiciones deben entenderse.
+Cuando la fuente da números, las preguntas generales se concretan. ¿Qué se contó exactamente y con qué definición? ¿Quién quedó fuera? ¿Es un recuento completo o una muestra? ¿Cómo se eligió la muestra y cuántas personas respondieron? ¿Qué margen de error o qué limitaciones declara? ¿Son datos comparables con los de otro año o cambió el método?
 
-### Los libros que hablan de temas duros
+Un ejemplo inventado: «el 70 % de los lectores prefiere papel», de una encuesta en una web de una librería. La muestra son visitantes de esa web que quisieron contestar, no «los lectores». La frase honesta sería «en una encuesta no representativa en la web de tal librería, la mayoría de quienes respondieron declaró preferir papel», y probablemente no merezca espacio en tu libro. La clase Verificación de datos y cifras desarrolla esto.
 
-La literatura juvenil trata suicidio, abusos, violencia, trastornos alimentarios, sexualidad, discriminación. Muchos lectores la buscan precisamente porque les nombra lo que viven. El debate sobre qué es apropiado es real y cambia según comunidades y países. Algunas retiradas de libros en escuelas y bibliotecas han sido objeto de fuertes controversias.
+### Evaluar testimonios
 
-La edición responsable no se resuelve con prohibir ni con publicar sin cuidado. Se puede pedir asesoramiento a especialistas sobre cómo tratar ciertas conductas sin mostrarlas como receta, ofrecer al final recursos de ayuda verificados y vigentes, y usar avisos de contenido breves. La decisión sobre qué lee un menor concreto corresponde a las familias y las instituciones según las normas aplicables, y la biblioteca suele tener criterios escritos para atender reclamos.
+Un testimonio se evalúa con las mismas preguntas, adaptadas. ¿Estuvo allí o lo oyó? ¿Cuánto tiempo pasó? ¿Tiene motivos para contarlo de cierta manera? ¿Es coherente consigo mismo en distintas ocasiones? ¿Coincide en lo comprobable con documentos? La coherencia no prueba exactitud, porque una historia muy contada se vuelve coherente; la contrastación de detalles verificables es más informativa.
 
-Si en una conversación un adolescente revela que está en peligro, la prioridad deja de ser la investigación: hay que seguir los protocolos de protección del lugar y avisar a quien corresponda. Conviene saberlo antes de empezar a preguntar.
+Aplica el juicio con respeto. Que un recuerdo sea impreciso en fechas no significa que la persona mienta ni que su experiencia sea irrelevante. Puede ser una fuente excelente sobre cómo se vivió y mediocre sobre cuándo ocurrió.
 
-### La brecha de acceso
+### El tiempo y las rectificaciones
 
-No todos tienen libros en casa, biblioteca cercana, teléfono propio, datos o un lugar tranquilo. Un programa que supone conexión y dispositivo deja fuera a parte del público. Una campaña basada en comprar novedades supone dinero para comprarlas.
+Una fuente evaluada como sólida hoy puede perder validez. Pueden publicarse correcciones, aparecer documentos, cambiar consensos. Guarda la fecha de evaluación y revisa las fuentes de las afirmaciones centrales antes de entregar el manuscrito. Para un libro que se reimprimirá, anota cuáles son sensibles al paso del tiempo, como las normas o las recomendaciones de salud, y prevé revisarlas en cada edición.
 
-La biblioteca escolar y la pública son, para muchos, la única puerta. Que tengan colecciones actualizadas, horarios compatibles y alguien que escuche es más decisivo que cualquier eslogan. Para una editorial, ediciones a precio accesible, préstamos digitales bien negociados y colaboración con instituciones son formas de atender a quien no compra.
+Cuando una fuente que usaste se rectifica, no basta con borrar la frase: comprueba qué otras afirmaciones dependían de ella y si la conclusión del capítulo se mantiene. Ese rastreo es posible si has guardado el vínculo entre fuente y texto, como se verá en Trazabilidad.
 
-### Qué hace una buena recomendación a un adolescente
+### Cuando dos fuentes serias discrepan
 
-La recomendación empieza preguntando y ofrece varias puertas. Incluye algo cercano a lo que ya disfruta, algo un poco distinto y algo que la persona pueda rechazar sin explicar. Evita «a tu edad yo leía» y «esto te va a encantar», porque lo primero compara y lo segundo presiona.
+La discrepancia entre fuentes de calidad es normal y no hay que ocultarla. Antes de elegir, averigua si hablan de lo mismo: quizá usan definiciones distintas, periodos distintos o poblaciones distintas, y entonces no hay contradicción sino dos respuestas a dos preguntas. Si de verdad discrepan, mira cuál explica su método y cuál tuvo mejor acceso, y busca una tercera independiente.
 
-Se describe lo que el libro hace: «dos amigos se pelean por un mensaje mal entendido y el relato cambia de narrador». No se vende lo que se supone que enseña. Si la persona lo abandona, se pregunta qué pasó con curiosidad y sin reproche; la respuesta afina la siguiente propuesta.
+Si no puedes resolverlo, el texto honesto presenta la discrepancia: «unas fuentes fijan tal cifra y otras tal otra; la diferencia puede deberse a tal motivo». Es preferible a una media inventada, que no corresponde a ninguna medición.
 
-### Preguntas frecuentes
+### Evaluar con la ayuda de otros
 
-**¿Es la literatura juvenil un escalón hacia la «literatura de verdad»?** Algunos lectores pasan de una a otra y otros siguen leyendo juvenil de adultos. Hay obras juveniles de gran calidad y obras para adultos mediocres. Tratarla solo como paso previo desprecia el interés actual del lector.
+Tus criterios tienen puntos ciegos. Pide a alguien que evalúe dos de tus fuentes sin ver tu ficha y compara. Las diferencias muestran dónde tu juicio dependía de la familiaridad, del idioma o de la simpatía. No se trata de llegar a una nota idéntica, sino de que ambos puedan explicar la suya con la misma evidencia.
 
-**¿Los vídeos sobre libros en redes sirven para que lean?** Mueven ventas y conversaciones de ciertos títulos. Que se traduzcan en lectura sostenida de cada comprador es otra cosa, y no hay que darlo por hecho.
+En equipos editoriales, un criterio escrito común ahorra discusiones: qué se exige para una cifra, qué para una cita textual, qué para una afirmación sobre una persona viva. Las de este último tipo merecen el umbral más alto, porque dañan a alguien concreto si fallan, y conviene decidirlo antes de encontrarse en el apuro.
 
-**¿Conviene prohibir el teléfono para que lean?** Depende de la familia o la escuela y de cómo se haga. Una pausa acordada y compartida por los adultos tiene más posibilidades de funcionar que una sanción.
+### Cuando la fuente eres tú
 
-### Cómo analizar las respuestas sin forzarlas
+Tus propias observaciones, recuerdos y experiencias profesionales también son fuentes y también se evalúan. ¿Lo viste o lo supones? ¿Cuándo? ¿Puedes haber reconstruido los detalles después de contarlo muchas veces? Un enfermero que escribe sobre cuidados sabe mucho por experiencia, y esa experiencia vale para describir cómo es una guardia, pero no para afirmar cuánto ocurre algo en general.
 
-Con tres conversaciones tienes pocas frases y mucha tentación de convertirlas en tesis. Un procedimiento sencillo ayuda a resistirla. Copia cada respuesta relevante en una fila y asígnale una o dos etiquetas: práctica, motivo, obstáculo, relación. Después mira qué etiquetas se repiten y en quién.
+Escríbelo como experiencia: «en mi trabajo he visto». Es una frase honesta que el lector sabe pesar. Si quieres convertirla en regla general, necesitas otra evidencia, y buscarla te protege de confundir lo que te ocurrió a ti con lo que ocurre a todos. Lo mismo sucede con la memoria familiar: guárdala, cuéntala y atribúyela.
 
-Busca también lo que contradice tu expectativa. Si esperabas que la pantalla estorbara y alguien cuenta que descubrió un libro por un vídeo, anótalo con el mismo cuidado que lo que confirma tu idea. Los casos que no encajan suelen ser los más informativos, porque muestran dónde tu explicación es demasiado simple.
+### Imágenes y objetos como fuentes evaluables
 
-Por último, separa tres niveles en el informe. Lo que dijeron, en paráfrasis fiel. Lo que tú interpretas, marcado como interpretación. Y lo que propones, unido a una interpretación concreta. Si una propuesta no se apoya en ninguna de las respuestas, decláralo: puede ser buena, pero viene de tu experiencia y no de la investigación.
+Una fotografía, un mapa o un grabado también se evalúan. ¿Quién la hizo y para qué: un fotógrafo de prensa, una familia, una campaña publicitaria? ¿Hay fecha y lugar acreditados o solo una leyenda añadida después? ¿Se ha recortado o coloreado? Una leyenda de archivo puede estar equivocada, y es una afirmación distinta de la imagen que acompaña. Compara detalles visibles con lo que sabes: ropa, carteles, edificios. Si algo no encaja, dilo en tu ficha y no uses la leyenda como dato hasta comprobarla.
 
-Un ejemplo de fila: «Participante dos: lee guías antes de dormir; motivo, resolver un reto del juego; obstáculo, los libros del colegio le parecen largos; relación, comenta con dos compañeros». Con filas así, un tercero puede revisar tu lectura de los datos y discrepar con razones.
+Para un mapa, pregunta qué pretendía mostrar. Un plano de proyecto dibuja lo que se quería construir, no necesariamente lo que existió. Un mapa turístico simplifica y destaca. Todo eso es información útil si la lees como intención de quien lo hizo.
 
-### La voz de los adultos también se investiga
+### El caso de las citas célebres
 
-Las familias y docentes tienen ideas fuertes sobre lo que los jóvenes leen y deberían leer. Esas ideas influyen: en lo que se compra, en lo que se permite y en el tono de las conversaciones. Puede ser útil preguntarles también, por separado y sin enfrentar sus respuestas con las del adolescente.
+Las citas atribuidas a personajes conocidos son el terreno donde más fallan los libros divulgativos. La página de frases no vale como fuente. Lo que vale es la obra, carta, discurso o entrevista concretos, con página o fecha, que puedas ver. Si solo encuentras la atribución repetida, di que circula sin origen identificado o, mejor, escribe con tus palabras la idea que querías apoyar y firma tú. Se pierde un adorno y se evita una falsedad.
 
-No trasladas a unos lo que el otro contó. Si una chica te confía que lee algo que en casa no aprobarían, la confidencialidad pactada se respeta, salvo que haya un riesgo para su seguridad que obligue a actuar según los protocolos. Explicar ese límite antes de empezar, en palabras sencillas, forma parte del asentimiento.
+### Ejemplo breve de una evaluación que cambia
 
-Al comparar las dos voces suele aparecer una diferencia de definiciones. El adulto dice «no lee» pensando en novelas impresas; el joven responde que lee todo el tiempo pensando en mensajes y relatos en línea. Antes de discutir quién tiene razón, conviene acordar de qué se está hablando y qué es lo que preocupa de verdad: la concentración, el vocabulario, los resultados escolares, el aislamiento o el tiempo de pantalla. Cada preocupación se investiga de un modo distinto y ninguna se resuelve con la frase inicial.
+Una autora encuentra en una tesis una cifra de librerías cerradas. La tesis es seria y la cifra le encaja. Lee la nota: la tesis la toma de una columna de opinión, sin medición. La evaluación cambia: la tesis sigue siendo buena para su tema, pero no para esa cifra, que la autora no puede usar como hecho. Busca datos de un registro oficial; si no existen, escribe que no hay recuento disponible. La fuente no se volvió mala; su dato era de segunda mano.
 
-### El papel de quienes median en esta etapa
+### La posición del que informa
 
-Un mediador de adolescentes necesita leer algo de lo que ellos leen, sin fingir entusiasmo ni apropiarse de sus códigos. Preguntar con interés real, admitir que no conoce una saga y pedir que se la expliquen invierte la relación: el joven pasa a ser quien sabe, y esa posición favorece que hable.
+Además del interés, existe la posición: desde dónde se mira. Un médico de hospital ve los casos graves que llegan allí y puede sobreestimar la gravedad de una dolencia que en la mayoría de las casas pasa sin consulta. Un librero de barrio ve a los lectores que entran, no a los que leen en préstamo o en pantalla. Nadie ve el conjunto desde su sitio. Cuando una fuente generaliza a partir de su posición, anota el salto: «a partir de lo que se atiende aquí».
 
-También necesita tolerar el silencio. No toda lectura se comparte, y no toda propuesta recibe respuesta. Dejar un libro a la vista, sin seguimiento insistente, a veces funciona mejor que una recomendación solemne.
+La posición también explica lo que se da por evidente. Un documento puede omitir algo porque para su autor era obvio: que en las casas no había agua corriente, que las niñas cosían. Esas omisiones no son engaños y son difíciles de ver, porque no dejan marca. Otra fuente escrita desde otro lugar suele sacarlas a la luz.
+
+### Antigüedad no es descrédito
+
+Es tentador preferir siempre lo más reciente. En ciencias aplicadas y en normativa suele ser una buena costumbre. En humanidades, una obra antigua puede conservar descripciones, transcripciones o testimonios que no se han repetido. Lo que envejece son sobre todo las interpretaciones y los datos que han sido revisados con mejores materiales.
+
+Para saber si una obra antigua sigue vigente, mira si trabajos recientes la citan, cómo la citan y si la han corregido. Si la citas, deja ver su fecha y, cuando su marco interpretativo esté superado, dilo en una frase. Citar un estudio antiguo como si fuera la última palabra engaña aunque cada dato sea correcto.
+
+### Traducciones, resúmenes y notas de prensa
+
+Entre el trabajo original y lo que llega a tu pantalla suele haber intermediarios. Una nota de prensa de una universidad resume un estudio y a veces lo exagera. Una traducción puede convertir «se asocia con» en «causa». Un titular puede invertir la prudencia del texto. Cuando la afirmación te importe, ve al trabajo original, al menos a su resumen y a sus limitaciones.
+
+Fíjate en los verbos de causalidad. «Los niños que leen en voz alta obtienen mejores resultados» describe una asociación; puede deberse a la lectura, a las condiciones de las familias que leen, o a ambas. «Leer en voz alta mejora los resultados» afirma una causa. Si tu fuente solo midió lo primero, no escribas lo segundo, aunque la nota de prensa sí lo haga.
+
+### Evaluar fuentes sin autoría individual
+
+Muchos documentos valiosos no tienen un autor con nombre: informes institucionales, normas, comunicados de organismos, catálogos. En ellos la autoría es la institución, y la pregunta se traslada a ella: qué es, qué mandato tiene, cómo elabora sus documentos, quién la financia. Un organismo público con un procedimiento de elaboración descrito es distinto de una «asociación» creada para una campaña concreta, cuya web no dice quiénes son sus miembros ni quién paga.
+
+Con los documentos anónimos, como una octavilla o una pintada, la falta de autor no los anula si tu pregunta es sobre ellos mismos: qué se decía en la calle, qué lenguaje se usaba. Lo que no pueden hacer es sostener hechos por sí solos. La forma de citarlos debe decir que son anónimos, con el lugar, la fecha aproximada y cómo los conoces.
+
+### El coste de descartar demasiado
+
+Ser exigente no significa rechazarlo todo. Quien exige pruebas imposibles acaba sin libro o, peor, se rinde y deja de evaluar. El objetivo es que el grado de exigencia sea coherente con lo que afirmas. Puedes contar la leyenda del pueblo como leyenda, el recuerdo como recuerdo y el anuncio como anuncio. Lo que cambia es la etiqueta, no el derecho a aparecer.
+
+Muchas veces, el problema no es la fuente sino la frase que escribiste sobre ella. Antes de descartar, prueba a reescribir la afirmación hasta que la fuente la sostenga. «Las mujeres de la comarca preparaban esta infusión» puede sostenerse con dos testimonios; «la infusión cura» no.
+
+### Ficha de evaluación reutilizable
+
+Para no empezar de cero cada vez, usa una ficha fija con estos campos: identificación de la fuente; afirmación concreta que quieres apoyar; autoría; propósito; fechas; acceso y método; contraste; riesgo si está mal; decisión; qué la cambiaría; fecha de evaluación. Rellenarla lleva diez minutos para una fuente normal. Para las de poco peso basta con una línea; reserva la ficha completa para lo que sostiene tus tesis y para lo que afecte a terceros.
+
+El campo «qué la cambiaría» parece secundario y es el que más te ayudará: obliga a tener la decisión abierta y te dice qué buscar si alguien discute.
 
 ## Ejemplo guiado
 
-### Caso 1: la entrevista con Tránsito
+Pablo evalúa cinco fuentes sobre la afirmación «la infusión alivia el insomnio». Todo es ficticio.
 
-Todo es ficticio. Rosario tiene el permiso de la madre y el acuerdo de Tránsito, a quien ha explicado que no anotará su nombre.
+**Fuente A: web sin autor ni fecha.** Autoría 0, propósito: vende el producto 0, fecha 0, método 0 («estudios demuestran»), contraste 0 (sus frases aparecen en otras cinco webs). Decisión: descartar como prueba; puede servir como ejemplo de cómo circula la afirmación.
 
-Pregunta: «¿Qué fue lo último que leíste y querías seguir?». Respuesta resumida: una historia por entregas sobre dos hermanas; lee un capítulo cada noche y escribe comentarios. Pregunta: «¿Cómo llegaste?». Una amiga le mandó el enlace. Pregunta: «¿Qué te haría dejarla?». Que las actualizaciones se corten o que un personaje cambie sin explicación.
+**Fuente B: informe de una institución sanitaria ficticia.** Autoría 2, propósito 2 (informar), fecha 2 (hace tres años), método 2 (revisa estudios y declara que son pequeños), contraste 1. Decisión: usar con atribución: «el informe concluye que la evidencia es limitada».
 
-**Análisis.** La práctica tiene regularidad, extensión y conversación. La motivación incluye vínculo con la amiga y expectativa. El obstáculo para la novela asignada no es la capacidad de leer textos largos.
+**Fuente C: libro de un herbolario local.** Autoría 1 (experiencia), propósito 1, fecha 1, método 0 (anécdotas), contraste 0. Decisión: usar como testimonio de costumbres, no de eficacia.
 
-**Hipótesis.** El rechazo a la lectura escolar tiene que ver con elección y evaluación. Es una hipótesis para una persona, no para todas.
+**Fuente D: artículo académico de un estudio con veinte personas.** Autoría 2, propósito 2, fecha 1, método 1 (muestra pequeña, sin grupo de comparación), contraste 1. Decisión: mencionar con sus límites; no generalizar.
 
-**Propuesta.** Un grupo de lectura y escritura por entregas en la biblioteca, sin notas, donde cada participante pueda compartir o solo escuchar.
+**Fuente E: entrevista a la abuela del autor.** Autoría 1, propósito 2, fecha 2, método 0 para eficacia, 2 para memoria familiar. Decisión: usar como memoria.
 
-### Caso 2: un informe mal escrito y su corrección
+Antes, el manuscrito decía: «Esta infusión cura el insomnio, como demuestran numerosos estudios». Después: «En mi familia se tomaba para dormir. Un informe reciente considera que la evidencia sobre su eficacia es limitada; no sustituye la consulta médica si el insomnio persiste». La versión nueva no pierde encanto y deja de prometer algo que no puede.
 
-Versión inicial: «Los adolescentes solo leen en el móvil y ya no saben concentrarse. Hay que volver a los clásicos».
+**Cómo decide Pablo lo que escribirá.** Para la planta, su regla es: nada que prometa un efecto, todo lo que describa una costumbre con su origen. Junto a cada receta pondrá quién la contó y cuándo, y una nota general remitirá a profesionales de la salud. La fuente A queda en el libro solo si decide mostrar cómo circulan las promesas sin apoyo, y entonces la describe sin reproducir su propaganda. La D, con sus veinte participantes, aparece con una frase que dice exactamente eso: es un estudio pequeño.
 
-Problemas: generaliza con tres conversaciones; afirma una incapacidad no medida; la propuesta no sigue de los datos.
+**Qué le cambiaría.** Para la B, que se publicara una revisión más amplia con resultados distintos; para la E, nada sobre la costumbre, pero sí sobre la fecha si aparece un documento familiar. Lo anota y fija revisar la B antes de entregar.
 
-Versión corregida: «En tres entrevistas en una biblioteca de barrio, dos participantes describieron lecturas extensas en pantalla y uno dijo leer poco fuera de clase. No medimos concentración. Los dos primeros asocian la lectura escolar con la evaluación. Proponemos probar durante dos meses un espacio de lectura sin notas y observar asistencia y continuidad».
-
-### Caso 3: un club que no arrancó
-
-Eleazar, el chico del videojuego, asiste una vez a un club de lectura y no vuelve. Ofelia Mansilla, que lo organiza, supone que no le gusta leer. Antes de concluir, revisa lo que el club pedía: leer una novela entera elegida por los adultos en dos semanas y comentar por turnos en voz alta.
-
-Le pregunta, sin presionarle, qué pasó. Él responde que no tenía tiempo para acabarlo y no quería decirlo delante de todos.
-
-**Qué cambia.** Ofrece lecturas cortas elegidas entre varias, incluidas algunas sobre diseño de mundos; permite participar solo escuchando; y sustituye el turno obligatorio por preguntas en tarjetas. No promete que volverá. Define el criterio: si en tres sesiones vuelven al menos dos de quienes se fueron o llegan otros por recomendación, mantendrá el formato.
-
-**Qué aprende.** El abandono del club no decía nada sobre la lectura del chico y mucho sobre el diseño de la actividad. Lo anota como observación de un caso, no como regla sobre los clubes juveniles.
+Un segundo caso, breve, sobre circularidad. Un autor tiene tres fuentes que afirman que un inventor nació en 1821. Al seguirlas, dos copian una biografía de una web y esta no cita nada. Encuentra una partida registrada en un archivo, citada en una obra especializada, con 1823. Usa 1823 con la referencia de la obra y aclara que la fecha de 1821 circula sin apoyo localizado.
 
 ## Práctica
 
-**Materiales:** guion de cinco o seis preguntas, hojas de consentimiento y asentimiento, cuaderno, o tres fuentes publicadas.
+**Materiales:** tu lista de fuentes, navegador, hoja de evaluación; 90 minutos.
 
-**Tiempo total aproximado:** tres horas repartidas.
+**Paso 1 (10 minutos).** Elige cinco fuentes variadas, incluida una que te guste y una que te incomode.
 
-**Paso 1 (20 minutos).** Escribe la pregunta de tu informe en una frase. Ejemplo: «¿Qué leen por voluntad propia tres adolescentes de este barrio y qué les hace seguir?».
+**Paso 2 (25 minutos).** Lee lateralmente dos de ellas: busca qué dicen terceros.
 
-**Paso 2 (30 minutos).** Prepara el permiso de responsables y el texto de asentimiento. Incluye propósito, uso, anonimato y derecho a retirarse.
+**Paso 3 (30 minutos).** Aplica las cinco preguntas a cada una, puntúa de cero a dos y escribe una razón por criterio.
 
-**Paso 3 (15 minutos cada una).** Tres entrevistas breves en un lugar visible y seguro. Toma notas, no grabes sin permiso expreso.
+**Paso 4 (10 minutos).** Busca señales de circularidad entre las cinco.
 
-**Paso 4 (30 minutos).** Ordena las respuestas por práctica, motivo, obstáculo y relación con otros.
+**Paso 5 (10 minutos).** Decide usar, atribuir, usar como pista o descartar, y qué te haría cambiar.
 
-**Paso 5 (20 minutos).** Contrasta con una fuente publicada y anota en qué coincide y en qué no.
+**Paso 6 (5 minutos).** Reescribe una frase de tu libro con el verbo ajustado a la evidencia.
 
-**Paso 6 (30 minutos).** Redacta el informe de dos páginas como máximo con una propuesta comprobable.
-
-**Entregables:** `informe-adolescentes.md`, el guion y el modelo de consentimiento sin firmas ni datos personales.
-
-Si trabajas solo con fuentes, declara al principio que no hubo entrevistas y por qué.
+**Entregables:** `evaluacion-fuentes.md` con las cinco fichas.
 
 ## Ejercicios
 
-**1. Reformular preguntas.** Convierte «¿por qué no lees libros de verdad?» en una pregunta abierta y sin juicio. *Criterio de aceptación:* no presupone que no lee ni qué es un libro de verdad. *Pista:* pregunta por lo último que leyó.
+**Ejercicio 1.** Toma una web de consejos sin autor y enumera lo que falta para poder usarla. Criterio: al menos cuatro carencias y qué uso, si alguno, admite.
 
-**2. Habilidades.** Para mensajes, saga y enlaces en serie, escribe una habilidad que cada uno ejercita y una que no garantiza. *Criterio de aceptación:* no hay valoración moral. *Solución comentada:* los mensajes entrenan inferir intención; no garantizan seguir un argumento de veinte páginas.
+**Ejercicio 2.** Encuentra un dato repetido en tres sitios y averigua si son independientes. Criterio: identificas un posible origen o explicas por qué no puedes.
 
-**3. Prólogo sin destripar.** Escribe cinco líneas de presentación de un clásico para lectores de quince años sin revelar el final. *Criterio de aceptación:* da una razón para leer y no un resumen. *Pista:* una pregunta que el libro no contesta de entrada.
+**Ejercicio 3.** Un informe financiado por la industria afirma que su producto es seguro. Di qué harías. Criterio: no descartas automáticamente; pides método, financiación declarada y fuentes independientes.
 
-**4. Permisos.** Redacta el asentimiento en cuatro frases para un lector de doce años. *Criterio de aceptación:* lo entendería sin ayuda e incluye que puede parar. *Pista:* frases cortas y sin siglas.
+**Ejercicio 4.** Reescribe «es sabido que la lectura en papel es mejor» con el grado de confianza que permite una sola fuente. Criterio: nombra la fuente y su alcance. Solución orientativa: «un estudio con tal grupo encontró diferencias en tal tarea».
 
-**5. Conclusión acotada.** Corrige «la generación actual no lee». *Criterio de aceptación:* señala quiénes, cuándo y con qué medida, o declara que no se sabe. *Solución comentada:* «en tal encuesta, con tal edad y pregunta, tal proporción declaró no leer por placer».
+**Ejercicio 5.** Elige una afirmación central de tu libro y decide qué evidencia mínima exiges. Criterio: queda escrita antes de buscarla.
 
-**6. Propuesta probable.** Diseña una actividad de un mes con criterio de éxito. *Criterio de aceptación:* se puede observar y prevé abandonarla si no funciona. *Pista:* mide regreso voluntario.
-
-**Revisión final del informe.** Léelo imaginando que lo abre uno de los adolescentes que entrevistaste. ¿Se reconocería sin sentirse expuesto ni caricaturizado? ¿Entendería por qué propones lo que propones? Si una frase habla de «los jóvenes» y solo la sostienen tres conversaciones, cámbiala por «las personas entrevistadas». Si una propuesta empieza por «hay que conseguir que», pregúntate quién lo pidió. Comprueba además que ningún detalle permita adivinar quién habló: a veces no hace falta el nombre, basta con el barrio, la edad y una afición poco común. Cuando dudes, quita el detalle o combínalo con otros de modo que no apunte a nadie, sin inventar rasgos nuevos. Indica por último cuándo se hicieron las entrevistas, porque una descripción de prácticas digitales envejece deprisa y quien la lea dentro de dos años debe saber de qué momento habla.
-
-Añade una línea sobre tu propia posición: si las personas te conocían, si eres su docente o su bibliotecaria, y cómo pudo eso cambiar lo que contaron. Alguien a quien mañana puedes evaluar tiene buenos motivos para responder lo que cree que esperas.
+**Ejercicio 6.** Revisa tus descartes: ¿cuántos contradecían tu idea? Criterio: informe breve con una decisión de corrección.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Los jóvenes no leen» | Definición estrecha de lectura | Preguntar qué leen, dónde y por qué |
-| Presentar toda lectura en pantalla como pobre | Prejuicio de soporte | Describir qué pide cada texto |
-| Presentar toda lectura en pantalla como equivalente | Deseo de no juzgar | Distinguir habilidades ejercitadas |
-| Regalar espejos no pedidos | Se decide por el otro | Ofrecer varias opciones y discreción |
-| Entrevistar sin permisos | Se ve como conversación informal | Pedir consentimiento y asentimiento |
-| Usar la práctica propia como cebo | Se la considera inferior | Valorarla y ofrecer sin trampa |
-| Generalizar con tres voces | Deseo de una conclusión | Decir quiénes y cuántos |
+| Se cree por el aspecto | Apariencia confundida con autoridad | Lectura lateral |
+| Tres apoyos que son uno | Circularidad | Seguir las referencias |
+| Se usa un dato caducado | No se mira la fecha de medición | Anotar las tres fechas |
+| Se descarta por interés | Se confunde sesgo con falsedad | Buscar contraste independiente |
+| Puntuación usada como prueba | Se confunde suma con verdad | Justificar por escrito la decisión |
+| Se aceptan solo las favorables | Sesgo de confirmación | Aplicar el mismo examen a todas |
 
-Los más graves son entrevistar menores sin permisos y publicar citas que permitan identificarlos. Las consecuencias pueden ser legales y, sobre todo, pueden dañar a alguien que confió. El tercero es convertir prejuicios en informes, porque las decisiones de compra de una biblioteca o de un sello se toman sobre ellos.
+El más peligroso es el último, porque se disfraza de rigor: se examina mucho lo contrario y nada lo favorable. El remedio es la ficha idéntica para todas.
 
-Guarda junto al informe el guion que usaste y una nota con lo que cambiarías. Si una pregunta produjo silencios o respuestas de compromiso, reescríbela. Si una respuesta te sorprendió y no la seguiste, apunta la repregunta que faltó. Ese registro convierte tres conversaciones en un método que puedes mejorar la próxima vez, en lugar de una anécdota que solo tú recuerdas. Decide también cuándo borrarás tus notas personales y cúmplelo, tal como prometiste al pedir permiso.
-
-Si al releer el informe encuentras una frase que no sabrías defender ante la persona entrevistada, bórrala o reformúlala antes de entregarlo.
+El segundo es presentar como hecho lo que solo sostiene una fuente. Basta con atribuir: «según tal». Cuesta seis letras y puede ahorrar una retractación.
 
 ## Autoevaluación
 
-1. ¿Por qué no basta con decir que la adolescencia reduce la lectura?
+1. ¿Qué significa confianza proporcional?
 
 <details><summary>Respuesta</summary>
 
-Porque agrupa edades y personas muy distintas, y el cambio puede deberse a tiempo, escuela, dispositivos, identidad, dificultades o acceso. Además, depende de qué se cuenta como lectura.
+Exigir más apoyo cuanto más importante o arriesgada sea la afirmación, en lugar de clasificar fuentes como buenas o malas sin contexto.
 
 </details>
 
-2. ¿Qué significa que un libro sea espejo o ventana?
+2. ¿Qué tres fechas conviene distinguir?
 
 <details><summary>Respuesta</summary>
 
-Espejo cuando el lector reconoce algo propio; ventana cuando muestra una experiencia distinta. Ambas funciones son valiosas y la misma obra puede ser una cosa para un lector y otra para otro.
+La de los hechos, la de la redacción y la de la última revisión.
 
 </details>
 
-3. ¿Cuándo puede alejar una lectura obligatoria?
+3. ¿Qué es la circularidad?
 
 <details><summary>Respuesta</summary>
 
-Cuando se entrega sin apoyo, se reduce a preguntas de detalle y queda asociada a la evaluación. No es consecuencia inevitable: una buena mediación cambia la experiencia.
+Cuando varias fuentes repiten un mismo origen y parecen confirmarse entre sí sin ser independientes.
 
 </details>
 
-4. ¿Qué límite tienen las encuestas sobre lectura por placer?
+4. ¿En qué consiste la lectura lateral?
 
 <details><summary>Respuesta</summary>
 
-Son autoinformadas, dependen de cómo se formula la pregunta y de lo que cada uno entiende por leer, y pueden no captar la lectura en plataformas.
+En salir de la página y buscar qué dicen terceros sobre quien la produce antes de creer lo que dice de sí misma.
 
 </details>
 
-5. ¿Qué diferencia hay entre consentimiento y asentimiento?
+5. ¿Invalida el interés comercial una afirmación?
 
 <details><summary>Respuesta</summary>
 
-El consentimiento lo dan quienes tienen capacidad legal, como los responsables de un menor; el asentimiento es el acuerdo del propio menor, que también debe respetarse.
+No la invalida, pero obliga a buscar método, transparencia y contraste independiente.
 
 </details>
 
-6. ¿Qué haces si una persona dice que se le mezclan las líneas al leer?
+6. ¿Por qué la revisión por pares no basta?
 
 <details><summary>Respuesta</summary>
 
-No lo atribuyo a falta de interés. Sugiero, con tacto y a través de sus responsables, revisar la visión y, si persiste, una evaluación especializada.
+Reduce riesgos pero no elimina errores ni fraudes; hay correcciones y retractaciones que conviene comprobar.
 
 </details>
 
-7. ¿Qué convierte una propuesta en comprobable?
+7. ¿Cómo se refleja la confianza en el texto?
 
 <details><summary>Respuesta</summary>
 
-Que declare qué se hará, durante cuánto tiempo, qué se observará y qué resultado llevaría a cambiarla.
+En los verbos y la atribución: medir, estimar, sostener, no haber podido comprobar.
+
+</details>
+
+8. ¿Por qué un asistente de IA no es una fuente?
+
+<details><summary>Respuesta</summary>
+
+No tiene autoría, método ni acceso verificable y puede inventar; sirve como pista para buscar fuentes reales.
 
 </details>
 
@@ -362,66 +379,66 @@ Que declare qué se hará, durante cuánto tiempo, qué se observará y qué res
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Adolescencia | adolescence | Etapa de transición entre infancia y adultez, con límites que varían |
-| Literatura juvenil | young adult literature | Obras dirigidas a lectores adolescentes y jóvenes |
-| Fanfiction | fan fiction | Relatos escritos por admiradores a partir de obras ajenas |
-| Publicación por entregas | serial publication | Obra difundida en partes sucesivas |
-| Lectura obligatoria | required reading | Texto asignado por una institución |
-| Lectura voluntaria | voluntary reading | Texto elegido por el propio lector |
-| Pares | peers | Personas de edad y condición semejantes |
-| Asentimiento | assent | Acuerdo del menor para participar |
-| Consentimiento informado | informed consent | Aceptación tras conocer propósito y riesgos |
-| Autoinforme | self-report | Dato que la persona declara sobre sí misma |
+| Evaluación de fuentes | source evaluation | Juicio razonado sobre cuánto apoyo puede dar una fuente |
+| Sesgo | bias | Inclinación sistemática en selección o interpretación |
+| Circularidad | circular reporting | Varias fuentes que dependen de un mismo origen |
+| Lectura lateral | lateral reading | Consultar fuera de la fuente quién es |
+| Revisión por pares | peer review | Examen de un trabajo por especialistas antes de publicarse |
+| Retractación | retraction | Retirada formal de una publicación |
+| Método | method | Procedimiento con que se obtuvo un dato |
+| Independencia | independence | Haber obtenido un dato por vías distintas |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `informe-adolescentes.md`: informe breve sobre prácticas lectoras con tres entrevistas o fuentes.
+Entrega `evaluacion-fuentes.md` con cinco fuentes, criterio, puntuación razonada y decisión.
 
 Lista de verificación:
 
-- Declara pregunta, método y número de voces.
-- Si hubo menores, permisos y asentimiento descritos.
-- Distingue prácticas, motivos y obstáculos.
-- No identifica a ninguna persona.
-- Contrasta con una fuente y señala diferencias.
-- Termina con una propuesta comprobable y sus límites.
+- Cada fuente responde a autoría, propósito, fecha, acceso y contraste.
+- Cada puntuación tiene una razón escrita.
+- Cada decisión es usar, atribuir, pista o descartar, con motivo.
+- Se revisó si hay circularidad.
+- Al menos una fuente contraria fue evaluada con el mismo rigor.
 
 | Nivel | Descripción |
 | --- | --- |
-| Insuficiente | Opiniones sobre los jóvenes sin evidencia |
-| Suficiente | Tres voces o fuentes, análisis por categorías y límites |
-| Sólido | Además, contraste, propuesta comprobable y lenguaje sin juicios |
+| Insuficiente | Juicios por aspecto o por simpatía. |
+| Suficiente | Cinco fuentes con criterios y decisión. |
+| Sólido | Además, lectura lateral, detección de circularidad y efecto en el texto. |
 
 ## Límites
 
-Esta clase no ofrece perfiles psicológicos ni diagnósticos. Las prácticas descritas cambian rápido: plataformas, formatos y modas se renuevan, y lo observado hoy puede no valer el año próximo. Las normas sobre menores, datos y contenidos dependen de la jurisdicción y de cada servicio, y deben verificarse vigentes; esto no es asesoría legal.
+Los criterios no sustituyen el conocimiento experto del campo, en especial en salud, derecho y finanzas; en estos casos consulta a profesionales y evita prometer resultados. Los ejemplos, la web, el informe y los estudios son inventados; no tomes ninguno como información sanitaria.
 
-La mirada de la clase está anclada en contextos de escolarización obligatoria y acceso a tecnología. Muchos adolescentes en el mundo no los tienen o trabajan desde jóvenes, y sus prácticas lectoras merecen preguntas distintas.
+Las acusaciones sobre la honestidad de una persona o entidad pueden tener consecuencias legales; evalúa la evidencia sin atribuir intenciones que no puedas demostrar. La ley aplicable varía y esto no es asesoría legal. Si usas inteligencia artificial para resumir fuentes, coteja el resumen con el original.
 
-Si usas inteligencia artificial, no introduzcas respuestas de menores en servicios externos, no le pidas que simule entrevistas y contrasta cualquier cifra. En accesibilidad, ofrece participar por escrito, oralmente o con apoyos. En ética y derechos, respeta que un adolescente no quiera contar lo que lee.
+### Preguntas frecuentes
+
+**¿Una puntuación mínima garantiza el uso?** No. La decisión depende de la afirmación y del riesgo; la puntuación solo ayuda a comparar.
+
+**¿Cuánto tiempo debo dedicar a evaluar cada fuente?** Depende del peso de lo que sostiene. Unos minutos bastan para descartar una web sin autor; una afirmación central sobre salud, historia o una persona puede exigir varias horas y la ayuda de alguien que conozca el campo. Planifica ese tiempo en el calendario del libro, porque la evaluación apresurada es la causa de muchos errores que luego aparecen impresos y ya no se pueden corregir en la primera tirada.
+
+**¿Puedo citar una fuente débil?** Sí, para mostrar lo que se dice o se creyó, siempre que quede claro que no la usas como prueba.
 
 ## Fuentes
 
-- OCDE, informes del programa PISA sobre competencia lectora y hábitos declarados. Qué respalda: datos comparados sobre alumnado de quince años y disfrute de la lectura. (sugerida, no consultada en esta versión)
-- Rudine Sims Bishop, «Mirrors, Windows, and Sliding Glass Doors», 1990. Qué respalda: la metáfora de espejos y ventanas. (sugerida, no consultada en esta versión)
-- Teresa Colomer, *Andar entre libros*, 2005. Qué respalda: lectura escolar, elección y formación literaria. (sugerida, no consultada en esta versión)
-- Daniel Pennac, *Como una novela*, 1992. Qué respalda: la reflexión sobre obligación y placer. (sugerida, no consultada en esta versión)
-- Michèle Petit, *Lecturas: del espacio íntimo al espacio público*, 2001. Qué respalda: identidad, intimidad y lectura en jóvenes. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Salud, materiales sobre salud del adolescente. Qué respalda: el rango de edades usado como referencia. (sugerida, no consultada en esta versión)
+- International Fact-Checking Network, Código de principios. Qué respalda: la identificación de fuentes, el uso de primarias cuando es posible y el contraste de afirmaciones clave con más de una fuente. (oficial, consultada el 2026-12-26) https://ifcncodeofprinciples.poynter.org/the-commitments
+- Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, The Craft of Research, ediciones sucesivas. Qué respalda: la evaluación de la fuente según su uso en el argumento. (sugerida, no consultada en esta versión)
+- Sam Wineburg y Sarah McGrew, trabajos sobre lectura lateral. Qué respalda: el hábito de los verificadores profesionales de salir de la página. (sugerida, no consultada en esta versión)
+- Umberto Eco, Cómo se hace una tesis, edición en español. Qué respalda: el juicio sobre la seriedad de la bibliografía. (sugerida, no consultada en esta versión)
+- Committee on Publication Ethics (COPE), orientaciones sobre integridad editorial. Qué respalda: el tratamiento de correcciones y retractaciones. (sugerida, no consultada en esta versión)
 
 ## Conexiones y siguiente paso
 
-Retomas Motivación y hábito lector y Lectura infantil y desarrollo. Lo que viste sobre plataformas volverá en Wattpad, Substack y publicación por entregas, dentro de la parte de autopublicación, y lo que viste sobre comunidad, en Gustos, identidad y comunidad lectora.
-
-La adolescencia termina, pero la lectura sigue cambiando. La clase siguiente, Lectura adulta y de por vida, recorre cómo el trabajo, los cuidados, la salud, la vista y la memoria modifican cuándo, cómo y qué se lee, y qué decisiones de formato ayudan en cada momento.
+Ya decides cuánto confiar. Lo siguiente es no perder lo que sabes: la clase Gestión de notas y bibliografía propone fichas y códigos para que cada dato conserve su origen y su evaluación. Verificación de datos y cifras aplicará este juicio a los números, y Investigación para no ficción lo usará para pesar posturas enfrentadas.
 
 ---
 
 <div align="center">
 
-**[← Clase 34.05](../../34/05/README.md) · [📘 Bloque 34](../../../partes/34-psicologia-del-lector.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.07 →](../../34/07/README.md)**
+**[← Clase 34.05](../../34/05/README.md) · [📘 Bloque 34](../../../partes/34-investigacion-y-documentacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 34.07 →](../../34/07/README.md)**
 
-[⏮ Bloque 33](../../../partes/33-investigacion-y-documentacion.md) · [Bloque 35 ⏭](../../../partes/35-audiolibro-y-oralidad.md)
+[⏮ Bloque 33](../../../partes/33-ia-aplicada-al-ecosistema-editorial.md) · [Bloque 35 ⏭](../../../partes/35-psicologia-del-lector.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

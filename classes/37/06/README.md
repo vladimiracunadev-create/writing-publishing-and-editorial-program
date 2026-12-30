@@ -1,385 +1,421 @@
 <div align="center">
 
-# 📗 Clase 37.06 — Punto de equilibrio y tirada
+# 📗 Clase 37.06 — Contrato de edición: cláusulas
 
-**Bloque 37 · La editorial como empresa · clase 6 de 24**
+**Bloque 37 · Propiedad intelectual y derechos · clase 6 de 22**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 37.05](../../37/05/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.07 →](../../37/07/README.md)**
+**[← Clase 37.05](../../37/05/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.07 →](../../37/07/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
+**Roles que más usan esta parte:** [Escritor/a fantasma (ghostwriter)](../../../roles/escritor-fantasma.md) · [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Agente literario](../../../roles/agente-literario.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En Costos de producción de un libro separaste los costos fijos de los variables. En Precio de venta y márgenes calculaste cuánto cobra la editorial y cuánto deja cada ejemplar vendido. Hoy unes ambas cosas para responder una pregunta muy concreta: ¿cuántos ejemplares hay que vender para no perder? Necesitas tus tablas `costos.csv` y `reparto.md`.
+Traes de las clases anteriores tres herramientas: sabes qué facultades tiene el autor, quién es titular de cada elemento y qué usos necesitan autorización. El contrato de edición es donde todo eso se convierte en compromisos. Un autor entrega a una editorial la facultad de reproducir y distribuir su obra, y la editorial promete hacerlo y pagar. Cada palabra de ese intercambio importa.
 
-El caso es el mismo ensayo de Editorial Arrayán, «Cuadernos del estero», ficticio. Los datos, inventados y en unidades monetarias (um), son: fijos del título, 3.000; impresión, 2,60 por ejemplar con 500, 2,00 con 1.000 y 1,70 con 2.000; logística de 0,40 por ejemplar vendido; precio de 12, del que la editorial cobra 5,40 en librería; y regalía del 10 % del precio, 1,20.
+El caso conductor es ficticio. Andrés Espinoza, autor de una guía sobre senderismo, recibe de una editorial mediana un contrato de nueve páginas y el mensaje «es el estándar, firma cuando puedas». Lo lee con entusiasmo, llega a la mitad y se pierde. Al final entiende que hay un porcentaje para él, que la editorial «podrá explotar la obra en cualquier medio» y que el plazo figura en un anexo que no le enviaron.
 
-Vas a producir `equilibrio.csv`: una hoja de cálculo con el punto de equilibrio de un título para tres tiradas y un análisis escrito. La hoja alimentará Flujo de caja editorial, porque el equilibrio dice cuánto vender y el flujo dice cuándo llega el dinero.
+Vas a producir `clausulas-comentadas.md`: una lista comentada de las cláusulas de un contrato, con los riesgos y las preguntas para el autor.
+
+No se trata de convertirte en abogado. Se trata de que llegues a la reunión o a la consulta sabiendo qué preguntar. Los ejemplos de ley son de Chile y España; otras legislaciones difieren. Nada de esto es asesoría legal ni un modelo para firmar.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Definir el punto de equilibrio y explicar qué pregunta responde y cuál no.
-2. Calcularlo en unidades y en ingresos, con y sin tirada ya pagada.
-3. Comparar tres tiradas por su equilibrio, su inversión y su riesgo.
-4. Calcular el efecto de cambiar precio, costos, canal o apoyo sobre el equilibrio.
-5. Traducir el equilibrio en un porcentaje de la tirada y en un plazo creíble.
-6. Elegir una tirada con una razón escrita y un criterio de reimpresión.
+1. Explicar qué es un contrato de edición y qué se obliga a hacer cada parte.
+2. Localizar las cláusulas de objeto, derechos, territorio, idioma, plazo y exclusividad.
+3. Leer una cláusula económica: base, porcentaje, anticipo, liquidaciones y reservas por devoluciones.
+4. Identificar obligaciones de entrega, publicación, pruebas, créditos y conservación.
+5. Reconocer causas de terminación y qué pasa después.
+6. Separar lo que la ley fija de lo que las partes negocian.
+7. Formular preguntas y propuestas concretas sobre un contrato.
 
 ## Por qué importa
 
-La intuición dice que, si vendes todo, ganas. No siempre. En el caso del ensayo, imprimir 500 ejemplares y venderlos todos en librería deja una pérdida, porque ni toda la tirada alcanza a cubrir los fijos. Y la intuición contraria, imprimir mucho para que salga barato, es peor: el costo por ejemplar baja en la tabla mientras el dinero invertido sube.
+Un contrato de edición puede durar años y condicionar otros proyectos del autor. Una cláusula de opción puede obligarlo a ofrecer su siguiente libro. Una exclusividad amplia puede impedirle escribir sobre el mismo tema en otra parte. Una base de regalías mal definida puede hacer que un porcentaje alto pague poco.
 
-El punto de equilibrio obliga a mirar el número de lectores que hacen falta, y ese número sí se puede discutir: ¿hay quinientas personas en este circuito?, ¿mil?, ¿cuánto tardarían en comprar? Sirve para elegir la tirada, no solo para predecir.
+Para la editorial importa igual: un contrato claro le permite vender derechos con seguridad y responder a preguntas de imprentas, distribuidores y compradores extranjeros. La vaguedad no favorece a nadie: genera disputas y frena decisiones.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Equilibrio | Ventas donde ingresos igualan costos | Marca el umbral entre perder y ganar |
-| Contribución | Lo que deja cada venta tras sus costos | Es el divisor del cálculo |
-| Tirada pagada | Impresión que se gasta se venda o no | Sube el umbral cuando imprimes más |
-| Margen de seguridad | Distancia entre ventas esperadas y umbral | Muestra cuánto se puede fallar |
-| Plazo | Tiempo en que se venderían esos ejemplares | Afecta caja y almacén |
+| Objeto y derechos | Define qué se cede o licencia | Delimita lo que la editorial puede hacer |
+| Territorio, idioma y plazo | Recortan el alcance en el espacio y el tiempo | Deciden lo que queda libre |
+| Remuneración | Porcentaje, base y anticipo | Determina lo que recibe el autor |
+| Cuentas | Liquidaciones y justificantes | Permiten verificar lo pagado |
+| Obligaciones | Entregar, publicar, difundir | Fijan qué pasa si alguien no cumple |
+| Terminación | Causas y efectos | Permite recuperar derechos |
 
 ## La idea, paso a paso
 
-### Qué es el punto de equilibrio
+### Qué es un contrato de edición
 
-El **punto de equilibrio** es el nivel de ventas en el que los ingresos igualan los costos del título. Por debajo, el libro pierde; por encima, gana. No es una meta ni un pronóstico: es un umbral. Nada asegura que lo alcances; solo dice dónde está.
+En términos simples, el autor permite a un editor reproducir y distribuir su obra a cambio de una compensación, y el editor se obliga a hacerlo por su cuenta y riesgo. La ley española define así el contrato de edición: el autor o sus derechohabientes ceden al editor, mediante compensación económica, el derecho de reproducir su obra y el de distribuirla, y el editor realiza estas operaciones por su cuenta y riesgo en las condiciones pactadas. La chilena habla de que el titular entrega o promete entregar una obra y el editor la publica por su cuenta y beneficio, pagando una remuneración.
 
-Hay que aclarar qué costos se incluyen. Lo habitual en un título es contar los fijos del título, los variables y la regalía. Los costos estructurales de la editorial, como sueldos generales y arriendo, pueden añadirse prorrateados o dejarse para el presupuesto anual. Di cuál usas, porque el umbral cambia mucho.
+La frase «por su cuenta y riesgo» importa. Distingue el contrato de edición de otros arreglos en que el autor paga por imprimir o contrata servicios. Si tú pagas la producción, no es la relación que estas normas tienen en mente, y conviene llamar a las cosas por su nombre. Las plataformas de autopublicación, que viste en Autopublicación y plataformas online, funcionan con sus propios términos.
 
-### La contribución, el divisor de todo
+### La forma: por escrito y con contenido mínimo
 
-Cada ejemplar vendido aporta un ingreso y genera costos que no existirían sin esa venta. La diferencia es la **contribución**: lo que queda para cubrir lo que ya se gastó.
+Muchas leyes exigen que el contrato sea escrito. La española pide forma escrita y enumera datos que debe expresar en todo caso: si la cesión es exclusiva, el ámbito territorial, el número máximo y mínimo de ejemplares, la distribución y los ejemplares reservados a autor, crítica y promoción, la remuneración, el plazo para poner en circulación la única o primera edición, que no puede exceder de dos años desde que el autor entregue la obra en condiciones de reproducirse, y el plazo de entrega del original. Para libros añade la lengua o lenguas, el anticipo en su caso y la modalidad de edición y colección. Si no se dice la lengua, el editor solo puede publicar en el idioma original.
 
-En librería, la editorial cobra 5,40 um. De ahí resta la regalía, 1,20, y la logística, 0,40. La contribución antes de la impresión es 3,80 um. La impresión merece un tratamiento aparte, porque depende de cómo se produzca.
+La chilena exige escritura pública o instrumento privado autorizado ante notario e indica que debe señalar las partes, la obra, el número de ediciones y ejemplares, si hay exclusividad, la remuneración y su forma de pago y lo demás pactado. Las consecuencias de incumplir la forma dependen de cada ley; no las supongas.
 
-### Primera forma: la impresión como costo por venta
+Lo valioso para ti: si tu contrato no dice alguno de estos datos, no lo dejes pasar como detalle. Puede que la ley lo complete de una forma que no esperas, o que el contrato quede expuesto.
 
-Si cada venta paga su propio ejemplar, como ocurre en la impresión bajo demanda o en un cálculo simplificado, se resta también la impresión. Con 2,00 um por ejemplar, la contribución es 3,80 − 2,00 = 1,80. El equilibrio es:
+### El mapa de las cláusulas
 
-> &emsp;equilibrio = costos fijos / contribución por ejemplar = 3.000 / 1,80 ≈ 1.667 ejemplares
+![Cinco capas de un contrato de edición, desde las reglas de la ley que no se pueden pactar hasta los anexos con detalles operativos](../../../assets/diagramas/clases/37-06-1.svg)
 
-Se redondea hacia arriba, porque no se vende una fracción de libro. Esta forma sirve cuando el costo de imprimir crece con cada venta y no hay inventario pagado de antemano.
+El diagrama ordena el contrato en capas, desde lo que la ley impone hasta los anexos operativos. Sostiene una forma de leer: primero compruebas lo que no se puede pactar, luego el alcance, después el dinero, las obligaciones y la salida. Deja de valer como estructura de documento, porque los contratos reales mezclan las materias y repiten conceptos en lugares distintos.
 
-### Segunda forma: la tirada ya pagada
+### Partes, obra y definiciones
 
-En una tirada tradicional, la imprenta se paga completa, se vendan o no los libros. Entonces la impresión pertenece a lo que ya se gastó, junto con los fijos, y cada venta solo resta la regalía y la logística:
+Empieza por quiénes firman. ¿Es la editorial persona jurídica con qué representante? ¿Firma el autor, un heredero, una agencia en su nombre? Si hay coautores, ¿firman todos?
 
-> &emsp;equilibrio = (costos fijos + impresión de toda la tirada) / (neto − regalía − logística)
+Describe la obra: título provisional, tema, extensión aproximada, número de ilustraciones, materiales que entrega el autor. Una descripción vaga permite discutir después si el manuscrito entregado es el prometido.
 
-Para 1.000 ejemplares: (3.000 + 2.000) / 3,80 = 1.316 ejemplares. Es decir, hay que vender más libros de los que existen. El título no puede alcanzar el equilibrio solo por librería.
+Las definiciones son el lugar donde se esconden decisiones. Si «la Obra» incluye ediciones futuras, revisiones, resúmenes y obras derivadas, la palabra hace mucho más de lo que parece.
 
-![Comparación entre el equilibrio con la impresión como costo por venta y el equilibrio con la tirada ya pagada por completo](../../../assets/diagramas/clases/37-06-2.svg)
+### Objeto, derechos y modalidades
 
-La comparación muestra que la misma cifra de costos produce dos umbrales según cuándo se gaste la impresión. Para una tirada pagada, la forma correcta es la segunda. La primera fórmula no deja de ser útil: indica el umbral al que tendería el libro si pudieras reimprimir a pedido sin costo de arranque, algo que casi nunca se cumple del todo.
+Aquí se dice qué puede hacer la editorial. Busca verbos y formatos: impresión en tapa dura y rústica, edición de bolsillo, ebook, audiolibro, extractos, traducción. La ley española limita la cesión a las modalidades previstas y, si no se expresan de modo concreto, a las que se deduzcan necesariamente del contrato. La chilena indica que el contrato de edición solo da al editor el derecho de imprimir, publicar y vender, y que el autor conserva traducción, representación y adaptaciones audiovisuales y sonoras.
 
-### Tres tiradas, tres umbrales
+Estas reglas ayudan, pero no sustituyen una redacción precisa. «Cualquier medio conocido o por conocer» intenta abarcarlo todo; su eficacia depende de la ley. En España, además, la transmisión no alcanza a medios desconocidos al tiempo de la cesión.
 
-Aplica la segunda forma a las tres tiradas:
+**Ejemplo.** «Edición en papel y en formato electrónico en español» es claro. **Contraejemplo.** «Explotación de la obra en todas sus formas» obliga a discutir qué es una forma.
 
-| Tirada | Fijos | Impresión | Total a recuperar | Equilibrio | % de la tirada |
-| --- | --- | --- | --- | --- | --- |
-| 500 | 3.000 | 1.300 | 4.300 | 1.132 | 226 % |
-| 1.000 | 3.000 | 2.000 | 5.000 | 1.316 | 132 % |
-| 2.000 | 3.000 | 3.400 | 6.400 | 1.685 | 84 % |
+### Exclusividad y obras competidoras
 
-Se calcula con contribución de 3,80 um y se redondea hacia arriba. Fíjate en lo que dice la tabla. Con 500 es imposible, porque necesitas vender más del doble de lo impreso. Con 1.000 también. Con 2.000 es posible en el papel, pero exige vender el 84 %, casi 1.700 ejemplares de un ensayo local, y gastar 6.400 um antes de vender el primero.
+La exclusividad significa que solo el editor puede explotar esos derechos, a veces incluso frente al autor. Revisa además las cláusulas de no competencia: prohíben publicar obras similares. Exige que definan «similar», el plazo y el ámbito, porque una redacción amplia puede bloquear a un especialista que escribe siempre sobre su campo.
 
-El resultado sorprende: la tirada que «más sale» no es la que conviene, y la que parece prudente no puede equilibrarse. Ambas cosas indican que el problema está en el precio, los costos, los canales o el apoyo, y no en la tirada.
+La ley española considera nulos los compromisos de no crear obra en el futuro y la cesión del conjunto de obras futuras. No todas las leyes dicen lo mismo, y las cláusulas de opción sobre la siguiente obra, que aparecen más abajo, tienen su propio análisis.
 
-### Equilibrio en ingresos
+### Territorio e idioma
 
-Se puede expresar el umbral en dinero. Es el número de ejemplares multiplicado por el neto que cobra la editorial. En la tirada de 2.000: 1.685 × 5,40 = 9.099 um de ventas netas. Si prefieres en precio al público, 1.685 × 12 = 20.220 um. Las dos cifras describen lo mismo desde lados distintos; di cuál usas, porque se diferencian mucho.
+El **territorio** dice dónde puede vender la editorial. «Mundial» deja menos al autor que «Chile y España». Para ventas en línea, define si alcanza a todos los países donde hay acceso. El **idioma** delimita si puede publicar en otras lenguas. Si no se menciona territorio, la ley española limita la cesión al país donde se realiza. Si el editor quiere más, que lo diga.
 
-![Secuencia de cinco pasos para obtener el punto de equilibrio: separar costos, calcular neto, restar costos por venta, dividir y contrastar con la demanda](../../../assets/diagramas/clases/37-06-1.svg)
+### Plazo
 
-La secuencia resume el método: separar, calcular, restar, dividir y contrastar. El último paso es el que más se omite. Un número de ejemplares no significa nada hasta que lo comparas con lectores posibles y plazos. La secuencia deja de valer si se aplica mecánicamente a un catálogo de encargos, donde el ingreso se pacta y la pregunta es si el precio cubre el costo.
+Define cuándo empieza, cuánto dura y qué pasa al final. Comienzo en la firma, en la entrega o en la publicación produce resultados distintos. La ley española, sin mención del tiempo, limita la cesión a cinco años. Además prevé causas de extinción del contrato de edición, entre ellas el transcurso del plazo pactado, la venta de todos los ejemplares si ese era el destino, diez años desde la cesión cuando la remuneración es a tanto alzado en ciertos casos, y en todo caso quince años desde que el autor puso al editor en condiciones de reproducir la obra.
 
-### Qué mueve el umbral
+**Decisión.** Cuenta el plazo en el calendario: fecha de inicio, fecha de fin, fecha de aviso previo si el contrato se renueva solo.
 
-Hay cuatro palancas, y conviene moverlas de a una para entender su efecto.
+### Entrega y aceptación
 
-**Precio.** Con 15 um, la editorial cobra 6,75 y la regalía es 1,50, así que la contribución es 6,75 − 1,50 − 0,40 = 4,85. Con 1.000 ejemplares: 5.000 / 4,85 = 1.031. Sigue por encima de la tirada. Con 2.000: 6.400 / 4,85 = 1.320. Subir el precio baja el umbral, pero puede bajar las ventas.
+El autor entrega un manuscrito con fecha, formato y materiales. Revisa qué pasa si se retrasa, quién decide si el texto «es aceptable» y con qué criterio. Una cláusula que permite al editor rechazar el manuscrito sin motivos y quedarse con los derechos es desequilibrada. Pide plazo de respuesta, comentarios escritos, posibilidad de corregir y devolución de derechos si no se acepta.
 
-**Costos fijos.** Si recortas 500 um de fijos sin dañar la calidad, el umbral de 1.000 baja de 1.316 a (4.500 / 3,80) = 1.185. Útil, insuficiente.
+### Publicación, pruebas y créditos
 
-**Canal.** Una venta directa en feria deja 12 − 1,20 − 0,40 − 1,00 = 9,40 um, casi dos veces y media la contribución de librería. Cada venta directa sustituye unas 2,5 de librería en términos de contribución.
+¿Cuándo se publica? La ley española fija un máximo de dos años desde la entrega en condiciones de reproducir. La chilena permite dejar sin efecto el contrato si el editor no publica en el plazo pactado o, sin plazo, en un año desde la entrega, conservando el autor lo recibido.
 
-**Apoyo.** Un fondo o una fundación que aporte 2.000 um reduce lo que hay que recuperar. Con 1.000 ejemplares: (5.000 − 2.000) / 3,80 = 790. Ahora sí es alcanzable, al 79 % de la tirada.
+La ley española obliga al editor a someter las pruebas al autor salvo pacto en contrario, a reproducir la obra sin modificaciones no consentidas y a hacer constar el nombre. Verifica quién aprueba portada y título. Muchas editoriales se reservan la decisión final; pide al menos consulta.
 
-### Mezclar canales
+### La remuneración proporcional
 
-En la realidad se vende por varios canales con contribuciones distintas. Para calcular, supón una **mezcla** y usa la contribución media ponderada. Si el 80 % va a librería a 3,80 y el 20 % a venta directa a 9,40, la media es 0,8 × 3,80 + 0,2 × 9,40 = 4,92. Con 1.000 ejemplares: 5.000 / 4,92 = 1.017, apenas por encima de la tirada. Con 70 % y 30 %, la media es 5,48 y el umbral, 913.
+La forma común es un porcentaje, las **regalías**. Un porcentaje no dice nada sin su **base**. ¿Sobre el precio de venta al público sin impuestos? ¿Sobre lo que la editorial cobra de distribuidores (ingresos netos)? ¿Antes o después de descuentos y devoluciones? Diez por ciento del precio al público y diez por ciento de ingresos netos pueden ser cifras muy distintas.
 
-La mezcla es un supuesto y debe escribirse, porque el resultado depende mucho de ella. Si no consigues vender directo el 30 %, el umbral vuelve a subir.
+La ley chilena establece que si la remuneración es una participación sobre las ventas no puede ser inferior al diez por ciento del precio al público de cada ejemplar. La española exige participación proporcional como regla y permite el tanto alzado solo en supuestos concretos, como dificultad de determinar los ingresos, uso accesorio, contribución no esencial o ciertas primeras ediciones, entre ellas diccionarios, prólogos, obras científicas, ilustraciones, traducciones y ediciones populares. Además prevé una acción para pedir revisión si la remuneración resulta manifiestamente desproporcionada respecto de los ingresos.
 
-### El margen de seguridad
+![Comparación entre regalías proporcionales a las ventas y pago único por el uso de la obra](../../../assets/diagramas/clases/37-06-3.svg)
 
-El **margen de seguridad** es la distancia entre las ventas esperadas y el equilibrio. Con apoyo de 2.000 um y tirada de 1.000, el umbral es 790; si el escenario probable es 850, el margen es 60 ejemplares, un 7 %. Es muy estrecho: basta con que una librería devuelva un lote para perder.
+La comparación muestra las dos vías. Sostiene que el pago proporcional pide cuentas verificables y el alzado pide justificación legal en algunos países. Deja de valer si se cree que uno es siempre mejor: un pago único puede convenir para un texto corto con vida breve.
 
-Un margen de seguridad amplio no garantiza nada, pero protege de errores de estimación. Anótalo junto al umbral; dos proyectos con el mismo equilibrio pueden tener riesgos muy distintos según cuánto confíes en sus ventas.
+### Cálculo con un ejemplo
 
-![Cuadrantes que cruzan si el equilibrio es alto o bajo respecto de la tirada con si la demanda esperada lo supera, para decidir qué hacer](../../../assets/diagramas/clases/37-06-3.svg)
+Supón un precio de venta de 20 unidades monetarias sin impuestos, un autor con diez por ciento sobre ese precio y 1.000 ejemplares vendidos: le corresponden 2.000. Con diez por ciento sobre ingresos netos, si la editorial cobra en promedio 10 por ejemplar tras descuentos, le corresponden 1.000. Mismo porcentaje, mitad del dinero. Las cifras son inventadas; lo real es el mecanismo.
 
-La matriz cruza el umbral con la demanda creíble. Muestra la casilla en que la respuesta es cambiar el proyecto: demanda menor y equilibrio alto. No vale como sentencia automática, porque la demanda es incierta y porque un libro puede publicarse como título de misión sabiendo que no llegará al equilibrio, siempre que se sepa cuánto costará.
+### Anticipos y reservas
 
-### El tiempo también cuenta
+El **anticipo** es un pago a cuenta de futuras regalías. Pregunta si es recuperable de regalías futuras, si es reembolsable cuando no se publica y si se distribuye en hitos. Si es por hitos, define qué es cada hito y quién lo certifica.
 
-Vender 850 ejemplares en doce meses es distinto de venderlos en cinco años. El dinero queda inmovilizado, el almacén cuesta y el libro pierde novedad. Junto al umbral conviene poner un **plazo**: cuántos ejemplares esperas vender cada trimestre y cuándo cruzarías el equilibrio.
+Las **reservas por devoluciones** retienen parte de las regalías por si las librerías devuelven libros. Pregunta qué porcentaje, por cuánto tiempo y cuándo se liquida.
 
-Supón un escenario probable de 450 ventas en los primeros seis meses, 250 en los seis siguientes y 150 en el segundo año. Con apoyo y umbral de 790, el título cruza el equilibrio en el segundo año, no en el primero. La editorial debe tener caja para ese periodo.
+### Descuentos especiales y ventas a saldo
 
-### Tirada y riesgo de exceso
+Muchos contratos rebajan el porcentaje en ventas con descuento alto, a clubes, en el extranjero o a saldo. Lee cada supuesto. La ley española impide vender como saldo antes de dos años desde la primera puesta en circulación sin consentimiento del autor y exige notificarle después, con opciones de adquirir o percibir un porcentaje.
 
-Elegir tirada es equilibrar dos riesgos. Imprimir poco puede agotar el libro y obligar a reimprimir con un costo unitario mayor y ventas perdidas en el intervalo. Imprimir mucho inmoviliza dinero, ocupa almacén y deja sobrantes que terminan saldados o destruidos.
+### Cuentas y auditoría
 
-Una regla prudente: imprime lo que esperas vender en un plazo razonable, más un margen, y prevé la reimpresión. La impresión digital en tiradas cortas o bajo demanda permite reponer sin grandes inversiones, a cambio de un costo unitario mayor. El **criterio de reimpresión** se escribe antes: por ejemplo, reimprimir cuando queden menos de dos meses de ventas y las del último trimestre lo justifiquen.
+La editorial debe informar. La española pide liquidación al menos anual cuando la remuneración es proporcional, un certificado anual sobre fabricación, distribución y existencias, y justificantes si el autor los solicita. La chilena exige al menos una vez al año un estado detallado de impresos, vendidos, existentes y destruidos, con lo pagado; si no se rinde cuenta, presume vendida toda la edición.
 
-**Contraejemplo.** Una editorial imprime 3.000 ejemplares para bajar el unitario. Vende 700. El resto ocupa estantes, se salda y el costo por ejemplar vendido termina siendo varias veces el que figuraba en la tabla.
+Negocia frecuencia, formato, fecha límite, derecho a revisar libros contables y quién paga si aparece un error grande.
 
-### El equilibrio de la casa entera
+### Derechos subsidiarios
 
-Un título puede superar su umbral y la editorial seguir en pérdidas, porque sus contribuciones no cubren los gastos estructurales. Para la casa, se suma la contribución de todos los títulos y encargos y se compara con los costos fijos del año. Si la estructura cuesta 24.000 um anuales y cada novedad deja en promedio 1.200 um tras sus fijos, harían falta veinte novedades así solo para sostenerla. Ese número obliga a volver al modelo de negocio: fondo, encargos y venta directa existen porque las novedades solas, muchas veces, no alcanzan.
+Son los usos distintos de la edición principal: traducción, extractos, clubes, audio, adaptación. Define si se ceden, a qué reparto y con qué aprobación del autor. Los verás en Derechos subsidiarios: traducción, audio, adaptación.
 
-### Unidades vendidas, unidades cobradas y devoluciones
+### Garantías y responsabilidad
 
-El umbral se mide en ejemplares **vendidos de verdad**, no en ejemplares enviados. Si colocas 900 libros en librerías y vuelven 150, has vendido 750. Los enviados sirven para planificar el inventario, pero no para cantar victoria.
+El autor suele garantizar autoría, originalidad y que puede ceder. La ley española le impone responder de ello y del ejercicio pacífico. Revisa cláusulas de indemnización: quién paga defensa si alguien reclama, si hay límite de responsabilidad y si se extiende a modificaciones que hizo la editorial. Pide que la garantía no cubra materiales que aportó el editor.
 
-Las devoluciones afectan el cálculo de dos formas. La primera, evidente, es que reducen las ventas. La segunda es que cuestan: transporte de ida y vuelta, manipulación y ejemplares dañados que no vuelven a venderse. Si cada ejemplar devuelto cuesta 0,30 um y esperas que vuelva el 20 % de lo enviado, ese gasto se suma a los costos por venta. En el ensayo, por cada cien ejemplares vendidos hacen falta ciento veinticinco enviados, de los que vuelven veinticinco: 7,50 um adicionales, 0,075 por ejemplar vendido. Parece poco y con márgenes estrechos no lo es.
+### Opción sobre obras futuras
 
-También hay ejemplares que no se venden nunca porque se regalan. Los cuarenta de cortesía y prensa se restan de la tirada antes de comparar el umbral con las existencias: de 1.000 impresos, solo 960 pueden venderse. Si el umbral es 970, es imposible aunque parezca quedar holgura.
+Una opción da a la editorial preferencia para el siguiente libro. Acota: cuál obra (un libro del mismo género, no toda la producción), plazo de respuesta, condiciones (por ejemplo, igualar una oferta) y fin de la opción. Algunas legislaciones limitan estas cláusulas.
 
-### Cuando no hay libro: la impresión digital y los formatos sin tirada
+### Terminación y reversión
 
-En el libro electrónico no hay papel ni almacén. El equilibrio se calcula con los fijos propios de conversión y, si se quiere repartir, con una parte de los de edición, divididos por lo que deja cada venta tras la comisión de la plataforma y la regalía. Sin costo variable físico, el umbral puede parecer muy bajo, y aun así no alcanzarse, porque descubrir el libro entre millones de títulos es el verdadero límite.
+¿Cuándo termina? Incumplimiento, falta de publicación, edición agotada, quiebra, cesión indebida. La ley española permite al autor resolver, entre otros casos, si el editor no publica en plazo, si incumple obligaciones tras requerimiento, si cede sus derechos indebidamente o si la edición está agotada y no reimprime en un año desde que se le pide, entendiéndose agotada cuando quedan menos del cinco por ciento de la tirada y en todo caso menos de cien ejemplares. La chilena permite dejar sin efecto el contrato también si a los cinco años de puesta en venta no se ha vendido más de un veinte por ciento, con obligación del autor de adquirir lo no vendido al precio de costo.
 
-En la impresión bajo demanda, la primera fórmula es la correcta: cada venta paga su ejemplar. El umbral suele ser más alto que en una tirada grande, porque cada ejemplar cuesta más, pero no hay dinero atrapado en existencias. Comparar ambas opciones con la demanda esperada ayuda a elegir: con poca demanda incierta conviene no atar dinero; con demanda firme y alta, la tirada tradicional baja el costo.
+No copies estas cifras a tu contrato como si fueran universales. Úsalas para saber qué preguntar. La siguiente clase se dedica a la reversión.
 
-### Lo que el equilibrio no dice
+### Jurisdicción, ley aplicable y firma
 
-El equilibrio no mide el valor del libro ni el costo del capital, no distingue vender en un mes o en cinco años, y no considera que el dinero invertido podría haberse usado en otro título. Tampoco incluye el riesgo de que el precio tenga que bajar. Úsalo como una luz, no como el único criterio.
+¿Qué ley rige? ¿Dónde se resuelven los conflictos? ¿Hay mediación previa? Un autor local que acepta tribunales de otro continente asume un costo real. La firma digital, el registro y la forma notarial dependen de la ley. En Chile, las transferencias de derechos deben inscribirse en el registro en un plazo de sesenta días. Comprueba qué aplica.
 
-### Equilibrio con un autor que asume parte
+### Revisar antes de firmar, paso a paso
 
-Algunos acuerdos reparten el riesgo: el autor aporta dinero, compra ejemplares o renuncia a cobrar regalía hasta cierto número de ventas. Cada opción cambia la hoja de un modo distinto. Un aporte en dinero actúa como un apoyo: reduce lo que hay que recuperar. Una compra de ejemplares es una venta adelantada, con su propio precio y sus costos. Una regalía diferida sube la contribución de las primeras ventas y la baja después del umbral acordado.
+![Secuencia de seis pasos para revisar un contrato de edición antes de firmarlo, desde la lectura completa hasta el archivo](../../../assets/diagramas/clases/37-06-2.svg)
 
-Supón que el autor del ensayo renuncia a la regalía de los primeros 500 ejemplares. En ese tramo, la contribución sube de 3,80 a 5,00 um, porque ya no se restan 1,20. Con la tirada de 1.000 y sin apoyo, hay que recuperar 5.000: los primeros 500 aportan 2.500 y quedan 2.500, que a 3,80 piden 658 ventas más. El equilibrio pasa a 1.158 ejemplares, todavía más que la tirada. La renuncia ayuda, pero no basta.
+La secuencia recorre la revisión desde la lectura completa hasta el archivo. Se ve que negociar viene después de priorizar, y sostiene una disciplina: no conviene discutir una coma mientras queda abierta la duración de la exclusividad. Deja de valer como protocolo rígido cuando hay urgencias o cuando la ley exige formalidades en un orden propio, por ejemplo una firma ante notario.
 
-Antes de proponer algo así, explica al autor exactamente a qué renuncia y qué ocurre si el libro no alcanza el umbral. Un acuerdo que traslada el riesgo sin informarlo no es una negociación justa, y sus efectos legales dependen del contrato y de la ley aplicable.
+Aplícala con calma. En la primera lectura no corrijas nada; solo entiende. En el mapa, escribe cada obligación como una oración con sujeto: «la editorial debe publicar antes de tal fecha», «el autor debe entregar en tal formato». Las cláusulas que no admiten esa forma, porque no dicen quién debe hacer qué, son justamente las que causan problemas.
 
-### Leer el equilibrio trimestre a trimestre
+### El lenguaje que conviene desconfiar
 
-El umbral acumulado puede ocultar un año difícil. Una tabla por trimestres muestra cuánto falta en cada momento. Con las ventas probables del escenario, el ensayo recibe contribuciones de la siguiente forma, con 3,80 um por ejemplar: 225 ventas en el primer trimestre aportan 855 um; 225 en el segundo, otras 855; 125 en el tercero, 475; 125 en el cuarto, 475; y 150 durante el segundo año, 570. Al cierre del primer año se acumulan 2.660 um. Con apoyo, había que recuperar 3.000, así que faltan 340, que llegan en los primeros meses del segundo año.
+Algunas expresiones suenan razonables y no dicen nada verificable. «En un plazo razonable», «según las prácticas del mercado», «a criterio de la editorial», «cuando las circunstancias lo permitan», «y demás usos conexos». No son ilegítimas, y a veces la ley las completa, pero cada una es un lugar donde dos personas pueden entender cosas distintas de buena fe.
 
-Ese detalle permite planificar la caja y anticipar la conversación con quien financia. Si en el segundo trimestre las ventas reales son la mitad de lo previsto, lo sabrás a tiempo para reforzar la venta directa, pedir presentaciones o ajustar el calendario de la siguiente novedad.
+La técnica para mejorarlas es pedir un número, una fecha, un criterio o un procedimiento. En lugar de «plazo razonable», «treinta días desde la recepción». En lugar de «a criterio de la editorial», «la editorial comunicará por escrito sus razones y el autor podrá corregir en sesenta días». En lugar de «demás usos conexos», una lista.
 
-### Sensibilidad: qué supuesto pesa más
+**Ejemplo.** «La editorial promocionará la obra adecuadamente» se puede convertir en «incluirá la obra en el catálogo del año y enviará ejemplares a los medios de la lista del anexo». Si la editorial no quiere comprometerse, al menos sabrás que no hay compromiso.
 
-No todos los supuestos influyen igual. Cambia cada uno un 10 % y observa cuánto se mueve el umbral. Con la tirada de 1.000 y sin apoyo, subir los fijos de 3.000 a 3.300 lleva el equilibrio de 1.316 a 1.395. Subir la impresión de 2,00 a 2,20 lo lleva a 1.369. Bajar el precio de 12 a 10,80 hace que la editorial cobre 4,86 y la contribución caiga a 3,38, con lo que el umbral sube a 1.480. El precio es la palanca que más pesa en este caso, porque actúa sobre el neto entero.
+**Contraejemplo.** Precisar tanto que la editorial no pueda adaptarse a cambios del mercado. Un contrato rígido en exceso también se incumple.
 
-La sensibilidad indica dónde poner el esfuerzo de verificación. Si el precio es la variable crítica, conviene comprobar comparables y conversar con libreros; si fueran los fijos, habría que pedir presupuestos firmes. Y si un cambio pequeño convierte un proyecto viable en inviable, el proyecto es frágil, aunque la cuenta central parezca cuadrar.
+### Cambios de título, portada y contenido
 
-### Cómo explicar el umbral sin tecnicismos
+El autor suele imaginar su libro con un título y una portada; la editorial suele tener la decisión final. Ninguna postura es abusiva por sí misma, pero conviene aclararlo. ¿Quién decide el título? ¿Se consulta al autor? ¿En qué plazo responde? Sobre el contenido rigen además la integridad y la obligación del editor de no modificar sin consentimiento, según la ley. Una cláusula que permita «adaptar el texto a necesidades comerciales» es una invitación al conflicto: pide que cualquier cambio sustancial requiera conformidad escrita.
 
-Quien decide a veces no quiere una fórmula. Traduce el resultado a una frase con personas, tiempo y consecuencia: «Para no perder dinero con este libro hay que vender unos 790 ejemplares, y creemos que venderemos 850 en año y medio; si vendemos 700, perderemos unas 340 unidades monetarias». La frase permite preguntar de dónde salen los 850 y qué haríamos si fueran 700. Una cifra sola no invita a esas preguntas.
+### Entregas parciales y materiales de terceros
 
-### Cuando el libro no necesita llegar al equilibrio
+En libros ilustrados o técnicos, el autor a menudo debe conseguir imágenes, tablas y permisos. El contrato debe decir quién obtiene cada permiso, quién lo paga, con qué alcance y qué ocurre si uno no se consigue. Pide que los permisos cubran los formatos y territorios del contrato; un permiso solo para papel no sirve si la editorial venderá ebook.
 
-No todo título tiene que recuperar su costo por sí solo. Un libro de misión puede publicarse sabiendo que quedará por debajo del umbral, siempre que se diga de antemano cuánto y quién cubrirá la diferencia. En esos casos el equilibrio sigue siendo útil, porque mide el tamaño del compromiso. Si el ensayo sobre tejedoras exige 1.400 ventas y se esperan 500, la brecha de 900 ejemplares por 3,80 um son 3.420 um que alguien tiene que poner: un fondo, la venta de otros títulos, una institución o la propia casa.
+**Ejemplo.** «El autor entregará los permisos de las figuras con alcance para papel y ebook en los territorios pactados; los costos superiores a un importe acordado se repartirán». **Contraejemplo.** «El autor garantiza que todo está autorizado» sin que nadie haya listado qué requiere autorización.
 
-Escribir esa cifra evita que el compromiso crezca sin que nadie lo decida. También permite reducirlo. La casa puede buscar un apoyo mayor, imprimir menos, vender parte en preventa o cambiar el formato. Cada una de esas opciones se calcula con la misma hoja, y la que se elija queda registrada con su razón. Lo que no conviene es confiar en que las ventas «irán apareciendo» para cubrir una brecha que se conocía desde el principio.
+### Edición revisada y nuevas ediciones
 
-### El equilibrio de un encargo
+En no ficción, los libros envejecen. El contrato puede prever que la editorial pida una nueva edición revisada. Define si es obligatoria para el autor, qué pasa si no puede o no quiere, quién revisa en su lugar, cómo se acredita y cómo se reparten las regalías. La ley española permite al autor introducir modificaciones imprescindibles en las pruebas sin alterar el carácter ni elevar sustancialmente el costo, con posibilidad de fijar en el contrato un máximo de correcciones.
 
-En un encargo, la pregunta se invierte. El ingreso está pactado y los ejemplares no se venden al público. El equilibrio es el precio mínimo que cubre todos los costos, incluida una parte de la estructura y un margen para cambios. Si la memoria municipal cuesta 5.350 um en costos propios y la casa necesita que aporte 1.000 um a la estructura, el precio mínimo es 6.350. Cobrar 6.400 deja 50 de holgura, que una sola ronda extra de correcciones puede consumir. Por eso el contrato debe fijar cuántas rondas de cambios incluye el precio y cuánto cuesta cada ronda adicional.
+### Precios, descuentos y promociones
 
-Las ventas posteriores al público, si las hay, cambian el cálculo, pero no conviene contar con ellas salvo que estén pactadas y sean razonables.
+La editorial fija el precio. El autor puede interesarse por cambios de precio grandes, porque afectan sus ingresos. Revisa las ventas de alto descuento, los paquetes con otros libros y las suscripciones. En una suscripción, donde el lector paga una cuota y accede a muchos libros, ¿cómo se calcula tu parte? Si el contrato no lo dice, pregunta. Los términos de las plataformas cambian, así que conviene una cláusula que obligue a informar cambios y a revisar la forma de reparto.
 
-### Guardar las versiones de la hoja
+### Ejemplares de autor y compra con descuento
 
-Cada vez que cambie un supuesto importante, guarda una copia fechada de la hoja en lugar de sobrescribirla. Así podrás ver cómo se movió el umbral desde la primera ficha hasta la imprenta: quizá empezó en 1.316, bajó a 790 con el apoyo y subió a 1.000 cuando el apoyo se redujo. Esa historia muestra qué decisiones se tomaron, con qué información y cuándo.
+Parece menor. Acuerda cuántos ejemplares gratuitos recibes, cuántos puedes comprar con descuento, si puedes venderlos en tus charlas y cómo cuentan para las regalías. La ley española exige indicar la distribución de ejemplares y los reservados al autor, la crítica y la promoción.
 
-Sirve además para aprender. Al año, compara el umbral previsto, las ventas reales y el plazo en que se cruzó. Si tus libros alcanzan el equilibrio sistemáticamente más tarde de lo estimado, el problema no está en la fórmula sino en la forma de estimar la demanda o la colocación, y conviene corregirlo en las próximas fichas. Si se cruza antes, tal vez estás imprimiendo demasiado poco y perdiendo ventas por falta de ejemplares, algo que también cuesta dinero.
+### Cuando firma una agencia
 
-### Errores de unidad en la hoja
+Muchos autores tienen agente. El agente negocia, cobra a veces las regalías y se queda con una comisión. Revisa su acuerdo aparte: qué obras cubre, cuánto dura, qué pasa con contratos ya firmados al terminar. En el contrato de edición, confirma quién firma y quién recibe el pago, y si un pago a la agencia libera a la editorial.
 
-Un tipo de fallo muy común no es de razonamiento sino de unidades. Se divide una cifra en precio al público por una contribución neta, se mezclan ejemplares vendidos con enviados, o se suman fijos con montos que ya estaban repartidos por unidad. Rotula cada columna con su unidad, como «um», «um por ejemplar» o «ejemplares», y revisa que cada división tenga sentido: dinero entre dinero por ejemplar da ejemplares. Si una fórmula produce algo que no puedes nombrar, probablemente mezclaste dos cosas. Una prueba rápida es calcular a mano el caso de 1.000 ejemplares y comparar con la celda.
+### Contratos con varios autores
 
-Una última costumbre útil es revisar el umbral antes de cada reimpresión y no solo antes de la primera tirada. El precio de la imprenta, el ritmo de ventas y el descuento habrán cambiado, y la cuenta que justificó la primera edición puede no justificar la segunda. Si el número de ventas necesario ya no parece creíble, es mejor saberlo antes de pagar.
+Con coautores, define porcentajes, quién recibe las liquidaciones, cómo se toman decisiones y qué pasa si uno abandona o no entrega. Recuerda que en colaboración pueden necesitarse todos para autorizar usos, como viste en Obra, titularidad y obra por encargo.
+
+### Cesión a terceros de la propia editorial
+
+Una editorial puede fusionarse o vender su catálogo. Revisa si el contrato permite ceder tus derechos a otra empresa sin consultarte. La ley española exige consentimiento del cedente para transmitir una cesión exclusiva, con excepciones por cambio de titularidad o disolución. Pide al menos aviso y, si es posible, derecho a terminar si el nuevo titular no cumple.
+
+### Lo que la ley completa y lo que no
+
+Cuando falta un dato, la ley puede completarlo: el territorio al país de la cesión, el tiempo a cinco años, la lengua al original, en el caso español. No cuentes con que la completa a tu favor ni con que todas lo hagan igual. Además, la existencia de reglas protectoras no sustituye el acuerdo: usar la ley para resolver una disputa toma tiempo y dinero. Un contrato claro evita llegar allí.
+
+### Negociar sin romper la relación
+
+Negociar no es atacar. Presenta las peticiones como preguntas y propuestas, explica la razón y ofrece alternativas. «Me preocupa ceder el audio sin plan de producirlo; ¿podemos dejarlo fuera o poner un plazo de dos años para producirlo, con reversión?» Es más fácil de aceptar que una negativa rotunda.
+
+Prioriza tres asuntos. Si pides quince cambios, la editorial puede responder en bloque. Si pides los tres que más pesan, es más probable que conceda algo. Anota lo que aceptas y lo que se mantiene para saber qué revisar en el próximo contrato.
+
+**Ejemplo.** Un autor acepta el porcentaje propuesto a cambio de una base mejor definida y de la reversión de audio y adaptación. **Contraejemplo.** Exigir el doble de regalías sin conceder nada ni conocer los márgenes, y perder la oportunidad.
+
+### Leer el contrato pensando en lo que puede salir mal
+
+Una manera eficaz de revisar es imaginar escenarios y buscar la cláusula que los resuelve. ¿Qué pasa si el libro se atrasa un año? ¿Y si la editorial deja de operar? ¿Si un lector reclama que una foto es suya? ¿Si aparece una oferta de traducción? ¿Si el autor quiere publicar un artículo con parte del texto? Para cada escenario anota la cláusula, lo que dice y lo que falta. Si no encuentras respuesta, has hallado un hueco.
+
+Este método es más productivo que leer cláusula por cláusula, porque las consecuencias suelen repartirse entre varias. La falta de publicación, por ejemplo, puede tocar el plazo, la terminación, el anticipo y los derechos subsidiarios a la vez.
+
+**Ejemplo.** Ante el escenario «la editorial no paga una liquidación», un contrato puede prever plazo para corregir, interés, derecho a auditar y, si persiste, terminación. Uno que solo diga que se rinden cuentas anualmente deja el resto a la ley.
+
+**Contraejemplo.** Imaginar solo el escenario feliz, en que el libro sale a tiempo, se vende bien y nadie reclama. Ese contrato no necesita cláusulas, pero la realidad casi nunca es así.
+
+### Resumen de una página para tu archivo
+
+Terminada la negociación, escribe una ficha de una página con el título, las partes, la fecha de firma, los derechos cedidos, el territorio, los formatos, el plazo con sus fechas, las condiciones económicas, las fechas de liquidación, los avisos que debes enviar y las causas de terminación. Pon esas fechas en tu calendario. Dentro de tres años no recordarás en qué cláusula estaba el aviso de no renovación, y esa ficha te lo dirá.
+
+Guarda junto a ella la versión firmada, los anexos, las comunicaciones de negociación y, si la ley lo exige, la constancia de inscripción. Quien herede tus derechos o quien gestione tu catálogo agradecerá ese orden.
+
+### Lo que el contrato no puede prometer
+
+Un contrato de edición puede fijar fechas, pagos y formatos, pero no puede prometer éxito. Cuidado con expectativas que nadie escribe y que el autor da por hechas: presencia en librerías, giras, entrevistas, traducciones. Si algo es importante para tu decisión, pídelo por escrito como compromiso concreto. Si la editorial no puede comprometerse, decide sabiendo eso. Al revés, la editorial tampoco debe asumir que el autor promocionará el libro a su costo si no se pactó.
+
+**Ejemplo.** «El autor participará en hasta tres presentaciones; la editorial cubrirá traslados» es una promesa acotada. «El autor apoyará activamente la difusión» no dice cuánto ni quién paga.
+
+### Cuando el autor es la parte débil
+
+No todos los contratos se negocian entre iguales. Un autor novel suele tener menos información y menos alternativas que una editorial. Algunas leyes lo compensan con mínimos y formalidades que no se pueden renunciar, y las asociaciones de autores suelen ofrecer orientación. Úsalas. Preguntar a alguien que ya firmó con esa editorial, pedir unos días para leer y decir con franqueza que consultarás son actos normales. Una editorial seria no debería retirar la oferta por eso; si lo hace, aprendiste algo sobre cómo trabajará contigo después.
+
+La otra cara también importa: el editor que explica sus cláusulas, ofrece un ejemplo de liquidación y responde por escrito genera relaciones que duran. La claridad beneficia a las dos partes y reduce el costo de las disputas.
+
+### Un último control antes de la firma
+
+Antes de firmar, lee el contrato en voz alta a alguien que no lo conozca y pídele que te explique con sus palabras cuánto vas a cobrar y cuándo, qué no podrás hacer y cómo se termina. Si no puede, el texto aún no está claro para ti tampoco. Vuelve a las cláusulas que fallaron y pide una redacción que resista esa prueba sencilla. Es una comprobación barata y suele descubrir dudas que la lectura en silencio deja pasar sin que las notes.
 
 ## Ejemplo guiado
 
-### Caso 1: la hoja del ensayo
+### Caso: el contrato de Andrés
 
-El caso es ficticio. Tomás arma la hoja con celdas separadas para fijos, impresión por tirada, neto, regalía, logística y apoyo. Las fórmulas leen esas celdas.
+Todo el texto es ficticio y no es un modelo.
 
-**Paso 1.** Fijos 3.000. Contribución en librería, 3,80.
+> Cláusula 2: «El Autor cede a la Editorial la explotación de la Obra en cualquier medio».
 
-**Paso 2.** Para 500, 1.000 y 2.000, calcula el total a recuperar: 4.300, 5.000 y 6.400.
+Comentario: verbo amplio, sin modalidades ni territorio. Riesgo: discusión sobre audio, traducción y adaptación; la ley puede restringir o no. Pregunta: ¿qué formatos se usarán? Propuesta: «reproducción y distribución en papel y formato electrónico, en español, en los territorios del anexo».
 
-**Paso 3.** Divide: 1.132, 1.316 y 1.685.
+> Cláusula 5: «El Autor percibirá el 12 % de los ingresos».
 
-**Paso 4.** Compara con el escenario probable de la ficha, 850 ventas. Ninguna tirada alcanza el equilibrio.
+Comentario: falta la base. ¿Netos de qué? Riesgo: recibir menos de lo que cree. Pregunta: ¿se descuentan devoluciones, transporte, comisiones? Propuesta: definir «ingresos netos» con una fórmula y un ejemplo en anexo.
 
-**Paso 5.** Simula un apoyo de 2.000 um: 605, 790 y 1.158. Ahora 1.000 es alcanzable con 790, el 79 %; 500 exige 606, imposible; 2.000 exige 1.158, más que el escenario probable.
+> Cláusula 9: «La Editorial publicará cuando lo estime oportuno».
 
-**Paso 6.** Simula además 20 % de venta directa. La media de contribución es 4,92 y los umbrales, con apoyo, 468, 610 y 895.
+Comentario: sin plazo. Riesgo: la obra envejece sin salir. Propuesta: publicación en un máximo de dieciocho meses desde la aceptación, con reversión si no se cumple.
 
-Antes: «imprimamos 2.000, sale a 1,70». Después: «con 1.000 y el apoyo de 2.000 um, el umbral es 790 si todo va por librería y 610 si vendemos directo el 20 %; las ventas probables son 850». La conclusión de Inés: 1.000 ejemplares, con apoyo confirmado y un plan de venta directa, y criterio de reimpresión.
+| Cláusula | Riesgo | Pregunta | Prioridad |
+| --- | --- | --- | --- |
+| Alcance | Cesión excesiva | ¿Qué formatos? | Alta |
+| Base de regalías | Pago menor | ¿Sobre qué cifra? | Alta |
+| Plazo de publicación | Obra inmovilizada | ¿Cuándo? | Alta |
+| Anexo de plazo | Desconocido | ¿Pueden enviarlo? | Alta |
+| Opción | Bloqueo futuro | ¿Sobre qué obra? | Media |
 
-### Caso 2: el precio que no salva
+El correo de Andrés, antes y después:
 
-Alguien propone subir a 18 um para «resolver el equilibrio». Tomás calcula: la editorial cobra 8,10, la regalía es 1,80, la contribución 8,10 − 1,80 − 0,40 = 5,90. Con 1.000: 5.000 / 5,90 = 848. Numéricamente resuelve. Pero Inés observa que los ensayos comparables están entre 11 y 13 um, y que un 50 % más de precio reduciría las ventas probables de 850 a quizá 500. Con 500 ventas, los ingresos netos son 500 × 8,10 = 4.050 um; menos regalía y logística, 2.950 de contribución frente a 5.000 de costos: pierde 2.050. El cálculo del umbral sin contrastar la demanda habría llevado a una decisión peor.
+> Antes: «Me parece bien, firmo esta semana».
 
-### Caso 3: el libro que se reimprime
-
-El ensayo agota su primera tirada de 1.000 ejemplares en catorce meses y las librerías siguen pidiéndolo. Inés piensa reimprimir. Ahora la hoja cambia: los fijos ya se pagaron, así que solo entran la nueva impresión, la logística y la regalía. Una reimpresión de 500 ejemplares cuesta 2,60 um cada uno, es decir, 1.300 um. Con 3,80 um de contribución por venta en librería, hay que vender 1.300 / 3,80 = 343 ejemplares para recuperar la impresión.
-
-La demanda observada es de unos 20 ejemplares al mes. En diecisiete o dieciocho meses se recuperaría la inversión y quedaría un resto para dos años más de ventas. Inés considera además imprimir 250 bajo demanda o tirada corta a 3,40, que cuesta 850 um y requiere 224 ventas. Gana menos por unidad y arriesga menos. Elige la segunda por el ritmo lento, y anota que revisará el ritmo al llegar a los 150 vendidos.
+> Después: «Gracias. Antes de firmar necesito el anexo de plazos, una definición de ingresos netos y la lista de formatos y territorios. Propongo una fecha límite de publicación. ¿Podemos conversar el martes?».
 
 ## Práctica
 
-### Taller: equilibrio en tres tiradas
+### Taller: cláusulas comentadas
 
-**Materiales.** Tus `costos.csv` y `reparto.md`, una hoja de cálculo y la ficha de viabilidad con sus escenarios.
+**Materiales.** Un contrato ficticio o una plantilla del programa, la ley de tu país, una tabla y dos colores.
 
-**Tiempo.** Unos 90 minutos.
+**Tiempo.** 100 minutos.
 
-1. **Celdas de supuestos (15 min).** Una celda por dato, con etiqueta de origen.
-2. **Contribución (10 min).** Calcula la de librería y la de venta directa.
-3. **Tres tiradas (20 min).** Total a recuperar y equilibrio en unidades, en porcentaje de la tirada y en ventas netas.
-4. **Palancas (20 min).** Cambia precio, fijos, mezcla y apoyo, de a una, y anota el efecto.
-5. **Demanda y plazo (15 min).** Contrasta con los tres escenarios y distribuye las ventas por trimestres.
-6. **Decisión (10 min).** Tirada, razón, margen de seguridad y criterio de reimpresión.
+1. **Lectura completa (20 min).** Sin anotar juicios, solo marcando dónde está cada tema.
+2. **Mapa (20 min).** Fila por cláusula con quién, qué, cuánto, hasta cuándo.
+3. **Huecos (15 min).** Lista de datos que faltan.
+4. **Ley (20 min).** Para cada tema crítico, qué dice tu norma.
+5. **Riesgos y preguntas (15 min).** Prioriza.
+6. **Carta (10 min).** Escribe el correo de negociación.
 
-**Entregables.** `equilibrio.csv` y `equilibrio-analisis.md`, de una página.
+**Entregables.** `clausulas-comentadas.md` y `preguntas-autor.md`.
 
-### Prueba de la hoja
-
-Pon los fijos en cero y comprueba que el equilibrio en la primera forma es cero. Pon un precio muy bajo y observa que la contribución se vuelve negativa: la hoja debe advertirlo y no mostrar un equilibrio negativo como si fuera un resultado.
-
-Comparte el resultado con la persona autora en términos que pueda seguir. Contarle cuántos ejemplares hacen falta y por qué se eligió esa tirada evita que confunda prudencia con falta de fe en su obra, y abre la posibilidad de que ayude a encontrar lectores donde la casa no llega.
-
-Repite esta comprobación cada vez que cambie la mezcla de canales, porque un peso mayor de la venta directa o de las librerías mueve el umbral aunque los precios sigan iguales.
+Si puedes, trabaja en pareja: una persona hace de autor y otra de editorial. Quien representa a la editorial debe explicar la razón comercial de cada cláusula, y quien representa al autor, la razón de cada petición. Se descubre así qué peticiones son baratas de conceder y cuáles tocan el núcleo del negocio. Anota al final dos puntos en los que cambiaste de opinión.
 
 ## Ejercicios
 
-### 1. El umbral básico
+### 1. Base de regalías
 
-Fijos 4.000, contribución 5 um. ¿Cuántos ejemplares?
+Calcula lo que recibe un autor con 8 % de precio y con 15 % de ingresos netos, si el precio es 20, el neto 9 y las ventas 500.
 
-**Criterio:** con unidades y redondeo. **Solución comentada:** 800.
+**Criterio:** muestra la cuenta. **Solución:** 8 % de 20 es 1,6 por ejemplar, 800; 15 % de 9 es 1,35, 675. Cifras inventadas.
 
-### 2. Tirada pagada
+### 2. Vaguedades
 
-Fijos 2.500, tirada 800 a 2,50 um, contribución antes de impresión 4,50. ¿Se puede equilibrar?
+Reescribe tres frases vagas con verbos, cifras o fechas.
 
-**Criterio:** muestra el total. **Solución comentada:** 2.500 + 2.000 = 4.500; 4.500 / 4,50 = 1.000. No, pide 1.000 ventas y solo hay 800.
+**Criterio:** quien lee puede verificar el cumplimiento. **Pista:** evita «en su momento», «razonable» sin criterio.
 
-### 3. Mezcla
+### 3. Opción
 
-Contribución 4 en librería y 10 en directo, 75 % y 25 %, a recuperar 6.600. Calcula el umbral.
+Redacta una cláusula de opción acotada.
 
-**Criterio:** media ponderada primero. **Solución comentada:** 0,75 × 4 + 0,25 × 10 = 5,5; 6.600 / 5,5 = 1.200.
+**Criterio:** obra, plazo, condiciones y fin. **Pista:** define qué pasa si la editorial no responde.
 
-### 4. Apoyo necesario
+### 4. Terminación
 
-A recuperar 5.000, contribución 3,80, ventas probables 850. ¿Qué apoyo mínimo necesitas para llegar al equilibrio?
+Para tres incumplimientos, escribe aviso, plazo para corregir y efecto.
 
-**Criterio:** despeja. **Solución comentada:** 850 × 3,80 = 3.230; 5.000 − 3.230 = 1.770 um.
+**Criterio:** los tres efectos son distintos y claros. **Pista:** separa falta de pago de falta de publicación.
 
-### 5. Redactar la decisión
+### 5. Garantía equilibrada
 
-Escribe en cinco líneas la elección de tirada del ensayo para alguien que no lee hojas de cálculo.
+Reescribe una garantía que responsabiliza al autor de todo.
 
-**Criterio:** dice cuántos hay que vender, en cuánto tiempo y qué pasa si no. **Pista:** evita «margen de seguridad» sin explicarlo.
+**Criterio:** excluye lo aportado o alterado por la editorial. **Pista:** menciona quién conduce la defensa.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Creer que vender todo es ganar | No se suman fijos e impresión | Comparar equilibrio con la tirada |
-| Usar el costo unitario como contribución | Se mezclan fijos repartidos | Restar solo costos por venta |
-| Precio alto que «resuelve» | No se mira la demanda | Contrastar escenarios de venta |
-| Ignorar la mezcla de canales | Se usa el mejor canal | Escribir la mezcla como supuesto |
-| Umbral sin plazo | Se piensa que da igual cuándo | Distribuir las ventas por periodo |
-| Tirada sin criterio de reimpresión | Se decide una sola vez | Definir cuándo y cuánto reponer |
+| Firmar sin anexos | Prisa | No firmar sin el documento completo |
+| Mirar solo el porcentaje | Ignorar la base | Pedir fórmula y ejemplo |
+| Aceptar «todo medio» | Confiar en el «estándar» | Listar formatos |
+| No fijar plazo de publicación | Optimismo | Fecha y consecuencia |
+| Opción sin límite | No leer el futuro | Acotar obra y tiempo |
+| Copiar un modelo de otro país | Creer que es universal | Adaptar y consultar |
 
-El primero es el más grave porque la hoja de cálculo puede dar números ordenados y falsos. Si el equilibrio supera la tirada, no hay demanda que lo arregle: hay que cambiar el proyecto antes de imprimir.
+El más caro es el tercero, porque la editorial controla formatos que quizá nunca explotará. El más fácil de evitar es el primero.
 
 ## Autoevaluación
 
-**1. ¿Qué pregunta responde el punto de equilibrio?**
+**1. ¿Qué define un contrato de edición?**
 
 <details><summary>Respuesta</summary>
 
-Cuántas ventas hacen que los ingresos igualen los costos. No dice si se lograrán ni en cuánto tiempo.
+La autorización de reproducir y distribuir a cambio de una compensación, con el editor asumiendo por su cuenta y riesgo la publicación.
 
 </details>
 
-**2. ¿Cuándo usar la fórmula con la impresión en el divisor?**
+**2. ¿Qué datos exige la ley española para libros además de los generales?**
 
 <details><summary>Respuesta</summary>
 
-Cuando cada venta paga su propio ejemplar, como en impresión bajo demanda. Con tirada pagada, la impresión va en lo que hay que recuperar.
+Lengua o lenguas, anticipo en su caso y modalidad de edición y colección.
 
 </details>
 
-**3. Un equilibrio de 132 % de la tirada, ¿qué significa?**
+**3. ¿Por qué el porcentaje no basta?**
 
 <details><summary>Respuesta</summary>
 
-Que ni vendiendo todo se cubren los costos. Hay que cambiar precio, costos, canales, tirada o apoyo, o no publicar.
+Porque depende de la base: precio al público o ingresos netos dan resultados muy distintos.
 
 </details>
 
-**4. ¿Por qué subir el precio puede no ayudar?**
+**4. ¿Qué es un anticipo?**
 
 <details><summary>Respuesta</summary>
 
-Porque reduce el umbral pero puede reducir aún más las ventas. Hay que contrastar ambos efectos.
+Un pago a cuenta de regalías futuras, cuyas condiciones de recuperación y devolución deben pactarse.
 
 </details>
 
-**5. ¿Qué es el margen de seguridad?**
+**5. ¿Cuándo se entiende agotada una edición en la ley española a efectos de resolución?**
 
 <details><summary>Respuesta</summary>
 
-La distancia entre ventas esperadas y equilibrio; muestra cuánto puedes fallar antes de perder.
+Cuando quedan sin vender menos del cinco por ciento del total y en todo caso menos de cien.
 
 </details>
 
-**6. ¿Qué dato falta en un equilibrio sin plazo?**
+**6. ¿Qué preguntarías sobre una opción?**
 
 <details><summary>Respuesta</summary>
 
-Cuándo se alcanzaría, que afecta la caja, el almacén y la vigencia del libro.
+Sobre qué obra, por cuánto tiempo, en qué condiciones y qué pasa si no responden.
 
 </details>
 
-**7. ¿Por qué una casa puede perder con todos sus libros en equilibrio?**
+**7. ¿Basta copiar el mínimo legal chileno del diez por ciento a otro país?**
 
 <details><summary>Respuesta</summary>
 
-Porque el equilibrio de título no cubre necesariamente la estructura. Las contribuciones sumadas deben superar los gastos fijos anuales.
-
-</details>
-
-**8. ¿Qué es un criterio de reimpresión?**
-
-<details><summary>Respuesta</summary>
-
-Una regla escrita de cuándo y cuánto reponer, según existencias y ritmo de ventas.
+No; es una regla de esa ley para participación sobre ventas y no es universal.
 
 </details>
 
@@ -387,73 +423,70 @@ Una regla escrita de cuándo y cuánto reponer, según existencias y ritmo de ve
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Punto de equilibrio | break-even point | Ventas en que ingresos igualan costos. |
-| Contribución | contribution margin | Lo que deja cada venta para cubrir lo ya gastado. |
-| Tirada | print run | Ejemplares impresos de una vez. |
-| Margen de seguridad | margin of safety | Distancia entre ventas previstas y equilibrio. |
-| Mezcla de canales | channel mix | Proporción de ventas en cada canal. |
-| Reimpresión | reprint | Nueva tirada de un título ya publicado. |
-| Sobrante | overstock | Ejemplares que exceden la demanda. |
-| Criterio de reimpresión | reorder rule | Regla escrita para reponer existencias. |
+| Contrato de edición | publishing agreement | Acuerdo por el que se autoriza publicar y vender a cambio de remuneración. |
+| Regalías | royalties | Participación proporcional en ventas o ingresos. |
+| Anticipo | advance | Pago a cuenta de regalías futuras. |
+| Ingresos netos | net receipts | Lo que recibe la editorial tras descuentos definidos. |
+| Reserva por devoluciones | reserve against returns | Retención por posibles devoluciones. |
+| Liquidación | royalty statement | Cuenta periódica de ventas y pagos. |
+| Opción | option clause | Preferencia sobre una obra futura. |
+| Saldo | remaindering | Venta de ejemplares sobrantes a precio reducido. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `equilibrio.csv` con análisis: punto de equilibrio de un título para tres tiradas.
+El artefacto es `clausulas-comentadas.md`: lista comentada de cláusulas de un contrato con riesgos y preguntas para el autor.
 
 Lista de verificación:
 
-- Los supuestos están en celdas separadas y con origen.
-- Se calculan unidades, porcentaje de tirada y ventas netas.
-- Se distingue tirada pagada de costo por venta.
-- Hay al menos tres palancas analizadas de a una.
-- La decisión incluye tirada, razón, plazo y reimpresión.
+- Cubre objeto, derechos, territorio, idioma, plazo, dinero, obligaciones y terminación.
+- Cada cláusula tiene riesgo y pregunta.
+- Se distingue lo legal de lo negociable con artículo y fecha.
+- Se priorizan riesgos.
+- Hay propuesta de redacción para los altos.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Cálculo | Fórmula mal aplicada | Correcto en tres tiradas | Además, mezcla y apoyo |
-| Análisis | Solo números | Explica la elección | Contrasta con demanda y plazo |
-| Robustez | Sin variaciones | Cambia supuestos | Identifica el supuesto que más pesa |
+| Cobertura | Faltan temas | Completa | Incluye anexos y definiciones |
+| Análisis | Repite la cláusula | Explica efecto | Con escenario concreto |
+| Propuesta | No hay | Alternativas | Priorizada y negociable |
 
 ## Límites
 
-El punto de equilibrio es un modelo lineal: supone precios y contribuciones constantes, y en la realidad hay descuentos variables, costos escalonados y devoluciones. No incorpora el valor del dinero en el tiempo ni impuestos a las ganancias, que dependen de la jurisdicción; no es asesoría contable ni fiscal.
+No cubre contratos de ilustración, traducción ni audio en detalle, ni el derecho de la competencia o de consumo. Las cifras legales citadas son de las normas consultadas y pueden cambiar. La interpretación judicial puede diferir de la lectura literal.
 
-Las cifras son inventadas. Los costos de impresión, los descuentos y el comportamiento del lector varían por país y momento, por lo que cada hoja debe usar datos fechados. Si usas una inteligencia artificial para construir fórmulas, verifica cada una con un caso calculado a mano.
+No pidas a una inteligencia artificial que «revise» tu contrato como si fuera abogado; puede inventar cláusulas y leyes. Úsala, si quieres, para resumir y verificar después, y no le subas documentos con datos personales o confidenciales sin permiso. Para accesibilidad, usa encabezados claros. Para ética, un contrato claro respeta al colaborador.
 
-Sobre sostenibilidad y ética: destruir sobrantes tiene un costo ambiental que conviene considerar al fijar la tirada, y no debe inducirse al autor a comprar ejemplares para «completar» el equilibrio sin informarle con claridad.
+Nada de esto es asesoría legal. Antes de firmar, consulta a un abogado o a una asociación de autores o editores.
 
-### ¿Debo incluir mis sueldos en el equilibrio del título?
+### ¿Puedo negociar un contrato «estándar»?
 
-Si quieres saber si el libro paga su parte de la estructura, sí, con un prorrateo escrito. Si solo quieres saber si cubre lo propio, no, pero entonces revisa el equilibrio de la casa aparte.
+Casi siempre se puede pedir cambios; que te digan que es estándar no lo vuelve inamovible.
 
-### ¿Cómo sé si mi demanda estimada es creíble?
+### ¿Y si ya firmé?
 
-Compara con lo que has vendido antes de títulos parecidos, pregunta a quienes venden cuántos esperan colocar y observa la respuesta de una preventa. Ninguna de esas señales es segura, pero juntas ayudan a descartar cifras que solo existen en la hoja. Si tu historia propia es corta, usa escenarios amplios y elige tiradas que puedas corregir con una reimpresión.
-
-### ¿Qué hago cuando las ventas van por debajo del umbral?
-
-Primero, mira el ritmo y la causa probable: si el libro no está en las librerías, el problema es de colocación; si está y no se mueve, puede ser de comunicación o de precio. Después decide con fecha qué probarás y cuándo volverás a mirar. Bajar el precio es la última opción y debe calcularse; puede convertir una pérdida pequeña en una grande si la contribución se vuelve casi nula.
+Lee las cláusulas de modificación y terminación y consulta. Los acuerdos se pueden renegociar por escrito.
 
 ## Fuentes
 
-- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: el análisis costo-volumen-utilidad y el margen de contribución (sugerida, no consultada en esta versión).
-- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la relación entre tirada, costos y riesgo en la edición (sugerida, no consultada en esta versión).
-- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la incertidumbre de ventas y las devoluciones en el sector (sugerida, no consultada en esta versión).
-- IFRS Foundation, NIC 2 Inventarios, https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/. Qué respalda: que el inventario se mide al menor entre costo y valor neto realizable, lo que importa cuando sobran ejemplares (oficial, consultada el 2026-12-26).
+- España, Real Decreto Legislativo 1/1996, artículos 43, 46, 47, 58 a 70. Qué respalda: alcance de las cesiones, remuneración, contrato de edición, obligaciones, saldos, resolución y extinción (oficial, consultada el 2026-12-26).
+- Chile, Ley N.º 17.336, artículos 48 a 52 y 73, texto en WIPO Lex. Qué respalda: forma, contenido, alcance, regalías, cuentas, terminación e inscripción (oficial, consultada el 2026-12-26).
+- CERLALC, materiales sobre contratos editoriales en Iberoamérica. Qué respalda: prácticas contractuales regionales (sugerida, no consultada en esta versión).
+- Lynette Owen, *Selling Rights*, Routledge. Qué respalda: práctica internacional de contratos y derechos (sugerida, no consultada en esta versión).
+- Asociaciones de autores y editores de tu país, modelos comentados. Qué respalda: cláusulas habituales, que deben adaptarse (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Esta clase junta Costos de producción de un libro y Precio de venta y márgenes, y se conecta con la ficha de Selección de títulos y análisis de viabilidad. La tirada y los sobrantes vuelven en Gestión de inventario y devoluciones, y las ventas directas que reducen el umbral se relacionan con lo que verás en la venta y la distribución.
+Este análisis alimenta Contratos modelo y negociación y Proyecto: matriz de derechos de un título. Los créditos y la integridad se apoyan en Derechos morales y patrimoniales.
 
-El siguiente paso es Flujo de caja editorial. Ya sabes cuántos libros hacen falta; ahora verás cuándo entra y sale el dinero, por qué una editorial puede ganar en el papel y no poder pagar la imprenta, y cómo detectar los meses de tensión antes de que lleguen.
+El siguiente paso es Cesión, licencia y reversión de derechos, donde mirarás a fondo la diferencia entre transferir y autorizar y cómo se recuperan los derechos. Lleva las cláusulas de alcance y terminación marcadas.
 
 ---
 
 <div align="center">
 
-**[← Clase 37.05](../../37/05/README.md) · [📘 Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.07 →](../../37/07/README.md)**
+**[← Clase 37.05](../../37/05/README.md) · [📘 Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 37.07 →](../../37/07/README.md)**
 
-[⏮ Bloque 36](../../../partes/36-propiedad-intelectual-y-derechos.md) · [Bloque 38 ⏭](../../../partes/38-direccion-y-gerencia-editorial.md)
+[⏮ Bloque 36](../../../partes/36-audiolibro-y-oralidad.md) · [Bloque 38 ⏭](../../../partes/38-la-editorial-como-empresa.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

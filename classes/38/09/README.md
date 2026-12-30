@@ -1,401 +1,425 @@
 <div align="center">
 
-# 📗 Clase 38.09 — Negociación con autores, agentes y distribuidores
+# 📗 Clase 38.09 — Presupuesto anual
 
-**Bloque 38 · Dirección y gerencia editorial · clase 9 de 22**
+**Bloque 38 · La editorial como empresa · clase 9 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.08](../../38/08/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.10 →](../../38/10/README.md)**
+**[← Clase 38.08](../../38/08/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.10 →](../../38/10/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En la clase anterior planificaste la relación con autores clave: contactos, compromisos y riesgos. Tarde o temprano esa relación pasa por una negociación, y lo mismo ocurre con agentes que representan obras y con distribuidores que las llevan a librerías. También conoces las liquidaciones, los anticipos y la estructura de costos de un libro, que son el material con que se negocia.
+Ya tienes el plan editorial, las fichas de viabilidad, los costos, los precios, el punto de equilibrio y la proyección de caja. El presupuesto junta todo eso en un solo documento que responde una pregunta: si hacemos lo que pensamos hacer este año, ¿cuánto entrará, cuánto saldrá y qué quedará? Necesitas tus archivos `plan-editorial.md`, `costos.csv` y `caja.csv`.
 
-El caso es Puerto Aldaba, editorial inventada. Una agente, Carla Ibáñez, ofrece un ensayo de una autora con seguidores y pide un anticipo alto, inventado, de doce mil unidades monetarias. La distribuidora, además, propone subir su descuento. Inés Barahona, gerente, quiere el libro y necesita distribución. Si negocia solo cifras, o cede demasiado o rompe. Todo el caso es ficticio y los porcentajes no son referencias de mercado.
+El caso es Editorial Arrayán, ficticia. Recuerda sus cifras inventadas, en unidades monetarias (um): ingresos esperados de 78.000 entre librerías, venta directa, encargos, derechos y fondos; seis novedades propias con 3.000 de preparación y 2.000 de impresión cada una; encargos con 11.000 de costos; regalías por 6.000; logística, 3.600; estructura, 24.000.
 
-El artefacto es `preparacion-negociacion.md`: intereses, alternativas, límites y concesiones previstas.
-
-Las prácticas de agentes y distribuidores varían por país. Los acuerdos se formalizan por escrito y con revisión profesional; esta clase no es asesoría legal.
+Vas a producir `presupuesto.csv` y `presupuesto-supuestos.md`: un presupuesto anual por título y por mes, con supuestos escritos y una reserva de contingencia.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir posiciones de intereses en una negociación editorial.
-2. Construir tu mejor alternativa sin acuerdo y estimar la de la otra parte.
-3. Fijar un límite de reserva compatible con caja y estrategia.
-4. Diseñar opciones que repartan el riesgo en lugar de discutir una sola cifra.
-5. Planificar concesiones condicionadas y en orden.
-6. Conducir una conversación con preguntas, pausas y resúmenes.
-7. Cerrar por escrito los acuerdos y revisar lo que requiere asesoría.
+1. Construir un presupuesto desde los títulos hacia arriba, no desde una meta.
+2. Separar ingresos, costos directos, estructura y reserva.
+3. Distribuir las cifras por mes y conectarlas con la caja.
+4. Justificar una reserva de contingencia y decidir cuándo usarla.
+5. Revisar cada trimestre lo previsto contra lo real y explicar desviaciones.
+6. Recalcular cuando cambia un supuesto sin forzar las cifras hacia la meta.
 
 ## Por qué importa
 
-Una negociación mal preparada se decide por presión: quien tiene prisa cede, quien se siente atacado endurece. En una editorial, una cifra aceptada sin cálculo puede comprometer la caja de un año, y un derecho cedido sin pensar puede perderse por mucho tiempo.
+Sin presupuesto, las decisiones se toman una a una y nadie sabe si caben juntas. Se aprueba la imprenta de un libro, luego una feria, después un anticipo, y en septiembre no hay dinero. Con presupuesto, cada decisión se compara con lo previsto: ¿cabe?, ¿qué desplaza?
 
-Además, se negocia con personas con quienes habrá que seguir trabajando. Ganar una vez dañando la relación puede costar más que ceder. El objetivo es un acuerdo que ambas partes puedan sostener.
+El presupuesto también es una herramienta de conversación. Permite explicar a quien financia, a quien colabora o a un socio por qué se hará cierta cantidad de libros y no más, y qué pasa si las ventas bajan.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Intereses | Razones detrás de las exigencias | Abren soluciones |
-| Alternativa | Lo que harás sin acuerdo | Da poder y claridad |
-| Límite | Peor acuerdo aceptable | Protege caja y estrategia |
-| Opciones | Varios paquetes | Evitan discutir una sola cifra |
-| Concesiones | Cesiones condicionadas | Mantienen reciprocidad |
-| Escrito | Términos claros | Evita recuerdos distintos |
+| De abajo arriba | Se suma título por título | Las cifras tienen origen |
+| Costos directos | Existen solo si hay ese proyecto | Muestran qué aporta cada uno |
+| Estructura | Se paga igual | Debe cubrirse con la suma de contribuciones |
+| Reserva | Cantidad apartada | Absorbe lo que no se pudo prever |
+| Revisión | Comparación periódica | Convierte el plan en aprendizaje |
 
 ## La idea, paso a paso
 
-![Secuencia de cinco pasos de preparación: intereses, alternativa, límite, opciones de acuerdo y concesiones previstas](../../../assets/diagramas/clases/38-09-1.svg)
+### Qué es un presupuesto
 
-La secuencia de la figura ordena el trabajo previo que recorreremos en las próximas secciones: primero se entiende qué se necesita, después qué pasa sin acuerdo, y solo al final qué se cederá. No es rígida: al hablar descubrirás intereses que te obligarán a volver atrás y rehacer los paquetes. Lo que no conviene es saltarse el límite y decidirlo en la mesa.
+Un **presupuesto** es la traducción del plan a cifras para un periodo: qué se espera ingresar y gastar, por qué y cuándo. No es una predicción exacta ni una promesa. Es una hipótesis ordenada, con supuestos visibles, contra la que se mide lo que ocurre.
 
-### Qué es negociar
+Conviene distinguirlo de dos documentos cercanos. La **proyección de caja** muestra cuándo se mueve el dinero. El **estado de resultados** muestra lo que de hecho ocurrió en el periodo según la contabilidad. El presupuesto se prepara antes y se compara con ambos.
 
-**Negociar** es comunicarse para llegar a un acuerdo entre partes con intereses en parte comunes y en parte distintos, cuando cada una puede decir que no. No es convencer a la fuerza ni pedir un favor. Si una parte no puede negarse, no hay negociación real y conviene recordarlo cuando hay desigualdad de poder.
+### De abajo hacia arriba
 
-En edición aparecen tres escenarios típicos: con un autor, donde importa la relación y la asimetría de conocimiento; con un agente, que conoce el mercado y negocia a menudo; con un distribuidor o una cadena, donde la escala puede estar del otro lado.
+Hay dos formas de presupuestar. **De arriba abajo** parte de una meta: queremos ingresar 100.000. **De abajo arriba** parte de los proyectos: este libro venderá tanto, este encargo paga tanto, y se suma. La primera puede ser útil para fijar ambición; la segunda es la que dice si hay algo que la sostenga.
 
-### Repartir y crear
+![Secuencia para construir el presupuesto: plan editorial, ingresos y costos por título, encargos, estructura, reserva y comprobación](../../../assets/diagramas/clases/38-09-1.svg)
 
-Conviene distinguir dos tipos de trabajo dentro de una misma negociación. **Repartir** es dividir algo fijo: cada unidad de anticipo que sube para una parte la paga la otra. **Crear** es encontrar diferencias de prioridad que permiten que ambas queden mejor que con la primera propuesta: a la autora le importa cobrar pronto y a la casa le importa no pagar antes de ver texto; un calendario de pagos ligado a entregas sirve a las dos.
+La secuencia muestra que el presupuesto empieza en el plan y termina en una comprobación. Si no cuadra, se vuelve al plan y se cambian títulos, fechas o gastos, no se infla el ingreso. Deja de valer en partidas sin proyecto, como los gastos generales, que se estiman a partir del historial o de contratos.
 
-Se crea valor donde las partes valoran distinto el tiempo, el riesgo, los formatos o las garantías. Por eso preguntar antes de proponer importa. Aun así, después de crear hay que repartir, y ahí cada una defiende lo suyo con firmeza y cortesía. Quien cree que todo puede ser ganancia para ambos tiende a ceder en lo repartible; quien cree que nada lo es, deja sobre la mesa mejoras que no costaban nada.
+### Ingresos por fuente y por título
 
-Para detectar dónde crear, haz una lista de variables y marca junto a cada una cuánto te importa y cuánto supones que importa al otro. Las diferencias grandes señalan intercambios posibles.
+Cada línea de ingresos lleva tres cosas: el monto, el supuesto y el origen. Los ingresos de librería se calculan como ejemplares vendidos netos de devoluciones por neto por ejemplar. Los de venta directa, por ejemplares por precio. Los encargos, por contrato o propuesta. Los derechos, por licencias conocidas y una parte muy prudente de las posibles. Los fondos, solo los adjudicados como seguros y los postulados marcados aparte.
 
-### Posiciones e intereses
+Para Arrayán: librerías 30.000, venta directa 10.000, encargos 26.000, derechos 3.000 y fondos 9.000. Total, 78.000. Anota que 9.000 de fondos y parte de los 26.000 de encargos todavía no están firmados. Si separas ingresos **seguros** (contratos firmados), **probables** (historial o propuestas avanzadas) y **posibles**, verás cuánto del presupuesto depende de cosas que aún no ocurrieron.
 
-La **posición** es lo que alguien pide. El **interés** es por qué lo pide. La agente pide doce mil: quizá la autora necesita ingresos mientras escribe, o quiere una señal de que la casa promoverá el libro, o la agencia compara con otra oferta. Cada interés admite respuestas distintas.
+### Costos directos por título
 
-![Comparación entre discutir posiciones, que son cifras o exigencias, y explorar intereses, que son las razones que las sostienen](../../../assets/diagramas/clases/38-09-2.svg)
+Los **costos directos** existen solo porque existe ese proyecto: preparación, impresión, logística, regalías. Para cada novedad, 3.000 de preparación y 2.000 de impresión. En el año, seis novedades suman 18.000 y 12.000.
 
-La comparación muestra por qué regatear cifras cierra puertas. Explorar intereses no significa aceptar lo que la otra parte dice sin verificar, ni que siempre exista una solución que satisfaga a ambos. Hay conflictos puramente distributivos, como cuánto se paga, y conviene reconocerlo.
+Las regalías, 6.000, y la logística, 3.600, se reparten por título según ventas. Los costos de encargos, 11.000, van a cada encargo. Si sumas los directos, 30.000 de títulos, 11.000 de encargos, 6.000 de regalías y 3.600 de logística, obtienes 50.600.
 
-Para descubrir intereses, pregunta: «¿qué hace importante ese monto?», «¿qué les preocupa de nuestra oferta?», «¿qué tendría que pasar para que funcionara?». Escucha sin preparar la réplica mientras la otra persona habla.
+La diferencia entre ingresos y costos directos, 27.400 um, es la **contribución** total: lo que queda para sostener la estructura y la reserva.
 
-### Los intereses que no se declaran
+### Estructura
 
-No todos los intereses se dicen. Un agente puede necesitar cerrar antes de una feria para mostrar actividad a su cliente. Un distribuidor puede buscar tu catálogo para completar un pedido grande con una cadena. Un autor puede querer, sobre todo, que su libro se trate con respeto después de una mala experiencia anterior. Algunos de esos motivos son legítimos aunque incómodos de decir.
+Los **costos de estructura** se pagan aunque no salga ningún libro: sueldos, arriendo, servicios, contabilidad, herramientas. En Arrayán, 24.000 al año, 2.000 al mes. Conviene presupuestarlos por concepto, con los contratos vigentes y los aumentos previsibles. No olvides el tiempo de la dirección que no está pagado: si Inés cobra menos de lo que trabaja, anótalo como costo invisible que sostiene el proyecto.
 
-Puedes acercarte con hipótesis ofrecidas como pregunta: «a veces pesa el calendario de ferias, ¿es el caso?». Si la respuesta es no, no insistas. Tampoco conviertas tu hipótesis en certeza al preparar el siguiente paquete. Anótala como supuesto y diseña opciones que sirvan aunque resulte falso.
+27.400 − 24.000 = 3.400 um. Es el resultado esperado antes de la reserva.
 
-Tus propios intereses también tienen capas. Además de conseguir el libro, quizá quieres abrir una relación con la agencia o demostrar al directorio que puedes competir. Escríbelos, porque el deseo de quedar bien es uno de los que más empuja a romper el límite.
+### La reserva de contingencia
 
-### Tu alternativa sin acuerdo
+La **reserva de contingencia** es una cantidad apartada para lo que no se pudo prever: una imprenta más cara, una ventaja que no llega, una devolución mayor. No es un colchón para cubrir errores de planificación evidentes, ni una partida que se gasta porque está ahí.
 
-Fisher, Ury y Patton popularizaron la idea de la mejor alternativa a un acuerdo negociado: lo que harás si no llegas a un trato. Si no tienes el libro, ¿qué publicas en ese hueco? Si no firmas con la distribuidora, ¿con quién distribuyes, a qué costo y en qué plazo?
+Para Arrayán, 3.000 um. Con ella, el resultado previsto baja a 400. Es un margen muy estrecho: cualquiera de los ingresos no firmados que falte lo convierte en pérdida. Ese es un hallazgo, y el presupuesto sirve para verlo.
 
-Una alternativa vaga debilita. «Buscaremos otro» no vale. «Tenemos dos ensayos en propuesta, uno de ellos con lectura aprobada» sí. Mejorar tu alternativa antes de negociar suele servir más que cualquier táctica.
+¿Cuánto reservar? No hay porcentaje universal. Puedes partir de la experiencia, medir cuánto se desviaron los costos en años anteriores o sumar los riesgos identificados por probabilidad y efecto. Justifica la cifra y fija quién autoriza su uso.
 
-Estima también la alternativa de la otra parte, sin darla por segura. Si la agente tiene otra oferta, pregunta el plazo, no presumas su monto.
+### Distribuir por mes
 
-### Mejorar la alternativa antes de hablar
+El presupuesto anual no basta. Cada línea se sitúa en el mes en que ocurre el gasto o el ingreso, no necesariamente en que se paga. La caja hace el segundo movimiento. Si el presupuesto dice que se vende en noviembre y la distribuidora paga en febrero, el resultado y la caja discrepan, y eso es correcto.
 
-La alternativa no se encuentra, se construye. Antes de la conversación con Carla, Inés puede pedir a la editora del ensayo sobre agua que confirme fechas, dejar otra propuesta a punto para comité y revisar si el hueco del año admite una reimpresión de fondo en lugar de una novedad. Cada acción reduce la dependencia de este libro.
+Arrayán concentra preparación e impresión entre febrero y octubre y los ingresos, al final del año. El presupuesto mensual muestra que la contribución se genera tarde y que la estructura corre pareja: el primer semestre aporta menos de lo que consume.
 
-Con un distribuidor es lo mismo. Si tu único canal es uno, cualquier condición que ponga te obliga. Pide presupuestos a otros dos, pregunta plazos de alta del catálogo, qué datos entregan y cómo retiran existencias. Aunque no cambies, sabrás cuánto costaría y cuánto tardarías, y eso cambia tu forma de escuchar.
+### Presupuesto por título
 
-Ten cuidado con las alternativas imaginarias. Si nadie ha leído la otra propuesta y el comité no la aprobó, no es una alternativa sino una esperanza. Escribe cada una con su estado real y la probabilidad de que se cumpla a tiempo.
+Cada título tiene su ficha de presupuesto: ingresos previstos, costos directos, contribución y peso en la estructura. Así puedes ver qué libros aportan, cuáles se sostienen por apoyo y cuáles restan. Un título con contribución negativa no es necesariamente malo si es de misión y está decidido, pero debe aparecer como tal.
 
-### El límite de reserva
+**Ejemplo.** «Cuadernos del estero»: ingresos, 850 ejemplares netos a 5,40 = 4.590, más apoyo de 2.000, total 6.590. Costos: 3.000 de preparación, 2.000 de impresión, 850 × 1,20 = 1.020 de regalías y 340 de logística, total 6.360. Contribución: 230 um. Se sostiene por el apoyo.
 
-El **límite de reserva** es el peor acuerdo que aún aceptarías. Se calcula antes, fuera de la mesa. Sale de la alternativa, de la economía del libro y de la estrategia.
+### Costos que se repiten cada año sin mirar
 
-Con cifras inventadas: si el escenario prudente genera regalías de siete mil a tu porcentaje, un anticipo de doce mil implica que cinco mil quizá no se recuperen nunca. Si tu tope de apuesta lo permite y el libro es central, puedes decidir asumirlo, pero escríbelo como riesgo. Si no, el límite es nueve mil. El límite no se anuncia. Se revisa si cambia la información, no porque la otra persona insista.
+La estructura tiende a crecer por acumulación. Una herramienta que se suscribió para un proyecto sigue cobrando, un servicio se renueva solo, un espacio se mantiene por costumbre. Una vez al año conviene revisar cada gasto fijo y preguntar si sigue siendo necesario, si hay una alternativa o si conviene renegociar. No es recortar por recortar: es comprobar que cada gasto tiene una función.
 
-Define además límites no monetarios: derechos que no cederás, plazos que no puedes cumplir, exclusividades, obligaciones de promoción.
+También conviene distinguir los gastos que construyen capacidad, como formar a una persona o mejorar los archivos de producción, de los que solo mantienen. Los primeros pueden no dar resultado este año y aun así ser decisiones sensatas. Anótalos aparte para poder defenderlos.
 
-### Calcular el riesgo de un anticipo
+### El presupuesto y la tentación de cumplir la meta
 
-El anticipo suele compensarse con las regalías futuras, de modo que el riesgo de la casa es la parte que las ventas no alcancen a cubrir. Para estimarlo, necesitas precio de venta o ingreso neto por ejemplar, porcentaje pactado y ventas en tres escenarios. Todo lo siguiente es inventado.
+Cuando el total no cuadra, la forma más fácil de arreglarlo es subir las ventas esperadas. Cuesta nada en la hoja y mucho después.
 
-Supón regalía de dos unidades por ejemplar neto. Con dos mil quinientos ejemplares se generan cinco mil; con cuatro mil, ocho mil; con seis mil, doce mil. Un anticipo de doce mil solo se recupera por completo en el escenario favorable. En el prudente quedan siete mil sin compensar, y en el medio, cuatro mil. Un anticipo de ocho mil se recupera en el medio y deja tres mil en el prudente.
+![Comparación entre ajustar el plan cuando la realidad cambia y modificar cifras para que coincidan con una meta deseada](../../../assets/diagramas/clases/38-09-3.svg)
 
-El anticipo no es la única pérdida posible: el libro tiene costos propios de edición, diseño, impresión y promoción. Súmalos al pensar en el tope. Y recuerda la caja: aunque el libro se recupere, el dinero sale al firmar y vuelve meses o años después.
+La comparación opone dos reacciones ante el mismo número. Ajustar cambia el plan; maquillar cambia la esperanza. La diferencia se comprueba preguntando qué ocurrió en la realidad que justifique la nueva cifra. Deja de valer cuando de verdad aparece información nueva, como un pedido firmado, que justifica subirla.
 
-### El margen de acuerdo
+Para resistir la tentación, escribe los supuestos antes del total y no toques un supuesto sin anotar la razón. Que otra persona revise los supuestos sin ver el resultado final ayuda.
 
-Hay acuerdo posible cuando los límites de las partes se solapan. Si tu máximo es nueve mil y su mínimo es diez mil, con solo dinero no hay trato. Puede haberlo al añadir otras variables que la otra parte valora y a ti te cuestan poco.
+### Revisión trimestral
 
-![Cuatro capas de un acuerdo editorial: precio visible, reparto de riesgo, alcance de derechos y condiciones de ejecución](../../../assets/diagramas/clases/38-09-3.svg)
+El presupuesto se revisa cada trimestre. No se reescribe de cero: se compara, se explica y se decide.
 
-Las capas recuerdan que el precio visible es solo una parte. Un anticipo menor puede compensarse con un porcentaje que sube tras cierto número de ventas; un porcentaje mayor, con menos territorios. La figura no sugiere que cada capa se cambie por otra sin límite: algunas condiciones tienen efectos legales que requieren asesoría.
+![Ciclo trimestral: comparar previsto y real, explicar desviaciones, decidir, actualizar la proyección y volver a comparar](../../../assets/diagramas/clases/38-09-2.svg)
 
-### Cuando no hay zona de acuerdo
+El ciclo muestra cuatro pasos que se repiten. Lo central es explicar antes de decidir: una desviación puede ser error de estimación, cambio de plan o azar, y cada una pide una respuesta distinta. El ciclo deja de ser suficiente ante una crisis, que exige revisar fuera de calendario.
 
-A veces, tras explorar, los límites no se solapan. Forzar el acuerdo moviendo tu límite sería convertir un análisis en un adorno. Las salidas honradas son tres: añadir variables que cambien el valor para la otra parte, proponer un proyecto distinto que sí quepa, como una edición menor en tirada o en formatos, o retirarse.
+Conviene conservar el **presupuesto original** sin tocar y crear una **proyección actualizada**. Comparar el original con la realidad enseña a estimar; comparar la proyección con la realidad ayuda a decidir lo que queda del año.
 
-Retirarse no es fracasar. Un libro con un anticipo que no puedes sostener puede encontrar una casa que sí pueda, y la autora queda mejor servida. Si lo explicas sin descalificar a nadie, es probable que la agencia vuelva con otro proyecto. Apunta la razón del no en tu registro: servirá para discutir con el directorio si el tope de apuesta está donde debe.
+### Desviaciones
 
-### Opciones que reparten el riesgo
+Una **desviación** es la diferencia entre lo previsto y lo ocurrido. Se expresa en dinero y, si ayuda, en porcentaje, y se interpreta según importe y causa. Fija de antemano qué desviación merece conversación, por ejemplo más del 10 % o de 500 um en una línea. Sin un umbral, todo parece igualmente urgente o nada lo parece.
 
-Antes de la reunión, prepara tres paquetes que te parezcan aceptables. Por ejemplo, con cifras ficticias: paquete A, anticipo de nueve mil y regalía escalonada; paquete B, anticipo de siete mil en dos pagos, porcentaje mayor desde cierto umbral y compromiso de promoción definido; paquete C, anticipo de ocho mil con derechos de audio excluidos.
+**Ejemplo.** Las ventas del segundo trimestre por librería fueron 5.000 cuando se esperaban 5.000: sin desviación. La venta directa fue 1.300 frente a 1.900: −600, 32 %. Causa: se canceló una feria. Decisión: sumar dos presentaciones y bajar el supuesto del tercer trimestre.
 
-Presentar opciones invita a comparar y revela prioridades: si la agente se inclina por B, el interés es el ingreso futuro y la señal; si por A, la liquidez presente. Verifica que cada paquete sea cumplible. No ofrezcas promoción que comercial no ha aceptado.
+### Si una novedad vende menos
 
-### Paquetes equivalentes
+El presupuesto es la herramienta para recalcular. Si la novedad de abril vende 400 en lugar de 700, con 5,40 de neto y descontando regalías y logística, se pierden 300 × 3,80 = 1.140 um de contribución. ¿Cuánto queda para la siguiente? Con la reserva de 3.000, el colchón se reduce a 1.860. Decidir si bajar la tirada siguiente, posponer o buscar apoyo es la discusión que el presupuesto permite a tiempo.
 
-Presentar varios paquetes que para ti valen lo mismo tiene una ventaja: cuando la otra parte elige, te dice qué prefiere sin que hayas preguntado. La condición es que sean equivalentes de verdad. Para comprobarlo, calcula el costo esperado de cada uno en los tres escenarios y compara también la caja que comprometen y en qué mes.
+### Presupuesto de una casa nueva o sin historial
 
-Si uno de los paquetes es claramente mejor para ti, la otra parte lo notará y dejarás de informarte. Y no ofrezcas paquetes que no puedas cumplir solo para que el que quieres parezca razonable. Las propuestas señuelo desgastan la confianza cuando se descubren.
+Sin años anteriores, casi todo es supuesto. Usa cotizaciones reales para costos, escenarios amplios para ventas y una reserva mayor. Marca cada cifra con su grado de certeza. El primer año sirve sobre todo para aprender; el presupuesto del segundo debe apoyarse en lo que ocurrió.
 
-### Concesiones
+### Escribir un supuesto que se pueda comprobar
 
-Planifica las **concesiones**: qué cederás, en qué orden y a cambio de qué. Usa la forma condicional: «podemos subir a nueve mil si el pago se divide en firma y entrega». Cede pasos pequeños y cada vez menores; un salto grande enseña que había mucho más. No cedas solo para rellenar un silencio.
+Un supuesto útil nombra la cantidad, su origen y cómo se sabrá si fue cierto. «Se venderán bien los libros» no es un supuesto; «el ensayo venderá 850 ejemplares en doce meses, 650 por librerías y 200 directos, según las ventas del título comparable de la casa» sí lo es. Al cabo de tres meses puedes contar cuántos van y preguntar si el ritmo permite llegar.
 
-Clasifica tus variables por costo para ti y valor para el otro. Lo que te cuesta poco y vale mucho se ofrece primero: un informe trimestral de ventas, ejemplares de autor, participación en la presentación de la colección. Lo caro se guarda.
+Conviene anotar para cada uno un grado de confianza y lo que ocurre si falla. Algunos pesan mucho y otros casi nada. El precio de imprenta de una cotización vigente es bastante firme; la fecha en que un cliente institucional apruebe un presupuesto lo es mucho menos, aunque se repita cada año. Ordena los supuestos por efecto y revisa con más frecuencia los primeros.
 
-### Derechos: negociar el alcance con cuidado
+No escondas supuestos dentro de las fórmulas. Si una celda multiplica por 0,8 sin decir que es el porcentaje vendido, nadie sabrá cambiarlo y el presupuesto dejará de ser discutible.
 
-Buena parte de la negociación editorial trata de qué se cede: formatos, lenguas, territorios, duración, exclusividad y qué pasa si no se explota. Pedir todo «por si acaso» tiene un costo, porque quien cede pide más por ello o desconfía, y porque unos derechos que la casa no puede explotar se quedan dormidos y complican la relación.
+### Ingresos que dependen de otros
 
-Pregunta para cada derecho: ¿tenemos plan, capacidad y contactos para usarlo en un plazo razonable? Si la respuesta es no, puede convenir excluirlo o pactar que vuelva al titular si no se ha explotado en cierto tiempo. Si la respuesta es sí, escribe qué se hará y cómo se reparten los ingresos de licencias a terceros. Las consecuencias de cada cláusula dependen del texto y de la ley aplicable, y deben revisarse con asesoría.
+Algunos ingresos dependen de decisiones ajenas. Un encargo depende del presupuesto de la institución y de sus autoridades. Un fondo depende de la evaluación de una comisión. Una venta de derechos depende de que otra editorial quiera el libro. No son menos reales, pero su calendario y probabilidad son distintos.
 
-### Criterios objetivos
+Para estos casos, muestra dos cifras: con el ingreso y sin él. Si el resultado cambia de signo, escribe qué harás si no llega y en qué fecha límite lo sabrás. En Arrayán, la respuesta del fondo llega a fines de marzo; antes de esa fecha no se firma la traducción. Un presupuesto honesto marca estas puertas y no deja que un gasto dependiente avance sin ellas.
 
-Cuando discrepen en lo que es justo, busca referencias que ambas puedan aceptar: costos verificables, condiciones de contratos propios anteriores, prácticas documentadas de la industria en tu país. No inventes un «estándar del mercado». Si la otra parte cita una cifra, pregunta de dónde sale.
+### Costos variables y el volumen
 
-### Plazos y urgencias ajenas
+Las regalías y la logística cambian con las ventas. Si presupuestas 6.000 um de regalías con 850 ejemplares del ensayo y 700 de otros títulos, y las ventas bajan, las regalías bajan también, pero no los fijos de título. Por eso una caída de ventas no reduce los costos en la misma proporción: la contribución cae más rápido que los ingresos.
 
-Cuando la otra parte fija un plazo, pregunta por su motivo. Si hay una razón externa, como una fecha de cierre de catálogo, se puede planificar. Si no la hay, pide el tiempo que necesitas para verificar costos y consultar a quien deba aprobar. Es legítimo decir: «no puedo confirmar antes del viernes; si antes necesitan respuesta, será no».
+Calcula el presupuesto en tres volúmenes. Con el 80 % de las ventas por librería, Arrayán pierde 6.000 um de ingresos, ahorra quizá 700 en regalías y logística y ve su resultado caer unos 5.300 um: de 400 a −4.900. Esa cuenta dice cuánto margen real hay. La reserva de 3.000 no cubre una caída de ese tamaño, y por eso la casa necesita otras medidas, como posponer una novedad o aumentar encargos.
 
-Tus propios plazos también informan a la otra parte. Si necesitas el libro para una feria, no lo anuncies como urgencia antes de tener el acuerdo. Planifica el calendario para no negociar con el reloj en contra.
+### Estructura: los costos que nadie presupuesta
 
-### La conversación
+Algunas partidas faltan en los presupuestos de primera vez. La renovación de equipos cada cierto número de años. Las licencias de programas. El seguro. La asesoría contable y legal. La formación. Las vacaciones y los reemplazos. Los impuestos y contribuciones sobre las remuneraciones. Las ferias cuya inscripción se paga con meses de antelación.
 
-Abre explicando por qué te interesa el acuerdo. Haz preguntas antes de propuestas. Resume lo entendido: «entiendo que para ustedes pesa la liquidez al inicio». Usa pausas. Si la tensión sube, separa las personas del problema: se puede discrepar sobre un porcentaje sin cuestionar la buena fe. Pide tiempo cuando lo necesites: «lo reviso con finanzas y respondo el jueves».
+Una técnica sencilla es revisar los extractos del año anterior y buscar todo lo que se pagó una sola vez y volverá. Otra es preguntar a quien lleva la contabilidad qué pagos no se ven en la operación diaria. Lo que aparezca en la revisión y no estaba, anótalo con su monto y mes.
 
-El anclaje, la primera cifra, influye en lo que sigue. Si das la primera, que sea ambiciosa y justificable. Si la recibes y es extrema, no contraofertes a partir de ella; vuelve a tus criterios.
+### El presupuesto como acuerdo de equipo
 
-### Preguntas, silencios y resúmenes
+Si solo una persona conoce las cifras, el presupuesto se convierte en una autorización para decir que no sin explicar. Cuando el equipo participa, entiende por qué hay seis libros y no nueve, qué decisiones dependen de un fondo y qué pasa con la reserva. Eso no significa que todo se vote; significa que las restricciones son visibles.
 
-Las preguntas abiertas, como «¿qué necesitan para que esto funcione?», sacan más información que las cerradas. Las de seguimiento, como «¿puede explicarme cómo afecta ese plazo?», muestran que escuchas y permiten corregir malentendidos. Evita las preguntas que ya traen la respuesta y los interrogatorios seguidos.
+Acuerda también quién puede autorizar qué. Por ejemplo, un cambio de imprenta dentro del monto previsto lo decide producción; un gasto que excede la línea en más de un umbral requiere a la dirección; el uso de la reserva, una razón escrita. Esos límites pequeños evitan la sorpresa de diciembre.
 
-El silencio después de una propuesta incomoda, y muchas personas lo llenan rebajando su propia oferta. Deja que la otra parte responda. Resume con sus palabras antes de replicar; si el resumen es correcto, se sentirán escuchadas y si no, sabrás qué no entendiste.
+### Cómo presentar el presupuesto a un financista
 
-Si la conversación es por escrito, las mismas reglas valen con más cuidado: relee antes de enviar, no escribas con enojo, evita que un tono seco parezca una ruptura, y recuerda que lo escrito se reenvía.
+Quien pone dinero quiere entender cuatro cosas: qué se hará, cuánto cuesta, de dónde viene el dinero y qué riesgos hay. Presenta una página con el resumen, la tabla y los supuestos principales, y detalle aparte. No ocultes la dependencia de ingresos sin firma: dila y explica el plan de respaldo. Un financista que descubre un riesgo que no se le contó confía menos que uno que lo ve escrito.
 
-### Negociar dentro de la propia casa
+No uses cifras que no puedas defender. Si te piden que las proyecciones «se vean mejor», muestra el escenario optimista rotulado como tal, al lado del probable y del prudente, y no reemplaces uno por otro.
 
-Antes de cerrar con alguien de fuera, la gerencia suele tener que negociar adentro: con comercial sobre lo que puede prometer, con finanzas sobre la caja, con el directorio sobre una excepción al tope. Se preparan igual, con intereses y alternativas. A comercial puede preocuparle que se le exija una campaña sin recursos; a finanzas, un pago concentrado en un mes débil.
+### El cierre del año
 
-Lleva la propuesta con sus efectos sobre cada área y pide objeciones antes de ofrecer nada. Si la respuesta interna es no, no la traslades como si fuera una táctica de la otra parte: di simplemente que no puedes. Y cuando el directorio autorice una excepción, escribe su alcance, para que un permiso concreto no se convierta en costumbre.
+Al terminar el año, compara el presupuesto original con lo que ocurrió, línea por línea, y escribe tres cosas que aprendiste. Las cifras de ese cierre serán la base del año siguiente: horas reales por libro, tasa real de devoluciones, costo real de impresión por tirada, proporción de ingresos que efectivamente llegó de lo probable. Con dos o tres años de registros, tus supuestos dejan de ser conjeturas generales y pasan a ser datos propios.
 
-### Negociar con distribuidores
+No uses el cierre para buscar culpables. Si una persona teme explicar una desviación, la ocultará, y la siguiente estimación será peor. Pide la causa con curiosidad y decide qué cambiar.
 
-Con distribuidores pesan descuento, plazo de pago, devoluciones, cobertura geográfica, exclusividad, fletes, datos de ventas y condiciones de salida. Una mejora de un punto en descuento puede valer menos que un peor plazo de devolución. Calcula cada variable sobre tus ventas reales, con escenario prudente.
+### Presupuesto por proyecto y presupuesto de caja juntos
 
-Las condiciones de la competencia tienen límites legales; no acuerdes precios con competidores ni compartas información sensible que la normativa de competencia prohíba. Consulta.
+Coloca en la misma hoja, en pestañas separadas, el presupuesto por título y la proyección de caja. Enlaza las fórmulas para que un cambio de fecha de publicación mueva la preparación, la imprenta y los cobros. Cuando las dos están desconectadas, alguien actualiza una y olvida la otra, y el presupuesto dice que hay resultado mientras la caja no tiene fondos en septiembre.
 
-### La preparación en equipo
+### Presupuesto y decisiones durante el año
 
-Cuando negocian varias personas de la casa, deben repartirse los papeles antes: quién habla, quién toma notas, quién puede confirmar cifras. Nada daña más una posición que dos colegas que se contradicen delante de la otra parte o que uno ofrece lo que el otro reservaba. Acuerden una señal para pedir una pausa.
+El presupuesto no termina cuando se aprueba. Cada propuesta nueva se compara con él. Llega una invitación a una feria en otra región: ¿está prevista?, ¿cuánto cuesta en total, incluidos transporte, estadía y ejemplares?, ¿qué ventas la justificarían?, ¿de qué línea sale si no estaba? Responder esas preguntas en la hoja evita que la suma de pequeñas aprobaciones gaste la reserva sin que nadie lo decidiera.
 
-Comercial, finanzas y producción aportan datos que la gerencia no tiene. El margen de maniobra se decide antes, con ellos, y con la aprobación de quien tenga el umbral. Si durante la conversación surge algo fuera de ese margen, no se improvisa: se anota y se vuelve con respuesta.
+Una regla útil es que toda decisión no presupuestada tenga una contrapartida: algo que se deja de hacer, un ingreso adicional que se puede documentar o un uso autorizado de la reserva con su razón. No significa que la casa no pueda cambiar de idea. Significa que el cambio se ve.
 
-### Calcular lo que cuesta cada variable
+### El costo del dinero
 
-Con un distribuidor, pon cada condición en la misma unidad antes de compararlas. El descuento reduce el ingreso por ejemplar. El plazo de pago decide cuántos meses financias las ventas. La tasa y el plazo de devoluciones determinan cuánto del envío puede volver. Los fletes, el almacenaje y los cargos por retiro son costos que no siempre aparecen en la primera propuesta.
+Si la casa financia parte del año con un préstamo o una línea de crédito, los intereses y comisiones son un gasto que debe figurar. En la hoja de Arrayán, con la línea supuesta de la clase de flujo de caja, los 400 um de intereses y comisiones por año reducirían el resultado previsto de 400 a cero. No es un detalle: muestra que el financiamiento del valle de septiembre consume todo el margen.
 
-Ejemplo ficticio: sobre cien mil de ventas a precio de tapa, la oferta A tiene cuarenta y cinco por ciento de descuento, pago a noventa días y devoluciones de hasta doce meses. La oferta B, cuarenta y ocho por ciento, pago a sesenta días y devoluciones de hasta seis. B deja tres mil menos en ingreso bruto, pero adelanta un mes de cobros y acorta la incertidumbre. Cuál conviene depende de la caja, de la tasa histórica de devoluciones y del costo de cambiar. La tabla no decide: hace visible qué se intercambia.
+Esa cuenta orienta decisiones. Puede convenir pedir cuotas a la imprenta, adelantar un cobro o posponer un título si cuesta menos que el interés. También puede convenir aceptar el interés si el proyecto lo paga con holgura. La comparación solo es posible si el costo aparece en el presupuesto y no escondido en la cuenta bancaria.
 
-Pide además cómo se medirá lo prometido. Un compromiso de mayor cobertura sin indicador ni informe es una frase. Acuerda qué datos llegarán, con qué frecuencia y qué ocurre si no llegan.
+### Lo que no cabe en una línea
 
-### Negociar con desigualdad de poder
+Algunas cosas importantes no tienen precio fácil. La relación con una librería que acepta presentar a una autora, el aprendizaje de un corrector nuevo, el tiempo de Inés para leer manuscritos sin urgencia. No las inventes como ingresos, pero tampoco las borres. Si el presupuesto elimina por completo el tiempo de lectura porque no factura, la casa deja de tener materia para los años siguientes.
 
-Si negocias con un autor sin agente, tienes más información. No la aproveches para que firme algo que no entiende. Explica las cláusulas, da tiempo y sugiere revisión independiente. Si la desigualdad es a la inversa, con una cadena grande, tu alternativa y tus límites son tu protección, y a veces la mejor respuesta es no firmar.
+Puedes anotarlas como compromisos no monetarios, con horas. Así, cuando alguien proponga sumar un encargo, se verá que no solo entra dinero: también salen las horas que se habían reservado para otra cosa.
 
-### Tácticas que conviene reconocer
+### Cómo explicar el resultado sin asustar ni tranquilizar de más
 
-Algunas presiones son frecuentes: el plazo que aparece de pronto, la supuesta oferta rival sin detalle, la petición de un último pequeño extra cuando todo parecía acordado, el «mi jefe no lo aprobará» después de cerrar. No todas son engaño; a veces reflejan restricciones reales. La respuesta útil es la misma en ambos casos: pide el motivo, verifica lo que puedas, vuelve a tus criterios y toma tiempo.
+Un resultado previsto de 400 um sobre 78.000 es un margen de medio punto porcentual. Dicho así puede parecer alarmante; dicho como «cerramos en positivo» suena tranquilo. Ninguna de las dos frases basta. Di ambas cosas: el plan cierra en positivo con los supuestos actuales, y depende de fondos y un encargo sin firmar, de modo que una sola falla lo lleva a pérdida. Añade la medida que tienes preparada y la fecha en que sabrás si la necesitas.
 
-No respondas con trucos propios. Mentir sobre una alternativa inexistente puede tener consecuencias legales según el país y destruye la relación cuando se descubre. Puedes callar tu límite sin mentir. La franqueza selectiva y la falsedad son cosas distintas.
+Esa franqueza cuesta un poco la primera vez y ahorra mucho después. Las personas que toman decisiones contigo pueden aportar ideas si ven la fragilidad; no pueden ayudar si se enteran en noviembre.
 
-### Cerrar y documentar
+### Señales de que el presupuesto no sirve
 
-Al final, resume los puntos acordados y pendientes por escrito, con la advertencia de que la formalización está sujeta a contrato y revisión. Cuida las palabras: según la ley, un correo puede obligar. Verifica quién tiene autoridad para firmar. Registra las concesiones hechas y por qué, para la próxima vez.
+Un presupuesto que nadie consulta, que se actualiza una vez al año, que siempre se cumple exactamente o que nunca se cumple merece atención. El que se cumple exacto puede estar ajustado a posteriori. El que nunca se cumple tiene supuestos mal fundados. El que nadie abre quizá es demasiado complejo: simplifica hasta que las personas que toman decisiones puedan leerlo en cinco minutos.
 
-### Después de firmar
+### El presupuesto de un título de misión
 
-El acuerdo empieza cuando se firma. Entrega a quien ejecutará un resumen de las obligaciones: qué pagos en qué fechas, qué informes, qué acciones de promoción, qué plazos de entrega, qué fechas de vencimiento o de reversión. Sin ese traspaso, las promesas negociadas quedan en la memoria de quien negoció.
+Cuando un título no cubre sus costos, el presupuesto debe decirlo con su propia línea y no diluirlo en el total. Escribe cuánto se espera perder, qué lo compensa y quién lo aprobó. Si el ensayo sobre tejedoras exige 3.000 um de apoyo que aún no está, el presupuesto debe mostrar dos versiones, con fondo y sin fondo, y la regla para seguir adelante.
 
-Revisa a los seis meses si lo pactado se cumple por ambas partes. Si algo no funciona, abre la conversación pronto y documenta cualquier cambio por escrito. Compara también tu preparación con lo ocurrido: qué interés no viste, qué variable resultó importante, si el límite fue prudente.
+Esa transparencia protege al proyecto. Cuando los números se ajustan, lo primero que se cancela suele ser lo que no tiene voz en la hoja. Un título de misión escrito, con su costo y su justificación, se puede defender con argumentos; uno escondido se sacrifica sin discusión o, peor, sigue gastando sin que nadie sepa cuánto.
 
-### Aprender de cada negociación
+### Ajustar por cambios de precios
 
-Guarda, junto a la hoja de preparación, una nota breve escrita el mismo día: qué se acordó, qué concediste y a cambio de qué, qué información de la otra parte resultó distinta de tu hipótesis y qué harías antes la próxima vez. Con varias notas aparecen patrones, como ceder siempre en plazos de pago o subestimar el tiempo de producción prometido.
+Durante el año pueden subir el papel, la energía, los honorarios o el tipo de cambio. El presupuesto original no se corrige retroactivamente, pero la proyección actualizada sí. Cuando una cotización vence, pide otra y anota la diferencia en la línea correspondiente. Si el aumento es general, evalúa si requiere cambiar precio de venta, tirada o calendario, y con qué efecto en las ventas.
 
-Ese registro es información sensible. Limita quién lo lee, no anotes juicios personales sobre la contraparte y separa lo que consta de lo que interpretaste. Sirve para que la casa negocie mejor aunque cambien las personas, no para alimentar rencillas. Borra además lo que ya no tenga utilidad y respeta los acuerdos de confidencialidad firmados con la otra parte. Antes de la siguiente conversación con la misma agencia o distribuidora, léelo y comprueba qué sigue siendo cierto.
+Para presupuestar el año siguiente, usa como base los costos reales más recientes y un margen de variación explícito, no una cifra inventada de inflación. Las estadísticas oficiales de precios de tu país pueden orientar, con fecha.
 
-### Señales para retirarse
+### Cuánto detalle hace falta
 
-Retírate cuando el acuerdo está por debajo de tu límite, cuando las condiciones cambian tras acordadas, cuando hay engaño o cuando la otra parte exige algo ilegal o contrario a tu ética. Retirarse bien incluye explicar sin agresión y dejar la puerta abierta si tiene sentido.
+El detalle adecuado depende del tamaño de la casa y de las decisiones que se toman. Para un equipo de dos personas, una línea por título y una docena de gastos de estructura suelen bastar; desglosar el papel por gramaje o las reuniones por hora produce una hoja que nadie mantiene. Para un proyecto con un fondo, en cambio, el financista puede exigir un desglose por partida, y conviene construirlo desde el inicio para no rehacerlo al rendir cuentas.
+
+Una prueba práctica: cada línea debe poder cambiar una decisión. Si una cifra nunca haría que hicieras algo distinto, agrúpala con otras. Si una línea agrupada esconde un riesgo, como «otros gastos» de 6.000 um, ábrela.
+
+### Presupuestar la promoción
+
+La promoción suele ser la línea que se improvisa. Se decide cuando el libro ya está en imprenta, y entonces cualquier gasto parece urgente. Presupuéstala por título desde la ficha: presentaciones, envíos a prensa, materiales, inscripción en ferias y el tiempo de quien coordina. Decide también qué se hará si el libro no responde en las primeras semanas, para no gastar más solo porque cuesta aceptar el resultado. Una promoción pequeña y prevista vale más que una grande decidida en el último momento, porque se puede medir contra lo que se esperaba de ella.
+
+Un buen cierre de esta práctica es escribir las tres decisiones que el presupuesto obliga a tomar antes de una fecha concreta. En el caso de Arrayán serían la traducción según el fondo, la sexta novedad según los encargos y el uso de la reserva si la imprenta sube sus precios. Cada una con quién decide y qué dato espera.
 
 ## Ejemplo guiado
 
-### Caso 1: la agente y el anticipo
+### Caso 1: el presupuesto de Arrayán
 
-Ficticio. Inés pregunta antes de contraofertar: qué hace importante la cifra. Carla responde que la autora dejará un trabajo durante seis meses y que teme una publicación sin apoyo. Inés calcula su límite en nueve mil y prepara opciones.
+El caso es ficticio. Inés y Tomás construyen la hoja.
 
-Propuesta: «Podemos ofrecer nueve mil en dos pagos, firma y entrega; regalía que sube a partir de cuatro mil ejemplares; y un plan de promoción por escrito con acciones concretas». Carla responde que necesita liquidez: pide que el segundo pago se adelante. Inés responde en condicional: «podemos adelantar una parte al entregar los primeros capítulos aprobados». Acuerdan. La autora obtiene flujo, la casa reduce el riesgo de pagar antes de ver texto.
+**Paso 1, plan.** Seis novedades, tres encargos, ventas de fondo.
 
-La promoción queda escrita con acciones, no con resultados. No se prometen ventas.
+**Paso 2, ingresos.** Cinco líneas, total 78.000, con etiqueta seguro, probable o posible. Resultado: 40.000 seguros o con historial, 29.000 probables, 9.000 posibles (los fondos).
 
-### Caso 2: preparación antes y después
+**Paso 3, costos directos.** 50.600.
 
-Antes: «Ofrecer menos de doce mil. Si insisten, subir».
+**Paso 4, estructura.** 24.000.
 
-Después: «Interés propio: título central de ensayo sin superar el tope de apuesta. Posible interés de la agencia: liquidez y señal de apoyo. Alternativa: publicar en primavera el ensayo sobre agua y abrir lectura de otro. Límite: nueve mil; sin cesión de audio; entrega mínima de ocho meses. Concesiones ordenadas: calendario de pagos, ejemplares de autora, escalado de regalías, plan de promoción. Si no, se retira con respuesta cordial».
+**Paso 5, reserva.** 3.000.
 
-La segunda hoja permite decir que no sin improvisar.
+| Línea | um |
+| --- | --- |
+| Ingresos | 78.000 |
+| Preparación de títulos | −18.000 |
+| Impresión | −12.000 |
+| Regalías | −6.000 |
+| Logística | −3.600 |
+| Encargos | −11.000 |
+| Estructura | −24.000 |
+| Reserva | −3.000 |
+| Resultado previsto | 400 |
 
-### Caso 3: la distribuidora pide más descuento
+**Paso 6, comprobar.** Sin los fondos, el resultado sería −8.600. Sin un encargo de 12.000 con 5.000 de costos, −6.600. Inés anota dos decisiones condicionadas: la traducción solo se produce con fondo adjudicado, y la sexta novedad se confirma en mayo.
 
-Ficticio. La distribuidora propone pasar de cuarenta y cinco a cincuenta por ciento de descuento, a cambio de mayor visibilidad. Con ventas anuales de cien mil a precio de tapa, cinco puntos son cinco mil menos de ingreso, sin contar el efecto en regalías calculadas sobre neto.
+**Antes y después.** Antes: «queremos publicar ocho libros». Después: «con seis y los supuestos actuales, el resultado es de 400 um, y depende de fondos y un encargo sin firmar».
 
-Inés pregunta qué significa visibilidad. La respuesta es vaga: «más presencia». Pide concretar: cuántas librerías, qué espacios, qué reportes, desde cuándo. Propone una alternativa: mantener el descuento en el fondo y aceptar dos puntos adicionales solo en novedades durante la campaña, con informe trimestral de reposiciones y revisión a los doce meses. Si las ventas incrementales no cubren los puntos cedidos, se vuelve a la condición anterior. Tiene además dos presupuestos de otros distribuidores como referencia, con sus costos de cambio. La distribuidora acepta una versión con tres puntos y revisión a nueve meses. El acuerdo pasa a revisión profesional antes de la firma.
+### Caso 2: la revisión de junio
 
-### Caso 4: el autor que negocia solo
+Al 30 de junio, los ingresos reales son 22.900 contra 29.700 previstos para el semestre. La tabla muestra que la mayor diferencia es un encargo que se firmó tarde: 5.600 que pasan a agosto. No es pérdida, es calendario. Pero las librerías vendieron 1.200 menos y la imprenta costó 400 más. Tomás separa las tres causas. El encargo se mueve en la proyección; para las librerías, baja en un 10 % el supuesto del segundo semestre, que era de 16.000, es decir, 1.600 menos; el sobrecosto de imprenta se carga a la reserva, que ya estaba descontada del resultado. Con esos cambios, el resultado previsto pasa de 400 a −2.400 um. Inés decide posponer una novedad de octubre a febrero, lo que ahorra 5.000 este año, a costa de ingresos posteriores. La razón queda escrita.
 
-Ficticio. Un investigador sin agente acepta sin preguntar la primera propuesta de la casa. Inés nota que no ha entendido la cláusula sobre derechos de audio. Podría dejarlo así. En cambio, le explica qué significa cada apartado con un ejemplo, le dice que puede tomarse diez días y que conviene que lo revise alguien independiente. El investigador vuelve con dos preguntas y pide excluir el audio. La casa no tiene plan para explotarlo y acepta.
+### Caso 3: el fondo no llega
 
-La escena no es un gesto de generosidad sin costo: la casa renuncia a una opción. Gana un contrato que la otra parte entiende y que difícilmente se discutirá después, y una relación que puede traer otros libros.
+A fines de marzo, la comisión no adjudica el fondo de traducción, que en la hoja representaba 4.500 de los 9.000 previstos. Inés no corrige la cifra con otra esperanza. Abre la regla escrita: sin fondo, no hay traducción. Quita sus costos de preparación e impresión, 5.000 um, y sus ingresos previstos de librería, unos 3.200 um, sus regalías y logística, unas 700.
+
+El efecto neto, respecto del presupuesto, es: se pierden 4.500 del fondo y 3.200 de ventas, se ahorran 5.700 en costos. El resultado previsto pasa de 400 a −1.600. Inés decide posponer un gasto de estructura no urgente, de 800, y sumar un encargo pequeño en conversación, que anota como probable sin contarlo como seguro. La cifra que presenta es −1.600, con las dos medidas y sus fechas. Así, en junio, cuando se pregunte por el encargo, nadie creerá que ya estaba en el presupuesto.
 
 ## Práctica
 
-### Taller: una hoja de preparación
+### Taller: presupuesto anual con revisión
 
-**Materiales.** Un caso, datos de costos y ventas esperadas, mandato y compañero que haga de contraparte.
+**Materiales.** Tus hojas de plan, costos, reparto y caja; una hoja de cálculo.
 
-**Paso 1, 20 minutos.** Lista tus intereses y los probables de la otra parte.
+**Tiempo.** Unos 150 minutos.
 
-**Paso 2, 20 minutos.** Define alternativa y cómo mejorarla.
+1. **Plan (15 min).** Lista títulos y encargos con fechas.
+2. **Ingresos (30 min).** Por fuente, título y mes, con etiqueta de certeza y supuesto.
+3. **Costos directos (30 min).** Preparación, impresión, logística, regalías y encargos.
+4. **Estructura y reserva (15 min).** Detalle y justificación.
+5. **Comprobación (20 min).** Resultado, sensibilidad a la pérdida de una fuente.
+6. **Revisión simulada (40 min).** Inventa resultados del segundo trimestre, calcula desviaciones y decide.
 
-**Paso 3, 30 minutos.** Calcula límite con escenario prudente.
+**Entregables.** `presupuesto.csv`, `presupuesto-supuestos.md` y `revision-t2.md`.
 
-**Paso 4, 30 minutos.** Diseña tres paquetes.
+### Comprobación cruzada
 
-**Paso 5, 20 minutos.** Ordena concesiones y condiciones.
+Verifica que los ingresos y costos del presupuesto coinciden con los de las fichas de cada título y que la suma mensual iguala la anual. Las discrepancias indican una cifra escrita a mano.
 
-**Paso 6, 30 minutos.** Simula. Quien representa a la otra parte tiene información que no ves.
+Antes de entregar, pide a una persona que no haya construido la hoja que la recorra contigo. Que te pregunte de dónde sale una cifra cualquiera, al azar. Si tienes que buscar la respuesta en tu memoria y no en el archivo de supuestos, ese archivo está incompleto. Que cambie una fecha de publicación y observe cuántas líneas se mueven: si no se mueve ninguna, la hoja no está conectada al plan. Esa prueba toma poco tiempo y muestra los huecos que más tarde costarían dinero.
 
-**Paso 7, 20 minutos.** Escribe `preparacion-negociacion.md` y un resumen de acuerdo.
-
-Cierra el taller comparando la hoja escrita antes del simulacro con lo que ocurrió: qué pregunta no tenías prevista, en qué momento sentiste la tentación de mover el límite y qué concesión diste sin pedir nada a cambio.
-
-También puedes repetir el simulacro invirtiendo los papeles: quien fue la contraparte prepara su hoja con intereses, alternativa y límite, y luego compara con tus hipótesis. Las diferencias muestran qué dabas por supuesto.
-
-Por último, escribe en tres líneas qué habrías hecho distinto con un día más de preparación. Si la respuesta es siempre la misma, como no haber pedido datos a finanzas, incorpora ese paso a tu hoja para que no dependa de la memoria en la próxima ocasión.
-
-### Qué entregar al cerrar el taller
-
-Además de la hoja, entrega una lista de tres condiciones que no firmarías sin revisión profesional y explica por qué. Sirve para que la emoción de haber llegado a un acuerdo no empuje a firmar lo que todavía no se ha entendido.
+Revisa también que ninguna cifra del presupuesto aparezca solo en la memoria de alguien. Si un monto viene de una conversación, anota con quién, cuándo y qué condiciones se mencionaron, y pide confirmación escrita antes de que de él dependa un gasto. Ese hábito cuesta poco y convierte los acuerdos en algo que se puede comprobar.
 
 ## Ejercicios
 
-### 1. De posición a interés
+### 1. Contribución
 
-Convierte cuatro peticiones en hipótesis de interés. **Criterio de aceptación:** cada una con una pregunta para verificarla. **Pista:** hay más de una razón posible.
+Ingresos 50.000, directos 32.000, estructura 15.000. ¿Resultado antes de reserva?
 
-### 2. Alternativa
+**Criterio:** dos pasos. **Solución comentada:** contribución 18.000; resultado 3.000.
 
-Describe la alternativa sin acuerdo de tu caso. **Criterio:** concreta, con costo y plazo.
+### 2. Reserva
 
-### 3. Límite
+Con el resultado anterior, propone reserva de 2.000 y justifícala.
 
-Calcula el máximo de anticipo con un escenario de regalías inventado. **Criterio:** muestra la cuenta y el riesgo. **Solución comentada:** si las regalías prudentes son siete mil, lo que exceda es pérdida posible.
+**Criterio:** nombra riesgos. **Pista:** imprenta, devoluciones o atraso de un cliente.
 
-### 4. Concesión condicional
+### 3. Seguro, probable, posible
 
-Reescribe tres cesiones incondicionales. **Criterio:** cada una pide algo. **Pista:** «si... entonces».
+Clasifica: contrato firmado; ventas de un título según historial; fondo postulado.
 
-### 5. Comparar descuentos
+**Criterio:** razón. **Solución comentada:** seguro, probable, posible.
 
-Compara dos ofertas de distribuidor con distinto descuento y plazo de devolución. **Criterio:** efecto en ingresos netos y caja.
+### 4. Desviación
 
-### 6. Retirada
+Previsto 8.000, real 6.500. Calcula y escribe tres causas posibles.
 
-Escribe el mensaje. **Criterio:** breve, respetuoso, sin amenazas ni motivos falsos.
+**Criterio:** porcentaje y causas distinguibles. **Solución comentada:** −1.500, 19 %. Volumen, precio o calendario.
+
+### 5. Decidir sin maquillar
+
+Falta 2.000 para cuadrar. Propón tres opciones sin subir ventas.
+
+**Criterio:** cada una con efecto. **Pista:** posponer, reducir tirada, buscar coedición.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Se negocia solo el precio | No se exploran intereses | Lista variables y paquetes |
-| Se cede por prisa | Sin alternativa | Prepara una antes |
-| Se rompe el límite | Se decide en la mesa | Fija y consulta antes |
-| Se prometen ventas | Deseo de cerrar | Promete acciones, no resultados |
-| Acuerdos verbales | Confianza | Resumen escrito sujeto a contrato |
-| Relación dañada | Tono de combate | Separa personas y problema |
-| Cesiones sin retorno | Concesiones sueltas | Condiciona |
+| Ventas que cuadran el total | Presupuesto desde la meta | Sumar desde los títulos |
+| Ingresos posibles contados como seguros | No se etiqueta certeza | Separar y ver el efecto |
+| Sin reserva | Optimismo | Apartar y justificar |
+| Reserva usada para todo | Sin reglas | Autorización y registro |
+| No se revisa | Se hace una vez | Calendario trimestral |
+| Solo se ve el año | No se distribuye | Desglosar por mes |
 
-El más grave es negociar sin límite: la emoción del libro decide la caja. El segundo es aceptar un derecho amplio porque parece un detalle; su efecto puede durar años.
+El error más costoso es el primero, porque parece productivo: la hoja queda verde. Lo que queda es un plan que solo funciona en un mundo que no existe.
 
 ## Autoevaluación
 
-1. ¿Qué es una posición y qué un interés?
+**1. ¿Qué diferencia hay entre presupuesto y caja?**
 
 <details><summary>Respuesta</summary>
 
-Posición es lo pedido; interés es la razón que la sostiene.
+El presupuesto estima ingresos y costos por periodo; la caja, cuándo se cobran y pagan. Pueden discrepar legítimamente.
 
 </details>
 
-2. ¿Para qué sirve la alternativa sin acuerdo?
+**2. ¿Por qué de abajo hacia arriba?**
 
 <details><summary>Respuesta</summary>
 
-Para saber cuándo aceptar o retirarse y para negociar sin dependencia total.
+Porque cada cifra tiene un proyecto y un supuesto que se puede discutir y comparar.
 
 </details>
 
-3. ¿Cuándo cambias tu límite?
+**3. ¿Qué es la contribución total?**
 
 <details><summary>Respuesta</summary>
 
-Cuando cambia la información relevante, no por insistencia.
+Ingresos menos costos directos; debe cubrir estructura y reserva.
 
 </details>
 
-4. ¿Cómo se concede bien?
+**4. ¿Cuándo se usa la reserva?**
 
 <details><summary>Respuesta</summary>
 
-En pasos decrecientes y a cambio de algo.
+Ante imprevistos identificados como tales, con autorización y registro.
 
 </details>
 
-5. ¿Qué variables importan con un distribuidor además del descuento?
+**5. ¿Por qué conservar el presupuesto original?**
 
 <details><summary>Respuesta</summary>
 
-Plazo de pago, devoluciones, cobertura, exclusividad, datos y salida.
+Para medir la calidad de las estimaciones sin que la proyección actualizada borre el error.
 
 </details>
 
-6. ¿Qué cuidas ante un autor sin agente?
+**6. ¿Qué harías si la contribución es menor que la estructura?**
 
 <details><summary>Respuesta</summary>
 
-Explicar, dar tiempo y recomendar revisión independiente.
+Cambiar el plan: menos o distintos títulos, más encargos o fondos, menos estructura, con razones.
 
 </details>
 
-7. ¿Qué haces con una cifra inicial extrema?
+**7. ¿Qué es maquillar una cifra?**
 
 <details><summary>Respuesta</summary>
 
-No anclarte en ella; volver a criterios y alternativas.
+Modificarla para alcanzar una meta sin información nueva que lo justifique.
+
+</details>
+
+**8. ¿Qué causas puede tener una desviación?**
+
+<details><summary>Respuesta</summary>
+
+Estimación equivocada, cambio de plan, calendario o azar; cada una exige respuesta distinta.
 
 </details>
 
@@ -403,84 +427,71 @@ No anclarte en ella; volver a criterios y alternativas.
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Posición | position | Exigencia declarada |
-| Interés | interest | Necesidad que la sostiene |
-| Alternativa sin acuerdo | BATNA | Mejor curso si no hay trato |
-| Límite de reserva | reservation point | Peor acuerdo aceptable |
-| Zona de acuerdo | zone of possible agreement | Solapamiento de límites |
-| Anclaje | anchoring | Influencia de la primera cifra |
-| Concesión | concession | Cesión en la negociación |
-| Regalía escalonada | escalating royalty | Porcentaje que cambia por tramos |
+| Presupuesto | budget | Plan expresado en cifras para un periodo. |
+| Costo directo | direct cost | Gasto que existe por un proyecto concreto. |
+| Estructura | overhead | Gasto general que no depende de un proyecto. |
+| Contribución | contribution | Ingresos menos costos directos. |
+| Reserva de contingencia | contingency reserve | Cantidad apartada para imprevistos. |
+| Desviación | variance | Diferencia entre lo previsto y lo real. |
+| Proyección actualizada | reforecast | Estimación revisada del resto del periodo. |
+| Ingreso probable | likely income | Ingreso con historial o propuesta, sin firma. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `preparacion-negociacion.md`, con intereses, alternativas, límites y concesiones.
+El artefacto es `presupuesto.csv` con `presupuesto-supuestos.md`: presupuesto anual por título y por mes, con supuestos escritos y reserva.
 
 Lista de verificación:
 
-- Intereses propios y supuestos ajenos separados.
-- Alternativa concreta.
-- Límite monetario y no monetario.
-- Tres opciones.
-- Concesiones condicionadas y ordenadas.
-- Plan de retirada.
-- Puntos para revisión profesional.
+- Ingresos con etiqueta de certeza y supuesto.
+- Costos directos por título y encargo.
+- Estructura detallada y reserva justificada.
+- Distribución mensual coherente.
+- Revisión trimestral simulada con desviaciones.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Solo una cifra objetivo |
-| Suficiente | Intereses, alternativa y límite claros |
-| Sólido | Además, paquetes, concesiones y simulacro con ajustes |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Origen | Totales sin desglose | Por título | Con certeza y fuente |
+| Coherencia | No cuadra con fichas | Cuadra | Conectado a la caja |
+| Revisión | Ninguna | Compara | Explica y decide |
 
 ## Límites
 
-No es asesoría legal ni reemplaza a un abogado o a la contabilidad. Las prácticas con agencias y distribuidoras varían por país y cambian. Los números son ficticios. Algunos sectores tienen acuerdos colectivos o normas sobre precio que limitan lo negociable.
+El presupuesto de gestión no reemplaza la contabilidad ni los estados financieros. No calcula impuestos; las obligaciones se ven en la clase siguiente de obligaciones legales, y dependen de la jurisdicción. No es asesoría financiera ni contable.
 
-No entregues a herramientas de IA información confidencial de la contraparte o tus límites sin autorización. Si la usas para ensayar, decláralo y no dejes que decida.
+Las cifras son inventadas; no indican nivel de ingresos ni costos de ningún mercado. Las prácticas sobre ejercicio fiscal, moneda e inflación cambian y deben considerarse localmente.
 
-Accesibilidad: ofrece documentos legibles y formatos de reunión que permitan participar.
+Sobre ética: no uses presupuestos maquillados para obtener apoyo o crédito, porque puede ser engañoso y tener consecuencias legales. Sobre personas: la remuneración no pagada es un costo real aunque no salga de la caja. Sobre inteligencia artificial: puede ayudar a estructurar la hoja, pero no confíes en sus sumas sin comprobarlas y declara su uso.
 
-### Preguntas frecuentes
+### ¿Y si mi casa no tiene historial?
 
-**¿Debo mostrar mi límite?** Normalmente no; puedes explicar tus razones sin revelar el número.
+Trabaja con cotizaciones, escenarios amplios y una reserva mayor, y revisa mensualmente el primer año.
 
-**¿Y si hay varias editoriales pujando?** Mantén el tope aprobado y decide de antemano si aceptas perder el libro.
+### ¿Cuánta reserva es suficiente?
 
-**¿Se negocia igual por correo?** La preparación es la misma. Por escrito hay más tiempo para pensar y menos señales de tono; una llamada puede deshacer un malentendido que tres mensajes agravan.
+La que cubra los riesgos que identificaste, con una razón. Si no puedes explicar la cifra, revisa la lista de riesgos.
 
-**¿Qué hago si la contraparte no quiere dar razones?** Trabaja con hipótesis, propón paquetes distintos y observa cuál le interesa. Mantén tu límite.
-
-**¿Qué hago si me equivoqué al ofrecer algo?** Corrígelo cuanto antes y con claridad. Si ya se aceptó, puede existir obligación según la ley y el contrato: consulta antes de retractarte. La próxima vez, escribe en tu hoja qué puedes confirmar en el acto y qué requiere consulta.
-
-**¿Cómo preparo una renegociación de un contrato existente?** Revisa primero qué se cumplió y qué no por ambas partes, qué dice el contrato sobre cambios y qué ha cambiado en el entorno. Lleva datos, propón algo a cambio de lo que pides y evita que parezca una amenaza de incumplimiento. Los cambios se formalizan por escrito.
-
-**¿Sirve tener un guion fijo?** Sirve una hoja de preparación, no un libreto. La conversación real trae respuestas inesperadas y conviene escucharlas antes de volver al plan.
-
-**¿Cuándo conviene traer a un abogado a la conversación?** Depende del monto, de la duración y de los derechos en juego. En general conviene que revise antes de firmar cualquier acuerdo que ceda derechos amplios, fije exclusividad o tenga salida difícil. Si la otra parte negocia con asesoría jurídica presente, avisa que la tuya también participará y ajusta el calendario.
-
-**¿Cómo sé si negocié bien?** No por haber conseguido la cifra más baja. Pregunta si el acuerdo está dentro de tus límites, si es mejor que tu alternativa, si ambas partes pueden cumplirlo, si lo pactado quedó escrito con claridad y si la relación permite volver a hablar cuando algo cambie. Un acuerdo muy favorable que la otra parte no puede sostener acaba en retrasos, reclamaciones o renegociación. Revisa esas cinco preguntas al firmar y otra vez al cumplirse el primer año, con lo que de verdad ocurrió. Si alguna respuesta es negativa, decide pronto si hace falta conversar.
+Vuelve a mirar el presupuesto cuando termines la clase siguiente. El inventario que tienes en bodega no aparece como gasto en el año en que lo vendes, pero ocupó dinero cuando se imprimió. Si tu hoja de presupuesto trata toda la impresión como gasto del año, anota que es una simplificación de gestión y que la contabilidad puede registrarla de otra forma. La distinción explica por qué el resultado contable y el presupuestado pueden no coincidir sin que nadie haya cometido un error.
 
 ## Fuentes
 
-- Roger Fisher, William Ury y Bruce Patton, *Getting to Yes*. Respalda intereses, alternativas y criterios objetivos. (sugerida, no consultada en esta versión)
-- Deepak Malhotra y Max H. Bazerman, *Negotiation Genius*. Respalda preparación, anclaje y concesiones. (sugerida, no consultada en esta versión)
-- David A. Lax y James K. Sebenius, *3-D Negotiation*. Respalda el diseño del acuerdo y las alternativas. (sugerida, no consultada en esta versión)
-- Lynette Owen, *Selling Rights*. Respalda la negociación de derechos. (sugerida, no consultada en esta versión)
-- Organización Mundial de la Propiedad Intelectual (OMPI). Respalda nociones de contratos de derechos. (sugerida, no consultada en esta versión)
+- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: la elaboración de presupuestos y el análisis de desviaciones (sugerida, no consultada en esta versión).
+- Richard A. Brealey, Stewart C. Myers y Franklin Allen, *Principios de finanzas corporativas*, McGraw-Hill. Qué respalda: la planificación financiera y la liquidez (sugerida, no consultada en esta versión).
+- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la planificación económica de una editorial (sugerida, no consultada en esta versión).
+- IFRS Foundation, NIC 7 Estado de flujos de efectivo, https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/. Qué respalda: la distinción entre flujos de efectivo y transacciones que no mueven efectivo, útil para no confundir presupuesto y caja (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Gestión de autores clave y relaciones de largo plazo, Agente literario y Contrato de edición. Se conecta con Alianzas, coediciones y fusiones.
+El presupuesto reúne Plan editorial y de catálogo, Costos de producción de un libro, Precio de venta y márgenes, Punto de equilibrio y tirada y Flujo de caja editorial. Sus indicadores se estudian en Indicadores clave de una editorial (KPI) y los riesgos que justifican la reserva, en Riesgo editorial y reputación.
 
-Los proveedores también se negocian y se evalúan. En Gestión de proveedores: imprentas, diseño, traducción armarás un registro con criterios y alternativas.
+El siguiente paso es Gestión de inventario y devoluciones, donde verás qué pasa con los ejemplares que no se venden y cómo afectan el presupuesto.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.08](../../38/08/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.10 →](../../38/10/README.md)**
+**[← Clase 38.08](../../38/08/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.10 →](../../38/10/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

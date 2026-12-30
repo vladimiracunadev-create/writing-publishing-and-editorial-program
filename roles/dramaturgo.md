@@ -45,13 +45,13 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 - Texto dramático completo en formato claro, con acotaciones justificadas.
 - Versiones sucesivas con notas de ensayo y decisiones.
-- Sinopsis, nota de intención y dossier de proyecto para fondos y festivales (ver clase [45.23](../classes/45/23/README.md) como modelo de pitch).
-- Lectura dramatizada documentada (clase [46.07](../classes/46/07/README.md)).
+- Sinopsis, nota de intención y dossier de proyecto para fondos y festivales (ver clase [46.23](../classes/46/23/README.md) como modelo de pitch).
+- Lectura dramatizada documentada (clase [47.07](../classes/47/07/README.md)).
 - Registro de la obra y de la autoría ante entidad competente.
 - Contratos de montaje y cesión de derechos.
 - Publicación de la obra en libro, revista o plataforma.
-- Carpeta de producción de una puesta o adaptación (proyecto [46.28](../classes/46/28/README.md)).
-- Portafolio profesional del escritor (clase [49.04](../classes/49/04/README.md)).
+- Carpeta de producción de una puesta o adaptación (proyecto [47.28](../classes/47/28/README.md)).
+- Portafolio profesional del escritor (clase [50.04](../classes/50/04/README.md)).
 
 ## 🧩 Competencias y herramientas
 
@@ -87,19 +87,19 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 45 · Guion, dramaturgia y escritura audiovisual](../classes/45/01/README.md)**
-  - [45.14 · Dramaturgia teatral: estructura y espacio](../classes/45/14/README.md)
-  - [45.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/45/15/README.md)
-  - [45.16 · Guion radiofónico y audiodrama](../classes/45/16/README.md)
-  - [45.21 · Reescrituras, notas de producción y desarrollo](../classes/45/21/README.md)
-  - [45.22 · Registro y protección del guion](../classes/45/22/README.md)
-- **[Parte 46 · Escena, pantalla y producción de obras](../classes/46/01/README.md)**
-  - [46.01 · Del texto a la puesta en escena](../classes/46/01/README.md)
-  - [46.02 · Dirección teatral: concepto, ensayo y montaje](../classes/46/02/README.md)
-  - [46.04 · Actuación para teatro: voz, cuerpo y texto](../classes/46/04/README.md)
-  - [46.07 · Lectura dramatizada y recital](../classes/46/07/README.md)
-  - [46.20 · Producción de teatro: sala, gira y público](../classes/46/20/README.md)
-  - [46.27 · Ética en el set y la sala de ensayo](../classes/46/27/README.md)
+- **[Parte 46 · Guion, dramaturgia y escritura audiovisual](../classes/46/01/README.md)**
+  - [46.14 · Dramaturgia teatral: estructura y espacio](../classes/46/14/README.md)
+  - [46.15 · Dramaturgia para el hecho escénico contemporáneo](../classes/46/15/README.md)
+  - [46.16 · Guion radiofónico y audiodrama](../classes/46/16/README.md)
+  - [46.21 · Reescrituras, notas de producción y desarrollo](../classes/46/21/README.md)
+  - [46.22 · Registro y protección del guion](../classes/46/22/README.md)
+- **[Parte 47 · Escena, pantalla y producción de obras](../classes/47/01/README.md)**
+  - [47.01 · Del texto a la puesta en escena](../classes/47/01/README.md)
+  - [47.02 · Dirección teatral: concepto, ensayo y montaje](../classes/47/02/README.md)
+  - [47.04 · Actuación para teatro: voz, cuerpo y texto](../classes/47/04/README.md)
+  - [47.07 · Lectura dramatizada y recital](../classes/47/07/README.md)
+  - [47.20 · Producción de teatro: sala, gira y público](../classes/47/20/README.md)
+  - [47.27 · Ética en el set y la sala de ensayo](../classes/47/27/README.md)
 - **[Parte 07 · Narrativa, storytelling y personajes](../classes/07/01/README.md)**
   - [07.01 · Qué es una historia: acontecimiento, conflicto y cambio](../classes/07/01/README.md)
   - [07.06 · Conflicto interno y externo](../classes/07/06/README.md)
@@ -120,19 +120,19 @@ Las modalidades son diversas. Hay dramaturgos/as que escriben solos/as y entrega
 
 - **Modalidades:** escritura individual combinada con ensayos presenciales; trabajo con horarios de sala; gira cuando la obra circula.
 - **Remuneración:** derechos de autor por funciones (pago por representación o porcentaje de taquilla según acuerdo), anticipo o encargo de escritura, fondos y premios, regalías de edición, honorarios por talleres y charlas.
-- **Contratación:** contrato de cesión o licencia de montaje con territorio, plazo y número de funciones; contrato de encargo para textos por pedido; acuerdos de autoría compartida en procesos colectivos (ver [36.03](../classes/36/03/README.md) y [36.07](../classes/36/07/README.md)).
-- **Gestión colectiva:** sociedades de autores recaudan derechos por representación en varios países ([36.12](../classes/36/12/README.md)).
+- **Contratación:** contrato de cesión o licencia de montaje con territorio, plazo y número de funciones; contrato de encargo para textos por pedido; acuerdos de autoría compartida en procesos colectivos (ver [37.03](../classes/37/03/README.md) y [37.07](../classes/37/07/README.md)).
+- **Gestión colectiva:** sociedades de autores recaudan derechos por representación en varios países ([37.12](../classes/37/12/README.md)).
 - **Sin ingresos garantizados:** los presupuestos escénicos suelen ser acotados; conviene pactar condiciones por escrito.
 
 ## ⚠️ Errores frecuentes, riesgos éticos y legales
 
 - Montar o ensayar sin contrato ni acuerdo de autoría, sobre todo en procesos de creación colectiva.
 - Escribir textos "para leer" sin pensar en la escena, o al contrario, sin construcción verbal.
-- Reproducir textos, música o imágenes ajenas sin autorización ([46.18](../classes/46/18/README.md)).
-- Retratar a personas reales en teatro documental sin consentimiento ni cautela legal ([36.20](../classes/36/20/README.md)).
+- Reproducir textos, música o imágenes ajenas sin autorización ([47.18](../classes/47/18/README.md)).
+- Retratar a personas reales en teatro documental sin consentimiento ni cautela legal ([37.20](../classes/37/20/README.md)).
 - Alterar el texto de otros en montaje sin autorización.
-- Condiciones de trabajo abusivas en ensayo ([46.27](../classes/46/27/README.md)).
-- Ignorar la accesibilidad de la sala y de la función ([46.26](../classes/46/26/README.md)).
+- Condiciones de trabajo abusivas en ensayo ([47.27](../classes/47/27/README.md)).
+- Ignorar la accesibilidad de la sala y de la función ([47.26](../classes/47/26/README.md)).
 
 ## ✅ Señales de que estás listo/a
 

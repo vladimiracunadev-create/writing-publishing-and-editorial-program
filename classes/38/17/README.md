@@ -1,423 +1,403 @@
 <div align="center">
 
-# 📗 Clase 38.17 — Política de calidad editorial y procesos
+# 📗 Clase 38.17 — Gobernanza y toma de decisiones
 
-**Bloque 38 · Dirección y gerencia editorial · clase 17 de 22**
+**Bloque 38 · La editorial como empresa · clase 17 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.16](../../38/16/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.18 →](../../38/18/README.md)**
+**[← Clase 38.16](../../38/16/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.18 →](../../38/18/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-En el bloque sobre corrección y edición profesional aprendiste los niveles de intervención sobre un texto, las hojas de estilo y la revisión de pruebas. En este bloque escribiste un procedimiento de riesgos, un tablero y un protocolo de crisis. Ahora vas a convertir el oficio individual en una política de la organización: qué exige la casa en cada etapa, quién lo comprueba y cómo se aprende de lo que se escapa.
+En las clases anteriores construiste casi todos los datos que una editorial necesita para decidir: un modelo, un catálogo, costos, precios, puntos de equilibrio, caja, presupuesto, indicadores. Falta una pieza que ninguna hoja de cálculo entrega: quién decide, con qué regla y cómo se deja constancia.
 
-El caso es Puerto Aldaba, editorial inventada con unos veinte títulos al año. Todo dato es ficticio. En seis meses salieron tres incidentes: una errata en la portada de un ensayo, un índice con números de página desplazados en un libro práctico y una receta sin alérgeno. Cada vez se dijo que fue «mala suerte» o que quien corrigió no estaba concentrado. Inés Barahona, la gerente, sabe que Rafael corrige muy bien, pero también que nadie sabe con exactitud qué se espera de cada revisión.
+Traes de Editorial tradicional y cargos el mapa de funciones de una casa, y de Selección de títulos y análisis de viabilidad la ficha que evalúa una propuesta. También el tablero de indicadores, con umbrales que piden una acción. Ahora aprenderás a dar a esas acciones un responsable y una autoridad.
 
-Vas a producir `manual-calidad.md`: una página por etapa con criterios de aceptación y lista de verificación.
+El caso es ficticio: Editorial Arrayán, dirigida por Inés Valdés, con Tomás Rey en administración y producción. Se suma Paula Ríos, una socia que aportó capital y participa en las decisiones grandes, y un pequeño comité consultivo. Las cifras están inventadas y se expresan en unidades monetarias (um).
 
-Ten a mano tu calendario maestro y los procedimientos ya escritos.
+Al terminar producirás un documento llamado `reglas-decision.md`, con roles, montos de aprobación, manejo de conflictos de interés y un registro de decisiones con al menos tres entradas.
 
 ## Resultados de aprendizaje
 
-Al terminar podrás:
+Al terminar esta clase podrás:
 
-1. Definir calidad editorial en términos de criterios observables por tipo de obra.
-2. Separar prevención, detección y corrección, y asignar esfuerzo a cada una.
-3. Escribir criterios de aceptación de un original y de cada entrega intermedia.
-4. Elegir un nivel de corrección según riesgo, género y presupuesto.
-5. Diseñar listas de verificación breves que se puedan usar de verdad.
-6. Medir errores por gravedad y por etapa de origen y de detección.
-7. Mejorar un proceso a partir de un error sin culpar a la persona.
+1. Explicar qué es la gobernanza de una editorial y diferenciarla de la gestión diaria y de la propiedad.
+2. Asignar para cada tipo de decisión quién propone, quién opina, quién decide y quién debe ser informado.
+3. Fijar umbrales de aprobación según costo, riesgo y reversibilidad.
+4. Identificar conflictos de interés y aplicar un procedimiento para declararlos y gestionarlos.
+5. Separar el gusto personal de la decisión de negocio sin eliminar el criterio editorial.
+6. Registrar decisiones con sus razones, supuestos y fecha de revisión.
+7. Revisar decisiones pasadas sin confundir un mal resultado con una mala decisión.
 
 ## Por qué importa
 
-El talento individual sostiene la calidad mientras la persona está, tiene tiempo y no está cansada. Un proceso la sostiene también cuando cambia la persona, cuando tres libros coinciden y cuando alguien tiene un mal día. No sustituye al oficio: lo protege, dejando claro qué se comprueba, para que la atención del experto se concentre en lo que requiere juicio.
+Inés lleva años soñando con un libro de fotografía de gran formato sobre los humedales. Cuesta, según sus estimaciones, 14.000 um, casi la mitad de lo que la casa gasta en un año en producción. Lo quiere porque es hermoso y porque conoce al fotógrafo desde hace veinte años. Paula, que puso dinero, se entera por una cena. Tomás descubre el encargo cuando llega la primera factura.
 
-Sin política, la calidad depende de expectativas tácitas. Una autora cree que alguien verificará sus cifras; la correctora cree que solo revisa estilo; el diseñador cree que las pruebas ya las leyeron. El error vive en los huecos entre esas creencias.
+Ninguno de los tres ha hecho nada ilegal. Lo que falta es una regla que diga que un gasto así no se compromete sin que dos personas lo aprueben y sin declarar la relación personal. Sin esa regla, la decisión depende del entusiasmo de quien está presente y el desacuerdo llega cuando ya no se puede deshacer.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Criterios de aceptación | Lo que debe cumplirse para pasar de etapa | Evita pasar problemas hacia adelante |
-| Niveles de corrección | Qué se revisa y con qué profundidad | Ajusta costo y riesgo |
-| Listas | Puntos concretos a comprobar | Reducen olvidos previsibles |
-| Medidas | Errores por gravedad y etapa | Muestran dónde falla el proceso |
-| Aprendizaje | Del error al cambio de regla | Evita repeticiones |
+| Roles | Cada decisión tiene un decisor conocido | Evita vetos informales y decisiones huérfanas |
+| Umbrales | El tamaño del riesgo fija la formalidad | La casa no se detiene por lo pequeño ni se precipita en lo grande |
+| Comité | Varias miradas antes de comprometer | Corrige sesgos del que propone |
+| Conflictos | Se declaran y se apartan | Protege la confianza y la calidad de la decisión |
+| Registro | Razones y supuestos escritos | Permite revisar y aprender |
+| Revisión | Fecha para comprobar supuestos | Permite corregir a tiempo |
 
 ## La idea, paso a paso
 
-### Qué significa calidad en una editorial
+### Qué es la gobernanza
 
-Calidad no es perfección ni gusto. Es que el libro cumpla lo que promete a su lector, con un nivel de error aceptable para su tipo, respetando la voz del autor y los derechos de terceros, y que el proceso lo logre de forma previsible. Esa definición obliga a elegir: un libro de cocina exige que las cantidades funcionen; una novela exige coherencia y cuidado del estilo; un ensayo exige que las afirmaciones se sostengan.
+La **gobernanza** es el conjunto de reglas y prácticas que determinan quién tiene autoridad para decidir qué, cómo se decide, cómo se rinden cuentas y cómo se controla. No es lo mismo que la **gestión**, que es ejecutar el trabajo diario, ni que la **propiedad**, que es de quién es la empresa.
 
-Hay calidad de contenido, de lengua, de diseño, de fabricación y de datos. Una cubierta preciosa con un precio equivocado en la ficha sigue siendo un fallo. Escribe las dimensiones que aplican a cada línea y con qué criterio se juzgan.
+En una microeditorial las tres cosas suelen recaer en una persona. Aun así hay gobernanza, aunque invisible: la persona decide con sus propias reglas, a menudo cambiantes. Hacerlas explícitas no la encarcela; le permite ver cuándo se está saltando lo que ella misma consideró prudente en un día tranquilo.
 
-Contraejemplo: «queremos libros de calidad» no dirige nada. No dice qué hacer si el tiempo se acaba ni qué se sacrifica.
+**Ejemplo.** «Ningún título que cueste más de 4.000 um se contrata sin dos aprobaciones» es una regla de gobernanza. «La correctora entrega el viernes» es gestión.
 
-### Prevención, detección y corrección
+**Contraejemplo.** «Somos un equipo horizontal y decidimos todo juntos» suena bien y puede significar que nadie decide, o que decide quien habla más fuerte.
 
-**Prevención** son las reglas que evitan que el error nazca: hoja de estilo, plantillas de maquetación, ficha con datos únicos, instrucciones al autor. **Detección** son las revisiones que lo encuentran. **Corrección** es arreglarlo y, después, cambiar lo que permitió que ocurriera.
+### Propiedad, dirección y consejo
 
-Cuanto más tarde se detecta un error, más cuesta arreglarlo. Cambiar una cifra en el original cuesta minutos; en pruebas, una hora y una comprobación de maqueta; después de imprimir, una fe de erratas o una nueva tirada. No presentes esa relación como una cifra universal; es una tendencia que puedes medir en tu propia casa.
+Cuando hay socios, conviene distinguir lo que corresponde a cada uno. Quien tiene una parte de la sociedad tiene derechos que la ley y los documentos societarios definen: qué se decide por mayoría, qué exige acuerdo de todos, cómo se reparten resultados. Quien dirige decide el día a día dentro de lo que los dueños autorizan. Un **consejo consultivo** aporta opinión sin autoridad de decidir, a menos que se le dé.
 
-### La hoja de estilo como prevención
+Las formas societarias, sus órganos y sus obligaciones cambian según el país. Esto depende de la ley aplicable y no es asesoría legal. Lo que sí puedes hacer sin abogado es preguntarte, antes de redactar, qué quieren decidir los socios personalmente y qué delegan, y llevar esas respuestas al profesional que redacte los estatutos o el acuerdo entre socios.
 
-La hoja de estilo recoge las decisiones que, de otro modo, cada persona tomaría distinto: grafías de nombres propios, uso de mayúsculas en cargos, forma de escribir fechas y cantidades, tratamiento de citas, criterios de tipografía. Empieza con pocas reglas y crece con las dudas reales. Quien corrige la mantiene y la comparte con edición y diseño.
+![Tres niveles anidados de decisión en una editorial: reglas generales de la casa, decisiones de cartera y decisiones de cada título](../../../assets/diagramas/clases/38-17-2.svg)
 
-Una hoja que nadie consulta es peor que ninguna porque da la ilusión de acuerdo. Ponla donde se trabaja y revísala al terminar cada título.
+Las capas ordenan las decisiones por alcance: la regla general encierra la cartera y la cartera encierra cada título. La conclusión es que un título no debería contradecir la cartera ni la cartera las reglas de la casa; cuando lo hace, o se cambia la regla de forma consciente o se descarta el título. Deja de valer en casas de un solo título, donde los niveles se funden en la misma conversación.
 
-### Criterios de aceptación del original
+### El recorrido de una decisión
 
-Antes de aceptar un original en producción, define qué debe traer: texto completo con todas sus partes, archivos de imágenes en resolución útil con sus permisos, fuentes de las afirmaciones sensibles, datos de autor para la ficha, y una versión identificada. Si falta algo importante, no entra en producción; entra en una lista de pendientes con responsable.
+Antes de repartir papeles conviene ver los pasos por los que pasa cualquier decisión importante, desde la idea hasta que se comprueba.
 
-Esta puerta protege el calendario. Un original incompleto que se acepta «para avanzar» detiene después a maquetación y corrección a mitad de camino, justo cuando hay menos margen. El criterio debe ser firme pero con excepciones autorizadas y registradas: a veces conviene empezar sin el índice onomástico, sabiendo que se hará al final.
+![Secuencia de seis pasos de una decisión editorial: propuesta, datos y criterio, conflicto de interés, deliberación, resolución y revisión](../../../assets/diagramas/clases/38-17-1.svg)
 
-### Las etapas y sus puertas
+La secuencia pone el conflicto de interés antes de la deliberación y la revisión al final. Se ve que una decisión no termina cuando se aprueba: termina cuando se mira si los supuestos se cumplieron. La conclusión es que saltarse el registro impide revisar y que declarar el conflicto tarde contamina la discusión. La figura deja de valer en decisiones pequeñas y repetidas, que se resuelven con una regla ya escrita, y en emergencias, donde se actúa primero y se registra enseguida.
 
-![Secuencia de seis puertas de calidad desde la aceptación del original hasta la revisión de la primera tirada](../../../assets/diagramas/clases/38-17-1.svg)
+El primer paso es el que más se descuida. Una propuesta oral, contada con entusiasmo, no permite comparar. Pide siempre la misma forma: qué se decide, cuánto cuesta en total, cuándo hay que pagar, qué alternativa existe y qué pasa si no se decide ahora. Una propuesta que no puede llenar esas cinco líneas todavía no está lista para el comité.
 
-El flujo muestra que cada etapa termina con una puerta: criterios que deben cumplirse para seguir. La conclusión que sostiene es que pasar un problema adelante es una decisión y no un accidente. La figura no muestra idas y vueltas que en la práctica ocurren, como volver de pruebas a edición cuando aparece un problema de contenido.
+### Los roles de una decisión
 
-Para cada puerta: qué se entrega, qué debe cumplir, quién lo revisa, qué se hace si no cumple y quién puede autorizar la excepción. Sin ese último dato, la presión de la fecha autoriza por defecto.
+Para cada tipo de decisión, separa cuatro papeles. **Propone**, quien trae la idea con la información. **Opina**, quienes deben ser consultados. **Decide**, una persona o un órgano con una regla. **Informado**, quienes deben saberlo para hacer su trabajo.
 
-### Niveles de corrección
+| Decisión | Propone | Opina | Decide | Se informa |
+| --- | --- | --- | --- | --- |
+| Contratar título hasta 4.000 um | Inés | Tomás (números) | Inés | Paula |
+| Contratar título sobre 4.000 um | Inés | Comité | Inés y Paula | Tomás |
+| Cambiar precio de un libro | Tomás | Inés | Inés | Distribuidora |
+| Reimprimir | Tomás | Inés | Tomás dentro del presupuesto | Inés |
+| Retirar un libro | Inés | Asesor legal | Inés y Paula | Distribuidora y autor |
+| Contratar persona | Inés | Tomás | Inés y Paula | Equipo |
 
-![Comparación entre un nivel básico y un nivel reforzado de corrección, con el criterio para elegir cada uno](../../../assets/diagramas/clases/38-17-3.svg)
+Cada casilla de «decide» tiene una respuesta, no dos ni ninguna. Cuando ponen dos nombres, aclara si se requieren ambos o si cualquiera puede. «Inés y Paula» significa las dos: si una no está de acuerdo, no se hace.
 
-La comparación muestra que no todos los libros reciben el mismo esfuerzo. La conclusión es asignar el nivel por riesgo y género, no por cariño al título. La figura deja de valer si se usa para recortar la corrección en obras de alto riesgo porque el presupuesto está ajustado: en ese caso, el problema es el presupuesto o la fecha, no el nivel.
+**Límite.** La tabla no sustituye el juicio. Surgirán decisiones que no caben en ninguna fila. Para ellas define un decisor por defecto y el compromiso de añadir la fila después.
 
-Define lo que cada nivel incluye en tu casa. Los nombres «corrección de estilo», «ortotipográfica» o «de pruebas» se usan de maneras distintas según país y editorial; no asumas que el colaborador externo entiende lo mismo que tú. Describe tareas y entregables: ¿se comprueban cifras? ¿se cotejan citas? ¿se revisan índices y referencias cruzadas? ¿se anotan dudas al autor o se corrigen directamente?
+### Qué decide cada quien en la práctica: tres situaciones
 
-### Revisión de pruebas
+**Una reimpresión urgente.** La distribuidora pide 400 ejemplares de un título agotado. La regla dice que Tomás reimprime dentro del presupuesto. Comprueba existencias, velocidad de venta reciente y caja. Si el costo cabe y la venta de los últimos tres meses justifica la cantidad, decide y avisa a Inés. Si la tirada pedida supera lo que la venta explica, sube la decisión.
 
-La lectura de pruebas no es volver a corregir el estilo. Es verificar que lo aprobado quedó bien puesto en la página: cambios aplicados, saltos, viudas y huérfanas, partición de palabras, numeración, índices, pies de imagen, cabeceras. Se hace con el archivo anterior al lado y con la atención fresca; si es posible, por alguien distinto de quien maquetó.
+**Un descuento a una cadena.** La cadena pide cinco puntos más de descuento a cambio de exhibición. La regla asigna cambios de condiciones a Inés con opinión de Tomás, quien calcula el margen. Con el neto actual de 6 um y variable de 3 um, cinco puntos sobre un precio de 14 um son 0,7 um menos, es decir casi un cuarto del margen. La cifra se presenta antes de decidir y no después.
 
-Los cambios de autor en pruebas suelen encarecer y arriesgar. Acuerda desde el contrato o las instrucciones qué tipo de cambio se admite y qué ocurre con las reescrituras.
+**Un autor que pide retirar su libro.** No basta con que Inés quiera o no quiera. La regla exige dos decisores y consulta legal, porque el contrato define si puede hacerse, qué pasa con el stock y quién paga. Se registra la petición, la respuesta y el plazo.
 
-### Listas de verificación que funcionan
+En las tres situaciones el patrón es el mismo: quién propone, qué datos, quién decide y qué se anota. La regla no elimina la conversación; la ordena.
 
-Una lista útil es breve, concreta y usada en el momento de decidir. «Revisar la portada» no verifica nada. «Comparar título, subtítulo, autor y nombre de la editorial de la portada con la ficha maestra» sí.
+### Los umbrales
 
-Selecciona puntos que se olvidan y tienen consecuencias, no todo lo que se sabe. Una lista de cincuenta casillas se marca sin mirar. Pide que cada casilla tenga un verbo y un objeto, y que quien firma sea quien comprobó. Revísala cada cierto tiempo: retira puntos que ya no fallan si el proceso los previene, y agrega los que aparecen.
+Un **umbral de aprobación** es una cifra o condición que cambia quién debe decidir. No puede ser solo dinero. Considera cuatro criterios: el **monto** comprometido, el **riesgo** legal o de reputación, la **reversibilidad** y el **compromiso en el tiempo**, porque un contrato de diez años pesa más que un gasto puntual del mismo valor.
 
-Ejemplo de maquetación, ficticio: números de página del índice coinciden con los capítulos; pies de imagen corresponden a su imagen; tablas no se cortan; el colofón y la página legal tienen datos vigentes; el archivo de interior y de cubierta son la versión aprobada.
+![Cuatro cuadrantes que cruzan la reversibilidad de una decisión con su costo para elegir el grado de formalidad que merece](../../../assets/diagramas/clases/38-17-3.svg)
 
-### Control de impresión
+La matriz cruza si puedes deshacer lo decidido y cuánto cuesta. Lo que se ve es que la formalidad debe crecer con ambos factores; el caso caro e irreversible merece dos firmas y escenarios, el barato y reversible solo un aviso. Deja de valer cuando algo barato e irreversible afecta a la reputación, como publicar una afirmación grave sobre una persona: el costo en dinero es pequeño y el daño, grande, así que se trata como el cuadrante más exigente.
 
-La imprenta produce ejemplares, no el proyecto tal como estaba en pantalla. Define qué se revisa en la muestra o en los primeros ejemplares: color de cubierta, encuadernación, márgenes, orden de pliegos, legibilidad. Fija qué defecto es aceptable, cuál exige corrección y cuál rechazo, y cómo se documenta con fotos. Las tolerancias dependen del proceso y del contrato con la imprenta; pídelas por escrito antes, no discutas después.
+**Cómo fijar la cifra.** Relaciona el umbral con lo que la casa puede perder sin ahogarse. Si la caja mínima prudente es 3.000 um y un título fallido puede dejarte sin ella, el umbral debe estar bien por debajo. Para Arrayán, 4.000 um es un supuesto elegido por los dueños, no un número de mercado. Revísalo cuando cambie el tamaño de la casa.
 
-### Calidad de los formatos digitales
+**Evita el fraccionamiento.** Si la regla dice 4.000 um, alguien podría partir un proyecto de 14.000 en cuatro pedidos de 3.500. Aclara que el umbral se aplica al proyecto completo, con todos sus costos comprometidos o previsibles.
 
-Un libro electrónico correcto requiere comprobar navegación, índice, imágenes con texto alternativo cuando corresponda, orden de lectura, enlaces y comportamiento en varios dispositivos o lectores. Un PDF para imprenta no garantiza nada del electrónico. Las pautas de accesibilidad web del W3C son una referencia útil; las exigencias específicas para libros electrónicos y las obligaciones legales dependen de estándares propios y del mercado.
+### El comité en la casa pequeña
 
-### Clasificar los errores
+Cuando el equipo es de dos personas, un comité formal parece exagerado. Puede reducirse a tres cosas: una ficha escrita, un plazo de reflexión de al menos un día para las decisiones grandes y una segunda mirada externa, por ejemplo un librero de confianza, otra editora o un asesor que no gane con la decisión. Dar espacio entre la propuesta y la firma protege más que un reglamento largo.
 
-Sin clasificación, una errata en una solapa pesa igual que una dosis equivocada. Propón tres niveles. **Grave**: puede dañar, engañar o impedir la venta (alérgeno omitido, autor equivocado en la portada, permiso ausente). **Relevante**: afecta comprensión o uso (índice desplazado, referencia rota). **Menor**: errata aislada sin efecto en el sentido.
+Si la casa crece, conviene rotar a quien actúa como abogado del diablo, con el encargo explícito de buscar fallos. Así la objeción no parece personal y nadie queda como el aguafiestas habitual. También puede pedirse que cada miembro puntúe por separado antes de la reunión, con los mismos criterios, y que las diferencias grandes sean el punto de partida de la conversación.
 
-Anota además la etapa en que nació y la etapa en que se detectó. Esa pareja es la información más valiosa: si los errores nacen en el original y se detectan en pruebas, las puertas tempranas fallan.
+**Límite.** Las puntuaciones no son votos ni sustituyen el juicio. Sirven para mostrar dónde hay desacuerdo, no para promediarlo y dar por resuelta una duda que nadie ha mirado.
 
-### Medir sin castigar
+### El comité editorial
 
-Mide errores detectados antes y después de publicar. Antes: indican que las revisiones trabajan. Después: indican lo que se escapó. Un aumento de errores detectados antes puede ser buena noticia: se está mirando mejor. No compares personas con conteos; el número de errores depende del original, del género, del tiempo disponible y de qué tan cuidadosa es la búsqueda.
+Un **comité editorial** reúne varias miradas para evaluar propuestas: editorial, comercial, producción, a veces un especialista externo. Su valor está en corregir lo que quien propone no ve. Su riesgo está en diluir la responsabilidad o convertirse en un trámite que solo aprueba.
 
-Si usas las cifras para premiar o castigar, la gente dejará de anotar. Usa las cifras para preguntar qué parte del proceso falló.
+Para que funcione: orden del día con propuestas escritas enviadas con antelación; ficha de viabilidad completa; cada miembro dice su objeción más fuerte antes de que se conozca la opinión de la dirección, para que no se alinee; una resolución clara entre aprobar, rechazar o pedir datos con fecha; y un acta breve.
 
-### Aprender de un error
+El orden importa. Si la persona con más jerarquía habla primero, muchas objeciones desaparecen. Una práctica útil es el ejercicio de **«se fracasó»**: antes de aprobar, imagina que dentro de un año el libro fue un desastre y cada uno escribe por qué. Hace salir riesgos que nadie quería mencionar en tono de entusiasmo.
 
-![Ciclo de detectar un error, clasificarlo, buscar la causa, cambiar el proceso, comprobar el efecto y volver a detectar](../../../assets/diagramas/clases/38-17-2.svg)
+**Contraejemplo.** Un comité recibe la propuesta en la misma reunión, sin números, y escucha primero a la directora decir que le encanta. Todos asienten. Se aprueba. Eso no es deliberación; es una ceremonia.
 
-El ciclo muestra que corregir el ejemplar no cierra el asunto. La conclusión es que la mejora ocurre al cambiar algo en el proceso y comprobar su efecto. Deja de valer si todo error genera una regla nueva: algunos son aleatorios y raros; añadir controles para cada uno engorda las listas y las vuelve inútiles.
+### El gusto y el negocio
 
-Para buscar la causa, pregunta varias veces «qué permitió esto». Ficticio: el índice desplazado ocurrió porque se añadió un prólogo tras generar el índice. ¿Qué permitió no regenerarlo? No había paso de regeneración después de cambios de paginación. El cambio: regla de regenerar y verificar índice tras el último cambio de paginación y casilla en la lista final. No se concluye que la maquetadora fue descuidada.
+Una editorial vive de criterio, y el criterio tiene mucho de gusto. No se trata de eliminarlo, sino de separar dos preguntas. La primera: ¿es un buen libro y coherente con lo que somos? Es editorial. La segunda: ¿podemos sostenerlo, y con qué riesgo? Es de negocio. Un libro puede aprobar la primera y suspender la segunda, o al revés.
 
-### Trazar la versión que se revisó
+Una manera de proteger el gusto es reservarle un espacio explícito: un **cupo de apuesta**, es decir, una parte del presupuesto para títulos cuyo retorno es incierto. La regla podría ser que hasta el 20 % del gasto de producción se destine a apuestas, que se decida de antemano y que no se financie quitando dinero a compromisos ya adquiridos. El porcentaje es una decisión de la casa, no una norma.
 
-Ninguna revisión vale si después alguien cambia el archivo. Cada puerta debe decir sobre qué versión se aplicó, con nombre y fecha, y cualquier cambio posterior obliga a preguntar qué controles hay que repetir. Un cambio de dos líneas en una página puede mover la paginación de todo un capítulo, y con ella el índice y las referencias.
+Con un cupo, el fotolibro de Inés no se prohíbe: compite con las demás apuestas y quien lo quiere debe mostrar cuánto cupo consume y qué se sacrifica.
 
-Acuerda una regla sencilla para cambios tardíos: quién puede pedirlos, quién los aplica, qué se vuelve a revisar y quién lo confirma. Sin esa regla, el error más común es que la versión que se envió a imprenta no sea la que alguien aprobó. La prueba es poder contestar, para cualquier libro, qué archivo se imprimió y quién lo revisó.
+### Decidir con incertidumbre: escribir el supuesto, no la certeza
 
-### Lectura con ojos de lector
+Las decisiones editoriales se toman casi siempre sin saber cuántos lectores habrá. La tentación es esperar a tener certeza, que no llegará, o fingir que ya se tiene. Hay una tercera vía: escribir el supuesto con un rango y señalar cuál cambiaría la decisión. «Esperamos entre 400 y 700 ejemplares en doce meses; con menos de 450 no conviene imprimir más de 600».
 
-Antes de la última puerta, dedica una revisión breve a la experiencia de quien abrirá el libro. Recorre portada, contraportada, solapas, página legal, índice y primeras páginas como lo haría alguien en una librería. Busca lo que desconcierta: un subtítulo que no coincide con el índice, una promesa de contracubierta que el contenido no cumple, un tamaño de letra difícil en una nota importante. Estos fallos no siempre aparecen en una corrección lineal, porque nacen del conjunto. Pide que lo haga alguien que no haya seguido el proyecto y anota sus dudas sin defenderte.
+Así la discusión cambia. Ya no se discute si el libro «va a gustar», sino si el rango es razonable y qué prueba barata podría estrecharlo: una preventa, una lectura pública, una conversación con tres librerías, un fragmento en una revista. Cada prueba tiene un costo y un plazo, y la decisión puede dividirse en dos pasos: gastar poco para aprender y comprometer el resto solo si se cumple la condición.
 
-### Calidad y calendario
+**Ejemplo.** Antes de imprimir un libro sobre oficios, Arrayán abre reservas durante seis semanas. Si alcanzan 120, imprime 800; si no, hace una tirada corta de 250. El umbral se fijó antes de abrir las reservas, y esa es la parte que protege de la autoindulgencia: nadie puede redefinir el éxito cuando la cifra ya se conoce.
 
-La calidad tiene un costo en horas. Si el calendario no las reserva, la política se cumple en el papel. Calcula horas por nivel y tipo de obra, inclúyelas en el calendario maestro y protege la corrección y las pruebas cuando se atrase el original. La forma común de perder calidad es comprimir las últimas etapas para recuperar un atraso ajeno.
+**Contraejemplo.** Las reservas llegan a 60 y la directora declara que «el interés es enorme, la gente compra al final». Quizá tenga razón, pero ha cambiado la regla después de verla fallar. El registro debe mostrar cuándo y quién la cambió, con nuevas razones; si no las hay, se mantiene la regla original.
 
-Define una regla: si un original llega tarde, se decide explícitamente entre mover la fecha, reducir el alcance o reforzar recursos. «Que corrección vaya más rápido» no es una decisión; es trasladar el riesgo sin nombrarlo.
+### Conflictos de interés
 
-### Colaboradores externos
+Un **conflicto de interés** existe cuando una persona que decide tiene un interés propio que puede influir en su juicio: un familiar autor, una relación con un proveedor, una participación en otra empresa, una deuda, un regalo importante. No es una acusación; es una situación. Lo dañino es ocultarla.
 
-La política vale también para quien trabaja fuera. Entrega la hoja de estilo, el nivel de corrección, la lista de su etapa, el formato de anotación de dudas y la forma de entrega. Pide que comuniquen problemas pronto. Evalúa la relación con criterios acordados y no solo por el precio.
+El procedimiento tiene tres pasos: **declarar** antes de tratar el asunto; **evaluar** con los demás si afecta; **gestionar**, por ejemplo dejando de votar, pidiendo una segunda cotización o que otra persona negocie. Todo queda en el registro.
 
-### El manual de una página por etapa
+Las editoriales pequeñas viven de redes de afecto y conocimiento. Publicar a un amigo no está mal; decidirlo sola y sin mencionarlo, sí pone en riesgo la confianza de socios, autores y colaboradores.
 
-Cada página responde: objetivo de la etapa, entradas, tareas, criterios de aceptación, lista de verificación, responsable, excepciones y señales de alarma. Una página obliga a priorizar. Los detalles viven en anexos o en la hoja de estilo.
+También cuenta el conflicto de la propia casa: cuando publica libros pagados por sus autores y los presenta como seleccionados por mérito, hay un interés en aceptar cualquier manuscrito. La transparencia sobre quién paga protege al autor y la reputación.
 
-Que las páginas se prueben con alguien nuevo. Si no puede saber qué entregar ni cuándo parar, la página no está lista.
+### Cómo deliberar: desacuerdo sin parálisis
 
-### Calidad según el tipo de obra
+Una buena decisión escucha objeciones y luego avanza. Acuerda que, una vez decidido, quien discrepó puede dejar su objeción anotada y después apoya la ejecución, salvo que haya un problema ético o legal. Si hay empate entre dos decisores, define antes una salida: se pospone con fecha y datos que faltan, decide una tercera persona o no se hace. Para decisiones de gasto grande, «no se hace» es un desempate prudente.
 
-Una misma política general se concreta de formas distintas. En narrativa, los riesgos habituales son incoherencias de trama, nombres que cambian, saltos de tiempo sin explicación y una corrección que borra la voz. Pide una hoja de personajes y lugares y que quien edita la use. En ensayo, el riesgo está en las afirmaciones, las citas y las referencias: conviene un cotejo de citas y un criterio sobre qué se verifica. En libros prácticos, el riesgo es que las instrucciones no funcionen: recetas, ejercicios o esquemas requieren una prueba por alguien que los siga sin conocerlos. En libros ilustrados, la relación entre imagen y texto, el color y la legibilidad piden revisión en papel y no solo en pantalla. En traducciones, hay que cotejar contra el original, definir quién decide ante la ambigüedad y respetar el trabajo de quien traduce.
+No todo debe decidirse por consenso. El consenso es valioso para reglas generales y lento para cosas cotidianas.
 
-No necesitas un manual distinto para cada género. Necesitas una base común y un anexo breve por familia, con los tres o cuatro controles que solo esa familia exige. Así la lista sigue corta y relevante.
+### El registro de decisiones
 
-### Las dudas al autor
+El **registro de decisiones** es una lista breve: fecha, asunto, opciones consideradas, decisión, quién decidió, razones, supuestos, riesgos aceptados, conflictos declarados y fecha de revisión. Cinco líneas bastan.
 
-Las dudas son parte de la calidad y su manejo suele ser el punto débil. Sin un formato, llegan sueltas por correo, se responden a medias y se pierden. Define cómo se anotan, numeradas y con la página, y cómo se responden: acepto, rechazo, explico. Fija un plazo y qué pasa si no hay respuesta.
+Su valor aparece después. Cuando un título fracasa, puedes mirar qué se sabía entonces. Sin registro, la memoria reescribe: quien aprobó dirá que siempre tuvo dudas y quien se opuso recordará haberlo dicho más fuerte. Con registro, aprendes del proceso y no discutes recuerdos.
 
-Distingue dudas de decisiones que requieren autorización. Una coma puede resolverse según la hoja de estilo; cambiar una cifra o una afirmación exige la conformidad del autor. Guarda las respuestas junto al título. Cuando alguien pregunte por qué una frase quedó así, habrá una razón escrita.
+**Ejemplo de entrada.** «12 de marzo. Contratar ensayo de humedales. Opciones: aprobar con tirada 1.200; aprobar con 700; rechazar. Decisión: aprobar 700 con posibilidad de reimpresión. Decide: Inés y Paula. Razones: coincide con la línea y hay preventa posible. Supuestos: 450 ventas netas en doce meses; una institución comprará 100. Riesgo: que la institución no compre. Revisión: 30 de septiembre».
 
-Trata al autor como colaborador y no como obstáculo. Una duda bien explicada, con la propuesta y el motivo, se responde antes y con menos tensión que una marca en rojo sin contexto.
+### Decisión y resultado
 
-### Puertas sin burocracia
+Una buena decisión puede salir mal y una mala puede salir bien por suerte. Juzga la decisión por la información disponible, el proceso y la coherencia con las reglas; juzga el resultado por lo que ocurrió. Confundirlos enseña mal: si se premia el acierto con suerte, se repetirá la imprudencia; si se castiga un fracaso bien razonado, nadie volverá a apostar.
 
-Una puerta no tiene que ser una firma en papel. Puede ser un estado en el calendario maestro que solo se cambia cuando los criterios se cumplen. Lo importante es que el paso sea visible y que alguien sea responsable de decir «todavía no».
+En la revisión, pregunta: ¿qué supuestos fallaron? ¿Había señales que ignoramos? ¿Las reglas funcionaron? ¿Qué cambiaría de la regla, no de la persona?
 
-Evita puertas para todo. Cada puerta cuesta tiempo y puede volverse un trámite que la gente aprende a sortear. Pon puertas donde un error sería caro de arreglar después: aceptación del original, paso a maqueta, envío a imprenta y publicación de la versión digital. Entre ellas, confía en el oficio y en la hoja de estilo.
+### Rendir cuentas
 
-Revisa si las puertas cumplen su función. Si nunca detienen nada, quizá son decorativas o quizá el trabajo previo es excelente. Averígualo mirando cuántos errores se descubren después y en qué etapa habrían podido detectarse.
+Decidir lleva consigo informar. Paula puso capital y no participa del día a día; necesita saber lo suficiente para confiar y para intervenir cuando corresponda. Un informe trimestral de una o dos páginas con el tablero de indicadores, las decisiones grandes del periodo, los conflictos declarados y lo que viene basta para una casa como Arrayán. Informar no es pedir permiso para todo, sino evitar sorpresas.
 
-### El control independiente
+Hay rendición hacia fuera también. A los autores se les rinden cuentas de ventas y regalías en las fechas pactadas. A quien otorgó un fondo, se le informa según las condiciones de la convocatoria. A los proveedores y colaboradores se les avisa cuando una decisión afecta su trabajo. La regla útil es preguntar, para cada decisión grande, quién se enteraría tarde y le molestaría con razón, y ponerlo en la lista de informados.
 
-Quien escribió o maquetó algo suele leer lo que quiso poner. Por eso conviene que la revisión final la haga otra persona. En una casa pequeña, la independencia puede ser parcial: la editora revisa la cubierta que diseñó otra, el comercial lee la contraportada, alguien ajeno al título mira la página legal. Intercambiar tareas entre colegas cuesta poco y encuentra errores que la familiaridad esconde.
+**Ejemplo.** Arrayán aplaza una novedad de la primavera al otoño. Se informa a Paula, a la autora, a la diseñadora que tenía reservada la semana, a la distribuidora y a la librería que esperaba la presentación. Sin esa lista, cinco personas lo habrían sabido por rumores.
 
-Cuando no hay nadie más, cambia tú el modo de mirar: imprime, lee en voz alta, revisa de atrás hacia delante las cifras, deja pasar una noche. No es tan bueno como otra persona, pero mejora bastante respecto a releer el mismo archivo en la misma pantalla.
+### Cuando hay que parar
 
-### La relación entre calidad y presupuesto
+Las reglas también dicen cuándo detener un proyecto. Sin un criterio previo, el dinero ya gastado empuja a seguir: se piensa en lo que se ha puesto y no en lo que falta por poner. Lo gastado y no recuperable se llama **costo hundido** y no debe pesar en la decisión de continuar; importa lo que costará seguir frente a lo que puede obtenerse.
 
-La política de calidad tiene que caber en el presupuesto. Calcula, para cada nivel, horas internas y costo externo, y ponlo en la ficha del comité. Así se aprueba el título sabiendo lo que costará cuidarlo. Un libro que necesita doble lectura y verificación experta y se aprobó con presupuesto de corrección simple tendrá problemas antes de empezar.
+Define puntos de control: antes de encargar diseño, antes de imprimir, antes de reimprimir. En cada uno, una condición: por ejemplo, seguir solo si el texto final llegó, los permisos están completos y el presupuesto actualizado no supera en más de un 10 % el aprobado.
 
-Cuando haya que recortar, elige qué reducir de forma consciente y di el riesgo que se asume. Recortar la verificación en una obra práctica no es equivalente a recortar una segunda lectura de estilo en una novela breve. Y nunca recortes en lo que puede dañar a una persona.
+### Delegar sin perder control
 
-### Auditar el proceso
+Delegar es dar autoridad para decidir dentro de límites claros. «Tomás puede reimprimir hasta 1.000 um sin consultar si las existencias están bajo dos meses» es delegación. «Tomás, ocúpate de las reimpresiones» es una esperanza. Las delegaciones escritas se revisan con la experiencia: si nunca hay problema, se amplían; si aparecen, se acotan.
 
-De vez en cuando, toma un libro ya publicado y recorre su historia: ¿se cumplieron las puertas?, ¿se registraron las excepciones?, ¿la hoja de estilo se usó?, ¿las dudas quedaron cerradas? No es una inspección de personas. Es comprobar si la política que escribiste se parece a lo que ocurre. Las diferencias muestran reglas imposibles de cumplir, que hay que cambiar, o hábitos que hay que reforzar.
+### Leer una delegación con sus límites
 
-Hazlo con dos o tres títulos al año, elegidos al azar y no solo los que salieron mal. Los que salieron bien también enseñan qué hábitos merece conservar. Comparte el resultado en una página con hallazgos, decisiones y responsable.
+Antes de firmar una delegación, pruébala con un caso extremo: ¿qué pasa si la persona delegada la usa al máximo cada mes? Si el resultado compromete la caja de la casa, el límite debe expresarse también por periodo, no solo por operación. Una delegación de 1.000 um por reimpresión, sin tope trimestral, puede sumar cuatro o cinco veces esa cifra sin que nadie haya decidido gastarla.
 
-### Reimpresiones y nuevas ediciones
+### Emergencias
 
-La calidad no termina en la primera tirada. Guarda un registro de correcciones pendientes por título: erratas detectadas por lectores, datos que cambiaron, permisos que vencen. Antes de reimprimir, revisa esa lista y el precio y el depósito legal o identificadores que correspondan según tu país. Cambiar de edición puede exigir un nuevo identificador según las reglas de la agencia del ISBN; verifícalo antes de decidir.
+Habrá decisiones que no pueden esperar al comité: un error grave detectado el día de imprenta, una amenaza legal. Define quién actúa solo, qué puede hacer, cuánto puede gastar y a quién informa después, y en cuánto plazo. La regla de emergencia no debe convertirse en la puerta para saltarse la regla normal.
 
-Define quién recoge los avisos de lectores y cómo se agradecen. Un lector que señala una errata está ayudando; respóndele con sencillez y anota el aviso en el lugar donde se preparará la reimpresión.
+### Las reglas sobre autores y lectores
 
-### Introducir la política sin paralizar
+La gobernanza no se limita al dinero. Conviene dejar escrito quién puede autorizar correcciones de contenido después de la publicación, quién responde una queja de un lector o de una persona aludida, cómo se protege la confidencialidad de los manuscritos y qué límites no se cruzan aunque haya dinero: publicar algo que sabemos falso, omitir un crédito, ocultar quién pagó una edición. Estos límites se escriben como prohibiciones claras y no se someten a umbrales, porque no son cuestión de cuánto cuesta.
 
-No publiques veinte páginas de golpe. Empieza con dos etapas donde ya hubo problemas, escríbelas con quienes las hacen, prueba con el siguiente título y ajusta. Después añade otra. Una política escrita con el equipo se cumple mucho más que una impuesta, porque recoge los casos raros y quita controles inútiles.
+También vale la pena decidir qué ocurre si quien dirige falta por enfermedad o deja la casa: quién tiene las claves, los contratos y la autoridad de firma, y por cuánto tiempo. Una casa que depende por completo de una persona no tiene gobernanza frágil solo cuando esa persona se ausenta; la tiene siempre, aunque no se note.
 
-Explica el propósito con la misma honestidad que cualquier cambio: se trata de que el trabajo bien hecho no dependa de la suerte. Y ofrece una vía para decir que una regla no funciona, con un plazo de respuesta.
+### Proporción y revisión de las reglas
 
-### La voz del autor y el límite de la política
-
-Una política de calidad puede convertirse en un molde que aplasta. Las reglas de lengua no sustituyen el juicio sobre la voz: un narrador que habla con giros coloquiales no necesita una corrección que lo normalice. Escribe en la política cuándo se respeta una elección de autor y cómo se documenta, para que la correctora no la «arregle» en cada revisión.
-
-### Instrucciones al autor como prevención
-
-Muchos errores se evitan antes de que exista el original. Unas instrucciones claras para autores dicen cómo entregar el texto, cómo nombrar archivos, cómo marcar niveles de título, qué resolución deben tener las imágenes, cómo citar y qué permisos hay que aportar. Escríbelas en lenguaje sencillo, con un ejemplo de cada cosa, y envíalas al firmar el contrato y no al final.
-
-Cuida que sean realistas. Pedir un formato que requiere programas que el autor no tiene solo produce archivos improvisados. Ofrece una plantilla y una persona a quien preguntar. Cuando las instrucciones se incumplen de forma repetida, revisa si son confusas antes de culpar a quien las recibe.
-
-Esta es una de las formas más baratas de calidad. Una hora dedicada a escribir bien la instrucción ahorra muchas en corrección, y mejora la relación porque el autor sabe qué se espera de él.
-
-### Comprobar la ficha y los datos
-
-El interior puede estar perfecto y la ficha del libro equivocada. Precio, formato, número de páginas, categoría, nombre de los autores, identificador y fecha de publicación viajan a librerías y catálogos. Una discrepancia confunde a lectores y puede afectar ventas. Incluye en la puerta final un cotejo entre la ficha maestra, la cubierta, la página legal y el archivo de publicación.
-
-Define quién hace ese cotejo y cuándo. Lo ideal es antes de enviar los datos a terceros, porque corregir después exige que cada receptor actualice. La clase de gobernanza de datos y metadatos desarrolla dónde debe vivir cada dato para que el cotejo sea breve.
-
-### Calidad y bienestar del equipo
-
-La fatiga produce errores. Jornadas largas al final de una temporada, cambios de última hora y lecturas continuas reducen la atención. Una política que exige perfección sin reservar descansos se contradice. Planifica que la lectura de pruebas no sea la tarea de la última hora de un día agotador y reparte los picos usando el calendario maestro.
-
-También importa cómo se habla de los errores. Si cada errata se comenta con reproche en público, quien corrige empezará a esconder dudas. Si se comenta en privado y se mira la causa, preguntará antes. La calidad crece donde la gente puede decir que no está segura sin pagar por ello.
-
-### Medir la puerta, no solo el final
-
-Además de contar errores, mide cuántos títulos pasan cada puerta a la primera y cuántos vuelven atrás. Un porcentaje alto de retornos puede señalar criterios mal comunicados o entregas apresuradas. Si nunca vuelve nada, comprueba que la puerta se usa. Combina ese dato con la conversación: qué hizo falta que no estaba escrito.
-
-Conecta estas cifras con el tablero directivo solo si cambian decisiones. Los errores graves publicados suelen merecer un lugar; el detalle de cada puerta vive en el área que la opera.
-
-### Qué hacer cuando la política falla
-
-Habrá un libro que pasó todas las puertas y aun así salió con un error importante. No concluyas que la política no sirve. Comprueba si se cumplió. Si se cumplió y el error pasó, la lista tiene un hueco o la tarea requería juicio que no estaba cubierto. Si no se cumplió, averigua por qué: falta de tiempo, falta de claridad, excepción no registrada. Cada respuesta pide un remedio distinto.
-
-Comunica el resultado al equipo sin nombres. Aprender juntos sirve más que una reprimenda y protege la disposición a informar. Y reconoce también lo que funcionó: una puerta que detuvo un error grave merece que se diga, porque muestra que el tiempo invertido tuvo efecto.
-
-### Cuando la calidad entra en conflicto con la fecha
-
-Define quién puede autorizar pasar una puerta con pendientes, qué pendientes son admisibles y cuáles no. Los errores graves no se negocian; un defecto menor puede aceptarse con registro y corrección en la reimpresión. La decisión se escribe para que, si el mismo problema vuelve, se sepa que se aceptó y por qué.
+Una microeditorial con un documento de veinte páginas y un comité semanal gastará en gobierno lo que necesita para publicar. Empieza con una página y añade solo lo que un problema haya mostrado que falta. Fija una revisión anual de las reglas: qué se saltó, por qué, qué estorbó.
 
 ## Ejemplo guiado
 
-### Caso 1: los tres incidentes de Puerto Aldaba
+Caso ficticio con cifras hipotéticas.
 
-Ficticio. Inés reconstruye los tres casos. La errata de portada nació en el texto de cubierta, escrito a última hora y no sujeto a corrección. El índice nació en un cambio tardío de paginación. El alérgeno nació en un original aceptado sin la comprobación de ingredientes. Ninguno se debe a que alguien sea descuidado; los tres caen en huecos del proceso.
+### Paso 1: el borrador de reglas
 
-Decide tres cambios: todo texto visible en cubierta pasa por corrección y cotejo con la ficha; después del último cambio de paginación se regeneran y revisan índices; los libros de cocina tienen verificación cruzada entre ingredientes, preparaciones y lista de alérgenos. Fija responsables y fecha de revisión. En los tres títulos siguientes mide si aparece algo equivalente.
+Antes: «Las decisiones importantes las conversamos». No dice qué es importante, con quién ni cuándo.
 
-### Caso 2: una página del manual, antes y después
+Después, Inés, Paula y Tomás escriben: proyectos hasta 4.000 um, decide Inés con informe de Tomás; sobre 4.000 um o con riesgo legal, deciden Inés y Paula tras comité; cualquier relación personal o económica con un proponente se declara antes; lo aprobado se revisa en la fecha indicada.
 
-Antes (texto inventado): «La corrección debe ser exhaustiva y de calidad.»
+### Paso 2: el fotolibro
 
-Después: «Etapa: corrección ortotipográfica. Entrada: versión editada, hoja de estilo, ficha maestra. Tareas: ortografía, puntuación, coherencia de grafías y numeración; anotar dudas sin reescribir. Aceptación: cero dudas sin respuesta registrada y sin marcas pendientes. Lista: nombres propios contra la hoja; cifras repetidas coinciden; citas con formato; índice provisional. Responsable: correctora. Excepción: autorizada por edición y registrada. Alarma: cambios de contenido tras la corrección.»
+Inés presenta la propuesta con ficha: costo estimado 14.000 um, tirada 600, precio de tapa 60 um, neto 36 um por ejemplar, costo variable 12 um. Declara que conoce al fotógrafo desde hace veinte años.
 
-La segunda se puede entregar a un colaborador externo y se puede comprobar.
+Cálculo: margen por ejemplar 36 menos 12 menos regalía de 3 um, es decir 21 um. Los costos fijos son lo que resta del total una vez separadas las copias: si el total de 14.000 um incluye 600 por 12, es decir 7.200 um de variable, la preparación es 6.800 um. Punto de equilibrio: 6.800 entre 21, unos 324 ejemplares. Pero la inversión total expuesta es 14.000 um más regalías según ventas.
 
-### Caso 3: un original que llega incompleto
+### Paso 3: el comité
 
-Ficticio. Un autor envía el texto de un libro práctico sin seis de las fotografías y sin permisos de otras dos. La fecha está anunciada. La editora propone empezar a maquetar para no perder el turno. Inés consulta la puerta de aceptación: el original no la cumple. Calcula el costo de empezar: maquetar con huecos obliga a rehacer la composición cuando lleguen las imágenes, y los permisos pueden obligar a cambiar el contenido.
+Objeciones: Tomás señala que 14.000 um dejan la caja mínima en negativo en agosto. Paula pregunta quién comprará 324 ejemplares a 60 um. La especialista invitada dice que hay una fundación que podría apoyar, pero su convocatoria cierra en junio. El ejercicio de «se fracasó» produce tres causas: precio alto para el público, caja insuficiente, atraso del fotógrafo.
 
-Decide una excepción acotada: se maquetan solo los capítulos completos, con fecha límite para recibir imágenes y permisos, y la advertencia escrita de que, si no llegan, se mueve la publicación. Lo registra con quién autoriza y cuándo se revisa. El autor recibe la misma información en un mensaje claro. La puerta no se rompe en silencio: se abre una rendija con condiciones, y todos saben cuáles son.
+### Paso 4: la resolución
+
+**Antes** del procedimiento, se habría firmado. **Después**: «No se aprueba en este formato. Se aprueba preparar una maqueta de 16 páginas con tope de 900 um y postular al fondo. Condición para reconsiderar: fondo concedido por al menos 6.000 um o preventa de 200 ejemplares. Decide: Inés y Paula. Conflicto: Inés declara amistad; Paula negocia con el fotógrafo. Revisión: 15 de julio».
+
+El libro no muere; se protege la caja y se convierte un deseo en una prueba barata.
+
+### Paso 5: la revisión de julio
+
+El fondo no se concedió; la preventa alcanzó 140. Se cumple la regla: no se sigue en gran formato. Se ofrece al fotógrafo una edición pequeña de 300 ejemplares que cuesta 5.500 um, dentro de lo que la casa puede sostener, con una nueva decisión y nuevos supuestos. El registro muestra que la decisión de marzo fue razonable aunque el desenlace no fuera el soñado.
+
+### Paso 6: una decisión pequeña que se vuelve grande
+
+En agosto Tomás reimprime 300 ejemplares de un ensayo por 900 um, dentro de su delegación. En septiembre una institución propone comprar 1.500 ejemplares con sello propio si se entrega en noviembre, y pide un descuento fuerte. El monto y el plazo superan la delegación y el pedido compromete caja y calendario. Tomás no contesta que sí por ganar la venta: lleva la propuesta a Inés con el costo, el margen, la fecha de pago de la institución y la capacidad de la imprenta.
+
+El análisis muestra que el margen es bajo pero positivo y que el cobro llegaría en enero, un mes después de pagar a la imprenta. Deciden aceptar solo con un anticipo del 40 %, registrado como condición. La regla funcionó porque el umbral miraba el compromiso total y no solo la impresión inicial.
+
+### Paso 7: revisar la regla, no solo el caso
+
+Al cabo de un año, los tres revisan el documento. Encuentran que la regla de los 4.000 um se invocó cuatro veces y funcionó, pero que dos compromisos de traducción, firmados con anticipos pequeños y pagos repartidos en dos años, pasaron por debajo. Añaden entonces que el umbral se calcula sobre el total comprometido durante toda la vida del contrato. La mejora nació de un hueco observado, no de una teoría, y queda anotada con su fecha para que la próxima revisión sepa por qué existe.
 
 ## Práctica
 
-### Taller: tu manual de calidad
+### Taller: reglas de decisión y registro
 
-**Materiales:** un título de tu caso, sus versiones, errores conocidos (reales o inventados) y el calendario.
+**Materiales.** Tu plan de catálogo, tu flujo de caja, tu tablero y la ficha de viabilidad de un título.
 
-**Paso 1 (20 minutos).** Define calidad para dos líneas de tu caso con criterios observables. Entregable: `definicion-calidad.md`.
+**Tiempo.** Unos 100 minutos.
 
-**Paso 2 (40 minutos).** Lista las etapas y escribe entradas, salidas y criterios de aceptación.
+1. **Inventario de decisiones (15 min).** Lista diez decisiones recurrentes.
+2. **Roles (20 min).** Propone, opina, decide, se informa.
+3. **Umbrales (20 min).** Con dinero, riesgo, reversibilidad y plazo; justifica cada cifra con tu caja.
+4. **Conflictos (10 min).** Define qué se declara, cuándo y qué se hace.
+5. **Puntos de control (10 min).** Tres momentos para continuar o parar.
+6. **Registro (15 min).** Tres entradas, una con conflicto declarado.
+7. **Prueba (10 min).** Intenta saltarte una regla con un truco, como fraccionar gastos, y ciérralo.
 
-**Paso 3 (30 minutos).** Redacta una lista por etapa, máximo diez puntos, cada uno con verbo y objeto.
-
-**Paso 4 (25 minutos).** Define niveles de corrección y la regla para asignarlos.
-
-**Paso 5 (25 minutos).** Crea un registro de errores con gravedad, origen y detección, y carga cinco casos.
-
-**Paso 6 (30 minutos).** Elige un error, busca la causa y escribe el cambio de proceso. Compila `manual-calidad.md`.
-
-**Paso 7.** Pide a otra persona que use una página para revisar unas pruebas con errores que tú hayas sembrado. Anota qué encontró y qué no.
-
-Antes de cerrar el manual, pregunta a cada responsable qué punto de su lista le parece inútil y cuál echa en falta. Esas dos respuestas suelen mejorar más que cualquier revisión hecha desde la gerencia, porque nacen de quien ve el error de cerca.
+**Entregables.** `reglas-decision.md` y `registro-decisiones.csv` con fecha, asunto, opciones, decisión, decisor, razones, supuestos, conflicto y revisión.
 
 ## Ejercicios
 
-### 1. Criterio observable
+### 1. Gestión o gobernanza
 
-Convierte «que el diseño sea limpio» en tres criterios.
+Clasifica seis frases de la vida de una editorial.
 
-**Criterio de aceptación:** cada uno se puede verificar mirando las páginas.
+*Criterio:* cada una con su razón. *Pista:* pregunta si define autoridad o ejecuta trabajo.
 
-**Pista:** márgenes iguales a la plantilla, ninguna tabla cortada sin encabezado repetido, jerarquía de títulos consistente.
+### 2. El umbral fraccionado
 
-### 2. Clasifica
+Un proveedor propone facturar en tres partes para no superar el límite. Escribe la regla que lo impide.
 
-Gravedad de: un nombre mal escrito en agradecimientos; una fecha histórica errónea en un ensayo; un código de barras ilegible.
+*Criterio:* aplica al proyecto completo, incluidos costos previsibles. *Solución orientativa:* «El umbral se calcula sobre todos los compromisos de un mismo proyecto, firmados o previsibles en doce meses».
 
-**Criterio de aceptación:** justificación por efecto.
+### 3. Conflicto en el comité
 
-**Solución comentada:** el primero menor o relevante según la persona afectada; el segundo relevante o grave según el argumento; el tercero grave porque impide la venta en muchos puntos.
+El evaluador de un manuscrito es pareja del autor. Describe el procedimiento.
 
-### 3. Origen y detección
+*Criterio:* declarar, apartar de voto, otro evaluador y registro. *Pista:* el evaluador puede aportar datos, pero no decidir.
 
-Un error de cifra aparece en pruebas y venía del original. ¿Qué puerta falló?
+### 4. Buena decisión, mal resultado
 
-**Criterio de aceptación:** nombra la puerta y propone un control.
+Inventa un caso y sepáralos.
 
-### 4. Lista corta
+*Criterio:* supuestos razonables y explicación de lo que falló. *Solución:* preventa prudente y una crisis externa que cerró librerías; la decisión sigue siendo defendible.
 
-Recorta una lista de veinticinco puntos a ocho.
+### 5. Costo hundido
 
-**Criterio de aceptación:** justifica qué se previene por otra vía.
+Ya gastaste 3.000 um y faltan 5.000 um; ahora esperas ingresos de 4.000 um. ¿Sigues? Discute.
 
-### 5. Fecha contra calidad
+*Solución comentada:* seguir gasta 5.000 para ganar 4.000: pérdida adicional de 1.000. Detener pierde los 3.000 ya gastados, pero no más, salvo que haya compromisos o motivos no monetarios, como cumplir con el autor, que debes declarar.
 
-El original llega tres semanas tarde. Escribe tres opciones con su costo.
+### 6. Regla de emergencia
 
-**Criterio de aceptación:** ninguna es «ir más rápido» sin más.
+Redacta quién puede detener una imprenta a última hora y con qué límite.
 
-### 6. Excepción
-
-Redacta una autorización para publicar con un defecto menor.
-
-**Criterio de aceptación:** dice qué, por qué, quién autoriza y cuándo se corrige.
+*Criterio:* persona, alcance, gasto máximo, plazo de informe. *Pista:* detener suele costar menos que imprimir mal.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| La calidad depende de una persona | Criterios tácitos | Escribir criterios y suplencias |
-| Listas marcadas sin mirar | Demasiados puntos vagos | Pocos, concretos, con verbo |
-| Se comprimen pruebas | Atrasos ajenos | Decidir explícitamente fecha, alcance o recursos |
-| El mismo error se repite | Se corrige el ejemplar y nada más | Buscar causa y cambiar proceso |
-| Nadie anota errores | Se usan para castigar | Medir para aprender |
-| Cambios de autor tardíos | Sin acuerdo previo | Pactar qué se admite en pruebas |
+| Nadie sabe quién aprobó | No hay decisor por tipo | Tabla de roles con un decisor |
+| Gran gasto comprometido sin aviso | No hay umbral | Umbrales por monto y riesgo |
+| Comité que siempre aprueba | La jerarquía habla primero | Objeciones por escrito antes |
+| Favoritismos ocultos | No hay declaración | Procedimiento de conflictos |
+| Se repite el mismo error | No se registra ni se revisa | Registro con fecha de revisión |
+| Proyecto moribundo que sigue | Pesa el costo hundido | Puntos de control previos |
 
-Los más graves son castigar por errores y comprimir pruebas. El primero destruye la información que necesitas; el segundo traslada a las últimas personas el costo de atrasos que no causaron.
+El error más caro es no tener regla para lo grande; el más frecuente es tenerla y saltarla cuando el proyecto entusiasma. Una regla que solo se aplica a los proyectos aburridos no es una regla.
 
 ## Autoevaluación
 
-1. ¿Por qué un proceso protege el oficio en lugar de sustituirlo?
+1. ¿Qué distingue gobernanza de gestión?
 
 <details><summary>Respuesta</summary>
 
-Porque libera la atención del experto para el juicio y sostiene lo comprobable cuando cambia la persona o falta tiempo.
+La gobernanza define quién decide, cómo y con qué rendición de cuentas; la gestión ejecuta el trabajo dentro de esas reglas.
 
 </details>
 
-2. ¿Qué distingue prevención, detección y corrección?
+2. ¿Por qué un umbral no debe basarse solo en dinero?
 
 <details><summary>Respuesta</summary>
 
-La prevención evita que nazca; la detección lo encuentra; la corrección lo arregla y ajusta el proceso.
+Porque una decisión barata puede ser irreversible o dañar la reputación o comprometer a la casa por años.
 
 </details>
 
-3. ¿Qué es una puerta?
+3. ¿Qué es un conflicto de interés y cuándo es problema?
 
 <details><summary>Respuesta</summary>
 
-Un conjunto de criterios que deben cumplirse para pasar de etapa, con excepciones autorizadas.
+Un interés propio que puede influir en el juicio. El problema mayor es ocultarlo; declarado puede gestionarse.
 
 </details>
 
-4. ¿Cómo asignas el nivel de corrección?
+4. ¿Para qué sirve un cupo de apuesta?
 
 <details><summary>Respuesta</summary>
 
-Según riesgo, género y lo que el lector necesita, no por preferencia ni solo por presupuesto.
+Para sostener títulos inciertos de forma consciente, con un límite acordado y sin poner en riesgo compromisos.
 
 </details>
 
-5. ¿Qué hace buena una lista?
+5. ¿Qué debe contener una entrada de registro?
 
 <details><summary>Respuesta</summary>
 
-Es breve, concreta, usada al decidir y firmada por quien comprobó.
+Fecha, opciones, decisión, quién, razones, supuestos, riesgos, conflictos y fecha de revisión.
 
 </details>
 
-6. ¿Qué dato de un error ayuda más a mejorar?
+6. ¿Cómo se trata el costo hundido?
 
 <details><summary>Respuesta</summary>
 
-La pareja de etapa de origen y etapa de detección, junto a su gravedad.
+No se usa para justificar seguir: se comparan el costo que falta y lo que puede obtenerse.
 
 </details>
 
-7. ¿Más errores detectados antes de publicar es malo?
+7. ¿Por qué la objeción debe expresarse antes de saber la opinión de la dirección?
 
 <details><summary>Respuesta</summary>
 
-No necesariamente; puede indicar que las revisiones miran mejor.
+Para reducir que las personas se alineen con la jerarquía y oculten dudas.
 
 </details>
 
-8. ¿Cuándo no conviene añadir un control?
+8. ¿Se puede juzgar una decisión solo por su resultado?
 
 <details><summary>Respuesta</summary>
 
-Cuando el error es raro y aleatorio y el control alargaría las listas sin efecto.
+No: hay que mirar la información, el proceso y la coherencia con las reglas, además de lo ocurrido.
 
 </details>
 
@@ -425,71 +405,73 @@ Cuando el error es raro y aleatorio y el control alargaría las listas sin efect
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Criterio de aceptación | acceptance criterion | Condición verificable para aceptar una entrega |
-| Puerta de calidad | quality gate | Punto de control entre etapas |
-| Hoja de estilo | style sheet | Registro de decisiones de lengua y formato |
-| Corrección de pruebas | proofreading | Verificación del texto ya compuesto |
-| Lista de verificación | checklist | Puntos concretos a comprobar |
-| Causa raíz | root cause | Condición que permitió el error |
-| Errata | typo | Error de escritura en la publicación |
-| Fe de erratas | erratum | Nota que corrige errores publicados |
+| Gobernanza | Governance | Reglas de autoridad, decisión y rendición de cuentas |
+| Comité editorial | Editorial board | Grupo que evalúa propuestas antes de decidir |
+| Umbral de aprobación | Approval threshold | Condición que cambia quién decide |
+| Conflicto de interés | Conflict of interest | Interés propio que puede influir en el juicio |
+| Registro de decisiones | Decision log | Constancia de decisiones, razones y supuestos |
+| Cupo de apuesta | Risk allocation | Parte del presupuesto reservada a proyectos inciertos |
+| Costo hundido | Sunk cost | Gasto ya hecho y no recuperable |
+| Punto de control | Stage gate | Momento para continuar, corregir o detener |
+| Delegación | Delegation | Autoridad concedida dentro de límites |
+| Consejo consultivo | Advisory board | Órgano que opina sin decidir |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `manual-calidad.md`, una página por etapa con criterios y lista.
+**Artefacto:** documento de reglas de decisión con roles, montos de aprobación y registro de decisiones.
 
 Lista de verificación:
 
-- Hay definición de calidad por línea.
-- Cada etapa tiene entradas, criterios y responsable.
-- Las listas tienen puntos con verbo y objeto.
-- Se definen niveles de corrección.
-- Las excepciones tienen autorizante.
-- Hay registro de errores con gravedad y etapa.
-- Se cambió al menos un proceso a partir de un error.
+- Cada decisión recurrente tiene un decisor único o una regla de dos.
+- Los umbrales consideran dinero, riesgo, reversibilidad y plazo.
+- Hay procedimiento de conflictos de interés.
+- Hay puntos de control para detener proyectos.
+- El registro tiene al menos tres entradas con supuestos y fecha de revisión.
+- Se indica que la forma societaria depende de la ley aplicable.
 
 | Criterio | Insuficiente | Suficiente | Sólido |
 | --- | --- | --- | --- |
-| Criterios | Generalidades | Observables | Ajustados por tipo de obra |
-| Listas | Largas o vagas | Breves y firmadas | Probadas con usuarios |
-| Aprendizaje | Ninguno | Causa y cambio | Efecto comprobado |
-| Calendario | Ignorado | Horas reservadas | Reglas ante atrasos |
+| Roles | Vagos | Decisor definido | Delegaciones con límites |
+| Control | Solo dinero | Umbrales múltiples | Puntos de control y antifraccionamiento |
+| Aprendizaje | Sin registro | Registro básico | Revisión de supuestos y ajuste de reglas |
 
 ## Límites
 
-No hay un estándar editorial único que fije niveles de corrección; las denominaciones y las prácticas varían por país y casa. Las normas de gestión de calidad, como la familia ISO 9000, ofrecen principios generales que no sustituyen el conocimiento editorial y cuyos requisitos específicos no se desarrollan aquí. La clase no cubre en detalle la técnica de imprenta.
+No define formas jurídicas, responsabilidades de administradores, obligaciones de socios ni contenidos de estatutos, que dependen de la ley aplicable y no es asesoría legal. Las reglas propuestas son un ejemplo pedagógico; el tamaño, el país y la cultura de cada casa piden ajustes.
 
-La IA puede ayudar a detectar incoherencias, pero omite errores y propone cambios que dañan la voz; no reemplaza la revisión humana y su uso se declara. No subas originales inéditos a servicios sin autorización. Accesibilidad: el manual debe poder usarse con lector de pantalla. Ética: no uses los registros de errores contra las personas.
+El registro puede contener datos personales y opiniones sensibles: restringe el acceso y guarda lo necesario. Si usas IA para redactar reglas o resumir actas, declara su uso y no le entregues información confidencial sin autorización; ninguna herramienta debe figurar como decisor.
 
-### Preguntas frecuentes
+En lo ético, la gobernanza protege a las personas sin voz en la mesa: autores, colaboradores, lectores. En accesibilidad, escribe las reglas en lenguaje claro y en un formato que se pueda leer con lector de pantalla.
 
-**¿Una editorial pequeña necesita manual?** Uno breve, sí; puede ser de pocas páginas y crecer con los errores reales.
+### ¿Vale la pena si soy una sola persona?
 
-**¿Quién lo mantiene?** Una persona con nombre, con revisión periódica y aportes de todas las etapas.
+Sí, en versión mínima: un umbral propio, un registro y una segunda opinión externa para lo grande. Te protege de tu entusiasmo.
 
-**¿Y si el autor exige su propia grafía?** Se acuerda, se anota en la hoja de estilo y se aplica con coherencia, salvo que genere error o engaño.
+### ¿Qué hago si el comité no se pone de acuerdo?
+
+Aplica el desempate acordado y deja anotadas las posiciones. Posponer sin fecha no es una decisión.
 
 ## Fuentes
 
-- Organización Internacional de Normalización, *ISO 9001, Sistemas de gestión de la calidad. Requisitos*. Respalda el enfoque por procesos y mejora. (sugerida, no consultada en esta versión)
-- *The Chicago Manual of Style*, University of Chicago Press. Respalda la práctica de hojas de estilo y revisión de pruebas. (sugerida, no consultada en esta versión)
-- Atul Gawande, *The Checklist Manifesto*, Metropolitan Books. Respalda el diseño y uso de listas breves. (sugerida, no consultada en esta versión)
-- W. Edwards Deming, *Out of the Crisis*, MIT Press. Respalda la idea de que muchos fallos nacen del sistema y no de la persona. (sugerida, no consultada en esta versión)
-- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*. Respalda criterios de accesibilidad para contenidos digitales. (oficial, consultada el 2026-12-26)
+- Organización para la Cooperación y el Desarrollo Económicos (OCDE), Principios de Gobierno Corporativo. Qué respalda: la distinción entre propiedad, dirección y rendición de cuentas y la gestión de conflictos de interés (sugerida, no consultada en esta versión).
+- Daniel Kahneman, *Thinking, Fast and Slow*, Farrar, Straus and Giroux. Qué respalda: los sesgos de juicio en la toma de decisiones (sugerida, no consultada en esta versión).
+- Gary Klein, «Performing a Project Premortem», *Harvard Business Review*. Qué respalda: el ejercicio de imaginar el fracaso antes de decidir (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la tensión entre criterio cultural y economía en la edición (sugerida, no consultada en esta versión).
+- Committee on Publication Ethics (COPE), orientaciones sobre conflictos de interés en publicación. Qué respalda: la declaración de intereses en el ámbito editorial académico (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Corrección y edición profesional, Calendario maestro y gestión de capacidad, Gestión de riesgos editoriales y legales y Gestión de crisis y reputación.
+Esta clase se apoya en Selección de títulos y análisis de viabilidad, en Presupuesto anual y en Indicadores clave de una editorial (KPI), que alimentan cada decisión. Prepara la dirección y gerencia editorial, donde verás comités, estrategia y liderazgo con más profundidad.
 
-La política de calidad depende de que los datos sean confiables: título, autor, precio, identificador. En Gobernanza de datos y metadatos en la organización definirás quién responde por cada dato y dónde vive la versión verdadera.
+El siguiente paso es Riesgo editorial y reputación. Tus reglas dicen quién decide; la próxima clase te ayuda a ver qué puede salir mal y qué respuesta se ha elegido de antemano. Guarda el registro: muchas entradas ya nombran riesgos que ordenarás allí.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.16](../../38/16/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.18 →](../../38/18/README.md)**
+**[← Clase 38.16](../../38/16/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.18 →](../../38/18/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

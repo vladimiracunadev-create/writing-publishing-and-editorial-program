@@ -1,350 +1,347 @@
 <div align="center">
 
-# 📗 Clase 26.13 — Lectores de pantalla y pruebas con usuarios
+# 📗 Clase 26.13 — Encuadernación: rústica, tapa dura, cosido, hot-melt
 
-**Bloque 26 · Digital publishing, EPUB y accesibilidad · clase 13 de 22**
+**Bloque 26 · Tipografía, diseño y producción física · clase 13 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 26.12](../../26/12/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.14 →](../../26/14/README.md)**
+**[← Clase 26.12](../../26/12/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.14 →](../../26/14/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Ingeniero/a de publicación digital (EPUB)](../../../roles/ingeniero-publicacion-digital.md) · [Especialista en XML/JATS](../../../roles/especialista-xml-jats.md) · [Especialista en accesibilidad editorial](../../../roles/especialista-accesibilidad.md) · [Especialista en metadatos e ONIX](../../../roles/especialista-metadatos-onix.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md)
+**Roles que más usan esta parte:** [Corrector/a ortotipográfico y de pruebas](../../../roles/corrector-ortotipografico.md) · [Gerente de producción editorial](../../../roles/gerente-produccion-editorial.md) · [Diseñador/a editorial y maquetador/a](../../../roles/disenador-editorial-maquetador.md) · [Ilustrador/a](../../../roles/ilustrador.md) · [Diseñador/a de cubiertas](../../../roles/disenador-cubiertas.md) · [Especialista en preprensa y producción gráfica](../../../roles/especialista-preprensa.md)
 
 ## Antes de empezar
 
-Ya preparaste un capítulo con encabezados, listas, tablas y notas correctas, describiste imágenes y recorriste las pautas. Todo eso son hipótesis sobre cómo funcionará tu libro. Esta clase es donde se ponen a prueba. Vas a aprender a usar un lector de pantalla, el teclado y la ampliación para detectar problemas por tu cuenta, y luego a organizar una sesión con personas que usan tecnologías de apoyo, sin convertirlas en comprobadoras gratuitas de tus errores.
+Ya sabes pedir un papel por su gramaje, su volumen y su fibra, y elegir un formato con un maquetón en la mano. Con eso tienes hojas apiladas. Falta lo que las convierte en libro y decide cuánto aguantará.
 
-El caso es inventado. Ana Soto prepara para una asociación de vecinos un libro digital de memoria del barrio: capítulos con testimonios, fotografías con descripción, un mapa, una cronología en tabla y notas con fuentes. El validador no muestra errores y ella está satisfecha. La asociación invita a Julián, que es ciego y lee con lector de pantalla, y a Rosa, que tiene baja visión y amplía mucho. En diez minutos aparecen cosas que Ana no había visto: la cronología se oye como una ristra de fechas, las notas no permiten volver y el mapa, al ampliar, queda fuera de la pantalla.
+El caso conductor es el de Fermín Cayupán, personaje inventado, que coordina un recetario comunitario titulado *Fogón de invierno*, también ficticio: 160 páginas, fotografías de platos y un deseo muy claro de sus autoras, que el libro se quede abierto sobre la mesa mientras cocinan sin tener que sujetarlo con una taza.
 
-Producirás `protocolo-prueba.md` y `resultados-prueba.md`: tareas, consentimiento, hallazgos con evidencia y correcciones. Necesitas el capítulo de la clase anterior u otro libro digital propio, un lector de pantalla gratuito o el de tu sistema, y, para la sesión, una o dos personas que acepten participar.
+Vas a producir una **tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno**. Acompañada de una observación de libros reales, porque la encuadernación se entiende con las manos.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Hacer una autoprueba con teclado, ampliación y lector de pantalla, distinguiendo sus límites.
-2. Recorrer un libro digital con las órdenes básicas de un lector de pantalla y registrar lo que oyes.
-3. Diseñar tareas observables que respondan a usos reales del libro.
-4. Obtener consentimiento informado, acordar compensación y cuidar los datos de participantes.
-5. Observar una sesión sin guiar ni defender, separando lo que viste de lo que interpretaste.
-6. Priorizar hallazgos por su efecto y comprobar las correcciones.
+1. Describir cómo sujetan las hojas la grapa, el fresado con adhesivo, la costura con hilo y el encuadernado mecánico.
+2. Distinguir rústica y tapa dura, y no confundir el tipo de cubierta con el tipo de unión.
+3. Relacionar el uso previsto con la apertura y la durabilidad necesarias.
+4. Identificar las restricciones de páginas, grosor y papel de cada sistema.
+5. Probar una muestra sin destruirla y registrar lo observado.
+6. Especificar una encuadernación con precisión suficiente para pedir presupuesto.
 
 ## Por qué importa
 
-Un libro puede cumplir en el papel y fallar en el uso. Las herramientas automáticas miden una parte; la inspección manual descubre otra; solo el uso revela si la tarea se puede completar en la práctica, con los programas reales y con las estrategias de cada persona, que no son las tuyas. Quien usa un lector de pantalla a diario navega de un modo que un autor novato no imagina.
+Un libro puede tener un texto impecable, una buena tipografía y un papel bien elegido, y deshacerse en la mochila de un estudiante. O puede ser tan rígido que haya que abrirlo con las dos manos y vuelva a cerrarse solo. El lector no dirá «la encuadernación es inadecuada»: dirá que el libro es malo o incómodo.
 
-Además, involucrar a personas usuarias es una cuestión de respeto. Se diseña con ellas y no solo para ellas. Eso exige tratarlas como colaboradoras con conocimiento experto: con información clara, tiempos cuidados y pago justo.
+La decisión tiene además un precio y un plazo. Coser, forrar cartones y armar tapas añade operaciones, y no todos los talleres las hacen. Elegir tarde puede obligar a cambiar márgenes, número de páginas o fecha de lanzamiento.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Autoprueba | Simular usos con teclado, zoom y voz | Quita errores evidentes antes de molestar a otros |
-| Lector de pantalla | Convierte la estructura en voz o braille | Muestra lo que la máquina realmente entrega |
-| Tareas | Acciones con un final observable | Transforman opiniones en hechos |
-| Consentimiento | Acuerdo informado y revocable | Protege a la persona y tus datos |
-| Observación | Registrar sin intervenir | Evita que tu ayuda oculte el problema |
-| Priorización | Efecto en la tarea y alcance | Decide qué arreglar primero con razones |
+| Unión de las hojas | Grapa, adhesivo, hilo o anillas | Determina resistencia y apertura |
+| Cubierta | Flexible o rígida | Protege y cambia la percepción |
+| Margen interior | La unión consume parte de la página | Evita texto escondido |
+| Grosor | Cada sistema tiene un rango útil | Descarta opciones |
+| Papel y fibra | Afectan el agarre y la flexión | Explican muchas roturas |
+| Uso | Frecuencia y forma de abrir | Ordena las prioridades |
 
 ## La idea, paso a paso
 
-### Qué es un lector de pantalla
+### Dos preguntas distintas
 
-Un **lector de pantalla** es un programa que convierte lo que hay en la pantalla en voz o en salida braille, y que permite a la persona moverse y actuar con órdenes, habitualmente de teclado o, en dispositivos táctiles, con gestos. No lee «la imagen» de la pantalla: consulta la estructura que las aplicaciones exponen, por eso la semántica de la clase anterior es su materia prima.
+Cuando alguien pide «tapa blanda» está respondiendo a una sola de dos preguntas. La primera es **cómo se unen las hojas entre sí**: con grapas, con adhesivo, con hilo, con un espiral. La segunda es **qué las envuelve**: una cubierta flexible o unas tapas rígidas.
 
-Hay varios. En Windows, NVDA es gratuito y de código abierto, y JAWS es comercial y muy extendido. En Apple, VoiceOver viene integrado en el sistema, y en Android, TalkBack. Las aplicaciones de lectura de EPUB no responden igual a todos, y cada combinación de programa, aplicación y sistema puede comportarse distinto. Anota siempre la combinación exacta con sus versiones.
+Se combinan. Hay rústica cosida y rústica pegada. Hay tapa dura con cuadernillos cosidos y tapa dura con hojas fresadas y pegadas, que por fuera parece mucho más robusta de lo que es por dentro. Si tu presupuesto dice solo «tapa dura», no sabes qué estás comprando.
 
-### Aprender lo mínimo para probar
+En español de España y de parte de América se llama **rústica** a la encuadernación de cubierta flexible pegada o cosida al lomo; en otros lugares se dice «tapa blanda». La tapa dura se llama también **cartoné** cuando los cartones van forrados de papel impreso, y en otros contextos la palabra se usa de forma más amplia. Al pedir, describe la construcción.
 
-No necesitas dominar un lector de pantalla para usarlo como herramienta de revisión, pero sí aprender a no mirar la pantalla y a moverte como lo haría alguien. En modo de lectura, los lectores para ordenador ofrecen navegación rápida por tipo de elemento: con una sola tecla se salta al siguiente encabezado, enlace o tabla, y hay una ventana que lista encabezados y enlaces. En NVDA, por ejemplo, la tecla H salta al siguiente encabezado, T a la siguiente tabla y una combinación abre la lista de elementos. Consulta la guía de tu versión, porque los atajos se configuran y cambian, y algunas aplicaciones de lectura manejan el teclado a su manera.
+### Cómo se arma el bloque
 
-Lo importante es el recorrido: escuchar desde el principio durante un rato; saltar por encabezados; abrir la lista de enlaces y ver si se entienden fuera de contexto; entrar en una tabla y moverte por celdas; activar una nota y volver; pasar de capítulo; y buscar una palabra.
+Antes de unir nada hay que ordenar. Los pliegos impresos se **pliegan**, se **alzan**, es decir, se reúnen en el orden correcto, y se comprueban. En el canto de cada cuadernillo suele imprimirse una pequeña marca escalonada que, con los pliegos apilados, dibuja una escalera. Si un escalón falta, se repite o rompe la línea, hay un cuadernillo omitido, duplicado o invertido. Esa marca queda oculta en el lomo una vez encolado.
 
-Silencia tu expectativa. Si ves el texto a la vez, tu cerebro completa lo que el programa no dijo. Cubre la pantalla o baja el brillo al mínimo y apunta lo que oyes literalmente.
+Con hojas sueltas, como las de una máquina digital, no hay cuadernillos que plegar: se apilan en orden y se fresan o se sujetan directamente. Es una de las razones por las que la impresión digital se asocia a la rústica pegada. Algunos talleres pueden producir cuadernillos cosibles a partir de hojas digitales, si su equipo lo permite. No lo supongas en ninguna dirección.
 
-### La prueba con teclado
+Saber esto te ayuda a leer un defecto. Un libro con las páginas 33 a 48 repetidas y sin las 49 a 64 falló en el alzado, no en tu archivo. Un libro con dos páginas intercambiadas dentro de todas las copias probablemente falló antes, en la maqueta o en la imposición. Distinguir ambos casos cambia a quién preguntas.
 
-Sin ratón ni dedo, recorre las funciones del libro. Comprueba que se alcanzan todos los controles y enlaces con la tecla de tabulación u otras órdenes, que el foco se ve, que el orden tiene sentido, que no quedas atrapado en un componente y que puedes activar y desactivar lo que se abre. En un libro lineal, la prueba es breve; con desplegables, reproductores o cuestionarios, es la que más fallos destapa.
+### Grapa a caballete
 
-### La prueba de ampliación
+Varias hojas dobles se colocan una dentro de otra, como una revista, y se atraviesan por el pliegue con dos o más grapas. Es la **grapa a caballete**. Es rápida, barata y abre muy bien en las páginas centrales.
 
-Aumenta el tamaño de la letra al máximo de la aplicación y, aparte, usa la ampliación del sistema. Busca texto cortado, superpuesto o desaparecido; columnas que obligan a desplazarse de lado; imágenes que no se reescalan; tablas que se salen; botones que quedan fuera. Prueba modo oscuro y un tema de alto contraste si existen. Quien amplía mucho solo ve un fragmento de la página y pierde el contexto, de modo que las relaciones que dependen de la posición se rompen: un rótulo lejos de su campo, una leyenda lejos de su gráfico.
+Sus límites vienen de la geometría. El total de páginas tiene que ser **múltiplo de cuatro**, porque cada hoja doble aporta cuatro. No admite muchas páginas: a medida que se apilan hojas plegadas, las interiores sobresalen por el canto, un efecto llamado **corrimiento** o *creep*, y al guillotinar pierden ancho. Hay que compensarlo en la imposición. El máximo practicable depende del papel; pregúntalo. Y no hay lomo donde escribir.
 
-### Los límites de la autoprueba
+Sirve para folletos, programas, cuadernos, cómics breves, catálogos de pocas páginas. No sirve para un libro que deba identificarse en una estantería.
 
-Tu uso del lector de pantalla será torpe y distinto del de alguien experto. Puedes declarar como problema algo que una persona resuelve con un atajo, o pasar por alto lo que a ella le frustra. La autoprueba sirve para eliminar defectos evidentes y preparar la sesión, no para sustituirla. Las guías del consorcio web recomiendan hacer primero una revisión inicial, evaluar a lo largo del desarrollo y combinar la participación de usuarios con la comprobación contra criterios, porque ninguna de las dos basta sola.
+### Fresado con adhesivo
 
-![Ciclo de cinco etapas de una prueba de accesibilidad: preparar el archivo, probarlo uno mismo, observar a personas usuarias, corregir y volver a comprobar](../../../assets/diagramas/clases/26-13-1.svg)
+Es la forma más común de la rústica. Se agrupan los cuadernillos o las hojas, se sujeta el bloque y se corta o **fresa** el lomo, de modo que quedan hojas sueltas con el canto rugoso. Se aplica adhesivo y se pega la cubierta. Con frecuencia se añade una cola lateral, que une unos milímetros de la cubierta a la primera y la última página.
 
-El ciclo coloca la sesión con personas después de la autoprueba y antes de la corrección, y devuelve el trabajo a una nueva comprobación. La conclusión es que la prueba no es un trámite final, sino un bucle que se cierra cuando las tareas funcionan. No significa que se repita indefinidamente: el ciclo termina cuando lo pendiente queda declarado y decidido.
+Cada hoja se sostiene por una franja finísima de adhesivo en su borde. La resistencia depende de cuatro cosas: el tipo de adhesivo, la preparación del lomo, la compatibilidad con el papel y la dirección de fibra. Un estucado muy sellado ofrece peor agarre que un papel poroso.
 
-### Qué preguntar antes de reclutar
+El adhesivo termofusible, el ***hot-melt***, habitualmente a base de EVA, se aplica fundido y solidifica al enfriarse. Es rápido y económico. Puede volverse quebradizo con el frío o ablandarse con mucho calor, y con el uso repetido las hojas pueden soltarse. Los adhesivos de poliuretano reactivo, conocidos como **PUR**, curan por reacción con la humedad. En general se consideran más resistentes y flexibles, agarran mejor en estucados y permiten una capa más fina, que mejora la apertura. A cambio requieren equipos y manejo específicos, necesitan un tiempo de curado antes de su resistencia final y pueden costar más. No todos los talleres los usan. Las propiedades concretas dependen del producto y del proceso.
 
-Decide primero qué quieres saber. «¿Es accesible?» no se puede probar; «¿puede alguien encontrar el testimonio de la calle del Molino y volver a la nota?» sí. Define el público del libro y a quién necesitas: quien usa lector de pantalla, quien amplía, quien usa teclado o conmutador, quien tiene dificultades de lectura. No existe la persona representativa de una discapacidad, y lo que diga una no vale para todas. Con pocas personas obtendrás hallazgos valiosos, no estadísticas.
+Un contraejemplo de razonamiento: «El *hot-melt* es malo». No. Una novela de 200 páginas en papel sin estucar, bien fabricada, puede durar muchos años de lectura normal. El problema aparece cuando se le pide lo que no puede dar, como quedarse abierta sobre un atril todos los días, o cuando se fabrica mal.
 
-Recluta a través de asociaciones, bibliotecas o redes, explicando con claridad en qué consiste, cuánto dura y qué se paga. No pidas a amistades que hagan de voluntarias eternas. Pregunta qué necesitan para participar: formato de los documentos, transporte, tiempo adicional, intérprete, uso de su propio equipo. Que usen su equipo suele ser mejor, porque conocen su configuración.
+El fresado necesita un grosor mínimo para que haya lomo al que pegar, y tiene un máximo que fija la máquina. Un libro de 40 páginas suele resolverse mejor con grapa.
 
-### Consentimiento y datos
+### Costura con hilo
 
-Antes de empezar, la persona debe saber quién organiza, para qué, qué se observará, si se grabará pantalla o voz, quién verá los registros, cuánto se conservarán, cómo pedir que se borren y que puede parar o retirarse sin consecuencias. Escríbelo en un formato accesible y léelo en voz alta si hace falta. Pide permiso específico para grabar. Recoge solo lo que necesitas: no hace falta el diagnóstico médico de nadie para saber que usa un lector de pantalla. Guarda los datos con acceso limitado y usa códigos en lugar de nombres en las notas. Las normas sobre protección de datos dependen de la ley aplicable; esto no es asesoría legal.
+En la **encuadernación cosida**, cada cuadernillo se atraviesa con hilo por el pliegue y se enlaza con los demás. Después se encola el lomo y se coloca la cubierta. Las hojas no se cortan por el lomo: cada una sigue unida a su pareja.
 
-La compensación debe reconocer tiempo y experiencia. Acuérdala antes, págala aunque la sesión se interrumpa, y ofrece una forma que la persona pueda usar. No la cambies según el número de errores encontrados.
+El resultado abre mejor y resiste más, porque la unión no depende solo del adhesivo. Si una zona de cola falla, el hilo mantiene los pliegos. Exige que el libro se imprima en cuadernillos, lo que condiciona el número de páginas y, a menudo, el método de impresión. Una hoja suelta, como una lámina añadida, no se puede coser y hay que pegarla.
 
-### Diseñar tareas
+Una variante es el **cosido vegetal** o con hilo termofusible: durante el plegado se insertan puntadas con un hilo que se funde y fija cada cuadernillo; luego se encolan juntos. Es una solución intermedia. Pide que te la nombren con claridad, porque en un presupuesto «cosido» a secas puede referirse a cosas distintas.
 
-Una buena tarea describe un objetivo real sin decir cómo lograrlo. «Busca la historia sobre la panadería y averigua en qué año cerró» es buena; «Pulsa el encabezado del capítulo tres» no, porque ya dice el camino. Cada tarea necesita un final observable y un criterio de éxito. Prepara entre cuatro y seis, ordenadas de más sencilla a más exigente, y que toquen lo que el libro pide: encontrar, leer una tabla, consultar una nota, comprender una imagen o un mapa, moverse entre capítulos.
+![Comparación entre la encuadernación fresada con adhesivo y la cosida con hilo según cómo se sujetan las hojas y cómo abre el libro](../../../assets/diagramas/clases/26-13-1.svg)
 
-Redacta también las preguntas de cierre y un plan para cuando algo falle: si la persona no logra la tarea en un tiempo razonable, se le agradece, se anota y se pasa a la siguiente. No se examina a nadie.
+La comparación muestra qué sujeta las hojas en cada caso. La conclusión es que la diferencia decisiva está en si cada hoja depende de su borde pegado o de su pliegue atravesado. No permite ordenar por calidad sin más: una costura mal tensada o un cuadernillo en papel rígido pueden abrir peor que un buen fresado con PUR.
 
-![Secuencia de seis momentos de una sesión de prueba: acogida, consentimiento, preguntas de contexto, tareas, preguntas finales y cierre con pago](../../../assets/diagramas/clases/26-13-3.svg)
+### El lomo: recto, redondo y con o sin título
 
-El flujo muestra una sesión de una hora, con los momentos humanos antes y después de las tareas. Sostiene que el consentimiento y el contexto no son un preámbulo que se pueda recortar, y que el cierre abierto recoge lo que las tareas no preguntaron. No vale como horario rígido: algunas personas necesitarán más tiempo o pausas, y se planifica con holgura.
+El lomo de un libro pegado o cosido tiene un ancho que sale del bloque y de la cubierta. En la rústica es plano. Si es estrecho, un título impreso en él puede quedar parcialmente en la portada o la contraportada, porque el plegado tiene una tolerancia de fracciones de milímetro a algo más. Algunos servicios exigen un mínimo de páginas para admitir texto en el lomo; la cifra depende de cada uno, cambia y no se consultó aquí, así que compruébala con fecha.
 
-### Moderar sin estorbar
+En tapa dura, el lomo **redondeado** reparte mejor la tensión en libros gruesos y ayuda a que las hojas no se desplacen hacia delante con los años. El lomo **recto** tiene un aspecto contemporáneo y puede ir muy bien en libros delgados. Ninguno es superior en todos los casos, y no todos los talleres ofrecen ambos.
 
-Durante la sesión, tu papel es observar. Explica que se prueba el libro y no a la persona, que no hay respuestas equivocadas y que puede pensar en voz alta si quiere; con el lector de pantalla hablando, a veces es más cómodo comentar al terminar cada tarea. Evita «¿has visto que...?» y «es que ahí va un botón». Si te preguntan cómo se hace algo, responde «¿cómo lo harías tú?». Si se atasca mucho, pregunta qué esperaba que ocurriera.
+Piensa también en la estantería. Un título en el lomo, orientado según la costumbre del mercado donde se venderá, permite identificar el libro cuando ya nadie ve la portada. En muchos libros en inglés se lee de arriba abajo; en parte de la tradición europea, de abajo arriba. Decide con la colección y la distribución en mente y mantenlo en toda la serie.
 
-Guarda silencio aunque te cueste. La urge de explicar el diseño es la forma más común de perder el hallazgo. Si algo te duele, anótalo y sigue.
+### Anillas, espiral y otras uniones
 
-### Tomar notas útiles
+El **espiral** de metal o plástico, el *wire-o* de alambre doble y las anillas perforan las hojas por el borde. Abren completamente planos y muchos permiten girar las páginas 360 grados. Son excelentes para cuadernos, partituras, manuales de taller y recetarios.
 
-Separa en columnas lo observado, lo dicho y tu interpretación. Observado: «oyó "enlace, 3" en la nota y no volvió». Dicho: «no sé cómo regresar». Interpretación: «falta enlace de vuelta o no se anuncia». Anota la hora, la tarea, la combinación de programas y si completó con o sin ayuda. Si grabas, úsalo para verificar, no para sustituir las notas.
+Sus límites: los agujeros debilitan el papel y las hojas pueden rasgarse; las librerías y bibliotecas los manejan peor porque no hay lomo legible y las anillas se enganchan; las páginas enfrentadas pueden desalinearse un escalón en el espiral; y el margen interior tiene que dejar libre la zona perforada. Existen soluciones que ocultan el alambre dentro de unas tapas, con lomo impreso, a mayor costo.
 
-### Distinguir el origen del problema
+También hay encuadernaciones artesanales, con costura a la vista, lomo suelto o estructuras como la japonesa. Tienen valor propio y pertenecen a tiradas pequeñas o ediciones especiales. La japonesa, cosida por el borde, abre mal por construcción: es elegante para un libro de poemas cortos y pésima para un manual.
 
-No todo lo que falla es culpa del libro. La causa puede estar en el marcado, en la aplicación de lectura, en el lector de pantalla, en la configuración o en la familiaridad de la persona con la herramienta. Para distinguirlas, prueba el mismo archivo en otra aplicación o repite el paso con otro lector. Si el problema aparece en varias combinaciones, probablemente es tuyo. Si aparece en una, documenta la combinación y decide si puedes rodearlo sin romper las demás.
+### Lo que se añade al bloque
 
-### Priorizar y decidir
+Muchos libros llevan elementos que no son páginas corrientes: un mapa desplegable, una lámina en otro papel, una hoja con la firma del autor, una cinta para marcar. Cada uno se une de una manera y puede obligar a trabajo manual. Una hoja suelta se **tipea**, es decir, se pega por un borde estrecho a la página vecina; un desplegable necesita que su pliegue quede por dentro del corte, para que la guillotina no lo abra; una lámina entre cuadernillos solo puede ir donde termina uno y empieza otro.
 
-Cada hallazgo se valora por dos preguntas: ¿impide la tarea o la dificulta?, ¿afecta a una zona o al libro entero? El esfuerzo de arreglar es un tercer dato, útil para ordenar entre iguales, pero no para disimular la gravedad. Un problema que impide, aunque sea difícil, va primero.
+Antes de prometer un desplegable en la página exacta donde se menciona, pregunta dónde permite ponerlo el plegado del libro. A menudo la respuesta lleva a reorganizar el texto o a remitir al lector con una frase. También pregunta por el costo y por la tasa de defectos esperable, porque lo que se pega a mano se pega a veces torcido, y conviene acordar qué desviación se acepta.
 
-![Cuatro cuadrantes que cruzan si el hallazgo impide o solo dificulta una tarea con si afecta a una zona o a todo el libro](../../../assets/diagramas/clases/26-13-2.svg)
+Estos añadidos afectan la apertura: un inserto rígido crea un punto por donde el libro tiende a abrirse y donde la unión trabaja más. Incluye el elemento en el maquetón, con su material real, en lugar de imaginar que no pesa.
 
-La matriz sostiene una política sencilla de decisión y obliga a mirar el alcance, porque un defecto repetido en la plantilla pesa más que uno aislado. No vale cuando la tarea afectada es marginal y otra local es esencial: un fallo en el único mapa de una guía puede ser más grave que un defecto general menor. Ajusta con el propósito del libro.
+### Cubierta flexible
 
-### Comprobar la corrección
+La rústica usa una cartulina. Puede llevar **solapas**, prolongaciones que se doblan hacia dentro, dan rigidez y sitio para la biografía del autor. El lomo y la primera línea de apertura llevan **hendidos**, pliegues marcados de antemano para que la cartulina doble sin romperse y para que la cubierta se abra por un lugar previsto. Si el libro ya está en tus manos y el lomo se cuartea en líneas verticales blancas, sospecha de la cartulina, la fibra o la falta de hendidos.
 
-Arreglar no termina el trabajo. Repite la tarea afectada con la nueva versión y, si es posible, con la misma persona, pagando ese tiempo también. Vigila las regresiones: una corrección puede romper otra cosa. Registra versión, resultado y lo que quede pendiente.
+### Tapa dura
 
-### Informar sin exagerar
+La tapa dura se construye por separado y luego se une al bloque. Las tapas son cartones forrados de papel impreso, tela u otros materiales. El bloque se pega a ellas con las **guardas**, hojas dobles al principio y al final. El lomo puede reforzarse con gasa y papel, y rematarse en los extremos con **cabezadas**, tiras de tela que hoy son en buena parte decorativas. Puede ser **recto** o **redondeado**. El surco junto al lomo, el **cajo**, permite que la tapa gire.
 
-El informe dice qué se probó, con quién en términos generales, con qué combinaciones, qué se logró, qué no y qué límites tiene. No afirmes que «las personas ciegas pueden leerlo» a partir de una sesión. Di «una persona usuaria de lector de pantalla completó las cinco tareas con esta combinación». Pide permiso antes de citar frases y devuelve el informe o un resumen a quien participó.
+![Cinco capas de un libro en tapa dura desde la cubierta exterior hasta los cuadernillos que forman el bloque de páginas](../../../assets/diagramas/clases/26-13-3.svg)
 
-### Braille, gestos y dispositivos táctiles
+Las capas ayudan a entender dónde puede fallar cada libro: una guarda despegada no es lo mismo que un cuadernillo suelto. La figura muestra una construcción frecuente, no todas; hay tapas duras sin sobrecubierta, con lomo de tela o con bloques fresados.
 
-La voz no es la única salida. Algunas personas leen con línea braille, que presenta el texto en una fila de celdas. En braille importan cosas que con voz pasan inadvertidas: la ortografía exacta, porque se lee letra a letra; los espacios y separadores usados como adorno, que llenan la línea de signos; y las abreviaturas sin desarrollar. Si tus participantes usan braille, inclúyelo en el contexto de la sesión y no des por hecho que la experiencia es la misma que con voz.
+La tapa dura protege las esquinas y las páginas, permite una presentación más duradera y se percibe como más valiosa. Pesa más, cuesta más, tarda más y ocupa más en la caja.
 
-En teléfonos y tabletas, el lector de pantalla se maneja con gestos: deslizar para pasar al siguiente elemento, tocar dos veces para activar, y un menú para elegir qué tipo de elemento recorrer. Muchas personas leen precisamente en el teléfono, de modo que una prueba hecha solo en ordenador puede perder el escenario principal. Antes de la sesión, pregunta dónde suele leer cada persona y prueba tú ese entorno al menos una vez.
+Las **cejas** y el cajo cambian las medidas, así que la plantilla de la cubierta no es la de una rústica. Pide la plantilla al taller: cartones, lomo, vueltas y sangrados.
 
-### Probar temprano y en pequeño
+### La apertura
 
-No esperes a tener el libro terminado. Un capítulo de muestra con una tabla, una nota y una imagen compleja basta para detectar problemas de plantilla que, si se descubren al final, obligan a rehacer treinta capítulos. Las pruebas informales al principio, una persona intentando encontrar un dato en un borrador durante veinte minutos, pueden ahorrar más que una sesión formal al final. El pago y el consentimiento siguen siendo necesarios, aunque la sesión sea breve.
+Que un libro abra bien depende de varias cosas a la vez: tipo de unión, adhesivo, dirección de fibra, gramaje, número de páginas, formato y lomo redondo o recto. Cambiar solo una puede no bastar. Un recetario cosido con papel grueso y fibra cruzada puede cerrarse solo.
 
-También puedes probar prototipos de la interacción más arriesgada antes de construirla. Si tu libro tendrá un cuestionario, prueba primero una sola pregunta con sus controles. Cambiar el diseño de una pregunta es fácil; cambiar cincuenta no.
+«Abre plano» se usa con ligereza. Precisa qué quieres: que quede abierto sin sujetarlo en las páginas centrales, también al principio y al final, o que se pueda girar por completo. Cada exigencia es mayor que la anterior.
 
-### Sesiones a distancia
+En los primeros y últimos pliegos cualquier libro de lomo pegado ofrece más resistencia, porque un lado tiene muy poco peso. Prueba ahí también.
 
-Las sesiones remotas amplían quién puede participar y ahorran desplazamientos, pero añaden fricciones: compartir pantalla con lector de pantalla puede requerir ajustes, el audio de la voz sintética y el de la persona se mezclan, y la videollamada puede no ser accesible. Envía las instrucciones en texto plano y por adelantado, comprueba la herramienta de videollamada en privado antes de la cita y prepara una alternativa, como que la persona describa lo que oye mientras tú miras el mismo archivo por tu lado. Si grabas, pide el permiso de nuevo al comenzar.
+### Por qué se rompe: fuerzas sobre el lomo
 
-### Cuando no puedas reclutar a nadie
+Para anticipar fallos, imagina lo que pasa cada vez que abres el libro. La cubierta gira, el lomo se curva y las hojas tiran de su unión. Cuanto más rígido es el papel, más fuerza transmite. Cuanto más grueso el bloque, más debe curvarse el lomo. Quien aplasta el libro contra la mesa o contra el cristal de una fotocopiadora concentra la fuerza en un solo punto.
 
-Ocurre: no hay presupuesto, plazo o contactos. No lo disimules. Haz la autoprueba con las tres vías, usa criterios, documenta y declara que no se hizo prueba con personas usuarias. Puedes pedir a una asociación o a un servicio especializado una revisión, o programar la sesión para la siguiente versión. Lo que no puedes es afirmar que se probó con usuarios porque tú simulaste serlo, ni tapar tus ojos y declarar que sabes lo que vive una persona ciega: la simulación enseña a detectar errores, no a entender una experiencia.
+El entorno añade lo suyo. El calor de un coche al sol puede ablandar ciertos adhesivos; el frío puede volverlos frágiles; la humedad hincha el papel. Un libro de cocina convive además con vapor, grasa y salpicaduras, así que el acabado de la cubierta y la posibilidad de limpiarla importan casi tanto como la unión.
 
-### Cómo registrar la combinación de programas
+De aquí se sigue una forma de elegir: nombra la peor situación razonable que vivirá el libro y pregunta si la construcción la soporta. Para una novela, ir en una mochila y leerse en la playa una vez. Para un manual escolar, un curso entero de aperturas diarias y mochilas. Para un catálogo de una exposición, pocas consultas cuidadosas. No hace falta blindar el catálogo ni confiar el manual a lo mínimo.
 
-Un hallazgo sin contexto es difícil de repetir. Anota siempre cinco datos: dispositivo y sistema, aplicación de lectura y versión, lector de pantalla y versión, ajustes relevantes (tamaño, tema, velocidad de voz) y versión del archivo. Con eso, quien corrija puede reproducir el fallo y, más tarde, comprobar que desapareció. Si una persona prefiere no compartir su configuración completa, anota lo que sí comparta y sigue: su privacidad va antes que tu comodidad.
+### El margen interior
 
-### Un guion de autoprueba que puedas repetir
+Toda unión consume página. En fresado, el corte del lomo y la cola lateral pueden comerse varios milímetros visibles. En cosido, algo menos. En espiral, lo que ocupan las perforaciones. Un libro grueso esconde además parte de la mancha en la curva. Por eso la encuadernación debe elegirse antes de cerrar la retícula.
 
-Para que la autoprueba no dependa de tu memoria, escribe un guion corto y úsalo en cada versión del libro. Por ejemplo: abrir el archivo en la aplicación elegida y anotar qué anuncia al empezar; pedir la lista de encabezados y compararla con el índice; saltar al segundo capítulo desde el documento de navegación; escuchar el primer párrafo de ese capítulo y el párrafo anterior a una figura; escuchar la alternativa de la figura; entrar en la tabla y moverse a la tercera celda de la segunda fila, comprobando qué cabeceras se anuncian; activar la primera nota y volver; buscar una palabra conocida; ampliar al máximo y pasar por la tabla y la figura; activar el modo oscuro.
+### Elegir
 
-Son diez pasos y se completan en poco tiempo cuando ya los conoces. Su valor está en que la segunda vez puedes comparar: si en la versión anterior la nota volvía y ahora no, encontraste una regresión antes que nadie. Guarda el guion y sus resultados con la versión del archivo.
+![Secuencia de cinco preguntas encadenadas que conducen desde el uso del libro hasta una muestra probada de la encuadernación elegida](../../../assets/diagramas/clases/26-13-2.svg)
 
-### Lo que la herramienta automática aporta antes de probar
+El flujo ordena cinco preguntas y termina en la muestra. La conclusión es que la elección se justifica por el uso y se comprueba con el objeto. Deja de valer si el proveedor o la plataforma ofrecen una sola opción: entonces la pregunta es si el libro, tal como está diseñado, es adecuado para ella o hay que cambiar el diseño.
 
-Antes de escuchar, pasa el validador y, si dispones de ella, una herramienta de comprobación de accesibilidad para EPUB. No porque sustituya al uso, sino porque limpia el ruido: imágenes sin alternativa, idioma ausente o identificadores repetidos son fallos que no merecen el tiempo de una persona participante. Guarda el informe, anota qué corregiste antes de la sesión y conserva lo que la herramienta marcó como aviso para verificarlo a mano. Si una sesión descubre algo que la herramienta podría haber visto, es una señal de que te saltaste el paso o de que conviene añadirlo a tu lista de producción.
+Los servicios de impresión bajo demanda ofrecen un catálogo de encuadernaciones limitado y condiciones por número de páginas. Son políticas comerciales: cambian, no se consultaron para esta versión y debes revisarlas y anotar la fecha.
 
-Recuerda también el sentido contrario: que la herramienta no señale nada no dice que las tareas se puedan completar. En el caso de Ana el archivo validaba sin errores y la cronología seguía siendo ininteligible al oído.
+### Costo, tirada y plazo
 
-### Escuchar la velocidad y las pausas
+Cada sistema tiene un costo de preparación y un costo por ejemplar. La costura y la tapa dura suman operaciones; en tiradas muy cortas, algunas se hacen a mano o no se ofrecen. Por eso el mismo libro puede admitir tapa dura cosida en mil ejemplares y resultar desproporcionada en cuarenta, o exigir un taller distinto.
 
-Las personas que usan voz sintética a diario suelen escuchar a velocidades muy altas y saltan lo que no les interesa. Eso cambia qué defectos pesan. Un título repetido, una etiqueta decorativa anunciada en cada página o una alternativa larga y vacía se vuelven intolerables a la quinta vez, aunque cada una parezca menor. En cambio, una pronunciación rara de un apellido puede importar poco. Pregunta a tus participantes qué les molesta repetido; la respuesta suele señalar defectos de plantilla.
+El plazo también cambia. Una tapa dura necesita fabricar tapas, unir el bloque y dejar secar. Si el lanzamiento es en tres semanas, pregunta antes de prometer. Una salida habitual es presentar con una primera tanda en rústica y hacer después la edición especial. Otra, contraria, es un error: aceptar un plazo imposible y recibir libros con las tapas combadas porque se empaquetaron sin reposo suficiente.
 
-También conviene observar lo que no dicen. Alguien que deja de usar la navegación y lee línea por línea quizá haya perdido la confianza en la estructura. Alguien que vuelve atrás muchas veces puede estar verificando algo que no entendió. No lo interpretes solo: pregúntalo al final.
+Pide siempre dos precios sobre la misma base cuando dudes. La diferencia entre rústica fresada y cosida puede ser pequeña por ejemplar en algunas tiradas y considerable en otras. Solo una cotización te lo dirá, y vale para la fecha en que se emitió.
 
-### Participación justa a lo largo del tiempo
+### Probar sin destrozar
 
-Una colaboración sana se parece a un encargo profesional más que a un favor. Define con claridad el trabajo, su duración y el pago; confirma la cita con antelación; envía material en formato accesible; evita cambiar la hora a última hora; y, si vas a pedir una segunda ronda, pacta su precio. Algunas organizaciones ofrecen servicios de evaluación con personas con discapacidad: valora contratarlos si tu equipo no tiene experiencia en moderar.
+Con una muestra nueva del mismo papel y páginas, haz esto. Ábrela por el centro y suéltala: ¿se queda? Ábrela cerca del principio. Pasa las páginas cien veces. Mira el lomo por dentro buscando huecos o hilos flojos. Tira con suavidad de una hoja, con una fuerza moderada y la misma en todas las muestras. Déjala abierta una noche y ciérrala: ¿quedó marcada?
 
-Piensa además en quién queda fuera de tus canales habituales: personas mayores que no se identifican como usuarias de tecnología de apoyo, pero amplían la letra; lectores de habla materna distinta; quienes usan un teléfono modesto. La prueba con la tecnología más reciente y el ordenador de un profesional no representa a todos.
-
-### Escribir un hallazgo que alguien pueda arreglar
-
-Un hallazgo mal escrito se queda sin resolver aunque sea importante. Usa una ficha corta con seis campos: dónde ocurre, qué tarea afecta, qué se hizo, qué se observó, qué se esperaba y con qué combinación. Añade una propuesta solo si tienes una, y márcala como propuesta, porque quien corrige puede conocer una solución mejor. Por ejemplo, ficticio: «Capítulo cuatro, nota 2. Tarea: consultar la fuente y seguir leyendo. Se activó la referencia; se oyó el texto de la nota; al continuar, la lectura siguió por las demás notas. Se esperaba volver al párrafo. Aplicación de escritorio con lector de pantalla. Propuesta: enlace de vuelta en cada nota».
-
-Evita escribir «las notas no funcionan». No dice cuáles, ni cómo, ni en qué entorno, y obliga a repetir el trabajo. Una buena ficha permite que otra persona reproduzca el fallo en cinco minutos.
-
-Agrupa las fichas por causa probable y ponles identificador corto. Cuando vuelvas a probar, anota junto a cada una el resultado y la fecha. Ese registro, pequeño y aburrido, es la prueba de que las correcciones se hicieron y de que no se perdió ninguna observación por el camino, algo que interesa a quien encargó el libro y a quien evaluó su accesibilidad.
-
-### De un hallazgo a una causa común
-
-Cuando dos o tres hallazgos parecen distintos, busca la raíz. Si la nota no vuelve, la lista de encabezados está vacía y las figuras no se anuncian, quizá el problema es una conversión que ignora la estructura, y arreglar cada síntoma a mano sería perder el tiempo. Corrige la exportación o la plantilla y repite las pruebas. Ahorra trabajo y evita que el próximo libro repita los mismos defectos. Añade esa causa a la lista de control de producción, que es donde el aprendizaje de la prueba se convierte en práctica.
+Son pruebas de taller casero, no ensayos normalizados. Sirven para detectar fallos evidentes y comparar muestras. No certifican durabilidad.
 
 ## Ejemplo guiado
 
-### Caso 1: la prueba de Ana
+El caso es ficticio. La primera petición de Fermín dice:
 
-Personas y datos ficticios. Las preguntas y los registros son de ejemplo.
+> «El recetario, en tapa dura, que se vea como los de librería y que aguante. Y que quede abierto, por favor, que las señoras cocinan con las manos ocupadas».
 
-**Paso 1, autoprueba.** Ana recorre el EPUB con NVDA en una aplicación de lectura de escritorio. Escucha la cronología: «1958, calle del Molino, inauguración, 1961». Descubre que es una tabla sin cabeceras. Corrige. Al ampliar, el mapa fija su anchura; lo hace fluido y añade una lista textual de calles.
+**Paso 1. Separar requisitos.** Hay tres: apariencia de libro de librería, resistencia y apertura. La tapa dura responde al primero y en parte al segundo. No garantiza el tercero.
 
-**Paso 2, protocolo.** Escribe cinco tareas: (1) encontrar el capítulo de la panadería; (2) decir en qué año cerró; (3) consultar la nota de la primera cita y volver; (4) averiguar qué calles cruzan la plaza; (5) saber qué muestra la fotografía del mercado.
+**Paso 2. Conocer las condiciones.** 160 páginas, formato 17 por 24, papel estucado mate de 115 para las fotos. Tirada prevista: 400. Presupuesto limitado, que se declara como restricción.
 
-**Paso 3, acuerdo.** Con Julián y Rosa pacta una hora cada uno, pago fijo, equipo propio, grabación solo de audio si aceptan y códigos P1 y P2.
+**Paso 3. Hacer la tabla.**
 
-**Paso 4, sesiones.** P1 completa la tarea uno saltando por encabezados. En la dos duda: la fecha del cierre está en el texto, pero también en la tabla con un formato distinto, y no sabe cuál vale. En la tres llega a la nota y no encuentra la vuelta. En la cuatro responde con la lista textual. En la cinco comenta que la descripción dice «mercado» y nada más.
+| Opción | Apertura | Durabilidad esperable | Límite principal |
+| --- | --- | --- | --- |
+| Rústica fresada | Se cierra sola con este papel | Hojas en riesgo con uso intenso | Estucado y manoseo |
+| Rústica cosida | Mejor, según papel y fibra | Buena | No garantiza quedar abierta |
+| Tapa dura cosida | Buena en el centro | Alta | Costo, peso y plazo |
+| Espiral oculto en tapas | Plana en todas las páginas | Hojas perforadas, tapas firmes | No todos los talleres; aspecto distinto |
 
-P2 amplía al máximo. En la tarea dos, la tabla se corta y debe desplazarse. En la cuatro, el mapa ampliado pierde la leyenda. Dice que le gustaría poder cambiar el color del fondo.
+**Paso 4. Pedir muestras.** La imprenta inventada envía dos maquetones con el papel real: tapa dura cosida y *wire-o* con tapas. Fermín se los deja a dos cocineras durante una semana, con una hoja de preguntas.
 
-**Paso 5, registro.** Ana anota: «P1, tarea 3, observado: activa "1", llega a "1. Entrevista con...", pulsa repetidamente sin volver; dicho: "me he perdido". Interpretación: falta enlace de regreso».
+**Paso 5. Registrar.** La tapa dura se quedaba abierta en la mitad del libro, pero no en las primeras veinte recetas. El *wire-o* se quedaba siempre abierto; una de las hojas se enganchó al guardarlo de canto y una cocinera dijo que «parecía un cuaderno».
 
-**Paso 6, priorizar.** La nota sin vuelta impide y es general: va primero. La descripción pobre del mercado dificulta y es local. La tabla que se corta al ampliar impide parcialmente y es local; la divide en dos. El fondo es un ajuste de la aplicación; documenta la limitación.
+**Paso 6. Decidir.** Antes: «Tapa dura, como los buenos». Después: «La condición más importante es cocinar con las manos libres. Elegimos espiral doble con tapas rígidas y lomo impreso si el taller confirma que puede hacerlo. Asumimos que se percibe distinto y que las librerías pueden manejarlo peor. Alternativa si no cabe en el presupuesto: tapas blandas plastificadas con espiral».
 
-**Antes y después.** Antes: «validado, listo». Después: notas con regreso, descripción que nombra puestos, productos y gente, tabla dividida. Se repiten las tareas tres y cinco con P1, se paga la media hora extra y se comprueba. El informe declara que P2 no repitió por disponibilidad y que el cambio de la tabla se verificó solo por autoprueba.
+**Paso 7. Ajustar el diseño.** El margen interior sube de 15 a 20 milímetros para librar las perforaciones, y ninguna foto cruza de una página a otra, porque el alambre la partiría. Fermín recalcula las páginas: el texto aún cabe en 160.
 
-### Caso 2: una pregunta que dirige
+**Paso 8. Fijar la aprobación.** Antes de la tirada, Fermín pide una muestra de producción con las fotos impresas y el alambre definitivo. Comprueba que las páginas giran sin trabarse, que ningún número de página ni cantidad de una receta queda junto a las perforaciones y que las tapas no se comban tras un día abiertas sobre la mesa. Firma la muestra con la fecha y la guarda. Cuando lleguen las cajas, abrirá ejemplares del comienzo, del medio y del final de la entrega y los comparará con ella, en vez de confiar en su recuerdo de cómo debían verse.
 
-Ficticio. Ana había escrito: «¿Te ha resultado fácil encontrar el índice?». La pregunta presupone que lo encontró y sugiere la respuesta. La reformula: «Cuéntame cómo llegaste al índice, o qué hiciste para buscarlo». Con la primera forma habría oído un «sí» cortés; con la segunda, oye que se saltó el documento de navegación y recorrió línea por línea porque no encontró los puntos de referencia. Esa diferencia cambia la corrección: el problema estaba en los landmarks.
+### Segundo caso: la novela que perdió hojas
+
+También inventado. Una lectora devuelve una novela de 420 páginas con el primer cuadernillo suelto. Fermín no responde «la abriste demasiado». Pide ver el ejemplar. Las hojas sueltas tienen el borde liso, casi sin restos de cola ni rugosidad. Eso sugiere, sin demostrarlo, que el adhesivo no penetró: fresado insuficiente, temperatura de aplicación o papel poco compatible. Compara con cinco ejemplares del mismo lote y dos presentan el mismo borde al tirar con suavidad.
+
+Escribe a la imprenta: descripción, fotos, número de ejemplares revisados, fecha de entrega y la especificación acordada. No afirma la causa; pide que la investiguen y propongan reposición. Guarda los ejemplares. La forma de reclamar y los derechos de cada parte dependen del contrato y de la ley aplicable; no es asesoría legal.
+
+### Tercer caso: el manual escolar heredado
+
+Ficticio también. Un colegio reimprime un cuadernillo de ejercicios de 96 páginas que los alumnos completan con lápiz y entregan arrancando hojas. La versión anterior era fresada con hot-melt, y los docentes se quejan de que, al arrancar una, se sueltan tres.
+
+Fermín no empieza por «mejorar la cola». Empieza por el uso: las hojas deben salir de una en una. Eso es lo contrario de lo que pide una novela. Considera el espiral, que permite arrancar pero deja flecos, y un bloque fresado con **perforado** o troquel de desprendimiento cerca del lomo, de modo que la hoja se separe por una línea prevista y el resto siga pegado. La segunda opción exige que ningún ejercicio quede a menos de cierto margen de la línea y que el taller sepa hacerlo.
+
+Pide una muestra y la reparte a tres docentes: arrancan cinco hojas salteadas cada uno y miran qué pasó con las vecinas. En el maquetón, el primer perforado está demasiado cerca del lomo y el dedo no lo alcanza; lo desplazan unos milímetros. La especificación final dice dónde va la línea, qué margen queda libre y que se apruebe sobre una muestra con el papel real.
+
+La lección es que «resistente» no es siempre la meta. A veces quieres que una parte se suelte, y entonces la unión se diseña para soltarse por donde tú decides.
 
 ## Práctica
 
-### Taller: autoprueba y sesión
+**Materiales.** Cuatro libros o cuadernos con uniones distintas, por ejemplo una revista grapada, una rústica fresada, un libro cosido y un cuaderno en espiral; una lupa; una regla; hojas, aguja, hilo, grapadora o pegamento para un modelo.
 
-**Materiales.** Tu libro digital, lector de pantalla, teclado, ajustes de ampliación, plantilla de consentimiento y hoja de tareas, y una o dos personas participantes si las consigues con consentimiento y compensación.
+**Tiempo estimado.** Unas dos horas.
 
-**Tiempo.** Dos horas de preparación y autoprueba, una hora por sesión y una hora de análisis.
+**Paso 1 (20 minutos).** Identifica cada unión mirando el lomo desde arriba y las páginas centrales de los cuadernillos. Si ves hilo en el pliegue, hay costura.
 
-1. **Autoprueba (45 min).** Teclado, ampliación y escucha. Registra hallazgos.
-2. **Corrección rápida (20 min).** Resuelve lo evidente.
-3. **Protocolo (30 min).** Escribe tareas, criterios, consentimiento y plan de compensación.
-4. **Prueba piloto (15 min).** Haz las tareas con un colega para detectar instrucciones confusas.
-5. **Sesión (60 min).** Según el flujo, con notas en tres columnas.
-6. **Análisis (45 min).** Prioriza con la matriz y escribe `resultados-prueba.md`.
-7. **Comprobación (30 min).** Repite las tareas afectadas tras corregir.
+**Paso 2 (20 minutos).** Aplica las pruebas suaves de apertura, sin dañar libros ajenos, y anota.
 
-**Entregables.** `protocolo-prueba.md` y `resultados-prueba.md`. Si no hay participantes, declara que la sesión quedó pendiente y entrega el protocolo con los resultados de la autoprueba.
+**Paso 3 (25 minutos).** Mide cuánto margen interior queda visible con cada libro abierto.
+
+**Paso 4 (30 minutos).** Arma dos miniaturas de 16 hojas: una con hojas sueltas pegadas por el borde y otra con cuadernillos cosidos. Compara.
+
+**Paso 5 (25 minutos).** Completa la tabla de cuatro tipos con ventajas, límites y un caso de uso, y añade una columna «qué preguntaría al taller».
+
+**Entregables.** `tabla-encuadernaciones` y `observaciones-muestras`.
 
 ## Ejercicios
 
-### 1. Escuchar sin mirar
+**Ejercicio 1. Nombrar.** Describe la construcción de un libro que tengas: unión y cubierta por separado. *Criterio de aceptación:* dos respuestas y el indicio que te las da.
 
-Escucha dos páginas de un libro con la pantalla tapada y anota todo lo que no entendiste.
+**Ejercicio 2. Múltiplo de cuatro.** Un folleto tiene 22 páginas de contenido y va grapado. *Criterio:* propones total y qué harás con las páginas sobrantes o faltantes. *Solución comentada:* 24, con dos páginas para índice o notas; 20 exigiría cortar.
 
-**Criterio:** cada problema indica qué se oyó y qué debía entenderse. **Pista:** apunta también palabras mal pronunciadas y símbolos extraños.
+**Ejercicio 3. Elegir por uso.** Manual de taller mecánico, poemario de regalo, libro escolar de un año. *Criterio:* una unión para cada uno, con motivo y límite aceptado.
 
-### 2. Reescribir tareas
+**Ejercicio 4. Especificación.** Convierte «rústica buena» en una descripción. *Criterio:* indica unión, adhesivo o hilo, cubierta, gramaje, solapas, hendidos y fibra, o los marca como pendientes.
 
-Mejora: «Haz clic en el menú y abre el capítulo dos».
+**Ejercicio 5. Diagnóstico prudente.** El lomo de una rústica se cuartea. *Criterio:* dos hipótesis, cómo verificarlas y qué no puedes afirmar. *Pista:* cartulina, fibra, hendidos, laminado.
 
-**Criterio:** la nueva describe un objetivo, no el camino. **Solución:** «Quieres leer sobre los comienzos del mercado; encuéntralo».
+**Ejercicio 6. Decir que no.** El autor quiere grapa para 180 páginas. *Criterio:* explicas en lenguaje llano por qué no y ofreces dos alternativas.
 
-### 3. Consentimiento en lenguaje claro
+### Cómo escribir la especificación
 
-Redacta media página.
+Una línea de encuadernación útil se lee sin preguntar. Por ejemplo, para el recetario ficticio: «Interior en hojas, perforado para alambre doble en el lado largo, con margen libre de 20 milímetros; tapas rígidas forradas de papel impreso y laminado; alambre oculto con lomo impreso si el taller lo ofrece; muestra con el papel definitivo antes de producir». Para una novela: «Rústica cosida con hilo en cuadernillos de 16, cubierta en cartulina con solapas y hendidos, fibra paralela al lomo». Lo que no sepas, escríbelo como pregunta y no como dato.
 
-**Criterio:** dice qué, para qué, qué se graba, conservación, retirada y pago. **Pista:** léelo a alguien ajeno y pide que lo resuma.
-
-### 4. Observar o interpretar
-
-Separa en columnas cinco frases como «no le gustó», «pulsó tres veces», «se perdió».
-
-**Criterio:** las interpretaciones se marcan como tales. **Solución:** «pulsó tres veces» es observado; «no le gustó» es interpretación salvo que lo haya dicho.
-
-### 5. Priorizar
-
-Coloca seis hallazgos imaginarios en la matriz.
-
-**Criterio:** justificación por tarea y alcance. **Pista:** define antes la tarea principal del libro.
-
-### 6. Aislar la causa
-
-Un botón no se anuncia en una aplicación. Diseña la prueba para saber si es tu libro.
-
-**Criterio:** dos combinaciones distintas y una inspección del marcado. **Pista:** compara con un botón nativo en la misma aplicación.
+Lee después la especificación como la leería alguien que no estuvo en las conversaciones. ¿Sabe cuántas páginas hay, en qué papel, cómo se unen, qué cubierta llevan y qué debe probarse antes de producir? Si tiene que llamarte para saberlo, falta una línea. Fecha cada versión y anota qué cambió, para que el taller no trabaje con la anterior.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| «Funciona» porque lo escuchó el autor mirando | La vista completa lo que la voz omite | Cubrir la pantalla y anotar literal |
-| Participantes como revisores gratuitos | Se busca ahorrar | Pagar y planificar |
-| Tareas que dictan el camino | Se teme que fallen | Describir el objetivo |
-| El moderador explica el diseño | Cuesta escuchar | Callar y preguntar qué esperaban |
-| Se generaliza de una persona | Se confunde caso con grupo | Declarar alcance |
-| Se corrige y no se vuelve a probar | Plazo | Reservar una segunda ronda |
-| Datos personales innecesarios | Recoger por si acaso | Minimizar y usar códigos |
+| Hojas sueltas | Adhesivo, fresado o papel incompatibles | Pedir muestra con el papel real y valorar PUR o costura |
+| El libro se cierra solo | Unión rígida, gramaje alto o fibra cruzada | Revisar el conjunto y probar maquetón |
+| Texto escondido en el lomo | Margen interior calculado sin la unión | Ampliar margen antes de maquetar |
+| Lomo cuarteado | Sin hendidos o cartulina inadecuada | Especificar hendidos y fibra |
+| Páginas centrales que sobresalen | Corrimiento en grapa | Compensar en imposición o limitar páginas |
+| Tapa dura que se despega | Guardas o secado deficientes | Revisar la construcción con el taller |
+| Cubierta que no encaja | Plantilla de rústica usada en cartoné | Pedir plantilla específica |
 
-El error más serio es usar la sesión como certificado: un par de personas satisfechas no prueban conformidad con un estándar. El segundo es la condescendencia: hablar al acompañante en lugar de a la persona, tomarle el ratón, interpretar su silencio. Pregunta antes de ayudar.
+El error más común es pedir la encuadernación por su apariencia. El más caro, decidirla después de maquetar, cuando el margen y las páginas dobles ya no la admiten.
 
 ## Autoevaluación
 
-**1. ¿Qué lee un lector de pantalla?**
+**1. ¿Tapa dura significa cosido?**
 
 <details><summary>Respuesta</summary>
 
-La estructura y el texto que las aplicaciones exponen, no la apariencia. Por eso la semántica del archivo determina en buena parte lo que se oye.
+No. La tapa describe la cubierta. El bloque puede estar cosido o fresado y pegado.
 
 </details>
 
-**2. ¿Para qué sirve la autoprueba y qué no permite concluir?**
+**2. ¿Por qué la grapa exige múltiplos de cuatro?**
 
 <details><summary>Respuesta</summary>
 
-Para quitar errores evidentes y preparar tareas. No permite concluir cómo lo usará una persona experta ni que el libro sea accesible.
+Porque cada hoja doblada aporta cuatro páginas y todas se insertan unas dentro de otras.
 
 </details>
 
-**3. ¿Qué debe contener el consentimiento?**
+**3. ¿Qué sujeta las hojas en el fresado?**
 
 <details><summary>Respuesta</summary>
 
-Quién, para qué, qué se observa y graba, quién ve los datos, cuánto se conservan, cómo retirarse y la compensación.
+El adhesivo aplicado al canto del lomo cortado, a veces con ayuda de una cola lateral.
 
 </details>
 
-**4. ¿Por qué una buena tarea no dice cómo hacerla?**
+**4. ¿Qué ventaja suele atribuirse al PUR y a qué precio?**
 
 <details><summary>Respuesta</summary>
 
-Porque el camino es precisamente lo que quieres observar. Si lo dictas, no sabrás si la persona lo habría encontrado.
+Mayor resistencia y flexibilidad y mejor agarre en papeles difíciles, a cambio de equipo específico, tiempo de curado y posible mayor costo.
 
 </details>
 
-**5. Un problema aparece en una sola combinación. ¿Qué haces?**
+**5. ¿Cómo reconoces un libro cosido?**
 
 <details><summary>Respuesta</summary>
 
-Documentar la combinación, comprobar el marcado, buscar una alternativa que no rompa las otras y declarar la limitación si persiste.
+Se ven puntadas de hilo en el pliegue central de los cuadernillos.
 
 </details>
 
-**6. ¿Cómo priorizas?**
+**6. ¿Qué inconveniente tiene un espiral en una librería?**
 
 <details><summary>Respuesta</summary>
 
-Por si impide o dificulta la tarea y por si afecta a una zona o al libro; el esfuerzo ordena entre iguales pero no rebaja gravedad.
+Normalmente carece de lomo legible, se engancha y es menos resistente en la estantería.
 
 </details>
 
-**7. Sin participantes, ¿qué escribes?**
+**7. ¿Qué haces ante un ejemplar que pierde hojas?**
 
 <details><summary>Respuesta</summary>
 
-Que se hizo autoprueba y revisión contra criterios, que no hubo prueba con personas usuarias y cuándo se prevé.
+Documentar, revisar otros del lote, comparar con la especificación, conservar muestras y pedir investigación sin afirmar causas no comprobadas.
+
+</details>
+
+**8. ¿Las pruebas caseras certifican durabilidad?**
+
+<details><summary>Respuesta</summary>
+
+No. Solo detectan fallos evidentes y comparan muestras en condiciones parecidas.
 
 </details>
 
@@ -352,74 +349,78 @@ Que se hizo autoprueba y revisión contra criterios, que no hubo prueba con pers
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Lector de pantalla | screen reader | Programa que convierte la pantalla en voz o braille y permite manejarla. |
-| Modo de lectura | browse mode | Modo en que el lector recorre el contenido con órdenes rápidas. |
-| Consentimiento informado | informed consent | Acuerdo consciente y revocable tras conocer qué implica participar. |
-| Tarea | task | Objetivo concreto con final observable. |
-| Moderación | facilitation | Conducción de la sesión sin guiar la solución. |
-| Piensa en voz alta | think aloud | Comentar lo que se hace mientras se hace. |
-| Regresión | regression | Fallo nuevo introducido al corregir otro. |
-| Combinación de programas | setup | Sistema, aplicación, lector y versiones con que se probó. |
+| Rústica | Paperback | Encuadernación con cubierta flexible |
+| Tapa dura | Hardcover, case binding | Encuadernación con tapas rígidas |
+| Grapa a caballete | Saddle stitch | Unión con grapas en el pliegue |
+| Fresado | Milling | Corte del lomo previo al pegado |
+| Adhesivo termofusible | Hot-melt | Cola aplicada fundida que solidifica al enfriar |
+| PUR | Polyurethane reactive | Adhesivo que cura al reaccionar con la humedad |
+| Cosido con hilo | Section sewing | Unión de cuadernillos con hilo |
+| Guardas | Endpapers | Hojas que unen bloque y tapas |
+| Cabezada | Headband | Tira en los extremos del lomo |
+| Hendido | Score, crease | Marca que facilita el plegado |
+| Cajo | Joint, groove | Canal que permite girar la tapa |
+| Corrimiento | Creep | Desplazamiento de hojas interiores en pliegos anidados |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto son `protocolo-prueba.md` y `resultados-prueba.md`.
+El artefacto es una **tabla de cuatro tipos de encuadernación con ventajas, límites y un caso de uso para cada uno**.
 
 Lista de verificación:
 
-- Autoprueba con teclado, ampliación y lector, con la combinación anotada.
-- Tareas con objetivo y criterio de éxito.
-- Consentimiento y compensación definidos.
-- Hallazgos separados en observado, dicho e interpretado.
-- Prioridad justificada.
-- Correcciones verificadas o declaradas pendientes.
-- Datos personales minimizados.
+- Cuatro sistemas distintos, con unión y cubierta diferenciadas.
+- Ventajas y límites concretos, no adjetivos.
+- Un caso de uso justificado por sistema.
+- Restricciones de páginas o grosor anotadas como tales o como pendientes de confirmar.
+- Observación de al menos dos muestras reales.
 
-| Criterio | Insuficiente | Suficiente | Sólido |
-| --- | --- | --- | --- |
-| Protocolo | Preguntas vagas | Tareas y consentimiento claros | Incluye piloto y plan de ajustes |
-| Hallazgos | Opiniones | Evidencia reproducible | Distingue causa y alcance |
-| Cierre | Sin reprobar | Correcciones comprobadas | Devuelve resultados a participantes |
+| Nivel | Descripción |
+| --- | --- |
+| Insuficiente | Lista de nombres con juicios de calidad sin motivo |
+| Suficiente | Tabla completa y justificada |
+| Sólido | Además, pruebas de muestras, efectos en el diseño y preguntas para el taller |
 
 ## Límites
 
-Esta clase no forma especialistas en investigación con usuarios ni sustituye un protocolo de ética si lo exige tu institución. Los atajos y comportamientos cambian con versiones y configuraciones; verifica vigencia. Las personas con discapacidades cognitivas, auditivas o motrices pueden requerir métodos y apoyos distintos.
+No aprendes aquí a encuadernar a mano ni a operar máquinas. No se cubren ensayos normalizados de resistencia ni todas las estructuras artesanales o de conservación. Las capacidades, mínimos y precios de cada taller o plataforma cambian; no se consultaron para esta versión, así que revísalos y anota la fecha.
 
-La protección de datos y el consentimiento dependen de la ley aplicable; no es asesoría legal. Sobre inteligencia artificial: no subas grabaciones ni transcripciones de participantes a un servicio sin permiso explícito, y no sustituyas a personas usuarias con simulaciones generadas. Sobre ética: paga, respeta el tiempo, devuelve resultados. Sobre accesibilidad de tu propio proceso: el consentimiento, las instrucciones y la videollamada deben ser accesibles.
+Si una herramienta de inteligencia artificial te describe rangos de páginas para cada sistema, trátalos como orientación no verificada y confirma con el taller; declara su uso. Sobre seguridad, los adhesivos industriales tienen fichas de manejo que corresponden al taller. Sobre accesibilidad, una encuadernación que queda abierta ayuda a quien usa atril, lupa o una sola mano. Sobre derechos, las reclamaciones dependen del contrato y la ley aplicable; no es asesoría legal.
 
-### ¿Sirve probar con los ojos cerrados?
+### Preguntas frecuentes
 
-Sirve para notar defectos evidentes, como un botón sin nombre, pero no te convierte en usuario experto ni reproduce la vida con ceguera. Quien ha aprendido a usar un lector de pantalla tiene estrategias que tú no tienes, y quien ve parcialmente usa una combinación de vista y voz. Úsalo como ejercicio técnico, nunca como sustituto ni como demostración de empatía pública.
+**¿Puedo mezclar sistemas en una tirada?** Sí, por ejemplo una parte en tapa dura y otra en rústica. Son productos distintos a efectos de plantilla, precio y, normalmente, identificación.
 
-### ¿Qué hago si un participante no quiere ser grabado?
+**¿La cola lateral es obligatoria?** No en todos los procesos. Refuerza la unión de la cubierta y resta algo de apertura en la primera y última página.
 
-Acepta sin insistir y toma notas. Puedes pedir que alguien más observe y anote, con su conocimiento. La negativa no cambia la compensación ni el trato, y conviene decirlo al plantear la pregunta.
+**¿Qué diferencia una edición especial?** Puede añadir tapa dura, cinta marcapáginas, estuche o numeración. Cada elemento es una operación y conviene presupuestarlos por separado para poder retirar alguno.
 
-### ¿Cuántas personas necesito?
+**¿Cómo reviso una entrega sin abrir todo?** Toma ejemplares de varias cajas y posiciones, ábrelos por distintos lugares y compáralos con la muestra aprobada. Si aparece un fallo, amplía la revisión antes de distribuir y anota cuántos miraste y cuántos fallaron.
 
-No hay un número que garantice nada. Con pocas ya se descubren problemas importantes; mejor varias sesiones pequeñas a lo largo del proyecto que una grande al final. Di siempre con cuántas y de qué perfiles.
+**¿Se puede reencuadernar un libro fallado?** A veces sí, con pérdida de margen y costo por ejemplar. Para una tirada entera, suele discutirse antes la reposición. Consulta las condiciones pactadas.
+
+**¿Cuánto tarda en curar el adhesivo?** Depende del producto y del ambiente. Pregunta antes de comprometer una fecha de entrega o de someter muestras a pruebas.
 
 ## Fuentes
 
-- W3C, Web Accessibility Initiative, *Involving Users in Evaluating Web Accessibility*, https://www.w3.org/WAI/test-evaluate/involving-users/ . Qué respalda: combinar usuarios con evaluación, no generalizar, declarar alcance (oficial, consultada el 2026-12-26).
-- NV Access, *NVDA User Guide*. Qué respalda: navegación rápida y lista de elementos (sugerida, no consultada en esta versión; verificar los atajos de tu versión).
-- Apple, documentación de VoiceOver. Qué respalda: el lector de pantalla integrado en sus sistemas (sugerida, no consultada en esta versión).
-- Google, documentación de TalkBack. Qué respalda: el lector de pantalla de Android (sugerida, no consultada en esta versión).
-- W3C, *WCAG 2.2*, https://www.w3.org/TR/WCAG22/ . Qué respalda: criterios contra los que comparar los hallazgos (oficial, consultada el 2026-12-26).
+- ISO 11800, información y documentación: requisitos para materiales y métodos de encuadernación de libros en la fabricación. Qué respalda: existencia de criterios normalizados de encuadernación (oficial; ficha confirmada: https://committee.iso.org/standard/20033.html; consultada el 2026-12-25; contenido no consultado; las fichas respaldan la atribución general).
+- Library Binding Institute y ANSI/NISO/LBI Z39.78, encuadernación para bibliotecas. Qué respalda: requisitos de durabilidad en encuadernación de biblioteca (oficial; verificada: https://www.niso.org/publications/ansiniso-z3978-2000-r2010-library-binding , https://assets.noviams.com/novi-file-uploads/bmi/pdfs-and-documents/Z39_78-2000_R2018-b301b24d.pdf; consultada el 2026-12-25; la versión abierta es ANSI/NISO/LBC Z39.78-2000 (R2018)).
+- Franz Zeier, *Books, Boxes and Portfolios*, Design Press. Qué respalda: construcción de libros y tapas (ficha confirmada: https://lccn.loc.gov/89028644; consultada el 2026-12-25; contenido no consultado).
+- Matt T. Roberts y Don Etherington, *Bookbinding and the Conservation of Books*, Library of Congress. Qué respalda: terminología de encuadernación (verificada: https://cool.culturalheritage.org/don/don.html; consultada el 2026-12-25; edición electrónica del diccionario).
+- Claudia McCue, *Real World Print Production*, Peachpit Press. Qué respalda: preparación de archivos según encuadernación (ficha confirmada: https://lccn.loc.gov/2006299391; consultada el 2026-12-25; contenido no consultado).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Estructura semántica y orden de lectura, Texto alternativo y descripciones de imágenes y Navegación, tabla de contenido y landmarks, y en QA digital del bloque de herramientas. Alimenta la Auditoría de accesibilidad de un libro existente y se relaciona con el bloque de psicología del lector.
+Esta clase usa lo que viste en Papel: tipos, gramaje y volumen, sobre todo calibre y fibra, y en Retícula, mancha y márgenes, porque la unión consume margen interior. Prepara Autopsia de un libro físico defectuoso, donde diagnosticarás fallos como los de la novela que perdía hojas.
 
-La siguiente es Dislexia, baja visión y otras necesidades. Allí se amplía la mirada: no toda barrera se detecta con un lector de pantalla, y muchas personas necesitan simplemente poder cambiar cómo se ve el texto.
+El libro ya se sostiene. Ahora su exterior va a recibir manos, roce y luz. En Acabados: laminado, barniz, estampado verás cómo protegerlo y destacarlo sin encarecer por costumbre.
 
 ---
 
 <div align="center">
 
-**[← Clase 26.12](../../26/12/README.md) · [📘 Bloque 26](../../../partes/26-digital-publishing-epub-y-accesibilidad.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.14 →](../../26/14/README.md)**
+**[← Clase 26.12](../../26/12/README.md) · [📘 Bloque 26](../../../partes/26-tipografia-diseno-y-produccion-fisica.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 26.14 →](../../26/14/README.md)**
 
-[⏮ Bloque 25](../../../partes/25-tipografia-diseno-y-produccion-fisica.md) · [Bloque 27 ⏭](../../../partes/27-metadatos-identificadores-y-descubribilidad.md)
+[⏮ Bloque 25](../../../partes/25-software-y-produccion-editorial.md) · [Bloque 27 ⏭](../../../partes/27-digital-publishing-epub-y-accesibilidad.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

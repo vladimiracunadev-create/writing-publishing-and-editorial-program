@@ -456,11 +456,11 @@ Las fechas antiguas y las teorías se revisan. Sobre IA: declárala y verifica; 
 
 ## Fuentes
 
-- Florian Coulmas, obras sobre sistemas de escritura. Qué respalda: tipos de escritura y su historia (sugerida, no consultada en esta versión).
-- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: el libro impreso y su contexto (sugerida, no consultada en esta versión).
-- Rafael Lapesa, *Historia de la lengua española*. Qué respalda: la historia del español y hitos normativos (sugerida, no consultada en esta versión).
-- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: normas actuales y su exposición (oficial).
-- The Unicode Consortium, *The Unicode Standard*. Qué respalda: el hito de la codificación universal y sus versiones (oficial).
+- Florian Coulmas, obras sobre sistemas de escritura. Qué respalda: tipos de escritura y su historia. (ficha confirmada: https://openlibrary.org/works/OL25675793W; consultada el 2026-12-27; contenido no consultado).
+- Lucien Febvre y Henri-Jean Martin, *La aparición del libro*. Qué respalda: el libro impreso y su contexto. (ficha confirmada: https://openlibrary.org/works/OL15723852W; consultada el 2026-12-27; contenido no consultado).
+- Rafael Lapesa, *Historia de la lengua española*. Qué respalda: la historia del español y hitos normativos. (ficha confirmada: https://openlibrary.org/works/OL1309617W; consultada el 2026-12-27; contenido no consultado).
+- Real Academia Española y Asociación de Academias de la Lengua Española, *Ortografía de la lengua española*. Qué respalda: normas actuales y su exposición. (oficial; ficha confirmada: http://catalogue.bnf.fr/ark:/12148/cb42370616r; consultada el 2026-12-27; contenido no consultado).
+- The Unicode Consortium, *The Unicode Standard*. Qué respalda: el hito de la codificación universal y sus versiones. (oficial; verificada: http://www.unicode.org/versions/Unicode18.0.0/; consultada el 2026-12-27).
 
 ## Conexiones y siguiente paso
 

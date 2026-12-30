@@ -1,365 +1,385 @@
 <div align="center">
 
-# 📗 Clase 38.06 — Liderazgo de equipos editoriales
+# 📗 Clase 38.06 — Punto de equilibrio y tirada
 
-**Bloque 38 · Dirección y gerencia editorial · clase 6 de 22**
+**Bloque 38 · La editorial como empresa · clase 6 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 38.05](../../38/05/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.07 →](../../38/07/README.md)**
+**[← Clase 38.05](../../38/05/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.07 →](../../38/07/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Jefe/a de proyectos editoriales](../../../roles/jefe-proyectos-editoriales.md) · [Showrunner y jefe/a de guionistas](../../../roles/showrunner.md)
+**Roles que más usan esta parte:** [Editor/a de adquisiciones](../../../roles/editor-adquisiciones.md) · [Editor/a de colección o serie](../../../roles/editor-coleccion.md) · [Gerente / director/a editorial](../../../roles/gerente-editorial.md) · [Gerente comercial y de ventas](../../../roles/gerente-comercial-ventas.md) · [Publisher y fundador/a de microeditorial](../../../roles/publisher-microeditor.md) · [Productor/a audiovisual y escénico](../../../roles/productor-audiovisual-escenico.md)
 
 ## Antes de empezar
 
-Ya sabes de qué responde la gerencia, qué estrategia sigue, cómo se aprueban los libros y cómo se sigue el dinero. Nada de eso ocurre sin personas. En el bloque de la editorial como empresa estudiaste la formación de equipos y la cultura editorial. Aquí te pones en el lugar de quien lidera: fijas prioridades, das retroalimentación, tratas conflictos, delegas y sostienes la calidad cuando hay prisa.
+En Costos de producción de un libro separaste los costos fijos de los variables. En Precio de venta y márgenes calculaste cuánto cobra la editorial y cuánto deja cada ejemplar vendido. Hoy unes ambas cosas para responder una pregunta muy concreta: ¿cuántos ejemplares hay que vender para no perder? Necesitas tus tablas `costos.csv` y `reparto.md`.
 
-El caso es Puerto Aldaba, editorial inventada con nueve personas. Edición trabaja en ciclos de meses, corrección en ventanas cortas y muy intensas, diseño salta entre portadas y maquetas, comercial vive de fechas de librerías. Cada área cree que su urgencia es la urgencia. Inés Barahona, gerente, descubre que el corrector recibe tres encargos «para ayer», que la diseñadora ya no avisa de sus atrasos y que dos editoras no se hablan desde un desacuerdo sobre un manuscrito. Todo el caso es ficticio.
+El caso es el mismo ensayo de Editorial Arrayán, «Cuadernos del estero», ficticio. Los datos, inventados y en unidades monetarias (um), son: fijos del título, 3.000; impresión, 2,60 por ejemplar con 500, 2,00 con 1.000 y 1,70 con 2.000; logística de 0,40 por ejemplar vendido; precio de 12, del que la editorial cobra 5,40 en librería; y regalía del 10 % del precio, 1,20.
 
-El artefacto es `plan-liderazgo.md`, con rituales de equipo, reglas de retroalimentación y manejo de conflictos.
-
-Necesitas la lista de personas de tu caso, sus tareas principales, las reuniones actuales y dos situaciones de tensión, reales o inventadas, que no identifiquen a nadie.
+Vas a producir `equilibrio.csv`: una hoja de cálculo con el punto de equilibrio de un título para tres tiradas y un análisis escrito. La hoja alimentará Flujo de caja editorial, porque el equilibrio dice cuánto vender y el flujo dice cuándo llega el dinero.
 
 ## Resultados de aprendizaje
 
 Al terminar esta clase podrás:
 
-1. Distinguir liderar, gestionar y controlar en situaciones editoriales.
-2. Diseñar un ritual semanal de prioridades breve y útil.
-3. Dar retroalimentación basada en conductas observables y efectos, y recibirla.
-4. Delegar ajustando la autonomía a la experiencia en la tarea.
-5. Diagnosticar el nivel de un conflicto y elegir una intervención.
-6. Proteger la calidad y a las personas en periodos de presión.
-7. Reconocer los límites de tu intervención ante situaciones que exigen otras instancias.
+1. Definir el punto de equilibrio y explicar qué pregunta responde y cuál no.
+2. Calcularlo en unidades y en ingresos, con y sin tirada ya pagada.
+3. Comparar tres tiradas por su equilibrio, su inversión y su riesgo.
+4. Calcular el efecto de cambiar precio, costos, canal o apoyo sobre el equilibrio.
+5. Traducir el equilibrio en un porcentaje de la tirada y en un plazo creíble.
+6. Elegir una tirada con una razón escrita y un criterio de reimpresión.
 
 ## Por qué importa
 
-Un libro es un trabajo en cadena. Si la editora entrega tarde, el corrector comprime; si el corrector comprime, el diseñador rehace; si el diseñador rehace, la imprenta espera. Cuando nadie cuida las prioridades, cada persona optimiza su parte y el conjunto se deteriora. Lo pagan las páginas con errores, las fechas incumplidas y la gente que se va.
+La intuición dice que, si vendes todo, ganas. No siempre. En el caso del ensayo, imprimir 500 ejemplares y venderlos todos en librería deja una pérdida, porque ni toda la tirada alcanza a cubrir los fijos. Y la intuición contraria, imprimir mucho para que salga barato, es peor: el costo por ejemplar baja en la tabla mientras el dinero invertido sube.
 
-Confundir liderar con controlar produce un equipo que pide permiso para todo y esconde los problemas. No liderar, en nombre de la autonomía, produce un equipo donde cada quien decide en direcciones distintas. El punto útil está entre ambos, y cambia según la tarea, la persona y el momento.
+El punto de equilibrio obliga a mirar el número de lectores que hacen falta, y ese número sí se puede discutir: ¿hay quinientas personas en este circuito?, ¿mil?, ¿cuánto tardarían en comprar? Sirve para elegir la tirada, no solo para predecir.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Prioridades visibles | Orden acordado y público | Evita que cada área defina su urgencia |
-| Retroalimentación | Conducta, efecto, escucha y acuerdo | Permite mejorar sin atacar a la persona |
-| Delegación ajustada | Autonomía según experiencia en la tarea | Forma sin abandonar |
-| Conflicto | Diagnóstico del nivel y conversación | Impide que se enquiste |
-| Calidad bajo presión | Mínimos no negociables | Protege al lector y al equipo |
-| Seguridad para hablar | Avisar sin castigo | Detecta problemas a tiempo |
+| Equilibrio | Ventas donde ingresos igualan costos | Marca el umbral entre perder y ganar |
+| Contribución | Lo que deja cada venta tras sus costos | Es el divisor del cálculo |
+| Tirada pagada | Impresión que se gasta se venda o no | Sube el umbral cuando imprimes más |
+| Margen de seguridad | Distancia entre ventas esperadas y umbral | Muestra cuánto se puede fallar |
+| Plazo | Tiempo en que se venderían esos ejemplares | Afecta caja y almacén |
 
 ## La idea, paso a paso
 
-### Liderar, gestionar y controlar
+### Qué es el punto de equilibrio
 
-**Liderar** es orientar a un grupo hacia un resultado y crear las condiciones para que trabaje bien: propósito claro, prioridades, apoyo, decisiones cuando faltan. **Gestionar** es organizar recursos, plazos y procesos. **Controlar** es comprobar que algo cumple una condición. Las tres son necesarias y distintas.
+El **punto de equilibrio** es el nivel de ventas en el que los ingresos igualan los costos del título. Por debajo, el libro pierde; por encima, gana. No es una meta ni un pronóstico: es un umbral. Nada asegura que lo alcances; solo dice dónde está.
 
-El error común es reducir las tres a control: revisar correos, pedir informes de cada hora, reescribir textos ajenos. El control tiene su lugar, sobre todo donde el error es caro e irreversible, como el archivo que va a imprenta. No sustituye a la orientación. Un equipo muy controlado puede cumplir y no saber para qué.
+Hay que aclarar qué costos se incluyen. Lo habitual en un título es contar los fijos del título, los variables y la regalía. Los costos estructurales de la editorial, como sueldos generales y arriendo, pueden añadirse prorrateados o dejarse para el presupuesto anual. Di cuál usas, porque el umbral cambia mucho.
 
-Liderar tampoco es ser simpático. A veces exige decir que un trabajo no está listo, o que no habrá el recurso pedido. La amabilidad sin claridad deja a la gente a oscuras.
+### La contribución, el divisor de todo
 
-### Propósito y prioridades
+Cada ejemplar vendido aporta un ingreso y genera costos que no existirían sin esa venta. La diferencia es la **contribución**: lo que queda para cubrir lo que ya se gastó.
 
-Las personas trabajan mejor cuando saben qué se busca y por qué. No hace falta un discurso: basta decir que este trimestre importa que la colección de ensayo llegue a librerías antes de la temporada y que la calidad de las pruebas no se negocia. A partir de eso, muchas decisiones pequeñas se resuelven solas.
+En librería, la editorial cobra 5,40 um. De ahí resta la regalía, 1,20, y la logística, 0,40. La contribución antes de la impresión es 3,80 um. La impresión merece un tratamiento aparte, porque depende de cómo se produzca.
 
-Una **prioridad** es un orden entre cosas que compiten. Si hay cinco prioridades máximas, no hay ninguna. Cuando aparece algo nuevo, di qué baja de lugar. «Haz esto primero» sin decir qué espera es una promesa de sobretrabajo.
+### Primera forma: la impresión como costo por venta
 
-### Entender los ritmos de cada oficio
+Si cada venta paga su propio ejemplar, como ocurre en la impresión bajo demanda o en un cálculo simplificado, se resta también la impresión. Con 2,00 um por ejemplar, la contribución es 3,80 − 2,00 = 1,80. El equilibrio es:
 
-Liderar un equipo editorial pide conocer cómo trabaja cada parte, porque una misma instrucción tiene costos distintos. La edición de un manuscrito avanza con lecturas largas y conversación con la autoría; interrumpirla cada hora destruye el hilo. La corrección de pruebas exige atención continua y se degrada con el cansancio: la última hora de un día de diez suele dejar pasar errores que por la mañana se habrían visto. El diseño alterna exploración y ejecución; pedir «otra opción rápida» puede abrir de nuevo un trabajo que ya estaba cerrado. Comercial vive de fechas externas que no controla, como las de catálogo o las campañas de las librerías.
+> &emsp;equilibrio = costos fijos / contribución por ejemplar = 3.000 / 1,80 ≈ 1.667 ejemplares
 
-Haz que las áreas se expliquen entre sí. Una sesión en la que cada persona muestra un libro por su lado, con lo que necesita recibir y lo que entrega, resuelve más malentendidos que muchas órdenes. Suele aparecer lo implícito: el corrector esperaba un archivo con estilos aplicados y recibía texto pegado desde un correo; comercial daba por hecho que la portada estaría tres meses antes para el catálogo y nadie lo había oído.
+Se redondea hacia arriba, porque no se vende una fracción de libro. Esta forma sirve cuando el costo de imprimir crece con cada venta y no hay inventario pagado de antemano.
 
-De esa sesión sale una tabla de entregas: qué se entrega, en qué estado, a quién y con cuánto aviso. Es un acuerdo entre personas, no un reglamento, y se revisa cuando algo falla. Con él, muchas discusiones dejan de ser personales porque existe una referencia compartida sobre qué significa «listo».
+### Segunda forma: la tirada ya pagada
 
-### El ritual semanal
+En una tirada tradicional, la imprenta se paga completa, se vendan o no los libros. Entonces la impresión pertenece a lo que ya se gastó, junto con los fijos, y cada venta solo resta la regalía y la logística:
 
-Los **rituales de equipo** son encuentros o gestos repetidos con un propósito claro. El más útil en una editorial pequeña es una reunión semanal breve: veinte a treinta minutos, con un tablero a la vista, tres preguntas. ¿Qué termina esta semana? ¿Qué está bloqueado? ¿Qué cambió en las fechas? Las discusiones largas salen de la reunión y se agendan con quienes corresponden.
+> &emsp;equilibrio = (costos fijos + impresión de toda la tirada) / (neto − regalía − logística)
 
-El tablero puede ser una hoja compartida o una pizarra. Por cada título: etapa, persona responsable, fecha comprometida y estado. Lo importante es que sea el mismo para todos. Si el diseñador lleva su lista y producción otra, habrá dos versiones de la semana.
+Para 1.000 ejemplares: (3.000 + 2.000) / 3,80 = 1.316 ejemplares. Es decir, hay que vender más libros de los que existen. El título no puede alcanzar el equilibrio solo por librería.
 
-![Ciclo de cuatro momentos de la semana: acordar prioridades, trabajar con foco, avisar bloqueos y revisar lo cumplido antes de acordar de nuevo](../../../assets/diagramas/clases/38-06-1.svg)
+![Comparación entre el equilibrio con la impresión como costo por venta y el equilibrio con la tirada ya pagada por completo](../../../assets/diagramas/clases/38-06-2.svg)
 
-El ciclo muestra que avisar bloqueos no espera a la reunión. La reunión ordena lo general; los problemas urgentes se comunican cuando surgen. La figura no vale para todos los oficios con la misma cadencia: en cierres de imprenta puede convenir una coordinación diaria de diez minutos, y en épocas tranquilas, quincenal.
+La comparación muestra que la misma cifra de costos produce dos umbrales según cuándo se gaste la impresión. Para una tirada pagada, la forma correcta es la segunda. La primera fórmula no deja de ser útil: indica el umbral al que tendería el libro si pudieras reimprimir a pedido sin costo de arranque, algo que casi nunca se cumple del todo.
 
-Además de la semanal, ayudan una conversación individual periódica, una revisión breve después de cada libro difícil y una revisión trimestral de cómo se trabaja. Cada ritual nuevo cuesta horas; si no cambia nada, se elimina.
+### Tres tiradas, tres umbrales
 
-### Proteger las horas de concentración
+Aplica la segunda forma a las tres tiradas:
 
-Gran parte del trabajo editorial exige ratos largos sin interrupción. Un equipo que responde mensajes al instante parece atento y produce peor. Acordar horas de foco, por ejemplo las mañanas de martes y jueves sin reuniones ni respuestas inmediatas, es una decisión de liderazgo y no un favor individual. Debe acompañarse de una vía para lo urgente, con una definición de urgente que todos compartan: un error que está a punto de imprimirse, una fecha externa que vence hoy.
+| Tirada | Fijos | Impresión | Total a recuperar | Equilibrio | % de la tirada |
+| --- | --- | --- | --- | --- | --- |
+| 500 | 3.000 | 1.300 | 4.300 | 1.132 | 226 % |
+| 1.000 | 3.000 | 2.000 | 5.000 | 1.316 | 132 % |
+| 2.000 | 3.000 | 3.400 | 6.400 | 1.685 | 84 % |
 
-Quien lidera da el ejemplo. Si envías mensajes a medianoche y esperas respuesta, ninguna norma escrita pesará más que tu conducta. Programa los envíos para horario laboral o indica con claridad que no esperas contestación. Cuida también a quien trabaja en otra zona horaria, para que no sea siempre la misma persona la que se adapta.
+Se calcula con contribución de 3,80 um y se redondea hacia arriba. Fíjate en lo que dice la tabla. Con 500 es imposible, porque necesitas vender más del doble de lo impreso. Con 1.000 también. Con 2.000 es posible en el papel, pero exige vender el 84 %, casi 1.700 ejemplares de un ensayo local, y gastar 6.400 um antes de vender el primero.
 
-### Delegar con claridad
+El resultado sorprende: la tirada que «más sale» no es la que conviene, y la que parece prudente no puede equilibrarse. Ambas cosas indican que el problema está en el precio, los costos, los canales o el apoyo, y no en la tirada.
 
-En el mandato viste que delegar es entregar una decisión con límites. Con personas concretas hay un matiz: el grado de autonomía depende de la experiencia en esa tarea, no de la antigüedad. Una editora con años de oficio puede ser principiante en negociar permisos.
+### Equilibrio en ingresos
 
-Puedes usar niveles: «investiga y propón», «decide y avísame antes de actuar», «decide, actúa y cuéntame después». Di en cuál está cada cosa. Sube de nivel cuando hay resultados y criterio. Si algo sale mal, ajusta el nivel de esa tarea sin convertirlo en una degradación general.
+Se puede expresar el umbral en dinero. Es el número de ejemplares multiplicado por el neto que cobra la editorial. En la tirada de 2.000: 1.685 × 5,40 = 9.099 um de ventas netas. Si prefieres en precio al público, 1.685 × 12 = 20.220 um. Las dos cifras describen lo mismo desde lados distintos; di cuál usas, porque se diferencian mucho.
 
-Una delegación clara incluye el porqué. Quien conoce la razón puede decidir bien cuando las instrucciones no alcanzan.
+![Secuencia de cinco pasos para obtener el punto de equilibrio: separar costos, calcular neto, restar costos por venta, dividir y contrastar con la demanda](../../../assets/diagramas/clases/38-06-1.svg)
 
-### Retroalimentación
+La secuencia resume el método: separar, calcular, restar, dividir y contrastar. El último paso es el que más se omite. Un número de ejemplares no significa nada hasta que lo comparas con lectores posibles y plazos. La secuencia deja de valer si se aplica mecánicamente a un catálogo de encargos, donde el ingreso se pacta y la pregunta es si el precio cubre el costo.
 
-La **retroalimentación** es información sobre el trabajo para que se sostenga o cambie. Debe referirse a conductas y efectos observables. «Eres descuidado» describe un carácter que nadie puede corregir. «En el capítulo cuatro quedaron doce referencias sin página y por eso el diseño tuvo que abrir la maqueta dos veces» se puede discutir y resolver.
+### Qué mueve el umbral
 
-![Secuencia de cinco pasos: situación concreta, conducta observada, efecto producido, escucha de la otra persona y acuerdo con fecha](../../../assets/diagramas/clases/38-06-2.svg)
+Hay cuatro palancas, y conviene moverlas de a una para entender su efecto.
 
-La secuencia obliga a escuchar antes de acordar. Muchas veces la causa es un insumo que llegó tarde, una instrucción ambigua o una herramienta que falla. No sirve como guion para las faltas graves, como acoso o fraude, que requieren otro procedimiento y no una charla de mejora.
+**Precio.** Con 15 um, la editorial cobra 6,75 y la regalía es 1,50, así que la contribución es 6,75 − 1,50 − 0,40 = 4,85. Con 1.000 ejemplares: 5.000 / 4,85 = 1.031. Sigue por encima de la tirada. Con 2.000: 6.400 / 4,85 = 1.320. Subir el precio baja el umbral, pero puede bajar las ventas.
 
-La retroalimentación positiva también se da así, con concreción: «la nota a la autora separaba lo imprescindible de lo opcional, y por eso aceptó cambios sin discutir». El elogio genérico se oye como relleno.
+**Costos fijos.** Si recortas 500 um de fijos sin dañar la calidad, el umbral de 1.000 baja de 1.316 a (4.500 / 3,80) = 1.185. Útil, insuficiente.
 
-Oportunidad y lugar importan. Pronto, en privado para lo que incomoda, sin acumular meses de agravios. Y no mezcles en una misma conversación la corrección puntual con la evaluación anual o la discusión de sueldo.
+**Canal.** Una venta directa en feria deja 12 − 1,20 − 0,40 − 1,00 = 9,40 um, casi dos veces y media la contribución de librería. Cada venta directa sustituye unas 2,5 de librería en términos de contribución.
 
-### Recibir retroalimentación
+**Apoyo.** Un fondo o una fundación que aporte 2.000 um reduce lo que hay que recuperar. Con 1.000 ejemplares: (5.000 − 2.000) / 3,80 = 790. Ahora sí es alcanzable, al 79 % de la tirada.
 
-Quien lidera también necesita que le digan lo que va mal, y eso no ocurre solo porque lo pida. Pregunta algo específico: «¿qué hice este mes que te dificultó el trabajo?». Escucha sin defenderte, agradece, pide un ejemplo y cuenta después qué harás o por qué no. Si nada cambia nunca, la siguiente pregunta recibirá silencio.
+### Mezclar canales
 
-El silencio no es acuerdo. Algunas personas no discrepan en reuniones por jerarquía, cultura o experiencias previas. Ofrece vías distintas: por escrito, a solas, antes de decidir.
+En la realidad se vende por varios canales con contribuciones distintas. Para calcular, supón una **mezcla** y usa la contribución media ponderada. Si el 80 % va a librería a 3,80 y el 20 % a venta directa a 9,40, la media es 0,8 × 3,80 + 0,2 × 9,40 = 4,92. Con 1.000 ejemplares: 5.000 / 4,92 = 1.017, apenas por encima de la tirada. Con 70 % y 30 %, la media es 5,48 y el umbral, 913.
 
-### Cuando el rendimiento no alcanza
+La mezcla es un supuesto y debe escribirse, porque el resultado depende mucho de ella. Si no consigues vender directo el 30 %, el umbral vuelve a subir.
 
-Un problema de desempeño sostenido no se resuelve con más paciencia silenciosa ni con un estallido. Empieza por precisar la brecha: qué se esperaba, qué se entregó, en cuántas ocasiones. Después busca la causa entre cuatro: no saber, no poder, no querer o no haber entendido qué se esperaba. Cada una pide cosas distintas. Si la persona no sabe, hace falta formación y práctica guiada. Si no puede, falta tiempo, herramientas o un insumo. Si no entendió, el fallo está en el encargo. Solo la tercera es un problema de disposición, y conviene llegar a ella al final.
+### El margen de seguridad
 
-Acuerda por escrito qué resultado se espera, qué apoyo se dará y en qué fecha se revisará. Cumple tu parte: si prometiste revisar su trabajo cada viernes y no lo haces, el plan no es justo. Si al cabo del plazo la brecha persiste, las opciones pueden incluir un cambio de tareas o, en último término, la desvinculación. Esas decisiones tienen requisitos legales y contractuales que varían por país y exigen asesoría; documentar con honradez desde el comienzo protege a la persona y a la organización.
+El **margen de seguridad** es la distancia entre las ventas esperadas y el equilibrio. Con apoyo de 2.000 um y tirada de 1.000, el umbral es 790; si el escenario probable es 850, el margen es 60 ejemplares, un 7 %. Es muy estrecho: basta con que una librería devuelva un lote para perder.
 
-No uses la reunión de equipo para señalar a quien va mal, ni delegues en sus compañeros el peso de cubrirlo en silencio. Si el resto rehace su trabajo durante meses, habrás transferido el problema a quienes menos pueden decidir sobre él.
+Un margen de seguridad amplio no garantiza nada, pero protege de errores de estimación. Anótalo junto al umbral; dos proyectos con el mismo equilibrio pueden tener riesgos muy distintos según cuánto confíes en sus ventas.
 
-### Seguridad para avisar
+![Cuadrantes que cruzan si el equilibrio es alto o bajo respecto de la tirada con si la demanda esperada lo supera, para decidir qué hacer](../../../assets/diagramas/clases/38-06-3.svg)
 
-La investigación de Amy Edmondson usa la expresión **seguridad psicológica** para la creencia compartida de que se puede hablar, preguntar o admitir un error sin ser castigado o humillado. No significa ausencia de exigencia ni acuerdo permanente. Un equipo puede ser muy exigente y, a la vez, permitir decir «me equivoqué con el archivo».
+La matriz cruza el umbral con la demanda creíble. Muestra la casilla en que la respuesta es cambiar el proyecto: demanda menor y equilibrio alto. No vale como sentencia automática, porque la demanda es incierta y porque un libro puede publicarse como título de misión sabiendo que no llegará al equilibrio, siempre que se sepa cuánto costará.
 
-Se construye con conductas repetidas: responder al primer aviso con una pregunta y no con un reproche, reconocer los propios errores, agradecer las objeciones útiles. Se destruye con una sola burla en público.
+### El tiempo también cuenta
 
-### Reconocer lo que se hace bien
+Vender 850 ejemplares en doce meses es distinto de venderlos en cinco años. El dinero queda inmovilizado, el almacén cuesta y el libro pierde novedad. Junto al umbral conviene poner un **plazo**: cuántos ejemplares esperas vender cada trimestre y cuándo cruzarías el equilibrio.
 
-El reconocimiento no es un adorno. Señala qué conductas quieres que se repitan y muestra que el trabajo invisible se ve. En edición gran parte del mérito desaparece en el producto: nadie nota la errata que no existe ni el permiso que se consiguió a tiempo. Si quien lidera solo habla cuando algo falla, el equipo aprende que la buena corrección no cuenta.
+Supón un escenario probable de 450 ventas en los primeros seis meses, 250 en los seis siguientes y 150 en el segundo año. Con apoyo y umbral de 790, el título cruza el equilibrio en el segundo año, no en el primero. La editorial debe tener caja para ese periodo.
 
-Reconoce con precisión y con reparto justo. Nombra lo que cada persona hizo, incluida la que apoyó sin firmar. Algunas prefieren el agradecimiento en privado y otras valoran que conste en la reunión o en los créditos; pregúntalo. No uses el elogio como moneda para pedir sacrificios, ni premies con más trabajo sin más a quien ya cumple bien. Y ten presente que el reconocimiento verbal no sustituye una remuneración justa ni las condiciones que la ley y los acuerdos exijan.
+### Tirada y riesgo de exceso
 
-### Conflictos
+Elegir tirada es equilibrar dos riesgos. Imprimir poco puede agotar el libro y obligar a reimprimir con un costo unitario mayor y ventas perdidas en el intervalo. Imprimir mucho inmoviliza dinero, ocupa almacén y deja sobrantes que terminan saldados o destruidos.
 
-El conflicto es normal donde hay oficios distintos. El problema es el que no se trata. Antes de intervenir, pregunta en qué nivel está.
+Una regla prudente: imprime lo que esperas vender en un plazo razonable, más un margen, y prevé la reimpresión. La impresión digital en tiradas cortas o bajo demanda permite reponer sin grandes inversiones, a cambio de un costo unitario mayor. El **criterio de reimpresión** se escribe antes: por ejemplo, reimprimir cuando queden menos de dos meses de ventas y las del último trimestre lo justifiquen.
 
-![Cuatro capas de un conflicto de equipo, desde la tarea visible hasta la relación entre personas, cada una apoyada en la anterior](../../../assets/diagramas/clases/38-06-3.svg)
+**Contraejemplo.** Una editorial imprime 3.000 ejemplares para bajar el unitario. Vende 700. El resto ocupa estantes, se salda y el costo por ejemplar vendido termina siendo varias veces el que figuraba en la tabla.
 
-Las capas ayudan a no tratar como choque de personalidades lo que es un problema de recursos. Si dos editoras pelean por las horas del corrector, pedirles que se lleven bien no sirve: hay que decidir el orden. Pero el conflicto de recursos sin resolver se vuelve de relación con el tiempo. La figura no dice que todo sea estructural: a veces hay faltas de respeto que se abordan como tales.
+### El equilibrio de la casa entera
 
-Pasos útiles: hablar por separado para entender hechos e intereses; reunirlas con reglas; que cada una describa el problema sin interrumpir; separar lo que pide cada una de lo que necesita; acordar algo comprobable con fecha; revisar. Si hay desigualdad de poder, denuncias de maltrato o discriminación, no uses la mediación informal: activa el protocolo y la asesoría que correspondan según la ley aplicable.
+Un título puede superar su umbral y la editorial seguir en pérdidas, porque sus contribuciones no cubren los gastos estructurales. Para la casa, se suma la contribución de todos los títulos y encargos y se compara con los costos fijos del año. Si la estructura cuesta 24.000 um anuales y cada novedad deja en promedio 1.200 um tras sus fijos, harían falta veinte novedades así solo para sostenerla. Ese número obliga a volver al modelo de negocio: fondo, encargos y venta directa existen porque las novedades solas, muchas veces, no alcanzan.
 
-### Decidir en equipo y después cumplir
+### Unidades vendidas, unidades cobradas y devoluciones
 
-No todo se decide igual. Antes de una discusión, di de qué tipo es: «decido yo y quiero oírlos», «decidimos juntos» o «ya está decidido y quiero que entiendan por qué». La frustración nace cuando la gente cree que participa en la decisión y descubre que solo fue consultada, o consultada después de cerrada.
+El umbral se mide en ejemplares **vendidos de verdad**, no en ejemplares enviados. Si colocas 900 libros en librerías y vuelven 150, has vendido 750. Los enviados sirven para planificar el inventario, pero no para cantar victoria.
 
-Escucha las objeciones antes de fijar la postura. Una vez decidido, pide que se cumpla, también a quien discrepó, y ofrece una condición para revisar: «probamos dos meses con la fecha de cierre de textos el día diez; si se incumple por causas ajenas a las autoras, lo rediscutimos». Ese compromiso explícito permite discrepar sin sabotear y evita reabrir el asunto cada semana.
+Las devoluciones afectan el cálculo de dos formas. La primera, evidente, es que reducen las ventas. La segunda es que cuestan: transporte de ida y vuelta, manipulación y ejemplares dañados que no vuelven a venderse. Si cada ejemplar devuelto cuesta 0,30 um y esperas que vuelva el 20 % de lo enviado, ese gasto se suma a los costos por venta. En el ensayo, por cada cien ejemplares vendidos hacen falta ciento veinticinco enviados, de los que vuelven veinticinco: 7,50 um adicionales, 0,075 por ejemplar vendido. Parece poco y con márgenes estrechos no lo es.
 
-Cuando te equivoques en una decisión, dilo con la misma claridad con que la anunciaste, explica qué cambió y qué harás. Un líder que nunca corrige enseña que admitir un error es peligroso, y el equipo aprende la lección.
+También hay ejemplares que no se venden nunca porque se regalan. Los cuarenta de cortesía y prensa se restan de la tirada antes de comparar el umbral con las existencias: de 1.000 impresos, solo 960 pueden venderse. Si el umbral es 970, es imposible aunque parezca quedar holgura.
 
-### Cuando la prioridad la impone alguien de fuera
+### Cuando no hay libro: la impresión digital y los formatos sin tirada
 
-No todas las urgencias nacen dentro. Un autor llama a la diseñadora para cambiar la portada, un socio pide al corrector un texto personal, una librería exige material antes. Si cada persona atiende esas peticiones por su cuenta, el orden acordado deja de existir sin que nadie lo haya cambiado.
+En el libro electrónico no hay papel ni almacén. El equilibrio se calcula con los fijos propios de conversión y, si se quiere repartir, con una parte de los de edición, divididos por lo que deja cada venta tras la comisión de la plataforma y la regalía. Sin costo variable físico, el umbral puede parecer muy bajo, y aun así no alcanzarse, porque descubrir el libro entre millones de títulos es el verdadero límite.
 
-Define la puerta de entrada: las peticiones que alteran el plan llegan a quien coordina, que las anota y las ordena. La persona del equipo puede responder con una frase prevista, como «lo registro y te confirmamos fecha», sin tener que negarse sola ante alguien con más poder. Parte de liderar es absorber ese conflicto. Cuando decidas atender la petición, di qué se desplaza y avisa a quien esperaba aquello.
+En la impresión bajo demanda, la primera fórmula es la correcta: cada venta paga su ejemplar. El umbral suele ser más alto que en una tirada grande, porque cada ejemplar cuesta más, pero no hay dinero atrapado en existencias. Comparar ambas opciones con la demanda esperada ayuda a elegir: con poca demanda incierta conviene no atar dinero; con demanda firme y alta, la tirada tradicional baja el costo.
 
-### Calidad bajo presión
+### Lo que el equilibrio no dice
 
-La presión tienta a saltarse controles. Define con el equipo los **mínimos no negociables**: por ejemplo, ningún libro va a imprenta sin una lectura completa de pruebas, sin permisos verificados y sin los metadatos esenciales. Si no hay tiempo para cumplirlos, se mueve la fecha y alguien con autoridad decide.
+El equilibrio no mide el valor del libro ni el costo del capital, no distingue vender en un mes o en cinco años, y no considera que el dinero invertido podría haberse usado en otro título. Tampoco incluye el riesgo de que el precio tenga que bajar. Úsalo como una luz, no como el único criterio.
 
-Lo que sí puede ajustarse es el alcance: menos ilustraciones, una portada más simple, una campaña más corta. Decidir explícitamente qué se recorta evita que se recorte a escondidas la corrección.
+### Equilibrio con un autor que asume parte
 
-### Aprender después de cada libro
+Algunos acuerdos reparten el riesgo: el autor aporta dinero, compra ejemplares o renuncia a cobrar regalía hasta cierto número de ventas. Cada opción cambia la hoja de un modo distinto. Un aporte en dinero actúa como un apoyo: reduce lo que hay que recuperar. Una compra de ejemplares es una venta adelantada, con su propio precio y sus costos. Una regalía diferida sube la contribución de las primeras ventas y la baja después del umbral acordado.
 
-Cuando un libro termina, sobre todo si costó, conviene una revisión de una hora. No es un juicio. Se parte del calendario previsto y el real, y se pregunta qué salió como se esperaba, qué no, por qué y qué cambiaremos en el siguiente. Cada persona aporta antes por escrito, para que no domine quien habla más.
+Supón que el autor del ensayo renuncia a la regalía de los primeros 500 ejemplares. En ese tramo, la contribución sube de 3,80 a 5,00 um, porque ya no se restan 1,20. Con la tirada de 1.000 y sin apoyo, hay que recuperar 5.000: los primeros 500 aportan 2.500 y quedan 2.500, que a 3,80 piden 658 ventas más. El equilibrio pasa a 1.158 ejemplares, todavía más que la tirada. La renuncia ayuda, pero no basta.
 
-Saca pocas acciones, con dueño y fecha. Diez propósitos sin responsable no cambian nada; dos cambios concretos, como «los permisos de imágenes se piden al firmar el contrato» y «diseño recibe el número de páginas estimado con el manuscrito», sí. En la siguiente revisión comprueba si se hicieron.
+Antes de proponer algo así, explica al autor exactamente a qué renuncia y qué ocurre si el libro no alcanza el umbral. Un acuerdo que traslada el riesgo sin informarlo no es una negociación justa, y sus efectos legales dependen del contrato y de la ley aplicable.
 
-Evita que la sesión se convierta en búsqueda de culpables. Formula las preguntas sobre el sistema: qué hizo posible el error y qué lo habría detectado antes. Cuando hay una conducta que no puede dejarse pasar, se trata aparte, en privado.
+### Leer el equilibrio trimestre a trimestre
 
-### Carga y cuidado
+El umbral acumulado puede ocultar un año difícil. Una tabla por trimestres muestra cuánto falta en cada momento. Con las ventas probables del escenario, el ensayo recibe contribuciones de la siguiente forma, con 3,80 um por ejemplar: 225 ventas en el primer trimestre aportan 855 um; 225 en el segundo, otras 855; 125 en el tercero, 475; 125 en el cuarto, 475; y 150 durante el segundo año, 570. Al cierre del primer año se acumulan 2.660 um. Con apoyo, había que recuperar 3.000, así que faltan 340, que llegan en los primeros meses del segundo año.
 
-Las horas extra sostenidas no son compromiso; son un síntoma de mala planificación o falta de capacidad. Observa señales: errores poco habituales, retrasos en responder, irritación, bajas. No diagnostiques a nadie. Pregunta, reorganiza el trabajo y, si la persona lo necesita, indícale los recursos de salud o apoyo que existan. Las normas sobre jornada dependen de la ley aplicable; esto no es asesoría legal.
+Ese detalle permite planificar la caja y anticipar la conversación con quien financia. Si en el segundo trimestre las ventas reales son la mitad de lo previsto, lo sabrás a tiempo para reforzar la venta directa, pedir presentaciones o ajustar el calendario de la siguiente novedad.
 
-### Estilos y culturas
+### Sensibilidad: qué supuesto pesa más
 
-No hay un estilo correcto para todos. Unas personas prefieren instrucciones detalladas, otras un objetivo y libertad. Algunas culturas valoran la franqueza directa y otras, rodeos que cuidan la relación. Pregunta cómo le gusta a cada quien recibir comentarios y acuerda normas de equipo sobre horarios, canales y tiempos de respuesta.
+No todos los supuestos influyen igual. Cambia cada uno un 10 % y observa cuánto se mueve el umbral. Con la tirada de 1.000 y sin apoyo, subir los fijos de 3.000 a 3.300 lleva el equilibrio de 1.316 a 1.395. Subir la impresión de 2,00 a 2,20 lo lleva a 1.369. Bajar el precio de 12 a 10,80 hace que la editorial cobre 4,86 y la contribución caiga a 3,38, con lo que el umbral sube a 1.480. El precio es la palanca que más pesa en este caso, porque actúa sobre el neto entero.
 
-Adaptar la forma no es abandonar el fondo. El mínimo de calidad y el respeto no cambian con el estilo.
+La sensibilidad indica dónde poner el esfuerzo de verificación. Si el precio es la variable crítica, conviene comprobar comparables y conversar con libreros; si fueran los fijos, habría que pedir presupuestos firmes. Y si un cambio pequeño convierte un proyecto viable en inviable, el proyecto es frágil, aunque la cuenta central parezca cuadrar.
 
-### Trabajo remoto y colaboradores externos
+### Cómo explicar el umbral sin tecnicismos
 
-Parte del equipo puede trabajar a distancia o ser externo. Sin encuentros casuales, lo implícito se pierde. Escribe las decisiones, fija horarios de coincidencia, define dónde se guarda cada cosa. A los colaboradores externos no se les lidera como empleados, porque la relación es distinta y depende del contrato y de la ley; sí se les da contexto, fechas realistas y respuestas a tiempo.
+Quien decide a veces no quiere una fórmula. Traduce el resultado a una frase con personas, tiempo y consecuencia: «Para no perder dinero con este libro hay que vender unos 790 ejemplares, y creemos que venderemos 850 en año y medio; si vendemos 700, perderemos unas 340 unidades monetarias». La frase permite preguntar de dónde salen los 850 y qué haríamos si fueran 700. Una cifra sola no invita a esas preguntas.
 
-### Incorporar a quien llega y despedir a quien se va
+### Cuando el libro no necesita llegar al equilibrio
 
-Los cambios en el equipo alteran los acuerdos. Cuando llega alguien, los rituales y las reglas que los demás dan por sabidos son invisibles para esa persona. Entrégale el tablero, los mínimos de calidad y la forma de avisar bloqueos, y asígnale a una compañera a quien preguntar sin vergüenza. Pide a la persona nueva que anote lo que no entiende durante las primeras semanas: esas notas muestran los huecos que el equipo ya no ve.
+No todo título tiene que recuperar su costo por sí solo. Un libro de misión puede publicarse sabiendo que quedará por debajo del umbral, siempre que se diga de antemano cuánto y quién cubrirá la diferencia. En esos casos el equilibrio sigue siendo útil, porque mide el tamaño del compromiso. Si el ensayo sobre tejedoras exige 1.400 ventas y se esperan 500, la brecha de 900 ejemplares por 3,80 um son 3.420 um que alguien tiene que poner: un fondo, la venta de otros títulos, una institución o la propia casa.
 
-Cuando alguien se va, por decisión propia o ajena, comunica con respeto y sin contar lo que no te corresponde. Acuerda un traspaso con lista de títulos en curso, contactos, promesas hechas a autores y archivos. Una conversación de salida puede revelar problemas que nadie decía mientras trabajaba dentro. Escúchala sin discutir y distingue lo que es un agravio aislado de lo que se repite. La forma en que se despide a una persona le indica al resto cómo será tratado.
+Escribir esa cifra evita que el compromiso crezca sin que nadie lo decida. También permite reducirlo. La casa puede buscar un apoyo mayor, imprimir menos, vender parte en preventa o cambiar el formato. Cada una de esas opciones se calcula con la misma hoja, y la que se elija queda registrada con su razón. Lo que no conviene es confiar en que las ventas «irán apareciendo» para cubrir una brecha que se conocía desde el principio.
 
-### Cuando quien falla es quien dirige
+### El equilibrio de un encargo
 
-También la gerencia incumple: llega tarde a una revisión, cambia una fecha sin avisar, promete a un autor algo que el equipo no puede entregar. La forma de repararlo enseña más que cualquier norma escrita. Reconoce el hecho sin rodeos, explica qué efecto tuvo sobre el trabajo de otros y di qué harás distinto. No pidas comprensión antes de haber asumido el costo.
+En un encargo, la pregunta se invierte. El ingreso está pactado y los ejemplares no se venden al público. El equilibrio es el precio mínimo que cubre todos los costos, incluida una parte de la estructura y un margen para cambios. Si la memoria municipal cuesta 5.350 um en costos propios y la casa necesita que aporte 1.000 um a la estructura, el precio mínimo es 6.350. Cobrar 6.400 deja 50 de holgura, que una sola ronda extra de correcciones puede consumir. Por eso el contrato debe fijar cuántas rondas de cambios incluye el precio y cuánto cuesta cada ronda adicional.
 
-Luego cumple la corrección y deja que se pueda comprobar. Si prometiste no añadir encargos sin decir qué se desplaza, invita al equipo a recordártelo y responde bien cuando lo haga. Una disculpa repetida por la misma falta deja de significar algo y conviene preguntarse qué condición la produce: demasiadas peticiones aceptadas, una agenda imposible o una decisión que se sigue aplazando.
+Las ventas posteriores al público, si las hay, cambian el cálculo, pero no conviene contar con ellas salvo que estén pactadas y sean razonables.
 
-### Liderar hacia arriba
+### Guardar las versiones de la hoja
 
-La gerencia también responde al directorio. Liderar incluye proteger al equipo de prioridades contradictorias y traducir las preocupaciones de abajo a información para decidir. «Producción está al límite» se vuelve «con los cinco libros de octubre faltan sesenta horas de corrección; proponemos mover uno».
+Cada vez que cambie un supuesto importante, guarda una copia fechada de la hoja en lugar de sobrescribirla. Así podrás ver cómo se movió el umbral desde la primera ficha hasta la imprenta: quizá empezó en 1.316, bajó a 790 con el apoyo y subió a 1.000 cuando el apoyo se redujo. Esa historia muestra qué decisiones se tomaron, con qué información y cuándo.
+
+Sirve además para aprender. Al año, compara el umbral previsto, las ventas reales y el plazo en que se cruzó. Si tus libros alcanzan el equilibrio sistemáticamente más tarde de lo estimado, el problema no está en la fórmula sino en la forma de estimar la demanda o la colocación, y conviene corregirlo en las próximas fichas. Si se cruza antes, tal vez estás imprimiendo demasiado poco y perdiendo ventas por falta de ejemplares, algo que también cuesta dinero.
+
+### Errores de unidad en la hoja
+
+Un tipo de fallo muy común no es de razonamiento sino de unidades. Se divide una cifra en precio al público por una contribución neta, se mezclan ejemplares vendidos con enviados, o se suman fijos con montos que ya estaban repartidos por unidad. Rotula cada columna con su unidad, como «um», «um por ejemplar» o «ejemplares», y revisa que cada división tenga sentido: dinero entre dinero por ejemplar da ejemplares. Si una fórmula produce algo que no puedes nombrar, probablemente mezclaste dos cosas. Una prueba rápida es calcular a mano el caso de 1.000 ejemplares y comparar con la celda.
+
+Una última costumbre útil es revisar el umbral antes de cada reimpresión y no solo antes de la primera tirada. El precio de la imprenta, el ritmo de ventas y el descuento habrán cambiado, y la cuenta que justificó la primera edición puede no justificar la segunda. Si el número de ventas necesario ya no parece creíble, es mejor saberlo antes de pagar.
 
 ## Ejemplo guiado
 
-### Caso 1: las tres urgencias del corrector
+### Caso 1: la hoja del ensayo
 
-Ficticio. El corrector, Bruno, recibe en una mañana: las pruebas de un ensayo «urgente», un prólogo «para hoy» y la contraportada de la campaña «antes de las tres». Elige lo más fácil porque las tres suenan igual.
+El caso es ficticio. Tomás arma la hoja con celdas separadas para fijos, impresión por tirada, neto, regalía, logística y apoyo. Las fórmulas leen esas celdas.
 
-Inés no le pide que trabaje más rápido. Reúne a quienes encargaron y pregunta qué fecha real tiene cada cosa. La contraportada va a la imprenta de materiales el viernes; el prólogo, a diseño la semana siguiente; las pruebas del ensayo tienen envío a imprenta en cuatro días. Orden: pruebas, contraportada, prólogo.
+**Paso 1.** Fijos 3.000. Contribución en librería, 3,80.
 
-Crea una regla: los encargos a corrección se anotan en el tablero con fecha de entrega, fecha de consecuencia si se atrasa y extensión. Si dos coinciden, decide producción y, si afecta una fecha de publicación, la gerencia. Bruno deja de ser árbitro de disputas ajenas.
+**Paso 2.** Para 500, 1.000 y 2.000, calcula el total a recuperar: 4.300, 5.000 y 6.400.
 
-Después revisa: la causa de la acumulación era que los manuscritos llegaban a corrección sin aviso. Se añade que edición anuncie la fecha prevista de entrega con dos semanas de margen.
+**Paso 3.** Divide: 1.132, 1.316 y 1.685.
 
-### Caso 2: las dos editoras
+**Paso 4.** Compara con el escenario probable de la ficha, 850 ventas. Ninguna tirada alcanza el equilibrio.
 
-Ficticio. Lucía y Marta no se hablan desde que Marta reescribió un capítulo que Lucía había editado. Inés habla con cada una. Lucía dice que la desautorizaron ante la autora. Marta dice que la autora se quejó y nadie respondía.
+**Paso 5.** Simula un apoyo de 2.000 um: 605, 790 y 1.158. Ahora 1.000 es alcanzable con 790, el 79 %; 500 exige 606, imposible; 2.000 exige 1.158, más que el escenario probable.
 
-El conflicto tiene capa de tarea (qué versión era mejor), de proceso (quién contesta a la autora cuando la editora está ausente) y de relación (la sensación de desprecio).
+**Paso 6.** Simula además 20 % de venta directa. La media de contribución es 4,92 y los umbrales, con apoyo, 468, 610 y 895.
 
-En la reunión conjunta, con la regla de no interrumpir, acuerdan: cada título tiene una editora responsable; en su ausencia, la suplente responde consultas sin cambiar texto; cambios al texto ya editado solo con aviso escrito a la responsable. Marta reconoce que debió avisar. Lucía reconoce que no dejó indicado su relevo. Inés pone fecha para revisar en un mes.
+Antes: «imprimamos 2.000, sale a 1,70». Después: «con 1.000 y el apoyo de 2.000 um, el umbral es 790 si todo va por librería y 610 si vendemos directo el 20 %; las ventas probables son 850». La conclusión de Inés: 1.000 ejemplares, con apoyo confirmado y un plan de venta directa, y criterio de reimpresión.
 
-Antes, Inés había dicho: «Sean profesionales». No sirvió. Después, hay una regla, un reconocimiento de cada lado y una revisión.
+### Caso 2: el precio que no salva
 
-### Caso 3: el cierre de una semana difícil
+Alguien propone subir a 18 um para «resolver el equilibrio». Tomás calcula: la editorial cobra 8,10, la regalía es 1,80, la contribución 8,10 − 1,80 − 0,40 = 5,90. Con 1.000: 5.000 / 5,90 = 848. Numéricamente resuelve. Pero Inés observa que los ensayos comparables están entre 11 y 13 um, y que un 50 % más de precio reduciría las ventas probables de 850 a quizá 500. Con 500 ventas, los ingresos netos son 500 × 8,10 = 4.050 um; menos regalía y logística, 2.950 de contribución frente a 5.000 de costos: pierde 2.050. El cálculo del umbral sin contrastar la demanda habría llevado a una decisión peor.
 
-Ficticio. Un ensayo sobre vivienda debe entrar en imprenta el viernes. El miércoles aparece una tabla con datos que no coinciden con la fuente citada. Bruno lo señala en el canal del equipo a las nueve de la noche, con la página y la fuente.
+### Caso 3: el libro que se reimprime
 
-La primera reacción de la editora es defenderse: la autora envió los datos así. Inés responde en público agradeciendo el aviso y pide que mañana a las nueve se reúnan editora, corrector y diseño. Allí separan preguntas. ¿Es un error del texto o de la fuente? ¿Cuántas páginas cambia? ¿Quién puede confirmarlo? La autora reconoce que usó una versión antigua de la tabla.
+El ensayo agota su primera tirada de 1.000 ejemplares en catorce meses y las librerías siguen pidiéndolo. Inés piensa reimprimir. Ahora la hoja cambia: los fijos ya se pagaron, así que solo entran la nueva impresión, la logística y la regalía. Una reimpresión de 500 ejemplares cuesta 2,60 um cada uno, es decir, 1.300 um. Con 3,80 um de contribución por venta en librería, hay que vender 1.300 / 3,80 = 343 ejemplares para recuperar la impresión.
 
-La corrección cabe en la maqueta, pero requiere releer el capítulo. Inés decide mover el envío del viernes al lunes, dentro de su margen, y avisa a comercial y a la imprenta. No pide horas extra de fin de semana. Después, en la revisión del libro, añaden una comprobación de fuentes de tablas antes de maquetar. El aviso nocturno evitó publicar un error y la respuesta de la líder determina si habrá otro aviso la próxima vez.
+La demanda observada es de unos 20 ejemplares al mes. En diecisiete o dieciocho meses se recuperaría la inversión y quedaría un resto para dos años más de ventas. Inés considera además imprimir 250 bajo demanda o tirada corta a 3,40, que cuesta 850 um y requiere 224 ventas. Gana menos por unidad y arriesga menos. Elige la segunda por el ritmo lento, y anota que revisará el ritmo al llegar a los 150 vendidos.
 
 ## Práctica
 
-### Taller: tu plan de liderazgo
+### Taller: equilibrio en tres tiradas
 
-**Materiales.** Lista de personas y tareas, calendario de reuniones, dos situaciones de tensión sin datos identificables.
+**Materiales.** Tus `costos.csv` y `reparto.md`, una hoja de cálculo y la ficha de viabilidad con sus escenarios.
 
-**Paso 1, 30 minutos.** Diseña el ritual semanal: duración, preguntas, tablero, quién conduce. Guarda `rituales.md`.
+**Tiempo.** Unos 90 minutos.
 
-**Paso 2, 30 minutos.** Escribe los mínimos de calidad no negociables y qué se puede ajustar.
+1. **Celdas de supuestos (15 min).** Una celda por dato, con etiqueta de origen.
+2. **Contribución (10 min).** Calcula la de librería y la de venta directa.
+3. **Tres tiradas (20 min).** Total a recuperar y equilibrio en unidades, en porcentaje de la tirada y en ventas netas.
+4. **Palancas (20 min).** Cambia precio, fijos, mezcla y apoyo, de a una, y anota el efecto.
+5. **Demanda y plazo (15 min).** Contrasta con los tres escenarios y distribuye las ventas por trimestres.
+6. **Decisión (10 min).** Tirada, razón, margen de seguridad y criterio de reimpresión.
 
-**Paso 3, 45 minutos.** Redacta tres retroalimentaciones: una correctiva, una de reconocimiento y una sobre un tema difícil, con la secuencia de la figura.
+**Entregables.** `equilibrio.csv` y `equilibrio-analisis.md`, de una página.
 
-**Paso 4, 45 minutos.** Diagnostica tus dos conflictos por capas y escribe la conversación prevista.
+### Prueba de la hoja
 
-**Paso 5, 30 minutos.** Haz un simulacro con otra persona y pide que señale dónde juzgaste en lugar de describir.
+Pon los fijos en cero y comprueba que el equilibrio en la primera forma es cero. Pon un precio muy bajo y observa que la contribución se vuelve negativa: la hoja debe advertirlo y no mostrar un equilibrio negativo como si fuera un resultado.
 
-**Paso 6, 30 minutos.** Integra todo en `plan-liderazgo.md`, con fecha de revisión a tres meses.
+Comparte el resultado con la persona autora en términos que pueda seguir. Contarle cuántos ejemplares hacen falta y por qué se eligió esa tirada evita que confunda prudencia con falta de fe en su obra, y abre la posibilidad de que ayude a encontrar lectores donde la casa no llega.
 
-### Segunda ronda: medir si el plan funciona
-
-A las cuatro semanas, pregunta a cada persona tres cosas por escrito: qué ritual le sirve, cuál le sobra y qué dificultad sigue sin resolverse. Compara con los hechos del tablero: cuántas fechas se cumplieron, cuántos bloqueos se avisaron antes del vencimiento, cuántos encargos cambiaron de prioridad. Si el plan no cambió nada visible, modifícalo o quita piezas. Anota los cambios en el propio archivo con fecha.
-
-### Cierre del simulacro
-
-Al terminar el simulacro de la conversación difícil, pide a quien hizo el otro papel que responda: qué entendiste que se esperaba de ti, en qué momento te sentiste juzgado y qué te habría ayudado a contar más. Reescribe la conversación con esas respuestas y guarda ambas versiones. La distancia entre lo que quisiste decir y lo que se oyó es la información que ningún texto sobre liderazgo puede darte.
+Repite esta comprobación cada vez que cambie la mezcla de canales, porque un peso mayor de la venta directa o de las librerías mueve el umbral aunque los precios sigan iguales.
 
 ## Ejercicios
 
-### 1. De etiqueta a conducta
+### 1. El umbral básico
 
-Convierte cinco juicios («es desordenada», «no le importa») en observaciones. **Criterio de aceptación:** cada una describe algo que se puede ver y su efecto. **Pista:** si no tienes un ejemplo, no tienes retroalimentación todavía.
+Fijos 4.000, contribución 5 um. ¿Cuántos ejemplares?
 
-### 2. Nivel de delegación
+**Criterio:** con unidades y redondeo. **Solución comentada:** 800.
 
-Asigna nivel de autonomía a cinco tareas para una persona nueva y otra experta. **Criterio:** los niveles cambian por tarea. **Solución comentada:** una experta puede decidir sola sobre maquetas y requerir consulta para gastos nuevos.
+### 2. Tirada pagada
 
-### 3. Capa del conflicto
+Fijos 2.500, tirada 800 a 2,50 um, contribución antes de impresión 4,50. ¿Se puede equilibrar?
 
-Para tres disputas, identifica la capa principal. **Criterio:** propones intervención acorde. **Pista:** si más horas resolverían la pelea, es de recursos.
+**Criterio:** muestra el total. **Solución comentada:** 2.500 + 2.000 = 4.500; 4.500 / 4,50 = 1.000. No, pide 1.000 ventas y solo hay 800.
 
-### 4. Reunión en veinte minutos
+### 3. Mezcla
 
-Escribe el guion de la semanal. **Criterio:** tres preguntas, tiempos y qué sale fuera. **Solución comentada:** los temas de dos personas se agendan aparte.
+Contribución 4 en librería y 10 en directo, 75 % y 25 %, a recuperar 6.600. Calcula el umbral.
 
-### 5. Presión de cierre
+**Criterio:** media ponderada primero. **Solución comentada:** 0,75 × 4 + 0,25 × 10 = 5,5; 6.600 / 5,5 = 1.200.
 
-Faltan cuatro días y no alcanza para corregir completo. Decide. **Criterio:** respeta mínimos, nombra quién decide y avisa a afectados. **Solución comentada:** mover la fecha o reducir alcance no esencial; nunca enviar sin lectura.
+### 4. Apoyo necesario
 
-### 6. Pregunta para recibir crítica
+A recuperar 5.000, contribución 3,80, ventas probables 850. ¿Qué apoyo mínimo necesitas para llegar al equilibrio?
 
-Formula tres preguntas que inviten a decirte algo incómodo. **Criterio:** son específicas y prevén cómo responderás. **Pista:** evita «¿todo bien?».
+**Criterio:** despeja. **Solución comentada:** 850 × 3,80 = 3.230; 5.000 − 3.230 = 1.770 um.
+
+### 5. Redactar la decisión
+
+Escribe en cinco líneas la elección de tirada del ensayo para alguien que no lee hojas de cálculo.
+
+**Criterio:** dice cuántos hay que vender, en cuánto tiempo y qué pasa si no. **Pista:** evita «margen de seguridad» sin explicarlo.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Todo es urgente | No hay orden entre prioridades | Tablero con fechas y quién decide |
-| Los atrasos se ocultan | El primer aviso se castigó | Responde con preguntas y ayuda |
-| Reuniones largas sin salida | Se mezcla informar y resolver | Limita y agenda aparte |
-| Retroalimentación que ofende | Juicios sobre la persona | Describe conducta y efecto |
-| El conflicto vuelve cada mes | Se trató la relación y no la causa | Diagnostica la capa y cambia la regla |
-| Calidad cae en los cierres | Mínimos no acordados | Escribe lo no negociable |
-| El líder rehace el trabajo | Falta de confianza o instrucciones | Aclara criterio y devuelve |
+| Creer que vender todo es ganar | No se suman fijos e impresión | Comparar equilibrio con la tirada |
+| Usar el costo unitario como contribución | Se mezclan fijos repartidos | Restar solo costos por venta |
+| Precio alto que «resuelve» | No se mira la demanda | Contrastar escenarios de venta |
+| Ignorar la mezcla de canales | Se usa el mejor canal | Escribir la mezcla como supuesto |
+| Umbral sin plazo | Se piensa que da igual cuándo | Distribuir las ventas por periodo |
+| Tirada sin criterio de reimpresión | Se decide una sola vez | Definir cuándo y cuánto reponer |
 
-El más dañino es castigar la mala noticia. No solo pierdes el aviso de ese día; pierdes los siguientes. El segundo es evitar la conversación difícil por amabilidad: el problema crece y, cuando estalla, ya se ha convertido en un juicio sobre la persona.
+El primero es el más grave porque la hoja de cálculo puede dar números ordenados y falsos. Si el equilibrio supera la tirada, no hay demanda que lo arregle: hay que cambiar el proyecto antes de imprimir.
 
 ## Autoevaluación
 
-1. ¿En qué se diferencia liderar de controlar?
+**1. ¿Qué pregunta responde el punto de equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-Controlar comprueba condiciones; liderar orienta, da prioridades, apoya y decide. El control es una parte acotada del trabajo.
+Cuántas ventas hacen que los ingresos igualen los costos. No dice si se lograrán ni en cuánto tiempo.
 
 </details>
 
-2. ¿Qué es una prioridad real?
+**2. ¿Cuándo usar la fórmula con la impresión en el divisor?**
 
 <details><summary>Respuesta</summary>
 
-Un orden entre cosas que compiten, con la indicación de qué queda detrás.
+Cuando cada venta paga su propio ejemplar, como en impresión bajo demanda. Con tirada pagada, la impresión va en lo que hay que recuperar.
 
 </details>
 
-3. Reformula «no te esfuerzas».
+**3. Un equilibrio de 132 % de la tirada, ¿qué significa?**
 
 <details><summary>Respuesta</summary>
 
-Por ejemplo: las dos últimas entregas llegaron tres días después de la fecha acordada y diseño tuvo que mover la maqueta. ¿Qué pasó?
+Que ni vendiendo todo se cubren los costos. Hay que cambiar precio, costos, canales, tirada o apoyo, o no publicar.
 
 </details>
 
-4. ¿Cuándo no usar mediación informal?
+**4. ¿Por qué subir el precio puede no ayudar?**
 
 <details><summary>Respuesta</summary>
 
-Ante denuncias de acoso, discriminación, violencia o fraude, que requieren protocolos y asesoría según la ley aplicable.
+Porque reduce el umbral pero puede reducir aún más las ventas. Hay que contrastar ambos efectos.
 
 </details>
 
-5. ¿Qué hace que un equipo avise de sus errores?
+**5. ¿Qué es el margen de seguridad?**
 
 <details><summary>Respuesta</summary>
 
-Respuestas repetidas sin humillación, curiosidad por las causas y ejemplos de quien lidera.
+La distancia entre ventas esperadas y equilibrio; muestra cuánto puedes fallar antes de perder.
 
 </details>
 
-6. ¿Qué recortas si no hay tiempo?
+**6. ¿Qué dato falta en un equilibrio sin plazo?**
 
 <details><summary>Respuesta</summary>
 
-Alcance ajustable, según lo acordado, y nunca los mínimos de calidad sin una decisión explícita de quien tiene autoridad, que puede ser mover la fecha.
+Cuándo se alcanzaría, que afecta la caja, el almacén y la vigencia del libro.
 
 </details>
 
-7. ¿Por qué el nivel de delegación depende de la tarea?
+**7. ¿Por qué una casa puede perder con todos sus libros en equilibrio?**
 
 <details><summary>Respuesta</summary>
 
-Porque la experiencia no es general: alguien puede dominar una tarea y ser nuevo en otra.
+Porque el equilibrio de título no cubre necesariamente la estructura. Las contribuciones sumadas deben superar los gastos fijos anuales.
+
+</details>
+
+**8. ¿Qué es un criterio de reimpresión?**
+
+<details><summary>Respuesta</summary>
+
+Una regla escrita de cuándo y cuánto reponer, según existencias y ritmo de ventas.
 
 </details>
 
@@ -367,82 +387,73 @@ Porque la experiencia no es general: alguien puede dominar una tarea y ser nuevo
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Liderazgo | leadership | Orientación de un grupo y creación de condiciones para su trabajo |
-| Ritual de equipo | team ritual | Encuentro o gesto repetido con propósito |
-| Retroalimentación | feedback | Información sobre el trabajo para sostener o cambiar |
-| Autonomía | autonomy | Margen de decisión de una persona en una tarea |
-| Seguridad psicológica | psychological safety | Creencia de que hablar o errar no acarrea humillación |
-| Mediación | mediation | Conversación guiada para que las partes acuerden |
-| Bloqueo | blocker | Obstáculo que impide avanzar |
-| Mínimo no negociable | quality floor | Condición de calidad que no se omite |
+| Punto de equilibrio | break-even point | Ventas en que ingresos igualan costos. |
+| Contribución | contribution margin | Lo que deja cada venta para cubrir lo ya gastado. |
+| Tirada | print run | Ejemplares impresos de una vez. |
+| Margen de seguridad | margin of safety | Distancia entre ventas previstas y equilibrio. |
+| Mezcla de canales | channel mix | Proporción de ventas en cada canal. |
+| Reimpresión | reprint | Nueva tirada de un título ya publicado. |
+| Sobrante | overstock | Ejemplares que exceden la demanda. |
+| Criterio de reimpresión | reorder rule | Regla escrita para reponer existencias. |
 
 ## Evidencia y criterio de aceptación
 
-El artefacto es `plan-liderazgo.md`, con rituales, reglas de retroalimentación y manejo de conflictos.
+El artefacto es `equilibrio.csv` con análisis: punto de equilibrio de un título para tres tiradas.
 
 Lista de verificación:
 
-- Ritual semanal con propósito, duración y tablero.
-- Regla para resolver prioridades que chocan.
-- Mínimos de calidad explícitos.
-- Reglas de retroalimentación en ambos sentidos.
-- Procedimiento de conflictos con criterio para escalar.
-- Consideración de externos y trabajo remoto.
-- Fecha de revisión.
+- Los supuestos están en celdas separadas y con origen.
+- Se calculan unidades, porcentaje de tirada y ventas netas.
+- Se distingue tirada pagada de costo por venta.
+- Hay al menos tres palancas analizadas de a una.
+- La decisión incluye tirada, razón, plazo y reimpresión.
 
-| Nivel | Descripción |
-| --- | --- |
-| Insuficiente | Frases sobre buen ambiente sin prácticas |
-| Suficiente | Rituales, retroalimentación y conflictos descritos y usables |
-| Sólido | Además, niveles de delegación, mínimos, escalamiento y probado en simulacro |
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Cálculo | Fórmula mal aplicada | Correcto en tres tiradas | Además, mezcla y apoyo |
+| Análisis | Solo números | Explica la elección | Contrasta con demanda y plazo |
+| Robustez | Sin variaciones | Cambia supuestos | Identifica el supuesto que más pesa |
 
 ## Límites
 
-Ninguna técnica sustituye el juicio ni arregla una falta estructural de recursos. No cubre derecho laboral, que depende del país; consulta a profesionales. Tampoco es terapia: ante señales de malestar serio, orienta hacia apoyo adecuado.
+El punto de equilibrio es un modelo lineal: supone precios y contribuciones constantes, y en la realidad hay descuentos variables, costos escalonados y devoluciones. No incorpora el valor del dinero en el tiempo ni impuestos a las ganancias, que dependen de la jurisdicción; no es asesoría contable ni fiscal.
 
-Las herramientas de IA pueden ayudar a redactar un guion de conversación, pero no debes introducir datos sobre el desempeño o la salud de personas identificables. Declara el uso y decide tú.
+Las cifras son inventadas. Los costos de impresión, los descuentos y el comportamiento del lector varían por país y momento, por lo que cada hoja debe usar datos fechados. Si usas una inteligencia artificial para construir fórmulas, verifica cada una con un caso calculado a mano.
 
-Cuida la accesibilidad: reuniones con material previo, opciones de participación escrita y horarios que no excluyan.
+Sobre sostenibilidad y ética: destruir sobrantes tiene un costo ambiental que conviene considerar al fijar la tirada, y no debe inducirse al autor a comprar ejemplares para «completar» el equilibrio sin informarle con claridad.
 
-### Preguntas frecuentes
+### ¿Debo incluir mis sueldos en el equilibrio del título?
 
-**¿Y si soy más joven que mi equipo?** Sé claro en lo que decides, pregunta lo que no sabes y cumple lo que anuncias. La autoridad se gana con coherencia.
+Si quieres saber si el libro paga su parte de la estructura, sí, con un prorrateo escrito. Si solo quieres saber si cubre lo propio, no, pero entonces revisa el equilibrio de la casa aparte.
 
-**¿Debo ser amigo del equipo?** Puedes ser cordial y cercano sin que eso cambie tus decisiones; la equidad importa más que la confianza privada.
+### ¿Cómo sé si mi demanda estimada es creíble?
 
-**¿Qué hago si dos personas clave no soportan trabajar juntas?** Después de intentar la conversación y aclarar procesos, puedes separar responsabilidades para reducir los puntos de fricción, sin esconder el problema ni premiar a quien lo genera. Si hay maltrato, activa el protocolo correspondiente.
+Compara con lo que has vendido antes de títulos parecidos, pregunta a quienes venden cuántos esperan colocar y observa la respuesta de una preventa. Ninguna de esas señales es segura, pero juntas ayudan a descartar cifras que solo existen en la hoja. Si tu historia propia es corta, usa escenarios amplios y elige tiradas que puedas corregir con una reimpresión.
 
-**¿Cuántas reuniones son demasiadas?** Las que no cambian decisiones ni resuelven bloqueos. Suma las horas de una semana y compáralas con las disponibles para producir.
+### ¿Qué hago cuando las ventas van por debajo del umbral?
 
-**¿Cómo liderar a quien fue mi jefe?** Aclara con la dirección y con esa persona qué decide cada una desde ahora. Reconoce lo que aporta, pide su consejo cuando lo necesites de verdad y no simules consultas. Si el acuerdo de funciones queda ambiguo, el equipo terminará preguntando a ambos y obedeciendo al más conocido.
-
-**¿Sirve el plan si el equipo son dos personas?** Sí, en una sola página. Basta con acordar cómo se ordenan las prioridades, cómo se avisa de un problema, qué no se sacrifica en un cierre y cuándo se revisa el acuerdo. Entre dos, una tensión sin hablar ocupa todo el espacio de trabajo.
-
-**¿Qué hago con un conflicto que no me contaron?** Si lo percibes por señales, no lo adivines en voz alta delante del grupo. Pregunta a cada persona, en privado, qué le está dificultando el trabajo. Puede que no haya conflicto, o que la causa sea distinta de la que suponías. Ofrece volver a hablar y cumple esa oferta.
-
-**¿El plan debe aprobarlo todo el equipo?** Conviene construir con el equipo las normas que afectan a su trabajo diario, como las horas de foco o la forma de avisar bloqueos. Otras responsabilidades, como evaluar el desempeño o fijar mínimos legales, no se someten a voto. Explica de antemano qué parte está abierta, recoge propuestas, decide lo que te corresponde y cuenta qué incorporaste y qué dejaste fuera, con el motivo. Publica una primera versión como prueba y fija el día en que se revisará con lo aprendido.
+Primero, mira el ritmo y la causa probable: si el libro no está en las librerías, el problema es de colocación; si está y no se mueve, puede ser de comunicación o de precio. Después decide con fecha qué probarás y cuándo volverás a mirar. Bajar el precio es la última opción y debe calcularse; puede convertir una pérdida pequeña en una grande si la contribución se vuelve casi nula.
 
 ## Fuentes
 
-- Amy C. Edmondson, *The Fearless Organization*. Respalda el concepto de seguridad psicológica. (sugerida, no consultada en esta versión)
-- Peter F. Drucker, *The Effective Executive*. Respalda la atención a prioridades y contribución. (sugerida, no consultada en esta versión)
-- Kim Scott, *Radical Candor*. Respalda la retroalimentación franca y cuidadosa. (sugerida, no consultada en esta versión)
-- Douglas Stone, Bruce Patton y Sheila Heen, *Difficult Conversations*. Respalda la preparación de conversaciones difíciles. (sugerida, no consultada en esta versión)
-- ISO 45003, *Occupational health and safety management. Psychological health and safety at work*. Respalda la atención a riesgos psicosociales. (sugerida, no consultada en esta versión)
+- Charles T. Horngren, Srikant M. Datar y Madhav V. Rajan, *Contabilidad de costos*, Pearson. Qué respalda: el análisis costo-volumen-utilidad y el margen de contribución (sugerida, no consultada en esta versión).
+- Albert N. Greco, Clara E. Rodríguez y Robert M. Wharton, *The Culture and Commerce of Publishing in the 21st Century*, Stanford University Press. Qué respalda: la relación entre tirada, costos y riesgo en la edición (sugerida, no consultada en esta versión).
+- John B. Thompson, *Merchants of Culture*, Polity Press. Qué respalda: la incertidumbre de ventas y las devoluciones en el sector (sugerida, no consultada en esta versión).
+- IFRS Foundation, NIC 2 Inventarios, https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/. Qué respalda: que el inventario se mide al menor entre costo y valor neto realizable, lo que importa cuando sobran ejemplares (oficial, consultada el 2026-12-26).
 
 ## Conexiones y siguiente paso
 
-Se apoya en Formación de equipos y cultura editorial y en Cultura de equipo y comunicación editorial. Se relaciona con El rol del gerente editorial: mandato y alcance para la delegación y con Calendario maestro y gestión de capacidad para la carga.
+Esta clase junta Costos de producción de un libro y Precio de venta y márgenes, y se conecta con la ficha de Selección de títulos y análisis de viabilidad. La tirada y los sobrantes vuelven en Gestión de inventario y devoluciones, y las ventas directas que reducen el umbral se relacionan con lo que verás en la venta y la distribución.
 
-El equipo se sostiene si entran personas adecuadas y crecen. En Contratación, onboarding y desarrollo de talento definirás un perfil, una prueba y un plan de incorporación.
+El siguiente paso es Flujo de caja editorial. Ya sabes cuántos libros hacen falta; ahora verás cuándo entra y sale el dinero, por qué una editorial puede ganar en el papel y no poder pagar la imprenta, y cómo detectar los meses de tensión antes de que lleguen.
 
 ---
 
 <div align="center">
 
-**[← Clase 38.05](../../38/05/README.md) · [📘 Bloque 38](../../../partes/38-direccion-y-gerencia-editorial.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.07 →](../../38/07/README.md)**
+**[← Clase 38.05](../../38/05/README.md) · [📘 Bloque 38](../../../partes/38-la-editorial-como-empresa.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 38.07 →](../../38/07/README.md)**
 
-[⏮ Bloque 37](../../../partes/37-la-editorial-como-empresa.md) · [Bloque 39 ⏭](../../../partes/39-cadena-de-suministro-distribucion-y-ventas.md)
+[⏮ Bloque 37](../../../partes/37-propiedad-intelectual-y-derechos.md) · [Bloque 39 ⏭](../../../partes/39-direccion-y-gerencia-editorial.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

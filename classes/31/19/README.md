@@ -1,376 +1,376 @@
 <div align="center">
 
-# 📗 Clase 31.19 — Proyecto: dossier de localización
+# 📗 Clase 31.19 — Gestión de fondos editoriales históricos
 
-**Bloque 31 · Localización, traducción e internacionalización · clase 19 de 20**
+**Bloque 31 · Bibliotecología, catalogación y preservación · clase 19 de 24**
 
 ![estado](https://img.shields.io/badge/estado-desarrollada-2e8b57?style=flat-square) ![revisión](https://img.shields.io/badge/revisión_experta-pendiente-e67e22?style=flat-square) ![versión](https://img.shields.io/badge/versión-0.1.0-7c5cff?style=flat-square)
 
-**[← Clase 31.18](../../31/18/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.20 →](../../31/20/README.md)**
+**[← Clase 31.18](../../31/18/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.20 →](../../31/20/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 </div>
 
 ---
 
-**Roles que más usan esta parte:** [Traductor/a literario](../../../roles/traductor-literario.md) · [Gerente de derechos y licencias](../../../roles/gerente-derechos-licencias.md) · [Asesor/a de propiedad intelectual](../../../roles/asesor-propiedad-intelectual.md)
+**Roles que más usan esta parte:** [Indexador/a y documentalista](../../../roles/indexador-documentalista.md) · [Bibliotecario/a y catalogador/a](../../../roles/bibliotecario-catalogador.md) · [Archivista y especialista en preservación digital](../../../roles/archivista-preservacion-digital.md) · [Mediador/a lector y bibliotecario/a escolar](../../../roles/mediador-lector-bibliotecario-escolar.md)
 
 ## Antes de empezar
 
-Este proyecto reúne todo el bloque. De Traducción literaria, Traducir ficción y Traducir no ficción y textos técnicos traes las decisiones de voz y de términos; de Revisión de traducción y cotejo, el plan de revisión; de las clases de derechos, ventas y ferias, la licencia y sus límites; de Localización de libros y las clases de Unicode, escrituras y adaptación cultural, los requisitos técnicos; de Metadatos y precios internacionales, la tabla de ediciones; de las clases de herramientas, ética y mercados, la memoria, la declaración de IA, los criterios y el análisis. No hay conceptos totalmente nuevos: la novedad es integrarlos sin contradicciones.
+Has estudiado cómo se archiva el día a día de una editorial, cómo se protege el papel, cómo se preserva lo digital y cómo se evitan los enlaces rotos. Esta clase pone todo eso a prueba con un caso más difícil: el pasado. Una editorial con años de vida acumula un **fondo histórico** hecho de libros propios, catálogos, originales, cartas, fotografías, carteles, contratos viejos y objetos que nadie clasificó cuando se produjeron.
 
-El caso conductor es el de Adriana Solís, personaje inventado. Adriana coordina la editorial Puente Alto y quiere llevar *El huerto de la azotea*, un libro práctico con relatos breves, desde el español a un mercado de habla portuguesa. Tiene entusiasmo, un correo de la autora y un presupuesto limitado. Cuando reúne las notas de todos, descubre que la diseñadora presupuestó una tipografía que nadie probó, que la traductora propuso un título que otro libro ya usa, que el precio se calculó con una conversión y que el calendario pone la impresión antes de la firma. Cada persona hizo su parte. Nadie ensambló.
+Necesitas recordar, de Archivística básica para editoriales, los principios de procedencia y orden original, y de Preservación física, la diferencia entre proteger e intervenir. Te ayudará haber visto Historia del libro y de la edición, aunque no es imprescindible.
 
-El dossier es el documento que ensambla. Vas a producir `dossier-localizacion.md`, con sus anexos: mercado, derechos, glosario, tipografía, metadatos y precios, calendario, presupuesto, riesgos y plan de revisión.
+El caso conductor es ficticio. Editorial Fuentealta lleva cincuenta años. Su fundadora, Amalia Vera, ya no dirige; la nueva responsable, Ramiro Solís, encuentra en un almacén treinta y siete cajas con originales, cartas de autores, pruebas, ejemplares de primeras ediciones, carteles y una máquina de escribir. La empresa quiere celebrar su aniversario y, de paso, saber qué tiene.
+
+Tu producto es `inventario-fondo.md`: un inventario de un fondo, con criterios de valoración, estado de conservación y plan de acción.
 
 ## Resultados de aprendizaje
 
-Al terminar esta clase podrás:
+Al terminar podrás:
 
-1. Integrar las decisiones del bloque en un documento coherente y ejecutable.
-2. Justificar cada decisión con motivo y fuente, distinguiendo hechos, inferencias y supuestos.
-3. Construir un calendario con dependencias y un presupuesto con supuestos.
-4. Identificar bloqueos, conflictos y riesgos antes de gastar.
-5. Definir criterios de calidad y un plan de revisión.
-6. Someter el dossier a una prueba de ejecución por otra persona y corregirlo.
+1. Delimitar qué pertenece a un fondo editorial histórico y qué no.
+2. Inventariar el material por unidades útiles, sin catalogar de más ni de menos.
+3. Aplicar criterios explícitos de valoración histórica, jurídica y comercial.
+4. Identificar problemas de derechos y privacidad antes de difundir nada.
+5. Comparar destinos posibles y sus condiciones.
+6. Redactar un plan de acción priorizado con responsables y recursos.
 
 ## Por qué importa
 
-La localización de un libro involucra a varias personas y muchas decisiones encadenadas. Sin un documento común, cada quien trabaja con su versión del proyecto y los errores aparecen al final, cuando corregirlos cuesta más. Un dossier no hace el proyecto seguro; lo hace visible y discutible.
+El catálogo antiguo de una editorial puede contener libros que vuelven a tener lectores, textos descatalogados con derechos recuperables, huellas de cómo se trabajaba en una época y correspondencia que explica decisiones culturales. También puede contener datos personales, documentos sin interés y materiales que se están deshaciendo. Sin un método, lo más frecuente es que se pierdan las mejores cosas y se conserven las que ocupan menos espacio.
+
+Para quienes investigan la historia del libro, el archivo de una editorial es una fuente difícil de sustituir: muestra lo que no quedó en los libros publicados, como rechazos, cambios de título y negociaciones. Para la editorial, además, puede ser fundamento de reediciones y de una memoria compartida.
 
 | Tema | Mecanismo | Por qué importa |
 | --- | --- | --- |
-| Coherencia | Una fuente única de decisiones | Evita contradicciones entre áreas |
-| Dependencias | Qué debe pasar antes de qué | El calendario refleja la realidad |
-| Fuentes | Cada afirmación con origen | Permite revisar y actualizar |
-| Riesgos | Lo que puede fallar y qué harás | Reacción planificada |
-| Ejecutabilidad | Otra persona puede seguirlo | Prueba de que está completo |
+| Delimitación | Se define qué pertenece al fondo | Evita mezclar lo ajeno |
+| Inventario | Registro de unidades, fechas y estado | Hace visible lo que hay |
+| Valoración | Criterios escritos | Sustituye el gusto por razones |
+| Derechos | Se investiga quién puede autorizar | Evita usos indebidos |
+| Conservación | Medidas según riesgo | Frena la pérdida |
+| Destino | Conservar, donar, digitalizar | Asegura continuidad |
 
 ## La idea, paso a paso
 
-### Qué es y qué no es un dossier
+### Qué es un fondo editorial histórico
 
-Un dossier de localización es el plan razonado para llevar una obra a un idioma y mercado. Recoge la decisión de hacerlo, las condiciones que la hacen posible, cómo se hará y cómo se sabrá si salió bien. No es un folleto comercial, ni una recopilación de capturas, ni un contrato. Tampoco es el dossier de venta de derechos que preparaste antes, que se dirige a editoriales extranjeras para convencerlas; este se dirige a quienes van a ejecutar y aprobar.
+En el habla editorial, «fondo» suele significar el catálogo de títulos publicados que siguen disponibles o que se publicaron hace tiempo. En archivística, «fondo» es el conjunto de documentos de un productor. Los dos sentidos se cruzan y conviene distinguirlos desde el principio.
 
-Su criterio de aceptación es exigente y sencillo: cada decisión tiene motivo, las fuentes están citadas y otra persona podría ejecutar el plan. Las tres condiciones se comprueban por separado.
+En esta clase el **fondo histórico** incluye tres cosas: el **catálogo** de lo publicado, con sus ejemplares y datos; el **archivo** de la actividad, con contratos, cartas y originales; y la **memoria material**, como carteles, sellos, maquetas y objetos. Cada una se trata de forma distinta. Los ejemplares se describen como libros; los documentos, como archivo; los objetos, con criterios propios.
 
-### Las capas
+**Contraejemplo.** Meter todo en una lista titulada «cosas antiguas» mezcla una primera edición, una factura y la máquina de escribir como si fueran lo mismo. La lista no permite decidir nada.
 
-![Cinco niveles anidados del dossier de localización: mercado, derechos, texto, objeto y lanzamiento, cada uno condicionando al siguiente](../../../assets/diagramas/clases/31-19-1.svg)
+### Por qué una editorial produce archivos que nadie más tiene
 
-Las capas muestran el sentido de la dependencia: sin mercado y motivo no hay razón para comprar derechos; sin derechos no hay traducción publicable; sin texto y decisiones de adaptación no se pueden fijar el objeto y la ficha; sin eso no hay calendario serio. En la práctica se trabaja en paralelo, pero cuando una capa inferior cambia, las superiores deben revisarse. La figura no expresa las realimentaciones: un presupuesto imposible puede obligarte a replantear el mercado.
+El libro publicado está en bibliotecas; lo que rodea su publicación casi nunca. El informe que aconsejaba rechazar un manuscrito, el presupuesto de imprenta que obligó a reducir las ilustraciones, la carta en la que una autora cede un capítulo a regañadientes, la lista de librerías que devolvieron ejemplares. Esas piezas explican por qué un libro es como es y cómo se movió. Para la historia de la edición son valiosas precisamente porque nadie pensó en ellas como patrimonio.
 
-### Antes de escribir: la pregunta y el criterio de éxito
+Esto cambia la mirada sobre lo que parece basura administrativa. Un libro de cuentas puede mostrar cuántos ejemplares se imprimieron de un título hoy buscado y cuántos se vendieron. Una carpeta de notas de prensa puede reconstruir la recepción de una obra. No todo se conserva, pero antes de descartar conviene preguntarse qué pregunta podría contestar.
 
-Un dossier sin pregunta es un archivo de cosas reunidas. Antes de abrir secciones, escribe en una frase qué decisión permitirá tomar, quién la tomará y en qué fecha. «Aprobar una muestra y la consulta sobre derechos» no es lo mismo que «aprobar la edición completa»; cada decisión exige una profundidad distinta. Si pides aprobar todo de una vez, el dossier tendrá que sostener afirmaciones que aún no puedes sostener.
+### Delimitar antes de contar
 
-Define también qué significa que salga bien. Puede ser firmar una licencia antes de cierta fecha, recuperar la inversión en un plazo, llegar a un público que hoy no tienes o publicar sin errores graves. Son metas distintas y a veces incompatibles: publicar rápido y revisar a fondo compiten; minimizar el costo y conservar control compiten. Escribir la jerarquía evita que cada área optimice algo diferente.
+Pregunta qué produjo o recibió la editorial y qué llegó por otra vía. Las cartas dirigidas a Amalia Vera como persona pueden ser suyas y no de la empresa; los libros que regalaban autores quizá sean de la biblioteca personal de alguien; el material de un socio externo puede pertenecer al socio. La propiedad de un objeto no se deduce de dónde está guardado.
 
-El criterio debe poder observarse. «Que quede muy bien» no lo es; «que dos lectoras del mercado no señalen problemas de naturalidad que la traductora y la editora no puedan resolver» ya es discutible y comprobable, aunque no perfecto. Acompáñalo de lo que te haría detenerte.
+Delimitar no resuelve la propiedad, pero evita que la editorial disponga de lo que no es suyo. Anota las dudas en la ficha: «perteneció aparentemente a la fundadora; confirmar con ella o sus herederos».
 
-### Las personas y sus responsabilidades
+### Asegurar antes de ordenar
 
-El plan necesita nombres o, al menos, roles. Haz una tabla breve: quién decide, quién hace, quién revisa y quién debe estar informado. La autora o sus herederos, la editorial de destino si existe, la traductora, la correctora, la diseñadora, quien prepara metadatos, quien lleva derechos y contratos y quien controla el presupuesto. En una editorial pequeña una persona puede ocupar varios roles; el riesgo aparece cuando la misma persona traduce y coteja su propio trabajo, o cuando nadie tiene asignado verificar lo publicado.
+El primer gesto es detener la pérdida. Cajas fuera del suelo, material húmedo separado, soportes en riesgo identificados y acceso limitado para que nada salga sin registro. No empieces a ordenar un fondo mientras se está deteriorando, porque cada día de estudio con las cajas en un mal sitio es un día más de daño.
 
-Para cada entrega indica de quién la recibe la siguiente. Los proyectos se atascan en las juntas: la traductora entrega, nadie avisa a la diseñadora; la diseñadora pregunta por una fuente y no sabe quién la compra; la editora aprueba una prueba sin haber visto la versión final. Un traspaso tiene un emisor, un receptor, un formato y una condición de aceptación.
+### Seguridad de las personas primero
 
-Define también cómo se decide ante un desacuerdo. Si la autora y la editorial de destino discrepan sobre una adaptación, ¿quién tiene la última palabra según el contrato? Dejarlo sin responder significa resolverlo en el peor momento.
+Un almacén olvidado puede esconder riesgos para quien lo revisa: moho, polvo acumulado, cajas apiladas que se vuelcan, instalaciones eléctricas viejas, objetos cortantes, restos de plagas. Antes de la primera sesión, comprueba ventilación e iluminación, usa mascarilla y guantes apropiados si hay señales de hongos o excrementos, no muevas pesos tú solo y avisa a otra persona de dónde estás trabajando. Si hay algo que no identificas, como latas, películas antiguas con olor químico o sustancias derramadas, no lo manipules y pide ayuda.
 
-### Portada y resumen ejecutivo
+Planifica sesiones cortas. La fatiga hace que se confundan códigos, se mezclen carpetas y se tomen decisiones apresuradas. Dos horas con notas claras rinden más que una jornada entera sin registro.
 
-Empieza con una página que responda qué se propone, dónde, por qué, cuánto cuesta y cuándo, qué se pide aprobar y qué está aún sin resolver. Quien aprueba debe poder leer solo esta página y saber si tiene que leer más. No ocultes las dudas al final: las que bloquean van aquí.
+### El inventario
 
-### Mercado y motivo
+El **inventario** es la relación de unidades con datos mínimos. La unidad puede ser una caja, una carpeta o un objeto según el detalle que se necesite. Para empezar, por caja: código, ubicación, contenido resumido, fechas extremas aproximadas, soportes, volumen, estado, restricciones visibles y observaciones. Después, se profundiza en las cajas que lo merecen.
 
-Resume el análisis: la pregunta, el criterio de éxito, los mercados comparados, el elegido y la razón, los comparables con fecha y los supuestos. Señala qué prueba barata se hará antes de comprometer mayor gasto. No copies cifras sin origen.
+![Secuencia de seis pasos para gestionar un fondo editorial: asegurar, inventariar, investigar derechos, valorar, decidir destino y planificar](../../../assets/diagramas/clases/31-19-1.svg)
 
-### La editorial de destino como parte del equipo
+La secuencia muestra que el inventario es el segundo paso, no el primero, y que la planificación cierra el recorrido. Sostiene que valorar antes de inventariar lleva a decidir sobre lo que no se conoce. Deja de valer como orden rígido: al investigar derechos volverás a inventariar detalles.
 
-Cuando la edición la publica una editorial local, el dossier debe distinguir qué decide cada parte. Normalmente ella fija precio, formato, cubierta, calendario de producción y promoción dentro de lo que permita la licencia; tú y la autora conservan lo que el contrato reserve, por ejemplo la aprobación de la traducción, de la cubierta o de cambios de título. Anota esas reservas con su plazo de respuesta, porque una aprobación sin plazo detiene el proyecto.
+Mantén los códigos estables. Si renumeras las cajas cada vez que las mueves, nadie podrá seguir una pieza. Fotografía el contenido tal como lo encontraste antes de reorganizar; así queda constancia del orden original.
 
-No presupongas que tus criterios de calidad serán los suyos. Comparte tu glosario y las notas de decisión como apoyo, pide su guía de estilo y acuerda cómo se resuelven las diferencias. Pide también los datos que necesitas para tus propios registros: identificador, precio, fecha de publicación, tirada prevista si la comunican y forma de informar ventas. Si no los pides en el acuerdo, después cuesta obtenerlos.
+Un ejemplo ficticio de fila: «FA-012; almacén B, estante 2; carpetas de correspondencia con autores y dos originales mecanografiados; 1978-1984; papel y fotografías; 0,3 metros lineales; papel amarillento, sin moho visible; contiene direcciones y datos personales; consultar antes de difundir».
 
-Para el caso en que publiques tú la edición extranjera, la sección cambia: debes describir quién distribuye, dónde se almacena, cómo se gestionan devoluciones, quién atiende a las librerías en el idioma local y qué obligaciones legales asumes en ese país. Si no tienes respuesta para alguna, es un bloqueo, no un detalle.
+### Construir la historia de la editorial mientras inventarías
 
-### Derechos y acuerdos
+El inventario produce, casi sin querer, una cronología. Las fechas de los contratos, los cambios de razón social en los membretes, las direcciones que aparecen en las facturas, los nombres que firman las cartas. Anótalos en una tabla aparte: fecha, hecho, documento que lo respalda y grado de certeza. Esa tabla sirve para fechar otras piezas, porque un membrete con una dirección que solo se usó en cierto periodo acota la datación.
 
-Indica quién es titular, qué se licencia (idioma, territorio, formatos, plazo), qué materiales de terceros hay (fotografías, poemas, mapas) y qué permisos faltan. Si la autora envió un correo entusiasta, anótalo como contacto, no como licencia. Incluye la lista de dudas para asesoría legal. No es asesoría legal, y lo que sea jurídico debe resolverlo un profesional.
+Usa tres niveles de certeza. «Documentado» cuando un documento lo dice directamente; «inferido» cuando se deduce de indicios; «recordado» cuando lo cuenta una persona sin papel que lo apoye. Mezclar los tres en un folleto como si fueran iguales es el origen de muchas leyendas editoriales.
 
-### La muestra como prueba de decisiones
+Cuando dos fuentes se contradigan, no elijas la que más te guste. Registra las dos, di cuál parece más fiable y por qué, y deja abierta la cuestión si no hay base para resolverla.
 
-La muestra no es solo un adelanto: es la forma más barata de descubrir problemas. Elige pasajes que contengan las dificultades reales del libro: un diálogo con tratamientos, un párrafo con medidas, una referencia cultural, un juego de palabras, un fragmento técnico y una página con un diseño especial. Si la muestra solo incluye la introducción, ocultará lo que costará.
+### Cuánto describir
 
-Acompáñala de una nota de decisiones de una página: la variedad de portugués, el tratamiento al lector, cómo se tratan los nombres de plantas, qué se convierte y qué se explica. Quien aprueba podrá discutir decisiones y no solo gustos. Pide a una lectora del mercado que señale lo que no suena natural, lo que no entiende y lo que le extraña, y registra su respuesta como testimonio de una persona, no de un país.
+Una descripción demasiado breve no sirve; una demasiado detallada nunca se termina. Sigue el principio de describir por niveles: primero el conjunto, después las series y, solo donde la consulta lo pida, las piezas. Para las primeras ediciones, una ficha bibliográfica individual tiene sentido; para doscientas facturas de papel, basta la serie.
 
-El **glosario** nace aquí. Empieza con los términos que aparecen en la muestra, con estado propuesto, y apruébalos antes de la traducción completa. Para un libro de huertos, los nombres de plantas merecen atención: el nombre común cambia entre regiones y a veces una especie tiene varios. Anota el nombre científico cuando ayude a identificar sin error, y verifícalo en una fuente botánica.
+### Los soportes de cada época
 
-### Texto y adaptación
+Un fondo de cincuenta años cruza tecnologías. Habrá mecanografía y papel carbón, galeradas, planchas o fotolitos, disquetes, discos ópticos, archivos de maquetación que ya no abren y correos impresos. Cada soporte pide una pregunta: ¿qué información contiene que no esté en otro?, ¿qué equipo hace falta para leerlo?, ¿se está degradando?
 
-Describe quién traducirá y con qué perfil, qué nivel de revisión, cómo se gestionará la coherencia y qué herramientas se usarán, incluida la declaración de IA si procede. Incluye una muestra traducida de unas páginas representativas, no solo de las fáciles.
+Con los soportes digitales antiguos, la urgencia suele ser mayor que con el papel, porque los equipos para leerlos escasean. Registra el soporte, su etiqueta, el estado aparente y el programa que se presume. No conectes a tu equipo de trabajo dispositivos de origen incierto sin precauciones, porque pueden traer errores o programas maliciosos; una máquina separada o la ayuda de un especialista reducen el riesgo.
 
-El **glosario** es obligatorio: términos, nombres, unidades, tratamientos, decisiones de transliteración si hay otra escritura, con estado y razón. La **lista de adaptaciones** recoge qué cambia, qué se mantiene y qué se explica, con su motivo. Señala los pasajes sensibles y cómo se decidirán.
+Los fotolitos y planchas suelen ocupar mucho y tienen un interés limitado para reimprimir con métodos actuales, pero pueden ser objetos representativos. Guarda una muestra identificada si tiene sentido y documenta la decisión sobre el resto.
 
-### Lo que el libro pide al objeto
+### Valorar con criterios
 
-Las decisiones de texto tienen consecuencias físicas. Si el portugués de la muestra resulta más largo que el original, las cajas del diseño ilustrado pueden desbordarse; hay que decidir si se ajusta el cuerpo, se redibuja la página o se condensa el texto, con la autora. Mide la expansión en la muestra, no la supongas. Las fotografías con letreros en español pueden necesitar retoque o una leyenda, y eso depende de los permisos sobre las imágenes.
+La valoración se hace con preguntas, no con entusiasmo. **Valor histórico o testimonial**: ¿explica cómo trabajó la editorial o su relación con un periodo o una comunidad? **Valor informativo**: ¿contiene datos únicos? **Valor jurídico**: ¿documenta derechos, cesiones o propiedad? **Valor comercial**: ¿permite reeditar, licenciar o exponer? **Valor simbólico o afectivo**: ¿tiene un sentido para la casa, aunque no sea único? **Rareza y estado**: ¿existen otros ejemplares y en qué condición?
 
-Si la edición es digital, define formato, accesibilidad, idioma declarado y fuentes. Si es impresa, papel, encuadernación y tirada preliminar. Cada una tiene proveedor, plazo y costo que conviene confirmar con presupuesto escrito y fecha de validez. Una cotización vence; anota hasta cuándo sirve.
+![Matriz de cuatro cuadrantes que cruza el valor del material con el riesgo de pérdida para decidir prioridades](../../../assets/diagramas/clases/31-19-2.svg)
 
-### Los anexos, uno por uno
+La matriz cruza valor con riesgo para que la prioridad no la decida el objeto más bonito. Sostiene que lo valioso en peligro va primero, pero también que lo poco valioso y contaminado debe separarse cuanto antes porque daña lo demás. Deja de valer si «valor» se entiende como precio: una carta sin valor de mercado puede ser la única explicación de un cambio en un libro.
 
-El cuerpo del dossier se lee entero; los anexos se consultan. El **glosario** lleva término, equivalente, estado, fuente y razón. La **tabla de ediciones** lleva producto, idioma, formato, identificador, territorio, moneda, precio, impuesto, derechos y fecha. El **calendario** lleva tarea, predecesor, duración, responsable y fecha prevista. El **presupuesto** lleva partida, cifra, origen y fecha. El **registro de riesgos** lleva riesgo, señal, respuesta y responsable. La **declaración de IA**, cuando corresponda, lleva lo que ya viste.
+Escribe los criterios antes de revisar las cajas y aplícalos igual a todas. Si decides conservar las pruebas anotadas por autores, hazlo con los autores que hoy son famosos y con los que no. El reconocimiento actual no es una guía segura del interés futuro.
 
-Usa los mismos nombres y códigos en todos. Si el calendario llama «edición BR» a lo que la tabla llama «portugués», alguien creerá que son dos cosas. Al final, haz una búsqueda cruzada: cada producto de la tabla debe aparecer en el calendario y en el presupuesto, y cada derecho necesario en la sección de derechos.
+### Los ejemplares de la casa
 
-### Objeto y ficha
+Los libros publicados merecen un tratamiento propio. Para cada título conviene tener un ejemplar de archivo que no se preste ni se regale, con su ficha: edición, año, ISBN si tiene, formato, cubierta, tirada conocida y estado. Las reimpresiones que cambian algo, como una corrección o una cubierta nueva, se distinguen. Aquí vuelve la catalogación: describir desde el ejemplar, no desde el recuerdo del catálogo.
 
-Los requisitos tipográficos declaran idioma y escritura, fuentes con cobertura y licencia, dirección, reglas de corte y pruebas necesarias. Los metadatos y precios incluyen ediciones, identificadores, idioma, moneda, precio con o sin impuesto, territorios y fechas. Recuerda que cada edición en otro idioma necesita su propio ISBN.
+Es frecuente que la editorial no tenga ejemplares de sus primeros libros. Puede buscarlos en librerías de lance, pedirlos a autores o acudir a una biblioteca que los conserve. Si no los consigue, anota la ausencia: un hueco declarado es información útil para quien investiga y para quien podría ofrecer un ejemplar.
 
-### Calendario: dependencias, no deseos
+La biblioteca nacional o la biblioteca que reciba el depósito legal puede tener datos de obras antiguas que complementan la memoria de la casa. Consultarlos es una forma de comprobar fechas y ediciones, con la prudencia de que un catálogo puede contener errores.
 
-Un calendario útil muestra qué depende de qué. No pongas fechas sueltas: pon duración y predecesores. La traducción depende de la licencia; la maquetación, del texto revisado; la impresión, de la prueba aprobada; la publicación, de los metadatos enviados con antelación. Añade márgenes donde hay esperas que no controlas, como respuestas de terceros.
+### Derechos, privacidad y ética
 
-El **camino crítico** es la cadena de tareas cuya demora retrasa la fecha final. Identificarla te dice dónde vigilar. Si la licencia tarda un mes más y está en el camino crítico, todo se mueve un mes.
+Que la editorial guarde un original no significa que pueda publicarlo, exhibirlo o digitalizarlo. Los derechos de autor pertenecen al autor o a quien los haya recibido por contrato o herencia, y duran más que muchas editoriales. Las fotografías pueden tener derechos del fotógrafo y además afectar a las personas retratadas. Las cartas pueden revelar datos íntimos. Depende de la ley aplicable; no es asesoría legal.
 
-### Presupuesto con supuestos
+Antes de difundir, para cada pieza pregunta: ¿quién la creó?, ¿quién tiene derechos?, ¿qué dicen los contratos?, ¿hay personas identificables?, ¿qué daño podría causar publicarla? Cuando un titular no se puede identificar o localizar, existen en algunos países regímenes para las llamadas **obras huérfanas**, con requisitos propios. No des por hecho que la antigüedad basta para que algo pase al dominio público.
 
-Lista partidas: derechos, traducción, revisión, corrección de pruebas, adaptación, fuentes, maquetación, producción, envío, metadatos, promoción, asesoría, contingencia. Para cada una, cifra, origen (presupuesto recibido, tarifa propia, estimación) y fecha. No inventes tarifas como si fueran del mercado. La contingencia es una decisión tuya; explica cuánto y por qué.
+El contenido puede incluir expresiones o imágenes hoy ofensivas. No se borran del original; se decide cómo presentarlas y contextualizarlas.
 
-Luego calcula el ingreso neto por ejemplar y cuántos ejemplares hacen falta para recuperar la inversión. Si ese número supera lo que crees posible vender, el plan necesita cambiar, y es mejor saberlo aquí.
+### Destino: conservar, donar o depositar
 
-### Ejemplo de cálculo con escenarios
+![Comparación de tres destinos para un fondo: conservarlo en la editorial, depositarlo o donarlo a una institución, o repartir por copias](../../../assets/diagramas/clases/31-19-3.svg)
 
-Con cifras ficticias: inversión fija de 6.000 unidades monetarias (muestra, traducción, revisión, maquetación y asesoría), costo por ejemplar impreso de 3 y neto por ejemplar después de descuentos de 8. Cada ejemplar aporta 5 para recuperar la inversión, así que hacen falta 1.200 ejemplares. En el escenario adverso el neto cae a 7 y el costo sube a 3,50: cada ejemplar aporta 3,50 y hacen falta 1.715. En el favorable el neto es 8,50 y el costo 2,80: aporta 5,70 y hacen falta 1.053.
+La comparación muestra que cada destino reparte control, cuidado y acceso de forma distinta. Sostiene que la decisión depende de la capacidad real de la casa y no de su deseo. Deja de valer si se supone que son excluyentes: se puede donar el archivo, conservar un ejemplar de cada libro y digitalizar una selección.
 
-La lectura es más útil que la cifra: el resultado es muy sensible al costo y al neto, así que conviene cerrar pronto la cotización de imprenta y confirmar los descuentos. Estos números no incluyen regalías; si tu modelo las tiene, deben descontarse del aporte antes de calcular, y eso cambia todo. Di siempre qué incluye y qué no la operación.
+Una **donación** transfiere la propiedad; un **depósito** la mantiene mientras la institución custodia. En cualquiera de los dos, un acuerdo escrito debe precisar qué se entrega, quién puede consultar, qué restricciones hay y por cuánto tiempo, quién gestiona derechos, qué pasa con los duplicados y qué ocurre si la institución ya no puede cuidarlo. Las instituciones no aceptan todo; tienen políticas propias y es habitual que seleccionen.
 
-### Calcular con holgura: el escenario malo
+### Digitalizar con intención
 
-Un presupuesto que solo muestra un escenario es un deseo con decimales. Construye al menos tres: el esperado, uno favorable y uno adverso. Cambia pocas variables y hazlo a la vista: el número de ejemplares, el precio neto, el plazo, el costo de papel o el tipo de cambio. Muestra cuántos ejemplares se necesitan en cada uno para recuperar la inversión.
+No digitalices «todo» porque es posible. Elige lo que se consultará, lo que se deteriora y lo que es único. Define resolución, formato de conservación, nombres, metadatos y dónde se guardará. Recuerda que la digitalización crea un nuevo objeto digital que hay que preservar, y que los derechos se aplican a la copia.
 
-No inventes probabilidades para los escenarios si no tienes de dónde sacarlas. Di qué señal te haría pensar que estás en el adverso: menos preguntas de editoriales de las previstas, una cotización más alta, una respuesta legal desfavorable. Y decide de antemano qué harás: reducir tirada, cambiar formato, aplazar o cancelar. Decidirlo con la cabeza fría es más fácil que hacerlo cuando ya hay facturas.
+### Cómo dar acceso sin perder el control
 
-Recuerda que el flujo de caja importa tanto como el total. Pagar la traducción al inicio y cobrar la primera regalía más de un año después puede ser inviable aunque las cuentas finales cierren. Anota en el calendario cuándo sale y cuándo entra el dinero.
+El fondo no vale por estar guardado sino por poder usarse. Define quién puede consultar, con qué cita previa, dónde, qué puede fotografiar y cómo se identifica el material en una publicación. Un formulario sencillo de consulta, con el nombre de quien pide, el propósito y las piezas vistas, protege a todos y produce información sobre qué se usa.
 
-### Riesgos
+Un catálogo público de cabeceras, sin las piezas sensibles, puede atraer a investigadores sin comprometer a nadie. Al publicarlo, decide qué nombres de personas aparecen. Una serie titulada «correspondencia sobre un expediente disciplinario» ya revela algo aunque las cartas estén cerradas.
 
-Cada riesgo con probabilidad y efecto en tus palabras, señal de aviso, respuesta prevista y responsable. Ejemplos: la licencia no llega a tiempo; la muestra no convence; la fuente no cubre un carácter; el costo de papel sube; la traductora no puede cumplir. No escribas veinte riesgos genéricos; los cinco que de verdad pueden tumbar el proyecto.
+Las exposiciones piden otra regla: mostrar el original lo menos posible, preferir facsímiles en las vitrinas, controlar la luz y explicar el contexto de cada pieza. Una carta sin explicación puede parecer anécdota; con contexto, permite comprender una decisión.
 
-### Plan de calidad y revisión
+### Recuperar títulos
 
-Define quién coteja, quién corrige pruebas, qué se comprueba en cada paso y con qué criterio se acepta. Indica la revisión de una persona que conozca el mercado y, en escrituras que el equipo no lee, de una persona competente en esa lengua. Fija cómo se devuelven las correcciones a la memoria y al glosario.
+El fondo puede sugerir reediciones. Antes de prometerlas, comprueba derechos, calidad de las fuentes, estado de las ilustraciones y demanda real. Una reedición a partir de un ejemplar escaneado exige corrección y, con frecuencia, nueva maquetación. El registro de qué contrato ampara qué formato es la base: un contrato antiguo puede no contemplar el libro electrónico.
 
-### Cómo citar dentro del dossier
+### Difundir sin apropiarse
 
-Cada dato que no venga de tu propio trabajo necesita origen: quién lo publica, título, fecha de publicación o de consulta y qué mide. Para lo que recibiste de una persona, quién lo dijo, en qué rol y cuándo, con su permiso para citarlo. Para lo que calculaste, los datos de entrada y la operación. Si un dato no puede rastrearse, no lo incluyas como hecho.
+Publicar fragmentos del fondo en redes, en un sitio web o en una exposición puede ser una forma de devolver memoria a la comunidad. También puede convertir a otras personas en contenido sin permiso. Antes de publicar, repasa: ¿está autorizado el texto?, ¿la imagen identifica a alguien?, ¿se atribuye correctamente?, ¿el contexto evita que se malinterprete? Indica siempre de dónde procede la pieza y con qué permiso se muestra.
 
-La norma, el estándar o la política de una plataforma cambian. Junto a ellos escribe «consultado el» y la fecha. Si no abriste la fuente, dilo: «sugerida, pendiente de consulta». Un dossier honesto tiene menos certezas visibles y más utilidad que uno que presenta todo en tono definitivo.
+Ofrece además un canal para que alguien pida corregir o retirar algo. Las familias de autores suelen aportar datos que la editorial no tiene, y a veces, con razón, piden que un documento privado deje de estar visible.
 
-### La declaración de IA y la confidencialidad dentro del plan
+### Recoger la memoria de las personas
 
-Si el proyecto prevé usar herramientas de traducción automática o asistentes, el dossier debe decir para qué, en qué parte del proceso, con qué permiso y quién revisará. No basta con una frase al final. Para cada uso, indica qué texto se enviará, a qué servicio y bajo qué condiciones que hayas leído, y si la autora o la editorial de destino lo autorizan. Cuando no haya permiso, la respuesta es no usarlo. La declaración se rellena a medida que se trabaja, con la plantilla del programa.
+La historia oral completa lo que los papeles callan. Quienes trabajaron allí recuerdan por qué se eligió una cubierta, cómo se hacían los envíos y quién era aquel corrector de iniciales. Entrevista con consentimiento, explica qué se grabará y cómo se usará, anota el contexto y contrasta lo que puedas. La memoria es valiosa y falible.
 
-La confidencialidad alcanza también a otros datos. El manuscrito inédito, las cifras de ventas, los contratos y los datos de contacto de lectoras consultadas no deben circular por canales sin control. Decide quién tiene acceso a la carpeta del proyecto, cómo se nombran los archivos y qué se elimina al terminar, respetando lo que la ley aplicable y los contratos obliguen a conservar.
+### Un plan realista
 
-### Accesibilidad desde el plan, no después
+El plan ordena: medidas inmediatas de seguridad, medidas de inventario, investigación de derechos, decisiones de destino, difusión y mantenimiento. Cada línea con responsable, plazo y coste estimado marcado como «por cotizar» si no está cotizado. Incluye lo que no harás y por qué. Un plan que promete digitalizar treinta y siete cajas en un mes sin equipo no es un plan.
 
-Si habrá edición digital, las decisiones de accesibilidad condicionan la producción: estructura de encabezados, texto alternativo para las fotografías y dibujos en el idioma de la edición, tablas reales, idioma declarado y orden de lectura. El texto alternativo no se traduce a ciegas: describe la imagen en su contexto y quizá necesite adaptarse. Presupuesta su redacción y revisión, y no declares en los metadatos características que no hayas comprobado.
+### El aniversario como oportunidad y como riesgo
 
-### Clasificar lo que afirmas
+Un aniversario da presupuesto, atención y voluntarios. También empuja a elegir lo vistoso y a prometer plazos irreales. Para aprovecharlo, separa dos proyectos con calendarios distintos: la celebración, que puede usar una selección pequeña, segura y autorizada, y el trabajo de fondo, que sigue cuando pasa la fiesta. Si se confunden, el inventario se detiene el día que se desmonta la exposición.
 
-![Cuatro cuadrantes que cruzan si algo está verificado con si es crítico para decidir, para saber qué resolver antes de avanzar](../../../assets/diagramas/clases/31-19-3.svg)
+Pide que la celebración deje un resultado permanente: cinco fichas bien hechas, una serie inventariada, un permiso de conservación firmado. Así el dinero gastado en un acto produce algo que dura. Y declara en público lo que todavía no sabes; decir «buscamos a los herederos de este fotógrafo» puede traer la respuesta que ningún archivo tenía.
 
-Antes de cerrar, pasa cada afirmación importante por la matriz. La casilla «sin verificar y crítico» no puede quedar vacía por olvido: si algo ahí bloquea el proyecto, se resuelve antes de gastar. La matriz reduce la tentación de tratar todo igual. No sustituye el juicio sobre qué es crítico; pregúntate qué cambiaría tu decisión si fuera falso.
+### Medir avances sin fingir
 
-### El orden de trabajo
+Para sostener un proyecto de meses necesitas indicadores sencillos y honestos: cajas inventariadas de las totales, unidades con derechos revisados, documentos en riesgo ya protegidos, consultas atendidas. No presentes como avance el número de archivos escaneados si no tienen metadatos, porque un escaneado sin descripción es un problema trasladado.
 
-![Secuencia de seis pasos para construir el dossier: elegir título y mercado, verificar derechos, muestra y glosario, requisitos técnicos, cálculo y calendario, y prueba con lector externo](../../../assets/diagramas/clases/31-19-2.svg)
+Haz una revisión cada trimestre con quien dirige la editorial: qué se hizo, qué apareció que no se esperaba, qué se pospone y qué se necesita. Si el presupuesto no llega, decirlo pronto permite elegir; decirlo al final obliga a abandonar.
 
-El flujo pone los derechos en segundo lugar, antes de invertir en texto. Permite, sin embargo, una muestra previa acotada, que muchas editoriales usan para decidir, siempre que se acuerde y se pague. El último paso, la prueba de ejecución, es el que convierte un documento bonito en un plan.
+### Presupuestar lo invisible
 
-### Cuándo está terminado
+Un plan de fondo pide dinero para cosas que no lucen: cajas, carpetas, horas de inventario, un especialista en derechos, espacio. Para presupuestar, parte de cantidades que ya conoces por tu inventario. Si tienes treinta y siete cajas y una hora de inventario por caja te ha permitido avanzar, puedes estimar las horas restantes; si las cajas de correspondencia tardaron el triple que las de facturas, usa esa proporción y no una media que las iguala.
 
-Un dossier no está terminado cuando tiene todas las secciones, sino cuando cada sección dice algo verificable o declara que no puede decirlo todavía. Haz tres lecturas distintas. La primera, de coherencia: nombres, fechas, productos y cifras coinciden entre cuerpo y anexos. La segunda, de fuentes: cada dato tiene origen y fecha, o está marcado como supuesto. La tercera, de acción: cada bloqueo tiene responsable y fecha límite, y la primera semana de trabajo está descrita con suficiente detalle para empezar el lunes.
+Separa lo que es de una sola vez, como las cajas de conservación, de lo que se repite, como el almacenamiento digital, el mantenimiento y la atención de consultas. Muchos proyectos de memoria fracasan porque financian el arranque y no el mantenimiento. Pregunta desde el principio quién pagará el tercer año.
 
-No persigas la perfección. Un dossier que intenta prever todo se vuelve ilegible y envejece antes de usarse. Prefiere pocas decisiones bien razonadas y un mecanismo claro para revisarlas. La fecha de revisión forma parte del documento.
+Marca como «por cotizar» todo lo que no tenga precio real. Una cifra inventada en una columna parece firme y puede acabar en un presupuesto aprobado que nunca alcanzará.
 
-### Cómo presentarlo para que se apruebe o se rechace bien
+### Acuerdos con una institución receptora
 
-La reunión de aprobación no es para leer el dossier en voz alta. Envíalo con antelación, pide que lean la portada y los bloqueos, y prepara tres preguntas que necesitas que respondan. Si alguien pide aprobar «con cambios», escribe cuáles, quién los hace y cuándo se vuelve a presentar. Una aprobación verbal que nadie registra reaparece semanas después como malentendido, casi siempre cuando ya hay dinero comprometido y nadie recuerda con exactitud qué condiciones se pusieron. Anota quién estuvo, qué se decidió, qué quedó pendiente y con qué plazo, y manda ese resumen a los presentes el mismo día.
+Antes de entregar material, conversa sobre lo que la institución puede ofrecer: espacio, descripción, acceso, conservación y difusión. Pregunta cuánto tiempo suele tardar en tener el material consultable, porque una donación puede quedar años sin procesar, y eso debe entenderlo la editorial. Acuerda un inventario de entrega firmado por ambas partes, con copia para cada una.
 
-Acepta que la respuesta puede ser no. Si el dossier ha hecho visible que el proyecto no se sostiene, ha cumplido su función. La tentación de ajustar supuestos hasta que las cifras salgan bien es fuerte; resístela, y pide a otra persona que te avise cuando la veas aparecer. Si cambias un supuesto después de ver el resultado, di cuál, por qué y con qué información nueva.
+Las condiciones de acceso se escriben con fechas y motivos. «Cerrado hasta determinado año por datos personales» es comprensible; «restringido» sin más deja la decisión a quien esté en el mostrador. Define también quién responde si alguien pide reproducir una pieza: la institución puede custodiarla sin tener derecho a autorizar su publicación.
 
-### Formato y control de versiones
+Guarda constancia de la conversación. Las personas cambian, y dentro de diez años alguien preguntará qué se prometió.
 
-Un dossier cambia. Guarda versión y fecha, anota quién cambió qué y por qué, y mantén anexos separados para lo que se actualiza más: glosario, tabla de ediciones y calendario. Evita copiar el mismo dato en tres lugares; cita la fuente única.
+### Un error frecuente: confundir la memoria con el catálogo comercial
 
-### Cómo se lee un dossier ajeno
+Cuando una editorial mira su pasado, tiende a mirar lo que todavía se vende. Se rescata el título famoso y se olvida la colección de poesía que vendió poco, aunque fue la que dio identidad a la casa durante una década. Si el fondo se valora solo por la posibilidad de reeditar, se perderá lo que explica quién fue la editorial.
 
-Si recibes un dossier para revisar, no empieces por la primera página. Busca primero las tres cosas que más rápido revelan su solidez: los bloqueos declarados, el origen de las cifras y las dependencias del calendario. Luego mira si la muestra incluye pasajes difíciles y si el glosario se usa. Por último, comprueba si el documento dice qué haría que se abandonara el proyecto. Un texto que no tiene respuestas negativas suele estar defendiendo una decisión ya tomada. Devuelve observaciones con lugar, problema y propuesta, como aprendiste al cotejar, y no como una opinión general.
+La corrección es sencilla: en la ficha de cada serie, escribe por separado el interés comercial y el interés testimonial, y decide con los dos a la vista. Una colección sin mercado puede merecer un ejemplar de cada título, su correspondencia principal y una nota que cuente por qué existió. Eso cuesta poco y no se puede reconstruir después.
 
-### Una revisión cruzada al final
+Del mismo modo, no todo lo que se vendió mucho tiene interés histórico especial: una reimpresión número veinte puede ser idéntica a la anterior. Conserva la que cambió algo, no cada tirada.
 
-Antes de entregar, pide a tres personas que miren cosas distintas. La traductora revisa que las decisiones de texto y el glosario coincidan con lo que puede hacer. La diseñadora, que los requisitos técnicos y el calendario de maquetación sean posibles. Quien lleva derechos o la asesoría, que ninguna frase del dossier prometa algo que el contrato no permite. Registra sus observaciones en una tabla con sección, problema, propuesta y decisión. Las que no aceptes deben quedar con la razón. Esta revisión no sustituye a la prueba de ejecución: la primera busca errores de especialidad y la segunda, huecos de comprensión. Las dos juntas atrapan la mayor parte de lo que de otro modo aparecería en la semana diez.
+### Redactar la nota del fondo
+
+Cuando el inventario esté avanzado, escribe una página que presente el conjunto: quién produjo el material, en qué periodo, qué contiene, qué falta, cómo se organizó, qué condiciones de acceso tiene y quién lo cuida. Es la primera cosa que leerá una persona interesada y la mejor protección contra las preguntas repetidas.
+
+Incluye una declaración de lagunas, por ejemplo: «No se conservan contratos anteriores a cierto año ni los archivos digitales de la primera etapa». Esa frase evita que alguien suponga que no existieron o que la editorial los oculta. Incluye también cómo ofrecer material o datos.
+
+Revisa la nota cuando cambie algo importante y ponle fecha. Un texto fechado y corto se mantiene con facilidad; uno ambicioso se queda desactualizado y acaba contradiciendo al propio inventario.
+
+### Cerrar cada fase con una decisión escrita
+
+Al terminar una fase, deja una nota de una página con lo decidido, quién lo decidió y qué queda pendiente. Cuando meses después alguien pregunte por qué no se digitalizaron ciertas cajas o por qué un archivo quedó en la casa, la respuesta estará escrita. Esa nota es también la que permite retomar el trabajo si la persona responsable cambia, y evita que se rehagan discusiones ya resueltas sin información nueva.
 
 ## Ejemplo guiado
 
-### Caso 1: el resumen ejecutivo de Puente Alto
+### Caso: las treinta y siete cajas de Fuentealta
 
-Todo es ficticio. «Proponemos licenciar y publicar *El huerto de la azotea* en portugués para un público de Brasil, mediante una editorial local, porque encontramos cuatro comparables de huertos urbanos y una editorial interesada en recibir la muestra. Pedimos aprobar la muestra traducida de veinte páginas y la consulta legal sobre fotografías. Bloqueo: los derechos de tres fotografías no están aclarados. Sin resolver: precio de la editorial local. Fecha de decisión: dentro de seis semanas.»
+El caso y las cifras son ficticios.
 
-Fíjate en que no promete ventas. Dice qué se sabe, qué se pide y qué falta.
+**Paso 1. Asegurar.** Cinco cajas en el suelo; dos con manchas. Ramiro las eleva y separa las manchadas.
 
-### Caso 2: derechos y materiales
+**Paso 2. Inventario por caja.** En dos días anota las 37. Descubre que 9 son contratos y liquidaciones, 11 correspondencia, 8 pruebas y originales, 6 ejemplares propios y 3 material promocional y objetos.
 
-La tabla de derechos distingue texto de la autora, fotografías de una fotógrafa, un poema ajeno citado al inicio y un mapa de la azotea dibujado por la diseñadora. Para cada uno, titular, alcance de lo que se tiene y lo que falta. El poema no está autorizado para otra lengua; decisión provisional: sustituir por un epígrafe propio de la autora, si ella lo aprueba, o quitarlo. Se registra como riesgo.
+**Paso 3. Criterios.** Define con Amalia: conservar contratos con posibles efectos; correspondencia de autores; originales con correcciones; un ejemplar de cada edición; carteles representativos. Muestrear facturas y circulares.
 
-### Caso 3: el calendario que se corrige solo
+**Paso 4. Derechos.** Para veinte cartas que quiere exponer, identifica autores; en doce puede localizar a herederos, en ocho no. Decide no exponer las ocho sin autorización.
 
-Primera versión: impresión en la semana diez y firma en la doce. Corrección: firma, semanas uno a cuatro, con dos de margen; muestra, en paralelo; traducción completa, semanas cinco a doce; cotejo, trece a quince; maquetación y pruebas, dieciséis a diecinueve; metadatos enviados en la diecisiete; impresión, veinte a veintidós; publicación en la veintiséis. Las duraciones son supuestos del equipo, no estándares. El camino crítico pasa por firma, traducción, cotejo, pruebas e impresión. Antes: imposible. Después: una secuencia con dependencias y margen, que puede discutirse.
+**Paso 5. Destino.** Pregunta a la biblioteca de su provincia y a un archivo universitario. Uno acepta los ejemplares que le faltan; el otro estudia la correspondencia. Fuentealta conserva los contratos.
 
-### Caso 4: la prueba de ejecución
+**Paso 6. Plan.** Primer trimestre, conservación y códigos; segundo, fichas de correspondencia y derechos; tercero, acuerdo de depósito y exposición con facsímiles. La digitalización se limita a originales únicos y deteriorados.
 
-Adriana entrega el dossier a Mara Ortiz, colega ficticia sin contexto, y le pide que diga qué haría mañana y qué no podría. Mara encuentra que no sabe quién aprueba la muestra, que el glosario no dice la variedad y que dos cifras del presupuesto no tienen origen. Adriana completa. El dossier no estaba mal: estaba incompleto de una forma que solo un lector externo veía.
+**Antes y después.** Antes: «cajas de cosas de la casa». Después: un inventario consultable, restricciones marcadas, un plan y constancia de lo que aún no se sabe.
 
-### Caso 5: la contradicción escondida
+### Caso 2: una carta que cambia un título
 
-La tabla de ediciones de Puente Alto dice que la edición en portugués será digital y también impresa; el presupuesto solo contempla impresión. El calendario nombra una fecha de publicación digital anterior a la prueba de accesibilidad. Procedimiento: listar cada producto con todos sus usos en los anexos; detectar ausencias; preguntar a quien decide cuál es el alcance real; corregir la fuente única y regenerar. Antes: tres documentos que parecían completos. Después: alcance declarado, digital aplazada a una segunda fase y la razón escrita. Ninguna sección estaba equivocada por sí sola; el error estaba entre ellas.
+Ramiro encuentra una carta de un autor de 1979 que discute el título de su libro. La valora alta: es única y explica una decisión. La describe con fecha, remitente, destinatario y tema, la marca como reservada por datos personales, hace una copia de trabajo para consultar y guarda el original en carpeta. Para citarla en el folleto del aniversario pide autorización a los herederos.
 
-### Caso 6: el riesgo que sí ocurre
+### Caso 3: la máquina de escribir
 
-A la semana siete, la fotógrafa responde que no autoriza el uso en la edición extranjera. El dossier ya preveía este riesgo con señal y respuesta: si no hay autorización en la semana seis, se sustituyen las tres fotografías por ilustraciones de la diseñadora, con costo presupuestado como contingencia, y la maquetación se desplaza una semana. Adriana actualiza el calendario, avisa a la editorial de destino y registra el cambio con fecha. El proyecto sigue porque la respuesta estaba decidida antes del problema.
+Ramiro duda con la máquina de escribir de la fundadora. No contiene información y ocupa espacio. La valora con sus propios criterios: valor simbólico alto para la casa, valor histórico bajo si no se sabe qué textos se escribieron en ella, riesgo bajo. Decide conservarla como objeto de memoria, con una ficha que dice qué se sabe y qué es solo recuerdo, y no la presenta como «la máquina en que se escribió» un libro concreto porque nadie puede demostrarlo.
 
-### Qué aprende Adriana
+La lección es que un objeto puede quedarse por razones afectivas, siempre que no se le atribuyan otras. Lo deshonesto no es conservar por cariño, sino convertir una leyenda en dato en el folleto del aniversario.
 
-Al cerrar el proyecto ficticio, Adriana anota que el error inicial no fue de ningún área, sino de no haber pedido un documento común. La próxima vez empezará por la tabla de dependencias y la lista de derechos, y dejará el diseño de cubierta para cuando existan. También decide que cada cifra entre en el presupuesto con un campo de origen obligatorio, porque fue la falta de ese campo lo que permitió que una conversión de moneda pasara por cálculo. Y escribe una regla que parece menor: antes de aprobar, alguien ajeno al proyecto lee el dossier y dice qué haría el lunes.
+### Antes y después de una ficha de pieza
+
+Antes: «Carta antigua de un escritor, interesante». Después: «FA-021/04. Carta mecanografiada de una página, 12 de marzo de 1981, remitida por un autor de la casa a la fundadora; trata del título y la extensión de su novela. Estado: papel amarillento, dos pliegues, sin roturas. Acceso reservado por datos personales. Derechos: del autor o sus herederos; sin autorización para publicar. Relacionada con el expediente del título y con la prueba anotada de FA-009». La segunda ficha permite localizar, entender y decidir sin abrir la carpeta. La primera obliga a empezar de nuevo cada vez que alguien pregunta.
 
 ## Práctica
 
-**Taller: tu dossier.** Materiales: un título real propio o ficticio, las plantillas del repositorio para derechos y declaración de IA, una hoja de cálculo y alguien que haga de lector externo. Tiempo estimado: ocho horas repartidas en tres o cuatro sesiones.
+**Materiales.** Un conjunto real o simulado de al menos veinte piezas variadas; fotografías; hoja de cálculo.
 
-1. (45 min) Portada y resumen provisional, con lo que aún no sabes.
-2. (60 min) Mercado: pregunta, comparables, supuestos y prueba.
-3. (60 min) Derechos: titulares, alcance, materiales y dudas.
-4. (90 min) Muestra de texto, glosario y adaptaciones.
-5. (60 min) Requisitos tipográficos y prueba de fuentes.
-6. (60 min) Metadatos y precios por edición.
-7. (60 min) Calendario con dependencias y presupuesto con origen.
-8. (30 min) Riesgos, plan de revisión y declaración de IA.
-9. (30 min) Prueba de ejecución y correcciones.
+**Tiempo.** Tres a cuatro horas.
 
-Entregables: `dossier-localizacion.md`, `glosario.csv`, `ediciones-por-territorio.csv`, `calendario-presupuesto.csv`, `riesgos.md` y `declaracion-uso-ia.md` cuando corresponda.
+**Pasos.**
+
+1. Delimita el fondo: qué entra y qué queda fuera (20 minutos).
+2. Inventaria por unidades con códigos estables (60 minutos).
+3. Redacta los criterios de valoración antes de puntuar (20 minutos).
+4. Puntúa valor y riesgo y sitúa en la matriz (30 minutos).
+5. Para cinco piezas, investiga derechos y privacidad y anota lo que no sabes (30 minutos).
+6. Redacta el plan con destinos, responsables y plazos (40 minutos).
+
+**Entregables.** `inventario-fondo.md`, `inventario.csv`, `criterios-valoracion.md` y el plan de acción.
 
 ## Ejercicios
 
-### 1. Resumen en una página
+**1. Separar tipos.** Clasifica diez piezas en catálogo, archivo y memoria material. *Criterio:* cada una con razón.
 
-Escribe el resumen ejecutivo. **Criterio:** dice qué se pide aprobar y qué bloquea. *Pista:* léelo en dos minutos.
+**2. Fila de inventario.** Describe una caja imaginaria en una sola fila completa. *Criterio:* incluye estado y restricciones. *Pista:* no escribas «varios».
 
-### 2. Dependencias
+**3. Criterios.** Redacta cinco criterios y aplícalos a dos piezas con resultados distintos. *Criterio:* otra persona llegaría al mismo resultado.
 
-Dibuja el calendario como tareas con predecesores y marca el camino crítico. **Criterio:** ningún paso empieza antes de su condición.
+**4. Derechos.** Para una fotografía sin firma, escribe qué investigarías. *Solución comentada:* quién la encargó, contratos, sellos al dorso, facturas, correspondencia y personas retratadas; si no hay respuesta, documentar la búsqueda y no suponer libertad de uso.
 
-### 3. Origen de cifras
+**5. Destino.** Compara donación y depósito para tu fondo simulado. *Criterio:* tres condiciones concretas.
 
-Clasifica diez cifras de un presupuesto como presupuesto recibido, tarifa propia o estimación. **Criterio:** ninguna sin origen.
+**6. Recorte.** El presupuesto baja a la mitad. *Criterio:* explicas qué se pospone y el riesgo que asumes.
 
-### 4. Punto de recuperación
-
-Calcula los ejemplares necesarios con tus supuestos. **Criterio:** operación visible y limitaciones declaradas. *Solución:* inversión dividida entre neto por ejemplar, redondeando hacia arriba.
-
-### 5. Matriz
-
-Sitúa ocho afirmaciones en los cuadrantes. **Criterio:** al menos una crítica sin verificar con su plan para resolverla.
-
-### 6. Ejecución ciega
-
-Pide a otra persona que liste tres preguntas tras leer el dossier. **Criterio:** respondes dentro del documento, no de viva voz.
-
-### 7. Escenarios
-
-Construye el escenario adverso de tu proyecto cambiando dos variables. **Criterio:** muestra ejemplares de recuperación, señal de aviso y decisión prevista. *Pista:* cambia una variable a la vez para ver cuál pesa más.
-
-### 8. Traspasos
-
-Para tres entregas del proyecto, escribe emisor, receptor, formato y condición de aceptación. **Criterio:** otra persona sabría cuándo puede empezar su tarea.
+**7. Afirmación sin prueba.** Toma una frase de aniversario como «en esta mesa se editó nuestro primer libro». *Criterio:* indicas qué documento la probaría, qué harías si no existe y cómo la redactarías con honradez. *Pista:* «según recuerda la fundadora» es una fórmula más exacta.
 
 ## Errores comunes
 
 | Síntoma | Causa | Cómo corregirlo |
 | --- | --- | --- |
-| Secciones que se contradicen | Cada una escrita con su versión | Fuente única y revisión cruzada |
-| Calendario sin dependencias | Fechas puestas hacia atrás desde el deseo | Duraciones, predecesores y márgenes |
-| Cifras sin origen | Se copiaron de memoria | Anotar origen y fecha |
-| Glosario decorativo | Nadie lo usa en el proceso | Vincularlo a la traducción y al cotejo |
-| Riesgos genéricos | Se rellenó la sección | Cinco riesgos concretos con respuesta |
-| Dossier solo entendible por su autor | Sin prueba de lector externo | Probar y completar |
+| Se ordena y se pierde el orden original | Prisa por clasificar | Fotografiar y describir antes |
+| Solo se guarda lo famoso | Valoración por reconocimiento | Criterios iguales para todos |
+| Exposición sin permisos | Se confunde posesión con derecho | Investigar titulares |
+| Digitalizar todo | No hay prioridad | Selección con razones |
+| Donar sin acuerdo | Confianza informal | Condiciones por escrito |
+| Plan imposible | Se ignoran recursos | Estimar y priorizar |
 
-El más grave es el de las contradicciones, porque cada área actuará según su sección. El más cómodo de cometer es el calendario hacia atrás; se ve ordenado y es falso.
+El más grave es eliminar antes de inventariar, porque no se puede deshacer. El segundo, difundir material con derechos o datos sin permiso.
 
 ## Autoevaluación
 
-1. ¿Qué distingue este dossier del de venta de derechos?
+**1. ¿Qué tres cosas componen un fondo histórico aquí?**
 
 <details><summary>Respuesta</summary>
 
-El de venta convence a editoriales extranjeras; este guía a quienes ejecutan y aprueban el proyecto, con costos, riesgos y dependencias.
+El catálogo publicado, el archivo de la actividad y la memoria material.
 
 </details>
 
-2. ¿Cuáles son las tres condiciones de aceptación?
+**2. ¿Por qué asegurar antes de ordenar?**
 
 <details><summary>Respuesta</summary>
 
-Cada decisión con motivo, fuentes citadas y un plan que otra persona podría ejecutar.
+Porque el deterioro continúa mientras se estudia; primero se detiene la pérdida.
 
 </details>
 
-3. ¿Qué es el camino crítico?
+**3. ¿Qué es el valor informativo?**
 
 <details><summary>Respuesta</summary>
 
-La cadena de tareas cuya demora retrasa la fecha final.
+El de contener datos que no están en otra parte.
 
 </details>
 
-4. ¿Por qué verificar derechos antes de traducir?
+**4. ¿Posesión implica derecho a publicar?**
 
 <details><summary>Respuesta</summary>
 
-Porque sin licencia el trabajo no se puede publicar; una muestra acotada y acordada es la excepción.
+No. Los derechos de autor y la privacidad siguen sus propias reglas.
 
 </details>
 
-5. ¿Qué haces con una afirmación crítica sin verificar?
+**5. ¿Diferencia entre donación y depósito?**
 
 <details><summary>Respuesta</summary>
 
-Resolverla antes de gastar o declararla como bloqueo, con responsable y fecha.
+La donación transfiere la propiedad; el depósito la conserva el depositante mientras la institución custodia.
 
 </details>
 
-6. ¿Cómo se comprueba que es ejecutable?
+**6. ¿Por qué escribir los criterios antes?**
 
 <details><summary>Respuesta</summary>
 
-Con una persona sin contexto que diga qué haría y qué no puede hacer.
+Para que la selección no se ajuste a preferencias después de ver las piezas.
 
 </details>
 
-7. ¿Por qué no copiar el mismo dato en tres lugares?
+**7. ¿Qué es una obra huérfana?**
 
 <details><summary>Respuesta</summary>
 
-Porque las copias se desfasan; conviene una fuente única citada.
+Aquella cuyo titular de derechos no se identifica o no se localiza; su uso se rige por la ley de cada país.
 
 </details>
 
-8. ¿Qué incluye el plan de revisión?
+**8. ¿Qué debe tener un plan realista?**
 
 <details><summary>Respuesta</summary>
 
-Quién coteja y corrige pruebas, qué se comprueba, criterio de aceptación, revisión competente y devolución a glosario y memoria.
+Prioridades, responsables, plazos, recursos y lo que no se hará.
 
 </details>
 
@@ -378,84 +378,101 @@ Quién coteja y corrige pruebas, qué se comprueba, criterio de aceptación, rev
 
 | Término | Inglés | Definición |
 | --- | --- | --- |
-| Dossier de localización | Localization plan | Plan razonado para llevar una obra a un idioma y mercado |
-| Resumen ejecutivo | Executive summary | Primera página que permite decidir |
-| Dependencia | Dependency | Tarea que debe ocurrir antes de otra |
-| Camino crítico | Critical path | Cadena que determina la fecha final |
-| Contingencia | Contingency | Reserva para lo imprevisto |
-| Glosario | Glossary | Términos aprobados con estado y razón |
-| Lista de adaptaciones | Adaptation log | Qué cambia, se mantiene o se explica y por qué |
-| Fuente única | Single source | Registro maestro de cada dato |
-| Prueba de ejecución | Dry run | Lectura por una persona externa que intenta ejecutarlo |
-| Supuesto | Assumption | Afirmación no verificada que se declara |
+| fondo histórico | historical holdings | Conjunto antiguo de catálogo, archivo y objetos |
+| inventario | inventory | Relación de unidades con datos mínimos |
+| valoración | appraisal | Juicio sobre interés y destino |
+| depósito | deposit | Custodia sin transferir propiedad |
+| donación | donation | Transferencia de propiedad |
+| obra huérfana | orphan work | Obra sin titular localizable |
+| historia oral | oral history | Recuerdos registrados con consentimiento |
+| metro lineal | linear metre | Medida del espacio que ocupa el archivo |
 
 ## Evidencia y criterio de aceptación
 
-**Artefacto:** `dossier-localizacion.md` y anexos.
+El artefacto es `inventario-fondo.md`.
 
-Lista de verificación:
+- [ ] Delimitación del fondo y dudas anotadas.
+- [ ] Unidades con códigos, fechas, contenido y estado.
+- [ ] Criterios de valoración escritos.
+- [ ] Riesgos y prioridades en la matriz.
+- [ ] Restricciones de derechos y privacidad señaladas.
+- [ ] Plan con destino, responsables y plazos.
 
-- Resumen con decisión pedida y bloqueos.
-- Mercado con comparables fechados y supuestos.
-- Derechos con materiales de terceros y dudas legales.
-- Muestra, glosario y adaptaciones con razón.
-- Fuentes probadas y requisitos de escritura.
-- Ediciones con ISBN, idioma, moneda, precio y territorio.
-- Calendario con dependencias y presupuesto con origen.
-- Riesgos, revisión y declaración de IA.
-- Prueba de ejecución documentada.
-
-Rúbrica breve:
-
-- **Insuficiente:** secciones sueltas, sin derechos aclarados o sin fuentes.
-- **Suficiente:** completo, coherente y con motivos.
-- **Sólido:** además, separa hechos de supuestos, muestra el camino crítico, calcula recuperación y supera la prueba de ejecución.
+| Criterio | Insuficiente | Suficiente | Sólido |
+| --- | --- | --- | --- |
+| Inventario | Lista vaga | Unidades completas | Consultable y estable |
+| Valoración | Por gusto | Con criterios | Criterios consistentes y decisiones justificadas |
+| Plan | Deseos | Acciones | Priorizado, con recursos y riesgos |
 
 ## Límites
 
-El proyecto es un ejercicio; no garantiza viabilidad. Los contratos, impuestos y normas dependen del país y requieren profesionales. Las políticas de plataformas, estándares y precios cambian; verifica vigencia y fecha. Las cifras y personas de los ejemplos son inventadas.
+No cubre tasación económica de piezas, restauración ni el trámite jurídico de obras huérfanas o herencias. Las políticas de las instituciones receptoras y las leyes varían; consúltalas y verifica su vigencia. Uso de IA: un sistema puede sugerir fechas o autores, pero no son pruebas. Ética: hay personas y herederos detrás de los papeles. Accesibilidad: las exposiciones y repositorios deben ofrecer descripciones de imágenes y textos legibles.
 
-La IA puede ordenar información o proponer borradores, pero no es fuente ni responsable; declara su uso y no le entregues material inédito sin autorización. En accesibilidad, el dossier debe contemplar el formato accesible de las ediciones digitales y la legibilidad del propio documento: usa encabezados y tablas reales, no imágenes de texto.
+### ¿Qué hago si no sé la fecha de un documento?
 
-### ¿Cuánto debe medir?
+Indica un intervalo y en qué te basas, por ejemplo «hacia 1980, por el membrete». No inventes precisión.
 
-Lo necesario para decidir y ejecutar. Muchas editoriales pequeñas trabajan con pocas páginas y anexos; la extensión no prueba calidad.
+### ¿Conviene guardar todos los ejemplares antiguos?
 
-### ¿Puedo dejar secciones sin completar?
+No. Conserva al menos uno de cada edición en buen estado y decide sobre los sobrantes con un criterio anotado.
 
-Sí, si las marcas como pendientes, con responsable y fecha, y no son críticas para la decisión que pides.
+### ¿Quién decide lo que se elimina?
 
-### ¿Qué hago si el dossier concluye que no se debe hacer?
+Una persona no debería decidir sola. Conviene que quien conoce la historia, quien conoce los derechos y quien dirige la editorial acuerden los criterios y revisen los casos dudosos, dejando constancia.
 
-Ese resultado vale tanto como el contrario. Escribe la razón, qué tendría que cambiar y cuándo lo mirarías de nuevo. Un no documentado evita que el mismo proyecto vuelva a consumir horas desde cero.
+### ¿Se puede pedir ayuda a una universidad?
 
-### ¿Puedo reutilizar el dossier para otro título?
+Sí, y a veces hay interés en colaborar con proyectos de investigación o prácticas. Acuerda por escrito qué pueden ver y publicar, y quién responde por la integridad del material.
 
-Reutiliza la estructura y las preguntas, no las respuestas. Mercado, derechos, fuentes, precios y fechas pertenecen a cada libro y envejecen. Una plantilla con campos vacíos ayuda; un documento copiado con el título cambiado arrastra supuestos que ya no valen y que nadie vuelve a mirar.
+### ¿Qué hago si un heredero reclama documentos?
 
-### ¿Y si la información llega después de aprobar?
+Escucha, revisa contratos y procedencia, no entregues ni destruyas nada mientras haya duda y busca asesoramiento. Documenta la comunicación. Depende de la ley aplicable y de quién tenga la propiedad del soporte y quién los derechos, que pueden ser distintos.
 
-Actualiza la versión, di qué cambió y comprueba qué decisiones dependían del dato anterior. Si la novedad altera costo, plazo o derechos, vuelve a pedir aprobación en lugar de absorber el cambio en silencio.
+### ¿Qué hago si el fondo es tan grande que no puedo abarcarlo?
+
+Prioriza por riesgo y valor, describe primero a nivel de conjunto y publica esa descripción. Un fondo con una ficha general es mucho más útil que uno sin nada mientras se espera la catalogación completa. Luego se profundiza por series según las consultas que lleguen.
+
+### ¿Conviene publicar el inventario completo?
+
+Publica lo que no exponga a personas ni comprometa la seguridad de las piezas. Una descripción general y por series suele ser suficiente para que alguien sepa que el fondo existe y pida una consulta.
+
+### ¿Es obligatorio conservar el fondo?
+
+Algunos documentos tienen plazos legales de conservación y otros pueden estar protegidos por normas sobre patrimonio. El resto es una decisión de la editorial. Averigua qué aplica antes de eliminar, porque depende de la ley del país.
+
+### ¿Y si aparece material que no es de la editorial?
+
+Sepáralo, anótalo y busca a su propietario antes de decidir. No lo integres en el fondo como propio ni lo elimines: puede ser el original de un autor que quedó guardado por error, con derechos y un valor que la editorial no puede disponer.
+
+### ¿Cómo sé que el proyecto va por buen camino?
+
+Pide a alguien ajeno al inventario que busque tres cosas usando solo tus fichas: una carta de cierto año, el contrato de un título y un ejemplar de una primera edición. Si las encuentra sin preguntarte, las descripciones funcionan. Si no, anota dónde se perdió y corrige la ficha o el código. Repite la prueba cada vez que termines un grupo de cajas. Es una comprobación barata que evita descubrir, meses después, que todo se describió con un vocabulario que solo tú entiendes. Comparte el resultado con la dirección, porque muestra con hechos qué se ganó con las horas invertidas.
+
+### ¿Qué dejo para quien venga después?
+
+Deja el inventario, los criterios, la lista de dudas abiertas, los contactos consultados y la ubicación de cada caja, todo con fecha. Añade una página que explique qué harías a continuación si tuvieras tiempo. Quien herede el fondo no tendrá tu memoria ni tus conversaciones, y esa página puede ahorrarle meses de reconstrucción y evitar que deshaga por desconocimiento una decisión bien fundada. Guarda también una copia de ese paquete fuera del almacén donde está el fondo. Si una gotera o un incendio afectaran a las cajas, el inventario sería la única forma de saber qué se perdió y qué se puede buscar en otro lugar.
 
 ## Fuentes
 
-- Agencia Internacional del ISBN, orientación sobre asignación de ISBN. https://www.isbn-international.org/node/88 Qué respalda: identificadores por idioma y formato. (oficial, consultada el 2026-12-26)
-- OMPI, *Convenio de Berna*. https://www.wipo.int/wipolex/en/text/283698 Qué respalda: derecho de traducción y protección de traducciones. (oficial, consultada el 2026-12-26)
-- EDItEUR, ONIX para libros. https://www.editeur.org/93/Release-3.0-and-3.1-Downloads/ Qué respalda: intercambio de metadatos y versión vigente. (oficial, consultada el 2026-12-26)
-- ISO 17100, *Translation services — Requirements for translation services*. Qué respalda: proceso y revisión de traducción. (sugerida, no consultada en esta versión)
-- Project Management Institute, *A Guide to the Project Management Body of Knowledge*. Qué respalda: nociones de dependencias y camino crítico. (sugerida, no consultada en esta versión)
+- Consejo Internacional de Archivos, ISAD(G), segunda edición. Qué respalda: descripción por niveles (sugerida, no consultada en esta versión).
+- Theodore R. Schellenberg, *Modern Archives: Principles and Techniques*. Qué respalda: distinción de valores en la valoración (sugerida, no consultada en esta versión).
+- IFLA, directrices sobre fondos raros y colecciones especiales. Qué respalda: gestión de colecciones de valor (sugerida, no consultada en esta versión).
+- Organización Mundial de la Propiedad Intelectual, materiales sobre derechos de autor y obras huérfanas. Qué respalda: la complejidad de los derechos (sugerida, no consultada en esta versión).
+- ISO 11799:2024, requisitos de almacenamiento de materiales de archivo y biblioteca. Qué respalda: criterios de depósito (sugerida, no consultada en esta versión).
 
 ## Conexiones y siguiente paso
 
-Este proyecto integra desde Traducción literaria: panorama y oficio hasta Mercados y territorios editoriales. La última clase, Simulador: lanzar un título en tres idiomas, sube la dificultad: coordinarás tres ediciones a la vez, con una escritura distinta y un presupuesto que no alcanza para todo, y tendrás que resolver los conflictos que un solo dossier no revela.
+Se apoya en Archivística básica para editoriales y Preservación física: conservación y restauración, enlaza con Historia del libro y de la edición y prepara Bibliotecas y editoriales: compras y licencias, donde la editorial vuelve a mirar hacia las instituciones.
+
+La siguiente clase, Bibliotecas escolares y fomento lector, cambia de escenario: de la memoria de una casa a la biblioteca de una escuela, donde el fondo se mide por lo que despierta en quienes empiezan a leer.
 
 ---
 
 <div align="center">
 
-**[← Clase 31.18](../../31/18/README.md) · [📘 Bloque 31](../../../partes/31-localizacion-traduccion-e-internacionalizacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.20 →](../../31/20/README.md)**
+**[← Clase 31.18](../../31/18/README.md) · [📘 Bloque 31](../../../partes/31-bibliotecologia-catalogacion-y-preservacion.md) · [📋 Índice](../../README.md) · [🏠 Inicio](../../../README.md) · [Clase 31.20 →](../../31/20/README.md)**
 
-[⏮ Bloque 30](../../../partes/30-bibliotecologia-catalogacion-y-preservacion.md) · [Bloque 32 ⏭](../../../partes/32-ia-aplicada-al-ecosistema-editorial.md)
+[⏮ Bloque 30](../../../partes/30-revistas-y-publicaciones-seriadas.md) · [Bloque 32 ⏭](../../../partes/32-localizacion-traduccion-e-internacionalizacion.md)
 
 [📖 Glosario general](../../../docs/GLOSARIO.md) · [🤖 Declaración de uso de IA](../../../templates/declaracion-uso-ia.md)
 

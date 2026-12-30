@@ -85,13 +85,13 @@ La entidad editora o el consejo editorial define la política general y el presu
 
 ## 🎓 Ruta de formación en este programa
 
-- **[Parte 29 · Revistas y publicaciones seriadas](../classes/29/01/README.md)**
-  - [29.01 · Qué es una publicación seriada](../classes/29/01/README.md)
-  - [29.02 · Línea editorial y consejo editorial](../classes/29/02/README.md)
-  - [29.04 · Convocatorias y calendarios](../classes/29/04/README.md)
-  - [29.06 · Producción de un número](../classes/29/06/README.md)
-  - [29.11 · Financiamiento, suscripciones y publicidad](../classes/29/11/README.md)
-  - [29.14 · Proyecto: plan editorial de una revista](../classes/29/14/README.md)
+- **[Parte 30 · Revistas y publicaciones seriadas](../classes/30/01/README.md)**
+  - [30.01 · Qué es una publicación seriada](../classes/30/01/README.md)
+  - [30.02 · Línea editorial y consejo editorial](../classes/30/02/README.md)
+  - [30.04 · Convocatorias y calendarios](../classes/30/04/README.md)
+  - [30.06 · Producción de un número](../classes/30/06/README.md)
+  - [30.11 · Financiamiento, suscripciones y publicidad](../classes/30/11/README.md)
+  - [30.14 · Proyecto: plan editorial de una revista](../classes/30/14/README.md)
 - **[Parte 21 · Editorial tradicional y cargos](../classes/21/01/README.md)**
   - [21.03 · Organigrama editorial](../classes/21/03/README.md)
   - [21.06 · Editor de producción y gestor de proyectos](../classes/21/06/README.md)
